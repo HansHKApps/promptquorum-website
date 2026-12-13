@@ -1,0 +1,733 @@
+
+## 2026-12-13 (vs origin/main)
+- **Schema-constrained output makes a completed, non-refused response follow your JSON Schema. When OpenAI introduced Structured Outputs in August 2024, it reported 100% on its complex-schema eval for gpt-4o-2024-08-06, against under 40% for gpt-4-0613. Refusals, cut-off responses and wrong values can
+- Control LLM output with structured outputs and constrained decoding: API parameters for OpenAI, Claude, Gemini and Ollama, limits and checks.
+- Control LLM Output: JSON Schema and Constrained Decoding
+- A prompt alone does not guarantee a format. Schema-constrained output covers completed responses. Parameters, limits and checks.
+- Structured outputs make completed responses follow your schema. Refusals, cut-offs and wrong values still need checks.
+- Which API Parameter Enforces a Schema?
+- How Do You Design a Good Schema?
+- Control LLM output with structured outputs and constrained decoding: API parameters for OpenAI, Claude, Gemini and Ollama, limits and checks.
+- Prompt-based formatting instructs the model in natural language (\"Return JSON with fields: name, email, score\"). It often works, but nothing enforces field names or types, so your code needs error handling. Function calling / tool use describes the structure formally; without strict mode the schem
+- The two-stage approach lets a model such as Claude Opus 5.5 (Anthropic) or GPT-6.3 Astra (OpenAI) reason without constraints in Stage 1, then passes the text to a second, constrained call in Stage 2. The second call can go to a small structuring model such as Osmosis-Structure-0.6B, which its develo
+- Function calling without strict mode
+- Tool selection; agent loops
+- Constrained decoding (strict)
+- Schema, if the response completes
+- Possible; test on your task
+- Two-stage (free-form → constrained call)
+- Complex reasoning + fixed format
+- Which API Parameter Enforces a Schema?
+- Each provider names the setting differently. All of the options below take a JSON Schema, with provider-specific limits.
+- `text.format` with `strict: true`
+- Chat Completions uses `response_format`
+- `strict: true` covers tool inputs
+- `response_format` with `schema`
+- Set `mime_type` to `application/json`
+- The docs say Ollama Cloud does not support it
+- `guided_json` was removed in v0.12.0
+- Explicit output schema instructions are the simplest starting point: they need no special API feature, but nothing enforces them. State the field names, types and allowed values, and say that only the object should be returned.
+- Starting points to test: for Claude Opus 5.5, put the format inside XML tags, as Anthropic's prompting guides suggest. For GPT-6.3 Astra, use numbered format rules next to the input. For Gemini 4, state the schema at the start and repeat it at the end of a long prompt. Measure each variant on your o
+- What Does a Good Structured Output Prompt Look Like (Claude)?
+- What Does a Good Structured Output Prompt Look Like (GPT)?
+- **Claude Opus 5.5 (Anthropic)** — XML tags such as `<output_format>`; for a schema guarantee use `output_config.format`, not a prefilled reply (prefill returns an error)
+- **GPT-6.3 Astra (OpenAI)** — Numbered format rules; for a schema guarantee use `text.format` in the Responses API with `strict: true`
+- **Gemini 4 (Google DeepMind)** — Short, explicit schema; for enforcement pass a JSON Schema in `response_format`
+- **Local models via Ollama** (for example Llama, Qwen or Mistral) — Pass the schema in `format` and also describe it in the prompt, as the Ollama docs advise
+- Not every model accepts these settings. Anthropic's migration guide for Claude Opus 5.5 says to omit `temperature`, `top_p` and `top_k`, and Microsoft's Azure OpenAI documentation lists `temperature`, `top_p` and both penalties as unsupported for reasoning models. Check the API reference of your mod
+- Forcing JSON can cost accuracy. In a run on the BFCL function-calling benchmark with gpt-4o, BoundaryML (maker of BAML, which sells an alternative parsing approach) reported 93.63% for free-form output parsing against 91.37% for OpenAI's strict function calling. The authors say they have not re-run 
+- The mechanism: constrained decoding masks tokens that do not fit the current schema position. If a schema says integer and the correct value is `51.7`, the model can only return a whole number: valid JSON, wrong value. Reasoning written inside a JSON string also has to be escaped. If you use one cal
+- A common setup for tasks that need both reasoning and a fixed format: (1) **Stage 1** — Send the task without constraints: \"Analyse this and explain your reasoning.\" (2) **Stage 2** — Pass the Stage 1 text to a small model with a strict schema: \"Extract the key data from this analysis and return 
+- This keeps Stage 1 free and applies the schema only in Stage 2. It adds a second call, and that call can still copy a value wrongly, so compare results on a test set.
+- How Do You Design a Schema a Model Can Fill Correctly?
+- A valid object can still hold wrong values. These design points reduce that risk:
+- **Reasoning before verdict** — place a short `reasoning` field before the label or score
+- **Allow unknown** — let a field be `null` so the model does not have to invent a value
+- **Plain names, short enums** — use clear field names and only the choices your code handles
+- **Check the supported subset** — Claude, for example, does not support recursive schemas or `oneOf`
+- **Validate after parsing** — check refusal and stop reason, then ranges and business rules in code
+- Support differs: some current models and endpoints do not accept stop sequences, so check the API reference of the model you call.
+- JSON is a common choice for production pipelines because it maps directly to API objects, arrays and typed data. Forcing it through constrained decoding can change answer quality, so format selection is an architecture decision.
+- TOON (Token-Oriented Object Notation) is a compact encoding of the JSON data model meant for model input. Its authors advise it for uniform lists of objects, not for deeply nested data. You can encode input as TOON and still request JSON output with a schema.
+- Teams that process personal data in the EU need a lawful basis under Article 6 GDPR and should apply data protection by design (Article 25) when they choose which fields an output schema contains. Article 22 covers decisions based solely on automated processing that have legal or similarly significa
+- To keep inference on your own servers, open-weight models, including Mistral's, can run in vLLM with JSON Schema constraints (the `structured_outputs` field) or in Ollama. Self-hosting controls where data is processed; it does not by itself make a system GDPR compliant.
+- Qwen (Alibaba) and DeepSeek publish open-weight models that can run on local infrastructure; China's Interim Measures for Generative AI (2023) govern services offered to the public there. For self-hosted setups anywhere, including Ollama deployments in Japan, libraries such as Outlines and XGrammar 
+- OpenAI reported under 40% for gpt-4-0613 and 100% for gpt-4o-2024-08-06 with Structured Outputs on its complex-schema eval (August 2024)
+- BoundaryML reported 91.37% for strict function calling vs. 93.63% for free-form parsing (gpt-4o, BFCL), so test constrained output on your own task
+- `frequency_penalty` and `presence_penalty` (-2.0 to 2.0) reduce repetition, but several reasoning models do not accept them
+- Stop sequences end generation at API level; a negative constraint in the prompt is only an instruction the model may miss
+- Where a model accepts temperature: 0.0–0.3 for factual tasks, 0.7–1.0 for creative tasks; values above 1.2 risk incoherent output
+- Constrained decoding can lower accuracy, because the model may only choose tokens that fit the schema.
+- Use stop sequences or a schema at API level where your model supports them.
+- The same value does not behave the same on two models, and some current models reject the parameter.
+- [Structured Output and JSON Mode](/prompt-engineering/structured-output-and-json-mode) — JSON mode compared with schema-constrained output
+- **Use a JSON Schema to enforce structured output when the API offers it (OpenAI, Anthropic, Gemini).** Define field names, types, required fields and enum values. In strict mode, a completed response follows the schema; still check for refusals and cut-off output.
+- It can. BoundaryML, which sells an alternative parsing approach, reported 93.63% accuracy for free-form output parsing against 91.37% for OpenAI's strict function calling on BFCL with gpt-4o, a 2.26-point gap that it has not re-run since. Constrained decoding blocks tokens that would break the schem
+- Constrained decoding checks at each generation step which tokens can still lead to output that matches the schema and masks the rest. A completed response therefore matches the schema; refusals and cut-off responses are the exceptions. OpenAI offers this through `text.format` (Responses API) or `res
+- JSON is the usual choice because it maps to typed API objects and the large providers can constrain it with a schema. Use JSONL for event streams and batch processing, and CSV for systems that expect tables. XML tags are useful to structure a prompt, but are harder to validate as output.
+- Stop sequences are enforced at the API/inference level — the model halts generation the instant the specified string is generated, where the model and endpoint support them. Negative constraints in the prompt body ("Do not include explanations", "No markdown") instruct the model to avoid certain out
+- How do I test prompts that rely on structured outputs?
+- Parse and validate every response against the schema in code. Keep a fixed test set with normal and edge cases, such as empty, very long or off-topic input. Check the stop reason or status for refusals and cut-off output, compare field values with expected answers, and re-run the set whenever the mo
+- Which tools enforce a JSON schema on LLM output?
+- Hosted APIs: OpenAI Structured Outputs, Claude structured outputs and Gemini `response_format`. Self-hosted: vLLM `structured_outputs`, the Ollama `format` parameter and libraries such as Outlines or XGrammar. Pydantic (Python) and Zod (TypeScript) help you define the schema and validate the reply.
+- Does constrained decoding make my pipeline GDPR compliant?
+- No. It only controls the form of the output. If prompts or outputs contain personal data, you still need a lawful basis (Article 6), a processing agreement with a provider acting as processor (Article 28) and safeguards for transfers outside the EU. Self-hosting is one option, not automatic complian
+- Is structured output suitable for small and mid-sized companies?
+- It fits repetitive work such as document processing, ticket sorting or ERP imports, where software reads the result. Start with one schema, validate every reply in code and let a person review results that affect customers, money or legal matters.
+- [OpenAI. Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs) — official guide: `text.format`, `response_format`, strict mode, refusals and incomplete output
+- [OpenAI, 2024. Introducing Structured Outputs in the API](https://openai.com/index/introducing-structured-outputs-in-the-api/) — August 2024 announcement with the complex-schema eval results
+- [Anthropic. Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — `output_config.format`, strict tool use and schema limits
+- [Anthropic. Claude Opus 5.5 migration guide](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide) — removed sampling parameters and prefill
+- [Microsoft Learn. Azure OpenAI reasoning models](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/reasoning) — unsupported parameters for reasoning models
+- [Google. Gemini structured output](https://aistudio.google.com/docs/structured-output) — schema output in the Gemini API
+- [Ollama. Structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — the `format` parameter for local models
+- [vLLM. Structured outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html) — constrained output on self-hosted servers
+- [TOON format](https://github.com/toon-format/toon) — the format definition and when not to use it
+- [Osmosis-Structure-0.6B](https://huggingface.co/osmosis-ai/Osmosis-Structure-0.6B) — model card
+- [BoundaryML, 2025. \"Structured Outputs Create False Confidence\"](https://boundaryml.com/blog/structured-outputs-create-false-confidence) — BFCL comparison by the maker of BAML
+- [Hannecke, 2025. \"Beyond JSON: Picking the Right Format for LLM Pipelines\"](https://www.linkedin.com/pulse/beyond-json-picking-right-format-llm-pipelines-michael-hannecke-ftnye) — format selection for LLM pipelines
+- **Schema-gebundene Ausgabe sorgt dafür, dass eine vollständige, nicht verweigerte Antwort Ihrem JSON Schema folgt. Zur Einführung von Structured Outputs im August 2024 meldete OpenAI in seinem Test mit komplexen Schemata 100 % für gpt-4o-2024-08-06 gegenüber unter 40 % für gpt-4-0613. Verweigerungen
+- LLM-Ausgaben mit Structured Outputs und Constrained Decoding steuern: API-Parameter für OpenAI, Claude, Gemini und Ollama, Grenzen und Prüfungen.
+- LLM-Ausgaben steuern: JSON Schema und Constrained Decoding
+- Ein Prompt allein garantiert kein Format. Schema-gebundene Ausgabe gilt für vollständige Antworten. Parameter, Grenzen und Prüfungen.
+- Structured Outputs binden vollständige Antworten an Ihr Schema. Verweigerungen, Abbrüche und falsche Werte müssen Sie weiter prüfen.
+- Welcher API-Parameter erzwingt ein Schema?
+- Wie entwirft man ein gutes Schema?
+- LLM-Ausgaben mit Structured Outputs und Constrained Decoding steuern: API-Parameter für OpenAI, Claude, Gemini und Ollama, Grenzen und Prüfungen.
+- Prompt-basierte Formatierung weist das Modell in natürlicher Sprache an (\"Return JSON with fields: name, email, score\"). Das klappt oft, aber nichts erzwingt Feldnamen oder Typen, deshalb braucht Ihr Code eine Fehlerbehandlung. Function Calling / Tool Use beschreibt die Struktur formal; ohne Stric
+- Beim zweistufigen Ansatz denkt ein Modell wie Claude Opus 5.5 (Anthropic) oder GPT-6.3 Astra (OpenAI) in Stufe 1 ohne Vorgaben; in Stufe 2 geht der Text an einen zweiten, schema-gebundenen Aufruf. Dafür kommt auch ein kleines Strukturierungsmodell wie Osmosis-Structure-0.6B infrage, das laut Entwick
+- Function Calling ohne Strict Mode
+- Tool-Auswahl; Agenten-Schleifen
+- Constrained Decoding (strict)
+- Schema, wenn Antwort vollständig
+- Möglich; eigene Aufgabe testen
+- Datenextraktion; hohe Volumen
+- Zweistufig (Freitext → gebundener Aufruf)
+- Komplexes Reasoning + festes Format
+- Welcher API-Parameter erzwingt ein Schema?
+- Jeder Anbieter benennt die Einstellung anders. Alle Optionen unten nehmen ein JSON Schema entgegen, mit anbieterspezifischen Grenzen.
+- `text.format` mit `strict: true`
+- Chat Completions nutzt `response_format`
+- `strict: true` gilt für Tool-Eingaben
+- `response_format` mit `schema`
+- `mime_type` auf `application/json` setzen
+- Laut Doku nicht in Ollama Cloud unterstützt
+- `guided_json` wurde in v0.12.0 entfernt
+- Explizite Schema-Anweisungen im Prompt sind der einfachste Einstieg: Sie brauchen keine besondere API-Funktion, werden aber durch nichts erzwungen. Nennen Sie Feldnamen, Typen und erlaubte Werte und verlangen Sie, dass nur das Objekt zurückgegeben wird.
+- Ausgangspunkte zum Testen: Bei Claude Opus 5.5 setzen Sie das Format in XML-Tags, wie es Anthropics Prompting-Leitfäden vorschlagen. Bei GPT-6.3 Astra nutzen Sie nummerierte Formatregeln nahe am Input. Bei Gemini 4 nennen Sie das Schema am Anfang und wiederholen es am Ende langer Prompts. Messen Sie
+- Wie sieht ein guter Structured-Output-Prompt aus (Claude)?
+- Wie sieht ein guter Structured-Output-Prompt aus (GPT)?
+- **Claude Opus 5.5 (Anthropic)** — XML-Tags wie `<output_format>`; für eine Schema-Garantie `output_config.format` nutzen statt vorausgefüllter Antwort (Prefill liefert einen Fehler)
+- **GPT-6.3 Astra (OpenAI)** — Nummerierte Formatregeln; für eine Schema-Garantie `text.format` in der Responses API mit `strict: true`
+- **Gemini 4 (Google DeepMind)** — Kurzes, explizites Schema; zur Durchsetzung ein JSON Schema in `response_format` übergeben
+- **Lokale Modelle über Ollama** (zum Beispiel Llama, Qwen oder Mistral) — Schema in `format` übergeben und zusätzlich im Prompt beschreiben, wie die Ollama-Dokumentation empfiehlt
+- Nicht jedes Modell akzeptiert diese Einstellungen. Anthropics Migrationsleitfaden für Claude Opus 5.5 rät, `temperature`, `top_p` und `top_k` wegzulassen, und die Azure-OpenAI-Dokumentation von Microsoft führt `temperature`, `top_p` und beide Penalties für Reasoning-Modelle als nicht unterstützt. Pr
+- Erzwungenes JSON kann Genauigkeit kosten. In einem Lauf auf dem Function-Calling-Benchmark BFCL mit gpt-4o meldete BoundaryML (Anbieter von BAML, einem alternativen Parsing-Ansatz) 93,63 % für freies Ausgabe-Parsing gegenüber 91,37 % für OpenAIs striktes Function Calling. Die Autoren geben an, die W
+- Der Mechanismus: Constrained Decoding maskiert Tokens, die nicht zur aktuellen Schemaposition passen. Schreibt das Schema Integer vor und der richtige Wert ist `51,7`, kann das Modell nur eine ganze Zahl liefern: gültiges JSON, falscher Wert. Reasoning innerhalb eines JSON-Strings muss zudem escaped
+- Ein gängiger Aufbau für Aufgaben, die Reasoning und ein festes Format brauchen: (1) **Stufe 1** — Aufgabe ohne Einschränkungen senden: \"Analysieren Sie dies und erklären Sie Ihre Überlegungen.\" (2) **Stufe 2** — Den Text aus Stufe 1 an ein kleines Modell mit striktem Schema geben: \"Extrahieren Si
+- So bleibt Stufe 1 frei, und das Schema gilt erst in Stufe 2. Dafür fällt ein zweiter Aufruf an, der Werte auch falsch übernehmen kann. Vergleichen Sie die Ergebnisse deshalb auf einem Testset.
+- Wie entwirft man ein Schema, das ein Modell korrekt füllt?
+- Auch ein gültiges Objekt kann falsche Werte enthalten. Diese Punkte verringern das Risiko:
+- **Begründung vor Urteil** — ein kurzes Feld `reasoning` vor Label oder Bewertung setzen
+- **Unbekannt erlauben** — `null` zulassen, damit das Modell keinen Wert erfinden muss
+- **Klare Namen, kurze Enums** — verständliche Feldnamen und nur Werte, die Ihr Code verarbeitet
+- **Unterstützten Umfang prüfen** — Claude unterstützt zum Beispiel keine rekursiven Schemata und kein `oneOf`
+- **Nach dem Parsen validieren** — Verweigerung und Stop-Grund prüfen, dann Wertebereiche und Fachregeln
+- Die Unterstützung ist unterschiedlich: Manche aktuellen Modelle und Endpunkte akzeptieren keine Stop Sequences. Prüfen Sie die API-Referenz des genutzten Modells.
+- JSON ist eine verbreitete Wahl für produktive Pipelines, weil es direkt auf API-Objekte, Arrays und typisierte Daten abbildet. Wird es per Constrained Decoding erzwungen, kann sich die Antwortqualität ändern; die Formatwahl ist daher eine Architekturentscheidung.
+- TOON (Token-Oriented Object Notation) ist eine kompakte Kodierung des JSON-Datenmodells für die Modelleingabe. Die Autoren empfehlen es für gleichförmige Objektlisten, nicht für tief verschachtelte Daten. Sie können den Input als TOON kodieren und trotzdem JSON mit Schema als Ausgabe verlangen.
+- Wer in der EU personenbezogene Daten verarbeitet, braucht eine Rechtsgrundlage nach Artikel 6 DSGVO und sollte Datenschutz durch Technikgestaltung (Artikel 25) schon bei der Wahl der Schemafelder anwenden. Artikel 22 betrifft ausschließlich automatisierte Entscheidungen mit rechtlicher oder ähnlich 
+- Soll die Inferenz auf eigenen Servern bleiben, laufen Open-Weight-Modelle, auch die von Mistral, in vLLM mit JSON-Schema-Vorgaben (Feld `structured_outputs`) oder in Ollama. Self-Hosting bestimmt, wo Daten verarbeitet werden; allein macht es ein System nicht DSGVO-konform.
+- Qwen (Alibaba) und DeepSeek veröffentlichen Open-Weight-Modelle für den lokalen Betrieb; Chinas Interimsmaßnahmen für generative KI (2023) gelten für dort öffentlich angebotene Dienste. Für selbst gehostete Setups, auch mit Ollama in Japan, bieten Bibliotheken wie Outlines und XGrammar Constrained D
+- OpenAI meldete im Test mit komplexen Schemata unter 40 % für gpt-4-0613 und 100 % für gpt-4o-2024-08-06 mit Structured Outputs (August 2024)
+- BoundaryML meldete 91,37 % für striktes Function Calling gegenüber 93,63 % für freies Parsing (gpt-4o, BFCL): Testen Sie an eigenen Aufgaben
+- `frequency_penalty` und `presence_penalty` (-2,0 bis 2,0) verringern Wiederholungen, mehrere Reasoning-Modelle akzeptieren sie aber nicht
+- Stop Sequences beenden die Generierung auf API-Ebene; eine Verneinung im Prompt ist nur eine Anweisung, die das Modell übergehen kann
+- Sofern das Modell Temperature akzeptiert: 0,0–0,3 für sachliche, 0,7–1,0 für kreative Aufgaben; über 1,2 droht inkohärente Ausgabe
+- Constrained Decoding kann die Genauigkeit senken, weil das Modell nur schemakonforme Tokens wählen darf.
+- Nutzen Sie Stop Sequences oder ein Schema auf API-Ebene, sofern Ihr Modell das unterstützt.
+- Derselbe Wert wirkt bei zwei Modellen nicht gleich, und manche aktuellen Modelle lehnen den Parameter ab.
+- [Structured Output und JSON Mode](/de/prompt-engineering/structured-output-and-json-mode) — JSON Mode im Vergleich zu schema-gebundener Ausgabe
+- **Erzwingen Sie strukturierte Ausgaben mit einem JSON Schema, wenn die API das bietet (OpenAI, Anthropic, Gemini).** Definieren Sie Feldnamen, Typen, Pflichtfelder und Enum-Werte. Im Strict Mode folgt eine vollständige Antwort dem Schema; prüfen Sie dennoch auf Verweigerungen und abgeschnittene Ausg
+- Das kann passieren. BoundaryML, Anbieter eines alternativen Parsing-Ansatzes, meldete auf BFCL mit gpt-4o 93,63 % Genauigkeit für freies Ausgabe-Parsing gegenüber 91,37 % für OpenAIs striktes Function Calling, also 2,26 Punkte Abstand, seither nicht neu gemessen. Constrained Decoding sperrt Tokens, 
+- Constrained Decoding prüft bei jedem Schritt, welche Tokens noch zu einer schemakonformen Ausgabe führen können, und maskiert den Rest. Eine vollständige Antwort passt daher zum Schema; Ausnahmen sind Verweigerungen und abgeschnittene Antworten. OpenAI bietet das über `text.format` (Responses API) o
+- JSON ist die übliche Wahl, weil es auf typisierte API-Objekte abbildet und die großen Anbieter es per Schema erzwingen können. Nutzen Sie JSONL für Event-Streams und Batch-Verarbeitung, CSV für Systeme, die Tabellen erwarten. XML-Tags eignen sich zum Strukturieren eines Prompts, sind als Ausgabe abe
+- Stop Sequences werden auf API-/Inferenzebene durchgesetzt — das Modell stoppt die Generierung in dem Moment, in dem die angegebene Zeichenkette generiert wird, sofern Modell und Endpunkt das unterstützen. Negative Constraints im Prompt-Body ("Keine Erklärungen", "Kein Markdown") weisen das Modell an
+- Wie teste ich Prompts, die auf strukturierte Ausgaben angewiesen sind?
+- Parsen und validieren Sie jede Antwort im Code gegen das Schema. Pflegen Sie ein festes Testset mit normalen Fällen und Randfällen, etwa leere, sehr lange oder themenfremde Eingaben. Prüfen Sie Stop-Grund oder Status auf Verweigerungen und Abbrüche, vergleichen Sie Feldwerte mit erwarteten Antworten
+- Welche Tools erzwingen ein JSON Schema bei LLM-Ausgaben?
+- Gehostete APIs: OpenAI Structured Outputs, Claude Structured Outputs und Gemini `response_format`. Selbst gehostet: vLLM `structured_outputs`, der Parameter `format` in Ollama sowie Bibliotheken wie Outlines oder XGrammar. Pydantic (Python) und Zod (TypeScript) helfen beim Definieren des Schemas und
+- Ja, sobald Prompts oder Ausgaben personenbezogene Daten enthalten. Constrained Decoding steuert nur die Form der Ausgabe und ändert daran nichts. Sie brauchen eine Rechtsgrundlage (Artikel 6), einen Auftragsverarbeitungsvertrag, wenn ein Anbieter als Auftragsverarbeiter tätig ist (Artikel 28), und G
+- Sie passt zu wiederkehrenden Aufgaben wie Dokumentenverarbeitung, Ticket-Sortierung oder ERP-Importen, bei denen Software das Ergebnis liest. Beginnen Sie mit einem Schema, validieren Sie jede Antwort im Code und lassen Sie Menschen Ergebnisse prüfen, die Kunden, Geld oder Rechtsfragen betreffen.
+- [OpenAI. Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs) — offizieller Leitfaden: `text.format`, `response_format`, Strict Mode, Verweigerungen und unvollständige Ausgaben
+- [OpenAI, 2024. Introducing Structured Outputs in the API](https://openai.com/index/introducing-structured-outputs-in-the-api/) — Ankündigung vom August 2024 mit den Ergebnissen zu komplexen Schemata
+- [Anthropic. Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — `output_config.format`, Strict Tool Use und Schema-Grenzen
+- [Anthropic. Claude Opus 5.5 migration guide](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide) — entfernte Sampling-Parameter und Prefill
+- [Microsoft Learn. Azure OpenAI reasoning models](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/reasoning) — nicht unterstützte Parameter bei Reasoning-Modellen
+- [Google. Gemini structured output](https://aistudio.google.com/docs/structured-output) — Schema-Ausgabe in der Gemini API
+- [Ollama. Structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — der Parameter `format` für lokale Modelle
+- [vLLM. Structured outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html) — gebundene Ausgabe auf selbst gehosteten Servern
+- [TOON format](https://github.com/toon-format/toon) — Formatdefinition und Grenzen
+- [Osmosis-Structure-0.6B](https://huggingface.co/osmosis-ai/Osmosis-Structure-0.6B) — Modellkarte
+- [BoundaryML, 2025. \"Structured Outputs Create False Confidence\"](https://boundaryml.com/blog/structured-outputs-create-false-confidence) — BFCL-Vergleich des BAML-Anbieters
+- [Hannecke, 2025. \"Beyond JSON: Picking the Right Format for LLM Pipelines\"](https://www.linkedin.com/pulse/beyond-json-picking-right-format-llm-pipelines-michael-hannecke-ftnye) — Formatwahl für LLM-Pipelines
+- **La salida restringida por schema hace que una respuesta completa, no rechazada, siga tu JSON Schema. Al presentar Structured Outputs en agosto de 2024, OpenAI informó un 100 % en su evaluación de schemas complejos para gpt-4o-2024-08-06, frente a menos del 40 % para gpt-4-0613. Aún puede haber rec
+- Controla la salida de un LLM con structured outputs y constrained decoding: parámetros de OpenAI, Claude, Gemini y Ollama, límites y comprobaciones.
+- Controla la salida de un LLM: JSON Schema y constrained decoding
+- Un prompt no garantiza un formato. La salida restringida por schema cubre respuestas completas. Parámetros, límites y comprobaciones.
+- Structured outputs hace que las respuestas completas sigan tu schema. Rechazos, cortes y valores erróneos aún requieren controles.
+- ¿Qué parámetro de la API impone un schema?
+- ¿Cómo diseñar un buen schema?
+- Controla la salida de un LLM con structured outputs y constrained decoding: parámetros de OpenAI, Claude, Gemini y Ollama, límites y comprobaciones.
+- El formato basado en prompts instruye al modelo en lenguaje natural (\"Return JSON with fields: name, email, score\"). Suele funcionar, pero nada impone nombres ni tipos de campo, así que tu código necesita gestionar errores. Function calling / tool use describe la estructura formalmente; sin modo e
+- El enfoque en dos etapas deja que un modelo como Claude Opus 5.5 (Anthropic) o GPT-6.3 Astra (OpenAI) razone sin restricciones en la etapa 1 y pasa el texto a una segunda llamada restringida en la etapa 2. Esa llamada puede ir a un modelo pequeño como Osmosis-Structure-0.6B, que según su desarrollad
+- Basado en prompt (\"return JSON\")
+- Function calling sin modo estricto
+- Selección de herramientas; agentes
+- Constrained decoding (strict)
+- Schema, si la respuesta se completa
+- Posible; pruébalo en tu tarea
+- Extracción de datos; alto volumen
+- Dos etapas (libre → llamada restringida)
+- Etapa 1 sin restricciones
+- Razonamiento complejo + formato fijo
+- ¿Qué parámetro de la API impone un schema?
+- Cada proveedor nombra el ajuste de forma distinta. Todas las opciones siguientes aceptan un JSON Schema, con límites propios.
+- `text.format` con `strict: true`
+- Chat Completions usa `response_format`
+- `strict: true` cubre entradas de herramientas
+- `response_format` con `schema`
+- `mime_type` en `application/json`
+- Según la doc, Ollama Cloud no lo admite
+- `guided_json` se eliminó en v0.12.0
+- Las instrucciones explícitas de schema en el prompt son el punto de partida más simple: no requieren ninguna función especial de la API, pero nada las impone. Indica nombres de campo, tipos y valores permitidos, y pide que solo se devuelva el objeto.
+- Puntos de partida para probar: con Claude Opus 5.5, pon el formato entre etiquetas XML, como sugieren las guías de Anthropic. Con GPT-6.3 Astra, usa reglas de formato numeradas junto a la entrada. Con Gemini 4, indica el schema al principio y repítelo al final de un prompt largo. Mide cada variante 
+- ¿Cómo es un buen prompt de salida estructurada (Claude)?
+- ¿Cómo es un buen prompt de salida estructurada (GPT)?
+- **Claude Opus 5.5 (Anthropic)** — Etiquetas XML como `<output_format>`; para garantizar el schema usa `output_config.format`, no una respuesta precargada (el prefill devuelve error)
+- **GPT-6.3 Astra (OpenAI)** — Reglas numeradas; para garantizar el schema usa `text.format` en la Responses API con `strict: true`
+- **Gemini 4 (Google DeepMind)** — Schema breve y explícito; para imponerlo, pasa un JSON Schema en `response_format`
+- **Modelos locales con Ollama** (por ejemplo Llama, Qwen o Mistral) — Pasa el schema en `format` y descríbelo también en el prompt, como aconseja la documentación de Ollama
+- No todos los modelos aceptan estos ajustes. La guía de migración de Anthropic para Claude Opus 5.5 indica omitir `temperature`, `top_p` y `top_k`, y la documentación de Azure OpenAI de Microsoft marca `temperature`, `top_p` y ambas penalizaciones como no admitidas en los modelos de razonamiento. Rev
+- Forzar JSON puede costar precisión. En una ejecución del benchmark de function calling BFCL con gpt-4o, BoundaryML (creador de BAML, que ofrece un método de parsing alternativo) informó un 93,63 % con parsing libre frente a un 91,37 % con el function calling estricto de OpenAI. Los autores señalan q
+- El mecanismo: el constrained decoding bloquea los tokens que no encajan en la posición actual del schema. Si el schema exige un entero y el valor correcto es `51,7`, el modelo solo puede devolver un número entero: JSON válido, valor erróneo. Además, el razonamiento dentro de una cadena JSON debe esc
+- Una configuración habitual cuando se necesita razonamiento y formato fijo: (1) **Etapa 1** — Envía la tarea sin restricciones: \"Analiza esto y explica tu razonamiento.\" (2) **Etapa 2** — Pasa el texto a un modelo pequeño con schema estricto: \"Extrae los datos clave de este análisis y devuélvelos 
+- Así la etapa 1 queda libre y el schema se aplica solo en la etapa 2. Añade una segunda llamada, que también puede copiar mal un valor, así que compara los resultados con un conjunto de pruebas.
+- ¿Cómo diseñar un schema que el modelo rellene bien?
+- Un objeto válido puede contener valores erróneos. Estas pautas reducen el riesgo:
+- **Razonar antes del veredicto** — pon un campo breve `reasoning` antes de la etiqueta o puntuación
+- **Permite desconocido** — admite `null` para que el modelo no tenga que inventar
+- **Nombres claros, enums cortos** — solo las opciones que tu código gestiona
+- **Revisa el subconjunto admitido** — Claude, por ejemplo, no admite schemas recursivos ni `oneOf`
+- **Valida después de analizar** — comprueba rechazo y motivo de parada, luego rangos y reglas de negocio
+- El soporte varía: algunos modelos y endpoints actuales no aceptan stop sequences, así que revisa la referencia de API del modelo que uses.
+- JSON es una opción habitual en producción porque se corresponde directamente con objetos de API, arrays y datos tipados. Forzarlo con constrained decoding puede cambiar la calidad de la respuesta, por lo que elegir el formato es una decisión de arquitectura.
+- TOON (Token-Oriented Object Notation) es una codificación compacta del modelo de datos JSON pensada para la entrada del modelo. Sus autores la recomiendan para listas uniformes de objetos, no para datos muy anidados. Puedes codificar la entrada en TOON y seguir pidiendo salida JSON con schema.
+- Los equipos que tratan datos personales en la UE necesitan una base jurídica según el artículo 6 del RGPD y deben aplicar la protección de datos desde el diseño (artículo 25) al elegir los campos del schema. El artículo 22 se refiere a decisiones basadas únicamente en tratamiento automatizado con ef
+- Para mantener la inferencia en tus servidores, los modelos de pesos abiertos, incluidos los de Mistral, pueden ejecutarse en vLLM con restricciones de JSON Schema (campo `structured_outputs`) o en Ollama. El autoalojamiento controla dónde se procesan los datos; por sí solo no hace que un sistema cum
+- Qwen (Alibaba) y DeepSeek publican modelos de pesos abiertos que pueden ejecutarse en infraestructura local; las medidas provisionales de China sobre IA generativa (2023) rigen los servicios ofrecidos allí al público. En despliegues autoalojados, también con Ollama en Japón, bibliotecas como Outline
+- OpenAI informó menos del 40 % para gpt-4-0613 y 100 % para gpt-4o-2024-08-06 con Structured Outputs en schemas complejos (agosto de 2024)
+- BoundaryML informó 91,37 % con function calling estricto frente a 93,63 % con parsing libre (gpt-4o, BFCL): pruébalo en tu propia tarea
+- `frequency_penalty` y `presence_penalty` (-2,0 a 2,0) reducen repeticiones, pero varios modelos de razonamiento no las aceptan
+- Las stop sequences detienen la generación en la API; una restricción negativa en el prompt es solo una instrucción que puede fallar
+- Si el modelo acepta temperature: 0,0–0,3 para tareas factuales y 0,7–1,0 para creativas; por encima de 1,2 hay riesgo de incoherencia
+- El constrained decoding puede reducir la precisión porque el modelo solo puede elegir tokens que encajan en el schema.
+- Usa stop sequences o un schema en la API cuando tu modelo los admita.
+- El mismo valor no se comporta igual en dos modelos, y algunos modelos actuales rechazan el parámetro.
+- [Structured output y JSON Mode](/es/prompt-engineering/structured-output-and-json-mode) — JSON mode frente a la salida restringida por schema
+- **Usa un JSON Schema para imponer salida estructurada cuando la API lo ofrezca (OpenAI, Anthropic, Gemini).** Define nombres, tipos, campos obligatorios y valores enum. En modo estricto, una respuesta completa sigue el schema; aun así, comprueba rechazos y salidas cortadas.
+- Puede ocurrir. BoundaryML, que ofrece un método de parsing alternativo, informó en BFCL con gpt-4o un 93,63 % de precisión con parsing libre frente a un 91,37 % con el function calling estricto de OpenAI, 2,26 puntos de diferencia que no ha vuelto a medir. El constrained decoding bloquea tokens que 
+- El constrained decoding comprueba en cada paso qué tokens aún pueden llevar a una salida válida y bloquea el resto. Por eso una respuesta completa cumple el schema; las excepciones son rechazos y respuestas cortadas. OpenAI lo ofrece mediante `text.format` (Responses API) o `response_format` (Chat C
+- JSON es la elección habitual porque se corresponde con objetos tipados de API y los grandes proveedores pueden restringirlo con un schema. Usa JSONL para flujos de eventos y lotes, y CSV para sistemas que esperan tablas. Las etiquetas XML sirven para estructurar un prompt, pero cuesta más validarlas
+- Las stop sequences se aplican a nivel de API — el modelo se detiene en el instante en que aparece la cadena especificada, cuando el modelo y el endpoint las admiten. Las constraints negativas en el cuerpo del prompt no son vinculantes — el modelo puede violarlas. Usa ambas: stop sequences para termi
+- ¿Cómo pruebo prompts que dependen de salidas estructuradas?
+- Analiza y valida cada respuesta contra el schema en el código. Mantén un conjunto fijo de pruebas con casos normales y límite, como entradas vacías, muy largas o fuera de tema. Revisa el motivo de parada o el estado para detectar rechazos y cortes, compara los valores con los esperados y repite las 
+- ¿Qué herramientas imponen un JSON Schema a la salida de un LLM?
+- APIs alojadas: OpenAI Structured Outputs, structured outputs de Claude y `response_format` de Gemini. Autoalojado: `structured_outputs` de vLLM, el parámetro `format` de Ollama y bibliotecas como Outlines o XGrammar. Pydantic (Python) y Zod (TypeScript) ayudan a definir el schema y validar la respue
+- ¿El constrained decoding hace que mi pipeline cumpla el RGPD?
+- No. Solo controla la forma de la salida. Si hay datos personales, sigues necesitando una base jurídica (artículo 6), un contrato de encargo con el proveedor que actúe como encargado (artículo 28) y garantías para transferencias fuera de la UE. El autoalojamiento es una opción, no un cumplimiento aut
+- ¿Es útil la salida estructurada para pymes?
+- Encaja en trabajos repetitivos como procesar documentos, clasificar tickets o importar datos al ERP, donde un programa lee el resultado. Empieza con un schema, valida cada respuesta en el código y deja que una persona revise lo que afecte a clientes, dinero o asuntos legales.
+- [OpenAI. Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs) — guía oficial: `text.format`, `response_format`, modo estricto, rechazos y salidas incompletas
+- [OpenAI, 2024. Introducing Structured Outputs in the API](https://openai.com/index/introducing-structured-outputs-in-the-api/) — anuncio de agosto de 2024 con los resultados en schemas complejos
+- [Anthropic. Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — `output_config.format`, strict tool use y límites del schema
+- [Anthropic. Claude Opus 5.5 migration guide](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide) — parámetros de muestreo y prefill eliminados
+- [Microsoft Learn. Azure OpenAI reasoning models](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/reasoning) — parámetros no admitidos en modelos de razonamiento
+- [Google. Gemini structured output](https://aistudio.google.com/docs/structured-output) — salida con schema en la API de Gemini
+- [Ollama. Structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — el parámetro `format` para modelos locales
+- [vLLM. Structured outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html) — salida restringida en servidores propios
+- [TOON format](https://github.com/toon-format/toon) — definición del formato y cuándo no usarlo
+- [Osmosis-Structure-0.6B](https://huggingface.co/osmosis-ai/Osmosis-Structure-0.6B) — ficha del modelo
+- [BoundaryML, 2025. \"Structured Outputs Create False Confidence\"](https://boundaryml.com/blog/structured-outputs-create-false-confidence) — comparación en BFCL del creador de BAML
+- [Hannecke, 2025. \"Beyond JSON: Picking the Right Format for LLM Pipelines\"](https://www.linkedin.com/pulse/beyond-json-picking-right-format-llm-pipelines-michael-hannecke-ftnye) — elección de formato en pipelines LLM
+- **المخرجات المقيّدة بمخطط تجعل الإجابة المكتملة غير المرفوضة تتبع JSON Schema الخاص بك. عند إطلاق Structured Outputs في أغسطس 2024 أفادت OpenAI بأن gpt-4o-2024-08-06 حقق 100% في تقييمها للمخططات المعقدة، مقابل أقل من 40% لنموذج gpt-4-0613. قد يحدث الرفض أو قطع الإجابة أو ورود قيم خاطئة، لذا يجب على 
+- تحكّم في مخرجات LLM عبر structured outputs والفك المقيّد: معاملات API في OpenAI وClaude وGemini وOllama، والحدود وما يجب التحقق منه.
+- التحكم في مخرجات LLM: JSON Schema والفك المقيّد
+- الموجّه وحده لا يضمن التنسيق. القيد بالمخطط يشمل الإجابات المكتملة. المعاملات والحدود وخطوات التحقق.
+- تجعل structured outputs الإجابات المكتملة تتبع مخططك. يبقى التحقق من الرفض والقطع والقيم الخاطئة ضرورياً.
+- ما معامل API الذي يفرض المخطط؟
+- تحكّم في مخرجات LLM عبر structured outputs والفك المقيّد: معاملات API في OpenAI وClaude وGemini وOllama، والحدود وما يجب التحقق منه.
+- التنسيق عبر الموجّه يوجّه النموذج بلغة طبيعية (\"Return JSON with fields: name, email, score\"). ينجح غالباً، لكن لا شيء يفرض أسماء الحقول أو أنواعها، لذا تحتاج الشيفرة إلى معالجة الأخطاء. يصف Function calling / Tool use البنية رسمياً؛ ومن دون الوضع الصارم يبقى المخطط توجيهاً قوياً. يحجب الفك المقيّ
+- يترك أسلوب المرحلتين نموذجاً مثل Claude Opus 5.5 من Anthropic أو GPT-6.3 Astra من OpenAI يستدل بلا قيود في المرحلة 1، ثم يمرر النص إلى استدعاء ثانٍ مقيّد في المرحلة 2. ويمكن أن يستخدم هذا الاستدعاء نموذجاً صغيراً مثل Osmosis-Structure-0.6B، الذي يقول مطوّره إنه دُرّب على نحو 500,000 مثال.
+- عبر الموجّه (\"return JSON\")
+- النماذج الأولية والمسارات البسيطة
+- Function calling دون الوضع الصارم
+- اختيار الأدوات وحلقات الوكلاء
+- وفق المخطط إذا اكتملت الإجابة
+- استخراج البيانات والأحجام الكبيرة
+- مرحلتان (حر ثم استدعاء مقيّد)
+- استدلال معقد مع تنسيق ثابت
+- ما معامل API الذي يفرض المخطط؟
+- يسمّي كل مزود الإعداد باسم مختلف. تقبل الخيارات أدناه جميعها JSON Schema مع حدود خاصة بكل مزود.
+- `text.format` مع `strict: true`
+- تستخدم Chat Completions `response_format`
+- `strict: true` لمُدخلات الأدوات
+- `response_format` مع `schema`
+- اضبط `mime_type` على `application/json`
+- تقول الوثائق إن Ollama Cloud لا يدعمه
+- أُزيل `guided_json` في v0.12.0
+- كتابة المخطط صراحةً في الموجّه هي أبسط نقطة بداية: لا تتطلب ميزة خاصة في API، لكن لا شيء يفرضها. اذكر أسماء الحقول وأنواعها والقيم المسموحة، واطلب إرجاع الكائن فقط.
+- نقاط بداية للاختبار: مع Claude Opus 5.5 ضع التنسيق داخل وسوم XML كما تقترح أدلة Anthropic. ومع GPT-6.3 Astra استخدم قواعد تنسيق مرقّمة قرب المُدخل. ومع Gemini 4 اذكر المخطط في البداية وكرره في نهاية الموجّه الطويل. قِس كل صيغة على مُدخلاتك.
+- كيف يبدو موجّه مخرجات منظّمة جيد (Claude)؟
+- كيف يبدو موجّه مخرجات منظّمة جيد (GPT)؟
+- **Claude Opus 5.5 (Anthropic)** — وسوم XML مثل `<output_format>`؛ لضمان المخطط استخدم `output_config.format` لا التعبئة المسبقة للرد (فهي تُرجع خطأ)
+- **GPT-6.3 Astra (OpenAI)** — قواعد تنسيق مرقّمة؛ لضمان المخطط استخدم `text.format` في Responses API مع `strict: true`
+- **Gemini 4 (Google DeepMind)** — مخطط قصير وصريح؛ لفرضه مرّر JSON Schema في `response_format`
+- **النماذج المحلية عبر Ollama** (مثل Llama أو Qwen أو Mistral) — مرّر المخطط في `format` وصِفه أيضاً في الموجّه كما توصي وثائق Ollama
+- لا تقبل كل النماذج هذه الإعدادات. يطلب دليل الترحيل من Anthropic لنموذج Claude Opus 5.5 حذف `temperature` و`top_p` و`top_k`، وتُدرج وثائق Azure OpenAI من Microsoft المعاملات `temperature` و`top_p` والعقوبتين على أنها غير مدعومة في نماذج الاستدلال. راجع مرجع API لنموذجك قبل الاعتماد على الجدول أدناه.
+- قد يكلّف فرض JSON شيئاً من الدقة. في تشغيل لمعيار BFCL الخاص باستدعاء الدوال باستخدام gpt-4o، أفادت BoundaryML (مطوّرة BAML التي تقدم أسلوب تحليل بديلاً) بنسبة 93.63% للتحليل الحر مقابل 91.37% للاستدعاء الصارم للدوال من OpenAI. ويقول المؤلفون إنهم لم يعيدوا القياس.
+- الآلية: يحجب الفك المقيّد الرموز التي لا تناسب الموضع الحالي في المخطط. إذا اشترط المخطط عدداً صحيحاً وكانت القيمة الصحيحة `51.7`، فلن يستطيع النموذج إلا إرجاع عدد صحيح: JSON صالح وقيمة خاطئة. كما يجب تهريب نص الاستدلال المكتوب داخل سلسلة JSON. عند استخدام استدعاء واحد ضع حقل الاستدلال قبل حقل الإجا
+- إعداد شائع عند الحاجة إلى استدلال وتنسيق ثابت معاً: (1) **المرحلة 1** — أرسل المهمة بلا قيود: \"حلّل هذا واشرح استدلالك.\" (2) **المرحلة 2** — مرّر النص إلى نموذج صغير بمخطط صارم: \"استخرج البيانات الأساسية من هذا التحليل وأعدها وفق JSON Schema هذا.\"
+- هكذا تبقى المرحلة 1 حرة ولا يُطبّق المخطط إلا في المرحلة 2. يضيف ذلك استدعاءً ثانياً قد ينقل قيمة بشكل خاطئ، لذا قارن النتائج على مجموعة اختبار.
+- كيف تصمم مخططاً يملؤه النموذج بشكل صحيح؟
+- قد يحمل الكائن الصالح قيماً خاطئة. تقلل هذه النقاط الخطر:
+- **التعليل قبل الحكم** — ضع حقل `reasoning` قصيراً قبل التصنيف أو الدرجة
+- **اسمح بالمجهول** — اقبل `null` كي لا يختلق النموذج قيمة
+- **أسماء واضحة وقيم enum قليلة** — الخيارات التي تعالجها شيفرتك فقط
+- **تحقق من المدعوم** — لا يدعم Claude مثلاً المخططات التكرارية ولا `oneOf`
+- **تحقق بعد التحليل** — افحص الرفض وسبب التوقف ثم النطاقات وقواعد العمل
+- يختلف الدعم: بعض النماذج والواجهات الحالية لا تقبل تسلسلات التوقف، لذا راجع مرجع API للنموذج الذي تستخدمه.
+- JSON خيار شائع في مسارات الإنتاج لأنه يقابل مباشرة كائنات API والمصفوفات والبيانات ذات الأنواع. وقد يغيّر فرضه بالفك المقيّد جودة الإجابة، ولذلك فإن اختيار التنسيق قرار معماري.
+- TOON (Token-Oriented Object Notation) ترميز مضغوط لنموذج بيانات JSON مخصص لمُدخلات النموذج. يوصي مؤلفوه به لقوائم الكائنات المتجانسة لا للبيانات شديدة التداخل. يمكنك ترميز المُدخل بصيغة TOON وطلب مخرجات JSON وفق مخطط.
+- تحتاج الفرق التي تعالج بيانات شخصية في الاتحاد الأوروبي إلى أساس قانوني وفق المادة 6 من GDPR، وينبغي أن تطبّق حماية البيانات منذ التصميم (المادة 25) عند اختيار حقول المخطط. وتتناول المادة 22 القرارات المبنية على المعالجة الآلية وحدها ولها آثار قانونية أو مشابهة جسيمة، وهذا مهم إذا غذّت المخرجات المن
+- لإبقاء الاستدلال على خوادمك يمكن تشغيل النماذج مفتوحة الأوزان، ومنها نماذج Mistral، في vLLM مع قيود JSON Schema (الحقل `structured_outputs`) أو في Ollama. تحدد الاستضافة الذاتية مكان معالجة البيانات، لكنها وحدها لا تجعل النظام متوافقاً مع GDPR.
+- تنشر Qwen (Alibaba) وDeepSeek نماذج مفتوحة الأوزان يمكن تشغيلها محلياً؛ وتنظّم التدابير المؤقتة الصينية للذكاء الاصطناعي التوليدي (2023) الخدمات المقدمة للجمهور هناك. وفي البيئات المستضافة ذاتياً، ومنها تشغيل Ollama في اليابان، توفر مكتبات مثل Outlines وXGrammar الفك المقيّد. هذا القسم معلومات عامة 
+- أفادت OpenAI بأقل من 40% لنموذج gpt-4-0613 و100% لنموذج gpt-4o-2024-08-06 مع Structured Outputs في المخططات المعقدة (أغسطس 2024)
+- أفادت BoundaryML بنسبة 91.37% للاستدعاء الصارم مقابل 93.63% للتحليل الحر (gpt-4o، BFCL)، فاختبر على مهمتك
+- يقلل `frequency_penalty` و`presence_penalty` (من -2.0 إلى 2.0) التكرار، لكن بعض نماذج الاستدلال لا تقبلهما
+- تنهي تسلسلات التوقف التوليد على مستوى API؛ أما القيد السلبي في الموجّه فمجرد تعليمات قد يغفلها النموذج
+- عندما يقبل النموذج temperature: من 0.0 إلى 0.3 للمهام الواقعية ومن 0.7 إلى 1.0 للإبداعية؛ وفوق 1.2 خطر عدم الترابط
+- قد يخفض الفك المقيّد الدقة لأن النموذج لا يختار إلا الرموز المطابقة للمخطط.
+- استخدم تسلسلات التوقف أو المخطط على مستوى API عندما يدعمها نموذجك.
+- القيمة نفسها لا تعطي السلوك نفسه في نموذجين، وبعض النماذج الحالية ترفض هذا المعامل.
+- [المخرجات المنظمة وJSON Mode](/ar/prompt-engineering/structured-output-and-json-mode) — مقارنة JSON mode بالمخرجات المقيّدة بمخطط
+- **استخدم JSON Schema لفرض المخرجات المنظمة عندما توفره الواجهة (OpenAI وAnthropic وGemini).** حدّد أسماء الحقول وأنواعها والحقول المطلوبة وقيم enum. في الوضع الصارم تتبع الإجابة المكتملة المخطط، لكن تحقق من الرفض والقطع.
+- قد يحدث ذلك. أفادت BoundaryML، التي تقدم أسلوب تحليل بديلاً، في معيار BFCL مع gpt-4o بدقة 93.63% للتحليل الحر مقابل 91.37% للاستدعاء الصارم من OpenAI، بفارق 2.26 نقطة لم يُعد قياسه. يحجب الفك المقيّد الرموز المخالفة للمخطط حتى لو كان رمز آخر سيعطي إجابة أفضل. للمهام كثيفة الاستدلال اختبر أسلوب المرح
+- يتحقق الفك المقيّد في كل خطوة من الرموز التي لا تزال تؤدي إلى مخرج مطابق للمخطط ويحجب البقية. لذا تطابق الإجابة المكتملة المخطط، باستثناء الرفض والقطع. توفر OpenAI ذلك عبر `text.format` (Responses API) أو `response_format` (Chat Completions) مع `strict: true`. ويوفر Claude `output_config.format` للر
+- JSON هو الخيار المعتاد لأنه يقابل كائنات API ذات الأنواع ويمكن للمزودين الكبار تقييده بمخطط. استخدم JSONL لتدفقات الأحداث والمعالجة الدفعية، وCSV للأنظمة التي تتوقع جداول. وسوم XML مفيدة لتنظيم الموجّه لكن التحقق منها كمخرجات أصعب.
+- تسلسلات التوقف تُطبَّق على مستوى API — يتوقف النموذج فورًا حين تظهر السلسلة المحددة، عندما يدعمها النموذج والواجهة. القيود السلبية في نص الموجّه ليست ملزِمة — قد ينتهكها النموذج. استخدم كليهما: تسلسلات التوقف للإنهاء البنيوي، القيود السلبية لتشكيل المحتوى.
+- كيف أختبر الموجّهات التي تعتمد على مخرجات منظمة؟
+- حلّل كل إجابة في الشيفرة وتحقق منها وفق المخطط. احتفظ بمجموعة اختبار ثابتة تشمل الحالات العادية والحدّية، مثل المُدخل الفارغ أو الطويل جداً أو الخارج عن الموضوع. افحص سبب التوقف أو الحالة لرصد الرفض والقطع، وقارن القيم بالمتوقعة، وأعد الاختبار عند تغيير النموذج أو الموجّه أو المخطط.
+- ما الأدوات التي تفرض JSON Schema على مخرجات LLM؟
+- واجهات مستضافة: OpenAI Structured Outputs والمخرجات المنظمة في Claude و`response_format` في Gemini. استضافة ذاتية: `structured_outputs` في vLLM ومعامل `format` في Ollama ومكتبات مثل Outlines أو XGrammar. تساعد Pydantic (Python) وZod (TypeScript) في تعريف المخطط والتحقق من الرد.
+- هل يجعل الفك المقيّد مساري متوافقاً مع GDPR؟
+- لا. فهو يتحكم في شكل المخرجات فقط. إذا تضمنت البيانات معلومات شخصية فما زلت بحاجة إلى أساس قانوني (المادة 6)، وعقد مع المزود بصفته معالجاً (المادة 28)، وضمانات للنقل خارج الاتحاد الأوروبي. الاستضافة الذاتية خيار وليست امتثالاً تلقائياً. هذا ليس استشارة قانونية.
+- هل تناسب المخرجات المنظمة الشركات الصغيرة والمتوسطة؟
+- تناسب الأعمال المتكررة مثل معالجة المستندات وفرز التذاكر واستيراد البيانات إلى ERP حيث يقرأ برنامج النتيجة. ابدأ بمخطط واحد، وتحقق من كل رد في الشيفرة، ودع شخصاً يراجع ما يمس العملاء أو المال أو المسائل القانونية.
+- [OpenAI. Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs) — الدليل الرسمي: `text.format` و`response_format` والوضع الصارم والرفض والمخرجات الناقصة
+- [OpenAI, 2024. Introducing Structured Outputs in the API](https://openai.com/index/introducing-structured-outputs-in-the-api/) — إعلان أغسطس 2024 مع نتائج المخططات المعقدة
+- [Anthropic. Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — `output_config.format` وstrict tool use وحدود المخطط
+- [Anthropic. Claude Opus 5.5 migration guide](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide) — معاملات أخذ العينات والتعبئة المسبقة المزالة
+- [Microsoft Learn. Azure OpenAI reasoning models](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/reasoning) — المعاملات غير المدعومة في نماذج الاستدلال
+- [Google. Gemini structured output](https://aistudio.google.com/docs/structured-output) — المخرجات وفق مخطط في Gemini API
+- [Ollama. Structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — معامل `format` للنماذج المحلية
+- [vLLM. Structured outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html) — المخرجات المقيّدة على الخوادم الذاتية
+- [TOON format](https://github.com/toon-format/toon) — تعريف الصيغة ومتى لا تُستخدم
+- [Osmosis-Structure-0.6B](https://huggingface.co/osmosis-ai/Osmosis-Structure-0.6B) — بطاقة النموذج
+- [BoundaryML, 2025. \"Structured Outputs Create False Confidence\"](https://boundaryml.com/blog/structured-outputs-create-false-confidence) — مقارنة BFCL من مطوّر BAML
+- [Hannecke, 2025. \"Beyond JSON: Picking the Right Format for LLM Pipelines\"](https://www.linkedin.com/pulse/beyond-json-picking-right-format-llm-pipelines-michael-hannecke-ftnye) — اختيار التنسيق في مسارات LLM
+- **A saída restrita por schema faz uma resposta completa, não recusada, seguir o seu JSON Schema. Ao lançar o Structured Outputs em agosto de 2024, a OpenAI informou 100% em sua avaliação de schemas complexos para o gpt-4o-2024-08-06, contra menos de 40% para o gpt-4-0613. Recusas, respostas cortadas
+- Controle a saída de um LLM com structured outputs e constrained decoding: parâmetros de OpenAI, Claude, Gemini e Ollama, limites e verificações.
+- Controle a saída de um LLM: JSON Schema e constrained decoding
+- Só o prompt não garante formato. A saída restrita por schema vale para respostas completas. Parâmetros, limites e verificações.
+- Structured outputs faz respostas completas seguirem seu schema. Recusas, cortes e valores errados ainda precisam de checagem.
+- Qual parâmetro da API impõe um schema?
+- Como criar um bom schema?
+- Controle a saída de um LLM com structured outputs e constrained decoding: parâmetros de OpenAI, Claude, Gemini e Ollama, limites e verificações.
+- A formatação por prompt instrui o modelo em linguagem natural (\"Return JSON with fields: name, email, score\"). Muitas vezes funciona, mas nada impõe nomes nem tipos de campo, então seu código precisa tratar erros. Function calling / tool use descreve a estrutura formalmente; sem modo estrito, o sc
+- A abordagem em duas etapas deixa um modelo como o Claude Opus 5.5 (Anthropic) ou o GPT-6.3 Astra (OpenAI) raciocinar sem restrições na etapa 1 e passa o texto para uma segunda chamada restrita na etapa 2. Essa chamada pode usar um modelo pequeno como o Osmosis-Structure-0.6B, que segundo o desenvolv
+- Por prompt (\"return JSON\")
+- Function calling sem modo estrito
+- Escolha de ferramentas; agentes
+- Constrained decoding (strict)
+- Schema, se a resposta se completar
+- Possível; teste na sua tarefa
+- Extração de dados; alto volume
+- Duas etapas (livre → chamada restrita)
+- Raciocínio complexo + formato fixo
+- Qual parâmetro da API impõe um schema?
+- Cada provedor dá um nome diferente ao ajuste. Todas as opções abaixo aceitam um JSON Schema, com limites próprios.
+- `text.format` com `strict: true`
+- Chat Completions usa `response_format`
+- `strict: true` cobre entradas de ferramentas
+- `response_format` com `schema`
+- `mime_type` em `application/json`
+- Segundo a doc, o Ollama Cloud não suporta
+- `guided_json` foi removido na v0.12.0
+- Instruções explícitas de schema no prompt são o ponto de partida mais simples: não exigem recurso especial da API, mas nada as impõe. Informe nomes de campo, tipos e valores permitidos e peça que apenas o objeto seja retornado.
+- Pontos de partida para testar: no Claude Opus 5.5, coloque o formato entre tags XML, como sugerem os guias da Anthropic. No GPT-6.3 Astra, use regras numeradas perto da entrada. No Gemini 4, declare o schema no início e repita no fim de um prompt longo. Meça cada variante com suas próprias entradas.
+- Como é um bom prompt de saída estruturada (Claude)?
+- Como é um bom prompt de saída estruturada (GPT)?
+- **Claude Opus 5.5 (Anthropic)** — Tags XML como `<output_format>`; para garantir o schema, use `output_config.format`, não uma resposta pré-preenchida (o prefill retorna erro)
+- **GPT-6.3 Astra (OpenAI)** — Regras numeradas; para garantir o schema, use `text.format` na Responses API com `strict: true`
+- **Gemini 4 (Google DeepMind)** — Schema curto e explícito; para impô-lo, passe um JSON Schema em `response_format`
+- **Modelos locais via Ollama** (por exemplo Llama, Qwen ou Mistral) — Passe o schema em `format` e descreva-o também no prompt, como orienta a documentação do Ollama
+- Nem todo modelo aceita esses ajustes. O guia de migração da Anthropic para o Claude Opus 5.5 orienta omitir `temperature`, `top_p` e `top_k`, e a documentação do Azure OpenAI da Microsoft lista `temperature`, `top_p` e as duas penalidades como não suportadas nos modelos de raciocínio. Consulte a ref
+- Forçar JSON pode custar precisão. Em uma execução do benchmark de function calling BFCL com gpt-4o, a BoundaryML (criadora do BAML, que oferece um método alternativo de parsing) informou 93,63% com parsing livre contra 91,37% com o function calling estrito da OpenAI. Os autores dizem que não repetir
+- O mecanismo: o constrained decoding bloqueia tokens que não cabem na posição atual do schema. Se o schema exige inteiro e o valor correto é `51,7`, o modelo só pode retornar um número inteiro: JSON válido, valor errado. Além disso, o raciocínio dentro de uma string JSON precisa ser escapado. Com uma
+- Um arranjo comum quando se precisa de raciocínio e formato fixo: (1) **Etapa 1** — Envie a tarefa sem restrições: \"Analise isto e explique seu raciocínio.\" (2) **Etapa 2** — Passe o texto a um modelo pequeno com schema estrito: \"Extraia os dados principais desta análise e retorne neste JSON Schem
+- Assim a etapa 1 fica livre e o schema vale só na etapa 2. Há uma segunda chamada, que também pode copiar um valor errado, então compare os resultados em um conjunto de testes.
+- Como criar um schema que o modelo preencha bem?
+- Um objeto válido ainda pode ter valores errados. Estes pontos reduzem o risco:
+- **Raciocínio antes do veredito** — coloque um campo curto `reasoning` antes do rótulo ou da nota
+- **Permita desconhecido** — aceite `null` para o modelo não precisar inventar
+- **Nomes claros, enums curtos** — só as opções que seu código trata
+- **Verifique o subconjunto suportado** — o Claude, por exemplo, não aceita schemas recursivos nem `oneOf`
+- **Valide após o parse** — cheque recusa e motivo de parada, depois intervalos e regras de negócio
+- O suporte varia: alguns modelos e endpoints atuais não aceitam stop sequences, então consulte a referência da API do modelo usado.
+- JSON é uma escolha comum em produção porque corresponde diretamente a objetos de API, arrays e dados tipados. Forçá-lo com constrained decoding pode mudar a qualidade da resposta, por isso a escolha do formato é uma decisão de arquitetura.
+- TOON (Token-Oriented Object Notation) é uma codificação compacta do modelo de dados JSON voltada à entrada do modelo. Os autores a recomendam para listas uniformes de objetos, não para dados muito aninhados. Você pode codificar a entrada em TOON e ainda pedir saída JSON com schema.
+- Equipes que tratam dados pessoais na UE precisam de uma base legal pelo artigo 6 do GDPR e devem aplicar proteção de dados desde a concepção (artigo 25) ao escolher os campos do schema. O artigo 22 trata de decisões baseadas exclusivamente em tratamento automatizado com efeitos jurídicos ou similare
+- Para manter a inferência nos seus servidores, modelos de pesos abertos, incluindo os da Mistral, podem rodar no vLLM com restrições de JSON Schema (campo `structured_outputs`) ou no Ollama. A auto-hospedagem define onde os dados são processados; sozinha, não torna um sistema conforme ao GDPR.
+- Qwen (Alibaba) e DeepSeek publicam modelos de pesos abertos que rodam em infraestrutura local; as medidas provisórias chinesas sobre IA generativa (2023) regem serviços oferecidos ao público na China. Em ambientes auto-hospedados, inclusive com Ollama no Japão, bibliotecas como Outlines e XGrammar o
+- A OpenAI informou menos de 40% para o gpt-4-0613 e 100% para o gpt-4o-2024-08-06 com Structured Outputs em schemas complexos (agosto de 2024)
+- A BoundaryML informou 91,37% com function calling estrito contra 93,63% com parsing livre (gpt-4o, BFCL): teste na sua própria tarefa
+- `frequency_penalty` e `presence_penalty` (-2,0 a 2,0) reduzem repetições, mas vários modelos de raciocínio não as aceitam
+- Stop sequences encerram a geração na API; uma restrição negativa no prompt é apenas uma instrução que o modelo pode ignorar
+- Quando o modelo aceita temperature: 0,0–0,3 para fatos, 0,7–1,0 para criação; acima de 1,2 há risco de incoerência
+- O constrained decoding pode reduzir a precisão, pois o modelo só pode escolher tokens que cabem no schema.
+- Use stop sequences ou um schema na API quando o seu modelo os suportar.
+- O mesmo valor não se comporta igual em dois modelos, e alguns modelos atuais rejeitam o parâmetro.
+- [Structured output e JSON Mode](/pt/prompt-engineering/structured-output-and-json-mode) — JSON mode comparado à saída restrita por schema
+- **Use um JSON Schema para impor saída estruturada quando a API oferecer (OpenAI, Anthropic, Gemini).** Defina nomes, tipos, campos obrigatórios e valores enum. No modo estrito, uma resposta completa segue o schema; ainda assim, verifique recusas e saídas cortadas.
+- Pode reduzir. A BoundaryML, que oferece um método alternativo de parsing, informou no BFCL com gpt-4o 93,63% de precisão com parsing livre contra 91,37% com o function calling estrito da OpenAI, diferença de 2,26 pontos que não foi medida de novo. O constrained decoding bloqueia tokens que quebraria
+- O constrained decoding verifica a cada passo quais tokens ainda levam a uma saída válida e bloqueia o resto. Assim, uma resposta completa cumpre o schema; as exceções são recusas e respostas cortadas. A OpenAI oferece isso via `text.format` (Responses API) ou `response_format` (Chat Completions) com
+- JSON é a escolha usual porque corresponde a objetos tipados de API e os grandes provedores conseguem restringi-lo com schema. Use JSONL para fluxos de eventos e lotes e CSV para sistemas que esperam tabelas. Tags XML ajudam a estruturar um prompt, mas são mais difíceis de validar como saída.
+- As stop sequences são aplicadas no nível da API/inferência — o modelo para a geração no instante em que a string especificada aparece, quando o modelo e o endpoint as suportam. As restrições negativas no corpo do prompt ("Não inclua explicações", "Sem markdown") instruem o modelo a evitar certas saí
+- Como testar prompts que dependem de saídas estruturadas?
+- Faça o parse e valide cada resposta contra o schema no código. Mantenha um conjunto fixo de testes com casos normais e extremos, como entrada vazia, muito longa ou fora do tema. Verifique o motivo de parada ou o status para detectar recusas e cortes, compare os valores com os esperados e rode de nov
+- Quais ferramentas impõem um JSON Schema à saída de um LLM?
+- APIs hospedadas: OpenAI Structured Outputs, structured outputs do Claude e `response_format` do Gemini. Auto-hospedado: `structured_outputs` do vLLM, o parâmetro `format` do Ollama e bibliotecas como Outlines ou XGrammar. Pydantic (Python) e Zod (TypeScript) ajudam a definir o schema e validar a res
+- O constrained decoding torna meu pipeline conforme à LGPD ou ao GDPR?
+- Não. Ele controla apenas a forma da saída. Se houver dados pessoais, você continua precisando de base legal, contrato adequado com o provedor que trata os dados e salvaguardas para transferências internacionais. A auto-hospedagem é uma opção, não uma conformidade automática. Isto não é aconselhament
+- A saída estruturada serve para pequenas e médias empresas?
+- Serve para trabalhos repetitivos como processar documentos, triar chamados ou importar dados no ERP, em que um programa lê o resultado. Comece com um schema, valide cada resposta no código e deixe uma pessoa revisar o que afeta clientes, dinheiro ou questões jurídicas.
+- [OpenAI. Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs) — guia oficial: `text.format`, `response_format`, modo estrito, recusas e saídas incompletas
+- [OpenAI, 2024. Introducing Structured Outputs in the API](https://openai.com/index/introducing-structured-outputs-in-the-api/) — anúncio de agosto de 2024 com os resultados em schemas complexos
+- [Anthropic. Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — `output_config.format`, strict tool use e limites de schema
+- [Anthropic. Claude Opus 5.5 migration guide](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide) — parâmetros de amostragem e prefill removidos
+- [Microsoft Learn. Azure OpenAI reasoning models](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/reasoning) — parâmetros não suportados em modelos de raciocínio
+- [Google. Gemini structured output](https://aistudio.google.com/docs/structured-output) — saída com schema na API Gemini
+- [Ollama. Structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — o parâmetro `format` para modelos locais
+- [vLLM. Structured outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html) — saída restrita em servidores próprios
+- [TOON format](https://github.com/toon-format/toon) — definição do formato e quando não usar
+- [Osmosis-Structure-0.6B](https://huggingface.co/osmosis-ai/Osmosis-Structure-0.6B) — ficha do modelo
+- [BoundaryML, 2025. \"Structured Outputs Create False Confidence\"](https://boundaryml.com/blog/structured-outputs-create-false-confidence) — comparação no BFCL pela criadora do BAML
+- [Hannecke, 2025. \"Beyond JSON: Picking the Right Format for LLM Pipelines\"](https://www.linkedin.com/pulse/beyond-json-picking-right-format-llm-pipelines-michael-hannecke-ftnye) — escolha de formato em pipelines LLM
+- **La sortie contrainte par schéma fait qu’une réponse complète, non refusée, respecte votre JSON Schema. En présentant Structured Outputs en août 2024, OpenAI annonçait 100 % à son évaluation de schémas complexes pour gpt-4o-2024-08-06, contre moins de 40 % pour gpt-4-0613. Refus, réponses tronquées
+- Contrôlez la sortie d’un LLM avec structured outputs et décodage contraint : paramètres OpenAI, Claude, Gemini et Ollama, limites et contrôles.
+- Contrôler la sortie d’un LLM : JSON Schema et décodage contraint
+- Un prompt seul ne garantit pas le format. La sortie contrainte par schéma vaut pour les réponses complètes. Paramètres et limites.
+- Les structured outputs lient les réponses complètes à votre schéma. Refus, coupures et valeurs fausses restent à vérifier.
+- Quel paramètre d’API impose un schéma ?
+- Comment concevoir un bon schéma ?
+- Contrôlez la sortie d’un LLM avec structured outputs et décodage contraint : paramètres OpenAI, Claude, Gemini et Ollama, limites et contrôles.
+- Le formatage par prompt instruit le modèle en langage naturel (\"Return JSON with fields: name, email, score\"). Cela fonctionne souvent, mais rien n’impose les noms ni les types de champs : prévoyez une gestion des erreurs. Le function calling / tool use décrit la structure formellement ; sans mode
+- L’approche en deux étapes laisse un modèle comme Claude Opus 5.5 (Anthropic) ou GPT-6.3 Astra (OpenAI) raisonner sans contrainte à l’étape 1, puis transmet le texte à un second appel contraint à l’étape 2. Cet appel peut viser un petit modèle comme Osmosis-Structure-0.6B, entraîné sur environ 500 00
+- Function calling sans mode strict
+- Choix d’outils ; boucles d’agents
+- Décodage contraint (strict)
+- Schéma, si la réponse est complète
+- Possible ; à tester sur votre tâche
+- Extraction de données ; gros volumes
+- Deux étapes (libre → appel contraint)
+- Raisonnement complexe + format fixe
+- Quel paramètre d’API impose un schéma ?
+- Chaque fournisseur nomme le réglage différemment. Toutes les options ci-dessous acceptent un JSON Schema, avec leurs propres limites.
+- `text.format` avec `strict: true`
+- Chat Completions utilise `response_format`
+- `strict: true` couvre les entrées d’outils
+- `response_format` avec `schema`
+- `mime_type` sur `application/json`
+- Non pris en charge par Ollama Cloud selon la doc
+- `guided_json` supprimé en v0.12.0
+- Des consignes de schéma explicites dans le prompt sont le point de départ le plus simple : aucune fonction API particulière, mais rien ne les impose. Précisez noms, types et valeurs autorisées, et demandez de ne renvoyer que l’objet.
+- Points de départ à tester : pour Claude Opus 5.5, placez le format dans des balises XML, comme le suggèrent les guides d’Anthropic. Pour GPT-6.3 Astra, des règles numérotées près de l’entrée. Pour Gemini 4, le schéma au début, répété à la fin d’un long prompt. Mesurez chaque variante sur vos propres
+- À quoi ressemble un bon prompt de sortie structurée (Claude) ?
+- À quoi ressemble un bon prompt de sortie structurée (GPT) ?
+- **Claude Opus 5.5 (Anthropic)** — Balises XML comme `<output_format>` ; pour garantir le schéma, utilisez `output_config.format`, pas une réponse préremplie (le prefill renvoie une erreur)
+- **GPT-6.3 Astra (OpenAI)** — Règles numérotées ; pour garantir le schéma, `text.format` dans la Responses API avec `strict: true`
+- **Gemini 4 (Google DeepMind)** — Schéma court et explicite ; pour l’imposer, passez un JSON Schema dans `response_format`
+- **Modèles locaux via Ollama** (par exemple Llama, Qwen ou Mistral) — Passez le schéma dans `format` et décrivez-le aussi dans le prompt, comme le conseille la documentation Ollama
+- Tous les modèles n’acceptent pas ces réglages. Le guide de migration d’Anthropic pour Claude Opus 5.5 demande d’omettre `temperature`, `top_p` et `top_k`, et la documentation Azure OpenAI de Microsoft indique que `temperature`, `top_p` et les deux pénalités ne sont pas pris en charge par les modèles
+- Imposer le JSON peut coûter de la précision. Sur le benchmark de function calling BFCL avec gpt-4o, BoundaryML (éditeur de BAML, qui propose une méthode de parsing alternative) a rapporté 93,63 % avec un parsing libre contre 91,37 % avec le function calling strict d’OpenAI. Les auteurs précisent ne 
+- Le mécanisme : le décodage contraint masque les tokens incompatibles avec la position courante du schéma. Si le schéma impose un entier et que la bonne valeur est `51,7`, le modèle ne peut renvoyer qu’un entier : JSON valide, valeur fausse. Le raisonnement placé dans une chaîne JSON doit aussi être 
+- Montage courant quand il faut raisonnement et format fixe : (1) **Étape 1** — Envoyez la tâche sans contrainte : \"Analysez ceci et expliquez votre raisonnement.\" (2) **Étape 2** — Transmettez le texte à un petit modèle avec schéma strict : \"Extrayez les données clés de cette analyse et renvoyez-l
+- L’étape 1 reste libre et le schéma ne s’applique qu’à l’étape 2. Cela ajoute un appel, qui peut aussi recopier une valeur de travers : comparez les résultats sur un jeu de tests.
+- Comment concevoir un schéma que le modèle remplit bien ?
+- Un objet valide peut contenir des valeurs fausses. Ces principes réduisent le risque :
+- **Raisonner avant de trancher** — placez un court champ `reasoning` avant le label ou le score
+- **Autoriser l’inconnu** — permettez `null` pour éviter les valeurs inventées
+- **Noms clairs, enums courts** — seulement les choix que votre code gère
+- **Vérifier le sous-ensemble pris en charge** — Claude, par exemple, refuse les schémas récursifs et `oneOf`
+- **Valider après analyse** — refus et motif d’arrêt, puis plages de valeurs et règles métier
+- La prise en charge varie : certains modèles et points de terminaison actuels n’acceptent pas les stop sequences. Vérifiez la référence API du modèle utilisé.
+- Le JSON est un choix courant en production car il correspond directement aux objets d’API, tableaux et données typées. L’imposer par décodage contraint peut modifier la qualité des réponses : le choix du format est une décision d’architecture.
+- TOON (Token-Oriented Object Notation) est un encodage compact du modèle de données JSON destiné à l’entrée du modèle. Ses auteurs le recommandent pour des listes d’objets uniformes, pas pour des données très imbriquées. Vous pouvez encoder l’entrée en TOON et demander une sortie JSON avec schéma.
+- Les équipes qui traitent des données personnelles dans l’UE ont besoin d’une base légale au titre de l’article 6 du RGPD et doivent appliquer la protection des données dès la conception (article 25) au choix des champs du schéma. L’article 22 vise les décisions fondées exclusivement sur un traitemen
+- Pour garder l’inférence sur vos serveurs, les modèles à poids ouverts, dont ceux de Mistral, peuvent tourner dans vLLM avec contraintes JSON Schema (champ `structured_outputs`) ou dans Ollama. L’auto-hébergement détermine où les données sont traitées ; à lui seul, il ne rend pas un système conforme 
+- Qwen (Alibaba) et DeepSeek publient des modèles à poids ouverts exécutables localement ; les mesures provisoires chinoises sur l’IA générative (2023) régissent les services proposés au public en Chine. Pour les déploiements auto-hébergés, y compris avec Ollama au Japon, des bibliothèques comme Outli
+- OpenAI annonçait moins de 40 % pour gpt-4-0613 et 100 % pour gpt-4o-2024-08-06 avec Structured Outputs sur des schémas complexes (août 2024)
+- BoundaryML rapporte 91,37 % en function calling strict contre 93,63 % en parsing libre (gpt-4o, BFCL) : testez sur votre propre tâche
+- `frequency_penalty` et `presence_penalty` (-2,0 à 2,0) limitent les répétitions, mais plusieurs modèles de raisonnement les refusent
+- Les stop sequences arrêtent la génération côté API ; une interdiction dans le prompt n’est qu’une consigne que le modèle peut manquer
+- Si le modèle accepte la temperature : 0,0–0,3 pour le factuel, 0,7–1,0 pour le créatif ; au-delà de 1,2, risque d’incohérence
+- Le décodage contraint peut réduire la précision, car le modèle ne peut choisir que des tokens conformes au schéma.
+- Utilisez des stop sequences ou un schéma côté API lorsque votre modèle les prend en charge.
+- Une même valeur n’agit pas de la même façon sur deux modèles, et certains modèles actuels refusent le paramètre.
+- [Structured output et JSON Mode](/fr/prompt-engineering/structured-output-and-json-mode) — JSON mode comparé à la sortie contrainte par schéma
+- **Imposez la sortie structurée avec un JSON Schema quand l’API le propose (OpenAI, Anthropic, Gemini).** Définissez noms, types, champs obligatoires et valeurs enum. En mode strict, une réponse complète suit le schéma ; vérifiez quand même les refus et les sorties tronquées.
+- C’est possible. BoundaryML, qui propose une méthode de parsing alternative, a rapporté sur BFCL avec gpt-4o 93,63 % de précision en parsing libre contre 91,37 % avec le function calling strict d’OpenAI, soit 2,26 points d’écart non remesurés depuis. Le décodage contraint bloque les tokens qui violer
+- Le décodage contraint vérifie à chaque étape quels tokens peuvent encore mener à une sortie conforme et masque les autres. Une réponse complète respecte donc le schéma, sauf refus ou troncature. OpenAI le propose via `text.format` (Responses API) ou `response_format` (Chat Completions) avec `strict:
+- Le JSON est le choix habituel : il correspond à des objets d’API typés et les grands fournisseurs peuvent le contraindre par schéma. Utilisez JSONL pour les flux d’événements et le traitement par lots, CSV pour les systèmes qui attendent des tableaux. Les balises XML structurent bien un prompt, mais
+- Les stop sequences sont appliquées au niveau API — le modèle arrête la génération dès que la chaîne spécifiée est produite, lorsque le modèle et le point de terminaison les prennent en charge. Les contraintes négatives dans le corps du prompt instruisent le modèle à éviter certaines sorties mais ne 
+- Comment tester des prompts qui dépendent de sorties structurées ?
+- Analysez et validez chaque réponse contre le schéma dans le code. Gardez un jeu de tests fixe avec cas normaux et limites, par exemple entrée vide, très longue ou hors sujet. Contrôlez le motif d’arrêt ou le statut pour repérer refus et troncatures, comparez les valeurs attendues et relancez les tes
+- Quels outils imposent un JSON Schema à la sortie d’un LLM ?
+- API hébergées : OpenAI Structured Outputs, structured outputs de Claude et `response_format` de Gemini. Auto-hébergé : `structured_outputs` de vLLM, le paramètre `format` d’Ollama et des bibliothèques comme Outlines ou XGrammar. Pydantic (Python) et Zod (TypeScript) aident à définir le schéma et à v
+- Le décodage contraint rend-il mon pipeline conforme au RGPD ?
+- Non. Il ne contrôle que la forme de la sortie. En présence de données personnelles, il faut toujours une base légale (article 6), un contrat de sous-traitance avec le fournisseur agissant comme sous-traitant (article 28) et des garanties pour les transferts hors UE. L’auto-hébergement est une option
+- La sortie structurée convient-elle aux PME ?
+- Elle convient aux tâches répétitives comme le traitement de documents, le tri de tickets ou l’import ERP, où un logiciel lit le résultat. Commencez avec un schéma, validez chaque réponse dans le code et faites relire par une personne ce qui touche aux clients, à l’argent ou au juridique.
+- [OpenAI. Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs) — guide officiel : `text.format`, `response_format`, mode strict, refus et sorties incomplètes
+- [OpenAI, 2024. Introducing Structured Outputs in the API](https://openai.com/index/introducing-structured-outputs-in-the-api/) — annonce d’août 2024 avec les résultats sur schémas complexes
+- [Anthropic. Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — `output_config.format`, strict tool use et limites des schémas
+- [Anthropic. Claude Opus 5.5 migration guide](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide) — paramètres d’échantillonnage et prefill supprimés
+- [Microsoft Learn. Azure OpenAI reasoning models](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/reasoning) — paramètres non pris en charge par les modèles de raisonnement
+- [Google. Gemini structured output](https://aistudio.google.com/docs/structured-output) — sortie avec schéma dans l’API Gemini
+- [Ollama. Structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — le paramètre `format` pour les modèles locaux
+- [vLLM. Structured outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html) — sortie contrainte sur serveurs auto-hébergés
+- [TOON format](https://github.com/toon-format/toon) — définition du format et ses limites
+- [Osmosis-Structure-0.6B](https://huggingface.co/osmosis-ai/Osmosis-Structure-0.6B) — fiche du modèle
+- [BoundaryML, 2025. \"Structured Outputs Create False Confidence\"](https://boundaryml.com/blog/structured-outputs-create-false-confidence) — comparaison BFCL par l’éditeur de BAML
+- [Hannecke, 2025. \"Beyond JSON: Picking the Right Format for LLM Pipelines\"](https://www.linkedin.com/pulse/beyond-json-picking-right-format-llm-pipelines-michael-hannecke-ftnye) — choix du format pour les pipelines LLM
+- **スキーマ制約付きの出力では、拒否されず最後まで生成された応答がJSON Schemaに従います。OpenAIは2024年8月のStructured Outputs発表で、複雑なスキーマの評価においてgpt-4o-2024-08-06が100%、gpt-4-0613は40%未満だったと報告しました。拒否、途中で切れた応答、誤った値は起こり得るため、コード側の確認が必要です。**
+- Structured Outputsと制約付きデコードでLLM出力を制御する方法。OpenAI・Claude・Gemini・OllamaのAPIパラメータ、限界と確認点を解説します。
+- LLM出力の制御：JSON Schemaと制約付きデコード
+- プロンプトだけでは形式は保証されません。スキーマ制約は完了した応答に適用されます。パラメータと限界を解説。
+- Structured Outputsは完了した応答をスキーマに従わせます。拒否、途中終了、値の誤りは引き続き確認が必要です。
+- Structured Outputsと制約付きデコードでLLM出力を制御する方法。OpenAI・Claude・Gemini・OllamaのAPIパラメータ、限界と確認点を解説します。
+- プロンプトによる指定は、自然言語でモデルに指示します（\"Return JSON with fields: name, email, score\"）。多くの場合は機能しますが、フィールド名や型は強制されないため、エラー処理が必要です。Function calling / Tool useは構造を形式的に定義しますが、Strictモードがなければスキーマは強いヒントにとどまります。制約付きデコードはスキーマに反するトークンを除外するため、完了した応答はスキーマに合致します。拒否やトークン上限による打ち切りでは失敗することがあります。
+- 2段階方式では、ステージ1でClaude Opus 5.5（Anthropic）やGPT-6.3 Astra（OpenAI）に制約なしで推論させ、ステージ2でその文章をスキーマ制約付きの2回目の呼び出しに渡します。2回目にはOsmosis-Structure-0.6Bのような小型の構造化モデルも使えます（開発元によると約50万件の例で学習）。
+- Strictなしのfunction calling
+- 設定名はプロバイダーごとに異なります。以下はいずれもJSON Schemaを受け付けますが、それぞれ制限があります。
+- `text.format`と`strict: true`
+- Chat Completionsは`response_format`
+- `response_format`と`schema`
+- `mime_type`は`application/json`
+- 公式ドキュメントではOllama Cloudは非対応
+- プロンプトにスキーマを明示する方法が最も簡単な出発点です。特別なAPI機能は不要ですが、強制力はありません。フィールド名、型、許可する値を指定し、オブジェクトだけを返すよう指示します。
+- 試すための出発点：Claude Opus 5.5では、Anthropicのプロンプトガイドが勧めるようにXMLタグで形式を指定します。GPT-6.3 Astraでは入力の近くに番号付きの形式ルールを置きます。Gemini 4ではスキーマを冒頭に書き、長いプロンプトでは末尾でも繰り返します。自分の入力データで各案を測定してください。
+- **Claude Opus 5.5（Anthropic）** — `<output_format>`などのXMLタグ。スキーマを保証するには応答の事前入力ではなく`output_config.format`を使用（事前入力はエラー）
+- **GPT-6.3 Astra（OpenAI）** — 番号付きの形式ルール。スキーマ保証にはResponses APIの`text.format`と`strict: true`
+- **Gemini 4（Google DeepMind）** — 短く明確なスキーマ。強制するには`response_format`にJSON Schemaを指定
+- **Ollamaのローカルモデル**（Llama、Qwen、Mistralなど） — Ollamaのドキュメントの推奨どおり、`format`にスキーマを渡し、プロンプトにも記述
+- すべてのモデルがこれらの設定を受け付けるわけではありません。AnthropicのClaude Opus 5.5移行ガイドは`temperature`、`top_p`、`top_k`を省略するよう求めており、MicrosoftのAzure OpenAIドキュメントは推論モデルで`temperature`、`top_p`、2つのペナルティを非対応としています。下の表を使う前に、利用モデルのAPIリファレンスを確認してください。
+- JSONを強制すると精度が下がることがあります。BFCL（function callingベンチマーク）のgpt-4oによる測定で、BoundaryML（代替の解析手法を提供するBAMLの開発元）は、自由出力の解析が93.63%、OpenAIのStrict function callingが91.37%だったと報告しています。同社はその後再測定していないとしています。
+- 仕組み：制約付きデコードは、スキーマの現在位置に合わないトークンを除外します。スキーマが整数で正しい値が`51.7`の場合、モデルは整数しか返せず、JSONは有効でも値は誤りになります。JSON文字列内に推論を書くとエスケープも必要です。1回の呼び出しなら、回答フィールドより前に推論フィールドを置きます。
+- 推論と固定形式の両方が必要な場合の一般的な構成：（1）**ステージ1** — 制約なしで送信します。「これを分析し、考え方を説明してください。」（2）**ステージ2** — ステージ1の文章をStrictスキーマ付きの小型モデルに渡します。「この分析から主要データを抽出し、このJSON Schemaで返してください。」
+- ステージ1は自由なまま、スキーマはステージ2だけに適用されます。呼び出しが1回増え、そこで値を写し間違える可能性もあるため、テストセットで比較してください。
+- 有効なオブジェクトでも値が誤ることがあります。次の点でリスクを下げられます。
+- **判定の前に理由** — ラベルやスコアより前に短い`reasoning`フィールドを置く
+- **不明を許可** — `null`を認め、値を作り出さずに済むようにする
+- **明快な名前と短いenum** — コードが扱う選択肢だけにする
+- **対応範囲を確認** — 例えばClaudeは再帰スキーマと`oneOf`に非対応
+- **解析後に検証** — 拒否と停止理由を確認し、次に値の範囲と業務ルールを確認
+- 対応状況はモデルにより異なります。現行のモデルやエンドポイントの中にはストップシーケンスを受け付けないものがあるため、APIリファレンスを確認してください。
+- JSONはAPIオブジェクト、配列、型付きデータに直接対応するため、本番パイプラインでよく使われます。制約付きデコードで強制すると回答品質が変わることがあるため、形式の選択は設計上の判断です。
+- TOON（Token-Oriented Object Notation）は、モデルへの入力向けのJSONデータモデルのコンパクトな表現です。開発者は均一なオブジェクトの一覧向けとしており、深い入れ子には勧めていません。入力をTOONにして、出力はスキーマ付きJSONにすることもできます。
+- EUで個人データを扱うチームは、GDPR第6条の適法性の根拠が必要です。出力スキーマの項目を決める際は、データ保護バイデザイン（第25条）を適用してください。第22条は、法的またはそれに類する重大な影響を持つ、自動処理のみに基づく決定が対象で、構造化出力をスコアリングや資格判定に使う場合に関係します。
+- 推論を自社サーバーに留めるには、Mistralを含むオープンウェイトモデルを、vLLMのJSON Schema制約（`structured_outputs`フィールド）やOllamaで実行できます。自社運用はデータの処理場所を管理できますが、それだけでGDPR準拠になるわけではありません。
+- Qwen（Alibaba）とDeepSeekはローカル実行できるオープンウェイトモデルを公開しています。中国の生成AIサービス管理暫定弁法（2023年）は、同国で一般向けに提供されるサービスが対象です。日本でのOllama運用を含む自社ホスト環境では、OutlinesやXGrammarで制約付きデコードを利用できます。本節は一般的な情報であり、法的助言ではありません。
+- OpenAIの複雑なスキーマ評価（2024年8月）では、gpt-4-0613が40%未満、Structured Outputs利用のgpt-4o-2024-08-06が100%
+- BoundaryMLの報告ではStrict function callingが91.37%、自由出力の解析が93.63%（gpt-4o、BFCL）。自分のタスクで確認を
+- `frequency_penalty`と`presence_penalty`（-2.0〜2.0）は反復を抑えるが、受け付けない推論モデルもある
+- ストップシーケンスはAPI側で生成を終了する。プロンプトの否定指示は、モデルが守らない可能性のある指示にすぎない
+- temperatureを受け付けるモデルでは、事実系は0.0〜0.3、創作は0.7〜1.0。1.2超は破綻の恐れ
+- 制約付きデコードではスキーマに合うトークンしか選べないため、精度が下がることがあります。
+- モデルが対応していれば、APIレベルのストップシーケンスやスキーマを使います。
+- 同じ値でもモデルによって挙動が異なり、現行モデルにはこのパラメータを拒否するものもあります。
+- [構造化出力とJSON Mode](/ja/prompt-engineering/structured-output-and-json-mode) — JSON modeとスキーマ制約出力の比較
+- **APIが対応している場合（OpenAI、Anthropic、Gemini）は、JSON Schemaで構造化出力を強制します。** フィールド名、型、必須項目、enum値を定義します。Strictモードでは完了した応答がスキーマに従いますが、拒否や打ち切りは確認してください。
+- 下がることがあります。代替の解析手法を提供するBoundaryMLは、gpt-4oのBFCL測定で、自由出力の解析が93.63%、OpenAIのStrict function callingが91.37%（差は2.26ポイント、その後は再測定なし）と報告しています。制約付きデコードは、より良い回答につながるトークンでもスキーマに反すれば除外します。推論が重いタスクでは2段階方式を試してください。
+- 制約付きデコードは各生成ステップで、スキーマに合う出力につながるトークンを判定し、他を除外します。そのため完了した応答はスキーマに合致します（拒否と打ち切りは例外）。OpenAIは`text.format`（Responses API）または`response_format`（Chat Completions）と`strict: true`で提供します。Claudeは応答に`output_config.format`、ツール入力に`strict: true`を使え、併用できます。
+- 型付きAPIオブジェクトに対応し、主要プロバイダーがスキーマで制約できるため、JSONが一般的です。イベントストリームやバッチ処理にはJSONL、表形式を前提とするシステムにはCSVを使います。XMLタグはプロンプトの構造化には便利ですが、出力の検証は手間がかかります。
+- ストップシーケンスはAPI/推論レベルで強制されます — モデルは指定された文字列が生成された瞬間に生成を停止します（モデルとエンドポイントが対応している場合）。プロンプト本文のネガティブ制約は拘束力がなく、高いTemperature設定や長いコンテキストドリフトでは違反することがあります。両方を使用してください：ストップシーケンスは構造的な終了保証に、ネガティブ制約はコンテンツのスタイル形成に。
+- 構造化出力に依存するプロンプトはどうテストしますか？
+- すべての応答をコードで解析し、スキーマに照らして検証します。空の入力、非常に長い入力、話題外の入力などの境界ケースを含む固定テストセットを用意します。停止理由やステータスで拒否と打ち切りを確認し、値を期待値と比較して、モデル・プロンプト・スキーマを変えるたびに再実行します。
+- LLM出力にJSON Schemaを強制できるツールは？
+- ホスト型API：OpenAI Structured Outputs、Claudeの構造化出力、Geminiの`response_format`。自社ホスト：vLLMの`structured_outputs`、Ollamaの`format`パラメータ、OutlinesやXGrammarなどのライブラリ。Pydantic（Python）やZod（TypeScript）はスキーマ定義と検証に役立ちます。
+- 制約付きデコードを使えばGDPRに準拠できますか？
+- いいえ。出力の形式を制御するだけです。個人データを含む場合は、適法性の根拠（第6条）、処理者となる事業者との契約（第28条）、EU域外移転の保護措置が引き続き必要です。自社ホストは選択肢の一つで、自動的な準拠ではありません。法的助言ではありません。
+- 文書処理、問い合わせの仕分け、ERPへの取り込みなど、ソフトウェアが結果を読む反復作業に向いています。まず1つのスキーマから始め、すべての応答をコードで検証し、顧客・金銭・法務に影響する結果は人が確認してください。
+- [OpenAI. Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs) — 公式ガイド：`text.format`、`response_format`、Strictモード、拒否と不完全な出力
+- [OpenAI, 2024. Introducing Structured Outputs in the API](https://openai.com/index/introducing-structured-outputs-in-the-api/) — 複雑なスキーマの評価結果を含む2024年8月の発表
+- [Anthropic. Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — `output_config.format`、strict tool use、スキーマの制限
+- [Anthropic. Claude Opus 5.5 migration guide](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide) — 削除されたサンプリングパラメータと事前入力
+- [Microsoft Learn. Azure OpenAI reasoning models](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/reasoning) — 推論モデルの非対応パラメータ
+- [Google. Gemini structured output](https://aistudio.google.com/docs/structured-output) — Gemini APIのスキーマ出力
+- [Ollama. Structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — ローカルモデル向けの`format`パラメータ
+- [vLLM. Structured outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html) — 自社サーバーでの制約付き出力
+- [TOON format](https://github.com/toon-format/toon) — 形式の定義と不向きな用途
+- [Osmosis-Structure-0.6B](https://huggingface.co/osmosis-ai/Osmosis-Structure-0.6B) — モデルカード
+- [BoundaryML, 2025. \"Structured Outputs Create False Confidence\"](https://boundaryml.com/blog/structured-outputs-create-false-confidence) — BAML開発元によるBFCL比較
+- [Hannecke, 2025. \"Beyond JSON: Picking the Right Format for LLM Pipelines\"](https://www.linkedin.com/pulse/beyond-json-picking-right-format-llm-pipelines-michael-hannecke-ftnye) — LLMパイプラインの形式選択
+- **受Schema约束的输出，能让完整生成且未被拒答的回答符合你的JSON Schema。OpenAI在2024年8月发布Structured Outputs时称，在其复杂Schema评测中，gpt-4o-2024-08-06达到100%，而gpt-4-0613低于40%。拒答、截断和错误取值仍可能发生，因此代码必须检查。**
+- 用结构化输出和受限解码控制LLM输出：OpenAI、Claude、Gemini和Ollama的API参数、适用限制，以及上线前代码中仍需完成的各项检查。
+- 仅靠提示词无法保证格式。Schema约束适用于完整生成的回答。参数、限制与检查要点。
+- 结构化输出让完整回答遵循你的Schema。拒答、截断和错误取值仍需检查。
+- 用结构化输出和受限解码控制LLM输出：OpenAI、Claude、Gemini和Ollama的API参数、适用限制，以及上线前代码中仍需完成的各项检查。
+- 基于提示词的格式化用自然语言指示模型（\"Return JSON with fields: name, email, score\"）。它通常有效，但字段名和类型没有任何强制约束，代码需要做错误处理。函数调用/工具调用以正式方式描述结构；未启用Strict模式时，Schema只是强提示。受限解码会屏蔽违反Schema的token，因此完整的回答符合Schema。拒答或因token上限被截断的回答仍可能失败。
+- 两阶段方法在第一阶段让Claude Opus 5.5（Anthropic）或GPT-6.3 Astra（OpenAI）等模型不受约束地推理，第二阶段把文本交给一次受Schema约束的调用。第二次调用也可以使用Osmosis-Structure-0.6B这类小型结构化模型（开发者称用约50万个示例训练）。
+- 各厂商的参数名称不同。以下选项都接受JSON Schema，但各有限制。
+- `text.format`并设`strict: true`
+- Chat Completions用`response_format`
+- `response_format`加`schema`
+- `mime_type`设为`application/json`
+- 在提示词中明确写出Schema是最简单的起点：无需特殊API功能，但没有强制力。写明字段名、类型和允许取值，并要求只返回该对象。
+- 可供测试的起点：Claude Opus 5.5按Anthropic提示词指南建议，用XML标签标明格式；GPT-6.3 Astra在输入附近放编号的格式规则；Gemini 4在开头声明Schema，长提示词结尾再重复一次。请用自己的数据测量每种写法。
+- 好的结构化输出Prompt是什么样的（Claude）？
+- **Claude Opus 5.5（Anthropic）** — 使用`<output_format>`等XML标签；要保证Schema请用`output_config.format`，不要预填回答（预填会报错）
+- **GPT-6.3 Astra（OpenAI）** — 编号的格式规则；要保证Schema请在Responses API中使用`text.format`并设`strict: true`
+- **Gemini 4（Google DeepMind）** — 简短明确的Schema；需要强制时在`response_format`中传入JSON Schema
+- **通过Ollama运行的本地模型**（如Llama、Qwen、Mistral） — 按Ollama文档建议，在`format`中传入Schema，并在提示词中同时描述
+- 并非所有模型都接受这些设置。Anthropic的Claude Opus 5.5迁移指南要求省略`temperature`、`top_p`和`top_k`；微软Azure OpenAI文档将`temperature`、`top_p`和两种惩罚参数列为推理模型不支持。使用下表前请查阅所用模型的API参考。
+- 强制JSON可能降低准确率。在用gpt-4o运行的BFCL函数调用基准上，BoundaryML（提供另一种解析方法的BAML开发商）报告自由输出解析为93.63%，OpenAI的Strict函数调用为91.37%。作者称此后未重新测量。
+- 原理：受限解码屏蔽不符合当前Schema位置的token。如果Schema要求整数而正确值是`51.7`，模型只能返回整数：JSON有效，取值错误。写在JSON字符串里的推理还需要转义。若只调用一次，请把推理字段放在答案字段之前。
+- 同时需要推理和固定格式时的常见做法：（1）**第一阶段** — 不加约束发送任务：\"分析此内容并说明你的推理。\"（2）**第二阶段** — 把第一阶段文本交给带Strict Schema的小模型：\"从该分析中提取关键数据，按此JSON Schema返回。\"
+- 这样第一阶段保持自由，Schema只在第二阶段生效。代价是多一次调用，而且这次调用仍可能抄错数值，请用测试集对比结果。
+- **先理由后结论** — 在标签或分数之前放一个简短的`reasoning`字段
+- **允许未知** — 允许`null`，避免模型编造取值
+- **命名清晰、枚举精简** — 只保留代码会处理的选项
+- **确认支持范围** — 例如Claude不支持递归Schema和`oneOf`
+- **解析后校验** — 先检查拒答和停止原因，再检查取值范围和业务规则
+- 支持情况不一：部分现有模型和接口不接受停止序列，请查阅所调用模型的API参考。
+- JSON直接对应API对象、数组和类型化数据，因此在生产流水线中很常见。通过受限解码强制JSON可能影响回答质量，所以格式选择属于架构决策。
+- TOON（Token-Oriented Object Notation）是面向模型输入的JSON数据模型紧凑编码。作者建议用于结构一致的对象列表，不建议用于深层嵌套数据。你可以用TOON编码输入，同时仍要求按Schema输出JSON。
+- 在欧盟处理个人数据的团队需要GDPR第6条规定的合法依据，并应在选择输出Schema字段时落实数据保护设计（第25条）。第22条针对仅基于自动化处理且产生法律或类似重大影响的决定；如果结构化输出用于评分或资格判定，应特别注意。
+- 若要让推理留在自有服务器，包括Mistral在内的开放权重模型可在vLLM中配合JSON Schema约束（`structured_outputs`字段）运行，也可用Ollama。自托管决定数据在哪里处理，但本身并不等于符合GDPR。
+- Qwen（阿里巴巴）和DeepSeek发布可本地运行的开放权重模型；中国《生成式人工智能服务管理暂行办法》（2023年）适用于在境内向公众提供的服务。在任何自托管环境（包括日本的Ollama部署）中，Outlines和XGrammar等库都可提供受限解码。本节仅为一般信息，不构成法律意见。
+- OpenAI复杂Schema评测（2024年8月）：gpt-4-0613低于40%，启用Structured Outputs的gpt-4o-2024-08-06为100%
+- BoundaryML报告：Strict函数调用91.37%，自由输出解析93.63%（gpt-4o，BFCL），请在自己的任务上实测
+- `frequency_penalty`和`presence_penalty`（-2.0至2.0）用于减少重复，但部分推理模型不接受这两个参数
+- 停止序列在API层结束生成；提示词中的否定约束只是指令，模型可能忽略
+- 在接受temperature的模型上：事实类任务0.0–0.3，创意任务0.7–1.0；高于1.2可能语无伦次
+- 受限解码可能降低准确率，因为模型只能选择符合Schema的token。
+- 模型支持时，请使用API层的停止序列或Schema。
+- 同一数值在两个模型上的效果并不相同，部分现有模型还会拒绝该参数。
+- [结构化输出与JSON Mode](/zh/prompt-engineering/structured-output-and-json-mode) — JSON模式与Schema约束输出的比较
+- **当API支持时（OpenAI、Anthropic、Gemini），用JSON Schema强制结构化输出。** 定义字段名、类型、必填项和枚举值。Strict模式下完整回答会遵循Schema，但仍需检查拒答和截断。
+- 可能会。提供另一种解析方法的BoundaryML报告，在gpt-4o的BFCL测试中，自由输出解析准确率为93.63%，OpenAI的Strict函数调用为91.37%，相差2.26个百分点，此后未重测。即使另一个token能给出更好答案，只要违反Schema就会被屏蔽。推理较重的任务可测试两阶段方案。
+- 受限解码在每个生成步骤判断哪些token仍能得到符合Schema的输出，并屏蔽其余token。因此完整回答符合Schema，拒答和截断除外。OpenAI通过`text.format`（Responses API）或`response_format`（Chat Completions）配合`strict: true`提供该功能。Claude用`output_config.format`约束回答，用`strict: true`约束工具输入，两者可组合。
+- JSON是常见选择，因为它对应类型化API对象，主要厂商也能用Schema约束它。事件流和批处理用JSONL，需要表格的系统用CSV。XML标签适合组织提示词，但作为输出较难校验。
+- 停止序列在API/推理层面强制执行——模型在生成指定字符串的瞬间停止生成（前提是模型和接口支持）。Prompt正文中的负向约束（"不包含解释"、"无Markdown"）指示模型避免某些输出，但不具约束力——模型在高Temperature设置或长上下文漂移下仍可能违反。两者结合使用：停止序列用于结构性终止保证，负向约束用于内容风格塑造。
+- 在代码中解析每个回答并按Schema校验。准备固定测试集，覆盖常规与边界情况，例如空输入、超长输入或离题输入。检查停止原因或状态以发现拒答和截断，将字段值与预期答案对比，并在模型、提示词或Schema变化时重新运行。
+- 哪些工具可以让LLM输出强制符合JSON Schema？
+- 托管API：OpenAI Structured Outputs、Claude结构化输出和Gemini的`response_format`。自托管：vLLM的`structured_outputs`、Ollama的`format`参数，以及Outlines、XGrammar等库。Pydantic（Python）和Zod（TypeScript）可用于定义Schema和校验回答。
+- 不能。它只控制输出的形式。只要涉及个人数据，仍需合法依据（第6条）、与作为处理者的服务商签订协议（第28条），并为向欧盟境外传输提供保障措施。自托管是一种选择，不代表自动合规。本内容不构成法律意见。
+- 适合文档处理、工单分类、ERP数据导入等由软件读取结果的重复性工作。从一个Schema开始，在代码中校验每个回答，涉及客户、资金或法律事项的结果交由人工复核。
+- [OpenAI. Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs) — 官方指南：`text.format`、`response_format`、Strict模式、拒答与不完整输出
+- [OpenAI, 2024. Introducing Structured Outputs in the API](https://openai.com/index/introducing-structured-outputs-in-the-api/) — 2024年8月发布公告，含复杂Schema评测结果
+- [Anthropic. Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — `output_config.format`、strict tool use与Schema限制
+- [Anthropic. Claude Opus 5.5 migration guide](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide) — 已移除的采样参数与预填
+- [Microsoft Learn. Azure OpenAI reasoning models](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/reasoning) — 推理模型不支持的参数
+- [Google. Gemini structured output](https://aistudio.google.com/docs/structured-output) — Gemini API的Schema输出
+- [Ollama. Structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — 本地模型的`format`参数
+- [vLLM. Structured outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html) — 自托管服务器上的受限输出
+- [TOON format](https://github.com/toon-format/toon) — 格式定义与不适用场景
+- [Osmosis-Structure-0.6B](https://huggingface.co/osmosis-ai/Osmosis-Structure-0.6B) — 模型卡
+- [BoundaryML, 2025. \"Structured Outputs Create False Confidence\"](https://boundaryml.com/blog/structured-outputs-create-false-confidence) — BAML开发商的BFCL对比
+- [Hannecke, 2025. \"Beyond JSON: Picking the Right Format for LLM Pipelines\"](https://www.linkedin.com/pulse/beyond-json-picking-right-format-llm-pipelines-michael-hannecke-ftnye) — LLM流水线的格式选择
+- **스키마 제약 출력은 거부되지 않고 끝까지 생성된 응답이 JSON Schema를 따르도록 합니다. OpenAI는 2024년 8월 Structured Outputs를 발표하며 복잡한 스키마 평가에서 gpt-4o-2024-08-06이 100%, gpt-4-0613은 40% 미만이었다고 밝혔습니다. 거부, 잘린 응답, 잘못된 값은 여전히 발생할 수 있으므로 코드에서 확인해야 합니다.**
+- Structured Outputs와 제약 디코딩으로 LLM 출력을 제어하는 방법: OpenAI, Claude, Gemini, Ollama의 API 파라미터와 한계, 코드에서 꼭 확인할 사항.
+- LLM 출력 제어: JSON Schema와 제약 디코딩
+- 프롬프트만으로는 형식이 보장되지 않습니다. 스키마 제약은 완료된 응답에 적용됩니다. 파라미터와 한계를 설명합니다.
+- Structured Outputs는 완료된 응답이 스키마를 따르게 합니다. 거부, 잘림, 잘못된 값은 계속 확인해야 합니다.
+- Structured Outputs와 제약 디코딩으로 LLM 출력을 제어하는 방법: OpenAI, Claude, Gemini, Ollama의 API 파라미터와 한계, 코드에서 꼭 확인할 사항.
+- 프롬프트 기반 형식 지정은 자연어로 모델에 지시합니다(\"Return JSON with fields: name, email, score\"). 대체로 동작하지만 필드 이름과 타입이 강제되지 않으므로 오류 처리가 필요합니다. Function calling / Tool use는 구조를 형식적으로 정의하지만 Strict 모드가 없으면 스키마는 강한 힌트에 그칩니다. 제약 디코딩은 스키마를 벗어나는 토큰을 차단하므로 완료된 응답은 스키마에 맞습니다. 거부나 토큰 한도로 잘린 응답은 여전히 실패할 수 있습니다.
+- 2단계 방식은 1단계에서 Claude Opus 5.5(Anthropic)나 GPT-6.3 Astra(OpenAI) 같은 모델이 제약 없이 추론하게 하고, 2단계에서 그 텍스트를 스키마 제약이 있는 두 번째 호출에 넘깁니다. 두 번째 호출에는 Osmosis-Structure-0.6B 같은 소형 구조화 모델도 쓸 수 있습니다(개발사에 따르면 약 50만 개 예시로 학습).
+- Strict 없는 function calling
+- 설정 이름은 제공사마다 다릅니다. 아래 옵션은 모두 JSON Schema를 받지만 각자 제한이 있습니다.
+- `text.format`과 `strict: true`
+- Chat Completions는 `response_format`
+- `response_format`과 `schema`
+- `mime_type`은 `application/json`
+- `guided_json`은 v0.12.0에서 제거
+- 프롬프트에 스키마를 명시하는 것이 가장 간단한 출발점입니다. 특별한 API 기능은 필요 없지만 강제력은 없습니다. 필드 이름, 타입, 허용 값을 적고 객체만 반환하도록 요청하십시오.
+- 테스트할 출발점: Claude Opus 5.5는 Anthropic 프롬프트 가이드의 제안대로 XML 태그로 형식을 지정합니다. GPT-6.3 Astra는 입력 가까이에 번호를 붙인 형식 규칙을 둡니다. Gemini 4는 처음에 스키마를 적고 긴 프롬프트는 끝에서 반복합니다. 각 방식을 자체 입력으로 측정하십시오.
+- 우수한 구조화 출력 프롬프트란 (Claude)?
+- **Claude Opus 5.5(Anthropic)** — `<output_format>` 같은 XML 태그. 스키마 보장에는 응답 프리필 대신 `output_config.format` 사용(프리필은 오류 반환)
+- **GPT-6.3 Astra(OpenAI)** — 번호를 붙인 형식 규칙. 스키마 보장에는 Responses API의 `text.format`과 `strict: true`
+- **Gemini 4(Google DeepMind)** — 짧고 명확한 스키마. 강제하려면 `response_format`에 JSON Schema 전달
+- **Ollama의 로컬 모델**(예: Llama, Qwen, Mistral) — Ollama 문서의 권장대로 `format`에 스키마를 전달하고 프롬프트에도 설명
+- 모든 모델이 이 설정을 받는 것은 아닙니다. Anthropic의 Claude Opus 5.5 마이그레이션 가이드는 `temperature`, `top_p`, `top_k`를 생략하라고 안내하며, Microsoft의 Azure OpenAI 문서는 추론 모델에서 `temperature`, `top_p`, 두 가지 페널티를 지원하지 않는다고 표시합니다. 아래 표를 사용하기 전에 모델의 API 레퍼런스를 확인하십시오.
+- JSON을 강제하면 정확도가 떨어질 수 있습니다. gpt-4o로 실행한 BFCL function calling 벤치마크에서 BoundaryML(대안 파싱 방식을 제공하는 BAML 개발사)은 자유 출력 파싱 93.63%, OpenAI의 Strict function calling 91.37%를 보고했습니다. 작성자는 이후 다시 측정하지 않았다고 밝혔습니다.
+- 원리: 제약 디코딩은 현재 스키마 위치에 맞지 않는 토큰을 차단합니다. 스키마가 정수를 요구하는데 올바른 값이 `51.7`이면 모델은 정수만 반환할 수 있습니다. JSON은 유효하지만 값은 틀립니다. JSON 문자열 안의 추론은 이스케이프도 필요합니다. 한 번만 호출한다면 답변 필드 앞에 추론 필드를 두십시오.
+- 추론과 고정 형식이 모두 필요할 때 흔히 쓰는 구성: (1) **1단계** — 제약 없이 보냅니다: \"이 내용을 분석하고 추론 과정을 설명해 주십시오.\" (2) **2단계** — 1단계 텍스트를 Strict 스키마를 쓰는 소형 모델에 넘깁니다: \"이 분석에서 핵심 데이터를 추출해 이 JSON Schema로 반환하십시오.\"
+- 1단계는 자유롭게 두고 스키마는 2단계에만 적용합니다. 호출이 한 번 늘고 그 호출에서 값을 잘못 옮길 수도 있으므로 테스트 세트로 결과를 비교하십시오.
+- 모델이 올바르게 채우는 스키마는 어떻게 설계합니까?
+- 유효한 객체에도 잘못된 값이 들어갈 수 있습니다. 다음 방법이 위험을 줄입니다.
+- **판정 전에 근거** — 라벨이나 점수 앞에 짧은 `reasoning` 필드를 둡니다
+- **알 수 없음 허용** — `null`을 허용해 값을 지어내지 않게 합니다
+- **명확한 이름, 짧은 enum** — 코드가 처리하는 선택지만 둡니다
+- **지원 범위 확인** — 예를 들어 Claude는 재귀 스키마와 `oneOf`를 지원하지 않습니다
+- **파싱 후 검증** — 거부와 중지 사유를 확인한 뒤 값 범위와 업무 규칙을 검사합니다
+- 지원 여부는 다릅니다. 일부 최신 모델과 엔드포인트는 중지 시퀀스를 받지 않으므로 사용하는 모델의 API 레퍼런스를 확인하십시오.
+- JSON은 API 객체, 배열, 타입이 있는 데이터에 바로 대응하므로 프로덕션에서 흔히 쓰입니다. 제약 디코딩으로 강제하면 답변 품질이 달라질 수 있어 형식 선택은 아키텍처 결정입니다.
+- TOON(Token-Oriented Object Notation)은 모델 입력용 JSON 데이터 모델의 압축 표현입니다. 작성자는 구조가 균일한 객체 목록에 권장하며 깊게 중첩된 데이터에는 권장하지 않습니다. 입력은 TOON으로 인코딩하고 출력은 스키마 기반 JSON으로 요청할 수 있습니다.
+- EU에서 개인 데이터를 처리하는 팀은 GDPR 제6조의 적법 근거가 필요하며, 출력 스키마의 필드를 정할 때 설계 단계의 개인정보 보호(제25조)를 적용해야 합니다. 제22조는 법적 효과나 이와 유사한 중대한 영향이 있는, 자동 처리에만 근거한 결정을 다룹니다. 구조화 출력이 점수 산정이나 자격 판단에 쓰이면 해당될 수 있습니다.
+- 추론을 자체 서버에 두려면 Mistral을 포함한 오픈 웨이트 모델을 vLLM의 JSON Schema 제약(`structured_outputs` 필드)이나 Ollama로 실행할 수 있습니다. 자체 호스팅은 데이터 처리 위치를 통제하지만 그 자체로 GDPR 준수가 되는 것은 아닙니다.
+- Qwen(Alibaba)과 DeepSeek는 로컬에서 실행할 수 있는 오픈 웨이트 모델을 공개합니다. 중국의 생성형 AI 서비스 관리 잠정 조치(2023년)는 현지에서 대중에게 제공하는 서비스에 적용됩니다. 일본의 Ollama 운영을 포함한 자체 호스팅 환경에서는 Outlines, XGrammar 같은 라이브러리로 제약 디코딩을 사용할 수 있습니다. 이 절은 일반 정보이며 법률 자문이 아닙니다.
+- OpenAI의 복잡한 스키마 평가(2024년 8월): gpt-4-0613은 40% 미만, Structured Outputs를 쓴 gpt-4o-2024-08-06은 100%
+- BoundaryML 보고: Strict function calling 91.37%, 자유 출력 파싱 93.63%(gpt-4o, BFCL). 자체 작업으로 확인하십시오
+- `frequency_penalty`와 `presence_penalty`(-2.0~2.0)는 반복을 줄이지만 일부 추론 모델은 받지 않습니다
+- 중지 시퀀스는 API 수준에서 생성을 끝냅니다. 프롬프트의 부정 제약은 모델이 놓칠 수 있는 지시일 뿐입니다
+- temperature를 받는 모델에서는 사실 작업 0.0~0.3, 창작 0.7~1.0이며 1.2를 넘으면 일관성이 깨질 수 있습니다
+- 제약 디코딩에서는 스키마에 맞는 토큰만 고를 수 있어 정확도가 낮아질 수 있습니다.
+- 모델이 지원하면 API 수준의 중지 시퀀스나 스키마를 사용하십시오.
+- 같은 값도 모델마다 다르게 동작하며, 일부 최신 모델은 이 파라미터를 거부합니다.
+- [구조화 출력과 JSON Mode](/ko/prompt-engineering/structured-output-and-json-mode) — JSON mode와 스키마 제약 출력 비교
+- **API가 지원하면(OpenAI, Anthropic, Gemini) JSON Schema로 구조화 출력을 강제하십시오.** 필드 이름, 타입, 필수 필드, enum 값을 정의합니다. Strict 모드에서 완료된 응답은 스키마를 따르지만 거부와 잘림은 확인해야 합니다.
+- 그럴 수 있습니다. 대안 파싱 방식을 제공하는 BoundaryML은 gpt-4o의 BFCL 측정에서 자유 출력 파싱 93.63%, OpenAI의 Strict function calling 91.37%를 보고했습니다. 2.26포인트 차이이며 이후 재측정은 없습니다. 제약 디코딩은 더 나은 답으로 이어질 토큰이라도 스키마를 벗어나면 차단합니다. 추론 비중이 큰 작업은 2단계 구성을 시험해 보십시오.
+- 제약 디코딩은 생성 단계마다 스키마에 맞는 출력으로 이어질 수 있는 토큰을 판정하고 나머지를 차단합니다. 따라서 완료된 응답은 스키마에 맞으며, 거부와 잘림은 예외입니다. OpenAI는 `text.format`(Responses API) 또는 `response_format`(Chat Completions)과 `strict: true`로 제공합니다. Claude는 응답에 `output_config.format`, 도구 입력에 `strict: true`를 제공하며 함께 쓸 수 있습니다.
+- JSON은 타입이 있는 API 객체에 대응하고 주요 제공사가 스키마로 제약할 수 있어 일반적인 선택입니다. 이벤트 스트림과 배치 처리에는 JSONL, 표를 요구하는 시스템에는 CSV를 사용하십시오. XML 태그는 프롬프트 구조화에 유용하지만 출력으로는 검증이 더 어렵습니다.
+- 중지 시퀀스는 API/추론 수준에서 강제됩니다. 지정된 문자열이 생성되는 순간 모델은 생성을 중단합니다(모델과 엔드포인트가 지원하는 경우). 프롬프트 본문의 부정 제약("설명을 포함하지 마십시오", "마크다운 없음")은 모델에게 특정 출력을 피하도록 지시하지만 구속력이 없습니다. 두 가지를 모두 사용하십시오. 중지 시퀀스는 구조적 종료 보장에, 부정 제약은 콘텐츠 스타일 형성에 활용하십시오.
+- 구조화 출력에 의존하는 프롬프트는 어떻게 테스트합니까?
+- 모든 응답을 코드에서 파싱하고 스키마로 검증합니다. 빈 입력, 매우 긴 입력, 주제를 벗어난 입력 등 경계 사례를 포함한 고정 테스트 세트를 유지합니다. 중지 사유나 상태로 거부와 잘림을 확인하고, 필드 값을 기대값과 비교하며, 모델·프롬프트·스키마가 바뀔 때마다 다시 실행합니다.
+- LLM 출력에 JSON Schema를 강제하는 도구는 무엇입니까?
+- 호스팅 API: OpenAI Structured Outputs, Claude 구조화 출력, Gemini `response_format`. 자체 호스팅: vLLM `structured_outputs`, Ollama `format` 파라미터, Outlines나 XGrammar 같은 라이브러리. Pydantic(Python)과 Zod(TypeScript)는 스키마 정의와 응답 검증에 유용합니다.
+- 제약 디코딩을 쓰면 파이프라인이 GDPR을 준수하게 됩니까?
+- 아닙니다. 출력의 형식만 제어합니다. 개인 데이터가 포함되면 적법 근거(제6조), 처리자인 제공사와의 계약(제28조), EU 밖 이전에 대한 보호 조치가 계속 필요합니다. 자체 호스팅은 선택지일 뿐 자동 준수가 아닙니다. 법률 자문이 아닙니다.
+- 문서 처리, 문의 분류, ERP 데이터 입력처럼 소프트웨어가 결과를 읽는 반복 업무에 적합합니다. 스키마 하나로 시작해 모든 응답을 코드에서 검증하고, 고객·금전·법률에 영향을 주는 결과는 사람이 검토하십시오.
+- [OpenAI. Structured Outputs guide](https://developers.openai.com/api/docs/guides/structured-outputs) — 공식 가이드: `text.format`, `response_format`, Strict 모드, 거부와 불완전 출력
+- [OpenAI, 2024. Introducing Structured Outputs in the API](https://openai.com/index/introducing-structured-outputs-in-the-api/) — 복잡한 스키마 평가 결과가 담긴 2024년 8월 발표
+- [Anthropic. Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — `output_config.format`, strict tool use, 스키마 제한
+- [Anthropic. Claude Opus 5.5 migration guide](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide) — 제거된 샘플링 파라미터와 프리필
+- [Microsoft Learn. Azure OpenAI reasoning models](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/reasoning) — 추론 모델의 미지원 파라미터
+- [Google. Gemini structured output](https://aistudio.google.com/docs/structured-output) — Gemini API의 스키마 출력
+- [Ollama. Structured outputs](https://docs.ollama.com/capabilities/structured-outputs) — 로컬 모델용 `format` 파라미터
+- [vLLM. Structured outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html) — 자체 서버의 제약 출력
+- [TOON format](https://github.com/toon-format/toon) — 형식 정의와 부적합한 경우
+- [Osmosis-Structure-0.6B](https://huggingface.co/osmosis-ai/Osmosis-Structure-0.6B) — 모델 카드
+- [BoundaryML, 2025. \"Structured Outputs Create False Confidence\"](https://boundaryml.com/blog/structured-outputs-create-false-confidence) — BAML 개발사의 BFCL 비교
+- [Hannecke, 2025. \"Beyond JSON: Picking the Right Format for LLM Pipelines\"](https://www.linkedin.com/pulse/beyond-json-picking-right-format-llm-pipelines-michael-hannecke-ftnye) — LLM 파이프라인의 형식 선택

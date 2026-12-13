@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'Apache 2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // per github.com/zylon-ai/private-gpt README + docs.privategpt.dev: PrivateGPT does not run models itself, it connects to an external OpenAI-compatible inference server (Ollama/vLLM/llama.cpp/etc.); no hardware floor stated for the app layer itself beyond Python 3.11-3.13. Verified 2026-09-13
-  stars: 57500,
+  stars: 57680,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['docs'],
@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { localLlm: true, dockerDeploy: true, apiServer: true, multiFormat: true, citations: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-08', // GitHub API (latest release or push, whichever is newer), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/zylon-ai/private-gpt',
 }

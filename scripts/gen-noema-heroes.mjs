@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // One-off hero image generator for the Noema review article (9 locales).
-const BASE = 'http://localhost:3415';
+const BASE = process.env.BASE ?? 'http://localhost:3415';
 
 const SPECS = {
   en: {
@@ -10,7 +10,7 @@ const SPECS = {
       'Free on the Apple App Store — no subscription, no in-app purchases.',
       'Loads models in 5 formats: GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models.',
       'On-device document chat: import PDFs and EPUBs for grounded Q&A.',
-      '4.5/5 rating from only 26 ratings as of this review — a small early sample.',
+      '4.4/5 from 49 ratings on the US App Store: a small sample.',
     ],
   },
   de: {
@@ -20,7 +20,7 @@ const SPECS = {
       'Kostenlos im Apple App Store — kein Abonnement, keine In-App-Käufe.',
       'Lädt Modelle in 5 Formaten: GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models.',
       'Dokument-Chat auf dem Gerät: PDFs und EPUBs für fundierte Fragen und Antworten importieren.',
-      '4,5/5 Bewertung aus nur 26 Bewertungen zum Zeitpunkt dieses Tests — eine kleine Stichprobe.',
+      '4,4/5 aus 49 Bewertungen im US-App-Store: eine kleine Stichprobe.',
     ],
   },
   fr: {
@@ -30,7 +30,7 @@ const SPECS = {
       'Gratuite sur l’App Store d’Apple — sans abonnement ni achat intégré.',
       'Charge les modèles dans 5 formats : GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models.',
       'Chat de documents sur l’appareil : importez des PDF et EPUB pour des réponses fondées.',
-      'Note de 4,5/5 sur seulement 26 avis au moment de ce test — un échantillon restreint.',
+      '4,4/5 pour 49 avis sur l’App Store américain : un échantillon restreint.',
     ],
   },
   es: {
@@ -40,7 +40,7 @@ const SPECS = {
       'Gratis en la App Store de Apple — sin suscripción ni compras dentro de la app.',
       'Carga modelos en 5 formatos: GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models.',
       'Chat de documentos en el dispositivo: importa PDF y EPUB para respuestas fundamentadas.',
-      'Calificación de 4.5/5 con solo 26 valoraciones al momento de esta reseña — muestra pequeña.',
+      '4.4/5 con 49 valoraciones en la App Store de EE. UU.: muestra pequeña.',
     ],
   },
   pt: {
@@ -50,7 +50,7 @@ const SPECS = {
       'Gratuito na App Store da Apple — sem assinatura, sem compras no aplicativo.',
       'Carrega modelos em 5 formatos: GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models.',
       'Chat de documentos no dispositivo: importe PDFs e EPUBs para respostas fundamentadas.',
-      'Avaliação de 4,5/5 com apenas 26 avaliações no momento desta análise — amostra pequena.',
+      '4,4/5 com 49 avaliações na App Store dos EUA: amostra pequena.',
     ],
   },
   ja: {
@@ -60,7 +60,7 @@ const SPECS = {
       'Apple App Storeで無料 — サブスクリプションもアプリ内課金もなし。',
       '5つの形式でモデルを読み込み:GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models。',
       'オンデバイス文書チャット:PDFやEPUBをインポートして根拠のある回答。',
-      '評価4.5/5、評価数はわずか26件 — サンプルサイズは小さい。',
+      '米国App Storeで49件の評価、4.4/5。小さなサンプル。',
     ],
   },
   zh: {
@@ -70,17 +70,17 @@ const SPECS = {
       '在 Apple App Store 免费提供 — 无订阅,无应用内购买。',
       '支持5种模型格式:GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models。',
       '设备端文档聊天:导入 PDF 和 EPUB 获取有据可查的回答。',
-      '评分4.5/5,仅基于26条评价 — 样本量较小。',
+      '美国区 App Store 49 条评价,4.4/5,样本较小。',
     ],
   },
   ar: {
     title: 'مراجعة Noema (2026): ذكاء اصطناعي محلي متعدد الصيغ لأجهزة iPhone وiPad وMac',
     footer: 'دليل PromptQuorum',
     bullets: [
-      'مجاني على متجر تطبيقات Apple — لا اشتراك ولا مشتريات داخل التطبيق.',
-      'يُحمّل النماذج بخمس صيغ: GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation.',
-      'محادثة مستندات على الجهاز: استيراد PDF وEPUB للحصول على إجابات مبنية على الجهاز.',
-      'تقييم 4.5 من 5 بناءً على 26 تقييمًا فقط وقت هذه المراجعة — عينة صغيرة.',
+      'مجاني على متجر تطبيقات Apple — لا اشتراك ولا مشتريات داخل التطبيق',
+      'يُحمّل النماذج بخمس صيغ: GGUF, MLX, ExecuTorch, Core ML, Apple Foundation',
+      'محادثة مستندات على الجهاز: استيراد PDF وEPUB للحصول على إجابات مبنية على الجهاز',
+      '4.4 من 5 من 49 تقييمًا على المتجر الأمريكي: عينة صغيرة',
     ],
   },
   ko: {
@@ -90,7 +90,7 @@ const SPECS = {
       'Apple App Store에서 무료 — 구독 없음, 인앱 구매 없음.',
       '5가지 형식으로 모델 로드: GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models.',
       '온디바이스 문서 채팅: PDF와 EPUB를 가져와 근거 기반 답변.',
-      '이 리뷰 시점 기준 26개 평가만으로 4.5/5점 — 표본 크기가 작음.',
+      '미국 App Store 평가 49개, 4.4/5점. 작은 표본.',
     ],
   },
 };

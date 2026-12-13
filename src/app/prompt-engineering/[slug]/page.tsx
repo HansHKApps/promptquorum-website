@@ -116,7 +116,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   // Glossary-specific overrides for maximum CTR + keyword density
   const isGlossary = slug === 'prompt-engineering-glossary'
   const finalDesc = isGlossary
-    ? 'Essential glossary: 100+ prompt engineering terms with definitions, real-world examples, and 280+ citations. Core concepts, agents, safety, RAG, evaluation. Free beta.'
+    ? 'Glossary of 100+ prompt engineering terms with definitions and reference links: core concepts, agents, safety, RAG, ReAct, prompt chaining and evaluation.'
     : metaDesc
   // og-glossary-mindmap-2026.png (a custom mindmap infographic) was never produced —
   // fall back to the standard per-article generator route until one is created.
@@ -147,7 +147,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     alternates: generateAlternates(canonicalPath, selectedLang, hasTranslation, availableLangsForMeta, [...PATH_PREFIX_LANGS]),
     openGraph: {
       title: isGlossary ? 'Prompt Engineering Glossary: 100+ Essential Terms (2026)' : ogTitle,
-      description: isGlossary ? 'Essential glossary: 100+ prompt engineering terms with definitions, real-world examples, and 280+ citations. Core concepts, agents, safety, RAG, evaluation. Free beta.' : ogDesc,
+      description: isGlossary ? 'Glossary of 100+ prompt engineering terms with definitions and reference links: core concepts, agents, safety, RAG, ReAct, prompt chaining and evaluation.' : ogDesc,
       url: canonicalUrl,
       type: 'article',
       siteName: 'PromptQuorum',
@@ -160,7 +160,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       card: 'summary_large_image',
       site: '@promptquorum',
       title: isGlossary ? 'Prompt Engineering Glossary (100+ Terms)' : twTitle,
-      description: isGlossary ? 'Chain-of-Thought • RAG • Few-shot • Agents • Temperature • Token Limits. 100 searchable, cited, expert definitions.' : twDesc,
+      description: isGlossary ? 'Chain-of-Thought • RAG • Few-shot • Agents • Temperature • Token Limits. 100+ searchable definitions with reference links.' : twDesc,
       images: [finalOgImage],
     },
   }

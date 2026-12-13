@@ -1,0 +1,459 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- Yes. The core LlamaIndex framework ([github.com/run-llama/llama_index](https://github.com/run-llama/llama_index)) is free and open-source under the MIT license — you install it with pip and self-host it against your own LLM and vector database at no cost to LlamaIndex. LlamaParse, a separate hosted 
+- LlamaParse (formerly LlamaCloud): paid, credit-metered; 10,000 free credits per month, then $1.50 per 1,000 (Pay as you go)
+- Free Framework vs. Paid LlamaParse
+- Improving Retrieval Quality
+- llamaindex-retrieval-quality
+- LlamaParse is a separate, paid, usage-based platform for automated document parsing and extraction — not required to use the open-source framework
+- The core Python repository has 
+- LlamaIndex is developed by the company of the same name, which sells LlamaParse, a separate paid document platform. The repository README says the company\'s primary focus has shifted to LlamaParse, while the open-source framework remains available. Latest release: [v0.14.26](https://github.com/run-
+- Visual builders let you assemble a RAG pipeline by connecting pre-built nodes on a canvas — no Python required. That trades away fine-grained control: custom retrieval logic, non-standard chunking strategies, or anything outside the node library\'s pre-built blocks usually means dropping into a "cus
+- Is LlamaIndex Free, or Do You Need to Pay for LlamaParse (Formerly LlamaCloud)?
+- **The core LlamaIndex framework is free under the MIT license. You pay for the hosted LlamaParse platform (formerly LlamaCloud) only if you use it, and for any paid LLM API you connect.** The [pricing page](https://www.llamaindex.ai/pricing), (price date 13 December 2026) lists Pay as you go at $0 p
+- Open-source framework (pip install llama-index): free, MIT-licensed, self-hosted, no LlamaParse account or credits required
+- LlamaParse: paid, credit-metered parsing for layout-heavy PDFs, scanned documents, tables and charts
+- You do not need a LlamaParse account to build or run a RAG pipeline with the open-source framework; SimpleDirectoryReader reads plain text, Markdown and standard PDFs locally. For PDFs, also install llama-index-readers-file.
+- LlamaParse becomes relevant when a free parser produces poor chunks from multi-column layouts, embedded tables or handwriting
+- Prices are in US dollars; price date 13 December 2026. Check the [pricing page](https://www.llamaindex.ai/pricing) before budgeting a production deployment.
+- **A basic LlamaIndex RAG pipeline is five lines of Python: import, load documents, build an index, create a query engine, and query it.** By default it uses an in-memory vector store and OpenAI for both the language model and the embeddings. To run it locally, set Settings.llm and Settings.embed_mod
+- Set OPENAI_API_KEY for the default language model and embeddings. For local models instead, run pip install llama-index-llms-ollama and pip install llama-index-embeddings-huggingface and set both: Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/b
+- llamaindex-retrieval-quality
+- How Do You Improve Retrieval Quality in LlamaIndex?
+- **Start with chunking and the number of retrieved nodes, then add keyword search or reranking, and measure every change.** The core library defaults to chunks of 1,024 tokens with 20 tokens of overlap and returns the 2 most similar nodes per query ([constants.py](https://github.com/run-llama/llama_i
+- Chunking: set Settings.chunk_size and Settings.chunk_overlap before building the index, then rebuild it
+- More context: index.as_query_engine(similarity_top_k=5) retrieves five nodes instead of two, at the cost of a longer prompt
+- Keyword plus vector search: the llama-index-retrievers-bm25 package adds a BM25 retriever for exact terms such as product codes and names
+- Reranking: a [node postprocessor](https://developers.llamaindex.ai/python/framework/module_guides/querying/node_postprocessors/) filters or reorders retrieved nodes before the model sees them
+- Evaluation: the built-in [evaluation modules](https://developers.llamaindex.ai/python/framework/module_guides/evaluating/) score faithfulness and relevancy; run the same test questions after each change
+- PromptQuorum has not compared these settings; which one helps depends on your documents
+- No. LlamaIndex.TS (run-llama/LlamaIndexTS on GitHub) was archived by its maintainers and marked deprecated on April 30, 2026. The repository\'s own notice states the project "is deprecated and no longer maintained" and directs users toward the LlamaParse documentation instead of the TypeScript SDK.
+- You need every document-processing step to stay fully self-hosted with zero usage-based billing anywhere in the stack, including for complex PDF parsing — LlamaParse\'s credit pricing may not fit that constraint, though the core framework itself remains free
+- Mistake 2: Assuming you need LlamaParse to use LlamaIndex
+- LlamaParse is optional. The open-source framework installs with pip, runs against your own LLM and vector store, and handles plain text, Markdown, and standard PDFs without any paid account. LlamaParse only becomes relevant for complex document parsing (scanned pages, dense tables) that free loaders
+- Yes. The core Python framework is free and open-source under the MIT license. LlamaParse (formerly LlamaCloud), the company\'s hosted document platform, is optional: it includes 10,000 free credits per month on Pay as you go, then costs $1.50 per 1,000 credits (13 December 2026).
+- No. LlamaIndex is a Python (previously also TypeScript) library you import and write code against — there is no drag-and-drop canvas. For a visual, no-code approach to RAG or agent pipelines, evaluate Flowise, Langflow, or Dify instead. Note that the Flowise repository has been archived since August
+- What is LlamaParse, and do I need it?
+- LlamaParse is a separate, paid, usage-based platform from the same company, formerly called LlamaCloud, with Parse (document parsing) and Extract (structured extraction) for complex documents. You do not need it to use the open-source LlamaIndex framework — it only becomes useful when free document 
+- Yes. Set both the language model and the embedding model before building the index: install llama-index-llms-ollama and llama-index-embeddings-huggingface, then set Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-base-en-v1.5"). The official 
+- Yes. LlamaIndex\'s [Full-Stack Web Application guide](https://developers.llamaindex.ai/python/framework/understanding/putting_it_all_together/apps/) documents packaging a RAG pipeline behind a Flask/FastAPI-style backend and running it in a Docker container — no LlamaParse account or hosted service 
+- Is LlamaIndex open source?
+- Yes. The [run-llama/llama_index](https://github.com/run-llama/llama_index) repository is public and MIT-licensed. LlamaParse, the hosted service from the same company, is a separate paid product and not part of the open-source framework.
+- How do I install LlamaIndex in VS Code?
+- Open the VS Code terminal, create a virtual environment with python -m venv .venv, activate it, and run pip install llama-index. Then select .venv as the Python interpreter. The current [llama-index package](https://pypi.org/project/llama-index/) requires Python 3.11 or newer (below 4.0).
+- Which LlamaIndex reader or retriever should I use for web pages?
+- Loading web pages is the job of a reader, not a retriever: the llama-index-readers-web package includes SimpleWebPageReader, BeautifulSoupWebReader and TrafilaturaWebReader. Load the pages with one of them, build a VectorStoreIndex and use its retriever; add BM25 if exact terms matter. PromptQuorum 
+- What is the latest LlamaIndex version?
+- Version [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26) is the latest release, dated 13 November 2026. The last repository update was 12 December 2026.
+- Product overview, LlamaParse, and company positioning.
+- https://www.llamaindex.ai/pricing
+- Plans, monthly prices and credit costs.
+- https://developers.llamaindex.ai/python/framework/getting_started/starter_example_local/
+- Starter Tutorial (Local Models)
+- Official local setup with Ollama and a local embedding model.
+- LlamaParse Pricing (docs)
+- Plans, monthly prices and credit costs.
+- [Flowise Review: Visual LangChain Workflow Builder](/power-local-llm/flowise-ai-visual-workflow-builder-review) — the no-code alternative to LlamaIndex, for readers who want a visual canvas instead of Python. The Flowise repository has been archived since August 2026.
+- Ja. Das Kern-Framework von LlamaIndex ([github.com/run-llama/llama_index](https://github.com/run-llama/llama_index)) ist quelloffen und kostenlos unter der MIT-Lizenz — Sie installieren es per pip und hosten es selbst gegen Ihr eigenes LLM und Ihre eigene Vektordatenbank, ohne Kosten für LlamaIndex.
+- LlamaParse (früher LlamaCloud): kostenpflichtig nach Credits; 10.000 Credits pro Monat kostenlos, danach 1,50 $ je 1.000 (Pay as you go)
+- Kostenloses Framework vs. kostenpflichtiges LlamaParse
+- Retrieval-Qualität verbessern
+- llamaindex-retrieval-quality
+- LlamaParse ist eine separate, kostenpflichtige, nutzungsbasierte Plattform für automatisierte Dokumentenverarbeitung  und -extraktion — für das quelloffene Framework nicht erforderlich
+- Das Kern-Python-Repository hat 
+- LlamaIndex wird vom gleichnamigen Unternehmen entwickelt, das mit LlamaParse eine separate, kostenpflichtige Dokumentenplattform verkauft. Laut README des Repositorys liegt der Schwerpunkt des Unternehmens inzwischen auf LlamaParse, das quelloffene Framework bleibt verfügbar. Neueste Version: [v0.14
+- Visuelle Builder lassen Sie eine RAG-Pipeline durch Verbinden vorgefertigter Knoten auf einer Oberfläche zusammenbauen — ohne Python. Das kostet Feinkontrolle: individuelle Retrieval-Logik, unübliche Chunking-Strategien oder alles außerhalb der vorgefertigten Knoten-Bibliothek erfordert meist einen 
+- Ist LlamaIndex kostenlos, oder muss man für LlamaParse (früher LlamaCloud) bezahlen?
+- **Das Kern-Framework LlamaIndex ist unter der MIT-Lizenz kostenlos. Bezahlt wird nur die gehostete Plattform LlamaParse (früher LlamaCloud), falls Sie sie nutzen, sowie jede kostenpflichtige LLM-API, die Sie anbinden.** Die [Preisseite](https://www.llamaindex.ai/pricing) nennt (Stand 13. Dezember 20
+- Quelloffenes Framework (pip install llama-index): kostenlos, MIT-lizenziert, selbst gehostet, ohne LlamaParse-Konto oder Credits
+- LlamaParse: kostenpflichtiges, nach Credits abgerechnetes Parsen für layoutlastige PDFs, gescannte Dokumente, Tabellen und Diagramme
+- Für eine RAG-Pipeline mit dem quelloffenen Framework ist kein LlamaParse-Konto nötig; SimpleDirectoryReader liest reinen Text, Markdown und Standard-PDFs lokal. Für PDFs zusätzlich llama-index-readers-file installieren.
+- LlamaParse wird relevant, wenn ein kostenloser Parser aus mehrspaltigen Layouts, eingebetteten Tabellen oder Handschrift schlechte Chunks erzeugt
+- Preise in US-Dollar, Stand 13. Dezember 2026. Prüfen Sie vor der Budgetplanung die [Preisseite](https://www.llamaindex.ai/pricing).
+- **Eine einfache RAG-Pipeline mit LlamaIndex besteht aus fünf Zeilen Python: Import, Dokumente laden, Index bauen, Query Engine erzeugen, abfragen.** Standardmäßig nutzt sie einen Vektorspeicher im Arbeitsspeicher und OpenAI sowohl für das Sprachmodell als auch für die Embeddings. Für den lokalen Bet
+- Setzen Sie OPENAI_API_KEY für das Standard-Sprachmodell und die Embeddings. Für lokale Modelle stattdessen pip install llama-index-llms-ollama und pip install llama-index-embeddings-huggingface ausführen und beides setzen: Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEm
+- llamaindex-retrieval-quality
+- Wie verbessert man die Retrieval-Qualität in LlamaIndex?
+- **Beginnen Sie beim Chunking und der Zahl der abgerufenen Nodes, ergänzen Sie dann Stichwortsuche oder Reranking und messen Sie jede Änderung.** Die Kernbibliothek nutzt standardmäßig Chunks von 1.024 Tokens mit 20 Tokens Überlappung und liefert die 2 ähnlichsten Nodes pro Anfrage ([constants.py](ht
+- Chunking: Settings.chunk_size und Settings.chunk_overlap vor dem Indexaufbau setzen und den Index neu bauen
+- Mehr Kontext: index.as_query_engine(similarity_top_k=5) holt fünf statt zwei Nodes, um den Preis eines längeren Prompts
+- Stichwort- plus Vektorsuche: Das Paket llama-index-retrievers-bm25 ergänzt einen BM25-Retriever für exakte Begriffe wie Produktcodes und Namen
+- Reranking: Ein [Node-Postprocessor](https://developers.llamaindex.ai/python/framework/module_guides/querying/node_postprocessors/) filtert oder sortiert die abgerufenen Nodes, bevor das Modell sie sieht
+- Evaluation: Die eingebauten [Evaluationsmodule](https://developers.llamaindex.ai/python/framework/module_guides/evaluating/) bewerten Faithfulness und Relevanz; stellen Sie nach jeder Änderung dieselben Testfragen
+- PromptQuorum hat diese Einstellungen nicht verglichen; was hilft, hängt von Ihren Dokumenten ab
+- Nein. LlamaIndex.TS (run-llama/LlamaIndexTS auf GitHub) wurde von den Maintainern archiviert und am 30. April 2026 als eingestellt markiert. Der Hinweis im Repository selbst besagt, das Projekt "is deprecated and no longer maintained", und verweist Nutzer auf die LlamaParse-Dokumentation statt auf d
+- Sie jeden Dokumentenverarbeitungsschritt vollständig selbst gehostet ohne nutzungsbasierte Abrechnung im gesamten Stack benötigen, auch für komplexes PDF-Parsing — die Credit-Preise von LlamaParse passen dann eventuell nicht, das Kern-Framework selbst bleibt aber kostenlos
+- Fehler 2: Annehmen, LlamaParse sei für die Nutzung von LlamaIndex nötig
+- LlamaParse ist optional. Das quelloffene Framework wird per pip installiert, läuft gegen das eigene LLM und den eigenen Vektorspeicher und verarbeitet einfachen Text, Markdown und Standard-PDFs ohne kostenpflichtiges Konto. LlamaParse wird erst relevant bei komplexem Dokumenten-Parsing (gescannte Se
+- Ja. Das Python-Kern-Framework ist unter der MIT-Lizenz kostenlos und quelloffen. LlamaParse (früher LlamaCloud), die gehostete Dokumentenplattform des Unternehmens, ist optional: Pay as you go enthält 10.000 kostenlose Credits pro Monat, danach kosten 1.000 Credits 1,50 $ (13. Dezember 2026).
+- Nein. LlamaIndex ist eine Python- (früher auch TypeScript-) Bibliothek, die Sie importieren und gegen die Sie Code schreiben — es gibt keine Drag-and-drop-Oberfläche. Für einen visuellen No-Code-Ansatz bei RAG- oder Agenten-Pipelines Flowise, Langflow oder Dify prüfen. Beachten Sie: Das Flowise-Repo
+- Was ist LlamaParse, und brauche ich es?
+- LlamaParse ist eine separate, kostenpflichtige, nutzungsbasierte Plattform desselben Unternehmens, früher LlamaCloud genannt, mit Parse (Dokumenten-Parsing) und Extract (strukturierte Extraktion) für komplexe Dokumente. Für die Nutzung des quelloffenen LlamaIndex-Frameworks ist es nicht nötig — nütz
+- Ja. Setzen Sie vor dem Indexaufbau sowohl das Sprachmodell als auch das Embedding-Modell: llama-index-llms-ollama und llama-index-embeddings-huggingface installieren, dann Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-base-en-v1.5") setzen.
+- Ja. Der [Full-Stack Web Application Guide](https://developers.llamaindex.ai/python/framework/understanding/putting_it_all_together/apps/) von LlamaIndex beschreibt, wie eine RAG-Pipeline hinter einem Flask-/FastAPI-artigen Backend verpackt und in einem Docker-Container betrieben wird — ohne LlamaPar
+- Das quelloffene Framework läuft auf Ihrer eigenen Infrastruktur, sendet Text aber standardmäßig an OpenAI. Bei Self-Hosting mit selbst gehostetem LLM, Embedding-Modell und Vektorspeicher liegt die Datenverarbeitung vollständig in Ihrer eigenen Infrastruktur, was Artikel 28 DSGVO (Auftragsverarbeitun
+- Ist LlamaIndex Open Source?
+- Ja. Das Repository [run-llama/llama_index](https://github.com/run-llama/llama_index) ist öffentlich und MIT-lizenziert. LlamaParse, der gehostete Dienst desselben Unternehmens, ist ein separates kostenpflichtiges Produkt und nicht Teil des quelloffenen Frameworks.
+- Wie installiere ich LlamaIndex in VS Code?
+- Öffnen Sie das Terminal in VS Code, legen Sie mit python -m venv .venv eine virtuelle Umgebung an, aktivieren Sie sie und führen Sie pip install llama-index aus. Wählen Sie dann .venv als Python-Interpreter. Das aktuelle [Paket llama-index](https://pypi.org/project/llama-index/) verlangt Python 3.11
+- Welchen Reader oder Retriever nutze ich in LlamaIndex für Webseiten?
+- Webseiten lädt ein Reader, kein Retriever: Das Paket llama-index-readers-web enthält SimpleWebPageReader, BeautifulSoupWebReader und TrafilaturaWebReader. Laden Sie die Seiten damit, bauen Sie einen VectorStoreIndex und nutzen Sie dessen Retriever; ergänzen Sie BM25, wenn exakte Begriffe zählen. Pro
+- Was ist die neueste Version von LlamaIndex?
+- Stand 13. Dezember 2026: Die neueste Version ist [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26) vom 13. November 2026, die letzte Aktualisierung des Repositorys war am 12. Dezember 2026.
+- Produktübersicht, LlamaParse und Unternehmenspositionierung.
+- https://www.llamaindex.ai/pricing
+- Tarife, Monatspreise und Credit-Kosten.
+- https://developers.llamaindex.ai/python/framework/getting_started/starter_example_local/
+- Starter-Tutorial (lokale Modelle)
+- Offizielles lokales Setup mit Ollama und lokalem Embedding-Modell.
+- Tarife, Monatspreise und Credit-Kosten.
+- [Flowise-Rezension: Visueller LangChain-Workflow-Builder](/de/power-local-llm/flowise-ai-visual-workflow-builder-review) — die No-Code-Alternative zu LlamaIndex für alle, die statt Python eine visuelle Oberfläche wollen. Das Flowise-Repository ist seit August 2026 archiviert.
+- Oui. Le framework principal de LlamaIndex ([github.com/run-llama/llama_index](https://github.com/run-llama/llama_index)) est open source et gratuit sous licence MIT — vous l\'installez avec pip et l\'auto-hébergez avec votre propre LLM et votre propre base vectorielle, sans coût pour LlamaIndex. Lla
+- LlamaParse (ex-LlamaCloud) : payant, au crédit ; 10 000 crédits gratuits par mois, puis 1,50 $ les 1 000 (Pay as you go)
+- Framework gratuit vs. LlamaParse payant
+- Améliorer la qualité de la recherche
+- llamaindex-retrieval-quality
+- LlamaParse est une plateforme distincte, payante, à l\'usage, pour l\'analyse automatisée de documents et l\'extraction — non requise pour utiliser le framework open source
+- Le dépôt Python principal compte 
+- LlamaIndex est développé par l\'entreprise du même nom, qui vend LlamaParse, une plateforme documentaire payante distincte. Le README du dépôt indique que la priorité de l\'entreprise s\'est déplacée vers LlamaParse, tandis que le framework open source reste disponible. Dernière version : [v0.14.26]
+- Les constructeurs visuels permettent d\'assembler un pipeline RAG en connectant des nœuds préconstruits sur un canevas — sans Python. Cela sacrifie le contrôle fin : une logique de recherche personnalisée, des stratégies de découpage non standard, ou tout ce qui sort de la bibliothèque de nœuds préc
+- LlamaIndex est-il gratuit, ou faut-il payer LlamaParse (ex-LlamaCloud) ?
+- **Le framework principal LlamaIndex est gratuit sous licence MIT. Vous ne payez la plateforme hébergée LlamaParse (ex-LlamaCloud) que si vous l\'utilisez, ainsi que toute API LLM payante que vous connectez.** La [page tarifaire](https://www.llamaindex.ai/pricing), au 13 décembre 2026, indique Pay as
+- Framework open source (pip install llama-index) : gratuit, sous licence MIT, auto-hébergé, sans compte LlamaParse ni crédits
+- LlamaParse : parsing payant au crédit pour les PDF à mise en page complexe, les documents numérisés, les tableaux et les graphiques
+- Aucun compte LlamaParse n\'est nécessaire pour un pipeline RAG avec le framework open source ; SimpleDirectoryReader lit localement texte brut, Markdown et PDF standard. Pour les PDF, installez aussi llama-index-readers-file.
+- LlamaParse devient utile quand un parseur gratuit produit de mauvais chunks sur des colonnes multiples, des tableaux intégrés ou de l\'écriture manuscrite
+- Prix en dollars américains au 13 décembre 2026. Vérifiez la [page tarifaire](https://www.llamaindex.ai/pricing) avant de budgéter un déploiement.
+- **Un pipeline RAG de base avec LlamaIndex tient en cinq lignes de Python : importer, charger les documents, construire un index, créer un query engine, l\'interroger.** Par défaut, il utilise un stockage vectoriel en mémoire et OpenAI pour le modèle de langage comme pour les embeddings. Pour l\'exéc
+- Définissez OPENAI_API_KEY pour le modèle de langage et les embeddings par défaut. Pour des modèles locaux, exécutez plutôt pip install llama-index-llms-ollama et pip install llama-index-embeddings-huggingface et définissez les deux : Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = Hu
+- llamaindex-retrieval-quality
+- Comment améliorer la qualité de la recherche documentaire dans LlamaIndex ?
+- **Commencez par le découpage et le nombre de nœuds récupérés, puis ajoutez la recherche par mots-clés ou le reranking, et mesurez chaque changement.** La bibliothèque principale utilise par défaut des chunks de 1 024 tokens avec 20 tokens de recouvrement et renvoie les 2 nœuds les plus proches par r
+- Découpage : définissez Settings.chunk_size et Settings.chunk_overlap avant de construire l\'index, puis reconstruisez-le
+- Plus de contexte : index.as_query_engine(similarity_top_k=5) récupère cinq nœuds au lieu de deux, au prix d\'un prompt plus long
+- Mots-clés et vecteurs : le paquet llama-index-retrievers-bm25 ajoute un retriever BM25 pour les termes exacts comme les codes produits et les noms
+- Reranking : un [post-processeur de nœuds](https://developers.llamaindex.ai/python/framework/module_guides/querying/node_postprocessors/) filtre ou réordonne les nœuds récupérés avant que le modèle les lise
+- Évaluation : les [modules d\'évaluation](https://developers.llamaindex.ai/python/framework/module_guides/evaluating/) intégrés notent la fidélité et la pertinence ; reposez les mêmes questions de test après chaque changement
+- PromptQuorum n\'a pas comparé ces réglages ; leur effet dépend de vos documents
+- Non. LlamaIndex.TS (run-llama/LlamaIndexTS sur GitHub) a été archivé par ses mainteneurs et marqué obsolète le 30 avril 2026. La note du dépôt lui-même indique que le projet « is deprecated and no longer maintained » et redirige les utilisateurs vers la documentation LlamaParse plutôt que vers le SD
+- Vous avez besoin que chaque étape de traitement documentaire reste entièrement auto-hébergée sans aucune facturation à l\'usage dans toute la pile, y compris pour l\'analyse de PDF complexes — la tarification par crédits de LlamaParse peut ne pas convenir, bien que le framework principal lui-même re
+- Erreur 2 : penser que LlamaParse est nécessaire pour utiliser LlamaIndex
+- LlamaParse est optionnel. Le framework open source s\'installe avec pip, fonctionne avec votre propre LLM et votre propre base vectorielle, et gère le texte brut, le Markdown et les PDF standards sans aucun compte payant. LlamaParse ne devient pertinent que pour l\'analyse de documents complexes (pa
+- Oui. Le framework Python principal est gratuit et open source sous licence MIT. LlamaParse (ex-LlamaCloud), la plateforme documentaire hébergée de l\'entreprise, est facultative : Pay as you go inclut 10 000 crédits gratuits par mois, puis 1,50 $ les 1 000 crédits (13 décembre 2026).
+- Non. LlamaIndex est une bibliothèque Python (et anciennement TypeScript) que vous importez et sur laquelle vous écrivez du code — il n\'y a pas de canevas glisser-déposer. Pour une approche visuelle et no-code du RAG ou des pipelines d\'agents, évaluez plutôt Flowise, Langflow ou Dify. À noter : le 
+- Qu\'est-ce que LlamaParse, et en ai-je besoin ?
+- LlamaParse est une plateforme distincte, payante et à l\'usage, de la même entreprise, anciennement appelée LlamaCloud, avec Parse (analyse de documents) et Extract (extraction structurée) pour les documents complexes. Elle n\'est pas nécessaire pour utiliser le framework open source LlamaIndex — el
+- Oui. Définissez le modèle de langage et le modèle d\'embedding avant de construire l\'index : installez llama-index-llms-ollama et llama-index-embeddings-huggingface, puis définissez Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-base-en-v1.
+- Oui. Le [guide Full-Stack Web Application](https://developers.llamaindex.ai/python/framework/understanding/putting_it_all_together/apps/) de LlamaIndex explique comment empaqueter un pipeline RAG derrière un backend de type Flask/FastAPI et l\'exécuter dans un conteneur Docker — sans compte LlamaPar
+- LlamaIndex est-il open source ?
+- Oui. Le dépôt [run-llama/llama_index](https://github.com/run-llama/llama_index) est public et sous licence MIT. LlamaParse, le service hébergé de la même entreprise, est un produit payant distinct qui ne fait pas partie du framework open source.
+- Comment installer LlamaIndex dans VS Code ?
+- Ouvrez le terminal de VS Code, créez un environnement virtuel avec python -m venv .venv, activez-le et lancez pip install llama-index. Sélectionnez ensuite .venv comme interpréteur Python. Le [paquet llama-index](https://pypi.org/project/llama-index/) actuel exige Python 3.11 ou plus récent (inférie
+- Quel reader ou retriever LlamaIndex utiliser pour des pages web ?
+- Charger des pages web revient à un reader, pas à un retriever : le paquet llama-index-readers-web propose SimpleWebPageReader, BeautifulSoupWebReader et TrafilaturaWebReader. Chargez les pages avec l\'un d\'eux, construisez un VectorStoreIndex et utilisez son retriever ; ajoutez BM25 si les termes e
+- Quelle est la dernière version de LlamaIndex ?
+- Au 13 décembre 2026, la dernière version est [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26), publiée le 13 novembre 2026, et le dépôt a été mis à jour pour la dernière fois le 12 décembre 2026.
+- Présentation du produit, LlamaParse et positionnement de l\'entreprise.
+- https://www.llamaindex.ai/pricing
+- Offres, prix mensuels et coût en crédits.
+- https://developers.llamaindex.ai/python/framework/getting_started/starter_example_local/
+- Tutoriel de démarrage (modèles locaux)
+- Configuration locale officielle avec Ollama et un modèle d\'embedding local.
+- Offres, prix mensuels et coût en crédits.
+- [Avis Flowise : constructeur visuel de workflows LangChain](/fr/power-local-llm/flowise-ai-visual-workflow-builder-review) — l\'alternative no-code à LlamaIndex, pour les lecteurs qui veulent un canevas visuel plutôt que du Python. Le dépôt de Flowise est archivé depuis août 2026.
+- Sí. El framework principal de LlamaIndex ([github.com/run-llama/llama_index](https://github.com/run-llama/llama_index)) es de código abierto y gratuito bajo licencia MIT — se instala con pip y se autoaloja con tu propio LLM y tu propia base de datos vectorial, sin coste para LlamaIndex. LlamaParse, 
+- LlamaParse (antes LlamaCloud): de pago por créditos; 10.000 créditos gratis al mes, después 1,50 $ por cada 1.000 (Pay as you go)
+- Framework gratuito vs. LlamaParse de pago
+- Mejorar la calidad de recuperación
+- llamaindex-retrieval-quality
+- LlamaParse es una plataforma aparte, de pago por uso, para el análisis automatizado de documentos y la extracción — no es necesaria para usar el framework de código abierto
+- El repositorio Python principal tiene 
+- LlamaIndex lo desarrolla la empresa del mismo nombre, que vende LlamaParse, una plataforma documental de pago aparte. El README del repositorio indica que la prioridad de la empresa se ha desplazado a LlamaParse, mientras el framework de código abierto sigue disponible. Última versión: [v0.14.26](ht
+- Los creadores visuales permiten ensamblar un pipeline RAG conectando nodos ya construidos en un lienzo — sin Python. Eso sacrifica control fino: una lógica de recuperación personalizada, estrategias de fragmentación no estándar, o cualquier cosa fuera de la biblioteca de nodos predefinidos suele req
+- ¿LlamaIndex es gratis o hay que pagar LlamaParse (antes LlamaCloud)?
+- **El framework principal LlamaIndex es gratuito con licencia MIT. Solo pagas la plataforma alojada LlamaParse (antes LlamaCloud) si la usas, además de cualquier API de LLM de pago que conectes.** La [página de precios](https://www.llamaindex.ai/pricing), a 13 de diciembre de 2026, indica Pay as you 
+- Framework de código abierto (pip install llama-index): gratuito, licencia MIT, autoalojado, sin cuenta de LlamaParse ni créditos
+- LlamaParse: análisis de pago por créditos para PDF con maquetación compleja, documentos escaneados, tablas y gráficos
+- No necesitas cuenta de LlamaParse para un pipeline RAG con el framework de código abierto; SimpleDirectoryReader lee en local texto plano, Markdown y PDF estándar. Para los PDF, instala además llama-index-readers-file.
+- LlamaParse tiene sentido cuando un analizador gratuito genera malos fragmentos con varias columnas, tablas incrustadas o texto manuscrito
+- Precios en dólares estadounidenses a 13 de diciembre de 2026. Revisa la [página de precios](https://www.llamaindex.ai/pricing) antes de presupuestar un despliegue.
+- **Un pipeline RAG básico con LlamaIndex son cinco líneas de Python: importar, cargar documentos, construir un índice, crear un query engine y consultarlo.** Por defecto usa un almacén vectorial en memoria y OpenAI tanto para el modelo de lenguaje como para los embeddings. Para ejecutarlo en local, d
+- Define OPENAI_API_KEY para el modelo de lenguaje y los embeddings por defecto. Para usar modelos locales, ejecuta pip install llama-index-llms-ollama y pip install llama-index-embeddings-huggingface y define ambos: Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(
+- llamaindex-retrieval-quality
+- ¿Cómo mejorar la calidad de recuperación en LlamaIndex?
+- **Empieza por la fragmentación y el número de nodos recuperados, añade después búsqueda por palabras clave o reranking, y mide cada cambio.** La biblioteca principal usa por defecto fragmentos de 1.024 tokens con 20 tokens de solapamiento y devuelve los 2 nodos más similares por consulta ([constants
+- Fragmentación: define Settings.chunk_size y Settings.chunk_overlap antes de construir el índice y reconstrúyelo
+- Más contexto: index.as_query_engine(similarity_top_k=5) recupera cinco nodos en lugar de dos, a cambio de un prompt más largo
+- Palabras clave y vectores: el paquete llama-index-retrievers-bm25 añade un retriever BM25 para términos exactos como códigos de producto y nombres
+- Reranking: un [postprocesador de nodos](https://developers.llamaindex.ai/python/framework/module_guides/querying/node_postprocessors/) filtra o reordena los nodos recuperados antes de que el modelo los lea
+- Evaluación: los [módulos de evaluación](https://developers.llamaindex.ai/python/framework/module_guides/evaluating/) integrados puntúan fidelidad y relevancia; repite las mismas preguntas de prueba tras cada cambio
+- PromptQuorum no ha comparado estos ajustes; cuál ayuda depende de tus documentos
+- No. LlamaIndex.TS (run-llama/LlamaIndexTS en GitHub) fue archivado por sus mantenedores y marcado como obsoleto el 30 de abril de 2026. El propio aviso del repositorio indica que el proyecto "is deprecated and no longer maintained" y dirige a los usuarios hacia la documentación de LlamaParse en luga
+- Necesitas que cada paso del procesamiento de documentos permanezca totalmente autoalojado sin facturación por uso en ninguna parte del stack, incluido el análisis de PDF complejos — el precio por créditos de LlamaParse puede no encajar con esa restricción, aunque el framework principal en sí sigue s
+- Error 2: asumir que se necesita LlamaParse para usar LlamaIndex
+- LlamaParse es opcional. El framework de código abierto se instala con pip, funciona con tu propio LLM y tu propia base vectorial, y gestiona texto plano, Markdown y PDF estándar sin ninguna cuenta de pago. LlamaParse solo se vuelve relevante para el análisis de documentos complejos (páginas escanead
+- Sí. El framework principal de Python es gratuito y de código abierto con licencia MIT. LlamaParse (antes LlamaCloud), la plataforma documental alojada de la empresa, es opcional: Pay as you go incluye 10.000 créditos gratis al mes y después cuesta 1,50 $ por cada 1.000 créditos (13 de diciembre de 2
+- No. LlamaIndex es una biblioteca de Python (y antes también TypeScript) que importas y sobre la que escribes código — no hay lienzo de arrastrar y soltar. Para un enfoque visual y sin código de RAG o pipelines de agentes, evalúa Flowise, Langflow o Dify. Ten en cuenta que el repositorio de Flowise e
+- ¿Qué es LlamaParse y lo necesito?
+- LlamaParse es una plataforma aparte, de pago por uso, de la misma empresa, antes llamada LlamaCloud, con Parse (análisis de documentos) y Extract (extracción estructurada) para documentos complejos. No la necesitas para usar el framework de código abierto LlamaIndex — solo resulta útil cuando los ca
+- Sí. Define el modelo de lenguaje y el de embeddings antes de construir el índice: instala llama-index-llms-ollama y llama-index-embeddings-huggingface y define Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-base-en-v1.5"). El [tutorial local
+- Sí. La [guía Full-Stack Web Application](https://developers.llamaindex.ai/python/framework/understanding/putting_it_all_together/apps/) de LlamaIndex documenta cómo empaquetar un pipeline RAG detrás de un backend estilo Flask/FastAPI y ejecutarlo en un contenedor Docker — sin necesidad de cuenta en 
+- ¿LlamaIndex es de código abierto?
+- Sí. El repositorio [run-llama/llama_index](https://github.com/run-llama/llama_index) es público y tiene licencia MIT. LlamaParse, el servicio alojado de la misma empresa, es un producto de pago aparte y no forma parte del framework de código abierto.
+- ¿Cómo instalo LlamaIndex en VS Code?
+- Abre la terminal de VS Code, crea un entorno virtual con python -m venv .venv, actívalo y ejecuta pip install llama-index. Después selecciona .venv como intérprete de Python. El [paquete llama-index](https://pypi.org/project/llama-index/) actual requiere Python 3.11 o posterior (inferior a 4.0).
+- ¿Qué reader o retriever de LlamaIndex uso para páginas web?
+- Cargar páginas web es tarea de un reader, no de un retriever: el paquete llama-index-readers-web incluye SimpleWebPageReader, BeautifulSoupWebReader y TrafilaturaWebReader. Carga las páginas con uno de ellos, construye un VectorStoreIndex y usa su retriever; añade BM25 si importan los términos exact
+- ¿Cuál es la última versión de LlamaIndex?
+- A 13 de diciembre de 2026, la última versión es [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26), publicada el 13 de noviembre de 2026, y el repositorio se actualizó por última vez el 12 de diciembre de 2026.
+- Visión general del producto, LlamaParse y posicionamiento de la empresa.
+- https://www.llamaindex.ai/pricing
+- Planes, precios mensuales y coste en créditos.
+- https://developers.llamaindex.ai/python/framework/getting_started/starter_example_local/
+- Tutorial inicial (modelos locales)
+- Configuración local oficial con Ollama y un modelo de embeddings local.
+- Precios de LlamaParse (docs)
+- Planes, precios mensuales y coste en créditos.
+- [Reseña de Flowise: creador visual de flujos LangChain](/es/power-local-llm/flowise-ai-visual-workflow-builder-review) — la alternativa sin código a LlamaIndex, para quienes quieren un lienzo visual en lugar de Python. El repositorio de Flowise está archivado desde agosto de 2026.
+- Sim. O framework principal do LlamaIndex ([github.com/run-llama/llama_index](https://github.com/run-llama/llama_index)) é de código aberto e gratuito sob a licença MIT — você o instala com pip e hospeda por conta própria com seu próprio LLM e banco de dados vetorial, sem custo para o LlamaIndex. O L
+- LlamaParse (antigo LlamaCloud): pago por créditos; 10.000 créditos grátis por mês, depois US$ 1,50 a cada 1.000 (Pay as you go)
+- Framework gratuito vs. LlamaParse pago
+- Melhorar a qualidade da recuperação
+- llamaindex-retrieval-quality
+- O LlamaParse é uma plataforma separada, paga por uso, para análise automatizada de documentos e extração — não é necessária para usar o framework de código aberto
+- O repositório Python principal tem 
+- O LlamaIndex é desenvolvido pela empresa de mesmo nome, que vende o LlamaParse, uma plataforma de documentos paga e separada. O README do repositório diz que o foco principal da empresa passou para o LlamaParse, enquanto o framework de código aberto continua disponível. Última versão: [v0.14.26](htt
+- Construtores visuais permitem montar um pipeline RAG conectando nós pré-construídos em uma tela — sem Python. Isso troca controle refinado: lógica de recuperação personalizada, estratégias de fragmentação não padrão, ou qualquer coisa fora da biblioteca de nós pré-construídos geralmente exige um nó 
+- O LlamaIndex é grátis ou é preciso pagar pelo LlamaParse (antigo LlamaCloud)?
+- **O framework principal LlamaIndex é gratuito sob a licença MIT. Você paga pela plataforma hospedada LlamaParse (antigo LlamaCloud) apenas se a usar, além de qualquer API de LLM paga que conectar.** A [página de preços](https://www.llamaindex.ai/pricing), em 13 de dezembro de 2026, lista Pay as you 
+- Framework de código aberto (pip install llama-index): gratuito, licença MIT, auto-hospedado, sem conta LlamaParse nem créditos
+- LlamaParse: parsing pago por créditos para PDFs com layout complexo, documentos digitalizados, tabelas e gráficos
+- Você não precisa de conta LlamaParse para um pipeline RAG com o framework de código aberto; o SimpleDirectoryReader lê localmente texto simples, Markdown e PDFs padrão. Para PDFs, instale também llama-index-readers-file.
+- O LlamaParse passa a fazer sentido quando um parser gratuito gera chunks ruins com várias colunas, tabelas incorporadas ou escrita à mão
+- Preços em dólares americanos em 13 de dezembro de 2026. Confira a [página de preços](https://www.llamaindex.ai/pricing) antes de orçar uma implantação.
+- **Um pipeline RAG básico com LlamaIndex tem cinco linhas de Python: importar, carregar documentos, construir um índice, criar um query engine e consultá-lo.** Por padrão, ele usa um armazenamento vetorial em memória e a OpenAI tanto para o modelo de linguagem quanto para os embeddings. Para rodar lo
+- Defina OPENAI_API_KEY para o modelo de linguagem e os embeddings padrão. Para usar modelos locais, execute pip install llama-index-llms-ollama e pip install llama-index-embeddings-huggingface e defina os dois: Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model
+- llamaindex-retrieval-quality
+- Como melhorar a qualidade da recuperação no LlamaIndex?
+- **Comece pelo chunking e pelo número de nós recuperados, depois adicione busca por palavras-chave ou reranking e meça cada mudança.** A biblioteca principal usa por padrão chunks de 1.024 tokens com 20 tokens de sobreposição e retorna os 2 nós mais semelhantes por consulta ([constants.py](https://gi
+- Chunking: defina Settings.chunk_size e Settings.chunk_overlap antes de construir o índice e reconstrua-o
+- Mais contexto: index.as_query_engine(similarity_top_k=5) recupera cinco nós em vez de dois, ao custo de um prompt maior
+- Palavras-chave e vetores: o pacote llama-index-retrievers-bm25 adiciona um retriever BM25 para termos exatos como códigos de produto e nomes
+- Reranking: um [pós-processador de nós](https://developers.llamaindex.ai/python/framework/module_guides/querying/node_postprocessors/) filtra ou reordena os nós recuperados antes de o modelo lê-los
+- Avaliação: os [módulos de avaliação](https://developers.llamaindex.ai/python/framework/module_guides/evaluating/) integrados pontuam fidelidade e relevância; repita as mesmas perguntas de teste após cada mudança
+- A PromptQuorum não comparou esses ajustes; qual ajuda depende dos seus documentos
+- Não. O LlamaIndex.TS (run-llama/LlamaIndexTS no GitHub) foi arquivado por seus mantenedores e marcado como descontinuado em 30 de abril de 2026. O próprio aviso do repositório declara que o projeto "is deprecated and no longer maintained" e direciona os usuários para a documentação do LlamaParse em 
+- Você precisa que toda etapa de processamento de documentos permaneça totalmente hospedada por conta própria, sem cobrança por uso em nenhuma parte da stack, incluindo análise de PDFs complexos — o preço por créditos do LlamaParse pode não se encaixar nessa restrição, embora o framework principal em 
+- Erro 2: presumir que é preciso ter o LlamaParse para usar o LlamaIndex
+- O LlamaParse é opcional. O framework de código aberto se instala com pip, funciona com seu próprio LLM e banco vetorial, e lida com texto simples, Markdown e PDFs padrão sem nenhuma conta paga. O LlamaParse só se torna relevante para análise de documentos complexos (páginas escaneadas, tabelas densa
+- Sim. O framework Python principal é gratuito e de código aberto sob a licença MIT. O LlamaParse (antigo LlamaCloud), a plataforma de documentos hospedada da empresa, é opcional: o Pay as you go inclui 10.000 créditos grátis por mês e depois custa US$ 1,50 a cada 1.000 créditos (13 de dezembro de 202
+- Não. O LlamaIndex é uma biblioteca Python (e antes também TypeScript) que você importa e sobre a qual escreve código — não há tela de arrastar e soltar. Para uma abordagem visual e sem código para RAG ou pipelines de agentes, avalie Flowise, Langflow ou Dify. Observe que o repositório do Flowise est
+- O que é o LlamaParse, e eu preciso dele?
+- O LlamaParse é uma plataforma separada, paga por uso, da mesma empresa, antes chamada LlamaCloud, com Parse (análise de documentos) e Extract (extração estruturada) para documentos complexos. Você não precisa dele para usar o framework de código aberto LlamaIndex — ele só se torna útil quando carreg
+- Sim. Defina o modelo de linguagem e o de embeddings antes de construir o índice: instale llama-index-llms-ollama e llama-index-embeddings-huggingface e defina Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-base-en-v1.5"). O [tutorial local o
+- Sim. O [guia Full-Stack Web Application](https://developers.llamaindex.ai/python/framework/understanding/putting_it_all_together/apps/) do LlamaIndex documenta como empacotar um pipeline RAG atrás de um backend estilo Flask/FastAPI e executá-lo em um container Docker — sem precisar de conta no Llama
+- O LlamaIndex é de código aberto?
+- Sim. O repositório [run-llama/llama_index](https://github.com/run-llama/llama_index) é público e tem licença MIT. O LlamaParse, serviço hospedado da mesma empresa, é um produto pago separado e não faz parte do framework de código aberto.
+- Como instalar o LlamaIndex no VS Code?
+- Abra o terminal do VS Code, crie um ambiente virtual com python -m venv .venv, ative-o e execute pip install llama-index. Depois selecione .venv como interpretador Python. O [pacote llama-index](https://pypi.org/project/llama-index/) atual exige Python 3.11 ou mais recente (abaixo de 4.0).
+- Qual reader ou retriever do LlamaIndex usar para páginas web?
+- Carregar páginas web é tarefa de um reader, não de um retriever: o pacote llama-index-readers-web inclui SimpleWebPageReader, BeautifulSoupWebReader e TrafilaturaWebReader. Carregue as páginas com um deles, construa um VectorStoreIndex e use o retriever dele; acrescente BM25 se termos exatos forem i
+- Qual é a versão mais recente do LlamaIndex?
+- Em 13 de dezembro de 2026, a versão mais recente é a [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26), publicada em 13 de novembro de 2026, e o repositório foi atualizado pela última vez em 12 de dezembro de 2026.
+- Visão geral do produto, LlamaParse e posicionamento da empresa.
+- https://www.llamaindex.ai/pricing
+- Planos, preços mensais e custo em créditos.
+- https://developers.llamaindex.ai/python/framework/getting_started/starter_example_local/
+- Tutorial inicial (modelos locais)
+- Configuração local oficial com Ollama e um modelo de embeddings local.
+- Preços do LlamaParse (docs)
+- Planos, preços mensais e custo em créditos.
+- [Análise do Flowise: construtor visual de fluxos LangChain](/pt/power-local-llm/flowise-ai-visual-workflow-builder-review) — a alternativa sem código ao LlamaIndex, para quem quer uma tela visual em vez de Python. O repositório do Flowise está arquivado desde agosto de 2026.
+- はい。LlamaIndexのコアフレームワーク（github.com/run-llama/llama_index）はMITライセンスのオープンソースで無料です。pipでインストールし、自分のLLMとベクトルデータベースを使って自己ホストでき、LlamaIndex側への費用はかかりません。ドキュメントの自動解析・抽出を行う別サービスのLlamaParseは、無料のフレームワークに加えて従量課金クレジットが発生します。
+- LlamaParse（旧LlamaCloud）：クレジット制の有料サービス。毎月10,000クレジット無料、以降は1,000クレジットあたり1.50ドル（Pay as you go）
+- llamaindex-retrieval-quality
+- LlamaParseは別サービスで、自動ドキュメント解析と抽出のための有料・従量課金プラットフォーム — オープンソースフレームワークの利用に必須ではない
+- コアのPythonリポジトリのGitHubスター数は
+- LlamaIndexは同名の企業が開発しており、別製品の有料文書プラットフォームLlamaParseを販売しています。リポジトリのREADMEによると、同社の主な注力先はLlamaParseに移っていますが、オープンソースのフレームワークは引き続き利用できます。最新版は2026年11月13日公開の[v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26)、リポジトリの最終更新は2026年12月12日です。フレームワーク自体にLlamaParseのアカウントは不要です。
+- ビジュアルビルダーは、Pythonなしでキャンバス上の事前構築済みノードを接続することでRAGパイプラインを組み立てられます。その代わり細かな制御は失われます — カスタムの検索ロジック、標準的でないチャンク分割戦略、あるいは事前構築ノードライブラリの範囲外のものは、たいてい「カスタムコード」ノードを使うか、キャンバスを離れることになります。LlamaIndexにはキャンバスが一切なく、すべてのパイプラインは最初からあなたが書き、テストし、バージョン管理するPythonコードです。ビジュアルなアプローチを望むなら、Flowiseのレビューを参照するか、LangflowやDifyを直接検討してく
+- LlamaIndexは無料？LlamaParse（旧LlamaCloud）の料金は必要？
+- **LlamaIndexのコアフレームワークはMITライセンスで無料です。ホスト型のLlamaParse（旧LlamaCloud）を使う場合と、有料のLLM APIを接続する場合にのみ費用がかかります。** [料金ページ](https://www.llamaindex.ai/pricing)（2026年12月13日時点）では、Pay as you goは月額0ドルで毎月10,000クレジット無料、超過分は1,000クレジットあたり1.50ドル、Proは月額500ドルで400,000クレジット、超過分は1,000あたり1.25ドルです。パースは階層により1ページあたり1・3・10・25クレジット
+- オープンソースのフレームワーク（pip install llama-index）：無料、MITライセンス、セルフホスト。LlamaParseのアカウントもクレジットも不要
+- LlamaParse：複雑なレイアウトのPDF、スキャン文書、表、グラフ向けのクレジット制パース（有料）
+- オープンソース版でRAGパイプラインを作るのにLlamaParseのアカウントは不要。SimpleDirectoryReaderはプレーンテキスト、Markdown、標準的なPDFをローカルで読み込む。PDFを読むにはllama-index-readers-fileも追加でインストールします。
+- 段組み、埋め込み表、手書きで無料パーサーのチャンク品質が低い場合にLlamaParseが役立つ
+- 価格は米ドル建て（2026年12月13日時点）。本番導入の予算を組む前に[料金ページ](https://www.llamaindex.ai/pricing)を確認してください。
+- **LlamaIndexの基本的なRAGパイプラインは、インポート、文書の読み込み、インデックス構築、クエリエンジン作成、問い合わせのPython 5行です。** 既定ではメモリ上のベクトルストアを使い、言語モデルと埋め込みの両方にOpenAIを使います。ローカルで動かすには、インデックス構築前にSettings.llmとSettings.embed_modelを設定してください。言語モデルだけを設定すると、埋め込みのために文書の本文は引き続きOpenAIに送られます。
+- 既定の言語モデルと埋め込みを使う場合はOPENAI_API_KEYを設定します。ローカルモデルを使う場合は pip install llama-index-llms-ollama と pip install llama-index-embeddings-huggingface を実行し、両方を設定します：Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-base-en-v1.5")。
+- llamaindex-retrieval-quality
+- **まずチャンク分割と取得ノード数を調整し、次にキーワード検索やリランキングを加え、変更のたびに測定します。** コアライブラリの既定値はチャンクサイズ1,024トークン、オーバーラップ20トークンで、クエリごとに類似度上位2ノードを返します ([constants.py](https://github.com/run-llama/llama_index/blob/main/llama-index-core/llama_index/core/constants.py))。
+- チャンク分割：インデックス構築前にSettings.chunk_sizeとSettings.chunk_overlapを設定し、再構築する
+- コンテキストを増やす：index.as_query_engine(similarity_top_k=5) は2件ではなく5件のノードを取得する（プロンプトは長くなる）
+- キーワード検索とベクトル検索の併用：llama-index-retrievers-bm25パッケージで製品コードや固有名詞向けのBM25リトリーバーを追加する
+- リランキング：[ノードポストプロセッサ](https://developers.llamaindex.ai/python/framework/module_guides/querying/node_postprocessors/)が、モデルに渡す前に取得ノードを絞り込みまたは並べ替える
+- 評価：組み込みの[評価モジュール](https://developers.llamaindex.ai/python/framework/module_guides/evaluating/)で忠実性と関連性を採点し、変更のたびに同じテスト質問を実行する
+- PromptQuorumはこれらの設定を比較テストしていません。どれが有効かは文書次第です
+- いいえ。LlamaIndex.TS（GitHub上のrun-llama/LlamaIndexTS）はメンテナーによってアーカイブされ、2026年4月30日に非推奨と表示されました。リポジトリ自体の告知には、プロジェクトは「is deprecated and no longer maintained」（非推奨であり、もはやメンテナンスされていない）と記載されており、TypeScript SDKではなくLlamaParseのドキュメントを参照するよう利用者を誘導しています。
+- 複雑なPDF解析も含め、スタック全体のどこにも従量課金なしで、あらゆるドキュメント処理工程を完全に自己ホストのままにする必要がある場合 — LlamaParseのクレジット課金はこの制約に合わない可能性があるが、コアフレームワーク自体は引き続き無料である
+- 誤解2：LlamaIndexの利用にLlamaParseが必要だと思い込む
+- LlamaParseはオプションです。オープンソースフレームワークはpipでインストールでき、自分のLLMとベクトルストアで動作し、有料アカウントなしでプレーンテキスト、Markdown、標準的なPDFを処理します。LlamaParseが必要になるのは、無料のローダーではうまく扱えない複雑なドキュメント解析（スキャンされたページ、密度の高い表）の場合のみです。PDFを読むにはllama-index-readers-fileも追加でインストールします。
+- はい。コアのPythonフレームワークはMITライセンスの無料オープンソースです。同社のホスト型文書プラットフォームLlamaParse（旧LlamaCloud）は任意で、Pay as you goでは毎月10,000クレジットが無料、以降は1,000クレジットあたり1.50ドルです（2026年12月13日時点）。
+- いいえ。LlamaIndexはインポートしてコードを書く対象のPython（かつて一部はTypeScript）ライブラリであり、ドラッグ&ドロップのキャンバスはありません。RAGやエージェントパイプラインへのビジュアルなノーコードアプローチを望むなら、Flowise、Langflow、Difyを検討してください。なお、Flowiseのリポジトリは2026年8月からアーカイブされています。
+- LlamaParseは同じ企業が提供する別の有料従量課金プラットフォームで、旧称はLlamaCloudで、複雑な文書向けのParse（ドキュメント解析）とExtract（構造化抽出）を提供します。オープンソースのLlamaIndexフレームワークを使うのに必要ではなく、無料のドキュメントローダーが複雑なPDF、スキャンされたページ、密度の高い表でうまく機能しない場合にのみ有用になります。
+- はい。インデックス構築前に言語モデルと埋め込みモデルの両方を設定します。llama-index-llms-ollama と llama-index-embeddings-huggingface をインストールし、Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-base-en-v1.5") を指定します。公式の[ローカル向けチュートリアル](https://developers.llamaindex.ai/python/framewo
+- できます。LlamaIndexの[Full-Stack Web Applicationガイド](https://developers.llamaindex.ai/python/framework/understanding/putting_it_all_together/apps/)では、RAGパイプラインをFlask/FastAPI風のバックエンドにまとめ、Dockerコンテナで実行する方法を解説しています — LlamaParseアカウントやホスト型サービスは不要です。
+- はい。[run-llama/llama_index](https://github.com/run-llama/llama_index)リポジトリは公開されており、MITライセンスです。同社のホスト型サービスLlamaParseは別の有料製品で、オープンソースのフレームワークには含まれません。
+- VS CodeにLlamaIndexをインストールするには？
+- VS Codeのターミナルを開き、python -m venv .venv で仮想環境を作成して有効化し、pip install llama-index を実行します。次に.venvをPythonインタープリターに選びます。現在の[llama-indexパッケージ](https://pypi.org/project/llama-index/)にはPython 3.11以上（4.0未満）が必要です。
+- WebページにはLlamaIndexのどのリーダーやリトリーバーを使うべきですか？
+- Webページの読み込みはリトリーバーではなくリーダーの役割です。llama-index-readers-webパッケージにはSimpleWebPageReader、BeautifulSoupWebReader、TrafilaturaWebReaderがあります。いずれかで読み込み、VectorStoreIndexを構築してそのリトリーバーを使います。正確な用語が重要ならBM25を追加します。どのリーダーがあなたのサイトに最適かは、PromptQuorumではテストしていません。
+- 2026年12月13日時点で、最新版は2026年11月13日公開の[v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26)で、リポジトリの最終更新は2026年12月12日です。
+- 製品概要、LlamaParse、企業のポジショニング。
+- https://www.llamaindex.ai/pricing
+- https://developers.llamaindex.ai/python/framework/getting_started/starter_example_local/
+- Ollamaとローカル埋め込みモデルを使う公式の構成手順。
+- [Flowiseレビュー：ビジュアルなLangChainワークフロービルダー](/ja/power-local-llm/flowise-ai-visual-workflow-builder-review) — Pythonではなくビジュアルキャンバスを望む読者向けの、LlamaIndexのノーコード代替。Flowiseのリポジトリは2026年8月からアーカイブされています。
+- 可以。LlamaIndex的核心框架（github.com/run-llama/llama_index）基于MIT协议开源且免费——你可以用pip安装，并用自己的LLM和向量数据库自行托管，无需向LlamaIndex支付任何费用。LlamaParse是一个独立的托管平台，用于自动化文档解析与提取，在免费框架之外按用量收取积分费用。
+- LlamaParse（原 LlamaCloud）：按积分计费；每月 10,000 免费积分，之后每 1,000 积分 1.50 美元（Pay as you go）
+- llamaindex-retrieval-quality
+- LlamaParse是一个独立的付费按用量计费平台，用于自动化文档解析与提取——使用开源框架并不需要它
+- 核心 Python 仓库的 GitHub 星标数为 
+- LlamaIndex 由同名公司开发，该公司另行销售付费文档平台 LlamaParse。仓库 README 称公司的主要重心已转向 LlamaParse，开源框架仍然可用。最新版本：2026年11月13日发布的 [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26)；仓库最近更新：2026年12月12日。框架本身无需 LlamaParse 账户。
+- 可视化构建器让你无需Python，通过在画布上连接预构建节点来组装RAG管道。这种便利是以牺牲精细控制为代价的：自定义检索逻辑、非标准的分块策略，或任何超出预构建节点库范围的内容，通常需要使用「自定义代码」节点，或干脆放弃画布。LlamaIndex完全没有画布——每一个管道从一开始就是你编写、测试并纳入版本控制的Python代码。如果你更想要可视化方式，可以参考我们对Flowise的评测，或直接评估Langflow和Dify。请注意，Flowise 的仓库自2026年8月起已归档。
+- LlamaIndex 免费吗？还需要为 LlamaParse（原 LlamaCloud）付费吗？
+- **LlamaIndex 核心框架以 MIT 许可证免费提供。只有在使用托管平台 LlamaParse（原 LlamaCloud）或接入付费 LLM API 时才需要付费。** 截至2026年12月13日，[定价页面](https://www.llamaindex.ai/pricing)显示：Pay as you go 每月 0 美元，含每月 10,000 免费积分，之后每 1,000 积分 1.50 美元；Pro 每月 500 美元，含 400,000 积分，超出部分每 1,000 积分 1.25 美元。解析按层级每页消耗 1、3、10 或 25 积分；提取（含默认解析步骤）每页 8 至 6
+- 开源框架（pip install llama-index）：免费、MIT 许可、自行托管，无需 LlamaParse 账户或积分
+- LlamaParse：按积分付费的解析服务，适用于版式复杂的 PDF、扫描文档、表格和图表
+- 用开源框架搭建 RAG 流水线无需 LlamaParse 账户；SimpleDirectoryReader 可在本地读取纯文本、Markdown 和标准 PDF。读取 PDF 还需安装 llama-index-readers-file。
+- 当免费解析器处理多栏版式、嵌入表格或手写内容得到的分块质量差时，LlamaParse 才有必要
+- 价格为美元，截至2026年12月13日。为生产部署做预算前请查看[定价页面](https://www.llamaindex.ai/pricing)。
+- **一条基础的 LlamaIndex RAG 流水线只需五行 Python：导入、加载文档、构建索引、创建查询引擎、发起查询。** 默认使用内存向量存储，语言模型和嵌入模型都使用 OpenAI。要在本地运行，请在构建索引前同时设置 Settings.llm 和 Settings.embed_model；如果只设置语言模型，文档文本仍会发送给 OpenAI 做嵌入。
+- 使用默认语言模型和嵌入模型时，设置 OPENAI_API_KEY。改用本地模型时，运行 pip install llama-index-llms-ollama 和 pip install llama-index-embeddings-huggingface，并同时设置：Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-base-en-v1.5")。
+- llamaindex-retrieval-quality
+- **先调整分块和检索节点数，再加入关键词搜索或重排序，并对每次改动做测量。** 核心库默认分块大小为 1,024 个 token、重叠 20 个 token，每次查询返回最相似的 2 个节点 ([constants.py](https://github.com/run-llama/llama_index/blob/main/llama-index-core/llama_index/core/constants.py))。
+- 分块：构建索引前设置 Settings.chunk_size 和 Settings.chunk_overlap，然后重建索引
+- 增加上下文：index.as_query_engine(similarity_top_k=5) 检索五个节点而非两个，代价是提示词更长
+- 关键词加向量搜索：llama-index-retrievers-bm25 包提供 BM25 检索器，适合产品编号、名称等精确术语
+- 重排序：[节点后处理器](https://developers.llamaindex.ai/python/framework/module_guides/querying/node_postprocessors/)在模型读取之前过滤或重新排列检索到的节点
+- 评估：内置[评估模块](https://developers.llamaindex.ai/python/framework/module_guides/evaluating/)为忠实度和相关性打分；每次改动后用相同的测试问题复测
+- PromptQuorum 未对比过这些设置；哪种有效取决于你的文档
+- 不再维护。LlamaIndex.TS（GitHub上的run-llama/LlamaIndexTS）已被维护者归档，并于2026年4月30日标记为已弃用。仓库自身的公告写明该项目「is deprecated and no longer maintained」（已弃用且不再维护），并引导用户转向LlamaParse文档，而非TypeScript SDK。
+- 你需要整个技术栈中每一个文档处理环节都完全自行托管、不存在任何按用量计费，包括复杂PDF解析——LlamaParse的积分定价可能不符合这一约束，尽管核心框架本身依然免费
+- 误区二：以为使用LlamaIndex必须依赖LlamaParse
+- LlamaParse是可选的。开源框架用pip即可安装，可配合你自己的LLM和向量存储运行，且无需任何付费账户即可处理纯文本、Markdown和标准PDF。只有当免费加载器难以妥善处理复杂文档解析（如扫描页面、密集表格）时，LlamaParse才会变得有意义。读取 PDF 还需安装 llama-index-readers-file。
+- 是的。核心 Python 框架以 MIT 许可证免费开源。该公司的托管文档平台 LlamaParse（原 LlamaCloud）为可选项：Pay as you go 每月含 10,000 免费积分，之后每 1,000 积分 1.50 美元（2026年12月13日）。
+- 不是。LlamaIndex是一个需要导入并编写代码的Python（此前也包括TypeScript）库——没有拖拽式画布。若需要针对RAG或智能体管道的可视化无代码方案,请评估Flowise、Langflow或Dify。请注意，Flowise 的仓库自2026年8月起已归档。
+- LlamaParse是同一家公司提供的一个独立的付费按用量计费平台，原名 LlamaCloud，为复杂文档提供 Parse（文档解析）和 Extract（结构化提取）。使用开源LlamaIndex框架并不需要它——只有当免费文档加载器在复杂PDF、扫描页面或密集表格上表现不佳时,LlamaParse才会变得有用。
+- 可以。构建索引前同时设置语言模型和嵌入模型：安装 llama-index-llms-ollama 和 llama-index-embeddings-huggingface，然后设置 Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-base-en-v1.5")。官方[本地入门教程](https://developers.llamaindex.ai/python/framework/getting_started/starter_exa
+- 可以。LlamaIndex的[全栈Web应用指南](https://developers.llamaindex.ai/python/framework/understanding/putting_it_all_together/apps/)介绍了如何将RAG管道封装在Flask/FastAPI风格的后端之后，并在Docker容器中运行——无需LlamaParse账户或托管服务。
+- 是的。[run-llama/llama_index](https://github.com/run-llama/llama_index) 仓库公开且采用 MIT 许可证。同一公司的托管服务 LlamaParse 是单独的付费产品，不属于开源框架。
+- 如何在 VS Code 中安装 LlamaIndex？
+- 打开 VS Code 终端，用 python -m venv .venv 创建虚拟环境并激活，然后运行 pip install llama-index，再把 .venv 选为 Python 解释器。当前的 [llama-index 包](https://pypi.org/project/llama-index/)要求 Python 3.11 或更高（低于 4.0）。
+- 处理网页应使用 LlamaIndex 的哪个读取器或检索器？
+- 加载网页是读取器的工作，而不是检索器：llama-index-readers-web 包提供 SimpleWebPageReader、BeautifulSoupWebReader 和 TrafilaturaWebReader。用其中之一加载页面，构建 VectorStoreIndex 并使用其检索器；若精确术语重要，可加上 BM25。PromptQuorum 未测试哪个读取器对你的网站提取效果最好。
+- 截至2026年12月13日，最新版本是2026年11月13日发布的 [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26)，仓库最近更新于2026年12月12日。
+- https://www.llamaindex.ai/pricing
+- https://developers.llamaindex.ai/python/framework/getting_started/starter_example_local/
+- 使用 Ollama 和本地嵌入模型的官方本地配置。
+- [Flowise评测：可视化LangChain工作流构建器](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review) — 面向希望使用可视化画布而非Python的读者，LlamaIndex的无代码替代方案。Flowise 的仓库自2026年8月起已归档。
+- نعم. إطار عمل LlamaIndex الأساسي ([github.com/run-llama/llama_index](https://github.com/run-llama/llama_index)) مفتوح المصدر ومجاني بموجب رخصة MIT — تُثبّته عبر pip وتستضيفه ذاتيًا مقابل نموذج اللغة وقاعدة البيانات المتجهية الخاصين بك، دون أي تكلفة لـ LlamaIndex. أما LlamaParse، وهي منصة مستضافة منف
+- LlamaParse (المعروفة سابقًا بـ LlamaCloud): مدفوعة بالأرصدة؛ 10,000 رصيد مجاني شهريًا، ثم 1.50 دولار لكل 1,000 (Pay as you go)
+- الإطار المجاني مقابل LlamaParse المدفوعة
+- llamaindex-retrieval-quality
+- LlamaParse منصة منفصلة مدفوعة حسب الاستخدام لتحليل المستندات تلقائيًا واستخلاصها — غير مطلوبة لاستخدام الإطار مفتوح المصدر
+- يضم مستودع Python الأساسي 
+- تطوّر LlamaIndex شركة تحمل الاسم نفسه، وتبيع LlamaParse، وهي منصة مستندات مدفوعة ومنفصلة. يذكر ملف README في المستودع أن تركيز الشركة الأساسي انتقل إلى LlamaParse، مع بقاء الإطار مفتوح المصدر متاحًا. أحدث إصدار: [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26) بتاريخ 13 نوف
+- تتيح لك أدوات البناء البصرية تجميع خط أنابيب RAG بربط عُقد جاهزة على لوحة — دون Python. هذا يضحّي بالتحكم الدقيق: منطق استرجاع مخصص، أو استراتيجيات تقسيم غير قياسية، أو أي شيء خارج مكتبة العُقد الجاهزة يتطلب عادة عقدة "كود مخصص" أو التخلي عن اللوحة تمامًا. لا تملك LlamaIndex أي لوحة على الإطلاق — كل
+- هل LlamaIndex مجاني، أم يلزم الدفع مقابل LlamaParse (سابقًا LlamaCloud)؟
+- **إطار LlamaIndex الأساسي مجاني بموجب رخصة MIT. لا تدفع مقابل المنصة المستضافة LlamaParse (سابقًا LlamaCloud) إلا إذا استخدمتها، إضافة إلى أي واجهة LLM مدفوعة تربطها.** تذكر [صفحة الأسعار](https://www.llamaindex.ai/pricing)، كما في 13 ديسمبر 2026، خطة Pay as you go بسعر 0 دولار شهريًا مع 10,000 رصيد
+- الإطار مفتوح المصدر (pip install llama-index): مجاني برخصة MIT وذاتي الاستضافة، دون حساب LlamaParse أو أرصدة
+- LlamaParse: تحليل مدفوع بالأرصدة لملفات PDF المعقدة التخطيط والمستندات الممسوحة ضوئيًا والجداول والمخططات
+- لا تحتاج إلى حساب LlamaParse لبناء خط RAG بالإطار مفتوح المصدر؛ يقرأ SimpleDirectoryReader النص العادي وMarkdown وملفات PDF القياسية محليًا. لقراءة ملفات PDF ثبّت أيضًا llama-index-readers-file.
+- تصبح LlamaParse مفيدة عندما ينتج المحلل المجاني أجزاء ضعيفة من الأعمدة المتعددة أو الجداول المضمنة أو الخط اليدوي
+- الأسعار بالدولار الأمريكي كما في 13 ديسمبر 2026. راجع [صفحة الأسعار](https://www.llamaindex.ai/pricing) قبل وضع ميزانية النشر.
+- **يتكون خط RAG الأساسي في LlamaIndex من خمسة أسطر Python: الاستيراد، تحميل المستندات، بناء الفهرس، إنشاء محرك الاستعلام، ثم الاستعلام.** يستخدم افتراضيًا مخزن متجهات في الذاكرة ونماذج OpenAI للغة وللتضمين معًا. لتشغيله محليًا، اضبط Settings.llm وSettings.embed_model قبل بناء الفهرس؛ فإذا ضبطت نموذج 
+- اضبط OPENAI_API_KEY لنموذج اللغة والتضمين الافتراضيين. ولاستخدام نماذج محلية شغّل pip install llama-index-llms-ollama و pip install llama-index-embeddings-huggingface واضبط الاثنين: Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-base-en-v1.5
+- llamaindex-retrieval-quality
+- كيف تحسّن جودة الاسترجاع في LlamaIndex؟
+- **ابدأ بتقسيم النص وعدد العقد المسترجعة، ثم أضف البحث بالكلمات المفتاحية أو إعادة الترتيب، وقِس كل تغيير.** تستخدم المكتبة الأساسية افتراضيًا أجزاء من 1,024 رمزًا بتداخل 20 رمزًا، وتعيد أكثر عقدتين تشابهًا لكل استعلام ([constants.py](https://github.com/run-llama/llama_index/blob/main/llama-index-cor
+- التقسيم: اضبط Settings.chunk_size وSettings.chunk_overlap قبل بناء الفهرس ثم أعد بناءه
+- سياق أكبر: يسترجع index.as_query_engine(similarity_top_k=5) خمس عقد بدل اثنتين، مقابل موجّه أطول
+- كلمات مفتاحية مع متجهات: تضيف حزمة llama-index-retrievers-bm25 مسترجع BM25 للمصطلحات الدقيقة مثل رموز المنتجات والأسماء
+- إعادة الترتيب: يقوم [معالج العقد اللاحق](https://developers.llamaindex.ai/python/framework/module_guides/querying/node_postprocessors/) بتصفية العقد المسترجعة أو ترتيبها قبل أن يقرأها النموذج
+- التقييم: تقيس [وحدات التقييم](https://developers.llamaindex.ai/python/framework/module_guides/evaluating/) المدمجة الأمانة والصلة؛ أعد طرح أسئلة الاختبار نفسها بعد كل تغيير
+- لم تقارن PromptQuorum بين هذه الإعدادات؛ وأيها يفيد يعتمد على مستنداتك
+- لا. أُرشيفت LlamaIndex.TS (run-llama/LlamaIndexTS على GitHub) من قِبل القائمين على صيانتها وصُنّفت كمتوقفة في 30 أبريل 2026. ينص الإشعار في المستودع نفسه على أن المشروع "is deprecated and no longer maintained" (متوقف ولم يعد يُصان)، ويوجّه المستخدمين إلى وثائق LlamaParse بدلًا من حزمة TypeScript.
+- احتجت أن تبقى كل خطوة من معالجة المستندات مستضافة ذاتيًا بالكامل دون أي فوترة حسب الاستخدام في أي جزء من المجموعة التقنية، بما في ذلك تحليل ملفات PDF المعقدة — قد لا يناسب تسعير LlamaParse بالاعتمادات هذا القيد، مع أن الإطار الأساسي نفسه يبقى مجانيًا
+- الخطأ الثاني: افتراض أن LlamaParse ضرورية لاستخدام LlamaIndex
+- LlamaParse اختيارية. يُثبَّت الإطار مفتوح المصدر عبر pip، ويعمل مع نموذج اللغة وقاعدة التخزين المتجهية الخاصين بك، ويتعامل مع النص العادي وMarkdown وملفات PDF القياسية دون أي حساب مدفوع. لا تصبح LlamaParse مهمة إلا عند تحليل مستندات معقدة (صفحات ممسوحة ضوئيًا، جداول كثيفة) تتعامل معها أدوات التحميل 
+- نعم. إطار Python الأساسي مجاني ومفتوح المصدر برخصة MIT. ومنصة المستندات المستضافة LlamaParse (سابقًا LlamaCloud) اختيارية: تتضمن خطة Pay as you go عدد 10,000 رصيد مجاني شهريًا، ثم 1.50 دولار لكل 1,000 رصيد (13 ديسمبر 2026).
+- لا. LlamaIndex مكتبة Python (وكانت سابقًا أيضًا TypeScript) تستوردها وتكتب كودًا فوقها — لا توجد لوحة سحب وإفلات. لنهج بصري بلا كود لخطوط أنابيب RAG أو الوكلاء، قيّم Flowise أو Langflow أو Dify. لاحظ أن مستودع Flowise مؤرشف منذ أغسطس 2026.
+- ما هي LlamaParse، وهل أحتاجها؟
+- LlamaParse منصة منفصلة مدفوعة حسب الاستخدام من الشركة نفسها، كانت تُسمى LlamaCloud، وتقدّم Parse (تحليل المستندات) وExtract (الاستخلاص المُهيكل) للمستندات المعقدة. لا تحتاجها لاستخدام إطار LlamaIndex مفتوح المصدر — تصبح مفيدة فقط عندما تنتج أدوات تحميل المستندات المجانية نتائج ضعيفة على ملفات PDF ال
+- نعم. اضبط نموذج اللغة ونموذج التضمين قبل بناء الفهرس: ثبّت llama-index-llms-ollama و llama-index-embeddings-huggingface ثم اضبط Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-base-en-v1.5"). يستخدم [الدرس المحلي الرسمي](https://developers.ll
+- نعم. يوثّق [دليل Full-Stack Web Application](https://developers.llamaindex.ai/python/framework/understanding/putting_it_all_together/apps/) الخاص بـ LlamaIndex كيفية تغليف خط أنابيب RAG خلف واجهة خلفية على غرار Flask/FastAPI وتشغيله في حاوية Docker — دون الحاجة إلى حساب LlamaParse أو خدمة مستضافة.
+- هل LlamaIndex مفتوح المصدر؟
+- نعم. مستودع [run-llama/llama_index](https://github.com/run-llama/llama_index) علني وبرخصة MIT. أما LlamaParse، الخدمة المستضافة من الشركة نفسها، فهي منتج مدفوع منفصل وليست جزءًا من الإطار مفتوح المصدر.
+- كيف أثبّت LlamaIndex في VS Code؟
+- افتح الطرفية في VS Code، وأنشئ بيئة افتراضية بالأمر python -m venv .venv وفعّلها، ثم شغّل pip install llama-index، واختر .venv مفسّرًا لـ Python. تتطلب [حزمة llama-index](https://pypi.org/project/llama-index/) الحالية Python 3.11 أو أحدث (أقل من 4.0).
+- ما القارئ أو المسترجع المناسب في LlamaIndex لصفحات الويب؟
+- تحميل صفحات الويب مهمة القارئ لا المسترجع: تتضمن حزمة llama-index-readers-web القرّاء SimpleWebPageReader وBeautifulSoupWebReader وTrafilaturaWebReader. حمّل الصفحات بأحدها، وابنِ VectorStoreIndex واستخدم مسترجعه، وأضف BM25 إذا كانت المصطلحات الدقيقة مهمة. لم تختبر PromptQuorum أيّ قارئ يستخرج مواقع
+- ما أحدث إصدار من LlamaIndex؟
+- حتى 13 ديسمبر 2026، أحدث إصدار هو [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26) المنشور في 13 نوفمبر 2026، وآخر تحديث للمستودع في 12 ديسمبر 2026.
+- نظرة عامة على المنتج وLlamaParse وموقع الشركة.
+- https://www.llamaindex.ai/pricing
+- الخطط والأسعار الشهرية وتكلفة الأرصدة.
+- https://developers.llamaindex.ai/python/framework/getting_started/starter_example_local/
+- درس البدء (النماذج المحلية)
+- الإعداد المحلي الرسمي باستخدام Ollama ونموذج تضمين محلي.
+- الخطط والأسعار الشهرية وتكلفة الأرصدة.
+- [مراجعة Flowise: أداة بناء بصرية لسير عمل LangChain](/ar/power-local-llm/flowise-ai-visual-workflow-builder-review) — البديل بلا كود لـ LlamaIndex، لمن يريد لوحة بصرية بدلًا من Python. مستودع Flowise مؤرشف منذ أغسطس 2026.
+- 예. LlamaIndex의 핵심 프레임워크([github.com/run-llama/llama_index](https://github.com/run-llama/llama_index))는 MIT 라이선스로 오픈소스이며 무료입니다. pip로 설치해 직접 LLM과 벡터 데이터베이스를 이용해 셀프 호스팅할 수 있으며, LlamaIndex 측에 지불하는 비용은 없습니다. 문서를 자동으로 분석·추출하는 별도의 호스팅 플랫폼인 LlamaParse는 무료 프레임워크에 더해 사용량 기반 크레딧을 청구합니다.
+- LlamaParse(구 LlamaCloud): 크레딧 방식 유료; 매월 10,000 크레딧 무료, 이후 1,000 크레딧당 1.50달러(Pay as you go)
+- 무료 프레임워크 vs. 유료 LlamaParse
+- llamaindex-retrieval-quality
+- LlamaParse는 문서 자동 분석과 추출을 위한 별도의 유료 사용량 기반 플랫폼 — 오픈소스 프레임워크 사용에 필수는 아님
+- 핵심 Python 저장소의 GitHub 스타 수는 
+- LlamaIndex는 같은 이름의 회사가 개발하며, 이 회사는 별도의 유료 문서 플랫폼 LlamaParse를 판매합니다. 저장소 README에 따르면 회사의 주력은 LlamaParse로 옮겨 갔지만 오픈소스 프레임워크는 계속 사용할 수 있습니다. 최신 버전은 2026년 11월 13일의 [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26)이며 저장소는 2026년 12월 12일에 마지막으로 갱신되었습니다. 프레임워크 자체에는 LlamaParse 계정이 필요
+- 비주얼 빌더는 Python 없이 캔버스에서 사전 구축된 노드를 연결해 RAG 파이프라인을 조립할 수 있게 합니다. 그 대신 세밀한 제어는 희생됩니다 — 커스텀 검색 로직, 비표준 청킹 전략, 사전 구축된 노드 라이브러리 범위를 벗어나는 모든 것은 대개 "커스텀 코드" 노드를 쓰거나 캔버스를 벗어나야 합니다. LlamaIndex에는 캔버스가 전혀 없습니다 — 모든 파이프라인은 처음부터 작성하고 테스트하고 버전 관리하는 Python 코드입니다. 비주얼 방식을 원한다면 Flowise 리뷰를 참고하거나 Langflow와 Dify를 직접 검
+- LlamaIndex는 무료인가요, LlamaParse(구 LlamaCloud) 비용을 내야 하나요?
+- **LlamaIndex 핵심 프레임워크는 MIT 라이선스로 무료입니다. 호스팅 플랫폼 LlamaParse(구 LlamaCloud)를 사용하거나 유료 LLM API를 연결할 때만 비용이 듭니다.** 2026년 12월 13일 기준 [가격 페이지](https://www.llamaindex.ai/pricing)에 따르면 Pay as you go는 월 0달러에 매월 10,000 크레딧이 무료이고 이후 1,000 크레딧당 1.50달러이며, Pro는 월 500달러에 400,000 크레딧, 초과분은 1,000당 1.25달러입니다. 파싱은 등급에 
+- 오픈소스 프레임워크(pip install llama-index): 무료, MIT 라이선스, 자체 호스팅, LlamaParse 계정이나 크레딧 불필요
+- LlamaParse: 복잡한 레이아웃의 PDF, 스캔 문서, 표, 차트를 위한 크레딧 방식 유료 파싱
+- 오픈소스 프레임워크로 RAG 파이프라인을 만드는 데 LlamaParse 계정은 필요 없습니다. SimpleDirectoryReader가 일반 텍스트, Markdown, 표준 PDF를 로컬에서 읽습니다. PDF를 읽으려면 llama-index-readers-file도 설치하세요.
+- 다단 레이아웃, 삽입된 표, 손글씨에서 무료 파서의 청크 품질이 낮을 때 LlamaParse가 유용합니다
+- 가격은 2026년 12월 13일 기준 미국 달러입니다. 운영 예산을 잡기 전에 [가격 페이지](https://www.llamaindex.ai/pricing)를 확인하세요.
+- **LlamaIndex의 기본 RAG 파이프라인은 가져오기, 문서 로드, 인덱스 생성, 쿼리 엔진 생성, 질의의 Python 5줄입니다.** 기본값은 메모리 벡터 저장소이며 언어 모델과 임베딩 모두 OpenAI를 사용합니다. 로컬로 실행하려면 인덱스를 만들기 전에 Settings.llm과 Settings.embed_model을 모두 설정하세요. 언어 모델만 설정하면 문서 본문은 임베딩을 위해 계속 OpenAI로 전송됩니다.
+- 기본 언어 모델과 임베딩을 쓰려면 OPENAI_API_KEY를 설정합니다. 로컬 모델을 쓰려면 pip install llama-index-llms-ollama 및 pip install llama-index-embeddings-huggingface를 실행하고 둘 다 설정하세요: Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-base-en-v1.5").
+- llamaindex-retrieval-quality
+- LlamaIndex의 검색 품질은 어떻게 높이나요?
+- **청크 분할과 검색 노드 수부터 조정한 뒤 키워드 검색이나 리랭킹을 추가하고, 변경할 때마다 측정하세요.** 핵심 라이브러리의 기본값은 청크 1,024 토큰, 중첩 20 토큰이며 질의당 가장 유사한 노드 2개를 반환합니다 ([constants.py](https://github.com/run-llama/llama_index/blob/main/llama-index-core/llama_index/core/constants.py)).
+- 청크 분할: 인덱스를 만들기 전에 Settings.chunk_size와 Settings.chunk_overlap을 설정하고 다시 만듭니다
+- 더 많은 컨텍스트: index.as_query_engine(similarity_top_k=5)는 2개 대신 5개 노드를 가져오며 프롬프트가 길어집니다
+- 키워드와 벡터 검색 결합: llama-index-retrievers-bm25 패키지는 제품 코드나 이름 같은 정확한 용어를 위한 BM25 리트리버를 제공합니다
+- 리랭킹: [노드 후처리기](https://developers.llamaindex.ai/python/framework/module_guides/querying/node_postprocessors/)가 모델이 읽기 전에 검색된 노드를 거르거나 순서를 바꿉니다
+- 평가: 내장 [평가 모듈](https://developers.llamaindex.ai/python/framework/module_guides/evaluating/)이 충실성과 관련성을 채점합니다. 변경할 때마다 같은 테스트 질문을 실행하세요
+- PromptQuorum은 이 설정들을 비교 테스트하지 않았습니다. 효과는 문서에 따라 다릅니다
+- 아닙니다. LlamaIndex.TS(GitHub의 run-llama/LlamaIndexTS)는 유지보수 담당자들에 의해 아카이브되었으며 2026년 4월 30일에 지원 종료로 표시되었습니다. 저장소 자체의 공지에는 프로젝트가 "is deprecated and no longer maintained"(지원 종료되었으며 더 이상 유지보수되지 않음)라고 명시되어 있으며, 사용자를 TypeScript SDK 대신 LlamaParse 문서로 안내합니다.
+- 복잡한 PDF 분석을 포함해 스택 전체 어디에서도 사용량 기반 과금 없이 모든 문서 처리 단계를 완전히 셀프 호스팅으로 유지해야 하는 경우 — 핵심 프레임워크 자체는 여전히 무료이지만, LlamaParse의 크레딧 요금제는 이 제약에 맞지 않을 수 있습니다
+- 실수 2: LlamaIndex를 쓰려면 LlamaParse가 필요하다고 가정하기
+- LlamaParse는 선택 사항입니다. 오픈소스 프레임워크는 pip로 설치되고, 자신의 LLM과 벡터 스토어로 작동하며, 유료 계정 없이도 일반 텍스트, Markdown, 표준 PDF를 처리합니다. LlamaParse는 무료 로더가 잘 처리하지 못하는 복잡한 문서 분석(스캔된 페이지, 밀도 높은 표)에서만 필요해집니다. PDF를 읽으려면 llama-index-readers-file도 설치하세요.
+- 네. 핵심 Python 프레임워크는 MIT 라이선스의 무료 오픈소스입니다. 회사의 호스팅 문서 플랫폼 LlamaParse(구 LlamaCloud)는 선택 사항으로, Pay as you go에는 매월 10,000 무료 크레딧이 포함되고 이후 1,000 크레딧당 1.50달러입니다(2026년 12월 13일).
+- 아닙니다. LlamaIndex는 임포트해서 코드를 작성하는 Python(과거에는 TypeScript도) 라이브러리이며, 드래그 앤 드롭 캔버스가 없습니다. RAG나 에이전트 파이프라인에 비주얼 노코드 방식을 원한다면 Flowise, Langflow, Dify를 검토하십시오. 참고로 Flowise 저장소는 2026년 8월부터 보관(archived) 상태입니다.
+- LlamaParse는 무엇이며, 꼭 필요합니까?
+- LlamaParse는 같은 회사가 제공하는 별도의 유료 사용량 기반 플랫폼으로, 이전 이름은 LlamaCloud이며, 복잡한 문서를 위한 Parse(문서 분석)와 Extract(구조화된 추출)를 제공합니다. 오픈소스 LlamaIndex 프레임워크를 사용하는 데는 필요하지 않으며, 무료 문서 로더가 복잡한 PDF, 스캔된 페이지, 밀도 높은 표에서 좋지 않은 결과를 낼 때만 유용해집니다.
+- 가능합니다. 인덱스를 만들기 전에 언어 모델과 임베딩 모델을 모두 설정하세요. llama-index-llms-ollama 및 llama-index-embeddings-huggingface를 설치한 뒤 Settings.llm = Ollama(model="llama3.1"), Settings.embed_model = HuggingFaceEmbedding(model_name="BAAI/bge-base-en-v1.5")를 지정합니다. 공식 [로컬 입문 튜토리얼](https://developers.llamaindex.ai/python/fra
+- 예. LlamaIndex의 [Full-Stack Web Application 가이드](https://developers.llamaindex.ai/python/framework/understanding/putting_it_all_together/apps/)는 RAG 파이프라인을 Flask/FastAPI 방식의 백엔드로 감싸 Docker 컨테이너에서 실행하는 방법을 설명합니다 — LlamaParse 계정이나 호스팅 서비스가 필요하지 않습니다.
+- 네. [run-llama/llama_index](https://github.com/run-llama/llama_index) 저장소는 공개되어 있고 MIT 라이선스입니다. 같은 회사의 호스팅 서비스 LlamaParse는 별도의 유료 제품이며 오픈소스 프레임워크에 포함되지 않습니다.
+- VS Code에 LlamaIndex를 설치하려면 어떻게 하나요?
+- VS Code 터미널을 열고 python -m venv .venv로 가상 환경을 만들어 활성화한 다음 pip install llama-index를 실행합니다. 그런 다음 .venv를 Python 인터프리터로 선택하세요. 현재 [llama-index 패키지](https://pypi.org/project/llama-index/)는 Python 3.11 이상(4.0 미만)이 필요합니다.
+- 웹 페이지에는 LlamaIndex의 어떤 리더나 리트리버를 써야 하나요?
+- 웹 페이지를 불러오는 일은 리트리버가 아니라 리더의 역할입니다. llama-index-readers-web 패키지에는 SimpleWebPageReader, BeautifulSoupWebReader, TrafilaturaWebReader가 있습니다. 그중 하나로 페이지를 불러와 VectorStoreIndex를 만들고 그 리트리버를 사용하며, 정확한 용어가 중요하면 BM25를 추가하세요. 어떤 리더가 사용자의 사이트를 가장 잘 추출하는지는 PromptQuorum이 테스트하지 않았습니다.
+- LlamaIndex의 최신 버전은 무엇인가요?
+- 2026년 12월 13일 기준, 최신 버전은 2026년 11월 13일에 공개된 [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26)이며 저장소는 2026년 12월 12일에 마지막으로 갱신되었습니다.
+- 제품 개요, LlamaParse, 기업의 포지셔닝.
+- https://www.llamaindex.ai/pricing
+- https://developers.llamaindex.ai/python/framework/getting_started/starter_example_local/
+- Ollama와 로컬 임베딩 모델을 사용하는 공식 로컬 설정.
+- [Flowise 리뷰: 비주얼 LangChain 워크플로 빌더](/ko/power-local-llm/flowise-ai-visual-workflow-builder-review) — Python 대신 비주얼 캔버스를 원하는 독자를 위한, LlamaIndex의 노코드 대안. Flowise 저장소는 2026년 8월부터 보관(archived) 상태입니다.

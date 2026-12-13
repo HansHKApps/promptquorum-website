@@ -1,0 +1,914 @@
+
+## 2026-12-13 (vs origin/main)
+- Developers and technically comfortable users who want a local-first, tool-using AI agent that browses, edits files, and runs shell commands without sending prompts to a cloud model by default
+- Atomic Agent is a free, open-source, MIT-licensed AI agent from the AtomicBot-ai GitHub organization that browses, edits files, and runs approved shell commands on your own machine. It comes as a [desktop app](https://atomicagent.io/download/) for macOS, Windows, and Linux and as a command-line tool
+- Atomic Agent review: a free, MIT-licensed local AI agent with a desktop app and CLI, built on llama.cpp. Install steps, platforms, privacy and limits.
+- Atomic Agent is a free, MIT-licensed, open-source AI agent that browses, edits files, and runs approved shell commands, using local models through llama.cpp by default. You can use it as a desktop app for macOS, Windows, and Linux or as a command-line tool.
+- The tool costs nothing: its code is published under the MIT license. It runs models locally by default, so no cloud account or API key is needed. Cloud providers such as OpenAI, OpenRouter, or Gemini are optional and are billed by that provider, not by Atomic Agent.
+- Latest releases: CLI v0.12.0 and Desktop v0.0.14 (December 8, 2026); the project labels the CLI a developer preview
+- Platforms: macOS (Apple Silicon and Intel), Windows (x64, ARM64 desktop app), Linux (x64/arm64)
+- Intel Macs can run the desktop app, but need Ollama or LM Studio to serve local models
+- Anonymous usage stats and crash reports are on by default and can be switched off
+- GitHub: AtomicBot-ai/atomic-agent, ${st_en('atomic-agent', 'bare')} stars; last repository update December 9, 2026
+- Atomic Agent is a free, MIT-licensed, open-source AI agent with a desktop app and a command-line version that browses, edits files, and runs approved shell commands using local models by default.
+- Instead of only chatting, Atomic Agent acts: it can drive a browser, change files on disk, and run commands you approve. You can use it in a desktop window or in a terminal, with a model that runs on your own hardware unless you choose a cloud provider.
+- MIT license — free, including commercial use, with the source code open on GitHub
+- Desktop app for macOS, Windows, and Linux, plus a terminal version installed with one curl or PowerShell command
+- Local inference by default through llama.cpp, with the project\'s own "TurboQuant" work aimed at fitting long sessions into less memory
+- Approval prompts for shell commands, file writes, and other risky actions at the default level
+- Optional cloud model providers, a "Fusion" mode that combines a planning model with worker models, and Telegram or Discord remote control
+- The project publishes its own GAIA Level 1 benchmark score and OpenRouter usage figures — treat both as vendor-reported
+- ${st_en('atomic-agent', 'bare')} GitHub stars; latest releases dated December 8, 2026
+- PromptQuorum has not tested Atomic Agent. This review is based on the project\'s website, GitHub repository, release notes, and privacy policy.
+- Atomic Agent is a local-first agent with public source code, maintained under the [AtomicBot-ai GitHub organization](https://github.com/AtomicBot-ai/atomic-agent) by the team behind Atomic Bot. It acts on your machine — browsing the web, editing files, and running shell commands you approve — and ke
+- Browser control: drives a Chromium-family browser to look things up and act on web pages
+- Files and shell: reads, edits, and searches files and runs approved commands; git tools are included
+- Memory and schedules: keeps notes and sessions locally and can run scheduled or overnight tasks
+- Extensions: Model Context Protocol (MCP) servers, skills, plugins, and optional Composio app connections
+- Import: can bring over data from tools such as Claude Code, Codex, Hermes, and OpenClaw
+- Models: managed local models by default, existing Ollama or LM Studio servers, or cloud providers with your own keys
+- See the [Atomic Agent GitHub repository](https://github.com/AtomicBot-ai/atomic-agent) for the current README and release notes — the project calls the CLI a developer preview, so commands and settings can change between releases.
+- Anonymous usage stats and crash reports are on by default. According to the [privacy policy](https://atomicagent.io/privacy-policy/), they carry provider and model names, timing and token counts, and a random install id, never message content, file paths, or tool arguments. Turn them off with `/priv
+- **Atomic Agent itself is free under the MIT license — no subscription or license fee for the tool was found.** Any cost comes from what you connect to it.
+- Desktop app, CLI, and source code: free under the MIT license, for personal and commercial use
+- Local models: no per-token cost, limited by your own hardware
+- Optional cloud providers (for example OpenAI, OpenRouter, Gemini): billed by that provider under your own account
+- Third-party services you connect, such as Composio or a cloud model, follow their own terms and pricing
+- MIT is a permissive open-source license: you can use, modify, and redistribute the code, including commercially, if you keep the copyright and license notice.
+- **The easiest start is the desktop app; the terminal version installs with one command.** Both are free. Download the app from the [official download page](https://atomicagent.io/download/).
+- Desktop app: download the installer for your system — macOS (Apple Silicon or Intel), Windows, or Linux (AppImage or .deb) — and open it.
+- Terminal version on macOS or Linux: run `curl -fsSL https://atomicagent.io/install | sh`.
+- Terminal version on Windows: run `irm https://atomicagent.io/install.ps1 | iex` in PowerShell, then start it with `atomic-agent`.
+- Pick a local model. Run `atomic-agent models recommend` to see which model fits your RAM; a fresh CLI install starts with a 1.3 GB Qwen 3.5 2B model.
+- To keep model calls on your machine, do not configure a cloud provider, and switch off analytics if you do not want usage stats sent.
+- Keep the default approval level at first, and read each prompt before allowing shell commands or file writes.
+- No. Atomic Agent runs local models by default, so no cloud account or API key is required to start. Connecting a cloud provider is optional and uses your own account with that provider.
+- Is there a desktop app, or only the terminal?
+- Both exist. The [desktop app](https://atomicagent.io/download/) covers macOS, Windows, and Linux (v0.0.14, December 8, 2026), and the terminal version covers the same agent for servers, SSH sessions, and scripts.
+- **Atomic Agent fits people who want an agent that acts on their files and browser with a local model, in a desktop window or a terminal.** It is a weaker fit if you need a stable, versioned product today.
+- You want a free, MIT-licensed agent whose code you can inspect and modify
+- You want model calls on your own hardware by default instead of a cloud API
+- You want an agent that can browse, edit files, run approved commands, and run scheduled tasks
+- You accept a fast-moving project with possible breaking changes between releases
+- You only want a plain chat app, not an agent that changes files and runs commands
+- You use an Intel Mac and do not want to run Ollama or LM Studio for local models
+- You need a stable, versioned API for production use — the CLI is still labeled a developer preview
+- You want a framework to write application code against — [LangChain](/power-local-llm/langchain-review) or [CrewAI](/power-local-llm/crewai-review) fit that better
+- **Skip Atomic Agent if you need a mature, stable product today or if you are not willing to review what an agent does on your computer.** A few cases where something else fits better.
+- You need guaranteed stability for production automation — release notes list behavior changes between versions
+- You cannot give software shell and file access on this computer, even behind approval prompts
+- You want a simple local chat app — consider [Jan](/power-local-llm/jan-review) or [GPT4All](/power-local-llm/gpt4all-review)
+- You need a coding agent built around software engineering benchmarks — look at [OpenHands](/power-local-llm/openhands-review) or [Open Interpreter](/power-local-llm/open-interpreter-review)
+- Use Atomic Agent when you want a free, local-first agent and can live with developer-preview rough edges
+- Local-first agent with approvals
+- These mistakes come from mixing up names and from reading "local-first" as "nothing ever leaves the machine".
+- Mistake 1: Confusing Atomic Agent with Atomic Agents
+- [Atomic Agents](https://github.com/eigenwise/atomic-agents) is a separate Python framework for building AI agents in code. Atomic Agent, reviewed here, is a ready-to-use agent app from AtomicBot-ai.
+- Mistake 2: Treating vendor benchmarks as independently verified
+- The project reports 69.8% on GAIA Level 1 (37 of 53 tasks) against 58.5% for Hermes, using the same local Qwen 3.6 35B model. These are the project\'s own runs; PromptQuorum has not reproduced them.
+- Mistake 3: Assuming local means nothing leaves your computer
+- Model calls stay local with a local model, but web browsing, web search, update checks, any cloud provider or chat channel you enable, and the default analytics do use the network. See the [privacy policy](https://atomicagent.io/privacy-policy/).
+- Yes. The source code is MIT-licensed and the tool has no subscription. Costs only arise if you connect a paid cloud model or service, billed by that provider.
+- MIT — a permissive open-source license that allows personal and commercial use, modification, and redistribution if the copyright and license notice are kept.
+- Yes. The [desktop app](https://atomicagent.io/download/) is available for macOS, Windows, and Linux. The latest version is v0.0.14, released December 8, 2026.
+- The desktop app supports macOS (Apple Silicon and Intel), Windows 10/11 x64, Windows 11 on ARM, and Linux x64/arm64. The CLI supports macOS, Linux x64/arm64, and Windows x64.
+- No cloud account is needed. A connection is needed to download the app and models, and for web tasks. With a local model, prompts are processed on your own machine.
+- CLI v0.12.0 and Desktop v0.0.14, both released December 8, 2026. Check the [releases page](https://github.com/AtomicBot-ai/atomic-agent/releases) for newer builds.
+- By default it uses Atomic Chat Core, which installs and runs the project\'s TurboQuant llama.cpp build. It can also use models from Ollama or LM Studio.
+- The project\'s website states 72.9 million tokens through OpenRouter across 32 models since May 2026. It is a vendor-reported figure, not an independent audit.
+- At the default approval level, shell commands and file writes ask first. You can allow more, including a bypass mode where nothing asks except hard blocks, so choose the mode with care. Web GET requests and read-only MCP tools run without asking by default.
+- MCP is an open standard for connecting tools and data sources. Atomic Agent can connect external MCP servers, and can also expose its memory and skills to other MCP clients.
+- All three act as agents rather than plain chat apps. Atomic Agent focuses on local models with a desktop app and terminal interface; compare the linked reviews for each project\'s current setup.
+- Is Atomic Agent the same as Atomic Agents?
+- No. [Atomic Agents](https://github.com/eigenwise/atomic-agents) is a Python framework for developers. Atomic Agent is an end-user agent app and CLI from AtomicBot-ai.
+- What hardware does Atomic Agent need?
+- It depends on the local model. For best quality, the project suggests Qwen 3.5 9B for Macs with 16 GB of memory, Gemma 4 26B A4B for 32 GB, and Qwen 3.6 35B A3B for 64 GB. `atomic-agent models recommend` checks your own machine.
+- Does Atomic Agent send telemetry?
+- Yes, by default: anonymous usage stats and crash reports without message content. You can switch both off in settings or with `/privacy analytics off`. Details are in the [privacy policy](https://atomicagent.io/privacy-policy/).
+- Product overview, install commands, benchmark and usage figures.
+- Source code, README, license, releases, and star count.
+- https://atomicagent.io/download/
+- Atomic Agent download page
+- Desktop app installers, system requirements, and signing information.
+- https://atomicagent.io/privacy-policy/
+- Atomic Agent privacy policy
+- What stays local and what analytics are sent.
+- https://github.com/eigenwise/atomic-agents
+- The separate Python framework with a similar name.
+- [Open Interpreter Review](/power-local-llm/open-interpreter-review) — another terminal-based agent for running code with open models, for a close comparison against Atomic Agent\'s desktop-and-terminal approach.
+- [CrewAI Review](/power-local-llm/crewai-review) — a Python framework for role-based multi-agent crews, for teams that want to write code against a framework rather than run a ready-made agent app.
+- [LangChain Review](/power-local-llm/langchain-review) — the widely used framework for LLM applications and agents, for a general-purpose alternative to Atomic Agent\'s narrower ready-made-agent scope.
+- Entwickler und technisch versierte Nutzer, die einen lokal-first, werkzeugnutzenden KI-Agenten wollen, der browst, Dateien bearbeitet und Shell-Befehle ausführt, ohne standardmäßig Prompts an ein Cloud-Modell zu senden
+- Atomic Agent ist ein kostenloser, quelloffener, MIT-lizenzierter KI-Agent aus der GitHub-Organisation AtomicBot-ai, der auf dem eigenen Rechner im Web navigiert, Dateien bearbeitet und genehmigte Shell-Befehle ausführt. Es gibt ihn als [Desktop-App](https://atomicagent.io/download/) für macOS, Windo
+- Atomic-Agent-Test: kostenloser, MIT-lizenzierter lokaler KI-Agent mit Desktop-App und CLI auf llama.cpp-Basis. Installation, Plattformen, Datenschutz, Grenzen.
+- Atomic Agent ist ein kostenloser, MIT-lizenzierter, quelloffener KI-Agent, der im Web navigiert, Dateien bearbeitet und genehmigte Shell-Befehle ausführt, standardmäßig mit lokalen Modellen über llama.cpp. Sie können ihn als Desktop-App für macOS, Windows und Linux oder im Terminal nutzen.
+- Atomic Agent ist kostenlos und quelloffen unter der MIT-Lizenz. Modelle laufen standardmäßig lokal, daher ist weder ein Cloud-Konto noch ein API-Schlüssel nötig. Cloud-Anbieter wie OpenAI, OpenRouter oder Gemini sind optional und werden vom jeweiligen Anbieter abgerechnet, nicht von Atomic Agent.
+- Neueste Versionen: CLI v0.12.0 und Desktop v0.0.14 (8. Dezember 2026); das Projekt nennt die CLI eine Developer Preview
+- Plattformen: macOS (Apple Silicon und Intel), Windows (x64, Desktop-App auch ARM64), Linux (x64/arm64)
+- Auf Intel-Macs läuft die Desktop-App, lokale Modelle laufen dort über Ollama oder LM Studio
+- Anonyme Nutzungsstatistiken und Absturzberichte sind standardmäßig aktiv und abschaltbar
+- GitHub: AtomicBot-ai/atomic-agent, ${st_de('atomic-agent', 'bare')} Sterne; letzte Repository-Aktualisierung am 9. Dezember 2026
+- Atomic Agent ist ein kostenloser, MIT-lizenzierter, quelloffener KI-Agent mit Desktop-App und Kommandozeilenversion, der standardmäßig mit lokalen Modellen im Web navigiert, Dateien bearbeitet und genehmigte Shell-Befehle ausführt.
+- Atomic Agent chattet nicht nur, er handelt: Er kann einen Browser steuern, Dateien auf der Festplatte ändern und von Ihnen genehmigte Befehle ausführen. Sie nutzen ihn in einem Desktop-Fenster oder im Terminal, mit einem Modell auf Ihrer eigenen Hardware, sofern Sie keinen Cloud-Anbieter wählen.
+- MIT-Lizenz — kostenlos, auch kommerziell, mit offenem Quellcode auf GitHub
+- Desktop-App für macOS, Windows und Linux sowie eine Terminalversion, installiert mit einem curl- oder PowerShell-Befehl
+- Standardmäßig lokale Inferenz über llama.cpp mit projekteigener „TurboQuant“-Technik, damit lange Sitzungen weniger Speicher brauchen
+- Auf der Standardstufe Rückfragen vor Shell-Befehlen, Schreibzugriffen und anderen riskanten Aktionen
+- Optionale Cloud-Anbieter, ein „Fusion“-Modus mit planendem Modell und Arbeitsmodellen sowie Fernsteuerung über Telegram oder Discord
+- Das Projekt veröffentlicht eigene GAIA-Level-1-Werte und OpenRouter-Nutzungszahlen — beides sind Herstellerangaben
+- ${st_de('atomic-agent', 'bare')} GitHub-Sterne; neueste Versionen vom 8. Dezember 2026
+- PromptQuorum hat Atomic Agent nicht getestet. Diese Bewertung beruht auf der Projektwebsite, dem GitHub-Repository, den Release Notes und der Datenschutzerklärung.
+- Atomic Agent ist ein quelloffener KI-Agent mit Local-first-Ansatz, gepflegt in der [GitHub-Organisation AtomicBot-ai](https://github.com/AtomicBot-ai/atomic-agent) vom Team hinter Atomic Bot. Er handelt auf Ihrem Rechner — er navigiert im Web, bearbeitet Dateien und führt genehmigte Shell-Befehle au
+- Browser-Steuerung: steuert einen Chromium-basierten Browser, um nachzuschlagen und auf Webseiten zu handeln
+- Dateien und Shell: liest, bearbeitet und durchsucht Dateien und führt genehmigte Befehle aus; Git-Werkzeuge sind enthalten
+- Gedächtnis und Zeitpläne: speichert Notizen und Sitzungen lokal und kann geplante oder nächtliche Aufgaben ausführen
+- Erweiterungen: Server nach dem Model Context Protocol (MCP), Skills, Plugins und optionale Composio-Anbindungen
+- Import: kann Daten aus Tools wie Claude Code, Codex, Hermes und OpenClaw übernehmen
+- Modelle: standardmäßig verwaltete lokale Modelle, vorhandene Ollama- oder LM-Studio-Server oder Cloud-Anbieter mit eigenen Schlüsseln
+- Die aktuelle README und die Release Notes finden Sie im [Atomic-Agent-Repository auf GitHub](https://github.com/AtomicBot-ai/atomic-agent) — das Projekt nennt die CLI eine Developer Preview, Befehle und Einstellungen können sich zwischen Versionen ändern.
+- Anonyme Nutzungsstatistiken und Absturzberichte sind standardmäßig aktiv. Laut [Datenschutzerklärung](https://atomicagent.io/privacy-policy/) enthalten sie Anbieter- und Modellnamen, Zeit- und Token-Zahlen und eine zufällige Installations-ID, aber keine Nachrichteninhalte, Dateipfade oder Werkzeugar
+- **Atomic Agent selbst ist unter der MIT-Lizenz kostenlos — ein Abo oder eine Lizenzgebühr für das Tool wurde nicht gefunden.** Kosten entstehen nur durch das, was Sie damit verbinden.
+- Desktop-App, CLI und Quellcode: kostenlos unter MIT-Lizenz, privat und kommerziell
+- Lokale Modelle: keine Kosten pro Token, begrenzt durch Ihre eigene Hardware
+- Optionale Cloud-Anbieter (zum Beispiel OpenAI, OpenRouter, Gemini): Abrechnung durch den Anbieter über Ihr eigenes Konto
+- Angebundene Drittdienste wie Composio oder ein Cloud-Modell haben eigene Bedingungen und Preise
+- MIT ist eine freizügige Open-Source-Lizenz: Sie dürfen den Code nutzen, ändern und weitergeben, auch kommerziell, wenn Urheber- und Lizenzhinweis erhalten bleiben.
+- **Am einfachsten starten Sie mit der Desktop-App; die Terminalversion wird mit einem Befehl installiert.** Beide sind kostenlos. Die App gibt es auf der [offiziellen Download-Seite](https://atomicagent.io/download/).
+- Desktop-App: Laden Sie das Installationspaket für Ihr System — macOS (Apple Silicon oder Intel), Windows oder Linux (AppImage oder .deb) — und öffnen Sie es.
+- Terminalversion unter macOS oder Linux: `curl -fsSL https://atomicagent.io/install | sh` ausführen.
+- Terminalversion unter Windows: `irm https://atomicagent.io/install.ps1 | iex` in PowerShell ausführen und mit `atomic-agent` starten.
+- Wählen Sie ein lokales Modell. `atomic-agent models recommend` zeigt, was zu Ihrem Arbeitsspeicher passt; eine frische CLI-Installation startet mit dem 1,3 GB großen Qwen 3.5 2B.
+- Damit Modellaufrufe auf dem Rechner bleiben, richten Sie keinen Cloud-Anbieter ein und schalten bei Bedarf die Analyse ab.
+- Behalten Sie zunächst die Standard-Genehmigungsstufe und lesen Sie jede Rückfrage, bevor Sie Befehle oder Schreibzugriffe erlauben.
+- Brauche ich ein Cloud-Konto für Atomic Agent?
+- Nein. Atomic Agent nutzt standardmäßig lokale Modelle, daher sind zum Start weder Cloud-Konto noch API-Schlüssel nötig. Ein Cloud-Anbieter ist optional und läuft über Ihr eigenes Konto.
+- Gibt es eine Desktop-App oder nur das Terminal?
+- Beides. Die [Desktop-App](https://atomicagent.io/download/) gibt es für macOS, Windows und Linux (v0.0.14, 8. Dezember 2026); die Terminalversion ist derselbe Agent für Server, SSH-Sitzungen und Skripte.
+- **Atomic Agent passt zu Menschen, die einen Agenten wollen, der mit einem lokalen Modell an Dateien und Browser arbeitet, im Desktop-Fenster oder im Terminal.** Weniger passend ist er, wenn Sie heute ein stabiles, versioniertes Produkt brauchen.
+- Sie wollen einen kostenlosen, MIT-lizenzierten Agenten, dessen Code Sie prüfen und ändern können
+- Sie wollen Modellaufrufe standardmäßig auf eigener Hardware statt über eine Cloud-API
+- Sie brauchen einen Agenten, der browst, Dateien bearbeitet, genehmigte Befehle ausführt und Aufgaben planen kann
+- Sie akzeptieren ein schnell entwickeltes Projekt mit möglichen Brüchen zwischen Versionen
+- Sie wollen nur eine einfache Chat-App, keinen Agenten, der Dateien ändert und Befehle ausführt
+- Sie nutzen einen Intel-Mac und möchten für lokale Modelle kein Ollama oder LM Studio betreiben
+- Sie brauchen eine stabile, versionierte API für den Produktivbetrieb — die CLI gilt noch als Developer Preview
+- Sie wollen ein Framework für eigenen Anwendungscode — dafür passen [LangChain](/de/power-local-llm/langchain-review) oder [CrewAI](/de/power-local-llm/crewai-review) besser
+- **Verzichten Sie auf Atomic Agent, wenn Sie heute ein ausgereiftes, stabiles Produkt brauchen oder die Aktionen eines Agenten auf Ihrem Rechner nicht prüfen wollen.** Einige Fälle, in denen etwas anderes besser passt.
+- Sie brauchen garantierte Stabilität für produktive Automatisierung — die Release Notes nennen Verhaltensänderungen zwischen Versionen
+- Software darf auf diesem Rechner keinen Shell- und Dateizugriff erhalten, auch nicht mit Rückfragen
+- Sie wollen eine einfache lokale Chat-App — dann eher [Jan](/de/power-local-llm/jan-review) oder [GPT4All](/de/power-local-llm/gpt4all-review)
+- Sie brauchen einen Coding-Agenten mit Fokus auf Software-Benchmarks — siehe [OpenHands](/de/power-local-llm/openhands-review) oder [Open Interpreter](/de/power-local-llm/open-interpreter-review)
+- Nutzen Sie Atomic Agent, wenn Sie einen kostenlosen Local-first-Agenten wollen und mit den Ecken einer Developer Preview leben können
+- Local-first-Agent mit Rückfragen
+- Diese Fehler entstehen durch Namensverwechslungen und dadurch, „local-first“ als „nichts verlässt je den Rechner“ zu lesen.
+- Fehler 1: Atomic Agent mit Atomic Agents verwechseln
+- [Atomic Agents](https://github.com/eigenwise/atomic-agents) ist ein eigenes Python-Framework, mit dem man Agenten programmiert. Das hier bewertete Atomic Agent ist eine fertige Agenten-App von AtomicBot-ai.
+- Fehler 2: Hersteller-Benchmarks als unabhängig geprüft ansehen
+- Das Projekt meldet 69,8 % bei GAIA Level 1 (37 von 53 Aufgaben) gegenüber 58,5 % für Hermes mit demselben lokalen Modell Qwen 3.6 35B. Das sind eigene Läufe des Projekts; PromptQuorum hat sie nicht nachvollzogen.
+- Fehler 3: Annehmen, lokal heiße, dass nichts den Rechner verlässt
+- Mit lokalem Modell bleiben die Modellaufrufe lokal, aber Surfen, Websuche, Update-Prüfung, aktivierte Cloud-Anbieter oder Chat-Kanäle und die standardmäßige Analyse nutzen das Netz. Siehe [Datenschutzerklärung](https://atomicagent.io/privacy-policy/).
+- Ja. Atomic Agent ist unter der MIT-Lizenz kostenlos und quelloffen, ohne Abo für das Tool. Kosten entstehen nur, wenn Sie einen kostenpflichtigen Cloud-Dienst anbinden; dieser rechnet selbst ab.
+- Unter welcher Lizenz steht Atomic Agent?
+- MIT — eine freizügige Open-Source-Lizenz, die private und kommerzielle Nutzung, Änderung und Weitergabe erlaubt, wenn Urheber- und Lizenzhinweis erhalten bleiben.
+- Ja. Die [Desktop-App](https://atomicagent.io/download/) gibt es für macOS, Windows und Linux. Die neueste Version ist v0.0.14 vom 8. Dezember 2026.
+- Die Desktop-App läuft auf macOS (Apple Silicon und Intel), Windows 10/11 x64, Windows 11 on ARM sowie Linux x64/arm64. Die CLI unterstützt macOS, Linux x64/arm64 und Windows x64.
+- Braucht Atomic Agent Internet oder ein Cloud-Konto?
+- Ein Cloud-Konto ist nicht nötig. Für den Download von App und Modellen sowie für Web-Aufgaben braucht es eine Verbindung. Mit lokalem Modell werden Prompts auf Ihrem Rechner verarbeitet.
+- Was ist die aktuelle Version von Atomic Agent?
+- CLI v0.12.0 und Desktop v0.0.14, beide vom 8. Dezember 2026. Neuere Builds stehen auf der [Releases-Seite](https://github.com/AtomicBot-ai/atomic-agent/releases).
+- Standardmäßig über Atomic Chat Core, das den TurboQuant-Build von llama.cpp installiert und betreibt. Modelle aus Ollama oder LM Studio lassen sich ebenfalls nutzen.
+- Stimmt die Angabe von 72,9 Millionen Tokens über OpenRouter?
+- Die Projektwebsite nennt 72,9 Millionen Tokens über OpenRouter mit 32 Modellen seit Mai 2026. Das ist eine Herstellerangabe, keine unabhängige Prüfung.
+- Kann Atomic Agent automatisch Shell-Befehle ausführen?
+- Auf der Standardstufe fragen Shell-Befehle und Schreibzugriffe vorher nach. Sie können mehr freigeben, bis hin zu einem Bypass-Modus, in dem außer harten Sperren nichts nachfragt. Web-GET-Anfragen und nur lesende MCP-Werkzeuge laufen standardmäßig ohne Rückfrage.
+- Was bedeutet MCP-Unterstützung in Atomic Agent?
+- MCP ist ein offener Standard zum Anbinden von Werkzeugen und Datenquellen. Atomic Agent kann externe MCP-Server nutzen und sein Gedächtnis und seine Skills anderen MCP-Clients bereitstellen.
+- Wie unterscheidet sich Atomic Agent von AutoGPT oder Agent Zero?
+- Alle drei handeln als Agenten statt nur zu chatten. Atomic Agent setzt auf lokale Modelle mit Desktop-App und Terminaloberfläche; den Stand der anderen zeigen die verlinkten Tests.
+- Ist Atomic Agent dasselbe wie Atomic Agents?
+- Nein. [Atomic Agents](https://github.com/eigenwise/atomic-agents) ist ein Python-Framework für Entwickler. Atomic Agent ist eine Agenten-App und CLI von AtomicBot-ai.
+- Welche Hardware braucht Atomic Agent?
+- Das hängt vom lokalen Modell ab. Die Qualitätsempfehlungen des Projekts sind Qwen 3.5 9B auf einem Mac mit 16 GB, Gemma 4 26B A4B mit 32 GB und Qwen 3.6 35B A3B mit 64 GB. `atomic-agent models recommend` prüft Ihren Rechner.
+- Sendet Atomic Agent Telemetriedaten?
+- Ja, standardmäßig: anonyme Nutzungsstatistiken und Absturzberichte ohne Nachrichteninhalte. Beides lässt sich in den Einstellungen oder mit `/privacy analytics off` abschalten. Details in der [Datenschutzerklärung](https://atomicagent.io/privacy-policy/).
+- Produktüberblick, Installationsbefehle, Benchmark- und Nutzungszahlen.
+- Quellcode, README, Lizenz, Releases und Sternezahl.
+- https://atomicagent.io/download/
+- Atomic-Agent-Download-Seite
+- Installationspakete, Systemanforderungen und Signaturangaben.
+- https://atomicagent.io/privacy-policy/
+- Atomic-Agent-Datenschutzerklärung
+- Was lokal bleibt und welche Analysedaten gesendet werden.
+- https://github.com/eigenwise/atomic-agents
+- Das eigenständige Python-Framework mit ähnlichem Namen.
+- [Open-Interpreter-Rezension](/de/power-local-llm/open-interpreter-review) — ein weiterer terminalbasierter Agent zum Ausführen von Code mit offenen Modellen, für einen direkten Vergleich mit dem Ansatz von Atomic Agent mit Desktop-App und Terminal.
+- [CrewAI-Rezension](/de/power-local-llm/crewai-review) — ein Python-Framework für rollenbasierte Multi-Agenten-Teams, für Teams, die lieber Code gegen ein Framework schreiben als eine fertige Agenten-App zu nutzen.
+- [LangChain-Rezension](/de/power-local-llm/langchain-review) — das weitverbreitete Framework für LLM-Anwendungen und Agenten, als Allzweck-Alternative zum engeren Fokus der fertigen Agenten-App von Atomic Agent.
+- Développeurs et utilisateurs techniquement à l\'aise qui veulent un agent IA local-first, capable d\'utiliser des outils, qui navigue, modifie des fichiers et exécute des commandes shell sans envoyer les prompts à un modèle cloud par défaut
+- Atomic Agent est un agent IA gratuit et open source sous licence MIT, publié par l’organisation GitHub AtomicBot-ai. Il navigue sur le web, modifie des fichiers et exécute les commandes shell que vous approuvez sur votre propre machine. Il existe en [application de bureau](https://atomicagent.io/dow
+- Test d’Atomic Agent : agent IA local gratuit sous licence MIT, avec application de bureau et CLI basées sur llama.cpp. Installation, plateformes et limites.
+- Atomic Agent est un agent IA gratuit et open source sous licence MIT qui navigue sur le web, modifie des fichiers et exécute les commandes approuvées, avec des modèles locaux via llama.cpp par défaut. Il s’utilise en application de bureau ou dans un terminal.
+- Atomic Agent est gratuit et open source sous licence MIT. Les modèles s’exécutent localement par défaut : aucun compte cloud ni clé API n’est nécessaire. Les fournisseurs cloud comme OpenAI, OpenRouter ou Gemini sont facultatifs et facturés par eux, pas par Atomic Agent.
+- Licence : MIT — usage personnel et commercial gratuit, code modifiable et auto-hébergeable
+- Dernières versions : CLI v0.12.0 et Desktop v0.0.14 (8 décembre 2026) ; le projet présente la CLI comme une « developer preview »
+- Plateformes : macOS (Apple Silicon et Intel), Windows (x64, application aussi ARM64), Linux (x64/arm64)
+- Sur un Mac Intel, l’application fonctionne mais les modèles locaux passent par Ollama ou LM Studio
+- Statistiques d’usage anonymes et rapports de plantage activés par défaut, désactivables
+- GitHub : AtomicBot-ai/atomic-agent, ${st_fr('atomic-agent', 'bare')} étoiles ; dernière mise à jour du dépôt le 9 décembre 2026
+- Atomic Agent est un agent IA gratuit, open source sous licence MIT, proposé en application de bureau et en ligne de commande, qui navigue, modifie des fichiers et exécute des commandes approuvées avec des modèles locaux par défaut.
+- Atomic Agent ne se contente pas de discuter, il agit : il pilote un navigateur, modifie des fichiers et lance les commandes que vous approuvez. Vous l’utilisez dans une fenêtre ou un terminal, avec un modèle sur votre matériel, sauf si vous choisissez un fournisseur cloud.
+- Licence MIT — gratuit, y compris en usage commercial, code source ouvert sur GitHub
+- Application de bureau pour macOS, Windows et Linux, et version terminal installée par une commande curl ou PowerShell
+- Inférence locale par défaut via llama.cpp, avec la technologie « TurboQuant » du projet pour réduire la mémoire des longues sessions
+- Au niveau par défaut, confirmation demandée avant les commandes shell, les écritures de fichiers et autres actions risquées
+- Fournisseurs cloud facultatifs, mode « Fusion » (un modèle planifie, d’autres exécutent) et pilotage via Telegram ou Discord
+- Le projet publie son propre score GAIA niveau 1 et ses chiffres d’usage OpenRouter — des données de l’éditeur
+- ${st_fr('atomic-agent', 'bare')} étoiles GitHub ; dernières versions du 8 décembre 2026
+- PromptQuorum n’a pas testé Atomic Agent. Cet avis repose sur le site du projet, le dépôt GitHub, les notes de version et la politique de confidentialité.
+- Atomic Agent est un agent IA open source pensé d’abord pour le local, maintenu sous l’[organisation GitHub AtomicBot-ai](https://github.com/AtomicBot-ai/atomic-agent) par l’équipe d’Atomic Bot. Il agit sur votre machine et conserve sessions et mémoire sur votre disque plutôt que dans un service hébe
+- Navigateur : pilote un navigateur de la famille Chromium pour rechercher et agir sur des pages web
+- Fichiers et shell : lit, modifie et parcourt les fichiers, exécute les commandes approuvées ; outils git inclus
+- Mémoire et planification : notes et sessions locales, tâches planifiées ou de nuit
+- Extensions : serveurs Model Context Protocol (MCP), skills, plugins et connexions Composio facultatives
+- Import : reprend des données d’outils comme Claude Code, Codex, Hermes ou OpenClaw
+- Modèles : modèles locaux gérés par défaut, serveurs Ollama ou LM Studio existants, ou cloud avec vos clés
+- Consultez le [dépôt GitHub d’Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) pour le README et les notes de version — la CLI est annoncée comme « developer preview », commandes et réglages peuvent changer d’une version à l’autre.
+- Statistiques d’usage anonymes — activées par défaut
+- Les statistiques d’usage anonymes et rapports de plantage sont activés par défaut. Selon la [politique de confidentialité](https://atomicagent.io/privacy-policy/), ils contiennent les noms du fournisseur et du modèle, des durées, des nombres de tokens et un identifiant d’installation aléatoire, jama
+- **Atomic Agent est gratuit sous licence MIT — aucun abonnement ni frais de licence pour l’outil n’a été trouvé.** Les coûts éventuels viennent de ce que vous y connectez.
+- Application, CLI et code source : gratuits sous licence MIT, usage personnel et commercial
+- Modèles locaux : pas de coût par token, limités par votre matériel
+- Fournisseurs cloud facultatifs (OpenAI, OpenRouter, Gemini par exemple) : facturés par eux sur votre compte
+- Les services tiers connectés, comme Composio ou un modèle cloud, ont leurs propres conditions et tarifs
+- La licence MIT est permissive : vous pouvez utiliser, modifier et redistribuer le code, y compris commercialement, en conservant les mentions de droit d’auteur et de licence.
+- **Le plus simple est l’application de bureau ; la version terminal s’installe en une commande.** Les deux sont gratuites. L’application se trouve sur la [page de téléchargement officielle](https://atomicagent.io/download/).
+- Application : téléchargez l’installateur de votre système — macOS (Apple Silicon ou Intel), Windows ou Linux (AppImage ou .deb) — puis ouvrez-le.
+- Terminal sous macOS ou Linux : lancez `curl -fsSL https://atomicagent.io/install | sh`.
+- Terminal sous Windows : lancez `irm https://atomicagent.io/install.ps1 | iex` dans PowerShell, puis `atomic-agent`.
+- Choisissez un modèle local. `atomic-agent models recommend` indique celui adapté à votre RAM ; une nouvelle installation CLI démarre avec Qwen 3.5 2B (1,3 GB).
+- Pour garder les appels au modèle en local, ne configurez pas de fournisseur cloud et désactivez les statistiques si vous le souhaitez.
+- Gardez d’abord le niveau d’approbation par défaut et lisez chaque demande avant d’autoriser commandes ou écritures.
+- Faut-il un compte cloud pour utiliser Atomic Agent ?
+- Non. Atomic Agent utilise des modèles locaux par défaut, sans compte cloud ni clé API. Un fournisseur cloud est facultatif et passe par votre propre compte.
+- Y a-t-il une application de bureau ou seulement le terminal ?
+- Les deux. L’[application](https://atomicagent.io/download/) existe pour macOS, Windows et Linux (v0.0.14, 8 décembre 2026) ; la version terminal sert le même agent pour les serveurs, SSH et les scripts.
+- **Atomic Agent convient à ceux qui veulent un agent agissant sur leurs fichiers et leur navigateur avec un modèle local, en fenêtre ou en terminal.** Il convient moins si vous avez besoin aujourd’hui d’un produit stable et versionné.
+- Vous voulez un agent gratuit sous licence MIT dont le code peut être inspecté et modifié
+- Vous voulez par défaut des appels au modèle sur votre matériel plutôt que via une API cloud
+- Vous voulez un agent qui navigue, modifie des fichiers, exécute des commandes approuvées et planifie des tâches
+- Vous acceptez un projet qui évolue vite, avec de possibles ruptures entre versions
+- Vous voulez seulement un chat, pas un agent qui modifie des fichiers et lance des commandes
+- Vous êtes sur un Mac Intel et ne voulez pas utiliser Ollama ou LM Studio pour les modèles locaux
+- Il vous faut une API stable et versionnée en production — la CLI reste une « developer preview »
+- Vous cherchez un framework pour coder votre application — [LangChain](/fr/power-local-llm/langchain-review) ou [CrewAI](/fr/power-local-llm/crewai-review) conviennent mieux
+- **Évitez Atomic Agent si vous avez besoin d’un produit mûr et stable ou si vous ne voulez pas vérifier ce qu’un agent fait sur votre ordinateur.** Quelques cas où un autre outil convient mieux.
+- Vous exigez une stabilité garantie pour l’automatisation en production — les notes de version signalent des changements de comportement
+- Aucun logiciel ne doit obtenir l’accès au shell et aux fichiers sur cet ordinateur, même avec confirmations
+- Vous voulez un simple chat local — voyez [Jan](/fr/power-local-llm/jan-review) ou [GPT4All](/fr/power-local-llm/gpt4all-review)
+- Vous cherchez un agent de code axé sur les benchmarks logiciels — voyez [OpenHands](/fr/power-local-llm/openhands-review) ou [Open Interpreter](/fr/power-local-llm/open-interpreter-review)
+- Choisissez Atomic Agent si vous voulez un agent local gratuit et acceptez les aspérités d’une « developer preview »
+- Agent local avec confirmations
+- Ces erreurs viennent d’une confusion de noms et de l’idée que « local » signifie que rien ne sort de la machine.
+- Erreur 1 : confondre Atomic Agent et Atomic Agents
+- [Atomic Agents](https://github.com/eigenwise/atomic-agents) est un framework Python distinct pour programmer des agents. Atomic Agent, présenté ici, est une application prête à l’emploi d’AtomicBot-ai.
+- Erreur 2 : prendre les benchmarks de l’éditeur pour des mesures indépendantes
+- Le projet annonce 69,8 % au GAIA niveau 1 (37 tâches sur 53) contre 58,5 % pour Hermes, avec le même modèle local Qwen 3.6 35B. Ce sont ses propres essais ; PromptQuorum ne les a pas reproduits.
+- Erreur 3 : croire que « local » signifie que rien ne quitte l’ordinateur
+- Avec un modèle local, les appels au modèle restent sur place, mais la navigation, la recherche web, la vérification des mises à jour, les fournisseurs ou canaux activés et les statistiques par défaut utilisent le réseau. Voir la [politique de confidentialité](https://atomicagent.io/privacy-policy/).
+- Oui. Atomic Agent est gratuit et open source sous licence MIT, sans abonnement. Seuls les services cloud payants que vous connectez sont facturés, par leur fournisseur.
+- MIT — une licence permissive qui autorise l’usage personnel et commercial, la modification et la redistribution si les mentions sont conservées.
+- Oui. L’[application](https://atomicagent.io/download/) existe pour macOS, Windows et Linux. La dernière version est la v0.0.14 du 8 décembre 2026.
+- Quels systèmes Atomic Agent prend-il en charge ?
+- L’application : macOS (Apple Silicon et Intel), Windows 10/11 x64, Windows 11 ARM et Linux x64/arm64. La CLI : macOS, Linux x64/arm64 et Windows x64.
+- Atomic Agent exige-t-il Internet ou un compte cloud ?
+- Aucun compte cloud n’est requis. Une connexion sert à télécharger l’application et les modèles et aux tâches web. Avec un modèle local, les prompts sont traités sur votre machine.
+- CLI v0.12.0 et Desktop v0.0.14, du 8 décembre 2026. Les versions plus récentes figurent sur la [page des releases](https://github.com/AtomicBot-ai/atomic-agent/releases).
+- Par défaut via Atomic Chat Core, qui installe et lance la version TurboQuant de llama.cpp du projet. Les modèles d’Ollama ou LM Studio sont aussi utilisables.
+- Le chiffre de 72,9 millions de tokens via OpenRouter est-il exact ?
+- Le site du projet annonce 72,9 millions de tokens via OpenRouter sur 32 modèles depuis mai 2026. C’est un chiffre de l’éditeur, non audité de façon indépendante.
+- Atomic Agent peut-il exécuter seul des commandes shell ?
+- Au niveau par défaut, commandes et écritures demandent confirmation. Vous pouvez élargir jusqu’à un mode « bypass » où rien ne demande, hormis les blocages stricts. Les requêtes web GET et les outils MCP en lecture seule passent sans demande par défaut.
+- Que signifie la prise en charge de MCP ?
+- MCP est un standard ouvert pour brancher outils et sources de données. Atomic Agent peut utiliser des serveurs MCP externes et exposer sa mémoire et ses skills à d’autres clients MCP.
+- Les trois agissent au lieu de seulement discuter. Atomic Agent mise sur les modèles locaux avec application et terminal ; voyez les tests liés pour l’état des autres.
+- Atomic Agent et Atomic Agents, est-ce la même chose ?
+- Non. [Atomic Agents](https://github.com/eigenwise/atomic-agents) est un framework Python pour développeurs. Atomic Agent est un agent, avec application et CLI, d’AtomicBot-ai (parfois cherché sous « atomic AI agents »).
+- Quel matériel faut-il pour Atomic Agent ?
+- Cela dépend du modèle local. Les choix « qualité » du projet : Qwen 3.5 9B sur un Mac 16 GB, Gemma 4 26B A4B avec 32 GB, Qwen 3.6 35B A3B avec 64 GB. `atomic-agent models recommend` analyse votre machine.
+- Atomic Agent envoie-t-il de la télémétrie ?
+- Oui par défaut : statistiques anonymes et rapports de plantage, sans le contenu des messages. Désactivable dans les réglages ou avec `/privacy analytics off`. Détails dans la [politique de confidentialité](https://atomicagent.io/privacy-policy/).
+- Présentation, commandes d’installation, benchmark et chiffres d’usage.
+- Code source, README, licence, versions et étoiles.
+- https://atomicagent.io/download/
+- Page de téléchargement d’Atomic Agent
+- Installateurs, configuration requise et signatures.
+- https://atomicagent.io/privacy-policy/
+- Politique de confidentialité d’Atomic Agent
+- Ce qui reste local et les statistiques envoyées.
+- https://github.com/eigenwise/atomic-agents
+- Le framework Python distinct au nom proche.
+- [Open Interpreter : notre avis](/fr/power-local-llm/open-interpreter-review) — un autre agent basé sur un terminal pour exécuter du code avec des modèles ouverts, pour une comparaison directe avec l\'approche application et terminal d\'Atomic Agent.
+- [CrewAI : notre avis](/fr/power-local-llm/crewai-review) — un framework Python pour des équipes multi-agents basées sur des rôles, pour les équipes qui préfèrent écrire du code contre un framework plutôt qu\'utiliser un agent prêt à l\'emploi.
+- [LangChain : notre avis](/fr/power-local-llm/langchain-review) — le framework largement utilisé pour les applications LLM et les agents, comme alternative généraliste au périmètre plus étroit de l\'agent prêt à l\'emploi Atomic Agent.
+- Desarrolladores y usuarios con conocimientos técnicos que quieren un agente de IA local-first, capaz de usar herramientas, que navega, edita archivos y ejecuta comandos de shell sin enviar prompts a un modelo en la nube por defecto
+- Atomic Agent es un agente de IA gratuito y de código abierto con licencia MIT, de la organización de GitHub AtomicBot-ai, que navega, edita archivos y ejecuta en tu equipo los comandos de shell que apruebas. Existe como [aplicación de escritorio](https://atomicagent.io/download/) para macOS, Windows
+- Reseña de Atomic Agent: agente de IA local gratuito con licencia MIT, con app de escritorio y CLI sobre llama.cpp. Instalación, plataformas, privacidad y límites.
+- Atomic Agent es un agente de IA local gratuito y de código abierto (licencia MIT) que navega, edita archivos y ejecuta comandos aprobados, con modelos locales mediante llama.cpp por defecto. Se usa como app de escritorio o desde la terminal.
+- Atomic Agent es gratuito y de código abierto con licencia MIT. Los modelos se ejecutan en local por defecto, así que no hace falta cuenta en la nube ni clave de API. Proveedores como OpenAI, OpenRouter o Gemini son opcionales y los factura el proveedor, no Atomic Agent.
+- Licencia: MIT — gratis para uso personal y comercial, modificable y autoalojable
+- Últimas versiones: CLI v0.12.0 y Desktop v0.0.14 (8 de diciembre de 2026); el proyecto marca la CLI como «developer preview»
+- Plataformas: macOS (Apple Silicon e Intel), Windows (x64, la app también ARM64), Linux (x64/arm64)
+- En un Mac Intel la app funciona, pero los modelos locales van a través de Ollama o LM Studio
+- Las estadísticas de uso anónimas y los informes de fallos vienen activados y se pueden desactivar
+- GitHub: AtomicBot-ai/atomic-agent, ${st_es('atomic-agent', 'bare')} estrellas; última actualización del repositorio el 9 de diciembre de 2026
+- Atomic Agent es un agente de IA gratuito, de código abierto con licencia MIT, con app de escritorio y versión de terminal, que navega, edita archivos y ejecuta comandos aprobados usando modelos locales por defecto.
+- Atomic Agent no solo conversa, actúa: controla un navegador, cambia archivos y ejecuta los comandos que apruebas. Lo usas en una ventana o en la terminal, con un modelo en tu propio hardware salvo que elijas un proveedor en la nube.
+- Licencia MIT — gratis, también para uso comercial, con el código abierto en GitHub
+- App de escritorio para macOS, Windows y Linux, y versión de terminal que se instala con un comando curl o PowerShell
+- Inferencia local por defecto con llama.cpp y la técnica propia «TurboQuant» para que las sesiones largas ocupen menos memoria
+- En el nivel por defecto pide permiso antes de comandos de shell, escrituras de archivos y otras acciones de riesgo
+- Proveedores en la nube opcionales, modo «Fusion» (un modelo planifica y otros ejecutan) y control remoto por Telegram o Discord
+- El proyecto publica su propia puntuación en GAIA nivel 1 y cifras de uso en OpenRouter — son datos del fabricante
+- ${st_es('atomic-agent', 'bare')} estrellas en GitHub; últimas versiones del 8 de diciembre de 2026
+- PromptQuorum no ha probado Atomic Agent. Esta reseña se basa en la web del proyecto, el repositorio de GitHub, las notas de versión y la política de privacidad.
+- Atomic Agent es un agente de IA local de código abierto, mantenido en la [organización de GitHub AtomicBot-ai](https://github.com/AtomicBot-ai/atomic-agent) por el equipo de Atomic Bot. Actúa en tu equipo y guarda sesiones y memoria en tu propio disco, no en un servicio alojado. Es una opción entre 
+- Navegador: controla un navegador de la familia Chromium para buscar y actuar en páginas web
+- Archivos y shell: lee, edita y busca archivos y ejecuta comandos aprobados; incluye herramientas git
+- Memoria y programación: notas y sesiones locales, tareas programadas o nocturnas
+- Extensiones: servidores Model Context Protocol (MCP), skills, plugins y conexiones opcionales con Composio
+- Importación: puede traer datos de Claude Code, Codex, Hermes u OpenClaw
+- Modelos: modelos locales gestionados por defecto, servidores Ollama o LM Studio existentes, o la nube con tus claves
+- Consulta el [repositorio de Atomic Agent en GitHub](https://github.com/AtomicBot-ai/atomic-agent) para el README y las notas de versión — la CLI se anuncia como «developer preview», así que comandos y ajustes pueden cambiar.
+- Analíticas de uso anónimas — activadas por defecto
+- Las estadísticas anónimas y los informes de fallos vienen activados. Según la [política de privacidad](https://atomicagent.io/privacy-policy/), incluyen nombres de proveedor y modelo, tiempos, recuentos de tokens y un identificador de instalación aleatorio, nunca el contenido de los mensajes, rutas 
+- **Atomic Agent es gratis con licencia MIT — no se ha encontrado suscripción ni cuota de licencia para la herramienta.** Los costes vienen de lo que conectes.
+- App, CLI y código fuente: gratis con licencia MIT, uso personal y comercial
+- Modelos locales: sin coste por token, limitados por tu hardware
+- Proveedores en la nube opcionales (por ejemplo OpenAI, OpenRouter, Gemini): los factura el proveedor en tu cuenta
+- Los servicios de terceros conectados, como Composio o un modelo en la nube, tienen sus propias condiciones y precios
+- MIT es una licencia permisiva: puedes usar, modificar y redistribuir el código, también comercialmente, si conservas el aviso de copyright y de licencia.
+- **Lo más fácil es la app de escritorio; la versión de terminal se instala con un comando.** Ambas son gratuitas. La app está en la [página de descarga oficial](https://atomicagent.io/download/).
+- App: descarga el instalador de tu sistema — macOS (Apple Silicon o Intel), Windows o Linux (AppImage o .deb) — y ábrelo.
+- Terminal en macOS o Linux: ejecuta `curl -fsSL https://atomicagent.io/install | sh`.
+- Terminal en Windows: ejecuta `irm https://atomicagent.io/install.ps1 | iex` en PowerShell y luego `atomic-agent`.
+- Elige un modelo local. `atomic-agent models recommend` indica cuál cabe en tu RAM; una instalación nueva de la CLI empieza con Qwen 3.5 2B (1,3 GB).
+- Para que las llamadas al modelo se queden en tu equipo, no configures proveedores en la nube y desactiva las analíticas si no las quieres.
+- Mantén al principio el nivel de aprobación por defecto y lee cada aviso antes de permitir comandos o escrituras.
+- No. Usa modelos locales por defecto, sin cuenta ni clave de API. Un proveedor en la nube es opcional y va con tu propia cuenta.
+- ¿Hay app de escritorio o solo terminal?
+- Ambas. La [app](https://atomicagent.io/download/) está para macOS, Windows y Linux (v0.0.14, 8 de diciembre de 2026); la versión de terminal es el mismo agente para servidores, SSH y scripts.
+- **Atomic Agent encaja con quien quiere un agente local que trabaje con sus archivos y su navegador, en ventana o terminal.** Encaja peor si hoy necesitas un producto estable y versionado.
+- Quieres un agente gratuito con licencia MIT cuyo código puedas revisar y modificar
+- Quieres que las llamadas al modelo se hagan por defecto en tu hardware y no en una API en la nube
+- Quieres un agente que navegue, edite archivos, ejecute comandos aprobados y programe tareas
+- Aceptas un proyecto que cambia rápido, con posibles rupturas entre versiones
+- Solo quieres un chat, no un agente que cambie archivos y ejecute comandos
+- Usas un Mac Intel y no quieres Ollama ni LM Studio para los modelos locales
+- Necesitas una API estable y versionada en producción — la CLI sigue como «developer preview»
+- Quieres un framework para programar tu aplicación — [LangChain](/es/power-local-llm/langchain-review) o [CrewAI](/es/power-local-llm/crewai-review) encajan mejor
+- **Descarta Atomic Agent si hoy necesitas un producto maduro y estable o si no quieres revisar lo que un agente hace en tu ordenador.** Casos en los que conviene otra cosa.
+- Necesitas estabilidad garantizada para automatizar en producción — las notas de versión citan cambios de comportamiento
+- No puedes dar acceso a shell y archivos a ningún programa en ese equipo, ni con avisos
+- Quieres un chat local sencillo — mira [Jan](/es/power-local-llm/jan-review) o [GPT4All](/es/power-local-llm/gpt4all-review)
+- Buscas un agente de programación centrado en benchmarks de software — mira [OpenHands](/es/power-local-llm/openhands-review) u [Open Interpreter](/es/power-local-llm/open-interpreter-review)
+- Usa Atomic Agent si quieres un agente local gratuito y toleras las asperezas de una «developer preview»
+- Agente local con aprobaciones
+- Estos errores vienen de confundir nombres y de leer «local» como «nada sale del equipo».
+- Error 1: confundir Atomic Agent con Atomic Agents
+- [Atomic Agents](https://github.com/eigenwise/atomic-agents) es otro proyecto, un framework de Python para programar agentes. Atomic Agent, el de esta reseña, es una aplicación lista para usar de AtomicBot-ai.
+- Error 2: tomar los benchmarks del fabricante como verificados
+- El proyecto declara un 69,8 % en GAIA nivel 1 (37 de 53 tareas) frente al 58,5 % de Hermes, con el mismo modelo local Qwen 3.6 35B. Son pruebas propias; PromptQuorum no las ha reproducido.
+- Error 3: creer que local significa que nada sale del equipo
+- Con un modelo local, las llamadas al modelo se quedan en el equipo, pero la navegación, la búsqueda web, la comprobación de actualizaciones, los proveedores o canales que actives y las analíticas por defecto usan la red. Consulta la [política de privacidad](https://atomicagent.io/privacy-policy/).
+- Sí. Es gratuito y de código abierto con licencia MIT, sin suscripción. Solo pagas los servicios en la nube de pago que conectes, facturados por su proveedor.
+- ¿Con qué licencia se publica Atomic Agent?
+- MIT — una licencia permisiva que permite uso personal y comercial, modificación y redistribución si se conservan los avisos.
+- ¿Atomic Agent tiene app de escritorio?
+- Sí. La [app](https://atomicagent.io/download/) está para macOS, Windows y Linux. La última versión es la v0.0.14, del 8 de diciembre de 2026.
+- La app: macOS (Apple Silicon e Intel), Windows 10/11 x64, Windows 11 en ARM y Linux x64/arm64. La CLI: macOS, Linux x64/arm64 y Windows x64.
+- ¿Atomic Agent necesita Internet o una cuenta en la nube?
+- No hace falta cuenta. La conexión sirve para descargar la app y los modelos y para tareas web. Con un modelo local, tus prompts se procesan en tu equipo.
+- CLI v0.12.0 y Desktop v0.0.14, del 8 de diciembre de 2026. Las más nuevas aparecen en la [página de versiones](https://github.com/AtomicBot-ai/atomic-agent/releases).
+- ¿Cómo ejecuta Atomic Agent los modelos en local?
+- Por defecto con Atomic Chat Core, que instala y ejecuta la compilación TurboQuant de llama.cpp del proyecto. También puede usar modelos de Ollama o LM Studio.
+- ¿Es cierto lo de los 72,9 millones de tokens en OpenRouter?
+- La web del proyecto indica 72,9 millones de tokens vía OpenRouter en 32 modelos desde mayo de 2026. Es un dato del fabricante, sin auditoría independiente.
+- ¿Puede Atomic Agent ejecutar comandos de shell por su cuenta?
+- En el nivel por defecto, comandos y escrituras piden permiso. Puedes ampliar hasta un modo «bypass» en el que nada pregunta salvo los bloqueos estrictos. Las peticiones web GET y las herramientas MCP de solo lectura no preguntan por defecto.
+- ¿Qué significa la compatibilidad con MCP?
+- MCP es un estándar abierto para conectar herramientas y datos. Atomic Agent puede usar servidores MCP externos y ofrecer su memoria y skills a otros clientes MCP.
+- ¿En qué se diferencia de AutoGPT o Agent Zero?
+- Los tres actúan en lugar de solo conversar. Atomic Agent apuesta por modelos locales con app y terminal; consulta las reseñas enlazadas de los otros.
+- ¿Atomic Agent es lo mismo que Atomic Agents?
+- No. [Atomic Agents](https://github.com/eigenwise/atomic-agents) es un framework de Python para desarrolladores. Atomic Agent es un agente con app y CLI de AtomicBot-ai.
+- ¿Qué hardware necesita Atomic Agent?
+- Depende del modelo local. Las opciones de calidad del proyecto son Qwen 3.5 9B en un Mac de 16 GB, Gemma 4 26B A4B con 32 GB y Qwen 3.6 35B A3B con 64 GB. `atomic-agent models recommend` analiza tu equipo.
+- ¿Atomic Agent envía telemetría?
+- Sí, por defecto: estadísticas anónimas e informes de fallos sin el contenido de los mensajes. Se desactiva en los ajustes o con `/privacy analytics off`. Detalles en la [política de privacidad](https://atomicagent.io/privacy-policy/).
+- Atomic Agent — web oficial
+- Resumen del producto, comandos de instalación, benchmark y cifras de uso.
+- Código, README, licencia, versiones y estrellas.
+- https://atomicagent.io/download/
+- Página de descarga de Atomic Agent
+- Instaladores, requisitos y firmas.
+- https://atomicagent.io/privacy-policy/
+- Política de privacidad de Atomic Agent
+- Qué se queda en local y qué analíticas se envían.
+- https://github.com/eigenwise/atomic-agents
+- El framework de Python distinto con nombre parecido.
+- [Reseña de Open Interpreter](/es/power-local-llm/open-interpreter-review) — otro agente basado en terminal para ejecutar código con modelos abiertos, para una comparación directa con el enfoque de app y terminal de Atomic Agent.
+- [Reseña de CrewAI](/es/power-local-llm/crewai-review) — un framework de Python para equipos multiagente basados en roles, para equipos que prefieren escribir código contra un framework en lugar de usar un agente ya preparado.
+- [Reseña de LangChain](/es/power-local-llm/langchain-review) — el framework ampliamente usado para aplicaciones LLM y agentes, como alternativa de propósito general al alcance más limitado de Atomic Agent como agente ya preparado.
+- Desenvolvedores e usuários com conhecimento técnico que querem um agente de IA local-first, capaz de usar ferramentas, que navega, edita arquivos e executa comandos de shell sem enviar prompts a um modelo na nuvem por padrão
+- O Atomic Agent é um agente de IA gratuito e de código aberto sob licença MIT, da organização AtomicBot-ai no GitHub, que navega, edita arquivos e executa no seu computador os comandos de shell que você aprovar. Existe como [app de desktop](https://atomicagent.io/download/) para macOS, Windows e Linu
+- Análise do Atomic Agent: agente de IA local gratuito sob licença MIT, com app de desktop e CLI sobre llama.cpp. Instalação, plataformas, privacidade e limites.
+- O Atomic Agent é um agente de IA gratuito e de código aberto (licença MIT) que navega, edita arquivos e executa comandos aprovados, com modelos locais via llama.cpp por padrão. Funciona como app de desktop ou no terminal.
+- O Atomic Agent é gratuito e de código aberto sob licença MIT. Os modelos rodam localmente por padrão, então não é preciso conta na nuvem nem chave de API. Provedores como OpenAI, OpenRouter ou Gemini são opcionais e cobrados por eles, não pelo Atomic Agent.
+- Licença: MIT — gratuito para uso pessoal e comercial, modificável e auto-hospedável
+- Versões mais recentes: CLI v0.12.0 e Desktop v0.0.14 (8 de dezembro de 2026); o projeto classifica a CLI como "developer preview"
+- Plataformas: macOS (Apple Silicon e Intel), Windows (x64, app também ARM64), Linux (x64/arm64)
+- Em um Mac Intel o app roda, mas os modelos locais passam pelo Ollama ou LM Studio
+- Estatísticas anônimas de uso e relatórios de falha vêm ativados e podem ser desativados
+- GitHub: AtomicBot-ai/atomic-agent, ${st_pt('atomic-agent', 'bare')} estrelas; última atualização do repositório em 9 de dezembro de 2026
+- O Atomic Agent é um agente de IA gratuito, de código aberto sob licença MIT, com app de desktop e versão de terminal, que navega, edita arquivos e executa comandos aprovados usando modelos locais por padrão.
+- O Atomic Agent não apenas conversa, ele age: controla um navegador, altera arquivos e roda os comandos que você aprovar. Você usa em uma janela ou no terminal, com um modelo no seu próprio hardware, a menos que escolha um provedor na nuvem.
+- Licença MIT — gratuito, inclusive para uso comercial, com código aberto no GitHub
+- App de desktop para macOS, Windows e Linux, e versão de terminal instalada com um comando curl ou PowerShell
+- Inferência local por padrão com llama.cpp e a técnica própria "TurboQuant" para sessões longas usarem menos memória
+- No nível padrão, pede aprovação antes de comandos de shell, gravação de arquivos e outras ações arriscadas
+- Provedores na nuvem opcionais, modo "Fusion" (um modelo planeja e outros executam) e controle remoto por Telegram ou Discord
+- O projeto publica a própria pontuação no GAIA nível 1 e números de uso no OpenRouter — são dados do fabricante
+- ${st_pt('atomic-agent', 'bare')} estrelas no GitHub; versões mais recentes de 8 de dezembro de 2026
+- O PromptQuorum não testou o Atomic Agent. Esta análise se baseia no site do projeto, no repositório do GitHub, nas notas de versão e na política de privacidade.
+- O Atomic Agent é um agente de IA local de código aberto, mantido na [organização AtomicBot-ai no GitHub](https://github.com/AtomicBot-ai/atomic-agent) pela equipe do Atomic Bot. Ele age no seu computador e guarda sessões e memória no seu próprio disco, não em um serviço hospedado.
+- Navegador: controla um navegador da família Chromium para pesquisar e agir em páginas web
+- Arquivos e shell: lê, edita e busca arquivos e executa comandos aprovados; inclui ferramentas git
+- Memória e agendamento: notas e sessões locais, tarefas agendadas ou noturnas
+- Extensões: servidores Model Context Protocol (MCP), skills, plugins e conexões opcionais com Composio
+- Importação: pode trazer dados do Claude Code, Codex, Hermes ou OpenClaw
+- Modelos: modelos locais gerenciados por padrão, servidores Ollama ou LM Studio existentes, ou nuvem com suas chaves
+- Veja o [repositório do Atomic Agent no GitHub](https://github.com/AtomicBot-ai/atomic-agent) para o README e as notas de versão — a CLI é anunciada como "developer preview", então comandos e ajustes podem mudar.
+- Estatísticas anônimas de uso e relatórios de falha vêm ativados. Segundo a [política de privacidade](https://atomicagent.io/privacy-policy/), eles trazem nomes do provedor e do modelo, tempos, contagem de tokens e um ID de instalação aleatório, nunca o conteúdo das mensagens, caminhos de arquivos ne
+- **O Atomic Agent é gratuito sob licença MIT — não foi encontrada assinatura nem taxa de licença para a ferramenta.** Os custos vêm do que você conecta a ele.
+- App, CLI e código-fonte: gratuitos sob licença MIT, uso pessoal e comercial
+- Modelos locais: sem custo por token, limitados pelo seu hardware
+- Provedores na nuvem opcionais (por exemplo OpenAI, OpenRouter, Gemini): cobrados por eles na sua conta
+- Serviços de terceiros conectados, como Composio ou um modelo na nuvem, têm termos e preços próprios
+- MIT é uma licença permissiva: você pode usar, modificar e redistribuir o código, inclusive comercialmente, mantendo o aviso de direitos autorais e de licença.
+- **O caminho mais fácil é o app de desktop; a versão de terminal é instalada com um comando.** Os dois são gratuitos. O app está na [página oficial de download](https://atomicagent.io/download/).
+- App: baixe o instalador do seu sistema — macOS (Apple Silicon ou Intel), Windows ou Linux (AppImage ou .deb) — e abra.
+- Terminal no macOS ou Linux: execute `curl -fsSL https://atomicagent.io/install | sh`.
+- Terminal no Windows: execute `irm https://atomicagent.io/install.ps1 | iex` no PowerShell e depois `atomic-agent`.
+- Escolha um modelo local. `atomic-agent models recommend` mostra qual cabe na sua RAM; uma instalação nova da CLI começa com o Qwen 3.5 2B (1,3 GB).
+- Para manter as chamadas ao modelo no computador, não configure provedor na nuvem e desative as estatísticas se quiser.
+- Mantenha no início o nível de aprovação padrão e leia cada pedido antes de liberar comandos ou gravações.
+- Preciso de conta na nuvem para usar o Atomic Agent?
+- Não. Ele usa modelos locais por padrão, sem conta nem chave de API. Um provedor na nuvem é opcional e usa a sua própria conta.
+- Existe app de desktop ou só terminal?
+- Os dois. O [app](https://atomicagent.io/download/) existe para macOS, Windows e Linux (v0.0.14, 8 de dezembro de 2026); a versão de terminal é o mesmo agente para servidores, SSH e scripts.
+- **O Atomic Agent combina com quem quer um agente que trabalhe com arquivos e navegador usando um modelo local, em janela ou terminal.** Combina menos se você precisa hoje de um produto estável e versionado.
+- Você quer um agente gratuito sob licença MIT cujo código possa revisar e modificar
+- Quer, por padrão, chamadas ao modelo no seu hardware e não em uma API na nuvem
+- Quer um agente que navegue, edite arquivos, execute comandos aprovados e agende tarefas
+- Aceita um projeto que muda rápido, com possíveis quebras entre versões
+- Você quer só um chat, não um agente que altera arquivos e roda comandos
+- Usa um Mac Intel e não quer Ollama nem LM Studio para modelos locais
+- Precisa de uma API estável e versionada em produção — a CLI ainda é "developer preview"
+- Quer um framework para programar sua aplicação — [LangChain](/pt/power-local-llm/langchain-review) ou [CrewAI](/pt/power-local-llm/crewai-review) atendem melhor
+- **Deixe o Atomic Agent de lado se precisa hoje de um produto maduro e estável ou não quer revisar o que um agente faz no seu computador.** Casos em que outra opção serve melhor.
+- Precisa de estabilidade garantida para automação em produção — as notas de versão citam mudanças de comportamento
+- Nenhum software pode ter acesso a shell e arquivos nesse computador, nem com aprovações
+- Quer um chat local simples — veja [Jan](/pt/power-local-llm/jan-review) ou [GPT4All](/pt/power-local-llm/gpt4all-review)
+- Busca um agente de código focado em benchmarks de software — veja [OpenHands](/pt/power-local-llm/openhands-review) ou [Open Interpreter](/pt/power-local-llm/open-interpreter-review)
+- Use o Atomic Agent se quer um agente local gratuito e tolera as arestas de uma "developer preview"
+- Agente local com aprovações
+- Esses erros vêm da confusão de nomes e de entender "local" como "nada sai do computador".
+- Erro 1: confundir Atomic Agent com Atomic Agents
+- [Atomic Agents](https://github.com/eigenwise/atomic-agents) é outro projeto, um framework Python para programar agentes. O Atomic Agent desta análise é um aplicativo pronto para uso da AtomicBot-ai.
+- Erro 2: tratar benchmarks do fabricante como verificados
+- O projeto informa 69,8% no GAIA nível 1 (37 de 53 tarefas) contra 58,5% do Hermes, com o mesmo modelo local Qwen 3.6 35B. São testes próprios; o PromptQuorum não os reproduziu.
+- Erro 3: achar que local significa que nada sai do computador
+- Com modelo local, as chamadas ao modelo ficam na máquina, mas navegação, busca na web, checagem de atualizações, provedores ou canais ativados e as estatísticas padrão usam a rede. Veja a [política de privacidade](https://atomicagent.io/privacy-policy/).
+- Sim. É gratuito e de código aberto sob licença MIT, sem assinatura. Só há custo em serviços pagos na nuvem que você conectar, cobrados pelo provedor.
+- Sob qual licença o Atomic Agent é publicado?
+- MIT — licença permissiva que autoriza uso pessoal e comercial, modificação e redistribuição, mantidos os avisos.
+- O Atomic Agent tem app de desktop?
+- Sim. O [app](https://atomicagent.io/download/) existe para macOS, Windows e Linux. A versão mais recente é a v0.0.14, de 8 de dezembro de 2026.
+- Quais sistemas o Atomic Agent suporta?
+- O app: macOS (Apple Silicon e Intel), Windows 10/11 x64, Windows 11 ARM e Linux x64/arm64. A CLI: macOS, Linux x64/arm64 e Windows x64.
+- O Atomic Agent precisa de internet ou conta na nuvem?
+- Não precisa de conta. A conexão serve para baixar o app e os modelos e para tarefas na web. Com modelo local, os prompts são processados na sua máquina.
+- CLI v0.12.0 e Desktop v0.0.14, de 8 de dezembro de 2026. Versões mais novas ficam na [página de releases](https://github.com/AtomicBot-ai/atomic-agent/releases).
+- Como o Atomic Agent roda modelos localmente?
+- Por padrão com o Atomic Chat Core, que instala e executa a versão TurboQuant do llama.cpp do projeto. Também usa modelos do Ollama ou LM Studio.
+- É correto o número de 72,9 milhões de tokens via OpenRouter?
+- O site do projeto informa 72,9 milhões de tokens via OpenRouter em 32 modelos desde maio de 2026. É um dado do fabricante, sem auditoria independente.
+- O Atomic Agent executa comandos de shell sozinho?
+- No nível padrão, comandos e gravações pedem aprovação. Você pode ampliar até um modo "bypass" em que nada pergunta, exceto bloqueios rígidos. Requisições web GET e ferramentas MCP somente leitura não perguntam por padrão.
+- O que significa o suporte a MCP?
+- MCP é um padrão aberto para conectar ferramentas e dados. O Atomic Agent usa servidores MCP externos e também oferece sua memória e skills a outros clientes MCP.
+- Como ele se compara ao AutoGPT ou Agent Zero?
+- Os três agem em vez de apenas conversar. O Atomic Agent aposta em modelos locais com app e terminal; veja as análises dos outros nos links.
+- Atomic Agent é o mesmo que Atomic Agents?
+- Não. [Atomic Agents](https://github.com/eigenwise/atomic-agents) é um framework Python para desenvolvedores. Atomic Agent é um agente com app e CLI da AtomicBot-ai.
+- Que hardware o Atomic Agent exige?
+- Depende do modelo local. As escolhas de qualidade do projeto são Qwen 3.5 9B em um Mac de 16 GB, Gemma 4 26B A4B com 32 GB e Qwen 3.6 35B A3B com 64 GB. `atomic-agent models recommend` analisa sua máquina.
+- O Atomic Agent envia telemetria?
+- Sim, por padrão: estatísticas anônimas e relatórios de falha sem o conteúdo das mensagens. Desative nos ajustes ou com `/privacy analytics off`. Detalhes na [política de privacidade](https://atomicagent.io/privacy-policy/).
+- Visão geral, comandos de instalação, benchmark e números de uso.
+- Código, README, licença, versões e estrelas.
+- https://atomicagent.io/download/
+- Página de download do Atomic Agent
+- Instaladores, requisitos e assinaturas.
+- https://atomicagent.io/privacy-policy/
+- Política de privacidade do Atomic Agent
+- O que fica local e quais dados de uso são enviados.
+- https://github.com/eigenwise/atomic-agents
+- O framework Python distinto com nome parecido.
+- [Análise do Open Interpreter](/pt/power-local-llm/open-interpreter-review) — outro agente baseado em terminal para executar código com modelos abertos, para uma comparação direta com a abordagem de app e terminal do Atomic Agent.
+- [Análise do CrewAI](/pt/power-local-llm/crewai-review) — um framework Python para equipes multiagente baseadas em papéis, para equipes que preferem escrever código contra um framework em vez de usar um agente pronto.
+- [Análise do LangChain](/pt/power-local-llm/langchain-review) — o framework amplamente usado para aplicações LLM e agentes, como alternativa de propósito geral ao escopo mais restrito do Atomic Agent como agente pronto.
+- ブラウジング、ファイル編集、シェルコマンド実行を行うローカルファーストのツール使用型AIエージェントを求める開発者・技術者向け。デフォルトでプロンプトをクラウドモデルに送らない点を重視するユーザー
+- Atomic Agentは、GitHubのAtomicBot-aiが公開する無料・オープンソース（MITライセンス）のAIエージェントです。自分のマシン上でブラウジング、ファイル編集、承認したシェルコマンドの実行を行います。macOS・Windows・Linux向けの[デスクトップアプリ](https://atomicagent.io/download/)とコマンドライン版があり、既定では[llama.cpp](https://github.com/ggml-org/llama.cpp)でローカルモデルを動かします。最新版はCLI v0.12.0とDesktop v0.0.14（いずれも202
+- Atomic Agentレビュー：llama.cppで動く無料・MITライセンスのローカルAIエージェント。デスクトップアプリとCLIの導入手順、対応環境、プライバシーと制限を解説します。
+- Atomic Agentは無料・MITライセンスのオープンソースAIエージェントです。既定でllama.cpp経由のローカルモデルを使い、ブラウジング、ファイル編集、承認済みコマンドの実行を行います。デスクトップアプリまたはターミナルで利用できます。
+- Atomic Agentは無料ですか。クラウドは必要ですか。
+- Atomic AgentはMITライセンスの無料オープンソースです。モデルは既定でローカル実行のため、クラウドアカウントやAPIキーは不要です。OpenAI、OpenRouter、Geminiなどのクラウドは任意で、料金は各提供元が請求します。
+- ライセンス：MIT — 個人・商用利用とも無料、改変やセルフホストも可能
+- 最新版：CLI v0.12.0とDesktop v0.0.14（2026年12月8日）。CLIは開発者プレビューとされています
+- 対応環境：macOS（Apple SiliconとIntel）、Windows（x64、アプリはARM64も）、Linux（x64/arm64）
+- Intel Macではアプリは動きますが、ローカルモデルはOllamaかLM Studio経由です
+- 匿名の利用統計とクラッシュレポートは既定でオン。オフにできます
+- GitHub：AtomicBot-ai/atomic-agent、スター${st_ja('atomic-agent', 'bare')}。リポジトリの最終更新は2026年12月9日
+- Atomic Agentは、デスクトップアプリとコマンドライン版を持つ無料・MITライセンスのオープンソースAIエージェントで、既定はローカルモデルでブラウジング、ファイル編集、承認済みコマンドの実行を行います。
+- Atomic Agentは会話するだけでなく実際に操作します。ブラウザを操作し、ファイルを書き換え、承認したコマンドを実行します。ウィンドウでもターミナルでも使え、クラウドを選ばない限りモデルは自分のハードウェアで動きます。
+- MITライセンス — 商用利用も無料で、ソースコードはGitHubで公開
+- macOS・Windows・Linux向けデスクトップアプリと、curlやPowerShellの1コマンドで入るターミナル版
+- 既定はllama.cppによるローカル推論。長いセッションを少ないメモリに収める独自技術「TurboQuant」を採用
+- 既定の承認レベルでは、シェルコマンドやファイル書き込みなどの操作前に確認を求めます
+- 任意のクラウド提供元、計画モデルと実行モデルを組み合わせる「Fusion」モード、TelegramやDiscordからの遠隔操作
+- GAIA Level 1のスコアとOpenRouterの利用量はプロジェクト自身の発表値です
+- GitHubスター${st_ja('atomic-agent', 'bare')}。最新版は2026年12月8日公開
+- PromptQuorumはAtomic Agentを実際に試していません。本レビューは公式サイト、GitHubリポジトリ、リリースノート、プライバシーポリシーに基づきます。
+- Atomic Agentは、Atomic Botのチームが[GitHubのAtomicBot-ai](https://github.com/AtomicBot-ai/atomic-agent)で開発するローカル優先のオープンソースAIエージェントです。自分のマシン上で操作を行い、セッションと記憶はホスト型サービスではなく手元のディスクに保存します。
+- ブラウザ操作：Chromium系ブラウザを操作して調べものやWebページ上の作業を行います
+- ファイルとシェル：ファイルの閲覧・編集・検索と承認済みコマンドの実行。gitツールも内蔵
+- 記憶とスケジュール：メモとセッションをローカル保存し、定期実行や夜間タスクに対応
+- 拡張：Model Context Protocol（MCP）サーバー、スキル、プラグイン、任意のComposio連携
+- 移行：Claude Code、Codex、Hermes、OpenClawなどのデータを取り込めます
+- モデル：既定は管理されたローカルモデル。既存のOllamaやLM Studio、自分のキーでのクラウドも利用可能
+- 最新のREADMEとリリースノートは[Atomic AgentのGitHubリポジトリ](https://github.com/AtomicBot-ai/atomic-agent)を参照してください。CLIは開発者プレビューのため、コマンドや設定は版ごとに変わることがあります。
+- 匿名の利用統計とクラッシュレポートは既定でオンです。[プライバシーポリシー](https://atomicagent.io/privacy-policy/)によると、含まれるのは提供元とモデル名、時間とトークン数、ランダムなインストールIDで、メッセージ本文、ファイルパス、ツールの引数は含まれません。ターミナルで`/privacy analytics off`、アプリのPrivacyスイッチ、または`config.json`の`"analytics": { "enabled": false }`でオフにできます。
+- **Atomic Agent本体はMITライセンスで無料です。ツールの定期購読料やライセンス料は見つかりませんでした。** 費用が生じるのは接続先の利用分です。
+- アプリ、CLI、ソースコード：MITライセンスで個人・商用とも無料
+- ローカルモデル：トークン課金なし。上限は自分のハードウェア次第
+- 任意のクラウド提供元（OpenAI、OpenRouter、Geminiなど）：自分のアカウントに提供元が請求
+- Composioやクラウドモデルなど接続する外部サービスには独自の条件と料金があります
+- MITは制約の少ないオープンソースライセンスです。著作権表示とライセンス表示を残せば、商用を含め利用・改変・再配布できます。
+- **最も簡単なのはデスクトップアプリで、ターミナル版は1コマンドで入ります。** どちらも無料です。アプリは[公式ダウンロードページ](https://atomicagent.io/download/)から入手できます。
+- アプリ：macOS（Apple SiliconかIntel）、Windows、Linux（AppImageか.deb）用のインストーラーを入手して開きます。
+- macOSまたはLinuxのターミナル版：`curl -fsSL https://atomicagent.io/install | sh`を実行します。
+- Windowsのターミナル版：PowerShellで`irm https://atomicagent.io/install.ps1 | iex`を実行し、`atomic-agent`で起動します。
+- ローカルモデルを選びます。`atomic-agent models recommend`でRAMに合うモデルを確認できます。CLIの新規導入は1.3 GBのQwen 3.5 2Bで始まります。
+- モデル呼び出しをマシン内に留めるにはクラウド提供元を設定せず、必要なら分析もオフにします。
+- 最初は既定の承認レベルのまま使い、コマンドや書き込みを許可する前に内容を確認します。
+- いいえ。既定でローカルモデルを使うため、アカウントもAPIキーも不要です。クラウド利用は任意で、自分のアカウントを使います。
+- デスクトップアプリはありますか、ターミナル版だけですか。
+- 両方あります。[デスクトップアプリ](https://atomicagent.io/download/)はmacOS・Windows・Linux向け（v0.0.14、2026年12月8日）で、ターミナル版はサーバー、SSH、スクリプト向けの同じエージェントです。
+- **Atomic Agentは、ローカルモデルでファイルやブラウザを操作するエージェントを、ウィンドウかターミナルで使いたい人に向いています。** 安定した版管理された製品が今すぐ必要な場合には向きません。
+- コードを確認・改変できる無料のMITライセンスのエージェントが欲しい
+- クラウドAPIではなく、既定で手元のハードウェアでモデルを動かしたい
+- ブラウジング、ファイル編集、承認付きコマンド実行、定期タスクができるエージェントが欲しい
+- 開発が速く、版の間で互換性が崩れうることを受け入れられる
+- 必要なのは普通のチャットアプリで、ファイル変更やコマンド実行は不要
+- Intel Macを使っていて、ローカルモデル用のOllamaやLM Studioを使いたくない
+- 本番向けの安定した版管理APIが必要。CLIは開発者プレビューです
+- アプリを自作するフレームワークが欲しい場合は[LangChain](/ja/power-local-llm/langchain-review)や[CrewAI](/ja/power-local-llm/crewai-review)が適しています
+- **今すぐ成熟した安定製品が必要な場合や、エージェントの操作を確認する気がない場合は見送ってください。** 別の選択肢が向くケースは次のとおりです。
+- 本番自動化で安定性の保証が必要。リリースノートには版ごとの挙動変更が記載されています
+- このマシンでは承認付きでもソフトにシェルやファイルの操作を許せない
+- 簡単なローカルチャットが欲しい場合は[Jan](/ja/power-local-llm/jan-review)や[GPT4All](/ja/power-local-llm/gpt4all-review)
+- ソフトウェア開発ベンチマーク重視のコーディングエージェントなら[OpenHands](/ja/power-local-llm/openhands-review)や[Open Interpreter](/ja/power-local-llm/open-interpreter-review)
+- 無料のローカル優先エージェントが欲しく、開発者プレビューの粗さを許容できるならAtomic Agent
+- よくある誤りは、名前の混同と「ローカル＝何も外に出ない」という思い込みから生じます。
+- 誤り1：Atomic AgentとAtomic Agentsを混同する
+- [Atomic Agents](https://github.com/eigenwise/atomic-agents)はコードでエージェントを作る別のPythonフレームワークです。本レビューのAtomic AgentはAtomicBot-aiのすぐ使えるアプリです。
+- 誤り2：提供元のベンチマークを第三者検証済みと考える
+- プロジェクトはGAIA Level 1で69.8%（53問中37問）、同じローカルモデルQwen 3.6 35Bを使ったHermesは58.5%と発表しています。自社計測であり、PromptQuorumは再現していません。
+- ローカルモデルならモデル呼び出しは手元で完結しますが、Web閲覧、Web検索、更新確認、有効化したクラウドやチャット連携、既定の分析は通信します。[プライバシーポリシー](https://atomicagent.io/privacy-policy/)を参照してください。
+- はい。MITライセンスの無料オープンソースで、定期購読はありません。有料のクラウドサービスを接続した場合のみ、その提供元が請求します。
+- MITです。著作権表示とライセンス表示を残せば、個人・商用利用、改変、再配布ができます。
+- はい。[アプリ](https://atomicagent.io/download/)はmacOS・Windows・Linux向けで、最新版は2026年12月8日公開のv0.0.14です。
+- アプリはmacOS（Apple SiliconとIntel）、Windows 10/11 x64、ARM版Windows 11、Linux x64/arm64。CLIはmacOS、Linux x64/arm64、Windows x64です。
+- インターネット接続やクラウドアカウントは必要ですか。
+- アカウントは不要です。アプリとモデルのダウンロードやWeb作業には接続が必要です。ローカルモデルならプロンプトは手元で処理されます。
+- Atomic Agentの現在のバージョンは何ですか。
+- CLI v0.12.0とDesktop v0.0.14で、どちらも2026年12月8日公開です。新しい版は[リリースページ](https://github.com/AtomicBot-ai/atomic-agent/releases)で確認できます。
+- 既定ではAtomic Chat Coreがプロジェクトのturboquant版llama.cppを導入して実行します。OllamaやLM Studioのモデルも使えます。
+- OpenRouterで7,290万トークンという数字は正確ですか。
+- 公式サイトは2026年5月以降、32モデルでOpenRouter経由7,290万トークンと掲載しています。提供元の発表値で、第三者監査ではありません。
+- Atomic Agentは勝手にシェルコマンドを実行しますか。
+- 既定の承認レベルでは、コマンドと書き込みは事前確認されます。許可範囲は広げられ、強制ブロック以外は確認しないバイパスモードもあります。WebのGETと読み取り専用MCPツールは既定で確認なしです。
+- MCPはツールやデータを接続するオープン標準です。外部MCPサーバーを利用でき、記憶やスキルを他のMCPクライアントに提供することもできます。
+- AutoGPTやAgent Zeroとの違いは何ですか。
+- いずれも会話だけでなく操作するエージェントです。Atomic Agentはローカルモデルとアプリ・ターミナルに重点があります。他の現状はリンク先のレビューをご覧ください。
+- Atomic AgentとAtomic Agentsは同じですか。
+- いいえ。[Atomic Agents](https://github.com/eigenwise/atomic-agents)は開発者向けPythonフレームワークで、Atomic AgentはAtomicBot-aiのアプリとCLIです。
+- ローカルモデル次第です。品質重視の推奨は、16 GBのMacでQwen 3.5 9B、32 GBでGemma 4 26B A4B、64 GBでQwen 3.6 35B A3Bです。`atomic-agent models recommend`で確認できます。
+- Atomic Agentはテレメトリを送信しますか。
+- はい、既定で本文を含まない匿名の利用統計とクラッシュレポートを送ります。設定か`/privacy analytics off`で停止できます。詳しくは[プライバシーポリシー](https://atomicagent.io/privacy-policy/)をご覧ください。
+- GitHubのAtomicBot-ai/atomic-agent
+- ソースコード、README、ライセンス、リリース、スター数。
+- https://atomicagent.io/download/
+- https://atomicagent.io/privacy-policy/
+- https://github.com/eigenwise/atomic-agents
+- [Open Interpreterレビュー](/ja/power-local-llm/open-interpreter-review) — オープンモデルでコードを実行する別のターミナルベースエージェント。Atomic Agentのアプリ兼ターミナル型のアプローチとの直接比較に。
+- [CrewAIレビュー](/ja/power-local-llm/crewai-review) — ロールベースのマルチエージェントチーム向けPythonフレームワーク。完成済みのエージェントアプリを使うよりフレームワークに対してコードを書きたいチーム向け。
+- [LangChainレビュー](/ja/power-local-llm/langchain-review) — LLMアプリケーションとエージェントのための広く使われているフレームワーク。完成済みアプリという範囲の狭いAtomic Agentに対する汎用的な代替として。
+- 希望使用本地优先、能够调用工具的AI代理来浏览网页、编辑文件和运行Shell命令、且默认不将提示词发送给云端模型的开发者与技术用户
+- Atomic Agent 是 GitHub 组织 AtomicBot-ai 发布的免费开源（MIT 许可证）AI 智能体，能在你自己的电脑上浏览网页、编辑文件并运行经你批准的 shell 命令。它提供适用于 macOS、Windows 和 Linux 的[桌面应用](https://atomicagent.io/download/)以及命令行版本，默认通过 [llama.cpp](https://github.com/ggml-org/llama.cpp) 运行本地模型。最新版本为 CLI v0.12.0 和 Desktop v0.0.14，均于2026年12月8日发布。
+- Atomic Agent 评测：基于 llama.cpp 的免费 MIT 本地 AI 智能体，提供桌面应用和命令行版本。介绍安装步骤、支持平台、隐私与局限。
+- Atomic Agent 是免费、MIT 许可的开源 AI 智能体，默认用 llama.cpp 运行本地模型，可浏览网页、编辑文件并运行经批准的命令。可作为桌面应用或在终端中使用。
+- Atomic Agent 是 MIT 许可的免费开源软件。模型默认在本地运行，无需云账户或 API 密钥。OpenAI、OpenRouter、Gemini 等云端服务为可选项，费用由对应服务商收取。
+- 许可证：MIT — 个人和商业使用均免费，可修改、可自行托管
+- 最新版本：CLI v0.12.0 与 Desktop v0.0.14（2026年12月8日）；项目将 CLI 标为开发者预览版
+- 平台：macOS（Apple Silicon 和 Intel）、Windows（x64，桌面应用另有 ARM64）、Linux（x64/arm64）
+- 在 Intel Mac 上应用可运行，但本地模型需通过 Ollama 或 LM Studio
+- GitHub：AtomicBot-ai/atomic-agent，星标${st_zh('atomic-agent', 'bare')}；仓库最后更新于2026年12月9日
+- Atomic Agent 是免费、MIT 许可的开源 AI 智能体，提供桌面应用和命令行版本，默认使用本地模型浏览网页、编辑文件并运行经批准的命令。
+- Atomic Agent 不只是聊天，它会动手操作：控制浏览器、修改磁盘上的文件、运行你批准的命令。你可以在窗口或终端中使用它，除非选择云端服务，否则模型运行在你自己的硬件上。
+- MIT 许可证 — 免费（含商业使用），源代码在 GitHub 公开
+- 提供 macOS、Windows、Linux 桌面应用，终端版用一条 curl 或 PowerShell 命令安装
+- 默认用 llama.cpp 本地推理，并采用项目自研的“TurboQuant”技术，让长会话占用更少内存
+- 默认审批级别下，执行 shell 命令、写文件等风险操作前会先询问
+- 可选云端服务商、“Fusion”模式（一个模型规划、多个模型执行），以及通过 Telegram 或 Discord 远程控制
+- 项目公布的 GAIA Level 1 成绩和 OpenRouter 用量均为厂商自报数据
+- GitHub 星标${st_zh('atomic-agent', 'bare')}；最新版本发布于2026年12月8日
+- PromptQuorum 未测试过 Atomic Agent。本评测依据项目官网、GitHub 仓库、发布说明和隐私政策。
+- Atomic Agent 是本地优先的开源 AI 智能体，由 Atomic Bot 团队在 [GitHub 的 AtomicBot-ai](https://github.com/AtomicBot-ai/atomic-agent) 下维护。它在你的电脑上执行操作，会话和记忆保存在本地磁盘，而非托管服务中。
+- 浏览器控制：操作 Chromium 系浏览器查找信息并在网页上完成操作
+- 文件与 shell：读取、编辑、搜索文件并运行经批准的命令，内置 git 工具
+- 记忆与定时：笔记和会话存于本地，可执行定时或过夜任务
+- 扩展：Model Context Protocol（MCP）服务器、技能、插件和可选的 Composio 连接
+- 导入：可迁移 Claude Code、Codex、Hermes、OpenClaw 等工具的数据
+- 模型：默认使用托管的本地模型，也可用现有 Ollama 或 LM Studio 服务，或自带密钥的云端
+- 最新 README 和发布说明见 [Atomic Agent 的 GitHub 仓库](https://github.com/AtomicBot-ai/atomic-agent)。CLI 为开发者预览版，命令和设置可能随版本变化。
+- 匿名使用统计和崩溃报告默认开启。根据[隐私政策](https://atomicagent.io/privacy-policy/)，其中包含服务商和模型名称、耗时与 token 数量以及随机安装 ID，不包含消息内容、文件路径或工具参数。可在终端输入 `/privacy analytics off`、使用桌面应用中的 Privacy 开关，或在 `config.json` 中设置 `"analytics": { "enabled": false }` 关闭。
+- **Atomic Agent 本身按 MIT 许可证免费，未发现针对该工具的订阅费或授权费。** 费用只来自你接入的服务。
+- 桌面应用、CLI 和源代码：MIT 许可，个人和商业使用免费
+- 本地模型：没有按 token 收费，仅受自身硬件限制
+- 可选云端服务商（如 OpenAI、OpenRouter、Gemini）：由服务商从你的账户计费
+- 接入的第三方服务（如 Composio 或云端模型）适用其各自的条款和价格
+- MIT 是宽松的开源许可证：保留版权和许可声明即可使用、修改和再分发代码，包括商业用途。
+- **最简单的方式是使用桌面应用；终端版一条命令即可安装。** 两者均免费。应用可从[官方下载页](https://atomicagent.io/download/)获取。
+- 桌面应用：下载适合你系统的安装包（macOS 的 Apple Silicon 或 Intel 版、Windows、Linux 的 AppImage 或 .deb）并打开。
+- macOS 或 Linux 终端版：运行 `curl -fsSL https://atomicagent.io/install | sh`。
+- Windows 终端版：在 PowerShell 中运行 `irm https://atomicagent.io/install.ps1 | iex`，然后用 `atomic-agent` 启动。
+- 选择本地模型。`atomic-agent models recommend` 会按内存推荐；全新安装的 CLI 从 1.3 GB 的 Qwen 3.5 2B 开始。
+- 若希望模型调用只在本机进行，不要配置云端服务商；如不想发送统计，请关闭分析。
+- 起初保留默认审批级别，允许命令或写入前先阅读提示。
+- 不需要。默认使用本地模型，无需账户或 API 密钥。云端服务为可选项，使用你自己的账户。
+- 两者都有。[桌面应用](https://atomicagent.io/download/)支持 macOS、Windows 和 Linux（v0.0.14，2026年12月8日）；终端版是同一智能体，适合服务器、SSH 和脚本。
+- **Atomic Agent 适合想用本地模型让智能体处理文件和浏览器、并通过窗口或终端使用的人。** 如果你现在就需要稳定、有版本保证的产品，它不太合适。
+- 你希望模型调用默认在自己的硬件上，而不是云端 API
+- 你需要能浏览、编辑文件、经批准运行命令并定时执行任务的智能体
+- 你只想要普通聊天应用，不需要改文件、跑命令的智能体
+- 你用 Intel Mac，又不想为本地模型使用 Ollama 或 LM Studio
+- 你在生产环境需要稳定的版本化 API — CLI 仍是开发者预览版
+- 你想要用来编写应用代码的框架 — [LangChain](/zh/power-local-llm/langchain-review) 或 [CrewAI](/zh/power-local-llm/crewai-review) 更合适
+- **如果你现在需要成熟稳定的产品，或不愿核查智能体在电脑上做什么，请不要用 Atomic Agent。** 以下情况选别的更好。
+- 生产自动化需要稳定性保证 — 发布说明列出了版本间的行为变化
+- 这台电脑不能让任何软件访问 shell 和文件，即使有审批提示
+- 只想要简单的本地聊天 — 可看 [Jan](/zh/power-local-llm/jan-review) 或 [GPT4All](/zh/power-local-llm/gpt4all-review)
+- 需要面向软件工程基准的编程智能体 — 可看 [OpenHands](/zh/power-local-llm/openhands-review) 或 [Open Interpreter](/zh/power-local-llm/open-interpreter-review)
+- 想要免费、本地优先的智能体并能接受开发者预览版的粗糙之处时，选 Atomic Agent
+- 这些错误源于名称混淆，以及把“本地优先”理解为“任何数据都不出本机”。
+- 错误 1：把 Atomic Agent 和 Atomic Agents 混为一谈
+- [Atomic Agents](https://github.com/eigenwise/atomic-agents) 是另一个用代码构建智能体的 Python 框架。本文评测的 Atomic Agent 是 AtomicBot-ai 的成品应用。
+- 项目称在 GAIA Level 1 上得 69.8%（53 题中 37 题），Hermes 用同一本地模型 Qwen 3.6 35B 为 58.5%。这是项目自测，PromptQuorum 未复现。
+- 使用本地模型时模型调用留在本机，但网页浏览、网页搜索、更新检查、你启用的云端或聊天通道以及默认分析都会联网。见[隐私政策](https://atomicagent.io/privacy-policy/)。
+- 是的。它按 MIT 许可证免费开源，无订阅。只有接入付费云服务时，才由该服务商收费。
+- MIT。保留版权和许可声明即可个人或商业使用、修改和再分发。
+- 有。[桌面应用](https://atomicagent.io/download/)支持 macOS、Windows 和 Linux，最新版为2026年12月8日发布的 v0.0.14。
+- 桌面应用：macOS（Apple Silicon 与 Intel）、Windows 10/11 x64、ARM 版 Windows 11、Linux x64/arm64。CLI：macOS、Linux x64/arm64、Windows x64。
+- 不需要云账户。下载应用和模型以及网页任务需要联网。使用本地模型时，提示词在你的电脑上处理。
+- CLI v0.12.0 和 Desktop v0.0.14，均于2026年12月8日发布。新版本见[发布页面](https://github.com/AtomicBot-ai/atomic-agent/releases)。
+- 默认通过 Atomic Chat Core 安装并运行项目的 TurboQuant 版 llama.cpp，也可使用 Ollama 或 LM Studio 的模型。
+- OpenRouter 上 7290 万 token 的说法准确吗？
+- 项目官网称自2026年5月起通过 OpenRouter 在 32 个模型上处理了 7290 万 token。这是厂商数据，未经独立审计。
+- Atomic Agent 会自动运行 shell 命令吗？
+- 默认审批级别下，命令和写入会先询问。你可以放宽权限，直到除硬性拦截外都不询问的 bypass 模式。网页 GET 请求和只读 MCP 工具默认不询问。
+- MCP 是连接工具和数据源的开放标准。Atomic Agent 可接入外部 MCP 服务器，也能把记忆和技能提供给其他 MCP 客户端。
+- 和 AutoGPT、Agent Zero 有何区别？
+- 三者都是能执行操作的智能体。Atomic Agent 侧重本地模型，并提供桌面应用和终端界面；其他项目现状见链接评测。
+- Atomic Agent 和 Atomic Agents 是同一个吗？
+- 不是。[Atomic Agents](https://github.com/eigenwise/atomic-agents) 是面向开发者的 Python 框架；Atomic Agent 是 AtomicBot-ai 的智能体应用与 CLI。
+- 取决于本地模型。项目推荐的高质量选项：16 GB Mac 用 Qwen 3.5 9B，32 GB 用 Gemma 4 26B A4B，64 GB 用 Qwen 3.6 35B A3B。可用 `atomic-agent models recommend` 检测本机。
+- 会，默认发送不含消息内容的匿名统计和崩溃报告。可在设置中或用 `/privacy analytics off` 关闭。详见[隐私政策](https://atomicagent.io/privacy-policy/)。
+- https://atomicagent.io/download/
+- https://atomicagent.io/privacy-policy/
+- https://github.com/eigenwise/atomic-agents
+- [Open Interpreter 评测](/zh/power-local-llm/open-interpreter-review) —— 另一款基于终端、使用开放模型运行代码的代理,可与 Atomic Agent 的桌面应用与终端方案直接对比。
+- [CrewAI 评测](/zh/power-local-llm/crewai-review) —— 一款用于基于角色的多代理团队的 Python 框架,适合更愿意针对框架编写代码而非使用现成的代理应用的团队。
+- [LangChain 评测](/zh/power-local-llm/langchain-review) —— 广泛使用的 LLM 应用与代理框架,作为 Atomic Agent 作为现成代理应用的较窄范围之外的通用替代方案。
+- المطورون والمستخدمون التقنيون الذين يريدون وكيل ذكاء اصطناعي محلي أولاً وقادر على استخدام الأدوات، يتصفح الويب ويحرر الملفات وينفذ أوامر الطرفية دون إرسال الطلبات إلى نموذج سحابي افتراضيًا
+- Atomic Agent وكيل ذكاء اصطناعي مجاني ومفتوح المصدر بترخيص MIT من منظمة AtomicBot-ai على GitHub، يتصفح الويب ويعدّل الملفات وينفذ على جهازك أوامر الطرفية التي توافق عليها. يتوفر كـ[تطبيق سطح مكتب](https://atomicagent.io/download/) لأنظمة macOS وWindows وLinux وكأداة سطر أوامر، ويشغّل افتراضيًا نماذج 
+- مراجعة Atomic Agent: وكيل ذكاء اصطناعي محلي مجاني بترخيص MIT مع تطبيق سطح مكتب وواجهة أوامر على llama.cpp. التثبيت والمنصات والخصوصية والقيود.
+- Atomic Agent وكيل ذكاء اصطناعي مجاني ومفتوح المصدر بترخيص MIT، يتصفح ويعدّل الملفات وينفذ الأوامر المعتمدة مستخدمًا نماذج محلية عبر llama.cpp افتراضيًا. تستخدمه كتطبيق سطح مكتب أو من الطرفية.
+- هل Atomic Agent مجاني، وهل يحتاج إلى السحابة؟
+- Atomic Agent مجاني ومفتوح المصدر بترخيص MIT. تعمل النماذج محليًا افتراضيًا، فلا حاجة إلى حساب سحابي أو مفتاح API. مزودو السحابة مثل OpenAI وOpenRouter وGemini اختياريون ويحاسبونك هم، لا Atomic Agent.
+- الترخيص: MIT — مجاني للاستخدام الشخصي والتجاري وقابل للتعديل والاستضافة الذاتية
+- أحدث الإصدارات: CLI v0.12.0 وDesktop v0.0.14 (8 ديسمبر 2026)، ويصف المشروع واجهة الأوامر بأنها معاينة للمطورين
+- المنصات: macOS (Apple Silicon وIntel) وWindows (x64، والتطبيق ARM64 أيضًا) وLinux (x64/arm64)
+- على أجهزة Mac بمعالج Intel يعمل التطبيق، لكن النماذج المحلية تمر عبر Ollama أو LM Studio
+- إحصاءات الاستخدام المجهولة وتقارير الأعطال مفعّلة افتراضيًا ويمكن إيقافها
+- GitHub: AtomicBot-ai/atomic-agent، عدد النجوم ${st_ar('atomic-agent', 'bare')}؛ آخر تحديث للمستودع في 9 ديسمبر 2026
+- Atomic Agent وكيل ذكاء اصطناعي مجاني ومفتوح المصدر بترخيص MIT، بتطبيق سطح مكتب ونسخة سطر أوامر، يتصفح ويعدّل الملفات وينفذ الأوامر المعتمدة بنماذج محلية افتراضيًا.
+- لا يكتفي Atomic Agent بالمحادثة بل ينفّذ: يتحكم بالمتصفح ويغيّر الملفات ويشغّل الأوامر التي توافق عليها. تستخدمه في نافذة أو في الطرفية، ويعمل النموذج على عتادك ما لم تختر مزودًا سحابيًا.
+- ترخيص MIT — مجاني حتى للاستخدام التجاري، والشيفرة مفتوحة على GitHub
+- تطبيق سطح مكتب لأنظمة macOS وWindows وLinux، ونسخة طرفية تُثبَّت بأمر curl أو PowerShell واحد
+- استدلال محلي افتراضيًا عبر llama.cpp مع تقنية المشروع «TurboQuant» لتقليل ذاكرة الجلسات الطويلة
+- في مستوى الموافقة الافتراضي يسأل قبل أوامر الطرفية وكتابة الملفات والإجراءات الحساسة
+- مزودون سحابيون اختياريون ووضع «Fusion» (نموذج يخطط ونماذج تنفذ) وتحكم عن بُعد عبر Telegram أو Discord
+- ينشر المشروع نتيجته في GAIA المستوى 1 وأرقام استخدام OpenRouter، وهي أرقام من المطوّر نفسه
+- عدد نجوم GitHub ${st_ar('atomic-agent', 'bare')}؛ أحدث الإصدارات بتاريخ 8 ديسمبر 2026
+- لم تختبر PromptQuorum تطبيق Atomic Agent. تستند هذه المراجعة إلى موقع المشروع ومستودع GitHub وملاحظات الإصدار وسياسة الخصوصية.
+- Atomic Agent وكيل ذكاء اصطناعي مفتوح المصدر يعمل محليًا أولًا، يطوره فريق Atomic Bot ضمن [منظمة AtomicBot-ai على GitHub](https://github.com/AtomicBot-ai/atomic-agent). ينفذ على جهازك ويحفظ الجلسات والذاكرة على قرصك لا في خدمة مستضافة.
+- التحكم بالمتصفح: يشغّل متصفحًا من عائلة Chromium للبحث وتنفيذ إجراءات على صفحات الويب
+- الملفات والطرفية: يقرأ الملفات ويعدّلها ويبحث فيها وينفذ الأوامر المعتمدة، مع أدوات git
+- الذاكرة والجدولة: ملاحظات وجلسات محلية ومهام مجدولة أو ليلية
+- التوسعات: خوادم Model Context Protocol (MCP) والمهارات والإضافات وروابط Composio الاختيارية
+- الاستيراد: ينقل البيانات من أدوات مثل Claude Code وCodex وHermes وOpenClaw
+- النماذج: نماذج محلية مُدارة افتراضيًا، أو خوادم Ollama أو LM Studio الموجودة، أو السحابة بمفاتيحك
+- راجع [مستودع Atomic Agent على GitHub](https://github.com/AtomicBot-ai/atomic-agent) لملف README وملاحظات الإصدار، فواجهة الأوامر معاينة للمطورين وقد تتغير الأوامر والإعدادات بين الإصدارات.
+- تحليلات الاستخدام المجهولة — مفعّلة افتراضيًا
+- إحصاءات الاستخدام المجهولة وتقارير الأعطال مفعّلة افتراضيًا. وفق [سياسة الخصوصية](https://atomicagent.io/privacy-policy/) تتضمن اسم المزود والنموذج والتوقيت وعدد الرموز ومعرّف تثبيت عشوائيًا، ولا تتضمن محتوى الرسائل أو مسارات الملفات أو معاملات الأدوات. أوقفها بالأمر `/privacy analytics off` في الطر
+- **Atomic Agent نفسه مجاني بترخيص MIT، ولم يُعثر على اشتراك أو رسوم ترخيص للأداة.** التكاليف تأتي مما تربطه بها.
+- التطبيق وواجهة الأوامر والشيفرة: مجانية بترخيص MIT للاستخدام الشخصي والتجاري
+- النماذج المحلية: بلا تكلفة لكل رمز، وحدّها عتادك
+- المزودون السحابيون الاختياريون (مثل OpenAI وOpenRouter وGemini): يحاسبك المزود على حسابك
+- للخدمات الخارجية المربوطة مثل Composio أو نموذج سحابي شروطها وأسعارها
+- MIT ترخيص متساهل: يمكنك استخدام الشيفرة وتعديلها وإعادة توزيعها حتى تجاريًا بشرط إبقاء إشعار الحقوق والترخيص.
+- **أسهل بداية هي تطبيق سطح المكتب، ونسخة الطرفية تُثبَّت بأمر واحد.** كلاهما مجاني. تجد التطبيق في [صفحة التنزيل الرسمية](https://atomicagent.io/download/).
+- التطبيق: نزّل مثبّت نظامك — macOS (Apple Silicon أو Intel) أو Windows أو Linux (AppImage أو ‎.deb) — وافتحه.
+- الطرفية على macOS أو Linux: نفّذ `curl -fsSL https://atomicagent.io/install | sh`.
+- الطرفية على Windows: نفّذ `irm https://atomicagent.io/install.ps1 | iex` في PowerShell ثم شغّله بالأمر `atomic-agent`.
+- اختر نموذجًا محليًا. يعرض `atomic-agent models recommend` ما يناسب ذاكرتك، ويبدأ التثبيت الجديد للـCLI بنموذج Qwen 3.5 2B بحجم 1.3 GB.
+- لإبقاء استدعاءات النموذج على جهازك لا تضف مزودًا سحابيًا، وأوقف التحليلات إن لم ترغب بإرسالها.
+- أبقِ مستوى الموافقة الافتراضي في البداية، واقرأ كل طلب قبل السماح بالأوامر أو الكتابة.
+- لا. يستخدم نماذج محلية افتراضيًا دون حساب أو مفتاح API. المزود السحابي اختياري ويتم بحسابك.
+- هل يوجد تطبيق سطح مكتب أم الطرفية فقط؟
+- يوجد الاثنان. [التطبيق](https://atomicagent.io/download/) متاح لـmacOS وWindows وLinux (الإصدار v0.0.14 بتاريخ 8 ديسمبر 2026)، ونسخة الطرفية هي الوكيل نفسه للخوادم وSSH والسكربتات.
+- **يناسب Atomic Agent من يريد وكيلًا يعمل على ملفاته ومتصفحه بنموذج محلي، في نافذة أو طرفية.** أقل ملاءمة إن كنت تحتاج اليوم إلى منتج مستقر ذي إصدارات مضمونة.
+- تريد وكيلًا مجانيًا بترخيص MIT يمكنك فحص شيفرته وتعديلها
+- تريد افتراضيًا تشغيل النموذج على عتادك لا عبر واجهة سحابية
+- تريد وكيلًا يتصفح ويعدّل الملفات وينفذ أوامر معتمدة ويجدول المهام
+- تقبل مشروعًا سريع التطور قد تتغير فيه الأمور بين الإصدارات
+- تريد تطبيق محادثة عاديًا لا وكيلًا يغيّر الملفات ويشغّل الأوامر
+- تستخدم Mac بمعالج Intel ولا تريد Ollama أو LM Studio للنماذج المحلية
+- تحتاج واجهة مستقرة ذات إصدارات للإنتاج — واجهة الأوامر ما زالت معاينة للمطورين
+- تريد إطار عمل لبرمجة تطبيقك — [LangChain](/ar/power-local-llm/langchain-review) أو [CrewAI](/ar/power-local-llm/crewai-review) أنسب
+- **تجنّب Atomic Agent إن كنت تحتاج منتجًا ناضجًا مستقرًا اليوم أو لا تريد مراجعة ما يفعله الوكيل على حاسوبك.** حالات يناسبها خيار آخر.
+- تحتاج استقرارًا مضمونًا لأتمتة الإنتاج — تذكر ملاحظات الإصدار تغييرات في السلوك
+- لا يمكن منح أي برنامج صلاحية الطرفية والملفات على هذا الجهاز حتى مع طلبات الموافقة
+- تريد محادثة محلية بسيطة — انظر [Jan](/ar/power-local-llm/jan-review) أو [GPT4All](/ar/power-local-llm/gpt4all-review)
+- تحتاج وكيل برمجة موجّهًا لمعايير هندسة البرمجيات — انظر [OpenHands](/ar/power-local-llm/openhands-review) أو [Open Interpreter](/ar/power-local-llm/open-interpreter-review)
+- استخدم Atomic Agent إن أردت وكيلًا محليًا مجانيًا وتقبل خشونة معاينة المطورين
+- وكيل محلي مع طلبات موافقة
+- تنشأ هذه الأخطاء من خلط الأسماء ومن فهم «محلي» على أنه لا شيء يغادر الجهاز.
+- الخطأ 1: الخلط بين Atomic Agent وAtomic Agents
+- [Atomic Agents](https://github.com/eigenwise/atomic-agents) إطار عمل منفصل بلغة Python لبرمجة الوكلاء. أما Atomic Agent هنا فتطبيق جاهز من AtomicBot-ai.
+- الخطأ 2: اعتبار معايير المطوّر نتائج مستقلة
+- يعلن المشروع 69.8% في GAIA المستوى 1 (37 من 53 مهمة) مقابل 58.5% لـHermes بالنموذج المحلي نفسه Qwen 3.6 35B. هذه تجارب المشروع، ولم تُعد PromptQuorum إنتاجها.
+- الخطأ 3: الاعتقاد أن المحلي يعني ألا يخرج شيء من الجهاز
+- مع نموذج محلي تبقى استدعاءاته على جهازك، لكن التصفح والبحث وفحص التحديثات وما تفعّله من مزودين أو قنوات والتحليلات الافتراضية تستخدم الشبكة. انظر [سياسة الخصوصية](https://atomicagent.io/privacy-policy/).
+- نعم. مجاني ومفتوح المصدر بترخيص MIT دون اشتراك. لا تدفع إلا لخدمات سحابية مدفوعة تربطها، ويحاسبك مزودها.
+- MIT: يتيح الاستخدام الشخصي والتجاري والتعديل وإعادة التوزيع مع إبقاء الإشعارات.
+- نعم. [التطبيق](https://atomicagent.io/download/) متاح لـmacOS وWindows وLinux، وأحدث إصدار v0.0.14 بتاريخ 8 ديسمبر 2026.
+- ما أنظمة التشغيل المدعومة؟
+- التطبيق: macOS (Apple Silicon وIntel) وWindows 10/11 x64 وWindows 11 على ARM وLinux x64/arm64. واجهة الأوامر: macOS وLinux x64/arm64 وWindows x64.
+- هل يحتاج إلى الإنترنت أو حساب سحابي؟
+- لا حاجة إلى حساب. الاتصال لازم لتنزيل التطبيق والنماذج ولمهام الويب. ومع النموذج المحلي تُعالَج الطلبات على جهازك.
+- ما الإصدار الحالي من Atomic Agent؟
+- CLI v0.12.0 وDesktop v0.0.14 بتاريخ 8 ديسمبر 2026. تجد الأحدث في [صفحة الإصدارات](https://github.com/AtomicBot-ai/atomic-agent/releases).
+- افتراضيًا عبر Atomic Chat Core الذي يثبّت نسخة TurboQuant من llama.cpp ويشغّلها، ويمكنه استخدام نماذج Ollama أو LM Studio.
+- هل رقم 72.9 مليون رمز عبر OpenRouter دقيق؟
+- يذكر موقع المشروع 72.9 مليون رمز عبر OpenRouter على 32 نموذجًا منذ مايو 2026. وهو رقم من المطوّر دون تدقيق مستقل.
+- هل ينفذ أوامر الطرفية تلقائيًا؟
+- في المستوى الافتراضي تطلب الأوامر والكتابة موافقتك. يمكنك توسيع الصلاحيات حتى وضع bypass الذي لا يسأل إلا ما تمنعه القيود الصارمة. طلبات GET وأدوات MCP للقراءة فقط تعمل دون سؤال افتراضيًا.
+- MCP معيار مفتوح لربط الأدوات ومصادر البيانات. يستخدم Atomic Agent خوادم MCP خارجية ويتيح ذاكرته ومهاراته لعملاء MCP آخرين.
+- كيف يقارن بـAutoGPT أو Agent Zero؟
+- الثلاثة وكلاء ينفذون لا يحادثون فقط. يركز Atomic Agent على النماذج المحلية بتطبيق وطرفية؛ راجع المراجعات المرتبطة للبقية.
+- هل Atomic Agent هو نفسه Atomic Agents؟
+- لا. [Atomic Agents](https://github.com/eigenwise/atomic-agents) إطار Python للمطورين، وAtomic Agent وكيل بتطبيق وواجهة أوامر من AtomicBot-ai.
+- ما العتاد الذي يحتاجه Atomic Agent؟
+- يعتمد على النموذج المحلي. خيارات الجودة لدى المشروع: Qwen 3.5 9B على Mac بذاكرة 16 GB، وGemma 4 26B A4B مع 32 GB، وQwen 3.6 35B A3B مع 64 GB. الأمر `atomic-agent models recommend` يفحص جهازك.
+- هل يرسل Atomic Agent بيانات قياس؟
+- نعم افتراضيًا: إحصاءات مجهولة وتقارير أعطال دون محتوى الرسائل. أوقفها من الإعدادات أو بالأمر `/privacy analytics off`. التفاصيل في [سياسة الخصوصية](https://atomicagent.io/privacy-policy/).
+- نظرة على المنتج وأوامر التثبيت وأرقام المعيار والاستخدام.
+- الشيفرة وREADME والترخيص والإصدارات والنجوم.
+- https://atomicagent.io/download/
+- المثبتات ومتطلبات النظام والتوقيع.
+- https://atomicagent.io/privacy-policy/
+- سياسة خصوصية Atomic Agent
+- ما يبقى محليًا وما يُرسل من تحليلات.
+- https://github.com/eigenwise/atomic-agents
+- إطار Python المنفصل ذو الاسم المشابه.
+- [مراجعة CrewAI](/ar/power-local-llm/crewai-review) — إطار عمل Python لفرق وكلاء متعددة قائمة على الأدوار، للفرق التي تفضّل كتابة كود ضد إطار عمل بدلًا من استخدام تطبيق وكيل جاهز.
+- 기본적으로 클라우드 모델에 프롬프트를 보내지 않고 브라우징, 파일 편집, 셸 명령 실행을 수행하는 로컬 우선 도구 사용형 AI 에이전트를 원하는 개발자 및 기술 사용자
+- Atomic Agent는 GitHub의 AtomicBot-ai 조직이 공개한 무료 오픈소스(MIT 라이선스) AI 에이전트입니다. 사용자의 컴퓨터에서 웹을 탐색하고 파일을 편집하며 승인한 셸 명령을 실행합니다. macOS, Windows, Linux용 [데스크톱 앱](https://atomicagent.io/download/)과 명령줄 도구로 제공되며, 기본적으로 [llama.cpp](https://github.com/ggml-org/llama.cpp)로 로컬 모델을 실행합니다. 최신 버전은 2026년 12월 8일에 공개된 CLI 
+- Atomic Agent 리뷰: llama.cpp 기반의 무료 MIT 로컬 AI 에이전트. 데스크톱 앱과 CLI의 설치 방법, 지원 환경, 개인정보와 한계를 정리했습니다.
+- Atomic Agent는 무료 MIT 라이선스 오픈소스 AI 에이전트입니다. 기본적으로 llama.cpp의 로컬 모델을 사용해 웹을 탐색하고 파일을 편집하며 승인된 명령을 실행합니다. 데스크톱 앱이나 터미널로 사용할 수 있습니다.
+- Atomic Agent는 MIT 라이선스의 무료 오픈소스입니다. 모델이 기본적으로 로컬에서 실행되므로 클라우드 계정이나 API 키가 필요 없습니다. OpenAI, OpenRouter, Gemini 같은 클라우드는 선택 사항이며 해당 업체가 요금을 청구합니다.
+- 라이선스: MIT — 개인·상업적 이용 모두 무료이며 수정과 자체 호스팅이 가능합니다
+- 최신 버전: CLI v0.12.0, Desktop v0.0.14(2026년 12월 8일). 프로젝트는 CLI를 개발자 프리뷰로 표시합니다
+- 지원 환경: macOS(Apple Silicon, Intel), Windows(x64, 앱은 ARM64도), Linux(x64/arm64)
+- Intel Mac에서는 앱은 실행되지만 로컬 모델은 Ollama나 LM Studio를 거칩니다
+- 익명 사용 통계와 오류 보고는 기본으로 켜져 있으며 끌 수 있습니다
+- GitHub: AtomicBot-ai/atomic-agent, 스타 ${st_ko('atomic-agent', 'bare')}개. 저장소 마지막 업데이트는 2026년 12월 9일입니다
+- Atomic Agent는 데스크톱 앱과 명령줄 버전을 갖춘 무료 MIT 라이선스 오픈소스 AI 에이전트로, 기본적으로 로컬 모델을 사용해 웹 탐색, 파일 편집, 승인된 명령 실행을 수행합니다.
+- Atomic Agent는 대화만 하지 않고 직접 작업합니다. 브라우저를 조작하고 파일을 바꾸며 승인한 명령을 실행합니다. 창이나 터미널에서 쓸 수 있고, 클라우드를 선택하지 않으면 모델은 본인 하드웨어에서 실행됩니다.
+- MIT 라이선스 — 상업적 이용도 무료이며 소스 코드는 GitHub에 공개되어 있습니다
+- macOS, Windows, Linux용 데스크톱 앱과 curl 또는 PowerShell 명령 하나로 설치하는 터미널 버전
+- 기본은 llama.cpp 로컬 추론이며, 긴 세션의 메모리 사용을 줄이는 자체 기술 "TurboQuant"를 사용합니다
+- 기본 승인 단계에서는 셸 명령, 파일 쓰기 등 위험한 작업 전에 확인을 요청합니다
+- 선택형 클라우드 업체, 계획 모델과 실행 모델을 조합하는 "Fusion" 모드, Telegram·Discord 원격 제어
+- GAIA Level 1 점수와 OpenRouter 사용량은 프로젝트가 직접 발표한 수치입니다
+- GitHub 스타 ${st_ko('atomic-agent', 'bare')}개. 최신 버전은 2026년 12월 8일 공개
+- PromptQuorum은 Atomic Agent를 테스트하지 않았습니다. 이 리뷰는 프로젝트 웹사이트, GitHub 저장소, 릴리스 노트, 개인정보 처리방침을 바탕으로 합니다.
+- Atomic Agent는 Atomic Bot 팀이 [GitHub의 AtomicBot-ai](https://github.com/AtomicBot-ai/atomic-agent)에서 관리하는 로컬 우선 오픈소스 AI 에이전트입니다. 사용자의 컴퓨터에서 작업하며 세션과 기억은 호스팅 서비스가 아닌 본인 디스크에 저장합니다.
+- 브라우저 제어: Chromium 계열 브라우저를 조작해 정보를 찾고 웹페이지에서 작업합니다
+- 파일과 셸: 파일을 읽고 편집·검색하며 승인된 명령을 실행합니다. git 도구 포함
+- 기억과 예약: 노트와 세션을 로컬에 저장하고 예약 또는 야간 작업을 실행합니다
+- 확장: Model Context Protocol(MCP) 서버, 스킬, 플러그인, 선택형 Composio 연결
+- 가져오기: Claude Code, Codex, Hermes, OpenClaw 등의 데이터를 옮길 수 있습니다
+- 모델: 기본은 관리형 로컬 모델이며 기존 Ollama·LM Studio 서버나 본인 키의 클라우드도 사용할 수 있습니다
+- 최신 README와 릴리스 노트는 [Atomic Agent GitHub 저장소](https://github.com/AtomicBot-ai/atomic-agent)에서 확인하십시오. CLI는 개발자 프리뷰이므로 명령과 설정이 버전마다 바뀔 수 있습니다.
+- 익명 사용 통계와 오류 보고는 기본으로 켜져 있습니다. [개인정보 처리방침](https://atomicagent.io/privacy-policy/)에 따르면 업체·모델 이름, 시간과 토큰 수, 무작위 설치 ID를 담으며 메시지 내용, 파일 경로, 도구 인수는 포함하지 않습니다. 터미널의 `/privacy analytics off`, 앱의 Privacy 스위치, 또는 `config.json`의 `"analytics": { "enabled": false }`로 끌 수 있습니다.
+- **Atomic Agent 자체는 MIT 라이선스로 무료이며, 도구의 구독료나 라이선스 비용은 확인되지 않았습니다.** 비용은 연결하는 서비스에서 발생합니다.
+- 앱, CLI, 소스 코드: MIT 라이선스로 개인·상업적 이용 무료
+- 로컬 모델: 토큰당 비용이 없으며 본인 하드웨어가 한계입니다
+- 선택형 클라우드 업체(OpenAI, OpenRouter, Gemini 등): 본인 계정으로 업체가 청구
+- Composio나 클라우드 모델 같은 외부 서비스는 각자의 약관과 요금을 따릅니다
+- MIT는 제약이 적은 오픈소스 라이선스로, 저작권과 라이선스 고지를 유지하면 상업적 목적을 포함해 사용·수정·재배포할 수 있습니다.
+- **가장 쉬운 시작은 데스크톱 앱이며, 터미널 버전은 명령 하나로 설치합니다.** 둘 다 무료입니다. 앱은 [공식 다운로드 페이지](https://atomicagent.io/download/)에서 받을 수 있습니다.
+- 앱: macOS(Apple Silicon 또는 Intel), Windows, Linux(AppImage 또는 .deb)용 설치 파일을 받아 실행합니다.
+- macOS 또는 Linux 터미널: `curl -fsSL https://atomicagent.io/install | sh`를 실행합니다.
+- Windows 터미널: PowerShell에서 `irm https://atomicagent.io/install.ps1 | iex`를 실행한 뒤 `atomic-agent`로 시작합니다.
+- 로컬 모델을 고릅니다. `atomic-agent models recommend`가 RAM에 맞는 모델을 알려 주며, 새 CLI 설치는 1.3 GB의 Qwen 3.5 2B로 시작합니다.
+- 모델 호출을 컴퓨터 안에 두려면 클라우드 업체를 설정하지 말고, 원치 않으면 분석도 끕니다.
+- 처음에는 기본 승인 단계를 유지하고, 명령이나 쓰기를 허용하기 전에 내용을 읽습니다.
+- Atomic Agent를 쓰려면 클라우드 계정이 필요합니까?
+- 아닙니다. 기본적으로 로컬 모델을 사용하므로 계정이나 API 키가 필요 없습니다. 클라우드는 선택 사항이며 본인 계정을 사용합니다.
+- 둘 다 있습니다. [데스크톱 앱](https://atomicagent.io/download/)은 macOS, Windows, Linux를 지원하며(v0.0.14, 2026년 12월 8일), 터미널 버전은 서버, SSH, 스크립트용 동일 에이전트입니다.
+- **Atomic Agent는 로컬 모델로 파일과 브라우저를 다루는 에이전트를 창이나 터미널에서 쓰려는 사람에게 맞습니다.** 지금 안정적이고 버전이 보장된 제품이 필요하면 적합하지 않습니다.
+- 코드를 확인하고 수정할 수 있는 무료 MIT 에이전트를 원합니다
+- 클라우드 API 대신 기본적으로 본인 하드웨어에서 모델을 실행하고 싶습니다
+- 웹 탐색, 파일 편집, 승인된 명령 실행, 예약 작업이 가능한 에이전트가 필요합니다
+- 빠르게 바뀌며 버전 간 호환성이 깨질 수 있는 프로젝트를 감수할 수 있습니다
+- 파일을 바꾸고 명령을 실행하는 에이전트가 아니라 단순 채팅 앱만 원합니다
+- Intel Mac을 쓰며 로컬 모델용 Ollama나 LM Studio를 원치 않습니다
+- 운영 환경에 안정적인 버전 API가 필요합니다. CLI는 아직 개발자 프리뷰입니다
+- 앱을 직접 코딩할 프레임워크를 원합니다. [LangChain](/ko/power-local-llm/langchain-review)이나 [CrewAI](/ko/power-local-llm/crewai-review)가 더 맞습니다
+- **지금 성숙하고 안정적인 제품이 필요하거나 에이전트의 작업을 검토할 생각이 없다면 Atomic Agent를 쓰지 마십시오.** 다른 선택이 나은 경우입니다.
+- 운영 자동화에 안정성 보장이 필요합니다. 릴리스 노트에는 버전 간 동작 변경이 적혀 있습니다
+- 이 컴퓨터에서는 승인 절차가 있어도 소프트웨어에 셸·파일 접근을 줄 수 없습니다
+- 간단한 로컬 채팅을 원하면 [Jan](/ko/power-local-llm/jan-review)이나 [GPT4All](/ko/power-local-llm/gpt4all-review)을 보십시오
+- 소프트웨어 벤치마크 중심의 코딩 에이전트는 [OpenHands](/ko/power-local-llm/openhands-review)나 [Open Interpreter](/ko/power-local-llm/open-interpreter-review)를 보십시오
+- 무료 로컬 우선 에이전트를 원하고 개발자 프리뷰의 거친 부분을 감수한다면 Atomic Agent를 쓰십시오
+- 이러한 실수는 이름 혼동과 "로컬이면 아무것도 밖으로 나가지 않는다"는 오해에서 생깁니다.
+- 실수 1: Atomic Agent와 Atomic Agents를 혼동
+- [Atomic Agents](https://github.com/eigenwise/atomic-agents)는 코드로 에이전트를 만드는 별도의 Python 프레임워크입니다. 여기서 다루는 Atomic Agent는 AtomicBot-ai의 완성된 앱입니다.
+- 실수 2: 개발사 벤치마크를 독립 검증 결과로 간주
+- 프로젝트는 GAIA Level 1에서 69.8%(53개 중 37개), 같은 로컬 모델 Qwen 3.6 35B를 쓴 Hermes는 58.5%라고 발표했습니다. 자체 측정이며 PromptQuorum은 재현하지 않았습니다.
+- 실수 3: 로컬이면 아무것도 컴퓨터를 떠나지 않는다고 가정
+- 로컬 모델을 쓰면 모델 호출은 컴퓨터에 남지만, 웹 탐색과 검색, 업데이트 확인, 활성화한 클라우드나 채팅 채널, 기본 분석은 네트워크를 사용합니다. [개인정보 처리방침](https://atomicagent.io/privacy-policy/)을 확인하십시오.
+- 예. MIT 라이선스의 무료 오픈소스이며 구독이 없습니다. 유료 클라우드 서비스를 연결할 때만 해당 업체가 청구합니다.
+- Atomic Agent의 라이선스는 무엇입니까?
+- MIT입니다. 고지를 유지하면 개인·상업적 이용, 수정, 재배포가 가능합니다.
+- Atomic Agent에 데스크톱 앱이 있습니까?
+- 예. [데스크톱 앱](https://atomicagent.io/download/)은 macOS, Windows, Linux를 지원하며 최신 버전은 2026년 12월 8일의 v0.0.14입니다.
+- 앱: macOS(Apple Silicon, Intel), Windows 10/11 x64, ARM용 Windows 11, Linux x64/arm64. CLI: macOS, Linux x64/arm64, Windows x64.
+- 계정은 필요 없습니다. 앱과 모델 다운로드, 웹 작업에는 연결이 필요합니다. 로컬 모델을 쓰면 프롬프트는 본인 컴퓨터에서 처리됩니다.
+- CLI v0.12.0과 Desktop v0.0.14이며 모두 2026년 12월 8일 공개되었습니다. 새 버전은 [릴리스 페이지](https://github.com/AtomicBot-ai/atomic-agent/releases)에서 확인하십시오.
+- 기본적으로 Atomic Chat Core가 프로젝트의 TurboQuant llama.cpp 빌드를 설치해 실행합니다. Ollama나 LM Studio 모델도 사용할 수 있습니다.
+- OpenRouter 7,290만 토큰이라는 수치는 정확합니까?
+- 프로젝트 웹사이트는 2026년 5월부터 32개 모델에서 OpenRouter를 통해 7,290만 토큰을 처리했다고 밝힙니다. 개발사 발표치이며 독립 감사는 아닙니다.
+- Atomic Agent가 셸 명령을 자동으로 실행합니까?
+- 기본 승인 단계에서는 명령과 쓰기 전에 확인합니다. 권한을 넓힐 수 있으며, 강제 차단 외에는 묻지 않는 bypass 모드도 있습니다. 웹 GET 요청과 읽기 전용 MCP 도구는 기본적으로 묻지 않습니다.
+- MCP는 도구와 데이터를 연결하는 개방형 표준입니다. 외부 MCP 서버를 사용할 수 있고, 기억과 스킬을 다른 MCP 클라이언트에 제공할 수도 있습니다.
+- AutoGPT나 Agent Zero와는 어떻게 다릅니까?
+- 셋 다 대화만 하지 않고 작업하는 에이전트입니다. Atomic Agent는 로컬 모델과 앱·터미널에 중점을 둡니다. 다른 도구는 연결된 리뷰를 보십시오.
+- Atomic Agent와 Atomic Agents는 같습니까?
+- 아닙니다. [Atomic Agents](https://github.com/eigenwise/atomic-agents)는 개발자용 Python 프레임워크이고, Atomic Agent는 AtomicBot-ai의 앱과 CLI입니다.
+- 로컬 모델에 따라 다릅니다. 품질 위주 추천은 16 GB Mac에서 Qwen 3.5 9B, 32 GB에서 Gemma 4 26B A4B, 64 GB에서 Qwen 3.6 35B A3B입니다. `atomic-agent models recommend`로 확인하십시오.
+- Atomic Agent는 텔레메트리를 보냅니까?
+- 예, 기본적으로 메시지 내용이 없는 익명 통계와 오류 보고를 보냅니다. 설정이나 `/privacy analytics off`로 끌 수 있습니다. 자세한 내용은 [개인정보 처리방침](https://atomicagent.io/privacy-policy/)에 있습니다.
+- 소스 코드, README, 라이선스, 릴리스, 스타 수.
+- https://atomicagent.io/download/
+- https://atomicagent.io/privacy-policy/
+- https://github.com/eigenwise/atomic-agents
+- 이름이 비슷한 별도의 Python 프레임워크.
+- [Open Interpreter 리뷰](/ko/power-local-llm/open-interpreter-review) — 오픈 모델로 코드를 실행하는 또 다른 터미널 기반 에이전트로, Atomic Agent의 앱·터미널 방식과 직접 비교하기에 좋습니다.
+- [CrewAI 리뷰](/ko/power-local-llm/crewai-review) — 역할 기반 멀티 에이전트 팀을 위한 Python 프레임워크로, 완성된 에이전트 앱을 쓰기보다 프레임워크에 대해 코드를 작성하고 싶은 팀을 위한 선택지입니다.
+- [LangChain 리뷰](/ko/power-local-llm/langchain-review) — LLM 애플리케이션과 에이전트를 위해 널리 쓰이는 프레임워크로, 완성된 앱이라는 Atomic Agent의 좁은 범위에 대한 범용적인 대안입니다.

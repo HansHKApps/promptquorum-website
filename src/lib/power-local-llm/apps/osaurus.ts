@@ -12,7 +12,7 @@ export const app: ToolRecord = {
   interfaces: ['desktop'],
   exposesApi: true, // OpenAI-/Ollama-compatible API server documented — checked 2026-11-01: https://raw.githubusercontent.com/osaurus-ai/osaurus/main/README.md
   locality: 'local',
-  platforms: ['mac'],
+  platforms: ['mac', 'win'], // Windows 11 app (Microsoft Store) — https://osaurus.ai/windows, read 2026-12-13
   worksWith: ['Ollama', 'LM Studio'],
   engine: 'both',
   license: 'MIT',
@@ -24,20 +24,20 @@ export const app: ToolRecord = {
   uses: ['chat'],
   url: 'osaurus.ai',
   tagline: {
-    en: 'Native macOS app, local models via Ollama/MLX/LM Studio',
-    de: 'Native macOS-App, lokale Modelle via Ollama/MLX/LM Studio',
-    fr: 'App macOS native, modèles locaux via Ollama/MLX/LM Studio',
-    ja: 'ネイティブmacOSアプリ、Ollama/MLX/LM Studio経由でローカルモデル',
-    zh: '原生 macOS 应用，通过 Ollama/MLX/LM Studio 本地运行模型',
-    es: 'App nativa de macOS, modelos locales vía Ollama/MLX/LM Studio',
-    pt: 'App nativo do macOS, modelos locais via Ollama/MLX/LM Studio',
-    ar: 'تطبيق macOS أصلي، نماذج محلية عبر Ollama/MLX/LM Studio',
-    ko: '네이티브 macOS 앱, Ollama/MLX/LM Studio를 통한 로컬 모델',
+    en: 'Native Mac and Windows app that runs local models and agents',
+    de: 'Native Mac- und Windows-App für lokale Modelle und Agenten',
+    fr: 'App native Mac et Windows pour modèles locaux et agents',
+    ja: 'ローカルモデルとエージェントを動かすMac・Windows対応ネイティブアプリ',
+    zh: '运行本地模型与智能体的 Mac 和 Windows 原生应用',
+    es: 'App nativa para Mac y Windows con modelos locales y agentes',
+    pt: 'App nativo para Mac e Windows com modelos locais e agentes',
+    ar: 'تطبيق أصلي لـ Mac وWindows يشغّل نماذج محلية ووكلاء',
+    ko: '로컬 모델과 에이전트를 실행하는 Mac·Windows 네이티브 앱',
   },
   reviewSlug: 'osaurus-ai-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { desktopApp: true, builtInEngine: true, ollama: true, mcp: true, fileChat: true, voice: true, openaiApi: true, headless: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-13', // GitHub API (latest release 1.0.21 of 2026-12-11 or last push, whichever is newer), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/osaurus-ai/osaurus',
 }

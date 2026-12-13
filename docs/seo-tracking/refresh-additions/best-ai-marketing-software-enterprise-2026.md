@@ -1,0 +1,522 @@
+
+## 2026-12-13 (vs origin/main)
+- https://lambda.com/pricing
+- https://lambda.com/pricing
+- https://lambda.com/pricing
+- https://lambda.com/pricing
+- https://lambda.com/pricing
+- https://lambda.com/pricing
+- https://lambda.com/pricing
+- https://lambda.com/pricing
+- https://lambda.com/pricing
+- AI now touches nearly every stage of the enterprise marketing funnel — drafting ad copy, generating on-brand content at scale, segmenting customers for personalization, and automating multi-step customer journeys. Mainstream platforms like HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, and Pers
+- **Mainstream AI-marketing platforms — HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado — cover content generation, personalization, and campaign analytics through vendor-hosted AI, while a self-hosted local-LLM stack keeps the most sensitive marketing inputs (first-party customer data, un
+- AI-generated ad content can raise FTC deception questions and EU AI Act Article 50 transparency questions
+- How to Choose: Six Checks Before You Compare Features
+- **Customer-data personalization is a regulated activity, not a generic feature** — the GDPR right to object to direct-marketing profiling and the CCPA/CPRA right to opt out of the sale or sharing of personal information apply to AI-driven segmentation, commercial or self-hosted.
+- **AI-generated marketing content can carry disclosure duties** — the EU AI Act\'s Article 50 applies from 2 August 2026, and its disclosure duty for deployers targets deepfakes and public-interest text rather than every ad. In the U.S., the FTC bans deceptive claims and fake reviews, AI-generated on
+- **GDPR profiling rules:** Article 21 of Regulation (EU) 2016/679 gives a right to object to direct-marketing profiling; Article 22 covers solely automated decisions with legal or similarly significant effects.
+- **CCPA/CPRA:** California consumers can opt out of the sale or sharing of personal information, including for cross-context behavioral advertising. The CPPA\'s rules on automated decision-making technology (compliance from 1 January 2027) state that advertising to a consumer is not a "significant de
+- **Mainstream platforms compared here:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly and GenStudio), Jasper, Persado, and Jacquard.
+- **EU AI Act Article 50:** applies from 2 August 2026. Providers must mark synthetic output in machine-readable form; deployers must disclose deepfakes and AI-generated text published to inform the public on matters of public interest, with exceptions.
+- **Cloud GPU list prices:** about $0.34–$3.19 per GPU-hour, from an RTX 4090 on RunPod to an A100 80 GB on Lambda (list prices dated 13 December 2026), before engineering time.
+- **"AI in marketing" is not one product decision — it is six or more separate workflows with very different data-sensitivity and cost profiles.** Treating them as one buying decision is a common mistake.
+- [HubSpot](https://www.hubspot.com/products/artificial-intelligence) builds AI into its marketing hub: Breeze Assistant plus agents such as Content Agent and Campaign Agent, working on the CRM records you already keep in HubSpot.
+- [Salesforce Marketing Cloud](https://www.salesforce.com/marketing/) connects data, AI, and automation. Marketing Cloud Next includes a Campaign Agent that builds campaigns from goals and guardrails you set, with Data 360 as the customer data layer.
+- [Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain) groups its marketing AI under CX Enterprise, with GenStudio and Firefly for on-brand image, video, and campaign content, and a CX Enterprise Coworker agent inside GenStudio.
+- [Jasper](https://www.jasper.ai/pricing) is a marketing content platform with a Brand Voice feature that analyzes the tone of your existing content and applies it to new writing, plus agents for marketing workflows.
+- [Persado](https://www.persado.com) scores and optimizes marketing copy using predictions of how customers respond, offered as a studio for enterprise teams, an API, and a connector for AI assistants.
+- [Jacquard](https://www.jacquard.com) (formerly Phrasee) generates and checks brand copy for email, SMS, push, in-app, paid social, and web, with agents for performance, compliance, and brand rules.
+- **Several of these vendors publish entry prices, others quote per contract.** List prices dated 13 December 2026, in US dollars, before taxes, add-ons, and negotiated discounts.
+- [HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)
+- 5 core seats, 10,000 contacts; $7,000 onboarding
+- [Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)
+- $1,500 (Growth) / $3,250 (Advanced)
+- Per org per month, billed annually; add-ons extra
+- [Jasper Pro](https://www.jasper.ai/pricing)
+- $59/seat/month yearly, $69 monthly
+- [Persado](https://www.persado.com)
+- Connector from $49.99/month
+- Enterprise contract is quoted
+- No list price found on the pages we read
+- How to Choose: Six Checks Before You Compare Features
+- **Decide which workflow is stuck first, then compare only tools of that type.** A CRM-based platform, a content tool, and a copy optimizer solve different problems.
+- **Workflow:** name the step that costs the most time (segmentation, content production, campaign orchestration, copy testing, or reporting).
+- **Data connection:** check which CRM, marketing automation, ad, and web analytics data the tool can read, and what has to be migrated.
+- **Training and retention:** ask in writing whether your inputs train vendor models, where they are stored, and how long they are kept.
+- **Brand control and sign-off:** confirm who approves output, whether brand rules apply at generation time, and whether approvals are logged.
+- **Total cost:** add onboarding fees, seats, contact tiers, add-ons, usage credits, and migration work to the subscription price.
+- **Start narrow:** pilot one step with a human approval and one metric, then widen.
+- **AI-driven customer personalization and AI-generated marketing content are both regulated territory, for every platform and approach in this guide.** Under the GDPR (Regulation (EU) 2016/679), Article 21 gives people the right to object to direct marketing, including related profiling, and Article 
+- **High-volume content generation:** ad-copy variations, product-description generation, and localized campaign copy at scale run through per-token cloud APIs can get expensive at enterprise volume — a self-hosted mid-size model amortizes that cost into fixed compute instead of a per-token bill, whic
+- **Mainstream platforms price per seat, contact volume, or contract, with some list prices published and others quoted; self-hosted infrastructure trades that subscription for compute plus engineering time.** Neither is cheaper by default. A rented cloud GPU is also third-party infrastructure: pilot 
+- Per seat / contact volume / contract
+- ~$1.19–4.89 per GPU-hour (A100/H100)
+- **Many enterprises can run both tracks at once rather than choose one exclusively — mainstream platforms for campaign management and broad analytics, self-hosted for the highest-sensitivity or highest-volume workflows.** Use the profiles below to decide per workflow, not per company.
+- [U.S. FTC: final rule banning fake reviews and testimonials](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — covers AI-generated fake reviews.
+- [CPPA: approved regulations text on automated decision-making technology](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — definition of significant decision and compliance date.
+- Vendor pricing pages: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).
+- It depends on the content and the market. The EU AI Act\'s Article 50 applies from 2 August 2026: providers of generative AI systems must mark output in machine-readable form, and deployers must disclose deepfakes and AI-generated text published to inform the public on matters of public interest, wi
+- HubSpot (Breeze Assistant and agents), Salesforce Marketing Cloud (Marketing Cloud Next with a Campaign Agent), Adobe (GenStudio and Firefly within CX Enterprise), Jasper (content generation with Brand Voice), Persado (copy scoring and optimization), and Jacquard (brand copy generation and checks) a
+- No — self-hosting is not positioned as a full marketing-platform replacement in this guide. It is a targeted alternative for the specific workflows where keeping data off third-party infrastructure or cutting per-token cost at scale matters most: customer segmentation, brand-voice content generation
+- How do Jacquard and Persado compare for brand-safe marketing copy?
+- Both generate or optimize marketing copy for enterprise channels. Jacquard (formerly Phrasee) describes agents for performance, compliance, and brand rules across email, SMS, push, in-app, paid social, and web, with team sign-off. Persado describes scoring and optimizing content from predicted custo
+- Are there alternatives to Salesforce Marketing Cloud that let you add AI step by step?
+- Yes. HubSpot adds AI agents on top of its own CRM records, Jasper can be used for content only, and Jacquard or Persado for copy only, alongside your existing sending platform. A self-hosted model can take one workflow such as ad variants. Check integration with your current stack before you add a l
+- Which option handles multilingual marketing content?
+- Jasper lists translation agents in its Business plan. For self-hosting, pick a model that documents your target languages and test each language with native reviewers, because quality differs between languages. PromptQuorum has not tested these products or models for multilingual marketing quality.
+- How should a marketing team be organised for generative AI?
+- Give each workflow one owner, name a brand reviewer who approves output before it reaches customers, involve a data-protection contact wherever personal data is used, and add an engineer only if you self-host. Track one metric per workflow, such as time per approved asset or cost per asset.
+- Does this guide cover tools that monitor brand visibility in AI answers?
+- No. Tracking how AI assistants describe your brand is a separate category from the content and personalization platforms compared here. Some of these vendors offer related features: HubSpot lists an AEO tool (beta) and Jasper lists GEO agents in its Business plan.
+- KI berührt heute fast jede Phase des Marketing-Funnels im Unternehmen — vom Verfassen von Anzeigentexten über die Generierung markenkonformer Inhalte in großem Umfang bis zur Segmentierung von Kunden für Personalisierung und zur Automatisierung mehrstufiger Customer Journeys. Etablierte Plattformen 
+- **Etablierte KI-Marketing-Plattformen — HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado — decken Content-Generierung, Personalisierung und Kampagnenanalyse über Anbieter-KI ab, während ein selbst gehosteter Local-LLM-Stack die sensibelsten Marketing-Inputs (First-Party-Kundendaten, unver
+- KI-generierte Anzeigeninhalte können FTC-Fragen zur Irreführung und Transparenzfragen nach Artikel 50 der EU-KI-Verordnung aufwerfen
+- Veröffentlichte Listenpreise
+- Auswahl: Sechs Prüfpunkte vor dem Funktionsvergleich
+- **Personalisierung mit Kundendaten ist eine regulierte Tätigkeit, kein generisches Feature** — das Widerspruchsrecht der DSGVO gegen Profiling für Direktwerbung und das CCPA/CPRA-Recht, dem Verkauf oder der Weitergabe personenbezogener Daten zu widersprechen, gelten für KI-gestützte Segmentierung, k
+- **KI-generierte Marketinginhalte können Kennzeichnungspflichten auslösen** — Artikel 50 der EU-KI-Verordnung gilt seit dem 2. August 2026; die Offenlegungspflicht für Betreiber zielt auf Deepfakes und Texte von öffentlichem Interesse, nicht auf jede Anzeige. In den USA verbietet die FTC irreführende
+- **DSGVO-Profiling-Regeln:** Artikel 21 der Verordnung (EU) 2016/679 gibt ein Widerspruchsrecht gegen Profiling für Direktwerbung; Artikel 22 betrifft ausschließlich automatisierte Entscheidungen mit rechtlicher oder ähnlich erheblicher Wirkung.
+- **CCPA/CPRA:** Verbraucher in Kalifornien können dem Verkauf oder der Weitergabe personenbezogener Daten widersprechen, auch für kontextübergreifende verhaltensbasierte Werbung. Die CPPA-Regeln zu automatisierten Entscheidungstechnologien (Einhaltung ab 1. Januar 2027) stellen klar, dass Werbung an 
+- **Hier verglichene etablierte Plattformen:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly und GenStudio), Jasper, Persado und Jacquard.
+- **Artikel 50 der EU-KI-Verordnung:** gilt seit dem 2. August 2026. Anbieter müssen synthetische Ausgaben maschinenlesbar markieren; Betreiber müssen Deepfakes und KI-generierte Texte zu Themen von öffentlichem Interesse offenlegen, mit Ausnahmen.
+- **Listenpreise für Cloud-GPUs:** etwa 0,34–3,19 $ pro GPU-Stunde, von einer RTX 4090 bei RunPod bis zu einer A100 80 GB bei Lambda (Listenpreise Stand 13. Dezember 2026), ohne Engineering-Aufwand.
+- **"KI im Marketing" ist keine einzelne Kaufentscheidung — es sind sechs oder mehr separate Workflows mit sehr unterschiedlichen Datensensibilitäts- und Kostenprofilen.** Sie als eine Entscheidung zu behandeln, ist ein häufiger Fehler.
+- [HubSpot](https://www.hubspot.com/products/artificial-intelligence) baut KI in seinen Marketing-Hub ein: Breeze Assistant und Agenten wie Content Agent und Campaign Agent, die mit den in HubSpot gepflegten CRM-Daten arbeiten.
+- [Salesforce Marketing Cloud](https://www.salesforce.com/marketing/) verbindet Daten, KI und Automatisierung. Marketing Cloud Next enthält einen Campaign Agent, der aus Ihren Zielen und Leitplanken Kampagnen baut, mit Data 360 als Kundendatenschicht.
+- [Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain) bündelt seine Marketing-KI unter CX Enterprise, mit GenStudio und Firefly für markenkonforme Bild-, Video- und Kampagneninhalte sowie einem CX-Enterprise-Coworker-Agenten in GenStudio.
+- [Jasper](https://www.jasper.ai/pricing) ist eine Content-Plattform für Marketing mit einer Brand-Voice-Funktion, die den Ton vorhandener Inhalte analysiert und auf neue Texte anwendet, sowie Agenten für Marketing-Workflows.
+- [Persado](https://www.persado.com) bewertet und optimiert Marketingtexte anhand von Vorhersagen zur Kundenreaktion, angeboten als Studio für Unternehmensteams, als API und als Anbindung an KI-Assistenten.
+- [Jacquard](https://www.jacquard.com) (früher Phrasee) erzeugt und prüft Markentexte für E-Mail, SMS, Push, In-App, Paid Social und Web, mit Agenten für Performance, Compliance und Markenregeln.
+- Veröffentlichte Listenpreise
+- **Einige dieser Anbieter veröffentlichen Einstiegspreise, andere erstellen individuelle Angebote.** Listenpreise Stand 13. Dezember 2026 in US-Dollar, ohne Steuern, Zusatzmodule und verhandelte Rabatte.
+- [HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)
+- 5 Core Seats, 10.000 Kontakte; 7.000 $ Onboarding
+- [Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)
+- 1.500 $ (Growth) / 3.250 $ (Advanced)
+- Pro Organisation und Monat, jährlich; Add-ons extra
+- [Jasper Pro](https://www.jasper.ai/pricing)
+- 59 $/Platz/Monat jährlich, 69 $ monatlich
+- Business-Tarif auf Angebot
+- [Persado](https://www.persado.com)
+- Anbindung ab 49,99 $/Monat
+- Enterprise-Vertrag auf Angebot
+- Auf den gelesenen Seiten kein Listenpreis
+- Auswahl: Sechs Prüfpunkte vor dem Funktionsvergleich
+- **Legen Sie zuerst fest, welcher Workflow klemmt, und vergleichen Sie dann nur Tools dieses Typs.** CRM-basierte Plattform, Content-Tool und Textoptimierer lösen unterschiedliche Probleme.
+- **Workflow:** den Schritt benennen, der am meisten Zeit kostet (Segmentierung, Content-Produktion, Kampagnensteuerung, Texttests oder Reporting).
+- **Datenanbindung:** prüfen, welche CRM-, Marketing-Automation-, Anzeigen- und Webanalysedaten das Tool lesen kann und was migriert werden muss.
+- **Training und Aufbewahrung:** schriftlich klären, ob Ihre Eingaben Anbietermodelle trainieren, wo sie liegen und wie lange sie gespeichert werden.
+- **Markenkontrolle und Freigabe:** festlegen, wer Ergebnisse freigibt, ob Markenregeln bei der Erzeugung greifen und ob Freigaben protokolliert werden.
+- **Gesamtkosten:** Onboarding, Plätze, Kontaktstufen, Add-ons, Nutzungsguthaben und Migration zum Abopreis addieren.
+- **Klein starten:** einen Schritt mit menschlicher Freigabe und einer Kennzahl pilotieren, dann ausweiten.
+- **KI-gestützte Kundenpersonalisierung und KI-generierte Marketinginhalte sind beide reguliertes Terrain, für jede Plattform und jeden Ansatz in diesem Leitfaden.** Nach der DSGVO (Verordnung (EU) 2016/679) gibt Artikel 21 Betroffenen das Recht, Direktwerbung einschließlich des damit verbundenen Prof
+- **Content-Generierung in großem Umfang:** Anzeigentext-Varianten, Produktbeschreibungen und lokalisierter Kampagnentext im großen Stil über Cloud-APIs pro Token abgerechnet können bei Unternehmensvolumen teuer werden — ein selbst gehostetes mittelgroßes Modell überführt diese Kosten in fixe Rechenle
+- **Etablierte Plattformen rechnen nach Plätzen, Kontaktvolumen oder Vertrag ab, mit teils veröffentlichten, teils individuellen Preisen; selbst gehostete Infrastruktur tauscht dieses Abo gegen Rechenleistung plus Engineering-Aufwand.** Keines ist grundsätzlich günstiger. Auch eine gemietete Cloud-GPU
+- Pro Platz / Kontakte / Vertrag
+- ~1,19–4,89 $ pro GPU-Stunde (A100/H100)
+- **Viele Unternehmen können beide Wege parallel fahren, statt sich ausschließlich für einen zu entscheiden — etablierte Plattformen für Kampagnenmanagement und breite Analyse, Self-Hosting für die sensibelsten oder volumenstärksten Workflows.** Nutzen Sie die folgenden Profile, um pro Workflow zu ent
+- [US-FTC: Verbot gefälschter Bewertungen und Testimonials](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — erfasst auch KI-generierte Fake-Bewertungen.
+- [CPPA: beschlossener Verordnungstext zu automatisierten Entscheidungstechnologien](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — Definition der „significant decision“ und Stichtag.
+- Preisseiten der Anbieter: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).
+- Das hängt vom Inhalt und vom Markt ab. Artikel 50 der EU-KI-Verordnung gilt seit dem 2. August 2026: Anbieter generativer KI-Systeme müssen Ausgaben maschinenlesbar markieren, und Betreiber müssen Deepfakes sowie KI-generierte Texte zu Themen von öffentlichem Interesse offenlegen, mit Ausnahmen. Gew
+- HubSpot (Breeze Assistant und Agenten), Salesforce Marketing Cloud (Marketing Cloud Next mit Campaign Agent), Adobe (GenStudio und Firefly innerhalb von CX Enterprise), Jasper (Content-Erstellung mit Brand Voice), Persado (Textbewertung und -optimierung) und Jacquard (Markentexte erzeugen und prüfen
+- Nein — Self-Hosting wird in diesem Leitfaden nicht als vollständiger Ersatz für eine Marketing-Plattform positioniert. Es ist eine gezielte Alternative für die Workflows, bei denen es am meisten zählt, Daten von Drittanbieter-Infrastruktur fernzuhalten oder die Pro-Token-Kosten bei Skalierung zu sen
+- Wie unterscheiden sich Jacquard und Persado bei markensicheren Werbetexten?
+- Beide erzeugen oder optimieren Marketingtexte für Unternehmenskanäle. Jacquard (früher Phrasee) beschreibt Agenten für Performance, Compliance und Markenregeln für E-Mail, SMS, Push, In-App, Paid Social und Web mit Freigabe durch das Team. Persado beschreibt Bewertung und Optimierung anhand der vorh
+- Gibt es Alternativen zu Salesforce Marketing Cloud, bei denen sich KI schrittweise ergänzen lässt?
+- Ja. HubSpot setzt KI-Agenten auf die eigenen CRM-Daten, Jasper lässt sich nur für Content nutzen, Jacquard oder Persado nur für Texte neben der bestehenden Versandplattform. Ein selbst gehostetes Modell kann einen Workflow wie Anzeigenvarianten übernehmen. Vor jeder zusätzlichen Schicht die Integrat
+- Welche Option eignet sich für mehrsprachige Marketinginhalte?
+- Jasper führt Übersetzungsagenten im Business-Tarif auf. Beim Self-Hosting ein Modell wählen, das Ihre Zielsprachen dokumentiert, und jede Sprache mit Muttersprachlern prüfen, weil die Qualität je Sprache abweicht. PromptQuorum hat diese Produkte und Modelle nicht auf mehrsprachige Marketingqualität 
+- Wie sollte ein Marketingteam für generative KI organisiert sein?
+- Jeder Workflow bekommt eine verantwortliche Person, eine Markenprüfung gibt Ergebnisse vor dem Kundenkontakt frei, bei personenbezogenen Daten wird der Datenschutz eingebunden, und Engineering kommt nur beim Self-Hosting dazu. Pro Workflow eine Kennzahl verfolgen, etwa Zeit oder Kosten pro freigegeb
+- Behandelt dieser Leitfaden Tools zur Beobachtung der Markensichtbarkeit in KI-Antworten?
+- Nein. Zu verfolgen, wie KI-Assistenten Ihre Marke beschreiben, ist eine eigene Kategorie neben den hier verglichenen Content- und Personalisierungsplattformen. Einige Anbieter haben verwandte Funktionen: HubSpot führt ein AEO-Tool (Beta) und Jasper GEO-Agenten im Business-Tarif auf.
+- L'IA touche désormais presque chaque étape du tunnel marketing en entreprise — rédaction de textes publicitaires, génération de contenu de marque à grande échelle, segmentation client pour la personnalisation, et automatisation de parcours clients multi-étapes. Les plateformes courantes comme HubSpo
+- **Les plateformes marketing IA courantes — HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado — couvrent la génération de contenu, la personnalisation et l'analyse de campagnes via une IA hébergée par l'éditeur, tandis qu'une pile LLM locale auto-hébergée garde les données marketing les plu
+- Les contenus publicitaires générés par IA peuvent soulever des questions de tromperie au regard de la FTC et de transparence au titre de l\'article 50 de l\'AI Act
+- Choisir : six vérifications avant de comparer les fonctions
+- **La personnalisation à partir des données clients est une activité réglementée** — le droit d\'opposition RGPD au profilage lié à la prospection et le droit CCPA/CPRA de refuser la vente ou le partage d\'informations personnelles s\'appliquent à la segmentation par IA, commerciale ou auto-hébergée.
+- **Les contenus marketing générés par IA peuvent entraîner des obligations d\'information** — l\'article 50 de l\'AI Act s\'applique depuis le 2 août 2026 ; l\'obligation faite aux déployeurs vise les deepfakes et les textes d\'intérêt public, pas toute publicité. Aux États-Unis, la FTC interdit les 
+- **Règles de profilage RGPD :** l\'article 21 du règlement (UE) 2016/679 donne un droit d\'opposition au profilage lié à la prospection ; l\'article 22 vise les décisions entièrement automatisées à effets juridiques ou significatifs similaires.
+- **CCPA/CPRA :** les consommateurs californiens peuvent refuser la vente ou le partage de leurs informations personnelles, y compris pour la publicité comportementale intercontextuelle. Les règles de la CPPA sur la décision automatisée (conformité à partir du 1er janvier 2027) précisent que la public
+- **Plateformes courantes comparées ici :** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly et GenStudio), Jasper, Persado et Jacquard.
+- **Article 50 de l\'AI Act :** applicable depuis le 2 août 2026. Les fournisseurs doivent marquer les sorties synthétiques de façon lisible par machine ; les déployeurs doivent signaler les deepfakes et les textes générés par IA destinés à informer le public sur des sujets d\'intérêt public, sauf exc
+- **Tarifs publics des GPU cloud :** environ 0,34–3,19 $ par GPU et par heure, d\'une RTX 4090 chez RunPod à une A100 80 Go chez Lambda (tarifs au 13 décembre 2026), hors temps d\'ingénierie.
+- **« L\'IA en marketing » n\'est pas une seule décision d\'achat — ce sont six workflows distincts ou plus, avec des profils de sensibilité des données et de coût très différents.** Les traiter comme une seule décision est une erreur fréquente.
+- [HubSpot](https://www.hubspot.com/products/artificial-intelligence) intègre l\'IA à son hub marketing : Breeze Assistant et des agents comme Content Agent et Campaign Agent, qui travaillent sur les données CRM déjà présentes dans HubSpot.
+- [Salesforce Marketing Cloud](https://www.salesforce.com/marketing/) relie données, IA et automatisation. Marketing Cloud Next comprend un Campaign Agent qui construit des campagnes à partir de vos objectifs et garde-fous, avec Data 360 comme couche de données clients.
+- [Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain) regroupe son IA marketing sous CX Enterprise, avec GenStudio et Firefly pour les images, vidéos et campagnes conformes à la marque, et un agent CX Enterprise Coworker dans GenStudio.
+- [Jasper](https://www.jasper.ai/pricing) est une plateforme de contenu marketing dotée d\'une fonction Brand Voice qui analyse le ton de vos contenus et l\'applique aux nouveaux textes, ainsi que d\'agents pour les workflows marketing.
+- [Persado](https://www.persado.com) évalue et optimise les textes marketing à partir de prédictions de la réponse client, sous forme de studio pour équipes d\'entreprise, d\'API et de connecteur pour assistants IA.
+- [Jacquard](https://www.jacquard.com) (anciennement Phrasee) génère et contrôle des textes de marque pour e-mail, SMS, push, in-app, social payant et web, avec des agents de performance, de conformité et de règles de marque.
+- **Certains de ces éditeurs publient un prix d\'entrée, d\'autres établissent un devis.** Tarifs publics au 13 décembre 2026, en dollars US, hors taxes, modules complémentaires et remises négociées.
+- [HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)
+- 5 sièges, 10 000 contacts ; 7 000 $ d\'onboarding
+- [Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)
+- 1 500 $ (Growth) / 3 250 $ (Advanced)
+- Par organisation et par mois, facturé à l\'année
+- [Jasper Pro](https://www.jasper.ai/pricing)
+- 59 $/siège/mois à l\'année, 69 $ au mois
+- [Persado](https://www.persado.com)
+- Connecteur dès 49,99 $/mois
+- Contrat entreprise sur devis
+- Aucun tarif public sur les pages lues
+- Choisir : six vérifications avant de comparer les fonctions
+- **Déterminez d\'abord quel workflow bloque, puis comparez uniquement les outils de ce type.** Plateforme CRM, outil de contenu et optimiseur de textes ne résolvent pas le même problème.
+- **Workflow :** nommez l\'étape qui coûte le plus de temps (segmentation, production de contenu, orchestration, tests de textes ou reporting).
+- **Connexion des données :** vérifiez quelles données CRM, d\'automatisation, publicitaires et web l\'outil peut lire, et ce qu\'il faut migrer.
+- **Entraînement et conservation :** demandez par écrit si vos données entraînent les modèles de l\'éditeur, où elles sont stockées et combien de temps.
+- **Contrôle de marque et validation :** précisez qui valide, si les règles de marque s\'appliquent à la génération et si les validations sont tracées.
+- **Coût total :** ajoutez à l\'abonnement l\'onboarding, les sièges, les paliers de contacts, les modules, les crédits d\'usage et la migration.
+- **Commencer petit :** pilotez une étape avec validation humaine et un indicateur, puis élargissez.
+- **La personnalisation client par IA et les contenus marketing générés par IA relèvent tous deux d\'un cadre réglementé, pour chaque plateforme et approche de ce guide.** Selon le RGPD (règlement (UE) 2016/679), l\'article 21 donne le droit de s\'opposer à la prospection, profilage associé compris, e
+- **Les plateformes courantes facturent au siège, au volume de contacts ou au contrat, avec des prix publiés ou sur devis ; l\'auto-hébergement remplace cet abonnement par du calcul et du temps d\'ingénierie.** Aucun n\'est moins cher par principe. Un GPU cloud loué reste une infrastructure tierce : t
+- Par siège / contacts / contrat
+- ~1,19–4,89 $ par GPU-heure (A100/H100)
+- **Beaucoup d'entreprises peuvent mener les deux approches à la fois, sans en choisir une exclusivement — plateformes courantes pour la gestion de campagnes et l'analyse large, auto-hébergement pour les workflows les plus sensibles ou les plus volumineux.** Utilisez les profils ci-dessous pour décide
+- [FTC (États-Unis) : interdiction des faux avis et témoignages](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — couvre les faux avis générés par IA.
+- [CPPA : texte réglementaire approuvé sur la décision automatisée](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — définition de la « significant decision » et date de conformité.
+- Pages tarifaires : [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).
+- Cela dépend du contenu et du marché. L\'article 50 de l\'AI Act s\'applique depuis le 2 août 2026 : les fournisseurs de systèmes d\'IA générative doivent marquer les sorties de façon lisible par machine, et les déployeurs doivent signaler les deepfakes et les textes générés par IA destinés à informe
+- HubSpot (Breeze Assistant et agents), Salesforce Marketing Cloud (Marketing Cloud Next avec Campaign Agent), Adobe (GenStudio et Firefly au sein de CX Enterprise), Jasper (génération de contenu avec Brand Voice), Persado (évaluation et optimisation de textes) et Jacquard (génération et contrôle de t
+- Non — l'auto-hébergement n'est pas positionné comme un remplacement complet de plateforme marketing dans ce guide. C'est une alternative ciblée pour les workflows spécifiques où garder les données hors de l'infrastructure d'un tiers ou réduire le coût par token à grande échelle compte le plus : segm
+- Comment Jacquard et Persado se comparent-ils pour des textes respectueux de la marque ?
+- Les deux génèrent ou optimisent des textes marketing pour les canaux d\'entreprise. Jacquard (anciennement Phrasee) décrit des agents de performance, de conformité et de règles de marque pour e-mail, SMS, push, in-app, social payant et web, avec validation par l\'équipe. Persado décrit l\'évaluation
+- Existe-t-il des alternatives à Salesforce Marketing Cloud permettant d\'ajouter l\'IA par étapes ?
+- Oui. HubSpot ajoute des agents IA sur ses propres données CRM, Jasper peut servir au seul contenu, et Jacquard ou Persado aux seuls textes, à côté de votre plateforme d\'envoi. Un modèle auto-hébergé peut prendre un workflow comme les variantes publicitaires. Vérifiez l\'intégration avec votre stack
+- Quelle option convient au contenu marketing multilingue ?
+- Jasper indique des agents de traduction dans son offre Business. En auto-hébergement, choisissez un modèle qui documente vos langues cibles et faites relire chaque langue par des natifs, car la qualité varie. PromptQuorum n\'a pas testé ces produits ni ces modèles sur la qualité marketing multilingu
+- Comment organiser une équipe marketing autour de l\'IA générative ?
+- Un responsable par workflow, un relecteur de marque qui valide avant diffusion, un référent protection des données dès qu\'il y a des données personnelles, et un ingénieur seulement en cas d\'auto-hébergement. Suivez un indicateur par workflow, comme le temps ou le coût par contenu validé.
+- Ce guide couvre-t-il les outils de suivi de la visibilité de marque dans les réponses d\'IA ?
+- Non. Suivre la façon dont les assistants IA décrivent votre marque est une catégorie distincte des plateformes de contenu et de personnalisation comparées ici. Certains éditeurs proposent des fonctions proches : HubSpot liste un outil AEO (bêta) et Jasper des agents GEO dans son offre Business.
+- AIは今や企業マーケティングファネルのほぼすべての段階に関わっている——広告コピーの作成、ブランドに沿ったコンテンツの大量生成、パーソナライゼーションのための顧客セグメンテーション、多段階カスタマージャーニーの自動化まで。HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persadoといった主流プラットフォームはベンダーがホストするインフラ上でこれを処理する。企業が保有する最も機密性の高いデータ——ファーストパーティ顧客データ、独自のブランドガイドライン、未公開のキャンペーン戦略——に基づくワークフローについては、セルフホスト型ローカルLLMアプ
+- **HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persadoといった主流AIマーケティングプラットフォームはベンダーホスト型AIでコンテンツ生成、パーソナライゼーション、キャンペーン分析をカバーする一方、セルフホスト型ローカルLLMスタックは最も機密性の高いマーケティング入力データ(ファーストパーティ顧客データ、未公開のキャンペーン戦略、独自のブランドガイドライン)をサードパーティインフラの外に保ち、大量コンテンツ生成時のトークン単価コストを下げられる可能性がある。**どちらが適するかは、法務・データ・財務チームが顧客データフローと生成コス
+- AI生成の広告コンテンツは、FTCの欺瞞表示やEU AI法第50条の透明性の論点を生じ得る
+- **顧客データを使ったパーソナライゼーションは規制対象の行為です** — ダイレクトマーケティング目的のプロファイリングに対するGDPRの異議申立権と、個人情報の販売・共有を拒否するCCPA/CPRAの権利は、商用でもセルフホストでもAIによるセグメンテーションに適用されます。
+- **AI生成のマーケティングコンテンツには開示義務が生じ得ます** — EU AI法第50条は2026年8月2日から適用され、利用事業者の開示義務はすべての広告ではなくディープフェイクと公共の関心事に関するテキストが対象です。米国ではFTCがAI生成を含む欺瞞的な表示や偽レビューを禁じています。
+- **GDPRプロファイリング規則:** 規則(EU)2016/679の第21条はダイレクトマーケティング目的のプロファイリングへの異議申立権を定め、第22条は法的効果または同様の重大な影響を持つ完全自動の決定を扱います。
+- **CCPA/CPRA:** カリフォルニア州の消費者は、クロスコンテキスト行動広告を含め、個人情報の販売・共有を拒否できます。CPPAの自動意思決定技術に関する規則(2027年1月1日から遵守)は、消費者への広告はこの規則の「重要な決定」に当たらないと定めています。
+- **本記事で比較する主流プラットフォーム:** HubSpot、Salesforce Marketing Cloud、Adobe(FireflyとGenStudio)、Jasper、Persado、Jacquard。
+- **EU AI法第50条:** 2026年8月2日から適用。提供者は合成出力に機械可読な印を付け、利用事業者はディープフェイクと、公共の関心事を一般に知らせるためのAI生成テキストを開示する必要があります(例外あり)。
+- **クラウドGPUの定価:** GPU1基・1時間あたり約$0.34〜3.19(RunPodのRTX 4090からLambdaのA100 80GBまで、2026年12月13日時点の定価)。エンジニアリング工数は別です。
+- **「マーケティングにおけるAI」は単一の購買判断ではなく、データ機密性とコストのプロファイルが大きく異なる6つ以上の個別ワークフローである。**それらを一つの購買判断として扱うのはよくある誤りである。
+- [HubSpot](https://www.hubspot.com/products/artificial-intelligence)はマーケティングハブにAIを組み込んでいます。Breeze AssistantとContent Agent、Campaign Agentなどのエージェントが、HubSpot内のCRMデータを使って動作します。
+- [Salesforce Marketing Cloud](https://www.salesforce.com/marketing/)はデータ、AI、自動化をつなぎます。Marketing Cloud NextのCampaign Agentは設定した目標とガードレールからキャンペーンを組み立て、顧客データ層はData 360です。
+- [Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain)はマーケティングAIをCX Enterpriseにまとめ、GenStudioとFireflyでブランドに沿った画像・動画・キャンペーン素材を扱い、GenStudio内にCX Enterprise Coworkerエージェントを備えます。
+- [Jasper](https://www.jasper.ai/pricing)はマーケティング向けコンテンツプラットフォームです。既存コンテンツのトーンを分析して新しい文章に反映するBrand Voiceと、業務向けエージェントがあります。
+- [Persado](https://www.persado.com)は顧客の反応予測に基づいてマーケティング文言を採点・最適化します。企業チーム向けスタジオ、API、AIアシスタント向けコネクタとして提供されています。
+- [Jacquard](https://www.jacquard.com)(旧Phrasee)はメール、SMS、プッシュ、アプリ内、有料SNS、Web向けのブランド文言を生成・確認し、成果・コンプライアンス・ブランドルール用のエージェントを備えます。
+- **入門価格を公開するベンダーもあれば、個別見積もりのベンダーもあります。** 2026年12月13日時点の米ドル定価で、税、追加オプション、値引き交渉は含みません。
+- [HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)
+- [Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)
+- $1,500(Growth)/ $3,250(Advanced)
+- [Jasper Pro](https://www.jasper.ai/pricing)
+- [Persado](https://www.persado.com)
+- **まず滞っている業務を特定し、そのタイプのツールだけを比較してください。** CRM型プラットフォーム、コンテンツ制作ツール、文言最適化ツールは解決する課題が異なります。
+- **業務:** 最も時間がかかる工程(セグメンテーション、コンテンツ制作、キャンペーン運用、文言テスト、レポート)を決める。
+- **データ連携:** CRM、MA、広告、Web解析のどのデータを読めるか、何を移行する必要があるかを確認する。
+- **学習と保存:** 入力がベンダーのモデル学習に使われるか、保存場所と期間を書面で確認する。
+- **ブランド管理と承認:** 誰が承認するか、生成時にブランドルールが効くか、承認履歴が残るかを確認する。
+- **総コスト:** 利用料に導入費、席数、連絡先の段階、追加機能、利用クレジット、移行作業を加える。
+- **小さく始める:** 人の承認と指標を1つ決めて1工程で試し、その後広げる。
+- **AIによる顧客パーソナライゼーションとAI生成マーケティングコンテンツは、本記事のどのプラットフォーム・方式でも規制の対象領域です。** GDPR(規則(EU)2016/679)では、第21条が関連するプロファイリングを含むダイレクトマーケティングへの異議申立権を定め、第22条は法的効果または同様の重大な影響を持つ完全自動の決定を扱います。カリフォルニア州のCCPA/CPRAは個人情報の販売・共有を拒否する権利を定めています。EU AI法第50条は2026年8月2日から適用されます。米国では、欺瞞的な表示と偽レビューに関するFTCのルールがAI生成コンテンツにも及びます。
+- **主流プラットフォームは席数、連絡先数、契約単位で課金し、定価公開と見積もりがあります。セルフホストはその利用料を計算資源と工数に置き換えます。** どちらが安いかは一概には言えません。レンタルするクラウドGPUも第三者のインフラです。テストデータで試すか、先にデータ処理契約を結んでください。
+- GPU1時間 約$1.19〜4.89(A100/H100)
+- **多くの企業は一方を排他的に選ばず、両方の経路を同時に運用できる——キャンペーン管理や広範な分析には主流プラットフォームを、機密性や量が最も高いワークフローにはセルフホストを。**以下のプロファイルを使って企業単位ではなくワークフロー単位で判断すること。
+- [米FTC: 偽のレビュー・推薦を禁じる最終規則](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — AI生成の偽レビューも対象。
+- [CPPA: 自動意思決定技術に関する承認済み規則本文](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — 「重要な決定」の定義と遵守開始日。
+- 料金ページ: [HubSpot](https://www.hubspot.com/pricing/marketing)、[Salesforce](https://www.salesforce.com/marketing/pricing/)、[Jasper](https://www.jasper.ai/pricing)、[RunPod](https://www.runpod.io/pricing)、[Lambda](https://lambda.com/pricing)。
+- 内容と市場によります。EU AI法第50条は2026年8月2日から適用され、生成AIの提供者は出力に機械可読な印を付け、利用事業者はディープフェイクと公共の関心事を知らせるAI生成テキストを開示する必要があります(例外あり)。通常の広告文が自動的に対象になるわけではありませんが、合成した人物や場面は対象になり得ます。米国ではFTCがAI生成を含む欺瞞的な表示や偽レビューを取り締まります。これは法的助言ではありません。個別の案件は専門家に確認してください。
+- HubSpot(Breeze Assistantとエージェント)、Salesforce Marketing Cloud(Campaign Agentを含むMarketing Cloud Next)、Adobe(CX Enterprise内のGenStudioとFirefly)、Jasper(Brand Voiceを備えたコンテンツ生成)、Persado(文言の採点と最適化)、Jacquard(ブランド文言の生成と確認)は、いずれも自社サイトでAI機能を公開しています。製品は変わるため、最新の範囲はベンダーに確認してください。
+- いいえ——本ガイドではセルフホストを完全なマーケティングプラットフォームの置き換えとして位置づけていない。それはデータをサードパーティインフラの外に保つこと、または大規模時のトークン単価コストを削減することが最も重要となる特定のワークフロー、すなわち顧客セグメンテーション、ブランドボイスコンテンツ生成、大量コンテンツ制作向けの的を絞った代替策である。一方を置き換えるより、両方の経路を併用するほうが現実的な場合が多い。
+- ブランドを守る広告文では、JacquardとPersadoはどう違いますか?
+- どちらも企業向けチャネルのマーケティング文言を生成または最適化します。Jacquard(旧Phrasee)は、メール、SMS、プッシュ、アプリ内、有料SNS、Web向けの成果・コンプライアンス・ブランドルールのエージェントと、チームの承認を説明しています。Persadoは顧客の反応予測に基づく採点と最適化を、スタジオ、API、AIアシスタント向けコネクタで提供すると説明しています。PromptQuorumはどちらもテストしていません。過去の自社キャンペーンで比較してください。
+- AIを段階的に追加できる、Salesforce Marketing Cloudの代替はありますか?
+- あります。HubSpotは自社CRMデータ上にAIエージェントを追加でき、Jasperはコンテンツ制作だけ、JacquardやPersadoは文言だけを、既存の配信基盤と併用できます。セルフホストのモデルは広告バリエーションなど1業務を担えます。層を追加する前に既存環境との連携を確認してください。
+- 多言語のマーケティングコンテンツにはどれが向いていますか?
+- JasperはBusinessプランに翻訳エージェントを掲げています。セルフホストでは対象言語への対応を明記したモデルを選び、品質は言語で差があるため各言語をネイティブが確認してください。PromptQuorumはこれらの製品やモデルの多言語マーケティング品質をテストしていません。
+- 生成AIマーケティングのチーム体制はどう組むべきですか?
+- 業務ごとに担当者を1人置き、顧客に届く前に承認するブランド確認役を決め、個人データを扱う場合はデータ保護担当を加え、セルフホストする場合のみエンジニアを加えます。業務ごとに承認済み素材1件あたりの時間や費用などの指標を1つ追います。
+- AIの回答でのブランド露出を監視するツールは扱いますか?
+- 扱いません。AIアシスタントが自社ブランドをどう説明するかの追跡は、本記事で比較するコンテンツ・パーソナライゼーション基盤とは別の分野です。関連機能を持つベンダーもあり、HubSpotはAEOツール(ベータ)、JasperはBusinessプランのGEOエージェントを掲げています。
+- AI如今几乎渗透企业营销漏斗的每一个环节——撰写广告文案、大规模生成符合品牌调性的内容、为个性化进行客户细分、自动化多步骤客户旅程。HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persado等主流平台在供应商托管的基础设施上处理这些工作。而对于基于企业最敏感数据构建的工作流——第一方客户数据、专有品牌准则、未发布的营销活动策略——自托管本地LLM方案如果运行在自有硬件上,可以让这些内容不经过第三方AI服务,并可能在内容量大时降低单位token成本。本指南对比这两条路径,并涵盖无论选择哪种方案都适用的监管现实(GDPR/CCPA的画像与同意规则
+- **HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persado等主流AI营销平台通过厂商托管的AI覆盖内容生成、个性化和营销活动分析,而自托管本地LLM技术栈能将最敏感的营销输入数据(第一方客户数据、未发布的营销活动策略、专有品牌准则)排除在第三方基础设施之外,并可能在内容量大时降低单位token成本。**哪种方案更合适,取决于法务、数据和财务团队需要对客户数据流和生成成本拥有多大控制权,而不是哪个AI写的文案更好。
+- AI生成的广告内容可能涉及FTC的欺骗性宣传问题和欧盟AI法案第50条的透明度问题
+- **基于客户数据的个性化是受监管的活动** — GDPR下对直接营销相关画像的反对权,以及CCPA/CPRA下拒绝出售或共享个人信息的权利,适用于AI客户细分,无论使用商业平台还是自托管。
+- **AI生成的营销内容可能带来披露义务** — 欧盟AI法案第50条自2026年8月2日起适用,部署方的披露义务针对深度伪造和公共利益类文本,并非每一条广告。在美国,FTC禁止欺骗性宣传和虚假评价,包括AI生成的内容。
+- **GDPR画像规则:**《条例(EU)2016/679》第21条赋予对直接营销画像的反对权;第22条针对产生法律效果或类似重大影响的完全自动化决定。
+- **CCPA/CPRA:** 加州消费者可以拒绝出售或共享其个人信息,包括用于跨情境行为广告。CPPA关于自动化决策技术的规则(自2027年1月1日起须遵守)明确,向消费者投放广告不属于该规则所称的“重大决定”。
+- **本文比较的主流平台:** HubSpot、Salesforce Marketing Cloud、Adobe(Firefly与GenStudio)、Jasper、Persado和Jacquard。
+- **欧盟AI法案第50条:** 自2026年8月2日起适用。提供方须以机器可读方式标记合成输出;部署方须披露深度伪造内容,以及为向公众通报公共利益事项而发布的AI生成文本(有例外)。
+- **云GPU标价:** 每GPU每小时约$0.34–3.19,从RunPod的RTX 4090到Lambda的A100 80GB(2026年12月13日标价),不含工程投入。
+- **"营销中的AI"不是一个单一的采购决策——而是六个甚至更多数据敏感度和成本特征截然不同的独立工作流。**将它们当作一个采购决策来对待,是常见的错误。
+- [HubSpot](https://www.hubspot.com/products/artificial-intelligence)将AI内置于营销中心:Breeze Assistant以及Content Agent、Campaign Agent等智能体,基于你在HubSpot中已有的CRM数据工作。
+- [Salesforce Marketing Cloud](https://www.salesforce.com/marketing/)连接数据、AI与自动化。Marketing Cloud Next包含Campaign Agent,可按你设定的目标和边界生成营销活动,客户数据层为Data 360。
+- [Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain)将营销AI归入CX Enterprise,用GenStudio和Firefly制作符合品牌规范的图片、视频和活动内容,并在GenStudio中提供CX Enterprise Coworker智能体。
+- [Jasper](https://www.jasper.ai/pricing)是营销内容平台,其Brand Voice功能分析现有内容的语气并应用到新文案,另有面向营销流程的智能体。
+- [Persado](https://www.persado.com)根据对客户反应的预测为营销文案打分并优化,提供企业团队工作台、API以及AI助手连接器。
+- [Jacquard](https://www.jacquard.com)(原Phrasee)为邮件、短信、推送、应用内、付费社交和网页生成并检查品牌文案,配有效果、合规和品牌规则智能体。
+- **部分厂商公开起步价,其余按合同报价。** 以下为2026年12月13日的美元标价,不含税费、附加模块和议价折扣。
+- [HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)
+- [Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)
+- $1,500(Growth)/ $3,250(Advanced)
+- [Jasper Pro](https://www.jasper.ai/pricing)
+- [Persado](https://www.persado.com)
+- **先确定哪个工作流卡住了,再只比较该类型的工具。** CRM型平台、内容工具和文案优化工具解决的是不同问题。
+- **工作流:** 明确最耗时的环节(客户细分、内容生产、活动编排、文案测试或报表)。
+- **数据连接:** 核对工具能读取哪些CRM、营销自动化、广告和网站分析数据,以及需要迁移什么。
+- **训练与留存:** 书面确认你的输入是否用于训练厂商模型、存储位置和保存期限。
+- **品牌管控与审批:** 明确由谁审批、生成时是否套用品牌规则、审批是否留痕。
+- **总成本:** 在订阅费之外加上实施费、席位、联系人档位、附加模块、用量额度和迁移工作。
+- **小范围起步:** 用一个环节、人工审批和一个指标做试点,再扩展。
+- **无论本文中的哪种平台或方案,AI客户个性化和AI生成营销内容都属于受监管领域。** 根据GDPR(条例(EU)2016/679),第21条赋予个人反对直接营销(含相关画像)的权利,第22条针对完全基于自动化处理且产生法律效果或类似重大影响的决定。在加州,CCPA/CPRA赋予消费者拒绝出售或共享个人信息的权利。欧盟AI法案第50条自2026年8月2日起适用。在美国,FTC针对欺骗性宣传和虚假评价的规则同样涵盖AI生成内容。
+- **主流平台按席位、联系人数量或合同计费,有的公开标价,有的单独报价;自托管则把订阅费换成算力加工程投入。** 两者并无天然的便宜与否。租用的云GPU同样是第三方基础设施:请用测试数据试点,或先签署数据处理协议。
+- 每GPU每小时约$1.19–4.89(A100/H100)
+- **许多企业可以同时运行这两条路径,而非只选其一——主流平台用于营销活动管理和广泛分析,自托管用于敏感度或内容量最高的工作流。**用下面的画像按工作流而非按企业来做判断。
+- [美国FTC:禁止虚假评价与推荐的最终规则](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — 涵盖AI生成的虚假评价。
+- [CPPA:自动化决策技术的已批准法规文本](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — “重大决定”的定义与合规日期。
+- 厂商价格页:[HubSpot](https://www.hubspot.com/pricing/marketing)、[Salesforce](https://www.salesforce.com/marketing/pricing/)、[Jasper](https://www.jasper.ai/pricing)、[RunPod](https://www.runpod.io/pricing)、[Lambda](https://lambda.com/pricing)。
+- 取决于内容和市场。欧盟AI法案第50条自2026年8月2日起适用:生成式AI系统提供方须以机器可读方式标记输出,部署方须披露深度伪造内容以及向公众通报公共利益事项的AI生成文本(有例外)。普通广告文案并不自动适用,但合成人物或场景可能适用。在美国,FTC对欺骗性宣传和虚假评价(含AI生成)采取行动。本文不构成法律意见,具体情况请咨询律师。
+- HubSpot(Breeze Assistant及智能体)、Salesforce Marketing Cloud(含Campaign Agent的Marketing Cloud Next)、Adobe(CX Enterprise中的GenStudio和Firefly)、Jasper(带Brand Voice的内容生成)、Persado(文案评分与优化)和Jacquard(品牌文案生成与检查)均在各自网站公开了这些AI功能。产品会变化,请向厂商核实当前范围。
+- 不能——本指南并未将自托管定位为完整的营销平台替代方案。它是针对特定工作流的定向替代方案,适用于将数据排除在第三方基础设施之外或在规模化时降低单位token成本最为重要的场景:客户细分、品牌调性内容生成和大规模内容生产。同时运行两条路径往往比用一方取代另一方更现实。
+- 在品牌安全的营销文案方面,Jacquard和Persado如何比较?
+- 两者都为企业渠道生成或优化营销文案。Jacquard(原Phrasee)称其配有面向邮件、短信、推送、应用内、付费社交和网页的效果、合规与品牌规则智能体,并由团队审批。Persado称其依据预测的客户反应进行评分和优化,以工作台、API和AI助手连接器形式提供。PromptQuorum未测试过这两款产品,请用自己的历史活动做对比。
+- 有没有可以逐步加入AI的Salesforce Marketing Cloud替代方案?
+- 有。HubSpot在自有CRM数据上叠加AI智能体,Jasper可只用于内容,Jacquard或Persado可只用于文案,并与现有发送平台并行。自托管模型可接手广告变体等单一工作流。增加任何一层之前,先核对与现有系统的集成。
+- Jasper在Business版中列有翻译智能体。自托管时应选择明确支持目标语言的模型,并由母语者逐一审校,因为各语言质量不同。PromptQuorum未测试过这些产品或模型的多语言营销质量。
+- 每个工作流指定一名负责人,设定一名在内容触达客户前审批的品牌审核人,涉及个人数据时纳入数据保护联系人,仅在自托管时增加工程师。每个工作流跟踪一个指标,例如每件过审素材的时间或成本。
+- 不涵盖。跟踪AI助手如何描述你的品牌,是与本文比较的内容和个性化平台不同的品类。部分厂商有相关功能:HubSpot列有AEO工具(测试版),Jasper在Business版中列有GEO智能体。
+- La IA ya toca casi todas las etapas del embudo de marketing empresarial: redacción de textos publicitarios, generación de contenido de marca a gran escala, segmentación de clientes para personalización y automatización de recorridos de cliente en varios pasos. Plataformas habituales como HubSpot, Sa
+- **Las plataformas de marketing con IA habituales —HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado— cubren generación de contenido, personalización y análisis de campañas mediante IA alojada por el proveedor, mientras que una pila de LLM local autoalojada mantiene fuera de infraestructura
+- El contenido publicitario generado por IA puede plantear cuestiones de engaño ante la FTC y de transparencia según el artículo 50 de la Ley de IA de la UE
+- Precios de lista publicados
+- Cómo elegir: seis comprobaciones antes de comparar funciones
+- **La personalización con datos de clientes es una actividad regulada** — el derecho de oposición del RGPD al perfilado para mercadotecnia directa y el derecho CCPA/CPRA a excluirse de la venta o compartición de información personal se aplican a la segmentación con IA, comercial o autoalojada.
+- **El contenido de marketing generado por IA puede conllevar deberes de información** — el artículo 50 de la Ley de IA de la UE se aplica desde el 2 de agosto de 2026; el deber de los responsables del despliegue apunta a deepfakes y textos de interés público, no a cada anuncio. En EE. UU., la FTC pro
+- **Reglas de perfilado del RGPD:** el artículo 21 del Reglamento (UE) 2016/679 da derecho a oponerse al perfilado para mercadotecnia directa; el artículo 22 trata decisiones únicamente automatizadas con efectos jurídicos o similares.
+- **CCPA/CPRA:** los consumidores de California pueden excluirse de la venta o compartición de su información personal, también para publicidad conductual entre contextos. Las normas de la CPPA sobre decisiones automatizadas (cumplimiento desde el 1 de enero de 2027) establecen que la publicidad dirig
+- **Plataformas habituales comparadas aquí:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly y GenStudio), Jasper, Persado y Jacquard.
+- **Artículo 50 de la Ley de IA de la UE:** se aplica desde el 2 de agosto de 2026. Los proveedores deben marcar las salidas sintéticas de forma legible por máquina; los responsables del despliegue deben revelar deepfakes y textos generados por IA publicados para informar al público sobre asuntos de i
+- **Precios de lista de GPU en la nube:** unos 0,34–3,19 $ por GPU y hora, de una RTX 4090 en RunPod a una A100 de 80 GB en Lambda (precios de lista a 13 de diciembre de 2026), sin contar ingeniería.
+- **"IA en marketing" no es una única decisión de compra: son seis o más flujos de trabajo distintos con perfiles de sensibilidad de datos y coste muy diferentes.** Tratarlos como una sola decisión es un error frecuente.
+- [HubSpot](https://www.hubspot.com/products/artificial-intelligence) integra la IA en su hub de marketing: Breeze Assistant y agentes como Content Agent y Campaign Agent, que trabajan con los datos de CRM que ya tienes en HubSpot.
+- [Salesforce Marketing Cloud](https://www.salesforce.com/marketing/) conecta datos, IA y automatización. Marketing Cloud Next incluye un Campaign Agent que crea campañas a partir de tus objetivos y límites, con Data 360 como capa de datos de clientes.
+- [Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain) agrupa su IA de marketing en CX Enterprise, con GenStudio y Firefly para imágenes, vídeo y campañas acordes con la marca, y un agente CX Enterprise Coworker dentro de GenStudio.
+- [Jasper](https://www.jasper.ai/pricing) es una plataforma de contenido de marketing con una función Brand Voice que analiza el tono de tus contenidos y lo aplica a nuevos textos, además de agentes para flujos de marketing.
+- [Persado](https://www.persado.com) puntúa y optimiza textos de marketing a partir de predicciones de la respuesta del cliente, como estudio para equipos empresariales, API y conector para asistentes de IA.
+- [Jacquard](https://www.jacquard.com) (antes Phrasee) genera y revisa textos de marca para email, SMS, push, in-app, social de pago y web, con agentes de rendimiento, cumplimiento y reglas de marca.
+- Precios de lista publicados
+- **Algunos proveedores publican el precio de entrada y otros presupuestan por contrato.** Precios de lista a 13 de diciembre de 2026, en dólares estadounidenses, sin impuestos, complementos ni descuentos negociados.
+- [HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)
+- 5 puestos, 10.000 contactos; 7.000 $ de alta
+- [Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)
+- 1.500 $ (Growth) / 3.250 $ (Advanced)
+- Por organización y mes, facturación anual
+- [Jasper Pro](https://www.jasper.ai/pricing)
+- 59 $/puesto/mes anual, 69 $ mensual
+- Plan Business bajo presupuesto
+- [Persado](https://www.persado.com)
+- Conector desde 49,99 $/mes
+- Contrato empresarial bajo presupuesto
+- Sin precio de lista en las páginas leídas
+- Cómo elegir: seis comprobaciones antes de comparar funciones
+- **Decide primero qué flujo está atascado y compara solo herramientas de ese tipo.** Una plataforma basada en CRM, una de contenido y un optimizador de textos resuelven problemas distintos.
+- **Flujo:** nombra el paso que más tiempo cuesta (segmentación, producción de contenido, orquestación, pruebas de textos o informes).
+- **Conexión de datos:** comprueba qué datos de CRM, automatización, anuncios y analítica web puede leer la herramienta y qué hay que migrar.
+- **Entrenamiento y retención:** pide por escrito si tus datos entrenan modelos del proveedor, dónde se guardan y cuánto tiempo.
+- **Control de marca y aprobación:** define quién aprueba, si las reglas de marca se aplican al generar y si las aprobaciones quedan registradas.
+- **Coste total:** suma al precio de la suscripción el alta, puestos, tramos de contactos, complementos, créditos de uso y migración.
+- **Empieza acotado:** prueba un paso con aprobación humana y una métrica, y después amplía.
+- **La personalización de clientes con IA y el contenido de marketing generado por IA son terreno regulado en todas las plataformas y enfoques de esta guía.** Según el RGPD (Reglamento (UE) 2016/679), el artículo 21 da derecho a oponerse a la mercadotecnia directa, incluido el perfilado relacionado, y
+- **Las plataformas habituales cobran por puesto, volumen de contactos o contrato, con precios publicados o presupuestados; el autoalojamiento cambia esa suscripción por cómputo y horas de ingeniería.** Ninguno es más barato por defecto. Una GPU alquilada en la nube también es infraestructura de terce
+- Por puesto / contactos / contrato
+- ~1,19–4,89 $ por GPU-hora (A100/H100)
+- **Muchas empresas pueden ejecutar ambos caminos a la vez, sin elegir uno de forma exclusiva —plataformas habituales para la gestión de campañas y el análisis amplio, autoalojamiento para los flujos de mayor sensibilidad o volumen.** Usa los perfiles siguientes para decidir por flujo de trabajo, no p
+- [FTC de EE. UU.: norma que prohíbe reseñas y testimonios falsos](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — incluye reseñas falsas generadas por IA.
+- [CPPA: texto aprobado sobre tecnologías de decisión automatizada](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — definición de «significant decision» y fecha de cumplimiento.
+- Páginas de precios: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).
+- Depende del contenido y del mercado. El artículo 50 de la Ley de IA de la UE se aplica desde el 2 de agosto de 2026: los proveedores de IA generativa deben marcar las salidas de forma legible por máquina y los responsables del despliegue deben revelar deepfakes y textos generados por IA que informen
+- HubSpot (Breeze Assistant y agentes), Salesforce Marketing Cloud (Marketing Cloud Next con Campaign Agent), Adobe (GenStudio y Firefly dentro de CX Enterprise), Jasper (generación de contenido con Brand Voice), Persado (puntuación y optimización de textos) y Jacquard (generación y revisión de textos
+- No —esta guía no posiciona el autoalojamiento como un reemplazo completo de plataforma de marketing. Es una alternativa dirigida a los flujos de trabajo específicos donde más importa mantener los datos fuera de infraestructura de terceros o reducir el coste por token a gran escala: segmentación de c
+- ¿Cómo se comparan Jacquard y Persado en textos de marketing seguros para la marca?
+- Ambos generan u optimizan textos para canales empresariales. Jacquard (antes Phrasee) describe agentes de rendimiento, cumplimiento y reglas de marca para email, SMS, push, in-app, social de pago y web, con aprobación del equipo. Persado describe puntuación y optimización según la respuesta prevista
+- ¿Hay alternativas a Salesforce Marketing Cloud que permitan añadir IA paso a paso?
+- Sí. HubSpot añade agentes de IA sobre sus propios datos de CRM, Jasper puede usarse solo para contenido, y Jacquard o Persado solo para textos, junto a tu plataforma de envío. Un modelo autoalojado puede asumir un flujo como las variantes de anuncios. Comprueba la integración con tu stack antes de a
+- ¿Qué opción sirve para contenido de marketing multilingüe?
+- Jasper incluye agentes de traducción en su plan Business. Si autoalojas, elige un modelo que documente tus idiomas objetivo y revisa cada idioma con hablantes nativos, porque la calidad varía. PromptQuorum no ha probado la calidad de marketing multilingüe de estos productos o modelos.
+- ¿Cómo organizar un equipo de marketing con IA generativa?
+- Un responsable por flujo, un revisor de marca que apruebe antes de llegar al cliente, un contacto de protección de datos cuando haya datos personales y un ingeniero solo si autoalojas. Sigue una métrica por flujo, como tiempo o coste por pieza aprobada.
+- ¿Cubre esta guía las herramientas que vigilan la visibilidad de marca en respuestas de IA?
+- No. Seguir cómo los asistentes de IA describen tu marca es una categoría distinta de las plataformas de contenido y personalización comparadas aquí. Algunos proveedores tienen funciones afines: HubSpot incluye una herramienta AEO (beta) y Jasper agentes GEO en su plan Business.
+- A IA hoje está presente em quase todas as etapas do funil de marketing corporativo — redação de textos publicitários, geração de conteúdo alinhado à marca em grande escala, segmentação de clientes para personalização e automação de jornadas do cliente em várias etapas. Plataformas conhecidas como Hu
+- **Plataformas de marketing com IA conhecidas — HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado — cobrem geração de conteúdo, personalização e análise de campanhas por meio de IA hospedada pelo fornecedor, enquanto uma pilha de LLM local autogerenciada mantém as entradas de marketing mais
+- Conteúdo publicitário gerado por IA pode levantar questões de engano perante a FTC e de transparência pelo Artigo 50 da Lei de IA da UE
+- Preços de tabela publicados
+- Como escolher: seis verificações antes de comparar recursos
+- **Personalização com dados de clientes é uma atividade regulada** — o direito de oposição ao marketing direto com perfilamento no GDPR, os direitos equivalentes da LGPD e o direito CCPA/CPRA de recusar a venda ou o compartilhamento de informações pessoais se aplicam à segmentação com IA, comercial o
+- **Conteúdo de marketing gerado por IA pode gerar deveres de informação** — o Artigo 50 da Lei de IA da UE se aplica desde 2 de agosto de 2026; o dever de quem implanta mira deepfakes e textos de interesse público, não todo anúncio. Nos EUA, a FTC proíbe alegações enganosas e avaliações falsas, inclu
+- **CCPA/CPRA:** consumidores da Califórnia podem recusar a venda ou o compartilhamento de informações pessoais, inclusive para publicidade comportamental entre contextos. As regras da CPPA sobre tecnologia de decisão automatizada (cumprimento a partir de 1º de janeiro de 2027) definem que publicidade
+- **Plataformas conhecidas comparadas aqui:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly e GenStudio), Jasper, Persado e Jacquard.
+- **Artigo 50 da Lei de IA da UE:** aplica-se desde 2 de agosto de 2026. Fornecedores devem marcar saídas sintéticas de forma legível por máquina; quem implanta deve informar deepfakes e textos gerados por IA publicados para informar o público sobre temas de interesse público, com exceções.
+- **Preços de tabela de GPU em nuvem:** cerca de US$ 0,34–3,19 por GPU-hora, de uma RTX 4090 na RunPod a uma A100 de 80 GB na Lambda (preços de tabela em 13 de dezembro de 2026), sem contar engenharia.
+- **"IA em marketing" não é uma única decisão de compra — são seis ou mais fluxos de trabalho distintos, com perfis de sensibilidade de dados e custo muito diferentes.** Tratá-los como uma única decisão é um erro comum.
+- [HubSpot](https://www.hubspot.com/products/artificial-intelligence) incorpora IA ao seu hub de marketing: Breeze Assistant e agentes como Content Agent e Campaign Agent, que trabalham com os dados de CRM que você já mantém no HubSpot.
+- [Salesforce Marketing Cloud](https://www.salesforce.com/marketing/) conecta dados, IA e automação. O Marketing Cloud Next inclui um Campaign Agent que monta campanhas a partir das suas metas e limites, com o Data 360 como camada de dados de clientes.
+- [Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain) reúne sua IA de marketing no CX Enterprise, com GenStudio e Firefly para imagens, vídeo e campanhas alinhadas à marca, além de um agente CX Enterprise Coworker no GenStudio.
+- [Jasper](https://www.jasper.ai/pricing) é uma plataforma de conteúdo de marketing com o recurso Brand Voice, que analisa o tom do seu conteúdo e o aplica a novos textos, além de agentes para fluxos de marketing.
+- [Persado](https://www.persado.com) pontua e otimiza textos de marketing com base em previsões de resposta do cliente, como estúdio para equipes corporativas, API e conector para assistentes de IA.
+- [Jacquard](https://www.jacquard.com) (antiga Phrasee) gera e revisa textos de marca para e-mail, SMS, push, in-app, social pago e web, com agentes de desempenho, conformidade e regras de marca.
+- Preços de tabela publicados
+- **Alguns fornecedores publicam o preço inicial; outros cotam por contrato.** Preços de tabela em 13 de dezembro de 2026, em dólares americanos, sem impostos, complementos ou descontos negociados.
+- [HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)
+- A partir de US$ 3.600/mês
+- 5 licenças, 10.000 contatos; US$ 7.000 de implantação
+- [Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)
+- US$ 1.500 (Growth) / US$ 3.250 (Advanced)
+- Por organização/mês, cobrança anual
+- [Jasper Pro](https://www.jasper.ai/pricing)
+- US$ 59/usuário/mês anual, US$ 69 mensal
+- Plano Business sob cotação
+- [Persado](https://www.persado.com)
+- Conector a partir de US$ 49,99/mês
+- Contrato corporativo sob cotação
+- Sem preço de tabela nas páginas lidas
+- Como escolher: seis verificações antes de comparar recursos
+- **Defina primeiro qual fluxo está travado e compare só ferramentas desse tipo.** Plataforma baseada em CRM, ferramenta de conteúdo e otimizador de textos resolvem problemas diferentes.
+- **Fluxo:** nomeie a etapa que mais consome tempo (segmentação, produção de conteúdo, orquestração, testes de texto ou relatórios).
+- **Conexão de dados:** verifique quais dados de CRM, automação, anúncios e analytics a ferramenta lê e o que precisa ser migrado.
+- **Treinamento e retenção:** pergunte por escrito se suas entradas treinam modelos do fornecedor, onde ficam e por quanto tempo.
+- **Controle de marca e aprovação:** defina quem aprova, se as regras de marca valem na geração e se as aprovações ficam registradas.
+- **Custo total:** some à assinatura implantação, licenças, faixas de contatos, complementos, créditos de uso e migração.
+- **Comece pequeno:** teste uma etapa com aprovação humana e uma métrica, depois amplie.
+- **Personalização de clientes com IA e conteúdo de marketing gerado por IA são território regulado em todas as plataformas e abordagens deste guia.** No GDPR (Regulamento (UE) 2016/679), o artigo 21 garante o direito de se opor ao marketing direto, incluindo o perfilamento relacionado, e o artigo 22 
+- **Plataformas conhecidas cobram por licença, volume de contatos ou contrato, com preços publicados ou sob cotação; o autogerenciamento troca essa assinatura por computação e horas de engenharia.** Nenhum é mais barato por padrão. Uma GPU alugada na nuvem também é infraestrutura de terceiros: teste c
+- Por licença / contatos / contrato
+- ~US$ 1,19–4,89 por GPU-hora (A100/H100)
+- **Muitas empresas podem rodar os dois caminhos ao mesmo tempo, sem escolher um exclusivamente — plataformas conhecidas para gestão de campanhas e análise ampla, autogerenciamento para os fluxos de maior sensibilidade ou volume.** Use os perfis abaixo para decidir por fluxo de trabalho, não por empre
+- [FTC dos EUA: regra que proíbe avaliações e depoimentos falsos](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — abrange avaliações falsas geradas por IA.
+- [CPPA: texto aprovado sobre tecnologia de decisão automatizada](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — definição de "significant decision" e data de cumprimento.
+- Páginas de preços: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).
+- Depende do conteúdo e do mercado. O Artigo 50 da Lei de IA da UE se aplica desde 2 de agosto de 2026: fornecedores de IA generativa devem marcar as saídas de forma legível por máquina, e quem implanta deve informar deepfakes e textos gerados por IA voltados a informar o público sobre temas de intere
+- HubSpot (Breeze Assistant e agentes), Salesforce Marketing Cloud (Marketing Cloud Next com Campaign Agent), Adobe (GenStudio e Firefly no CX Enterprise), Jasper (geração de conteúdo com Brand Voice), Persado (pontuação e otimização de textos) e Jacquard (geração e revisão de textos de marca) documen
+- Não — este guia não posiciona o autogerenciamento como um substituto completo de plataforma de marketing. É uma alternativa direcionada para os fluxos de trabalho específicos em que manter os dados fora de infraestrutura de terceiros ou reduzir o custo por token em escala mais importa: segmentação d
+- Como Jacquard e Persado se comparam em textos seguros para a marca?
+- Ambos geram ou otimizam textos para canais corporativos. A Jacquard (antiga Phrasee) descreve agentes de desempenho, conformidade e regras de marca para e-mail, SMS, push, in-app, social pago e web, com aprovação da equipe. A Persado descreve pontuação e otimização pela resposta prevista do cliente,
+- Há alternativas ao Salesforce Marketing Cloud que permitam adicionar IA em etapas?
+- Sim. A HubSpot adiciona agentes de IA sobre os próprios dados de CRM, o Jasper pode ser usado só para conteúdo, e Jacquard ou Persado só para textos, ao lado da sua plataforma de envio. Um modelo autogerenciado pode assumir um fluxo como variações de anúncios. Verifique a integração com o seu stack 
+- Qual opção atende conteúdo de marketing multilíngue?
+- O Jasper lista agentes de tradução no plano Business. No autogerenciamento, escolha um modelo que documente os idiomas desejados e revise cada um com falantes nativos, pois a qualidade varia. A PromptQuorum não testou a qualidade de marketing multilíngue desses produtos ou modelos.
+- Como organizar uma equipe de marketing com IA generativa?
+- Um responsável por fluxo, um revisor de marca que aprove antes de chegar ao cliente, um contato de proteção de dados quando houver dados pessoais e um engenheiro apenas se houver autogerenciamento. Acompanhe uma métrica por fluxo, como tempo ou custo por peça aprovada.
+- Este guia cobre ferramentas que monitoram a visibilidade da marca em respostas de IA?
+- Não. Acompanhar como assistentes de IA descrevem sua marca é uma categoria separada das plataformas de conteúdo e personalização comparadas aqui. Alguns fornecedores têm recursos relacionados: a HubSpot lista uma ferramenta AEO (beta) e o Jasper agentes GEO no plano Business.
+- أصبح الذكاء الاصطناعي اليوم حاضرًا في كل مرحلة تقريبًا من قمع التسويق المؤسسي — من صياغة نصوص الإعلانات إلى توليد المحتوى المتوافق مع العلامة التجارية على نطاق واسع، وتقسيم العملاء لأغراض التخصيص، وأتمتة رحلات العملاء متعددة الخطوات. تتعامل المنصات الشائعة مثل HubSpot وSalesforce Marketing Cloud وAd
+- **تغطي منصات التسويق بالذكاء الاصطناعي الشائعة — HubSpot وSalesforce Marketing Cloud وAdobe وJasper وPersado — توليد المحتوى والتخصيص وتحليل الحملات عبر ذكاء اصطناعي يستضيفه المورّد، بينما تُبقي حزمة LLM محلي مستضافة ذاتيًا أكثر مدخلات التسويق حساسية (بيانات العملاء من الطرف الأول، استراتيجية الحملا
+- قد يثير المحتوى الإعلاني المولّد بالذكاء الاصطناعي مسائل تتعلق بالتضليل لدى FTC وبالشفافية وفق المادة 50 من قانون الذكاء الاصطناعي الأوروبي
+- كيف تختار: ستة فحوص قبل مقارنة الميزات
+- **التخصيص القائم على بيانات العملاء نشاط منظَّم قانونيًا** — ينطبق على تقسيم العملاء بالذكاء الاصطناعي، تجاريًا كان أو مستضافًا ذاتيًا، حقُّ الاعتراض في GDPR على التنميط المرتبط بالتسويق المباشر، وحقُّ CCPA/CPRA في الانسحاب من بيع المعلومات الشخصية أو مشاركتها.
+- **قد يترتب على المحتوى التسويقي المولّد بالذكاء الاصطناعي واجب إفصاح** — تنطبق المادة 50 من قانون الذكاء الاصطناعي الأوروبي منذ 2 أغسطس 2026، ويستهدف واجب الجهة المستخدمة التزييف العميق والنصوص ذات المصلحة العامة لا كل إعلان. وفي الولايات المتحدة تحظر FTC الادعاءات المضللة والمراجعات المزيفة، ومنها 
+- **قواعد التنميط في GDPR:** تمنح المادة 21 من اللائحة (EU) 2016/679 حق الاعتراض على التنميط المرتبط بالتسويق المباشر، وتتناول المادة 22 القرارات الآلية بالكامل ذات الأثر القانوني أو المماثل في أهميته.
+- **CCPA/CPRA:** يحق لمستهلكي كاليفورنيا الانسحاب من بيع معلوماتهم الشخصية أو مشاركتها، ومنها لأغراض الإعلان السلوكي عبر السياقات. وتنص قواعد CPPA بشأن تقنيات اتخاذ القرار الآلي (الامتثال من 1 يناير 2027) على أن توجيه الإعلان إلى المستهلك لا يُعدّ «قرارًا مهمًا» بموجب تلك القواعد.
+- **المنصات الشائعة المقارنة هنا:** HubSpot وSalesforce Marketing Cloud وAdobe (Firefly وGenStudio) وJasper وPersado وJacquard.
+- **المادة 50 من قانون الذكاء الاصطناعي الأوروبي:** تنطبق منذ 2 أغسطس 2026. على المزوّدين وسم المخرجات الاصطناعية بصيغة مقروءة آليًا، وعلى الجهات المستخدمة الإفصاح عن التزييف العميق والنصوص المولّدة التي تُنشر لإعلام الجمهور بشأن مسائل ذات مصلحة عامة، مع استثناءات.
+- **أسعار القائمة لوحدات GPU السحابية:** نحو 0.34–3.19$ لكل وحدة في الساعة، من RTX 4090 لدى RunPod إلى A100 بسعة 80GB لدى Lambda (أسعار القائمة في 13 ديسمبر 2026)، دون احتساب وقت الهندسة.
+- **"الذكاء الاصطناعي في التسويق" ليس قرار شراء واحدًا — بل هو ستة سير عمل منفصلة أو أكثر بملفات تعريف حساسية بيانات وتكلفة مختلفة جدًا.** التعامل معها كقرار شراء واحد خطأ شائع.
+- [HubSpot](https://www.hubspot.com/products/artificial-intelligence) تدمج الذكاء الاصطناعي في مركز التسويق: Breeze Assistant ووكلاء مثل Content Agent وCampaign Agent تعمل على بيانات CRM الموجودة لديك في HubSpot.
+- [Salesforce Marketing Cloud](https://www.salesforce.com/marketing/) تربط البيانات والذكاء الاصطناعي والأتمتة. يتضمن Marketing Cloud Next وكيل Campaign Agent يبني الحملات من الأهداف والضوابط التي تحددها، مع Data 360 طبقةً لبيانات العملاء.
+- [Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain) تجمع ذكاءها التسويقي تحت CX Enterprise، مع GenStudio وFirefly لمحتوى الصور والفيديو والحملات المتوافق مع العلامة، ووكيل CX Enterprise Coworker داخل GenStudio.
+- [Jasper](https://www.jasper.ai/pricing) منصة محتوى تسويقي تتضمن ميزة Brand Voice التي تحلل نبرة محتواك الحالي وتطبقها على النصوص الجديدة، إضافةً إلى وكلاء لسير العمل التسويقي.
+- [Persado](https://www.persado.com) تقيّم النصوص التسويقية وتحسّنها استنادًا إلى تنبؤات باستجابة العملاء، وتقدَّم استوديو للفرق المؤسسية وواجهة API وموصلًا لمساعدي الذكاء الاصطناعي.
+- [Jacquard](https://www.jacquard.com) (سابقًا Phrasee) تولّد نصوص العلامة وتفحصها للبريد والرسائل القصيرة والإشعارات وداخل التطبيق والإعلانات الاجتماعية المدفوعة والويب، مع وكلاء للأداء والامتثال وقواعد العلامة.
+- **تنشر بعض هذه الشركات سعر البداية، وتقدّم أخرى عرضًا لكل عقد.** أسعار القائمة في 13 ديسمبر 2026 بالدولار الأمريكي، دون الضرائب والإضافات والخصومات المتفاوض عليها.
+- [HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)
+- 5 مقاعد و10,000 جهة اتصال؛ 7,000$ للإعداد
+- [Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)
+- 1,500$ (Growth) / 3,250$ (Advanced)
+- لكل مؤسسة شهريًا بفوترة سنوية
+- [Jasper Pro](https://www.jasper.ai/pricing)
+- 59$ للمقعد شهريًا سنويًا، 69$ شهريًا
+- [Persado](https://www.persado.com)
+- لا سعر قائمة في الصفحات المقروءة
+- كيف تختار: ستة فحوص قبل مقارنة الميزات
+- **حدّد أولًا سير العمل المتعثّر، ثم قارن أدوات ذلك النوع فقط.** منصة قائمة على CRM وأداة محتوى ومحسّن نصوص تحل مشكلات مختلفة.
+- **سير العمل:** سمِّ الخطوة الأكثر استهلاكًا للوقت (التقسيم أو إنتاج المحتوى أو تنسيق الحملات أو اختبار النصوص أو التقارير).
+- **ربط البيانات:** تحقق من بيانات CRM والأتمتة والإعلانات وتحليلات الويب التي تقرؤها الأداة وما يلزم ترحيله.
+- **التدريب والاحتفاظ:** اطلب كتابةً بيان ما إذا كانت مدخلاتك تدرّب نماذج المورّد، وأين تُخزّن وإلى متى.
+- **ضبط العلامة والاعتماد:** حدّد من يعتمد، وهل تُطبَّق قواعد العلامة عند التوليد، وهل تُسجَّل الاعتمادات.
+- **التكلفة الكلية:** أضف إلى الاشتراك رسوم الإعداد والمقاعد وشرائح جهات الاتصال والإضافات وأرصدة الاستخدام والترحيل.
+- **ابدأ بنطاق ضيق:** جرّب خطوة واحدة باعتماد بشري ومقياس واحد ثم وسّع.
+- **تخصيص العملاء بالذكاء الاصطناعي والمحتوى التسويقي المولّد به مجالان منظَّمان في كل منصة ونهج يتناوله هذا الدليل.** وفق GDPR (اللائحة (EU) 2016/679) تمنح المادة 21 حق الاعتراض على التسويق المباشر بما فيه التنميط المرتبط به، وتتناول المادة 22 القرارات القائمة على المعالجة الآلية وحدها ذات الأثر القا
+- **تحاسب المنصات الشائعة بالمقعد أو حجم جهات الاتصال أو العقد، وبعض أسعارها منشور وبعضها بعرض سعر؛ أما الاستضافة الذاتية فتستبدل ذلك بالحوسبة ووقت الهندسة.** لا أحدهما أرخص تلقائيًا. ووحدة GPU السحابية المستأجرة بنية تحتية لطرف ثالث أيضًا: جرّبها ببيانات اختبارية أو أبرم اتفاقية معالجة بيانات أولًا.
+- بالمقعد / جهات الاتصال / العقد
+- ~1.19–4.89$ لكل GPU في الساعة (A100/H100)
+- **يمكن لكثير من المؤسسات تشغيل المسارين في آنٍ واحد بدلًا من اختيار أحدهما حصريًا — المنصات الشائعة لإدارة الحملات والتحليل الواسع، والاستضافة الذاتية لسير العمل الأكثر حساسية أو حجمًا.** استخدم الملفات التعريفية أدناه للاختيار حسب سير العمل، وليس حسب المؤسسة.
+- [FTC الأمريكية: قاعدة حظر المراجعات والشهادات المزيفة](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — تشمل المراجعات المزيفة المولّدة بالذكاء الاصطناعي.
+- [CPPA: النص المعتمد بشأن تقنيات اتخاذ القرار الآلي](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — تعريف «القرار المهم» وتاريخ الامتثال.
+- صفحات الأسعار: [HubSpot](https://www.hubspot.com/pricing/marketing) و[Salesforce](https://www.salesforce.com/marketing/pricing/) و[Jasper](https://www.jasper.ai/pricing) و[RunPod](https://www.runpod.io/pricing) و[Lambda](https://lambda.com/pricing).
+- يعتمد ذلك على المحتوى والسوق. تنطبق المادة 50 من قانون الذكاء الاصطناعي الأوروبي منذ 2 أغسطس 2026: على مزوّدي الذكاء الاصطناعي التوليدي وسم المخرجات بصيغة مقروءة آليًا، وعلى الجهات المستخدمة الإفصاح عن التزييف العميق والنصوص المولّدة التي تُعلِم الجمهور بشأن مسائل ذات مصلحة عامة، مع استثناءات. ولا ي
+- توثّق كل من HubSpot (Breeze Assistant ووكلاؤها) وSalesforce Marketing Cloud (Marketing Cloud Next مع Campaign Agent) وAdobe (GenStudio وFirefly ضمن CX Enterprise) وJasper (توليد المحتوى مع Brand Voice) وPersado (تقييم النصوص وتحسينها) وJacquard (توليد نصوص العلامة وفحصها) هذه الميزات على مواقعها. تح
+- لا — لا يضع هذا الدليل الاستضافة الذاتية كبديل كامل لمنصة تسويق. إنها بديل مستهدف لسير العمل المحدد الذي يهم فيه إبقاء البيانات بعيدة عن بنية تحتية طرف ثالث أو خفض تكلفة الرمز عند التوسع أكثر: تقسيم العملاء، توليد محتوى صوت العلامة التجارية، وإنتاج المحتوى على نطاق واسع. غالبًا ما يكون تشغيل المساري
+- كيف تقارن Jacquard وPersado في النصوص التسويقية الآمنة للعلامة؟
+- كلتاهما تولّد أو تحسّن نصوصًا تسويقية لقنوات المؤسسات. تصف Jacquard (سابقًا Phrasee) وكلاء للأداء والامتثال وقواعد العلامة للبريد والرسائل القصيرة والإشعارات وداخل التطبيق والإعلانات الاجتماعية والويب، مع اعتماد الفريق. وتصف Persado التقييم والتحسين وفق الاستجابة المتوقعة للعميل، كاستوديو وواجهة API
+- هل توجد بدائل لـ Salesforce Marketing Cloud تسمح بإضافة الذكاء الاصطناعي تدريجيًا؟
+- نعم. تضيف HubSpot وكلاء ذكاء اصطناعي فوق بيانات CRM لديها، ويمكن استخدام Jasper للمحتوى فقط، وJacquard أو Persado للنصوص فقط إلى جانب منصة الإرسال لديك. ويمكن لنموذج مستضاف ذاتيًا أن يتولى سير عمل واحدًا مثل متغيرات الإعلانات. تحقق من التكامل مع أنظمتك قبل إضافة أي طبقة.
+- أي خيار يناسب المحتوى التسويقي متعدد اللغات؟
+- تُدرج Jasper وكلاء ترجمة ضمن خطة Business. وعند الاستضافة الذاتية اختر نموذجًا يوثّق لغاتك المستهدفة وراجع كل لغة مع ناطقين بها لأن الجودة تختلف. لم تختبر PromptQuorum هذه المنتجات أو النماذج في جودة التسويق متعدد اللغات.
+- كيف يُنظَّم فريق التسويق للعمل بالذكاء الاصطناعي التوليدي؟
+- عيّن مسؤولًا لكل سير عمل، ومراجعًا للعلامة يعتمد المخرجات قبل وصولها إلى العملاء، وأشرك جهة حماية البيانات عند استخدام بيانات شخصية، وأضف مهندسًا فقط عند الاستضافة الذاتية. تتبّع مقياسًا واحدًا لكل سير عمل، كالوقت أو التكلفة لكل مادة معتمدة.
+- هل يشمل هذا الدليل أدوات مراقبة ظهور العلامة في إجابات الذكاء الاصطناعي؟
+- لا. تتبّع كيفية وصف مساعدي الذكاء الاصطناعي لعلامتك فئة مستقلة عن منصات المحتوى والتخصيص المقارنة هنا. ولدى بعض الشركات ميزات ذات صلة: تُدرج HubSpot أداة AEO (تجريبية) وتُدرج Jasper وكلاء GEO ضمن خطة Business.
+- AI는 이제 기업 마케팅 퍼널의 거의 모든 단계에 관여합니다. 광고 카피 작성, 브랜드에 맞는 콘텐츠의 대규모 생성, 개인화를 위한 고객 세분화, 다단계 고객 여정 자동화까지 그렇습니다. HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado와 같은 주요 플랫폼은 이를 공급업체가 호스팅하는 인프라에서 처리합니다. 그러나 기업이 보유한 가장 민감한 데이터—퍼스트파티 고객 데이터, 자사 고유의 브랜드 가이드라인, 미공개 캠페인 전략—를 기반으로 하는 워크플로에는 셀프 호스팅형 로컬 L
+- **HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado와 같은 주요 AI 마케팅 플랫폼은 공급업체 호스팅 AI를 통해 콘텐츠 생성, 개인화, 캠페인 분석을 다루는 반면, 셀프 호스팅형 로컬 LLM 스택은 가장 민감한 마케팅 입력 데이터(퍼스트파티 고객 데이터, 미공개 캠페인 전략, 자사 고유 브랜드 가이드라인)를 서드파티 인프라 밖에 두고 대량 콘텐츠 생성 시 토큰당 비용을 낮출 수 있습니다.** 어느 쪽이 적합한지는 법무·데이터·재무 팀이 고객 데이터 흐름과 생성 비용에 얼마
+- AI 생성 광고 콘텐츠는 FTC의 기만 표시 문제와 EU AI법 제50조의 투명성 문제를 제기할 수 있습니다
+- **고객 데이터 기반 개인화는 규제 대상 활동입니다** — 직접 마케팅 관련 프로파일링에 대한 GDPR의 반대권과 개인정보의 판매·공유를 거부할 CCPA/CPRA의 권리는 상용이든 셀프 호스팅이든 AI 고객 세분화에 적용됩니다.
+- **AI 생성 마케팅 콘텐츠에는 공개 의무가 따를 수 있습니다** — EU AI법 제50조는 2026년 8월 2일부터 적용되며, 배포자의 공개 의무는 모든 광고가 아니라 딥페이크와 공익 관련 텍스트를 대상으로 합니다. 미국에서는 FTC가 AI 생성물을 포함한 기만적 주장과 가짜 후기를 금지합니다.
+- **GDPR 프로파일링 규칙:** 규정 (EU) 2016/679 제21조는 직접 마케팅 프로파일링에 반대할 권리를 부여하고, 제22조는 법적 효과 또는 이에 준하는 중대한 영향을 주는 완전 자동화 결정을 다룹니다.
+- **CCPA/CPRA:** 캘리포니아 소비자는 교차 맥락 행태 광고를 포함해 개인정보의 판매 또는 공유를 거부할 수 있습니다. CPPA의 자동화 의사결정 기술 규칙(2027년 1월 1일부터 준수)은 소비자 대상 광고가 해당 규칙상의 "중대한 결정"이 아니라고 규정합니다.
+- **여기서 비교하는 주요 플랫폼:** HubSpot, Salesforce Marketing Cloud, Adobe(Firefly 및 GenStudio), Jasper, Persado, Jacquard.
+- **EU AI법 제50조:** 2026년 8월 2일부터 적용됩니다. 제공자는 합성 출력물에 기계 판독 가능한 표시를 해야 하며, 배포자는 딥페이크와 공익 사안을 대중에게 알리기 위한 AI 생성 텍스트를 공개해야 합니다(예외 있음).
+- **클라우드 GPU 정가:** GPU당 시간당 약 $0.34–3.19(RunPod의 RTX 4090부터 Lambda의 A100 80GB까지, 2026년 12월 13일 정가 기준)이며 엔지니어링 시간은 별도입니다.
+- **"마케팅에서의 AI"는 단일한 구매 결정이 아니라 데이터 민감도와 비용 특성이 매우 다른 여섯 개 이상의 개별 워크플로입니다.** 이를 하나의 구매 결정으로 취급하는 것은 흔한 실수입니다.
+- [HubSpot](https://www.hubspot.com/products/artificial-intelligence)은 마케팅 허브에 AI를 내장합니다. Breeze Assistant와 Content Agent, Campaign Agent 같은 에이전트가 HubSpot의 CRM 데이터를 바탕으로 작동합니다.
+- [Salesforce Marketing Cloud](https://www.salesforce.com/marketing/)는 데이터, AI, 자동화를 연결합니다. Marketing Cloud Next의 Campaign Agent는 설정한 목표와 가드레일에 따라 캠페인을 만들며 고객 데이터 계층은 Data 360입니다.
+- [Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain)는 마케팅 AI를 CX Enterprise로 묶고, GenStudio와 Firefly로 브랜드에 맞는 이미지·영상·캠페인 콘텐츠를 만들며 GenStudio 안에 CX Enterprise Coworker 에이전트를 둡니다.
+- [Jasper](https://www.jasper.ai/pricing)는 마케팅 콘텐츠 플랫폼으로, 기존 콘텐츠의 어조를 분석해 새 글에 적용하는 Brand Voice 기능과 마케팅 업무용 에이전트를 제공합니다.
+- [Persado](https://www.persado.com)는 고객 반응 예측을 바탕으로 마케팅 문구를 평가하고 최적화하며, 기업 팀용 스튜디오, API, AI 어시스턴트 커넥터로 제공됩니다.
+- [Jacquard](https://www.jacquard.com)(구 Phrasee)는 이메일, SMS, 푸시, 인앱, 유료 소셜, 웹용 브랜드 문구를 생성하고 점검하며 성과·컴플라이언스·브랜드 규칙 에이전트를 둡니다.
+- **일부 업체는 시작 가격을 공개하고, 다른 업체는 계약별로 견적을 냅니다.** 2026년 12월 13일 기준 미국 달러 정가이며 세금, 추가 기능, 협상 할인은 제외합니다.
+- [HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)
+- 코어 시트 5개, 연락처 1만 건, 도입비 $7,000
+- [Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)
+- $1,500(Growth) / $3,250(Advanced)
+- [Jasper Pro](https://www.jasper.ai/pricing)
+- [Persado](https://www.persado.com)
+- **먼저 막혀 있는 워크플로를 정하고 같은 유형의 도구만 비교하십시오.** CRM 기반 플랫폼, 콘텐츠 도구, 문구 최적화 도구는 서로 다른 문제를 해결합니다.
+- **워크플로:** 시간이 가장 많이 드는 단계(세분화, 콘텐츠 제작, 캠페인 운영, 문구 테스트, 보고)를 정합니다.
+- **데이터 연결:** 도구가 어떤 CRM, 마케팅 자동화, 광고, 웹 분석 데이터를 읽는지와 이전할 항목을 확인합니다.
+- **학습과 보관:** 입력이 업체 모델 학습에 쓰이는지, 저장 위치와 기간을 서면으로 확인합니다.
+- **브랜드 통제와 승인:** 승인 담당자, 생성 시 브랜드 규칙 적용 여부, 승인 기록 여부를 정합니다.
+- **총비용:** 구독료에 도입비, 시트, 연락처 구간, 추가 기능, 사용 크레딧, 이전 작업을 더합니다.
+- **작게 시작:** 한 단계를 사람의 승인과 지표 하나로 시험한 뒤 확대합니다.
+- **AI 고객 개인화와 AI 생성 마케팅 콘텐츠는 이 가이드의 모든 플랫폼과 방식에서 규제 영역입니다.** GDPR(규정 (EU) 2016/679) 제21조는 관련 프로파일링을 포함한 직접 마케팅에 반대할 권리를 부여하고, 제22조는 법적 효과 또는 이에 준하는 중대한 영향을 주는 완전 자동화 결정을 다룹니다. 캘리포니아의 CCPA/CPRA는 개인정보의 판매 또는 공유를 거부할 권리를 부여합니다. EU AI법 제50조는 2026년 8월 2일부터 적용됩니다. 미국에서는 기만적 주장과 가짜 후기에 대한 FTC 규칙이 AI 생성 콘텐츠에
+- **주요 플랫폼은 시트, 연락처 규모, 계약 단위로 과금하며 일부는 정가를 공개하고 일부는 견적을 냅니다. 셀프 호스팅은 구독료 대신 컴퓨팅과 엔지니어링 시간이 듭니다.** 어느 쪽이 더 저렴하다고 단정할 수 없습니다. 임대하는 클라우드 GPU도 서드파티 인프라이므로 테스트 데이터로 시험하거나 먼저 개인정보 처리 위탁 계약을 체결하십시오.
+- GPU 시간당 약 $1.19–4.89(A100/H100)
+- **많은 기업은 하나만 배타적으로 선택하지 않고 두 경로를 동시에 운영할 수 있습니다—캠페인 관리와 광범위한 분석에는 주요 플랫폼을, 민감도나 물량이 가장 높은 워크플로에는 셀프 호스팅을.** 아래 프로필을 사용하여 기업 단위가 아니라 워크플로 단위로 판단하십시오.
+- [미국 FTC: 가짜 후기·추천 금지 최종 규칙](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — AI 생성 가짜 후기도 포함합니다.
+- [CPPA: 자동화 의사결정 기술에 관한 승인 규정 본문](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — "중대한 결정"의 정의와 준수 시점.
+- 업체 가격 페이지: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).
+- 콘텐츠와 시장에 따라 다릅니다. EU AI법 제50조는 2026년 8월 2일부터 적용됩니다. 생성형 AI 제공자는 출력물에 기계 판독 가능한 표시를 해야 하고, 배포자는 딥페이크와 공익 사안을 대중에게 알리는 AI 생성 텍스트를 공개해야 합니다(예외 있음). 일반 광고 문구가 자동으로 해당되지는 않지만 합성 인물이나 장면은 해당될 수 있습니다. 미국에서는 FTC가 AI 생성물을 포함한 기만적 주장과 가짜 후기를 단속합니다. 이는 법률 자문이 아니므로 구체적 사안은 전문가에게 확인하십시오.
+- HubSpot(Breeze Assistant와 에이전트), Salesforce Marketing Cloud(Campaign Agent가 포함된 Marketing Cloud Next), Adobe(CX Enterprise의 GenStudio와 Firefly), Jasper(Brand Voice를 갖춘 콘텐츠 생성), Persado(문구 평가와 최적화), Jacquard(브랜드 문구 생성과 점검)는 모두 자사 사이트에 이러한 AI 기능을 설명합니다. 제품은 바뀌므로 현재 범위는 업체에 확인하십시오.
+- 아니요—본 가이드는 셀프 호스팅을 완전한 마케팅 플랫폼 대체재로 제시하지 않습니다. 이는 데이터를 서드파티 인프라 밖에 두거나 규모 확장 시 토큰당 비용을 낮추는 것이 가장 중요한 특정 워크플로, 즉 고객 세분화, 브랜드 보이스 콘텐츠 생성, 대규모 콘텐츠 제작을 위한 표적화된 대안입니다. 하나를 다른 하나로 대체하기보다 두 경로를 함께 운영하는 편이 현실적인 경우가 많습니다.
+- 브랜드 안전 광고 문구에서 Jacquard와 Persado는 어떻게 다릅니까?
+- 둘 다 기업 채널용 마케팅 문구를 생성하거나 최적화합니다. Jacquard(구 Phrasee)는 이메일, SMS, 푸시, 인앱, 유료 소셜, 웹을 위한 성과·컴플라이언스·브랜드 규칙 에이전트와 팀 승인을 설명합니다. Persado는 예측한 고객 반응에 따른 평가와 최적화를 스튜디오, API, AI 어시스턴트 커넥터로 제공한다고 설명합니다. PromptQuorum은 두 제품을 테스트하지 않았으므로 과거 자사 캠페인으로 비교하십시오.
+- AI를 단계적으로 추가할 수 있는 Salesforce Marketing Cloud 대안이 있습니까?
+- 있습니다. HubSpot은 자사 CRM 데이터 위에 AI 에이전트를 더하고, Jasper는 콘텐츠에만, Jacquard나 Persado는 문구에만 기존 발송 플랫폼과 함께 쓸 수 있습니다. 셀프 호스팅 모델은 광고 변형 같은 한 가지 워크플로를 맡을 수 있습니다. 계층을 추가하기 전에 기존 시스템 연동을 확인하십시오.
+- 다국어 마케팅 콘텐츠에는 어떤 선택이 적합합니까?
+- Jasper는 Business 요금제에 번역 에이전트를 안내합니다. 셀프 호스팅은 대상 언어 지원을 명시한 모델을 고르고, 언어마다 품질이 다르므로 원어민이 각각 검토해야 합니다. PromptQuorum은 이들 제품이나 모델의 다국어 마케팅 품질을 테스트하지 않았습니다.
+- 생성형 AI 마케팅 팀은 어떻게 구성해야 합니까?
+- 워크플로마다 책임자를 두고, 고객에게 전달되기 전에 승인하는 브랜드 검토자를 정하며, 개인정보를 쓰면 개인정보 담당자를 참여시키고, 셀프 호스팅할 때만 엔지니어를 더합니다. 승인 자산당 시간이나 비용처럼 워크플로별 지표 하나를 추적합니다.
+- AI 답변 속 브랜드 노출을 모니터링하는 도구도 다룹니까?
+- 다루지 않습니다. AI 어시스턴트가 브랜드를 어떻게 설명하는지 추적하는 것은 여기서 비교한 콘텐츠·개인화 플랫폼과 별개의 분야입니다. 일부 업체에는 관련 기능이 있습니다. HubSpot은 AEO 도구(베타)를, Jasper는 Business 요금제의 GEO 에이전트를 안내합니다.

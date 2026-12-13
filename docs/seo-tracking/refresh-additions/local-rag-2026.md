@@ -1,0 +1,759 @@
+
+## 2026-12-13 (vs origin/main)
+- Retrieval-Augmented Generation (RAG) lets your local LLM answer questions about your own documents. You upload PDFs and text files, the system converts them to embeddings, stores them in a vector database, and retrieves relevant chunks when answering questions. Local RAG has no per-query API fee; yo
+- Local embedding models: nomic-embed-text (768-dimension vectors) or bge-m3 (1024-dimension, multilingual).
+- Vector DB: Chroma is simple to start with; Qdrant or Milvus run as separate servers for larger shared setups.
+- Local RAG has no per-query API fee. Answer quality depends mainly on retrieval and on the context window.
+- Local RAG architecture split into two pipelines: indexing converts documents into 500-1000 token chunks and embeddings stored in a vector database, while query time retrieves the top 5-10 matching chunks for the local LLM to generate a sourced answer.
+- **Embedding:** Convert each chunk to a vector (768 dimensions with nomic-embed-text, 1024 with bge-m3) using a local embedding model.
+- Can You Set Up Local RAG Without Code?
+- **Yes.** Desktop and web apps bundle chunking, embeddings and retrieval, so you only add files and ask questions.
+- **[Open WebUI](https://docs.openwebui.com/features/knowledge/):** Put files into a knowledge base, then type # in the chat box to attach it. Depending on the function calling mode, the model has to call a knowledge tool to read it.
+- **[AnythingLLM](https://docs.anythingllm.com/introduction):** Desktop app with a built-in [LanceDB vector database](https://docs.anythingllm.com/features/vector-databases). No code needed.
+- **Python:** Use LangChain or LlamaIndex when you need your own chunking, filters or evaluation. See the [step-by-step PDF guide](/power-local-llm/local-rag-on-your-pdfs-step-by-step).
+- **Chunking strategy shapes retrieval quality.** If related information is split across chunks, retrieval can miss it.
+- **Recursive chunking (good default):** Split by paragraphs first, then by lines and sentences if a piece is still too large.
+- **Fixed-size chunking:** A set number of tokens per chunk with overlap. Simple, but may split sentences.
+- **Semantic chunking:** Split where the topic changes, detected by comparing embeddings. It costs more compute at indexing time.
+- A starting point is 500-1000 tokens with 10-20% overlap. Test it on your own documents. LangChain\'s plain splitter counts characters, so use the token-based constructor shown below.
+- # pip install langchain-text-splitters tiktoken\n# Recursive chunking, measured in tokens\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\n\nsplitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(\n  encoding_name="cl100k_base",\n  chunk_size=800,\n  chunk_overlap=160, 
+- Five vector databases for local RAG: Chroma (library or server), Qdrant, Milvus and Weaviate (self-hosted or cloud) and Pinecone (managed cloud).
+- Lite, one server or cluster
+- Small; needs task prefixes
+- 100+ languages, MIT license
+- OpenAI text-embedding-3-large
+- Sources: [nomic-embed-text-v1.5 model card](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5), [bge-m3 model card](https://huggingface.co/BAAI/bge-m3), [OpenAI embeddings guide](https://developers.openai.com/api/docs/guides/embeddings), [Cohere Embed](https://docs.cohere.com/docs/cohere-embed).
+- Why Does the Context Window Matter for RAG?
+- **Retrieved chunks must fit in the model\'s context window.** 5-10 chunks of 500-1000 tokens are already 2,500-10,000 tokens, before your question and the answer.
+- [Ollama\'s default context length](https://docs.ollama.com/context-length) depends on GPU memory: 4k tokens below 24 GiB of VRAM, 32k from 24 to 48 GiB, 256k from 48 GiB. If answers ignore your documents, raise it, or retrieve fewer chunks.
+- # Start Ollama with a larger context window\nOLLAMA_CONTEXT_LENGTH=16384 ollama serve
+- **Retrieval quality** largely determines RAG success. If the right chunks are missing, wrong or made-up answers become more likely.
+- **Top K selection:** Retrieve k=5-10 chunks as a start. A higher k adds context and time; a lower k adds less noise.
+- **Similarity threshold:** Filter out weak matches. Score ranges differ between models and databases, so choose the cut-off on test questions.
+- **Reranking:** A cross-encoder such as [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) re-orders retrieved chunks by relevance.
+- **Hybrid search:** Combine embedding search with keyword search (BM25). This helps with names, codes and exact terms.
+- **Query expansion:** Add synonyms or rephrase the question to improve recall.
+- **Metadata filters:** Limit the search by file, date or department before ranking.
+- **RAG quality has two parts: (1) retrieval (did we get the relevant chunks?) and (2) generation (did the model answer well from them?).**
+- **Retrieval:** Write test questions with known source documents. Measure precision (how much of what was retrieved is relevant) and recall (how much of what is relevant was retrieved).
+- **Generation:** Score answers by hand (0-5) for accuracy and completeness, and check that each claim appears in the retrieved text.
+- Tools such as [Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/) offer metrics including context precision, context recall and faithfulness.
+- Build a test set of 10-50 questions with expected answers and source documents.
+- Measure the current setup first.
+- Change one setting at a time: chunk size, embedding model or k.
+- Measure again and keep the change only if the scores improve.
+- Three common setups, followed by habits for running them:
+- **Personal:** Ollama + Chroma + nomic-embed-text on one computer.
+- **Team:** A shared model server (vLLM or LM Studio) + Qdrant + bge-m3.
+- **Company:** vLLM + Milvus, with access control so users only retrieve documents they may read.
+- **Caching:** Store embeddings so unchanged documents are not embedded again.
+- **Incremental indexing:** Add, update and delete chunks without rebuilding the whole index.
+- **Monitoring:** Track retrieval time, empty results and user feedback.
+- **Fallback:** If no chunk is relevant, answer "I don\'t have information about that". This lowers the risk of made-up answers.
+- **Versioning:** Record which document version each answer used.
+- **Chunking documents badly.** Very small chunks lose context; very large ones add noise. Test sizes on your own files.
+- **Not testing retrieval.** If the right chunk is never retrieved, no model can answer from it.
+- **Ignoring domain language.** Legal, medical or technical text may need a different embedding model. Compare candidates on your own questions.
+- **Changing the embedding model without re-indexing.** Index and query must use the same model.
+- **Forgetting updates.** Changed files need to be re-embedded, and removed files deleted from the index.
+- **Expecting RAG to replace fine-tuning.** RAG supplies facts at query time; fine-tuning changes how the model behaves.
+- There is no fixed number. It depends on the number of chunks, the vector dimensions, RAM and disk. Chroma is fine to start with; move to a Qdrant or Milvus server when one process is no longer enough.
+- Embedding the question and searching the index are usually quick; generating the answer takes most of the time. It depends on model size and hardware, so measure it on your own machine.
+- Can RAG handle document updates?
+- Yes. Embed new or changed files and add them to the database, and delete outdated chunks. No model retraining is needed.
+- It has no per-query API fee, but you pay for hardware and electricity. At low volume a cloud API can cost less.
+- Yes, but your document text is then sent to the embedding provider. Use the same embedding model for indexing and for queries.
+- What is the difference between RAG and fine-tuning?
+- RAG looks up relevant text at query time and passes it to the model. Fine-tuning retrains the model. For facts that change, RAG is easier to update.
+- Does local RAG need a GPU?
+- No. It runs on a CPU, only more slowly. A GPU speeds up answer generation and the embedding of large collections.
+- If the embedding model, database and LLM all run on your machine and remote features are off, your text is not sent to a model provider. That alone does not make you GDPR or HIPAA compliant; access rights, logs and backups still matter.
+- Why does my local RAG miss information?
+- Common causes are a context window that is too small, chunks that split related text, and an embedding model that does not suit your language or domain.
+- Do I need to write code for local RAG?
+- No. Open WebUI and AnythingLLM handle indexing and retrieval for you. Code is useful when you need your own pipeline or automated tests.
+- [Local RAG on Your PDFs, Step by Step](/power-local-llm/local-rag-on-your-pdfs-step-by-step) — Build it step by step.
+- [Best Embedding Models for Local RAG](/power-local-llm/best-embedding-models-local-rag-2026) — Compare models for retrieval.
+- [Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) — Expose RAG as an API.
+- [Fine-Tuning Local LLMs with LoRA](/local-llms/fine-tuning-local-llms-lora) — Combine fine-tuning with RAG.
+- [Prompt Engineering Guide](/prompt-engineering) — Improve your prompts for RAG.
+- [RAG paper (Lewis et al.)](https://arxiv.org/abs/2005.11401)
+- [Ollama context length](https://docs.ollama.com/context-length)
+- [Ollama embeddings](https://docs.ollama.com/capabilities/embeddings)
+- [LangChain token splitting](https://docs.langchain.com/oss/python/integrations/splitters/split_by_token)
+- [Chroma documentation](https://docs.trychroma.com/docs/overview/introduction)
+- [Qdrant hybrid queries](https://qdrant.tech/documentation/concepts/hybrid-queries/)
+- [Milvus deployment options](https://milvus.io/docs/install-overview.md)
+- [Ragas metrics](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/)
+- La Generación Aumentada por Recuperación (RAG) permite que tu LLM local responda preguntas sobre tus propios documentos. Subes PDFs y archivos de texto, el sistema los convierte en embeddings, los almacena en una base de datos vectorial y recupera los fragmentos relevantes al responder preguntas. El
+- Modelos de embedding locales: nomic-embed-text (vectores de 768 dimensiones) o bge-m3 (1024 dimensiones, multilingüe).
+- Base vectorial: Chroma es sencilla para empezar; Qdrant o Milvus funcionan como servidores aparte para montajes compartidos más grandes.
+- El RAG local no tiene cuota de API por consulta. La calidad depende sobre todo de la recuperación y de la ventana de contexto.
+- Arquitectura de RAG local en dos procesos: la indexación divide los documentos en fragmentos de 500-1000 tokens y guarda sus embeddings en una base vectorial; en la consulta se recuperan los 5-10 fragmentos más parecidos para que el LLM local responda citando fuentes.
+- **Embedding:** Convertir cada fragmento en un vector con un modelo local (768 dimensiones con nomic-embed-text, 1024 con bge-m3).
+- ¿Se puede montar RAG local sin programar?
+- **Sí.** Hay aplicaciones de escritorio y web que incluyen el chunking, los embeddings y la recuperación. Solo añades archivos y preguntas.
+- **[Open WebUI](https://docs.openwebui.com/features/knowledge/):** Guarda los archivos en una base de conocimiento y escribe # en el chat para adjuntarla. Según el modo de llamada a funciones, el modelo debe usar una herramienta de conocimiento para leerla.
+- **[AnythingLLM](https://docs.anythingllm.com/introduction):** Aplicación de escritorio con [base vectorial LanceDB integrada](https://docs.anythingllm.com/features/vector-databases). Sin código.
+- **Python:** Usa LangChain o LlamaIndex si necesitas tu propio chunking, filtros o pruebas. Consulta la [guía paso a paso con PDF](/es/power-local-llm/local-rag-on-your-pdfs-step-by-step).
+- **La estrategia de chunking condiciona la recuperación.** Si la información relacionada queda repartida en varios fragmentos, la búsqueda puede perderla.
+- **Chunking recursivo (buen punto de partida):** Divide primero por párrafos y luego por líneas y frases si un trozo sigue siendo grande.
+- **Tamaño fijo:** Un número fijo de tokens por fragmento con solapamiento. Sencillo, pero puede cortar frases.
+- **Chunking semántico:** Divide donde cambia el tema, detectado comparando embeddings. Cuesta más cómputo al indexar.
+- Para empezar, 500-1000 tokens con un 10-20 % de solapamiento. Pruébalo con tus documentos. El divisor básico de LangChain cuenta caracteres, así que usa el constructor por tokens de abajo.
+- # pip install langchain-text-splitters tiktoken\n# Chunking recursivo, medido en tokens\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\n\nsplitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(\n  encoding_name="cl100k_base",\n  chunk_size=800,\n  chunk_overlap=160,  #
+- Cinco bases vectoriales para RAG local: Chroma (biblioteca o servidor), Qdrant, Milvus y Weaviate (autoalojadas o en la nube) y Pinecone (nube gestionada).
+- Pequeño; necesita prefijos
+- Más de 100 idiomas, licencia MIT
+- OpenAI text-embedding-3-large
+- El texto se envía a OpenAI
+- El texto se envía a Cohere
+- Fuentes: [ficha de nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5), [ficha de bge-m3](https://huggingface.co/BAAI/bge-m3), [guía de embeddings de OpenAI](https://developers.openai.com/api/docs/guides/embeddings), [Cohere Embed](https://docs.cohere.com/docs/cohere-embed)
+- ¿Por qué importa la ventana de contexto en RAG?
+- **Los fragmentos recuperados deben caber en la ventana de contexto del modelo.** 5-10 fragmentos de 500-1000 tokens ya son 2500-10 000 tokens, sin contar la pregunta ni la respuesta.
+- La [longitud de contexto por defecto de Ollama](https://docs.ollama.com/context-length) depende de la memoria de la GPU: 4k tokens por debajo de 24 GiB de VRAM, 32k de 24 a 48 GiB y 256k desde 48 GiB. Si las respuestas ignoran tus documentos, súbela o recupera menos fragmentos.
+- # Iniciar Ollama con una ventana de contexto mayor\nOLLAMA_CONTEXT_LENGTH=16384 ollama serve
+- **La calidad de la recuperación** determina en gran parte el éxito de RAG. Si faltan los fragmentos correctos, son más probables las respuestas erróneas o inventadas.
+- **Selección Top K:** Empieza recuperando k=5-10 fragmentos. Un k alto añade contexto y tiempo; uno bajo, menos ruido.
+- **Umbral de similitud:** Descarta coincidencias débiles. Las escalas de puntuación cambian según el modelo y la base, así que fija el corte con preguntas de prueba.
+- **Reranking:** Un cross-encoder como [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) reordena los fragmentos por relevancia.
+- **Búsqueda híbrida:** Combina embeddings con búsqueda por palabras clave (BM25). Ayuda con nombres, códigos y términos exactos.
+- **Expansión de consulta:** Añade sinónimos o reformula la pregunta para mejorar el recall.
+- **Filtros por metadatos:** Limita la búsqueda por archivo, fecha o departamento antes de ordenar.
+- **La calidad de RAG tiene dos partes: (1) la recuperación (¿llegaron los fragmentos relevantes?) y (2) la generación (¿respondió bien el modelo con ellos?).**
+- **Recuperación:** Escribe preguntas de prueba con documentos fuente conocidos. Mide la precisión (cuánto de lo recuperado es relevante) y el recall (cuánto de lo relevante se recuperó).
+- **Generación:** Puntúa las respuestas a mano (0-5) en exactitud y completitud y comprueba que cada afirmación esté en el texto recuperado.
+- Herramientas como [Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/) ofrecen métricas como context precision, context recall y faithfulness.
+- Crea un conjunto de 10-50 preguntas con respuestas esperadas y documentos fuente.
+- Mide primero el montaje actual.
+- Cambia un solo ajuste cada vez: tamaño de fragmento, modelo de embedding o k.
+- Vuelve a medir y conserva el cambio solo si mejoran las puntuaciones.
+- Tres montajes habituales y después las prácticas para mantenerlos:
+- **Personal:** Ollama + Chroma + nomic-embed-text en un solo equipo.
+- **Equipo:** Servidor de modelos compartido (vLLM o LM Studio) + Qdrant + bge-m3.
+- **Empresa:** vLLM + Milvus, con control de acceso para que cada usuario solo recupere documentos que puede leer.
+- **Caché:** Guarda los embeddings para no recalcular documentos sin cambios.
+- **Indexación incremental:** Añade, actualiza y borra fragmentos sin reconstruir todo el índice.
+- **Monitorización:** Sigue el tiempo de recuperación, las búsquedas vacías y los comentarios de usuarios.
+- **Respuesta de reserva:** Si ningún fragmento es relevante, responde «No tengo información sobre eso». Reduce el riesgo de respuestas inventadas.
+- **Versionado:** Registra qué versión del documento usó cada respuesta.
+- **Fragmentar mal los documentos.** Los fragmentos muy pequeños pierden contexto; los muy grandes añaden ruido. Prueba tamaños con tus archivos.
+- **No probar la recuperación.** Si el fragmento correcto nunca se recupera, ningún modelo puede responder con él.
+- **Ignorar el lenguaje del sector.** El texto legal, médico o técnico puede requerir otro modelo de embedding. Compara con tus propias preguntas.
+- **Cambiar el modelo de embedding sin reindexar.** Índice y consulta deben usar el mismo modelo.
+- **Olvidar las actualizaciones.** Vuelve a procesar los archivos cambiados y borra del índice los eliminados.
+- **Esperar que RAG sustituya al fine-tuning.** RAG aporta datos en la consulta; el fine-tuning cambia el comportamiento del modelo.
+- ¿Cuántos documentos admite el RAG local?
+- No hay una cifra fija. Depende del número de fragmentos, las dimensiones del vector, la RAM y el disco. Chroma sirve para empezar; pasa a un servidor Qdrant o Milvus cuando un solo proceso no baste.
+- Convertir la pregunta en embedding y buscar suele ser rápido; generar la respuesta ocupa casi todo el tiempo. Depende del modelo y del hardware, así que mídelo en tu equipo.
+- ¿Puede RAG gestionar cambios en los documentos?
+- Sí. Procesa los archivos nuevos o modificados, añádelos a la base y borra los fragmentos antiguos. No hace falta reentrenar el modelo.
+- ¿Es el RAG local más barato que las APIs en la nube?
+- No tiene cuota por consulta, pero pagas hardware y electricidad. Con poco uso, una API en la nube puede costar menos.
+- ¿Puedo usar embeddings en la nube con LLM locales?
+- Sí, pero entonces el texto de tus documentos se envía al proveedor. Usa el mismo modelo de embedding para indexar y consultar.
+- ¿En qué se diferencian RAG y fine-tuning?
+- RAG busca texto relevante al consultar y se lo pasa al modelo. El fine-tuning reentrena el modelo. Para datos que cambian, RAG es más fácil de actualizar.
+- ¿El RAG local necesita GPU?
+- No. Funciona con CPU, solo que más despacio. Una GPU acelera las respuestas y el procesamiento de colecciones grandes.
+- ¿Es privado el RAG local?
+- Si el modelo de embedding, la base y el LLM se ejecutan en tu equipo y las funciones remotas están desactivadas, tu texto no se envía a un proveedor de modelos. Eso por sí solo no te hace cumplir el RGPD o la HIPAA; los permisos, registros y copias siguen importando.
+- ¿Por qué mi RAG local pasa por alto información?
+- Las causas habituales son una ventana de contexto demasiado pequeña, fragmentos que separan texto relacionado y un modelo de embedding poco adecuado para tu idioma o sector.
+- ¿Hace falta programar para usar RAG local?
+- No. Open WebUI y AnythingLLM se encargan de indexar y recuperar. El código ayuda si necesitas un flujo propio o pruebas automáticas.
+- [Mejores herramientas de RAG local](/es/local-llms/best-local-rag-tools) — Bases vectoriales y frameworks.
+- [RAG local con tus PDF, paso a paso](/es/power-local-llm/local-rag-on-your-pdfs-step-by-step) — Móntalo paso a paso.
+- [Mejores modelos de embedding para RAG local](/es/power-local-llm/best-embedding-models-local-rag-2026) — Compara modelos para la recuperación.
+- [API compatible con OpenAI para LLM locales](/es/local-llms/local-llm-openai-compatible-api) — Publica tu RAG como API.
+- [Fine-tuning de LLM locales con LoRA](/es/local-llms/fine-tuning-local-llms-lora) — Combina fine-tuning y RAG.
+- [Guía de prompt engineering](/es/prompt-engineering) — Mejora tus prompts para RAG.
+- [Artículo de RAG (Lewis et al.)](https://arxiv.org/abs/2005.11401)
+- [Longitud de contexto en Ollama](https://docs.ollama.com/context-length)
+- [Embeddings en Ollama](https://docs.ollama.com/capabilities/embeddings)
+- [División por tokens en LangChain](https://docs.langchain.com/oss/python/integrations/splitters/split_by_token)
+- [Documentación de Chroma](https://docs.trychroma.com/docs/overview/introduction)
+- [Consultas híbridas en Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)
+- [Modos de despliegue de Milvus](https://milvus.io/docs/install-overview.md)
+- [Métricas de Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/)
+- يُتيح التوليد المعزَّز بالاسترجاع (RAG) لنموذج LLM المحلي الإجابة عن أسئلة حول مستنداتك الخاصة. ترفع ملفات PDF وملفات نصية، ويحوّلها النظام إلى embeddings، ويخزّنها في قاعدة بيانات متجهية، ويسترجع الأجزاء ذات الصلة عند الإجابة عن الأسئلة. لا يفرض RAG المحلي رسوم API لكل استعلام؛ أنت تدفع ثمن العتاد 
+- نماذج embedding محلية: nomic-embed-text (متجهات من 768 بُعدًا) أو bge-m3 (1024 بُعدًا، متعدد اللغات).
+- قاعدة البيانات المتجهية: Chroma بسيطة للبدء؛ أما Qdrant أو Milvus فتعمل كخوادم مستقلة للإعدادات المشتركة الأكبر.
+- لا يفرض RAG المحلي رسوم API لكل استعلام. تعتمد جودة الإجابة أساسًا على الاسترجاع ونافذة السياق.
+- بنية RAG محلية بمسارين: تقسم الفهرسة المستندات إلى أجزاء من 500-1000 رمز وتخزن embeddings في قاعدة بيانات متجهية، وعند الاستعلام تُسترجع أقرب 5-10 أجزاء ليولّد LLM المحلي إجابة مع مصادرها.
+- **Embedding:** تحويل كل جزء إلى متجه بنموذج محلي (768 بُعدًا مع nomic-embed-text و1024 مع bge-m3).
+- هل يمكن إعداد RAG محلي دون برمجة؟
+- **نعم.** توجد تطبيقات مكتبية ووِب تتولى التقسيم وembeddings والاسترجاع. ما عليك إلا إضافة الملفات وطرح الأسئلة.
+- **[Open WebUI](https://docs.openwebui.com/features/knowledge/):** ضع الملفات في قاعدة معرفة ثم اكتب # في المحادثة لإرفاقها. بحسب وضع استدعاء الدوال، قد يلزم النموذج استدعاء أداة لقراءتها.
+- **[AnythingLLM](https://docs.anythingllm.com/introduction):** تطبيق مكتبي مع [قاعدة LanceDB المتجهية المدمجة](https://docs.anythingllm.com/features/vector-databases). دون برمجة.
+- **Python:** استخدم LangChain أو LlamaIndex عند حاجتك إلى تقسيم أو مرشحات أو اختبارات خاصة بك. راجع [دليل ملفات PDF خطوة بخطوة](/ar/power-local-llm/local-rag-on-your-pdfs-step-by-step).
+- **تؤثر استراتيجية التقسيم في جودة الاسترجاع.** إذا توزعت المعلومات المترابطة على عدة أجزاء فقد يفوتها البحث.
+- **التقسيم التكراري (بداية جيدة):** قسّم حسب الفقرات أولًا، ثم حسب الأسطر والجمل إذا بقي الجزء كبيرًا.
+- **الحجم الثابت:** عدد محدد من الرموز لكل جزء مع تداخل. بسيط لكنه قد يقطع الجمل.
+- **التقسيم الدلالي:** القطع عند تغير الموضوع، ويُكتشف بمقارنة embeddings. يستهلك حوسبة أكبر عند الفهرسة.
+- نقطة البداية: 500-1000 رمز مع تداخل 10-20%. اختبرها على مستنداتك. المقسّم الأساسي في LangChain يعد المحارف، لذا استخدم المُنشئ القائم على الرموز أدناه.
+- # pip install langchain-text-splitters tiktoken\n# تقسيم تكراري يُقاس بالرموز\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\n\nsplitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(\n  encoding_name="cl100k_base",\n  chunk_size=800,\n  chunk_overlap=160,  # تداخل بنح
+- خمس قواعد بيانات متجهية لـ RAG المحلي: Chroma (مكتبة أو خادم) وQdrant وMilvus وWeaviate (استضافة ذاتية أو سحابة) وPinecone (سحابة مُدارة).
+- النماذج الأولية وRAG الصغير
+- صغير؛ يتطلب بادئات للمهام
+- أكثر من 100 لغة، رخصة MIT
+- OpenAI text-embedding-3-large
+- المصادر: [بطاقة nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)، [بطاقة bge-m3](https://huggingface.co/BAAI/bge-m3)، [دليل OpenAI للـ embeddings](https://developers.openai.com/api/docs/guides/embeddings)، [Cohere Embed](https://docs.cohere.com/docs/cohere-embed). تطلب ب
+- لماذا تهم نافذة السياق في RAG؟
+- **يجب أن تتسع نافذة سياق النموذج للأجزاء المسترجعة.** من 5 إلى 10 أجزاء بحجم 500-1000 رمز تعني 2500-10000 رمز قبل السؤال والإجابة.
+- [طول السياق الافتراضي في Ollama](https://docs.ollama.com/context-length) يعتمد على ذاكرة GPU: 4k رمز لأقل من 24 GiB من VRAM، و32k من 24 إلى 48 GiB، و256k من 48 GiB فأكثر. إذا تجاهلت الإجابات مستنداتك فارفع القيمة أو استرجع أجزاء أقل.
+- # تشغيل Ollama بنافذة سياق أكبر\nOLLAMA_CONTEXT_LENGTH=16384 ollama serve
+- **جودة الاسترجاع** تحدد إلى حد كبير نجاح RAG. إذا غابت الأجزاء الصحيحة زاد احتمال الإجابات الخاطئة أو المختلقة.
+- **اختيار Top K:** ابدأ باسترجاع k=5-10 أجزاء. القيمة الأعلى تضيف سياقًا ووقتًا، والأقل تقلل الضجيج.
+- **عتبة التشابه:** استبعد النتائج الضعيفة. تختلف مقاييس الدرجات بين النماذج والقواعد، فحدد العتبة بأسئلة اختبار.
+- **Reranking:** يعيد cross-encoder مثل [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) ترتيب الأجزاء حسب الصلة.
+- **البحث الهجين:** ادمج بحث embeddings مع البحث بالكلمات المفتاحية (BM25). يفيد مع الأسماء والرموز والمصطلحات الدقيقة.
+- **توسيع الاستعلام:** أضف مرادفات أو أعد صياغة السؤال لتحسين الاستدعاء (recall).
+- **مرشحات البيانات الوصفية:** احصر البحث بالملف أو التاريخ أو القسم قبل الترتيب.
+- **لجودة RAG جانبان: (1) الاسترجاع (هل وصلت الأجزاء ذات الصلة؟) و(2) التوليد (هل أجاب النموذج جيدًا اعتمادًا عليها؟).**
+- **الاسترجاع:** اكتب أسئلة اختبار لمستندات مصدر معروفة. قِس الدقة (نسبة الصلة في المسترجع) والاستدعاء (نسبة ما استُرجع من ذي الصلة).
+- **التوليد:** قيّم الإجابات يدويًا (0-5) من حيث الصحة والاكتمال، وتحقق من ورود كل ادعاء في النص المسترجع.
+- توفر أدوات مثل [Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/) مقاييس منها context precision وcontext recall وfaithfulness.
+- أنشئ مجموعة من 10-50 سؤالًا مع الإجابات المتوقعة والمستندات المصدر.
+- قِس الإعداد الحالي أولًا.
+- غيّر إعدادًا واحدًا في كل مرة: حجم الجزء أو نموذج embedding أو k.
+- أعد القياس واحتفظ بالتغيير فقط إذا تحسنت الدرجات.
+- ثلاثة إعدادات شائعة، تليها ممارسات لتشغيلها:
+- **شخصي:** Ollama + Chroma + nomic-embed-text على حاسوب واحد.
+- **فريق:** خادم نماذج مشترك (vLLM أو LM Studio) + Qdrant + bge-m3.
+- **شركة:** vLLM + Milvus مع ضبط الصلاحيات حتى لا يسترجع المستخدم إلا ما يحق له قراءته.
+- **التخزين المؤقت:** احفظ embeddings كي لا تُعاد معالجة المستندات غير المتغيرة.
+- **الفهرسة التزايدية:** أضف الأجزاء وحدّثها واحذفها دون إعادة بناء الفهرس كله.
+- **المراقبة:** تتبّع زمن الاسترجاع والنتائج الفارغة وملاحظات المستخدمين.
+- **الإجابة الاحتياطية:** إذا لم يوجد جزء ذو صلة فأجب "ليست لدي معلومات عن ذلك". هذا يقلل خطر الإجابات المختلقة.
+- **إدارة الإصدارات:** سجّل إصدار المستند المستخدم في كل إجابة.
+- **تقسيم المستندات بشكل سيئ.** الأجزاء الصغيرة جدًا تفقد السياق، والكبيرة جدًا تضيف ضجيجًا. اختبر الأحجام على ملفاتك.
+- **عدم اختبار الاسترجاع.** إذا لم يُسترجع الجزء الصحيح فلن يستطيع أي نموذج الإجابة منه.
+- **تجاهل لغة التخصص.** قد تحتاج النصوص القانونية أو الطبية أو التقنية إلى نموذج embedding آخر. قارن بأسئلتك.
+- **تغيير نموذج embedding دون إعادة الفهرسة.** يجب أن يستخدم الفهرس والاستعلام النموذج نفسه.
+- **نسيان التحديثات.** أعد معالجة الملفات المعدلة واحذف المزالة من الفهرس.
+- **توقع أن يحل RAG محل fine-tuning.** يوفر RAG الحقائق وقت الاستعلام، بينما يغير fine-tuning سلوك النموذج.
+- أسئلة شائعة حول RAG المحلي
+- كم مستندًا يستطيع RAG المحلي معالجته؟
+- لا يوجد رقم ثابت. يعتمد ذلك على عدد الأجزاء وأبعاد المتجهات والذاكرة والقرص. تكفي Chroma للبداية؛ وانتقل إلى خادم Qdrant أو Milvus حين لا تكفي عملية واحدة.
+- ما زمن الاستجابة المتوقع؟
+- تحويل السؤال إلى embedding والبحث في الفهرس سريع عادةً، ويستغرق توليد الإجابة معظم الوقت. يعتمد ذلك على النموذج والعتاد، فقِسه على جهازك.
+- هل يتعامل RAG مع تحديثات المستندات؟
+- نعم. عالج الملفات الجديدة أو المعدلة وأضفها إلى القاعدة واحذف الأجزاء القديمة. لا حاجة لإعادة تدريب النموذج.
+- لا رسوم لكل استعلام، لكنك تدفع ثمن العتاد والكهرباء. عند الاستخدام القليل قد تكون API السحابية أقل تكلفة.
+- هل يمكنني استخدام embeddings سحابية مع LLM محلي؟
+- نعم، لكن نص مستنداتك يُرسل حينها إلى المزود. استخدم نموذج embedding نفسه للفهرسة والاستعلام.
+- ما الفرق بين RAG وfine-tuning؟
+- يبحث RAG عن النص المناسب وقت الاستعلام ويمرره إلى النموذج، أما fine-tuning فيعيد تدريب النموذج. تحديث الحقائق المتغيرة أسهل مع RAG.
+- هل يحتاج RAG المحلي إلى GPU؟
+- لا. يعمل على CPU لكن أبطأ. تسرّع GPU توليد الإجابات ومعالجة المجموعات الكبيرة.
+- إذا عمل نموذج embedding والقاعدة وLLM كلها على جهازك وأُوقفت الميزات البعيدة، فلا يُرسل نصك إلى مزود نماذج. هذا وحده لا يجعلك متوافقًا مع GDPR أو HIPAA؛ فالصلاحيات والسجلات والنسخ الاحتياطية تبقى مهمة.
+- لماذا يفوّت RAG المحلي بعض المعلومات؟
+- الأسباب الشائعة: نافذة سياق صغيرة، وأجزاء تفصل نصًا مترابطًا، ونموذج embedding لا يناسب لغتك أو تخصصك.
+- هل أحتاج إلى كتابة كود لـ RAG المحلي؟
+- لا. يتولى Open WebUI وAnythingLLM الفهرسة والاسترجاع. يفيد الكود عندما تحتاج إلى مسار خاص أو اختبارات آلية.
+- [أفضل أدوات RAG المحلي](/ar/local-llms/best-local-rag-tools) — قواعد متجهية وأطر عمل.
+- [RAG محلي على ملفات PDF خطوة بخطوة](/ar/power-local-llm/local-rag-on-your-pdfs-step-by-step) — ابنِه خطوة بخطوة.
+- [أفضل نماذج embedding لـ RAG المحلي](/ar/power-local-llm/best-embedding-models-local-rag-2026) — قارن نماذج الاسترجاع.
+- [واجهة متوافقة مع OpenAI للنماذج المحلية](/ar/local-llms/local-llm-openai-compatible-api) — اعرض RAG كواجهة API.
+- [ضبط نماذج LLM المحلية بـ LoRA](/ar/local-llms/fine-tuning-local-llms-lora) — ادمج fine-tuning مع RAG.
+- [دليل هندسة المطالبات](/ar/prompt-engineering) — حسّن مطالباتك لـ RAG.
+- [ورقة RAG (Lewis et al.)](https://arxiv.org/abs/2005.11401)
+- [طول السياق في Ollama](https://docs.ollama.com/context-length)
+- [Embeddings في Ollama](https://docs.ollama.com/capabilities/embeddings)
+- [التقسيم بالرموز في LangChain](https://docs.langchain.com/oss/python/integrations/splitters/split_by_token)
+- [توثيق Chroma](https://docs.trychroma.com/docs/overview/introduction)
+- [الاستعلامات الهجينة في Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)
+- [أنماط نشر Milvus](https://milvus.io/docs/install-overview.md)
+- [مقاييس Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/)
+- A Geração Aumentada por Recuperação (RAG) permite que seu LLM local responda perguntas sobre seus próprios documentos. Você faz upload de PDFs e arquivos de texto, o sistema os converte em embeddings, armazena em um banco de dados vetorial e recupera os fragmentos relevantes ao responder perguntas. 
+- Modelos de embedding locais: nomic-embed-text (vetores de 768 dimensões) ou bge-m3 (1024 dimensões, multilíngue).
+- Banco vetorial: o Chroma é simples para começar; Qdrant ou Milvus rodam como servidores separados para ambientes compartilhados maiores.
+- O RAG local não tem taxa de API por consulta. A qualidade depende principalmente da recuperação e da janela de contexto.
+- Arquitetura de RAG local em dois fluxos: a indexação divide os documentos em fragmentos de 500-1000 tokens e grava os embeddings em um banco vetorial; na consulta, os 5-10 fragmentos mais próximos são recuperados para o LLM local responder citando as fontes.
+- **Embedding:** Converter cada fragmento em um vetor com um modelo local (768 dimensões no nomic-embed-text, 1024 no bge-m3).
+- Dá para montar RAG local sem programar?
+- **Sim.** Há aplicativos de desktop e web que já incluem chunking, embeddings e recuperação. Você só adiciona arquivos e faz perguntas.
+- **[Open WebUI](https://docs.openwebui.com/features/knowledge/):** Coloque os arquivos em uma base de conhecimento e digite # no chat para anexá-la. Dependendo do modo de chamada de funções, o modelo precisa acionar uma ferramenta para lê-la.
+- **[AnythingLLM](https://docs.anythingllm.com/introduction):** Aplicativo de desktop com [banco vetorial LanceDB embutido](https://docs.anythingllm.com/features/vector-databases). Sem código.
+- **Python:** Use LangChain ou LlamaIndex quando precisar de chunking, filtros ou testes próprios. Veja o [guia passo a passo com PDFs](/pt/power-local-llm/local-rag-on-your-pdfs-step-by-step).
+- **A estratégia de chunking influencia a recuperação.** Se informações relacionadas ficam em fragmentos diferentes, a busca pode perdê-las.
+- **Chunking recursivo (bom ponto de partida):** Divida primeiro por parágrafos e depois por linhas e frases se o trecho ainda for grande.
+- **Tamanho fixo:** Número fixo de tokens por fragmento com sobreposição. Simples, mas pode cortar frases.
+- **Chunking semântico:** Divida onde o assunto muda, identificado pela comparação de embeddings. Exige mais processamento na indexação.
+- Para começar, 500-1000 tokens com 10-20% de sobreposição. Teste com seus documentos. O divisor básico do LangChain conta caracteres, então use o construtor por tokens abaixo.
+- # pip install langchain-text-splitters tiktoken\n# Chunking recursivo, medido em tokens\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\n\nsplitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(\n  encoding_name="cl100k_base",\n  chunk_size=800,\n  chunk_overlap=160,  #
+- Cinco bancos vetoriais para RAG local: Chroma (biblioteca ou servidor), Qdrant, Milvus e Weaviate (auto-hospedados ou na nuvem) e Pinecone (nuvem gerenciada).
+- Lite, servidor ou cluster
+- Mais de 100 idiomas, licença MIT
+- OpenAI text-embedding-3-large
+- Fontes: [ficha do nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5), [ficha do bge-m3](https://huggingface.co/BAAI/bge-m3), [guia de embeddings da OpenAI](https://developers.openai.com/api/docs/guides/embeddings), [Cohere Embed](https://docs.cohere.com/docs/cohere-embed).
+- Por que a janela de contexto importa no RAG?
+- **Os fragmentos recuperados precisam caber na janela de contexto do modelo.** De 5 a 10 fragmentos de 500-1000 tokens já somam 2.500-10.000 tokens, sem a pergunta e a resposta.
+- O [tamanho padrão de contexto do Ollama](https://docs.ollama.com/context-length) depende da memória da GPU: 4k tokens abaixo de 24 GiB de VRAM, 32k de 24 a 48 GiB e 256k a partir de 48 GiB. Se as respostas ignoram seus documentos, aumente o valor ou recupere menos fragmentos.
+- # Iniciar o Ollama com uma janela de contexto maior\nOLLAMA_CONTEXT_LENGTH=16384 ollama serve
+- **A qualidade da recuperação** define em grande parte o sucesso do RAG. Sem os fragmentos certos, respostas erradas ou inventadas ficam mais prováveis.
+- **Seleção Top K:** Comece recuperando k=5-10 fragmentos. Um k alto traz mais contexto e tempo; um k baixo, menos ruído.
+- **Limite de similaridade:** Descarte resultados fracos. As escalas de pontuação variam entre modelos e bancos; defina o corte com perguntas de teste.
+- **Reranking:** Um cross-encoder como o [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) reordena os fragmentos por relevância.
+- **Busca híbrida:** Combine embeddings com busca por palavras-chave (BM25). Ajuda com nomes, códigos e termos exatos.
+- **Expansão de consulta:** Acrescente sinônimos ou reformule a pergunta para melhorar o recall.
+- **Filtros por metadados:** Restrinja a busca por arquivo, data ou setor antes de ordenar.
+- **A qualidade do RAG tem duas partes: (1) recuperação (vieram os fragmentos relevantes?) e (2) geração (o modelo respondeu bem com eles?).**
+- **Recuperação:** Escreva perguntas de teste com documentos de origem conhecidos. Meça a precisão (quanto do recuperado é relevante) e o recall (quanto do relevante foi recuperado).
+- **Geração:** Pontue as respostas manualmente (0-5) em exatidão e completude e confira se cada afirmação está no texto recuperado.
+- Ferramentas como o [Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/) oferecem métricas como context precision, context recall e faithfulness.
+- Monte um conjunto de 10-50 perguntas com respostas esperadas e documentos de origem.
+- Meça primeiro a configuração atual.
+- Mude um ajuste por vez: tamanho do fragmento, modelo de embedding ou k.
+- Meça de novo e mantenha a mudança só se as notas melhorarem.
+- Três configurações comuns, seguidas de práticas para mantê-las:
+- **Pessoal:** Ollama + Chroma + nomic-embed-text em um computador.
+- **Equipe:** Servidor de modelos compartilhado (vLLM ou LM Studio) + Qdrant + bge-m3.
+- **Empresa:** vLLM + Milvus, com controle de acesso para que cada usuário só recupere documentos que pode ler.
+- **Cache:** Guarde os embeddings para não recalcular documentos sem alterações.
+- **Indexação incremental:** Adicione, atualize e apague fragmentos sem refazer o índice inteiro.
+- **Monitoramento:** Acompanhe o tempo de recuperação, buscas vazias e o retorno dos usuários.
+- **Resposta de reserva:** Se nenhum fragmento for relevante, responda "Não tenho informação sobre isso". Isso reduz o risco de respostas inventadas.
+- **Versionamento:** Registre qual versão do documento cada resposta usou.
+- **Dividir mal os documentos.** Fragmentos muito pequenos perdem contexto; muito grandes trazem ruído. Teste tamanhos com seus arquivos.
+- **Não testar a recuperação.** Se o fragmento certo nunca é recuperado, nenhum modelo consegue usá-lo.
+- **Ignorar a linguagem da área.** Textos jurídicos, médicos ou técnicos podem exigir outro modelo de embedding. Compare com suas perguntas.
+- **Trocar o modelo de embedding sem reindexar.** Índice e consulta precisam usar o mesmo modelo.
+- **Esquecer atualizações.** Reprocesse arquivos alterados e apague do índice os removidos.
+- **Esperar que o RAG substitua o fine-tuning.** O RAG fornece fatos na consulta; o fine-tuning muda o comportamento do modelo.
+- Quantos documentos o RAG local suporta?
+- Não há um número fixo. Depende da quantidade de fragmentos, das dimensões do vetor, da RAM e do disco. O Chroma serve para começar; passe para um servidor Qdrant ou Milvus quando um único processo não bastar.
+- Gerar o embedding da pergunta e buscar no índice costuma ser rápido; gerar a resposta toma quase todo o tempo. Depende do modelo e do hardware, então meça no seu computador.
+- O RAG lida com atualizações de documentos?
+- Sim. Processe arquivos novos ou alterados, adicione-os ao banco e apague os fragmentos antigos. Não é preciso treinar o modelo de novo.
+- O RAG local é mais barato que APIs na nuvem?
+- Não há taxa por consulta, mas há custo de hardware e energia. Com pouco uso, uma API na nuvem pode sair mais barata.
+- Sim, mas o texto dos seus documentos passa a ser enviado ao provedor. Use o mesmo modelo de embedding para indexar e consultar.
+- Qual a diferença entre RAG e fine-tuning?
+- O RAG busca texto relevante na consulta e o entrega ao modelo. O fine-tuning retreina o modelo. Para fatos que mudam, o RAG é mais fácil de atualizar.
+- RAG local precisa de placa de vídeo?
+- Não. Roda em CPU, só que mais devagar. Uma GPU acelera as respostas e o processamento de acervos grandes.
+- Se o modelo de embedding, o banco e o LLM rodam no seu computador e os recursos remotos estão desligados, seu texto não é enviado a um provedor de modelos. Isso sozinho não garante conformidade com a LGPD ou a HIPAA; permissões, logs e backups continuam importando.
+- Por que meu RAG local deixa informações de fora?
+- Causas comuns são janela de contexto pequena demais, fragmentos que separam textos relacionados e um modelo de embedding inadequado ao idioma ou à área.
+- Preciso programar para usar RAG local?
+- Não. Open WebUI e AnythingLLM cuidam da indexação e da recuperação. Código ajuda quando você precisa de um fluxo próprio ou de testes automáticos.
+- [Melhores ferramentas de RAG local](/pt/local-llms/best-local-rag-tools) — Bancos vetoriais e frameworks.
+- [RAG local nos seus PDFs, passo a passo](/pt/power-local-llm/local-rag-on-your-pdfs-step-by-step) — Monte passo a passo.
+- [Melhores modelos de embedding para RAG local](/pt/power-local-llm/best-embedding-models-local-rag-2026) — Compare modelos para recuperação.
+- [API compatível com OpenAI para LLMs locais](/pt/local-llms/local-llm-openai-compatible-api) — Exponha seu RAG como API.
+- [Fine-tuning de LLMs locais com LoRA](/pt/local-llms/fine-tuning-local-llms-lora) — Combine fine-tuning e RAG.
+- [Guia de prompt engineering](/pt/prompt-engineering) — Melhore seus prompts para RAG.
+- [Artigo sobre RAG (Lewis et al.)](https://arxiv.org/abs/2005.11401)
+- [Tamanho de contexto no Ollama](https://docs.ollama.com/context-length)
+- [Embeddings no Ollama](https://docs.ollama.com/capabilities/embeddings)
+- [Divisão por tokens no LangChain](https://docs.langchain.com/oss/python/integrations/splitters/split_by_token)
+- [Documentação do Chroma](https://docs.trychroma.com/docs/overview/introduction)
+- [Consultas híbridas no Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)
+- [Modos de implantação do Milvus](https://milvus.io/docs/install-overview.md)
+- [Métricas do Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/)
+- Retrieval-Augmented Generation (RAG) lässt Ihr lokales LLM Fragen zu Ihren eigenen Dokumenten beantworten. Sie laden PDFs und Textdateien hoch, das System konvertiert sie in Embeddings, speichert sie in einer Vektordatenbank und ruft relevante Chunks bei der Beantwortung von Fragen ab. Lokales RAG h
+- Lokale Embedding-Modelle: nomic-embed-text (768-dimensionale Vektoren) oder bge-m3 (1024 Dimensionen, mehrsprachig).
+- Vektor-DB: Chroma ist einfach für den Einstieg; Qdrant oder Milvus laufen als eigene Server für größere, geteilte Setups.
+- Lokales RAG hat keine API-Gebühr pro Anfrage. Die Antwortqualität hängt vor allem vom Abruf und vom Kontextfenster ab.
+- Lokale RAG-Architektur in zwei Pipelines: Die Indexierung zerlegt Dokumente in Chunks mit 500-1000 Token und speichert deren Embeddings in einer Vektordatenbank; bei der Abfrage werden die 5-10 ähnlichsten Chunks abgerufen, aus denen das lokale LLM eine Antwort mit Quellen erzeugt.
+- **Embedding:** Jeden Chunk mit einem lokalen Embedding-Modell in einen Vektor umwandeln (768 Dimensionen bei nomic-embed-text, 1024 bei bge-m3).
+- Geht lokales RAG auch ohne Code?
+- **Ja.** Desktop- und Web-Apps bringen Chunking, Embeddings und Abruf mit. Sie fügen nur Dateien hinzu und stellen Fragen.
+- **[Open WebUI](https://docs.openwebui.com/features/knowledge/):** Dateien in eine Wissensdatenbank legen und sie im Chat mit # anhängen. Je nach Function-Calling-Modus muss das Modell dafür ein Wissens-Tool aufrufen.
+- **[AnythingLLM](https://docs.anythingllm.com/introduction):** Desktop-App mit eingebauter [LanceDB-Vektordatenbank](https://docs.anythingllm.com/features/vector-databases). Kein Code nötig.
+- **Python:** LangChain oder LlamaIndex, wenn Sie eigenes Chunking, Filter oder Tests brauchen. Siehe die [PDF-Anleitung Schritt für Schritt](/de/power-local-llm/local-rag-on-your-pdfs-step-by-step).
+- **Die Chunk-Strategie prägt die Abrufqualität.** Sind zusammengehörige Informationen auf mehrere Chunks verteilt, kann der Abruf sie verfehlen.
+- **Rekursives Chunking (guter Standard):** Zuerst nach Absätzen teilen, dann nach Zeilen und Sätzen, wenn ein Stück noch zu groß ist.
+- **Feste Größe:** Eine feste Token-Zahl pro Chunk mit Überlappung. Einfach, kann aber Sätze trennen.
+- **Semantisches Chunking:** Dort teilen, wo das Thema wechselt, erkannt durch den Vergleich von Embeddings. Kostet mehr Rechenzeit beim Indexieren.
+- Ein Startwert sind 500-1000 Token mit 10-20 % Überlappung. Testen Sie ihn mit Ihren Dokumenten. Der einfache Splitter von LangChain zählt Zeichen; nutzen Sie deshalb den tokenbasierten Konstruktor unten.
+- # pip install langchain-text-splitters tiktoken\n# Rekursives Chunking, gemessen in Token\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\n\nsplitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(\n  encoding_name="cl100k_base",\n  chunk_size=800,\n  chunk_overlap=160, 
+- Fünf Vektordatenbanken für lokales RAG: Chroma (Bibliothek oder Server), Qdrant, Milvus und Weaviate (selbst gehostet oder Cloud) und Pinecone (verwaltete Cloud).
+- Eigener Rechner oder Cloud
+- Eigener Server oder Cloud
+- Lite, Server oder Cluster
+- Eigener Server oder Cloud
+- Klein; braucht Aufgaben-Präfixe
+- Über 100 Sprachen, MIT-Lizenz
+- OpenAI text-embedding-3-large
+- Quellen: [Modellkarte nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5), [Modellkarte bge-m3](https://huggingface.co/BAAI/bge-m3), [OpenAI-Leitfaden zu Embeddings](https://developers.openai.com/api/docs/guides/embeddings), [Cohere Embed](https://docs.cohere.com/docs/coher
+- Warum ist das Kontextfenster für RAG wichtig?
+- **Die abgerufenen Chunks müssen in das Kontextfenster des Modells passen.** 5-10 Chunks mit 500-1000 Token sind schon 2.500-10.000 Token, ohne Frage und Antwort.
+- Die [Standard-Kontextlänge von Ollama](https://docs.ollama.com/context-length) hängt vom Grafikspeicher ab: 4k Token unter 24 GiB VRAM, 32k von 24 bis 48 GiB, 256k ab 48 GiB. Ignorieren Antworten Ihre Dokumente, erhöhen Sie den Wert oder rufen Sie weniger Chunks ab.
+- # Ollama mit größerem Kontextfenster starten\nOLLAMA_CONTEXT_LENGTH=16384 ollama serve
+- **Die Abrufqualität** bestimmt den RAG-Erfolg maßgeblich. Fehlen die richtigen Chunks, werden falsche oder erfundene Antworten wahrscheinlicher.
+- **Top-K-Auswahl:** Zum Start k=5-10 Chunks abrufen. Ein höheres k bringt mehr Kontext und kostet Zeit, ein niedrigeres weniger Rauschen.
+- **Ähnlichkeitsschwelle:** Schwache Treffer ausfiltern. Die Wertebereiche unterscheiden sich je nach Modell und Datenbank; wählen Sie die Grenze anhand von Testfragen.
+- **Reranking:** Ein Cross-Encoder wie [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) ordnet die Treffer nach Relevanz neu.
+- **Hybrid-Suche:** Embedding-Suche mit Stichwortsuche (BM25) kombinieren. Das hilft bei Namen, Codes und exakten Begriffen.
+- **Query-Erweiterung:** Synonyme ergänzen oder die Frage umformulieren, um den Recall zu verbessern.
+- **Metadatenfilter:** Die Suche vor dem Ranking nach Datei, Datum oder Abteilung eingrenzen.
+- **RAG-Qualität hat zwei Teile: (1) den Abruf (kamen die relevanten Chunks?) und (2) die Generierung (hat das Modell daraus gut geantwortet?).**
+- **Abruf:** Testfragen mit bekannten Quelldokumenten schreiben. Präzision (wie viel vom Abgerufenen relevant ist) und Recall (wie viel vom Relevanten abgerufen wurde) messen.
+- **Generierung:** Antworten von Hand bewerten (0-5) nach Richtigkeit und Vollständigkeit und prüfen, ob jede Aussage im abgerufenen Text steht.
+- Tools wie [Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/) bieten Metriken wie Context Precision, Context Recall und Faithfulness.
+- Einen Testsatz mit 10-50 Fragen, erwarteten Antworten und Quelldokumenten erstellen.
+- Zuerst das aktuelle Setup messen.
+- Immer nur eine Einstellung ändern: Chunk-Größe, Embedding-Modell oder k.
+- Erneut messen und die Änderung nur behalten, wenn die Werte besser werden.
+- Drei übliche Setups, dazu Regeln für den Betrieb:
+- **Einzelperson:** Ollama + Chroma + nomic-embed-text auf einem Rechner.
+- **Team:** Gemeinsamer Modellserver (vLLM oder LM Studio) + Qdrant + bge-m3.
+- **Unternehmen:** vLLM + Milvus, mit Zugriffskontrolle, damit Nutzer nur Dokumente abrufen, die sie lesen dürfen.
+- **Caching:** Embeddings speichern, damit unveränderte Dokumente nicht neu eingebettet werden.
+- **Inkrementelle Indexierung:** Chunks hinzufügen, ändern und löschen, ohne den ganzen Index neu zu bauen.
+- **Überwachung:** Abrufzeit, leere Ergebnisse und Nutzerfeedback verfolgen.
+- **Fallback:** Ist kein Chunk relevant, mit „Dazu habe ich keine Informationen“ antworten. Das senkt das Risiko erfundener Antworten.
+- **Versionierung:** Festhalten, welche Dokumentversion jede Antwort genutzt hat.
+- **Dokumente schlecht chunken.** Sehr kleine Chunks verlieren Kontext, sehr große bringen Rauschen. Größen mit eigenen Dateien testen.
+- **Den Abruf nicht testen.** Wird der richtige Chunk nie abgerufen, kann kein Modell daraus antworten.
+- **Fachsprache ignorieren.** Juristische, medizinische oder technische Texte brauchen eventuell ein anderes Embedding-Modell. Kandidaten mit eigenen Fragen vergleichen.
+- **Das Embedding-Modell wechseln, ohne neu zu indexieren.** Index und Abfrage müssen dasselbe Modell nutzen.
+- **Aktualisierungen vergessen.** Geänderte Dateien neu einbetten, entfernte Dateien aus dem Index löschen.
+- **Erwarten, dass RAG Fine-Tuning ersetzt.** RAG liefert Fakten zur Abfragezeit; Fine-Tuning ändert das Verhalten des Modells.
+- Wie viele Dokumente kann lokales RAG verarbeiten?
+- Eine feste Zahl gibt es nicht. Sie hängt von Chunk-Zahl, Vektordimensionen, RAM und Speicherplatz ab. Chroma reicht zum Einstieg; wechseln Sie auf einen Qdrant- oder Milvus-Server, wenn ein Prozess nicht mehr genügt.
+- Die Frage einzubetten und den Index zu durchsuchen geht meist schnell; die Antwortgenerierung braucht die meiste Zeit. Das hängt von Modellgröße und Hardware ab, also messen Sie auf Ihrem Rechner.
+- Kann RAG mit Dokumentänderungen umgehen?
+- Ja. Neue oder geänderte Dateien einbetten, in die Datenbank schreiben und veraltete Chunks löschen. Ein Neutraining des Modells ist nicht nötig.
+- Ist lokales RAG günstiger als Cloud-APIs?
+- Es gibt keine API-Gebühr pro Anfrage, aber Hardware und Strom kosten. Bei wenig Nutzung kann eine Cloud-API günstiger sein.
+- Kann ich Cloud-Embeddings mit lokalen LLMs nutzen?
+- Ja, dann geht Ihr Dokumenttext aber an den Embedding-Anbieter. Nutzen Sie für Index und Abfrage dasselbe Embedding-Modell.
+- Was ist der Unterschied zwischen RAG und Fine-Tuning?
+- RAG sucht bei der Abfrage passenden Text und gibt ihn dem Modell. Fine-Tuning trainiert das Modell nach. Für veränderliche Fakten ist RAG leichter zu aktualisieren.
+- Braucht lokales RAG eine GPU?
+- Nein. Es läuft auch auf der CPU, nur langsamer. Eine GPU beschleunigt die Antworten und das Einbetten großer Bestände.
+- Laufen Embedding-Modell, Datenbank und LLM auf Ihrem Rechner und sind Fernfunktionen aus, geht Ihr Text nicht an einen Modellanbieter. Das allein macht Sie nicht DSGVO- oder HIPAA-konform; Zugriffsrechte, Protokolle und Backups zählen weiterhin.
+- Warum übersieht mein lokales RAG Informationen?
+- Häufige Ursachen sind ein zu kleines Kontextfenster, Chunks, die Zusammengehöriges trennen, und ein Embedding-Modell, das nicht zu Sprache oder Fachgebiet passt.
+- Muss ich für lokales RAG programmieren?
+- Nein. Open WebUI und AnythingLLM übernehmen Indexierung und Abruf. Code hilft, wenn Sie eine eigene Pipeline oder automatisierte Tests brauchen.
+- [Lokales RAG auf Ihren PDFs, Schritt für Schritt](/de/power-local-llm/local-rag-on-your-pdfs-step-by-step) — Schritt für Schritt aufbauen.
+- [Beste Embedding-Modelle für lokales RAG](/de/power-local-llm/best-embedding-models-local-rag-2026) — Modelle für den Abruf vergleichen.
+- [OpenAI-kompatible API für lokale LLMs](/de/local-llms/local-llm-openai-compatible-api) — RAG als API bereitstellen.
+- [Lokale LLMs mit LoRA feintunen](/de/local-llms/fine-tuning-local-llms-lora) — Fine-Tuning mit RAG kombinieren.
+- [Leitfaden Prompt Engineering](/de/prompt-engineering) — Prompts für RAG verbessern.
+- [RAG-Paper (Lewis et al.)](https://arxiv.org/abs/2005.11401)
+- [Kontextlänge in Ollama](https://docs.ollama.com/context-length)
+- [Embeddings in Ollama](https://docs.ollama.com/capabilities/embeddings)
+- [Token-Splitting in LangChain](https://docs.langchain.com/oss/python/integrations/splitters/split_by_token)
+- [Chroma-Dokumentation](https://docs.trychroma.com/docs/overview/introduction)
+- [Hybride Abfragen in Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)
+- [Milvus-Betriebsarten](https://milvus.io/docs/install-overview.md)
+- [Ragas-Metriken](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/)
+- La génération augmentée par récupération (RAG) permet à votre LLM local de répondre aux questions sur vos propres documents. Vous téléchargez des fichiers PDF et texte, le système les convertit en embeddings, les stocke dans une base de données vectorielle et récupère les chunks pertinents lors de l
+- Modèles d\'embedding locaux : nomic-embed-text (vecteurs de 768 dimensions) ou bge-m3 (1024 dimensions, multilingue).
+- Base vectorielle : Chroma est simple pour débuter ; Qdrant ou Milvus tournent comme serveurs séparés pour des usages partagés plus importants.
+- Le RAG local n\'a pas de frais d\'API par requête. La qualité dépend surtout de la recherche et de la fenêtre de contexte.
+- Architecture RAG locale en deux chaînes : l\'indexation découpe les documents en chunks de 500-1000 tokens et stocke leurs embeddings dans une base vectorielle ; à la requête, les 5-10 chunks les plus proches sont récupérés pour que le LLM local réponde en citant ses sources.
+- **Embedding :** convertir chaque chunk en vecteur avec un modèle local (768 dimensions avec nomic-embed-text, 1024 avec bge-m3).
+- Peut-on faire du RAG local sans code ?
+- **Oui.** Des applications de bureau et web intègrent le découpage, les embeddings et la recherche. Vous ajoutez des fichiers et posez vos questions.
+- **[Open WebUI](https://docs.openwebui.com/features/knowledge/) :** placez les fichiers dans une base de connaissances, puis tapez # dans le chat pour la joindre. Selon le mode d\'appel de fonctions, le modèle doit appeler un outil pour la lire.
+- **[AnythingLLM](https://docs.anythingllm.com/introduction) :** application de bureau avec [base vectorielle LanceDB intégrée](https://docs.anythingllm.com/features/vector-databases). Aucun code.
+- **Python :** utilisez LangChain ou LlamaIndex pour un découpage, des filtres ou des tests sur mesure. Voir le [guide PDF pas à pas](/fr/power-local-llm/local-rag-on-your-pdfs-step-by-step).
+- **La stratégie de découpage influence la recherche.** Si des informations liées sont réparties entre plusieurs chunks, la recherche peut les manquer.
+- **Découpage récursif (bon point de départ) :** d\'abord par paragraphes, puis par lignes et phrases si un morceau reste trop grand.
+- **Taille fixe :** un nombre de tokens par chunk avec chevauchement. Simple, mais peut couper des phrases.
+- **Découpage sémantique :** couper là où le sujet change, repéré en comparant des embeddings. Plus coûteux à l\'indexation.
+- Point de départ : 500-1000 tokens avec 10-20 % de chevauchement, à tester sur vos documents. Le découpeur de base de LangChain compte les caractères ; utilisez le constructeur par tokens ci-dessous.
+- # pip install langchain-text-splitters tiktoken\n# Découpage récursif, mesuré en tokens\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\n\nsplitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(\n  encoding_name="cl100k_base",\n  chunk_size=800,\n  chunk_overlap=160,  #
+- Cinq bases vectorielles pour le RAG local : Chroma (bibliothèque ou serveur), Qdrant, Milvus et Weaviate (auto-hébergées ou cloud) et Pinecone (cloud géré).
+- Plus de 100 langues, licence MIT
+- OpenAI text-embedding-3-large
+- Sources : [fiche nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5), [fiche bge-m3](https://huggingface.co/BAAI/bge-m3), [guide embeddings d\'OpenAI](https://developers.openai.com/api/docs/guides/embeddings), [Cohere Embed](https://docs.cohere.com/docs/cohere-embed). La fi
+- Pourquoi la fenêtre de contexte compte-t-elle en RAG ?
+- **Les chunks récupérés doivent tenir dans la fenêtre de contexte du modèle.** 5-10 chunks de 500-1000 tokens font déjà 2 500 à 10 000 tokens, sans la question ni la réponse.
+- La [longueur de contexte par défaut d\'Ollama](https://docs.ollama.com/context-length) dépend de la mémoire GPU : 4k tokens sous 24 Gio de VRAM, 32k de 24 à 48 Gio, 256k à partir de 48 Gio. Si les réponses ignorent vos documents, augmentez-la ou récupérez moins de chunks.
+- # Lancer Ollama avec une fenêtre de contexte plus grande\nOLLAMA_CONTEXT_LENGTH=16384 ollama serve
+- **La qualité de la recherche** détermine en grande partie la réussite d\'un RAG. Sans les bons chunks, les réponses fausses ou inventées deviennent plus probables.
+- **Choix du Top K :** commencez avec k=5-10 chunks. Un k élevé ajoute du contexte et du temps ; un k faible, moins de bruit.
+- **Seuil de similarité :** écartez les correspondances faibles. Les échelles de score varient selon le modèle et la base ; fixez le seuil avec des questions de test.
+- **Reranking :** un cross-encoder comme [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) reclasse les chunks par pertinence.
+- **Recherche hybride :** combinez embeddings et mots-clés (BM25). Utile pour les noms, codes et termes exacts.
+- **Expansion de requête :** ajoutez des synonymes ou reformulez la question pour améliorer le rappel.
+- **Filtres de métadonnées :** limitez la recherche par fichier, date ou service avant le classement.
+- **La qualité d\'un RAG a deux volets : (1) la recherche (a-t-on les bons chunks ?) et (2) la génération (le modèle a-t-il bien répondu à partir d\'eux ?).**
+- **Recherche :** rédigez des questions de test avec des documents sources connus. Mesurez la précision (part de pertinent dans le récupéré) et le rappel (part du pertinent récupérée).
+- **Génération :** notez les réponses à la main (0-5) pour l\'exactitude et l\'exhaustivité, et vérifiez que chaque affirmation figure dans le texte récupéré.
+- Des outils comme [Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/) proposent des métriques telles que context precision, context recall et faithfulness.
+- Constituez un jeu de 10-50 questions avec réponses attendues et documents sources.
+- Mesurez d\'abord la configuration actuelle.
+- Modifiez un seul réglage à la fois : taille des chunks, modèle d\'embedding ou k.
+- Mesurez à nouveau et gardez le changement seulement si les scores montent.
+- Trois configurations courantes, puis les bonnes pratiques d\'exploitation :
+- **Personnel :** Ollama + Chroma + nomic-embed-text sur un seul ordinateur.
+- **Équipe :** serveur de modèles partagé (vLLM ou LM Studio) + Qdrant + bge-m3.
+- **Entreprise :** vLLM + Milvus, avec contrôle d\'accès pour que chacun ne récupère que les documents qu\'il peut lire.
+- **Cache :** conservez les embeddings pour ne pas recalculer les documents inchangés.
+- **Indexation incrémentale :** ajoutez, modifiez et supprimez des chunks sans reconstruire tout l\'index.
+- **Supervision :** suivez le temps de recherche, les résultats vides et les retours des utilisateurs.
+- **Repli :** si aucun chunk n\'est pertinent, répondez « Je n\'ai pas d\'information à ce sujet ». Cela réduit le risque de réponses inventées.
+- **Versionnage :** notez quelle version de document chaque réponse a utilisée.
+- **Mal découper les documents.** Des chunks trop petits perdent le contexte, trop grands ajoutent du bruit. Testez les tailles sur vos fichiers.
+- **Ne pas tester la recherche.** Si le bon chunk n\'est jamais récupéré, aucun modèle ne peut s\'en servir.
+- **Ignorer le vocabulaire métier.** Des textes juridiques, médicaux ou techniques peuvent exiger un autre modèle d\'embedding. Comparez avec vos questions.
+- **Changer de modèle d\'embedding sans réindexer.** L\'index et la requête doivent utiliser le même modèle.
+- **Oublier les mises à jour.** Retraitez les fichiers modifiés et supprimez de l\'index les fichiers retirés.
+- **Attendre du RAG qu\'il remplace le fine-tuning.** Le RAG apporte des faits à la requête ; le fine-tuning change le comportement du modèle.
+- Questions fréquentes sur le RAG local
+- Combien de documents un RAG local peut-il gérer ?
+- Il n\'y a pas de nombre fixe. Cela dépend du nombre de chunks, des dimensions des vecteurs, de la RAM et du disque. Chroma suffit pour débuter ; passez à un serveur Qdrant ou Milvus quand un seul processus ne suffit plus.
+- Vectoriser la question et chercher dans l\'index est généralement rapide ; la génération prend l\'essentiel du temps. Cela dépend du modèle et du matériel, mesurez-le chez vous.
+- Le RAG gère-t-il les mises à jour de documents ?
+- Oui. Traitez les fichiers nouveaux ou modifiés, ajoutez-les à la base et supprimez les anciens chunks. Aucun réentraînement du modèle n\'est nécessaire.
+- Le RAG local est-il moins cher qu\'une API cloud ?
+- Pas de frais par requête, mais le matériel et l\'électricité se paient. Avec peu d\'usage, une API cloud peut coûter moins.
+- Puis-je utiliser des embeddings cloud avec un LLM local ?
+- Oui, mais le texte de vos documents est alors envoyé au fournisseur. Utilisez le même modèle d\'embedding pour indexer et interroger.
+- Quelle différence entre RAG et fine-tuning ?
+- Le RAG cherche le texte utile à la requête et le donne au modèle. Le fine-tuning réentraîne le modèle. Pour des faits qui changent, le RAG se met à jour plus facilement.
+- Le RAG local a-t-il besoin d\'un GPU ?
+- Non. Il tourne sur CPU, simplement plus lentement. Un GPU accélère les réponses et le traitement de grands volumes.
+- Le RAG local est-il confidentiel ?
+- Si le modèle d\'embedding, la base et le LLM tournent sur votre machine et que les fonctions distantes sont désactivées, votre texte n\'est pas envoyé à un fournisseur de modèles. Cela ne suffit pas à la conformité RGPD ou HIPAA : droits d\'accès, journaux et sauvegardes comptent toujours.
+- Pourquoi mon RAG local manque-t-il des informations ?
+- Causes fréquentes : une fenêtre de contexte trop petite, des chunks qui séparent un texte lié, ou un modèle d\'embedding inadapté à votre langue ou métier.
+- Faut-il coder pour faire du RAG local ?
+- Non. Open WebUI et AnythingLLM gèrent l\'indexation et la recherche. Le code sert pour un pipeline sur mesure ou des tests automatisés.
+- [Meilleurs outils de RAG local](/fr/local-llms/best-local-rag-tools) — Bases vectorielles et frameworks.
+- [RAG local sur vos PDF, pas à pas](/fr/power-local-llm/local-rag-on-your-pdfs-step-by-step) — Construisez-le pas à pas.
+- [Meilleurs modèles d\'embedding pour le RAG local](/fr/power-local-llm/best-embedding-models-local-rag-2026) — Comparez les modèles de recherche.
+- [API compatible OpenAI pour LLM locaux](/fr/local-llms/local-llm-openai-compatible-api) — Exposez votre RAG en API.
+- [Fine-tuning de LLM locaux avec LoRA](/fr/local-llms/fine-tuning-local-llms-lora) — Combinez fine-tuning et RAG.
+- [Guide de prompt engineering](/fr/prompt-engineering) — Améliorez vos prompts pour le RAG.
+- [Article RAG (Lewis et al.)](https://arxiv.org/abs/2005.11401)
+- [Longueur de contexte d\'Ollama](https://docs.ollama.com/context-length)
+- [Embeddings avec Ollama](https://docs.ollama.com/capabilities/embeddings)
+- [Découpage par tokens dans LangChain](https://docs.langchain.com/oss/python/integrations/splitters/split_by_token)
+- [Documentation Chroma](https://docs.trychroma.com/docs/overview/introduction)
+- [Requêtes hybrides Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)
+- [Modes de déploiement Milvus](https://milvus.io/docs/install-overview.md)
+- [Métriques Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/)
+- Retrieval-Augmented Generation（RAG）を使うと、ローカルLLMがあなた独自の文書についての質問に答えられます。PDFやテキストファイルをアップロードすると、システムが埋め込みベクトル（embeddings）に変換し、ベクターデータベースに保存され、質問に答えるときに関連チャンクを検索します。ローカルRAGにはクエリごとのAPI料金がありません。かかるのはハードウェアと電気代です。
+- ローカル埋め込みモデル：nomic-embed-text（768次元）またはbge-m3（1024次元、多言語対応）。
+- ベクターDB：Chromaは始めやすく、QdrantやMilvusは大きめの共有環境向けに独立したサーバーとして動きます。
+- ローカルRAGにクエリごとのAPI料金はありません。回答の質は主に検索とコンテキストウィンドウで決まります。
+- ローカルRAGは2つのパイプラインで構成されます。インデックス作成では文書を500〜1000トークンのチャンクに分けて埋め込みをベクターDBに保存し、クエリ時には上位5〜10件のチャンクを検索してローカルLLMが出典付きで回答します。
+- **埋め込み：** ローカルの埋め込みモデルで各チャンクをベクトルに変換します（nomic-embed-textは768次元、bge-m3は1024次元）。
+- **作れます。** チャンク分割、埋め込み、検索をまとめたデスクトップアプリやWebアプリがあり、ファイルを追加して質問するだけです。
+- **[Open WebUI](https://docs.openwebui.com/features/knowledge/)：** ファイルをナレッジベースに入れ、チャットで # を入力して添付します。関数呼び出しのモードによっては、モデルがツールを呼び出して読む必要があります。
+- **[AnythingLLM](https://docs.anythingllm.com/introduction)：** [LanceDBベクターDBを内蔵](https://docs.anythingllm.com/features/vector-databases)したデスクトップアプリです。コードは不要です。
+- **Python：** 独自のチャンク分割、フィルター、テストが必要な場合はLangChainやLlamaIndexを使います。[PDFで作る手順ガイド](/ja/power-local-llm/local-rag-on-your-pdfs-step-by-step)を参照してください。
+- **チャンク分割の方法は検索の質を左右します。** 関連する情報が複数のチャンクに分かれると、検索で取りこぼすことがあります。
+- **再帰的分割（最初の選択肢）：** まず段落で分け、大きすぎる場合は行や文で分けます。
+- **固定サイズ分割：** 一定のトークン数をオーバーラップ付きで区切ります。簡単ですが文が切れることがあります。
+- **セマンティック分割：** 埋め込みを比較し、話題が変わる位置で区切ります。インデックス作成の計算量が増えます。
+- 出発点は500〜1000トークン、オーバーラップ10〜20%です。自分の文書で試してください。LangChainの基本スプリッターは文字数を数えるため、下のトークン単位の方法を使います。
+- # pip install langchain-text-splitters tiktoken\n# 再帰的分割（トークン単位で計測）\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\n\nsplitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(\n  encoding_name="cl100k_base",\n  chunk_size=800,\n  chunk_overlap=160,  # 約20%のオーバーラップ\n)\nch
+- ローカルRAG向けの5つのベクターDB：Chroma（ライブラリまたはサーバー）、Qdrant、Milvus、Weaviate（自前運用またはクラウド）、Pinecone（マネージドクラウド）。
+- OpenAI text-embedding-3-large
+- 出典：[nomic-embed-text-v1.5のモデルカード](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)、[bge-m3のモデルカード](https://huggingface.co/BAAI/bge-m3)、[OpenAIの埋め込みガイド](https://developers.openai.com/api/docs/guides/embeddings)、[Cohere Embed](https://docs.cohere.com/docs/cohere-embed)。nomicのモデルカードは search_docum
+- **検索したチャンクはモデルのコンテキストウィンドウに収まる必要があります。** 500〜1000トークンのチャンク5〜10件で、質問と回答を除いても2,500〜10,000トークンになります。
+- [Ollamaの既定のコンテキスト長](https://docs.ollama.com/context-length)はGPUメモリで変わります。VRAM 24 GiB未満は4kトークン、24〜48 GiBは32k、48 GiB以上は256kです。回答が文書を無視する場合は値を増やすか、取得するチャンクを減らします。
+- # コンテキストウィンドウを広げてOllamaを起動\nOLLAMA_CONTEXT_LENGTH=16384 ollama serve
+- **検索の質**はRAGの成否を大きく左右します。適切なチャンクがないと、誤った回答や作り話が起こりやすくなります。
+- **Top Kの選択：** まずk=5〜10件を取得します。kを増やすと文脈と時間が増え、減らすとノイズが減ります。
+- **類似度のしきい値：** 弱い一致を除きます。スコアの尺度はモデルやDBで異なるため、テスト質問で決めます。
+- **リランキング：** [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3)などのcross-encoderで関連順に並べ直します。
+- **ハイブリッド検索：** 埋め込み検索とキーワード検索（BM25）を併用します。固有名詞やコード、正確な用語に有効です。
+- **クエリ拡張：** 同義語の追加や言い換えで再現率を高めます。
+- **メタデータフィルター：** 順位付けの前にファイル、日付、部署で絞り込みます。
+- **RAGの品質は2つに分かれます。（1）検索（関連チャンクを取れたか）と（2）生成（それをもとに正しく答えたか）。**
+- **検索の評価：** 正解の文書が分かるテスト質問を用意し、適合率（取得分のうち関連する割合）と再現率（関連分のうち取得できた割合）を測ります。
+- **生成の評価：** 正確さと網羅性を人が0〜5で採点し、各主張が取得した文章にあるか確認します。
+- [Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/)などのツールは context precision、context recall、faithfulness などの指標を提供します。
+- 期待する回答と出典文書を付けた10〜50問のテストセットを作ります。
+- チャンクサイズ、埋め込みモデル、kは一度に1つだけ変えます。
+- 再測定し、スコアが上がった場合だけ変更を残します。
+- **個人：** 1台のPCでOllama + Chroma + nomic-embed-text。
+- **チーム：** 共有モデルサーバー（vLLMまたはLM Studio）+ Qdrant + bge-m3。
+- **企業：** vLLM + Milvus。閲覧権限のある文書だけを検索できるようにアクセス制御します。
+- **キャッシュ：** 埋め込みを保存し、変更のない文書は再計算しません。
+- **増分インデックス：** 全体を作り直さずにチャンクを追加・更新・削除します。
+- **監視：** 検索時間、該当なしの回数、利用者の評価を追います。
+- **フォールバック：** 関連するチャンクがなければ「その情報はありません」と答えます。作り話の回答のリスクを下げます。
+- **バージョン管理：** 各回答が使った文書の版を記録します。
+- **分割が不適切。** 小さすぎると文脈が失われ、大きすぎるとノイズが増えます。自分のファイルで試してください。
+- **検索をテストしない。** 正しいチャンクが取得されなければ、どのモデルも答えられません。
+- **専門用語を無視する。** 法律、医療、技術の文書には別の埋め込みモデルが必要な場合があります。自分の質問で比較してください。
+- **再インデックスせずに埋め込みモデルを変える。** インデックスとクエリは同じモデルを使います。
+- **更新を忘れる。** 変更されたファイルは再処理し、削除されたファイルはインデックスからも消します。
+- **RAGがfine-tuningの代わりになると考える。** RAGはクエリ時に事実を渡し、fine-tuningはモデルの振る舞いを変えます。
+- 決まった上限はありません。チャンク数、ベクトルの次元、RAM、ディスク容量によります。始めはChromaで十分で、1プロセスで足りなくなったらQdrantやMilvusのサーバーに移ります。
+- 質問の埋め込みと検索は通常速く、時間の大半は回答の生成です。モデルの大きさとハードウェアで変わるため、自分の環境で測ってください。
+- できます。新規や変更されたファイルを処理してDBに追加し、古いチャンクを削除します。モデルの再学習は不要です。
+- クエリごとの料金はありませんが、機器と電気代がかかります。利用が少なければクラウドAPIの方が安い場合もあります。
+- 使えますが、文書の本文は埋め込みの提供元に送られます。インデックスとクエリには同じ埋め込みモデルを使ってください。
+- RAGはクエリ時に関連する文章を探してモデルに渡します。fine-tuningはモデルを再学習します。変化する事実の更新はRAGの方が簡単です。
+- 必須ではありません。CPUでも動きますが遅くなります。GPUがあると回答生成や大量の文書の処理が速くなります。
+- 埋め込みモデル、DB、LLMがすべて自分のPCで動き、外部機能がオフなら、本文はモデル提供会社に送られません。それだけでGDPRやHIPAAに準拠するわけではなく、権限、ログ、バックアップの管理が必要です。
+- よくある原因は、コンテキストウィンドウが小さいこと、関連する文章がチャンクで分断されること、言語や分野に合わない埋め込みモデルです。
+- 必要ありません。Open WebUIやAnythingLLMがインデックスと検索を担います。独自の処理や自動テストが必要な場合にコードが役立ちます。
+- [ローカルRAGのおすすめツール](/ja/local-llms/best-local-rag-tools) — ベクターDBとフレームワーク。
+- [PDFで作るローカルRAG手順](/ja/power-local-llm/local-rag-on-your-pdfs-step-by-step) — 手順に沿って構築する。
+- [ローカルRAG向け埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag-2026) — 検索用モデルを比較する。
+- [ローカルLLMのOpenAI互換API](/ja/local-llms/local-llm-openai-compatible-api) — RAGをAPIとして公開する。
+- [LoRAによるローカルLLMのfine-tuning](/ja/local-llms/fine-tuning-local-llms-lora) — fine-tuningとRAGを組み合わせる。
+- [プロンプトエンジニアリングガイド](/ja/prompt-engineering) — RAG向けのプロンプトを改善する。
+- [RAG論文（Lewis et al.）](https://arxiv.org/abs/2005.11401)
+- [Ollamaのコンテキスト長](https://docs.ollama.com/context-length)
+- [Ollamaの埋め込み](https://docs.ollama.com/capabilities/embeddings)
+- [LangChainのトークン分割](https://docs.langchain.com/oss/python/integrations/splitters/split_by_token)
+- [Chromaのドキュメント](https://docs.trychroma.com/docs/overview/introduction)
+- [Qdrantのハイブリッドクエリ](https://qdrant.tech/documentation/concepts/hybrid-queries/)
+- [Milvusの導入形態](https://milvus.io/docs/install-overview.md)
+- [Ragasの指標](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/)
+- Retrieval-Augmented Generation（RAG）让你的本地大语言模型能回答你自己文档中的问题。上传PDF和文本文件，系统将其转换为嵌入向量，存储在向量数据库中，在回答问题时检索相关内容。本地RAG没有按查询收取的API费用，需要承担的是硬件和电费。
+- 本地嵌入模型：nomic-embed-text（768维向量）或 bge-m3（1024维，多语言）。
+- 向量数据库：Chroma适合入门；Qdrant或Milvus以独立服务器运行，适合更大的共享部署。
+- 本地RAG没有按查询收取的API费用。回答质量主要取决于检索和上下文窗口。
+- 本地RAG分为两条流程：索引阶段把文档切成500-1000个令牌的片段并将嵌入向量存入向量数据库；查询阶段检索最相似的5-10个片段，由本地LLM生成带来源的回答。
+- **嵌入：** 用本地嵌入模型把每个片段转换为向量（nomic-embed-text为768维，bge-m3为1024维）。
+- **可以。** 一些桌面和网页应用已内置分块、嵌入和检索，你只需添加文件并提问。
+- **[Open WebUI](https://docs.openwebui.com/features/knowledge/)：** 把文件放进知识库，在聊天框输入 # 即可附加。在某些函数调用模式下，模型需要调用知识工具才能读取内容。
+- **[AnythingLLM](https://docs.anythingllm.com/introduction)：** 内置 [LanceDB向量数据库](https://docs.anythingllm.com/features/vector-databases) 的桌面应用，无需代码。
+- **Python：** 需要自定义分块、过滤或测试时使用 LangChain 或 LlamaIndex。参见[PDF分步指南](/zh/power-local-llm/local-rag-on-your-pdfs-step-by-step)。
+- **分块方式直接影响检索质量。** 相关信息如果被分散到多个片段，检索时可能漏掉。
+- **递归分块（推荐起点）：** 先按段落切分，片段仍过大时再按行和句子切分。
+- **固定大小分块：** 按固定令牌数切分并保留重叠。简单，但可能切断句子。
+- **语义分块：** 通过比较嵌入向量，在话题变化处切分。索引时计算量更大。
+- 可从500-1000个令牌、10-20%重叠开始，并用自己的文档测试。LangChain的基础切分器按字符计数，因此请使用下面按令牌计数的写法。
+- # pip install langchain-text-splitters tiktoken\n# 递归分块，按令牌计数\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\n\nsplitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(\n  encoding_name="cl100k_base",\n  chunk_size=800,\n  chunk_overlap=160,  # 约20%重叠\n)\nchunks = split
+- 用于本地RAG的五种向量数据库：Chroma（库或服务器）、Qdrant、Milvus和Weaviate（自托管或云端）以及Pinecone（托管云服务）。
+- OpenAI text-embedding-3-large
+- 来源：[nomic-embed-text-v1.5 模型卡](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)、[bge-m3 模型卡](https://huggingface.co/BAAI/bge-m3)、[OpenAI嵌入指南](https://developers.openai.com/api/docs/guides/embeddings)、[Cohere Embed](https://docs.cohere.com/docs/cohere-embed)。nomic模型卡要求使用 search_document: 和 sear
+- **检索到的片段必须放得进模型的上下文窗口。** 5-10个500-1000令牌的片段就已是2,500-10,000个令牌，还不包括问题和回答。
+- [Ollama的默认上下文长度](https://docs.ollama.com/context-length)取决于显存：低于24 GiB为4k令牌，24至48 GiB为32k，48 GiB及以上为256k。如果回答忽略了你的文档，请调大该值或减少检索片段数。
+- # 以更大的上下文窗口启动Ollama\nOLLAMA_CONTEXT_LENGTH=16384 ollama serve
+- **检索质量**在很大程度上决定RAG的效果。缺少正确片段时，出现错误或编造回答的可能性更高。
+- **Top K选择：** 先检索k=5-10个片段。k越大上下文越多、耗时越长；k越小噪音越少。
+- **相似度阈值：** 过滤掉弱匹配。不同模型和数据库的分数范围不同，应用测试问题确定阈值。
+- **重排序：** 用 [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) 这类cross-encoder按相关性重新排列片段。
+- **混合搜索：** 结合嵌入搜索与关键词搜索（BM25），有利于匹配人名、编号和精确术语。
+- **查询扩展：** 加入同义词或改写问题以提高召回率。
+- **元数据过滤：** 排序前按文件、日期或部门缩小范围。
+- **RAG质量分为两部分：（1）检索（是否取到了相关片段）和（2）生成（模型是否据此答好）。**
+- **检索评估：** 编写已知来源文档的测试问题，测量精确率（检索结果中相关内容的比例）和召回率（相关内容被取到的比例）。
+- **生成评估：** 按准确性和完整性人工打分（0-5），并核对每个说法是否出现在检索文本中。
+- [Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/) 等工具提供 context precision、context recall、faithfulness 等指标。
+- 建立10-50个问题的测试集，附预期答案和来源文档。
+- **个人：** 单台电脑上用 Ollama + Chroma + nomic-embed-text。
+- **团队：** 共享模型服务器（vLLM或LM Studio）+ Qdrant + bge-m3。
+- **企业：** vLLM + Milvus，并做访问控制，使用户只能检索有权阅读的文档。
+- **缓存：** 保存嵌入向量，未变化的文档不再重复计算。
+- **增量索引：** 增加、更新和删除片段，无需重建整个索引。
+- **兜底回答：** 没有相关片段时回答"我没有这方面的信息"，可降低编造答案的风险。
+- **分块不当。** 片段太小会丢失上下文，太大会引入噪音。用自己的文件测试。
+- **不测试检索。** 正确的片段从未被取到，任何模型都无法据此回答。
+- **忽视专业用语。** 法律、医疗或技术文本可能需要其他嵌入模型，请用自己的问题比较。
+- **更换嵌入模型却不重建索引。** 索引和查询必须使用同一模型。
+- **忘记更新。** 修改过的文件要重新处理，删除的文件要从索引中清除。
+- **指望RAG代替fine-tuning。** RAG在查询时提供事实，fine-tuning改变模型的行为。
+- 没有固定上限，取决于片段数量、向量维度、内存和磁盘。入门用Chroma即可；单进程不够用时再迁移到Qdrant或Milvus服务器。
+- 问题嵌入和索引搜索通常很快，大部分时间花在生成回答上。具体取决于模型大小和硬件，请在自己的机器上测量。
+- 能。处理新增或修改的文件并写入数据库，删除过期片段，无需重新训练模型。
+- 没有按查询收费，但要付硬件和电费。使用量很小时，云API可能更省钱。
+- 可以，但文档文本会发送给嵌入服务商。索引和查询要使用同一个嵌入模型。
+- RAG在查询时查找相关文本并交给模型；fine-tuning则重新训练模型。经常变化的事实用RAG更容易更新。
+- 不需要。用CPU也能运行，只是更慢。GPU可以加快回答生成和大批文档的处理。
+- 如果嵌入模型、数据库和LLM都在本机运行且关闭远程功能，文本不会发送给模型服务商。但这并不代表符合GDPR或HIPAA，权限、日志和备份仍需管理。
+- 常见原因是上下文窗口过小、相关文字被分到不同片段，以及嵌入模型不适合你的语言或领域。
+- 不需要。Open WebUI和AnythingLLM会处理索引和检索。需要自定义流程或自动测试时，代码才有用。
+- [最佳本地RAG工具](/zh/local-llms/best-local-rag-tools) — 向量数据库与框架。
+- [用PDF分步搭建本地RAG](/zh/power-local-llm/local-rag-on-your-pdfs-step-by-step) — 按步骤动手搭建。
+- [本地RAG嵌入模型推荐](/zh/power-local-llm/best-embedding-models-local-rag-2026) — 比较用于检索的模型。
+- [本地LLM的OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api) — 把RAG作为API提供。
+- [用LoRA微调本地LLM](/zh/local-llms/fine-tuning-local-llms-lora) — 结合fine-tuning与RAG。
+- [提示工程指南](/zh/prompt-engineering) — 改进用于RAG的提示词。
+- [RAG论文（Lewis et al.）](https://arxiv.org/abs/2005.11401)
+- [Ollama上下文长度](https://docs.ollama.com/context-length)
+- [Ollama嵌入功能](https://docs.ollama.com/capabilities/embeddings)
+- [LangChain按令牌切分](https://docs.langchain.com/oss/python/integrations/splitters/split_by_token)
+- [Chroma文档](https://docs.trychroma.com/docs/overview/introduction)
+- [Qdrant混合查询](https://qdrant.tech/documentation/concepts/hybrid-queries/)
+- [Milvus部署方式](https://milvus.io/docs/install-overview.md)
+- [Ragas指标](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/)
+- Retrieval-Augmented Generation (RAG)을 사용하면 로컬 LLM이 사용자 본인의 문서에 대한 질문에 답변할 수 있습니다. PDF와 텍스트 파일을 업로드하면 시스템이 이를 임베딩으로 변환하고 벡터 데이터베이스에 저장한 후, 질문에 답변할 때 관련 청크를 검색합니다. 로컬 RAG에는 쿼리당 API 요금이 없으며, 하드웨어와 전기 비용이 듭니다.
+- 로컬 임베딩 모델: nomic-embed-text(768차원 벡터) 또는 bge-m3(1024차원, 다국어).
+- 벡터 DB: Chroma는 시작하기 쉽고, Qdrant나 Milvus는 더 큰 공유 환경을 위한 별도 서버로 실행됩니다.
+- 로컬 RAG에는 쿼리당 API 요금이 없습니다. 답변 품질은 주로 검색과 컨텍스트 윈도우에 달려 있습니다.
+- 로컬 RAG는 두 개의 파이프라인으로 구성됩니다. 인덱싱은 문서를 500~1000 토큰 청크로 나눠 임베딩을 벡터 DB에 저장하고, 쿼리 시에는 가장 가까운 청크 5~10개를 검색해 로컬 LLM이 출처와 함께 답합니다.
+- **임베딩:** 로컬 임베딩 모델로 각 청크를 벡터로 변환합니다(nomic-embed-text는 768차원, bge-m3는 1024차원).
+- 코드 없이 로컬 RAG를 구축할 수 있습니까?
+- **가능합니다.** 청킹, 임베딩, 검색을 내장한 데스크톱 앱과 웹 앱이 있어 파일을 추가하고 질문하면 됩니다.
+- **[Open WebUI](https://docs.openwebui.com/features/knowledge/):** 파일을 지식 베이스에 넣고 채팅에서 # 를 입력해 첨부합니다. 함수 호출 모드에 따라 모델이 지식 도구를 호출해야 읽을 수 있습니다.
+- **[AnythingLLM](https://docs.anythingllm.com/introduction):** [LanceDB 벡터 데이터베이스가 내장](https://docs.anythingllm.com/features/vector-databases)된 데스크톱 앱입니다. 코드가 필요 없습니다.
+- **Python:** 자체 청킹, 필터, 테스트가 필요하면 LangChain이나 LlamaIndex를 사용합니다. [PDF 단계별 가이드](/ko/power-local-llm/local-rag-on-your-pdfs-step-by-step)를 참고하십시오.
+- **청킹 방식은 검색 품질에 영향을 줍니다.** 관련 정보가 여러 청크로 나뉘면 검색에서 놓칠 수 있습니다.
+- **재귀적 청킹(좋은 기본값):** 먼저 문단으로 나누고, 조각이 여전히 크면 줄과 문장으로 나눕니다.
+- **고정 크기 청킹:** 일정한 토큰 수를 오버랩과 함께 자릅니다. 단순하지만 문장이 끊길 수 있습니다.
+- **의미 기반 청킹:** 임베딩을 비교해 주제가 바뀌는 지점에서 나눕니다. 인덱싱 연산이 더 듭니다.
+- 500~1000 토큰, 10~20% 오버랩에서 시작해 직접 가진 문서로 시험하십시오. LangChain의 기본 분할기는 문자 수를 세므로 아래의 토큰 기준 방식을 사용합니다.
+- # pip install langchain-text-splitters tiktoken\n# 재귀적 청킹, 토큰 기준\nfrom langchain_text_splitters import RecursiveCharacterTextSplitter\n\nsplitter = RecursiveCharacterTextSplitter.from_tiktoken_encoder(\n  encoding_name="cl100k_base",\n  chunk_size=800,\n  chunk_overlap=160,  # 약 20% 오버랩\n)\nchunks =
+- 로컬 RAG용 벡터 데이터베이스 5종: Chroma(라이브러리 또는 서버), Qdrant, Milvus, Weaviate(자체 호스팅 또는 클라우드), Pinecone(관리형 클라우드).
+- OpenAI text-embedding-3-large
+- 출처: [nomic-embed-text-v1.5 모델 카드](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5), [bge-m3 모델 카드](https://huggingface.co/BAAI/bge-m3), [OpenAI 임베딩 가이드](https://developers.openai.com/api/docs/guides/embeddings), [Cohere Embed](https://docs.cohere.com/docs/cohere-embed). nomic 모델 카드는 search_doc
+- RAG에서 컨텍스트 윈도우가 중요한 이유는 무엇입니까?
+- **검색한 청크는 모델의 컨텍스트 윈도우에 들어가야 합니다.** 500~1000 토큰 청크 5~10개만으로도 질문과 답변을 빼고 2,500~10,000 토큰입니다.
+- [Ollama의 기본 컨텍스트 길이](https://docs.ollama.com/context-length)는 GPU 메모리에 따라 다릅니다. VRAM 24 GiB 미만은 4k 토큰, 24~48 GiB는 32k, 48 GiB 이상은 256k입니다. 답변이 문서를 무시하면 값을 늘리거나 검색 청크를 줄이십시오.
+- # 더 큰 컨텍스트 윈도우로 Ollama 실행\nOLLAMA_CONTEXT_LENGTH=16384 ollama serve
+- **검색 품질**은 RAG의 성과를 크게 좌우합니다. 올바른 청크가 빠지면 틀리거나 지어낸 답변이 나올 가능성이 커집니다.
+- **Top K 선택:** 처음에는 k=5~10개를 검색합니다. k가 크면 맥락과 시간이 늘고, 작으면 잡음이 줄어듭니다.
+- **유사도 임계값:** 약한 일치를 걸러냅니다. 점수 범위는 모델과 DB마다 다르므로 테스트 질문으로 정하십시오.
+- **리랭킹:** [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) 같은 cross-encoder로 관련도 순서를 다시 정합니다.
+- **하이브리드 검색:** 임베딩 검색과 키워드 검색(BM25)을 함께 씁니다. 이름, 코드, 정확한 용어에 유리합니다.
+- **쿼리 확장:** 동의어를 더하거나 질문을 바꿔 재현율을 높입니다.
+- **메타데이터 필터:** 순위를 매기기 전에 파일, 날짜, 부서로 범위를 좁힙니다.
+- **RAG 품질은 두 부분입니다. (1) 검색(관련 청크를 가져왔는가)과 (2) 생성(그 내용으로 잘 답했는가).**
+- **검색 평가:** 출처 문서를 아는 테스트 질문을 만들고 정밀도(검색 결과 중 관련 비율)와 재현율(관련 내용 중 검색된 비율)을 측정합니다.
+- **생성 평가:** 정확성과 완전성을 사람이 0~5점으로 채점하고, 각 주장이 검색된 텍스트에 있는지 확인합니다.
+- [Ragas](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/) 같은 도구는 context precision, context recall, faithfulness 등의 지표를 제공합니다.
+- 예상 답변과 출처 문서를 붙인 10~50개의 질문 세트를 만듭니다.
+- 청크 크기, 임베딩 모델, k 중 한 번에 하나만 바꿉니다.
+- 다시 측정해 점수가 오를 때만 변경을 유지합니다.
+- **개인:** 컴퓨터 한 대에 Ollama + Chroma + nomic-embed-text.
+- **팀:** 공유 모델 서버(vLLM 또는 LM Studio) + Qdrant + bge-m3.
+- **기업:** vLLM + Milvus. 사용자가 읽을 권한이 있는 문서만 검색하도록 접근을 제어합니다.
+- **캐싱:** 임베딩을 저장해 바뀌지 않은 문서는 다시 계산하지 않습니다.
+- **증분 인덱싱:** 전체를 다시 만들지 않고 청크를 추가, 수정, 삭제합니다.
+- **모니터링:** 검색 시간, 빈 결과, 사용자 의견을 추적합니다.
+- **대체 응답:** 관련 청크가 없으면 "해당 정보가 없습니다"라고 답합니다. 지어낸 답변의 위험을 낮춥니다.
+- **버전 관리:** 각 답변에 사용한 문서 버전을 기록합니다.
+- **청킹을 잘못합니다.** 너무 작으면 맥락을 잃고 너무 크면 잡음이 늘어납니다. 자신의 파일로 시험하십시오.
+- **검색을 테스트하지 않습니다.** 올바른 청크가 검색되지 않으면 어떤 모델도 답할 수 없습니다.
+- **분야 용어를 무시합니다.** 법률, 의료, 기술 문서는 다른 임베딩 모델이 필요할 수 있습니다. 자신의 질문으로 비교하십시오.
+- **다시 인덱싱하지 않고 임베딩 모델을 바꿉니다.** 인덱스와 쿼리는 같은 모델을 써야 합니다.
+- **업데이트를 잊습니다.** 바뀐 파일은 다시 처리하고 삭제한 파일은 인덱스에서 지웁니다.
+- **RAG가 fine-tuning을 대신하리라 기대합니다.** RAG는 쿼리 시점에 사실을 제공하고, fine-tuning은 모델의 동작을 바꿉니다.
+- 로컬 RAG는 문서를 얼마나 처리할 수 있습니까?
+- 정해진 한도는 없습니다. 청크 수, 벡터 차원, RAM과 디스크에 달려 있습니다. 처음에는 Chroma로 충분하며, 한 프로세스로 부족하면 Qdrant나 Milvus 서버로 옮기십시오.
+- 질문 임베딩과 인덱스 검색은 대개 빠르고, 답변 생성이 대부분의 시간을 차지합니다. 모델 크기와 하드웨어에 따라 다르므로 직접 측정하십시오.
+- 네. 새 파일이나 바뀐 파일을 처리해 DB에 넣고 오래된 청크를 삭제합니다. 모델 재학습은 필요 없습니다.
+- 쿼리당 요금은 없지만 장비와 전기 비용이 듭니다. 사용량이 적으면 클라우드 API가 더 저렴할 수 있습니다.
+- 로컬 LLM에 클라우드 임베딩을 쓸 수 있습니까?
+- 가능하지만 문서 텍스트가 임베딩 제공업체로 전송됩니다. 인덱싱과 쿼리에는 같은 임베딩 모델을 사용하십시오.
+- RAG와 fine-tuning의 차이는 무엇입니까?
+- RAG는 쿼리 시점에 관련 텍스트를 찾아 모델에 전달합니다. fine-tuning은 모델을 다시 학습시킵니다. 자주 바뀌는 사실은 RAG가 갱신하기 쉽습니다.
+- 필수는 아닙니다. CPU에서도 실행되지만 느립니다. GPU는 답변 생성과 대량 문서 처리를 빠르게 합니다.
+- 임베딩 모델, DB, LLM이 모두 내 컴퓨터에서 실행되고 원격 기능이 꺼져 있으면 텍스트가 모델 제공업체로 전송되지 않습니다. 그것만으로 GDPR이나 HIPAA를 준수하는 것은 아니며 접근 권한, 로그, 백업 관리가 필요합니다.
+- 로컬 RAG가 정보를 놓치는 이유는 무엇입니까?
+- 흔한 원인은 너무 작은 컨텍스트 윈도우, 관련 내용을 갈라놓는 청크, 언어나 분야에 맞지 않는 임베딩 모델입니다.
+- 아닙니다. Open WebUI와 AnythingLLM이 인덱싱과 검색을 처리합니다. 자체 파이프라인이나 자동 테스트가 필요할 때 코드가 유용합니다.
+- [최고의 로컬 RAG 도구](/ko/local-llms/best-local-rag-tools) — 벡터 데이터베이스와 프레임워크.
+- [PDF로 단계별 로컬 RAG 구축](/ko/power-local-llm/local-rag-on-your-pdfs-step-by-step) — 단계별로 구축하기.
+- [로컬 RAG용 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag-2026) — 검색용 모델 비교.
+- [로컬 LLM OpenAI 호환 API](/ko/local-llms/local-llm-openai-compatible-api) — RAG를 API로 제공하기.
+- [LoRA로 로컬 LLM 파인튜닝](/ko/local-llms/fine-tuning-local-llms-lora) — fine-tuning과 RAG 결합.
+- [프롬프트 엔지니어링 가이드](/ko/prompt-engineering) — RAG용 프롬프트 개선.
+- [RAG 논문(Lewis et al.)](https://arxiv.org/abs/2005.11401)
+- [Ollama 컨텍스트 길이](https://docs.ollama.com/context-length)
+- [Ollama 임베딩](https://docs.ollama.com/capabilities/embeddings)
+- [LangChain 토큰 분할](https://docs.langchain.com/oss/python/integrations/splitters/split_by_token)
+- [Chroma 문서](https://docs.trychroma.com/docs/overview/introduction)
+- [Qdrant 하이브리드 쿼리](https://qdrant.tech/documentation/concepts/hybrid-queries/)
+- [Milvus 배포 방식](https://milvus.io/docs/install-overview.md)
+- [Ragas 지표](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/)

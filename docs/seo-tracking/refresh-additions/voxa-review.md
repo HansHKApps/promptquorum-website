@@ -1,0 +1,817 @@
+
+## 2026-12-13 (vs origin/main)
+- **Voxa is an open-source, MIT-licensed desktop voice assistant (Tauri v2) that runs as a floating, always-on-top orb — tap it to start a realtime voice conversation.** It is not exclusively local: it can use cloud realtime voice models (Gemini Live or OpenAI Realtime) or a self-hosted local daemon y
+- Latest release: v1.5.0, September 18, 2026, which adds the Gemini 3.8 Live models to the settings list
+- What Voxa Stores and Sends
+- The latest release on [GitHub](https://github.com/przemekzur/voxa/releases) is v1.5.0 (September 18, 2026), and that is also the project\'s last update. It added gemini-3.8-live and gemini-3.8-live-extended-thinking to the model list; the source code\'s default model is still gemini-3.1-flash-live-p
+- Voxa ships with a local Markdown "brain": a folder of `.md` files that it can search, read and save by voice. The project says this works offline and without an API key, and that the folder can be an Obsidian vault. Because Markdown is plain text, the files stay readable and editable in any editor, 
+- **Self-hosted local daemon** — Voxa can instead be pointed at a local daemon you configure and run yourself, keeping voice-model inference on your own machine or network rather than sending audio to a cloud provider. This is the path that makes Voxa function as a local AI tool, but it is additional 
+- **Voxa publishes ready-made installers, so you do not have to build it from source.** The bundled tool server needs Node.js on your computer.
+- Install Node.js 18 or later and make sure it is on your PATH.
+- Download the installer from [GitHub releases](https://github.com/przemekzur/voxa/releases): `.msi` or `-setup.exe` for Windows, the universal `.dmg` for macOS, or `.AppImage`, `.deb` or `.rpm` for Linux.
+- Start Voxa, tap the orb, enter a [Gemini API key](https://aistudio.google.com/apikey) when asked and allow the microphone. OpenAI Realtime or a local daemon can be selected in Settings.
+- Open the gear menu, check the connectors and the learning mode, and switch off what you do not need.
+- Voxa renders its UI using WebView2, the Chromium-based web engine Microsoft ships with modern Windows. A current WebView2 runtime is required for the app\'s orb interface and voice UI to display correctly. Releases include `.msi` and `-setup.exe` installers.
+- Voxa uses WKWebView, Apple\'s built-in web-rendering engine, for its UI. Because Tauri relies on the OS-provided engine rather than bundling its own, behavior tracks whatever WKWebView version ships with your macOS release. The release includes a universal `.dmg` for Apple Silicon and Intel; the app
+- Voxa uses WebKitGTK 4.1 for its UI on Linux. This is a specific WebKitGTK version, not just "any WebKit build" — confirm your distribution packages WebKitGTK 4.1 (or a compatible version) before installing, since older distro package versions may not match. Releases include `.AppImage`, `.deb` and `
+- All three platforms also need Node.js 18 or later for the connector server. Details are in the [platform notes](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md).
+- What Does Voxa Store and Send?
+- **Voxa runs a small local tool server next to the orb, and its connectors are switched on by default.** The points below come from the project\'s documentation and source code; PromptQuorum has not tested them.
+- **Connectors:** askvoxa.dev lists 21, including weather, web search, GitHub, Spotify, timers and lists. Online connectors send requests to outside services; web search uses DuckDuckGo unless you configure another provider.
+- **Local data and control:** one connector reads Claude Code history on the computer, a screen connector (Windows only) passes screenshots into the live session, and another can type prompts into coding-agent windows after a confirmation.
+- **Learning mode:** the default is `auto`. It saves session transcripts as JSON files, removed after 30 days unless you change the retention. `explicit` or `off` stops the automatic capture.
+- **Reflection:** when a Gemini API key is configured, the learning notes can be produced by a Gemini request, so transcript content goes to Google.
+- **Local server:** it listens on 127.0.0.1. Its README states that the API has no authentication yet.
+- Which Alternatives to Voxa Are There?
+- **The closest choice depends on what you want to replace.** These related reviews and comparisons cover other routes:
+- [Open Voice OS review](/power-local-llm/openvoiceos-review): an open-source voice assistant for Linux and Raspberry Pi.
+- [Jarvis (Mac) review](/power-local-llm/jarvis-mac-review): offline voice AI for macOS.
+- [Local voice and audio apps compared](/power-local-llm/local-llm-voice-audio-compared): a wider overview of voice tools.
+- Yes, Voxa itself is free under the MIT license. The voice model can cost money. As of December 13, 2026, [Google\'s price list](https://ai.google.dev/gemini-api/docs/pricing) shows a free tier for the Gemini Live models, with free-tier data used to improve Google\'s products. Paid use is $3.00 per 1
+- The source code is at [github.com/przemekzur/voxa](https://github.com/przemekzur/voxa), and installers are on the [releases page](https://github.com/przemekzur/voxa/releases). The latest release is v1.5.0 from September 18, 2026. The official website is [askvoxa.dev](https://askvoxa.dev/).
+- Is Voxa an operating system ("Voxa OS")?
+- No. Voxa is a desktop app that runs on Windows, macOS or Linux. It does not replace your operating system.
+- Do I need Node.js to run Voxa?
+- Yes, for the tools and the notes brain. The [release notes](https://github.com/przemekzur/voxa/releases) say the app starts its bundled connector server automatically and needs Node.js 18 or later on your PATH.
+- Does Voxa save my conversations?
+- By default, yes. The learning mode `auto` stores session transcripts as local JSON files for 30 days and writes dated Markdown learning notes. Set the mode to `explicit` or `off` to stop automatic capture.
+- Is this the same Voxa as other products with that name?
+- No. This review covers the open-source desktop orb from askvoxa.dev. Other products use the name too, for example a [web assistant for Google Tasks and Calendar](https://www.producthunt.com/posts/voxa-pro).
+- https://github.com/przemekzur/voxa
+- README, source code and platform notes.
+- https://github.com/przemekzur/voxa/releases
+- Version numbers, release dates and installers.
+- https://ai.google.dev/gemini-api/docs/pricing
+- Google\'s prices for the Live models.
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- OpenAI gpt-realtime model page
+- OpenAI\'s price and status for gpt-realtime.
+- **Voxa ist ein Open-Source, MIT-lizenzierter Desktop-Sprachassistent (Tauri v2), der als schwebender, immer im Vordergrund bleibender Orb läuft — antippen, um ein Echtzeit-Sprachgespräch zu starten.** Er ist nicht ausschließlich lokal: Er kann Cloud-Echtzeit-Sprachmodelle (Gemini Live oder OpenAI Re
+- Neueste Version: v1.5.0 vom 18. September 2026; sie ergänzt die Gemini-3.8-Live-Modelle in der Modellauswahl
+- Was Voxa speichert und sendet
+- Die neueste Version auf [GitHub](https://github.com/przemekzur/voxa/releases) ist v1.5.0 (18. September 2026), das ist zugleich die letzte Aktualisierung des Projekts. Sie hat gemini-3.8-live und gemini-3.8-live-extended-thinking zur Modellliste hinzugefügt; das Standardmodell im Quellcode ist weite
+- Voxa bringt ein lokales Markdown-„Gehirn“ mit: einen Ordner mit `.md`-Dateien, den die App per Sprache durchsuchen, lesen und beschreiben kann. Laut Projekt funktioniert das offline und ohne API-Schlüssel, und der Ordner kann ein Obsidian-Vault sein. Da Markdown reiner Text ist, bleiben die Dateien 
+- **Selbst gehosteter lokaler Daemon** — Voxa kann stattdessen auf einen selbst konfigurierten und betriebenen lokalen Daemon zeigen, sodass die Sprachmodell-Inferenz auf dem eigenen Rechner oder Netzwerk bleibt, statt Audio an einen Cloud-Anbieter zu senden. Das ist der Weg, der Voxa zu einem lokalen
+- Wie installiert man Voxa?
+- **Voxa stellt fertige Installationsdateien bereit, man muss nicht aus dem Quellcode bauen.** Der mitgelieferte Tool-Server benötigt Node.js auf dem Rechner.
+- Installieren Sie Node.js 18 oder neuer und stellen Sie sicher, dass es im PATH liegt.
+- Laden Sie die Installationsdatei von den [GitHub-Releases](https://github.com/przemekzur/voxa/releases): `.msi` oder `-setup.exe` für Windows, die universelle `.dmg` für macOS oder `.AppImage`, `.deb` bzw. `.rpm` für Linux.
+- Starten Sie Voxa, tippen Sie den Orb an, geben Sie auf Nachfrage einen [Gemini-API-Schlüssel](https://aistudio.google.com/apikey) ein und erlauben Sie das Mikrofon. OpenAI Realtime oder ein lokaler Daemon lassen sich in den Einstellungen wählen.
+- Öffnen Sie das Zahnradmenü, prüfen Sie Connectors und Lernmodus und schalten Sie ab, was Sie nicht brauchen.
+- Voxa rendert seine Oberfläche über WebView2, die Chromium-basierte Web-Engine, die Microsoft mit modernem Windows ausliefert. Ein aktuelles WebView2-Runtime ist nötig, damit die Orb-Oberfläche und die Sprach-UI korrekt angezeigt werden. Die Releases enthalten `.msi`- und `-setup.exe`-Installer.
+- Voxa nutzt WKWebView, Apples integrierte Web-Rendering-Engine, für seine Oberfläche. Da Tauri auf die vom OS bereitgestellte Engine setzt, statt eine eigene mitzuliefern, richtet sich das Verhalten nach der WKWebView-Version, die mit der jeweiligen macOS-Version ausgeliefert wird. Das Release enthäl
+- Voxa nutzt WebKitGTK 4.1 für seine Oberfläche unter Linux. Das ist eine spezifische WebKitGTK-Version, nicht „irgendein WebKit-Build" — vor der Installation prüfen, ob die eigene Distribution WebKitGTK 4.1 (oder eine kompatible Version) paketiert, da ältere Distro-Paketversionen nicht passen könnten
+- Alle drei Plattformen benötigen außerdem Node.js 18 oder neuer für den Connector-Server. Details stehen in den [Plattformhinweisen](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md).
+- Was speichert und sendet Voxa?
+- **Voxa betreibt neben dem Orb einen kleinen lokalen Tool-Server, dessen Connectors standardmäßig eingeschaltet sind.** Die folgenden Punkte stammen aus Dokumentation und Quellcode des Projekts; PromptQuorum hat sie nicht getestet.
+- **Connectors:** askvoxa.dev nennt 21, darunter Wetter, Websuche, GitHub, Spotify, Timer und Listen. Online-Connectors senden Anfragen an externe Dienste; die Websuche nutzt DuckDuckGo, sofern kein anderer Anbieter eingestellt ist.
+- **Lokale Daten und Steuerung:** Ein Connector liest den Verlauf von Claude Code auf dem Rechner, ein Bildschirm-Connector (nur Windows) gibt Screenshots in die laufende Sitzung, ein weiterer kann nach Bestätigung Eingaben in Fenster von Coding-Agenten tippen.
+- **Lernmodus:** Standard ist `auto`. Sitzungstranskripte werden als JSON-Dateien gespeichert und nach 30 Tagen gelöscht, sofern die Frist nicht geändert wird. `explicit` oder `off` beendet die automatische Erfassung.
+- **Auswertung:** Ist ein Gemini-API-Schlüssel hinterlegt, können die Lernnotizen per Gemini-Anfrage erzeugt werden; Transkriptinhalte gehen dann an Google.
+- **Lokaler Server:** Er lauscht auf 127.0.0.1. Laut seiner README hat die API noch keine Authentifizierung.
+- Welche Alternativen zu Voxa gibt es?
+- **Was am nächsten liegt, hängt davon ab, was Sie ersetzen möchten.** Diese Reviews und Vergleiche zeigen andere Wege:
+- [Open Voice OS Review](/de/power-local-llm/openvoiceos-review): ein Open-Source-Sprachassistent für Linux und Raspberry Pi.
+- [Jarvis (Mac) Review](/de/power-local-llm/jarvis-mac-review): Offline-Sprach-KI für macOS.
+- [Lokale Sprach- und Audio-Apps im Vergleich](/de/power-local-llm/local-llm-voice-audio-compared): ein breiterer Überblick über Sprachtools.
+- Ja, Voxa selbst ist unter der MIT-Lizenz kostenlos. Das Sprachmodell kann Geld kosten. Stand 13. Dezember 2026 zeigt [Googles Preisliste](https://ai.google.dev/gemini-api/docs/pricing) eine kostenlose Stufe für die Gemini-Live-Modelle, deren Daten zur Verbesserung von Google-Produkten genutzt werden
+- Wo findet man Voxa auf GitHub?
+- Der Quellcode liegt unter [github.com/przemekzur/voxa](https://github.com/przemekzur/voxa), die Installationsdateien auf der [Release-Seite](https://github.com/przemekzur/voxa/releases). Die neueste Version ist v1.5.0 vom 18. September 2026. Die offizielle Website ist [askvoxa.dev](https://askvoxa.d
+- Ist Voxa ein Betriebssystem („Voxa OS“)?
+- Nein. Voxa ist eine Desktop-App für Windows, macOS oder Linux. Sie ersetzt nicht das Betriebssystem.
+- Braucht man Node.js für Voxa?
+- Ja, für die Tools und das Notizen-Gehirn. Laut [Release-Hinweisen](https://github.com/przemekzur/voxa/releases) startet die App den mitgelieferten Connector-Server automatisch und benötigt Node.js 18 oder neuer im PATH.
+- Speichert Voxa meine Gespräche?
+- Standardmäßig ja. Der Lernmodus `auto` speichert Sitzungstranskripte 30 Tage lang als lokale JSON-Dateien und schreibt datierte Markdown-Lernnotizen. Mit `explicit` oder `off` endet die automatische Erfassung.
+- Ist das dasselbe Voxa wie andere Produkte dieses Namens?
+- Nein. Dieses Review behandelt den Open-Source-Desktop-Orb von askvoxa.dev. Auch andere Produkte tragen den Namen, zum Beispiel ein [Web-Assistent für Google Tasks und Kalender](https://www.producthunt.com/posts/voxa-pro).
+- https://github.com/przemekzur/voxa
+- README, Quellcode und Plattformhinweise.
+- https://github.com/przemekzur/voxa/releases
+- Versionsnummern, Veröffentlichungsdaten und Installationsdateien.
+- https://ai.google.dev/gemini-api/docs/pricing
+- Googles Preise für die Live-Modelle.
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- OpenAI-Modellseite gpt-realtime
+- Preis und Status von gpt-realtime laut OpenAI.
+- **Voxa est un assistant vocal de bureau open source sous licence MIT (Tauri v2) qui se présente sous forme d\'orbe flottant, toujours au premier plan — le toucher pour démarrer une conversation vocale en temps réel.** Il n\'est pas exclusivement local : il peut utiliser des modèles vocaux temps réel
+- Dernière version : v1.5.0 du 18 septembre 2026, qui ajoute les modèles Gemini 3.8 Live à la liste des réglages
+- Ce que Voxa stocke et envoie
+- La dernière version sur [GitHub](https://github.com/przemekzur/voxa/releases) est la v1.5.0 (18 septembre 2026), qui est aussi la dernière mise à jour du projet. Elle a ajouté gemini-3.8-live et gemini-3.8-live-extended-thinking à la liste des modèles ; le modèle par défaut du code source reste gemi
+- Voxa intègre un « cerveau » Markdown local : un dossier de fichiers `.md` qu\'il peut parcourir, lire et enrichir à la voix. Selon le projet, cela fonctionne hors ligne et sans clé API, et le dossier peut être un coffre Obsidian. Le Markdown étant du texte brut, les fichiers restent lisibles et modi
+- **Démon local auto-hébergé** — Voxa peut à la place pointer vers un démon local que vous configurez et faites tourner vous-même, gardant l\'inférence du modèle vocal sur votre propre machine ou réseau plutôt que d\'envoyer l\'audio à un fournisseur cloud. C\'est cette voie qui fait de Voxa un outil 
+- **Voxa propose des installateurs prêts à l\'emploi : il n\'est pas nécessaire de compiler le code.** Le serveur d\'outils fourni requiert Node.js sur votre ordinateur.
+- Installez Node.js 18 ou plus récent et vérifiez qu\'il figure dans votre PATH.
+- Téléchargez l\'installateur depuis les [releases GitHub](https://github.com/przemekzur/voxa/releases) : `.msi` ou `-setup.exe` pour Windows, le `.dmg` universel pour macOS, ou `.AppImage`, `.deb` ou `.rpm` pour Linux.
+- Lancez Voxa, touchez l\'orbe, saisissez une [clé API Gemini](https://aistudio.google.com/apikey) à l\'invite et autorisez le micro. OpenAI Realtime ou un daemon local se choisissent dans les réglages.
+- Ouvrez le menu engrenage, vérifiez les connecteurs et le mode d\'apprentissage, puis désactivez ce dont vous n\'avez pas besoin.
+- Voxa affiche son interface via WebView2, le moteur web basé sur Chromium que Microsoft fournit avec les versions modernes de Windows. Un runtime WebView2 à jour est nécessaire pour que l\'interface de l\'orbe et l\'interface vocale s\'affichent correctement. Les releases incluent des installateurs `
+- Voxa utilise WKWebView, le moteur de rendu web intégré d\'Apple, pour son interface. Tauri s\'appuyant sur le moteur fourni par le système plutôt que d\'en embarquer un, le comportement suit la version de WKWebView livrée avec votre version de macOS. La release inclut un `.dmg` universel pour Apple 
+- Voxa utilise WebKitGTK 4.1 pour son interface sous Linux. Il s\'agit d\'une version précise de WebKitGTK, pas d\'« un build WebKit quelconque » — vérifiez que votre distribution empaquette WebKitGTK 4.1 (ou une version compatible) avant l\'installation, car les versions plus anciennes des paquets de
+- Les trois plateformes exigent aussi Node.js 18 ou plus récent pour le serveur de connecteurs. Détails dans les [notes de plateforme](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md).
+- Que stocke et envoie Voxa ?
+- **Voxa lance à côté de l\'orbe un petit serveur d\'outils local dont les connecteurs sont activés par défaut.** Les points ci-dessous viennent de la documentation et du code source du projet ; PromptQuorum ne les a pas testés.
+- **Connecteurs :** askvoxa.dev en liste 21, dont météo, recherche web, GitHub, Spotify, minuteurs et listes. Les connecteurs en ligne envoient des requêtes à des services externes ; la recherche web utilise DuckDuckGo sauf autre fournisseur configuré.
+- **Données locales et contrôle :** un connecteur lit l\'historique de Claude Code sur l\'ordinateur, un connecteur d\'écran (Windows uniquement) transmet des captures à la session en cours, et un autre peut saisir des prompts dans les fenêtres d\'agents de code après confirmation.
+- **Mode d\'apprentissage :** `auto` par défaut. Les transcriptions de session sont enregistrées en JSON et supprimées après 30 jours, sauf autre durée. `explicit` ou `off` arrête la capture automatique.
+- **Analyse :** si une clé API Gemini est configurée, les notes d\'apprentissage peuvent être produites par une requête Gemini ; du contenu de transcription part alors chez Google.
+- **Serveur local :** il écoute sur 127.0.0.1. Son README indique que l\'API n\'a pas encore d\'authentification.
+- Quelles alternatives à Voxa existent ?
+- **Le choix le plus proche dépend de ce que vous voulez remplacer.** Ces tests et comparatifs présentent d\'autres voies :
+- [Test d\'Open Voice OS](/fr/power-local-llm/openvoiceos-review) : un assistant vocal open source pour Linux et Raspberry Pi.
+- [Test de Jarvis (Mac)](/fr/power-local-llm/jarvis-mac-review) : une IA vocale hors ligne pour macOS.
+- [Comparatif des apps vocales et audio locales](/fr/power-local-llm/local-llm-voice-audio-compared) : un panorama plus large des outils vocaux.
+- Oui, Voxa lui-même est gratuit sous licence MIT. Le modèle vocal peut être payant. Au 13 décembre 2026, la [grille tarifaire de Google](https://ai.google.dev/gemini-api/docs/pricing) affiche une offre gratuite pour les modèles Gemini Live, dont les données servent à améliorer les produits de Google.
+- Où trouver Voxa sur GitHub ?
+- Le code source est sur [github.com/przemekzur/voxa](https://github.com/przemekzur/voxa) et les installateurs sur la [page des releases](https://github.com/przemekzur/voxa/releases). La dernière version est la v1.5.0 du 18 septembre 2026. Le site officiel est [askvoxa.dev](https://askvoxa.dev/).
+- Voxa est-il un système d\'exploitation (« Voxa OS ») ?
+- Non. Voxa est une application de bureau pour Windows, macOS ou Linux. Elle ne remplace pas votre système d\'exploitation.
+- Faut-il Node.js pour utiliser Voxa ?
+- Oui, pour les outils et le cerveau de notes. Les [notes de version](https://github.com/przemekzur/voxa/releases) indiquent que l\'app démarre automatiquement son serveur de connecteurs et requiert Node.js 18 ou plus récent dans le PATH.
+- Voxa enregistre-t-il mes conversations ?
+- Par défaut, oui. Le mode `auto` conserve les transcriptions en fichiers JSON locaux pendant 30 jours et rédige des notes d\'apprentissage Markdown datées. Choisissez `explicit` ou `off` pour arrêter la capture automatique.
+- Est-ce le même Voxa que d\'autres produits du même nom ?
+- Non. Cet article porte sur l\'orbe de bureau open source d\'askvoxa.dev. D\'autres produits portent ce nom, par exemple un [assistant web pour Google Tasks et Agenda](https://www.producthunt.com/posts/voxa-pro).
+- https://github.com/przemekzur/voxa
+- README, code source et notes de plateforme.
+- https://github.com/przemekzur/voxa/releases
+- Numéros de version, dates et installateurs.
+- https://ai.google.dev/gemini-api/docs/pricing
+- Les prix de Google pour les modèles Live.
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- Page modèle gpt-realtime d\'OpenAI
+- Prix et statut de gpt-realtime selon OpenAI.
+- **Voxa es un asistente de voz de escritorio de código abierto bajo licencia MIT (Tauri v2) que funciona como un orbe flotante, siempre visible — tócalo para iniciar una conversación de voz en tiempo real.** No es exclusivamente local: puede usar modelos de voz en tiempo real en la nube (Gemini Live 
+- Última versión: v1.5.0, del 18 de septiembre de 2026, que añade los modelos Gemini 3.8 Live a la lista de ajustes
+- La versión más reciente en [GitHub](https://github.com/przemekzur/voxa/releases) es la v1.5.0 (18 de septiembre de 2026), que es también la última actualización del proyecto. Añadió gemini-3.8-live y gemini-3.8-live-extended-thinking a la lista de modelos; el modelo por defecto del código fuente sig
+- Voxa incluye un «cerebro» local en Markdown: una carpeta de archivos `.md` que puede buscar, leer y guardar por voz. Según el proyecto, funciona sin conexión y sin clave de API, y la carpeta puede ser una bóveda de Obsidian. Como Markdown es texto plano, los archivos se pueden leer y editar en cualq
+- **Daemon local autoalojado** — Voxa puede en cambio apuntar a un daemon local que tú configuras y ejecutas, manteniendo la inferencia del modelo de voz en tu propio equipo o red en lugar de enviar audio a un proveedor en la nube. Esta es la vía que hace que Voxa funcione como herramienta de IA local
+- **Voxa publica instaladores listos para usar, así que no hace falta compilar el código.** El servidor de herramientas incluido necesita Node.js en tu equipo.
+- Instala Node.js 18 o posterior y comprueba que esté en tu PATH.
+- Descarga el instalador desde las [releases de GitHub](https://github.com/przemekzur/voxa/releases): `.msi` o `-setup.exe` para Windows, el `.dmg` universal para macOS, o `.AppImage`, `.deb` o `.rpm` para Linux.
+- Abre Voxa, toca el orbe, introduce una [clave de API de Gemini](https://aistudio.google.com/apikey) cuando la pida y permite el micrófono. En Ajustes puedes elegir OpenAI Realtime o un daemon local.
+- Abre el menú del engranaje, revisa los conectores y el modo de aprendizaje y desactiva lo que no necesites.
+- Voxa renderiza su interfaz usando WebView2, el motor web basado en Chromium que Microsoft distribuye con las versiones modernas de Windows. Se necesita un runtime de WebView2 actualizado para que la interfaz del orbe y la UI de voz se muestren correctamente. Las releases incluyen instaladores `.msi`
+- Voxa usa WKWebView, el motor de renderizado web integrado de Apple, para su interfaz. Como Tauri se apoya en el motor provisto por el sistema en lugar de empaquetar el suyo propio, el comportamiento sigue la versión de WKWebView incluida en tu versión de macOS. La release incluye un `.dmg` universal
+- Voxa usa WebKitGTK 4.1 para su interfaz en Linux. Es una versión específica de WebKitGTK, no "cualquier build de WebKit" — confirma que tu distribución empaqueta WebKitGTK 4.1 (o una versión compatible) antes de instalar, ya que versiones de paquetes de distros más antiguas podrían no coincidir. Las
+- Las tres plataformas necesitan además Node.js 18 o posterior para el servidor de conectores. Más detalles en las [notas de plataforma](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md).
+- ¿Qué guarda y envía Voxa?
+- **Voxa ejecuta junto al orbe un pequeño servidor local de herramientas cuyos conectores vienen activados por defecto.** Los puntos siguientes proceden de la documentación y el código fuente del proyecto; PromptQuorum no los ha probado.
+- **Conectores:** askvoxa.dev enumera 21, entre ellos el tiempo, búsqueda web, GitHub, Spotify, temporizadores y listas. Los conectores en línea envían peticiones a servicios externos; la búsqueda web usa DuckDuckGo salvo que configures otro proveedor.
+- **Datos locales y control:** un conector lee el historial de Claude Code del equipo, un conector de pantalla (solo Windows) pasa capturas a la sesión en curso y otro puede escribir prompts en ventanas de agentes de código tras una confirmación.
+- **Modo de aprendizaje:** el valor por defecto es `auto`. Guarda las transcripciones de cada sesión como archivos JSON y las borra a los 30 días, salvo que cambies el plazo. `explicit` u `off` detiene la captura automática.
+- **Análisis:** si hay una clave de API de Gemini configurada, las notas de aprendizaje pueden generarse con una petición a Gemini, y el contenido de la transcripción llega a Google.
+- **Servidor local:** escucha en 127.0.0.1. Su README indica que la API todavía no tiene autenticación.
+- ¿Qué alternativas a Voxa hay?
+- **La opción más cercana depende de qué quieras sustituir.** Estos análisis y comparativas muestran otros caminos:
+- [Análisis de Open Voice OS](/es/power-local-llm/openvoiceos-review): un asistente de voz de código abierto para Linux y Raspberry Pi.
+- [Análisis de Jarvis (Mac)](/es/power-local-llm/jarvis-mac-review): IA de voz sin conexión para macOS.
+- [Comparativa de apps locales de voz y audio](/es/power-local-llm/local-llm-voice-audio-compared): un panorama más amplio de herramientas de voz.
+- Sí, Voxa es gratuito bajo licencia MIT. El modelo de voz puede tener coste. A 13 de diciembre de 2026, la [lista de precios de Google](https://ai.google.dev/gemini-api/docs/pricing) muestra un nivel gratuito para los modelos Gemini Live, cuyos datos se usan para mejorar los productos de Google. En e
+- ¿Dónde está Voxa en GitHub?
+- El código fuente está en [github.com/przemekzur/voxa](https://github.com/przemekzur/voxa) y los instaladores en la [página de releases](https://github.com/przemekzur/voxa/releases). La última versión es la v1.5.0 del 18 de septiembre de 2026. El sitio oficial es [askvoxa.dev](https://askvoxa.dev/).
+- ¿Es Voxa un sistema operativo («Voxa OS»)?
+- No. Voxa es una aplicación de escritorio para Windows, macOS o Linux. No sustituye a tu sistema operativo.
+- ¿Necesito Node.js para usar Voxa?
+- Sí, para las herramientas y el cerebro de notas. Las [notas de la versión](https://github.com/przemekzur/voxa/releases) indican que la app arranca sola su servidor de conectores y necesita Node.js 18 o posterior en el PATH.
+- ¿Guarda Voxa mis conversaciones?
+- Por defecto, sí. El modo `auto` conserva las transcripciones como archivos JSON locales durante 30 días y redacta notas de aprendizaje en Markdown con fecha. Usa `explicit` u `off` para detener la captura automática.
+- ¿Es el mismo Voxa que otros productos con ese nombre?
+- No. Este análisis trata del orbe de escritorio de código abierto de askvoxa.dev. Otros productos usan el nombre, por ejemplo un [asistente web para Google Tasks y Calendar](https://www.producthunt.com/posts/voxa-pro).
+- https://github.com/przemekzur/voxa
+- README, código fuente y notas de plataforma.
+- https://github.com/przemekzur/voxa/releases
+- Números de versión, fechas e instaladores.
+- https://ai.google.dev/gemini-api/docs/pricing
+- Precios de la API de Gemini
+- Precios de Google para los modelos Live.
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- Página del modelo gpt-realtime de OpenAI
+- Precio y estado de gpt-realtime según OpenAI.
+- **O Voxa é um assistente de voz de desktop de código aberto sob licença MIT (Tauri v2) que funciona como um orbe flutuante, sempre visível — toque nele para iniciar uma conversa de voz em tempo real.** Ele não é exclusivamente local: pode usar modelos de voz em tempo real na nuvem (Gemini Live ou Op
+- Última versão: v1.5.0, de 18 de setembro de 2026, que adiciona os modelos Gemini 3.8 Live à lista de configurações
+- O que o Voxa armazena e envia
+- A versão mais recente no [GitHub](https://github.com/przemekzur/voxa/releases) é a v1.5.0 (18 de setembro de 2026), que também é a última atualização do projeto. Ela adicionou gemini-3.8-live e gemini-3.8-live-extended-thinking à lista de modelos; o modelo padrão no código-fonte continua sendo gemin
+- O Voxa vem com um “cérebro” local em Markdown: uma pasta de arquivos `.md` que ele pode pesquisar, ler e salvar por voz. Segundo o projeto, isso funciona offline e sem chave de API, e a pasta pode ser um cofre do Obsidian. Como Markdown é texto puro, os arquivos continuam legíveis e editáveis em qua
+- **Daemon local auto-hospedado** — o Voxa pode, em vez disso, apontar para um daemon local que você mesmo configura e executa, mantendo a inferência do modelo de voz no seu próprio computador ou rede em vez de enviar áudio a um provedor em nuvem. Esse é o caminho que faz o Voxa funcionar como ferrame
+- **O Voxa publica instaladores prontos, então não é preciso compilar o código.** O servidor de ferramentas incluído precisa do Node.js no computador.
+- Instale o Node.js 18 ou mais recente e confirme que ele está no PATH.
+- Baixe o instalador nas [releases do GitHub](https://github.com/przemekzur/voxa/releases): `.msi` ou `-setup.exe` para Windows, o `.dmg` universal para macOS, ou `.AppImage`, `.deb` ou `.rpm` para Linux.
+- Abra o Voxa, toque no orbe, informe uma [chave de API do Gemini](https://aistudio.google.com/apikey) quando pedido e permita o microfone. Nas configurações dá para escolher OpenAI Realtime ou um daemon local.
+- Abra o menu de engrenagem, revise os conectores e o modo de aprendizado e desligue o que você não precisa.
+- O Voxa renderiza sua interface usando o WebView2, o mecanismo web baseado em Chromium que a Microsoft distribui com versões modernas do Windows. Um runtime WebView2 atualizado é necessário para que a interface do orbe e a UI de voz sejam exibidas corretamente. As releases incluem instaladores `.msi`
+- O Voxa usa o WKWebView, o mecanismo de renderização web integrado da Apple, para sua interface. Como o Tauri depende do mecanismo fornecido pelo sistema operacional em vez de empacotar o seu próprio, o comportamento segue a versão do WKWebView que acompanha a sua versão do macOS. A release inclui um
+- O Voxa usa o WebKitGTK 4.1 para sua interface no Linux. Trata-se de uma versão específica do WebKitGTK, não "qualquer build do WebKit" — confirme se a sua distribuição empacota o WebKitGTK 4.1 (ou uma versão compatível) antes de instalar, já que versões mais antigas de pacotes de distribuições podem
+- As três plataformas também precisam do Node.js 18 ou mais recente para o servidor de conectores. Detalhes nas [notas de plataforma](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md).
+- O que o Voxa armazena e envia?
+- **O Voxa roda, junto do orbe, um pequeno servidor local de ferramentas cujos conectores vêm ligados por padrão.** Os pontos abaixo vêm da documentação e do código-fonte do projeto; a PromptQuorum não os testou.
+- **Conectores:** o askvoxa.dev lista 21, incluindo clima, busca na web, GitHub, Spotify, timers e listas. Conectores online enviam requisições a serviços externos; a busca na web usa o DuckDuckGo, a menos que você configure outro provedor.
+- **Dados locais e controle:** um conector lê o histórico do Claude Code no computador, um conector de tela (só Windows) envia capturas para a sessão em andamento e outro pode digitar prompts em janelas de agentes de código após uma confirmação.
+- **Modo de aprendizado:** o padrão é `auto`. Ele salva as transcrições das sessões em arquivos JSON, apagados após 30 dias, a menos que você mude o prazo. `explicit` ou `off` interrompe a captura automática.
+- **Análise:** quando há uma chave de API do Gemini configurada, as notas de aprendizado podem ser geradas por uma requisição ao Gemini, e o conteúdo da transcrição vai para o Google.
+- **Servidor local:** ele escuta em 127.0.0.1. O README informa que a API ainda não tem autenticação.
+- Quais são as alternativas ao Voxa?
+- **A opção mais próxima depende do que você quer substituir.** Estas análises e comparações mostram outros caminhos:
+- [Análise do Open Voice OS](/pt/power-local-llm/openvoiceos-review): um assistente de voz de código aberto para Linux e Raspberry Pi.
+- [Análise do Jarvis (Mac)](/pt/power-local-llm/jarvis-mac-review): IA de voz offline para macOS.
+- [Comparação de apps locais de voz e áudio](/pt/power-local-llm/local-llm-voice-audio-compared): um panorama mais amplo de ferramentas de voz.
+- Sim, o Voxa é gratuito sob a licença MIT. O modelo de voz pode ter custo. Em 13 de dezembro de 2026, a [tabela de preços do Google](https://ai.google.dev/gemini-api/docs/pricing) mostra um nível gratuito para os modelos Gemini Live, cujos dados são usados para melhorar os produtos do Google. No níve
+- Onde está o Voxa no GitHub?
+- O código-fonte está em [github.com/przemekzur/voxa](https://github.com/przemekzur/voxa) e os instaladores na [página de releases](https://github.com/przemekzur/voxa/releases). A versão mais recente é a v1.5.0, de 18 de setembro de 2026. O site oficial é [askvoxa.dev](https://askvoxa.dev/).
+- O Voxa é um sistema operacional (“Voxa OS”)?
+- Não. O Voxa é um app de desktop para Windows, macOS ou Linux. Ele não substitui o seu sistema operacional.
+- Preciso do Node.js para usar o Voxa?
+- Sim, para as ferramentas e o cérebro de notas. As [notas da versão](https://github.com/przemekzur/voxa/releases) dizem que o app inicia sozinho o servidor de conectores e precisa do Node.js 18 ou mais recente no PATH.
+- O Voxa salva minhas conversas?
+- Por padrão, sim. O modo `auto` guarda as transcrições em arquivos JSON locais por 30 dias e escreve notas de aprendizado em Markdown com data. Use `explicit` ou `off` para parar a captura automática.
+- É o mesmo Voxa de outros produtos com esse nome?
+- Não. Esta análise trata do orbe de desktop de código aberto do askvoxa.dev. Outros produtos usam o nome, por exemplo um [assistente web para Google Tasks e Agenda](https://www.producthunt.com/posts/voxa-pro).
+- https://github.com/przemekzur/voxa
+- README, código-fonte e notas de plataforma.
+- https://github.com/przemekzur/voxa/releases
+- Números de versão, datas e instaladores.
+- https://ai.google.dev/gemini-api/docs/pricing
+- Preços do Google para os modelos Live.
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- Página do modelo gpt-realtime da OpenAI
+- Preço e status do gpt-realtime segundo a OpenAI.
+- **Voxaは、フローティングの常時最前面表示オーブとして動作する、MITライセンスのオープンソースデスクトップ音声アシスタント（Tauri v2）です。タップするとリアルタイム音声会話が始まります。** 完全にローカルというわけではなく、クラウドのリアルタイム音声モデル（Gemini LiveまたはOpenAI Realtime）か、自分で設定するセルフホスト型のローカルデーモンを使用でき、メモは自分のマシン上にプレーンなMarkdownファイルとして保存されます。[GitHub](https://github.com/przemekzur/voxa/releases)に掲載されている最新版
+- 最新版：v1.5.0（2026年9月18日）。設定のモデル一覧にGemini 3.8 Liveが追加されました
+- [GitHub](https://github.com/przemekzur/voxa/releases)の最新版はv1.5.0（2026年9月18日）で、これがプロジェクトの最終更新でもあります。モデル一覧にgemini-3.8-liveとgemini-3.8-live-extended-thinkingが追加されました。ソースコード上の既定モデルは引き続きgemini-3.1-flash-live-previewです。
+- Voxaにはローカルの「Markdownブレイン」が付属します。`.md`ファイルのフォルダーで、音声で検索・閲覧・保存ができます。プロジェクトによれば、オフラインかつAPIキーなしで動作し、Obsidianの保管庫を指定することもできます。Markdownはプレーンテキストなので、Voxaが起動していなくても任意のエディターで読み書きできます。
+- **セルフホスト型のローカルデーモン** — 代わりにVoxaを、自分で設定・実行するローカルデーモンに向けることもできる。これにより音声モデルの推論を自分のマシンやネットワーク上に留め、クラウドプロバイダーへ音声を送信しない。この経路がVoxaをローカルAIツールとして機能させるものだが、これは追加の設定作業であり、デーモンを自分で設定・実行する必要があるソースコードによると、VoxaはWebSocket（既定は`ws://127.0.0.1:7142/voxa`）でデーモンに接続します。音声認識、モデル実行、音声合成はデーモン側で行う必要があり、方式はプッシュトゥトークです。デーモンはVo
+- **Voxaはビルド済みのインストーラーを公開しているため、ソースからのビルドは不要です。** 同梱のツールサーバーにはNode.jsが必要です。
+- Node.js 18以降をインストールし、PATHに通っていることを確認します。
+- [GitHubのリリース](https://github.com/przemekzur/voxa/releases)からインストーラーを入手します。Windowsは`.msi`または`-setup.exe`、macOSはユニバーサル版`.dmg`、Linuxは`.AppImage`、`.deb`、`.rpm`です。
+- Voxaを起動してオーブをタップし、求められたら[Gemini APIキー](https://aistudio.google.com/apikey)を入力してマイクを許可します。OpenAI Realtimeやローカルデーモンは設定で選べます。
+- 歯車メニューを開き、コネクターと学習モードを確認して、不要なものはオフにします。
+- Voxaは、Microsoftが最新のWindowsに同梱するChromiumベースのWebエンジンであるWebView2を使ってUIを描画する。オーブUIと音声UIが正しく表示されるには、最新のWebView2ランタイムが必要。リリースには`.msi`と`-setup.exe`のインストーラーがあります。
+- VoxaはUIにAppleの組み込みWebレンダリングエンジンであるWKWebViewを使用する。TauriはOS自身のエンジンに依存し独自のものを同梱しないため、動作は使用中のmacOSに付属するWKWebViewのバージョンに従う。リリースにはApple SiliconとIntel向けのユニバーサル`.dmg`があります。アプリ設定上の最低要件はmacOS 10.15です。
+- VoxaはLinux上のUIにWebKitGTK 4.1を使用する。これは「何らかのWebKitビルド」ではなく特定バージョンのWebKitGTKであるため、インストール前に自分のディストリビューションがWebKitGTK 4.1（または互換バージョン）をパッケージしているか確認すること。古いディストリビューションのパッケージバージョンでは一致しない可能性がある。リリースには`.AppImage`、`.deb`、`.rpm`があります。マイク利用にはWebKitGTK 2.38以降が必要と対応状況の文書にあります。
+- 3つのOSすべてで、コネクターサーバー用にNode.js 18以降も必要です。詳細は[プラットフォームの注意事項](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md)をご覧ください。
+- **Voxaはオーブと並行して小さなローカルのツールサーバーを動かし、コネクターは既定で有効です。** 以下はプロジェクトの文書とソースコードに基づくもので、PromptQuorumは検証していません。
+- **コネクター：** askvoxa.devには、天気、ウェブ検索、GitHub、Spotify、タイマー、リストなど21種類が掲載されています。オンラインのコネクターは外部サービスにリクエストを送ります。ウェブ検索は、別のプロバイダーを設定しなければDuckDuckGoを使います。
+- **ローカルデータと操作：** あるコネクターはPC内のClaude Code履歴を読み取り、画面コネクター（Windowsのみ）はスクリーンショットを通話中のセッションに渡し、別のコネクターは確認後にコーディングエージェントの画面へ指示を入力できます。
+- **学習モード：** 既定は`auto`です。セッションの書き起こしをJSONファイルとして保存し、期間を変えない限り30日後に削除します。`explicit`または`off`で自動記録を止められます。
+- **振り返り処理：** Gemini APIキーを設定していると、学習メモがGeminiへのリクエストで生成されることがあり、書き起こしの内容がGoogleに送られます。
+- **ローカルサーバー：** 127.0.0.1で待ち受けます。READMEには、APIにはまだ認証がないと書かれています。
+- **どれが近いかは、何を置き換えたいかで変わります。** 次のレビューと比較で別の選択肢を確認できます。
+- [Open Voice OSレビュー](/ja/power-local-llm/openvoiceos-review)：LinuxとRaspberry Pi向けのオープンソース音声アシスタント。
+- [Jarvis（Mac）レビュー](/ja/power-local-llm/jarvis-mac-review)：macOS向けのオフライン音声AI。
+- [ローカル音声・オーディオアプリ比較](/ja/power-local-llm/local-llm-voice-audio-compared)：音声ツールをより広く見渡せます。
+- はい。Voxa本体はMITライセンスで無料です。ただし音声モデルは有料になる場合があります。2026年12月13日時点の[Googleの料金表](https://ai.google.dev/gemini-api/docs/pricing)では、Gemini Liveの各モデルに無料枠があり、無料枠のデータはGoogleの製品改善に使われます。有料の場合、音声入力は100万トークンあたり3.00米ドル、音声出力は12.00米ドルです。[OpenAIのgpt-realtime](https://developers.openai.com/api/docs/models/gpt-realtime)は
+- ソースコードは[github.com/przemekzur/voxa](https://github.com/przemekzur/voxa)、インストーラーは[リリースページ](https://github.com/przemekzur/voxa/releases)にあります。最新版は2026年9月18日のv1.5.0です。公式サイトは[askvoxa.dev](https://askvoxa.dev/)です。
+- いいえ。VoxaはWindows、macOS、Linuxで動くデスクトップアプリで、OSを置き換えるものではありません。
+- はい。ツールとメモ機能に必要です。[リリースノート](https://github.com/przemekzur/voxa/releases)によると、アプリは同梱のコネクターサーバーを自動で起動し、PATH上のNode.js 18以降を必要とします。
+- 既定では保存します。学習モード`auto`は、書き起こしをローカルのJSONファイルとして30日間保持し、日付付きのMarkdown学習メモを作成します。`explicit`か`off`にすると自動記録は止まります。
+- いいえ。本レビューはaskvoxa.devのオープンソースのデスクトップ向けオーブを扱います。同じ名前を使う製品は他にもあり、例えば[Google ToDoリストとカレンダー向けのウェブアシスタント](https://www.producthunt.com/posts/voxa-pro)があります。
+- https://github.com/przemekzur/voxa
+- README、ソースコード、プラットフォームの注意事項。
+- https://github.com/przemekzur/voxa/releases
+- https://ai.google.dev/gemini-api/docs/pricing
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- OpenAIのgpt-realtimeモデルページ
+- OpenAIが示すgpt-realtimeの料金と状態。
+- **Voxa是一款MIT许可的开源桌面语音助手（基于Tauri v2构建），以浮动、始终置顶的悬浮球形式运行——点击即可开始实时语音对话。** 它并非完全本地运行：既可以使用云端实时语音模型（Gemini Live或OpenAI Realtime），也可以使用用户自行配置的自托管本地守护进程，并将笔记以纯Markdown文件形式保存在用户自己的机器上。[GitHub](https://github.com/przemekzur/voxa/releases)上列出的最新版本是2026年9月18日发布的v1.5.0。
+- 最新版本：v1.5.0（2026年9月18日），在设置的模型列表中加入了Gemini 3.8 Live模型
+- [GitHub](https://github.com/przemekzur/voxa/releases)上的最新版本是v1.5.0（2026年9月18日），这也是该项目最近一次更新。该版本在模型列表中加入了gemini-3.8-live和gemini-3.8-live-extended-thinking；源代码中的默认模型仍是gemini-3.1-flash-live-preview。
+- Voxa自带一个本地Markdown“笔记大脑”：一个存放`.md`文件的文件夹，可以用语音搜索、读取和保存。项目方称该功能可离线运行、无需API密钥，也可以指向Obsidian仓库。Markdown是纯文本，即使Voxa没有运行，这些文件也能在任何编辑器中阅读和修改。
+- **自托管本地守护进程**——Voxa也可以指向用户自行配置和运行的本地守护进程，将语音模型推理保留在自己的机器或网络上，而不是将音频发送给云端提供商。这条路径才是让Voxa发挥本地AI工具作用的方式，但这需要用户额外完成设置：必须自行配置并运行该守护进程。根据源代码，Voxa通过WebSocket连接守护进程（默认`ws://127.0.0.1:7142/voxa`）。语音识别、模型推理和语音合成都需由守护进程完成，并采用按键说话模式。Voxa不附带守护进程。
+- **Voxa提供现成的安装包，无需从源代码编译。** 附带的工具服务器需要电脑上装有Node.js。
+- 安装Node.js 18或更高版本，并确认它在PATH中。
+- 从[GitHub发布页](https://github.com/przemekzur/voxa/releases)下载安装包：Windows用`.msi`或`-setup.exe`，macOS用通用版`.dmg`，Linux用`.AppImage`、`.deb`或`.rpm`。
+- 启动Voxa并点按光球，按提示输入[Gemini API密钥](https://aistudio.google.com/apikey)并允许使用麦克风。也可在设置中改用OpenAI Realtime或本地守护进程。
+- 打开齿轮菜单，检查连接器和学习模式，关闭不需要的功能。
+- Voxa使用WebView2渲染界面，这是微软随现代版Windows附带的基于Chromium的Web引擎。需要最新的WebView2运行时，悬浮球界面和语音UI才能正确显示。发布版本包含`.msi`和`-setup.exe`安装包。
+- Voxa使用苹果内置的Web渲染引擎WKWebView来渲染界面。由于Tauri依赖操作系统提供的引擎而非自带引擎，其行为会随macOS版本自带的WKWebView版本而变化。发布版本包含适用于Apple Silicon和Intel的通用`.dmg`；应用配置要求最低macOS 10.15。
+- Voxa在Linux上使用WebKitGTK 4.1渲染界面。这是一个具体的WebKitGTK版本，而非"任意WebKit构建版本"——安装前请确认所用发行版打包了WebKitGTK 4.1（或兼容版本），因为较旧的发行版软件包版本可能不匹配。发布版本包含`.AppImage`、`.deb`和`.rpm`包。平台说明要求WebKitGTK 2.38或更高版本才能使用麦克风。
+- 三个平台还都需要Node.js 18或更高版本来运行连接器服务器。详见[平台说明](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md)。
+- **Voxa会在光球旁运行一个小型本地工具服务器，其连接器默认开启。** 以下内容来自项目文档和源代码，PromptQuorum未做测试。
+- **连接器：** askvoxa.dev列出21个，包括天气、网页搜索、GitHub、Spotify、计时器和清单。联网连接器会向外部服务发送请求；网页搜索默认使用DuckDuckGo，除非另行配置。
+- **本地数据与控制：** 有一个连接器读取本机的Claude Code历史记录；屏幕连接器（仅Windows）把截图传入当前语音会话；另一个在确认后可向编程代理窗口输入指令。
+- **学习模式：** 默认为`auto`。会话文字记录以JSON文件保存，除非修改保留期限，否则30天后删除。设为`explicit`或`off`即停止自动记录。
+- **复盘处理：** 配置了Gemini API密钥时，学习笔记可能通过Gemini请求生成，此时文字记录内容会发送给Google。
+- **本地服务器：** 监听127.0.0.1。其README说明该API目前还没有身份验证。
+- **最合适的选择取决于你想替换什么。** 以下评测和对比介绍了其他路径：
+- [Open Voice OS评测](/zh/power-local-llm/openvoiceos-review)：面向Linux和Raspberry Pi的开源语音助手。
+- [Jarvis（Mac）评测](/zh/power-local-llm/jarvis-mac-review)：macOS上的离线语音AI。
+- [本地语音与音频应用对比](/zh/power-local-llm/local-llm-voice-audio-compared)：更全面的语音工具概览。
+- 是的，Voxa本身以MIT许可证免费提供。语音模型可能收费。截至2026年12月13日，[Google价目表](https://ai.google.dev/gemini-api/docs/pricing)显示Gemini Live模型有免费层级，免费层级的数据会用于改进Google产品。付费使用时，音频输入每百万token为$3.00，音频输出为$12.00。[OpenAI的gpt-realtime](https://developers.openai.com/api/docs/models/gpt-realtime)标价为$32和$64，并标注为已弃用。
+- 源代码位于[github.com/przemekzur/voxa](https://github.com/przemekzur/voxa)，安装包在[发布页面](https://github.com/przemekzur/voxa/releases)。最新版本是2026年9月18日的v1.5.0。官方网站为[askvoxa.dev](https://askvoxa.dev/)。
+- 不是。Voxa是运行在Windows、macOS或Linux上的桌面应用，并不替代操作系统。
+- 需要，工具和笔记功能依赖它。[版本说明](https://github.com/przemekzur/voxa/releases)称应用会自动启动附带的连接器服务器，需要PATH中有Node.js 18或更高版本。
+- 默认会。学习模式`auto`将会话文字记录以本地JSON文件保存30天，并撰写带日期的Markdown学习笔记。改为`explicit`或`off`即可停止自动记录。
+- 不是。本评测针对askvoxa.dev的开源桌面语音光球。还有其他产品使用这一名称，例如一款[面向Google Tasks和日历的网页助手](https://www.producthunt.com/posts/voxa-pro)。
+- https://github.com/przemekzur/voxa
+- https://github.com/przemekzur/voxa/releases
+- https://ai.google.dev/gemini-api/docs/pricing
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- OpenAI给出的gpt-realtime价格与状态。
+- **Voxa مساعد صوتي مفتوح المصدر لسطح المكتب برخصة MIT (مبني على Tauri v2) يعمل ككرة عائمة تظل دائماً في المقدمة — انقر عليها لبدء محادثة صوتية فورية.** وهو ليس محلياً حصرياً: يمكنه استخدام نماذج صوتية سحابية فورية (Gemini Live أو OpenAI Realtime) أو خدمة خلفية محلية ذاتية الاستضافة يقوم المستخدم بتهي
+- أحدث إصدار: v1.5.0 بتاريخ 18 سبتمبر 2026، ويضيف نماذج Gemini 3.8 Live إلى قائمة الإعدادات
+- ما الذي يحفظه Voxa ويرسله
+- أحدث إصدار على [GitHub](https://github.com/przemekzur/voxa/releases) هو v1.5.0 (18 سبتمبر 2026)، وهو أيضاً آخر تحديث للمشروع. أضاف gemini-3.8-live وgemini-3.8-live-extended-thinking إلى قائمة النماذج، بينما لا يزال النموذج الافتراضي في الكود المصدري هو gemini-3.1-flash-live-preview.
+- يأتي Voxa مع «دماغ» محلي بصيغة Markdown: مجلد من ملفات `.md` يمكنه البحث فيه وقراءته والحفظ فيه بالصوت. ووفق المشروع يعمل ذلك دون اتصال ودون مفتاح API، ويمكن توجيهه إلى خزنة Obsidian. ولأن Markdown نص عادي تبقى الملفات قابلة للقراءة والتعديل في أي محرر، سواء كان Voxa يعمل أم لا.
+- **الخدمة الخلفية المحلية ذاتية الاستضافة** — يمكن لـ Voxa بدلاً من ذلك توجيه الاتصال إلى خدمة خلفية محلية يقوم المستخدم بتهيئتها وتشغيلها بنفسه، مما يبقي استدلال النموذج الصوتي على جهازه أو شبكته الخاصة بدلاً من إرسال الصوت إلى مزود سحابي. هذا هو المسار الذي يجعل Voxa يعمل كأداة ذكاء اصطناعي محلية، 
+- **ينشر Voxa ملفات تثبيت جاهزة، فلا حاجة إلى بنائه من المصدر.** ويحتاج خادم الأدوات المرفق إلى Node.js على جهازك.
+- ثبّت Node.js 18 أو أحدث وتأكد من وجوده في PATH.
+- نزّل ملف التثبيت من [إصدارات GitHub](https://github.com/przemekzur/voxa/releases): ‏`.msi` أو `-setup.exe` لنظام Windows، و`.dmg` الشامل لنظام macOS، أو `.AppImage` أو `.deb` أو `.rpm` لنظام Linux.
+- شغّل Voxa واضغط على الكرة، وأدخل [مفتاح Gemini API](https://aistudio.google.com/apikey) عند الطلب واسمح باستخدام الميكروفون. ويمكن اختيار OpenAI Realtime أو daemon محلي من الإعدادات.
+- افتح قائمة الترس وراجع الموصلات ووضع التعلم، وأوقف ما لا تحتاج إليه.
+- يعرض Voxa واجهته باستخدام WebView2، وهو محرك الويب المبني على Chromium الذي توزعه Microsoft مع إصدارات Windows الحديثة. يلزم وجود إصدار حديث من WebView2 حتى تظهر واجهة الكرة وواجهة الصوت بشكل صحيح. تتضمن الإصدارات ملفي تثبيت `.msi` و`-setup.exe`.
+- يستخدم Voxa محرك WKWebView المدمج الخاص بشركة Apple لعرض واجهته. ولأن Tauri يعتمد على المحرك الذي يوفره نظام التشغيل بدلاً من تضمين محرك خاص به، فإن السلوك يتبع إصدار WKWebView المرفق بإصدار macOS المستخدم. يتضمن الإصدار ملف `.dmg` شاملاً لمعالجات Apple Silicon وIntel، وتحدد إعدادات التطبيق macOS 10
+- يستخدم Voxa على Linux محرك WebKitGTK 4.1 لعرض واجهته. وهذا إصدار محدد من WebKitGTK وليس "أي بناء WebKit" — تحقق قبل التثبيت من أن توزيعتك تحزم WebKitGTK 4.1 (أو إصداراً متوافقاً)، إذ قد لا تتطابق إصدارات الحزم الأقدم في بعض التوزيعات. تتضمن الإصدارات حزم `.AppImage` و`.deb` و`.rpm`. وتشترط ملاحظات ا
+- تحتاج المنصات الثلاث أيضاً إلى Node.js 18 أو أحدث لتشغيل خادم الموصلات. التفاصيل في [ملاحظات المنصات](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md).
+- ما الذي يحفظه Voxa ويرسله؟
+- **يشغّل Voxa إلى جانب الكرة خادم أدوات محلياً صغيراً تكون موصلاته مفعّلة افتراضياً.** النقاط التالية مأخوذة من وثائق المشروع وكوده المصدري، ولم تختبرها PromptQuorum.
+- **الموصلات:** يسرد askvoxa.dev ‏21 موصلاً، منها الطقس والبحث في الويب وGitHub وSpotify والمؤقتات والقوائم. وترسل الموصلات المتصلة بالإنترنت طلبات إلى خدمات خارجية، ويستخدم البحث DuckDuckGo ما لم تضبط مزوداً آخر.
+- **البيانات المحلية والتحكم:** يقرأ أحد الموصلات سجل Claude Code على الجهاز، ويمرر موصل الشاشة (Windows فقط) لقطات إلى الجلسة الجارية، ويستطيع آخر كتابة أوامر في نوافذ وكلاء البرمجة بعد تأكيد.
+- **وضع التعلم:** الافتراضي هو `auto`. يحفظ نصوص الجلسات في ملفات JSON تُحذف بعد 30 يوماً ما لم تغيّر المدة. ويوقف `explicit` أو `off` الالتقاط التلقائي.
+- **المعالجة اللاحقة:** عند ضبط مفتاح Gemini API قد تُنتج ملاحظات التعلم بطلب إلى Gemini، فيصل محتوى النص المفرّغ إلى Google.
+- **الخادم المحلي:** يستمع على 127.0.0.1. ويذكر ملف README الخاص به أن الواجهة البرمجية لا تملك مصادقة بعد.
+- **يعتمد الخيار الأقرب على ما تريد استبداله.** تعرض هذه المراجعات والمقارنات مسارات أخرى:
+- [مراجعة Open Voice OS](/ar/power-local-llm/openvoiceos-review): مساعد صوتي مفتوح المصدر لنظام Linux وأجهزة Raspberry Pi.
+- [مراجعة Jarvis (Mac)](/ar/power-local-llm/jarvis-mac-review): ذكاء اصطناعي صوتي دون اتصال لنظام macOS.
+- [مقارنة تطبيقات الصوت المحلية](/ar/power-local-llm/local-llm-voice-audio-compared): نظرة أوسع على أدوات الصوت.
+- نعم، Voxa نفسه مجاني برخصة MIT، لكن النموذج الصوتي قد يكون مدفوعاً. حتى 13 ديسمبر 2026 تعرض [قائمة أسعار Google](https://ai.google.dev/gemini-api/docs/pricing) فئة مجانية لنماذج Gemini Live، وتُستخدم بياناتها لتحسين منتجات Google. وفي الاستخدام المدفوع يبلغ سعر مليون رمز من الصوت المدخل 3.00 دولارات
+- الكود المصدري على [github.com/przemekzur/voxa](https://github.com/przemekzur/voxa)، وملفات التثبيت في [صفحة الإصدارات](https://github.com/przemekzur/voxa/releases). أحدث إصدار هو v1.5.0 بتاريخ 18 سبتمبر 2026، والموقع الرسمي هو [askvoxa.dev](https://askvoxa.dev/).
+- هل Voxa نظام تشغيل («Voxa OS»)؟
+- لا. Voxa تطبيق سطح مكتب يعمل على Windows أو macOS أو Linux، ولا يحل محل نظام التشغيل.
+- هل أحتاج إلى Node.js لتشغيل Voxa؟
+- نعم، من أجل الأدوات ودماغ الملاحظات. تذكر [ملاحظات الإصدار](https://github.com/przemekzur/voxa/releases) أن التطبيق يشغّل خادم الموصلات المرفق تلقائياً ويحتاج إلى Node.js 18 أو أحدث في PATH.
+- نعم افتراضياً. يحتفظ وضع `auto` بنصوص الجلسات في ملفات JSON محلية لمدة 30 يوماً ويكتب ملاحظات تعلم مؤرخة بصيغة Markdown. اختر `explicit` أو `off` لإيقاف الالتقاط التلقائي.
+- هل هو نفسه المنتجات الأخرى التي تحمل اسم Voxa؟
+- لا. تتناول هذه المراجعة كرة سطح المكتب مفتوحة المصدر من askvoxa.dev. وهناك منتجات أخرى بالاسم نفسه، منها [مساعد ويب لمهام Google والتقويم](https://www.producthunt.com/posts/voxa-pro).
+- https://github.com/przemekzur/voxa
+- ملف README والكود المصدري وملاحظات المنصات.
+- https://github.com/przemekzur/voxa/releases
+- أرقام الإصدارات وتواريخها وملفات التثبيت.
+- https://ai.google.dev/gemini-api/docs/pricing
+- أسعار Google لنماذج Live.
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- صفحة نموذج gpt-realtime لدى OpenAI
+- السعر والحالة وفق OpenAI.
+- **Voxa는 항상 최상단에 표시되는 플로팅 오브 형태로 작동하는 MIT 라이선스 오픈소스 데스크톱 음성 어시스턴트(Tauri v2 기반)입니다. 탭하면 실시간 음성 대화가 시작됩니다.** 완전히 로컬로만 작동하지는 않습니다. 클라우드 실시간 음성 모델(Gemini Live 또는 OpenAI Realtime)이나 사용자가 직접 설정하는 셀프 호스팅 로컬 데몬을 사용할 수 있으며, 메모는 순수 Markdown 파일로 사용자 자신의 기기에 저장됩니다. [GitHub](https://github.com/przemekzur/voxa/rel
+- 최신 버전: v1.5.0(2026년 9월 18일). 설정의 모델 목록에 Gemini 3.8 Live 모델이 추가되었습니다
+- [GitHub](https://github.com/przemekzur/voxa/releases)의 최신 버전은 v1.5.0(2026년 9월 18일)이며, 이것이 프로젝트의 마지막 업데이트이기도 합니다. 모델 목록에 gemini-3.8-live와 gemini-3.8-live-extended-thinking이 추가되었습니다. 소스 코드의 기본 모델은 여전히 gemini-3.1-flash-live-preview입니다.
+- Voxa에는 로컬 Markdown ‘브레인’이 함께 제공됩니다. `.md` 파일 폴더를 음성으로 검색하고 읽고 저장할 수 있습니다. 프로젝트 설명에 따르면 오프라인에서 API 키 없이 작동하며 Obsidian 보관함을 지정할 수도 있습니다. Markdown은 일반 텍스트이므로 Voxa를 실행하지 않아도 어떤 편집기에서든 읽고 수정할 수 있습니다.
+- **셀프 호스팅 로컬 데몬** — Voxa는 대신 사용자가 직접 설정하고 실행하는 로컬 데몬을 가리키도록 할 수 있으며, 이를 통해 오디오를 클라우드 제공업체로 보내지 않고 음성 모델 추론을 자신의 기기나 네트워크에 유지합니다. 이것이 Voxa를 로컬 AI 도구로 작동하게 만드는 경로이지만, 이는 추가 설정 작업이 필요하며, 사용자가 데몬을 직접 설정하고 실행해야 합니다. 소스 코드에 따르면 Voxa는 WebSocket(기본값 `ws://127.0.0.1:7142/voxa`)으로 데몬에 연결합니다. 음성 인식, 모델 실행, 음성 생
+- **Voxa는 설치 파일을 배포하므로 소스에서 빌드할 필요가 없습니다.** 함께 제공되는 도구 서버에는 Node.js가 필요합니다.
+- Node.js 18 이상을 설치하고 PATH에 등록되어 있는지 확인합니다.
+- [GitHub 릴리스](https://github.com/przemekzur/voxa/releases)에서 설치 파일을 내려받습니다. Windows는 `.msi` 또는 `-setup.exe`, macOS는 유니버설 `.dmg`, Linux는 `.AppImage`, `.deb`, `.rpm`입니다.
+- Voxa를 실행해 오브를 누르고, 요청되면 [Gemini API 키](https://aistudio.google.com/apikey)를 입력한 뒤 마이크를 허용합니다. OpenAI Realtime이나 로컬 데몬은 설정에서 선택합니다.
+- 톱니바퀴 메뉴를 열어 커넥터와 학습 모드를 확인하고 필요 없는 기능을 끕니다.
+- Voxa는 Microsoft가 최신 Windows에 기본 제공하는 Chromium 기반 웹 엔진인 WebView2를 사용해 UI를 렌더링합니다. 오브 인터페이스와 음성 UI가 올바르게 표시되려면 최신 WebView2 런타임이 필요합니다. 릴리스에는 `.msi`와 `-setup.exe` 설치 파일이 있습니다.
+- Voxa는 Apple의 내장 웹 렌더링 엔진인 WKWebView를 UI에 사용합니다. Tauri는 자체 엔진을 번들로 포함하는 대신 OS가 제공하는 엔진에 의존하므로, 동작은 사용 중인 macOS 버전에 포함된 WKWebView 버전을 따릅니다. 릴리스에는 Apple Silicon과 Intel용 유니버설 `.dmg`가 있으며, 앱 설정의 최소 버전은 macOS 10.15입니다.
+- Voxa는 Linux에서 UI에 WebKitGTK 4.1을 사용합니다. 이는 "아무 WebKit 빌드"가 아니라 특정 WebKitGTK 버전이므로, 설치 전에 사용 중인 배포판이 WebKitGTK 4.1(또는 호환 버전)을 패키징하는지 확인하십시오. 오래된 배포판 패키지 버전은 일치하지 않을 수 있습니다. 릴리스에는 `.AppImage`, `.deb`, `.rpm` 패키지가 있습니다. 플랫폼 문서는 마이크 사용에 WebKitGTK 2.38 이상을 요구합니다.
+- 세 플랫폼 모두 커넥터 서버용으로 Node.js 18 이상이 필요합니다. 자세한 내용은 [플랫폼 안내](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md)를 참고하십시오.
+- **Voxa는 오브와 함께 작은 로컬 도구 서버를 실행하며, 커넥터는 기본적으로 켜져 있습니다.** 아래 내용은 프로젝트 문서와 소스 코드에 근거하며 PromptQuorum은 테스트하지 않았습니다.
+- **커넥터:** askvoxa.dev에는 날씨, 웹 검색, GitHub, Spotify, 타이머, 목록 등 21개가 소개되어 있습니다. 온라인 커넥터는 외부 서비스에 요청을 보냅니다. 웹 검색은 다른 제공자를 설정하지 않으면 DuckDuckGo를 사용합니다.
+- **로컬 데이터와 제어:** 한 커넥터는 컴퓨터의 Claude Code 기록을 읽고, 화면 커넥터(Windows 전용)는 스크린샷을 진행 중인 세션에 전달하며, 다른 커넥터는 확인을 거쳐 코딩 에이전트 창에 프롬프트를 입력할 수 있습니다.
+- **학습 모드:** 기본값은 `auto`입니다. 세션 대화록을 JSON 파일로 저장하고, 보관 기간을 바꾸지 않으면 30일 후 삭제합니다. `explicit` 또는 `off`로 자동 기록을 중지합니다.
+- **사후 정리:** Gemini API 키가 설정되어 있으면 학습 노트가 Gemini 요청으로 생성될 수 있으며, 이때 대화록 내용이 Google에 전송됩니다.
+- **로컬 서버:** 127.0.0.1에서 대기합니다. README에는 API에 아직 인증이 없다고 적혀 있습니다.
+- **어떤 것이 가까운지는 무엇을 대체하려는지에 따라 다릅니다.** 다음 리뷰와 비교에서 다른 방법을 볼 수 있습니다.
+- [Open Voice OS 리뷰](/ko/power-local-llm/openvoiceos-review): Linux와 Raspberry Pi용 오픈소스 음성 어시스턴트입니다.
+- [Jarvis(Mac) 리뷰](/ko/power-local-llm/jarvis-mac-review): macOS용 오프라인 음성 AI입니다.
+- [로컬 음성·오디오 앱 비교](/ko/power-local-llm/local-llm-voice-audio-compared): 음성 도구를 더 폭넓게 살펴봅니다.
+- 네, Voxa 자체는 MIT 라이선스로 무료입니다. 다만 음성 모델은 유료일 수 있습니다. 2026년 12월 13일 기준 [Google 요금표](https://ai.google.dev/gemini-api/docs/pricing)에는 Gemini Live 모델의 무료 등급이 있으며, 무료 등급 데이터는 Google 제품 개선에 사용됩니다. 유료 사용 시 오디오 입력은 100만 토큰당 $3.00, 오디오 출력은 $12.00입니다. [OpenAI의 gpt-realtime](https://developers.openai.com/api/do
+- 소스 코드는 [github.com/przemekzur/voxa](https://github.com/przemekzur/voxa)에, 설치 파일은 [릴리스 페이지](https://github.com/przemekzur/voxa/releases)에 있습니다. 최신 버전은 2026년 9월 18일의 v1.5.0입니다. 공식 사이트는 [askvoxa.dev](https://askvoxa.dev/)입니다.
+- Voxa는 운영체제(‘Voxa OS’)입니까?
+- 아닙니다. Voxa는 Windows, macOS, Linux에서 실행되는 데스크톱 앱이며 운영체제를 대체하지 않습니다.
+- Voxa를 사용하려면 Node.js가 필요합니까?
+- 네, 도구와 노트 기능에 필요합니다. [릴리스 노트](https://github.com/przemekzur/voxa/releases)에 따르면 앱은 포함된 커넥터 서버를 자동으로 시작하며 PATH에 Node.js 18 이상이 있어야 합니다.
+- 기본적으로 저장합니다. 학습 모드 `auto`는 대화록을 로컬 JSON 파일로 30일간 보관하고 날짜가 붙은 Markdown 학습 노트를 작성합니다. `explicit` 또는 `off`로 바꾸면 자동 기록이 멈춥니다.
+- 아닙니다. 이 리뷰는 askvoxa.dev의 오픈소스 데스크톱 오브를 다룹니다. 같은 이름을 쓰는 제품이 더 있으며, 예를 들어 [Google Tasks·캘린더용 웹 어시스턴트](https://www.producthunt.com/posts/voxa-pro)가 있습니다.
+- https://github.com/przemekzur/voxa
+- https://github.com/przemekzur/voxa/releases
+- https://ai.google.dev/gemini-api/docs/pricing
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- OpenAI gpt-realtime 모델 페이지
+- OpenAI가 밝힌 gpt-realtime의 요금과 상태.
+
+## 2026-12-13 (vs origin/main)
+- **Voxa is an open-source, MIT-licensed desktop voice assistant (Tauri v2) that runs as a floating, always-on-top orb — tap it to start a realtime voice conversation.** It is not exclusively local: it can use cloud realtime voice models (Gemini Live or OpenAI Realtime) or a self-hosted local daemon y
+- Latest release: v1.5.0, September 18, 2026, which adds the Gemini 3.8 Live models to the settings list
+- What Voxa Stores and Sends
+- Notes you ask it to save are plain Markdown files on the local filesystem, not entries in a proprietary database
+- Notes the assistant is asked to save are written as plain Markdown files on the local filesystem
+- The latest release on [GitHub](https://github.com/przemekzur/voxa/releases) is v1.5.0 (September 18, 2026), and that is also the project\'s last update. It added gemini-3.8-live and gemini-3.8-live-extended-thinking to the model list; the source code\'s default model is still gemini-3.1-flash-live-p
+- Voxa ships with a local Markdown "brain": a folder of `.md` files that it can search, read and save by voice. The project says this works offline and without an API key, and that the folder can be an Obsidian vault. Because Markdown is plain text, the files stay readable and editable in any editor, 
+- **Self-hosted local daemon** — Voxa can instead be pointed at a local daemon you configure and run yourself, keeping voice-model inference on your own machine or network rather than sending audio to a cloud provider. This is the path that makes Voxa function as a local AI tool, but it is additional 
+- Per the project\'s own site, what stays local regardless of which backend you choose: the app\'s own configuration, your notes (saved as plain Markdown files), and your API keys — these are stored on your machine, not on a Voxa-operated server. What does not stay local on the cloud path: the realtim
+- **Voxa publishes ready-made installers, so you do not have to build it from source.** The bundled tool server needs Node.js on your computer.
+- Install Node.js 18 or later and make sure it is on your PATH.
+- Download the installer from [GitHub releases](https://github.com/przemekzur/voxa/releases): `.msi` or `-setup.exe` for Windows, the universal `.dmg` for macOS, or `.AppImage`, `.deb` or `.rpm` for Linux.
+- Launch Voxa and tap the orb. Paste your [Gemini key](https://aistudio.google.com/apikey) into the prompt that appears, then allow microphone access. OpenAI Realtime or a local daemon can be selected in Settings.
+- Open the gear menu, check the connectors and the learning mode, and switch off what you do not need.
+- Voxa renders its UI using WebView2, the Chromium-based web engine Microsoft ships with modern Windows. A current WebView2 runtime is required for the app\'s orb interface and voice UI to display correctly. Releases include `.msi` and `-setup.exe` installers.
+- Voxa uses WKWebView, Apple\'s built-in web-rendering engine, for its UI. Because Tauri relies on the OS-provided engine rather than bundling its own, behavior tracks whatever WKWebView version ships with your macOS release. The release includes a universal `.dmg` for Apple Silicon and Intel; the app
+- Voxa uses WebKitGTK 4.1 for its UI on Linux. This is a specific WebKitGTK version, not just "any WebKit build" — confirm your distribution packages WebKitGTK 4.1 (or a compatible version) before installing, since older distro package versions may not match. Releases include `.AppImage`, `.deb` and `
+- All three platforms also need Node.js 18 or later for the connector server. Details are in the [platform notes](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md).
+- What Does Voxa Store and Send?
+- **Voxa runs a small local tool server next to the orb, and its connectors are switched on by default.** The points below come from the project\'s documentation and source code; PromptQuorum has not tested them.
+- **Connectors:** askvoxa.dev lists 21, including weather, web search, GitHub, Spotify, timers and lists. Online connectors send requests to outside services; web search uses DuckDuckGo unless you configure another provider.
+- **Local data and control:** one connector reads Claude Code history on the computer, a screen connector (Windows only) passes screenshots into the live session, and another can type prompts into coding-agent windows after a confirmation.
+- **Learning mode:** the default is `auto`. It saves session transcripts as JSON files, removed after 30 days unless you change the retention. `explicit` or `off` stops the automatic capture.
+- **Reflection:** when a Gemini API key is configured, the learning notes can be produced by a Gemini request, so transcript content goes to Google.
+- **Local server:** it listens on 127.0.0.1. Its README states that the API has no authentication yet.
+- Which Alternatives to Voxa Are There?
+- **The closest choice depends on what you want to replace.** These related reviews and comparisons cover other routes:
+- [Open Voice OS review](/power-local-llm/openvoiceos-review): an open-source voice assistant for Linux and Raspberry Pi.
+- [Jarvis (Mac) review](/power-local-llm/jarvis-mac-review): offline voice AI for macOS.
+- [Local voice and audio apps compared](/power-local-llm/local-llm-voice-audio-compared): a wider overview of voice tools.
+- Yes, Voxa itself is free under the MIT license. The voice model can cost money. As of December 13, 2026, [Google\'s price list](https://ai.google.dev/gemini-api/docs/pricing) shows a free tier for the Gemini Live models, with free-tier data used to improve Google\'s products. Paid use is $3.00 per 1
+- The source code is at [github.com/przemekzur/voxa](https://github.com/przemekzur/voxa), and installers are on the [releases page](https://github.com/przemekzur/voxa/releases). The latest release is v1.5.0 from September 18, 2026. The official website is [askvoxa.dev](https://askvoxa.dev/).
+- Is Voxa an operating system ("Voxa OS")?
+- No. Voxa is a desktop app that runs on Windows, macOS or Linux. It does not replace your operating system.
+- Do I need Node.js to run Voxa?
+- Yes, for the tools and the notes brain. The [release notes](https://github.com/przemekzur/voxa/releases) say the app starts its bundled connector server automatically and needs Node.js 18 or later on your PATH.
+- Does Voxa save my conversations?
+- By default, yes. The learning mode `auto` stores session transcripts as local JSON files for 30 days and writes dated Markdown learning notes. Set the mode to `explicit` or `off` to stop automatic capture.
+- Is this the same Voxa as other products with that name?
+- No. This review covers the open-source desktop orb from askvoxa.dev. Other products use the name too, for example a [web assistant for Google Tasks and Calendar](https://www.producthunt.com/posts/voxa-pro).
+- Product overview, platform availability and setup information for Voxa.
+- https://github.com/przemekzur/voxa
+- README, source code and platform notes.
+- https://github.com/przemekzur/voxa/releases
+- Version numbers, release dates and installers.
+- https://ai.google.dev/gemini-api/docs/pricing
+- Google\'s prices for the Live models.
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- OpenAI gpt-realtime model page
+- OpenAI\'s price and status for gpt-realtime.
+- **Voxa ist ein Open-Source, MIT-lizenzierter Desktop-Sprachassistent (Tauri v2), der als schwebender, immer im Vordergrund bleibender Orb läuft — antippen, um ein Echtzeit-Sprachgespräch zu starten.** Er ist nicht ausschließlich lokal: Er kann Cloud-Echtzeit-Sprachmodelle (Gemini Live oder OpenAI Re
+- Neueste Version: v1.5.0 vom 18. September 2026; sie ergänzt die Gemini-3.8-Live-Modelle in der Modellauswahl
+- Was Voxa speichert und sendet
+- Notizen, die man speichern lässt, sind reine Markdown-Dateien im lokalen Dateisystem, keine Einträge in einer proprietären Datenbank
+- Notizen, die der Assistent speichern soll, werden als reine Markdown-Dateien im lokalen Dateisystem geschrieben
+- Die neueste Version auf [GitHub](https://github.com/przemekzur/voxa/releases) ist v1.5.0 (18. September 2026), das ist zugleich die letzte Aktualisierung des Projekts. Sie hat gemini-3.8-live und gemini-3.8-live-extended-thinking zur Modellliste hinzugefügt; das Standardmodell im Quellcode ist weite
+- Voxa bringt ein lokales Markdown-„Gehirn“ mit: einen Ordner mit `.md`-Dateien, den die App per Sprache durchsuchen, lesen und beschreiben kann. Laut Projekt funktioniert das offline und ohne API-Schlüssel, und der Ordner kann ein Obsidian-Vault sein. Da Markdown reiner Text ist, bleiben die Dateien 
+- **Selbst gehosteter lokaler Daemon** — Voxa kann stattdessen auf einen selbst konfigurierten und betriebenen lokalen Daemon zeigen, sodass die Sprachmodell-Inferenz auf dem eigenen Rechner oder Netzwerk bleibt, statt Audio an einen Cloud-Anbieter zu senden. Das ist der Weg, der Voxa zu einem lokalen
+- Laut der Projektseite selbst bleibt unabhängig vom gewählten Backend lokal: die eigene Konfiguration der App, die Notizen (gespeichert als reine Markdown-Dateien) und die API-Schlüssel — diese liegen auf dem eigenen Rechner, nicht auf einem von Voxa betriebenen Server. Was auf dem Cloud-Weg nicht lo
+- Wie installiert man Voxa?
+- **Voxa stellt fertige Installationsdateien bereit, man muss nicht aus dem Quellcode bauen.** Der mitgelieferte Tool-Server benötigt Node.js auf dem Rechner.
+- Installieren Sie Node.js 18 oder neuer und stellen Sie sicher, dass es im PATH liegt.
+- Laden Sie die Installationsdatei von den [GitHub-Releases](https://github.com/przemekzur/voxa/releases): `.msi` oder `-setup.exe` für Windows, die universelle `.dmg` für macOS oder `.AppImage`, `.deb` bzw. `.rpm` für Linux.
+- Starten Sie Voxa, tippen Sie den Orb an, geben Sie auf Nachfrage einen [Gemini-API-Schlüssel](https://aistudio.google.com/apikey) ein und erlauben Sie das Mikrofon. OpenAI Realtime oder ein lokaler Daemon lassen sich in den Einstellungen wählen.
+- Öffnen Sie das Zahnradmenü, prüfen Sie Connectors und Lernmodus und schalten Sie ab, was Sie nicht brauchen.
+- Voxa rendert seine Oberfläche über WebView2, die Chromium-basierte Web-Engine, die Microsoft mit modernem Windows ausliefert. Ein aktuelles WebView2-Runtime ist nötig, damit die Orb-Oberfläche und die Sprach-UI korrekt angezeigt werden. Die Releases enthalten `.msi`- und `-setup.exe`-Installer.
+- Voxa nutzt WKWebView, Apples integrierte Web-Rendering-Engine, für seine Oberfläche. Da Tauri auf die vom OS bereitgestellte Engine setzt, statt eine eigene mitzuliefern, richtet sich das Verhalten nach der WKWebView-Version, die mit der jeweiligen macOS-Version ausgeliefert wird. Das Release enthäl
+- Voxa nutzt WebKitGTK 4.1 für seine Oberfläche unter Linux. Das ist eine spezifische WebKitGTK-Version, nicht „irgendein WebKit-Build" — vor der Installation prüfen, ob die eigene Distribution WebKitGTK 4.1 (oder eine kompatible Version) paketiert, da ältere Distro-Paketversionen nicht passen könnten
+- Alle drei Plattformen benötigen außerdem Node.js 18 oder neuer für den Connector-Server. Details stehen in den [Plattformhinweisen](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md).
+- Was speichert und sendet Voxa?
+- **Voxa betreibt neben dem Orb einen kleinen lokalen Tool-Server, dessen Connectors standardmäßig eingeschaltet sind.** Die folgenden Punkte stammen aus Dokumentation und Quellcode des Projekts; PromptQuorum hat sie nicht getestet.
+- **Connectors:** askvoxa.dev nennt 21, darunter Wetter, Websuche, GitHub, Spotify, Timer und Listen. Online-Connectors senden Anfragen an externe Dienste; die Websuche nutzt DuckDuckGo, sofern kein anderer Anbieter eingestellt ist.
+- **Lokale Daten und Steuerung:** Ein Connector liest den Verlauf von Claude Code auf dem Rechner, ein Bildschirm-Connector (nur Windows) gibt Screenshots in die laufende Sitzung, ein weiterer kann nach Bestätigung Eingaben in Fenster von Coding-Agenten tippen.
+- **Lernmodus:** Standard ist `auto`. Sitzungstranskripte werden als JSON-Dateien gespeichert und nach 30 Tagen gelöscht, sofern die Frist nicht geändert wird. `explicit` oder `off` beendet die automatische Erfassung.
+- **Auswertung:** Ist ein Gemini-API-Schlüssel hinterlegt, können die Lernnotizen per Gemini-Anfrage erzeugt werden; Transkriptinhalte gehen dann an Google.
+- **Lokaler Server:** Er lauscht auf 127.0.0.1. Laut seiner README hat die API noch keine Authentifizierung.
+- Welche Alternativen zu Voxa gibt es?
+- **Was am nächsten liegt, hängt davon ab, was Sie ersetzen möchten.** Diese Reviews und Vergleiche zeigen andere Wege:
+- [Open Voice OS Review](/de/power-local-llm/openvoiceos-review): ein Open-Source-Sprachassistent für Linux und Raspberry Pi.
+- [Jarvis (Mac) Review](/de/power-local-llm/jarvis-mac-review): Offline-Sprach-KI für macOS.
+- [Lokale Sprach- und Audio-Apps im Vergleich](/de/power-local-llm/local-llm-voice-audio-compared): ein breiterer Überblick über Sprachtools.
+- Ja, Voxa selbst ist unter der MIT-Lizenz kostenlos. Das Sprachmodell kann Geld kosten. Stand 13. Dezember 2026 zeigt [Googles Preisliste](https://ai.google.dev/gemini-api/docs/pricing) eine kostenlose Stufe für die Gemini-Live-Modelle, deren Daten zur Verbesserung von Google-Produkten genutzt werden
+- Wo findet man Voxa auf GitHub?
+- Der Quellcode liegt unter [github.com/przemekzur/voxa](https://github.com/przemekzur/voxa), die Installationsdateien auf der [Release-Seite](https://github.com/przemekzur/voxa/releases). Die neueste Version ist v1.5.0 vom 18. September 2026. Die offizielle Website ist [askvoxa.dev](https://askvoxa.d
+- Ist Voxa ein Betriebssystem („Voxa OS“)?
+- Nein. Voxa ist eine Desktop-App für Windows, macOS oder Linux. Sie ersetzt nicht das Betriebssystem.
+- Braucht man Node.js für Voxa?
+- Ja, für die Tools und das Notizen-Gehirn. Laut [Release-Hinweisen](https://github.com/przemekzur/voxa/releases) startet die App den mitgelieferten Connector-Server automatisch und benötigt Node.js 18 oder neuer im PATH.
+- Speichert Voxa meine Gespräche?
+- Standardmäßig ja. Der Lernmodus `auto` speichert Sitzungstranskripte 30 Tage lang als lokale JSON-Dateien und schreibt datierte Markdown-Lernnotizen. Mit `explicit` oder `off` endet die automatische Erfassung.
+- Ist das dasselbe Voxa wie andere Produkte dieses Namens?
+- Nein. Dieses Review behandelt den Open-Source-Desktop-Orb von askvoxa.dev. Auch andere Produkte tragen den Namen, zum Beispiel ein [Web-Assistent für Google Tasks und Kalender](https://www.producthunt.com/posts/voxa-pro).
+- Produktübersicht, Plattformverfügbarkeit und Einrichtungsinformationen zu Voxa.
+- https://github.com/przemekzur/voxa
+- README, Quellcode und Plattformhinweise.
+- https://github.com/przemekzur/voxa/releases
+- Versionsnummern, Veröffentlichungsdaten und Installationsdateien.
+- https://ai.google.dev/gemini-api/docs/pricing
+- Googles Preise für die Live-Modelle.
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- OpenAI-Modellseite gpt-realtime
+- Preis und Status von gpt-realtime laut OpenAI.
+- **Voxa est un assistant vocal de bureau open source sous licence MIT (Tauri v2) qui se présente sous forme d\'orbe flottant, toujours au premier plan — le toucher pour démarrer une conversation vocale en temps réel.** Il n\'est pas exclusivement local : il peut utiliser des modèles vocaux temps réel
+- Dernière version : v1.5.0 du 18 septembre 2026, qui ajoute les modèles Gemini 3.8 Live à la liste des réglages
+- Ce que Voxa stocke et envoie
+- Les notes que vous demandez d’enregistrer sont des fichiers Markdown en clair sur le système local, et non des entrées dans une base propriétaire
+- Les notes que l’assistant doit enregistrer sont écrites en fichiers Markdown en clair sur le système de fichiers local
+- La dernière version sur [GitHub](https://github.com/przemekzur/voxa/releases) est la v1.5.0 (18 septembre 2026), qui est aussi la dernière mise à jour du projet. Elle a ajouté gemini-3.8-live et gemini-3.8-live-extended-thinking à la liste des modèles ; le modèle par défaut du code source reste gemi
+- Voxa intègre un « cerveau » Markdown local : un dossier de fichiers `.md` qu\'il peut parcourir, lire et enrichir à la voix. Selon le projet, cela fonctionne hors ligne et sans clé API, et le dossier peut être un coffre Obsidian. Le Markdown étant du texte brut, les fichiers restent lisibles et modi
+- **Démon local auto-hébergé** — Voxa peut à la place pointer vers un démon local que vous configurez et faites tourner vous-même, gardant l\'inférence du modèle vocal sur votre propre machine ou réseau plutôt que d\'envoyer l\'audio à un fournisseur cloud. C\'est cette voie qui fait de Voxa un outil 
+- D\'après le site même du projet, ce qui reste local quel que soit le backend choisi : la configuration propre de l\'application, vos notes (enregistrées en fichiers Markdown en clair) et vos clés API — stockées sur votre machine, pas sur un serveur exploité par Voxa. Ce qui ne reste pas local sur la
+- **Voxa propose des installateurs prêts à l\'emploi : il n\'est pas nécessaire de compiler le code.** Le serveur d\'outils fourni requiert Node.js sur votre ordinateur.
+- Installez Node.js 18 ou plus récent et vérifiez qu\'il figure dans votre PATH.
+- Téléchargez l\'installateur depuis les [releases GitHub](https://github.com/przemekzur/voxa/releases) : `.msi` ou `-setup.exe` pour Windows, le `.dmg` universel pour macOS, ou `.AppImage`, `.deb` ou `.rpm` pour Linux.
+- Lancez Voxa, touchez l\'orbe, saisissez une [clé API Gemini](https://aistudio.google.com/apikey) à l\'invite et autorisez le micro. OpenAI Realtime ou un daemon local se choisissent dans les réglages.
+- Ouvrez le menu engrenage, vérifiez les connecteurs et le mode d\'apprentissage, puis désactivez ce dont vous n\'avez pas besoin.
+- Voxa affiche son interface via WebView2, le moteur web basé sur Chromium que Microsoft fournit avec les versions modernes de Windows. Un runtime WebView2 à jour est nécessaire pour que l\'interface de l\'orbe et l\'interface vocale s\'affichent correctement. Les releases incluent des installateurs `
+- Voxa utilise WKWebView, le moteur de rendu web intégré d\'Apple, pour son interface. Tauri s\'appuyant sur le moteur fourni par le système plutôt que d\'en embarquer un, le comportement suit la version de WKWebView livrée avec votre version de macOS. La release inclut un `.dmg` universel pour Apple 
+- Voxa utilise WebKitGTK 4.1 pour son interface sous Linux. Il s\'agit d\'une version précise de WebKitGTK, pas d\'« un build WebKit quelconque » — vérifiez que votre distribution empaquette WebKitGTK 4.1 (ou une version compatible) avant l\'installation, car les versions plus anciennes des paquets de
+- Les trois plateformes exigent aussi Node.js 18 ou plus récent pour le serveur de connecteurs. Détails dans les [notes de plateforme](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md).
+- Que stocke et envoie Voxa ?
+- **Voxa lance à côté de l\'orbe un petit serveur d\'outils local dont les connecteurs sont activés par défaut.** Les points ci-dessous viennent de la documentation et du code source du projet ; PromptQuorum ne les a pas testés.
+- **Connecteurs :** askvoxa.dev en liste 21, dont météo, recherche web, GitHub, Spotify, minuteurs et listes. Les connecteurs en ligne envoient des requêtes à des services externes ; la recherche web utilise DuckDuckGo sauf autre fournisseur configuré.
+- **Données locales et contrôle :** un connecteur lit l\'historique de Claude Code sur l\'ordinateur, un connecteur d\'écran (Windows uniquement) transmet des captures à la session en cours, et un autre peut saisir des prompts dans les fenêtres d\'agents de code après confirmation.
+- **Mode d\'apprentissage :** `auto` par défaut. Les transcriptions de session sont enregistrées en JSON et supprimées après 30 jours, sauf autre durée. `explicit` ou `off` arrête la capture automatique.
+- **Analyse :** si une clé API Gemini est configurée, les notes d\'apprentissage peuvent être produites par une requête Gemini ; du contenu de transcription part alors chez Google.
+- **Serveur local :** il écoute sur 127.0.0.1. Son README indique que l\'API n\'a pas encore d\'authentification.
+- Quelles alternatives à Voxa existent ?
+- **Le choix le plus proche dépend de ce que vous voulez remplacer.** Ces tests et comparatifs présentent d\'autres voies :
+- [Test d\'Open Voice OS](/fr/power-local-llm/openvoiceos-review) : un assistant vocal open source pour Linux et Raspberry Pi.
+- [Test de Jarvis (Mac)](/fr/power-local-llm/jarvis-mac-review) : une IA vocale hors ligne pour macOS.
+- [Comparatif des apps vocales et audio locales](/fr/power-local-llm/local-llm-voice-audio-compared) : un panorama plus large des outils vocaux.
+- Oui, Voxa lui-même est gratuit sous licence MIT. Le modèle vocal peut être payant. Au 13 décembre 2026, la [grille tarifaire de Google](https://ai.google.dev/gemini-api/docs/pricing) affiche une offre gratuite pour les modèles Gemini Live, dont les données servent à améliorer les produits de Google.
+- Où trouver Voxa sur GitHub ?
+- Le code source est sur [github.com/przemekzur/voxa](https://github.com/przemekzur/voxa) et les installateurs sur la [page des releases](https://github.com/przemekzur/voxa/releases). La dernière version est la v1.5.0 du 18 septembre 2026. Le site officiel est [askvoxa.dev](https://askvoxa.dev/).
+- Voxa est-il un système d\'exploitation (« Voxa OS ») ?
+- Non. Voxa est une application de bureau pour Windows, macOS ou Linux. Elle ne remplace pas votre système d\'exploitation.
+- Faut-il Node.js pour utiliser Voxa ?
+- Oui, pour les outils et le cerveau de notes. Les [notes de version](https://github.com/przemekzur/voxa/releases) indiquent que l\'app démarre automatiquement son serveur de connecteurs et requiert Node.js 18 ou plus récent dans le PATH.
+- Voxa enregistre-t-il mes conversations ?
+- Par défaut, oui. Le mode `auto` conserve les transcriptions en fichiers JSON locaux pendant 30 jours et rédige des notes d\'apprentissage Markdown datées. Choisissez `explicit` ou `off` pour arrêter la capture automatique.
+- Est-ce le même Voxa que d\'autres produits du même nom ?
+- Non. Cet article porte sur l\'orbe de bureau open source d\'askvoxa.dev. D\'autres produits portent ce nom, par exemple un [assistant web pour Google Tasks et Agenda](https://www.producthunt.com/posts/voxa-pro).
+- Présentation du produit, plateformes prises en charge et installation de Voxa.
+- https://github.com/przemekzur/voxa
+- README, code source et notes de plateforme.
+- https://github.com/przemekzur/voxa/releases
+- Numéros de version, dates et installateurs.
+- https://ai.google.dev/gemini-api/docs/pricing
+- Les prix de Google pour les modèles Live.
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- Page modèle gpt-realtime d\'OpenAI
+- Prix et statut de gpt-realtime selon OpenAI.
+- **Voxa es un asistente de voz de escritorio de código abierto bajo licencia MIT (Tauri v2) que funciona como un orbe flotante, siempre visible — tócalo para iniciar una conversación de voz en tiempo real.** No es exclusivamente local: puede usar modelos de voz en tiempo real en la nube (Gemini Live 
+- Última versión: v1.5.0, del 18 de septiembre de 2026, que añade los modelos Gemini 3.8 Live a la lista de ajustes
+- Las notas que le pides guardar son archivos Markdown planos en el sistema local, no entradas de una base de datos propietaria
+- Las notas que se le pide guardar al asistente se escriben como archivos Markdown planos en el sistema de archivos local
+- La versión más reciente en [GitHub](https://github.com/przemekzur/voxa/releases) es la v1.5.0 (18 de septiembre de 2026), que es también la última actualización del proyecto. Añadió gemini-3.8-live y gemini-3.8-live-extended-thinking a la lista de modelos; el modelo por defecto del código fuente sig
+- Voxa incluye un «cerebro» local en Markdown: una carpeta de archivos `.md` que puede buscar, leer y guardar por voz. Según el proyecto, funciona sin conexión y sin clave de API, y la carpeta puede ser una bóveda de Obsidian. Como Markdown es texto plano, los archivos se pueden leer y editar en cualq
+- **Daemon local autoalojado** — Voxa puede en cambio apuntar a un daemon local que tú configuras y ejecutas, manteniendo la inferencia del modelo de voz en tu propio equipo o red en lugar de enviar audio a un proveedor en la nube. Esta es la vía que hace que Voxa funcione como herramienta de IA local
+- Según el propio sitio del proyecto, lo que permanece local sin importar el backend elegido: la configuración propia de la app, tus notas (guardadas como archivos Markdown planos) y tus claves API — se almacenan en tu equipo, no en un servidor operado por Voxa. Lo que no permanece local en la vía en 
+- **Voxa publica instaladores listos para usar, así que no hace falta compilar el código.** El servidor de herramientas incluido necesita Node.js en tu equipo.
+- Instala Node.js 18 o posterior y comprueba que esté en tu PATH.
+- Descarga el instalador desde las [releases de GitHub](https://github.com/przemekzur/voxa/releases): `.msi` o `-setup.exe` para Windows, el `.dmg` universal para macOS, o `.AppImage`, `.deb` o `.rpm` para Linux.
+- Abre Voxa, toca el orbe, introduce una [clave de API de Gemini](https://aistudio.google.com/apikey) cuando la pida y permite el micrófono. En Ajustes puedes elegir OpenAI Realtime o un daemon local.
+- Abre el menú del engranaje, revisa los conectores y el modo de aprendizaje y desactiva lo que no necesites.
+- Voxa renderiza su interfaz usando WebView2, el motor web basado en Chromium que Microsoft distribuye con las versiones modernas de Windows. Se necesita un runtime de WebView2 actualizado para que la interfaz del orbe y la UI de voz se muestren correctamente. Las releases incluyen instaladores `.msi`
+- Voxa usa WKWebView, el motor de renderizado web integrado de Apple, para su interfaz. Como Tauri se apoya en el motor provisto por el sistema en lugar de empaquetar el suyo propio, el comportamiento sigue la versión de WKWebView incluida en tu versión de macOS. La release incluye un `.dmg` universal
+- Voxa usa WebKitGTK 4.1 para su interfaz en Linux. Es una versión específica de WebKitGTK, no "cualquier build de WebKit" — confirma que tu distribución empaqueta WebKitGTK 4.1 (o una versión compatible) antes de instalar, ya que versiones de paquetes de distros más antiguas podrían no coincidir. Las
+- Las tres plataformas necesitan además Node.js 18 o posterior para el servidor de conectores. Más detalles en las [notas de plataforma](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md).
+- ¿Qué guarda y envía Voxa?
+- **Voxa ejecuta junto al orbe un pequeño servidor local de herramientas cuyos conectores vienen activados por defecto.** Los puntos siguientes proceden de la documentación y el código fuente del proyecto; PromptQuorum no los ha probado.
+- **Conectores:** askvoxa.dev enumera 21, entre ellos el tiempo, búsqueda web, GitHub, Spotify, temporizadores y listas. Los conectores en línea envían peticiones a servicios externos; la búsqueda web usa DuckDuckGo salvo que configures otro proveedor.
+- **Datos locales y control:** un conector lee el historial de Claude Code del equipo, un conector de pantalla (solo Windows) pasa capturas a la sesión en curso y otro puede escribir prompts en ventanas de agentes de código tras una confirmación.
+- **Modo de aprendizaje:** el valor por defecto es `auto`. Guarda las transcripciones de cada sesión como archivos JSON y las borra a los 30 días, salvo que cambies el plazo. `explicit` u `off` detiene la captura automática.
+- **Análisis:** si hay una clave de API de Gemini configurada, las notas de aprendizaje pueden generarse con una petición a Gemini, y el contenido de la transcripción llega a Google.
+- **Servidor local:** escucha en 127.0.0.1. Su README indica que la API todavía no tiene autenticación.
+- ¿Qué alternativas a Voxa hay?
+- **La opción más cercana depende de qué quieras sustituir.** Estos análisis y comparativas muestran otros caminos:
+- [Análisis de Open Voice OS](/es/power-local-llm/openvoiceos-review): un asistente de voz de código abierto para Linux y Raspberry Pi.
+- [Análisis de Jarvis (Mac)](/es/power-local-llm/jarvis-mac-review): IA de voz sin conexión para macOS.
+- [Comparativa de apps locales de voz y audio](/es/power-local-llm/local-llm-voice-audio-compared): un panorama más amplio de herramientas de voz.
+- Sí, Voxa es gratuito bajo licencia MIT. El modelo de voz puede tener coste. A 13 de diciembre de 2026, la [lista de precios de Google](https://ai.google.dev/gemini-api/docs/pricing) muestra un nivel gratuito para los modelos Gemini Live, cuyos datos se usan para mejorar los productos de Google. En e
+- ¿Dónde está Voxa en GitHub?
+- El código fuente está en [github.com/przemekzur/voxa](https://github.com/przemekzur/voxa) y los instaladores en la [página de releases](https://github.com/przemekzur/voxa/releases). La última versión es la v1.5.0 del 18 de septiembre de 2026. El sitio oficial es [askvoxa.dev](https://askvoxa.dev/).
+- ¿Es Voxa un sistema operativo («Voxa OS»)?
+- No. Voxa es una aplicación de escritorio para Windows, macOS o Linux. No sustituye a tu sistema operativo.
+- ¿Necesito Node.js para usar Voxa?
+- Sí, para las herramientas y el cerebro de notas. Las [notas de la versión](https://github.com/przemekzur/voxa/releases) indican que la app arranca sola su servidor de conectores y necesita Node.js 18 o posterior en el PATH.
+- ¿Guarda Voxa mis conversaciones?
+- Por defecto, sí. El modo `auto` conserva las transcripciones como archivos JSON locales durante 30 días y redacta notas de aprendizaje en Markdown con fecha. Usa `explicit` u `off` para detener la captura automática.
+- ¿Es el mismo Voxa que otros productos con ese nombre?
+- No. Este análisis trata del orbe de escritorio de código abierto de askvoxa.dev. Otros productos usan el nombre, por ejemplo un [asistente web para Google Tasks y Calendar](https://www.producthunt.com/posts/voxa-pro).
+- Resumen del producto, plataformas disponibles e información de instalación de Voxa.
+- https://github.com/przemekzur/voxa
+- README, código fuente y notas de plataforma.
+- https://github.com/przemekzur/voxa/releases
+- Números de versión, fechas e instaladores.
+- https://ai.google.dev/gemini-api/docs/pricing
+- Precios de la API de Gemini
+- Precios de Google para los modelos Live.
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- Página del modelo gpt-realtime de OpenAI
+- Precio y estado de gpt-realtime según OpenAI.
+- **O Voxa é um assistente de voz de desktop de código aberto sob licença MIT (Tauri v2) que funciona como um orbe flutuante, sempre visível — toque nele para iniciar uma conversa de voz em tempo real.** Ele não é exclusivamente local: pode usar modelos de voz em tempo real na nuvem (Gemini Live ou Op
+- Última versão: v1.5.0, de 18 de setembro de 2026, que adiciona os modelos Gemini 3.8 Live à lista de configurações
+- O que o Voxa armazena e envia
+- As notas que você pede para salvar são arquivos Markdown simples no sistema local, não registros em um banco de dados proprietário
+- As notas que o assistente recebe para salvar são gravadas como arquivos Markdown simples no sistema de arquivos local
+- A versão mais recente no [GitHub](https://github.com/przemekzur/voxa/releases) é a v1.5.0 (18 de setembro de 2026), que também é a última atualização do projeto. Ela adicionou gemini-3.8-live e gemini-3.8-live-extended-thinking à lista de modelos; o modelo padrão no código-fonte continua sendo gemin
+- O Voxa vem com um “cérebro” local em Markdown: uma pasta de arquivos `.md` que ele pode pesquisar, ler e salvar por voz. Segundo o projeto, isso funciona offline e sem chave de API, e a pasta pode ser um cofre do Obsidian. Como Markdown é texto puro, os arquivos continuam legíveis e editáveis em qua
+- **Daemon local auto-hospedado** — o Voxa pode, em vez disso, apontar para um daemon local que você mesmo configura e executa, mantendo a inferência do modelo de voz no seu próprio computador ou rede em vez de enviar áudio a um provedor em nuvem. Esse é o caminho que faz o Voxa funcionar como ferrame
+- Segundo o próprio site do projeto, o que permanece local independentemente do backend escolhido: a configuração do próprio app, suas notas (salvas como arquivos Markdown simples) e suas chaves de API — armazenadas no seu computador, não em um servidor operado pelo Voxa. O que não permanece local no 
+- **O Voxa publica instaladores prontos, então não é preciso compilar o código.** O servidor de ferramentas incluído precisa do Node.js no computador.
+- Instale o Node.js 18 ou mais recente e confirme que ele está no PATH.
+- Baixe o instalador nas [releases do GitHub](https://github.com/przemekzur/voxa/releases): `.msi` ou `-setup.exe` para Windows, o `.dmg` universal para macOS, ou `.AppImage`, `.deb` ou `.rpm` para Linux.
+- Abra o Voxa, toque no orbe, informe uma [chave de API do Gemini](https://aistudio.google.com/apikey) quando pedido e permita o microfone. Nas configurações dá para escolher OpenAI Realtime ou um daemon local.
+- Abra o menu de engrenagem, revise os conectores e o modo de aprendizado e desligue o que você não precisa.
+- O Voxa renderiza sua interface usando o WebView2, o mecanismo web baseado em Chromium que a Microsoft distribui com versões modernas do Windows. Um runtime WebView2 atualizado é necessário para que a interface do orbe e a UI de voz sejam exibidas corretamente. As releases incluem instaladores `.msi`
+- O Voxa usa o WKWebView, o mecanismo de renderização web integrado da Apple, para sua interface. Como o Tauri depende do mecanismo fornecido pelo sistema operacional em vez de empacotar o seu próprio, o comportamento segue a versão do WKWebView que acompanha a sua versão do macOS. A release inclui um
+- O Voxa usa o WebKitGTK 4.1 para sua interface no Linux. Trata-se de uma versão específica do WebKitGTK, não "qualquer build do WebKit" — confirme se a sua distribuição empacota o WebKitGTK 4.1 (ou uma versão compatível) antes de instalar, já que versões mais antigas de pacotes de distribuições podem
+- As três plataformas também precisam do Node.js 18 ou mais recente para o servidor de conectores. Detalhes nas [notas de plataforma](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md).
+- O que o Voxa armazena e envia?
+- **O Voxa roda, junto do orbe, um pequeno servidor local de ferramentas cujos conectores vêm ligados por padrão.** Os pontos abaixo vêm da documentação e do código-fonte do projeto; a PromptQuorum não os testou.
+- **Conectores:** o askvoxa.dev lista 21, incluindo clima, busca na web, GitHub, Spotify, timers e listas. Conectores online enviam requisições a serviços externos; a busca na web usa o DuckDuckGo, a menos que você configure outro provedor.
+- **Dados locais e controle:** um conector lê o histórico do Claude Code no computador, um conector de tela (só Windows) envia capturas para a sessão em andamento e outro pode digitar prompts em janelas de agentes de código após uma confirmação.
+- **Modo de aprendizado:** o padrão é `auto`. Ele salva as transcrições das sessões em arquivos JSON, apagados após 30 dias, a menos que você mude o prazo. `explicit` ou `off` interrompe a captura automática.
+- **Análise:** quando há uma chave de API do Gemini configurada, as notas de aprendizado podem ser geradas por uma requisição ao Gemini, e o conteúdo da transcrição vai para o Google.
+- **Servidor local:** ele escuta em 127.0.0.1. O README informa que a API ainda não tem autenticação.
+- Quais são as alternativas ao Voxa?
+- **A opção mais próxima depende do que você quer substituir.** Estas análises e comparações mostram outros caminhos:
+- [Análise do Open Voice OS](/pt/power-local-llm/openvoiceos-review): um assistente de voz de código aberto para Linux e Raspberry Pi.
+- [Análise do Jarvis (Mac)](/pt/power-local-llm/jarvis-mac-review): IA de voz offline para macOS.
+- [Comparação de apps locais de voz e áudio](/pt/power-local-llm/local-llm-voice-audio-compared): um panorama mais amplo de ferramentas de voz.
+- Sim, o Voxa é gratuito sob a licença MIT. O modelo de voz pode ter custo. Em 13 de dezembro de 2026, a [tabela de preços do Google](https://ai.google.dev/gemini-api/docs/pricing) mostra um nível gratuito para os modelos Gemini Live, cujos dados são usados para melhorar os produtos do Google. No níve
+- Onde está o Voxa no GitHub?
+- O código-fonte está em [github.com/przemekzur/voxa](https://github.com/przemekzur/voxa) e os instaladores na [página de releases](https://github.com/przemekzur/voxa/releases). A versão mais recente é a v1.5.0, de 18 de setembro de 2026. O site oficial é [askvoxa.dev](https://askvoxa.dev/).
+- O Voxa é um sistema operacional (“Voxa OS”)?
+- Não. O Voxa é um app de desktop para Windows, macOS ou Linux. Ele não substitui o seu sistema operacional.
+- Preciso do Node.js para usar o Voxa?
+- Sim, para as ferramentas e o cérebro de notas. As [notas da versão](https://github.com/przemekzur/voxa/releases) dizem que o app inicia sozinho o servidor de conectores e precisa do Node.js 18 ou mais recente no PATH.
+- O Voxa salva minhas conversas?
+- Por padrão, sim. O modo `auto` guarda as transcrições em arquivos JSON locais por 30 dias e escreve notas de aprendizado em Markdown com data. Use `explicit` ou `off` para parar a captura automática.
+- É o mesmo Voxa de outros produtos com esse nome?
+- Não. Esta análise trata do orbe de desktop de código aberto do askvoxa.dev. Outros produtos usam o nome, por exemplo um [assistente web para Google Tasks e Agenda](https://www.producthunt.com/posts/voxa-pro).
+- Visão geral do produto, plataformas disponíveis e informações de instalação do Voxa.
+- https://github.com/przemekzur/voxa
+- README, código-fonte e notas de plataforma.
+- https://github.com/przemekzur/voxa/releases
+- Números de versão, datas e instaladores.
+- https://ai.google.dev/gemini-api/docs/pricing
+- Preços do Google para os modelos Live.
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- Página do modelo gpt-realtime da OpenAI
+- Preço e status do gpt-realtime segundo a OpenAI.
+- **Voxaは、フローティングの常時最前面表示オーブとして動作する、MITライセンスのオープンソースデスクトップ音声アシスタント（Tauri v2）です。タップするとリアルタイム音声会話が始まります。** 完全にローカルというわけではなく、クラウドのリアルタイム音声モデル（Gemini LiveまたはOpenAI Realtime）か、自分で設定するセルフホスト型のローカルデーモンを使用でき、メモは自分のマシン上にプレーンなMarkdownファイルとして保存されます。[GitHub](https://github.com/przemekzur/voxa/releases)に掲載されている最新版
+- 最新版：v1.5.0（2026年9月18日）。設定のモデル一覧にGemini 3.8 Liveが追加されました
+- 保存を指示したメモはローカルのプレーンなMarkdownファイルになり、独自データベースには格納されません
+- アシスタントに保存を指示したメモは、ローカルのファイルシステムにプレーンなMarkdownファイルとして書き込まれます
+- [GitHub](https://github.com/przemekzur/voxa/releases)の最新版はv1.5.0（2026年9月18日）で、これがプロジェクトの最終更新でもあります。モデル一覧にgemini-3.8-liveとgemini-3.8-live-extended-thinkingが追加されました。ソースコード上の既定モデルは引き続きgemini-3.1-flash-live-previewです。
+- Voxaにはローカルの「Markdownブレイン」が付属します。`.md`ファイルのフォルダーで、音声で検索・閲覧・保存ができます。プロジェクトによれば、オフラインかつAPIキーなしで動作し、Obsidianの保管庫を指定することもできます。Markdownはプレーンテキストなので、Voxaが起動していなくても任意のエディターで読み書きできます。
+- **セルフホスト型のローカルデーモン** — 代わりにVoxaを、自分で設定・実行するローカルデーモンに向けることもできる。これにより音声モデルの推論を自分のマシンやネットワーク上に留め、クラウドプロバイダーへ音声を送信しない。この経路がVoxaをローカルAIツールとして機能させるものだが、これは追加の設定作業であり、デーモンを自分で設定・実行する必要があるソースコードによると、VoxaはWebSocket（既定は`ws://127.0.0.1:7142/voxa`）でデーモンに接続します。音声認識、モデル実行、音声合成はデーモン側で行う必要があり、方式はプッシュトゥトークです。デーモンはVo
+- プロジェクト自身のサイトによると、どちらのバックエンドを選んでもローカルに留まるもの：アプリ自体の設定、メモ（プレーンなMarkdownファイルとして保存）、APIキー — これらはVoxaが運用するサーバーではなく、自分のマシン上に保存される。クラウド経路でローカルに留まらないもの：セルフホスト型のローカルデーモン経路を設定していない限り、リアルタイム音声モデル自体。ツールがモデルに返すメモの本文も、そのプロバイダーに送信されます。
+- **Voxaはビルド済みのインストーラーを公開しているため、ソースからのビルドは不要です。** 同梱のツールサーバーにはNode.jsが必要です。
+- Node.js 18以降をインストールし、PATHに通っていることを確認します。
+- [GitHubのリリース](https://github.com/przemekzur/voxa/releases)からインストーラーを入手します。Windowsは`.msi`または`-setup.exe`、macOSはユニバーサル版`.dmg`、Linuxは`.AppImage`、`.deb`、`.rpm`です。
+- Voxaを起動してオーブをタップし、求められたら[Gemini APIキー](https://aistudio.google.com/apikey)を入力してマイクを許可します。OpenAI Realtimeやローカルデーモンは設定で選べます。
+- 歯車メニューを開き、コネクターと学習モードを確認して、不要なものはオフにします。
+- Voxaは、Microsoftが最新のWindowsに同梱するChromiumベースのWebエンジンであるWebView2を使ってUIを描画する。オーブUIと音声UIが正しく表示されるには、最新のWebView2ランタイムが必要。リリースには`.msi`と`-setup.exe`のインストーラーがあります。
+- VoxaはUIにAppleの組み込みWebレンダリングエンジンであるWKWebViewを使用する。TauriはOS自身のエンジンに依存し独自のものを同梱しないため、動作は使用中のmacOSに付属するWKWebViewのバージョンに従う。リリースにはApple SiliconとIntel向けのユニバーサル`.dmg`があります。アプリ設定上の最低要件はmacOS 10.15です。
+- VoxaはLinux上のUIにWebKitGTK 4.1を使用する。これは「何らかのWebKitビルド」ではなく特定バージョンのWebKitGTKであるため、インストール前に自分のディストリビューションがWebKitGTK 4.1（または互換バージョン）をパッケージしているか確認すること。古いディストリビューションのパッケージバージョンでは一致しない可能性がある。リリースには`.AppImage`、`.deb`、`.rpm`があります。マイク利用にはWebKitGTK 2.38以降が必要と対応状況の文書にあります。
+- 3つのOSすべてで、コネクターサーバー用にNode.js 18以降も必要です。詳細は[プラットフォームの注意事項](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md)をご覧ください。
+- **Voxaはオーブと並行して小さなローカルのツールサーバーを動かし、コネクターは既定で有効です。** 以下はプロジェクトの文書とソースコードに基づくもので、PromptQuorumは検証していません。
+- **コネクター：** askvoxa.devには、天気、ウェブ検索、GitHub、Spotify、タイマー、リストなど21種類が掲載されています。オンラインのコネクターは外部サービスにリクエストを送ります。ウェブ検索は、別のプロバイダーを設定しなければDuckDuckGoを使います。
+- **ローカルデータと操作：** あるコネクターはPC内のClaude Code履歴を読み取り、画面コネクター（Windowsのみ）はスクリーンショットを通話中のセッションに渡し、別のコネクターは確認後にコーディングエージェントの画面へ指示を入力できます。
+- **学習モード：** 既定は`auto`です。セッションの書き起こしをJSONファイルとして保存し、期間を変えない限り30日後に削除します。`explicit`または`off`で自動記録を止められます。
+- **振り返り処理：** Gemini APIキーを設定していると、学習メモがGeminiへのリクエストで生成されることがあり、書き起こしの内容がGoogleに送られます。
+- **ローカルサーバー：** 127.0.0.1で待ち受けます。READMEには、APIにはまだ認証がないと書かれています。
+- **どれが近いかは、何を置き換えたいかで変わります。** 次のレビューと比較で別の選択肢を確認できます。
+- [Open Voice OSレビュー](/ja/power-local-llm/openvoiceos-review)：LinuxとRaspberry Pi向けのオープンソース音声アシスタント。
+- [Jarvis（Mac）レビュー](/ja/power-local-llm/jarvis-mac-review)：macOS向けのオフライン音声AI。
+- [ローカル音声・オーディオアプリ比較](/ja/power-local-llm/local-llm-voice-audio-compared)：音声ツールをより広く見渡せます。
+- はい。Voxa本体はMITライセンスで無料です。ただし音声モデルは有料になる場合があります。2026年12月13日時点の[Googleの料金表](https://ai.google.dev/gemini-api/docs/pricing)では、Gemini Liveの各モデルに無料枠があり、無料枠のデータはGoogleの製品改善に使われます。有料の場合、音声入力は100万トークンあたり3.00米ドル、音声出力は12.00米ドルです。[OpenAIのgpt-realtime](https://developers.openai.com/api/docs/models/gpt-realtime)は
+- ソースコードは[github.com/przemekzur/voxa](https://github.com/przemekzur/voxa)、インストーラーは[リリースページ](https://github.com/przemekzur/voxa/releases)にあります。最新版は2026年9月18日のv1.5.0です。公式サイトは[askvoxa.dev](https://askvoxa.dev/)です。
+- いいえ。VoxaはWindows、macOS、Linuxで動くデスクトップアプリで、OSを置き換えるものではありません。
+- はい。ツールとメモ機能に必要です。[リリースノート](https://github.com/przemekzur/voxa/releases)によると、アプリは同梱のコネクターサーバーを自動で起動し、PATH上のNode.js 18以降を必要とします。
+- 既定では保存します。学習モード`auto`は、書き起こしをローカルのJSONファイルとして30日間保持し、日付付きのMarkdown学習メモを作成します。`explicit`か`off`にすると自動記録は止まります。
+- いいえ。本レビューはaskvoxa.devのオープンソースのデスクトップ向けオーブを扱います。同じ名前を使う製品は他にもあり、例えば[Google ToDoリストとカレンダー向けのウェブアシスタント](https://www.producthunt.com/posts/voxa-pro)があります。
+- Voxaの製品概要、対応プラットフォーム、セットアップ情報。
+- https://github.com/przemekzur/voxa
+- README、ソースコード、プラットフォームの注意事項。
+- https://github.com/przemekzur/voxa/releases
+- https://ai.google.dev/gemini-api/docs/pricing
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- OpenAIのgpt-realtimeモデルページ
+- OpenAIが示すgpt-realtimeの料金と状態。
+- **Voxa是一款MIT许可的开源桌面语音助手（基于Tauri v2构建），以浮动、始终置顶的悬浮球形式运行——点击即可开始实时语音对话。** 它并非完全本地运行：既可以使用云端实时语音模型（Gemini Live或OpenAI Realtime），也可以使用用户自行配置的自托管本地守护进程，并将笔记以纯Markdown文件形式保存在用户自己的机器上。[GitHub](https://github.com/przemekzur/voxa/releases)上列出的最新版本是2026年9月18日发布的v1.5.0。
+- 最新版本：v1.5.0（2026年9月18日），在设置的模型列表中加入了Gemini 3.8 Live模型
+- 你要求保存的笔记是本地文件系统中的纯Markdown文件，而不是专有数据库中的条目
+- 要求助手保存的笔记会以纯Markdown文件写入本地文件系统
+- [GitHub](https://github.com/przemekzur/voxa/releases)上的最新版本是v1.5.0（2026年9月18日），这也是该项目最近一次更新。该版本在模型列表中加入了gemini-3.8-live和gemini-3.8-live-extended-thinking；源代码中的默认模型仍是gemini-3.1-flash-live-preview。
+- Voxa自带一个本地Markdown“笔记大脑”：一个存放`.md`文件的文件夹，可以用语音搜索、读取和保存。项目方称该功能可离线运行、无需API密钥，也可以指向Obsidian仓库。Markdown是纯文本，即使Voxa没有运行，这些文件也能在任何编辑器中阅读和修改。
+- **自托管本地守护进程**——Voxa也可以指向用户自行配置和运行的本地守护进程，将语音模型推理保留在自己的机器或网络上，而不是将音频发送给云端提供商。这条路径才是让Voxa发挥本地AI工具作用的方式，但这需要用户额外完成设置：必须自行配置并运行该守护进程。根据源代码，Voxa通过WebSocket连接守护进程（默认`ws://127.0.0.1:7142/voxa`）。语音识别、模型推理和语音合成都需由守护进程完成，并采用按键说话模式。Voxa不附带守护进程。
+- 根据项目自身网站，无论选择哪种后端，始终保留在本地的内容：应用自身的配置、笔记（保存为纯Markdown文件）和API密钥——这些都存储在用户自己的机器上，而非Voxa运营的服务器上。使用云端路径时不会保留在本地的内容：实时语音模型本身，除非已配置自托管本地守护进程路径。工具返回给模型的笔记文本也会发送给该提供商。
+- **Voxa提供现成的安装包，无需从源代码编译。** 附带的工具服务器需要电脑上装有Node.js。
+- 安装Node.js 18或更高版本，并确认它在PATH中。
+- 从[GitHub发布页](https://github.com/przemekzur/voxa/releases)下载安装包：Windows用`.msi`或`-setup.exe`，macOS用通用版`.dmg`，Linux用`.AppImage`、`.deb`或`.rpm`。
+- 启动Voxa并点按光球，按提示输入[Gemini API密钥](https://aistudio.google.com/apikey)并允许使用麦克风。也可在设置中改用OpenAI Realtime或本地守护进程。
+- 打开齿轮菜单，检查连接器和学习模式，关闭不需要的功能。
+- Voxa使用WebView2渲染界面，这是微软随现代版Windows附带的基于Chromium的Web引擎。需要最新的WebView2运行时，悬浮球界面和语音UI才能正确显示。发布版本包含`.msi`和`-setup.exe`安装包。
+- Voxa使用苹果内置的Web渲染引擎WKWebView来渲染界面。由于Tauri依赖操作系统提供的引擎而非自带引擎，其行为会随macOS版本自带的WKWebView版本而变化。发布版本包含适用于Apple Silicon和Intel的通用`.dmg`；应用配置要求最低macOS 10.15。
+- Voxa在Linux上使用WebKitGTK 4.1渲染界面。这是一个具体的WebKitGTK版本，而非"任意WebKit构建版本"——安装前请确认所用发行版打包了WebKitGTK 4.1（或兼容版本），因为较旧的发行版软件包版本可能不匹配。发布版本包含`.AppImage`、`.deb`和`.rpm`包。平台说明要求WebKitGTK 2.38或更高版本才能使用麦克风。
+- 三个平台还都需要Node.js 18或更高版本来运行连接器服务器。详见[平台说明](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md)。
+- **Voxa会在光球旁运行一个小型本地工具服务器，其连接器默认开启。** 以下内容来自项目文档和源代码，PromptQuorum未做测试。
+- **连接器：** askvoxa.dev列出21个，包括天气、网页搜索、GitHub、Spotify、计时器和清单。联网连接器会向外部服务发送请求；网页搜索默认使用DuckDuckGo，除非另行配置。
+- **本地数据与控制：** 有一个连接器读取本机的Claude Code历史记录；屏幕连接器（仅Windows）把截图传入当前语音会话；另一个在确认后可向编程代理窗口输入指令。
+- **学习模式：** 默认为`auto`。会话文字记录以JSON文件保存，除非修改保留期限，否则30天后删除。设为`explicit`或`off`即停止自动记录。
+- **复盘处理：** 配置了Gemini API密钥时，学习笔记可能通过Gemini请求生成，此时文字记录内容会发送给Google。
+- **本地服务器：** 监听127.0.0.1。其README说明该API目前还没有身份验证。
+- **最合适的选择取决于你想替换什么。** 以下评测和对比介绍了其他路径：
+- [Open Voice OS评测](/zh/power-local-llm/openvoiceos-review)：面向Linux和Raspberry Pi的开源语音助手。
+- [Jarvis（Mac）评测](/zh/power-local-llm/jarvis-mac-review)：macOS上的离线语音AI。
+- [本地语音与音频应用对比](/zh/power-local-llm/local-llm-voice-audio-compared)：更全面的语音工具概览。
+- 是的，Voxa本身以MIT许可证免费提供。语音模型可能收费。截至2026年12月13日，[Google价目表](https://ai.google.dev/gemini-api/docs/pricing)显示Gemini Live模型有免费层级，免费层级的数据会用于改进Google产品。付费使用时，音频输入每百万token为$3.00，音频输出为$12.00。[OpenAI的gpt-realtime](https://developers.openai.com/api/docs/models/gpt-realtime)标价为$32和$64，并标注为已弃用。
+- 源代码位于[github.com/przemekzur/voxa](https://github.com/przemekzur/voxa)，安装包在[发布页面](https://github.com/przemekzur/voxa/releases)。最新版本是2026年9月18日的v1.5.0。官方网站为[askvoxa.dev](https://askvoxa.dev/)。
+- 不是。Voxa是运行在Windows、macOS或Linux上的桌面应用，并不替代操作系统。
+- 需要，工具和笔记功能依赖它。[版本说明](https://github.com/przemekzur/voxa/releases)称应用会自动启动附带的连接器服务器，需要PATH中有Node.js 18或更高版本。
+- 默认会。学习模式`auto`将会话文字记录以本地JSON文件保存30天，并撰写带日期的Markdown学习笔记。改为`explicit`或`off`即可停止自动记录。
+- 不是。本评测针对askvoxa.dev的开源桌面语音光球。还有其他产品使用这一名称，例如一款[面向Google Tasks和日历的网页助手](https://www.producthunt.com/posts/voxa-pro)。
+- https://github.com/przemekzur/voxa
+- https://github.com/przemekzur/voxa/releases
+- https://ai.google.dev/gemini-api/docs/pricing
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- OpenAI给出的gpt-realtime价格与状态。
+- **Voxa مساعد صوتي مفتوح المصدر لسطح المكتب برخصة MIT (مبني على Tauri v2) يعمل ككرة عائمة تظل دائماً في المقدمة — انقر عليها لبدء محادثة صوتية فورية.** وهو ليس محلياً حصرياً: يمكنه استخدام نماذج صوتية سحابية فورية (Gemini Live أو OpenAI Realtime) أو خدمة خلفية محلية ذاتية الاستضافة يقوم المستخدم بتهي
+- أحدث إصدار: v1.5.0 بتاريخ 18 سبتمبر 2026، ويضيف نماذج Gemini 3.8 Live إلى قائمة الإعدادات
+- ما الذي يحفظه Voxa ويرسله
+- الملاحظات التي تطلب حفظها هي ملفات Markdown نصية على الجهاز، وليست سجلات في قاعدة بيانات خاصة
+- تُكتب الملاحظات التي يُطلب من المساعد حفظها كملفات Markdown نصية على نظام الملفات المحلي
+- أحدث إصدار على [GitHub](https://github.com/przemekzur/voxa/releases) هو v1.5.0 (18 سبتمبر 2026)، وهو أيضاً آخر تحديث للمشروع. أضاف gemini-3.8-live وgemini-3.8-live-extended-thinking إلى قائمة النماذج، بينما لا يزال النموذج الافتراضي في الكود المصدري هو gemini-3.1-flash-live-preview.
+- يأتي Voxa مع «دماغ» محلي بصيغة Markdown: مجلد من ملفات `.md` يمكنه البحث فيه وقراءته والحفظ فيه بالصوت. ووفق المشروع يعمل ذلك دون اتصال ودون مفتاح API، ويمكن توجيهه إلى خزنة Obsidian. ولأن Markdown نص عادي تبقى الملفات قابلة للقراءة والتعديل في أي محرر، سواء كان Voxa يعمل أم لا.
+- **الخدمة الخلفية المحلية ذاتية الاستضافة** — يمكن لـ Voxa بدلاً من ذلك توجيه الاتصال إلى خدمة خلفية محلية يقوم المستخدم بتهيئتها وتشغيلها بنفسه، مما يبقي استدلال النموذج الصوتي على جهازه أو شبكته الخاصة بدلاً من إرسال الصوت إلى مزود سحابي. هذا هو المسار الذي يجعل Voxa يعمل كأداة ذكاء اصطناعي محلية، 
+- وفقاً لموقع المشروع نفسه، ما يبقى محلياً بغض النظر عن الخلفية المختارة: إعداد التطبيق نفسه، وملاحظاتك (المحفوظة كملفات Markdown نصية بسيطة)، ومفاتيح API الخاصة بك — تُخزَّن على جهازك، وليس على خادم تشغّله Voxa. ما لا يبقى محلياً على المسار السحابي: النموذج الصوتي الفوري نفسه، ما لم تكن قد هيّأت مسار
+- **ينشر Voxa ملفات تثبيت جاهزة، فلا حاجة إلى بنائه من المصدر.** ويحتاج خادم الأدوات المرفق إلى Node.js على جهازك.
+- ثبّت Node.js 18 أو أحدث وتأكد من وجوده في PATH.
+- نزّل ملف التثبيت من [إصدارات GitHub](https://github.com/przemekzur/voxa/releases): ‏`.msi` أو `-setup.exe` لنظام Windows، و`.dmg` الشامل لنظام macOS، أو `.AppImage` أو `.deb` أو `.rpm` لنظام Linux.
+- شغّل Voxa واضغط على الكرة، وأدخل [مفتاح Gemini API](https://aistudio.google.com/apikey) عند الطلب واسمح باستخدام الميكروفون. ويمكن اختيار OpenAI Realtime أو daemon محلي من الإعدادات.
+- افتح قائمة الترس وراجع الموصلات ووضع التعلم، وأوقف ما لا تحتاج إليه.
+- يعرض Voxa واجهته باستخدام WebView2، وهو محرك الويب المبني على Chromium الذي توزعه Microsoft مع إصدارات Windows الحديثة. يلزم وجود إصدار حديث من WebView2 حتى تظهر واجهة الكرة وواجهة الصوت بشكل صحيح. تتضمن الإصدارات ملفي تثبيت `.msi` و`-setup.exe`.
+- يستخدم Voxa محرك WKWebView المدمج الخاص بشركة Apple لعرض واجهته. ولأن Tauri يعتمد على المحرك الذي يوفره نظام التشغيل بدلاً من تضمين محرك خاص به، فإن السلوك يتبع إصدار WKWebView المرفق بإصدار macOS المستخدم. يتضمن الإصدار ملف `.dmg` شاملاً لمعالجات Apple Silicon وIntel، وتحدد إعدادات التطبيق macOS 10
+- يستخدم Voxa على Linux محرك WebKitGTK 4.1 لعرض واجهته. وهذا إصدار محدد من WebKitGTK وليس "أي بناء WebKit" — تحقق قبل التثبيت من أن توزيعتك تحزم WebKitGTK 4.1 (أو إصداراً متوافقاً)، إذ قد لا تتطابق إصدارات الحزم الأقدم في بعض التوزيعات. تتضمن الإصدارات حزم `.AppImage` و`.deb` و`.rpm`. وتشترط ملاحظات ا
+- تحتاج المنصات الثلاث أيضاً إلى Node.js 18 أو أحدث لتشغيل خادم الموصلات. التفاصيل في [ملاحظات المنصات](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md).
+- ما الذي يحفظه Voxa ويرسله؟
+- **يشغّل Voxa إلى جانب الكرة خادم أدوات محلياً صغيراً تكون موصلاته مفعّلة افتراضياً.** النقاط التالية مأخوذة من وثائق المشروع وكوده المصدري، ولم تختبرها PromptQuorum.
+- **الموصلات:** يسرد askvoxa.dev ‏21 موصلاً، منها الطقس والبحث في الويب وGitHub وSpotify والمؤقتات والقوائم. وترسل الموصلات المتصلة بالإنترنت طلبات إلى خدمات خارجية، ويستخدم البحث DuckDuckGo ما لم تضبط مزوداً آخر.
+- **البيانات المحلية والتحكم:** يقرأ أحد الموصلات سجل Claude Code على الجهاز، ويمرر موصل الشاشة (Windows فقط) لقطات إلى الجلسة الجارية، ويستطيع آخر كتابة أوامر في نوافذ وكلاء البرمجة بعد تأكيد.
+- **وضع التعلم:** الافتراضي هو `auto`. يحفظ نصوص الجلسات في ملفات JSON تُحذف بعد 30 يوماً ما لم تغيّر المدة. ويوقف `explicit` أو `off` الالتقاط التلقائي.
+- **المعالجة اللاحقة:** عند ضبط مفتاح Gemini API قد تُنتج ملاحظات التعلم بطلب إلى Gemini، فيصل محتوى النص المفرّغ إلى Google.
+- **الخادم المحلي:** يستمع على 127.0.0.1. ويذكر ملف README الخاص به أن الواجهة البرمجية لا تملك مصادقة بعد.
+- **يعتمد الخيار الأقرب على ما تريد استبداله.** تعرض هذه المراجعات والمقارنات مسارات أخرى:
+- [مراجعة Open Voice OS](/ar/power-local-llm/openvoiceos-review): مساعد صوتي مفتوح المصدر لنظام Linux وأجهزة Raspberry Pi.
+- [مراجعة Jarvis (Mac)](/ar/power-local-llm/jarvis-mac-review): ذكاء اصطناعي صوتي دون اتصال لنظام macOS.
+- [مقارنة تطبيقات الصوت المحلية](/ar/power-local-llm/local-llm-voice-audio-compared): نظرة أوسع على أدوات الصوت.
+- نعم، Voxa نفسه مجاني برخصة MIT، لكن النموذج الصوتي قد يكون مدفوعاً. حتى 13 ديسمبر 2026 تعرض [قائمة أسعار Google](https://ai.google.dev/gemini-api/docs/pricing) فئة مجانية لنماذج Gemini Live، وتُستخدم بياناتها لتحسين منتجات Google. وفي الاستخدام المدفوع يبلغ سعر مليون رمز من الصوت المدخل 3.00 دولارات
+- الكود المصدري على [github.com/przemekzur/voxa](https://github.com/przemekzur/voxa)، وملفات التثبيت في [صفحة الإصدارات](https://github.com/przemekzur/voxa/releases). أحدث إصدار هو v1.5.0 بتاريخ 18 سبتمبر 2026، والموقع الرسمي هو [askvoxa.dev](https://askvoxa.dev/).
+- هل Voxa نظام تشغيل («Voxa OS»)؟
+- لا. Voxa تطبيق سطح مكتب يعمل على Windows أو macOS أو Linux، ولا يحل محل نظام التشغيل.
+- هل أحتاج إلى Node.js لتشغيل Voxa؟
+- نعم، من أجل الأدوات ودماغ الملاحظات. تذكر [ملاحظات الإصدار](https://github.com/przemekzur/voxa/releases) أن التطبيق يشغّل خادم الموصلات المرفق تلقائياً ويحتاج إلى Node.js 18 أو أحدث في PATH.
+- نعم افتراضياً. يحتفظ وضع `auto` بنصوص الجلسات في ملفات JSON محلية لمدة 30 يوماً ويكتب ملاحظات تعلم مؤرخة بصيغة Markdown. اختر `explicit` أو `off` لإيقاف الالتقاط التلقائي.
+- هل هو نفسه المنتجات الأخرى التي تحمل اسم Voxa؟
+- لا. تتناول هذه المراجعة كرة سطح المكتب مفتوحة المصدر من askvoxa.dev. وهناك منتجات أخرى بالاسم نفسه، منها [مساعد ويب لمهام Google والتقويم](https://www.producthunt.com/posts/voxa-pro).
+- نظرة عامة على المنتج والمنصات المدعومة ومعلومات الإعداد.
+- https://github.com/przemekzur/voxa
+- ملف README والكود المصدري وملاحظات المنصات.
+- https://github.com/przemekzur/voxa/releases
+- أرقام الإصدارات وتواريخها وملفات التثبيت.
+- https://ai.google.dev/gemini-api/docs/pricing
+- أسعار Google لنماذج Live.
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- صفحة نموذج gpt-realtime لدى OpenAI
+- السعر والحالة وفق OpenAI.
+- **Voxa는 항상 최상단에 표시되는 플로팅 오브 형태로 작동하는 MIT 라이선스 오픈소스 데스크톱 음성 어시스턴트(Tauri v2 기반)입니다. 탭하면 실시간 음성 대화가 시작됩니다.** 완전히 로컬로만 작동하지는 않습니다. 클라우드 실시간 음성 모델(Gemini Live 또는 OpenAI Realtime)이나 사용자가 직접 설정하는 셀프 호스팅 로컬 데몬을 사용할 수 있으며, 메모는 순수 Markdown 파일로 사용자 자신의 기기에 저장됩니다. [GitHub](https://github.com/przemekzur/voxa/rel
+- 최신 버전: v1.5.0(2026년 9월 18일). 설정의 모델 목록에 Gemini 3.8 Live 모델이 추가되었습니다
+- 저장을 요청한 노트는 로컬 파일 시스템의 일반 Markdown 파일이며, 독점 데이터베이스의 항목이 아닙니다
+- 어시스턴트에게 저장을 요청한 노트는 로컬 파일 시스템에 일반 Markdown 파일로 기록됩니다
+- [GitHub](https://github.com/przemekzur/voxa/releases)의 최신 버전은 v1.5.0(2026년 9월 18일)이며, 이것이 프로젝트의 마지막 업데이트이기도 합니다. 모델 목록에 gemini-3.8-live와 gemini-3.8-live-extended-thinking이 추가되었습니다. 소스 코드의 기본 모델은 여전히 gemini-3.1-flash-live-preview입니다.
+- Voxa에는 로컬 Markdown ‘브레인’이 함께 제공됩니다. `.md` 파일 폴더를 음성으로 검색하고 읽고 저장할 수 있습니다. 프로젝트 설명에 따르면 오프라인에서 API 키 없이 작동하며 Obsidian 보관함을 지정할 수도 있습니다. Markdown은 일반 텍스트이므로 Voxa를 실행하지 않아도 어떤 편집기에서든 읽고 수정할 수 있습니다.
+- **셀프 호스팅 로컬 데몬** — Voxa는 대신 사용자가 직접 설정하고 실행하는 로컬 데몬을 가리키도록 할 수 있으며, 이를 통해 오디오를 클라우드 제공업체로 보내지 않고 음성 모델 추론을 자신의 기기나 네트워크에 유지합니다. 이것이 Voxa를 로컬 AI 도구로 작동하게 만드는 경로이지만, 이는 추가 설정 작업이 필요하며, 사용자가 데몬을 직접 설정하고 실행해야 합니다. 소스 코드에 따르면 Voxa는 WebSocket(기본값 `ws://127.0.0.1:7142/voxa`)으로 데몬에 연결합니다. 음성 인식, 모델 실행, 음성 생
+- 프로젝트 자체 사이트에 따르면 어떤 백엔드를 선택하든 로컬에 유지되는 것: 앱 자체의 설정, 메모(순수 Markdown 파일로 저장), API 키 — 이들은 Voxa가 운영하는 서버가 아니라 사용자 기기에 저장됩니다. 클라우드 경로에서 로컬에 유지되지 않는 것: 셀프 호스팅 로컬 데몬 경로를 설정하지 않은 경우의 실시간 음성 모델 자체입니다. 도구가 모델에 반환하는 노트 본문도 해당 제공업체에 전송됩니다.
+- **Voxa는 설치 파일을 배포하므로 소스에서 빌드할 필요가 없습니다.** 함께 제공되는 도구 서버에는 Node.js가 필요합니다.
+- Node.js 18 이상을 설치하고 PATH에 등록되어 있는지 확인합니다.
+- [GitHub 릴리스](https://github.com/przemekzur/voxa/releases)에서 설치 파일을 내려받습니다. Windows는 `.msi` 또는 `-setup.exe`, macOS는 유니버설 `.dmg`, Linux는 `.AppImage`, `.deb`, `.rpm`입니다.
+- Voxa를 실행해 오브를 누르고, 요청되면 [Gemini API 키](https://aistudio.google.com/apikey)를 입력한 뒤 마이크를 허용합니다. OpenAI Realtime이나 로컬 데몬은 설정에서 선택합니다.
+- 톱니바퀴 메뉴를 열어 커넥터와 학습 모드를 확인하고 필요 없는 기능을 끕니다.
+- Voxa는 Microsoft가 최신 Windows에 기본 제공하는 Chromium 기반 웹 엔진인 WebView2를 사용해 UI를 렌더링합니다. 오브 인터페이스와 음성 UI가 올바르게 표시되려면 최신 WebView2 런타임이 필요합니다. 릴리스에는 `.msi`와 `-setup.exe` 설치 파일이 있습니다.
+- Voxa는 Apple의 내장 웹 렌더링 엔진인 WKWebView를 UI에 사용합니다. Tauri는 자체 엔진을 번들로 포함하는 대신 OS가 제공하는 엔진에 의존하므로, 동작은 사용 중인 macOS 버전에 포함된 WKWebView 버전을 따릅니다. 릴리스에는 Apple Silicon과 Intel용 유니버설 `.dmg`가 있으며, 앱 설정의 최소 버전은 macOS 10.15입니다.
+- Voxa는 Linux에서 UI에 WebKitGTK 4.1을 사용합니다. 이는 "아무 WebKit 빌드"가 아니라 특정 WebKitGTK 버전이므로, 설치 전에 사용 중인 배포판이 WebKitGTK 4.1(또는 호환 버전)을 패키징하는지 확인하십시오. 오래된 배포판 패키지 버전은 일치하지 않을 수 있습니다. 릴리스에는 `.AppImage`, `.deb`, `.rpm` 패키지가 있습니다. 플랫폼 문서는 마이크 사용에 WebKitGTK 2.38 이상을 요구합니다.
+- 세 플랫폼 모두 커넥터 서버용으로 Node.js 18 이상이 필요합니다. 자세한 내용은 [플랫폼 안내](https://github.com/przemekzur/voxa/blob/main/docs/PLATFORMS.md)를 참고하십시오.
+- **Voxa는 오브와 함께 작은 로컬 도구 서버를 실행하며, 커넥터는 기본적으로 켜져 있습니다.** 아래 내용은 프로젝트 문서와 소스 코드에 근거하며 PromptQuorum은 테스트하지 않았습니다.
+- **커넥터:** askvoxa.dev에는 날씨, 웹 검색, GitHub, Spotify, 타이머, 목록 등 21개가 소개되어 있습니다. 온라인 커넥터는 외부 서비스에 요청을 보냅니다. 웹 검색은 다른 제공자를 설정하지 않으면 DuckDuckGo를 사용합니다.
+- **로컬 데이터와 제어:** 한 커넥터는 컴퓨터의 Claude Code 기록을 읽고, 화면 커넥터(Windows 전용)는 스크린샷을 진행 중인 세션에 전달하며, 다른 커넥터는 확인을 거쳐 코딩 에이전트 창에 프롬프트를 입력할 수 있습니다.
+- **학습 모드:** 기본값은 `auto`입니다. 세션 대화록을 JSON 파일로 저장하고, 보관 기간을 바꾸지 않으면 30일 후 삭제합니다. `explicit` 또는 `off`로 자동 기록을 중지합니다.
+- **사후 정리:** Gemini API 키가 설정되어 있으면 학습 노트가 Gemini 요청으로 생성될 수 있으며, 이때 대화록 내용이 Google에 전송됩니다.
+- **로컬 서버:** 127.0.0.1에서 대기합니다. README에는 API에 아직 인증이 없다고 적혀 있습니다.
+- **어떤 것이 가까운지는 무엇을 대체하려는지에 따라 다릅니다.** 다음 리뷰와 비교에서 다른 방법을 볼 수 있습니다.
+- [Open Voice OS 리뷰](/ko/power-local-llm/openvoiceos-review): Linux와 Raspberry Pi용 오픈소스 음성 어시스턴트입니다.
+- [Jarvis(Mac) 리뷰](/ko/power-local-llm/jarvis-mac-review): macOS용 오프라인 음성 AI입니다.
+- [로컬 음성·오디오 앱 비교](/ko/power-local-llm/local-llm-voice-audio-compared): 음성 도구를 더 폭넓게 살펴봅니다.
+- 네, Voxa 자체는 MIT 라이선스로 무료입니다. 다만 음성 모델은 유료일 수 있습니다. 2026년 12월 13일 기준 [Google 요금표](https://ai.google.dev/gemini-api/docs/pricing)에는 Gemini Live 모델의 무료 등급이 있으며, 무료 등급 데이터는 Google 제품 개선에 사용됩니다. 유료 사용 시 오디오 입력은 100만 토큰당 $3.00, 오디오 출력은 $12.00입니다. [OpenAI의 gpt-realtime](https://developers.openai.com/api/do
+- 소스 코드는 [github.com/przemekzur/voxa](https://github.com/przemekzur/voxa)에, 설치 파일은 [릴리스 페이지](https://github.com/przemekzur/voxa/releases)에 있습니다. 최신 버전은 2026년 9월 18일의 v1.5.0입니다. 공식 사이트는 [askvoxa.dev](https://askvoxa.dev/)입니다.
+- Voxa는 운영체제(‘Voxa OS’)입니까?
+- 아닙니다. Voxa는 Windows, macOS, Linux에서 실행되는 데스크톱 앱이며 운영체제를 대체하지 않습니다.
+- Voxa를 사용하려면 Node.js가 필요합니까?
+- 네, 도구와 노트 기능에 필요합니다. [릴리스 노트](https://github.com/przemekzur/voxa/releases)에 따르면 앱은 포함된 커넥터 서버를 자동으로 시작하며 PATH에 Node.js 18 이상이 있어야 합니다.
+- 기본적으로 저장합니다. 학습 모드 `auto`는 대화록을 로컬 JSON 파일로 30일간 보관하고 날짜가 붙은 Markdown 학습 노트를 작성합니다. `explicit` 또는 `off`로 바꾸면 자동 기록이 멈춥니다.
+- 아닙니다. 이 리뷰는 askvoxa.dev의 오픈소스 데스크톱 오브를 다룹니다. 같은 이름을 쓰는 제품이 더 있으며, 예를 들어 [Google Tasks·캘린더용 웹 어시스턴트](https://www.producthunt.com/posts/voxa-pro)가 있습니다.
+- Voxa의 제품 개요, 지원 플랫폼, 설치 정보입니다.
+- https://github.com/przemekzur/voxa
+- https://github.com/przemekzur/voxa/releases
+- https://ai.google.dev/gemini-api/docs/pricing
+- https://developers.openai.com/api/docs/models/gpt-realtime
+- OpenAI gpt-realtime 모델 페이지
+- OpenAI가 밝힌 gpt-realtime의 요금과 상태.

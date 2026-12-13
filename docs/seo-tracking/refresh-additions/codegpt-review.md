@@ -1,0 +1,914 @@
+
+## 2026-12-13 (vs origin/main)
+- CodeGPT Review: The 2.5M-Install VS Code AI Agent Extension
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) is an AI coding assistant extension for VS Code and JetBrains from CodeGPT LLC, earlier reported as Judini Inc., with more than 2.57 million installs on the VS Code Marketplace. It offers chat, autocomplete, and AI agents with your own API keys across 1
+- CodeGPT has 2.5M+ VS Code installs, a free tier and paid plans from $10/month. What it does, what it costs, and which same-named tools it is not.
+- **CodeGPT is a proprietary AI coding assistant extension for VS Code and JetBrains from CodeGPT LLC, with chat, autocomplete, and AI agents using your own API keys across 15+ providers or a local model.** There is a free tier; Professional costs $10/month and Teams $30/seat/month, or $9 and $27 with
+- Yes, there is a free tier: 10 interactions a day on "Economy" models, a $1 welcome credit for premium models, and unlimited use with your own API keys or local models. Professional costs $10/month and Teams $30/seat/month ($9 and $27 with annual billing). CodeGPT is an extension for VS Code and JetB
+- CodeGPT LLC (Miami, Florida), earlier reported as Judini Inc., founded around December 2022
+- More than 2.57 million VS Code Marketplace installs; version 3.24.91 dated December 12, 2026
+- Free tier; Professional $10/month and Teams $30/seat/month ($9 and $27 billed annually)
+- Your own API keys across 15+ providers, plus local models via Ollama and LM Studio
+- Unrelated tools also use the name "CodeGPT", so check the publisher before installing
+- CodeGPT is a proprietary AI coding assistant extension for VS Code and JetBrains from CodeGPT LLC (earlier reported as Judini Inc.), with chat, autocomplete and agent features, a free tier, and paid plans from $10/month ($9 billed annually), distinct from several unrelated tools with the same name.
+- CodeGPT is an add-on for VS Code or a JetBrains IDE that gives you AI chat, code completion, and "agents" that can change several files, using your own API key for providers such as OpenAI or Anthropic, or a local model. The free tier has a daily limit on the built-in models. Install the one from pu
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) comes from CodeGPT LLC; earlier press reports name Judini Inc., founded by Daniel Ávila, Alvaro Chávez, and Gustavo Espíndola
+- More than 2.57 million installs on the VS Code Marketplace, rated 3.4/5 by 338 users
+- Free tier; Professional $10/month and Teams $30/seat/month, or $9 and $27 with annual billing, per [codegpt.co/pricing](https://www.codegpt.co/pricing)
+- Your own API keys across 15+ providers, plus local models via Ollama and LM Studio
+- Proprietary software: the VS Code package declares a "Proprietary" license
+- Last release: version 3.24.91 for VS Code, December 12, 2026
+- This review is based on codegpt.co\'s site, pricing page, terms and documentation, both marketplace listings, and press coverage of the company\'s founding. PromptQuorum has not tested CodeGPT.
+- **CodeGPT is an AI coding assistant extension for VS Code and JetBrains IDEs from CodeGPT LLC,** with more than 2.57 million installs on the VS Code Marketplace. It works with your own API keys across more than 15 providers, or with local models.
+- Product type: an IDE extension for VS Code and JetBrains; the company also lists Visual Studio
+- Company: CodeGPT LLC, Miami, Florida, per its terms of service; earlier reported as Judini Inc.
+- Early traction: reported over 1 million downloads in 180 countries in less than a year, a $1 million seed round, and the Techstars accelerator
+- Current release: 3.24.91 for VS Code, dated December 12, 2026
+- Funding beyond the reported $1 million seed round is not confirmed by a primary source.
+- The extension covered here is published by "Code GPT" with the ID `DanielSanMedium.dscodegpt` and shown as "CodeGPT: AI Coding Agents & Chat"
+- On the JetBrains Marketplace, the vendor\'s plugin is ["CodeGPT: Chat & AI Agents"](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents) by vendor CodeGPT (codegpt.co)
+- Unrelated projects include the [appleboy/CodeGPT](https://github.com/appleboy/CodeGPT) command-line tool and [ProxyAI](https://github.com/carlrobertoh/ProxyAI), a JetBrains plugin formerly published as CodeGPT
+- Before comparing reviews or ratings, check that the source is about codegpt.co\'s product
+- **CodeGPT adds chat, autocomplete, and AI agents to your editor, using your own API keys across more than 15 providers or a local model.**
+- Three profile modes per the docs: Chat (questions), Search (read-only project exploration), and Agent (creates, edits and deletes files and runs terminal commands)
+- Autocomplete: inline suggestions; the docs list local Ollama models such as Codestral and Qwen2.5-Coder
+- Model families named by the company: GPT, Claude, Gemini, Grok, Llama, Mistral, and Cohere Command
+- Local models through Ollama and LM Studio
+- MCP (Model Context Protocol): external tools are configured in an `mcp.json` file
+- The model list changes often. Check [codegpt.co](https://www.codegpt.co) before relying on a specific model.
+- VS Code and JetBrains IDEs, plus Visual Studio. The docs list VS Code 1.96+ and Node.js 20+ for the extension.
+- 10 interactions a day on "Economy" models, a $1 premium credit, and unlimited use of your own API keys or local models.
+- $10/month, or $9/month billed annually ($108/year): unlimited Economy models and autocomplete, premium model access.
+- $30/seat/month, or $27 billed annually ($324/seat/year): pooled credits, central billing, admin dashboard.
+- Custom pricing for the company\'s "AI-First Services" automation work, beyond the coding extension.
+- Proprietary. The VS Code package declares a "Proprietary" license and all rights reserved by CodeGPT LLC.
+- Prices are from [codegpt.co/pricing](https://www.codegpt.co/pricing), verified December 13, 2026. With your own API keys, your model provider bills you separately.
+- **CodeGPT installs free from the VS Code and JetBrains marketplaces. Check the publisher before installing, because other tools share the name.**
+- [plugins.jetbrains.com/plugin/35652](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)
+- On the VS Code Marketplace, check that the publisher is "Code GPT" and the ID is `DanielSanMedium.dscodegpt`.
+- Want to stay in VS Code or JetBrains rather than switch to a standalone AI editor
+- Want to choose among many model providers or a local model
+- Can work within the free tier\'s daily limit, or will pay for Professional
+- Are a small team that wants pooled credits and central billing on the Teams plan
+- Need an open-source coding assistant you can audit; CodeGPT is proprietary
+- Need a tool that runs with no internet connection; CodeGPT\'s docs say the extension requires one, even with local models
+- Need independent third-party test results before adopting new software
+- Want a standalone AI code editor; consider Cursor or Windsurf/Devin Desktop (PearAI shows no update since May 2025)
+- **CodeGPT is a poor fit if you need open-source code you can audit, or a setup that works with no internet connection.**
+- Not open source: the license is proprietary
+- Not fully offline: the docs state that local models work, but using CodeGPT still requires an internet connection
+- The free tier\'s built-in models are capped at 10 interactions a day
+- PromptQuorum has not tested or benchmarked CodeGPT against Copilot, Cursor, or other tools
+- Not a standalone editor: it runs inside VS Code, JetBrains, or Visual Studio
+- Other projects also use "CodeGPT" in their name. Check that the VS Code extension ID is `DanielSanMedium.dscodegpt` before installing.
+- The VS Code package declares a proprietary license. The GitHub repository it links to holds documentation.
+- CodeGPT changes its model list over time. Check the current list on codegpt.co instead of an older review or aggregator.
+- **Common alternatives to CodeGPT include GitHub Copilot, Cursor, Continue.dev, Cline, Windsurf/Devin Desktop.**
+- Microsoft/GitHub\'s AI autocomplete and chat extension
+- Commercial, standalone AI code editor
+- Open-source autocomplete/chat extension; Cursor acquired its maker in June 2026 and development stopped
+- AI editor acquired by Cognition AI and renamed in June 2026
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) is an AI coding assistant extension for VS Code and JetBrains from CodeGPT LLC, with chat, autocomplete, and agent features.
+- Yes, in part. The free tier includes 10 interactions a day on "Economy" models, a $1 premium credit, and unlimited use of your own API keys or local models. Professional costs $10/month and Teams $30/seat/month, or $9 and $27 billed annually.
+- No. The VS Code package declares a "Proprietary" license, with all rights reserved by CodeGPT LLC.
+- Several unrelated projects use the name, including a command-line tool and the JetBrains plugin now called ProxyAI. This review covers only codegpt.co\'s extension, VS Code ID `DanielSanMedium.dscodegpt`.
+- Press reports name Daniel Ávila, Alvaro Chávez, and Gustavo Espíndola, who founded Judini Inc. around December 2022. The current terms of service name CodeGPT LLC.
+- The VS Code Marketplace listing shows more than 2.57 million installs and a 3.4/5 rating from 338 ratings. Installs are not the same as active users.
+- Yes, through Ollama and LM Studio. The documentation still requires an internet connection to use the extension itself.
+- Yes. The documentation describes adding MCP servers in an `mcp.json` file. PromptQuorum has not tested this feature.
+- Copilot is GitHub\'s own cloud service. CodeGPT lets you bring your own API keys across 15+ providers or run local models. PromptQuorum has not compared their output quality.
+- No. PromptQuorum has not tested CodeGPT. This review relies on the company\'s site, documentation, terms, marketplace listings, and press coverage.
+- Can CodeGPT work fully offline?
+- Not according to its documentation. Models can run locally through Ollama or LM Studio, but the system requirements say using CodeGPT still needs an internet connection.
+- Is CodeGPT safe to use for private code?
+- Check the policy against your rules. The [privacy policy](https://www.codegpt.co/privacy_policy) says usage metrics such as prompt counts and tokens exchanged are collected. With a local model the developer says data stays on your machine; PromptQuorum has not tested this.
+- CodeGPT vs Cursor: what is the difference?
+- CodeGPT is an extension you add to VS Code, JetBrains, or Visual Studio. Cursor is a separate code editor. Choose CodeGPT to keep your current editor, Cursor if you want a dedicated AI editor.
+- CodeGPT\'s site, with features, providers, and supported editors.
+- Free, Professional, Teams, and services pricing.
+- Install count, rating, version, release date, and license.
+- https://www.codegpt.co/terms_and_conditions
+- Terms of Service naming CodeGPT LLC.
+- https://www.codegpt.co/privacy_policy
+- Data the company says it collects.
+- https://docs.codegpt.co/docs/tutorial-basics/CodeGPT_System_Requirements
+- CodeGPT system requirements
+- System requirements, including the internet connection.
+- https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents
+- CodeGPT on the JetBrains Marketplace
+- The vendor\'s JetBrains plugin listing.
+- https://www.df.cl/df-mas/punto-de-partida/acelerados-por-techstars-y-con-una-inversion-de-us-1-millon-como-code
+- Diario Financiero: Code GPT
+- Spanish-language press on the founding, downloads, seed round, and Techstars.
+- CodeGPT Review: Der VS-Code-KI-Agent mit 2,5 Mio. Installationen
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) ist eine KI-Coding-Erweiterung für VS Code und JetBrains von CodeGPT LLC (früher als Judini Inc. berichtet) mit über 2,57 Millionen Installationen im VS Code Marketplace. Sie bietet Chat, Autocomplete und KI-Agenten mit eigenen API-Schlüsseln über 15+ A
+- CodeGPT: über 2,5 Mio. VS-Code-Installationen, Gratis-Stufe, Bezahltarife ab 10 $/Monat. Funktionen, Kosten und welche gleichnamigen Tools es nicht sind.
+- **CodeGPT ist eine proprietäre KI-Coding-Erweiterung für VS Code und JetBrains von CodeGPT LLC mit Chat, Autocomplete und KI-Agenten, die eigene API-Schlüssel für 15+ Anbieter oder ein lokales Modell nutzen.** Es gibt eine kostenlose Stufe; Professional kostet 10 $/Monat und Teams 30 $/Platz/Monat, 
+- Ja, es gibt eine kostenlose Stufe: 10 Interaktionen pro Tag mit "Economy"-Modellen, 1 $ Startguthaben für Premium-Modelle und unbegrenzte Nutzung mit eigenen API-Schlüsseln oder lokalen Modellen. Professional kostet 10 $/Monat, Teams 30 $/Platz/Monat (9 $ bzw. 27 $ bei jährlicher Abrechnung). CodeGP
+- CodeGPT LLC (Miami, Florida), früher als Judini Inc. berichtet, gegründet um Dezember 2022
+- Über 2,57 Millionen Installationen im VS Code Marketplace; Version 3.24.91 vom 12. Dezember 2026
+- Gratis-Stufe; Professional 10 $/Monat, Teams 30 $/Platz/Monat (9 $ und 27 $ jährlich abgerechnet)
+- Eigene API-Schlüssel für 15+ Anbieter, lokale Modelle über Ollama und LM Studio
+- Auch unabhängige Tools heißen "CodeGPT" – prüfen Sie vor der Installation den Herausgeber
+- CodeGPT ist eine proprietäre KI-Coding-Erweiterung für VS Code und JetBrains von CodeGPT LLC (früher als Judini Inc. berichtet) mit Chat, Autocomplete und Agenten, einer Gratis-Stufe und Bezahltarifen ab 10 $/Monat (9 $ bei jährlicher Abrechnung) – nicht zu verwechseln mit gleichnamigen Tools.
+- CodeGPT ergänzt VS Code oder eine JetBrains-IDE um KI-Chat, Code-Vervollständigung und "Agenten", die mehrere Dateien ändern können – mit Ihrem eigenen API-Schlüssel für Anbieter wie OpenAI oder Anthropic oder mit einem lokalen Modell. Die Gratis-Stufe begrenzt die eingebauten Modelle pro Tag. Insta
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) stammt von CodeGPT LLC; frühere Presseberichte nennen Judini Inc., gegründet von Daniel Ávila, Alvaro Chávez und Gustavo Espíndola
+- Über 2,57 Millionen Installationen im VS Code Marketplace, Bewertung 3,4/5 aus 338 Stimmen
+- Gratis-Stufe; Professional 10 $/Monat, Teams 30 $/Platz/Monat, jährlich abgerechnet 9 $ und 27 $, laut [codegpt.co/pricing](https://www.codegpt.co/pricing)
+- Eigene API-Schlüssel für 15+ Anbieter, lokale Modelle über Ollama und LM Studio
+- Proprietäre Software: Das VS-Code-Paket weist die Lizenz "Proprietary" aus
+- Letzte Version für VS Code: 3.24.91 vom 12. Dezember 2026
+- Diese Review beruht auf Website, Preisseite, Nutzungsbedingungen und Dokumentation von codegpt.co, beiden Marketplace-Einträgen und Presseberichten zur Gründung. PromptQuorum hat CodeGPT nicht getestet.
+- **CodeGPT ist eine KI-Coding-Erweiterung für VS Code und JetBrains-IDEs von CodeGPT LLC** mit über 2,57 Millionen Installationen im VS Code Marketplace. Sie arbeitet mit eigenen API-Schlüsseln für mehr als 15 Anbieter oder mit lokalen Modellen.
+- Produkttyp: IDE-Erweiterung für VS Code und JetBrains; das Unternehmen nennt auch Visual Studio
+- Unternehmen: CodeGPT LLC, Miami, Florida, laut Nutzungsbedingungen; früher als Judini Inc. berichtet
+- Frühe Entwicklung: laut Berichten über 1 Million Downloads in 180 Ländern in weniger als einem Jahr, 1 Mio. $ Seed-Finanzierung und Techstars-Accelerator
+- Aktuelle Version: 3.24.91 für VS Code vom 12. Dezember 2026
+- Eine Finanzierung über die berichtete Seed-Runde von 1 Mio. $ hinaus ist durch keine Primärquelle belegt.
+- Die hier behandelte Erweiterung wird von "Code GPT" unter der ID `DanielSanMedium.dscodegpt` als "CodeGPT: AI Coding Agents & Chat" veröffentlicht
+- Im JetBrains Marketplace heißt das Plugin des Anbieters ["CodeGPT: Chat & AI Agents"](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents) (Anbieter CodeGPT, codegpt.co)
+- Unabhängig davon sind das Kommandozeilen-Tool [appleboy/CodeGPT](https://github.com/appleboy/CodeGPT) und [ProxyAI](https://github.com/carlrobertoh/ProxyAI), ein JetBrains-Plugin, das früher CodeGPT hieß
+- Prüfen Sie vor dem Vergleich von Bewertungen, ob die Quelle das Produkt von codegpt.co meint
+- **CodeGPT fügt Ihrem Editor Chat, Autocomplete und KI-Agenten hinzu – mit eigenen API-Schlüsseln für mehr als 15 Anbieter oder mit einem lokalen Modell.**
+- Drei Profilmodi laut Dokumentation: Chat (Fragen), Search (Projekt nur lesend erkunden) und Agent (Dateien anlegen, ändern, löschen und Terminalbefehle ausführen)
+- Autocomplete: Inline-Vorschläge; die Dokumentation nennt lokale Ollama-Modelle wie Codestral und Qwen2.5-Coder
+- "Smart Diff": zeigt vorgeschlagene Änderungen vor der Übernahme zur Prüfung
+- Vom Unternehmen genannte Modellfamilien: GPT, Claude, Gemini, Grok, Llama, Mistral und Cohere Command
+- Lokale Modelle über Ollama und LM Studio
+- MCP (Model Context Protocol): externe Tools werden in einer Datei `mcp.json` konfiguriert
+- Die Modellliste ändert sich häufig. Prüfen Sie [codegpt.co](https://www.codegpt.co), bevor Sie sich auf ein bestimmtes Modell verlassen.
+- VS Code und JetBrains-IDEs, außerdem Visual Studio. Für die Erweiterung nennt die Doku VS Code 1.96+ und Node.js 20+.
+- 10 Interaktionen pro Tag mit "Economy"-Modellen, 1 $ Premium-Guthaben, eigene API-Schlüssel und lokale Modelle unbegrenzt.
+- 10 $/Monat bzw. 9 $ bei jährlicher Abrechnung (108 $/Jahr): Economy und Autocomplete unbegrenzt, Premium-Modelle.
+- 30 $/Platz/Monat bzw. 27 $ jährlich abgerechnet (324 $/Platz/Jahr): Team-Guthaben, zentrale Abrechnung, Admin-Dashboard.
+- Individuelle Preise für die Automatisierungsleistungen "AI-First Services" über die Coding-Erweiterung hinaus.
+- Proprietär. Das VS-Code-Paket weist die Lizenz "Proprietary" aus; alle Rechte liegen bei CodeGPT LLC.
+- Preise laut [codegpt.co/pricing](https://www.codegpt.co/pricing), geprüft am 13. Dezember 2026. Bei eigenen API-Schlüsseln rechnet Ihr Modellanbieter separat ab.
+- **CodeGPT lässt sich kostenlos aus dem VS Code und JetBrains Marketplace installieren. Prüfen Sie vorher den Herausgeber, da andere Tools denselben Namen tragen.**
+- [plugins.jetbrains.com/plugin/35652](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)
+- Prüfen Sie im VS Code Marketplace, dass der Herausgeber "Code GPT" und die ID `DanielSanMedium.dscodegpt` ist.
+- lieber in VS Code oder JetBrains bleiben, statt zu einem eigenständigen KI-Editor zu wechseln
+- zwischen vielen Modellanbietern oder einem lokalen Modell wählen möchten
+- mit dem Tageslimit der Gratis-Stufe auskommen oder Professional bezahlen
+- ein kleines Team sind, das im Teams-Tarif gemeinsames Guthaben und zentrale Abrechnung möchte
+- einen quelloffenen, prüfbaren Coding-Assistenten brauchen – CodeGPT ist proprietär
+- ein Tool ganz ohne Internetverbindung brauchen – laut Doku benötigt die Erweiterung auch mit lokalen Modellen Internet
+- vor der Einführung unabhängige Testergebnisse Dritter brauchen
+- einen eigenständigen KI-Editor wollen – etwa Cursor oder Windsurf/Devin Desktop (PearAI zeigt seit Mai 2025 kein Update)
+- **CodeGPT passt schlecht, wenn Sie prüfbaren Open-Source-Code oder einen Betrieb ganz ohne Internetverbindung brauchen.**
+- Nicht quelloffen: Die Lizenz ist proprietär
+- Nicht vollständig offline: Lokale Modelle funktionieren, laut Doku ist zur Nutzung von CodeGPT dennoch Internet nötig
+- Die eingebauten Modelle der Gratis-Stufe sind auf 10 Interaktionen pro Tag begrenzt
+- PromptQuorum hat CodeGPT nicht getestet und nicht gegen Copilot, Cursor oder andere Tools gebenchmarkt
+- Kein eigenständiger Editor: Es läuft in VS Code, JetBrains oder Visual Studio
+- Auch andere Projekte tragen "CodeGPT" im Namen. Prüfen Sie vor der Installation die VS-Code-ID `DanielSanMedium.dscodegpt`.
+- Das VS-Code-Paket weist eine proprietäre Lizenz aus. Das verlinkte GitHub-Repository enthält Dokumentation.
+- CodeGPT ändert seine Modellliste. Prüfen Sie den aktuellen Stand auf codegpt.co statt in älteren Reviews oder Verzeichnissen.
+- **Häufige Alternativen zu CodeGPT sind GitHub Copilot, Cursor, Continue.dev, Cline, Windsurf/Devin Desktop.**
+- KI-Autocomplete- und Chat-Erweiterung von Microsoft/GitHub
+- Kommerzieller, eigenständiger KI-Code-Editor
+- Open-Source-Erweiterung für Autocomplete/Chat; Cursor übernahm den Anbieter im Juni 2026, die Entwicklung endete
+- Autonome Open-Source-Agenten-Erweiterung für VS Code und JetBrains
+- KI-Editor, von Cognition AI übernommen und im Juni 2026 umbenannt
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) ist eine KI-Coding-Erweiterung für VS Code und JetBrains von CodeGPT LLC mit Chat, Autocomplete und Agenten.
+- Teilweise. Die Gratis-Stufe umfasst 10 Interaktionen pro Tag mit "Economy"-Modellen, 1 $ Premium-Guthaben und unbegrenzte Nutzung eigener API-Schlüssel oder lokaler Modelle. Professional kostet 10 $/Monat, Teams 30 $/Platz/Monat, jährlich abgerechnet 9 $ und 27 $.
+- Nein. Das VS-Code-Paket weist die Lizenz "Proprietary" aus, alle Rechte liegen bei CodeGPT LLC.
+- Mehrere unabhängige Projekte nutzen den Namen, darunter ein Kommandozeilen-Tool und das JetBrains-Plugin, das heute ProxyAI heißt. Diese Review behandelt nur die Erweiterung von codegpt.co, VS-Code-ID `DanielSanMedium.dscodegpt`.
+- Presseberichte nennen Daniel Ávila, Alvaro Chávez und Gustavo Espíndola, die um Dezember 2022 Judini Inc. gründeten. Die aktuellen Nutzungsbedingungen nennen CodeGPT LLC.
+- Der VS Code Marketplace zeigt über 2,57 Millionen Installationen und 3,4/5 aus 338 Bewertungen. Installationen sind nicht gleich aktive Nutzer.
+- Ja, über Ollama und LM Studio. Laut Dokumentation braucht die Erweiterung selbst dennoch eine Internetverbindung.
+- Ja. Die Dokumentation beschreibt, wie MCP-Server in einer Datei `mcp.json` eingetragen werden. PromptQuorum hat die Funktion nicht getestet.
+- Copilot ist ein Cloud-Dienst von GitHub. Bei CodeGPT bringen Sie eigene API-Schlüssel für 15+ Anbieter mit oder nutzen lokale Modelle. PromptQuorum hat die Ergebnisqualität nicht verglichen.
+- Nein. PromptQuorum hat CodeGPT nicht getestet. Die Review stützt sich auf Website, Dokumentation, Nutzungsbedingungen, Marketplace-Einträge und Presseberichte.
+- Funktioniert CodeGPT vollständig offline?
+- Laut Dokumentation nicht. Modelle können lokal über Ollama oder LM Studio laufen, doch die Systemanforderungen verlangen weiterhin eine Internetverbindung.
+- Ist CodeGPT für vertraulichen Code sicher?
+- Prüfen Sie die Richtlinie anhand Ihrer Vorgaben. Laut [Datenschutzerklärung](https://www.codegpt.co/privacy_policy) werden Nutzungsmetriken wie Prompt-Anzahl und ausgetauschte Token erfasst. Mit lokalem Modell bleiben Daten laut Entwickler auf Ihrem Rechner; PromptQuorum hat das nicht getestet.
+- CodeGPT vs. Cursor: Was ist der Unterschied?
+- CodeGPT ist eine Erweiterung für VS Code, JetBrains oder Visual Studio. Cursor ist ein eigener Code-Editor. Wählen Sie CodeGPT, um Ihren Editor zu behalten, Cursor für einen eigenen KI-Editor.
+- Website von CodeGPT mit Funktionen, Anbietern und Editoren.
+- Preise für Free, Professional, Teams und Services.
+- Installationen, Bewertung, Version, Datum und Lizenz.
+- https://www.codegpt.co/terms_and_conditions
+- CodeGPT Nutzungsbedingungen
+- Nutzungsbedingungen mit CodeGPT LLC.
+- https://www.codegpt.co/privacy_policy
+- CodeGPT Datenschutzerklärung
+- Daten, die das Unternehmen laut eigener Angabe erhebt.
+- https://docs.codegpt.co/docs/tutorial-basics/CodeGPT_System_Requirements
+- CodeGPT Systemanforderungen
+- Systemanforderungen inklusive Internetverbindung.
+- https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents
+- CodeGPT im JetBrains Marketplace
+- Der JetBrains-Plugin-Eintrag des Anbieters.
+- https://www.df.cl/df-mas/punto-de-partida/acelerados-por-techstars-y-con-una-inversion-de-us-1-millon-como-code
+- Diario Financiero: Code GPT
+- Spanischsprachiger Pressebericht zu Gründung, Downloads, Seed-Runde und Techstars.
+- CodeGPT : l\'agent IA VS Code aux 2,5 M d\'installations
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) est une extension d\'assistance au code par IA pour VS Code et JetBrains, éditée par CodeGPT LLC (auparavant citée comme Judini Inc.), installée plus de 2,57 millions de fois sur le VS Code Marketplace. Chat, autocomplétion et agents IA avec vos clés AP
+- CodeGPT : plus de 2,5 M d\'installations VS Code, offre gratuite et formules dès 10 $/mois. Fonctions, coût et quels outils homonymes il n\'est pas.
+- **CodeGPT est une extension propriétaire d\'assistance au code par IA pour VS Code et JetBrains, éditée par CodeGPT LLC, avec chat, autocomplétion et agents IA utilisant vos clés API chez 15+ fournisseurs ou un modèle local.** Une offre gratuite existe ; Professional coûte 10 $/mois et Teams 30 $/po
+- Oui, il existe une offre gratuite : 10 interactions par jour sur les modèles "Economy", 1 $ de crédit de bienvenue pour les modèles premium, et usage illimité avec vos clés API ou des modèles locaux. Professional coûte 10 $/mois et Teams 30 $/poste/mois (9 $ et 27 $ en annuel). CodeGPT est une exten
+- CodeGPT LLC (Miami, Floride), auparavant citée comme Judini Inc., fondée vers décembre 2022
+- Plus de 2,57 millions d\'installations VS Code ; version 3.24.91 du 12 décembre 2026
+- Offre gratuite ; Professional 10 $/mois, Teams 30 $/poste/mois (9 $ et 27 $ en annuel)
+- Vos clés API chez 15+ fournisseurs, et modèles locaux via Ollama et LM Studio
+- D\'autres outils s\'appellent aussi "CodeGPT" : vérifiez l\'éditeur avant d\'installer
+- CodeGPT est une extension propriétaire d\'assistance au code par IA pour VS Code et JetBrains de CodeGPT LLC (auparavant citée comme Judini Inc.), avec chat, autocomplétion et agents, une offre gratuite et des formules dès 10 $/mois (9 $ en annuel), à distinguer des outils homonymes.
+- CodeGPT ajoute à VS Code ou à un IDE JetBrains un chat IA, la complétion de code et des "agents" capables de modifier plusieurs fichiers, avec votre clé API chez des fournisseurs comme OpenAI ou Anthropic, ou un modèle local. L\'offre gratuite limite chaque jour les modèles intégrés. Installez celle
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) vient de CodeGPT LLC ; d\'anciens articles citent Judini Inc., fondée par Daniel Ávila, Alvaro Chávez et Gustavo Espíndola
+- Plus de 2,57 millions d\'installations sur le VS Code Marketplace, note de 3,4/5 sur 338 avis
+- Offre gratuite ; Professional 10 $/mois, Teams 30 $/poste/mois, ou 9 $ et 27 $ en annuel, selon [codegpt.co/pricing](https://www.codegpt.co/pricing)
+- Vos clés API chez 15+ fournisseurs, et modèles locaux via Ollama et LM Studio
+- Logiciel propriétaire : le paquet VS Code déclare une licence "Proprietary"
+- Dernière version VS Code : 3.24.91, le 12 décembre 2026
+- Cette revue s\'appuie sur le site, la page tarifs, les conditions et la documentation de codegpt.co, les deux fiches marketplace et la presse sur la fondation de l\'entreprise. PromptQuorum n\'a pas testé CodeGPT.
+- **CodeGPT est une extension d\'assistance au code par IA pour VS Code et les IDE JetBrains, éditée par CodeGPT LLC,** avec plus de 2,57 millions d\'installations sur le VS Code Marketplace. Elle utilise vos clés API chez plus de 15 fournisseurs ou des modèles locaux.
+- Type de produit : extension d\'IDE pour VS Code et JetBrains ; l\'entreprise cite aussi Visual Studio
+- Entreprise : CodeGPT LLC, Miami, Floride, selon ses conditions ; auparavant citée comme Judini Inc.
+- Débuts : plus d\'1 million de téléchargements dans 180 pays en moins d\'un an selon la presse, levée seed de 1 M$ et accélérateur Techstars
+- Version actuelle : 3.24.91 pour VS Code, du 12 décembre 2026
+- Aucun financement au-delà de la levée seed de 1 M$ rapportée n\'est confirmé par une source primaire.
+- L\'extension traitée ici est publiée par "Code GPT" sous l\'ID `DanielSanMedium.dscodegpt`, affichée "CodeGPT: AI Coding Agents & Chat"
+- Sur le JetBrains Marketplace, le plugin de l\'éditeur est ["CodeGPT: Chat & AI Agents"](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents), du vendeur CodeGPT (codegpt.co)
+- Sans rapport : l\'outil en ligne de commande [appleboy/CodeGPT](https://github.com/appleboy/CodeGPT) et [ProxyAI](https://github.com/carlrobertoh/ProxyAI), plugin JetBrains auparavant nommé CodeGPT
+- Avant de comparer des avis, vérifiez que la source parle bien du produit de codegpt.co
+- **CodeGPT ajoute chat, autocomplétion et agents IA à votre éditeur, avec vos clés API chez plus de 15 fournisseurs ou un modèle local.**
+- Trois profils selon la doc : Chat (questions), Search (exploration en lecture seule) et Agent (crée, modifie, supprime des fichiers et lance des commandes)
+- Autocomplétion : suggestions en ligne ; la doc cite des modèles Ollama locaux comme Codestral et Qwen2.5-Coder
+- "Smart Diff" : affiche les changements proposés pour relecture avant application
+- Familles de modèles citées par l\'éditeur : GPT, Claude, Gemini, Grok, Llama, Mistral et Cohere Command
+- Modèles locaux via Ollama et LM Studio
+- MCP (Model Context Protocol) : les outils externes se configurent dans un fichier `mcp.json`
+- La liste des modèles change souvent. Vérifiez sur [codegpt.co](https://www.codegpt.co) avant de compter sur un modèle précis.
+- VS Code et IDE JetBrains, plus Visual Studio. La doc demande VS Code 1.96+ et Node.js 20+ pour l\'extension.
+- 10 interactions par jour sur modèles "Economy", 1 $ de crédit premium, vos clés API et modèles locaux sans limite.
+- 10 $/mois, ou 9 $ en annuel (108 $/an) : modèles Economy et autocomplétion illimités, modèles premium.
+- 30 $/poste/mois, ou 27 $ en annuel (324 $/poste/an) : crédits mutualisés, facturation centrale, tableau de bord.
+- Tarif sur mesure pour les services d\'automatisation "AI-First Services", au-delà de l\'extension de code.
+- Propriétaire. Le paquet VS Code déclare la licence "Proprietary", tous droits réservés par CodeGPT LLC.
+- Tarifs de [codegpt.co/pricing](https://www.codegpt.co/pricing), vérifiés le 13 décembre 2026. Avec vos clés API, le fournisseur de modèles facture à part.
+- **CodeGPT s\'installe gratuitement depuis les marketplaces VS Code et JetBrains. Vérifiez l\'éditeur, car d\'autres outils portent le même nom.**
+- [plugins.jetbrains.com/plugin/35652](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)
+- Sur le VS Code Marketplace, vérifiez que l\'éditeur est "Code GPT" et l\'ID `DanielSanMedium.dscodegpt`.
+- Voulez rester dans VS Code ou JetBrains plutôt que passer à un éditeur IA autonome
+- Voulez choisir parmi de nombreux fournisseurs ou un modèle local
+- Vous contentez de la limite quotidienne gratuite, ou paierez Professional
+- Êtes une petite équipe qui veut des crédits mutualisés et une facturation centrale avec Teams
+- Avez besoin d\'un assistant open source auditable : CodeGPT est propriétaire
+- Avez besoin d\'un outil sans aucune connexion : la doc indique que l\'extension en exige une, même avec des modèles locaux
+- Avez besoin de tests indépendants de tiers avant adoption
+- Voulez un éditeur IA autonome : voyez Cursor ou Windsurf/Devin Desktop (PearAI sans mise à jour depuis mai 2025)
+- **CodeGPT convient mal si vous avez besoin d\'un code open source auditable ou d\'un fonctionnement sans connexion internet.**
+- Pas open source : la licence est propriétaire
+- Pas entièrement hors ligne : les modèles locaux fonctionnent, mais la doc exige une connexion pour utiliser CodeGPT
+- Les modèles intégrés de l\'offre gratuite sont limités à 10 interactions par jour
+- PromptQuorum n\'a ni testé ni comparé CodeGPT à Copilot, Cursor ou d\'autres outils
+- Pas un éditeur autonome : il fonctionne dans VS Code, JetBrains ou Visual Studio
+- D\'autres projets utilisent le nom "CodeGPT". Vérifiez l\'ID VS Code `DanielSanMedium.dscodegpt` avant d\'installer.
+- Le paquet VS Code déclare une licence propriétaire. Le dépôt GitHub qu\'il indique contient la documentation.
+- CodeGPT fait évoluer sa liste de modèles. Consultez la liste actuelle sur codegpt.co plutôt qu\'un ancien avis ou annuaire.
+- **Les alternatives courantes à CodeGPT sont GitHub Copilot, Cursor, Continue.dev, Cline, Windsurf/Devin Desktop.**
+- Extension d\'autocomplétion et de chat IA de Microsoft/GitHub
+- Éditeur de code IA commercial et autonome
+- Extension open source de chat/autocomplétion ; Cursor a racheté son éditeur en juin 2026, développement arrêté
+- Éditeur IA racheté par Cognition AI et renommé en juin 2026
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) est une extension d\'assistance au code par IA pour VS Code et JetBrains de CodeGPT LLC, avec chat, autocomplétion et agents.
+- En partie. L\'offre gratuite comprend 10 interactions par jour sur modèles "Economy", 1 $ de crédit premium et un usage illimité de vos clés API ou de modèles locaux. Professional coûte 10 $/mois, Teams 30 $/poste/mois, ou 9 $ et 27 $ en annuel.
+- Non. Le paquet VS Code déclare la licence "Proprietary", tous droits réservés par CodeGPT LLC.
+- Pourquoi y a-t-il plusieurs outils "CodeGPT" en ligne ?
+- Plusieurs projets sans rapport portent ce nom, dont un outil en ligne de commande et le plugin JetBrains devenu ProxyAI. Cette revue ne couvre que l\'extension de codegpt.co, ID `DanielSanMedium.dscodegpt`.
+- La presse cite Daniel Ávila, Alvaro Chávez et Gustavo Espíndola, fondateurs de Judini Inc. vers décembre 2022. Les conditions actuelles nomment CodeGPT LLC.
+- La fiche VS Code Marketplace affiche plus de 2,57 millions d\'installations et 3,4/5 sur 338 notes. Une installation n\'est pas un utilisateur actif.
+- Oui, via Ollama et LM Studio. La documentation exige toutefois une connexion internet pour utiliser l\'extension.
+- Oui. La documentation décrit l\'ajout de serveurs MCP dans un fichier `mcp.json`. PromptQuorum n\'a pas testé cette fonction.
+- Copilot est le service cloud de GitHub. CodeGPT accepte vos clés API chez 15+ fournisseurs ou des modèles locaux. PromptQuorum n\'a pas comparé la qualité des résultats.
+- PromptQuorum a-t-il testé les affirmations de CodeGPT ?
+- Non. PromptQuorum n\'a pas testé CodeGPT. La revue repose sur le site, la documentation, les conditions, les fiches marketplace et la presse.
+- CodeGPT fonctionne-t-il entièrement hors ligne ?
+- Pas selon sa documentation. Les modèles peuvent tourner en local via Ollama ou LM Studio, mais les prérequis demandent une connexion internet.
+- CodeGPT est-il sûr pour du code confidentiel ?
+- Vérifiez la politique selon vos règles. La [politique de confidentialité](https://www.codegpt.co/privacy_policy) indique la collecte de métriques d\'usage comme le nombre de prompts et de tokens. Avec un modèle local, les données restent sur votre machine selon l\'éditeur ; PromptQuorum ne l\'a pas 
+- CodeGPT ou Cursor : quelle différence ?
+- CodeGPT est une extension pour VS Code, JetBrains ou Visual Studio. Cursor est un éditeur à part. Choisissez CodeGPT pour garder votre éditeur, Cursor pour un éditeur IA dédié.
+- Site de CodeGPT : fonctions, fournisseurs et éditeurs.
+- Tarifs Free, Professional, Teams et services.
+- Installations, note, version, date et licence.
+- https://www.codegpt.co/terms_and_conditions
+- Conditions d\'utilisation de CodeGPT
+- Conditions d\'utilisation nommant CodeGPT LLC.
+- https://www.codegpt.co/privacy_policy
+- Politique de confidentialité de CodeGPT
+- Données que l\'entreprise dit collecter.
+- https://docs.codegpt.co/docs/tutorial-basics/CodeGPT_System_Requirements
+- Prérequis système de CodeGPT
+- Prérequis système, dont la connexion internet.
+- https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents
+- CodeGPT sur le JetBrains Marketplace
+- La fiche du plugin JetBrains de l\'éditeur.
+- https://www.df.cl/df-mas/punto-de-partida/acelerados-por-techstars-y-con-una-inversion-de-us-1-millon-como-code
+- Diario Financiero: Code GPT
+- Article en espagnol sur la création, les téléchargements, la levée seed et Techstars.
+- CodeGPTレビュー：250万インストールのVS Code AIエージェント拡張機能
+- CodeGPT（[codegpt.co](https://www.codegpt.co)）は、CodeGPT LLC（以前はJudini Inc.と報道）が提供するVS CodeとJetBrains向けのAIコーディング拡張機能です。VS Code Marketplaceで257万件以上インストールされ、15以上のプロバイダーの自分のAPIキーやローカルモデルでチャット、補完、AIエージェントを使えます。同名の無関係なツールもあります。
+- CodeGPTはVS Codeで250万件超インストール、無料プランと月10ドルからの有料プラン。機能、料金、同名の別ツールとの違いを解説します。
+- **CodeGPTは、CodeGPT LLCが提供するVS CodeとJetBrains向けのプロプライエタリなAIコーディング拡張機能で、15以上のプロバイダーの自分のAPIキーやローカルモデルを使ってチャット、補完、AIエージェントを利用できます。** 無料プランがあり、Professionalは月10ドル、Teamsは1席あたり月30ドル（年払いは9ドルと27ドル）です。VS Code版の最新版3.24.91は2026年12月12日付です。
+- はい、無料プランがあります。「Economy」モデルは1日10回まで、プレミアムモデル用に1ドルの初回クレジット、自分のAPIキーやローカルモデルは無制限です。Professionalは月10ドル、Teamsは1席月30ドル（年払いは9ドルと27ドル）です。CodeGPTはCodeGPT LLCのVS Code／JetBrains拡張機能です。
+- CodeGPT LLC（米フロリダ州マイアミ）。以前はJudini Inc.と報道、2022年12月頃設立
+- VS Code Marketplaceで257万件以上。バージョン3.24.91は2026年12月12日付
+- 無料プランあり。Professional月10ドル、Teams1席月30ドル（年払いは9ドル／27ドル）
+- 15以上のプロバイダーの自分のAPIキー、Ollama・LM Studio経由のローカルモデル
+- 同名の無関係なツールがあるため、インストール前に発行元を確認
+- CodeGPTは、CodeGPT LLC（以前はJudini Inc.と報道）のVS Code・JetBrains向けプロプライエタリなAIコーディング拡張機能です。チャット、補完、エージェントを備え、無料プランと月10ドル（年払いは9ドル）からの有料プランがあり、同名の無関係なツールとは別物です。
+- CodeGPTは、VS CodeやJetBrains IDEにAIチャット、コード補完、複数ファイルを変更できる「エージェント」を追加します。OpenAIやAnthropicなどの自分のAPIキー、またはローカルモデルを使います。無料プランは内蔵モデルに1日の上限があります。発行元「Code GPT」のもの（ID DanielSanMedium.dscodegpt）を入れ、同名の別ツールと混同しないでください。
+- CodeGPT（[codegpt.co](https://www.codegpt.co)）はCodeGPT LLCの製品。過去の報道ではDaniel Ávila、Alvaro Chávez、Gustavo Espíndolaが設立したJudini Inc.とされています
+- VS Code Marketplaceで257万件以上インストール、338件の評価で3.4/5
+- 無料プランあり。[codegpt.co/pricing](https://www.codegpt.co/pricing)によるとProfessional月10ドル、Teams1席月30ドル（年払いは9ドルと27ドル）
+- 15以上のプロバイダーの自分のAPIキーと、Ollama・LM Studioのローカルモデル
+- プロプライエタリソフトウェア：VS Codeパッケージのライセンス表記は「Proprietary」
+- VS Code版の最新版：3.24.91（2026年12月12日）
+- このレビューはcodegpt.coのサイト、料金ページ、利用規約、ドキュメント、両マーケットプレイスの掲載情報、設立に関する報道に基づきます。PromptQuorumはCodeGPTをテストしていません。
+- **CodeGPTは、CodeGPT LLCが提供するVS CodeおよびJetBrains IDE向けのAIコーディング拡張機能で、** VS Code Marketplaceで257万件以上インストールされています。15を超えるプロバイダーの自分のAPIキー、またはローカルモデルで動きます。
+- 製品形態：VS CodeとJetBrains向けのIDE拡張機能。同社はVisual Studioにも対応と記載
+- 会社：利用規約によるとCodeGPT LLC（フロリダ州マイアミ）。以前はJudini Inc.と報道
+- 設立：2022年12月頃、Daniel Ávila、Alvaro Chávez、Gustavo Espíndola
+- 初期の実績：報道では1年足らずで180か国・100万ダウンロード超、100万ドルのシード調達、Techstarsに参加
+- 最新版：VS Code版3.24.91（2026年12月12日）
+- 報道された100万ドルのシード調達を超える資金調達は、一次情報源で確認できていません。
+- 本レビューの対象は発行元「Code GPT」、ID `DanielSanMedium.dscodegpt`の「CodeGPT: AI Coding Agents & Chat」です
+- JetBrains Marketplaceでの同社プラグインは、ベンダーCodeGPT（codegpt.co）の[「CodeGPT: Chat & AI Agents」](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)です
+- 無関係な例：コマンドラインツール[appleboy/CodeGPT](https://github.com/appleboy/CodeGPT)と、以前CodeGPTの名で公開されていたJetBrainsプラグイン[ProxyAI](https://github.com/carlrobertoh/ProxyAI)
+- 評価を比べる前に、情報源がcodegpt.coの製品を指しているか確認してください
+- **CodeGPTはエディタにチャット、補完、AIエージェントを追加します。15を超えるプロバイダーの自分のAPIキー、またはローカルモデルを使います。**
+- ドキュメント上の3つのモード：Chat（質問）、Search（読み取り専用でプロジェクト調査）、Agent（ファイルの作成・編集・削除とコマンド実行）
+- オートコンプリート：インライン候補。ドキュメントはCodestralやQwen2.5-CoderなどのローカルOllamaモデルを挙げています
+- 「Smart Diff」：適用前に変更案を差分で確認
+- 同社が挙げるモデル系列：GPT、Claude、Gemini、Grok、Llama、Mistral、Cohere Command
+- OllamaとLM Studioによるローカルモデル
+- MCP（Model Context Protocol）：外部ツールは`mcp.json`ファイルで設定
+- 対応モデルは頻繁に変わります。特定のモデルに依存する前に[codegpt.co](https://www.codegpt.co)で確認してください。
+- VS CodeとJetBrains IDE、Visual Studio。ドキュメントでは拡張機能にVS Code 1.96以上とNode.js 20以上が必要です。
+- 「Economy」モデル1日10回、プレミアム用1ドルクレジット。自分のAPIキーとローカルモデルは無制限。
+- 月10ドル、年払いは月9ドル（年108ドル）：Economyモデルと補完が無制限、プレミアムモデル利用。
+- 1席月30ドル、年払いは27ドル（席あたり年324ドル）：共有クレジット、一括請求、管理画面。
+- コーディング拡張機能以外の自動化サービス「AI-First Services」は個別見積もり。
+- プロプライエタリ。VS Codeパッケージのライセンスは「Proprietary」で、権利はCodeGPT LLCが保有。
+- 料金は[codegpt.co/pricing](https://www.codegpt.co/pricing)の情報で、2026年12月13日に確認しました。自分のAPIキーを使う場合、モデル提供元の料金は別途かかります。
+- **CodeGPTはVS CodeとJetBrainsのマーケットプレイスから無料で導入できます。同名の別ツールがあるため、発行元を確認してください。**
+- [plugins.jetbrains.com/plugin/35652](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)
+- VS Code Marketplaceでは発行元が「Code GPT」、IDが`DanielSanMedium.dscodegpt`であることを確認してください。
+- 独立型のAIエディタに移らず、VS CodeやJetBrainsを使い続けたい
+- 無料プランの1日の上限で足りる、またはProfessionalを契約する
+- Teamsプランの共有クレジットと一括請求が欲しい小規模チーム
+- 監査できるオープンソースのアシスタントが必要（CodeGPTはプロプライエタリ）
+- インターネット接続なしで使いたい（ドキュメントではローカルモデルでも接続が必要）
+- 独立型AIエディタが欲しい：CursorやWindsurf/Devin Desktopを検討（PearAIは2025年5月以降更新なし）
+- **監査可能なオープンソースや、ネット接続なしの運用が必要な場合、CodeGPTは向きません。**
+- オープンソースではない：ライセンスはプロプライエタリ
+- 完全なオフラインではない：ローカルモデルは使えますが、ドキュメントではCodeGPTの利用に接続が必要
+- PromptQuorumはCodeGPTをテストしておらず、CopilotやCursorなどとの比較も行っていません
+- 独立型エディタではなく、VS Code、JetBrains、Visual Studio内で動作します
+- 「CodeGPT」を名乗る別のプロジェクトもあります。インストール前にVS CodeのIDが`DanielSanMedium.dscodegpt`か確認してください。
+- 誤解2：CodeGPTはオープンソースだと思い込む
+- VS Codeパッケージのライセンスはプロプライエタリです。リンク先のGitHubリポジトリはドキュメント用です。
+- 対応モデルは変わります。古いレビューや一覧サイトではなく、codegpt.coの最新情報を確認してください。
+- **CodeGPTの主な代替候補はGitHub Copilot, Cursor, Continue.dev, Cline, Windsurf/Devin Desktopです。**
+- Microsoft/GitHubのAI補完・チャット拡張機能
+- オープンソースの補完・チャット拡張。2026年6月にCursorが開発元を買収し開発終了
+- VS CodeとJetBrains向けのオープンソース自律エージェント拡張
+- Cognition AIが買収し、2026年6月に改称したAIエディタ
+- CodeGPT（[codegpt.co](https://www.codegpt.co)）は、CodeGPT LLCのVS Code・JetBrains向けAIコーディング拡張機能で、チャット、補完、エージェントを備えます。
+- 一部無料です。「Economy」モデル1日10回、プレミアム用1ドルクレジット、自分のAPIキーやローカルモデルは無制限。Professionalは月10ドル、Teamsは1席月30ドル（年払いは9ドルと27ドル）です。
+- いいえ。VS Codeパッケージのライセンスは「Proprietary」で、権利はCodeGPT LLCが保有します。
+- コマンドラインツールや、現在ProxyAIと呼ばれるJetBrainsプラグインなど、無関係なプロジェクトが同じ名前を使ってきました。本レビューはcodegpt.coの拡張機能（ID `DanielSanMedium.dscodegpt`）のみが対象です。
+- 報道では、Daniel Ávila、Alvaro Chávez、Gustavo Espíndolaが2022年12月頃にJudini Inc.を設立しました。現在の利用規約にはCodeGPT LLCと記載されています。
+- VS Code Marketplaceでは257万件以上のインストールと338件で3.4/5の評価が表示されています。インストール数は実利用者数ではありません。
+- はい、OllamaとLM Studioで使えます。ただしドキュメントでは拡張機能の利用にインターネット接続が必要です。
+- はい。ドキュメントに`mcp.json`でMCPサーバーを追加する手順があります。PromptQuorumはこの機能をテストしていません。
+- CodeGPTとGitHub Copilotはどう違いますか？
+- CopilotはGitHubのクラウドサービスです。CodeGPTは15以上のプロバイダーの自分のAPIキーやローカルモデルを使えます。PromptQuorumは出力品質を比較していません。
+- PromptQuorumはCodeGPTの主張を独自に検証しましたか？
+- いいえ。PromptQuorumはCodeGPTをテストしていません。サイト、ドキュメント、規約、マーケットプレイス、報道に基づくレビューです。
+- ドキュメントによると使えません。モデルはOllamaやLM Studioでローカル実行できますが、システム要件ではインターネット接続が必要です。
+- CodeGPTは非公開コードに使っても安全ですか？
+- 自社の規則と照らして方針を確認してください。[プライバシーポリシー](https://www.codegpt.co/privacy_policy)によると、プロンプト数やトークン数などの利用状況が収集されます。ローカルモデルではデータは手元に残ると開発元は述べていますが、PromptQuorumは検証していません。
+- CodeGPTはVS Code、JetBrains、Visual Studioに追加する拡張機能で、Cursorは別のコードエディタです。今のエディタを使い続けるならCodeGPT、専用のAIエディタならCursorです。
+- 機能、プロバイダー、対応エディタを示すCodeGPT公式サイト。
+- Free、Professional、Teams、サービスの料金。
+- インストール数、評価、バージョン、日付、ライセンス。
+- https://www.codegpt.co/terms_and_conditions
+- https://www.codegpt.co/privacy_policy
+- https://docs.codegpt.co/docs/tutorial-basics/CodeGPT_System_Requirements
+- https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents
+- JetBrains MarketplaceのCodeGPT
+- https://www.df.cl/df-mas/punto-de-partida/acelerados-por-techstars-y-con-una-inversion-de-us-1-millon-como-code
+- Diario Financiero: Code GPT
+- 設立、ダウンロード数、シード調達、Techstarsに関するスペイン語の報道。
+- CodeGPT 评测：安装量 250 万的 VS Code AI 代理扩展
+- CodeGPT（[codegpt.co](https://www.codegpt.co)）是 CodeGPT LLC（此前报道称为 Judini Inc.）推出的 VS Code 和 JetBrains AI 编程扩展,在 VS Code Marketplace 上安装量超过 257 万次。它支持用自己的 API 密钥连接 15 个以上提供商或本地模型,提供聊天、补全和 AI 代理。另有多个无关工具也叫"CodeGPT"。
+- CodeGPT 在 VS Code 上安装量超过 250 万,有免费版,付费版每月 10 美元起。本文介绍功能、价格,以及它与同名工具的区别。
+- **CodeGPT 是 CodeGPT LLC 推出的专有 VS Code 和 JetBrains AI 编程扩展,可用自己的 API 密钥连接 15 个以上提供商或本地模型,提供聊天、补全和 AI 代理。** 它有免费版;Professional 每月 10 美元,Teams 每席位每月 30 美元（年付分别为 9 美元和 27 美元）。最新的 VS Code 版本 3.24.91 发布于 2026年12月12日。
+- 有免费版:"Economy"模型每天 10 次交互,另赠 1 美元高级模型额度,使用自己的 API 密钥或本地模型不限次数。Professional 每月 10 美元,Teams 每席位每月 30 美元（年付分别为 9 美元和 27 美元）。CodeGPT 是 CodeGPT LLC 的 VS Code 和 JetBrains 扩展。
+- CodeGPT LLC（美国佛罗里达州迈阿密）,此前报道称为 Judini Inc.,约 2022 年 12 月成立
+- VS Code Marketplace 安装量超过 257 万;3.24.91 版发布于 2026年12月12日
+- 有免费版;Professional 每月 10 美元,Teams 每席位每月 30 美元（年付 9/27 美元）
+- 自带 API 密钥连接 15 个以上提供商,并支持 Ollama 和 LM Studio 本地模型
+- 有无关工具同名"CodeGPT",安装前请核实发布者
+- CodeGPT 是 CodeGPT LLC（此前报道称为 Judini Inc.）推出的专有 VS Code 和 JetBrains AI 编程扩展,提供聊天、补全和代理功能,有免费版,付费版每月 10 美元起（年付 9 美元）,与多个同名工具无关。
+- CodeGPT 为 VS Code 或 JetBrains IDE 增加 AI 聊天、代码补全和可修改多个文件的"代理",使用你在 OpenAI、Anthropic 等处的 API 密钥,或本地模型。免费版对内置模型有每日上限。请安装发布者为"Code GPT"的扩展（ID DanielSanMedium.dscodegpt）,不要装成同名工具。
+- CodeGPT（[codegpt.co](https://www.codegpt.co)）由 CodeGPT LLC 提供;早期报道称为 Daniel Ávila、Alvaro Chávez 和 Gustavo Espíndola 创立的 Judini Inc.
+- VS Code Marketplace 安装量超过 257 万,338 人评分 3.4/5
+- 有免费版;据 [codegpt.co/pricing](https://www.codegpt.co/pricing),Professional 每月 10 美元,Teams 每席位每月 30 美元,年付为 9 和 27 美元
+- 自带 API 密钥连接 15 个以上提供商,支持 Ollama 和 LM Studio 本地模型
+- 专有软件:VS Code 扩展包声明的许可证为"Proprietary"
+- VS Code 最新版本:3.24.91,2026年12月12日
+- 本评测依据 codegpt.co 的网站、价格页、服务条款和文档、两个应用市场页面以及公司创立相关报道。PromptQuorum 未测试过 CodeGPT。
+- **CodeGPT 是 CodeGPT LLC 推出的 VS Code 和 JetBrains IDE AI 编程扩展,** 在 VS Code Marketplace 上安装量超过 257 万。它可用自己的 API 密钥连接 15 个以上提供商,或使用本地模型。
+- 产品类型:VS Code 和 JetBrains 的 IDE 扩展;公司也列出 Visual Studio
+- 公司:据服务条款为 CodeGPT LLC（佛罗里达州迈阿密）;此前报道称为 Judini Inc.
+- 成立:约 2022 年 12 月,创始人 Daniel Ávila、Alvaro Chávez 和 Gustavo Espíndola
+- 早期表现:据报道,不到一年内在 180 个国家下载超过 100 万次,获 100 万美元种子轮融资并加入 Techstars
+- 当前版本:VS Code 3.24.91,2026年12月12日
+- 除报道的 100 万美元种子轮外,没有一手来源证实其他融资。
+- 本评测对象由"Code GPT"发布,ID 为 `DanielSanMedium.dscodegpt`,名称为"CodeGPT: AI Coding Agents & Chat"
+- 在 JetBrains Marketplace 上,该公司的插件是供应商 CodeGPT（codegpt.co）的["CodeGPT: Chat & AI Agents"](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)
+- 无关项目包括命令行工具 [appleboy/CodeGPT](https://github.com/appleboy/CodeGPT),以及曾以 CodeGPT 之名发布的 JetBrains 插件 [ProxyAI](https://github.com/carlrobertoh/ProxyAI)
+- 比较评价前,请确认来源说的是 codegpt.co 的产品
+- **CodeGPT 为编辑器增加聊天、补全和 AI 代理,可用自己的 API 密钥连接 15 个以上提供商,或使用本地模型。**
+- 文档列出三种模式:Chat（提问）、Search（只读浏览项目）、Agent（创建、编辑、删除文件并执行终端命令）
+- 自动补全:行内建议;文档列出 Codestral、Qwen2.5-Coder 等本地 Ollama 模型
+- 公司列出的模型系列:GPT、Claude、Gemini、Grok、Llama、Mistral 和 Cohere Command
+- 通过 Ollama 和 LM Studio 使用本地模型
+- MCP（Model Context Protocol）:外部工具在 `mcp.json` 文件中配置
+- 可用模型经常变化。依赖某个模型前,请到 [codegpt.co](https://www.codegpt.co) 核实。
+- VS Code、JetBrains IDE 以及 Visual Studio。文档要求扩展使用 VS Code 1.96+ 和 Node.js 20+。
+- "Economy"模型每天 10 次,1 美元高级额度;自带 API 密钥和本地模型不限。
+- 每月 10 美元,年付每月 9 美元（每年 108 美元）:Economy 模型和补全不限,可用高级模型。
+- 每席位每月 30 美元,年付 27 美元（每席位每年 324 美元）:共享额度、集中计费、管理面板。
+- 编程扩展之外的"AI-First Services"自动化服务按需报价。
+- 专有。VS Code 扩展包声明许可证为"Proprietary",版权归 CodeGPT LLC 所有。
+- 价格来自 [codegpt.co/pricing](https://www.codegpt.co/pricing),于 2026年12月13日核实。使用自己的 API 密钥时,模型提供商另行收费。
+- **CodeGPT 可从 VS Code 和 JetBrains 市场免费安装。因有同名工具,安装前请核实发布者。**
+- [plugins.jetbrains.com/plugin/35652](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)
+- 在 VS Code Marketplace 上确认发布者为"Code GPT"、ID 为 `DanielSanMedium.dscodegpt`。
+- 想继续使用 VS Code 或 JetBrains,而不是换成独立的 AI 编辑器
+- 免费版每日上限够用,或愿意购买 Professional
+- 需要可审计的开源助手——CodeGPT 是专有软件
+- 需要完全不联网的工具——文档称即使用本地模型,扩展也需要联网
+- 想要独立 AI 编辑器:可看 Cursor 或 Windsurf/Devin Desktop（PearAI 自 2025 年 5 月起无更新）
+- **如果你需要可审计的开源代码,或需要完全断网使用,CodeGPT 并不适合。**
+- 并非完全离线:本地模型可用,但文档要求使用 CodeGPT 时联网
+- PromptQuorum 未测试 CodeGPT,也未与 Copilot、Cursor 等做过对比
+- 不是独立编辑器:运行在 VS Code、JetBrains 或 Visual Studio 内
+- 还有其他项目使用"CodeGPT"之名。安装前请确认 VS Code 扩展 ID 为 `DanielSanMedium.dscodegpt`。
+- VS Code 扩展包声明的是专有许可证。它链接的 GitHub 仓库存放的是文档。
+- CodeGPT 的模型列表会变化。请查看 codegpt.co 的当前列表,而不是旧评测或导航站。
+- **CodeGPT 的常见替代品包括 GitHub Copilot, Cursor, Continue.dev, Cline, Windsurf/Devin Desktop。**
+- Microsoft/GitHub 的 AI 补全与聊天扩展
+- 开源补全/聊天扩展;Cursor 于 2026 年 6 月收购其公司,开发已停止
+- 被 Cognition AI 收购并于 2026 年 6 月改名的 AI 编辑器
+- CodeGPT（[codegpt.co](https://www.codegpt.co)）是 CodeGPT LLC 的 VS Code 和 JetBrains AI 编程扩展,提供聊天、补全和代理功能。
+- 部分免费。免费版含"Economy"模型每天 10 次、1 美元高级额度,自带 API 密钥或本地模型不限。Professional 每月 10 美元,Teams 每席位每月 30 美元,年付为 9 和 27 美元。
+- 不是。VS Code 扩展包声明许可证为"Proprietary",版权归 CodeGPT LLC 所有。
+- 多个无关项目用过这个名字,包括一个命令行工具和现名 ProxyAI 的 JetBrains 插件。本评测只涵盖 codegpt.co 的扩展,ID 为 `DanielSanMedium.dscodegpt`。
+- 据报道,Daniel Ávila、Alvaro Chávez 和 Gustavo Espíndola 约于 2022 年 12 月创立 Judini Inc.。现行服务条款写的是 CodeGPT LLC。
+- VS Code Marketplace 显示安装量超过 257 万,338 人评分 3.4/5。安装量不等于活跃用户数。
+- 支持,通过 Ollama 和 LM Studio。但文档要求使用扩展时仍需联网。
+- 支持。文档说明可在 `mcp.json` 中添加 MCP 服务器。PromptQuorum 未测试该功能。
+- CodeGPT 与 GitHub Copilot 有何区别?
+- Copilot 是 GitHub 的云服务。CodeGPT 可使用你自己的 15 个以上提供商密钥或本地模型。PromptQuorum 未比较两者的输出质量。
+- PromptQuorum 独立验证过 CodeGPT 的说法吗?
+- 没有。PromptQuorum 未测试 CodeGPT。本评测依据官网、文档、条款、市场页面和报道。
+- 根据其文档不能。模型可通过 Ollama 或 LM Studio 在本地运行,但系统要求中仍需联网。
+- 请对照你的规定检查其政策。[隐私政策](https://www.codegpt.co/privacy_policy)称会收集提示次数、交换的 token 数等使用指标。开发方称使用本地模型时数据不离开你的电脑;PromptQuorum 未做验证。
+- CodeGPT 是装在 VS Code、JetBrains 或 Visual Studio 中的扩展,Cursor 是独立编辑器。想保留现有编辑器选 CodeGPT,想要专门的 AI 编辑器选 Cursor。
+- CodeGPT 官网:功能、提供商和支持的编辑器。
+- Free、Professional、Teams 和服务价格。
+- https://www.codegpt.co/terms_and_conditions
+- https://www.codegpt.co/privacy_policy
+- https://docs.codegpt.co/docs/tutorial-basics/CodeGPT_System_Requirements
+- https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents
+- JetBrains Marketplace 上的 CodeGPT
+- https://www.df.cl/df-mas/punto-de-partida/acelerados-por-techstars-y-con-una-inversion-de-us-1-millon-como-code
+- Diario Financiero: Code GPT
+- 关于创立、下载量、种子轮和 Techstars 的西班牙语报道。
+- CodeGPT: el agente de IA para VS Code con 2,5 M de instalaciones
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) es una extensión de IA para programar en VS Code y JetBrains de CodeGPT LLC (antes mencionada como Judini Inc.), con más de 2,57 millones de instalaciones en el VS Code Marketplace. Ofrece chat, autocompletado y agentes de IA con tu propia clave API en 
+- CodeGPT: más de 2,5 M de instalaciones en VS Code, plan gratis y planes desde 10 $/mes. Qué hace, cuánto cuesta y qué herramientas homónimas no es.
+- **CodeGPT es una extensión propietaria de IA para programar en VS Code y JetBrains de CodeGPT LLC, con chat, autocompletado y agentes que usan tu propia clave API en más de 15 proveedores o un modelo local.** Hay un plan gratuito; Professional cuesta 10 $/mes y Teams 30 $/puesto/mes, o 9 $ y 27 $ co
+- Sí, hay un plan gratuito: 10 interacciones al día en modelos "Economy", 1 $ de crédito de bienvenida para modelos premium y uso ilimitado con tus claves API o modelos locales. Professional cuesta 10 $/mes y Teams 30 $/puesto/mes (9 $ y 27 $ con pago anual). CodeGPT es una extensión para VS Code y Je
+- CodeGPT LLC (Miami, Florida), antes mencionada como Judini Inc., fundada hacia diciembre de 2022
+- Más de 2,57 millones de instalaciones en VS Code; versión 3.24.91 del 12 de diciembre de 2026
+- Plan gratis; Professional 10 $/mes y Teams 30 $/puesto/mes (9 $ y 27 $ con pago anual)
+- Tu propia clave API en más de 15 proveedores y modelos locales con Ollama y LM Studio
+- Otras herramientas también se llaman "CodeGPT": revisa el editor antes de instalar
+- CodeGPT es una extensión propietaria de IA para programar en VS Code y JetBrains de CodeGPT LLC (antes mencionada como Judini Inc.), con chat, autocompletado y agentes, plan gratuito y planes desde 10 $/mes (9 $ con pago anual), distinta de otras herramientas homónimas.
+- CodeGPT añade a VS Code o a un IDE de JetBrains chat de IA, autocompletado de código y "agentes" que pueden cambiar varios archivos, usando tu clave API de proveedores como OpenAI o Anthropic, o un modelo local. El plan gratuito limita cada día los modelos incluidos. Instala la del editor "Code GPT"
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) es de CodeGPT LLC; noticias anteriores citan a Judini Inc., fundada por Daniel Ávila, Alvaro Chávez y Gustavo Espíndola
+- Más de 2,57 millones de instalaciones en el VS Code Marketplace, valoración 3,4/5 de 338 usuarios
+- Plan gratis; Professional 10 $/mes y Teams 30 $/puesto/mes, o 9 $ y 27 $ con pago anual, según [codegpt.co/pricing](https://www.codegpt.co/pricing)
+- Tu propia clave API en más de 15 proveedores y modelos locales con Ollama y LM Studio
+- Software propietario: el paquete de VS Code declara una licencia "Proprietary"
+- Última versión para VS Code: 3.24.91, 12 de diciembre de 2026
+- Esta reseña se basa en la web, precios, términos y documentación de codegpt.co, las dos fichas de marketplace y la prensa sobre la fundación de la empresa. PromptQuorum no ha probado CodeGPT.
+- **CodeGPT es una extensión de IA para programar en VS Code y los IDE de JetBrains de CodeGPT LLC,** con más de 2,57 millones de instalaciones en el VS Code Marketplace. Funciona con tu propia clave API en más de 15 proveedores o con modelos locales.
+- Tipo de producto: extensión de IDE para VS Code y JetBrains; la empresa también cita Visual Studio
+- Empresa: CodeGPT LLC, Miami, Florida, según sus términos; antes mencionada como Judini Inc.
+- Inicios: según la prensa, más de 1 millón de descargas en 180 países en menos de un año, ronda semilla de 1 M$ y aceleradora Techstars
+- Versión actual: 3.24.91 para VS Code, del 12 de diciembre de 2026
+- Ninguna fuente primaria confirma financiación más allá de la ronda semilla de 1 M$ publicada.
+- La extensión de esta reseña la publica "Code GPT" con el ID `DanielSanMedium.dscodegpt` y se muestra como "CodeGPT: AI Coding Agents & Chat"
+- En el JetBrains Marketplace, el complemento del proveedor es ["CodeGPT: Chat & AI Agents"](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents), del vendedor CodeGPT (codegpt.co)
+- Sin relación: la herramienta de línea de comandos [appleboy/CodeGPT](https://github.com/appleboy/CodeGPT) y [ProxyAI](https://github.com/carlrobertoh/ProxyAI), complemento de JetBrains antes llamado CodeGPT
+- Antes de comparar reseñas, comprueba que la fuente hable del producto de codegpt.co
+- **CodeGPT añade chat, autocompletado y agentes de IA a tu editor, con tu clave API en más de 15 proveedores o un modelo local.**
+- Tres perfiles según la documentación: Chat (preguntas), Search (explora el proyecto en solo lectura) y Agent (crea, edita y borra archivos y ejecuta comandos)
+- Autocompletado: sugerencias en línea; la documentación cita modelos locales de Ollama como Codestral y Qwen2.5-Coder
+- "Smart Diff": muestra los cambios propuestos para revisarlos antes de aplicarlos
+- Familias de modelos que cita la empresa: GPT, Claude, Gemini, Grok, Llama, Mistral y Cohere Command
+- Modelos locales con Ollama y LM Studio
+- MCP (Model Context Protocol): las herramientas externas se configuran en un archivo `mcp.json`
+- La lista de modelos cambia a menudo. Compruébala en [codegpt.co](https://www.codegpt.co) antes de depender de un modelo concreto.
+- VS Code e IDE de JetBrains, además de Visual Studio. La documentación pide VS Code 1.96+ y Node.js 20+ para la extensión.
+- 10 interacciones al día en modelos "Economy", 1 $ de crédito premium, y tus claves API o modelos locales sin límite.
+- 10 $/mes, o 9 $ con pago anual (108 $/año): modelos Economy y autocompletado ilimitados, modelos premium.
+- 30 $/puesto/mes, o 27 $ con pago anual (324 $/puesto/año): créditos compartidos, facturación central, panel de admin.
+- Precio a medida para los servicios de automatización "AI-First Services", más allá de la extensión de código.
+- Propietaria. El paquete de VS Code declara la licencia "Proprietary" y todos los derechos son de CodeGPT LLC.
+- Precios de [codegpt.co/pricing](https://www.codegpt.co/pricing), verificados el 13 de diciembre de 2026. Con tus claves API, el proveedor del modelo cobra aparte.
+- **CodeGPT se instala gratis desde los marketplaces de VS Code y JetBrains. Revisa el editor antes, porque otras herramientas usan el mismo nombre.**
+- [plugins.jetbrains.com/plugin/35652](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)
+- En el VS Code Marketplace, comprueba que el editor sea "Code GPT" y el ID `DanielSanMedium.dscodegpt`.
+- Quieres seguir en VS Code o JetBrains en lugar de cambiar a un editor de IA independiente
+- Quieres elegir entre muchos proveedores o un modelo local
+- Te basta el límite diario gratuito o pagarás Professional
+- Sois un equipo pequeño que quiere créditos compartidos y facturación central con Teams
+- Necesitas un asistente de código abierto auditable: CodeGPT es propietario
+- Necesitas una herramienta sin conexión: la documentación dice que la extensión la requiere, incluso con modelos locales
+- Necesitas pruebas independientes de terceros antes de adoptarlo
+- Quieres un editor de IA independiente: mira Cursor o Windsurf/Devin Desktop (PearAI sin actualizaciones desde mayo de 2025)
+- **CodeGPT encaja mal si necesitas código abierto auditable o trabajar sin conexión a internet.**
+- No es de código abierto: la licencia es propietaria
+- No es totalmente offline: los modelos locales funcionan, pero la documentación exige internet para usar CodeGPT
+- Los modelos incluidos del plan gratuito se limitan a 10 interacciones al día
+- PromptQuorum no ha probado ni comparado CodeGPT con Copilot, Cursor u otras herramientas
+- No es un editor independiente: funciona dentro de VS Code, JetBrains o Visual Studio
+- Otros proyectos usan "CodeGPT" en su nombre. Comprueba que el ID de VS Code sea `DanielSanMedium.dscodegpt` antes de instalar.
+- Error 2: suponer que CodeGPT es de código abierto
+- El paquete de VS Code declara una licencia propietaria. El repositorio de GitHub que enlaza contiene documentación.
+- CodeGPT cambia su lista de modelos. Consulta la lista actual en codegpt.co en vez de una reseña o directorio antiguos.
+- **Entre las alternativas habituales a CodeGPT están GitHub Copilot, Cursor, Continue.dev, Cline, Windsurf/Devin Desktop.**
+- Extensión de autocompletado y chat con IA de Microsoft/GitHub
+- Editor de código con IA comercial e independiente
+- Extensión de código abierto de chat/autocompletado; Cursor compró su empresa en junio de 2026 y el desarrollo cesó
+- Editor con IA adquirido por Cognition AI y renombrado en junio de 2026
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) es una extensión de IA para programar en VS Code y JetBrains de CodeGPT LLC, con chat, autocompletado y agentes.
+- En parte. El plan gratuito incluye 10 interacciones al día en modelos "Economy", 1 $ de crédito premium y uso ilimitado de tus claves API o modelos locales. Professional cuesta 10 $/mes y Teams 30 $/puesto/mes, o 9 $ y 27 $ con pago anual.
+- ¿CodeGPT es de código abierto?
+- No. El paquete de VS Code declara la licencia "Proprietary", con todos los derechos reservados por CodeGPT LLC.
+- ¿Por qué veo distintas herramientas "CodeGPT"?
+- Varios proyectos sin relación usan el nombre, entre ellos una herramienta de línea de comandos y el complemento de JetBrains hoy llamado ProxyAI. Esta reseña solo cubre la extensión de codegpt.co, ID `DanielSanMedium.dscodegpt`.
+- La prensa cita a Daniel Ávila, Alvaro Chávez y Gustavo Espíndola, que fundaron Judini Inc. hacia diciembre de 2022. Los términos actuales nombran a CodeGPT LLC.
+- La ficha del VS Code Marketplace muestra más de 2,57 millones de instalaciones y 3,4/5 en 338 valoraciones. Instalación no equivale a usuario activo.
+- ¿CodeGPT admite modelos locales?
+- Sí, con Ollama y LM Studio. La documentación sigue exigiendo conexión a internet para usar la extensión.
+- ¿CodeGPT admite MCP (Model Context Protocol)?
+- Sí. La documentación explica cómo añadir servidores MCP en un archivo `mcp.json`. PromptQuorum no ha probado esta función.
+- Copilot es el servicio en la nube de GitHub. CodeGPT admite tus claves API en más de 15 proveedores o modelos locales. PromptQuorum no ha comparado la calidad de sus resultados.
+- ¿PromptQuorum ha probado las afirmaciones de CodeGPT?
+- No. PromptQuorum no ha probado CodeGPT. La reseña se basa en la web, la documentación, los términos, las fichas y la prensa.
+- ¿CodeGPT funciona totalmente sin conexión?
+- Según su documentación, no. Los modelos pueden ejecutarse en local con Ollama o LM Studio, pero los requisitos piden conexión a internet.
+- ¿CodeGPT es seguro para código privado?
+- Contrasta la política con tus normas. La [política de privacidad](https://www.codegpt.co/privacy_policy) indica que recoge métricas de uso como número de prompts y tokens. Con un modelo local, el desarrollador afirma que los datos no salen del equipo; PromptQuorum no lo ha probado.
+- CodeGPT o Cursor: ¿qué diferencia hay?
+- CodeGPT es una extensión para VS Code, JetBrains o Visual Studio. Cursor es un editor aparte. Elige CodeGPT para conservar tu editor y Cursor para un editor dedicado con IA.
+- Web de CodeGPT con funciones, proveedores y editores.
+- Precios de Free, Professional, Teams y servicios.
+- Instalaciones, valoración, versión, fecha y licencia.
+- https://www.codegpt.co/terms_and_conditions
+- Términos de servicio de CodeGPT
+- Términos de servicio que nombran a CodeGPT LLC.
+- https://www.codegpt.co/privacy_policy
+- Política de privacidad de CodeGPT
+- Datos que la empresa dice recopilar.
+- https://docs.codegpt.co/docs/tutorial-basics/CodeGPT_System_Requirements
+- Requisitos del sistema de CodeGPT
+- Requisitos del sistema, incluida la conexión.
+- https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents
+- CodeGPT en el JetBrains Marketplace
+- La ficha del complemento de JetBrains del proveedor.
+- https://www.df.cl/df-mas/punto-de-partida/acelerados-por-techstars-y-con-una-inversion-de-us-1-millon-como-code
+- Diario Financiero: Code GPT
+- Noticia sobre la creación, las descargas, la ronda semilla y Techstars.
+- CodeGPT: o agente de IA do VS Code com 2,5 mi de instalações
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) é uma extensão de IA para programação no VS Code e JetBrains, da CodeGPT LLC (antes citada como Judini Inc.), com mais de 2,57 milhões de instalações no VS Code Marketplace. Oferece chat, autocompletar e agentes de IA com sua própria chave de API em mai
+- CodeGPT: mais de 2,5 mi de instalações no VS Code, plano grátis e planos desde US$ 10/mês. O que faz, quanto custa e quais homônimos ele não é.
+- **O CodeGPT é uma extensão proprietária de IA para programação no VS Code e JetBrains, da CodeGPT LLC, com chat, autocompletar e agentes que usam sua própria chave de API em mais de 15 provedores ou um modelo local.** Há um plano gratuito; o Professional custa US$ 10/mês e o Teams US$ 30/assento/mês
+- Sim, há um plano gratuito: 10 interações por dia em modelos "Economy", US$ 1 de crédito inicial para modelos premium e uso ilimitado com suas chaves de API ou modelos locais. O Professional custa US$ 10/mês e o Teams US$ 30/assento/mês (US$ 9 e US$ 27 no anual). O CodeGPT é uma extensão para VS Code
+- CodeGPT LLC (Miami, Flórida), antes citada como Judini Inc., fundada por volta de dezembro de 2022
+- Mais de 2,57 milhões de instalações no VS Code; versão 3.24.91 de 12 de dezembro de 2026
+- Plano grátis; Professional US$ 10/mês e Teams US$ 30/assento/mês (US$ 9 e US$ 27 no anual)
+- Sua chave de API em mais de 15 provedores e modelos locais com Ollama e LM Studio
+- Outras ferramentas também se chamam "CodeGPT": confira o editor antes de instalar
+- O CodeGPT é uma extensão proprietária de IA para programação no VS Code e JetBrains, da CodeGPT LLC (antes citada como Judini Inc.), com chat, autocompletar e agentes, plano gratuito e planos desde US$ 10/mês (US$ 9 no anual), diferente de outras ferramentas homônimas.
+- O CodeGPT adiciona ao VS Code ou a uma IDE JetBrains chat de IA, autocompletar de código e "agentes" que alteram vários arquivos, usando sua chave de API de provedores como OpenAI ou Anthropic, ou um modelo local. O plano gratuito limita por dia os modelos incluídos. Instale a do editor "Code GPT" (
+- O CodeGPT ([codegpt.co](https://www.codegpt.co)) é da CodeGPT LLC; reportagens anteriores citam a Judini Inc., fundada por Daniel Ávila, Alvaro Chávez e Gustavo Espíndola
+- Mais de 2,57 milhões de instalações no VS Code Marketplace, nota 3,4/5 de 338 usuários
+- Plano grátis; Professional US$ 10/mês e Teams US$ 30/assento/mês, ou US$ 9 e US$ 27 no anual, segundo [codegpt.co/pricing](https://www.codegpt.co/pricing)
+- Sua chave de API em mais de 15 provedores e modelos locais com Ollama e LM Studio
+- Software proprietário: o pacote do VS Code declara licença "Proprietary"
+- Última versão para VS Code: 3.24.91, 12 de dezembro de 2026
+- Esta análise se baseia no site, preços, termos e documentação do codegpt.co, nas duas fichas de marketplace e na imprensa sobre a fundação da empresa. O PromptQuorum não testou o CodeGPT.
+- **O CodeGPT é uma extensão de IA para programação no VS Code e nas IDEs JetBrains, da CodeGPT LLC,** com mais de 2,57 milhões de instalações no VS Code Marketplace. Funciona com sua própria chave de API em mais de 15 provedores ou com modelos locais.
+- Tipo de produto: extensão de IDE para VS Code e JetBrains; a empresa também cita o Visual Studio
+- Empresa: CodeGPT LLC, Miami, Flórida, segundo os termos; antes citada como Judini Inc.
+- Início: segundo a imprensa, mais de 1 milhão de downloads em 180 países em menos de um ano, rodada seed de US$ 1 milhão e aceleradora Techstars
+- Versão atual: 3.24.91 para VS Code, de 12 de dezembro de 2026
+- Nenhuma fonte primária confirma financiamento além da rodada seed de US$ 1 milhão divulgada.
+- A extensão desta análise é publicada por "Code GPT" com o ID `DanielSanMedium.dscodegpt` e aparece como "CodeGPT: AI Coding Agents & Chat"
+- No JetBrains Marketplace, o plugin do fornecedor é ["CodeGPT: Chat & AI Agents"](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents), do vendedor CodeGPT (codegpt.co)
+- Sem relação: a ferramenta de linha de comando [appleboy/CodeGPT](https://github.com/appleboy/CodeGPT) e o [ProxyAI](https://github.com/carlrobertoh/ProxyAI), plugin JetBrains antes chamado CodeGPT
+- Antes de comparar avaliações, confira se a fonte fala do produto do codegpt.co
+- **O CodeGPT adiciona chat, autocompletar e agentes de IA ao seu editor, com sua chave de API em mais de 15 provedores ou um modelo local.**
+- Três perfis segundo a documentação: Chat (perguntas), Search (explora o projeto só para leitura) e Agent (cria, edita e apaga arquivos e executa comandos)
+- Autocompletar: sugestões em linha; a documentação cita modelos locais do Ollama como Codestral e Qwen2.5-Coder
+- "Smart Diff": mostra as mudanças propostas para revisão antes de aplicar
+- Famílias de modelos citadas pela empresa: GPT, Claude, Gemini, Grok, Llama, Mistral e Cohere Command
+- Modelos locais com Ollama e LM Studio
+- MCP (Model Context Protocol): ferramentas externas são configuradas em um arquivo `mcp.json`
+- A lista de modelos muda com frequência. Confira em [codegpt.co](https://www.codegpt.co) antes de depender de um modelo específico.
+- VS Code e IDEs JetBrains, além do Visual Studio. A documentação pede VS Code 1.96+ e Node.js 20+ para a extensão.
+- 10 interações por dia em modelos "Economy", US$ 1 de crédito premium, e suas chaves de API e modelos locais sem limite.
+- US$ 10/mês, ou US$ 9 no anual (US$ 108/ano): modelos Economy e autocompletar ilimitados, modelos premium.
+- US$ 30/assento/mês, ou US$ 27 no anual (US$ 324/assento/ano): créditos compartilhados, cobrança central, painel.
+- Preço sob medida para os serviços de automação "AI-First Services", além da extensão de código.
+- Proprietária. O pacote do VS Code declara a licença "Proprietary", com todos os direitos da CodeGPT LLC.
+- Preços de [codegpt.co/pricing](https://www.codegpt.co/pricing), verificados em 13 de dezembro de 2026. Com suas chaves de API, o provedor do modelo cobra à parte.
+- **O CodeGPT é instalado de graça pelos marketplaces do VS Code e JetBrains. Confira o editor antes, pois outras ferramentas usam o mesmo nome.**
+- [plugins.jetbrains.com/plugin/35652](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)
+- No VS Code Marketplace, confira se o editor é "Code GPT" e o ID é `DanielSanMedium.dscodegpt`.
+- Quer continuar no VS Code ou JetBrains em vez de mudar para um editor de IA independente
+- Quer escolher entre muitos provedores ou um modelo local
+- O limite diário gratuito basta, ou você pagará o Professional
+- É uma equipe pequena que quer créditos compartilhados e cobrança central no Teams
+- Precisa de um assistente de código aberto auditável: o CodeGPT é proprietário
+- Precisa de uma ferramenta sem internet: a documentação diz que a extensão exige conexão, mesmo com modelos locais
+- Precisa de testes independentes de terceiros antes de adotar
+- Quer um editor de IA independente: veja Cursor ou Windsurf/Devin Desktop (PearAI sem atualização desde maio de 2025)
+- **O CodeGPT não é indicado se você precisa de código aberto auditável ou de uso sem conexão com a internet.**
+- Não é código aberto: a licença é proprietária
+- Não é totalmente offline: modelos locais funcionam, mas a documentação exige internet para usar o CodeGPT
+- Os modelos incluídos no plano gratuito são limitados a 10 interações por dia
+- O PromptQuorum não testou nem comparou o CodeGPT com Copilot, Cursor ou outras ferramentas
+- Não é um editor independente: roda dentro do VS Code, JetBrains ou Visual Studio
+- Outros projetos usam "CodeGPT" no nome. Confira se o ID no VS Code é `DanielSanMedium.dscodegpt` antes de instalar.
+- Erro 2: supor que o CodeGPT é de código aberto
+- O pacote do VS Code declara licença proprietária. O repositório GitHub que ele indica contém documentação.
+- O CodeGPT muda a lista de modelos. Consulte a lista atual no codegpt.co em vez de uma análise ou diretório antigos.
+- **Entre as alternativas comuns ao CodeGPT estão GitHub Copilot, Cursor, Continue.dev, Cline, Windsurf/Devin Desktop.**
+- Extensão de autocompletar e chat com IA da Microsoft/GitHub
+- Editor de código com IA comercial e independente
+- Extensão de código aberto de chat/autocompletar; a Cursor comprou a empresa em junho de 2026 e o desenvolvimento parou
+- Editor com IA adquirido pela Cognition AI e renomeado em junho de 2026
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) é uma extensão de IA para programação no VS Code e JetBrains, da CodeGPT LLC, com chat, autocompletar e agentes.
+- Em parte. O plano gratuito inclui 10 interações por dia em modelos "Economy", US$ 1 de crédito premium e uso ilimitado das suas chaves de API ou modelos locais. O Professional custa US$ 10/mês e o Teams US$ 30/assento/mês, ou US$ 9 e US$ 27 no anual.
+- Não. O pacote do VS Code declara a licença "Proprietary", com todos os direitos reservados pela CodeGPT LLC.
+- Por que vejo várias ferramentas "CodeGPT"?
+- Vários projetos sem relação usam o nome, entre eles uma ferramenta de linha de comando e o plugin JetBrains hoje chamado ProxyAI. Esta análise trata só da extensão do codegpt.co, ID `DanielSanMedium.dscodegpt`.
+- A imprensa cita Daniel Ávila, Alvaro Chávez e Gustavo Espíndola, que fundaram a Judini Inc. por volta de dezembro de 2022. Os termos atuais citam a CodeGPT LLC.
+- A ficha do VS Code Marketplace mostra mais de 2,57 milhões de instalações e 3,4/5 em 338 avaliações. Instalação não é o mesmo que usuário ativo.
+- O CodeGPT suporta modelos locais?
+- Sim, com Ollama e LM Studio. A documentação ainda exige conexão com a internet para usar a extensão.
+- O CodeGPT suporta MCP (Model Context Protocol)?
+- Sim. A documentação descreve como adicionar servidores MCP em um arquivo `mcp.json`. O PromptQuorum não testou esse recurso.
+- O Copilot é o serviço em nuvem do GitHub. O CodeGPT aceita suas chaves de API em mais de 15 provedores ou modelos locais. O PromptQuorum não comparou a qualidade dos resultados.
+- O PromptQuorum testou as afirmações do CodeGPT?
+- Não. O PromptQuorum não testou o CodeGPT. A análise se baseia no site, documentação, termos, fichas de marketplace e imprensa.
+- O CodeGPT funciona totalmente offline?
+- Não, segundo a documentação. Os modelos podem rodar localmente com Ollama ou LM Studio, mas os requisitos pedem conexão com a internet.
+- O CodeGPT é seguro para código privado?
+- Compare a política com suas regras. A [política de privacidade](https://www.codegpt.co/privacy_policy) informa a coleta de métricas de uso, como número de prompts e tokens. Com modelo local, o desenvolvedor afirma que os dados ficam na sua máquina; o PromptQuorum não testou.
+- CodeGPT ou Cursor: qual a diferença?
+- O CodeGPT é uma extensão para VS Code, JetBrains ou Visual Studio. O Cursor é um editor à parte. Escolha o CodeGPT para manter seu editor e o Cursor para um editor com IA dedicado.
+- Site do CodeGPT com recursos, provedores e editores.
+- Preços de Free, Professional, Teams e serviços.
+- Instalações, nota, versão, data e licença.
+- https://www.codegpt.co/terms_and_conditions
+- Termos de serviço do CodeGPT
+- Termos de serviço que citam a CodeGPT LLC.
+- https://www.codegpt.co/privacy_policy
+- Política de privacidade do CodeGPT
+- Dados que a empresa diz coletar.
+- https://docs.codegpt.co/docs/tutorial-basics/CodeGPT_System_Requirements
+- Requisitos do sistema do CodeGPT
+- Requisitos do sistema, incluindo a conexão.
+- https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents
+- CodeGPT no JetBrains Marketplace
+- A ficha do plugin JetBrains do fornecedor.
+- https://www.df.cl/df-mas/punto-de-partida/acelerados-por-techstars-y-con-una-inversion-de-us-1-millon-como-code
+- Diario Financiero: Code GPT
+- Reportagem em espanhol sobre a criação, os downloads, a rodada seed e a Techstars.
+- مراجعة CodeGPT: وكيل الذكاء الاصطناعي لـ VS Code بأكثر من 2.5 مليون تثبيت
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) إضافة برمجية بالذكاء الاصطناعي لـ VS Code وJetBrains من شركة CodeGPT LLC (ذُكرت سابقاً باسم Judini Inc.)، بأكثر من 2.57 مليون تثبيت على VS Code Marketplace. توفر الدردشة والإكمال ووكلاء الذكاء الاصطناعي بمفاتيح API الخاصة بك لأكثر من 15 مزوداً أو بنماذج
+- CodeGPT: أكثر من 2.5 مليون تثبيت على VS Code، خطة مجانية وخطط مدفوعة من 10 دولارات شهرياً. ما يفعله وكم يكلف وما الأدوات المشابهة الاسم.
+- **CodeGPT إضافة برمجية احتكارية بالذكاء الاصطناعي لـ VS Code وJetBrains من CodeGPT LLC، توفر الدردشة والإكمال والوكلاء باستخدام مفاتيح API الخاصة بك لأكثر من 15 مزوداً أو نموذجاً محلياً.** توجد خطة مجانية؛ وتكلف Professional عشرة دولارات شهرياً وTeams 30 دولاراً لكل مقعد شهرياً، أو 9 و27 دولاراً عند
+- نعم، توجد خطة مجانية: 10 تفاعلات يومياً على نماذج "Economy"، ورصيد ترحيبي بدولار واحد للنماذج المتميزة، واستخدام غير محدود بمفاتيح API الخاصة بك أو بالنماذج المحلية. تكلف Professional عشرة دولارات شهرياً وTeams 30 دولاراً لكل مقعد (9 و27 دولاراً سنوياً). CodeGPT إضافة من CodeGPT LLC.
+- CodeGPT LLC (ميامي، فلوريدا)، ذُكرت سابقاً باسم Judini Inc.، تأسست حوالي ديسمبر 2022
+- أكثر من 2.57 مليون تثبيت على VS Code؛ الإصدار 3.24.91 بتاريخ 12 ديسمبر 2026
+- خطة مجانية؛ Professional بعشرة دولارات وTeams بـ30 دولاراً للمقعد شهرياً (9 و27 سنوياً)
+- مفاتيح API الخاصة بك لأكثر من 15 مزوداً، ونماذج محلية عبر Ollama وLM Studio
+- أدوات أخرى تحمل اسم "CodeGPT"، لذا تحقق من الناشر قبل التثبيت
+- CodeGPT إضافة برمجية احتكارية بالذكاء الاصطناعي لـ VS Code وJetBrains من CodeGPT LLC (ذُكرت سابقاً باسم Judini Inc.)، مع دردشة وإكمال ووكلاء، وخطة مجانية وخطط من 10 دولارات شهرياً (9 سنوياً)، وهي غير الأدوات الأخرى التي تحمل الاسم نفسه.
+- تضيف CodeGPT إلى VS Code أو بيئة JetBrains دردشة ذكية وإكمال الشيفرة و"وكلاء" يعدلون عدة ملفات، بمفتاح API الخاص بك لمزودين مثل OpenAI أو Anthropic، أو بنموذج محلي. تحدّ الخطة المجانية الاستخدام اليومي للنماذج المدمجة. ثبّت إضافة الناشر "Code GPT" (المعرف DanielSanMedium.dscodegpt) لا أداة أخرى بالا
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) من CodeGPT LLC؛ وتذكر تقارير سابقة شركة Judini Inc. التي أسسها Daniel Ávila وAlvaro Chávez وGustavo Espíndola
+- أكثر من 2.57 مليون تثبيت على VS Code Marketplace، وتقييم 3.4/5 من 338 مستخدماً
+- خطة مجانية؛ Professional بعشرة دولارات وTeams بـ30 دولاراً للمقعد شهرياً، أو 9 و27 سنوياً، وفق [codegpt.co/pricing](https://www.codegpt.co/pricing)
+- مفاتيح API الخاصة بك لأكثر من 15 مزوداً ونماذج محلية عبر Ollama وLM Studio
+- برنامج احتكاري: تعلن حزمة VS Code ترخيص "Proprietary"
+- آخر إصدار لـ VS Code: 3.24.91 بتاريخ 12 ديسمبر 2026
+- تستند هذه المراجعة إلى موقع codegpt.co وصفحة الأسعار والشروط والوثائق، وصفحتي المتجرين، وتغطية صحفية لتأسيس الشركة. لم يختبر PromptQuorum أداة CodeGPT.
+- **CodeGPT إضافة برمجية بالذكاء الاصطناعي لـ VS Code وبيئات JetBrains من CodeGPT LLC،** بأكثر من 2.57 مليون تثبيت على VS Code Marketplace. تعمل بمفاتيح API الخاصة بك لأكثر من 15 مزوداً أو بنماذج محلية.
+- نوع المنتج: إضافة IDE لـ VS Code وJetBrains؛ وتذكر الشركة Visual Studio أيضاً
+- الشركة: CodeGPT LLC في ميامي بفلوريدا وفق شروط الخدمة؛ ذُكرت سابقاً باسم Judini Inc.
+- البدايات: وفق الصحافة أكثر من مليون تنزيل في 180 دولة خلال أقل من عام، وجولة تمويل أولية بمليون دولار، ومسرّعة Techstars
+- الإصدار الحالي: 3.24.91 لـ VS Code بتاريخ 12 ديسمبر 2026
+- لا يؤكد أي مصدر أولي تمويلاً يتجاوز الجولة الأولية المعلنة بمليون دولار.
+- الإضافة موضوع المراجعة ينشرها "Code GPT" بالمعرف `DanielSanMedium.dscodegpt` وتظهر باسم "CodeGPT: AI Coding Agents & Chat"
+- في JetBrains Marketplace إضافة الشركة هي ["CodeGPT: Chat & AI Agents"](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents) من البائع CodeGPT (codegpt.co)
+- مشاريع غير مرتبطة: أداة سطر الأوامر [appleboy/CodeGPT](https://github.com/appleboy/CodeGPT) وإضافة JetBrains [ProxyAI](https://github.com/carlrobertoh/ProxyAI) التي كانت تسمى CodeGPT
+- قبل مقارنة التقييمات، تأكد أن المصدر يتحدث عن منتج codegpt.co
+- **تضيف CodeGPT إلى محررك الدردشة والإكمال ووكلاء الذكاء الاصطناعي، بمفاتيح API الخاصة بك لأكثر من 15 مزوداً أو بنموذج محلي.**
+- ثلاثة أوضاع وفق الوثائق: Chat (أسئلة) وSearch (استكشاف المشروع للقراءة فقط) وAgent (إنشاء الملفات وتعديلها وحذفها وتنفيذ الأوامر)
+- الإكمال التلقائي: اقتراحات مضمنة؛ وتذكر الوثائق نماذج Ollama محلية مثل Codestral وQwen2.5-Coder
+- عائلات النماذج التي تذكرها الشركة: GPT وClaude وGemini وGrok وLlama وMistral وCohere Command
+- نماذج محلية عبر Ollama وLM Studio
+- MCP (Model Context Protocol): تُضبط الأدوات الخارجية في ملف `mcp.json`
+- تتغير قائمة النماذج كثيراً. تحقق من [codegpt.co](https://www.codegpt.co) قبل الاعتماد على نموذج بعينه.
+- VS Code وبيئات JetBrains وكذلك Visual Studio. تشترط الوثائق VS Code 1.96+ وNode.js 20+ للإضافة.
+- 10 تفاعلات يومياً على نماذج "Economy" ورصيد دولار للمتميزة، ومفاتيحك ونماذجك المحلية بلا حد.
+- 10 دولارات شهرياً أو 9 سنوياً (108 دولارات للسنة): نماذج Economy وإكمال بلا حد ونماذج متميزة.
+- 30 دولاراً للمقعد شهرياً أو 27 سنوياً (324 للمقعد): رصيد مشترك وفوترة مركزية ولوحة إدارة.
+- أسعار حسب الطلب لخدمات الأتمتة "AI-First Services" خارج إضافة البرمجة.
+- احتكاري. تعلن حزمة VS Code ترخيص "Proprietary" وجميع الحقوق لـ CodeGPT LLC.
+- الأسعار من [codegpt.co/pricing](https://www.codegpt.co/pricing)، تم التحقق منها في 13 ديسمبر 2026. عند استخدام مفاتيحك الخاصة يحاسبك مزود النموذج على حدة.
+- **تُثبت CodeGPT مجاناً من متجري VS Code وJetBrains. تحقق من الناشر أولاً لأن أدوات أخرى تحمل الاسم نفسه.**
+- [plugins.jetbrains.com/plugin/35652](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)
+- في VS Code Marketplace تأكد أن الناشر "Code GPT" والمعرف `DanielSanMedium.dscodegpt`.
+- تريد البقاء في VS Code أو JetBrains بدل الانتقال إلى محرر ذكاء اصطناعي مستقل
+- تريد الاختيار بين مزودين كثيرين أو نموذج محلي
+- يكفيك الحد اليومي المجاني أو ستدفع لخطة Professional
+- فريق صغير يريد رصيداً مشتركاً وفوترة مركزية في خطة Teams
+- تحتاج مساعداً مفتوح المصدر قابلاً للتدقيق؛ CodeGPT احتكاري
+- تحتاج أداة بلا إنترنت؛ تقول الوثائق إن الإضافة تتطلب اتصالاً حتى مع النماذج المحلية
+- تحتاج نتائج اختبار مستقلة من أطراف أخرى قبل الاعتماد
+- تريد محرراً مستقلاً بالذكاء الاصطناعي: انظر Cursor أو Windsurf/Devin Desktop (لا تحديث لـ PearAI منذ مايو 2025)
+- **لا تناسبك CodeGPT إذا احتجت شيفرة مفتوحة قابلة للتدقيق أو عملاً دون اتصال بالإنترنت.**
+- ليست مفتوحة المصدر: الترخيص احتكاري
+- ليست دون اتصال بالكامل: النماذج المحلية تعمل، لكن الوثائق تشترط الإنترنت لاستخدام CodeGPT
+- النماذج المدمجة في الخطة المجانية محدودة بعشرة تفاعلات يومياً
+- لم يختبر PromptQuorum أداة CodeGPT ولم يقارنها بـ Copilot أو Cursor أو غيرهما
+- ليست محرراً مستقلاً: تعمل داخل VS Code أو JetBrains أو Visual Studio
+- تستخدم مشاريع أخرى اسم "CodeGPT". تأكد أن معرف إضافة VS Code هو `DanielSanMedium.dscodegpt` قبل التثبيت.
+- الخطأ 2: افتراض أن CodeGPT مفتوحة المصدر
+- تعلن حزمة VS Code ترخيصاً احتكارياً. ومستودع GitHub المرتبط بها يحوي الوثائق.
+- تغيّر CodeGPT قائمة نماذجها. راجع القائمة الحالية على codegpt.co لا مراجعة أو دليلاً قديماً.
+- **من البدائل الشائعة لـ CodeGPT: GitHub Copilot, Cursor, Continue.dev, Cline, Windsurf/Devin Desktop.**
+- إضافة الإكمال والدردشة من Microsoft/GitHub
+- محرر شيفرة تجاري مستقل بالذكاء الاصطناعي
+- إضافة مفتوحة المصدر؛ استحوذت Cursor على شركتها في يونيو 2026 وتوقف التطوير
+- محرر ذكاء اصطناعي استحوذت عليه Cognition AI وتغير اسمه في يونيو 2026
+- CodeGPT ([codegpt.co](https://www.codegpt.co)) إضافة برمجية بالذكاء الاصطناعي لـ VS Code وJetBrains من CodeGPT LLC، مع دردشة وإكمال ووكلاء.
+- جزئياً. تشمل الخطة المجانية 10 تفاعلات يومياً على نماذج "Economy" ورصيد دولار واستخداماً غير محدود لمفاتيحك أو النماذج المحلية. تكلف Professional عشرة دولارات وTeams 30 دولاراً للمقعد شهرياً، أو 9 و27 سنوياً.
+- لا. تعلن حزمة VS Code ترخيص "Proprietary"، وجميع الحقوق محفوظة لـ CodeGPT LLC.
+- لماذا توجد أدوات مختلفة باسم "CodeGPT"؟
+- تستخدم الاسم مشاريع غير مرتبطة، منها أداة سطر أوامر وإضافة JetBrains المسماة الآن ProxyAI. تغطي هذه المراجعة إضافة codegpt.co فقط بالمعرف `DanielSanMedium.dscodegpt`.
+- تذكر الصحافة Daniel Ávila وAlvaro Chávez وGustavo Espíndola الذين أسسوا Judini Inc. حوالي ديسمبر 2022. وتذكر الشروط الحالية CodeGPT LLC.
+- تعرض صفحة VS Code Marketplace أكثر من 2.57 مليون تثبيت وتقييم 3.4/5 من 338 تقييماً. التثبيت لا يعني مستخدماً نشطاً.
+- نعم، عبر Ollama وLM Studio. لكن الوثائق تشترط اتصالاً بالإنترنت لاستخدام الإضافة.
+- هل يدعم CodeGPT بروتوكول MCP (Model Context Protocol)؟
+- نعم. تشرح الوثائق إضافة خوادم MCP في ملف `mcp.json`. لم يختبر PromptQuorum هذه الميزة.
+- كيف يقارن CodeGPT بـ GitHub Copilot؟
+- Copilot خدمة سحابية من GitHub. تتيح CodeGPT استخدام مفاتيحك لأكثر من 15 مزوداً أو نماذج محلية. لم يقارن PromptQuorum جودة النتائج.
+- هل اختبر PromptQuorum ادعاءات CodeGPT بشكل مستقل؟
+- لا. لم يختبر PromptQuorum أداة CodeGPT. تعتمد المراجعة على الموقع والوثائق والشروط وصفحات المتاجر والصحافة.
+- هل يعمل CodeGPT دون اتصال بالكامل؟
+- لا وفق وثائقه. يمكن تشغيل النماذج محلياً عبر Ollama أو LM Studio، لكن متطلبات النظام تشترط الإنترنت.
+- هل CodeGPT آمن للشيفرة الخاصة؟
+- قارن السياسة بقواعدك. تذكر [سياسة الخصوصية](https://www.codegpt.co/privacy_policy) جمع مقاييس استخدام مثل عدد المطالبات والرموز المتبادلة. ويقول المطور إن البيانات تبقى على جهازك مع النموذج المحلي، ولم يختبر PromptQuorum ذلك.
+- ما الفرق بين CodeGPT وCursor؟
+- CodeGPT إضافة إلى VS Code أو JetBrains أو Visual Studio، أما Cursor فمحرر مستقل. اختر CodeGPT للاحتفاظ بمحررك، وCursor لمحرر ذكاء اصطناعي مخصص.
+- موقع CodeGPT: الميزات والمزودون والمحررات.
+- أسعار Free وProfessional وTeams والخدمات.
+- عدد التثبيتات والتقييم والإصدار والتاريخ والترخيص.
+- https://www.codegpt.co/terms_and_conditions
+- شروط الخدمة التي تذكر CodeGPT LLC.
+- https://www.codegpt.co/privacy_policy
+- البيانات التي تقول الشركة إنها تجمعها.
+- https://docs.codegpt.co/docs/tutorial-basics/CodeGPT_System_Requirements
+- متطلبات النظام ومنها الاتصال بالإنترنت.
+- https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents
+- CodeGPT على JetBrains Marketplace
+- صفحة إضافة الشركة في JetBrains.
+- https://www.df.cl/df-mas/punto-de-partida/acelerados-por-techstars-y-con-una-inversion-de-us-1-millon-como-code
+- Diario Financiero: Code GPT
+- تقرير صحفي بالإسبانية عن التأسيس والتنزيلات وجولة التمويل وTechstars.
+- CodeGPT 리뷰: 설치 수 250만 건의 VS Code AI 에이전트
+- CodeGPT([codegpt.co](https://www.codegpt.co))는 CodeGPT LLC(이전 보도에서는 Judini Inc.)의 VS Code 및 JetBrains용 AI 코딩 확장 프로그램으로, VS Code Marketplace에서 257만 회 이상 설치되었습니다. 15개 이상 제공업체의 사용자 API 키나 로컬 모델로 채팅, 자동완성, AI 에이전트를 제공합니다. 같은 이름의 무관한 도구도 있습니다.
+- CodeGPT는 VS Code에서 250만 건 넘게 설치되었고 무료 요금제와 월 10달러부터의 유료 요금제가 있습니다. 기능, 가격, 동명 도구와의 차이를 정리했습니다.
+- **CodeGPT는 CodeGPT LLC의 VS Code 및 JetBrains용 독점 AI 코딩 확장 프로그램으로, 15개 이상 제공업체의 사용자 API 키나 로컬 모델로 채팅, 자동완성, AI 에이전트를 제공합니다.** 무료 요금제가 있으며 Professional은 월 10달러, Teams는 사용자당 월 30달러(연간 결제 시 9달러와 27달러)입니다. VS Code 최신 버전 3.24.91은 2026년 12월 12일 자입니다.
+- 네, 무료 요금제가 있습니다. "Economy" 모델 하루 10회, 프리미엄 모델용 1달러 환영 크레딧, 자신의 API 키나 로컬 모델은 무제한입니다. Professional은 월 10달러, Teams는 사용자당 월 30달러(연간 결제 시 9달러, 27달러)입니다. CodeGPT는 CodeGPT LLC의 VS Code·JetBrains 확장 프로그램입니다.
+- CodeGPT LLC(미국 플로리다 마이애미), 이전 보도는 Judini Inc., 2022년 12월경 설립
+- VS Code Marketplace 257만 건 이상 설치, 3.24.91 버전은 2026년 12월 12일 자
+- 무료 요금제, Professional 월 10달러, Teams 사용자당 월 30달러(연간 9·27달러)
+- 15개 이상 제공업체의 자체 API 키와 Ollama·LM Studio 로컬 모델 지원
+- 같은 이름의 무관한 도구가 있으므로 설치 전 게시자를 확인하세요
+- CodeGPT는 CodeGPT LLC(이전 보도의 Judini Inc.)가 제공하는 VS Code 및 JetBrains용 독점 AI 코딩 확장 프로그램으로, 채팅·자동완성·에이전트 기능과 무료 요금제, 월 10달러(연간 9달러)부터의 유료 요금제가 있으며 동명 도구와는 별개입니다.
+- CodeGPT는 VS Code나 JetBrains IDE에 AI 채팅, 코드 완성, 여러 파일을 바꾸는 "에이전트"를 더합니다. OpenAI나 Anthropic 등의 자체 API 키 또는 로컬 모델을 사용합니다. 무료 요금제는 내장 모델에 하루 한도가 있습니다. 게시자 "Code GPT"(ID DanielSanMedium.dscodegpt)를 설치하고 동명 도구와 혼동하지 마십시오.
+- CodeGPT([codegpt.co](https://www.codegpt.co))는 CodeGPT LLC 제품이며, 이전 보도는 Daniel Ávila, Alvaro Chávez, Gustavo Espíndola가 세운 Judini Inc.를 언급합니다
+- VS Code Marketplace 257만 건 이상 설치, 338명 평가 3.4/5
+- 무료 요금제; [codegpt.co/pricing](https://www.codegpt.co/pricing) 기준 Professional 월 10달러, Teams 사용자당 월 30달러, 연간 9·27달러
+- 15개 이상 제공업체의 자체 API 키와 Ollama·LM Studio 로컬 모델
+- 독점 소프트웨어: VS Code 패키지의 라이선스는 "Proprietary"
+- VS Code 최신 버전: 3.24.91, 2026년 12월 12일
+- 이 리뷰는 codegpt.co의 사이트, 요금 페이지, 약관, 문서와 두 마켓플레이스 등록 정보, 설립 관련 보도를 바탕으로 합니다. PromptQuorum은 CodeGPT를 테스트하지 않았습니다.
+- **CodeGPT는 CodeGPT LLC의 VS Code 및 JetBrains IDE용 AI 코딩 확장 프로그램**으로, VS Code Marketplace에서 257만 회 이상 설치되었습니다. 15개가 넘는 제공업체의 자체 API 키 또는 로컬 모델로 작동합니다.
+- 제품 유형: VS Code와 JetBrains용 IDE 확장 프로그램이며 회사는 Visual Studio도 안내합니다
+- 회사: 약관에 따르면 CodeGPT LLC(플로리다 마이애미), 이전 보도는 Judini Inc.
+- 설립: 2022년 12월경 Daniel Ávila, Alvaro Chávez, Gustavo Espíndola
+- 초기 성과: 보도에 따르면 1년이 안 되어 180개국 100만 다운로드 돌파, 100만 달러 시드 투자, Techstars 참여
+- 현재 버전: VS Code용 3.24.91, 2026년 12월 12일
+- 보도된 100만 달러 시드 투자 이상의 자금 조달은 1차 출처로 확인되지 않았습니다.
+- 이 리뷰의 대상은 게시자 "Code GPT", ID `DanielSanMedium.dscodegpt`의 "CodeGPT: AI Coding Agents & Chat"입니다
+- JetBrains Marketplace의 해당 회사 플러그인은 공급자 CodeGPT(codegpt.co)의 ["CodeGPT: Chat & AI Agents"](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)입니다
+- 무관한 프로젝트로는 명령줄 도구 [appleboy/CodeGPT](https://github.com/appleboy/CodeGPT)와 이전에 CodeGPT로 배포된 JetBrains 플러그인 [ProxyAI](https://github.com/carlrobertoh/ProxyAI)가 있습니다
+- 평가를 비교하기 전에 출처가 codegpt.co 제품을 말하는지 확인하세요
+- **CodeGPT는 편집기에 채팅, 자동완성, AI 에이전트를 추가하며, 15개가 넘는 제공업체의 자체 API 키나 로컬 모델을 사용합니다.**
+- 문서상 세 가지 모드: Chat(질문), Search(읽기 전용 프로젝트 탐색), Agent(파일 생성·수정·삭제 및 터미널 명령 실행)
+- 자동완성: 인라인 제안; 문서는 Codestral, Qwen2.5-Coder 같은 로컬 Ollama 모델을 안내합니다
+- "Smart Diff": 적용 전에 변경 제안을 검토
+- 회사가 언급하는 모델 계열: GPT, Claude, Gemini, Grok, Llama, Mistral, Cohere Command
+- Ollama와 LM Studio를 통한 로컬 모델
+- MCP(Model Context Protocol): 외부 도구는 `mcp.json` 파일에서 설정
+- 모델 목록은 자주 바뀝니다. 특정 모델에 의존하기 전에 [codegpt.co](https://www.codegpt.co)에서 확인하세요.
+- VS Code와 JetBrains IDE, Visual Studio. 문서는 확장 프로그램에 VS Code 1.96+와 Node.js 20+를 요구합니다.
+- "Economy" 모델 하루 10회, 1달러 프리미엄 크레딧, 자체 API 키와 로컬 모델은 무제한.
+- 월 10달러, 연간 결제 시 월 9달러(연 108달러): Economy 모델과 자동완성 무제한, 프리미엄 모델.
+- 사용자당 월 30달러, 연간 27달러(사용자당 연 324달러): 공유 크레딧, 통합 청구, 관리 화면.
+- 코딩 확장 외 자동화 서비스 "AI-First Services"는 맞춤 견적.
+- 독점. VS Code 패키지는 "Proprietary" 라이선스를 명시하며 권리는 CodeGPT LLC에 있습니다.
+- 가격은 [codegpt.co/pricing](https://www.codegpt.co/pricing) 기준이며 2026년 12월 13일에 확인했습니다. 자체 API 키를 쓰면 모델 제공업체 요금이 별도로 청구됩니다.
+- **CodeGPT는 VS Code와 JetBrains 마켓플레이스에서 무료로 설치합니다. 같은 이름의 도구가 있으니 게시자를 확인하세요.**
+- [plugins.jetbrains.com/plugin/35652](https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents)
+- VS Code Marketplace에서 게시자가 "Code GPT", ID가 `DanielSanMedium.dscodegpt`인지 확인하세요.
+- 독립형 AI 편집기로 옮기지 않고 VS Code나 JetBrains를 계속 쓰고 싶은 경우
+- 여러 제공업체나 로컬 모델 중에서 고르고 싶은 경우
+- 무료 일일 한도로 충분하거나 Professional을 결제할 경우
+- Teams의 공유 크레딧과 통합 청구가 필요한 소규모 팀
+- 감사 가능한 오픈소스 도우미가 필요한 경우 — CodeGPT는 독점 소프트웨어입니다
+- 인터넷 없이 써야 하는 경우 — 문서상 로컬 모델을 써도 연결이 필요합니다
+- 도입 전에 제3자의 독립 검증 결과가 필요한 경우
+- 독립형 AI 편집기를 원하는 경우: Cursor나 Windsurf/Devin Desktop을 검토하세요(PearAI는 2025년 5월 이후 업데이트 없음)
+- **감사 가능한 오픈소스나 인터넷 없는 사용이 필요하다면 CodeGPT는 맞지 않습니다.**
+- 완전한 오프라인이 아닙니다: 로컬 모델은 되지만 문서상 CodeGPT 사용에는 인터넷이 필요합니다
+- 무료 요금제의 내장 모델은 하루 10회로 제한됩니다
+- PromptQuorum은 CodeGPT를 테스트하지 않았고 Copilot, Cursor 등과 비교하지도 않았습니다
+- 독립형 편집기가 아니라 VS Code, JetBrains, Visual Studio 안에서 실행됩니다
+- 다른 프로젝트도 "CodeGPT"라는 이름을 씁니다. 설치 전에 VS Code ID가 `DanielSanMedium.dscodegpt`인지 확인하세요.
+- 실수 2: CodeGPT가 오픈소스라고 가정하기
+- VS Code 패키지는 독점 라이선스를 명시합니다. 연결된 GitHub 저장소는 문서용입니다.
+- CodeGPT의 모델 목록은 바뀝니다. 오래된 리뷰나 목록 사이트 대신 codegpt.co의 최신 목록을 확인하세요.
+- **CodeGPT의 대표적인 대안으로는 GitHub Copilot, Cursor, Continue.dev, Cline, Windsurf/Devin Desktop 등이 있습니다.**
+- Microsoft/GitHub의 AI 자동완성·채팅 확장
+- 오픈소스 자동완성/채팅 확장; 2026년 6월 Cursor가 회사를 인수해 개발 중단
+- Cognition AI가 인수해 2026년 6월 이름을 바꾼 AI 편집기
+- CodeGPT([codegpt.co](https://www.codegpt.co))는 CodeGPT LLC의 VS Code·JetBrains용 AI 코딩 확장 프로그램으로 채팅, 자동완성, 에이전트를 제공합니다.
+- 일부 무료입니다. "Economy" 모델 하루 10회, 1달러 프리미엄 크레딧, 자체 API 키나 로컬 모델은 무제한입니다. Professional은 월 10달러, Teams는 사용자당 월 30달러(연간 9·27달러)입니다.
+- 아닙니다. VS Code 패키지는 "Proprietary" 라이선스를 명시하며 권리는 CodeGPT LLC에 있습니다.
+- 왜 온라인에 여러 "CodeGPT"가 보입니까?
+- 명령줄 도구와 현재 ProxyAI로 불리는 JetBrains 플러그인 등 무관한 프로젝트가 같은 이름을 써 왔습니다. 이 리뷰는 codegpt.co의 확장(ID `DanielSanMedium.dscodegpt`)만 다룹니다.
+- 보도에 따르면 Daniel Ávila, Alvaro Chávez, Gustavo Espíndola가 2022년 12월경 Judini Inc.를 설립했습니다. 현재 약관은 CodeGPT LLC를 명시합니다.
+- VS Code Marketplace에는 257만 건 이상의 설치와 338건 평가 3.4/5가 표시됩니다. 설치 수는 활성 사용자 수가 아닙니다.
+- 네, Ollama와 LM Studio를 통해 지원합니다. 다만 문서상 확장 프로그램 사용에는 인터넷 연결이 필요합니다.
+- 네. 문서에 `mcp.json`에 MCP 서버를 추가하는 방법이 있습니다. PromptQuorum은 이 기능을 테스트하지 않았습니다.
+- CodeGPT와 GitHub Copilot은 어떻게 다릅니까?
+- Copilot은 GitHub의 클라우드 서비스입니다. CodeGPT는 15개 이상 제공업체의 자체 키나 로컬 모델을 쓸 수 있습니다. PromptQuorum은 결과 품질을 비교하지 않았습니다.
+- PromptQuorum은 CodeGPT의 주장을 독립적으로 검증했습니까?
+- 아닙니다. PromptQuorum은 CodeGPT를 테스트하지 않았습니다. 사이트, 문서, 약관, 마켓 등록 정보, 보도를 바탕으로 합니다.
+- CodeGPT는 완전히 오프라인으로 작동합니까?
+- 문서에 따르면 아닙니다. 모델은 Ollama나 LM Studio로 로컬 실행할 수 있지만 시스템 요구 사항에 인터넷 연결이 있습니다.
+- 비공개 코드에 CodeGPT를 써도 안전합니까?
+- 정책을 자체 기준과 비교하세요. [개인정보처리방침](https://www.codegpt.co/privacy_policy)은 프롬프트 수, 주고받은 토큰 수 등 사용 지표를 수집한다고 밝힙니다. 개발사는 로컬 모델 사용 시 데이터가 기기에 남는다고 하나 PromptQuorum은 검증하지 않았습니다.
+- CodeGPT와 Cursor의 차이는 무엇입니까?
+- CodeGPT는 VS Code, JetBrains, Visual Studio에 더하는 확장이고 Cursor는 별도의 편집기입니다. 기존 편집기를 유지하려면 CodeGPT, 전용 AI 편집기를 원하면 Cursor입니다.
+- 기능, 제공업체, 지원 편집기를 안내하는 CodeGPT 사이트.
+- Free, Professional, Teams 및 서비스 요금.
+- https://www.codegpt.co/terms_and_conditions
+- https://www.codegpt.co/privacy_policy
+- https://docs.codegpt.co/docs/tutorial-basics/CodeGPT_System_Requirements
+- https://plugins.jetbrains.com/plugin/35652-codegpt-chat--ai-agents
+- JetBrains Marketplace의 CodeGPT
+- 회사의 JetBrains 플러그인 등록 페이지.
+- https://www.df.cl/df-mas/punto-de-partida/acelerados-por-techstars-y-con-una-inversion-de-us-1-millon-como-code
+- Diario Financiero: Code GPT
+- 설립, 다운로드, 시드 투자, Techstars에 관한 스페인어 보도.

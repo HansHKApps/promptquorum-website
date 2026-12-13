@@ -14,7 +14,7 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win', 'linux'],
   worksWith: ['Ollama', 'LM Studio'],
   engine: 'external',
-  license: 'MIT',
+  license: 'Proprietary', // VS Code package manifest + license file declare "Proprietary", checked 2026-12-13
   price: 'freemium',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // official site (codegpt.co) states no minimum RAM/hardware for its VS Code/JetBrains/Visual Studio plugins; floor depends on the model backend configured, verified 2026-09-13
   stars: null,
@@ -36,5 +36,7 @@ export const app: ToolRecord = {
   reviewSlug: 'codegpt-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, ollama: true, mcp: true, vscode: true, jetbrains: true, agentMode: true },
+  lastUpstreamUpdate: '2026-12-12', // VS Code Marketplace release 3.24.91, read 2026-12-13
+  lastUpstreamUpdateSource: 'https://marketplace.visualstudio.com/items?itemName=DanielSanMedium.dscodegpt',
   lastVerifiedDate: null, // TODO: not derivable from source article
 }

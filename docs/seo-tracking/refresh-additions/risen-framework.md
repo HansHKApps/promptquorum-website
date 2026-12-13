@@ -1,0 +1,376 @@
+
+## 2026-12-13 (vs origin/main)
+- **RISEN is a 5-step iterative refinement framework: Refine improves the draft, Inspect lists every change with justification, Summarize explains the new version, Evaluate scores it against criteria (1-5 scale), and Next Steps recommends 3 focused improvements for the next cycle. Use RISEN when you a
+- RISEN revision cycle: Refine, Inspect, Summarize, Evaluate, Next Steps. Improve a draft in steps with a change log, plus a copy-ready prompt template.
+- The Inspect step asks the model to list each change it made and justify it. This gives you a written change log; compare it with both versions, because a model can miss or misreport an edit.
+- Typical workflow: plan a few RISEN cycles (2-4 is a practical starting point). Each cycle produces 3 outputs: improved content, change log (Inspect), and action plan (Next Steps).
+- The pattern is plain text, so you can try it with GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro, or a local LLM via Ollama or LM Studio. Smaller local models may follow it better with one step per prompt.
+- The Inspect step asks the model to list each change and justify it. The resulting change log shows what the model says it changed and why.
+- Typical workflow: a few RISEN cycles (start with 2-4). Each cycle produces improved content, a change log, and recommendations for the next iteration.
+- RISEN is plain text, so it runs on GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro, Ollama, or LM Studio. For smaller local models, try one step per prompt.
+- PromptQuorum\'s built-in RISEN framework uses other fields (Role, Instructions, Steps, End goal, Narrowing). Run the cycle from this page as your own prompt.
+- **The RISEN Framework is an iterative prompt pattern designed for refining existing drafts, analyses, and plans through multiple improvement cycles.** Instead of treating each prompt as a one-off task, you guide a model like GPT-6.2 Sol, Claude Sonnet 5.5, or Gemini 3.1 Pro through a structured, rep
+- **The letters RISEN are used for more than one framework.** Many guides, and PromptQuorum\'s [RISEN framework page](/frameworks/risen), expand it as Role, Instructions, Steps, End goal, Narrowing: a structure for writing a new task prompt. This article describes a revision cycle for a draft you alre
+- Clear visibility into what changed between versions — the Inspect step asks the model to document them.
+- A written change log for knowledge management: keep it with both versions so a person can check each revision.
+- Higher: reasoning is added to the output
+- Higher: several extra sections per cycle
+- Not built in: run the same prompt on several models
+- **Copy-ready template:** "You are [role]. Refine the draft below for [goal] at [length]. Inspect: list the changes you made and why. Summarize: describe the new version in two or three sentences. Evaluate: score [criteria] from 1 to 5 with one sentence each. Next steps: suggest three focused edits. 
+- Why the Inspect Step Matters
+- Inspect asks the model to document what it changed and why, so a reviewer has a list to check against the two versions. The list is the model\'s own report and can be incomplete, so it does not replace a diff or a formal review record.
+- Different models can revise the same draft differently, for example in length, tone or which problems they catch. Running RISEN on one model shows you only one reading.
+- Run the same RISEN prompt on GPT-6.2 Sol, Claude Sonnet 5.5, and Gemini 3.1 Pro, for example through PromptQuorum, and compare which revisions fit your goals.
+- **PromptQuorum is a multi-model AI dispatch tool with a built-in framework named RISEN, but it is the other expansion: Role, Instructions, Steps, End goal, Narrowing.** Its fields do not match the revision cycle on this page. You can still use PromptQuorum for that cycle:
+- Paste the Refine-Inspect-Summarize-Evaluate-Next steps prompt and your draft as a free-text prompt.
+- Send it to several AI services, such as ChatGPT, Claude and Gemini, and compare how each one revises the draft.
+- Save the five steps as your own custom framework and reuse it for recurring reviews.
+- Export a custom framework as JSON to share it with teammates.
+- A practical starting point is 2-4 cycles. Stop when the Evaluate scores stop improving and Next Steps suggestions become minor formatting tweaks.
+- Yes. RISEN is plain text, so you can use it with local LLMs via Ollama or LM Studio. If a small model skips steps, send each step as a separate prompt.
+- The Inspect step forces the model to list every specific change it made during Refine, creating an audit trail. You can see exactly what changed between versions and judge whether each change improved the output. Without Inspect, revisions are a black box. The list is the model\'s own report, so che
+- Yes. Send the same RISEN prompt to GPT-6.2 Sol, Claude Sonnet 5.5, and Gemini 3.1 Pro, for example through PromptQuorum. Compare the revisions, self-scores and next-step suggestions, and treat the self-scores as opinions, not measurements.
+- Yes. Each cycle writes several sections (revised content, change log, summary, evaluation, recommendations), so it uses more output tokens than a single-pass prompt. How many more depends on draft length and model. For quick edits, a single-step prompt is enough.
+- Is it safe to use RISEN with confidential documents?
+- That depends on where the model runs, not on RISEN. A cloud service receives the draft you send, so check its data terms and your own rules, such as GDPR, before pasting personal or confidential text. A local LLM processes the prompt on your own machine. This is not legal advice.
+- Does RISEN work for team reviews?
+- It can. One person runs Refine, a reviewer checks the Inspect list against both versions, and the owner of the document decides which Next Steps to apply. The model\'s self-evaluation does not replace the reviewer.
+- Does RISEN always mean Refine, Inspect, Summarize, Evaluate, Next Steps?
+- No. Many guides use RISEN for Role, Instructions, Steps, End goal, Narrowing, a structure for writing a new prompt. This article uses the revision cycle Refine, Inspect, Summarize, Evaluate, Next Steps.
+- What is the difference between RISEN and the RISE framework?
+- RISE is usually expanded as Role, Input, Steps, Expectation (some sources say Execution) and structures a new request. RISEN as described here starts from an existing draft and revises it in cycles.
+- Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques." [arXiv:2406.06608](https://arxiv.org/abs/2406.06608). Its abstract describes a taxonomy of 58 LLM prompting techniques.
+- OpenAI Prompt Engineering Guide. [developers.openai.com/api/docs/guides/prompt-engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — Official prompting best practices including iterative refinement strategies.
+- Anthropic Prompt Engineering Documentation. [platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — Claude-specific guidance on multi-step prompt workflows.
+- Madaan et al., 2023. "Self-Refine: Iterative Refinement with Self-Feedback." [arXiv:2303.17651](https://arxiv.org/abs/2303.17651). Research on letting a model critique and revise its own output; it does not test RISEN.
+- CoT: Higher: reasoning is added to the output. Single-Pass: 1×. RISEN: Higher: several extra sections per cycle.
+- RISEN: Not built in: run the same prompt on several models.
+- **RISEN ist eine 5-stufige iterative Verbesserungsschleife: Refine verbessert den Entwurf, Inspect listet jede Änderung mit Begründung auf, Summarize erklärt die neue Version, Evaluate bewertet sie gegen Kriterien (1–5 Skala), und Next Steps empfiehlt 3 fokussierte Verbesserungen für den nächsten Zy
+- Der Inspect-Schritt fordert das Modell auf, jede Änderung aufzulisten und zu begründen. So entsteht ein schriftliches Änderungsprotokoll; vergleichen Sie es mit beiden Versionen, denn ein Modell kann Änderungen auslassen oder falsch wiedergeben.
+- Typischer Ablauf: Planen Sie einige RISEN-Zyklen ein (2–4 sind ein praktikabler Startwert). Jeder Zyklus liefert drei Ausgaben: verbesserten Inhalt, Änderungsprotokoll (Inspect) und Aktionsplan (Next Steps).
+- Das Muster ist reiner Text und lässt sich mit GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro oder einem lokalen LLM über Ollama oder LM Studio ausprobieren. Kleinere lokale Modelle folgen ihm eventuell besser mit einem Schritt pro Prompt.
+- Der Inspect-Schritt fordert das Modell auf, jede Änderung aufzulisten und zu begründen. Das Protokoll zeigt, was das Modell nach eigenen Angaben geändert hat und warum.
+- Typischer Ablauf: einige RISEN-Zyklen (beginnen Sie mit 2–4). Jeder Zyklus erzeugt verbesserten Inhalt, ein Änderungsprotokoll und Empfehlungen für die nächste Iteration.
+- RISEN ist reiner Text und läuft mit GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro, Ollama oder LM Studio. Bei kleineren lokalen Modellen lohnt ein Schritt pro Prompt.
+- Das integrierte RISEN-Framework in PromptQuorum hat andere Felder (Role, Instructions, Steps, End goal, Narrowing). Den Zyklus dieser Seite nutzen Sie als eigenen Prompt.
+- **Das RISEN-Framework ist ein iteratives Prompt-Muster, das für die Verfeinerung bestehender Entwürfe, Analysen und Pläne durch mehrere Verbesserungszyklen entwickelt wurde.** Anstatt jeden Prompt als Einmalaufgabe zu behandeln, führen Sie ein Modell wie GPT-6.2 Sol, Claude Sonnet 5.5 oder Gemini 3.
+- **Die Buchstaben RISEN stehen für mehr als ein Framework.** Viele Anleitungen und die [RISEN-Framework-Seite](/de/frameworks/risen) von PromptQuorum lösen sie als Role, Instructions, Steps, End goal, Narrowing auf: eine Struktur für einen neuen Aufgaben-Prompt. Dieser Artikel beschreibt einen Überar
+- Klare Sichtbarkeit darüber, was sich zwischen Versionen geändert hat — der Inspect-Schritt fordert das Modell auf, sie zu dokumentieren.
+- Ein schriftliches Änderungsprotokoll für das Wissensmanagement: Bewahren Sie es mit beiden Versionen auf, damit ein Mensch jede Überarbeitung prüfen kann.
+- Höher: die Überlegung kommt zur Ausgabe hinzu
+- Höher: mehrere Zusatzabschnitte pro Zyklus
+- Nicht enthalten: Prompt an mehrere Modelle senden
+- **Vorlage zum Kopieren:** „Du bist [Rolle]. Überarbeite (Refine) den folgenden Entwurf für [Ziel] mit [Länge]. Inspect: Liste deine Änderungen mit Begründung auf. Summarize: Beschreibe die neue Version in zwei bis drei Sätzen. Evaluate: Bewerte [Kriterien] von 1 bis 5 mit je einem Satz. Next steps: 
+- Warum der Inspect-Schritt wichtig ist
+- Inspect fordert das Modell auf zu dokumentieren, was es geändert hat und warum, sodass Prüfende eine Liste zum Abgleich beider Versionen haben. Die Liste ist eine Selbstauskunft des Modells und kann unvollständig sein; sie ersetzt weder einen Textvergleich noch ein formales Prüfprotokoll.
+- Verschiedene Modelle können denselben Entwurf unterschiedlich überarbeiten, etwa bei Länge, Ton oder den erkannten Problemen. Ein einzelnes Modell zeigt Ihnen nur eine Lesart.
+- Führen Sie denselben RISEN-Prompt mit GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.1 Pro aus, zum Beispiel über PromptQuorum, und vergleichen Sie, welche Überarbeitungen zu Ihren Zielen passen.
+- **PromptQuorum ist ein Multi-Modell-Dispatch-Tool mit einem integrierten Framework namens RISEN, allerdings in der anderen Auflösung: Role, Instructions, Steps, End goal, Narrowing.** Dessen Felder entsprechen nicht dem Überarbeitungszyklus dieser Seite. Den Zyklus können Sie trotzdem in PromptQuoru
+- In PromptQuorum können Sie:
+- Den Refine-Inspect-Summarize-Evaluate-Next-steps-Prompt samt Entwurf als freien Text eingeben.
+- Ihn an mehrere KI-Dienste wie ChatGPT, Claude und Gemini senden und vergleichen, wie jeder den Entwurf überarbeitet.
+- Die fünf Schritte als eigenes Framework speichern und für wiederkehrende Reviews nutzen.
+- Ein eigenes Framework als JSON exportieren und mit dem Team teilen.
+- Ein praktikabler Startwert sind 2–4 Zyklen. Hören Sie auf, wenn die Evaluate-Werte nicht mehr steigen und die Next-Steps-Vorschläge nur noch kleine Formatierungen betreffen.
+- Ja. RISEN ist reiner Text und funktioniert mit lokalen LLMs über Ollama oder LM Studio. Überspringt ein kleines Modell Schritte, senden Sie jeden Schritt als eigenen Prompt.
+- Der Inspect-Schritt zwingt das Modell, jede spezifische Änderung, die es im Refine-Schritt vorgenommen hat, aufzulisten und zu rechtfertigen. Dies erzeugt einen Audit-Trail — Sie können genau sehen, was sich zwischen Versionen geändert hat und warum jede Änderung vorgenommen wurde. Die Liste ist ein
+- Ja. Senden Sie denselben RISEN-Prompt an GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.1 Pro, zum Beispiel über PromptQuorum. Vergleichen Sie Überarbeitungen, Selbstbewertungen und Vorschläge; die Selbstbewertungen sind Einschätzungen, keine Messungen.
+- Ja. Jeder Zyklus schreibt mehrere Abschnitte (überarbeiteter Inhalt, Änderungsprotokoll, Zusammenfassung, Bewertung, Empfehlungen) und verbraucht daher mehr Output-Tokens als ein einmaliger Prompt. Wie viel mehr, hängt von Entwurfslänge und Modell ab. Für schnelle Änderungen reicht ein einfacher Pro
+- Ja, sobald Ihr Entwurf personenbezogene Daten enthält. Entscheidend ist, wo das Modell läuft, nicht das Framework. Ein Cloud-Dienst erhält den gesendeten Text, prüfen Sie daher Datenschutzbedingungen, Auftragsverarbeitung und Ihre internen Vorgaben. Ein lokales LLM verarbeitet den Prompt auf Ihrem e
+- Es kann passen, wenn Dokumente in mehreren Runden geprüft werden. Eine Person führt Refine aus, eine zweite gleicht die Inspect-Liste mit beiden Versionen ab, und die verantwortliche Person entscheidet über die Next Steps. Die Selbstbewertung des Modells ersetzt keine fachliche Prüfung.
+- Steht RISEN immer für Refine, Inspect, Summarize, Evaluate, Next Steps?
+- Nein. Viele Anleitungen verwenden RISEN für Role, Instructions, Steps, End goal, Narrowing, eine Struktur für neue Prompts. Dieser Artikel verwendet den Überarbeitungszyklus Refine, Inspect, Summarize, Evaluate, Next Steps.
+- Was ist der Unterschied zwischen RISEN und dem RISE-Framework?
+- RISE wird meist als Role, Input, Steps, Expectation aufgelöst (manche Quellen sagen Execution) und strukturiert eine neue Anfrage. RISEN, wie hier beschrieben, geht von einem vorhandenen Entwurf aus und überarbeitet ihn in Zyklen.
+- Schulhoff et al., 2024. „The Prompt Report: A Systematic Survey of Prompt Engineering Techniques". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608). Die Zusammenfassung beschreibt eine Taxonomie von 58 LLM-Prompting-Techniken.
+- OpenAI Prompt Engineering Guide. [developers.openai.com/api/docs/guides/prompt-engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — Offizielle Prompting-Best-Practices einschließlich iterativer Verbesserungsstrategien.
+- Anthropic Prompt Engineering Documentation. [platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — Claude-spezifische Anleitung zu Multi-Schritt-Prompt-Arbeitsabläufen.
+- Madaan et al., 2023. „Self-Refine: Iterative Refinement with Self-Feedback". [arXiv:2303.17651](https://arxiv.org/abs/2303.17651). Forschung dazu, wie ein Modell die eigene Ausgabe kritisiert und überarbeitet; RISEN wird darin nicht getestet.
+- CoT: Höher: die Überlegung kommt zur Ausgabe hinzu. Single-Pass: 1×. RISEN: Höher: mehrere Zusatzabschnitte pro Zyklus.
+- RISEN: Nicht enthalten: Prompt an mehrere Modelle senden.
+- **RISEN es un bucle iterativo de 5 pasos: Refinar mejora el borrador, Inspeccionar lista cada cambio con justificación, Resumir explica la nueva versión, Evaluar la puntúa según criterios (escala 1-5), y Próximos Pasos recomienda 3 mejoras enfocadas para el siguiente ciclo. Usa RISEN cuando ya tiene
+- El paso Inspeccionar pide al modelo que liste y justifique cada cambio. Así obtienes un registro de cambios por escrito; compáralo con ambas versiones, porque el modelo puede omitir o describir mal una edición.
+- Flujo habitual: planifica varios ciclos RISEN (2-4 es un punto de partida práctico). Cada ciclo produce 3 resultados: contenido mejorado, registro de cambios (Inspeccionar) y plan de acción (Próximos Pasos).
+- El patrón es texto plano: puedes probarlo con GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro o un LLM local con Ollama o LM Studio. Los modelos locales pequeños pueden seguirlo mejor con un paso por prompt.
+- El paso Inspeccionar pide al modelo que liste y justifique cada cambio. El registro muestra lo que el modelo dice haber cambiado y por qué.
+- Flujo habitual: varios ciclos RISEN (empieza con 2-4). Cada ciclo produce contenido mejorado, un registro de cambios y recomendaciones para la siguiente iteración.
+- RISEN es texto plano y funciona con GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro, Ollama o LM Studio. Con modelos locales pequeños, prueba un paso por prompt.
+- El framework RISEN integrado en PromptQuorum usa otros campos (Role, Instructions, Steps, End goal, Narrowing). El ciclo de esta página se usa como prompt propio.
+- **El Framework RISEN es un patrón de prompt iterativo diseñado para refinar borradores, análisis y planes existentes a través de múltiples ciclos de mejora.** En lugar de tratar cada prompt como una tarea única, guías a un modelo como GPT-6.2 Sol, Claude Sonnet 5.5 o Gemini 3.1 Pro a través de un bu
+- **Las letras RISEN se usan para más de un framework.** Muchas guías, y la [página del framework RISEN](/es/frameworks/risen) de PromptQuorum, las desarrollan como Role, Instructions, Steps, End goal, Narrowing: una estructura para escribir un prompt de tarea nuevo. Este artículo describe un ciclo de
+- Visibilidad clara de lo que cambió entre versiones — el paso Inspeccionar pide al modelo que los documente.
+- Un registro de cambios escrito para gestionar el conocimiento: guárdalo con ambas versiones para que una persona pueda comprobar cada revisión.
+- Mayor: se añade el razonamiento a la salida
+- Mayor: varias secciones extra por ciclo
+- No incluida: envía el prompt a varios modelos
+- **Plantilla para copiar:** "Eres [rol]. Refina el borrador siguiente para [objetivo] con [extensión]. Inspecciona: lista tus cambios y el motivo. Resume: describe la nueva versión en dos o tres frases. Evalúa: puntúa [criterios] de 1 a 5 con una frase cada uno. Próximos pasos: propón tres cambios co
+- Por qué importa el paso Inspeccionar
+- Inspeccionar pide al modelo que documente qué cambió y por qué, de modo que quien revisa tiene una lista para cotejar las dos versiones. La lista es el informe del propio modelo y puede estar incompleta; no sustituye a una comparación de textos ni a un registro formal de revisión.
+- Distintos modelos pueden revisar el mismo borrador de forma diferente, por ejemplo en extensión, tono o problemas detectados. Un solo modelo solo te muestra una lectura.
+- Ejecuta el mismo prompt RISEN en GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.1 Pro, por ejemplo con PromptQuorum, y compara qué revisiones encajan con tus objetivos.
+- **PromptQuorum es una herramienta de envío multimodelo con un framework integrado llamado RISEN, pero con el otro desarrollo: Role, Instructions, Steps, End goal, Narrowing.** Sus campos no coinciden con el ciclo de revisión de esta página. Aun así puedes usar PromptQuorum para ese ciclo:
+- Pegar el prompt Refinar-Inspeccionar-Resumir-Evaluar-Próximos Pasos y tu borrador como texto libre.
+- Enviarlo a varios servicios de IA, como ChatGPT, Claude y Gemini, y comparar cómo revisa cada uno el borrador.
+- Guardar los cinco pasos como framework propio y reutilizarlo en revisiones recurrentes.
+- Exportar un framework propio como JSON para compartirlo con tu equipo.
+- Un punto de partida práctico son 2-4 ciclos. Detente cuando las puntuaciones de Evaluar dejen de mejorar y los Próximos Pasos sean retoques de formato.
+- Sí. RISEN es texto plano y funciona con LLM locales mediante Ollama o LM Studio. Si un modelo pequeño se salta pasos, envía cada paso como un prompt aparte.
+- El paso Inspeccionar obliga al modelo a listar cada cambio específico que hizo durante Refinar, creando un rastro de auditoría. Puedes ver exactamente qué cambió entre versiones y juzgar si cada cambio mejoró el output. Sin Inspeccionar, las revisiones son una caja negra. La lista es el informe del 
+- Sí. Envía el mismo prompt RISEN a GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.1 Pro, por ejemplo con PromptQuorum. Compara revisiones, autoevaluaciones y sugerencias; las autoevaluaciones son opiniones, no mediciones.
+- Sí. Cada ciclo escribe varias secciones (contenido revisado, registro de cambios, resumen, evaluación, recomendaciones), así que consume más tokens de salida que un prompt de una sola pasada. Cuántos más depende del borrador y del modelo. Para ediciones rápidas basta un prompt simple.
+- ¿Es seguro usar RISEN con documentos confidenciales?
+- Depende de dónde se ejecute el modelo, no de RISEN. Un servicio en la nube recibe el borrador que envías; revisa sus condiciones de datos y tus propias normas, como el RGPD, antes de pegar datos personales o confidenciales. Un LLM local procesa el prompt en tu propio equipo. Esto no es asesoramiento
+- ¿Sirve RISEN para revisiones en equipo?
+- Puede servir. Una persona ejecuta Refinar, otra coteja la lista de Inspeccionar con ambas versiones y el responsable del documento decide qué Próximos Pasos aplicar. La autoevaluación del modelo no sustituye al revisor.
+- ¿RISEN siempre significa Refinar, Inspeccionar, Resumir, Evaluar y Próximos Pasos?
+- No. Muchas guías usan RISEN para Role, Instructions, Steps, End goal, Narrowing, una estructura para escribir un prompt nuevo. Este artículo usa el ciclo de revisión Refine, Inspect, Summarize, Evaluate, Next Steps.
+- ¿Qué diferencia hay entre RISEN y el framework RISE?
+- RISE suele desarrollarse como Role, Input, Steps, Expectation (algunas fuentes dicen Execution) y estructura una petición nueva. RISEN, tal como se describe aquí, parte de un borrador existente y lo revisa en ciclos.
+- Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608). Su resumen describe una taxonomía de 58 técnicas de prompting para LLM.
+- OpenAI Prompt Engineering Guide. [developers.openai.com/api/docs/guides/prompt-engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — Mejores prácticas oficiales de prompting incluyendo estrategias de refinamiento iterativo.
+- Anthropic Prompt Engineering Documentation. [platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — Guía específica de Claude sobre flujos de trabajo de prompts multi-paso.
+- Madaan et al., 2023. "Self-Refine: Iterative Refinement with Self-Feedback". [arXiv:2303.17651](https://arxiv.org/abs/2303.17651). Investigación sobre un modelo que critica y revisa su propia salida; no evalúa RISEN.
+- CoT: Mayor: se añade el razonamiento a la salida. Single-Pass: 1×. RISEN: Mayor: varias secciones extra por ciclo.
+- RISEN: No incluida: envía el prompt a varios modelos.
+- **RISEN هو حلقة تكرارية من 5 خطوات: تُحسِّن Refine المسودة، وتُدرج Inspect كل تغيير مع مبرره، وتُفسِّر Summarize النسخة الجديدة، وتُقيّم Evaluate وفق معايير (مقياس 1-5)، وتُوصي Next Steps بـ3 تحسينات محددة للدورة التالية. استخدم RISEN عندما لديك مسودة وتريد تحسيناً مضبوطاً وقابلاً للتدقيق مع سجل تدق
+- تطلب خطوة Inspect من النموذج سرد كل تغيير وتبريره، فتحصل على سجل تغييرات مكتوب. قارنه بالنسختين، لأن النموذج قد يغفل تعديلاً أو يصفه خطأً.
+- سير العمل المعتاد: خطّط لعدة دورات RISEN (من 2 إلى 4 نقطة بداية عملية). تنتج كل دورة محتوى محسّناً وسجل تغييرات (Inspect) وخطة عمل (Next Steps).
+- النمط نص عادي، فيمكنك تجربته مع GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.1 Pro أو LLM محلي عبر Ollama أو LM Studio. قد تتبعه النماذج المحلية الصغيرة بشكل أفضل بخطوة واحدة لكل برومبت.
+- تطلب خطوة Inspect من النموذج سرد كل تغيير وتبريره. ويعرض السجل ما يقول النموذج إنه غيّره ولماذا.
+- سير العمل المعتاد: عدة دورات RISEN (ابدأ بـ2 إلى 4). تنتج كل دورة محتوى محسّناً وسجل تغييرات وتوصيات للدورة التالية.
+- RISEN نص عادي ويعمل مع GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.1 Pro وOllama وLM Studio. مع النماذج المحلية الصغيرة جرّب خطوة واحدة لكل برومبت.
+- إطار RISEN المدمج في PromptQuorum يستخدم حقولاً أخرى (Role وInstructions وSteps وEnd goal وNarrowing). استخدم دورة هذه الصفحة كبرومبت خاص بك.
+- **إطار RISEN هو نمط برومبت تكراري مصمم لتحسين المسودات والتحليلات والخطط القائمة من خلال دورات تحسين متعددة.** بدلاً من التعامل مع كل برومبت كمهمة لمرة واحدة، توجّه نموذجاً مثل GPT-6.2 Sol أو Claude Sonnet 5.5 أو Gemini 3.1 Pro عبر حلقة تحسين منظمة وقابلة للتكرار. هذا يجعل سير عملك يشبه التحرير المس
+- **تُستخدم الأحرف RISEN لأكثر من إطار.** كثير من الأدلة، وكذلك [صفحة إطار RISEN](/ar/frameworks/risen) في PromptQuorum، تفكّها إلى Role وInstructions وSteps وEnd goal وNarrowing، وهي بنية لكتابة برومبت مهمة جديدة. أما هذا المقال فيصف دورة مراجعة لمسودة موجودة لديك. تحقق من المعنى الذي يقصده المصدر قب
+- رؤية واضحة لما تغير بين النسخ — تطلب خطوة Inspect من النموذج توثيقها.
+- سجل تغييرات مكتوب لإدارة المعرفة: احتفظ به مع النسختين ليتمكن شخص من التحقق من كل مراجعة.
+- أعلى: يُضاف الاستدلال إلى المخرجات
+- أعلى: أقسام إضافية في كل دورة
+- غير مدمجة: أرسل البرومبت إلى عدة نماذج
+- **قالب جاهز للنسخ:** "أنت [الدور]. حسّن المسودة التالية (Refine) لتحقيق [الهدف] بطول [الطول]. Inspect: اذكر تغييراتك وأسبابها. Summarize: صف النسخة الجديدة في جملتين أو ثلاث. Evaluate: قيّم [المعايير] من 1 إلى 5 بجملة لكل منها. Next steps: اقترح ثلاثة تعديلات محددة. المسودة: [الصق النص]"
+- تطلب Inspect من النموذج توثيق ما غيّره وسبب ذلك، فيحصل المراجع على قائمة يقارنها بالنسختين. القائمة تقرير ذاتي من النموذج وقد تكون ناقصة، ولا تغني عن مقارنة النصين أو سجل مراجعة رسمي.
+- قد تراجع النماذج المختلفة المسودة نفسها بطرق مختلفة، مثل الطول أو النبرة أو المشكلات التي تلتقطها. والنموذج الواحد يعطيك قراءة واحدة فقط.
+- شغّل برومبت RISEN نفسه على GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.1 Pro، مثلاً عبر PromptQuorum، وقارن المراجعات التي تناسب أهدافك.
+- **PromptQuorum أداة إرسال متعددة النماذج تتضمن إطاراً مدمجاً باسم RISEN، لكنه بالمعنى الآخر: Role وInstructions وSteps وEnd goal وNarrowing.** حقوله لا تطابق دورة المراجعة في هذه الصفحة، ومع ذلك يمكنك استخدام PromptQuorum لتلك الدورة:
+- لصق برومبت Refine-Inspect-Summarize-Evaluate-Next steps ومسودتك كنص حر.
+- إرساله إلى عدة خدمات ذكاء اصطناعي مثل ChatGPT وClaude وGemini ومقارنة مراجعة كل منها.
+- حفظ الخطوات الخمس كإطار مخصص وإعادة استخدامه في المراجعات المتكررة.
+- تصدير الإطار المخصص بصيغة JSON لمشاركته مع فريقك.
+- نقطة البداية العملية من 2 إلى 4 دورات. توقف عندما تتوقف درجات Evaluate عن التحسن وتصبح اقتراحات Next Steps مجرد تعديلات تنسيق.
+- نعم. RISEN نص عادي ويعمل مع نماذج LLM المحلية عبر Ollama أو LM Studio. إذا تخطى نموذج صغير بعض الخطوات فأرسل كل خطوة في برومبت منفصل.
+- خطوة Inspect تُلزم النموذج بإدراج كل تغيير محدد أجراه أثناء Refine، مُنشئةً سجل تدقيق. يمكنك رؤية ما الذي تغير بالضبط بين النسخ والحكم على ما إذا كان كل تغيير قد حسّن المخرج. بدون Inspect، المراجعات تكون صندوقاً أسود. القائمة تقرير ذاتي من النموذج، لذا قارنها بالنسختين.
+- نعم. أرسل برومبت RISEN نفسه إلى GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.1 Pro، مثلاً عبر PromptQuorum. قارن المراجعات والتقييمات الذاتية والاقتراحات، فالتقييم الذاتي رأي وليس قياساً.
+- نعم. تكتب كل دورة عدة أقسام (المحتوى المنقح وسجل التغييرات والملخص والتقييم والتوصيات)، فتستهلك رموز مخرجات أكثر من برومبت بتمريرة واحدة، ويتوقف الفرق على طول المسودة والنموذج. للتعديلات السريعة يكفي برومبت بسيط.
+- هل استخدام RISEN آمن مع المستندات السرية؟
+- يتوقف ذلك على مكان تشغيل النموذج لا على RISEN. تستقبل الخدمة السحابية المسودة التي ترسلها، فراجع شروط البيانات لديها والقواعد المطبقة عليك، مثل أنظمة حماية البيانات الشخصية، قبل لصق بيانات شخصية أو سرية. أما LLM المحلي فيعالج البرومبت على جهازك. هذا ليس استشارة قانونية.
+- هل يصلح RISEN لمراجعات الفريق؟
+- قد يفيد. ينفذ شخص خطوة Refine، ويقارن مراجع قائمة Inspect بالنسختين، ويقرر صاحب المستند أي Next Steps تُطبَّق. التقييم الذاتي للنموذج لا يحل محل المراجع.
+- ما معنى RISEN؟ وهل يعني دائماً Refine وInspect وSummarize وEvaluate وNext Steps؟
+- لا. تستخدم أدلة كثيرة RISEN للدلالة على Role وInstructions وSteps وEnd goal وNarrowing، وهي بنية لكتابة برومبت جديد. ويستخدم هذا المقال دورة المراجعة Refine وInspect وSummarize وEvaluate وNext Steps.
+- ما الفرق بين RISEN وإطار RISE؟
+- يُفك RISE غالباً إلى Role وInput وSteps وExpectation (وبعض المصادر تقول Execution) وينظم طلباً جديداً. أما RISEN الموصوف هنا فيبدأ من مسودة موجودة ويراجعها على دورات.
+- Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608). يصف ملخصه تصنيفاً يضم 58 تقنية برومبت لنماذج LLM.
+- OpenAI Prompt Engineering Guide. [developers.openai.com/api/docs/guides/prompt-engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — أفضل ممارسات البرومبت الرسمية بما في ذلك استراتيجيات التحسين التكراري.
+- Anthropic Prompt Engineering Documentation. [platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — دليل خاص بـ Claude حول سير عمل البرومبت متعدد الخطوات.
+- Madaan et al., 2023. "Self-Refine: Iterative Refinement with Self-Feedback". [arXiv:2303.17651](https://arxiv.org/abs/2303.17651). بحث حول نموذج ينقد مخرجاته ويراجعها، ولا يختبر RISEN.
+- CoT: أعلى: يُضاف الاستدلال إلى المخرجات. Single-Pass: 1×. RISEN: أعلى: أقسام إضافية في كل دورة.
+- RISEN: غير مدمجة: أرسل البرومبت إلى عدة نماذج.
+- **RISEN é um loop iterativo de 5 etapas: Refinar melhora o rascunho, Inspecionar lista cada mudança com justificativa, Resumir explica a nova versão, Avaliar a pontua com base em critérios (escala 1-5) e Próximos Passos recomenda 3 melhorias focadas para o próximo ciclo. Use o RISEN quando você já t
+- A etapa Inspecionar pede que o modelo liste e justifique cada mudança. Assim você tem um registro de alterações por escrito; compare-o com as duas versões, porque o modelo pode omitir ou descrever mal uma edição.
+- Fluxo comum: planeje alguns ciclos RISEN (2-4 é um ponto de partida prático). Cada ciclo gera 3 resultados: conteúdo melhorado, registro de mudanças (Inspecionar) e plano de ação (Próximos Passos).
+- O padrão é texto puro: você pode testá-lo com GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro ou um LLM local via Ollama ou LM Studio. Modelos locais menores podem segui-lo melhor com uma etapa por prompt.
+- A etapa Inspecionar pede que o modelo liste e justifique cada mudança. O registro mostra o que o modelo diz ter mudado e por quê.
+- Fluxo comum: alguns ciclos RISEN (comece com 2-4). Cada ciclo gera conteúdo melhorado, um registro de mudanças e recomendações para a próxima iteração.
+- O RISEN é texto puro e funciona com GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro, Ollama ou LM Studio. Em modelos locais menores, tente uma etapa por prompt.
+- O framework RISEN integrado ao PromptQuorum usa outros campos (Role, Instructions, Steps, End goal, Narrowing). O ciclo desta página é usado como prompt próprio.
+- **O Framework RISEN é um padrão de prompt iterativo projetado para refinar rascunhos, análises e planos existentes por meio de múltiplos ciclos de melhoria.** Em vez de tratar cada prompt como uma tarefa isolada, você guia um modelo como GPT-6.2 Sol, Claude Sonnet 5.5 ou Gemini 3.1 Pro por um loop d
+- **As letras RISEN são usadas para mais de um framework.** Muitos guias, e a [página do framework RISEN](/pt/frameworks/risen) do PromptQuorum, as expandem como Role, Instructions, Steps, End goal, Narrowing: uma estrutura para escrever um novo prompt de tarefa. Este artigo descreve um ciclo de revis
+- Visibilidade clara do que mudou entre versões — a etapa Inspecionar pede que o modelo as documente.
+- Um registro de mudanças por escrito para a gestão do conhecimento: guarde-o junto das duas versões para que uma pessoa confira cada revisão.
+- Maior: o raciocínio entra na saída
+- Maior: várias seções extras por ciclo
+- Não incluída: envie o prompt a vários modelos
+- **Modelo para copiar:** "Você é [papel]. Refine o rascunho abaixo para [objetivo] com [tamanho]. Inspecione: liste suas mudanças e o motivo. Resuma: descreva a nova versão em duas ou três frases. Avalie: dê nota de 1 a 5 para [critérios], com uma frase cada. Próximos passos: sugira três ajustes espe
+- Por que a etapa Inspecionar importa
+- Inspecionar pede que o modelo documente o que mudou e por quê, para que o revisor tenha uma lista para conferir as duas versões. A lista é um relato do próprio modelo e pode estar incompleta; não substitui uma comparação de textos nem um registro formal de revisão.
+- Modelos diferentes podem revisar o mesmo rascunho de formas diferentes, por exemplo em tamanho, tom ou problemas percebidos. Um único modelo mostra apenas uma leitura.
+- Execute o mesmo prompt RISEN no GPT-6.2 Sol, no Claude Sonnet 5.5 e no Gemini 3.1 Pro, por exemplo pelo PromptQuorum, e compare quais revisões atendem aos seus objetivos.
+- **O PromptQuorum é uma ferramenta de envio multimodelo com um framework integrado chamado RISEN, mas com a outra expansão: Role, Instructions, Steps, End goal, Narrowing.** Os campos dele não correspondem ao ciclo de revisão desta página. Mesmo assim, você pode usar o PromptQuorum para esse ciclo:
+- No PromptQuorum você pode:
+- Colar o prompt Refinar-Inspecionar-Resumir-Avaliar-Próximos Passos e seu rascunho como texto livre.
+- Enviá-lo a vários serviços de IA, como ChatGPT, Claude e Gemini, e comparar como cada um revisa o rascunho.
+- Salvar as cinco etapas como um framework próprio e reutilizá-lo em revisões recorrentes.
+- Exportar um framework próprio em JSON para compartilhar com a equipe.
+- Um ponto de partida prático são 2-4 ciclos. Pare quando as notas de Avaliar não subirem mais e os Próximos Passos forem apenas ajustes de formatação.
+- Sim. O RISEN é texto puro e funciona com LLMs locais via Ollama ou LM Studio. Se um modelo pequeno pular etapas, envie cada etapa como um prompt separado.
+- A etapa Inspecionar obriga o modelo a listar cada mudança específica que fez durante Refinar, criando uma trilha de auditoria. Você pode ver exatamente o que mudou entre versões e julgar se cada mudança melhorou o output. Sem Inspecionar, as revisões são uma caixa preta. A lista é um relato do própr
+- Sim. Envie o mesmo prompt RISEN ao GPT-6.2 Sol, ao Claude Sonnet 5.5 e ao Gemini 3.1 Pro, por exemplo pelo PromptQuorum. Compare revisões, autoavaliações e sugestões; as autoavaliações são opiniões, não medições.
+- Sim. Cada ciclo escreve várias seções (conteúdo revisado, registro de mudanças, resumo, avaliação, recomendações), então gasta mais tokens de saída que um prompt de passagem única. Quanto mais depende do rascunho e do modelo. Para ajustes rápidos, um prompt simples basta.
+- É seguro usar o RISEN com documentos confidenciais?
+- Depende de onde o modelo roda, não do RISEN. Um serviço em nuvem recebe o rascunho enviado; confira os termos de dados dele e suas próprias regras, como a LGPD, antes de colar dados pessoais ou confidenciais. Um LLM local processa o prompt na sua própria máquina. Isto não é aconselhamento jurídico.
+- O RISEN funciona para revisões em equipe?
+- Pode funcionar. Uma pessoa executa o Refinar, outra confere a lista do Inspecionar com as duas versões e o responsável pelo documento decide quais Próximos Passos aplicar. A autoavaliação do modelo não substitui o revisor.
+- RISEN sempre significa Refinar, Inspecionar, Resumir, Avaliar e Próximos Passos?
+- Não. Muitos guias usam RISEN para Role, Instructions, Steps, End goal, Narrowing, uma estrutura para escrever um prompt novo. Este artigo usa o ciclo de revisão Refine, Inspect, Summarize, Evaluate, Next Steps.
+- Qual a diferença entre o RISEN e o framework RISE?
+- RISE costuma ser expandido como Role, Input, Steps, Expectation (algumas fontes dizem Execution) e estrutura um pedido novo. O RISEN descrito aqui parte de um rascunho existente e o revisa em ciclos.
+- Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608). O resumo descreve uma taxonomia de 58 técnicas de prompting para LLMs.
+- OpenAI Prompt Engineering Guide. [developers.openai.com/api/docs/guides/prompt-engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — Melhores práticas oficiais de prompting incluindo estratégias de refinamento iterativo.
+- Anthropic Prompt Engineering Documentation. [platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — Guia específico do Claude sobre fluxos de trabalho de prompts multi-etapa.
+- Madaan et al., 2023. "Self-Refine: Iterative Refinement with Self-Feedback". [arXiv:2303.17651](https://arxiv.org/abs/2303.17651). Pesquisa sobre um modelo que critica e revisa a própria saída; não testa o RISEN.
+- CoT: Maior: o raciocínio entra na saída. Single-Pass: 1×. RISEN: Maior: várias seções extras por ciclo.
+- RISEN: Não incluída: envie o prompt a vários modelos.
+- **RISEN est une boucle itérative en 5 étapes : Refine améliore le brouillon, Inspect liste chaque changement avec justification, Summarize explique la nouvelle version, Evaluate la note selon des critères (échelle 1–5), et Next Steps recommande 3 améliorations ciblées pour le prochain cycle. Utilise
+- L\'étape Inspect demande au modèle de lister et justifier chaque changement. Vous obtenez un journal écrit ; comparez-le aux deux versions, car le modèle peut omettre ou mal décrire une modification.
+- Déroulé type : prévoyez quelques cycles RISEN (2 à 4 est un point de départ pratique). Chaque cycle produit un contenu amélioré, un journal des changements (Inspect) et un plan d\'action (Next Steps).
+- Le modèle est du texte brut : essayez-le avec GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro ou un LLM local via Ollama ou LM Studio. Les petits modèles locaux le suivent parfois mieux avec une étape par prompt.
+- L\'étape Inspect demande au modèle de lister et justifier chaque changement. Le journal montre ce que le modèle dit avoir changé et pourquoi.
+- Déroulé type : quelques cycles RISEN (commencez par 2 à 4). Chaque cycle produit un contenu amélioré, un journal des changements et des recommandations pour la suite.
+- RISEN est du texte brut et fonctionne avec GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro, Ollama ou LM Studio. Avec un petit modèle local, essayez une étape par prompt.
+- Le framework RISEN intégré à PromptQuorum utilise d\'autres champs (Role, Instructions, Steps, End goal, Narrowing). Le cycle de cette page s\'utilise comme prompt personnel.
+- **Le Framework RISEN est un pattern itératif conçu pour affiner les brouillons, analyses et plans via plusieurs cycles d\'amélioration.** Au lieu de traiter chaque prompt comme une tâche unique, vous guidez un modèle comme GPT-6.2 Sol, Claude Sonnet 5.5 ou Gemini 3.1 Pro via une boucle structurée et
+- **Les lettres RISEN désignent plusieurs frameworks.** De nombreux guides, ainsi que la [page du framework RISEN](/fr/frameworks/risen) de PromptQuorum, les développent en Role, Instructions, Steps, End goal, Narrowing : une structure pour rédiger un nouveau prompt de tâche. Cet article décrit un cyc
+- Visibilité nette de ce qui a changé entre versions — l\'étape Inspect demande au modèle de le documenter.
+- Un journal écrit des changements pour la gestion des connaissances : conservez-le avec les deux versions pour qu\'une personne vérifie chaque révision.
+- Plus élevé : le raisonnement s\'ajoute à la sortie
+- Plus élevé : plusieurs sections en plus par cycle
+- Non incluse : envoyez le prompt à plusieurs modèles
+- **Modèle à copier :** « Tu es [rôle]. Affine (Refine) le brouillon ci-dessous pour [objectif], en [longueur]. Inspect : liste tes changements et leur raison. Summarize : décris la nouvelle version en deux ou trois phrases. Evaluate : note [critères] de 1 à 5 avec une phrase chacun. Next steps : prop
+- Pourquoi l\'étape Inspect compte
+- Inspect demande au modèle de documenter ce qu\'il a changé et pourquoi : le relecteur dispose d\'une liste à confronter aux deux versions. Cette liste est le compte rendu du modèle et peut être incomplète ; elle ne remplace ni une comparaison de texte ni un registre de revue formel.
+- Des modèles différents peuvent réviser le même brouillon différemment, par exemple en longueur, en ton ou dans les problèmes repérés. Un seul modèle ne donne qu\'une lecture.
+- Lancez le même prompt RISEN sur GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.1 Pro, par exemple via PromptQuorum, et comparez les révisions qui servent vos objectifs.
+- **PromptQuorum est un outil d\'envoi multi-modèles doté d\'un framework intégré nommé RISEN, mais dans l\'autre sens : Role, Instructions, Steps, End goal, Narrowing.** Ses champs ne correspondent pas au cycle de révision de cette page. Vous pouvez tout de même utiliser PromptQuorum pour ce cycle :
+- Dans PromptQuorum, vous pouvez :
+- Coller le prompt Refine-Inspect-Summarize-Evaluate-Next steps et votre brouillon en texte libre.
+- L\'envoyer à plusieurs services d\'IA, comme ChatGPT, Claude et Gemini, et comparer leurs révisions.
+- Enregistrer les cinq étapes comme framework personnalisé pour les relectures récurrentes.
+- Exporter un framework personnalisé en JSON pour le partager avec l\'équipe.
+- Un point de départ pratique est de 2 à 4 cycles. Arrêtez quand les notes d\'Evaluate ne progressent plus et que les Next Steps ne portent que sur la mise en forme.
+- Oui. RISEN est du texte brut et fonctionne avec des LLM locaux via Ollama ou LM Studio. Si un petit modèle saute des étapes, envoyez chaque étape dans un prompt séparé.
+- Inspect force modèle lister chaque changement spécifique fait pendant Refine, créant audit trail. Vous voyez exactement quoi changé entre versions et pourquoi chaque changement fait. La liste est le compte rendu du modèle : vérifiez-la par rapport aux deux versions.
+- Oui. Envoyez le même prompt RISEN à GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.1 Pro, par exemple via PromptQuorum. Comparez révisions, auto-notes et suggestions ; les auto-notes sont des avis, pas des mesures.
+- Oui. Chaque cycle rédige plusieurs sections (contenu révisé, journal, résumé, évaluation, recommandations) et consomme donc plus de tokens en sortie qu\'un prompt en une passe. L\'écart dépend du brouillon et du modèle. Pour une retouche rapide, un prompt simple suffit.
+- Si je traite des données personnelles sensibles, quelles sont les implications RGPD ?
+- Tout dépend du lieu d\'exécution du modèle, pas de RISEN. Un service cloud reçoit le texte envoyé : vérifiez ses conditions de traitement des données, le cadre RGPD applicable et vos règles internes avant de coller des données personnelles. Un LLM local traite le prompt sur votre machine, ce qui ne 
+- RISEN aide-t-il pour les relectures à plusieurs ?
+- Il peut aider. Une personne lance Refine, une autre confronte la liste Inspect aux deux versions, et le responsable du document choisit les Next Steps à appliquer. L\'auto-évaluation du modèle ne remplace pas le relecteur.
+- RISEN signifie-t-il toujours Refine, Inspect, Summarize, Evaluate, Next Steps ?
+- Non. De nombreux guides emploient RISEN pour Role, Instructions, Steps, End goal, Narrowing, une structure de nouveau prompt. Cet article utilise le cycle de révision Refine, Inspect, Summarize, Evaluate, Next Steps.
+- Quelle différence entre RISEN et le framework RISE ?
+- RISE se développe le plus souvent en Role, Input, Steps, Expectation (certaines sources disent Execution) et structure une nouvelle demande. RISEN tel que décrit ici part d\'un brouillon existant et le révise par cycles.
+- Schulhoff et al., 2024. « The Prompt Report: A Systematic Survey of Prompt Engineering Techniques ». [arXiv:2406.06608](https://arxiv.org/abs/2406.06608). Son résumé décrit une taxonomie de 58 techniques de prompting pour LLM.
+- OpenAI Prompt Engineering Guide. [developers.openai.com/api/docs/guides/prompt-engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — Bonnes pratiques prompting officielles incluant stratégies amélioration itérative.
+- Anthropic Prompt Engineering Documentation. [platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — Guide Claude-spécifique sur workflows prompts multi-étapes.
+- Madaan et al., 2023. « Self-Refine: Iterative Refinement with Self-Feedback ». [arXiv:2303.17651](https://arxiv.org/abs/2303.17651). Recherche sur un modèle qui critique et révise sa propre sortie ; RISEN n\'y est pas testé.
+- CoT: Plus élevé : le raisonnement s\'ajoute à la sortie. Single-Pass: 1×. RISEN: Plus élevé : plusieurs sections en plus par cycle.
+- RISEN: Non incluse : envoyez le prompt à plusieurs modèles.
+- **RISENは5段階の反復ループです：Refineはドラフトを改善し、Inspectは各変更を正当化を含めてリストアップし、Summarizeは新バージョンを説明し、Evaluateは基準に対して評価（1～5スケール）し、Next Stepsは次サイクルの3つの焦点を絞った改善を推奨します。既にドラフトがあり、制御された追跡可能な改善と監査証跡が必要な場合にRISENを使用します。Inspectステップではモデルに変更点を列挙させるため、改訂内容を確認しやすくなります。PromptQuorumにもRISENという名前の組み込みフレームワークがありますが、項目は異なります（Role、Instr
+- Inspectステップでは変更点を一つずつ挙げて理由を書かせます。文章の変更ログが残りますが、モデルが漏らしたり誤って説明したりすることがあるため、前後の版と照合してください。
+- 一般的な進め方：RISENサイクルを数回見込みます（2～4回が実用的な出発点）。各サイクルで改善版、変更ログ（Inspect）、次の行動案（Next Steps）が得られます。
+- テキストだけのパターンなので、GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.1 Pro、OllamaやLM StudioのローカルLLMで試せます。小型のローカルモデルは1ステップ1プロンプトの方が従いやすい場合があります。
+- Inspectステップは変更点と理由を列挙させます。ログに残るのは、モデル自身が「変えた」と報告する内容です。
+- 一般的な進め方：RISENサイクルを数回（まず2～4回）。各サイクルで改善版、変更ログ、次回への提案が得られます。
+- RISENはテキストだけで動くため、GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.1 Pro、Ollama、LM Studioで使えます。小型のローカルモデルには1ステップずつ送ってみてください。
+- PromptQuorumの組み込みRISENは項目が異なります（Role、Instructions、Steps、End goal、Narrowing）。このページのサイクルは自作プロンプトとして使います。
+- **RISENフレームワークは、複数改善サイクルを通じてドラフト、分析、計画を改善する反復パターンです。** 各プロンプトを1回限りの作業ではなく、GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.1 Proなどのモデルを構造化された再現可能ループで導きます。これにより、ワークフローは試行錯誤よりも継続的編集に見えます。
+- **RISENという文字列は複数のフレームワークで使われています。** 多くの解説や、PromptQuorumの[RISENフレームワークのページ](/ja/frameworks/risen)では、Role、Instructions、Steps、End goal、Narrowingと展開し、新しい依頼を書くための構造としています。この記事が扱うのは、手元の下書きを改訂するサイクルです。テンプレートを流用する前に、どちらの意味かを確認してください。
+- バージョン間で何が変わったかの明確な可視性 — Inspectステップでモデルに記録させる
+- 知識管理のための変更ログ：前後の版と一緒に保存し、人が各改訂を確認できるようにします。
+- **コピーして使えるテンプレート：** 「あなたは[役割]です。次の下書きを[目的]に合わせて[分量]で改善してください（Refine）。Inspect：変更点と理由を列挙。Summarize：新しい版を2～3文で説明。Evaluate：[基準]を1～5で採点し、各1文で理由を記述。Next steps：次の修正案を3つ提示。下書き：[ここに貼り付け]」
+- Inspectは、何をなぜ変えたかをモデルに書かせるため、確認者は前後の版と照合する一覧を得られます。ただしこれはモデル自身の報告で抜けがあり得るため、差分比較や正式なレビュー記録の代わりにはなりません。
+- 同じ下書きでも、モデルによって長さ、口調、指摘する問題が変わることがあります。1つのモデルでは一つの読み方しか得られません。
+- 同じRISENプロンプトをGPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.1 Proで実行し（PromptQuorum経由でも可）、目標に合う改訂を比べます。
+- **PromptQuorumはマルチモデル配信ツールで、RISENという組み込みフレームワークがありますが、展開はもう一方のRole、Instructions、Steps、End goal、Narrowingです。** 項目はこのページの改訂サイクルと一致しません。それでもPromptQuorumでサイクルを使えます。
+- Refine-Inspect-Summarize-Evaluate-Next stepsのプロンプトと下書きを自由入力で貼り付ける。
+- ChatGPT、Claude、Geminiなど複数のAIサービスに送り、改訂の違いを比べる。
+- 5ステップを自作フレームワークとして保存し、繰り返しのレビューで使う。
+- 自作フレームワークをJSONで書き出してチームと共有する。
+- 実用的な出発点は2～4サイクルです。Evaluateの点数が伸びなくなり、Next Stepsが体裁の微修正だけになったら終了します。
+- はい。RISENはテキストだけなので、OllamaやLM StudioのローカルLLMでも使えます。小型モデルがステップを飛ばす場合は、1ステップずつ別のプロンプトで送ってください。
+- Inspectはモデルに各変更具体的に記録させ、監査証跡作成。バージョン間で何が変わり、なぜかが見えます。一覧はモデル自身の報告なので、前後の版と照合してください。
+- はい。同じRISENプロンプトをGPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.1 Proに送ります（PromptQuorum経由でも可）。改訂、自己採点、提案を比べてください。自己採点は意見であり測定値ではありません。
+- はい。各サイクルは改訂版、変更ログ、要約、評価、提案と複数のセクションを書くため、1回で済ませるプロンプトより出力トークンが増えます。増え方は下書きの長さとモデルによります。軽い修正なら単純なプロンプトで十分です。
+- センシティブな資料を扱うとき、法規制上の注意はありますか？
+- RISENではなく、モデルがどこで動くかによります。クラウドサービスは送信した文章を受け取るため、個人情報や機密を貼る前にデータ利用条件、個人情報保護法、社内規程を確認してください。ローカルLLMは自分のマシンで処理しますが、それだけで法令対応になるわけではありません。これは法的助言ではありません。
+- 役立つ場合があります。担当者がRefineを実行し、別の人がInspectの一覧を前後の版と照合し、文書の責任者がNext Stepsの採否を決めます。モデルの自己評価はレビュー担当者の代わりになりません。
+- RISENは常にRefine、Inspect、Summarize、Evaluate、Next Stepsの意味ですか？
+- いいえ。多くの解説ではRole、Instructions、Steps、End goal、Narrowing（新しいプロンプトを書く構造）を指します。この記事は改訂サイクルとしてRefine、Inspect、Summarize、Evaluate、Next Stepsを使います。
+- RISEは一般にRole、Input、Steps、Expectation（Executionとする資料もあります）と展開し、新しい依頼を組み立てます。ここで説明するRISENは既存の下書きから始め、サイクルで改訂します。
+- Schulhoff他、2024年。"The Prompt Report: A Systematic Survey of Prompt Engineering Techniques"。[arXiv:2406.06608](https://arxiv.org/abs/2406.06608)。要旨では58種類のLLM向けプロンプト手法の分類を示しています。
+- OpenAI Prompt Engineering Guide. [developers.openai.com/api/docs/guides/prompt-engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — 公式プロンプティング現在慣行、反復改善戦略含め。
+- Anthropic Prompt Engineering Documentation. [platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — Claude特有、複数段階プロンプトワークフロー指針。
+- Madaan他、2023年。"Self-Refine: Iterative Refinement with Self-Feedback"。[arXiv:2303.17651](https://arxiv.org/abs/2303.17651)。モデルが自分の出力を批評して改訂する手法の研究で、RISENは検証していません。
+- CoT: 高め：推論の分だけ出力が増える. Single-Pass: 1×. RISEN: 高め：サイクルごとに複数の追加セクション.
+- RISEN: 機能なし：同じプロンプトを複数モデルに送る.
+- **RISEN是一个5阶段的迭代优化框架：Refine改进草稿，Inspect列举每一个变更及其理由，Summarize解释新版本的作用，Evaluate按标准打分（1-5分），Next Steps推荐下一阶段的3个重点改进。在已经有初稿的时候使用RISEN，通过可跟踪的改进获得受控的、可审计的升级。Inspect步骤要求模型列出所做的修改，便于核对每次修订。PromptQuorum也内置了一个名为RISEN的框架，但字段不同（Role、Instructions、Steps、End goal、Narrowing）。要使用本页的循环，请把它作为自己的提示词粘贴，并发送给GPT-6.2 Sol、C
+- Inspect步骤要求模型逐条列出并说明每处修改，从而得到书面变更记录。模型可能遗漏或描述错误，请对照修改前后的版本核查。
+- 常见做法：预留几轮RISEN循环（2到4轮是实用的起点）。每轮产出改进内容、变更记录（Inspect）和行动建议（Next Steps）。
+- 该模式是纯文本，可在GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.1 Pro或通过Ollama、LM Studio运行的本地LLM上试用。较小的本地模型可能更适合一步一个提示词。
+- Inspect步骤要求模型列出每处修改及理由。记录反映的是模型自己声称改了什么、为什么改。
+- 常见做法：几轮RISEN循环（先从2到4轮开始）。每轮得到改进内容、变更记录和下一轮建议。
+- RISEN是纯文本，可用于GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.1 Pro、Ollama或LM Studio。小型本地模型可尝试分步发送。
+- PromptQuorum内置的RISEN框架使用另一套字段（Role、Instructions、Steps、End goal、Narrowing）。本页的循环需作为自定义提示词使用。
+- **RISEN框架是一个迭代Prompt模式，通过多个改进循环来改进现有的草稿、分析和计划。** 与其把每个Prompt当作一次性任务，不如引导GPT-6.2 Sol、Claude Sonnet 5.5或Gemini 3.1 Pro这样的模型通过一个结构化、可重复的改进循环。这使得您的工作流程更像持续编辑而不是随机试错。
+- **RISEN这几个字母对应不止一个框架。** 许多教程以及PromptQuorum的[RISEN框架页面](/zh/frameworks/risen)将其展开为Role、Instructions、Steps、End goal、Narrowing，用于编写新的任务提示词。本文讲的是针对已有草稿的修订循环。复制某个模板前，请先确认它采用哪种含义。
+- **可追踪性：** Inspect步骤要求模型记录所做的变更，便于查看改了什么、为什么改，也便于文档整理和跨部门协作。
+- **便于定向修改：** 变更记录说明改了什么、为什么改，下一轮可以只针对剩下的问题，而不是泛泛地“再试一次”。
+- **可直接复制的模板：** “你是[角色]。请按[目标]改进下面的草稿，长度[要求]（Refine）。Inspect：列出修改内容及原因。Summarize：用两三句话说明新版本。Evaluate：按[标准]打1到5分，每项一句理由。Next steps：提出三项有针对性的修改建议。草稿：[粘贴内容]”
+- Inspect要求模型记录改了什么以及原因，审阅者可据此对照前后两个版本。该清单是模型的自述，可能不完整，不能替代文本比对或正式的审核记录。
+- Inspect步骤是RISEN中很重要的一环。如果不做Inspect，您就失去了审计记录 — 您无法看到改了什么。
+- 较小的模型可能无法在一个提示词里完成RISEN的全部五步。
+- **PromptQuorum是多模型分发工具，内置名为RISEN的框架，但采用的是另一种展开：Role、Instructions、Steps、End goal、Narrowing。** 它的字段与本页的修订循环不一致。你仍可在PromptQuorum中使用本页的循环：把Refine-Inspect-Summarize-Evaluate-Next steps提示词和草稿作为自由文本输入，并发送给ChatGPT、Claude、Gemini等多个AI服务进行比较。
+- 如需重复使用，可把这五个步骤保存为自定义框架，并导出为JSON分享给团队成员。
+- 实用的起点是2到4个循环。当Evaluate分数不再提高、Next Steps只剩格式上的小改动时即可停止。
+- 可以。RISEN是纯文本，可配合Ollama或LM Studio中的本地LLM使用。如果小模型漏掉步骤，请把每一步单独发送。
+- Inspect强制模型记录每个具体的变更并解释为什么。这创建了一个审计记录 — 您可以看到版本之间改了什么以及为什么。该清单是模型的自述，请对照前后版本核查。
+- 可以。把同一个RISEN提示词发送给GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.1 Pro（也可通过PromptQuorum）。比较修订、自评分和建议；自评分只是模型的意见，不是测量结果。
+- 会。每个循环要写多个部分（修订内容、变更记录、总结、评估、建议），输出Token多于一次性提示词，增加多少取决于草稿长度和模型。小改动用简单提示词即可。
+- 这取决于模型在哪里运行，而不是RISEN本身。云服务会收到你发送的文本，粘贴个人或机密信息前，请核对其数据条款、《个人信息保护法》等适用规定和内部制度。本地LLM在自己的机器上处理提示词，但仅此并不代表已经合规。以上不构成法律建议。
+- 可以有帮助。一人执行Refine，另一人对照前后版本核查Inspect清单，文档负责人决定采纳哪些Next Steps。模型的自我评估不能替代审阅者。
+- RISEN一定指Refine、Inspect、Summarize、Evaluate、Next Steps吗？
+- 不是。许多教程用RISEN指Role、Instructions、Steps、End goal、Narrowing，即编写新提示词的结构。本文使用的是修订循环Refine、Inspect、Summarize、Evaluate、Next Steps。
+- RISE通常展开为Role、Input、Steps、Expectation（也有资料写作Execution），用于组织新的请求。本文的RISEN从已有草稿出发，分轮修订。
+- Schulhoff等，2024。"The Prompt Report: A Systematic Survey of Prompt Engineering Techniques"。[arXiv:2406.06608](https://arxiv.org/abs/2406.06608)。其摘要给出了58种LLM提示技术的分类。
+- Madaan等，2023。"Self-Refine: Iterative Refinement with Self-Feedback"。[arXiv:2303.17651](https://arxiv.org/abs/2303.17651)。研究模型对自身输出进行批评和修订，并未测试RISEN。
+- CoT: 较高：输出中增加推理过程. Single-Pass: 1×. RISEN: 较高：每轮多出若干段落.
+- **RISEN은 5단계 반복 개선 프레임워크입니다. Refine은 초안을 개선하고, Inspect는 정당성을 포함한 모든 변경 사항을 나열하며, Summarize는 새 버전을 설명하고, Evaluate는 기준에 따라 점수(1-5 척도)를 매기며, Next Steps는 다음 사이클을 위한 3가지 집중적인 개선 사항을 권장합니다. 이미 초안이 있고 감사 추적을 통해 통제된 개선을 원할 때 RISEN을 사용하십시오. Inspect 단계는 모델이 변경한 내용을 나열하게 해 수정본을 확인하기 쉽게 합니다. PromptQuorum에도 RISE
+- RISEN 수정 사이클: Refine, Inspect, Summarize, Evaluate, Next Steps. 변경 로그를 남기며 초안을 단계별로 개선하는 방법과 복사용 프롬프트 템플릿.
+- Inspect 단계는 모델이 각 변경 사항을 나열하고 이유를 밝히게 합니다. 서면 변경 로그가 남지만 모델이 누락하거나 잘못 설명할 수 있으므로 전후 버전과 대조하십시오.
+- 일반적인 흐름: RISEN 사이클을 몇 번 계획하십시오(2~4회가 실용적인 출발점). 각 사이클은 개선된 콘텐츠, 변경 로그(Inspect), 행동 계획(Next Steps)을 만듭니다.
+- 이 패턴은 일반 텍스트이므로 GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro 또는 Ollama나 LM Studio의 로컬 LLM에서 시험할 수 있습니다. 작은 로컬 모델은 프롬프트당 한 단계가 더 나을 수 있습니다.
+- Inspect 단계는 모델이 각 변경 사항과 이유를 나열하게 합니다. 로그는 모델이 스스로 바꿨다고 보고한 내용입니다.
+- 일반적인 흐름: RISEN 사이클 몇 번(먼저 2~4회). 각 사이클은 개선된 콘텐츠, 변경 로그, 다음 반복을 위한 권장 사항을 만듭니다.
+- RISEN은 일반 텍스트이므로 GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro, Ollama, LM Studio에서 쓸 수 있습니다. 작은 로컬 모델에는 한 단계씩 보내 보십시오.
+- PromptQuorum의 내장 RISEN 프레임워크는 다른 필드(Role, Instructions, Steps, End goal, Narrowing)를 씁니다. 이 페이지의 사이클은 직접 만든 프롬프트로 사용합니다.
+- **RISEN 프레임워크는 여러 개선 사이클을 통해 기존 초안, 분석 및 계획을 개선하기 위해 설계된 반복적 프롬프트 패턴입니다.** 각 프롬프트를 일회성 작업으로 처리하는 대신, GPT-6.2 Sol, Claude Sonnet 5.5 또는 Gemini 3.1 Pro와 같은 모델을 구조화되고 반복 가능한 개선 루프를 통해 안내합니다. 이를 통해 워크플로가 무작위 시행착오보다는 지속적인 편집처럼 됩니다.
+- **RISEN이라는 글자는 둘 이상의 프레임워크에 쓰입니다.** 많은 안내서와 PromptQuorum의 [RISEN 프레임워크 페이지](/ko/frameworks/risen)는 이를 Role, Instructions, Steps, End goal, Narrowing으로 풀이하며, 새 작업 프롬프트를 작성하는 구조로 봅니다. 이 글은 이미 있는 초안을 다듬는 수정 사이클을 설명합니다. 템플릿을 복사하기 전에 출처가 어떤 의미를 쓰는지 확인하십시오.
+- 버전 간에 무엇이 변경되었는지에 대한 명확한 가시성 — Inspect 단계가 모델에게 이를 기록하게 합니다.
+- 지식 관리를 위한 서면 변경 로그: 전후 버전과 함께 보관해 사람이 각 수정을 확인할 수 있게 하십시오.
+- 기본 기능 아님: 여러 모델에 같은 프롬프트 전송
+- **복사해서 쓰는 템플릿:** "당신은 [역할]입니다. 아래 초안을 [목표]에 맞게 [분량]으로 개선하십시오(Refine). Inspect: 변경 사항과 이유를 나열하십시오. Summarize: 새 버전을 두세 문장으로 설명하십시오. Evaluate: [기준]을 1~5점으로 평가하고 각각 한 문장으로 근거를 쓰십시오. Next steps: 구체적인 수정 세 가지를 제안하십시오. 초안: [붙여 넣기]"
+- Inspect는 모델이 무엇을 왜 바꿨는지 기록하게 하므로 검토자는 두 버전과 대조할 목록을 얻습니다. 이 목록은 모델의 자체 보고라 불완전할 수 있으며, 텍스트 비교나 공식 검토 기록을 대신하지 않습니다.
+- 모델에 따라 같은 초안도 길이, 어조, 찾아내는 문제가 다를 수 있습니다. 한 모델만 쓰면 한 가지 해석만 보게 됩니다.
+- 같은 RISEN 프롬프트를 GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro에서 실행하고(PromptQuorum 사용 가능) 목표에 맞는 수정본을 비교하십시오.
+- **PromptQuorum은 여러 모델에 프롬프트를 보내는 도구로, RISEN이라는 내장 프레임워크가 있지만 다른 풀이인 Role, Instructions, Steps, End goal, Narrowing을 씁니다.** 해당 필드는 이 페이지의 수정 사이클과 일치하지 않습니다. 그래도 PromptQuorum에서 이 사이클을 사용할 수 있습니다:
+- Refine-Inspect-Summarize-Evaluate-Next steps 프롬프트와 초안을 자유 텍스트로 붙여 넣기.
+- ChatGPT, Claude, Gemini 같은 여러 AI 서비스에 보내 수정 방식 비교하기.
+- 다섯 단계를 사용자 지정 프레임워크로 저장해 반복 검토에 다시 쓰기.
+- 사용자 지정 프레임워크를 JSON으로 내보내 팀과 공유하기.
+- 실용적인 출발점은 2~4사이클입니다. Evaluate 점수가 더 오르지 않고 Next Steps 제안이 사소한 형식 수정만 남으면 멈추십시오.
+- 예. RISEN은 일반 텍스트이므로 Ollama나 LM Studio의 로컬 LLM에서도 쓸 수 있습니다. 작은 모델이 단계를 건너뛰면 각 단계를 별도 프롬프트로 보내십시오.
+- 예. 같은 RISEN 프롬프트를 GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro에 보내십시오(PromptQuorum 사용 가능). 수정본, 자체 점수, 제안을 비교하되 자체 점수는 측정값이 아닌 의견으로 보십시오.
+- 예. 각 사이클은 수정본, 변경 로그, 요약, 평가, 권장 사항 등 여러 섹션을 작성하므로 한 번에 끝내는 프롬프트보다 출력 토큰이 더 듭니다. 차이는 초안 길이와 모델에 따라 다릅니다. 빠른 수정에는 간단한 프롬프트면 충분합니다.
+- 기밀 문서에 RISEN을 사용해도 안전합니까?
+- RISEN이 아니라 모델이 어디에서 실행되는지에 달려 있습니다. 클라우드 서비스는 보낸 초안을 받으므로 개인정보나 기밀을 붙여 넣기 전에 데이터 처리 조건과 개인정보 보호법, 사내 규정을 확인하십시오. 로컬 LLM은 프롬프트를 자신의 컴퓨터에서 처리합니다. 이는 법률 자문이 아닙니다.
+- 도움이 될 수 있습니다. 한 사람이 Refine을 실행하고, 다른 사람이 Inspect 목록을 두 버전과 대조하며, 문서 책임자가 적용할 Next Steps를 정합니다. 모델의 자체 평가는 검토자를 대신하지 않습니다.
+- RISEN은 항상 Refine, Inspect, Summarize, Evaluate, Next Steps를 뜻합니까?
+- 아닙니다. 많은 안내서는 RISEN을 새 프롬프트 작성 구조인 Role, Instructions, Steps, End goal, Narrowing으로 씁니다. 이 글은 Refine, Inspect, Summarize, Evaluate, Next Steps 수정 사이클을 사용합니다.
+- RISEN과 RISE 프레임워크는 어떻게 다릅니까?
+- RISE는 보통 Role, Input, Steps, Expectation(일부 자료는 Execution)으로 풀이하며 새 요청을 구성합니다. 여기서 설명하는 RISEN은 기존 초안에서 출발해 사이클로 수정합니다.
+- Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques". [arXiv:2406.06608](https://arxiv.org/abs/2406.06608). 초록은 58가지 LLM 프롬프팅 기법의 분류를 제시합니다.
+- OpenAI Prompt Engineering Guide. [developers.openai.com/api/docs/guides/prompt-engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) — 반복 개선 전략을 포함한 공식 프롬프트 모범 사례.
+- Anthropic Prompt Engineering Documentation. [platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — 다단계 프롬프트 워크플로에 대한 Claude 전용 지침.
+- Madaan et al., 2023. "Self-Refine: Iterative Refinement with Self-Feedback". [arXiv:2303.17651](https://arxiv.org/abs/2303.17651). 모델이 자신의 출력을 비평하고 수정하는 방법에 관한 연구이며 RISEN을 시험하지는 않습니다.
+- CoT: 더 높음: 추론이 출력에 추가됨. Single-Pass: 1×. RISEN: 더 높음: 사이클마다 추가 섹션 여러 개.
+- RISEN: 기본 기능 아님: 여러 모델에 같은 프롬프트 전송.

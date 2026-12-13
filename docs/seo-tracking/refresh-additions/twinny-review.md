@@ -1,0 +1,1111 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- Developers choosing a local LLM coding extension for VS Code, including former Twinny users checking its current status
+- Twinny Review: Local AI Code Completion for VS Code
+- Twinny Review 2026: Local AI Coding in VS Code
+- Twinny is a free, open-source (MIT) VS Code extension for code completion, chat, inline edits and code review on local LLMs. It was created by Richard Macarthy. Version 4 replaced the earlier archive notice with active releases. This review covers features, Ollama setup, pricing, privacy and alterna
+- Twinny is a free MIT-licensed VS Code extension for local AI code completion and chat. Version 4 is actively released: setup, pricing and alternatives.
+- **Twinny is a free, MIT-licensed VS Code extension for code completion and chat on local LLMs, and it is actively developed again.** The latest version, 4.3.28, was released on 2 December 2026 on the VS Code Marketplace and Open VSX. The extension is free for individuals; paid licences apply only to
+- Is Twinny still maintained, and is it worth installing?
+- Yes, Twinny is maintained. The 4.x rewrite arrived on 7 September 2026, and version 4.3.28 followed on 2 December 2026. An earlier archive notice on twinny.dev is gone. Twinny fits developers who work in VS Code and want completion and chat from a model server they control.
+- Free, MIT-licensed extension for VS Code 1.93 or newer
+- Latest version 4.3.28, released on 2 December 2026
+- Runs on Ollama, LM Studio, llama.cpp or any OpenAI-compatible server
+- Code completion, chat, inline edit, code review and an experimental agent mode
+- No account and no telemetry, according to the project
+- How to Set Up Twinny With Ollama
+- TL;DR: Twinny at a Glance
+- Twinny is a free, MIT-licensed VS Code extension for code completion, chat, inline edits and code review on a model server you choose, and its 4.x line is actively released.
+- Twinny adds suggestions and a chat panel to VS Code. The language model can run on your own computer through a tool such as Ollama, so your code does not have to go to a cloud provider.
+- Source code: [github.com/twinnydotdev/twinny](https://github.com/twinnydotdev/twinny), MIT license
+- Created by Richard Macarthy (GitHub: rjmacarthy); the repository dates from August 2023
+- Latest version 4.3.28, released on 2 December 2026
+- Local servers: Ollama, LM Studio, llama.cpp and other OpenAI-compatible servers
+- Hosted APIs such as OpenAI, Anthropic and Mistral are optional
+- Optional team gateway: free for up to 5 developers, paid beyond that
+- This review is based on the Twinny repository, changelog, documentation, store listings and the pricing and privacy pages on twinny.dev. PromptQuorum has not tested Twinny 4.
+- **Twinny is an open-source coding assistant that runs inside Visual Studio Code and sends prompts to a model server you choose.** That server can be on your computer, on another of your devices, on a shared team gateway or at a hosted API.
+- Product type: a VS Code extension, plus an optional gateway called twinny-server for teams
+- Creator: Richard Macarthy; the README says one person has written and maintained it since 2023
+- License: MIT, according to the LICENSE file in the repository
+- Cost: the extension is free for individuals
+- GitHub interest: ${starsFor('en')('twinny')} stars
+- Twinny works in VS Code and in builds that use Open VSX, such as VSCodium. The project does not document a JetBrains plugin.
+- **Twinny covers inline completion, chat, inline edits, code review and commit messages, with an experimental agent mode on top.**
+- Code completion: fill-in-the-middle suggestions as ghost text while you type
+- Inline edit: press Ctrl+I, describe a change and accept or reject it hunk by hunk
+- Chat: attach files, symbols, problems, the git diff or terminal output with @ mentions
+- Workspace index: keyword and vector search over your project, used in chat with @workspace
+- Code review: uncommitted changes, a branch or a GitHub pull request
+- Agent mode (experimental): the model reads and edits files and runs commands
+- Also: commit messages, terminal commands from a description and editable prompt templates
+- Agent mode is off by default. The documentation says it needs a capable coder model, such as qwen3-coder:30b, with a context of 8k tokens or more.
+- How to Set Up Twinny With Ollama
+- **Install Ollama, pull one chat model and one completion model, then install Twinny: it looks for a local model server on first run.**
+- Install [Ollama](https://ollama.com) and run `ollama pull qwen2.5-coder:7b-instruct` for chat and edits
+- Run `ollama pull qwen2.5-coder:1.5b-base` for code completion, which needs a fill-in-the-middle model
+- Optional: `ollama pull nomic-embed-text` for the workspace index
+- Install Twinny from the Marketplace or Open VSX and open its sidebar
+- Check in the Providers tab that autocomplete uses the base model, not the instruct model
+- Slow suggestions? Lower `twinny.numPredictFim` (default 512) or use a smaller completion model. `twinny.debounceWait` (default 300 ms) sets the pause before a request. See the [code completion docs](https://docs.twinny.dev/features/code-completion/).
+- Is Twinny Archived? Version 4 Replaced the Old Notice
+- **No. Twinny is not archived: the GitHub repository is open and the extension received its 4.x rewrite in September 2026.**
+- twinny.dev earlier showed a notice calling the project archived and pointing to another project, Mia
+- That notice is no longer on the site, which now presents Twinny 4
+- The last 3.x release on GitHub, v3.23.0, is dated 15 April 2025
+- Version 4.0.0 is dated 7 September 2026 and describes itself as a rewrite
+- Version 4.3.28 is dated 2 December 2026, according to the changelog and both extension stores
+- Guides and listings written before the 4.x releases may still call Twinny archived or unmaintained. Check the [changelog](https://github.com/twinnydotdev/twinny/blob/main/CHANGELOG.md) for the current state.
+- VS Code 1.93 or newer on Windows, macOS or Linux
+- $15 per extra seat per month, billed yearly
+- 4.3.28, released on 2 December 2026
+- Prices are list prices in US dollars on [twinny.dev](https://twinny.dev/#pricing) on 13 December 2026. A licence adds team policy, recording and plugins to the gateway; the extension itself does not require one.
+- **Twinny is available free from the VS Code Marketplace and Open VSX, and its source code is on GitHub.**
+- [marketplace.visualstudio.com](https://marketplace.visualstudio.com/items?itemName=rjmacarthy.twinny)
+- [open-vsx.org](https://open-vsx.org/extension/rjmacarthy/twinny)
+- [docs.twinny.dev](https://docs.twinny.dev)
+- From the command line: `code --install-extension rjmacarthy.twinny`.
+- Twinny suits developers who want to stay in VS Code and decide where the model runs.
+- Want completion and chat from a local model through Ollama, LM Studio or llama.cpp
+- Prefer an open-source extension with no account
+- Want to share one model server across a small team
+- Are moving from Continue, whose repository is no longer maintained
+- Work mainly in JetBrains IDEs
+- Want a managed service with no model server to set up
+- Need a mature autonomous agent: Twinny labels its agent mode experimental
+- Cannot run a model locally and do not want to use a hosted API
+- **Twinny is a weak choice if you want a ready-made cloud assistant or an editor other than VS Code.**
+- No bundled model: you set up a model server or an API key yourself
+- No documented JetBrains plugin
+- Small local models tend to call tools badly in agent mode, according to the documentation
+- Completion speed and quality depend on your hardware and model
+- One main maintainer, so plan for that dependency in a long-term team setup
+- Common Mistakes When Evaluating Twinny
+- Most mistakes come from outdated status information or from the wrong model choice.
+- Mistake 1: Relying on old "archived" reports
+- Version 4.x releases started on 7 September 2026. Check the changelog date before you dismiss the project.
+- Mistake 2: Using an instruct model for completion
+- Autocomplete needs a fill-in-the-middle model, usually a base or code variant. Instruct models tend to chat instead of completing.
+- Mistake 3: Assuming local means automatic
+- If you add a hosted provider, prompts and attached code go to that vendor. Check which provider each job uses.
+- Mistake 4: Expecting agent mode from a small model
+- The documentation recommends a capable coder model with at least 8k tokens of context for agent mode.
+- **The closest alternatives are Cline, Continue, Tabby and GitHub Copilot, and two of the open-source ones are no longer maintained.**
+- Autonomous coding agent for VS Code and JetBrains, actively released
+- Completion and chat extension; repository no longer maintained
+- Self-hosted coding assistant; GitHub repository now archived
+- Commercial completion and chat service from GitHub
+- Twinny centres on completion and chat, Cline on multi-step agent work. This is not a PromptQuorum ranking; check each project before you choose.
+- Yes. Version 4.3.28 was released on 2 December 2026, and the repository is open on GitHub.
+- No. An earlier archive notice on twinny.dev has been removed, and the 4.x rewrite has been released since 7 September 2026.
+- The VS Code extension is free and MIT-licensed. The team gateway is free for up to 5 developers; a Personal licence costs $29 once and extra team seats $15 per month, billed yearly.
+- The project states that the extension has no account and no telemetry and sends prompts only to the server you configure. A hosted API, if you add one, receives those prompts.
+- Which local models work with Twinny?
+- The quick start uses qwen2.5-coder:7b-instruct for chat and qwen2.5-coder:1.5b-base for completion through Ollama. Other models your server runs can be selected.
+- Which model servers does Twinny support?
+- Ollama, LM Studio, llama.cpp, QVAC, Oobabooga, LiteLLM, Open WebUI and other OpenAI-compatible servers, plus several hosted APIs.
+- How do I give Twinny access to my repository?
+- Open the project folder in VS Code. Attach files with @ in chat, build the workspace index and use @workspace, or switch on agent mode, which needs an open folder.
+- Twinny vs Continue: which should I use?
+- Twinny is still released, while the Continue repository says it is no longer actively maintained and is read-only. For a new setup, that favors Twinny.
+- The project documents a VS Code extension and Open VSX builds, not a JetBrains plugin.
+- Does Twinny have an agent mode?
+- Yes, marked experimental and off by default. It can read, search and edit files and run commands in the workspace.
+- Richard Macarthy (GitHub: rjmacarthy). The repository was created in August 2023.
+- What are the alternatives to Twinny?
+- Cline for agent work in VS Code or JetBrains, or GitHub Copilot as a commercial service. Tabby and Continue are no longer actively developed on GitHub.
+- Has PromptQuorum tested Twinny 4?
+- PromptQuorum has not tested Twinny 4. This review relies on the repository, documentation, store listings and twinny.dev.
+- Source code, README, MIT license and changelog.
+- Features and list prices.
+- Setup, models, settings and agent mode.
+- https://www.twinny.dev/privacy
+- What the extension and gateway store and send.
+- Current version and release date.
+- https://github.com/continuedev/continue
+- States that it is no longer actively maintained.
+- https://github.com/TabbyML/tabby
+- Shown as archived on GitHub.
+- [Cline Review](/power-local-llm/cline-review): an open-source autonomous coding agent with local model support.
+- [Tabby Review](/power-local-llm/tabby-review): what the self-hosted assistant offered and how it was set up.
+- [Continue.dev Review](/power-local-llm/continue-dev-review): background on the Continue extension.
+- [Local AI Software Directory](/directory): the catalog of local AI tools on PromptQuorum.
+- Entwickler, die eine VS-Code-Erweiterung für lokale LLMs suchen, darunter frühere Twinny-Nutzer, die den aktuellen Stand prüfen
+- Twinny Review: Lokale KI-Code-Vervollständigung für VS Code
+- Twinny Review 2026: Lokale KI in VS Code
+- Twinny ist eine kostenlose, quelloffene (MIT) VS-Code-Erweiterung für Code-Vervollständigung, Chat, Inline-Bearbeitung und Code-Review mit lokalen LLMs. Entwickelt wurde sie von Richard Macarthy. Version 4 hat den früheren Archivierungshinweis durch aktive Veröffentlichungen abgelöst. Diese Review b
+- Twinny ist eine kostenlose VS-Code-Erweiterung (MIT) für lokale KI-Code-Vervollständigung und Chat. Version 4 wird aktiv gepflegt: Setup, Preise, Alternativen.
+- **Twinny ist eine kostenlose, MIT-lizenzierte VS-Code-Erweiterung für Code-Vervollständigung und Chat mit lokalen LLMs und wird wieder aktiv entwickelt.** Die aktuelle Version 4.3.28 erschien am 2. Dezember 2026 im VS Code Marketplace und bei Open VSX. Für Einzelpersonen ist die Erweiterung kostenlo
+- Wird Twinny noch gepflegt, und lohnt sich die Installation?
+- Ja, Twinny wird gepflegt. Die Neufassung 4.x erschien am 7. September 2026, Version 4.3.28 folgte am 2. Dezember 2026. Ein früherer Archivierungshinweis auf twinny.dev ist verschwunden. Twinny passt zu Entwicklern, die in VS Code arbeiten und Vervollständigung und Chat von einem selbst kontrollierte
+- Kostenlose, MIT-lizenzierte Erweiterung für VS Code 1.93 oder neuer
+- Aktuelle Version 4.3.28, erschienen am 2. Dezember 2026
+- Funktioniert mit Ollama, LM Studio, llama.cpp und OpenAI-kompatiblen Servern
+- Vervollständigung, Chat, Inline-Bearbeitung, Code-Review und ein experimenteller Agentenmodus
+- Laut Projekt ohne Konto und ohne Telemetrie
+- Twinny mit Ollama einrichten
+- Plattform, Preise und Lizenz
+- Für wen ist Twinny geeignet?
+- Wofür Twinny nicht geeignet ist
+- Zusammenfassung: Twinny im Überblick
+- Twinny ist eine kostenlose, MIT-lizenzierte VS-Code-Erweiterung für Vervollständigung, Chat, Inline-Bearbeitung und Code-Review mit einem Modellserver Ihrer Wahl, und die 4.x-Reihe wird aktiv veröffentlicht.
+- Twinny ergänzt VS Code um Code-Vorschläge und ein Chat-Fenster. Das Sprachmodell kann über ein Werkzeug wie Ollama auf Ihrem eigenen Rechner laufen, sodass Ihr Code nicht an einen Cloud-Anbieter gehen muss.
+- Quellcode: [github.com/twinnydotdev/twinny](https://github.com/twinnydotdev/twinny), MIT-Lizenz
+- Entwickelt von Richard Macarthy (GitHub: rjmacarthy); das Repository stammt vom August 2023
+- Aktuelle Version 4.3.28, erschienen am 2. Dezember 2026
+- Lokale Server: Ollama, LM Studio, llama.cpp und andere OpenAI-kompatible Server
+- Gehostete APIs wie OpenAI, Anthropic und Mistral sind optional
+- Optionales Team-Gateway: bis 5 Entwickler kostenlos, darüber kostenpflichtig
+- Diese Review stützt sich auf Repository, Changelog, Dokumentation, Store-Einträge sowie die Preis- und Datenschutzseiten von twinny.dev. PromptQuorum hat Twinny 4 nicht getestet.
+- **Twinny ist ein quelloffener Coding-Assistent, der in Visual Studio Code läuft und Prompts an einen Modellserver Ihrer Wahl sendet.** Dieser Server kann auf Ihrem Rechner, auf einem anderen Ihrer Geräte, auf einem gemeinsamen Team-Gateway oder bei einer gehosteten API liegen.
+- Produkttyp: eine VS-Code-Erweiterung plus optionales Gateway namens twinny-server für Teams
+- Entwickler: Richard Macarthy; laut README seit 2023 von einer Person geschrieben und gepflegt
+- Lizenz: MIT, laut LICENSE-Datei im Repository
+- Kosten: Die Erweiterung ist für Einzelpersonen kostenlos
+- Interesse auf GitHub: ${starsFor('de')('twinny')} Stars
+- Twinny läuft in VS Code und in Varianten, die Open VSX nutzen, etwa VSCodium. Ein JetBrains-Plugin ist nicht dokumentiert.
+- **Twinny bietet Inline-Vervollständigung, Chat, Inline-Bearbeitung, Code-Review und Commit-Nachrichten, dazu einen experimentellen Agentenmodus.**
+- Vervollständigung: Fill-in-the-Middle-Vorschläge als Ghost-Text beim Tippen
+- Inline-Bearbeitung: Ctrl+I drücken, Änderung beschreiben und Abschnitt für Abschnitt annehmen oder verwerfen
+- Chat: Dateien, Symbole, Probleme, Git-Diff oder Terminalausgabe per @ anhängen
+- Workspace-Index: Stichwort- und Vektorsuche im Projekt, im Chat mit @workspace
+- Code-Review: Arbeitsverzeichnis, Branch oder GitHub-Pull-Request
+- Agentenmodus (experimentell): Das Modell liest und bearbeitet Dateien und führt Befehle aus
+- Außerdem: Commit-Nachrichten, Terminalbefehle aus einer Beschreibung und anpassbare Prompt-Vorlagen
+- Der Agentenmodus ist standardmäßig aus. Laut Dokumentation braucht er ein leistungsfähiges Code-Modell wie qwen3-coder:30b mit mindestens 8k Token Kontext.
+- Twinny mit Ollama einrichten
+- **Installieren Sie Ollama, laden Sie je ein Chat- und ein Vervollständigungsmodell und installieren Sie Twinny: Beim ersten Start sucht es nach einem lokalen Modellserver.**
+- [Ollama](https://ollama.com) installieren und `ollama pull qwen2.5-coder:7b-instruct` für Chat und Bearbeitung ausführen
+- `ollama pull qwen2.5-coder:1.5b-base` für die Vervollständigung laden, die ein Fill-in-the-Middle-Modell braucht
+- Optional: `ollama pull nomic-embed-text` für den Workspace-Index
+- Twinny aus dem Marketplace oder Open VSX installieren und die Seitenleiste öffnen
+- Im Tab Providers prüfen, dass die Vervollständigung das Base-Modell nutzt, nicht das Instruct-Modell
+- Vorschläge zu langsam? Senken Sie `twinny.numPredictFim` (Standard 512) oder nehmen Sie ein kleineres Modell. `twinny.debounceWait` (Standard 300 ms) legt die Pause vor einer Anfrage fest. Siehe die [Dokumentation zur Vervollständigung](https://docs.twinny.dev/features/code-completion/).
+- Ist Twinny archiviert? Version 4 hat den alten Hinweis abgelöst
+- **Nein. Twinny ist nicht archiviert: Das GitHub-Repository ist offen, und die Erweiterung wurde im September 2026 mit Version 4.x neu geschrieben.**
+- twinny.dev zeigte früher einen Hinweis, der das Projekt als archiviert bezeichnete und auf ein anderes Projekt, Mia, verwies
+- Der Hinweis steht nicht mehr auf der Website, die jetzt Twinny 4 vorstellt
+- Die letzte 3.x-Version auf GitHub, v3.23.0, ist auf den 15. April 2025 datiert
+- Version 4.0.0 ist auf den 7. September 2026 datiert und bezeichnet sich als Neufassung
+- Version 4.3.28 ist laut Changelog und beiden Erweiterungs-Stores auf den 2. Dezember 2026 datiert
+- Anleitungen und Verzeichnisse aus der Zeit vor 4.x bezeichnen Twinny möglicherweise noch als archiviert oder ungepflegt. Den aktuellen Stand zeigt das [Changelog](https://github.com/twinnydotdev/twinny/blob/main/CHANGELOG.md).
+- Plattform, Preise und Lizenz
+- VS Code 1.93 oder neuer unter Windows, macOS oder Linux
+- 29 $ einmalig, für eine Person
+- 15 $ je Zusatzplatz und Monat, jährlich abgerechnet
+- 4.3.28, erschienen am 2. Dezember 2026
+- Die Preise sind Listenpreise in US-Dollar auf [twinny.dev](https://twinny.dev/#pricing) am 13. Dezember 2026. Eine Lizenz ergänzt das Gateway um Team-Richtlinien, Aufzeichnung und Plugins; die Erweiterung selbst braucht keine.
+- **Twinny gibt es kostenlos im VS Code Marketplace und bei Open VSX; der Quellcode liegt auf GitHub.**
+- [marketplace.visualstudio.com](https://marketplace.visualstudio.com/items?itemName=rjmacarthy.twinny)
+- [open-vsx.org](https://open-vsx.org/extension/rjmacarthy/twinny)
+- [docs.twinny.dev](https://docs.twinny.dev)
+- Per Kommandozeile: `code --install-extension rjmacarthy.twinny`.
+- Für wen ist Twinny geeignet?
+- Twinny passt zu Entwicklern, die in VS Code bleiben und selbst entscheiden möchten, wo das Modell läuft.
+- Vervollständigung und Chat von einem lokalen Modell über Ollama, LM Studio oder llama.cpp möchten
+- eine quelloffene Erweiterung ohne Konto bevorzugen
+- einen Modellserver in einem kleinen Team teilen möchten
+- von Continue wechseln, dessen Repository nicht mehr gepflegt wird
+- hauptsächlich in JetBrains-IDEs arbeiten
+- einen verwalteten Dienst ohne eigenen Modellserver wollen
+- einen ausgereiften autonomen Agenten brauchen: Twinny nennt seinen Agentenmodus experimentell
+- kein Modell lokal betreiben können und keine gehostete API nutzen wollen
+- Wofür Twinny nicht geeignet ist
+- **Twinny ist eine schwache Wahl, wenn Sie einen fertigen Cloud-Assistenten oder einen anderen Editor als VS Code wollen.**
+- Kein mitgeliefertes Modell: Modellserver oder API-Schlüssel richten Sie selbst ein
+- Kein dokumentiertes JetBrains-Plugin
+- Kleine lokale Modelle rufen Werkzeuge im Agentenmodus laut Dokumentation oft schlecht auf
+- Tempo und Qualität der Vervollständigung hängen von Hardware und Modell ab
+- Ein Hauptmaintainer: Diese Abhängigkeit sollten Teams bei langfristiger Planung berücksichtigen
+- Häufige Fehler bei der Bewertung von Twinny
+- Die meisten Fehler entstehen durch veraltete Statusangaben oder die falsche Modellwahl.
+- Fehler 1: Auf alte „Archiviert"-Meldungen vertrauen
+- Die 4.x-Versionen erscheinen seit dem 7. September 2026. Prüfen Sie das Datum im Changelog, bevor Sie das Projekt verwerfen.
+- Fehler 2: Ein Instruct-Modell zur Vervollständigung nutzen
+- Autocomplete braucht ein Fill-in-the-Middle-Modell, meist eine Base- oder Code-Variante. Instruct-Modelle antworten eher, statt zu vervollständigen.
+- Fehler 3: Lokal für automatisch halten
+- Wenn Sie einen gehosteten Anbieter hinzufügen, gehen Prompts und angehängter Code an diesen Anbieter. Prüfen Sie, welcher Anbieter welche Aufgabe übernimmt.
+- Fehler 4: Agentenmodus von einem kleinen Modell erwarten
+- Die Dokumentation empfiehlt für den Agentenmodus ein leistungsfähiges Code-Modell mit mindestens 8k Token Kontext.
+- **Die nächsten Alternativen sind Cline, Continue, Tabby und GitHub Copilot; zwei der quelloffenen werden nicht mehr gepflegt.**
+- Autonomer Coding-Agent für VS Code und JetBrains, wird aktiv veröffentlicht
+- Erweiterung für Vervollständigung und Chat; Repository nicht mehr gepflegt
+- Selbst gehosteter Coding-Assistent; GitHub-Repository jetzt archiviert
+- Kommerzieller Vervollständigungs- und Chat-Dienst von GitHub
+- Twinny konzentriert sich auf Vervollständigung und Chat, Cline auf mehrstufige Agentenarbeit. Dies ist kein PromptQuorum-Ranking; prüfen Sie jedes Projekt selbst.
+- Ja. Version 4.3.28 erschien am 2. Dezember 2026, und das Repository ist auf GitHub offen.
+- Nein. Ein früherer Archivierungshinweis auf twinny.dev wurde entfernt, und seit dem 7. September 2026 erscheint die Neufassung 4.x.
+- Die VS-Code-Erweiterung ist kostenlos und MIT-lizenziert. Das Team-Gateway ist bis 5 Entwickler gratis; eine Personal-Lizenz kostet einmalig 29 $, zusätzliche Team-Plätze 15 $ pro Monat bei jährlicher Abrechnung.
+- Laut Projekt hat die Erweiterung weder Konto noch Telemetrie und sendet Prompts nur an den konfigurierten Server. Fügen Sie eine gehostete API hinzu, erhält diese die Prompts.
+- Welche lokalen Modelle funktionieren mit Twinny?
+- Der Schnellstart nutzt über Ollama qwen2.5-coder:7b-instruct für den Chat und qwen2.5-coder:1.5b-base für die Vervollständigung. Andere Modelle Ihres Servers sind wählbar.
+- Welche Modellserver unterstützt Twinny?
+- Ollama, LM Studio, llama.cpp, QVAC, Oobabooga, LiteLLM, Open WebUI und andere OpenAI-kompatible Server sowie mehrere gehostete APIs.
+- Wie gebe ich Twinny Zugriff auf mein Repository?
+- Öffnen Sie den Projektordner in VS Code. Hängen Sie Dateien im Chat mit @ an, bauen Sie den Workspace-Index und nutzen Sie @workspace, oder aktivieren Sie den Agentenmodus, der einen geöffneten Ordner braucht.
+- Twinny oder Continue: Was sollte ich nutzen?
+- Twinny wird weiter veröffentlicht, während das Continue-Repository angibt, nicht mehr aktiv gepflegt zu werden und schreibgeschützt zu sein. Für ein neues Setup spricht das für Twinny.
+- Das Projekt dokumentiert eine VS-Code-Erweiterung und Open-VSX-Builds, kein JetBrains-Plugin.
+- Hat Twinny einen Agentenmodus?
+- Ja, als experimentell gekennzeichnet und standardmäßig aus. Er kann Dateien lesen, durchsuchen und bearbeiten sowie Befehle im Workspace ausführen.
+- Richard Macarthy (GitHub: rjmacarthy). Das Repository wurde im August 2023 angelegt.
+- Welche Alternativen zu Twinny gibt es?
+- Cline für Agentenarbeit in VS Code oder JetBrains oder GitHub Copilot als kommerzieller Dienst. Tabby und Continue werden auf GitHub nicht mehr aktiv entwickelt.
+- Hat PromptQuorum Twinny 4 getestet?
+- PromptQuorum hat Twinny 4 nicht getestet. Diese Review stützt sich auf Repository, Dokumentation, Store-Einträge und twinny.dev.
+- Quellcode, README, MIT-Lizenz und Changelog.
+- Offizielle Website von Twinny
+- Funktionen und Listenpreise.
+- Einrichtung, Modelle, Einstellungen und Agentenmodus.
+- https://www.twinny.dev/privacy
+- Datenschutzseite von Twinny
+- Was Erweiterung und Gateway speichern und senden.
+- Aktuelle Version und Erscheinungsdatum.
+- https://github.com/continuedev/continue
+- Erklärt, nicht mehr aktiv gepflegt zu werden.
+- https://github.com/TabbyML/tabby
+- Auf GitHub als archiviert gekennzeichnet.
+- [Cline Review](/de/power-local-llm/cline-review): ein quelloffener autonomer Coding-Agent mit Unterstützung lokaler Modelle.
+- [Tabby Review](/de/power-local-llm/tabby-review): was der selbst gehostete Assistent bot und wie er eingerichtet wurde.
+- [Continue.dev Review](/de/power-local-llm/continue-dev-review): Hintergrund zur Continue-Erweiterung.
+- [Verzeichnis lokaler KI-Software](/de/directory): der Katalog lokaler KI-Tools auf PromptQuorum.
+- Développeurs cherchant une extension VS Code pour LLM locaux, dont d\'anciens utilisateurs de Twinny qui vérifient sa situation actuelle
+- Twinny Review : complétion de code par IA locale dans VS Code
+- Twinny Review 2026 : IA locale dans VS Code
+- Twinny est une extension VS Code gratuite et open source (MIT) pour la complétion de code, le chat, l\'édition en ligne et la revue de code avec des LLM locaux. Elle a été créée par Richard Macarthy. La version 4 a remplacé l\'ancien avis d\'archivage par des publications actives. Cette review couvr
+- Twinny est une extension VS Code gratuite (MIT) pour la complétion et le chat avec une IA locale. La version 4 est active : installation, tarifs, alternatives.
+- **Twinny est une extension VS Code gratuite sous licence MIT pour la complétion de code et le chat avec des LLM locaux, et elle est de nouveau activement développée.** La dernière version, 4.3.28, est sortie le 2 décembre 2026 sur le VS Code Marketplace et Open VSX. L\'extension est gratuite pour le
+- Twinny est-il maintenu, et vaut-il la peine de l\'installer ?
+- Oui, Twinny est maintenu. La réécriture 4.x est sortie le 7 septembre 2026, puis la version 4.3.28 le 2 décembre 2026. L\'ancien avis d\'archivage sur twinny.dev a disparu. Twinny convient aux développeurs sous VS Code qui veulent la complétion et le chat depuis un serveur de modèles qu\'ils contrôl
+- Extension gratuite sous licence MIT pour VS Code 1.93 ou plus récent
+- Dernière version 4.3.28, sortie le 2 décembre 2026
+- Fonctionne avec Ollama, LM Studio, llama.cpp et les serveurs compatibles OpenAI
+- Complétion, chat, édition en ligne, revue de code et mode agent expérimental
+- Sans compte ni télémétrie, selon le projet
+- Installer Twinny avec Ollama
+- Points clés : Twinny en bref
+- Twinny est une extension VS Code gratuite sous licence MIT pour la complétion, le chat, l\'édition en ligne et la revue de code avec le serveur de modèles de votre choix, et sa série 4.x est activement publiée.
+- Twinny ajoute à VS Code des suggestions de code et un panneau de chat. Le modèle de langage peut tourner sur votre propre ordinateur via un outil comme Ollama, de sorte que votre code n\'a pas à être envoyé à un fournisseur cloud.
+- Code source : [github.com/twinnydotdev/twinny](https://github.com/twinnydotdev/twinny), licence MIT
+- Créée par Richard Macarthy (GitHub : rjmacarthy) ; le dépôt date d\'août 2023
+- Dernière version 4.3.28, sortie le 2 décembre 2026
+- Serveurs locaux : Ollama, LM Studio, llama.cpp et autres serveurs compatibles OpenAI
+- Les API hébergées comme OpenAI, Anthropic et Mistral sont facultatives
+- Passerelle d\'équipe facultative : gratuite jusqu\'à 5 développeurs, payante au-delà
+- Cette review s\'appuie sur le dépôt, le changelog, la documentation, les fiches des stores et les pages tarifs et confidentialité de twinny.dev. PromptQuorum n\'a pas testé Twinny 4.
+- **Twinny est un assistant de code open source qui fonctionne dans Visual Studio Code et envoie les prompts au serveur de modèles de votre choix.** Ce serveur peut être sur votre ordinateur, sur un autre de vos appareils, sur une passerelle d\'équipe partagée ou chez une API hébergée.
+- Type de produit : une extension VS Code, plus une passerelle facultative pour les équipes, twinny-server
+- Créateur : Richard Macarthy ; selon le README, une seule personne l\'écrit et le maintient depuis 2023
+- Licence : MIT, d\'après le fichier LICENSE du dépôt
+- Coût : l\'extension est gratuite pour les particuliers
+- Intérêt sur GitHub : ${starsFor('fr')('twinny')} étoiles
+- Twinny fonctionne dans VS Code et dans les éditions qui utilisent Open VSX, comme VSCodium. Aucun plugin JetBrains n\'est documenté.
+- **Twinny couvre la complétion en ligne, le chat, l\'édition en ligne, la revue de code et les messages de commit, avec en plus un mode agent expérimental.**
+- Complétion : suggestions fill-in-the-middle en texte fantôme pendant la saisie
+- Édition en ligne : Ctrl+I, décrivez la modification, puis acceptez ou refusez bloc par bloc
+- Chat : joignez fichiers, symboles, problèmes, diff git ou sortie du terminal avec @
+- Index du workspace : recherche par mots-clés et vecteurs, utilisée dans le chat avec @workspace
+- Revue de code : votre répertoire de travail, une branche ou une pull request GitHub
+- Mode agent (expérimental) : le modèle lit et modifie des fichiers et exécute des commandes
+- Aussi : messages de commit, commandes de terminal à partir d\'une description et modèles de prompts modifiables
+- Le mode agent est désactivé par défaut. La documentation indique qu\'il faut un modèle de code capable, comme qwen3-coder:30b, avec au moins 8k tokens de contexte.
+- Installer Twinny avec Ollama
+- **Installez Ollama, téléchargez un modèle de chat et un modèle de complétion, puis installez Twinny : au premier lancement, il cherche un serveur de modèles local.**
+- Installez [Ollama](https://ollama.com) et lancez `ollama pull qwen2.5-coder:7b-instruct` pour le chat et les éditions
+- Lancez `ollama pull qwen2.5-coder:1.5b-base` pour la complétion, qui demande un modèle fill-in-the-middle
+- Facultatif : `ollama pull nomic-embed-text` pour l\'index du workspace
+- Installez Twinny depuis le Marketplace ou Open VSX et ouvrez sa barre latérale
+- Vérifiez dans l\'onglet Providers que la complétion utilise le modèle base, pas le modèle instruct
+- Suggestions lentes ? Baissez `twinny.numPredictFim` (512 par défaut) ou prenez un modèle plus petit. `twinny.debounceWait` (300 ms par défaut) règle la pause avant une requête. Voir la [documentation de la complétion](https://docs.twinny.dev/features/code-completion/).
+- Twinny est-il archivé ? La version 4 a remplacé l\'ancien avis
+- **Non. Twinny n\'est pas archivé : le dépôt GitHub est ouvert et l\'extension a été réécrite en version 4.x en septembre 2026.**
+- twinny.dev affichait auparavant un avis déclarant le projet archivé et renvoyant vers un autre projet, Mia
+- Cet avis n\'est plus sur le site, qui présente désormais Twinny 4
+- La dernière version 3.x sur GitHub, v3.23.0, est datée du 15 avril 2025
+- La version 4.0.0 est datée du 7 septembre 2026 et se présente comme une réécriture
+- La version 4.3.28 est datée du 2 décembre 2026 d\'après le changelog et les deux stores d\'extensions
+- Des guides et annuaires antérieurs aux versions 4.x peuvent encore qualifier Twinny d\'archivé ou d\'abandonné. Consultez le [changelog](https://github.com/twinnydotdev/twinny/blob/main/CHANGELOG.md) pour l\'état actuel.
+- VS Code 1.93 ou plus récent sous Windows, macOS ou Linux
+- 29 $ une fois, pour une personne
+- 15 $ par siège en plus et par mois, facturé à l\'année
+- 4.3.28, sortie le 2 décembre 2026
+- Les prix sont les tarifs publics en dollars américains sur [twinny.dev](https://twinny.dev/#pricing) le 13 décembre 2026. Une licence ajoute à la passerelle les règles d\'équipe, l\'enregistrement et les plugins ; l\'extension n\'en exige aucune.
+- **Twinny est disponible gratuitement sur le VS Code Marketplace et Open VSX, et son code source est sur GitHub.**
+- [marketplace.visualstudio.com](https://marketplace.visualstudio.com/items?itemName=rjmacarthy.twinny)
+- [open-vsx.org](https://open-vsx.org/extension/rjmacarthy/twinny)
+- [docs.twinny.dev](https://docs.twinny.dev)
+- En ligne de commande : `code --install-extension rjmacarthy.twinny`.
+- Twinny convient aux développeurs qui veulent rester dans VS Code et choisir où tourne le modèle.
+- voulez la complétion et le chat d\'un modèle local via Ollama, LM Studio ou llama.cpp
+- préférez une extension open source sans compte
+- voulez partager un serveur de modèles dans une petite équipe
+- quittez Continue, dont le dépôt n\'est plus maintenu
+- travaillez surtout dans les IDE JetBrains
+- voulez un service géré sans serveur de modèles à installer
+- avez besoin d\'un agent autonome mûr : Twinny qualifie son mode agent d\'expérimental
+- ne pouvez pas faire tourner de modèle en local et refusez les API hébergées
+- **Twinny est un choix faible si vous voulez un assistant cloud clé en main ou un autre éditeur que VS Code.**
+- Aucun modèle fourni : vous installez un serveur de modèles ou saisissez une clé d\'API
+- Aucun plugin JetBrains documenté
+- Les petits modèles locaux appellent souvent mal les outils en mode agent, selon la documentation
+- La vitesse et la qualité de la complétion dépendent du matériel et du modèle
+- Un mainteneur principal : tenez compte de cette dépendance pour une équipe à long terme
+- Erreurs courantes lors de l\'évaluation de Twinny
+- La plupart des erreurs viennent d\'informations de statut périmées ou d\'un mauvais choix de modèle.
+- Erreur 1 : se fier aux anciens avis « archivé »
+- Les versions 4.x sortent depuis le 7 septembre 2026. Vérifiez la date du changelog avant d\'écarter le projet.
+- Erreur 2 : utiliser un modèle instruct pour la complétion
+- L\'autocomplétion demande un modèle fill-in-the-middle, en général une variante base ou code. Les modèles instruct répondent au lieu de compléter.
+- Erreur 3 : croire que le local est automatique
+- Si vous ajoutez un fournisseur hébergé, les prompts et le code joint lui sont envoyés. Vérifiez quel fournisseur sert chaque tâche.
+- Erreur 4 : attendre un mode agent d\'un petit modèle
+- La documentation recommande pour le mode agent un modèle de code capable avec au moins 8k tokens de contexte.
+- **Les alternatives les plus proches sont Cline, Continue, Tabby et GitHub Copilot ; deux des projets open source ne sont plus maintenus.**
+- Agent de code autonome pour VS Code et JetBrains, publié activement
+- [Review de Cline](/fr/power-local-llm/cline-review)
+- Extension de complétion et chat ; dépôt plus maintenu
+- [Review de Continue.dev](/fr/power-local-llm/continue-dev-review)
+- Assistant de code auto-hébergé ; dépôt GitHub désormais archivé
+- [Review de Tabby](/fr/power-local-llm/tabby-review)
+- Service commercial de complétion et de chat de GitHub
+- Twinny vise la complétion et le chat, Cline le travail d\'agent en plusieurs étapes. Ce n\'est pas un classement PromptQuorum ; vérifiez chaque projet.
+- Oui. La version 4.3.28 est sortie le 2 décembre 2026 et le dépôt est ouvert sur GitHub.
+- Non. L\'ancien avis d\'archivage sur twinny.dev a été retiré et la réécriture 4.x est publiée depuis le 7 septembre 2026.
+- L\'extension VS Code est gratuite et sous licence MIT. La passerelle d\'équipe est gratuite jusqu\'à 5 développeurs ; une licence Personal coûte 29 $ une fois et chaque siège d\'équipe supplémentaire 15 $ par mois, facturé à l\'année.
+- Twinny respecte-t-il la confidentialité ?
+- Selon le projet, l\'extension n\'a ni compte ni télémétrie et n\'envoie les prompts qu\'au serveur configuré. Si vous ajoutez une API hébergée, elle les reçoit.
+- Quels modèles locaux fonctionnent avec Twinny ?
+- Le guide de démarrage utilise via Ollama qwen2.5-coder:7b-instruct pour le chat et qwen2.5-coder:1.5b-base pour la complétion. D\'autres modèles de votre serveur peuvent être choisis.
+- Quels serveurs de modèles Twinny prend-il en charge ?
+- Ollama, LM Studio, llama.cpp, QVAC, Oobabooga, LiteLLM, Open WebUI et d\'autres serveurs compatibles OpenAI, ainsi que plusieurs API hébergées.
+- Comment donner à Twinny accès à mon dépôt ?
+- Ouvrez le dossier du projet dans VS Code. Joignez des fichiers avec @ dans le chat, créez l\'index du workspace et utilisez @workspace, ou activez le mode agent, qui exige un dossier ouvert.
+- Twinny ou Continue : lequel choisir ?
+- Twinny est toujours publié, tandis que le dépôt de Continue indique ne plus être activement maintenu et être en lecture seule. Pour une nouvelle installation, cela favorise Twinny.
+- Le projet documente une extension VS Code et des versions Open VSX, pas de plugin JetBrains.
+- Twinny a-t-il un mode agent ?
+- Oui, signalé comme expérimental et désactivé par défaut. Il peut lire, chercher et modifier des fichiers et exécuter des commandes dans le workspace.
+- Richard Macarthy (GitHub : rjmacarthy). Le dépôt a été créé en août 2023.
+- Quelles sont les alternatives à Twinny ?
+- Cline pour le travail d\'agent dans VS Code ou JetBrains, ou GitHub Copilot comme service commercial. Tabby et Continue ne sont plus activement développés sur GitHub.
+- PromptQuorum a-t-il testé Twinny 4 ?
+- PromptQuorum n\'a pas testé Twinny 4. Cette review repose sur le dépôt, la documentation, les fiches des stores et twinny.dev.
+- Code source, README, licence MIT et changelog.
+- Fonctions et tarifs publics.
+- Installation, modèles, réglages et mode agent.
+- https://www.twinny.dev/privacy
+- Page confidentialité de Twinny
+- Ce que l\'extension et la passerelle stockent et envoient.
+- Version actuelle et date de sortie.
+- https://github.com/continuedev/continue
+- Indique ne plus être activement maintenu.
+- https://github.com/TabbyML/tabby
+- Affiché comme archivé sur GitHub.
+- [Review de Cline](/fr/power-local-llm/cline-review): un agent de code autonome open source compatible avec les modèles locaux.
+- [Review de Tabby](/fr/power-local-llm/tabby-review): ce que proposait l\'assistant auto-hébergé et comment l\'installer.
+- [Review de Continue.dev](/fr/power-local-llm/continue-dev-review): contexte sur l\'extension Continue.
+- [Annuaire des logiciels d\'IA locale](/fr/directory): le catalogue des outils d\'IA locale sur PromptQuorum.
+- VS Code向けのローカルLLM拡張機能を探している開発者と、現在の状況を確認したい以前のTwinnyユーザー
+- Twinnyレビュー：VS CodeでローカルAIコード補完
+- Twinnyレビュー2026：VS CodeのローカルAI補完
+- Twinnyは、ローカルLLMでコード補完、チャット、インライン編集、コードレビューを行う無料のオープンソース（MIT）VS Code拡張機能です。作者はRichard Macarthyです。以前のアーカイブ告知はなくなり、バージョン4が活発にリリースされています。このレビューでは機能、Ollamaでの設定、料金、プライバシー、代替ツールを扱います。
+- TwinnyはローカルAIでコード補完とチャットができる無料のVS Code拡張（MIT）です。バージョン4は更新中。設定、料金、代替ツールを解説します。
+- **Twinnyは、ローカルLLMでコード補完とチャットができる無料のMITライセンスVS Code拡張機能で、現在は再び活発に開発されています。** 最新版4.3.28は2026年12月2日にVS Code MarketplaceとOpen VSXで公開されました。個人利用は無料で、有料ライセンスは任意のチーム向けゲートウェイ機能にのみ関係します。
+- Twinnyは今もメンテナンスされていて、インストールする価値はありますか？
+- はい、メンテナンスされています。4.xの全面改訂版は2026年9月7日に公開され、2026年12月2日には4.3.28が出ました。twinny.devの以前のアーカイブ告知はなくなっています。VS Codeで作業し、自分で管理するモデルサーバーから補完とチャットを使いたい開発者に向いています。
+- VS Code 1.93以降向けの無料MITライセンス拡張機能
+- Ollama、LM Studio、llama.cpp、OpenAI互換サーバーに対応
+- コード補完、チャット、インライン編集、コードレビュー、実験的なエージェントモード
+- プロジェクトによればアカウントもテレメトリーもなし
+- Twinnyは、選んだモデルサーバーでコード補完、チャット、インライン編集、コードレビューを行う無料のMITライセンスVS Code拡張機能で、4.x系は活発にリリースされています。
+- TwinnyはVS Codeにコード候補とチャット画面を追加します。言語モデルはOllamaなどを使って自分のPCで動かせるため、コードをクラウド事業者に送る必要はありません。
+- ソースコード：[github.com/twinnydotdev/twinny](https://github.com/twinnydotdev/twinny)（MITライセンス）
+- 作者はRichard Macarthy（GitHub: rjmacarthy）。リポジトリは2023年8月に作成
+- ローカルサーバー：Ollama、LM Studio、llama.cppなどのOpenAI互換サーバー
+- OpenAI、Anthropic、MistralなどのホストAPIは任意
+- 任意のチーム用ゲートウェイ：開発者5人まで無料、それ以上は有料
+- このレビューは、Twinnyのリポジトリ、変更履歴、ドキュメント、ストア掲載情報、twinny.devの料金・プライバシーページに基づきます。PromptQuorumはTwinny 4をテストしていません。
+- **TwinnyはVisual Studio Code内で動くオープンソースのコーディングアシスタントで、選んだモデルサーバーにプロンプトを送ります。** サーバーは自分のPC、自分の別の端末、チーム共有のゲートウェイ、ホストAPIのいずれでも使えます。
+- 製品形態：VS Code拡張機能と、チーム向けの任意のゲートウェイtwinny-server
+- 作者：Richard Macarthy。READMEによると2023年から一人で開発・保守
+- ライセンス：リポジトリのLICENSEファイルによればMIT
+- GitHubでの注目度：スター${starsFor('ja')('twinny')}
+- TwinnyはVS Codeと、VSCodiumなどOpen VSXを使うビルドで動作します。JetBrains向けプラグインは文書化されていません。
+- **インライン補完、チャット、インライン編集、コードレビュー、コミットメッセージ作成に加え、実験的なエージェントモードがあります。**
+- コード補完：入力中にfill-in-the-middle方式の候補をゴーストテキストで表示
+- インライン編集：Ctrl+Iで変更内容を指示し、ブロックごとに採用・却下
+- チャット：@でファイル、シンボル、問題、git diff、ターミナル出力を添付
+- ワークスペースインデックス：キーワードとベクトル検索。チャットで@workspaceを使用
+- コードレビュー：作業ツリー、ブランチ、GitHubのプルリクエスト
+- エージェントモード（実験的）：モデルがファイルを読み書きし、コマンドを実行
+- その他：コミットメッセージ、説明からのターミナルコマンド生成、編集可能なプロンプトテンプレート
+- エージェントモードは初期状態でオフです。ドキュメントによると、qwen3-coder:30bのような高性能なコーディングモデルと8kトークン以上のコンテキストが必要です。
+- **Ollamaを入れ、チャット用と補完用のモデルを1つずつ取得してTwinnyを入れます。初回起動時にローカルのモデルサーバーを探します。**
+- [Ollama](https://ollama.com)を導入し、チャットと編集用に`ollama pull qwen2.5-coder:7b-instruct`を実行
+- 補完にはfill-in-the-middle対応モデルが必要なので`ollama pull qwen2.5-coder:1.5b-base`を実行
+- 任意：ワークスペースインデックス用に`ollama pull nomic-embed-text`
+- MarketplaceまたはOpen VSXからTwinnyをインストールし、サイドバーを開く
+- Providersタブで、補完がinstructではなくbaseモデルを使っていることを確認
+- 候補が遅い場合は`twinny.numPredictFim`（既定値512）を下げるか、小さいモデルを使います。`twinny.debounceWait`（既定値300 ms）はリクエスト前の待ち時間です。[コード補完のドキュメント](https://docs.twinny.dev/features/code-completion/)を参照してください。
+- Twinnyはアーカイブされた？バージョン4で以前の告知は解消
+- **いいえ。Twinnyはアーカイブされていません。GitHubリポジトリは公開中で、2026年9月に4.xへ全面改訂されました。**
+- twinny.devには以前、プロジェクトをアーカイブ済みとし、別プロジェクトMiaへ誘導する告知がありました
+- 現在その告知はサイトになく、Twinny 4が紹介されています
+- GitHubの最後の3.x版v3.23.0の日付は2025年4月15日です
+- バージョン4.0.0の日付は2026年9月7日で、全面的な書き直しと説明されています
+- バージョン4.3.28の日付は、変更履歴と2つの拡張機能ストアによれば2026年12月2日です
+- 4.x以前に書かれた記事や一覧では、今もアーカイブ済み・未保守と書かれている場合があります。最新状況は[変更履歴](https://github.com/twinnydotdev/twinny/blob/main/CHANGELOG.md)で確認してください。
+- Windows、macOS、LinuxのVS Code 1.93以降
+- 価格は2026年12月13日時点で[twinny.dev](https://twinny.dev/#pricing)に掲載された米ドルの定価です。ライセンスはゲートウェイにチームポリシー、記録、プラグインを追加します。拡張機能の利用には不要です。
+- **TwinnyはVS Code MarketplaceとOpen VSXから無料で入手でき、ソースコードはGitHubにあります。**
+- [marketplace.visualstudio.com](https://marketplace.visualstudio.com/items?itemName=rjmacarthy.twinny)
+- [open-vsx.org](https://open-vsx.org/extension/rjmacarthy/twinny)
+- [docs.twinny.dev](https://docs.twinny.dev)
+- コマンドラインでは`code --install-extension rjmacarthy.twinny`を実行します。
+- VS Codeを使い続けながら、モデルをどこで動かすか自分で決めたい開発者に向いています。
+- Ollama、LM Studio、llama.cpp経由のローカルモデルで補完とチャットを使いたい
+- リポジトリの保守が終了したContinueから移行したい
+- 成熟した自律エージェントが必要（Twinnyのエージェントモードは実験的）
+- ローカルでモデルを動かせず、ホストAPIも使いたくない
+- **すぐ使えるクラウドアシスタントや、VS Code以外のエディタを求める場合には向きません。**
+- モデルは付属せず、モデルサーバーかAPIキーを自分で用意する必要がある
+- JetBrains向けプラグインは文書化されていない
+- ドキュメントによると、小さなローカルモデルはエージェントモードでツール呼び出しを誤りやすい
+- 補完の速度と品質はハードウェアとモデルに左右される
+- 主なメンテナーは1人。チームで長期利用するならこの依存を考慮
+- 多くの間違いは、古い状況情報かモデル選びの誤りが原因です。
+- 4.x版は2026年9月7日からリリースされています。見送る前に変更履歴の日付を確認してください。
+- 自動補完にはfill-in-the-middle対応モデル（通常はbaseやcode版）が必要です。instructモデルは補完せず会話しがちです。
+- ホスト型の事業者を追加すると、プロンプトと添付コードはその事業者に送られます。各機能の接続先を確認してください。
+- 間違い4：小さなモデルにエージェント動作を期待する
+- ドキュメントは、エージェントモードに8kトークン以上のコンテキストを持つ高性能なコーディングモデルを推奨しています。
+- **近い代替はCline、Continue、Tabby、GitHub Copilotですが、オープンソースのうち2つは保守が終了しています。**
+- VS CodeとJetBrains向けの自律型エージェント。活発にリリース中
+- [Clineレビュー](/ja/power-local-llm/cline-review)
+- [Continue.devレビュー](/ja/power-local-llm/continue-dev-review)
+- セルフホスト型アシスタント。GitHubリポジトリはアーカイブ済み
+- [Tabbyレビュー](/ja/power-local-llm/tabby-review)
+- Twinnyは補完とチャット、Clineは複数ステップのエージェント作業が中心です。PromptQuorumの順位付けではありません。各プロジェクトを確認してください。
+- はい。2026年12月2日に4.3.28が公開され、GitHubのリポジトリも公開中です。
+- いいえ。twinny.devの以前の告知は削除され、2026年9月7日から全面改訂版の4.xがリリースされています。
+- VS Code拡張機能はMITライセンスで無料です。チーム用ゲートウェイは開発者5人まで無料。Personalライセンスは29ドルの買い切り、追加のチーム席は年払いで月15ドルです。
+- プロジェクトによれば、アカウントもテレメトリーもなく、プロンプトは設定したサーバーにのみ送られます。ホストAPIを追加した場合はそのAPIに送られます。
+- クイックスタートではOllamaで、チャットにqwen2.5-coder:7b-instruct、補完にqwen2.5-coder:1.5b-baseを使います。サーバーで動く他のモデルも選べます。
+- Ollama、LM Studio、llama.cpp、QVAC、Oobabooga、LiteLLM、Open WebUIなどのOpenAI互換サーバーと、複数のホストAPIです。
+- VS Codeでプロジェクトのフォルダを開きます。チャットで@を使ってファイルを添付するか、インデックスを作って@workspaceを使うか、フォルダを開いた状態でエージェントモードを有効にします。
+- TwinnyとContinueはどちらを使うべき？
+- Twinnyはリリースが続いていますが、Continueのリポジトリは積極的な保守を終了し読み取り専用と明記しています。新規導入ならTwinnyが有利です。
+- 文書化されているのはVS Code拡張機能とOpen VSX版で、JetBrainsプラグインはありません。
+- はい。実験的機能で初期状態はオフです。ワークスペース内のファイルの読み取り、検索、編集とコマンド実行ができます。
+- Richard Macarthy（GitHub: rjmacarthy）です。リポジトリは2023年8月に作成されました。
+- VS CodeやJetBrainsでのエージェント作業にはCline、商用サービスならGitHub Copilotです。TabbyとContinueはGitHubで活発な開発が終了しています。
+- PromptQuorumはTwinny 4をテストしましたか？
+- PromptQuorumはTwinny 4をテストしていません。このレビューはリポジトリ、ドキュメント、ストア情報、twinny.devに基づきます。
+- GitHubのtwinnydotdev/twinny
+- ソースコード、README、MITライセンス、変更履歴。
+- 設定、モデル、各種オプション、エージェントモード。
+- https://www.twinny.dev/privacy
+- https://github.com/continuedev/continue
+- https://github.com/TabbyML/tabby
+- [Clineレビュー](/ja/power-local-llm/cline-review): ローカルモデルに対応するオープンソースの自律型コーディングエージェント。
+- [Tabbyレビュー](/ja/power-local-llm/tabby-review): セルフホスト型アシスタントの機能と設定方法。
+- [Continue.devレビュー](/ja/power-local-llm/continue-dev-review): Continue拡張機能の背景。
+- [ローカルAIソフトウェア一覧](/ja/directory): PromptQuorumのローカルAIツール一覧。
+- 正在选择本地LLM版VS Code编程扩展的开发者，以及想确认Twinny现状的老用户
+- Twinny评测：VS Code里的本地AI代码补全
+- Twinny评测2026：VS Code本地AI编程
+- Twinny是一款免费开源（MIT）的VS Code扩展，用本地LLM完成代码补全、聊天、行内编辑和代码审查，由Richard Macarthy创建。此前的归档公告已撤下，4.x版本正在持续发布。本评测涵盖功能、Ollama配置、价格、隐私和替代方案。
+- Twinny是免费的MIT协议VS Code扩展，提供本地AI代码补全与聊天。4.x版本持续更新：配置方法、价格与替代方案。
+- **Twinny是一款免费、MIT许可的VS Code扩展，用本地LLM做代码补全和聊天，目前已重新活跃开发。** 最新版4.3.28于2026年12月2日在VS Code Marketplace和Open VSX发布。个人使用扩展免费；付费许可只涉及可选的团队网关功能。
+- 在维护。4.x重写版于2026年9月7日发布，4.3.28于2026年12月2日发布。twinny.dev上此前的归档公告已经撤下。如果你在VS Code中开发，并希望从自己掌控的模型服务器获得补全和聊天，Twinny适合你。
+- 面向VS Code 1.93及以上版本的免费MIT扩展
+- 支持Ollama、LM Studio、llama.cpp及兼容OpenAI的服务器
+- 代码补全、聊天、行内编辑、代码审查和实验性智能体模式
+- Twinny是免费的MIT许可VS Code扩展，可连接你选择的模型服务器进行代码补全、聊天、行内编辑和代码审查，4.x版本正在持续发布。
+- Twinny在VS Code中加入代码建议和聊天面板。语言模型可以通过Ollama等工具运行在你自己的电脑上，因此代码不必发给云服务商。
+- 源代码：[github.com/twinnydotdev/twinny](https://github.com/twinnydotdev/twinny)，MIT许可
+- 由Richard Macarthy（GitHub：rjmacarthy）创建，仓库建于2023年8月
+- 本地服务器：Ollama、LM Studio、llama.cpp及其他兼容OpenAI的服务器
+- OpenAI、Anthropic、Mistral等托管API为可选项
+- 本评测依据Twinny的代码仓库、更新日志、文档、商店页面以及twinny.dev的价格和隐私页面。PromptQuorum尚未测试Twinny 4。
+- **Twinny是运行在Visual Studio Code中的开源编程助手，把提示词发送到你选择的模型服务器。** 服务器可以在你的电脑、你的另一台设备、团队共享网关或托管API上。
+- 产品形态：VS Code扩展，另有面向团队的可选网关twinny-server
+- 作者：Richard Macarthy；README称自2023年起由一人编写和维护
+- GitHub关注度：${starsFor('zh')('twinny')}星标
+- Twinny可用于VS Code以及使用Open VSX的发行版（如VSCodium）。项目未提供JetBrains插件文档。
+- **Twinny支持行内补全、聊天、行内编辑、代码审查和提交信息生成，另有实验性的智能体模式。**
+- 代码补全：输入时以灰色文本给出fill-in-the-middle建议
+- 聊天：用@附加文件、符号、问题、git diff或终端输出
+- 工作区索引：关键词加向量检索，聊天中用@workspace调用
+- 智能体模式（实验性）：模型读取和编辑文件并运行命令
+- 另有：提交信息、按描述生成终端命令、可编辑的提示词模板
+- 智能体模式默认关闭。文档称它需要qwen3-coder:30b这类较强的编程模型，且上下文不少于8k token。
+- **安装Ollama，拉取一个聊天模型和一个补全模型，再安装Twinny：首次运行时它会自动查找本地模型服务器。**
+- 安装[Ollama](https://ollama.com)，运行`ollama pull qwen2.5-coder:7b-instruct`用于聊天和编辑
+- 补全需要fill-in-the-middle模型，运行`ollama pull qwen2.5-coder:1.5b-base`
+- 可选：运行`ollama pull nomic-embed-text`用于工作区索引
+- 从Marketplace或Open VSX安装Twinny并打开侧边栏
+- 在Providers标签页确认补全使用的是base模型，而不是instruct模型
+- 建议出现慢？调低`twinny.numPredictFim`（默认512）或换更小的模型。`twinny.debounceWait`（默认300 ms）决定发请求前的停顿。详见[代码补全文档](https://docs.twinny.dev/features/code-completion/)。
+- **没有。Twinny并未归档：GitHub仓库处于开放状态，扩展已在2026年9月重写为4.x版本。**
+- twinny.dev此前显示过公告，称项目已归档并指向另一个项目Mia
+- 该公告现已不在网站上，网站目前介绍的是Twinny 4
+- GitHub上最后一个3.x版本v3.23.0的日期是2025年4月15日
+- 4.0.0版本的日期是2026年9月7日，说明中称其为重写版
+- 更新日志和两个扩展商店显示4.3.28的日期为2026年12月2日
+- 4.x发布前撰写的教程和目录可能仍称Twinny已归档或停止维护。请以[更新日志](https://github.com/twinnydotdev/twinny/blob/main/CHANGELOG.md)为准。
+- Windows、macOS或Linux上的VS Code 1.93及以上
+- 价格为2026年12月13日[twinny.dev](https://twinny.dev/#pricing)公布的美元标价。许可为网关增加团队策略、记录和插件功能；扩展本身无需许可。
+- **Twinny可从VS Code Marketplace和Open VSX免费获取，源代码在GitHub上。**
+- [marketplace.visualstudio.com](https://marketplace.visualstudio.com/items?itemName=rjmacarthy.twinny)
+- [open-vsx.org](https://open-vsx.org/extension/rjmacarthy/twinny)
+- [docs.twinny.dev](https://docs.twinny.dev)
+- 命令行安装：`code --install-extension rjmacarthy.twinny`。
+- Twinny适合想继续使用VS Code、并自行决定模型运行位置的开发者。
+- 希望通过Ollama、LM Studio或llama.cpp用本地模型做补全和聊天
+- 需要成熟的自主智能体：Twinny的智能体模式标注为实验性
+- **如果你想要开箱即用的云端助手，或使用VS Code以外的编辑器，Twinny并不合适。**
+- 文档指出，小型本地模型在智能体模式下常常调用工具出错
+- 4.x版本自2026年9月7日起发布。放弃之前请先查看更新日志日期。
+- 自动补全需要fill-in-the-middle模型，通常是base或code版本。instruct模型往往会对话而不是补全。
+- 添加托管服务商后，提示词和附加代码会发送给该服务商。请检查每项功能使用的服务商。
+- 文档建议智能体模式使用上下文不少于8k token的较强编程模型。
+- **最接近的替代品是Cline、Continue、Tabby和GitHub Copilot，其中两个开源项目已停止维护。**
+- 面向VS Code和JetBrains的自主编程智能体，持续发布
+- [Cline评测](/zh/power-local-llm/cline-review)
+- [Continue.dev评测](/zh/power-local-llm/continue-dev-review)
+- [Tabby评测](/zh/power-local-llm/tabby-review)
+- Twinny侧重补全和聊天，Cline侧重多步骤智能体工作。这不是PromptQuorum的排名，请自行核实各项目。
+- 在。4.3.28于2026年12月2日发布，GitHub仓库处于开放状态。
+- 没有。twinny.dev上的旧公告已撤下，重写版4.x自2026年9月7日起持续发布。
+- VS Code扩展免费且采用MIT许可。团队网关5名开发者以内免费；Personal许可一次性$29，额外团队席位每月$15，按年计费。
+- 项目称扩展没有账号和遥测，提示词只发送到你配置的服务器。如果添加托管API，则该API会收到提示词。
+- 快速入门通过Ollama用qwen2.5-coder:7b-instruct聊天、qwen2.5-coder:1.5b-base补全。也可选择服务器上的其他模型。
+- Ollama、LM Studio、llama.cpp、QVAC、Oobabooga、LiteLLM、Open WebUI及其他兼容OpenAI的服务器，以及多个托管API。
+- 在VS Code中打开项目文件夹。可在聊天中用@附加文件，建立工作区索引后用@workspace，或开启需要已打开文件夹的智能体模式。
+- Twinny仍在发布新版，而Continue仓库声明已不再积极维护且为只读。新搭建环境时Twinny更占优势。
+- 项目文档只有VS Code扩展和Open VSX版本，没有JetBrains插件。
+- 有，标注为实验性且默认关闭。可在工作区读取、搜索、编辑文件并运行命令。
+- Richard Macarthy（GitHub：rjmacarthy）。仓库创建于2023年8月。
+- 在VS Code或JetBrains中做智能体工作可选Cline，商业服务可选GitHub Copilot。Tabby和Continue在GitHub上已不再积极开发。
+- PromptQuorum测试过Twinny 4吗？
+- PromptQuorum尚未测试Twinny 4。本评测依据代码仓库、文档、商店页面和twinny.dev。
+- https://www.twinny.dev/privacy
+- https://github.com/continuedev/continue
+- https://github.com/TabbyML/tabby
+- [Cline评测](/zh/power-local-llm/cline-review): 支持本地模型的开源自主编程智能体。
+- [Tabby评测](/zh/power-local-llm/tabby-review): 这款自托管助手提供过什么以及如何配置。
+- [Continue.dev评测](/zh/power-local-llm/continue-dev-review): Continue扩展的背景信息。
+- [本地AI软件目录](/zh/directory): PromptQuorum的本地AI工具目录。
+- Desarrolladores que buscan una extensión de VS Code para LLM locales, incluidos antiguos usuarios de Twinny que quieren saber su estado actual
+- Twinny Review: autocompletado de código con IA local en VS Code
+- Twinny Review 2026: IA local en VS Code
+- Twinny es una extensión de VS Code gratuita y de código abierto (MIT) para autocompletado, chat, edición en línea y revisión de código con LLM locales. La creó Richard Macarthy. La versión 4 sustituyó el antiguo aviso de archivo por publicaciones activas. Esta review cubre funciones, configuración c
+- Twinny es una extensión gratuita (MIT) de VS Code para autocompletado y chat con IA local. La versión 4 sigue activa: configuración, precios y alternativas.
+- **Twinny es una extensión de VS Code gratuita, con licencia MIT, para autocompletado y chat con LLM locales, y vuelve a desarrollarse activamente.** La última versión, 4.3.28, salió el 2 de diciembre de 2026 en VS Code Marketplace y Open VSX. La extensión es gratuita para particulares; las licencias
+- ¿Twinny sigue mantenido y merece la pena instalarlo?
+- Sí, Twinny está mantenido. La reescritura 4.x llegó el 7 de septiembre de 2026 y la versión 4.3.28 el 2 de diciembre de 2026. El antiguo aviso de archivo de twinny.dev ya no está. Twinny encaja con quienes programan en VS Code y quieren autocompletado y chat desde un servidor de modelos que controla
+- Extensión gratuita con licencia MIT para VS Code 1.93 o posterior
+- Última versión 4.3.28, publicada el 2 de diciembre de 2026
+- Funciona con Ollama, LM Studio, llama.cpp y servidores compatibles con OpenAI
+- Autocompletado, chat, edición en línea, revisión de código y un modo agente experimental
+- Sin cuenta ni telemetría, según el proyecto
+- Cómo configurar Twinny con Ollama
+- Puntos clave: Twinny de un vistazo
+- Twinny es una extensión de VS Code gratuita con licencia MIT para autocompletado, chat, edición en línea y revisión de código con el servidor de modelos que elijas, y su línea 4.x se publica activamente.
+- Twinny añade a VS Code sugerencias de código y un panel de chat. El modelo de lenguaje puede ejecutarse en tu propio ordenador con una herramienta como Ollama, así que tu código no tiene por qué enviarse a un proveedor en la nube.
+- Código fuente: [github.com/twinnydotdev/twinny](https://github.com/twinnydotdev/twinny), licencia MIT
+- Creada por Richard Macarthy (GitHub: rjmacarthy); el repositorio data de agosto de 2023
+- Última versión 4.3.28, publicada el 2 de diciembre de 2026
+- Servidores locales: Ollama, LM Studio, llama.cpp y otros compatibles con OpenAI
+- Las API alojadas como OpenAI, Anthropic y Mistral son opcionales
+- Pasarela de equipo opcional: gratis hasta 5 desarrolladores, de pago a partir de ahí
+- Esta review se basa en el repositorio, el registro de cambios, la documentación, las fichas de las tiendas y las páginas de precios y privacidad de twinny.dev. PromptQuorum no ha probado Twinny 4.
+- **Twinny es un asistente de programación de código abierto que funciona dentro de Visual Studio Code y envía los prompts al servidor de modelos que elijas.** Ese servidor puede estar en tu ordenador, en otro de tus dispositivos, en una pasarela compartida del equipo o en una API alojada.
+- Tipo de producto: extensión de VS Code y una pasarela opcional para equipos, twinny-server
+- Creador: Richard Macarthy; según el README, una sola persona lo escribe y mantiene desde 2023
+- Licencia: MIT, según el archivo LICENSE del repositorio
+- Coste: la extensión es gratuita para particulares
+- Interés en GitHub: ${starsFor('es')('twinny')} estrellas
+- Twinny funciona en VS Code y en ediciones que usan Open VSX, como VSCodium. No hay un plugin de JetBrains documentado.
+- **Twinny cubre autocompletado en línea, chat, edición en línea, revisión de código y mensajes de commit, además de un modo agente experimental.**
+- Autocompletado: sugerencias fill-in-the-middle como texto fantasma mientras escribes
+- Edición en línea: pulsa Ctrl+I, describe el cambio y acéptalo o recházalo bloque a bloque
+- Chat: adjunta archivos, símbolos, problemas, el diff de git o la salida del terminal con @
+- Índice del workspace: búsqueda por palabras y vectores, usada en el chat con @workspace
+- Revisión de código: tu árbol de trabajo, una rama o una pull request de GitHub
+- Modo agente (experimental): el modelo lee y edita archivos y ejecuta comandos
+- Además: mensajes de commit, comandos de terminal a partir de una descripción y plantillas de prompts editables
+- El modo agente está desactivado por defecto. La documentación indica que necesita un modelo de código capaz, como qwen3-coder:30b, con al menos 8k tokens de contexto.
+- Cómo configurar Twinny con Ollama
+- **Instala Ollama, descarga un modelo de chat y otro de autocompletado e instala Twinny: en el primer arranque busca un servidor de modelos local.**
+- Instala [Ollama](https://ollama.com) y ejecuta `ollama pull qwen2.5-coder:7b-instruct` para chat y ediciones
+- Ejecuta `ollama pull qwen2.5-coder:1.5b-base` para el autocompletado, que necesita un modelo fill-in-the-middle
+- Opcional: `ollama pull nomic-embed-text` para el índice del workspace
+- Instala Twinny desde Marketplace u Open VSX y abre su barra lateral
+- Comprueba en la pestaña Providers que el autocompletado usa el modelo base, no el instruct
+- ¿Sugerencias lentas? Reduce `twinny.numPredictFim` (512 por defecto) o usa un modelo más pequeño. `twinny.debounceWait` (300 ms por defecto) fija la pausa antes de cada petición. Consulta la [documentación de autocompletado](https://docs.twinny.dev/features/code-completion/).
+- ¿Está archivado Twinny? La versión 4 sustituyó el aviso antiguo
+- **No. Twinny no está archivado: el repositorio de GitHub está abierto y la extensión se reescribió como versión 4.x en septiembre de 2026.**
+- twinny.dev mostraba antes un aviso que daba el proyecto por archivado y remitía a otro proyecto, Mia
+- Ese aviso ya no está en la web, que ahora presenta Twinny 4
+- La última versión 3.x en GitHub, v3.23.0, tiene fecha del 15 de abril de 2025
+- La versión 4.0.0 tiene fecha del 7 de septiembre de 2026 y se describe como una reescritura
+- La versión 4.3.28 tiene fecha del 2 de diciembre de 2026 según el registro de cambios y ambas tiendas de extensiones
+- Guías y directorios anteriores a las versiones 4.x pueden seguir llamando a Twinny archivado o abandonado. Revisa el [registro de cambios](https://github.com/twinnydotdev/twinny/blob/main/CHANGELOG.md) para ver el estado actual.
+- VS Code 1.93 o posterior en Windows, macOS o Linux
+- 29 $ una sola vez, para una persona
+- 15 $ por puesto extra al mes, facturado anualmente
+- 4.3.28, publicada el 2 de diciembre de 2026
+- Son precios de lista en dólares estadounidenses en [twinny.dev](https://twinny.dev/#pricing) el 13 de diciembre de 2026. Una licencia añade a la pasarela políticas de equipo, registro de prompts y plugins; la extensión no la necesita.
+- **Twinny se descarga gratis en VS Code Marketplace y Open VSX, y su código fuente está en GitHub.**
+- [marketplace.visualstudio.com](https://marketplace.visualstudio.com/items?itemName=rjmacarthy.twinny)
+- [open-vsx.org](https://open-vsx.org/extension/rjmacarthy/twinny)
+- [docs.twinny.dev](https://docs.twinny.dev)
+- Desde la línea de comandos: `code --install-extension rjmacarthy.twinny`.
+- Twinny encaja con quienes quieren seguir en VS Code y decidir dónde se ejecuta el modelo.
+- quieres autocompletado y chat de un modelo local con Ollama, LM Studio o llama.cpp
+- prefieres una extensión de código abierto sin cuenta
+- quieres compartir un servidor de modelos en un equipo pequeño
+- vienes de Continue, cuyo repositorio ya no se mantiene
+- trabajas sobre todo en IDE de JetBrains
+- quieres un servicio gestionado sin montar un servidor de modelos
+- necesitas un agente autónomo maduro: Twinny marca su modo agente como experimental
+- no puedes ejecutar un modelo en local y no quieres usar una API alojada
+- **Twinny es una opción floja si buscas un asistente en la nube listo para usar o un editor distinto de VS Code.**
+- No incluye modelo: configuras tú un servidor de modelos o una clave de API
+- No hay plugin de JetBrains documentado
+- Los modelos locales pequeños suelen usar mal las herramientas en modo agente, según la documentación
+- La velocidad y la calidad del autocompletado dependen de tu hardware y modelo
+- Un mantenedor principal: tenlo en cuenta si tu equipo planifica a largo plazo
+- Errores frecuentes al evaluar Twinny
+- La mayoría de los errores vienen de información de estado antigua o de elegir mal el modelo.
+- Error 1: fiarse de viejos avisos de "archivado"
+- Las versiones 4.x salen desde el 7 de septiembre de 2026. Mira la fecha del registro de cambios antes de descartar el proyecto.
+- Error 2: usar un modelo instruct para autocompletar
+- El autocompletado necesita un modelo fill-in-the-middle, normalmente una variante base o code. Los modelos instruct tienden a conversar en vez de completar.
+- Error 3: dar por hecho que todo es local
+- Si añades un proveedor alojado, los prompts y el código adjunto van a esa empresa. Comprueba qué proveedor usa cada tarea.
+- Error 4: esperar modo agente de un modelo pequeño
+- La documentación recomienda para el modo agente un modelo de código capaz con al menos 8k tokens de contexto.
+- **Las alternativas más cercanas son Cline, Continue, Tabby y GitHub Copilot; dos de las de código abierto ya no se mantienen.**
+- Agente de código autónomo para VS Code y JetBrains, con versiones activas
+- [Review de Cline](/es/power-local-llm/cline-review)
+- Extensión de autocompletado y chat; repositorio sin mantenimiento
+- [Review de Continue.dev](/es/power-local-llm/continue-dev-review)
+- Asistente de código autoalojado; repositorio de GitHub ya archivado
+- [Review de Tabby](/es/power-local-llm/tabby-review)
+- Servicio comercial de autocompletado y chat de GitHub
+- Twinny se centra en autocompletado y chat; Cline, en trabajo de agente por pasos. No es un ranking de PromptQuorum; revisa cada proyecto.
+- Sí. La versión 4.3.28 salió el 2 de diciembre de 2026 y el repositorio está abierto en GitHub.
+- No. El antiguo aviso de archivo de twinny.dev se retiró y la reescritura 4.x se publica desde el 7 de septiembre de 2026.
+- La extensión de VS Code es gratuita y tiene licencia MIT. La pasarela de equipo es gratis hasta 5 desarrolladores; una licencia Personal cuesta 29 $ una vez y cada puesto extra de equipo 15 $ al mes, facturado anualmente.
+- Según el proyecto, la extensión no tiene cuenta ni telemetría y envía los prompts solo al servidor que configures. Si añades una API alojada, esta los recibe.
+- ¿Qué modelos locales funcionan con Twinny?
+- La guía rápida usa con Ollama qwen2.5-coder:7b-instruct para el chat y qwen2.5-coder:1.5b-base para el autocompletado. Puedes elegir otros modelos de tu servidor.
+- ¿Qué servidores de modelos admite Twinny?
+- Ollama, LM Studio, llama.cpp, QVAC, Oobabooga, LiteLLM, Open WebUI y otros servidores compatibles con OpenAI, además de varias API alojadas.
+- ¿Cómo doy a Twinny acceso a mi repositorio?
+- Abre la carpeta del proyecto en VS Code. Adjunta archivos con @ en el chat, crea el índice del workspace y usa @workspace, o activa el modo agente, que requiere una carpeta abierta.
+- Twinny vs Continue: ¿cuál elijo?
+- Twinny sigue publicando versiones, mientras que el repositorio de Continue indica que ya no se mantiene activamente y es de solo lectura. Para una configuración nueva, eso favorece a Twinny.
+- ¿Twinny admite los IDE de JetBrains?
+- El proyecto documenta una extensión de VS Code y compilaciones para Open VSX, no un plugin de JetBrains.
+- ¿Twinny tiene modo agente?
+- Sí, marcado como experimental y desactivado por defecto. Puede leer, buscar y editar archivos y ejecutar comandos en el workspace.
+- Richard Macarthy (GitHub: rjmacarthy). El repositorio se creó en agosto de 2023.
+- ¿Qué alternativas a Twinny hay?
+- Cline para trabajo de agente en VS Code o JetBrains, o GitHub Copilot como servicio comercial. Tabby y Continue ya no se desarrollan activamente en GitHub.
+- ¿Ha probado PromptQuorum Twinny 4?
+- PromptQuorum no ha probado Twinny 4. Esta review se apoya en el repositorio, la documentación, las fichas de las tiendas y twinny.dev.
+- Código fuente, README, licencia MIT y registro de cambios.
+- Funciones y precios de lista.
+- Configuración, modelos, ajustes y modo agente.
+- https://www.twinny.dev/privacy
+- Página de privacidad de Twinny
+- Qué guardan y envían la extensión y la pasarela.
+- Twinny en VS Code Marketplace
+- Versión actual y fecha de publicación.
+- https://github.com/continuedev/continue
+- Indica que ya no se mantiene activamente.
+- https://github.com/TabbyML/tabby
+- Aparece como archivado en GitHub.
+- [Review de Cline](/es/power-local-llm/cline-review): un agente de código autónomo y abierto compatible con modelos locales.
+- [Review de Tabby](/es/power-local-llm/tabby-review): qué ofrecía el asistente autoalojado y cómo se configuraba.
+- [Review de Continue.dev](/es/power-local-llm/continue-dev-review): contexto sobre la extensión Continue.
+- [Directorio de software de IA local](/es/directory): el catálogo de herramientas de IA local de PromptQuorum.
+- Desenvolvedores que procuram uma extensão do VS Code para LLMs locais, incluindo antigos usuários do Twinny que querem saber o status atual
+- Twinny Review: autocompletar código com IA local no VS Code
+- Twinny Review 2026: IA local no VS Code
+- Twinny é uma extensão gratuita e de código aberto (MIT) do VS Code para autocompletar, chat, edição inline e revisão de código com LLMs locais. Foi criada por Richard Macarthy. A versão 4 substituiu o antigo aviso de arquivamento por lançamentos ativos. Este review cobre recursos, configuração com O
+- Twinny é uma extensão gratuita (MIT) do VS Code para autocompletar e conversar com IA local. A versão 4 segue ativa: configuração, preços e alternativas.
+- dar ao Twinny acesso ao repositório
+- **Twinny é uma extensão gratuita do VS Code, sob licença MIT, para autocompletar código e conversar com LLMs locais, e voltou a ser desenvolvida ativamente.** A versão mais recente, 4.3.28, saiu em 2 de dezembro de 2026 no VS Code Marketplace e no Open VSX. A extensão é gratuita para pessoas físicas
+- O Twinny ainda é mantido e vale a pena instalar?
+- Sim, o Twinny é mantido. A reescrita 4.x chegou em 7 de setembro de 2026 e a versão 4.3.28 em 2 de dezembro de 2026. O antigo aviso de arquivamento do twinny.dev não está mais lá. O Twinny serve a quem programa no VS Code e quer autocompletar e chat a partir de um servidor de modelos que controla.
+- Extensão gratuita sob licença MIT para o VS Code 1.93 ou mais novo
+- Versão mais recente 4.3.28, lançada em 2 de dezembro de 2026
+- Funciona com Ollama, LM Studio, llama.cpp e servidores compatíveis com OpenAI
+- Autocompletar, chat, edição inline, revisão de código e um modo agente experimental
+- Sem conta e sem telemetria, segundo o projeto
+- Como configurar o Twinny com Ollama
+- Plataforma, preços e licença
+- Para que o Twinny não serve
+- Pontos principais: o Twinny em resumo
+- Twinny é uma extensão gratuita do VS Code sob licença MIT para autocompletar, chat, edição inline e revisão de código com o servidor de modelos que você escolher, e a linha 4.x é lançada ativamente.
+- O Twinny adiciona ao VS Code sugestões de código e um painel de chat. O modelo de linguagem pode rodar no seu próprio computador com uma ferramenta como o Ollama, então seu código não precisa ir para um provedor de nuvem.
+- Código-fonte: [github.com/twinnydotdev/twinny](https://github.com/twinnydotdev/twinny), licença MIT
+- Criada por Richard Macarthy (GitHub: rjmacarthy); o repositório é de agosto de 2023
+- Versão mais recente 4.3.28, lançada em 2 de dezembro de 2026
+- Servidores locais: Ollama, LM Studio, llama.cpp e outros compatíveis com OpenAI
+- APIs hospedadas como OpenAI, Anthropic e Mistral são opcionais
+- Gateway de equipe opcional: grátis para até 5 desenvolvedores, pago acima disso
+- Este review se baseia no repositório, no changelog, na documentação, nas páginas das lojas e nas páginas de preços e privacidade do twinny.dev. A PromptQuorum não testou o Twinny 4.
+- **Twinny é um assistente de programação de código aberto que roda dentro do Visual Studio Code e envia os prompts ao servidor de modelos que você escolher.** Esse servidor pode estar no seu computador, em outro dispositivo seu, em um gateway compartilhado da equipe ou em uma API hospedada.
+- Tipo de produto: extensão do VS Code, mais um gateway opcional para equipes, o twinny-server
+- Criador: Richard Macarthy; segundo o README, uma única pessoa o escreve e mantém desde 2023
+- Licença: MIT, conforme o arquivo LICENSE do repositório
+- Custo: a extensão é gratuita para pessoas físicas
+- Interesse no GitHub: ${starsFor('pt')('twinny')} estrelas
+- O Twinny funciona no VS Code e em versões que usam o Open VSX, como o VSCodium. Não há plugin para JetBrains documentado.
+- **O Twinny cobre autocompletar inline, chat, edição inline, revisão de código e mensagens de commit, além de um modo agente experimental.**
+- Autocompletar: sugestões fill-in-the-middle em texto fantasma enquanto você digita
+- Edição inline: pressione Ctrl+I, descreva a mudança e aceite ou rejeite trecho por trecho
+- Chat: anexe arquivos, símbolos, problemas, o diff do git ou a saída do terminal com @
+- Índice do workspace: busca por palavras e vetores, usada no chat com @workspace
+- Revisão de código: sua árvore de trabalho, um branch ou um pull request do GitHub
+- Modo agente (experimental): o modelo lê e edita arquivos e executa comandos
+- Também: mensagens de commit, comandos de terminal a partir de uma descrição e modelos de prompt editáveis
+- O modo agente vem desativado. A documentação diz que ele precisa de um modelo de código capaz, como qwen3-coder:30b, com pelo menos 8k tokens de contexto.
+- Como configurar o Twinny com Ollama
+- **Instale o Ollama, baixe um modelo de chat e um de autocompletar e instale o Twinny: na primeira execução ele procura um servidor de modelos local.**
+- Instale o [Ollama](https://ollama.com) e rode `ollama pull qwen2.5-coder:7b-instruct` para chat e edições
+- Rode `ollama pull qwen2.5-coder:1.5b-base` para autocompletar, que exige um modelo fill-in-the-middle
+- Opcional: `ollama pull nomic-embed-text` para o índice do workspace
+- Instale o Twinny pelo Marketplace ou Open VSX e abra a barra lateral
+- Confira na aba Providers se o autocompletar usa o modelo base, e não o instruct
+- Sugestões lentas? Reduza `twinny.numPredictFim` (padrão 512) ou use um modelo menor. `twinny.debounceWait` (padrão 300 ms) define a pausa antes de cada requisição. Veja a [documentação de autocompletar](https://docs.twinny.dev/features/code-completion/).
+- O Twinny foi arquivado? A versão 4 substituiu o aviso antigo
+- **Não. O Twinny não está arquivado: o repositório no GitHub está aberto e a extensão foi reescrita como versão 4.x em setembro de 2026.**
+- O twinny.dev exibia antes um aviso dizendo que o projeto estava arquivado e apontando para outro projeto, o Mia
+- Esse aviso não está mais no site, que agora apresenta o Twinny 4
+- A última versão 3.x no GitHub, v3.23.0, é datada de 15 de abril de 2025
+- A versão 4.0.0 é datada de 7 de setembro de 2026 e se descreve como uma reescrita
+- A versão 4.3.28 é datada de 2 de dezembro de 2026, segundo o changelog e as duas lojas de extensões
+- Guias e diretórios anteriores às versões 4.x podem ainda chamar o Twinny de arquivado ou abandonado. Consulte o [changelog](https://github.com/twinnydotdev/twinny/blob/main/CHANGELOG.md) para o estado atual.
+- Plataforma, preços e licença
+- VS Code 1.93 ou mais novo no Windows, macOS ou Linux
+- US$ 29 uma única vez, para uma pessoa
+- US$ 15 por assento extra ao mês, cobrado por ano
+- 4.3.28, lançada em 2 de dezembro de 2026
+- São preços de tabela em dólares americanos no [twinny.dev](https://twinny.dev/#pricing) em 13 de dezembro de 2026. Uma licença adiciona ao gateway políticas de equipe, gravação e plugins; a extensão não precisa dela.
+- **O Twinny está disponível de graça no VS Code Marketplace e no Open VSX, e o código-fonte está no GitHub.**
+- [marketplace.visualstudio.com](https://marketplace.visualstudio.com/items?itemName=rjmacarthy.twinny)
+- [open-vsx.org](https://open-vsx.org/extension/rjmacarthy/twinny)
+- [docs.twinny.dev](https://docs.twinny.dev)
+- Pela linha de comando: `code --install-extension rjmacarthy.twinny`.
+- O Twinny serve a quem quer continuar no VS Code e decidir onde o modelo roda.
+- quer autocompletar e chat de um modelo local com Ollama, LM Studio ou llama.cpp
+- prefere uma extensão de código aberto sem conta
+- quer compartilhar um servidor de modelos em uma equipe pequena
+- está saindo do Continue, cujo repositório não é mais mantido
+- trabalha principalmente em IDEs JetBrains
+- quer um serviço gerenciado, sem montar um servidor de modelos
+- precisa de um agente autônomo maduro: o Twinny marca o modo agente como experimental
+- não consegue rodar um modelo local e não quer usar API hospedada
+- Para que o Twinny não serve
+- **O Twinny é uma escolha fraca se você quer um assistente em nuvem pronto ou um editor diferente do VS Code.**
+- Não vem com modelo: você configura um servidor de modelos ou uma chave de API
+- Não há plugin para JetBrains documentado
+- Modelos locais pequenos costumam usar mal as ferramentas no modo agente, segundo a documentação
+- Velocidade e qualidade do autocompletar dependem do seu hardware e modelo
+- Um mantenedor principal: considere essa dependência em planos de longo prazo de uma equipe
+- Erros comuns ao avaliar o Twinny
+- A maioria dos erros vem de informações de status antigas ou da escolha errada de modelo.
+- Erro 1: confiar em avisos antigos de "arquivado"
+- As versões 4.x saem desde 7 de setembro de 2026. Confira a data do changelog antes de descartar o projeto.
+- Erro 2: usar um modelo instruct para autocompletar
+- O autocompletar precisa de um modelo fill-in-the-middle, em geral uma variante base ou code. Modelos instruct tendem a conversar em vez de completar.
+- Erro 3: achar que tudo é local
+- Se você adicionar um provedor hospedado, os prompts e o código anexado vão para ele. Verifique qual provedor atende cada tarefa.
+- Erro 4: esperar modo agente de um modelo pequeno
+- A documentação recomenda para o modo agente um modelo de código capaz com pelo menos 8k tokens de contexto.
+- **As alternativas mais próximas são Cline, Continue, Tabby e GitHub Copilot; duas das de código aberto não são mais mantidas.**
+- Agente de código autônomo para VS Code e JetBrains, com lançamentos ativos
+- [Review do Cline](/pt/power-local-llm/cline-review)
+- Extensão de autocompletar e chat; repositório sem manutenção
+- [Review do Continue.dev](/pt/power-local-llm/continue-dev-review)
+- Assistente de código auto-hospedado; repositório no GitHub agora arquivado
+- [Review do Tabby](/pt/power-local-llm/tabby-review)
+- Serviço comercial de autocompletar e chat do GitHub
+- O Twinny foca em autocompletar e chat; o Cline, em trabalho de agente em várias etapas. Não é um ranking da PromptQuorum; verifique cada projeto.
+- Sim. A versão 4.3.28 saiu em 2 de dezembro de 2026 e o repositório está aberto no GitHub.
+- Não. O antigo aviso de arquivamento do twinny.dev foi removido e a reescrita 4.x é lançada desde 7 de setembro de 2026.
+- A extensão do VS Code é gratuita e sob licença MIT. O gateway de equipe é grátis para até 5 desenvolvedores; uma licença Personal custa US$ 29 uma vez e cada assento extra de equipe US$ 15 por mês, cobrado por ano.
+- Segundo o projeto, a extensão não tem conta nem telemetria e envia prompts só ao servidor que você configurar. Se adicionar uma API hospedada, ela os recebe.
+- Quais modelos locais funcionam com o Twinny?
+- O guia rápido usa no Ollama qwen2.5-coder:7b-instruct para o chat e qwen2.5-coder:1.5b-base para autocompletar. É possível escolher outros modelos do seu servidor.
+- Quais servidores de modelos o Twinny suporta?
+- Ollama, LM Studio, llama.cpp, QVAC, Oobabooga, LiteLLM, Open WebUI e outros servidores compatíveis com OpenAI, além de várias APIs hospedadas.
+- Como dou ao Twinny acesso ao meu repositório?
+- Abra a pasta do projeto no VS Code. Anexe arquivos com @ no chat, crie o índice do workspace e use @workspace, ou ligue o modo agente, que exige uma pasta aberta.
+- Twinny ou Continue: qual usar?
+- O Twinny continua sendo lançado, enquanto o repositório do Continue informa que não é mais mantido ativamente e está somente leitura. Para uma configuração nova, isso favorece o Twinny.
+- O Twinny suporta IDEs JetBrains?
+- O projeto documenta uma extensão do VS Code e versões para Open VSX, não um plugin JetBrains.
+- O Twinny tem modo agente?
+- Sim, marcado como experimental e desativado por padrão. Ele pode ler, buscar e editar arquivos e executar comandos no workspace.
+- Richard Macarthy (GitHub: rjmacarthy). O repositório foi criado em agosto de 2023.
+- Quais são as alternativas ao Twinny?
+- Cline para trabalho de agente no VS Code ou JetBrains, ou GitHub Copilot como serviço comercial. Tabby e Continue não são mais desenvolvidos ativamente no GitHub.
+- A PromptQuorum testou o Twinny 4?
+- A PromptQuorum não testou o Twinny 4. Este review se baseia no repositório, na documentação, nas páginas das lojas e no twinny.dev.
+- Código-fonte, README, licença MIT e changelog.
+- Recursos e preços de tabela.
+- Configuração, modelos, ajustes e modo agente.
+- https://www.twinny.dev/privacy
+- Página de privacidade do Twinny
+- O que a extensão e o gateway armazenam e enviam.
+- Versão atual e data de lançamento.
+- https://github.com/continuedev/continue
+- Informa que não é mais mantido ativamente.
+- https://github.com/TabbyML/tabby
+- Aparece como arquivado no GitHub.
+- [Review do Cline](/pt/power-local-llm/cline-review): um agente de código autônomo e aberto com suporte a modelos locais.
+- [Review do Tabby](/pt/power-local-llm/tabby-review): o que o assistente auto-hospedado oferecia e como era configurado.
+- [Review do Continue.dev](/pt/power-local-llm/continue-dev-review): contexto sobre a extensão Continue.
+- [Diretório de software de IA local](/pt/directory): o catálogo de ferramentas de IA local da PromptQuorum.
+- مطورون يختارون إضافة VS Code تعمل مع LLM محلية، ومنهم مستخدمو Twinny السابقون الراغبون في معرفة وضعه الحالي
+- مراجعة Twinny: إكمال الشيفرة بالذكاء الاصطناعي المحلي في VS Code
+- مراجعة Twinny 2026: ذكاء محلي في VS Code
+- Twinny إضافة مجانية مفتوحة المصدر (MIT) لبيئة VS Code لإكمال الشيفرة والدردشة والتحرير المضمّن ومراجعة الشيفرة باستخدام LLM محلية، أنشأها Richard Macarthy. حلّت الإصدارات النشطة من النسخة 4 محلّ إشعار الأرشفة السابق. تغطي هذه المراجعة الميزات والإعداد مع Ollama والأسعار والخصوصية والبدائل.
+- Twinny إضافة VS Code مجانية (MIT) لإكمال الشيفرة والدردشة بالذكاء المحلي. النسخة 4 تصدر بنشاط: الإعداد والأسعار والبدائل.
+- **Twinny إضافة مجانية برخصة MIT لبيئة VS Code لإكمال الشيفرة والدردشة مع LLM محلية، وقد عاد تطويرها بنشاط.** صدر أحدث إصدار 4.3.28 في 2 ديسمبر 2026 على VS Code Marketplace وOpen VSX. الإضافة مجانية للأفراد، وتقتصر التراخيص المدفوعة على ميزات بوابة الفرق الاختيارية.
+- هل ما زال Twinny مدعوما، وهل يستحق التثبيت؟
+- نعم، ما زال Twinny مدعوما. صدرت إعادة الكتابة 4.x في 7 سبتمبر 2026، ثم الإصدار 4.3.28 في 2 ديسمبر 2026. ولم يعد إشعار الأرشفة السابق موجودا على twinny.dev. يناسب Twinny المطورين الذين يعملون في VS Code ويريدون الإكمال والدردشة من خادم نماذج يتحكمون فيه.
+- إضافة مجانية برخصة MIT لإصدار VS Code 1.93 أو أحدث
+- أحدث إصدار 4.3.28 صدر في 2 ديسمبر 2026
+- تعمل مع Ollama وLM Studio وllama.cpp والخوادم المتوافقة مع OpenAI
+- إكمال الشيفرة والدردشة والتحرير المضمّن ومراجعة الشيفرة ووضع وكيل تجريبي
+- بلا حساب وبلا قياس عن بُعد بحسب المشروع
+- كيفية إعداد Twinny مع Ollama
+- النقاط الرئيسية: Twinny باختصار
+- Twinny إضافة VS Code مجانية برخصة MIT لإكمال الشيفرة والدردشة والتحرير المضمّن ومراجعة الشيفرة عبر خادم النماذج الذي تختاره، وتصدر سلسلة 4.x بنشاط.
+- يضيف Twinny إلى VS Code اقتراحات للشيفرة ولوحة دردشة. يمكن تشغيل النموذج اللغوي على حاسوبك عبر أداة مثل Ollama، فلا تحتاج شيفرتك إلى الذهاب إلى مزود سحابي.
+- الشيفرة المصدرية: [github.com/twinnydotdev/twinny](https://github.com/twinnydotdev/twinny) برخصة MIT
+- أنشأها Richard Macarthy (على GitHub: rjmacarthy)، ويعود المستودع إلى أغسطس 2023
+- أحدث إصدار 4.3.28 صدر في 2 ديسمبر 2026
+- الخوادم المحلية: Ollama وLM Studio وllama.cpp وغيرها من الخوادم المتوافقة مع OpenAI
+- واجهات API المستضافة مثل OpenAI وAnthropic وMistral اختيارية
+- بوابة الفرق اختيارية: مجانية حتى 5 مطورين ومدفوعة بعد ذلك
+- تستند هذه المراجعة إلى المستودع وسجل التغييرات والوثائق وصفحات المتاجر وصفحتي الأسعار والخصوصية على twinny.dev. لم تختبر PromptQuorum إصدار Twinny 4.
+- **Twinny مساعد برمجة مفتوح المصدر يعمل داخل Visual Studio Code ويرسل المطالبات إلى خادم النماذج الذي تختاره.** قد يكون الخادم على حاسوبك أو على جهاز آخر لك أو على بوابة مشتركة للفريق أو لدى API مستضافة.
+- نوع المنتج: إضافة VS Code وبوابة اختيارية للفرق اسمها twinny-server
+- المطوّر: Richard Macarthy، ويذكر ملف README أن شخصا واحدا يكتبه ويصونه منذ 2023
+- الترخيص: MIT بحسب ملف LICENSE في المستودع
+- التكلفة: الإضافة مجانية للأفراد
+- الاهتمام على GitHub: ${starsFor('ar')('twinny')} نجمة
+- يعمل Twinny في VS Code وفي النسخ التي تستخدم Open VSX مثل VSCodium. ولا يوثّق المشروع إضافة لبيئات JetBrains.
+- **يغطي Twinny الإكمال المضمّن والدردشة والتحرير المضمّن ومراجعة الشيفرة ورسائل commit، إضافة إلى وضع وكيل تجريبي.**
+- إكمال الشيفرة: اقتراحات fill-in-the-middle تظهر كنص شبحي أثناء الكتابة
+- التحرير المضمّن: اضغط Ctrl+I وصف التغيير ثم اقبل أو ارفض كل مقطع
+- الدردشة: أرفق الملفات والرموز والمشكلات وgit diff أو مخرجات الطرفية عبر @
+- فهرس مساحة العمل: بحث بالكلمات والمتجهات يُستخدم في الدردشة عبر @workspace
+- مراجعة الشيفرة: شجرة العمل أو فرع أو طلب سحب على GitHub
+- وضع الوكيل (تجريبي): يقرأ النموذج الملفات ويعدّلها وينفّذ الأوامر
+- وأيضا: رسائل commit وأوامر طرفية من وصف وقوالب مطالبات قابلة للتعديل
+- وضع الوكيل معطّل افتراضيا. تقول الوثائق إنه يحتاج إلى نموذج برمجة قوي مثل qwen3-coder:30b مع سياق لا يقل عن 8k رمز.
+- كيفية إعداد Twinny مع Ollama
+- **ثبّت Ollama ونزّل نموذجا للدردشة وآخر للإكمال ثم ثبّت Twinny، فهو يبحث عن خادم نماذج محلي عند التشغيل الأول.**
+- ثبّت [Ollama](https://ollama.com) ونفّذ `ollama pull qwen2.5-coder:7b-instruct` للدردشة والتحرير
+- نفّذ `ollama pull qwen2.5-coder:1.5b-base` للإكمال الذي يحتاج إلى نموذج fill-in-the-middle
+- اختياري: `ollama pull nomic-embed-text` لفهرس مساحة العمل
+- ثبّت Twinny من Marketplace أو Open VSX وافتح الشريط الجانبي
+- تأكد في تبويب Providers أن الإكمال يستخدم نموذج base لا instruct
+- هل الاقتراحات بطيئة؟ خفّض `twinny.numPredictFim` (الافتراضي 512) أو استخدم نموذجا أصغر. يحدد `twinny.debounceWait` (الافتراضي 300 ms) مهلة ما قبل الطلب. راجع [وثائق إكمال الشيفرة](https://docs.twinny.dev/features/code-completion/).
+- هل أُرشف Twinny؟ النسخة 4 حلّت محلّ الإشعار القديم
+- **لا. Twinny غير مؤرشف: مستودع GitHub مفتوح، وأُعيدت كتابة الإضافة بإصدار 4.x في سبتمبر 2026.**
+- كان twinny.dev يعرض سابقا إشعارا يصف المشروع بأنه مؤرشف ويشير إلى مشروع آخر اسمه Mia
+- لم يعد الإشعار موجودا على الموقع الذي يقدّم الآن Twinny 4
+- آخر إصدار 3.x على GitHub وهو v3.23.0 مؤرخ في 15 أبريل 2025
+- الإصدار 4.0.0 مؤرخ في 7 سبتمبر 2026 ويصف نفسه بأنه إعادة كتابة
+- الإصدار 4.3.28 مؤرخ في 2 ديسمبر 2026 بحسب سجل التغييرات ومتجري الإضافات
+- قد تظل أدلة وفهارس كُتبت قبل إصدارات 4.x تصف Twinny بأنه مؤرشف أو متروك. راجع [سجل التغييرات](https://github.com/twinnydotdev/twinny/blob/main/CHANGELOG.md) لمعرفة الوضع الحالي.
+- VS Code 1.93 أو أحدث على Windows أو macOS أو Linux
+- $15 لكل مقعد إضافي شهريا بفوترة سنوية
+- 4.3.28 صدر في 2 ديسمبر 2026
+- الأسعار هي أسعار القائمة بالدولار الأمريكي على [twinny.dev](https://twinny.dev/#pricing) في 13 ديسمبر 2026. يضيف الترخيص إلى البوابة سياسات الفريق والتسجيل والملحقات، أما الإضافة نفسها فلا تحتاجه.
+- **يتوفر Twinny مجانا على VS Code Marketplace وOpen VSX، وشيفرته المصدرية على GitHub.**
+- [marketplace.visualstudio.com](https://marketplace.visualstudio.com/items?itemName=rjmacarthy.twinny)
+- [open-vsx.org](https://open-vsx.org/extension/rjmacarthy/twinny)
+- مستودع GitHub (الشيفرة المصدرية، MIT)
+- [docs.twinny.dev](https://docs.twinny.dev)
+- من سطر الأوامر: `code --install-extension rjmacarthy.twinny`.
+- يناسب Twinny المطورين الذين يريدون البقاء في VS Code وتحديد مكان تشغيل النموذج بأنفسهم.
+- تريد الإكمال والدردشة من نموذج محلي عبر Ollama أو LM Studio أو llama.cpp
+- تفضّل إضافة مفتوحة المصدر بلا حساب
+- تريد مشاركة خادم نماذج واحد في فريق صغير
+- تنتقل من Continue الذي لم يعد مستودعه مصانا
+- تعمل أساسا في بيئات JetBrains
+- تريد خدمة مُدارة دون إعداد خادم نماذج
+- تحتاج إلى وكيل مستقل ناضج، إذ يصف Twinny وضع الوكيل بأنه تجريبي
+- لا تستطيع تشغيل نموذج محليا ولا تريد استخدام API مستضافة
+- **Twinny خيار ضعيف إذا أردت مساعدا سحابيا جاهزا أو محررا غير VS Code.**
+- لا يأتي بنموذج مدمج: عليك إعداد خادم نماذج أو مفتاح API
+- لا توجد إضافة JetBrains موثّقة
+- تقول الوثائق إن النماذج المحلية الصغيرة كثيرا ما تستدعي الأدوات بشكل سيئ في وضع الوكيل
+- تعتمد سرعة الإكمال وجودته على عتادك ونموذجك
+- مشرف رئيسي واحد، فخذ هذا الاعتماد في الحسبان عند التخطيط طويل الأمد للفريق
+- أخطاء شائعة عند تقييم Twinny
+- تنشأ معظم الأخطاء من معلومات قديمة عن حالة المشروع أو من اختيار نموذج غير مناسب.
+- الخطأ 1: الاعتماد على تقارير «الأرشفة» القديمة
+- تصدر إصدارات 4.x منذ 7 سبتمبر 2026. تحقق من تاريخ سجل التغييرات قبل استبعاد المشروع.
+- الخطأ 2: استخدام نموذج instruct للإكمال
+- يحتاج الإكمال التلقائي إلى نموذج fill-in-the-middle، وعادة نسخة base أو code. أما نماذج instruct فتميل إلى المحادثة بدل الإكمال.
+- الخطأ 3: افتراض أن كل شيء محلي
+- إذا أضفت مزودا مستضافا فستُرسل المطالبات والشيفرة المرفقة إليه. تحقق من المزود المستخدم لكل مهمة.
+- الخطأ 4: توقع وضع الوكيل من نموذج صغير
+- توصي الوثائق لوضع الوكيل بنموذج برمجة قوي بسياق لا يقل عن 8k رمز.
+- **أقرب البدائل هي Cline وContinue وTabby وGitHub Copilot، ولم يعد اثنان من المشاريع المفتوحة مصانين.**
+- وكيل برمجة مستقل لـ VS Code وJetBrains بإصدارات نشطة
+- إضافة إكمال ودردشة، ولم يعد مستودعها مصانا
+- مساعد برمجة مستضاف ذاتيا، ومستودعه على GitHub مؤرشف الآن
+- خدمة تجارية للإكمال والدردشة من GitHub
+- يركز Twinny على الإكمال والدردشة، ويركز Cline على عمل الوكيل متعدد الخطوات. هذا ليس تصنيفا من PromptQuorum، فتحقق من كل مشروع.
+- نعم. صدر الإصدار 4.3.28 في 2 ديسمبر 2026 والمستودع مفتوح على GitHub.
+- لا. أُزيل إشعار الأرشفة السابق من twinny.dev، وتصدر إعادة الكتابة 4.x منذ 7 سبتمبر 2026.
+- إضافة VS Code مجانية برخصة MIT. بوابة الفريق مجانية حتى 5 مطورين، وترخيص Personal بسعر $29 مرة واحدة، وكل مقعد فريق إضافي $15 شهريا بفوترة سنوية.
+- هل يحافظ Twinny على الخصوصية؟
+- بحسب المشروع لا حساب ولا قياس عن بُعد، ولا تُرسل المطالبات إلا إلى الخادم الذي تضبطه. وإذا أضفت API مستضافة فإنها تستقبلها.
+- ما النماذج المحلية التي تعمل مع Twinny؟
+- يستخدم دليل البدء عبر Ollama النموذج qwen2.5-coder:7b-instruct للدردشة وqwen2.5-coder:1.5b-base للإكمال، ويمكن اختيار نماذج أخرى يشغلها خادمك.
+- ما خوادم النماذج التي يدعمها Twinny؟
+- Ollama وLM Studio وllama.cpp وQVAC وOobabooga وLiteLLM وOpen WebUI وغيرها من الخوادم المتوافقة مع OpenAI، إضافة إلى عدة واجهات API مستضافة.
+- كيف أمنح Twinny الوصول إلى مستودعي؟
+- افتح مجلد المشروع في VS Code. أرفق الملفات في الدردشة عبر @، أو أنشئ فهرس مساحة العمل واستخدم @workspace، أو فعّل وضع الوكيل الذي يتطلب مجلدا مفتوحا.
+- Twinny أم Continue: أيهما أستخدم؟
+- ما زال Twinny يصدر إصدارات، بينما يذكر مستودع Continue أنه لم يعد يُصان بنشاط وأنه للقراءة فقط. وهذا يرجّح Twinny لأي إعداد جديد.
+- يوثّق المشروع إضافة VS Code ونسخ Open VSX، ولا يوثّق إضافة JetBrains.
+- نعم، وهو موسوم بأنه تجريبي ومعطّل افتراضيا. يستطيع قراءة الملفات والبحث فيها وتعديلها وتنفيذ الأوامر في مساحة العمل.
+- Richard Macarthy (على GitHub: rjmacarthy). أُنشئ المستودع في أغسطس 2023.
+- Cline لعمل الوكيل في VS Code أو JetBrains، أو GitHub Copilot كخدمة تجارية. أما Tabby وContinue فلم يعودا يُطوَّران بنشاط على GitHub.
+- هل اختبرت PromptQuorum إصدار Twinny 4؟
+- لم تختبر PromptQuorum إصدار Twinny 4. تعتمد هذه المراجعة على المستودع والوثائق وصفحات المتاجر وtwinny.dev.
+- الشيفرة المصدرية وREADME ورخصة MIT وسجل التغييرات.
+- الإعداد والنماذج والخيارات ووضع الوكيل.
+- https://www.twinny.dev/privacy
+- ما تخزّنه الإضافة والبوابة وما ترسلانه.
+- الإصدار الحالي وتاريخ صدوره.
+- https://github.com/continuedev/continue
+- يذكر أنه لم يعد يُصان بنشاط.
+- https://github.com/TabbyML/tabby
+- [مراجعة Cline](/ar/power-local-llm/cline-review): وكيل برمجة مستقل مفتوح المصدر يدعم النماذج المحلية.
+- [مراجعة Tabby](/ar/power-local-llm/tabby-review): ما قدّمه المساعد المستضاف ذاتيا وكيف كان يُعد.
+- [مراجعة Continue.dev](/ar/power-local-llm/continue-dev-review): خلفية عن إضافة Continue.
+- [دليل برامج الذكاء الاصطناعي المحلي](/ar/directory): فهرس أدوات الذكاء الاصطناعي المحلي في PromptQuorum.
+- VS Code용 로컬 LLM 코딩 확장을 고르는 개발자와 Twinny의 현재 상태를 확인하려는 기존 사용자
+- Twinny 리뷰: VS Code에서 쓰는 로컬 AI 코드 완성
+- Twinny 리뷰 2026: VS Code 로컬 AI 코딩
+- Twinny는 로컬 LLM으로 코드 완성, 채팅, 인라인 편집, 코드 리뷰를 제공하는 무료 오픈소스(MIT) VS Code 확장입니다. Richard Macarthy가 만들었습니다. 이전 아카이브 공지는 사라졌고 버전 4가 활발히 출시되고 있습니다. 이 리뷰는 기능, Ollama 설정, 가격, 개인정보, 대안을 다룹니다.
+- Twinny는 로컬 AI 코드 완성과 채팅을 제공하는 무료 VS Code 확장(MIT)입니다. 버전 4가 활발히 업데이트됩니다. 설정, 가격, 대안을 정리합니다.
+- **Twinny는 로컬 LLM으로 코드 완성과 채팅을 제공하는 무료 MIT 라이선스 VS Code 확장이며, 다시 활발히 개발되고 있습니다.** 최신 버전 4.3.28은 2026년 12월 2일에 VS Code Marketplace와 Open VSX에 출시되었습니다. 개인에게는 확장이 무료이고, 유료 라이선스는 선택 사항인 팀 게이트웨이 기능에만 해당합니다.
+- Twinny는 아직 유지보수되며 설치할 만합니까?
+- 네, 유지보수되고 있습니다. 4.x 재작성 버전이 2026년 9월 7일에 나왔고 2026년 12월 2일에 4.3.28이 출시되었습니다. twinny.dev의 이전 아카이브 공지는 사라졌습니다. VS Code에서 작업하며 직접 관리하는 모델 서버로 완성과 채팅을 쓰려는 개발자에게 적합합니다.
+- VS Code 1.93 이상용 무료 MIT 라이선스 확장
+- 최신 버전 4.3.28, 2026년 12월 2일 출시
+- Ollama, LM Studio, llama.cpp, OpenAI 호환 서버 지원
+- 코드 완성, 채팅, 인라인 편집, 코드 리뷰, 실험적 에이전트 모드
+- Twinny는 선택한 모델 서버로 코드 완성, 채팅, 인라인 편집, 코드 리뷰를 수행하는 무료 MIT 라이선스 VS Code 확장이며, 4.x 버전이 활발히 출시되고 있습니다.
+- Twinny는 VS Code에 코드 제안과 채팅 창을 추가합니다. 언어 모델은 Ollama 같은 도구로 본인 컴퓨터에서 실행할 수 있어 코드를 클라우드 업체에 보내지 않아도 됩니다.
+- 소스 코드: [github.com/twinnydotdev/twinny](https://github.com/twinnydotdev/twinny), MIT 라이선스
+- Richard Macarthy(GitHub: rjmacarthy)가 만들었으며 저장소는 2023년 8월에 생성됨
+- 최신 버전 4.3.28, 2026년 12월 2일 출시
+- 로컬 서버: Ollama, LM Studio, llama.cpp 및 기타 OpenAI 호환 서버
+- OpenAI, Anthropic, Mistral 같은 호스팅 API는 선택 사항
+- 선택형 팀 게이트웨이: 개발자 5명까지 무료, 초과분은 유료
+- 이 리뷰는 Twinny 저장소, 변경 이력, 문서, 스토어 정보, twinny.dev의 가격 및 개인정보 페이지를 바탕으로 합니다. PromptQuorum은 Twinny 4를 테스트하지 않았습니다.
+- **Twinny는 Visual Studio Code 안에서 실행되며 선택한 모델 서버로 프롬프트를 보내는 오픈소스 코딩 도우미입니다.** 서버는 본인 컴퓨터, 다른 기기, 팀 공유 게이트웨이, 호스팅 API 중 어디에나 둘 수 있습니다.
+- 제품 형태: VS Code 확장과 팀용 선택형 게이트웨이 twinny-server
+- 제작자: Richard Macarthy. README에 따르면 2023년부터 한 사람이 작성하고 관리합니다
+- 라이선스: 저장소 LICENSE 파일 기준 MIT
+- GitHub 관심도: 별 ${starsFor('ko')('twinny')}개
+- Twinny는 VS Code와 VSCodium처럼 Open VSX를 쓰는 빌드에서 작동합니다. JetBrains 플러그인은 문서에 없습니다.
+- **인라인 완성, 채팅, 인라인 편집, 코드 리뷰, 커밋 메시지를 지원하며 실험적 에이전트 모드도 있습니다.**
+- 코드 완성: 입력 중 fill-in-the-middle 제안을 고스트 텍스트로 표시
+- 인라인 편집: Ctrl+I를 눌러 변경을 설명하고 구간별로 수락 또는 거절
+- 채팅: @로 파일, 심볼, 문제, git diff, 터미널 출력을 첨부
+- 워크스페이스 인덱스: 키워드와 벡터 검색을 채팅에서 @workspace로 사용
+- 코드 리뷰: 작업 트리, 브랜치 또는 GitHub 풀 리퀘스트
+- 에이전트 모드(실험적): 모델이 파일을 읽고 수정하며 명령을 실행
+- 기타: 커밋 메시지, 설명으로 터미널 명령 생성, 편집 가능한 프롬프트 템플릿
+- 에이전트 모드는 기본적으로 꺼져 있습니다. 문서에 따르면 qwen3-coder:30b 같은 성능 좋은 코딩 모델과 8k 토큰 이상의 컨텍스트가 필요합니다.
+- **Ollama를 설치하고 채팅 모델과 완성 모델을 하나씩 받은 뒤 Twinny를 설치합니다. 첫 실행 때 로컬 모델 서버를 찾습니다.**
+- [Ollama](https://ollama.com)를 설치하고 채팅·편집용으로 `ollama pull qwen2.5-coder:7b-instruct` 실행
+- 완성에는 fill-in-the-middle 모델이 필요하므로 `ollama pull qwen2.5-coder:1.5b-base` 실행
+- 선택: 워크스페이스 인덱스용 `ollama pull nomic-embed-text`
+- Marketplace 또는 Open VSX에서 Twinny를 설치하고 사이드바를 엽니다
+- Providers 탭에서 완성에 instruct가 아닌 base 모델이 쓰이는지 확인합니다
+- 제안이 느리다면 `twinny.numPredictFim`(기본값 512)을 낮추거나 더 작은 모델을 쓰십시오. `twinny.debounceWait`(기본값 300 ms)은 요청 전 대기 시간입니다. [코드 완성 문서](https://docs.twinny.dev/features/code-completion/)를 참고하십시오.
+- Twinny는 아카이브되었습니까? 버전 4가 이전 공지를 대체했습니다
+- **아닙니다. Twinny는 아카이브되지 않았습니다. GitHub 저장소는 열려 있고 2026년 9월에 4.x로 재작성되었습니다.**
+- 이전에 twinny.dev에는 프로젝트가 아카이브되었다고 알리며 다른 프로젝트 Mia를 가리키는 공지가 있었습니다
+- 그 공지는 이제 사이트에 없으며 현재 Twinny 4를 소개합니다
+- GitHub의 마지막 3.x 버전 v3.23.0의 날짜는 2025년 4월 15일입니다
+- 버전 4.0.0의 날짜는 2026년 9월 7일이며 재작성 버전이라고 설명합니다
+- 변경 이력과 두 확장 스토어에 따르면 4.3.28의 날짜는 2026년 12월 2일입니다
+- 4.x 이전에 작성된 안내서나 목록에는 여전히 아카이브 또는 유지보수 중단으로 적혀 있을 수 있습니다. 현재 상태는 [변경 이력](https://github.com/twinnydotdev/twinny/blob/main/CHANGELOG.md)에서 확인하십시오.
+- Windows, macOS, Linux의 VS Code 1.93 이상
+- 가격은 2026년 12월 13일 [twinny.dev](https://twinny.dev/#pricing)에 게시된 미국 달러 정가입니다. 라이선스는 게이트웨이에 팀 정책, 기록, 플러그인을 추가하며 확장 자체에는 필요하지 않습니다.
+- **Twinny는 VS Code Marketplace와 Open VSX에서 무료로 받을 수 있으며 소스 코드는 GitHub에 있습니다.**
+- [marketplace.visualstudio.com](https://marketplace.visualstudio.com/items?itemName=rjmacarthy.twinny)
+- [open-vsx.org](https://open-vsx.org/extension/rjmacarthy/twinny)
+- [docs.twinny.dev](https://docs.twinny.dev)
+- 명령줄 설치: `code --install-extension rjmacarthy.twinny`.
+- VS Code를 계속 쓰면서 모델을 어디서 실행할지 직접 정하려는 개발자에게 맞습니다.
+- Ollama, LM Studio, llama.cpp의 로컬 모델로 완성과 채팅을 원합니다
+- 소규모 팀에서 모델 서버 하나를 공유하려 합니다
+- 저장소 유지보수가 끝난 Continue에서 옮기려 합니다
+- 모델 서버 없이 쓰는 관리형 서비스를 원합니다
+- 성숙한 자율 에이전트가 필요합니다. Twinny의 에이전트 모드는 실험적입니다
+- 로컬에서 모델을 돌릴 수 없고 호스팅 API도 원하지 않습니다
+- **바로 쓰는 클라우드 도우미나 VS Code 외의 편집기를 원한다면 Twinny는 적합하지 않습니다.**
+- 모델이 포함되지 않아 모델 서버나 API 키를 직접 설정해야 합니다
+- 문서에 따르면 작은 로컬 모델은 에이전트 모드에서 도구 호출을 자주 잘못합니다
+- 완성 속도와 품질은 하드웨어와 모델에 달려 있습니다
+- 주 관리자가 한 명이므로 팀의 장기 사용 계획에서 이 의존성을 고려해야 합니다
+- 대부분의 실수는 오래된 상태 정보나 잘못된 모델 선택에서 비롯됩니다.
+- 4.x 버전은 2026년 9월 7일부터 출시되고 있습니다. 제외하기 전에 변경 이력의 날짜를 확인하십시오.
+- 자동 완성에는 fill-in-the-middle 모델이 필요하며 보통 base 또는 code 변형입니다. instruct 모델은 완성 대신 대화하려는 경향이 있습니다.
+- 호스팅 제공업체를 추가하면 프롬프트와 첨부 코드가 그 업체로 전송됩니다. 작업별 제공업체를 확인하십시오.
+- 문서는 에이전트 모드에 8k 토큰 이상의 컨텍스트를 가진 성능 좋은 코딩 모델을 권장합니다.
+- **가장 가까운 대안은 Cline, Continue, Tabby, GitHub Copilot이며 오픈소스 중 두 개는 더 이상 유지보수되지 않습니다.**
+- VS Code와 JetBrains용 자율 코딩 에이전트, 활발히 출시 중
+- 셀프 호스팅 코딩 도우미, GitHub 저장소는 현재 아카이브됨
+- Twinny는 완성과 채팅, Cline은 여러 단계의 에이전트 작업이 중심입니다. PromptQuorum 순위가 아니므로 각 프로젝트를 확인하십시오.
+- 네. 4.3.28이 2026년 12월 2일에 출시되었고 GitHub 저장소가 열려 있습니다.
+- 아닙니다. twinny.dev의 이전 공지는 삭제되었고 2026년 9월 7일부터 4.x 재작성 버전이 출시되고 있습니다.
+- VS Code 확장은 MIT 라이선스로 무료입니다. 팀 게이트웨이는 개발자 5명까지 무료이며, Personal 라이선스는 일회성 $29, 추가 팀 좌석은 연간 청구로 월 $15입니다.
+- 프로젝트에 따르면 계정과 원격 측정이 없고 프롬프트는 설정한 서버로만 전송됩니다. 호스팅 API를 추가하면 해당 API가 받습니다.
+- Twinny에서 쓸 수 있는 로컬 모델은 무엇입니까?
+- 빠른 시작 문서는 Ollama에서 채팅에 qwen2.5-coder:7b-instruct, 완성에 qwen2.5-coder:1.5b-base를 사용합니다. 서버의 다른 모델도 선택할 수 있습니다.
+- Twinny가 지원하는 모델 서버는 무엇입니까?
+- Ollama, LM Studio, llama.cpp, QVAC, Oobabooga, LiteLLM, Open WebUI 등 OpenAI 호환 서버와 여러 호스팅 API입니다.
+- Twinny에 저장소 접근 권한을 어떻게 줍니까?
+- VS Code에서 프로젝트 폴더를 여십시오. 채팅에서 @로 파일을 첨부하거나, 워크스페이스 인덱스를 만들어 @workspace를 쓰거나, 폴더가 열려 있어야 하는 에이전트 모드를 켜십시오.
+- Twinny와 Continue 중 무엇을 써야 합니까?
+- Twinny는 계속 출시되는 반면 Continue 저장소는 더 이상 활발히 유지보수되지 않으며 읽기 전용이라고 밝힙니다. 새로 구성한다면 Twinny가 유리합니다.
+- 문서에는 VS Code 확장과 Open VSX 빌드만 있고 JetBrains 플러그인은 없습니다.
+- 네. 실험적 기능이며 기본적으로 꺼져 있습니다. 워크스페이스의 파일을 읽고 검색·수정하며 명령을 실행할 수 있습니다.
+- Richard Macarthy(GitHub: rjmacarthy)입니다. 저장소는 2023년 8월에 생성되었습니다.
+- VS Code나 JetBrains의 에이전트 작업에는 Cline, 상용 서비스로는 GitHub Copilot이 있습니다. Tabby와 Continue는 GitHub에서 더 이상 활발히 개발되지 않습니다.
+- PromptQuorum은 Twinny 4를 테스트했습니까?
+- PromptQuorum은 Twinny 4를 테스트하지 않았습니다. 이 리뷰는 저장소, 문서, 스토어 정보, twinny.dev를 바탕으로 합니다.
+- 소스 코드, README, MIT 라이선스, 변경 이력.
+- https://www.twinny.dev/privacy
+- https://github.com/continuedev/continue
+- https://github.com/TabbyML/tabby
+- [Cline 리뷰](/ko/power-local-llm/cline-review): 로컬 모델을 지원하는 오픈소스 자율 코딩 에이전트.
+- [Tabby 리뷰](/ko/power-local-llm/tabby-review): 셀프 호스팅 도우미의 기능과 설정 방법.
+- [Continue.dev 리뷰](/ko/power-local-llm/continue-dev-review): Continue 확장에 대한 배경 정보.
+- [로컬 AI 소프트웨어 디렉터리](/ko/directory): PromptQuorum의 로컬 AI 도구 목록.

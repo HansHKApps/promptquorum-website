@@ -74,10 +74,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'Who created the CO-STAR framework?',
+            'name': 'Where does the CO-STAR framework come from?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR was popularized by Sheila Teo, a public officer at GovTech Singapore, who used it to win GovTech\'s internal prompt engineering competition. It has since spread widely as one of the most-cited structured prompting frameworks, independent of any specific AI vendor or product.',
+              'text': 'GovTech Singapore says that its officers follow the CO-STAR Framework, featured in its Prompt Engineering Playbook, to craft better prompts. The framework is a prompt structure and is not tied to a specific AI vendor or product.',
             },
           },
           {
@@ -93,7 +93,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'How is CO-STAR different from CRAFT?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Both are structured prompt frameworks but with different emphases. CO-STAR (Context, Objective, Style, Tone, Audience, Response) focuses on communication dimensions — who reads it, how it should feel. CRAFT (Context, Role, Action, Format, Target) focuses on task execution — what role the model plays and what action it takes. CO-STAR is better for audience-centric content; CRAFT is better for role-defined tasks.',
+              'text': 'Both are structured prompt frameworks but with different emphases. CO-STAR (Context, Objective, Style, Tone, Audience, Response) focuses on communication dimensions — who reads it, how it should feel. CRAFT (Context, Role, Audience, Format, Tone) has five fields and asks for a role for the model, while CO-STAR states the objective and separates style from tone. CO-STAR is better for audience-centric content; CRAFT suits marketing and communication writing where the role, the reader and the voice matter.',
             },
           },
           {
@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'What are the best alternatives to the CO-STAR framework?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Top alternatives include RTF (Role, Task, Format—simpler, 3 components), CRAFT (Context, Role, Action, Format, Target—task-focused), SPECS (Scope, Purpose, Examples, Constraints, Steps—problem-solving), and TRACE (Think, Reason, Analyze, Conclude, Explain—reasoning-oriented). Choose based on your task type and complexity needs.',
+              'text': 'Top alternatives include RTF (Role, Task, Format—simpler, 3 components), CRAFT (Context, Role, Audience, Format, Tone—marketing and communication writing), SPECS (Scope, Purpose, Examples, Constraints, Steps—problem-solving), and TRACE (Think, Reason, Analyze, Conclude, Explain—reasoning-oriented). Choose based on your task type and complexity needs.',
             },
           },
           {
@@ -149,7 +149,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'How does CO-STAR compare to RISEN, CRAFT, and other prompt frameworks?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR (6 components, audience-centric) is for communication-heavy tasks. CRAFT (5 components, role-focused) is for task execution. RISEN emphasizes role and goals. SPECS focuses on problem-solving with constraints. TRACE adds reasoning transparency. CO-STAR excels when audience, tone, and style matter equally; other frameworks shine for different task profiles.',
+              'text': 'CO-STAR (6 components, audience-centric) is for communication-heavy tasks. CRAFT (5 components, role-focused) is for marketing and communication writing where the reader and the voice matter. RISEN emphasizes role and goals. SPECS focuses on problem-solving with constraints. TRACE adds reasoning transparency. CO-STAR excels when audience, tone, and style matter equally; other frameworks shine for different task profiles.',
             },
           },
         ]
@@ -286,7 +286,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Best for:** Multi-constraint communication tasks (documentation, explainers, onboarding, memos)',
             '**Components:** 6 — more than APE (3), comparable to CRAFT (5) and SPECS (5)',
             '**Minimum viable:** Context + Objective + Response (3 of 6)',
-            '**Key strength:** Audience and Tone awareness — CO-STAR is the most audience-centric framework',
+            '**Key strength:** Audience and Tone awareness — audience and tone each have their own field',
             '**Works on:** All language models — cloud and local',
           ],
         },
@@ -296,7 +296,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Framework', 'Components', 'Focus', 'Best For'],
           rows: [
             { 'Framework': 'CO-STAR', 'Components': '6 (Context, Objective, Style, Tone, Audience, Response)', 'Focus': 'Audience-centric communication', 'Best For': 'Documentation, explainers, customer content' },
-            { 'Framework': 'CRAFT', 'Components': '5 (Context, Role, Action, Format, Target)', 'Focus': 'Role-defined task execution', 'Best For': 'Marketing, channel-specific content' },
+            { 'Framework': 'CRAFT', 'Components': '5 (Context, Role, Audience, Format, Tone)', 'Focus': 'Role, reader and voice', 'Best For': 'Marketing, channel-specific content' },
             { 'Framework': 'SPECS', 'Components': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Focus': 'Problem-solving with examples', 'Best For': 'Analytical tasks, troubleshooting' },
             { 'Framework': 'APE', 'Components': '3 (Analyze, Plan, Execute)', 'Focus': 'Visible reasoning', 'Best For': 'Complex analysis, strategy, code review' },
             { 'Framework': 'RTF', 'Components': '3 (Role, Task, Format)', 'Focus': 'Minimal structure', 'Best For': 'Quick tasks, simple outputs' },
@@ -318,22 +318,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Frequently Asked Questions',
           faqs: [
             { q: 'What does CO-STAR stand for?', a: 'CO-STAR stands for Context, Objective, Style, Tone, Audience, and Response. Each letter represents one component of a structured AI prompt. Together, the six components give the model a complete brief — equivalent to what a human writer would need to produce the right output on the first attempt.' },
-            { q: 'Who created the CO-STAR framework?', a: 'CO-STAR was popularized by Sheila Teo, a public officer at GovTech Singapore, who used it to win GovTech\'s internal prompt engineering competition. It has since spread widely as one of the most-cited structured prompting frameworks, independent of any specific AI vendor or product.' },
+            { q: 'Where does the CO-STAR framework come from?', a: 'GovTech Singapore says that its officers follow the CO-STAR Framework, featured in its Prompt Engineering Playbook, to craft better prompts. The framework is a prompt structure and is not tied to a specific AI vendor or product.' },
             { q: 'When should I use CO-STAR instead of a simpler prompt?', a: 'Use CO-STAR when multiple dimensions matter at once — when the output needs a specific structure AND tone AND must be calibrated for a particular audience. If you only need a factual answer or a simple format, a shorter prompt or single-step approach is sufficient. CO-STAR shines on documentation, customer-facing content, onboarding materials, and multi-stakeholder communications.' },
-            { q: 'How is CO-STAR different from CRAFT?', a: 'Both are structured prompt frameworks but with different emphases. CO-STAR (Context, Objective, Style, Tone, Audience, Response) focuses on communication dimensions — who reads it, how it should feel. CRAFT (Context, Role, Action, Format, Target) focuses on task execution — what role the model plays and what action it takes. CO-STAR is better for audience-centric content; CRAFT is better for role-defined tasks.' },
+            { q: 'How is CO-STAR different from CRAFT?', a: 'Both are structured prompt frameworks but with different emphases. CO-STAR (Context, Objective, Style, Tone, Audience, Response) focuses on communication dimensions — who reads it, how it should feel. CRAFT (Context, Role, Audience, Format, Tone) has five fields and asks for a role for the model, while CO-STAR states the objective and separates style from tone. CO-STAR is better for audience-centric content; CRAFT suits marketing and communication writing where the role, the reader and the voice matter.' },
             { q: 'How is CO-STAR different from SPECS?', a: 'SPECS (Scope, Purpose, Examples, Constraints, Steps) is problem-solving oriented — it starts from a problem and works toward a solution. CO-STAR is communication-oriented — it starts from an audience and works toward the right message. Use SPECS for analytical and problem-solving tasks; use CO-STAR for content creation and communication tasks.' },
             { q: 'Can I use CO-STAR with local models via Ollama?', a: 'Yes. CO-STAR is a prompt-level technique — it works with any model that follows instructions. Local models respond to the same six-component structure. Smaller models may handle fewer constraints simultaneously, so prioritize the most important 3-4 components if you\'re using a model under 7B parameters.' },
             { q: 'Do I need all six CO-STAR components in every prompt?', a: 'No. Context and Objective are essential. Style, Tone, Audience, and Response improve quality but can be omitted for simple tasks. Start with Context + Objective + Response as the minimum viable CO-STAR prompt, then add Style, Tone, and Audience when the output needs calibration.' },
             { q: 'Can I combine CO-STAR with Chain-of-Thought or APE?', a: 'Yes. CO-STAR defines WHAT the model should produce and HOW it should feel. Chain-of-Thought or APE define how the model should THINK. You can use CO-STAR for the brief and add "Think step by step before producing the final response" as an additional instruction. The frameworks are complementary, not competing.' },
             { q: 'How do you use the CO-STAR method to write a prompt?', a: 'Fill out each of the six CO-STAR fields: write the context, state your objective, specify the style (bullets, narrative, steps), choose the tone (formal, casual, technical), identify the audience, and define the response format. You can format them as labeled lines or structured text. Send all six components together as one prompt to the AI model.' },
-            { q: 'What are the best alternatives to the CO-STAR framework?', a: 'Top alternatives include RTF (Role, Task, Format—simpler, 3 components), CRAFT (Context, Role, Action, Format, Target—task-focused), SPECS (Scope, Purpose, Examples, Constraints, Steps—problem-solving), and TRACE (Think, Reason, Analyze, Conclude, Explain—reasoning-oriented). Choose based on your task type and complexity needs.' },
-            { q: 'How does CO-STAR compare to RISEN, CRAFT, and other prompt frameworks?', a: 'CO-STAR (6 components, audience-centric) is for communication-heavy tasks. CRAFT (5 components, role-focused) is for task execution. RISEN emphasizes role and goals. SPECS focuses on problem-solving with constraints. TRACE adds reasoning transparency. CO-STAR excels when audience, tone, and style matter equally; other frameworks shine for different task profiles.' },
+            { q: 'What are the best alternatives to the CO-STAR framework?', a: 'Top alternatives include RTF (Role, Task, Format—simpler, 3 components), CRAFT (Context, Role, Audience, Format, Tone—marketing and communication writing), SPECS (Scope, Purpose, Examples, Constraints, Steps—problem-solving), and TRACE (Think, Reason, Analyze, Conclude, Explain—reasoning-oriented). Choose based on your task type and complexity needs.' },
+            { q: 'How does CO-STAR compare to RISEN, CRAFT, and other prompt frameworks?', a: 'CO-STAR (6 components, audience-centric) is for communication-heavy tasks. CRAFT (5 components, role-focused) is for marketing and communication writing where the reader and the voice matter. RISEN emphasizes role and goals. SPECS focuses on problem-solving with constraints. TRACE adds reasoning transparency. CO-STAR excels when audience, tone, and style matter equally; other frameworks shine for different task profiles.' },
           ],
         },
 
         sources: {
           title: 'Sources',
           items: [
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — the CO-STAR fields as GovTech describes them',
             '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — prompt pattern taxonomy including structured communication patterns',
             '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — structured prompting best practices applicable to CO-STAR',
             '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering) — role, context, and format specification guidance',
@@ -419,10 +420,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'Wer hat das CO-STAR-Framework entwickelt?',
+            'name': 'Woher stammt das CO-STAR-Framework?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR wurde von Sheila Teo bekannt gemacht, einer Beamtin bei GovTech Singapore, die es nutzte, um den internen Prompt-Engineering-Wettbewerb von GovTech zu gewinnen. Seitdem hat es sich als eines der meistzitierten strukturierten Prompting-Frameworks verbreitet, unabhängig von einem bestimmten KI-Anbieter oder Produkt.',
+              'text': 'GovTech Singapore schreibt, dass seine Mitarbeitenden das CO-STAR-Framework aus dem hauseigenen Prompt Engineering Playbook nutzen, um bessere Prompts zu formulieren. Das Framework ist eine Prompt-Struktur und an keinen bestimmten KI-Anbieter und kein Produkt gebunden.',
             },
           },
           {
@@ -438,7 +439,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Wie unterscheidet sich CO-STAR von CRAFT?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Beide sind strukturierte Prompt-Frameworks, aber mit unterschiedlichen Schwerpunkten. CO-STAR (Context, Objective, Style, Tone, Audience, Response) konzentriert sich auf Kommunikationsdimensionen — wer liest es, wie sollte es sich anfühlen. CRAFT (Context, Role, Action, Format, Target) konzentriert sich auf Aufgabenausführung — welche Rolle das Modell spielt und welche Aktion es ergreift. CO-STAR ist besser für zielgruppenorientierte Inhalte; CRAFT ist besser für rollendefinierte Aufgaben.',
+              'text': 'Beide sind strukturierte Prompt-Frameworks, aber mit unterschiedlichen Schwerpunkten. CO-STAR (Context, Objective, Style, Tone, Audience, Response) konzentriert sich auf Kommunikationsdimensionen — wer liest es, wie sollte es sich anfühlen. CRAFT (Context, Role, Audience, Format, Tone) hat fünf Felder und verlangt eine Rolle für das Modell, während CO-STAR das Ziel benennt und Stil vom Ton trennt. CO-STAR ist besser für zielgruppenorientierte Inhalte; CRAFT passt zu Marketing- und Kommunikationstexten, bei denen Rolle, Leser und Tonfall zählen.',
             },
           },
           {
@@ -709,7 +710,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Best für:** Multi-Constraint-Kommunikationsaufgaben (Dokumentation, Erklärungen, Onboarding, Memos)',
             '**Komponenten:** 6 — mehr als APE (3), vergleichbar mit CRAFT (5) und SPECS (5)',
             '**Minimal lebensfähig:** Context + Objective + Response (3 von 6)',
-            '**Kernstärke:** Zielgruppen- und Ton-Bewusstsein — CO-STAR ist das zielgruppenzentrierteste Framework',
+            '**Kernstärke:** Zielgruppen- und Ton-Bewusstsein — Zielgruppe und Ton haben je ein eigenes Feld',
             '**Funktioniert auf:** Alle Sprachmodelle — Cloud und lokal',
           ],
         },
@@ -718,7 +719,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Framework', 'Komponenten', 'Fokus', 'Am besten für'],
           rows: [
             { 'Framework': 'CO-STAR', 'Komponenten': '6 (Context, Objective, Style, Tone, Audience, Response)', 'Fokus': 'Zielgruppenorientierte Kommunikation', 'Am besten für': 'Dokumentation, Erklärungen, Kundeninhalt' },
-            { 'Framework': 'CRAFT', 'Komponenten': '5 (Context, Role, Action, Format, Target)', 'Fokus': 'Rollendefinierte Aufgabenausführung', 'Am besten für': 'Marketing, kanalspezifische Inhalte' },
+            { 'Framework': 'CRAFT', 'Komponenten': '5 (Context, Role, Audience, Format, Tone)', 'Fokus': 'Rolle, Leser und Ton', 'Am besten für': 'Marketing, kanalspezifische Inhalte' },
             { 'Framework': 'SPECS', 'Komponenten': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Fokus': 'Problemlösung mit Beispielen', 'Am besten für': 'Analytische Aufgaben, Fehlerbehebung' },
             { 'Framework': 'APE', 'Komponenten': '3 (Analyze, Plan, Execute)', 'Fokus': 'Sichtbares Reasoning', 'Am besten für': 'Komplexe Analyse, Strategie, Code-Review' },
             { 'Framework': 'RTF', 'Komponenten': '3 (Role, Task, Format)', 'Fokus': 'Minimale Struktur', 'Am besten für': 'Schnelle Aufgaben, einfache Ausgaben' },
@@ -742,8 +743,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'CO-STAR steht für Context (Kontext), Objective (Ziel), Style (Stil), Tone (Ton), Audience (Zielgruppe) und Response (Antwort). Jeder Buchstabe repräsentiert eine Komponente eines strukturierten KI-Prompts. Zusammen bilden die sechs Komponenten ein vollständiges Briefing — entsprechend dem, was ein menschlicher Autor benötigen würde, um beim ersten Versuch die richtige Ausgabe zu produzieren.'
             },
             {
-              q: 'Wer hat das CO-STAR-Framework entwickelt?',
-              a: 'CO-STAR wurde von Sheila Teo bekannt gemacht, einer Beamtin bei GovTech Singapore, die es nutzte, um den internen Prompt-Engineering-Wettbewerb von GovTech zu gewinnen. Seitdem hat es sich als eines der meistzitierten strukturierten Prompting-Frameworks verbreitet, unabhängig von einem bestimmten KI-Anbieter oder Produkt.'
+              q: 'Woher stammt das CO-STAR-Framework?',
+              a: 'GovTech Singapore schreibt, dass seine Mitarbeitenden das CO-STAR-Framework aus dem hauseigenen Prompt Engineering Playbook nutzen, um bessere Prompts zu formulieren. Das Framework ist eine Prompt-Struktur und an keinen bestimmten KI-Anbieter und kein Produkt gebunden.'
             },
             {
               q: 'Wann sollte ich CO-STAR anstelle eines einfacheren Prompts verwenden?',
@@ -751,7 +752,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Wie unterscheidet sich CO-STAR von CRAFT?',
-              a: 'Beide sind strukturierte Prompt-Frameworks, aber mit unterschiedlichen Schwerpunkten. CO-STAR (Context, Objective, Style, Tone, Audience, Response) konzentriert sich auf Kommunikationsdimensionen — wer liest es, wie sollte es sich anfühlen. CRAFT (Context, Role, Action, Format, Target) konzentriert sich auf Aufgabenausführung — welche Rolle das Modell spielt und welche Aktion es ergreift. CO-STAR ist besser für zielgruppenorientierte Inhalte; CRAFT ist besser für rollendefinierte Aufgaben.'
+              a: 'Beide sind strukturierte Prompt-Frameworks, aber mit unterschiedlichen Schwerpunkten. CO-STAR (Context, Objective, Style, Tone, Audience, Response) konzentriert sich auf Kommunikationsdimensionen — wer liest es, wie sollte es sich anfühlen. CRAFT (Context, Role, Audience, Format, Tone) hat fünf Felder und verlangt eine Rolle für das Modell, während CO-STAR das Ziel benennt und Stil vom Ton trennt. CO-STAR ist besser für zielgruppenorientierte Inhalte; CRAFT passt zu Marketing- und Kommunikationstexten, bei denen Rolle, Leser und Tonfall zählen.'
             },
             {
               q: 'Wie unterscheidet sich CO-STAR von SPECS?',
@@ -782,6 +783,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         quellen: {
           title: 'Quellen',
           items: [
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — die CO-STAR-Felder in der Beschreibung von GovTech (englisch)',
             '[White et al. (2023). „A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — Taxonomie von Prompt-Mustern, einschließlich strukturierter Kommunikationsmuster',
             '[Anthropic. „Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — Best Practices für strukturierte Prompting, anwendbar auf CO-STAR',
             '[OpenAI. „Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering) — Anleitung zu Rolle, Kontext und Format-Spezifikation',
@@ -885,10 +887,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': '¿Quién creó el framework CO-STAR?',
+            'name': '¿De dónde procede el framework CO-STAR?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR fue popularizado por Sheila Teo, funcionaria pública de GovTech Singapur, quien lo usó para ganar la competencia interna de ingeniería de prompts de GovTech. Desde entonces se ha difundido ampliamente como uno de los frameworks de prompting estructurado más citados, independiente de cualquier proveedor o producto de IA específico.',
+              'text': 'GovTech Singapur indica que su personal sigue el framework CO-STAR, incluido en su Prompt Engineering Playbook, para redactar mejores prompts. El framework es una estructura de prompt y no está ligado a ningún proveedor ni producto de IA concreto.',
             },
           },
           {
@@ -904,7 +906,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': '¿En qué se diferencia CO-STAR de CRAFT?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ambos son frameworks de prompt estructurados pero con diferentes énfasis. CO-STAR (Contexto, Objetivo, Estilo, Tono, Audiencia, Respuesta) se centra en las dimensiones de comunicación — quién lo lee, cómo debe sentirse. CRAFT (Contexto, Rol, Acción, Formato, Objetivo) se centra en la ejecución de tareas — qué rol juega el modelo y qué acción realiza. CO-STAR es mejor para contenido orientado a la audiencia; CRAFT es mejor para tareas definidas por rol.',
+              'text': 'Ambos son frameworks de prompt estructurados pero con diferentes énfasis. CO-STAR (Contexto, Objetivo, Estilo, Tono, Audiencia, Respuesta) se centra en las dimensiones de comunicación — quién lo lee, cómo debe sentirse. CRAFT (Contexto, Rol, Audiencia, Formato, Tono) tiene cinco campos y pide un rol para el modelo, mientras que CO-STAR indica el objetivo y separa el estilo del tono. CO-STAR es mejor para contenido orientado a la audiencia; CRAFT encaja en textos de marketing y comunicación donde importan el rol, el lector y la voz.',
             },
           },
           {
@@ -1040,7 +1042,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': '¿Cuáles son las mejores alternativas al framework CO-STAR?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Las principales alternativas incluyen RTF (Rol, Tarea, Formato — más simple, 3 componentes), CRAFT (Contexto, Rol, Acción, Formato, Objetivo — orientado a tareas), SPECS (Scope, Purpose, Examples, Constraints, Steps — resolución de problemas) y TRACE (Think, Reason, Analyze, Conclude, Explain— orientado al razonamiento). Elige según el tipo de tarea y las necesidades de complejidad.',
+              'text': 'Las principales alternativas incluyen RTF (Rol, Tarea, Formato — más simple, 3 componentes), CRAFT (Contexto, Rol, Audiencia, Formato, Tono — textos de marketing y comunicación), SPECS (Scope, Purpose, Examples, Constraints, Steps — resolución de problemas) y TRACE (Think, Reason, Analyze, Conclude, Explain— orientado al razonamiento). Elige según el tipo de tarea y las necesidades de complejidad.',
             },
           },
         ],
@@ -1177,7 +1179,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Mejor para:** Tareas de comunicación con múltiples restricciones (documentación, explicadores, onboarding, memos)',
             '**Componentes:** 6 — más que APE (3), comparable a CRAFT (5) y SPECS (5)',
             '**Mínimo viable:** Contexto + Objetivo + Respuesta (3 de 6)',
-            '**Fortaleza clave:** Conciencia de Audiencia y Tono — CO-STAR es el framework más centrado en la audiencia',
+            '**Fortaleza clave:** Conciencia de Audiencia y Tono — la audiencia y el tono tienen cada uno su propio campo',
             '**Funciona en:** Todos los modelos de lenguaje — nube y local',
           ],
         },
@@ -1187,7 +1189,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Framework', 'Componentes', 'Enfoque', 'Mejor Para'],
           rows: [
             { 'Framework': 'CO-STAR', 'Componentes': '6 (Contexto, Objetivo, Estilo, Tono, Audiencia, Respuesta)', 'Enfoque': 'Comunicación centrada en la audiencia', 'Mejor Para': 'Documentación, explicadores, contenido para clientes' },
-            { 'Framework': 'CRAFT', 'Componentes': '5 (Contexto, Rol, Acción, Formato, Objetivo)', 'Enfoque': 'Ejecución de tareas definida por rol', 'Mejor Para': 'Marketing, contenido específico por canal' },
+            { 'Framework': 'CRAFT', 'Componentes': '5 (Contexto, Rol, Audiencia, Formato, Tono)', 'Enfoque': 'Rol, lector y voz', 'Mejor Para': 'Marketing, contenido específico por canal' },
             { 'Framework': 'SPECS', 'Componentes': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Enfoque': 'Resolución de problemas con ejemplos', 'Mejor Para': 'Tareas analíticas, resolución de problemas' },
             { 'Framework': 'APE', 'Componentes': '3 (Analizar, Planificar, Ejecutar)', 'Enfoque': 'Razonamiento visible', 'Mejor Para': 'Análisis complejo, estrategia, revisión de código' },
             { 'Framework': 'RTF', 'Componentes': '3 (Rol, Tarea, Formato)', 'Enfoque': 'Estructura mínima', 'Mejor Para': 'Tareas rápidas, outputs simples' },
@@ -1213,8 +1215,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'CO-STAR significa Contexto, Objetivo, Estilo, Tono, Audiencia y Respuesta. Cada letra representa un componente de un prompt de IA estructurado. Juntos, los seis componentes le dan al modelo un brief completo — equivalente a lo que un escritor humano necesitaría para producir el output correcto en el primer intento.'
             },
             {
-              q: '¿Quién creó el framework CO-STAR?',
-              a: 'CO-STAR fue popularizado por Sheila Teo, funcionaria pública de GovTech Singapur, quien lo usó para ganar la competencia interna de ingeniería de prompts de GovTech. Desde entonces se ha difundido ampliamente como uno de los frameworks de prompting estructurado más citados, independiente de cualquier proveedor o producto de IA específico.'
+              q: '¿De dónde procede el framework CO-STAR?',
+              a: 'GovTech Singapur indica que su personal sigue el framework CO-STAR, incluido en su Prompt Engineering Playbook, para redactar mejores prompts. El framework es una estructura de prompt y no está ligado a ningún proveedor ni producto de IA concreto.'
             },
             {
               q: '¿Cuándo debo usar CO-STAR en lugar de un prompt más simple?',
@@ -1222,7 +1224,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '¿En qué se diferencia CO-STAR de CRAFT?',
-              a: 'Ambos son frameworks de prompt estructurados pero con diferentes énfasis. CO-STAR (Contexto, Objetivo, Estilo, Tono, Audiencia, Respuesta) se centra en las dimensiones de comunicación — quién lo lee, cómo debe sentirse. CRAFT (Contexto, Rol, Acción, Formato, Objetivo) se centra en la ejecución de tareas — qué rol juega el modelo y qué acción realiza. CO-STAR es mejor para contenido orientado a la audiencia; CRAFT es mejor para tareas definidas por rol.'
+              a: 'Ambos son frameworks de prompt estructurados pero con diferentes énfasis. CO-STAR (Contexto, Objetivo, Estilo, Tono, Audiencia, Respuesta) se centra en las dimensiones de comunicación — quién lo lee, cómo debe sentirse. CRAFT (Contexto, Rol, Audiencia, Formato, Tono) tiene cinco campos y pide un rol para el modelo, mientras que CO-STAR indica el objetivo y separa el estilo del tono. CO-STAR es mejor para contenido orientado a la audiencia; CRAFT encaja en textos de marketing y comunicación donde importan el rol, el lector y la voz.'
             },
             {
               q: '¿En qué se diferencia CO-STAR de SPECS?',
@@ -1246,6 +1248,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           title: 'Fuentes',
           items: [
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — los campos de CO-STAR según GovTech (en inglés)',
             '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — taxonomía de patrones de prompt incluyendo patrones de comunicación estructurados',
             '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — mejores prácticas de prompting estructurado aplicables a CO-STAR',
             '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering) — orientación de especificación de rol, contexto y formato',
@@ -1293,7 +1296,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: '¿Funciona CO-STAR con modelos locales como Ollama?', a: 'Sí, absolutamente. CO-STAR es una técnica a nivel de prompt — funciona con cualquier modelo que siga instrucciones. Los modelos locales responden a la misma estructura de seis partes. Los modelos más pequeños pueden manejar menos restricciones simultáneamente, así que prioriza los 3-4 componentes más importantes con modelos bajo 7B parámetros.' },
             { q: '¿Qué significa CO-STAR en prompt engineering?', a: 'CO-STAR significa Contexto, Objetivo, Estilo, Tono, Audiencia y Respuesta. Estos seis componentes trabajan juntos para darle al modelo de IA un brief completo. El Contexto proporciona antecedentes, el Objetivo establece el objetivo, el Estilo define la estructura, el Tono establece la voz, la Audiencia aclara quién lo leerá y la Respuesta especifica el formato exacto necesario.' },
             { q: '¿Cómo se usa el método CO-STAR para escribir un prompt?', a: 'Completa cada uno de los seis campos CO-STAR: escribe el contexto, establece tu objetivo, especifica el estilo (puntos, narrativa, pasos), elige el tono (formal, casual, técnico), identifica la audiencia y define el formato de respuesta. Puedes formatearlos como líneas etiquetadas o texto estructurado. Envía los seis componentes juntos como un prompt al modelo de IA.' },
-            { q: '¿Cuáles son las mejores alternativas al framework CO-STAR?', a: 'Las principales alternativas incluyen RTF (Rol, Tarea, Formato — más simple, 3 componentes), CRAFT (Contexto, Rol, Acción, Formato, Objetivo — orientado a tareas), SPECS (Scope, Purpose, Examples, Constraints, Steps — resolución de problemas) y TRACE (Think, Reason, Analyze, Conclude, Explain— orientado al razonamiento). Elige según el tipo de tarea y las necesidades de complejidad.' },
+            { q: '¿Cuáles son las mejores alternativas al framework CO-STAR?', a: 'Las principales alternativas incluyen RTF (Rol, Tarea, Formato — más simple, 3 componentes), CRAFT (Contexto, Rol, Audiencia, Formato, Tono — textos de marketing y comunicación), SPECS (Scope, Purpose, Examples, Constraints, Steps — resolución de problemas) y TRACE (Think, Reason, Analyze, Conclude, Explain— orientado al razonamiento). Elige según el tipo de tarea y las necesidades de complejidad.' },
           ],
         },
       },
@@ -1354,10 +1357,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'من ابتكر إطار CO-STAR؟',
+            'name': 'ما مصدر إطار CO-STAR؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'اشتُهر إطار CO-STAR على يد شيلا تيو، موظفة حكومية في GovTech سنغافورة، التي استخدمته للفوز بمسابقة هندسة الموجّهات الداخلية في GovTech. ومنذ ذلك الحين انتشر على نطاق واسع كواحد من أكثر أطر الموجّهات المنظمة استشهاداً، بمعزل عن أي مزود أو منتج ذكاء اصطناعي محدد.',
+              'text': 'تذكر GovTech سنغافورة أن موظفيها يتبعون إطار CO-STAR الوارد في دليلها Prompt Engineering Playbook لصياغة موجّهات أفضل. الإطار بنية للموجّهات ولا يرتبط بمزود أو منتج ذكاء اصطناعي محدد.',
             },
           },
           {
@@ -1373,7 +1376,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'ما الفرق بين CO-STAR وCRAFT؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'كلاهما إطار منظّم لكن بتركيزات مختلفة. CO-STAR يركّز على أبعاد التواصل — من يقرأه وكيف ينبغي أن يبدو. CRAFT يركّز على تنفيذ المهام — ما الدور وما الإجراء. CO-STAR أنسب للمحتوى الموجّه للجمهور؛ وCRAFT أنسب للمهام المحددة بالدور.',
+              'text': 'كلاهما إطار منظّم لكن بتركيزات مختلفة. CO-STAR يركّز على أبعاد التواصل — من يقرأه وكيف ينبغي أن يبدو. يتكون CRAFT من خمسة حقول (السياق، الدور، الجمهور، التنسيق، النبرة) ويطلب تحديد دور للنموذج، بينما يذكر CO-STAR الهدف ويفصل الأسلوب عن النبرة. CO-STAR أنسب للمحتوى الموجّه للجمهور؛ وCRAFT يلائم كتابة التسويق والتواصل حيث يهم الدور والقارئ والنبرة.',
             },
           },
           {
@@ -1509,7 +1512,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'ما أفضل بدائل إطار CO-STAR؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'تشمل البدائل الرئيسية: RTF (الدور، المهمة، التنسيق — أبسط، 3 مكوّنات)، وCRAFT (السياق، الدور، الإجراء، التنسيق، الهدف — موجّه للمهام)، وSPECS (Scope، Purpose، Examples، Constraints، Steps — حل مشكلات)، وTRACE (Think, Reason, Analyze, Conclude, Explain— موجّه للتفكير). اختر بحسب نوع المهمة واحتياجات التعقيد.',
+              'text': 'تشمل البدائل الرئيسية: RTF (الدور، المهمة، التنسيق — أبسط، 3 مكوّنات)، وCRAFT (السياق، الدور، الجمهور، التنسيق، النبرة — لكتابة التسويق والتواصل)، وSPECS (Scope، Purpose، Examples، Constraints، Steps — حل مشكلات)، وTRACE (Think, Reason, Analyze, Conclude, Explain— موجّه للتفكير). اختر بحسب نوع المهمة واحتياجات التعقيد.',
             },
           },
           {
@@ -1517,7 +1520,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'كيف يقارن CO-STAR بـRISEN وCRAFT وأطر أخرى؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR (6 مكوّنات، مرتكز على الجمهور) مناسب للمهام ذات المحتوى التواصلي العالي. CRAFT (5 مكوّنات، موجّه للدور) مناسب لتنفيذ المهام. RISEN يُركّز على الدور والأهداف. SPECS يركّز على حل المشكلات بقيود. TRACE يضيف الشفافية للتفكير. يتميز CO-STAR حين يهم الجمهور والنبرة والأسلوب بالتساوي.',
+              'text': 'CO-STAR (6 مكوّنات، مرتكز على الجمهور) مناسب للمهام ذات المحتوى التواصلي العالي. CRAFT (5 مكوّنات، موجّه للدور) مناسب لكتابة التسويق والتواصل حيث يهم القارئ والنبرة. RISEN يُركّز على الدور والأهداف. SPECS يركّز على حل المشكلات بقيود. TRACE يضيف الشفافية للتفكير. يتميز CO-STAR حين يهم الجمهور والنبرة والأسلوب بالتساوي.',
             },
           },
         ],
@@ -1652,7 +1655,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**الأفضل لـ:** مهام التواصل ذات القيود المتعددة (التوثيق، الشروح، الإعداد، المذكرات)',
             '**المكوّنات:** 6 — أكثر من APE (3)، ومقارب لـ CRAFT (5) وSPECS (5)',
             '**الحد الأدنى القابل للتطبيق:** السياق + الهدف + الاستجابة (3 من 6)',
-            '**الميزة الرئيسية:** الوعي بالجمهور والنبرة — CO-STAR هو الإطار الأكثر تركيزًا على الجمهور',
+            '**الميزة الرئيسية:** الوعي بالجمهور والنبرة — لكل من الجمهور والنبرة حقل خاص',
             '**يعمل مع:** جميع نماذج اللغة — سحابية ومحلية',
           ],
         },
@@ -1661,7 +1664,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['الإطار', 'المكوّنات', 'التركيز', 'الأفضل لـ'],
           rows: [
             { 'الإطار': 'CO-STAR', 'المكوّنات': '6 (السياق، الهدف، الأسلوب، النبرة، الجمهور، الاستجابة)', 'التركيز': 'التواصل المرتكز على الجمهور', 'الأفضل لـ': 'التوثيق والشروح والمحتوى للعملاء' },
-            { 'الإطار': 'CRAFT', 'المكوّنات': '5 (السياق، الدور، الإجراء، التنسيق، الهدف)', 'التركيز': 'تنفيذ المهام المحدد بالدور', 'الأفضل لـ': 'التسويق والمحتوى المحدد بالقناة' },
+            { 'الإطار': 'CRAFT', 'المكوّنات': '5 (السياق، الدور، الجمهور، التنسيق، النبرة)', 'التركيز': 'الدور والقارئ والنبرة', 'الأفضل لـ': 'التسويق والمحتوى المحدد بالقناة' },
             { 'الإطار': 'SPECS', 'المكوّنات': '5 (Scope، Purpose، Examples، Constraints، Steps)', 'التركيز': 'حل المشكلات بأمثلة', 'الأفضل لـ': 'المهام التحليلية وحل المشكلات' },
             { 'الإطار': 'APE', 'المكوّنات': '3 (تحليل، تخطيط، تنفيذ)', 'التركيز': 'التفكير الظاهر', 'الأفضل لـ': 'التحليل المعقد والاستراتيجية ومراجعة الكود' },
             { 'الإطار': 'RTF', 'المكوّنات': '3 (الدور، المهمة، التنسيق)', 'التركيز': 'بنية بسيطة', 'الأفضل لـ': 'المهام السريعة والمخرجات البسيطة' },
@@ -1685,8 +1688,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'CO-STAR اختصار للسياق والهدف والأسلوب والنبرة والجمهور والاستجابة. يمثّل كل حرف مكوّنًا في موجّه الذكاء الاصطناعي المنظّم. تمنح المكوّنات الست مجتمعةً النموذجَ نبذةً كاملة تعادل ما يحتاجه كاتب بشري لإنتاج المخرجات الصحيحة من المحاولة الأولى.'
             },
             {
-              q: 'من ابتكر إطار CO-STAR؟',
-              a: 'اشتُهر إطار CO-STAR على يد شيلا تيو، موظفة حكومية في GovTech سنغافورة، التي استخدمته للفوز بمسابقة هندسة الموجّهات الداخلية في GovTech. ومنذ ذلك الحين انتشر على نطاق واسع كواحد من أكثر أطر الموجّهات المنظمة استشهاداً، بمعزل عن أي مزود أو منتج ذكاء اصطناعي محدد.'
+              q: 'ما مصدر إطار CO-STAR؟',
+              a: 'تذكر GovTech سنغافورة أن موظفيها يتبعون إطار CO-STAR الوارد في دليلها Prompt Engineering Playbook لصياغة موجّهات أفضل. الإطار بنية للموجّهات ولا يرتبط بمزود أو منتج ذكاء اصطناعي محدد.'
             },
             {
               q: 'متى أستخدم CO-STAR بدلًا من موجّه أبسط؟',
@@ -1694,7 +1697,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'ما الفرق بين CO-STAR وCRAFT؟',
-              a: 'كلاهما إطار منظّم لكن بتركيزات مختلفة. CO-STAR يركّز على أبعاد التواصل — من يقرأه وكيف ينبغي أن يبدو. CRAFT يركّز على تنفيذ المهام — ما الدور وما الإجراء. CO-STAR أنسب للمحتوى الموجّه للجمهور؛ وCRAFT أنسب للمهام المحددة بالدور.'
+              a: 'كلاهما إطار منظّم لكن بتركيزات مختلفة. CO-STAR يركّز على أبعاد التواصل — من يقرأه وكيف ينبغي أن يبدو. يتكون CRAFT من خمسة حقول (السياق، الدور، الجمهور، التنسيق، النبرة) ويطلب تحديد دور للنموذج، بينما يذكر CO-STAR الهدف ويفصل الأسلوب عن النبرة. CO-STAR أنسب للمحتوى الموجّه للجمهور؛ وCRAFT يلائم كتابة التسويق والتواصل حيث يهم الدور والقارئ والنبرة.'
             },
             {
               q: 'ما الفرق بين CO-STAR وSPECS؟',
@@ -1717,6 +1720,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           title: 'المصادر',
           items: [
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — حقول CO-STAR كما تصفها GovTech (بالإنجليزية)',
             '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — تصنيف لأنماط الموجّهات يتضمن أنماط التواصل المنظّم',
             '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — أفضل ممارسات الموجّهات المنظّمة القابلة للتطبيق على CO-STAR',
             '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering) — إرشادات تحديد الدور والسياق والتنسيق',
@@ -1761,8 +1765,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'هل يعمل CO-STAR مع النماذج المحلية مثل Ollama؟', a: 'نعم، تمامًا. CO-STAR تقنية على مستوى الموجّه — تعمل مع أي نموذج يتبع التعليمات. تستجيب النماذج المحلية لنفس البنية المكوّنة من ست أجزاء. أعطِ الأولوية لأهم 3-4 مكوّنات مع النماذج الأقل من 7B معامل.' },
             { q: 'ما معنى CO-STAR في هندسة الموجّهات؟', a: 'CO-STAR اختصار للسياق والهدف والأسلوب والنبرة والجمهور والاستجابة. تعمل هذه المكوّنات الست معًا لمنح نموذج الذكاء الاصطناعي نبذة كاملة. يوفر السياق خلفية المعلومات، ويحدد الهدف الغرض، ويعرّف الأسلوب البنية، وتضبط النبرة الصوت، ويوضّح الجمهور من سيقرأ المحتوى، وتحدد الاستجابة التنسيق المطلوب بالضبط.' },
             { q: 'كيف أستخدم طريقة CO-STAR لكتابة موجّه؟', a: 'أكمل كل حقل من الحقول الست: اكتب السياق، وحدد هدفك، وعيّن الأسلوب (نقاط أو سرد أو خطوات)، واختر النبرة (رسمية أو غير رسمية أو تقنية)، وحدد الجمهور، وعرّف تنسيق الاستجابة. يمكنك تنسيقها كأسطر موسومة أو نص منظّم. أرسل المكوّنات الست معًا كموجّه واحد للنموذج.' },
-            { q: 'ما أفضل بدائل إطار CO-STAR؟', a: 'تشمل البدائل الرئيسية: RTF (الدور، المهمة، التنسيق — أبسط، 3 مكوّنات)، وCRAFT (السياق، الدور، الإجراء، التنسيق، الهدف — موجّه للمهام)، وSPECS (Scope، Purpose، Examples، Constraints، Steps — حل مشكلات)، وTRACE (Think, Reason, Analyze, Conclude, Explain— موجّه للتفكير). اختر بحسب نوع المهمة واحتياجات التعقيد.' },
-            { q: 'كيف يقارن CO-STAR بـRISEN وCRAFT وأطر أخرى؟', a: 'CO-STAR (6 مكوّنات، مرتكز على الجمهور) مناسب للمهام ذات المحتوى التواصلي العالي. CRAFT (5 مكوّنات، موجّه للدور) مناسب لتنفيذ المهام. RISEN يُركّز على الدور والأهداف. SPECS يركّز على حل المشكلات بقيود. TRACE يضيف الشفافية للتفكير. يتميز CO-STAR حين يهم الجمهور والنبرة والأسلوب بالتساوي.' },
+            { q: 'ما أفضل بدائل إطار CO-STAR؟', a: 'تشمل البدائل الرئيسية: RTF (الدور، المهمة، التنسيق — أبسط، 3 مكوّنات)، وCRAFT (السياق، الدور، الجمهور، التنسيق، النبرة — لكتابة التسويق والتواصل)، وSPECS (Scope، Purpose، Examples، Constraints، Steps — حل مشكلات)، وTRACE (Think, Reason, Analyze, Conclude, Explain— موجّه للتفكير). اختر بحسب نوع المهمة واحتياجات التعقيد.' },
+            { q: 'كيف يقارن CO-STAR بـRISEN وCRAFT وأطر أخرى؟', a: 'CO-STAR (6 مكوّنات، مرتكز على الجمهور) مناسب للمهام ذات المحتوى التواصلي العالي. CRAFT (5 مكوّنات، موجّه للدور) مناسب لكتابة التسويق والتواصل حيث يهم القارئ والنبرة. RISEN يُركّز على الدور والأهداف. SPECS يركّز على حل المشكلات بقيود. TRACE يضيف الشفافية للتفكير. يتميز CO-STAR حين يهم الجمهور والنبرة والأسلوب بالتساوي.' },
           ],
         },
       },
@@ -1823,10 +1827,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'Quem criou o framework CO-STAR?',
+            'name': 'De onde vem o framework CO-STAR?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'O CO-STAR foi popularizado por Sheila Teo, funcionária pública do GovTech Singapura, que o usou para vencer a competição interna de engenharia de prompts do GovTech. Desde então, se espalhou amplamente como um dos frameworks de prompting estruturado mais citados, independente de qualquer fornecedor ou produto de IA específico.',
+              'text': 'A GovTech Singapura informa que seus funcionários seguem o framework CO-STAR, apresentado no seu Prompt Engineering Playbook, para escrever prompts melhores. O framework é uma estrutura de prompt e não está ligado a um fornecedor ou produto de IA específico.',
             },
           },
           {
@@ -1842,7 +1846,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Em que o CO-STAR difere do CRAFT?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ambos são frameworks de prompt estruturados mas com ênfases diferentes. CO-STAR (Contexto, Objetivo, Estilo, Tom, Audiência, Resposta) foca nas dimensões de comunicação — quem lê, como deve se sentir. CRAFT (Contexto, Papel, Ação, Formato, Objetivo) foca na execução de tarefas — qual papel o modelo desempenha e que ação realiza.',
+              'text': 'Ambos são frameworks de prompt estruturados mas com ênfases diferentes. CO-STAR (Contexto, Objetivo, Estilo, Tom, Audiência, Resposta) foca nas dimensões de comunicação — quem lê, como deve se sentir. CRAFT (Contexto, Papel, Audiência, Formato, Tom) tem cinco campos e pede um papel para o modelo, enquanto o CO-STAR declara o objetivo e separa o estilo do tom. O CO-STAR é melhor para conteúdo centrado na audiência; o CRAFT serve para textos de marketing e comunicação em que o papel, o leitor e a voz importam.',
             },
           },
           {
@@ -1978,7 +1982,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Quais são as melhores alternativas ao framework CO-STAR?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'As principais alternativas incluem RTF (Papel, Tarefa, Formato — mais simples, 3 componentes), CRAFT (Contexto, Papel, Ação, Formato, Objetivo — orientado a tarefas), SPECS (Scope, Purpose, Examples, Constraints, Steps — resolução de problemas) e TRACE (Think, Reason, Analyze, Conclude, Explain— orientado ao raciocínio).',
+              'text': 'As principais alternativas incluem RTF (Papel, Tarefa, Formato — mais simples, 3 componentes), CRAFT (Contexto, Papel, Audiência, Formato, Tom — textos de marketing e comunicação), SPECS (Scope, Purpose, Examples, Constraints, Steps — resolução de problemas) e TRACE (Think, Reason, Analyze, Conclude, Explain— orientado ao raciocínio).',
             },
           },
           {
@@ -1986,7 +1990,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Como o CO-STAR se compara ao RISEN, CRAFT e outros frameworks?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR (6 componentes, centrado na audiência) é para tarefas com muita comunicação. CRAFT (5 componentes, orientado ao papel) é para a execução de tarefas. RISEN enfatiza o papel e os objetivos. SPECS foca na resolução de problemas com restrições. TRACE adiciona transparência ao raciocínio.',
+              'text': 'CO-STAR (6 componentes, centrado na audiência) é para tarefas com muita comunicação. CRAFT (5 componentes, orientado ao papel) é para textos de marketing e comunicação em que o leitor e a voz importam. RISEN enfatiza o papel e os objetivos. SPECS foca na resolução de problemas com restrições. TRACE adiciona transparência ao raciocínio.',
             },
           },
         ],
@@ -2122,7 +2126,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Melhor para:** Tarefas de comunicação com múltiplas restrições (documentação, explicadores, integração, memorandos)',
             '**Componentes:** 6 — mais que APE (3), comparável a CRAFT (5) e SPECS (5)',
             '**Mínimo viável:** Contexto + Objetivo + Resposta (3 de 6)',
-            '**Ponto forte:** Consciência de Audiência e Tom — CO-STAR é o framework mais centrado na audiência',
+            '**Ponto forte:** Consciência de Audiência e Tom — audiência e tom têm cada um seu próprio campo',
             '**Funciona em:** Todos os modelos de linguagem — nuvem e local',
           ],
         },
@@ -2132,7 +2136,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Framework', 'Componentes', 'Foco', 'Melhor Para'],
           rows: [
             { 'Framework': 'CO-STAR', 'Componentes': '6 (Contexto, Objetivo, Estilo, Tom, Audiência, Resposta)', 'Foco': 'Comunicação centrada na audiência', 'Melhor Para': 'Documentação, explicadores, conteúdo para clientes' },
-            { 'Framework': 'CRAFT', 'Componentes': '5 (Contexto, Papel, Ação, Formato, Objetivo)', 'Foco': 'Execução de tarefas definida por papel', 'Melhor Para': 'Marketing, conteúdo específico por canal' },
+            { 'Framework': 'CRAFT', 'Componentes': '5 (Contexto, Papel, Audiência, Formato, Tom)', 'Foco': 'Papel, leitor e voz', 'Melhor Para': 'Marketing, conteúdo específico por canal' },
             { 'Framework': 'SPECS', 'Componentes': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Foco': 'Resolução de problemas com exemplos', 'Melhor Para': 'Tarefas analíticas, resolução de problemas' },
             { 'Framework': 'APE', 'Componentes': '3 (Analisar, Planejar, Executar)', 'Foco': 'Raciocínio visível', 'Melhor Para': 'Análise complexa, estratégia, revisão de código' },
             { 'Framework': 'RTF', 'Componentes': '3 (Papel, Tarefa, Formato)', 'Foco': 'Estrutura mínima', 'Melhor Para': 'Tarefas rápidas, saídas simples' },
@@ -2158,8 +2162,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'CO-STAR significa Contexto, Objetivo, Estilo, Tom, Audiência e Resposta. Cada letra representa um componente de um prompt de IA estruturado. Juntos, os seis componentes dão ao modelo um briefing completo — equivalente ao que um escritor humano precisaria para produzir a saída correta na primeira tentativa.'
             },
             {
-              q: 'Quem criou o framework CO-STAR?',
-              a: 'O CO-STAR foi popularizado por Sheila Teo, funcionária pública do GovTech Singapura, que o usou para vencer a competição interna de engenharia de prompts do GovTech. Desde então, se espalhou amplamente como um dos frameworks de prompting estruturado mais citados, independente de qualquer fornecedor ou produto de IA específico.'
+              q: 'De onde vem o framework CO-STAR?',
+              a: 'A GovTech Singapura informa que seus funcionários seguem o framework CO-STAR, apresentado no seu Prompt Engineering Playbook, para escrever prompts melhores. O framework é uma estrutura de prompt e não está ligado a um fornecedor ou produto de IA específico.'
             },
             {
               q: 'Quando devo usar CO-STAR em vez de um prompt mais simples?',
@@ -2167,7 +2171,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Em que o CO-STAR difere do CRAFT?',
-              a: 'Ambos são frameworks de prompt estruturados mas com ênfases diferentes. CO-STAR (Contexto, Objetivo, Estilo, Tom, Audiência, Resposta) foca nas dimensões de comunicação — quem lê, como deve se sentir. CRAFT (Contexto, Papel, Ação, Formato, Objetivo) foca na execução de tarefas — qual papel o modelo desempenha e que ação realiza.'
+              a: 'Ambos são frameworks de prompt estruturados mas com ênfases diferentes. CO-STAR (Contexto, Objetivo, Estilo, Tom, Audiência, Resposta) foca nas dimensões de comunicação — quem lê, como deve se sentir. CRAFT (Contexto, Papel, Audiência, Formato, Tom) tem cinco campos e pede um papel para o modelo, enquanto o CO-STAR declara o objetivo e separa o estilo do tom. O CO-STAR é melhor para conteúdo centrado na audiência; o CRAFT serve para textos de marketing e comunicação em que o papel, o leitor e a voz importam.'
             },
             {
               q: 'Em que o CO-STAR difere do SPECS?',
@@ -2191,6 +2195,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           title: 'Fontes',
           items: [
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — os campos do CO-STAR segundo a GovTech (em inglês)',
             '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382)',
             '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com)',
             '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering)',
@@ -2238,8 +2243,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'O CO-STAR funciona com modelos locais como Ollama?', a: 'Sim, absolutamente. CO-STAR é uma técnica no nível do prompt — funciona com qualquer modelo que siga instruções.' },
             { q: 'O que significa CO-STAR em prompt engineering?', a: 'CO-STAR significa Contexto, Objetivo, Estilo, Tom, Audiência e Resposta. Esses seis componentes trabalham juntos para dar ao modelo de IA um briefing completo.' },
             { q: 'Como se usa o método CO-STAR para escrever um prompt?', a: 'Preencha cada um dos seis campos CO-STAR: escreva o contexto, estabeleça seu objetivo, especifique o estilo, escolha o tom, identifique a audiência e defina o formato de resposta. Envie os seis componentes juntos como um prompt ao modelo de IA.' },
-            { q: 'Quais são as melhores alternativas ao framework CO-STAR?', a: 'As principais alternativas incluem RTF (Papel, Tarefa, Formato — mais simples, 3 componentes), CRAFT (Contexto, Papel, Ação, Formato, Objetivo — orientado a tarefas), SPECS (Scope, Purpose, Examples, Constraints, Steps — resolução de problemas) e TRACE (Think, Reason, Analyze, Conclude, Explain— orientado ao raciocínio).' },
-            { q: 'Como o CO-STAR se compara ao RISEN, CRAFT e outros frameworks?', a: 'CO-STAR (6 componentes, centrado na audiência) é para tarefas com muita comunicação. CRAFT (5 componentes, orientado ao papel) é para a execução de tarefas. RISEN enfatiza o papel e os objetivos. SPECS foca na resolução de problemas com restrições. TRACE adiciona transparência ao raciocínio.' },
+            { q: 'Quais são as melhores alternativas ao framework CO-STAR?', a: 'As principais alternativas incluem RTF (Papel, Tarefa, Formato — mais simples, 3 componentes), CRAFT (Contexto, Papel, Audiência, Formato, Tom — textos de marketing e comunicação), SPECS (Scope, Purpose, Examples, Constraints, Steps — resolução de problemas) e TRACE (Think, Reason, Analyze, Conclude, Explain— orientado ao raciocínio).' },
+            { q: 'Como o CO-STAR se compara ao RISEN, CRAFT e outros frameworks?', a: 'CO-STAR (6 componentes, centrado na audiência) é para tarefas com muita comunicação. CRAFT (5 componentes, orientado ao papel) é para textos de marketing e comunicação em que o leitor e a voz importam. RISEN enfatiza o papel e os objetivos. SPECS foca na resolução de problemas com restrições. TRACE adiciona transparência ao raciocínio.' },
           ],
         },
       },
@@ -2296,10 +2301,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'Qui a créé le framework CO-STAR ?',
+            'name': 'D\'où vient le framework CO-STAR ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': "CO-STAR a été popularisé par Sheila Teo, une fonctionnaire de GovTech Singapour, qui l'a utilisé pour remporter le concours interne d'ingénierie de prompts de GovTech. Il s'est depuis largement répandu comme l'un des frameworks de prompting structuré les plus cités, indépendamment de tout fournisseur ou produit IA spécifique.",
+              'text': 'GovTech Singapour indique que ses agents suivent le framework CO-STAR, présenté dans son Prompt Engineering Playbook, pour rédiger de meilleurs prompts. Le framework est une structure de prompt et n\'est lié à aucun fournisseur ni produit IA particulier.',
             },
           },
           {
@@ -2315,7 +2320,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Comment CO-STAR diffère-t-il de CRAFT ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Les deux sont des frameworks structurés mais avec des orientations différentes. CO-STAR (Context, Objective, Style, Tone, Audience, Response) se concentre sur dimensions de communication — qui lit, comment ça doit sonner. CRAFT (Context, Role, Action, Format, Target) se concentre sur exécution de tâche — quel rôle le modèle joue. CO-STAR est meilleur pour contenu orienté audience; CRAFT pour tâches définies par rôle.',
+              'text': 'Les deux sont des frameworks structurés mais avec des orientations différentes. CO-STAR (Context, Objective, Style, Tone, Audience, Response) se concentre sur dimensions de communication — qui lit, comment ça doit sonner. CRAFT (Context, Role, Audience, Format, Tone) compte cinq champs et demande un rôle pour le modèle, tandis que CO-STAR énonce l\'objectif et sépare le style du ton. CO-STAR convient mieux aux contenus orientés audience ; CRAFT convient aux textes de marketing et de communication où le rôle, le lecteur et la voix comptent.',
             },
           },
           {
@@ -2594,7 +2599,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Meilleur pour :** Tâches de communication multi-contraintes (documentation, explications, intégration, memos)',
             '**Composants :** 6 — plus que APE (3), comparable à CRAFT (5) et SPECS (5)',
             '**Minimal viable :** Context + Objective + Response (3 sur 6)',
-            '**Force clé :** Sensibilisation audience et tone — CO-STAR est le framework le plus centré sur l\'audience',
+            '**Force clé :** Sensibilisation audience et tone — l\'audience et le ton ont chacun leur champ',
             '**Fonctionne sur :** Tous les modèles de langage — cloud et local',
           ],
         },
@@ -2603,7 +2608,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Framework', 'Composants', 'Orientation', 'Meilleur pour'],
           rows: [
             { 'Framework': 'CO-STAR', 'Composants': '6 (Context, Objective, Style, Tone, Audience, Response)', 'Orientation': 'Communication centrée audience', 'Meilleur pour': 'Documentation, explications, contenu client' },
-            { 'Framework': 'CRAFT', 'Composants': '5 (Context, Role, Action, Format, Target)', 'Orientation': 'Exécution de tâche définie par rôle', 'Meilleur pour': 'Marketing, contenu spécifique à canal' },
+            { 'Framework': 'CRAFT', 'Composants': '5 (Context, Role, Audience, Format, Tone)', 'Orientation': 'Rôle, lecteur et voix', 'Meilleur pour': 'Marketing, contenu spécifique à canal' },
             { 'Framework': 'SPECS', 'Composants': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Orientation': 'Résolution de problème avec exemples', 'Meilleur pour': 'Tâches analytiques, dépannage' },
             { 'Framework': 'APE', 'Composants': '3 (Analyze, Plan, Execute)', 'Orientation': 'Reasoning visible', 'Meilleur pour': 'Analyse complexe, stratégie, code review' },
             { 'Framework': 'RTF', 'Composants': '3 (Role, Task, Format)', 'Orientation': 'Structure minimale', 'Meilleur pour': 'Tâches rapides, sorties simples' },
@@ -2627,8 +2632,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'CO-STAR signifie Context (Contexte), Objective (Objectif), Style (Style), Tone (Ton), Audience (Audience) et Response (Réponse). Chaque lettre représente un composant d\'un prompt IA structuré. Ensemble, les six composants forment un brief complet — équivalent à ce qu\'un auteur humain aurait besoin pour produire la bonne sortie au premier essai.'
             },
             {
-              q: 'Qui a créé le framework CO-STAR ?',
-              a: "CO-STAR a été popularisé par Sheila Teo, une fonctionnaire de GovTech Singapour, qui l'a utilisé pour remporter le concours interne d'ingénierie de prompts de GovTech. Il s'est depuis largement répandu comme l'un des frameworks de prompting structuré les plus cités, indépendamment de tout fournisseur ou produit IA spécifique."
+              q: 'D\'où vient le framework CO-STAR ?',
+              a: 'GovTech Singapour indique que ses agents suivent le framework CO-STAR, présenté dans son Prompt Engineering Playbook, pour rédiger de meilleurs prompts. Le framework est une structure de prompt et n\'est lié à aucun fournisseur ni produit IA particulier.'
             },
             {
               q: 'Quand devrais-je utiliser CO-STAR au lieu d\'un prompt plus simple ?',
@@ -2636,7 +2641,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Comment CO-STAR diffère-t-il de CRAFT ?',
-              a: 'Les deux sont des frameworks structurés mais avec des orientations différentes. CO-STAR (Context, Objective, Style, Tone, Audience, Response) se concentre sur dimensions de communication — qui lit, comment ça doit sonner. CRAFT (Context, Role, Action, Format, Target) se concentre sur exécution de tâche — quel rôle le modèle joue. CO-STAR est meilleur pour contenu orienté audience; CRAFT pour tâches définies par rôle.'
+              a: 'Les deux sont des frameworks structurés mais avec des orientations différentes. CO-STAR (Context, Objective, Style, Tone, Audience, Response) se concentre sur dimensions de communication — qui lit, comment ça doit sonner. CRAFT (Context, Role, Audience, Format, Tone) compte cinq champs et demande un rôle pour le modèle, tandis que CO-STAR énonce l\'objectif et sépare le style du ton. CO-STAR convient mieux aux contenus orientés audience ; CRAFT convient aux textes de marketing et de communication où le rôle, le lecteur et la voix comptent.'
             },
             {
               q: 'Comment CO-STAR diffère-t-il de SPECS ?',
@@ -2671,6 +2676,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         quelles: {
           title: 'Sources',
           items: [
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — les champs CO-STAR décrits par GovTech (en anglais)',
             '[White et al. (2023). « A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT. » arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — taxonomie de patterns de prompts, y compris patterns de communication structurés',
             '[Anthropic. « Prompt Engineering Guide. » docs.anthropic.com](https://docs.anthropic.com) — best practices structurées du prompting applicables à CO-STAR',
             '[OpenAI. « Prompt Engineering Guide. » platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering) — guidance rôle, contexte et spécification de format',
@@ -2770,10 +2776,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'CO-STARフレームワークを作ったのは誰ですか？',
+            'name': 'CO-STARフレームワークはどこから来たものですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STARは、GovTechシンガポールの公務員であるシーラ・テオ氏によって広められました。彼女はこのフレームワークを使ってGovTech社内のプロンプトエンジニアリングコンテストで優勝しました。以来、特定のAIベンダーや製品に依存しない、最も広く引用される構造化プロンプトフレームワークの一つとして広まっています。',
+              'text': 'GovTechシンガポールは、同庁の職員がより良いプロンプトを作成するために、Prompt Engineering Playbookで紹介しているCO-STARフレームワークを使っていると述べています。このフレームワークはプロンプトの構成方法であり、特定のAIベンダーや製品に依存しません。',
             },
           },
           {
@@ -2789,7 +2795,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'CO-STARとCRAFTの違いは何ですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '両方とも構造化されたフレームワークですが、焦点が異なります。CO-STAR（Context、Objective、Style、Tone、Audience、Response）はコミュニケーション次元に焦点を当てています。CRAFTはタスク実行に焦点を当てています。',
+              'text': '両方とも構造化されたフレームワークですが、焦点が異なります。CO-STAR（Context、Objective、Style、Tone、Audience、Response）はコミュニケーション次元に焦点を当てています。CRAFT（Context、Role、Audience、Format、Tone）は5要素でモデルの役割を指定し、CO-STARは目的を明示してスタイルとトーンを分けます。CRAFTは役割、読者、語り口が重要なマーケティングやコミュニケーションの文章に向いています。',
             },
           },
           {
@@ -3061,7 +3067,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**最適なタスク：** 複数制約のコミュニケーションタスク（ドキュメント、説明、オンボーディング、メモ）',
             '**コンポーネント数：** 6 — APE（3）より多く、CRAFT（5）およびSPECS（5）と同等',
             '**最小限必要な構成：** Context + Objective + Response（6つ中3つ）',
-            '**中核的な強み：** 対象者とトーン認識 — CO-STARは最も対象者中心のフレームワーク',
+            '**中核的な強み：** 対象者とトーン認識 — 対象者とトーンにそれぞれ専用の項目があります',
             '**動作対象：** すべての言語モデル — クラウドとローカルの両方',
           ],
         },
@@ -3070,7 +3076,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['フレームワーク', 'コンポーネント', '焦点', '最適なタスク'],
           rows: [
             { 'フレームワーク': 'CO-STAR', 'コンポーネント': '6（Context、Objective、Style、Tone、Audience、Response）', '焦点': '対象者中心のコミュニケーション', '最適なタスク': 'ドキュメント、説明、顧客向けコンテンツ' },
-            { 'フレームワーク': 'CRAFT', 'コンポーネント': '5（Context、Role、Action、Format、Target）', '焦点': '役割定義タスク実行', '最適なタスク': 'マーケティング、チャネル固有コンテンツ' },
+            { 'フレームワーク': 'CRAFT', 'コンポーネント': '5（Context、Role、Audience、Format、Tone）', '焦点': '役割・読者・語り口', '最適なタスク': 'マーケティング、チャネル固有コンテンツ' },
             { 'フレームワーク': 'SPECS', 'コンポーネント': '5（Scope、Purpose、Examples、Constraints、Steps）', '焦点': '事例を用いた問題解決', '最適なタスク': '分析タスク、トラブルシューティング' },
             { 'フレームワーク': 'APE', 'コンポーネント': '3（Analyze、Plan、Execute）', '焦点': '可視化された推論', '最適なタスク': '複雑な分析、戦略、コードレビュー' },
             { 'フレームワーク': 'RTF', 'コンポーネント': '3（Role、Task、Format）', '焦点': '最小構造', '最適なタスク': 'クイックタスク、シンプルな出力' },
@@ -3094,8 +3100,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'CO-STARは Context（コンテキスト）、Objective（目的）、Style（スタイル）、Tone（トーン）、Audience（対象者）、Response（レスポンス）の略です。各文字は構造化されたAIプロンプトの1つの要素を表します。6つの要素全体で、完全なブリーフが形成されます。'
             },
             {
-              q: 'CO-STARフレームワークを作ったのは誰ですか？',
-              a: 'CO-STARは、GovTechシンガポールの公務員であるシーラ・テオ氏によって広められました。彼女はこのフレームワークを使ってGovTech社内のプロンプトエンジニアリングコンテストで優勝しました。以来、特定のAIベンダーや製品に依存しない、最も広く引用される構造化プロンプトフレームワークの一つとして広まっています。'
+              q: 'CO-STARフレームワークはどこから来たものですか？',
+              a: 'GovTechシンガポールは、同庁の職員がより良いプロンプトを作成するために、Prompt Engineering Playbookで紹介しているCO-STARフレームワークを使っていると述べています。このフレームワークはプロンプトの構成方法であり、特定のAIベンダーや製品に依存しません。'
             },
             {
               q: 'CO-STARはいつ使うべきですか？',
@@ -3103,7 +3109,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'CO-STARとCRAFTの違いは何ですか？',
-              a: '両方とも構造化されたフレームワークですが、焦点が異なります。CO-STAR（Context、Objective、Style、Tone、Audience、Response）はコミュニケーション次元に焦点を当てています。CRAFTはタスク実行に焦点を当てています。'
+              a: '両方とも構造化されたフレームワークですが、焦点が異なります。CO-STAR（Context、Objective、Style、Tone、Audience、Response）はコミュニケーション次元に焦点を当てています。CRAFT（Context、Role、Audience、Format、Tone）は5要素でモデルの役割を指定し、CO-STARは目的を明示してスタイルとトーンを分けます。CRAFTは役割、読者、語り口が重要なマーケティングやコミュニケーションの文章に向いています。'
             },
             {
               q: 'CO-STARとSPECSの違いは何ですか？',
@@ -3138,6 +3144,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           title: 'ソース',
           items: [
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — GovTechによるCO-STARの各項目の説明（英語）',
             '[White et al. (2023). 「A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT.」 arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — プロンプトパターン分類法、構造化コミュニケーションパターンを含む',
             '[Anthropic. 「Prompt Engineering Guide.」 docs.anthropic.com](https://docs.anthropic.com) — CO-STARに適用可能な構造化プロンプティングのベストプラクティス',
             '[OpenAI. 「Prompt Engineering Guide.」 platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering) — 役割、コンテキスト、フォーマット仕様ガイダンス',
@@ -3236,10 +3243,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'CO-STAR框架是谁创建的？',
+            'name': 'CO-STAR框架来自哪里？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR由新加坡政府科技局（GovTech Singapore）的公务员Sheila Teo推广开来，她凭借该框架赢得了GovTech内部的提示工程比赛。此后，它已广泛传播，成为被引用最多的结构化提示框架之一，且不依赖于任何特定的AI供应商或产品。',
+              'text': '新加坡政府科技局（GovTech Singapore）表示，其工作人员使用收录在其《Prompt Engineering Playbook》中的CO-STAR框架来编写更好的提示。该框架是一种提示结构，不依赖于任何特定的AI供应商或产品。',
             },
           },
           {
@@ -3327,7 +3334,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'CO-STAR和CRAFT框架有什么区别？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR关注提示结构的6个维度，而CRAFT（Clarity、Role、Assistance、Format、Task）只有5个。CO-STAR更详细地分离了风格、语调和受众，而CRAFT在Role（角色）中合并了部分这些元素。两个框架都有效，选择取决于你的偏好。',
+              'text': 'CO-STAR关注提示结构的6个维度，而CRAFT（背景、角色、受众、格式、语调）有5个。CO-STAR单独列出目标，并把风格和语调分开；CRAFT则要求为模型指定角色。两个框架都有效，选择取决于你的偏好。',
             },
           },
           {
@@ -3380,7 +3387,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**最适合：** 多重约束的沟通类任务（文档、说明性内容、上手引导、备忘录）',
             '**要素数量：** 6个——多于APE（3个），与CRAFT（5个）和SPECS（5个）相当',
             '**最小可用组合：** 背景 + 目标 + 回应（6选3）',
-            '**核心优势：** 对受众和语调的把控——CO-STAR是最以受众为中心的框架',
+            '**核心优势：** 对受众和语调的把控——受众和语调各有单独的要素',
             '**适用于：** 所有语言模型——云端和本地均可',
           ],
         },
@@ -3457,7 +3464,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'frameworkComparison': {
           title: 'CO-STAR与其他提示框架对比',
           items: [
-            '**CO-STAR vs CRAFT** — CO-STAR有6个维度，更细致地分离了风格、语调和受众。CRAFT只有5个，更简洁。两者都有效，选择取决于复杂度需求。',
+            '**CO-STAR vs CRAFT** — CO-STAR有6个维度，单独列出目标，并把风格和语调分开。CRAFT有5个维度（背景、角色、受众、格式、语调），更简洁，要求为模型指定角色。两者都有效，选择取决于复杂度需求。',
             '**CO-STAR vs SPECS** — SPECS（Scope、Purpose、Examples、Constraints、Steps）面向问题解决，CO-STAR面向沟通。SPECS适合分析和解决问题的任务，CO-STAR适合内容创作和沟通任务。',
             '**CO-STAR vs APE** — APE（Analyze、Plan、Execute）更简洁，重在让推理过程可见。CO-STAR更结构化，适合需要详细控制背景、风格和受众的任务。',
             '**CO-STAR vs RTF** — RTF（Role, Task, Format）只有3个维度，适合简单任务。CO-STAR更详细，适合复杂任务。',
@@ -3554,7 +3561,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'sources': {
           title: '来源和资料',
           items: [
-            '数据来自May 2026年AI提示工程最佳实践和行业标准',
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — GovTech对CO-STAR各要素的说明（英文）',
           ],
         },
         'relatedReading': {
@@ -3573,7 +3580,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '常见问题',
           faqs: [
             { q: 'CO-STAR代表什么？', a: 'CO-STAR代表Context（背景）、Objective（目标）、Style（风格）、Tone（语调）、Audience（受众）、Response（回应）。这是一个六要素框架，通过明确定义影响模型如何生成输出的每个因素，帮助您编写清晰、结构化的提示。' },
-            { q: 'CO-STAR框架是谁创建的？', a: 'CO-STAR由新加坡政府科技局（GovTech Singapore）的公务员Sheila Teo推广开来，她凭借该框架赢得了GovTech内部的提示工程比赛。此后，它已广泛传播，成为被引用最多的结构化提示框架之一，且不依赖于任何特定的AI供应商或产品。' },
+            { q: 'CO-STAR框架来自哪里？', a: '新加坡政府科技局（GovTech Singapore）表示，其工作人员使用收录在其《Prompt Engineering Playbook》中的CO-STAR框架来编写更好的提示。该框架是一种提示结构，不依赖于任何特定的AI供应商或产品。' },
             { q: 'CO-STAR与Chain-of-Thought有何区别？', a: 'Chain-of-Thought要求模型"逐步思考"。CO-STAR定义输出应该是什么以及应该如何感觉。它们解决不同的问题：CoT改进推理；CO-STAR改进输出一致性和受众适应。您可以将两者结合。' },
             { q: '我什么时候应该使用CO-STAR而不是更简单的提示？', a: '当输出质量取决于受众适应、语调、风格或格式时，使用CO-STAR。例如：为非技术读者写作、创建营销内容、生成正式文档。对于简单的事实性问题，更简单的提示就足够了。' },
             { q: 'CO-STAR能与任何语言模型一起使用吗？', a: '是的。CO-STAR适用于所有大型语言模型：专有API、开源模型和本地模型如Ollama。该框架与模型无关；它只是清晰地组织您的输入，使每个模型都能理解您的期望。' },
@@ -3584,7 +3591,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: '我需要所有六个CO-STAR组件吗？', a: '不需要。Context和Objective是必不可少的。Style、Tone、Audience和Response可以改进质量，但对于简单的任务可以省略。从Context + Objective + Response开始作为最小可行的CO-STAR提示，然后在需要调整输出时添加Style、Tone和Audience。' },
             { q: 'CO-STAR能与Ollama等本地模型一起工作吗？', a: '当然可以。CO-STAR是提示级别的技术，与任何遵循指令的模型都有效。本地模型对相同的六要素结构做出反应。较小的模型可能无法同时处理那么多约束，所以对于少于7B参数的模型，请优先考虑最重要的3-4个组件。' },
             { q: '何时应该使用CO-STAR框架？', a: '当你需要AI执行复杂、多步骤的任务时，使用CO-STAR框架最有效。它特别适合需要特定格式输出、复杂逻辑或详细上下文的任务。对于简单查询，通常不需要使用所有6个组件。' },
-            { q: 'CO-STAR和CRAFT框架有什么区别？', a: 'CO-STAR关注提示结构的6个维度，而CRAFT（Clarity、Role、Assistance、Format、Task）只有5个。CO-STAR更详细地分离了风格、语调和受众，而CRAFT在Role（角色）中合并了部分这些元素。两个框架都有效，选择取决于你的偏好。' },
+            { q: 'CO-STAR和CRAFT框架有什么区别？', a: 'CO-STAR关注提示结构的6个维度，而CRAFT（背景、角色、受众、格式、语调）有5个。CO-STAR单独列出目标，并把风格和语调分开；CRAFT则要求为模型指定角色。两个框架都有效，选择取决于你的偏好。' },
             { q: 'CO-STAR框架可以跨所有AI模型工作吗？', a: '是的。CO-STAR框架适用于所有大型语言模型，包括GPT、Claude、Gemini、Llama等。框架的有效性不取决于特定模型，而是取决于你的指令清晰度和完整性。' },
             { q: '如何确保AI的回应符合我想要的格式？', a: '在Response组件中明确指定所需的格式。例如：「以JSON格式返回，包含字段：errors（数组）、summary（字符串）、confidence（high|medium|low）」。越明确越好，AI就越可能按照你的要求返回。' },
             { q: '提示的长度会影响CO-STAR框架的有效性吗？', a: '不会。CO-STAR框架的有效性来自其结构，而不是长度。即使在较短的提示中，清晰地定义这6个组件也比冗长但模糊的提示更有效。' },
@@ -3650,10 +3657,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'CO-STAR 프레임워크는 누가 만들었습니까?',
+            'name': 'CO-STAR 프레임워크는 어디에서 나왔습니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR는 GovTech 싱가포르의 공무원인 실라 테오(Sheila Teo)가 대중화했습니다. 그녀는 이 프레임워크를 사용해 GovTech 내부 프롬프트 엔지니어링 경진대회에서 우승했습니다. 이후 특정 AI 공급업체나 제품에 종속되지 않는, 가장 많이 인용되는 구조화된 프롬프팅 프레임워크 중 하나로 널리 퍼졌습니다.',
+              'text': 'GovTech 싱가포르는 직원들이 더 나은 프롬프트를 작성하기 위해 자체 Prompt Engineering Playbook에 소개된 CO-STAR 프레임워크를 사용한다고 밝히고 있습니다. 이 프레임워크는 프롬프트 구조이며 특정 AI 공급업체나 제품에 종속되지 않습니다.',
             },
           },
           {
@@ -3669,7 +3676,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'CO-STAR와 CRAFT의 차이점은 무엇입니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR는 커뮤니케이션 차원에 집중하며 대상 중심 콘텐츠에 더 적합합니다. CRAFT는 작업 실행에 집중하며 역할로 정의된 작업에 더 적합합니다.',
+              'text': 'CO-STAR는 커뮤니케이션 차원에 집중하며 대상 중심 콘텐츠에 더 적합합니다. CRAFT(컨텍스트, 역할, 대상, 형식, 어조)는 5개 항목으로 모델의 역할을 지정하며, 역할, 독자, 말투가 중요한 마케팅 및 커뮤니케이션 글쓰기에 적합합니다.',
             },
           },
           {
@@ -3805,7 +3812,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'CO-STAR 프레임워크의 최선의 대안은 무엇입니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '주요 대안으로는 RTF(역할, 작업, 형식), CRAFT(컨텍스트, 역할, 행동, 형식, 목표), SPECS(Scope, Purpose, Examples, Constraints, Steps), TRACE(Think, Reason, Analyze, Conclude, Explain) 등이 있습니다.',
+              'text': '주요 대안으로는 RTF(역할, 작업, 형식), CRAFT(컨텍스트, 역할, 대상, 형식, 어조), SPECS(Scope, Purpose, Examples, Constraints, Steps), TRACE(Think, Reason, Analyze, Conclude, Explain) 등이 있습니다.',
             },
           },
           {
@@ -3813,7 +3820,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'CO-STAR가 RISEN, CRAFT 및 다른 프레임워크와 어떻게 비교됩니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR(6요소, 대상 중심)는 커뮤니케이션 작업에 적합합니다. CRAFT(5요소, 역할 지향)는 작업 실행에, RISEN은 역할과 목표에, SPECS는 문제 해결에 집중합니다.',
+              'text': 'CO-STAR(6요소, 대상 중심)는 커뮤니케이션 작업에 적합합니다. CRAFT(5요소, 역할 지향)는 마케팅 및 커뮤니케이션 글쓰기에, RISEN은 역할과 목표에, SPECS는 문제 해결에 집중합니다.',
             },
           },
         ],
@@ -3949,7 +3956,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**최적 사용 사례:** 여러 제약이 있는 커뮤니케이션 작업(문서화, 설명서, 온보딩, 메모)',
           '**구성 요소:** 6개 — APE(3개)보다 많고, CRAFT(5개) 및 SPECS(5개)와 비슷',
           '**최소 실행 가능:** 컨텍스트 + 목표 + 응답(6개 중 3개)',
-          '**핵심 강점:** 대상 및 어조 인식 — CO-STAR는 가장 대상 중심적인 프레임워크',
+          '**핵심 강점:** 대상 및 어조 인식 — 대상과 어조에 각각 별도의 항목이 있습니다',
           '**작동 대상:** 모든 언어 모델 — 클라우드 및 로컬',
         ],
       },
@@ -3958,7 +3965,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         columns: ['프레임워크', '구성 요소', '초점', '최적 사용 사례'],
         rows: [
           { '프레임워크': 'CO-STAR', '구성 요소': '6개 (컨텍스트, 목표, 스타일, 어조, 대상, 응답)', '초점': '대상 중심 커뮤니케이션', '최적 사용 사례': '문서화, 설명서, 고객 대상 콘텐츠' },
-          { '프레임워크': 'CRAFT', '구성 요소': '5개 (컨텍스트, 역할, 행동, 형식, 목표)', '초점': '역할로 정의된 작업 실행', '최적 사용 사례': '마케팅, 채널별 콘텐츠' },
+          { '프레임워크': 'CRAFT', '구성 요소': '5개 (컨텍스트, 역할, 대상, 형식, 어조)', '초점': '역할, 독자, 말투', '최적 사용 사례': '마케팅, 채널별 콘텐츠' },
           { '프레임워크': 'SPECS', '구성 요소': '5개 (Scope, Purpose, Examples, Constraints, Steps)', '초점': '예시를 통한 문제 해결', '최적 사용 사례': '분석 작업, 문제 해결' },
           { '프레임워크': 'APE', '구성 요소': '3개 (분석, 계획, 실행)', '초점': '가시적 추론', '최적 사용 사례': '복잡한 분석, 전략, 코드 리뷰' },
           { '프레임워크': 'RTF', '구성 요소': '3개 (역할, 작업, 형식)', '초점': '최소 구조', '최적 사용 사례': '빠른 작업, 단순 출력' },
@@ -3982,8 +3989,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             a: 'CO-STAR는 컨텍스트(Context), 목표(Objective), 스타일(Style), 어조(Tone), 대상(Audience), 응답(Response)의 약어입니다. 각 글자는 구조화된 AI 프롬프트의 구성 요소를 나타냅니다. 6개의 구성 요소가 함께 모델에게 완전한 브리프를 제공합니다.'
           },
           {
-            q: 'CO-STAR 프레임워크는 누가 만들었습니까?',
-            a: 'CO-STAR는 GovTech 싱가포르의 공무원인 실라 테오(Sheila Teo)가 대중화했습니다. 그녀는 이 프레임워크를 사용해 GovTech 내부 프롬프트 엔지니어링 경진대회에서 우승했습니다. 이후 특정 AI 공급업체나 제품에 종속되지 않는, 가장 많이 인용되는 구조화된 프롬프팅 프레임워크 중 하나로 널리 퍼졌습니다.',
+            q: 'CO-STAR 프레임워크는 어디에서 나왔습니까?',
+            a: 'GovTech 싱가포르는 직원들이 더 나은 프롬프트를 작성하기 위해 자체 Prompt Engineering Playbook에 소개된 CO-STAR 프레임워크를 사용한다고 밝히고 있습니다. 이 프레임워크는 프롬프트 구조이며 특정 AI 공급업체나 제품에 종속되지 않습니다.',
           },
           {
             q: '더 간단한 프롬프트 대신 CO-STAR를 언제 사용해야 합니까?',
@@ -3991,7 +3998,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'CO-STAR와 CRAFT의 차이점은 무엇입니까?',
-            a: 'CO-STAR는 커뮤니케이션 차원에 집중하며 대상 중심 콘텐츠에 더 적합합니다. CRAFT는 작업 실행에 집중하며 역할로 정의된 작업에 더 적합합니다.'
+            a: 'CO-STAR는 커뮤니케이션 차원에 집중하며 대상 중심 콘텐츠에 더 적합합니다. CRAFT(컨텍스트, 역할, 대상, 형식, 어조)는 5개 항목으로 모델의 역할을 지정하며, 역할, 독자, 말투가 중요한 마케팅 및 커뮤니케이션 글쓰기에 적합합니다.'
           },
           {
             q: 'CO-STAR와 SPECS의 차이점은 무엇입니까?',
@@ -4014,6 +4021,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       sources: {
         title: '출처',
         items: [
+          '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — GovTech가 설명하는 CO-STAR 항목(영어)',
           '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — 구조화된 커뮤니케이션 패턴을 포함한 프롬프트 패턴 분류법',
           '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — CO-STAR에 적용 가능한 구조화된 프롬프팅 모범 사례',
           '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering) — 역할, 컨텍스트, 형식 사양 지침',
@@ -4058,8 +4066,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'CO-STAR는 Ollama와 같은 로컬 모델에서 작동합니까?', a: '물론입니다. CO-STAR는 프롬프트 수준의 기법으로 지시를 따르는 모든 모델에서 작동합니다. 7B 파라미터 미만의 모델은 가장 중요한 3-4개의 구성 요소를 우선시하십시오.' },
             { q: '프롬프트 엔지니어링에서 CO-STAR의 의미는 무엇입니까?', a: 'CO-STAR는 컨텍스트, 목표, 스타일, 어조, 대상, 응답을 의미합니다. 이 6개의 구성 요소는 AI 모델에 완전한 브리프를 제공하여 정확하고 일관된 출력을 가능하게 합니다.' },
             { q: 'CO-STAR 방법을 사용하여 프롬프트를 작성하는 방법은 무엇입니까?', a: '6개의 CO-STAR 필드(컨텍스트, 목표, 스타일, 어조, 대상, 응답)를 각각 작성하여 하나의 프롬프트로 AI 모델에 보내십시오.' },
-            { q: 'CO-STAR 프레임워크의 최선의 대안은 무엇입니까?', a: '주요 대안으로는 RTF(역할, 작업, 형식), CRAFT(컨텍스트, 역할, 행동, 형식, 목표), SPECS(Scope, Purpose, Examples, Constraints, Steps), TRACE(Think, Reason, Analyze, Conclude, Explain) 등이 있습니다.' },
-            { q: 'CO-STAR가 RISEN, CRAFT 및 다른 프레임워크와 어떻게 비교됩니까?', a: 'CO-STAR(6요소, 대상 중심)는 커뮤니케이션 작업에 적합합니다. CRAFT(5요소, 역할 지향)는 작업 실행에, RISEN은 역할과 목표에, SPECS는 문제 해결에 집중합니다.' },
+            { q: 'CO-STAR 프레임워크의 최선의 대안은 무엇입니까?', a: '주요 대안으로는 RTF(역할, 작업, 형식), CRAFT(컨텍스트, 역할, 대상, 형식, 어조), SPECS(Scope, Purpose, Examples, Constraints, Steps), TRACE(Think, Reason, Analyze, Conclude, Explain) 등이 있습니다.' },
+            { q: 'CO-STAR가 RISEN, CRAFT 및 다른 프레임워크와 어떻게 비교됩니까?', a: 'CO-STAR(6요소, 대상 중심)는 커뮤니케이션 작업에 적합합니다. CRAFT(5요소, 역할 지향)는 마케팅 및 커뮤니케이션 글쓰기에, RISEN은 역할과 목표에, SPECS는 문제 해결에 집중합니다.' },
           ],
       },
     },

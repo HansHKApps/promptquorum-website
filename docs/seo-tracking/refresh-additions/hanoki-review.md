@@ -1,0 +1,660 @@
+
+## 2026-12-13 (vs origin/main)
+- Hanoki is a free, MIT-licensed desktop chat app built around a branching conversation interface: fork any AI reply into an alternative response path, organize chats into nested folders, and pin the branches that matter. It publishes builds for macOS on Apple Silicon and Linux packages. It is a hybri
+- Hanoki is a free, open-source (MIT) desktop chat app built around a branching conversation interface, letting you fork any AI reply into alternative response paths and organize chats into nested, pinnable folders. It is a hybrid app, not a local-only one: it can run models through your own running O
+- Hanoki is a hybrid app: it can run models locally by connecting to a running Ollama instance, or use cloud models such as Claude or GPT models through accounts and API keys you configure. You choose which providers to set up; only Ollama or another server on your own machine keeps the model processi
+- Local mode requires you to install and run Ollama (or another OpenAI-compatible server) yourself; Hanoki does not bundle an inference engine
+- Cloud mode requires your own API key or account with the provider, billed by that provider
+- According to Hanoki\'s privacy page, the app has no telemetry, analytics SDK or crash reporter
+- Release files cover macOS on Apple Silicon and Linux (.deb and .rpm); no Windows build is published
+- Core feature is branching: fork any message to explore an alternative AI response without losing the original thread
+- Hanoki is a free, MIT-licensed desktop chat app with a branching conversation interface that lets you fork AI replies into alternative paths, organize chats into nested folders, and pin important branches; it is a hybrid app that runs models locally through your own Ollama instance or uses cloud pro
+- Instead of one straight-line conversation, Hanoki lets you branch off from any AI reply to try a different question and keeps both versions; it can talk to AI running on your own computer through a separate tool called Ollama, or to AI in the cloud if you add your own provider account or key, and, a
+- Hybrid model access: local inference via a separately running Ollama instance, or cloud providers you configure with your own keys
+- Published release files: macOS on Apple Silicon and Linux .deb and .rpm packages; no Windows build is published
+- Free and MIT-licensed; latest release at the last refresh: v0.0.46 from December 11, 2026 (the project calls itself pre-alpha)
+- This review is based on Hanoki\'s official site, public source repository and release files, not independent hands-on benchmarking. PromptQuorum has not tested Hanoki, so no speed or accuracy figures are included.
+- **Hanoki is not a local-only AI app. It is a hybrid chat client, and local inference only happens when you run Ollama or another model server yourself.** You pick the providers: cloud services such as Anthropic or OpenAI with your own key, or a local server on your own machine. Hanoki does not bundl
+- Hanoki itself does not run model inference: it calls a cloud API, forwards requests to your Ollama instance, or talks to any OpenAI-compatible endpoint you enter
+- If offline-only operation is a hard requirement, install and configure Ollama first, select only local models in Hanoki, and check which extra features (for example title generation or translation) are set to which model.
+- Do not assume your conversation content stays off cloud servers. Messages sent to a cloud model go to that provider; only models served from your own machine keep the processing local.
+- **Hanoki is a desktop chat application built around a branching conversation interface, designed to work with many model providers rather than being tied to one.** Published at [hanoki.app](https://hanoki.app/) with source code on [GitHub](https://github.com/50BytesOfJohn/hanoki), it lets you fork a
+- Hanoki is built around the branching interface itself: forking and folder organization are the core of the app rather than an add-on. Some other chat apps also offer message branching.
+- **Hanoki\'s feature set starts with forking conversations, organizing them into folders and pinning branches, and recent releases add more tools around that core.** Everything below comes from the project\'s site, repository and release history; PromptQuorum has not tested these features.
+- The site lists Anthropic, OpenAI, Google, OpenRouter, Groq, xAI, Mistral, DeepSeek, Together AI, Cohere and Hugging Face, plus Ollama and any OpenAI-compatible endpoint. The source code also offers a Codex option that signs in with a ChatGPT login.
+- Sumi is an optional assistant for actions such as refining a draft or naming a chat. According to the site it is off by default.
+- Tools, terminals and workflows
+- Recent versions add assistant tools that can edit notes and control terminals, with a per-chat setting to ask before actions that change something or to allow them. A visual workflow editor chains input, AI, merge and output steps.
+- Translation and message queue
+- v0.0.46 adds on-demand translation of single messages for reading; the model still receives the original text. An earlier release added a queue for messages typed while a reply is generating.
+- **Hanoki\'s release files cover macOS on Apple Silicon and Linux.** The latest release at the last refresh, v0.0.46 from December 11, 2026, ships a macOS arm64 .dmg and .zip plus Linux .deb and .rpm packages. The website still says only macOS builds are published, so it lags behind the [release page
+- macOS: Apple Silicon builds only; no Intel Mac build is in the release files
+- Linux: .deb and .rpm packages are attached to recent releases; PromptQuorum has not tested them
+- Windows: no published build, although the code base includes Windows build settings
+- The website and README describe the macOS builds as unsigned, so expect a Gatekeeper warning on first launch and allow the app under System Settings → Privacy & Security. The README says Apple Silicon builds check GitHub for updates in the background, while the website and privacy page still say the
+- Download the newest release from [GitHub Releases](https://github.com/50BytesOfJohn/hanoki/releases): the .dmg for an Apple Silicon Mac, or the .deb or .rpm package for Linux. On macOS, allow the first launch under System Settings → Privacy & Security.
+- For cloud models: add an API key from the provider you want to use (for example Anthropic for Claude or OpenAI for GPT models) in Hanoki\'s settings; that provider bills you directly.
+- No. Hanoki is free; with your own API key, the model provider (for example Anthropic or OpenAI) bills you directly for usage.
+- Hanoki fits readers who specifically want a branching conversation structure on an Apple Silicon Mac or on Linux, whether their models run in the cloud, locally via Ollama, or both.
+- You use an Apple Silicon Mac or Linux and do not need Windows support
+- You want a local app with its own inference engine out of the box; consider desktop chat apps such as Atomic Chat, LM Studio or Jan AI (see each vendor\'s documentation for cloud options)
+- You need a Windows build or an Intel Mac build, or you need stable software rather than a pre-alpha
+- Hanoki\'s closest comparisons are other easy, desktop-first chat apps aimed at non-technical users. Hanoki differs from them mainly in its hybrid, branching-first design and in not bundling an inference engine.
+- macOS (Apple Silicon), Linux
+- Chat duplication documented
+- The key structural difference is that Hanoki is a branching-first chat client without its own inference engine, while Atomic Chat, LM Studio and Jan AI include one, so local chats there need no separate tool (each still downloads models and may check for updates; see each vendor\'s documentation). B
+- Hanoki\'s branching interface is its central feature, but this review found several gaps worth naming directly rather than glossing over.
+- Cloud model use requires your own provider account or API key, billed by the provider; no bundled cloud usage is included
+- No Windows build and no Intel Mac build in the current release files
+- Pre-alpha software: the project warns that things change and break
+- macOS builds are described as unsigned by the project, and the website lags behind the release page on platforms and updates
+- If any of these gaps are decision-critical, check the [release page](https://github.com/50BytesOfJohn/hanoki/releases) and [hanoki.app](https://hanoki.app/) before adopting Hanoki for your workflow.
+- Installing Hanoki does not give you local AI by itself. Without Ollama or another local server, you need a cloud provider for replies. If local-only operation matters to you, set up Ollama first and pick only local models.
+- Using Claude, a GPT model or another cloud model through Hanoki means connecting your own account or API key, and that provider\'s terms and billing apply. Hanoki being free does not make cloud usage free.
+- Hanoki is a free desktop chat app for Apple Silicon Macs and Linux built around a branching conversation interface: you can fork any AI reply into an alternative path, organize chats into nested folders, and pin the branches that matter.
+- Yes. Hanoki is free and MIT-licensed, with no subscription. You still pay cloud providers for what you use through your own keys or accounts; models running locally have no per-request fee.
+- Hanoki is a hybrid app, not a local-only one. Replies are processed locally only when you connect it to Ollama or another model server on your own machine; with a cloud provider, your messages go to that provider.
+- The site lists providers including Anthropic, OpenAI, Google, OpenRouter, Groq, xAI, Mistral, DeepSeek, Together AI, Cohere and Hugging Face, plus any OpenAI-compatible endpoint. Which models you can use depends on your key.
+- Linux yes: recent releases attach .deb and .rpm packages. Windows no: there is no published Windows build at the last refresh. The website still names macOS as the only published platform.
+- Atomic Chat and LM Studio bundle their own local inference engine, so local chats need no separate tool; each still downloads models and may check for updates (see each vendor\'s documentation). Hanoki needs Ollama or another server for local models, and is built around a branching message tree.
+- Is Hanoki still being developed?
+- Yes. The latest release at the last refresh, v0.0.46, was published on December 11, 2026, according to the GitHub release page. The project calls itself pre-alpha.
+- Which other apps offer branching chats?
+- Jan added message branching in v0.8.3, according to its changelog. [OpenYoke](https://github.com/saicv8/OpenYoke) is an MIT-licensed project that shows branches as a graph and uses Ollama; its repository showed no published releases at the last refresh. PromptQuorum has not tested either for this re
+- Do I need to consider GDPR when using Hanoki?
+- This article is not legal advice. When you use cloud models, the chat content is processed under that provider\'s data terms, so check its data processing agreement before entering personal data. In a local Ollama setup no cloud model provider receives the prompts, but the app\'s network behaviour w
+- Is Hanoki suitable for small business teams?
+- Small teams that want branching chat with their own API keys or an existing Ollama setup can try it. Hanoki\'s site describes no enterprise support contracts, SLAs or compliance certifications, and the software is pre-alpha, so clarify such requirements before a rollout.
+- Product page: branching interface, providers, local storage and pricing.
+- https://github.com/50BytesOfJohn/hanoki
+- Hanoki — GitHub Repository
+- README, MIT license and source code.
+- https://github.com/50BytesOfJohn/hanoki/releases
+- Release dates, versions and download files for each platform.
+- https://hanoki.app/privacy
+- The project\'s statement on telemetry, data and network requests.
+- [Easiest Local AI App for Windows, Mac, and Linux](/power-local-llm/easiest-local-ai-app-windows-mac-linux) — cross-platform local chat apps for readers who need Windows.
+- Hanoki ist eine kostenlose Desktop-Chat-App unter MIT-Lizenz, die um eine verzweigte Gesprächsoberfläche herum aufgebaut ist: Sie können jede KI-Antwort in einen alternativen Antwortpfad verzweigen, Chats in verschachtelten Ordnern organisieren und wichtige Zweige anheften. Veröffentlicht werden Bui
+- Hanoki ist eine kostenlose Open-Source-Desktop-Chat-App (MIT) mit verzweigter Gesprächsoberfläche: Sie können jede KI-Antwort in alternative Antwortpfade verzweigen und Chats in verschachtelten, anheftbaren Ordnern organisieren. Sie ist eine Hybrid-App, keine rein lokale App: Sie kann Modelle über I
+- Hanoki ist eine Hybrid-App: Sie kann Modelle lokal über eine laufende Ollama-Instanz ausführen oder Cloud-Modelle wie Claude oder GPT-Modelle über Konten und API-Schlüssel nutzen, die Sie einrichten. Sie wählen die Anbieter; nur Ollama oder ein anderer Server auf Ihrem Rechner hält die Modellverarbe
+- Der lokale Modus setzt voraus, dass Sie Ollama (oder einen anderen OpenAI-kompatiblen Server) selbst installieren und starten; eine Inferenz-Engine ist nicht enthalten
+- Der Cloud-Modus erfordert einen eigenen API-Schlüssel oder ein Konto beim Anbieter, abgerechnet von diesem Anbieter
+- Laut der Datenschutzseite von Hanoki enthält die App keine Telemetrie, kein Analyse-SDK und keinen Absturzmelder
+- Die Release-Dateien decken macOS auf Apple Silicon und Linux (.deb und .rpm) ab; ein Windows-Build ist nicht veröffentlicht
+- Kernfunktion ist die Verzweigung: Jede Nachricht lässt sich abzweigen, ohne den ursprünglichen Verlauf zu verlieren
+- Hanoki ist eine kostenlose Desktop-Chat-App unter MIT-Lizenz mit verzweigter Gesprächsoberfläche, mit der Sie KI-Antworten in alternative Pfade verzweigen, Chats in verschachtelten Ordnern organisieren und wichtige Zweige anheften können; sie ist eine Hybrid-App, die Modelle über Ihre eigene Ollama-
+- Statt eines einzigen linearen Gesprächs lässt Hanoki Sie von jeder KI-Antwort abzweigen und behält beide Versionen; die App kann mit KI auf Ihrem eigenen Rechner sprechen (über das separate Tool Ollama) oder mit KI in der Cloud, wenn Sie ein eigenes Anbieterkonto oder einen eigenen Schlüssel hinterl
+- Hybrider Modellzugriff: lokale Inferenz über eine separat laufende Ollama-Instanz oder Cloud-Anbieter, die Sie mit eigenen Schlüsseln einrichten
+- Veröffentlichte Release-Dateien: macOS auf Apple Silicon sowie Linux-Pakete (.deb, .rpm); kein veröffentlichter Windows-Build
+- Kostenlos und MIT-lizenziert; neueste Version bei der letzten Aktualisierung: v0.0.46 vom 11. Dezember 2026 (das Projekt bezeichnet sich als Pre-Alpha)
+- Diese Bewertung beruht auf der offiziellen Website, dem öffentlichen Quellcode und den Release-Dateien von Hanoki, nicht auf eigenen Benchmarks. PromptQuorum hat Hanoki nicht getestet und nennt daher keine Geschwindigkeits- oder Genauigkeitswerte.
+- **Hanoki ist keine rein lokale KI-App. Es ist ein Hybrid-Chat-Client, und lokale Inferenz findet nur statt, wenn Sie Ollama oder einen anderen Modellserver selbst betreiben.** Sie wählen die Anbieter: Cloud-Dienste wie Anthropic oder OpenAI mit eigenem Schlüssel oder einen Server auf Ihrem Rechner. 
+- Hanoki führt selbst keine Modell-Inferenz aus: Die App ruft eine Cloud-API auf, leitet Anfragen an Ihre Ollama-Instanz weiter oder spricht mit einem OpenAI-kompatiblen Endpunkt, den Sie eintragen
+- Wenn reiner Offline-Betrieb zwingend ist, richten Sie zuerst Ollama ein, wählen in Hanoki nur lokale Modelle und prüfen, welchem Modell Zusatzfunktionen (etwa Titelerstellung oder Übersetzung) zugewiesen sind.
+- Gehen Sie nicht davon aus, dass Ihre Inhalte von Cloud-Servern fernbleiben. Nachrichten an ein Cloud-Modell gehen an den jeweiligen Anbieter; nur Modelle auf Ihrem eigenen Rechner halten die Verarbeitung lokal.
+- **Hanoki ist eine Desktop-Chat-Anwendung mit verzweigter Gesprächsoberfläche, die mit vielen Modellanbietern arbeiten soll, statt an einen gebunden zu sein.** Veröffentlicht unter [hanoki.app](https://hanoki.app/) mit Quellcode auf [GitHub](https://github.com/50BytesOfJohn/hanoki), lässt sie Sie an 
+- Hanoki ist um die verzweigte Oberfläche selbst herum gebaut: Forking und Ordnerorganisation sind der Kern der App und kein Zusatz. Auch einige andere Chat-Apps bieten Nachrichtenverzweigung.
+- **Hanoki baut auf Verzweigung, Ordnern und angehefteten Zweigen auf; neuere Versionen ergänzen weitere Werkzeuge.** Alle Angaben stammen von der Website, aus dem Repository und der Release-Historie; PromptQuorum hat diese Funktionen nicht getestet.
+- Die Website nennt Anthropic, OpenAI, Google, OpenRouter, Groq, xAI, Mistral, DeepSeek, Together AI, Cohere und Hugging Face sowie Ollama und jeden OpenAI-kompatiblen Endpunkt. Im Quellcode gibt es außerdem eine Codex-Option mit Anmeldung über ein ChatGPT-Konto.
+- Sumi ist ein optionaler Assistent, etwa zum Überarbeiten eines Entwurfs oder zum Benennen eines Chats. Laut Website ist er standardmäßig ausgeschaltet.
+- Werkzeuge, Terminals und Workflows
+- Neuere Versionen bringen Assistenten-Werkzeuge, die Notizen bearbeiten und Terminals steuern können; pro Chat legen Sie fest, ob vor Änderungen nachgefragt wird oder sie erlaubt sind. Ein visueller Workflow-Editor verkettet Eingabe-, KI-, Zusammenführungs- und Ausgabeschritte.
+- Übersetzung und Warteschlange
+- v0.0.46 ergänzt die Übersetzung einzelner Nachrichten zum Lesen; das Modell erhält weiterhin den Originaltext. Eine frühere Version brachte eine Warteschlange für Nachrichten, die während einer laufenden Antwort getippt werden.
+- **Die Release-Dateien von Hanoki decken macOS auf Apple Silicon und Linux ab.** Die neueste Version bei der letzten Aktualisierung, v0.0.46 vom 11. Dezember 2026, enthält eine .dmg und .zip für macOS arm64 sowie Linux-Pakete als .deb und .rpm. Die Website nennt weiterhin nur macOS und hinkt der [Rel
+- macOS: nur Builds für Apple Silicon; ein Intel-Mac-Build ist nicht in den Release-Dateien
+- Linux: .deb- und .rpm-Pakete hängen an den neueren Releases; PromptQuorum hat sie nicht getestet
+- Windows: kein veröffentlichter Build, obwohl der Code Windows-Build-Einstellungen enthält
+- Website und README beschreiben die macOS-Builds als unsigniert; rechnen Sie beim ersten Start mit einer Gatekeeper-Warnung und erlauben Sie die App unter Systemeinstellungen → Datenschutz & Sicherheit. Laut README prüfen Apple-Silicon-Builds im Hintergrund bei GitHub auf Updates, während Website und
+- Laden Sie die neueste Version von [GitHub Releases](https://github.com/50BytesOfJohn/hanoki/releases): die .dmg für einen Mac mit Apple Silicon oder das .deb- bzw. .rpm-Paket für Linux. Unter macOS erlauben Sie den ersten Start unter Systemeinstellungen → Datenschutz & Sicherheit.
+- Für Cloud-Modelle: Tragen Sie in den Einstellungen einen API-Schlüssel des gewünschten Anbieters ein (zum Beispiel Anthropic für Claude oder OpenAI für GPT-Modelle); dieser Anbieter rechnet direkt mit Ihnen ab.
+- Nein. Hanoki ist kostenlos; mit eigenem API-Schlüssel rechnet der Modellanbieter (zum Beispiel Anthropic oder OpenAI) die Nutzung direkt mit Ihnen ab.
+- Hanoki passt zu Nutzern, die eine verzweigte Gesprächsstruktur auf einem Mac mit Apple Silicon oder unter Linux wollen, egal ob die Modelle in der Cloud, lokal über Ollama oder beides laufen.
+- Sie nutzen einen Mac mit Apple Silicon oder Linux und brauchen keine Windows-Unterstützung
+- Sie von Haus aus eine lokale App mit eigener Inferenz-Engine möchten; erwägen Sie Desktop-Chat-Apps wie Atomic Chat, LM Studio oder Jan AI (zu Cloud-Optionen siehe die Dokumentation des jeweiligen Anbieters)
+- Sie einen Windows- oder Intel-Mac-Build benötigen oder stabile Software statt einer Pre-Alpha brauchen
+- Hanokis nächste Vergleichspunkte sind andere einfache, Desktop-first Chat-Apps für nicht-technische Nutzer. Hanoki unterscheidet sich vor allem durch das hybride, auf Verzweigung ausgelegte Design ohne eigene Inferenz-Engine.
+- macOS (Apple Silicon), Linux
+- Ja, mit eigenen Schlüsseln
+- Chat duplizieren dokumentiert
+- Ja, laut Website des Anbieters
+- Der zentrale Unterschied: Hanoki ist ein auf Verzweigung ausgelegter Chat-Client ohne eigene Inferenz-Engine, während Atomic Chat, LM Studio und Jan AI eine mitbringen, sodass lokale Chats dort kein separates Tool brauchen (alle laden dennoch Modelle herunter und prüfen möglicherweise auf Updates; s
+- Die verzweigte Oberfläche ist die zentrale Funktion von Hanoki, aber diese Bewertung fand mehrere Lücken, die direkt benannt werden sollten.
+- Cloud-Modelle erfordern ein eigenes Anbieterkonto oder einen API-Schlüssel mit Abrechnung beim Anbieter; eine Cloud-Nutzung ist nicht enthalten
+- Kein Windows-Build und kein Intel-Mac-Build in den aktuellen Release-Dateien
+- Pre-Alpha-Software: Das Projekt warnt, dass sich Dinge ändern und kaputtgehen können
+- Das Projekt beschreibt die macOS-Builds als unsigniert, und die Website hinkt bei Plattformen und Updates der Release-Seite hinterher
+- Wenn eine dieser Lücken für Sie wichtig ist, prüfen Sie vor dem Einsatz die [Release-Seite](https://github.com/50BytesOfJohn/hanoki/releases) und [hanoki.app](https://hanoki.app/).
+- Die Installation von Hanoki gibt Ihnen nicht von selbst lokale KI. Ohne Ollama oder einen anderen lokalen Server brauchen Sie für Antworten einen Cloud-Anbieter. Wenn rein lokaler Betrieb wichtig ist, richten Sie zuerst Ollama ein und wählen nur lokale Modelle.
+- Claude, ein GPT-Modell oder ein anderes Cloud-Modell über Hanoki zu nutzen heißt, ein eigenes Konto oder einen eigenen API-Schlüssel zu verbinden; es gelten Bedingungen und Abrechnung des Anbieters. Dass Hanoki kostenlos ist, macht die Cloud-Nutzung nicht kostenlos.
+- Hanoki ist eine kostenlose Desktop-Chat-App für Macs mit Apple Silicon und für Linux mit verzweigter Gesprächsoberfläche: Sie können jede KI-Antwort in einen alternativen Pfad verzweigen, Chats in verschachtelten Ordnern organisieren und wichtige Zweige anheften.
+- Ja. Hanoki ist kostenlos und MIT-lizenziert, ohne Abonnement. Cloud-Anbieter bezahlen Sie für die Nutzung über eigene Schlüssel oder Konten; lokal laufende Modelle haben keine Gebühr pro Anfrage.
+- Hanoki ist eine Hybrid-App, keine rein lokale App. Antworten werden nur dann lokal verarbeitet, wenn Sie Ollama oder einen anderen Modellserver auf Ihrem Rechner verbinden; bei einem Cloud-Anbieter gehen Ihre Nachrichten an diesen.
+- Die Website nennt unter anderem Anthropic, OpenAI, Google, OpenRouter, Groq, xAI, Mistral, DeepSeek, Together AI, Cohere und Hugging Face sowie jeden OpenAI-kompatiblen Endpunkt. Welche Modelle verfügbar sind, hängt von Ihrem Schlüssel ab.
+- Linux ja: Neuere Releases enthalten .deb- und .rpm-Pakete. Windows nein: Bei der letzten Aktualisierung gab es keinen veröffentlichten Windows-Build. Die Website nennt weiterhin nur macOS als veröffentlichte Plattform.
+- Atomic Chat und LM Studio bringen ihre eigene lokale Inferenz-Engine mit, sodass lokale Chats kein separates Tool benötigen; beide laden dennoch Modelle herunter und prüfen möglicherweise auf Updates (siehe die Dokumentation des jeweiligen Anbieters). Hanoki braucht für lokale Modelle Ollama oder ei
+- Wird Hanoki noch weiterentwickelt?
+- Ja. Die neueste Version bei der letzten Aktualisierung, v0.0.46, wurde laut GitHub-Release-Seite am 11. Dezember 2026 veröffentlicht. Das Projekt bezeichnet sich als Pre-Alpha.
+- Welche anderen Apps bieten verzweigte Chats?
+- Jan hat laut Changelog in v0.8.3 die Nachrichtenverzweigung eingeführt. [OpenYoke](https://github.com/saicv8/OpenYoke) ist ein MIT-lizenziertes Projekt, das Zweige als Graph darstellt und Ollama nutzt; im Repository gab es bei der letzten Aktualisierung keine veröffentlichten Releases. PromptQuorum 
+- Kleine Teams, die verzweigte Chats mit eigenen API-Schlüsseln oder einer vorhandenen Ollama-Installation nutzen möchten, können es ausprobieren. Die Website beschreibt keine Enterprise-Support-Verträge, SLAs oder Compliance-Zertifizierungen, und die Software ist eine Pre-Alpha; klären Sie solche Anf
+- Produktseite: verzweigte Oberfläche, Anbieter, lokale Speicherung und Preis.
+- https://github.com/50BytesOfJohn/hanoki
+- Hanoki — GitHub-Repository
+- README, MIT-Lizenz und Quellcode.
+- https://github.com/50BytesOfJohn/hanoki/releases
+- Veröffentlichungsdaten, Versionen und Download-Dateien je Plattform.
+- https://hanoki.app/privacy
+- Hanoki — Datenschutzseite
+- Angaben des Projekts zu Telemetrie, Daten und Netzwerkzugriffen.
+- [Die einfachste lokale KI-App für Windows, Mac und Linux](/de/power-local-llm/easiest-local-ai-app-windows-mac-linux) — plattformübergreifende lokale Chat-Apps für alle, die Windows benötigen.
+- Hanoki est une application de chat de bureau gratuite sous licence MIT, construite autour d\'une interface à branches : vous pouvez dériver toute réponse de l\'IA, classer les discussions dans des dossiers imbriqués et épingler les branches utiles. Le projet publie des versions pour macOS sur Apple 
+- Hanoki est une application de chat de bureau gratuite et open source (MIT) à interface en branches : vous dérivez toute réponse de l\'IA et organisez les discussions dans des dossiers imbriqués avec branches épinglées. Elle est hybride et non purement locale : elle utilise votre instance Ollama en c
+- Hanoki est hybride : elle exécute des modèles en local via une instance Ollama ou utilise des modèles cloud comme Claude ou les modèles GPT avec les comptes et clés que vous ajoutez. Vous choisissez les fournisseurs ; seuls Ollama ou un autre serveur sur votre machine gardent le traitement en local.
+- Le mode local exige d\'installer et de lancer Ollama (ou un autre serveur compatible OpenAI) ; aucun moteur d\'inférence n\'est inclus
+- Le mode cloud exige votre propre clé API ou compte, facturé par le fournisseur
+- Selon la page de confidentialité de Hanoki, l\'application n\'a ni télémétrie, ni SDK d\'analyse, ni rapporteur de plantage
+- Les fichiers publiés couvrent macOS sur Apple Silicon et Linux (.deb et .rpm) ; aucune version Windows n\'est publiée
+- La fonction centrale est la dérivation : toute réponse peut être explorée autrement sans perdre le fil d\'origine
+- Hanoki est une application de chat de bureau gratuite sous licence MIT, à interface en branches, pour dériver les réponses de l\'IA, organiser les discussions en dossiers imbriqués et épingler des branches ; hybride, elle exécute des modèles via votre propre instance Ollama ou utilise les fournisseu
+- Au lieu d\'une conversation linéaire, Hanoki permet de partir de n\'importe quelle réponse pour essayer une autre question en gardant les deux versions ; elle dialogue avec une IA sur votre ordinateur (via l\'outil séparé Ollama) ou dans le cloud avec votre propre compte ou clé, et conserve l\'histo
+- Accès hybride aux modèles : inférence locale via Ollama lancé séparément, ou fournisseurs cloud configurés avec vos propres clés
+- Fichiers publiés : macOS sur Apple Silicon et paquets Linux .deb et .rpm ; aucune version Windows publiée
+- Gratuit sous licence MIT ; dernière version lors de la dernière mise à jour : v0.0.46 du 11 décembre 2026 (projet en pré-alpha)
+- Cet avis repose sur le site officiel, le code public et les fichiers publiés de Hanoki, pas sur des mesures pratiques. PromptQuorum n\'a pas testé Hanoki et ne cite donc aucune mesure de vitesse ou de précision.
+- **Hanoki n\'est pas une application d\'IA purement locale : c\'est un client de chat hybride, et l\'inférence locale n\'a lieu que si vous exécutez vous-même Ollama ou un autre serveur de modèles.** Vous choisissez les fournisseurs : services cloud comme Anthropic ou OpenAI avec votre clé, ou serveu
+- Hanoki n\'exécute pas lui-même l\'inférence : il appelle une API cloud, transmet à votre instance Ollama ou dialogue avec tout point de terminaison compatible OpenAI que vous saisissez
+- Si un fonctionnement hors ligne est impératif, configurez d\'abord Ollama, choisissez uniquement des modèles locaux et vérifiez quel modèle est attribué aux fonctions annexes (titres, traduction).
+- Ne supposez pas que vos échanges restent hors du cloud. Les messages envoyés à un modèle cloud partent chez ce fournisseur ; seuls les modèles servis par votre machine gardent le traitement en local.
+- **Hanoki est une application de chat de bureau à interface en branches, conçue pour fonctionner avec de nombreux fournisseurs de modèles.** Disponible sur [hanoki.app](https://hanoki.app/) avec son code sur [GitHub](https://github.com/50BytesOfJohn/hanoki), elle permet de dériver une conversation à 
+- Hanoki est construit autour de l\'interface à branches : la dérivation et les dossiers sont le cœur de l\'application, pas un ajout. D\'autres applications de chat proposent aussi des branches de messages.
+- **Hanoki repose sur la dérivation, les dossiers et les branches épinglées ; les versions récentes ajoutent d\'autres outils.** Ces informations viennent du site, du dépôt et de l\'historique des versions ; PromptQuorum n\'a pas testé ces fonctions.
+- Fournisseurs et points de terminaison
+- Le site cite Anthropic, OpenAI, Google, OpenRouter, Groq, xAI, Mistral, DeepSeek, Together AI, Cohere et Hugging Face, ainsi qu\'Ollama et tout point de terminaison compatible OpenAI. Le code propose aussi une option Codex avec connexion via un compte ChatGPT.
+- Sumi est un assistant facultatif, par exemple pour retravailler un brouillon ou nommer une discussion. Selon le site, il est désactivé par défaut.
+- Outils, terminaux et workflows
+- Les versions récentes ajoutent des outils capables de modifier des notes et de piloter des terminaux, avec un réglage par discussion : demander avant toute modification ou l\'autoriser. Un éditeur visuel enchaîne des étapes d\'entrée, d\'IA, de fusion et de sortie.
+- Traduction et file d\'attente
+- La v0.0.46 ajoute la traduction d\'un message pour la lecture ; le modèle reçoit toujours le texte original. Une version antérieure a ajouté une file pour les messages saisis pendant une réponse.
+- **Les fichiers publiés de Hanoki couvrent macOS sur Apple Silicon et Linux.** La dernière version lors de la dernière mise à jour, v0.0.46 du 11 décembre 2026, fournit un .dmg et un .zip macOS arm64 ainsi que des paquets Linux .deb et .rpm. Le site n\'annonce encore que macOS et retarde sur la [page
+- macOS : versions Apple Silicon uniquement ; aucune version pour Mac Intel dans les fichiers publiés
+- Linux : paquets .deb et .rpm joints aux versions récentes ; PromptQuorum ne les a pas testés
+- Windows : aucune version publiée, bien que le code contienne des réglages de compilation Windows
+- Le site et le README décrivent les versions macOS comme non signées : attendez-vous à un avertissement Gatekeeper au premier lancement et autorisez l\'application dans Réglages Système → Confidentialité et sécurité. Selon le README, les versions Apple Silicon recherchent les mises à jour sur GitHub 
+- Téléchargez la dernière version depuis [GitHub Releases](https://github.com/50BytesOfJohn/hanoki/releases) : le .dmg pour un Mac Apple Silicon, ou le paquet .deb ou .rpm pour Linux. Sous macOS, autorisez le premier lancement dans Réglages Système → Confidentialité et sécurité.
+- Pour les modèles cloud : ajoutez dans les réglages la clé API du fournisseur choisi (par exemple Anthropic pour Claude ou OpenAI pour les modèles GPT) ; ce fournisseur vous facture directement.
+- Hanoki facture-t-il l\'usage de l\'API ?
+- Non. Hanoki est gratuit ; avec votre clé API, le fournisseur du modèle (par exemple Anthropic ou OpenAI) vous facture directement.
+- Hanoki convient à ceux qui veulent des conversations en branches sur un Mac Apple Silicon ou sous Linux, que les modèles tournent dans le cloud, en local via Ollama ou les deux.
+- Vous utilisez un Mac Apple Silicon ou Linux et n\'avez pas besoin de Windows
+- Vous voulez d\'emblée une application locale avec son propre moteur d\'inférence ; envisagez Atomic Chat, LM Studio ou Jan AI (voir la documentation de chaque éditeur pour le cloud)
+- Il vous faut une version Windows ou Mac Intel, ou un logiciel stable plutôt qu\'une pré-alpha
+- Les comparaisons les plus proches sont d\'autres applications de chat de bureau simples. Hanoki s\'en distingue surtout par sa conception hybride axée sur les branches, sans moteur d\'inférence intégré.
+- macOS (Apple Silicon), Linux
+- Via Ollama installé à part
+- Non documenté sur le site éditeur
+- Duplication de chat documentée
+- Oui, selon le site de l\'éditeur
+- Oui, versions des messages
+- La différence principale : Hanoki est un client axé sur les branches sans moteur d\'inférence propre, alors qu\'Atomic Chat, LM Studio et Jan AI en intègrent un, si bien que les chats locaux n\'y exigent aucun outil séparé (chacun télécharge toutefois des modèles et peut vérifier les mises à jour ; 
+- L\'interface à branches est la fonction centrale de Hanoki, mais cet avis relève plusieurs lacunes à signaler clairement.
+- Les modèles cloud exigent votre propre compte ou clé API, facturé par le fournisseur ; aucun usage cloud n\'est inclus
+- Aucune version Windows ni Mac Intel dans les fichiers actuellement publiés
+- Logiciel en pré-alpha : le projet prévient que des changements et des pannes sont possibles
+- Le projet décrit les versions macOS comme non signées, et le site retarde sur la page des versions pour les plateformes et les mises à jour
+- Si l\'un de ces points est décisif, consultez la [page des versions](https://github.com/50BytesOfJohn/hanoki/releases) et [hanoki.app](https://hanoki.app/) avant d\'adopter Hanoki.
+- Installer Hanoki ne vous donne pas à lui seul une IA locale. Sans Ollama ou un autre serveur local, il faut un fournisseur cloud pour obtenir des réponses. Si le tout local compte, configurez d\'abord Ollama et ne choisissez que des modèles locaux.
+- Utiliser Claude, un modèle GPT ou un autre modèle cloud via Hanoki suppose de relier votre compte ou votre clé API ; les conditions et la facturation du fournisseur s\'appliquent. La gratuité de Hanoki ne rend pas le cloud gratuit.
+- Hanoki est une application de chat de bureau gratuite pour Mac Apple Silicon et Linux à interface en branches : vous dérivez toute réponse de l\'IA, classez les discussions dans des dossiers imbriqués et épinglez les branches utiles.
+- Oui. Hanoki est gratuit sous licence MIT, sans abonnement. Vous payez les fournisseurs cloud pour ce que vous consommez avec vos clés ou comptes ; les modèles locaux n\'ont pas de frais par requête.
+- Hanoki est-il une application d\'IA locale ?
+- Hanoki est hybride et non purement locale. Les réponses ne sont traitées en local que si vous le connectez à Ollama ou à un autre serveur sur votre machine ; avec un fournisseur cloud, vos messages lui sont envoyés.
+- Quels modèles cloud Hanoki prend-il en charge ?
+- Le site cite notamment Anthropic, OpenAI, Google, OpenRouter, Groq, xAI, Mistral, DeepSeek, Together AI, Cohere et Hugging Face, plus tout point de terminaison compatible OpenAI. Les modèles disponibles dépendent de votre clé.
+- Hanoki existe-t-il pour Windows ou Linux ?
+- Linux oui : les versions récentes joignent des paquets .deb et .rpm. Windows non : aucune version Windows n\'était publiée lors de la dernière mise à jour. Le site n\'annonce encore que macOS.
+- En quoi Hanoki diffère-t-il d\'Atomic Chat ou de LM Studio ?
+- Atomic Chat et LM Studio embarquent leur moteur d\'inférence local, sans outil séparé pour les chats locaux ; chacun télécharge toutefois des modèles et peut vérifier les mises à jour (voir leur documentation). Hanoki a besoin d\'Ollama ou d\'un autre serveur et s\'articule autour d\'un arbre de mes
+- Hanoki est-il toujours développé ?
+- Oui. La dernière version lors de la dernière mise à jour, v0.0.46, a été publiée le 11 décembre 2026 selon la page GitHub des versions. Le projet se dit en pré-alpha.
+- Quelles autres applications proposent des branches ?
+- Jan a ajouté la dérivation de messages dans la v0.8.3, selon son journal des modifications. [OpenYoke](https://github.com/saicv8/OpenYoke) est un projet sous licence MIT qui affiche les branches en graphe et utilise Ollama ; son dépôt ne montrait aucune version publiée lors de la dernière mise à jou
+- Faut-il tenir compte du RGPD avec Hanoki ?
+- Cet article n\'est pas un avis juridique. Avec des modèles cloud, le contenu est traité selon les conditions du fournisseur : vérifiez son accord de traitement des données avant de saisir des données personnelles. Avec Ollama en local, aucun fournisseur de modèle cloud ne reçoit les requêtes, mais l
+- Hanoki convient-il à de petites équipes ?
+- Une petite équipe voulant des chats en branches avec ses clés API ou un Ollama existant peut l\'essayer. Le site ne décrit ni contrats de support, ni SLA, ni certifications, et le logiciel est en pré-alpha : clarifiez ces exigences avant un déploiement.
+- Page produit : interface en branches, fournisseurs, stockage local et prix.
+- https://github.com/50BytesOfJohn/hanoki
+- README, licence MIT et code source.
+- https://github.com/50BytesOfJohn/hanoki/releases
+- Dates, numéros de version et fichiers par plateforme.
+- https://hanoki.app/privacy
+- Déclarations du projet sur la télémétrie, les données et le réseau.
+- [L\'application d\'IA locale la plus simple pour Windows, Mac et Linux](/fr/power-local-llm/easiest-local-ai-app-windows-mac-linux) — des applications de chat locales multiplateformes pour ceux qui ont besoin de Windows.
+- Hanoki es una app de chat de escritorio gratuita con licencia MIT, construida sobre una interfaz de conversación con ramas: puedes bifurcar cualquier respuesta de la IA, organizar los chats en carpetas anidadas y fijar las ramas importantes. Publica versiones para macOS en Apple Silicon y paquetes p
+- Hanoki es una app de chat de escritorio gratuita y de código abierto (MIT) con interfaz de ramas: bifurca cualquier respuesta de la IA y organiza los chats en carpetas anidadas con ramas fijadas. Es híbrida, no solo local: usa tu instancia de Ollama en marcha o los proveedores en la nube que configu
+- Hanoki es híbrida: ejecuta modelos en local con una instancia de Ollama o usa modelos en la nube como Claude o los modelos GPT con las cuentas y claves que añadas. Tú eliges los proveedores; solo Ollama u otro servidor en tu equipo mantienen el procesamiento en local. Según el sitio de Hanoki, los d
+- El modo local requiere instalar y ejecutar Ollama (u otro servidor compatible con OpenAI); no incluye motor de inferencia
+- El modo nube requiere tu propia clave de API o cuenta, facturada por el proveedor
+- Según la página de privacidad de Hanoki, la app no tiene telemetría, SDK de analítica ni informe de fallos
+- Los archivos publicados cubren macOS en Apple Silicon y Linux (.deb y .rpm); no hay versión para Windows
+- La función central es bifurcar: explora otra respuesta sin perder el hilo original
+- Hanoki es una app de chat de escritorio gratuita con licencia MIT y conversaciones en ramas para bifurcar respuestas de la IA, ordenar chats en carpetas anidadas y fijar ramas; es híbrida, ejecuta modelos con tu propia instancia de Ollama o usa los proveedores en la nube que configures y, según su s
+- En lugar de una conversación en línea recta, Hanoki permite salir de cualquier respuesta para probar otra pregunta y conserva ambas versiones; puede hablar con una IA en tu ordenador (mediante la herramienta aparte Ollama) o en la nube con tu cuenta o clave, y según su sitio guarda el historial en u
+- Acceso híbrido a modelos: inferencia local con Ollama en marcha por separado o proveedores en la nube configurados con tus claves
+- Archivos publicados: macOS en Apple Silicon y paquetes Linux .deb y .rpm; no hay versión publicada para Windows
+- Gratis con licencia MIT; última versión en la última actualización: v0.0.46 del 11 de diciembre de 2026 (proyecto en pre-alpha)
+- Esta reseña se basa en el sitio oficial, el código público y los archivos publicados de Hanoki, no en mediciones prácticas. PromptQuorum no ha probado Hanoki, así que no se citan cifras de velocidad ni precisión.
+- **Hanoki no es una app de IA solo local: es un cliente de chat híbrido, y la inferencia local solo ocurre si ejecutas tú Ollama u otro servidor de modelos.** Tú eliges los proveedores: servicios en la nube como Anthropic u OpenAI con tu clave, o un servidor en tu equipo. Hanoki no incluye motor de i
+- Hanoki no ejecuta la inferencia: llama a una API en la nube, reenvía a tu instancia de Ollama o se conecta a cualquier endpoint compatible con OpenAI que indiques
+- Si necesitas trabajar sin conexión, configura primero Ollama, elige solo modelos locales y revisa qué modelo tienen asignadas las funciones extra (títulos, traducción).
+- No des por hecho que tus conversaciones quedan fuera de la nube. Lo que envías a un modelo en la nube llega a ese proveedor; solo los modelos de tu equipo procesan en local.
+- **Hanoki es una aplicación de chat de escritorio con conversaciones en ramas, pensada para trabajar con muchos proveedores de modelos.** Publicada en [hanoki.app](https://hanoki.app/), con código en [GitHub](https://github.com/50BytesOfJohn/hanoki), permite bifurcar en cualquier punto y conserva amb
+- Hanoki gira en torno a la propia interfaz de ramas: bifurcar y ordenar en carpetas es el núcleo de la app, no un añadido. Otras apps de chat también permiten ramificar mensajes.
+- **Hanoki se basa en bifurcar, organizar en carpetas y fijar ramas; las versiones recientes añaden más herramientas.** La información procede del sitio, el repositorio y el historial de versiones; PromptQuorum no ha probado estas funciones.
+- El sitio enumera Anthropic, OpenAI, Google, OpenRouter, Groq, xAI, Mistral, DeepSeek, Together AI, Cohere y Hugging Face, además de Ollama y cualquier endpoint compatible con OpenAI. El código incluye también una opción Codex con inicio de sesión de ChatGPT.
+- Sumi es un asistente opcional, por ejemplo para mejorar un borrador o poner nombre a un chat. Según el sitio, está desactivado por defecto.
+- Herramientas, terminales y flujos
+- Las versiones recientes añaden herramientas que editan notas y controlan terminales, con un ajuste por chat: preguntar antes de cambiar algo o permitirlo. Un editor visual encadena pasos de entrada, IA, combinación y salida.
+- Traducción y cola de mensajes
+- La v0.0.46 añade la traducción de mensajes sueltos para leerlos; el modelo sigue recibiendo el texto original. Una versión anterior añadió una cola para los mensajes escritos mientras se genera una respuesta.
+- **Los archivos publicados de Hanoki cubren macOS en Apple Silicon y Linux.** La última versión en la última actualización, v0.0.46 del 11 de diciembre de 2026, incluye .dmg y .zip para macOS arm64 y paquetes .deb y .rpm para Linux. El sitio web aún menciona solo macOS y va por detrás de la [página d
+- macOS: solo versiones para Apple Silicon; no hay versión para Mac con Intel en los archivos publicados
+- Linux: las versiones recientes adjuntan paquetes .deb y .rpm; PromptQuorum no los ha probado
+- Windows: no hay versión publicada, aunque el código incluye ajustes de compilación para Windows
+- El sitio y el README describen las versiones de macOS como sin firmar: espera un aviso de Gatekeeper en el primer arranque y permite la app en Ajustes del Sistema → Privacidad y seguridad. Según el README, las versiones para Apple Silicon buscan actualizaciones en GitHub en segundo plano, mientras q
+- Descarga la última versión desde [GitHub Releases](https://github.com/50BytesOfJohn/hanoki/releases): el .dmg para un Mac con Apple Silicon o el paquete .deb o .rpm para Linux. En macOS, permite el primer arranque en Ajustes del Sistema → Privacidad y seguridad.
+- Para modelos en la nube: añade en los ajustes la clave de API del proveedor (por ejemplo Anthropic para Claude u OpenAI para los modelos GPT); ese proveedor te factura directamente.
+- No. Hanoki es gratis; con tu propia clave, el proveedor del modelo (por ejemplo Anthropic u OpenAI) te factura el uso directamente.
+- Hanoki encaja con quien quiere conversaciones en ramas en un Mac con Apple Silicon o en Linux, con modelos en la nube, en local mediante Ollama o ambos.
+- Usas un Mac con Apple Silicon o Linux y no necesitas Windows
+- Quieres de entrada una app local con su propio motor de inferencia; valora Atomic Chat, LM Studio o Jan AI (consulta la documentación de cada proveedor sobre la nube)
+- Necesitas una versión para Windows o Mac Intel, o software estable en vez de una pre-alpha
+- Las comparaciones más cercanas son otras apps de chat de escritorio sencillas. Hanoki se distingue sobre todo por su diseño híbrido centrado en ramas, sin motor de inferencia incluido.
+- macOS (Apple Silicon), Linux
+- No documentado en su sitio
+- Duplicar chats, documentado
+- Sí, versiones de mensajes
+- La diferencia principal: Hanoki es un cliente centrado en las ramas y sin motor de inferencia propio, mientras Atomic Chat, LM Studio y Jan AI incluyen uno, así que los chats locales no requieren otra herramienta (aun así descargan modelos y pueden buscar actualizaciones; consulta su documentación).
+- La interfaz de ramas es la función central de Hanoki, pero esta reseña encontró varias carencias que conviene señalar.
+- Los modelos en la nube requieren tu cuenta o clave de API, facturada por el proveedor; no incluye uso de nube
+- No hay versión para Windows ni para Mac Intel en los archivos actuales
+- Software pre-alpha: el proyecto avisa de cambios y fallos
+- El proyecto describe las versiones de macOS como sin firmar, y el sitio va por detrás de la página de versiones en plataformas y actualizaciones
+- Si alguna de estas carencias es decisiva, revisa la [página de versiones](https://github.com/50BytesOfJohn/hanoki/releases) y [hanoki.app](https://hanoki.app/) antes de adoptarlo.
+- Instalar Hanoki no te da IA local por sí solo. Sin Ollama u otro servidor local necesitas un proveedor en la nube para obtener respuestas. Si lo local es importante, configura primero Ollama y elige solo modelos locales.
+- Usar Claude, un modelo GPT u otro modelo en la nube con Hanoki implica conectar tu cuenta o clave de API, con las condiciones y la facturación del proveedor. Que Hanoki sea gratis no hace gratis la nube.
+- Hanoki es una app de chat de escritorio gratuita para Mac con Apple Silicon y Linux con interfaz de ramas: puedes bifurcar cualquier respuesta de la IA, ordenar los chats en carpetas anidadas y fijar las ramas importantes.
+- Sí. Hanoki es gratis con licencia MIT y sin suscripción. A los proveedores en la nube les pagas lo que consumas con tus claves o cuentas; los modelos locales no tienen coste por petición.
+- Hanoki es híbrida, no solo local. Las respuestas solo se procesan en local si lo conectas a Ollama u otro servidor en tu equipo; con un proveedor en la nube, tus mensajes van a él.
+- El sitio enumera, entre otros, Anthropic, OpenAI, Google, OpenRouter, Groq, xAI, Mistral, DeepSeek, Together AI, Cohere y Hugging Face, además de cualquier endpoint compatible con OpenAI. Los modelos disponibles dependen de tu clave.
+- Linux sí: las versiones recientes incluyen paquetes .deb y .rpm. Windows no: no había versión publicada en la última actualización. El sitio aún menciona solo macOS.
+- Atomic Chat y LM Studio incluyen su propio motor de inferencia local, sin herramientas aparte; aun así descargan modelos y pueden buscar actualizaciones (consulta su documentación). Hanoki necesita Ollama u otro servidor y gira en torno a un árbol de mensajes.
+- ¿Hanoki sigue en desarrollo?
+- Sí. La última versión en la última actualización, v0.0.46, se publicó el 11 de diciembre de 2026 según la página de versiones de GitHub. El proyecto se define como pre-alpha.
+- ¿Qué otras apps ofrecen chats con ramas?
+- Jan añadió la bifurcación de mensajes en la v0.8.3, según su registro de cambios. [OpenYoke](https://github.com/saicv8/OpenYoke) es un proyecto con licencia MIT que muestra las ramas como un grafo y usa Ollama; su repositorio no tenía versiones publicadas en la última actualización. PromptQuorum no 
+- ¿Debo tener en cuenta el RGPD al usar Hanoki?
+- Este artículo no es asesoramiento legal. Con modelos en la nube, el contenido se trata según las condiciones del proveedor: revisa su acuerdo de tratamiento de datos antes de introducir datos personales. Con Ollama en local, ningún proveedor de modelos en la nube recibe los prompts, pero el comporta
+- ¿Sirve Hanoki para equipos pequeños?
+- Un equipo pequeño que quiera chats con ramas con sus claves de API o un Ollama existente puede probarlo. El sitio no describe contratos de soporte, SLA ni certificaciones, y es software pre-alpha: aclara esos requisitos antes de implantarlo.
+- Página del producto: interfaz de ramas, proveedores, almacenamiento local y precio.
+- https://github.com/50BytesOfJohn/hanoki
+- Hanoki — Repositorio en GitHub
+- README, licencia MIT y código fuente.
+- https://github.com/50BytesOfJohn/hanoki/releases
+- Fechas, números de versión y archivos por plataforma.
+- https://hanoki.app/privacy
+- Declaraciones del proyecto sobre telemetría, datos y red.
+- [La app de IA local más sencilla para Windows, Mac y Linux](/es/power-local-llm/easiest-local-ai-app-windows-mac-linux) — apps de chat local multiplataforma para quienes necesitan Windows.
+- O Hanoki é um app de chat para desktop gratuito, com licença MIT, construído em torno de uma interface de conversa com ramificações: você pode ramificar qualquer resposta da IA, organizar os chats em pastas aninhadas e fixar os ramos importantes. Há versões publicadas para macOS com Apple Silicon e 
+- O Hanoki é um app de chat para desktop gratuito e de código aberto (MIT) com interface de ramificações: ramifique qualquer resposta da IA e organize os chats em pastas aninhadas com ramos fixados. É híbrido, não apenas local: usa sua instância do Ollama em execução ou os provedores de nuvem que você
+- O Hanoki é híbrido: roda modelos localmente por uma instância do Ollama ou usa modelos na nuvem, como Claude ou modelos GPT, com as contas e chaves que você adicionar. Você escolhe os provedores; só o Ollama ou outro servidor na sua máquina mantém o processamento local. Segundo o site do Hanoki, os 
+- O modo local exige instalar e executar o Ollama (ou outro servidor compatível com OpenAI); não há motor de inferência incluído
+- O modo nuvem exige sua própria chave de API ou conta, cobrada pelo provedor
+- Segundo a página de privacidade do Hanoki, o app não tem telemetria, SDK de análise nem relatório de falhas
+- Os arquivos publicados cobrem macOS com Apple Silicon e Linux (.deb e .rpm); não há versão para Windows
+- A função central é ramificar: explore outra resposta sem perder a conversa original
+- O Hanoki é um app de chat para desktop gratuito, com licença MIT e conversas ramificadas, para ramificar respostas da IA, organizar chats em pastas aninhadas e fixar ramos; é híbrido, roda modelos pela sua instância do Ollama ou usa os provedores de nuvem que você configurar e, segundo o site, guard
+- Em vez de uma conversa em linha reta, o Hanoki deixa você partir de qualquer resposta para testar outra pergunta e mantém as duas versões; ele conversa com uma IA no seu computador (pela ferramenta separada Ollama) ou na nuvem com sua conta ou chave, e, segundo o site, guarda o histórico em um arqui
+- Acesso híbrido a modelos: inferência local pelo Ollama executado à parte ou provedores de nuvem configurados com suas chaves
+- Arquivos publicados: macOS com Apple Silicon e pacotes Linux .deb e .rpm; não há versão publicada para Windows
+- Gratuito com licença MIT; versão mais recente na última atualização: v0.0.46 de 11 de dezembro de 2026 (projeto em pre-alpha)
+- Esta análise se baseia no site oficial, no código público e nos arquivos publicados do Hanoki, não em medições práticas. O PromptQuorum não testou o Hanoki, por isso não há números de velocidade ou precisão.
+- **O Hanoki não é um app de IA apenas local: é um cliente de chat híbrido, e a inferência local só acontece se você mesmo executar o Ollama ou outro servidor de modelos.** Você escolhe os provedores: serviços de nuvem como Anthropic ou OpenAI com sua chave, ou um servidor na sua máquina. O Hanoki não
+- O Hanoki não executa a inferência: ele chama uma API na nuvem, repassa à sua instância do Ollama ou se conecta a qualquer endpoint compatível com OpenAI que você informar
+- Se o uso offline for obrigatório, configure primeiro o Ollama, escolha apenas modelos locais e verifique qual modelo está atribuído às funções extras (títulos, tradução).
+- Não presuma que suas conversas ficam fora da nuvem. O que vai para um modelo na nuvem chega a esse provedor; só modelos na sua máquina processam localmente.
+- **O Hanoki é um aplicativo de chat para desktop com conversas ramificadas, feito para funcionar com vários provedores de modelos.** Publicado em [hanoki.app](https://hanoki.app/), com código no [GitHub](https://github.com/50BytesOfJohn/hanoki), permite ramificar em qualquer ponto e mantém os dois ra
+- O Hanoki é construído em torno da própria interface de ramificações: ramificar e organizar em pastas é o núcleo do app, não um extra. Outros apps de chat também permitem ramificar mensagens.
+- **O Hanoki parte de ramificações, pastas e ramos fixados; versões recentes acrescentam mais ferramentas.** As informações vêm do site, do repositório e do histórico de versões; o PromptQuorum não testou esses recursos.
+- O site lista Anthropic, OpenAI, Google, OpenRouter, Groq, xAI, Mistral, DeepSeek, Together AI, Cohere e Hugging Face, além do Ollama e de qualquer endpoint compatível com OpenAI. O código também tem uma opção Codex com login do ChatGPT.
+- O Sumi é um assistente opcional, por exemplo para melhorar um rascunho ou dar nome a um chat. Segundo o site, vem desativado.
+- Ferramentas, terminais e fluxos
+- Versões recentes trazem ferramentas que editam notas e controlam terminais, com um ajuste por chat: perguntar antes de alterar algo ou permitir. Um editor visual encadeia etapas de entrada, IA, junção e saída.
+- Tradução e fila de mensagens
+- A v0.0.46 adiciona tradução de mensagens para leitura; o modelo continua recebendo o texto original. Uma versão anterior adicionou uma fila para mensagens digitadas durante uma resposta.
+- **Os arquivos publicados do Hanoki cobrem macOS com Apple Silicon e Linux.** A versão mais recente na última atualização, v0.0.46 de 11 de dezembro de 2026, traz .dmg e .zip para macOS arm64 e pacotes Linux .deb e .rpm. O site ainda cita só macOS e está atrás da [página de versões](https://github.co
+- macOS: apenas versões para Apple Silicon; não há versão para Mac Intel nos arquivos publicados
+- Linux: versões recentes incluem pacotes .deb e .rpm; o PromptQuorum não os testou
+- Windows: sem versão publicada, embora o código tenha configurações de build para Windows
+- O site e o README descrevem as versões de macOS como não assinadas: espere um aviso do Gatekeeper na primeira abertura e permita o app em Ajustes do Sistema → Privacidade e Segurança. Segundo o README, as versões para Apple Silicon buscam atualizações no GitHub em segundo plano, enquanto o site e a 
+- Baixe a versão mais recente em [GitHub Releases](https://github.com/50BytesOfJohn/hanoki/releases): o .dmg para um Mac com Apple Silicon ou o pacote .deb ou .rpm para Linux. No macOS, permita a primeira abertura em Ajustes do Sistema → Privacidade e Segurança.
+- Para modelos na nuvem: adicione nas configurações a chave de API do provedor (por exemplo Anthropic para Claude ou OpenAI para modelos GPT); esse provedor cobra você diretamente.
+- Não. O Hanoki é gratuito; com sua própria chave, o provedor do modelo (por exemplo Anthropic ou OpenAI) cobra o uso diretamente.
+- O Hanoki atende quem quer conversas ramificadas em um Mac com Apple Silicon ou no Linux, com modelos na nuvem, locais via Ollama ou ambos.
+- Você usa um Mac com Apple Silicon ou Linux e não precisa de Windows
+- Você quer de cara um app local com motor de inferência próprio; considere Atomic Chat, LM Studio ou Jan AI (veja a documentação de cada fornecedor sobre nuvem)
+- Você precisa de versão para Windows ou Mac Intel, ou de software estável em vez de pre-alpha
+- As comparações mais próximas são outros apps de chat de desktop simples. O Hanoki se diferencia principalmente pelo design híbrido focado em ramificações, sem motor de inferência incluído.
+- macOS (Apple Silicon), Linux
+- Duplicar chat documentado
+- Sim, versões de mensagens
+- A principal diferença: o Hanoki é um cliente focado em ramificações e sem motor de inferência próprio, enquanto Atomic Chat, LM Studio e Jan AI incluem um, então chats locais dispensam outra ferramenta (ainda assim eles baixam modelos e podem buscar atualizações; veja a documentação). Ramificar não 
+- A interface de ramificações é o recurso central do Hanoki, mas esta análise encontrou algumas lacunas que vale apontar.
+- Modelos na nuvem exigem sua conta ou chave de API, cobrada pelo provedor; não há uso de nuvem incluído
+- Sem versão para Windows nem para Mac Intel nos arquivos atuais
+- Software pre-alpha: o projeto avisa que mudanças e falhas acontecem
+- O projeto descreve as versões de macOS como não assinadas, e o site está atrás da página de versões em plataformas e atualizações
+- Se alguma dessas lacunas for decisiva, confira a [página de versões](https://github.com/50BytesOfJohn/hanoki/releases) e [hanoki.app](https://hanoki.app/) antes de adotar.
+- Instalar o Hanoki não entrega IA local por si só. Sem Ollama ou outro servidor local, você precisa de um provedor de nuvem para obter respostas. Se o uso local importa, configure primeiro o Ollama e escolha só modelos locais.
+- Usar Claude, um modelo GPT ou outro modelo na nuvem pelo Hanoki exige conectar sua conta ou chave de API, valendo os termos e a cobrança do provedor. O Hanoki ser gratuito não torna a nuvem gratuita.
+- O Hanoki é um app de chat para desktop gratuito para Macs com Apple Silicon e Linux com interface de ramificações: você pode ramificar qualquer resposta da IA, organizar os chats em pastas aninhadas e fixar os ramos importantes.
+- Sim. O Hanoki é gratuito, com licença MIT e sem assinatura. Aos provedores de nuvem você paga o que consumir com suas chaves ou contas; modelos locais não têm custo por requisição.
+- O Hanoki é híbrido, não apenas local. As respostas só são processadas localmente se você o conectar ao Ollama ou a outro servidor na sua máquina; com um provedor de nuvem, suas mensagens vão para ele.
+- Quais modelos na nuvem o Hanoki suporta?
+- O site lista, entre outros, Anthropic, OpenAI, Google, OpenRouter, Groq, xAI, Mistral, DeepSeek, Together AI, Cohere e Hugging Face, além de qualquer endpoint compatível com OpenAI. Os modelos disponíveis dependem da sua chave.
+- O Hanoki existe para Windows ou Linux?
+- Linux sim: versões recentes incluem pacotes .deb e .rpm. Windows não: não havia versão publicada na última atualização. O site ainda cita só macOS.
+- Qual a diferença entre o Hanoki e o Atomic Chat ou o LM Studio?
+- Atomic Chat e LM Studio trazem motor de inferência local próprio, sem ferramenta separada; ainda assim baixam modelos e podem buscar atualizações (veja a documentação). O Hanoki precisa do Ollama ou de outro servidor e gira em torno de uma árvore de mensagens.
+- O Hanoki continua em desenvolvimento?
+- Sim. A versão mais recente na última atualização, v0.0.46, saiu em 11 de dezembro de 2026, segundo a página de versões no GitHub. O projeto se declara pre-alpha.
+- Que outros apps oferecem chats ramificados?
+- O Jan adicionou ramificação de mensagens na v0.8.3, segundo seu changelog. O [OpenYoke](https://github.com/saicv8/OpenYoke) é um projeto com licença MIT que mostra os ramos em grafo e usa o Ollama; o repositório não tinha versões publicadas na última atualização. O PromptQuorum não testou nenhum del
+- Preciso considerar a LGPD ao usar o Hanoki?
+- Este artigo não é aconselhamento jurídico. Com modelos na nuvem, o conteúdo é tratado conforme os termos do provedor: verifique o acordo de tratamento de dados antes de inserir dados pessoais. Com Ollama local, nenhum provedor de modelo na nuvem recebe os prompts, mas o comportamento de rede do app 
+- O Hanoki serve para equipes pequenas?
+- Uma equipe pequena que queira chats ramificados com suas chaves de API ou um Ollama já existente pode experimentar. O site não descreve contratos de suporte, SLAs nem certificações, e o software é pre-alpha: esclareça esses requisitos antes de implantar.
+- Página do produto: interface de ramificações, provedores, armazenamento local e preço.
+- https://github.com/50BytesOfJohn/hanoki
+- Hanoki — Repositório no GitHub
+- README, licença MIT e código-fonte.
+- https://github.com/50BytesOfJohn/hanoki/releases
+- Datas, números de versão e arquivos por plataforma.
+- https://hanoki.app/privacy
+- Declarações do projeto sobre telemetria, dados e rede.
+- [O app de IA local mais simples para Windows, Mac e Linux](/pt/power-local-llm/easiest-local-ai-app-windows-mac-linux) — apps de chat local multiplataforma para quem precisa de Windows.
+- Hanokiは、会話を分岐させるインターフェースを中心にした、MITライセンスの無料デスクトップチャットアプリです。AIの任意の返答から別の応答ルートを作り、チャットを入れ子フォルダで整理し、重要な分岐をピン留めできます。Apple Silicon搭載Mac向けのビルドとLinux用パッケージが公開されています。完全ローカル専用ではなくハイブリッド型で、ご自身のOllamaでモデルをローカル実行するか、自分のアカウントやAPIキーでClaudeやGPTモデルなどのクラウドモデルを利用します。
+- Hanokiは、分岐型の会話インターフェースを持つ無料のオープンソース（MIT）デスクトップチャットアプリです。AIの返答から別の応答ルートを作り、チャットを入れ子フォルダとピン留めで整理できます。ローカル専用ではなくハイブリッド型で、起動中の自分のOllamaを使うことも、自分で設定したクラウド事業者に送ることもできます。プロジェクトは自らプレアルファ版としています。最終更新時点の最新版v0.0.46は2026年12月11日公開で、Apple Silicon版macOSとLinuxパッケージがあります。Hanokiの公式サイトによると、チャットと設定はローカルのSQLiteファイルに保存され
+- Hanokiはハイブリッド型です。起動中のOllamaに接続してローカル実行することも、追加したアカウントやAPIキーでClaudeやGPTモデルなどのクラウドモデルを使うこともできます。利用する事業者は自分で選びます。処理がローカルに留まるのは、Ollamaなど自分のマシン上のサーバーを使う場合だけです。公式サイトによると、データはローカルのSQLiteファイルに保存され、アカウントは不要で、アプリは無料です。
+- ローカル利用にはOllama（またはOpenAI互換サーバー）の導入と起動が必要です。推論エンジンは同梱されません
+- クラウド利用には自分のAPIキーかアカウントが必要で、料金は事業者から請求されます
+- Hanokiのプライバシーページによると、テレメトリ、解析SDK、クラッシュレポーターはありません
+- 公開ファイルはApple Silicon版macOSとLinux（.deb、.rpm）で、Windows版はありません
+- 中心機能は分岐です。元の会話を失わずに別の回答を試せます
+- Hanokiは、AIの返答を分岐させ、チャットを入れ子フォルダで整理し、分岐をピン留めできるMITライセンスの無料デスクトップチャットアプリです。ハイブリッド型で、自分のOllamaでローカル実行するか、設定したクラウド事業者を利用し、公式サイトによるとチャットはローカルのSQLiteファイルに保存されます。
+- 一本道の会話ではなく、どの返答からでも枝分かれして別の質問を試し、両方の版を残せます。自分のPCで動くAI（別ツールのOllama経由）にも、自分のアカウントやキーを登録したクラウドのAIにも接続でき、公式サイトによると履歴は端末内のファイルに保存されます。
+- ハイブリッドのモデル利用：別途起動したOllamaでのローカル推論、または自分のキーで設定するクラウド事業者
+- 公開ファイル：Apple Silicon版macOSとLinux用の.deb・.rpm。Windows版は公開されていません
+- MITライセンスで無料。最終更新時点の最新版は2026年12月11日のv0.0.46（プレアルファ版）
+- このレビューは公式サイト、公開ソースコード、公開ファイルに基づくもので、実測ベンチマークではありません。PromptQuorumはHanokiをテストしていないため、速度や精度の数値は掲載していません。
+- **Hanokiはローカル専用のAIアプリではなくハイブリッド型のチャットクライアントで、ローカル推論はOllamaなどのモデルサーバーを自分で動かした場合だけです。** 利用先は自分で選びます。AnthropicやOpenAIなどのクラウドサービスを自分のキーで使うか、自分のマシン上のサーバーを使います。推論エンジンは同梱されません。
+- Hanoki自体は推論を行いません。クラウドAPIを呼ぶか、Ollamaにリクエストを渡すか、入力したOpenAI互換エンドポイントに接続します
+- 完全オフラインが必須の場合は、先にOllamaを設定し、ローカルモデルだけを選び、タイトル生成や翻訳などの追加機能にどのモデルが割り当てられているかも確認してください。
+- 会話内容がクラウドに送られないと思い込まないでください。クラウドモデルに送るメッセージはその事業者に届きます。処理がローカルに留まるのは自分のマシンのモデルだけです。
+- **Hanokiは分岐型の会話画面を持つデスクトップチャットアプリで、特定の1社に縛られず多くのモデル事業者と使える設計です。** [hanoki.app](https://hanoki.app/)で公開され、コードは[GitHub](https://github.com/50BytesOfJohn/hanoki)にあります。会話のどの時点でも分岐でき、元の流れを上書きせず両方を残します。
+- Hanokiは分岐インターフェースそのものを中心に作られており、分岐とフォルダ整理は追加機能ではなく中核です。メッセージ分岐は他のチャットアプリにもあります。
+- **Hanokiの基本は分岐、フォルダ整理、分岐のピン留めで、最近の版ではツールが追加されています。** 情報は公式サイト、リポジトリ、リリース履歴によるもので、PromptQuorumはこれらの機能をテストしていません。
+- 公式サイトはAnthropic、OpenAI、Google、OpenRouter、Groq、xAI、Mistral、DeepSeek、Together AI、Cohere、Hugging Faceに加え、OllamaとOpenAI互換エンドポイントを挙げています。ソースコードにはChatGPTログインで使うCodexの選択肢もあります。
+- Sumiは下書きの推敲やチャット名の作成などを行う任意のアシスタントです。公式サイトによると初期状態はオフです。
+- 最近の版では、ノート編集やターミナル操作ができるアシスタントツールが追加されました。変更を伴う操作は、チャットごとに「確認する」か「許可する」を設定できます。入力・AI・統合・出力をつなぐ視覚的なワークフローエディタもあります。
+- v0.0.46ではメッセージ単位の閲覧用翻訳が追加されました。モデルには原文が渡ります。以前の版では返答生成中に入力したメッセージを順番待ちにする機能が追加されました。
+- **Hanokiの公開ファイルはApple Silicon版macOSとLinuxに対応します。** 最終更新時点の最新版v0.0.46（2026年12月11日）には、macOS arm64用の.dmgと.zip、Linux用の.debと.rpmがあります。公式サイトは今もmacOSのみと記載しており、[リリースページ](https://github.com/50BytesOfJohn/hanoki/releases)より古い内容です。
+- macOS：Apple Silicon版のみ。公開ファイルにIntel Mac版はありません
+- Linux：最近のリリースに.debと.rpmがあります。PromptQuorumは未テストです
+- Windows：コードにはWindows用ビルド設定がありますが、公開版はありません
+- 公式サイトとREADMEはmacOS版を未署名としています。初回起動でGatekeeperの警告が出る場合は、「システム設定 → プライバシーとセキュリティ」で許可してください。READMEによるとApple Silicon版はバックグラウンドでGitHubの更新を確認しますが、サイトとプライバシーページは今も更新確認はないと記載しています。ダウンロード元を信頼できる場合にのみ許可してください。
+- [GitHub Releases](https://github.com/50BytesOfJohn/hanoki/releases)から最新版を入手します。Apple Silicon搭載Macは.dmg、Linuxは.debまたは.rpmです。macOSでは初回起動を「システム設定 → プライバシーとセキュリティ」で許可します。
+- クラウドモデル：利用する事業者のAPIキー（例：ClaudeはAnthropic、GPTモデルはOpenAI）を設定に追加します。料金は事業者から直接請求されます。
+- いいえ。Hanokiは無料です。自分のAPIキーを使う場合、モデル事業者（例：AnthropicやOpenAI）が直接請求します。
+- Hanokiは、Apple Silicon搭載MacやLinuxで分岐型の会話を使いたい人に向きます。モデルはクラウドでも、Ollamaによるローカルでも、両方でも構いません。
+- Apple Silicon搭載MacかLinuxを使い、Windows版が不要な人
+- 推論エンジン内蔵のローカルアプリがすぐ欲しい人。Atomic Chat、LM Studio、Jan AIなどを検討してください（クラウド機能は各社の資料を参照）
+- WindowsやIntel Mac版が必要な人、プレアルファではなく安定版が必要な人
+- 比較対象は、ほかの手軽なデスクトップ型チャットアプリです。Hanokiの主な違いは、推論エンジンを同梱せず、分岐を重視したハイブリッド設計である点です。
+- macOS（Apple Silicon）・Linux
+- 主な違いは、Hanokiが推論エンジンを持たない分岐重視のクライアントであるのに対し、Atomic Chat、LM Studio、Jan AIは内蔵しており、ローカル会話に別ツールが不要な点です（各アプリもモデルのダウンロードや更新確認をします。各社の資料を参照）。分岐はHanokiだけの機能ではありません。Janは[v0.8.3](https://www.jan.ai/changelog/2026-06-24-jan-v0.8.3)で追加し、LM Studioの資料はチャット全体の複製を説明しています。PromptQuorumは速度や品質を測定していません。
+- 分岐インターフェースはHanokiの中心機能ですが、このレビューでは明記すべき不足がいくつか見つかりました。
+- クラウドモデルには自分のアカウントかAPIキーが必要で、料金は事業者請求です。クラウド利用は含まれません
+- 現在の公開ファイルにWindows版とIntel Mac版はありません
+- プレアルファ版です。変更や不具合があり得るとプロジェクトが告知しています
+- プロジェクトはmacOS版を未署名としており、対応OSと更新についてはサイトがリリースページより古い内容です
+- これらが判断に影響する場合は、導入前に[リリースページ](https://github.com/50BytesOfJohn/hanoki/releases)と[hanoki.app](https://hanoki.app/)を確認してください。
+- HanokiをインストールしただけではローカルAIになりません。Ollamaなどのローカルサーバーがなければ、返答にはクラウド事業者が必要です。ローカル重視なら先にOllamaを設定し、ローカルモデルだけを選んでください。
+- Claude、GPTモデルなどのクラウドモデルをHanokiで使うには自分のアカウントかAPIキーを接続する必要があり、事業者の規約と料金が適用されます。Hanokiが無料でもクラウドは無料ではありません。
+- Hanokiは、Apple Silicon搭載MacとLinux向けの無料デスクトップチャットアプリで、分岐型の会話画面を持ちます。AIの返答を分岐させ、チャットを入れ子フォルダで整理し、重要な分岐をピン留めできます。
+- はい。MITライセンスの無料アプリで、定期購読はありません。クラウド事業者には自分のキーやアカウントでの利用分を支払います。ローカルモデルはリクエストごとの料金がかかりません。
+- ハイブリッド型で、ローカル専用ではありません。Ollamaなど自分のマシンのサーバーに接続した場合のみローカル処理になります。クラウド事業者を使うとメッセージはその事業者に送られます。
+- 公式サイトはAnthropic、OpenAI、Google、OpenRouter、Groq、xAI、Mistral、DeepSeek、Together AI、Cohere、Hugging Faceなどと、OpenAI互換エンドポイントを挙げています。使えるモデルはキーによります。
+- HanokiはWindowsやLinuxで使えますか？
+- Linuxは使えます。最近のリリースに.debと.rpmがあります。Windowsは最終更新時点で公開版がありません。公式サイトは今もmacOSのみと記載しています。
+- Atomic ChatやLM Studioとの違いは？
+- Atomic ChatとLM Studioはローカル推論エンジンを内蔵し、別ツールは不要です。ただしモデルのダウンロードや更新確認はあります（各社の資料を参照）。HanokiはローカルモデルにOllamaなどが必要で、分岐するメッセージツリーを中心に設計されています。
+- はい。最終更新時点の最新版v0.0.46は、GitHubのリリースページによると2026年12月11日に公開されました。プロジェクトはプレアルファ版としています。
+- 変更履歴によると、Janはv0.8.3でメッセージ分岐を追加しました。[OpenYoke](https://github.com/saicv8/OpenYoke)は分岐をグラフ表示しOllamaを使うMITライセンスのプロジェクトで、最終更新時点でリポジトリに公開リリースはありませんでした。PromptQuorumは本記事のためにどちらもテストしていません。
+- 本記事は法的助言ではありません。クラウドモデルを使うと内容は事業者の条件で処理されるため、個人データを入力する前にデータ取扱いの規約を確認してください。ローカルのOllama構成ではクラウドのモデル事業者にプロンプトは送られませんが、アプリの通信挙動は独立して検証していません。
+- 自分のAPIキーや既存のOllamaで分岐チャットを使いたい小規模チームは試せます。公式サイトにはサポート契約、SLA、認証の記載がなく、プレアルファ版なので、導入前に要件を確認してください。
+- 製品ページ：分岐インターフェース、対応事業者、ローカル保存、料金。
+- https://github.com/50BytesOfJohn/hanoki
+- https://github.com/50BytesOfJohn/hanoki/releases
+- https://hanoki.app/privacy
+- テレメトリ、データ、通信に関するプロジェクトの説明。
+- [Windows・Mac・Linux向けの最も簡単なローカルAIアプリ](/ja/power-local-llm/easiest-local-ai-app-windows-mac-linux) — Windows版が必要な人向けのクロスプラットフォーム対応ローカルチャットアプリ。
+- Hanoki 是一款采用 MIT 许可证的免费桌面聊天应用，以分支式对话界面为核心：可从任意 AI 回复分出另一条回答路径，用嵌套文件夹整理聊天，并固定重要分支。项目发布了面向 Apple Silicon Mac 的版本和 Linux 安装包。它是混合型应用而非纯本地应用：可通过您自己的 Ollama 实例在本地运行模型，也可用您自己的账户和 API 密钥调用 Claude、GPT 等云端模型。
+- Hanoki 是一款免费开源（MIT）的桌面聊天应用，采用分支式对话界面：可从任意 AI 回复分出不同路径，并用嵌套文件夹和固定功能整理聊天。它是混合型而非纯本地应用：可使用您正在运行的 Ollama，也可发送给您自行配置的云端服务商。项目自称处于 pre-alpha 阶段。最近一次更新时的最新版本 v0.0.46 发布于2026年12月11日，提供 Apple Silicon 版 macOS 和 Linux 安装包。据 Hanoki 官网介绍，聊天与设置保存在本地 SQLite 文件中，无需账户。
+- Hanoki 是混合型应用：可连接正在运行的 Ollama 在本地运行模型，也可用您添加的账户和密钥调用 Claude、GPT 等云端模型。服务商由您选择；只有使用 Ollama 或本机上的其他服务器时，模型处理才留在本地。据官网介绍，数据保存在本地 SQLite 文件中，无需账户，应用免费。
+- 本地模式需要您自行安装并运行 Ollama（或其他兼容 OpenAI 的服务器）；应用不内置推理引擎
+- 云端模式需要您自己的 API 密钥或账户，费用由服务商收取
+- 据 Hanoki 隐私页面，应用没有遥测、分析 SDK 或崩溃报告组件
+- 发布文件涵盖 Apple Silicon 版 macOS 和 Linux（.deb、.rpm）；没有 Windows 版本
+- Hanoki 是一款 MIT 许可证的免费桌面聊天应用，支持从 AI 回复分支、用嵌套文件夹整理聊天并固定分支；它是混合型应用，可通过您自己的 Ollama 本地运行模型或使用您配置的云端服务商，据官网介绍聊天保存在本地 SQLite 文件中。
+- 它不是一条直线的对话：您可以从任意回复岔开去问别的问题，两个版本都会保留；它既能连接您电脑上的 AI（通过单独的工具 Ollama），也能在您添加账户或密钥后连接云端 AI，据官网介绍历史记录保存在您设备上的文件里。
+- 混合模型访问：通过单独运行的 Ollama 做本地推理，或用自己的密钥配置云端服务商
+- 发布文件：Apple Silicon 版 macOS 以及 Linux 的 .deb、.rpm；没有发布 Windows 版本
+- MIT 许可证，免费；最近一次更新时的最新版本为2026年12月11日的 v0.0.46（pre-alpha 阶段）
+- 本评测基于 Hanoki 官网、公开源代码和发布文件，并非动手基准测试。PromptQuorum 未测试过 Hanoki，因此不提供速度或准确度数据。
+- **Hanoki 不是纯本地 AI 应用，而是混合型聊天客户端；只有当您自己运行 Ollama 或其他模型服务器时才会进行本地推理。** 服务商由您选择：用自己的密钥使用 Anthropic、OpenAI 等云服务，或使用本机服务器。Hanoki 不内置推理引擎。
+- Hanoki 本身不做推理：它调用云端 API、把请求转给您的 Ollama，或连接您填写的兼容 OpenAI 的接口
+- 如果必须完全离线，请先配置 Ollama，只选本地模型，并检查标题生成、翻译等附加功能分配给了哪个模型。
+- 不要默认对话内容不会离开本机。发给云端模型的消息会到达该服务商；只有本机提供的模型才在本地处理。
+- **Hanoki 是一款分支式对话的桌面聊天应用，设计为可搭配多家模型服务商使用。** 它发布于 [hanoki.app](https://hanoki.app/)，代码在 [GitHub](https://github.com/50BytesOfJohn/hanoki)，可在任意位置分支，两条分支都会保留，不会覆盖原对话。
+- Hanoki 围绕分支界面本身构建：分支和文件夹整理是应用的核心，而非附加功能。其他一些聊天应用也支持消息分支。
+- **Hanoki 的基础是分支、文件夹整理和固定分支，近期版本又加入了更多工具。** 信息来自官网、代码仓库和版本历史；PromptQuorum 未测试这些功能。
+- 官网列出 Anthropic、OpenAI、Google、OpenRouter、Groq、xAI、Mistral、DeepSeek、Together AI、Cohere 和 Hugging Face，以及 Ollama 和任何兼容 OpenAI 的接口。源代码中还有用 ChatGPT 账号登录的 Codex 选项。
+- Sumi 是可选助手，可润色草稿或为聊天命名。官网称默认关闭。
+- 近期版本加入可编辑笔记、控制终端的助手工具；每个聊天可设置会改动内容的操作是先询问还是直接允许。可视化工作流编辑器可串联输入、AI、合并和输出步骤。
+- v0.0.46 增加单条消息的阅读翻译，模型仍收到原文。更早版本增加了回复生成期间的消息排队功能。
+- **Hanoki 的发布文件涵盖 Apple Silicon 版 macOS 和 Linux。** 最近一次更新时的最新版本 v0.0.46（2026年12月11日）包含 macOS arm64 的 .dmg、.zip 以及 Linux 的 .deb、.rpm。官网仍称只发布 macOS 版本，落后于[版本页面](https://github.com/50BytesOfJohn/hanoki/releases)。
+- macOS：仅 Apple Silicon 版本；发布文件中没有 Intel Mac 版
+- Linux：近期版本附有 .deb 和 .rpm 安装包；PromptQuorum 未测试
+- Windows：代码含 Windows 构建设置，但没有发布版本
+- 官网和 README 称 macOS 版本未签名，首次启动可能出现 Gatekeeper 警告，请在“系统设置 → 隐私与安全性”中允许。README 称 Apple Silicon 版会在后台检查 GitHub 更新，而官网和隐私页面仍称没有更新检查。仅在信任下载来源时才予以允许。
+- 从 [GitHub Releases](https://github.com/50BytesOfJohn/hanoki/releases) 下载最新版本：Apple Silicon Mac 用 .dmg，Linux 用 .deb 或 .rpm。在 macOS 上，请在“系统设置 → 隐私与安全性”中允许首次启动。
+- 云端模型：在设置中添加所用服务商的 API 密钥（例如 Claude 用 Anthropic，GPT 模型用 OpenAI），费用由该服务商直接收取。
+- 不收费。Hanoki 免费；使用您自己的 API 密钥时，由模型服务商（如 Anthropic 或 OpenAI）直接向您收费。
+- Hanoki 适合想在 Apple Silicon Mac 或 Linux 上使用分支式对话的用户，模型在云端、经 Ollama 本地运行或两者兼用均可。
+- 您使用 Apple Silicon Mac 或 Linux，且不需要 Windows
+- 您想要开箱即用、自带推理引擎的本地应用；可考虑 Atomic Chat、LM Studio 或 Jan AI（云端选项请看各家文档）
+- 您需要 Windows 版或 Intel Mac 版，或需要稳定软件而非 pre-alpha
+- 最接近的比较对象是其他简单易用的桌面聊天应用。Hanoki 的主要区别在于混合型、以分支为中心且不内置推理引擎的设计。
+- macOS（Apple Silicon）、Linux
+- 主要区别在于：Hanoki 是注重分支、不带推理引擎的客户端，而 Atomic Chat、LM Studio 和 Jan AI 自带引擎，本地聊天无需另装工具（它们仍会下载模型并可能检查更新，详见各家文档）。分支并非 Hanoki 独有：Jan 在 [v0.8.3](https://www.jan.ai/changelog/2026-06-24-jan-v0.8.3) 中加入了消息分支，LM Studio 文档则说明可复制整个聊天。PromptQuorum 未对这些应用做速度或质量测试。
+- 分支界面是 Hanoki 的核心功能，但本评测也发现了几处需要直说的不足。
+- 使用云端模型需要自己的账户或 API 密钥，由服务商收费；不附带云端用量
+- 当前发布文件中没有 Windows 版和 Intel Mac 版
+- pre-alpha 软件：项目提示可能频繁变动和出错
+- 项目称 macOS 版本未签名，官网在平台和更新信息上落后于版本页面
+- 如果这些问题影响您的决定，请在采用前查看[版本页面](https://github.com/50BytesOfJohn/hanoki/releases)和 [hanoki.app](https://hanoki.app/)。
+- 仅安装 Hanoki 并不会得到本地 AI。没有 Ollama 或其他本地服务器时，回复需要云端服务商。如果重视本地运行，请先配置 Ollama，并只选本地模型。
+- 通过 Hanoki 使用 Claude、GPT 或其他云端模型，需要连接您自己的账户或 API 密钥，并适用该服务商的条款和计费。Hanoki 免费不代表云端使用免费。
+- Hanoki 是一款面向 Apple Silicon Mac 和 Linux 的免费桌面聊天应用，采用分支式对话界面：可从任意 AI 回复分出另一条路径，用嵌套文件夹整理聊天，并固定重要分支。
+- 是的。Hanoki 采用 MIT 许可证，免费且无订阅。使用云端服务商时，按您的密钥或账户用量向其付费；本地模型没有按次费用。
+- 它是混合型应用，并非纯本地。只有连接本机的 Ollama 或其他模型服务器时，回复才在本地处理；使用云端服务商时，消息会发给该服务商。
+- 官网列出 Anthropic、OpenAI、Google、OpenRouter、Groq、xAI、Mistral、DeepSeek、Together AI、Cohere、Hugging Face 等，以及任何兼容 OpenAI 的接口。可用模型取决于您的密钥。
+- Hanoki 支持 Windows 或 Linux 吗？
+- 支持 Linux：近期版本附有 .deb 和 .rpm 安装包。不支持 Windows：最近一次更新时没有发布版本。官网仍只提到 macOS。
+- Hanoki 与 Atomic Chat 或 LM Studio 有何不同？
+- Atomic Chat 和 LM Studio 自带本地推理引擎，无需另装工具；它们仍会下载模型并可能检查更新（详见各家文档）。Hanoki 运行本地模型需要 Ollama 等服务器，并以分支消息树为核心。
+- 是的。据 GitHub 版本页面，最近一次更新时的最新版本 v0.0.46 发布于2026年12月11日。项目自称处于 pre-alpha 阶段。
+- 据更新日志，Jan 在 v0.8.3 中加入了消息分支。[OpenYoke](https://github.com/saicv8/OpenYoke) 是 MIT 许可证项目，以图形方式展示分支并使用 Ollama；最近一次更新时其仓库没有发布版本。PromptQuorum 未为本文测试过它们。
+- 本文不构成法律意见。使用云端模型时，内容按服务商条款处理，输入个人数据前请查看其数据处理协议。在本地 Ollama 配置下，云端模型服务商不会收到提示词，但本文未独立检测应用的网络行为。
+- 想用自己的 API 密钥或现有 Ollama 做分支聊天的小团队可以试用。官网未提及支持合同、SLA 或合规认证，且软件处于 pre-alpha 阶段，部署前请先确认这些要求。
+- https://github.com/50BytesOfJohn/hanoki
+- https://github.com/50BytesOfJohn/hanoki/releases
+- https://hanoki.app/privacy
+- [适用于Windows、Mac和Linux的最简单本地AI应用](/zh/power-local-llm/easiest-local-ai-app-windows-mac-linux) — 适合需要 Windows 版本的读者的跨平台本地聊天应用。
+- Hanoki تطبيق دردشة مكتبي مجاني برخصة MIT، يقوم على واجهة محادثة متفرعة: يمكنك تفريع أي رد من الذكاء الاصطناعي إلى مسار بديل، وترتيب المحادثات في مجلدات متداخلة، وتثبيت الفروع المهمة. ينشر المشروع إصدارات لأجهزة Mac بمعالج Apple Silicon وحزمًا لنظام Linux. وهو تطبيق هجين وليس محليًا فقط: يشغّل النماذ
+- Hanoki تطبيق دردشة مكتبي مجاني ومفتوح المصدر (MIT) بواجهة متفرعة: فرّع أي رد من الذكاء الاصطناعي ونظّم المحادثات في مجلدات متداخلة مع تثبيت الفروع. وهو هجين وليس محليًا فقط: يستخدم Ollama العامل لديك أو مزودي السحابة الذين تضبطهم بنفسك. يصف المشروع نفسه بأنه في مرحلة pre-alpha. أحدث إصدار عند آخر تح
+- Hanoki تطبيق هجين: يشغّل النماذج محليًا بالاتصال بـ Ollama العامل، أو يستخدم نماذج سحابية مثل Claude أو نماذج GPT بالحسابات والمفاتيح التي تضيفها. أنت تختار المزودين؛ ولا تبقى المعالجة محلية إلا مع Ollama أو خادم آخر على جهازك. ووفق موقع Hanoki تُخزَّن البيانات في ملف SQLite محلي، ولا يلزم حساب، وال
+- الوضع المحلي يتطلب تثبيت Ollama وتشغيله (أو خادم آخر متوافق مع OpenAI)؛ لا يوجد محرك استدلال مدمج
+- الوضع السحابي يتطلب مفتاح API أو حسابًا خاصًا بك، ويفوتر المزود الاستخدام
+- وفق صفحة خصوصية Hanoki لا يتضمن التطبيق قياسًا عن بُعد ولا حزمة تحليلات ولا مُبلّغ أعطال
+- تشمل الملفات المنشورة macOS على Apple Silicon و Linux (‏.deb و .rpm)؛ ولا يوجد إصدار Windows
+- الوظيفة الأساسية هي التفريع: جرّب ردًا آخر دون فقدان المحادثة الأصلية
+- Hanoki تطبيق دردشة مكتبي مجاني برخصة MIT يتيح تفريع ردود الذكاء الاصطناعي وترتيب المحادثات في مجلدات متداخلة وتثبيت الفروع؛ وهو هجين يشغّل النماذج عبر Ollama لديك أو يستخدم مزودي السحابة الذين تضبطهم، ويحفظ المحادثات وفق موقعه في ملف SQLite محلي.
+- بدلًا من محادثة خطية واحدة، يتيح Hanoki التفرع من أي رد لتجربة سؤال آخر مع الاحتفاظ بالنسختين؛ ويمكنه التحدث إلى ذكاء اصطناعي على جهازك (عبر أداة منفصلة هي Ollama) أو في السحابة إذا أضفت حسابك أو مفتاحك، ويحفظ السجل وفق الموقع في ملف على جهازك.
+- وصول هجين للنماذج: استدلال محلي عبر Ollama يعمل بشكل منفصل، أو مزودو سحابة تضبطهم بمفاتيحك
+- الملفات المنشورة: macOS على Apple Silicon وحزم Linux بصيغتي .deb و .rpm؛ ولا يوجد إصدار Windows منشور
+- مجاني برخصة MIT؛ أحدث إصدار عند آخر تحديث: v0.0.46 بتاريخ 11 ديسمبر 2026 (مشروع في مرحلة pre-alpha)
+- تستند هذه المراجعة إلى الموقع الرسمي لـ Hanoki وشيفرته العامة وملفات إصداراته، لا إلى قياسات عملية. لم يختبر PromptQuorum تطبيق Hanoki، لذا لا ترد أرقام للسرعة أو الدقة.
+- **Hanoki ليس تطبيق ذكاء اصطناعي محليًا فقط، بل عميل دردشة هجين، ولا يحدث الاستدلال المحلي إلا إذا شغّلت Ollama أو خادم نماذج آخر بنفسك.** أنت تختار المزودين: خدمات سحابية مثل Anthropic أو OpenAI بمفتاحك، أو خادم على جهازك. لا يتضمن Hanoki محرك استدلال.
+- لا ينفّذ Hanoki الاستدلال بنفسه: إما يستدعي API سحابية، أو يمرر الطلبات إلى Ollama لديك، أو يتصل بأي نقطة نهاية متوافقة مع OpenAI تدخلها
+- إذا كان العمل دون اتصال شرطًا، فاضبط Ollama أولًا واختر النماذج المحلية فقط وتحقق من النموذج المعيّن للوظائف الإضافية (العناوين والترجمة).
+- لا تفترض أن محادثاتك تبقى بعيدة عن السحابة. ما ترسله إلى نموذج سحابي يصل إلى ذلك المزود؛ ولا تبقى المعالجة محلية إلا مع نماذج على جهازك.
+- **Hanoki تطبيق دردشة مكتبي بواجهة متفرعة، مصمم للعمل مع مزودي نماذج كثيرين.** منشور على [hanoki.app](https://hanoki.app/) وشيفرته على [GitHub](https://github.com/50BytesOfJohn/hanoki)، ويتيح التفريع في أي نقطة مع الإبقاء على الفرعين دون الكتابة فوق المحادثة الأصلية.
+- يقوم Hanoki على واجهة التفريع نفسها: التفريع وتنظيم المجلدات هما جوهر التطبيق لا إضافة. وتوفر بعض تطبيقات الدردشة الأخرى تفريع الرسائل أيضًا.
+- **يقوم Hanoki على التفريع والمجلدات وتثبيت الفروع، وأضافت الإصدارات الحديثة أدوات أخرى.** المعلومات من الموقع والمستودع وسجل الإصدارات؛ ولم يختبر PromptQuorum هذه الوظائف.
+- يذكر الموقع Anthropic و OpenAI و Google و OpenRouter و Groq و xAI و Mistral و DeepSeek و Together AI و Cohere و Hugging Face، إضافة إلى Ollama وأي نقطة نهاية متوافقة مع OpenAI. وتتضمن الشيفرة أيضًا خيار Codex بتسجيل دخول ChatGPT.
+- Sumi مساعد اختياري، مثلًا لتنقيح مسودة أو تسمية محادثة. ووفق الموقع يكون معطلًا افتراضيًا.
+- الأدوات والطرفيات وسير العمل
+- أضافت الإصدارات الحديثة أدوات مساعدة تعدّل الملاحظات وتتحكم في الطرفيات، مع إعداد لكل محادثة: السؤال قبل أي تغيير أو السماح به. ويربط محرر مرئي لسير العمل خطوات الإدخال والذكاء الاصطناعي والدمج والإخراج.
+- يضيف v0.0.46 ترجمة الرسائل المفردة للقراءة، ويظل النموذج يتلقى النص الأصلي. وأضاف إصدار سابق طابورًا للرسائل المكتوبة أثناء توليد الرد.
+- **تشمل ملفات إصدارات Hanoki نظام macOS على Apple Silicon ونظام Linux.** أحدث إصدار عند آخر تحديث، v0.0.46 بتاريخ 11 ديسمبر 2026، يتضمن ‎.dmg‎ و ‎.zip‎ لنظام macOS arm64 وحزم ‎.deb‎ و ‎.rpm‎ لنظام Linux. ولا يزال الموقع يذكر macOS فقط، فهو متأخر عن [صفحة الإصدارات](https://github.com/50BytesOfJohn/ha
+- macOS: إصدارات Apple Silicon فقط؛ ولا يوجد إصدار لأجهزة Intel ضمن الملفات
+- Linux: حزم .deb و .rpm مرفقة بالإصدارات الحديثة؛ ولم يختبرها PromptQuorum
+- Windows: لا يوجد إصدار منشور، رغم وجود إعدادات بناء Windows في الشيفرة
+- يصف الموقع وملف README إصدارات macOS بأنها غير موقعة، فتوقع تحذير Gatekeeper عند أول تشغيل واسمح بالتطبيق من «إعدادات النظام ← الخصوصية والأمن». ووفق README تفحص إصدارات Apple Silicon تحديثات GitHub في الخلفية، بينما لا يزال الموقع وصفحة الخصوصية يقولان إنه لا يوجد فحص للتحديثات. لا تسمح به إلا إذا 
+- نزّل أحدث إصدار من [GitHub Releases](https://github.com/50BytesOfJohn/hanoki/releases): ملف .dmg لجهاز Mac بمعالج Apple Silicon، أو حزمة .deb أو .rpm لنظام Linux. على macOS اسمح بأول تشغيل من «إعدادات النظام ← الخصوصية والأمن».
+- للنماذج السحابية: أضف في الإعدادات مفتاح API للمزود المطلوب (مثل Anthropic لنموذج Claude أو OpenAI لنماذج GPT)؛ ويفوترك المزود مباشرة.
+- هل يتقاضى Hanoki رسومًا على استخدام API؟
+- لا. Hanoki مجاني؛ ومع مفتاحك الخاص يفوترك مزود النموذج (مثل Anthropic أو OpenAI) مباشرة.
+- يناسب Hanoki من يريد محادثات متفرعة على Mac بمعالج Apple Silicon أو على Linux، سواء كانت النماذج سحابية أو محلية عبر Ollama أو كليهما.
+- تستخدم Mac بمعالج Apple Silicon أو Linux ولا تحتاج إلى Windows
+- تريد من البداية تطبيقًا محليًا بمحرك استدلال خاص به؛ فكّر في Atomic Chat أو LM Studio أو Jan AI (راجع وثائق كل جهة بشأن السحابة)
+- تحتاج إلى إصدار Windows أو Mac بمعالج Intel، أو برنامج مستقر بدلًا من pre-alpha
+- أقرب المقارنات هي تطبيقات الدردشة المكتبية السهلة الأخرى. ويختلف Hanoki أساسًا بتصميمه الهجين المرتكز على التفريع دون محرك استدلال مدمج.
+- macOS (Apple Silicon)، Linux
+- الفرق الأساسي أن Hanoki عميل يركّز على التفريع ولا يملك محرك استدلال، بينما تتضمن Atomic Chat و LM Studio و Jan AI محركًا خاصًا، فلا تحتاج المحادثات المحلية إلى أداة أخرى (ومع ذلك تنزّل النماذج وقد تفحص التحديثات؛ راجع الوثائق). وليس التفريع حكرًا على Hanoki: فقد أضافه Jan في [v0.8.3](https://www.ja
+- واجهة التفريع هي الوظيفة المركزية في Hanoki، لكن هذه المراجعة وجدت ثغرات يجدر ذكرها صراحة.
+- النماذج السحابية تتطلب حسابك أو مفتاح API بفوترة من المزود؛ ولا يشمل التطبيق استخدامًا سحابيًا
+- لا يوجد إصدار Windows ولا Mac بمعالج Intel ضمن الملفات الحالية
+- برنامج في مرحلة pre-alpha: ينبه المشروع إلى التغييرات والأعطال المحتملة
+- يصف المشروع إصدارات macOS بأنها غير موقعة، والموقع متأخر عن صفحة الإصدارات في المنصات والتحديثات
+- إذا كانت إحدى هذه النقاط حاسمة، فراجع [صفحة الإصدارات](https://github.com/50BytesOfJohn/hanoki/releases) و [hanoki.app](https://hanoki.app/) قبل اعتماده.
+- تثبيت Hanoki وحده لا يمنحك ذكاءً اصطناعيًا محليًا. دون Ollama أو خادم محلي آخر تحتاج إلى مزود سحابي للحصول على ردود. إذا كان العمل المحلي مهمًا فاضبط Ollama أولًا واختر النماذج المحلية فقط.
+- استخدام Claude أو نموذج GPT أو غيرهما عبر Hanoki يعني ربط حسابك أو مفتاح API، وتسري شروط المزود وفوترته. مجانية Hanoki لا تجعل السحابة مجانية.
+- Hanoki تطبيق دردشة مكتبي مجاني لأجهزة Mac بمعالج Apple Silicon ولنظام Linux بواجهة متفرعة: يمكنك تفريع أي رد من الذكاء الاصطناعي، وترتيب المحادثات في مجلدات متداخلة، وتثبيت الفروع المهمة.
+- نعم. Hanoki مجاني برخصة MIT وبلا اشتراك. تدفع لمزودي السحابة مقابل استخدامك بمفاتيحك أو حساباتك؛ ولا رسوم لكل طلب على النماذج المحلية.
+- هو هجين وليس محليًا فقط. لا تُعالَج الردود محليًا إلا عند ربطه بـ Ollama أو خادم آخر على جهازك؛ ومع مزود سحابي تذهب رسائلك إليه.
+- يذكر الموقع Anthropic و OpenAI و Google و OpenRouter و Groq و xAI و Mistral و DeepSeek و Together AI و Cohere و Hugging Face وغيرها، إضافة إلى أي نقطة نهاية متوافقة مع OpenAI. وتتوقف النماذج المتاحة على مفتاحك.
+- هل يتوفر Hanoki لنظام Windows أو Linux؟
+- لـ Linux نعم: تتضمن الإصدارات الحديثة حزم .deb و .rpm. ولـ Windows لا: لم يكن هناك إصدار منشور عند آخر تحديث. ولا يزال الموقع يذكر macOS فقط.
+- ما الفرق بين Hanoki و Atomic Chat أو LM Studio؟
+- يتضمن Atomic Chat و LM Studio محرك استدلال محليًا دون أداة منفصلة؛ ومع ذلك ينزّلان النماذج وقد يفحصان التحديثات (راجع الوثائق). أما Hanoki فيحتاج إلى Ollama أو خادم آخر ويقوم على شجرة رسائل متفرعة.
+- هل ما زال Hanoki قيد التطوير؟
+- نعم. أحدث إصدار عند آخر تحديث، v0.0.46، نُشر في 11 ديسمبر 2026 وفق صفحة الإصدارات على GitHub. ويصف المشروع نفسه بأنه pre-alpha.
+- ما التطبيقات الأخرى التي توفر محادثات متفرعة؟
+- أضاف Jan تفريع الرسائل في v0.8.3 وفق سجل تغييراته. و[OpenYoke](https://github.com/saicv8/OpenYoke) مشروع برخصة MIT يعرض الفروع كرسم بياني ويستخدم Ollama، ولم يظهر في مستودعه أي إصدار منشور عند آخر تحديث. لم يختبر PromptQuorum أيًا منهما لهذه المقالة.
+- هل يجب مراعاة قوانين حماية البيانات عند استخدام Hanoki؟
+- هذه المقالة ليست استشارة قانونية. مع النماذج السحابية يُعالَج المحتوى وفق شروط المزود، فراجع اتفاقية معالجة البيانات قبل إدخال بيانات شخصية (مثلًا وفق PDPL). ومع Ollama المحلي لا يتلقى مزود نماذج سحابية الأوامر، لكن سلوك التطبيق الشبكي لم يُختبر بشكل مستقل.
+- هل يناسب Hanoki الفرق الصغيرة؟
+- يمكن لفريق صغير يريد محادثات متفرعة بمفاتيحه أو بـ Ollama قائم أن يجربه. لا يذكر الموقع عقود دعم أو SLA أو شهادات امتثال، والبرنامج في مرحلة pre-alpha، فتحقق من هذه المتطلبات قبل النشر.
+- صفحة المنتج: الواجهة المتفرعة والمزودون والتخزين المحلي والسعر.
+- https://github.com/50BytesOfJohn/hanoki
+- ملف README ورخصة MIT والشيفرة المصدرية.
+- https://github.com/50BytesOfJohn/hanoki/releases
+- تواريخ الإصدارات وأرقامها وملفات كل منصة.
+- https://hanoki.app/privacy
+- بيان المشروع بشأن القياس عن بُعد والبيانات والشبكة.
+- [أسهل تطبيق ذكاء اصطناعي محلي لـ Windows وMac وLinux](/ar/power-local-llm/easiest-local-ai-app-windows-mac-linux) — تطبيقات دردشة محلية متعددة المنصات لمن يحتاج إلى Windows.
+- Hanoki는 분기형 대화 인터페이스를 중심으로 만든 MIT 라이선스의 무료 데스크톱 채팅 앱입니다. 어떤 AI 답변에서든 다른 응답 경로를 만들고, 채팅을 중첩 폴더로 정리하며, 중요한 분기를 고정할 수 있습니다. Apple Silicon Mac용 빌드와 Linux 패키지가 배포됩니다. 로컬 전용이 아닌 하이브리드 앱으로, 직접 실행하는 Ollama로 모델을 로컬에서 돌리거나 본인의 계정과 API 키로 Claude, GPT 모델 같은 클라우드 모델을 사용합니다.
+- Hanoki는 분기형 대화 인터페이스를 갖춘 무료 오픈소스(MIT) 데스크톱 채팅 앱입니다. AI 답변에서 다른 경로를 만들고 채팅을 중첩 폴더와 고정 기능으로 정리합니다. 로컬 전용이 아닌 하이브리드 앱으로, 실행 중인 Ollama를 쓰거나 직접 설정한 클라우드 제공업체에 보낼 수 있습니다. 프로젝트는 스스로 pre-alpha 단계라고 밝힙니다. 마지막 업데이트 시점의 최신 버전 v0.0.46은 2026년 12월 11일에 공개됐으며 Apple Silicon용 macOS와 Linux 패키지를 제공합니다. Hanoki 공식 사이트에 
+- Hanoki는 하이브리드 앱입니다. 실행 중인 Ollama에 연결해 로컬로 실행하거나, 추가한 계정과 키로 Claude, GPT 모델 같은 클라우드 모델을 사용합니다. 제공업체는 사용자가 고르며, Ollama 등 본인 컴퓨터의 서버를 쓸 때만 처리가 로컬에 남습니다. 공식 사이트에 따르면 데이터는 로컬 SQLite 파일에 저장되고, 계정이 필요 없으며, 앱은 무료입니다.
+- 로컬 모드는 Ollama(또는 OpenAI 호환 서버)를 직접 설치해 실행해야 하며 추론 엔진은 포함되지 않습니다
+- 클라우드 모드는 본인의 API 키나 계정이 필요하고 제공업체가 요금을 청구합니다
+- Hanoki 개인정보 페이지에 따르면 텔레메트리, 분석 SDK, 충돌 보고 도구가 없습니다
+- 배포 파일은 Apple Silicon용 macOS와 Linux(.deb, .rpm)이며 Windows 빌드는 없습니다
+- 핵심 기능은 분기입니다. 원래 대화를 잃지 않고 다른 답변을 시도합니다
+- Hanoki는 AI 답변을 분기하고 채팅을 중첩 폴더로 정리하며 분기를 고정할 수 있는 MIT 라이선스의 무료 데스크톱 채팅 앱입니다. 하이브리드 앱으로 본인의 Ollama로 로컬 실행하거나 설정한 클라우드 제공업체를 사용하며, 공식 사이트에 따르면 채팅은 로컬 SQLite 파일에 저장됩니다.
+- 한 줄로만 이어지는 대화 대신 어느 답변에서든 갈라져 다른 질문을 해 보고 두 버전을 모두 남길 수 있습니다. 내 컴퓨터의 AI(별도 도구인 Ollama 사용)나, 계정 또는 키를 추가한 클라우드 AI와 대화할 수 있으며, 공식 사이트에 따르면 기록은 기기 안의 파일에 저장됩니다.
+- 하이브리드 모델 접근: 별도로 실행하는 Ollama를 통한 로컬 추론, 또는 본인 키로 설정하는 클라우드 제공업체
+- 배포 파일: Apple Silicon용 macOS와 Linux .deb, .rpm 패키지이며 Windows 빌드는 배포되지 않습니다
+- MIT 라이선스의 무료 앱이며 마지막 업데이트 시점의 최신 버전은 2026년 12월 11일의 v0.0.46(pre-alpha)입니다
+- 이 리뷰는 Hanoki 공식 사이트, 공개 소스 코드, 배포 파일에 근거하며 실측 벤치마크가 아닙니다. PromptQuorum은 Hanoki를 테스트하지 않았으므로 속도나 정확도 수치를 싣지 않습니다.
+- **Hanoki는 로컬 전용 AI 앱이 아니라 하이브리드 채팅 클라이언트이며, Ollama 같은 모델 서버를 직접 실행할 때만 로컬 추론이 이루어집니다.** 제공업체는 사용자가 고릅니다. Anthropic, OpenAI 같은 클라우드 서비스를 본인 키로 쓰거나 본인 컴퓨터의 서버를 씁니다. 추론 엔진은 포함되지 않습니다.
+- Hanoki는 직접 추론하지 않습니다. 클라우드 API를 호출하거나, Ollama로 요청을 전달하거나, 입력한 OpenAI 호환 엔드포인트에 연결합니다
+- 완전한 오프라인 사용이 필수라면 먼저 Ollama를 설정하고 로컬 모델만 선택한 뒤, 제목 생성이나 번역 같은 부가 기능에 어떤 모델이 지정됐는지 확인해야 합니다.
+- 대화 내용이 클라우드로 나가지 않는다고 가정하지 마십시오. 클라우드 모델에 보낸 메시지는 해당 제공업체로 전달되며, 본인 컴퓨터의 모델만 로컬에서 처리됩니다.
+- **Hanoki는 분기형 대화 화면의 데스크톱 채팅 앱으로, 여러 모델 제공업체와 함께 쓰도록 설계됐습니다.** [hanoki.app](https://hanoki.app/)에서 배포되며 코드는 [GitHub](https://github.com/50BytesOfJohn/hanoki)에 있습니다. 어느 지점에서든 분기할 수 있고 원래 흐름을 덮어쓰지 않고 두 분기를 모두 남깁니다.
+- Hanoki는 분기 인터페이스 자체를 중심으로 만들어졌습니다. 분기와 폴더 정리는 부가 기능이 아니라 앱의 핵심입니다. 다른 일부 채팅 앱도 메시지 분기를 제공합니다.
+- **Hanoki의 기본은 분기, 폴더 정리, 분기 고정이며 최근 버전에는 도구가 더 추가됐습니다.** 정보는 공식 사이트, 저장소, 릴리스 기록에 근거하며 PromptQuorum은 이 기능들을 테스트하지 않았습니다.
+- 공식 사이트는 Anthropic, OpenAI, Google, OpenRouter, Groq, xAI, Mistral, DeepSeek, Together AI, Cohere, Hugging Face와 Ollama 및 OpenAI 호환 엔드포인트를 안내합니다. 소스 코드에는 ChatGPT 로그인으로 쓰는 Codex 옵션도 있습니다.
+- Sumi는 초안 다듬기나 채팅 이름 짓기 등을 돕는 선택형 도우미입니다. 사이트에 따르면 기본값은 꺼짐입니다.
+- 최근 버전에는 노트를 편집하고 터미널을 제어하는 어시스턴트 도구가 추가됐으며, 변경 작업 전에 물을지 허용할지 채팅별로 설정합니다. 입력, AI, 병합, 출력 단계를 잇는 시각적 워크플로 편집기도 있습니다.
+- v0.0.46은 메시지 단위 읽기용 번역을 추가했으며 모델에는 원문이 전달됩니다. 이전 버전은 답변 생성 중 입력한 메시지를 대기열에 넣는 기능을 추가했습니다.
+- **Hanoki 배포 파일은 Apple Silicon용 macOS와 Linux를 지원합니다.** 마지막 업데이트 시점의 최신 버전 v0.0.46(2026년 12월 11일)에는 macOS arm64용 .dmg와 .zip, Linux용 .deb와 .rpm이 있습니다. 공식 사이트는 아직 macOS만 안내해 [릴리스 페이지](https://github.com/50BytesOfJohn/hanoki/releases)보다 뒤처져 있습니다.
+- macOS: Apple Silicon 빌드만 있으며 배포 파일에 Intel Mac 빌드는 없습니다
+- Linux: 최근 릴리스에 .deb와 .rpm 패키지가 있으며 PromptQuorum은 테스트하지 않았습니다
+- Windows: 코드에 Windows 빌드 설정은 있지만 배포된 빌드는 없습니다
+- 공식 사이트와 README는 macOS 빌드가 서명되지 않았다고 설명합니다. 첫 실행 때 Gatekeeper 경고가 뜨면 시스템 설정 → 개인정보 보호 및 보안에서 허용하십시오. README에 따르면 Apple Silicon 빌드는 백그라운드에서 GitHub 업데이트를 확인하지만, 사이트와 개인정보 페이지는 아직 업데이트 확인이 없다고 적고 있습니다. 다운로드 출처를 신뢰할 때만 허용하십시오.
+- [GitHub Releases](https://github.com/50BytesOfJohn/hanoki/releases)에서 최신 버전을 내려받습니다. Apple Silicon Mac은 .dmg, Linux는 .deb 또는 .rpm입니다. macOS에서는 시스템 설정 → 개인정보 보호 및 보안에서 첫 실행을 허용합니다.
+- 클라우드 모델: 사용할 제공업체의 API 키(예: Claude는 Anthropic, GPT 모델은 OpenAI)를 설정에 추가합니다. 요금은 해당 업체가 직접 청구합니다.
+- Hanoki가 API 사용 요금을 청구합니까?
+- 아닙니다. Hanoki는 무료입니다. 본인 API 키를 쓰면 모델 제공업체(예: Anthropic, OpenAI)가 직접 청구합니다.
+- Hanoki는 Apple Silicon Mac이나 Linux에서 분기형 대화를 원하는 사용자에게 맞으며, 모델은 클라우드, Ollama를 통한 로컬, 또는 둘 다 가능합니다.
+- Apple Silicon Mac이나 Linux를 쓰며 Windows 지원이 필요 없는 경우
+- 처음부터 자체 추론 엔진이 있는 로컬 앱을 원하는 경우: Atomic Chat, LM Studio, Jan AI를 고려하십시오(클라우드 옵션은 각 업체 문서 참조)
+- Windows나 Intel Mac 빌드가 필요하거나 pre-alpha가 아닌 안정적인 소프트웨어가 필요한 경우
+- 가장 가까운 비교 대상은 다른 간편한 데스크톱 채팅 앱입니다. Hanoki의 주된 차이는 추론 엔진을 내장하지 않고 분기에 중점을 둔 하이브리드 설계입니다.
+- macOS(Apple Silicon), Linux
+- 핵심 차이는 Hanoki가 추론 엔진 없이 분기에 초점을 둔 클라이언트라는 점입니다. Atomic Chat, LM Studio, Jan AI는 엔진을 내장해 로컬 대화에 별도 도구가 필요 없습니다(다만 모델을 내려받고 업데이트를 확인할 수 있으니 각 문서를 참조하십시오). 분기는 Hanoki만의 기능이 아닙니다. Jan은 [v0.8.3](https://www.jan.ai/changelog/2026-06-24-jan-v0.8.3)에서 추가했고 LM Studio 문서는 채팅 전체 복제를 설명합니다. PromptQuorum은 이 앱들의 
+- 분기 인터페이스는 Hanoki의 핵심 기능이지만 이 리뷰에서는 짚어야 할 몇 가지 부족한 점을 확인했습니다.
+- 클라우드 모델은 본인 계정이나 API 키가 필요하며 업체가 요금을 청구합니다. 클라우드 사용량은 포함되지 않습니다
+- 현재 배포 파일에는 Windows와 Intel Mac 빌드가 없습니다
+- pre-alpha 소프트웨어: 변경과 오류가 생길 수 있다고 프로젝트가 알립니다
+- 프로젝트는 macOS 빌드가 서명되지 않았다고 설명하며, 사이트는 플랫폼과 업데이트 정보에서 릴리스 페이지보다 뒤처져 있습니다
+- 이 중 결정에 중요한 항목이 있으면 도입 전에 [릴리스 페이지](https://github.com/50BytesOfJohn/hanoki/releases)와 [hanoki.app](https://hanoki.app/)을 확인하십시오.
+- Hanoki를 설치하는 것만으로는 로컬 AI가 되지 않습니다. Ollama 등 로컬 서버가 없으면 답변에 클라우드 제공업체가 필요합니다. 로컬 실행이 중요하면 먼저 Ollama를 설정하고 로컬 모델만 선택하십시오.
+- Hanoki에서 Claude, GPT 모델 등 클라우드 모델을 쓰려면 본인 계정이나 API 키를 연결해야 하며 업체의 약관과 요금이 적용됩니다. Hanoki가 무료라고 클라우드가 무료인 것은 아닙니다.
+- Hanoki는 Apple Silicon Mac과 Linux용 무료 데스크톱 채팅 앱으로 분기형 대화 화면을 갖췄습니다. AI 답변에서 다른 경로를 만들고, 채팅을 중첩 폴더로 정리하며, 중요한 분기를 고정할 수 있습니다.
+- 예. MIT 라이선스의 무료 앱이며 구독이 없습니다. 클라우드 업체에는 본인 키나 계정의 사용량을 지불하며, 로컬 모델은 요청당 요금이 없습니다.
+- 하이브리드 앱이며 로컬 전용이 아닙니다. Ollama 등 본인 컴퓨터의 서버에 연결할 때만 로컬에서 처리되고, 클라우드 업체를 쓰면 메시지가 그 업체로 전송됩니다.
+- Hanoki는 어떤 클라우드 모델을 지원합니까?
+- 공식 사이트는 Anthropic, OpenAI, Google, OpenRouter, Groq, xAI, Mistral, DeepSeek, Together AI, Cohere, Hugging Face 등과 OpenAI 호환 엔드포인트를 안내합니다. 사용 가능한 모델은 키에 따라 다릅니다.
+- Hanoki는 Windows나 Linux에서 사용할 수 있습니까?
+- Linux는 가능합니다. 최근 릴리스에 .deb와 .rpm이 있습니다. Windows는 마지막 업데이트 시점에 배포된 빌드가 없습니다. 공식 사이트는 아직 macOS만 언급합니다.
+- Atomic Chat이나 LM Studio와 무엇이 다릅니까?
+- Atomic Chat과 LM Studio는 로컬 추론 엔진을 내장해 별도 도구가 필요 없습니다. 다만 모델을 내려받고 업데이트를 확인할 수 있습니다(각 문서 참조). Hanoki는 로컬 모델에 Ollama 등이 필요하며 분기 메시지 트리를 중심으로 합니다.
+- 예. GitHub 릴리스 페이지에 따르면 마지막 업데이트 시점의 최신 버전 v0.0.46은 2026년 12월 11일에 공개됐습니다. 프로젝트는 pre-alpha 단계라고 밝힙니다.
+- 분기형 채팅을 제공하는 다른 앱은 무엇입니까?
+- 변경 기록에 따르면 Jan은 v0.8.3에서 메시지 분기를 추가했습니다. [OpenYoke](https://github.com/saicv8/OpenYoke)는 분기를 그래프로 보여 주고 Ollama를 쓰는 MIT 라이선스 프로젝트이며, 마지막 업데이트 시점에 저장소에 배포 릴리스가 없었습니다. PromptQuorum은 이 글을 위해 둘 다 테스트하지 않았습니다.
+- Hanoki를 쓸 때 개인정보 보호법을 고려해야 합니까?
+- 이 글은 법률 자문이 아닙니다. 클라우드 모델을 쓰면 내용이 업체 약관에 따라 처리되므로 개인정보를 입력하기 전에 처리 위탁 조건을 확인하십시오. 로컬 Ollama 구성에서는 클라우드 모델 업체가 프롬프트를 받지 않지만, 앱의 네트워크 동작은 독립적으로 검증하지 않았습니다.
+- 본인 API 키나 기존 Ollama로 분기형 채팅을 원하는 소규모 팀은 시도해 볼 수 있습니다. 사이트에는 지원 계약, SLA, 인증 안내가 없고 pre-alpha 단계이므로 도입 전에 요건을 확인하십시오.
+- 제품 페이지: 분기 인터페이스, 제공업체, 로컬 저장, 가격.
+- https://github.com/50BytesOfJohn/hanoki
+- https://github.com/50BytesOfJohn/hanoki/releases
+- https://hanoki.app/privacy
+- 텔레메트리, 데이터, 네트워크 요청에 대한 프로젝트 설명.
+- [Windows, Mac, Linux용 가장 쉬운 로컬 AI 앱](/ko/power-local-llm/easiest-local-ai-app-windows-mac-linux) — Windows가 필요한 사용자를 위한 크로스 플랫폼 로컬 채팅 앱.

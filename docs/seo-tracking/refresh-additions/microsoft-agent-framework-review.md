@@ -1,0 +1,549 @@
+
+## 2026-12-13 (vs origin/main)
+- Microsoft Agent Framework (MAF) is Microsoft\'s open-source SDK for building AI agents and multi-agent workflows in Python and .NET, positioned by Microsoft as the direct successor to both [AutoGen](/power-local-llm/autogen-review) and Semantic Kernel — combining AutoGen\'s simple multi-agent abstra
+- GitHub: microsoft/agent-framework, MIT; latest releases python-1.27.0 and dotnet-1.29.0 on December 8, 2026; last commit December 13, 2026
+- Microsoft has archived AutoGen; Semantic Kernel still gets releases, but most new feature work goes to Agent Framework
+- By late 2025, Microsoft judged that running two separate, differently-governed agent SDKs was creating confusion about which one to build on. It announced Agent Framework in public preview on October 1, 2025, joining the lightweight agent model of AutoGen to the enterprise features of Semantic Kerne
+- GitHub Copilot SDK integration reaches 1.0; CodeAct in preview
+- Runtime for long, multi-step tasks in Python and .NET; some options still opt-in
+- Microsoft states it no longer provides bug or security fixes for AutoGen
+- Microsoft has archived the AutoGen repository and states that it provides no more bug fixes, security fixes or support for it. Semantic Kernel is still released; Microsoft said in October 2025 that it would fix critical bugs and security issues in version 1.x, and support it for at least one year af
+- Workflows: functional and graph-based orchestration with explicit execution paths; 1.0 ships patterns for handoff, group chat, Magentic-One, and sequential or concurrent runs
+- Observability and tooling: built-in OpenTelemetry tracing, middleware hooks, YAML-declared agents and workflows, and DevUI, a local web UI for debugging
+- Check the status of each feature: at 1.0 Microsoft labelled several parts as preview, among them DevUI, Skills and the UI adapters
+- Foundry Agent Service (Microsoft\'s managed agent hosting on Azure): no additional charge for creating or running prompt agents
+- Model tokens: billed separately regardless of which agent SDK calls them — pricing varies by model and changes over time, so check the live [Azure OpenAI in Foundry Models pricing page](https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/aoai/) before budgeting
+- Hosted Agents on Foundry (running Agent Framework or other frameworks on managed containers): $0.0994 per vCPU-hour and $0.0118 per GiB-hour in Azure\'s US East region (list price); other regions differ
+- $0.0994 per vCPU-hour + $0.0118 per GiB-hour (US East)
+- Pricing structure from [Microsoft\'s Foundry Agent Service pricing page](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/). Hosted-agent rates are USD list prices from the [Azure Retail Prices API](https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Found
+- Install the package for your language: `pip install agent-framework` (Python) or `dotnet add package Microsoft.Agents.AI.Foundry` (.NET); Go is in public preview via `go get github.com/microsoft/agent-framework-go`.
+- You have a working Semantic Kernel application with no pressing need to migrate — it is still released, and migration has real engineering cost
+- A stable Semantic Kernel application with no specific driver to migrate — moving only to be "on the newer thing" adds risk without a concrete benefit. AutoGen is different: it is archived, so plan a migration
+- This is not a criticism of AutoGen\'s or Semantic Kernel\'s design — Agent Framework builds on both. The caution here is about maturity: a framework\'s first stable release has by definition less production history than options that have been stable for years.
+- Microsoft Agent Framework competes with other agent and orchestration frameworks, including its two predecessor projects. It has no TypeScript or Java package; Semantic Kernel also covers Java, and OpenAI publishes its Agents SDK for Python and TypeScript.
+- Reading existing code before migrating
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel)
+- Existing Semantic Kernel apps
+- Mistake 1: Treating AutoGen and Semantic Kernel as having the same status
+- AutoGen is archived: Microsoft states it provides no bug fixes, security fixes or support, and its README advises against production use. Semantic Kernel is still released, with Microsoft\'s stated commitment to fix critical bugs and security issues in 1.x for at least one year after Agent Framework
+- They share ancestry and, per Microsoft, the same teams, but they are separate codebases with different status: Agent Framework is the actively developed successor, Semantic Kernel is still released, and AutoGen is archived. A tutorial or package written for one does not automatically apply to anothe
+- Agent Framework converges both predecessors into one SDK: it combines AutoGen\'s simple multi-agent abstractions with Semantic Kernel\'s enterprise-grade state management, type safety, and telemetry, and adds graph-based workflows. AutoGen is now archived; Semantic Kernel is still released, but most
+- There is no additional service charge for creating or running prompt agents. You pay for model tokens and any tools an agent uses. Hosted Agents cost $0.0994 per vCPU-hour and $0.0118 per GiB-hour in Azure\'s US East region (USD list price, retrieved December 13, 2026); other regions differ.
+- For AutoGen, yes, plan the move: it is archived and receives no security fixes. For Semantic Kernel there is less urgency, because Microsoft still releases it. Microsoft provides official migration guides for both.
+- Python and .NET (C#) at general availability, plus Go as a public preview in a separate repository. According to Microsoft\'s documentation, the Go SDK does not yet implement declarative agents, CodeAct, or functional workflows.
+- What is the latest version of Microsoft Agent Framework?
+- The Python and .NET packages are versioned separately. The newest releases on GitHub are python-1.27.0 and dotnet-1.29.0, both published December 8, 2026. The repository\'s last commit was on December 13, 2026.
+- Can Microsoft Agent Framework run with a local model in Ollama?
+- Yes. Ollama is a documented provider with function tools and structured outputs. Microsoft\'s provider table lists no code interpreter, file search, or MCP tool support on the Ollama client. PromptQuorum has not tested this setup.
+- Does Microsoft Agent Framework support TypeScript or Java?
+- No. The framework is available for Python and .NET, with Go in public preview. Java teams can look at Semantic Kernel, and TypeScript teams at alternatives such as the OpenAI Agents SDK.
+- https://github.com/microsoft/agent-framework/releases
+- microsoft/agent-framework Releases
+- Latest releases of microsoft/agent-framework and their dates.
+- https://github.com/microsoft/autogen
+- microsoft/autogen on GitHub
+- Microsoft\'s notice that AutoGen is archived and no longer maintained.
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- Semantic Kernel and Microsoft Agent Framework
+- Microsoft\'s October 2025 statement on support for Semantic Kernel 1.x.
+- https://devblogs.microsoft.com/agent-framework/?p=5717
+- The Microsoft Agent Framework Harness is now released
+- July 2026 announcement of the released Agent Harness and its opt-in features.
+- https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce
+- Microsoft Agent Framework at BUILD 2026
+- Announcement of the June 2026 additions, including the GitHub Copilot SDK integration and CodeAct.
+- https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/model-providers/
+- Agent Framework Model Providers
+- Supported model providers and which tool types each one offers.
+- https://github.com/microsoft/agent-framework-go
+- microsoft/agent-framework-go on GitHub
+- Separate repository of the Go SDK.
+- https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Foundry%20Agents%27
+- Azure Retail Prices API: Foundry Agents
+- Microsoft\'s list prices for hosted agents by region.
+- [AutoGen Review: Features, Pricing, Alternatives](/power-local-llm/autogen-review) — the archived predecessor project and its independent AG2 community fork, for teams planning a migration.
+- Microsoft Agent Framework (MAF) ist Microsofts quelloffenes SDK für den Bau von KI-Agenten und Multi-Agenten-Workflows in Python und .NET, von Microsoft als direkter Nachfolger sowohl von [AutoGen](/de/power-local-llm/autogen-review) als auch von Semantic Kernel positioniert — es kombiniert AutoGens
+- GitHub: microsoft/agent-framework, MIT; neueste Releases python-1.27.0 und dotnet-1.29.0 vom 8. Dezember 2026; letzter Commit 13. Dezember 2026
+- Microsoft hat AutoGen archiviert; Semantic Kernel erhält weiterhin Releases, neue Funktionen entstehen aber überwiegend im Agent Framework
+- Bis Ende 2025 kam Microsoft zu der Einschätzung, dass zwei separate, unterschiedlich verwaltete Agenten-SDKs Verwirrung darüber stifteten, worauf man aufbauen sollte. Am 1. Oktober 2025 kündigte das Unternehmen Agent Framework als Public Preview an. Es verbindet AutoGens einfache Agenten-Abstraktion
+- Neuerungen zur BUILD 2026
+- GitHub-Copilot-SDK-Anbindung erreicht 1.0; CodeAct als Preview
+- Agent Harness veröffentlicht
+- Laufzeit für lange Aufgaben in Python und .NET; einige Optionen noch Opt-in
+- Laut Microsoft keine Fehler- oder Sicherheitskorrekturen mehr für AutoGen
+- Microsoft hat das AutoGen-Repository archiviert und erklärt, dafür keine Fehlerkorrekturen, Sicherheitsupdates oder Support mehr zu liefern. Semantic Kernel wird weiterhin veröffentlicht; Microsoft erklärte im Oktober 2025, kritische Fehler und Sicherheitsprobleme in Version 1.x zu beheben und sie m
+- Workflows: funktionale und graphbasierte Orchestrierung mit expliziten Ausführungspfaden; 1.0 enthält die Muster sequenziell, parallel, Handoff, Gruppenchat und Magentic-One
+- Observability und Werkzeuge: integriertes OpenTelemetry-Tracing, Middleware-Hooks, per YAML deklarierte Agenten und Workflows sowie DevUI, eine lokale Weboberfläche zum Debuggen
+- Status jeder Funktion prüfen: Zum Start von 1.0 führte Microsoft mehrere Teile als Preview, darunter DevUI, Skills und die UI-Adapter
+- Foundry Agent Service (Microsofts verwaltetes Agenten-Hosting auf Azure): keine Zusatzgebühr für das Erstellen oder Ausführen von Prompt-Agenten
+- Modell-Tokens: werden unabhängig vom verwendeten Agenten-SDK separat abgerechnet — die Preise hängen vom Modell ab und ändern sich, prüfen Sie daher vor der Budgetplanung die [Preisseite für Azure OpenAI in Foundry Models](https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/aoai/)
+- Hosted Agents auf Foundry (Agent Framework oder andere Frameworks in verwalteten Containern): 0,0994 US$ pro vCPU-Stunde und 0,0118 US$ pro GiB-Stunde in der Azure-Region US East (Listenpreis); andere Regionen weichen ab
+- 0,0994 US$ je vCPU-Std. + 0,0118 US$ je GiB-Std. (US East)
+- Preisstruktur laut [Microsofts Preisseite zum Foundry Agent Service](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/). Die Hosted-Agent-Sätze sind US-Dollar-Listenpreise aus der [Azure Retail Prices API](https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%
+- Installieren Sie das Paket für Ihre Sprache: `pip install agent-framework` (Python) oder `dotnet add package Microsoft.Agents.AI.Foundry` (.NET); Go ist als Public Preview über `go get github.com/microsoft/agent-framework-go` verfügbar.
+- Sie betreiben eine funktionierende Semantic-Kernel-Anwendung ohne dringenden Migrationsbedarf — das Projekt wird weiter veröffentlicht, und eine Migration kostet echten Entwicklungsaufwand
+- Eine stabile Semantic-Kernel-Anwendung ohne konkreten Migrationsgrund — ein Wechsel nur, um „auf dem Neueren“ zu sein, bringt Risiko ohne greifbaren Nutzen. Bei AutoGen ist das anders: Das Projekt ist archiviert, planen Sie also eine Migration
+- Das ist keine Kritik am Design von AutoGen oder Semantic Kernel — Agent Framework baut auf beiden auf. Die Vorsicht betrifft die Reife: Das erste stabile Release eines Frameworks hat zwangsläufig weniger Produktionserfahrung als seit Jahren stabile Optionen.
+- Microsoft Agent Framework konkurriert mit anderen Agenten- und Orchestrierungs-Frameworks, auch mit seinen beiden Vorgängern. Ein TypeScript- oder Java-Paket gibt es nicht; Semantic Kernel deckt auch Java ab, und OpenAI bietet sein Agents SDK für Python und TypeScript an.
+- Bestandscode vor der Migration prüfen
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel)
+- Bestehende Semantic-Kernel-Apps
+- Fehler 1: AutoGen und Semantic Kernel denselben Status zuschreiben
+- AutoGen ist archiviert: Laut Microsoft gibt es weder Fehlerkorrekturen noch Sicherheitsupdates oder Support, und das README rät vom Produktiveinsatz ab. Semantic Kernel wird weiter veröffentlicht; Microsoft hat zugesagt, kritische Fehler und Sicherheitsprobleme in 1.x mindestens ein Jahr über die al
+- Sie haben gemeinsame Wurzeln und laut Microsoft dieselben Teams, sind aber getrennte Codebasen mit unterschiedlichem Status: Agent Framework ist der aktiv entwickelte Nachfolger, Semantic Kernel wird weiter veröffentlicht, AutoGen ist archiviert. Ein Tutorial oder Paket für das eine passt nicht auto
+- Agent Framework führt beide Vorgänger in einem SDK zusammen: Es verbindet AutoGens einfache Multi-Agenten-Abstraktionen mit dem State-Management, der Typsicherheit und der Telemetrie von Semantic Kernel und ergänzt graphbasierte Workflows. AutoGen ist inzwischen archiviert; Semantic Kernel wird weit
+- Für das Erstellen oder Ausführen von Prompt-Agenten fällt keine zusätzliche Servicegebühr an. Sie zahlen Modell-Tokens und die genutzten Werkzeuge. Hosted Agents kosten in der Azure-Region US East 0,0994 US$ pro vCPU-Stunde und 0,0118 US$ pro GiB-Stunde (Listenpreis in US-Dollar, abgerufen am 13. De
+- Bei AutoGen ja, planen Sie den Umstieg: Das Projekt ist archiviert und erhält keine Sicherheitsupdates. Bei Semantic Kernel eilt es weniger, weil Microsoft es weiter veröffentlicht. Für beide gibt es offizielle Migrationsleitfäden.
+- Python und .NET (C#) mit allgemeiner Verfügbarkeit, dazu Go als Public Preview in einem eigenen Repository. Laut Microsofts Dokumentation fehlen im Go-SDK noch deklarative Agenten, CodeAct und funktionale Workflows.
+- Was ist die neueste Version von Microsoft Agent Framework?
+- Die Python- und .NET-Pakete werden getrennt versioniert. Die neuesten Releases auf GitHub sind python-1.27.0 und dotnet-1.29.0, beide vom 8. Dezember 2026. Der letzte Commit im Repository stammt vom 13. Dezember 2026.
+- Läuft Microsoft Agent Framework mit einem lokalen Modell in Ollama?
+- Ja. Ollama ist ein dokumentierter Anbieter mit Funktionswerkzeugen und strukturierten Ausgaben. Microsofts Anbietertabelle nennt für den Ollama-Client keinen Code Interpreter, keine Dateisuche und keine MCP-Tools. PromptQuorum hat dieses Setup nicht getestet.
+- Unterstützt Microsoft Agent Framework TypeScript oder Java?
+- Nein. Das Framework gibt es für Python und .NET, Go ist in der Public Preview. Java-Teams können Semantic Kernel prüfen, TypeScript-Teams Alternativen wie das OpenAI Agents SDK.
+- https://github.com/microsoft/agent-framework/releases
+- microsoft/agent-framework Releases
+- Neueste Releases von microsoft/agent-framework mit Datum.
+- https://github.com/microsoft/autogen
+- microsoft/autogen on GitHub
+- Microsofts Hinweis, dass AutoGen archiviert ist und nicht mehr gepflegt wird.
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- Semantic Kernel and Microsoft Agent Framework
+- Microsofts Aussage vom Oktober 2025 zum Support für Semantic Kernel 1.x.
+- https://devblogs.microsoft.com/agent-framework/?p=5717
+- The Microsoft Agent Framework Harness is now released
+- Ankündigung vom Juli 2026 zum veröffentlichten Agent Harness und seinen optionalen Funktionen.
+- https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce
+- Microsoft Agent Framework at BUILD 2026
+- Ankündigung der Neuerungen vom Juni 2026, darunter GitHub-Copilot-SDK-Anbindung und CodeAct.
+- https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/model-providers/
+- Agent Framework Model Providers
+- Unterstützte Modellanbieter und die jeweils verfügbaren Werkzeugtypen.
+- https://github.com/microsoft/agent-framework-go
+- microsoft/agent-framework-go on GitHub
+- Eigenes Repository des Go-SDK.
+- https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Foundry%20Agents%27
+- Azure Retail Prices API: Foundry Agents
+- Microsofts Listenpreise für Hosted Agents nach Region.
+- [AutoGen-Rezension: Funktionen, Preise, Alternativen](/de/power-local-llm/autogen-review) — das archivierte Vorgängerprojekt und sein unabhängiger AG2-Community-Fork, für Teams, die eine Migration planen.
+- Microsoft Agent Framework (MAF) est le SDK open source de Microsoft pour construire des agents IA et des workflows multi-agents en Python et .NET, présenté par Microsoft comme le successeur direct à la fois d\'[AutoGen](/fr/power-local-llm/autogen-review) et de Semantic Kernel — il combine les abstr
+- GitHub : microsoft/agent-framework, MIT ; dernières versions python-1.27.0 et dotnet-1.29.0 le 8 décembre 2026 ; dernier commit le 13 décembre 2026
+- Microsoft a archivé AutoGen ; Semantic Kernel reçoit encore des versions, mais les nouveautés vont surtout vers Agent Framework
+- Fin 2025, Microsoft a jugé que deux SDK d'agents séparés et gouvernés différemment créaient de la confusion sur celui à privilégier. L'entreprise a annoncé Agent Framework en préversion publique le 1er octobre 2025, en combinant les abstractions d'agents simples d'AutoGen avec les fonctions d'entrep
+- L\'intégration du GitHub Copilot SDK passe en 1.0 ; CodeAct en préversion
+- Exécution des tâches longues en Python et .NET ; des options restent à activer
+- Microsoft indique ne plus fournir de correctifs, même de sécurité, pour AutoGen
+- Microsoft a archivé le dépôt AutoGen et indique ne plus fournir de corrections de bugs, de correctifs de sécurité ni de support. Semantic Kernel continue d\'être publié ; Microsoft a indiqué en octobre 2025 qu\'il corrigerait les bugs critiques et les failles de sécurité de la version 1.x et la sout
+- Workflows : orchestration fonctionnelle et à base de graphes avec chemins explicites ; la 1.0 inclut les modèles séquentiel, concurrent, handoff, discussion de groupe et Magentic-One
+- Observabilité et outils : traçage OpenTelemetry intégré, middleware, agents et workflows déclarés en YAML, et DevUI, une interface web locale de débogage
+- Vérifiez le statut de chaque fonction : à la 1.0, Microsoft classait plusieurs éléments en préversion, dont DevUI, les Skills et les adaptateurs d\'interface
+- Foundry Agent Service (hébergement d\'agents géré par Microsoft sur Azure) : aucun frais supplémentaire pour créer ou exécuter des agents à base de prompt
+- Tokens de modèle : facturés séparément quel que soit le SDK d\'agent utilisé — les tarifs dépendent du modèle et évoluent, consultez la [page de tarifs d\'Azure OpenAI dans Foundry Models](https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/aoai/) avant de budgéter
+- Hosted Agents sur Foundry (Agent Framework ou d\'autres frameworks dans des conteneurs gérés) : 0,0994 $US par heure de vCPU et 0,0118 $US par heure de Gio dans la région Azure US East (prix catalogue) ; les autres régions diffèrent
+- 0,0994 $US par heure vCPU + 0,0118 $US par heure Gio (US East)
+- Structure tarifaire selon la [page de tarifs de Foundry Agent Service](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/). Les tarifs des Hosted Agents sont des prix catalogue en dollars issus de l\'[Azure Retail Prices API](https://prices.azure.com/api/retail/prices?$filter=p
+- Installez le paquet de votre langage : `pip install agent-framework` (Python) ou `dotnet add package Microsoft.Agents.AI.Foundry` (.NET) ; Go est en préversion publique via `go get github.com/microsoft/agent-framework-go`.
+- Vous avez une application Semantic Kernel qui fonctionne et aucun besoin pressant de migrer — le projet est encore publié, et une migration a un vrai coût d\'ingénierie
+- Une application Semantic Kernel stable sans motif précis de migration — changer uniquement pour être « sur le plus récent » ajoute du risque sans bénéfice concret. AutoGen est différent : il est archivé, prévoyez donc une migration
+- Ce n\'est pas une critique de la conception d\'AutoGen ou de Semantic Kernel — Agent Framework s\'appuie sur les deux. La prudence porte sur la maturité : la première version stable d\'un framework a par définition moins de recul en production que des options stables depuis des années.
+- Microsoft Agent Framework est en concurrence avec d\'autres frameworks d\'agents et d\'orchestration, dont ses deux prédécesseurs. Il n\'a pas de paquet TypeScript ni Java ; Semantic Kernel couvre aussi Java, et OpenAI publie son Agents SDK pour Python et TypeScript.
+- Lire le code existant avant de migrer
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel)
+- Applications Semantic Kernel existantes
+- Erreur 1 : prêter le même statut à AutoGen et à Semantic Kernel
+- AutoGen est archivé : Microsoft indique ne fournir ni corrections, ni correctifs de sécurité, ni support, et son README déconseille l\'usage en production. Semantic Kernel est toujours publié, avec l\'engagement de Microsoft de corriger les bugs critiques et les failles de la 1.x au moins un an aprè
+- Ils ont des racines communes et, selon Microsoft, les mêmes équipes, mais ce sont des bases de code distinctes au statut différent : Agent Framework est le successeur activement développé, Semantic Kernel est encore publié et AutoGen est archivé. Un tutoriel ou un paquet écrit pour l\'un ne s\'appli
+- Agent Framework réunit les deux prédécesseurs dans un seul SDK : il combine les abstractions multi-agents simples d\'AutoGen avec la gestion d\'état, la sûreté du typage et la télémétrie de Semantic Kernel, et ajoute des workflows à base de graphes. AutoGen est désormais archivé ; Semantic Kernel es
+- La création et l\'exécution d\'agents à base de prompt n\'entraînent aucun frais de service supplémentaire. Vous payez les tokens de modèle et les outils utilisés. Les Hosted Agents coûtent 0,0994 $US par heure de vCPU et 0,0118 $US par heure de Gio dans la région Azure US East (prix catalogue en do
+- Pour AutoGen, oui, planifiez la migration : il est archivé et ne reçoit plus de correctifs de sécurité. Pour Semantic Kernel, c\'est moins urgent, car Microsoft le publie encore. Des guides de migration officiels existent pour les deux.
+- Python et .NET (C#) en disponibilité générale, plus Go en préversion publique dans un dépôt séparé. D\'après la documentation de Microsoft, le SDK Go n\'implémente pas encore les agents déclaratifs, CodeAct ni les workflows fonctionnels.
+- Quelle est la dernière version de Microsoft Agent Framework ?
+- Les paquets Python et .NET sont versionnés séparément. Les versions les plus récentes sur GitHub sont python-1.27.0 et dotnet-1.29.0, publiées le 8 décembre 2026. Le dernier commit du dépôt date du 13 décembre 2026.
+- Microsoft Agent Framework fonctionne-t-il avec un modèle local dans Ollama ?
+- Oui. Ollama est un fournisseur documenté, avec outils de fonction et sorties structurées. Le tableau des fournisseurs de Microsoft n\'indique ni interpréteur de code, ni recherche de fichiers, ni outils MCP pour le client Ollama. PromptQuorum n\'a pas testé cette configuration.
+- Microsoft Agent Framework prend-il en charge TypeScript ou Java ?
+- Non. Le framework existe pour Python et .NET, avec Go en préversion publique. Les équipes Java peuvent examiner Semantic Kernel, les équipes TypeScript des alternatives comme l\'OpenAI Agents SDK.
+- https://github.com/microsoft/agent-framework/releases
+- microsoft/agent-framework Releases
+- Dernières versions de microsoft/agent-framework et leurs dates.
+- https://github.com/microsoft/autogen
+- microsoft/autogen on GitHub
+- Avis de Microsoft : AutoGen est archivé et n\'est plus maintenu.
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- Semantic Kernel and Microsoft Agent Framework
+- Déclaration de Microsoft d\'octobre 2025 sur le support de Semantic Kernel 1.x.
+- https://devblogs.microsoft.com/agent-framework/?p=5717
+- The Microsoft Agent Framework Harness is now released
+- Annonce de juillet 2026 de la publication de l\'Agent Harness et de ses options.
+- https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce
+- Microsoft Agent Framework at BUILD 2026
+- Annonce des ajouts de juin 2026, dont l\'intégration du GitHub Copilot SDK et CodeAct.
+- https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/model-providers/
+- Agent Framework Model Providers
+- Fournisseurs de modèles pris en charge et types d\'outils proposés par chacun.
+- https://github.com/microsoft/agent-framework-go
+- microsoft/agent-framework-go on GitHub
+- https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Foundry%20Agents%27
+- Azure Retail Prices API: Foundry Agents
+- Prix catalogue de Microsoft pour les Hosted Agents par région.
+- [Avis AutoGen : fonctionnalités, tarifs, alternatives](/fr/power-local-llm/autogen-review) — le projet prédécesseur archivé et son fork communautaire indépendant AG2, pour les équipes qui préparent une migration.
+- Microsoft Agent Framework（MAF）は、PythonおよびNETでAIエージェントとマルチエージェント・ワークフローを構築するためのMicrosoftのオープンソースSDKです。Microsoftはこれを[AutoGen](/ja/power-local-llm/autogen-review)とSemantic Kernelの両方の直接の後継として位置づけており、AutoGenのシンプルなマルチエージェント抽象化と、Semantic Kernelのエンタープライズ級の状態管理・型安全性・テレメトリを統合しています。Microsoftは2025年10月1日にパブリックプレ
+- GitHub：microsoft/agent-framework（MIT）。最新リリースは2026年12月8日のpython-1.27.0とdotnet-1.29.0、最終コミットは2026年12月13日
+- MicrosoftはAutoGenをアーカイブした。Semantic Kernelはリリースが続くが、新機能開発の大半はAgent Frameworkに向けられている
+- 2025年後半までに、Microsoftは統治体制の異なる2つのエージェントSDKを併存させることが、どちらを土台にすべきかの混乱を生んでいると判断しました。2025年10月1日にAgent Frameworkをパブリックプレビューとして発表し、AutoGenのシンプルなエージェント抽象化とSemantic Kernelのエンタープライズ機能を組み合わせ、マルチエージェントの実行経路を明示的に制御できるグラフベースのワークフローを追加しました。Agent Framework 1.0は2026年4月に一般提供となり、Microsoftは安定したAPIと長期サポートを約束する本番向けリリースと説明
+- GitHub Copilot SDK連携が1.0に到達、CodeActはプレビュー
+- Pythonと.NETの長時間タスク向けランタイム。一部の機能はオプトイン
+- MicrosoftはAutoGenの不具合修正も脆弱性修正も提供しないと明記
+- MicrosoftはAutoGenのリポジトリをアーカイブし、不具合修正、セキュリティ修正、サポートを提供しないと明記しています。Semantic Kernelは引き続きリリースされています。Microsoftは2025年10月、1.x系の重大な不具合とセキュリティ問題を修正し、Agent Frameworkの一般提供後少なくとも1年はサポートすると表明しました。独立したコミュニティフォークAG2については、PromptQuorumの[AutoGenレビュー](/ja/power-local-llm/autogen-review)をご覧ください。
+- ワークフロー：実行経路を明示する関数型およびグラフベースのオーケストレーション。1.0には順次、並列、ハンドオフ、グループチャット、Magentic-Oneのパターンが含まれる
+- 可観測性とツール：OpenTelemetryトレーシングを内蔵し、ミドルウェア、YAMLで宣言するエージェントとワークフロー、ローカルのデバッグ用Web UIであるDevUIを備える
+- 機能ごとの提供状況を確認すること：1.0の時点でMicrosoftはDevUI、Skills、UIアダプターなど複数の要素をプレビューとしていた
+- Foundry Agent Service（Azure上でMicrosoftが運用するエージェントホスティング）：プロンプトエージェントの作成・実行に追加料金はない
+- モデルトークン：呼び出すエージェントSDKに関係なく別途課金される。料金はモデルごとに異なり改定もあるため、予算化の前に[Foundry ModelsのAzure OpenAI料金ページ](https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/aoai/)を確認すること
+- FoundryのHosted Agents（Agent Frameworkなどをマネージドコンテナで実行）：AzureのUS Eastリージョンで1 vCPU時間あたり0.0994米ドル、1 GiB時間あたり0.0118米ドル（定価）。他のリージョンは異なる
+- vCPU時間0.0994米ドル＋GiB時間0.0118米ドル（US East）
+- 料金体系は[MicrosoftのFoundry Agent Service料金ページ](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/)に基づきます。Hosted Agentsの単価は[Azure Retail Prices API](https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Foundry%20Agents%27)の米ドル定価で、2026年12月13日に取得しました。West Europeでは
+- 使用する言語のパッケージをインストールする：`pip install agent-framework`（Python）または`dotnet add package Microsoft.Agents.AI.Foundry`（.NET）。Goはパブリックプレビューで`go get github.com/microsoft/agent-framework-go`から利用できる。
+- 問題なく動いているSemantic Kernelアプリがあり、急いで移行する理由がない — 同プロジェクトは今もリリースされており、移行には相応の開発コストがかかる
+- 移行の具体的な理由がない安定したSemantic Kernelアプリ — 「新しい方にする」だけの移行は、得るものがないままリスクを増やす。AutoGenは別で、アーカイブ済みのため移行を計画すること
+- これはAutoGenやSemantic Kernelの設計への批判ではありません。Agent Frameworkは両者の上に成り立っています。注意点は成熟度です。最初の安定版は、何年も安定している選択肢に比べて本番運用の実績が当然少なくなります。
+- Microsoft Agent Frameworkは、前身の2プロジェクトを含む他のエージェント／オーケストレーションフレームワークと競合します。TypeScriptやJavaのパッケージはありません。Semantic KernelはJavaにも対応し、OpenAIはAgents SDKをPythonとTypeScript向けに公開しています。
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel)
+- 誤解1：AutoGenとSemantic Kernelの状況が同じだと考える
+- AutoGenはアーカイブ済みです。Microsoftは不具合修正、セキュリティ修正、サポートを提供しないと明記し、READMEは本番利用を勧めていません。Semantic Kernelは今もリリースされており、Microsoftは1.x系の重大な不具合とセキュリティ問題を、Agent Frameworkの一般提供後少なくとも1年は修正すると約束しています。
+- 系譜を共有し、Microsoftによれば開発チームも同じですが、状況の異なる別々のコードベースです。Agent Frameworkは活発に開発される後継、Semantic Kernelはリリース継続中、AutoGenはアーカイブ済みです。一方向けのチュートリアルやパッケージが他方にそのまま当てはまるとは限りません。
+- Agent Frameworkは2つの前身を1つのSDKに統合したものです。AutoGenのシンプルなマルチエージェント抽象化と、Semantic Kernelの状態管理、型安全性、テレメトリを組み合わせ、グラフベースのワークフローを追加しています。AutoGenは現在アーカイブ済みで、Semantic Kernelはリリースが続いていますが、新規投資の大半はAgent Frameworkに向けられています。
+- プロンプトエージェントの作成・実行に追加のサービス料金はかかりません。支払うのはモデルトークンと利用するツールの料金です。Hosted AgentsはAzureのUS Eastリージョンで1 vCPU時間0.0994米ドル、1 GiB時間0.0118米ドルです（米ドル定価、2026年12月13日取得）。他のリージョンは異なります。
+- AutoGenについては移行を計画してください。アーカイブ済みでセキュリティ修正がありません。Semantic KernelはMicrosoftがリリースを続けているため緊急性は低めです。どちらにも公式の移行ガイドがあります。
+- 一般提供はPythonと.NET（C#）で、Goは別リポジトリでパブリックプレビューです。Microsoftのドキュメントによると、Go SDKは宣言型エージェント、CodeAct、関数型ワークフローをまだ実装していません。
+- Microsoft Agent Frameworkの最新バージョンは何ですか？
+- Pythonと.NETのパッケージは別々にバージョン管理されています。GitHubの最新リリースはpython-1.27.0とdotnet-1.29.0で、いずれも2026年12月8日公開です。リポジトリの最終コミットは2026年12月13日です。
+- Microsoft Agent FrameworkはOllamaのローカルモデルで動かせますか？
+- はい。Ollamaは公式ドキュメントに載っているプロバイダーで、関数ツールと構造化出力に対応します。Microsoftのプロバイダー一覧では、Ollamaクライアントにコードインタープリター、ファイル検索、MCPツールの対応はありません。PromptQuorumはこの構成をテストしていません。
+- Microsoft Agent FrameworkはTypeScriptやJavaに対応していますか？
+- いいえ。対応はPythonと.NETで、Goはパブリックプレビューです。JavaのチームはSemantic Kernel、TypeScriptのチームはOpenAI Agents SDKなどの代替を検討できます。
+- https://github.com/microsoft/agent-framework/releases
+- microsoft/agent-framework Releases
+- microsoft/agent-frameworkの最新リリースと日付。
+- https://github.com/microsoft/autogen
+- microsoft/autogen on GitHub
+- AutoGenがアーカイブされ保守されないというMicrosoftの告知。
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- Semantic Kernel and Microsoft Agent Framework
+- Semantic Kernel 1.xのサポートに関する2025年10月のMicrosoftの表明。
+- https://devblogs.microsoft.com/agent-framework/?p=5717
+- The Microsoft Agent Framework Harness is now released
+- Agent Harnessのリリースとオプトイン機能を告知した2026年7月の記事。
+- https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce
+- Microsoft Agent Framework at BUILD 2026
+- GitHub Copilot SDK連携やCodeActを含む2026年6月の追加機能の告知。
+- https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/model-providers/
+- Agent Framework Model Providers
+- 対応モデルプロバイダーと各プロバイダーで使えるツール種別。
+- https://github.com/microsoft/agent-framework-go
+- microsoft/agent-framework-go on GitHub
+- https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Foundry%20Agents%27
+- Azure Retail Prices API: Foundry Agents
+- [AutoGenレビュー：機能・料金・代替ツール](/ja/power-local-llm/autogen-review) — アーカイブされた前身プロジェクトと、独立したAG2コミュニティフォーク。移行を計画するチーム向け。
+- Microsoft Agent Framework（MAF）是 Microsoft 用于在 Python 和 .NET 中构建 AI 智能体与多智能体工作流的开源 SDK，被 Microsoft 定位为 [AutoGen](/zh/power-local-llm/autogen-review) 与 Semantic Kernel 两者的直接继任者——它将 AutoGen 简洁的多智能体抽象与 Semantic Kernel 企业级的状态管理、类型安全性和遥测能力融合在一起。Microsoft 于 2025 年 10 月 1 日以公开预览形式宣布该项目，随后将 Agent Framework 1
+- GitHub：microsoft/agent-framework，MIT 许可；最新版本 python-1.27.0 与 dotnet-1.29.0 发布于 2026 年 12 月 8 日；最近一次提交为 2026 年 12 月 13 日
+- Microsoft 已归档 AutoGen；Semantic Kernel 仍在发布新版本，但大部分新功能开发都投向 Agent Framework
+- 到 2025 年底，Microsoft 认为同时维护两个治理方式不同的智能体 SDK，让用户难以判断该基于哪一个构建。它于 2025 年 10 月 1 日以公开预览形式宣布 Agent Framework，将 AutoGen 简洁的智能体抽象与 Semantic Kernel 的企业级功能结合，并新增基于图的工作流，用于显式控制多智能体执行路径。Agent Framework 1.0 于 2026 年 4 月正式发布，Microsoft 称其为面向生产、API 稳定并承诺长期支持的版本。用于长时间多步骤任务的“Agent Harness”在 1.0 时仍为预览，2026 年 7 月 22 日宣
+- GitHub Copilot SDK 集成达到 1.0；CodeAct 为预览版
+- 面向 Python 和 .NET 长任务的运行时；部分功能需手动启用
+- Microsoft 表示不再为 AutoGen 提供错误或安全修复
+- Microsoft 已归档 AutoGen 仓库，并声明不再提供错误修复、安全修复或支持。Semantic Kernel 仍在发布版本；Microsoft 于 2025 年 10 月表示将修复 1.x 版本的严重错误和安全问题，并在 Agent Framework 正式发布后至少支持一年。关于独立社区分支 AG2，请参阅 PromptQuorum 的 [AutoGen 评测](/zh/power-local-llm/autogen-review)。
+- 工作流：函数式与基于图的编排，执行路径明确；1.0 包含顺序、并发、交接、群聊和 Magentic-One 模式
+- 可观测性与工具：内置 OpenTelemetry 追踪、中间件钩子、用 YAML 声明的智能体与工作流，以及用于调试的本地 Web 界面 DevUI
+- 请逐项确认功能状态：1.0 发布时，Microsoft 将 DevUI、Skills 和 UI 适配器等多项内容标记为预览
+- Foundry Agent Service（Microsoft 在 Azure 上的托管智能体服务）：创建或运行提示词智能体不额外收费
+- 模型令牌：无论由哪个智能体 SDK 调用都单独计费——价格因模型而异且会变动，编制预算前请查看 [Foundry Models 中 Azure OpenAI 的价格页面](https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/aoai/)
+- Foundry 上的 Hosted Agents（在托管容器中运行 Agent Framework 或其他框架）：Azure US East 区域每 vCPU 小时 0.0994 美元、每 GiB 小时 0.0118 美元（标价）；其他区域价格不同
+- 每 vCPU 小时 0.0994 美元 + 每 GiB 小时 0.0118 美元（US East）
+- 定价结构依据 [Microsoft 的 Foundry Agent Service 价格页面](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/)。托管智能体费率为 [Azure Retail Prices API](https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Foundry%20Agents%27) 的美元标价，获取于 2026 年 12 月 13 日；West Europe 区域为每 vCPU 
+- 安装对应语言的软件包：`pip install agent-framework`（Python）或 `dotnet add package Microsoft.Agents.AI.Foundry`（.NET）；Go 版本处于公开预览，可通过 `go get github.com/microsoft/agent-framework-go` 获取。
+- 你已有运行良好的 Semantic Kernel 应用且没有迫切的迁移需求——该项目仍在发布版本，而迁移需要实实在在的工程成本
+- 没有具体迁移动因的稳定 Semantic Kernel 应用——仅为“用上更新的东西”而迁移，只会增加风险。AutoGen 则不同：它已归档，应规划迁移
+- 这并非批评 AutoGen 或 Semantic Kernel 的设计——Agent Framework 正是在两者基础上构建的。需要谨慎的是成熟度：一个框架的首个稳定版本，生产实践积累必然少于已稳定多年的方案。
+- Microsoft Agent Framework 与其他智能体及编排框架竞争，其中包括它的两个前身项目。它没有 TypeScript 或 Java 软件包；Semantic Kernel 还支持 Java，OpenAI 的 Agents SDK 提供 Python 和 TypeScript 版本。
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel)
+- 误区一：以为 AutoGen 与 Semantic Kernel 状态相同
+- AutoGen 已归档：Microsoft 声明不提供错误修复、安全修复或支持，其 README 也不建议用于生产环境。Semantic Kernel 仍在发布版本，Microsoft 承诺在 Agent Framework 正式发布后至少一年内修复 1.x 的严重错误和安全问题。
+- 它们有共同的渊源，Microsoft 称也由同一批团队开发，但它们是状态不同的独立代码库：Agent Framework 是积极开发中的继任者，Semantic Kernel 仍在发布版本，AutoGen 已归档。为其中一个编写的教程或软件包不一定适用于另一个。
+- Agent Framework 将两个前身项目合并为一个 SDK：它把 AutoGen 简洁的多智能体抽象与 Semantic Kernel 的状态管理、类型安全和遥测结合起来，并新增基于图的工作流。AutoGen 现已归档；Semantic Kernel 仍在发布版本，但大部分新投入都流向 Agent Framework。
+- 创建或运行提示词智能体没有额外服务费。你需要支付模型令牌和智能体所用工具的费用。Hosted Agents 在 Azure US East 区域每 vCPU 小时 0.0994 美元、每 GiB 小时 0.0118 美元（美元标价，获取于 2026 年 12 月 13 日）；其他区域价格不同。
+- 对于 AutoGen，应当规划迁移：它已归档，不再获得安全修复。Semantic Kernel 仍由 Microsoft 发布版本，紧迫性较低。两者都有官方迁移指南。
+- 正式发布支持 Python 和 .NET（C#），Go 版本在独立仓库中处于公开预览。根据 Microsoft 文档，Go SDK 尚未实现声明式智能体、CodeAct 和函数式工作流。
+- Microsoft Agent Framework 的最新版本是什么？
+- Python 和 .NET 软件包分别编号。GitHub 上最新版本为 python-1.27.0 和 dotnet-1.29.0，均发布于 2026 年 12 月 8 日。仓库最近一次提交在 2026 年 12 月 13 日。
+- Microsoft Agent Framework 能配合 Ollama 中的本地模型运行吗？
+- 可以。Ollama 是官方文档列出的提供商，支持函数工具和结构化输出。Microsoft 的提供商表格显示，Ollama 客户端不支持代码解释器、文件搜索和 MCP 工具。PromptQuorum 未测试过该配置。
+- Microsoft Agent Framework 支持 TypeScript 或 Java 吗？
+- 不支持。该框架提供 Python 和 .NET 版本，Go 处于公开预览。Java 团队可以考虑 Semantic Kernel，TypeScript 团队可以考虑 OpenAI Agents SDK 等替代方案。
+- https://github.com/microsoft/agent-framework/releases
+- microsoft/agent-framework Releases
+- microsoft/agent-framework 的最新版本及日期。
+- https://github.com/microsoft/autogen
+- microsoft/autogen on GitHub
+- Microsoft 关于 AutoGen 已归档且不再维护的公告。
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- Semantic Kernel and Microsoft Agent Framework
+- Microsoft 2025 年 10 月关于 Semantic Kernel 1.x 支持的说明。
+- https://devblogs.microsoft.com/agent-framework/?p=5717
+- The Microsoft Agent Framework Harness is now released
+- 2026 年 7 月关于 Agent Harness 发布及其可选功能的公告。
+- https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce
+- Microsoft Agent Framework at BUILD 2026
+- 2026 年 6 月新增内容公告，包括 GitHub Copilot SDK 集成和 CodeAct。
+- https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/model-providers/
+- Agent Framework Model Providers
+- https://github.com/microsoft/agent-framework-go
+- microsoft/agent-framework-go on GitHub
+- https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Foundry%20Agents%27
+- Azure Retail Prices API: Foundry Agents
+- [AutoGen 评测：功能、定价与替代方案](/zh/power-local-llm/autogen-review) — 已归档的前身项目及其独立的 AG2 社区分支，适合正在规划迁移的团队。
+- Microsoft Agent Framework (MAF) es el SDK de código abierto de Microsoft para construir agentes de IA y flujos de trabajo multiagente en Python y .NET, posicionado por Microsoft como el sucesor directo tanto de [AutoGen](/es/power-local-llm/autogen-review) como de Semantic Kernel — combinando las ab
+- GitHub: microsoft/agent-framework, MIT; últimas versiones python-1.27.0 y dotnet-1.29.0 el 8 de diciembre de 2026; último commit el 13 de diciembre de 2026
+- Microsoft ha archivado AutoGen; Semantic Kernel sigue publicando versiones, pero las novedades van sobre todo a Agent Framework
+- A fines de 2025, Microsoft consideró que mantener dos SDKs de agentes separados, con gobernanzas distintas, generaba confusión sobre cuál usar. Anunció Agent Framework en vista previa pública el 1 de octubre de 2025, combinando las abstracciones simples de agentes de AutoGen con las funciones empres
+- La integración con GitHub Copilot SDK llega a 1.0; CodeAct en vista previa
+- Entorno para tareas largas en Python y .NET; algunas opciones son opt-in
+- Microsoft indica que ya no corrige errores ni fallos de seguridad de AutoGen
+- Microsoft ha archivado el repositorio de AutoGen e indica que ya no ofrece correcciones de errores, parches de seguridad ni soporte. Semantic Kernel sigue publicándose; Microsoft dijo en octubre de 2025 que corregiría los errores críticos y los problemas de seguridad de la versión 1.x y la mantendrí
+- Flujos de trabajo: orquestación funcional y basada en grafos con rutas explícitas; la 1.0 incluye los patrones secuencial, concurrente, handoff, chat grupal y Magentic-One
+- Observabilidad y herramientas: trazas OpenTelemetry integradas, middleware, agentes y flujos declarados en YAML y DevUI, una interfaz web local para depurar
+- Comprueba el estado de cada función: en la 1.0 Microsoft marcaba varias partes como vista previa, entre ellas DevUI, Skills y los adaptadores de interfaz
+- Foundry Agent Service (el alojamiento gestionado de agentes de Microsoft en Azure): sin cargo adicional por crear o ejecutar agentes basados en prompts
+- Tokens de modelo: se facturan aparte sea cual sea el SDK de agentes; el precio depende del modelo y cambia, así que revisa la [página de precios de Azure OpenAI en Foundry Models](https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/aoai/) antes de presupuestar
+- Hosted Agents en Foundry (Agent Framework u otros frameworks en contenedores gestionados): 0,0994 USD por hora de vCPU y 0,0118 USD por hora de GiB en la región US East de Azure (precio de lista); otras regiones varían
+- 0,0994 USD por hora de vCPU + 0,0118 USD por hora de GiB (US East)
+- Estructura de precios según la [página de precios de Foundry Agent Service](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/). Las tarifas de Hosted Agents son precios de lista en dólares de la [Azure Retail Prices API](https://prices.azure.com/api/retail/prices?$filter=produ
+- Instala el paquete de tu lenguaje: `pip install agent-framework` (Python) o `dotnet add package Microsoft.Agents.AI.Foundry` (.NET); Go está en vista previa pública con `go get github.com/microsoft/agent-framework-go`.
+- Tienes una aplicación de Semantic Kernel que funciona y sin urgencia por migrar: el proyecto sigue publicándose y migrar tiene un coste de ingeniería real
+- Una aplicación estable de Semantic Kernel sin un motivo concreto para migrar: cambiar solo por «usar lo más nuevo» añade riesgo sin beneficio. AutoGen es distinto: está archivado, así que planifica la migración
+- Esto no es una crítica al diseño de AutoGen ni de Semantic Kernel: Agent Framework se basa en ambos. La cautela se refiere a la madurez: la primera versión estable de un framework tiene, por definición, menos historial en producción que opciones estables desde hace años.
+- Microsoft Agent Framework compite con otros frameworks de agentes y orquestación, incluidos sus dos predecesores. No tiene paquete para TypeScript ni Java; Semantic Kernel también cubre Java, y OpenAI publica su Agents SDK para Python y TypeScript.
+- Revisar código existente antes de migrar
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel)
+- Apps de Semantic Kernel existentes
+- Error 1: atribuir el mismo estado a AutoGen y a Semantic Kernel
+- AutoGen está archivado: Microsoft indica que no ofrece correcciones, parches de seguridad ni soporte, y su README desaconseja usarlo en producción. Semantic Kernel sigue publicándose, con el compromiso de Microsoft de corregir errores críticos y de seguridad de la 1.x al menos un año tras la disponi
+- Comparten origen y, según Microsoft, los mismos equipos, pero son bases de código separadas con estados distintos: Agent Framework es el sucesor en desarrollo activo, Semantic Kernel sigue publicándose y AutoGen está archivado. Un tutorial o paquete escrito para uno no sirve automáticamente para otr
+- Agent Framework reúne a ambos predecesores en un solo SDK: combina las abstracciones multiagente simples de AutoGen con la gestión de estado, la seguridad de tipos y la telemetría de Semantic Kernel, y añade flujos basados en grafos. AutoGen está ahora archivado; Semantic Kernel sigue publicándose, 
+- No hay cargo de servicio adicional por crear o ejecutar agentes basados en prompts. Pagas los tokens del modelo y las herramientas que use el agente. Los Hosted Agents cuestan 0,0994 USD por hora de vCPU y 0,0118 USD por hora de GiB en la región US East de Azure (precio de lista en dólares, consulta
+- En el caso de AutoGen, sí, planifica la migración: está archivado y no recibe parches de seguridad. Con Semantic Kernel hay menos urgencia porque Microsoft sigue publicándolo. Existen guías oficiales de migración para ambos.
+- Python y .NET (C#) en disponibilidad general, y Go en vista previa pública en un repositorio aparte. Según la documentación de Microsoft, el SDK de Go aún no implementa agentes declarativos, CodeAct ni flujos funcionales.
+- ¿Cuál es la última versión de Microsoft Agent Framework?
+- Los paquetes de Python y .NET se versionan por separado. Las versiones más recientes en GitHub son python-1.27.0 y dotnet-1.29.0, publicadas el 8 de diciembre de 2026. El último commit del repositorio es del 13 de diciembre de 2026.
+- ¿Funciona Microsoft Agent Framework con un modelo local en Ollama?
+- Sí. Ollama es un proveedor documentado, con herramientas de función y salidas estructuradas. La tabla de proveedores de Microsoft no indica intérprete de código, búsqueda de archivos ni herramientas MCP para el cliente de Ollama. PromptQuorum no ha probado esta configuración.
+- ¿Admite Microsoft Agent Framework TypeScript o Java?
+- No. El framework está disponible para Python y .NET, con Go en vista previa pública. Los equipos de Java pueden mirar Semantic Kernel, y los de TypeScript alternativas como OpenAI Agents SDK.
+- https://github.com/microsoft/agent-framework/releases
+- microsoft/agent-framework Releases
+- Últimas versiones de microsoft/agent-framework y sus fechas.
+- https://github.com/microsoft/autogen
+- microsoft/autogen on GitHub
+- Aviso de Microsoft de que AutoGen está archivado y sin mantenimiento.
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- Semantic Kernel and Microsoft Agent Framework
+- Declaración de Microsoft de octubre de 2025 sobre el soporte de Semantic Kernel 1.x.
+- https://devblogs.microsoft.com/agent-framework/?p=5717
+- The Microsoft Agent Framework Harness is now released
+- Anuncio de julio de 2026 sobre la publicación de Agent Harness y sus opciones.
+- https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce
+- Microsoft Agent Framework at BUILD 2026
+- Anuncio de las novedades de junio de 2026, con la integración de GitHub Copilot SDK y CodeAct.
+- https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/model-providers/
+- Agent Framework Model Providers
+- Proveedores de modelos admitidos y los tipos de herramienta de cada uno.
+- https://github.com/microsoft/agent-framework-go
+- microsoft/agent-framework-go on GitHub
+- Repositorio separado del SDK de Go.
+- https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Foundry%20Agents%27
+- Azure Retail Prices API: Foundry Agents
+- Precios de lista de Microsoft para Hosted Agents por región.
+- [Reseña de AutoGen: funciones, precios, alternativas](/es/power-local-llm/autogen-review) — el proyecto predecesor archivado y su fork comunitario independiente AG2, para equipos que planifican una migración.
+- O Microsoft Agent Framework (MAF) é o SDK de código aberto da Microsoft para construir agentes de IA e fluxos de trabalho multiagente em Python e .NET, posicionado pela Microsoft como o sucessor direto tanto do [AutoGen](/pt/power-local-llm/autogen-review) quanto do Semantic Kernel — combinando as a
+- GitHub: microsoft/agent-framework, MIT; versões mais recentes python-1.27.0 e dotnet-1.29.0 em 8 de dezembro de 2026; último commit em 13 de dezembro de 2026
+- A Microsoft arquivou o AutoGen; o Semantic Kernel continua recebendo versões, mas as novidades vão principalmente para o Agent Framework
+- No fim de 2025, a Microsoft avaliou que manter dois SDKs de agentes separados, com governanças diferentes, gerava confusão sobre qual escolher. Ela anunciou o Agent Framework em prévia pública em 1º de outubro de 2025, combinando as abstrações simples de agentes do AutoGen com os recursos corporativ
+- A integração com o GitHub Copilot SDK chega à 1.0; CodeAct em prévia
+- Ambiente para tarefas longas em Python e .NET; algumas opções são opt-in
+- A Microsoft afirma que não corrige mais erros nem falhas de segurança do AutoGen
+- A Microsoft arquivou o repositório do AutoGen e afirma que não fornece mais correções de bugs, correções de segurança nem suporte. O Semantic Kernel continua sendo lançado; a Microsoft disse em outubro de 2025 que corrigiria bugs críticos e problemas de segurança da versão 1.x e a manteria por pelo 
+- Fluxos de trabalho: orquestração funcional e baseada em grafos com caminhos explícitos; a 1.0 inclui os padrões sequencial, concorrente, handoff, chat em grupo e Magentic-One
+- Observabilidade e ferramentas: rastreamento OpenTelemetry integrado, middleware, agentes e fluxos declarados em YAML e o DevUI, uma interface web local para depuração
+- Confira o status de cada recurso: na 1.0, a Microsoft marcava várias partes como prévia, entre elas DevUI, Skills e os adaptadores de interface
+- Foundry Agent Service (hospedagem gerenciada de agentes da Microsoft no Azure): sem cobrança adicional para criar ou executar agentes baseados em prompt
+- Tokens de modelo: cobrados à parte, qualquer que seja o SDK de agentes — o preço depende do modelo e muda, então consulte a [página de preços do Azure OpenAI no Foundry Models](https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/aoai/) antes de orçar
+- Hosted Agents no Foundry (Agent Framework ou outros frameworks em contêineres gerenciados): US$ 0,0994 por hora de vCPU e US$ 0,0118 por hora de GiB na região US East do Azure (preço de tabela); outras regiões variam
+- US$ 0,0994 por hora de vCPU + US$ 0,0118 por hora de GiB (US East)
+- Estrutura de preços conforme a [página de preços do Foundry Agent Service](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/). As tarifas de Hosted Agents são preços de tabela em dólar da [Azure Retail Prices API](https://prices.azure.com/api/retail/prices?$filter=productName%
+- Instale o pacote da sua linguagem: `pip install agent-framework` (Python) ou `dotnet add package Microsoft.Agents.AI.Foundry` (.NET); o Go está em prévia pública via `go get github.com/microsoft/agent-framework-go`.
+- Você tem uma aplicação Semantic Kernel funcionando e sem urgência para migrar — o projeto continua sendo lançado, e migrar tem custo real de engenharia
+- Uma aplicação Semantic Kernel estável sem motivo específico para migrar — trocar só para “usar o mais novo” adiciona risco sem benefício. Com o AutoGen é diferente: ele está arquivado, então planeje a migração
+- Isto não é uma crítica ao design do AutoGen ou do Semantic Kernel — o Agent Framework se baseia nos dois. A cautela é sobre maturidade: a primeira versão estável de um framework tem, por definição, menos histórico em produção do que opções estáveis há anos.
+- O Microsoft Agent Framework concorre com outros frameworks de agentes e orquestração, incluindo seus dois antecessores. Não há pacote para TypeScript nem Java; o Semantic Kernel também cobre Java, e a OpenAI publica seu Agents SDK para Python e TypeScript.
+- Ler código existente antes de migrar
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel)
+- Apps Semantic Kernel existentes
+- Erro 1: atribuir o mesmo status ao AutoGen e ao Semantic Kernel
+- O AutoGen está arquivado: a Microsoft afirma que não oferece correções, correções de segurança nem suporte, e o README desaconselha o uso em produção. O Semantic Kernel continua sendo lançado, com o compromisso da Microsoft de corrigir bugs críticos e de segurança da 1.x por pelo menos um ano após a
+- Eles têm a mesma origem e, segundo a Microsoft, as mesmas equipes, mas são bases de código separadas com status diferentes: o Agent Framework é o sucessor em desenvolvimento ativo, o Semantic Kernel continua sendo lançado e o AutoGen está arquivado. Um tutorial ou pacote escrito para um não vale aut
+- O Agent Framework reúne os dois antecessores em um só SDK: combina as abstrações multiagente simples do AutoGen com o gerenciamento de estado, a segurança de tipos e a telemetria do Semantic Kernel, e adiciona fluxos baseados em grafos. O AutoGen está arquivado; o Semantic Kernel continua sendo lanç
+- Não há cobrança adicional de serviço para criar ou executar agentes baseados em prompt. Você paga os tokens do modelo e as ferramentas que o agente usa. Os Hosted Agents custam US$ 0,0994 por hora de vCPU e US$ 0,0118 por hora de GiB na região US East do Azure (preço de tabela em dólar, consultado e
+- No caso do AutoGen, sim, planeje a migração: ele está arquivado e não recebe correções de segurança. Com o Semantic Kernel há menos urgência, pois a Microsoft continua lançando versões. Há guias oficiais de migração para os dois.
+- Python e .NET (C#) em disponibilidade geral, além do Go em prévia pública em um repositório separado. Segundo a documentação da Microsoft, o SDK Go ainda não implementa agentes declarativos, CodeAct nem fluxos funcionais.
+- Qual é a versão mais recente do Microsoft Agent Framework?
+- Os pacotes Python e .NET têm versões separadas. As mais recentes no GitHub são python-1.27.0 e dotnet-1.29.0, publicadas em 8 de dezembro de 2026. O último commit do repositório é de 13 de dezembro de 2026.
+- O Microsoft Agent Framework funciona com um modelo local no Ollama?
+- Sim. O Ollama é um provedor documentado, com ferramentas de função e saídas estruturadas. A tabela de provedores da Microsoft não indica interpretador de código, busca em arquivos nem ferramentas MCP para o cliente Ollama. O PromptQuorum não testou essa configuração.
+- O Microsoft Agent Framework suporta TypeScript ou Java?
+- Não. O framework está disponível para Python e .NET, com Go em prévia pública. Equipes Java podem avaliar o Semantic Kernel, e equipes TypeScript, alternativas como o OpenAI Agents SDK.
+- https://github.com/microsoft/agent-framework/releases
+- microsoft/agent-framework Releases
+- Versões mais recentes de microsoft/agent-framework e suas datas.
+- https://github.com/microsoft/autogen
+- microsoft/autogen on GitHub
+- Aviso da Microsoft de que o AutoGen está arquivado e sem manutenção.
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- Semantic Kernel and Microsoft Agent Framework
+- Declaração da Microsoft de outubro de 2025 sobre o suporte ao Semantic Kernel 1.x.
+- https://devblogs.microsoft.com/agent-framework/?p=5717
+- The Microsoft Agent Framework Harness is now released
+- Anúncio de julho de 2026 sobre o lançamento do Agent Harness e suas opções.
+- https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce
+- Microsoft Agent Framework at BUILD 2026
+- Anúncio das novidades de junho de 2026, incluindo a integração com o GitHub Copilot SDK e o CodeAct.
+- https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/model-providers/
+- Agent Framework Model Providers
+- Provedores de modelos suportados e os tipos de ferramenta de cada um.
+- https://github.com/microsoft/agent-framework-go
+- microsoft/agent-framework-go on GitHub
+- Repositório separado do SDK Go.
+- https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Foundry%20Agents%27
+- Azure Retail Prices API: Foundry Agents
+- Preços de tabela da Microsoft para Hosted Agents por região.
+- [Análise do AutoGen: recursos, preços, alternativas](/pt/power-local-llm/autogen-review) — o projeto antecessor arquivado e seu fork comunitário independente AG2, para equipes que planejam uma migração.
+- Microsoft Agent Framework (MAF) هو حزمة تطوير مفتوحة المصدر من Microsoft لبناء وكلاء الذكاء الاصطناعي وسير عمل متعدد الوكلاء بلغتي Python و.NET، وتُموضعه Microsoft كخليفة مباشر لكل من [AutoGen](/ar/power-local-llm/autogen-review) وSemantic Kernel — إذ يجمع بين التجريدات البسيطة متعددة الوكلاء الخاصة
+- GitHub: microsoft/agent-framework برخصة MIT؛ أحدث الإصدارات python-1.27.0 وdotnet-1.29.0 في 8 ديسمبر 2026؛ آخر commit في 13 ديسمبر 2026
+- أرشفت Microsoft مشروع AutoGen؛ ولا يزال Semantic Kernel يصدر نسخًا، لكن معظم الميزات الجديدة تتجه إلى Agent Framework
+- بحلول أواخر 2025، رأت Microsoft أن وجود حزمتَي تطوير منفصلتَين للوكلاء بحوكمة مختلفة يخلق لبسًا حول أيهما يجب البناء عليه. فأعلنت عن Agent Framework في معاينة عامة في 1 أكتوبر 2025، جامعةً بين تجريدات الوكلاء البسيطة في AutoGen وميزات المؤسسات في Semantic Kernel، ومضيفةً سير عمل قائمًا على الرسوم ال
+- تكامل GitHub Copilot SDK يبلغ 1.0؛ وCodeAct في المعاينة
+- بيئة تشغيل للمهام الطويلة في Python و.NET؛ بعض الخيارات اختيارية
+- تقول Microsoft إنها لم تعد تقدم إصلاحات أخطاء أو أمان لـ AutoGen
+- أرشفت Microsoft مستودع AutoGen وتقول إنها لا تقدم بعد الآن إصلاحات للأخطاء أو للأمان ولا دعمًا له. ولا يزال Semantic Kernel يصدر نسخًا؛ وقالت Microsoft في أكتوبر 2025 إنها ستصلح الأخطاء الحرجة ومشكلات الأمان في الإصدار 1.x وستدعمه سنة على الأقل بعد الإتاحة العامة لـ Agent Framework. للاطلاع على الفر
+- سير العمل: تنسيق وظيفي وقائم على الرسوم البيانية بمسارات تنفيذ صريحة؛ ويتضمن 1.0 أنماط التسلسل والتوازي والتسليم والمحادثة الجماعية وMagentic-One
+- المراقبة والأدوات: تتبّع OpenTelemetry مدمج، وخطافات middleware، ووكلاء وسير عمل معرَّفة بـ YAML، وDevUI وهي واجهة ويب محلية للتصحيح
+- تحقق من حالة كل ميزة: عند إصدار 1.0 صنّفت Microsoft عدة أجزاء على أنها معاينة، منها DevUI وSkills ومهايئات الواجهة
+- Foundry Agent Service (استضافة الوكلاء المُدارة من Microsoft على Azure): لا رسوم إضافية لإنشاء وكلاء الـ prompt أو تشغيلهم
+- رموز النموذج: تُفوتَر على حدة أيًا كانت حزمة الوكلاء المستخدمة، وتختلف الأسعار حسب النموذج وتتغير، لذا راجع [صفحة أسعار Azure OpenAI في Foundry Models](https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/aoai/) قبل وضع الميزانية
+- Hosted Agents على Foundry (تشغيل Agent Framework أو أطر أخرى في حاويات مُدارة): 0.0994 دولار لكل ساعة vCPU و0.0118 دولار لكل ساعة GiB في منطقة US East من Azure (سعر القائمة)؛ وتختلف المناطق الأخرى
+- 0.0994 دولار لساعة vCPU + 0.0118 دولار لساعة GiB (US East)
+- هيكل الأسعار وفق [صفحة أسعار Foundry Agent Service](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/). أسعار Hosted Agents هي أسعار قائمة بالدولار من [Azure Retail Prices API](https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Foundry%20Agents%27)، استُر
+- ثبّت الحزمة الخاصة بلغتك: `pip install agent-framework` (لـ Python) أو `dotnet add package Microsoft.Agents.AI.Foundry` (لـ .NET)؛ وGo متاحة كمعاينة عامة عبر `go get github.com/microsoft/agent-framework-go`.
+- لديك تطبيق Semantic Kernel يعمل ولا حاجة ملحّة لترحيله، فالمشروع لا يزال يصدر نسخًا وللترحيل كلفة هندسية حقيقية
+- تطبيق Semantic Kernel مستقر بلا دافع محدد للترحيل، فالانتقال لمجرد استخدام الأحدث يضيف مخاطرة دون فائدة ملموسة. أما AutoGen فمختلف: إنه مؤرشف، فخطط للترحيل
+- ليس هذا نقدًا لتصميم AutoGen أو Semantic Kernel، فـ Agent Framework يُبنى على كليهما. الحذر هنا بشأن النضج: الإصدار المستقر الأول لأي إطار له بالضرورة سجل إنتاجي أقصر من خيارات مستقرة منذ سنوات.
+- ينافس Microsoft Agent Framework أطر وكلاء وتنسيق أخرى، منها مشروعاه السابقان. لا توجد له حزمة لـ TypeScript أو Java؛ ويغطي Semantic Kernel لغة Java أيضًا، وتنشر OpenAI حزمة Agents SDK لـ Python وTypeScript.
+- مراجعة الكود الحالي قبل الترحيل
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel)
+- تطبيقات Semantic Kernel القائمة
+- الخطأ 1: اعتبار أن لـ AutoGen وSemantic Kernel الوضع نفسه
+- AutoGen مؤرشف: تقول Microsoft إنها لا تقدم إصلاحات أخطاء أو أمان ولا دعمًا، وينصح ملف README بعدم استخدامه في الإنتاج. ولا يزال Semantic Kernel يصدر نسخًا، مع التزام Microsoft بإصلاح الأخطاء الحرجة ومشكلات الأمان في 1.x سنة على الأقل بعد الإتاحة العامة لـ Agent Framework.
+- تتشارك الأصل، وبحسب Microsoft الفرق نفسها، لكنها قواعد كود منفصلة بأوضاع مختلفة: Agent Framework هو الخلف قيد التطوير النشط، وSemantic Kernel لا يزال يصدر نسخًا، وAutoGen مؤرشف. الدرس أو الحزمة المكتوبة لأحدها لا تنطبق تلقائيًا على غيره.
+- يدمج Agent Framework المشروعين السابقين في حزمة واحدة: يجمع تجريدات الوكلاء المتعددين البسيطة في AutoGen مع إدارة الحالة وأمان الأنواع والقياس في Semantic Kernel، ويضيف سير عمل قائمًا على الرسوم البيانية. AutoGen مؤرشف الآن؛ ولا يزال Semantic Kernel يصدر نسخًا، لكن معظم الاستثمار الجديد يتجه إلى Age
+- لا توجد رسوم خدمة إضافية لإنشاء وكلاء الـ prompt أو تشغيلهم. تدفع مقابل رموز النموذج والأدوات التي يستخدمها الوكيل. تكلف Hosted Agents في منطقة US East من Azure ‏0.0994 دولار لساعة vCPU و0.0118 دولار لساعة GiB (سعر القائمة بالدولار، استُرجع في 13 ديسمبر 2026)؛ وتختلف المناطق الأخرى.
+- بالنسبة إلى AutoGen نعم، خطط للترحيل: فهو مؤرشف ولا يتلقى إصلاحات أمنية. أما Semantic Kernel فأقل إلحاحًا لأن Microsoft لا تزال تصدر نسخه. وتوجد أدلة ترحيل رسمية لكليهما.
+- Python و.NET (C#) في الإتاحة العامة، إضافة إلى Go كمعاينة عامة في مستودع منفصل. ووفق توثيق Microsoft، لا تنفّذ حزمة Go بعد الوكلاء التصريحيين ولا CodeAct ولا سير العمل الوظيفي.
+- ما أحدث إصدار من Microsoft Agent Framework؟
+- لحزم Python و.NET أرقام إصدار منفصلة. أحدث الإصدارات على GitHub هي python-1.27.0 وdotnet-1.29.0، وكلاهما في 8 ديسمبر 2026. وكان آخر commit في المستودع في 13 ديسمبر 2026.
+- هل يعمل Microsoft Agent Framework مع نموذج محلي في Ollama؟
+- نعم. Ollama مزوّد موثّق يدعم أدوات الدوال والمخرجات المنظمة. ولا يذكر جدول المزودين لدى Microsoft مفسّر كود أو بحث ملفات أو أدوات MCP لعميل Ollama. لم يختبر PromptQuorum هذا الإعداد.
+- هل يدعم Microsoft Agent Framework لغة TypeScript أو Java؟
+- لا. الإطار متاح لـ Python و.NET، وGo في المعاينة العامة. يمكن لفرق Java النظر في Semantic Kernel، ولفرق TypeScript في بدائل مثل OpenAI Agents SDK.
+- https://github.com/microsoft/agent-framework/releases
+- microsoft/agent-framework Releases
+- أحدث إصدارات microsoft/agent-framework وتواريخها.
+- https://github.com/microsoft/autogen
+- microsoft/autogen on GitHub
+- إشعار Microsoft بأن AutoGen مؤرشف ولم يعد يُصان.
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- Semantic Kernel and Microsoft Agent Framework
+- بيان Microsoft في أكتوبر 2025 بشأن دعم Semantic Kernel 1.x.
+- https://devblogs.microsoft.com/agent-framework/?p=5717
+- The Microsoft Agent Framework Harness is now released
+- إعلان يوليو 2026 عن إصدار Agent Harness وخياراته الاختيارية.
+- https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce
+- Microsoft Agent Framework at BUILD 2026
+- إعلان إضافات يونيو 2026، ومنها تكامل GitHub Copilot SDK وCodeAct.
+- https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/model-providers/
+- Agent Framework Model Providers
+- مزودو النماذج المدعومون وأنواع الأدوات لدى كل منهم.
+- https://github.com/microsoft/agent-framework-go
+- microsoft/agent-framework-go on GitHub
+- المستودع المنفصل لحزمة Go.
+- https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Foundry%20Agents%27
+- Azure Retail Prices API: Foundry Agents
+- أسعار القائمة لدى Microsoft لـ Hosted Agents حسب المنطقة.
+- [مراجعة AutoGen: المزايا والأسعار والبدائل](/ar/power-local-llm/autogen-review) — المشروع السابق المؤرشف وفرعه المجتمعي المستقل AG2، للفرق التي تخطط للترحيل.
+- Microsoft Agent Framework(MAF)는 Python과 .NET으로 AI 에이전트와 멀티 에이전트 워크플로를 구축하기 위한 Microsoft의 오픈소스 SDK로, Microsoft는 이를 [AutoGen](/ko/power-local-llm/autogen-review)과 Semantic Kernel 양쪽의 직접적인 후속작으로 자리매김시켰습니다——AutoGen의 단순한 멀티 에이전트 추상화와 Semantic Kernel의 엔터프라이즈급 상태 관리, 타입 안전성, 원격 측정(telemetry)을 결합한 것입니다. Mic
+- GitHub: microsoft/agent-framework, MIT; 최신 릴리스 python-1.27.0 및 dotnet-1.29.0(2026년 12월 8일), 마지막 커밋 2026년 12월 13일
+- Microsoft는 AutoGen을 아카이브함. Semantic Kernel은 계속 릴리스되지만 신규 기능 개발의 대부분은 Agent Framework로 향함
+- 2025년 말까지 Microsoft는 거버넌스가 다른 두 개의 에이전트 SDK를 운영하는 것이 어느 쪽을 기반으로 삼아야 할지 혼란을 낳는다고 판단했습니다. 2025년 10월 1일 Agent Framework를 공개 프리뷰로 발표해 AutoGen의 단순한 에이전트 추상화와 Semantic Kernel의 엔터프라이즈 기능을 결합하고, 멀티에이전트 실행 경로를 명시적으로 제어하는 그래프 기반 워크플로를 추가했습니다. Agent Framework 1.0은 2026년 4월 정식 출시되었으며, Microsoft는 안정적인 API와 장기 지원
+- GitHub Copilot SDK 연동이 1.0 도달, CodeAct는 프리뷰
+- Python·.NET의 긴 작업용 런타임. 일부 기능은 옵트인
+- Microsoft는 AutoGen의 버그·보안 수정을 더 이상 제공하지 않는다고 명시
+- Microsoft는 AutoGen 저장소를 아카이브했으며 버그 수정, 보안 수정, 지원을 더 이상 제공하지 않는다고 밝혔습니다. Semantic Kernel은 계속 릴리스됩니다. Microsoft는 2025년 10월, 1.x 버전의 심각한 버그와 보안 문제를 수정하고 Agent Framework 정식 출시 후 최소 1년간 지원하겠다고 밝혔습니다. 독립 커뮤니티 포크 AG2는 PromptQuorum의 [AutoGen 리뷰](/ko/power-local-llm/autogen-review)를 참고하세요.
+- 워크플로: 실행 경로가 명시적인 함수형 및 그래프 기반 오케스트레이션. 1.0에는 순차, 동시, 핸드오프, 그룹 채팅, Magentic-One 패턴 포함
+- 관측성과 도구: OpenTelemetry 추적 내장, 미들웨어 훅, YAML로 선언하는 에이전트와 워크플로, 로컬 디버깅 웹 UI인 DevUI
+- 기능별 상태를 확인할 것: 1.0 출시 당시 Microsoft는 DevUI, Skills, UI 어댑터 등 여러 부분을 프리뷰로 표시함
+- Foundry Agent Service(Azure의 Microsoft 관리형 에이전트 호스팅): 프롬프트 에이전트 생성·실행에 추가 요금 없음
+- 모델 토큰: 어떤 에이전트 SDK를 쓰든 별도 청구됨. 가격은 모델마다 다르고 변동되므로 예산 책정 전에 [Foundry Models의 Azure OpenAI 가격 페이지](https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/aoai/)를 확인할 것
+- Foundry의 Hosted Agents(Agent Framework 등 프레임워크를 관리형 컨테이너에서 실행): Azure US East 리전 기준 vCPU-시간당 0.0994달러, GiB-시간당 0.0118달러(정가). 다른 리전은 다름
+- vCPU-시간당 0.0994달러 + GiB-시간당 0.0118달러(US East)
+- 가격 구조는 [Microsoft의 Foundry Agent Service 가격 페이지](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/) 기준입니다. Hosted Agents 요율은 [Azure Retail Prices API](https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Foundry%20Agents%27)의 미국 달러 정가이며 2026년 12월 13일에 조회했습니
+- 사용하는 언어의 패키지를 설치합니다: `pip install agent-framework`(Python) 또는 `dotnet add package Microsoft.Agents.AI.Foundry`(.NET). Go는 공개 프리뷰이며 `go get github.com/microsoft/agent-framework-go`로 받습니다.
+- 잘 동작하는 Semantic Kernel 애플리케이션이 있고 당장 옮길 이유가 없는 경우 — 프로젝트는 계속 릴리스되며 마이그레이션에는 실제 개발 비용이 듦
+- 구체적인 이유 없이 옮기는 안정적인 Semantic Kernel 애플리케이션 — 단지 \'더 새것\'을 쓰려는 이전은 이점 없이 위험만 늘림. AutoGen은 다릅니다. 아카이브되었으므로 마이그레이션을 계획하세요
+- AutoGen이나 Semantic Kernel의 설계를 비판하려는 것이 아닙니다. Agent Framework는 둘을 기반으로 합니다. 주의할 점은 성숙도입니다. 프레임워크의 첫 안정 릴리스는 여러 해 안정적이었던 선택지보다 프로덕션 이력이 짧을 수밖에 없습니다.
+- Microsoft Agent Framework는 두 전작을 포함한 다른 에이전트·오케스트레이션 프레임워크와 경쟁합니다. TypeScript나 Java 패키지는 없습니다. Semantic Kernel은 Java도 지원하며, OpenAI는 Python과 TypeScript용 Agents SDK를 제공합니다.
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel)
+- 오해 1: AutoGen과 Semantic Kernel의 상태가 같다는 착각
+- AutoGen은 아카이브되었습니다. Microsoft는 버그 수정, 보안 수정, 지원을 제공하지 않는다고 밝혔고 README는 프로덕션 사용을 권하지 않습니다. Semantic Kernel은 계속 릴리스되며, Microsoft는 Agent Framework 정식 출시 후 최소 1년간 1.x의 심각한 버그와 보안 문제를 수정하겠다고 약속했습니다.
+- 뿌리가 같고 Microsoft에 따르면 같은 팀이 만들었지만, 상태가 서로 다른 별개의 코드베이스입니다. Agent Framework는 활발히 개발되는 후속작, Semantic Kernel은 계속 릴리스 중, AutoGen은 아카이브 상태입니다. 한쪽용 튜토리얼이나 패키지가 다른 쪽에 그대로 적용되지는 않습니다.
+- Agent Framework는 두 전작을 하나의 SDK로 통합합니다. AutoGen의 단순한 멀티에이전트 추상화에 Semantic Kernel의 상태 관리, 타입 안전성, 텔레메트리를 결합하고 그래프 기반 워크플로를 추가했습니다. AutoGen은 현재 아카이브되었고 Semantic Kernel은 계속 릴리스되지만, 신규 투자의 대부분은 Agent Framework로 향합니다.
+- 프롬프트 에이전트를 만들거나 실행하는 데 추가 서비스 요금은 없습니다. 모델 토큰과 에이전트가 사용하는 도구 비용을 지불합니다. Hosted Agents는 Azure US East 리전에서 vCPU-시간당 0.0994달러, GiB-시간당 0.0118달러입니다(미국 달러 정가, 2026년 12월 13일 조회). 다른 리전은 다릅니다.
+- AutoGen은 마이그레이션을 계획하세요. 아카이브되어 보안 수정이 없습니다. Semantic Kernel은 Microsoft가 계속 릴리스하므로 덜 급합니다. 둘 다 공식 마이그레이션 가이드가 있습니다.
+- 정식 출시는 Python과 .NET(C#)이며, Go는 별도 저장소에서 공개 프리뷰입니다. Microsoft 문서에 따르면 Go SDK는 선언형 에이전트, CodeAct, 함수형 워크플로를 아직 구현하지 않았습니다.
+- Microsoft Agent Framework의 최신 버전은 무엇인가요?
+- Python과 .NET 패키지는 버전이 따로 매겨집니다. GitHub의 최신 릴리스는 python-1.27.0과 dotnet-1.29.0이며 모두 2026년 12월 8일에 게시되었습니다. 저장소의 마지막 커밋은 2026년 12월 13일입니다.
+- Microsoft Agent Framework를 Ollama의 로컬 모델로 실행할 수 있나요?
+- 네. Ollama는 문서에 명시된 제공업체로 함수 도구와 구조화 출력을 지원합니다. Microsoft의 제공업체 표에는 Ollama 클라이언트의 코드 인터프리터, 파일 검색, MCP 도구 지원이 없습니다. PromptQuorum은 이 구성을 테스트하지 않았습니다.
+- Microsoft Agent Framework는 TypeScript나 Java를 지원하나요?
+- 아니요. Python과 .NET을 지원하며 Go는 공개 프리뷰입니다. Java 팀은 Semantic Kernel을, TypeScript 팀은 OpenAI Agents SDK 같은 대안을 검토할 수 있습니다.
+- https://github.com/microsoft/agent-framework/releases
+- microsoft/agent-framework Releases
+- microsoft/agent-framework의 최신 릴리스와 날짜.
+- https://github.com/microsoft/autogen
+- microsoft/autogen on GitHub
+- AutoGen이 아카이브되어 더 이상 유지보수되지 않는다는 Microsoft 공지.
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- Semantic Kernel and Microsoft Agent Framework
+- Semantic Kernel 1.x 지원에 관한 2025년 10월 Microsoft 발표.
+- https://devblogs.microsoft.com/agent-framework/?p=5717
+- The Microsoft Agent Framework Harness is now released
+- Agent Harness 출시와 옵트인 기능을 알린 2026년 7월 발표.
+- https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-at-build-2026-announce
+- Microsoft Agent Framework at BUILD 2026
+- GitHub Copilot SDK 연동과 CodeAct를 포함한 2026년 6월 추가 기능 발표.
+- https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/model-providers/
+- Agent Framework Model Providers
+- 지원 모델 제공업체와 각 제공업체의 도구 유형.
+- https://github.com/microsoft/agent-framework-go
+- microsoft/agent-framework-go on GitHub
+- https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Foundry%20Agents%27
+- Azure Retail Prices API: Foundry Agents
+- 리전별 Hosted Agents의 Microsoft 정가.
+- [AutoGen 리뷰: 기능, 가격, 대안](/ko/power-local-llm/autogen-review) — 아카이브된 전작 프로젝트와 독립 AG2 커뮤니티 포크. 마이그레이션을 계획하는 팀을 위한 자료입니다.

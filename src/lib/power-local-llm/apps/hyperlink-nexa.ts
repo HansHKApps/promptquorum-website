@@ -2,12 +2,11 @@
 // Added from apps-to-add.md Section B (Hans sign-off 2026-09-05).
 // DRAFT — enrichment fields ('TODO'/null) are unverified and pending human review.
 //
-// Source doc's concern was "parent company status ambiguous after Qualcomm absorption" —
-// confirmed: Nexa AI became a Qualcomm company in March 2026; Hyperlink itself is still
-// live and listed on Product Hunt. No public version number or exact release date found —
-// left as TODO. price updated 2026-09-12: free to download/use per Nexa AI's own listing,
-// Product Hunt, and the Microsoft Store — no confirmed paid tier found during research for
-// the dedicated review below. stars stays null — closed source, no public repo.
+// Source doc's concern was "parent company status ambiguous after Qualcomm absorption": Qualcomm
+// acquired Nexa AI in 2026. Looked up 2026-12-13: hyperlink.nexa.ai does not resolve, nexa.ai redirects
+// to Qualcomm AI Hub, the old installer links refuse access and the Microsoft Store catalog reports the
+// product as not available. Last release 1.1.1 (2025-12-12, archived official changelog). No official
+// shutdown notice found. stars stays null — closed source, no public repo.
 
 import type { ToolRecord } from './types'
 
@@ -27,7 +26,7 @@ export const app: ToolRecord = {
   addedDate: '2026-09-05',
   status: 'listed',
   uses: ['docs', 'chat'],
-  url: 'hyperlink.nexa.ai',
+  url: 'www.producthunt.com/products/hyperlink-by-nexa-ai', // official site offline since 2026
   tagline: {
     en: 'On-device AI assistant that searches and answers questions across your local files — acquired by Qualcomm in 2026',
     de: 'On-Device-KI-Assistent, der lokale Dateien durchsucht und Fragen dazu beantwortet – 2026 von Qualcomm übernommen',
@@ -41,4 +40,7 @@ export const app: ToolRecord = {
   },
   lastVerifiedDate: null, // TODO: not yet founder-verified
   reviewSlug: 'hyperlink-nexa-review',
+  upstreamStatus: { state: 'delisted' },
+  lastUpstreamUpdate: '2025-12-12', // Hyperlink 1.1.1, official changelog (archived copy), read 2026-12-13
+  lastUpstreamUpdateSource: 'https://web.archive.org/web/20260313003751/https://hyperlink.nexa.ai/changelog',
 }

@@ -10,7 +10,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -20,9 +20,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Unlike many local-model iPhone apps that ship only as a sideload, a TestFlight beta, or a build-it-yourself GitHub project, Pocket AI is distributed directly through the [Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702). This review covers what the app does, what it costs, and what hardware it needs.',
     metaDescription:
-      'Pocket AI - No Internet review 2026: free iPhone app for offline, on-device AI chat via llama.cpp, one-time Pro unlock for Whisper voice input, no subscription. Pricing, requirements, and App Store distribution details.',
+      'Pocket AI - No Internet review: offline iPhone AI chat via llama.cpp. Free tier with 15 messages a day, one-time Pro unlock, 39 models, privacy details.',
     twitterDescription:
-      'Pocket AI - No Internet review 2026: a free iPhone app that runs open-weight models on-device via llama.cpp with Metal acceleration. One-time $4.99 Pro unlock for on-device Whisper voice input. No account, no subscription, works in airplane mode.',
+      'Pocket AI - No Internet review: offline AI chat on iPhone via llama.cpp with Metal. Free tier with daily limits, one-time US$9.99 Pro unlock, no subscription.',
     audience:
       'iPhone users considering a free, offline, on-device AI chat app — covers pricing, the Pro unlock, supported model families, hardware requirements, and how it compares to other single-app local-AI reviews on this site.',
     readTime: '8 min read',
@@ -42,20 +42,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Qwen', 'Gemma', 'Llama', 'Mistral', 'Phi', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone 12'],
     leadAnswerBlock:
-      '**Pocket AI - No Internet is a free iPhone app that runs open-weight AI models entirely on-device via [llama.cpp](https://github.com/ggml-org/llama.cpp) with Metal acceleration — no account, no server, and full offline use once a model is downloaded.** Made by developer Faisal, the app\'s catalogue spans 28 models across the Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families, per the developer. The app is free to use for text chat; a paid Pro unlock adds on-device Whisper voice input. It requires an iPhone 12 or newer, which the developer attributes to inference being memory-bound. Readers who want a comparison point should also read the [Private LLM review](/power-local-llm/private-llm-review) or [PocketPal AI review](/power-local-llm/pocketpal-ai-review).',
+      '**Pocket AI - No Internet is an iPhone app that runs open-weight AI models on the device via [llama.cpp](https://github.com/ggml-org/llama.cpp) with Metal acceleration, with no account and no cloud AI server.** Free use is capped at 15 messages daily with two models on the phone; Pro costs US$9.99 once in the US store, without a subscription. The App Store listing names 39 models, including Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi and DeepSeek distills. Compare it with the [Private LLM review](/power-local-llm/private-llm-review) or the [PocketPal AI review](/power-local-llm/pocketpal-ai-review).',
     quickAnswerTop: {
       en: {
         question: 'Is Pocket AI - No Internet worth downloading?',
         answer:
-          'Yes, if you want a free, no-account iPhone app that runs open-weight AI models fully offline via llama.cpp, and you own an iPhone 12 or newer. The Pro unlock is optional and only adds on-device Whisper voice input — text chat is free (see Pricing below for the cost). Skip it if you need a larger, more mature curated model library or Android/desktop support; compare it against Private LLM or PocketPal AI first.',
+          'Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.',
         bullets: [
-          'Free to download and use for text chat; no account or sign-in required.',
-          'A paid, one-time Pro unlock adds on-device Whisper voice dictation (see Pricing below).',
-          'Runs open-weight models via llama.cpp with Metal acceleration: Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families, 28 models in the catalogue per the developer.',
-          'Works fully offline (airplane mode) once a model is downloaded.',
-          'Requires an iPhone 12 or newer; the app is closed-source, per the developer.',
+          'Free to download; no account or sign-in.',
+          'Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.',
+          'Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.',
+          'Chat works in airplane mode once a model is downloaded.',
+          'The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -85,7 +85,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Pocket AI - No Internet is a free iPhone app by developer Faisal that runs open-weight AI models (Qwen, Gemma, Llama, Mistral, Phi, DeepSeek) entirely on-device via llama.cpp with Metal acceleration, distributed directly through the Apple App Store, with a paid Pro unlock for on-device Whisper voice input.',
+            text: 'Pocket AI - No Internet is an iPhone app by Faisal Ali Siddiqui that runs open-weight AI models on the device via llama.cpp with Metal acceleration, with a free tier limited to 15 messages a day and a one-time Pro unlock for US$9.99 in the US store.',
           },
           {
             type: 'plain-terms',
@@ -93,14 +93,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Price: free to [download](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) and use for text chat; a paid Pro unlock adds on-device Whisper voice input (see Pricing below).',
-          'Developer: Faisal.',
+          'Price: free to [download](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) with 15 messages a day and 2 downloaded models; Pro is a one-time US$9.99 (US store, December 2026).',
+          'Developer: Faisal Ali Siddiqui, the seller named on the App Store.',
           'Engine: [llama.cpp](https://github.com/ggml-org/llama.cpp) with Metal acceleration, running entirely on-device.',
-          'Model catalogue: 28 models, per the developer, spanning the Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families.',
+          'Models: 39 open models according to the App Store listing, including Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi and DeepSeek distills.',
           'Offline: works in airplane mode once a model is downloaded; no account and no server round-trip for chat.',
-          'Requirement: iPhone 12 or newer — the developer attributes this to inference being memory-bound.',
-          'Open source status: closed source, per the developer\'s own statement.',
-          'Distribution: available directly through the [Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) — searchable, reviewed by Apple, and auto-updating, unlike some local-model iPhone apps that only ship as a sideload, a TestFlight beta, or a build-it-yourself GitHub project.',
+          'Requirement: the developer names iPhone 12 or newer; the App Store listing requires iOS 17.0 or later.',
+          'Open source status: unclear. The developer told PromptQuorum it is closed-source; its [licenses page](https://mypocketai.app/licenses) calls it open source.',
+          'Latest version: 3.3.6 on the [Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702), released December 10, 2026.',
         ],
       },
       getItPocketAI: {
@@ -108,7 +108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Get Pocket AI',
         content: [
           '**Pocket AI - No Internet is available directly from the Apple App Store** — no sideloading, no TestFlight beta, and no building it from source required.',
-          'This review is a companion to PromptQuorum\'s [Local LLM Software Directory](/directory), which indexes local-AI tools across platforms; Pocket AI does not yet have its own entry there.',
+          'Pocket AI also appears in PromptQuorum\'s [Local LLM Software Directory](/directory), which indexes local-AI tools across platforms.',
         ],
         columns: ['Platform', 'Get It'],
         rows: [
@@ -123,9 +123,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pocket-ai',
         title: 'What Pocket AI Is',
         content: [
-          '**Pocket AI - No Internet downloads open-weight language models and runs them directly on the iPhone, with no server-side component.** Once a model is downloaded, generating a response needs no internet connection — inference runs locally through llama.cpp, accelerated by Apple\'s Metal graphics framework.',
+          '**Pocket AI - No Internet downloads open-weight language models and runs them directly on the iPhone, with no cloud model answering.** Once a model is downloaded, generating a response needs no internet connection — inference runs locally through llama.cpp, accelerated by Apple\'s Metal graphics framework.',
           'According to the developer, the motivation was that other local-model iPhone apps typically asked for an account, a subscription, or a server round trip before letting someone chat — Pocket AI is built to need none of those.',
-          'This review relies on the developer\'s own description of the app\'s architecture and model catalogue, and on the public App Store listing, rather than an independent code audit — the app is closed-source (see the Privacy section below).',
+          'This review relies on the developer\'s own description of the app\'s architecture and model catalogue, and on the public App Store listing, rather than an independent code audit — the developer says the app is closed-source (see the Privacy section below).',
         ],
       },
       howToGetStarted: {
@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Pick a model from the catalogue',
-            whyItMatters: 'Choose a model from the in-app catalogue of 28 models spanning the Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families, per the developer.',
+            whyItMatters: 'Choose a model from the in-app catalogue. The free tier keeps two models downloaded at a time; the developer advises lighter models on iPhone 12 and 13.',
           },
           {
             title: 'Download the model',
@@ -152,8 +152,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: 'Once the model is downloaded, turn on airplane mode to verify the offline claim yourself. Chat runs through llama.cpp with Metal acceleration, entirely on the device.',
           },
           {
-            title: 'Optional: unlock Pro for voice input',
-            whyItMatters: 'Skip this if text chat is enough — voice input is the only thing it adds. A one-time in-app purchase unlocks on-device Whisper dictation for readers who want it (see Pricing below).',
+            title: 'Optional: unlock Pro',
+            whyItMatters: 'Skip this if 15 messages a day and two models are enough. A one-time purchase removes both limits and adds voice input, Daily Brief and all personas and tools.',
           },
         ],
         note: 'Exact download sizes and the current model list can change between App Store updates — confirm the current specifics in the app\'s own model catalogue before committing to a large download on a limited data plan.',
@@ -163,19 +163,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pricing: Free App, One-Time Pro Unlock',
         itemHeadings: true,
         content: [
-          '**Pocket AI - No Internet is free to download and use for text chat.** A one-time $4.99 in-app purchase unlocks the Pro tier, which adds on-device Whisper voice input. There is no subscription for either the base app or the Pro unlock.',
+          '**Pocket AI - No Internet is free to download, with daily limits.** Pro costs US$9.99 once, for lifetime access, in the US App Store (9,99 € in Germany and France, ¥1,500 in Japan), with no subscription. Prices are for December 2026 and differ by storefront.',
         ],
         columns: ['What you pay', 'What it covers', 'What it does not include'],
         rows: [
           {
             'What you pay': 'Free',
-            'What it covers': 'Full text chat with any model in the 28-model catalogue, fully offline once downloaded',
-            'What it does not include': 'On-device Whisper voice input, which requires the Pro unlock',
+            'What it covers': '15 messages a day, 2 downloaded models, 3 personas, 3 tools, chat offline after download',
+            'What it does not include': 'Voice input, Daily Brief, the full marketplace and all 39 models',
           },
           {
-            'What you pay': '$4.99 (one-time)',
-            'What it covers': 'On-device Whisper voice input added on top of the free tier — no subscription',
-            'What it does not include': 'Any recurring cost — this is a single purchase, not a subscription',
+            'What you pay': 'US$9.99 (one-time)',
+            'What it covers': 'Unlimited messages and models, all personas and tools, voice input, Daily Brief, marketplace',
+            'What it does not include': 'Any recurring cost: it is a single purchase',
           },
         ],
         note: 'App Store prices can change without notice and may differ by region. Confirm the current price on the [App Store listing](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) before purchasing.',
@@ -184,37 +184,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: 'Supported Models',
         content: [
-          '**Pocket AI\'s catalogue includes 28 open-weight models, per the developer, spanning the Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families.** This figure comes directly from the developer and was revised upward during outreach to PromptQuorum from an initial description of "over 25" models — the app\'s catalogue appears to be actively expanding rather than fixed.',
-          'Models run through [llama.cpp](https://github.com/ggml-org/llama.cpp), an open-source inference engine, with Apple\'s Metal graphics framework providing GPU acceleration on-device. The developer has not published independently verified benchmark figures for specific model/device combinations as of this review; readers with performance-critical needs should test a specific model on their own iPhone before relying on it.',
+          '**The App Store listing names 39 open models, including Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi and DeepSeek distills.** The developer\'s website gives download sizes of roughly 460 MB to 2.7 GB with Q4_K_M quantization. The count has grown: in September 2026 the developer gave PromptQuorum a figure of 28.',
+          'Models run through [llama.cpp](https://github.com/ggml-org/llama.cpp), an open-source inference engine, with Apple\'s Metal framework for GPU acceleration. The developer\'s website publishes its own speed figures; PromptQuorum has not tested them, so try a model on your own iPhone first.',
         ],
       },
       requirements: {
         id: 'requirements',
         title: 'Requirements: Why iPhone 12 or Newer',
         content: [
-          '**Pocket AI requires an iPhone 12 or newer.** According to the developer, this floor exists because model inference is memory-bound — running a language model on-device needs enough unified memory to hold the model\'s weights and working context, and older iPhones do not have enough to run the catalogue\'s models acceptably.',
-          'This is the developer\'s own stated reasoning, not an independently benchmarked cutoff. Readers with an iPhone at or near the minimum should expect smaller models in the catalogue to be the more realistic choice than the largest ones.',
+          '**The developer names iPhone 12 or newer, and the App Store listing requires iOS 17.0 or later.** According to the developer, the floor exists because inference is memory-bound. The listing also covers iPadOS 17.0 or later, Apple Vision and Macs with an M1 chip or later (marked as not verified for macOS). The app\'s interface languages are English and French, and it is not listed in the mainland China App Store.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacy and Offline Operation',
         content: [
-          '**Pocket AI requires no account and no sign-in.** Because the app is designed to run inference entirely on-device after a model download, there is no chat data to send to a server during normal use for text chat — the architecture, not just a stated policy, is what keeps a conversation on the phone.',
-          'The Pro unlock\'s voice input also runs on-device via Whisper, per the developer, meaning dictation audio is processed locally rather than sent to a transcription server.',
+          '**Pocket AI needs no account, and the developer states that prompts, replies, chats and voice audio are processed and stored on the device.** Per the [privacy policy](https://mypocketai.app/privacy), they are not sent to a cloud AI server. The network is used for model and voice-pack downloads, purchases, analytics, crash reports and feedback you send.',
+          'The voice input in Pro uses Whisper on the device, per the developer, so dictation is transcribed locally instead of by a transcription server.',
         ],
         items: [
-          '**No account required.** The app can be downloaded and used for text chat without creating a profile or signing in.',
-          '**Offline after download.** Once a model is downloaded, airplane mode does not block chat.',
-          '**On-device voice input.** The Pro tier\'s Whisper-based dictation runs locally, per the developer, rather than through a cloud transcription API.',
-          '**Closed-source app.** Because the app\'s code is not published, its architecture and data-handling claims rest on the developer\'s own statements and the public App Store listing, not an independent code audit.',
+          '**No account required.** The app can be used without creating a profile or signing in.',
+          '**Offline after download.** Once a model is downloaded, chat works in airplane mode.',
+          '**Analytics are on by default.** Content-free usage events go to PostHog and Google Analytics, and crash reports to Firebase. You can switch this off under Privacy settings.',
+          '**App Store privacy label.** The developer lists purchases, identifiers, usage data and diagnostics as data linked to you.',
+          '**Source code.** The developer told PromptQuorum the app is closed-source, so these privacy statements have not been checked by a code audit.',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: 'From the Maker',
         content: [
-          'PromptQuorum asked Faisal, the developer behind Pocket AI, to describe the app and the reasoning behind its pricing and platform choices. The following is presented as the developer\'s own words, lightly reformatted into paragraphs for readability, not as PromptQuorum\'s independent editorial assessment:',
+          'PromptQuorum asked Faisal, the developer behind Pocket AI, to describe the app. The text below is the developer\'s own words from early September 2026, lightly reformatted, not PromptQuorum\'s assessment. Some figures have since changed: the App Store now names 39 models and a US$9.99 Pro price, and the free tier has daily limits.',
           '"Pocket AI exists because of one small frustration. Every good local-model app on iPhone asked me for something first: an account, a subscription, or a server round trip. I wanted none of those.',
           'The app runs open-weight models directly on the iPhone through llama.cpp with Metal acceleration. Qwen, Gemma, Llama, Mistral, Phi and DeepSeek are all in the catalogue, 28 models today. There is no account and no server. Once a model is downloaded the app works in airplane mode: on a plane, in a tunnel, or on a phone that has never been signed in to anything. Voice input uses Whisper, on device, so dictation never leaves the phone either.',
           'Pricing follows the same idea. The app is free and the Pro unlock is $4.99 once. No subscription. I would rather sell a thing than rent it.',
@@ -230,24 +230,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Benefit', 'What it means in real use', 'Limitation / caveat'],
         rows: [
           {
-            'Benefit': 'Free base app',
-            'What it means in real use': 'Text chat with the full 28-model catalogue costs nothing and needs no account.',
-            'Limitation / caveat': 'Voice input requires the paid Pro unlock; it is not included free.',
+            'Benefit': 'Free tier',
+            'What it means in real use': 'Try offline chat at no cost and without an account.',
+            'Limitation / caveat': '15 messages a day, 2 downloaded models, 3 personas and 3 tools.',
           },
           {
-            'Benefit': 'One-time paid Pro unlock',
-            'What it means in real use': 'No subscription to track or cancel for the voice feature — pay once.',
-            'Limitation / caveat': 'It only adds voice input; it does not unlock additional models or features beyond that, per the developer\'s own description.',
+            'Benefit': 'One-time Pro unlock',
+            'What it means in real use': 'Pay US$9.99 once; no subscription to cancel.',
+            'Limitation / caveat': 'Needed for unlimited use, voice input and Daily Brief.',
           },
           {
-            'Benefit': '28-model catalogue across major open-weight families',
-            'What it means in real use': 'Choice across Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek without hunting for model files yourself.',
-            'Limitation / caveat': 'The catalogue is curated by the developer, and this review has not independently benchmarked performance across all 28 models on specific iPhone hardware.',
+            'Benefit': 'Broad model catalogue',
+            'What it means in real use': '39 models without hunting for files yourself.',
+            'Limitation / caveat': 'The developer picks the list; PromptQuorum has not tested speed or quality.',
           },
           {
             'Benefit': 'No account, fully offline after download',
             'What it means in real use': 'Chat works in airplane mode with nothing to sign up for.',
-            'Limitation / caveat': 'Because the app is closed-source, offline and no-data-collection claims rest on the developer\'s own statements rather than independent code audit.',
+            'Limitation / caveat': 'Privacy claims rest on the developer and the privacy policy, not on a code audit.',
           },
           {
             'Benefit': 'llama.cpp with Metal acceleration',
@@ -264,10 +264,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': 'Pocket AI - No Internet',
-            'Platforms': 'iPhone only',
-            'Price': 'Free; one-time paid Pro unlock for voice input',
-            'Model flexibility': '28-model catalogue (Qwen, Gemma, Llama, Mistral, Phi, DeepSeek), per the developer',
-            'Key difference': 'Free base app; closed source; smallest track record of the apps compared here',
+            'Platforms': 'iPhone, iPad, Vision; Mac unverified',
+            'Price': 'Free with daily limits; US$9.99 once for Pro',
+            'Model flexibility': '39-model catalogue, per the App Store listing',
+            'Key difference': 'Daily limits when free; open-source status unclear; on the App Store since March 2026',
           },
           {
             'App': '[Private LLM](/power-local-llm/private-llm-review)',
@@ -278,10 +278,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[PocketPal AI](/power-local-llm/pocketpal-ai-review)',
-            'Platforms': 'iPhone/iPad, with some Android support',
+            'Platforms': 'iPhone, iPad and Android',
             'Price': 'Free, open source',
             'Model flexibility': 'Any GGUF file the user sources from Hugging Face or elsewhere',
-            'Key difference': 'Free and open-source, unlike Pocket AI\'s closed-source app; requires more manual model management',
+            'Key difference': 'Free and open source, so you can inspect its code; requires more manual model management',
           },
           {
             'App': '[Locally AI](/power-local-llm/locally-ai-review)',
@@ -297,17 +297,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Who Should Use Pocket AI',
         items: [
-          '**iPhone owners who want a free, no-account offline AI chat app.** The base app costs nothing and needs no sign-up to start chatting with any model in the catalogue.',
-          '**Readers who specifically want to avoid a subscription.** Both the free tier and the Pro unlock are one-time purchases — there is no recurring charge either way.',
-          '**Users who want on-device voice input without a subscription.** The Pro unlock is a single, one-time purchase for Whisper-based dictation that the developer states runs locally.',
-          '**Readers already comparing several iPhone local-AI apps.** With a 28-model catalogue across major open-weight families, Pocket AI is a reasonable free data point next to paid apps like Private LLM.',
+          '**iPhone owners who want to try offline AI chat without an account.** The free tier covers light use of up to 15 messages a day.',
+          '**Readers who want to avoid a subscription.** Pro is a single purchase with no recurring charge.',
+          '**Users who want on-device voice input.** Pro adds Whisper-based dictation that the developer states runs locally.',
+          '**Readers comparing iPhone local-AI apps.** Pocket AI is a free starting point next to a paid app like Private LLM.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Who Should Not Use Pocket AI',
         items: [
-          '**Android, Windows, Mac, or Linux users.** Pocket AI is an iPhone-only app; there is no listing on Google Play, the Microsoft Store, the Mac App Store, or any Linux package repository.',
+          '**Android, Windows or Linux users.** Pocket AI is an Apple app; PromptQuorum found no Google Play listing from this developer.',
           '**Owners of an iPhone 11 or older.** The app requires an iPhone 12 or newer, per the developer, because inference is memory-bound.',
           '**Readers who need an established track record before trusting an app.** Pocket AI is newer to the App Store than alternatives like Private LLM — readers who weight review volume and track record heavily should factor that in.',
           '**Readers who want to audit the app\'s source code themselves.** Pocket AI is closed-source, per the developer. An open-source alternative like [PocketPal AI](/power-local-llm/pocketpal-ai-review) allows independent code review.',
@@ -320,39 +320,55 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Is Pocket AI - No Internet free?',
-            a: 'Yes. The app is free to download and use for text chat with any model in its catalogue. See the Pricing section above for what the optional Pro unlock costs.',
+            a: 'Partly. The download is free and needs no account, but the free tier allows 15 messages a day, two downloaded models, three personas and three tools.',
           },
           {
-            q: 'Who makes Pocket AI - No Internet?',
-            a: 'Pocket AI is developed by Faisal.',
-          },
-          {
-            q: 'What models does Pocket AI support?',
-            a: 'Per the developer, the app\'s catalogue includes 28 open-weight models spanning the Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families, run through [llama.cpp](https://github.com/ggml-org/llama.cpp) with Metal acceleration.',
-          },
-          {
-            q: 'Does Pocket AI work without an internet connection?',
-            a: 'Yes, once a model is downloaded. The app needs an internet connection only to download a model or an app update; chat runs fully offline afterward, including in airplane mode.',
-          },
-          {
-            q: 'What iPhone do I need to run Pocket AI?',
-            a: 'An iPhone 12 or newer, per the developer. The developer states this requirement exists because model inference is memory-bound — older iPhones do not have enough unified memory to run the catalogue\'s models acceptably.',
-          },
-          {
-            q: 'Is Pocket AI - No Internet open source?',
-            a: 'No. The developer states plainly that the app is closed-source.',
+            q: 'What does Pocket AI Pro cost?',
+            a: 'US$9.99 once in the US App Store (9,99 € in Germany and France, ¥1,500 in Japan), with no subscription. Prices are for December 2026.',
           },
           {
             q: 'What does the Pro unlock include?',
-            a: 'The one-time Pro unlock (see Pricing above) adds on-device Whisper voice input for dictation. It does not add extra models or other features beyond voice input, per the developer\'s own description.',
+            a: 'Unlimited daily messages, all 39 models, every persona and tool, on-device voice input, Daily Brief and the full instruction marketplace.',
           },
           {
-            q: 'Does Pocket AI collect personal data or require an account?',
-            a: 'No account or sign-in is required to use the app for text chat. Because the app is closed-source, this review relies on the developer\'s own statements and the public App Store listing rather than an independent code audit.',
+            q: 'Does Pocket AI work without wifi?',
+            a: 'Yes, once a model is downloaded. Chat then works in airplane mode. You need a connection to download models or voice packs and to buy Pro.',
+          },
+          {
+            q: 'Where does Pocket AI store data?',
+            a: 'According to the developer, chats, prompts, voice audio and Daily Brief data stay in private app storage on your device. Content-free analytics and crash reports are sent by default and can be switched off.',
+          },
+          {
+            q: 'Who is behind Pocket AI?',
+            a: 'The App Store names Faisal Ali Siddiqui as the developer and seller.',
+          },
+          {
+            q: 'Which models does Pocket AI support?',
+            a: 'The App Store listing names 39, including Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi and DeepSeek distills, run through [llama.cpp](https://github.com/ggml-org/llama.cpp).',
+          },
+          {
+            q: 'Which devices does Pocket AI run on?',
+            a: 'The developer names iPhone 12 or newer. The listing requires iOS or iPadOS 17.0, and also covers Apple Vision and M1 or later Macs, marked as not verified for macOS.',
+          },
+          {
+            q: 'Is Pocket AI - No Internet open source?',
+            a: 'Unclear. The developer told PromptQuorum it is closed-source, while the licenses and terms pages on mypocketai.app call it open source. We found no repository link for the app.',
+          },
+          {
+            q: 'Is Pocket AI available in German or other languages?',
+            a: 'The App Store lists English and French as app languages. Whether a model answers well in another language depends on the model; PromptQuorum has not tested this.',
+          },
+          {
+            q: 'What do users say about Pocket AI?',
+            a: 'There is little to go on: at version 3.3.6 the US App Store shows 2.8 out of 5 from five ratings, and the German store 5.0 from one. PromptQuorum has not tested the app.',
+          },
+          {
+            q: 'Is this the Pocket AI voice recorder?',
+            a: 'No. The Pocket recorder from [heypocket.com](https://heypocket.com/) is a separate hardware product that uses cloud processing. Other apps also use the name Pocket AI, so check the developer name before you download.',
           },
           {
             q: 'How does Pocket AI compare to Private LLM or PocketPal AI?',
-            a: 'Pocket AI is free with an optional one-time paid voice-input unlock (see Pricing above), closed-source, and newer to the App Store. [Private LLM](/power-local-llm/private-llm-review) is a $4.99 one-time purchase from launch with a larger, more established 140+ model library. [PocketPal AI](/power-local-llm/pocketpal-ai-review) is free and open source but requires manually sourcing GGUF model files. Choose based on whether you value cost, model-library size and maturity, or source-code transparency most.',
+            a: 'Pocket AI is free with daily limits and a one-time Pro unlock. [Private LLM](/power-local-llm/private-llm-review) is a US$4.99 one-time purchase with more than 140 models. [PocketPal AI](/power-local-llm/pocketpal-ai-review) is free and open source and also runs on Android.',
           },
         ],
       },
@@ -361,8 +377,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict',
         content: [
           'Pocket AI - No Internet delivers on a straightforward promise: a free iPhone app that runs open-weight models entirely on-device via llama.cpp, with no account and no server round trip, distributed through the Apple App Store rather than a sideload or beta build.',
-          'The 28-model catalogue across the Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families is a reasonable starting point for a free app, and the developer\'s own reasoning for the iPhone 12 minimum — memory-bound inference — is a plausible, specific explanation rather than a vague hardware requirement.',
-          'What keeps this review cautious rather than enthusiastic is the app\'s youth and closed-source status: privacy and offline claims rest on the developer\'s own word rather than independent code review, and the app has a shorter track record than more established alternatives.',
+          'The catalogue of 39 open models and offline chat after download are the main reasons to try it. The free tier is limited to 15 messages a day, so regular users should expect to pay the one-time Pro price.',
+          'Two points call for caution: privacy claims rest on the developer and its privacy policy rather than a code audit, and the developer\'s statements about open source do not match each other. The app has also been on the App Store only since March 2026 and has few ratings.',
           'Readers who want a free, on-device chat app with a plausible privacy story and no subscription should try it; readers who weight an established App Store track record and independently auditable source code more heavily should start with [PocketPal AI](/power-local-llm/pocketpal-ai-review) or budget for [Private LLM](/power-local-llm/private-llm-review) instead.',
         ],
       },
@@ -370,9 +386,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Pocket AI - No Internet on the App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) — pricing and platform compatibility.',
-          '[Pocket AI official site](https://mypocketai.app/) — product overview.',
-          'Direct correspondence with Faisal, the developer, provided to PromptQuorum before September 8, 2026 — app description, model catalogue count, pricing model, hardware requirement reasoning, and open-source status.',
+          '[Pocket AI - No Internet on the App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702): price, limits, models, version and requirements.',
+          '[Pocket AI official site](https://mypocketai.app/): features, model sizes and device guidance.',
+          '[Pocket AI privacy policy](https://mypocketai.app/privacy): data handling and analytics.',
+          '[Pocket AI licenses page](https://mypocketai.app/licenses): components and licence statements.',
+          'Direct correspondence with Faisal, the developer, provided to PromptQuorum before September 8, 2026: the maker statement and the closed-source status.',
         ],
       },
       relatedReading: {
@@ -391,7 +409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -401,9 +419,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Anders als viele lokale KI-Apps fürs iPhone, die nur als Sideload, TestFlight-Beta oder selbst gebautes GitHub-Projekt erscheinen, wird Pocket AI direkt über den [Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) vertrieben. Diese Rezension behandelt, was die App leistet, was sie kostet und welche Hardware sie benötigt.',
     metaDescription:
-      'Pocket-AI-No-Internet-Rezension 2026: kostenlose iPhone-App für Offline-KI-Chat auf dem Gerät via llama.cpp, einmaliger Pro-Kauf für Whisper-Spracheingabe, kein Abo. Preise, Anforderungen und App-Store-Vertrieb.',
+      'Pocket AI Erfahrungen und Test-Überblick: Offline-KI-Chat fürs iPhone, gratis mit 15 Nachrichten pro Tag, Pro als Einmalkauf, 39 Modelle, Datenschutz.',
     twitterDescription:
-      'Pocket-AI-No-Internet-Rezension 2026: eine kostenlose iPhone-App, die Open-Weight-Modelle auf dem Gerät via llama.cpp mit Metal-Beschleunigung ausführt. Einmaliger 4,99-$-Pro-Kauf für On-Device-Whisper-Spracheingabe. Kein Konto, kein Abo, funktioniert im Flugmodus.',
+      'Pocket AI - No Internet: Offline-KI-Chat fürs iPhone über llama.cpp mit Metal. Gratisstufe mit Tageslimit, Pro einmalig 9,99 €, kein Abo.',
     audience:
       'iPhone-Nutzer, die eine kostenlose, offline funktionierende, lokale KI-Chat-App in Betracht ziehen — behandelt Preise, den Pro-Kauf, unterstützte Modellfamilien, Hardware-Anforderungen und den Vergleich mit anderen Einzel-App-Tests auf dieser Seite.',
     readTime: '8 Min. Lesezeit',
@@ -411,6 +429,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: false,
     primaryTerm: 'Pocket AI review',
     targetKeywords: [
+      'pocket ai erfahrungen',
+      'pocket ai test',
       'pocket ai review',
       'pocket ai no internet',
       'pocket ai iphone app',
@@ -423,33 +443,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Qwen', 'Gemma', 'Llama', 'Mistral', 'Phi', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone 12'],
     leadAnswerBlock:
-      '**Pocket AI - No Internet ist eine kostenlose iPhone-App, die Open-Weight-KI-Modelle vollständig auf dem Gerät über [llama.cpp](https://github.com/ggml-org/llama.cpp) mit Metal-Beschleunigung ausführt — ohne Konto, ohne Server, und vollständig offline nutzbar, sobald ein Modell heruntergeladen ist.** Entwickelt von Faisal, umfasst die Modellbibliothek laut Entwickler 28 Modelle aus den Familien Qwen, Gemma, Llama, Mistral, Phi und DeepSeek. Die App ist für Text-Chat kostenlos nutzbar; ein kostenpflichtiger Pro-Kauf schaltet On-Device-Whisper-Spracheingabe frei. Sie benötigt ein iPhone 12 oder neuer, was der Entwickler damit begründet, dass Inferenz speicherlimitiert ist. Zum Vergleich eignen sich auch der [Private-LLM-Rezension](/de/power-local-llm/private-llm-review) oder der [PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review).',
+      '**Pocket AI - No Internet ist eine iPhone-App, die Open-Weight-KI-Modelle über [llama.cpp](https://github.com/ggml-org/llama.cpp) mit Metal-Beschleunigung direkt auf dem Gerät ausführt, ohne Konto und ohne Cloud-KI-Server.** Die Gratisstufe erlaubt 15 Nachrichten pro Tag und zwei geladene Modelle; Pro ist ein Einmalkauf für 9,99 € ohne Abo. Der App Store nennt 39 Modelle, darunter Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi und DeepSeek-Destillate. Vergleichen Sie auch die [Private-LLM-Rezension](/de/power-local-llm/private-llm-review) oder die [PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review).',
     quickAnswerTop: {
       en: {
         question: 'Is Pocket AI - No Internet worth downloading?',
         answer:
-          'Yes, if you want a free, no-account iPhone app that runs open-weight AI models fully offline via llama.cpp, and you own an iPhone 12 or newer. The Pro unlock is optional and only adds on-device Whisper voice input — text chat is free (see Pricing below for the cost). Skip it if you need a larger, more mature curated model library or Android/desktop support; compare it against Private LLM or PocketPal AI first.',
+          'Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.',
         bullets: [
-          'Free to download and use for text chat; no account or sign-in required.',
-          'A paid, one-time Pro unlock adds on-device Whisper voice dictation (see Pricing below).',
-          'Runs open-weight models via llama.cpp with Metal acceleration: Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families, 28 models in the catalogue per the developer.',
-          'Works fully offline (airplane mode) once a model is downloaded.',
-          'Requires an iPhone 12 or newer; the app is closed-source, per the developer.',
+          'Free to download; no account or sign-in.',
+          'Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.',
+          'Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.',
+          'Chat works in airplane mode once a model is downloaded.',
+          'The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
       de: {
         question: 'Lohnt sich der Download von Pocket AI - No Internet?',
         answer:
-          'Ja, wenn Sie eine kostenlose iPhone-App ohne Konto möchten, die Open-Weight-KI-Modelle vollständig offline über llama.cpp ausführt, und ein iPhone 12 oder neuer besitzen. Der Pro-Kauf ist optional und schaltet nur On-Device-Whisper-Spracheingabe frei — Text-Chat ist kostenlos (Preis siehe Abschnitt „Preise“ unten). Verzichten Sie darauf, wenn Sie eine größere, etabliertere kuratierte Modellbibliothek oder Android-/Desktop-Unterstützung benötigen; vergleichen Sie sie zunächst mit Private LLM oder PocketPal AI.',
+          'Ja, wenn Sie Offline-KI-Chat auf dem iPhone ohne Konto ausprobieren möchten. Die Gratisstufe ist begrenzt: 15 Nachrichten pro Tag und zwei geladene Modelle. Pro kostet einmalig 9,99 € und hebt diese Grenzen auf. Weniger geeignet, wenn Sie Android oder prüfbaren Quellcode brauchen; PromptQuorum hat die App nicht getestet.',
         bullets: [
-          'Kostenlos zum Herunterladen und für Text-Chat nutzbar; kein Konto oder Login erforderlich.',
-          'Ein einmaliger, kostenpflichtiger Pro-Kauf schaltet On-Device-Whisper-Spracheingabe frei (Preis siehe Abschnitt „Preise“ unten).',
-          'Führt Open-Weight-Modelle über llama.cpp mit Metal-Beschleunigung aus: Familien Qwen, Gemma, Llama, Mistral, Phi und DeepSeek, laut Entwickler 28 Modelle in der Bibliothek.',
-          'Funktioniert vollständig offline (Flugmodus), sobald ein Modell heruntergeladen ist.',
-          'Benötigt ein iPhone 12 oder neuer; die App ist laut Entwickler quellcodegeschlossen.',
+          'Kostenlos herunterzuladen; kein Konto und kein Login.',
+          'Gratisstufe: 3 Personas, 3 Tools, 2 geladene Modelle, 15 Nachrichten pro Tag.',
+          'Pro: einmalig 9,99 € für unbegrenzte Nachrichten und Modelle, Spracheingabe und Daily Brief.',
+          'Der Chat funktioniert im Flugmodus, sobald ein Modell geladen ist.',
+          'Der Entwickler nennt iPhone 12 oder neuer; laut Store ist iOS 17.0 nötig.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -479,7 +499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Pocket AI - No Internet ist eine kostenlose iPhone-App von Entwickler Faisal, die Open-Weight-KI-Modelle (Qwen, Gemma, Llama, Mistral, Phi, DeepSeek) vollständig auf dem Gerät über llama.cpp mit Metal-Beschleunigung ausführt, direkt über den Apple App Store vertrieben, mit einem kostenpflichtigen Pro-Kauf für On-Device-Whisper-Spracheingabe.',
+            text: 'Pocket AI - No Internet ist eine iPhone-App von Faisal Ali Siddiqui, die Open-Weight-KI-Modelle über llama.cpp mit Metal auf dem Gerät ausführt, mit einer Gratisstufe von 15 Nachrichten pro Tag und einem Pro-Einmalkauf für 9,99 €.',
           },
           {
             type: 'plain-terms',
@@ -487,14 +507,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Preis: kostenlos zum [Herunterladen](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) und für Text-Chat nutzbar; ein kostenpflichtiger Pro-Kauf schaltet On-Device-Whisper-Spracheingabe frei (siehe Abschnitt „Preise“ unten).',
-          'Entwickler: Faisal.',
+          'Preis: kostenlos zum [Herunterladen](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) mit 15 Nachrichten pro Tag und 2 geladenen Modellen; Pro einmalig 9,99 € (Stand Dezember 2026).',
+          'Entwickler: Faisal Ali Siddiqui, im App Store als Anbieter genannt.',
           'Engine: [llama.cpp](https://github.com/ggml-org/llama.cpp) mit Metal-Beschleunigung, vollständig auf dem Gerät ausgeführt.',
-          'Modellbibliothek: laut Entwickler 28 Modelle aus den Familien Qwen, Gemma, Llama, Mistral, Phi und DeepSeek.',
+          'Modelle: laut App Store 39 offene Modelle, darunter Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi und DeepSeek-Destillate.',
           'Offline: funktioniert im Flugmodus, sobald ein Modell heruntergeladen ist; kein Konto und keine Serverkommunikation beim Chatten.',
-          'Anforderung: iPhone 12 oder neuer — der Entwickler führt dies auf speicherlimitierte Inferenz zurück.',
-          'Open-Source-Status: laut eigener Aussage des Entwicklers quellcodegeschlossen.',
-          'Vertrieb: direkt über den [Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) erhältlich — durchsuchbar, von Apple geprüft und automatisch aktualisiert, anders als manche lokale KI-Apps fürs iPhone, die nur als Sideload, TestFlight-Beta oder selbst gebautes GitHub-Projekt erscheinen.',
+          'Anforderung: Der Entwickler nennt iPhone 12 oder neuer; der App Store verlangt iOS 17.0 oder neuer.',
+          'Open Source: unklar. Der Entwickler nannte die App PromptQuorum gegenüber quellcodegeschlossen; seine [Lizenzseite](https://mypocketai.app/licenses) nennt sie Open Source.',
+          'Aktuelle Version: 3.3.6 im [Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702), veröffentlicht am 10. Dezember 2026.',
         ],
       },
       getItPocketAI: {
@@ -502,7 +522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pocket AI holen',
         content: [
           '**Pocket AI - No Internet ist direkt im Apple App Store erhältlich** — kein Sideloading, keine TestFlight-Beta und kein Selbstbauen aus dem Quellcode nötig.',
-          'Diese Rezension ist eine Ergänzung zu PromptQuorums [Verzeichnis lokaler LLM-Software](/de/directory), das lokale KI-Tools über Plattformen hinweg auflistet; Pocket AI hat dort noch keinen eigenen Eintrag.',
+          'Pocket AI steht auch in PromptQuorums [Verzeichnis lokaler LLM-Software](/de/directory), das lokale KI-Tools über Plattformen hinweg erfasst.',
         ],
         columns: ['Plattform', 'Holen'],
         rows: [
@@ -517,9 +537,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pocket-ai',
         title: 'Was Pocket AI ist',
         content: [
-          '**Pocket AI - No Internet ist eine iPhone-App, die Open-Weight-Sprachmodelle herunterlädt und direkt auf dem Gerät ausführt, ohne serverseitige Komponente.** Sobald ein Modell heruntergeladen ist, benötigt die App keine Internetverbindung, um eine Antwort zu generieren — die Inferenz läuft lokal über llama.cpp, beschleunigt durch Apples Metal-Grafik-Framework.',
+          '**Pocket AI - No Internet ist eine iPhone-App, die Open-Weight-Sprachmodelle herunterlädt und direkt auf dem Gerät ausführt, ohne Cloud-Modell, das antwortet.** Sobald ein Modell heruntergeladen ist, benötigt die App keine Internetverbindung, um eine Antwort zu generieren — die Inferenz läuft lokal über llama.cpp, beschleunigt durch Apples Metal-Grafik-Framework.',
           'Laut Entwickler war die Motivation, dass andere lokale iPhone-KI-Apps typischerweise zuerst ein Konto, ein Abonnement oder eine Serverkommunikation verlangten, bevor man chatten konnte — Pocket AI ist so gebaut, dass keines davon nötig ist.',
-          'Diese Rezension stützt sich auf die eigene Beschreibung der App-Architektur und Modellbibliothek durch den Entwickler sowie auf den öffentlichen App-Store-Eintrag, nicht auf eine unabhängige Code-Prüfung — die App ist quellcodegeschlossen (siehe Abschnitt Datenschutz unten).',
+          'Diese Rezension stützt sich auf die eigene Beschreibung der App-Architektur und Modellbibliothek durch den Entwickler sowie auf den öffentlichen App-Store-Eintrag, nicht auf eine unabhängige Code-Prüfung — laut Entwickler ist die App quellcodegeschlossen (siehe Abschnitt Datenschutz unten).',
         ],
       },
       howToGetStarted: {
@@ -535,7 +555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Ein Modell aus der Bibliothek wählen',
-            whyItMatters: 'Wählen Sie ein Modell aus der In-App-Bibliothek von laut Entwickler 28 Modellen aus den Familien Qwen, Gemma, Llama, Mistral, Phi und DeepSeek.',
+            whyItMatters: 'Wählen Sie ein Modell aus der Bibliothek in der App. In der Gratisstufe bleiben zwei Modelle geladen; für iPhone 12 und 13 rät der Entwickler zu kleineren Modellen.',
           },
           {
             title: 'Das Modell herunterladen',
@@ -546,8 +566,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: 'Sobald das Modell heruntergeladen ist, aktivieren Sie den Flugmodus, um die Offline-Behauptung selbst zu überprüfen. Der Chat läuft über llama.cpp mit Metal-Beschleunigung vollständig auf dem Gerät.',
           },
           {
-            title: 'Optional: Pro für Spracheingabe freischalten',
-            whyItMatters: 'Überspringen Sie diesen Schritt, wenn Text-Chat ausreicht — Spracheingabe ist die einzige Ergänzung. Ein einmaliger In-App-Kauf schaltet On-Device-Whisper-Diktat für alle frei, die es wünschen (siehe Abschnitt „Preise“ unten).',
+            title: 'Optional: Pro freischalten',
+            whyItMatters: 'Überspringen Sie das, wenn 15 Nachrichten pro Tag und zwei Modelle reichen. Ein Einmalkauf hebt beide Grenzen auf und bringt Spracheingabe, Daily Brief und alle Personas und Tools.',
           },
         ],
         note: 'Genaue Downloadgrößen und die aktuelle Modellliste können sich zwischen App-Store-Updates ändern — prüfen Sie die aktuellen Angaben in der Modellbibliothek der App, bevor Sie sich bei einem begrenzten Datentarif auf einen großen Download festlegen.',
@@ -557,19 +577,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preise: Kostenlose App, einmaliger Pro-Kauf',
         itemHeadings: true,
         content: [
-          '**Pocket AI - No Internet ist kostenlos zum Herunterladen und für Text-Chat nutzbar.** Ein einmaliger In-App-Kauf für 4,99 $ schaltet die Pro-Stufe frei, die On-Device-Whisper-Spracheingabe hinzufügt. Weder für die Basis-App noch für den Pro-Kauf gibt es ein Abonnement.',
+          '**Pocket AI - No Internet ist kostenlos herunterzuladen, mit Tageslimits.** Pro ist ein einmaliger Kauf auf Lebenszeit für 9,99 € (USA 9,99 US$), ohne Abo. Preisstand Dezember 2026; er kann je nach Store abweichen.',
         ],
         columns: ['Was Sie zahlen', 'Was es abdeckt', 'Was nicht enthalten ist'],
         rows: [
           {
             'Was Sie zahlen': 'Kostenlos',
-            'Was es abdeckt': 'Vollständiger Text-Chat mit jedem Modell der 28-Modell-Bibliothek, vollständig offline nach dem Download',
-            'Was nicht enthalten ist': 'On-Device-Whisper-Spracheingabe, die den Pro-Kauf erfordert',
+            'Was es abdeckt': '3 Personas, 3 Tools, 2 geladene Modelle, 15 Nachrichten pro Tag, Offline-Chat nach dem Download',
+            'Was nicht enthalten ist': 'Spracheingabe, Daily Brief, voller Marktplatz und alle 39 Modelle',
           },
           {
-            'Was Sie zahlen': '4,99 $ (einmalig)',
-            'Was es abdeckt': 'On-Device-Whisper-Spracheingabe zusätzlich zur kostenlosen Stufe — kein Abonnement',
-            'Was nicht enthalten ist': 'Wiederkehrende Kosten — dies ist ein Einmalkauf, kein Abonnement',
+            'Was Sie zahlen': '9,99 € (einmalig)',
+            'Was es abdeckt': 'Unbegrenzte Nachrichten und Modelle, alle Personas und Tools, Spracheingabe, Daily Brief, Marktplatz',
+            'Was nicht enthalten ist': 'Laufende Kosten: Es ist ein Einmalkauf',
           },
         ],
         note: 'App-Store-Preise können sich ohne Vorankündigung ändern und je nach Region variieren. Prüfen Sie den aktuellen Preis im [App-Store-Eintrag](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702), bevor Sie kaufen.',
@@ -578,37 +598,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: 'Unterstützte Modelle',
         content: [
-          '**Die Modellbibliothek von Pocket AI umfasst laut Entwickler 28 Open-Weight-Modelle aus den Familien Qwen, Gemma, Llama, Mistral, Phi und DeepSeek.** Diese Zahl stammt direkt vom Entwickler und wurde während der Kontaktaufnahme mit PromptQuorum von einer anfänglichen Beschreibung von "über 25" Modellen nach oben korrigiert — die Bibliothek der App scheint sich aktiv zu erweitern statt fest zu sein.',
-          'Modelle laufen über [llama.cpp](https://github.com/ggml-org/llama.cpp), eine Open-Source-Inferenz-Engine, wobei Apples Metal-Grafik-Framework die GPU-Beschleunigung auf dem Gerät übernimmt. Der Entwickler hat zum Zeitpunkt dieser Rezension keine unabhängig verifizierten Benchmark-Zahlen für konkrete Modell-Geräte-Kombinationen veröffentlicht; Leser mit leistungskritischen Anforderungen sollten ein bestimmtes Modell selbst auf ihrem iPhone testen, bevor sie sich darauf verlassen.',
+          '**Der App Store nennt 39 offene Modelle, darunter Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi und DeepSeek-Destillate.** Laut Website des Entwicklers sind die Downloads etwa 460 MB bis 2,7 GB groß (Q4_K_M-Quantisierung). Die Zahl ist gewachsen: Im September 2026 nannte der Entwickler PromptQuorum 28.',
+          'Die Modelle laufen über [llama.cpp](https://github.com/ggml-org/llama.cpp), eine Open-Source-Inferenz-Engine, mit Apples Metal-Framework für die GPU-Beschleunigung. Die Website des Entwicklers veröffentlicht eigene Geschwindigkeitswerte; PromptQuorum hat sie nicht getestet, probieren Sie ein Modell also zuerst auf Ihrem iPhone aus.',
         ],
       },
       requirements: {
         id: 'requirements',
         title: 'Anforderungen: Warum iPhone 12 oder neuer',
         content: [
-          '**Pocket AI benötigt ein iPhone 12 oder neuer.** Laut Entwickler besteht diese Untergrenze, weil Modell-Inferenz speicherlimitiert ist — ein Sprachmodell auf dem Gerät auszuführen erfordert genug Unified Memory, um die Gewichte des Modells und den Arbeitskontext zu halten, und ältere iPhones haben davon nicht genug, um die Modelle der Bibliothek akzeptabel auszuführen.',
-          'Dies ist die eigene Begründung des Entwicklers, keine unabhängig getestete Grenze. Leser mit einem iPhone am oder nahe dem Minimum sollten davon ausgehen, dass kleinere Modelle der Bibliothek die realistischere Wahl sind als die größten.',
+          '**Der Entwickler nennt iPhone 12 oder neuer, und der App Store verlangt iOS 17.0 oder neuer.** Laut Entwickler gibt es diese Grenze, weil Inferenz speicherlimitiert ist. Der Eintrag deckt außerdem iPadOS 17.0 oder neuer, Apple Vision und Macs ab M1 ab (als nicht für macOS überprüft markiert). Die App-Sprachen sind Englisch und Französisch, und im App Store für Festlandchina ist sie nicht gelistet.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Datenschutz und Offline-Betrieb',
         content: [
-          '**Pocket AI erfordert kein Konto und kein Login.** Da die App so konzipiert ist, dass Inferenz nach einem Modell-Download vollständig auf dem Gerät läuft, gibt es bei normaler Nutzung für Text-Chat keine Chatdaten, die an einen Server gesendet werden müssten — die Architektur selbst, nicht nur eine erklärte Richtlinie, hält ein Gespräch auf dem Telefon.',
-          'Die Spracheingabe der Pro-Stufe läuft laut Entwickler ebenfalls über Whisper auf dem Gerät, was bedeutet, dass Diktat-Audio lokal verarbeitet wird statt an einen Transkriptionsserver gesendet zu werden.',
+          '**Pocket AI braucht kein Konto, und laut Entwickler werden Prompts, Antworten, Chats und Sprachaufnahmen auf dem Gerät verarbeitet und gespeichert.** Nach der [Datenschutzerklärung](https://mypocketai.app/privacy) gehen sie nicht an einen Cloud-KI-Server. Das Netz wird für Modell- und Sprachpaket-Downloads, Käufe, Analysen, Absturzberichte und von Ihnen gesendetes Feedback genutzt.',
+          'Die Spracheingabe in Pro nutzt laut Entwickler Whisper auf dem Gerät; Diktate werden also lokal statt auf einem Transkriptionsserver umgewandelt.',
         ],
         items: [
-          '**Kein Konto erforderlich.** Die App kann für Text-Chat heruntergeladen und genutzt werden, ohne ein Profil anzulegen oder sich anzumelden.',
-          '**Offline nach dem Download.** Sobald ein Modell heruntergeladen ist, blockiert der Flugmodus den Chat nicht.',
-          '**Spracheingabe auf dem Gerät.** Das Whisper-basierte Diktat der Pro-Stufe läuft laut Entwickler lokal, nicht über eine Cloud-Transkriptions-API.',
-          '**Quellcodegeschlossene App.** Da der Code der App nicht veröffentlicht ist, beruhen Architektur- und Datenverarbeitungsangaben auf den eigenen Aussagen des Entwicklers und dem öffentlichen App-Store-Eintrag, nicht auf einer unabhängigen Code-Prüfung.',
+          '**Kein Konto erforderlich.** Die App lässt sich ohne Profil oder Anmeldung nutzen.',
+          '**Offline nach dem Download.** Sobald ein Modell geladen ist, funktioniert der Chat im Flugmodus.',
+          '**Analysen sind standardmäßig an.** Inhaltsfreie Nutzungsereignisse gehen an PostHog und Google Analytics, Absturzberichte an Firebase. Das lässt sich in den Datenschutzeinstellungen abschalten.',
+          '**Datenschutzangaben im App Store.** Der Entwickler nennt Käufe, Kennungen, Nutzungs- und Diagnosedaten als mit Ihnen verknüpfte Daten.',
+          '**Quellcode.** Der Entwickler nannte die App PromptQuorum gegenüber quellcodegeschlossen; diese Datenschutzangaben sind daher nicht per Code-Prüfung bestätigt.',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: 'Vom Entwickler',
         content: [
-          'PromptQuorum bat Faisal, den Entwickler von Pocket AI, die App und die Beweggründe für ihre Preis- und Plattformentscheidungen zu beschreiben. Das Folgende wird als eigene Worte des Entwicklers wiedergegeben, zur besseren Lesbarkeit in Absätze gegliedert, nicht als unabhängige redaktionelle Einschätzung von PromptQuorum:',
+          'PromptQuorum bat Faisal, den Entwickler von Pocket AI, die App zu beschreiben. Der folgende Text sind seine eigenen Worte von Anfang September 2026, leicht umformatiert und keine Bewertung von PromptQuorum. Einige Angaben haben sich geändert: Der App Store nennt jetzt 39 Modelle und 9,99 € für Pro, und die Gratisstufe hat Tageslimits.',
           '„Pocket AI existiert wegen einer kleinen Frustration. Jede gute lokale KI-App auf dem iPhone verlangte zuerst etwas von mir: ein Konto, ein Abonnement oder eine Serverkommunikation. Ich wollte nichts davon.',
           'Die App führt Open-Weight-Modelle direkt auf dem iPhone über llama.cpp mit Metal-Beschleunigung aus. Qwen, Gemma, Llama, Mistral, Phi und DeepSeek sind alle in der Bibliothek, heute 28 Modelle. Es gibt kein Konto und keinen Server. Sobald ein Modell heruntergeladen ist, funktioniert die App im Flugmodus: im Flugzeug, im Tunnel oder auf einem Telefon, das sich nie bei irgendetwas angemeldet hat. Die Spracheingabe nutzt Whisper, auf dem Gerät, sodass auch das Diktat das Telefon nie verlässt.',
           'Die Preisgestaltung folgt derselben Idee. Die App ist kostenlos, und der Pro-Kauf kostet einmalig 4,99 $. Kein Abonnement. Ich verkaufe lieber etwas, als es zu vermieten.',
@@ -624,24 +644,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Vorteil', 'Was das in der Praxis bedeutet', 'Einschränkung / Hinweis'],
         rows: [
           {
-            'Vorteil': 'Kostenlose Basis-App',
-            'Was das in der Praxis bedeutet': 'Text-Chat mit der vollständigen 28-Modell-Bibliothek kostet nichts und benötigt kein Konto.',
-            'Einschränkung / Hinweis': 'Spracheingabe erfordert den kostenpflichtigen Pro-Kauf; sie ist nicht kostenlos enthalten.',
+            'Vorteil': 'Gratisstufe',
+            'Was das in der Praxis bedeutet': 'Offline-Chat ohne Kosten und ohne Konto ausprobieren.',
+            'Einschränkung / Hinweis': '3 Personas, 3 Tools, 2 geladene Modelle und 15 Nachrichten täglich.',
           },
           {
-            'Vorteil': 'Einmaliger, kostenpflichtiger Pro-Kauf',
-            'Was das in der Praxis bedeutet': 'Kein Abonnement für die Sprachfunktion zu verfolgen oder zu kündigen — einmal zahlen.',
-            'Einschränkung / Hinweis': 'Er schaltet laut Entwickler nur Spracheingabe frei; keine zusätzlichen Modelle oder Funktionen darüber hinaus.',
+            'Vorteil': 'Pro als Einmalkauf',
+            'Was das in der Praxis bedeutet': 'Einmal 9,99 € zahlen; kein Abo zu kündigen.',
+            'Einschränkung / Hinweis': 'Nötig für unbegrenzte Nutzung, Spracheingabe und Daily Brief.',
           },
           {
-            'Vorteil': '28-Modell-Bibliothek über wichtige Open-Weight-Familien',
-            'Was das in der Praxis bedeutet': 'Auswahl zwischen Qwen, Gemma, Llama, Mistral, Phi und DeepSeek, ohne selbst nach Modelldateien zu suchen.',
-            'Einschränkung / Hinweis': 'Die Bibliothek wird vom Entwickler kuratiert, und diese Rezension hat die Leistung nicht unabhängig über alle 28 Modelle auf konkreter iPhone-Hardware benchmarkt.',
+            'Vorteil': 'Breite Modellbibliothek',
+            'Was das in der Praxis bedeutet': '39 Modelle, ohne selbst Dateien suchen zu müssen.',
+            'Einschränkung / Hinweis': 'Der Entwickler wählt aus; PromptQuorum hat Tempo und Qualität nicht getestet.',
           },
           {
             'Vorteil': 'Kein Konto, vollständig offline nach dem Download',
             'Was das in der Praxis bedeutet': 'Der Chat funktioniert im Flugmodus, ohne dass eine Anmeldung nötig ist.',
-            'Einschränkung / Hinweis': 'Da die App quellcodegeschlossen ist, beruhen Offline- und Nicht-Datensammlungs-Angaben auf den eigenen Aussagen des Entwicklers, nicht auf einer unabhängigen Code-Prüfung.',
+            'Einschränkung / Hinweis': 'Datenschutzangaben stützen sich auf Entwickler und Datenschutzerklärung, nicht auf eine Code-Prüfung.',
           },
           {
             'Vorteil': 'llama.cpp mit Metal-Beschleunigung',
@@ -658,10 +678,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': 'Pocket AI - No Internet',
-            'Plattformen': 'Nur iPhone',
-            'Preis': 'Kostenlos; einmaliger, kostenpflichtiger Pro-Kauf für Spracheingabe',
-            'Modellflexibilität': 'Laut Entwickler 28-Modell-Bibliothek (Qwen, Gemma, Llama, Mistral, Phi, DeepSeek)',
-            'Hauptunterschied': 'Kostenlose Basis-App; quellcodegeschlossen; kürzeste Erfolgsbilanz der hier verglichenen Apps',
+            'Plattformen': 'iPhone, iPad, Vision; Mac ungeprüft',
+            'Preis': 'Gratis mit Tageslimits; Pro einmalig 9,99 €',
+            'Modellflexibilität': '39 Modelle laut App Store',
+            'Hauptunterschied': 'Tageslimits in der Gratisstufe; Open-Source-Status unklar; seit März 2026 im App Store',
           },
           {
             'App': '[Private LLM](/de/power-local-llm/private-llm-review)',
@@ -672,10 +692,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[PocketPal AI](/de/power-local-llm/pocketpal-ai-review)',
-            'Plattformen': 'iPhone/iPad, mit teilweiser Android-Unterstützung',
+            'Plattformen': 'iPhone, iPad und Android',
             'Preis': 'Kostenlos, Open Source',
             'Modellflexibilität': 'Jede GGUF-Datei, die der Nutzer z. B. von Hugging Face bezieht',
-            'Hauptunterschied': 'Kostenlos und Open Source, anders als Pocket AIs quellcodegeschlossene App; erfordert mehr manuelle Modellverwaltung',
+            'Hauptunterschied': 'Kostenlos und Open Source, der Code ist einsehbar; erfordert mehr manuelle Modellverwaltung',
           },
           {
             'App': '[Locally AI](/de/power-local-llm/locally-ai-review)',
@@ -691,17 +711,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Wer Pocket AI nutzen sollte',
         items: [
-          '**iPhone-Besitzer, die eine kostenlose, kontofreie Offline-KI-Chat-App möchten.** Die Basis-App kostet nichts und erfordert keine Anmeldung, um mit jedem Modell der Bibliothek zu chatten.',
-          '**Leser, die gezielt ein Abonnement vermeiden möchten.** Sowohl die kostenlose Stufe als auch der Pro-Kauf sind Einmalkäufe — in beiden Fällen keine wiederkehrenden Kosten.',
-          '**Nutzer, die Spracheingabe auf dem Gerät ohne Abonnement möchten.** Der Pro-Kauf ist ein einmaliger Kauf für Whisper-basiertes Diktat, das laut Entwickler lokal läuft.',
-          '**Leser, die bereits mehrere lokale iPhone-KI-Apps vergleichen.** Mit einer 28-Modell-Bibliothek über wichtige Open-Weight-Familien ist Pocket AI ein vernünftiger kostenloser Vergleichspunkt neben kostenpflichtigen Apps wie Private LLM.',
+          '**iPhone-Besitzer, die Offline-KI-Chat ohne Konto ausprobieren möchten.** Die Gratisstufe reicht für leichte Nutzung bis 15 Nachrichten pro Tag.',
+          '**Leser, die ein Abo vermeiden möchten.** Pro ist ein Einmalkauf ohne wiederkehrende Kosten.',
+          '**Nutzer, die Spracheingabe auf dem Gerät möchten.** Pro bringt Whisper-Diktat, das laut Entwickler lokal läuft.',
+          '**Leser, die lokale iPhone-KI-Apps vergleichen.** Pocket AI ist ein kostenloser Einstieg neben einer Bezahl-App wie Private LLM.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Wer Pocket AI nicht nutzen sollte',
         items: [
-          '**Android-, Windows-, Mac- oder Linux-Nutzer.** Pocket AI ist eine reine iPhone-App; es gibt keinen Eintrag bei Google Play, im Microsoft Store, im Mac App Store oder in einem Linux-Paketrepository.',
+          '**Android-, Windows- oder Linux-Nutzer.** Pocket AI ist eine Apple-App; PromptQuorum hat keinen Google-Play-Eintrag dieses Entwicklers gefunden.',
           '**Besitzer eines iPhone 11 oder älter.** Die App benötigt laut Entwickler ein iPhone 12 oder neuer, weil Inferenz speicherlimitiert ist.',
           '**Leser, die vor dem Vertrauen in eine App eine etablierte Erfolgsbilanz benötigen.** Pocket AI ist neuer im App Store als Alternativen wie Private LLM — Leser, die viel Wert auf Bewertungsmenge und Erfolgsbilanz legen, sollten das berücksichtigen.',
           '**Leser, die den Quellcode der App selbst prüfen möchten.** Pocket AI ist laut Entwickler quellcodegeschlossen. Eine Open-Source-Alternative wie [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) ermöglicht unabhängige Code-Prüfung.',
@@ -714,39 +734,55 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ist Pocket AI - No Internet kostenlos?',
-            a: 'Ja. Die App ist kostenlos zum Herunterladen und für Text-Chat mit jedem Modell der Bibliothek nutzbar. Was der optionale Pro-Kauf kostet, steht im Abschnitt „Preise“ oben.',
+            a: 'Teilweise. Der Download ist kostenlos und ohne Konto, die Gratisstufe erlaubt aber 15 Nachrichten pro Tag, zwei geladene Modelle, drei Personas und drei Tools.',
           },
           {
-            q: 'Wer entwickelt Pocket AI - No Internet?',
-            a: 'Pocket AI wird von Faisal entwickelt.',
-          },
-          {
-            q: 'Welche Modelle unterstützt Pocket AI?',
-            a: 'Laut Entwickler umfasst die Modellbibliothek der App 28 Open-Weight-Modelle aus den Familien Qwen, Gemma, Llama, Mistral, Phi und DeepSeek, ausgeführt über [llama.cpp](https://github.com/ggml-org/llama.cpp) mit Metal-Beschleunigung.',
-          },
-          {
-            q: 'Funktioniert Pocket AI ohne Internetverbindung?',
-            a: 'Ja, sobald ein Modell heruntergeladen ist. Die App benötigt eine Internetverbindung nur zum Herunterladen eines Modells oder eines App-Updates; der Chat läuft danach vollständig offline, auch im Flugmodus.',
-          },
-          {
-            q: 'Welches iPhone brauche ich für Pocket AI?',
-            a: 'Laut Entwickler ein iPhone 12 oder neuer. Der Entwickler gibt an, dass diese Anforderung besteht, weil Modell-Inferenz speicherlimitiert ist — ältere iPhones haben nicht genug Unified Memory, um die Modelle der Bibliothek akzeptabel auszuführen.',
-          },
-          {
-            q: 'Ist Pocket AI - No Internet Open Source?',
-            a: 'Nein. Der Entwickler gibt klar an, dass die App quellcodegeschlossen ist.',
+            q: 'Was kostet Pocket AI Pro?',
+            a: 'Einmalig 9,99 € im deutschen App Store (9,99 US$ in den USA), ohne Abo. Preisstand Dezember 2026.',
           },
           {
             q: 'Was ist im Pro-Kauf enthalten?',
-            a: 'Der einmalige Pro-Kauf (siehe „Preise“ oben) schaltet On-Device-Whisper-Spracheingabe für Diktate frei. Laut eigener Beschreibung des Entwicklers fügt er keine weiteren Modelle oder Funktionen über die Spracheingabe hinaus hinzu.',
+            a: 'Unbegrenzte Nachrichten pro Tag, alle 39 Modelle, alle Personas und Tools, Spracheingabe auf dem Gerät, Daily Brief und der vollständige Anweisungs-Marktplatz.',
           },
           {
-            q: 'Sammelt Pocket AI persönliche Daten oder erfordert es ein Konto?',
-            a: 'Für Text-Chat ist kein Konto oder Login erforderlich. Da die App quellcodegeschlossen ist, stützt sich diese Rezension auf die eigenen Aussagen des Entwicklers und den öffentlichen App-Store-Eintrag, nicht auf eine unabhängige Code-Prüfung.',
+            q: 'Funktioniert Pocket AI ohne WLAN?',
+            a: 'Ja, sobald ein Modell geladen ist. Dann läuft der Chat auch im Flugmodus. Eine Verbindung brauchen Sie für Modell- und Sprachpaket-Downloads und den Pro-Kauf.',
+          },
+          {
+            q: 'Wo speichert Pocket AI meine Daten?',
+            a: 'Laut Entwickler bleiben Chats, Prompts, Audio und Daily-Brief-Daten im privaten App-Speicher auf Ihrem Gerät. Inhaltsfreie Analysen und Absturzberichte werden standardmäßig gesendet und lassen sich abschalten.',
+          },
+          {
+            q: 'Wer steckt hinter Pocket AI?',
+            a: 'Der App Store nennt Faisal Ali Siddiqui als Entwickler und Anbieter.',
+          },
+          {
+            q: 'Welche Modelle unterstützt Pocket AI?',
+            a: 'Der App Store nennt 39, darunter Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi und DeepSeek-Destillate, ausgeführt über [llama.cpp](https://github.com/ggml-org/llama.cpp).',
+          },
+          {
+            q: 'Auf welchen Geräten läuft Pocket AI?',
+            a: 'Der Entwickler nennt iPhone 12 oder neuer. Der Store verlangt iOS oder iPadOS 17.0 und deckt auch Apple Vision und Macs ab M1 ab (nicht für macOS überprüft).',
+          },
+          {
+            q: 'Ist Pocket AI - No Internet Open Source?',
+            a: 'Unklar. Der Entwickler nannte die App PromptQuorum gegenüber quellcodegeschlossen, die Lizenz- und Nutzungsseiten auf mypocketai.app nennen sie Open Source. Einen Repository-Link zur App haben wir nicht gefunden.',
+          },
+          {
+            q: 'Gibt es Pocket AI auf Deutsch?',
+            a: 'Als App-Sprachen nennt der App Store Englisch und Französisch. Ob ein Modell gut auf Deutsch antwortet, hängt vom Modell ab; PromptQuorum hat das nicht getestet.',
+          },
+          {
+            q: 'Welche Erfahrungen und Bewertungen gibt es zu Pocket AI?',
+            a: 'Bisher nur wenige: Zur Version 3.3.6 zeigt der US-Store 2,8 von 5 aus fünf Bewertungen, der deutsche 5,0 aus einer. PromptQuorum hat die App nicht getestet.',
+          },
+          {
+            q: 'Ist das der Pocket-AI-Sprachrekorder?',
+            a: 'Nein. Der Pocket-Rekorder von [heypocket.com](https://heypocket.com/) ist ein eigenes Hardware-Produkt mit Cloud-Verarbeitung. Auch andere Apps heißen Pocket AI; prüfen Sie vor dem Laden den Entwicklernamen.',
           },
           {
             q: 'Wie schneidet Pocket AI im Vergleich zu Private LLM oder PocketPal AI ab?',
-            a: 'Pocket AI ist kostenlos mit optionalem, einmaligem, kostenpflichtigem Sprach-Unlock (siehe „Preise“ oben), quellcodegeschlossen und neuer im App Store. [Private LLM](/de/power-local-llm/private-llm-review) ist von Anfang an ein 4,99-$-Einmalkauf mit größerer, etablierterer Bibliothek von 140+ Modellen. [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) ist kostenlos und Open Source, erfordert aber das manuelle Beschaffen von GGUF-Modelldateien. Wählen Sie danach, ob Ihnen Kosten, Größe und Reife der Modellbibliothek oder Quellcode-Transparenz am wichtigsten sind.',
+            a: 'Pocket AI ist gratis mit Tageslimits und Pro-Einmalkauf. [Private LLM](/de/power-local-llm/private-llm-review) ist ein Einmalkauf für 4,99 US$ mit über 140 Modellen. [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) ist kostenlos, Open Source und läuft auch auf Android.',
           },
         ],
       },
@@ -755,8 +791,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fazit',
         content: [
           'Pocket AI - No Internet hält ein einfaches Versprechen: eine kostenlose iPhone-App, die Open-Weight-Modelle vollständig auf dem Gerät über llama.cpp ausführt, ohne Konto und ohne Serverkommunikation, vertrieben über den Apple App Store statt als Sideload oder Beta-Build.',
-          'Die 28-Modell-Bibliothek über die Familien Qwen, Gemma, Llama, Mistral, Phi und DeepSeek ist für eine kostenlose App ein vernünftiger Ausgangspunkt, und die eigene Begründung des Entwicklers für das iPhone-12-Minimum — speicherlimitierte Inferenz — ist eine plausible, konkrete Erklärung statt einer vagen Hardware-Anforderung.',
-          'Was diese Rezension eher vorsichtig als begeistert hält, sind das junge Alter der App und der geschlossene Quellcode: Datenschutz- und Offline-Angaben beruhen auf dem Wort des Entwicklers statt auf unabhängiger Code-Prüfung, und die App hat eine kürzere Erfolgsbilanz als etabliertere Alternativen.',
+          'Die Bibliothek mit 39 offenen Modellen und der Offline-Chat nach dem Download sprechen für einen Versuch. Die Gratisstufe ist auf 15 Nachrichten pro Tag begrenzt; wer regelmäßig chattet, sollte den Pro-Einmalpreis einplanen.',
+          'Zwei Punkte mahnen zur Vorsicht: Die Datenschutzangaben stützen sich auf Entwickler und Datenschutzerklärung statt auf eine Code-Prüfung, und die Aussagen zu Open Source widersprechen sich. Zudem ist die App erst seit März 2026 im App Store und hat wenige Bewertungen.',
           'Leser, die eine kostenlose Chat-App ohne Abonnement mit plausibler Datenschutz-Story auf dem Gerät möchten, sollten sie ausprobieren; Leser, denen eine etablierte App-Store-Erfolgsbilanz und unabhängig prüfbarer Quellcode wichtiger sind, sollten stattdessen mit [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) beginnen oder für [Private LLM](/de/power-local-llm/private-llm-review) budgetieren.',
         ],
       },
@@ -764,9 +800,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Pocket AI - No Internet im App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) — Preis und Plattformkompatibilität.',
-          '[Offizielle Pocket-AI-Website](https://mypocketai.app/) — Produktübersicht.',
-          'Direkte Korrespondenz mit Faisal, dem Entwickler, PromptQuorum vor dem 8. September 2026 mitgeteilt — App-Beschreibung, Anzahl der Modellbibliothek, Preismodell, Begründung der Hardware-Anforderung und Open-Source-Status.',
+          '[Pocket AI - No Internet im App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702): Preis, Grenzen, Modelle, Version und Anforderungen.',
+          '[Offizielle Pocket-AI-Website](https://mypocketai.app/): Funktionen, Modellgrößen und Gerätehinweise.',
+          '[Datenschutzerklärung von Pocket AI](https://mypocketai.app/privacy): Datenverarbeitung und Analysen.',
+          '[Lizenzseite von Pocket AI](https://mypocketai.app/licenses): Komponenten und Lizenzangaben.',
+          'Direkte Korrespondenz mit Faisal, dem Entwickler, PromptQuorum vor dem 8. September 2026 mitgeteilt: Entwickler-Statement und Angabe zum geschlossenen Quellcode.',
         ],
       },
       relatedReading: {
@@ -785,7 +823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -795,9 +833,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Contrairement à de nombreuses applications d\'IA locale pour iPhone qui ne sont proposées qu\'en sideload, en bêta TestFlight ou en projet GitHub à compiler soi-même, Pocket AI est distribuée directement via l\'[App Store d\'Apple](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702). Cet avis couvre ce que fait l\'application, son coût et la configuration matérielle qu\'elle nécessite.',
     metaDescription:
-      'Avis Pocket AI - No Internet 2026 : application iPhone gratuite pour chat IA hors ligne sur l\'appareil via llama.cpp, déblocage Pro payant unique pour la saisie vocale Whisper, sans abonnement. Prix, configuration requise et distribution via l\'App Store.',
+      'Pocket AI avis et présentation : chat IA hors ligne sur iPhone, gratuit avec 15 messages par jour, Pro en achat unique, 39 modèles, confidentialité.',
     twitterDescription:
-      'Avis Pocket AI - No Internet 2026 : une application iPhone gratuite qui exécute des modèles à poids ouverts sur l\'appareil via llama.cpp avec accélération Metal. Déblocage Pro à 4,99 $ (paiement unique) pour la saisie vocale Whisper sur l\'appareil. Aucun compte, aucun abonnement, fonctionne en mode avion.',
+      'Pocket AI - No Internet : chat IA hors ligne sur iPhone via llama.cpp avec Metal. Offre gratuite limitée par jour, Pro 9,99 € une fois, sans abonnement.',
     audience:
       'Utilisateurs d\'iPhone envisageant une application de chat IA locale, gratuite et hors ligne — couvre les prix, le déblocage Pro, les familles de modèles prises en charge, la configuration matérielle requise et la comparaison avec d\'autres avis d\'applications uniques sur ce site.',
     readTime: '8 min de lecture',
@@ -805,6 +843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: false,
     primaryTerm: 'Pocket AI review',
     targetKeywords: [
+      'pocket ai avis',
       'pocket ai review',
       'pocket ai no internet',
       'pocket ai iphone app',
@@ -817,33 +856,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Qwen', 'Gemma', 'Llama', 'Mistral', 'Phi', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone 12'],
     leadAnswerBlock:
-      '**Pocket AI - No Internet est une application iPhone gratuite qui exécute des modèles d\'IA à poids ouverts entièrement sur l\'appareil via [llama.cpp](https://github.com/ggml-org/llama.cpp) avec accélération Metal — sans compte, sans serveur, et utilisable entièrement hors ligne une fois un modèle téléchargé.** Développée par Faisal, sa bibliothèque compte, selon le développeur, 28 modèles répartis dans les familles Qwen, Gemma, Llama, Mistral, Phi et DeepSeek. L\'application est gratuite pour le chat textuel ; un déblocage Pro payant ajoute la saisie vocale Whisper sur l\'appareil. Elle nécessite un iPhone 12 ou plus récent, ce que le développeur attribue au fait que l\'inférence est limitée par la mémoire. Pour comparer, consultez aussi l\'[avis Private LLM](/fr/power-local-llm/private-llm-review) ou l\'[avis PocketPal AI](/fr/power-local-llm/pocketpal-ai-review).',
+      '**Pocket AI - No Internet est une application iPhone qui exécute des modèles d\'IA à poids ouverts sur l\'appareil via [llama.cpp](https://github.com/ggml-org/llama.cpp) avec l\'accélération Metal, sans compte ni serveur d\'IA dans le cloud.** L\'offre gratuite permet 15 messages par jour et deux modèles téléchargés ; Pro est un achat unique à 9,99 € sans abonnement. L\'App Store annonce 39 modèles, dont Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi et des distillations DeepSeek. Comparez avec l\'[avis sur Private LLM](/fr/power-local-llm/private-llm-review) ou l\'[avis sur PocketPal AI](/fr/power-local-llm/pocketpal-ai-review).',
     quickAnswerTop: {
       en: {
         question: 'Is Pocket AI - No Internet worth downloading?',
         answer:
-          'Yes, if you want a free, no-account iPhone app that runs open-weight AI models fully offline via llama.cpp, and you own an iPhone 12 or newer. The Pro unlock is optional and only adds on-device Whisper voice input — text chat is free (see Pricing below for the cost). Skip it if you need a larger, more mature curated model library or Android/desktop support; compare it against Private LLM or PocketPal AI first.',
+          'Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.',
         bullets: [
-          'Free to download and use for text chat; no account or sign-in required.',
-          'A paid, one-time Pro unlock adds on-device Whisper voice dictation (see Pricing below).',
-          'Runs open-weight models via llama.cpp with Metal acceleration: Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families, 28 models in the catalogue per the developer.',
-          'Works fully offline (airplane mode) once a model is downloaded.',
-          'Requires an iPhone 12 or newer; the app is closed-source, per the developer.',
+          'Free to download; no account or sign-in.',
+          'Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.',
+          'Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.',
+          'Chat works in airplane mode once a model is downloaded.',
+          'The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
       fr: {
         question: 'Pocket AI - No Internet vaut-elle le téléchargement ?',
         answer:
-          'Oui, si vous voulez une application iPhone gratuite, sans compte, qui exécute des modèles d\'IA à poids ouverts entièrement hors ligne via llama.cpp, et que vous possédez un iPhone 12 ou plus récent. Le déblocage Pro est facultatif et n\'ajoute que la saisie vocale Whisper sur l\'appareil — le chat textuel est gratuit (voir la section Tarifs ci-dessous). Passez votre chemin si vous avez besoin d\'une bibliothèque de modèles plus large et plus établie, ou d\'un support Android/bureau ; comparez d\'abord avec Private LLM ou PocketPal AI.',
+          'Oui, si vous voulez essayer un chat IA hors ligne sur iPhone sans compte. L\'offre gratuite est limitée à 15 messages par jour et deux modèles téléchargés. Pro coûte 9,99 € une fois et lève ces limites. Passez votre chemin s\'il vous faut Android ou un code source auditable ; PromptQuorum n\'a pas testé l\'application.',
         bullets: [
-          'Gratuite à télécharger et à utiliser pour le chat textuel ; aucun compte ni connexion requis.',
-          'Un déblocage Pro payant, à paiement unique, ajoute la dictée vocale Whisper sur l\'appareil (voir la section Tarifs ci-dessous).',
-          'Exécute des modèles à poids ouverts via llama.cpp avec accélération Metal : familles Qwen, Gemma, Llama, Mistral, Phi et DeepSeek, 28 modèles au catalogue selon le développeur.',
-          'Fonctionne entièrement hors ligne (mode avion) une fois un modèle téléchargé.',
-          'Nécessite un iPhone 12 ou plus récent ; l\'application est à code source fermé, selon le développeur.',
+          'Téléchargement gratuit ; aucun compte ni connexion.',
+          'Offre gratuite : 15 messages par jour, 2 modèles, 3 personas, 3 outils.',
+          'Pro : 9,99 € une fois pour messages et modèles illimités, saisie vocale et Daily Brief.',
+          'Le chat fonctionne en mode avion une fois un modèle téléchargé.',
+          'Le développeur indique iPhone 12 ou plus récent ; la fiche exige iOS 17.0.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -873,7 +912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Pocket AI - No Internet est une application iPhone gratuite développée par Faisal qui exécute des modèles d\'IA à poids ouverts (Qwen, Gemma, Llama, Mistral, Phi, DeepSeek) entièrement sur l\'appareil via llama.cpp avec accélération Metal, distribuée directement via l\'App Store d\'Apple, avec un déblocage Pro payant pour la saisie vocale Whisper sur l\'appareil.',
+            text: 'Pocket AI - No Internet est une application iPhone de Faisal Ali Siddiqui qui exécute des modèles à poids ouverts sur l\'appareil via llama.cpp avec Metal, avec une offre gratuite de 15 messages par jour et un déblocage Pro unique à 9,99 €.',
           },
           {
             type: 'plain-terms',
@@ -881,14 +920,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Prix : gratuite à [télécharger](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) et à utiliser pour le chat textuel ; un déblocage Pro payant ajoute la saisie vocale Whisper sur l\'appareil (voir Tarifs ci-dessous).',
-          'Développeur : Faisal.',
+          'Prix : [téléchargement](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) gratuit avec 15 messages par jour et 2 modèles ; Pro à 9,99 € une fois (décembre 2026).',
+          'Développeur : Faisal Ali Siddiqui, vendeur indiqué sur l\'App Store.',
           'Moteur : [llama.cpp](https://github.com/ggml-org/llama.cpp) avec accélération Metal, exécuté entièrement sur l\'appareil.',
-          'Catalogue de modèles : 28 modèles, selon le développeur, répartis dans les familles Qwen, Gemma, Llama, Mistral, Phi et DeepSeek.',
+          'Modèles : 39 modèles ouverts selon l\'App Store, dont Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi et des distillations DeepSeek.',
           'Hors ligne : fonctionne en mode avion une fois un modèle téléchargé ; aucun compte ni aller-retour serveur pour le chat.',
-          'Configuration requise : iPhone 12 ou plus récent — le développeur l\'attribue au fait que l\'inférence est limitée par la mémoire.',
-          'Statut open source : code source fermé, selon la propre déclaration du développeur.',
-          'Distribution : disponible directement via l\'[App Store d\'Apple](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) — recherchable, vérifiée par Apple et mise à jour automatiquement, contrairement à certaines applications d\'IA locale pour iPhone qui ne sont proposées qu\'en sideload, en bêta TestFlight ou en projet GitHub à compiler soi-même.',
+          'Configuration : le développeur indique iPhone 12 ou plus récent ; l\'App Store exige iOS 17.0 ou ultérieur.',
+          'Open source : statut incertain. Le développeur a indiqué à PromptQuorum un code fermé ; sa [page des licences](https://mypocketai.app/licenses) parle d\'open source.',
+          'Dernière version : 3.3.6 sur l\'[Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702), publiée le 10 décembre 2026.',
         ],
       },
       getItPocketAI: {
@@ -896,7 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Obtenir Pocket AI',
         content: [
           '**Pocket AI - No Internet est disponible directement sur l\'App Store d\'Apple** — aucun sideloading, aucune bêta TestFlight, et aucune compilation depuis les sources requise.',
-          'Cet avis est un complément au [répertoire des logiciels LLM locaux](/fr/directory) de PromptQuorum, qui recense les outils d\'IA locale toutes plateformes confondues ; Pocket AI n\'y a pas encore sa propre fiche.',
+          'Pocket AI figure aussi dans le [répertoire des logiciels LLM locaux](/fr/directory) de PromptQuorum, qui recense les outils d\'IA locale sur plusieurs plateformes.',
         ],
         columns: ['Plateforme', 'Obtenir'],
         rows: [
@@ -911,9 +950,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pocket-ai',
         title: 'Ce qu\'est Pocket AI',
         content: [
-          '**Pocket AI - No Internet est une application iPhone qui télécharge des modèles de langage à poids ouverts et les exécute directement sur l\'appareil, sans composant serveur.** Une fois un modèle téléchargé, l\'application n\'a pas besoin de connexion internet pour générer une réponse — l\'inférence s\'exécute localement via llama.cpp, accéléré par le framework graphique Metal d\'Apple.',
+          '**Pocket AI - No Internet est une application iPhone qui télécharge des modèles de langage à poids ouverts et les exécute directement sur l\'appareil, sans modèle cloud qui répond.** Une fois un modèle téléchargé, l\'application n\'a pas besoin de connexion internet pour générer une réponse — l\'inférence s\'exécute localement via llama.cpp, accéléré par le framework graphique Metal d\'Apple.',
           'Selon le développeur, la motivation était que les autres applications d\'IA locale pour iPhone demandaient généralement un compte, un abonnement ou un aller-retour serveur avant de permettre de discuter — Pocket AI est conçue pour n\'avoir besoin d\'aucun de ces éléments.',
-          'Cet avis s\'appuie sur la propre description du développeur concernant l\'architecture et le catalogue de modèles de l\'application, ainsi que sur la fiche App Store publique, plutôt que sur un audit de code indépendant — l\'application est à code source fermé (voir la section Confidentialité ci-dessous).',
+          'Cet avis s\'appuie sur la propre description du développeur concernant l\'architecture et le catalogue de modèles de l\'application, ainsi que sur la fiche App Store publique, plutôt que sur un audit de code indépendant — selon le développeur, l\'application est à code source fermé (voir la section Confidentialité ci-dessous).',
         ],
       },
       howToGetStarted: {
@@ -929,7 +968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Choisir un modèle dans le catalogue',
-            whyItMatters: 'Choisissez un modèle dans le catalogue intégré de 28 modèles répartis dans les familles Qwen, Gemma, Llama, Mistral, Phi et DeepSeek, selon le développeur.',
+            whyItMatters: 'Choisissez un modèle dans le catalogue de l\'application. L\'offre gratuite garde deux modèles téléchargés ; le développeur conseille des modèles légers sur iPhone 12 et 13.',
           },
           {
             title: 'Télécharger le modèle',
@@ -940,8 +979,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: 'Une fois le modèle téléchargé, activez le mode avion pour vérifier vous-même l\'affirmation de fonctionnement hors ligne. Le chat s\'exécute via llama.cpp avec accélération Metal, entièrement sur l\'appareil.',
           },
           {
-            title: 'Facultatif : débloquer le mode Pro pour la saisie vocale',
-            whyItMatters: 'Ignorez cette étape si le chat textuel vous suffit — la saisie vocale est la seule chose qu\'elle ajoute. Un achat intégré unique débloque la dictée Whisper sur l\'appareil pour les lecteurs qui la souhaitent (voir Tarifs ci-dessous).',
+            title: 'Facultatif : débloquer Pro',
+            whyItMatters: 'Inutile si 15 messages par jour et deux modèles suffisent. Un achat unique lève ces deux limites et ajoute la saisie vocale, Daily Brief et tous les personas et outils.',
           },
         ],
         note: 'Les tailles de téléchargement exactes et la liste actuelle des modèles peuvent changer entre les mises à jour de l\'App Store — vérifiez les détails actuels dans le catalogue de modèles de l\'application avant de vous engager dans un téléchargement volumineux avec un forfait de données limité.',
@@ -951,19 +990,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Tarifs : application gratuite, déblocage Pro unique',
         itemHeadings: true,
         content: [
-          '**Pocket AI - No Internet est gratuite à télécharger et à utiliser pour le chat textuel.** Un achat intégré unique de 4,99 $ débloque le palier Pro, qui ajoute la saisie vocale Whisper sur l\'appareil. Ni l\'application de base ni le déblocage Pro ne comportent d\'abonnement.',
+          '**Pocket AI - No Internet se télécharge gratuitement, avec des limites quotidiennes.** Pro est un achat unique à vie à 9,99 € (9,99 $ aux États-Unis), sans abonnement. Prix de décembre 2026, variable selon la boutique.',
         ],
         columns: ['Ce que vous payez', 'Ce que cela couvre', 'Ce qui n\'est pas inclus'],
         rows: [
           {
             'Ce que vous payez': 'Gratuit',
-            'Ce que cela couvre': 'Chat textuel complet avec n\'importe quel modèle du catalogue de 28 modèles, entièrement hors ligne après téléchargement',
-            'Ce qui n\'est pas inclus': 'La saisie vocale Whisper sur l\'appareil, qui nécessite le déblocage Pro',
+            'Ce que cela couvre': '15 messages par jour, 2 modèles téléchargés, 3 personas, 3 outils, chat hors ligne après téléchargement',
+            'Ce qui n\'est pas inclus': 'Saisie vocale, Daily Brief, place de marché complète et les 39 modèles',
           },
           {
-            'Ce que vous payez': '4,99 $ (paiement unique)',
-            'Ce que cela couvre': 'Saisie vocale Whisper sur l\'appareil ajoutée au palier gratuit — sans abonnement',
-            'Ce qui n\'est pas inclus': 'Tout coût récurrent — il s\'agit d\'un achat unique, pas d\'un abonnement',
+            'Ce que vous payez': '9,99 € (une fois)',
+            'Ce que cela couvre': 'Messages et modèles illimités, tous les personas et outils, saisie vocale, Daily Brief, place de marché',
+            'Ce qui n\'est pas inclus': 'Aucun coût récurrent : achat unique',
           },
         ],
         note: 'Les prix de l\'App Store peuvent changer sans préavis et varier selon la région. Vérifiez le prix actuel sur la [fiche App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) avant d\'acheter.',
@@ -972,37 +1011,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: 'Modèles pris en charge',
         content: [
-          '**Le catalogue de Pocket AI compte, selon le développeur, 28 modèles à poids ouverts répartis dans les familles Qwen, Gemma, Llama, Mistral, Phi et DeepSeek.** Ce chiffre provient directement du développeur et a été révisé à la hausse lors des échanges avec PromptQuorum, par rapport à une description initiale de « plus de 25 » modèles — le catalogue de l\'application semble en expansion active plutôt que figé.',
-          'Les modèles s\'exécutent via [llama.cpp](https://github.com/ggml-org/llama.cpp), un moteur d\'inférence open source, le framework graphique Metal d\'Apple assurant l\'accélération GPU sur l\'appareil. Le développeur n\'a pas publié de chiffres de benchmark vérifiés indépendamment pour des combinaisons modèle/appareil spécifiques au moment de cet avis ; les lecteurs ayant des besoins critiques en performance devraient tester un modèle précis sur leur propre iPhone avant de s\'y fier.',
+          '**L\'App Store annonce 39 modèles ouverts, dont Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi et des distillations DeepSeek.** Le site du développeur indique des téléchargements d\'environ 460 Mo à 2,7 Go en quantification Q4_K_M. Le nombre a augmenté : en septembre 2026, le développeur en annonçait 28 à PromptQuorum.',
+          'Les modèles tournent avec [llama.cpp](https://github.com/ggml-org/llama.cpp), un moteur d\'inférence open source, et le framework Metal d\'Apple pour l\'accélération GPU. Le site du développeur publie ses propres chiffres de vitesse ; PromptQuorum ne les a pas testés, essayez donc un modèle sur votre iPhone.',
         ],
       },
       requirements: {
         id: 'requirements',
         title: 'Configuration requise : pourquoi iPhone 12 ou plus récent',
         content: [
-          '**Pocket AI nécessite un iPhone 12 ou plus récent.** Selon le développeur, ce seuil existe parce que l\'inférence des modèles est limitée par la mémoire — exécuter un modèle de langage sur l\'appareil nécessite suffisamment de mémoire unifiée pour contenir les poids du modèle et le contexte de travail, et les iPhone plus anciens n\'en ont pas assez pour exécuter correctement les modèles du catalogue.',
-          'C\'est le raisonnement propre du développeur, pas un seuil vérifié indépendamment par des tests. Les lecteurs possédant un iPhone au niveau ou proche du minimum requis devraient s\'attendre à ce que les modèles les plus petits du catalogue soient le choix le plus réaliste plutôt que les plus grands.',
+          '**Le développeur indique iPhone 12 ou plus récent, et l\'App Store exige iOS 17.0 ou ultérieur.** Selon le développeur, ce seuil vient du fait que l\'inférence est limitée par la mémoire. La fiche couvre aussi iPadOS 17.0, Apple Vision et les Mac M1 ou ultérieurs (non vérifiée pour macOS). L\'interface est en anglais et en français, et l\'application n\'est pas référencée dans l\'App Store de Chine continentale.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Confidentialité et fonctionnement hors ligne',
         content: [
-          '**Pocket AI ne nécessite ni compte ni connexion.** Comme l\'application est conçue pour exécuter l\'inférence entièrement sur l\'appareil après le téléchargement d\'un modèle, il n\'y a aucune donnée de chat à envoyer à un serveur lors d\'une utilisation normale pour le chat textuel — c\'est l\'architecture elle-même, et pas seulement une politique déclarée, qui maintient une conversation sur le téléphone.',
-          'La saisie vocale du palier Pro s\'exécute également sur l\'appareil via Whisper, selon le développeur, ce qui signifie que l\'audio de dictée est traité localement plutôt qu\'envoyé à un serveur de transcription.',
+          '**Pocket AI ne demande aucun compte, et le développeur indique que les requêtes, réponses, discussions et enregistrements vocaux sont traités et conservés sur l\'appareil.** Selon la [politique de confidentialité](https://mypocketai.app/privacy), ils ne sont pas envoyés à un serveur d\'IA dans le cloud. Le réseau sert aux téléchargements, aux achats, aux statistiques, aux rapports de plantage et aux retours que vous envoyez.',
+          'La saisie vocale de Pro utilise Whisper sur l\'appareil, selon le développeur : la dictée est transcrite localement et non par un serveur.',
         ],
         items: [
-          '**Aucun compte requis.** L\'application peut être téléchargée et utilisée pour le chat textuel sans créer de profil ni se connecter.',
-          '**Hors ligne après téléchargement.** Une fois un modèle téléchargé, le mode avion ne bloque pas le chat.',
-          '**Saisie vocale sur l\'appareil.** La dictée basée sur Whisper du palier Pro s\'exécute localement, selon le développeur, plutôt que via une API de transcription cloud.',
-          '**Application à code source fermé.** Comme le code de l\'application n\'est pas publié, ses affirmations sur l\'architecture et le traitement des données reposent sur les propres déclarations du développeur et la fiche App Store publique, pas sur un audit de code indépendant.',
+          '**Aucun compte requis.** L\'application s\'utilise sans profil ni connexion.',
+          '**Hors ligne après téléchargement.** Une fois un modèle téléchargé, le chat fonctionne en mode avion.',
+          '**Statistiques activées par défaut.** Des événements sans contenu vont à PostHog et Google Analytics, les plantages à Firebase. Désactivable dans les réglages de confidentialité.',
+          '**Étiquette de confidentialité de l\'App Store.** Le développeur déclare achats, identifiants, données d\'usage et diagnostics comme données liées à vous.',
+          '**Code source.** Le développeur a indiqué à PromptQuorum un code fermé ; ces affirmations n\'ont donc pas été vérifiées par un audit du code.',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: 'Le mot du développeur',
         content: [
-          'PromptQuorum a demandé à Faisal, le développeur de Pocket AI, de décrire l\'application et le raisonnement derrière ses choix de prix et de plateforme. Ce qui suit est présenté comme les propres mots du développeur, réorganisé en paragraphes pour la lisibilité, et non comme une évaluation éditoriale indépendante de PromptQuorum :',
+          'PromptQuorum a demandé à Faisal, développeur de Pocket AI, de décrire son application. Le texte ci-dessous reprend ses propres mots, datant du début septembre 2026, légèrement remis en forme ; ce n\'est pas l\'avis de PromptQuorum. Certains chiffres ont changé : l\'App Store annonce désormais 39 modèles et Pro à 9,99 €, et l\'offre gratuite a des limites quotidiennes.',
           '« Pocket AI existe à cause d\'une petite frustration. Chaque bonne application de modèle local sur iPhone me demandait d\'abord quelque chose : un compte, un abonnement ou un aller-retour serveur. Je n\'en voulais aucun.',
           'L\'application exécute des modèles à poids ouverts directement sur l\'iPhone via llama.cpp avec accélération Metal. Qwen, Gemma, Llama, Mistral, Phi et DeepSeek sont tous dans le catalogue, 28 modèles aujourd\'hui. Il n\'y a ni compte ni serveur. Une fois un modèle téléchargé, l\'application fonctionne en mode avion : dans un avion, dans un tunnel, ou sur un téléphone qui ne s\'est jamais connecté à quoi que ce soit. La saisie vocale utilise Whisper, sur l\'appareil, donc la dictée ne quitte jamais non plus le téléphone.',
           'La tarification suit la même logique. L\'application est gratuite et le déblocage Pro coûte 4,99 $ une seule fois. Pas d\'abonnement. Je préfère vendre une chose que la louer.',
@@ -1018,24 +1057,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Avantage', 'Ce que cela signifie en usage réel', 'Limite / réserve'],
         rows: [
           {
-            'Avantage': 'Application de base gratuite',
-            'Ce que cela signifie en usage réel': 'Le chat textuel avec le catalogue complet de 28 modèles ne coûte rien et ne nécessite aucun compte.',
-            'Limite / réserve': 'La saisie vocale nécessite le déblocage Pro payant ; elle n\'est pas incluse gratuitement.',
+            'Avantage': 'Offre gratuite',
+            'Ce que cela signifie en usage réel': 'Essayer le chat hors ligne sans payer ni créer de compte.',
+            'Limite / réserve': '15 messages par jour, 2 modèles téléchargés, 3 personas et 3 outils.',
           },
           {
-            'Avantage': 'Déblocage Pro unique payant',
-            'Ce que cela signifie en usage réel': 'Aucun abonnement à suivre ou annuler pour la fonction vocale — paiement unique.',
-            'Limite / réserve': 'Il n\'ajoute que la saisie vocale ; il ne débloque pas de modèles ou fonctionnalités supplémentaires au-delà, selon la propre description du développeur.',
+            'Avantage': 'Pro en achat unique',
+            'Ce que cela signifie en usage réel': 'Payer 9,99 € une fois ; aucun abonnement à résilier.',
+            'Limite / réserve': 'Nécessaire pour l\'usage illimité, la voix et Daily Brief.',
           },
           {
-            'Avantage': 'Catalogue de 28 modèles couvrant les grandes familles à poids ouverts',
-            'Ce que cela signifie en usage réel': 'Choix entre Qwen, Gemma, Llama, Mistral, Phi et DeepSeek sans avoir à chercher soi-même des fichiers de modèle.',
-            'Limite / réserve': 'Le catalogue est sélectionné par le développeur, et cet avis n\'a pas testé indépendamment les performances des 28 modèles sur du matériel iPhone spécifique.',
+            'Avantage': 'Catalogue de modèles large',
+            'Ce que cela signifie en usage réel': '39 modèles sans chercher les fichiers soi-même.',
+            'Limite / réserve': 'Liste choisie par le développeur ; vitesse et qualité non testées par PromptQuorum.',
           },
           {
             'Avantage': 'Aucun compte, entièrement hors ligne après téléchargement',
             'Ce que cela signifie en usage réel': 'Le chat fonctionne en mode avion sans rien à créer comme compte.',
-            'Limite / réserve': 'L\'application étant à code source fermé, les affirmations sur le fonctionnement hors ligne et l\'absence de collecte de données reposent sur les propres déclarations du développeur plutôt que sur un audit de code indépendant.',
+            'Limite / réserve': 'La confidentialité repose sur le développeur et sa politique, pas sur un audit du code.',
           },
           {
             'Avantage': 'llama.cpp avec accélération Metal',
@@ -1052,10 +1091,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Application': 'Pocket AI - No Internet',
-            'Plateformes': 'iPhone uniquement',
-            'Prix': 'Gratuit ; déblocage Pro payant unique pour la saisie vocale',
-            'Flexibilité des modèles': 'Catalogue de 28 modèles (Qwen, Gemma, Llama, Mistral, Phi, DeepSeek), selon le développeur',
-            'Différence clé': 'Application de base gratuite ; code source fermé ; historique le plus court des applications comparées ici',
+            'Plateformes': 'iPhone, iPad, Vision ; Mac non vérifié',
+            'Prix': 'Gratuit avec limites ; Pro 9,99 € une fois',
+            'Flexibilité des modèles': '39 modèles selon l\'App Store',
+            'Différence clé': 'Limites en gratuit ; statut open source incertain ; sur l\'App Store depuis mars 2026',
           },
           {
             'Application': '[Private LLM](/fr/power-local-llm/private-llm-review)',
@@ -1066,10 +1105,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Application': '[PocketPal AI](/fr/power-local-llm/pocketpal-ai-review)',
-            'Plateformes': 'iPhone/iPad, avec un certain support Android',
+            'Plateformes': 'iPhone, iPad et Android',
             'Prix': 'Gratuit, open source',
             'Flexibilité des modèles': 'N\'importe quel fichier GGUF que l\'utilisateur récupère sur Hugging Face ou ailleurs',
-            'Différence clé': 'Gratuite et open source, contrairement à l\'application à code source fermé de Pocket AI ; nécessite plus de gestion manuelle des modèles',
+            'Différence clé': 'Gratuite et open source, son code est consultable ; nécessite plus de gestion manuelle des modèles',
           },
           {
             'Application': '[Locally AI](/fr/power-local-llm/locally-ai-review)',
@@ -1085,17 +1124,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Qui devrait utiliser Pocket AI',
         items: [
-          '**Les propriétaires d\'iPhone qui veulent une application de chat IA hors ligne gratuite, sans compte.** L\'application de base ne coûte rien et ne nécessite aucune inscription pour commencer à discuter avec n\'importe quel modèle du catalogue.',
-          '**Les lecteurs qui veulent spécifiquement éviter un abonnement.** Le palier gratuit comme le déblocage Pro sont des paiements uniques — aucun coût récurrent dans un cas comme dans l\'autre.',
-          '**Les utilisateurs qui veulent une saisie vocale sur l\'appareil sans abonnement.** Le déblocage Pro est un achat unique pour une dictée basée sur Whisper que le développeur déclare s\'exécuter localement.',
-          '**Les lecteurs comparant déjà plusieurs applications d\'IA locale pour iPhone.** Avec un catalogue de 28 modèles couvrant les principales familles à poids ouverts, Pocket AI est un point de comparaison gratuit raisonnable face à des applications payantes comme Private LLM.',
+          '**Les propriétaires d\'iPhone qui veulent essayer un chat IA hors ligne sans compte.** L\'offre gratuite couvre un usage léger jusqu\'à 15 messages par jour.',
+          '**Les lecteurs qui veulent éviter un abonnement.** Pro est un achat unique sans frais récurrents.',
+          '**Les utilisateurs qui veulent la saisie vocale sur l\'appareil.** Pro ajoute une dictée Whisper que le développeur dit locale.',
+          '**Les lecteurs qui comparent les applications d\'IA locale pour iPhone.** Pocket AI est un point de départ gratuit face à une application payante comme Private LLM.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Qui ne devrait pas utiliser Pocket AI',
         items: [
-          '**Les utilisateurs d\'Android, Windows, Mac ou Linux.** Pocket AI est une application exclusivement iPhone ; elle n\'est répertoriée ni sur Google Play, ni sur le Microsoft Store, ni sur le Mac App Store, ni dans aucun dépôt de paquets Linux.',
+          '**Les utilisateurs d\'Android, Windows ou Linux.** Pocket AI est une application Apple ; PromptQuorum n\'a trouvé aucune fiche Google Play de ce développeur.',
           '**Les propriétaires d\'un iPhone 11 ou plus ancien.** L\'application nécessite un iPhone 12 ou plus récent, selon le développeur, parce que l\'inférence est limitée par la mémoire.',
           '**Les lecteurs qui ont besoin d\'un historique établi avant de faire confiance à une application.** Pocket AI est plus récente sur l\'App Store que des alternatives comme Private LLM — les lecteurs qui accordent beaucoup de poids au volume d\'avis et à l\'historique devraient en tenir compte.',
           '**Les lecteurs qui veulent auditer eux-mêmes le code source de l\'application.** Pocket AI est à code source fermé, selon le développeur. Une alternative open source comme [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) permet un examen de code indépendant.',
@@ -1107,40 +1146,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Questions fréquemment posées',
         faqs: [
           {
-            q: 'Pocket AI - No Internet est-elle gratuite ?',
-            a: 'Oui. L\'application est gratuite à télécharger et à utiliser pour le chat textuel avec n\'importe quel modèle de son catalogue. Voir la section Tarifs ci-dessus pour le coût du déblocage Pro optionnel.',
+            q: 'Pocket AI - No Internet est-il gratuit ?',
+            a: 'En partie. Le téléchargement est gratuit et sans compte, mais l\'offre gratuite permet 15 messages par jour, deux modèles, trois personas et trois outils.',
           },
           {
-            q: 'Qui développe Pocket AI - No Internet ?',
-            a: 'Pocket AI est développée par Faisal.',
-          },
-          {
-            q: 'Quels modèles Pocket AI prend-elle en charge ?',
-            a: 'Selon le développeur, le catalogue de l\'application compte 28 modèles à poids ouverts répartis dans les familles Qwen, Gemma, Llama, Mistral, Phi et DeepSeek, exécutés via [llama.cpp](https://github.com/ggml-org/llama.cpp) avec accélération Metal.',
-          },
-          {
-            q: 'Pocket AI fonctionne-t-elle sans connexion internet ?',
-            a: 'Oui, une fois un modèle téléchargé. L\'application n\'a besoin d\'une connexion internet que pour télécharger un modèle ou une mise à jour ; le chat s\'exécute ensuite entièrement hors ligne, y compris en mode avion.',
-          },
-          {
-            q: 'Quel iPhone me faut-il pour utiliser Pocket AI ?',
-            a: 'Un iPhone 12 ou plus récent, selon le développeur. Le développeur déclare que cette exigence existe parce que l\'inférence des modèles est limitée par la mémoire — les iPhone plus anciens n\'ont pas assez de mémoire unifiée pour exécuter correctement les modèles du catalogue.',
-          },
-          {
-            q: 'Pocket AI - No Internet est-elle open source ?',
-            a: 'Non. Le développeur déclare clairement que l\'application est à code source fermé.',
+            q: 'Quel est le prix de Pocket AI Pro ?',
+            a: '9,99 € une seule fois dans l\'App Store français (9,99 $ aux États-Unis), sans abonnement. Prix de décembre 2026.',
           },
           {
             q: 'Que comprend le déblocage Pro ?',
-            a: 'Le déblocage Pro unique (voir Tarifs ci-dessus) ajoute la saisie vocale Whisper sur l\'appareil pour la dictée. Il n\'ajoute pas de modèles ou de fonctionnalités supplémentaires au-delà de la saisie vocale, selon la propre description du développeur.',
+            a: 'Messages quotidiens illimités, les 39 modèles, tous les personas et outils, la saisie vocale sur l\'appareil, Daily Brief et la place de marché complète d\'instructions.',
           },
           {
-            q: 'Pocket AI collecte-t-elle des données personnelles ou nécessite-t-elle un compte ?',
-            a: 'Aucun compte ni connexion n\'est requis pour utiliser l\'application en chat textuel. L\'application étant à code source fermé, cet avis s\'appuie sur les propres déclarations du développeur et la fiche App Store publique, pas sur un audit de code indépendant.',
+            q: 'Pocket AI fonctionne-t-il sans Wi-Fi ?',
+            a: 'Oui, une fois un modèle téléchargé. Le chat marche alors en mode avion. Une connexion reste nécessaire pour télécharger des modèles ou des voix et pour acheter Pro.',
           },
           {
-            q: 'Comment Pocket AI se compare-t-elle à Private LLM ou PocketPal AI ?',
-            a: 'Pocket AI est gratuite avec un déblocage vocal payant optionnel à paiement unique (voir Tarifs ci-dessus), à code source fermé, et plus récente sur l\'App Store. [Private LLM](/fr/power-local-llm/private-llm-review) est un achat unique de 4,99 $ dès son lancement, avec une bibliothèque plus large et plus établie de 140+ modèles. [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) est gratuite et open source mais nécessite de récupérer manuellement des fichiers de modèle GGUF. Choisissez selon que vous privilégiez le coût, la taille et la maturité de la bibliothèque de modèles, ou la transparence du code source.',
+            q: 'Où Pocket AI stocke-t-il les données ?',
+            a: 'Selon le développeur, discussions, requêtes, audio et données Daily Brief restent dans le stockage privé de l\'application. Des statistiques sans contenu et les plantages sont envoyés par défaut et peuvent être désactivés.',
+          },
+          {
+            q: 'Qui est derrière Pocket AI ?',
+            a: 'L\'App Store désigne Faisal Ali Siddiqui comme développeur et vendeur.',
+          },
+          {
+            q: 'Quels modèles Pocket AI prend-il en charge ?',
+            a: 'L\'App Store en annonce 39, dont Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi et des distillations DeepSeek, exécutés par [llama.cpp](https://github.com/ggml-org/llama.cpp).',
+          },
+          {
+            q: 'Sur quels appareils fonctionne Pocket AI ?',
+            a: 'Le développeur indique iPhone 12 ou plus récent. La fiche exige iOS ou iPadOS 17.0 et couvre aussi Apple Vision et les Mac M1 ou ultérieurs (non vérifiés pour macOS).',
+          },
+          {
+            q: 'Pocket AI - No Internet est-il open source ?',
+            a: 'Ce n\'est pas clair. Le développeur a indiqué à PromptQuorum un code fermé, alors que les pages de licences et de conditions de mypocketai.app parlent d\'open source. Nous n\'avons trouvé aucun lien vers un dépôt.',
+          },
+          {
+            q: 'Pocket AI existe-t-il en français ?',
+            a: 'Oui : l\'App Store indique l\'anglais et le français comme langues de l\'application. La qualité des réponses en français dépend du modèle ; PromptQuorum ne l\'a pas testée.',
+          },
+          {
+            q: 'Quels avis sur Pocket AI ?',
+            a: 'Ils sont rares : pour la version 3.3.6, la boutique américaine affiche 2,8 sur 5 avec cinq notes, et la boutique allemande 5,0 avec une seule. PromptQuorum n\'a pas testé l\'application.',
+          },
+          {
+            q: 'Est-ce l\'enregistreur vocal Pocket AI ?',
+            a: 'Non. L\'enregistreur Pocket de [heypocket.com](https://heypocket.com/) est un produit matériel distinct avec traitement dans le cloud. D\'autres applications s\'appellent aussi Pocket AI : vérifiez le nom du développeur avant de télécharger.',
+          },
+          {
+            q: 'Comment Pocket AI se compare-t-il à Private LLM ou PocketPal AI ?',
+            a: 'Pocket AI est gratuit avec des limites et un déblocage Pro unique. [Private LLM](/fr/power-local-llm/private-llm-review) est un achat unique à 4,99 $ avec plus de 140 modèles. [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) est gratuit, open source et disponible aussi sur Android.',
           },
         ],
       },
@@ -1149,8 +1204,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict',
         content: [
           'Pocket AI - No Internet tient une promesse simple : une application iPhone gratuite qui exécute des modèles à poids ouverts entièrement sur l\'appareil via llama.cpp, sans compte ni aller-retour serveur, distribuée via l\'App Store d\'Apple plutôt qu\'en sideload ou en version bêta.',
-          'Le catalogue de 28 modèles couvrant les familles Qwen, Gemma, Llama, Mistral, Phi et DeepSeek est un point de départ raisonnable pour une application gratuite, et le raisonnement propre du développeur pour le minimum iPhone 12 — l\'inférence limitée par la mémoire — est une explication plausible et précise plutôt qu\'une exigence matérielle vague.',
-          'Ce qui rend cet avis prudent plutôt qu\'enthousiaste, ce sont la jeunesse de l\'application et son code source fermé : les affirmations sur la confidentialité et le hors-ligne reposent sur la parole du développeur plutôt que sur un examen de code indépendant, et l\'application a un historique plus court que des alternatives plus établies.',
+          'Le catalogue de 39 modèles ouverts et le chat hors ligne après téléchargement justifient un essai. L\'offre gratuite est limitée à 15 messages par jour : un usage régulier implique de payer Pro, une seule fois.',
+          'Deux points appellent à la prudence : la confidentialité repose sur le développeur et sa politique plutôt que sur un audit du code, et les affirmations sur l\'open source se contredisent. L\'application n\'est en outre sur l\'App Store que depuis mars 2026 et compte peu de notes.',
           'Les lecteurs qui veulent une application de chat gratuite, sans abonnement, avec une histoire de confidentialité sur l\'appareil plausible devraient l\'essayer ; les lecteurs qui accordent plus de poids à un historique App Store établi et à un code source auditable de manière indépendante devraient plutôt commencer par [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou prévoir un budget pour [Private LLM](/fr/power-local-llm/private-llm-review).',
         ],
       },
@@ -1158,9 +1213,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Pocket AI - No Internet sur l\'App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) — prix et compatibilité des plateformes.',
-          '[Site officiel de Pocket AI](https://mypocketai.app/) — présentation du produit.',
-          'Correspondance directe avec Faisal, développeur, transmise à PromptQuorum avant le 8 septembre 2026 — description de l\'application, nombre de modèles au catalogue, modèle de tarification, raisonnement sur la configuration matérielle requise et statut open source.',
+          '[Pocket AI - No Internet sur l\'App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) : prix, limites, modèles, version et configuration.',
+          '[Site officiel de Pocket AI](https://mypocketai.app/) : fonctions, tailles des modèles et conseils d\'appareils.',
+          '[Politique de confidentialité de Pocket AI](https://mypocketai.app/privacy) : traitement des données et statistiques.',
+          '[Page des licences de Pocket AI](https://mypocketai.app/licenses) : composants et mentions de licence.',
+          'Correspondance directe avec Faisal, le développeur, transmise à PromptQuorum avant le 8 septembre 2026 : déclaration du créateur et statut de code fermé.',
         ],
       },
       relatedReading: {
@@ -1179,7 +1236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1189,9 +1246,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       '多くのiPhone向けローカルAIアプリがサイドロードやTestFlightベータ版、自分でビルドするGitHubプロジェクトとしてしか提供されないのに対し、Pocket AIは[Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)を通じて直接配布されています。本レビューでは、アプリの機能、料金、必要なハードウェアについて扱います。',
     metaDescription:
-      'Pocket AI - No Internetレビュー2026:llama.cpp経由でオフラインのオンデバイスAIチャットを実現する無料iPhoneアプリ。Whisper音声入力のための1回限りの有料Pro解除、サブスクリプションなし。料金、要件、App Store配布について。',
+      'Pocket AI - No Internetのレビュー。iPhoneで使うオフラインAIチャット。無料版は1日15件まで、Proは買い切り、39モデル、プライバシーを解説。',
     twitterDescription:
-      'Pocket AI - No Internetレビュー2026:llama.cppとMetalアクセラレーションでオープンウェイトモデルを端末上で実行する無料iPhoneアプリ。オンデバイスWhisper音声入力のための4.99ドルの1回限りPro解除。アカウント不要、サブスクリプションなし、機内モードで動作。',
+      'Pocket AI - No Internet：llama.cppとMetalでiPhone上で動くオフラインAIチャット。無料版には1日の上限あり、Proは1,500円の買い切りでサブスクなし。',
     audience:
       '無料でオフラインのオンデバイスAIチャットアプリを検討しているiPhoneユーザー向け——料金、Pro解除、対応モデルファミリー、ハードウェア要件、本サイトの他の単体アプリレビューとの比較を扱う。',
     readTime: '8分で読めます',
@@ -1211,33 +1268,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Qwen', 'Gemma', 'Llama', 'Mistral', 'Phi', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone 12'],
     leadAnswerBlock:
-      '**Pocket AI - No Internetは、[llama.cpp](https://github.com/ggml-org/llama.cpp)とMetalアクセラレーションによってオープンウェイトのAIモデルを完全に端末上で実行する無料のiPhoneアプリです——アカウント不要、サーバー不要で、モデルをダウンロードすれば完全オフラインで利用できます。** Faisal氏によって作られ、開発者によればカタログはQwen、Gemma、Llama、Mistral、Phi、DeepSeekの各ファミリーにまたがる28モデルに及びます。テキストチャットは無料で利用でき、有料のPro解除でオンデバイスのWhisper音声入力が追加されます。推論がメモリに制約されるため、開発者はiPhone 12以降が必要としています。比較のためには[Private LLMレビュー](/ja/power-local-llm/private-llm-review)や[PocketPal AIレビュー](/ja/power-local-llm/pocketpal-ai-review)もご覧ください。',
+      '**Pocket AI - No Internetは、[llama.cpp](https://github.com/ggml-org/llama.cpp)とMetalによる高速化でオープンウェイトのAIモデルを端末上で動かすiPhoneアプリで、アカウントもクラウドのAIサーバーも使いません。** 無料版は1日15件のメッセージと2モデルのダウンロードまで。Proは1,500円の買い切りで、サブスクリプションはありません。App Storeの説明では39モデル（Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi、DeepSeek蒸留版など）です。[Private LLMのレビュー](/ja/power-local-llm/private-llm-review)や[PocketPal AIのレビュー](/ja/power-local-llm/pocketpal-ai-review)もあわせてご覧ください。',
     quickAnswerTop: {
       en: {
         question: 'Is Pocket AI - No Internet worth downloading?',
         answer:
-          'Yes, if you want a free, no-account iPhone app that runs open-weight AI models fully offline via llama.cpp, and you own an iPhone 12 or newer. The Pro unlock is optional and only adds on-device Whisper voice input — text chat is free (see Pricing below for the cost). Skip it if you need a larger, more mature curated model library or Android/desktop support; compare it against Private LLM or PocketPal AI first.',
+          'Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.',
         bullets: [
-          'Free to download and use for text chat; no account or sign-in required.',
-          'A paid, one-time Pro unlock adds on-device Whisper voice dictation (see Pricing below).',
-          'Runs open-weight models via llama.cpp with Metal acceleration: Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families, 28 models in the catalogue per the developer.',
-          'Works fully offline (airplane mode) once a model is downloaded.',
-          'Requires an iPhone 12 or newer; the app is closed-source, per the developer.',
+          'Free to download; no account or sign-in.',
+          'Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.',
+          'Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.',
+          'Chat works in airplane mode once a model is downloaded.',
+          'The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
       ja: {
         question: 'Pocket AI - No Internetはダウンロードする価値がありますか?',
         answer:
-          'はい、llama.cpp経由でオープンウェイトのAIモデルを完全にオフラインで実行できる、無料でアカウント不要のiPhoneアプリを求めていて、iPhone 12以降を所有している場合はおすすめです。Pro解除は任意で、オンデバイスのWhisper音声入力を追加するだけです——テキストチャットは無料です(価格は下記の料金セクションを参照)。より大規模で成熟したモデルライブラリやAndroid/デスクトップ対応が必要な場合は見送り、まずPrivate LLMやPocketPal AIと比較してください。',
+          'アカウントなしでiPhoneのオフラインAIチャットを試したいなら、おすすめできます。ただし無料版は1日15件、ダウンロードは2モデルまでです。Proは1,500円の買い切りで上限がなくなります。Androidや監査できるソースコードが必要な方には向きません。PromptQuorumはこのアプリをテストしていません。',
         bullets: [
-          '無料でダウンロードでき、テキストチャットに利用可能。アカウントやサインインは不要。',
-          '有料の1回限りのPro解除でオンデバイスのWhisper音声入力が追加される(価格は下記の料金セクションを参照)。',
-          'llama.cppとMetalアクセラレーションでオープンウェイトモデルを実行:Qwen、Gemma、Llama、Mistral、Phi、DeepSeekの各ファミリー、開発者によればカタログには28モデル。',
-          'モデルをダウンロードすれば完全オフライン(機内モード)で動作。',
-          'iPhone 12以降が必要。開発者によればアプリはクローズドソース。',
+          'ダウンロードは無料で、アカウントもサインインも不要です。',
+          '無料版は1日15件、2モデル、ペルソナ3種、ツール3種までです。',
+          'Pro（1,500円・買い切り）でメッセージとモデルが無制限になり、音声入力とDaily Briefが使えます。',
+          'モデルをダウンロードすれば機内モードでもチャットできます。',
+          '開発者はiPhone 12以降を挙げ、ストアはiOS 17.0以降が必要としています。',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1267,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Pocket AI - No Internetは、開発者Faisal氏による無料のiPhoneアプリで、オープンウェイトAIモデル(Qwen、Gemma、Llama、Mistral、Phi、DeepSeek)をllama.cppとMetalアクセラレーションによって完全に端末上で実行し、Apple App Storeを通じて直接配布され、オンデバイスWhisper音声入力のための有料のPro解除がある。',
+            text: 'Pocket AI - No Internetは、Faisal Ali Siddiqui氏によるiPhoneアプリで、llama.cppとMetalでオープンウェイトモデルを端末上で実行します。無料版は1日15件まで、Proは1,500円の買い切りです。',
           },
           {
             type: 'plain-terms',
@@ -1275,14 +1332,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '料金:[ダウンロード](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)は無料でテキストチャットに利用可能。有料のPro解除でオンデバイスWhisper音声入力が追加(下記の料金セクションを参照)。',
-          '開発者:Faisal氏。',
+          '価格：[ダウンロード](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)は無料で、1日15件・2モデルまで。Proは1,500円の買い切り（2026年12月時点）。',
+          '開発者：App Storeの販売元として記載されているFaisal Ali Siddiqui氏。',
           'エンジン:[llama.cpp](https://github.com/ggml-org/llama.cpp)とMetalアクセラレーションを使用し、完全に端末上で動作。',
-          'モデルカタログ:開発者によれば、Qwen、Gemma、Llama、Mistral、Phi、DeepSeekの各ファミリーにまたがる28モデル。',
+          'モデル：App Storeによると39のオープンモデル（Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi、DeepSeek蒸留版など）。',
           'オフライン:モデルをダウンロードすれば機内モードでも動作。チャットにアカウントやサーバー通信は不要。',
-          '要件:iPhone 12以降——開発者は推論がメモリに制約されるためとしている。',
-          'オープンソース状況:開発者自身の説明によればクローズドソース。',
-          '配布:[Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)から直接入手可能——検索可能で、Appleによる審査を受けており、自動更新される。サイドロードやTestFlightベータ版、自分でビルドするGitHubプロジェクトとしてしか提供されない一部のiPhone向けローカルAIアプリとは異なる。',
+          '要件：開発者はiPhone 12以降を挙げ、App StoreはiOS 17.0以降が必要としています。',
+          'オープンソースかどうかは不明確です。開発者はPromptQuorumにクローズドと説明しましたが、[ライセンスページ](https://mypocketai.app/licenses)ではオープンソースとしています。',
+          '最新版：[Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)のバージョン3.3.6（2026年12月10日公開）。',
         ],
       },
       getItPocketAI: {
@@ -1290,7 +1347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pocket AIを入手する',
         content: [
           '**Pocket AI - No InternetはApple App Storeから直接入手できます**——サイドロード、TestFlightベータ版、ソースからのビルドは一切不要です。',
-          '本レビューは、PromptQuorumの[ローカルLLMソフトウェアディレクトリ](/ja/directory)を補完するものです。このディレクトリはプラットフォームを横断してローカルAIツールを掲載していますが、Pocket AIはまだ独自の掲載項目を持っていません。',
+          'Pocket AIは、複数プラットフォームのローカルAIツールをまとめたPromptQuorumの[ローカルLLMソフトウェア一覧](/ja/directory)にも掲載されています。',
         ],
         columns: ['プラットフォーム', '入手方法'],
         rows: [
@@ -1305,9 +1362,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pocket-ai',
         title: 'Pocket AIとは',
         content: [
-          '**Pocket AI - No Internetは、オープンウェイトの言語モデルをダウンロードし、サーバー側のコンポーネントなしに端末上で直接実行するiPhoneアプリです。** モデルをダウンロードすれば、応答を生成するのにインターネット接続は不要です——推論はllama.cppを通じてローカルで実行され、AppleのMetalグラフィックスフレームワークによって高速化されます。',
+          '**Pocket AI - No Internetは、オープンウェイトの言語モデルをダウンロードし、クラウドのモデルを使わず端末上で直接実行するiPhoneアプリです。** モデルをダウンロードすれば、応答を生成するのにインターネット接続は不要です——推論はllama.cppを通じてローカルで実行され、AppleのMetalグラフィックスフレームワークによって高速化されます。',
           '開発者によれば、他のiPhone向けローカルモデルアプリの多くはチャットを始める前にアカウント、サブスクリプション、サーバー通信のいずれかを要求していたため、Pocket AIはそれらを一切必要としないよう設計されたとのことです。',
-          '本レビューは、アプリのアーキテクチャやモデルカタログについての開発者自身の説明、および公開されているApp Storeの掲載情報に依拠しており、独立したコード監査によるものではありません——アプリはクローズドソースです(下記のプライバシーの項目を参照)。',
+          '本レビューは、アプリのアーキテクチャやモデルカタログについての開発者自身の説明、および公開されているApp Storeの掲載情報に依拠しており、独立したコード監査によるものではありません——開発者によればアプリはクローズドソースです(下記のプライバシーの項目を参照)。',
         ],
       },
       howToGetStarted: {
@@ -1323,7 +1380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'カタログからモデルを選ぶ',
-            whyItMatters: '開発者によれば、Qwen、Gemma、Llama、Mistral、Phi、DeepSeekの各ファミリーにまたがる28モデルのアプリ内カタログからモデルを選びます。',
+            whyItMatters: 'アプリ内のカタログからモデルを選びます。無料版でダウンロードしておけるのは2モデルまでです。開発者はiPhone 12・13には軽いモデルを勧めています。',
           },
           {
             title: 'モデルをダウンロードする',
@@ -1334,8 +1391,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: 'モデルをダウンロードしたら、機内モードをオンにしてオフラインであるという主張を自分で確認してください。チャットはllama.cppとMetalアクセラレーションによって完全に端末上で実行されます。',
           },
           {
-            title: '任意:音声入力のためにProを解除する',
-            whyItMatters: 'テキストチャットで十分なら、この手順は不要です——追加されるのは音声入力だけです。希望する人向けに、1回限りのアプリ内購入でオンデバイスWhisper音声入力(口述筆記用)が解除されます(下記の料金セクションを参照)。',
+            title: '任意：Proを解除する',
+            whyItMatters: '1日15件・2モデルで足りるなら不要です。買い切りで両方の上限がなくなり、音声入力、Daily Brief、すべてのペルソナとツールが使えます。',
           },
         ],
         note: '正確なダウンロードサイズや現在のモデルリストはApp Storeの更新のたびに変わる可能性があります——データ量に制限のあるプランで大きなダウンロードを行う前に、アプリ自体のモデルカタログで最新情報を確認してください。',
@@ -1345,19 +1402,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '料金:無料アプリと1回限りのPro解除',
         itemHeadings: true,
         content: [
-          '**Pocket AI - No Internetはダウンロードもテキストチャットの利用も無料です。** 1回限り4.99ドルのアプリ内購入でProティアが解除され、オンデバイスWhisper音声入力が追加されます。無料アプリにもPro解除にもサブスクリプションはありません。',
+          '**Pocket AI - No Internetは無料でダウンロードできますが、1日の上限があります。** Proは1,500円の買い切り（米国では9.99米ドル）で、サブスクリプションはありません。2026年12月時点の価格で、ストアにより異なります。',
         ],
         columns: ['支払う内容', 'カバーされる範囲', '含まれないもの'],
         rows: [
           {
             '支払う内容': '無料',
-            'カバーされる範囲': '28モデルすべてを対象とした完全なテキストチャット。ダウンロード後は完全オフライン',
-            '含まれないもの': 'オンデバイスWhisper音声入力(Pro解除が必要)',
+            'カバーされる範囲': '1日15件、2モデル、ペルソナ3種、ツール3種、ダウンロード後はオフラインでチャット',
+            '含まれないもの': '音声入力、Daily Brief、マーケット全体、39モデルすべて',
           },
           {
-            '支払う内容': '4.99ドル(1回限り)',
-            'カバーされる範囲': '無料ティアに加えてオンデバイスWhisper音声入力——サブスクリプションなし',
-            '含まれないもの': '継続的な費用——これは1回限りの購入であり、サブスクリプションではない',
+            '支払う内容': '1,500円（買い切り）',
+            'カバーされる範囲': 'メッセージとモデル無制限、全ペルソナとツール、音声入力、Daily Brief、マーケット',
+            '含まれないもの': '継続課金はありません（1回の購入です）',
           },
         ],
         note: 'App Storeの価格は予告なく変更される場合があり、地域によって異なる場合があります。購入前に[App Storeの掲載情報](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)で現在の価格を確認してください。',
@@ -1366,37 +1423,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: '対応モデル',
         content: [
-          '**Pocket AIのカタログには、開発者によれば、Qwen、Gemma、Llama、Mistral、Phi、DeepSeekの各ファミリーにまたがる28のオープンウェイトモデルが含まれています。** この数値は開発者から直接得たもので、PromptQuorumとのやり取りの中で当初の「25以上」というモデル数の説明から上方修正されました——アプリのカタログは固定ではなく積極的に拡大しているようです。',
-          'モデルはオープンソースの推論エンジンである[llama.cpp](https://github.com/ggml-org/llama.cpp)を通じて実行され、AppleのMetalグラフィックスフレームワークが端末上でのGPUアクセラレーションを提供します。開発者は本レビュー時点で、特定のモデルと端末の組み合わせについて独立検証されたベンチマーク数値を公開していません。性能を重視する読者は、依拠する前に自分のiPhoneで特定のモデルをテストすべきです。',
+          '**App Storeは39のオープンモデル（Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi、DeepSeek蒸留版など）を挙げています。** 開発者のサイトによると、ダウンロードサイズはQ4_K_M量子化で約460MB～2.7GBです。数は増えており、2026年9月に開発者がPromptQuorumに伝えた数は28でした。',
+          'モデルはオープンソースの推論エンジン[llama.cpp](https://github.com/ggml-org/llama.cpp)で動作し、GPU高速化にはAppleのMetalを使います。開発者サイトには独自の速度データがありますが、PromptQuorumは検証していないため、まずご自身のiPhoneでお試しください。',
         ],
       },
       requirements: {
         id: 'requirements',
         title: '必要要件:なぜiPhone 12以降が必要か',
         content: [
-          '**Pocket AIにはiPhone 12以降が必要です。** 開発者によれば、この下限が存在するのはモデルの推論がメモリに制約されるためです——端末上で言語モデルを実行するには、モデルの重みと作業中のコンテキストを保持できる十分な統合メモリが必要で、旧型のiPhoneにはカタログのモデルを実用的に動かすだけのメモリがありません。',
-          'これは開発者自身が述べている理由であり、独立してベンチマークされた基準ではありません。最低要件ぎりぎり、あるいはそれに近いiPhoneを持つ読者は、カタログの中でも小型のモデルの方が最大級のモデルよりも現実的な選択肢になると想定すべきです。',
+          '**開発者はiPhone 12以降を挙げ、App StoreはiOS 17.0以降が必要としています。** 開発者によると、この下限は推論がメモリに制約されるためです。ストアの対応にはiPadOS 17.0以降、Apple Vision、M1以降のMac（macOSでの動作は未確認の表示）も含まれます。アプリの表示言語は英語とフランス語で、中国本土のApp Storeには掲載されていません。',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'プライバシーとオフライン動作',
         content: [
-          '**Pocket AIはアカウントもサインインも必要としません。** モデルのダウンロード後は推論が完全に端末上で実行されるよう設計されているため、通常のテキストチャット利用中にサーバーへ送信されるチャットデータは存在しません——これは単に方針として述べられているだけでなく、アーキテクチャ自体が会話を端末内にとどめています。',
-          '開発者によれば、Proティアの音声入力もWhisperを介して端末上で動作するため、口述筆記の音声は文字起こしサーバーに送られるのではなくローカルで処理されます。',
+          '**Pocket AIはアカウント不要で、開発者によるとプロンプト、返答、チャット、音声は端末上で処理・保存されます。** [プライバシーポリシー](https://mypocketai.app/privacy)では、クラウドのAIサーバーには送られないとされています。通信はモデルや音声パックの取得、購入、利用状況の分析、クラッシュ報告、送信したフィードバックに使われます。',
+          '開発者によるとProの音声入力は端末上のWhisperを使うため、書き起こしはサーバーではなく端末内で行われます。',
         ],
         items: [
-          '**アカウント不要。** プロフィールの作成やサインインなしに、アプリをダウンロードしてテキストチャットに利用できます。',
-          '**ダウンロード後はオフライン。** モデルをダウンロードすれば、機内モードでもチャットがブロックされません。',
-          '**オンデバイス音声入力。** 開発者によれば、ProティアのWhisperベースの口述筆記はクラウドの文字起こしAPIではなくローカルで動作します。',
-          '**クローズドソースアプリ。** アプリのコードが公開されていないため、アーキテクチャやデータ処理に関する主張は、独立したコード監査ではなく開発者自身の説明と公開されているApp Storeの掲載情報に基づいています。',
+          '**アカウント不要。** プロフィール作成やサインインなしで使えます。',
+          '**ダウンロード後はオフライン。** モデルがあれば機内モードでもチャットできます。',
+          '**分析は初期状態でオン。** 内容を含まないイベントがPostHogとGoogle Analyticsに、クラッシュ報告がFirebaseに送られます。プライバシー設定でオフにできます。',
+          '**App Storeのプライバシー表示。** 開発者は購入、識別子、利用状況、診断のデータを、ユーザーに紐づくデータとして申告しています。',
+          '**ソースコード。** 開発者はPromptQuorumにクローズドソースと説明したため、これらの記載はコード監査で確認されていません。',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: '開発者から',
         content: [
-          'PromptQuorumは、Pocket AIを開発しているFaisal氏に、アプリの内容と価格・プラットフォーム選択の背景にある考え方を説明するよう依頼しました。以下は、読みやすさのために段落として再構成した開発者自身の言葉として提示するものであり、PromptQuorumによる独立した編集上の評価ではありません:',
+          'PromptQuorumは開発者のFaisal氏にアプリの説明を依頼しました。以下は2026年9月初めの開発者自身の言葉を読みやすく整えたもので、PromptQuorumの評価ではありません。その後変わった点があり、App Storeの現在の表記は39モデル、Proは1,500円で、無料版には1日の上限があります。',
           '「Pocket AIが存在するのは、ある小さな不満のためです。iPhone向けの優れたローカルモデルアプリはどれも、最初に何かを求めてきました。アカウント、サブスクリプション、あるいはサーバーとのやり取りです。私はそのいずれも望みませんでした。',
           'このアプリは、llama.cppとMetalアクセラレーションによってオープンウェイトモデルをiPhone上で直接実行します。Qwen、Gemma、Llama、Mistral、Phi、DeepSeekがすべてカタログに含まれており、今日時点で28モデルです。アカウントもサーバーもありません。モデルをダウンロードすれば、アプリは機内モードで動作します——飛行機の中、トンネルの中、あるいは何にもサインインしたことのない端末でも。音声入力にはオンデバイスのWhisperを使っているので、口述筆記も端末の外に出ることはありません。',
           '価格設定も同じ考え方に従っています。アプリは無料で、Pro解除は1回限り4.99ドルです。サブスクリプションはありません。私は物を貸すよりも売る方を選びます。',
@@ -1412,24 +1469,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['メリット', '実際の利用での意味', '制約・注意点'],
         rows: [
           {
-            'メリット': '無料の基本アプリ',
-            '実際の利用での意味': '28モデルのカタログ全体を対象としたテキストチャットは無料で、アカウントも不要。',
-            '制約・注意点': '音声入力には有料のPro解除が必要で、無料では含まれない。',
+            'メリット': '無料版',
+            '実際の利用での意味': '費用もアカウントもなしでオフラインチャットを試せます。',
+            '制約・注意点': '1日15件、2モデル、ペルソナ3種、ツール3種まで。',
           },
           {
-            'メリット': '1回限りの有料Pro解除',
-            '実際の利用での意味': '音声機能のためのサブスクリプションを追跡・解約する必要がない——一度払えば済む。',
-            '制約・注意点': '開発者自身の説明によれば、追加されるのは音声入力のみで、それ以外の追加モデルや機能は解除されない。',
+            'メリット': 'Proは買い切り',
+            '実際の利用での意味': '1,500円を一度払うだけで、解約の手間がありません。',
+            '制約・注意点': '無制限利用、音声入力、Daily Briefには必要です。',
           },
           {
-            'メリット': '主要なオープンウェイトファミリーをカバーする28モデルのカタログ',
-            '実際の利用での意味': 'モデルファイルを自分で探す必要なく、Qwen、Gemma、Llama、Mistral、Phi、DeepSeekから選択できる。',
-            '制約・注意点': 'カタログは開発者によって選定されており、本レビューは特定のiPhoneハードウェア上での28モデルすべての性能を独立してベンチマークしていない。',
+            'メリット': '幅広いモデル',
+            '実際の利用での意味': 'ファイルを自分で探さず39モデルを使えます。',
+            '制約・注意点': '選定は開発者。速度と品質はPromptQuorum未検証。',
           },
           {
             'メリット': 'アカウント不要、ダウンロード後は完全オフライン',
             '実際の利用での意味': '登録の必要なく、機内モードでもチャットが機能する。',
-            '制約・注意点': 'アプリがクローズドソースであるため、オフライン動作やデータ非収集に関する主張は独立したコード監査ではなく開発者自身の説明に基づく。',
+            '制約・注意点': 'プライバシーの根拠は開発者とポリシーで、コード監査ではありません。',
           },
           {
             'メリット': 'Metalアクセラレーションを備えたllama.cpp',
@@ -1446,10 +1503,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'アプリ': 'Pocket AI - No Internet',
-            'プラットフォーム': 'iPhoneのみ',
-            '価格': '無料。音声入力のための有料の1回限りPro解除',
-            'モデルの柔軟性': '開発者によれば28モデルのカタログ(Qwen、Gemma、Llama、Mistral、Phi、DeepSeek)',
-            '主な違い': '無料の基本アプリ。クローズドソース。ここで比較したアプリの中で実績が最も短い',
+            'プラットフォーム': 'iPhone、iPad、Vision。Macは未確認',
+            '価格': '無料（上限あり）、Proは1,500円の買い切り',
+            'モデルの柔軟性': 'App Storeによると39モデル',
+            '主な違い': '無料版に上限。オープンソースか不明確。App Storeでの公開は2026年3月から',
           },
           {
             'アプリ': '[Private LLM](/ja/power-local-llm/private-llm-review)',
@@ -1460,10 +1517,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'アプリ': '[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)',
-            'プラットフォーム': 'iPhone/iPad。一部Android対応',
+            'プラットフォーム': 'iPhone、iPad、Android',
             '価格': '無料、オープンソース',
             'モデルの柔軟性': 'Hugging Faceなどからユーザーが入手した任意のGGUFファイル',
-            '主な違い': 'Pocket AIのクローズドソースアプリとは異なり無料かつオープンソース。より手動でのモデル管理が必要',
+            '主な違い': '無料かつオープンソースで、コードを確認できる。より手動でのモデル管理が必要',
           },
           {
             'アプリ': '[Locally AI](/ja/power-local-llm/locally-ai-review)',
@@ -1479,17 +1536,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Pocket AIを使うべき人',
         items: [
-          '**無料でアカウント不要のオフラインAIチャットアプリを求めるiPhoneユーザー。** 基本アプリは無料で、カタログ内の任意のモデルとのチャットを始めるための登録も不要です。',
-          '**特にサブスクリプションを避けたい読者。** 無料ティアもPro解除も1回限りの支払いで、どちらの場合も継続的な請求はありません。',
-          '**サブスクリプションなしでオンデバイス音声入力を望むユーザー。** Pro解除は、開発者によればローカルで動作するWhisperベースの口述筆記のための1回限り購入です。',
-          '**すでに複数のiPhone向けローカルAIアプリを比較している読者。** 主要なオープンウェイトファミリーにまたがる28モデルのカタログを持つPocket AIは、Private LLMのような有料アプリと並ぶ妥当な無料の比較対象です。',
+          '**アカウントなしでオフラインAIチャットを試したいiPhoneユーザー。** 無料版は1日15件までの軽い利用に向きます。',
+          '**サブスクリプションを避けたい方。** Proは買い切りで継続課金がありません。',
+          '**端末上の音声入力が欲しい方。** ProのWhisper音声入力は、開発者によると端末内で動作します。',
+          '**iPhoneのローカルAIアプリを比較中の方。** Private LLMのような有料アプリと並べて試せる無料の選択肢です。',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Pocket AIを使うべきでない人',
         items: [
-          '**Android、Windows、Mac、Linuxのユーザー。** Pocket AIはiPhone専用アプリで、Google Play、Microsoft Store、Mac App Store、Linuxのパッケージリポジトリのいずれにも掲載されていません。',
+          '**Android、Windows、Linuxのユーザー。** Pocket AIはApple向けアプリで、PromptQuorumはこの開発者のGoogle Play掲載を確認できませんでした。',
           '**iPhone 11以前を所有するユーザー。** 開発者によれば、推論がメモリに制約されるため、アプリにはiPhone 12以降が必要です。',
           '**アプリを信頼する前に確立された実績を必要とする読者。** Pocket AIはPrivate LLMのような代替アプリよりApp Storeでの歴史が浅いです——レビュー件数や実績を重視する読者はこれを考慮すべきです。',
           '**アプリのソースコードを自分で監査したい読者。** 開発者によればPocket AIはクローズドソースです。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)のようなオープンソースの代替アプリなら独立したコードレビューが可能です。',
@@ -1501,40 +1558,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
           {
-            q: 'Pocket AI - No Internetは無料ですか?',
-            a: 'はい。アプリはダウンロードもテキストチャットの利用も無料で、カタログ内の任意のモデルを使えます。任意のPro解除の料金については上記の料金セクションを参照してください。',
+            q: 'Pocket AI - No Internetは無料ですか？',
+            a: '一部無料です。ダウンロードは無料でアカウントも不要ですが、無料版は1日15件、2モデル、ペルソナ3種、ツール3種までです。',
           },
           {
-            q: 'Pocket AI - No Internetを開発しているのは誰ですか?',
-            a: 'Pocket AIはFaisal氏によって開発されています。',
+            q: 'Pocket AI Proはいくらですか？',
+            a: '日本のApp Storeでは1,500円の買い切り（米国は9.99米ドル）で、サブスクリプションはありません。2026年12月時点の価格です。',
           },
           {
-            q: 'Pocket AIはどのモデルに対応していますか?',
-            a: '開発者によれば、アプリのカタログにはQwen、Gemma、Llama、Mistral、Phi、DeepSeekの各ファミリーにまたがる28のオープンウェイトモデルが含まれており、Metalアクセラレーションを備えた[llama.cpp](https://github.com/ggml-org/llama.cpp)を通じて実行されます。',
+            q: 'Proには何が含まれますか？',
+            a: '1日のメッセージ無制限、39モデルすべて、全ペルソナとツール、端末上の音声入力、Daily Brief、指示テンプレートのマーケット全体です。',
           },
           {
-            q: 'Pocket AIはインターネット接続なしで動作しますか?',
-            a: 'はい、モデルをダウンロードすれば動作します。アプリがインターネット接続を必要とするのはモデルやアプリの更新をダウンロードするときのみで、その後のチャットは機内モードを含め完全にオフラインで動作します。',
+            q: 'Pocket AIはWi-Fiなしで使えますか？',
+            a: 'はい。モデルをダウンロードすれば機内モードでもチャットできます。モデルや音声の取得とProの購入には通信が必要です。',
           },
           {
-            q: 'Pocket AIを使うにはどのiPhoneが必要ですか?',
-            a: '開発者によれば、iPhone 12以降です。開発者は、モデルの推論がメモリに制約されるためこの要件があるとしています——旧型のiPhoneには、カタログのモデルを実用的に動かすだけの統合メモリがありません。',
+            q: 'Pocket AIはデータをどこに保存しますか？',
+            a: '開発者によると、チャット、プロンプト、音声、Daily Briefのデータは端末内のアプリ専用領域に残ります。内容を含まない分析とクラッシュ報告は初期状態で送信され、オフにできます。',
           },
           {
-            q: 'Pocket AI - No Internetはオープンソースですか?',
-            a: 'いいえ。開発者は、アプリがクローズドソースであると明確に述べています。',
+            q: 'Pocket AIの開発者は誰ですか？',
+            a: 'App Storeには開発元・販売元としてFaisal Ali Siddiqui氏が記載されています。',
           },
           {
-            q: 'Pro解除には何が含まれますか?',
-            a: '1回限りのPro解除(上記の料金セクションを参照)は、口述筆記のためのオンデバイスWhisper音声入力を追加します。開発者自身の説明によれば、音声入力以外の追加モデルや機能は追加されません。',
+            q: 'Pocket AIはどのモデルに対応していますか？',
+            a: 'App Storeは39モデル（Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi、DeepSeek蒸留版など）を挙げており、[llama.cpp](https://github.com/ggml-org/llama.cpp)で実行します。',
           },
           {
-            q: 'Pocket AIは個人データを収集しますか、アカウントは必要ですか?',
-            a: 'テキストチャットの利用にアカウントやサインインは不要です。アプリがクローズドソースであるため、本レビューは独立したコード監査ではなく、開発者自身の説明と公開されているApp Storeの掲載情報に依拠しています。',
+            q: 'どの端末で使えますか？',
+            a: '開発者はiPhone 12以降を挙げています。ストアはiOS・iPadOS 17.0以降が必要で、Apple VisionやM1以降のMac（macOSは未確認）も対象です。',
           },
           {
-            q: 'Pocket AIはPrivate LLMやPocketPal AIと比べてどうですか?',
-            a: 'Pocket AIは無料で、任意の1回限りの有料音声解除があり(上記の料金セクションを参照)、クローズドソースで、App Storeでの歴史が浅いです。[Private LLM](/ja/power-local-llm/private-llm-review)は発売当初から4.99ドルの1回限り購入で、より大規模で確立された140以上のモデルライブラリを持ちます。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)は無料でオープンソースですが、GGUFモデルファイルを手動で入手する必要があります。コスト、モデルライブラリの規模と成熟度、あるいはソースコードの透明性のどれを最も重視するかで選んでください。',
+            q: 'Pocket AI - No Internetはオープンソースですか？',
+            a: 'はっきりしません。開発者はPromptQuorumにクローズドソースと説明しましたが、mypocketai.appのライセンスと利用規約はオープンソースとしています。アプリのリポジトリへのリンクは確認できませんでした。',
+          },
+          {
+            q: 'Pocket AIは日本語に対応していますか？',
+            a: 'App Storeのアプリ対応言語は英語とフランス語です。モデルが日本語でうまく答えるかはモデル次第で、PromptQuorumは検証していません。',
+          },
+          {
+            q: 'Pocket AIの評判はどうですか？',
+            a: '情報はまだ少なく、バージョン3.3.6の時点で米国ストアは5件の評価で2.8（5点満点）、ドイツは1件で5.0です。PromptQuorumはテストしていません。',
+          },
+          {
+            q: 'ボイスレコーダーのPocket AIとは違いますか？',
+            a: '違います。[heypocket.com](https://heypocket.com/)のPocketレコーダーはクラウドで処理する別のハードウェア製品です。同名の別アプリもあるため、開発者名を確認してください。',
+          },
+          {
+            q: 'Private LLMやPocketPal AIと比べるとどうですか？',
+            a: 'Pocket AIは上限付きの無料版と買い切りのProです。[Private LLM](/ja/power-local-llm/private-llm-review)は4.99米ドルの買い切りで140以上のモデル、[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)は無料のオープンソースでAndroidにも対応します。',
           },
         ],
       },
@@ -1543,8 +1616,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '総評',
         content: [
           'Pocket AI - No Internetは、シンプルな約束を果たしています。アカウントもサーバー通信もなく、llama.cpp経由でオープンウェイトモデルを完全に端末上で実行する無料のiPhoneアプリであり、サイドロードやベータ版ではなくApple App Storeを通じて配布されています。',
-          'Qwen、Gemma、Llama、Mistral、Phi、DeepSeekの各ファミリーにまたがる28モデルのカタログは、無料アプリとしては妥当な出発点であり、iPhone 12という最低要件についての開発者自身の理由づけ——メモリに制約される推論——は、曖昧なハードウェア要件ではなく、もっともらしく具体的な説明です。',
-          '本レビューが熱狂的ではなく慎重な姿勢を保っているのは、アプリがまだ新しくクローズドソースであるためです。プライバシーやオフラインに関する主張は独立したコードレビューではなく開発者の言葉に依拠しており、アプリはより確立された代替アプリよりも実績が短いです。',
+          '39のオープンモデルと、ダウンロード後のオフラインチャットは試す理由になります。無料版は1日15件までなので、日常的に使うならProの買い切り費用を見込んでください。',
+          '注意点は2つです。プライバシーの根拠はコード監査ではなく開発者とポリシーであること、オープンソースに関する説明が食い違っていることです。また、App Storeでの公開は2026年3月からで、評価はまだ少数です。',
           'オンデバイスのもっともらしいプライバシーの仕組みを備えた、無料でサブスクリプションのないチャットアプリを求める読者は試してみるべきです。確立されたApp Store実績と独立して監査可能なソースコードをより重視する読者は、代わりに[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)から始めるか、[Private LLM](/ja/power-local-llm/private-llm-review)の予算を検討すべきです。',
         ],
       },
@@ -1552,9 +1625,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         items: [
-          '[App StoreのPocket AI - No Internet](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) — 価格とプラットフォームの互換性。',
-          '[Pocket AI公式サイト](https://mypocketai.app/) — 製品概要。',
-          '2026年9月8日より前にPromptQuorumへ提供された、開発者Faisal氏との直接のやり取り — アプリの説明、モデルカタログの数、価格モデル、ハードウェア要件の理由、オープンソース状況。',
+          '[App StoreのPocket AI - No Internet](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)：価格、上限、モデル、バージョン、要件。',
+          '[Pocket AI公式サイト](https://mypocketai.app/)：機能、モデルサイズ、端末の目安。',
+          '[Pocket AIプライバシーポリシー](https://mypocketai.app/privacy)：データの扱いと分析。',
+          '[Pocket AIライセンスページ](https://mypocketai.app/licenses)：構成要素とライセンス表記。',
+          '開発者Faisal氏との直接のやり取り（2026年9月8日以前にPromptQuorumへ提供）：開発者コメントとクローズドソースの説明。',
         ],
       },
       relatedReading: {
@@ -1573,7 +1648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1583,9 +1658,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       '与许多仅以旁加载、TestFlight测试版或自行编译GitHub项目形式提供的iPhone本地AI应用不同,Pocket AI直接通过[苹果App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)分发。本评测将介绍该应用的功能、价格以及硬件要求。',
     metaDescription:
-      'Pocket AI - No Internet评测2026:通过llama.cpp实现离线设备端AI聊天的免费iPhone应用,一次性付费解锁Pro版获得Whisper语音输入,无订阅。价格、要求以及App Store分发情况。',
+      'Pocket AI - No Internet评测：iPhone离线AI聊天。免费版每天15条消息，Pro一次性买断，39个模型，附价格、设备要求与隐私说明。',
     twitterDescription:
-      'Pocket AI - No Internet评测2026:一款通过llama.cpp配合Metal加速在设备上运行开放权重模型的免费iPhone应用。一次性4.99美元解锁Pro版获得设备端Whisper语音输入。无需账户,无订阅,支持飞行模式。',
+      'Pocket AI - No Internet：通过llama.cpp和Metal在iPhone上离线运行AI聊天。免费版有每日上限，Pro一次买断9.99美元，无订阅。',
     audience:
       '正在考虑使用免费、离线、设备端AI聊天应用的iPhone用户——涵盖价格、Pro解锁、支持的模型系列、硬件要求,以及与本站其他单一应用评测的对比。',
     readTime: '8分钟阅读',
@@ -1593,6 +1668,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: false,
     primaryTerm: 'Pocket AI review',
     targetKeywords: [
+      'pocket ai 评价',
+      'pocket ai 价格',
       'pocket ai review',
       'pocket ai no internet',
       'pocket ai iphone app',
@@ -1605,33 +1682,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Qwen', 'Gemma', 'Llama', 'Mistral', 'Phi', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone 12'],
     leadAnswerBlock:
-      '**Pocket AI - No Internet是一款免费iPhone应用,通过[llama.cpp](https://github.com/ggml-org/llama.cpp)配合Metal加速,完全在设备端运行开放权重AI模型——无需账户,不依赖服务器,模型下载后即可完全离线使用。** 该应用由开发者Faisal打造,据开发者介绍,其模型库涵盖Qwen、Gemma、Llama、Mistral、Phi和DeepSeek系列,共28个模型。文本聊天功能免费使用;付费解锁Pro版可获得设备端Whisper语音输入。该应用要求iPhone 12或更新机型,开发者将此归因于推理受内存限制。读者也可参阅[Private LLM评测](/zh/power-local-llm/private-llm-review)或[PocketPal AI评测](/zh/power-local-llm/pocketpal-ai-review)作为对比。',
+      '**Pocket AI - No Internet是一款iPhone应用，通过[llama.cpp](https://github.com/ggml-org/llama.cpp)和Metal加速在设备上运行开放权重AI模型，无需账户，也不使用云端AI服务器。** 免费版每天15条消息、可下载2个模型；Pro为美区一次性购买9.99美元，无订阅。App Store列出39个模型，包括Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi和DeepSeek蒸馏版。可对比[Private LLM评测](/zh/power-local-llm/private-llm-review)和[PocketPal AI评测](/zh/power-local-llm/pocketpal-ai-review)。',
     quickAnswerTop: {
       en: {
         question: 'Is Pocket AI - No Internet worth downloading?',
         answer:
-          'Yes, if you want a free, no-account iPhone app that runs open-weight AI models fully offline via llama.cpp, and you own an iPhone 12 or newer. The Pro unlock is optional and only adds on-device Whisper voice input — text chat is free (see Pricing below for the cost). Skip it if you need a larger, more mature curated model library or Android/desktop support; compare it against Private LLM or PocketPal AI first.',
+          'Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.',
         bullets: [
-          'Free to download and use for text chat; no account or sign-in required.',
-          'A paid, one-time Pro unlock adds on-device Whisper voice dictation (see Pricing below).',
-          'Runs open-weight models via llama.cpp with Metal acceleration: Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families, 28 models in the catalogue per the developer.',
-          'Works fully offline (airplane mode) once a model is downloaded.',
-          'Requires an iPhone 12 or newer; the app is closed-source, per the developer.',
+          'Free to download; no account or sign-in.',
+          'Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.',
+          'Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.',
+          'Chat works in airplane mode once a model is downloaded.',
+          'The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
       zh: {
         question: 'Pocket AI - No Internet值得下载吗?',
         answer:
-          '如果您想要一款免费、无需账户、通过llama.cpp完全离线运行开放权重AI模型的iPhone应用,并且拥有iPhone 12或更新机型,那么值得下载。Pro解锁是可选的,仅增加设备端Whisper语音输入——文本聊天是免费的(价格见下方定价部分)。如果您需要更大、更成熟的精选模型库,或需要Android/桌面端支持,则可以跳过;建议先与Private LLM或PocketPal AI进行比较。',
+          '如果想在iPhone上不注册账户体验离线AI聊天，值得试用。但免费版有限制：每天15条消息、下载2个模型。Pro一次性9.99美元，解除限制。需要Android或可审计源代码的用户不适合。PromptQuorum未测试过该应用。',
         bullets: [
-          '免费下载并用于文本聊天;无需账户或登录。',
-          '付费的一次性Pro解锁可增加设备端Whisper语音听写功能(价格见下方定价部分)。',
-          '通过llama.cpp配合Metal加速运行开放权重模型:Qwen、Gemma、Llama、Mistral、Phi和DeepSeek系列,据开发者介绍模型库共有28个模型。',
-          '模型下载完成后可完全离线运行(飞行模式)。',
-          '需要iPhone 12或更新机型;据开发者介绍,该应用为闭源。',
+          '免费下载，无需账户或登录。',
+          '免费版：每天15条消息、2个模型、3个角色、3个工具。',
+          'Pro：一次性9.99美元，消息和模型不限量，含语音输入和Daily Brief。',
+          '下载模型后可在飞行模式下聊天。',
+          '开发者称需iPhone 12或更新机型；商店要求iOS 17.0以上。',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1661,7 +1738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Pocket AI - No Internet是开发者Faisal打造的一款免费iPhone应用,通过llama.cpp配合Metal加速,完全在设备端运行开放权重AI模型(Qwen、Gemma、Llama、Mistral、Phi、DeepSeek),直接通过苹果App Store分发,提供付费的Pro解锁以获得设备端Whisper语音输入。',
+            text: 'Pocket AI - No Internet是Faisal Ali Siddiqui开发的iPhone应用，用llama.cpp和Metal在设备上运行开放权重模型；免费版每天15条消息，Pro一次性9.99美元。',
           },
           {
             type: 'plain-terms',
@@ -1669,14 +1746,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '价格:免费[下载](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)并用于文本聊天;付费的Pro解锁可增加设备端Whisper语音输入(详见下方价格部分)。',
-          '开发者:Faisal。',
+          '价格：免费[下载](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)，每天15条消息、2个模型；Pro一次性9.99美元（美区，2026年12月；台湾区NT$320）。',
+          '开发者：Faisal Ali Siddiqui（App Store所列销售方）。',
           '引擎:[llama.cpp](https://github.com/ggml-org/llama.cpp)配合Metal加速,完全在设备端运行。',
-          '模型库:据开发者介绍,涵盖Qwen、Gemma、Llama、Mistral、Phi和DeepSeek系列,共28个模型。',
+          '模型：App Store称有39个开放模型，包括Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi和DeepSeek蒸馏版。',
           '离线:模型下载完成后可在飞行模式下运行;聊天无需账户或与服务器通信。',
-          '要求:iPhone 12或更新机型——开发者将此归因于推理受内存限制。',
-          '开源状态:据开发者自己声明,该应用为闭源。',
-          '分发方式:可直接通过[苹果App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)获取——可搜索、经苹果审核、自动更新,不同于一些仅以旁加载、TestFlight测试版或自行编译GitHub项目形式提供的iPhone本地AI应用。',
+          '要求：开发者称需iPhone 12或更新机型；App Store要求iOS 17.0以上。',
+          '是否开源尚不明确：开发者告诉PromptQuorum是闭源，但其[许可页面](https://mypocketai.app/licenses)称为开源。',
+          '最新版本：[Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)上的3.3.6，2026年12月10日发布。',
         ],
       },
       getItPocketAI: {
@@ -1684,7 +1761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '获取Pocket AI',
         content: [
           '**Pocket AI - No Internet可直接从苹果App Store获取**——无需旁加载、TestFlight测试版,也无需自行从源代码编译。',
-          '本评测是PromptQuorum[本地LLM软件目录](/zh/directory)的配套内容,该目录收录了跨平台的本地AI工具;Pocket AI目前尚未在其中拥有独立条目。',
+          'Pocket AI也收录于PromptQuorum的[本地LLM软件目录](/zh/directory)，该目录汇总多个平台的本地AI工具。',
         ],
         columns: ['平台', '获取方式'],
         rows: [
@@ -1699,9 +1776,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pocket-ai',
         title: 'Pocket AI是什么',
         content: [
-          '**Pocket AI - No Internet是一款iPhone应用,可下载开放权重语言模型并直接在设备上运行,没有服务器端组件。** 模型下载完成后,应用无需联网即可生成回复——推理通过llama.cpp在本地运行,并由苹果的Metal图形框架提供加速。',
+          '**Pocket AI - No Internet是一款iPhone应用,可下载开放权重语言模型并直接在设备上运行,回答不经云端模型。** 模型下载完成后,应用无需联网即可生成回复——推理通过llama.cpp在本地运行,并由苹果的Metal图形框架提供加速。',
           '据开发者介绍,其开发动机是:其他iPhone本地模型应用通常在让用户聊天之前要求提供账户、订阅或与服务器通信——Pocket AI的设计理念是不需要这些条件中的任何一个。',
-          '本评测依据开发者对应用架构和模型库的自述,以及公开的App Store页面信息,而非独立的代码审计——该应用为闭源(见下方隐私部分)。',
+          '本评测依据开发者对应用架构和模型库的自述,以及公开的App Store页面信息,而非独立的代码审计——据开发者介绍,该应用为闭源(见下方隐私部分)。',
         ],
       },
       howToGetStarted: {
@@ -1717,7 +1794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '从模型库中选择模型',
-            whyItMatters: '据开发者介绍,从应用内28个模型的模型库中选择一个模型,涵盖Qwen、Gemma、Llama、Mistral、Phi和DeepSeek系列。',
+            whyItMatters: '在应用内模型库中选择模型。免费版可保留2个已下载模型；开发者建议iPhone 12和13使用较轻量的模型。',
           },
           {
             title: '下载模型',
@@ -1728,8 +1805,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: '模型下载完成后,打开飞行模式即可亲自验证离线使用的说法。聊天完全通过llama.cpp配合Metal加速在设备上运行。',
           },
           {
-            title: '可选:解锁Pro版以获得语音输入',
-            whyItMatters: '如果文本聊天已经足够,可以跳过此步骤——它只增加语音输入功能。一次性应用内购买即可为需要的用户解锁设备端Whisper语音输入(详见下方价格部分)。',
+            title: '可选：解锁Pro',
+            whyItMatters: '如果每天15条消息和2个模型够用，可跳过。一次性购买解除这两项限制，并增加语音输入、Daily Brief以及全部角色和工具。',
           },
         ],
         note: '确切的下载大小和当前模型列表可能会在App Store更新之间发生变化——在流量有限的套餐下进行大型下载前,请在应用自身的模型库中确认最新信息。',
@@ -1739,19 +1816,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '价格:免费应用与一次性Pro解锁',
         itemHeadings: true,
         content: [
-          '**Pocket AI - No Internet可免费下载并用于文本聊天。** 一次性4.99美元的应用内购买可解锁Pro等级,增加设备端Whisper语音输入功能。无论是基础应用还是Pro解锁,都没有订阅费。',
+          '**Pocket AI - No Internet可免费下载，但有每日上限。** Pro是一次性终身购买，美区9.99美元（台湾区NT$320），无订阅。价格为2026年12月数据，各地区商店可能不同。',
         ],
         columns: ['您支付的费用', '涵盖的内容', '不包含的内容'],
         rows: [
           {
             '您支付的费用': '免费',
-            '涵盖的内容': '使用28个模型库中任意模型的完整文本聊天,下载后完全离线',
-            '不包含的内容': '需要Pro解锁的设备端Whisper语音输入',
+            '涵盖的内容': '每天15条消息、2个模型、3个角色、3个工具，下载后离线聊天',
+            '不包含的内容': '语音输入、Daily Brief、完整市场和全部39个模型',
           },
           {
-            '您支付的费用': '4.99美元(一次性)',
-            '涵盖的内容': '在免费等级基础上增加设备端Whisper语音输入——无订阅',
-            '不包含的内容': '任何经常性费用——这是一次性购买,不是订阅',
+            '您支付的费用': '9.99美元（一次性）',
+            '涵盖的内容': '消息和模型不限量，全部角色和工具、语音输入、Daily Brief、市场',
+            '不包含的内容': '无任何持续费用，仅一次购买',
           },
         ],
         note: 'App Store价格可能会在不另行通知的情况下变化,且因地区而异。购买前请在[App Store页面](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)确认当前价格。',
@@ -1760,37 +1837,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: '支持的模型',
         content: [
-          '**据开发者介绍,Pocket AI的模型库包含28个开放权重模型,涵盖Qwen、Gemma、Llama、Mistral、Phi和DeepSeek系列。** 该数字直接来自开发者,并在与PromptQuorum沟通期间从最初描述的"超过25个"模型上调——该应用的模型库似乎正在积极扩展,而非固定不变。',
-          '模型通过开源推理引擎[llama.cpp](https://github.com/ggml-org/llama.cpp)运行,苹果的Metal图形框架在设备端提供GPU加速。截至本评测时,开发者尚未公布针对特定模型/设备组合的独立验证基准数据;有性能关键需求的读者应在依赖之前先在自己的iPhone上测试具体模型。',
+          '**App Store列出39个开放模型，包括Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi和DeepSeek蒸馏版。** 开发者网站称采用Q4_K_M量化，下载大小约460 MB至2.7 GB。数量有所增加：2026年9月开发者向PromptQuorum给出的数字是28。',
+          '模型通过开源推理引擎[llama.cpp](https://github.com/ggml-org/llama.cpp)运行，并借助苹果Metal进行GPU加速。开发者网站公布了自测速度数据，PromptQuorum未验证，请先在自己的iPhone上试用。',
         ],
       },
       requirements: {
         id: 'requirements',
         title: '硬件要求:为何需要iPhone 12或更新机型',
         content: [
-          '**Pocket AI需要iPhone 12或更新机型。** 据开发者介绍,设定这一门槛是因为模型推理受内存限制——在设备端运行语言模型需要足够的统一内存来容纳模型权重和工作上下文,而较旧的iPhone没有足够的内存来令人满意地运行模型库中的模型。',
-          '这是开发者自己给出的理由,并非独立测试得出的界限。拥有处于或接近最低要求机型的读者应预期模型库中较小的模型才是更现实的选择,而非最大的模型。',
+          '**开发者称需iPhone 12或更新机型，App Store要求iOS 17.0以上。** 开发者表示，设此下限是因为推理受内存限制。商店还列出iPadOS 17.0以上、Apple Vision和M1及以上芯片的Mac（标注未针对macOS验证）。应用界面语言为英语和法语，中国大陆区App Store未上架。',
         ],
       },
       privacy: {
         id: 'privacy',
         title: '隐私与离线运行',
         content: [
-          '**Pocket AI不需要账户,也无需登录。** 由于该应用设计为在模型下载后完全在设备端运行推理,因此在正常使用文本聊天时没有聊天数据需要发送到服务器——这不仅仅是一项声明的政策,架构本身就使对话留在手机上。',
-          '据开发者介绍,Pro等级的语音输入同样通过Whisper在设备端运行,这意味着听写音频在本地处理,而不会发送到转录服务器。',
+          '**Pocket AI无需账户，开发者称提示词、回复、聊天记录和语音均在设备上处理和保存。** 根据[隐私政策](https://mypocketai.app/privacy)，这些内容不会发送到云端AI服务器。网络用于下载模型和语音包、购买、使用分析、崩溃报告以及你主动发送的反馈。',
+          '开发者称Pro的语音输入使用设备端Whisper，因此转写在本地完成，而非经由转写服务器。',
         ],
         items: [
-          '**无需账户。** 无需创建个人资料或登录,即可下载并使用该应用进行文本聊天。',
-          '**下载后离线运行。** 模型下载完成后,飞行模式不会阻止聊天。',
-          '**设备端语音输入。** 据开发者介绍,Pro等级基于Whisper的听写功能在本地运行,而非通过云端转录API。',
-          '**闭源应用。** 由于该应用的代码未公开,其架构和数据处理方面的说法依赖于开发者自身的陈述和公开的App Store页面信息,而非独立的代码审计。',
+          '**无需账户。** 无需创建个人资料或登录即可使用。',
+          '**下载后离线。** 模型下载后，飞行模式下也能聊天。',
+          '**分析默认开启。** 不含内容的使用事件发送给PostHog和Google Analytics，崩溃报告发送给Firebase，可在隐私设置中关闭。',
+          '**App Store隐私标签。** 开发者将购买记录、标识符、使用数据和诊断数据列为与你关联的数据。',
+          '**源代码。** 开发者告诉PromptQuorum该应用闭源，因此上述说法未经代码审计验证。',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: '来自开发者',
         content: [
-          'PromptQuorum请负责开发Pocket AI的开发者Faisal描述这款应用,以及其定价和平台选择背后的考量。以下内容以开发者本人的话呈现,为便于阅读重新整理为段落,并非PromptQuorum独立的编辑评估:',
+          'PromptQuorum请开发者Faisal介绍这款应用。以下是他在2026年9月初的原话，仅做排版整理，并非PromptQuorum的评价。部分数字已变化：App Store现列出39个模型、Pro售价9.99美元，免费版设有每日上限。',
           '"Pocket AI的诞生源于一个小小的不满。iPhone上每一款优秀的本地模型应用,都会先向我索取点什么:账户、订阅,或是与服务器的往返通信。我一个都不想要。',
           '这款应用通过llama.cpp配合Metal加速,直接在iPhone上运行开放权重模型。Qwen、Gemma、Llama、Mistral、Phi和DeepSeek都在模型库中,如今共有28个模型。没有账户,也没有服务器。模型下载完成后,应用可在飞行模式下使用:无论是在飞机上、隧道里,还是在一台从未登录过任何账户的手机上。语音输入使用设备端的Whisper,因此听写内容同样不会离开手机。',
           '定价遵循同样的理念。应用免费,Pro解锁一次性收费4.99美元。没有订阅。我宁愿卖出一件东西,也不愿出租它。',
@@ -1806,24 +1883,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['优点', '实际使用中的意义', '局限/注意事项'],
         rows: [
           {
-            '优点': '免费基础应用',
-            '实际使用中的意义': '使用完整的28个模型库进行文本聊天不花一分钱,也无需账户。',
-            '局限/注意事项': '语音输入需要付费Pro解锁;并非免费包含。',
+            '优点': '免费版',
+            '实际使用中的意义': '不花钱、不注册即可试用离线聊天。',
+            '局限/注意事项': '每天15条消息、2个模型、3个角色和3个工具。',
           },
           {
-            '优点': '一次性付费Pro解锁',
-            '实际使用中的意义': '无需为语音功能追踪或取消订阅——只需付费一次。',
-            '局限/注意事项': '据开发者自述,它仅增加语音输入功能,不会解锁其他模型或功能。',
+            '优点': 'Pro一次买断',
+            '实际使用中的意义': '一次支付9.99美元，没有订阅需要取消。',
+            '局限/注意事项': '不限量使用、语音和Daily Brief需购买。',
           },
           {
-            '优点': '涵盖主要开放权重系列的28个模型库',
-            '实际使用中的意义': '无需自行寻找模型文件,即可在Qwen、Gemma、Llama、Mistral、Phi和DeepSeek之间进行选择。',
-            '局限/注意事项': '模型库由开发者精选,本评测未在具体iPhone硬件上独立测试全部28个模型的性能。',
+            '优点': '模型库较广',
+            '实际使用中的意义': '39个模型，无需自己找文件。',
+            '局限/注意事项': '清单由开发者选定；速度和质量PromptQuorum未测试。',
           },
           {
             '优点': '无需账户,下载后完全离线',
             '实际使用中的意义': '无需注册任何内容,聊天即可在飞行模式下运行。',
-            '局限/注意事项': '由于该应用为闭源,离线和不收集数据的说法依赖于开发者自身的陈述,而非独立的代码审计。',
+            '局限/注意事项': '隐私说法依据开发者及其政策，而非代码审计。',
           },
           {
             '优点': '配备Metal加速的llama.cpp',
@@ -1840,10 +1917,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '应用': 'Pocket AI - No Internet',
-            '平台': '仅限iPhone',
-            '价格': '免费;一次性付费Pro解锁获得语音输入',
-            '模型灵活性': '据开发者介绍,28个模型库(Qwen、Gemma、Llama、Mistral、Phi、DeepSeek)',
-            '主要区别': '免费基础应用;闭源;在此对比的应用中历史最短',
+            '平台': 'iPhone、iPad、Vision；Mac未验证',
+            '价格': '免费有上限；Pro一次9.99美元',
+            '模型灵活性': 'App Store称39个模型',
+            '主要区别': '免费版有限制；是否开源不明；2026年3月起上架App Store',
           },
           {
             '应用': '[Private LLM](/zh/power-local-llm/private-llm-review)',
@@ -1854,10 +1931,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '应用': '[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)',
-            '平台': 'iPhone/iPad,部分支持Android',
+            '平台': 'iPhone、iPad和Android',
             '价格': '免费,开源',
             '模型灵活性': '用户从Hugging Face等渠道获取的任意GGUF文件',
-            '主要区别': '与Pocket AI的闭源应用不同,它免费且开源;需要更多手动模型管理',
+            '主要区别': '免费且开源,代码可查看;需要更多手动模型管理',
           },
           {
             '应用': '[Locally AI](/zh/power-local-llm/locally-ai-review)',
@@ -1873,17 +1950,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: '谁适合使用Pocket AI',
         items: [
-          '**希望使用免费、无需账户的离线AI聊天应用的iPhone用户。** 基础应用不花一分钱,也无需注册即可开始与模型库中的任意模型聊天。',
-          '**特别想避免订阅的读者。** 无论是免费等级还是Pro解锁,都是一次性付费——两种情况下都没有经常性费用。',
-          '**希望在不订阅的情况下使用设备端语音输入的用户。** Pro解锁是一次性付费购买,用于据开发者介绍在本地运行的基于Whisper的听写功能。',
-          '**已经在比较多款iPhone本地AI应用的读者。** 凭借涵盖主要开放权重系列的28个模型库,Pocket AI是与Private LLM等付费应用相比合理的免费参照点。',
+          '**想不注册账户体验离线AI聊天的iPhone用户。** 免费版适合每天不超过15条的轻度使用。',
+          '**希望避开订阅的读者。** Pro为一次性购买，无持续扣费。',
+          '**需要设备端语音输入的用户。** Pro提供基于Whisper的听写，开发者称在本地运行。',
+          '**正在比较iPhone本地AI应用的读者。** 相对Private LLM这类付费应用，Pocket AI是一个免费的起点。',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: '谁不适合使用Pocket AI',
         items: [
-          '**Android、Windows、Mac或Linux用户。** Pocket AI是一款仅限iPhone的应用;在Google Play、Microsoft Store、Mac App Store或任何Linux软件包仓库中均未上架。',
+          '**Android、Windows或Linux用户。** Pocket AI是苹果平台应用；PromptQuorum未找到该开发者的Google Play页面。',
           '**拥有iPhone 11或更旧机型的用户。** 据开发者介绍,由于推理受内存限制,该应用需要iPhone 12或更新机型。',
           '**在信任一款应用之前需要看到成熟记录的读者。** Pocket AI在App Store上的历史比Private LLM等替代方案更短——非常看重评论数量和历史记录的读者应考虑这一点。',
           '**希望自行审计应用源代码的读者。** 据开发者介绍,Pocket AI为闭源。像[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)这样的开源替代方案允许独立代码审查。',
@@ -1895,40 +1972,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见问题',
         faqs: [
           {
-            q: 'Pocket AI - No Internet免费吗?',
-            a: '是的。该应用可免费下载,并用于与模型库中任意模型进行文本聊天。可选Pro解锁的费用详见上方价格部分。',
+            q: 'Pocket AI - No Internet免费吗？',
+            a: '部分免费。下载免费且无需账户，但免费版每天限15条消息、2个模型、3个角色和3个工具。',
           },
           {
-            q: '谁开发了Pocket AI - No Internet?',
-            a: 'Pocket AI由Faisal开发。',
+            q: 'Pocket AI Pro价格是多少？',
+            a: '美区App Store一次性9.99美元（台湾区NT$320），无订阅。价格为2026年12月数据。',
           },
           {
-            q: 'Pocket AI支持哪些模型?',
-            a: '据开发者介绍,该应用的模型库包含28个开放权重模型,涵盖Qwen、Gemma、Llama、Mistral、Phi和DeepSeek系列,通过配备Metal加速的[llama.cpp](https://github.com/ggml-org/llama.cpp)运行。',
+            q: 'Pro解锁包含什么？',
+            a: '每日消息不限量、全部39个模型、所有角色和工具、设备端语音输入、Daily Brief以及完整的指令市场。',
           },
           {
-            q: 'Pocket AI在没有网络连接的情况下能用吗?',
-            a: '可以,模型下载完成后即可使用。该应用仅在下载模型或应用更新时需要联网;此后聊天完全离线运行,包括在飞行模式下。',
+            q: 'Pocket AI没有Wi-Fi能用吗？',
+            a: '可以，前提是已下载模型。之后在飞行模式下也能聊天。下载模型或语音、购买Pro时需要联网。',
           },
           {
-            q: '运行Pocket AI需要什么样的iPhone?',
-            a: '据开发者介绍,需要iPhone 12或更新机型。开发者表示,这一要求的存在是因为模型推理受内存限制——较旧的iPhone没有足够的统一内存来令人满意地运行模型库中的模型。',
+            q: 'Pocket AI把数据存在哪里？',
+            a: '开发者称聊天、提示词、语音和Daily Brief数据保存在设备上的应用私有存储中。不含内容的分析和崩溃报告默认发送，可关闭。',
           },
           {
-            q: 'Pocket AI - No Internet是开源的吗?',
-            a: '不是。开发者明确表示该应用为闭源。',
+            q: 'Pocket AI是谁开发的？',
+            a: 'App Store所列的开发者和销售方是Faisal Ali Siddiqui。',
           },
           {
-            q: 'Pro解锁包含什么?',
-            a: '一次性Pro解锁(详见上方价格部分)可增加用于听写的设备端Whisper语音输入功能。据开发者自述,除语音输入外,它不会增加额外的模型或功能。',
+            q: 'Pocket AI支持哪些模型？',
+            a: 'App Store列出39个，包括Qwen、Llama、Gemma、SmolLM、Ministral、Granite、Phi和DeepSeek蒸馏版，通过[llama.cpp](https://github.com/ggml-org/llama.cpp)运行。',
           },
           {
-            q: 'Pocket AI是否收集个人数据或需要账户?',
-            a: '使用该应用进行文本聊天无需账户或登录。由于该应用为闭源,本评测依赖开发者自身的陈述和公开的App Store页面信息,而非独立的代码审计。',
+            q: 'Pocket AI支持哪些设备？',
+            a: '开发者称需iPhone 12或更新机型。商店要求iOS或iPadOS 17.0以上，也列出Apple Vision和M1及以上的Mac（macOS未验证）。',
           },
           {
-            q: 'Pocket AI与Private LLM或PocketPal AI相比如何?',
-            a: 'Pocket AI免费,可选一次性付费语音解锁(详见上方价格部分),闭源,且在App Store上的历史较短。[Private LLM](/zh/power-local-llm/private-llm-review)从发布之初就是一次性支付4.99美元,拥有更大、更成熟的140多个模型库。[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)免费且开源,但需要手动获取GGUF模型文件。请根据您最看重成本、模型库规模与成熟度,还是源代码透明度来做出选择。',
+            q: 'Pocket AI - No Internet开源吗？',
+            a: '不明确。开发者告诉PromptQuorum是闭源，而mypocketai.app的许可和条款页面称其开源。我们未找到应用的代码仓库链接。',
+          },
+          {
+            q: 'Pocket AI支持中文吗？',
+            a: 'App Store列出的应用语言是英语和法语。模型用中文回答的质量取决于模型，PromptQuorum未测试。',
+          },
+          {
+            q: 'Pocket AI评价如何？',
+            a: '样本很少：版本3.3.6时，美区商店5个评分，平均2.8（满分5）；德区1个评分，5.0。PromptQuorum未测试过该应用。',
+          },
+          {
+            q: '这是Pocket AI录音设备吗？',
+            a: '不是。[heypocket.com](https://heypocket.com/)的Pocket录音器是另一款使用云端处理的硬件产品。也有其他应用叫Pocket AI，下载前请核对开发者名称。',
+          },
+          {
+            q: 'Pocket AI与Private LLM、PocketPal AI相比如何？',
+            a: 'Pocket AI是有限制的免费版加一次性Pro。[Private LLM](/zh/power-local-llm/private-llm-review)为4.99美元买断，模型超过140个。[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)免费开源，也支持Android。',
           },
         ],
       },
@@ -1937,8 +2030,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '总结',
         content: [
           'Pocket AI - No Internet兑现了一个简单的承诺:一款免费iPhone应用,通过llama.cpp完全在设备端运行开放权重模型,无需账户,不与服务器通信,通过苹果App Store分发,而非旁加载或测试版。',
-          '涵盖Qwen、Gemma、Llama、Mistral、Phi和DeepSeek系列的28个模型库,对于一款免费应用来说是一个合理的起点,而开发者对iPhone 12最低要求的自述理由——推理受内存限制——是一个可信且具体的解释,而非模糊的硬件要求。',
-          '使本评测保持谨慎而非热情的原因,在于该应用尚属年轻且闭源:隐私和离线方面的说法依赖于开发者的一面之词,而非独立代码审查,该应用的历史记录也比更成熟的替代方案更短。',
+          '39个开放模型和下载后的离线聊天是值得尝试的理由。免费版每天限15条消息，经常使用的话应计入Pro的一次性费用。',
+          '有两点需要谨慎：隐私说法依据开发者及其政策而非代码审计；关于是否开源的说法互相矛盾。此外，应用2026年3月才在App Store上架，评分很少。',
           '希望获得免费、无订阅、具有合理设备端隐私保障的聊天应用的读者可以一试;更看重成熟的App Store记录和可独立审计源代码的读者,则应改为从[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)入手,或为[Private LLM](/zh/power-local-llm/private-llm-review)预留预算。',
         ],
       },
@@ -1946,9 +2039,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[App Store上的Pocket AI - No Internet](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) — 价格和平台兼容性。',
-          '[Pocket AI官方网站](https://mypocketai.app/) — 产品概述。',
-          '2026年9月8日之前提供给PromptQuorum的、与开发者Faisal的直接通信 — 应用描述、模型库数量、定价模式、硬件要求的理由以及开源状态。',
+          '[App Store上的Pocket AI - No Internet](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)：价格、限制、模型、版本和要求。',
+          '[Pocket AI官方网站](https://mypocketai.app/)：功能、模型大小和设备建议。',
+          '[Pocket AI隐私政策](https://mypocketai.app/privacy)：数据处理和分析。',
+          '[Pocket AI许可页面](https://mypocketai.app/licenses)：组件和许可说明。',
+          '与开发者Faisal的直接往来（2026年9月8日前提供给PromptQuorum）：开发者自述及闭源说明。',
         ],
       },
       relatedReading: {
@@ -1967,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1977,9 +2072,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'A diferencia de muchas apps de IA local para iPhone que solo se distribuyen como sideload, beta de TestFlight o proyecto de GitHub para compilar uno mismo, Pocket AI se distribuye directamente a través de la [App Store de Apple](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702). Esta reseña cubre qué hace la app, cuánto cuesta y qué hardware necesita.',
     metaDescription:
-      'Reseña de Pocket AI - No Internet 2026: app gratuita para iPhone de chat de IA offline en el dispositivo vía llama.cpp, desbloqueo Pro de pago único para entrada de voz Whisper, sin suscripción. Precios, requisitos y distribución en la App Store.',
+      'Pocket AI: opiniones y análisis. Chat de IA sin conexión en iPhone, gratis con 15 mensajes al día, Pro de pago único, 39 modelos y privacidad.',
     twitterDescription:
-      'Reseña de Pocket AI - No Internet 2026: una app gratuita para iPhone que ejecuta modelos de pesos abiertos en el dispositivo vía llama.cpp con aceleración Metal. Desbloqueo Pro de pago único de 4,99 $ para entrada de voz Whisper en el dispositivo. Sin cuenta, sin suscripción, funciona en modo avión.',
+      'Pocket AI - No Internet: chat de IA sin conexión en iPhone con llama.cpp y Metal. Plan gratis con límite diario y Pro de 9,99 US$ una vez, sin suscripción.',
     audience:
       'Usuarios de iPhone que evalúan una app de chat de IA local, gratuita y offline — cubre precios, el desbloqueo Pro, familias de modelos compatibles, requisitos de hardware y comparación con otras reseñas de apps individuales en este sitio.',
     readTime: '8 min de lectura',
@@ -1999,33 +2094,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Qwen', 'Gemma', 'Llama', 'Mistral', 'Phi', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone 12'],
     leadAnswerBlock:
-      '**Pocket AI - No Internet es una app gratuita para iPhone que ejecuta modelos de IA de pesos abiertos completamente en el dispositivo mediante [llama.cpp](https://github.com/ggml-org/llama.cpp) con aceleración Metal — sin cuenta, sin servidor, y utilizable completamente offline una vez descargado un modelo.** Creada por Faisal, su catálogo abarca, según el desarrollador, 28 modelos de las familias Qwen, Gemma, Llama, Mistral, Phi y DeepSeek. La app es gratuita para chat de texto; un desbloqueo Pro de pago añade entrada de voz Whisper en el dispositivo. Requiere un iPhone 12 o más reciente, algo que el desarrollador atribuye a que la inferencia está limitada por la memoria. Para comparar, consulte también la [reseña de Private LLM](/es/power-local-llm/private-llm-review) o la [reseña de PocketPal AI](/es/power-local-llm/pocketpal-ai-review).',
+      '**Pocket AI - No Internet es una app para iPhone que ejecuta modelos de IA de pesos abiertos en el dispositivo mediante [llama.cpp](https://github.com/ggml-org/llama.cpp) con aceleración Metal, sin cuenta ni servidor de IA en la nube.** El plan gratuito permite 15 mensajes al día y dos modelos descargados; Pro es un pago único de 9,99 US$ en la tienda de EE. UU., sin suscripción. La App Store menciona 39 modelos, entre ellos Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi y destilados de DeepSeek. Compárala con el [análisis de Private LLM](/es/power-local-llm/private-llm-review) o el de [PocketPal AI](/es/power-local-llm/pocketpal-ai-review).',
     quickAnswerTop: {
       en: {
         question: 'Is Pocket AI - No Internet worth downloading?',
         answer:
-          'Yes, if you want a free, no-account iPhone app that runs open-weight AI models fully offline via llama.cpp, and you own an iPhone 12 or newer. The Pro unlock is optional and only adds on-device Whisper voice input — text chat is free (see Pricing below for the cost). Skip it if you need a larger, more mature curated model library or Android/desktop support; compare it against Private LLM or PocketPal AI first.',
+          'Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.',
         bullets: [
-          'Free to download and use for text chat; no account or sign-in required.',
-          'A paid, one-time Pro unlock adds on-device Whisper voice dictation (see Pricing below).',
-          'Runs open-weight models via llama.cpp with Metal acceleration: Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families, 28 models in the catalogue per the developer.',
-          'Works fully offline (airplane mode) once a model is downloaded.',
-          'Requires an iPhone 12 or newer; the app is closed-source, per the developer.',
+          'Free to download; no account or sign-in.',
+          'Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.',
+          'Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.',
+          'Chat works in airplane mode once a model is downloaded.',
+          'The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
       es: {
         question: '¿Vale la pena descargar Pocket AI - No Internet?',
         answer:
-          'Sí, si busca una app gratuita para iPhone sin cuenta que ejecute modelos de IA de pesos abiertos completamente offline mediante llama.cpp, y posee un iPhone 12 o más reciente. El desbloqueo Pro es opcional y solo añade entrada de voz Whisper en el dispositivo — el chat de texto es gratuito (precio en la sección Precios más abajo). Sáltesela si necesita una biblioteca de modelos más grande y madura, o compatibilidad con Android/escritorio; compárela primero con Private LLM o PocketPal AI.',
+          'Sí, si quieres probar un chat de IA sin conexión en iPhone sin crear una cuenta. El plan gratuito tiene límites: 15 mensajes al día y dos modelos descargados. Pro cuesta 9,99 US$ una vez y los elimina. No te conviene si necesitas Android o código auditable; PromptQuorum no ha probado la app.',
         bullets: [
-          'Gratis para descargar y usar en chat de texto; no requiere cuenta ni inicio de sesión.',
-          'Un desbloqueo Pro de pago único añade dictado por voz Whisper en el dispositivo (precio en la sección Precios más abajo).',
-          'Ejecuta modelos de pesos abiertos vía llama.cpp con aceleración Metal: familias Qwen, Gemma, Llama, Mistral, Phi y DeepSeek, 28 modelos en el catálogo según el desarrollador.',
-          'Funciona completamente offline (modo avión) una vez descargado un modelo.',
-          'Requiere un iPhone 12 o más reciente; la app es de código cerrado, según el desarrollador.',
+          'Descarga gratuita; sin cuenta ni inicio de sesión.',
+          'Plan gratuito: 15 mensajes al día, 2 modelos, 3 personas y 3 herramientas.',
+          'Pro: 9,99 US$ una vez para mensajes y modelos ilimitados, voz y Daily Brief.',
+          'El chat funciona en modo avión con un modelo descargado.',
+          'El desarrollador indica iPhone 12 o posterior; la ficha exige iOS 17.0.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2055,7 +2150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Pocket AI - No Internet es una app gratuita para iPhone del desarrollador Faisal que ejecuta modelos de IA de pesos abiertos (Qwen, Gemma, Llama, Mistral, Phi, DeepSeek) completamente en el dispositivo mediante llama.cpp con aceleración Metal, distribuida directamente a través de la App Store de Apple, con un desbloqueo Pro de pago para entrada de voz Whisper en el dispositivo.',
+            text: 'Pocket AI - No Internet es una app para iPhone de Faisal Ali Siddiqui que ejecuta modelos de pesos abiertos en el dispositivo con llama.cpp y Metal, con un plan gratuito de 15 mensajes al día y un desbloqueo Pro único de 9,99 US$.',
           },
           {
             type: 'plain-terms',
@@ -2063,14 +2158,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Precio: gratis para [descargar](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) y usar en chat de texto; un desbloqueo Pro de pago añade entrada de voz Whisper en el dispositivo (vea Precios más abajo).',
-          'Desarrollador: Faisal.',
+          'Precio: [descarga](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) gratuita con 15 mensajes al día y 2 modelos; Pro por 9,99 US$ una vez (tienda de EE. UU., diciembre de 2026).',
+          'Desarrollador: Faisal Ali Siddiqui, el vendedor que figura en la App Store.',
           'Motor: [llama.cpp](https://github.com/ggml-org/llama.cpp) con aceleración Metal, ejecutado completamente en el dispositivo.',
-          'Catálogo de modelos: 28 modelos, según el desarrollador, de las familias Qwen, Gemma, Llama, Mistral, Phi y DeepSeek.',
+          'Modelos: 39 modelos abiertos según la App Store, entre ellos Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi y destilados de DeepSeek.',
           'Offline: funciona en modo avión una vez descargado un modelo; sin cuenta ni comunicación con servidor para chatear.',
-          'Requisito: iPhone 12 o más reciente — el desarrollador lo atribuye a que la inferencia está limitada por la memoria.',
-          'Estado de código abierto: código cerrado, según la propia declaración del desarrollador.',
-          'Distribución: disponible directamente a través de la [App Store de Apple](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) — se puede buscar, revisada por Apple y se actualiza automáticamente, a diferencia de algunas apps de IA local para iPhone que solo se distribuyen como sideload, beta de TestFlight o proyecto de GitHub para compilar uno mismo.',
+          'Requisito: el desarrollador indica iPhone 12 o posterior; la App Store exige iOS 17.0 o superior.',
+          'Código abierto: no está claro. El desarrollador dijo a PromptQuorum que es cerrado; su [página de licencias](https://mypocketai.app/licenses) lo llama de código abierto.',
+          'Última versión: 3.3.6 en la [App Store de Apple](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702), publicada el 10 de diciembre de 2026.',
         ],
       },
       getItPocketAI: {
@@ -2078,7 +2173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Cómo conseguir Pocket AI',
         content: [
           '**Pocket AI - No Internet está disponible directamente en la App Store de Apple** — no requiere sideloading, ni beta de TestFlight, ni compilarla desde el código fuente.',
-          'Esta reseña complementa el [directorio de software LLM local](/es/directory) de PromptQuorum, que indexa herramientas de IA local en todas las plataformas; Pocket AI aún no tiene su propia ficha allí.',
+          'Pocket AI figura además en el [directorio de software LLM local](/es/directory) de PromptQuorum, que recoge herramientas de IA local de varias plataformas.',
         ],
         columns: ['Plataforma', 'Cómo conseguirla'],
         rows: [
@@ -2093,9 +2188,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pocket-ai',
         title: 'Qué es Pocket AI',
         content: [
-          '**Pocket AI - No Internet es una app para iPhone que descarga modelos de lenguaje de pesos abiertos y los ejecuta directamente en el dispositivo, sin componente en servidor.** Una vez descargado un modelo, la app no necesita conexión a internet para generar una respuesta — la inferencia se ejecuta localmente mediante llama.cpp, acelerado por el framework gráfico Metal de Apple.',
+          '**Pocket AI - No Internet es una app para iPhone que descarga modelos de lenguaje de pesos abiertos y los ejecuta directamente en el dispositivo, sin un modelo en la nube que responda.** Una vez descargado un modelo, la app no necesita conexión a internet para generar una respuesta — la inferencia se ejecuta localmente mediante llama.cpp, acelerado por el framework gráfico Metal de Apple.',
           'Según el desarrollador, la motivación fue que otras apps de modelos locales para iPhone normalmente pedían una cuenta, una suscripción o comunicación con un servidor antes de permitir chatear — Pocket AI está diseñada para no necesitar nada de eso.',
-          'Esta reseña se basa en la propia descripción del desarrollador sobre la arquitectura y el catálogo de modelos de la app, y en la ficha pública de la App Store, no en una auditoría de código independiente — la app es de código cerrado (vea la sección de Privacidad más abajo).',
+          'Esta reseña se basa en la propia descripción del desarrollador sobre la arquitectura y el catálogo de modelos de la app, y en la ficha pública de la App Store, no en una auditoría de código independiente — según el desarrollador, la app es de código cerrado (vea la sección de Privacidad más abajo).',
         ],
       },
       howToGetStarted: {
@@ -2111,7 +2206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Elegir un modelo del catálogo',
-            whyItMatters: 'Elija un modelo del catálogo dentro de la app de 28 modelos de las familias Qwen, Gemma, Llama, Mistral, Phi y DeepSeek, según el desarrollador.',
+            whyItMatters: 'Elige un modelo del catálogo de la app. El plan gratuito mantiene dos modelos descargados; para iPhone 12 y 13 el desarrollador aconseja modelos ligeros.',
           },
           {
             title: 'Descargar el modelo',
@@ -2122,8 +2217,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: 'Una vez descargado el modelo, active el modo avión para verificar usted mismo la afirmación de funcionamiento offline. El chat se ejecuta mediante llama.cpp con aceleración Metal, completamente en el dispositivo.',
           },
           {
-            title: 'Opcional: desbloquear Pro para entrada de voz',
-            whyItMatters: 'Omita este paso si el chat de texto le basta — la entrada de voz es lo único que añade. Una compra única dentro de la app desbloquea el dictado Whisper en el dispositivo para quienes lo deseen (vea Precios más abajo).',
+            title: 'Opcional: desbloquear Pro',
+            whyItMatters: 'Sáltalo si te bastan 15 mensajes al día y dos modelos. Un pago único elimina ambos límites y añade voz, Daily Brief y todas las personas y herramientas.',
           },
         ],
         note: 'Los tamaños de descarga exactos y la lista de modelos actual pueden cambiar entre actualizaciones de la App Store — confirme los detalles actuales en el catálogo de modelos propio de la app antes de comprometerse a una descarga grande con un plan de datos limitado.',
@@ -2133,19 +2228,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Precios: app gratuita, desbloqueo Pro único',
         itemHeadings: true,
         content: [
-          '**Pocket AI - No Internet es gratuita para descargar y usar en chat de texto.** Una compra dentro de la app de pago único de 4,99 $ desbloquea el nivel Pro, que añade entrada de voz Whisper en el dispositivo. Ni la app base ni el desbloqueo Pro tienen suscripción.',
+          '**Pocket AI - No Internet se descarga gratis, con límites diarios.** Pro es un pago único de por vida de 9,99 US$ en la App Store de EE. UU., sin suscripción. Precio de diciembre de 2026; en tu país puede ser distinto.',
         ],
         columns: ['Lo que paga', 'Lo que cubre', 'Lo que no incluye'],
         rows: [
           {
             'Lo que paga': 'Gratis',
-            'Lo que cubre': 'Chat de texto completo con cualquier modelo del catálogo de 28 modelos, completamente offline tras la descarga',
-            'Lo que no incluye': 'Entrada de voz Whisper en el dispositivo, que requiere el desbloqueo Pro',
+            'Lo que cubre': '15 mensajes al día, 2 modelos descargados, 3 personas, 3 herramientas y chat sin conexión',
+            'Lo que no incluye': 'Voz, Daily Brief, el mercado completo y los 39 modelos',
           },
           {
-            'Lo que paga': '4,99 $ (pago único)',
-            'Lo que cubre': 'Entrada de voz Whisper en el dispositivo añadida sobre el nivel gratuito — sin suscripción',
-            'Lo que no incluye': 'Cualquier costo recurrente — esta es una compra única, no una suscripción',
+            'Lo que paga': '9,99 US$ (una vez)',
+            'Lo que cubre': 'Mensajes y modelos ilimitados, todas las personas y herramientas, voz, Daily Brief y mercado',
+            'Lo que no incluye': 'Ningún coste recurrente: es un pago único',
           },
         ],
         note: 'Los precios de la App Store pueden cambiar sin previo aviso y variar según la región. Confirme el precio actual en la [ficha de la App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) antes de comprar.',
@@ -2154,37 +2249,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: 'Modelos compatibles',
         content: [
-          '**El catálogo de Pocket AI incluye, según el desarrollador, 28 modelos de pesos abiertos de las familias Qwen, Gemma, Llama, Mistral, Phi y DeepSeek.** Esta cifra proviene directamente del desarrollador y se revisó al alza durante el contacto con PromptQuorum respecto a una descripción inicial de "más de 25" modelos — el catálogo de la app parece estar en expansión activa en lugar de ser fijo.',
-          'Los modelos se ejecutan mediante [llama.cpp](https://github.com/ggml-org/llama.cpp), un motor de inferencia de código abierto, con el framework gráfico Metal de Apple proporcionando aceleración de GPU en el dispositivo. El desarrollador no ha publicado cifras de referencia verificadas de forma independiente para combinaciones específicas de modelo/dispositivo al momento de esta reseña; los lectores con necesidades críticas de rendimiento deberían probar un modelo específico en su propio iPhone antes de confiar en él.',
+          '**La App Store menciona 39 modelos abiertos, entre ellos Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi y destilados de DeepSeek.** La web del desarrollador indica descargas de unos 460 MB a 2,7 GB con cuantización Q4_K_M. La cifra ha crecido: en septiembre de 2026 el desarrollador dijo 28 a PromptQuorum.',
+          'Los modelos se ejecutan con [llama.cpp](https://github.com/ggml-org/llama.cpp), un motor de inferencia de código abierto, y Metal de Apple para la aceleración por GPU. La web del desarrollador publica sus propias cifras de velocidad; PromptQuorum no las ha probado, así que prueba un modelo en tu iPhone.',
         ],
       },
       requirements: {
         id: 'requirements',
         title: 'Requisitos: por qué se necesita iPhone 12 o más reciente',
         content: [
-          '**Pocket AI requiere un iPhone 12 o más reciente.** Según el desarrollador, este mínimo existe porque la inferencia de modelos está limitada por la memoria — ejecutar un modelo de lenguaje en el dispositivo requiere suficiente memoria unificada para contener los pesos del modelo y el contexto de trabajo, y los iPhone más antiguos no tienen suficiente para ejecutar aceptablemente los modelos del catálogo.',
-          'Este es el razonamiento propio del desarrollador, no un límite verificado de forma independiente mediante pruebas. Los lectores con un iPhone en el mínimo o cerca de él deberían esperar que los modelos más pequeños del catálogo sean la opción más realista, en lugar de los más grandes.',
+          '**El desarrollador indica iPhone 12 o posterior, y la App Store exige iOS 17.0 o superior.** Según el desarrollador, el mínimo existe porque la inferencia está limitada por la memoria. La ficha incluye también iPadOS 17.0, Apple Vision y Mac con chip M1 o posterior (no verificada para macOS). Los idiomas de la app son inglés y francés, y no aparece en la App Store de China continental.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacidad y funcionamiento offline',
         content: [
-          '**Pocket AI no requiere cuenta ni inicio de sesión.** Dado que la app está diseñada para ejecutar la inferencia completamente en el dispositivo tras descargar un modelo, no hay datos de chat que enviar a un servidor durante el uso normal del chat de texto — es la arquitectura en sí, no solo una política declarada, la que mantiene la conversación en el teléfono.',
-          'La entrada de voz del nivel Pro también se ejecuta en el dispositivo mediante Whisper, según el desarrollador, lo que significa que el audio del dictado se procesa localmente en lugar de enviarse a un servidor de transcripción.',
+          '**Pocket AI no exige cuenta, y el desarrollador afirma que las consultas, respuestas, chats y audio de voz se procesan y guardan en el dispositivo.** Según la [política de privacidad](https://mypocketai.app/privacy), no se envían a un servidor de IA en la nube. La red se usa para descargas, compras, analítica, informes de fallos y los comentarios que envíes.',
+          'La entrada de voz de Pro usa Whisper en el dispositivo, según el desarrollador, así que el dictado se transcribe localmente y no en un servidor.',
         ],
         items: [
-          '**No se requiere cuenta.** La app se puede descargar y usar para chat de texto sin crear un perfil ni iniciar sesión.',
-          '**Offline tras la descarga.** Una vez descargado un modelo, el modo avión no bloquea el chat.',
-          '**Entrada de voz en el dispositivo.** El dictado basado en Whisper del nivel Pro se ejecuta localmente, según el desarrollador, en lugar de mediante una API de transcripción en la nube.',
-          '**App de código cerrado.** Dado que el código de la app no está publicado, sus afirmaciones sobre arquitectura y manejo de datos se basan en las propias declaraciones del desarrollador y en la ficha pública de la App Store, no en una auditoría de código independiente.',
+          '**Sin cuenta.** La app se usa sin crear un perfil ni iniciar sesión.',
+          '**Sin conexión tras la descarga.** Con un modelo descargado, el chat funciona en modo avión.',
+          '**La analítica viene activada.** Eventos sin contenido van a PostHog y Google Analytics, y los fallos a Firebase. Se puede desactivar en los ajustes de privacidad.',
+          '**Etiqueta de privacidad de la App Store.** El desarrollador declara compras, identificadores, datos de uso y diagnósticos como datos vinculados a ti.',
+          '**Código fuente.** El desarrollador dijo a PromptQuorum que es cerrado, así que estas afirmaciones no se han verificado con una auditoría del código.',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: 'La voz del creador',
         content: [
-          'PromptQuorum le pidió a Faisal, el desarrollador de Pocket AI, que describiera la app y el razonamiento detrás de sus decisiones de precio y plataforma. Lo siguiente se presenta como las propias palabras del desarrollador, reorganizado en párrafos para facilitar la lectura, no como una evaluación editorial independiente de PromptQuorum:',
+          'PromptQuorum pidió a Faisal, desarrollador de Pocket AI, que describiera la app. El texto siguiente son sus propias palabras de principios de septiembre de 2026, ligeramente reformateadas; no es la valoración de PromptQuorum. Algunas cifras han cambiado: la App Store menciona ahora 39 modelos y Pro a 9,99 US$, y el plan gratuito tiene límites diarios.',
           '"Pocket AI existe por una pequeña frustración. Cada buena app de modelo local en iPhone me pedía primero algo: una cuenta, una suscripción o comunicación con un servidor. No quería nada de eso.',
           'La app ejecuta modelos de pesos abiertos directamente en el iPhone mediante llama.cpp con aceleración Metal. Qwen, Gemma, Llama, Mistral, Phi y DeepSeek están todos en el catálogo, hoy son 28 modelos. No hay cuenta ni servidor. Una vez descargado un modelo, la app funciona en modo avión: en un avión, en un túnel, o en un teléfono que nunca ha iniciado sesión en nada. La entrada de voz usa Whisper, en el dispositivo, así que el dictado tampoco sale nunca del teléfono.',
           'Los precios siguen la misma idea. La app es gratuita y el desbloqueo Pro cuesta 4,99 $ una sola vez. Sin suscripción. Prefiero vender algo antes que alquilarlo.',
@@ -2200,24 +2295,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Ventaja', 'Qué significa en el uso real', 'Limitación / advertencia'],
         rows: [
           {
-            'Ventaja': 'App base gratuita',
-            'Qué significa en el uso real': 'El chat de texto con el catálogo completo de 28 modelos no cuesta nada y no requiere cuenta.',
-            'Limitación / advertencia': 'La entrada de voz requiere el desbloqueo Pro de pago; no está incluida gratis.',
+            'Ventaja': 'Plan gratuito',
+            'Qué significa en el uso real': 'Probar el chat sin conexión sin pagar ni crear cuenta.',
+            'Limitación / advertencia': '15 mensajes al día, 2 modelos descargados, 3 personas y 3 herramientas.',
           },
           {
-            'Ventaja': 'Desbloqueo Pro de pago único',
-            'Qué significa en el uso real': 'No hay suscripción que rastrear ni cancelar para la función de voz — se paga una sola vez.',
-            'Limitación / advertencia': 'Solo añade entrada de voz; según la propia descripción del desarrollador, no desbloquea modelos ni funciones adicionales más allá de eso.',
+            'Ventaja': 'Pro de pago único',
+            'Qué significa en el uso real': 'Pagas 9,99 US$ una vez; no hay suscripción que cancelar.',
+            'Limitación / advertencia': 'Necesario para uso ilimitado, voz y Daily Brief.',
           },
           {
-            'Ventaja': 'Catálogo de 28 modelos de las principales familias de pesos abiertos',
-            'Qué significa en el uso real': 'Elección entre Qwen, Gemma, Llama, Mistral, Phi y DeepSeek sin tener que buscar archivos de modelo por su cuenta.',
-            'Limitación / advertencia': 'El catálogo está curado por el desarrollador, y esta reseña no ha comparado de forma independiente el rendimiento de los 28 modelos en hardware específico de iPhone.',
+            'Ventaja': 'Catálogo amplio',
+            'Qué significa en el uso real': '39 modelos sin buscar archivos por tu cuenta.',
+            'Limitación / advertencia': 'Lo elige el desarrollador; PromptQuorum no ha probado velocidad ni calidad.',
           },
           {
             'Ventaja': 'Sin cuenta, completamente offline tras la descarga',
             'Qué significa en el uso real': 'El chat funciona en modo avión sin nada que registrar.',
-            'Limitación / advertencia': 'Dado que la app es de código cerrado, las afirmaciones sobre funcionamiento offline y no recopilación de datos se basan en las propias declaraciones del desarrollador, no en una auditoría de código independiente.',
+            'Limitación / advertencia': 'La privacidad se basa en el desarrollador y su política, no en una auditoría del código.',
           },
           {
             'Ventaja': 'llama.cpp con aceleración Metal',
@@ -2234,10 +2329,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': 'Pocket AI - No Internet',
-            'Plataformas': 'Solo iPhone',
-            'Precio': 'Gratis; desbloqueo Pro de pago único para entrada de voz',
-            'Flexibilidad de modelos': 'Catálogo de 28 modelos (Qwen, Gemma, Llama, Mistral, Phi, DeepSeek), según el desarrollador',
-            'Diferencia clave': 'App base gratuita; código cerrado; historial más corto de las apps comparadas aquí',
+            'Plataformas': 'iPhone, iPad, Vision; Mac sin verificar',
+            'Precio': 'Gratis con límites; Pro 9,99 US$ una vez',
+            'Flexibilidad de modelos': '39 modelos según la App Store',
+            'Diferencia clave': 'Límites en el plan gratis; estado de código abierto incierto; en la App Store desde marzo de 2026',
           },
           {
             'App': '[Private LLM](/es/power-local-llm/private-llm-review)',
@@ -2248,10 +2343,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'App': '[PocketPal AI](/es/power-local-llm/pocketpal-ai-review)',
-            'Plataformas': 'iPhone/iPad, con cierto soporte para Android',
+            'Plataformas': 'iPhone, iPad y Android',
             'Precio': 'Gratis, código abierto',
             'Flexibilidad de modelos': 'Cualquier archivo GGUF que el usuario consiga de Hugging Face u otras fuentes',
-            'Diferencia clave': 'Gratis y de código abierto, a diferencia de la app de código cerrado de Pocket AI; requiere más gestión manual de modelos',
+            'Diferencia clave': 'Gratis y de código abierto, con código que puede revisar; requiere más gestión manual de modelos',
           },
           {
             'App': '[Locally AI](/es/power-local-llm/locally-ai-review)',
@@ -2267,17 +2362,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Quién debería usar Pocket AI',
         items: [
-          '**Propietarios de iPhone que quieren una app de chat de IA offline gratuita y sin cuenta.** La app base no cuesta nada y no requiere registro para empezar a chatear con cualquier modelo del catálogo.',
-          '**Lectores que específicamente quieren evitar una suscripción.** Tanto el nivel gratuito como el desbloqueo Pro son de pago único — no hay cargo recurrente en ningún caso.',
-          '**Usuarios que quieren entrada de voz en el dispositivo sin suscripción.** El desbloqueo Pro es una compra única para dictado basado en Whisper que, según el desarrollador, se ejecuta localmente.',
-          '**Lectores que ya están comparando varias apps de IA local para iPhone.** Con un catálogo de 28 modelos de las principales familias de pesos abiertos, Pocket AI es un punto de referencia gratuito razonable junto a apps de pago como Private LLM.',
+          '**Usuarios de iPhone que quieren probar un chat de IA sin conexión y sin cuenta.** El plan gratuito cubre un uso ligero de hasta 15 mensajes al día.',
+          '**Lectores que quieren evitar una suscripción.** Pro es un pago único sin cargos recurrentes.',
+          '**Usuarios que quieren dictado en el dispositivo.** Pro añade voz con Whisper que, según el desarrollador, se ejecuta localmente.',
+          '**Lectores que comparan apps de IA local para iPhone.** Pocket AI es un punto de partida gratuito frente a una app de pago como Private LLM.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Quién no debería usar Pocket AI',
         items: [
-          '**Usuarios de Android, Windows, Mac o Linux.** Pocket AI es una app exclusiva para iPhone; no aparece en Google Play, Microsoft Store, Mac App Store ni en ningún repositorio de paquetes de Linux.',
+          '**Usuarios de Android, Windows o Linux.** Pocket AI es una app de Apple; PromptQuorum no ha encontrado ninguna ficha de este desarrollador en Google Play.',
           '**Propietarios de un iPhone 11 o anterior.** La app requiere un iPhone 12 o más reciente, según el desarrollador, porque la inferencia está limitada por la memoria.',
           '**Lectores que necesitan un historial establecido antes de confiar en una app.** Pocket AI es más nueva en la App Store que alternativas como Private LLM — los lectores que valoran mucho el volumen de reseñas y el historial deberían tenerlo en cuenta.',
           '**Lectores que quieren auditar ellos mismos el código fuente de la app.** Pocket AI es de código cerrado, según el desarrollador. Una alternativa de código abierto como [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) permite una revisión de código independiente.',
@@ -2290,39 +2385,55 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Es gratis Pocket AI - No Internet?',
-            a: 'Sí. La app es gratuita para descargar y usar en chat de texto con cualquier modelo de su catálogo. Vea la sección de Precios arriba para conocer el costo del desbloqueo Pro opcional.',
+            a: 'En parte. La descarga es gratuita y sin cuenta, pero el plan gratuito permite 15 mensajes al día, dos modelos, tres personas y tres herramientas.',
           },
           {
-            q: '¿Quién desarrolla Pocket AI - No Internet?',
-            a: 'Pocket AI está desarrollada por Faisal.',
-          },
-          {
-            q: '¿Qué modelos admite Pocket AI?',
-            a: 'Según el desarrollador, el catálogo de la app incluye 28 modelos de pesos abiertos de las familias Qwen, Gemma, Llama, Mistral, Phi y DeepSeek, ejecutados mediante [llama.cpp](https://github.com/ggml-org/llama.cpp) con aceleración Metal.',
-          },
-          {
-            q: '¿Funciona Pocket AI sin conexión a internet?',
-            a: 'Sí, una vez descargado un modelo. La app solo necesita conexión a internet para descargar un modelo o una actualización de la app; el chat se ejecuta completamente offline después, incluso en modo avión.',
-          },
-          {
-            q: '¿Qué iPhone necesito para ejecutar Pocket AI?',
-            a: 'Un iPhone 12 o más reciente, según el desarrollador. El desarrollador declara que este requisito existe porque la inferencia de modelos está limitada por la memoria — los iPhone más antiguos no tienen suficiente memoria unificada para ejecutar aceptablemente los modelos del catálogo.',
-          },
-          {
-            q: '¿Es Pocket AI - No Internet de código abierto?',
-            a: 'No. El desarrollador declara claramente que la app es de código cerrado.',
+            q: '¿Cuánto cuesta Pocket AI Pro?',
+            a: '9,99 US$ una sola vez en la App Store de EE. UU., sin suscripción. Precio de diciembre de 2026; puede variar según el país.',
           },
           {
             q: '¿Qué incluye el desbloqueo Pro?',
-            a: 'El desbloqueo Pro de pago único (vea Precios arriba) añade entrada de voz Whisper en el dispositivo para dictado. Según la propia descripción del desarrollador, no añade modelos ni funciones adicionales más allá de la entrada de voz.',
+            a: 'Mensajes diarios ilimitados, los 39 modelos, todas las personas y herramientas, voz en el dispositivo, Daily Brief y el mercado completo de instrucciones.',
           },
           {
-            q: '¿Recopila Pocket AI datos personales o requiere una cuenta?',
-            a: 'No se requiere cuenta ni inicio de sesión para usar la app en chat de texto. Dado que la app es de código cerrado, esta reseña se basa en las propias declaraciones del desarrollador y en la ficha pública de la App Store, no en una auditoría de código independiente.',
+            q: '¿Funciona Pocket AI sin wifi?',
+            a: 'Sí, una vez descargado un modelo. El chat funciona entonces en modo avión. Necesitas conexión para descargar modelos o voces y para comprar Pro.',
+          },
+          {
+            q: '¿Dónde guarda Pocket AI los datos?',
+            a: 'Según el desarrollador, chats, consultas, audio y datos de Daily Brief quedan en el almacenamiento privado de la app. La analítica sin contenido y los fallos se envían por defecto y pueden desactivarse.',
+          },
+          {
+            q: '¿Quién está detrás de Pocket AI?',
+            a: 'La App Store indica a Faisal Ali Siddiqui como desarrollador y vendedor.',
+          },
+          {
+            q: '¿Qué modelos admite Pocket AI?',
+            a: 'La App Store menciona 39, entre ellos Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi y destilados de DeepSeek, ejecutados con [llama.cpp](https://github.com/ggml-org/llama.cpp).',
+          },
+          {
+            q: '¿En qué dispositivos funciona Pocket AI?',
+            a: 'El desarrollador indica iPhone 12 o posterior. La ficha exige iOS o iPadOS 17.0 e incluye Apple Vision y Mac con M1 o posterior (no verificada para macOS).',
+          },
+          {
+            q: '¿Es Pocket AI - No Internet de código abierto?',
+            a: 'No está claro. El desarrollador dijo a PromptQuorum que es cerrado, pero las páginas de licencias y términos de mypocketai.app lo llaman de código abierto. No encontramos enlace a un repositorio.',
+          },
+          {
+            q: '¿Está Pocket AI en español?',
+            a: 'La App Store indica inglés y francés como idiomas de la app. Que un modelo responda bien en español depende del modelo; PromptQuorum no lo ha probado.',
+          },
+          {
+            q: '¿Qué opiniones hay sobre Pocket AI?',
+            a: 'Hay pocas: con la versión 3.3.6, la tienda de EE. UU. muestra 2,8 de 5 con cinco valoraciones y la alemana 5,0 con una. PromptQuorum no ha probado la app.',
+          },
+          {
+            q: '¿Es la grabadora de voz Pocket AI?',
+            a: 'No. La grabadora Pocket de [heypocket.com](https://heypocket.com/) es un producto físico aparte con procesamiento en la nube. Otras apps también se llaman Pocket AI: comprueba el nombre del desarrollador antes de descargar.',
           },
           {
             q: '¿Cómo se compara Pocket AI con Private LLM o PocketPal AI?',
-            a: 'Pocket AI es gratuita con un desbloqueo de voz de pago opcional de único pago (vea Precios arriba), de código cerrado, y más nueva en la App Store. [Private LLM](/es/power-local-llm/private-llm-review) es una compra única de 4,99 $ desde su lanzamiento, con una biblioteca más grande y establecida de más de 140 modelos. [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) es gratuita y de código abierto, pero requiere conseguir manualmente archivos de modelo GGUF. Elija según si valora más el costo, el tamaño y la madurez de la biblioteca de modelos, o la transparencia del código fuente.',
+            a: 'Pocket AI es gratis con límites y un desbloqueo Pro único. [Private LLM](/es/power-local-llm/private-llm-review) es un pago único de 4,99 US$ con más de 140 modelos. [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) es gratis, de código abierto y también está en Android.',
           },
         ],
       },
@@ -2331,8 +2442,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredicto',
         content: [
           'Pocket AI - No Internet cumple una promesa sencilla: una app gratuita para iPhone que ejecuta modelos de pesos abiertos completamente en el dispositivo mediante llama.cpp, sin cuenta ni comunicación con servidor, distribuida a través de la App Store de Apple en lugar de un sideload o una beta.',
-          'El catálogo de 28 modelos de las familias Qwen, Gemma, Llama, Mistral, Phi y DeepSeek es un punto de partida razonable para una app gratuita, y el propio razonamiento del desarrollador para el mínimo de iPhone 12 —inferencia limitada por la memoria— es una explicación plausible y específica en lugar de un requisito de hardware vago.',
-          'Lo que hace que esta reseña sea cautelosa en lugar de entusiasta es la juventud de la app y su código cerrado: las afirmaciones sobre privacidad y funcionamiento offline se basan en la palabra del desarrollador en lugar de una revisión de código independiente, y la app tiene un historial más corto que alternativas más establecidas.',
+          'El catálogo de 39 modelos abiertos y el chat sin conexión tras la descarga justifican probarla. El plan gratuito se limita a 15 mensajes al día, así que quien la use a menudo tendrá que pagar Pro una vez.',
+          'Dos puntos piden cautela: la privacidad se basa en el desarrollador y su política y no en una auditoría del código, y lo que se afirma sobre el código abierto se contradice. Además, la app está en la App Store solo desde marzo de 2026 y tiene pocas valoraciones.',
           'Los lectores que quieran una app de chat gratuita, sin suscripción, con una historia de privacidad en el dispositivo plausible deberían probarla; los lectores que valoren más un historial establecido en la App Store y un código fuente auditable de forma independiente deberían empezar en su lugar con [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o presupuestar [Private LLM](/es/power-local-llm/private-llm-review).',
         ],
       },
@@ -2340,9 +2451,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Pocket AI - No Internet en la App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) — precio y compatibilidad de plataforma.',
-          '[Sitio oficial de Pocket AI](https://mypocketai.app/) — resumen del producto.',
-          'Correspondencia directa con Faisal, el desarrollador, facilitada a PromptQuorum antes del 8 de septiembre de 2026 — descripción de la app, número de modelos en el catálogo, modelo de precios, razonamiento del requisito de hardware y estado de código abierto.',
+          '[Pocket AI - No Internet en la App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702): precio, límites, modelos, versión y requisitos.',
+          '[Sitio oficial de Pocket AI](https://mypocketai.app/): funciones, tamaños de modelos y guía de dispositivos.',
+          '[Política de privacidad de Pocket AI](https://mypocketai.app/privacy): tratamiento de datos y analítica.',
+          '[Página de licencias de Pocket AI](https://mypocketai.app/licenses): componentes y declaraciones de licencia.',
+          'Correspondencia directa con Faisal, el desarrollador, facilitada a PromptQuorum antes del 8 de septiembre de 2026: declaración del creador y estado de código cerrado.',
         ],
       },
       relatedReading: {
@@ -2361,7 +2474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -2371,9 +2484,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Diferente de muitos aplicativos de IA local para iPhone que só são distribuídos como sideload, beta do TestFlight ou projeto do GitHub para compilar você mesmo, o Pocket AI é distribuído diretamente pela [App Store da Apple](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702). Esta análise aborda o que o aplicativo faz, quanto custa e qual hardware exige.',
     metaDescription:
-      'Análise do Pocket AI - No Internet 2026: aplicativo gratuito para iPhone de chat de IA offline no dispositivo via llama.cpp, desbloqueio Pro pago e único para entrada de voz Whisper, sem assinatura. Preços, requisitos e distribuição na App Store.',
+      'Pocket AI: análise e opiniões. Chat de IA offline no iPhone, grátis com 15 mensagens por dia, Pro em compra única, 39 modelos e privacidade.',
     twitterDescription:
-      'Análise do Pocket AI - No Internet 2026: um aplicativo gratuito para iPhone que executa modelos de pesos abertos no dispositivo via llama.cpp com aceleração Metal. Desbloqueio Pro de pagamento único de US$ 4,99 para entrada de voz Whisper no dispositivo. Sem conta, sem assinatura, funciona no modo avião.',
+      'Pocket AI - No Internet: chat de IA offline no iPhone com llama.cpp e Metal. Plano grátis com limite diário e Pro por US$ 9,99 uma vez, sem assinatura.',
     audience:
       'Usuários de iPhone que estão avaliando um aplicativo de chat de IA local, gratuito e offline — aborda preços, o desbloqueio Pro, famílias de modelos suportadas, requisitos de hardware e comparação com outras análises de aplicativos individuais neste site.',
     readTime: '8 min de leitura',
@@ -2393,33 +2506,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Qwen', 'Gemma', 'Llama', 'Mistral', 'Phi', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone 12'],
     leadAnswerBlock:
-      '**O Pocket AI - No Internet é um aplicativo gratuito para iPhone que executa modelos de IA de pesos abertos totalmente no dispositivo usando [llama.cpp](https://github.com/ggml-org/llama.cpp) com aceleração Metal — sem conta, sem servidor, e utilizável totalmente offline depois que um modelo é baixado.** Criado por Faisal, seu catálogo abrange, segundo o desenvolvedor, 28 modelos das famílias Qwen, Gemma, Llama, Mistral, Phi e DeepSeek. O aplicativo é gratuito para chat de texto; um desbloqueio Pro pago adiciona entrada de voz Whisper no dispositivo. Ele exige um iPhone 12 ou mais recente, algo que o desenvolvedor atribui ao fato de a inferência ser limitada pela memória. Para comparar, veja também a [análise do Private LLM](/pt/power-local-llm/private-llm-review) ou a [análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review).',
+      '**O Pocket AI - No Internet é um app para iPhone que executa modelos de IA de pesos abertos no dispositivo via [llama.cpp](https://github.com/ggml-org/llama.cpp) com aceleração Metal, sem conta e sem servidor de IA na nuvem.** O plano gratuito permite 15 mensagens por dia e dois modelos baixados; o Pro é uma compra única de US$ 9,99 na loja dos EUA, sem assinatura. A App Store cita 39 modelos, entre eles Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi e destilados do DeepSeek. Compare com a [análise do Private LLM](/pt/power-local-llm/private-llm-review) ou a do [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review).',
     quickAnswerTop: {
       en: {
         question: 'Is Pocket AI - No Internet worth downloading?',
         answer:
-          'Yes, if you want a free, no-account iPhone app that runs open-weight AI models fully offline via llama.cpp, and you own an iPhone 12 or newer. The Pro unlock is optional and only adds on-device Whisper voice input — text chat is free (see Pricing below for the cost). Skip it if you need a larger, more mature curated model library or Android/desktop support; compare it against Private LLM or PocketPal AI first.',
+          'Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.',
         bullets: [
-          'Free to download and use for text chat; no account or sign-in required.',
-          'A paid, one-time Pro unlock adds on-device Whisper voice dictation (see Pricing below).',
-          'Runs open-weight models via llama.cpp with Metal acceleration: Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families, 28 models in the catalogue per the developer.',
-          'Works fully offline (airplane mode) once a model is downloaded.',
-          'Requires an iPhone 12 or newer; the app is closed-source, per the developer.',
+          'Free to download; no account or sign-in.',
+          'Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.',
+          'Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.',
+          'Chat works in airplane mode once a model is downloaded.',
+          'The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
       pt: {
         question: 'Vale a pena baixar o Pocket AI - No Internet?',
         answer:
-          'Sim, se você quer um aplicativo gratuito para iPhone, sem conta, que execute modelos de IA de pesos abertos totalmente offline via llama.cpp, e possui um iPhone 12 ou mais recente. O desbloqueio Pro é opcional e adiciona apenas entrada de voz Whisper no dispositivo — o chat de texto é gratuito (preço na seção Preços abaixo). Não vale a pena se você precisa de uma biblioteca de modelos maior e mais madura, ou suporte para Android/desktop; compare primeiro com o Private LLM ou o PocketPal AI.',
+          'Sim, se você quer experimentar um chat de IA offline no iPhone sem criar conta. O plano gratuito tem limites: 15 mensagens por dia e dois modelos baixados. O Pro custa US$ 9,99 uma vez e remove esses limites. Não é indicado se você precisa de Android ou de código auditável; o PromptQuorum não testou o app.',
         bullets: [
-          'Gratuito para baixar e usar em chat de texto; não exige conta ou login.',
-          'Um desbloqueio Pro pago e de pagamento único adiciona ditado por voz Whisper no dispositivo (preço na seção Preços abaixo).',
-          'Executa modelos de pesos abertos via llama.cpp com aceleração Metal: famílias Qwen, Gemma, Llama, Mistral, Phi e DeepSeek, 28 modelos no catálogo segundo o desenvolvedor.',
-          'Funciona totalmente offline (modo avião) depois que um modelo é baixado.',
-          'Exige um iPhone 12 ou mais recente; o aplicativo é de código fechado, segundo o desenvolvedor.',
+          'Download grátis; sem conta nem login.',
+          'Plano gratuito: 15 mensagens por dia, 2 modelos, 3 personas e 3 ferramentas.',
+          'Pro: US$ 9,99 uma vez para mensagens e modelos ilimitados, voz e Daily Brief.',
+          'O chat funciona no modo avião com um modelo baixado.',
+          'O desenvolvedor indica iPhone 12 ou mais recente; a ficha exige iOS 17.0.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2449,7 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'O Pocket AI - No Internet é um aplicativo gratuito para iPhone do desenvolvedor Faisal que executa modelos de IA de pesos abertos (Qwen, Gemma, Llama, Mistral, Phi, DeepSeek) totalmente no dispositivo via llama.cpp com aceleração Metal, distribuído diretamente pela App Store da Apple, com um desbloqueio Pro pago para entrada de voz Whisper no dispositivo.',
+            text: 'O Pocket AI - No Internet é um app para iPhone de Faisal Ali Siddiqui que executa modelos de pesos abertos no dispositivo com llama.cpp e Metal, com plano gratuito de 15 mensagens por dia e desbloqueio Pro único de US$ 9,99.',
           },
           {
             type: 'plain-terms',
@@ -2457,14 +2570,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Preço: gratuito para [baixar](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) e usar em chat de texto; um desbloqueio Pro pago adiciona entrada de voz Whisper no dispositivo (veja Preços abaixo).',
-          'Desenvolvedor: Faisal.',
+          'Preço: [download](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) grátis com 15 mensagens por dia e 2 modelos; Pro por US$ 9,99 uma vez (loja dos EUA, dezembro de 2026).',
+          'Desenvolvedor: Faisal Ali Siddiqui, o vendedor indicado na App Store.',
           'Motor: [llama.cpp](https://github.com/ggml-org/llama.cpp) com aceleração Metal, executado totalmente no dispositivo.',
-          'Catálogo de modelos: 28 modelos, segundo o desenvolvedor, das famílias Qwen, Gemma, Llama, Mistral, Phi e DeepSeek.',
+          'Modelos: 39 modelos abertos segundo a App Store, entre eles Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi e destilados do DeepSeek.',
           'Offline: funciona no modo avião depois que um modelo é baixado; sem conta ou comunicação com servidor para conversar.',
-          'Requisito: iPhone 12 ou mais recente — o desenvolvedor atribui isso ao fato de a inferência ser limitada pela memória.',
-          'Status de código aberto: código fechado, segundo a própria declaração do desenvolvedor.',
-          'Distribuição: disponível diretamente pela [App Store da Apple](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) — pesquisável, revisada pela Apple e atualizada automaticamente, diferente de alguns aplicativos de IA local para iPhone que só são distribuídos como sideload, beta do TestFlight ou projeto do GitHub para compilar você mesmo.',
+          'Requisito: o desenvolvedor indica iPhone 12 ou mais recente; a App Store exige iOS 17.0 ou superior.',
+          'Código aberto: não está claro. O desenvolvedor disse ao PromptQuorum que é fechado; a [página de licenças](https://mypocketai.app/licenses) dele diz código aberto.',
+          'Versão mais recente: 3.3.6 na [App Store da Apple](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702), lançada em 10 de dezembro de 2026.',
         ],
       },
       getItPocketAI: {
@@ -2472,7 +2585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Como obter o Pocket AI',
         content: [
           '**O Pocket AI - No Internet está disponível diretamente na App Store da Apple** — sem sideloading, sem beta do TestFlight, e sem precisar compilar a partir do código-fonte.',
-          'Esta análise complementa o [diretório de software de LLM local](/pt/directory) da PromptQuorum, que indexa ferramentas de IA local em várias plataformas; o Pocket AI ainda não tem sua própria entrada lá.',
+          'O Pocket AI também aparece no [diretório de software de LLM local](/pt/directory) do PromptQuorum, que reúne ferramentas de IA local de várias plataformas.',
         ],
         columns: ['Plataforma', 'Como obter'],
         rows: [
@@ -2487,9 +2600,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pocket-ai',
         title: 'O que é o Pocket AI',
         content: [
-          '**O Pocket AI - No Internet é um aplicativo para iPhone que baixa modelos de linguagem de pesos abertos e os executa diretamente no dispositivo, sem componente de servidor.** Depois que um modelo é baixado, o aplicativo não precisa de conexão com a internet para gerar uma resposta — a inferência é executada localmente por meio do llama.cpp, acelerado pelo framework gráfico Metal da Apple.',
+          '**O Pocket AI - No Internet é um aplicativo para iPhone que baixa modelos de linguagem de pesos abertos e os executa diretamente no dispositivo, sem um modelo na nuvem respondendo.** Depois que um modelo é baixado, o aplicativo não precisa de conexão com a internet para gerar uma resposta — a inferência é executada localmente por meio do llama.cpp, acelerado pelo framework gráfico Metal da Apple.',
           'Segundo o desenvolvedor, a motivação foi que outros aplicativos de modelos locais para iPhone geralmente exigiam uma conta, uma assinatura ou comunicação com servidor antes de permitir conversar — o Pocket AI foi projetado para não precisar de nada disso.',
-          'Esta análise se baseia na própria descrição do desenvolvedor sobre a arquitetura e o catálogo de modelos do aplicativo, e na ficha pública da App Store, e não em uma auditoria de código independente — o aplicativo é de código fechado (veja a seção Privacidade abaixo).',
+          'Esta análise se baseia na própria descrição do desenvolvedor sobre a arquitetura e o catálogo de modelos do aplicativo, e na ficha pública da App Store, e não em uma auditoria de código independente — segundo o desenvolvedor, o aplicativo é de código fechado (veja a seção Privacidade abaixo).',
         ],
       },
       howToGetStarted: {
@@ -2505,7 +2618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Escolher um modelo do catálogo',
-            whyItMatters: 'Escolha um modelo no catálogo dentro do aplicativo, com 28 modelos das famílias Qwen, Gemma, Llama, Mistral, Phi e DeepSeek, segundo o desenvolvedor.',
+            whyItMatters: 'Escolha um modelo no catálogo do app. O plano gratuito mantém dois modelos baixados; para iPhone 12 e 13 o desenvolvedor recomenda modelos leves.',
           },
           {
             title: 'Baixar o modelo',
@@ -2516,8 +2629,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: 'Depois que o modelo é baixado, ative o modo avião para verificar você mesmo a alegação de funcionamento offline. O chat é executado via llama.cpp com aceleração Metal, totalmente no dispositivo.',
           },
           {
-            title: 'Opcional: desbloquear o Pro para entrada de voz',
-            whyItMatters: 'Pule esta etapa se o chat de texto for suficiente — a entrada de voz é a única coisa que ela adiciona. Uma compra única dentro do aplicativo desbloqueia o ditado Whisper no dispositivo para quem quiser (veja Preços abaixo).',
+            title: 'Opcional: desbloquear o Pro',
+            whyItMatters: 'Pule se 15 mensagens por dia e dois modelos bastam. Uma compra única remove os dois limites e adiciona voz, Daily Brief e todas as personas e ferramentas.',
           },
         ],
         note: 'Os tamanhos exatos de download e a lista atual de modelos podem mudar entre atualizações da App Store — confirme os detalhes atuais no próprio catálogo de modelos do aplicativo antes de se comprometer com um download grande em um plano de dados limitado.',
@@ -2527,19 +2640,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preços: aplicativo gratuito, desbloqueio Pro único',
         itemHeadings: true,
         content: [
-          '**O Pocket AI - No Internet é gratuito para baixar e usar em chat de texto.** Uma compra dentro do aplicativo de pagamento único de US$ 4,99 desbloqueia o nível Pro, que adiciona entrada de voz Whisper no dispositivo. Nem o aplicativo básico nem o desbloqueio Pro têm assinatura.',
+          '**O Pocket AI - No Internet pode ser baixado de graça, com limites diários.** O Pro é uma compra vitalícia única de US$ 9,99 na App Store dos EUA, sem assinatura. Preço de dezembro de 2026; no seu país pode ser diferente.',
         ],
         columns: ['O que você paga', 'O que cobre', 'O que não inclui'],
         rows: [
           {
-            'O que você paga': 'Gratuito',
-            'O que cobre': 'Chat de texto completo com qualquer modelo do catálogo de 28 modelos, totalmente offline após o download',
-            'O que não inclui': 'Entrada de voz Whisper no dispositivo, que exige o desbloqueio Pro',
+            'O que você paga': 'Grátis',
+            'O que cobre': '15 mensagens por dia, 2 modelos baixados, 3 personas, 3 ferramentas e chat offline',
+            'O que não inclui': 'Voz, Daily Brief, o mercado completo e os 39 modelos',
           },
           {
-            'O que você paga': 'US$ 4,99 (pagamento único)',
-            'O que cobre': 'Entrada de voz Whisper no dispositivo adicionada ao nível gratuito — sem assinatura',
-            'O que não inclui': 'Qualquer custo recorrente — esta é uma compra única, não uma assinatura',
+            'O que você paga': 'US$ 9,99 (uma vez)',
+            'O que cobre': 'Mensagens e modelos ilimitados, todas as personas e ferramentas, voz, Daily Brief e mercado',
+            'O que não inclui': 'Nenhum custo recorrente: é uma compra única',
           },
         ],
         note: 'Os preços da App Store podem mudar sem aviso prévio e variar de acordo com a região. Confirme o preço atual na [ficha da App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) antes de comprar.',
@@ -2548,37 +2661,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: 'Modelos suportados',
         content: [
-          '**O catálogo do Pocket AI inclui, segundo o desenvolvedor, 28 modelos de pesos abertos das famílias Qwen, Gemma, Llama, Mistral, Phi e DeepSeek.** Esse número vem diretamente do desenvolvedor e foi revisado para cima durante o contato com a PromptQuorum, em relação a uma descrição inicial de "mais de 25" modelos — o catálogo do aplicativo parece estar em expansão ativa, e não fixo.',
-          'Os modelos são executados via [llama.cpp](https://github.com/ggml-org/llama.cpp), um motor de inferência de código aberto, com o framework gráfico Metal da Apple fornecendo aceleração de GPU no dispositivo. O desenvolvedor não publicou números de benchmark verificados de forma independente para combinações específicas de modelo/dispositivo no momento desta análise; leitores com necessidades críticas de desempenho devem testar um modelo específico no próprio iPhone antes de confiar nele.',
+          '**A App Store cita 39 modelos abertos, entre eles Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi e destilados do DeepSeek.** O site do desenvolvedor informa downloads de cerca de 460 MB a 2,7 GB com quantização Q4_K_M. O número cresceu: em setembro de 2026 o desenvolvedor informou 28 ao PromptQuorum.',
+          'Os modelos rodam com [llama.cpp](https://github.com/ggml-org/llama.cpp), um motor de inferência de código aberto, e com o Metal da Apple para aceleração por GPU. O site do desenvolvedor publica números próprios de velocidade; o PromptQuorum não os testou, então experimente um modelo no seu iPhone.',
         ],
       },
       requirements: {
         id: 'requirements',
         title: 'Requisitos: por que é preciso iPhone 12 ou mais recente',
         content: [
-          '**O Pocket AI exige um iPhone 12 ou mais recente.** Segundo o desenvolvedor, esse piso existe porque a inferência de modelos é limitada pela memória — executar um modelo de linguagem no dispositivo exige memória unificada suficiente para conter os pesos do modelo e o contexto de trabalho, e iPhones mais antigos não têm memória suficiente para executar os modelos do catálogo de forma aceitável.',
-          'Esse é o raciocínio do próprio desenvolvedor, não um limite verificado de forma independente por benchmarks. Leitores com um iPhone no limite mínimo ou próximo dele devem esperar que os modelos menores do catálogo sejam a escolha mais realista, em vez dos maiores.',
+          '**O desenvolvedor indica iPhone 12 ou mais recente, e a App Store exige iOS 17.0 ou superior.** Segundo o desenvolvedor, o mínimo existe porque a inferência é limitada pela memória. A ficha inclui também iPadOS 17.0, Apple Vision e Macs com chip M1 ou posterior (não verificada para macOS). Os idiomas do app são inglês e francês, e ele não aparece na App Store da China continental.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacidade e funcionamento offline',
         content: [
-          '**O Pocket AI não exige conta nem login.** Como o aplicativo é projetado para executar a inferência totalmente no dispositivo depois de baixar um modelo, não há dados de chat a enviar a um servidor durante o uso normal do chat de texto — é a própria arquitetura, e não apenas uma política declarada, que mantém a conversa no telefone.',
-          'A entrada de voz do nível Pro também é executada no dispositivo via Whisper, segundo o desenvolvedor, o que significa que o áudio do ditado é processado localmente, em vez de enviado a um servidor de transcrição.',
+          '**O Pocket AI não exige conta, e o desenvolvedor afirma que prompts, respostas, conversas e áudio de voz são processados e guardados no dispositivo.** Segundo a [política de privacidade](https://mypocketai.app/privacy), eles não são enviados a um servidor de IA na nuvem. A rede é usada para downloads, compras, estatísticas, relatórios de falhas e o feedback que você enviar.',
+          'A entrada de voz do Pro usa o Whisper no dispositivo, segundo o desenvolvedor, então o ditado é transcrito localmente e não em um servidor.',
         ],
         items: [
-          '**Nenhuma conta necessária.** O aplicativo pode ser baixado e usado para chat de texto sem criar um perfil ou fazer login.',
-          '**Offline após o download.** Depois que um modelo é baixado, o modo avião não bloqueia o chat.',
-          '**Entrada de voz no dispositivo.** O ditado baseado em Whisper do nível Pro é executado localmente, segundo o desenvolvedor, em vez de por meio de uma API de transcrição na nuvem.',
-          '**Aplicativo de código fechado.** Como o código do aplicativo não é publicado, suas alegações sobre arquitetura e tratamento de dados se baseiam nas próprias declarações do desenvolvedor e na ficha pública da App Store, não em uma auditoria de código independente.',
+          '**Sem conta.** O app pode ser usado sem criar perfil nem fazer login.',
+          '**Offline após o download.** Com um modelo baixado, o chat funciona no modo avião.',
+          '**Estatísticas vêm ativadas.** Eventos sem conteúdo vão para o PostHog e o Google Analytics, e falhas para o Firebase. Dá para desligar nos ajustes de privacidade.',
+          '**Rótulo de privacidade da App Store.** O desenvolvedor declara compras, identificadores, dados de uso e diagnósticos como dados vinculados a você.',
+          '**Código-fonte.** O desenvolvedor disse ao PromptQuorum que é fechado, então essas afirmações não foram verificadas por auditoria de código.',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: 'A palavra do criador',
         content: [
-          'A PromptQuorum pediu a Faisal, o desenvolvedor do Pocket AI, que descrevesse o aplicativo e o raciocínio por trás de suas decisões de preço e plataforma. O que se segue é apresentado como as próprias palavras do desenvolvedor, reorganizadas em parágrafos para facilitar a leitura, e não como uma avaliação editorial independente da PromptQuorum:',
+          'O PromptQuorum pediu a Faisal, desenvolvedor do Pocket AI, que descrevesse o app. O texto abaixo traz as palavras dele, do início de setembro de 2026, levemente reformatadas; não é a avaliação do PromptQuorum. Alguns números mudaram: a App Store agora cita 39 modelos e o Pro a US$ 9,99, e o plano gratuito tem limites diários.',
           '"O Pocket AI existe por causa de uma pequena frustração. Todo bom aplicativo de modelo local no iPhone me pedia algo antes de tudo: uma conta, uma assinatura ou comunicação com um servidor. Eu não queria nada disso.',
           'O aplicativo executa modelos de pesos abertos diretamente no iPhone por meio do llama.cpp com aceleração Metal. Qwen, Gemma, Llama, Mistral, Phi e DeepSeek estão todos no catálogo, hoje são 28 modelos. Não há conta nem servidor. Depois que um modelo é baixado, o aplicativo funciona no modo avião: em um avião, em um túnel, ou em um telefone que nunca fez login em nada. A entrada de voz usa o Whisper, no dispositivo, então o ditado também nunca sai do telefone.',
           'O preço segue a mesma ideia. O aplicativo é gratuito e o desbloqueio Pro custa US$ 4,99 uma única vez. Sem assinatura. Prefiro vender uma coisa a alugá-la.',
@@ -2594,24 +2707,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Benefício', 'O que significa no uso real', 'Limitação / ressalva'],
         rows: [
           {
-            'Benefício': 'Aplicativo básico gratuito',
-            'O que significa no uso real': 'O chat de texto com o catálogo completo de 28 modelos não custa nada e não exige conta.',
-            'Limitação / ressalva': 'A entrada de voz exige o desbloqueio Pro pago; não é incluída gratuitamente.',
+            'Benefício': 'Plano gratuito',
+            'O que significa no uso real': 'Experimentar o chat offline sem pagar nem criar conta.',
+            'Limitação / ressalva': '15 mensagens por dia, 2 modelos baixados, 3 personas e 3 ferramentas.',
           },
           {
-            'Benefício': 'Desbloqueio Pro pago e único',
-            'O que significa no uso real': 'Nenhuma assinatura para acompanhar ou cancelar para a função de voz — pague uma vez.',
-            'Limitação / ressalva': 'Segundo a própria descrição do desenvolvedor, ele adiciona apenas entrada de voz; não desbloqueia modelos ou recursos adicionais além disso.',
+            'Benefício': 'Pro em compra única',
+            'O que significa no uso real': 'Pague US$ 9,99 uma vez; não há assinatura para cancelar.',
+            'Limitação / ressalva': 'Necessário para uso ilimitado, voz e Daily Brief.',
           },
           {
-            'Benefício': 'Catálogo de 28 modelos das principais famílias de pesos abertos',
-            'O que significa no uso real': 'Escolha entre Qwen, Gemma, Llama, Mistral, Phi e DeepSeek sem precisar procurar arquivos de modelo por conta própria.',
-            'Limitação / ressalva': 'O catálogo é selecionado pelo desenvolvedor, e esta análise não testou de forma independente o desempenho de todos os 28 modelos em hardware específico do iPhone.',
+            'Benefício': 'Catálogo amplo',
+            'O que significa no uso real': '39 modelos sem procurar arquivos por conta própria.',
+            'Limitação / ressalva': 'A lista é do desenvolvedor; o PromptQuorum não testou velocidade nem qualidade.',
           },
           {
             'Benefício': 'Sem conta, totalmente offline após o download',
             'O que significa no uso real': 'O chat funciona no modo avião sem nada para se inscrever.',
-            'Limitação / ressalva': 'Como o aplicativo é de código fechado, as alegações de funcionamento offline e não coleta de dados se baseiam nas próprias declarações do desenvolvedor, e não em uma auditoria de código independente.',
+            'Limitação / ressalva': 'A privacidade se apoia no desenvolvedor e na política dele, não em auditoria de código.',
           },
           {
             'Benefício': 'llama.cpp com aceleração Metal',
@@ -2628,10 +2741,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Aplicativo': 'Pocket AI - No Internet',
-            'Plataformas': 'Apenas iPhone',
-            'Preço': 'Gratuito; desbloqueio Pro pago e único para entrada de voz',
-            'Flexibilidade de modelos': 'Catálogo de 28 modelos (Qwen, Gemma, Llama, Mistral, Phi, DeepSeek), segundo o desenvolvedor',
-            'Diferença-chave': 'Aplicativo básico gratuito; código fechado; histórico mais curto entre os aplicativos comparados aqui',
+            'Plataformas': 'iPhone, iPad, Vision; Mac não verificado',
+            'Preço': 'Grátis com limites; Pro US$ 9,99 uma vez',
+            'Flexibilidade de modelos': '39 modelos segundo a App Store',
+            'Diferença-chave': 'Limites no plano grátis; status de código aberto incerto; na App Store desde março de 2026',
           },
           {
             'Aplicativo': '[Private LLM](/pt/power-local-llm/private-llm-review)',
@@ -2642,10 +2755,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Aplicativo': '[PocketPal AI](/pt/power-local-llm/pocketpal-ai-review)',
-            'Plataformas': 'iPhone/iPad, com algum suporte a Android',
+            'Plataformas': 'iPhone, iPad e Android',
             'Preço': 'Gratuito, código aberto',
             'Flexibilidade de modelos': 'Qualquer arquivo GGUF que o usuário obtenha do Hugging Face ou de outro lugar',
-            'Diferença-chave': 'Gratuito e de código aberto, ao contrário do aplicativo de código fechado do Pocket AI; exige mais gerenciamento manual de modelos',
+            'Diferença-chave': 'Gratuito e de código aberto, com código que pode ser inspecionado; exige mais gerenciamento manual de modelos',
           },
           {
             'Aplicativo': '[Locally AI](/pt/power-local-llm/locally-ai-review)',
@@ -2661,17 +2774,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Quem deveria usar o Pocket AI',
         items: [
-          '**Proprietários de iPhone que querem um aplicativo de chat de IA offline gratuito e sem conta.** O aplicativo básico não custa nada e não exige cadastro para começar a conversar com qualquer modelo do catálogo.',
-          '**Leitores que especificamente querem evitar uma assinatura.** Tanto o nível gratuito quanto o desbloqueio Pro são pagamentos únicos — sem cobrança recorrente em nenhum dos casos.',
-          '**Usuários que querem entrada de voz no dispositivo sem assinatura.** O desbloqueio Pro é uma compra única para ditado baseado em Whisper que, segundo o desenvolvedor, é executado localmente.',
-          '**Leitores que já estão comparando vários aplicativos de IA local para iPhone.** Com um catálogo de 28 modelos das principais famílias de pesos abertos, o Pocket AI é um ponto de comparação gratuito razoável ao lado de aplicativos pagos como o Private LLM.',
+          '**Donos de iPhone que querem experimentar um chat de IA offline sem conta.** O plano gratuito cobre uso leve de até 15 mensagens por dia.',
+          '**Leitores que querem evitar assinatura.** O Pro é uma compra única sem cobranças recorrentes.',
+          '**Usuários que querem ditado no dispositivo.** O Pro adiciona voz com Whisper que, segundo o desenvolvedor, roda localmente.',
+          '**Leitores que comparam apps de IA local para iPhone.** O Pocket AI é um ponto de partida grátis diante de um app pago como o Private LLM.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Quem não deveria usar o Pocket AI',
         items: [
-          '**Usuários de Android, Windows, Mac ou Linux.** O Pocket AI é um aplicativo exclusivo para iPhone; não há listagem na Google Play, na Microsoft Store, na Mac App Store ou em qualquer repositório de pacotes Linux.',
+          '**Usuários de Android, Windows ou Linux.** O Pocket AI é um app da Apple; o PromptQuorum não encontrou ficha deste desenvolvedor no Google Play.',
           '**Proprietários de um iPhone 11 ou modelo anterior.** O aplicativo exige um iPhone 12 ou mais recente, segundo o desenvolvedor, porque a inferência é limitada pela memória.',
           '**Leitores que precisam de um histórico estabelecido antes de confiar em um aplicativo.** O Pocket AI é mais novo na App Store do que alternativas como o Private LLM — leitores que valorizam muito o volume de avaliações e o histórico devem levar isso em conta.',
           '**Leitores que querem auditar o código-fonte do aplicativo por conta própria.** O Pocket AI é de código fechado, segundo o desenvolvedor. Uma alternativa de código aberto como o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) permite uma revisão de código independente.',
@@ -2683,40 +2796,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           {
-            q: 'O Pocket AI - No Internet é gratuito?',
-            a: 'Sim. O aplicativo é gratuito para baixar e usar em chat de texto com qualquer modelo do seu catálogo. Veja a seção Preços acima para o custo do desbloqueio Pro opcional.',
+            q: 'O Pocket AI - No Internet é grátis?',
+            a: 'Em parte. O download é grátis e sem conta, mas o plano gratuito permite 15 mensagens por dia, dois modelos, três personas e três ferramentas.',
           },
           {
-            q: 'Quem desenvolve o Pocket AI - No Internet?',
-            a: 'O Pocket AI é desenvolvido por Faisal.',
+            q: 'Quanto custa o Pocket AI Pro?',
+            a: 'US$ 9,99 uma única vez na App Store dos EUA, sem assinatura. Preço de dezembro de 2026; pode variar conforme o país.',
+          },
+          {
+            q: 'O que o desbloqueio Pro inclui?',
+            a: 'Mensagens diárias ilimitadas, os 39 modelos, todas as personas e ferramentas, voz no dispositivo, Daily Brief e o mercado completo de instruções.',
+          },
+          {
+            q: 'O Pocket AI funciona sem wifi?',
+            a: 'Sim, depois de baixar um modelo. O chat funciona então no modo avião. A conexão é necessária para baixar modelos ou vozes e para comprar o Pro.',
+          },
+          {
+            q: 'Onde o Pocket AI armazena os dados?',
+            a: 'Segundo o desenvolvedor, conversas, prompts, áudio e dados do Daily Brief ficam no armazenamento privado do app. Estatísticas sem conteúdo e falhas são enviadas por padrão e podem ser desativadas.',
+          },
+          {
+            q: 'Quem está por trás do Pocket AI?',
+            a: 'A App Store indica Faisal Ali Siddiqui como desenvolvedor e vendedor.',
           },
           {
             q: 'Quais modelos o Pocket AI suporta?',
-            a: 'Segundo o desenvolvedor, o catálogo do aplicativo inclui 28 modelos de pesos abertos das famílias Qwen, Gemma, Llama, Mistral, Phi e DeepSeek, executados via [llama.cpp](https://github.com/ggml-org/llama.cpp) com aceleração Metal.',
+            a: 'A App Store cita 39, entre eles Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi e destilados do DeepSeek, executados com [llama.cpp](https://github.com/ggml-org/llama.cpp).',
           },
           {
-            q: 'O Pocket AI funciona sem conexão com a internet?',
-            a: 'Sim, depois que um modelo é baixado. O aplicativo só precisa de conexão com a internet para baixar um modelo ou uma atualização do aplicativo; o chat funciona totalmente offline depois disso, inclusive no modo avião.',
-          },
-          {
-            q: 'Qual iPhone eu preciso para usar o Pocket AI?',
-            a: 'Um iPhone 12 ou mais recente, segundo o desenvolvedor. O desenvolvedor declara que essa exigência existe porque a inferência de modelos é limitada pela memória — iPhones mais antigos não têm memória unificada suficiente para executar os modelos do catálogo de forma aceitável.',
+            q: 'Em quais aparelhos o Pocket AI roda?',
+            a: 'O desenvolvedor indica iPhone 12 ou mais recente. A ficha exige iOS ou iPadOS 17.0 e inclui Apple Vision e Macs com M1 ou posterior (não verificada para macOS).',
           },
           {
             q: 'O Pocket AI - No Internet é de código aberto?',
-            a: 'Não. O desenvolvedor declara claramente que o aplicativo é de código fechado.',
+            a: 'Não está claro. O desenvolvedor disse ao PromptQuorum que é fechado, mas as páginas de licenças e termos de mypocketai.app dizem código aberto. Não encontramos link para um repositório.',
           },
           {
-            q: 'O que está incluído no desbloqueio Pro?',
-            a: 'O desbloqueio Pro pago e único (veja Preços acima) adiciona entrada de voz Whisper no dispositivo para ditado. Segundo a própria descrição do desenvolvedor, ele não adiciona modelos ou recursos adicionais além da entrada de voz.',
+            q: 'O Pocket AI está em português?',
+            a: 'A App Store indica inglês e francês como idiomas do app. Se um modelo responde bem em português depende do modelo; o PromptQuorum não testou isso.',
           },
           {
-            q: 'O Pocket AI coleta dados pessoais ou exige uma conta?',
-            a: 'Nenhuma conta ou login é necessário para usar o aplicativo em chat de texto. Como o aplicativo é de código fechado, esta análise se baseia nas próprias declarações do desenvolvedor e na ficha pública da App Store, não em uma auditoria de código independente.',
+            q: 'Quais são as opiniões sobre o Pocket AI?',
+            a: 'São poucas: na versão 3.3.6, a loja dos EUA mostra 2,8 de 5 com cinco avaliações e a alemã 5,0 com uma. O PromptQuorum não testou o app.',
+          },
+          {
+            q: 'É o gravador de voz Pocket AI?',
+            a: 'Não. O gravador Pocket de [heypocket.com](https://heypocket.com/) é um produto físico separado, com processamento na nuvem. Outros apps também se chamam Pocket AI: confira o nome do desenvolvedor antes de baixar.',
           },
           {
             q: 'Como o Pocket AI se compara ao Private LLM ou ao PocketPal AI?',
-            a: 'O Pocket AI é gratuito, com um desbloqueio de voz pago e opcional de pagamento único (veja Preços acima), de código fechado, e mais novo na App Store. O [Private LLM](/pt/power-local-llm/private-llm-review) é uma compra única de US$ 4,99 desde o lançamento, com uma biblioteca maior e mais estabelecida de mais de 140 modelos. O [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) é gratuito e de código aberto, mas exige obter manualmente arquivos de modelo GGUF. Escolha com base no que você mais valoriza: custo, tamanho e maturidade da biblioteca de modelos, ou transparência do código-fonte.',
+            a: 'O Pocket AI é grátis com limites e um desbloqueio Pro único. O [Private LLM](/pt/power-local-llm/private-llm-review) é uma compra única de US$ 4,99 com mais de 140 modelos. O [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) é grátis, de código aberto e também está no Android.',
           },
         ],
       },
@@ -2725,8 +2854,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredito',
         content: [
           'O Pocket AI - No Internet cumpre uma promessa simples: um aplicativo gratuito para iPhone que executa modelos de pesos abertos totalmente no dispositivo via llama.cpp, sem conta e sem comunicação com servidor, distribuído pela App Store da Apple em vez de sideload ou versão beta.',
-          'O catálogo de 28 modelos das famílias Qwen, Gemma, Llama, Mistral, Phi e DeepSeek é um ponto de partida razoável para um aplicativo gratuito, e o próprio raciocínio do desenvolvedor para o mínimo de iPhone 12 — inferência limitada pela memória — é uma explicação plausível e específica, em vez de uma exigência vaga de hardware.',
-          'O que mantém esta análise cautelosa em vez de entusiasmada é a pouca idade do aplicativo e seu código fechado: as alegações sobre privacidade e funcionamento offline se baseiam na palavra do desenvolvedor, e não em uma revisão de código independente, e o aplicativo tem um histórico mais curto do que alternativas mais estabelecidas.',
+          'O catálogo de 39 modelos abertos e o chat offline após o download justificam um teste. O plano gratuito se limita a 15 mensagens por dia, então quem usa com frequência terá de pagar o Pro uma vez.',
+          'Dois pontos pedem cautela: a privacidade se apoia no desenvolvedor e na política dele, não em auditoria de código, e o que se diz sobre código aberto se contradiz. Além disso, o app está na App Store só desde março de 2026 e tem poucas avaliações.',
           'Leitores que querem um aplicativo de chat gratuito, sem assinatura, com uma história de privacidade plausível no dispositivo deveriam experimentá-lo; leitores que valorizam mais um histórico estabelecido na App Store e um código-fonte auditável de forma independente deveriam começar com o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou reservar orçamento para o [Private LLM](/pt/power-local-llm/private-llm-review).',
         ],
       },
@@ -2734,9 +2863,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Pocket AI - No Internet na App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) — preço e compatibilidade de plataforma.',
-          '[Site oficial do Pocket AI](https://mypocketai.app/) — visão geral do produto.',
-          'Correspondência direta com Faisal, o desenvolvedor, fornecida à PromptQuorum antes de 8 de setembro de 2026 — descrição do aplicativo, número de modelos no catálogo, modelo de preços, raciocínio sobre o requisito de hardware e status de código aberto.',
+          '[Pocket AI - No Internet na App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702): preço, limites, modelos, versão e requisitos.',
+          '[Site oficial do Pocket AI](https://mypocketai.app/): recursos, tamanhos de modelos e orientação sobre aparelhos.',
+          '[Política de privacidade do Pocket AI](https://mypocketai.app/privacy): tratamento de dados e estatísticas.',
+          '[Página de licenças do Pocket AI](https://mypocketai.app/licenses): componentes e declarações de licença.',
+          'Correspondência direta com Faisal, o desenvolvedor, fornecida ao PromptQuorum antes de 8 de setembro de 2026: declaração do criador e status de código fechado.',
         ],
       },
       relatedReading: {
@@ -2755,7 +2886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -2765,9 +2896,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'وعلى عكس العديد من تطبيقات الذكاء الاصطناعي المحلية لآيفون التي لا تُوزَّع إلا كتثبيت جانبي أو نسخة تجريبية عبر TestFlight أو مشروع GitHub يبنيه المستخدم بنفسه، يُوزَّع Pocket AI مباشرة عبر [متجر تطبيقات آبل](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702). تتناول هذه المراجعة ما يفعله التطبيق، وتكلفته، والأجهزة المطلوبة.',
     metaDescription:
-      'مراجعة Pocket AI - No Internet 2026: تطبيق آيفون مجاني للدردشة بالذكاء الاصطناعي دون إنترنت على الجهاز عبر llama.cpp، فتح Pro مدفوع لمرة واحدة لإدخال الصوت عبر Whisper، دون اشتراك. الأسعار والمتطلبات والتوزيع عبر متجر التطبيقات.',
+      'مراجعة Pocket AI - No Internet: دردشة ذكاء اصطناعي على آيفون دون إنترنت، 15 رسالة يوميًا مجانًا، وPro بشراء لمرة واحدة، و39 نموذجًا والخصوصية.',
     twitterDescription:
-      'مراجعة Pocket AI - No Internet 2026: تطبيق آيفون مجاني يشغّل نماذج مفتوحة الأوزان على الجهاز عبر llama.cpp مع تسريع Metal. فتح Pro بدفعة واحدة قدرها 4.99 دولار لإدخال الصوت عبر Whisper على الجهاز. دون حساب، ودون اشتراك، ويعمل في وضع الطيران.',
+      'Pocket AI - No Internet: دردشة على آيفون دون إنترنت عبر llama.cpp وMetal. خطة مجانية بحد يومي، وPro بسعر 39.99 ر.س لمرة واحدة دون اشتراك.',
     audience:
       'مستخدمو آيفون الذين يفكرون في تطبيق دردشة ذكاء اصطناعي محلي مجاني ويعمل دون إنترنت — يغطي الأسعار، وفتح Pro، وعائلات النماذج المدعومة، ومتطلبات الأجهزة، والمقارنة مع مراجعات تطبيقات فردية أخرى على هذا الموقع.',
     readTime: '8 دقائق للقراءة',
@@ -2787,33 +2918,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Qwen', 'Gemma', 'Llama', 'Mistral', 'Phi', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone 12'],
     leadAnswerBlock:
-      '**Pocket AI - No Internet تطبيق مجاني لآيفون يشغّل نماذج ذكاء اصطناعي مفتوحة الأوزان بالكامل على الجهاز باستخدام [llama.cpp](https://github.com/ggml-org/llama.cpp) مع تسريع Metal — دون حساب، ودون خادم، ويمكن استخدامه بالكامل دون إنترنت بمجرد تنزيل نموذج.** من تطوير فيصل، وتضم مكتبته وفق المطوّر 28 نموذجًا من عائلات Qwen وGemma وLlama وMistral وPhi وDeepSeek. التطبيق مجاني للدردشة النصية؛ ويضيف فتح Pro مدفوع إدخال صوت Whisper على الجهاز. يتطلب آيفون 12 أو أحدث، وهو ما يعزوه المطوّر إلى كون الاستدلال محدودًا بحجم الذاكرة. للمقارنة، راجع أيضًا [مراجعة Private LLM](/ar/power-local-llm/private-llm-review) أو [مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review).',
+      '**‏Pocket AI - No Internet تطبيق آيفون يشغّل نماذج ذكاء اصطناعي مفتوحة الأوزان على الجهاز عبر [llama.cpp](https://github.com/ggml-org/llama.cpp) مع تسريع Metal، دون حساب ودون خادم ذكاء اصطناعي سحابي.** تتيح الخطة المجانية 15 رسالة يوميًا ونموذجين منزّلين؛ وPro شراء لمرة واحدة بسعر 39.99 ر.س دون اشتراك. يذكر App Store 39 نموذجًا منها Qwen وLlama وGemma وSmolLM وMinistral وGranite وPhi ونسخ DeepSeek المقطّرة. قارنه بـ[مراجعة Private LLM](/ar/power-local-llm/private-llm-review) أو [مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review).',
     quickAnswerTop: {
       en: {
         question: 'Is Pocket AI - No Internet worth downloading?',
         answer:
-          'Yes, if you want a free, no-account iPhone app that runs open-weight AI models fully offline via llama.cpp, and you own an iPhone 12 or newer. The Pro unlock is optional and only adds on-device Whisper voice input — text chat is free (see Pricing below for the cost). Skip it if you need a larger, more mature curated model library or Android/desktop support; compare it against Private LLM or PocketPal AI first.',
+          'Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.',
         bullets: [
-          'Free to download and use for text chat; no account or sign-in required.',
-          'A paid, one-time Pro unlock adds on-device Whisper voice dictation (see Pricing below).',
-          'Runs open-weight models via llama.cpp with Metal acceleration: Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families, 28 models in the catalogue per the developer.',
-          'Works fully offline (airplane mode) once a model is downloaded.',
-          'Requires an iPhone 12 or newer; the app is closed-source, per the developer.',
+          'Free to download; no account or sign-in.',
+          'Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.',
+          'Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.',
+          'Chat works in airplane mode once a model is downloaded.',
+          'The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
       ar: {
         question: 'هل يستحق تطبيق Pocket AI - No Internet التنزيل؟',
         answer:
-          'نعم، إذا كنت تريد تطبيق آيفون مجانيًا ودون حساب يشغّل نماذج ذكاء اصطناعي مفتوحة الأوزان دون إنترنت بالكامل عبر llama.cpp، وتمتلك آيفون 12 أو أحدث. فتح Pro اختياري ويضيف فقط إدخال صوت Whisper على الجهاز — الدردشة النصية مجانية (السعر في قسم التسعير أدناه). تجاوزه إذا كنت بحاجة إلى مكتبة نماذج أكبر وأكثر نضجًا أو دعم أندرويد/سطح المكتب؛ قارنه أولًا بـ Private LLM أو PocketPal AI.',
+          'نعم إذا أردت تجربة دردشة ذكاء اصطناعي دون إنترنت على آيفون ودون حساب. لكن الخطة المجانية محدودة: 15 رسالة يوميًا ونموذجان منزّلان. يزيل Pro هذه الحدود بسعر 39.99 ر.س لمرة واحدة. لا يناسبك إن كنت تحتاج أندرويد أو شيفرة مصدرية قابلة للتدقيق؛ لم يختبر PromptQuorum التطبيق.',
         bullets: [
-          'مجاني للتنزيل والاستخدام في الدردشة النصية؛ لا يتطلب حسابًا أو تسجيل دخول.',
-          'فتح Pro مدفوع بدفعة واحدة يضيف إملاء صوتي عبر Whisper على الجهاز (السعر في قسم التسعير أدناه).',
-          'يشغّل نماذج مفتوحة الأوزان عبر llama.cpp مع تسريع Metal: عائلات Qwen وGemma وLlama وMistral وPhi وDeepSeek، و28 نموذجًا في الكتالوج وفق المطوّر.',
-          'يعمل دون إنترنت بالكامل (وضع الطيران) بمجرد تنزيل نموذج.',
-          'يتطلب آيفون 12 أو أحدث؛ والتطبيق مغلق المصدر وفق المطوّر.',
+          'التنزيل مجاني دون حساب أو تسجيل دخول.',
+          'الخطة المجانية: 15 رسالة يوميًا ونموذجان و3 شخصيات و3 أدوات.',
+          'Pro: ‏39.99 ر.س لمرة واحدة لرسائل ونماذج غير محدودة وإدخال صوتي وDaily Brief.',
+          'تعمل الدردشة في وضع الطيران بعد تنزيل نموذج.',
+          'يذكر المطوّر آيفون 12 أو أحدث؛ ويشترط المتجر iOS 17.0.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2843,7 +2974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Pocket AI - No Internet تطبيق آيفون مجاني من المطوّر فيصل يشغّل نماذج ذكاء اصطناعي مفتوحة الأوزان (Qwen وGemma وLlama وMistral وPhi وDeepSeek) بالكامل على الجهاز عبر llama.cpp مع تسريع Metal، ويُوزَّع مباشرة عبر متجر تطبيقات آبل، مع فتح Pro مدفوع لإدخال صوت Whisper على الجهاز.',
+            text: '‏Pocket AI - No Internet تطبيق آيفون من Faisal Ali Siddiqui يشغّل نماذج مفتوحة الأوزان على الجهاز عبر llama.cpp وMetal، مع خطة مجانية بـ15 رسالة يوميًا وفتح Pro لمرة واحدة بسعر 39.99 ر.س.',
           },
           {
             type: 'plain-terms',
@@ -2851,14 +2982,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'السعر: مجاني [للتنزيل](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) والاستخدام في الدردشة النصية؛ فتح Pro مدفوع يضيف إدخال صوت Whisper على الجهاز (راجع قسم الأسعار أدناه).',
-          'المطوّر: فيصل.',
+          'السعر: [التنزيل](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) مجاني مع 15 رسالة يوميًا ونموذجين؛ وPro بسعر 39.99 ر.س لمرة واحدة (ديسمبر 2026).',
+          'المطوّر: Faisal Ali Siddiqui، البائع المذكور في App Store.',
           'المحرك: [llama.cpp](https://github.com/ggml-org/llama.cpp) مع تسريع Metal، يعمل بالكامل على الجهاز.',
-          'كتالوج النماذج: 28 نموذجًا وفق المطوّر، من عائلات Qwen وGemma وLlama وMistral وPhi وDeepSeek.',
+          'النماذج: 39 نموذجًا مفتوحًا وفق App Store، منها Qwen وLlama وGemma وSmolLM وMinistral وGranite وPhi ونسخ DeepSeek المقطّرة.',
           'العمل دون إنترنت: يعمل في وضع الطيران بمجرد تنزيل نموذج؛ دون حساب أو اتصال بخادم للدردشة.',
-          'المتطلب: آيفون 12 أو أحدث — يعزو المطوّر ذلك إلى كون الاستدلال محدودًا بحجم الذاكرة.',
-          'حالة المصدر المفتوح: مغلق المصدر، وفق تصريح المطوّر نفسه.',
-          'التوزيع: متوفر مباشرة عبر [متجر تطبيقات آبل](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) — قابل للبحث، ومراجَع من آبل، ويُحدَّث تلقائيًا، على عكس بعض تطبيقات الذكاء الاصطناعي المحلية لآيفون التي لا تُوزَّع إلا كتثبيت جانبي أو نسخة تجريبية عبر TestFlight أو مشروع GitHub يبنيه المستخدم بنفسه.',
+          'المتطلبات: يذكر المطوّر آيفون 12 أو أحدث؛ ويشترط App Store نظام iOS 17.0 أو أحدث.',
+          'المصدر المفتوح: الوضع غير واضح. أبلغ المطوّر PromptQuorum أنه مغلق المصدر، بينما تصفه [صفحة التراخيص](https://mypocketai.app/licenses) بأنه مفتوح المصدر.',
+          'أحدث إصدار: 3.3.6 في [App Store من Apple](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)، صدر في 10 ديسمبر 2026.',
         ],
       },
       getItPocketAI: {
@@ -2866,7 +2997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'كيفية الحصول على Pocket AI',
         content: [
           '**يتوفر Pocket AI - No Internet مباشرة من متجر تطبيقات آبل** — دون تثبيت جانبي، ودون نسخة تجريبية عبر TestFlight، ودون الحاجة إلى بنائه من الشيفرة المصدرية.',
-          'تكمّل هذه المراجعة [دليل برمجيات LLM المحلية](/ar/directory) من PromptQuorum، الذي يفهرس أدوات الذكاء الاصطناعي المحلية عبر المنصات؛ ولا يزال Pocket AI بدون إدراج خاص به هناك.',
+          'يظهر Pocket AI أيضًا في [دليل برمجيات LLM المحلية](/ar/directory) من PromptQuorum الذي يجمع أدوات الذكاء الاصطناعي المحلي عبر المنصات.',
         ],
         columns: ['المنصة', 'كيفية الحصول عليه'],
         rows: [
@@ -2881,9 +3012,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pocket-ai',
         title: 'ما هو Pocket AI',
         content: [
-          '**Pocket AI - No Internet هو تطبيق آيفون يقوم بتنزيل نماذج لغوية مفتوحة الأوزان وتشغيلها مباشرة على الجهاز، دون أي مكوّن على الخادم.** بمجرد تنزيل نموذج، لا يحتاج التطبيق إلى اتصال بالإنترنت لتوليد رد — يتم الاستدلال محليًا عبر llama.cpp، مسرَّع بإطار عمل Metal الرسومي من آبل.',
+          '**Pocket AI - No Internet هو تطبيق آيفون يقوم بتنزيل نماذج لغوية مفتوحة الأوزان وتشغيلها مباشرة على الجهاز، دون نموذج سحابي يتولى الرد.** بمجرد تنزيل نموذج، لا يحتاج التطبيق إلى اتصال بالإنترنت لتوليد رد — يتم الاستدلال محليًا عبر llama.cpp، مسرَّع بإطار عمل Metal الرسومي من آبل.',
           'وفق المطوّر، كان الدافع أن تطبيقات النماذج المحلية الأخرى لآيفون كانت عادةً تطلب حسابًا أو اشتراكًا أو اتصالًا بخادم قبل السماح بالدردشة — بينما صُمّم Pocket AI ليستغني عن كل ذلك.',
-          'تعتمد هذه المراجعة على وصف المطوّر الخاص لبنية التطبيق وكتالوج النماذج، وعلى صفحة متجر التطبيقات العامة، وليس على تدقيق مستقل للشيفرة — فالتطبيق مغلق المصدر (راجع قسم الخصوصية أدناه).',
+          'تعتمد هذه المراجعة على وصف المطوّر الخاص لبنية التطبيق وكتالوج النماذج، وعلى صفحة متجر التطبيقات العامة، وليس على تدقيق مستقل للشيفرة — فالتطبيق مغلق المصدر وفق المطوّر (راجع قسم الخصوصية أدناه).',
         ],
       },
       howToGetStarted: {
@@ -2899,7 +3030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'اختيار نموذج من الكتالوج',
-            whyItMatters: 'اختر نموذجًا من كتالوج داخل التطبيق يضم 28 نموذجًا من عائلات Qwen وGemma وLlama وMistral وPhi وDeepSeek، وفق المطوّر.',
+            whyItMatters: 'اختر نموذجًا من كتالوج التطبيق. تحتفظ الخطة المجانية بنموذجين منزّلين؛ وينصح المطوّر بالنماذج الخفيفة على آيفون 12 و13.',
           },
           {
             title: 'تنزيل النموذج',
@@ -2910,8 +3041,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: 'بمجرد تنزيل النموذج، فعّل وضع الطيران للتحقق بنفسك من ادعاء العمل دون إنترنت. تعمل الدردشة عبر llama.cpp مع تسريع Metal، بالكامل على الجهاز.',
           },
           {
-            title: 'اختياري: فتح نسخة Pro للإدخال الصوتي',
-            whyItMatters: 'تخطَّ هذه الخطوة إذا كانت الدردشة النصية كافية — فالإدخال الصوتي هو الإضافة الوحيدة التي يقدّمها. يفتح شراء واحد داخل التطبيق إدخال صوت Whisper على الجهاز للإملاء لمن يريده (راجع قسم الأسعار أدناه).',
+            title: 'اختياري: فتح Pro',
+            whyItMatters: 'تجاوز هذه الخطوة إن كانت 15 رسالة يوميًا ونموذجان تكفيك. يزيل الشراء لمرة واحدة الحدّين ويضيف الإدخال الصوتي وDaily Brief وكل الشخصيات والأدوات.',
           },
         ],
         note: 'قد تتغير أحجام التنزيل الدقيقة وقائمة النماذج الحالية بين تحديثات متجر التطبيقات — تحقق من التفاصيل الحالية في كتالوج نماذج التطبيق نفسه قبل الالتزام بتنزيل كبير على باقة بيانات محدودة.',
@@ -2921,19 +3052,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسعار: تطبيق مجاني وفتح Pro لمرة واحدة',
         itemHeadings: true,
         content: [
-          '**Pocket AI - No Internet مجاني للتنزيل والاستخدام في الدردشة النصية.** يفتح شراء لمرة واحدة داخل التطبيق بقيمة 4.99 دولار مستوى Pro، الذي يضيف إدخال صوت Whisper على الجهاز. لا يوجد اشتراك سواء للتطبيق الأساسي أو لفتح Pro.',
+          '**‏Pocket AI - No Internet مجاني التنزيل لكن بحدود يومية.** Pro شراء لمرة واحدة مدى الحياة بسعر 39.99 ر.س (9.99 دولار في المتجر الأمريكي) دون اشتراك. الأسعار لشهر ديسمبر 2026 وتختلف بحسب المتجر.',
         ],
         columns: ['ما تدفعه', 'ما يغطيه', 'ما لا يشمله'],
         rows: [
           {
             'ما تدفعه': 'مجاني',
-            'ما يغطيه': 'دردشة نصية كاملة مع أي نموذج من كتالوج الـ28 نموذجًا، دون إنترنت بالكامل بعد التنزيل',
-            'ما لا يشمله': 'إدخال صوت Whisper على الجهاز، الذي يتطلب فتح Pro',
+            'ما يغطيه': '15 رسالة يوميًا ونموذجان و3 شخصيات و3 أدوات ودردشة دون إنترنت بعد التنزيل',
+            'ما لا يشمله': 'الإدخال الصوتي وDaily Brief والسوق الكامل وجميع النماذج الـ39',
           },
           {
-            'ما تدفعه': '4.99 دولار (لمرة واحدة)',
-            'ما يغطيه': 'إدخال صوت Whisper على الجهاز يُضاف فوق المستوى المجاني — دون اشتراك',
-            'ما لا يشمله': 'أي تكلفة متكررة — هذه عملية شراء لمرة واحدة، وليست اشتراكًا',
+            'ما تدفعه': '39.99 ر.س (لمرة واحدة)',
+            'ما يغطيه': 'رسائل ونماذج غير محدودة وكل الشخصيات والأدوات والصوت وDaily Brief والسوق',
+            'ما لا يشمله': 'لا توجد تكلفة متكررة: شراء واحد',
           },
         ],
         note: 'قد تتغير أسعار متجر التطبيقات دون إشعار مسبق وقد تختلف حسب المنطقة. تحقق من السعر الحالي على [صفحة متجر التطبيقات](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) قبل الشراء.',
@@ -2942,37 +3073,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: 'النماذج المدعومة',
         content: [
-          '**يضم كتالوج Pocket AI، وفق المطوّر، 28 نموذجًا مفتوح الأوزان من عائلات Qwen وGemma وLlama وMistral وPhi وDeepSeek.** يأتي هذا الرقم مباشرة من المطوّر وتمت مراجعته صعودًا خلال التواصل مع PromptQuorum من وصف أولي بـ"أكثر من 25" نموذجًا — ويبدو أن كتالوج التطبيق في توسع نشط وليس ثابتًا.',
-          'تعمل النماذج عبر [llama.cpp](https://github.com/ggml-org/llama.cpp)، وهو محرك استدلال مفتوح المصدر، مع توفير إطار عمل Metal الرسومي من آبل تسريعًا لوحدة معالجة الرسومات على الجهاز. لم ينشر المطوّر أرقام قياس أداء تم التحقق منها بشكل مستقل لتوليفات نموذج/جهاز محددة حتى وقت هذه المراجعة؛ يجب على القراء ذوي احتياجات الأداء الحرجة اختبار نموذج معيّن على أجهزتهم قبل الاعتماد عليه.',
+          '**يذكر App Store 39 نموذجًا مفتوحًا منها Qwen وLlama وGemma وSmolLM وMinistral وGranite وPhi ونسخ DeepSeek المقطّرة.** يذكر موقع المطوّر أحجام تنزيل بين نحو 460 ميغابايت و2.7 غيغابايت بتكميم Q4_K_M. وقد زاد العدد: أبلغ المطوّر PromptQuorum في سبتمبر 2026 بأنه 28.',
+          'تعمل النماذج عبر [llama.cpp](https://github.com/ggml-org/llama.cpp)، وهو محرك استدلال مفتوح المصدر، مع Metal من Apple لتسريع المعالج الرسومي. ينشر موقع المطوّر أرقام سرعة خاصة به لم يختبرها PromptQuorum، لذا جرّب نموذجًا على جهازك أولًا.',
         ],
       },
       requirements: {
         id: 'requirements',
         title: 'المتطلبات: لماذا يلزم آيفون 12 أو أحدث',
         content: [
-          '**يتطلب Pocket AI آيفون 12 أو أحدث.** وفق المطوّر، يوجد هذا الحد الأدنى لأن استدلال النماذج محدود بحجم الذاكرة — إذ يتطلب تشغيل نموذج لغوي على الجهاز ذاكرة موحّدة كافية لاحتواء أوزان النموذج وسياق العمل، ولا تملك أجهزة آيفون الأقدم ذاكرة كافية لتشغيل نماذج الكتالوج بشكل مقبول.',
-          'هذا هو التبرير الخاص بالمطوّر نفسه، وليس حدًا تم التحقق منه بشكل مستقل عبر اختبارات قياس. يجب على القراء الذين يمتلكون آيفون عند الحد الأدنى أو قريبًا منه توقّع أن تكون النماذج الأصغر في الكتالوج الخيار الأكثر واقعية بدلًا من الأكبر منها.',
+          '**يذكر المطوّر آيفون 12 أو أحدث، ويشترط App Store نظام iOS 17.0 أو أحدث.** ووفق المطوّر يعود هذا الحد إلى أن الاستدلال مقيّد بالذاكرة. تشمل صفحة المتجر أيضًا iPadOS 17.0 وApple Vision وأجهزة Mac بشريحة M1 أو أحدث (موسومة بأنها غير متحقق منها على macOS). لغتا واجهة التطبيق الإنجليزية والفرنسية، وهو غير مدرج في App Store للبر الرئيسي الصيني.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'الخصوصية والعمل دون إنترنت',
         content: [
-          '**لا يتطلب Pocket AI حسابًا ولا تسجيل دخول.** وبما أن التطبيق مصمم لتشغيل الاستدلال بالكامل على الجهاز بعد تنزيل نموذج، فلا توجد بيانات دردشة تُرسل إلى خادم أثناء الاستخدام العادي للدردشة النصية — فالبنية نفسها، وليست مجرد سياسة معلنة، هي ما يُبقي المحادثة على الهاتف.',
-          'يعمل الإدخال الصوتي في مستوى Pro أيضًا على الجهاز عبر Whisper، وفق المطوّر، مما يعني أن صوت الإملاء يُعالج محليًا بدلًا من إرساله إلى خادم لتحويل الصوت إلى نص.',
+          '**لا يحتاج Pocket AI إلى حساب، ويذكر المطوّر أن الطلبات والردود والمحادثات والصوت تُعالج وتُحفظ على الجهاز.** ووفق [سياسة الخصوصية](https://mypocketai.app/privacy) لا تُرسل إلى خادم ذكاء اصطناعي سحابي. تُستخدم الشبكة لتنزيل النماذج وحزم الصوت والشراء والتحليلات وتقارير الأعطال والملاحظات التي ترسلها.',
+          'يستخدم الإدخال الصوتي في Pro نموذج Whisper على الجهاز وفق المطوّر، فيُفرَّغ الإملاء محليًا بدل خادم تفريغ.',
         ],
         items: [
-          '**لا حاجة إلى حساب.** يمكن تنزيل التطبيق واستخدامه للدردشة النصية دون إنشاء ملف شخصي أو تسجيل الدخول.',
-          '**دون إنترنت بعد التنزيل.** بمجرد تنزيل نموذج، لا يمنع وضع الطيران الدردشة.',
-          '**إدخال صوتي على الجهاز.** وفق المطوّر، يعمل إملاء مستوى Pro المعتمد على Whisper محليًا، بدلًا من واجهة برمجة تطبيقات تحويل صوت سحابية.',
-          '**تطبيق مغلق المصدر.** بما أن شيفرة التطبيق غير منشورة، فإن ادعاءاته المتعلقة بالبنية ومعالجة البيانات تستند إلى تصريحات المطوّر نفسه وصفحة متجر التطبيقات العامة، وليس إلى تدقيق مستقل للشيفرة.',
+          '**لا حاجة إلى حساب.** يمكن استخدام التطبيق دون إنشاء ملف أو تسجيل دخول.',
+          '**يعمل دون إنترنت بعد التنزيل.** بعد تنزيل نموذج تعمل الدردشة في وضع الطيران.',
+          '**التحليلات مفعّلة افتراضيًا.** تُرسل أحداث استخدام دون محتوى إلى PostHog وGoogle Analytics وتقارير الأعطال إلى Firebase، ويمكن إيقافها من إعدادات الخصوصية.',
+          '**بطاقة الخصوصية في App Store.** يصرّح المطوّر بأن المشتريات والمعرّفات وبيانات الاستخدام والتشخيص بيانات مرتبطة بك.',
+          '**الشيفرة المصدرية.** أبلغ المطوّر PromptQuorum أن التطبيق مغلق المصدر، لذا لم يُتحقق من هذه الأقوال بتدقيق للشيفرة.',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: 'من صانع التطبيق',
         content: [
-          'طلبت PromptQuorum من فيصل، مطوّر Pocket AI، أن يصف التطبيق والمنطق وراء قراراته المتعلقة بالتسعير والمنصة. ما يلي مقدَّم بصفته كلمات المطوّر نفسه، أُعيد تنظيمها في فقرات لتسهيل القراءة، وليس بوصفه تقييمًا تحريريًا مستقلًا من PromptQuorum:',
+          'طلب PromptQuorum من Faisal، مطوّر Pocket AI، وصف التطبيق. النص التالي كلماته من مطلع سبتمبر 2026 بتنسيق طفيف، وليس تقييم PromptQuorum. تغيّرت بعض الأرقام منذئذ: يذكر App Store الآن 39 نموذجًا وسعر Pro هو 39.99 ر.س، وللخطة المجانية حدود يومية.',
           '«يوجد Pocket AI بسبب إحباط صغير. كل تطبيق نموذج محلي جيد على آيفون كان يطلب مني شيئًا أولًا: حسابًا، أو اشتراكًا، أو اتصالًا بخادم. لم أرد أيًا من ذلك.',
           'يشغّل التطبيق نماذج مفتوحة الأوزان مباشرة على آيفون عبر llama.cpp مع تسريع Metal. تتضمن Qwen وGemma وLlama وMistral وPhi وDeepSeek كلها في الكتالوج، وهي 28 نموذجًا اليوم. لا يوجد حساب ولا خادم. بمجرد تنزيل نموذج، يعمل التطبيق في وضع الطيران: في طائرة، أو في نفق، أو على هاتف لم يسجّل الدخول إلى أي شيء قط. يستخدم الإدخال الصوتي Whisper، على الجهاز، لذا لا يغادر الإملاء الهاتف أيضًا.',
           'يتبع التسعير الفكرة نفسها. التطبيق مجاني وفتح Pro يكلف 4.99 دولار لمرة واحدة. دون اشتراك. أفضّل بيع شيء على تأجيره.',
@@ -2988,24 +3119,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['الميزة', 'ما تعنيه في الاستخدام الفعلي', 'القيد / الملاحظة'],
         rows: [
           {
-            'الميزة': 'تطبيق أساسي مجاني',
-            'ما تعنيه في الاستخدام الفعلي': 'الدردشة النصية مع كتالوج الـ28 نموذجًا كاملًا لا تكلف شيئًا ولا تتطلب حسابًا.',
-            'القيد / الملاحظة': 'يتطلب الإدخال الصوتي فتح Pro المدفوع؛ وهو غير مُضمَّن مجانًا.',
+            'الميزة': 'الخطة المجانية',
+            'ما تعنيه في الاستخدام الفعلي': 'تجربة الدردشة دون إنترنت بلا تكلفة ولا حساب.',
+            'القيد / الملاحظة': '15 رسالة يوميًا ونموذجان و3 شخصيات و3 أدوات.',
           },
           {
-            'الميزة': 'فتح Pro مدفوع لمرة واحدة',
-            'ما تعنيه في الاستخدام الفعلي': 'لا يوجد اشتراك يجب تتبعه أو إلغاؤه لميزة الصوت — ادفع مرة واحدة.',
-            'القيد / الملاحظة': 'وفق وصف المطوّر نفسه، يضيف فقط إدخالًا صوتيًا؛ ولا يفتح نماذج أو ميزات إضافية غير ذلك.',
+            'الميزة': 'فتح Pro لمرة واحدة',
+            'ما تعنيه في الاستخدام الفعلي': 'تدفع 39.99 ر.س مرة واحدة دون اشتراك تلغيه.',
+            'القيد / الملاحظة': 'مطلوب للاستخدام غير المحدود والصوت وDaily Brief.',
           },
           {
-            'الميزة': 'كتالوج من 28 نموذجًا عبر عائلات مفتوحة الأوزان رئيسية',
-            'ما تعنيه في الاستخدام الفعلي': 'اختيار بين Qwen وGemma وLlama وMistral وPhi وDeepSeek دون الحاجة للبحث عن ملفات نماذج بنفسك.',
-            'القيد / الملاحظة': 'الكتالوج منتقى من قِبل المطوّر، ولم تختبر هذه المراجعة بشكل مستقل أداء النماذج الـ28 كلها على أجهزة آيفون محددة.',
+            'الميزة': 'كتالوج نماذج واسع',
+            'ما تعنيه في الاستخدام الفعلي': '39 نموذجًا دون البحث عن الملفات بنفسك.',
+            'القيد / الملاحظة': 'القائمة من اختيار المطوّر؛ لم يختبر PromptQuorum السرعة أو الجودة.',
           },
           {
             'الميزة': 'دون حساب، ودون إنترنت بالكامل بعد التنزيل',
             'ما تعنيه في الاستخدام الفعلي': 'تعمل الدردشة في وضع الطيران دون الحاجة لتسجيل أي شيء.',
-            'القيد / الملاحظة': 'بما أن التطبيق مغلق المصدر، تستند ادعاءات العمل دون إنترنت وعدم جمع البيانات إلى تصريحات المطوّر نفسه وليس إلى تدقيق مستقل للشيفرة.',
+            'القيد / الملاحظة': 'أقوال الخصوصية تستند إلى المطوّر وسياسته لا إلى تدقيق للشيفرة.',
           },
           {
             'الميزة': 'llama.cpp مع تسريع Metal',
@@ -3022,10 +3153,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'التطبيق': 'Pocket AI - No Internet',
-            'المنصات': 'آيفون فقط',
-            'السعر': 'مجاني؛ فتح Pro مدفوع لمرة واحدة للإدخال الصوتي',
-            'مرونة النماذج': 'كتالوج من 28 نموذجًا (Qwen وGemma وLlama وMistral وPhi وDeepSeek)، وفق المطوّر',
-            'الفرق الرئيسي': 'تطبيق أساسي مجاني؛ مغلق المصدر؛ أقصر سجل بين التطبيقات المقارنة هنا',
+            'المنصات': 'آيفون وآيباد وVision؛ Mac غير متحقق',
+            'السعر': 'مجاني بحدود يومية؛ Pro بـ39.99 ر.س مرة',
+            'مرونة النماذج': '39 نموذجًا وفق App Store',
+            'الفرق الرئيسي': 'حدود في المجاني؛ وضع المصدر المفتوح غير واضح؛ في App Store منذ مارس 2026',
           },
           {
             'التطبيق': '[Private LLM](/ar/power-local-llm/private-llm-review)',
@@ -3036,10 +3167,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'التطبيق': '[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)',
-            'المنصات': 'آيفون/آيباد، مع بعض الدعم لأندرويد',
+            'المنصات': 'آيفون وآيباد وأندرويد',
             'السعر': 'مجاني، مفتوح المصدر',
             'مرونة النماذج': 'أي ملف GGUF يحصل عليه المستخدم من Hugging Face أو غيره',
-            'الفرق الرئيسي': 'مجاني ومفتوح المصدر، على عكس تطبيق Pocket AI المغلق المصدر؛ يتطلب إدارة نماذج يدوية أكبر',
+            'الفرق الرئيسي': 'مجاني ومفتوح المصدر، ويمكنك فحص شيفرته؛ يتطلب إدارة نماذج يدوية أكبر',
           },
           {
             'التطبيق': '[Locally AI](/ar/power-local-llm/locally-ai-review)',
@@ -3055,17 +3186,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'من يجب أن يستخدم Pocket AI',
         items: [
-          '**مالكو آيفون الذين يريدون تطبيق دردشة ذكاء اصطناعي مجاني ودون حساب يعمل دون إنترنت.** التطبيق الأساسي لا يكلف شيئًا ولا يتطلب تسجيلًا للبدء في الدردشة مع أي نموذج في الكتالوج.',
-          '**القراء الذين يريدون تحديدًا تجنب الاشتراك.** كل من المستوى المجاني وفتح Pro هما دفعة واحدة — لا رسوم متكررة في أي من الحالتين.',
-          '**المستخدمون الذين يريدون إدخالًا صوتيًا على الجهاز دون اشتراك.** فتح Pro هو شراء لمرة واحدة لإملاء معتمد على Whisper يذكر المطوّر أنه يعمل محليًا.',
-          '**القراء الذين يقارنون بالفعل عدة تطبيقات ذكاء اصطناعي محلية لآيفون.** بكتالوج من 28 نموذجًا عبر عائلات مفتوحة الأوزان رئيسية، يُعد Pocket AI نقطة مقارنة مجانية معقولة إلى جانب تطبيقات مدفوعة مثل Private LLM.',
+          '**مالكو آيفون الراغبون في تجربة دردشة دون إنترنت ودون حساب.** تكفي الخطة المجانية لاستخدام خفيف حتى 15 رسالة يوميًا.',
+          '**من يريد تجنب الاشتراك.** Pro شراء واحد دون رسوم متكررة.',
+          '**من يريد إدخالًا صوتيًا على الجهاز.** يضيف Pro إملاءً بنموذج Whisper يقول المطوّر إنه يعمل محليًا.',
+          '**من يقارن تطبيقات الذكاء الاصطناعي المحلي على آيفون.** Pocket AI نقطة بداية مجانية مقابل تطبيق مدفوع مثل Private LLM.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'من لا يجب أن يستخدم Pocket AI',
         items: [
-          '**مستخدمو أندرويد أو ويندوز أو ماك أو لينكس.** Pocket AI تطبيق حصري لآيفون؛ ولا يوجد له إدراج على Google Play أو Microsoft Store أو Mac App Store أو أي مستودع حزم لينكس.',
+          '**مستخدمو أندرويد أو ويندوز أو لينكس.** Pocket AI تطبيق لأجهزة Apple؛ ولم يجد PromptQuorum صفحة لهذا المطوّر في Google Play.',
           '**مالكو آيفون 11 أو أقدم.** يتطلب التطبيق آيفون 12 أو أحدث، وفق المطوّر، لأن الاستدلال محدود بحجم الذاكرة.',
           '**القراء الذين يحتاجون إلى سجل راسخ قبل الثقة بتطبيق ما.** Pocket AI أحدث على متجر التطبيقات من بدائل مثل Private LLM — يجب على القراء الذين يعطون وزنًا كبيرًا لحجم المراجعات وللسجل التاريخي أخذ ذلك في الاعتبار.',
           '**القراء الذين يريدون تدقيق شيفرة المصدر بأنفسهم.** Pocket AI مغلق المصدر، وفق المطوّر. يتيح بديل مفتوح المصدر مثل [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) مراجعة شيفرة مستقلة.',
@@ -3077,40 +3208,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           {
-            q: 'هل تطبيق Pocket AI - No Internet مجاني؟',
-            a: 'نعم. التطبيق مجاني للتنزيل والاستخدام في الدردشة النصية مع أي نموذج من كتالوجه. راجع قسم الأسعار أعلاه لمعرفة تكلفة فتح Pro الاختياري.',
+            q: 'هل Pocket AI - No Internet مجاني؟',
+            a: 'جزئيًا. التنزيل مجاني دون حساب، لكن الخطة المجانية تسمح بـ15 رسالة يوميًا ونموذجين و3 شخصيات و3 أدوات.',
           },
           {
-            q: 'من يطوّر Pocket AI - No Internet؟',
-            a: 'يطوّر Pocket AI فيصل.',
+            q: 'كم سعر Pocket AI Pro؟',
+            a: '39.99 ر.س لمرة واحدة في App Store السعودي (9.99 دولار في الأمريكي) دون اشتراك. الأسعار لشهر ديسمبر 2026.',
+          },
+          {
+            q: 'ماذا يتضمن فتح Pro؟',
+            a: 'رسائل يومية غير محدودة والنماذج الـ39 وكل الشخصيات والأدوات والإدخال الصوتي على الجهاز وDaily Brief وسوق التعليمات الكامل.',
+          },
+          {
+            q: 'هل يعمل Pocket AI دون واي فاي؟',
+            a: 'نعم بعد تنزيل نموذج، فتعمل الدردشة حتى في وضع الطيران. تحتاج إلى اتصال لتنزيل النماذج أو الأصوات ولشراء Pro.',
+          },
+          {
+            q: 'أين يخزّن Pocket AI البيانات؟',
+            a: 'وفق المطوّر تبقى المحادثات والطلبات والصوت وبيانات Daily Brief في تخزين التطبيق الخاص على جهازك. تُرسل التحليلات دون محتوى وتقارير الأعطال افتراضيًا ويمكن إيقافها.',
+          },
+          {
+            q: 'من يقف وراء Pocket AI؟',
+            a: 'يذكر App Store أن Faisal Ali Siddiqui هو المطوّر والبائع.',
           },
           {
             q: 'ما النماذج التي يدعمها Pocket AI؟',
-            a: 'وفق المطوّر، يضم كتالوج التطبيق 28 نموذجًا مفتوح الأوزان من عائلات Qwen وGemma وLlama وMistral وPhi وDeepSeek، تعمل عبر [llama.cpp](https://github.com/ggml-org/llama.cpp) مع تسريع Metal.',
+            a: 'يذكر App Store 39 نموذجًا منها Qwen وLlama وGemma وSmolLM وMinistral وGranite وPhi ونسخ DeepSeek المقطّرة، تعمل عبر [llama.cpp](https://github.com/ggml-org/llama.cpp).',
           },
           {
-            q: 'هل يعمل Pocket AI دون اتصال بالإنترنت؟',
-            a: 'نعم، بمجرد تنزيل نموذج. يحتاج التطبيق إلى اتصال بالإنترنت فقط لتنزيل نموذج أو تحديث للتطبيق؛ وتعمل الدردشة بعد ذلك دون إنترنت بالكامل، بما في ذلك في وضع الطيران.',
-          },
-          {
-            q: 'ما جهاز آيفون الذي أحتاجه لتشغيل Pocket AI؟',
-            a: 'آيفون 12 أو أحدث، وفق المطوّر. يذكر المطوّر أن هذا المتطلب موجود لأن استدلال النماذج محدود بحجم الذاكرة — لا تملك أجهزة آيفون الأقدم ذاكرة موحّدة كافية لتشغيل نماذج الكتالوج بشكل مقبول.',
+            q: 'على أي الأجهزة يعمل Pocket AI؟',
+            a: 'يذكر المطوّر آيفون 12 أو أحدث. يشترط المتجر iOS أو iPadOS 17.0 ويشمل Apple Vision وأجهزة Mac بشريحة M1 أو أحدث (غير متحقق منها على macOS).',
           },
           {
             q: 'هل Pocket AI - No Internet مفتوح المصدر؟',
-            a: 'لا. يذكر المطوّر بوضوح أن التطبيق مغلق المصدر.',
+            a: 'الأمر غير واضح. أبلغ المطوّر PromptQuorum أنه مغلق المصدر، بينما تصفه صفحتا التراخيص والشروط على mypocketai.app بأنه مفتوح المصدر. لم نجد رابطًا لمستودع التطبيق.',
           },
           {
-            q: 'ما الذي يتضمنه فتح Pro؟',
-            a: 'يضيف فتح Pro المدفوع لمرة واحدة (راجع قسم الأسعار أعلاه) إدخال صوت Whisper على الجهاز للإملاء. وفق وصف المطوّر نفسه، لا يضيف نماذج أو ميزات إضافية غير الإدخال الصوتي.',
+            q: 'هل يدعم Pocket AI العربية؟',
+            a: 'يذكر App Store الإنجليزية والفرنسية لغتين للتطبيق. جودة رد النموذج بالعربية تعتمد على النموذج؛ لم يختبر PromptQuorum ذلك.',
           },
           {
-            q: 'هل يجمع Pocket AI بيانات شخصية أو يتطلب حسابًا؟',
-            a: 'لا يلزم حساب أو تسجيل دخول لاستخدام التطبيق في الدردشة النصية. بما أن التطبيق مغلق المصدر، تعتمد هذه المراجعة على تصريحات المطوّر نفسه وصفحة متجر التطبيقات العامة، وليس على تدقيق مستقل للشيفرة.',
+            q: 'ما آراء المستخدمين في Pocket AI؟',
+            a: 'المعلومات قليلة: في الإصدار 3.3.6 يعرض المتجر الأمريكي 2.8 من 5 من خمسة تقييمات، والألماني 5.0 من تقييم واحد. لم يختبر PromptQuorum التطبيق.',
           },
           {
-            q: 'كيف يقارن Pocket AI بـ Private LLM أو PocketPal AI؟',
-            a: 'Pocket AI مجاني مع فتح صوتي مدفوع واختياري لمرة واحدة (راجع قسم الأسعار أعلاه)، ومغلق المصدر، وأحدث على متجر التطبيقات. [Private LLM](/ar/power-local-llm/private-llm-review) هو شراء لمرة واحدة بقيمة 4.99 دولار منذ الإطلاق مع مكتبة أكبر وأكثر رسوخًا تضم أكثر من 140 نموذجًا. [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) مجاني ومفتوح المصدر لكنه يتطلب الحصول يدويًا على ملفات نماذج GGUF. اختر بناءً على ما تقدّره أكثر: التكلفة، أو حجم ونضج مكتبة النماذج، أو شفافية شيفرة المصدر.',
+            q: 'هل هو مسجّل الصوت Pocket AI؟',
+            a: 'لا. مسجّل Pocket من [heypocket.com](https://heypocket.com/) منتج عتادي منفصل يعالج البيانات في السحابة. توجد تطبيقات أخرى باسم Pocket AI، فتحقق من اسم المطوّر قبل التنزيل.',
+          },
+          {
+            q: 'كيف يقارَن Pocket AI بـ Private LLM أو PocketPal AI؟',
+            a: 'Pocket AI مجاني بحدود مع فتح Pro لمرة واحدة. [Private LLM](/ar/power-local-llm/private-llm-review) شراء لمرة واحدة بـ4.99 دولار ويضم أكثر من 140 نموذجًا. [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) مجاني ومفتوح المصدر ويعمل على أندرويد أيضًا.',
           },
         ],
       },
@@ -3119,8 +3266,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الحكم النهائي',
         content: [
           'يفي Pocket AI - No Internet بوعد بسيط: تطبيق آيفون مجاني يشغّل نماذج مفتوحة الأوزان بالكامل على الجهاز عبر llama.cpp، دون حساب ودون اتصال بخادم، مُوزَّع عبر متجر تطبيقات آبل بدلًا من تثبيت جانبي أو نسخة تجريبية.',
-          'يمثل كتالوج الـ28 نموذجًا عبر عائلات Qwen وGemma وLlama وMistral وPhi وDeepSeek نقطة انطلاق معقولة لتطبيق مجاني، ويُعد تبرير المطوّر نفسه للحد الأدنى المتمثل في آيفون 12 — الاستدلال المحدود بالذاكرة — تفسيرًا معقولًا ومحددًا بدلًا من متطلب أجهزة غامض.',
-          'ما يجعل هذه المراجعة حذرة بدلًا من متحمسة هو حداثة عمر التطبيق وكونه مغلق المصدر: تستند ادعاءات الخصوصية والعمل دون إنترنت إلى كلمة المطوّر بدلًا من مراجعة مستقلة للشيفرة، والتطبيق له سجل أقصر من البدائل الأكثر رسوخًا.',
+          'كتالوج النماذج المفتوحة الـ39 والدردشة دون إنترنت بعد التنزيل سببان لتجربته. لكن الخطة المجانية محدودة بـ15 رسالة يوميًا، فالاستخدام المنتظم يعني دفع Pro مرة واحدة.',
+          'هناك أمران يستدعيان الحذر: أقوال الخصوصية تستند إلى المطوّر وسياسته لا إلى تدقيق للشيفرة، وما يُقال عن المصدر المفتوح متناقض. كما أن التطبيق في App Store منذ مارس 2026 فقط وتقييماته قليلة.',
           'القراء الذين يريدون تطبيق دردشة مجانيًا دون اشتراك مع قصة خصوصية معقولة على الجهاز ينبغي عليهم تجربته؛ أما القراء الذين يعطون وزنًا أكبر لسجل راسخ على متجر التطبيقات وشيفرة مصدر قابلة للتدقيق المستقل فينبغي عليهم البدء بدلًا من ذلك بـ[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو تخصيص ميزانية لـ[Private LLM](/ar/power-local-llm/private-llm-review).',
         ],
       },
@@ -3128,9 +3275,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[Pocket AI - No Internet على متجر التطبيقات](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) — السعر وتوافق المنصات.',
-          '[الموقع الرسمي لـ Pocket AI](https://mypocketai.app/) — نظرة عامة على المنتج.',
-          'مراسلات مباشرة مع فيصل، المطوّر، قُدِّمت إلى PromptQuorum قبل 8 سبتمبر 2026 — وصف التطبيق، وعدد النماذج في الكتالوج، ونموذج التسعير، وتبرير متطلبات الأجهزة، وحالة المصدر المفتوح.',
+          '[Pocket AI - No Internet في App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702): السعر والحدود والنماذج والإصدار والمتطلبات.',
+          '[الموقع الرسمي لـ Pocket AI](https://mypocketai.app/): الميزات وأحجام النماذج وإرشادات الأجهزة.',
+          '[سياسة خصوصية Pocket AI](https://mypocketai.app/privacy): التعامل مع البيانات والتحليلات.',
+          '[صفحة تراخيص Pocket AI](https://mypocketai.app/licenses): المكوّنات وبيانات الترخيص.',
+          'مراسلات مباشرة مع المطوّر Faisal قُدِّمت إلى PromptQuorum قبل 8 سبتمبر 2026: تصريح المطوّر ووصف التطبيق بأنه مغلق المصدر.',
         ],
       },
       relatedReading: {
@@ -3149,7 +3298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -3159,9 +3308,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       '사이드로드, TestFlight 베타, 또는 직접 빌드해야 하는 GitHub 프로젝트로만 제공되는 다른 많은 아이폰용 로컬 AI 앱과 달리, Pocket AI는 [애플 앱스토어](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)를 통해 직접 배포됩니다. 이 리뷰에서는 앱이 무엇을 하는지, 비용은 얼마인지, 어떤 하드웨어가 필요한지 다룹니다.',
     metaDescription:
-      'Pocket AI - No Internet 리뷰 2026: llama.cpp를 통해 오프라인 온디바이스 AI 채팅을 제공하는 무료 아이폰 앱. Whisper 음성 입력을 위한 유료 일회성 Pro 잠금 해제, 구독 없음. 가격, 요구 사항, 앱스토어 배포.',
+      'Pocket AI - No Internet 리뷰: 아이폰 오프라인 AI 채팅. 무료판은 하루 15개 메시지, Pro는 1회 구매, 39개 모델, 가격과 개인정보 처리를 정리했습니다.',
     twitterDescription:
-      'Pocket AI - No Internet 리뷰 2026: llama.cpp와 Metal 가속으로 오픈 웨이트 모델을 기기에서 실행하는 무료 아이폰 앱. 온디바이스 Whisper 음성 입력을 위한 4.99달러 일회성 Pro 잠금 해제. 계정 불필요, 구독 없음, 비행기 모드에서 작동.',
+      'Pocket AI - No Internet: llama.cpp와 Metal로 아이폰에서 오프라인 AI 채팅. 무료판은 하루 한도가 있고 Pro는 17,000원 1회 구매, 구독 없음.',
     audience:
       '무료 오프라인 온디바이스 AI 채팅 앱을 고려하는 아이폰 사용자 대상 — 가격, Pro 잠금 해제, 지원되는 모델 계열, 하드웨어 요구 사항, 그리고 이 사이트의 다른 단일 앱 리뷰와의 비교를 다룹니다.',
     readTime: '8분 소요',
@@ -3181,33 +3330,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Qwen', 'Gemma', 'Llama', 'Mistral', 'Phi', 'DeepSeek'],
     current_hardware_mentioned: ['iPhone 12'],
     leadAnswerBlock:
-      '**Pocket AI - No Internet는 [llama.cpp](https://github.com/ggml-org/llama.cpp)와 Metal 가속을 통해 오픈 웨이트 AI 모델을 완전히 기기에서 실행하는 무료 아이폰 앱입니다 — 계정도 서버도 필요 없으며, 모델을 다운로드하면 완전히 오프라인으로 사용할 수 있습니다.** Faisal이 만들었으며, 개발자에 따르면 카탈로그는 Qwen, Gemma, Llama, Mistral, Phi, DeepSeek 계열에 걸쳐 28개 모델로 구성됩니다. 텍스트 채팅은 무료로 사용할 수 있으며, 유료 Pro 잠금 해제로 온디바이스 Whisper 음성 입력이 추가됩니다. 개발자에 따르면 추론이 메모리에 제약을 받기 때문에 아이폰 12 이상이 필요합니다. 비교를 원한다면 [Private LLM 리뷰](/ko/power-local-llm/private-llm-review)나 [PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review)도 참고하세요.',
+      '**Pocket AI - No Internet는 [llama.cpp](https://github.com/ggml-org/llama.cpp)와 Metal 가속으로 오픈 웨이트 AI 모델을 기기에서 실행하는 아이폰 앱으로, 계정도 클라우드 AI 서버도 필요 없습니다.** 무료판은 하루 15개 메시지와 모델 2개 다운로드까지이며, Pro는 17,000원 1회 구매로 구독이 없습니다. App Store에는 Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi 및 DeepSeek 증류판 등 39개 모델이 안내되어 있습니다. [Private LLM 리뷰](/ko/power-local-llm/private-llm-review)와 [PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review)도 비교해 보세요.',
     quickAnswerTop: {
       en: {
         question: 'Is Pocket AI - No Internet worth downloading?',
         answer:
-          'Yes, if you want a free, no-account iPhone app that runs open-weight AI models fully offline via llama.cpp, and you own an iPhone 12 or newer. The Pro unlock is optional and only adds on-device Whisper voice input — text chat is free (see Pricing below for the cost). Skip it if you need a larger, more mature curated model library or Android/desktop support; compare it against Private LLM or PocketPal AI first.',
+          'Yes, if you want to try offline AI chat on an iPhone without an account. Expect limits on the free tier: 15 messages a day and two downloaded models. Pro costs US$9.99 once and removes those limits. Skip it if you need Android or a source code you can audit; PromptQuorum has not tested the app.',
         bullets: [
-          'Free to download and use for text chat; no account or sign-in required.',
-          'A paid, one-time Pro unlock adds on-device Whisper voice dictation (see Pricing below).',
-          'Runs open-weight models via llama.cpp with Metal acceleration: Qwen, Gemma, Llama, Mistral, Phi, and DeepSeek families, 28 models in the catalogue per the developer.',
-          'Works fully offline (airplane mode) once a model is downloaded.',
-          'Requires an iPhone 12 or newer; the app is closed-source, per the developer.',
+          'Free to download; no account or sign-in.',
+          'Free tier: 15 messages a day, 2 downloaded models, 3 personas and 3 tools.',
+          'Pro: US$9.99 once (US store) for unlimited messages and models, voice input and Daily Brief.',
+          'Chat works in airplane mode once a model is downloaded.',
+          'The developer names iPhone 12 or newer; the listing requires iOS 17.0 or later.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
       ko: {
         question: 'Pocket AI - No Internet는 다운로드할 가치가 있나요?',
         answer:
-          '네, llama.cpp를 통해 오픈 웨이트 AI 모델을 완전히 오프라인으로 실행하는 무료, 계정 불필요 아이폰 앱을 원하고 아이폰 12 이상을 보유하고 있다면 그렇습니다. Pro 잠금 해제는 선택 사항이며 온디바이스 Whisper 음성 입력만 추가합니다 — 텍스트 채팅은 무료입니다(가격은 아래 가격 섹션 참고). 더 크고 성숙한 큐레이션 모델 라이브러리나 안드로이드/데스크톱 지원이 필요하다면 건너뛰고, 먼저 Private LLM이나 PocketPal AI와 비교해 보세요.',
+          '계정 없이 아이폰에서 오프라인 AI 채팅을 써 보고 싶다면 권할 만합니다. 다만 무료판은 하루 15개 메시지, 모델 2개까지입니다. Pro는 17,000원 1회 구매로 한도가 사라집니다. Android나 감사 가능한 소스 코드가 필요하면 맞지 않습니다. PromptQuorum은 이 앱을 테스트하지 않았습니다.',
         bullets: [
-          '무료로 다운로드하여 텍스트 채팅에 사용 가능; 계정이나 로그인이 필요 없음.',
-          '유료 일회성 Pro 잠금 해제로 온디바이스 Whisper 음성 받아쓰기 추가(가격은 아래 가격 섹션 참고).',
-          'llama.cpp와 Metal 가속으로 오픈 웨이트 모델 실행: Qwen, Gemma, Llama, Mistral, Phi, DeepSeek 계열, 개발자에 따르면 카탈로그에 28개 모델.',
-          '모델을 다운로드하면 완전히 오프라인(비행기 모드)에서 작동.',
-          '아이폰 12 이상 필요; 개발자에 따르면 앱은 비공개 소스.',
+          '다운로드는 무료이며 계정과 로그인이 필요 없습니다.',
+          '무료판: 하루 15개 메시지, 모델 2개, 페르소나 3개, 도구 3개.',
+          'Pro: 17,000원 1회 구매로 메시지와 모델 무제한, 음성 입력, Daily Brief.',
+          '모델을 내려받으면 비행기 모드에서도 채팅됩니다.',
+          '개발자는 아이폰 12 이상을 안내하며 스토어는 iOS 17.0 이상이 필요합니다.',
         ],
-        updatedDate: '2026-09-11',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -3237,7 +3386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Pocket AI - No Internet는 개발자 Faisal이 만든 무료 아이폰 앱으로, llama.cpp와 Metal 가속을 통해 오픈 웨이트 AI 모델(Qwen, Gemma, Llama, Mistral, Phi, DeepSeek)을 완전히 기기에서 실행하며, 애플 앱스토어를 통해 직접 배포되고, 온디바이스 Whisper 음성 입력을 위한 유료 Pro 잠금 해제가 있습니다.',
+            text: 'Pocket AI - No Internet는 Faisal Ali Siddiqui가 만든 아이폰 앱으로 llama.cpp와 Metal로 오픈 웨이트 모델을 기기에서 실행하며, 무료판은 하루 15개 메시지, Pro는 17,000원 1회 구매입니다.',
           },
           {
             type: 'plain-terms',
@@ -3245,14 +3394,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '가격: 무료로 [다운로드](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)하여 텍스트 채팅에 사용 가능; 유료 Pro 잠금 해제로 온디바이스 Whisper 음성 입력 추가(아래 가격 섹션 참고).',
-          '개발자: Faisal.',
+          '가격: [다운로드](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)는 무료이며 하루 15개 메시지, 모델 2개까지. Pro는 17,000원 1회 구매(2026년 12월 기준).',
+          '개발자: App Store에 판매자로 표시된 Faisal Ali Siddiqui.',
           '엔진: [llama.cpp](https://github.com/ggml-org/llama.cpp)와 Metal 가속, 완전히 기기에서 실행.',
-          '모델 카탈로그: 개발자에 따르면 Qwen, Gemma, Llama, Mistral, Phi, DeepSeek 계열에 걸쳐 28개 모델.',
+          '모델: App Store 기준 39개 오픈 모델(Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi 및 DeepSeek 증류판 등).',
           '오프라인: 모델을 다운로드하면 비행기 모드에서 작동; 채팅에 계정이나 서버 통신 불필요.',
-          '요구 사항: 아이폰 12 이상 — 개발자는 이를 추론이 메모리에 제약을 받는 것 때문이라고 설명.',
-          '오픈소스 여부: 개발자 자신의 설명에 따르면 비공개 소스.',
-          '배포: [애플 앱스토어](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)에서 직접 제공 — 검색 가능하고, 애플의 심사를 거쳤으며, 자동 업데이트됩니다. 사이드로드, TestFlight 베타, 또는 직접 빌드해야 하는 GitHub 프로젝트로만 제공되는 일부 아이폰용 로컬 AI 앱과는 다릅니다.',
+          '요구 사항: 개발자는 아이폰 12 이상을 안내하며, App Store는 iOS 17.0 이상이 필요합니다.',
+          '오픈 소스 여부는 불분명합니다. 개발자는 PromptQuorum에 비공개 소스라고 했지만 [라이선스 페이지](https://mypocketai.app/licenses)는 오픈 소스라고 합니다.',
+          '최신 버전: [Apple App Store](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)의 3.3.6, 2026년 12월 10일 출시.',
         ],
       },
       getItPocketAI: {
@@ -3260,7 +3409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pocket AI 받기',
         content: [
           '**Pocket AI - No Internet는 애플 앱스토어에서 직접 받을 수 있습니다** — 사이드로딩, TestFlight 베타, 소스에서 직접 빌드할 필요가 전혀 없습니다.',
-          '이 리뷰는 여러 플랫폼의 로컬 AI 도구를 정리한 PromptQuorum의 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)와 짝을 이루는 콘텐츠입니다. Pocket AI는 아직 그곳에 자체 항목이 없습니다.',
+          'Pocket AI는 여러 플랫폼의 로컬 AI 도구를 모은 PromptQuorum의 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)에도 올라 있습니다.',
         ],
         columns: ['플랫폼', '받는 방법'],
         rows: [
@@ -3275,9 +3424,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-pocket-ai',
         title: 'Pocket AI란 무엇인가',
         content: [
-          '**Pocket AI - No Internet는 오픈 웨이트 언어 모델을 다운로드하여 서버 측 구성 요소 없이 기기에서 직접 실행하는 아이폰 앱입니다.** 모델을 다운로드하면 응답을 생성하는 데 인터넷 연결이 필요 없습니다 — 추론은 llama.cpp를 통해 로컬에서 실행되며, 애플의 Metal 그래픽 프레임워크로 가속됩니다.',
+          '**Pocket AI - No Internet는 오픈 웨이트 언어 모델을 다운로드하여 클라우드 모델 없이 기기에서 직접 실행하는 아이폰 앱입니다.** 모델을 다운로드하면 응답을 생성하는 데 인터넷 연결이 필요 없습니다 — 추론은 llama.cpp를 통해 로컬에서 실행되며, 애플의 Metal 그래픽 프레임워크로 가속됩니다.',
           '개발자에 따르면, 다른 아이폰용 로컬 모델 앱들은 대개 채팅을 시작하기 전에 계정, 구독, 또는 서버 통신 중 하나를 요구했기 때문에 이 앱을 만들게 되었다고 합니다 — Pocket AI는 이 중 어느 것도 필요로 하지 않도록 설계되었습니다.',
-          '이 리뷰는 앱의 아키텍처와 모델 카탈로그에 대한 개발자 자신의 설명, 그리고 공개된 앱스토어 목록 정보에 근거하며, 독립적인 코드 감사에 근거하지 않습니다 — 이 앱은 비공개 소스입니다(아래 개인정보 보호 섹션 참조).',
+          '이 리뷰는 앱의 아키텍처와 모델 카탈로그에 대한 개발자 자신의 설명, 그리고 공개된 앱스토어 목록 정보에 근거하며, 독립적인 코드 감사에 근거하지 않습니다 — 개발자에 따르면 이 앱은 비공개 소스입니다(아래 개인정보 보호 섹션 참조).',
         ],
       },
       howToGetStarted: {
@@ -3293,7 +3442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '카탈로그에서 모델 선택하기',
-            whyItMatters: '개발자에 따르면 Qwen, Gemma, Llama, Mistral, Phi, DeepSeek 계열에 걸쳐 28개 모델로 구성된 앱 내 카탈로그에서 모델을 선택하세요.',
+            whyItMatters: '앱 내 카탈로그에서 모델을 고릅니다. 무료판은 내려받은 모델 2개까지 유지하며, 개발자는 아이폰 12·13에는 가벼운 모델을 권합니다.',
           },
           {
             title: '모델 다운로드하기',
@@ -3304,8 +3453,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             whyItMatters: '모델을 다운로드한 후, 비행기 모드를 켜서 오프라인 작동을 직접 확인해 보세요. 채팅은 llama.cpp와 Metal 가속을 통해 완전히 기기에서 실행됩니다.',
           },
           {
-            title: '선택 사항: 음성 입력을 위해 Pro 잠금 해제하기',
-            whyItMatters: '텍스트 채팅으로 충분하다면 이 단계는 건너뛰어도 됩니다 — 음성 입력은 추가되는 유일한 기능입니다. 원하는 사용자를 위해 일회성 앱 내 구매로 온디바이스 Whisper 받아쓰기가 잠금 해제됩니다(아래 가격 섹션 참고).',
+            title: '선택 사항: Pro 잠금 해제',
+            whyItMatters: '하루 15개 메시지와 모델 2개로 충분하면 건너뛰세요. 1회 구매로 두 한도가 사라지고 음성 입력, Daily Brief, 모든 페르소나와 도구가 추가됩니다.',
           },
         ],
         note: '정확한 다운로드 크기와 현재 모델 목록은 앱스토어 업데이트 사이에 변경될 수 있습니다 — 데이터 요금제가 제한적인 경우 대용량 다운로드를 하기 전에 앱 자체의 모델 카탈로그에서 최신 정보를 확인하세요.',
@@ -3315,19 +3464,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '가격: 무료 앱과 일회성 Pro 잠금 해제',
         itemHeadings: true,
         content: [
-          '**Pocket AI - No Internet는 다운로드와 텍스트 채팅 사용이 무료입니다.** 4.99달러의 일회성 앱 내 구매로 Pro 등급이 잠금 해제되며 온디바이스 Whisper 음성 입력이 추가됩니다. 기본 앱과 Pro 잠금 해제 모두 구독이 없습니다.',
+          '**Pocket AI - No Internet는 무료로 내려받지만 하루 한도가 있습니다.** Pro는 17,000원(미국 9.99달러) 1회 평생 구매이며 구독이 없습니다. 2026년 12월 기준 가격이며 스토어마다 다를 수 있습니다.',
         ],
         columns: ['지불하는 금액', '포함되는 내용', '포함되지 않는 내용'],
         rows: [
           {
             '지불하는 금액': '무료',
-            '포함되는 내용': '28개 모델 카탈로그 전체를 이용한 완전한 텍스트 채팅, 다운로드 후 완전히 오프라인',
-            '포함되지 않는 내용': 'Pro 잠금 해제가 필요한 온디바이스 Whisper 음성 입력',
+            '포함되는 내용': '하루 15개 메시지, 모델 2개, 페르소나 3개, 도구 3개, 다운로드 후 오프라인 채팅',
+            '포함되지 않는 내용': '음성 입력, Daily Brief, 전체 마켓, 39개 모델 전부',
           },
           {
-            '지불하는 금액': '4.99달러(일회성)',
-            '포함되는 내용': '무료 등급에 추가되는 온디바이스 Whisper 음성 입력 — 구독 없음',
-            '포함되지 않는 내용': '반복적인 비용 — 이는 구독이 아닌 일회성 구매입니다',
+            '지불하는 금액': '17,000원 (1회)',
+            '포함되는 내용': '메시지·모델 무제한, 모든 페르소나와 도구, 음성 입력, Daily Brief, 마켓',
+            '포함되지 않는 내용': '반복 비용 없음: 1회 구매',
           },
         ],
         note: '앱스토어 가격은 사전 통지 없이 변경될 수 있으며 지역에 따라 다를 수 있습니다. 구매 전 [앱스토어 목록](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702)에서 현재 가격을 확인하세요.',
@@ -3336,37 +3485,37 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models',
         title: '지원되는 모델',
         content: [
-          '**개발자에 따르면 Pocket AI의 카탈로그에는 Qwen, Gemma, Llama, Mistral, Phi, DeepSeek 계열에 걸쳐 28개의 오픈 웨이트 모델이 포함되어 있습니다.** 이 수치는 개발자로부터 직접 나온 것이며, PromptQuorum과의 소통 중 처음에 "25개 이상"이라고 설명했던 것에서 상향 조정되었습니다 — 앱의 카탈로그는 고정된 것이 아니라 적극적으로 확장되고 있는 것으로 보입니다.',
-          '모델은 오픈소스 추론 엔진인 [llama.cpp](https://github.com/ggml-org/llama.cpp)를 통해 실행되며, 애플의 Metal 그래픽 프레임워크가 기기에서 GPU 가속을 제공합니다. 개발자는 이 리뷰 시점까지 특정 모델/기기 조합에 대해 독립적으로 검증된 벤치마크 수치를 발표하지 않았습니다. 성능이 중요한 독자는 의존하기 전에 자신의 아이폰에서 특정 모델을 직접 테스트해야 합니다.',
+          '**App Store에는 Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi 및 DeepSeek 증류판 등 39개 오픈 모델이 안내되어 있습니다.** 개발자 웹사이트에 따르면 Q4_K_M 양자화 기준 다운로드 크기는 약 460MB~2.7GB입니다. 수는 늘었습니다. 2026년 9월 개발자가 PromptQuorum에 알려 준 수는 28개였습니다.',
+          '모델은 오픈 소스 추론 엔진 [llama.cpp](https://github.com/ggml-org/llama.cpp)와 GPU 가속을 위한 애플 Metal로 실행됩니다. 개발자 웹사이트에는 자체 속도 수치가 있지만 PromptQuorum은 검증하지 않았으니 먼저 본인 아이폰에서 써 보세요.',
         ],
       },
       requirements: {
         id: 'requirements',
         title: '요구 사항: 왜 아이폰 12 이상이 필요한가',
         content: [
-          '**Pocket AI는 아이폰 12 이상이 필요합니다.** 개발자에 따르면 이 하한선이 존재하는 이유는 모델 추론이 메모리에 제약을 받기 때문입니다 — 기기에서 언어 모델을 실행하려면 모델의 가중치와 작업 컨텍스트를 담을 만큼 충분한 통합 메모리가 필요하며, 구형 아이폰은 카탈로그의 모델을 만족스럽게 실행할 만큼의 메모리가 없습니다.',
-          '이는 개발자 자신이 밝힌 이유이며, 독립적으로 벤치마크된 기준이 아닙니다. 최소 사양에 있거나 그에 가까운 아이폰을 가진 독자는 카탈로그 중 가장 큰 모델보다 더 작은 모델이 더 현실적인 선택일 것이라고 예상해야 합니다.',
+          '**개발자는 아이폰 12 이상을 안내하며, App Store는 iOS 17.0 이상이 필요합니다.** 개발자에 따르면 추론이 메모리 제약을 받기 때문에 이 하한이 있습니다. 스토어에는 iPadOS 17.0 이상, Apple Vision, M1 이상 Mac(macOS 미검증 표시)도 포함됩니다. 앱 언어는 영어와 프랑스어이며, 중국 본토 App Store에는 등록되어 있지 않습니다.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: '개인정보 보호 및 오프라인 작동',
         content: [
-          '**Pocket AI는 계정도 로그인도 필요하지 않습니다.** 이 앱은 모델 다운로드 후 추론을 완전히 기기에서 실행하도록 설계되었기 때문에, 텍스트 채팅을 정상적으로 사용하는 동안 서버로 전송할 채팅 데이터가 없습니다 — 이는 단순히 명시된 정책이 아니라 아키텍처 자체가 대화를 휴대전화에 머물게 하는 것입니다.',
-          '개발자에 따르면 Pro 등급의 음성 입력 또한 Whisper를 통해 기기에서 실행되며, 이는 받아쓰기 오디오가 전사 서버로 전송되지 않고 로컬에서 처리됨을 의미합니다.',
+          '**Pocket AI는 계정이 필요 없고, 개발자는 프롬프트, 답변, 대화, 음성이 기기에서 처리·저장된다고 밝힙니다.** [개인정보 처리방침](https://mypocketai.app/privacy)에 따르면 클라우드 AI 서버로 보내지 않습니다. 네트워크는 모델·음성 팩 다운로드, 구매, 사용 분석, 오류 보고, 직접 보내는 피드백에 사용됩니다.',
+          '개발자에 따르면 Pro의 음성 입력은 기기의 Whisper를 사용하므로 받아쓰기는 서버가 아닌 기기에서 처리됩니다.',
         ],
         items: [
-          '**계정이 필요 없습니다.** 프로필을 만들거나 로그인하지 않아도 앱을 다운로드하여 텍스트 채팅에 사용할 수 있습니다.',
-          '**다운로드 후 오프라인.** 모델을 다운로드하면 비행기 모드가 채팅을 막지 않습니다.',
-          '**온디바이스 음성 입력.** 개발자에 따르면 Pro 등급의 Whisper 기반 받아쓰기는 클라우드 전사 API가 아니라 로컬에서 실행됩니다.',
-          '**비공개 소스 앱.** 앱의 코드가 공개되지 않았기 때문에, 아키텍처 및 데이터 처리에 관한 주장은 독립적인 코드 감사가 아니라 개발자 자신의 진술과 공개된 앱스토어 목록 정보에 근거합니다.',
+          '**계정 불필요.** 프로필 생성이나 로그인 없이 사용할 수 있습니다.',
+          '**다운로드 후 오프라인.** 모델을 내려받으면 비행기 모드에서도 채팅됩니다.',
+          '**분석은 기본으로 켜져 있습니다.** 내용이 없는 사용 이벤트는 PostHog와 Google Analytics로, 오류 보고는 Firebase로 전송되며 개인정보 설정에서 끌 수 있습니다.',
+          '**App Store 개인정보 라벨.** 개발자는 구매, 식별자, 사용 데이터, 진단 데이터를 사용자에게 연결되는 데이터로 신고했습니다.',
+          '**소스 코드.** 개발자가 PromptQuorum에 비공개 소스라고 밝혔으므로 위 설명은 코드 감사로 확인되지 않았습니다.',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: '개발자의 말',
         content: [
-          'PromptQuorum은 Pocket AI를 개발한 Faisal에게 앱과 가격 및 플랫폼 선택 뒤에 있는 사고방식을 설명해 달라고 요청했습니다. 다음 내용은 가독성을 위해 단락으로 재구성되었을 뿐, 개발자 본인의 말 그대로 제시되는 것이며 PromptQuorum의 독립적인 편집상의 평가가 아닙니다:',
+          'PromptQuorum은 Pocket AI 개발자 Faisal에게 앱 설명을 요청했습니다. 아래는 2026년 9월 초 개발자 본인의 말을 가볍게 다듬은 것으로, PromptQuorum의 평가가 아닙니다. 이후 일부 수치가 바뀌었습니다. 현재 App Store는 39개 모델과 Pro 17,000원을 안내하며, 무료판에는 하루 한도가 있습니다.',
           '"Pocket AI는 작은 불만에서 시작되었습니다. 아이폰에서 좋은 로컬 모델 앱들은 모두 먼저 무언가를 요구했습니다: 계정, 구독, 또는 서버 왕복 통신. 저는 그 어느 것도 원하지 않았습니다.',
           '이 앱은 llama.cpp와 Metal 가속을 통해 오픈 웨이트 모델을 아이폰에서 직접 실행합니다. Qwen, Gemma, Llama, Mistral, Phi, DeepSeek이 모두 카탈로그에 있으며, 오늘날 기준으로 28개 모델입니다. 계정도 서버도 없습니다. 모델을 다운로드하면 앱은 비행기 안, 터널 안, 또는 무엇에도 로그인한 적 없는 휴대전화 등 비행기 모드에서도 작동합니다. 음성 입력은 기기에서 실행되는 Whisper를 사용하므로 받아쓰기 역시 휴대전화를 벗어나지 않습니다.',
           '가격 정책도 같은 생각을 따릅니다. 앱은 무료이고 Pro 잠금 해제는 한 번에 4.99달러입니다. 구독은 없습니다. 저는 무언가를 빌려주기보다는 파는 쪽을 선호합니다.',
@@ -3382,24 +3531,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['이점', '실제 사용에서의 의미', '한계 / 유의 사항'],
         rows: [
           {
-            '이점': '무료 기본 앱',
-            '실제 사용에서의 의미': '28개 모델 카탈로그 전체를 이용한 텍스트 채팅은 비용이 들지 않으며 계정도 필요 없습니다.',
-            '한계 / 유의 사항': '음성 입력에는 유료 Pro 잠금 해제가 필요하며, 무료로 포함되지 않습니다.',
+            '이점': '무료판',
+            '실제 사용에서의 의미': '비용과 계정 없이 오프라인 채팅을 써 봅니다.',
+            '한계 / 유의 사항': '하루 15개 메시지, 모델 2개, 페르소나 3개, 도구 3개.',
           },
           {
-            '이점': '유료 일회성 Pro 잠금 해제',
-            '실제 사용에서의 의미': '음성 기능을 위해 추적하거나 취소할 구독이 없습니다 — 한 번만 결제하면 됩니다.',
-            '한계 / 유의 사항': '개발자 자신의 설명에 따르면 음성 입력만 추가할 뿐, 그 외 추가 모델이나 기능은 잠금 해제하지 않습니다.',
+            '이점': 'Pro 1회 구매',
+            '실제 사용에서의 의미': '17,000원을 한 번 내며 해지할 구독이 없습니다.',
+            '한계 / 유의 사항': '무제한 사용, 음성, Daily Brief에 필요합니다.',
           },
           {
-            '이점': '주요 오픈 웨이트 계열을 아우르는 28개 모델 카탈로그',
-            '실제 사용에서의 의미': '직접 모델 파일을 찾을 필요 없이 Qwen, Gemma, Llama, Mistral, Phi, DeepSeek 중에서 선택할 수 있습니다.',
-            '한계 / 유의 사항': '카탈로그는 개발자가 선정한 것이며, 이 리뷰는 특정 아이폰 하드웨어에서 28개 모델 전체의 성능을 독립적으로 벤치마크하지 않았습니다.',
+            '이점': '넓은 모델 카탈로그',
+            '실제 사용에서의 의미': '파일을 직접 찾지 않고 39개 모델을 씁니다.',
+            '한계 / 유의 사항': '목록은 개발자가 정하며 속도와 품질은 PromptQuorum 미검증.',
           },
           {
             '이점': '계정 불필요, 다운로드 후 완전히 오프라인',
             '실제 사용에서의 의미': '가입할 필요 없이 비행기 모드에서도 채팅이 작동합니다.',
-            '한계 / 유의 사항': '앱이 비공개 소스이기 때문에 오프라인 작동 및 데이터 미수집 주장은 독립적인 코드 감사가 아니라 개발자 자신의 진술에 근거합니다.',
+            '한계 / 유의 사항': '개인정보 설명은 개발자와 방침에 근거하며 코드 감사가 아닙니다.',
           },
           {
             '이점': 'Metal 가속을 갖춘 llama.cpp',
@@ -3416,10 +3565,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '앱': 'Pocket AI - No Internet',
-            '플랫폼': '아이폰 전용',
-            '가격': '무료; 음성 입력을 위한 유료 일회성 Pro 잠금 해제',
-            '모델 유연성': '개발자에 따르면 28개 모델 카탈로그(Qwen, Gemma, Llama, Mistral, Phi, DeepSeek)',
-            '핵심 차이점': '무료 기본 앱; 비공개 소스; 여기서 비교한 앱 중 실적이 가장 짧음',
+            '플랫폼': '아이폰, 아이패드, Vision; Mac 미검증',
+            '가격': '무료(하루 한도); Pro 17,000원 1회',
+            '모델 유연성': 'App Store 기준 39개 모델',
+            '핵심 차이점': '무료판 한도; 오픈 소스 여부 불분명; 2026년 3월부터 App Store 등록',
           },
           {
             '앱': '[Private LLM](/ko/power-local-llm/private-llm-review)',
@@ -3430,10 +3579,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '앱': '[PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)',
-            '플랫폼': '아이폰/아이패드, 일부 안드로이드 지원',
+            '플랫폼': '아이폰, 아이패드, Android',
             '가격': '무료, 오픈소스',
             '모델 유연성': '사용자가 Hugging Face 등에서 가져온 모든 GGUF 파일',
-            '핵심 차이점': 'Pocket AI의 비공개 소스 앱과 달리 무료이고 오픈소스이며, 더 많은 수동 모델 관리가 필요',
+            '핵심 차이점': '무료 오픈소스라 코드를 확인할 수 있으며, 더 많은 수동 모델 관리가 필요',
           },
           {
             '앱': '[Locally AI](/ko/power-local-llm/locally-ai-review)',
@@ -3449,17 +3598,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Pocket AI를 사용해야 하는 사람',
         items: [
-          '**무료이고 계정이 필요 없는 오프라인 AI 채팅 앱을 원하는 아이폰 사용자.** 기본 앱은 비용이 들지 않으며, 카탈로그의 어떤 모델과도 채팅을 시작하는 데 가입이 필요 없습니다.',
-          '**구독을 특별히 피하고 싶은 독자.** 무료 등급과 Pro 잠금 해제 모두 일회성 결제이며, 어느 쪽도 반복 청구가 없습니다.',
-          '**구독 없이 온디바이스 음성 입력을 원하는 사용자.** Pro 잠금 해제는 개발자에 따르면 로컬에서 실행되는 Whisper 기반 받아쓰기를 위한 일회성 구매입니다.',
-          '**이미 여러 아이폰 로컬 AI 앱을 비교 중인 독자.** 주요 오픈 웨이트 계열을 아우르는 28개 모델 카탈로그를 갖춘 Pocket AI는 Private LLM과 같은 유료 앱과 나란히 비교할 만한 합리적인 무료 기준점입니다.',
+          '**계정 없이 오프라인 AI 채팅을 써 보려는 아이폰 사용자.** 무료판은 하루 15개 이하의 가벼운 사용에 맞습니다.',
+          '**구독을 피하려는 사용자.** Pro는 반복 결제 없는 1회 구매입니다.',
+          '**기기 내 음성 입력이 필요한 사용자.** Pro의 Whisper 받아쓰기는 개발자에 따르면 로컬에서 실행됩니다.',
+          '**아이폰 로컬 AI 앱을 비교하는 사용자.** Private LLM 같은 유료 앱 옆에 두고 비교할 수 있는 무료 출발점입니다.',
         ],
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
         title: 'Pocket AI를 사용하지 말아야 하는 사람',
         items: [
-          '**안드로이드, 윈도우, 맥, 리눅스 사용자.** Pocket AI는 아이폰 전용 앱으로, 구글 플레이, 마이크로소프트 스토어, 맥 앱스토어, 리눅스 패키지 저장소 어디에도 등록되어 있지 않습니다.',
+          '**Android, Windows, Linux 사용자.** Pocket AI는 애플용 앱이며, PromptQuorum은 이 개발자의 Google Play 등록을 찾지 못했습니다.',
           '**아이폰 11 이하를 소유한 사용자.** 개발자에 따르면 추론이 메모리에 제약을 받기 때문에 앱에는 아이폰 12 이상이 필요합니다.',
           '**앱을 신뢰하기 전에 확립된 실적을 필요로 하는 독자.** Pocket AI는 Private LLM 같은 대안보다 앱스토어에서의 역사가 짧습니다 — 리뷰 수와 실적을 중요하게 여기는 독자는 이를 고려해야 합니다.',
           '**앱의 소스 코드를 직접 감사하고 싶은 독자.** 개발자에 따르면 Pocket AI는 비공개 소스입니다. [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review) 같은 오픈소스 대안은 독립적인 코드 검토를 가능하게 합니다.',
@@ -3472,39 +3621,55 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Pocket AI - No Internet는 무료인가요?',
-            a: '네. 이 앱은 카탈로그의 어떤 모델과도 텍스트 채팅을 하는 데 무료로 다운로드하고 사용할 수 있습니다. 선택 사항인 Pro 잠금 해제의 비용은 위 가격 섹션을 참고하세요.',
+            a: '일부 무료입니다. 다운로드는 무료이고 계정이 필요 없지만 무료판은 하루 15개 메시지, 모델 2개, 페르소나 3개, 도구 3개까지입니다.',
           },
           {
-            q: 'Pocket AI - No Internet는 누가 개발하나요?',
-            a: 'Pocket AI는 Faisal이 개발합니다.',
+            q: 'Pocket AI Pro 가격은 얼마인가요?',
+            a: '한국 App Store에서 17,000원 1회 구매(미국 9.99달러)이며 구독이 없습니다. 2026년 12월 기준입니다.',
+          },
+          {
+            q: 'Pro에는 무엇이 포함되나요?',
+            a: '하루 메시지 무제한, 39개 모델 전부, 모든 페르소나와 도구, 기기 내 음성 입력, Daily Brief, 전체 지시문 마켓입니다.',
+          },
+          {
+            q: 'Pocket AI는 Wi-Fi 없이 작동하나요?',
+            a: '네, 모델을 내려받은 뒤에는 비행기 모드에서도 채팅됩니다. 모델·음성 다운로드와 Pro 구매에는 연결이 필요합니다.',
+          },
+          {
+            q: 'Pocket AI는 데이터를 어디에 저장하나요?',
+            a: '개발자에 따르면 대화, 프롬프트, 음성, Daily Brief 데이터는 기기의 앱 전용 저장소에 남습니다. 내용 없는 분석과 오류 보고는 기본 전송되며 끌 수 있습니다.',
+          },
+          {
+            q: 'Pocket AI는 누가 만들었나요?',
+            a: 'App Store는 Faisal Ali Siddiqui를 개발자이자 판매자로 표시합니다.',
           },
           {
             q: 'Pocket AI는 어떤 모델을 지원하나요?',
-            a: '개발자에 따르면 앱의 카탈로그에는 Qwen, Gemma, Llama, Mistral, Phi, DeepSeek 계열에 걸쳐 28개의 오픈 웨이트 모델이 포함되어 있으며, Metal 가속을 갖춘 [llama.cpp](https://github.com/ggml-org/llama.cpp)를 통해 실행됩니다.',
+            a: 'App Store 기준 Qwen, Llama, Gemma, SmolLM, Ministral, Granite, Phi 및 DeepSeek 증류판 등 39개이며 [llama.cpp](https://github.com/ggml-org/llama.cpp)로 실행됩니다.',
           },
           {
-            q: 'Pocket AI는 인터넷 연결 없이 작동하나요?',
-            a: '네, 모델을 다운로드하면 작동합니다. 앱은 모델이나 앱 업데이트를 다운로드할 때만 인터넷 연결이 필요하며, 그 이후 채팅은 비행기 모드를 포함해 완전히 오프라인으로 작동합니다.',
+            q: '어떤 기기에서 실행되나요?',
+            a: '개발자는 아이폰 12 이상을 안내합니다. 스토어는 iOS·iPadOS 17.0 이상이 필요하며 Apple Vision과 M1 이상 Mac(macOS 미검증)도 포함합니다.',
           },
           {
-            q: 'Pocket AI를 실행하려면 어떤 아이폰이 필요한가요?',
-            a: '개발자에 따르면 아이폰 12 이상입니다. 개발자는 모델 추론이 메모리에 제약을 받기 때문에 이 요구 사항이 존재한다고 밝혔습니다 — 구형 아이폰은 카탈로그의 모델을 만족스럽게 실행할 만큼의 통합 메모리가 없습니다.',
+            q: 'Pocket AI - No Internet는 오픈 소스인가요?',
+            a: '불분명합니다. 개발자는 PromptQuorum에 비공개 소스라고 했지만 mypocketai.app의 라이선스·약관 페이지는 오픈 소스라고 합니다. 앱 저장소 링크는 찾지 못했습니다.',
           },
           {
-            q: 'Pocket AI - No Internet는 오픈소스인가요?',
-            a: '아니요. 개발자는 이 앱이 비공개 소스임을 명확히 밝히고 있습니다.',
+            q: 'Pocket AI는 한국어를 지원하나요?',
+            a: 'App Store의 앱 언어는 영어와 프랑스어입니다. 모델이 한국어로 잘 답하는지는 모델에 따라 다르며 PromptQuorum은 테스트하지 않았습니다.',
           },
           {
-            q: 'Pro 잠금 해제에는 무엇이 포함되나요?',
-            a: '일회성 Pro 잠금 해제(위 가격 섹션 참고)는 받아쓰기를 위한 온디바이스 Whisper 음성 입력을 추가합니다. 개발자 자신의 설명에 따르면 음성 입력 외에 추가 모델이나 기능은 추가하지 않습니다.',
+            q: 'Pocket AI 사용 후기는 어떤가요?',
+            a: '아직 적습니다. 버전 3.3.6 기준 미국 스토어는 평가 5건에 5점 만점 2.8, 독일은 1건에 5.0입니다. PromptQuorum은 테스트하지 않았습니다.',
           },
           {
-            q: 'Pocket AI는 개인 데이터를 수집하거나 계정을 요구하나요?',
-            a: '텍스트 채팅에 앱을 사용하는 데 계정이나 로그인이 필요하지 않습니다. 앱이 비공개 소스이기 때문에 이 리뷰는 독립적인 코드 감사가 아니라 개발자 자신의 진술과 공개된 앱스토어 목록 정보에 근거합니다.',
+            q: 'Pocket AI 음성 녹음기와 같은 제품인가요?',
+            a: '아닙니다. [heypocket.com](https://heypocket.com/)의 Pocket 녹음기는 클라우드 처리를 쓰는 별도의 하드웨어입니다. 같은 이름의 다른 앱도 있으니 개발자명을 확인하세요.',
           },
           {
-            q: 'Pocket AI는 Private LLM이나 PocketPal AI와 비교하면 어떤가요?',
-            a: 'Pocket AI는 무료이며 선택적인 유료 일회성 음성 잠금 해제가 있고(위 가격 섹션 참고), 비공개 소스이며, 앱스토어에서의 역사가 더 짧습니다. [Private LLM](/ko/power-local-llm/private-llm-review)은 출시 때부터 4.99달러 일회성 구매이며 140개 이상의 더 크고 확립된 모델 라이브러리를 갖추고 있습니다. [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)는 무료이고 오픈소스이지만 GGUF 모델 파일을 수동으로 구해야 합니다. 비용, 모델 라이브러리의 규모와 성숙도, 또는 소스 코드 투명성 중 무엇을 가장 중요하게 여기는지에 따라 선택하세요.',
+            q: 'Private LLM이나 PocketPal AI와 비교하면 어떤가요?',
+            a: 'Pocket AI는 한도 있는 무료판과 1회 Pro 구매입니다. [Private LLM](/ko/power-local-llm/private-llm-review)은 4.99달러 1회 구매로 140개 이상 모델, [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)는 무료 오픈 소스이며 Android도 지원합니다.',
           },
         ],
       },
@@ -3513,8 +3678,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '총평',
         content: [
           'Pocket AI - No Internet는 간단한 약속을 지킵니다. 계정도 서버 통신도 없이 llama.cpp를 통해 오픈 웨이트 모델을 완전히 기기에서 실행하는 무료 아이폰 앱이며, 사이드로드나 베타 버전이 아니라 애플 앱스토어를 통해 배포됩니다.',
-          'Qwen, Gemma, Llama, Mistral, Phi, DeepSeek 계열을 아우르는 28개 모델 카탈로그는 무료 앱치고는 합리적인 출발점이며, 아이폰 12 최소 사양에 대한 개발자 자신의 이유 — 메모리에 제약을 받는 추론 — 는 모호한 하드웨어 요구 사항이 아니라 그럴듯하고 구체적인 설명입니다.',
-          '이 리뷰가 열광적이기보다 신중한 태도를 유지하는 이유는 앱이 아직 새롭고 비공개 소스이기 때문입니다. 개인정보 보호 및 오프라인 작동 주장은 독립적인 코드 검토가 아니라 개발자의 말에 근거하며, 이 앱은 더 확립된 대안보다 실적이 짧습니다.',
+          '39개 오픈 모델과 다운로드 후 오프라인 채팅은 써 볼 이유가 됩니다. 무료판은 하루 15개로 제한되니 자주 쓴다면 Pro 1회 비용을 감안하세요.',
+          '주의할 점은 두 가지입니다. 개인정보 설명은 코드 감사가 아니라 개발자와 방침에 근거하고, 오픈 소스 여부에 대한 설명이 서로 어긋납니다. 또한 2026년 3월에야 App Store에 올라 평가가 적습니다.',
           '무료이고 구독이 없으며 그럴듯한 온디바이스 개인정보 보호 방식을 갖춘 채팅 앱을 원하는 독자는 시도해 볼 만합니다. 확립된 앱스토어 실적과 독립적으로 감사 가능한 소스 코드를 더 중요하게 여기는 독자는 대신 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)로 시작하거나 [Private LLM](/ko/power-local-llm/private-llm-review)을 위한 예산을 책정해야 합니다.',
         ],
       },
@@ -3522,9 +3687,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[앱스토어의 Pocket AI - No Internet](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702) — 가격 및 플랫폼 호환성.',
-          '[Pocket AI 공식 사이트](https://mypocketai.app/) — 제품 개요.',
-          '2026년 9월 8일 이전에 PromptQuorum에 제공된 개발자 Faisal과의 직접 서신 — 앱 설명, 모델 카탈로그 수, 가격 모델, 하드웨어 요구 사항에 대한 이유, 오픈소스 여부.',
+          '[App Store의 Pocket AI - No Internet](https://apps.apple.com/us/app/pocket-ai-no-internet/id6759989702): 가격, 한도, 모델, 버전, 요구 사항.',
+          '[Pocket AI 공식 사이트](https://mypocketai.app/): 기능, 모델 크기, 기기 안내.',
+          '[Pocket AI 개인정보 처리방침](https://mypocketai.app/privacy): 데이터 처리와 분석.',
+          '[Pocket AI 라이선스 페이지](https://mypocketai.app/licenses): 구성 요소와 라이선스 표기.',
+          '개발자 Faisal과의 직접 서신(2026년 9월 8일 이전 PromptQuorum에 제공): 개발자 설명과 비공개 소스 안내.',
         ],
       },
       relatedReading: {

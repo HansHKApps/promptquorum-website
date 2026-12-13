@@ -1,0 +1,1207 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- Text Generator (companion site at [text-gen.com](https://text-gen.com), source code at [github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)) is a free, MIT-licensed community plugin for [Obsidian](https://obsidian.md), the notes app, built by
+- **Text Generator is a free, MIT-licensed Obsidian plugin** that inserts AI-generated text into a note from reusable templates. For local AI it has a built-in Ollama provider, and a Custom provider for servers such as LM Studio. The latest stable release is v0.8.7 (April 27, 2026). The last update wa
+- Text Generator is a free, MIT-licensed Obsidian plugin that inserts AI-generated text into notes using reusable templates. Yes, it supports local models: it has a built-in Ollama provider, and its Custom provider accepts a full endpoint URL, for example the chat completions address of a local LM Stu
+- Named providers include OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI and Perplexity
+- Local models: built-in Ollama provider, or the Custom provider with a full endpoint URL (LM Studio and similar)
+- ${st.en('text-generator')} stars on GitHub; about 599,000 downloads in Obsidian's community plugin statistics
+- Latest stable release v0.8.7 (April 27, 2026); no update since August 6, 2026
+- Text Generator is a free, MIT-licensed Obsidian plugin that inserts AI-generated text into notes from reusable templates, with a built-in Ollama provider for local models.
+- Instead of a chat window you type into, Text Generator runs a template (a saved prompt with settings) against your selected text or note and writes the result into the document. If you pick Ollama, or point the Custom provider at a server on your computer, the prompt goes to that local model instead
+- Named providers in v0.8.7 include OpenAI, Anthropic, Google Gemini, PaLM, Ollama, HuggingFace, Mistral AI, Perplexity, Together AI and Azure OpenAI
+- Local models: choose the [Ollama](https://ollama.com) provider, or use Custom with a full endpoint URL for [LM Studio](https://lmstudio.ai) and similar servers
+- [GitHub repository](https://github.com/nhaouari/obsidian-textgenerator-plugin): ${st.en('text-generator')} stars
+- No update since August 6, 2026 (0.8.11-beta); the latest stable release, v0.8.7, dates from April 27, 2026
+- Local inference: no bundled engine of its own. The plugin sends requests over HTTP to a separately running server such as Ollama or LM Studio
+- Text Generator is local-capable, not local-only: a cloud account is not needed when you select Ollama or point the Custom provider at a server on your own computer.
+- Text Generator is an independent, open-source community plugin distributed through Obsidian\'s Community Plugins catalog. The latest stable release is **v0.8.7, published April 27, 2026**. Four beta builds followed, the last being **0.8.11-beta on August 6, 2026**, which is also the date of the last
+- The plugin lists named providers for cloud services such as OpenAI, Anthropic and Google, an Ollama provider for local models, and a Custom provider for any other endpoint.
+- The latest stable release on the [releases page](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases). Its notes mention a fix for generation in non-streaming setups.
+- The dates come from the [releases page](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases) and commit history. No release or commit after August 6, 2026 was found on the default branch when this page was updated.
+- **Named providers**: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI and others, each with its own settings; cloud services need your API key
+- **Custom provider ("Default (Custom)")**: you set the full endpoint URL, headers and request body, for servers that have no entry of their own
+- **Frontmatter configuration**: a template\'s frontmatter can set values such as model, temperature and provider, so different templates can use different models
+- Known issue on the cloud side: an open GitHub issue ([#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)) reports that the Chat Anthropic provider gets HTTP 400 errors from current Claude models. Check that issue before you plan on using Claude.
+- Usage Examples: Five Ways to Use Text Generator
+- Connect a local Ollama server
+- With Ollama running and a model pulled, open Text Generator\'s settings, select the **Ollama** provider, set Base Path to `http://localhost:11434` (no `/v1`) and enter the model name. Templates then send their requests to your local Ollama instance.
+- Connect LM Studio through the Custom provider
+- Start the local server in LM Studio, select **Default (Custom)** and enter the full address `http://localhost:1234/v1/chat/completions` as the endpoint, with the model name LM Studio shows. If you get no response, try the OpenAI Chat provider with Base Path `http://localhost:1234/v1`.
+- The global temperature is in Text Generator\'s settings under the default model parameters (default 0.7). To change it for one template, add a line such as `temperature: 0.2` to the template\'s frontmatter, which overrides the global value.
+- Installing the plugin requires no account or API key. A cloud provider needs its own API key; a local Ollama or LM Studio server needs only its address and a model.
+- **The Text Generator plugin is free** under the [MIT license](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE), which permits use, modification and redistribution. Costs come from the AI provider you connect: a local model costs your own hardware and electricity, while 
+- Local model (Ollama provider, or LM Studio through Custom)
+- Cloud provider (OpenAI, Anthropic, Google, Mistral AI and others)
+- Community list: no prices shown; core list has two priced entries (US$20, US$2)
+- The plugin code also supports priced template packages bought with a text-gen.com account. On December 13, 2026, the eight entries in the community [package list](https://github.com/text-gen/text-generator-packages) had no price; the core list had two priced entries, one of them named as a test pack
+- Agent chat searches your vault; automatic retrieval in Quick Chat needs Plus
+- Ollama provider; LM Studio through Custom or an OpenAI-compatible base path
+- Plugin free; you pay any cloud provider yourself
+- Free with own keys or local models; Plus US$14.99/month; Supporter US$349.99 once
+- If your workflow is "run the same kind of prompt repeatedly and drop the result into a note" — outlines, summaries, titles — Text Generator\'s template system fits that directly. If you want an ongoing chat that reads your whole vault and can edit files across multiple steps, see the full [Copilot f
+- You want local models through Ollama, or are comfortable entering an endpoint URL for another server
+- You accept that the last update was on August 6, 2026, and will test it with your Obsidian version first
+- You want every local server preconfigured: LM Studio has no provider entry of its own
+- You need ongoing releases and fixes: no update has been published since August 6, 2026
+- See the [Local LLM Software Directory](/directory) for Text Generator\'s directory entry, and PromptQuorum\'s [Ollama review](/power-local-llm/ollama-review) or [LM Studio review](/power-local-llm/lm-studio-review) for the local backends this plugin can connect to.
+- Most setup problems come from using the wrong provider entry or the wrong address format.
+- Mistake 1: Using the wrong address for the Ollama provider
+- The **Ollama** provider uses Ollama\'s own API, so its Base Path is `http://localhost:11434` without `/v1`. The `/v1` address is for OpenAI-compatible providers.
+- Mistake 4: Entering only a base URL as the Custom endpoint
+- The Custom provider\'s endpoint field expects the full request address, for example `http://localhost:1234/v1/chat/completions`, not only `http://localhost:1234/v1`.
+- Yes. It has a built-in Ollama provider (Base Path `http://localhost:11434`). Other local servers such as LM Studio can be connected through the Custom provider with a full endpoint URL.
+- Its repository (github.com/nhaouari/obsidian-textgenerator-plugin) has ${st.en('text-generator')} GitHub stars.
+- It may not be. The last update was on August 6, 2026 (0.8.11-beta), and the latest stable release, v0.8.7, is from April 27, 2026. Check the repository for anything newer.
+- Where do I set the temperature in Text Generator?
+- In the plugin settings under the default model parameters (default 0.7), or per template with a `temperature:` line in the template\'s frontmatter, which overrides the global value.
+- How do I connect Text Generator to LM Studio?
+- Start LM Studio\'s local server, choose the Default (Custom) provider and enter `http://localhost:1234/v1/chat/completions` as the endpoint, together with the model name.
+- Repository metadata: license, stars and date of the last update.
+- Official release history: v0.8.7 (April 27, 2026) is the latest stable release, 0.8.11-beta (August 6, 2026) the latest beta.
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- Provider list in the source code
+- The file that registers the plugin\'s providers, including Ollama.
+- https://www.obsidiancopilot.com/en/pricing
+- Copilot for Obsidian pricing
+- Plans and prices used in the comparison above.
+- Text Generator (Begleitseite [text-gen.com](https://text-gen.com), Quellcode auf [github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)) ist ein kostenloses, MIT-lizenziertes Community-Plugin für die Notizen-App [Obsidian](https://obsidian.md),
+- **Text Generator ist ein kostenloses, MIT-lizenziertes Obsidian-Plugin**, das KI-generierten Text aus wiederverwendbaren Vorlagen in eine Notiz einfügt. Für lokale KI hat es einen integrierten Ollama-Anbieter und einen Custom-Anbieter für Server wie LM Studio. Das jüngste stabile Release ist v0.8.7 
+- Text Generator ist ein kostenloses, MIT-lizenziertes Obsidian-Plugin, das KI-generierten Text über wiederverwendbare Vorlagen in Notizen einfügt. Lokale Modelle werden unterstützt: Es gibt einen integrierten Ollama-Anbieter, und der Custom-Anbieter akzeptiert eine vollständige Endpunkt-URL, etwa die
+- Benannte Anbieter sind unter anderem OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI und Perplexity
+- Lokale Modelle: integrierter Ollama-Anbieter oder Custom-Anbieter mit vollständiger Endpunkt-URL (LM Studio und ähnliche)
+- ${st.de('text-generator')} Sterne auf GitHub; rund 599.000 Downloads laut Obsidians Statistik der Community-Plugins
+- Jüngstes stabiles Release v0.8.7 (27. April 2026); kein Update seit dem 6. August 2026
+- Text Generator ist ein kostenloses, MIT-lizenziertes Obsidian-Plugin, das KI-generierten Text aus wiederverwendbaren Vorlagen in Notizen einfügt, mit integriertem Ollama-Anbieter für lokale Modelle.
+- Statt in ein Chat-Fenster zu tippen, führen Sie eine Vorlage (einen gespeicherten Prompt mit Einstellungen) auf den markierten Text oder die Notiz aus, und das Ergebnis steht direkt im Dokument. Wählen Sie Ollama oder richten Sie den Custom-Anbieter auf einen Server auf Ihrem Rechner, geht der Promp
+- Benannte Anbieter in v0.8.7: unter anderem OpenAI, Anthropic, Google Gemini, PaLM, Ollama, HuggingFace, Mistral AI, Perplexity, Together AI und Azure OpenAI
+- Lokale Modelle: den [Ollama](https://ollama.com)-Anbieter wählen oder Custom mit vollständiger Endpunkt-URL für [LM Studio](https://lmstudio.ai) und ähnliche Server nutzen
+- [GitHub-Repository](https://github.com/nhaouari/obsidian-textgenerator-plugin): ${st.de('text-generator')} Sterne
+- Kein Update seit dem 6. August 2026 (0.8.11-beta); das jüngste stabile Release v0.8.7 stammt vom 27. April 2026
+- Lokale Inferenz: keine mitgelieferte Engine. Das Plugin sendet Anfragen per HTTP an einen separat laufenden Server wie Ollama oder LM Studio
+- Text Generator ist lokal-fähig, nicht lokal-exklusiv: Ein Cloud-Konto ist nicht nötig, wenn Sie Ollama wählen oder den Custom-Anbieter auf einen Server auf dem eigenen Rechner richten.
+- Text Generator ist ein unabhängiges, quelloffenes Community-Plugin aus Obsidians Katalog der Community-Plugins. Das jüngste stabile Release ist **v0.8.7 vom 27. April 2026**. Danach folgten vier Beta-Versionen, zuletzt **0.8.11-beta am 6. August 2026**. Dies ist auch das Datum der letzten Änderung a
+- Das Plugin führt benannte Anbieter für Cloud-Dienste wie OpenAI, Anthropic und Google, einen Ollama-Anbieter für lokale Modelle und einen Custom-Anbieter für jeden anderen Endpunkt.
+- Das jüngste stabile Release auf der [Releases-Seite](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases). Die Notizen nennen eine Fehlerbehebung für die Generierung ohne Streaming.
+- Die Daten stammen von der [Releases-Seite](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases) und aus der Commit-Historie. Bei der Aktualisierung dieser Seite wurde auf dem Hauptzweig nach dem 6. August 2026 weder ein Release noch ein Commit gefunden.
+- **Benannte Anbieter**: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI und weitere, jeweils mit eigenen Einstellungen; Cloud-Dienste brauchen Ihren API-Schlüssel
+- **Custom-Anbieter ("Default (Custom)")**: Sie legen vollständige Endpunkt-URL, Header und Request-Body fest, für Server ohne eigenen Eintrag
+- **Frontmatter-Konfiguration**: Die Frontmatter einer Vorlage kann Werte wie Modell, Temperatur und Anbieter setzen, sodass Vorlagen unterschiedliche Modelle nutzen können
+- Bekanntes Problem auf der Cloud-Seite: Ein offenes GitHub-Issue ([#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)) berichtet, dass der Anbieter Chat Anthropic bei aktuellen Claude-Modellen HTTP-400-Fehler erhält. Prüfen Sie das Issue, bevor Sie mit Claude planen.
+- Anwendungsbeispiele: Fünf Wege, Text Generator zu nutzen
+- Einen lokalen Ollama-Server anbinden
+- Läuft Ollama und ist ein Modell geladen, wählen Sie in den Einstellungen von Text Generator den Anbieter **Ollama**, tragen als Base Path `http://localhost:11434` (ohne `/v1`) und den Modellnamen ein. Vorlagen senden ihre Anfragen dann an die lokale Ollama-Instanz.
+- LM Studio über den Custom-Anbieter anbinden
+- Starten Sie den lokalen Server in LM Studio, wählen Sie **Default (Custom)** und tragen Sie als Endpunkt die vollständige Adresse `http://localhost:1234/v1/chat/completions` sowie den Modellnamen ein. Kommt keine Antwort, probieren Sie den Anbieter OpenAI Chat mit Base Path `http://localhost:1234/v1
+- Die Temperatur einstellen
+- Die globale Temperatur steht in den Einstellungen von Text Generator unter den Standard-Modellparametern (Voreinstellung 0,7). Für eine einzelne Vorlage ergänzen Sie in deren Frontmatter eine Zeile wie `temperature: 0.2`; sie überschreibt den globalen Wert.
+- Die Installation des Plugins erfordert weder Konto noch API-Schlüssel. Ein Cloud-Anbieter braucht einen eigenen API-Schlüssel; ein lokaler Ollama- oder LM-Studio-Server nur seine Adresse und ein Modell.
+- **Das Plugin Text Generator ist kostenlos** unter der [MIT-Lizenz](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE), die Nutzung, Änderung und Weitergabe erlaubt. Kosten entstehen durch den angebundenen KI-Anbieter: Ein lokales Modell kostet eigene Hardware und Strom, e
+- Lokales Modell (Ollama-Anbieter oder LM Studio über Custom)
+- Cloud-Anbieter (OpenAI, Anthropic, Google, Mistral AI und weitere)
+- Community-Liste: keine Preise; Core-Liste mit zwei bepreisten Einträgen (20 US$, 2 US$)
+- Der Plugin-Code unterstützt auch kostenpflichtige Vorlagenpakete, die über ein text-gen.com-Konto gekauft werden. Am 13. Dezember 2026 hatten die acht Einträge der Community-[Paketliste](https://github.com/text-gen/text-generator-packages) keinen Preis; die Core-Liste enthielt zwei bepreiste Einträg
+- Agenten-Chat durchsucht den Tresor; automatischer Abruf im Quick Chat braucht Plus
+- Ollama-Anbieter; LM Studio über Custom oder einen OpenAI-kompatiblen Base Path
+- Plugin kostenlos; Cloud-Anbieter zahlen Sie selbst
+- Gratis mit eigenen Schlüsseln oder lokal; Plus 14,99 US$/Monat; Supporter einmalig 349,99 US$
+- Wenn Ihr Workflow darin besteht, "immer wieder dieselbe Art von Prompt auszuführen und das Ergebnis in eine Notiz zu übernehmen" — Gliederungen, Zusammenfassungen, Titel —, passt das Vorlagensystem von Text Generator dafür genau. Wenn Sie einen laufenden Chat möchten, der Ihren gesamten Tresor liest
+- Sie lokale Modelle über Ollama nutzen möchten oder für andere Server selbst eine Endpunkt-URL eintragen
+- Sie akzeptieren, dass das letzte Update vom 6. August 2026 stammt, und das Plugin vorab mit Ihrer Obsidian-Version testen
+- Sie jeden lokalen Server vorkonfiguriert haben möchten: LM Studio hat keinen eigenen Anbietereintrag
+- Sie laufende Releases und Fehlerbehebungen brauchen: Seit dem 6. August 2026 ist kein Update erschienen
+- Den Verzeichniseintrag von Text Generator finden Sie im [Local LLM Software Directory](/de/directory); die lokalen Backends behandeln PromptQuorums [Ollama Review](/de/power-local-llm/ollama-review) und [LM Studio Review](/de/power-local-llm/lm-studio-review).
+- Die meisten Einrichtungsprobleme entstehen durch den falschen Anbietereintrag oder das falsche Adressformat.
+- Fehler 1: Die falsche Adresse beim Ollama-Anbieter eintragen
+- Der Anbieter **Ollama** nutzt Ollamas eigene API, sein Base Path ist daher `http://localhost:11434` ohne `/v1`. Die Adresse mit `/v1` gehört zu OpenAI-kompatiblen Anbietern.
+- Fehler 4: Beim Custom-Endpunkt nur eine Basis-URL eintragen
+- Das Endpunktfeld des Custom-Anbieters erwartet die vollständige Anfrageadresse, etwa `http://localhost:1234/v1/chat/completions`, nicht nur `http://localhost:1234/v1`.
+- Ja. Es gibt einen integrierten Ollama-Anbieter (Base Path `http://localhost:11434`). Andere lokale Server wie LM Studio lassen sich über den Custom-Anbieter mit vollständiger Endpunkt-URL anbinden.
+- Das Repository (github.com/nhaouari/obsidian-textgenerator-plugin) hat ${st.de('text-generator')} GitHub-Sterne.
+- Möglicherweise nicht. Das letzte Update war am 6. August 2026 (0.8.11-beta), das jüngste stabile Release v0.8.7 stammt vom 27. April 2026. Prüfen Sie das Repository auf Neueres.
+- Wo stelle ich die Temperatur in Text Generator ein?
+- In den Plugin-Einstellungen unter den Standard-Modellparametern (Voreinstellung 0,7) oder pro Vorlage mit einer Zeile `temperature:` in deren Frontmatter, die den globalen Wert überschreibt.
+- Wie verbinde ich Text Generator mit LM Studio?
+- Starten Sie den lokalen Server von LM Studio, wählen Sie den Anbieter Default (Custom) und tragen Sie `http://localhost:1234/v1/chat/completions` als Endpunkt sowie den Modellnamen ein.
+- Repository-Metadaten: Lizenz, Sterne und Datum des letzten Updates.
+- Offizielle Release-Historie: v0.8.7 (27. April 2026) ist das jüngste stabile Release, 0.8.11-beta (6. August 2026) die jüngste Beta.
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- Anbieterliste im Quellcode
+- Die Datei, die die Anbieter des Plugins registriert, darunter Ollama.
+- https://www.obsidiancopilot.com/en/pricing
+- Preise von Copilot for Obsidian
+- Tarife und Preise für den Vergleich oben.
+- Text Generator (site compagnon [text-gen.com](https://text-gen.com), code source sur [github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)) est un plugin communautaire gratuit sous licence MIT pour l\'application de notes [Obsidian](https://ob
+- **Text Generator est un plugin Obsidian gratuit sous licence MIT** qui insère dans une note du texte généré par IA à partir de modèles réutilisables. Pour l'IA locale, il intègre un fournisseur Ollama et un fournisseur Custom pour des serveurs comme LM Studio. La dernière version stable est la v0.8.
+- Text Generator est un plugin Obsidian gratuit sous licence MIT qui insère du texte généré par IA dans vos notes à partir de modèles réutilisables. Il prend en charge les modèles locaux : un fournisseur Ollama est intégré, et le fournisseur Custom accepte une URL de point de terminaison complète, par
+- Fournisseurs nommés, entre autres : OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI et Perplexity
+- Modèles locaux : fournisseur Ollama intégré, ou fournisseur Custom avec une URL complète (LM Studio et similaires)
+- ${st.fr('text-generator')} étoiles sur GitHub ; environ 599 000 téléchargements selon les statistiques des plugins communautaires d'Obsidian
+- Dernière version stable v0.8.7 (27 avril 2026) ; aucune mise à jour depuis le 6 août 2026
+- Text Generator est un plugin Obsidian gratuit sous licence MIT qui insère dans les notes du texte généré par IA à partir de modèles réutilisables, avec un fournisseur Ollama intégré pour les modèles locaux.
+- Au lieu d\'écrire dans une fenêtre de chat, vous lancez un modèle (un prompt enregistré avec ses réglages) sur le texte sélectionné ou la note, et le résultat s\'inscrit dans le document. Avec Ollama, ou le fournisseur Custom pointé vers un serveur sur votre ordinateur, le prompt va à ce modèle loca
+- Fournisseurs nommés de la v0.8.7 : notamment OpenAI, Anthropic, Google Gemini, PaLM, Ollama, HuggingFace, Mistral AI, Perplexity, Together AI et Azure OpenAI
+- Modèles locaux : choisissez le fournisseur [Ollama](https://ollama.com), ou Custom avec une URL complète pour [LM Studio](https://lmstudio.ai) et les serveurs similaires
+- [Dépôt GitHub](https://github.com/nhaouari/obsidian-textgenerator-plugin) : ${st.fr('text-generator')} étoiles
+- Aucune mise à jour depuis le 6 août 2026 (0.8.11-beta) ; la dernière version stable, v0.8.7, date du 27 avril 2026
+- Inférence locale : aucun moteur intégré. Le plugin envoie ses requêtes par HTTP à un serveur séparé comme Ollama ou LM Studio
+- Text Generator est compatible avec le local sans s\'y limiter : aucun compte cloud n\'est nécessaire si vous choisissez Ollama ou pointez le fournisseur Custom vers un serveur sur votre ordinateur.
+- Text Generator est un plugin communautaire indépendant et open source, distribué via le catalogue des plugins communautaires d\'Obsidian. La dernière version stable est la **v0.8.7, publiée le 27 avril 2026**. Quatre bêtas ont suivi, la dernière étant la **0.8.11-beta le 6 août 2026**, qui est aussi
+- Le plugin propose des fournisseurs nommés pour des services cloud comme OpenAI, Anthropic et Google, un fournisseur Ollama pour les modèles locaux et un fournisseur Custom pour tout autre point de terminaison.
+- La dernière version stable de la [page des versions](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases). Ses notes mentionnent un correctif pour la génération sans streaming.
+- Les dates proviennent de la [page des versions](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases) et de l\'historique des commits. Lors de cette mise à jour, aucune version ni aucun commit postérieur au 6 août 2026 n\'a été trouvé sur la branche principale.
+- **Fournisseurs nommés** : OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI et d\'autres, chacun avec ses réglages ; les services cloud exigent votre clé API
+- **Fournisseur Custom (« Default (Custom) »)** : vous définissez l\'URL complète, les en-têtes et le corps de requête, pour les serveurs sans entrée dédiée
+- **Configuration par frontmatter** : le frontmatter d\'un modèle peut fixer le modèle d\'IA, la température et le fournisseur, pour utiliser des modèles différents selon la tâche
+- Problème connu côté cloud : un ticket GitHub ouvert ([#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)) signale que le fournisseur Chat Anthropic reçoit des erreurs HTTP 400 avec les modèles Claude actuels. Consultez-le avant de compter sur Claude.
+- Exemples d\'utilisation : cinq façons d\'utiliser Text Generator
+- Connecter un serveur Ollama local
+- Avec Ollama lancé et un modèle téléchargé, ouvrez les réglages de Text Generator, choisissez le fournisseur **Ollama**, indiquez `http://localhost:11434` (sans `/v1`) comme Base Path et saisissez le nom du modèle. Les modèles de prompt interrogent alors votre instance locale.
+- Connecter LM Studio avec le fournisseur Custom
+- Démarrez le serveur local de LM Studio, choisissez **Default (Custom)** et saisissez comme point de terminaison l\'adresse complète `http://localhost:1234/v1/chat/completions`, avec le nom du modèle. Sans réponse, essayez le fournisseur OpenAI Chat avec le Base Path `http://localhost:1234/v1`.
+- La température globale se trouve dans les réglages de Text Generator, dans les paramètres de modèle par défaut (0,7 par défaut). Pour un seul modèle de prompt, ajoutez à son frontmatter une ligne comme `temperature: 0.2`, qui remplace la valeur globale.
+- L\'installation du plugin ne demande ni compte ni clé API. Un fournisseur cloud exige sa propre clé API ; un serveur Ollama ou LM Studio local n\'exige que son adresse et un modèle.
+- **Le plugin Text Generator est gratuit** sous [licence MIT](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE), qui autorise l\'usage, la modification et la redistribution. Les coûts viennent du fournisseur d\'IA connecté : un modèle local coûte votre matériel et l\'élect
+- Modèle local (fournisseur Ollama, ou LM Studio via Custom)
+- Fournisseur cloud (OpenAI, Anthropic, Google, Mistral AI et autres)
+- Liste communautaire : aucun prix ; liste « core » : deux entrées payantes (20 US$, 2 US$)
+- Le code du plugin gère aussi des paquets de modèles payants achetés avec un compte text-gen.com. Le 13 décembre 2026, les huit entrées de la [liste communautaire](https://github.com/text-gen/text-generator-packages) n\'affichaient aucun prix ; la liste « core » comptait deux entrées payantes, dont u
+- Le chat agent explore le coffre ; la recherche auto en Quick Chat exige Plus
+- Fournisseur Ollama ; LM Studio via Custom ou un Base Path compatible OpenAI
+- Plugin gratuit ; vous payez vous-même le fournisseur cloud
+- Gratuit (vos clés ou local) ; Plus 14,99 US$/mois ; Supporter 349,99 US$ en une fois
+- Si votre flux de travail consiste à « exécuter le même type d\'invite à plusieurs reprises et déposer le résultat dans une note » — plans, résumés, titres — le système de modèles de Text Generator correspond directement à ce besoin. Si vous voulez un chat continu qui lit tout votre coffre et peut mo
+- Vous voulez des modèles locaux via Ollama, ou saisir vous-même l\'URL d\'un autre serveur ne vous gêne pas
+- Vous acceptez que la dernière mise à jour date du 6 août 2026 et testerez d\'abord le plugin avec votre version d\'Obsidian
+- Vous voulez chaque serveur local préconfiguré : LM Studio n\'a pas d\'entrée dédiée
+- Vous avez besoin de versions et de correctifs réguliers : aucune mise à jour depuis le 6 août 2026
+- La fiche de Text Generator figure dans le [Local LLM Software Directory](/fr/directory) ; les backends locaux sont décrits dans la [review Ollama](/fr/power-local-llm/ollama-review) et la [review LM Studio](/fr/power-local-llm/lm-studio-review) de PromptQuorum.
+- La plupart des problèmes de configuration viennent du mauvais fournisseur ou du mauvais format d\'adresse.
+- Erreur 1 : saisir la mauvaise adresse pour le fournisseur Ollama
+- Le fournisseur **Ollama** utilise l\'API propre à Ollama : son Base Path est `http://localhost:11434`, sans `/v1`. L\'adresse en `/v1` concerne les fournisseurs compatibles OpenAI.
+- Erreur 4 : saisir une simple URL de base comme point de terminaison Custom
+- Le champ du fournisseur Custom attend l\'adresse complète de la requête, par exemple `http://localhost:1234/v1/chat/completions`, et non seulement `http://localhost:1234/v1`.
+- Oui. Un fournisseur Ollama est intégré (Base Path `http://localhost:11434`). D\'autres serveurs locaux comme LM Studio se connectent via le fournisseur Custom avec une URL complète.
+- Son dépôt (github.com/nhaouari/obsidian-textgenerator-plugin) compte ${st.fr('text-generator')} étoiles GitHub.
+- Peut-être pas. La dernière mise à jour date du 6 août 2026 (0.8.11-beta) et la dernière version stable, v0.8.7, du 27 avril 2026. Vérifiez le dépôt pour du plus récent.
+- Où régler la température dans Text Generator ?
+- Dans les réglages du plugin, parmi les paramètres de modèle par défaut (0,7), ou par modèle de prompt avec une ligne `temperature:` dans son frontmatter, qui remplace la valeur globale.
+- Comment connecter Text Generator à LM Studio ?
+- Démarrez le serveur local de LM Studio, choisissez le fournisseur Default (Custom) et saisissez `http://localhost:1234/v1/chat/completions` comme point de terminaison, avec le nom du modèle.
+- Métadonnées du dépôt : licence, étoiles et date de la dernière mise à jour.
+- Historique officiel : la v0.8.7 (27 avril 2026) est la dernière version stable, la 0.8.11-beta (6 août 2026) la dernière bêta.
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- Liste des fournisseurs dans le code source
+- Le fichier qui enregistre les fournisseurs du plugin, dont Ollama.
+- https://www.obsidiancopilot.com/en/pricing
+- Tarifs de Copilot for Obsidian
+- Offres et prix utilisés dans la comparaison ci-dessus.
+- Text Generator (sitio complementario [text-gen.com](https://text-gen.com), código fuente en [github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)) es un plugin comunitario gratuito con licencia MIT para la app de notas [Obsidian](https://obsid
+- **Text Generator es un plugin de Obsidian gratuito con licencia MIT** que inserta en una nota texto generado por IA a partir de plantillas reutilizables. Para IA local incluye un proveedor Ollama y un proveedor Custom para servidores como LM Studio. La última versión estable es la v0.8.7 (27 de abri
+- Text Generator es un plugin de Obsidian gratuito con licencia MIT que inserta texto generado por IA en tus notas mediante plantillas reutilizables. Admite modelos locales: tiene un proveedor Ollama integrado y el proveedor Custom acepta una URL completa de endpoint, por ejemplo la dirección de chat 
+- Proveedores con nombre, entre otros: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI y Perplexity
+- Modelos locales: proveedor Ollama integrado o proveedor Custom con URL completa (LM Studio y similares)
+- ${st.es('text-generator')} estrellas en GitHub; unas 599.000 descargas según las estadísticas de plugins comunitarios de Obsidian
+- Última versión estable v0.8.7 (27 de abril de 2026); sin actualizaciones desde el 6 de agosto de 2026
+- Text Generator es un plugin de Obsidian gratuito con licencia MIT que inserta en las notas texto generado por IA desde plantillas reutilizables, con un proveedor Ollama integrado para modelos locales.
+- En lugar de escribir en una ventana de chat, ejecutas una plantilla (un prompt guardado con sus ajustes) sobre el texto seleccionado o la nota, y el resultado queda en el documento. Si eliges Ollama o apuntas el proveedor Custom a un servidor de tu equipo, el prompt va a ese modelo local y no a una 
+- Proveedores con nombre en la v0.8.7: entre otros, OpenAI, Anthropic, Google Gemini, PaLM, Ollama, HuggingFace, Mistral AI, Perplexity, Together AI y Azure OpenAI
+- Modelos locales: elige el proveedor [Ollama](https://ollama.com) o usa Custom con la URL completa para [LM Studio](https://lmstudio.ai) y servidores similares
+- [Repositorio en GitHub](https://github.com/nhaouari/obsidian-textgenerator-plugin): ${st.es('text-generator')} estrellas
+- Sin actualizaciones desde el 6 de agosto de 2026 (0.8.11-beta); la última versión estable, v0.8.7, es del 27 de abril de 2026
+- Inferencia local: sin motor propio. El plugin envía peticiones por HTTP a un servidor aparte como Ollama o LM Studio
+- Text Generator admite el uso local, pero no se limita a él: no necesitas cuenta en la nube si eliges Ollama o apuntas el proveedor Custom a un servidor de tu propio equipo.
+- Text Generator es un plugin comunitario independiente y de código abierto, distribuido en el catálogo de plugins comunitarios de Obsidian. La última versión estable es la **v0.8.7, publicada el 27 de abril de 2026**. Después salieron cuatro betas, la última **0.8.11-beta el 6 de agosto de 2026**, qu
+- El plugin ofrece proveedores con nombre para servicios en la nube como OpenAI, Anthropic y Google, un proveedor Ollama para modelos locales y un proveedor Custom para cualquier otro endpoint.
+- La última versión estable en la [página de versiones](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases). Sus notas mencionan una corrección para la generación sin streaming.
+- Las fechas proceden de la [página de versiones](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases) y del historial de commits. Al actualizar esta página no se encontró en la rama principal ninguna versión ni commit posterior al 6 de agosto de 2026.
+- **Proveedores con nombre**: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI y otros, cada uno con sus ajustes; los servicios en la nube requieren tu clave de API
+- **Proveedor Custom ("Default (Custom)")**: defines la URL completa del endpoint, las cabeceras y el cuerpo de la petición, para servidores sin entrada propia
+- **Configuración por frontmatter**: el frontmatter de una plantilla puede fijar modelo, temperatura y proveedor, así que cada plantilla puede usar un modelo distinto
+- Problema conocido en la nube: un issue abierto en GitHub ([#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)) informa de que el proveedor Chat Anthropic recibe errores HTTP 400 con los modelos Claude actuales. Revísalo antes de contar con Claude.
+- Ejemplos de uso: cinco formas de usar Text Generator
+- Conectar un servidor Ollama local
+- Con Ollama en marcha y un modelo descargado, abre los ajustes de Text Generator, elige el proveedor **Ollama**, pon `http://localhost:11434` (sin `/v1`) como Base Path y escribe el nombre del modelo. Las plantillas enviarán sus peticiones a tu Ollama local.
+- Conectar LM Studio con el proveedor Custom
+- Inicia el servidor local en LM Studio, elige **Default (Custom)** y escribe como endpoint la dirección completa `http://localhost:1234/v1/chat/completions` y el nombre del modelo. Si no hay respuesta, prueba el proveedor OpenAI Chat con Base Path `http://localhost:1234/v1`.
+- La temperatura global está en los ajustes de Text Generator, en los parámetros de modelo predeterminados (0.7 por defecto). Para una sola plantilla, añade a su frontmatter una línea como `temperature: 0.2`, que sustituye el valor global.
+- Instalar el plugin no requiere cuenta ni clave de API. Un proveedor en la nube necesita su propia clave; un servidor local de Ollama o LM Studio solo su dirección y un modelo.
+- **El plugin Text Generator es gratuito** bajo la [licencia MIT](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE), que permite usarlo, modificarlo y redistribuirlo. Los costes vienen del proveedor de IA que conectes: un modelo local cuesta tu hardware y electricidad; un 
+- Modelo local (proveedor Ollama, o LM Studio vía Custom)
+- Proveedor en la nube (OpenAI, Anthropic, Google, Mistral AI y otros)
+- Lista comunitaria: sin precios; lista core: dos entradas de pago (20 US$, 2 US$)
+- El código del plugin también admite paquetes de plantillas de pago comprados con una cuenta de text-gen.com. El 13 de diciembre de 2026, las ocho entradas de la [lista comunitaria](https://github.com/text-gen/text-generator-packages) no tenían precio; la lista core tenía dos entradas de pago, una de
+- El chat agente busca en tu bóveda; la búsqueda automática en Quick Chat requiere Plus
+- Proveedor Ollama; LM Studio vía Custom o un Base Path compatible con OpenAI
+- Plugin gratuito; el proveedor en la nube lo pagas tú
+- Gratis con tus claves o local; Plus 14,99 US$/mes; Supporter 349,99 US$ en un solo pago
+- Si su flujo de trabajo consiste en "ejecutar el mismo tipo de prompt repetidamente y volcar el resultado en una nota" — esquemas, resúmenes, títulos —, el sistema de plantillas de Text Generator encaja directamente con esa necesidad. Si quiere un chat continuo que lea todo su vault y pueda editar ar
+- Quieres modelos locales con Ollama o no te importa escribir la URL de otro servidor
+- Aceptas que la última actualización es del 6 de agosto de 2026 y lo probarás antes con tu versión de Obsidian
+- Quieres todos los servidores locales preconfigurados: LM Studio no tiene entrada propia
+- Necesitas versiones y correcciones continuas: no hay actualizaciones desde el 6 de agosto de 2026
+- Consulta la ficha de Text Generator en el [Local LLM Software Directory](/es/directory) y las reseñas de [Ollama](/es/power-local-llm/ollama-review) y [LM Studio](/es/power-local-llm/lm-studio-review) de PromptQuorum sobre los backends locales.
+- La mayoría de los problemas de configuración vienen de elegir el proveedor equivocado o el formato de dirección incorrecto.
+- Error 1: poner la dirección equivocada en el proveedor Ollama
+- El proveedor **Ollama** usa la API propia de Ollama, por lo que su Base Path es `http://localhost:11434` sin `/v1`. La dirección con `/v1` es para proveedores compatibles con OpenAI.
+- Error 4: escribir solo una URL base como endpoint Custom
+- El campo del proveedor Custom espera la dirección completa de la petición, por ejemplo `http://localhost:1234/v1/chat/completions`, no solo `http://localhost:1234/v1`.
+- Sí. Tiene un proveedor Ollama integrado (Base Path `http://localhost:11434`). Otros servidores locales como LM Studio se conectan con el proveedor Custom y una URL completa.
+- Su repositorio (github.com/nhaouari/obsidian-textgenerator-plugin) tiene ${st.es('text-generator')} estrellas en GitHub.
+- Puede que no. La última actualización fue el 6 de agosto de 2026 (0.8.11-beta) y la última versión estable, v0.8.7, del 27 de abril de 2026. Revisa el repositorio por si hay algo más nuevo.
+- ¿Dónde se ajusta la temperatura en Text Generator?
+- En los ajustes del plugin, en los parámetros de modelo predeterminados (0.7), o por plantilla con una línea `temperature:` en su frontmatter, que sustituye el valor global.
+- ¿Cómo conecto Text Generator con LM Studio?
+- Inicia el servidor local de LM Studio, elige el proveedor Default (Custom) y escribe `http://localhost:1234/v1/chat/completions` como endpoint, junto con el nombre del modelo.
+- Metadatos del repositorio: licencia, estrellas y fecha de la última actualización.
+- Historial oficial: la v0.8.7 (27 de abril de 2026) es la última versión estable; la 0.8.11-beta (6 de agosto de 2026), la última beta.
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- Lista de proveedores en el código fuente
+- El archivo que registra los proveedores del plugin, incluido Ollama.
+- https://www.obsidiancopilot.com/en/pricing
+- Precios de Copilot for Obsidian
+- Planes y precios usados en la comparación anterior.
+- Text Generator (site complementar [text-gen.com](https://text-gen.com), código-fonte em [github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)) é um plugin comunitário gratuito sob licença MIT para o app de notas [Obsidian](https://obsidian.md)
+- **Text Generator é um plugin gratuito para Obsidian sob licença MIT** que insere na nota texto gerado por IA a partir de modelos reutilizáveis. Para IA local, ele tem um provedor Ollama integrado e um provedor Custom para servidores como o LM Studio. A versão estável mais recente é a v0.8.7 (27 de a
+- Text Generator é um plugin gratuito para Obsidian sob licença MIT que insere texto gerado por IA nas notas com modelos reutilizáveis. Ele aceita modelos locais: há um provedor Ollama integrado, e o provedor Custom aceita a URL completa do endpoint, por exemplo o endereço de chat completions de um se
+- Provedores nomeados, entre outros: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI e Perplexity
+- Modelos locais: provedor Ollama integrado ou provedor Custom com URL completa (LM Studio e similares)
+- ${st.pt('text-generator')} estrelas no GitHub; cerca de 599 mil downloads nas estatísticas de plugins comunitários do Obsidian
+- Versão estável mais recente v0.8.7 (27 de abril de 2026); sem atualização desde 6 de agosto de 2026
+- Text Generator é um plugin gratuito para Obsidian sob licença MIT que insere nas notas texto gerado por IA a partir de modelos reutilizáveis, com um provedor Ollama integrado para modelos locais.
+- Em vez de digitar numa janela de chat, você executa um modelo (um prompt salvo com suas configurações) sobre o texto selecionado ou a nota, e o resultado entra no documento. Se você escolher o Ollama ou apontar o provedor Custom para um servidor no seu computador, o prompt vai para esse modelo local
+- Provedores nomeados na v0.8.7: entre outros, OpenAI, Anthropic, Google Gemini, PaLM, Ollama, HuggingFace, Mistral AI, Perplexity, Together AI e Azure OpenAI
+- Modelos locais: escolha o provedor [Ollama](https://ollama.com) ou use o Custom com URL completa para o [LM Studio](https://lmstudio.ai) e servidores similares
+- [Repositório no GitHub](https://github.com/nhaouari/obsidian-textgenerator-plugin): ${st.pt('text-generator')} estrelas
+- Sem atualização desde 6 de agosto de 2026 (0.8.11-beta); a versão estável mais recente, v0.8.7, é de 27 de abril de 2026
+- Inferência local: sem motor próprio. O plugin envia requisições por HTTP a um servidor separado, como Ollama ou LM Studio
+- Text Generator permite uso local, mas não se limita a ele: não é preciso conta na nuvem se você escolher o Ollama ou apontar o provedor Custom para um servidor no seu computador.
+- Text Generator é um plugin comunitário independente e de código aberto, distribuído no catálogo de plugins comunitários do Obsidian. A versão estável mais recente é a **v0.8.7, publicada em 27 de abril de 2026**. Depois vieram quatro betas, a última a **0.8.11-beta em 6 de agosto de 2026**, data que
+- O plugin tem provedores nomeados para serviços em nuvem como OpenAI, Anthropic e Google, um provedor Ollama para modelos locais e um provedor Custom para qualquer outro endpoint.
+- A versão estável mais recente na [página de versões](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases). As notas citam uma correção para a geração sem streaming.
+- As datas vêm da [página de versões](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases) e do histórico de commits. Na atualização desta página, não foi encontrada no branch principal nenhuma versão nem commit posterior a 6 de agosto de 2026.
+- **Provedores nomeados**: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI e outros, cada um com suas configurações; serviços em nuvem exigem sua chave de API
+- **Provedor Custom ("Default (Custom)")**: você define a URL completa do endpoint, os cabeçalhos e o corpo da requisição, para servidores sem entrada própria
+- **Configuração por frontmatter**: o frontmatter de um modelo pode definir modelo de IA, temperatura e provedor, permitindo um modelo de IA diferente por tarefa
+- Problema conhecido na nuvem: uma issue aberta no GitHub ([#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)) relata que o provedor Chat Anthropic recebe erros HTTP 400 com os modelos Claude atuais. Confira antes de contar com o Claude.
+- Exemplos de uso: cinco formas de usar o Text Generator
+- Conectar um servidor Ollama local
+- Com o Ollama rodando e um modelo baixado, abra as configurações do Text Generator, escolha o provedor **Ollama**, informe `http://localhost:11434` (sem `/v1`) como Base Path e digite o nome do modelo. Os modelos de prompt passam a usar o seu Ollama local.
+- Conectar o LM Studio pelo provedor Custom
+- Inicie o servidor local no LM Studio, escolha **Default (Custom)** e informe como endpoint o endereço completo `http://localhost:1234/v1/chat/completions`, com o nome do modelo. Sem resposta, tente o provedor OpenAI Chat com Base Path `http://localhost:1234/v1`.
+- A temperatura global fica nas configurações do Text Generator, nos parâmetros padrão do modelo (0,7 por padrão). Para um único modelo de prompt, acrescente ao frontmatter uma linha como `temperature: 0.2`, que substitui o valor global.
+- Instalar o plugin não exige conta nem chave de API. Um provedor em nuvem precisa da própria chave; um servidor local do Ollama ou LM Studio só precisa do endereço e de um modelo.
+- **O plugin Text Generator é gratuito** sob a [licença MIT](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE), que permite usar, modificar e redistribuir. Os custos vêm do provedor de IA conectado: um modelo local custa seu hardware e energia; um provedor em nuvem cobra d
+- Modelo local (provedor Ollama, ou LM Studio via Custom)
+- Provedor em nuvem (OpenAI, Anthropic, Google, Mistral AI e outros)
+- Lista comunitária: sem preços; lista core: duas entradas pagas (US$ 20 e US$ 2)
+- O código do plugin também aceita pacotes de modelos pagos, comprados com uma conta text-gen.com. Em 13 de dezembro de 2026, as oito entradas da [lista comunitária](https://github.com/text-gen/text-generator-packages) não tinham preço; a lista core tinha duas entradas pagas, uma delas nomeada como pa
+- O chat agente pesquisa o cofre; a busca automática no Quick Chat exige o Plus
+- Provedor Ollama; LM Studio via Custom ou um Base Path compatível com OpenAI
+- Plugin gratuito; o provedor em nuvem é pago por você
+- Grátis com suas chaves ou local; Plus US$ 14,99/mês; Supporter US$ 349,99 uma vez
+- Se seu fluxo de trabalho consiste em "executar o mesmo tipo de prompt repetidamente e jogar o resultado em uma nota" — esboços, resumos, títulos —, o sistema de modelos do Text Generator atende exatamente a essa necessidade. Se você quer um chat contínuo que leia todo o seu cofre e possa editar arqu
+- Você quer modelos locais com o Ollama ou não se importa em digitar a URL de outro servidor
+- Você aceita que a última atualização é de 6 de agosto de 2026 e vai testar antes na sua versão do Obsidian
+- Você quer todo servidor local pré-configurado: o LM Studio não tem entrada própria
+- Você precisa de versões e correções contínuas: não há atualização desde 6 de agosto de 2026
+- Veja a ficha do Text Generator no [Local LLM Software Directory](/pt/directory) e as análises de [Ollama](/pt/power-local-llm/ollama-review) e [LM Studio](/pt/power-local-llm/lm-studio-review) da PromptQuorum sobre os backends locais.
+- A maioria dos problemas de configuração vem do provedor errado ou do formato de endereço errado.
+- Erro 1: informar o endereço errado no provedor Ollama
+- O provedor **Ollama** usa a API própria do Ollama, então o Base Path é `http://localhost:11434`, sem `/v1`. O endereço com `/v1` é para provedores compatíveis com OpenAI.
+- Erro 4: informar só uma URL base como endpoint Custom
+- O campo do provedor Custom espera o endereço completo da requisição, por exemplo `http://localhost:1234/v1/chat/completions`, não apenas `http://localhost:1234/v1`.
+- Sim. Há um provedor Ollama integrado (Base Path `http://localhost:11434`). Outros servidores locais, como o LM Studio, conectam-se pelo provedor Custom com a URL completa.
+- O repositório (github.com/nhaouari/obsidian-textgenerator-plugin) tem ${st.pt('text-generator')} estrelas no GitHub.
+- Talvez não. A última atualização foi em 6 de agosto de 2026 (0.8.11-beta) e a versão estável mais recente, v0.8.7, é de 27 de abril de 2026. Veja no repositório se há algo mais novo.
+- Onde ajusto a temperatura no Text Generator?
+- Nas configurações do plugin, nos parâmetros padrão do modelo (0,7), ou por modelo de prompt com uma linha `temperature:` no frontmatter, que substitui o valor global.
+- Como conecto o Text Generator ao LM Studio?
+- Inicie o servidor local do LM Studio, escolha o provedor Default (Custom) e informe `http://localhost:1234/v1/chat/completions` como endpoint, com o nome do modelo.
+- Metadados do repositório: licença, estrelas e data da última atualização.
+- Histórico oficial: a v0.8.7 (27 de abril de 2026) é a versão estável mais recente; a 0.8.11-beta (6 de agosto de 2026), a última beta.
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- Lista de provedores no código-fonte
+- O arquivo que registra os provedores do plugin, incluindo o Ollama.
+- https://www.obsidiancopilot.com/en/pricing
+- Preços do Copilot for Obsidian
+- Planos e preços usados na comparação acima.
+- Text Generator（紹介サイトは[text-gen.com](https://text-gen.com)、ソースコードは[github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)）は、Noureddine Haouari氏が開発する、ノートアプリ[Obsidian](https://obsidian.md)向けの無料・MITライセンスのコミュニティプラグインです。再利用できるテンプレートから、AI生成テキストをノートに直接書
+- **Text Generatorは、無料・MITライセンスのObsidianプラグインです。** 再利用できるテンプレートから、AI生成テキストをノートに挿入します。ローカルAI向けには、Ollamaプロバイダーを内蔵し、LM StudioなどのサーバーにはCustomプロバイダーを使います。最新の安定版はv0.8.7（2026年4月27日）です。最後の更新は2026年8月6日のベータ版0.8.11-betaで、保守が止まっている可能性があります。利用前に[リリースページ](https://github.com/nhaouari/obsidian-textgenerator-plugin/re
+- Text Generatorは、再利用できるテンプレートでAI生成テキストをノートに挿入する、無料・MITライセンスのObsidianプラグインです。ローカルモデルに対応しています。Ollamaプロバイダーを内蔵し、CustomプロバイダーにはローカルのLM Studioサーバーのchat completionsアドレスなど、完全なエンドポイントURLを指定できます。
+- 名前付きプロバイダー：OpenAI、Anthropic、Google Gemini、Ollama、HuggingFace、Mistral AI、Perplexityなど
+- ローカルモデル：内蔵のOllamaプロバイダー、または完全なURLを指定するCustomプロバイダー（LM Studioなど）
+- GitHubスター${st.ja('text-generator')}。Obsidianのコミュニティプラグイン統計ではダウンロード約59.9万件
+- 最新の安定版はv0.8.7（2026年4月27日）。2026年8月6日以降の更新はありません
+- Text Generatorは、再利用できるテンプレートからAI生成テキストをノートに挿入する無料・MITライセンスのObsidianプラグインで、ローカルモデル用のOllamaプロバイダーを内蔵しています。
+- チャット欄に入力する代わりに、テンプレート（設定を含む保存済みプロンプト）を選択テキストやノートに実行すると、結果が文書に書き込まれます。Ollamaを選ぶか、Customプロバイダーを自分のPC上のサーバーに向ければ、プロンプトはクラウドAPIではなくローカルモデルに送られます。
+- v0.8.7の名前付きプロバイダー：OpenAI、Anthropic、Google Gemini、PaLM、Ollama、HuggingFace、Mistral AI、Perplexity、Together AI、Azure OpenAIなど
+- ローカルモデル：[Ollama](https://ollama.com)プロバイダーを選ぶか、[LM Studio](https://lmstudio.ai)などはCustomに完全なURLを指定します
+- [GitHubリポジトリ](https://github.com/nhaouari/obsidian-textgenerator-plugin)：スター${st.ja('text-generator')}
+- 2026年8月6日（0.8.11-beta）以降の更新はありません。最新の安定版v0.8.7は2026年4月27日公開です
+- ローカル推論：独自の推論エンジンは同梱していません。OllamaやLM Studioなど別に起動したサーバーへHTTPでリクエストを送ります
+- Text Generatorはローカル対応ですが、ローカル専用ではありません。Ollamaを選ぶか、Customプロバイダーを自分のPC上のサーバーに向ければ、クラウドのアカウントは不要です。
+- Text Generatorは独立したオープンソースのコミュニティプラグインで、Obsidianのコミュニティプラグインカタログから配布されています。最新の安定版は**2026年4月27日公開のv0.8.7**です。その後ベータ版が4つ出て、最後は**2026年8月6日の0.8.11-beta**です。これは[リポジトリ](https://github.com/nhaouari/obsidian-textgenerator-plugin)の最終変更日でもあります。
+- OpenAI、Anthropic、Googleなどのクラウドサービス向けの名前付きプロバイダー、ローカルモデル向けのOllamaプロバイダー、その他のエンドポイント向けのCustomプロバイダーがあります。
+- [リリースページ](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)の最新安定版です。リリースノートには、ストリーミングなしの生成の不具合修正が記載されています。
+- 日付は[リリースページ](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)とコミット履歴に基づきます。このページの更新時点で、デフォルトブランチに2026年8月6日より後のリリースやコミットは見つかりませんでした。
+- **名前付きプロバイダー**：OpenAI、Anthropic、Google Gemini、Ollama、HuggingFace、Mistral AIなど。それぞれ個別の設定があり、クラウドサービスにはAPIキーが必要です
+- **Customプロバイダー（「Default (Custom)」）**：専用の項目がないサーバー向けに、完全なエンドポイントURL、ヘッダー、リクエスト本文を設定します
+- **frontmatter設定**：テンプレートのfrontmatterでモデル、temperature、プロバイダーを指定でき、テンプレートごとに別のモデルを使えます
+- クラウド側の既知の問題：未解決のGitHub Issue（[#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)）で、Chat Anthropicプロバイダーが現行のClaudeモデルでHTTP 400エラーになると報告されています。Claudeを使う予定なら事前に確認してください。
+- 使用例：Text Generatorの5つの使い方
+- Ollamaを起動してモデルを取得したら、Text Generatorの設定で**Ollama**プロバイダーを選び、Base Pathに`http://localhost:11434`（`/v1`なし）、続けてモデル名を入力します。以後、テンプレートはローカルのOllamaにリクエストを送ります。
+- CustomプロバイダーでLM Studioに接続する
+- LM Studioでローカルサーバーを起動し、**Default (Custom)**を選んで、エンドポイントに完全なアドレス`http://localhost:1234/v1/chat/completions`とモデル名を入力します。応答がない場合は、OpenAI ChatプロバイダーのBase Pathに`http://localhost:1234/v1`を指定してみてください。
+- 全体のtemperatureは、Text Generatorの設定内のデフォルトのモデルパラメーターにあります（初期値0.7）。特定のテンプレートだけ変える場合は、frontmatterに`temperature: 0.2`のような行を追加すると、全体の値より優先されます。
+- プラグインのインストールにアカウントやAPIキーは不要です。クラウドプロバイダーにはそのAPIキーが、ローカルのOllamaやLM Studioにはアドレスとモデルだけが必要です。
+- **Text Generatorプラグインは無料**で、[MITライセンス](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE)により利用、改変、再配布ができます。費用は接続するAIプロバイダー次第です。ローカルモデルは自分のハードウェアと電気代、クラウドは各社からの直接請求です。
+- ローカルモデル（Ollamaプロバイダー、またはCustom経由のLM Studio）
+- クラウドプロバイダー（OpenAI、Anthropic、Google、Mistral AIなど）
+- コミュニティ一覧は価格表示なし。core一覧に有料項目が2件（20米ドル、2米ドル）
+- プラグインのコードは、text-gen.comのアカウントで購入する有料テンプレートパッケージにも対応しています。2026年12月13日時点で、コミュニティの[パッケージ一覧](https://github.com/text-gen/text-generator-packages)の8件に価格はなく、core一覧には有料項目が2件あり、1件はテスト用の名称でした。
+- エージェントチャットが保管庫を検索。Quick Chatの自動検索にはPlusが必要
+- Ollamaプロバイダー。LM StudioはCustomかOpenAI互換のBase Pathで接続
+- 自分のキーかローカルなら無料。Plus月額14.99米ドル、Supporter買い切り349.99米ドル
+- 「同じ種類のプロンプトを繰り返し実行し、結果をノートに落とし込む」——アウトライン、要約、タイトル——というワークフローであれば、Text Generatorのテンプレートシステムがまさに直接合致します。ボールト全体を読み取り、複数ステップでファイルを編集できる継続的なチャットが欲しい場合は、代わりに[Copilot for Obsidianの完全レビュー](/ja/power-local-llm/copilot-for-obsidian-review)を参照してください。Copilotの価格は、2026年12月13日時点の[obsidiancopilot.com](https://www.o
+- Ollamaでローカルモデルを使いたい、または他のサーバーのURLを自分で入力できる
+- 最終更新が2026年8月6日であることを理解し、自分のObsidianのバージョンで先に試す
+- すべてのローカルサーバーが設定済みであってほしい場合：LM Studio専用の項目はありません
+- 継続的なリリースや修正が必要な場合：2026年8月6日以降、更新は公開されていません
+- Text Generatorのディレクトリ掲載は[Local LLM Software Directory](/ja/directory)にあります。接続先のローカルバックエンドは、PromptQuorumの[Ollamaレビュー](/ja/power-local-llm/ollama-review)と[LM Studioレビュー](/ja/power-local-llm/lm-studio-review)を参照してください。
+- 設定のつまずきの多くは、プロバイダーの選び間違いか、アドレスの書式の誤りが原因です。
+- よくある間違い1：Ollamaプロバイダーに誤ったアドレスを入れる
+- **Ollama**プロバイダーはOllama独自のAPIを使うため、Base Pathは`/v1`なしの`http://localhost:11434`です。`/v1`付きのアドレスはOpenAI互換プロバイダー用です。
+- よくある間違い4：CustomのエンドポイントにベースURLだけを入れる
+- Customプロバイダーのエンドポイント欄には、`http://localhost:1234/v1`だけでなく、`http://localhost:1234/v1/chat/completions`のような完全なアドレスが必要です。
+- はい。Ollamaプロバイダーを内蔵しています（Base Pathは`http://localhost:11434`）。LM Studioなど他のローカルサーバーは、完全なURLを指定したCustomプロバイダーで接続できます。
+- リポジトリ（github.com/nhaouari/obsidian-textgenerator-plugin）のGitHubスター数は${st.ja('text-generator')}です。
+- 保守されていない可能性があります。最終更新は2026年8月6日（0.8.11-beta）、最新の安定版v0.8.7は2026年4月27日です。より新しいものがないかリポジトリを確認してください。
+- Text Generatorのtemperatureはどこで設定しますか？
+- プラグイン設定のデフォルトのモデルパラメーター（初期値0.7）か、テンプレートのfrontmatterの`temperature:`行で設定します。後者が全体の値より優先されます。
+- Text GeneratorをLM Studioに接続するには？
+- LM Studioのローカルサーバーを起動し、Default (Custom)プロバイダーを選び、エンドポイントに`http://localhost:1234/v1/chat/completions`とモデル名を入力します。
+- リポジトリのメタデータ：ライセンス、スター数、最終更新日。
+- 公式リリース履歴：最新の安定版はv0.8.7（2026年4月27日）、最新のベータ版は0.8.11-beta（2026年8月6日）です。
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- Ollamaを含むプロバイダーを登録しているファイルです。
+- https://www.obsidiancopilot.com/en/pricing
+- Text Generator（配套网站[text-gen.com](https://text-gen.com)，源代码见[github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)）是面向笔记应用[Obsidian](https://obsidian.md)的免费、MIT许可社区插件，由Noureddine Haouari开发。它通过可复用模板把AI生成的文本直接写入笔记，提供OpenAI、Anthropic、Google Gemini
+- **Text Generator是一款免费、MIT许可的Obsidian插件**，通过可复用模板把AI生成的文本插入笔记。本地AI方面，它内置Ollama提供商，LM Studio等服务器可用Custom提供商连接。最新稳定版是v0.8.7（2026年4月27日）。最后一次更新是2026年8月6日的测试版0.8.11-beta，项目可能已停止维护，依赖它之前请查看[发布页面](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)。其[仓库](https://github.com/nhaouari/obsidian
+- Text Generator是一款免费、MIT许可的Obsidian插件，用可复用模板把AI生成的文本插入笔记。它支持本地模型：内置Ollama提供商，Custom提供商可填写完整的端点URL，例如本地LM Studio服务器的chat completions地址。
+- 命名提供商包括OpenAI、Anthropic、Google Gemini、Ollama、HuggingFace、Mistral AI和Perplexity等
+- 本地模型：内置Ollama提供商，或用填写完整URL的Custom提供商（LM Studio等）
+- GitHub星标${st.zh('text-generator')}个；Obsidian社区插件统计显示下载量约59.9万次
+- 最新稳定版v0.8.7（2026年4月27日）；2026年8月6日以来没有更新
+- Text Generator是一款免费、MIT许可的Obsidian插件，通过可复用模板把AI生成的文本插入笔记，内置用于本地模型的Ollama提供商。
+- 它不是让你在聊天框里输入，而是对所选文本或笔记运行一个模板（带设置的已保存提示词），结果直接写进文档。如果选择Ollama，或把Custom提供商指向你电脑上的服务器，提示词会发给这个本地模型，而不是云端API。
+- v0.8.7的命名提供商包括OpenAI、Anthropic、Google Gemini、PaLM、Ollama、HuggingFace、Mistral AI、Perplexity、Together AI和Azure OpenAI等
+- 本地模型：选择[Ollama](https://ollama.com)提供商；[LM Studio](https://lmstudio.ai)等则在Custom中填写完整URL
+- [GitHub仓库](https://github.com/nhaouari/obsidian-textgenerator-plugin)：${st.zh('text-generator')}个星标
+- 2026年8月6日（0.8.11-beta）以来没有更新；最新稳定版v0.8.7发布于2026年4月27日
+- 本地推理：插件不自带推理引擎，而是通过HTTP向单独运行的服务器（如Ollama或LM Studio）发送请求
+- Text Generator支持本地运行，但并非只能本地运行：选择Ollama，或把Custom提供商指向自己电脑上的服务器，就不需要云端账号。
+- Text Generator是一款独立的开源社区插件，通过Obsidian社区插件目录分发。最新稳定版是**2026年4月27日发布的v0.8.7**。之后有四个测试版，最后一个是**2026年8月6日的0.8.11-beta**，这也是[仓库](https://github.com/nhaouari/obsidian-textgenerator-plugin)最后一次变更的日期。
+- 插件为OpenAI、Anthropic、Google等云服务提供命名提供商，为本地模型提供Ollama提供商，其他端点则用Custom提供商。
+- [发布页面](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)上的最新稳定版。发布说明提到修复了非流式环境下的生成问题。
+- 日期来自[发布页面](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)和提交历史。本页更新时，默认分支上没有发现2026年8月6日之后的版本或提交。
+- **命名提供商**：OpenAI、Anthropic、Google Gemini、Ollama、HuggingFace、Mistral AI等，各有独立设置；云服务需要你的API密钥
+- **Custom提供商（“Default (Custom)”）**：为没有专门条目的服务器设置完整端点URL、请求头和请求体
+- **frontmatter配置**：模板的frontmatter可指定模型、温度和提供商，不同模板可使用不同模型
+- 云端已知问题：一个未关闭的GitHub问题（[#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)）称，Chat Anthropic提供商调用当前Claude模型时返回HTTP 400错误。打算使用Claude前请先查看。
+- Ollama运行并拉取模型后，在Text Generator设置中选择**Ollama**提供商，Base Path填`http://localhost:11434`（不带`/v1`），再填写模型名称。之后模板会把请求发给本地Ollama。
+- 在LM Studio中启动本地服务器，选择**Default (Custom)**，端点填写完整地址`http://localhost:1234/v1/chat/completions`并填写模型名称。如果没有响应，可改用OpenAI Chat提供商，Base Path填`http://localhost:1234/v1`。
+- 全局温度位于Text Generator设置的默认模型参数中（默认0.7）。如只想改某个模板，在其frontmatter中加一行`temperature: 0.2`即可覆盖全局值。
+- 安装插件不需要账号或API密钥。云端提供商需要各自的API密钥；本地Ollama或LM Studio只需地址和模型。
+- **Text Generator插件免费**，采用[MIT许可证](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE)，允许使用、修改和再分发。费用取决于连接的AI提供商：本地模型只需自己的硬件和电费，云端提供商直接向你收费。
+- 本地模型（Ollama提供商，或经Custom连接LM Studio）
+- 云端提供商（OpenAI、Anthropic、Google、Mistral AI等）
+- 社区列表未标价格；core列表有两个付费条目（20美元、2美元）
+- 插件代码还支持用text-gen.com账号购买付费模板包。截至2026年12月13日，社区[模板包列表](https://github.com/text-gen/text-generator-packages)的8个条目均无价格；core列表有两个付费条目，其中一个名称为测试包。
+- 代理聊天可搜索仓库；Quick Chat中的自动检索需要Plus
+- Ollama提供商；LM Studio经Custom或OpenAI兼容Base Path连接
+- 自带密钥或本地模型免费；Plus每月14.99美元；Supporter一次性349.99美元
+- 如果你的工作流程是"反复运行同一类提示，并将结果放入笔记"——大纲、摘要、标题——Text Generator的模板系统正好直接满足这一需求。如果你想要一个能读取整个知识库、并能分多个步骤编辑文件的持续聊天，请改为查看[Copilot for Obsidian的完整评测](/zh/power-local-llm/copilot-for-obsidian-review)。Copilot价格以[obsidiancopilot.com](https://www.obsidiancopilot.com/en/pricing)在2026年12月13日的标价为准。
+- 你想通过Ollama使用本地模型，或愿意自己填写其他服务器的URL
+- 你接受最后一次更新是2026年8月6日，并会先用自己的Obsidian版本测试
+- 你希望所有本地服务器都已预先配置：LM Studio没有专门条目
+- 你需要持续的版本和修复：2026年8月6日以来没有发布更新
+- Text Generator的目录条目见[Local LLM Software Directory](/zh/directory)；本地后端请参阅PromptQuorum的[Ollama评测](/zh/power-local-llm/ollama-review)和[LM Studio评测](/zh/power-local-llm/lm-studio-review)。
+- **Ollama**提供商使用Ollama自己的API，Base Path应为不带`/v1`的`http://localhost:11434`。带`/v1`的地址用于OpenAI兼容提供商。
+- Custom提供商的端点字段需要完整请求地址，例如`http://localhost:1234/v1/chat/completions`，而不只是`http://localhost:1234/v1`。
+- 支持。它内置Ollama提供商（Base Path为`http://localhost:11434`）。LM Studio等其他本地服务器可用填写完整URL的Custom提供商连接。
+- 其仓库（github.com/nhaouari/obsidian-textgenerator-plugin）有${st.zh('text-generator')}个GitHub星标。
+- 可能没有。最后一次更新是2026年8月6日（0.8.11-beta），最新稳定版v0.8.7发布于2026年4月27日。请查看仓库是否有更新内容。
+- 在插件设置的默认模型参数中（默认0.7），或在模板frontmatter中用一行`temperature:`单独设置，后者覆盖全局值。
+- 如何把Text Generator连接到LM Studio？
+- 启动LM Studio本地服务器，选择Default (Custom)提供商，端点填写`http://localhost:1234/v1/chat/completions`并填写模型名称。
+- 官方发布记录：最新稳定版为v0.8.7（2026年4月27日），最新测试版为0.8.11-beta（2026年8月6日）。
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- https://www.obsidiancopilot.com/en/pricing
+- Text Generator (الموقع المرافق [text-gen.com](https://text-gen.com)، والشيفرة المصدرية على [github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)) إضافة مجتمعية مجانية برخصة MIT لتطبيق الملاحظات [Obsidian](https://obsidian.md)، طوّرها Noureddin
+- **Text Generator إضافة Obsidian مجانية برخصة MIT** تُدرج في الملاحظة نصًا مولّدًا بالذكاء الاصطناعي من قوالب قابلة لإعادة الاستخدام. للذكاء الاصطناعي المحلي تتضمن مزوّد Ollama مدمجًا، ومزوّد Custom لخوادم مثل LM Studio. أحدث إصدار مستقر هو v0.8.7 (27 أبريل 2026). وآخر تحديث كان النسخة التجريبية 0.8.
+- Text Generator إضافة Obsidian مجانية برخصة MIT تُدرج نصًا مولّدًا بالذكاء الاصطناعي في الملاحظات عبر قوالب قابلة لإعادة الاستخدام. وهي تدعم النماذج المحلية: يوجد مزوّد Ollama مدمج، ويقبل مزوّد Custom عنوان URL كاملًا لنقطة النهاية، مثل عنوان chat completions لخادم LM Studio محلي.
+- من المزوّدين المسمَّين: OpenAI وAnthropic وGoogle Gemini وOllama وHuggingFace وMistral AI وPerplexity
+- النماذج المحلية: مزوّد Ollama المدمج، أو مزوّد Custom بعنوان URL كامل (LM Studio وما يشبهه)
+- ${st.ar('text-generator')} نجمة على GitHub؛ ونحو 599,000 تنزيل في إحصاءات إضافات Obsidian المجتمعية
+- أحدث إصدار مستقر v0.8.7 (27 أبريل 2026)؛ لا تحديث منذ 6 أغسطس 2026
+- Text Generator إضافة Obsidian مجانية برخصة MIT تُدرج في الملاحظات نصًا مولّدًا من قوالب قابلة لإعادة الاستخدام، مع مزوّد Ollama مدمج للنماذج المحلية.
+- بدلًا من الكتابة في نافذة دردشة، تشغّلون قالبًا (موجّهًا محفوظًا مع إعداداته) على النص المحدد أو الملاحظة، فتُكتب النتيجة في المستند. وإذا اخترتم Ollama أو وجّهتم مزوّد Custom إلى خادم على حاسوبكم، يُرسل الموجّه إلى ذلك النموذج المحلي لا إلى واجهة سحابية.
+- المزوّدون المسمَّون في v0.8.7 يشملون OpenAI وAnthropic وGoogle Gemini وPaLM وOllama وHuggingFace وMistral AI وPerplexity وTogether AI وAzure OpenAI
+- النماذج المحلية: اختاروا مزوّد [Ollama](https://ollama.com)، أو Custom بعنوان كامل مع [LM Studio](https://lmstudio.ai) والخوادم المشابهة
+- [مستودع GitHub](https://github.com/nhaouari/obsidian-textgenerator-plugin): ${st.ar('text-generator')} نجمة
+- لا تحديث منذ 6 أغسطس 2026 (0.8.11-beta)؛ أحدث إصدار مستقر v0.8.7 بتاريخ 27 أبريل 2026
+- الاستدلال المحلي: لا محرك مدمج. ترسل الإضافة الطلبات عبر HTTP إلى خادم منفصل مثل Ollama أو LM Studio
+- تدعم Text Generator التشغيل المحلي دون أن تقتصر عليه: لا يلزم حساب سحابي إذا اخترتم Ollama أو وجّهتم مزوّد Custom إلى خادم على حاسوبكم.
+- Text Generator إضافة مجتمعية مستقلة ومفتوحة المصدر تُوزَّع عبر دليل الإضافات المجتمعية في Obsidian. أحدث إصدار مستقر هو **v0.8.7 المنشور في 27 أبريل 2026**. تلته أربع نسخ تجريبية آخرها **0.8.11-beta في 6 أغسطس 2026**، وهو أيضًا تاريخ آخر تغيير في [المستودع](https://github.com/nhaouari/obsidian-textg
+- توفّر الإضافة مزوّدين مسمَّين لخدمات سحابية مثل OpenAI وAnthropic وGoogle، ومزوّد Ollama للنماذج المحلية، ومزوّد Custom لأي نقطة نهاية أخرى.
+- أحدث إصدار مستقر في [صفحة الإصدارات](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases). تذكر ملاحظاته إصلاحًا للتوليد دون بث مباشر.
+- التواريخ من [صفحة الإصدارات](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases) وسجل الإيداعات. عند تحديث هذه الصفحة لم يُعثر في الفرع الرئيسي على إصدار أو إيداع بعد 6 أغسطس 2026.
+- **المزوّدون المسمَّون**: OpenAI وAnthropic وGoogle Gemini وOllama وHuggingFace وMistral AI وغيرهم، لكل منهم إعداداته؛ والخدمات السحابية تتطلب مفتاح API
+- **مزوّد Custom ("Default (Custom)")**: تحددون عنوان URL الكامل والترويسات ومتن الطلب للخوادم التي ليس لها مدخل خاص
+- **الإعداد عبر frontmatter**: يمكن لـfrontmatter في القالب تحديد النموذج ودرجة الحرارة والمزوّد، فتستخدم القوالب نماذج مختلفة
+- مشكلة معروفة في الجانب السحابي: تفيد مشكلة مفتوحة على GitHub ([#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)) بأن مزوّد Chat Anthropic يتلقى أخطاء HTTP 400 مع نماذج Claude الحالية. راجعوها قبل الاعتماد على Claude.
+- أمثلة الاستخدام: خمس طرق لاستخدام Text Generator
+- بعد تشغيل Ollama وتنزيل نموذج، افتحوا إعدادات Text Generator واختاروا مزوّد **Ollama**، وأدخلوا `http://localhost:11434` (دون `/v1`) في Base Path مع اسم النموذج. بعدها ترسل القوالب طلباتها إلى Ollama المحلي.
+- ربط LM Studio عبر مزوّد Custom
+- شغّلوا الخادم المحلي في LM Studio، واختاروا **Default (Custom)**، وأدخلوا العنوان الكامل `http://localhost:1234/v1/chat/completions` مع اسم النموذج. إن لم تصل استجابة، جرّبوا مزوّد OpenAI Chat مع Base Path ‏`http://localhost:1234/v1`.
+- توجد درجة الحرارة العامة في إعدادات Text Generator ضمن معاملات النموذج الافتراضية (الافتراضي 0.7). ولتغييرها لقالب واحد، أضيفوا إلى frontmatter سطرًا مثل `temperature: 0.2` فيحلّ محل القيمة العامة.
+- لا يتطلب تثبيت الإضافة حسابًا أو مفتاح API. يحتاج المزوّد السحابي إلى مفتاحه الخاص؛ أما خادم Ollama أو LM Studio المحلي فيحتاج إلى عنوانه ونموذج فقط.
+- **إضافة Text Generator مجانية** برخصة [MIT](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE) التي تسمح بالاستخدام والتعديل وإعادة التوزيع. التكاليف تأتي من مزوّد الذكاء الاصطناعي الذي تربطونه: النموذج المحلي يكلّف عتادكم والكهرباء، والمزوّد السحابي يحاسبكم مباشرة.
+- نموذج محلي (مزوّد Ollama، أو LM Studio عبر Custom)
+- مزوّد سحابي (OpenAI وAnthropic وGoogle وMistral AI وغيرهم)
+- قائمة المجتمع بلا أسعار؛ وفي قائمة core مدخلان مدفوعان (20 و2 دولار أمريكي)
+- تدعم شيفرة الإضافة أيضًا حزم قوالب مدفوعة تُشترى بحساب text-gen.com. في 13 ديسمبر 2026 لم يكن لمدخلات [قائمة الحزم](https://github.com/text-gen/text-generator-packages) المجتمعية الثمانية أي سعر؛ وفي قائمة core مدخلان مدفوعان، أحدهما يحمل اسم حزمة اختبار.
+- دردشة الوكيل تبحث في الخزنة؛ الاسترجاع التلقائي في Quick Chat يتطلب Plus
+- مزوّد Ollama؛ وLM Studio عبر Custom أو Base Path متوافق مع OpenAI
+- الإضافة مجانية؛ وتدفعون للمزوّد السحابي بأنفسكم
+- مجاني بمفاتيحكم أو محليًا؛ Plus ‏14.99 دولارًا شهريًا؛ Supporter ‏349.99 دولارًا مرة واحدة
+- إذا كان سير عملكم هو "تنفيذ نفس نوع الموجّه مرارًا وإسقاط النتيجة في ملاحظة" — مخططات، ملخّصات، عناوين — يلائم نظام قوالب Text Generator هذه الحاجة مباشرة. إذا أردتم دردشة مستمرة تقرأ خزنتكم بأكملها ويمكنها تحرير ملفات عبر عدة خطوات، راجعوا بدلاً من ذلك [المراجعة الكاملة لـCopilot for Obsidian](/ar/
+- كنتم تريدون نماذج محلية عبر Ollama، أو لا يزعجكم إدخال عنوان خادم آخر
+- كنتم تقبلون أن آخر تحديث كان في 6 أغسطس 2026 وستختبرونها أولًا مع إصدار Obsidian لديكم
+- كنتم تريدون كل خادم محلي مُعدًّا مسبقًا: ليس لـLM Studio مدخل مزوّد خاص
+- كنتم تحتاجون إلى إصدارات وإصلاحات مستمرة: لم يُنشر تحديث منذ 6 أغسطس 2026
+- تجدون مدخل Text Generator في [Local LLM Software Directory](/ar/directory)، ومراجعتَي PromptQuorum لـ[Ollama](/ar/power-local-llm/ollama-review) و[LM Studio](/ar/power-local-llm/lm-studio-review) حول الخلفيات المحلية.
+- تنشأ معظم مشكلات الإعداد من اختيار مزوّد خاطئ أو صيغة عنوان خاطئة.
+- الخطأ 1: إدخال عنوان خاطئ لمزوّد Ollama
+- يستخدم مزوّد **Ollama** واجهة Ollama الخاصة، لذا يكون Base Path هو `http://localhost:11434` دون `/v1`. أما العنوان المنتهي بـ`/v1` فللمزوّدين المتوافقين مع OpenAI.
+- الخطأ 4: إدخال عنوان أساسي فقط كنقطة نهاية Custom
+- يتوقع حقل مزوّد Custom عنوان الطلب الكامل، مثل `http://localhost:1234/v1/chat/completions`، لا `http://localhost:1234/v1` وحده.
+- نعم. يوجد مزوّد Ollama مدمج (Base Path ‏`http://localhost:11434`). ويمكن ربط خوادم محلية أخرى مثل LM Studio عبر مزوّد Custom بعنوان كامل.
+- لدى مستودعها (github.com/nhaouari/obsidian-textgenerator-plugin) ${st.ar('text-generator')} نجمة على GitHub.
+- ربما لا. كان آخر تحديث في 6 أغسطس 2026 (0.8.11-beta)، وأحدث إصدار مستقر v0.8.7 بتاريخ 27 أبريل 2026. تحققوا من المستودع بحثًا عن أي جديد.
+- أين أضبط درجة الحرارة في Text Generator؟
+- في إعدادات الإضافة ضمن معاملات النموذج الافتراضية (0.7)، أو لكل قالب بسطر `temperature:` في frontmatter الخاص به، وهو يحلّ محل القيمة العامة.
+- كيف أربط Text Generator بـLM Studio؟
+- شغّلوا خادم LM Studio المحلي، واختاروا مزوّد Default (Custom)، وأدخلوا `http://localhost:1234/v1/chat/completions` نقطةَ نهاية مع اسم النموذج.
+- بيانات المستودع: الرخصة وعدد النجوم وتاريخ آخر تحديث.
+- سجل الإصدارات الرسمي: v0.8.7 (27 أبريل 2026) أحدث إصدار مستقر، و0.8.11-beta (6 أغسطس 2026) أحدث نسخة تجريبية.
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- قائمة المزوّدين في الشيفرة المصدرية
+- الملف الذي يسجّل مزوّدي الإضافة، ومنهم Ollama.
+- https://www.obsidiancopilot.com/en/pricing
+- أسعار Copilot for Obsidian
+- الخطط والأسعار المستخدمة في المقارنة أعلاه.
+- Text Generator(안내 사이트 [text-gen.com](https://text-gen.com), 소스 코드 [github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin))는 Noureddine Haouari가 개발한 노트 앱 [Obsidian](https://obsidian.md)용 무료 MIT 라이선스 커뮤니티 플러그인입니다. 재사용 가능한 템플릿으로 AI가 생성한 텍스트를 노트에 바로
+- **Text Generator는 무료 MIT 라이선스 Obsidian 플러그인**으로, 재사용 가능한 템플릿에서 AI 생성 텍스트를 노트에 삽입합니다. 로컬 AI를 위해 Ollama 제공업체가 내장되어 있고, LM Studio 같은 서버에는 Custom 제공업체를 사용합니다. 최신 안정 버전은 v0.8.7(2026년 4월 27일)입니다. 마지막 업데이트는 2026년 8월 6일의 베타 0.8.11-beta로, 유지보수가 중단되었을 수 있으니 의존하기 전에 [릴리스 페이지](https://github.com/nhaouari/obsidi
+- Text Generator는 재사용 가능한 템플릿으로 AI 생성 텍스트를 노트에 삽입하는 무료 MIT 라이선스 Obsidian 플러그인입니다. 로컬 모델을 지원합니다. Ollama 제공업체가 내장되어 있고, Custom 제공업체에는 로컬 LM Studio 서버의 chat completions 주소처럼 전체 엔드포인트 URL을 입력할 수 있습니다.
+- 이름이 있는 제공업체: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI, Perplexity 등
+- 로컬 모델: 내장 Ollama 제공업체 또는 전체 URL을 입력하는 Custom 제공업체(LM Studio 등)
+- GitHub 스타 ${st.ko('text-generator')}개. Obsidian 커뮤니티 플러그인 통계상 다운로드 약 59만 9천 회
+- 최신 안정 버전 v0.8.7(2026년 4월 27일). 2026년 8월 6일 이후 업데이트 없음
+- Text Generator는 재사용 가능한 템플릿에서 AI 생성 텍스트를 노트에 삽입하는 무료 MIT 라이선스 Obsidian 플러그인이며, 로컬 모델용 Ollama 제공업체를 내장합니다.
+- 채팅창에 입력하는 대신, 템플릿(설정이 담긴 저장된 프롬프트)을 선택한 텍스트나 노트에 실행하면 결과가 문서에 기록됩니다. Ollama를 선택하거나 Custom 제공업체를 내 컴퓨터의 서버로 지정하면, 프롬프트는 클라우드 API가 아니라 그 로컬 모델로 전송됩니다.
+- v0.8.7의 이름 있는 제공업체: OpenAI, Anthropic, Google Gemini, PaLM, Ollama, HuggingFace, Mistral AI, Perplexity, Together AI, Azure OpenAI 등
+- 로컬 모델: [Ollama](https://ollama.com) 제공업체를 선택하거나, [LM Studio](https://lmstudio.ai) 등은 Custom에 전체 URL을 입력합니다
+- [GitHub 저장소](https://github.com/nhaouari/obsidian-textgenerator-plugin): 스타 ${st.ko('text-generator')}개
+- 2026년 8월 6일(0.8.11-beta) 이후 업데이트 없음. 최신 안정 버전 v0.8.7은 2026년 4월 27일 출시
+- 로컬 추론: 자체 엔진은 포함되어 있지 않습니다. Ollama나 LM Studio처럼 따로 실행 중인 서버에 HTTP로 요청을 보냅니다
+- Text Generator는 로컬 사용이 가능하지만 로컬 전용은 아닙니다. Ollama를 선택하거나 Custom 제공업체를 내 컴퓨터의 서버로 지정하면 클라우드 계정이 필요 없습니다.
+- Text Generator는 Obsidian 커뮤니티 플러그인 목록을 통해 배포되는 독립 오픈소스 커뮤니티 플러그인입니다. 최신 안정 버전은 **2026년 4월 27일 출시된 v0.8.7**입니다. 이후 베타 4개가 나왔고 마지막은 **2026년 8월 6일의 0.8.11-beta**이며, 이날이 [저장소](https://github.com/nhaouari/obsidian-textgenerator-plugin)의 마지막 변경일이기도 합니다.
+- OpenAI, Anthropic, Google 같은 클라우드 서비스용 이름 있는 제공업체, 로컬 모델용 Ollama 제공업체, 그 밖의 엔드포인트용 Custom 제공업체가 있습니다.
+- [릴리스 페이지](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)의 최신 안정 버전입니다. 릴리스 노트에는 비스트리밍 환경의 생성 오류 수정이 언급되어 있습니다.
+- 날짜는 [릴리스 페이지](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)와 커밋 기록 기준입니다. 이 페이지를 업데이트할 때 기본 브랜치에서 2026년 8월 6일 이후의 릴리스나 커밋은 확인되지 않았습니다.
+- **이름 있는 제공업체**: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI 등. 각각 별도 설정이 있으며 클라우드 서비스에는 API 키가 필요합니다
+- **Custom 제공업체("Default (Custom)")**: 전용 항목이 없는 서버를 위해 전체 엔드포인트 URL, 헤더, 요청 본문을 설정합니다
+- **frontmatter 설정**: 템플릿의 frontmatter에서 모델, temperature, 제공업체를 지정할 수 있어 템플릿마다 다른 모델을 쓸 수 있습니다
+- 클라우드 쪽의 알려진 문제: 열려 있는 GitHub 이슈([#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388))에 따르면 Chat Anthropic 제공업체가 현재 Claude 모델에서 HTTP 400 오류를 받습니다. Claude를 쓸 계획이라면 먼저 확인하세요.
+- 사용 예시: Text Generator를 쓰는 다섯 가지 방법
+- Ollama를 실행하고 모델을 내려받은 뒤, Text Generator 설정에서 **Ollama** 제공업체를 선택하고 Base Path에 `http://localhost:11434`(`/v1` 없이)와 모델 이름을 입력합니다. 이후 템플릿은 로컬 Ollama로 요청을 보냅니다.
+- Custom 제공업체로 LM Studio 연결하기
+- LM Studio에서 로컬 서버를 시작하고 **Default (Custom)**를 선택한 다음, 엔드포인트에 전체 주소 `http://localhost:1234/v1/chat/completions`와 모델 이름을 입력합니다. 응답이 없으면 OpenAI Chat 제공업체의 Base Path에 `http://localhost:1234/v1`을 입력해 보세요.
+- 전역 temperature는 Text Generator 설정의 기본 모델 매개변수에 있습니다(기본값 0.7). 특정 템플릿만 바꾸려면 frontmatter에 `temperature: 0.2` 같은 줄을 추가하면 전역 값보다 우선합니다.
+- 플러그인 설치에는 계정이나 API 키가 필요 없습니다. 클라우드 제공업체는 자체 API 키가 필요하고, 로컬 Ollama나 LM Studio는 주소와 모델만 있으면 됩니다.
+- **Text Generator 플러그인은 무료**이며 [MIT 라이선스](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE)에 따라 사용, 수정, 재배포할 수 있습니다. 비용은 연결한 AI 제공업체에서 발생합니다. 로컬 모델은 자체 하드웨어와 전기료, 클라우드 제공업체는 직접 청구입니다.
+- 로컬 모델(Ollama 제공업체 또는 Custom을 통한 LM Studio)
+- 클라우드 제공업체(OpenAI, Anthropic, Google, Mistral AI 등)
+- 커뮤니티 목록은 가격 표시 없음. core 목록에 유료 항목 2개(US$20, US$2)
+- 플러그인 코드는 text-gen.com 계정으로 구매하는 유료 템플릿 패키지도 지원합니다. 2026년 12월 13일 기준 커뮤니티 [패키지 목록](https://github.com/text-gen/text-generator-packages)의 8개 항목에는 가격이 없었고, core 목록에는 유료 항목 2개가 있었으며 그중 하나는 테스트 패키지라는 이름이었습니다.
+- 에이전트 채팅이 볼트를 검색. Quick Chat의 자동 검색은 Plus 필요
+- Ollama 제공업체. LM Studio는 Custom 또는 OpenAI 호환 Base Path로 연결
+- 자체 키나 로컬 모델은 무료. Plus 월 US$14.99, Supporter 1회 US$349.99
+- 워크플로가 "같은 종류의 프롬프트를 반복해서 실행하고 결과를 노트에 넣는" 것 — 개요, 요약, 제목 — 이라면, Text Generator의 템플릿 시스템이 그 요구에 직접 맞습니다. 볼트 전체를 읽고 여러 단계에 걸쳐 파일을 편집할 수 있는 지속적인 채팅을 원한다면, 대신 [Copilot for Obsidian 전체 리뷰](/ko/power-local-llm/copilot-for-obsidian-review)를 참고하세요. Copilot 가격은 2026년 12월 13일 [obsidiancopilot.com](https://www
+- Ollama로 로컬 모델을 쓰고 싶거나, 다른 서버의 URL을 직접 입력해도 괜찮은 경우
+- 마지막 업데이트가 2026년 8월 6일임을 감수하고, 사용 중인 Obsidian 버전에서 먼저 시험하는 경우
+- 모든 로컬 서버가 미리 설정되어 있기를 원하는 경우: LM Studio 전용 항목은 없습니다
+- 지속적인 릴리스와 수정이 필요한 경우: 2026년 8월 6일 이후 공개된 업데이트가 없습니다
+- Text Generator의 디렉터리 항목은 [Local LLM Software Directory](/ko/directory)에 있습니다. 로컬 백엔드는 PromptQuorum의 [Ollama 리뷰](/ko/power-local-llm/ollama-review)와 [LM Studio 리뷰](/ko/power-local-llm/lm-studio-review)를 참고하세요.
+- 설정 문제의 대부분은 제공업체를 잘못 골랐거나 주소 형식이 틀려서 생깁니다.
+- 실수 1: Ollama 제공업체에 잘못된 주소 입력
+- **Ollama** 제공업체는 Ollama 자체 API를 사용하므로 Base Path는 `/v1` 없는 `http://localhost:11434`입니다. `/v1` 주소는 OpenAI 호환 제공업체용입니다.
+- 실수 4: Custom 엔드포인트에 기본 URL만 입력
+- Custom 제공업체의 엔드포인트 칸에는 `http://localhost:1234/v1`만이 아니라 `http://localhost:1234/v1/chat/completions` 같은 전체 요청 주소가 필요합니다.
+- 예. Ollama 제공업체가 내장되어 있습니다(Base Path `http://localhost:11434`). LM Studio 등 다른 로컬 서버는 전체 URL을 입력한 Custom 제공업체로 연결합니다.
+- 저장소(github.com/nhaouari/obsidian-textgenerator-plugin)의 GitHub 스타는 ${st.ko('text-generator')}개입니다.
+- 그렇지 않을 수 있습니다. 마지막 업데이트는 2026년 8월 6일(0.8.11-beta)이고 최신 안정 버전 v0.8.7은 2026년 4월 27일입니다. 더 새로운 내용이 있는지 저장소를 확인하세요.
+- Text Generator의 temperature는 어디서 설정하나요?
+- 플러그인 설정의 기본 모델 매개변수(기본값 0.7)에서, 또는 템플릿 frontmatter의 `temperature:` 줄로 설정합니다. 후자가 전역 값보다 우선합니다.
+- Text Generator를 LM Studio에 어떻게 연결하나요?
+- LM Studio 로컬 서버를 시작하고 Default (Custom) 제공업체를 선택한 뒤, 엔드포인트에 `http://localhost:1234/v1/chat/completions`와 모델 이름을 입력합니다.
+- 저장소 메타데이터: 라이선스, 스타 수, 마지막 업데이트 날짜.
+- 공식 릴리스 기록: v0.8.7(2026년 4월 27일)이 최신 안정 버전, 0.8.11-beta(2026년 8월 6일)가 최신 베타입니다.
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- Ollama를 포함한 플러그인 제공업체를 등록하는 파일입니다.
+- https://www.obsidiancopilot.com/en/pricing
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- Text Generator (companion site at [text-gen.com](https://text-gen.com), source code at [github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)) is a free, MIT-licensed community plugin for [Obsidian](https://obsidian.md), the notes app, built by
+- **Text Generator is a free, MIT-licensed Obsidian plugin** that inserts AI-generated text into a note from reusable templates. For local AI it has a built-in Ollama provider, and a Custom provider for servers such as LM Studio. The latest stable release is v0.8.7 (April 27, 2026). The last update wa
+- Text Generator is a free, MIT-licensed Obsidian plugin that inserts AI-generated text into notes using reusable templates. Yes, it supports local models: it has a built-in Ollama provider, and its Custom provider accepts a full endpoint URL, for example the chat completions address of a local LM Stu
+- Free and open-source; MIT license, per the repository\'s own LICENSE
+- Named providers include OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI and Perplexity
+- Local models: built-in Ollama provider, or the Custom provider with a full endpoint URL (LM Studio and similar)
+- ${st.en('text-generator')} stars on GitHub; about 599,000 downloads in Obsidian's community plugin statistics
+- Latest stable release v0.8.7 (April 27, 2026); no update since August 6, 2026
+- Text Generator is a free, MIT-licensed Obsidian plugin that inserts AI-generated text into notes from reusable templates, with a built-in Ollama provider for local models.
+- Instead of a chat window you type into, Text Generator runs a template (a saved prompt with settings) against your selected text or note and writes the result into the document. If you pick Ollama, or point the Custom provider at a server on your computer, the prompt goes to that local model instead
+- Text Generator is free and open-source; the repository\'s own [LICENSE](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE) confirms the MIT License
+- Named providers in v0.8.7 include OpenAI, Anthropic, Google Gemini, PaLM, Ollama, HuggingFace, Mistral AI, Perplexity, Together AI and Azure OpenAI
+- Local models: choose the [Ollama](https://ollama.com) provider, or use Custom with a full endpoint URL for [LM Studio](https://lmstudio.ai) and similar servers
+- [GitHub repository](https://github.com/nhaouari/obsidian-textgenerator-plugin): ${st.en('text-generator')} stars
+- No update since August 6, 2026 (0.8.11-beta); the latest stable release, v0.8.7, dates from April 27, 2026
+- Local inference: no bundled engine of its own. The plugin sends requests over HTTP to a separately running server such as Ollama or LM Studio
+- Text Generator is local-capable, not local-only: a cloud account is not needed when you select Ollama or point the Custom provider at a server on your own computer.
+- Text Generator is an independent, open-source community plugin distributed through Obsidian\'s Community Plugins catalog. The latest stable release is **v0.8.7, published April 27, 2026**. Four beta builds followed, the last being **0.8.11-beta on August 6, 2026**, which is also the date of the last
+- The plugin lists named providers for cloud services such as OpenAI, Anthropic and Google, an Ollama provider for local models, and a Custom provider for any other endpoint.
+- The latest stable release on the [releases page](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases). Its notes mention a fix for generation in non-streaming setups.
+- The dates come from the [releases page](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases) and commit history. No release or commit after August 6, 2026 was found on the default branch when this page was updated.
+- **Named providers**: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI and others, each with its own settings; cloud services need your API key
+- **Custom provider ("Default (Custom)")**: you set the full endpoint URL, headers and request body, for servers that have no entry of their own
+- **Frontmatter configuration**: a template\'s frontmatter can set values such as model, temperature and provider, so different templates can use different models
+- Known issue on the cloud side: an open GitHub issue ([#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)) reports that the Chat Anthropic provider gets HTTP 400 errors from current Claude models. Check that issue before you plan on using Claude.
+- Usage Examples: Five Ways to Use Text Generator
+- These are concrete workflows built from the plugin\'s own documentation, not hypothetical use cases. PromptQuorum has not tested these workflows.
+- Connect a local Ollama server
+- With Ollama running and a model pulled, open Text Generator\'s settings, select the **Ollama** provider, set Base Path to `http://localhost:11434` (no `/v1`) and enter the model name. Templates then send their requests to your local Ollama instance.
+- Connect LM Studio through the Custom provider
+- Start the local server in LM Studio, select **Default (Custom)** and enter the full address `http://localhost:1234/v1/chat/completions` as the endpoint, with the model name LM Studio shows. If you get no response, try the OpenAI Chat provider with Base Path `http://localhost:1234/v1`.
+- The global temperature is in Text Generator\'s settings under the default model parameters (default 0.7). To change it for one template, add a line such as `temperature: 0.2` to the template\'s frontmatter, which overrides the global value.
+- Installing the plugin requires no account or API key. A cloud provider needs its own API key; a local Ollama or LM Studio server needs only its address and a model.
+- **The Text Generator plugin is free** under the [MIT license](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE), which permits use, modification and redistribution. Costs come from the AI provider you connect: a local model costs your own hardware and electricity, while 
+- Local model (Ollama provider, or LM Studio through Custom)
+- Cloud provider (OpenAI, Anthropic, Google, Mistral AI and others)
+- Community list: no prices shown; core list has two priced entries (US$20, US$2)
+- The plugin code also supports priced template packages bought with a text-gen.com account. On December 13, 2026, the eight entries in the community [package list](https://github.com/text-gen/text-generator-packages) had no price; the core list had two priced entries, one of them named as a test pack
+- Agent chat searches your vault; automatic retrieval in Quick Chat needs Plus
+- Ollama provider; LM Studio through Custom or an OpenAI-compatible base path
+- Plugin free; you pay any cloud provider yourself
+- Free with own keys or local models; Plus US$14.99/month; Supporter US$349.99 once
+- If your workflow is "run the same kind of prompt repeatedly and drop the result into a note" — outlines, summaries, titles — Text Generator\'s template system fits that directly. If you want an ongoing chat that reads your whole vault and can edit files across multiple steps, see the full [Copilot f
+- You want local models through Ollama, or are comfortable entering an endpoint URL for another server
+- You accept that the last update was on August 6, 2026, and will test it with your Obsidian version first
+- You want every local server preconfigured: LM Studio has no provider entry of its own
+- You need ongoing releases and fixes: no update has been published since August 6, 2026
+- See the [Local LLM Software Directory](/directory) for Text Generator\'s directory entry, and PromptQuorum\'s [Ollama review](/power-local-llm/ollama-review) or [LM Studio review](/power-local-llm/lm-studio-review) for the local backends this plugin can connect to.
+- Most setup problems come from using the wrong provider entry or the wrong address format.
+- Mistake 1: Using the wrong address for the Ollama provider
+- The **Ollama** provider uses Ollama\'s own API, so its Base Path is `http://localhost:11434` without `/v1`. The `/v1` address is for OpenAI-compatible providers.
+- Mistake 4: Entering only a base URL as the Custom endpoint
+- The Custom provider\'s endpoint field expects the full request address, for example `http://localhost:1234/v1/chat/completions`, not only `http://localhost:1234/v1`.
+- Yes. The plugin is free under the MIT license and needs no license key. Separate costs can come from a cloud AI provider you configure, or from priced template packages, which the plugin code supports; local models run on your own hardware without per-token charges.
+- Yes. It has a built-in Ollama provider (Base Path `http://localhost:11434`). Other local servers such as LM Studio can be connected through the Custom provider with a full endpoint URL.
+- The MIT License, per the plugin\'s own LICENSE on GitHub.
+- Its repository (github.com/nhaouari/obsidian-textgenerator-plugin) has ${st.en('text-generator')} GitHub stars.
+- It may not be. The last update was on August 6, 2026 (0.8.11-beta), and the latest stable release, v0.8.7, is from April 27, 2026. Check the repository for anything newer.
+- Where do I set the temperature in Text Generator?
+- In the plugin settings under the default model parameters (default 0.7), or per template with a `temperature:` line in the template\'s frontmatter, which overrides the global value.
+- How do I connect Text Generator to LM Studio?
+- Start LM Studio\'s local server, choose the Default (Custom) provider and enter `http://localhost:1234/v1/chat/completions` as the endpoint, together with the model name.
+- The plugin manifest: version, minimum Obsidian version and mobile compatibility.
+- Repository metadata: license, stars and date of the last update.
+- Official release history: v0.8.7 (April 27, 2026) is the latest stable release, 0.8.11-beta (August 6, 2026) the latest beta.
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- Provider list in the source code
+- The file that registers the plugin\'s providers, including Ollama.
+- https://www.obsidiancopilot.com/en/pricing
+- Copilot for Obsidian pricing
+- Plans and prices used in the comparison above.
+- https://github.com/obsidianmd/obsidian-releases/blob/master/community-plugin-stats.json
+- Obsidian community plugin statistics
+- Download counts per plugin, the source of the figure above.
+- Text Generator (Begleitseite [text-gen.com](https://text-gen.com), Quellcode auf [github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)) ist ein kostenloses, MIT-lizenziertes Community-Plugin für die Notizen-App [Obsidian](https://obsidian.md),
+- **Text Generator ist ein kostenloses, MIT-lizenziertes Obsidian-Plugin**, das KI-generierten Text aus wiederverwendbaren Vorlagen in eine Notiz einfügt. Für lokale KI hat es einen integrierten Ollama-Anbieter und einen Custom-Anbieter für Server wie LM Studio. Das jüngste stabile Release ist v0.8.7 
+- Text Generator ist ein kostenloses, MIT-lizenziertes Obsidian-Plugin, das KI-generierten Text über wiederverwendbare Vorlagen in Notizen einfügt. Lokale Modelle werden unterstützt: Es gibt einen integrierten Ollama-Anbieter, und der Custom-Anbieter akzeptiert eine vollständige Endpunkt-URL, etwa die
+- Kostenlos und Open Source; MIT-Lizenz laut eigener LICENSE des Repositorys
+- Benannte Anbieter sind unter anderem OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI und Perplexity
+- Lokale Modelle: integrierter Ollama-Anbieter oder Custom-Anbieter mit vollständiger Endpunkt-URL (LM Studio und ähnliche)
+- ${st.de('text-generator')} Sterne auf GitHub; rund 599.000 Downloads laut Obsidians Statistik der Community-Plugins
+- Jüngstes stabiles Release v0.8.7 (27. April 2026); kein Update seit dem 6. August 2026
+- Text Generator ist ein kostenloses, MIT-lizenziertes Obsidian-Plugin, das KI-generierten Text aus wiederverwendbaren Vorlagen in Notizen einfügt, mit integriertem Ollama-Anbieter für lokale Modelle.
+- Statt in ein Chat-Fenster zu tippen, führen Sie eine Vorlage (einen gespeicherten Prompt mit Einstellungen) auf den markierten Text oder die Notiz aus, und das Ergebnis steht direkt im Dokument. Wählen Sie Ollama oder richten Sie den Custom-Anbieter auf einen Server auf Ihrem Rechner, geht der Promp
+- Text Generator ist kostenlos und Open Source; die eigene [LICENSE](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE) des Repositorys bestätigt die MIT-Lizenz
+- Benannte Anbieter in v0.8.7: unter anderem OpenAI, Anthropic, Google Gemini, PaLM, Ollama, HuggingFace, Mistral AI, Perplexity, Together AI und Azure OpenAI
+- Lokale Modelle: den [Ollama](https://ollama.com)-Anbieter wählen oder Custom mit vollständiger Endpunkt-URL für [LM Studio](https://lmstudio.ai) und ähnliche Server nutzen
+- [GitHub-Repository](https://github.com/nhaouari/obsidian-textgenerator-plugin): ${st.de('text-generator')} Sterne
+- Kein Update seit dem 6. August 2026 (0.8.11-beta); das jüngste stabile Release v0.8.7 stammt vom 27. April 2026
+- Lokale Inferenz: keine mitgelieferte Engine. Das Plugin sendet Anfragen per HTTP an einen separat laufenden Server wie Ollama oder LM Studio
+- Text Generator ist lokal-fähig, nicht lokal-exklusiv: Ein Cloud-Konto ist nicht nötig, wenn Sie Ollama wählen oder den Custom-Anbieter auf einen Server auf dem eigenen Rechner richten.
+- Text Generator ist ein unabhängiges, quelloffenes Community-Plugin aus Obsidians Katalog der Community-Plugins. Das jüngste stabile Release ist **v0.8.7 vom 27. April 2026**. Danach folgten vier Beta-Versionen, zuletzt **0.8.11-beta am 6. August 2026**. Dies ist auch das Datum der letzten Änderung a
+- Das Plugin führt benannte Anbieter für Cloud-Dienste wie OpenAI, Anthropic und Google, einen Ollama-Anbieter für lokale Modelle und einen Custom-Anbieter für jeden anderen Endpunkt.
+- Das jüngste stabile Release auf der [Releases-Seite](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases). Die Notizen nennen eine Fehlerbehebung für die Generierung ohne Streaming.
+- Die Daten stammen von der [Releases-Seite](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases) und aus der Commit-Historie. Bei der Aktualisierung dieser Seite wurde auf dem Hauptzweig nach dem 6. August 2026 weder ein Release noch ein Commit gefunden.
+- **Benannte Anbieter**: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI und weitere, jeweils mit eigenen Einstellungen; Cloud-Dienste brauchen Ihren API-Schlüssel
+- **Custom-Anbieter ("Default (Custom)")**: Sie legen vollständige Endpunkt-URL, Header und Request-Body fest, für Server ohne eigenen Eintrag
+- **Frontmatter-Konfiguration**: Die Frontmatter einer Vorlage kann Werte wie Modell, Temperatur und Anbieter setzen, sodass Vorlagen unterschiedliche Modelle nutzen können
+- Bekanntes Problem auf der Cloud-Seite: Ein offenes GitHub-Issue ([#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)) berichtet, dass der Anbieter Chat Anthropic bei aktuellen Claude-Modellen HTTP-400-Fehler erhält. Prüfen Sie das Issue, bevor Sie mit Claude planen.
+- Anwendungsbeispiele: Fünf Wege, Text Generator zu nutzen
+- Dies sind konkrete Arbeitsabläufe auf Basis der dokumentierten Funktionen des Plugins, keine hypothetischen Anwendungsfälle. PromptQuorum hat diese Abläufe nicht getestet.
+- Einen lokalen Ollama-Server anbinden
+- Läuft Ollama und ist ein Modell geladen, wählen Sie in den Einstellungen von Text Generator den Anbieter **Ollama**, tragen als Base Path `http://localhost:11434` (ohne `/v1`) und den Modellnamen ein. Vorlagen senden ihre Anfragen dann an die lokale Ollama-Instanz.
+- LM Studio über den Custom-Anbieter anbinden
+- Starten Sie den lokalen Server in LM Studio, wählen Sie **Default (Custom)** und tragen Sie als Endpunkt die vollständige Adresse `http://localhost:1234/v1/chat/completions` sowie den Modellnamen ein. Kommt keine Antwort, probieren Sie den Anbieter OpenAI Chat mit Base Path `http://localhost:1234/v1
+- Die Temperatur einstellen
+- Die globale Temperatur steht in den Einstellungen von Text Generator unter den Standard-Modellparametern (Voreinstellung 0,7). Für eine einzelne Vorlage ergänzen Sie in deren Frontmatter eine Zeile wie `temperature: 0.2`; sie überschreibt den globalen Wert.
+- Die Installation des Plugins erfordert weder Konto noch API-Schlüssel. Ein Cloud-Anbieter braucht einen eigenen API-Schlüssel; ein lokaler Ollama- oder LM-Studio-Server nur seine Adresse und ein Modell.
+- **Das Plugin Text Generator ist kostenlos** unter der [MIT-Lizenz](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE), die Nutzung, Änderung und Weitergabe erlaubt. Kosten entstehen durch den angebundenen KI-Anbieter: Ein lokales Modell kostet eigene Hardware und Strom, e
+- Lokales Modell (Ollama-Anbieter oder LM Studio über Custom)
+- Cloud-Anbieter (OpenAI, Anthropic, Google, Mistral AI und weitere)
+- Community-Liste: keine Preise; Core-Liste mit zwei bepreisten Einträgen (20 US$, 2 US$)
+- Der Plugin-Code unterstützt auch kostenpflichtige Vorlagenpakete, die über ein text-gen.com-Konto gekauft werden. Am 13. Dezember 2026 hatten die acht Einträge der Community-[Paketliste](https://github.com/text-gen/text-generator-packages) keinen Preis; die Core-Liste enthielt zwei bepreiste Einträg
+- Agenten-Chat durchsucht den Tresor; automatischer Abruf im Quick Chat braucht Plus
+- Ollama-Anbieter; LM Studio über Custom oder einen OpenAI-kompatiblen Base Path
+- Plugin kostenlos; Cloud-Anbieter zahlen Sie selbst
+- Gratis mit eigenen Schlüsseln oder lokal; Plus 14,99 US$/Monat; Supporter einmalig 349,99 US$
+- Wenn Ihr Workflow darin besteht, "immer wieder dieselbe Art von Prompt auszuführen und das Ergebnis in eine Notiz zu übernehmen" — Gliederungen, Zusammenfassungen, Titel —, passt das Vorlagensystem von Text Generator dafür genau. Wenn Sie einen laufenden Chat möchten, der Ihren gesamten Tresor liest
+- Sie lokale Modelle über Ollama nutzen möchten oder für andere Server selbst eine Endpunkt-URL eintragen
+- Sie akzeptieren, dass das letzte Update vom 6. August 2026 stammt, und das Plugin vorab mit Ihrer Obsidian-Version testen
+- Sie jeden lokalen Server vorkonfiguriert haben möchten: LM Studio hat keinen eigenen Anbietereintrag
+- Sie laufende Releases und Fehlerbehebungen brauchen: Seit dem 6. August 2026 ist kein Update erschienen
+- Den Verzeichniseintrag von Text Generator finden Sie im [Local LLM Software Directory](/de/directory); die lokalen Backends behandeln PromptQuorums [Ollama Review](/de/power-local-llm/ollama-review) und [LM Studio Review](/de/power-local-llm/lm-studio-review).
+- Die meisten Einrichtungsprobleme entstehen durch den falschen Anbietereintrag oder das falsche Adressformat.
+- Fehler 1: Die falsche Adresse beim Ollama-Anbieter eintragen
+- Der Anbieter **Ollama** nutzt Ollamas eigene API, sein Base Path ist daher `http://localhost:11434` ohne `/v1`. Die Adresse mit `/v1` gehört zu OpenAI-kompatiblen Anbietern.
+- Fehler 4: Beim Custom-Endpunkt nur eine Basis-URL eintragen
+- Das Endpunktfeld des Custom-Anbieters erwartet die vollständige Anfrageadresse, etwa `http://localhost:1234/v1/chat/completions`, nicht nur `http://localhost:1234/v1`.
+- Ja. Das Plugin ist unter der MIT-Lizenz kostenlos und braucht keinen Lizenzschlüssel. Separate Kosten können durch einen konfigurierten Cloud-KI-Anbieter entstehen oder durch bepreiste Vorlagenpakete, die der Plugin-Code unterstützt; lokale Modelle laufen ohne Token-Kosten auf eigener Hardware.
+- Ja. Es gibt einen integrierten Ollama-Anbieter (Base Path `http://localhost:11434`). Andere lokale Server wie LM Studio lassen sich über den Custom-Anbieter mit vollständiger Endpunkt-URL anbinden.
+- Der MIT-Lizenz, laut der eigenen LICENSE des Plugins auf GitHub.
+- Das Repository (github.com/nhaouari/obsidian-textgenerator-plugin) hat ${st.de('text-generator')} GitHub-Sterne.
+- Möglicherweise nicht. Das letzte Update war am 6. August 2026 (0.8.11-beta), das jüngste stabile Release v0.8.7 stammt vom 27. April 2026. Prüfen Sie das Repository auf Neueres.
+- Wo stelle ich die Temperatur in Text Generator ein?
+- In den Plugin-Einstellungen unter den Standard-Modellparametern (Voreinstellung 0,7) oder pro Vorlage mit einer Zeile `temperature:` in deren Frontmatter, die den globalen Wert überschreibt.
+- Wie verbinde ich Text Generator mit LM Studio?
+- Starten Sie den lokalen Server von LM Studio, wählen Sie den Anbieter Default (Custom) und tragen Sie `http://localhost:1234/v1/chat/completions` als Endpunkt sowie den Modellnamen ein.
+- Das Plugin-Manifest: Version, Mindestversion von Obsidian und mobile Kompatibilität.
+- Repository-Metadaten: Lizenz, Sterne und Datum des letzten Updates.
+- Offizielle Release-Historie: v0.8.7 (27. April 2026) ist das jüngste stabile Release, 0.8.11-beta (6. August 2026) die jüngste Beta.
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- Anbieterliste im Quellcode
+- Die Datei, die die Anbieter des Plugins registriert, darunter Ollama.
+- https://www.obsidiancopilot.com/en/pricing
+- Preise von Copilot for Obsidian
+- Tarife und Preise für den Vergleich oben.
+- https://github.com/obsidianmd/obsidian-releases/blob/master/community-plugin-stats.json
+- Statistik der Obsidian-Community-Plugins
+- Downloadzahlen je Plugin, Quelle der Angabe oben.
+- Text Generator (site compagnon [text-gen.com](https://text-gen.com), code source sur [github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)) est un plugin communautaire gratuit sous licence MIT pour l\'application de notes [Obsidian](https://ob
+- **Text Generator est un plugin Obsidian gratuit sous licence MIT** qui insère dans une note du texte généré par IA à partir de modèles réutilisables. Pour l'IA locale, il intègre un fournisseur Ollama et un fournisseur Custom pour des serveurs comme LM Studio. La dernière version stable est la v0.8.
+- Text Generator est un plugin Obsidian gratuit sous licence MIT qui insère du texte généré par IA dans vos notes à partir de modèles réutilisables. Il prend en charge les modèles locaux : un fournisseur Ollama est intégré, et le fournisseur Custom accepte une URL de point de terminaison complète, par
+- Gratuit et open source ; licence MIT, selon le LICENSE propre au dépôt
+- Fournisseurs nommés, entre autres : OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI et Perplexity
+- Modèles locaux : fournisseur Ollama intégré, ou fournisseur Custom avec une URL complète (LM Studio et similaires)
+- ${st.fr('text-generator')} étoiles sur GitHub ; environ 599 000 téléchargements selon les statistiques des plugins communautaires d'Obsidian
+- Dernière version stable v0.8.7 (27 avril 2026) ; aucune mise à jour depuis le 6 août 2026
+- Text Generator est un plugin Obsidian gratuit sous licence MIT qui insère dans les notes du texte généré par IA à partir de modèles réutilisables, avec un fournisseur Ollama intégré pour les modèles locaux.
+- Au lieu d\'écrire dans une fenêtre de chat, vous lancez un modèle (un prompt enregistré avec ses réglages) sur le texte sélectionné ou la note, et le résultat s\'inscrit dans le document. Avec Ollama, ou le fournisseur Custom pointé vers un serveur sur votre ordinateur, le prompt va à ce modèle loca
+- Text Generator est gratuit et open source ; le propre [LICENSE](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE) du dépôt confirme la licence MIT
+- Fournisseurs nommés de la v0.8.7 : notamment OpenAI, Anthropic, Google Gemini, PaLM, Ollama, HuggingFace, Mistral AI, Perplexity, Together AI et Azure OpenAI
+- Modèles locaux : choisissez le fournisseur [Ollama](https://ollama.com), ou Custom avec une URL complète pour [LM Studio](https://lmstudio.ai) et les serveurs similaires
+- [Dépôt GitHub](https://github.com/nhaouari/obsidian-textgenerator-plugin) : ${st.fr('text-generator')} étoiles
+- Aucune mise à jour depuis le 6 août 2026 (0.8.11-beta) ; la dernière version stable, v0.8.7, date du 27 avril 2026
+- Inférence locale : aucun moteur intégré. Le plugin envoie ses requêtes par HTTP à un serveur séparé comme Ollama ou LM Studio
+- Text Generator est compatible avec le local sans s\'y limiter : aucun compte cloud n\'est nécessaire si vous choisissez Ollama ou pointez le fournisseur Custom vers un serveur sur votre ordinateur.
+- Text Generator est un plugin communautaire indépendant et open source, distribué via le catalogue des plugins communautaires d\'Obsidian. La dernière version stable est la **v0.8.7, publiée le 27 avril 2026**. Quatre bêtas ont suivi, la dernière étant la **0.8.11-beta le 6 août 2026**, qui est aussi
+- Le plugin propose des fournisseurs nommés pour des services cloud comme OpenAI, Anthropic et Google, un fournisseur Ollama pour les modèles locaux et un fournisseur Custom pour tout autre point de terminaison.
+- La dernière version stable de la [page des versions](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases). Ses notes mentionnent un correctif pour la génération sans streaming.
+- Les dates proviennent de la [page des versions](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases) et de l\'historique des commits. Lors de cette mise à jour, aucune version ni aucun commit postérieur au 6 août 2026 n\'a été trouvé sur la branche principale.
+- **Fournisseurs nommés** : OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI et d\'autres, chacun avec ses réglages ; les services cloud exigent votre clé API
+- **Fournisseur Custom (« Default (Custom) »)** : vous définissez l\'URL complète, les en-têtes et le corps de requête, pour les serveurs sans entrée dédiée
+- **Configuration par frontmatter** : le frontmatter d\'un modèle peut fixer le modèle d\'IA, la température et le fournisseur, pour utiliser des modèles différents selon la tâche
+- Problème connu côté cloud : un ticket GitHub ouvert ([#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)) signale que le fournisseur Chat Anthropic reçoit des erreurs HTTP 400 avec les modèles Claude actuels. Consultez-le avant de compter sur Claude.
+- Exemples d\'utilisation : cinq façons d\'utiliser Text Generator
+- Ce sont des flux de travail concrets construits à partir de la documentation propre du plugin, pas des cas d\'usage hypothétiques. PromptQuorum n\'a pas testé ces flux de travail.
+- Connecter un serveur Ollama local
+- Avec Ollama lancé et un modèle téléchargé, ouvrez les réglages de Text Generator, choisissez le fournisseur **Ollama**, indiquez `http://localhost:11434` (sans `/v1`) comme Base Path et saisissez le nom du modèle. Les modèles de prompt interrogent alors votre instance locale.
+- Connecter LM Studio avec le fournisseur Custom
+- Démarrez le serveur local de LM Studio, choisissez **Default (Custom)** et saisissez comme point de terminaison l\'adresse complète `http://localhost:1234/v1/chat/completions`, avec le nom du modèle. Sans réponse, essayez le fournisseur OpenAI Chat avec le Base Path `http://localhost:1234/v1`.
+- La température globale se trouve dans les réglages de Text Generator, dans les paramètres de modèle par défaut (0,7 par défaut). Pour un seul modèle de prompt, ajoutez à son frontmatter une ligne comme `temperature: 0.2`, qui remplace la valeur globale.
+- L\'installation du plugin ne demande ni compte ni clé API. Un fournisseur cloud exige sa propre clé API ; un serveur Ollama ou LM Studio local n\'exige que son adresse et un modèle.
+- **Le plugin Text Generator est gratuit** sous [licence MIT](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE), qui autorise l\'usage, la modification et la redistribution. Les coûts viennent du fournisseur d\'IA connecté : un modèle local coûte votre matériel et l\'élect
+- Modèle local (fournisseur Ollama, ou LM Studio via Custom)
+- Fournisseur cloud (OpenAI, Anthropic, Google, Mistral AI et autres)
+- Liste communautaire : aucun prix ; liste « core » : deux entrées payantes (20 US$, 2 US$)
+- Le code du plugin gère aussi des paquets de modèles payants achetés avec un compte text-gen.com. Le 13 décembre 2026, les huit entrées de la [liste communautaire](https://github.com/text-gen/text-generator-packages) n\'affichaient aucun prix ; la liste « core » comptait deux entrées payantes, dont u
+- Le chat agent explore le coffre ; la recherche auto en Quick Chat exige Plus
+- Fournisseur Ollama ; LM Studio via Custom ou un Base Path compatible OpenAI
+- Plugin gratuit ; vous payez vous-même le fournisseur cloud
+- Gratuit (vos clés ou local) ; Plus 14,99 US$/mois ; Supporter 349,99 US$ en une fois
+- Si votre flux de travail consiste à « exécuter le même type d\'invite à plusieurs reprises et déposer le résultat dans une note » — plans, résumés, titres — le système de modèles de Text Generator correspond directement à ce besoin. Si vous voulez un chat continu qui lit tout votre coffre et peut mo
+- Vous voulez des modèles locaux via Ollama, ou saisir vous-même l\'URL d\'un autre serveur ne vous gêne pas
+- Vous acceptez que la dernière mise à jour date du 6 août 2026 et testerez d\'abord le plugin avec votre version d\'Obsidian
+- Vous voulez chaque serveur local préconfiguré : LM Studio n\'a pas d\'entrée dédiée
+- Vous avez besoin de versions et de correctifs réguliers : aucune mise à jour depuis le 6 août 2026
+- La fiche de Text Generator figure dans le [Local LLM Software Directory](/fr/directory) ; les backends locaux sont décrits dans la [review Ollama](/fr/power-local-llm/ollama-review) et la [review LM Studio](/fr/power-local-llm/lm-studio-review) de PromptQuorum.
+- La plupart des problèmes de configuration viennent du mauvais fournisseur ou du mauvais format d\'adresse.
+- Erreur 1 : saisir la mauvaise adresse pour le fournisseur Ollama
+- Le fournisseur **Ollama** utilise l\'API propre à Ollama : son Base Path est `http://localhost:11434`, sans `/v1`. L\'adresse en `/v1` concerne les fournisseurs compatibles OpenAI.
+- Erreur 4 : saisir une simple URL de base comme point de terminaison Custom
+- Le champ du fournisseur Custom attend l\'adresse complète de la requête, par exemple `http://localhost:1234/v1/chat/completions`, et non seulement `http://localhost:1234/v1`.
+- Oui. Le plugin est gratuit sous licence MIT et ne demande aucune clé de licence. Des coûts distincts peuvent venir d\'un fournisseur d\'IA cloud que vous configurez, ou de paquets de modèles payants, pris en charge par le code du plugin ; les modèles locaux tournent sur votre matériel sans frais par
+- Oui. Un fournisseur Ollama est intégré (Base Path `http://localhost:11434`). D\'autres serveurs locaux comme LM Studio se connectent via le fournisseur Custom avec une URL complète.
+- La licence MIT, selon le propre LICENSE du plugin sur GitHub.
+- Son dépôt (github.com/nhaouari/obsidian-textgenerator-plugin) compte ${st.fr('text-generator')} étoiles GitHub.
+- Peut-être pas. La dernière mise à jour date du 6 août 2026 (0.8.11-beta) et la dernière version stable, v0.8.7, du 27 avril 2026. Vérifiez le dépôt pour du plus récent.
+- Où régler la température dans Text Generator ?
+- Dans les réglages du plugin, parmi les paramètres de modèle par défaut (0,7), ou par modèle de prompt avec une ligne `temperature:` dans son frontmatter, qui remplace la valeur globale.
+- Comment connecter Text Generator à LM Studio ?
+- Démarrez le serveur local de LM Studio, choisissez le fournisseur Default (Custom) et saisissez `http://localhost:1234/v1/chat/completions` comme point de terminaison, avec le nom du modèle.
+- Le manifeste du plugin : version, version minimale d\'Obsidian et compatibilité mobile.
+- Métadonnées du dépôt : licence, étoiles et date de la dernière mise à jour.
+- Historique officiel : la v0.8.7 (27 avril 2026) est la dernière version stable, la 0.8.11-beta (6 août 2026) la dernière bêta.
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- Liste des fournisseurs dans le code source
+- Le fichier qui enregistre les fournisseurs du plugin, dont Ollama.
+- https://www.obsidiancopilot.com/en/pricing
+- Tarifs de Copilot for Obsidian
+- Offres et prix utilisés dans la comparaison ci-dessus.
+- https://github.com/obsidianmd/obsidian-releases/blob/master/community-plugin-stats.json
+- Statistiques des plugins communautaires d\'Obsidian
+- Téléchargements par plugin, source du chiffre ci-dessus.
+- Text Generator (sitio complementario [text-gen.com](https://text-gen.com), código fuente en [github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)) es un plugin comunitario gratuito con licencia MIT para la app de notas [Obsidian](https://obsid
+- **Text Generator es un plugin de Obsidian gratuito con licencia MIT** que inserta en una nota texto generado por IA a partir de plantillas reutilizables. Para IA local incluye un proveedor Ollama y un proveedor Custom para servidores como LM Studio. La última versión estable es la v0.8.7 (27 de abri
+- Text Generator es un plugin de Obsidian gratuito con licencia MIT que inserta texto generado por IA en tus notas mediante plantillas reutilizables. Admite modelos locales: tiene un proveedor Ollama integrado y el proveedor Custom acepta una URL completa de endpoint, por ejemplo la dirección de chat 
+- Gratuito y de código abierto; licencia MIT, según el LICENSE propio del repositorio
+- Proveedores con nombre, entre otros: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI y Perplexity
+- Modelos locales: proveedor Ollama integrado o proveedor Custom con URL completa (LM Studio y similares)
+- ${st.es('text-generator')} estrellas en GitHub; unas 599.000 descargas según las estadísticas de plugins comunitarios de Obsidian
+- Última versión estable v0.8.7 (27 de abril de 2026); sin actualizaciones desde el 6 de agosto de 2026
+- Text Generator es un plugin de Obsidian gratuito con licencia MIT que inserta en las notas texto generado por IA desde plantillas reutilizables, con un proveedor Ollama integrado para modelos locales.
+- En lugar de escribir en una ventana de chat, ejecutas una plantilla (un prompt guardado con sus ajustes) sobre el texto seleccionado o la nota, y el resultado queda en el documento. Si eliges Ollama o apuntas el proveedor Custom a un servidor de tu equipo, el prompt va a ese modelo local y no a una 
+- Text Generator es gratuito y de código abierto; el propio [LICENSE](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE) del repositorio confirma la licencia MIT
+- Proveedores con nombre en la v0.8.7: entre otros, OpenAI, Anthropic, Google Gemini, PaLM, Ollama, HuggingFace, Mistral AI, Perplexity, Together AI y Azure OpenAI
+- Modelos locales: elige el proveedor [Ollama](https://ollama.com) o usa Custom con la URL completa para [LM Studio](https://lmstudio.ai) y servidores similares
+- [Repositorio en GitHub](https://github.com/nhaouari/obsidian-textgenerator-plugin): ${st.es('text-generator')} estrellas
+- Sin actualizaciones desde el 6 de agosto de 2026 (0.8.11-beta); la última versión estable, v0.8.7, es del 27 de abril de 2026
+- Inferencia local: sin motor propio. El plugin envía peticiones por HTTP a un servidor aparte como Ollama o LM Studio
+- Text Generator admite el uso local, pero no se limita a él: no necesitas cuenta en la nube si eliges Ollama o apuntas el proveedor Custom a un servidor de tu propio equipo.
+- Text Generator es un plugin comunitario independiente y de código abierto, distribuido en el catálogo de plugins comunitarios de Obsidian. La última versión estable es la **v0.8.7, publicada el 27 de abril de 2026**. Después salieron cuatro betas, la última **0.8.11-beta el 6 de agosto de 2026**, qu
+- El plugin ofrece proveedores con nombre para servicios en la nube como OpenAI, Anthropic y Google, un proveedor Ollama para modelos locales y un proveedor Custom para cualquier otro endpoint.
+- La última versión estable en la [página de versiones](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases). Sus notas mencionan una corrección para la generación sin streaming.
+- Las fechas proceden de la [página de versiones](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases) y del historial de commits. Al actualizar esta página no se encontró en la rama principal ninguna versión ni commit posterior al 6 de agosto de 2026.
+- **Proveedores con nombre**: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI y otros, cada uno con sus ajustes; los servicios en la nube requieren tu clave de API
+- **Proveedor Custom ("Default (Custom)")**: defines la URL completa del endpoint, las cabeceras y el cuerpo de la petición, para servidores sin entrada propia
+- **Configuración por frontmatter**: el frontmatter de una plantilla puede fijar modelo, temperatura y proveedor, así que cada plantilla puede usar un modelo distinto
+- Problema conocido en la nube: un issue abierto en GitHub ([#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)) informa de que el proveedor Chat Anthropic recibe errores HTTP 400 con los modelos Claude actuales. Revísalo antes de contar con Claude.
+- Ejemplos de uso: cinco formas de usar Text Generator
+- Estos son flujos de trabajo concretos basados en la documentación propia del plugin, no casos de uso hipotéticos. PromptQuorum no ha probado estos flujos de trabajo.
+- Conectar un servidor Ollama local
+- Con Ollama en marcha y un modelo descargado, abre los ajustes de Text Generator, elige el proveedor **Ollama**, pon `http://localhost:11434` (sin `/v1`) como Base Path y escribe el nombre del modelo. Las plantillas enviarán sus peticiones a tu Ollama local.
+- Conectar LM Studio con el proveedor Custom
+- Inicia el servidor local en LM Studio, elige **Default (Custom)** y escribe como endpoint la dirección completa `http://localhost:1234/v1/chat/completions` y el nombre del modelo. Si no hay respuesta, prueba el proveedor OpenAI Chat con Base Path `http://localhost:1234/v1`.
+- La temperatura global está en los ajustes de Text Generator, en los parámetros de modelo predeterminados (0.7 por defecto). Para una sola plantilla, añade a su frontmatter una línea como `temperature: 0.2`, que sustituye el valor global.
+- Instalar el plugin no requiere cuenta ni clave de API. Un proveedor en la nube necesita su propia clave; un servidor local de Ollama o LM Studio solo su dirección y un modelo.
+- **El plugin Text Generator es gratuito** bajo la [licencia MIT](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE), que permite usarlo, modificarlo y redistribuirlo. Los costes vienen del proveedor de IA que conectes: un modelo local cuesta tu hardware y electricidad; un 
+- Modelo local (proveedor Ollama, o LM Studio vía Custom)
+- Proveedor en la nube (OpenAI, Anthropic, Google, Mistral AI y otros)
+- Lista comunitaria: sin precios; lista core: dos entradas de pago (20 US$, 2 US$)
+- El código del plugin también admite paquetes de plantillas de pago comprados con una cuenta de text-gen.com. El 13 de diciembre de 2026, las ocho entradas de la [lista comunitaria](https://github.com/text-gen/text-generator-packages) no tenían precio; la lista core tenía dos entradas de pago, una de
+- El chat agente busca en tu bóveda; la búsqueda automática en Quick Chat requiere Plus
+- Proveedor Ollama; LM Studio vía Custom o un Base Path compatible con OpenAI
+- Plugin gratuito; el proveedor en la nube lo pagas tú
+- Gratis con tus claves o local; Plus 14,99 US$/mes; Supporter 349,99 US$ en un solo pago
+- Si su flujo de trabajo consiste en "ejecutar el mismo tipo de prompt repetidamente y volcar el resultado en una nota" — esquemas, resúmenes, títulos —, el sistema de plantillas de Text Generator encaja directamente con esa necesidad. Si quiere un chat continuo que lea todo su vault y pueda editar ar
+- Quieres modelos locales con Ollama o no te importa escribir la URL de otro servidor
+- Aceptas que la última actualización es del 6 de agosto de 2026 y lo probarás antes con tu versión de Obsidian
+- Quieres todos los servidores locales preconfigurados: LM Studio no tiene entrada propia
+- Necesitas versiones y correcciones continuas: no hay actualizaciones desde el 6 de agosto de 2026
+- Consulta la ficha de Text Generator en el [Local LLM Software Directory](/es/directory) y las reseñas de [Ollama](/es/power-local-llm/ollama-review) y [LM Studio](/es/power-local-llm/lm-studio-review) de PromptQuorum sobre los backends locales.
+- La mayoría de los problemas de configuración vienen de elegir el proveedor equivocado o el formato de dirección incorrecto.
+- Error 1: poner la dirección equivocada en el proveedor Ollama
+- El proveedor **Ollama** usa la API propia de Ollama, por lo que su Base Path es `http://localhost:11434` sin `/v1`. La dirección con `/v1` es para proveedores compatibles con OpenAI.
+- Error 4: escribir solo una URL base como endpoint Custom
+- El campo del proveedor Custom espera la dirección completa de la petición, por ejemplo `http://localhost:1234/v1/chat/completions`, no solo `http://localhost:1234/v1`.
+- Sí. El plugin es gratuito con licencia MIT y no requiere clave de licencia. Puede haber costes aparte por un proveedor de IA en la nube que configures o por paquetes de plantillas de pago, que el código del plugin admite; los modelos locales se ejecutan en tu hardware sin coste por token.
+- Sí. Tiene un proveedor Ollama integrado (Base Path `http://localhost:11434`). Otros servidores locales como LM Studio se conectan con el proveedor Custom y una URL completa.
+- La licencia MIT, según el propio LICENSE del plugin en GitHub.
+- Su repositorio (github.com/nhaouari/obsidian-textgenerator-plugin) tiene ${st.es('text-generator')} estrellas en GitHub.
+- Puede que no. La última actualización fue el 6 de agosto de 2026 (0.8.11-beta) y la última versión estable, v0.8.7, del 27 de abril de 2026. Revisa el repositorio por si hay algo más nuevo.
+- ¿Dónde se ajusta la temperatura en Text Generator?
+- En los ajustes del plugin, en los parámetros de modelo predeterminados (0.7), o por plantilla con una línea `temperature:` en su frontmatter, que sustituye el valor global.
+- ¿Cómo conecto Text Generator con LM Studio?
+- Inicia el servidor local de LM Studio, elige el proveedor Default (Custom) y escribe `http://localhost:1234/v1/chat/completions` como endpoint, junto con el nombre del modelo.
+- El manifiesto del plugin: versión, versión mínima de Obsidian y compatibilidad móvil.
+- Metadatos del repositorio: licencia, estrellas y fecha de la última actualización.
+- Historial oficial: la v0.8.7 (27 de abril de 2026) es la última versión estable; la 0.8.11-beta (6 de agosto de 2026), la última beta.
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- Lista de proveedores en el código fuente
+- El archivo que registra los proveedores del plugin, incluido Ollama.
+- https://www.obsidiancopilot.com/en/pricing
+- Precios de Copilot for Obsidian
+- Planes y precios usados en la comparación anterior.
+- https://github.com/obsidianmd/obsidian-releases/blob/master/community-plugin-stats.json
+- Estadísticas de plugins comunitarios de Obsidian
+- Descargas por plugin, fuente de la cifra anterior.
+- Text Generator (site complementar [text-gen.com](https://text-gen.com), código-fonte em [github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)) é um plugin comunitário gratuito sob licença MIT para o app de notas [Obsidian](https://obsidian.md)
+- **Text Generator é um plugin gratuito para Obsidian sob licença MIT** que insere na nota texto gerado por IA a partir de modelos reutilizáveis. Para IA local, ele tem um provedor Ollama integrado e um provedor Custom para servidores como o LM Studio. A versão estável mais recente é a v0.8.7 (27 de a
+- Text Generator é um plugin gratuito para Obsidian sob licença MIT que insere texto gerado por IA nas notas com modelos reutilizáveis. Ele aceita modelos locais: há um provedor Ollama integrado, e o provedor Custom aceita a URL completa do endpoint, por exemplo o endereço de chat completions de um se
+- Gratuito e de código aberto; licença MIT, segundo o LICENSE próprio do repositório
+- Provedores nomeados, entre outros: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI e Perplexity
+- Modelos locais: provedor Ollama integrado ou provedor Custom com URL completa (LM Studio e similares)
+- ${st.pt('text-generator')} estrelas no GitHub; cerca de 599 mil downloads nas estatísticas de plugins comunitários do Obsidian
+- Versão estável mais recente v0.8.7 (27 de abril de 2026); sem atualização desde 6 de agosto de 2026
+- Text Generator é um plugin gratuito para Obsidian sob licença MIT que insere nas notas texto gerado por IA a partir de modelos reutilizáveis, com um provedor Ollama integrado para modelos locais.
+- Em vez de digitar numa janela de chat, você executa um modelo (um prompt salvo com suas configurações) sobre o texto selecionado ou a nota, e o resultado entra no documento. Se você escolher o Ollama ou apontar o provedor Custom para um servidor no seu computador, o prompt vai para esse modelo local
+- O Text Generator é gratuito e de código aberto; o próprio [LICENSE](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE) do repositório confirma a licença MIT
+- Provedores nomeados na v0.8.7: entre outros, OpenAI, Anthropic, Google Gemini, PaLM, Ollama, HuggingFace, Mistral AI, Perplexity, Together AI e Azure OpenAI
+- Modelos locais: escolha o provedor [Ollama](https://ollama.com) ou use o Custom com URL completa para o [LM Studio](https://lmstudio.ai) e servidores similares
+- [Repositório no GitHub](https://github.com/nhaouari/obsidian-textgenerator-plugin): ${st.pt('text-generator')} estrelas
+- Sem atualização desde 6 de agosto de 2026 (0.8.11-beta); a versão estável mais recente, v0.8.7, é de 27 de abril de 2026
+- Inferência local: sem motor próprio. O plugin envia requisições por HTTP a um servidor separado, como Ollama ou LM Studio
+- Text Generator permite uso local, mas não se limita a ele: não é preciso conta na nuvem se você escolher o Ollama ou apontar o provedor Custom para um servidor no seu computador.
+- Text Generator é um plugin comunitário independente e de código aberto, distribuído no catálogo de plugins comunitários do Obsidian. A versão estável mais recente é a **v0.8.7, publicada em 27 de abril de 2026**. Depois vieram quatro betas, a última a **0.8.11-beta em 6 de agosto de 2026**, data que
+- O plugin tem provedores nomeados para serviços em nuvem como OpenAI, Anthropic e Google, um provedor Ollama para modelos locais e um provedor Custom para qualquer outro endpoint.
+- A versão estável mais recente na [página de versões](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases). As notas citam uma correção para a geração sem streaming.
+- As datas vêm da [página de versões](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases) e do histórico de commits. Na atualização desta página, não foi encontrada no branch principal nenhuma versão nem commit posterior a 6 de agosto de 2026.
+- **Provedores nomeados**: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI e outros, cada um com suas configurações; serviços em nuvem exigem sua chave de API
+- **Provedor Custom ("Default (Custom)")**: você define a URL completa do endpoint, os cabeçalhos e o corpo da requisição, para servidores sem entrada própria
+- **Configuração por frontmatter**: o frontmatter de um modelo pode definir modelo de IA, temperatura e provedor, permitindo um modelo de IA diferente por tarefa
+- Problema conhecido na nuvem: uma issue aberta no GitHub ([#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)) relata que o provedor Chat Anthropic recebe erros HTTP 400 com os modelos Claude atuais. Confira antes de contar com o Claude.
+- Exemplos de uso: cinco formas de usar o Text Generator
+- Estes são fluxos de trabalho concretos baseados na documentação própria do plugin, não casos de uso hipotéticos. A PromptQuorum não testou esses fluxos de trabalho.
+- Conectar um servidor Ollama local
+- Com o Ollama rodando e um modelo baixado, abra as configurações do Text Generator, escolha o provedor **Ollama**, informe `http://localhost:11434` (sem `/v1`) como Base Path e digite o nome do modelo. Os modelos de prompt passam a usar o seu Ollama local.
+- Conectar o LM Studio pelo provedor Custom
+- Inicie o servidor local no LM Studio, escolha **Default (Custom)** e informe como endpoint o endereço completo `http://localhost:1234/v1/chat/completions`, com o nome do modelo. Sem resposta, tente o provedor OpenAI Chat com Base Path `http://localhost:1234/v1`.
+- A temperatura global fica nas configurações do Text Generator, nos parâmetros padrão do modelo (0,7 por padrão). Para um único modelo de prompt, acrescente ao frontmatter uma linha como `temperature: 0.2`, que substitui o valor global.
+- Instalar o plugin não exige conta nem chave de API. Um provedor em nuvem precisa da própria chave; um servidor local do Ollama ou LM Studio só precisa do endereço e de um modelo.
+- **O plugin Text Generator é gratuito** sob a [licença MIT](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE), que permite usar, modificar e redistribuir. Os custos vêm do provedor de IA conectado: um modelo local custa seu hardware e energia; um provedor em nuvem cobra d
+- Modelo local (provedor Ollama, ou LM Studio via Custom)
+- Provedor em nuvem (OpenAI, Anthropic, Google, Mistral AI e outros)
+- Lista comunitária: sem preços; lista core: duas entradas pagas (US$ 20 e US$ 2)
+- O código do plugin também aceita pacotes de modelos pagos, comprados com uma conta text-gen.com. Em 13 de dezembro de 2026, as oito entradas da [lista comunitária](https://github.com/text-gen/text-generator-packages) não tinham preço; a lista core tinha duas entradas pagas, uma delas nomeada como pa
+- O chat agente pesquisa o cofre; a busca automática no Quick Chat exige o Plus
+- Provedor Ollama; LM Studio via Custom ou um Base Path compatível com OpenAI
+- Plugin gratuito; o provedor em nuvem é pago por você
+- Grátis com suas chaves ou local; Plus US$ 14,99/mês; Supporter US$ 349,99 uma vez
+- Se seu fluxo de trabalho consiste em "executar o mesmo tipo de prompt repetidamente e jogar o resultado em uma nota" — esboços, resumos, títulos —, o sistema de modelos do Text Generator atende exatamente a essa necessidade. Se você quer um chat contínuo que leia todo o seu cofre e possa editar arqu
+- Você quer modelos locais com o Ollama ou não se importa em digitar a URL de outro servidor
+- Você aceita que a última atualização é de 6 de agosto de 2026 e vai testar antes na sua versão do Obsidian
+- Você quer todo servidor local pré-configurado: o LM Studio não tem entrada própria
+- Você precisa de versões e correções contínuas: não há atualização desde 6 de agosto de 2026
+- Veja a ficha do Text Generator no [Local LLM Software Directory](/pt/directory) e as análises de [Ollama](/pt/power-local-llm/ollama-review) e [LM Studio](/pt/power-local-llm/lm-studio-review) da PromptQuorum sobre os backends locais.
+- A maioria dos problemas de configuração vem do provedor errado ou do formato de endereço errado.
+- Erro 1: informar o endereço errado no provedor Ollama
+- O provedor **Ollama** usa a API própria do Ollama, então o Base Path é `http://localhost:11434`, sem `/v1`. O endereço com `/v1` é para provedores compatíveis com OpenAI.
+- Erro 4: informar só uma URL base como endpoint Custom
+- O campo do provedor Custom espera o endereço completo da requisição, por exemplo `http://localhost:1234/v1/chat/completions`, não apenas `http://localhost:1234/v1`.
+- Sim. O plugin é gratuito sob a licença MIT e não exige chave de licença. Pode haver custos à parte de um provedor de IA na nuvem que você configurar ou de pacotes de modelos pagos, que o código do plugin aceita; modelos locais rodam no seu hardware sem custo por token.
+- Sim. Há um provedor Ollama integrado (Base Path `http://localhost:11434`). Outros servidores locais, como o LM Studio, conectam-se pelo provedor Custom com a URL completa.
+- A licença MIT, segundo o próprio LICENSE do plugin no GitHub.
+- O repositório (github.com/nhaouari/obsidian-textgenerator-plugin) tem ${st.pt('text-generator')} estrelas no GitHub.
+- Talvez não. A última atualização foi em 6 de agosto de 2026 (0.8.11-beta) e a versão estável mais recente, v0.8.7, é de 27 de abril de 2026. Veja no repositório se há algo mais novo.
+- Onde ajusto a temperatura no Text Generator?
+- Nas configurações do plugin, nos parâmetros padrão do modelo (0,7), ou por modelo de prompt com uma linha `temperature:` no frontmatter, que substitui o valor global.
+- Como conecto o Text Generator ao LM Studio?
+- Inicie o servidor local do LM Studio, escolha o provedor Default (Custom) e informe `http://localhost:1234/v1/chat/completions` como endpoint, com o nome do modelo.
+- O manifesto do plugin: versão, versão mínima do Obsidian e compatibilidade móvel.
+- Metadados do repositório: licença, estrelas e data da última atualização.
+- Histórico oficial: a v0.8.7 (27 de abril de 2026) é a versão estável mais recente; a 0.8.11-beta (6 de agosto de 2026), a última beta.
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- Lista de provedores no código-fonte
+- O arquivo que registra os provedores do plugin, incluindo o Ollama.
+- https://www.obsidiancopilot.com/en/pricing
+- Preços do Copilot for Obsidian
+- Planos e preços usados na comparação acima.
+- https://github.com/obsidianmd/obsidian-releases/blob/master/community-plugin-stats.json
+- Estatísticas de plugins comunitários do Obsidian
+- Downloads por plugin, fonte do número acima.
+- Text Generator（紹介サイトは[text-gen.com](https://text-gen.com)、ソースコードは[github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)）は、Noureddine Haouari氏が開発する、ノートアプリ[Obsidian](https://obsidian.md)向けの無料・MITライセンスのコミュニティプラグインです。再利用できるテンプレートから、AI生成テキストをノートに直接書
+- **Text Generatorは、無料・MITライセンスのObsidianプラグインです。** 再利用できるテンプレートから、AI生成テキストをノートに挿入します。ローカルAI向けには、Ollamaプロバイダーを内蔵し、LM StudioなどのサーバーにはCustomプロバイダーを使います。最新の安定版はv0.8.7（2026年4月27日）です。最後の更新は2026年8月6日のベータ版0.8.11-betaで、保守が止まっている可能性があります。利用前に[リリースページ](https://github.com/nhaouari/obsidian-textgenerator-plugin/re
+- Text Generatorは、再利用できるテンプレートでAI生成テキストをノートに挿入する、無料・MITライセンスのObsidianプラグインです。ローカルモデルに対応しています。Ollamaプロバイダーを内蔵し、CustomプロバイダーにはローカルのLM Studioサーバーのchat completionsアドレスなど、完全なエンドポイントURLを指定できます。
+- 無料でオープンソース。リポジトリ自身のLICENSEによればMITライセンス
+- 名前付きプロバイダー：OpenAI、Anthropic、Google Gemini、Ollama、HuggingFace、Mistral AI、Perplexityなど
+- ローカルモデル：内蔵のOllamaプロバイダー、または完全なURLを指定するCustomプロバイダー（LM Studioなど）
+- GitHubスター${st.ja('text-generator')}。Obsidianのコミュニティプラグイン統計ではダウンロード約59.9万件
+- 最新の安定版はv0.8.7（2026年4月27日）。2026年8月6日以降の更新はありません
+- Text Generatorは、再利用できるテンプレートからAI生成テキストをノートに挿入する無料・MITライセンスのObsidianプラグインで、ローカルモデル用のOllamaプロバイダーを内蔵しています。
+- チャット欄に入力する代わりに、テンプレート（設定を含む保存済みプロンプト）を選択テキストやノートに実行すると、結果が文書に書き込まれます。Ollamaを選ぶか、Customプロバイダーを自分のPC上のサーバーに向ければ、プロンプトはクラウドAPIではなくローカルモデルに送られます。
+- Text Generatorは無料でオープンソース。リポジトリ自身の[LICENSE](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE)がMITライセンスを確認
+- v0.8.7の名前付きプロバイダー：OpenAI、Anthropic、Google Gemini、PaLM、Ollama、HuggingFace、Mistral AI、Perplexity、Together AI、Azure OpenAIなど
+- ローカルモデル：[Ollama](https://ollama.com)プロバイダーを選ぶか、[LM Studio](https://lmstudio.ai)などはCustomに完全なURLを指定します
+- [GitHubリポジトリ](https://github.com/nhaouari/obsidian-textgenerator-plugin)：スター${st.ja('text-generator')}
+- 2026年8月6日（0.8.11-beta）以降の更新はありません。最新の安定版v0.8.7は2026年4月27日公開です
+- ローカル推論：独自の推論エンジンは同梱していません。OllamaやLM Studioなど別に起動したサーバーへHTTPでリクエストを送ります
+- Text Generatorはローカル対応ですが、ローカル専用ではありません。Ollamaを選ぶか、Customプロバイダーを自分のPC上のサーバーに向ければ、クラウドのアカウントは不要です。
+- Text Generatorは独立したオープンソースのコミュニティプラグインで、Obsidianのコミュニティプラグインカタログから配布されています。最新の安定版は**2026年4月27日公開のv0.8.7**です。その後ベータ版が4つ出て、最後は**2026年8月6日の0.8.11-beta**です。これは[リポジトリ](https://github.com/nhaouari/obsidian-textgenerator-plugin)の最終変更日でもあります。
+- OpenAI、Anthropic、Googleなどのクラウドサービス向けの名前付きプロバイダー、ローカルモデル向けのOllamaプロバイダー、その他のエンドポイント向けのCustomプロバイダーがあります。
+- [リリースページ](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)の最新安定版です。リリースノートには、ストリーミングなしの生成の不具合修正が記載されています。
+- 日付は[リリースページ](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)とコミット履歴に基づきます。このページの更新時点で、デフォルトブランチに2026年8月6日より後のリリースやコミットは見つかりませんでした。
+- **名前付きプロバイダー**：OpenAI、Anthropic、Google Gemini、Ollama、HuggingFace、Mistral AIなど。それぞれ個別の設定があり、クラウドサービスにはAPIキーが必要です
+- **Customプロバイダー（「Default (Custom)」）**：専用の項目がないサーバー向けに、完全なエンドポイントURL、ヘッダー、リクエスト本文を設定します
+- **frontmatter設定**：テンプレートのfrontmatterでモデル、temperature、プロバイダーを指定でき、テンプレートごとに別のモデルを使えます
+- クラウド側の既知の問題：未解決のGitHub Issue（[#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)）で、Chat Anthropicプロバイダーが現行のClaudeモデルでHTTP 400エラーになると報告されています。Claudeを使う予定なら事前に確認してください。
+- 使用例：Text Generatorの5つの使い方
+- これらはプラグインの文書化された機能に基づく具体的なワークフローであり、仮説的な使用例ではありません。PromptQuorumはこれらの手順を検証していません。
+- Ollamaを起動してモデルを取得したら、Text Generatorの設定で**Ollama**プロバイダーを選び、Base Pathに`http://localhost:11434`（`/v1`なし）、続けてモデル名を入力します。以後、テンプレートはローカルのOllamaにリクエストを送ります。
+- CustomプロバイダーでLM Studioに接続する
+- LM Studioでローカルサーバーを起動し、**Default (Custom)**を選んで、エンドポイントに完全なアドレス`http://localhost:1234/v1/chat/completions`とモデル名を入力します。応答がない場合は、OpenAI ChatプロバイダーのBase Pathに`http://localhost:1234/v1`を指定してみてください。
+- 全体のtemperatureは、Text Generatorの設定内のデフォルトのモデルパラメーターにあります（初期値0.7）。特定のテンプレートだけ変える場合は、frontmatterに`temperature: 0.2`のような行を追加すると、全体の値より優先されます。
+- プラグインのインストールにアカウントやAPIキーは不要です。クラウドプロバイダーにはそのAPIキーが、ローカルのOllamaやLM Studioにはアドレスとモデルだけが必要です。
+- **Text Generatorプラグインは無料**で、[MITライセンス](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE)により利用、改変、再配布ができます。費用は接続するAIプロバイダー次第です。ローカルモデルは自分のハードウェアと電気代、クラウドは各社からの直接請求です。
+- ローカルモデル（Ollamaプロバイダー、またはCustom経由のLM Studio）
+- クラウドプロバイダー（OpenAI、Anthropic、Google、Mistral AIなど）
+- コミュニティ一覧は価格表示なし。core一覧に有料項目が2件（20米ドル、2米ドル）
+- プラグインのコードは、text-gen.comのアカウントで購入する有料テンプレートパッケージにも対応しています。2026年12月13日時点で、コミュニティの[パッケージ一覧](https://github.com/text-gen/text-generator-packages)の8件に価格はなく、core一覧には有料項目が2件あり、1件はテスト用の名称でした。
+- エージェントチャットが保管庫を検索。Quick Chatの自動検索にはPlusが必要
+- Ollamaプロバイダー。LM StudioはCustomかOpenAI互換のBase Pathで接続
+- 自分のキーかローカルなら無料。Plus月額14.99米ドル、Supporter買い切り349.99米ドル
+- 「同じ種類のプロンプトを繰り返し実行し、結果をノートに落とし込む」——アウトライン、要約、タイトル——というワークフローであれば、Text Generatorのテンプレートシステムがまさに直接合致します。ボールト全体を読み取り、複数ステップでファイルを編集できる継続的なチャットが欲しい場合は、代わりに[Copilot for Obsidianの完全レビュー](/ja/power-local-llm/copilot-for-obsidian-review)を参照してください。Copilotの価格は、2026年12月13日時点の[obsidiancopilot.com](https://www.o
+- Ollamaでローカルモデルを使いたい、または他のサーバーのURLを自分で入力できる
+- 最終更新が2026年8月6日であることを理解し、自分のObsidianのバージョンで先に試す
+- すべてのローカルサーバーが設定済みであってほしい場合：LM Studio専用の項目はありません
+- 継続的なリリースや修正が必要な場合：2026年8月6日以降、更新は公開されていません
+- Text Generatorのディレクトリ掲載は[Local LLM Software Directory](/ja/directory)にあります。接続先のローカルバックエンドは、PromptQuorumの[Ollamaレビュー](/ja/power-local-llm/ollama-review)と[LM Studioレビュー](/ja/power-local-llm/lm-studio-review)を参照してください。
+- 設定のつまずきの多くは、プロバイダーの選び間違いか、アドレスの書式の誤りが原因です。
+- よくある間違い1：Ollamaプロバイダーに誤ったアドレスを入れる
+- **Ollama**プロバイダーはOllama独自のAPIを使うため、Base Pathは`/v1`なしの`http://localhost:11434`です。`/v1`付きのアドレスはOpenAI互換プロバイダー用です。
+- よくある間違い4：CustomのエンドポイントにベースURLだけを入れる
+- Customプロバイダーのエンドポイント欄には、`http://localhost:1234/v1`だけでなく、`http://localhost:1234/v1/chat/completions`のような完全なアドレスが必要です。
+- はい。プラグインはMITライセンスで無料で、ライセンスキーは不要です。別途の費用は、設定するクラウドAIプロバイダーや、プラグインのコードが対応する有料テンプレートパッケージで生じることがあります。ローカルモデルはトークン課金なしで自分のハードウェア上で動作します。
+- はい。Ollamaプロバイダーを内蔵しています（Base Pathは`http://localhost:11434`）。LM Studioなど他のローカルサーバーは、完全なURLを指定したCustomプロバイダーで接続できます。
+- GitHub上のプラグイン自身のLICENSEによれば、MITライセンスです。
+- リポジトリ（github.com/nhaouari/obsidian-textgenerator-plugin）のGitHubスター数は${st.ja('text-generator')}です。
+- 保守されていない可能性があります。最終更新は2026年8月6日（0.8.11-beta）、最新の安定版v0.8.7は2026年4月27日です。より新しいものがないかリポジトリを確認してください。
+- Text Generatorのtemperatureはどこで設定しますか？
+- プラグイン設定のデフォルトのモデルパラメーター（初期値0.7）か、テンプレートのfrontmatterの`temperature:`行で設定します。後者が全体の値より優先されます。
+- Text GeneratorをLM Studioに接続するには？
+- LM Studioのローカルサーバーを起動し、Default (Custom)プロバイダーを選び、エンドポイントに`http://localhost:1234/v1/chat/completions`とモデル名を入力します。
+- プラグインのマニフェスト：バージョン、必要な最低Obsidianバージョン、モバイル対応。
+- リポジトリのメタデータ：ライセンス、スター数、最終更新日。
+- 公式リリース履歴：最新の安定版はv0.8.7（2026年4月27日）、最新のベータ版は0.8.11-beta（2026年8月6日）です。
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- Ollamaを含むプロバイダーを登録しているファイルです。
+- https://www.obsidiancopilot.com/en/pricing
+- https://github.com/obsidianmd/obsidian-releases/blob/master/community-plugin-stats.json
+- プラグイン別のダウンロード数。上記の数値の出典です。
+- Text Generator（配套网站[text-gen.com](https://text-gen.com)，源代码见[github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)）是面向笔记应用[Obsidian](https://obsidian.md)的免费、MIT许可社区插件，由Noureddine Haouari开发。它通过可复用模板把AI生成的文本直接写入笔记，提供OpenAI、Anthropic、Google Gemini
+- **Text Generator是一款免费、MIT许可的Obsidian插件**，通过可复用模板把AI生成的文本插入笔记。本地AI方面，它内置Ollama提供商，LM Studio等服务器可用Custom提供商连接。最新稳定版是v0.8.7（2026年4月27日）。最后一次更新是2026年8月6日的测试版0.8.11-beta，项目可能已停止维护，依赖它之前请查看[发布页面](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)。其[仓库](https://github.com/nhaouari/obsidian
+- Text Generator是一款免费、MIT许可的Obsidian插件，用可复用模板把AI生成的文本插入笔记。它支持本地模型：内置Ollama提供商，Custom提供商可填写完整的端点URL，例如本地LM Studio服务器的chat completions地址。
+- 免费且开源；根据仓库自身的LICENSE为MIT许可
+- 命名提供商包括OpenAI、Anthropic、Google Gemini、Ollama、HuggingFace、Mistral AI和Perplexity等
+- 本地模型：内置Ollama提供商，或用填写完整URL的Custom提供商（LM Studio等）
+- GitHub星标${st.zh('text-generator')}个；Obsidian社区插件统计显示下载量约59.9万次
+- 最新稳定版v0.8.7（2026年4月27日）；2026年8月6日以来没有更新
+- Text Generator是一款免费、MIT许可的Obsidian插件，通过可复用模板把AI生成的文本插入笔记，内置用于本地模型的Ollama提供商。
+- 它不是让你在聊天框里输入，而是对所选文本或笔记运行一个模板（带设置的已保存提示词），结果直接写进文档。如果选择Ollama，或把Custom提供商指向你电脑上的服务器，提示词会发给这个本地模型，而不是云端API。
+- Text Generator免费且开源；仓库自身的[LICENSE](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE)确认为MIT许可
+- v0.8.7的命名提供商包括OpenAI、Anthropic、Google Gemini、PaLM、Ollama、HuggingFace、Mistral AI、Perplexity、Together AI和Azure OpenAI等
+- 本地模型：选择[Ollama](https://ollama.com)提供商；[LM Studio](https://lmstudio.ai)等则在Custom中填写完整URL
+- [GitHub仓库](https://github.com/nhaouari/obsidian-textgenerator-plugin)：${st.zh('text-generator')}个星标
+- 2026年8月6日（0.8.11-beta）以来没有更新；最新稳定版v0.8.7发布于2026年4月27日
+- 本地推理：插件不自带推理引擎，而是通过HTTP向单独运行的服务器（如Ollama或LM Studio）发送请求
+- Text Generator支持本地运行，但并非只能本地运行：选择Ollama，或把Custom提供商指向自己电脑上的服务器，就不需要云端账号。
+- Text Generator是一款独立的开源社区插件，通过Obsidian社区插件目录分发。最新稳定版是**2026年4月27日发布的v0.8.7**。之后有四个测试版，最后一个是**2026年8月6日的0.8.11-beta**，这也是[仓库](https://github.com/nhaouari/obsidian-textgenerator-plugin)最后一次变更的日期。
+- 插件为OpenAI、Anthropic、Google等云服务提供命名提供商，为本地模型提供Ollama提供商，其他端点则用Custom提供商。
+- [发布页面](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)上的最新稳定版。发布说明提到修复了非流式环境下的生成问题。
+- 日期来自[发布页面](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)和提交历史。本页更新时，默认分支上没有发现2026年8月6日之后的版本或提交。
+- **命名提供商**：OpenAI、Anthropic、Google Gemini、Ollama、HuggingFace、Mistral AI等，各有独立设置；云服务需要你的API密钥
+- **Custom提供商（“Default (Custom)”）**：为没有专门条目的服务器设置完整端点URL、请求头和请求体
+- **frontmatter配置**：模板的frontmatter可指定模型、温度和提供商，不同模板可使用不同模型
+- 云端已知问题：一个未关闭的GitHub问题（[#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)）称，Chat Anthropic提供商调用当前Claude模型时返回HTTP 400错误。打算使用Claude前请先查看。
+- 这些是基于插件自身文档化功能的具体工作流程，而非假设性用例。PromptQuorum未测试过这些流程。
+- Ollama运行并拉取模型后，在Text Generator设置中选择**Ollama**提供商，Base Path填`http://localhost:11434`（不带`/v1`），再填写模型名称。之后模板会把请求发给本地Ollama。
+- 在LM Studio中启动本地服务器，选择**Default (Custom)**，端点填写完整地址`http://localhost:1234/v1/chat/completions`并填写模型名称。如果没有响应，可改用OpenAI Chat提供商，Base Path填`http://localhost:1234/v1`。
+- 全局温度位于Text Generator设置的默认模型参数中（默认0.7）。如只想改某个模板，在其frontmatter中加一行`temperature: 0.2`即可覆盖全局值。
+- 安装插件不需要账号或API密钥。云端提供商需要各自的API密钥；本地Ollama或LM Studio只需地址和模型。
+- **Text Generator插件免费**，采用[MIT许可证](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE)，允许使用、修改和再分发。费用取决于连接的AI提供商：本地模型只需自己的硬件和电费，云端提供商直接向你收费。
+- 本地模型（Ollama提供商，或经Custom连接LM Studio）
+- 云端提供商（OpenAI、Anthropic、Google、Mistral AI等）
+- 社区列表未标价格；core列表有两个付费条目（20美元、2美元）
+- 插件代码还支持用text-gen.com账号购买付费模板包。截至2026年12月13日，社区[模板包列表](https://github.com/text-gen/text-generator-packages)的8个条目均无价格；core列表有两个付费条目，其中一个名称为测试包。
+- 代理聊天可搜索仓库；Quick Chat中的自动检索需要Plus
+- Ollama提供商；LM Studio经Custom或OpenAI兼容Base Path连接
+- 自带密钥或本地模型免费；Plus每月14.99美元；Supporter一次性349.99美元
+- 如果你的工作流程是"反复运行同一类提示，并将结果放入笔记"——大纲、摘要、标题——Text Generator的模板系统正好直接满足这一需求。如果你想要一个能读取整个知识库、并能分多个步骤编辑文件的持续聊天，请改为查看[Copilot for Obsidian的完整评测](/zh/power-local-llm/copilot-for-obsidian-review)。Copilot价格以[obsidiancopilot.com](https://www.obsidiancopilot.com/en/pricing)在2026年12月13日的标价为准。
+- 你想通过Ollama使用本地模型，或愿意自己填写其他服务器的URL
+- 你接受最后一次更新是2026年8月6日，并会先用自己的Obsidian版本测试
+- 你希望所有本地服务器都已预先配置：LM Studio没有专门条目
+- 你需要持续的版本和修复：2026年8月6日以来没有发布更新
+- Text Generator的目录条目见[Local LLM Software Directory](/zh/directory)；本地后端请参阅PromptQuorum的[Ollama评测](/zh/power-local-llm/ollama-review)和[LM Studio评测](/zh/power-local-llm/lm-studio-review)。
+- **Ollama**提供商使用Ollama自己的API，Base Path应为不带`/v1`的`http://localhost:11434`。带`/v1`的地址用于OpenAI兼容提供商。
+- Custom提供商的端点字段需要完整请求地址，例如`http://localhost:1234/v1/chat/completions`，而不只是`http://localhost:1234/v1`。
+- 是的。插件以MIT许可证免费提供，无需许可证密钥。另外的费用可能来自你配置的云端AI提供商，或插件代码支持的付费模板包；本地模型在自己的硬件上运行，没有按token计费。
+- 支持。它内置Ollama提供商（Base Path为`http://localhost:11434`）。LM Studio等其他本地服务器可用填写完整URL的Custom提供商连接。
+- 根据GitHub上插件自身的LICENSE，为MIT许可。
+- 其仓库（github.com/nhaouari/obsidian-textgenerator-plugin）有${st.zh('text-generator')}个GitHub星标。
+- 可能没有。最后一次更新是2026年8月6日（0.8.11-beta），最新稳定版v0.8.7发布于2026年4月27日。请查看仓库是否有更新内容。
+- 在插件设置的默认模型参数中（默认0.7），或在模板frontmatter中用一行`temperature:`单独设置，后者覆盖全局值。
+- 如何把Text Generator连接到LM Studio？
+- 启动LM Studio本地服务器，选择Default (Custom)提供商，端点填写`http://localhost:1234/v1/chat/completions`并填写模型名称。
+- 插件清单：版本、所需最低Obsidian版本和移动端兼容性。
+- 官方发布记录：最新稳定版为v0.8.7（2026年4月27日），最新测试版为0.8.11-beta（2026年8月6日）。
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- https://www.obsidiancopilot.com/en/pricing
+- https://github.com/obsidianmd/obsidian-releases/blob/master/community-plugin-stats.json
+- Text Generator (الموقع المرافق [text-gen.com](https://text-gen.com)، والشيفرة المصدرية على [github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin)) إضافة مجتمعية مجانية برخصة MIT لتطبيق الملاحظات [Obsidian](https://obsidian.md)، طوّرها Noureddin
+- **Text Generator إضافة Obsidian مجانية برخصة MIT** تُدرج في الملاحظة نصًا مولّدًا بالذكاء الاصطناعي من قوالب قابلة لإعادة الاستخدام. للذكاء الاصطناعي المحلي تتضمن مزوّد Ollama مدمجًا، ومزوّد Custom لخوادم مثل LM Studio. أحدث إصدار مستقر هو v0.8.7 (27 أبريل 2026). وآخر تحديث كان النسخة التجريبية 0.8.
+- Text Generator إضافة Obsidian مجانية برخصة MIT تُدرج نصًا مولّدًا بالذكاء الاصطناعي في الملاحظات عبر قوالب قابلة لإعادة الاستخدام. وهي تدعم النماذج المحلية: يوجد مزوّد Ollama مدمج، ويقبل مزوّد Custom عنوان URL كاملًا لنقطة النهاية، مثل عنوان chat completions لخادم LM Studio محلي.
+- مجانية ومفتوحة المصدر؛ مرخّصة بموجب MIT وفق ملف LICENSE الخاص بالمستودع
+- من المزوّدين المسمَّين: OpenAI وAnthropic وGoogle Gemini وOllama وHuggingFace وMistral AI وPerplexity
+- النماذج المحلية: مزوّد Ollama المدمج، أو مزوّد Custom بعنوان URL كامل (LM Studio وما يشبهه)
+- ${st.ar('text-generator')} نجمة على GitHub؛ ونحو 599,000 تنزيل في إحصاءات إضافات Obsidian المجتمعية
+- أحدث إصدار مستقر v0.8.7 (27 أبريل 2026)؛ لا تحديث منذ 6 أغسطس 2026
+- Text Generator إضافة Obsidian مجانية برخصة MIT تُدرج في الملاحظات نصًا مولّدًا من قوالب قابلة لإعادة الاستخدام، مع مزوّد Ollama مدمج للنماذج المحلية.
+- بدلًا من الكتابة في نافذة دردشة، تشغّلون قالبًا (موجّهًا محفوظًا مع إعداداته) على النص المحدد أو الملاحظة، فتُكتب النتيجة في المستند. وإذا اخترتم Ollama أو وجّهتم مزوّد Custom إلى خادم على حاسوبكم، يُرسل الموجّه إلى ذلك النموذج المحلي لا إلى واجهة سحابية.
+- Text Generator مجانية ومفتوحة المصدر؛ يؤكد [LICENSE](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE) الخاص بالمستودع نفسه رخصة MIT
+- المزوّدون المسمَّون في v0.8.7 يشملون OpenAI وAnthropic وGoogle Gemini وPaLM وOllama وHuggingFace وMistral AI وPerplexity وTogether AI وAzure OpenAI
+- النماذج المحلية: اختاروا مزوّد [Ollama](https://ollama.com)، أو Custom بعنوان كامل مع [LM Studio](https://lmstudio.ai) والخوادم المشابهة
+- [مستودع GitHub](https://github.com/nhaouari/obsidian-textgenerator-plugin): ${st.ar('text-generator')} نجمة
+- لا تحديث منذ 6 أغسطس 2026 (0.8.11-beta)؛ أحدث إصدار مستقر v0.8.7 بتاريخ 27 أبريل 2026
+- الاستدلال المحلي: لا محرك مدمج. ترسل الإضافة الطلبات عبر HTTP إلى خادم منفصل مثل Ollama أو LM Studio
+- تدعم Text Generator التشغيل المحلي دون أن تقتصر عليه: لا يلزم حساب سحابي إذا اخترتم Ollama أو وجّهتم مزوّد Custom إلى خادم على حاسوبكم.
+- Text Generator إضافة مجتمعية مستقلة ومفتوحة المصدر تُوزَّع عبر دليل الإضافات المجتمعية في Obsidian. أحدث إصدار مستقر هو **v0.8.7 المنشور في 27 أبريل 2026**. تلته أربع نسخ تجريبية آخرها **0.8.11-beta في 6 أغسطس 2026**، وهو أيضًا تاريخ آخر تغيير في [المستودع](https://github.com/nhaouari/obsidian-textg
+- توفّر الإضافة مزوّدين مسمَّين لخدمات سحابية مثل OpenAI وAnthropic وGoogle، ومزوّد Ollama للنماذج المحلية، ومزوّد Custom لأي نقطة نهاية أخرى.
+- أحدث إصدار مستقر في [صفحة الإصدارات](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases). تذكر ملاحظاته إصلاحًا للتوليد دون بث مباشر.
+- التواريخ من [صفحة الإصدارات](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases) وسجل الإيداعات. عند تحديث هذه الصفحة لم يُعثر في الفرع الرئيسي على إصدار أو إيداع بعد 6 أغسطس 2026.
+- **المزوّدون المسمَّون**: OpenAI وAnthropic وGoogle Gemini وOllama وHuggingFace وMistral AI وغيرهم، لكل منهم إعداداته؛ والخدمات السحابية تتطلب مفتاح API
+- **مزوّد Custom ("Default (Custom)")**: تحددون عنوان URL الكامل والترويسات ومتن الطلب للخوادم التي ليس لها مدخل خاص
+- **الإعداد عبر frontmatter**: يمكن لـfrontmatter في القالب تحديد النموذج ودرجة الحرارة والمزوّد، فتستخدم القوالب نماذج مختلفة
+- مشكلة معروفة في الجانب السحابي: تفيد مشكلة مفتوحة على GitHub ([#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388)) بأن مزوّد Chat Anthropic يتلقى أخطاء HTTP 400 مع نماذج Claude الحالية. راجعوها قبل الاعتماد على Claude.
+- أمثلة الاستخدام: خمس طرق لاستخدام Text Generator
+- هذه سير عمل ملموسة مبنية على الميزات الموثّقة الخاصة بالإضافة، وليست حالات استخدام افتراضية. لم تختبر PromptQuorum سير العمل هذه.
+- بعد تشغيل Ollama وتنزيل نموذج، افتحوا إعدادات Text Generator واختاروا مزوّد **Ollama**، وأدخلوا `http://localhost:11434` (دون `/v1`) في Base Path مع اسم النموذج. بعدها ترسل القوالب طلباتها إلى Ollama المحلي.
+- ربط LM Studio عبر مزوّد Custom
+- شغّلوا الخادم المحلي في LM Studio، واختاروا **Default (Custom)**، وأدخلوا العنوان الكامل `http://localhost:1234/v1/chat/completions` مع اسم النموذج. إن لم تصل استجابة، جرّبوا مزوّد OpenAI Chat مع Base Path ‏`http://localhost:1234/v1`.
+- توجد درجة الحرارة العامة في إعدادات Text Generator ضمن معاملات النموذج الافتراضية (الافتراضي 0.7). ولتغييرها لقالب واحد، أضيفوا إلى frontmatter سطرًا مثل `temperature: 0.2` فيحلّ محل القيمة العامة.
+- لا يتطلب تثبيت الإضافة حسابًا أو مفتاح API. يحتاج المزوّد السحابي إلى مفتاحه الخاص؛ أما خادم Ollama أو LM Studio المحلي فيحتاج إلى عنوانه ونموذج فقط.
+- **إضافة Text Generator مجانية** برخصة [MIT](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE) التي تسمح بالاستخدام والتعديل وإعادة التوزيع. التكاليف تأتي من مزوّد الذكاء الاصطناعي الذي تربطونه: النموذج المحلي يكلّف عتادكم والكهرباء، والمزوّد السحابي يحاسبكم مباشرة.
+- نموذج محلي (مزوّد Ollama، أو LM Studio عبر Custom)
+- مزوّد سحابي (OpenAI وAnthropic وGoogle وMistral AI وغيرهم)
+- قائمة المجتمع بلا أسعار؛ وفي قائمة core مدخلان مدفوعان (20 و2 دولار أمريكي)
+- تدعم شيفرة الإضافة أيضًا حزم قوالب مدفوعة تُشترى بحساب text-gen.com. في 13 ديسمبر 2026 لم يكن لمدخلات [قائمة الحزم](https://github.com/text-gen/text-generator-packages) المجتمعية الثمانية أي سعر؛ وفي قائمة core مدخلان مدفوعان، أحدهما يحمل اسم حزمة اختبار.
+- دردشة الوكيل تبحث في الخزنة؛ الاسترجاع التلقائي في Quick Chat يتطلب Plus
+- مزوّد Ollama؛ وLM Studio عبر Custom أو Base Path متوافق مع OpenAI
+- الإضافة مجانية؛ وتدفعون للمزوّد السحابي بأنفسكم
+- مجاني بمفاتيحكم أو محليًا؛ Plus ‏14.99 دولارًا شهريًا؛ Supporter ‏349.99 دولارًا مرة واحدة
+- إذا كان سير عملكم هو "تنفيذ نفس نوع الموجّه مرارًا وإسقاط النتيجة في ملاحظة" — مخططات، ملخّصات، عناوين — يلائم نظام قوالب Text Generator هذه الحاجة مباشرة. إذا أردتم دردشة مستمرة تقرأ خزنتكم بأكملها ويمكنها تحرير ملفات عبر عدة خطوات، راجعوا بدلاً من ذلك [المراجعة الكاملة لـCopilot for Obsidian](/ar/
+- كنتم تريدون نماذج محلية عبر Ollama، أو لا يزعجكم إدخال عنوان خادم آخر
+- كنتم تقبلون أن آخر تحديث كان في 6 أغسطس 2026 وستختبرونها أولًا مع إصدار Obsidian لديكم
+- كنتم تريدون كل خادم محلي مُعدًّا مسبقًا: ليس لـLM Studio مدخل مزوّد خاص
+- كنتم تحتاجون إلى إصدارات وإصلاحات مستمرة: لم يُنشر تحديث منذ 6 أغسطس 2026
+- تجدون مدخل Text Generator في [Local LLM Software Directory](/ar/directory)، ومراجعتَي PromptQuorum لـ[Ollama](/ar/power-local-llm/ollama-review) و[LM Studio](/ar/power-local-llm/lm-studio-review) حول الخلفيات المحلية.
+- تنشأ معظم مشكلات الإعداد من اختيار مزوّد خاطئ أو صيغة عنوان خاطئة.
+- الخطأ 1: إدخال عنوان خاطئ لمزوّد Ollama
+- يستخدم مزوّد **Ollama** واجهة Ollama الخاصة، لذا يكون Base Path هو `http://localhost:11434` دون `/v1`. أما العنوان المنتهي بـ`/v1` فللمزوّدين المتوافقين مع OpenAI.
+- الخطأ 4: إدخال عنوان أساسي فقط كنقطة نهاية Custom
+- يتوقع حقل مزوّد Custom عنوان الطلب الكامل، مثل `http://localhost:1234/v1/chat/completions`، لا `http://localhost:1234/v1` وحده.
+- نعم. الإضافة مجانية برخصة MIT ولا تتطلب مفتاح ترخيص. قد تنشأ تكاليف منفصلة من مزوّد ذكاء اصطناعي سحابي تضبطونه، أو من حزم قوالب مدفوعة تدعمها شيفرة الإضافة؛ أما النماذج المحلية فتعمل على عتادكم دون رسوم لكل رمز.
+- نعم. يوجد مزوّد Ollama مدمج (Base Path ‏`http://localhost:11434`). ويمكن ربط خوادم محلية أخرى مثل LM Studio عبر مزوّد Custom بعنوان كامل.
+- رخصة MIT، وفق ملف LICENSE الخاص بالإضافة على GitHub.
+- لدى مستودعها (github.com/nhaouari/obsidian-textgenerator-plugin) ${st.ar('text-generator')} نجمة على GitHub.
+- ربما لا. كان آخر تحديث في 6 أغسطس 2026 (0.8.11-beta)، وأحدث إصدار مستقر v0.8.7 بتاريخ 27 أبريل 2026. تحققوا من المستودع بحثًا عن أي جديد.
+- أين أضبط درجة الحرارة في Text Generator؟
+- في إعدادات الإضافة ضمن معاملات النموذج الافتراضية (0.7)، أو لكل قالب بسطر `temperature:` في frontmatter الخاص به، وهو يحلّ محل القيمة العامة.
+- كيف أربط Text Generator بـLM Studio؟
+- شغّلوا خادم LM Studio المحلي، واختاروا مزوّد Default (Custom)، وأدخلوا `http://localhost:1234/v1/chat/completions` نقطةَ نهاية مع اسم النموذج.
+- بيان الإضافة: الإصدار والحد الأدنى لإصدار Obsidian والتوافق مع الأجهزة المحمولة.
+- بيانات المستودع: الرخصة وعدد النجوم وتاريخ آخر تحديث.
+- سجل الإصدارات الرسمي: v0.8.7 (27 أبريل 2026) أحدث إصدار مستقر، و0.8.11-beta (6 أغسطس 2026) أحدث نسخة تجريبية.
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- قائمة المزوّدين في الشيفرة المصدرية
+- الملف الذي يسجّل مزوّدي الإضافة، ومنهم Ollama.
+- https://www.obsidiancopilot.com/en/pricing
+- أسعار Copilot for Obsidian
+- الخطط والأسعار المستخدمة في المقارنة أعلاه.
+- https://github.com/obsidianmd/obsidian-releases/blob/master/community-plugin-stats.json
+- إحصاءات إضافات Obsidian المجتمعية
+- عدد التنزيلات لكل إضافة، وهو مصدر الرقم أعلاه.
+- Text Generator(안내 사이트 [text-gen.com](https://text-gen.com), 소스 코드 [github.com/nhaouari/obsidian-textgenerator-plugin](https://github.com/nhaouari/obsidian-textgenerator-plugin))는 Noureddine Haouari가 개발한 노트 앱 [Obsidian](https://obsidian.md)용 무료 MIT 라이선스 커뮤니티 플러그인입니다. 재사용 가능한 템플릿으로 AI가 생성한 텍스트를 노트에 바로
+- **Text Generator는 무료 MIT 라이선스 Obsidian 플러그인**으로, 재사용 가능한 템플릿에서 AI 생성 텍스트를 노트에 삽입합니다. 로컬 AI를 위해 Ollama 제공업체가 내장되어 있고, LM Studio 같은 서버에는 Custom 제공업체를 사용합니다. 최신 안정 버전은 v0.8.7(2026년 4월 27일)입니다. 마지막 업데이트는 2026년 8월 6일의 베타 0.8.11-beta로, 유지보수가 중단되었을 수 있으니 의존하기 전에 [릴리스 페이지](https://github.com/nhaouari/obsidi
+- Text Generator는 재사용 가능한 템플릿으로 AI 생성 텍스트를 노트에 삽입하는 무료 MIT 라이선스 Obsidian 플러그인입니다. 로컬 모델을 지원합니다. Ollama 제공업체가 내장되어 있고, Custom 제공업체에는 로컬 LM Studio 서버의 chat completions 주소처럼 전체 엔드포인트 URL을 입력할 수 있습니다.
+- 무료이며 오픈소스; 저장소 자체의 LICENSE에 따르면 MIT 라이선스
+- 이름이 있는 제공업체: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI, Perplexity 등
+- 로컬 모델: 내장 Ollama 제공업체 또는 전체 URL을 입력하는 Custom 제공업체(LM Studio 등)
+- GitHub 스타 ${st.ko('text-generator')}개. Obsidian 커뮤니티 플러그인 통계상 다운로드 약 59만 9천 회
+- 최신 안정 버전 v0.8.7(2026년 4월 27일). 2026년 8월 6일 이후 업데이트 없음
+- Text Generator는 재사용 가능한 템플릿에서 AI 생성 텍스트를 노트에 삽입하는 무료 MIT 라이선스 Obsidian 플러그인이며, 로컬 모델용 Ollama 제공업체를 내장합니다.
+- 채팅창에 입력하는 대신, 템플릿(설정이 담긴 저장된 프롬프트)을 선택한 텍스트나 노트에 실행하면 결과가 문서에 기록됩니다. Ollama를 선택하거나 Custom 제공업체를 내 컴퓨터의 서버로 지정하면, 프롬프트는 클라우드 API가 아니라 그 로컬 모델로 전송됩니다.
+- Text Generator는 무료이며 오픈소스; 저장소 자체의 [LICENSE](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE)이 MIT 라이선스를 확인
+- v0.8.7의 이름 있는 제공업체: OpenAI, Anthropic, Google Gemini, PaLM, Ollama, HuggingFace, Mistral AI, Perplexity, Together AI, Azure OpenAI 등
+- 로컬 모델: [Ollama](https://ollama.com) 제공업체를 선택하거나, [LM Studio](https://lmstudio.ai) 등은 Custom에 전체 URL을 입력합니다
+- [GitHub 저장소](https://github.com/nhaouari/obsidian-textgenerator-plugin): 스타 ${st.ko('text-generator')}개
+- 2026년 8월 6일(0.8.11-beta) 이후 업데이트 없음. 최신 안정 버전 v0.8.7은 2026년 4월 27일 출시
+- 로컬 추론: 자체 엔진은 포함되어 있지 않습니다. Ollama나 LM Studio처럼 따로 실행 중인 서버에 HTTP로 요청을 보냅니다
+- Text Generator는 로컬 사용이 가능하지만 로컬 전용은 아닙니다. Ollama를 선택하거나 Custom 제공업체를 내 컴퓨터의 서버로 지정하면 클라우드 계정이 필요 없습니다.
+- Text Generator는 Obsidian 커뮤니티 플러그인 목록을 통해 배포되는 독립 오픈소스 커뮤니티 플러그인입니다. 최신 안정 버전은 **2026년 4월 27일 출시된 v0.8.7**입니다. 이후 베타 4개가 나왔고 마지막은 **2026년 8월 6일의 0.8.11-beta**이며, 이날이 [저장소](https://github.com/nhaouari/obsidian-textgenerator-plugin)의 마지막 변경일이기도 합니다.
+- OpenAI, Anthropic, Google 같은 클라우드 서비스용 이름 있는 제공업체, 로컬 모델용 Ollama 제공업체, 그 밖의 엔드포인트용 Custom 제공업체가 있습니다.
+- [릴리스 페이지](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)의 최신 안정 버전입니다. 릴리스 노트에는 비스트리밍 환경의 생성 오류 수정이 언급되어 있습니다.
+- 날짜는 [릴리스 페이지](https://github.com/nhaouari/obsidian-textgenerator-plugin/releases)와 커밋 기록 기준입니다. 이 페이지를 업데이트할 때 기본 브랜치에서 2026년 8월 6일 이후의 릴리스나 커밋은 확인되지 않았습니다.
+- **이름 있는 제공업체**: OpenAI, Anthropic, Google Gemini, Ollama, HuggingFace, Mistral AI 등. 각각 별도 설정이 있으며 클라우드 서비스에는 API 키가 필요합니다
+- **Custom 제공업체("Default (Custom)")**: 전용 항목이 없는 서버를 위해 전체 엔드포인트 URL, 헤더, 요청 본문을 설정합니다
+- **frontmatter 설정**: 템플릿의 frontmatter에서 모델, temperature, 제공업체를 지정할 수 있어 템플릿마다 다른 모델을 쓸 수 있습니다
+- 클라우드 쪽의 알려진 문제: 열려 있는 GitHub 이슈([#388](https://github.com/nhaouari/obsidian-textgenerator-plugin/issues/388))에 따르면 Chat Anthropic 제공업체가 현재 Claude 모델에서 HTTP 400 오류를 받습니다. Claude를 쓸 계획이라면 먼저 확인하세요.
+- 사용 예시: Text Generator를 쓰는 다섯 가지 방법
+- 이는 플러그인의 문서화된 기능을 바탕으로 한 구체적인 워크플로이며, 가상의 사용 사례가 아닙니다. PromptQuorum은 이 워크플로를 테스트하지 않았습니다.
+- Ollama를 실행하고 모델을 내려받은 뒤, Text Generator 설정에서 **Ollama** 제공업체를 선택하고 Base Path에 `http://localhost:11434`(`/v1` 없이)와 모델 이름을 입력합니다. 이후 템플릿은 로컬 Ollama로 요청을 보냅니다.
+- Custom 제공업체로 LM Studio 연결하기
+- LM Studio에서 로컬 서버를 시작하고 **Default (Custom)**를 선택한 다음, 엔드포인트에 전체 주소 `http://localhost:1234/v1/chat/completions`와 모델 이름을 입력합니다. 응답이 없으면 OpenAI Chat 제공업체의 Base Path에 `http://localhost:1234/v1`을 입력해 보세요.
+- 전역 temperature는 Text Generator 설정의 기본 모델 매개변수에 있습니다(기본값 0.7). 특정 템플릿만 바꾸려면 frontmatter에 `temperature: 0.2` 같은 줄을 추가하면 전역 값보다 우선합니다.
+- 플러그인 설치에는 계정이나 API 키가 필요 없습니다. 클라우드 제공업체는 자체 API 키가 필요하고, 로컬 Ollama나 LM Studio는 주소와 모델만 있으면 됩니다.
+- **Text Generator 플러그인은 무료**이며 [MIT 라이선스](https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/master/LICENSE)에 따라 사용, 수정, 재배포할 수 있습니다. 비용은 연결한 AI 제공업체에서 발생합니다. 로컬 모델은 자체 하드웨어와 전기료, 클라우드 제공업체는 직접 청구입니다.
+- 로컬 모델(Ollama 제공업체 또는 Custom을 통한 LM Studio)
+- 클라우드 제공업체(OpenAI, Anthropic, Google, Mistral AI 등)
+- 커뮤니티 목록은 가격 표시 없음. core 목록에 유료 항목 2개(US$20, US$2)
+- 플러그인 코드는 text-gen.com 계정으로 구매하는 유료 템플릿 패키지도 지원합니다. 2026년 12월 13일 기준 커뮤니티 [패키지 목록](https://github.com/text-gen/text-generator-packages)의 8개 항목에는 가격이 없었고, core 목록에는 유료 항목 2개가 있었으며 그중 하나는 테스트 패키지라는 이름이었습니다.
+- 에이전트 채팅이 볼트를 검색. Quick Chat의 자동 검색은 Plus 필요
+- Ollama 제공업체. LM Studio는 Custom 또는 OpenAI 호환 Base Path로 연결
+- 자체 키나 로컬 모델은 무료. Plus 월 US$14.99, Supporter 1회 US$349.99
+- 워크플로가 "같은 종류의 프롬프트를 반복해서 실행하고 결과를 노트에 넣는" 것 — 개요, 요약, 제목 — 이라면, Text Generator의 템플릿 시스템이 그 요구에 직접 맞습니다. 볼트 전체를 읽고 여러 단계에 걸쳐 파일을 편집할 수 있는 지속적인 채팅을 원한다면, 대신 [Copilot for Obsidian 전체 리뷰](/ko/power-local-llm/copilot-for-obsidian-review)를 참고하세요. Copilot 가격은 2026년 12월 13일 [obsidiancopilot.com](https://www
+- Ollama로 로컬 모델을 쓰고 싶거나, 다른 서버의 URL을 직접 입력해도 괜찮은 경우
+- 마지막 업데이트가 2026년 8월 6일임을 감수하고, 사용 중인 Obsidian 버전에서 먼저 시험하는 경우
+- 모든 로컬 서버가 미리 설정되어 있기를 원하는 경우: LM Studio 전용 항목은 없습니다
+- 지속적인 릴리스와 수정이 필요한 경우: 2026년 8월 6일 이후 공개된 업데이트가 없습니다
+- Text Generator의 디렉터리 항목은 [Local LLM Software Directory](/ko/directory)에 있습니다. 로컬 백엔드는 PromptQuorum의 [Ollama 리뷰](/ko/power-local-llm/ollama-review)와 [LM Studio 리뷰](/ko/power-local-llm/lm-studio-review)를 참고하세요.
+- 설정 문제의 대부분은 제공업체를 잘못 골랐거나 주소 형식이 틀려서 생깁니다.
+- 실수 1: Ollama 제공업체에 잘못된 주소 입력
+- **Ollama** 제공업체는 Ollama 자체 API를 사용하므로 Base Path는 `/v1` 없는 `http://localhost:11434`입니다. `/v1` 주소는 OpenAI 호환 제공업체용입니다.
+- 실수 4: Custom 엔드포인트에 기본 URL만 입력
+- Custom 제공업체의 엔드포인트 칸에는 `http://localhost:1234/v1`만이 아니라 `http://localhost:1234/v1/chat/completions` 같은 전체 요청 주소가 필요합니다.
+- 예. 플러그인은 MIT 라이선스로 무료이며 라이선스 키가 필요 없습니다. 별도 비용은 직접 설정하는 클라우드 AI 제공업체나 플러그인 코드가 지원하는 유료 템플릿 패키지에서 발생할 수 있습니다. 로컬 모델은 토큰 요금 없이 자신의 하드웨어에서 실행됩니다.
+- 예. Ollama 제공업체가 내장되어 있습니다(Base Path `http://localhost:11434`). LM Studio 등 다른 로컬 서버는 전체 URL을 입력한 Custom 제공업체로 연결합니다.
+- GitHub에 있는 플러그인 자체의 LICENSE에 따르면 MIT 라이선스입니다.
+- 저장소(github.com/nhaouari/obsidian-textgenerator-plugin)의 GitHub 스타는 ${st.ko('text-generator')}개입니다.
+- 그렇지 않을 수 있습니다. 마지막 업데이트는 2026년 8월 6일(0.8.11-beta)이고 최신 안정 버전 v0.8.7은 2026년 4월 27일입니다. 더 새로운 내용이 있는지 저장소를 확인하세요.
+- Text Generator의 temperature는 어디서 설정하나요?
+- 플러그인 설정의 기본 모델 매개변수(기본값 0.7)에서, 또는 템플릿 frontmatter의 `temperature:` 줄로 설정합니다. 후자가 전역 값보다 우선합니다.
+- Text Generator를 LM Studio에 어떻게 연결하나요?
+- LM Studio 로컬 서버를 시작하고 Default (Custom) 제공업체를 선택한 뒤, 엔드포인트에 `http://localhost:1234/v1/chat/completions`와 모델 이름을 입력합니다.
+- 플러그인 매니페스트: 버전, 최소 Obsidian 버전, 모바일 호환성.
+- 저장소 메타데이터: 라이선스, 스타 수, 마지막 업데이트 날짜.
+- 공식 릴리스 기록: v0.8.7(2026년 4월 27일)이 최신 안정 버전, 0.8.11-beta(2026년 8월 6일)가 최신 베타입니다.
+- https://github.com/nhaouari/obsidian-textgenerator-plugin/blob/0.8.7/src/LLMProviders/index.ts
+- Ollama를 포함한 플러그인 제공업체를 등록하는 파일입니다.
+- https://www.obsidiancopilot.com/en/pricing
+- https://github.com/obsidianmd/obsidian-releases/blob/master/community-plugin-stats.json
+- 플러그인별 다운로드 수이며 위 수치의 출처입니다.

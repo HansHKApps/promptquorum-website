@@ -211,7 +211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Competitors and Alternatives',
         columns: ['App', 'Platforms', 'Price / license', 'Key difference'],
         rows: [
-          { 'App': '[PhoneClaw](/power-local-llm/phoneclaw-review)', 'Platforms': 'macOS', 'Price / license': 'Free / Apache-2.0', 'Key difference': 'macOS app that lets an AI agent control and automate your phone' },
+          { 'App': '[PhoneClaw](/power-local-llm/phoneclaw-review)', 'Platforms': 'iOS', 'Price / license': 'Free / Apache-2.0', 'Key difference': 'iOS app that runs models on the iPhone and acts on calendar, reminders and more' },
           { 'App': '[Open Interpreter](/power-local-llm/open-interpreter-review)', 'Platforms': 'macOS, Windows, Linux', 'Price / license': 'Free / Apache-2.0', 'Key difference': 'Lets a local LLM control your computer and execute code, not a phone' },
           { 'App': '[Local Operator](/power-local-llm/local-operator-review)', 'Platforms': 'macOS, Windows, Linux', 'Price / license': 'Free / MIT', 'Key difference': 'Desktop agent that writes and runs code on your computer, with a local or hosted model' },
         ],
@@ -264,7 +264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[PhoneClaw Review](/power-local-llm/phoneclaw-review) — a macOS app for letting an AI agent control a phone.',
+          '[PhoneClaw Review](/power-local-llm/phoneclaw-review) — an iOS app that runs an AI agent with on-device models.',
           '[Open Interpreter Review](/power-local-llm/open-interpreter-review) — a tool that lets a local LLM control your computer.',
           '[Local Operator Review](/power-local-llm/local-operator-review) — a desktop agent that writes and runs code.',
           '[Local LLM Code & Development Compared](/power-local-llm/local-llm-code-development-compared) — the category comparison for coding and agent tools.',
@@ -503,7 +503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Konkurrenten und Alternativen',
         columns: ['App', 'Plattformen', 'Preis / Lizenz', 'Wichtigster Unterschied'],
         rows: [
-          { 'App': '[PhoneClaw](/de/power-local-llm/phoneclaw-review)', 'Plattformen': 'macOS', 'Preis / Lizenz': 'Kostenlos / Apache-2.0', 'Wichtigster Unterschied': 'macOS-App, mit der ein KI-Agent Ihr Telefon steuern und automatisieren kann' },
+          { 'App': '[PhoneClaw](/de/power-local-llm/phoneclaw-review)', 'Plattformen': 'iOS', 'Preis / Lizenz': 'Kostenlos / Apache-2.0', 'Wichtigster Unterschied': 'iOS-App mit Modellen auf dem iPhone, die auf Kalender, Erinnerungen u. a. zugreift' },
           { 'App': '[Open Interpreter](/de/power-local-llm/open-interpreter-review)', 'Plattformen': 'macOS, Windows, Linux', 'Preis / Lizenz': 'Kostenlos / Apache-2.0', 'Wichtigster Unterschied': 'Lässt ein lokales LLM Ihren Computer steuern und Code ausführen, kein Telefon' },
           { 'App': '[Local Operator](/de/power-local-llm/local-operator-review)', 'Plattformen': 'macOS, Windows, Linux', 'Preis / Lizenz': 'Kostenlos / MIT', 'Wichtigster Unterschied': 'Desktop-Agent, der auf Ihrem Computer Code schreibt und ausführt, mit lokalem oder gehostetem Modell' },
         ],
@@ -556,7 +556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[PhoneClaw-Rezension](/de/power-local-llm/phoneclaw-review) — eine macOS-App, mit der ein KI-Agent ein Telefon steuern kann.',
+          '[PhoneClaw-Rezension](/de/power-local-llm/phoneclaw-review) — eine iOS-App mit einem KI-Agenten und Modellen auf dem Gerät.',
           '[Open-Interpreter-Rezension](/de/power-local-llm/open-interpreter-review) — ein Werkzeug, mit dem ein lokales LLM Ihren Computer steuert.',
           '[Local-Operator-Rezension](/de/power-local-llm/local-operator-review) — ein Desktop-Agent, der Code schreibt und ausführt.',
           '[Lokale LLMs für Code und Entwicklung im Vergleich](/de/power-local-llm/local-llm-code-development-compared) — der Kategorievergleich für Coding- und Agent-Werkzeuge.',
@@ -765,7 +765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Concurrents et alternatives',
         columns: ['Appli', 'Plateformes', 'Prix / licence', 'Différence clé'],
         rows: [
-          { 'Appli': '[PhoneClaw](/fr/power-local-llm/phoneclaw-review)', 'Plateformes': 'macOS', 'Prix / licence': 'Gratuit / Apache-2.0', 'Différence clé': 'Appli macOS qui permet à un agent IA de contrôler et d\'automatiser votre téléphone' },
+          { 'Appli': '[PhoneClaw](/fr/power-local-llm/phoneclaw-review)', 'Plateformes': 'iOS', 'Prix / licence': 'Gratuit / Apache-2.0', 'Différence clé': 'App iOS avec modèles sur l\'iPhone, agissant sur calendrier, rappels, etc.' },
           { 'Appli': '[Open Interpreter](/fr/power-local-llm/open-interpreter-review)', 'Plateformes': 'macOS, Windows, Linux', 'Prix / licence': 'Gratuit / Apache-2.0', 'Différence clé': 'Permet à un LLM local de contrôler votre ordinateur et d\'exécuter du code, pas un téléphone' },
           { 'Appli': '[Local Operator](/fr/power-local-llm/local-operator-review)', 'Plateformes': 'macOS, Windows, Linux', 'Prix / licence': 'Gratuit / MIT', 'Différence clé': 'Agent de bureau qui écrit et exécute du code sur votre ordinateur, avec un modèle local ou hébergé' },
         ],
@@ -818,7 +818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
-          '[Avis PhoneClaw](/fr/power-local-llm/phoneclaw-review) — une appli macOS pour laisser un agent IA contrôler un téléphone.',
+          '[Avis PhoneClaw](/fr/power-local-llm/phoneclaw-review) — une appli iOS avec un agent IA et des modèles sur l\'appareil.',
           '[Avis Open Interpreter](/fr/power-local-llm/open-interpreter-review) — un outil qui permet à un LLM local de contrôler votre ordinateur.',
           '[Avis Local Operator](/fr/power-local-llm/local-operator-review) — un agent de bureau qui écrit et exécute du code.',
           '[Local LLM Code & Development Compared](/fr/power-local-llm/local-llm-code-development-compared) — la comparaison de catégorie pour les outils de code et d\'agents.',
@@ -1027,7 +1027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '競合と代替ツール',
         columns: ['アプリ', 'プラットフォーム', '価格 / ライセンス', '主な違い'],
         rows: [
-          { 'アプリ': '[PhoneClaw](/ja/power-local-llm/phoneclaw-review)', 'プラットフォーム': 'macOS', '価格 / ライセンス': '無料 / Apache-2.0', '主な違い': 'AIエージェントにスマートフォンの操作と自動化をさせるmacOSアプリ' },
+          { 'アプリ': '[PhoneClaw](/ja/power-local-llm/phoneclaw-review)', 'プラットフォーム': 'iOS', '価格 / ライセンス': '無料 / Apache-2.0', '主な違い': 'iPhone上でモデルを実行し、カレンダーやリマインダーを操作するiOSアプリ' },
           { 'アプリ': '[Open Interpreter](/ja/power-local-llm/open-interpreter-review)', 'プラットフォーム': 'macOS、Windows、Linux', '価格 / ライセンス': '無料 / Apache-2.0', '主な違い': 'ローカルLLMにコンピューターを操作させ、コードを実行させるもの。スマートフォンは対象外' },
           { 'アプリ': '[Local Operator](/ja/power-local-llm/local-operator-review)', 'プラットフォーム': 'macOS、Windows、Linux', '価格 / ライセンス': '無料 / MIT', '主な違い': 'ローカルまたはホスト型のモデルで、コンピューター上でコードを書いて実行するデスクトップエージェント' },
         ],
@@ -1080,7 +1080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[PhoneClawのレビュー](/ja/power-local-llm/phoneclaw-review) — AIエージェントにスマートフォンを操作させるmacOSアプリ。',
+          '[PhoneClawのレビュー](/ja/power-local-llm/phoneclaw-review) — 端末上のモデルでAIエージェントを動かすiOSアプリ。',
           '[Open Interpreterのレビュー](/ja/power-local-llm/open-interpreter-review) — ローカルLLMにコンピューターを操作させるツール。',
           '[Local Operatorのレビュー](/ja/power-local-llm/local-operator-review) — コードを書いて実行するデスクトップエージェント。',
           '[ローカルLLMのコード・開発ツール比較](/ja/power-local-llm/local-llm-code-development-compared) — コーディングおよびエージェントツールのカテゴリ比較。',
@@ -1289,7 +1289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '竞品与替代方案',
         columns: ['应用', '平台', '价格 / 许可证', '主要区别'],
         rows: [
-          { '应用': '[PhoneClaw](/zh/power-local-llm/phoneclaw-review)', '平台': 'macOS', '价格 / 许可证': '免费 / Apache-2.0', '主要区别': '让 AI 智能体控制并自动化你手机的 macOS 应用' },
+          { '应用': '[PhoneClaw](/zh/power-local-llm/phoneclaw-review)', '平台': 'iOS', '价格 / 许可证': '免费 / Apache-2.0', '主要区别': '在iPhone上运行模型、操作日历和提醒事项等的iOS应用' },
           { '应用': '[Open Interpreter](/zh/power-local-llm/open-interpreter-review)', '平台': 'macOS、Windows、Linux', '价格 / 许可证': '免费 / Apache-2.0', '主要区别': '让本地 LLM 控制你的电脑并执行代码，而非手机' },
           { '应用': '[Local Operator](/zh/power-local-llm/local-operator-review)', '平台': 'macOS、Windows、Linux', '价格 / 许可证': '免费 / MIT', '主要区别': '在你的电脑上编写并运行代码的桌面智能体，可搭配本地或托管模型' },
         ],
@@ -1342,7 +1342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '延伸阅读',
         items: [
-          '[PhoneClaw 评测](/zh/power-local-llm/phoneclaw-review) — 一款让 AI 智能体控制手机的 macOS 应用。',
+          '[PhoneClaw 评测](/zh/power-local-llm/phoneclaw-review) — 在设备端模型上运行 AI 智能体的 iOS 应用。',
           '[Open Interpreter 评测](/zh/power-local-llm/open-interpreter-review) — 一款让本地 LLM 控制你电脑的工具。',
           '[Local Operator 评测](/zh/power-local-llm/local-operator-review) — 一款编写并运行代码的桌面智能体。',
           '[本地 LLM 代码与开发工具对比](/zh/power-local-llm/local-llm-code-development-compared) — 编程与智能体工具的类别对比。',
@@ -1551,7 +1551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Competidores y alternativas',
         columns: ['App', 'Plataformas', 'Precio / licencia', 'Diferencia clave'],
         rows: [
-          { 'App': '[PhoneClaw](/es/power-local-llm/phoneclaw-review)', 'Plataformas': 'macOS', 'Precio / licencia': 'Gratis / Apache-2.0', 'Diferencia clave': 'App de macOS que permite que un agente de IA controle y automatice tu teléfono' },
+          { 'App': '[PhoneClaw](/es/power-local-llm/phoneclaw-review)', 'Plataformas': 'iOS', 'Precio / licencia': 'Gratis / Apache-2.0', 'Diferencia clave': 'App iOS con modelos en el iPhone que actúa sobre calendario, recordatorios, etc.' },
           { 'App': '[Open Interpreter](/es/power-local-llm/open-interpreter-review)', 'Plataformas': 'macOS, Windows, Linux', 'Precio / licencia': 'Gratis / Apache-2.0', 'Diferencia clave': 'Permite que un LLM local controle tu ordenador y ejecute código, no un teléfono' },
           { 'App': '[Local Operator](/es/power-local-llm/local-operator-review)', 'Plataformas': 'macOS, Windows, Linux', 'Precio / licencia': 'Gratis / MIT', 'Diferencia clave': 'Agente de escritorio que escribe y ejecuta código en tu ordenador, con un modelo local o alojado' },
         ],
@@ -1604,7 +1604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Reseña de PhoneClaw](/es/power-local-llm/phoneclaw-review) — una app de macOS para que un agente de IA controle un teléfono.',
+          '[Reseña de PhoneClaw](/es/power-local-llm/phoneclaw-review) — una app de iOS con un agente de IA y modelos en el dispositivo.',
           '[Reseña de Open Interpreter](/es/power-local-llm/open-interpreter-review) — una herramienta que permite que un LLM local controle tu ordenador.',
           '[Reseña de Local Operator](/es/power-local-llm/local-operator-review) — un agente de escritorio que escribe y ejecuta código.',
           '[Local LLM Code & Development Compared](/es/power-local-llm/local-llm-code-development-compared) — la comparativa de la categoría de herramientas de programación y agentes.',
@@ -1813,7 +1813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Concorrentes e alternativas',
         columns: ['App', 'Plataformas', 'Preço / licença', 'Principal diferença'],
         rows: [
-          { 'App': '[PhoneClaw](/pt/power-local-llm/phoneclaw-review)', 'Plataformas': 'macOS', 'Preço / licença': 'Grátis / Apache-2.0', 'Principal diferença': 'App para macOS que permite a um agente de IA controlar e automatizar seu celular' },
+          { 'App': '[PhoneClaw](/pt/power-local-llm/phoneclaw-review)', 'Plataformas': 'iOS', 'Preço / licença': 'Grátis / Apache-2.0', 'Principal diferença': 'App iOS com modelos no iPhone que atua em calendário, lembretes e mais' },
           { 'App': '[Open Interpreter](/pt/power-local-llm/open-interpreter-review)', 'Plataformas': 'macOS, Windows, Linux', 'Preço / licença': 'Grátis / Apache-2.0', 'Principal diferença': 'Permite que um LLM local controle seu computador e execute código, não um celular' },
           { 'App': '[Local Operator](/pt/power-local-llm/local-operator-review)', 'Plataformas': 'macOS, Windows, Linux', 'Preço / licença': 'Grátis / MIT', 'Principal diferença': 'Agente de desktop que escreve e executa código no seu computador, com modelo local ou hospedado' },
         ],
@@ -1866,7 +1866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leitura relacionada',
         items: [
-          '[Análise do PhoneClaw](/pt/power-local-llm/phoneclaw-review) — um app para macOS que permite a um agente de IA controlar um celular.',
+          '[Análise do PhoneClaw](/pt/power-local-llm/phoneclaw-review) — um app para iOS com um agente de IA e modelos no aparelho.',
           '[Análise do Open Interpreter](/pt/power-local-llm/open-interpreter-review) — uma ferramenta que permite a um LLM local controlar seu computador.',
           '[Análise do Local Operator](/pt/power-local-llm/local-operator-review) — um agente de desktop que escreve e executa código.',
           '[Local LLM Code & Development Compared](/pt/power-local-llm/local-llm-code-development-compared) — a comparação da categoria de ferramentas de programação e agentes.',
@@ -2075,7 +2075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المنافسون والبدائل',
         columns: ['التطبيق', 'المنصات', 'السعر / الترخيص', 'الفرق الرئيسي'],
         rows: [
-          { 'التطبيق': '[PhoneClaw](/ar/power-local-llm/phoneclaw-review)', 'المنصات': 'macOS', 'السعر / الترخيص': 'مجاني / Apache-2.0', 'الفرق الرئيسي': 'تطبيق macOS يتيح لوكيل ذكاء اصطناعي التحكم في هاتفك وأتمتته' },
+          { 'التطبيق': '[PhoneClaw](/ar/power-local-llm/phoneclaw-review)', 'المنصات': 'iOS', 'السعر / الترخيص': 'مجاني / Apache-2.0', 'الفرق الرئيسي': 'تطبيق iOS يشغّل النماذج على آيفون ويتعامل مع التقويم والتذكيرات وغيرها' },
           { 'التطبيق': '[Open Interpreter](/ar/power-local-llm/open-interpreter-review)', 'المنصات': 'macOS وWindows وLinux', 'السعر / الترخيص': 'مجاني / Apache-2.0', 'الفرق الرئيسي': 'يتيح لنموذج LLM محلي التحكم في جهاز الكمبيوتر وتنفيذ الشيفرة، وليس الهاتف' },
           { 'التطبيق': '[Local Operator](/ar/power-local-llm/local-operator-review)', 'المنصات': 'macOS وWindows وLinux', 'السعر / الترخيص': 'مجاني / MIT', 'الفرق الرئيسي': 'وكيل سطح مكتب يكتب الشيفرة ويشغّلها على جهازك، بنموذج محلي أو مستضاف' },
         ],
@@ -2128,7 +2128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[مراجعة PhoneClaw](/ar/power-local-llm/phoneclaw-review) — تطبيق macOS يتيح لوكيل ذكاء اصطناعي التحكم في هاتف.',
+          '[مراجعة PhoneClaw](/ar/power-local-llm/phoneclaw-review) — تطبيق iOS يشغّل وكيل ذكاء اصطناعي بنماذج على الجهاز.',
           '[مراجعة Open Interpreter](/ar/power-local-llm/open-interpreter-review) — أداة تتيح لنموذج LLM محلي التحكم في جهاز الكمبيوتر.',
           '[مراجعة Local Operator](/ar/power-local-llm/local-operator-review) — وكيل سطح مكتب يكتب الشيفرة ويشغّلها.',
           '[مقارنة أدوات الشيفرة والتطوير للنماذج المحلية](/ar/power-local-llm/local-llm-code-development-compared) — المقارنة التصنيفية لأدوات البرمجة والوكلاء.',
@@ -2337,7 +2337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '경쟁 제품과 대안',
         columns: ['앱', '플랫폼', '가격 / 라이선스', '주요 차이점'],
         rows: [
-          { '앱': '[PhoneClaw](/ko/power-local-llm/phoneclaw-review)', '플랫폼': 'macOS', '가격 / 라이선스': '무료 / Apache-2.0', '주요 차이점': 'AI 에이전트가 폰을 제어하고 자동화하게 하는 macOS 앱' },
+          { '앱': '[PhoneClaw](/ko/power-local-llm/phoneclaw-review)', '플랫폼': 'iOS', '가격 / 라이선스': '무료 / Apache-2.0', '주요 차이점': '아이폰에서 모델을 실행해 캘린더, 미리 알림 등을 다루는 iOS 앱' },
           { '앱': '[Open Interpreter](/ko/power-local-llm/open-interpreter-review)', '플랫폼': 'macOS, Windows, Linux', '가격 / 라이선스': '무료 / Apache-2.0', '주요 차이점': '로컬 LLM이 폰이 아닌 컴퓨터를 제어하고 코드를 실행하게 함' },
           { '앱': '[Local Operator](/ko/power-local-llm/local-operator-review)', '플랫폼': 'macOS, Windows, Linux', '가격 / 라이선스': '무료 / MIT', '주요 차이점': '로컬 또는 호스팅 모델로 컴퓨터에서 코드를 작성하고 실행하는 데스크톱 에이전트' },
         ],
@@ -2390,7 +2390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 글',
         items: [
-          '[PhoneClaw 리뷰](/ko/power-local-llm/phoneclaw-review) — AI 에이전트가 폰을 제어하게 하는 macOS 앱.',
+          '[PhoneClaw 리뷰](/ko/power-local-llm/phoneclaw-review) — 기기 내 모델로 AI 에이전트를 실행하는 iOS 앱.',
           '[Open Interpreter 리뷰](/ko/power-local-llm/open-interpreter-review) — 로컬 LLM이 컴퓨터를 제어하게 하는 도구.',
           '[Local Operator 리뷰](/ko/power-local-llm/local-operator-review) — 코드를 작성하고 실행하는 데스크톱 에이전트.',
           '[로컬 LLM 코드·개발 도구 비교](/ko/power-local-llm/local-llm-code-development-compared) — 코딩 및 에이전트 도구 카테고리 비교.',

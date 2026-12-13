@@ -1,0 +1,373 @@
+
+## 2026-12-13 (vs origin/main)
+- Local voice assistants win on privacy and need no subscription; cloud assistants still lead on out-of-box polish and broad skills. This decision guide compares a local stack (Home Assistant Assist + Whisper + a local LLM) against cloud assistants (Alexa, Google) across privacy, cost, accuracy, skill
+- Local vs cloud voice assistants: local wins on privacy and needs no subscription, cloud leads on polish and skills. When each one wins.
+- **A local voice assistant wins on privacy, offline operation, and needing no subscription; a cloud assistant like Alexa or Google still wins on out-of-box polish and the breadth of third-party skills.** Choose local for privacy and control, cloud for zero-effort convenience.
+- What a Cloud Voice Assistant Is and Where Your Voice Goes
+- Local voice assistants win on privacy, offline operation, and needing no subscription; cloud assistants win on out-of-box polish and the breadth of third-party skills.
+- Local (Assist + Whisper + Piper + a local LLM): private, no subscription, offline, more setup
+- Cloud leads on zero setup and broad skills; local leads on privacy and no required subscription
+- What a Cloud Voice Assistant Is and Where Your Voice Goes
+- **A cloud voice assistant recognizes and answers your request on the provider\'s servers, not on the speaker.** The speaker listens locally for the wake word; what you say after it travels to the provider.
+- **Alexa:** since 28 March 2025 the "Do Not Send Voice Recordings" option is gone from the few Echo models that had it; audio goes to Amazon\'s cloud ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). The "Don\'t save recordin
+- **Google:** Gemini for Home is replacing Google Assistant on speakers and displays, in early access; a home that switches cannot switch back ([Google Help](https://support.google.com/googlehome/answer/16618650)).
+- **Siri:** requests are processed on the device whenever possible, some go to Apple, and Apple does not store audio unless you opt in ([Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)).
+- **Home Assistant:** with local speech-to-text and text-to-speech, audio stays on your hardware; the optional Home Assistant Link service sends speech to the cloud ([Home Assistant](https://www.home-assistant.io/voice-pe/)).
+- **Reduce exposure:** use the microphone mute switch, review saved recordings in the vendor app, and check which engines your Home Assistant pipeline uses.
+- **Local wins privacy, subscription-free use, and offline; cloud wins skills and effort.** Use the table to match your priority.
+- Local vs cloud voice assistant comparison across privacy, subscription, accuracy, skills, offline, and effort: local wins 3 criteria, cloud wins 3.
+- Free basics; paid AI plans
+- Local hardware: a [Home Assistant Voice Preview Edition](https://www.home-assistant.io/voice-pe/) speaker lists at $69 (MSRP) and still needs a Home Assistant server; no subscription is required.
+- Cloud plans: [Alexa+](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence) costs $19.99 a month without Prime in the US and is included with Prime; [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/) costs $
+- Small hardware: Home Assistant reports that [Speech-to-Phrase](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) answers in under one second on a Raspberry Pi 4 but knows only set commands, while Whisper takes around 8 seconds there and under one second on an Intel NUC.
+- Speech recognition run by the vendor, with no model for you to pick or tune.
+- **Choose local if privacy, offline operation, or avoiding subscriptions matter; choose cloud if you want zero setup and the widest skills.** If unsure and you value privacy, start local with a mini PC.
+- Local vs cloud voice assistant decision tree: privacy, no-subscription, or offline priority leads to local; zero setup and the widest skills leads to cloud; unsure but privacy-leaning users start local on a GPU-equipped mini PC.
+- For home control it can be, depending on your language, speech-to-text engine and hardware; local speech-to-text is the main limit for some languages. Cloud assistants still lead on out-of-box use and broad third-party skills.
+- Yes, if speech-to-text, text-to-speech, the conversation agent and the devices are all local. A cloud speech service, a cloud LLM or a cloud-based device reintroduces an internet dependency, and remote access from outside the home needs connectivity.
+- Local means buying hardware up front and needs no subscription. Cloud speakers have a low entry price; the paid AI tiers are Alexa+ ($19.99 a month without Prime in the US) and Google Home Premium ($10 or $20 a month). Which costs less depends on the hardware you already own and the plans you pay fo
+- What is a cloud voice assistant?
+- A cloud voice assistant is a voice assistant, such as Alexa, that processes your spoken request on the provider\'s servers. The speaker mainly listens for the wake word, then sends the audio over the internet for recognition and the answer.
+- Do smart speakers with AI assistants send my voice to the cloud?
+- Alexa sends requests to Amazon\'s cloud. Google speakers also rely on Google\'s servers. Siri processes requests on the device when it can and sends others to Apple. A Home Assistant setup with local speech engines keeps the audio at home.
+- Is a voice assistant useful during internet outages?
+- A cloud assistant loses most functions without internet. A fully local Home Assistant pipeline still controls local devices on your home network, but web questions, streaming and cloud-based devices stop working.
+- Which voice assistant processes commands locally without a subscription?
+- Home Assistant Assist with Speech-to-Phrase or Whisper and Piper runs on your own hardware and needs no subscription. You need a Home Assistant server plus a microphone device, for example Voice Preview Edition ($69 MSRP).
+- [Alexa+](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence)
+- [Alexa+ international](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/)
+- [Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Home Assistant Assist](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Voice Preview Edition](https://www.home-assistant.io/voice-pe/)
+- [Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- يتفوق المساعدون الصوتيون المحليون في الخصوصية ولا يتطلبون اشتراكًا؛ بينما لا تزال المساعدات السحابية تتقدم في جاهزية الاستخدام واتساع المهارات. يقارن دليل القرار هذا بنية محلية (Home Assistant Assist + Whisper + نموذج لغوي محلي) بالمساعدات السحابية (Alexa وGoogle) في الخصوصية والتكلفة والدقة والمهار
+- المحلي يفوز في الخصوصية والعمل دون إنترنت ودون اشتراك؛ والسحابي يتقدم في المهارات. مقارنة Alexa وGoogle مع Home Assistant Assist وWhisper.
+- مساعد صوتي محلي مقابل سحابي: المحلي يفوز في الخصوصية ولا يتطلب اشتراكًا، والسحابي يتقدم في الجاهزية والمهارات.
+- **يفوز المساعد الصوتي المحلي في الخصوصية والعمل دون إنترنت وعدم الحاجة إلى اشتراك؛ بينما لا يزال المساعد السحابي مثل Alexa أو Google يفوز في جاهزية الاستخدام واتساع مهارات الطرف الثالث.** اختر المحلي للخصوصية والتحكم، والسحابي للراحة دون جهد.
+- ما هو المساعد الصوتي السحابي وأين يذهب صوتك
+- يتفوق المساعدون الصوتيون المحليون في الخصوصية والعمل دون إنترنت وعدم الحاجة إلى اشتراك؛ بينما تتفوق المساعدات السحابية في جاهزية الاستخدام واتساع مهارات الطرف الثالث.
+- محلي (Assist + Whisper + Piper + نموذج لغوي محلي): خاص، دون اشتراك، دون إنترنت، إعداد أكثر
+- السحابة تتقدم في الإعداد الصفري والمهارات الواسعة؛ والمحلي يتقدم في الخصوصية وعدم الحاجة إلى اشتراك
+- ما هو المساعد الصوتي السحابي وأين يذهب صوتك
+- **يتعرف المساعد الصوتي السحابي على طلبك ويجيب عنه على خوادم المزوّد، لا في مكبر الصوت.** يستمع المكبر محليًا إلى كلمة التنشيط، وما تقوله بعدها يُرسل إلى المزوّد.
+- **Alexa:** منذ 28 مارس 2025 أُلغي خيار "Do Not Send Voice Recordings" في طرازات Echo القليلة التي كانت توفره، ويذهب الصوت إلى سحابة Amazon ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). أما إعداد "Don\'t save recordings" 
+- **Google:** يحل Gemini for Home محل مساعد Google على مكبرات الصوت والشاشات، وهو في مرحلة الوصول المبكر؛ ولا يمكن للمنزل الذي ينتقل إليه العودة ([مساعدة Google](https://support.google.com/googlehome/answer/16618650)).
+- **Siri:** تُعالَج الطلبات على الجهاز متى أمكن، ويُرسل بعضها إلى Apple، ولا تحتفظ Apple بالصوت إلا بموافقتك ([Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)).
+- **Home Assistant:** مع تحويل الكلام إلى نص والنص إلى كلام محليًا يبقى الصوت على عتادك؛ أما خدمة Home Assistant Link الاختيارية فترسل الكلام إلى السحابة ([Home Assistant](https://www.home-assistant.io/voice-pe/)).
+- **لتقليل الانكشاف:** استخدم مفتاح كتم الميكروفون، وراجع التسجيلات المحفوظة في تطبيق الشركة، وتحقق من المحركات التي يستخدمها مسار Home Assistant لديك.
+- **المحلي يفوز في الخصوصية وعدم الاشتراك والعمل دون إنترنت؛ والسحابي يفوز في المهارات والجهد.** استخدم الجدول لمطابقة أولويتك.
+- مقارنة المساعد الصوتي المحلي والسحابي في الخصوصية والاشتراك والدقة والمهارات والعمل دون إنترنت والجهد: يفوز المحلي في 3 معايير والسحابي في 3.
+- أساسيات مجانية؛ خطط مدفوعة
+- العتاد المحلي: السعر المقترح لمكبر الصوت [Home Assistant Voice Preview Edition](https://www.home-assistant.io/voice-pe/) هو ‎$69، ويحتاج أيضًا إلى خادم Home Assistant؛ ولا يتطلب اشتراكًا.
+- الخطط السحابية: تكلف [Alexa+](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence) في الولايات المتحدة ‎$19.99 شهريًا دون Prime وهي مشمولة مع Prime؛ وتكلف [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/) 
+- العتاد الصغير: يذكر Home Assistant أن [Speech-to-Phrase](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) يستجيب في أقل من ثانية على Raspberry Pi 4 لكنه لا يعرف سوى أوامر محددة، بينما يستغرق Whisper نحو 8 ثوانٍ عليه وأقل من ثانية على Intel NUC.
+- تتولى الشركة المزوّدة التعرف على الكلام، فلا تحتاج إلى اختيار نموذج أو ضبطه.
+- **اختر المحلي إذا كانت الخصوصية أو العمل دون إنترنت أو تجنب الاشتراكات مهمة؛ واختر السحابي إذا أردت إعدادًا صفريًا وأوسع المهارات.** إذا لم تكن متأكدًا وتقدّر الخصوصية، فابدأ محليًا بجهاز كمبيوتر مصغر.
+- شجرة قرار المساعد الصوتي المحلي مقابل السحابي: الخصوصية/دون اشتراك/دون إنترنت تؤدي إلى المحلي، وإعداد صفري وأوسع المهارات يؤدي إلى السحابي، وغير المتأكدين المائلين للخصوصية يبدؤون محليًا بجهاز كمبيوتر مصغر مزود بـ GPU.
+- للتحكم في المنزل يمكن أن يكون كذلك، بحسب اللغة ومحرك تحويل الكلام إلى نص والعتاد؛ ففي بعض اللغات يكون التعرف المحلي هو القيد الرئيسي. ولا تزال السحابة تتقدم في الاستخدام الفوري ومهارات الطرف الثالث.
+- نعم، إذا كان تحويل الكلام إلى نص والنص إلى كلام ووكيل المحادثة والأجهزة كلها محلية. خدمة صوت سحابية أو نموذج لغوي سحابي أو جهاز يعتمد على السحابة يعيد الحاجة إلى الإنترنت، والوصول عن بُعد يحتاج اتصالًا.
+- في المحلي تشتري العتاد مقدمًا دون اشتراك. ولمكبرات الصوت السحابية سعر دخول منخفض؛ أما مستويات الذكاء الاصطناعي المدفوعة فهي Alexa+ (‏‎$19.99 شهريًا دون Prime في الولايات المتحدة) وGoogle Home Premium (‏‎$10 أو ‎$20 شهريًا). وأيهما أرخص يتوقف على العتاد الذي تملكه والخطط التي تدفعها أصلًا.
+- ما هو المساعد الصوتي السحابي؟
+- هو مساعد صوتي مثل Alexa يعالج طلبك المنطوق على خوادم المزوّد. يستمع المكبر أساسًا إلى كلمة التنشيط، ثم يرسل الصوت عبر الإنترنت للتعرف عليه والرد.
+- هل ترسل مكبرات الصوت الذكية صوتي إلى السحابة؟
+- ترسل Alexa الطلبات إلى سحابة Amazon، وتعتمد مكبرات Google على خوادم Google أيضًا. ويعالج Siri الطلبات على الجهاز متى أمكن ويرسل غيرها إلى Apple. أما Home Assistant بمحركات صوت محلية فيبقي الصوت في المنزل.
+- هل يفيد المساعد الصوتي عند انقطاع الإنترنت؟
+- يفقد المساعد السحابي معظم وظائفه دون إنترنت. أما مسار Home Assistant المحلي بالكامل فيظل يتحكم في الأجهزة المحلية على شبكة منزلك، لكن أسئلة الويب والبث والأجهزة السحابية تتوقف.
+- ما المساعد الصوتي الذي يعالج الأوامر محليًا دون اشتراك؟
+- يعمل Home Assistant Assist مع Speech-to-Phrase أو Whisper وPiper على عتادك ودون اشتراك. تحتاج إلى خادم Home Assistant وجهاز بميكروفون، مثل Voice Preview Edition (السعر المقترح ‎$69).
+- [Alexa+](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence)
+- [Alexa+ international](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/)
+- [Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Home Assistant Assist](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Voice Preview Edition](https://www.home-assistant.io/voice-pe/)
+- [Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- المحلي يفوز في الخصوصية والعمل دون إنترنت ودون اشتراك؛ والسحابي يتقدم في المهارات. مقارنة Alexa وGoogle مع Home Assistant Assist وWhisper.
+- Lokale Sprachassistenten gewinnen beim Datenschutz und brauchen kein Abo; Cloud-Assistenten führen weiterhin bei der Politur ab Werk und bei der Breite der Skills. Dieser Entscheidungs-Leitfaden vergleicht einen lokalen Stack (Home Assistant Assist + Whisper + ein lokales LLM) mit Cloud-Assistenten 
+- Lokale vs. Cloud-Sprachassistenten: Lokal gewinnt beim Datenschutz und braucht kein Abo, die Cloud führt bei Politur und Skills.
+- **Ein lokaler Sprachassistent gewinnt bei Datenschutz, Offline-Betrieb und Abo-Freiheit; ein Cloud-Assistent wie Alexa oder Google gewinnt weiterhin bei der Politur ab Werk und der Breite an Drittanbieter-Skills.** Wählen Sie lokal für Datenschutz und Kontrolle, die Cloud für Komfort ohne Aufwand.
+- Was ein Cloud-Sprachassistent ist und wohin Ihre Stimme geht
+- Lokale Sprachassistenten gewinnen bei Datenschutz, Offline-Betrieb und Abo-Freiheit; Cloud-Assistenten gewinnen bei der Politur ab Werk und der Breite an Drittanbieter-Skills.
+- Lokal (Assist + Whisper + Piper + ein lokales LLM): privat, kein Abo, offline, mehr Einrichtung
+- Die Cloud führt bei null Einrichtung und breiten Skills; lokal führt beim Datenschutz und braucht kein Abo
+- Was ein Cloud-Sprachassistent ist und wohin Ihre Stimme geht
+- **Ein Cloud-Sprachassistent erkennt und beantwortet Ihre Anfrage auf den Servern des Anbieters, nicht im Lautsprecher.** Der Lautsprecher lauscht lokal auf das Aktivierungswort; was Sie danach sagen, geht an den Anbieter.
+- **Alexa:** Seit dem 28. März 2025 ist die Option „Do Not Send Voice Recordings“ bei den wenigen Echo-Modellen, die sie hatten, entfallen; die Audiodaten gehen in Amazons Cloud ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28))
+- **Google:** Gemini for Home löst den Google Assistant auf Lautsprechern und Displays ab, derzeit im Early Access; ein umgestelltes Zuhause kann nicht zurückwechseln ([Google-Hilfe](https://support.google.com/googlehome/answer/16618650)).
+- **Siri:** Anfragen werden nach Möglichkeit auf dem Gerät verarbeitet, manche gehen an Apple; Audio speichert Apple nur mit Ihrer Zustimmung ([Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)).
+- **Home Assistant:** Mit lokaler Sprache-zu-Text und Text-zu-Sprache bleibt das Audio auf Ihrer Hardware; der optionale Dienst Home Assistant Link schickt Sprache in die Cloud ([Home Assistant](https://www.home-assistant.io/voice-pe/)).
+- **Weniger preisgeben:** Nutzen Sie den Mikrofon-Stummschalter, prüfen Sie gespeicherte Aufnahmen in der Hersteller-App und kontrollieren Sie, welche Engines Ihre Home-Assistant-Pipeline nutzt.
+- **Lokal gewinnt bei Datenschutz, Abo-Freiheit und Offline; die Cloud gewinnt bei Skills und Aufwand.** Ordnen Sie mit der Tabelle Ihre Priorität zu.
+- Vergleich lokaler und Cloud-Sprachassistenten bei Datenschutz, Abo, Genauigkeit, Skills, Offline und Aufwand: lokal gewinnt 3 Kriterien, die Cloud 3.
+- Basis gratis; KI-Abos extra
+- Lokale Hardware: Der Lautsprecher [Home Assistant Voice Preview Edition](https://www.home-assistant.io/voice-pe/) kostet laut Hersteller-UVP 59 € und braucht zusätzlich einen Home-Assistant-Server; ein Abo ist nicht nötig.
+- Cloud-Tarife: [Alexa+](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch) kostet in Deutschland nach der Early-Access-Phase ohne Prime 22,99 € pro Monat; [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/) kostet in de
+- Kleine Hardware: Laut Home Assistant antwortet [Speech-to-Phrase](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) auf einem Raspberry Pi 4 in unter einer Sekunde, kennt aber nur feste Befehle; Whisper braucht dort rund 8 Sekunden und auf einem Intel NUC unter eine Sekunde.
+- Spracherkennung durch den Hersteller, ohne dass Sie ein Modell wählen oder abstimmen.
+- **Wählen Sie lokal, wenn Datenschutz, Offline-Betrieb oder Abo-Freiheit zählen; wählen Sie die Cloud, wenn Sie null Einrichtung und die breitesten Skills wollen.** Wenn Sie unsicher sind und Datenschutz schätzen, starten Sie lokal mit einem Mini-PC.
+- Entscheidungsbaum lokal vs Cloud-Sprachassistent: Datenschutz/Abo-Freiheit/Offline führt zu lokal, null Einrichtung und breiteste Skills führt zu Cloud, Unentschlossene mit Datenschutzneigung starten lokal auf einem Mini-PC mit GPU.
+- Für die Heimsteuerung kann sie das sein, abhängig von Sprache, Spracherkennungs-Engine und Hardware; bei manchen Sprachen ist die lokale Spracherkennung die Hauptgrenze. Cloud-Assistenten führen weiterhin beim Betrieb ab Werk und bei breiten Drittanbieter-Skills.
+- Ja, wenn Sprache-zu-Text, Text-zu-Sprache, der Konversationsagent und die Geräte alle lokal sind. Ein Cloud-Sprachdienst, ein Cloud-LLM oder ein cloudbasiertes Gerät bringt die Internetabhängigkeit zurück, und der Fernzugriff von außen braucht eine Verbindung.
+- Lokal kaufen Sie Hardware im Voraus und brauchen kein Abo. Cloud-Lautsprecher haben einen niedrigen Einstiegspreis; die bezahlten KI-Stufen sind Alexa+ (22,99 € pro Monat ohne Prime in Deutschland nach dem Early Access) und Google Home Premium (10 $ oder 20 $ pro Monat in den USA). Was günstiger ist
+- Was ist ein Cloud-Sprachassistent?
+- Ein Cloud-Sprachassistent, etwa Alexa, verarbeitet Ihre gesprochene Anfrage auf den Servern des Anbieters. Der Lautsprecher lauscht vor allem auf das Aktivierungswort und schickt das Audio dann übers Internet zur Erkennung und Beantwortung.
+- Senden Smart-Lautsprecher mit KI-Assistenten meine Stimme in die Cloud?
+- Alexa schickt Anfragen in Amazons Cloud. Auch Google-Lautsprecher nutzen Googles Server. Siri verarbeitet Anfragen nach Möglichkeit auf dem Gerät und schickt andere an Apple. Ein Home-Assistant-Aufbau mit lokalen Sprach-Engines behält das Audio im Haus.
+- Nützt ein Sprachassistent bei einem Internetausfall?
+- Ein Cloud-Assistent verliert ohne Internet die meisten Funktionen. Eine vollständig lokale Home-Assistant-Pipeline steuert weiterhin lokale Geräte im Heimnetz, Web-Fragen, Streaming und cloudbasierte Geräte fallen aber aus.
+- Welcher Sprachassistent verarbeitet Befehle lokal und ohne Abo?
+- Home Assistant Assist mit Speech-to-Phrase oder Whisper und Piper läuft auf Ihrer eigenen Hardware und braucht kein Abo. Nötig sind ein Home-Assistant-Server und ein Mikrofongerät, etwa die Voice Preview Edition (59 € UVP).
+- [Alexa+](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence)
+- [Alexa+ international](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/)
+- [Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Home Assistant Assist](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Voice Preview Edition](https://www.home-assistant.io/voice-pe/)
+- [Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- Los asistentes de voz locales ganan en privacidad y no requieren suscripción; los de la nube siguen liderando en acabado de fábrica y amplitud de skills. Esta guía de decisión compara un stack local (Home Assistant Assist + Whisper + un LLM local) con los asistentes en la nube (Alexa, Google) en pri
+- Asistentes de voz local vs. nube: el local gana en privacidad y no exige suscripción; la nube lidera en acabado y skills.
+- **Un asistente de voz local gana en privacidad, funcionamiento sin conexión y ausencia de suscripción; un asistente en la nube como Alexa o Google sigue ganando en acabado de fábrica y en amplitud de skills de terceros.** Elige local por privacidad y control, la nube por comodidad sin esfuerzo.
+- Qué es un asistente de voz en la nube y adónde va tu voz
+- Los asistentes de voz locales ganan en privacidad, funcionamiento sin conexión y ausencia de suscripción; los de la nube ganan en acabado de fábrica y amplitud de skills de terceros.
+- Local (Assist + Whisper + Piper + un LLM local): privado, sin suscripción, sin conexión, más configuración
+- La nube lidera en cero configuración y skills amplias; lo local lidera en privacidad y no exige suscripción
+- Qué es un asistente de voz en la nube y adónde va tu voz
+- **Un asistente de voz en la nube reconoce y responde tu petición en los servidores del proveedor, no en el altavoz.** El altavoz escucha en local la palabra de activación; lo que dices después viaja al proveedor.
+- **Alexa:** desde el 28 de marzo de 2025 ya no existe la opción "Do Not Send Voice Recordings" en los pocos modelos Echo que la tenían; el audio va a la nube de Amazon ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). El ajus
+- **Google:** Gemini for Home está sustituyendo al Asistente de Google en altavoces y pantallas, en acceso anticipado; un hogar que cambia no puede volver atrás ([Ayuda de Google](https://support.google.com/googlehome/answer/16618650)).
+- **Siri:** las peticiones se procesan en el dispositivo siempre que es posible, algunas van a Apple, y Apple no guarda audio salvo que lo autorices ([Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)).
+- **Home Assistant:** con voz a texto y texto a voz locales, el audio se queda en tu hardware; el servicio opcional Home Assistant Link envía la voz a la nube ([Home Assistant](https://www.home-assistant.io/voice-pe/)).
+- **Para exponer menos:** usa el interruptor de silencio del micrófono, revisa las grabaciones guardadas en la app del fabricante y comprueba qué motores usa tu pipeline de Home Assistant.
+- **Lo local gana en privacidad, uso sin suscripción y sin conexión; la nube gana en skills y esfuerzo.** Usa la tabla para situar tu prioridad.
+- Comparación de asistente de voz local vs. nube en privacidad, suscripción, precisión, skills, sin conexión y esfuerzo: local gana 3 criterios y la nube 3.
+- Básico gratis; planes de IA
+- Hardware local: el altavoz [Home Assistant Voice Preview Edition](https://www.home-assistant.io/voice-pe/) tiene un precio recomendado de 59 € y además necesita un servidor Home Assistant; no exige suscripción.
+- Planes en la nube: [Alexa+](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch) cuesta en España 22,99 € al mes sin Prime tras el acceso anticipado; [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/) cuesta en EE. UU. 
+- Hardware modesto: según Home Assistant, [Speech-to-Phrase](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) responde en menos de un segundo en una Raspberry Pi 4 pero solo conoce órdenes fijas; Whisper tarda allí unos 8 segundos y menos de uno en un Intel NUC.
+- Reconocimiento de voz a cargo del fabricante, sin elegir ni ajustar un modelo.
+- **Elige local si importan la privacidad, el funcionamiento sin conexión o evitar suscripciones; elige la nube si quieres cero configuración y las skills más amplias.** Si dudas y valoras la privacidad, empieza en local con un mini PC.
+- Árbol de decisión local vs nube para asistente de voz: privacidad/sin cuotas/offline lleva a local, cero configuración y skills más amplias lleva a la nube, e indecisos con tendencia a la privacidad empiezan local en un mini PC con GPU.
+- Para controlar el hogar puede serlo, según el idioma, el motor de voz a texto y el hardware; en algunos idiomas el reconocimiento local es el principal límite. La nube sigue liderando en uso de fábrica y skills de terceros.
+- Sí, si la voz a texto, el texto a voz, el agente de conversación y los dispositivos son locales. Un servicio de voz en la nube, un LLM en la nube o un dispositivo dependiente de la nube devuelve la dependencia de internet, y el acceso remoto desde fuera necesita conexión.
+- En local compras el hardware por adelantado y no necesitas suscripción. Los altavoces en la nube tienen un precio de entrada bajo; los niveles de IA de pago son Alexa+ (22,99 € al mes sin Prime en España tras el acceso anticipado) y Google Home Premium (10 $ o 20 $ al mes en EE. UU.). Cuál sale más 
+- ¿Qué es un asistente de voz en la nube?
+- Es un asistente de voz, como Alexa, que procesa tu petición hablada en los servidores del proveedor. El altavoz escucha sobre todo la palabra de activación y luego envía el audio por internet para reconocerlo y responder.
+- ¿Los altavoces inteligentes con IA envían mi voz a la nube?
+- Alexa envía las peticiones a la nube de Amazon. Los altavoces de Google también dependen de servidores de Google. Siri procesa en el dispositivo cuando puede y envía el resto a Apple. Un montaje de Home Assistant con motores de voz locales mantiene el audio en casa.
+- ¿Sirve un asistente de voz cuando se cae internet?
+- Un asistente en la nube pierde casi todas sus funciones sin internet. Un pipeline de Home Assistant totalmente local sigue controlando los dispositivos locales de tu red, pero las preguntas web, el streaming y los dispositivos en la nube dejan de funcionar.
+- ¿Qué asistente de voz procesa órdenes en local sin suscripción?
+- Home Assistant Assist con Speech-to-Phrase o Whisper y Piper funciona en tu propio hardware y no requiere suscripción. Necesitas un servidor Home Assistant y un dispositivo con micrófono, por ejemplo Voice Preview Edition (59 € de precio recomendado).
+- [Alexa+](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence)
+- [Alexa+ international](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/)
+- [Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Home Assistant Assist](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Voice Preview Edition](https://www.home-assistant.io/voice-pe/)
+- [Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- 로컬 음성 어시스턴트는 프라이버시에서 우세하고 구독이 필요 없습니다. 클라우드 어시스턴트는 완성도와 스킬 폭에서 여전히 앞섭니다. 이 결정 가이드는 로컬 스택(Home Assistant Assist + Whisper + 로컬 LLM)과 클라우드 어시스턴트(Alexa, Google)를 프라이버시, 비용, 정확도, 스킬, 오프라인 동작, 노력 측면에서 비교하고 각각이 언제 더 나은지 설명합니다.
+- 로컬 vs 클라우드 음성 어시스턴트: 로컬은 프라이버시에서 우세하고 구독이 필요 없으며 클라우드는 완성도와 스킬에서 앞섭니다.
+- **로컬 음성 어시스턴트는 프라이버시, 오프라인 동작, 구독 불필요에서 우세합니다. Alexa나 Google과 같은 클라우드 어시스턴트는 완성도와 타사 스킬 폭에서 여전히 앞섭니다.** 프라이버시와 제어권을 원하면 로컬을, 손쉬운 편의성을 원하면 클라우드를 선택하십시오.
+- 클라우드 음성 어시스턴트란 무엇이며 목소리는 어디로 가는가
+- 로컬 음성 어시스턴트는 프라이버시, 오프라인 동작, 구독 불필요에서 우세합니다. 클라우드 어시스턴트는 완성도와 타사 스킬 폭에서 앞섭니다.
+- 클라우드는 제로 설정과 폭넓은 스킬에서, 로컬은 프라이버시와 구독 불필요에서 앞섭니다
+- 클라우드 음성 어시스턴트란 무엇이며 목소리는 어디로 가는가
+- **클라우드 음성 어시스턴트는 스피커가 아니라 업체 서버에서 요청을 인식하고 답합니다.** 스피커는 호출어를 기기에서 대기하며, 그 뒤에 하는 말은 업체로 전송됩니다.
+- **Alexa:** 2025년 3월 28일부터 일부 Echo 모델에 있던 "Do Not Send Voice Recordings" 옵션이 없어졌고 음성은 Amazon 클라우드로 전송됩니다([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). "Don\'t save recordings" 설정은 처리 후 녹음을 삭제할 뿐 음성을 집 안에 두지는 않습니다.
+- **Google:** Gemini for Home이 스피커와 디스플레이의 Google 어시스턴트를 대체하고 있으며 조기 체험 단계입니다. 전환한 가정은 되돌릴 수 없습니다([Google 도움말](https://support.google.com/googlehome/answer/16618650)).
+- **Siri:** 가능한 경우 기기에서 처리하고 일부는 Apple로 보내며, 동의하지 않으면 Apple은 음성을 저장하지 않습니다([Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)).
+- **Home Assistant:** 음성 인식과 음성 합성을 로컬로 구성하면 음성은 사용자 하드웨어에 남습니다. 선택 사항인 Home Assistant Link는 음성을 클라우드로 보냅니다([Home Assistant](https://www.home-assistant.io/voice-pe/)).
+- **노출 줄이기:** 마이크 음소거 스위치를 사용하고, 업체 앱에서 저장된 녹음을 확인하며, Home Assistant 파이프라인의 엔진을 점검하십시오.
+- **로컬은 프라이버시, 구독 불필요, 오프라인에서 우세하고 클라우드는 스킬과 노력에서 우세합니다.** 표에서 우선순위를 확인하십시오.
+- 프라이버시, 구독, 정확도, 스킬, 오프라인, 노력으로 본 로컬 vs 클라우드 음성 어시스턴트 비교: 로컬 3개 항목, 클라우드 3개 항목에서 우세합니다.
+- 로컬 하드웨어: [Home Assistant Voice Preview Edition](https://www.home-assistant.io/voice-pe/) 스피커의 권장 소비자가는 $69이며 Home Assistant 서버가 별도로 필요합니다. 구독은 필요 없습니다.
+- 클라우드 요금제: [Alexa+](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence)는 미국에서 Prime 비회원 월 $19.99이며 Prime에 포함됩니다. [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/)은 미국에서 월 $10(Standard) 또는 $20(Advanced)입니다.
+- 소형 하드웨어: Home Assistant에 따르면 [Speech-to-Phrase](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)는 Raspberry Pi 4에서 1초 미만이지만 정해진 명령만 인식합니다. Whisper는 같은 장치에서 약 8초, Intel NUC에서는 1초 미만입니다.
+- 음성 인식은 업체가 운영하므로 모델을 고르거나 조정할 필요가 없습니다.
+- **프라이버시, 오프라인 동작, 구독 회피가 중요하면 로컬을, 제로 설정과 가장 폭넓은 스킬을 원하면 클라우드를 선택하십시오.** 확신이 없고 프라이버시를 중시한다면 미니 PC로 로컬부터 시작하십시오.
+- 로컬 vs 클라우드 음성 비서 결정 트리: 프라이버시/구독 불필요/오프라인은 로컬로, 제로 설정과 가장 광범위한 스킬은 클라우드로, 프라이버시 성향이지만 미결정인 경우 GPU 장착 미니 PC로 로컬부터 시작합니다.
+- 가정 제어 용도라면 언어, 음성 인식 엔진, 하드웨어에 따라 가능합니다. 일부 언어는 로컬 음성 인식이 주요 한계입니다. 바로 쓰기 편한 점과 타사 스킬 폭에서는 클라우드가 앞섭니다.
+- 예. 음성 인식, 음성 합성, 대화 에이전트, 기기가 모두 로컬이면 가능합니다. 클라우드 음성 서비스, 클라우드 LLM, 클라우드 의존 기기를 쓰면 인터넷이 다시 필요하며 외부에서의 원격 접속에도 연결이 필요합니다.
+- 로컬은 하드웨어를 먼저 구매하며 구독이 필요 없습니다. 클라우드 스피커는 진입 가격이 낮고 유료 AI 등급은 Alexa+(미국 Prime 비회원 월 $19.99)와 Google Home Premium(미국 월 $10 또는 $20)입니다. 어느 쪽이 저렴한지는 이미 가진 하드웨어와 어차피 내는 요금제에 달려 있습니다.
+- Alexa처럼 말한 요청을 업체 서버에서 처리하는 음성 어시스턴트입니다. 스피커는 주로 호출어를 대기한 뒤 음성을 인터넷으로 보내 인식과 응답을 수행합니다.
+- AI 어시스턴트가 있는 스마트 스피커는 내 목소리를 클라우드로 보냅니까?
+- Alexa는 요청을 Amazon 클라우드로 보냅니다. Google 스피커도 Google 서버에 의존합니다. Siri는 가능하면 기기에서 처리하고 나머지는 Apple로 보냅니다. 로컬 음성 엔진을 쓰는 Home Assistant는 음성을 집 안에 둡니다.
+- 인터넷이 끊겨도 음성 어시스턴트가 쓸모 있습니까?
+- 클라우드 어시스턴트는 인터넷 없이는 대부분의 기능을 잃습니다. 완전 로컬 Home Assistant 파이프라인은 홈 네트워크의 로컬 기기를 계속 제어하지만 웹 질문, 스트리밍, 클라우드 기기는 동작하지 않습니다.
+- 구독 없이 명령을 로컬에서 처리하는 음성 어시스턴트는 무엇입니까?
+- Speech-to-Phrase 또는 Whisper와 Piper를 사용하는 Home Assistant Assist는 자신의 하드웨어에서 실행되며 구독이 필요 없습니다. Home Assistant 서버와 마이크 장치(예: Voice Preview Edition, 권장가 $69)가 필요합니다.
+- [Alexa+](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence)
+- [Alexa+ international](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/)
+- [Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Home Assistant Assist](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Voice Preview Edition](https://www.home-assistant.io/voice-pe/)
+- [Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- Les assistants vocaux locaux gagnent sur la confidentialité et ne demandent aucun abonnement ; les assistants cloud mènent encore sur la finition et l\'étendue des skills. Ce guide compare une pile locale (Home Assistant Assist + Whisper + un LLM local) aux assistants cloud (Alexa, Google) sur la co
+- Assistant vocal local ou cloud : le local gagne sur la confidentialité et sans abonnement, le cloud mène sur la finition et les skills.
+- **Un assistant vocal local gagne sur la confidentialité, le hors ligne et l\'absence d\'abonnement ; un assistant cloud comme Alexa ou Google gagne encore sur la finition et l\'étendue des skills tierces.** Choisissez le local pour la confidentialité et le contrôle, le cloud pour la commodité sans e
+- Qu\'est-ce qu\'un assistant vocal cloud et où va votre voix
+- Les assistants vocaux locaux gagnent sur la confidentialité, le hors ligne et l\'absence d\'abonnement ; les assistants cloud gagnent sur la finition et l\'étendue des skills tierces.
+- Local (Assist + Whisper + Piper + un LLM local) : privé, sans abonnement, hors ligne, plus de configuration
+- Le cloud mène sur zéro configuration et skills larges ; le local mène sur la confidentialité et l\'absence d\'abonnement
+- Qu\'est-ce qu\'un assistant vocal cloud et où va votre voix
+- **Un assistant vocal cloud reconnaît et traite votre demande sur les serveurs du fournisseur, pas dans l\'enceinte.** L\'enceinte écoute localement le mot d\'activation ; ce que vous dites ensuite part chez le fournisseur.
+- **Alexa :** depuis le 28 mars 2025, l\'option « Do Not Send Voice Recordings » a disparu des rares modèles Echo qui la proposaient ; l\'audio part dans le cloud d\'Amazon ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). Le 
+- **Google :** Gemini for Home remplace l\'Assistant Google sur les enceintes et écrans, en accès anticipé ; un foyer qui bascule ne peut plus revenir en arrière ([Aide Google](https://support.google.com/googlehome/answer/16618650)).
+- **Siri :** les demandes sont traitées sur l\'appareil quand c\'est possible, certaines vont chez Apple, et Apple ne conserve pas l\'audio sans votre accord ([Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)).
+- **Home Assistant :** avec la reconnaissance et la synthèse vocales locales, l\'audio reste sur votre matériel ; le service optionnel Home Assistant Link envoie la voix dans le cloud ([Home Assistant](https://www.home-assistant.io/voice-pe/)).
+- **Limiter l\'exposition :** utilisez l\'interrupteur du micro, consultez les enregistrements dans l\'application du fabricant et vérifiez les moteurs de votre pipeline Home Assistant.
+- **Le local gagne sur la confidentialité, l\'absence d\'abonnement et le hors ligne ; le cloud gagne sur les skills et l\'effort.** Le tableau permet de situer votre priorité.
+- Comparaison assistant vocal local ou cloud sur confidentialité, abonnement, précision, skills, hors ligne et effort : 3 critères pour chacun.
+- Base gratuite ; offres IA
+- Matériel local : l\'enceinte [Home Assistant Voice Preview Edition](https://www.home-assistant.io/voice-pe/) a un prix conseillé de 59 € et nécessite en plus un serveur Home Assistant ; aucun abonnement requis.
+- Offres cloud : [Alexa+](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch) coûte en France 22,99 € par mois sans Prime après l\'accès anticipé ; [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/) coûte aux États-Unis 
+- Petit matériel : selon Home Assistant, [Speech-to-Phrase](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) répond en moins d\'une seconde sur un Raspberry Pi 4 mais ne connaît que des commandes fixes ; Whisper y prend environ 8 secondes, et moins d\'une seconde sur un Intel
+- Une reconnaissance vocale gérée par l\'éditeur, sans modèle à choisir ni à régler.
+- **Choisissez le local si la confidentialité, le hors ligne ou l\'absence d\'abonnement comptent ; choisissez le cloud pour zéro configuration et les skills les plus larges.** En cas de doute, si la confidentialité compte, commencez en local avec un mini-PC.
+- Arbre de décision local vs cloud pour l\'assistant vocal : confidentialité/sans abonnement/hors ligne mène au local, zéro configuration et skills les plus larges mène au cloud, les indécis penchant pour la confidentialité commencent en local sur un mini-PC équipé d\'un GPU.
+- Pour piloter la maison, c’est possible selon la langue, le moteur de reconnaissance et le matériel ; pour certaines langues, la reconnaissance locale est la principale limite. Le cloud mène encore sur la prise en main et les skills tierces.
+- Oui, si la reconnaissance, la synthèse, l\'agent de conversation et les appareils sont tous locaux. Un service vocal cloud, un LLM cloud ou un appareil dépendant du cloud réintroduit le besoin d\'internet, et l\'accès à distance nécessite une connexion.
+- En local, vous achetez le matériel d\'avance, sans abonnement. Les enceintes cloud ont un prix d\'entrée bas ; les niveaux IA payants sont Alexa+ (22,99 € par mois sans Prime en France après l\'accès anticipé) et Google Home Premium (10 $ ou 20 $ par mois aux États-Unis). Le moins cher dépend du mat
+- Qu\'est-ce qu\'un assistant vocal cloud ?
+- C\'est un assistant vocal, comme Alexa, qui traite votre demande parlée sur les serveurs du fournisseur. L\'enceinte guette surtout le mot d\'activation, puis envoie l\'audio par internet pour la reconnaissance et la réponse.
+- Les enceintes connectées avec IA envoient-elles ma voix dans le cloud ?
+- Alexa envoie les demandes au cloud d\'Amazon. Les enceintes Google s\'appuient aussi sur les serveurs de Google. Siri traite sur l\'appareil quand il le peut et envoie le reste à Apple. Une installation Home Assistant avec des moteurs vocaux locaux garde l\'audio à la maison.
+- Un assistant vocal est-il utile pendant une panne internet ?
+- Un assistant cloud perd la plupart de ses fonctions sans internet. Un pipeline Home Assistant entièrement local continue de piloter les appareils locaux de votre réseau, mais les questions web, le streaming et les appareils cloud s\'arrêtent.
+- Quels assistants vocaux traitent les demandes localement, sans passer par le cloud ?
+- Home Assistant Assist avec Speech-to-Phrase ou Whisper et Piper tourne sur votre matériel, sans abonnement. Il faut un serveur Home Assistant et un appareil avec micro, par exemple la Voice Preview Edition (59 € conseillés). Siri traite certaines demandes sur l\'appareil, mais pas toutes.
+- [Alexa+](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence)
+- [Alexa+ international](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/)
+- [Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Home Assistant Assist](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Voice Preview Edition](https://www.home-assistant.io/voice-pe/)
+- [Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- ローカル音声アシスタントはプライバシーで勝り、サブスクリプションが不要です。クラウドアシスタントは依然として既製の完成度と幅広いスキルで先行します。本ガイドは、ローカルスタック（Home Assistant Assist + Whisper + ローカル LLM）とクラウドアシスタント（Alexa、Google）を、プライバシー・コスト・精度・スキル・オフライン動作・手間で比較し、どちらが勝つかを示します。
+- ローカル対クラウドの音声アシスタントをプライバシー・コスト・精度・スキル・オフライン動作で比較。ローカルはプライバシーとサブスク不要で勝り、クラウドは既製の完成度とスキル数で先行。選び方の判断基準を解説します。
+- ローカル対クラウドの音声アシスタント：ローカルはプライバシーで勝りサブスク不要、クラウドは完成度とスキルで先行します。
+- **ローカル音声アシスタントはプライバシー、オフライン動作、サブスク不要の点で勝り、Alexa や Google のようなクラウドアシスタントは既製の完成度とサードパーティスキルの幅で勝ります。** プライバシーと制御ならローカル、手間のかからない利便性ならクラウドです。
+- クラウド音声アシスタントとは何か、あなたの声はどこへ行くのか
+- ローカル音声アシスタントはプライバシー、オフライン動作、サブスク不要の点で勝り、クラウドアシスタントは既製の完成度とサードパーティスキルの幅で勝ります。
+- ローカル（Assist + Whisper + Piper + ローカル LLM）：プライベート、サブスク不要、オフライン、手間は多い
+- クラウドはゼロ設定と幅広いスキルで先行、ローカルはプライバシーとサブスク不要で先行
+- クラウド音声アシスタントとは何か、あなたの声はどこへ行くのか
+- **クラウド音声アシスタントは、スピーカーではなく事業者のサーバーで認識と応答を行います。** スピーカーはウェイクワードを端末内で待ち受け、その後の発話は事業者に送られます。
+- **Alexa：** 2025年3月28日以降、一部の Echo にあった「Do Not Send Voice Recordings」は廃止され、音声は Amazon のクラウドに送られます（[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)）。「Don\'t save recordings」は処理後に録音を削除する設定で、音声を家の中にとどめるものではありません。
+- **Google：** Gemini for Home がスピーカーやディスプレイの Google アシスタントを置き換えつつあり、早期アクセス中です。切り替えた家は元に戻せません（[Google ヘルプ](https://support.google.com/googlehome/answer/16618650)）。
+- **Siri：** 可能な限り端末内で処理し、一部は Apple に送られます。同意しない限り音声は保存されません（[Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)）。
+- **Home Assistant：** 音声認識と音声合成をローカルにすれば音声は自分の機器にとどまります。任意の Home Assistant Link は音声をクラウドに送ります（[Home Assistant](https://www.home-assistant.io/voice-pe/)）。
+- **露出を減らすには：** マイクのミュートスイッチを使い、メーカーのアプリで録音を確認し、Home Assistant のパイプラインで使うエンジンを確認します。
+- **ローカルはプライバシー・サブスク不要・オフラインで勝り、クラウドはスキルと手間で勝ります。** 表で自分の優先事項を対応づけましょう。
+- プライバシー・サブスク・精度・スキル・オフライン・手間で見るローカル対クラウド音声アシスタント比較。ローカルが3項目、クラウドが3項目で優位です。
+- ローカル機器：[Home Assistant Voice Preview Edition](https://www.home-assistant.io/voice-pe/) の希望小売価格は69米ドルで、別に Home Assistant サーバーが必要です。サブスクは不要です。
+- クラウドの料金：[Alexa+](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch) は日本では早期アクセス後、Prime 非会員は月額¥3,000です。[Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/) は米国で Standard が月10米ドル、Advanced が月20米ドルです。
+- 小型ハードウェア：Home Assistant によると [Speech-to-Phrase](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) は Raspberry Pi 4 で1秒未満ですが決まった命令のみです。Whisper は同機で約8秒、Intel NUC では1秒未満です。
+- 認識はメーカー側が運用し、モデルの選定や調整は不要です。
+- **プライバシー、オフライン動作、サブスク回避が重要ならローカル、ゼロ設定と最も幅広いスキルが欲しいならクラウドです。** 迷っていてプライバシーを重んじるなら、ミニPCでローカルから始めましょう。
+- ローカル対クラウド音声アシスタントの決定木。プライバシー・サブスク不要・オフラインはローカルへ、ゼロ設定と最も幅広いスキルはクラウドへ、迷うがプライバシー寄りの場合はGPU搭載ミニPCでローカルから始めます。
+- 家庭内の操作なら、言語、音声認識エンジン、ハードウェア次第で可能です。言語によってはローカル音声認識が主な制約になります。すぐ使える点と幅広いサードパーティスキルではクラウドが先行します。
+- はい。音声認識、音声合成、会話エージェント、機器がすべてローカルなら可能です。クラウドの音声サービスやクラウド LLM、クラウド依存の機器を使うとインターネットが必要になり、外出先からのアクセスにも接続が要ります。
+- ローカルは最初にハードウェアを購入し、サブスクは不要です。クラウドのスピーカーは導入価格が低く、有料の AI 枠は Alexa+（日本では早期アクセス後、Prime 非会員は月額¥3,000）と Google Home Premium（米国で月10または20米ドル）です。どちらが安いかは、手持ちの機器と元々払っているプラン次第です。
+- Alexa のように、話しかけた内容を事業者のサーバーで処理する音声アシスタントです。スピーカーは主にウェイクワードを待ち受け、その後の音声をインターネット経由で送り、認識と応答を行います。
+- AI アシスタント搭載のスマートスピーカーは声をクラウドに送りますか？
+- Alexa はリクエストを Amazon のクラウドに送ります。Google のスピーカーも Google のサーバーを利用します。Siri は可能なら端末内で処理し、他は Apple に送ります。ローカル音声エンジンを使う Home Assistant なら音声は家にとどまります。
+- インターネット障害のとき音声アシスタントは役に立ちますか？
+- クラウドアシスタントはネットがないと大半の機能を失います。完全ローカルの Home Assistant なら家庭内ネットワークの機器は操作できますが、ウェブ検索、ストリーミング、クラウド依存の機器は使えません。
+- サブスクなしで命令をローカル処理する音声アシスタントはどれですか？
+- Speech-to-Phrase または Whisper と Piper を使う Home Assistant Assist は自分の機器で動き、サブスクは不要です。Home Assistant サーバーとマイク機器（例：Voice Preview Edition、希望小売価格69米ドル）が必要です。
+- [Alexa+](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence)
+- [Alexa+ international](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/)
+- [Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Home Assistant Assist](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Voice Preview Edition](https://www.home-assistant.io/voice-pe/)
+- [Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- ローカル対クラウドの音声アシスタントをプライバシー・コスト・精度・スキル・オフライン動作で比較。ローカルはプライバシーとサブスク不要で勝り、クラウドは既製の完成度とスキル数で先行。選び方の判断基準を解説します。
+- Assistentes de voz locais ganham em privacidade e não exigem assinatura; os da nuvem ainda lideram em acabamento de fábrica e amplitude de skills. Este guia de decisão compara um stack local (Home Assistant Assist + Whisper + um LLM local) com assistentes na nuvem (Alexa, Google) em privacidade, cus
+- Assistente de voz local vs nuvem: o local ganha em privacidade e não exige assinatura; a nuvem lidera em acabamento e skills.
+- **Um assistente de voz local ganha em privacidade, operação offline e por não exigir assinatura; um assistente na nuvem como Alexa ou Google ainda ganha em acabamento de fábrica e na amplitude de skills de terceiros.** Escolha local por privacidade e controle, nuvem por comodidade sem esforço.
+- O que é um assistente de voz na nuvem e para onde vai a sua voz
+- Assistentes de voz locais ganham em privacidade, operação offline e por não exigir assinatura; os da nuvem ganham em acabamento de fábrica e amplitude de skills de terceiros.
+- Local (Assist + Whisper + Piper + um LLM local): privado, sem assinatura, offline, mais configuração
+- A nuvem lidera em zero configuração e skills amplas; o local lidera em privacidade e não exige assinatura
+- O que é um assistente de voz na nuvem e para onde vai a sua voz
+- **Um assistente de voz na nuvem reconhece e responde o seu pedido nos servidores do provedor, não no alto-falante.** O alto-falante escuta localmente a palavra de ativação; o que você diz depois vai para o provedor.
+- **Alexa:** desde 28 de março de 2025 a opção "Do Not Send Voice Recordings" deixou de existir nos poucos modelos Echo que a tinham; o áudio vai para a nuvem da Amazon ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). A confi
+- **Google:** o Gemini for Home está substituindo o Google Assistente em alto-falantes e telas, em acesso antecipado; uma casa que muda não pode voltar ([Ajuda do Google](https://support.google.com/googlehome/answer/16618650)).
+- **Siri:** os pedidos são processados no aparelho sempre que possível, alguns vão para a Apple, e a Apple não guarda áudio sem a sua permissão ([Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)).
+- **Home Assistant:** com reconhecimento e síntese de voz locais, o áudio fica no seu hardware; o serviço opcional Home Assistant Link envia a voz para a nuvem ([Home Assistant](https://www.home-assistant.io/voice-pe/)).
+- **Para expor menos:** use o botão de mudo do microfone, revise as gravações no app do fabricante e confira quais motores o seu pipeline do Home Assistant usa.
+- **O local ganha em privacidade, uso sem assinatura e offline; a nuvem ganha em skills e esforço.** Use a tabela para situar a sua prioridade.
+- Comparação de assistente de voz local vs nuvem em privacidade, assinatura, precisão, skills, offline e esforço: o local vence 3 critérios, a nuvem vence 3.
+- Básico grátis; planos de IA
+- Hardware local: o alto-falante [Home Assistant Voice Preview Edition](https://www.home-assistant.io/voice-pe/) tem preço sugerido de US$ 69 e ainda precisa de um servidor Home Assistant; não exige assinatura.
+- Planos na nuvem: [Alexa+](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch) custa no Brasil R$ 99,90 por mês sem Prime após o acesso antecipado; [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/) custa nos EUA US$ 10
+- Hardware modesto: segundo o Home Assistant, o [Speech-to-Phrase](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) responde em menos de um segundo num Raspberry Pi 4, mas só conhece comandos fixos; o Whisper leva cerca de 8 segundos ali e menos de um num Intel NUC.
+- Reconhecimento de voz feito pelo fabricante, sem você escolher ou ajustar um modelo.
+- **Escolha local se privacidade, operação offline ou evitar assinaturas importam; escolha a nuvem se você quer zero configuração e as skills mais amplas.** Na dúvida, se você valoriza a privacidade, comece local com um mini PC.
+- Árvore de decisão local vs nuvem para assistente de voz: privacidade/sem assinatura/offline leva ao local, zero configuração e skills mais amplas leva à nuvem, e indecisos tendendo à privacidade começam local em um mini PC com GPU.
+- Para controlar a casa pode ser, dependendo do idioma, do motor de reconhecimento e do hardware; em alguns idiomas o reconhecimento local é o principal limite. A nuvem ainda lidera no uso de fábrica e nas skills de terceiros.
+- Sim, se o reconhecimento de voz, a síntese, o agente de conversa e os dispositivos forem todos locais. Um serviço de voz na nuvem, um LLM na nuvem ou um dispositivo dependente da nuvem traz de volta a dependência de internet, e o acesso remoto precisa de conexão.
+- No local você compra o hardware de uma vez e não precisa de assinatura. Alto-falantes na nuvem têm preço de entrada baixo; os níveis pagos de IA são o Alexa+ (R$ 99,90 por mês sem Prime no Brasil após o acesso antecipado) e o Google Home Premium (US$ 10 ou US$ 20 por mês nos EUA). O mais barato depe
+- O que é um assistente de voz na nuvem?
+- É um assistente de voz, como a Alexa, que processa o seu pedido falado nos servidores do provedor. O alto-falante escuta principalmente a palavra de ativação e depois envia o áudio pela internet para reconhecimento e resposta.
+- Alto-falantes inteligentes com IA enviam minha voz para a nuvem?
+- A Alexa envia os pedidos para a nuvem da Amazon. Os alto-falantes do Google também dependem de servidores do Google. A Siri processa no aparelho quando pode e envia o restante à Apple. Um Home Assistant com motores de voz locais mantém o áudio em casa.
+- Um assistente de voz é útil quando a internet cai?
+- Um assistente na nuvem perde quase todas as funções sem internet. Um pipeline totalmente local do Home Assistant continua controlando dispositivos locais da sua rede, mas perguntas na web, streaming e dispositivos na nuvem param.
+- Qual assistente de voz processa comandos localmente sem assinatura?
+- O Home Assistant Assist com Speech-to-Phrase ou Whisper e Piper roda no seu próprio hardware e não exige assinatura. Você precisa de um servidor Home Assistant e de um aparelho com microfone, por exemplo o Voice Preview Edition (US$ 69 sugeridos).
+- [Alexa+](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence)
+- [Alexa+ international](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/)
+- [Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Home Assistant Assist](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Voice Preview Edition](https://www.home-assistant.io/voice-pe/)
+- [Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- 本地语音助手在隐私上胜出，且无需订阅；云端助手在开箱即用的成熟度和广泛技能上仍然领先。本决策指南在隐私、成本、准确度、技能、离线运行和投入上，把本地堆栈（Home Assistant Assist + Whisper + 本地 LLM）与云端助手（Alexa、Google）作比较，并说明各自何时胜出。
+- 本地对云端语音助手：从隐私、成本、准确度、技能广度和离线能力对比。本地堆栈在隐私保护和无需订阅上胜出，云端在开箱即用成熟度上领先。详解各自何时是更优选择。
+- 本地对云端的语音助手：本地在隐私上胜出且无需订阅，云端在成熟度和技能上领先。
+- **本地语音助手在隐私、离线运行和无需订阅上胜出；Alexa 或 Google 这类云端助手在开箱即用的成熟度和第三方技能广度上仍然胜出。** 要隐私和掌控就选本地，要省心便利就选云端。
+- 本地语音助手在隐私、离线运行和无需订阅上胜出；云端助手在开箱即用的成熟度和第三方技能广度上胜出。
+- 本地（Assist + Whisper + Piper + 本地 LLM）：私密、无需订阅、离线、配置更多
+- 云端在零配置和广泛技能上领先；本地在隐私和无需订阅上领先
+- **云端语音助手在服务商的服务器上识别并回答请求，而不是在音箱里。** 音箱在本地监听唤醒词，之后你说的话会发送给服务商。
+- **Alexa：** 自 2025 年 3 月 28 日起，少数 Echo 机型原有的“Do Not Send Voice Recordings”选项已取消，音频会发往 Amazon 云端（[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)）。“Don\'t save recordings”设置是在处理后删除录音，并不会把音频留在家里。
+- **Google：** Gemini for Home 正在音箱和智能屏上取代 Google Assistant，目前为抢先体验；切换后的家庭无法切回（[Google 帮助](https://support.google.com/googlehome/answer/16618650)）。
+- **Siri：** 请求尽可能在设备上处理，部分会发给 Apple，除非你同意，Apple 不保存音频（[Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)）。
+- **Home Assistant：** 使用本地语音识别和语音合成时，音频留在你的硬件上；可选的 Home Assistant Link 会把语音发到云端（[Home Assistant](https://www.home-assistant.io/voice-pe/)）。
+- **减少暴露：** 使用麦克风静音开关，在厂商应用中查看已保存的录音，并检查 Home Assistant 语音流水线使用的引擎。
+- **本地在隐私、无需订阅和离线上胜出；云端在技能和投入上胜出。** 用下表对应你的优先事项。
+- 本地与云端语音助手在隐私、订阅、准确度、技能、离线和投入上的对比：本地在3项中胜出，云端在3项中胜出。
+- 本地硬件：[Home Assistant Voice Preview Edition](https://www.home-assistant.io/voice-pe/) 音箱建议零售价为 $69，另需一台 Home Assistant 服务器；无需订阅。
+- 云端套餐：[Alexa+](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence) 在美国非 Prime 会员每月 $19.99，Prime 会员包含在内；[Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/) 在美国每月 $10（Standard）或 $20（Advanced）。
+- 小型硬件：Home Assistant 称 [Speech-to-Phrase](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) 在 Raspberry Pi 4 上不到 1 秒，但只认识固定指令；Whisper 在该机约需 8 秒，在 Intel NUC 上不到 1 秒。
+- **看重隐私、离线运行或不想订阅就选本地；想要零配置和最广技能就选云端。** 拿不定主意且看重隐私，就用一台迷你 PC 从本地起步。
+- 本地与云端语音助手决策树：隐私/免订阅/离线指向本地，零配置和最广技能指向云端，拿不定主意但偏向隐私的用户从配 GPU 的迷你 PC 本地起步。
+- 用于家庭控制时可以做到，但取决于语言、语音识别引擎和硬件；部分语言的主要限制是本地语音识别。开箱即用和第三方技能广度上云端仍领先。
+- 可以，前提是语音识别、语音合成、对话代理和设备全部在本地。云端语音服务、云端 LLM 或依赖云的设备会重新带来联网需求，从外面远程访问也需要网络。
+- 本地需要先购买硬件，无需订阅。云端音箱入门价格低；付费 AI 档位是 Alexa+（美国非 Prime 会员每月 $19.99）和 Google Home Premium（美国每月 $10 或 $20）。哪种更省钱取决于你已有的硬件和本来就在付的套餐。
+- 云端语音助手（如 Alexa）在服务商的服务器上处理你说出的请求。音箱主要监听唤醒词，然后把音频通过互联网发出去进行识别和回答。
+- Alexa 会把请求发到 Amazon 云端。Google 音箱同样依赖 Google 服务器。Siri 尽可能在设备上处理，其余发给 Apple。使用本地语音引擎的 Home Assistant 把音频留在家里。
+- 云端助手断网后大部分功能失效。全本地的 Home Assistant 流水线仍能控制家庭网络中的本地设备，但网页问答、流媒体和依赖云的设备会停止工作。
+- 搭配 Speech-to-Phrase 或 Whisper 与 Piper 的 Home Assistant Assist 运行在你自己的硬件上，无需订阅。你需要一台 Home Assistant 服务器和带麦克风的设备，例如 Voice Preview Edition（建议零售价 $69）。
+- [Alexa+](https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence)
+- [Alexa+ international](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Google Home Premium](https://blog.google/products/google-nest/googe-home-premium-google-ai-pro-subscription/)
+- [Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Home Assistant Assist](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+- [Voice Preview Edition](https://www.home-assistant.io/voice-pe/)
+- [Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- 本地对云端语音助手：从隐私、成本、准确度、技能广度和离线能力对比。本地堆栈在隐私保护和无需订阅上胜出，云端在开箱即用成熟度上领先。详解各自何时是更优选择。

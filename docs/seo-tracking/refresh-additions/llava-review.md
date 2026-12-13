@@ -1,0 +1,511 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- LLaVA Review: An Early Local Vision-Language Model
+- LLaVA (Large Language and Vision Assistant) is the open-source vision-language model that popularized a now-common design for local multimodal AI: a vision encoder feeding into a text-generating LLM. Created by researchers at the University of Wisconsin-Madison, Microsoft Research, and Columbia Univ
+- **LLaVA (Large Language and Vision Assistant) is an open-source vision-language model that pairs a vision encoder with a text-generating LLM to answer questions about images.** Researchers at the University of Wisconsin-Madison, Microsoft Research, and Columbia University created it; it is published
+- LLaVA is still worth using if you want a simple, widely documented way to run local image understanding: `ollama pull llava` gives you a working multimodal assistant. It popularized the pattern of a CLIP vision encoder projected into an LLM. The code is Apache-2.0, but checkpoint terms depend on the
+- Code license: Apache-2.0. Checkpoint terms depend on the base model (Vicuna/Llama 2, Mistral, or Yi).
+- Runs via `ollama pull llava` (7B, 13B, or 34B) — a common way to use it, alongside the original repo\'s own Python inference scripts.
+- Official repository: no update since August 12, 2024 (last commit on main May 11, 2024); ${starsFor('en')('llava')} stars, not archived.
+- Newer vision models exist (Qwen3-VL, Qwen2.5-VL, Gemma 3, Llama 3.2 Vision, MiniCPM-V); compare them for OCR, charts, and multilingual text.
+- LLaVA is the open-source vision-language model from UW-Madison, Microsoft Research, and Columbia University that popularized the vision-encoder-plus-LLM design, with Apache-2.0 code, checkpoint terms that depend on each base model, and one-command setup through Ollama.
+- Vision-language model combining a CLIP vision encoder with a text decoder: Vicuna in the original, also Mistral-7B and Yi-34B in LLaVA 1.6.
+- Code license: Apache-2.0. Checkpoint terms follow the base model; Vicuna builds carry the Llama 2 community license.
+- Official repository: no update since August 12, 2024; ${starsFor('en')('llava')} stars, not archived.
+- Popularized the vision-encoder-plus-LLM pattern that many later local vision-language models follow.
+- The team\'s later work moved to LLaVA-NeXT and LLaVA-OneVision; other newer vision models include Qwen3-VL and Gemma 3.
+- Stale-project warning: the official LLaVA repository has had no update since August 12, 2024 (last commit on main May 11, 2024; latest release v1.2.0, January 31, 2024). The project may be unmaintained, so check its status before relying on it.
+- The original LLaVA project page states its data, code, and checkpoints are "intended and licensed for research use only", while the GitHub README says the project imposes no constraints beyond the original licenses of the data and base models. Read both before commercial use. See License and Cost be
+- **The public [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA) GitHub repository has ${starsFor('en')('llava')} stars** and is not marked archived, but its last update was on August 12, 2024, its last commit on the main branch on May 11, 2024, and its latest release (v1.2.0) on January 31, 2
+- **The work did not stop with this repository.** The team released further LLaVA-NeXT models in May 2024, including Llama-3 and Qwen-1.5 based checkpoints, then [LLaVA-OneVision](https://llava-vl.github.io/blog/2024-08-05-llava-onevision/) in August 2024 and LLaVA-Video in October 2024 in the [LLaVA-
+- **CLIP encoder plus LLM decoder.** LLaVA uses a CLIP ViT-L/14 vision encoder to turn an image into visual features, projects them into the language model\'s embedding space through a connector module, and feeds the combined sequence into a base LLM: Vicuna originally, and also Mistral-7B or Yi-34B i
+- **Three model sizes via Ollama.** The Ollama library packages LLaVA 1.6 as 7B (4.7 GB, the default), 13B (8.0 GB), and 34B (20 GB). Larger models generally give more detailed descriptions but need more memory and run slower.
+- Download and install [Ollama](https://ollama.com) for macOS, Linux, or Windows. This is the officially listed way to run LLaVA per its [Ollama library page](https://ollama.com/library/llava).
+- Clone [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA), run `pip install -e .`, and load a checkpoint from Hugging Face to get the training scripts, evaluation tools, and Gradio demo. The README covers Linux, with separate notes for macOS and Windows. This takes noticeably more setup than O
+- **Checkpoint terms depend on the base model.** The project\'s README says users must comply with the original licenses of the datasets and base models, naming the OpenAI terms of use (GPT-4 generated the training data) and the Llama community license for Llama 2 and Vicuna-v1.5. LLaVA-1.5 and the 13
+- **LLaVA\'s original project page is stricter than the GitHub repository.** It describes the "data, code, and checkpoint" as "intended and licensed for research use only" and names the training dataset as CC BY-NC 4.0 (non-commercial). The GitHub README states that the project adds no constraints bey
+- LLaVA\'s code is licensed under Apache-2.0. Checkpoint terms depend on the base model: Vicuna-based builds (LLaVA-1.5, Ollama\'s 13B tag) carry the Llama 2 community license, while Ollama attaches an Apache-2.0 license file to the 7B and 34B tags. The project page separately says the data, code, and
+- **Needing current-generation OCR or document understanding.** MiniCPM-V, Qwen2.5-VL, Qwen3-VL, and Llama 3.2 Vision were released with newer, document-oriented training. PromptQuorum has not benchmarked them against LLaVA for this review; test your own documents and see the [local vision models comp
+- **Reading non-English text in images.** LLaVA-Instruct-150K and the model\'s core training data are predominantly English. For Chinese, Japanese, Korean, or other non-Latin scripts, try a model trained on multilingual documents, such as Qwen2.5-VL or Qwen3-VL.
+- **Expecting active development.** The official repository has had no update since August 12, 2024, so do not expect fixes or new checkpoints there. The team\'s later models are in [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT) and [LLaVA-OneVision](https://github.com/EvolvingLMMs-Lab/LLaVA-One
+- **A single, simple license story.** The code license, the base-model terms of each checkpoint, and the research-only statement on the project page do not fully line up, so LLaVA has no one-line license answer.
+- General image Q&A; 11B and 90B sizes
+- Llama 3.2 community; multimodal rights not granted to EU-domiciled persons or EU-based firms
+- OCR and multilingual documents; 3B to 72B
+- Apache-2.0 (7B, 32B); Qwen licenses (3B, 72B)
+- [Qwen3-VL](https://ollama.com/library/qwen3-vl) (Ollama)
+- Newer Qwen vision line; Ollama sizes from 1.9 GB
+- [Gemma 3](https://ollama.com/library/gemma3) (Ollama)
+- Compact multimodal models; 4B is a 3.4 GB download
+- Small 5.5 GB Ollama download
+- Open research VLM; no official Ollama library entry
+- Apache-2.0 (Llama 3 base terms apply)
+- Cloud vision APIs (GPT, Claude, Gemini)
+- Hosted models, no local hardware; images leave your machine
+- LLaVA\'s code is Apache-2.0, which permits commercial use. The checkpoints follow their base models: Vicuna-based builds carry the Llama 2 community license, and other builds use other base licenses. The project page also describes data, code, and checkpoints as research-use-only and the training da
+- A simple way is via Ollama: install Ollama, run `ollama pull llava`, then `ollama run llava "describe this image: ./photo.jpg"`. The original repository also offers its own Python inference scripts and a Gradio demo for research-grade control.
+- The official repository is not marked archived, but its last update was on August 12, 2024 and its last commit on the main branch on May 11, 2024. Treat it as a finished research release. Related work continues in separate repositories such as LLaVA-NeXT and LLaVA-OneVision.
+- LLaVA popularized the design these models build on, but they are newer: Qwen2.5-VL, Qwen3-VL, and Llama 3.2 Vision were trained with later data and are positioned by their developers for documents and charts. PromptQuorum has not benchmarked them against LLaVA for this review. LLaVA remains attracti
+- The default 7B tag is a 4.7 GB download. The project README says LLaVA-1.5-7B with 4-bit quantization uses less than 8 GB of VRAM on one GPU, and LLaVA-13B with 4-bit can run with as little as 12 GB. Ollama can also run on CPU, more slowly. The 34B tag is a 20 GB download and needs considerably more
+- Which base model does each LLaVA tag on Ollama use?
+- The default llava (7B) tag is a Mistral-7B based LLaVA 1.6 build, llava:13b is based on Vicuna 13B (Llama 2), and llava:34b uses the Yi-34B based build. Separate community-style tags such as llava-llama3 (5.5 GB) and llava-phi3 (2.9 GB) are also listed in the Ollama library.
+- Can LLaVA analyze video, and what came after it?
+- The models in Ollama\'s llava library take text and images, not video. The team\'s later work, LLaVA-NeXT video models, LLaVA-OneVision, and LLaVA-Video, adds video understanding in separate repositories.
+- How is LLaVA pronounced and what does the name stand for?
+- LLaVA stands for Large Language and Vision Assistant. The project page and README do not give an official pronunciation.
+- LLaVA earned its place in local AI history: it showed that a vision encoder connected to an open LLM, trained on GPT-4-generated instruction data, could give useful image understanding on a research budget. Its code is Apache-2.0, but checkpoint terms depend on the base model and the project page sa
+- [LLaVA-NeXT blog](https://llava-vl.github.io/blog/2024-01-30-llava-next/): resolutions, base models, and model sizes of LLaVA 1.6.
+- [LLaVA-NeXT repository](https://github.com/LLaVA-VL/LLaVA-NeXT): OneVision and video releases after the original project.
+- [Llama 3.2 Acceptable Use Policy](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/USE_POLICY.md): the EU restriction on multimodal models.
+- [Ollama vision models](/power-local-llm/ollama-vision-models-review): how to run vision models with Ollama.
+- LLaVA-Rezension: Ein frühes lokales Vision-Language-Modell
+- LLaVA (Large Language and Vision Assistant) ist das quelloffene Vision-Language-Modell, das ein heute verbreitetes Design für lokale multimodale KI populär gemacht hat: ein Vision-Encoder, der in ein textgenerierendes LLM einspeist. Entwickelt von Forschern der University of Wisconsin-Madison, Micro
+- **LLaVA (Large Language and Vision Assistant) ist ein quelloffenes Vision-Language-Modell, das einen Vision-Encoder mit einem textgenerierenden LLM verbindet, um Fragen zu Bildern zu beantworten.** Entwickelt wurde es von Forschern der University of Wisconsin-Madison, von Microsoft Research und der 
+- LLaVA lohnt sich weiterhin, wenn Sie einen einfachen, gut dokumentierten Weg zur lokalen Bildanalyse suchen: `ollama pull llava` liefert Ihnen einen funktionierenden multimodalen Assistenten. Es hat das Muster eines CLIP-Vision-Encoders populär gemacht, der in ein LLM projiziert wird. Der Code steht
+- Code-Lizenz: Apache-2.0. Checkpoint-Bedingungen hängen vom Basismodell ab (Vicuna/Llama 2, Mistral oder Yi).
+- Läuft über `ollama pull llava` (7B, 13B oder 34B) — ein verbreiteter Weg, es zu nutzen, neben den eigenen Python-Inferenzskripten des Originalrepositorys.
+- Offizielles Repository: kein Update seit dem 12. August 2024 (letzter Commit auf main am 11. Mai 2024); ${starsFor('de')('llava')} Sterne, nicht archiviert.
+- Es gibt neuere Vision-Modelle (Qwen3-VL, Qwen2.5-VL, Gemma 3, Llama 3.2 Vision, MiniCPM-V); vergleichen Sie sie bei OCR, Diagrammen und mehrsprachigem Text.
+- LLaVA ist das quelloffene Vision-Language-Modell von UW-Madison, Microsoft Research und Columbia University, das das Design aus Vision-Encoder und LLM populär gemacht hat, mit Apache-2.0-Code, vom jeweiligen Basismodell abhängigen Checkpoint-Bedingungen und Einrichtung per einzelnem Ollama-Befehl.
+- Vision-Language-Modell aus einem CLIP-Vision-Encoder und einem Text-Decoder: im Original Vicuna, in LLaVA 1.6 auch Mistral-7B und Yi-34B.
+- Code-Lizenz: Apache-2.0. Checkpoint-Bedingungen folgen dem Basismodell; Vicuna-Builds tragen die Llama-2-Community-Lizenz.
+- Offizielles Repository: kein Update seit dem 12. August 2024; ${starsFor('de')('llava')} Sterne, nicht archiviert.
+- Machte das Muster Vision-Encoder plus LLM populär, dem viele spätere lokale Vision-Language-Modelle folgen.
+- Die spätere Arbeit des Teams findet in LLaVA-NeXT und LLaVA-OneVision statt; weitere neuere Vision-Modelle sind Qwen3-VL und Gemma 3.
+- Warnung: Das offizielle LLaVA-Repository hat seit dem 12. August 2024 kein Update erhalten (letzter Commit auf main am 11. Mai 2024; neuestes Release v1.2.0 vom 31. Januar 2024). Das Projekt wird möglicherweise nicht mehr gepflegt; prüfen Sie den Stand, bevor Sie sich darauf verlassen.
+- Die ursprüngliche LLaVA-Projektseite erklärt Daten, Code und Checkpoints als „intended and licensed for research use only“ (nur für Forschung), während das GitHub-README sagt, das Projekt erlege über die Originallizenzen der Daten und Basismodelle hinaus keine Beschränkungen auf. Lesen Sie beides vo
+- **Das öffentliche GitHub-Repository [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA) hat ${starsFor('de')('llava')} Sterne** und ist nicht als archiviert markiert; das letzte Update stammt jedoch vom 12. August 2024, der letzte Commit im Hauptbranch vom 11. Mai 2024 und das neueste Release 
+- **Die Arbeit endete nicht mit diesem Repository.** Das Team veröffentlichte im Mai 2024 weitere LLaVA-NeXT-Modelle, darunter Checkpoints auf Basis von Llama 3 und Qwen 1.5, dann im August 2024 [LLaVA-OneVision](https://llava-vl.github.io/blog/2024-08-05-llava-onevision/) und im Oktober 2024 LLaVA-Vi
+- **CLIP-Encoder plus LLM-Decoder.** LLaVA wandelt ein Bild mit einem CLIP-ViT-L/14-Vision-Encoder in visuelle Merkmale um, projiziert diese über ein Konnektormodul in den Embedding-Raum des Sprachmodells und speist die kombinierte Sequenz in ein Basis-LLM ein: ursprünglich Vicuna, in LLaVA 1.6 auch M
+- **Drei Modellgrößen über Ollama.** Die Ollama-Bibliothek bietet LLaVA 1.6 als 7B (4,7 GB, Standard), 13B (8,0 GB) und 34B (20 GB). Größere Modelle liefern meist detailliertere Beschreibungen, brauchen aber mehr Speicher und laufen langsamer.
+- Laden Sie [Ollama](https://ollama.com) für macOS, Linux oder Windows herunter und installieren Sie es. Dies ist der offiziell aufgeführte Weg, LLaVA laut seiner [Ollama-Bibliotheksseite](https://ollama.com/library/llava) auszuführen.
+- Klonen Sie [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA), führen Sie `pip install -e .` aus und laden Sie einen Checkpoint von Hugging Face, um Trainingsskripte, Evaluationswerkzeuge und die Gradio-Demo zu nutzen. Das README beschreibt Linux, für macOS und Windows gibt es eigene Hinweise
+- **Die Checkpoint-Bedingungen hängen vom Basismodell ab.** Laut README müssen Nutzer die Originallizenzen der Datensätze und Basismodelle einhalten; genannt werden die OpenAI-Nutzungsbedingungen (GPT-4 erzeugte die Trainingsdaten) und die Llama-Community-Lizenz für Llama 2 und Vicuna-v1.5. LLaVA-1.5 
+- **Die ursprüngliche Projektseite ist strenger als das GitHub-Repository.** Sie bezeichnet „data, code, and checkpoint“ als „intended and licensed for research use only“ und nennt den Trainingsdatensatz CC BY-NC 4.0 (nicht kommerziell). Das GitHub-README sagt, das Projekt füge den Originallizenzen ke
+- Der Code von LLaVA steht unter Apache-2.0. Die Checkpoint-Bedingungen hängen vom Basismodell ab: Vicuna-Builds (LLaVA-1.5, der 13B-Tag bei Ollama) tragen die Llama-2-Community-Lizenz, den 7B- und 34B-Tags legt Ollama eine Apache-2.0-Lizenzdatei bei. Die Projektseite erklärt Daten, Code und Checkpoin
+- **Wenn Sie OCR oder Dokumentenverständnis der aktuellen Generation brauchen.** MiniCPM-V, Qwen2.5-VL, Qwen3-VL und Llama 3.2 Vision erschienen mit neuerem, dokumentorientiertem Training. PromptQuorum hat sie für diese Rezension nicht gegen LLaVA getestet; prüfen Sie eigene Dokumente und den [Verglei
+- **Nicht-englischen Text in Bildern lesen.** LLaVA-Instruct-150K und die wichtigsten Trainingsdaten sind überwiegend englisch. Für Chinesisch, Japanisch, Koreanisch oder andere nicht-lateinische Schriften probieren Sie ein mehrsprachig auf Dokumenten trainiertes Modell wie Qwen2.5-VL oder Qwen3-VL.
+- **Wenn Sie aktive Weiterentwicklung erwarten.** Das offizielle Repository hat seit dem 12. August 2024 kein Update erhalten; rechnen Sie dort nicht mit Korrekturen oder neuen Checkpoints. Spätere Modelle des Teams finden Sie in [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT) und [LLaVA-OneVisio
+- **Wenn Sie eine einfache Lizenzlage brauchen.** Code-Lizenz, Basismodell-Bedingungen der Checkpoints und der Forschungsvorbehalt der Projektseite passen nicht vollständig zusammen; eine Antwort in einem Satz gibt es nicht.
+- Allgemeine Bildfragen; Größen 11B und 90B
+- Llama-3.2-Community; keine multimodalen Rechte bei Wohnsitz oder Hauptgeschäftssitz in der EU
+- OCR und mehrsprachige Dokumente; 3B bis 72B
+- Apache-2.0 (7B, 32B); Qwen-Lizenzen (3B, 72B)
+- [Qwen3-VL](https://ollama.com/library/qwen3-vl) (Ollama)
+- Neuere Qwen-Vision-Reihe; Ollama-Größen ab 1,9 GB
+- [Gemma 3](https://ollama.com/library/gemma3) (Ollama)
+- Kompakte multimodale Modelle; 4B ist ein 3,4-GB-Download
+- Gemma-Nutzungsbedingungen
+- Kleiner Ollama-Download (5,5 GB)
+- Apache-2.0 (laut OpenBMB)
+- Offenes Forschungs-VLM; kein offizieller Ollama-Eintrag
+- Apache-2.0 (Llama-3-Basisbedingungen gelten)
+- Cloud-Vision-APIs (GPT, Claude, Gemini)
+- Gehostete Modelle, keine lokale Hardware; Bilder verlassen Ihren Rechner
+- Der Code von LLaVA steht unter Apache-2.0 und darf kommerziell genutzt werden. Die Checkpoints folgen ihren Basismodellen: Vicuna-Builds tragen die Llama-2-Community-Lizenz, andere Builds andere Basislizenzen. Die Projektseite erklärt Daten, Code und Checkpoints außerdem als nur für Forschung und di
+- Ein einfacher Weg führt über Ollama: Ollama installieren, `ollama pull llava` ausführen, dann `ollama run llava "describe this image: ./photo.jpg"`. Das Originalrepository bietet zudem eigene Python-Inferenzskripte und eine Gradio-Demo für forschungsgerechte Kontrolle.
+- Das offizielle Repository ist nicht als archiviert markiert, das letzte Update stammt aber vom 12. August 2024 und der letzte Commit im Hauptbranch vom 11. Mai 2024. Betrachten Sie es als abgeschlossene Forschungsveröffentlichung. Verwandte Arbeit läuft in eigenen Repositorys wie LLaVA-NeXT und LLaV
+- LLaVA hat das Design populär gemacht, auf dem diese Modelle aufbauen, sie sind aber neuer: Qwen2.5-VL, Qwen3-VL und Llama 3.2 Vision wurden mit späteren Daten trainiert und werden von ihren Entwicklern für Dokumente und Diagramme positioniert. PromptQuorum hat sie für diese Rezension nicht gegen LLa
+- Der Standard-Tag 7B ist ein Download von 4,7 GB. Laut Projekt-README braucht LLaVA-1.5-7B mit 4-Bit-Quantisierung weniger als 8 GB VRAM auf einer GPU, LLaVA-13B mit 4 Bit läuft ab 12 GB. Ollama läuft auch auf der CPU, aber langsamer. Der 34B-Tag ist 20 GB groß und braucht deutlich mehr Speicher.
+- Welches Basismodell nutzt welcher LLaVA-Tag bei Ollama?
+- Der Standard-Tag llava (7B) ist ein LLaVA-1.6-Build auf Mistral-7B, llava:13b basiert auf Vicuna 13B (Llama 2) und llava:34b auf Yi-34B. In der Ollama-Bibliothek stehen zudem eigene Tags wie llava-llama3 (5,5 GB) und llava-phi3 (2,9 GB).
+- Kann LLaVA Videos analysieren, und was kam danach?
+- Die Modelle in Ollamas llava-Bibliothek verarbeiten Text und Bilder, keine Videos. Spätere Arbeiten des Teams – die LLaVA-NeXT-Videomodelle, LLaVA-OneVision und LLaVA-Video – bieten Videoverständnis in eigenen Repositorys.
+- Wie spricht man LLaVA aus, und wofür steht der Name?
+- LLaVA steht für Large Language and Vision Assistant. Projektseite und README nennen keine offizielle Aussprache.
+- LLaVA hat seinen Platz in der Geschichte lokaler KI verdient: Es zeigte, dass ein Vision-Encoder an einem offenen LLM, trainiert mit von GPT-4 erzeugten Instruktionsdaten, mit Forschungsbudget nützliches Bildverständnis liefern kann. Der Code steht unter Apache-2.0, die Checkpoint-Bedingungen hängen
+- [LLaVA-NeXT-Blog](https://llava-vl.github.io/blog/2024-01-30-llava-next/): Auflösungen, Basismodelle und Modellgrößen von LLaVA 1.6.
+- [LLaVA-NeXT-Repository](https://github.com/LLaVA-VL/LLaVA-NeXT): OneVision- und Video-Veröffentlichungen nach dem Originalprojekt.
+- [Nutzungsrichtlinie zu Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/USE_POLICY.md): die EU-Einschränkung für multimodale Modelle.
+- [Vision-Modelle mit Ollama](/de/power-local-llm/ollama-vision-models-review): Vision-Modelle mit Ollama ausführen.
+- LLaVA: avis — un modèle vision-langage local précoce
+- LLaVA (Large Language and Vision Assistant) est le modèle vision-langage open source qui a popularisé une architecture aujourd\'hui répandue dans l\'IA multimodale locale : un encodeur visuel alimentant un LLM générateur de texte. Créé par des chercheurs de l\'université du Wisconsin-Madison, de Mic
+- **LLaVA (Large Language and Vision Assistant) est un modèle vision-langage open source qui associe un encodeur visuel à un LLM pour répondre à des questions sur des images.** Des chercheurs de l\'université du Wisconsin-Madison, de Microsoft Research et de l\'université Columbia l\'ont créé ; il est
+- LLaVA vaut encore le coup si vous cherchez une voie simple et bien documentée pour analyser des images en local : `ollama pull llava` fournit un assistant multimodal fonctionnel. Il a popularisé le schéma d\'un encodeur visuel CLIP projeté dans un LLM. Le code est sous Apache-2.0, mais les condition
+- Licence du code : Apache-2.0. Les conditions des checkpoints dépendent du modèle de base (Vicuna/Llama 2, Mistral ou Yi).
+- S\'exécute via `ollama pull llava` (7B, 13B ou 34B) — une façon courante de l\'utiliser, aux côtés des scripts d\'inférence Python du dépôt d\'origine.
+- Dépôt officiel : aucune mise à jour depuis le 12 août 2024 (dernier commit sur main le 11 mai 2024) ; ${starsFor('fr')('llava')} étoiles, non archivé.
+- Des modèles de vision plus récents existent (Qwen3-VL, Qwen2.5-VL, Gemma 3, Llama 3.2 Vision, MiniCPM-V) ; comparez-les pour l\'OCR, les graphiques et le texte multilingue.
+- LLaVA est le modèle vision-langage open source de l\'UW-Madison, de Microsoft Research et de l\'université Columbia qui a popularisé l\'architecture encodeur visuel plus LLM, avec un code Apache-2.0, des conditions de checkpoint selon le modèle de base et une installation en une commande via Ollama.
+- Modèle vision-langage combinant un encodeur visuel CLIP et un décodeur de texte : Vicuna à l\'origine, aussi Mistral-7B et Yi-34B dans LLaVA 1.6.
+- Licence du code : Apache-2.0. Les conditions des checkpoints suivent le modèle de base ; les versions Vicuna relèvent de la licence communautaire Llama 2.
+- Dépôt officiel : aucune mise à jour depuis le 12 août 2024 ; ${starsFor('fr')('llava')} étoiles, non archivé.
+- A popularisé le schéma encodeur visuel plus LLM repris par de nombreux modèles locaux ultérieurs.
+- Les travaux ultérieurs de l\'équipe se poursuivent dans LLaVA-NeXT et LLaVA-OneVision ; Qwen3-VL et Gemma 3 sont d\'autres modèles plus récents.
+- Projet inactif : le dépôt officiel de LLaVA n\'a reçu aucune mise à jour depuis le 12 août 2024 (dernier commit sur main le 11 mai 2024 ; dernière version v1.2.0 le 31 janvier 2024). Le projet n\'est peut-être plus maintenu : vérifiez son état avant de vous y fier.
+- La page d\'origine du projet LLaVA indique que les données, le code et les checkpoints sont « intended and licensed for research use only » (réservés à la recherche), tandis que le README GitHub dit n\'imposer aucune contrainte au-delà des licences d\'origine des données et modèles de base. Lisez le
+- **Le dépôt GitHub public [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA) compte ${starsFor('fr')('llava')} étoiles** et n'est pas marqué comme archivé, mais sa dernière mise à jour date du 12 août 2024, son dernier commit sur la branche principale du 11 mai 2024 et sa dernière version (v1.
+- **Les travaux ne se sont pas arrêtés à ce dépôt.** L\'équipe a publié d\'autres modèles LLaVA-NeXT en mai 2024, dont des checkpoints basés sur Llama 3 et Qwen 1.5, puis [LLaVA-OneVision](https://llava-vl.github.io/blog/2024-08-05-llava-onevision/) en août 2024 et LLaVA-Video en octobre 2024 dans le 
+- **Encodeur CLIP et décodeur LLM.** LLaVA convertit une image en caractéristiques visuelles avec un encodeur CLIP ViT-L/14, les projette dans l\'espace d\'embedding du modèle de langage via un module connecteur, puis transmet la séquence combinée à un LLM de base : Vicuna à l\'origine, aussi Mistral-
+- **Trois tailles via Ollama.** La bibliothèque Ollama propose LLaVA 1.6 en 7B (4.7 GB, par défaut), 13B (8.0 GB) et 34B (20 GB). Les grands modèles donnent en général des descriptions plus détaillées, mais demandent plus de mémoire et sont plus lents.
+- Téléchargez et installez [Ollama](https://ollama.com) pour macOS, Linux ou Windows. C\'est le moyen officiellement listé d\'exécuter LLaVA selon sa [page de bibliothèque Ollama](https://ollama.com/library/llava).
+- Clonez [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA), lancez `pip install -e .` et chargez un checkpoint depuis Hugging Face pour disposer des scripts d\'entraînement, des outils d\'évaluation et de la démo Gradio. Le README couvre Linux, avec des notes distinctes pour macOS et Windows. 
+- **Les conditions des checkpoints dépendent du modèle de base.** Selon le README, les utilisateurs doivent respecter les licences d\'origine des jeux de données et modèles de base, dont les conditions d\'utilisation d\'OpenAI (GPT-4 a généré les données d\'entraînement) et la licence communautaire Ll
+- **La page d\'origine du projet est plus stricte que le dépôt GitHub.** Elle décrit les « data, code, and checkpoint » comme « intended and licensed for research use only » et indique que le jeu de données est sous CC BY-NC 4.0 (non commercial). Le README GitHub affirme que le projet n\'ajoute aucune
+- Le code de LLaVA est sous Apache-2.0. Les conditions des checkpoints dépendent du modèle de base : les versions Vicuna (LLaVA-1.5, tag 13B d\'Ollama) relèvent de la licence communautaire Llama 2, tandis qu\'Ollama joint un fichier Apache-2.0 aux tags 7B et 34B. La page du projet réserve par ailleurs
+- **Besoin d\'OCR ou de compréhension de documents de génération actuelle.** MiniCPM-V, Qwen2.5-VL, Qwen3-VL et Llama 3.2 Vision sont sortis avec un entraînement plus récent, orienté documents. PromptQuorum ne les a pas testés face à LLaVA pour cet avis : essayez vos propres documents et voyez le [com
+- **Lire du texte non anglais dans des images.** LLaVA-Instruct-150K et les données principales sont surtout en anglais. Pour le chinois, le japonais, le coréen ou d\'autres écritures non latines, essayez un modèle entraîné sur des documents multilingues, comme Qwen2.5-VL ou Qwen3-VL.
+- **Attendre un développement actif.** Le dépôt officiel n\'a reçu aucune mise à jour depuis le 12 août 2024 : n\'y attendez ni correctifs ni nouveaux checkpoints. Les modèles ultérieurs de l\'équipe sont dans [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT) et [LLaVA-OneVision](https://github.com
+- **Une situation de licence simple.** La licence du code, les conditions des modèles de base et la mention « recherche uniquement » de la page du projet ne concordent pas entièrement : aucune réponse en une ligne n\'est possible.
+- Questions générales sur images ; 11B et 90B
+- Llama 3.2 ; pas de droits multimodaux pour les personnes ou sociétés établies dans l\'UE
+- OCR et documents multilingues ; 3B à 72B
+- Apache-2.0 (7B, 32B) ; licences Qwen (3B, 72B)
+- [Qwen3-VL](https://ollama.com/library/qwen3-vl) (Ollama)
+- Gamme vision Qwen plus récente ; tailles Ollama dès 1.9 GB
+- [Gemma 3](https://ollama.com/library/gemma3) (Ollama)
+- Modèles multimodaux compacts ; 4B pèse 3.4 GB
+- Conditions d\'utilisation Gemma
+- Petit téléchargement Ollama (5.5 GB)
+- Apache-2.0 (selon OpenBMB)
+- VLM de recherche ouvert ; pas d\'entrée officielle Ollama
+- Apache-2.0 (conditions Llama 3 applicables)
+- API de vision cloud (GPT, Claude, Gemini)
+- Modèles hébergés, sans matériel local ; les images quittent votre machine
+- Le code de LLaVA est sous Apache-2.0, qui autorise l\'usage commercial. Les checkpoints suivent leurs modèles de base : les versions Vicuna relèvent de la licence communautaire Llama 2, les autres d\'autres licences. La page du projet réserve en outre données, code et checkpoints à la recherche et d
+- Un moyen simple est d\'utiliser Ollama : installez Ollama, exécutez `ollama pull llava`, puis `ollama run llava "describe this image: ./photo.jpg"`. Le dépôt d\'origine propose aussi ses propres scripts d\'inférence Python et une démo Gradio pour un contrôle de niveau recherche.
+- Le dépôt officiel n\'est pas marqué comme archivé, mais sa dernière mise à jour date du 12 août 2024 et son dernier commit sur la branche principale du 11 mai 2024. Considérez-le comme une publication de recherche achevée. Les travaux apparentés continuent dans d\'autres dépôts, comme LLaVA-NeXT et 
+- LLaVA a popularisé l\'architecture sur laquelle ces modèles s\'appuient, mais ils sont plus récents : Qwen2.5-VL, Qwen3-VL et Llama 3.2 Vision ont été entraînés avec des données ultérieures et leurs développeurs les destinent aux documents et graphiques. PromptQuorum ne les a pas testés face à LLaVA
+- Le tag 7B par défaut représente 4.7 GB à télécharger. Selon le README du projet, LLaVA-1.5-7B en 4 bits utilise moins de 8 GB de VRAM sur un GPU, et LLaVA-13B en 4 bits peut fonctionner dès 12 GB. Ollama tourne aussi sur CPU, plus lentement. Le tag 34B pèse 20 GB et demande nettement plus de mémoire
+- Quel modèle de base utilise chaque tag LLaVA d\'Ollama ?
+- Le tag llava (7B) par défaut est une version LLaVA 1.6 basée sur Mistral-7B, llava:13b repose sur Vicuna 13B (Llama 2) et llava:34b sur Yi-34B. La bibliothèque Ollama propose aussi des tags distincts comme llava-llama3 (5.5 GB) et llava-phi3 (2.9 GB).
+- LLaVA analyse-t-il la vidéo, et qu\'est-il venu après ?
+- Les modèles de la bibliothèque llava d\'Ollama traitent du texte et des images, pas de vidéo. Les travaux ultérieurs de l\'équipe (modèles vidéo LLaVA-NeXT, LLaVA-OneVision, LLaVA-Video) ajoutent la compréhension vidéo dans d\'autres dépôts.
+- Comment prononce-t-on LLaVA et que signifie ce nom ?
+- LLaVA signifie Large Language and Vision Assistant. La page du projet et le README ne donnent pas de prononciation officielle.
+- LLaVA a mérité sa place dans l\'histoire de l\'IA locale : il a montré qu\'un encodeur visuel relié à un LLM ouvert, entraîné sur des instructions générées par GPT-4, pouvait comprendre utilement des images avec un budget de recherche. Son code est sous Apache-2.0, mais les conditions des checkpoint
+- [Blog LLaVA-NeXT](https://llava-vl.github.io/blog/2024-01-30-llava-next/) : résolutions, modèles de base et tailles de LLaVA 1.6.
+- [Dépôt LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT) : versions OneVision et vidéo après le projet d\'origine.
+- [Politique d\'utilisation de Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/USE_POLICY.md) : la restriction UE sur les modèles multimodaux.
+- [Modèles de vision Ollama](/fr/power-local-llm/ollama-vision-models-review) : exécuter des modèles de vision avec Ollama.
+- LLaVA: análisis — un modelo visión-lenguaje local pionero
+- LLaVA (Large Language and Vision Assistant) es el modelo visión-lenguaje de código abierto que popularizó un diseño hoy común en la IA multimodal local: un codificador visual que alimenta a un LLM generador de texto. Creado por investigadores de la Universidad de Wisconsin-Madison, Microsoft Researc
+- **LLaVA (Large Language and Vision Assistant) es un modelo de visión y lenguaje de código abierto que une un codificador visual con un LLM para responder preguntas sobre imágenes.** Lo crearon investigadores de la Universidad de Wisconsin-Madison, Microsoft Research y la Universidad de Columbia; est
+- LLaVA sigue mereciendo la pena si buscas una vía sencilla y bien documentada para entender imágenes en local: `ollama pull llava` te da un asistente multimodal funcional. Popularizó el patrón de un codificador visual CLIP proyectado en un LLM. El código es Apache-2.0, pero las condiciones de los che
+- Licencia del código: Apache-2.0. Las condiciones de los checkpoints dependen del modelo base (Vicuna/Llama 2, Mistral o Yi).
+- Se ejecuta mediante `ollama pull llava` (7B, 13B o 34B) — una forma común de usarlo, junto a los propios scripts de inferencia en Python del repositorio original.
+- Repositorio oficial: sin actualizaciones desde el 12 de agosto de 2024 (último commit en main el 11 de mayo de 2024); ${starsFor('es')('llava')} estrellas, no archivado.
+- Hay modelos de visión más nuevos (Qwen3-VL, Qwen2.5-VL, Gemma 3, Llama 3.2 Vision, MiniCPM-V); compáralos en OCR, gráficos y texto multilingüe.
+- LLaVA es el modelo de visión y lenguaje de código abierto de UW-Madison, Microsoft Research y la Universidad de Columbia que popularizó el diseño de codificador visual más LLM, con código Apache-2.0, condiciones de checkpoint según el modelo base e instalación con un solo comando de Ollama.
+- Modelo de visión y lenguaje que combina un codificador visual CLIP con un decodificador de texto: Vicuna en el original, también Mistral-7B y Yi-34B en LLaVA 1.6.
+- Licencia del código: Apache-2.0. Las condiciones de los checkpoints siguen al modelo base; las versiones Vicuna llevan la licencia comunitaria de Llama 2.
+- Repositorio oficial: sin actualizaciones desde el 12 de agosto de 2024; ${starsFor('es')('llava')} estrellas, no archivado.
+- Popularizó el patrón de codificador visual más LLM que siguen muchos modelos locales posteriores.
+- El trabajo posterior del equipo continúa en LLaVA-NeXT y LLaVA-OneVision; otros modelos de visión más nuevos son Qwen3-VL y Gemma 3.
+- Aviso de proyecto inactivo: el repositorio oficial de LLaVA no se actualiza desde el 12 de agosto de 2024 (último commit en main el 11 de mayo de 2024; última versión v1.2.0 el 31 de enero de 2024). Es posible que el proyecto ya no se mantenga; comprueba su estado antes de depender de él.
+- La página original del proyecto LLaVA indica que los datos, el código y los checkpoints están «intended and licensed for research use only» (solo para investigación), mientras que el README de GitHub dice que el proyecto no impone restricciones más allá de las licencias originales de los datos y mod
+- **El repositorio público [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA) de GitHub tiene ${starsFor('es')('llava')} estrellas** y no está marcado como archivado, pero su última actualización fue el 12 de agosto de 2024, su último commit en la rama principal el 11 de mayo de 2024 y su últim
+- **El trabajo no terminó en este repositorio.** El equipo publicó más modelos LLaVA-NeXT en mayo de 2024, incluidos checkpoints basados en Llama 3 y Qwen 1.5, después [LLaVA-OneVision](https://llava-vl.github.io/blog/2024-08-05-llava-onevision/) en agosto de 2024 y LLaVA-Video en octubre de 2024 en e
+- **Codificador CLIP más decodificador LLM.** LLaVA convierte la imagen en características visuales con un codificador CLIP ViT-L/14, las proyecta al espacio de embeddings del modelo de lenguaje mediante un módulo conector y pasa la secuencia combinada a un LLM base: Vicuna en origen, y también Mistra
+- **Tres tamaños con Ollama.** La biblioteca de Ollama ofrece LLaVA 1.6 en 7B (4.7 GB, por defecto), 13B (8.0 GB) y 34B (20 GB). Los modelos grandes suelen dar descripciones más detalladas, pero necesitan más memoria y van más lentos.
+- Descarga e instala [Ollama](https://ollama.com) para macOS, Linux o Windows. Esta es la forma oficialmente listada de ejecutar LLaVA según su [página en la biblioteca de Ollama](https://ollama.com/library/llava).
+- Clona [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA), ejecuta `pip install -e .` y carga un checkpoint de Hugging Face para usar los scripts de entrenamiento, las herramientas de evaluación y la demo Gradio. El README cubre Linux, con notas aparte para macOS y Windows. Requiere bastante m
+- **Las condiciones de los checkpoints dependen del modelo base.** El README dice que hay que cumplir las licencias originales de los conjuntos de datos y modelos base, incluidos los términos de uso de OpenAI (GPT-4 generó los datos de entrenamiento) y la licencia comunitaria de Llama para Llama 2 y V
+- **La página original del proyecto es más estricta que el repositorio de GitHub.** Describe «data, code, and checkpoint» como «intended and licensed for research use only» y señala que el conjunto de entrenamiento es CC BY-NC 4.0 (no comercial). El README de GitHub afirma que el proyecto no añade res
+- El código de LLaVA tiene licencia Apache-2.0. Las condiciones de los checkpoints dependen del modelo base: las versiones Vicuna (LLaVA-1.5, etiqueta 13B de Ollama) llevan la licencia comunitaria de Llama 2, y Ollama adjunta un archivo Apache-2.0 a las etiquetas 7B y 34B. La página del proyecto reser
+- **Si necesitas OCR o comprensión de documentos de generación actual.** MiniCPM-V, Qwen2.5-VL, Qwen3-VL y Llama 3.2 Vision salieron con un entrenamiento más reciente orientado a documentos. PromptQuorum no los ha probado frente a LLaVA para este análisis: prueba tus propios documentos y consulta la [
+- **Leer texto que no está en inglés.** LLaVA-Instruct-150K y los datos principales están sobre todo en inglés. Para chino, japonés, coreano u otras escrituras no latinas, prueba un modelo entrenado con documentos multilingües, como Qwen2.5-VL o Qwen3-VL.
+- **Esperar desarrollo activo.** El repositorio oficial no se actualiza desde el 12 de agosto de 2024: no esperes allí correcciones ni nuevos checkpoints. Los modelos posteriores del equipo están en [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT) y [LLaVA-OneVision](https://github.com/EvolvingLMM
+- **Una situación de licencias sencilla.** La licencia del código, las condiciones de los modelos base y la mención «solo investigación» de la página del proyecto no encajan del todo: no hay respuesta de una línea.
+- Preguntas generales sobre imágenes; 11B y 90B
+- Llama 3.2; sin derechos multimodales para personas domiciliadas o empresas con sede en la UE
+- OCR y documentos multilingües; de 3B a 72B
+- Apache-2.0 (7B, 32B); licencias Qwen (3B, 72B)
+- [Qwen3-VL](https://ollama.com/library/qwen3-vl) (Ollama)
+- Línea de visión Qwen más nueva; tamaños en Ollama desde 1.9 GB
+- [Gemma 3](https://ollama.com/library/gemma3) (Ollama)
+- Modelos multimodales compactos; 4B descarga 3.4 GB
+- Descarga pequeña en Ollama (5.5 GB)
+- Apache-2.0 (según OpenBMB)
+- VLM abierto de investigación; sin entrada oficial en Ollama
+- Apache-2.0 (se aplican términos base de Llama 3)
+- APIs de visión en la nube (GPT, Claude, Gemini)
+- Modelos alojados, sin hardware local; las imágenes salen de tu equipo
+- El código de LLaVA es Apache-2.0, que permite el uso comercial. Los checkpoints siguen a sus modelos base: las versiones Vicuna llevan la licencia comunitaria de Llama 2 y otras usan otras licencias. La página del proyecto describe además datos, código y checkpoints como solo para investigación y lo
+- Una forma sencilla es mediante Ollama: instala Ollama, ejecuta `ollama pull llava`, luego `ollama run llava "describe this image: ./photo.jpg"`. El repositorio original también ofrece sus propios scripts de inferencia en Python y una demo de Gradio para control de nivel de investigación.
+- El repositorio oficial no está marcado como archivado, pero su última actualización fue el 12 de agosto de 2024 y su último commit en la rama principal el 11 de mayo de 2024. Trátalo como una publicación de investigación terminada. El trabajo relacionado sigue en repositorios aparte como LLaVA-NeXT 
+- LLaVA popularizó el diseño sobre el que se construyen esos modelos, pero son más nuevos: Qwen2.5-VL, Qwen3-VL y Llama 3.2 Vision se entrenaron con datos posteriores y sus desarrolladores los orientan a documentos y gráficos. PromptQuorum no los ha probado frente a LLaVA para este análisis. LLaVA sig
+- La etiqueta 7B por defecto descarga 4.7 GB. Según el README del proyecto, LLaVA-1.5-7B con cuantización de 4 bits usa menos de 8 GB de VRAM en una GPU, y LLaVA-13B en 4 bits puede funcionar desde 12 GB. Ollama también funciona en CPU, más lento. La etiqueta 34B pesa 20 GB y necesita bastante más mem
+- ¿Qué modelo base usa cada etiqueta de LLaVA en Ollama?
+- La etiqueta llava (7B) por defecto es una versión de LLaVA 1.6 basada en Mistral-7B, llava:13b se basa en Vicuna 13B (Llama 2) y llava:34b en Yi-34B. La biblioteca de Ollama también lista etiquetas aparte como llava-llama3 (5.5 GB) y llava-phi3 (2.9 GB).
+- ¿LLaVA analiza video y qué vino después?
+- Los modelos de la biblioteca llava de Ollama aceptan texto e imágenes, no video. El trabajo posterior del equipo (modelos de video LLaVA-NeXT, LLaVA-OneVision y LLaVA-Video) añade comprensión de video en repositorios separados.
+- ¿Cómo se pronuncia LLaVA y qué significa el nombre?
+- LLaVA significa Large Language and Vision Assistant. La página del proyecto y el README no indican una pronunciación oficial.
+- LLaVA se ganó su lugar en la historia de la IA local: demostró que un codificador visual unido a un LLM abierto, entrenado con instrucciones generadas por GPT-4, podía entender imágenes de forma útil con presupuesto de investigación. Su código es Apache-2.0, pero las condiciones de los checkpoints d
+- [Blog de LLaVA-NeXT](https://llava-vl.github.io/blog/2024-01-30-llava-next/): resoluciones, modelos base y tamaños de LLaVA 1.6.
+- [Repositorio LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT): lanzamientos de OneVision y video tras el proyecto original.
+- [Política de uso de Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/USE_POLICY.md): la restricción de la UE para modelos multimodales.
+- [Modelos de visión en Ollama](/es/power-local-llm/ollama-vision-models-review): cómo ejecutar modelos de visión con Ollama.
+- LLaVAレビュー:初期のローカルビジョン言語モデル
+- LLaVA(Large Language and Vision Assistant)は、現在のローカルマルチモーダルAIで広く使われる、ビジョンエンコーダーをテキスト生成LLMに接続する方式を広めたオープンソースのビジョン言語モデルです。ウィスコンシン大学マディソン校、Microsoft Research、コロンビア大学の研究者によって開発され、[GitHub](https://github.com/haotian-liu/LLaVA)と[Ollamaライブラリ](https://ollama.com/library/llava)経由で配布されており、現在は一つのコマンド(`ollama ru
+- **LLaVA(Large Language and Vision Assistant)は、ビジョンエンコーダーとテキスト生成LLMを組み合わせて画像に関する質問に答える、オープンソースのビジョン言語モデルです。** ウィスコンシン大学マディソン校、Microsoft Research、コロンビア大学の研究者が開発しました。[GitHub](https://github.com/haotian-liu/LLaVA)で公開され、多くの場合[Ollama](https://ollama.com/library/llava)(`ollama run llava`)で実行されます。コードは**Apac
+- 手軽で資料の多い方法でローカル画像認識を試したい場合、LLaVAは今も使う価値があります。`ollama pull llava`だけで動作するマルチモーダルアシスタントになります。CLIPビジョンエンコーダーの出力をLLMに投影する構成を広めたモデルです。コードはApache-2.0ですが、チェックポイントの条件はベースモデル次第なので、取得するタグを確認してください。Ollamaは7Bと34BのタグにApache-2.0のライセンスファイル、13BのタグにLlama 2コミュニティライセンスを付けています。プロジェクト側はデータとチェックポイントを研究利用のみとも記載しています。公式リポジト
+- コードライセンス:Apache-2.0。チェックポイントの条件はベースモデル次第(Vicuna/Llama 2、Mistral、Yi)。
+- `ollama pull llava`(7B、13B、34B)で実行可能——オリジナルリポジトリ自体のPython推論スクリプトと並んで、よく使われる利用方法。
+- 公式リポジトリは2024年8月12日以降更新なし(mainの最終コミットは2024年5月11日)。スター${starsFor('ja')('llava')}、アーカイブ指定なし。
+- より新しいビジョンモデル(Qwen3-VL、Qwen2.5-VL、Gemma 3、Llama 3.2 Vision、MiniCPM-V)があります。OCR、グラフ、多言語テキストで比較してください。
+- LLaVAはUW-Madison、Microsoft Research、コロンビア大学によるオープンソースのビジョン言語モデルで、ビジョンエンコーダー+LLMの構成を広めました。コードはApache-2.0、チェックポイントの条件はベースモデル次第で、Ollamaなら1コマンドで使えます。
+- CLIPビジョンエンコーダーとテキストデコーダーを組み合わせたビジョン言語モデル。オリジナルはVicuna、LLaVA 1.6ではMistral-7BとYi-34Bもあります。
+- コードライセンス:Apache-2.0。チェックポイントの条件はベースモデルに従い、VicunaベースはLlama 2コミュニティライセンスが適用されます。
+- 公式リポジトリは2024年8月12日以降更新なし。スター${starsFor('ja')('llava')}、アーカイブ指定なし。
+- 後の多くのローカルビジョン言語モデルが採用する、ビジョンエンコーダー+LLMの構成を広めた。
+- 開発チームのその後の研究はLLaVA-NeXTとLLaVA-OneVisionで続いています。ほかの新しいビジョンモデルにはQwen3-VLやGemma 3があります。
+- 更新停止の警告:LLaVAの公式リポジトリは2024年8月12日以降更新されていません(mainの最終コミットは2024年5月11日、最新リリースv1.2.0は2024年1月31日)。保守されていない可能性があるため、利用前に状況を確認してください。
+- LLaVAの元のプロジェクトページは、データ・コード・チェックポイントを「intended and licensed for research use only」(研究利用のみ)としています。一方GitHubのREADMEは、データとベースモデルの元のライセンス以上の制約は課さないとしています。商用利用の前に両方を読んでください。下の「ライセンスとコスト」も参照してください。
+- **公開GitHubリポジトリ[haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA)のスター数は${starsFor('ja')('llava')}**で、アーカイブ指定はありません。ただし最終更新は2024年8月12日、mainブランチの最終コミットは2024年5月11日、最新リリース(v1.2.0)は2024年1月31日です。
+- **研究はこのリポジトリで終わりではありません。** 開発チームは2024年5月にLlama 3やQwen 1.5ベースのチェックポイントを含むLLaVA-NeXTモデルを追加し、続いて2024年8月に[LLaVA-OneVision](https://llava-vl.github.io/blog/2024-08-05-llava-onevision/)、10月にLLaVA-Videoを[LLaVA-NeXTリポジトリ](https://github.com/LLaVA-VL/LLaVA-NeXT)で公開しました。OneVision系列は[別のリポジトリ](https://github.co
+- **CLIPエンコーダー+LLMデコーダー。** LLaVAはCLIP ViT-L/14ビジョンエンコーダーで画像を視覚特徴に変換し、コネクターモジュールで言語モデルの埋め込み空間へ投影して、ベースLLMに入力します。当初はVicuna、LLaVA 1.6ではMistral-7BやYi-34Bもあります。
+- **Ollamaで使える3サイズ。** OllamaライブラリはLLaVA 1.6を7B(4.7 GB、デフォルト)、13B(8.0 GB)、34B(20 GB)で提供しています。大きいモデルほど一般に詳しい説明ができますが、より多くのメモリが必要で遅くなります。
+- macOS、Linux、Windows向けに[Ollama](https://ollama.com)をダウンロードしてインストールします。これは[Ollamaライブラリページ](https://ollama.com/library/llava)によれば、LLaVAを実行する公式に記載された方法です。
+- [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA)をクローンして`pip install -e .`を実行し、Hugging Faceからチェックポイントを読み込むと、学習スクリプト、評価ツール、Gradioデモを利用できます。READMEはLinux向けで、macOSとWindowsは別の手順書があります。Ollamaより準備の手間が大きくなります。
+- **チェックポイントの条件はベースモデルによって異なります。** READMEは、データセットとベースモデルの元のライセンスを守るよう求めており、OpenAIの利用規約(学習データはGPT-4で生成)と、Llama 2およびVicuna-v1.5向けのLlamaコミュニティライセンスを挙げています。LLaVA-1.5とOllamaの13BタグはVicunaベースのため、利用ポリシーや超大規模商用サービス向けのMetaの別ライセンスを含むLlama 2コミュニティライセンスが適用されます。LLaVA 1.6にはMistral-7B版とYi-34B版もあり、Ollamaは7Bと34BのタグにApa
+- **元のプロジェクトページはGitHubリポジトリより厳しい内容です。** 「data, code, and checkpoint」を「intended and licensed for research use only」とし、学習データセットはCC BY-NC 4.0(非商用)としています。GitHubのREADMEは、元のライセンスに追加の制約を加えないとしています。両者は完全には一致しないため、都合のよい方を確認せずに選ばないでください。
+- LLaVAのコードはApache-2.0です。チェックポイントの条件はベースモデル次第で、Vicunaベース(LLaVA-1.5、Ollamaの13Bタグ)はLlama 2コミュニティライセンス、7Bと34BのタグにはOllamaがApache-2.0のファイルを付けています。プロジェクトページはデータ・コード・チェックポイントを研究利用のみとし、学習データセットはCC BY-NC 4.0です。これは法的助言ではありません。使うチェックポイントの条件を確認してください。
+- **現行世代のOCRや文書理解が必要な場合。** MiniCPM-V、Qwen2.5-VL、Qwen3-VL、Llama 3.2 Visionは、より新しい文書向けの学習で公開されています。PromptQuorumはこのレビューでLLaVAとの比較テストを行っていません。ご自身の文書で試し、[ローカルビジョンモデル比較](/ja/power-local-llm/local-vision-models-llava-ollama-2026)も参照してください。
+- **画像内の英語以外の文字の読み取り。** LLaVA-Instruct-150Kと主要な学習データは英語が中心です。日本語、中国語、韓国語などの非ラテン文字には、Qwen2.5-VLやQwen3-VLのように多言語文書で学習したモデルを試してください。
+- **活発な開発を期待する場合。** 公式リポジトリは2024年8月12日以降更新がないため、修正や新しいチェックポイントは期待できません。チームの後続モデルは[LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT)と[LLaVA-OneVision](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)にあります。
+- **単純なライセンス関係が必要な場合。** コードのライセンス、各チェックポイントのベースモデル条件、プロジェクトページの研究利用限定の記載は完全には一致せず、一言では答えられません。
+- Llama 3.2コミュニティ。EU居住の個人とEU拠点の企業にはマルチモーダルの権利なし
+- Apache-2.0(7B、32B)。3B・72BはQwenライセンス
+- [Qwen3-VL](https://ollama.com/library/qwen3-vl) (Ollama)
+- より新しいQwenの視覚モデル。Ollamaは1.9 GBから
+- [Gemma 3](https://ollama.com/library/gemma3) (Ollama)
+- 研究向けの公開VLM。Ollama公式ライブラリ未登録
+- Apache-2.0(Llama 3の条件も適用)
+- クラウドビジョンAPI(GPT、Claude、Gemini)
+- ホスト型でローカル機材不要。画像は外部に送信されます
+- LLaVAのコードはApache-2.0で、商用利用が認められています。チェックポイントはベースモデルに従います。VicunaベースはLlama 2コミュニティライセンスで、ほかのビルドは別のベースライセンスです。プロジェクトページはデータ・コード・チェックポイントを研究利用のみ、学習データを非商用(CC BY-NC 4.0)ともしています。法的助言ではありません。商用展開の前にすべての条件を確認してください。
+- 簡単な方法はOllama経由です:Ollamaをインストールし、`ollama pull llava`を実行し、次に`ollama run llava "describe this image: ./photo.jpg"`を実行します。オリジナルリポジトリも、研究レベルの制御のために独自のPython推論スクリプトとGradioデモを提供しています。
+- 公式リポジトリはアーカイブ指定されていませんが、最終更新は2024年8月12日、mainブランチの最終コミットは2024年5月11日です。完了した研究リリースと考えてください。関連する研究はLLaVA-NeXTやLLaVA-OneVisionなど別のリポジトリで続いています。
+- LLaVAはこれらのモデルの土台となる構成を広めましたが、あちらの方が新しいモデルです。Qwen2.5-VL、Qwen3-VL、Llama 3.2 Visionはより後のデータで学習され、開発元は文書やグラフ向けと位置付けています。PromptQuorumはこのレビューで比較テストを行っていません。LLaVAは導入の簡単さとチュートリアルの多さで今も魅力があります。
+- デフォルトの7Bタグは4.7 GBのダウンロードです。プロジェクトのREADMEによると、LLaVA-1.5-7Bは4ビット量子化で1基のGPUのVRAM 8 GB未満、LLaVA-13Bは4ビットで12 GBから動作します。OllamaはCPUでも動きますが遅くなります。34Bタグは20 GBで、かなり多くのメモリが必要です。
+- OllamaのLLaVAの各タグはどのベースモデルですか?
+- デフォルトのllava(7B)タグはMistral-7BベースのLLaVA 1.6、llava:13bはVicuna 13B(Llama 2)ベース、llava:34bはYi-34Bベースです。Ollamaライブラリにはllava-llama3(5.5 GB)やllava-phi3(2.9 GB)といった別タグもあります。
+- Ollamaのllavaライブラリのモデルはテキストと画像を扱い、動画は扱いません。チームの後続研究(LLaVA-NeXTの動画モデル、LLaVA-OneVision、LLaVA-Video)は別のリポジトリで動画理解に対応しています。
+- LLaVAはLarge Language and Vision Assistantの略です。プロジェクトページとREADMEには公式の読み方は記載されていません。
+- LLaVAはローカルAIの歴史に名を残すモデルです。オープンなLLMにビジョンエンコーダーをつなぎ、GPT-4生成の指示データで学習すれば、研究予算でも実用的な画像理解ができることを示しました。コードはApache-2.0ですが、チェックポイントの条件はベースモデル次第で、プロジェクトページは研究利用のみとしているため、商用利用前に確認してください。公式リポジトリは2024年8月12日以降更新がありません。OCR、グラフ、英語以外の文字には、まずQwen3-VL、Gemma 3、Llama 3.2 Vision、MiniCPM-Vを試すとよいでしょう。手軽な入門には`ollama run ll
+- [LLaVA-NeXTブログ](https://llava-vl.github.io/blog/2024-01-30-llava-next/):LLaVA 1.6の解像度、ベースモデル、モデルサイズ。
+- [LLaVA-NeXTリポジトリ](https://github.com/LLaVA-VL/LLaVA-NeXT):元プロジェクト以降のOneVisionと動画モデル。
+- [Llama 3.2利用ポリシー](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/USE_POLICY.md):マルチモーダルモデルのEU制限。
+- [Ollamaのビジョンモデル](/ja/power-local-llm/ollama-vision-models-review):Ollamaでビジョンモデルを動かす方法。
+- LLaVA: análise — um modelo visão-linguagem local pioneiro
+- LLaVA (Large Language and Vision Assistant) é o modelo visão-linguagem de código aberto que popularizou um design hoje comum na IA multimodal local: um codificador visual alimentando um LLM gerador de texto. Criado por pesquisadores da Universidade de Wisconsin-Madison, Microsoft Research e Universi
+- **LLaVA (Large Language and Vision Assistant) é um modelo de visão e linguagem open source que une um codificador visual a um LLM para responder perguntas sobre imagens.** Foi criado por pesquisadores da Universidade de Wisconsin-Madison, da Microsoft Research e da Universidade Columbia; está public
+- O LLaVA ainda vale a pena se você quer um caminho simples e bem documentado para entender imagens localmente: `ollama pull llava` entrega um assistente multimodal funcional. Ele popularizou o padrão de um codificador visual CLIP projetado em um LLM. O código é Apache-2.0, mas os termos dos checkpoin
+- Licença do código: Apache-2.0. Os termos dos checkpoints dependem do modelo base (Vicuna/Llama 2, Mistral ou Yi).
+- Executa via `ollama pull llava` (7B, 13B ou 34B) — uma forma comum de usá-lo, ao lado dos próprios scripts de inferência em Python do repositório original.
+- Repositório oficial: sem atualização desde 12 de agosto de 2024 (último commit na main em 11 de maio de 2024); ${starsFor('pt')('llava')} estrelas, não arquivado.
+- Há modelos de visão mais novos (Qwen3-VL, Qwen2.5-VL, Gemma 3, Llama 3.2 Vision, MiniCPM-V); compare-os em OCR, gráficos e texto multilíngue.
+- O LLaVA é o modelo de visão e linguagem open source da UW-Madison, Microsoft Research e Universidade Columbia que popularizou o design de codificador visual mais LLM, com código Apache-2.0, termos de checkpoint conforme o modelo base e uso com um único comando do Ollama.
+- Modelo de visão e linguagem que combina um codificador visual CLIP com um decodificador de texto: Vicuna no original, também Mistral-7B e Yi-34B no LLaVA 1.6.
+- Licença do código: Apache-2.0. Os termos dos checkpoints seguem o modelo base; versões Vicuna têm a licença comunitária do Llama 2.
+- Repositório oficial: sem atualização desde 12 de agosto de 2024; ${starsFor('pt')('llava')} estrelas, não arquivado.
+- Popularizou o padrão codificador visual mais LLM seguido por muitos modelos locais posteriores.
+- O trabalho posterior da equipe continua no LLaVA-NeXT e no LLaVA-OneVision; outros modelos de visão mais novos são Qwen3-VL e Gemma 3.
+- Aviso de projeto parado: o repositório oficial do LLaVA não é atualizado desde 12 de agosto de 2024 (último commit na main em 11 de maio de 2024; última versão v1.2.0 em 31 de janeiro de 2024). O projeto pode não ter mais manutenção; confira o status antes de depender dele.
+- A página original do projeto LLaVA afirma que dados, código e checkpoints são "intended and licensed for research use only" (somente para pesquisa), enquanto o README do GitHub diz que o projeto não impõe restrições além das licenças originais dos dados e modelos base. Leia os dois antes de uso come
+- **O repositório público [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA) no GitHub tem ${starsFor('pt')('llava')} estrelas** e não está marcado como arquivado, mas a última atualização foi em 12 de agosto de 2024, o último commit na branch principal em 11 de maio de 2024 e a última versão (
+- **O trabalho não parou neste repositório.** A equipe lançou mais modelos LLaVA-NeXT em maio de 2024, incluindo checkpoints baseados em Llama 3 e Qwen 1.5, depois o [LLaVA-OneVision](https://llava-vl.github.io/blog/2024-08-05-llava-onevision/) em agosto de 2024 e o LLaVA-Video em outubro de 2024 no [
+- **Codificador CLIP mais decodificador LLM.** O LLaVA converte a imagem em características visuais com um codificador CLIP ViT-L/14, projeta-as no espaço de embeddings do modelo de linguagem por um módulo conector e envia a sequência combinada a um LLM base: Vicuna originalmente, e também Mistral-7B 
+- **Três tamanhos no Ollama.** A biblioteca do Ollama oferece o LLaVA 1.6 em 7B (4.7 GB, padrão), 13B (8.0 GB) e 34B (20 GB). Modelos maiores costumam descrever com mais detalhes, mas exigem mais memória e são mais lentos.
+- Baixe e instale o [Ollama](https://ollama.com) para macOS, Linux ou Windows. Esta é a forma oficialmente listada de executar o LLaVA segundo sua [página na biblioteca do Ollama](https://ollama.com/library/llava).
+- Clone [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA), rode `pip install -e .` e carregue um checkpoint do Hugging Face para usar os scripts de treinamento, as ferramentas de avaliação e a demo Gradio. O README cobre Linux, com notas separadas para macOS e Windows. Exige bem mais preparo q
+- **Os termos dos checkpoints dependem do modelo base.** O README diz que é preciso cumprir as licenças originais dos conjuntos de dados e modelos base, incluindo os termos de uso da OpenAI (o GPT-4 gerou os dados de treinamento) e a licença comunitária do Llama para Llama 2 e Vicuna-v1.5. O LLaVA-1.5
+- **A página original do projeto é mais restritiva que o repositório do GitHub.** Ela descreve "data, code, and checkpoint" como "intended and licensed for research use only" e informa que o conjunto de treinamento é CC BY-NC 4.0 (não comercial). O README do GitHub afirma que o projeto não acrescenta 
+- O código do LLaVA tem licença Apache-2.0. Os termos dos checkpoints dependem do modelo base: versões Vicuna (LLaVA-1.5, tag 13B do Ollama) têm a licença comunitária do Llama 2, e o Ollama anexa um arquivo Apache-2.0 às tags 7B e 34B. A página do projeto ainda reserva dados, código e checkpoints à pe
+- **Se você precisa de OCR ou compreensão de documentos da geração atual.** MiniCPM-V, Qwen2.5-VL, Qwen3-VL e Llama 3.2 Vision foram lançados com treinamento mais recente voltado a documentos. A PromptQuorum não os testou contra o LLaVA para esta análise: teste seus próprios documentos e veja a [compa
+- **Ler texto que não está em inglês.** O LLaVA-Instruct-150K e os principais dados de treinamento são predominantemente em inglês. Para chinês, japonês, coreano ou outras escritas não latinas, teste um modelo treinado em documentos multilíngues, como Qwen2.5-VL ou Qwen3-VL.
+- **Esperar desenvolvimento ativo.** O repositório oficial não é atualizado desde 12 de agosto de 2024: não espere correções nem novos checkpoints ali. Os modelos posteriores da equipe estão em [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT) e [LLaVA-OneVision](https://github.com/EvolvingLMMs-Lab
+- **Uma situação de licença simples.** A licença do código, os termos dos modelos base e a menção "somente pesquisa" da página do projeto não se alinham totalmente: não há resposta de uma linha.
+- Perguntas gerais sobre imagens; 11B e 90B
+- Llama 3.2; sem direitos multimodais para pessoas domiciliadas ou empresas sediadas na UE
+- OCR e documentos multilíngues; 3B a 72B
+- Apache-2.0 (7B, 32B); licenças Qwen (3B, 72B)
+- [Qwen3-VL](https://ollama.com/library/qwen3-vl) (Ollama)
+- Linha de visão Qwen mais nova; tamanhos no Ollama a partir de 1.9 GB
+- [Gemma 3](https://ollama.com/library/gemma3) (Ollama)
+- Modelos multimodais compactos; o 4B baixa 3.4 GB
+- Download pequeno no Ollama (5.5 GB)
+- Apache-2.0 (segundo a OpenBMB)
+- VLM aberto de pesquisa; sem entrada oficial no Ollama
+- Apache-2.0 (valem os termos base do Llama 3)
+- APIs de visão em nuvem (GPT, Claude, Gemini)
+- Modelos hospedados, sem hardware local; as imagens saem do seu computador
+- O código do LLaVA é Apache-2.0, que permite uso comercial. Os checkpoints seguem seus modelos base: versões Vicuna têm a licença comunitária do Llama 2 e outras usam outras licenças. A página do projeto também descreve dados, código e checkpoints como somente para pesquisa e os dados de treinamento 
+- Uma forma simples é via Ollama: instale o Ollama, execute `ollama pull llava`, depois `ollama run llava "describe this image: ./photo.jpg"`. O repositório original também oferece seus próprios scripts de inferência em Python e uma demo Gradio para controle de nível de pesquisa.
+- O repositório oficial não está marcado como arquivado, mas a última atualização foi em 12 de agosto de 2024 e o último commit na branch principal em 11 de maio de 2024. Trate-o como uma publicação de pesquisa concluída. Trabalhos relacionados continuam em repositórios separados, como LLaVA-NeXT e LL
+- O LLaVA popularizou o design em que esses modelos se baseiam, mas eles são mais novos: Qwen2.5-VL, Qwen3-VL e Llama 3.2 Vision foram treinados com dados posteriores e seus desenvolvedores os posicionam para documentos e gráficos. A PromptQuorum não os testou contra o LLaVA para esta análise. O LLaVA
+- A tag 7B padrão baixa 4.7 GB. Segundo o README do projeto, o LLaVA-1.5-7B com quantização de 4 bits usa menos de 8 GB de VRAM em uma GPU, e o LLaVA-13B em 4 bits roda a partir de 12 GB. O Ollama também roda na CPU, mais devagar. A tag 34B tem 20 GB e exige bem mais memória.
+- Qual modelo base cada tag do LLaVA no Ollama usa?
+- A tag llava (7B) padrão é uma versão do LLaVA 1.6 baseada em Mistral-7B, llava:13b se baseia no Vicuna 13B (Llama 2) e llava:34b no Yi-34B. A biblioteca do Ollama também lista tags separadas como llava-llama3 (5.5 GB) e llava-phi3 (2.9 GB).
+- O LLaVA analisa vídeo e o que veio depois?
+- Os modelos da biblioteca llava do Ollama recebem texto e imagens, não vídeo. O trabalho posterior da equipe (modelos de vídeo LLaVA-NeXT, LLaVA-OneVision e LLaVA-Video) adiciona compreensão de vídeo em repositórios separados.
+- Como se pronuncia LLaVA e o que significa o nome?
+- LLaVA significa Large Language and Vision Assistant. A página do projeto e o README não informam uma pronúncia oficial.
+- O LLaVA conquistou seu lugar na história da IA local: mostrou que um codificador visual ligado a um LLM aberto, treinado com instruções geradas pelo GPT-4, podia entender imagens de forma útil com orçamento de pesquisa. O código é Apache-2.0, mas os termos dos checkpoints dependem do modelo base e a
+- [Blog do LLaVA-NeXT](https://llava-vl.github.io/blog/2024-01-30-llava-next/): resoluções, modelos base e tamanhos do LLaVA 1.6.
+- [Repositório LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT): lançamentos OneVision e de vídeo após o projeto original.
+- [Política de uso do Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/USE_POLICY.md): a restrição da UE para modelos multimodais.
+- [Modelos de visão no Ollama](/pt/power-local-llm/ollama-vision-models-review): como rodar modelos de visão com Ollama.
+- مراجعة LLaVA: من أوائل نماذج الرؤية واللغة المحلية
+- LLaVA (Large Language and Vision Assistant) هو نموذج الرؤية-اللغة مفتوح المصدر الذي نشر تصميماً شائعاً اليوم في الذكاء الاصطناعي المحلي متعدد الوسائط: مشفِّر بصري يغذي نموذجًا لغويًا كبيرًا مولِّدًا للنص. طوّره باحثون من جامعة ويسكونسن-ماديسون ومايكروسوفت ريسيرش وجامعة كولومبيا، ويُوزَّع على [GitHub
+- **LLaVA (Large Language and Vision Assistant) نموذج رؤية ولغة مفتوح المصدر يجمع بين مشفِّر بصري ونموذج لغوي مولِّد للنص للإجابة عن أسئلة حول الصور.** طوّره باحثون من جامعة ويسكونسن-ماديسون ومايكروسوفت ريسيرش وجامعة كولومبيا، وهو منشور على [GitHub](https://github.com/haotian-liu/LLaVA) ويُشغَّل غالبا
+- لا يزال LLaVA يستحق الاستخدام إذا أردت طريقة بسيطة وموثّقة جيداً لفهم الصور محلياً: يمنحك `ollama pull llava` مساعداً متعدد الوسائط جاهزاً للعمل. وقد نشر نمط إسقاط مخرجات مشفِّر CLIP البصري داخل نموذج لغوي. الكود بموجب Apache-2.0، لكن شروط نقاط التحقق تعتمد على النموذج الأساسي، فتحقق من الوسم الذي ت
+- رخصة الكود: Apache-2.0. شروط نقاط التحقق تعتمد على النموذج الأساسي (Vicuna/Llama 2 أو Mistral أو Yi).
+- يعمل عبر `ollama pull llava` (7B أو 13B أو 34B) — طريقة شائعة لاستخدامه، إلى جانب سكريبتات الاستدلال الخاصة بلغة Python في المستودع الأصلي.
+- المستودع الرسمي: لا تحديث منذ 12 أغسطس 2024 (آخر التزام على main في 11 مايو 2024)؛ ${starsFor('ar')('llava')} نجمة، غير مؤرشف.
+- توجد نماذج رؤية أحدث (Qwen3-VL وQwen2.5-VL وGemma 3 وLlama 3.2 Vision وMiniCPM-V)؛ قارنها في OCR والمخططات والنص متعدد اللغات.
+- LLaVA نموذج رؤية ولغة مفتوح المصدر من UW-Madison ومايكروسوفت ريسيرش وجامعة كولومبيا نشر تصميم المشفِّر البصري مع النموذج اللغوي، بكود Apache-2.0 وشروط نقاط تحقق تتبع كل نموذج أساسي وتشغيل بأمر واحد عبر Ollama.
+- نموذج رؤية ولغة يجمع مشفِّر CLIP البصري مع مفكِّك نصي: Vicuna في الأصل، وأيضاً Mistral-7B وYi-34B في LLaVA 1.6.
+- رخصة الكود: Apache-2.0. شروط نقاط التحقق تتبع النموذج الأساسي؛ ونسخ Vicuna تخضع لرخصة Llama 2 المجتمعية.
+- المستودع الرسمي: لا تحديث منذ 12 أغسطس 2024؛ ${starsFor('ar')('llava')} نجمة، غير مؤرشف.
+- نشر نمط المشفِّر البصري مع النموذج اللغوي الذي تتبعه نماذج محلية لاحقة كثيرة.
+- انتقل عمل الفريق اللاحق إلى LLaVA-NeXT وLLaVA-OneVision؛ ومن نماذج الرؤية الأحدث أيضاً Qwen3-VL وGemma 3.
+- تنبيه بتوقف المشروع: لم يُحدَّث مستودع LLaVA الرسمي منذ 12 أغسطس 2024 (آخر التزام على main في 11 مايو 2024؛ وأحدث إصدار v1.2.0 في 31 يناير 2024). قد لا يكون المشروع قيد الصيانة، فتحقق من حالته قبل الاعتماد عليه.
+- تذكر صفحة مشروع LLaVA الأصلية أن البيانات والكود ونقاط التحقق «intended and licensed for research use only» (للبحث فقط)، بينما يقول ملف README على GitHub إن المشروع لا يفرض قيوداً تتجاوز الرخص الأصلية للبيانات والنماذج الأساسية. اقرأ الاثنين قبل الاستخدام التجاري، وراجع قسم الرخصة والتكلفة أدناه.
+- **يحمل مستودع [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA) العام على GitHub عدد ${starsFor('ar')('llava')} نجمة** وغير مصنَّف كمؤرشف، لكن آخر تحديث له كان في 12 أغسطس 2024، وآخر التزام في الفرع الرئيسي في 11 مايو 2024، وأحدث إصدار (v1.2.0) في 31 يناير 2024.
+- **لم يتوقف العمل عند هذا المستودع.** أصدر الفريق نماذج LLaVA-NeXT إضافية في مايو 2024، منها نقاط تحقق مبنية على Llama 3 وQwen 1.5، ثم [LLaVA-OneVision](https://llava-vl.github.io/blog/2024-08-05-llava-onevision/) في أغسطس 2024 وLLaVA-Video في أكتوبر 2024 ضمن [مستودع LLaVA-NeXT](https://github.com/LL
+- **مشفِّر CLIP مع مفكِّك لغوي.** يحوّل LLaVA الصورة إلى خصائص بصرية بمشفِّر CLIP ViT-L/14، ويُسقطها عبر وحدة وصل في فضاء تضمين النموذج اللغوي، ثم يمرر التسلسل المدمج إلى نموذج أساسي: Vicuna في الأصل، وأيضاً Mistral-7B أو Yi-34B في LLaVA 1.6.
+- **ثلاثة أحجام عبر Ollama.** توفر مكتبة Ollama نموذج LLaVA 1.6 بحجم 7B (4.7 GB، الافتراضي) و13B (8.0 GB) و34B (20 GB). تعطي النماذج الأكبر عادةً أوصافاً أدق، لكنها تحتاج ذاكرة أكثر وتعمل أبطأ.
+- نزّل وثبّت [Ollama](https://ollama.com) لأنظمة macOS وLinux وWindows. هذه هي الطريقة المدرَجة رسميًا لتشغيل LLaVA وفقًا [لصفحته في مكتبة Ollama](https://ollama.com/library/llava).
+- انسخ [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA) ثم شغّل `pip install -e .` وحمّل نقطة تحقق من Hugging Face لتحصل على سكربتات التدريب وأدوات التقييم وعرض Gradio. يغطي ملف README نظام Linux مع ملاحظات منفصلة لـ macOS وWindows. يتطلب الإعداد جهداً أكبر بكثير من Ollama.
+- **شروط نقاط التحقق تعتمد على النموذج الأساسي.** ينص README على وجوب الالتزام بالرخص الأصلية لمجموعات البيانات والنماذج الأساسية، ويذكر شروط استخدام OpenAI (إذ ولّد GPT-4 بيانات التدريب) ورخصة Llama المجتمعية لـ Llama 2 وVicuna-v1.5. نسخة LLaVA-1.5 ووسم 13B في Ollama مبنيان على Vicuna، فتسري رخصة Lla
+- **صفحة المشروع الأصلية أكثر تشدداً من مستودع GitHub.** فهي تصف «data, code, and checkpoint» بأنها «intended and licensed for research use only» وتذكر أن مجموعة التدريب بموجب CC BY-NC 4.0 (غير تجارية). أما README على GitHub فيقول إن المشروع لا يضيف قيوداً إلى الرخص الأصلية. لا يتطابق البيانان تماماً،
+- كود LLaVA مرخَّص بموجب Apache-2.0. تعتمد شروط نقاط التحقق على النموذج الأساسي: نسخ Vicuna (LLaVA-1.5 ووسم 13B في Ollama) تخضع لرخصة Llama 2 المجتمعية، ويرفق Ollama ملف Apache-2.0 بوسمَي 7B و34B. كما تقصر صفحة المشروع البيانات والكود ونقاط التحقق على البحث، ومجموعة البيانات بموجب CC BY-NC 4.0. هذه لي
+- **عند الحاجة إلى OCR أو فهم مستندات من الجيل الحالي.** صدرت MiniCPM-V وQwen2.5-VL وQwen3-VL وLlama 3.2 Vision بتدريب أحدث موجّه للمستندات. لم تختبرها PromptQuorum مقابل LLaVA في هذه المراجعة؛ جرّب مستنداتك وراجع [مقارنة نماذج الرؤية المحلية](/ar/power-local-llm/local-vision-models-llava-ollama-2026)
+- **قراءة نص غير إنجليزي في الصور.** بيانات LLaVA-Instruct-150K وبيانات التدريب الأساسية إنجليزية في معظمها. للعربية أو الصينية أو اليابانية أو الكورية وغيرها من الكتابات غير اللاتينية، جرّب نموذجاً مدرَّباً على مستندات متعددة اللغات مثل Qwen2.5-VL أو Qwen3-VL.
+- **توقّع تطوير نشط.** لم يُحدَّث المستودع الرسمي منذ 12 أغسطس 2024، فلا تنتظر منه إصلاحات أو نقاط تحقق جديدة. نماذج الفريق اللاحقة في [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT) و[LLaVA-OneVision](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5).
+- **الحاجة إلى ترخيص بسيط.** رخصة الكود وشروط النماذج الأساسية لنقاط التحقق وبيان «للبحث فقط» في صفحة المشروع لا تتطابق تماماً، فلا توجد إجابة في سطر واحد.
+- أسئلة عامة حول الصور؛ 11B و90B
+- رخصة Llama 3.2؛ لا تُمنح حقوق الوسائط المتعددة للمقيمين أو الشركات التي مقرها في الاتحاد الأوروبي
+- OCR ومستندات متعددة اللغات؛ من 3B إلى 72B
+- Apache-2.0 (7B و32B)؛ رخص Qwen (3B و72B)
+- [Qwen3-VL](https://ollama.com/library/qwen3-vl) (Ollama)
+- سلسلة Qwen البصرية الأحدث؛ أحجام Ollama من 1.9 GB
+- [Gemma 3](https://ollama.com/library/gemma3) (Ollama)
+- نماذج متعددة الوسائط صغيرة؛ 4B بحجم 3.4 GB
+- تنزيل صغير عبر Ollama (5.5 GB)
+- Apache-2.0 (بحسب OpenBMB)
+- نموذج بحثي مفتوح؛ غير مدرج رسمياً في Ollama
+- Apache-2.0 (مع شروط Llama 3 الأساسية)
+- واجهات رؤية سحابية (GPT وClaude وGemini)
+- نماذج مستضافة دون عتاد محلي؛ صورك تغادر جهازك
+- كود LLaVA بموجب Apache-2.0 التي تسمح بالاستخدام التجاري. تتبع نقاط التحقق نماذجها الأساسية: نسخ Vicuna تخضع لرخصة Llama 2 المجتمعية، وغيرها لرخص أساسية أخرى. كما تصف صفحة المشروع البيانات والكود ونقاط التحقق بأنها للبحث فقط، وبيانات التدريب غير تجارية (CC BY-NC 4.0). هذه ليست استشارة قانونية؛ تحقق م
+- إحدى الطرق البسيطة هي عبر Ollama: ثبّت Ollama، شغّل `ollama pull llava`، ثم `ollama run llava "describe this image: ./photo.jpg"`. يوفر المستودع الأصلي أيضًا سكريبتات استدلال خاصة بلغة Python وعرض Gradio توضيحيًا للتحكم على مستوى البحث.
+- المستودع الرسمي غير مصنَّف كمؤرشف، لكن آخر تحديث كان في 12 أغسطس 2024 وآخر التزام في الفرع الرئيسي في 11 مايو 2024. اعتبره إصداراً بحثياً مكتملاً. يستمر العمل ذو الصلة في مستودعات منفصلة مثل LLaVA-NeXT وLLaVA-OneVision.
+- نشر LLaVA التصميم الذي تقوم عليه هذه النماذج، لكنها أحدث: درِّبت Qwen2.5-VL وQwen3-VL وLlama 3.2 Vision على بيانات لاحقة ويقدّمها مطوّروها للمستندات والمخططات. لم تختبرها PromptQuorum مقابل LLaVA في هذه المراجعة. ويبقى LLaVA جذاباً لسهولة إعداده وكثرة شروحه.
+- يبلغ تنزيل وسم 7B الافتراضي 4.7 GB. وبحسب README المشروع يستهلك LLaVA-1.5-7B مع تكميم 4 بت أقل من 8 GB من VRAM على GPU واحد، ويمكن تشغيل LLaVA-13B بتكميم 4 بت بدءاً من 12 GB. يعمل Ollama أيضاً على CPU لكن أبطأ. حجم وسم 34B هو 20 GB ويحتاج ذاكرة أكبر بكثير.
+- ما النموذج الأساسي لكل وسم LLaVA في Ollama؟
+- وسم llava الافتراضي (7B) نسخة LLaVA 1.6 مبنية على Mistral-7B، وllava:13b مبني على Vicuna 13B (Llama 2)، وllava:34b مبني على Yi-34B. كما تضم مكتبة Ollama وسوماً منفصلة مثل llava-llama3 (5.5 GB) وllava-phi3 (2.9 GB).
+- هل يحلل LLaVA الفيديو، وما الذي جاء بعده؟
+- تستقبل نماذج مكتبة llava في Ollama النصوص والصور لا الفيديو. أعمال الفريق اللاحقة (نماذج الفيديو LLaVA-NeXT وLLaVA-OneVision وLLaVA-Video) تضيف فهم الفيديو في مستودعات منفصلة.
+- كيف يُنطق LLaVA وماذا يعني الاسم؟
+- الاسم اختصار لـ Large Language and Vision Assistant. لا تحدد صفحة المشروع ولا ملف README نطقاً رسمياً.
+- استحق LLaVA مكانته في تاريخ الذكاء الاصطناعي المحلي: أثبت أن مشفِّراً بصرياً موصولاً بنموذج لغوي مفتوح ومدرَّباً على تعليمات ولّدها GPT-4 يمكنه فهم الصور بشكل مفيد بميزانية بحثية. كوده بموجب Apache-2.0، لكن شروط نقاط التحقق تعتمد على النموذج الأساسي، وصفحة المشروع تقصر الاستخدام على البحث، فتحقق قبل
+- [مدونة LLaVA-NeXT](https://llava-vl.github.io/blog/2024-01-30-llava-next/): الدقة والنماذج الأساسية وأحجام LLaVA 1.6.
+- [مستودع LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT): إصدارات OneVision والفيديو بعد المشروع الأصلي.
+- [سياسة استخدام Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/USE_POLICY.md): قيد الاتحاد الأوروبي على النماذج متعددة الوسائط.
+- [نماذج الرؤية في Ollama](/ar/power-local-llm/ollama-vision-models-review): كيفية تشغيل نماذج الرؤية عبر Ollama.
+- LLaVA(Large Language and Vision Assistant)是开源视觉语言模型,推广了如今本地多模态AI中常见的设计:视觉编码器输入到生成文本的LLM中。由威斯康星大学麦迪逊分校、微软研究院和哥伦比亚大学的研究人员创建,发布于[GitHub](https://github.com/haotian-liu/LLaVA)并通过[Ollama库](https://ollama.com/library/llava)分发,现在只需一条命令即可运行(`ollama run llava`)。本评测介绍LLaVA的实际功能、真实的安装和使用命令、其双层许可证(Apache-2.0代码加
+- **LLaVA（Large Language and Vision Assistant）是一个开源视觉语言模型，将视觉编码器与文本生成LLM结合，用于回答关于图片的问题。** 它由威斯康星大学麦迪逊分校、微软研究院和哥伦比亚大学的研究人员开发，发布在[GitHub](https://github.com/haotian-liu/LLaVA)上，常通过[Ollama](https://ollama.com/library/llava)运行（`ollama run llava`）。代码采用**Apache-2.0**许可。检查点条款取决于基础模型：原版和13B基于Vicuna（Llama 2社区许
+- 如果你想用简单、资料丰富的方式在本地识别图片，LLaVA仍然值得使用：`ollama pull llava`即可得到可用的多模态助手。它让“CLIP视觉编码器投射到LLM”的结构流行起来。代码为Apache-2.0，但检查点条款取决于基础模型，请确认你拉取的标签：Ollama为7B和34B标签附带Apache-2.0许可文件，为13B标签附带Llama 2社区许可证；项目方还称其数据和检查点仅供研究使用。官方仓库自2024年8月12日起没有更新，因此新项目也应考虑更新的Qwen3-VL、Qwen2.5-VL、Gemma 3、Llama 3.2 Vision或MiniCPM-V。PromptQu
+- 代码许可证：Apache-2.0。检查点条款取决于基础模型（Vicuna/Llama 2、Mistral或Yi）。
+- 通过`ollama pull llava`(7B、13B或34B)运行——常见的使用方式,与原始仓库自身的Python推理脚本并存。
+- 官方仓库自2024年8月12日起无更新（main分支最后提交为2024年5月11日）；星标${starsFor('zh')('llava')}，未归档。
+- 已有更新的视觉模型（Qwen3-VL、Qwen2.5-VL、Gemma 3、Llama 3.2 Vision、MiniCPM-V）；请就OCR、图表和多语言文本进行比较。
+- LLaVA是威斯康星大学麦迪逊分校、微软研究院和哥伦比亚大学开发的开源视觉语言模型，让“视觉编码器加LLM”的设计流行起来；代码为Apache-2.0，检查点条款取决于基础模型，通过Ollama一条命令即可使用。
+- 视觉语言模型，由CLIP视觉编码器和文本解码器组成：原版使用Vicuna，LLaVA 1.6还有Mistral-7B和Yi-34B版本。
+- 代码许可证：Apache-2.0。检查点条款随基础模型而定；Vicuna版本适用Llama 2社区许可证。
+- 官方仓库自2024年8月12日起无更新；星标${starsFor('zh')('llava')}，未归档。
+- 推广了许多后续本地视觉语言模型沿用的视觉编码器加LLM模式。
+- 团队后续工作转到了LLaVA-NeXT和LLaVA-OneVision；其他较新的视觉模型包括Qwen3-VL和Gemma 3。
+- 停更警告：LLaVA官方仓库自2024年8月12日起没有更新（main分支最后提交为2024年5月11日；最新版本v1.2.0发布于2024年1月31日）。该项目可能已停止维护，依赖前请确认其状态。
+- LLaVA最初的项目页面称数据、代码和检查点“intended and licensed for research use only”（仅供研究使用），而GitHub的README称除数据和基础模型的原始许可证外不施加额外限制。商用前请两者都阅读，并参见下文“许可证与费用”。
+- **公开的GitHub仓库[haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA)有${starsFor('zh')('llava')}星标**，未标记为归档，但最后更新为2024年8月12日，主分支最后提交为2024年5月11日，最新版本（v1.2.0）发布于2024年1月31日。
+- **研究并未止步于该仓库。** 团队在2024年5月发布了更多LLaVA-NeXT模型（包括基于Llama 3和Qwen 1.5的检查点），随后于2024年8月推出[LLaVA-OneVision](https://llava-vl.github.io/blog/2024-08-05-llava-onevision/)，10月在[LLaVA-NeXT仓库](https://github.com/LLaVA-VL/LLaVA-NeXT)发布LLaVA-Video。OneVision系列在[独立仓库](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVis
+- **CLIP编码器加LLM解码器。** LLaVA用CLIP ViT-L/14视觉编码器把图片转成视觉特征，经连接模块投射到语言模型的嵌入空间，再输入基础LLM：最初是Vicuna，LLaVA 1.6还有Mistral-7B或Yi-34B。
+- **Ollama提供三种规格。** Ollama库中的LLaVA 1.6有7B（4.7 GB，默认）、13B（8.0 GB）和34B（20 GB）。模型越大，描述通常越详细，但占用更多内存、速度更慢。
+- 为macOS、Linux或Windows下载并安装[Ollama](https://ollama.com)。根据其[Ollama库页面](https://ollama.com/library/llava),这是官方列出的运行LLaVA的方式。
+- 克隆[haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA)，运行`pip install -e .`，从Hugging Face加载检查点，即可使用训练脚本、评测工具和Gradio演示。README以Linux为主，macOS和Windows另有说明。配置工作量明显高于Ollama。
+- **检查点条款取决于基础模型。** README要求用户遵守数据集和基础模型的原始许可证，并点名OpenAI使用条款（训练数据由GPT-4生成）以及适用于Llama 2和Vicuna-v1.5的Llama社区许可证。LLaVA-1.5和Ollama的13B标签基于Vicuna，适用Llama 2社区许可证，包括其使用政策以及超大型商业服务需向Meta另行申请许可的规定。LLaVA 1.6还有Mistral-7B和Yi-34B版本；Ollama为7B和34B标签附带Apache-2.0文件。
+- **最初的项目页面比GitHub仓库更严格。** 它称“data, code, and checkpoint”“intended and licensed for research use only”，训练数据集为CC BY-NC 4.0（非商业）。GitHub的README则称项目不在原始许可证之外增加限制。两者并不完全一致，未经核实不要只取对自己有利的说法。
+- LLaVA的代码采用Apache-2.0许可。检查点条款取决于基础模型：Vicuna版本（LLaVA-1.5、Ollama的13B标签）适用Llama 2社区许可证，Ollama为7B和34B标签附带Apache-2.0文件。项目页面另称数据、代码和检查点仅供研究使用，训练数据集为CC BY-NC 4.0。本内容不构成法律意见，请阅读你所用检查点的条款。
+- **需要当前一代的OCR或文档理解时。** MiniCPM-V、Qwen2.5-VL、Qwen3-VL和Llama 3.2 Vision发布时采用了更新的、面向文档的训练。PromptQuorum未在本评测中将它们与LLaVA做对比测试，请用自己的文档测试，并参见[本地视觉模型对比](/zh/power-local-llm/local-vision-models-llava-ollama-2026)。
+- **读取图片中的非英文文字。** LLaVA-Instruct-150K和核心训练数据以英文为主。中文、日文、韩文等非拉丁文字，请尝试在多语言文档上训练的模型，如Qwen2.5-VL或Qwen3-VL。
+- **期望持续开发时。** 官方仓库自2024年8月12日起没有更新，不要指望那里有修复或新检查点。团队后续模型见[LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT)和[LLaVA-OneVision](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)。
+- **需要简单明确的许可时。** 代码许可证、各检查点的基础模型条款和项目页面的“仅供研究”声明并不完全一致，无法一句话回答。
+- Llama 3.2社区许可；未向欧盟居住者或总部在欧盟的公司授予多模态权利
+- Apache-2.0（7B、32B）；3B、72B为Qwen许可
+- [Qwen3-VL](https://ollama.com/library/qwen3-vl) (Ollama)
+- 更新的Qwen视觉系列；Ollama最小1.9 GB
+- [Gemma 3](https://ollama.com/library/gemma3) (Ollama)
+- Apache-2.0（另受Llama 3基础条款约束）
+- 云端视觉API（GPT、Claude、Gemini）
+- LLaVA的代码为Apache-2.0，允许商业使用。检查点随其基础模型：Vicuna版本适用Llama 2社区许可证，其他版本适用其他基础许可证。项目页面还称数据、代码和检查点仅供研究使用，训练数据为非商业（CC BY-NC 4.0）。本内容不构成法律意见，商业部署前请核查全部条款。
+- 一种简单的方式是通过Ollama:安装Ollama,运行`ollama pull llava`,然后运行`ollama run llava "describe this image: ./photo.jpg"`。原始仓库也提供了自己的Python推理脚本和Gradio演示,以实现研究级控制。
+- 官方仓库未标记为归档，但最后更新为2024年8月12日，主分支最后提交为2024年5月11日。可视为已完成的研究发布。相关工作在LLaVA-NeXT、LLaVA-OneVision等独立仓库中继续。
+- 这些模型沿用了LLaVA推广开的结构，但发布更晚：Qwen2.5-VL、Qwen3-VL和Llama 3.2 Vision使用更新的数据训练，开发方将其定位于文档和图表。PromptQuorum未在本评测中做对比测试。LLaVA仍以上手简单、教程丰富见长。
+- 默认7B标签需下载4.7 GB。项目README称，LLaVA-1.5-7B经4位量化后单GPU显存占用低于8 GB，LLaVA-13B经4位量化最低12 GB显存即可运行。Ollama也可用CPU运行，但较慢。34B标签为20 GB，需要明显更多内存。
+- Ollama上各个LLaVA标签使用什么基础模型？
+- 默认的llava（7B）标签是基于Mistral-7B的LLaVA 1.6版本，llava:13b基于Vicuna 13B（Llama 2），llava:34b基于Yi-34B。Ollama库中另有llava-llama3（5.5 GB）和llava-phi3（2.9 GB）等独立标签。
+- Ollama的llava库中的模型处理文本和图片，不处理视频。团队的后续工作（LLaVA-NeXT视频模型、LLaVA-OneVision和LLaVA-Video）在独立仓库中支持视频理解。
+- LLaVA是Large Language and Vision Assistant的缩写。项目页面和README没有给出官方读音。
+- LLaVA在本地AI历史上有其地位：它证明把视觉编码器接到开源LLM上，用GPT-4生成的指令数据训练，以研究级预算就能得到实用的图像理解。代码为Apache-2.0，但检查点条款取决于基础模型，项目页面还称仅供研究使用，商用前请核实。官方仓库自2024年8月12日起没有更新；处理OCR、图表或非英文文字时，建议先测试Qwen3-VL、Gemma 3、Llama 3.2 Vision或MiniCPM-V。想要简单入门，`ollama run llava`依然可用。参见[本地视觉模型对比](/zh/power-local-llm/local-vision-models-llava-ollama-
+- [LLaVA-NeXT博客](https://llava-vl.github.io/blog/2024-01-30-llava-next/)：LLaVA 1.6的分辨率、基础模型和模型规模。
+- [LLaVA-NeXT仓库](https://github.com/LLaVA-VL/LLaVA-NeXT)：原项目之后的OneVision与视频版本。
+- [Llama 3.2可接受使用政策](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/USE_POLICY.md)：针对多模态模型的欧盟限制。
+- [Ollama视觉模型](/zh/power-local-llm/ollama-vision-models-review)：如何用Ollama运行视觉模型。
+- LLaVA(Large Language and Vision Assistant)는 비전 인코더를 텍스트 생성 LLM에 연결하는, 오늘날 로컬 멀티모달 AI에 흔한 설계를 널리 알린 오픈소스 비전-언어 모델입니다. 위스콘신-매디슨 대학교, Microsoft Research, 컬럼비아 대학교의 연구진이 개발했으며, [GitHub](https://github.com/haotian-liu/LLaVA)와 [Ollama 라이브러리](https://ollama.com/library/llava)를 통해 배포되며, 이제는 명령어 하나(`ollama r
+- **LLaVA(Large Language and Vision Assistant)는 비전 인코더와 텍스트 생성 LLM을 결합해 이미지에 관한 질문에 답하는 오픈소스 비전-언어 모델입니다.** 위스콘신대학교 매디슨, Microsoft Research, 컬럼비아대학교 연구진이 개발했으며, [GitHub](https://github.com/haotian-liu/LLaVA)에 공개되어 있고 주로 [Ollama](https://ollama.com/library/llava)로 실행합니다(`ollama run llava`). 코드는 **Apach
+- 간단하고 자료가 풍부한 방법으로 로컬에서 이미지를 이해하려면 LLaVA는 여전히 쓸 만합니다. `ollama pull llava`만으로 동작하는 멀티모달 어시스턴트를 얻습니다. LLaVA는 CLIP 비전 인코더 출력을 LLM에 투영하는 구조를 널리 알렸습니다. 코드는 Apache-2.0이지만 체크포인트 조건은 기반 모델에 따르므로 받는 태그를 확인해야 합니다. Ollama는 7B와 34B 태그에 Apache-2.0 라이선스 파일을, 13B 태그에 Llama 2 커뮤니티 라이선스를 첨부합니다. 프로젝트 측은 데이터와 체크포인트를 연구
+- 코드 라이선스: Apache-2.0. 체크포인트 조건은 기반 모델에 따릅니다(Vicuna/Llama 2, Mistral 또는 Yi).
+- `ollama pull llava`(7B, 13B, 34B)로 실행 가능——원본 저장소 자체의 Python 추론 스크립트와 더불어 흔히 쓰는 사용 방법.
+- 공식 저장소: 2024년 8월 12일 이후 업데이트 없음(main 마지막 커밋 2024년 5월 11일), 스타 ${starsFor('ko')('llava')}, 보관 처리되지 않음.
+- 더 최신 비전 모델(Qwen3-VL, Qwen2.5-VL, Gemma 3, Llama 3.2 Vision, MiniCPM-V)이 있습니다. OCR, 차트, 다국어 텍스트에서 비교해 보십시오.
+- LLaVA는 UW-Madison, Microsoft Research, 컬럼비아대학교의 오픈소스 비전-언어 모델로, 비전 인코더와 LLM을 결합한 설계를 널리 알렸습니다. 코드는 Apache-2.0이고 체크포인트 조건은 기반 모델에 따르며 Ollama 명령 하나로 사용할 수 있습니다.
+- CLIP 비전 인코더와 텍스트 디코더를 결합한 비전-언어 모델입니다. 원본은 Vicuna를 쓰고, LLaVA 1.6에는 Mistral-7B와 Yi-34B 버전도 있습니다.
+- 코드 라이선스: Apache-2.0. 체크포인트 조건은 기반 모델을 따르며 Vicuna 빌드에는 Llama 2 커뮤니티 라이선스가 적용됩니다.
+- 공식 저장소: 2024년 8월 12일 이후 업데이트 없음, 스타 ${starsFor('ko')('llava')}, 보관 처리되지 않음.
+- 이후 여러 로컬 비전-언어 모델이 따르는 비전 인코더와 LLM 결합 방식을 널리 알림.
+- 팀의 후속 작업은 LLaVA-NeXT와 LLaVA-OneVision에서 이어집니다. 그 밖의 최신 비전 모델로는 Qwen3-VL과 Gemma 3가 있습니다.
+- 업데이트 중단 경고: LLaVA 공식 저장소는 2024년 8월 12일 이후 업데이트가 없습니다(main 마지막 커밋 2024년 5월 11일, 최신 릴리스 v1.2.0은 2024년 1월 31일). 유지보수되지 않을 수 있으므로 의존하기 전에 상태를 확인하십시오.
+- LLaVA의 원래 프로젝트 페이지는 데이터, 코드, 체크포인트를 "intended and licensed for research use only"(연구 전용)라고 명시합니다. 반면 GitHub README는 데이터와 기반 모델의 원래 라이선스를 넘는 제약을 두지 않는다고 밝힙니다. 상업적으로 사용하기 전에 둘 다 읽으십시오. 아래 라이선스와 비용 항목도 참고하십시오.
+- **공개 GitHub 저장소 [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA)는 스타 ${starsFor('ko')('llava')}개**를 받았고 보관 처리되지 않았지만, 마지막 업데이트는 2024년 8월 12일, 기본 브랜치 마지막 커밋은 2024년 5월 11일, 최신 릴리스(v1.2.0)는 2024년 1월 31일입니다.
+- **연구는 이 저장소에서 끝나지 않았습니다.** 팀은 2024년 5월 Llama 3와 Qwen 1.5 기반 체크포인트를 포함한 LLaVA-NeXT 모델을 추가로 공개했고, 이어 2024년 8월 [LLaVA-OneVision](https://llava-vl.github.io/blog/2024-08-05-llava-onevision/), 10월 LLaVA-Video를 [LLaVA-NeXT 저장소](https://github.com/LLaVA-VL/LLaVA-NeXT)에서 선보였습니다. OneVision 계열은 [별도 저장소](https
+- **CLIP 인코더와 LLM 디코더.** LLaVA는 CLIP ViT-L/14 비전 인코더로 이미지를 시각 특징으로 바꾸고, 커넥터 모듈로 언어 모델의 임베딩 공간에 투영한 뒤 기반 LLM에 입력합니다. 처음에는 Vicuna였고 LLaVA 1.6에는 Mistral-7B와 Yi-34B도 있습니다.
+- **Ollama의 세 가지 크기.** Ollama 라이브러리는 LLaVA 1.6을 7B(4.7 GB, 기본), 13B(8.0 GB), 34B(20 GB)로 제공합니다. 큰 모델일수록 대체로 더 자세히 설명하지만 메모리가 더 필요하고 느립니다.
+- macOS, Linux, Windows용 [Ollama](https://ollama.com)를 다운로드하여 설치합니다. 이는 [Ollama 라이브러리 페이지](https://ollama.com/library/llava)에 따르면 LLaVA를 실행하는 공식적으로 명시된 방법입니다.
+- [haotian-liu/LLaVA](https://github.com/haotian-liu/LLaVA)를 클론하고 `pip install -e .`를 실행한 뒤 Hugging Face에서 체크포인트를 불러오면 학습 스크립트, 평가 도구, Gradio 데모를 쓸 수 있습니다. README는 Linux를 다루며 macOS와 Windows는 별도 안내가 있습니다. Ollama보다 준비 작업이 훨씬 많습니다.
+- **체크포인트 조건은 기반 모델에 따라 다릅니다.** README는 데이터셋과 기반 모델의 원래 라이선스를 지켜야 한다고 하며, OpenAI 이용 약관(학습 데이터를 GPT-4로 생성)과 Llama 2 및 Vicuna-v1.5용 Llama 커뮤니티 라이선스를 명시합니다. LLaVA-1.5와 Ollama의 13B 태그는 Vicuna 빌드이므로 이용 정책과 초대형 상업 서비스에 대한 Meta의 별도 라이선스를 포함한 Llama 2 커뮤니티 라이선스가 적용됩니다. LLaVA 1.6에는 Mistral-7B와 Yi-34B 빌드도 있으며, O
+- **원래 프로젝트 페이지는 GitHub 저장소보다 엄격합니다.** "data, code, and checkpoint"를 "intended and licensed for research use only"라고 설명하고, 학습 데이터셋은 CC BY-NC 4.0(비상업)이라고 밝힙니다. GitHub README는 프로젝트가 원래 라이선스에 제약을 더하지 않는다고 합니다. 두 설명은 완전히 일치하지 않으므로 확인 없이 편한 쪽을 택하지 마십시오.
+- LLaVA 코드는 Apache-2.0 라이선스입니다. 체크포인트 조건은 기반 모델에 따릅니다. Vicuna 빌드(LLaVA-1.5, Ollama의 13B 태그)에는 Llama 2 커뮤니티 라이선스가 적용되고, 7B와 34B 태그에는 Ollama가 Apache-2.0 파일을 첨부합니다. 프로젝트 페이지는 데이터, 코드, 체크포인트를 연구 전용이라고 하며 학습 데이터셋은 CC BY-NC 4.0입니다. 법률 자문이 아니므로 사용하는 체크포인트의 조건을 확인하십시오.
+- **현세대 OCR이나 문서 이해가 필요한 경우.** MiniCPM-V, Qwen2.5-VL, Qwen3-VL, Llama 3.2 Vision은 더 최신의 문서 지향 학습을 거쳐 출시되었습니다. PromptQuorum은 이 리뷰에서 이들을 LLaVA와 비교 테스트하지 않았으므로 직접 문서로 시험하고 [로컬 비전 모델 비교](/ko/power-local-llm/local-vision-models-llava-ollama-2026)를 참고하십시오.
+- **이미지 속 영어 이외의 글자 읽기.** LLaVA-Instruct-150K와 핵심 학습 데이터는 주로 영어입니다. 한국어, 중국어, 일본어 등 비라틴 문자는 Qwen2.5-VL이나 Qwen3-VL처럼 다국어 문서로 학습한 모델을 시험해 보십시오.
+- **활발한 개발을 기대하는 경우.** 공식 저장소는 2024년 8월 12일 이후 업데이트가 없으므로 수정이나 새 체크포인트를 기대하지 마십시오. 팀의 후속 모델은 [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT)와 [LLaVA-OneVision](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)에 있습니다.
+- **단순한 라이선스가 필요한 경우.** 코드 라이선스, 체크포인트별 기반 모델 조건, 프로젝트 페이지의 연구 전용 문구가 완전히 일치하지 않아 한 줄로 답할 수 없습니다.
+- Llama 3.2 커뮤니티. EU 거주 개인과 EU에 본사를 둔 기업에는 멀티모달 권리 미부여
+- Apache-2.0(7B, 32B), 3B·72B는 Qwen 라이선스
+- [Qwen3-VL](https://ollama.com/library/qwen3-vl) (Ollama)
+- 더 최신의 Qwen 비전 계열, Ollama 1.9 GB부터
+- [Gemma 3](https://ollama.com/library/gemma3) (Ollama)
+- 공개 연구용 VLM, Ollama 공식 라이브러리에 없음
+- Apache-2.0(Llama 3 기반 조건 적용)
+- 클라우드 비전 API(GPT, Claude, Gemini)
+- 호스팅 모델, 로컬 장비 불필요. 이미지가 외부로 전송됩니다
+- LLaVA 코드는 상업적 사용을 허용하는 Apache-2.0입니다. 체크포인트는 기반 모델을 따릅니다. Vicuna 빌드에는 Llama 2 커뮤니티 라이선스가, 다른 빌드에는 다른 기반 라이선스가 적용됩니다. 프로젝트 페이지는 데이터, 코드, 체크포인트를 연구 전용, 학습 데이터를 비상업(CC BY-NC 4.0)이라고도 설명합니다. 법률 자문이 아니므로 상업 배포 전에 모든 조건을 확인하십시오.
+- 간단한 방법은 Ollama를 통하는 것입니다: Ollama를 설치하고, `ollama pull llava`를 실행한 다음, `ollama run llava "describe this image: ./photo.jpg"`를 실행합니다. 원본 저장소도 연구 수준의 제어를 위해 자체 Python 추론 스크립트와 Gradio 데모를 제공합니다.
+- 공식 저장소는 보관 처리되지 않았지만 마지막 업데이트는 2024년 8월 12일, 기본 브랜치 마지막 커밋은 2024년 5월 11일입니다. 완료된 연구 릴리스로 보십시오. 관련 작업은 LLaVA-NeXT, LLaVA-OneVision 등 별도 저장소에서 이어집니다.
+- LLaVA는 이 모델들이 기반으로 하는 설계를 널리 알렸지만, 이들이 더 최신입니다. Qwen2.5-VL, Qwen3-VL, Llama 3.2 Vision은 이후 데이터로 학습되었고 개발사는 문서와 차트용으로 소개합니다. PromptQuorum은 이 리뷰에서 비교 테스트하지 않았습니다. LLaVA는 쉬운 설정과 풍부한 튜토리얼이 여전히 장점입니다.
+- 기본 7B 태그는 4.7 GB를 내려받습니다. 프로젝트 README에 따르면 LLaVA-1.5-7B는 4비트 양자화 시 GPU 1개에서 VRAM 8 GB 미만을 사용하고, LLaVA-13B는 4비트로 12 GB부터 실행할 수 있습니다. Ollama는 CPU에서도 동작하지만 느립니다. 34B 태그는 20 GB이며 훨씬 많은 메모리가 필요합니다.
+- Ollama의 LLaVA 태그는 각각 어떤 기반 모델을 씁니까?
+- 기본 llava(7B) 태그는 Mistral-7B 기반 LLaVA 1.6 빌드, llava:13b는 Vicuna 13B(Llama 2) 기반, llava:34b는 Yi-34B 기반입니다. Ollama 라이브러리에는 llava-llama3(5.5 GB), llava-phi3(2.9 GB) 같은 별도 태그도 있습니다.
+- LLaVA로 동영상을 분석할 수 있습니까? 후속 모델은 무엇입니까?
+- Ollama의 llava 라이브러리 모델은 텍스트와 이미지를 입력받으며 동영상은 지원하지 않습니다. 팀의 후속 작업(LLaVA-NeXT 동영상 모델, LLaVA-OneVision, LLaVA-Video)은 별도 저장소에서 동영상 이해를 지원합니다.
+- LLaVA는 Large Language and Vision Assistant의 약자입니다. 프로젝트 페이지와 README에는 공식 발음이 나와 있지 않습니다.
+- LLaVA는 로컬 AI 역사에서 자리를 차지할 만합니다. 비전 인코더를 공개 LLM에 연결하고 GPT-4가 생성한 지시 데이터로 학습하면 연구 예산으로도 쓸 만한 이미지 이해가 가능함을 보였습니다. 코드는 Apache-2.0이지만 체크포인트 조건은 기반 모델에 따르고 프로젝트 페이지는 연구 전용이라고 하므로 상업적 사용 전에 확인하십시오. 공식 저장소는 2024년 8월 12일 이후 업데이트가 없습니다. OCR, 차트, 비영어 텍스트에는 Qwen3-VL, Gemma 3, Llama 3.2 Vision, MiniCPM-V를 먼저 시험해
+- [LLaVA-NeXT 블로그](https://llava-vl.github.io/blog/2024-01-30-llava-next/): LLaVA 1.6의 해상도, 기반 모델, 모델 크기.
+- [LLaVA-NeXT 저장소](https://github.com/LLaVA-VL/LLaVA-NeXT): 원 프로젝트 이후의 OneVision 및 동영상 릴리스.
+- [Llama 3.2 사용 정책](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/USE_POLICY.md): 멀티모달 모델에 대한 EU 제한.
+- [Ollama 비전 모델](/ko/power-local-llm/ollama-vision-models-review): Ollama로 비전 모델을 실행하는 방법.

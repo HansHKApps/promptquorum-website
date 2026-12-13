@@ -1,0 +1,504 @@
+
+## 2026-12-13 (vs origin/main)
+- Solair AI is a free iOS, iPadOS, and macOS app by developer [Simon Majar](https://apps.apple.com/us/app/solair-ai/id6758450823) that runs AI chat, voice, vision, and document analysis on-device, with an optional bring-your-own-API-key connection to cloud providers like Claude, ChatGPT, and Grok. Thi
+- **Solair AI is a free app for iPhone, iPad, and Mac at [apps.apple.com/us/app/solair-ai/id6758450823](https://apps.apple.com/us/app/solair-ai/id6758450823), built by developer Simon Majar, that runs chat, voice, vision, and document-analysis models directly on the device.** An optional one-time Sola
+- By default, Solair AI runs on-device: chat, voice transcription, image analysis, and document parsing use models downloaded to your iPhone, iPad, or Mac, and the App Store privacy label says the developer collects no data. Cloud access is optional and needs your own API key, and requests go to the p
+- App Store listing: [Solair AI](https://apps.apple.com/us/app/solair-ai/id6758450823), developer Simon Majar, category Productivity
+- Rating: 4.4 out of 5 from 44 ratings on the U.S. App Store (a small sample, not a sign of broad popularity)
+- Price: free; Solair Pro is a one-time $14.99 purchase, and optional tips ($3.99–$19.99) unlock nothing
+- 60+ on-device models per the developer's site, including Qwen 3, Llama 3.2, Mistral, and Google Gemma; Auto Mode picks a model for each message
+- Optional cloud models (Claude, ChatGPT, Gemini, Grok, and others) with your own API key; no Solair account needed
+- Solair AI is a free iOS/iPadOS/macOS app that runs 60+ AI models on-device by default, offers opt-in cloud models with your own API key, sells a one-time Solair Pro upgrade ($14.99), and holds 4.4/5 from 44 U.S. App Store ratings.
+- Free app for iPhone, iPad, and Mac (Apple Silicon), with no ads and no subscription; extra features come with the one-time Solair Pro purchase
+- Developer Simon Majar; App Store category Productivity; 4.4/5 from 44 ratings on the U.S. listing; version 3.6 from December 11, 2026
+- Optional cloud models use your own API key; past chats are withheld from providers unless you turn on a separate sharing toggle
+- Solair AI is a free app for iPhone, iPad, and Apple Silicon Mac that runs AI chat, voice conversations, image analysis, and document parsing with models downloaded to the device, with an optional connection to cloud AI providers or to your own server. Version 3.6, the latest update, was released on 
+- Image generation: available in chat with a connected cloud provider that supports it, according to the App Store description
+- Your own server: connects over Tailscale to Ollama, vLLM, LM Studio, or another OpenAI-compatible API, per the developer
+- More: an Apple Watch app, scheduled tasks, personas, and a memory that learns your preferences
+- Interface in 10 languages: English, French, German, Italian, Japanese, Korean, Portuguese, Spanish, Simplified and Traditional Chinese
+- See the official [Solair AI App Store listing](https://apps.apple.com/us/app/solair-ai/id6758450823) and the developer's own product site for the full, current feature list — mobile app features change between updates more often than desktop software.
+- **Solair AI is free to download, with no ads and no subscription.** A one-time Solair Pro purchase adds Deep Research, building your own apps (beta), MCP servers, an unlimited knowledge base, your models in other apps and on your Mac, three 3D games, and more icons. Three optional tips unlock nothin
+- On-device chat, voice, vision, document analysis; cloud models with your key
+- Deep Research, your own apps, MCP servers, knowledge base, Mac sharing
+- Prices from the U.S. [App Store listing](https://apps.apple.com/us/app/solair-ai/id6758450823). The release notes say people who had Solair before Pro keep Deep Research, the knowledge base, and the Mac server for free. The developer's website still says there are no in-app purchases; the App Store 
+- [apps.apple.com/us/app/solair-ai/id6758450823](https://apps.apple.com/us/app/solair-ai/id6758450823)
+- Connecting Claude, ChatGPT, Gemini, Grok, or another provider requires your own API key; Solair AI does not resell access or act as a billing intermediary. Per the developer, a cloud provider sees saved memory and past chats only after you enable the 'Share memory & past chats' setting, which starts
+- This section reflects what the developer publishes on the App Store privacy label, the app description, and the product site. It is not an independent security audit; check the app's own privacy settings before handling sensitive data.
+- **Solair AI requires recent Apple hardware and at least version 26 of Apple's operating systems on every supported device type.**
+- Apple Silicon M1 or newer (no Intel)
+- The [App Store listing](https://apps.apple.com/us/app/solair-ai/id6758450823) gives the app size as 193.8 MB, and each on-device model adds about 500 MB to 5 GB. The listing also says 'Designed for iPad. Not verified for macOS.', so try it on your Mac before relying on it.
+- You want Apple Health data analyzed by an on-device model; cloud models read it only if you allow it
+- You need a track record backed by a large rating count — 44 ratings is still a small sample
+- Users who want several connectable cloud backends, also on Android
+- iOS, Android, Mac, Windows, Linux
+- Solair AI sits closest to Liquid Apollo in this group because both are local-first apps that let you opt into cloud models with your own API key. Private LLM is the strictest of the four, with no cloud fallback at all. Liquid Apollo and Off Grid AI also run on Android, which Solair AI does not.
+- Mistake 1: Assuming the 4.4/5 rating from 44 ratings is a strong popularity signal
+- A 4.4-star average is a positive number, but 44 ratings is a small sample. Read it as an early data point, not as evidence that the app is widely used; no independent install-base figure was found.
+- Mistake 2: Assuming every feature and every cloud model is free
+- The base app is free, but Deep Research, your own apps, and MCP servers belong to the paid Solair Pro upgrade for new users. Cloud models need your own API key, and each provider bills API usage under its own pricing.
+- Solair AI requires iOS 26, iPadOS 26, or macOS 26 (Apple Silicon only), with an A14 iPhone or A12 iPad as the hardware floor. Older devices and Intel Macs cannot install it; check your exact model and OS version against the App Store listing.
+- Yes, the app is free with no ads and no subscription. A one-time Solair Pro purchase ($14.99 in the U.S. App Store) adds extra features such as Deep Research and MCP servers. Optional tips ($3.99–$19.99) unlock nothing.
+- iPhone with iOS 26 and an A14 chip or newer, iPad with iPadOS 26 and an A12 chip or newer, Mac with macOS 26 and an M1 chip or newer, plus Apple Watch (watchOS 26) and Apple Vision (visionOS 26). Intel Macs and older OS versions are not supported.
+- Solair AI shows 4.4 out of 5 from 44 ratings on the U.S. App Store. That is a small sample and should not be read as a broad popularity indicator.
+- The developer's site lists 60+ on-device models, including Qwen 3, Llama 3.2, Mistral, and Google Gemma. They run on Apple's MLX framework, and Auto Mode picks a model for each message.
+- Is Solair AI available for Android or Windows?
+- No. Solair AI is an Apple-only app for iPhone, iPad, Mac, Apple Watch, and Apple Vision. If you need Android, Liquid Apollo and Off Grid AI are two alternatives this site has reviewed.
+- What does Solair Pro add?
+- A one-time purchase of $14.99 (U.S. App Store) adds Deep Research, building your own apps (beta), MCP servers, an unlimited knowledge base, your models in other apps and on your Mac, three 3D games, and more icons. The release notes say earlier users keep Deep Research, the knowledge base, and the M
+- Can Solair AI use a model running on my own computer?
+- Yes, according to the developer: it connects over Tailscale to Ollama, vLLM, LM Studio, or another OpenAI-compatible server. Your messages then go to that machine. PromptQuorum has not tested this connection.
+- Solair AI is made by Simon Majar, an independent developer. The product website says the app is made in Switzerland.
+- https://apps.apple.com/us/app/solair-ai/id6758450823
+- Official App Store listing: version, prices, rating (4.4/5, 44 ratings), supported devices, release notes, and privacy label.
+- Developer product site: feature list, model catalog, cloud and own-server details. Parts of it predate Solair Pro.
+- Solair AI ist eine kostenlose iOS-, iPadOS- und macOS-App des Entwicklers [Simon Majar](https://apps.apple.com/de/app/solair-ai/id6758450823), die Chat, Sprache, Bilderkennung und Dokumentenanalyse direkt auf dem Gerät ausführt, mit optionaler Anbindung an Cloud-Anbieter wie Claude, ChatGPT und Grok
+- **Solair AI ist eine kostenlose App für iPhone, iPad und Mac unter [apps.apple.com/de/app/solair-ai/id6758450823](https://apps.apple.com/de/app/solair-ai/id6758450823), entwickelt von Simon Majar, die Chat-, Sprach-, Bild- und Dokumentenmodelle direkt auf dem Gerät ausführt.** Ein optionaler Einmalk
+- Standardmäßig läuft Solair AI auf dem Gerät: Chat, Sprachtranskription, Bildanalyse und Dokumentenverarbeitung nutzen Modelle, die auf Ihr iPhone, iPad oder Ihren Mac heruntergeladen wurden, und laut App-Store-Datenschutzlabel sammelt der Entwickler keine Daten. Der Cloud-Zugriff ist optional, brauc
+- App-Store-Eintrag: [Solair AI](https://apps.apple.com/de/app/solair-ai/id6758450823), Entwickler Simon Majar, Kategorie Produktivität
+- Bewertung: 4,4 von 5 aus 44 Bewertungen im US-App-Store (eine kleine Stichprobe, kein Zeichen breiter Popularität)
+- Preis: kostenlos; Solair Pro ist ein Einmalkauf für 17,99 €, optionale Trinkgelder (3,99 €–22,99 €) schalten nichts frei
+- Erfordert iOS 26 / iPadOS 26 / macOS 26 (Apple Silicon) oder neuer; iPhone ab A14, iPad ab A12
+- Über 60 lokale Modelle laut Entwicklerseite, darunter Qwen 3, Llama 3.2, Mistral und Google Gemma; der Auto-Modus wählt je Nachricht ein Modell
+- Optionale Cloud-Modelle (Claude, ChatGPT, Gemini, Grok und weitere) mit eigenem API-Schlüssel; kein Solair-Konto nötig
+- Solair AI ist eine kostenlose iOS/iPadOS/macOS-App, die standardmäßig über 60 KI-Modelle auf dem Gerät ausführt, optional Cloud-Modelle mit eigenem API-Schlüssel nutzt, das Upgrade Solair Pro als Einmalkauf (17,99 €) anbietet und im US-App-Store 4,4/5 aus 44 Bewertungen hat.
+- Kostenlose App für iPhone, iPad und Mac (Apple Silicon), ohne Werbung und Abo; Zusatzfunktionen gibt es mit dem Einmalkauf Solair Pro
+- Entwickler Simon Majar; App-Store-Kategorie Produktivität; 4,4/5 aus 44 Bewertungen im US-Eintrag; Version 3.6 vom 11. Dezember 2026
+- Optionale Cloud-Modelle nutzen Ihren eigenen API-Schlüssel; frühere Chats erhalten Anbieter nur mit separatem Freigabe-Schalter
+- Solair AI ist eine kostenlose App für iPhone, iPad und Apple-Silicon-Mac, die KI-Chat, Sprachgespräche, Bildanalyse und Dokumentenverarbeitung mit auf das Gerät heruntergeladenen Modellen ausführt, mit optionaler Anbindung an Cloud-KI-Anbieter oder an Ihren eigenen Server. Die neueste Aktualisierung
+- Bilderzeugung: im Chat mit einem verbundenen Cloud-Anbieter, der dies unterstützt, laut App-Store-Beschreibung
+- Eigener Server: Verbindung über Tailscale zu Ollama, vLLM, LM Studio oder einer anderen OpenAI-kompatiblen API, laut Entwickler
+- Außerdem: eine Apple-Watch-App, geplante Aufgaben, Personas und ein Gedächtnis, das Ihre Vorlieben lernt
+- Oberfläche in 10 Sprachen: Deutsch, Englisch, Französisch, Italienisch, Japanisch, Koreanisch, Portugiesisch, Spanisch, vereinfachtes und traditionelles Chinesisch
+- Die vollständige, aktuelle Funktionsliste finden Sie im offiziellen [Solair AI App-Store-Eintrag](https://apps.apple.com/de/app/solair-ai/id6758450823) und auf der eigenen Produktseite des Entwicklers — Funktionen mobiler Apps ändern sich zwischen Updates häufiger als bei Desktop-Software.
+- **Solair AI ist kostenlos herunterladbar, ohne Werbung und ohne Abo.** Der Einmalkauf Solair Pro ergänzt Deep Research, eigene Apps (Beta), MCP-Server, eine unbegrenzte Wissensdatenbank, Ihre Modelle in anderen Apps und auf dem Mac, drei 3D-Spiele und weitere Icons. Drei optionale Trinkgelder schalt
+- Lokaler Chat, Sprache, Vision, Dokumente; Cloud-Modelle mit eigenem Schlüssel
+- Deep Research, eigene Apps, MCP-Server, Wissensdatenbank, Mac-Freigabe
+- Preise laut deutschem [App-Store-Eintrag](https://apps.apple.com/de/app/solair-ai/id6758450823). Laut Versionshinweisen behalten frühere Nutzer Deep Research, die Wissensdatenbank und den Mac-Server kostenlos. Die Website des Entwicklers nennt noch keine In-App-Käufe; der App-Store-Eintrag ist neuer
+- [apps.apple.com/de/app/solair-ai/id6758450823](https://apps.apple.com/de/app/solair-ai/id6758450823)
+- Die Verbindung mit Claude, ChatGPT, Gemini, Grok oder einem anderen Anbieter erfordert Ihren eigenen API-Schlüssel; Solair AI verkauft den Zugriff nicht weiter und tritt nicht als Abrechnungsvermittler auf. Laut Entwickler erhält ein Cloud-Anbieter Gedächtnis und frühere Chats nur, wenn Sie „Share m
+- Dieser Abschnitt gibt wieder, was der Entwickler im App-Store-Datenschutzlabel, in der App-Beschreibung und auf der Produktseite veröffentlicht. Er ist kein unabhängiges Sicherheitsaudit; prüfen Sie die Datenschutzeinstellungen der App, bevor Sie sensible Daten verarbeiten.
+- **Solair AI erfordert aktuelle Apple-Hardware und auf jedem unterstützten Gerätetyp mindestens Version 26 des Apple-Betriebssystems.**
+- Apple Silicon ab M1 (kein Intel)
+- Der [App-Store-Eintrag](https://apps.apple.com/de/app/solair-ai/id6758450823) nennt eine App-Größe von 193,8 MB; jedes lokale Modell belegt zusätzlich rund 500 MB bis 5 GB. Dort steht auch „Designed for iPad. Not verified for macOS.“, testen Sie die App also zuerst auf Ihrem Mac.
+- Sie Apple-Health-Daten von einem lokalen Modell auswerten lassen möchten; Cloud-Modelle lesen sie nur mit Ihrer Erlaubnis
+- Sie eine durch viele Bewertungen belegte Erfolgsbilanz brauchen — 44 Bewertungen sind weiterhin eine kleine Stichprobe
+- Nutzer, die mehrere Cloud-Backends anbinden möchten, auch auf Android
+- iOS, Android, Mac, Windows, Linux
+- Solair AI steht in dieser Gruppe Liquid Apollo am nächsten, da beide Local-first-Apps sind, die Cloud-Modelle optional mit eigenem API-Schlüssel erlauben. Private LLM ist die strengste der vier und hat keinen Cloud-Fallback. Liquid Apollo und Off Grid AI laufen auch auf Android, Solair AI nicht.
+- Fehler 1: Die Bewertung von 4,4/5 aus 44 Bewertungen als starkes Popularitätssignal werten
+- Ein Schnitt von 4,4 Sternen ist positiv, aber 44 Bewertungen sind eine kleine Stichprobe. Werten Sie ihn als frühen Datenpunkt, nicht als Beleg für weite Verbreitung; eine unabhängige Installationszahl wurde nicht gefunden.
+- Fehler 2: Annehmen, jede Funktion und jedes Cloud-Modell sei kostenlos
+- Die Basis-App ist kostenlos, Deep Research, eigene Apps und MCP-Server gehören für neue Nutzer aber zum kostenpflichtigen Solair Pro. Cloud-Modelle brauchen Ihren eigenen API-Schlüssel, und jeder Anbieter rechnet die Nutzung nach eigenen Preisen ab.
+- Solair AI erfordert iOS 26, iPadOS 26 oder macOS 26 (nur Apple Silicon), mindestens ein iPhone mit A14 oder ein iPad mit A12. Ältere Geräte und Intel-Macs können die App nicht installieren; prüfen Sie Modell und OS-Version anhand des App-Store-Eintrags.
+- Ja, die App ist kostenlos, ohne Werbung und ohne Abo. Der Einmalkauf Solair Pro (17,99 € im deutschen App Store) ergänzt Funktionen wie Deep Research und MCP-Server. Optionale Trinkgelder (3,99 €–22,99 €) schalten nichts frei.
+- iPhone mit iOS 26 und A14-Chip oder neuer, iPad mit iPadOS 26 und A12-Chip oder neuer, Mac mit macOS 26 und M1-Chip oder neuer sowie Apple Watch (watchOS 26) und Apple Vision (visionOS 26). Intel-Macs und ältere OS-Versionen werden nicht unterstützt.
+- Solair AI hat im US-App-Store 4,4 von 5 Sternen aus 44 Bewertungen. Das ist eine kleine Stichprobe und kein breites Popularitätssignal.
+- Die Entwicklerseite listet über 60 lokale Modelle, darunter Qwen 3, Llama 3.2, Mistral und Google Gemma. Sie laufen mit Apples MLX-Framework, und der Auto-Modus wählt je Nachricht ein Modell.
+- Gibt es Solair AI für Android oder Windows?
+- Nein. Solair AI ist eine reine Apple-App für iPhone, iPad, Mac, Apple Watch und Apple Vision. Wer Android braucht, findet mit Liquid Apollo und Off Grid AI zwei hier besprochene Alternativen.
+- Der Einmalkauf für 17,99 € (deutscher App Store) ergänzt Deep Research, eigene Apps (Beta), MCP-Server, eine unbegrenzte Wissensdatenbank, Ihre Modelle in anderen Apps und auf dem Mac, drei 3D-Spiele und weitere Icons. Laut Versionshinweisen behalten frühere Nutzer Deep Research, Wissensdatenbank un
+- Kann Solair AI ein Modell auf meinem eigenen Rechner nutzen?
+- Ja, laut Entwickler: Die App verbindet sich über Tailscale mit Ollama, vLLM, LM Studio oder einem anderen OpenAI-kompatiblen Server. Ihre Nachrichten gehen dann an diesen Rechner. PromptQuorum hat diese Verbindung nicht getestet.
+- Wer entwickelt Solair AI?
+- Solair AI stammt von Simon Majar, einem unabhängigen Entwickler. Laut Produktwebsite wird die App in der Schweiz entwickelt.
+- https://apps.apple.com/de/app/solair-ai/id6758450823
+- Offizieller App-Store-Eintrag: Version, Preise, Bewertung (4,4/5, 44 Bewertungen), Geräte, Versionshinweise und Datenschutzlabel.
+- Produktseite des Entwicklers: Funktionen, Modellkatalog, Cloud- und Server-Anbindung. Teile davon sind älter als Solair Pro.
+- Solair AI est une application gratuite pour iOS, iPadOS et macOS développée par [Simon Majar](https://apps.apple.com/fr/app/solair-ai/id6758450823), qui exécute le chat IA, la voix, la vision et l'analyse de documents directement sur l'appareil, avec une connexion optionnelle à des fournisseurs clou
+- **Solair AI est une application gratuite pour iPhone, iPad et Mac sur [apps.apple.com/fr/app/solair-ai/id6758450823](https://apps.apple.com/fr/app/solair-ai/id6758450823), créée par le développeur Simon Majar, qui exécute des modèles de chat, de voix, de vision et d’analyse de documents directement 
+- Par défaut, Solair AI fonctionne sur l’appareil : chat, transcription vocale, analyse d’images et de documents utilisent des modèles téléchargés sur votre iPhone, iPad ou Mac, et l’étiquette de confidentialité indique que le développeur ne collecte aucune donnée. L’accès cloud est facultatif, demand
+- Fiche App Store : [Solair AI](https://apps.apple.com/fr/app/solair-ai/id6758450823), développeur Simon Majar, catégorie Productivité
+- Note : 4,4 sur 5 pour 44 avis sur l’App Store américain (petit échantillon, pas un signe de grande popularité)
+- Prix : gratuit ; Solair Pro est un achat unique à 17,99 €, les pourboires facultatifs (3,99 €–22,99 €) ne débloquent rien
+- Requiert iOS 26 / iPadOS 26 / macOS 26 (Apple Silicon) ou version ultérieure ; iPhone A14 ou plus récent, iPad A12 ou plus récent
+- Plus de 60 modèles locaux selon le site du développeur, dont Qwen 3, Llama 3.2, Mistral et Google Gemma ; le mode Auto choisit un modèle par message
+- Modèles cloud facultatifs (Claude, ChatGPT, Gemini, Grok, etc.) avec votre clé API ; aucun compte Solair requis
+- Solair AI est une application iOS/iPadOS/macOS gratuite qui exécute par défaut plus de 60 modèles d’IA sur l’appareil, propose des modèles cloud avec votre clé API et une mise à niveau Solair Pro en achat unique (17,99 €), et obtient 4,4/5 pour 44 avis sur l’App Store américain.
+- Application gratuite pour iPhone, iPad et Mac (Apple Silicon), sans publicité ni abonnement ; des extras avec l’achat unique Solair Pro
+- Développeur Simon Majar ; catégorie Productivité ; 4,4/5 pour 44 avis sur la fiche américaine ; version 3.6 du 11 décembre 2026
+- Plus de 60 modèles locaux, dont Qwen 3, Llama 3.2, Mistral et Google Gemma ; téléchargés une fois, puis utilisables hors ligne
+- Les modèles cloud utilisent votre clé API ; les anciennes conversations ne sont partagées qu’avec un réglage distinct
+- Requiert iOS 26, iPadOS 26 ou macOS 26 (Apple Silicon) ou version ultérieure
+- Solair AI est une application gratuite pour iPhone, iPad et Mac Apple Silicon qui exécute chat, conversations vocales, analyse d’images et de documents avec des modèles téléchargés sur l’appareil, avec une connexion facultative à des fournisseurs cloud ou à votre propre serveur. La dernière mise à j
+- Génération d’images : dans le chat avec un fournisseur cloud connecté qui la prend en charge, selon la description App Store
+- Votre serveur : connexion via Tailscale à Ollama, vLLM, LM Studio ou une autre API compatible OpenAI, selon le développeur
+- Aussi : une app Apple Watch, des tâches planifiées, des personas et une mémoire qui apprend vos préférences
+- Interface en 10 langues : français, anglais, allemand, italien, japonais, coréen, portugais, espagnol, chinois simplifié et traditionnel
+- Consultez la [fiche App Store officielle de Solair AI](https://apps.apple.com/fr/app/solair-ai/id6758450823) et le site produit du développeur pour la liste complète et actuelle des fonctionnalités — les fonctionnalités des apps mobiles changent plus souvent entre les mises à jour que les logiciels 
+- **Solair AI se télécharge gratuitement, sans publicité ni abonnement.** L’achat unique Solair Pro ajoute Deep Research, la création d’applications (bêta), les serveurs MCP, une base de connaissances illimitée, vos modèles dans d’autres apps et sur votre Mac, trois jeux 3D et d’autres icônes. Trois p
+- Chat, voix, vision et documents en local ; modèles cloud avec votre clé
+- Solair Pro (achat unique)
+- Deep Research, apps maison, serveurs MCP, base de connaissances, partage Mac
+- Rien — un pourboire unique et volontaire
+- Rien — un pourboire unique et volontaire
+- Rien — un pourboire unique et volontaire
+- Prix de la [fiche App Store](https://apps.apple.com/fr/app/solair-ai/id6758450823) française. Selon les notes de version, les anciens utilisateurs conservent gratuitement Deep Research, la base de connaissances et le serveur Mac. Le site du développeur indique encore qu’il n’y a pas d’achats intégré
+- [apps.apple.com/fr/app/solair-ai/id6758450823](https://apps.apple.com/fr/app/solair-ai/id6758450823)
+- La connexion à Claude, ChatGPT, Gemini, Grok ou un autre fournisseur demande votre propre clé API ; Solair AI ne revend pas l’accès et n’intervient pas dans la facturation. Selon le développeur, un fournisseur cloud ne reçoit la mémoire et les anciennes conversations que si vous activez « Share memo
+- Cette section reprend ce que le développeur publie dans l’étiquette de confidentialité, la description de l’app et son site. Ce n’est pas un audit de sécurité indépendant ; vérifiez les réglages de confidentialité de l’app avant de traiter des données sensibles.
+- **Solair AI requiert du matériel Apple récent et au moins la version 26 du système d’Apple sur chaque type d’appareil pris en charge.**
+- Apple Silicon M1 ou plus récent (pas Intel)
+- La [fiche App Store](https://apps.apple.com/fr/app/solair-ai/id6758450823) indique une taille de 193,8 MB ; chaque modèle local ajoute environ 500 MB à 5 GB. Elle précise aussi « Designed for iPad. Not verified for macOS. » : essayez l’app sur votre Mac avant de vous y fier.
+- Vous voulez qu’un modèle local analyse vos données Apple Santé ; les modèles cloud ne les lisent qu’avec votre accord
+- Vous avez besoin d’un historique étayé par de nombreux avis — 44 avis restent un petit échantillon
+- Ceux qui veulent plusieurs backends cloud, aussi sur Android
+- iOS, Android, Mac, Windows, Linux
+- Dans ce groupe, Solair AI est le plus proche de Liquid Apollo : deux apps local-first qui permettent d’ajouter des modèles cloud avec votre clé API. Private LLM est la plus stricte des quatre, sans aucun repli cloud. Liquid Apollo et Off Grid AI fonctionnent aussi sur Android, pas Solair AI.
+- Erreur 1 : voir dans la note de 4,4/5 pour 44 avis un fort signe de popularité
+- Une moyenne de 4,4 étoiles est positive, mais 44 avis forment un petit échantillon. C’est un premier repère, pas la preuve d’une large diffusion ; aucun chiffre d’installations indépendant n’a été trouvé.
+- Erreur 2 : croire que toutes les fonctions et tous les modèles cloud sont gratuits
+- L’app de base est gratuite, mais Deep Research, la création d’apps et les serveurs MCP font partie de Solair Pro, payant pour les nouveaux utilisateurs. Les modèles cloud exigent votre clé API, et chaque fournisseur facture selon ses tarifs.
+- Solair AI requiert iOS 26, iPadOS 26 ou macOS 26 (Apple Silicon uniquement), avec au minimum un iPhone A14 ou un iPad A12. Les appareils plus anciens et les Mac Intel ne peuvent pas l’installer ; vérifiez votre modèle et votre version d’OS sur la fiche App Store.
+- Solair AI est-il gratuit ?
+- Oui, l’application est gratuite, sans publicité ni abonnement. L’achat unique Solair Pro (17,99 € sur l’App Store français) ajoute des fonctions comme Deep Research et les serveurs MCP. Les pourboires facultatifs (3,99 €–22,99 €) ne débloquent rien.
+- Quels appareils Solair AI prend-il en charge ?
+- iPhone sous iOS 26 avec puce A14 ou plus récente, iPad sous iPadOS 26 avec puce A12 ou plus récente, Mac sous macOS 26 avec puce M1 ou plus récente, ainsi qu’Apple Watch (watchOS 26) et Apple Vision (visionOS 26). Les Mac Intel et les anciens OS ne sont pas pris en charge.
+- Quelle est la note de Solair AI sur l’App Store ?
+- Solair AI affiche 4,4 sur 5 pour 44 avis sur l’App Store américain. C’est un petit échantillon, pas un indicateur de grande popularité.
+- Combien de modèles d’IA Solair AI prend-il en charge ?
+- Le site du développeur liste plus de 60 modèles locaux, dont Qwen 3, Llama 3.2, Mistral et Google Gemma. Ils tournent avec le framework MLX d’Apple, et le mode Auto choisit un modèle pour chaque message.
+- Solair AI existe-t-il sur Android ou Windows ?
+- Non. Solair AI est réservé aux appareils Apple : iPhone, iPad, Mac, Apple Watch et Apple Vision. Pour Android, Liquid Apollo et Off Grid AI sont deux alternatives testées sur ce site.
+- L’achat unique à 17,99 € (App Store français) ajoute Deep Research, la création d’apps (bêta), les serveurs MCP, une base de connaissances illimitée, vos modèles dans d’autres apps et sur votre Mac, trois jeux 3D et d’autres icônes. Selon les notes de version, les anciens utilisateurs gardent gratui
+- Solair AI peut-il utiliser un modèle sur mon propre ordinateur ?
+- Oui, selon le développeur : l’app se connecte via Tailscale à Ollama, vLLM, LM Studio ou un autre serveur compatible OpenAI. Vos messages vont alors à cette machine. PromptQuorum n’a pas testé cette connexion.
+- Qui développe Solair AI ?
+- Solair AI est conçu par Simon Majar, développeur indépendant. Le site du produit indique que l’app est conçue en Suisse.
+- https://apps.apple.com/fr/app/solair-ai/id6758450823
+- Fiche App Store officielle : version, prix, note (4,4/5, 44 avis), appareils, notes de version et étiquette de confidentialité.
+- Site du développeur : fonctions, catalogue de modèles, connexions cloud et serveur. Certaines parties précèdent Solair Pro.
+- Solair AIは、開発者[Simon Majar](https://apps.apple.com/jp/app/solair-ai/id6758450823)による無料のiOS・iPadOS・macOSアプリで、チャット、音声、画像認識、文書分析をすべて端末上で実行し、Claude、ChatGPT、Grokといったクラウドプロバイダーへの接続を自分のAPIキーを使ってオプションで行えます。本レビューは[Local LLM Software Directory](https://www.promptquorum.com/directory)内のSolair AIの項目に付随するもので、本サイ
+- **Solair AIは、開発者Simon Majarが手がけるiPhone・iPad・Mac向けの無料アプリ([apps.apple.com/jp/app/solair-ai/id6758450823](https://apps.apple.com/jp/app/solair-ai/id6758450823))で、チャット・音声・画像・文書解析のモデルを端末上で直接動かします。** 任意の買い切り「Solair Pro」(¥2,500)で機能を追加できます。バージョン3.6は2026年12月11日に公開されました。米国App Storeの評価は44件で5点満点中4.4ですが、件数はまだ少数で
+- 初期設定のSolair AIは端末上で動作します。チャット、音声の文字起こし、画像分析、文書解析はiPhone・iPad・Macにダウンロードしたモデルを使い、App Storeのプライバシー表示では開発者はデータを収集しないとされています。クラウド利用は任意で自分のAPIキーが必要となり、リクエストは選んだプロバイダーに送られます。「Share memory & past chats」をオンにしない限り、メモリと過去の会話は端末に残ります。許可した場合、クラウドモデルは健康・カレンダー・天気のデータも読み取れます。
+- App Store: [Solair AI](https://apps.apple.com/jp/app/solair-ai/id6758450823)、開発者Simon Majar、カテゴリは仕事効率化
+- 評価: 米国App Storeで44件、5点満点中4.4(サンプルは少なく、広い人気を示すものではありません)
+- 価格: 無料。Solair Proは¥2,500の買い切りで、任意のチップ(¥600〜¥3,000)は機能を解放しません
+- iOS 26 / iPadOS 26 / macOS 26(Apple Silicon)以降が必要。iPhoneはA14以降、iPadはA12以降
+- 開発者サイトによると60以上のオンデバイスモデル(Qwen 3、Llama 3.2、Mistral、Google Gemmaなど)。Autoモードがメッセージごとに選択
+- 任意のクラウドモデル(Claude、ChatGPT、Gemini、Grokなど)は自分のAPIキーで利用。Solairのアカウントは不要
+- Solair AIは、60以上のAIモデルを初期設定で端末上で動かす無料のiOS/iPadOS/macOSアプリです。自分のAPIキーによるクラウドモデルと買い切りのSolair Pro(¥2,500)に対応し、米国App Storeの評価は44件で4.4/5です。
+- iPhone・iPad・Mac(Apple Silicon)向けの無料アプリ。広告もサブスクもなく、追加機能は買い切りのSolair Proで提供
+- 開発者Simon Majar。カテゴリは仕事効率化。米国の評価は44件で4.4/5。バージョン3.6は2026年12月11日公開
+- Qwen 3、Llama 3.2、Mistral、Google Gemmaを含む60以上のモデル。一度ダウンロードすればオフラインで利用可能
+- 任意のクラウドモデルは自分のAPIキーを使用。過去の会話は別の共有設定をオンにしない限り渡されません
+- iOS 26、iPadOS 26、またはmacOS 26(Apple Silicon)以降が必要
+- Solair AIは、iPhone・iPad・Apple Silicon搭載Mac向けの無料アプリです。端末にダウンロードしたモデルでチャット、音声会話、画像分析、文書解析を行い、任意でクラウドAIや自分のサーバーにも接続できます。最新のバージョン3.6は2026年12月11日に公開されました。
+- 画像生成: App Storeの説明によると、対応するクラウドプロバイダーを接続するとチャット内で利用できます
+- 自分のサーバー: 開発者によると、Tailscale経由でOllama、vLLM、LM StudioなどのOpenAI互換APIに接続できます
+- その他: Apple Watchアプリ、予約タスク、ペルソナ、好みを学習するメモリ機能
+- アプリの表示言語は10言語: 日本語、英語、フランス語、ドイツ語、イタリア語、韓国語、ポルトガル語、スペイン語、中国語(簡体字・繁体字)
+- 最新の完全な機能一覧は、公式の[Solair AI App Storeリスト](https://apps.apple.com/jp/app/solair-ai/id6758450823)と開発者自身の製品サイトをご確認ください——モバイルアプリの機能はデスクトップソフトウェアよりも頻繁にアップデート間で変更されます。
+- **Solair AIは無料でダウンロードでき、広告もサブスクリプションもありません。** 買い切りのSolair Proは、Deep Research、自作アプリ(ベータ)、MCPサーバー、無制限のナレッジベース、他のアプリやMacでのモデル利用、3Dゲーム3本、追加アイコンを提供します。任意のチップ3種は何も解放しません。
+- 端末上のチャット・音声・画像・文書解析、自分のキーでクラウドモデル
+- Deep Research、自作アプリ、MCP、ナレッジベース、Mac共有
+- 価格は日本の[App Store](https://apps.apple.com/jp/app/solair-ai/id6758450823)に基づきます。リリースノートによると、Pro導入前からの利用者はDeep Research、ナレッジベース、Macサーバーを引き続き無料で使えます。開発者サイトには今もアプリ内課金なしと書かれていますが、App Storeの情報のほうが新しいものです。クラウドAPIの利用料は各プロバイダーが別途請求します。
+- [apps.apple.com/jp/app/solair-ai/id6758450823](https://apps.apple.com/jp/app/solair-ai/id6758450823)
+- Claude、ChatGPT、Gemini、Grokなどへの接続には自分のAPIキーが必要です。Solair AIはアクセスを再販せず、課金の仲介もしません。開発者によると、メモリと過去の会話は「Share memory & past chats」(初期設定はオフ)を有効にしない限りクラウドプロバイダーに渡りません。送信した内容は添付ファイルを含め、そのプロバイダーの規約が適用されます。App Storeの説明では、許可するとクラウドモデルが健康・カレンダー・天気のデータを読めるともされています。送信してよい場合のみ許可してください。
+- この項目は、開発者がApp Storeのプライバシー表示、アプリ説明、製品サイトで公開している内容に基づきます。独立したセキュリティ監査ではありません。機密データを扱う前にアプリのプライバシー設定を確認してください。
+- **Solair AIには新しめのAppleハードウェアと、対応する各端末でバージョン26以降のApple製OSが必要です。**
+- Apple Silicon M1以降(Intel非対応)
+- [App Store](https://apps.apple.com/jp/app/solair-ai/id6758450823)に記載のアプリサイズは193.8 MBで、オンデバイスモデルは1つにつき約500 MB〜5 GBが追加で必要です。「Designed for iPad. Not verified for macOS.」との記載もあるため、Macでは事前に動作を確認してください。
+- Apple Healthのデータを端末上のモデルで分析したい(クラウドモデルは許可した場合のみ読み取り)
+- 多数の評価に裏付けられた実績が必要な場合。44件はまだ少数です
+- 複数のクラウド接続先をAndroidでも使いたいユーザー
+- この中でSolair AIに最も近いのはLiquid Apolloです。どちらも自分のAPIキーでクラウドモデルを追加できるローカル優先アプリです。Private LLMはクラウドへのフォールバックが一切なく、4つの中で最も厳格です。Liquid ApolloとOff Grid AIはAndroidでも動きますが、Solair AIは非対応です。
+- 誤り1: 44件で4.4/5という評価を強い人気の証と考える
+- 平均4.4は良い数字ですが、44件は少ないサンプルです。普及の証拠ではなく初期の参考値と考えてください。独立したインストール数は確認できませんでした。
+- 誤り2: すべての機能とクラウドモデルが無料だと考える
+- 基本アプリは無料ですが、Deep Research、自作アプリ、MCPサーバーは、新規利用者にとって有料のSolair Proの機能です。クラウドモデルには自分のAPIキーが必要で、利用料は各プロバイダーの料金で請求されます。
+- Solair AIにはiOS 26、iPadOS 26、またはmacOS 26(Apple Siliconのみ)が必要で、最低でもA14のiPhoneかA12のiPadが必要です。それより古い端末やIntel Macにはインストールできません。App Storeで機種とOSのバージョンを確認してください。
+- はい。広告もサブスクリプションもない無料アプリです。買い切りのSolair Pro(日本のApp Storeで¥2,500)はDeep ResearchやMCPサーバーなどを追加します。任意のチップ(¥600〜¥3,000)は何も解放しません。
+- iOS 26とA14以降のiPhone、iPadOS 26とA12以降のiPad、macOS 26とM1以降のMac、Apple Watch(watchOS 26)とApple Vision(visionOS 26)です。Intel Macと古いOSには対応していません。
+- 米国App Storeで44件、5点満点中4.4です。サンプルが少ないため、広い人気の指標とは考えないでください。
+- Solair AIは何種類のAIモデルに対応していますか？
+- 開発者サイトにはQwen 3、Llama 3.2、Mistral、Google Gemmaを含む60以上のオンデバイスモデルが掲載されています。AppleのMLXフレームワークで動作し、Autoモードがメッセージごとにモデルを選びます。
+- Solair AIはAndroidやWindowsで使えますか？
+- いいえ。iPhone、iPad、Mac、Apple Watch、Apple Vision向けのApple専用アプリです。Androidが必要な場合は、当サイトでレビューしたLiquid ApolloとOff Grid AIが選択肢になります。
+- ¥2,500(日本のApp Store)の買い切りで、Deep Research、自作アプリ(ベータ)、MCPサーバー、無制限のナレッジベース、他のアプリやMacでのモデル利用、3Dゲーム3本、追加アイコンが使えます。リリースノートによると、以前からの利用者はDeep Research、ナレッジベース、Macサーバーを無料で引き続き使えます。
+- 自分のパソコンで動くモデルをSolair AIから使えますか？
+- 開発者によると可能です。Tailscale経由でOllama、vLLM、LM StudioなどのOpenAI互換サーバーに接続します。その場合、メッセージはそのマシンに送られます。PromptQuorumはこの接続をテストしていません。
+- 個人開発者のSimon Majarです。製品サイトによると、アプリはスイスで作られています。
+- https://apps.apple.com/jp/app/solair-ai/id6758450823
+- 公式App Storeページ: バージョン、価格、評価(44件で4.4/5)、対応端末、リリースノート、プライバシー表示。
+- 開発者の製品サイト: 機能一覧、モデル一覧、クラウドと自前サーバーの接続。一部はSolair Pro以前の内容です。
+- Solair AI是开发者[Simon Majar](https://apps.apple.com/us/app/solair-ai/id6758450823)推出的免费iOS、iPadOS和macOS应用,在设备端运行聊天、语音、视觉和文档分析,并可选择使用用户自己的API密钥连接Claude、ChatGPT和Grok等云端服务商。本评测是[本地LLM软件目录](https://www.promptquorum.com/directory)中Solair AI条目的配套文章,并将其与本站已评测的另外三款本地优先iOS聊天应用进行比较:[Liquid Apollo](/zh/power-loc
+- **Solair AI是开发者Simon Majar推出的iPhone、iPad和Mac免费应用（[apps.apple.com/us/app/solair-ai/id6758450823](https://apps.apple.com/us/app/solair-ai/id6758450823)），聊天、语音、图像和文档分析模型直接在设备上运行。** 可选的一次性购买Solair Pro（$14.99）可增加功能。3.6版于2026年12月11日发布。在美国App Store上，该应用根据44条评价获得4.4分（满分5分），样本仍然很小。默认情况下一切在本地运行、无需账号，App Store
+- 默认情况下，Solair AI在设备上运行：聊天、语音转写、图像分析和文档解析使用下载到iPhone、iPad或Mac上的模型，App Store隐私标签称开发者不收集数据。云端访问是可选的，需要你自己的API密钥，请求会发送给你选择的服务商。只要不开启“Share memory & past chats”，记忆和历史对话就留在设备上。经你授权后，云端模型还可以读取健康、日历和天气数据。
+- App Store页面：[Solair AI](https://apps.apple.com/us/app/solair-ai/id6758450823)，开发者Simon Majar，分类为效率
+- 评分：美国App Store 44条评价，4.4分（满分5分）；样本较小，不代表广泛受欢迎
+- 价格：免费；Solair Pro为一次性购买（$14.99），可选打赏（$3.99–$19.99）不解锁任何功能
+- 需要iOS 26 / iPadOS 26 / macOS 26（Apple芯片）或更高版本；iPhone需A14及以上，iPad需A12及以上
+- 开发者网站称提供60多个设备端模型，包括Qwen 3、Llama 3.2、Mistral和Google Gemma；Auto模式按每条消息选择模型
+- 可选云端模型（Claude、ChatGPT、Gemini、Grok等），使用你自己的API密钥；无需Solair账号
+- Solair AI是一款免费的iOS/iPadOS/macOS应用，默认在设备上运行60多个AI模型，可用自己的API密钥接入云端模型，并提供一次性购买的Solair Pro（$14.99）；美国App Store 44条评价，评分4.4/5。
+- 适用于iPhone、iPad和Mac（Apple芯片）的免费应用，无广告、无订阅；额外功能通过一次性购买Solair Pro获得
+- 开发者Simon Majar；分类为效率；美国页面44条评价4.4/5；3.6版发布于2026年12月11日
+- 列出60多个设备端模型，包括Qwen 3、Llama 3.2、Mistral和Google Gemma；下载一次后可离线运行
+- 可选云端模型使用你自己的API密钥；除非开启单独的共享开关，历史对话不会发送给服务商
+- 需要iOS 26、iPadOS 26或macOS 26（Apple芯片）或更高版本
+- Solair AI是一款面向iPhone、iPad和Apple芯片Mac的免费应用，使用下载到设备上的模型进行AI聊天、语音对话、图像分析和文档解析，也可选择连接云端AI服务商或你自己的服务器。最新的3.6版于2026年12月11日发布。
+- 图像生成：据App Store说明，连接支持该功能的云端服务商后可在聊天中使用
+- 自有服务器：据开发者称，可通过Tailscale连接Ollama、vLLM、LM Studio或其他兼容OpenAI的API
+- 其他：Apple Watch应用、定时任务、角色设定，以及可学习个人偏好的记忆功能
+- 界面支持10种语言：简体中文、繁体中文、英语、法语、德语、意大利语、日语、韩语、葡萄牙语、西班牙语
+- 完整、最新的功能列表请参见官方[Solair AI App Store页面](https://apps.apple.com/us/app/solair-ai/id6758450823)和开发者自己的产品网站——移动应用的功能在更新之间的变化比桌面软件更频繁。
+- **Solair AI可免费下载，无广告、无订阅。** 一次性购买的Solair Pro增加Deep Research、自建应用（测试版）、MCP服务器、不限量知识库、在其他应用和Mac上使用你的模型、三款3D游戏及更多图标。三档可选打赏不解锁任何功能。
+- 设备端聊天、语音、图像与文档分析；自带密钥使用云端模型
+- Deep Research、自建应用、MCP服务器、知识库、Mac共享
+- 价格来自美国[App Store页面](https://apps.apple.com/us/app/solair-ai/id6758450823)。版本说明称，Pro推出前的老用户可继续免费使用Deep Research、知识库和Mac服务器。开发者网站仍写着没有应用内购买，App Store信息更新。云端API费用由各服务商另行收取。
+- [apps.apple.com/us/app/solair-ai/id6758450823](https://apps.apple.com/us/app/solair-ai/id6758450823)
+- 连接Claude、ChatGPT、Gemini、Grok或其他服务商需要你自己的API密钥；Solair AI不转售访问权限，也不代收费用。据开发者称，除非你开启默认关闭的“Share memory & past chats”，云端服务商不会收到记忆和历史对话。你发送的内容（包括附件）适用该服务商的数据处理条款。App Store说明还称，经你授权后云端模型可读取健康、日历和天气数据，因此仅在愿意发送这些数据时授权。
+- 本节基于开发者在App Store隐私标签、应用说明和产品网站上公布的内容，并非独立安全审计。处理敏感数据前，请检查应用内的隐私设置。
+- **Solair AI需要较新的Apple硬件，且所有支持的设备类型都须运行26版或更高的Apple操作系统。**
+- [App Store页面](https://apps.apple.com/us/app/solair-ai/id6758450823)显示应用大小为193.8 MB，每个设备端模型另占约500 MB至5 GB。页面还注明“Designed for iPad. Not verified for macOS.”，在Mac上使用前请先实际试用。
+- 希望由设备端模型分析Apple健康数据（云端模型仅在你授权后读取）
+- 需要大量评价支撑的口碑记录——44条评价仍是小样本
+- 希望接入多个云端后端、并需支持Android的用户
+- 在这一组中，Solair AI与Liquid Apollo最接近：两者都是本地优先应用，可用自己的API密钥接入云端模型。Private LLM完全没有云端回退，是四者中最严格的。Liquid Apollo和Off Grid AI也支持Android，而Solair AI不支持。
+- 误区1：把44条评价的4.4/5分当作很受欢迎的证明
+- 平均4.4分是正面数字，但44条评价样本很小。应视为早期参考，而非广泛使用的证据；未找到独立的安装量数据。
+- 基础应用免费，但对新用户而言，Deep Research、自建应用和MCP服务器属于付费的Solair Pro。云端模型需要自己的API密钥，各服务商按其价格计费。
+- Solair AI需要iOS 26、iPadOS 26或macOS 26（仅Apple芯片），硬件最低为A14 iPhone或A12 iPad。更旧的设备和Intel Mac无法安装，请对照App Store页面核对机型和系统版本。
+- 是的，应用免费，无广告、无订阅。一次性购买Solair Pro（美国App Store为$14.99）可增加Deep Research和MCP服务器等功能。可选打赏（$3.99–$19.99）不解锁任何内容。
+- 搭载iOS 26且A14及以上芯片的iPhone、iPadOS 26且A12及以上芯片的iPad、macOS 26且M1及以上芯片的Mac，以及Apple Watch（watchOS 26）和Apple Vision（visionOS 26）。不支持Intel Mac和旧版系统。
+- 在美国App Store上，44条评价平均4.4分（满分5分）。样本较小，不应视为广泛受欢迎的指标。
+- 开发者网站列出60多个设备端模型，包括Qwen 3、Llama 3.2、Mistral和Google Gemma。它们基于Apple的MLX框架运行，Auto模式按每条消息选择模型。
+- Solair AI有Android或Windows版吗？
+- 没有。Solair AI仅支持Apple设备：iPhone、iPad、Mac、Apple Watch和Apple Vision。如需Android，可考虑本站评测过的Liquid Apollo和Off Grid AI。
+- 一次性支付$14.99（美国App Store）可获得Deep Research、自建应用（测试版）、MCP服务器、不限量知识库、在其他应用和Mac上使用你的模型、三款3D游戏及更多图标。版本说明称老用户可继续免费使用Deep Research、知识库和Mac服务器。
+- 据开发者称可以：应用通过Tailscale连接Ollama、vLLM、LM Studio或其他兼容OpenAI的服务器，消息会发送到该电脑。PromptQuorum尚未测试这一连接。
+- Solair AI由独立开发者Simon Majar制作。产品网站称该应用在瑞士开发。
+- https://apps.apple.com/us/app/solair-ai/id6758450823
+- 官方App Store页面：版本、价格、评分（4.4/5，44条评价）、支持设备、版本说明和隐私标签。
+- 开发者产品网站：功能列表、模型目录、云端与自有服务器连接。部分内容早于Solair Pro。
+- Solair AI es una app gratuita para iOS, iPadOS y macOS del desarrollador [Simon Majar](https://apps.apple.com/es/app/solair-ai/id6758450823) que ejecuta chat, voz, visión y análisis de documentos en el propio dispositivo, con una conexión opcional mediante tu propia clave API a proveedores en la nub
+- **Solair AI es una app gratuita para iPhone, iPad y Mac en [apps.apple.com/es/app/solair-ai/id6758450823](https://apps.apple.com/es/app/solair-ai/id6758450823), creada por el desarrollador Simon Majar, que ejecuta modelos de chat, voz, visión y análisis de documentos directamente en el dispositivo.*
+- Por defecto, Solair AI funciona en el dispositivo: chat, transcripción de voz, análisis de imágenes y de documentos usan modelos descargados en tu iPhone, iPad o Mac, y la etiqueta de privacidad indica que el desarrollador no recopila datos. El acceso a la nube es opcional, requiere tu clave API y l
+- Ficha de la App Store: [Solair AI](https://apps.apple.com/es/app/solair-ai/id6758450823), desarrollador Simon Majar, categoría Productividad
+- Valoración: 4,4 sobre 5 con 44 opiniones en la App Store de EE. UU. (muestra pequeña, no indica gran popularidad)
+- Precio: gratis; Solair Pro es una compra única de 17,99 € y las propinas opcionales (3,99 €–22,99 €) no desbloquean nada
+- Requiere iOS 26 / iPadOS 26 / macOS 26 (Apple Silicon) o posterior; iPhone A14 o superior, iPad A12 o superior
+- Más de 60 modelos locales según la web del desarrollador, como Qwen 3, Llama 3.2, Mistral y Google Gemma; el modo Auto elige modelo en cada mensaje
+- Modelos opcionales en la nube (Claude, ChatGPT, Gemini, Grok y otros) con tu clave API; sin cuenta de Solair
+- Solair AI es una app gratuita para iOS/iPadOS/macOS que ejecuta por defecto más de 60 modelos de IA en el dispositivo, admite modelos en la nube con tu clave API, ofrece Solair Pro como compra única (17,99 €) y tiene 4,4/5 con 44 valoraciones en la App Store de EE. UU.
+- App gratuita para iPhone, iPad y Mac (Apple Silicon), sin anuncios ni suscripción; las funciones extra llegan con la compra única Solair Pro
+- Desarrollador Simon Majar; categoría Productividad; 4,4/5 con 44 valoraciones en la ficha de EE. UU.; versión 3.6 del 11 de diciembre de 2026
+- Más de 60 modelos locales, como Qwen 3, Llama 3.2, Mistral y Google Gemma; se descargan una vez y funcionan sin conexión
+- Los modelos en la nube usan tu clave API; los chats anteriores solo se comparten si activas un ajuste aparte
+- Solair AI es una app gratuita para iPhone, iPad y Mac con Apple Silicon que ejecuta chat, conversaciones de voz, análisis de imágenes y de documentos con modelos descargados en el dispositivo, con conexión opcional a proveedores en la nube o a tu propio servidor. La última actualización, la versión 
+- Generación de imágenes: en el chat con un proveedor en la nube conectado que la admita, según la descripción de la App Store
+- Tu servidor: conexión por Tailscale a Ollama, vLLM, LM Studio u otra API compatible con OpenAI, según el desarrollador
+- Además: app para Apple Watch, tareas programadas, personajes y una memoria que aprende tus preferencias
+- Interfaz en 10 idiomas: español, inglés, francés, alemán, italiano, japonés, coreano, portugués, chino simplificado y tradicional
+- Consulta la [ficha oficial de Solair AI en la App Store](https://apps.apple.com/es/app/solair-ai/id6758450823) y el propio sitio de producto del desarrollador para la lista completa y actual de funciones — las funciones de las apps móviles cambian entre actualizaciones con más frecuencia que el soft
+- **Solair AI se descarga gratis, sin anuncios ni suscripción.** La compra única Solair Pro añade Deep Research, creación de apps propias (beta), servidores MCP, base de conocimiento ilimitada, tus modelos en otras apps y en tu Mac, tres juegos 3D y más iconos. Las tres propinas opcionales no desbloqu
+- Chat, voz, visión y documentos en local; modelos en la nube con tu clave
+- Deep Research, apps propias, servidores MCP, base de conocimiento, Mac
+- Nada: una propina única y voluntaria
+- Nada: una propina única y voluntaria
+- Nada: una propina única y voluntaria
+- Precios de la [ficha de la App Store](https://apps.apple.com/es/app/solair-ai/id6758450823) de España. Según las notas de versión, quienes ya usaban Solair conservan gratis Deep Research, la base de conocimiento y el servidor para Mac. La web del desarrollador aún dice que no hay compras integradas;
+- [apps.apple.com/es/app/solair-ai/id6758450823](https://apps.apple.com/es/app/solair-ai/id6758450823)
+- Conectar Claude, ChatGPT, Gemini, Grok u otro proveedor requiere tu propia clave API; Solair AI no revende el acceso ni intermedia en la facturación. Según el desarrollador, un proveedor en la nube solo recibe la memoria y los chats anteriores si activas «Share memory & past chats», desactivado por 
+- Esta sección recoge lo que el desarrollador publica en la etiqueta de privacidad, la descripción de la app y su web. No es una auditoría de seguridad independiente; revisa los ajustes de privacidad de la app antes de tratar datos sensibles.
+- **Solair AI requiere hardware Apple reciente y al menos la versión 26 del sistema de Apple en cada tipo de dispositivo compatible.**
+- Apple Silicon M1 o posterior (no Intel)
+- La [ficha de la App Store](https://apps.apple.com/es/app/solair-ai/id6758450823) indica un tamaño de 193,8 MB, y cada modelo local añade unos 500 MB a 5 GB. También dice «Designed for iPad. Not verified for macOS.», así que pruébala en tu Mac antes de depender de ella.
+- Quieres que un modelo local analice tus datos de Apple Salud; los modelos en la nube solo los leen si lo permites
+- Necesitas un historial respaldado por muchas valoraciones: 44 siguen siendo una muestra pequeña
+- Quienes quieren varios backends en la nube, también en Android
+- iOS, Android, Mac, Windows, Linux
+- En este grupo, Solair AI es la más parecida a Liquid Apollo: ambas son apps local-first que permiten añadir modelos en la nube con tu clave API. Private LLM es la más estricta, sin ninguna opción en la nube. Liquid Apollo y Off Grid AI también funcionan en Android, Solair AI no.
+- Error 1: tomar el 4,4/5 con 44 valoraciones como una gran señal de popularidad
+- Una media de 4,4 es positiva, pero 44 valoraciones son una muestra pequeña. Tómala como un primer dato, no como prueba de uso masivo; no se encontró ninguna cifra independiente de instalaciones.
+- Error 2: creer que todas las funciones y los modelos en la nube son gratis
+- La app básica es gratis, pero Deep Research, las apps propias y los servidores MCP forman parte de Solair Pro, de pago para nuevos usuarios. Los modelos en la nube requieren tu clave API, y cada proveedor cobra según sus tarifas.
+- Solair AI requiere iOS 26, iPadOS 26 o macOS 26 (solo Apple Silicon), como mínimo un iPhone A14 o un iPad A12. Los dispositivos anteriores y los Mac Intel no pueden instalarla; comprueba tu modelo y versión en la ficha de la App Store.
+- Sí, la app es gratis, sin anuncios ni suscripción. La compra única Solair Pro (17,99 € en la App Store española) añade funciones como Deep Research y servidores MCP. Las propinas opcionales (3,99 €–22,99 €) no desbloquean nada.
+- iPhone con iOS 26 y chip A14 o superior, iPad con iPadOS 26 y chip A12 o superior, Mac con macOS 26 y chip M1 o superior, además de Apple Watch (watchOS 26) y Apple Vision (visionOS 26). No admite Mac Intel ni sistemas anteriores.
+- ¿Qué valoración tiene Solair AI en la App Store?
+- Solair AI tiene 4,4 sobre 5 con 44 valoraciones en la App Store de EE. UU. Es una muestra pequeña y no un indicador de gran popularidad.
+- La web del desarrollador lista más de 60 modelos locales, como Qwen 3, Llama 3.2, Mistral y Google Gemma. Funcionan con el framework MLX de Apple y el modo Auto elige uno para cada mensaje.
+- ¿Existe Solair AI para Android o Windows?
+- No. Solair AI es solo para Apple: iPhone, iPad, Mac, Apple Watch y Apple Vision. Si necesitas Android, Liquid Apollo y Off Grid AI son dos alternativas analizadas en este sitio.
+- La compra única de 17,99 € (App Store española) añade Deep Research, creación de apps propias (beta), servidores MCP, base de conocimiento ilimitada, tus modelos en otras apps y en tu Mac, tres juegos 3D y más iconos. Según las notas de versión, los usuarios anteriores conservan gratis Deep Research
+- ¿Puede Solair AI usar un modelo de mi propio ordenador?
+- Sí, según el desarrollador: se conecta por Tailscale a Ollama, vLLM, LM Studio u otro servidor compatible con OpenAI. Tus mensajes van entonces a ese equipo. PromptQuorum no ha probado esta conexión.
+- ¿Quién desarrolla Solair AI?
+- Solair AI es obra de Simon Majar, desarrollador independiente. La web del producto indica que la app se hace en Suiza.
+- https://apps.apple.com/es/app/solair-ai/id6758450823
+- Ficha oficial de la App Store: versión, precios, valoración (4,4/5, 44), dispositivos, notas de versión y etiqueta de privacidad.
+- Web del desarrollador: funciones, catálogo de modelos, conexión con la nube y servidor propio. Parte es anterior a Solair Pro.
+- O Solair AI é um app gratuito para iOS, iPadOS e macOS do desenvolvedor [Simon Majar](https://apps.apple.com/br/app/solair-ai/id6758450823) que executa chat, voz, visão e análise de documentos diretamente no dispositivo, com conexão opcional via chave de API própria a provedores de nuvem como Claude
+- **O Solair AI é um app gratuito para iPhone, iPad e Mac em [apps.apple.com/br/app/solair-ai/id6758450823](https://apps.apple.com/br/app/solair-ai/id6758450823), criado pelo desenvolvedor Simon Majar, que roda modelos de chat, voz, visão e análise de documentos direto no aparelho.** Uma compra única 
+- Por padrão, o Solair AI roda no aparelho: chat, transcrição de voz, análise de imagens e de documentos usam modelos baixados no seu iPhone, iPad ou Mac, e o rótulo de privacidade informa que o desenvolvedor não coleta dados. O acesso à nuvem é opcional, exige sua chave de API, e os pedidos vão para 
+- Página na App Store: [Solair AI](https://apps.apple.com/br/app/solair-ai/id6758450823), desenvolvedor Simon Majar, categoria Produtividade
+- Nota: 4,4 de 5 em 44 avaliações na App Store dos EUA (amostra pequena, não indica grande popularidade)
+- Preço: grátis; o Solair Pro é uma compra única de R$ 99,90, e as gorjetas opcionais (R$ 24,90–R$ 129,90) não liberam nada
+- Exige iOS 26 / iPadOS 26 / macOS 26 (Apple Silicon) ou posterior; iPhone A14 ou mais novo, iPad A12 ou mais novo
+- Mais de 60 modelos locais segundo o site do desenvolvedor, como Qwen 3, Llama 3.2, Mistral e Google Gemma; o modo Auto escolhe o modelo a cada mensagem
+- Modelos opcionais na nuvem (Claude, ChatGPT, Gemini, Grok e outros) com sua chave de API; sem conta no Solair
+- O Solair AI é um app gratuito para iOS/iPadOS/macOS que roda por padrão mais de 60 modelos de IA no aparelho, aceita modelos na nuvem com sua chave de API, vende o Solair Pro em compra única (R$ 99,90) e tem 4,4/5 em 44 avaliações na App Store dos EUA.
+- App gratuito para iPhone, iPad e Mac (Apple Silicon), sem anúncios nem assinatura; recursos extras vêm com a compra única do Solair Pro
+- Desenvolvedor Simon Majar; categoria Produtividade; 4,4/5 em 44 avaliações na página dos EUA; versão 3.6 de 11 de dezembro de 2026
+- Mais de 60 modelos locais, como Qwen 3, Llama 3.2, Mistral e Google Gemma; baixados uma vez, depois funcionam offline
+- Os modelos na nuvem usam sua chave de API; conversas anteriores só são compartilhadas com um ajuste separado
+- Exige iOS 26, iPadOS 26 ou macOS 26 (Apple Silicon) ou posterior
+- O Solair AI é um app gratuito para iPhone, iPad e Mac com Apple Silicon que faz chat com IA, conversas por voz, análise de imagens e de documentos com modelos baixados no aparelho, com conexão opcional a provedores na nuvem ou ao seu próprio servidor. A atualização mais recente, a versão 3.6, saiu e
+- Geração de imagens: no chat com um provedor na nuvem conectado que ofereça o recurso, segundo a descrição na App Store
+- Seu servidor: conexão via Tailscale a Ollama, vLLM, LM Studio ou outra API compatível com OpenAI, segundo o desenvolvedor
+- Também: app para Apple Watch, tarefas agendadas, personas e uma memória que aprende suas preferências
+- Interface em 10 idiomas: português, inglês, espanhol, francês, alemão, italiano, japonês, coreano, chinês simplificado e tradicional
+- Consulte a [página oficial do Solair AI na App Store](https://apps.apple.com/br/app/solair-ai/id6758450823) e o próprio site de produto do desenvolvedor para a lista completa e atual de recursos — recursos de apps móveis mudam entre atualizações com mais frequência do que softwares de desktop.
+- **O Solair AI pode ser baixado de graça, sem anúncios nem assinatura.** A compra única do Solair Pro adiciona Deep Research, criação de apps próprios (beta), servidores MCP, base de conhecimento ilimitada, seus modelos em outros apps e no Mac, três jogos 3D e mais ícones. As três gorjetas opcionais 
+- Chat, voz, visão e documentos no aparelho; modelos na nuvem com sua chave
+- Solair Pro (pagamento único)
+- Deep Research, apps próprios, servidores MCP, base de conhecimento, Mac
+- Nada — uma gorjeta única e voluntária
+- Nada — uma gorjeta única e voluntária
+- Nada — uma gorjeta única e voluntária
+- Preços da [página na App Store](https://apps.apple.com/br/app/solair-ai/id6758450823) do Brasil. Segundo as notas de versão, quem já usava o Solair mantém de graça o Deep Research, a base de conhecimento e o servidor para Mac. O site do desenvolvedor ainda diz que não há compras no app; a página da 
+- [apps.apple.com/br/app/solair-ai/id6758450823](https://apps.apple.com/br/app/solair-ai/id6758450823)
+- Conectar Claude, ChatGPT, Gemini, Grok ou outro provedor exige sua própria chave de API; o Solair AI não revende o acesso nem intermedeia a cobrança. Segundo o desenvolvedor, um provedor na nuvem só recebe a memória e as conversas anteriores se você ativar “Share memory & past chats”, desativado por
+- Esta seção reflete o que o desenvolvedor publica no rótulo de privacidade, na descrição do app e no site. Não é uma auditoria de segurança independente; confira os ajustes de privacidade do app antes de lidar com dados sensíveis.
+- **O Solair AI exige hardware Apple recente e pelo menos a versão 26 do sistema da Apple em cada tipo de aparelho compatível.**
+- Apple Silicon M1 ou mais novo (sem Intel)
+- A [página na App Store](https://apps.apple.com/br/app/solair-ai/id6758450823) informa 193,8 MB de tamanho, e cada modelo local ocupa cerca de 500 MB a 5 GB a mais. Ela também diz “Designed for iPad. Not verified for macOS.”, então teste no seu Mac antes de depender do app.
+- Você quer que um modelo local analise seus dados do Apple Saúde; modelos na nuvem só os leem se você permitir
+- Você precisa de um histórico respaldado por muitas avaliações — 44 ainda é uma amostra pequena
+- Quem quer vários backends na nuvem, também no Android
+- iOS, Android, Mac, Windows, Linux
+- Neste grupo, o Solair AI é o mais parecido com o Liquid Apollo: ambos são apps local-first que permitem usar modelos na nuvem com sua chave de API. O Private LLM é o mais rígido, sem nenhuma opção na nuvem. Liquid Apollo e Off Grid AI também rodam no Android, o Solair AI não.
+- Erro 1: tratar a nota 4,4/5 em 44 avaliações como forte sinal de popularidade
+- Uma média de 4,4 é positiva, mas 44 avaliações são uma amostra pequena. Leia como um dado inicial, não como prova de uso amplo; não foi encontrado número independente de instalações.
+- Erro 2: achar que todos os recursos e modelos na nuvem são gratuitos
+- O app básico é grátis, mas Deep Research, apps próprios e servidores MCP fazem parte do Solair Pro, pago para novos usuários. Os modelos na nuvem exigem sua chave de API, e cada provedor cobra conforme a própria tabela.
+- O Solair AI exige iOS 26, iPadOS 26 ou macOS 26 (apenas Apple Silicon), no mínimo um iPhone A14 ou iPad A12. Aparelhos mais antigos e Macs Intel não conseguem instalá-lo; confira seu modelo e versão na página da App Store.
+- Sim, o app é gratuito, sem anúncios nem assinatura. A compra única do Solair Pro (R$ 99,90 na App Store brasileira) adiciona recursos como Deep Research e servidores MCP. As gorjetas opcionais (R$ 24,90–R$ 129,90) não liberam nada.
+- Quais aparelhos o Solair AI suporta?
+- iPhone com iOS 26 e chip A14 ou mais novo, iPad com iPadOS 26 e chip A12 ou mais novo, Mac com macOS 26 e chip M1 ou mais novo, além de Apple Watch (watchOS 26) e Apple Vision (visionOS 26). Macs Intel e sistemas antigos não são suportados.
+- Qual é a nota do Solair AI na App Store?
+- O Solair AI tem 4,4 de 5 em 44 avaliações na App Store dos EUA. É uma amostra pequena e não indica grande popularidade.
+- O site do desenvolvedor lista mais de 60 modelos locais, como Qwen 3, Llama 3.2, Mistral e Google Gemma. Eles rodam com o framework MLX da Apple, e o modo Auto escolhe um modelo a cada mensagem.
+- Existe Solair AI para Android ou Windows?
+- Não. O Solair AI é exclusivo da Apple: iPhone, iPad, Mac, Apple Watch e Apple Vision. Se precisar de Android, Liquid Apollo e Off Grid AI são duas alternativas analisadas neste site.
+- O que o Solair Pro adiciona?
+- A compra única de R$ 99,90 (App Store brasileira) adiciona Deep Research, criação de apps próprios (beta), servidores MCP, base de conhecimento ilimitada, seus modelos em outros apps e no Mac, três jogos 3D e mais ícones. Segundo as notas de versão, usuários antigos mantêm de graça o Deep Research, 
+- O Solair AI pode usar um modelo do meu próprio computador?
+- Sim, segundo o desenvolvedor: ele se conecta via Tailscale a Ollama, vLLM, LM Studio ou outro servidor compatível com OpenAI. Suas mensagens vão então para essa máquina. A PromptQuorum não testou essa conexão.
+- Quem desenvolve o Solair AI?
+- O Solair AI é feito por Simon Majar, desenvolvedor independente. O site do produto informa que o app é feito na Suíça.
+- https://apps.apple.com/br/app/solair-ai/id6758450823
+- Página oficial na App Store: versão, preços, nota (4,4/5, 44 avaliações), aparelhos, notas de versão e privacidade.
+- Site do desenvolvedor: recursos, catálogo de modelos, nuvem e servidor próprio. Parte é anterior ao Solair Pro.
+- Solair AI هو تطبيق مجاني لأنظمة iOS وiPadOS وmacOS من المطوّر [Simon Majar](https://apps.apple.com/us/app/solair-ai/id6758450823)، يُشغّل الدردشة والصوت والرؤية وتحليل المستندات مباشرة على الجهاز، مع اتصال اختياري بمفتاح API خاص بك بمزوّدي خدمات سحابية مثل Claude وChatGPT وGrok. هذه المراجعة مكمّلة 
+- **Solair AI تطبيق مجاني لأجهزة iPhone وiPad وMac على [apps.apple.com/us/app/solair-ai/id6758450823](https://apps.apple.com/us/app/solair-ai/id6758450823)، من تطوير Simon Majar، يشغّل نماذج المحادثة والصوت والرؤية وتحليل المستندات على الجهاز مباشرة.** وتضيف عملية شراء اختيارية لمرة واحدة، Solair Pro 
+- افتراضياً يعمل Solair AI على الجهاز: المحادثة وتفريغ الصوت وتحليل الصور والمستندات تستخدم نماذج منزّلة على iPhone أو iPad أو Mac، وتذكر بطاقة الخصوصية أن المطوّر لا يجمع بيانات. الوصول السحابي اختياري ويتطلب مفتاح API الخاص بك، وتذهب الطلبات إلى المزوّد الذي تختاره. تبقى الذاكرة والمحادثات السابقة ع
+- صفحة App Store: [Solair AI](https://apps.apple.com/us/app/solair-ai/id6758450823)، المطوّر Simon Majar، فئة الإنتاجية
+- التقييم: 4.4 من 5 من 44 تقييماً في متجر App Store الأمريكي (عينة صغيرة ولا تدل على انتشار واسع)
+- السعر: مجاني؛ Solair Pro شراء لمرة واحدة بسعر $14.99، والإكراميات الاختيارية ($3.99–$19.99) لا تفتح أي ميزة
+- يتطلب iOS 26 / iPadOS 26 / macOS 26 (Apple Silicon) أو أحدث؛ iPhone بمعالج A14 فأحدث وiPad بمعالج A12 فأحدث
+- أكثر من 60 نموذجاً على الجهاز بحسب موقع المطوّر، منها Qwen 3 وLlama 3.2 وMistral وGoogle Gemma؛ ويختار وضع Auto نموذجاً لكل رسالة
+- نماذج سحابية اختيارية (Claude وChatGPT وGemini وGrok وغيرها) بمفتاح API الخاص بك؛ دون حساب Solair
+- Solair AI تطبيق مجاني لأنظمة iOS/iPadOS/macOS يشغّل أكثر من 60 نموذج ذكاء اصطناعي على الجهاز افتراضياً، ويتيح نماذج سحابية بمفتاح API الخاص بك، ويبيع ترقية Solair Pro لمرة واحدة ($14.99)، وتقييمه 4.4/5 من 44 تقييماً في المتجر الأمريكي.
+- تطبيق مجاني لأجهزة iPhone وiPad وMac (Apple Silicon)، دون إعلانات أو اشتراك؛ وتأتي الميزات الإضافية مع شراء Solair Pro لمرة واحدة
+- المطوّر Simon Majar؛ فئة الإنتاجية؛ 4.4/5 من 44 تقييماً في الصفحة الأمريكية؛ الإصدار 3.6 بتاريخ 11 ديسمبر 2026
+- أكثر من 60 نموذجاً على الجهاز، منها Qwen 3 وLlama 3.2 وMistral وGoogle Gemma؛ تُنزّل مرة ثم تعمل دون اتصال
+- النماذج السحابية تستخدم مفتاحك؛ ولا تُشارك المحادثات السابقة إلا بتفعيل خيار منفصل
+- Solair AI تطبيق مجاني لأجهزة iPhone وiPad وMac بمعالجات Apple Silicon، يقدّم المحادثة بالذكاء الاصطناعي والمحادثات الصوتية وتحليل الصور والمستندات بنماذج منزّلة على الجهاز، مع اتصال اختياري بمزوّدي السحابة أو بخادمك الخاص. أحدث تحديث هو الإصدار 3.6 الصادر في 11 ديسمبر 2026.
+- توليد الصور: داخل المحادثة عبر مزوّد سحابي متصل يدعمه، بحسب وصف التطبيق في المتجر
+- خادمك الخاص: اتصال عبر Tailscale بـ Ollama أو vLLM أو LM Studio أو واجهة متوافقة مع OpenAI، بحسب المطوّر
+- أيضاً: تطبيق Apple Watch ومهام مجدولة وشخصيات وذاكرة تتعلّم تفضيلاتك
+- واجهة التطبيق بعشر لغات، وليست العربية منها: الإنجليزية والفرنسية والألمانية والإيطالية واليابانية والكورية والبرتغالية والإسبانية والصينية المبسطة والتقليدية
+- راجع [صفحة Solair AI الرسمية في متجر التطبيقات](https://apps.apple.com/us/app/solair-ai/id6758450823) وموقع المنتج الخاص بالمطوّر للحصول على قائمة الميزات الكاملة والحالية — تتغيّر ميزات التطبيقات المحمولة بين التحديثات بوتيرة أسرع من برامج سطح المكتب.
+- **تنزيل Solair AI مجاني، دون إعلانات أو اشتراك.** تضيف عملية شراء Solair Pro لمرة واحدة ميزة Deep Research وإنشاء تطبيقاتك (تجريبي) وخوادم MCP وقاعدة معرفة بلا حدود ونماذجك في تطبيقات أخرى وعلى Mac وثلاث ألعاب ثلاثية الأبعاد وأيقونات إضافية. أما الإكراميات الثلاث فلا تفتح شيئاً.
+- محادثة وصوت ورؤية ومستندات على الجهاز؛ ونماذج سحابية بمفتاحك
+- Deep Research وتطبيقاتك وخوادم MCP وقاعدة المعرفة والمشاركة مع Mac
+- لا شيء — إكرامية طوعية لمرة واحدة
+- لا شيء — إكرامية طوعية لمرة واحدة
+- لا شيء — إكرامية طوعية لمرة واحدة
+- الأسعار من [صفحة App Store](https://apps.apple.com/us/app/solair-ai/id6758450823) الأمريكية. وبحسب ملاحظات الإصدار يحتفظ المستخدمون السابقون مجاناً بميزة Deep Research وقاعدة المعرفة وخادم Mac. ما زال موقع المطوّر يذكر عدم وجود مشتريات داخل التطبيق، لكن صفحة المتجر أحدث. ويفوتر كل مزوّد استخدام واجه
+- [apps.apple.com/us/app/solair-ai/id6758450823](https://apps.apple.com/us/app/solair-ai/id6758450823)
+- يتطلب ربط Claude أو ChatGPT أو Gemini أو Grok أو غيرها مفتاح API خاصاً بك؛ ولا يعيد Solair AI بيع الوصول ولا يتوسط في الفوترة. وبحسب المطوّر لا يتلقى المزوّد السحابي الذاكرة والمحادثات السابقة إلا إذا فعّلت «Share memory & past chats» المغلق افتراضياً. وكل ما ترسله، مع المرفقات، يخضع لشروط ذلك المزو
+- يعكس هذا القسم ما ينشره المطوّر في بطاقة الخصوصية ووصف التطبيق وموقع المنتج. وليس تدقيقاً أمنياً مستقلاً؛ راجع إعدادات الخصوصية في التطبيق قبل التعامل مع بيانات حساسة.
+- **يتطلب Solair AI عتاداً حديثاً من Apple والإصدار 26 على الأقل من أنظمة تشغيلها في كل أنواع الأجهزة المدعومة.**
+- Apple Silicon ‏M1 أو أحدث (دون Intel)
+- تذكر [صفحة App Store](https://apps.apple.com/us/app/solair-ai/id6758450823) أن حجم التطبيق 193.8 MB، ويضيف كل نموذج على الجهاز نحو 500 MB إلى 5 GB. وتشير أيضاً إلى «Designed for iPad. Not verified for macOS.»، لذا جرّبه على Mac قبل الاعتماد عليه.
+- تريد أن يحلل نموذج على الجهاز بيانات Apple Health؛ ولا تقرأها النماذج السحابية إلا بإذنك
+- تحتاج إلى سجل تدعمه تقييمات كثيرة — 44 تقييماً ما تزال عينة صغيرة
+- من يريد عدة خدمات سحابية قابلة للربط، وعلى Android أيضاً
+- أقرب تطبيق إلى Solair AI في هذه المجموعة هو Liquid Apollo، فكلاهما يقدّم الأولوية للمحلي ويتيح نماذج سحابية بمفتاحك. وPrivate LLM هو الأشد صرامة إذ لا يوفر أي خيار سحابي. ويعمل Liquid Apollo وOff Grid AI على Android أيضاً، بخلاف Solair AI.
+- الخطأ 1: اعتبار تقييم 4.4/5 من 44 تقييماً دليلاً قوياً على الشعبية
+- متوسط 4.4 نجوم رقم إيجابي، لكن 44 تقييماً عينة صغيرة. اعتبره مؤشراً أولياً لا دليلاً على انتشار واسع؛ ولم يُعثر على رقم مستقل لعدد التنزيلات.
+- الخطأ 2: افتراض أن كل الميزات والنماذج السحابية مجانية
+- التطبيق الأساسي مجاني، لكن Deep Research وتطبيقاتك وخوادم MCP تتبع Solair Pro المدفوع للمستخدمين الجدد. وتتطلب النماذج السحابية مفتاحك، ويفوتر كل مزوّد الاستخدام وفق أسعاره.
+- يتطلب Solair AI نظام iOS 26 أو iPadOS 26 أو macOS 26 (على Apple Silicon فقط)، وبحد أدنى iPhone بمعالج A14 أو iPad بمعالج A12. ولا يمكن تثبيته على أجهزة أقدم أو على Mac بمعالج Intel؛ تحقق من طرازك وإصدار النظام في صفحة المتجر.
+- نعم، التطبيق مجاني دون إعلانات أو اشتراك. وتضيف عملية Solair Pro لمرة واحدة ($14.99 في المتجر الأمريكي) ميزات مثل Deep Research وخوادم MCP. أما الإكراميات الاختيارية ($3.99–$19.99) فلا تفتح شيئاً.
+- iPhone بنظام iOS 26 ومعالج A14 فأحدث، وiPad بنظام iPadOS 26 ومعالج A12 فأحدث، وMac بنظام macOS 26 ومعالج M1 فأحدث، إضافة إلى Apple Watch (watchOS 26) وApple Vision (visionOS 26). ولا يدعم Mac بمعالج Intel ولا الأنظمة الأقدم.
+- ما تقييم Solair AI في App Store؟
+- تقييمه 4.4 من 5 من 44 تقييماً في المتجر الأمريكي. وهي عينة صغيرة لا تصلح مؤشراً على انتشار واسع.
+- يعرض موقع المطوّر أكثر من 60 نموذجاً على الجهاز، منها Qwen 3 وLlama 3.2 وMistral وGoogle Gemma. وتعمل بإطار MLX من Apple، ويختار وضع Auto نموذجاً لكل رسالة.
+- هل يتوفر Solair AI على Android أو Windows؟
+- لا. Solair AI مخصص لأجهزة Apple: iPhone وiPad وMac وApple Watch وApple Vision. وإن احتجت Android فإن Liquid Apollo وOff Grid AI بديلان راجعناهما في هذا الموقع.
+- شراء لمرة واحدة بسعر $14.99 (المتجر الأمريكي) يضيف Deep Research وإنشاء تطبيقاتك (تجريبي) وخوادم MCP وقاعدة معرفة بلا حدود ونماذجك في تطبيقات أخرى وعلى Mac وثلاث ألعاب ثلاثية الأبعاد وأيقونات إضافية. وبحسب ملاحظات الإصدار يحتفظ المستخدمون السابقون مجاناً بـ Deep Research وقاعدة المعرفة وخادم Mac.
+- هل يستطيع Solair AI استخدام نموذج على حاسوبي؟
+- نعم بحسب المطوّر: يتصل عبر Tailscale بـ Ollama أو vLLM أو LM Studio أو خادم متوافق مع OpenAI، فتذهب رسائلك إلى ذلك الجهاز. ولم تختبر PromptQuorum هذا الاتصال.
+- يطوّره Simon Majar، وهو مطوّر مستقل. ويذكر موقع المنتج أن التطبيق يُصنع في سويسرا.
+- https://apps.apple.com/us/app/solair-ai/id6758450823
+- صفحة App Store الرسمية: الإصدار والأسعار والتقييم (4.4/5، 44 تقييماً) والأجهزة وملاحظات الإصدار وبطاقة الخصوصية.
+- موقع المطوّر: الميزات وقائمة النماذج والاتصال السحابي وبالخادم الخاص. وبعض محتواه أقدم من Solair Pro.
+- Solair AI는 개발자 [Simon Majar](https://apps.apple.com/kr/app/solair-ai/id6758450823)가 만든 무료 iOS, iPadOS, macOS 앱으로, 채팅, 음성, 시각, 문서 분석을 기기에서 직접 실행하며, 사용자 자신의 API 키를 이용해 Claude, ChatGPT, Grok 같은 클라우드 제공업체에 선택적으로 연결할 수 있습니다. 이 리뷰는 [로컬 LLM 소프트웨어 디렉터리](https://www.promptquorum.com/directory) 내 Solair AI 항목
+- **Solair AI는 개발자 Simon Majar가 만든 iPhone, iPad, Mac용 무료 앱([apps.apple.com/kr/app/solair-ai/id6758450823](https://apps.apple.com/kr/app/solair-ai/id6758450823))으로, 채팅·음성·이미지·문서 분석 모델을 기기에서 직접 실행합니다.** 선택 사항인 일회성 구매 Solair Pro(₩25,000)로 기능을 추가할 수 있습니다. 버전 3.6은 2026년 12월 11일에 출시되었습니다. 미국 App Store 평점은 4
+- 기본 설정의 Solair AI는 기기에서 실행됩니다. 채팅, 음성 받아쓰기, 이미지 분석, 문서 분석은 iPhone, iPad, Mac에 내려받은 모델을 사용하며, App Store 개인정보 표시에는 개발자가 데이터를 수집하지 않는다고 되어 있습니다. 클라우드 접속은 선택 사항이고 본인의 API 키가 필요하며, 요청은 선택한 제공업체로 전송됩니다. 'Share memory & past chats'를 켜지 않는 한 메모리와 과거 대화는 기기에 남습니다. 권한을 허용하면 클라우드 모델이 건강, 캘린더, 날씨 데이터를 읽을 수도 있습니다
+- App Store: [Solair AI](https://apps.apple.com/kr/app/solair-ai/id6758450823), 개발자 Simon Majar, 생산성 카테고리
+- 평점: 미국 App Store 44개 평가 기준 5점 만점에 4.4점(표본이 작아 폭넓은 인기를 뜻하지 않습니다)
+- 가격: 무료. Solair Pro는 ₩25,000 일회성 구매이며, 선택 팁(₩6,600~₩33,000)은 아무 기능도 열지 않습니다
+- iOS 26 / iPadOS 26 / macOS 26(Apple Silicon) 이상 필요. iPhone A14 이상, iPad A12 이상
+- 개발자 사이트 기준 60개 이상의 온디바이스 모델(Qwen 3, Llama 3.2, Mistral, Google Gemma 등). Auto 모드가 메시지마다 모델을 선택
+- 선택형 클라우드 모델(Claude, ChatGPT, Gemini, Grok 등)은 본인 API 키로 사용. Solair 계정 불필요
+- Solair AI는 60개 이상의 AI 모델을 기본적으로 기기에서 실행하는 무료 iOS/iPadOS/macOS 앱입니다. 본인 API 키로 클라우드 모델을 쓸 수 있고 일회성 Solair Pro(₩25,000)를 판매하며, 미국 App Store 평점은 44개 평가 4.4/5입니다.
+- iPhone, iPad, Mac(Apple Silicon)용 무료 앱으로 광고와 구독이 없으며, 추가 기능은 일회성 Solair Pro 구매로 제공
+- 개발자 Simon Majar. 생산성 카테고리. 미국 평가 44개 4.4/5. 버전 3.6은 2026년 12월 11일 출시
+- Qwen 3, Llama 3.2, Mistral, Google Gemma 등 60개 이상의 모델. 한 번 내려받으면 오프라인으로 실행
+- 선택형 클라우드 모델은 본인 API 키를 사용. 과거 대화는 별도 공유 설정을 켜야만 전달
+- iOS 26, iPadOS 26 또는 macOS 26(Apple Silicon) 이상 필요
+- Solair AI는 iPhone, iPad, Apple Silicon Mac용 무료 앱으로, 기기에 내려받은 모델로 AI 채팅, 음성 대화, 이미지 분석, 문서 분석을 수행하며 원하면 클라우드 AI 제공업체나 본인 서버에 연결할 수 있습니다. 최신 업데이트인 버전 3.6은 2026년 12월 11일에 출시되었습니다.
+- 이미지 생성: App Store 설명에 따르면 지원하는 클라우드 제공업체를 연결하면 채팅에서 사용 가능
+- 본인 서버: 개발자에 따르면 Tailscale로 Ollama, vLLM, LM Studio 또는 OpenAI 호환 API에 연결
+- 그 밖에: Apple Watch 앱, 예약 작업, 페르소나, 선호를 학습하는 메모리
+- 앱 언어 10개: 한국어, 영어, 프랑스어, 독일어, 이탈리아어, 일본어, 포르투갈어, 스페인어, 중국어(간체·번체)
+- 완전하고 최신인 기능 목록은 공식 [Solair AI App Store 페이지](https://apps.apple.com/kr/app/solair-ai/id6758450823)와 개발자 자체 제품 사이트를 참조하세요 — 모바일 앱 기능은 데스크톱 소프트웨어보다 업데이트마다 더 자주 바뀝니다.
+- **Solair AI는 광고와 구독 없이 무료로 내려받을 수 있습니다.** 일회성 구매 Solair Pro는 Deep Research, 나만의 앱 만들기(베타), MCP 서버, 무제한 지식 베이스, 다른 앱과 Mac에서의 모델 사용, 3D 게임 3종, 추가 아이콘을 제공합니다. 세 가지 선택 팁은 아무것도 열지 않습니다.
+- 온디바이스 채팅·음성·이미지·문서 분석, 본인 키로 클라우드 모델
+- Deep Research, 나만의 앱, MCP 서버, 지식 베이스, Mac 공유
+- 가격은 한국 [App Store](https://apps.apple.com/kr/app/solair-ai/id6758450823) 기준입니다. 출시 노트에 따르면 기존 사용자는 Deep Research, 지식 베이스, Mac 서버를 계속 무료로 사용합니다. 개발자 웹사이트에는 아직 인앱 구매가 없다고 되어 있지만 App Store 정보가 더 최신입니다. 클라우드 API 사용료는 각 제공업체가 별도로 청구합니다.
+- [apps.apple.com/kr/app/solair-ai/id6758450823](https://apps.apple.com/kr/app/solair-ai/id6758450823)
+- Claude, ChatGPT, Gemini, Grok 등의 제공업체를 연결하려면 본인의 API 키가 필요합니다. Solair AI는 접근권을 재판매하거나 결제를 중개하지 않습니다. 개발자에 따르면 기본값이 꺼짐인 'Share memory & past chats'를 켜지 않는 한 클라우드 제공업체는 메모리와 과거 대화를 받지 않습니다. 첨부 파일을 포함해 보낸 내용에는 해당 제공업체의 데이터 처리 약관이 적용됩니다. App Store 설명에는 권한을 허용하면 클라우드 모델이 건강, 캘린더, 날씨 데이터를 읽을 수 있다고도 되어 있으므
+- 이 절은 개발자가 App Store 개인정보 표시, 앱 설명, 제품 사이트에 공개한 내용을 반영합니다. 독립적인 보안 감사가 아니므로 민감한 데이터를 다루기 전에 앱의 개인정보 설정을 확인하세요.
+- **Solair AI에는 최신 Apple 하드웨어와, 지원하는 모든 기기 유형에서 버전 26 이상의 Apple 운영체제가 필요합니다.**
+- Apple Silicon M1 이상(Intel 미지원)
+- [App Store](https://apps.apple.com/kr/app/solair-ai/id6758450823)에 표시된 앱 크기는 193.8 MB이며, 온디바이스 모델마다 약 500 MB~5 GB가 추가로 필요합니다. 'Designed for iPad. Not verified for macOS.'라는 문구도 있으므로 Mac에서는 먼저 사용해 보세요.
+- Apple Health 데이터를 온디바이스 모델로 분석하고 싶은 경우(클라우드 모델은 허용한 경우에만 읽음)
+- 많은 평가로 뒷받침되는 실적이 필요한 경우 — 44개 평가는 여전히 작은 표본입니다
+- 여러 클라우드 백엔드를 Android에서도 쓰려는 사용자
+- iOS, Android, Mac, Windows, Linux
+- 이 그룹에서 Solair AI는 Liquid Apollo와 가장 가깝습니다. 둘 다 본인 API 키로 클라우드 모델을 선택적으로 연결하는 로컬 우선 앱입니다. Private LLM은 클라우드 폴백이 전혀 없어 넷 중 가장 엄격합니다. Liquid Apollo와 Off Grid AI는 Android에서도 실행되지만 Solair AI는 지원하지 않습니다.
+- 오해 1: 44개 평가의 4.4/5점을 강한 인기 신호로 여기는 것
+- 평균 4.4점은 긍정적이지만 44개 평가는 작은 표본입니다. 폭넓은 사용의 증거가 아니라 초기 참고치로 보세요. 독립적인 설치 수치는 확인되지 않았습니다.
+- 오해 2: 모든 기능과 클라우드 모델이 무료라고 생각하는 것
+- 기본 앱은 무료지만 신규 사용자에게 Deep Research, 나만의 앱, MCP 서버는 유료 Solair Pro 기능입니다. 클라우드 모델에는 본인 API 키가 필요하며 각 제공업체가 자체 요금으로 청구합니다.
+- Solair AI는 iOS 26, iPadOS 26 또는 macOS 26(Apple Silicon 전용)이 필요하며, 최소 A14 iPhone 또는 A12 iPad여야 합니다. 더 오래된 기기와 Intel Mac에는 설치할 수 없으니 App Store에서 기종과 OS 버전을 확인하세요.
+- 네. 광고와 구독이 없는 무료 앱입니다. 일회성 Solair Pro(한국 App Store ₩25,000)는 Deep Research, MCP 서버 등의 기능을 추가합니다. 선택 팁(₩6,600~₩33,000)은 아무것도 열지 않습니다.
+- iOS 26과 A14 칩 이상의 iPhone, iPadOS 26과 A12 칩 이상의 iPad, macOS 26과 M1 칩 이상의 Mac, Apple Watch(watchOS 26), Apple Vision(visionOS 26)을 지원합니다. Intel Mac과 이전 OS는 지원하지 않습니다.
+- 미국 App Store에서 44개 평가 기준 5점 만점에 4.4점입니다. 표본이 작아 폭넓은 인기 지표로 보기 어렵습니다.
+- 개발자 사이트에는 Qwen 3, Llama 3.2, Mistral, Google Gemma를 포함한 60개 이상의 온디바이스 모델이 있습니다. Apple의 MLX 프레임워크로 실행되며 Auto 모드가 메시지마다 모델을 고릅니다.
+- Solair AI는 Android나 Windows에서 쓸 수 있나요?
+- 아니요. iPhone, iPad, Mac, Apple Watch, Apple Vision용 Apple 전용 앱입니다. Android가 필요하면 본 사이트에서 리뷰한 Liquid Apollo와 Off Grid AI를 살펴보세요.
+- ₩25,000(한국 App Store) 일회성 구매로 Deep Research, 나만의 앱 만들기(베타), MCP 서버, 무제한 지식 베이스, 다른 앱과 Mac에서의 모델 사용, 3D 게임 3종, 추가 아이콘을 사용할 수 있습니다. 출시 노트에 따르면 기존 사용자는 Deep Research, 지식 베이스, Mac 서버를 계속 무료로 씁니다.
+- Solair AI에서 내 컴퓨터의 모델을 사용할 수 있나요?
+- 개발자에 따르면 가능합니다. Tailscale로 Ollama, vLLM, LM Studio 또는 OpenAI 호환 서버에 연결하며, 메시지는 그 컴퓨터로 전송됩니다. PromptQuorum은 이 연결을 테스트하지 않았습니다.
+- 독립 개발자 Simon Majar가 만듭니다. 제품 웹사이트에는 스위스에서 만든 앱이라고 되어 있습니다.
+- https://apps.apple.com/kr/app/solair-ai/id6758450823
+- 공식 App Store 페이지: 버전, 가격, 평점(4.4/5, 44개 평가), 지원 기기, 출시 노트, 개인정보 표시.
+- 개발자 제품 사이트: 기능, 모델 목록, 클라우드 및 본인 서버 연결. 일부는 Solair Pro 이전 내용입니다.

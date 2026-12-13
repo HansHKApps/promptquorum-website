@@ -1,0 +1,371 @@
+
+## 2026-12-13 (vs origin/main)
+- Over ${starsFor('en')('privategpt', 'bare')} GitHub stars and 7,600 forks as of this review
+- Over ${starsFor('en')('privategpt', 'bare')} GitHub stars and 7,600 forks as of this review, with a recent release (v1.0.1, June 18, 2026)
+- Latest release v1.0.1 (June 18, 2026); repository activity as recent as December 8, 2026
+- The documentation names Qdrant as the default vector store, running on local disk without a separate server. The repository includes document readers such as Docling, MarkItDown, PPTX2Md and PDF Inspector. No embedding model is preset: PrivateGPT discovers models from your embedding server, and its 
+- Maintained under the zylon-ai GitHub organization. The older imartinez/privateGPT address now resolves to the same repository.
+- **PrivateGPT is free and open source. Its documentation lists three routes: Homebrew on macOS, a `uv` package install on macOS, Linux and Windows, and a Docker image.** The commands below are taken from the official documentation; PromptQuorum has not tested them.
+- Before you start: a running OpenAI-compatible model server, for example Ollama, LM Studio, llama.cpp or vLLM. The package install needs Python 3.11; other Python versions are not supported
+- Set `OPENAI_API_BASE` to your own server. If you leave it unset, the documented default is `https://api.openai.com/v1`, OpenAI\'s cloud service
+- Start with `private-gpt serve`, then open `http://localhost:8080/ui`
+- The quickstart example model, `qwen3.5:35b`, is about 24 GB; the docs say any model from the Ollama library works, so smaller hardware can use a smaller one
+- With Ollama, set the context window in a model profile: the docs say Ollama has no tokenizer endpoint, so PrivateGPT only estimates the token count
+- Docker image: `zylonai/private-gpt:latest`, published on port 8080
+- This is a developer-facing API layer, not a one-click chat app. The documentation also covers connecting clients such as Claude Code and OpenCode.
+- Not a hardened user interface: the docs say Workbench has no access control and stores chats in the browser, so keep it on your own machine
+- The repository now lives under the zylon-ai GitHub organization. The older imartinez/privateGPT address resolves to it, but links to old folders or instructions may no longer match the current code.
+- Mistake 5: Following a 0.6-era installation tutorial
+- Guides built around `poetry install` describe the old application. The current documentation uses Homebrew, `uv` or Docker, and the 1.0 announcement gives no migration steps. Back up your data and settings, then install fresh.
+- Mistake 6: Assuming everything stays local by default
+- Where your prompts go depends on the server you point PrivateGPT to. Set `OPENAI_API_BASE` to a local server, and remember that web search and web fetch tools send requests to the internet.
+- **PrivateGPT\'s documentation positions it as "API-first" versus "app-first" tools such as Onyx and Open WebUI. It also says it does not replace Ollama, LM Studio, vLLM or llama.cpp: those run the model, and PrivateGPT adds the application layer on top.** For a ready-to-use document-chat app, Anythi
+- A self-hosted, app-first chat and enterprise search tool
+- [Onyx](/power-local-llm/onyx-review)
+- [Open WebUI](/local-llms/open-webui-review)
+- [AnythingLLM](/power-local-llm/anythingllm-review)
+- Yes. The latest release is v1.0.1 from June 18, 2026, and the GitHub repository shows activity as recent as December 8, 2026. There was no public release between August 2024 and June 2026.
+- How do I install PrivateGPT with Ollama?
+- Install Ollama and pull a language model and an embedding model. Install PrivateGPT with Homebrew, `uv` or Docker, set `OPENAI_API_BASE` to `http://localhost:11434/v1`, run `private-gpt serve` and open `http://localhost:8080/ui`. Inside Docker on macOS or Windows, use `host.docker.internal` instead 
+- Which documents and vector database does PrivateGPT use?
+- It ingests files such as PDF documents through its API or the Workbench, and stores the vectors in Qdrant on local disk by default. The docs advise a remote Qdrant server for persistent or multi-instance deployments.
+- Does PrivateGPT keep my data on my own machine?
+- It can, if the model server and embedding server you configure run locally. The documented default for `OPENAI_API_BASE` is OpenAI\'s cloud API, so set it yourself. Web search and similar tools reach the internet. PromptQuorum has not tested the network behavior.
+- Is PrivateGPT (PGPT) the same as privategpt.io?
+- No connection is stated. This review covers zylon-ai/private-gpt, maintained by Zylon. The privategpt.io site presents a separate company knowledge assistant and calls it a spin-off project by The Agile Monkeys.
+- Can I upgrade from PrivateGPT 0.6.x to 1.0?
+- The 1.0 announcement gives no migration steps, and 1.0 is a different kind of product: an API layer with a test UI. Treat it as a new installation, keep a copy of your old data and settings, and ingest your documents again.
+- The current, actively maintained source code repository, Apache 2.0 licensed, with over ${starsFor('en')('privategpt', 'bare')} stars.
+- https://docs.privategpt.dev/getting-started/quickstart
+- Official install commands, model server examples and the port PrivateGPT uses.
+- https://docs.privategpt.dev/installation/docker
+- The published image and run commands for macOS, Windows and Linux.
+- The separate service with a similar name, by its own description.
+- Über ${starsFor('de')('privategpt', 'bare')} GitHub-Stars und 7.600 Forks zum Zeitpunkt dieser Review
+- Über ${starsFor('de')('privategpt', 'bare')} GitHub-Stars und 7.600 Forks zum Zeitpunkt dieser Review, mit einem aktuellen Release (v1.0.1, 18. Juni 2026)
+- Neuestes Release v1.0.1 (18. Juni 2026); Aktivität im Repository bis 8. Dezember 2026
+- Die Dokumentation nennt Qdrant als Standard-Vektordatenbank, lokal auf der Festplatte und ohne separaten Server. Das Repository enthält Dokument-Reader wie Docling, MarkItDown, PPTX2Md und PDF Inspector. Ein Embedding-Modell ist nicht voreingestellt: PrivateGPT erkennt die Modelle Ihres Embedding-Se
+- Gepflegt unter der GitHub-Organisation zylon-ai. Die alte Adresse imartinez/privateGPT führt inzwischen zum selben Repository.
+- **PrivateGPT ist kostenlos und quelloffen. Die Dokumentation nennt drei Wege: Homebrew unter macOS, eine `uv`-Paketinstallation unter macOS, Linux und Windows sowie ein Docker-Image.** Die Angaben unten stammen aus der offiziellen Dokumentation; PromptQuorum hat sie nicht getestet.
+- Voraussetzung: ein laufender OpenAI-kompatibler Modellserver, etwa Ollama, LM Studio, llama.cpp oder vLLM. Die Paketinstallation braucht Python 3.11; andere Python-Versionen werden nicht unterstützt
+- Setzen Sie `OPENAI_API_BASE` auf Ihren eigenen Server. Ohne Angabe gilt laut Dokumentation `https://api.openai.com/v1`, also der Cloud-Dienst von OpenAI
+- Starten Sie mit `private-gpt serve` und öffnen Sie `http://localhost:8080/ui`
+- Das Beispielmodell im Quickstart, `qwen3.5:35b`, ist rund 24 GB groß; laut Dokumentation funktioniert jedes Modell aus der Ollama-Bibliothek, schwächere Hardware kann also ein kleineres nutzen
+- Mit Ollama sollten Sie das Kontextfenster in einem Modellprofil festlegen: Ollama hat laut Dokumentation keinen Tokenizer-Endpunkt, PrivateGPT schätzt die Tokenzahl deshalb nur
+- Docker-Image: `zylonai/private-gpt:latest`, veröffentlicht auf Port 8080
+- Es handelt sich um eine API-Schicht für Entwickler, nicht um eine Ein-Klick-Chat-App. Die Dokumentation beschreibt auch den Anschluss von Clients wie Claude Code und OpenCode.
+- Keine abgesicherte Benutzeroberfläche: Laut Dokumentation hat die Workbench keine Zugriffskontrolle und speichert Chats im Browser – lassen Sie sie auf dem eigenen Rechner
+- Das Repository liegt heute unter der GitHub-Organisation zylon-ai. Die alte Adresse imartinez/privateGPT führt dorthin, doch Links auf alte Ordner oder Anleitungen passen womöglich nicht mehr zum aktuellen Code.
+- Fehler 5: Einer Installationsanleitung aus der 0.6-Zeit folgen
+- Anleitungen rund um `poetry install` beschreiben die alte Anwendung. Die aktuelle Dokumentation nutzt Homebrew, `uv` oder Docker, und die 1.0-Ankündigung nennt keine Migrationsschritte. Sichern Sie Daten und Einstellungen und installieren Sie neu.
+- Fehler 6: Annehmen, standardmäßig bleibe alles lokal
+- Wohin Ihre Prompts gehen, hängt vom Server ab, auf den PrivateGPT zeigt. Setzen Sie `OPENAI_API_BASE` auf einen lokalen Server und beachten Sie, dass Websuche und Web-Abruf Anfragen ins Internet senden.
+- **PrivateGPTs Dokumentation positioniert es als „API-first“ gegenüber „app-first“-Tools wie Onyx und Open WebUI. Sie sagt auch, dass es Ollama, LM Studio, vLLM oder llama.cpp nicht ersetzt: Diese führen das Modell aus, PrivateGPT setzt die Anwendungsschicht darauf.** Wer eine fertige Dokumenten-Chat
+- Selbst gehostetes, app-first Chat- und Unternehmenssuch-Tool
+- [Onyx](/de/power-local-llm/onyx-review)
+- [Open WebUI](/de/local-llms/open-webui-review)
+- [AnythingLLM](/de/power-local-llm/anythingllm-review)
+- Ja. Das neueste Release ist v1.0.1 vom 18. Juni 2026, und das GitHub-Repository zeigt Aktivität bis zum 8. Dezember 2026. Zwischen August 2024 und Juni 2026 gab es kein öffentliches Release.
+- Wie installiere ich PrivateGPT mit Ollama?
+- Installieren Sie Ollama und laden Sie ein Sprachmodell und ein Embedding-Modell. Installieren Sie PrivateGPT mit Homebrew, `uv` oder Docker, setzen Sie `OPENAI_API_BASE` auf `http://localhost:11434/v1`, starten Sie `private-gpt serve` und öffnen Sie `http://localhost:8080/ui`. In Docker unter macOS 
+- Welche Dokumente und Vektordatenbank nutzt PrivateGPT?
+- Es liest Dateien wie PDF-Dokumente über seine API oder die Workbench ein und speichert die Vektoren standardmäßig in Qdrant auf der lokalen Festplatte. Für dauerhafte oder mehrere Instanzen rät die Dokumentation zu einem separaten Qdrant-Server.
+- Bleiben meine Daten bei PrivateGPT auf dem eigenen Rechner?
+- Das ist möglich, wenn der konfigurierte Modell- und Embedding-Server lokal laufen. Der dokumentierte Standardwert von `OPENAI_API_BASE` ist die Cloud-API von OpenAI, setzen Sie ihn also selbst. Websuche und ähnliche Werkzeuge greifen auf das Internet zu. PromptQuorum hat das Netzwerkverhalten nicht 
+- Ist PrivateGPT (PGPT) dasselbe wie privategpt.io?
+- Eine Verbindung wird nicht genannt. Diese Review behandelt zylon-ai/private-gpt, gepflegt von Zylon. Die Seite privategpt.io stellt einen eigenen Wissensassistenten für Unternehmen vor und bezeichnet ihn als Spin-off-Projekt von The Agile Monkeys.
+- Kann ich von PrivateGPT 0.6.x auf 1.0 aktualisieren?
+- Die 1.0-Ankündigung nennt keine Migrationsschritte, und 1.0 ist eine andere Art Produkt: eine API-Schicht mit Test-Oberfläche. Behandeln Sie es als Neuinstallation, bewahren Sie alte Daten und Einstellungen auf und lesen Sie Ihre Dokumente neu ein.
+- Das aktuelle, aktiv gepflegte Quellcode-Repository, Apache-2.0-lizenziert, mit über ${starsFor('de')('privategpt', 'bare')} Stars.
+- https://docs.privategpt.dev/getting-started/quickstart
+- Offizielle Installationsbefehle, Beispiele für Modellserver und der verwendete Port.
+- https://docs.privategpt.dev/installation/docker
+- PrivateGPT-Docker-Anleitung
+- Das veröffentlichte Image und Startbefehle für macOS, Windows und Linux.
+- Der eigenständige Dienst mit ähnlichem Namen, nach eigener Beschreibung.
+- Plus de ${starsFor('fr')('privategpt', 'bare')} étoiles GitHub et 7 600 forks au moment de cette review
+- Plus de ${starsFor('fr')('privategpt', 'bare')} étoiles GitHub et 7 600 forks au moment de cette review, avec une version récente (v1.0.1, 18 juin 2026)
+- Dernière version v1.0.1 (18 juin 2026) ; activité sur le dépôt jusqu\'au 8 décembre 2026
+- La documentation indique Qdrant comme base vectorielle par défaut, sur le disque local et sans serveur séparé. Le dépôt comprend des lecteurs de documents tels que Docling, MarkItDown, PPTX2Md et PDF Inspector. Aucun modèle d\'embedding n\'est préréglé : PrivateGPT détecte les modèles de votre serve
+- Maintenu sous l\'organisation GitHub zylon-ai. L\'ancienne adresse imartinez/privateGPT mène désormais au même dépôt.
+- **PrivateGPT est gratuit et open source. Sa documentation propose trois voies : Homebrew sur macOS, une installation du paquet avec `uv` sur macOS, Linux et Windows, et une image Docker.** Les indications ci-dessous viennent de la documentation officielle ; PromptQuorum ne les a pas testées.
+- Prérequis : un serveur de modèles compatible OpenAI déjà lancé, par exemple Ollama, LM Studio, llama.cpp ou vLLM. L\'installation du paquet exige Python 3.11 ; les autres versions de Python ne sont pas prises en charge
+- Définissez `OPENAI_API_BASE` sur votre propre serveur. Sans réglage, la valeur par défaut documentée est `https://api.openai.com/v1`, le service cloud d\'OpenAI
+- Lancez `private-gpt serve`, puis ouvrez `http://localhost:8080/ui`
+- Le modèle d\'exemple du guide, `qwen3.5:35b`, pèse environ 24 Go ; selon la documentation, tout modèle de la bibliothèque Ollama convient, une machine modeste peut donc en prendre un plus petit
+- Avec Ollama, fixez la fenêtre de contexte dans un profil de modèle : selon la documentation, Ollama n\'a pas de point d\'accès de tokenisation, PrivateGPT ne fait donc qu\'estimer le nombre de tokens
+- Image Docker : `zylonai/private-gpt:latest`, exposée sur le port 8080
+- Il s\'agit d\'une couche API destinée aux développeurs, pas d\'une appli de chat en un clic. La documentation explique aussi comment connecter des clients comme Claude Code et OpenCode.
+- Pas une interface renforcée : selon la documentation, le Workbench n\'a aucun contrôle d\'accès et conserve les conversations dans le navigateur, gardez-le sur votre propre machine
+- Le dépôt se trouve aujourd\'hui sous l\'organisation GitHub zylon-ai. L\'ancienne adresse imartinez/privateGPT y mène, mais les liens vers d\'anciens dossiers ou tutoriels peuvent ne plus correspondre au code actuel.
+- Erreur 5 : suivre un tutoriel d\'installation de l\'époque 0.6
+- Les guides fondés sur `poetry install` décrivent l\'ancienne application. La documentation actuelle utilise Homebrew, `uv` ou Docker, et l\'annonce de la version 1.0 ne donne aucune étape de migration. Sauvegardez vos données et réglages, puis réinstallez.
+- Erreur 6 : croire que tout reste local par défaut
+- La destination de vos prompts dépend du serveur vers lequel pointe PrivateGPT. Réglez `OPENAI_API_BASE` sur un serveur local et notez que les outils de recherche et de récupération web envoient des requêtes sur Internet.
+- **La documentation de PrivateGPT le positionne comme « API-first » face aux outils « app-first » tels qu\'Onyx et Open WebUI. Elle précise aussi qu\'il ne remplace ni Ollama, ni LM Studio, ni vLLM, ni llama.cpp : ceux-ci exécutent le modèle, PrivateGPT ajoute la couche applicative.** Pour une appli 
+- Outil auto-hébergé de chat et de recherche d\'entreprise, orienté application
+- [Onyx](/fr/power-local-llm/onyx-review)
+- [Open WebUI](/fr/local-llms/open-webui-review)
+- [AnythingLLM](/fr/power-local-llm/anythingllm-review)
+- Oui. La dernière version est la v1.0.1 du 18 juin 2026, et le dépôt GitHub montre une activité jusqu\'au 8 décembre 2026. Aucune version publique n\'est sortie entre août 2024 et juin 2026.
+- Comment installer PrivateGPT avec Ollama ?
+- Installez Ollama et téléchargez un modèle de langage et un modèle d\'embedding. Installez PrivateGPT avec Homebrew, `uv` ou Docker, réglez `OPENAI_API_BASE` sur `http://localhost:11434/v1`, lancez `private-gpt serve` et ouvrez `http://localhost:8080/ui`. Dans Docker sur macOS ou Windows, utilisez `h
+- Quels documents et quelle base vectorielle PrivateGPT utilise-t-il ?
+- Il ingère des fichiers tels que des PDF via son API ou le Workbench, et stocke les vecteurs par défaut dans Qdrant sur le disque local. La documentation conseille un serveur Qdrant distant pour un usage persistant ou à plusieurs instances.
+- PrivateGPT garde-t-il mes données sur ma machine ?
+- C\'est possible si le serveur de modèles et le serveur d\'embedding configurés tournent en local. La valeur par défaut documentée de `OPENAI_API_BASE` est l\'API cloud d\'OpenAI, réglez-la vous-même. La recherche web et les outils similaires accèdent à Internet. PromptQuorum n\'a pas testé le compor
+- PrivateGPT (PGPT) est-il la même chose que privategpt.io ?
+- Aucun lien n\'est indiqué. Cette review porte sur zylon-ai/private-gpt, maintenu par Zylon. Le site privategpt.io présente un autre assistant de connaissances pour entreprises et le décrit comme un projet spin-off de The Agile Monkeys.
+- Puis-je passer de PrivateGPT 0.6.x à 1.0 ?
+- L\'annonce de la 1.0 ne donne aucune étape de migration, et la 1.0 est un autre type de produit : une couche API avec une interface de test. Traitez-la comme une nouvelle installation, conservez vos anciennes données et réglages et réingérez vos documents.
+- Le dépôt de code source actuel, activement maintenu, sous licence Apache 2.0, avec plus de ${starsFor('fr')('privategpt', 'bare')} étoiles.
+- https://docs.privategpt.dev/getting-started/quickstart
+- Guide de démarrage PrivateGPT
+- Commandes d\'installation officielles, exemples de serveurs de modèles et port utilisé.
+- https://docs.privategpt.dev/installation/docker
+- Guide Docker de PrivateGPT
+- L\'image publiée et les commandes de lancement pour macOS, Windows et Linux.
+- Le service distinct au nom proche, selon sa propre description.
+- このレビュー時点でGitHubスター数${starsFor('ja')('privategpt', 'bare')}以上、フォーク数7,600以上
+- このレビュー時点でGitHubスター数${starsFor('ja')('privategpt', 'bare')}以上、フォーク数7,600以上、直近のリリース（v1.0.1、2026年6月18日）
+- 最新リリースはv1.0.1（2026年6月18日）、リポジトリの活動は2026年12月8日まで
+- 公式ドキュメントによると、デフォルトのベクトルストアはQdrantで、別サーバーなしでローカルディスクに保存します。リポジトリにはDocling、MarkItDown、PPTX2Md、PDF Inspectorなどの文書リーダーが含まれます。埋め込みモデルは固定されておらず、PrivateGPTが埋め込みサーバー上のモデルを自動検出します。クイックスタートの例では`mxbai-embed-large`を使います。
+- GitHubのzylon-ai組織で管理されています。旧アドレスのimartinez/privateGPTは現在同じリポジトリにつながります。
+- **PrivateGPTは無料のオープンソースです。公式ドキュメントには、macOSのHomebrew、macOS・Linux・Windowsの`uv`によるパッケージ導入、Dockerイメージの3つの方法があります。** 以下は公式ドキュメントの情報で、PromptQuorumでは動作を検証していません。
+- 事前に必要なもの：Ollama、LM Studio、llama.cpp、vLLMなど、起動済みのOpenAI互換モデルサーバー。パッケージ導入にはPython 3.11が必要で、他のバージョンは非対応です
+- `OPENAI_API_BASE`は自分のサーバーに設定してください。未設定の場合、ドキュメント上の既定値はOpenAIのクラウドである`https://api.openai.com/v1`です
+- `private-gpt serve`で起動し、`http://localhost:8080/ui`を開きます
+- クイックスタートの例のモデル`qwen3.5:35b`は約24 GBです。ドキュメントによるとOllamaライブラリのどのモデルでも使えるため、性能の低いPCでは小さいモデルを選べます
+- Ollamaを使う場合はモデルプロファイルでコンテキストウィンドウを指定してください。ドキュメントによるとOllamaにはトークナイザーのエンドポイントがなく、トークン数は推定になります
+- Dockerイメージ：`zylonai/private-gpt:latest`（ポート8080で公開）
+- これは開発者向けのAPIレイヤーで、ワンクリックのチャットアプリではありません。Claude CodeやOpenCodeなどのクライアントとの接続方法もドキュメントに掲載されています。
+- 堅牢なUIではない：ドキュメントによるとWorkbenchにはアクセス制御がなく、チャットはブラウザに保存されるため、自分のPC内にとどめてください
+- リポジトリは現在、GitHubのzylon-ai組織にあります。旧アドレスのimartinez/privateGPTからも到達できますが、古いフォルダーや手順へのリンクは現在のコードと合わない場合があります。
+- `poetry install`を使う解説は旧アプリのものです。現在のドキュメントはHomebrew、`uv`、Dockerを使い、1.0の発表には移行手順がありません。データと設定をバックアップし、新規に導入してください。
+- 誤り6：初期状態ですべてローカルに留まると思い込む
+- プロンプトの送信先は、PrivateGPTが参照するサーバーで決まります。`OPENAI_API_BASE`はローカルサーバーに設定してください。Web検索やWeb取得のツールはインターネットに通信します。
+- **PrivateGPTのドキュメントは、OnyxやOpen WebUIのような「アプリ優先」のツールに対し、自らを「API優先」と位置づけています。Ollama、LM Studio、vLLM、llama.cppの代わりではないとも説明しています。これらはモデルを実行し、PrivateGPTはその上のアプリケーション層を担います。** すぐ使える文書チャットアプリを求めるなら、AnythingLLM、Onyx、Open WebUIのほうが当初のPrivateGPTに近い存在です。
+- セルフホスト型でアプリ優先のチャット・社内検索ツール
+- [Onyx](/ja/power-local-llm/onyx-review)
+- [Open WebUI](/ja/local-llms/open-webui-review)
+- [AnythingLLM](/ja/power-local-llm/anythingllm-review)
+- はい。最新リリースは2026年6月18日のv1.0.1で、GitHubリポジトリには2026年12月8日まで活動があります。2024年8月から2026年6月の間は公開リリースがありませんでした。
+- OllamaでPrivateGPTをインストールするには？
+- Ollamaを導入して言語モデルと埋め込みモデルを取得します。PrivateGPTをHomebrew、`uv`、Dockerのいずれかで導入し、`OPENAI_API_BASE`を`http://localhost:11434/v1`に設定して`private-gpt serve`を実行し、`http://localhost:8080/ui`を開きます。macOSやWindowsのDockerでは`localhost`の代わりに`host.docker.internal`を使います。
+- PrivateGPTはどんな文書とベクトルデータベースを使いますか？
+- PDFなどのファイルをAPIまたはWorkbenchから取り込み、ベクトルは既定でローカルディスク上のQdrantに保存します。永続運用や複数インスタンスでは、ドキュメントは外部のQdrantサーバーを勧めています。
+- PrivateGPTはデータを自分のPC内に保ちますか？
+- 設定するモデルサーバーと埋め込みサーバーがローカルで動いていれば可能です。`OPENAI_API_BASE`の既定値はOpenAIのクラウドAPIなので、自分で設定してください。Web検索などのツールはインターネットにアクセスします。PromptQuorumは通信の挙動を検証していません。
+- PrivateGPT（PGPT）はprivategpt.ioと同じですか？
+- 関係性は示されていません。このレビューの対象はZylonが管理するzylon-ai/private-gptです。privategpt.ioは別の企業向けナレッジアシスタントを紹介しており、The Agile Monkeysのスピンオフプロジェクトと説明しています。
+- PrivateGPT 0.6.xから1.0にアップグレードできますか？
+- 1.0の発表には移行手順がなく、1.0はテストUI付きのAPIレイヤーという別種の製品です。新規導入として扱い、古いデータと設定を保管したうえで文書を取り込み直してください。
+- 現在アクティブにメンテナンスされているソースコードリポジトリ。Apache 2.0ライセンス、${starsFor('ja')('privategpt', 'bare')}以上のスター。
+- https://docs.privategpt.dev/getting-started/quickstart
+- 公式のインストールコマンド、モデルサーバーの例、使用ポート。
+- https://docs.privategpt.dev/installation/docker
+- 公開イメージと、macOS・Windows・Linux向けの起動コマンド。
+- 截至本评测，GitHub星标数超过${starsFor('zh')('privategpt', 'bare')}，fork数超过7,600
+- 截至本评测，GitHub星标数超过${starsFor('zh')('privategpt', 'bare')}，fork数超过7,600，且有近期发布（v1.0.1，2026年6月18日）
+- 最新版本v1.0.1（2026年6月18日）；仓库活动持续到2026年12月8日
+- 官方文档称默认向量数据库为Qdrant，数据存放在本地磁盘，无需单独的服务器。仓库中包含Docling、MarkItDown、PPTX2Md和PDF Inspector等文档解析器。没有预设嵌入模型：PrivateGPT会从你的嵌入服务器自动发现模型，快速入门示例使用`mxbai-embed-large`。
+- 由GitHub上的zylon-ai组织维护。旧地址imartinez/privateGPT现在指向同一个仓库。
+- **PrivateGPT免费且开源。官方文档提供三种安装方式：macOS上的Homebrew、macOS/Linux/Windows上用`uv`安装软件包，以及Docker镜像。** 以下内容来自官方文档，PromptQuorum未做测试。
+- 前提条件：一个已在运行的OpenAI兼容模型服务器，例如Ollama、LM Studio、llama.cpp或vLLM。软件包安装需要Python 3.11，不支持其他版本
+- 把`OPENAI_API_BASE`设为你自己的服务器。如果不设置，文档中的默认值是`https://api.openai.com/v1`，即OpenAI的云服务
+- 运行`private-gpt serve`，然后打开`http://localhost:8080/ui`
+- 快速入门的示例模型`qwen3.5:35b`约24 GB；文档称Ollama模型库中的任何模型都可用，硬件较弱时可选更小的模型
+- 使用Ollama时，请在模型配置中指定上下文窗口：文档称Ollama没有分词器接口，PrivateGPT只能估算token数量
+- Docker镜像：`zylonai/private-gpt:latest`，发布在8080端口
+- 这是面向开发者的API层，不是一键式聊天应用。文档还介绍了如何连接Claude Code和OpenCode等客户端。
+- 不是经过安全加固的界面：文档称Workbench没有访问控制，聊天记录保存在浏览器中，应只在自己的电脑上使用
+- 仓库现在位于GitHub的zylon-ai组织下。旧地址imartinez/privateGPT可以跳转到这里，但指向旧目录或旧教程的链接可能与当前代码不符。
+- 以`poetry install`为基础的教程描述的是旧版应用。当前文档使用Homebrew、`uv`或Docker，1.0发布公告也没有给出迁移步骤。请先备份数据和设置，再全新安装。
+- 提示词发往哪里，取决于PrivateGPT指向的服务器。请把`OPENAI_API_BASE`设为本地服务器，并注意网页搜索和网页抓取工具会向互联网发送请求。
+- **PrivateGPT的文档将其定位为“API优先”，与Onyx、Open WebUI等“应用优先”工具相区别。文档还说明它并不替代Ollama、LM Studio、vLLM或llama.cpp：这些工具负责运行模型，PrivateGPT在其上提供应用层。** 如果你想要开箱即用的文档问答应用，AnythingLLM、Onyx或Open WebUI更接近最初的PrivateGPT。
+- [Onyx](/zh/power-local-llm/onyx-review)
+- [Open WebUI](/zh/local-llms/open-webui-review)
+- [AnythingLLM](/zh/power-local-llm/anythingllm-review)
+- 是的。最新版本是2026年6月18日发布的v1.0.1，GitHub仓库的活动持续到2026年12月8日。2024年8月至2026年6月之间没有公开发布版本。
+- 安装Ollama并拉取一个语言模型和一个嵌入模型。用Homebrew、`uv`或Docker安装PrivateGPT，把`OPENAI_API_BASE`设为`http://localhost:11434/v1`，运行`private-gpt serve`，然后打开`http://localhost:8080/ui`。在macOS或Windows的Docker中，请用`host.docker.internal`代替`localhost`。
+- PrivateGPT使用什么文档格式和向量数据库？
+- 它可通过API或Workbench导入PDF等文件，向量默认保存在本地磁盘上的Qdrant中。对于持久化或多实例部署，文档建议使用远程Qdrant服务器。
+- PrivateGPT会把数据留在我自己的电脑上吗？
+- 只要你配置的模型服务器和嵌入服务器在本地运行，就可以做到。`OPENAI_API_BASE`的文档默认值是OpenAI的云API，请自行设置。网页搜索等工具会访问互联网。PromptQuorum未测试其网络行为。
+- PrivateGPT（PGPT）和privategpt.io是同一个产品吗？
+- 没有任何说明表明两者有关联。本评测针对的是由Zylon维护的zylon-ai/private-gpt。privategpt.io介绍的是另一款企业知识助手，并称其为The Agile Monkeys的衍生项目。
+- 可以从PrivateGPT 0.6.x升级到1.0吗？
+- 1.0发布公告没有给出迁移步骤，而且1.0是另一类产品：带测试界面的API层。请当作全新安装处理，保留旧数据和设置，并重新导入文档。
+- 当前积极维护的源代码仓库，Apache 2.0许可，星标数超过${starsFor('zh')('privategpt', 'bare')}。
+- https://docs.privategpt.dev/getting-started/quickstart
+- https://docs.privategpt.dev/installation/docker
+- 已发布的镜像以及macOS、Windows、Linux的启动命令。
+- Más de ${starsFor('es')('privategpt', 'bare')} estrellas en GitHub y 7.600 forks al momento de esta reseña
+- Más de ${starsFor('es')('privategpt', 'bare')} estrellas en GitHub y 7.600 forks al momento de esta reseña, con un lanzamiento reciente (v1.0.1, 18 de junio de 2026)
+- Última versión v1.0.1 (18 de junio de 2026); actividad en el repositorio hasta el 8 de diciembre de 2026
+- La documentación indica Qdrant como base vectorial predeterminada, en disco local y sin servidor aparte. El repositorio incluye lectores de documentos como Docling, MarkItDown, PPTX2Md y PDF Inspector. No hay un modelo de embeddings preconfigurado: PrivateGPT detecta los modelos de tu servidor de em
+- Mantenido en la organización zylon-ai de GitHub. La antigua dirección imartinez/privateGPT lleva ahora al mismo repositorio.
+- **PrivateGPT es gratuito y de código abierto. Su documentación ofrece tres vías: Homebrew en macOS, instalación del paquete con `uv` en macOS, Linux y Windows, y una imagen Docker.** Lo que sigue procede de la documentación oficial; PromptQuorum no lo ha probado.
+- Antes de empezar: un servidor de modelos compatible con OpenAI en marcha, por ejemplo Ollama, LM Studio, llama.cpp o vLLM. La instalación del paquete requiere Python 3.11; no se admiten otras versiones
+- Apunta `OPENAI_API_BASE` a tu propio servidor. Si no la defines, el valor predeterminado documentado es `https://api.openai.com/v1`, el servicio en la nube de OpenAI
+- Ejecuta `private-gpt serve` y abre `http://localhost:8080/ui`
+- El modelo de ejemplo del inicio rápido, `qwen3.5:35b`, ocupa unos 24 GB; según la documentación sirve cualquier modelo de la biblioteca de Ollama, así que un equipo modesto puede usar uno más pequeño
+- Con Ollama, fija la ventana de contexto en un perfil de modelo: según la documentación, Ollama no tiene endpoint de tokenizador y PrivateGPT solo estima el número de tokens
+- Imagen Docker: `zylonai/private-gpt:latest`, publicada en el puerto 8080
+- Es una capa de API para desarrolladores, no una aplicación de chat de un clic. La documentación también explica cómo conectar clientes como Claude Code y OpenCode.
+- No es una interfaz reforzada: según la documentación, Workbench no tiene control de acceso y guarda los chats en el navegador, así que mantenlo en tu propio equipo
+- El repositorio está hoy en la organización zylon-ai de GitHub. La antigua dirección imartinez/privateGPT lleva allí, pero los enlaces a carpetas o tutoriales antiguos pueden no coincidir con el código actual.
+- Error 5: seguir un tutorial de instalación de la época 0.6
+- Las guías basadas en `poetry install` describen la aplicación antigua. La documentación actual usa Homebrew, `uv` o Docker, y el anuncio de la 1.0 no da pasos de migración. Haz copia de tus datos y ajustes e instala de cero.
+- Error 6: suponer que todo se queda en local por defecto
+- El destino de tus prompts depende del servidor al que apunte PrivateGPT. Configura `OPENAI_API_BASE` con un servidor local y recuerda que las herramientas de búsqueda y descarga web envían peticiones a Internet.
+- **La documentación de PrivateGPT lo sitúa como «API primero» frente a herramientas «aplicación primero» como Onyx y Open WebUI. También dice que no sustituye a Ollama, LM Studio, vLLM ni llama.cpp: estos ejecutan el modelo y PrivateGPT añade la capa de aplicación.** Si buscas un chat de documentos l
+- Herramienta autoalojada de chat y búsqueda empresarial, centrada en la aplicación
+- [Onyx](/es/power-local-llm/onyx-review)
+- [Open WebUI](/es/local-llms/open-webui-review)
+- [AnythingLLM](/es/power-local-llm/anythingllm-review)
+- Sí. La última versión es la v1.0.1, del 18 de junio de 2026, y el repositorio de GitHub muestra actividad hasta el 8 de diciembre de 2026. No hubo versiones públicas entre agosto de 2024 y junio de 2026.
+- ¿Cómo instalo PrivateGPT con Ollama?
+- Instala Ollama y descarga un modelo de lenguaje y uno de embeddings. Instala PrivateGPT con Homebrew, `uv` o Docker, pon `OPENAI_API_BASE` en `http://localhost:11434/v1`, ejecuta `private-gpt serve` y abre `http://localhost:8080/ui`. Dentro de Docker en macOS o Windows, usa `host.docker.internal` en
+- ¿Qué documentos y qué base vectorial usa PrivateGPT?
+- Ingiere archivos como PDF a través de su API o de Workbench y guarda los vectores por defecto en Qdrant en el disco local. Para despliegues persistentes o con varias instancias, la documentación recomienda un servidor Qdrant remoto.
+- ¿PrivateGPT mantiene mis datos en mi equipo?
+- Puede hacerlo si el servidor de modelos y el de embeddings que configures son locales. El valor predeterminado documentado de `OPENAI_API_BASE` es la API en la nube de OpenAI, así que defínelo tú. La búsqueda web y herramientas similares acceden a Internet. PromptQuorum no ha probado el comportamien
+- ¿PrivateGPT (PGPT) es lo mismo que privategpt.io?
+- No se indica ninguna relación. Esta reseña trata de zylon-ai/private-gpt, mantenido por Zylon. El sitio privategpt.io presenta otro asistente de conocimiento para empresas y lo describe como un proyecto spin-off de The Agile Monkeys.
+- ¿Puedo actualizar de PrivateGPT 0.6.x a 1.0?
+- El anuncio de la 1.0 no da pasos de migración, y la 1.0 es otro tipo de producto: una capa de API con una interfaz de pruebas. Trátalo como una instalación nueva, conserva tus datos y ajustes antiguos y vuelve a ingerir tus documentos.
+- El repositorio de código fuente actual y activamente mantenido, con licencia Apache 2.0, con más de ${starsFor('es')('privategpt', 'bare')} estrellas.
+- https://docs.privategpt.dev/getting-started/quickstart
+- Inicio rápido de PrivateGPT
+- Comandos oficiales de instalación, ejemplos de servidores de modelos y puerto usado.
+- https://docs.privategpt.dev/installation/docker
+- Guía de Docker de PrivateGPT
+- La imagen publicada y los comandos para macOS, Windows y Linux.
+- El servicio distinto de nombre parecido, según su propia descripción.
+- Mais de ${starsFor('pt')('privategpt', 'bare')} estrelas no GitHub e 7.600 forks no momento deste review
+- Mais de ${starsFor('pt')('privategpt', 'bare')} estrelas no GitHub e 7.600 forks no momento deste review, com um lançamento recente (v1.0.1, 18 de junho de 2026)
+- Versão mais recente v1.0.1 (18 de junho de 2026); atividade no repositório até 8 de dezembro de 2026
+- A documentação indica o Qdrant como banco vetorial padrão, em disco local e sem servidor separado. O repositório inclui leitores de documentos como Docling, MarkItDown, PPTX2Md e PDF Inspector. Não há modelo de embedding predefinido: o PrivateGPT detecta os modelos do seu servidor de embeddings, e o
+- Mantido na organização zylon-ai do GitHub. O antigo endereço imartinez/privateGPT agora leva ao mesmo repositório.
+- **O PrivateGPT é gratuito e de código aberto. A documentação traz três caminhos: Homebrew no macOS, instalação do pacote com `uv` no macOS, Linux e Windows, e uma imagem Docker.** As informações abaixo vêm da documentação oficial; a PromptQuorum não as testou.
+- Antes de começar: um servidor de modelos compatível com OpenAI em execução, como Ollama, LM Studio, llama.cpp ou vLLM. A instalação do pacote exige Python 3.11; outras versões não são suportadas
+- Aponte `OPENAI_API_BASE` para o seu próprio servidor. Sem isso, o padrão documentado é `https://api.openai.com/v1`, o serviço em nuvem da OpenAI
+- Execute `private-gpt serve` e abra `http://localhost:8080/ui`
+- O modelo de exemplo do guia rápido, `qwen3.5:35b`, tem cerca de 24 GB; segundo a documentação, qualquer modelo da biblioteca do Ollama serve, então uma máquina modesta pode usar um menor
+- Com o Ollama, defina a janela de contexto em um perfil de modelo: segundo a documentação, o Ollama não tem endpoint de tokenizador e o PrivateGPT apenas estima a contagem de tokens
+- Imagem Docker: `zylonai/private-gpt:latest`, publicada na porta 8080
+- É uma camada de API para desenvolvedores, não um app de chat de um clique. A documentação também explica como conectar clientes como Claude Code e OpenCode.
+- Não é uma interface reforçada: segundo a documentação, o Workbench não tem controle de acesso e guarda os chats no navegador, então mantenha-o no seu próprio computador
+- O repositório hoje fica na organização zylon-ai do GitHub. O antigo endereço imartinez/privateGPT leva até lá, mas links para pastas ou tutoriais antigos podem não corresponder ao código atual.
+- Erro 5: seguir um tutorial de instalação da época 0.6
+- Guias baseados em `poetry install` descrevem o app antigo. A documentação atual usa Homebrew, `uv` ou Docker, e o anúncio da 1.0 não traz passos de migração. Faça backup dos dados e configurações e instale do zero.
+- Erro 6: achar que tudo fica local por padrão
+- O destino dos seus prompts depende do servidor para o qual o PrivateGPT aponta. Configure `OPENAI_API_BASE` com um servidor local e lembre que as ferramentas de busca e leitura web enviam requisições à internet.
+- **A documentação do PrivateGPT o posiciona como “API primeiro” em relação a ferramentas “app primeiro”, como Onyx e Open WebUI. Ela também diz que ele não substitui Ollama, LM Studio, vLLM ou llama.cpp: eles executam o modelo, e o PrivateGPT adiciona a camada de aplicação.** Para um chat de document
+- Ferramenta auto-hospedada de chat e busca corporativa, focada no app
+- [Onyx](/pt/power-local-llm/onyx-review)
+- [Open WebUI](/pt/local-llms/open-webui-review)
+- [AnythingLLM](/pt/power-local-llm/anythingllm-review)
+- Sim. A versão mais recente é a v1.0.1, de 18 de junho de 2026, e o repositório no GitHub mostra atividade até 8 de dezembro de 2026. Não houve versões públicas entre agosto de 2024 e junho de 2026.
+- Como instalo o PrivateGPT com o Ollama?
+- Instale o Ollama e baixe um modelo de linguagem e um de embedding. Instale o PrivateGPT com Homebrew, `uv` ou Docker, defina `OPENAI_API_BASE` como `http://localhost:11434/v1`, execute `private-gpt serve` e abra `http://localhost:8080/ui`. No Docker em macOS ou Windows, use `host.docker.internal` em
+- Quais documentos e qual banco vetorial o PrivateGPT usa?
+- Ele ingere arquivos como PDFs pela API ou pelo Workbench e, por padrão, guarda os vetores no Qdrant em disco local. Para uso persistente ou com várias instâncias, a documentação recomenda um servidor Qdrant remoto.
+- O PrivateGPT mantém meus dados no meu computador?
+- Pode manter, se o servidor de modelos e o de embeddings configurados forem locais. O padrão documentado de `OPENAI_API_BASE` é a API em nuvem da OpenAI, portanto defina-o você mesmo. A busca na web e ferramentas semelhantes acessam a internet. A PromptQuorum não testou o comportamento de rede.
+- O PrivateGPT (PGPT) é o mesmo que o privategpt.io?
+- Nenhuma ligação é informada. Esta análise trata do zylon-ai/private-gpt, mantido pela Zylon. O site privategpt.io apresenta outro assistente de conhecimento para empresas e o descreve como um projeto spin-off da The Agile Monkeys.
+- Posso atualizar do PrivateGPT 0.6.x para o 1.0?
+- O anúncio da 1.0 não traz passos de migração, e a 1.0 é outro tipo de produto: uma camada de API com uma interface de testes. Trate como instalação nova, guarde os dados e configurações antigos e ingira os documentos novamente.
+- O repositório de código-fonte atual e ativamente mantido, licenciado sob Apache 2.0, com mais de ${starsFor('pt')('privategpt', 'bare')} estrelas.
+- https://docs.privategpt.dev/getting-started/quickstart
+- Guia rápido do PrivateGPT
+- Comandos oficiais de instalação, exemplos de servidores de modelos e a porta usada.
+- https://docs.privategpt.dev/installation/docker
+- Guia Docker do PrivateGPT
+- A imagem publicada e os comandos para macOS, Windows e Linux.
+- O serviço distinto de nome parecido, segundo a própria descrição.
+- أكثر من ${starsFor('ar')('privategpt', 'bare')} نجمة و7,600 fork على GitHub وقت إعداد هذه المراجعة
+- أكثر من ${starsFor('ar')('privategpt', 'bare')} نجمة و7,600 fork على GitHub وقت إعداد هذه المراجعة، مع إصدار حديث (v1.0.1، 18 يونيو 2026)
+- أحدث إصدار v1.0.1 (18 يونيو 2026)؛ ونشاط المستودع حتى 8 ديسمبر 2026
+- تذكر الوثائق الرسمية أن Qdrant هو مخزن المتجهات الافتراضي، ويعمل على القرص المحلي دون خادم منفصل. ويتضمن المستودع قارئات مستندات مثل Docling وMarkItDown وPPTX2Md وPDF Inspector. لا يوجد نموذج تضمين محدد مسبقاً: يكتشف PrivateGPT النماذج من خادم التضمين لديك، وتستخدم أمثلة البدء السريع `mxbai-embed-la
+- يُصان ضمن منظمة zylon-ai على GitHub. العنوان القديم imartinez/privateGPT يقود الآن إلى المستودع نفسه.
+- **PrivateGPT مجاني ومفتوح المصدر. تعرض وثائقه ثلاث طرق: Homebrew على macOS، وتثبيت الحزمة عبر `uv` على macOS وLinux وWindows، وصورة Docker.** المعلومات التالية من الوثائق الرسمية، ولم تختبرها PromptQuorum.
+- قبل البدء: خادم نماذج متوافق مع OpenAI قيد التشغيل، مثل Ollama أو LM Studio أو llama.cpp أو vLLM. يتطلب تثبيت الحزمة Python 3.11، ولا تُدعم الإصدارات الأخرى
+- اضبط `OPENAI_API_BASE` على خادمك الخاص. إن تركته دون ضبط فالقيمة الافتراضية الموثقة هي `https://api.openai.com/v1`، أي خدمة OpenAI السحابية
+- شغّل `private-gpt serve` ثم افتح `http://localhost:8080/ui`
+- حجم نموذج المثال في البدء السريع `qwen3.5:35b` نحو 24 GB، وتقول الوثائق إن أي نموذج من مكتبة Ollama يعمل، لذا يمكن للأجهزة الأضعف استخدام نموذج أصغر
+- مع Ollama حدّد نافذة السياق في ملف تعريف النموذج: تقول الوثائق إن Ollama لا يوفر نقطة وصول للمُرمِّز، لذا يقدّر PrivateGPT عدد الرموز تقديراً فقط
+- صورة Docker: `zylonai/private-gpt:latest`، منشورة على المنفذ 8080
+- هذه طبقة API موجهة للمطورين، وليست تطبيق دردشة بنقرة واحدة. تشرح الوثائق أيضاً ربط عملاء مثل Claude Code وOpenCode.
+- ليست واجهة مؤمَّنة: تقول الوثائق إن Workbench لا يتضمن تحكماً في الوصول ويخزن المحادثات في المتصفح، لذا أبقِه على جهازك
+- المستودع موجود اليوم ضمن منظمة zylon-ai على GitHub. العنوان القديم imartinez/privateGPT يقود إليه، لكن الروابط إلى مجلدات أو شروحات قديمة قد لا تطابق الشيفرة الحالية.
+- الخطأ 5: اتباع شرح تثبيت من حقبة الإصدار 0.6
+- الأدلة المبنية على `poetry install` تصف التطبيق القديم. تستخدم الوثائق الحالية Homebrew أو `uv` أو Docker، وإعلان الإصدار 1.0 لا يقدم خطوات للترحيل. انسخ بياناتك وإعداداتك احتياطياً ثم ثبّت من جديد.
+- الخطأ 6: افتراض أن كل شيء يبقى محلياً افتراضياً
+- وجهة أوامرك تعتمد على الخادم الذي يشير إليه PrivateGPT. اضبط `OPENAI_API_BASE` على خادم محلي، وتذكّر أن أدوات البحث وجلب صفحات الويب ترسل طلبات إلى الإنترنت.
+- **تضع وثائق PrivateGPT المشروع في خانة «API أولاً» مقابل أدوات «التطبيق أولاً» مثل Onyx وOpen WebUI. وتقول أيضاً إنه لا يحل محل Ollama أو LM Studio أو vLLM أو llama.cpp: فهذه تشغّل النموذج، ويضيف PrivateGPT طبقة التطبيق فوقها.** إن كنت تريد تطبيق دردشة مستندات جاهزاً، فإن AnythingLLM أو Onyx أو Open
+- أداة دردشة وبحث مؤسسي ذاتية الاستضافة تركز على التطبيق
+- [Onyx](/ar/power-local-llm/onyx-review)
+- [Open WebUI](/ar/local-llms/open-webui-review)
+- [AnythingLLM](/ar/power-local-llm/anythingllm-review)
+- نعم. أحدث إصدار هو v1.0.1 بتاريخ 18 يونيو 2026، ويُظهر مستودع GitHub نشاطاً حتى 8 ديسمبر 2026. لم يصدر أي إصدار عام بين أغسطس 2024 ويونيو 2026.
+- كيف أثبّت PrivateGPT مع Ollama؟
+- ثبّت Ollama ونزّل نموذجاً لغوياً ونموذج تضمين. ثبّت PrivateGPT عبر Homebrew أو `uv` أو Docker، واضبط `OPENAI_API_BASE` على `http://localhost:11434/v1`، وشغّل `private-gpt serve` ثم افتح `http://localhost:8080/ui`. داخل Docker على macOS أو Windows استخدم `host.docker.internal` بدلاً من `localhost`.
+- ما المستندات وقاعدة المتجهات التي يستخدمها PrivateGPT؟
+- يستوعب ملفات مثل PDF عبر واجهة API أو عبر Workbench، ويخزن المتجهات افتراضياً في Qdrant على القرص المحلي. وللنشر الدائم أو متعدد النسخ تنصح الوثائق بخادم Qdrant بعيد.
+- هل يُبقي PrivateGPT بياناتي على جهازي؟
+- يمكنه ذلك إذا كان خادم النماذج وخادم التضمين اللذان تضبطهما يعملان محلياً. القيمة الافتراضية الموثقة لـ `OPENAI_API_BASE` هي واجهة OpenAI السحابية، فاضبطها بنفسك. البحث على الويب وأدوات مشابهة تصل إلى الإنترنت. لم تختبر PromptQuorum سلوكه على الشبكة.
+- هل PrivateGPT (PGPT) هو نفسه privategpt.io؟
+- لا يُذكر أي ارتباط. تتناول هذه المراجعة zylon-ai/private-gpt الذي تصونه Zylon. أما موقع privategpt.io فيقدم مساعد معرفة مؤسسياً آخر ويصفه بأنه مشروع منبثق عن The Agile Monkeys.
+- هل يمكنني الترقية من PrivateGPT 0.6.x إلى 1.0؟
+- إعلان الإصدار 1.0 لا يقدم خطوات للترحيل، والإصدار 1.0 منتج من نوع مختلف: طبقة API مع واجهة اختبار. تعامل معه كتثبيت جديد، واحتفظ ببياناتك وإعداداتك القديمة، وأعد إدخال مستنداتك.
+- مستودع الشيفرة المصدرية الحالي والمصان بنشاط، مرخّص بموجب Apache 2.0، مع أكثر من ${starsFor('ar')('privategpt', 'bare')} نجمة.
+- https://docs.privategpt.dev/getting-started/quickstart
+- دليل البدء السريع لـ PrivateGPT
+- أوامر التثبيت الرسمية وأمثلة خوادم النماذج والمنفذ المستخدم.
+- https://docs.privategpt.dev/installation/docker
+- دليل Docker لـ PrivateGPT
+- الصورة المنشورة وأوامر التشغيل على macOS وWindows وLinux.
+- خدمة منفصلة باسم مشابه، حسب وصفها لنفسها.
+- 본 리뷰 작성 시점 기준 GitHub 스타 ${starsFor('ko')('privategpt', 'bare')}개 이상, 포크 7,600개 이상
+- 본 리뷰 작성 시점 기준 GitHub 스타 ${starsFor('ko')('privategpt', 'bare')}개 이상, 포크 7,600개 이상, 최근 릴리스(v1.0.1, 2026년 6월 18일)
+- 최신 릴리스 v1.0.1(2026년 6월 18일), 저장소 활동은 2026년 12월 8일까지
+- 공식 문서에 따르면 기본 벡터 저장소는 Qdrant이며 별도 서버 없이 로컬 디스크에서 동작합니다. 저장소에는 Docling, MarkItDown, PPTX2Md, PDF Inspector 같은 문서 리더가 포함되어 있습니다. 미리 지정된 임베딩 모델은 없습니다. PrivateGPT가 임베딩 서버의 모델을 자동으로 찾으며, 빠른 시작 예시는 `mxbai-embed-large`를 사용합니다.
+- GitHub의 zylon-ai 조직에서 관리합니다. 예전 주소 imartinez/privateGPT는 이제 같은 저장소로 연결됩니다.
+- **PrivateGPT는 무료 오픈소스입니다. 공식 문서는 macOS의 Homebrew, macOS·Linux·Windows의 `uv` 패키지 설치, Docker 이미지의 세 가지 방법을 안내합니다.** 아래 내용은 공식 문서를 옮긴 것이며 PromptQuorum은 테스트하지 않았습니다.
+- 시작 전 준비: Ollama, LM Studio, llama.cpp, vLLM 등 실행 중인 OpenAI 호환 모델 서버가 필요합니다. 패키지 설치에는 Python 3.11이 필요하며 다른 버전은 지원하지 않습니다
+- `OPENAI_API_BASE`를 자신의 서버로 설정하십시오. 설정하지 않으면 문서상 기본값은 OpenAI의 클라우드 서비스인 `https://api.openai.com/v1`입니다
+- `private-gpt serve`를 실행한 뒤 `http://localhost:8080/ui`를 엽니다
+- 빠른 시작의 예시 모델 `qwen3.5:35b`는 약 24 GB입니다. 문서에 따르면 Ollama 라이브러리의 어떤 모델이든 사용할 수 있으므로 사양이 낮으면 더 작은 모델을 고르면 됩니다
+- Ollama를 사용할 때는 모델 프로필에 컨텍스트 창을 지정하십시오. 문서에 따르면 Ollama에는 토크나이저 엔드포인트가 없어 토큰 수를 추정만 합니다
+- Docker 이미지: `zylonai/private-gpt:latest`, 8080 포트로 제공됩니다
+- 이는 개발자용 API 계층이며 원클릭 채팅 앱이 아닙니다. 문서에는 Claude Code, OpenCode 같은 클라이언트를 연결하는 방법도 나와 있습니다.
+- 보안이 강화된 UI가 아닙니다: 문서에 따르면 Workbench에는 접근 제어가 없고 대화가 브라우저에 저장되므로 본인 컴퓨터에서만 사용하십시오
+- 저장소는 현재 GitHub의 zylon-ai 조직에 있습니다. 예전 주소 imartinez/privateGPT로도 접속되지만, 옛 폴더나 튜토리얼을 가리키는 링크는 현재 코드와 맞지 않을 수 있습니다.
+- 실수 5: 0.6 시절의 설치 튜토리얼 따라 하기
+- `poetry install` 중심의 안내서는 옛 애플리케이션을 설명합니다. 현재 문서는 Homebrew, `uv`, Docker를 사용하며 1.0 발표에는 마이그레이션 절차가 없습니다. 데이터와 설정을 백업한 뒤 새로 설치하십시오.
+- 실수 6: 기본 설정에서 모든 것이 로컬에 남는다고 가정하기
+- 프롬프트가 어디로 가는지는 PrivateGPT가 가리키는 서버에 달려 있습니다. `OPENAI_API_BASE`를 로컬 서버로 설정하고, 웹 검색과 웹 가져오기 도구는 인터넷으로 요청을 보낸다는 점을 기억하십시오.
+- **PrivateGPT 문서는 Onyx, Open WebUI 같은 \'앱 우선\' 도구와 대비해 자신을 \'API 우선\'으로 설명합니다. 또한 Ollama, LM Studio, vLLM, llama.cpp를 대체하지 않는다고 밝힙니다. 이들은 모델을 실행하고, PrivateGPT는 그 위에 애플리케이션 계층을 더합니다.** 바로 쓸 수 있는 문서 채팅 앱을 원한다면 AnythingLLM, Onyx, Open WebUI가 초기의 PrivateGPT에 더 가깝습니다.
+- [Onyx](/ko/power-local-llm/onyx-review)
+- [Open WebUI](/ko/local-llms/open-webui-review)
+- [AnythingLLM](/ko/power-local-llm/anythingllm-review)
+- 예. 최신 릴리스는 2026년 6월 18일의 v1.0.1이며 GitHub 저장소는 2026년 12월 8일까지 활동이 있습니다. 2024년 8월부터 2026년 6월 사이에는 공개 릴리스가 없었습니다.
+- Ollama로 PrivateGPT를 어떻게 설치합니까?
+- Ollama를 설치하고 언어 모델과 임베딩 모델을 내려받습니다. Homebrew, `uv`, Docker 중 하나로 PrivateGPT를 설치하고 `OPENAI_API_BASE`를 `http://localhost:11434/v1`로 설정한 뒤 `private-gpt serve`를 실행하고 `http://localhost:8080/ui`를 엽니다. macOS나 Windows의 Docker에서는 `localhost` 대신 `host.docker.internal`을 사용합니다.
+- PrivateGPT는 어떤 문서와 벡터 데이터베이스를 사용합니까?
+- API나 Workbench를 통해 PDF 같은 파일을 수집하며, 벡터는 기본적으로 로컬 디스크의 Qdrant에 저장합니다. 영구 운영이나 다중 인스턴스에는 원격 Qdrant 서버를 문서에서 권장합니다.
+- PrivateGPT는 데이터를 내 컴퓨터에 보관합니까?
+- 설정한 모델 서버와 임베딩 서버가 로컬에서 동작하면 가능합니다. `OPENAI_API_BASE`의 문서상 기본값은 OpenAI 클라우드 API이므로 직접 설정하십시오. 웹 검색 등의 도구는 인터넷에 접속합니다. PromptQuorum은 네트워크 동작을 테스트하지 않았습니다.
+- PrivateGPT(PGPT)는 privategpt.io와 같은 것입니까?
+- 연관성은 명시되어 있지 않습니다. 이 리뷰는 Zylon이 관리하는 zylon-ai/private-gpt를 다룹니다. privategpt.io는 별도의 기업용 지식 어시스턴트를 소개하며 The Agile Monkeys의 스핀오프 프로젝트라고 설명합니다.
+- PrivateGPT 0.6.x에서 1.0으로 업그레이드할 수 있습니까?
+- 1.0 발표에는 마이그레이션 절차가 없고, 1.0은 테스트 UI가 있는 API 계층이라는 다른 종류의 제품입니다. 새 설치로 간주하고 예전 데이터와 설정을 보관한 뒤 문서를 다시 수집하십시오.
+- 현재 활발히 유지보수되는 소스 코드 저장소로, Apache 2.0 라이선스이며 ${starsFor('ko')('privategpt', 'bare')}개 이상의 스타를 보유.
+- https://docs.privategpt.dev/getting-started/quickstart
+- 공식 설치 명령, 모델 서버 예시, 사용하는 포트.
+- https://docs.privategpt.dev/installation/docker
+- 공개 이미지와 macOS, Windows, Linux용 실행 명령.
+- 이름이 비슷한 별도 서비스(해당 사이트의 설명 기준).

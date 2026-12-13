@@ -5,47 +5,47 @@ const BASE = 'http://localhost:3406';
 const SPECS = {
   en: {
     title: 'ASUS Mini PC for Local AI: NUC 16 Pro vs. ExpertCenter PN55 (2026)',
-    subtitle: 'ASUS NUC 16 Pro and ExpertCenter PN55 compared against the GMKtec EVO-X2, Beelink SER10 MAX, and MINISFORUM AI X1 Pro. ASUS caps out at 96GB RAM while the field leaders reach 128GB — ASUS wins on Copilot+ certification and business support instead of raw local-LLM specs.',
+    subtitle: 'ASUS NUC 16 Pro and ExpertCenter PN55 compared with the GMKtec EVO-X2, Beelink SER10 MAX and MINISFORUM AI X1 Pro. The NUC 16 Pro reaches 128GB on its DDR5 versions, the PN55 up to 96GB. The EVO-X2 has the larger integrated GPU at a higher price.',
     footer: 'PromptQuorum Guide',
   },
   de: {
     title: 'ASUS Mini-PC für lokale KI: NUC 16 Pro vs. ExpertCenter PN55 (2026)',
-    subtitle: 'ASUS NUC 16 Pro und ExpertCenter PN55 im Vergleich zu GMKtec EVO-X2, Beelink SER10 MAX und MINISFORUM AI X1 Pro. ASUS ist bei 96 GB RAM gedeckelt, während die Spitzenreiter 128 GB erreichen — ASUS punktet mit Copilot+-Zertifizierung und Business-Support statt mit Rohdaten.',
+    subtitle: 'ASUS NUC 16 Pro und ExpertCenter PN55 im Vergleich mit GMKtec EVO-X2, Beelink SER10 MAX und MINISFORUM AI X1 Pro. Der NUC 16 Pro erreicht in den DDR5-Versionen 128 GB, der PN55 bis 96 GB. Der EVO-X2 hat die größere GPU zum höheren Preis.',
     footer: 'PromptQuorum-Leitfaden',
   },
   fr: {
     title: 'Mini PC ASUS pour l\'IA locale : NUC 16 Pro vs. ExpertCenter PN55 (2026)',
-    subtitle: 'ASUS NUC 16 Pro et ExpertCenter PN55 comparés au GMKtec EVO-X2, au Beelink SER10 MAX et au MINISFORUM AI X1 Pro. ASUS plafonne à 96 Go de RAM quand les leaders atteignent 128 Go — ASUS mise sur la certification Copilot+ et le support professionnel plutôt que sur les specs brutes.',
+    subtitle: 'ASUS NUC 16 Pro et ExpertCenter PN55 face au GMKtec EVO-X2, au Beelink SER10 MAX et au MINISFORUM AI X1 Pro. Le NUC 16 Pro atteint 128 Go sur ses versions DDR5, le PN55 jusqu\'à 96 Go. L\'EVO-X2 a le plus gros GPU, à un prix plus élevé.',
     footer: 'Guide PromptQuorum',
   },
   ja: {
     title: 'ローカルAI向けASUS mini PC: NUC 16 Pro vs. ExpertCenter PN55（2026年）',
-    subtitle: 'ASUS NUC 16 ProとExpertCenter PN55をGMKtec EVO-X2、Beelink SER10 MAX、MINISFORUM AI X1 Proと比較。ASUSは96GBが上限だが競合は128GBに到達 — ASUSの強みはスペックではなくCopilot+認証とビジネスサポート。',
+    subtitle: 'ASUS NUC 16 ProとExpertCenter PN55をGMKtec EVO-X2、Beelink SER10 MAX、MINISFORUM AI X1 Proと比較。NUC 16 ProはDDR5版で128GB、PN55は最大96GB。EVO-X2は内蔵GPUが大きいものの価格は高めです。',
     footer: 'PromptQuorumガイド',
   },
   zh: {
     title: '本地AI用ASUS迷你主机：NUC 16 Pro对比ExpertCenter PN55（2026版）',
-    subtitle: '将ASUS NUC 16 Pro和ExpertCenter PN55与GMKtec EVO-X2、Beelink SER10 MAX、MINISFORUM AI X1 Pro对比。ASUS的RAM上限为96GB,而领先机型可达128GB——ASUS的优势在于Copilot+认证与商用支持,而非硬件规格。',
+    subtitle: '将ASUS NUC 16 Pro和ExpertCenter PN55与GMKtec EVO-X2、Beelink SER10 MAX、MINISFORUM AI X1 Pro对比。NUC 16 Pro的DDR5版本可达128GB，PN55最高96GB。EVO-X2核显更大，价格也更高。',
     footer: 'PromptQuorum 指南',
   },
   es: {
     title: 'Mini PC ASUS para IA local: NUC 16 Pro vs. ExpertCenter PN55 (2026)',
-    subtitle: 'ASUS NUC 16 Pro y ExpertCenter PN55 comparados con el GMKtec EVO-X2, el Beelink SER10 MAX y el MINISFORUM AI X1 Pro. ASUS se limita a 96 GB de RAM mientras los líderes llegan a 128 GB — ASUS gana en certificación Copilot+ y soporte empresarial, no en especificaciones brutas.',
+    subtitle: 'ASUS NUC 16 Pro y ExpertCenter PN55 frente al GMKtec EVO-X2, Beelink SER10 MAX y MINISFORUM AI X1 Pro. El NUC 16 Pro llega a 128 GB en sus versiones DDR5 y el PN55 hasta 96 GB. El EVO-X2 tiene la GPU más grande, a un precio mayor.',
     footer: 'Guía de PromptQuorum',
   },
   pt: {
     title: 'Mini PC ASUS para IA local: NUC 16 Pro vs. ExpertCenter PN55 (2026)',
-    subtitle: 'ASUS NUC 16 Pro e ExpertCenter PN55 comparados ao GMKtec EVO-X2, Beelink SER10 MAX e MINISFORUM AI X1 Pro. A ASUS tem limite de 96 GB de RAM enquanto os líderes chegam a 128 GB — a ASUS vence em certificação Copilot+ e suporte corporativo, não em especificações brutas.',
+    subtitle: 'ASUS NUC 16 Pro e ExpertCenter PN55 comparados ao GMKtec EVO-X2, Beelink SER10 MAX e MINISFORUM AI X1 Pro. O NUC 16 Pro chega a 128 GB nas versões DDR5 e o PN55 até 96 GB de memória. O EVO-X2 tem a GPU integrada maior, por um preço mais alto.',
     footer: 'Guia PromptQuorum',
   },
   ar: {
     title: 'كمبيوتر ASUS المصغر للذكاء الاصطناعي المحلي: NUC 16 Pro مقابل ExpertCenter PN55 (2026)',
-    subtitle: 'مقارنة ASUS NUC 16 Pro وExpertCenter PN55 مع GMKtec EVO-X2 وBeelink SER10 MAX وMINISFORUM AI X1 Pro. تصل ASUS إلى حد أقصى 96GB من الذاكرة بينما يصل المنافسون إلى 128GB — تتفوق ASUS باعتماد Copilot+ ودعم الأعمال، وليس بالمواصفات الخام.',
+    subtitle: 'مقارنة ASUS NUC 16 Pro وExpertCenter PN55 مع GMKtec EVO-X2 وBeelink SER10 MAX وMINISFORUM AI X1 Pro. يصل NUC 16 Pro إلى 128GB في نسخ DDR5 وPN55 حتى 96GB. ولدى GMKtec EVO-X2 معالج رسومي مدمج أكبر، لكن بسعر أعلى من جهازي ASUS.',
     footer: 'دليل PromptQuorum',
   },
   ko: {
     title: '로컬 AI용 ASUS 미니 PC: NUC 16 Pro와 ExpertCenter PN55 비교 (2026)',
-    subtitle: 'ASUS NUC 16 Pro와 ExpertCenter PN55를 GMKtec EVO-X2, Beelink SER10 MAX, MINISFORUM AI X1 Pro와 비교. ASUS는 RAM이 96GB로 제한되지만 선두 기종은 128GB에 도달합니다 — ASUS의 강점은 사양이 아니라 Copilot+ 인증과 비즈니스 지원입니다.',
+    subtitle: 'ASUS NUC 16 Pro와 ExpertCenter PN55를 GMKtec EVO-X2, Beelink SER10 MAX, MINISFORUM AI X1 Pro와 비교. NUC 16 Pro는 DDR5 모델에서 128GB, PN55는 최대 96GB입니다. EVO-X2는 더 큰 내장 GPU를 갖지만 더 비쌉니다.',
     footer: 'PromptQuorum 가이드',
   },
 };

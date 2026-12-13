@@ -1,6 +1,6 @@
 // Local AI App Directory — Noema (layer: mobile)
-// Multi-format on-device chat client for iPhone/iPad/Mac/Vision Pro by independent
-// developer Alexandru Stamate (NoemaAI LLC). Has a full PromptQuorum review
+// Multi-format on-device chat client for iPhone/iPad/Mac/Vision Pro by
+// NoemaAI LLC (founder and CEO Armin Stamate, noemaai.com/press). Has a full PromptQuorum review
 // (noema-review), so tagline/url/license/platforms are sourced from that article
 // and from direct verification against the App Store listing and noemaai.com.
 
@@ -15,7 +15,7 @@ export const app: ToolRecord = {
   platforms: ['ios', 'mac'],
   worksWith: null,
   engine: 'builtin',
-  license: 'Closed source',
+  license: 'Closed source', // NoemaAI also publishes a limited Apache-2.0 community source edition (github.com/noemaai-labs/noema), not the App Store build; read 2026-12-13
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // per noemaai.com: no numeric RAM/device minimum is published; it supports multiple backends (GGUF, MLX, Core ML, ExecuTorch, Apple Foundation Models) that use different mixes of CPU/GPU/Neural Engine depending on format, so cpuOnly is genuinely unclear — verified 2026-09-13
   stars: null,
@@ -41,7 +41,7 @@ export const app: ToolRecord = {
   reviewSlug: 'noema-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { offline: true },
-  lastVerifiedDate: '2026-09-12',
-  lastUpstreamUpdate: '2026-10-06', // official changelog / App Store, read 2026-10-16
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-11-16', // v4.4, official changelog and App Store, read 2026-12-13
   lastUpstreamUpdateSource: 'https://noemaai.com/changelog',
 }

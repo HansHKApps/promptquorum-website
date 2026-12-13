@@ -41,6 +41,6 @@ export const app: ToolRecord = {
   // workflows, tool calling); a missing key = not stated, never false.
   compare: { mcp: true, multiAgent: true, toolCalling: true },
   lastVerifiedDate: null,
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-13', // GitHub API (latest push; newest releases 2026-12-08), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/microsoft/agent-framework',
 }

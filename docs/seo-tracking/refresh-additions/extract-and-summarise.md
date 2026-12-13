@@ -1,0 +1,969 @@
+
+## 2026-12-13 (vs origin/main)
+- Extract and Summarise Documents With AI: Which Method?
+- AI summarisation comes in two forms: extractive (copying sentences from the source) and abstractive (rewriting them). The right choice depends on the document, and every abstractive summary should be checked against its source.
+- **Use extractive summarisation when wording must not change, and abstractive summarisation when you need readable synthesis. AI does hallucinate in summaries, so check key claims against the source.**
+- Extractive vs abstractive AI summarisation: which to use for legal, financial and research documents, how often models hallucinate, and prompt templates.
+- Extractive or Abstractive Summarisation: Which Should You Use?
+- Extractive vs abstractive summarisation: hallucination rates from Vectara\'s leaderboard, model comparison, prompt templates and chunking methods.
+- Vectara leaderboard (30 November 2026): lowest listed hallucination rate 1.8% (finix_s1_32b) on over 7,700 documents
+- On the same leaderboard: GPT-6 Sol 6.5%, Claude Opus 5.5 9.9%, Gemini 3.1 Pro Preview 10.4%
+- Context windows: GPT-6.2 Sol, Claude Sonnet 5.5 and Gemini 3.1 Pro each accept about 1M tokens via API
+- Gemini Notebook (formerly NotebookLM): up to 500,000 words per source, 50 sources without an AI plan
+- Extractive summaries add no new wording, but can still drop important context
+- Abstractive summaries read better, but can state things the source does not say
+- What Are the Two AI Summarisation Types and When to Use Each?
+- Which AI Model Has the Lowest Hallucination Rate for Summarisation?
+- How Do Gemini Notebook, Claude, GPT-6.2 Sol, and Gemini Compare Side-by-Side?
+- Model Comparison: Faithfulness, Context & Price (2026)
+- How to Write Extraction and Summarisation Prompts
+- What Are the 5 Components of an Effective Extraction Prompt?
+- What Does a Well-Structured Summarisation Prompt Look Like?
+- How Do You Handle Documents That Exceed the Context Window?
+- How Does Iterative Summarisation Reduce Omissions?
+- Why Do AI Models Still Hallucinate in Summaries, and How Often?
+- Which Metric Measures AI Summarisation Quality: ROUGE, BERTScore, or HHEM?
+- How Do GDPR, Chinese Law, and METI Guidelines Affect AI Summarisation?
+- What Are the Most Common Mistakes in AI Summarisation?
+- How to Extract Data and Summarize With AI
+- #how-to-extract-and-summarise
+- AI does hallucinate when summarising: on Vectara\'s leaderboard (30 November 2026) the lowest listed rate is 1.8%, and Claude Opus 5.5 is at 9.9%
+- Gemini Notebook (formerly NotebookLM) answers from your uploaded sources with clickable citations, which makes checking claims faster
+- A 2024 research paper argues that hallucination cannot be fully eliminated in large language models, so keep a verification step
+- For documents that exceed the context window, chunking by section or topic usually gives the most coherent synthesis
+- GPT-6.2 Sol, Claude Sonnet 5.5 and Gemini 3.1 Pro accept about 1M tokens via API; many local setups start with far less
+- Extractive summarisation selects sentences verbatim from the source and adds no new statements, though its selection can drop context; abstractive summarisation rewrites the material in new wording, reading better but able to distort.
+- Extractive summarisation — used by tools like Scholarcy — ranks sentences by keyword frequency, position, and information density, then reproduces the top-scoring sentences without modification. Because no new text is generated, it adds no new statements: the output is a subset of the source, althou
+- Can distort; rates vary by model and task
+- In one sentence: use extractive summarisation when you cannot afford a changed word; use abstractive summarisation when the output must be readable and usable without heavy editing.
+- **For cited answers from your own documents, Gemini Notebook is built for the job; general models such as Claude, GPT and Gemini are more flexible for synthesis and rewriting.**
+- Vectara\'s [hallucination leaderboard](https://github.com/vectara/hallucination-leaderboard) asks each model to summarise documents using only the facts in them and scores the result with its HHEM evaluation model. Its table dated 30 November 2026 covers over 7,700 documents.
+- The rates apply to that test set, not to your documents. Earlier leaderboard versions used a different dataset, so older sub-1% figures are not comparable.
+- **Lowest listed:** finix_s1_32b (Ant Group) at 1.8%, then GPT-5.4 nano at 3.1% and Gemini 2.5 Flash-Lite at 3.3%
+- **Current large models:** GPT-6 Sol 6.5%, Claude Opus 5.5 9.9%, Gemini 3.1 Pro Preview 10.4%
+- **Not listed on 30 November 2026:** GPT-6.2 Sol and Claude Sonnet 5.5; do not carry a rate over from another model
+- How Do Gemini Notebook, Claude, GPT-6.2 Sol, and Gemini Compare Side-by-Side?
+- [Gemini Notebook (Google)](https://notebook.google.com)
+- 500K words per source; 50 sources without a plan
+- Clickable citations to your sources
+- Source-based research review and Q&A
+- [Claude Sonnet 5.5 (Anthropic)](https://claude.ai)
+- Ask for quotes; verify them
+- Cross-source synthesis, complex reasoning
+- [GPT-6.2 Sol (OpenAI)](https://chatgpt.com)
+- Ask for quotes; verify them
+- [Gemini 3.1 Pro (Google)](https://gemini.google.com)
+- Ask for quotes; verify them
+- Model Comparison: Faithfulness, Context & Price (2026)
+- Hallucination rate (Vectara)
+- General, concise summaries
+- Questions on your sources
+- Price per 1M input tokens
+- Outside knowledge can slip in
+- Works from uploaded sources
+- API list prices in US dollars, 13 December 2026: [OpenAI](https://developers.openai.com/api/docs/pricing), [Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview), [Google](https://ai.google.dev/gemini-api/docs/pricing). Hallucination rates are for the models named in the cell,
+- A key instruction to add to any summarisation prompt is: "Do not add external knowledge. Summarise only from the document provided." In PromptQuorum\'s testing, this single constraint reduced hallucination from ~5% to under 1% across all three models.
+- The structured prompt produces a document directly usable in a briefing. The open prompt produces a narrative paragraph that omits segment data and buries guidance changes.
+- With context windows of about 1M tokens, many single documents fit without chunking. Chunking still matters for document sets beyond that limit, for local models with smaller windows, and for long documents where models can [lose information in the middle](https://arxiv.org/abs/2307.03172).
+- **When a document exceeds the context window, split it into segments (for example 500–2,000 tokens), summarise each one, then summarise the summaries.** For documents with clear sections, split at the headings; for transcripts and email threads, split by paragraph.
+- Three common patterns: **Stuff** puts the whole text into one prompt; **Map-Reduce** summarises chunks separately and merges the results; **Refine** builds one summary and updates it chunk by chunk.
+- Local models often start with a small window: [Ollama defaults](https://docs.ollama.com/context-length) to 4k tokens below 24 GiB of VRAM, 32k from 24 to 48 GiB and 256k from 48 GiB, so raise it before summarising long documents.
+- A large context window does not guarantee that every passage gets equal attention. For critical documents, summarise sections separately and then combine the section summaries.
+- **Iterative summarisation — a first summary followed by a second, targeted prompt — helps catch omissions that a single pass leaves behind.**
+- **Yes, AI models hallucinate when summarising documents: they can change a figure, add outside knowledge or drop a key point, even with the source in the prompt.**
+- A language model generates likely next tokens rather than looking up verified facts, so it can blend the source with training knowledge. This is one of the core [AI limitations](/prompt-engineering/ai-limitations-what-llms-cant-do) your workflow has to plan for.
+- A [2024 paper by Xu, Jain and Kankanhalli](https://arxiv.org/abs/2401.11817) argues that hallucination in large language models cannot be fully eliminated.
+- **Mixed context hallucination** — facts from the source are combined with facts from training data
+- **Missing information** — key claims in less prominent positions are left out
+- **Factual inconsistency** — a figure or date contradicts the source
+- **Irrelevant information** — context that is not in the source is added
+- A [2025 paper in Scientific Reports](https://www.nature.com/articles/s41598-025-31075-1) (Liu et al.) proposes a Question-Answer Generation, Sorting and Evaluation (Q-S-E) method that detects and corrects hallucinations iteratively, tested on CNN/Daily Mail, PubMed and ArXiv. With PromptQuorum you c
+- Two models agreeing on a claim raises confidence but does not prove it, because both can make the same mistake. Check important figures against the source.
+- Depends on the judge model
+- For production document pipelines, combining HHEM faithfulness scoring with a completeness check (does the summary mention all key claims from the source?) gives a more complete quality signal than either alone.
+- Under the GDPR, sending personal data to a cloud API usually requires a data processing agreement with the provider (Article 28), and transfers outside the EEA need a legal basis (Chapter V). A model on your own hardware, such as an open-weight [Mistral](https://mistral.ai) model, avoids sending doc
+- China\'s [Measures for Labeling AI-Generated Synthetic Content](https://www.chinalawtranslate.com/en/ai-labeling/), in force since 1 September 2025, require covered online service providers to label AI-generated content, including text. Check whether your service is covered before publishing AI summ
+- In Japan, METI and the Ministry of Internal Affairs and Communications publish the AI Guidelines for Business. Teams that want documents to stay in-house can run an open-weight model such as Qwen3 8B with Ollama.
+- The model guesses what you want — length, format, level of detail, perspective — and usually guesses wrong. You get a generic paragraph that misses critical information.
+- Trusting a single model\'s summary without checking it.
+- Even low hallucination rates add up: at 5%, about 1 summary in 20 would contain something the source does not support.
+- Check names, figures and dates against the source. Comparing a second model helps you find passages to check first.
+- For critical documents, summarise sections individually, then synthesise the section summaries. This gives every part of the document a better chance of being covered.
+- **Choose your tool based on the source type and extraction structure.** Use Gemini Notebook for your own PDFs or documents, Elicit for academic papers with structured fields (methodology, sample size, outcomes), and Perplexity for real-time web summarization. For text-to-table extraction, a system d
+- Does AI hallucinate when summarising documents?
+- Yes. Even with the source in the prompt, a model can change a figure, add outside knowledge or omit a key point. On Vectara\'s leaderboard of 30 November 2026, which covers over 7,700 documents, the lowest listed rate is 1.8% and several large current models are between 6% and 11%. Check important c
+- Extractive summarisation copies sentences from the source without rewording them, so it adds no new text, although the selection can still lose context. Abstractive summarisation writes new sentences that condense the material: it reads better but can distort. Use extractive for legal and compliance
+- On Vectara\'s leaderboard of 30 November 2026 the lowest listed rate is finix_s1_32b (Ant Group) at 1.8%, followed by GPT-5.4 nano at 3.1% and Gemini 2.5 Flash-Lite at 3.3%. Among large current models, GPT-6 Sol is at 6.5%, Claude Opus 5.5 at 9.9% and Gemini 3.1 Pro Preview at 10.4%. The ranking can
+- How much text can AI summarisation tools process at once?
+- Via API, GPT-6.2 Sol accepts 1.05M tokens, and Claude Sonnet 5.5 and Gemini 3.1 Pro about 1M. Anthropic puts 1M tokens at roughly 555,000 words on its current tokenizer. Gemini Notebook (formerly NotebookLM) accepts up to 500,000 words per source and 50 sources without an AI plan. Chat apps and loca
+- Is Gemini Notebook (formerly NotebookLM) or Claude better for document summarisation?
+- They serve different needs. Gemini Notebook works from the sources you upload and links claims to them, which suits checking what documents say. Claude is a general model that is more flexible for synthesis and argument across documents, but it can mix in training knowledge. Use the first for tracea
+- How do I reduce AI hallucinations in summaries?
+- (1) Instruct the model: "Summarise only from the document below; do not add external knowledge." (2) Keep temperature low where the model lets you set it. (3) Ask for the source passage behind each claim and check it. (4) Compare a second model to find passages to verify first. These steps lower the
+- Chunking splits a document into segments, summarises each, then combines the summaries. Use it when the document exceeds the context window, which can be far smaller on local setups than the roughly 1M tokens of large cloud models, or when a single pass misses content. Split at section headings wher
+- What are ROUGE and BERTScore, and which metric should I use?
+- ROUGE measures word-sequence overlap with a reference summary and ignores meaning and factual accuracy. BERTScore compares embeddings, so it captures similar meaning. Neither proves a summary is true. Add a faithfulness check such as HHEM, which tests whether claims are supported by the source, plus
+- Can AI summarise documents in languages other than English?
+- Yes, the large current models and many open-weight models handle other languages, but quality differs by language and model. Test on your own documents and have a speaker of the language check names, figures and negations.
+- Can I send confidential or personal documents to an AI summariser?
+- Check the legal basis and the provider\'s data terms first. Under the GDPR a cloud API usually needs a data processing agreement and a valid basis for transfers outside the EEA. Running a model on your own hardware keeps documents away from a model provider, but other duties still apply. This is not
+- Which summarisation tool should a company choose?
+- Start from the documents. For traceable answers on a fixed set of sources, try Gemini Notebook; for academic papers, Elicit; for automated pipelines, a model API with structured output; for data that must stay in-house, a local model. Test each on a sample whose correct answers you know.
+- [Vectara: Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — leaderboard data (30 November 2026)
+- [Liu et al., Scientific Reports](https://www.nature.com/articles/s41598-025-31075-1) — an iterative method for detecting and correcting hallucinations (Scientific Reports, 2025)
+- [Xu, Jain, Kankanhalli: Hallucination is Inevitable](https://arxiv.org/abs/2401.11817) — why hallucination cannot be fully removed (2024)
+- [Liu et al.: Lost in the Middle](https://arxiv.org/abs/2307.03172) — how position in long inputs affects results
+- [SEI/CMU: Evaluating LLMs for Text Summarization](https://www.sei.cmu.edu/blog/evaluating-llms-for-text-summarization-introduction/) — framework for evaluating LLM summaries
+- [Google: Gemini Notebook Help](https://support.google.com/notebooklm/answer/16213268) — source limits per plan
+- [Anthropic: Models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — current models and prices
+- [Ollama: Context length](https://docs.ollama.com/context-length) — default context length by VRAM
+- [China Law Translate: AI labelling measures](https://www.chinalawtranslate.com/en/ai-labeling/) — labelling rules for AI-generated content in China
+- KI fasst auf zwei Arten zusammen: extraktiv (Sätze aus der Quelle übernehmen) oder abstraktiv (neu formulieren). Welche Art passt, hängt vom Dokument ab, und jede abstraktive Zusammenfassung sollte gegen die Quelle geprüft werden.
+- **Nutzen Sie extraktive Zusammenfassung, wenn der Wortlaut zählt, und abstraktive für gut lesbare Synthese. KI halluziniert auch beim Zusammenfassen, prüfen Sie wichtige Aussagen an der Quelle.**
+- Extraktiv oder abstraktiv zusammenfassen? Was bei Rechts-, Finanz- und Forschungstexten passt, wie oft KI halluziniert, plus Prompt-Vorlagen.
+- Extraktive oder abstraktive Zusammenfassung: Was passt?
+- Extraktiv vs. abstraktiv: Halluzinationsraten aus dem Vectara-Leaderboard, Modellvergleich, Prompt-Vorlagen und Chunking-Methoden.
+- Vectara-Leaderboard (30. November 2026): niedrigste gelistete Halluzinationsrate 1,8 % (finix_s1_32b) bei über 7.700 Dokumenten
+- Im selben Leaderboard: GPT-6 Sol 6,5 %, Claude Opus 5.5 9,9 %, Gemini 3.1 Pro Preview 10,4 %
+- Kontextfenster: GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.1 Pro fassen per API jeweils rund 1 Mio. Token
+- Gemini Notebook (früher NotebookLM): bis 500.000 Wörter je Quelle, 50 Quellen ohne KI-Abo
+- Extraktive Zusammenfassungen fügen nichts hinzu, können aber wichtigen Kontext weglassen
+- Abstraktive Zusammenfassungen lesen sich besser, können aber Dinge behaupten, die nicht in der Quelle stehen
+- Was sind die zwei KI-Zusammenfassungstypen und wann ist welcher zu verwenden?
+- Welches KI-Modell hat die niedrigste Halluzinationsrate für Zusammenfassungen?
+- Wie schneiden Gemini Notebook, Claude, GPT-6.2 Sol und Gemini im direkten Vergleich ab?
+- Modellvergleich: Quelltreue, Kontext und Preis (2026)
+- Wie schreibt man Extraktions- und Zusammenfassungsprompts?
+- Was sind die 5 Komponenten eines effektiven Extraktionsprompts?
+- Wie sieht ein gut strukturierter Zusammenfassungsprompt aus?
+- Wie verarbeitet man Dokumente, die das Kontextfenster übersteigen?
+- Wie reduziert iterative Zusammenfassung Auslassungen?
+- Warum halluzinieren KI-Modelle in Zusammenfassungen noch immer und wie häufig?
+- Welche Metrik misst KI-Zusammenfassungsqualität: ROUGE, BERTScore oder HHEM?
+- Wie beeinflussen DSGVO, chinesisches Recht und METI-Leitlinien die KI-Zusammenfassung?
+- Was sind die häufigsten Fehler bei der KI-Zusammenfassung?
+- Wie man mit KI Daten extrahiert und zusammenfasst
+- #how-to-extract-and-summarise
+- Extraktive Zusammenfassung für juristische, Compliance- und wortgenaue Dokumente; abstraktive LLM-Zusammenfassung für Forschungssynthesen und Management-Texte
+- KI halluziniert beim Zusammenfassen: Im Vectara-Leaderboard (30. November 2026) liegt die niedrigste gelistete Rate bei 1,8 %, Claude Opus 5.5 bei 9,9 %
+- Gemini Notebook (früher NotebookLM) antwortet aus Ihren hochgeladenen Quellen mit anklickbaren Zitaten, so lassen sich Aussagen schneller prüfen
+- Eine Forschungsarbeit von 2024 argumentiert, dass sich Halluzinationen bei großen Sprachmodellen nicht vollständig beseitigen lassen, behalten Sie also einen Prüfschritt
+- Passt ein Dokument nicht ins Kontextfenster, liefert Chunking nach Abschnitt oder Thema meist die schlüssigste Synthese
+- GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.1 Pro fassen per API rund 1 Mio. Token; viele lokale Setups starten mit deutlich weniger
+- Extraktive Zusammenfassung wählt Sätze wörtlich aus der Quelle aus und fügt keine neuen Aussagen hinzu, auch wenn die Auswahl Kontext weglassen kann; abstraktive Zusammenfassung formuliert den Inhalt neu, liest sich besser, kann ihn aber verzerren.
+- Extraktive Zusammenfassung — eingesetzt von Tools wie Scholarcy — bewertet Sätze nach Schlüsselworthäufigkeit, Position und Informationsdichte und reproduziert die am höchsten bewerteten Sätze ohne Modifikation. Da kein neuer Text generiert wird, kommen keine neuen Aussagen hinzu: Die Ausgabe ist ei
+- Kann verzerren; je nach Modell und Aufgabe
+- In einem Satz: Extraktiv, wenn sich kein Wort ändern darf; abstraktiv, wenn die Ausgabe ohne große Nachbearbeitung lesbar und nutzbar sein muss.
+- **Für belegte Antworten aus eigenen Dokumenten ist Gemini Notebook gebaut; allgemeine Modelle wie Claude, GPT und Gemini sind flexibler bei Synthese und Umformulierung.**
+- Das [Halluzinations-Leaderboard von Vectara](https://github.com/vectara/hallucination-leaderboard) lässt jedes Modell Dokumente nur anhand der darin enthaltenen Fakten zusammenfassen und bewertet das Ergebnis mit dem Prüfmodell HHEM. Die Tabelle vom 30. November 2026 umfasst über 7.700 Dokumente.
+- Die Raten gelten für diesen Testsatz, nicht für Ihre Dokumente. Frühere Versionen nutzten einen anderen Datensatz, ältere Werte unter 1 % sind daher nicht vergleichbar.
+- **Niedrigste gelistete Rate:** finix_s1_32b (Ant Group) mit 1,8 %, dann GPT-5.4 nano mit 3,1 % und Gemini 2.5 Flash-Lite mit 3,3 %
+- **Aktuelle große Modelle:** GPT-6 Sol 6,5 %, Claude Opus 5.5 9,9 %, Gemini 3.1 Pro Preview 10,4 %
+- **Am 30. November 2026 nicht gelistet:** GPT-6.2 Sol und Claude Sonnet 5.5; übertragen Sie keine Rate von einem anderen Modell
+- Wie schneiden Gemini Notebook, Claude, GPT-6.2 Sol und Gemini im direkten Vergleich ab?
+- [Gemini Notebook (Google)](https://notebook.google.com)
+- 500.000 Wörter je Quelle; 50 Quellen ohne Abo
+- Anklickbare Zitate zu Ihren Quellen
+- Quellenbasierte Recherche und Fragen
+- [Claude Sonnet 5.5 (Anthropic)](https://claude.ai)
+- Zitate verlangen und prüfen
+- Quellenübergreifende Synthese, Argumentation
+- [GPT-6.2 Sol (OpenAI)](https://chatgpt.com)
+- Zitate verlangen und prüfen
+- [Gemini 3.1 Pro (Google)](https://gemini.google.com)
+- Zitate verlangen und prüfen
+- Über 138 Mio. wissenschaftliche Arbeiten
+- Modellvergleich: Quelltreue, Kontext und Preis (2026)
+- Halluzinationsrate (Vectara)
+- Fragen zu eigenen Quellen
+- Preis je 1 Mio. Input-Token
+- 2 US$ (bis 200K; dann 4 US$)
+- Fremdwissen kann einfließen
+- API-Listenpreise in US-Dollar, 13. Dezember 2026: [OpenAI](https://developers.openai.com/api/docs/pricing), [Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview), [Google](https://ai.google.dev/gemini-api/docs/pricing). Die Halluzinationsraten gelten für das in der Zelle gena
+- Der strukturierte Prompt liefert ein Dokument, das direkt in einem Briefing verwendet werden kann. Der offene Prompt liefert einen Erzählabsatz, der Segmentdaten auslässt und Prognoseanpassungen verbirgt.
+- Bei Kontextfenstern von rund 1 Mio. Token passen viele Einzeldokumente ohne Chunking hinein. Nötig bleibt es bei größeren Dokumentmengen, bei lokalen Modellen mit kleinerem Fenster und bei langen Dokumenten, in denen Modelle [Informationen in der Mitte übersehen](https://arxiv.org/abs/2307.03172) kö
+- **Überschreitet ein Dokument das Kontextfenster, teilen Sie es in Segmente (zum Beispiel 500–2.000 Token), fassen jedes zusammen und dann die Zusammenfassungen.** Bei klarer Gliederung an den Überschriften trennen, bei Transkripten und E-Mail-Verläufen nach Absätzen.
+- Drei gängige Muster: **Stuff** gibt den ganzen Text in einen Prompt; **Map-Reduce** fasst Abschnitte einzeln zusammen und führt die Ergebnisse zusammen; **Refine** erstellt eine Zusammenfassung und ergänzt sie Abschnitt für Abschnitt.
+- Lokale Modelle starten oft mit kleinem Fenster: [Ollama nutzt standardmäßig](https://docs.ollama.com/context-length) 4k Token unter 24 GiB VRAM, 32k von 24 bis 48 GiB und 256k ab 48 GiB. Erhöhen Sie den Wert vor langen Dokumenten.
+- Ein großes Kontextfenster garantiert nicht, dass jede Passage gleich viel Aufmerksamkeit erhält. Fassen Sie kritische Dokumente abschnittsweise zusammen und kombinieren Sie dann die Teilergebnisse.
+- **Iterative Zusammenfassung — eine initiale Zusammenfassung generieren und sie mit einem zweiten gezielten Prompt verfeinern — hilft, Auslassungen zu finden, die ein einzelner Durchlauf hinterlässt.**
+- **Ja, KI-Modelle halluzinieren beim Zusammenfassen: Sie können eine Zahl ändern, Fremdwissen einfügen oder einen wichtigen Punkt weglassen, selbst wenn die Quelle im Prompt steht.**
+- Ein Sprachmodell erzeugt wahrscheinliche nächste Token, statt geprüfte Fakten nachzuschlagen, und kann so Quelle und Trainingswissen vermischen. Das gehört zu den grundlegenden [KI-Grenzen](/de/prompt-engineering/ai-limitations-what-llms-cant-do), die Ihr Ablauf einplanen muss.
+- Eine [Arbeit von Xu, Jain und Kankanhalli (2024)](https://arxiv.org/abs/2401.11817) argumentiert, dass sich Halluzinationen großer Sprachmodelle nicht vollständig beseitigen lassen.
+- Eine [Arbeit in Scientific Reports (2025)](https://www.nature.com/articles/s41598-025-31075-1) von Liu et al. schlägt mit Question-Answer Generation, Sorting and Evaluation (Q-S-E) ein Verfahren vor, das Halluzinationen schrittweise erkennt und korrigiert, getestet mit CNN/Daily Mail, PubMed und ArX
+- Stimmen zwei Modelle überein, steigt die Verlässlichkeit, bewiesen ist die Aussage damit nicht, denn beide können denselben Fehler machen. Prüfen Sie wichtige Zahlen an der Quelle.
+- Hängt vom Bewertungsmodell ab
+- Für Produktions-Dokumenten-Pipelines liefert die Kombination aus HHEM-Treue-Scoring und einem Vollständigkeitscheck (enthält die Zusammenfassung alle wesentlichen Aussagen der Quelle?) ein vollständigeres Qualitätssignal als jede Prüfung allein.
+- Nach der DSGVO braucht die Übermittlung personenbezogener Daten an eine Cloud-API in der Regel einen Auftragsverarbeitungsvertrag (Art. 28), und Übermittlungen außerhalb des EWR brauchen eine Rechtsgrundlage (Kapitel V). Ein Modell auf eigener Hardware, etwa ein offenes [Mistral](https://mistral.ai)
+- Chinas [Regeln zur Kennzeichnung KI-generierter Inhalte](https://www.chinalawtranslate.com/en/ai-labeling/) gelten seit dem 1. September 2025 und verpflichten erfasste Online-Dienste, KI-generierte Inhalte einschließlich Text zu kennzeichnen. Prüfen Sie vor einer Veröffentlichung, ob Ihr Dienst daru
+- In Japan veröffentlichen METI und das Ministerium für Innere Angelegenheiten und Kommunikation die AI Guidelines for Business. Wer Dokumente im Haus behalten will, kann ein offenes Modell wie Qwen3 8B mit Ollama betreiben.
+- Offene Prompts verwenden („Fasse das zusammen") ohne Formatvorgaben — liefert generische Absätze, die wichtige Datenpunkte auslassen
+- Zusammenfassungen ohne Stichprobenprüfung vertrauen — KI-Modelle können Tabellen, Zahlen und Daten falsch wiedergeben; immer 10–20 % der extrahierten Zahlen mit dem Original abgleichen
+- Temperature bei Extraktionsaufgaben unnötig hoch setzen: Niedrige Werte liefern gleichmäßigere Ausgaben, verhindern Halluzinationen aber nicht
+- Lange Dokumente ungeprüft in einem Durchlauf verarbeiten: Wird das Kontextfenster überschritten, kann Inhalt fehlen; prüfen Sie die Länge und nutzen Sie bei Bedarf Chunking
+- **Tool je nach Quellentyp und Extraktionsstruktur auswählen.** Gemini Notebook für eigene PDFs oder Dokumente verwenden, Elicit für wissenschaftliche Artikel mit strukturierten Feldern (Methodik, Stichprobengröße, Ergebnisse) und Perplexity für Echtzeit-Web-Zusammenfassungen. Für Text-zu-Tabelle-Ext
+- Halluziniert KI, wenn sie Dokumente zusammenfasst?
+- Ja. Auch mit der Quelle im Prompt kann ein Modell eine Zahl ändern, Fremdwissen einfügen oder einen wichtigen Punkt weglassen. Im Vectara-Leaderboard vom 30. November 2026 mit über 7.700 Dokumenten liegt die niedrigste gelistete Rate bei 1,8 %, mehrere große aktuelle Modelle liegen zwischen 6 % und 
+- Extraktive Zusammenfassung übernimmt Sätze unverändert aus der Quelle und fügt keinen neuen Text hinzu, die Auswahl kann aber Kontext verlieren. Abstraktive Zusammenfassung formuliert neu und verdichtet: Sie liest sich besser, kann aber verzerren. Extraktiv für Rechts- und Compliance-Wortlaut, abstr
+- Im Vectara-Leaderboard vom 30. November 2026 steht finix_s1_32b (Ant Group) mit 1,8 % vorn, dahinter GPT-5.4 nano mit 3,1 % und Gemini 2.5 Flash-Lite mit 3,3 %. Von den großen aktuellen Modellen liegt GPT-6 Sol bei 6,5 %, Claude Opus 5.5 bei 9,9 % und Gemini 3.1 Pro Preview bei 10,4 %. Bei Ihren Dok
+- Wie viel Text können KI-Zusammenfassungstools auf einmal verarbeiten?
+- Per API fasst GPT-6.2 Sol 1,05 Mio. Token, Claude Sonnet 5.5 und Gemini 3.1 Pro rund 1 Mio. Laut Anthropic entspricht 1 Mio. Token beim aktuellen Tokenizer etwa 555.000 Wörtern. Gemini Notebook (früher NotebookLM) nimmt bis 500.000 Wörter je Quelle und ohne KI-Abo 50 Quellen an. Chat-Apps und lokale
+- Ist Gemini Notebook (früher NotebookLM) oder Claude besser zum Zusammenfassen von Dokumenten?
+- Beide erfüllen unterschiedliche Zwecke. Gemini Notebook arbeitet mit Ihren hochgeladenen Quellen und verknüpft Aussagen damit, gut zum Prüfen, was in Dokumenten steht. Claude ist ein allgemeines Modell, flexibler für Synthese und Argumentation, kann aber Trainingswissen einmischen. Für Nachvollziehb
+- Wie verringere ich Halluzinationen in KI-Zusammenfassungen?
+- (1) Anweisen: „Fasse nur das folgende Dokument zusammen; füge kein externes Wissen hinzu." (2) Temperature niedrig halten, wo das Modell das erlaubt. (3) Zu jeder Aussage die Quellstelle verlangen und prüfen. (4) Mit einem zweiten Modell abgleichen, um Prüfstellen zu finden. Das senkt das Risiko, be
+- Chunking teilt ein Dokument in Segmente, fasst jedes zusammen und kombiniert die Ergebnisse. Nutzen Sie es, wenn das Dokument das Kontextfenster übersteigt, das lokal viel kleiner sein kann als die rund 1 Mio. Token großer Cloud-Modelle, oder wenn ein Durchlauf Inhalte übersieht. Trennen Sie möglich
+- Was sind ROUGE und BERTScore, und welche Metrik sollte ich nutzen?
+- ROUGE misst die Überlappung von Wortfolgen mit einer Referenz und ignoriert Bedeutung und Faktentreue. BERTScore vergleicht Embeddings und erkennt ähnliche Bedeutung. Keine der beiden belegt, dass eine Zusammenfassung stimmt. Ergänzen Sie einen Treuetest wie HHEM, der prüft, ob Aussagen durch die Qu
+- Kann KI Dokumente in anderen Sprachen als Englisch zusammenfassen?
+- Ja, große aktuelle Modelle und viele offene Modelle beherrschen auch Deutsch und andere Sprachen, die Qualität schwankt aber je nach Sprache und Modell. Testen Sie mit eigenen Dokumenten und lassen Sie Namen, Zahlen und Verneinungen prüfen.
+- Muss ich bei KI-Zusammenfassungen die DSGVO beachten?
+- Ja, sobald personenbezogene Daten verarbeitet werden. Bei einer Cloud-API braucht es in der Regel einen Auftragsverarbeitungsvertrag nach Art. 28 und eine Grundlage für Übermittlungen außerhalb des EWR. Ein lokales Modell gibt Dokumente nicht an einen Modellanbieter weiter, andere Pflichten bleiben 
+- Welches Zusammenfassungstool passt für Mittelstand und Unternehmen?
+- Gehen Sie von den Dokumenten aus. Für nachvollziehbare Antworten zu festen Quellen Gemini Notebook testen; für Fachartikel Elicit; für automatische Abläufe eine Modell-API mit strukturierter Ausgabe; für Daten, die im Haus bleiben müssen, ein lokales Modell. Prüfen Sie jedes an Beispielen, deren ric
+- [Vectara: Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — Leaderboard-Daten (30. November 2026)
+- [Liu et al., Scientific Reports](https://www.nature.com/articles/s41598-025-31075-1) — iteratives Verfahren zum Erkennen und Korrigieren von Halluzinationen (Scientific Reports, 2025)
+- [Xu, Jain, Kankanhalli: Hallucination is Inevitable](https://arxiv.org/abs/2401.11817) — warum sich Halluzinationen nicht vollständig beseitigen lassen (2024)
+- [Liu et al.: Lost in the Middle](https://arxiv.org/abs/2307.03172) — wie die Position in langen Eingaben wirkt
+- [SEI/CMU: Evaluating LLMs for Text Summarization](https://www.sei.cmu.edu/blog/evaluating-llms-for-text-summarization-introduction/) — Rahmen zur Bewertung von LLM-Zusammenfassungen
+- [Google: Gemini Notebook Help](https://support.google.com/notebooklm/answer/16213268) — Quellenlimits je Tarif
+- [Anthropic: Models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — aktuelle Modelle und Preise
+- [Ollama: Context length](https://docs.ollama.com/context-length) — Standard-Kontextlänge nach VRAM
+- [China Law Translate: AI labelling measures](https://www.chinalawtranslate.com/en/ai-labeling/) — chinesische Kennzeichnungsregeln für KI-Inhalte
+- Extrae y resume documentos con IA: ¿qué método usar?
+- La IA resume de dos formas: extractiva (copia frases de la fuente) o abstractiva (las reescribe). La elección depende del documento, y todo resumen abstractivo debe comprobarse contra la fuente.
+- **Usa el resumen extractivo cuando el texto no puede cambiar y el abstractivo cuando necesitas una síntesis legible. La IA alucina al resumir: comprueba las afirmaciones clave en la fuente.**
+- Resumen extractivo o abstractivo con IA: cuál usar en documentos legales, financieros y de investigación, cuánto alucinan los modelos y plantillas.
+- Resumen extractivo o abstractivo: ¿cuál deberías usar?
+- Extractivo frente a abstractivo: tasas de alucinación del ranking de Vectara, comparación de modelos, plantillas de prompts y métodos de chunking.
+- Ranking de Vectara (30 de noviembre de 2026): la menor tasa de alucinación listada es 1,8 % (finix_s1_32b) con más de 7.700 documentos
+- En el mismo ranking: GPT-6 Sol 6,5 %, Claude Opus 5.5 9,9 %, Gemini 3.1 Pro Preview 10,4 %
+- Ventanas de contexto: GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.1 Pro admiten cerca de 1M de tokens por API
+- Gemini Notebook (antes NotebookLM): hasta 500.000 palabras por fuente y 50 fuentes sin plan de IA
+- El resumen extractivo no añade texto nuevo, pero puede omitir contexto importante
+- El resumen abstractivo se lee mejor, pero puede afirmar cosas que la fuente no dice
+- ¿Cuáles son los dos tipos de resumen con IA y cuándo usar cada uno?
+- ¿Qué modelo de IA tiene la menor tasa de alucinación para el resumen?
+- ¿Cómo se comparan Gemini Notebook, Claude, GPT-6.2 Sol y Gemini?
+- Comparación de modelos: fidelidad, contexto y precio (2026)
+- Cómo escribir prompts de extracción y resumen
+- ¿Cuáles son los 5 componentes de un prompt de extracción efectivo?
+- ¿Cómo es un prompt de resumen bien estructurado?
+- ¿Cómo manejas documentos que superan el context window?
+- Cómo usar el resumen iterativo
+- #how-to-extract-and-summarise
+- Usa resumen extractivo en documentos legales, de cumplimiento y de redacción exacta; abstractivo con LLM en síntesis de investigación y textos para dirección
+- La IA alucina al resumir: en el ranking de Vectara (30 de noviembre de 2026) la menor tasa listada es 1,8 % y Claude Opus 5.5 está en 9,9 %
+- Gemini Notebook (antes NotebookLM) responde a partir de tus fuentes con citas en las que se puede hacer clic, lo que agiliza la comprobación
+- Un artículo de investigación de 2024 sostiene que las alucinaciones no pueden eliminarse del todo en los grandes modelos de lenguaje: mantén un paso de verificación
+- Si un documento supera la ventana de contexto, dividirlo por secciones o temas suele dar la síntesis más coherente
+- GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.1 Pro admiten cerca de 1M de tokens por API; muchas instalaciones locales empiezan con mucho menos
+- El resumen extractivo selecciona frases literales del original y no añade afirmaciones nuevas, aunque la selección puede perder contexto; el resumen abstractivo reescribe el material con palabras nuevas, se lee mejor pero puede distorsionarlo.
+- El resumen extractivo — usado por herramientas como Scholarcy — clasifica oraciones por frecuencia de palabras clave, posición y densidad de información, luego reproduce las oraciones con mejor puntuación sin modificarlas. Como no se genera texto nuevo, no añade afirmaciones, aunque una mala selecci
+- Puede distorsionar; varía según modelo y tarea
+- En una frase: extractivo cuando no puede cambiar ni una palabra; abstractivo cuando el resultado debe ser legible y utilizable sin mucha edición.
+- **Para respuestas con citas sobre tus propios documentos está Gemini Notebook; los modelos generales como Claude, GPT y Gemini son más flexibles para sintetizar y reescribir.**
+- El [ranking de alucinaciones de Vectara](https://github.com/vectara/hallucination-leaderboard) pide a cada modelo resumir documentos usando solo sus hechos y puntúa el resultado con su modelo de evaluación HHEM. Su tabla del 30 de noviembre de 2026 abarca más de 7.700 documentos.
+- Las tasas valen para ese conjunto de prueba, no para tus documentos. Versiones anteriores usaban otro conjunto de datos, así que las cifras antiguas inferiores al 1 % no son comparables.
+- **La menor tasa listada:** finix_s1_32b (Ant Group) con 1,8 %, seguido de GPT-5.4 nano con 3,1 % y Gemini 2.5 Flash-Lite con 3,3 %
+- **Modelos grandes actuales:** GPT-6 Sol 6,5 %, Claude Opus 5.5 9,9 %, Gemini 3.1 Pro Preview 10,4 %
+- **No listados el 30 de noviembre de 2026:** GPT-6.2 Sol y Claude Sonnet 5.5; no les atribuyas la tasa de otro modelo
+- ¿Cómo se comparan Gemini Notebook, Claude, GPT-6.2 Sol y Gemini?
+- [Gemini Notebook (Google)](https://notebook.google.com)
+- 500.000 palabras por fuente; 50 fuentes sin plan
+- Citas enlazadas a tus fuentes
+- Revisión y preguntas sobre fuentes
+- [Claude Sonnet 5.5 (Anthropic)](https://claude.ai)
+- Pide citas y compruébalas
+- Síntesis entre fuentes, razonamiento
+- [GPT-6.2 Sol (OpenAI)](https://chatgpt.com)
+- Pide citas y compruébalas
+- [Gemini 3.1 Pro (Google)](https://gemini.google.com)
+- Pide citas y compruébalas
+- Análisis de grandes colecciones
+- Más de 138M de artículos académicos
+- Comparación de modelos: fidelidad, contexto y precio (2026)
+- 500.000 palabras por fuente
+- Tasa de alucinación (Vectara)
+- Resúmenes generales y breves
+- Síntesis entre documentos
+- Preguntas sobre tus fuentes
+- Precio por 1M tokens de entrada
+- 2 US$ (hasta 200K; luego 4 US$)
+- Entradas largas más caras
+- Puede colar saber externo
+- Precios de lista de API en dólares estadounidenses, 13 de diciembre de 2026: [OpenAI](https://developers.openai.com/api/docs/pricing), [Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview), [Google](https://ai.google.dev/gemini-api/docs/pricing). Cada tasa de alucinación corr
+- Una instrucción clave para cualquier prompt de resumen es: "No añadas conocimiento externo. Resume solo desde el documento proporcionado." En las pruebas de PromptQuorum, esta única constraint redujo la alucinación del ~5 % a menos del 1 % en todos los modelos.
+- El prompt estructurado produce un documento directamente utilizable en una presentación. El prompt abierto produce un párrafo narrativo que omite datos por segmento y entierra los cambios de guía.
+- Con ventanas de contexto de cerca de 1M de tokens, muchos documentos caben sin dividirlos. El chunking sigue siendo útil con colecciones más grandes, con modelos locales de ventana pequeña y con documentos largos donde los modelos pueden [perder información del medio](https://arxiv.org/abs/2307.0317
+- **Si un documento supera la ventana de contexto, divídelo en fragmentos (por ejemplo de 500 a 2.000 tokens), resume cada uno y después resume los resúmenes.** Con secciones claras, corta por los títulos; en transcripciones y correos, por párrafos.
+- Tres patrones habituales: **Stuff** mete todo el texto en un prompt; **Map-Reduce** resume los fragmentos por separado y une los resultados; **Refine** crea un resumen y lo actualiza fragmento a fragmento.
+- Los modelos locales suelen empezar con una ventana pequeña: [Ollama usa por defecto](https://docs.ollama.com/context-length) 4k tokens con menos de 24 GiB de VRAM, 32k entre 24 y 48 GiB y 256k desde 48 GiB; auméntala antes de resumir documentos largos.
+- Una ventana grande no garantiza que todos los pasajes reciban la misma atención. En documentos críticos, resume las secciones por separado y luego combina los resúmenes.
+- **El resumen iterativo, un primer resumen seguido de un segundo prompt dirigido, ayuda a detectar omisiones que una sola pasada deja.**
+- La estructura en dos pasos:
+- **Prompt inicial:** "Resume los argumentos, datos y conclusiones principales del documento. Señala lo que no tengas claro."
+- **Prompt de refinamiento:** "Revisa tu resumen. Identifica las afirmaciones que están en el documento pero faltan en tu resumen. Añádelas ahora."
+- **Sí, los modelos de IA alucinan al resumir: pueden cambiar una cifra, añadir conocimiento externo u omitir un punto clave, incluso con la fuente en el prompt.**
+- Un modelo de lenguaje genera los tokens más probables en lugar de consultar hechos verificados, y puede mezclar la fuente con lo aprendido. Es una de las [limitaciones de la IA](/es/prompt-engineering/ai-limitations-what-llms-cant-do) que tu flujo debe prever.
+- Un [artículo de Xu, Jain y Kankanhalli (2024)](https://arxiv.org/abs/2401.11817) sostiene que las alucinaciones de los grandes modelos de lenguaje no pueden eliminarse por completo.
+- **Alucinación de contexto mixto**: se combinan hechos de la fuente con hechos del entrenamiento
+- **Información omitida**: se pierden afirmaciones clave situadas en partes poco visibles
+- **Inconsistencia factual**: una cifra o fecha contradice la fuente
+- **Información irrelevante**: se añade contexto que no está en la fuente
+- Un [artículo de 2025 en Scientific Reports](https://www.nature.com/articles/s41598-025-31075-1) (Liu et al.) propone un método de generación, ordenación y evaluación de preguntas y respuestas (Q-S-E) que detecta y corrige alucinaciones de forma iterativa, probado con CNN/Daily Mail, PubMed y ArXiv. 
+- Que dos modelos coincidan aumenta la confianza, pero no demuestra nada, porque ambos pueden cometer el mismo error. Comprueba las cifras importantes en la fuente.
+- Para workflows de documentos en producción, combina la puntuación de fidelidad HHEM con una verificación de completitud para una señal de calidad más completa.
+- Requiere referencia; costosa
+- Cobertura, relevancia, fluidez
+- Según el RGPD, enviar datos personales a una API en la nube suele requerir un contrato de encargo del tratamiento (art. 28), y las transferencias fuera del EEE necesitan una base legal (capítulo V). Un modelo en tu propio hardware, como un modelo abierto de [Mistral](https://mistral.ai), evita envia
+- Las [medidas de China sobre etiquetado de contenido generado por IA](https://www.chinalawtranslate.com/en/ai-labeling/), en vigor desde el 1 de septiembre de 2025, obligan a los servicios en línea afectados a etiquetar ese contenido, incluido el texto. Comprueba si tu servicio está incluido antes de
+- En Japón, el METI y el Ministerio del Interior y Comunicaciones publican las AI Guidelines for Business. Quien quiera que los documentos no salgan de la empresa puede ejecutar un modelo abierto como Qwen3 8B con Ollama.
+- Para documentos legales, contratos y documentos regulatorios, usa siempre resumen extractivo o herramientas como Gemini Notebook con citas fuente.
+- how-to-extract-and-summarise
+- **Elige tu herramienta según el tipo de fuente.** Usa Gemini Notebook para PDFs y documentos, Elicit para artículos académicos con campos estructurados (metodología, tamaño de muestra, resultados), y Perplexity para resumen en tiempo real de la web.
+- **Define tu esquema de extracción de antemano.** Dile al modelo exactamente qué columnas o campos necesitas y el tipo de dato de cada uno. Ejemplo: Devuelve como array JSON con claves: autor (string), año (entero), hallazgo (texto máx 200 chars), confianza (enum: high/medium/low).
+- **Establece Temperature a 0,1–0,3.** Las temperatures más bajas producen salidas más deterministas y consistentes. Reserva las temperatures más altas solo para hacer brainstorming de interpretaciones alternativas de material fuente ambiguo.
+- **Divide los documentos grandes en múltiples pasadas.** Para PDFs de 100+ páginas, extrae secciones de 25 páginas a la vez, almacenando los resultados en un formato estructurado. Esto evita el desbordamiento del context window y hace que los errores sean más fáciles de detectar y corregir.
+- **Verifica las extracciones clave con la fuente.** Verifica al azar el 10–20 % de los datos extraídos con el documento original. Los modelos de IA pueden alucinara o leer mal datos estructurados, especialmente de tablas con celdas combinadas o formato poco claro.
+- ¿Alucina la IA al resumir documentos?
+- Sí. Incluso con la fuente en el prompt, un modelo puede cambiar una cifra, añadir conocimiento externo u omitir un punto clave. En el ranking de Vectara del 30 de noviembre de 2026, con más de 7.700 documentos, la menor tasa listada es 1,8 % y varios modelos grandes actuales están entre el 6 % y el 
+- ¿Qué diferencia hay entre el resumen extractivo y el abstractivo?
+- El extractivo copia frases de la fuente sin reformularlas, así que no añade texto nuevo, aunque la selección puede perder contexto. El abstractivo escribe frases nuevas que condensan: se lee mejor pero puede distorsionar. Usa el extractivo en textos legales y de cumplimiento, y el abstractivo en res
+- En el ranking de Vectara del 30 de noviembre de 2026 la menor tasa listada es la de finix_s1_32b (Ant Group), 1,8 %, seguida de GPT-5.4 nano (3,1 %) y Gemini 2.5 Flash-Lite (3,3 %). Entre los modelos grandes actuales, GPT-6 Sol está en 6,5 %, Claude Opus 5.5 en 9,9 % y Gemini 3.1 Pro Preview en 10,4
+- ¿Cuánto texto pueden procesar a la vez las herramientas de resumen?
+- Por API, GPT-6.2 Sol admite 1,05M de tokens, y Claude Sonnet 5.5 y Gemini 3.1 Pro cerca de 1M. Según Anthropic, 1M de tokens son unas 555.000 palabras con su tokenizador actual. Gemini Notebook (antes NotebookLM) acepta hasta 500.000 palabras por fuente y 50 fuentes sin plan de IA. Las apps de chat 
+- ¿Es mejor Gemini Notebook (antes NotebookLM) o Claude para resumir documentos?
+- Cubren necesidades distintas. Gemini Notebook trabaja con las fuentes que subes y enlaza las afirmaciones con ellas, útil para comprobar qué dicen los documentos. Claude es un modelo general, más flexible para sintetizar y argumentar, pero puede mezclar conocimiento de entrenamiento. El primero para
+- ¿Cómo reducir las alucinaciones en los resúmenes?
+- (1) Indica: "Resume solo el documento siguiente; no añadas conocimiento externo". (2) Mantén baja la temperature cuando el modelo lo permita. (3) Pide el pasaje de origen de cada afirmación y compruébalo. (4) Compara con un segundo modelo para localizar qué revisar. Así baja el riesgo, pero no desap
+- ¿Qué es el chunking y cuándo usarlo?
+- El chunking divide un documento en fragmentos, resume cada uno y combina los resúmenes. Úsalo cuando el documento supera la ventana de contexto, que en local puede ser mucho menor que el cerca de 1M de tokens de los grandes modelos en la nube, o cuando una sola pasada omite contenido. Corta por los 
+- ¿Qué son ROUGE y BERTScore y qué métrica usar?
+- ROUGE mide la coincidencia de secuencias de palabras con un resumen de referencia e ignora el significado y la exactitud. BERTScore compara embeddings y capta significados parecidos. Ninguna demuestra que un resumen sea cierto. Añade una prueba de fidelidad como HHEM, que comprueba si la fuente resp
+- ¿Puede la IA resumir documentos en otros idiomas?
+- Sí, los grandes modelos actuales y muchos modelos abiertos manejan español y otros idiomas, pero la calidad varía según el idioma y el modelo. Prueba con tus documentos y haz que alguien revise nombres, cifras y negaciones.
+- ¿Puedo enviar documentos confidenciales o personales a una IA?
+- Comprueba antes la base legal y las condiciones de datos del proveedor. Con el RGPD, una API en la nube suele requerir un contrato de encargo y una base para transferencias fuera del EEE. Un modelo local no envía los documentos a un proveedor de modelos, pero las demás obligaciones siguen. No es ase
+- ¿Qué herramienta de resumen debería elegir una empresa?
+- Parte de los documentos. Para respuestas trazables sobre fuentes fijas, prueba Gemini Notebook; para artículos académicos, Elicit; para flujos automáticos, una API de modelo con salida estructurada; para datos que no pueden salir, un modelo local. Prueba cada opción con una muestra cuyas respuestas 
+- [Vectara: Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — datos del ranking (30 de noviembre de 2026)
+- [Liu et al., Scientific Reports](https://www.nature.com/articles/s41598-025-31075-1) — método iterativo para detectar y corregir alucinaciones (Scientific Reports, 2025)
+- [Xu, Jain, Kankanhalli: Hallucination is Inevitable](https://arxiv.org/abs/2401.11817) — por qué no pueden eliminarse del todo las alucinaciones (2024)
+- [Liu et al.: Lost in the Middle](https://arxiv.org/abs/2307.03172) — cómo influye la posición en entradas largas
+- [SEI/CMU: Evaluating LLMs for Text Summarization](https://www.sei.cmu.edu/blog/evaluating-llms-for-text-summarization-introduction/) — marco para evaluar resúmenes de LLM
+- [Google: Gemini Notebook Help](https://support.google.com/notebooklm/answer/16213268) — límites de fuentes por plan
+- [Anthropic: Models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — modelos y precios actuales
+- [Ollama: Context length](https://docs.ollama.com/context-length) — longitud de contexto por defecto según VRAM
+- [China Law Translate: AI labelling measures](https://www.chinalawtranslate.com/en/ai-labeling/) — normas chinas de etiquetado de contenido de IA
+- يلخّص الذكاء الاصطناعي بطريقتين: استخراجية (تنقل جملًا من المصدر) وتجريدية (تعيد صياغتها). يعتمد الاختيار على نوع الوثيقة، ويجب مطابقة كل ملخص تجريدي مع المصدر.
+- **استخدم التلخيص الاستخراجي عندما لا يجوز تغيير الصياغة، والتجريدي عندما تحتاج إلى خلاصة سهلة القراءة. الذكاء الاصطناعي يهلوس عند التلخيص أيضًا، فتحقق من النقاط المهمة في المصدر.**
+- التلخيص الاستخراجي أم التجريدي بالذكاء الاصطناعي؟ أيهما يناسب الوثائق القانونية والمالية والبحثية، ومعدلات الهلوسة، مع نماذج موجّهات.
+- تلخيص استخراجي أم تجريدي: أيهما تستخدم؟
+- الاستخراجي مقابل التجريدي: معدلات الهلوسة من جدول Vectara، ومقارنة النماذج، ونماذج الموجّهات، وطرق التقطيع.
+- جدول Vectara (30 نوفمبر 2026): أدنى معدل هلوسة مدرج 1.8% (finix_s1_32b) على أكثر من 7,700 وثيقة
+- في الجدول نفسه: GPT-6 Sol ‏6.5%، وClaude Opus 5.5 ‏9.9%، وGemini 3.1 Pro Preview ‏10.4%
+- نوافذ السياق: GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.1 Pro تقبل نحو مليون رمز عبر API
+- Gemini Notebook (‏NotebookLM سابقًا): حتى 500,000 كلمة لكل مصدر و50 مصدرًا دون اشتراك ذكاء اصطناعي
+- الملخص الاستخراجي لا يضيف نصًا جديدًا، لكنه قد يُسقط سياقًا مهمًا
+- الملخص التجريدي أسهل قراءة، لكنه قد يذكر ما لا يقوله المصدر
+- ما نوعا التلخيص بالذكاء الاصطناعي ومتى تستخدم كلًا منهما؟
+- أي نموذج ذكاء اصطناعي يملك أدنى معدل هلوسة للتلخيص؟
+- كيف تتقارن Gemini Notebook وClaude وGPT-6.2 Sol وGemini؟
+- مقارنة النماذج: الأمانة والسياق والسعر (2026)
+- كيفية كتابة موجّهات الاستخراج والتلخيص
+- ما المكوّنات الخمسة لموجّه استخراج فعّال؟
+- كيف يبدو موجّه التلخيص الجيد التنظيم؟
+- كيف تتعامل مع الوثائق التي تتجاوز نافذة السياق؟
+- كيفية استخدام التلخيص التكراري
+- #how-to-extract-and-summarise
+- استخدم التلخيص الاستخراجي للوثائق القانونية ووثائق الامتثال والنصوص الدقيقة، والتجريدي بالنماذج اللغوية لدمج الأبحاث ومواد الإدارة
+- الذكاء الاصطناعي يهلوس عند التلخيص: في جدول Vectara (30 نوفمبر 2026) أدنى معدل مدرج 1.8%، وClaude Opus 5.5 عند 9.9%
+- يجيب Gemini Notebook (‏NotebookLM سابقًا) من مصادرك المرفوعة مع اقتباسات قابلة للنقر، مما يسرّع التحقق
+- ترى ورقة بحثية من 2024 أن الهلوسة لا يمكن القضاء عليها تمامًا في النماذج اللغوية الكبيرة، فأبقِ خطوة للتحقق
+- إذا تجاوزت الوثيقة نافذة السياق فالتقطيع حسب القسم أو الموضوع يعطي عادةً أكثر النتائج ترابطًا
+- تقبل GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.1 Pro نحو مليون رمز عبر API، بينما تبدأ كثير من الإعدادات المحلية بأقل من ذلك بكثير
+- يختار التلخيص الاستخلاصي جملاً حرفية من المصدر ولا يضيف أقوالاً جديدة، وإن كان الاختيار قد يُسقط السياق؛ أما التلخيص التوليدي فيعيد صياغة المادة بكلمات جديدة، فيقرأ بسلاسة أكبر لكنه قادر على تحريفها.
+- يُصنّف التلخيص الاستخراجي — المستخدم في أدوات مثل Scholarcy — الجمل حسب تكرار الكلمات المفتاحية والموضع وكثافة المعلومات، ثم يعيد إنتاج الجمل الأعلى تقييمًا دون تعديل. ولأنه لا يُولَّد نص جديد فلا تُضاف أقوال جديدة، لكن الاختيار السيئ قد يكون مضللاً. أما التلخيص التجريدي — المستخدم في GPT وClaude وG
+- قد يشوّه؛ يختلف حسب النموذج والمهمة
+- في جملة واحدة: استخرج عندما لا يجوز تغيير كلمة، ولخّص تجريديًا عندما يجب أن يكون الناتج مقروءًا وقابلًا للاستخدام دون تحرير كبير.
+- **للإجابات المدعومة باقتباسات من وثائقك صُمّم Gemini Notebook، أما النماذج العامة مثل Claude وGPT وGemini فأكثر مرونة في الدمج وإعادة الصياغة.**
+- يطلب [جدول الهلوسة من Vectara](https://github.com/vectara/hallucination-leaderboard) من كل نموذج تلخيص وثائق باستخدام حقائقها فقط، ثم يقيّم النتيجة بنموذج التقييم HHEM. يشمل جدولها بتاريخ 30 نوفمبر 2026 أكثر من 7,700 وثيقة.
+- تنطبق المعدلات على مجموعة الاختبار هذه لا على وثائقك. استخدمت الإصدارات السابقة مجموعة بيانات مختلفة، لذلك لا تصح مقارنة الأرقام القديمة دون 1%.
+- **أدنى معدل مدرج:** finix_s1_32b (‏Ant Group) بنسبة 1.8%، ثم GPT-5.4 nano بنسبة 3.1% وGemini 2.5 Flash-Lite بنسبة 3.3%
+- **النماذج الكبيرة الحالية:** GPT-6 Sol ‏6.5%، وClaude Opus 5.5 ‏9.9%، وGemini 3.1 Pro Preview ‏10.4%
+- **غير مدرجة في 30 نوفمبر 2026:** GPT-6.2 Sol وClaude Sonnet 5.5؛ لا تنسب إليها معدل نموذج آخر
+- كيف تتقارن Gemini Notebook وClaude وGPT-6.2 Sol وGemini؟
+- [Gemini Notebook (Google)](https://notebook.google.com)
+- 500 ألف كلمة لكل مصدر؛ 50 مصدرًا دون اشتراك
+- اقتباسات قابلة للنقر من مصادرك
+- مراجعة وأسئلة على المصادر
+- [Claude Sonnet 5.5 (Anthropic)](https://claude.ai)
+- دمج المصادر والاستدلال المعقد
+- [GPT-6.2 Sol (OpenAI)](https://chatgpt.com)
+- [Gemini 3.1 Pro (Google)](https://gemini.google.com)
+- أكثر من 138 مليون بحث أكاديمي
+- مقارنة النماذج: الأمانة والسياق والسعر (2026)
+- السعر لكل مليون رمز إدخال
+- أسعار API المعلنة بالدولار الأمريكي في 13 ديسمبر 2026: [OpenAI](https://developers.openai.com/api/docs/pricing)، [Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview)، [Google](https://ai.google.dev/gemini-api/docs/pricing). كل معدل هلوسة يخص النموذج المذكور في الخلية، وقد يخ
+- من التعليمات الأساسية التي ينبغي إضافتها لأي موجّه تلخيص: "لا تُضف معرفة خارجية. لخّص فقط من الوثيقة المُقدَّمة." في اختبارات PromptQuorum، قلّلت هذه القيد الواحد الهلوسة من ~5٪ إلى أقل من 1٪ عبر جميع النماذج.
+- ينتج الموجّه المنظم وثيقة قابلة للاستخدام مباشرةً في عرض تقديمي. أما الموجّه المفتوح فينتج فقرة سردية تُغفل بيانات الشرائح، وتدفن تغييرات التوجيهات.
+- مع نوافذ سياق تقارب مليون رمز تتسع وثائق كثيرة دون تقطيع. يبقى التقطيع مفيدًا للمجموعات الأكبر، وللنماذج المحلية ذات النوافذ الصغيرة، وللوثائق الطويلة التي قد [تُهمل النماذج وسطها](https://arxiv.org/abs/2307.03172).
+- **إذا تجاوزت الوثيقة نافذة السياق فقسّمها إلى أجزاء (مثلًا 500–2,000 رمز)، ولخّص كل جزء ثم لخّص الملخصات.** اقطع عند العناوين في الوثائق الواضحة، وعند الفقرات في التفريغات والرسائل.
+- ثلاثة أنماط شائعة: **Stuff** يضع النص كله في موجّه واحد؛ و**Map-Reduce** يلخّص الأجزاء منفصلة ثم يدمجها؛ و**Refine** ينشئ ملخصًا ويحدّثه جزءًا بعد جزء.
+- تبدأ النماذج المحلية غالبًا بنافذة صغيرة: [القيمة الافتراضية في Ollama](https://docs.ollama.com/context-length) هي 4k رمز لأقل من 24 GiB من VRAM، و32k بين 24 و48 GiB، و256k من 48 GiB فأكثر، فزدها قبل تلخيص الوثائق الطويلة.
+- النافذة الكبيرة لا تضمن انتباهًا متساويًا لكل مقطع. في الوثائق الحساسة لخّص الأقسام منفصلة ثم اجمعها.
+- **التلخيص التكراري، أي ملخص أول يليه موجّه ثانٍ محدد، يساعد على كشف ما يسقط في المرور الواحد.**
+- **الموجّه الأول:** "لخّص الحجج والبيانات والاستنتاجات الرئيسية في الوثيقة. أشر إلى ما لست متأكدًا منه."
+- **موجّه التحسين:** "راجع ملخصك. حدّد كل ادعاء ورد في الوثيقة وغاب عن الملخص، وأضفه الآن."
+- **نعم، تهلوس نماذج الذكاء الاصطناعي عند التلخيص: قد تغيّر رقمًا أو تضيف معرفة خارجية أو تُسقط نقطة أساسية حتى مع وجود المصدر في الموجّه.**
+- يولّد النموذج اللغوي الرموز التالية الأرجح بدل الرجوع إلى حقائق مُحققة، فقد يخلط المصدر بما تعلمه. وهذا من [حدود الذكاء الاصطناعي](/ar/prompt-engineering/ai-limitations-what-llms-cant-do) التي يجب أن يحسب لها سير عملك حسابًا.
+- ترى [ورقة Xu وJain وKankanhalli (2024)](https://arxiv.org/abs/2401.11817) أن هلوسة النماذج اللغوية الكبيرة لا يمكن القضاء عليها تمامًا.
+- **هلوسة السياق المختلط**: تختلط حقائق المصدر بحقائق من بيانات التدريب
+- **المعلومات المفقودة**: تُسقط ادعاءات مهمة في مواضع أقل بروزًا
+- **التناقض الواقعي**: رقم أو تاريخ يخالف المصدر
+- **معلومات غير ذات صلة**: يُضاف سياق غير موجود في المصدر
+- تقترح [ورقة في Scientific Reports عام 2025](https://www.nature.com/articles/s41598-025-31075-1) (‏Liu وآخرون) طريقة توليد الأسئلة والأجوبة وترتيبها وتقييمها (Q-S-E) لكشف الهلوسة وتصحيحها تكراريًا، واختُبرت على CNN/Daily Mail وPubMed وArXiv. يمكنك عبر PromptQuorum إرسال وثيقة إلى عدة نماذج ومقارنتها،
+- اتفاق نموذجين يرفع الثقة لكنه لا يُثبت صحة الادعاء، فقد يقعان في الخطأ نفسه. تحقق من الأرقام المهمة في المصدر.
+- لسير عمل الوثائق في الإنتاج، اجمع نتيجة الدقة HHEM مع فحص الاكتمال للحصول على إشارة جودة أكثر اكتمالاً.
+- بموجب GDPR يتطلب إرسال البيانات الشخصية إلى API سحابي عادةً عقد معالجة (المادة 28)، ويحتاج النقل خارج المنطقة الاقتصادية الأوروبية إلى أساس قانوني (الفصل الخامس). وفي دول الخليج راجع قوانين حماية البيانات المحلية مثل نظام PDPL السعودي. تشغيل نموذج مفتوح الأوزان مثل [Mistral](https://mistral.ai) على 
+- تُلزم [تدابير الصين لوسم المحتوى المولَّد بالذكاء الاصطناعي](https://www.chinalawtranslate.com/en/ai-labeling/)، السارية منذ 1 سبتمبر 2025، مقدمي الخدمات عبر الإنترنت المشمولين بوسم هذا المحتوى بما فيه النصوص. تأكد من شمول خدمتك قبل النشر هناك.
+- في اليابان تنشر وزارة الاقتصاد والتجارة والصناعة ووزارة الشؤون الداخلية والاتصالات إرشادات AI Guidelines for Business. ولإبقاء الوثائق داخل المؤسسة يمكن تشغيل نموذج مفتوح مثل Qwen3 8B عبر Ollama.
+- للوثائق القانونية والعقود والوثائق التنظيمية، استخدم دائمًا التلخيص الاستخراجي أو أدوات مثل Gemini Notebook مع اقتباسات المصدر.
+- how-to-extract-and-summarise
+- **اختر أداتك وفقًا لنوع المصدر.** استخدم Gemini Notebook للـPDF والوثائق، وElicit للمقالات الأكاديمية ذات الحقول المنظمة (المنهجية، حجم العيّنة، النتائج)، وPerplexity للتلخيص الآني للويب.
+- **حدّد مخطط الاستخراج مسبقًا.** أخبر النموذج بالأعمدة أو الحقول التي تحتاجها تحديدًا ونوع البيانات لكل منها. مثال: أعد كمصفوفة JSON بالمفاتيح: المؤلف (نص)، السنة (عدد صحيح)، النتيجة (نص بحد أقصى 200 حرف)، الثقة (enum: high/medium/low).
+- **اضبط درجة الحرارة على 0.1–0.3.** تُنتج درجات الحرارة المنخفضة مخرجات أكثر حتمية واتساقًا. احتفظ بدرجات الحرارة الأعلى للعصف الذهني حول تفسيرات بديلة للمادة المصدر الغامضة.
+- **قسّم الوثائق الكبيرة على مراحل متعددة.** لملفات PDF تتجاوز 100 صفحة، استخرج أقسامًا من 25 صفحة في كل مرة، مخزّنًا النتائج بصيغة منظمة. هذا يمنع فيض نافذة السياق ويجعل الأخطاء أسهل اكتشافًا وتصحيحًا.
+- **تحقق من الاستخراجات الرئيسية مقارنةً بالمصدر.** تحقق عشوائيًا من 10–20٪ من البيانات المستخرجة مقارنةً بالوثيقة الأصلية. قد تُهلوس نماذج الذكاء الاصطناعي أو تُسيء قراءة البيانات المنظمة، لا سيما من الجداول ذات الخلايا المدمجة أو التنسيق غير الواضح.
+- هل يهلوس الذكاء الاصطناعي عند تلخيص الوثائق؟
+- نعم. حتى مع وجود المصدر في الموجّه قد يغيّر النموذج رقمًا أو يضيف معرفة خارجية أو يُسقط نقطة أساسية. في جدول Vectara بتاريخ 30 نوفمبر 2026 على أكثر من 7,700 وثيقة، أدنى معدل مدرج 1.8%، وعدة نماذج كبيرة حالية بين 6% و11%. تحقق من المهم في المصدر.
+- الاستخراجي ينقل جملًا من المصدر دون إعادة صياغة، فلا يضيف نصًا جديدًا، لكن الاختيار قد يُفقد السياق. والتجريدي يكتب جملًا جديدة تكثّف المحتوى: أسهل قراءة لكنه قد يشوّه. استخدم الاستخراجي للصياغة القانونية، والتجريدي لملخصات الإدارة ودمج الأبحاث.
+- أي نموذج ذكاء اصطناعي يهلوس أقل عند تلخيص الوثائق؟
+- في جدول Vectara بتاريخ 30 نوفمبر 2026 أدنى معدل مدرج لنموذج finix_s1_32b (‏Ant Group) وهو 1.8%، يليه GPT-5.4 nano بنسبة 3.1% وGemini 2.5 Flash-Lite بنسبة 3.3%. ومن النماذج الكبيرة: GPT-6 Sol ‏6.5% وClaude Opus 5.5 ‏9.9% وGemini 3.1 Pro Preview ‏10.4%. وقد يختلف الترتيب على وثائقك.
+- كم من النص تعالج أدوات التلخيص دفعة واحدة؟
+- عبر API يقبل GPT-6.2 Sol ‏1.05 مليون رمز، وClaude Sonnet 5.5 وGemini 3.1 Pro نحو مليون. وتقدّر Anthropic أن مليون رمز يعادل نحو 555,000 كلمة إنجليزية بمرمّزها الحالي. يقبل Gemini Notebook (‏NotebookLM سابقًا) حتى 500,000 كلمة لكل مصدر و50 مصدرًا دون اشتراك. وقد تتيح تطبيقات المحادثة والإعدادات المحل
+- أيهما أفضل لتلخيص الوثائق: Gemini Notebook (‏NotebookLM سابقًا) أم Claude؟
+- الحاجتان مختلفتان. يعمل Gemini Notebook على المصادر التي ترفعها ويربط الادعاءات بها، وهذا مناسب للتحقق مما تقوله الوثائق. أما Claude فنموذج عام أكثر مرونة في الدمج والمحاججة لكنه قد يخلط معرفة التدريب. الأول للتتبع والثاني للتحليل.
+- كيف أقلل الهلوسة في الملخصات؟
+- (1) وجّه النموذج: "لخّص من الوثيقة أدناه فقط ولا تضف معرفة خارجية". (2) أبقِ temperature منخفضة حين يتيح النموذج ذلك. (3) اطلب موضع المصدر لكل ادعاء وتحقق منه. (4) قارن بنموذج ثانٍ لتحديد ما يجب مراجعته. ينخفض الخطر لكنه لا يختفي.
+- ما تقطيع الوثائق ومتى يُستخدم؟
+- التقطيع هو تقسيم الوثيقة وتلخيص كل جزء ثم دمج الملخصات. استخدمه عندما تتجاوز الوثيقة نافذة السياق، وقد تكون محليًا أصغر بكثير من نحو مليون رمز في النماذج السحابية الكبيرة، أو عندما يُسقط المرور الواحد محتوى. اقطع عند العناوين إن وجدت.
+- ما ROUGE وBERTScore، وأي مقياس أستخدم؟
+- يقيس ROUGE تداخل تتابعات الكلمات مع ملخص مرجعي ويتجاهل المعنى والدقة. ويقارن BERTScore التضمينات فيلتقط المعاني المتقاربة. ولا يثبت أي منهما صحة الملخص. أضف فحص أمانة مثل HHEM يتحقق من أن المصدر يدعم الادعاءات، وفحصًا للاكتمال.
+- هل يلخّص الذكاء الاصطناعي وثائق بلغات غير الإنجليزية؟
+- نعم، تتعامل النماذج الكبيرة الحالية وكثير من النماذج المفتوحة مع العربية ولغات أخرى، لكن الجودة تختلف حسب اللغة والنموذج. اختبر على وثائقك وراجع الأسماء والأرقام وصيغ النفي.
+- هل يمكنني إرسال وثائق سرية أو شخصية إلى أداة تلخيص؟
+- تحقق أولًا من الأساس القانوني وشروط بيانات المزوّد. قد تتطلب قوانين حماية البيانات مثل GDPR أو PDPL عقد معالجة وضوابط للنقل إلى الخارج. النموذج المحلي لا يرسل الوثائق إلى مزوّد النموذج، لكن الالتزامات الأخرى تبقى. هذه ليست استشارة قانونية.
+- أي أداة تلخيص يجب أن تختارها الشركة؟
+- ابدأ من الوثائق. لإجابات قابلة للتتبع من مصادر ثابتة جرّب Gemini Notebook؛ وللأبحاث الأكاديمية Elicit؛ وللأتمتة API لنموذج بمخرجات منظمة؛ وللبيانات التي يجب ألا تخرج نموذجًا محليًا. اختبر كلًا منها على عينة تعرف إجاباتها الصحيحة.
+- [Vectara: Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — بيانات الجدول (30 نوفمبر 2026)
+- [Liu et al., Scientific Reports](https://www.nature.com/articles/s41598-025-31075-1) — طريقة تكرارية لكشف الهلوسة وتصحيحها (Scientific Reports، 2025)
+- [Xu, Jain, Kankanhalli: Hallucination is Inevitable](https://arxiv.org/abs/2401.11817) — لماذا لا يمكن القضاء على الهلوسة تمامًا (2024)
+- [Liu et al.: Lost in the Middle](https://arxiv.org/abs/2307.03172) — أثر الموضع في المدخلات الطويلة
+- [SEI/CMU: Evaluating LLMs for Text Summarization](https://www.sei.cmu.edu/blog/evaluating-llms-for-text-summarization-introduction/) — إطار لتقييم ملخصات النماذج اللغوية
+- [Google: Gemini Notebook Help](https://support.google.com/notebooklm/answer/16213268) — حدود المصادر لكل خطة
+- [Anthropic: Models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — النماذج والأسعار الحالية
+- [Ollama: Context length](https://docs.ollama.com/context-length) — طول السياق الافتراضي حسب VRAM
+- [China Law Translate: AI labelling measures](https://www.chinalawtranslate.com/en/ai-labeling/) — قواعد الصين لوسم محتوى الذكاء الاصطناعي
+- Extraia e resuma documentos com IA: qual método usar?
+- A IA resume de duas formas: extrativa (copia frases da fonte) ou abstrativa (reescreve). A escolha depende do documento, e todo resumo abstrativo deve ser conferido com a fonte.
+- **Use o resumo extrativo quando o texto não pode mudar e o abstrativo quando precisar de uma síntese legível. A IA alucina ao resumir: confira as afirmações principais na fonte.**
+- Resumo extrativo ou abstrativo com IA: qual usar em documentos jurídicos, financeiros e de pesquisa, quanto os modelos alucinam e modelos de prompt.
+- Resumo extrativo ou abstrativo: qual você deve usar?
+- Extrativo x abstrativo: taxas de alucinação do ranking da Vectara, comparação de modelos, modelos de prompt e métodos de chunking.
+- Ranking da Vectara (30 de novembro de 2026): a menor taxa de alucinação listada é 1,8% (finix_s1_32b) em mais de 7.700 documentos
+- No mesmo ranking: GPT-6 Sol 6,5%, Claude Opus 5.5 9,9%, Gemini 3.1 Pro Preview 10,4%
+- Janelas de contexto: GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.1 Pro aceitam cerca de 1M de tokens por API
+- Gemini Notebook (antes NotebookLM): até 500.000 palavras por fonte e 50 fontes sem plano de IA
+- O resumo extrativo não acrescenta texto, mas pode omitir contexto importante
+- O resumo abstrativo é mais legível, mas pode afirmar o que a fonte não diz
+- Quais são os dois tipos de resumo com IA e quando usar cada um?
+- Qual modelo de IA tem a menor taxa de alucinação para o resumo?
+- Como Gemini Notebook, Claude, GPT-6.2 Sol e Gemini se comparam?
+- Comparação de modelos: fidelidade, contexto e preço (2026)
+- Como escrever prompts de extração e resumo
+- Quais são os 5 componentes de um prompt de extração eficaz?
+- Como é um prompt de resumo bem estruturado?
+- Como você lida com documentos que excedem o context window?
+- Como usar o resumo iterativo
+- #how-to-extract-and-summarise
+- Use resumo extrativo em documentos jurídicos, de conformidade e de redação exata; abstrativo com LLM em sínteses de pesquisa e textos para a diretoria
+- A IA alucina ao resumir: no ranking da Vectara (30 de novembro de 2026) a menor taxa listada é 1,8% e o Claude Opus 5.5 está em 9,9%
+- O Gemini Notebook (antes NotebookLM) responde a partir das suas fontes com citações clicáveis, o que agiliza a conferência
+- Um artigo de pesquisa de 2024 argumenta que alucinações não podem ser eliminadas por completo em grandes modelos de linguagem: mantenha uma etapa de verificação
+- Se um documento excede a janela de contexto, dividi-lo por seção ou tema costuma dar a síntese mais coerente
+- GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.1 Pro aceitam cerca de 1M de tokens por API; muitas instalações locais começam com bem menos
+- O resumo extrativo seleciona frases literais da fonte e não acrescenta afirmações novas, embora a seleção possa perder contexto; o resumo abstrativo reescreve o material com palavras novas, lê melhor, mas pode distorcê-lo.
+- O resumo extrativo — usado por ferramentas como Scholarcy — classifica frases por frequência de palavras-chave, posição e densidade de informação, depois reproduz as frases com melhor pontuação sem modificá-las. Como nenhum texto novo é gerado, não há afirmações novas, mas uma seleção ruim ainda pod
+- Pode distorcer; varia por modelo e tarefa
+- Em uma frase: extrativo quando nenhuma palavra pode mudar; abstrativo quando o resultado precisa ser legível e utilizável sem muita edição.
+- **Para respostas com citações sobre os seus documentos existe o Gemini Notebook; modelos gerais como Claude, GPT e Gemini são mais flexíveis para sintetizar e reescrever.**
+- O [ranking de alucinações da Vectara](https://github.com/vectara/hallucination-leaderboard) pede que cada modelo resuma documentos usando apenas os fatos deles e pontua o resultado com o modelo de avaliação HHEM. A tabela de 30 de novembro de 2026 reúne mais de 7.700 documentos.
+- As taxas valem para esse conjunto de teste, não para os seus documentos. Versões anteriores usavam outro conjunto de dados, então números antigos abaixo de 1% não são comparáveis.
+- **Menor taxa listada:** finix_s1_32b (Ant Group) com 1,8%, depois GPT-5.4 nano com 3,1% e Gemini 2.5 Flash-Lite com 3,3%
+- **Grandes modelos atuais:** GPT-6 Sol 6,5%, Claude Opus 5.5 9,9%, Gemini 3.1 Pro Preview 10,4%
+- **Não listados em 30 de novembro de 2026:** GPT-6.2 Sol e Claude Sonnet 5.5; não atribua a eles a taxa de outro modelo
+- Como Gemini Notebook, Claude, GPT-6.2 Sol e Gemini se comparam?
+- [Gemini Notebook (Google)](https://notebook.google.com)
+- 500.000 palavras por fonte; 50 fontes sem plano
+- Citações clicáveis das suas fontes
+- Revisão e perguntas sobre fontes
+- [Claude Sonnet 5.5 (Anthropic)](https://claude.ai)
+- Síntese entre fontes, raciocínio
+- [GPT-6.2 Sol (OpenAI)](https://chatgpt.com)
+- [Gemini 3.1 Pro (Google)](https://gemini.google.com)
+- Análise de grandes acervos
+- Mais de 138M de artigos acadêmicos
+- Comparação de modelos: fidelidade, contexto e preço (2026)
+- 500.000 palavras por fonte
+- Taxa de alucinação (Vectara)
+- Perguntas sobre suas fontes
+- Preço por 1M tokens de entrada
+- US$ 2 (até 200K; depois US$ 4)
+- Entradas longas custam mais
+- Pode incluir saber externo
+- Preços de tabela das APIs em dólares americanos, 13 de dezembro de 2026: [OpenAI](https://developers.openai.com/api/docs/pricing), [Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview), [Google](https://ai.google.dev/gemini-api/docs/pricing). Cada taxa de alucinação é do mode
+- Uma instrução essencial para qualquer prompt de resumo é: "Não adicione conhecimento externo. Resuma apenas a partir do documento fornecido." Nos testes do PromptQuorum, essa única restrição reduziu a alucinação de ~5% para menos de 1% em todos os modelos.
+- O prompt estruturado produz um documento diretamente utilizável em uma apresentação. O prompt aberto produz um parágrafo narrativo que omite dados por segmento e enterra as mudanças de orientação.
+- Com janelas de contexto de cerca de 1M de tokens, muitos documentos cabem sem divisão. O chunking continua útil para acervos maiores, modelos locais com janela menor e documentos longos em que os modelos podem [perder informações do meio](https://arxiv.org/abs/2307.03172).
+- **Se um documento excede a janela de contexto, divida-o em trechos (por exemplo de 500 a 2.000 tokens), resuma cada um e depois resuma os resumos.** Com seções claras, corte nos títulos; em transcrições e e-mails, por parágrafos.
+- Três padrões comuns: **Stuff** coloca o texto todo em um prompt; **Map-Reduce** resume os trechos separadamente e une os resultados; **Refine** cria um resumo e o atualiza trecho a trecho.
+- Modelos locais costumam começar com janela pequena: o [Ollama usa por padrão](https://docs.ollama.com/context-length) 4k tokens abaixo de 24 GiB de VRAM, 32k de 24 a 48 GiB e 256k a partir de 48 GiB; aumente antes de resumir documentos longos.
+- Uma janela grande não garante que todos os trechos recebam a mesma atenção. Em documentos críticos, resuma as seções separadamente e depois combine os resumos.
+- **O resumo iterativo, um primeiro resumo seguido de um segundo prompt direcionado, ajuda a achar omissões que uma única passagem deixa.**
+- A estrutura em duas etapas:
+- **Prompt inicial:** "Resuma os principais argumentos, dados e conclusões do documento. Sinalize o que não estiver claro."
+- **Prompt de refinamento:** "Revise o resumo. Identifique afirmações que estão no documento mas faltam no resumo. Acrescente-as agora."
+- **Sim, modelos de IA alucinam ao resumir: podem mudar um número, acrescentar conhecimento externo ou omitir um ponto essencial, mesmo com a fonte no prompt.**
+- Um modelo de linguagem gera os próximos tokens mais prováveis em vez de consultar fatos verificados, e pode misturar a fonte com o que aprendeu. É uma das [limitações da IA](/pt/prompt-engineering/ai-limitations-what-llms-cant-do) que seu fluxo precisa prever.
+- Um [artigo de Xu, Jain e Kankanhalli (2024)](https://arxiv.org/abs/2401.11817) argumenta que as alucinações de grandes modelos de linguagem não podem ser totalmente eliminadas.
+- **Alucinação de contexto misto**: fatos da fonte se misturam a fatos do treinamento
+- **Informação omitida**: afirmações essenciais em partes pouco destacadas ficam de fora
+- **Inconsistência factual**: um número ou data contradiz a fonte
+- **Informação irrelevante**: entra contexto que não está na fonte
+- Um [artigo de 2025 na Scientific Reports](https://www.nature.com/articles/s41598-025-31075-1) (Liu et al.) propõe um método de geração, ordenação e avaliação de perguntas e respostas (Q-S-E) que detecta e corrige alucinações de forma iterativa, testado com CNN/Daily Mail, PubMed e ArXiv. Com o Promp
+- Dois modelos concordarem aumenta a confiança, mas não prova nada, pois ambos podem cometer o mesmo erro. Confira números importantes na fonte.
+- Para workflows de documentos em produção, combine a pontuação de fidelidade HHEM com uma verificação de completude para um sinal de qualidade mais completo.
+- Exige referência; custosa
+- Cobertura, relevância, fluência
+- Depende do modelo avaliador
+- Pela LGPD, enviar dados pessoais a uma API em nuvem exige base legal, contrato claro com o operador e atenção às regras de transferência internacional; na UE, o RGPD pede em geral um contrato de tratamento (art. 28). Um modelo no seu próprio hardware, como um modelo aberto da [Mistral](https://mistr
+- As [medidas da China sobre rotulagem de conteúdo gerado por IA](https://www.chinalawtranslate.com/en/ai-labeling/), em vigor desde 1º de setembro de 2025, obrigam os serviços online abrangidos a rotular esse conteúdo, inclusive texto. Verifique se o seu serviço se enquadra antes de publicar lá.
+- No Japão, o METI e o Ministério do Interior e das Comunicações publicam as AI Guidelines for Business. Quem quer manter os documentos na empresa pode rodar um modelo aberto como o Qwen3 8B com o Ollama.
+- Para documentos jurídicos, contratos e documentos regulatórios, use sempre resumo extrativo ou ferramentas como Gemini Notebook com citações-fonte.
+- how-to-extract-and-summarise
+- **Escolha sua ferramenta de acordo com o tipo de fonte.** Use Gemini Notebook para PDFs e documentos, Elicit para artigos acadêmicos com campos estruturados (metodologia, tamanho da amostra, resultados), e Perplexity para resumo em tempo real da web.
+- **Defina seu esquema de extração com antecedência.** Diga ao modelo exatamente quais colunas ou campos você precisa e o tipo de dado de cada um. Exemplo: Retorne como array JSON com chaves: autor (string), ano (inteiro), resultado (texto máx 200 chars), confiança (enum: high/medium/low).
+- **Defina Temperature para 0,1–0,3.** Temperaturas mais baixas produzem saídas mais determinísticas e consistentes. Reserve temperaturas mais altas apenas para brainstorming de interpretações alternativas de material-fonte ambíguo.
+- **Divida documentos grandes em múltiplas passagens.** Para PDFs de 100+ páginas, extraia seções de 25 páginas por vez, armazenando os resultados em um formato estruturado. Isso evita o estouro do context window e torna os erros mais fáceis de detectar e corrigir.
+- **Verifique as extrações principais com a fonte.** Verifique aleatoriamente 10–20% dos dados extraídos com o documento original. Os modelos de IA podem alucinar ou ler mal dados estruturados, especialmente de tabelas com células mescladas ou formatação pouco clara.
+- A IA alucina ao resumir documentos?
+- Sim. Mesmo com a fonte no prompt, um modelo pode mudar um número, acrescentar conhecimento externo ou omitir um ponto essencial. No ranking da Vectara de 30 de novembro de 2026, com mais de 7.700 documentos, a menor taxa listada é 1,8% e vários grandes modelos atuais ficam entre 6% e 11%. Confira o 
+- Qual a diferença entre resumo extrativo e abstrativo?
+- O extrativo copia frases da fonte sem reescrever, então não acrescenta texto, embora a seleção possa perder contexto. O abstrativo escreve frases novas que condensam: é mais legível, mas pode distorcer. Use o extrativo em textos jurídicos e de conformidade e o abstrativo em resumos executivos e sínt
+- No ranking da Vectara de 30 de novembro de 2026 a menor taxa listada é a do finix_s1_32b (Ant Group), 1,8%, seguido do GPT-5.4 nano (3,1%) e do Gemini 2.5 Flash-Lite (3,3%). Entre os grandes modelos atuais, GPT-6 Sol está em 6,5%, Claude Opus 5.5 em 9,9% e Gemini 3.1 Pro Preview em 10,4%. Nos seus d
+- Quanto texto as ferramentas de resumo processam de uma vez?
+- Por API, o GPT-6.2 Sol aceita 1,05M de tokens, e o Claude Sonnet 5.5 e o Gemini 3.1 Pro cerca de 1M. Segundo a Anthropic, 1M de tokens são cerca de 555.000 palavras no tokenizador atual. O Gemini Notebook (antes NotebookLM) aceita até 500.000 palavras por fonte e 50 fontes sem plano de IA. Apps de c
+- Gemini Notebook (antes NotebookLM) ou Claude: qual é melhor para resumir documentos?
+- Atendem necessidades diferentes. O Gemini Notebook trabalha com as fontes enviadas e liga as afirmações a elas, bom para conferir o que os documentos dizem. O Claude é um modelo geral, mais flexível para sintetizar e argumentar, mas pode misturar conhecimento de treinamento. O primeiro para rastreab
+- Como reduzir alucinações em resumos?
+- (1) Instrua: "Resuma apenas o documento abaixo; não acrescente conhecimento externo". (2) Mantenha a temperature baixa quando o modelo permitir. (3) Peça o trecho de origem de cada afirmação e confira. (4) Compare com um segundo modelo para achar o que revisar. O risco diminui, mas não some.
+- O que é chunking e quando usar?
+- O chunking divide um documento em trechos, resume cada um e combina os resumos. Use quando o documento excede a janela de contexto, que localmente pode ser muito menor que os cerca de 1M de tokens dos grandes modelos em nuvem, ou quando uma única passagem omite conteúdo. Corte nos títulos quando hou
+- O que são ROUGE e BERTScore e qual métrica usar?
+- O ROUGE mede a sobreposição de sequências de palavras com um resumo de referência e ignora significado e exatidão. O BERTScore compara embeddings e capta sentidos parecidos. Nenhum prova que um resumo é verdadeiro. Acrescente um teste de fidelidade como o HHEM, que verifica se a fonte sustenta as af
+- A IA resume documentos em outros idiomas?
+- Sim, os grandes modelos atuais e muitos modelos abertos lidam com português e outros idiomas, mas a qualidade varia por idioma e modelo. Teste com os seus documentos e peça que alguém confira nomes, números e negações.
+- Posso enviar documentos confidenciais ou pessoais a uma IA?
+- Verifique antes a base legal e os termos de dados do fornecedor. Com a LGPD ou o RGPD, uma API em nuvem exige base legal, contrato adequado e regras para transferência internacional. Um modelo local não envia os documentos a um fornecedor de modelos, mas as demais obrigações continuam. Não é aconsel
+- Que ferramenta de resumo uma empresa deve escolher?
+- Comece pelos documentos. Para respostas rastreáveis sobre fontes fixas, teste o Gemini Notebook; para artigos acadêmicos, o Elicit; para fluxos automáticos, uma API de modelo com saída estruturada; para dados que não podem sair, um modelo local. Teste cada opção com uma amostra cujas respostas você 
+- [Vectara: Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — dados do ranking (30 de novembro de 2026)
+- [Liu et al., Scientific Reports](https://www.nature.com/articles/s41598-025-31075-1) — método iterativo para detectar e corrigir alucinações (Scientific Reports, 2025)
+- [Xu, Jain, Kankanhalli: Hallucination is Inevitable](https://arxiv.org/abs/2401.11817) — por que as alucinações não podem ser totalmente eliminadas (2024)
+- [Liu et al.: Lost in the Middle](https://arxiv.org/abs/2307.03172) — como a posição em entradas longas influencia
+- [SEI/CMU: Evaluating LLMs for Text Summarization](https://www.sei.cmu.edu/blog/evaluating-llms-for-text-summarization-introduction/) — estrutura para avaliar resumos de LLM
+- [Google: Gemini Notebook Help](https://support.google.com/notebooklm/answer/16213268) — limites de fontes por plano
+- [Anthropic: Models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — modelos e preços atuais
+- [Ollama: Context length](https://docs.ollama.com/context-length) — tamanho de contexto padrão conforme a VRAM
+- [China Law Translate: AI labelling measures](https://www.chinalawtranslate.com/en/ai-labeling/) — regras chinesas de rotulagem de conteúdo de IA
+- L\'IA résume de deux manières : extractive (elle reprend des phrases de la source) ou abstractive (elle reformule). Le bon choix dépend du document, et tout résumé abstractif doit être vérifié sur la source.
+- **Choisissez le résumé extractif quand la formulation ne doit pas changer, l\'abstractif pour une synthèse lisible. L\'IA hallucine aussi en résumant : vérifiez les points clés sur la source.**
+- Résumé extractif ou abstractif par IA : lequel choisir pour vos documents juridiques, financiers et de recherche, taux d\'hallucination et prompts.
+- Résumé extractif ou abstractif : lequel choisir ?
+- Extractif ou abstractif : taux d\'hallucination du classement Vectara, comparaison des modèles, modèles de prompts et méthodes de découpage.
+- Classement Vectara (30 novembre 2026) : le taux d\'hallucination listé le plus bas est de 1,8 % (finix_s1_32b) sur plus de 7 700 documents
+- Même classement : GPT-6 Sol 6,5 %, Claude Opus 5.5 9,9 %, Gemini 3.1 Pro Preview 10,4 %
+- Fenêtres de contexte : GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.1 Pro acceptent environ 1 M de tokens via API
+- Gemini Notebook (ex-NotebookLM) : jusqu\'à 500 000 mots par source, 50 sources sans abonnement IA
+- Le résumé extractif n\'ajoute aucun texte, mais peut omettre un contexte important
+- Le résumé abstractif se lit mieux, mais peut affirmer ce que la source ne dit pas
+- Quels sont les deux types de résumé par IA et quand utiliser chacun ?
+- Quel modèle IA a le taux d\'hallucination le plus bas pour la résumé ?
+- Comment Gemini Notebook, Claude, GPT-6.2 Sol et Gemini se comparent-ils ?
+- Comparaison des modèles : fidélité, contexte et prix (2026)
+- Comment rédiger des prompts d\'extraction et de résumé ?
+- Quels sont les 5 composants d\'un prompt d\'extraction efficace ?
+- À quoi ressemble un prompt de résumé bien structuré ?
+- Comment gérer les documents dépassant la fenêtre de contexte ?
+- Comment la résumé itérative réduit-elle les omissions ?
+- Pourquoi les modèles IA hallucinisent-ils encore dans les résumés et à quelle fréquence ?
+- Quelle métrique mesure la qualité du résumé par IA : ROUGE, BERTScore ou HHEM ?
+- Comment le RGPD, le droit chinois et les directives METI affectent-ils la résumé par IA ?
+- Quelles sont les erreurs les plus courantes en résumé par IA ?
+- Comment extraire et résumer avec l\'IA
+- #how-to-extract-and-summarise
+- Résumé extractif pour les documents juridiques, de conformité et à formulation exacte ; abstractif par LLM pour les synthèses de recherche et notes de direction
+- L\'IA hallucine en résumant : au classement Vectara (30 novembre 2026), le taux listé le plus bas est de 1,8 %, Claude Opus 5.5 est à 9,9 %
+- Gemini Notebook (ex-NotebookLM) répond à partir de vos sources avec des citations cliquables, ce qui accélère la vérification
+- Un article de recherche de 2024 soutient que les hallucinations des grands modèles de langage ne peuvent pas être totalement éliminées : gardez une étape de vérification
+- Quand un document dépasse la fenêtre de contexte, le découper par section ou thème donne en général la synthèse la plus cohérente
+- GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.1 Pro acceptent environ 1 M de tokens via API ; beaucoup d\'installations locales démarrent bien plus bas
+- Le résumé extractif sélectionne des phrases telles quelles dans la source et n\'ajoute aucune affirmation nouvelle, même si la sélection peut perdre du contexte ; le résumé abstractif reformule le contenu avec de nouveaux mots, plus agréable à lire mais susceptible de le déformer.
+- Le résumé extractif — utilisé par des outils comme Scholarcy — classe les phrases par fréquence de mots-clés, position et densité d\'information, puis reproduit les phrases les mieux classées sans modification. Puisqu\'aucun nouveau texte n\'est généré, aucune affirmation nouvelle n\'apparaît : la s
+- Peut déformer ; variable selon modèle et tâche
+- En une phrase : extractif quand aucun mot ne doit changer ; abstractif quand le résultat doit être lisible et utilisable sans gros travail de reprise.
+- **Pour des réponses sourcées sur vos propres documents, Gemini Notebook est conçu pour cela ; les modèles généralistes comme Claude, GPT et Gemini sont plus souples pour synthétiser et reformuler.**
+- Le [classement des hallucinations de Vectara](https://github.com/vectara/hallucination-leaderboard) demande à chaque modèle de résumer des documents à partir de leurs seuls faits, puis note le résultat avec son modèle d\'évaluation HHEM. Son tableau du 30 novembre 2026 couvre plus de 7 700 documents
+- Ces taux valent pour ce jeu de test, pas pour vos documents. Les versions antérieures utilisaient un autre jeu de données : les anciens chiffres sous 1 % ne sont pas comparables.
+- **Taux listé le plus bas :** finix_s1_32b (Ant Group) à 1,8 %, puis GPT-5.4 nano à 3,1 % et Gemini 2.5 Flash-Lite à 3,3 %
+- **Grands modèles actuels :** GPT-6 Sol 6,5 %, Claude Opus 5.5 9,9 %, Gemini 3.1 Pro Preview 10,4 %
+- **Absents au 30 novembre 2026 :** GPT-6.2 Sol et Claude Sonnet 5.5 ; ne leur appliquez pas le taux d\'un autre modèle
+- Comment Gemini Notebook, Claude, GPT-6.2 Sol et Gemini se comparent-ils ?
+- [Gemini Notebook (Google)](https://notebook.google.com)
+- 500 000 mots par source ; 50 sources sans abo
+- Citations cliquables vers vos sources
+- Revue et questions sur des sources
+- [Claude Sonnet 5.5 (Anthropic)](https://claude.ai)
+- Demandez des citations et vérifiez
+- Synthèse entre sources, raisonnement
+- [GPT-6.2 Sol (OpenAI)](https://chatgpt.com)
+- Demandez des citations et vérifiez
+- Documents courants, résumés rapides
+- [Gemini 3.1 Pro (Google)](https://gemini.google.com)
+- Demandez des citations et vérifiez
+- Plus de 138 M d\'articles scientifiques
+- Revues de littérature systématiques
+- Comparaison des modèles : fidélité, contexte et prix (2026)
+- Taux d\'hallucination (Vectara)
+- Résumés courants et concis
+- Questions sur vos sources
+- Prix par 1 M de tokens en entrée
+- 2 $ US (jusqu\'à 200K ; puis 4 $)
+- Longues entrées plus chères
+- Travaille sur les imports
+- Prix catalogue des API en dollars américains, 13 décembre 2026 : [OpenAI](https://developers.openai.com/api/docs/pricing), [Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview), [Google](https://ai.google.dev/gemini-api/docs/pricing). Chaque taux d\'hallucination concerne le 
+- Le prompt structuré produit un document directement utilisable dans une présentation. Le prompt ouvert produit un paragraphe narratif qui omet les données de segment et cache les changements de prévision.
+- Avec des fenêtres d\'environ 1 M de tokens, beaucoup de documents tiennent sans découpage. Le chunking reste utile pour des ensembles plus grands, des modèles locaux à fenêtre réduite et de longs documents dont les modèles peuvent [perdre le milieu](https://arxiv.org/abs/2307.03172).
+- **Si un document dépasse la fenêtre de contexte, découpez-le en segments (par exemple 500 à 2 000 tokens), résumez chacun puis résumez les résumés.** Avec des sections claires, coupez aux titres ; pour les transcriptions et e-mails, par paragraphes.
+- Trois schémas courants : **Stuff** met tout le texte dans un prompt ; **Map-Reduce** résume les segments séparément puis fusionne ; **Refine** crée un résumé et le met à jour segment après segment.
+- Les modèles locaux démarrent souvent avec une petite fenêtre : [Ollama utilise par défaut](https://docs.ollama.com/context-length) 4k tokens sous 24 Gio de VRAM, 32k de 24 à 48 Gio et 256k à partir de 48 Gio ; augmentez-la avant de résumer de longs documents.
+- Une grande fenêtre ne garantit pas que chaque passage reçoive la même attention. Pour les documents critiques, résumez les sections séparément puis combinez.
+- **Le résumé itératif — générer un résumé initial, puis l\'affiner avec un deuxième prompt ciblé — aide à repérer les omissions qu\'un seul passage laisse.**
+- **Oui, les modèles d\'IA hallucinent en résumant : ils peuvent modifier un chiffre, ajouter un savoir externe ou omettre un point clé, même avec la source dans le prompt.**
+- Un modèle de langage génère les tokens les plus probables au lieu de consulter des faits vérifiés, et peut mêler la source à ses connaissances. C\'est l\'une des [limites de l\'IA](/fr/prompt-engineering/ai-limitations-what-llms-cant-do) à prévoir dans votre processus.
+- Un [article de Xu, Jain et Kankanhalli (2024)](https://arxiv.org/abs/2401.11817) soutient que les hallucinations des grands modèles de langage ne peuvent pas être totalement éliminées.
+- Un [article de 2025 dans Scientific Reports](https://www.nature.com/articles/s41598-025-31075-1) (Liu et al.) propose une méthode de génération, tri et évaluation de questions-réponses (Q-S-E) qui détecte et corrige les hallucinations de façon itérative, testée sur CNN/Daily Mail, PubMed et ArXiv. A
+- L\'accord de deux modèles renforce la confiance sans rien prouver, car les deux peuvent faire la même erreur. Vérifiez les chiffres importants sur la source.
+- Dépend du modèle évaluateur
+- Pour les pipelines de documents de production, combiner le scoring HHEM de fidélité avec une vérification de complétude (le résumé mentionne-t-il tous les affirmations clés de la source ?) donne un signal de qualité plus complet que chacune séparément.
+- Au titre du RGPD, envoyer des données personnelles à une API cloud exige en général un contrat de sous-traitance (art. 28), et les transferts hors EEE une base juridique (chapitre V). Un modèle sur votre propre matériel, par exemple un modèle ouvert de [Mistral](https://mistral.ai), évite l\'envoi à
+- Les [mesures chinoises d\'étiquetage des contenus générés par IA](https://www.chinalawtranslate.com/en/ai-labeling/), en vigueur depuis le 1er septembre 2025, obligent les services en ligne concernés à étiqueter ces contenus, texte compris. Vérifiez si votre service est visé avant d\'y publier.
+- Au Japon, le METI et le ministère des Affaires intérieures et des Communications publient les AI Guidelines for Business. Pour garder les documents en interne, on peut faire tourner un modèle ouvert comme Qwen3 8B avec Ollama.
+- Utiliser des prompts ouverts (« résumez ceci ») sans contraintes de format — produit des paragraphes génériques qui oublient les points de données clés
+- Faire confiance aux résumés sans vérification par sondage — les modèles IA peuvent mal restituer tableaux, chiffres et dates ; toujours vérifier 10–20 % des chiffres extraits dans l\'original
+- Régler une température inutilement élevée pour l\'extraction : une valeur basse donne des sorties plus régulières, sans empêcher les hallucinations
+- Traiter un long document en une passe sans vérification : au-delà de la fenêtre de contexte, du contenu peut manquer ; contrôlez la longueur et découpez si besoin
+- **Choisir l\'outil selon le type de source et la structure d\'extraction.** Utiliser Gemini Notebook pour vos propres fichiers PDF ou documents, Elicit pour les articles académiques avec des champs structurés (méthodologie, taille d\'échantillon, résultats) et Perplexity pour la résumé web en temps 
+- L\'IA hallucine-t-elle quand elle résume des documents ?
+- Oui. Même avec la source dans le prompt, un modèle peut modifier un chiffre, ajouter un savoir externe ou omettre un point clé. Au classement Vectara du 30 novembre 2026, sur plus de 7 700 documents, le taux listé le plus bas est de 1,8 % et plusieurs grands modèles actuels se situent entre 6 % et 1
+- Quelle différence entre résumé extractif et abstractif ?
+- L\'extractif reprend des phrases de la source sans les reformuler : aucun texte nouveau, mais la sélection peut perdre du contexte. L\'abstractif écrit des phrases nouvelles qui condensent : plus lisible, mais il peut déformer. Extractif pour les formulations juridiques et de conformité, abstractif 
+- Quel modèle d\'IA hallucine le moins en résumant des documents ?
+- Au classement Vectara du 30 novembre 2026, le taux listé le plus bas est celui de finix_s1_32b (Ant Group), 1,8 %, suivi de GPT-5.4 nano (3,1 %) et Gemini 2.5 Flash-Lite (3,3 %). Parmi les grands modèles actuels, GPT-6 Sol est à 6,5 %, Claude Opus 5.5 à 9,9 % et Gemini 3.1 Pro Preview à 10,4 %. L\'o
+- Quelle quantité de texte les outils de résumé traitent-ils à la fois ?
+- Via API, GPT-6.2 Sol accepte 1,05 M de tokens, Claude Sonnet 5.5 et Gemini 3.1 Pro environ 1 M. Selon Anthropic, 1 M de tokens représente environ 555 000 mots avec son tokenizer actuel. Gemini Notebook (ex-NotebookLM) accepte jusqu\'à 500 000 mots par source et 50 sources sans abonnement IA. Les app
+- Gemini Notebook (ex-NotebookLM) ou Claude pour résumer des documents ?
+- Les besoins diffèrent. Gemini Notebook travaille sur les sources que vous importez et y rattache les affirmations, utile pour vérifier ce que disent les documents. Claude est un modèle généraliste, plus souple pour la synthèse et l\'argumentation, mais il peut mêler ses connaissances. Le premier pou
+- Comment réduire les hallucinations dans les résumés ?
+- (1) Demandez : « Résume uniquement le document ci-dessous, sans ajouter de connaissances externes. » (2) Gardez une température basse quand le modèle le permet. (3) Exigez le passage source de chaque affirmation et vérifiez-le. (4) Comparez avec un second modèle pour cibler les vérifications. Le ris
+- Qu\'est-ce que le chunking et quand l\'utiliser ?
+- Le chunking découpe un document en segments, résume chacun puis combine. Utilisez-le quand le document dépasse la fenêtre de contexte, qui en local peut être bien plus petite que les quelque 1 M de tokens des grands modèles cloud, ou quand une seule passe omet du contenu. Coupez aux titres si possib
+- Que sont ROUGE et BERTScore, et quelle métrique utiliser ?
+- ROUGE mesure le recouvrement de suites de mots avec un résumé de référence et ignore le sens et l\'exactitude. BERTScore compare des embeddings et capte les sens proches. Aucune ne prouve qu\'un résumé est vrai. Ajoutez un test de fidélité comme HHEM, qui vérifie que la source soutient les affirmati
+- L\'IA peut-elle résumer des documents dans d\'autres langues ?
+- Oui, les grands modèles actuels et de nombreux modèles ouverts gèrent le français et d\'autres langues, mais la qualité varie selon la langue et le modèle. Testez sur vos documents et faites relire les noms, chiffres et négations.
+- Dois-je respecter le RGPD avec les outils de résumé par IA ?
+- Oui dès que des données personnelles sont traitées. Une API cloud exige en général un contrat de sous-traitance (art. 28) et une base pour les transferts hors EEE. Un modèle local n\'envoie pas les documents à un fournisseur de modèles, mais les autres obligations demeurent. Ceci n\'est pas un conse
+- Quel outil de résumé choisir en entreprise ?
+- Partez des documents. Pour des réponses traçables sur des sources fixes, essayez Gemini Notebook ; pour les articles scientifiques, Elicit ; pour des flux automatisés, une API de modèle à sortie structurée ; pour des données à garder en interne, un modèle local. Testez chacun sur un échantillon dont
+- [Vectara: Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — données du classement (30 novembre 2026)
+- [Liu et al., Scientific Reports](https://www.nature.com/articles/s41598-025-31075-1) — méthode itérative de détection et correction des hallucinations (Scientific Reports, 2025)
+- [Xu, Jain, Kankanhalli: Hallucination is Inevitable](https://arxiv.org/abs/2401.11817) — pourquoi les hallucinations ne peuvent pas être totalement éliminées (2024)
+- [Liu et al.: Lost in the Middle](https://arxiv.org/abs/2307.03172) — effet de la position dans les longues entrées
+- [SEI/CMU: Evaluating LLMs for Text Summarization](https://www.sei.cmu.edu/blog/evaluating-llms-for-text-summarization-introduction/) — cadre d\'évaluation des résumés de LLM
+- [Google: Gemini Notebook Help](https://support.google.com/notebooklm/answer/16213268) — limites de sources par abonnement
+- [Anthropic: Models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — modèles et prix actuels
+- [Ollama: Context length](https://docs.ollama.com/context-length) — longueur de contexte par défaut selon la VRAM
+- [China Law Translate: AI labelling measures](https://www.chinalawtranslate.com/en/ai-labeling/) — règles chinoises d\'étiquetage des contenus IA
+- AIの要約には、原文の文を抜き出す抽出型と、書き直す生成型の2種類があります。どちらが適切かは文書によって異なり、生成型の要約は必ず原文と照合する必要があります。
+- **表現を変えられない文書には抽出型、読みやすい統合要約には抽象型（生成型）を使います。AIは要約でもハルシネーションを起こすため、重要な点は原文で確認してください。**
+- 抽出型と生成型のAI要約の違いと使い分けを解説。法務・財務・研究文書に合う方法、主要モデルのハルシネーション率、すぐ使えるプロンプト例を紹介します。
+- 抽出型か生成型（抽象型）か：どちらの要約を使うべきか
+- 抽出型と抽象的テキスト要約の違い：Vectaraのハルシネーション率、モデル比較、プロンプト例、チャンク分割の方法。
+- Vectaraのリーダーボード（2026年11月30日）：掲載モデル中の最低ハルシネーション率は1.8%（finix_s1_32b）、対象は7,700件超の文書
+- 同じ表でGPT-6 Solは6.5%、Claude Opus 5.5は9.9%、Gemini 3.1 Pro Previewは10.4%
+- コンテキストウィンドウ：GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.1 ProはAPIで約100万トークン
+- Gemini Notebook（旧NotebookLM）：1ソースあたり最大50万語、AIプランなしで50ソース
+- 抽出型要約は新しい文を加えませんが、重要な文脈が落ちることがあります
+- 抽象型要約は読みやすい反面、原文にない内容を述べることがあります
+- 2つのAI要約タイプは何で、それぞれいつ使用するか？
+- ドキュメント要約で最もハルシネーションが少ないAIモデルは？
+- Gemini Notebook、Claude、GPT-6.2 Sol、Geminiはどう違うか？
+- モデル比較：忠実性・コンテキスト・価格（2026年）
+- よく構造化された要約プロンプトはどのように見えるか？
+- コンテキストウィンドウを超えるドキュメントはどのように処理するか？
+- なぜAIはまだ要約でハルシネーションするのか、どのくらい頻繁か？
+- AI要約品質を測定するメトリック：ROUGE、BERTScore、HHEM？
+- GDPR、中国法、METI指針はAI要約にどう影響？
+- #how-to-extract-and-summarise
+- 法務・コンプライアンス・正確な文言が必要な文書には抽出型、研究の統合や経営向け資料にはLLMによる抽象型（生成型）要約を使う
+- AIは要約でもハルシネーションを起こす：Vectaraの表（2026年11月30日）で最低は1.8%、Claude Opus 5.5は9.9%
+- Gemini Notebook（旧NotebookLM）はアップロードした資料をもとに、クリックできる引用付きで回答するため確認が速くなる
+- 2024年の研究論文は、大規模言語モデルのハルシネーションは完全には排除できないと論じているため、検証工程を残す
+- 文書がコンテキストウィンドウを超える場合は、章やテーマごとに分割すると最もまとまりやすい
+- GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.1 ProはAPIで約100万トークン。ローカル環境は初期値がずっと小さいことが多い
+- 抽出型要約は原文から文をそのまま選び出すため新しい記述は加わりませんが（選び方によっては文脈が抜けることがあります）、生成型要約は内容を新しい言葉で書き直すため読みやすい反面、意味をゆがめる可能性があります。
+- 抽出型要約（Scholarcyなどで使用）は文をキーワード頻度、位置、情報密度でランク付けし、最高スコア文を修正なしで再現。新しいテキストは生成されないため、新しい記述は加わらず、出力はソースの一部になる。ただし選び方が悪いと誤解を招くことがある。抽象型要約（GPT、Claude、Gemini）は、合成して言い換える新しいテキストを生成。より読みやすい出力をハルシネーションリスク増加のコストで提供。
+- 一言でいえば、一語も変えられないなら抽出型、手直しなしで読める出力が必要なら抽象型です。
+- **自分の資料に基づく引用付きの回答にはGemini Notebookが向いています。Claude、GPT、Geminiなどの汎用モデルは統合や書き直しに柔軟です。**
+- [Vectaraのハルシネーション・リーダーボード](https://github.com/vectara/hallucination-leaderboard)は、各モデルに文書内の事実だけを使って要約させ、評価モデルHHEMで採点します。2026年11月30日付の表の対象は7,700件超の文書です。
+- この数値はそのテストデータに対するもので、あなたの文書の値ではありません。以前の版は別のデータセットを使っていたため、過去の1%未満の数値とは比較できません。
+- **掲載中の最低値：** finix_s1_32b（Ant Group）1.8%、次いでGPT-5.4 nano 3.1%、Gemini 2.5 Flash-Lite 3.3%
+- **現行の大型モデル：** GPT-6 Sol 6.5%、Claude Opus 5.5 9.9%、Gemini 3.1 Pro Preview 10.4%
+- **2026年11月30日時点で未掲載：** GPT-6.2 SolとClaude Sonnet 5.5。他のモデルの数値を当てはめないこと
+- Gemini Notebook、Claude、GPT-6.2 Sol、Geminiはどう違うか？
+- [Gemini Notebook (Google)](https://notebook.google.com)
+- [Claude Sonnet 5.5 (Anthropic)](https://claude.ai)
+- [GPT-6.2 Sol (OpenAI)](https://chatgpt.com)
+- [Gemini 3.1 Pro (Google)](https://gemini.google.com)
+- モデル比較：忠実性・コンテキスト・価格（2026年）
+- APIの定価（米ドル、2026年12月13日）：[OpenAI](https://developers.openai.com/api/docs/pricing)、[Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview)、[Google](https://ai.google.dev/gemini-api/docs/pricing)。ハルシネーション率はセルに記載したモデルの値で、列のモデルと異なる場合があります。
+- 構造化プロンプトはプレゼンテーション内で直接使用可能なドキュメントを生成。オープンプロンプトは、セグメントデータを見落とし、ガイダンス変更を隠す物語段落を生成。
+- 約100万トークンのコンテキストがあれば、多くの文書は分割せずに入ります。それを超える文書群、ウィンドウが小さいローカルモデル、[中盤の情報が見落とされやすい](https://arxiv.org/abs/2307.03172)長文では、今も分割が役立ちます。
+- **文書がコンテキストウィンドウを超える場合は、区切り（例：500〜2,000トークン）に分けて各部を要約し、その要約をさらに要約します。**章立てがあれば見出しで、議事録やメールは段落で区切ります。
+- 代表的な手法は3つです。**Stuff**は全文を1つのプロンプトに入れ、**Map-Reduce**は分割部分を別々に要約して統合し、**Refine**は最初の要約を部分ごとに更新します。
+- ローカルモデルは初期のウィンドウが小さいことがあります。[Ollamaの初期値](https://docs.ollama.com/context-length)はVRAM 24GiB未満で4kトークン、24〜48GiBで32k、48GiB以上で256kです。長文を要約する前に増やしてください。
+- ウィンドウが大きくても、すべての箇所が同じように扱われるとは限りません。重要な文書は章ごとに要約してから統合してください。
+- **反復的要約 — 初期要約を生成し、2番目の標的プロンプトでリファイン — 1回の生成で抜けた点を見つけるのに役立つ。**
+- **はい、AIは要約でもハルシネーションを起こします。原文がプロンプトにあっても、数値を変えたり、外部知識を加えたり、要点を落としたりすることがあります。**
+- 言語モデルは検証済みの事実を参照するのではなく、もっともらしい次のトークンを生成するため、原文と学習知識が混ざることがあります。これは運用で考慮すべき[AIの限界](/ja/prompt-engineering/ai-limitations-what-llms-cant-do)の一つです。
+- [Xu、Jain、Kankanhalliの論文（2024年）](https://arxiv.org/abs/2401.11817)は、大規模言語モデルのハルシネーションは完全には排除できないと論じています。
+- [Scientific Reportsの2025年の論文](https://www.nature.com/articles/s41598-025-31075-1)（Liuら）は、質問と回答の生成・整理・評価（Q-S-E）によりハルシネーションを反復的に検出・修正する手法を提案し、CNN/Daily Mail、PubMed、ArXivで検証しています。PromptQuorumでは1つの文書を複数のモデルに送って比較できます。食い違う箇所から原文で確認してください。
+- 2つのモデルが一致すれば信頼度は上がりますが、証明にはなりません。同じ誤りをする可能性があるためです。重要な数値は原文で確認してください。
+- 本番ドキュメントパイプライン場合、HHEM忠実スコアと完全性チェック組み合わせ（要約がソースからすべて重要主張を提及するか）で、単独より網羅的な品質の手がかりが得られる。
+- GDPRでは、クラウドAPIに個人データを送る場合、通常は処理者契約（第28条）が必要で、EEA外への移転には法的根拠（第5章）が必要です。[Mistral](https://mistral.ai)のオープンウェイトモデルなどを自社のハードウェアで動かせば、モデル提供者への送信は避けられますが、他の義務は残ります。これは法的助言ではありません。
+- 中国の[AI生成コンテンツ表示弁法](https://www.chinalawtranslate.com/en/ai-labeling/)は2025年9月1日から施行され、対象となるオンラインサービス事業者にテキストを含むAI生成コンテンツの表示を義務付けています。公開前に自社サービスが対象か確認してください。
+- 日本では経済産業省と総務省が「AI事業者ガイドライン」を公表しています。文書を社外に出したくない場合は、Qwen3 8BなどのオープンモデルをOllamaで動かせます。個人情報を扱う場合は個人情報保護法も確認してください。
+- フォーマット制約なしオープンプロンプト使用（「これを要約して」） — 重要なデータポイントを見落とす汎用段落を生成
+- サンプル確認なしに要約を信頼 — AIモデルは表、数値、日付を誤ることがある。常に抽出値の10～20%を元と確認
+- 抽出作業で温度を不必要に高くする。低い値は出力を安定させるが、ハルシネーションを防ぐわけではない
+- 長文を確認せずに一度で処理する。コンテキストウィンドウを超えると内容が欠けることがあるため、長さを確認し必要なら分割する
+- **ソースタイプと抽出構造に基づいてツールを選択。** 自分のPDFファイルとドキュメント向けGemini Notebookを使用、構造化フィールド（方法論、サンプルサイズ、結果）の学術論文向けElicit、リアルタイムWebサマリーのPerplexityを使用。テキスト・ツー・テーブル抽出は汎用チャットモデルより特化システムで最適動作。
+- AIは文書を要約するときにハルシネーションを起こしますか？
+- はい。原文がプロンプトにあっても、数値の変更、外部知識の追加、要点の欠落が起こりえます。7,700件超の文書を対象とする2026年11月30日のVectaraの表では、掲載中の最低は1.8%で、現行の大型モデルの多くは6〜11%です。重要な点は原文で確認してください。
+- 抽出型と抽象型（生成型）のテキスト要約の違いは何ですか？
+- 抽出型は原文の文をそのまま抜き出すため新しい文は加わりませんが、選び方で文脈が失われることがあります。抽象型は内容を凝縮して新しい文を書くため読みやすい一方、歪む可能性があります。法務の文言には抽出型、経営向け要約や研究の統合には抽象型を使います。
+- 文書要約でハルシネーションが最も少ないAIモデルはどれですか？
+- 2026年11月30日のVectaraの表で掲載中の最低はfinix_s1_32b（Ant Group）の1.8%、次いでGPT-5.4 nano 3.1%、Gemini 2.5 Flash-Lite 3.3%です。大型モデルではGPT-6 Solが6.5%、Claude Opus 5.5が9.9%、Gemini 3.1 Pro Previewが10.4%。自分の文書では順位が変わることがあります。
+- AI要約ツールは一度にどれだけの文章を処理できますか？
+- APIではGPT-6.2 Solが105万トークン、Claude Sonnet 5.5とGemini 3.1 Proが約100万トークンです。Anthropicによると現行のトークナイザーで100万トークンは約55万5千語です。Gemini Notebook（旧NotebookLM）は1ソース50万語、AIプランなしで50ソースまで。チャットアプリやローカル環境ではもっと少ないことがあります。
+- 文書要約にはGemini Notebook（旧NotebookLM）とClaudeのどちらが向いていますか？
+- 用途が異なります。Gemini Notebookはアップロードした資料をもとに回答し、主張を資料に結び付けるため、内容の確認に向きます。Claudeは汎用モデルで統合や論考に柔軟ですが、学習知識が混ざることがあります。追跡性なら前者、分析なら後者です。
+- （1）「以下の文書だけを要約し、外部知識を加えないでください」と指示する。（2）設定できる場合は温度を低くする。（3）各主張の根拠箇所を出させて確認する。（4）別のモデルと比較して確認箇所を絞る。リスクは下がりますが、なくなりません。
+- 文書を分割して各部を要約し、まとめる方法です。文書がコンテキストウィンドウを超える場合（ローカルでは大型クラウドモデルの約100万トークンよりかなり小さいことがあります）や、一度の処理で内容が落ちる場合に使います。見出しがあればそこで区切ります。
+- ROUGEとBERTScoreとは何で、どの指標を使うべきですか？
+- ROUGEは参照要約との語の並びの重なりを測り、意味や正確さは見ません。BERTScoreは埋め込みを比較して意味の近さを捉えます。どちらも要約が正しいことは証明しません。主張が原文に裏付けられるかを調べるHHEMのような忠実性チェックと、網羅性の確認を加えてください。
+- はい。現行の大型モデルや多くのオープンモデルは日本語などにも対応しますが、品質は言語とモデルで異なります。自分の文書で試し、固有名詞、数値、否定表現を確認してください。
+- AI要約ツールに個人情報を含む文書を送ってもよいですか？
+- まず法的根拠と提供者のデータ条項を確認してください。個人情報保護法では、第三者提供や委託、外国への移転の扱いを確認する必要があります。ローカルモデルなら文書をモデル提供者に送らずに済みますが、他の義務は残ります。法的助言ではありません。
+- 文書から考えます。固定の資料に基づく追跡可能な回答にはGemini Notebook、学術論文にはElicit、自動化には構造化出力に対応するモデルAPI、社外に出せないデータにはローカルモデルを試します。正解がわかるサンプルで比較してください。
+- [Vectara: Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — リーダーボードのデータ（2026年11月30日）
+- [Liu et al., Scientific Reports](https://www.nature.com/articles/s41598-025-31075-1) — ハルシネーションを反復的に検出・修正する手法（Scientific Reports、2025年）
+- [Xu, Jain, Kankanhalli: Hallucination is Inevitable](https://arxiv.org/abs/2401.11817) — ハルシネーションを完全には排除できない理由（2024年）
+- [Liu et al.: Lost in the Middle](https://arxiv.org/abs/2307.03172) — 長い入力における位置の影響
+- [SEI/CMU: Evaluating LLMs for Text Summarization](https://www.sei.cmu.edu/blog/evaluating-llms-for-text-summarization-introduction/) — LLM要約の評価フレームワーク
+- [Google: Gemini Notebook Help](https://support.google.com/notebooklm/answer/16213268) — プラン別のソース上限
+- [Anthropic: Models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — 現行モデルと価格
+- [Ollama: Context length](https://docs.ollama.com/context-length) — VRAM別の初期コンテキスト長
+- [China Law Translate: AI labelling measures](https://www.chinalawtranslate.com/en/ai-labeling/) — 中国のAI生成コンテンツ表示規定
+- AI摘要分两种：抽取式（直接摘取原文句子）和生成式（重新改写）。选哪种取决于文档类型，生成式摘要必须对照原文核查。
+- **措辞不能改动时用抽取式摘要，需要易读的综合时用生成式摘要。AI在做摘要时也会产生幻觉，关键内容请对照原文核查。**
+- 抽取式与生成式AI摘要有何区别？法律、金融和研究文档该选哪种，模型的幻觉率是多少、长文档如何分块处理，并附可直接套用的提示词模板与模型对比表。
+- 抽取式与生成式摘要对比：Vectara排行榜幻觉率、模型比较、提示词模板和分块方法。
+- Vectara排行榜（2026年11月30日）：所列最低幻觉率为1.8%（finix_s1_32b），测试集超过7,700篇文档
+- 同一榜单：GPT-6 Sol 6.5%，Claude Opus 5.5 9.9%，Gemini 3.1 Pro Preview 10.4%
+- 上下文窗口：GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.1 Pro的API均支持约100万tokens
+- Gemini Notebook（原NotebookLM）：每个来源最多50万词，无AI订阅可用50个来源
+- Gemini Notebook、Claude、GPT-6.2 Sol和Gemini对比如何？
+- 哪个指标衡量AI总结质量：ROUGE、BERTScore还是HHEM？
+- #how-to-extract-and-summarise
+- 法律、合规和要求原文措辞的文档用抽取式摘要；研究综合和管理层材料用LLM生成式摘要
+- AI做摘要会产生幻觉：Vectara榜单（2026年11月30日）所列最低为1.8%，Claude Opus 5.5为9.9%
+- Gemini Notebook（原NotebookLM）基于你上传的来源作答，引用可点击，核查更快
+- 2024年的一篇研究论文认为大语言模型的幻觉无法完全消除，因此要保留核查步骤
+- 文档超出上下文窗口时，按章节或主题分块通常能得到最连贯的综合结果
+- GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.1 Pro的API支持约100万tokens；许多本地部署的默认值小得多
+- 抽取式摘要直接从原文中挑选原句，不会添加新的说法，但挑选可能丢失上下文；生成式摘要则用新的措辞重写内容，读起来更顺，但有可能失真。
+- 抽取式总结——由Scholarcy等工具使用——根据关键词频率、位置和信息密度对句子进行排名，然后再现最高评分的句子而无需修改。由于没有生成新文本，不会添加新的说法：输出是源文的子集，但挑选不当仍可能误导。抽象式总结——由GPT（OpenAI）、Claude（Anthropic）和Gemini（Google DeepMind）使用——生成综合和释义的新文本，以更高的幻觉风险为代价生成更可读的输出。
+- 一句话：一个字都不能改时用抽取式；输出必须易读、基本无需修改时用生成式。
+- **如需基于自己文档、带引用的回答，Gemini Notebook正是为此设计；Claude、GPT、Gemini等通用模型在综合和改写上更灵活。**
+- [Vectara幻觉排行榜](https://github.com/vectara/hallucination-leaderboard)要求各模型只用文档中的事实做摘要，再用其HHEM评估模型打分。2026年11月30日的榜单测试集超过7,700篇文档。
+- 这些数值只适用于该测试集，不代表你的文档。早期版本使用的是另一套数据集，因此旧的低于1%的数字不可直接比较。
+- **所列最低：**finix_s1_32b（Ant Group）1.8%，其次是GPT-5.4 nano 3.1%、Gemini 2.5 Flash-Lite 3.3%
+- **现有大模型：**GPT-6 Sol 6.5%，Claude Opus 5.5 9.9%，Gemini 3.1 Pro Preview 10.4%
+- **2026年11月30日榜单未收录：**GPT-6.2 Sol和Claude Sonnet 5.5，不要套用其他模型的数值
+- Gemini Notebook、Claude、GPT-6.2 Sol和Gemini对比如何？
+- [Gemini Notebook (Google)](https://notebook.google.com)
+- [Claude Sonnet 5.5 (Anthropic)](https://claude.ai)
+- [GPT-6.2 Sol (OpenAI)](https://chatgpt.com)
+- [Gemini 3.1 Pro (Google)](https://gemini.google.com)
+- API标价（美元，2026年12月13日）：[OpenAI](https://developers.openai.com/api/docs/pricing)、[Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview)、[Google](https://ai.google.dev/gemini-api/docs/pricing)。幻觉率对应单元格中注明的模型，可能与该列模型不同。
+- 结构化提示词产生可直接用于简报的文档。开放式提示词产生一个包含段落，省略了部分数据，埋没了指导变化。
+- 有了约100万tokens的上下文窗口，许多单篇文档无需分块。超出该范围的文档集、窗口较小的本地模型，以及模型容易[忽略中间内容](https://arxiv.org/abs/2307.03172)的长文档，仍然需要分块。
+- **文档超出上下文窗口时，先切成若干段（例如500–2,000 tokens），分别摘要，再对摘要做摘要。**结构清晰的文档按标题切分，会议记录和邮件按段落切分。
+- 三种常见做法：**Stuff**把全文放进一个提示词；**Map-Reduce**分别摘要各段后合并；**Refine**先生成一份摘要，再逐段更新。
+- 本地模型的默认窗口往往很小：[Ollama默认值](https://docs.ollama.com/context-length)为显存低于24 GiB时4k tokens，24–48 GiB时32k，48 GiB及以上256k。摘要长文档前请调大。
+- 窗口大并不保证每一段都得到同等关注。关键文档请分章节摘要，再合并结果。
+- **迭代总结——生成初始总结，然后用第二个有针对性的提示词进行细化——有助于发现单次生成遗漏的内容。**
+- **是的，AI做摘要也会产生幻觉：即使原文就在提示词里，它仍可能改动数字、加入外部知识或漏掉要点。**
+- 语言模型是生成最可能的下一个token，而不是查询经过验证的事实，因此可能把原文和训练知识混在一起。这是工作流程必须考虑的[AI局限](/zh/prompt-engineering/ai-limitations-what-llms-cant-do)之一。
+- [Xu、Jain和Kankanhalli的论文（2024年）](https://arxiv.org/abs/2401.11817)认为大语言模型的幻觉无法完全消除。
+- [Scientific Reports 2025年的一篇论文](https://www.nature.com/articles/s41598-025-31075-1)（Liu等人）提出问答生成、排序与评估（Q-S-E）方法，迭代发现并修正摘要中的幻觉，并在CNN/Daily Mail、PubMed和ArXiv上测试。用PromptQuorum可以把同一文档发给多个模型对比：先对照原文核查它们不一致的段落。
+- 两个模型结论一致会提高可信度，但不能证明正确，因为两者可能犯同样的错误。重要数字请对照原文核查。
+- 对于生产文档管道，将HHEM忠实度评分与完整性检查（总结是否提及源中的所有关键声明？）相结合，得到的质量信号比单独使用任一项更全面。
+- 在中国，处理个人信息需遵守《个人信息保护法》，向境外云端API发送数据还涉及数据出境规则。在自有硬件上运行模型（例如[Mistral](https://mistral.ai)或Qwen的开放权重模型）可避免把文档发给模型提供商，但其他义务仍然适用。本文不构成法律意见。
+- [《人工智能生成合成内容标识办法》](https://www.chinalawtranslate.com/en/ai-labeling/)自2025年9月1日起施行，要求适用范围内的网络信息服务提供者对AI生成内容（包括文本）进行标识。发布前请确认你的服务是否适用。
+- 欧盟GDPR下向云端API发送个人数据通常需要处理协议（第28条）；日本经济产业省和总务省发布了《AI事业者指南》。需要文档不出内网时，可用Ollama运行Qwen3 8B等开放模型。
+- 使用开放式提示词（"总结一下"）而无格式限制——产生遗漏关键数据点的通用段落
+- 信任总结而不进行点检——AI模型可能弄错表格、数字和日期；始终验证10–20%的提取数字是否与原始结果一致
+- 提取任务把温度设得过高：低温度让输出更稳定，但并不能防止幻觉
+- 长文档不做检查就一次处理：超出上下文窗口时内容可能缺失，应先确认长度，必要时分块
+- **根据源类型和提取结构选择工具。** 对您自己的PDF或文件使用Gemini Notebook，对具有结构化字段的学术论文（方法论、样本量、结果）使用Elicit，对实时网络总结使用Perplexity。对于文本到表格提取，专门设计的系统（如Elicit）可能比通用聊天模型更合适。
+- 会。即使原文在提示词中，模型仍可能改动数字、加入外部知识或漏掉要点。在2026年11月30日的Vectara榜单（超过7,700篇文档）上，所列最低为1.8%，多个现有大模型在6%到11%之间。重要内容请对照原文核查。
+- 抽取式直接摘取原文句子，不添加新文字，但选取方式仍可能丢失背景。生成式用新句子压缩内容，更易读，但可能失真。法律和合规措辞用抽取式，管理层摘要和研究综合用生成式。
+- 2026年11月30日的Vectara榜单上，所列最低为finix_s1_32b（Ant Group）1.8%，其次GPT-5.4 nano 3.1%、Gemini 2.5 Flash-Lite 3.3%。现有大模型中，GPT-6 Sol为6.5%，Claude Opus 5.5为9.9%，Gemini 3.1 Pro Preview为10.4%。在你的文档上排名可能不同。
+- 通过API，GPT-6.2 Sol支持105万tokens，Claude Sonnet 5.5和Gemini 3.1 Pro约100万。Anthropic称其现行分词器下100万tokens约为55.5万个英文单词。Gemini Notebook（原NotebookLM）每个来源最多50万词，无AI订阅可用50个来源。聊天应用和本地部署可能少得多。
+- 总结文档用Gemini Notebook（原NotebookLM）还是Claude好？
+- 用途不同。Gemini Notebook基于你上传的来源作答并把结论链接到来源，便于核对文档内容。Claude是通用模型，综合和论证更灵活，但可能混入训练知识。重可追溯选前者，重分析选后者。
+- （1）明确指示：“只根据下面的文档总结，不要添加外部知识。”（2）可设置时调低温度。（3）要求给出每条结论的原文出处并核查。（4）与另一个模型对比，锁定需核查的段落。风险会降低，但不会消除。
+- 分块是把文档切段、分别摘要再合并。当文档超出上下文窗口（本地部署可能远小于大型云端模型的约100万tokens），或一次处理会漏内容时使用。有标题时按标题切分。
+- ROUGE和BERTScore是什么，该用哪个指标？
+- ROUGE衡量与参考摘要的词序列重合度，不看语义和事实准确性。BERTScore比较嵌入向量，能识别近似含义。两者都不能证明摘要正确。应加上HHEM这类忠实度检查（结论是否有原文支持）和完整性检查。
+- 可以，现有大模型和许多开放模型都能处理中文等语言，但质量因语言和模型而异。请用自己的文档测试，并核对人名、数字和否定表述。
+- 涉及个人信息时须遵守《个人信息保护法》，向境外传输数据还有出境规则；面向公众发布AI生成内容需关注自2025年9月1日起施行的标识办法。本地模型可避免把文档发给模型提供商，但其他义务仍在。本文不构成法律意见。
+- 从文档出发：固定来源、需要可追溯回答时试Gemini Notebook；学术论文用Elicit；自动化流程用支持结构化输出的模型API；数据不能出内网时用本地模型。用已知正确答案的样本逐一测试。
+- [Vectara: Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — 排行榜数据（2026年11月30日）
+- [Liu et al., Scientific Reports](https://www.nature.com/articles/s41598-025-31075-1) — 迭代发现并修正幻觉的方法（Scientific Reports，2025年）
+- [Xu, Jain, Kankanhalli: Hallucination is Inevitable](https://arxiv.org/abs/2401.11817) — 幻觉为何无法完全消除（2024年）
+- [Liu et al.: Lost in the Middle](https://arxiv.org/abs/2307.03172) — 长输入中位置的影响
+- [SEI/CMU: Evaluating LLMs for Text Summarization](https://www.sei.cmu.edu/blog/evaluating-llms-for-text-summarization-introduction/) — LLM摘要评估框架
+- [Google: Gemini Notebook Help](https://support.google.com/notebooklm/answer/16213268) — 各订阅档的来源上限
+- [Anthropic: Models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — 现行模型与价格
+- [Ollama: Context length](https://docs.ollama.com/context-length) — 按显存划分的默认上下文长度
+- [China Law Translate: AI labelling measures](https://www.chinalawtranslate.com/en/ai-labeling/) — 中国AI生成内容标识规定
+- 문서 AI 요약: 추출적·추상적 요약 선택 가이드
+- AI 요약에는 원문 문장을 그대로 뽑는 추출적 요약과 다시 쓰는 추상적(생성) 요약이 있습니다. 어느 쪽이 맞는지는 문서에 따라 다르며, 추상적 요약은 반드시 원문과 대조해야 합니다.
+- **문구가 바뀌면 안 되는 문서에는 추출적 요약을, 읽기 좋은 종합이 필요하면 추상적 요약을 쓰십시오. AI는 요약할 때도 환각을 일으키므로 핵심 내용은 원문에서 확인하십시오.**
+- 추출적 요약과 추상적 요약의 차이, 법률·금융·연구 문서에 맞는 선택, 모델별 환각률, 긴 문서의 청킹 방법, 바로 쓰는 프롬프트 템플릿을 정리했습니다.
+- 추출적 요약과 추상적 요약, 무엇을 써야 할까요?
+- 추출적 요약과 추상적 텍스트 요약 비교: Vectara 환각률, 모델 비교, 프롬프트 템플릿, 청킹 방법.
+- Vectara 리더보드(2026년 11월 30일): 등재 모델 중 최저 환각률 1.8%(finix_s1_32b), 문서 7,700건 이상
+- 같은 표에서 GPT-6 Sol 6.5%, Claude Opus 5.5 9.9%, Gemini 3.1 Pro Preview 10.4%
+- 컨텍스트 윈도우: GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro는 API에서 약 100만 토큰
+- Gemini Notebook(구 NotebookLM): 소스당 최대 50만 단어, AI 요금제 없이 소스 50개
+- 추출적 요약은 새 문장을 더하지 않지만 중요한 맥락이 빠질 수 있습니다
+- 추상적 요약은 읽기 좋지만 원문에 없는 내용을 말할 수 있습니다
+- Gemini Notebook, Claude, GPT-6.2 Sol, Gemini는 어떻게 다른가?
+- 모델 비교: 충실도, 컨텍스트, 가격 (2026)
+- #how-to-extract-and-summarise
+- 법률·컴플라이언스·정확한 문구가 필요한 문서에는 추출적 요약을, 연구 종합과 경영진 자료에는 LLM 추상적 요약을 사용하십시오
+- AI는 요약할 때 환각을 일으킵니다: Vectara 표(2026년 11월 30일)의 최저치는 1.8%이고 Claude Opus 5.5는 9.9%입니다
+- Gemini Notebook(구 NotebookLM)은 업로드한 소스를 바탕으로 클릭 가능한 인용과 함께 답해 확인이 빨라집니다
+- 2024년 연구 논문은 대규모 언어 모델의 환각을 완전히 없앨 수 없다고 주장하므로 검증 단계를 유지하십시오
+- 문서가 컨텍스트 윈도우를 넘으면 섹션이나 주제별 청킹이 대체로 가장 일관된 결과를 냅니다
+- GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.1 Pro는 API에서 약 100만 토큰을 지원하며, 로컬 환경의 기본값은 훨씬 작은 경우가 많습니다
+- 추출 요약은 원문에서 문장을 그대로 골라내므로 새로운 주장을 더하지 않지만 선택 과정에서 맥락이 빠질 수 있고, 생성 요약은 내용을 새로운 표현으로 다시 쓰기 때문에 읽기는 좋지만 왜곡될 수 있습니다.
+- 추출적 요약 — Scholarcy 같은 도구에서 사용 — 은 키워드 빈도, 위치, 정보 밀도로 문장을 순위 매긴 다음 수정 없이 가장 높은 점수의 문장을 재현합니다. 새 텍스트가 생성되지 않으므로 새로운 주장은 더해지지 않지만, 잘못 선택하면 오해를 부를 수 있습니다. 추상적 요약 — GPT, Claude, Gemini에서 사용 — 은 합성하고 바꿔 쓴 새 텍스트를 생성하여 더 읽기 쉬운 출력을 생성하지만 환각 위험이 높아집니다.
+- 한 문장으로: 단어 하나도 바뀌면 안 되면 추출적 요약, 큰 수정 없이 읽히는 결과가 필요하면 추상적 요약입니다.
+- **내 문서를 근거로 인용이 달린 답이 필요하면 Gemini Notebook이 그 용도이며, Claude·GPT·Gemini 같은 범용 모델은 종합과 다시 쓰기에 더 유연합니다.**
+- [Vectara 환각 리더보드](https://github.com/vectara/hallucination-leaderboard)는 각 모델에 문서 속 사실만으로 요약하게 하고 평가 모델 HHEM으로 채점합니다. 2026년 11월 30일자 표는 문서 7,700건 이상을 대상으로 합니다.
+- 이 수치는 해당 시험 데이터에 대한 것이며 여러분의 문서에 대한 것이 아닙니다. 이전 버전은 다른 데이터셋을 사용했으므로 과거의 1% 미만 수치와는 비교할 수 없습니다.
+- **등재 최저치:** finix_s1_32b(Ant Group) 1.8%, 이어 GPT-5.4 nano 3.1%, Gemini 2.5 Flash-Lite 3.3%
+- **현행 대형 모델:** GPT-6 Sol 6.5%, Claude Opus 5.5 9.9%, Gemini 3.1 Pro Preview 10.4%
+- **2026년 11월 30일 미등재:** GPT-6.2 Sol과 Claude Sonnet 5.5. 다른 모델의 수치를 적용하지 마십시오
+- Gemini Notebook, Claude, GPT-6.2 Sol, Gemini는 어떻게 다른가?
+- [Gemini Notebook (Google)](https://notebook.google.com)
+- [Claude Sonnet 5.5 (Anthropic)](https://claude.ai)
+- [GPT-6.2 Sol (OpenAI)](https://chatgpt.com)
+- [Gemini 3.1 Pro (Google)](https://gemini.google.com)
+- 모델 비교: 충실도, 컨텍스트, 가격 (2026)
+- API 정가(미국 달러, 2026년 12월 13일): [OpenAI](https://developers.openai.com/api/docs/pricing), [Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview), [Google](https://ai.google.dev/gemini-api/docs/pricing). 환각률은 셀에 적힌 모델의 값이며 열의 모델과 다를 수 있습니다.
+- 요약 프롬프트에 꼭 넣을 핵심 지시: "외부 지식을 추가하지 마십시오. 제공된 문서에서만 요약하십시오." PromptQuorum 테스트에서 이 단일 제약은 모든 모델에서 환각을 ~5%에서 1% 미만으로 줄였습니다.
+- 구조화된 프롬프트는 프레젠테이션에서 직접 활용 가능한 문서를 생성합니다. 개방형 프롬프트는 부문 데이터를 생략하고, 가이던스 변경을 묻어두며 내러티브 단락을 생성합니다.
+- 약 100만 토큰의 컨텍스트가 있으면 많은 문서는 청킹 없이 들어갑니다. 이를 넘는 문서 모음, 윈도우가 작은 로컬 모델, [중간 정보를 놓치기 쉬운](https://arxiv.org/abs/2307.03172) 긴 문서에는 여전히 필요합니다.
+- **문서가 컨텍스트 윈도우를 넘으면 구간(예: 500~2,000 토큰)으로 나눠 각각 요약한 뒤 요약을 다시 요약하십시오.** 구조가 분명하면 제목에서, 녹취록과 이메일은 단락에서 나눕니다.
+- 흔한 방식은 세 가지입니다. **Stuff**는 전체 글을 프롬프트 하나에 넣고, **Map-Reduce**는 조각을 따로 요약해 합치며, **Refine**은 첫 요약을 조각마다 갱신합니다.
+- 로컬 모델은 기본 윈도우가 작은 경우가 많습니다. [Ollama 기본값](https://docs.ollama.com/context-length)은 VRAM 24 GiB 미만에서 4k 토큰, 24~48 GiB에서 32k, 48 GiB 이상에서 256k이므로 긴 문서를 요약하기 전에 늘리십시오.
+- 윈도우가 커도 모든 구절이 똑같이 주목받는 것은 아닙니다. 중요한 문서는 섹션별로 요약한 뒤 합치십시오.
+- **반복적 요약은 첫 요약 뒤에 두 번째 지시를 주는 방식으로, 한 번에 처리할 때 빠진 내용을 찾는 데 도움이 됩니다.**
+- **초기 프롬프트:** "문서의 핵심 주장, 데이터, 결론을 요약하십시오. 불확실한 부분은 표시하십시오."
+- **보완 프롬프트:** "요약을 검토하십시오. 문서에는 있지만 요약에서 빠진 주장을 찾아 지금 추가하십시오."
+- **네, AI는 요약할 때도 환각을 일으킵니다. 원문이 프롬프트에 있어도 숫자를 바꾸거나 외부 지식을 더하거나 핵심을 빠뜨릴 수 있습니다.**
+- 언어 모델은 검증된 사실을 조회하지 않고 가장 그럴듯한 다음 토큰을 생성하므로 원문과 학습 지식이 섞일 수 있습니다. 이는 작업 흐름이 대비해야 할 [AI의 한계](/ko/prompt-engineering/ai-limitations-what-llms-cant-do) 중 하나입니다.
+- [Xu, Jain, Kankanhalli의 2024년 논문](https://arxiv.org/abs/2401.11817)은 대규모 언어 모델의 환각은 완전히 없앨 수 없다고 주장합니다.
+- **혼합 맥락 환각**: 원문의 사실과 학습 데이터의 사실이 섞임
+- **정보 누락**: 눈에 덜 띄는 위치의 핵심 주장이 빠짐
+- **사실 불일치**: 숫자나 날짜가 원문과 어긋남
+- **무관한 정보**: 원문에 없는 맥락이 추가됨
+- [2025년 Scientific Reports 논문](https://www.nature.com/articles/s41598-025-31075-1)(Liu 외)은 질문·답변 생성, 정렬, 평가(Q-S-E)로 환각을 반복적으로 찾아 고치는 방법을 제안하고 CNN/Daily Mail, PubMed, ArXiv에서 시험했습니다. PromptQuorum으로 한 문서를 여러 모델에 보내 비교하고, 서로 다른 구절부터 원문에서 확인하십시오.
+- 두 모델이 일치하면 신뢰도는 높아지지만 증명은 아닙니다. 같은 실수를 할 수 있기 때문입니다. 중요한 숫자는 원문에서 확인하십시오.
+- 프로덕션 문서 워크플로우의 경우 HHEM 충실도 점수와 완전성 확인을 결합하면 더 종합적인 품질 신호를 얻을 수 있습니다.
+- GDPR에서는 개인정보를 클라우드 API로 보낼 때 보통 처리 위탁 계약(제28조)이 필요하고, EEA 밖 이전에는 법적 근거(제5장)가 필요합니다. 한국의 개인정보 보호법에 따른 위탁·국외 이전 의무도 확인하십시오. [Mistral](https://mistral.ai) 같은 오픈 웨이트 모델을 자체 하드웨어에서 돌리면 모델 제공사에 문서를 보내지 않지만 다른 의무는 남습니다. 법률 자문이 아닙니다.
+- 중국의 [AI 생성 콘텐츠 표시 규정](https://www.chinalawtranslate.com/en/ai-labeling/)은 2025년 9월 1일부터 시행되어, 적용 대상 온라인 서비스 제공자에게 텍스트를 포함한 AI 생성 콘텐츠 표시를 요구합니다. 게시 전에 적용 대상인지 확인하십시오.
+- 일본에서는 경제산업성과 총무성이 AI Guidelines for Business를 공개했습니다. 문서를 사내에 두려면 Qwen3 8B 같은 오픈 모델을 Ollama로 실행할 수 있습니다.
+- 법률 문서, 계약서, 규제 문서에는 항상 추출적 요약이나 소스 인용이 있는 Gemini Notebook 같은 도구를 사용하십시오.
+- how-to-extract-and-summarise
+- **소스 유형에 따라 도구 선택.** PDF 및 문서에는 Gemini Notebook, 학술 논문에는 Elicit, 실시간 웹 요약에는 Perplexity를 사용하십시오.
+- **추출 스키마를 미리 정의.** 필요한 컬럼이나 필드와 각 데이터 유형을 모델에게 정확히 알려주십시오.
+- **Temperature를 0.1~0.3으로 설정.** 낮은 Temperature는 더 결정론적이고 일관된 출력을 생성합니다.
+- **대용량 문서를 여러 패스로 분할.** 100페이지 이상의 PDF의 경우 25페이지 섹션씩 추출하고 결과를 구조화된 형식으로 저장하십시오.
+- **주요 추출물을 소스로 검증.** 추출된 데이터의 10~20%를 원본 문서와 무작위로 교차 확인하십시오.
+- 네. 원문이 프롬프트에 있어도 숫자를 바꾸거나 외부 지식을 더하거나 핵심을 빠뜨릴 수 있습니다. 문서 7,700건 이상을 다루는 2026년 11월 30일 Vectara 표의 최저치는 1.8%이며, 여러 현행 대형 모델은 6~11%입니다. 중요한 내용은 원문에서 확인하십시오.
+- 추출적 요약과 추상적 텍스트 요약의 차이는 무엇입니까?
+- 추출적 요약은 원문 문장을 바꾸지 않고 뽑으므로 새 문장을 더하지 않지만, 선택 과정에서 맥락이 빠질 수 있습니다. 추상적 요약은 압축한 새 문장을 써서 읽기 좋지만 왜곡될 수 있습니다. 법률 문구에는 추출적, 경영진 요약과 연구 종합에는 추상적 요약을 쓰십시오.
+- 문서 요약에서 환각이 가장 적은 AI 모델은 무엇입니까?
+- 2026년 11월 30일 Vectara 표의 최저치는 finix_s1_32b(Ant Group) 1.8%이고, 이어 GPT-5.4 nano 3.1%, Gemini 2.5 Flash-Lite 3.3%입니다. 현행 대형 모델 중 GPT-6 Sol은 6.5%, Claude Opus 5.5는 9.9%, Gemini 3.1 Pro Preview는 10.4%입니다. 여러분의 문서에서는 순위가 다를 수 있습니다.
+- AI 요약 도구는 한 번에 얼마나 많은 글을 처리합니까?
+- API 기준 GPT-6.2 Sol은 105만 토큰, Claude Sonnet 5.5와 Gemini 3.1 Pro는 약 100만 토큰입니다. Anthropic에 따르면 현행 토크나이저에서 100만 토큰은 영어 약 55만 5천 단어입니다. Gemini Notebook(구 NotebookLM)은 소스당 50만 단어, AI 요금제 없이 소스 50개까지입니다. 채팅 앱과 로컬 환경은 훨씬 적을 수 있습니다.
+- 문서 요약에는 Gemini Notebook(구 NotebookLM)과 Claude 중 어느 것이 좋습니까?
+- 용도가 다릅니다. Gemini Notebook은 업로드한 소스를 바탕으로 답하고 주장을 소스에 연결해 내용 확인에 좋습니다. Claude는 범용 모델이라 종합과 논증에 유연하지만 학습 지식이 섞일 수 있습니다. 추적성은 전자, 분석은 후자입니다.
+- (1) "아래 문서에서만 요약하고 외부 지식을 추가하지 마십시오"라고 지시합니다. (2) 설정할 수 있으면 temperature를 낮춥니다. (3) 주장마다 근거 구절을 요청해 확인합니다. (4) 다른 모델과 비교해 확인할 구절을 찾습니다. 위험은 줄지만 사라지지는 않습니다.
+- 문서를 나눠 각각 요약한 뒤 합치는 방법입니다. 문서가 컨텍스트 윈도우를 넘거나(로컬은 대형 클라우드 모델의 약 100만 토큰보다 훨씬 작을 수 있습니다) 한 번에 처리하면 내용이 빠질 때 사용합니다. 제목이 있으면 제목에서 나누십시오.
+- ROUGE와 BERTScore란 무엇이며 어떤 지표를 써야 합니까?
+- ROUGE는 참조 요약과의 단어열 중첩을 재며 의미와 사실 정확성은 보지 않습니다. BERTScore는 임베딩을 비교해 비슷한 의미를 잡습니다. 둘 다 요약이 맞다는 것을 증명하지 않습니다. 원문이 주장을 뒷받침하는지 보는 HHEM 같은 충실도 검사와 완전성 검사를 더하십시오.
+- AI는 영어 이외의 문서도 요약할 수 있습니까?
+- 네, 현행 대형 모델과 많은 오픈 모델이 한국어 등 여러 언어를 처리하지만 품질은 언어와 모델마다 다릅니다. 자신의 문서로 시험하고 이름, 숫자, 부정 표현을 확인하십시오.
+- 개인정보나 기밀 문서를 AI 요약 도구에 보내도 됩니까?
+- 먼저 법적 근거와 제공사의 데이터 약관을 확인하십시오. 개인정보 보호법과 GDPR에서는 위탁과 국외 이전 요건을 따져야 합니다. 로컬 모델은 문서를 모델 제공사에 보내지 않지만 다른 의무는 남습니다. 법률 자문이 아닙니다.
+- 문서에서 출발하십시오. 고정된 소스에 대해 추적 가능한 답이 필요하면 Gemini Notebook, 학술 논문은 Elicit, 자동화는 구조화 출력을 지원하는 모델 API, 사외 반출이 안 되는 데이터는 로컬 모델을 시험하십시오. 정답을 아는 표본으로 비교하십시오.
+- [Vectara: Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — 리더보드 데이터(2026년 11월 30일)
+- [Liu et al., Scientific Reports](https://www.nature.com/articles/s41598-025-31075-1) — 환각을 반복적으로 찾아 고치는 방법(Scientific Reports, 2025)
+- [Xu, Jain, Kankanhalli: Hallucination is Inevitable](https://arxiv.org/abs/2401.11817) — 환각을 완전히 없앨 수 없는 이유(2024)
+- [Liu et al.: Lost in the Middle](https://arxiv.org/abs/2307.03172) — 긴 입력에서 위치의 영향
+- [SEI/CMU: Evaluating LLMs for Text Summarization](https://www.sei.cmu.edu/blog/evaluating-llms-for-text-summarization-introduction/) — LLM 요약 평가 프레임워크
+- [Google: Gemini Notebook Help](https://support.google.com/notebooklm/answer/16213268) — 요금제별 소스 한도
+- [Anthropic: Models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — 현행 모델과 가격
+- [Ollama: Context length](https://docs.ollama.com/context-length) — VRAM별 기본 컨텍스트 길이
+- [China Law Translate: AI labelling measures](https://www.chinalawtranslate.com/en/ai-labeling/) — 중국의 AI 콘텐츠 표시 규정

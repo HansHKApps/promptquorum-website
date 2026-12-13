@@ -17,7 +17,14 @@ const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'pe-heroes-'))
 async function loadArticle(slug) {
   const source = fs.readFileSync(path.join(ROOT, `src/lib/prompt-engineering/articles/${slug}.ts`), 'utf8')
   const file = path.join(TMP, `${slug}.mts`)
-  fs.writeFileSync(file, 'const keyToSlug=(k:string)=>k; const buildOgImageObject=(..._a:unknown[])=>({});\n' + source.replace(/^import .*$/gm, ''))
+  fs.writeFileSync(file, 'const keyToSlug=(k:string)=>k; const buildOgImageObject=(..._a:unknown[])=>({}); const authorPerson=()=>({});\n' + source.replace(/^import .*$/gm, (line) => {
+    // Keep section translations that live in a sibling *Translations.ts file.
+    const m = line.match(/^import \{(.+)\} from ["']@\/lib\/prompt-engineering\/(\w+Translations)["']/)
+    if (!m) return ''
+    const tr = fs.readFileSync(path.join(ROOT, `src/lib/prompt-engineering/${m[2]}.ts`), 'utf8')
+    fs.writeFileSync(path.join(TMP, `${m[2]}.mts`), tr.replace(/^import .*$/gm, ''))
+    return `import {${m[1]}} from './${m[2]}.mts';`
+  }))
   return (await import(pathToFileURL(file).href)).article
 }
 
@@ -80,15 +87,22 @@ const CODE_REVIEW = {
 }
 
 const PAGES = [
+  { slug: 'build-a-prompt-library', image: 'build-a-prompt-library-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'tokens-costs-limits', image: 'tokens-costs-limits-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'ai-code-review', image: 'ai-code-review-overview', bullets: (_a, lang) => CODE_REVIEW[lang] },
   { slug: 'fundamentals-of-prompt-optimization', image: 'fundamentals-of-prompt-optimization-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'prompt-building-blocks', image: 'prompt-building-blocks-5-blocks-overview', bullets: (a) => a.sections.tldr.items.slice(0, 5) },
+  { slug: 'control-the-output', image: 'control-the-output-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'single-prompt-method', image: 'single-prompt-method-overview', quote: true },
+  { slug: 'prompt-engineering-glossary', image: 'prompt-engineering-glossary-overview', quoteLangs: LANGS },
   { slug: 'best-prompt-optimization-tools-teams', image: 'best-prompt-optimization-tools-teams-overview', quote: true },
   { slug: 'best-tools-structured-output', image: 'best-tools-structured-output-overview', quote: true },
   { slug: 'chain-of-thought-prompting', image: 'chain-of-thought-prompting-overview', quote: true },
+  { slug: 'prompt-with-images', image: 'prompt-with-images-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'constrained-prompting', image: 'constrained-prompting-overview', quoteLangs: ['ja', 'zh'], bullets: (a) => a.sections.tldr.items.slice(0, 4) },
+  { slug: 'prompt-for-speed', image: 'prompt-for-speed-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
+  { slug: 'which-framework-to-use', image: 'which-framework-to-use-overview', quoteLangs: LANGS },
+  { slug: 'prompt-evaluation-metrics', image: 'prompt-evaluation-metrics-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
 ]
 
 // Short table cells for the building-blocks quick reference (only these four locales use this image).
@@ -166,7 +180,7 @@ for (const spec of PAGES.filter((p) => !only.length || only.includes(p.slug))) {
     const body = quote
       ? `<main><blockquote>${esc(a.metaDescription)}</blockquote></main>`
       : `<main><ol>${spec.bullets(a, lang).map((t, i) => `<li><span class="n">${i + 1}</span><span>${inline(t)}</span></li>`).join('')}</ol></main>`
-    await render(lang, shell(lang, head(a.title, spec.quote ? '' : a.metaDescription) + body + footer('Prompt Engineering Guide')), `${spec.image}-hero-${lang}`)
+    await render(lang, shell(lang, head(a.title, spec.quote ? '' : a.metaDescription ?? a.intro) + body + footer('Prompt Engineering Guide')), `${spec.image}-hero-${lang}`)
   }
 }
 

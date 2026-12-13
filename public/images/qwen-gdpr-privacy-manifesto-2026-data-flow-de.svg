@@ -24,7 +24,7 @@
   <!-- Right Panel: Local LLM (Goal) -->
   <rect x="432" y="55" width="340" height="230" rx="6" fill="#FFFFFF" stroke="#34A853" stroke-width="2"/>
   <rect x="432" y="55" width="340" height="4" rx="0" fill="#34A853"/>
-  <text x="602" y="82" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">Lokales LLM (Qwen 3.6 27B)</text>
+  <text x="602" y="82" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#34A853" text-anchor="middle">Lokales LLM (Qwen3.8-27B)</text>
 
   <circle cx="484" cy="125" r="20" fill="#34A853"/>
   <text x="484" y="131" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>

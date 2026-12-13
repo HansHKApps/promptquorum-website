@@ -26,13 +26,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
       twitterTitle: 'Brand Voice AI: 5-Step Setup Guide for 2026',
       twitterDescription: 'Brand voice AI → your tone on every draft. Voice pillars, guardrails, and tool comparison. Practical setup guide inside.',
       publishDate: '2026-03-24',
-      dateModified: '2026-08-28',
-      lastFactChecked: '2026-06-14',
+      dateModified: '2026-12-13',
+      lastFactChecked: '2026-12-13',
       readTime: '8 min read',
       educationalLevel: 'Beginner',
       audience: 'Content marketers, brand managers, and marketing teams building scalable content workflows with AI',
       primaryTerm: 'brand voice AI',
-      next_refresh_due: '2026-12-03',
+      next_refresh_due: '2027-04-01',
       toc: [
         { label: 'Key Takeaways', anchor: 'key-takeaways' },
         { label: 'Quick Facts', anchor: 'quick-facts' },
@@ -43,6 +43,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { label: 'How Do You Train AI to Speak in Your Brand Voice?', anchor: 'prompt-structure' },
         { label: 'What Does a Brand Voice Guidelines Template Look Like?', anchor: 'brand-voice-example' },
         { label: 'How Do You Prevent AI from Diluting Your Brand Voice?', anchor: 'guardrails' },
+        { label: 'How Do You Check Whether AI Output Is On-Brand?', anchor: 'voice-check' },
         { label: 'How Do You Start Training AI With Your Brand Voice?', anchor: 'how-to-start' },
         { label: 'What Are Common Mistakes When Training Brand Voice AI?', anchor: 'common-mistakes' },
         { label: 'Regional Considerations', anchor: 'regional-considerations' },
@@ -56,7 +57,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Brand Voice AI: How to Train Models to Match Your Tone',
         description: 'Learn how to train AI models to understand and apply your brand voice. Includes voice pillars, style guidelines, vocabulary rules, and guardrails to maintain brand consistency at scale.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-13',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
         image: buildOgImageObject(OG_SLUG, 'en'),
@@ -75,35 +76,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '@type': 'Thing', name: 'Content Marketing' },
         ],
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'How to Train AI With Your Brand Voice',
-        inLanguage: 'en',
-        description: 'A 5-step guide to training any AI model to generate content that matches your brand tone, style, and vocabulary.',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Define your voice pillars', text: 'Choose 3–5 adjectives that describe your brand tone (e.g., "clear, helpful, confident, approachable"). Write them down — these become your reference whenever you brief AI.' },
-          { '@type': 'HowToStep', position: 2, name: 'Collect on-brand and off-brand examples', text: 'Gather 5–10 real on-brand excerpts (blog intros, emails, ads) and 3–5 off-brand counter-examples showing what to avoid (too salesy, too stiff). Concrete contrast trains AI more effectively than rules alone.' },
-          { '@type': 'HowToStep', position: 3, name: 'Create a reusable brand voice instruction block', text: 'Write a single instruction template: Voice pillars, Style (formality, sentence length, humour), Use (preferred phrases), Avoid (banned phrases/tones), On-tone examples. Store it in a shared doc or prompt library.' },
-          { '@type': 'HowToStep', position: 4, name: 'Apply it consistently across generation, rewriting, and QA', text: 'Whether drafting new copy or auditing existing content, use the same voice block. Consistency across prompts maintains tone alignment across channels and teams.' },
-          { '@type': 'HowToStep', position: 5, name: 'Run a voice QA check before publishing', text: 'Use AI itself: "Is this on-brand according to our voice guidelines? If not, flag which sentences deviate and why." This catches drift automatically before content reaches customers.' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'en',
-        mainEntity: [
-          { '@type': 'Question', name: 'What is brand voice AI?', acceptedAnswer: { '@type': 'Answer', text: 'Brand voice AI is a configuration layer on top of a general AI model that learns your specific tone, style, and vocabulary from example copy, then applies those patterns to every piece of content it generates or reviews.' } },
-          { '@type': 'Question', name: 'How do I train AI to match my brand voice?', acceptedAnswer: { '@type': 'Answer', text: 'Define 3–5 voice pillars, collect 5–10 on-brand and 3–5 off-brand examples, write a reusable voice instruction block, and paste it into every generation or QA prompt.' } },
-          { '@type': 'Question', name: 'Which tools support brand voice AI?', acceptedAnswer: { '@type': 'Answer', text: 'Jasper\'s Brand Voice, HubSpot\'s brand voice setup, Copy.ai Brand Voice, Semji AI+ Brand Voice, and Blaze.ai all support defining and applying a reusable voice profile.' } },
-          { '@type': 'Question', name: 'What are voice pillars?', acceptedAnswer: { '@type': 'Answer', text: 'Voice pillars are 3–5 adjectives that capture your brand personality — for example, "clear, helpful, confident, approachable." They act as a shorthand reference for writers and AI alike.' } },
-          { '@type': 'Question', name: 'How is brand voice AI different from a style guide?', acceptedAnswer: { '@type': 'Answer', text: 'A style guide is a document humans read. Brand voice AI is an instruction set that AI models can act on — it converts the style guide into prompts, examples, and rules that condition model output in real time.' } },
-          { '@type': 'Question', name: 'Can AI really replicate my brand voice accurately?', acceptedAnswer: { '@type': 'Answer', text: 'With clear voice pillars, strong on-tone examples, and explicit do/don\'t vocabulary rules, AI can consistently match tone, formality, and preferred phrasing. Most teams use AI for first drafts and QA, then apply human judgment before publishing.' } },
-          { '@type': 'Question', name: 'What guardrails prevent brand voice drift?', acceptedAnswer: { '@type': 'Answer', text: 'Use a short banned-phrases list in every prompt, run AI-generated batches through a voice QA check, require human review for high-risk content, and periodically refresh your training examples as your brand evolves.' } },
-          { '@type': 'Question', name: 'Does brand voice AI work for multilingual content?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. Voice pillars and style rules apply to localized content, though on-tone examples must be sourced from each target language — not translated from English.' } },
-        ],
       },
       sections: {
 
@@ -124,7 +96,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Quick Facts',
           items: [
             '3–5 voice pillars recommended for any brand voice profile',
-            'Minimum 5–10 on-brand examples needed for reliable AI training',
+            'A practical starting point is 5–10 on-brand examples',
             'Include 3–5 off-tone examples for contrast learning — AI learns boundaries from counter-examples',
             'Quarterly voice profile refresh cycle recommended to stay current with brand evolution',
             'As of 2026, Jasper, Copy.ai, HubSpot, Semji, and Blaze.ai all offer native brand voice profiling',
@@ -171,14 +143,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Brand Voice AI Tools Compared',
           content: [
             '**Five major platforms support brand voice AI as of 2026, each with a different training approach and integration model.** The table below covers the key differentiators to help you choose the right tool for your stack.',
+            'Prices are in USD as listed on the vendors\' pricing pages on 13 December 2026, without tax. [Jasper](https://www.jasper.ai/pricing): Pro includes 1 seat and 2 Brand Voices. [Copy.ai](https://www.copy.ai/prices): the Chat plan covers 5 seats. [Copy.ai](https://www.copy.ai/prices) and [Blaze.ai](https://www.blaze.ai/pricing) do not list brand voice by name in their plan features (Blaze lists a Brand Kit), so confirm it before you buy. [HubSpot](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai): brand voice needs a Professional or Enterprise subscription and supports English, Spanish, Portuguese, French, German, and Japanese. [Semji](https://semji.com/pricing/): quote only.',
           ],
           columns: ['Tool', 'Voice Training Method', 'Multi-language', 'SEO Integration', 'Pricing Model'],
           rows: [
-            { 'Tool': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', 'Voice Training Method': 'Paste examples', 'Multi-language': 'Yes', 'SEO Integration': 'No', 'Pricing Model': 'From $39/seat/mo' },
-            { 'Tool': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', 'Voice Training Method': 'Voice profiles', 'Multi-language': 'Yes', 'SEO Integration': 'No', 'Pricing Model': 'Paid plans from $24/mo' },
-            { 'Tool': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', 'Voice Training Method': 'Brand voice setup', 'Multi-language': 'Limited', 'SEO Integration': 'Yes (HubSpot SEO)', 'Pricing Model': 'CRM-bundled' },
-            { 'Tool': '[Semji AI+](https://semji.com/features/brand-voice/)', 'Voice Training Method': 'Examples + SEO rules', 'Multi-language': 'Yes', 'SEO Integration': 'Yes (built-in)', 'Pricing Model': 'Enterprise' },
-            { 'Tool': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', 'Voice Training Method': 'Profile builder', 'Multi-language': 'Yes', 'SEO Integration': 'No', 'Pricing Model': 'From $79/mo' },
+            { 'Tool': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', 'Voice Training Method': 'Paste examples', 'Multi-language': 'Yes', 'SEO Integration': 'No', 'Pricing Model': 'Pro $69/seat/mo; $59 billed yearly' },
+            { 'Tool': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', 'Voice Training Method': 'Voice profiles', 'Multi-language': 'Yes', 'SEO Integration': 'No', 'Pricing Model': 'Chat $29/mo; $24 billed yearly' },
+            { 'Tool': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', 'Voice Training Method': 'Brand voice setup', 'Multi-language': '6 languages', 'SEO Integration': 'Yes (HubSpot SEO)', 'Pricing Model': 'Professional or Enterprise plan' },
+            { 'Tool': '[Semji AI+](https://semji.com/features/brand-voice/)', 'Voice Training Method': 'Examples + SEO rules', 'Multi-language': 'Yes', 'SEO Integration': 'Yes (built-in)', 'Pricing Model': 'Quote only' },
+            { 'Tool': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', 'Voice Training Method': 'Profile builder', 'Multi-language': 'Yes', 'SEO Integration': 'No', 'Pricing Model': 'From $79/mo; $52 billed yearly' },
           ],
         },
 
@@ -227,7 +200,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'brand-voice-example',
           title: 'What Does a Brand Voice Guidelines Template Look Like?',
           content: [
-            'A typical "brand voice" instruction you might store and reuse with your AI looks like this (adapted from real-world examples):',
+            'A typical "brand voice" instruction you might store and reuse with your AI looks like this (an illustrative template, not taken from a real company):',
           ],
           blockquote: '**Style:** Professional but personable. Expert, not arrogant. Avoid hype.\n**Tone:** Calm, clear, supportive.\n**Personality:** We simplify complex topics. We speak to people, not at them.\n**Use:** "smart planning," "clarity," "trusted partner."\n**Avoid:** "disrupt," "game-changing," "unlock explosive growth."',
         },
@@ -263,6 +236,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
 
+        voiceCheck: { id: 'voice-check', title: 'How Do You Check Whether AI Output Is On-Brand?', content: [
+          '**Score a sample of drafts against a short rubric before you trust the voice profile.** Take pieces your editors have already marked on-brand or off-brand, ask the model to judge them without seeing the labels, and compare the verdicts. Where they disagree, tighten the rule or add an example.',
+        ], items: [
+          '**Tone:** do the voice pillars hold, and does the tone fit the situation? A support reply about a problem needs a different register than a product announcement.',
+          '**Vocabulary:** preferred terms are used and banned ones are absent.',
+          '**Function:** the style rules did not break length limits, links, or the actual task.',
+          '**Facts:** check every claim against an approved source. A good tone score says nothing about accuracy.',
+          '**Changes:** re-run the same samples after you edit the voice block, change the model, or update your messaging.',
+        ] },
+
         howToStart: {
           id: 'how-to-start',
           title: 'How Do You Start Training AI With Your Brand Voice?',
@@ -271,7 +254,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Collect your best 5–10 on-brand examples and 3–5 off-brand examples.** Gather real copy (blog intros, emails, social posts, ads) that exemplify your voice. Include counter-examples showing what you want to avoid (too salesy, too stiff, too casual). This gives AI concrete patterns to learn from.',
             '**Create a reusable brand voice instruction block you can paste into any prompt.** Template: \'Voice pillars: [3–5 adjectives]. Style: [formal/casual, sentence length, humour]. Use: [preferred phrases]. Avoid: [banned phrases/tones]. On-tone examples: [1–2 short excerpts].\' Store this in a shared doc or prompt library.',
             '**Apply the voice instruction consistently across all content—generation, rewriting, and QA.** Whether drafting new copy or auditing existing content, use the same voice block. This maintains consistency across channels and teams.',
-            '**Run AI-generated content through a \'voice QA\' check before publishing.** Use AI itself: \'Is this on-brand according to our voice guidelines? If not, flag which sentences deviate and why.\' This catches drifts automatically.',
+            '**Run AI-generated content through a \'voice QA\' check before publishing.** Use AI itself: \'Is this on-brand according to our voice guidelines? If not, flag which sentences deviate and why.\' This helps you catch drift early.',
           ],
         },
 
@@ -309,9 +292,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Regulatory environment and cultural context both affect how you deploy brand voice AI.** Three areas require specific attention.',
           ],
           items: [
-            '**EU — GDPR and EU AI Act:** Any brand voice training data containing personal information (customer emails, support transcripts) is subject to GDPR Article 6 processing requirements. The EU AI Act\'s transparency provisions, phasing in through 2025–2026, may require disclosure when AI-generated marketing content is published to EU audiences. Consult your legal team before using customer data as voice training examples.',
-            '**US — FTC Guidelines:** The FTC\'s 2023 guidance on AI-generated endorsements and marketing claims applies directly to brand voice AI outputs. AI-generated content that makes specific claims about products or services must be factually accurate — the "brand voice" framing does not exempt it from endorsement or truth-in-advertising rules.',
-            '**Localisation:** Brand voice must adapt to cultural context, not just translate. The same voice pillars applied to German copy will produce different output than to US English copy, because formality, directness, and humour land differently across cultures. French and Japanese brand voice needs examples sourced in those languages — not translated from English — to reflect authentic local register.',
+            '**EU: GDPR and AI Act:** Training examples that contain personal data (customer emails, support transcripts) fall under GDPR, including the Article 6 lawful basis. [AI Act Article 50](https://artificialintelligenceact.eu/article/50/) has applied since 2 August 2026: it covers deepfakes and AI-generated text published to inform the public on matters of public interest, with an exception for human-reviewed text under editorial responsibility. Ask counsel whether your content falls under it.',
+            '**US: FTC rules:** Truth-in-advertising rules apply to AI-written claims like any other claim. The [FTC rule announced in 2024](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) bans fake reviews, including AI-generated ones.',
+            '**Localization:** Brand voice must adapt to cultural context, not just translate. Formality, directness, and humor land differently across cultures, so collect examples written in each target language rather than translated from English.',
           ],
         },
 
@@ -327,6 +310,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'Can AI really replicate my brand voice accurately?', a: 'With clear voice pillars, strong on-tone examples, and explicit do/don\'t vocabulary rules, AI can consistently match tone, formality, and preferred phrasing. It cannot capture every nuance without human review — especially for high-stakes content. Most teams use AI for first drafts and QA, then apply human judgment before publishing.' },
             { q: 'What guardrails prevent brand voice drift?', a: 'Use a short banned-phrases list in every prompt, run AI-generated batches through a voice QA check, require human review for high-risk content (legal, medical, financial), and periodically refresh your training examples as your brand evolves. Without these, models gradually drift toward generic marketing language.' },
             { q: 'Does brand voice AI work for multilingual content?', a: 'Yes. The same voice pillars and style rules apply to localized content, though on-tone examples must be sourced from each target language — not translated from English. Tone is culturally specific, so French or Japanese brand voice needs French or Japanese example copy.' },
+            { q: 'Do I need to fine-tune a model so it recognizes my brand tone?', a: 'Usually not at the start. Put the voice rules and labelled examples into the prompt or a voice profile, then test it on drafts your editors have already judged. Consider fine-tuning or a separate classifier only if that test keeps failing and you have many reviewed examples.' },
+            { q: 'What should a brand voice brief contain besides tone?', a: 'Your audience, your positioning (what you offer, for whom, and how you differ), approved claims, and terms to avoid. For image tools, write visual rules as exact values such as color codes, fonts, and logo use.' },
+            { q: 'Is a paid brand voice tool worth it, or is a style prompt enough?', a: 'A shared instruction block in a general AI model is enough to test the idea, and it keeps the voice stable when writers change, as long as everyone uses the same block. A paid platform adds stored profiles, team access, and workflows. Compare its price with that benefit.' },
+            { q: 'Can AI voices say branded terms correctly?', a: 'That is a text-to-speech question rather than a writing one. Check whether your speech tool supports a pronunciation dictionary or phoneme tags such as [SSML](https://www.w3.org/TR/speech-synthesis11/), add your brand and product names, and listen to the output.' },
+            { q: 'Can I use customer emails or support chats as training examples?', a: 'Only with a legal basis. Remove personal data from examples where possible. Under GDPR you need an Article 6 basis, and a vendor that processes the data for you needs a data processing agreement (Article 28). Other countries have their own laws. Ask legal counsel.' },
+            { q: 'Is brand voice AI suitable for a small team?', a: 'A small team can start with a one-page voice block, a few good examples, and human review. Check the vendor\'s data processing terms, hosting location, and price before you roll a paid tool out.' },
           ],
         },
 
@@ -346,11 +335,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           title: 'Sources',
           items: [
-            '[Jasper Brand Voice Documentation](https://www.jasper.ai/features/brand-voice) — feature overview for voice profile creation and application',
-            '[HubSpot AI Brand Voice Setup](https://knowledge.hubspot.com/content/use-brand-voice-in-ai-assistant) — official guide to configuring brand voice in HubSpot AI tools',
-            '[Copy.ai Brand Voice Guide](https://www.copy.ai/blog/brand-voice) — workflow documentation for defining and applying a brand voice profile',
-            '[Semji AI+ Brand Voice](https://semji.com/en/features/ai-content-assistant/) — SEO-integrated brand voice generation platform',
-            '[Nielsen Norman Group — Voice and Tone in UX Writing](https://www.nngroup.com/articles/tone-voice-ux/) — foundational research on tone consistency and brand perception',
+            '[Jasper Brand Voice](https://www.jasper.ai/features/brand-voice) — voice profile feature overview',
+            '[HubSpot Knowledge Base](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai) — setup steps, plans, and supported languages',
+            '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice) — brand voice feature page',
+            '[Semji AI+ Brand Voice](https://semji.com/features/brand-voice/) — brand voice feature page',
+            '[Nielsen Norman Group: tone of voice](https://www.nngroup.com/articles/tone-of-voice-dimensions/) — dimensions for describing tone',
+            '[Regulation (EU) 2024/1689 (AI Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — Article 50 transparency rules',
           ],
         },
 
@@ -372,13 +362,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
       twitterTitle: 'Brand-Voice-AI: 5-Schritte Anleitung für 2026',
       twitterDescription: 'Brand Voice KI → Ihr Ton in jedem Entwurf. Stimmpfeiler, Leitplanken und Tool-Vergleich. Praxisleitfaden mit Vorlagen.',
       publishDate: '2026-03-24',
-      dateModified: '2026-08-30',
-      lastFactChecked: '2026-06-14',
+      dateModified: '2026-12-13',
+      lastFactChecked: '2026-12-13',
       readTime: '8 Min. Lesezeit',
       educationalLevel: 'Beginner',
       audience: 'Content-Marketer, Brand Manager und Marketingteams, die skalierbare Content-Workflows mit KI entwickeln',
       primaryTerm: 'Brand-Voice-AI',
-      next_refresh_due: '2026-12-03',
+      next_refresh_due: '2027-04-01',
       toc: [
         { label: 'Zusammenfassung', anchor: 'key-takeaways' },
         { label: 'Schnelle Fakten', anchor: 'quick-facts' },
@@ -389,6 +379,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { label: 'Wie trainieren Sie KI, um in Ihrer Marke zu sprechen?', anchor: 'prompt-structure' },
         { label: 'Wie sieht eine Brand-Voice-Richtlinien-Vorlage aus?', anchor: 'brand-voice-example' },
         { label: 'Wie verhindern Sie, dass KI Ihre Marke verwässert?', anchor: 'guardrails' },
+        { label: 'Wie prüfen Sie, ob KI-Texte zu Ihrer Marke passen?', anchor: 'voice-check' },
         { label: 'Wie starten Sie mit Brand-Voice-AI-Training?', anchor: 'how-to-start' },
         { label: 'Häufige Fehler beim Brand-Voice-AI-Training', anchor: 'common-mistakes' },
         { label: 'Regionale Überlegungen', anchor: 'regional-considerations' },
@@ -403,7 +394,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Brand-Voice-AI: KI-Modelle trainieren, um in Ihrer Marke zu sprechen',
         description: 'Erfahren Sie, wie Sie KI-Modelle trainieren, um Ihre Marke zu verstehen und anzuwenden. Enthält Sprachsäulen, Stilrichtlinien, Vokabularvorgaben und Schutzmaßnahmen, um Markenkonsistenz im großen Maßstab zu gewährleisten.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         inLanguage: 'de',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
@@ -424,155 +415,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Wie Sie KI mit Ihrer Brand-Voice trainieren',
-        inLanguage: 'de',
-        description: 'Eine 5-Schritte-Anleitung zum Trainieren jedes KI-Modells, um Inhalte zu generieren, die Ihrem Markenton, -stil und -vokabular entsprechen.',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Definieren Sie Ihre Sprachsäulen', text: 'Wählen Sie 3–5 Adjektive, die Ihren Markenton beschreiben (z. B. „klar, hilfreich, selbstbewusst, zugänglich"). Schreiben Sie sie auf — sie werden Ihre Referenz, wenn Sie KI briefen.' },
-          { '@type': 'HowToStep', position: 2, name: 'Sammeln Sie markengerechte und nicht-markengerechte Beispiele', text: 'Sammeln Sie 5–10 echte markengerechte Auszüge (Blog-Intros, E-Mails, Anzeigen) und 3–5 nicht-markengerechte Gegenbeispiele, die zeigen, was zu vermeiden ist (zu marketingorientiert, zu steif). Konkreter Kontrast trainiert KI effektiver als nur Regeln.' },
-          { '@type': 'HowToStep', position: 3, name: 'Erstellen Sie einen wiederverwendbaren Brand-Voice-Anweisungsblock', text: 'Schreiben Sie eine einzelne Anweisungsvorlage: Sprachsäulen, Stil (Formalität, Satzlänge, Humor), Verwenden (bevorzugte Phrasen), Vermeiden (verbotene Phrasen/Töne), Markengerechte Beispiele. Speichern Sie sie in einem gemeinsamen Dokument oder einer Prompt-Bibliothek.' },
-          { '@type': 'HowToStep', position: 4, name: 'Wenden Sie sie konsistent bei Generierung, Umschreiben und QA an', text: 'Egal ob Sie neue Kopie entwerfen oder bestehende Inhalte überprüfen, verwenden Sie denselben Voice-Block. Konsistenz über Prompts hinweg wahrt die Tonausrichtung über Kanäle und Teams.' },
-          { '@type': 'HowToStep', position: 5, name: 'Führen Sie vor der Veröffentlichung eine Voice-QA-Überprüfung durch', text: 'Nutzen Sie KI selbst: „Ist dies markengerecht gemäß unserer Sprachrichtlinien? Wenn nicht, kennzeichnen Sie, welche Sätze abweichen und warum." Dies erfasst Drift automatisch, bevor Inhalte Kunden erreichen.' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'de',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            'name': 'Was ist brand voice AI?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Brand voice AI is a configuration layer on top of a general AI model that learns your specific tone, style, and vocabulary from example copy, then applies those patterns to every piece of content it generates or reviews.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'How do I train AI to match my brand voice?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Define 3–5 voice pillars, collect 5–10 on-brand and 3–5 off-brand examples, write a reusable voice instruction block, and paste it into every generation or QA prompt.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Which tools support brand voice AI?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Jasper\'s Brand Voice, HubSpot\'s brand voice setup, Copy.ai Brand Voice, Semji AI+ Brand Voice, and Blaze.ai all support defining and applying a reusable voice profile.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'What are voice pillars?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Voice pillars are 3–5 adjectives that capture your brand personality — for example, "clear, helpful, confident, approachable." They act as a shorthand reference for writers and AI alike.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'How is brand voice AI different from a style guide?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'A style guide is a document humans read. Brand voice AI is an instruction set that AI models can act on — it converts the style guide into prompts, examples, and rules that condition model output in real time.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Can AI really replicate my brand voice accurately?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'With clear voice pillars, strong on-tone examples, and explicit do/don\'t vocabulary rules, AI can consistently match tone, formality, and preferred phrasing. Most teams use AI for first drafts and QA, then apply human judgment before publishing.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'What guardrails prevent brand voice drift?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Use a short banned-phrases list in every prompt, run AI-generated batches through a voice QA check, require human review for high-risk content, and periodically refresh your training examples as your brand evolves.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Does brand voice AI work for multilingual content?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Yes. Voice pillars and style rules apply to localized content, though on-tone examples must be sourced from each target language — not translated from English.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Wie trainiere ich KI, um meine Marke nachzuahmen?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Definieren Sie 3–5 Sprachsäulen, sammeln Sie 5–10 markengerechte und 3–5 nicht-markengerechte Beispiele, schreiben Sie einen wiederverwendbaren Voice-Anweisungsblock und fügen Sie ihn in jeden Generations- oder QA-Prompt ein.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Was sind Sprachsäulen?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Sprachsäulen sind 3–5 Adjektive, die Ihre Markenpersönlichkeit erfassen — zum Beispiel „klar, hilfreich, selbstbewusst, zugänglich." Sie dienen als Kurzreferenz für Autoren und KI gleichermaßen.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Wie unterscheidet sich Brand-Voice-AI von einem Stilleitfaden?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ein Stilleitfaden ist ein Dokument, das Menschen lesen. Brand-Voice-AI ist ein Anweisungssatz, auf den KI-Modelle reagieren können — er konvertiert den Stilleitfaden in Prompts, Beispiele und Regeln, die die Modellausgabe in Echtzeit steuern.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Kann KI meine Marke wirklich genau replizieren?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Mit klaren Sprachsäulen, starken markengerechten Beispielen und expliziten Do\'s und Don\'ts-Vokabularvorgaben kann KI Ton, Formalität und bevorzugte Phrasenformulierung konsistent abgleichen. Die meisten Teams nutzen KI für Erste Entwürfe und QA, wenden dann menschliche Bewertung vor der Veröffentlichung an.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Welche Schutzmaßnahmen verhindern Markenton-Drift?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Verwenden Sie eine kurze Liste verbotener Phrasen in jedem Prompt, führen Sie KI-generierte Chargen durch eine Voice-QA-Überprüfung, benötigen Sie menschliche Überprüfung für hochriskante Inhalte und aktualisieren Sie regelmäßig Ihre Trainingsbeispiele, während sich Ihre Marke entwickelt.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Funktioniert Brand-Voice-AI für mehrsprachige Inhalte?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ja. Sprachsäulen und Stilregeln gelten für lokalisierte Inhalte, obwohl markengerechte Beispiele aus jeder Zielsprache stammen müssen — nicht aus dem Englischen übersetzt.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Muss ich bei der Verwendung von Brand-Voice-AI die DSGVO beachten?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Ja. Trainierungsdaten für Brand-Voice-AI, die persönliche Informationen enthalten (Kundenmails, Support-Protokolle), unterliegen der DSGVO Artikel 28. Überprüfen Sie mit Ihrem Datenschutzteam, ob die Speicherung und Verarbeitung den Anforderungen entspricht. Die EU-AI-Akt-Transparenzbestimmungen (2025–2026) können auch eine Offenlegung erfordern, wenn KI-generierte Marketinginhalte an EU-Audiences veröffentlicht werden.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Ist Brand-Voice-AI für den deutschen Mittelstand geeignet?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Absolut. Für Mittelständler bietet Brand-Voice-AI Skalierungsmöglichkeiten ohne zusätzliche Einstellungen. Die meisten Plattformen entsprechen den BSI-Grundschutz-Anforderungen und unterstützen lokale Datenresidenz. Empfohlen: Jasper und HubSpot für deutschsprachige Teams mit Enterprise-Standards.',
-            },
-          },
-        ],
-      },
       sections: {
         keyTakeaways: {
           id: 'key-takeaways',
@@ -582,7 +424,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Brand-Voice-AI ist eine Trainingskonfiguration**, keine separate Software — es funktioniert in Jasper, HubSpot, Copy.ai und anderen durch Beispiele und Regeln, die Sie selbst festlegen.',
             '**3–5 Sprachsäulen + 5–10 markengerechte Beispiele + eine Avoid-Liste** sind das Minimum für zuverlässiges Training. Konkreter Kontrast (markengerecht vs. nicht-markengerecht) lehrt KI schneller als Regeln allein.',
             '**Wenden Sie dieselbe Voice-Block in jedem Prompt** an — Generation, Umschreiben, QA. Konsistenz über Prompts hinweg hält den Ton über Kanäle und Teams einheitlich.',
-            '**Führen Sie vor der Veröffentlichung eine Voice-QA-Überprüfung durch** mit KI selbst: „Ist dies markengerecht? Wenn nicht, welche Sätze abweichen?" Dies erfasst Drift automatisch.',
+            '**Führen Sie vor der Veröffentlichung eine Voice-QA-Überprüfung durch** mit KI selbst: „Ist dies markengerecht? Wenn nicht, welche Sätze abweichen?" So fällt Drift früher auf.',
             '**Aktualisieren Sie vierteljährlich** — Brand-Voice-Profile sollten sich mit Ihrer Markenentwicklung weiterentwickeln. Überprüfen Sie alle 6 Monate auf Sättigung und Konsistenz.'
           ],
         },
@@ -591,7 +433,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Schnelle Fakten',
           items: [
             '3–5 Sprachsäulen werden für jedes Brandprofil empfohlen',
-            'Mindestens 5–10 markengerechte Beispiele sind für zuverlässiges KI-Training erforderlich',
+            'Als Startpunkt eignen sich 5–10 markengerechte Beispiele',
             'Beinhalten Sie 3–5 nicht-markengerechte Gegenbeispiele für Kontrastlernen — KI lernt Grenzen von Gegenbeispielen',
             'Vierteljährlicher Voice-Profile-Aktualisierungszyklus wird empfohlen, um mit der Markenentwicklung Schritt zu halten',
             'Ab 2026 bieten Jasper, Copy.ai, HubSpot, Semji und Blaze.ai alle native Brand-Voice-Profiling an',
@@ -615,19 +457,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Wie lernen Brand-Voice-AI-Tools Ihren Ton?',
           content: [
             '**Die meisten Plattformen verwenden einen einfachen, drei-Stufen-Prozess: Beispiel → Vergleich → Anwendung.** Sie geben dem Modell eine Liste von Sprachsäulen (Ihre Persönlichkeit), Beispiele markengerechter Kopie (was richtig ist) und nicht-markengerechter Kopie (was zu vermeiden ist) und ein Verbot-Vokabular-Set (keine Klischees, keine Jargon). Das Modell vergleicht diese und findet Muster: Satzlänge, Wortauswahl, Ton.',
-            '**Dann wird dieser "Stimmen-Vektor" — das interne Muster-Set des Modells — in jeden neuen Prompt eingegeben.** Wenn Sie sagen "Generiere einen Blog-Intro in unserer Brand-Voice", verwendet das System diese Muster als Filterung. Es könnte sagen "Vermeiden Sie komplexe Sätze (nicht unserer Sprachsäule entsprechend)", "Verwenden Sie aktive Verben" oder "Stoppen Sie, wenn Sie das Wort \'Innovation\' verwenden wollen" (verboten).',
+            '**Danach gibt das Tool diese Beschreibung Ihrer Stimme jeder neuen Anfrage mit.** Bei „Schreibe ein Blog-Intro in unserer Brand-Voice" helfen die gespeicherten Regeln, etwa kurze Sätze, aktive Verben und das Vermeiden verbotener Wörter.',
           ],
           items: [
             '**Beispiel-Kontrast ist der Schlüssel** — nicht nur „das ist gut" sondern „das ist gut, das ist nicht gut". KI lernt Grenzen schneller von Gegenbeispielen als von Regeln allein.',
             '**Sprachsäulen wirken als Merkmalskompression** — statt „3.000 Wörter in unserem Leitfaden lesen", liest KI „klar, hilfreich, selbstbewusst" und wendet diese auf jede Generation an.',
-            '**Der Prozess ist iterativ** — frühe Generationen stimmen zu 60–70 % überein. Nach 3–5 Runden Feedback (manuelles Überarbeiten + Beispiele hinzufügen) erreichen Sie 85–95 % Konsistenz.',
-            '**Saisonale Auffrischung zählt** — wenn sich Ihre Marke entwickelt (neue Kampagne, neuer Kundentyp), aktualisieren Sie Ihre Beispiele. Eine 6-Monate alte Trainings-Suite wird zu lose und benötigt neue Beispiele.'
+            '**Der Prozess ist iterativ:** Frühe Entwürfe brauchen meist mehr Nachbearbeitung. Fügen Sie korrigierte Ergebnisse als neue Beispiele hinzu und testen Sie erneut.',
+            '**Auffrischen zählt:** Wenn sich Ihre Marke entwickelt (neue Kampagne, neue Zielgruppe), aktualisieren Sie die Beispiele, sonst passen sie nicht mehr.'
           ],
         },
         toolProcessAdvanced: {
           id: 'tool-process-advanced',
           content: [
-            'Beachten Sie, dass Plattformen wie Jasper, HubSpot und Copy.ai das Trainingsmodell auf der Serverseite speichern — Ihre Beispiele und Sprachblöcke sind nur für Ihren Workspace sichtbar. Dies bedeutet auch, dass Sie, um Ihre Brand-Voice zu aktualisieren, nicht Ihr Modell neu trainieren müssen; Sie führen einfach neue Beispiele ein oder passen Ihren Block an und die Änderung gilt ab sofort für alle neuen Generierungen.'
+            'Plattformen wie Jasper und HubSpot speichern Ihr Voice-Profil in Ihrem Konto. Um die Stimme zu aktualisieren, trainieren Sie kein Modell neu, sondern passen Beispiele oder Regeln im Profil an.',
           ],
         },
         toolComparison: {
@@ -635,14 +477,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Vergleich von Brand-Voice-AI-Tools',
           content: [
             '**Fünf große Plattformen unterstützen Brand-Voice-AI ab 2026, jeweils mit einem anderen Trainingsansatz und Integrationsmodell.** Die Tabelle unten zeigt die Schlüsseldifferenzierer, um das richtige Tool für Ihren Stack auszuwählen.',
+            'Preise in US-Dollar laut den Preisseiten der Anbieter am 13. Dezember 2026, ohne Steuern. [Jasper](https://www.jasper.ai/pricing): Pro enthält 1 Nutzerplatz und 2 Brand Voices. [Copy.ai](https://www.copy.ai/prices): Der Chat-Tarif umfasst 5 Plätze. [Copy.ai](https://www.copy.ai/prices) und [Blaze.ai](https://www.blaze.ai/pricing) führen Brand Voice nicht namentlich in den Tarifleistungen (Blaze nennt ein Brand Kit), klären Sie das vor dem Kauf. [HubSpot](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai): Brand Voice erfordert ein Professional- oder Enterprise-Abonnement und unterstützt Englisch, Spanisch, Portugiesisch, Französisch, Deutsch und Japanisch. [Semji](https://semji.com/pricing/): nur auf Anfrage.',
           ],
           columns: ['Tool', 'Stimmen-Trainingsmethode', 'Mehrsprachig', 'SEO-Integration', 'Preismodell'],
           rows: [
-            { 'Tool': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', 'Stimmen-Trainingsmethode': 'Beispiele einfügen', 'Mehrsprachig': 'Ja', 'SEO-Integration': 'Nein', 'Preismodell': 'Ab 39 $/Nutzer/Monat' },
-            { 'Tool': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', 'Stimmen-Trainingsmethode': 'Voice-Profile', 'Mehrsprachig': 'Ja', 'SEO-Integration': 'Nein', 'Preismodell': 'Ab 24 $/Monat (kein kostenloser Plan)' },
-            { 'Tool': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', 'Stimmen-Trainingsmethode': 'Brand-Voice-Setup', 'Mehrsprachig': 'Begrenzt', 'SEO-Integration': 'Ja (HubSpot SEO)', 'Preismodell': 'CRM-gebündelt' },
-            { 'Tool': '[Semji AI+](https://semji.com/features/brand-voice/)', 'Stimmen-Trainingsmethode': 'Beispiele + SEO-Regeln', 'Mehrsprachig': 'Ja', 'SEO-Integration': 'Ja (eingebaut)', 'Preismodell': 'Unternehmen' },
-            { 'Tool': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', 'Stimmen-Trainingsmethode': 'Profilgenerator', 'Mehrsprachig': 'Ja', 'SEO-Integration': 'Nein', 'Preismodell': 'Ab 79 $/Monat' },
+            { 'Tool': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', 'Stimmen-Trainingsmethode': 'Beispiele einfügen', 'Mehrsprachig': 'Ja', 'SEO-Integration': 'Nein', 'Preismodell': 'Pro 69 $/Platz/Monat; 59 $ bei Jahreszahlung' },
+            { 'Tool': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', 'Stimmen-Trainingsmethode': 'Voice-Profile', 'Mehrsprachig': 'Ja', 'SEO-Integration': 'Nein', 'Preismodell': 'Chat 29 $/Monat; 24 $ bei Jahreszahlung' },
+            { 'Tool': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', 'Stimmen-Trainingsmethode': 'Brand-Voice-Setup', 'Mehrsprachig': '6 Sprachen', 'SEO-Integration': 'Ja (HubSpot SEO)', 'Preismodell': 'Professional oder Enterprise' },
+            { 'Tool': '[Semji AI+](https://semji.com/features/brand-voice/)', 'Stimmen-Trainingsmethode': 'Beispiele + SEO-Regeln', 'Mehrsprachig': 'Ja', 'SEO-Integration': 'Ja (eingebaut)', 'Preismodell': 'Nur auf Anfrage' },
+            { 'Tool': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', 'Stimmen-Trainingsmethode': 'Profilgenerator', 'Mehrsprachig': 'Ja', 'SEO-Integration': 'Nein', 'Preismodell': 'Ab 79 $/Monat; 52 $ bei Jahreszahlung' },
           ],
         },
         applications: {
@@ -650,7 +493,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Wo passt Brand-Voice-AI in Ihren Workflow?',
           content: [
             '**Brand-Voice-AI funktioniert am besten in zwei Szenarien: Erste Entwürfe und Überprüfung (QA).** Sie verwenden es nicht zur Veröffentlichung der endgültigen Kopie; Sie verwenden es, um Zeit zu sparen und dann einen menschlichen Redakteur zu laufen, um zu überprüfen.',
-            '**Im Szenario „First Draft":** Ein Vermarkter oder Autor beginnt mit Brand-Voice-Aufforderung: „Generiere 5 Blog-Intro-Alternativen in unserer Markensprache." Das Modell liefert vier oder fünf Optionen. Der Autor wählt die beste, überarbeitet zwei Zeilen für lokale Nuancen, und es ist fertig — 10 Minuten statt 45 Minuten zum Schreiben von Grund auf.',
+            '**Im Szenario „First Draft":** Ein Autor beginnt mit der Aufforderung „Generiere 5 Blog-Intro-Alternativen in unserer Markensprache", wählt die beste, überarbeitet sie für lokale Nuancen und spart so Zeit gegenüber dem Start bei null.',
             '**Im Szenario „QA":** Ein Team hat 50 KI-generierte Content-Optionen aus verschiedenen Quellen. Sie bestehen einen Brand-Voice-QA-Check: „Für jeden dieser Inhalte, sind die Sätze markengerecht? Wenn nicht, weisen Sie auf Abweichungen hin." Die KI markiert alles, das nicht zu den Richtlinien passt — die Redaktion repariert schnell oder lehnt ab.',
           ],
           items: [
@@ -664,7 +507,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         applicationsConclusion: {
           id: 'applications-conclusion',
           content: [
-            'Der Schlüssel ist, dass Sie Brand-Voice-AI als eine **Redakteur-Assistentin** behandeln, nicht als Autorin. Sie generiert Material basierend auf Ihren Regeln, ein Mensch überprüft es, und nur dann wird es veröffentlicht. Dies ist die einzige Weise, wie Skalierung und Qualität gleichzeitig funktionieren.'
+            'Behandeln Sie Brand-Voice-AI als **Redaktionsassistentin**, nicht als Autorin: Sie erzeugt Entwürfe nach Ihren Regeln, ein Mensch prüft sie, erst dann wird veröffentlicht.',
           ],
         },
         promptStructure: {
@@ -678,7 +521,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Sprachsäulen:** 3–5 Adjektive, die Ihre Marke definieren',
             '**Stil:** Satzlänge, Formalität, Humor, Wortlänge',
             '**Verwenden:** Liste bevorzugter Phrasen oder idiomatischer Ausdrücke',
-            '**Vermeiden:** Klischees, Jargon, Wörter, die Ihnen ausfallen oder die Sie disloyalen Kunden zeigen',
+            '**Vermeiden:** Klischees, Jargon, Wörter, die Ihnen ausfallen oder die nicht zu Ihrer Marke passen',
             '**Beispiele:** 2–3 Sätze aus echtem Marketing, die genau richtig sind, und 2–3, die nicht-markengerecht sind'
           ],
           callouts: [
@@ -689,22 +532,22 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'brand-voice-example',
           title: 'Wie sieht eine Brand-Voice-Richtlinien-Vorlage aus?',
           content: [
-            '**Hier ist ein echtes Beispiel einer minimalistische Brand-Voice-Richtlinie für ein B2B-SaaS-Unternehmen:**'
+            '**Hier ist eine beispielhafte Vorlage für ein B2B-SaaS-Unternehmen (nicht von einem realen Unternehmen):**',
           ],
-          blockquote: 'Sprachsäulen: Klar, Hilfreich, Zuversichtlich, Freundlich — nicht abgehoben, nicht marketingorientiert, nicht zu Tech-schwer. Stil: Wir bevorzugen kurze Sätze (durchschnittlich 12–15 Wörter). Aktive Verben. Jargon vermeiden, aber Tech-Begriffe verwenden, wenn präzise. 30 % des Schreibens sind Analogien und Beispiele, 70 % sind direkte Aussagen. Verwenden: „Sie", nicht „der Benutzer". „Statt", nicht „Im Gegensatz dazu". „Wenn", nicht „Im Falle von". Vermeiden: „Leistungsstark", „Schnittelle", „revolutionär", „seamless", „jedermanns", Ausrufezeichen (max 1 pro Absatz). Beispiele — Gut: „Brand-Voice-AI lernt von Ihren echten Kopien und wendet diese Muster auf jede Generierung an." Nicht gut: „Maximieren Sie jetzt Ihre Content-Operationen mit unserer bahnbrechenden KI-Stimmen-Technologie!"',
-          blockquoteSource: '— Ein echtes Brand-Voice-Anweisungsblock von einem E-Commerce-B2B-SaaS-Unternehmen, 2026',
+          blockquote: 'Sprachsäulen: Klar, Hilfreich, Zuversichtlich, Freundlich — nicht abgehoben, nicht marketingorientiert, nicht zu Tech-schwer. Stil: Wir bevorzugen kurze Sätze (durchschnittlich 12–15 Wörter). Aktive Verben. Jargon vermeiden, aber Tech-Begriffe verwenden, wenn präzise. 30 % des Schreibens sind Analogien und Beispiele, 70 % sind direkte Aussagen. Verwenden: „Sie", nicht „der Benutzer". „Statt", nicht „Im Gegensatz dazu". „Wenn", nicht „Im Falle von". Vermeiden: „Leistungsstark", „bahnbrechend", „revolutionär", „seamless", „jedermanns", Ausrufezeichen (max 1 pro Absatz). Beispiele — Gut: „Brand-Voice-AI lernt von Ihren echten Kopien und wendet diese Muster auf jede Generierung an." Nicht gut: „Maximieren Sie jetzt Ihre Content-Operationen mit unserer bahnbrechenden KI-Stimmen-Technologie!"',
+          blockquoteSource: 'Beispielvorlage zur Veranschaulichung',
         },
         brandVoiceImplementation: {
           id: 'brand-voice-implementation',
           content: [
-            'Speichern Sie diese exakte Vorlage in Ihrer [Prompt-Bibliothek](/de/prompt-engineering/build-a-prompt-library) oder in einem freigegebenen Google Doc, das jeder Autor zugreifen kann. Verwenden Sie dies für jeden Brand-Voice-AI-Prompt — Generierung, Umschreiben, QA, Übersetzung. Der Punkt ist Wiederholung. Mit jeder Verwendung wird die Ausgabe engmaschiger.'
+            'Speichern Sie die Vorlage in Ihrer [Prompt-Bibliothek](/de/prompt-engineering/build-a-prompt-library) oder einem geteilten Dokument und nutzen Sie sie bei jedem Brand-Voice-Prompt: Generierung, Umschreiben, QA und Übersetzung.',
           ],
         },
         guardrails: {
           id: 'guardrails',
           title: 'Wie verhindern Sie, dass KI Ihre Marke verwässert?',
           content: [
-            '**Brand-Voice-Drift ist real.** Ein KI-Modell kann mit Zeit oder mit neuen Beispielen langsam abweichen. Ein Autor ergänzt ein neues Beispiel, das etwas zu locker ist. Der nächste Benutzer verwendet dieses Beispiel. Nach vier Wochen klingt Ihre Kopie 10 % weniger konsistent. Das ist Sättigung.',
+            '**Brand-Voice-Drift kann schleichend entstehen.** Ein Autor ergänzt ein neues Beispiel, das etwas zu locker ist, andere übernehmen es, und die Texte werden nach und nach uneinheitlicher.',
             '**Die beste Praxis ist eine drei-Schicht-Strategie: Prävention, Erkennung und Korrektur.**',
           ],
           items: [
@@ -713,24 +556,34 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Schicht 3: Korrektur und Auffrischung** — Sobald Sie Drift feststellen, manuell überprüfen Sie und aktualisieren Sie Ihre Trainings-Beispiele. Entfernen Sie schwache oder mehrdeutige Beispiele. Fügen Sie 2–3 neue Gegenbeispiele hinzu, die exakt zeigen, was nicht zu tun ist.',
           ],
           callouts: [
-            { type: 'warning', label: 'Menschliches Review ist nicht optional', text: 'Wenn Sie Brand-Voice-AI vollständig automatisiert ausführen (KI generiert und veröffentlicht ohne menschlichen Augenkontakt), wird Drift innerhalb von 3–4 Wochen sichtbar. Ein menschlicher Editor sollte mindestens 10 % der Ausgaben überprüfen, um die Konsistenz zu halten.' },
+            { type: 'warning', label: 'Menschliches Review ist nicht optional', text: 'Ohne menschliche Prüfung kann Drift unbemerkt bleiben. Ein Redakteur sollte regelmäßig eine Stichprobe der Ausgaben prüfen.' },
           ],
         },
         guardrailsConclusion: {
           id: 'guardrails-conclusion',
           content: [
-            'Mit diesen Schutzmaßnahmen verstärkt Brand-Voice-AI Ihre Marke — es verhindert nicht nur generischen Output, es skaliert auch Ihren besten kreativen Stil über Hunderte oder Tausende von Inhalten. Aber Sie müssen manuell überprüfen und auffrischen, damit es funktioniert. Es ist nicht „einmal einrichten und vergessen".'
+            'Mit diesen Schutzmaßnahmen verstärkt Brand-Voice-AI Ihre Marke — sie kann nicht nur generischen Output verringern, sondern auch Ihren besten kreativen Stil über Hunderte oder Tausende von Inhalten. Aber Sie müssen manuell überprüfen und auffrischen, damit es funktioniert. Es ist nicht „einmal einrichten und vergessen".'
           ],
         },
+        voiceCheck: { id: 'voice-check', title: 'Wie prüfen Sie, ob KI-Texte zu Ihrer Marke passen?', content: [
+          '**Bewerten Sie eine Stichprobe von Entwürfen mit einem kurzen Raster, bevor Sie dem Voice-Profil vertrauen.** Nehmen Sie Texte, die Ihre Redaktion bereits als markengerecht oder nicht markengerecht eingestuft hat, lassen Sie das Modell sie ohne Kennzeichnung beurteilen und vergleichen Sie die Urteile. Wo sie abweichen, schärfen Sie die Regel oder ergänzen ein Beispiel.',
+        ], items: [
+          '**Ton:** Werden die Sprachsäulen eingehalten, und passt der Ton zur Situation? Eine Support-Antwort zu einem Problem braucht ein anderes Register als eine Produktankündigung.',
+          '**Wortschatz:** Bevorzugte Begriffe kommen vor, verbotene fehlen.',
+          '**Funktion:** Die Stilregeln haben Längenvorgaben, Links oder die eigentliche Aufgabe nicht beschädigt.',
+          '**Fakten:** Prüfen Sie jede Aussage gegen eine freigegebene Quelle. Ein guter Ton-Wert sagt nichts über die Richtigkeit.',
+          '**Änderungen:** Testen Sie dieselben Beispiele erneut, wenn Sie den Voice-Block, das Modell oder Ihre Botschaften ändern.',
+        ] },
+
         howToStart: {
           id: 'how-to-start',
           title: 'Wie starten Sie mit Brand-Voice-AI-Training?',
           numberedItems: [
             '**Wählen Sie eine Plattform.** Wenn Sie bereits in Jasper oder Copy.ai sind, nutzen Sie deren Brand-Voice-Feature. Wenn Sie HubSpot verwenden, nutzen Sie deren integriertes System. Wenn Sie mit ChatGPT beginnen, speichern Sie Ihre Anweisungen in einer Custom GPT.',
             '**Definieren Sie 3–5 Sprachsäulen.** Sitzen Sie sich hin und schreiben Sie auf, was Ihre Marke *ist*. „Klar, hilfreich, selbstbewusst, freundlich, zugänglich." Speichern Sie diese.',
-            '**Sammeln Sie 5–10 echte Beispiele markengerechter Kopie** und **3–5 Gegenbeispiele, die nicht richtig sind.** Verwenden Sie echte Marketingmaterial — Blog-Intros, E-Mails, Social-Posts — aus Ihren eigenen Archiven oder Konkurrenten-Archiven (zu vermeiden).',
+            '**Sammeln Sie 5–10 echte Beispiele markengerechter Kopie** und **3–5 Gegenbeispiele, die nicht richtig sind.** Verwenden Sie echte Marketingmaterial — Blog-Intros, E-Mails, Social-Posts — aus Ihren eigenen Archiven.',
             '**Schreiben Sie Ihren Brand-Voice-Anweisungsblock.** Sprachsäulen + Stil + Verwenden + Vermeiden + Beispiele. 300–500 Wörter reichen aus. Speichern Sie dies in einer Prompt-Bibliothek oder Google Doc, auf die alle Autoren zugreifen können.',
-            '**Starten Sie mit drei Generierungen pro Woche.** Generieren Sie Inhalte, überarbeiten Sie sie manuell auf Ton, und speichern Sie die besten Ergebnisse als neue Trainings-Beispiele. Nach 3–4 Wochen werden die späteren Generierungen viel besser aussehen. Dies ist Ihr Trainingszyklus.'
+            '**Starten Sie mit wenigen Generierungen pro Woche.** Überarbeiten Sie die Ergebnisse, speichern Sie die besten als neue Beispiele und prüfen Sie, ob spätere Entwürfe weniger Korrekturen brauchen.'
           ],
         },
         commonMistakes: {
@@ -754,7 +607,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               mistake: '**Nie Ihre Beispiele aktualisieren.**',
-              problem: 'Nach 6 Wochen passen Ihre ursprünglichen Beispiele nicht mehr zu Ihrer neuen Kampagne. Aber Sie verwenden immer noch die gleiche alte Trainingsset. Ausgabe weicht ab.',
+              problem: 'Nach einer neuen Kampagne passen die ursprünglichen Beispiele oft nicht mehr, und die Ausgaben weichen ab.',
               fix: 'Vierteljährlich: Entfernen Sie die schwächsten 2–3 Beispiele. Fügen Sie 2–3 neue hinzu, um aktuelle Kampagnen widerzuspiegeln.'
             }
           ],
@@ -766,31 +619,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Regulatorisches Umfeld und kultureller Kontext beeinflussen beide, wie Sie Brand-Voice-AI bereitstellen.** Drei Bereiche benötigen spezifische Aufmerksamkeit.'
           ],
           items: [
-            '**EU — DSGVO und EU-AI-Akt:** Alle Trainierungsdaten für Brand-Voice-AI, die persönliche Informationen enthalten (Kundenmails, Support-Protokolle), unterliegen der DSGVO Artikel 6 Verarbeitungsanforderungen. Die EU-AI-Akt Transparenzbestimmungen, Phasen von 2025–2026, können auch eine Offenlegung erfordern, wenn KI-generierte Marketinginhalte an EU-Audiences veröffentlicht werden. Konsultieren Sie Ihr Rechtsteam, bevor Sie Kundendaten als Voice-Trainings-Beispiele verwenden. Die BSI-Grundschutz-Kataloge von Deutschland definieren auch IT-Sicherheitsstandards für Mittelständler — stellen Sie sicher, dass Ihre Plattform diese Anforderungen erfüllt.',
-            '**US — FTC-Richtlinien:** Die FTC-Richtlinien von 2023 zu KI-generierten Vermerken und Marketingansprüchen gelten direkt auf Brand-Voice-AI-Outputs. KI-generierter Inhalt, der spezifische Ansprüche über Produkte oder Dienstleistungen macht, muss faktisch korrekt sein — die „Brand-Voice"-Rahmung befreit es nicht von Vermerkungs- oder Wahrheits-in-Werbung-Regeln.',
-            '**Lokalisierung:** Brand-Voice muss sich an kulturellen Kontext anpassen, nicht nur übersetzen. Die gleichen Sprachsäulen auf deutsche Kopie angewendet produzieren andere Ausgabe als auf US-englische Kopie, weil Formalität, Direktheit und Humor über Kulturen unterschiedlich landen. Französische und japanische Brand-Voice benötigt Beispiele, die in diesen Sprachen hergestellt werden — nicht aus dem Englischen übersetzt — um echten lokalen Register widerzuspiegeln.'
+            '**EU: DSGVO und KI-Verordnung:** Trainingsbeispiele mit personenbezogenen Daten (Kundenmails, Support-Protokolle) fallen unter die DSGVO, einschließlich der Rechtsgrundlage nach Artikel 6. [Artikel 50 der KI-Verordnung](https://artificialintelligenceact.eu/article/50/) gilt seit dem 2. August 2026: Er erfasst Deepfakes und KI-generierte Texte, die die Öffentlichkeit über Angelegenheiten von öffentlichem Interesse informieren, mit einer Ausnahme für menschlich geprüfte Texte unter redaktioneller Verantwortung. Lassen Sie rechtlich prüfen, ob Ihre Inhalte darunter fallen.',
+            '**USA: FTC-Regeln:** Die Regeln zur wahrheitsgemäßen Werbung gelten für KI-geschriebene Aussagen wie für jede andere. Die [2024 angekündigte FTC-Regel](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) verbietet gefälschte Bewertungen, auch KI-generierte.',
+            '**Lokalisierung:** Die Markenstimme muss sich an den kulturellen Kontext anpassen, nicht nur übersetzt werden. Förmlichkeit, Direktheit und Humor wirken je nach Kultur anders. Sammeln Sie deshalb Beispiele, die in der Zielsprache verfasst wurden.',
           ],
         },
         faq: {
           id: 'faq',
           title: 'Brand-Voice-AI FAQ',
           faqs: [
-            { q: 'Was ist brand voice AI?', a: 'Brand voice AI is a configuration layer on top of a general AI model that learns your specific tone, style, and vocabulary from example copy, then applies those patterns to every piece of content it generates or reviews.' },
-            { q: 'How do I train AI to match my brand voice?', a: 'Define 3–5 voice pillars, collect 5–10 on-brand and 3–5 off-brand examples, write a reusable voice instruction block, and paste it into every generation or QA prompt.' },
-            { q: 'Which tools support brand voice AI?', a: 'Jasper\'s Brand Voice, HubSpot\'s brand voice setup, Copy.ai Brand Voice, Semji AI+ Brand Voice, and Blaze.ai all support defining and applying a reusable voice profile.' },
-            { q: 'What are voice pillars?', a: 'Voice pillars are 3–5 adjectives that capture your brand personality — for example, "clear, helpful, confident, approachable." They act as a shorthand reference for writers and AI alike.' },
-            { q: 'How is brand voice AI different from a style guide?', a: 'A style guide is a document humans read. Brand voice AI is an instruction set that AI models can act on — it converts the style guide into prompts, examples, and rules that condition model output in real time.' },
-            { q: 'Can AI really replicate my brand voice accurately?', a: 'With clear voice pillars, strong on-tone examples, and explicit do/don\'t vocabulary rules, AI can consistently match tone, formality, and preferred phrasing. Most teams use AI for first drafts and QA, then apply human judgment before publishing.' },
-            { q: 'What guardrails prevent brand voice drift?', a: 'Use a short banned-phrases list in every prompt, run AI-generated batches through a voice QA check, require human review for high-risk content, and periodically refresh your training examples as your brand evolves.' },
-            { q: 'Does brand voice AI work for multilingual content?', a: 'Yes. Voice pillars and style rules apply to localized content, though on-tone examples must be sourced from each target language — not translated from English.' },
+            { q: 'Was ist Brand-Voice-AI?', a: 'Brand-Voice-AI ist eine Konfigurationsschicht über einem allgemeinen KI-Modell. Sie übernimmt Ton, Stil und Wortschatz aus Beispieltexten und wendet sie auf neue oder geprüfte Inhalte an.' },
             { q: 'Wie trainiere ich KI, um meine Marke nachzuahmen?', a: 'Definieren Sie 3–5 Sprachsäulen, sammeln Sie 5–10 markengerechte und 3–5 nicht-markengerechte Beispiele, schreiben Sie einen wiederverwendbaren Voice-Anweisungsblock und fügen Sie ihn in jeden Generations- oder QA-Prompt ein.' },
+            { q: 'Welche Tools unterstützen Brand-Voice-AI?', a: 'Jasper, HubSpot, Copy.ai, Semji und Blaze.ai bieten Funktionen, um ein wiederverwendbares Markenprofil anzulegen und anzuwenden. Prüfen Sie, in welchem Tarif die Funktion enthalten ist.' },
             { q: 'Was sind Sprachsäulen?', a: 'Sprachsäulen sind 3–5 Adjektive, die Ihre Markenpersönlichkeit erfassen — zum Beispiel „klar, hilfreich, selbstbewusst, zugänglich." Sie dienen als Kurzreferenz für Autoren und KI gleichermaßen.' },
             { q: 'Wie unterscheidet sich Brand-Voice-AI von einem Stilleitfaden?', a: 'Ein Stilleitfaden ist ein Dokument, das Menschen lesen. Brand-Voice-AI ist ein Anweisungssatz, auf den KI-Modelle reagieren können — er konvertiert den Stilleitfaden in Prompts, Beispiele und Regeln, die die Modellausgabe in Echtzeit steuern.' },
             { q: 'Kann KI meine Marke wirklich genau replizieren?', a: 'Mit klaren Sprachsäulen, starken markengerechten Beispielen und expliziten Do\'s und Don\'ts-Vokabularvorgaben kann KI Ton, Formalität und bevorzugte Phrasenformulierung konsistent abgleichen. Die meisten Teams nutzen KI für Erste Entwürfe und QA, wenden dann menschliche Bewertung vor der Veröffentlichung an.' },
             { q: 'Welche Schutzmaßnahmen verhindern Markenton-Drift?', a: 'Verwenden Sie eine kurze Liste verbotener Phrasen in jedem Prompt, führen Sie KI-generierte Chargen durch eine Voice-QA-Überprüfung, benötigen Sie menschliche Überprüfung für hochriskante Inhalte und aktualisieren Sie regelmäßig Ihre Trainingsbeispiele, während sich Ihre Marke entwickelt.' },
             { q: 'Funktioniert Brand-Voice-AI für mehrsprachige Inhalte?', a: 'Ja. Sprachsäulen und Stilregeln gelten für lokalisierte Inhalte, obwohl markengerechte Beispiele aus jeder Zielsprache stammen müssen — nicht aus dem Englischen übersetzt.' },
-            { q: 'Muss ich bei der Verwendung von Brand-Voice-AI die DSGVO beachten?', a: 'Ja. Trainierungsdaten für Brand-Voice-AI, die persönliche Informationen enthalten (Kundenmails, Support-Protokolle), unterliegen der DSGVO Artikel 28. Überprüfen Sie mit Ihrem Datenschutzteam, ob die Speicherung und Verarbeitung den Anforderungen entspricht. Die EU-AI-Akt-Transparenzbestimmungen (2025–2026) können auch eine Offenlegung erfordern, wenn KI-generierte Marketinginhalte an EU-Audiences veröffentlicht werden.' },
-            { q: 'Ist Brand-Voice-AI für den deutschen Mittelstand geeignet?', a: 'Absolut. Für Mittelständler bietet Brand-Voice-AI Skalierungsmöglichkeiten ohne zusätzliche Einstellungen. Die meisten Plattformen entsprechen den BSI-Grundschutz-Anforderungen und unterstützen lokale Datenresidenz. Empfohlen: Jasper und HubSpot für deutschsprachige Teams mit Enterprise-Standards.' },
+            { q: 'Muss ich ein Modell feinabstimmen, damit es meinen Markenton erkennt?', a: 'Meist nicht zu Beginn. Legen Sie Sprachregeln und gekennzeichnete Beispiele in den Prompt oder ein Voice-Profil und testen Sie es an Entwürfen, die Ihre Redaktion schon bewertet hat. Fine-Tuning oder ein eigener Klassifikator lohnt sich erst, wenn dieser Test wiederholt scheitert und viele geprüfte Beispiele vorliegen.' },
+            { q: 'Was gehört außer dem Ton in ein Brand-Voice-Briefing?', a: 'Zielgruppe, Positionierung (was Sie anbieten, für wen und worin Sie sich unterscheiden), freigegebene Aussagen und zu vermeidende Begriffe. Für Bildwerkzeuge notieren Sie visuelle Regeln als exakte Werte, etwa Farbcodes, Schriften und Logoverwendung.' },
+            { q: 'Lohnt sich ein kostenpflichtiges Brand-Voice-Tool oder reicht ein Stil-Prompt?', a: 'Ein gemeinsamer Anweisungsblock in einem allgemeinen KI-Modell genügt, um die Idee zu testen, und hält den Ton auch bei Personalwechsel stabil, sofern alle denselben Block nutzen. Eine Bezahlplattform ergänzt gespeicherte Profile, Teamzugriff und Workflows. Wägen Sie den Preis dagegen ab.' },
+            { q: 'Können KI-Stimmen Markenbegriffe richtig aussprechen?', a: 'Das ist eine Frage der Sprachausgabe, nicht des Schreibens. Prüfen Sie, ob Ihr Sprachwerkzeug ein Aussprachewörterbuch oder Phonem-Tags wie [SSML](https://www.w3.org/TR/speech-synthesis11/) unterstützt, tragen Sie Marken- und Produktnamen ein und hören Sie das Ergebnis ab.' },
+            { q: 'Darf ich Kunden-E-Mails oder Support-Chats als Trainingsbeispiele verwenden?', a: 'Nur mit Rechtsgrundlage. Entfernen Sie nach Möglichkeit personenbezogene Daten aus den Beispielen. Nach der DSGVO brauchen Sie eine Grundlage nach Artikel 6, und mit einem Anbieter, der die Daten in Ihrem Auftrag verarbeitet, einen Auftragsverarbeitungsvertrag (Artikel 28). Fragen Sie Ihren Datenschutzbeauftragten.' },
+            { q: 'Ist Brand-Voice-AI für den Mittelstand und kleine Teams geeignet?', a: 'Ein kleines Team kann mit einem einseitigen Voice-Block, wenigen guten Beispielen und menschlicher Prüfung starten. Klären Sie vor der Einführung eines Bezahltools die Bedingungen zur Datenverarbeitung, den Hosting-Standort und den Preis.' },
           ],
         },
         relatedReading: {
@@ -810,11 +661,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'sources',
           title: 'Quellen',
           items: [
-            '[Jasper Brand Voice — Offizielle Dokumentation](https://www.jasper.ai)',
-            '[Copy.ai Brand Voice-Profile](https://www.copy.ai)',
-            '[HubSpot Brand Voice-Setup](https://www.hubspot.com)',
-            '[EU-AI-Akt Transparenz-Anforderungen (2025–2026)](https://digital-strategy.ec.europa.eu)',
-            '[BSI-Grundschutz-Kataloge für DACH IT-Sicherheit](https://www.bsi.bund.de)',
+            '[Jasper Brand Voice](https://www.jasper.ai/features/brand-voice) — Funktionsübersicht zu Voice-Profilen',
+            '[HubSpot Knowledge Base](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai) — Einrichtung, Tarife und unterstützte Sprachen',
+            '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice) — Funktionsseite zu Brand Voice',
+            '[Semji AI+ Brand Voice](https://semji.com/features/brand-voice/) — Funktionsseite zu Brand Voice',
+            '[Nielsen Norman Group: tone of voice](https://www.nngroup.com/articles/tone-of-voice-dimensions/) — Dimensionen zur Beschreibung des Tons',
+            '[Regulation (EU) 2024/1689 (AI Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — Transparenzregeln in Artikel 50',
           ],
         },
       },
@@ -834,13 +686,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
       twitterTitle: 'IA para Voz de Marca: Guía de Configuración en 5 Pasos para 2026',
       twitterDescription: 'IA de voz de marca → tu tono en cada borrador. Pilares de voz, salvaguardas y comparativa de herramientas. Guía práctica incluida.',
       publishDate: '2026-03-24',
-      dateModified: '2026-08-30',
-      lastFactChecked: '2026-06-14',
+      dateModified: '2026-12-13',
+      lastFactChecked: '2026-12-13',
       readTime: '8 min de lectura',
       educationalLevel: 'Beginner',
       audience: 'Especialistas en marketing de contenidos, gestores de marca y equipos de marketing que construyen flujos de trabajo de contenido escalables con IA',
       primaryTerm: 'brand voice AI',
-      next_refresh_due: '2026-12-03',
+      next_refresh_due: '2027-04-01',
       toc: [
         { label: 'Puntos clave', anchor: 'key-takeaways' },
         { label: 'Datos rápidos', anchor: 'quick-facts' },
@@ -851,6 +703,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { label: '¿Cómo entrenas a la IA para hablar con la voz de tu marca?', anchor: 'prompt-structure' },
         { label: '¿Cómo es una plantilla de directrices de voz de marca?', anchor: 'brand-voice-example' },
         { label: '¿Cómo evitas que la IA diluya la voz de tu marca?', anchor: 'guardrails' },
+        { label: '¿Cómo compruebas que un texto de IA respeta tu marca?', anchor: 'voice-check' },
         { label: '¿Cómo comienzas a entrenar la IA con la voz de tu marca?', anchor: 'how-to-start' },
         { label: '¿Cuáles son los errores comunes al entrenar IA de voz de marca?', anchor: 'common-mistakes' },
         { label: 'Consideraciones regionales', anchor: 'regional-considerations' },
@@ -865,7 +718,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'IA para la Voz de Marca: Cómo Entrenar Modelos para que Coincidan con tu Tono',
         description: 'Aprende cómo entrenar modelos de IA para entender y aplicar la voz de tu marca. Incluye pilares de voz, directrices de estilo, reglas de vocabulario y salvaguardas para mantener la coherencia de la marca a escala.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         inLanguage: 'es',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
@@ -886,91 +739,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Cómo entrenar a la IA con la voz de tu marca',
-        inLanguage: 'es',
-        description: 'Una guía de 5 pasos para entrenar cualquier modelo de IA para generar contenido que coincida con el tono, el estilo y el vocabulario de tu marca.',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Define tus pilares de voz', text: 'Elige 3–5 adjetivos que describan el tono de tu marca (p. ej., "claro, útil, confiado, accesible"). Escríbelos — se convierten en tu referencia cada vez que informas a la IA.' },
-          { '@type': 'HowToStep', position: 2, name: 'Reúne ejemplos en tono y fuera de tono', text: 'Reúne 5–10 extractos reales en tono (intros de blog, correos electrónicos, anuncios) y 3–5 contraejemplos fuera de tono que muestren lo que hay que evitar.' },
-          { '@type': 'HowToStep', position: 3, name: 'Crea un bloque de instrucciones de voz de marca reutilizable', text: 'Escribe una única plantilla de instrucciones: pilares de voz, estilo (formalidad, longitud de oraciones, humor), usar (frases preferidas), evitar (frases/tonos prohibidos), ejemplos en tono.' },
-          { '@type': 'HowToStep', position: 4, name: 'Aplícalo de forma coherente en generación, reescritura y QA', text: 'Ya sea que estés redactando contenido nuevo o revisando contenido existente, usa el mismo bloque de voz. La coherencia entre prompts mantiene la alineación del tono en todos los canales y equipos.' },
-          { '@type': 'HowToStep', position: 5, name: 'Ejecuta una verificación de QA de voz antes de publicar', text: 'Usa la propia IA: "¿Esto está en tono con las directrices de la voz de nuestra marca? Si no, señala qué oraciones se desvían y por qué."' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'es',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            'name': '¿Qué es la IA de voz de marca?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'La IA de voz de marca es una capa de configuración sobre un modelo de IA de uso general que aprende tu tono, estilo y vocabulario específicos a partir de contenido de ejemplo y luego aplica esos patrones a cada pieza de contenido que genera o revisa.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Cómo entreno a la IA para que coincida con la voz de mi marca?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Define 3–5 pilares de voz, reúne 5–10 ejemplos en tono y 3–5 fuera de tono, escribe un bloque de instrucciones de voz reutilizable y pégalo en cada prompt de generación o QA.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Qué herramientas admiten la IA de voz de marca?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Brand Voice de Jasper, la configuración de voz de marca de HubSpot, Brand Voice de Copy.ai, Brand Voice de Semji AI+ y Blaze.ai admiten la definición y aplicación de un perfil de voz reutilizable.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Qué son los pilares de voz?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Los pilares de voz son 3–5 adjetivos que capturan la personalidad de tu marca — por ejemplo, "claro, útil, confiado, accesible". Actúan como referencia rápida para escritores y para la IA por igual.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Cómo se diferencia la IA de voz de marca de una guía de estilo?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Una guía de estilo es un documento que leen los humanos. La IA de voz de marca es un conjunto de instrucciones sobre el que los modelos de IA pueden actuar — convierte la guía de estilo en prompts, ejemplos y reglas que condicionan la salida del modelo en tiempo real.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Puede la IA replicar realmente la voz de mi marca con precisión?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Con pilares de voz claros, ejemplos sólidos en tono y reglas explícitas de vocabulario, la IA puede hacer coincidir de forma coherente el tono, la formalidad y la fraseología preferida. La mayoría de los equipos usan la IA para los primeros borradores y el QA, y luego aplican el juicio humano antes de publicar.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Qué salvaguardas previenen la deriva de la voz de marca?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Usa una lista corta de frases prohibidas en cada prompt, ejecuta los lotes generados por IA a través de una verificación de QA de voz, requiere revisión humana para el contenido de alto riesgo y refresca periódicamente tus ejemplos de entrenamiento a medida que tu marca evoluciona.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': '¿Funciona la IA de voz de marca para contenido multilingüe?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Sí. Los pilares de voz y las reglas de estilo se aplican al contenido localizado, aunque los ejemplos en tono deben obtenerse de cada idioma objetivo — no traducidos del inglés.',
-            },
-          },
-        ],
-      },
       sections: {
         keyTakeaways: {
           id: 'key-takeaways',
@@ -980,7 +748,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**La IA de voz de marca es una configuración de entrenamiento**, no un software separado — funciona en Jasper, HubSpot, Copy.ai y otros mediante ejemplos y reglas que tú estableces.',
             '**3–5 pilares de voz + 5–10 ejemplos en tono + una lista de evitaciones** son el mínimo para un entrenamiento fiable. El contraste concreto (en tono vs. fuera de tono) enseña a la IA más rápido que las reglas solas.',
             '**Aplica el mismo bloque de voz en cada prompt** — generación, reescritura, QA. La coherencia entre prompts mantiene el tono uniforme en todos los canales y equipos.',
-            '**Ejecuta una verificación de QA de voz antes de publicar** con la propia IA: "¿Esto está en tono? Si no, ¿qué oraciones se desvían?" Esto detecta la deriva automáticamente.',
+            '**Ejecuta una verificación de QA de voz antes de publicar** con la propia IA: "¿Esto está en tono? Si no, ¿qué oraciones se desvían?" Así detectas antes la deriva.',
             '**Actualiza trimestralmente** — los perfiles de voz de marca deben evolucionar con el desarrollo de tu marca. Revisa cada 6 meses para detectar saturación e inconsistencias.',
           ],
         },
@@ -989,7 +757,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Datos rápidos',
           items: [
             'Se recomiendan 3–5 pilares de voz para cada perfil de marca',
-            'Se necesitan al menos 5–10 ejemplos en tono para un entrenamiento de IA fiable',
+            'Un punto de partida práctico son 5–10 ejemplos en tono',
             'Incluye 3–5 contraejemplos fuera de tono para el aprendizaje por contraste — la IA aprende los límites de los contraejemplos',
             'Se recomienda un ciclo de actualización trimestral del perfil de voz para mantenerse al día con la evolución de la marca',
             'A partir de 2026, Jasper, Copy.ai, HubSpot, Semji y Blaze.ai ofrecen todos perfiles nativos de voz de marca',
@@ -1013,19 +781,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '¿Cómo aprenden las herramientas de IA de voz de marca tu tono?',
           content: [
             '**La mayoría de las plataformas usan un proceso simple de tres pasos: ejemplo → contraste → aplicación.** Le das al modelo una lista de pilares de voz (tu personalidad), ejemplos de contenido en tono (lo que está bien) y de contenido fuera de tono (lo que hay que evitar), y un conjunto de vocabulario prohibido (sin tópicos, sin jerga). El modelo los compara y encuentra patrones: longitud de las oraciones, elección de palabras, tono.',
-            '**Luego, este "vector de voz" — el conjunto de patrones internos del modelo — se alimenta en cada nuevo prompt.**',
+            '**Después, la herramienta añade esa descripción de tu voz a cada nueva petición.** Al pedir «Escribe una intro de blog en nuestra voz», las reglas guardadas guían la respuesta: frases cortas, verbos activos y sin palabras prohibidas.',
           ],
           items: [
             '**El contraste de ejemplos es la clave** — no solo "esto está bien" sino "esto está bien, esto no está bien". La IA aprende los límites más rápido de los contraejemplos que de las reglas solas.',
             '**Los pilares de voz actúan como compresión de características** — en lugar de "lee 3.000 palabras de nuestra guía", la IA lee "claro, útil, confiado" y aplica esto a cada generación.',
-            '**El proceso es iterativo** — las primeras generaciones coinciden en un 60–70 %. Después de 3–5 rondas de retroalimentación, alcanzas una coherencia del 85–95 %.',
-            '**La actualización estacional importa** — cuando tu marca evoluciona, actualiza tus ejemplos. Un conjunto de entrenamiento de 6 meses se vuelve demasiado suelto y necesita nuevos ejemplos.',
+            '**El proceso es iterativo:** los primeros borradores suelen necesitar más edición. Añade las versiones corregidas como ejemplos nuevos y vuelve a probar.',
+            '**Actualizar importa:** cuando tu marca evoluciona, renueva los ejemplos o dejarán de encajar.',
           ],
         },
         toolProcessAdvanced: {
           id: 'tool-process-advanced',
           content: [
-            'Ten en cuenta que plataformas como Jasper, HubSpot y Copy.ai almacenan el modelo de entrenamiento en el lado del servidor — tus ejemplos y bloques de voz solo son visibles para tu workspace. Esto también significa que para actualizar la voz de tu marca, no necesitas volver a entrenar tu modelo; simplemente introduces nuevos ejemplos o ajustas tu bloque y el cambio se aplica de inmediato a todas las nuevas generaciones.',
+            'Plataformas como Jasper y HubSpot guardan tu perfil de voz en tu cuenta. Para actualizarlo no vuelves a entrenar un modelo: cambias los ejemplos o las reglas del perfil.',
           ],
         },
         toolComparison: {
@@ -1033,14 +801,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Comparativa de herramientas de IA de voz de marca',
           content: [
             '**Cinco plataformas principales admiten la IA de voz de marca a partir de 2026, cada una con un enfoque de entrenamiento e integración diferente.**',
+            'Precios en dólares estadounidenses según las páginas de precios de los proveedores el 13 de diciembre de 2026, sin impuestos. [Jasper](https://www.jasper.ai/pricing): el plan Pro incluye 1 puesto y 2 Brand Voices. [Copy.ai](https://www.copy.ai/prices): el plan Chat cubre 5 puestos. [Copy.ai](https://www.copy.ai/prices) y [Blaze.ai](https://www.blaze.ai/pricing) no nombran la voz de marca en las funciones de sus planes (Blaze menciona un Brand Kit), confírmalo antes de comprar. [HubSpot](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai): la voz de marca requiere una suscripción Professional o Enterprise y admite inglés, español, portugués, francés, alemán y japonés. [Semji](https://semji.com/pricing/): solo con presupuesto.',
           ],
           columns: ['Herramienta', 'Método de entrenamiento de voz', 'Multilingüe', 'Integración SEO', 'Modelo de precios'],
           rows: [
-            { 'Herramienta': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', 'Método de entrenamiento de voz': 'Insertar ejemplos', 'Multilingüe': 'Sí', 'Integración SEO': 'No', 'Modelo de precios': 'Desde $39/usuario/mes' },
-            { 'Herramienta': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', 'Método de entrenamiento de voz': 'Perfil de voz', 'Multilingüe': 'Sí', 'Integración SEO': 'No', 'Modelo de precios': 'Planes de pago desde $24/mes' },
-            { 'Herramienta': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', 'Método de entrenamiento de voz': 'Configuración de voz de marca', 'Multilingüe': 'Limitado', 'Integración SEO': 'Sí (HubSpot SEO)', 'Modelo de precios': 'Incluido en CRM' },
-            { 'Herramienta': '[Semji AI+](https://semji.com/features/brand-voice/)', 'Método de entrenamiento de voz': 'Ejemplos + reglas SEO', 'Multilingüe': 'Sí', 'Integración SEO': 'Sí (integrado)', 'Modelo de precios': 'Empresarial' },
-            { 'Herramienta': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', 'Método de entrenamiento de voz': 'Generador de perfil', 'Multilingüe': 'Sí', 'Integración SEO': 'No', 'Modelo de precios': 'Desde $79/mes' },
+            { 'Herramienta': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', 'Método de entrenamiento de voz': 'Insertar ejemplos', 'Multilingüe': 'Sí', 'Integración SEO': 'No', 'Modelo de precios': 'Pro $69/puesto/mes; $59 con pago anual' },
+            { 'Herramienta': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', 'Método de entrenamiento de voz': 'Perfil de voz', 'Multilingüe': 'Sí', 'Integración SEO': 'No', 'Modelo de precios': 'Chat $29/mes; $24 con pago anual' },
+            { 'Herramienta': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', 'Método de entrenamiento de voz': 'Configuración de voz de marca', 'Multilingüe': '6 idiomas', 'Integración SEO': 'Sí (HubSpot SEO)', 'Modelo de precios': 'Professional o Enterprise' },
+            { 'Herramienta': '[Semji AI+](https://semji.com/features/brand-voice/)', 'Método de entrenamiento de voz': 'Ejemplos + reglas SEO', 'Multilingüe': 'Sí', 'Integración SEO': 'Sí (integrado)', 'Modelo de precios': 'Con presupuesto' },
+            { 'Herramienta': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', 'Método de entrenamiento de voz': 'Generador de perfil', 'Multilingüe': 'Sí', 'Integración SEO': 'No', 'Modelo de precios': 'Desde $79/mes; $52 con pago anual' },
           ],
         },
         applications: {
@@ -1048,7 +817,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '¿Dónde encaja la IA de voz de marca en tu flujo de trabajo?',
           content: [
             '**La IA de voz de marca funciona mejor en dos escenarios: primeros borradores y revisión (QA).** No la usas para publicar la copia final; la usas para ahorrar tiempo y luego la pasa por un editor humano para verificar.',
-            '**En el escenario de "primer borrador":** Un especialista en marketing comienza con un prompt de voz de marca: "Genera 5 alternativas de intro de blog en la voz de nuestra marca." El modelo proporciona cuatro o cinco opciones. El autor elige la mejor, revisa dos líneas para las matices locales, y listo — 10 minutos en lugar de 45 minutos para escribir desde cero.',
+            '**En el escenario de «primer borrador»:** un redactor pide «Genera 5 alternativas de intro de blog en la voz de nuestra marca», elige la mejor y la retoca, en lugar de empezar desde cero.',
             '**En el escenario de "QA":** Un equipo tiene 50 opciones de contenido generadas por IA de diferentes fuentes. Las pasan por una verificación de QA de voz de marca: "Para cada uno de estos contenidos, ¿las oraciones están en tono de marca? Si no, señala las desviaciones." La IA marca todo lo que no se ajusta a las directrices.',
           ],
           items: [
@@ -1062,7 +831,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         applicationsConclusion: {
           id: 'applications-conclusion',
           content: [
-            'La clave es que trates la IA de voz de marca como una **asistente editorial**, no como una autora. Genera material basado en tus reglas, un humano lo revisa, y solo entonces se publica. Esta es la única forma en que la escala y la calidad funcionan simultáneamente.',
+            'Trata la IA de voz de marca como una **asistente editorial**, no como autora: genera borradores según tus reglas, una persona los revisa y solo entonces se publican.',
           ],
         },
         promptStructure: {
@@ -1087,22 +856,22 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'brand-voice-example',
           title: '¿Cómo es una plantilla de directrices de voz de marca?',
           content: [
-            '**Aquí hay un ejemplo real de directrices mínimas de voz de marca para una empresa B2B SaaS:**',
+            '**Este es un ejemplo ilustrativo de directrices para una empresa B2B SaaS (no procede de una empresa real):**',
           ],
           blockquote: 'Pilares de voz: Claro, Útil, Confiado, Amigable — no pretencioso, no orientado al marketing, no demasiado técnico. Estilo: Preferimos oraciones cortas (promedio de 12–15 palabras). Verbos activos. Evita la jerga, pero usa términos técnicos cuando sean precisos. El 30 % de la escritura son analogías y ejemplos, el 70 % son declaraciones directas. Usar: "tú", no "el usuario". "En lugar de", no "A diferencia de". "Si", no "En caso de". Evitar: "potente", "sin fisuras", "revolucionario", "disruptivo", "solución integral", signos de exclamación (máx. 1 por párrafo). Ejemplos — Bien: "La IA de voz de marca aprende de tu contenido real y aplica esos patrones a cada generación." No bien: "¡Maximiza tus operaciones de contenido ahora con nuestra revolucionaria tecnología de voz de IA!"',
-          blockquoteSource: '— Un bloque de instrucciones de voz de marca real de una empresa B2B de e-commerce SaaS, 2026',
+          blockquoteSource: 'Plantilla ilustrativa',
         },
         brandVoiceImplementation: {
           id: 'brand-voice-implementation',
           content: [
-            'Guarda esta plantilla exacta en tu biblioteca de prompts o en un Google Doc compartido al que todos los autores puedan acceder. Úsala para cada prompt de IA de voz de marca — generación, reescritura, QA, traducción. El punto es la repetición. Con cada uso, la salida se vuelve más ajustada.',
+            'Guarda la plantilla en tu biblioteca de prompts o en un documento compartido y úsala en cada petición: generación, reescritura, QA y traducción.',
           ],
         },
         guardrails: {
           id: 'guardrails',
           title: '¿Cómo evitas que la IA diluya la voz de tu marca?',
           content: [
-            '**La deriva de la voz de marca es real.** Un modelo de IA puede desviarse lentamente con el tiempo o con nuevos ejemplos. Un autor añade un nuevo ejemplo que es un poco demasiado informal. El siguiente usuario usa ese ejemplo. Después de cuatro semanas, tu contenido suena un 10 % menos coherente. Eso es saturación.',
+            '**La deriva de la voz puede aparecer poco a poco.** Alguien añade un ejemplo demasiado informal, otros lo reutilizan y el contenido pierde coherencia.',
             '**La mejor práctica es una estrategia de tres capas: prevención, detección y corrección.**',
           ],
           items: [
@@ -1111,15 +880,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Capa 3: Corrección y actualización** — una vez que detectes la deriva, revisa manualmente y actualiza tus ejemplos de entrenamiento. Elimina los ejemplos débiles o ambiguos. Añade 2–3 nuevos contraejemplos que muestren exactamente lo que no se debe hacer.',
           ],
           callouts: [
-            { type: 'warning', label: 'La revisión humana no es opcional', text: 'Si ejecutas la IA de voz de marca completamente automatizada (la IA genera y publica sin revisión humana), la deriva será visible en 3–4 semanas. Un editor humano debe revisar al menos el 10 % de las salidas para mantener la coherencia.' },
+            { type: 'warning', label: 'La revisión humana no es opcional', text: 'Sin revisión humana la deriva puede pasar inadvertida. Un editor debe revisar periódicamente una muestra de las salidas.' },
           ],
         },
         guardrailsConclusion: {
           id: 'guardrails-conclusion',
           content: [
-            'Con estas salvaguardas, la IA de voz de marca refuerza tu marca — no solo previene la salida genérica, sino que también escala tu mejor estilo creativo a través de cientos o miles de piezas de contenido. Pero debes revisar y actualizar manualmente para que funcione. No es "configurar y olvidar".',
+            'Con estas salvaguardas, la IA de voz de marca refuerza tu marca — no solo ayuda a reducir la salida genérica, sino que también escala tu mejor estilo creativo a través de cientos o miles de piezas de contenido. Pero debes revisar y actualizar manualmente para que funcione. No es "configurar y olvidar".',
           ],
         },
+        voiceCheck: { id: 'voice-check', title: '¿Cómo compruebas que un texto de IA respeta tu marca?', content: [
+          '**Puntúa una muestra de borradores con una rúbrica breve antes de fiarte del perfil de voz.** Toma textos que tus editores ya hayan marcado como acordes o no con la marca, pide al modelo que los juzgue sin ver las etiquetas y compara. Donde no coincidan, afina la regla o añade un ejemplo.',
+        ], items: [
+          '**Tono:** ¿se cumplen los pilares y encaja el tono con la situación? Una respuesta de soporte sobre un problema necesita otro registro que un anuncio de producto.',
+          '**Vocabulario:** aparecen los términos preferidos y faltan los prohibidos.',
+          '**Función:** las reglas de estilo no han roto límites de longitud, enlaces ni la tarea pedida.',
+          '**Hechos:** comprueba cada afirmación con una fuente aprobada. Una buena nota de tono no dice nada sobre la exactitud.',
+          '**Cambios:** vuelve a pasar los mismos ejemplos cuando cambies el bloque de voz, el modelo o los mensajes.',
+        ] },
+
         howToStart: {
           id: 'how-to-start',
           title: '¿Cómo comienzas a entrenar la IA con la voz de tu marca?',
@@ -1128,7 +907,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Define 3–5 pilares de voz.** Siéntate y escribe lo que *es* tu marca. "Claro, útil, confiado, amigable, accesible." Guárdalos.',
             '**Reúne 5–10 ejemplos reales de contenido en tono** y **3–5 contraejemplos que no estén bien.** Usa material de marketing real — intros de blog, correos electrónicos, publicaciones en redes sociales — de tus propios archivos.',
             '**Escribe tu bloque de instrucciones de voz de marca.** Pilares de voz + estilo + usar + evitar + ejemplos. 300–500 palabras son suficientes. Guárdalo en una biblioteca de prompts o Google Doc al que todos los autores puedan acceder.',
-            '**Empieza con tres generaciones por semana.** Genera contenido, revísalo manualmente para el tono y guarda los mejores resultados como nuevos ejemplos de entrenamiento. Después de 3–4 semanas, las generaciones posteriores se verán mucho mejor. Este es tu ciclo de entrenamiento.',
+            '**Empieza con pocas generaciones por semana.** Revísalas, guarda las mejores como ejemplos nuevos y comprueba si los borradores siguientes necesitan menos cambios.',
           ],
         },
         commonMistakes: {
@@ -1152,7 +931,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               mistake: '**Nunca actualizar tus ejemplos.**',
-              problem: 'Después de 6 semanas, tus ejemplos originales ya no se ajustan a tu nueva campaña. Pero sigues usando el mismo conjunto de entrenamiento antiguo. La salida se desvía.',
+              problem: 'Tras una campaña nueva, los ejemplos originales suelen dejar de encajar y la salida se desvía.',
               fix: 'Trimestralmente: elimina los 2–3 ejemplos más débiles. Añade 2–3 nuevos para reflejar las campañas actuales.',
             },
           ],
@@ -1164,9 +943,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**El entorno regulatorio y el contexto cultural influyen en cómo despliegas la IA de voz de marca.** Tres áreas requieren atención específica.',
           ],
           items: [
-            '**España y la UE — RGPD y Ley de IA de la UE:** Todos los datos de entrenamiento para la IA de voz de marca que contienen información personal (correos electrónicos de clientes, registros de soporte) están sujetos a los requisitos de procesamiento del Artículo 6 del RGPD. Las disposiciones de transparencia de la Ley de IA de la UE, que se aplican por fases de 2025–2026, también pueden requerir divulgación cuando el contenido de marketing generado por IA se publica para audiencias de la UE. Para España, la LOPD-GDD añade obligaciones de notificación ante la AEPD. Consulta a tu equipo legal antes de usar datos de clientes como ejemplos de entrenamiento de voz.',
-            '**Latinoamérica:** Las regulaciones varían por país (LGPD en Brasil, Ley 1581 en Colombia, LFPDPPP en México). En general, informa a los usuarios sobre el uso de IA en el contenido de marketing cuando sea relevante. Las plataformas de IA de voz de marca deben cumplir con las leyes locales de privacidad antes de procesar datos de clientes.',
-            '**Localización:** La voz de marca debe adaptarse al contexto cultural, no solo traducirse. Los mismos pilares de voz aplicados al contenido en español producen una salida diferente a la del contenido en inglés, porque la formalidad, la franqueza y el humor aterrizan de manera diferente según las culturas. Los ejemplos en español deben generarse en español — no traducirse del inglés — para reflejar el registro local real.',
+            '**UE: RGPD y Reglamento de IA:** los ejemplos con datos personales (correos de clientes, registros de soporte) quedan sujetos al RGPD, incluida la base legal del artículo 6; en España también a la LOPDGDD. [El artículo 50 del Reglamento de IA](https://artificialintelligenceact.eu/article/50/) se aplica desde el 2 de agosto de 2026: cubre los deepfakes y los textos generados por IA publicados para informar al público sobre asuntos de interés público, salvo revisión humana con responsabilidad editorial. Pide asesoramiento sobre si tu contenido está incluido.',
+            '**Latinoamérica y EE. UU.:** las leyes de datos varían por país (LGPD en Brasil, Ley 1581 en Colombia, LFPDPPP en México). En EE. UU., las reglas de publicidad veraz se aplican también a lo escrito por IA, y la [norma de la FTC anunciada en 2024](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) prohíbe las reseñas falsas, incluidas las generadas por IA.',
+            '**Localización:** la voz de marca debe adaptarse al contexto cultural, no solo traducirse. Reúne ejemplos escritos en español, no traducidos del inglés.',
           ],
         },
         faq: {
@@ -1181,6 +960,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: '¿Puede la IA replicar realmente la voz de mi marca con precisión?', a: 'Con pilares de voz claros, ejemplos sólidos en tono y reglas explícitas de vocabulario, la IA puede hacer coincidir de forma coherente el tono, la formalidad y la fraseología preferida. La mayoría de los equipos usan la IA para los primeros borradores y el QA, y luego aplican el juicio humano antes de publicar.' },
             { q: '¿Qué salvaguardas previenen la deriva de la voz de marca?', a: 'Usa una lista corta de frases prohibidas en cada prompt, ejecuta los lotes generados por IA a través de una verificación de QA de voz, requiere revisión humana para el contenido de alto riesgo y refresca periódicamente tus ejemplos de entrenamiento a medida que tu marca evoluciona.' },
             { q: '¿Funciona la IA de voz de marca para contenido multilingüe?', a: 'Sí. Los pilares de voz y las reglas de estilo se aplican al contenido localizado, aunque los ejemplos en tono deben obtenerse de cada idioma objetivo — no traducidos del inglés.' },
+            { q: '¿Necesito ajustar (fine-tuning) un modelo para que reconozca el tono de mi marca?', a: 'Normalmente no al principio. Pon las reglas y ejemplos etiquetados en el prompt o en un perfil de voz y pruébalo con borradores que tus editores ya hayan valorado. El fine-tuning o un clasificador aparte solo merecen la pena si esa prueba falla una y otra vez y tienes muchos ejemplos revisados.' },
+            { q: '¿Qué debe incluir un briefing de voz de marca además del tono?', a: 'El público, el posicionamiento (qué ofreces, a quién y en qué te diferencias), las afirmaciones aprobadas y los términos a evitar. Para herramientas de imagen, escribe las reglas visuales como valores exactos: códigos de color, tipografías y uso del logotipo.' },
+            { q: '¿Merece la pena una herramienta de pago o basta un prompt de estilo?', a: 'Un bloque de instrucciones compartido en un modelo general basta para probar la idea y mantiene la voz cuando cambian los redactores, si todos usan el mismo bloque. Una plataforma de pago añade perfiles guardados, acceso de equipo y flujos de trabajo. Compara su precio con ese beneficio.' },
+            { q: '¿Puede una voz de IA pronunciar bien los nombres de marca?', a: 'Es una cuestión de síntesis de voz, no de redacción. Comprueba si tu herramienta admite un diccionario de pronunciación o etiquetas fonéticas como [SSML](https://www.w3.org/TR/speech-synthesis11/), añade tus nombres de marca y producto y escucha el resultado.' },
+            { q: '¿Puedo usar correos o chats de clientes como ejemplos de entrenamiento?', a: 'Solo con una base legal. Elimina los datos personales de los ejemplos siempre que puedas. El RGPD exige una base del artículo 6 y un contrato de encargado del tratamiento (artículo 28) con el proveedor que trate los datos por ti. Consulta a tu equipo legal.' },
+            { q: '¿Sirve la IA de voz de marca para un equipo pequeño?', a: 'Un equipo pequeño puede empezar con un bloque de voz de una página, unos pocos buenos ejemplos y revisión humana. Revisa las condiciones de tratamiento de datos, la ubicación del alojamiento y el precio antes de implantar una herramienta de pago.' },
           ],
         },
         relatedReading: {
@@ -1200,10 +985,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'sources',
           title: 'Fuentes',
           items: [
-            '[Jasper Brand Voice — Documentación oficial](https://www.jasper.ai)',
-            '[Perfiles de voz de marca de Copy.ai](https://www.copy.ai)',
-            '[Configuración de voz de marca de HubSpot](https://www.hubspot.com)',
-            '[Requisitos de transparencia de la Ley de IA de la UE (2025–2026)](https://digital-strategy.ec.europa.eu)',
+            '[Jasper Brand Voice](https://www.jasper.ai/features/brand-voice) — descripción de los perfiles de voz',
+            '[HubSpot Knowledge Base](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai) — configuración, planes e idiomas admitidos',
+            '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice) — página de la función de voz de marca',
+            '[Semji AI+ Brand Voice](https://semji.com/features/brand-voice/) — página de la función de voz de marca',
+            '[Nielsen Norman Group: tone of voice](https://www.nngroup.com/articles/tone-of-voice-dimensions/) — dimensiones para describir el tono',
+            '[Regulation (EU) 2024/1689 (AI Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — reglas de transparencia del artículo 50',
           ],
         },
       },
@@ -1224,13 +1011,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
       twitterTitle: 'الذكاء الاصطناعي لصوت العلامة: دليل الإعداد في 5 خطوات لـ 2026',
       twitterDescription: 'ذكاء اصطناعي لصوت العلامة ← نبرتك في كل مسودة. ركائز الصوت والضمانات ومقارنة الأدوات. دليل عملي مضمّن.',
       publishDate: '2026-03-24',
-      dateModified: '2026-08-30',
-      lastFactChecked: '2026-06-14',
+      dateModified: '2026-12-13',
+      lastFactChecked: '2026-12-13',
       readTime: '٨ دقائق للقراءة',
       educationalLevel: 'مبتدئ',
       audience: 'متخصصو تسويق المحتوى ومديرو العلامات التجارية وفرق التسويق التي تبني مسارات عمل محتوى قابلة للتوسع بالذكاء الاصطناعي',
       primaryTerm: 'brand voice AI',
-      next_refresh_due: '2026-12-03',
+      next_refresh_due: '2027-04-01',
       toc: [
         { label: 'النقاط الرئيسية', anchor: 'key-takeaways' },
         { label: 'حقائق سريعة', anchor: 'quick-facts' },
@@ -1241,6 +1028,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { label: 'كيف تُدرّب الذكاء الاصطناعي على الكتابة بصوت علامتك؟', anchor: 'prompt-structure' },
         { label: 'كيف يبدو قالب إرشادات صوت العلامة؟', anchor: 'brand-voice-example' },
         { label: 'كيف تمنع الذكاء الاصطناعي من تمييع صوت علامتك؟', anchor: 'guardrails' },
+        { label: 'كيف تتحقق من أن النص يطابق صوت علامتك؟', anchor: 'voice-check' },
         { label: 'كيف تبدأ تدريب الذكاء الاصطناعي على صوت علامتك؟', anchor: 'how-to-start' },
         { label: 'ما الأخطاء الشائعة عند تدريب الذكاء الاصطناعي لصوت العلامة؟', anchor: 'common-mistakes' },
         { label: 'اعتبارات إقليمية', anchor: 'regional-considerations' },
@@ -1255,7 +1043,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'الذكاء الاصطناعي لصوت العلامة التجارية: كيف تُدرّب النماذج على مطابقة نبرتك',
         description: 'تعلّم كيفية تدريب نماذج الذكاء الاصطناعي على فهم صوت علامتك التجارية وتطبيقه. يتضمن ركائز الصوت وإرشادات الأسلوب وقواعد المفردات والضمانات للحفاظ على تماسك العلامة على نطاق واسع.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         inLanguage: 'ar',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
@@ -1276,91 +1064,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'كيف تُدرّب الذكاء الاصطناعي على صوت علامتك التجارية',
-        inLanguage: 'ar',
-        description: 'دليل من 5 خطوات لتدريب أي نموذج ذكاء اصطناعي على توليد محتوى يطابق نبرة علامتك التجارية وأسلوبها ومفرداتها.',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'حدّد ركائز صوتك', text: 'اختر 3–5 صفات تصف نبرة علامتك (مثلًا "واضح، مفيد، واثق، متاح"). اكتبها — تصبح مرجعك في كل مرة تُبلّغ فيها الذكاء الاصطناعي.' },
-          { '@type': 'HowToStep', position: 2, name: 'اجمع أمثلة في النبرة وخارجها', text: 'اجمع 5–10 مقتطفات حقيقية في النبرة (مقدمات المدونات والرسائل والإعلانات) و3–5 أمثلة مضادة خارج النبرة تُظهر ما يجب تجنبه.' },
-          { '@type': 'HowToStep', position: 3, name: 'أنشئ كتلة تعليمات صوت علامة قابلة لإعادة الاستخدام', text: 'اكتب قالب تعليمات واحدًا: ركائز الصوت والأسلوب (الرسمية وطول الجمل والفكاهة) واستخدم (العبارات المفضلة) وتجنّب (العبارات/النبرات المحظورة) وأمثلة في النبرة.' },
-          { '@type': 'HowToStep', position: 4, name: 'طبّقه بشكل متسق في التوليد وإعادة الكتابة وضمان الجودة', text: 'سواء كنت تصيغ محتوى جديدًا أو تراجع محتوى موجودًا، استخدم نفس كتلة الصوت. الاتساق بين الطلبات يحافظ على توافق النبرة عبر جميع القنوات والفرق.' },
-          { '@type': 'HowToStep', position: 5, name: 'شغّل فحص ضمان جودة الصوت قبل النشر', text: 'استخدم الذكاء الاصطناعي نفسه: "هل هذا في نبرة إرشادات صوت علامتنا؟ إذا لم يكن، أشر إلى الجمل التي تنحرف ولماذا."' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'ar',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            'name': 'ما هو الذكاء الاصطناعي لصوت العلامة التجارية؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'الذكاء الاصطناعي لصوت العلامة التجارية هو طبقة تكوين فوق نموذج ذكاء اصطناعي عام تتعلم نبرتك وأسلوبك ومفرداتك المحددة من محتوى نموذجي ثم تطبق تلك الأنماط على كل قطعة محتوى تُولّدها أو تراجعها.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'كيف أُدرّب الذكاء الاصطناعي على مطابقة صوت علامتي؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'حدّد 3–5 ركائز صوتية، واجمع 5–10 أمثلة في النبرة و3–5 خارجها، واكتب كتلة تعليمات صوت قابلة لإعادة الاستخدام، والصقها في كل طلب توليد أو ضمان جودة.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'ما الأدوات التي تدعم الذكاء الاصطناعي لصوت العلامة؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Brand Voice من Jasper وإعداد صوت العلامة من HubSpot وBrand Voice من Copy.ai وBrand Voice من Semji AI+ وBlaze.ai تدعم تحديد وتطبيق ملف صوت قابل لإعادة الاستخدام.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'ما هي ركائز الصوت؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'ركائز الصوت هي 3–5 صفات تلتقط شخصية علامتك — مثلًا "واضح، مفيد، واثق، متاح". تعمل كمرجع سريع للكتّاب وللذكاء الاصطناعي على حد سواء.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'كيف يختلف الذكاء الاصطناعي لصوت العلامة عن دليل الأسلوب؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'دليل الأسلوب هو مستند يقرأه البشر. الذكاء الاصطناعي لصوت العلامة هو مجموعة تعليمات يمكن لنماذج الذكاء الاصطناعي العمل بها — يحوّل دليل الأسلوب إلى طلبات وأمثلة وقواعد تُشكّل مخرجات النموذج في الوقت الفعلي.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'هل يستطيع الذكاء الاصطناعي تكرار صوت علامتي بدقة فعلًا؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'مع ركائز صوتية واضحة وأمثلة قوية في النبرة وقواعد مفردات صريحة، يستطيع الذكاء الاصطناعي مطابقة النبرة والرسمية والعبارات المفضلة بشكل متسق. معظم الفرق تستخدم الذكاء الاصطناعي للمسودات الأولى وضمان الجودة، ثم تطبق الحكم البشري قبل النشر.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'ما الضمانات التي تمنع انجراف صوت العلامة؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'استخدم قائمة قصيرة من العبارات المحظورة في كل طلب، وشغّل الدفعات المُولَّدة بالذكاء الاصطناعي عبر فحص ضمان جودة الصوت، واشترط مراجعة بشرية للمحتوى عالي المخاطر، وحدّث بانتظام أمثلة تدريبك مع تطور علامتك.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'هل يعمل الذكاء الاصطناعي لصوت العلامة للمحتوى متعدد اللغات؟',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'نعم. ركائز الصوت وقواعد الأسلوب تنطبق على المحتوى المُوطَّن، رغم أن الأمثلة في النبرة يجب الحصول عليها من كل لغة مستهدفة — لا ترجمتها من الإنجليزية.',
-            },
-          },
-        ],
-      },
       sections: {
         keyTakeaways: {
           id: 'key-takeaways',
@@ -1370,7 +1073,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**الذكاء الاصطناعي لصوت العلامة هو تكوين تدريبي**، لا برنامج منفصل — يعمل في Jasper وHubSpot وCopy.ai وغيرها من خلال الأمثلة والقواعد التي تُحدّدها أنت.',
             '**3–5 ركائز صوتية + 5–10 أمثلة في النبرة + قائمة تجنّبات** هي الحد الأدنى للتدريب الموثوق. التباين الملموس (في النبرة مقابل خارجها) يُعلّم الذكاء الاصطناعي أسرع من القواعد وحدها.',
             '**طبّق نفس كتلة الصوت في كل طلب** — التوليد وإعادة الكتابة وضمان الجودة. الاتساق بين الطلبات يحافظ على توحيد النبرة عبر جميع القنوات والفرق.',
-            '**شغّل فحص ضمان جودة الصوت قبل النشر** بالذكاء الاصطناعي نفسه: "هل هذا في النبرة؟ إذا لم يكن، ما الجمل التي تنحرف؟" هذا يكتشف الانجراف تلقائيًا.',
+            '**شغّل فحص ضمان جودة الصوت قبل النشر** بالذكاء الاصطناعي نفسه: "هل هذا في النبرة؟ إذا لم يكن، ما الجمل التي تنحرف؟" يساعدك ذلك على اكتشاف الانجراف مبكرًا.',
             '**حدّث كل ثلاثة أشهر** — يجب أن تتطور ملفات صوت العلامة مع تطور علامتك. راجع كل 6 أشهر لاكتشاف التشبع والتناقضات.',
           ],
         },
@@ -1379,7 +1082,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'حقائق سريعة',
           items: [
             'يُوصى بـ 3–5 ركائز صوتية لكل ملف علامة',
-            'هناك حاجة لـ 5–10 أمثلة في النبرة على الأقل لتدريب ذكاء اصطناعي موثوق',
+            'نقطة بداية عملية: 5–10 أمثلة في النبرة',
             'أدرج 3–5 أمثلة مضادة خارج النبرة للتعلم بالتباين — يتعلم الذكاء الاصطناعي الحدود من الأمثلة المضادة',
             'يُوصى بدورة تحديث ربع سنوية لملف الصوت لمواكبة تطور العلامة',
             'اعتبارًا من 2026، Jasper وCopy.ai وHubSpot وSemji وBlaze.ai تقدم جميعها ملفات صوت علامة أصلية',
@@ -1403,19 +1106,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'كيف تتعلم أدوات الذكاء الاصطناعي نبرتك؟',
           content: [
             '**معظم المنصات تستخدم عملية بسيطة من ثلاث خطوات: مثال ← تباين ← تطبيق.** تُعطي النموذج قائمة من ركائز الصوت (شخصيتك) وأمثلة محتوى في النبرة (ما هو صحيح) وخارج النبرة (ما يجب تجنبه) ومجموعة مفردات محظورة (بلا كليشيهات، بلا مصطلحات). يقارنها النموذج ويجد الأنماط: طول الجمل، اختيار الكلمات، النبرة.',
-            '**ثم يُغذّى هذا "متجه الصوت" — مجموعة الأنماط الداخلية للنموذج — في كل طلب جديد.**',
+            '**بعد ذلك تُرفق الأداة وصف صوتك هذا مع كل طلب جديد.** عندما تطلب مقدمة مدونة بصوت علامتك توجّه القواعد المحفوظة الإخراج: جمل قصيرة وأفعال نشطة وتجنّب الكلمات المحظورة.',
           ],
           items: [
             '**تباين الأمثلة هو المفتاح** — ليس فقط "هذا صحيح" بل "هذا صحيح، هذا غير صحيح". يتعلم الذكاء الاصطناعي الحدود أسرع من الأمثلة المضادة مما يتعلمها من القواعد وحدها.',
             '**ركائز الصوت تعمل كضغط للسمات** — بدلًا من "اقرأ 3.000 كلمة من دليلنا"، يقرأ الذكاء الاصطناعي "واضح، مفيد، واثق" ويطبق هذا على كل توليد.',
-            '**العملية تكرارية** — التوليدات الأولى تطابق بنسبة 60–70%. بعد 3–5 جولات من التغذية الراجعة، تصل إلى اتساق 85–95%.',
-            '**التحديث الموسمي مهم** — عندما تتطور علامتك، حدّث أمثلتك. مجموعة تدريب عمرها 6 أشهر تصبح فضفاضة جدًا وتحتاج إلى أمثلة جديدة.',
+            '**العملية تكرارية** — تحتاج المسودات الأولى عادةً إلى تحرير أكثر. أضف النسخ المصححة كأمثلة جديدة وأعد الاختبار.',
+            '**تحديث الأمثلة مهم** — عندما تتطور علامتك حدّث الأمثلة وإلا لن تعود مناسبة.',
           ],
         },
         toolProcessAdvanced: {
           id: 'tool-process-advanced',
           content: [
-            'لاحظ أن منصات مثل Jasper وHubSpot وCopy.ai تُخزّن نموذج التدريب على جانب الخادم — أمثلتك وكتل صوتك مرئية فقط لمساحة عملك. هذا يعني أيضًا أنه لتحديث صوت علامتك، لا تحتاج إلى إعادة تدريب نموذجك؛ ببساطة تُقدّم أمثلة جديدة أو تعدّل كتلتك ويُطبَّق التغيير فورًا على جميع التوليدات الجديدة.',
+            'تحفظ منصات مثل Jasper وHubSpot ملف الصوت في حسابك. لتحديث الصوت لا تعيد تدريب نموذج، بل تعدّل الأمثلة أو القواعد في الملف.',
           ],
         },
         toolComparison: {
@@ -1423,14 +1126,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'مقارنة أدوات الذكاء الاصطناعي لصوت العلامة',
           content: [
             '**خمس منصات رئيسية تدعم الذكاء الاصطناعي لصوت العلامة اعتبارًا من 2026، كل منها بنهج تدريب وتكامل مختلف.**',
+            'الأسعار بالدولار الأمريكي كما وردت في صفحات أسعار المورّدين يوم 13 ديسمبر 2026، دون ضرائب. [Jasper](https://www.jasper.ai/pricing): تشمل خطة Pro مقعدًا واحدًا وصوتَي علامة. [Copy.ai](https://www.copy.ai/prices): تغطي خطة Chat خمسة مقاعد. لا تذكر [Copy.ai](https://www.copy.ai/prices) و[Blaze.ai](https://www.blaze.ai/pricing) صوت العلامة بالاسم ضمن ميزات الخطط (تذكر Blaze خاصية Brand Kit)، لذا تأكد قبل الشراء. [HubSpot](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai): يتطلب صوت العلامة اشتراك Professional أو Enterprise ويدعم الإنجليزية والإسبانية والبرتغالية والفرنسية والألمانية واليابانية. [Semji](https://semji.com/pricing/): بعرض سعر فقط.',
           ],
           columns: ['الأداة', 'أسلوب تدريب الصوت', 'متعددة اللغات', 'تكامل SEO', 'نموذج التسعير'],
           rows: [
-            { 'الأداة': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', 'أسلوب تدريب الصوت': 'إدراج أمثلة', 'متعددة اللغات': 'نعم', 'تكامل SEO': 'لا', 'نموذج التسعير': 'من 39 دولارًا/مستخدم/شهر' },
-            { 'الأداة': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', 'أسلوب تدريب الصوت': 'ملف صوت', 'متعددة اللغات': 'نعم', 'تكامل SEO': 'لا', 'نموذج التسعير': 'خطط مدفوعة من 24 دولارًا/شهر' },
-            { 'الأداة': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', 'أسلوب تدريب الصوت': 'إعداد صوت العلامة', 'متعددة اللغات': 'محدود', 'تكامل SEO': 'نعم (HubSpot SEO)', 'نموذج التسعير': 'مضمّن في CRM' },
-            { 'الأداة': '[Semji AI+](https://semji.com/features/brand-voice/)', 'أسلوب تدريب الصوت': 'أمثلة + قواعد SEO', 'متعددة اللغات': 'نعم', 'تكامل SEO': 'نعم (مدمج)', 'نموذج التسعير': 'مؤسسي' },
-            { 'الأداة': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', 'أسلوب تدريب الصوت': 'مولّد ملفات', 'متعددة اللغات': 'نعم', 'تكامل SEO': 'لا', 'نموذج التسعير': 'من 79 دولارًا/شهر' },
+            { 'الأداة': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', 'أسلوب تدريب الصوت': 'إدراج أمثلة', 'متعددة اللغات': 'نعم', 'تكامل SEO': 'لا', 'نموذج التسعير': 'Pro ‏69 دولارًا/مقعد/شهر؛ 59 سنويًا' },
+            { 'الأداة': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', 'أسلوب تدريب الصوت': 'ملف صوت', 'متعددة اللغات': 'نعم', 'تكامل SEO': 'لا', 'نموذج التسعير': 'Chat ‏29 دولارًا/شهر؛ 24 سنويًا' },
+            { 'الأداة': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', 'أسلوب تدريب الصوت': 'إعداد صوت العلامة', 'متعددة اللغات': '6 لغات', 'تكامل SEO': 'نعم (HubSpot SEO)', 'نموذج التسعير': 'Professional أو Enterprise' },
+            { 'الأداة': '[Semji AI+](https://semji.com/features/brand-voice/)', 'أسلوب تدريب الصوت': 'أمثلة + قواعد SEO', 'متعددة اللغات': 'نعم', 'تكامل SEO': 'نعم (مدمج)', 'نموذج التسعير': 'بعرض سعر' },
+            { 'الأداة': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', 'أسلوب تدريب الصوت': 'مولّد ملفات', 'متعددة اللغات': 'نعم', 'تكامل SEO': 'لا', 'نموذج التسعير': 'من 79 دولارًا/شهر؛ 52 سنويًا' },
           ],
         },
         applications: {
@@ -1438,7 +1142,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'أين يندمج الذكاء الاصطناعي لصوت العلامة في مسار عملك؟',
           content: [
             '**الذكاء الاصطناعي لصوت العلامة يعمل بشكل أفضل في سيناريوهين: المسودات الأولى والمراجعة (ضمان الجودة).** لا تستخدمه لنشر النسخة النهائية؛ بل تستخدمه لتوفير الوقت ثم تمريره عبر محرر بشري للتحقق.',
-            '**في سيناريو "المسودة الأولى":** يبدأ متخصص تسويق بطلب صوت علامة: "أنشئ 5 بدائل لمقدمة مدونة بصوت علامتنا." يُقدّم النموذج أربعة أو خمسة خيارات. يختار الكاتب الأفضل ويراجع سطرين للفروق الدقيقة المحلية، وهذا كل شيء — 10 دقائق بدلًا من 45 دقيقة للكتابة من الصفر.',
+            '**في سيناريو «المسودة الأولى»:** يطلب الكاتب خمسة بدائل لمقدمة مدونة بصوت العلامة، ويختار أفضلها وينقحه بدل البدء من صفحة فارغة.',
             '**في سيناريو "ضمان الجودة":** فريق لديه 50 قطعة محتوى مُولَّدة بالذكاء الاصطناعي من مصادر مختلفة. يمررونها عبر فحص ضمان جودة صوت العلامة: "لكل قطعة محتوى هذه، هل الجمل في نبرة العلامة؟ إذا لم تكن، أشر إلى الانحرافات." الذكاء الاصطناعي يُشير إلى كل ما لا يتوافق مع الإرشادات.',
           ],
           items: [
@@ -1452,7 +1156,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         applicationsConclusion: {
           id: 'applications-conclusion',
           content: [
-            'المفتاح هو التعامل مع الذكاء الاصطناعي لصوت العلامة كـ**مساعد تحريري**، لا كمؤلف. يُولّد المواد بناءً على قواعدك، ويراجعها إنسان، وعندها فقط تُنشَر. هذه الطريقة الوحيدة التي تعمل بها الكمية والجودة في آنٍ واحد.',
+            'تعامل مع الذكاء الاصطناعي لصوت العلامة بوصفه **مساعدًا تحريريًا** لا مؤلفًا: يُعدّ المسودات وفق قواعدك ويراجعها إنسان قبل النشر.',
           ],
         },
         promptStructure: {
@@ -1477,22 +1181,22 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'brand-voice-example',
           title: 'كيف يبدو قالب إرشادات صوت العلامة؟',
           content: [
-            '**إليك مثال حقيقي على إرشادات صوت علامة تجارية أدنى لشركة B2B SaaS:**',
+            '**إليك مثالًا توضيحيًا لإرشادات شركة B2B SaaS (ليس من شركة حقيقية):**',
           ],
           blockquote: 'ركائز الصوت: واضح، مفيد، واثق، ودود — لا متعجرف، لا يبدو تسويقيًا، لا تقنيًا مفرطًا. الأسلوب: نفضّل الجمل القصيرة (متوسط 12–15 كلمة). أفعال نشطة. تجنّب المصطلحات لكن استخدم المصطلحات التقنية عند الدقة. 30% من الكتابة تناظر وأمثلة، 70% تصريحات مباشرة. استخدم: "أنت"، لا "المستخدم". "بدلًا من"، لا "على عكس". "إذا"، لا "في حالة". تجنّب: "قوي"، "سلس"، "ثوري"، "تخريبي"، "حل شامل"، علامات التعجب (1 كحد أقصى لكل فقرة). الأمثلة — صواب: "يتعلم الذكاء الاصطناعي لصوت العلامة من محتواك الحقيقي ويطبق تلك الأنماط على كل توليد." خطأ: "عظّم عملياتك التسويقية الآن بتقنية صوت الذكاء الاصطناعي الثورية!"',
-          blockquoteSource: '— كتلة تعليمات صوت علامة حقيقية من شركة B2B SaaS للتجارة الإلكترونية، 2026',
+          blockquoteSource: 'قالب توضيحي',
         },
         brandVoiceImplementation: {
           id: 'brand-voice-implementation',
           content: [
-            'احفظ هذا القالب بالضبط في مكتبة طلباتك أو Google Doc مشترك يمكن لجميع الكتّاب الوصول إليه. استخدمه لكل طلب ذكاء اصطناعي لصوت العلامة — التوليد وإعادة الكتابة وضمان الجودة والترجمة. النقطة هي التكرار. مع كل استخدام، تصبح المخرجات أكثر دقة.',
+            'احفظ القالب في مكتبة الطلبات أو في مستند مشترك واستخدمه في كل طلب: التوليد وإعادة الكتابة وضمان الجودة والترجمة.',
           ],
         },
         guardrails: {
           id: 'guardrails',
           title: 'كيف تمنع الذكاء الاصطناعي من تمييع صوت علامتك؟',
           content: [
-            '**انجراف صوت العلامة حقيقي.** نموذج الذكاء الاصطناعي يمكن أن ينجرف ببطء مع الوقت أو مع أمثلة جديدة. كاتب يُضيف مثالًا جديدًا غير رسمي قليلًا. المستخدم التالي يستخدم ذلك المثال. بعد أربعة أسابيع، محتواك يبدو أقل اتساقًا بنسبة 10%. هذا هو التشبع.',
+            '**قد ينجرف صوت العلامة تدريجيًا.** يضيف كاتب مثالًا غير رسمي قليلًا فيستخدمه غيره، فيقل اتساق المحتوى شيئًا فشيئًا.',
             '**أفضل ممارسة هي استراتيجية ثلاثية الطبقات: الوقاية والكشف والتصحيح.**',
           ],
           items: [
@@ -1501,15 +1205,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**الطبقة الثالثة: التصحيح والتحديث** — بمجرد اكتشاف الانجراف، راجع يدويًا وحدّث أمثلة تدريبك. احذف الأمثلة الضعيفة أو الغامضة. أضف 2–3 أمثلة مضادة جديدة تُظهر بالضبط ما لا يجب فعله.',
           ],
           callouts: [
-            { type: 'warning', label: 'المراجعة البشرية ليست اختيارية', text: 'إذا شغّلت الذكاء الاصطناعي لصوت العلامة بشكل آلي تمامًا (الذكاء الاصطناعي يُولّد وينشر بدون مراجعة بشرية)، سيكون الانجراف مرئيًا في 3–4 أسابيع. يجب على محرر بشري مراجعة 10% على الأقل من المخرجات للحفاظ على الاتساق.' },
+            { type: 'warning', label: 'المراجعة البشرية ليست اختيارية', text: 'دون مراجعة بشرية قد يمر الانجراف دون ملاحظة. ينبغي أن يراجع محرر عينة من المخرجات بانتظام.' },
           ],
         },
         guardrailsConclusion: {
           id: 'guardrails-conclusion',
           content: [
-            'بهذه الضمانات، يُعزّز الذكاء الاصطناعي لصوت العلامة علامتك — لا يمنع المخرجات العامة فحسب، بل يوسّع أسلوبك الإبداعي الأفضل عبر مئات أو آلاف قطع المحتوى. لكن يجب مراجعته وتحديثه يدويًا لكي ينجح. ليس "ضبط ونسيان".',
+            'بهذه الضمانات، يُعزّز الذكاء الاصطناعي لصوت العلامة علامتك — لا يساعد على تقليل المخرجات العامة فحسب، بل يوسّع أسلوبك الإبداعي الأفضل عبر مئات أو آلاف قطع المحتوى. لكن يجب مراجعته وتحديثه يدويًا لكي ينجح. ليس "ضبط ونسيان".',
           ],
         },
+        voiceCheck: { id: 'voice-check', title: 'كيف تتحقق من أن النص يطابق صوت علامتك؟', content: [
+          '**قيّم عينة من المسودات بمعيار قصير قبل أن تثق بملف الصوت.** خذ نصوصًا صنّفها محرروك مسبقًا على أنها مطابقة أو غير مطابقة، واطلب من النموذج الحكم عليها دون رؤية التصنيف، ثم قارن. عند الاختلاف وضّح القاعدة أو أضف مثالًا.',
+        ], items: [
+          '**النبرة:** هل التُزمت ركائز الصوت وهل تناسب النبرة الموقف؟ الرد على مشكلة في خدمة العملاء يختلف عن إعلان منتج.',
+          '**المفردات:** المصطلحات المفضلة حاضرة والمحظورة غائبة.',
+          '**الوظيفة:** قواعد الأسلوب لم تُخلّ بحدود الطول أو الروابط أو المهمة المطلوبة.',
+          '**الحقائق:** تحقق من كل ادعاء من مصدر معتمد. ارتفاع درجة النبرة لا يعني صحة المحتوى.',
+          '**التغييرات:** أعد اختبار العينة نفسها بعد تعديل كتلة الصوت أو النموذج أو الرسائل.',
+        ] },
+
         howToStart: {
           id: 'how-to-start',
           title: 'كيف تبدأ تدريب الذكاء الاصطناعي على صوت علامتك؟',
@@ -1518,7 +1232,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**حدّد 3–5 ركائز صوتية.** اجلس واكتب ما *هي* علامتك. "واضح، مفيد، واثق، ودود، متاح." احفظها.',
             '**اجمع 5–10 أمثلة محتوى حقيقية في النبرة** و**3–5 أمثلة مضادة ليست على ما يرام.** استخدم مواد تسويقية حقيقية — مقدمات مدونات ورسائل إلكترونية ومنشورات وسائل التواصل — من أرشيفاتك الخاصة.',
             '**اكتب كتلة تعليمات صوت علامتك.** ركائز الصوت + الأسلوب + استخدم + تجنّب + أمثلة. 300–500 كلمة كافية. احفظها في مكتبة طلبات أو Google Doc يمكن لجميع الكتّاب الوصول إليه.',
-            '**ابدأ بثلاثة توليدات في الأسبوع.** أنشئ المحتوى وراجعه يدويًا للنبرة واحفظ أفضل النتائج كأمثلة تدريب جديدة. بعد 3–4 أسابيع، ستبدو التوليدات اللاحقة أفضل بكثير. هذه دورة تدريبك.',
+            '**ابدأ بعدد قليل من التوليدات أسبوعيًا.** نقّحها واحفظ أفضلها أمثلة جديدة، وتحقق مما إذا كانت المسودات التالية تحتاج إلى تعديل أقل.',
           ],
         },
         commonMistakes: {
@@ -1542,7 +1256,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               mistake: '**عدم تحديث أمثلتك أبدًا.**',
-              problem: 'بعد 6 أسابيع، أمثلتك الأصلية لا تتوافق بعد مع حملتك الجديدة. لكنك لا تزال تستخدم نفس مجموعة التدريب القديمة. تنجرف المخرجات.',
+              problem: 'بعد حملة جديدة كثيرًا ما لا تعود الأمثلة الأصلية مناسبة فتنحرف المخرجات.',
               fix: 'كل ربع سنة: احذف 2–3 أمثلة الأضعف. أضف 2–3 جديدة لتعكس الحملات الحالية.',
             },
           ],
@@ -1554,9 +1268,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**البيئة التنظيمية والسياق الثقافي يؤثران في كيفية نشر الذكاء الاصطناعي لصوت العلامة.** ثلاثة مجالات تتطلب اهتمامًا خاصًا.',
           ],
           items: [
-            '**الدول العربية واللوائح المحلية:** تتفاوت لوائح حماية البيانات في الدول العربية (على سبيل المثال، نظام حماية البيانات الشخصية في السعودية، وقانون حماية البيانات الشخصية في الإمارات). بشكل عام، أبلغ المستخدمين عن استخدام الذكاء الاصطناعي في محتوى التسويق عند الاقتضاء. استشر فريقك القانوني قبل استخدام بيانات العملاء كأمثلة تدريب.',
-            '**الاتحاد الأوروبي وإسبانيا:** جميع بيانات التدريب التي تحتوي معلومات شخصية تخضع لمتطلبات المعالجة بموجب المادة 6 من GDPR. أحكام الشفافية لقانون الذكاء الاصطناعي الأوروبي قد تتطلب الإفصاح عند نشر محتوى تسويقي مُولَّد بالذكاء الاصطناعي لجماهير الاتحاد الأوروبي.',
-            '**التوطين:** يجب تكييف صوت العلامة مع السياق الثقافي، لا مجرد ترجمته. ركائز الصوت ذاتها المُطبَّقة على المحتوى العربي تُنتج مخرجات مختلفة عن الإنجليزية، لأن الرسمية والصراحة والفكاهة تُؤوَّل بشكل مختلف بين الثقافات. يجب توليد الأمثلة العربية بالعربية — لا ترجمتها من الإنجليزية — لتعكس التسجيل المحلي الحقيقي.',
+            '**الدول العربية:** تتفاوت قوانين حماية البيانات، ومنها نظام حماية البيانات الشخصية في السعودية وقانون حماية البيانات الشخصية في الإمارات. استشر فريقك القانوني قبل استخدام بيانات العملاء أمثلةً.',
+            '**الاتحاد الأوروبي والولايات المتحدة:** تخضع البيانات الشخصية في الاتحاد الأوروبي للائحة GDPR، وتسري [المادة 50 من قانون الذكاء الاصطناعي](https://artificialintelligenceact.eu/article/50/) منذ 2 أغسطس 2026 على التزييف العميق والنصوص المولّدة المنشورة لإعلام الجمهور بشؤون عامة، مع استثناء النصوص المراجَعة بشريًا تحت مسؤولية تحريرية. وفي الولايات المتحدة تحظر [قاعدة FTC المعلنة عام 2024](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) المراجعات المزيفة، ومنها المولّدة بالذكاء الاصطناعي.',
+            '**التوطين:** يجب تكييف صوت العلامة مع السياق الثقافي لا مجرد ترجمته. اجمع أمثلة مكتوبة بالعربية، لا مترجمة من الإنجليزية.',
           ],
         },
         faq: {
@@ -1571,6 +1285,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'هل يستطيع الذكاء الاصطناعي تكرار صوت علامتي بدقة فعلًا؟', a: 'مع ركائز صوتية واضحة وأمثلة قوية في النبرة وقواعد مفردات صريحة، يستطيع الذكاء الاصطناعي مطابقة النبرة والرسمية والعبارات المفضلة بشكل متسق. معظم الفرق تستخدم الذكاء الاصطناعي للمسودات الأولى وضمان الجودة، ثم تطبق الحكم البشري قبل النشر.' },
             { q: 'ما الضمانات التي تمنع انجراف صوت العلامة؟', a: 'استخدم قائمة قصيرة من العبارات المحظورة في كل طلب، وشغّل الدفعات المُولَّدة بالذكاء الاصطناعي عبر فحص ضمان جودة الصوت، واشترط مراجعة بشرية للمحتوى عالي المخاطر، وحدّث بانتظام أمثلة تدريبك مع تطور علامتك.' },
             { q: 'هل يعمل الذكاء الاصطناعي لصوت العلامة للمحتوى متعدد اللغات؟', a: 'نعم. ركائز الصوت وقواعد الأسلوب تنطبق على المحتوى المُوطَّن، رغم أن الأمثلة في النبرة يجب الحصول عليها من كل لغة مستهدفة — لا ترجمتها من الإنجليزية.' },
+            { q: 'هل أحتاج إلى الضبط الدقيق للنموذج كي يتعرف على نبرة علامتي؟', a: 'عادةً لا في البداية. ضع القواعد وأمثلة مصنّفة في الطلب أو في ملف صوت، واختبره على مسودات قيّمها محرروك. فكّر في الضبط الدقيق أو مصنِّف منفصل فقط إذا استمر فشل الاختبار وكانت لديك أمثلة مراجَعة كثيرة.' },
+            { q: 'ماذا يجب أن يتضمن موجز صوت العلامة غير النبرة؟', a: 'الجمهور، والتموضع (ماذا تقدم ولمن وبم تختلف)، والادعاءات المعتمدة، والمصطلحات التي يجب تجنبها. لأدوات الصور اكتب القواعد البصرية بقيم دقيقة مثل رموز الألوان والخطوط واستخدام الشعار.' },
+            { q: 'هل تستحق أداة صوت العلامة المدفوعة أم يكفي طلب أسلوب؟', a: 'تكفي كتلة تعليمات مشتركة في نموذج عام لاختبار الفكرة، وتحافظ على الصوت عند تغيّر الكتّاب إذا استخدمها الجميع. المنصة المدفوعة تضيف ملفات محفوظة ووصول الفريق ومسارات العمل، فقارن سعرها بهذه الفائدة.' },
+            { q: 'هل تنطق أصوات الذكاء الاصطناعي أسماء العلامات بشكل صحيح؟', a: 'هذه مسألة تحويل النص إلى كلام لا مسألة كتابة. تحقق مما إذا كانت أداتك تدعم قاموس نطق أو وسوم أصوات مثل [SSML](https://www.w3.org/TR/speech-synthesis11/)، وأضف أسماء علامتك ومنتجاتك، ثم استمع إلى النتيجة.' },
+            { q: 'هل يمكنني استخدام رسائل العملاء أو محادثات الدعم أمثلةً للتدريب؟', a: 'فقط بأساس قانوني. احذف البيانات الشخصية من الأمثلة قدر الإمكان، وراعِ أنظمة حماية البيانات في بلدك، مثل نظام حماية البيانات الشخصية في السعودية أو قانونه في الإمارات. استشر مستشارك القانوني.' },
+            { q: 'هل يناسب الذكاء الاصطناعي لصوت العلامة الفرق الصغيرة؟', a: 'يمكن لفريق صغير أن يبدأ بكتلة صوت من صفحة واحدة وأمثلة قليلة جيدة ومراجعة بشرية. تحقق من شروط معالجة البيانات ومكان الاستضافة والسعر قبل اعتماد أداة مدفوعة.' },
           ],
         },
         relatedReading: {
@@ -1590,16 +1310,21 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'sources',
           title: 'المصادر',
           items: [
-            '[Jasper Brand Voice — التوثيق الرسمي](https://www.jasper.ai)',
-            '[ملفات صوت علامة Copy.ai](https://www.copy.ai)',
-            '[إعداد صوت علامة HubSpot](https://www.hubspot.com)',
-            '[متطلبات شفافية قانون الذكاء الاصطناعي الأوروبي (2025–2026)](https://digital-strategy.ec.europa.eu)',
+            '[Jasper Brand Voice](https://www.jasper.ai/features/brand-voice) — نظرة على ملفات الصوت',
+            '[HubSpot Knowledge Base](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai) — خطوات الإعداد والخطط واللغات المدعومة',
+            '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice) — صفحة ميزة صوت العلامة',
+            '[Semji AI+ Brand Voice](https://semji.com/features/brand-voice/) — صفحة ميزة صوت العلامة',
+            '[Nielsen Norman Group: tone of voice](https://www.nngroup.com/articles/tone-of-voice-dimensions/) — أبعاد لوصف النبرة',
+            '[Regulation (EU) 2024/1689 (AI Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — قواعد الشفافية في المادة 50',
           ],
         },
       },
     },
 
     pt: {
+      next_refresh_due: '2027-04-01',
+      lastFactChecked: '2026-12-13',
+      dateModified: '2026-12-13',
       theme: 'Use Cases',
       designSkin: 'hub',
       heroImage: '/images/your-brand-voice-ai-overview-hero-pt.webp',
@@ -1623,6 +1348,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { label: 'Como você treina IA para falar com a voz da sua marca?', anchor: 'prompt-structure' },
         { label: 'Como é um modelo de diretrizes de voz de marca?', anchor: 'brand-voice-example' },
         { label: 'Como você evita que a IA dilua a voz da sua marca?', anchor: 'guardrails' },
+        { label: 'Como verificar se o texto da IA está na voz da marca?', anchor: 'voice-check' },
         { label: 'Como você começa a treinar IA com a voz da sua marca?', anchor: 'how-to-start' },
         { label: 'Quais são os erros comuns ao treinar IA de voz de marca?', anchor: 'common-mistakes' },
         { label: 'Considerações regionais', anchor: 'regional-considerations' },
@@ -1656,35 +1382,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Como treinar IA com a voz da sua marca',
-        inLanguage: 'pt-BR',
-        description: 'Um guia de 5 passos para treinar qualquer modelo de IA para gerar conteúdo que corresponda ao tom, estilo e vocabulário da sua marca.',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Defina seus pilares de voz', text: 'Escolha 3–5 adjetivos que descrevam o tom da sua marca (ex.: "claro, útil, confiante, acessível"). Escreva-os — eles se tornam sua referência sempre que você orienta a IA.' },
-          { '@type': 'HowToStep', position: 2, name: 'Colete exemplos em tom e fora de tom', text: 'Reúna 5–10 trechos reais em tom (intros de blog, e-mails, anúncios) e 3–5 contraexemplos fora de tom mostrando o que evitar. O contraste concreto treina a IA mais efetivamente do que regras sozinhas.' },
-          { '@type': 'HowToStep', position: 3, name: 'Crie um bloco de instruções de voz de marca reutilizável', text: 'Escreva um único modelo de instrução: pilares de voz, estilo (formalidade, comprimento de frases, humor), usar (frases preferidas), evitar (frases/tons proibidos), exemplos em tom.' },
-          { '@type': 'HowToStep', position: 4, name: 'Aplique-o consistentemente em geração, reescrita e QA', text: 'Seja gerando novo conteúdo ou auditando conteúdo existente, use o mesmo bloco de voz. Consistência entre prompts mantém o alinhamento de tom em todos os canais e equipes.' },
-          { '@type': 'HowToStep', position: 5, name: 'Execute uma verificação de QA de voz antes de publicar', text: 'Use a própria IA: "Isso está em tom com as diretrizes de voz da nossa marca? Se não, sinalize quais frases se desviam e por quê."' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'pt-BR',
-        mainEntity: [
-          { '@type': 'Question', name: 'O que é IA de voz de marca?', acceptedAnswer: { '@type': 'Answer', text: 'IA de voz de marca é uma camada de configuração sobre um modelo de IA de uso geral que aprende seu tom, estilo e vocabulário específicos a partir de conteúdo de exemplo e então aplica esses padrões a cada conteúdo que gera ou revisa.' } },
-          { '@type': 'Question', name: 'Como treino IA para corresponder à voz da minha marca?', acceptedAnswer: { '@type': 'Answer', text: 'Defina 3–5 pilares de voz, colete 5–10 exemplos em tom e 3–5 fora de tom, escreva um bloco de instruções de voz reutilizável e cole-o em cada prompt de geração ou QA.' } },
-          { '@type': 'Question', name: 'Quais ferramentas suportam IA de voz de marca?', acceptedAnswer: { '@type': 'Answer', text: 'Brand Voice da Jasper, configuração de voz de marca do HubSpot, Brand Voice da Copy.ai, Brand Voice da Semji AI+ e Blaze.ai suportam a definição e aplicação de um perfil de voz reutilizável.' } },
-          { '@type': 'Question', name: 'O que são pilares de voz?', acceptedAnswer: { '@type': 'Answer', text: 'Pilares de voz são 3–5 adjetivos que capturam a personalidade da sua marca — por exemplo, "claro, útil, confiante, acessível". Eles atuam como referência rápida para escritores e para a IA igualmente.' } },
-          { '@type': 'Question', name: 'Como a IA de voz de marca difere de um guia de estilo?', acceptedAnswer: { '@type': 'Answer', text: 'Um guia de estilo é um documento que humanos leem. IA de voz de marca é um conjunto de instruções que modelos de IA podem seguir — ela converte o guia de estilo em prompts, exemplos e regras que condicionam o output do modelo em tempo real.' } },
-          { '@type': 'Question', name: 'A IA pode realmente replicar a voz da minha marca com precisão?', acceptedAnswer: { '@type': 'Answer', text: 'Com pilares de voz claros, exemplos sólidos em tom e regras explícitas de vocabulário, a IA pode corresponder consistentemente ao tom, formalidade e fraseologia preferida. A maioria das equipes usa IA para primeiros rascunhos e QA, então aplica julgamento humano antes de publicar.' } },
-          { '@type': 'Question', name: 'Quais barreiras previnem a deriva da voz de marca?', acceptedAnswer: { '@type': 'Answer', text: 'Use uma lista curta de frases proibidas em cada prompt, execute lotes gerados por IA por uma verificação de QA de voz, exija revisão humana para conteúdo de alto risco e atualize periodicamente seus exemplos de treinamento à medida que sua marca evolui.' } },
-          { '@type': 'Question', name: 'A IA de voz de marca funciona para conteúdo multilíngue?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. Pilares de voz e regras de estilo se aplicam ao conteúdo localizado, embora os exemplos em tom devam ser obtidos de cada idioma-alvo — não traduzidos do inglês.' } },
-        ],
-      },
       sections: {
         keyTakeaways: {
           id: 'key-takeaways',
@@ -1694,7 +1391,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**IA de voz de marca é uma configuração de treinamento**, não um software separado — funciona no Jasper, HubSpot, Copy.ai e outros por meio de exemplos e regras que você estabelece.',
             '**3–5 pilares de voz + 5–10 exemplos em tom + uma lista de evitações** são o mínimo para treinamento confiável. O contraste concreto (em tom vs. fora de tom) ensina a IA mais rapidamente do que regras sozinhas.',
             '**Aplique o mesmo bloco de voz em cada prompt** — geração, reescrita, QA. A consistência entre prompts mantém o tom uniforme em todos os canais e equipes.',
-            '**Execute uma verificação de QA de voz antes de publicar** com a própria IA: "Isso está em tom? Se não, quais frases se desviam?" Isso detecta a deriva automaticamente.',
+            '**Execute uma verificação de QA de voz antes de publicar** com a própria IA: "Isso está em tom? Se não, quais frases se desviam?" Isso ajuda a detectar a deriva mais cedo.',
             '**Atualize trimestralmente** — perfis de voz de marca devem evoluir com o desenvolvimento da sua marca.',
           ],
         },
@@ -1703,7 +1400,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Fatos rápidos',
           items: [
             'Recomenda-se 3–5 pilares de voz para cada perfil de marca',
-            'São necessários pelo menos 5–10 exemplos em tom para treinamento de IA confiável',
+            'Um ponto de partida prático são 5–10 exemplos em tom',
             'Inclua 3–5 contraexemplos fora de tom para aprendizado por contraste',
             'Recomenda-se um ciclo de atualização trimestral do perfil de voz',
             'A partir de 2026, Jasper, Copy.ai, HubSpot, Semji e Blaze.ai oferecem perfis nativos de voz de marca',
@@ -1731,8 +1428,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '**O contraste de exemplos é a chave** — não apenas "isso está certo", mas "isso está certo, isso não está". A IA aprende os limites mais rapidamente dos contraexemplos do que das regras sozinhas.',
             '**Pilares de voz atuam como compressão de características** — em vez de "leia 3.000 palavras do nosso guia", a IA lê "claro, útil, confiante" e aplica isso a cada geração.',
-            '**O processo é iterativo** — as primeiras gerações correspondem em 60–70%. Após 3–5 rodadas de feedback, você alcança consistência de 85–95%.',
-            '**A atualização sazonal importa** — quando sua marca evolui, atualize seus exemplos. Um conjunto de treinamento de 6 meses fica muito frouxo e precisa de novos exemplos.',
+            '**O processo é iterativo:** os primeiros rascunhos costumam exigir mais edição. Adicione as versões corrigidas como novos exemplos e teste de novo.',
+            '**Atualizar importa:** quando sua marca evolui, renove os exemplos ou eles deixarão de servir.',
           ],
         },
         toolComparison: {
@@ -1740,14 +1437,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Comparativo de ferramentas de IA de voz de marca',
           content: [
             '**Cinco plataformas principais suportam IA de voz de marca a partir de 2026, cada uma com uma abordagem de treinamento e integração diferente.**',
+            'Preços em dólares americanos conforme as páginas de preços dos fornecedores em 13 de dezembro de 2026, sem impostos. [Jasper](https://www.jasper.ai/pricing): o Pro inclui 1 assento e 2 Brand Voices. [Copy.ai](https://www.copy.ai/prices): o plano Chat cobre 5 assentos. [Copy.ai](https://www.copy.ai/prices) e [Blaze.ai](https://www.blaze.ai/pricing) não citam a voz de marca nos recursos dos planos (a Blaze lista um Brand Kit), confirme antes de comprar. [HubSpot](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai): a voz de marca exige assinatura Professional ou Enterprise e suporta inglês, espanhol, português, francês, alemão e japonês. [Semji](https://semji.com/pricing/): somente sob consulta.',
           ],
           columns: ['Ferramenta', 'Método de treinamento de voz', 'Multilíngue', 'Integração SEO', 'Modelo de preço'],
           rows: [
-            { 'Ferramenta': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', 'Método de treinamento de voz': 'Inserir exemplos', 'Multilíngue': 'Sim', 'Integração SEO': 'Não', 'Modelo de preço': 'A partir de $39/usuário/mês' },
-            { 'Ferramenta': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', 'Método de treinamento de voz': 'Perfil de voz', 'Multilíngue': 'Sim', 'Integração SEO': 'Não', 'Modelo de preço': 'Planos pagos a partir de $24/mês' },
-            { 'Ferramenta': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', 'Método de treinamento de voz': 'Configuração de voz de marca', 'Multilíngue': 'Limitado', 'Integração SEO': 'Sim (HubSpot SEO)', 'Modelo de preço': 'Incluído no CRM' },
-            { 'Ferramenta': '[Semji AI+](https://semji.com/features/brand-voice/)', 'Método de treinamento de voz': 'Exemplos + regras SEO', 'Multilíngue': 'Sim', 'Integração SEO': 'Sim (integrado)', 'Modelo de preço': 'Empresarial' },
-            { 'Ferramenta': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', 'Método de treinamento de voz': 'Gerador de perfil', 'Multilíngue': 'Sim', 'Integração SEO': 'Não', 'Modelo de preço': 'A partir de $79/mês' },
+            { 'Ferramenta': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', 'Método de treinamento de voz': 'Inserir exemplos', 'Multilíngue': 'Sim', 'Integração SEO': 'Não', 'Modelo de preço': 'Pro US$ 69/assento/mês; US$ 59 no anual' },
+            { 'Ferramenta': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', 'Método de treinamento de voz': 'Perfil de voz', 'Multilíngue': 'Sim', 'Integração SEO': 'Não', 'Modelo de preço': 'Chat US$ 29/mês; US$ 24 no anual' },
+            { 'Ferramenta': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', 'Método de treinamento de voz': 'Configuração de voz de marca', 'Multilíngue': '6 idiomas', 'Integração SEO': 'Sim (HubSpot SEO)', 'Modelo de preço': 'Professional ou Enterprise' },
+            { 'Ferramenta': '[Semji AI+](https://semji.com/features/brand-voice/)', 'Método de treinamento de voz': 'Exemplos + regras SEO', 'Multilíngue': 'Sim', 'Integração SEO': 'Sim (integrado)', 'Modelo de preço': 'Sob consulta' },
+            { 'Ferramenta': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', 'Método de treinamento de voz': 'Gerador de perfil', 'Multilíngue': 'Sim', 'Integração SEO': 'Não', 'Modelo de preço': 'Desde US$ 79/mês; US$ 52 no anual' },
           ],
         },
         applications: {
@@ -1783,16 +1481,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'brand-voice-example',
           title: 'Como é um modelo de diretrizes de voz de marca?',
           content: [
-            '**Aqui está um exemplo real de diretrizes mínimas de voz de marca para uma empresa B2B SaaS:**',
+            '**Este é um exemplo ilustrativo de diretrizes para uma empresa B2B SaaS (não vem de uma empresa real):**',
           ],
           blockquote: 'Pilares de voz: Claro, Útil, Confiante, Amigável — não pretensioso, não orientado ao marketing, não excessivamente técnico. Estilo: Preferimos frases curtas (média de 12–15 palavras). Verbos ativos. Evite jargões, mas use termos técnicos quando precisos. Usar: "você", não "o usuário". "Em vez de", não "Ao contrário de". "Se", não "No caso de". Evitar: "poderoso", "perfeito", "revolucionário", "disruptivo", "solução abrangente", pontos de exclamação (máx. 1 por parágrafo). Exemplos — Certo: "IA de voz de marca aprende com seu conteúdo real e aplica esses padrões a cada geração." Errado: "Maximize suas operações de conteúdo agora com nossa revolucionária tecnologia de voz de IA!"',
-          blockquoteSource: '— Um bloco real de instruções de voz de marca de uma empresa B2B de e-commerce SaaS, 2026',
+          blockquoteSource: 'Modelo ilustrativo',
         },
         guardrails: {
           id: 'guardrails',
           title: 'Como você evita que a IA dilua a voz da sua marca?',
           content: [
-            '**Deriva de voz de marca é real.** Um modelo de IA pode desviar lentamente ao longo do tempo ou com novos exemplos.',
+            '**A deriva de voz pode surgir aos poucos.** Alguém adiciona um exemplo informal demais, outros o reutilizam e o conteúdo perde consistência.',
             '**A melhor prática é uma estratégia de três camadas: prevenção, detecção e correção.**',
           ],
           items: [
@@ -1801,9 +1499,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Camada 3: Correção e atualização** — uma vez que você detecte a deriva, revise manualmente e atualize seus exemplos de treinamento.',
           ],
           callouts: [
-            { type: 'warning', label: 'A revisão humana não é opcional', text: 'Se você executar IA de voz de marca completamente automatizada (a IA gera e publica sem revisão humana), a deriva será visível em 3–4 semanas. Um editor humano deve revisar pelo menos 10% dos outputs para manter a consistência.' },
+            { type: 'warning', label: 'A revisão humana não é opcional', text: 'Sem revisão humana, a deriva pode passar despercebida. Um editor deve revisar regularmente uma amostra das saídas.' },
           ],
         },
+        voiceCheck: { id: 'voice-check', title: 'Como verificar se o texto da IA está na voz da marca?', content: [
+          '**Avalie uma amostra de rascunhos com um roteiro curto antes de confiar no perfil de voz.** Pegue textos que sua equipe já classificou como dentro ou fora da marca, peça ao modelo que os julgue sem ver os rótulos e compare. Onde houver divergência, ajuste a regra ou acrescente um exemplo.',
+        ], items: [
+          '**Tom:** os pilares são respeitados e o tom combina com a situação? Uma resposta de suporte sobre um problema pede outro registro que um anúncio de produto.',
+          '**Vocabulário:** os termos preferidos aparecem e os proibidos não.',
+          '**Função:** as regras de estilo não quebraram limites de tamanho, links ou a tarefa pedida.',
+          '**Fatos:** confira cada afirmação em uma fonte aprovada. Uma boa nota de tom não diz nada sobre a exatidão.',
+          '**Mudanças:** rode os mesmos exemplos de novo quando alterar o bloco de voz, o modelo ou as mensagens.',
+        ] },
+
         howToStart: {
           id: 'how-to-start',
           title: 'Como você começa a treinar IA com a voz da sua marca?',
@@ -1812,7 +1520,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Defina 3–5 pilares de voz.** Sente-se e escreva o que *é* sua marca. "Claro, útil, confiante, amigável, acessível." Salve-os.',
             '**Colete 5–10 exemplos reais de conteúdo em tom** e **3–5 contraexemplos que não estão certos.** Use material de marketing real — intros de blog, e-mails, posts de redes sociais — dos seus próprios arquivos.',
             '**Escreva seu bloco de instruções de voz de marca.** Pilares de voz + estilo + usar + evitar + exemplos. 300–500 palavras são suficientes. Salve-o em uma biblioteca de prompts ou Google Doc que todos os autores possam acessar.',
-            '**Comece com três gerações por semana.** Gere conteúdo, revise manualmente para o tom e salve os melhores resultados como novos exemplos de treinamento. Após 3–4 semanas, as gerações subsequentes serão muito melhores.',
+            '**Comece com poucas gerações por semana.** Revise, salve as melhores como novos exemplos e veja se os rascunhos seguintes pedem menos ajustes.',
           ],
         },
         commonMistakes: {
@@ -1836,7 +1544,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               mistake: '**Nunca atualizar seus exemplos.**',
-              problem: 'Após 6 semanas, seus exemplos originais não correspondem mais à sua nova campanha.',
+              problem: 'Depois de uma nova campanha, os exemplos originais costumam deixar de corresponder.',
               fix: 'Trimestralmente: remova os 2–3 exemplos mais fracos. Adicione 2–3 novos para refletir as campanhas atuais.',
             },
           ],
@@ -1848,9 +1556,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**O ambiente regulatório e o contexto cultural influenciam como você implementa IA de voz de marca.** Três áreas requerem atenção específica.',
           ],
           items: [
-            '**Brasil — LGPD/ANPD:** Todos os dados de treinamento para IA de voz de marca que contêm informações pessoais (e-mails de clientes, registros de suporte) estão sujeitos aos requisitos de processamento da Lei Geral de Proteção de Dados (LGPD). A Autoridade Nacional de Proteção de Dados (ANPD) supervisiona o cumprimento. Consulte sua equipe jurídica antes de usar dados de clientes como exemplos de treinamento de voz.',
-            '**América Latina:** Regulamentos variam por país (Lei 1581 na Colômbia, LFPDPPP no México). Em geral, informe os usuários sobre o uso de IA no conteúdo de marketing quando relevante.',
-            '**Localização:** A voz de marca deve ser adaptada ao contexto cultural, não apenas traduzida. Exemplos em português devem ser gerados em português — não traduzidos do inglês — para refletir o registro local real.',
+            '**Brasil: LGPD e ANPD:** exemplos de treinamento com dados pessoais (e-mails de clientes, registros de suporte) estão sujeitos à Lei Geral de Proteção de Dados, fiscalizada pela ANPD. Consulte o jurídico antes de usar dados de clientes como exemplos.',
+            '**União Europeia e EUA:** na UE, o GDPR se aplica a dados pessoais, e o [artigo 50 do AI Act](https://artificialintelligenceact.eu/article/50/) vale desde 2 de agosto de 2026 para deepfakes e textos de IA publicados para informar o público sobre temas de interesse público, salvo revisão humana com responsabilidade editorial. Nos EUA, a [regra da FTC anunciada em 2024](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) proíbe avaliações falsas, inclusive geradas por IA.',
+            '**Localização:** a voz da marca deve se adaptar ao contexto cultural, não apenas ser traduzida. Reúna exemplos escritos em português, não traduzidos do inglês.',
           ],
         },
         faq: {
@@ -1865,6 +1573,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'A IA pode realmente replicar a voz da minha marca com precisão?', a: 'Com pilares de voz claros, exemplos sólidos em tom e regras explícitas de vocabulário, a IA pode corresponder consistentemente ao tom, formalidade e fraseologia preferida. A maioria das equipes usa IA para primeiros rascunhos e QA, então aplica julgamento humano antes de publicar.' },
             { q: 'Quais barreiras previnem a deriva da voz de marca?', a: 'Use uma lista curta de frases proibidas em cada prompt, execute lotes gerados por IA por uma verificação de QA de voz, exija revisão humana para conteúdo de alto risco e atualize periodicamente seus exemplos de treinamento.' },
             { q: 'A IA de voz de marca funciona para conteúdo multilíngue?', a: 'Sim. Pilares de voz e regras de estilo se aplicam ao conteúdo localizado, embora os exemplos em tom devam ser obtidos de cada idioma-alvo — não traduzidos do inglês.' },
+            { q: 'Preciso fazer fine-tuning para o modelo reconhecer o tom da minha marca?', a: 'Em geral, não no começo. Coloque as regras e exemplos rotulados no prompt ou em um perfil de voz e teste em rascunhos que sua equipe já avaliou. Fine-tuning ou um classificador separado só vale a pena se o teste continuar falhando e você tiver muitos exemplos revisados.' },
+            { q: 'O que um briefing de voz de marca deve ter além do tom?', a: 'Público, posicionamento (o que você oferece, para quem e no que se diferencia), afirmações aprovadas e termos a evitar. Para ferramentas de imagem, escreva as regras visuais como valores exatos: códigos de cor, fontes e uso do logotipo.' },
+            { q: 'Vale pagar por uma ferramenta de voz de marca ou um prompt de estilo basta?', a: 'Um bloco de instruções compartilhado em um modelo geral basta para testar a ideia e mantém a voz quando os redatores mudam, desde que todos usem o mesmo bloco. Uma plataforma paga acrescenta perfis salvos, acesso da equipe e fluxos. Compare o preço com esse ganho.' },
+            { q: 'Uma voz de IA consegue pronunciar nomes de marca corretamente?', a: 'Essa é uma questão de síntese de voz, não de redação. Veja se a ferramenta aceita um dicionário de pronúncia ou marcações fonéticas como [SSML](https://www.w3.org/TR/speech-synthesis11/), inclua os nomes de marca e produto e ouça o resultado.' },
+            { q: 'Posso usar e-mails ou chats de clientes como exemplos de treinamento?', a: 'Somente com base legal. Remova dados pessoais dos exemplos sempre que possível. A LGPD exige uma base legal, e um fornecedor que trate os dados por você atua como operador, o que deve constar em contrato. Consulte seu jurídico.' },
+            { q: 'A IA de voz de marca serve para uma equipe pequena?', a: 'Uma equipe pequena pode começar com um bloco de voz de uma página, poucos bons exemplos e revisão humana. Confira os termos de tratamento de dados, o local de hospedagem e o preço antes de adotar uma ferramenta paga.' },
           ],
         },
         relatedReading: {
@@ -1883,10 +1597,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'sources',
           title: 'Fontes',
           items: [
-            '[Jasper Brand Voice — Documentação oficial](https://www.jasper.ai)',
-            '[Perfis de voz de marca da Copy.ai](https://www.copy.ai)',
-            '[Configuração de voz de marca do HubSpot](https://www.hubspot.com)',
-            '[Requisitos de transparência da Lei de IA da UE (2025–2026)](https://digital-strategy.ec.europa.eu)',
+            '[Jasper Brand Voice](https://www.jasper.ai/features/brand-voice) — visão geral dos perfis de voz',
+            '[HubSpot Knowledge Base](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai) — configuração, planos e idiomas suportados',
+            '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice) — página do recurso de voz de marca',
+            '[Semji AI+ Brand Voice](https://semji.com/features/brand-voice/) — página do recurso de voz de marca',
+            '[Nielsen Norman Group: tone of voice](https://www.nngroup.com/articles/tone-of-voice-dimensions/) — dimensões para descrever o tom',
+            '[Regulation (EU) 2024/1689 (AI Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — regras de transparência do artigo 50',
           ],
         },
       },
@@ -1907,13 +1623,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
       twitterTitle: 'Brand Voice IA : Guide 5 étapes pour 2026',
       twitterDescription: 'Brand voice IA → votre ton sur chaque brouillon. Piliers de voix, garde-fous et comparatif d\'outils. Guide de configuration inclus.',
       publishDate: '2026-03-24',
-      dateModified: '2026-08-30',
-      lastFactChecked: '2026-06-14',
+      dateModified: '2026-12-13',
+      lastFactChecked: '2026-12-13',
       readTime: '8 min de lecture',
       educationalLevel: 'Beginner',
       audience: 'Responsables marketing et équipes de contenu construisant des workflows d\'IA scalables',
       primaryTerm: 'Brand Voice IA',
-      next_refresh_due: '2026-12-03',
+      next_refresh_due: '2027-04-01',
       toc: [
         { label: 'Points clés', anchor: 'key-takeaways' },
         { label: 'Faits rapides', anchor: 'quick-facts' },
@@ -1924,6 +1640,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { label: 'Comment entraîner l\'IA à votre voix?', anchor: 'prompt-structure' },
         { label: 'Modèle de directives', anchor: 'brand-voice-example' },
         { label: 'Comment prévenir la dérive?', anchor: 'guardrails' },
+        { label: 'Comment vérifier qu\'un texte IA respecte la marque ?', anchor: 'voice-check' },
         { label: 'Comment commencer?', anchor: 'how-to-start' },
         { label: 'Erreurs courantes', anchor: 'common-mistakes' },
         { label: 'Considérations régionales', anchor: 'regional-considerations' },
@@ -1938,7 +1655,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Brand Voice IA : Entraîner l\'IA à correspondre à votre ton',
         description: 'Apprenez à entraîner les modèles IA pour comprendre et appliquer votre voix de marque. Incluent piliers de voix, directives de style, règles de vocabulaire et garde-fous.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         inLanguage: 'fr',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
@@ -1959,91 +1676,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'Comment entraîner l\'IA avec votre voix de marque',
-        inLanguage: 'fr',
-        description: 'Guide 5 étapes pour entraîner tout modèle IA à générer du contenu correspondant à votre ton, style et vocabulaire.',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'Définissez vos piliers de voix', text: 'Choisissez 3–5 adjectifs décrivant votre ton (« clair, utile, confiant, accessible »). Écrivez-les — ils deviennent votre référence pour chaque brief IA.' },
-          { '@type': 'HowToStep', position: 2, name: 'Collectez exemples on-brand et off-brand', text: 'Rassemblez 5–10 vrais extraits on-brand (intros blog, emails, pubs) et 3–5 contre-exemples à éviter. Le contraste concret entraîne l\'IA plus efficacement que les seules règles.' },
-          { '@type': 'HowToStep', position: 3, name: 'Créez un bloc d\'instructions réutilisable', text: 'Écrivez un template : Piliers, Style (formalité, longueur de phrase, humour), Utiliser (phrases préférées), Éviter (phrases interdites), Exemples. Stockez-le dans un doc partagé ou bibliothèque de prompts.' },
-          { '@type': 'HowToStep', position: 4, name: 'Appliquez-le consécutivement', text: 'Que vous rédagiez ou auditez du contenu, utilisez le même bloc. La cohérence entre les prompts maintient l\'alignement de ton.' },
-          { '@type': 'HowToStep', position: 5, name: 'Exécutez un contrôle QA avant publication', text: 'Utilisez l\'IA : « Est-ce on-brand? Si non, quelles phrases dévient et pourquoi? » Ceci détecte la dérive avant que le contenu atteigne les clients.' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'fr',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            'name': 'Qu\'est-ce que Brand Voice IA?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Brand Voice IA est une couche de configuration sur un modèle IA qui apprend votre ton, style et vocabulaire spécifiques à partir d\'exemples et les applique à tout contenu généré.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Comment entraîner l\'IA à matcher ma voix?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Définissez 3–5 piliers, rassemblez 5–10 exemples on-brand et 3–5 off-brand, écrivez un bloc d\'instructions et collez-le dans chaque prompt.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Quels outils supportent Brand Voice IA?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Jasper Brand Voice, HubSpot, Copy.ai Brand Voice, Semji et Blaze.ai supportent tous la définition et l\'application d\'un profil de voix réutilisable.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Que sont les piliers de voix?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Les piliers de voix sont 3–5 adjectifs (« clair, utile, confiant, accessible ») qui définissent votre personnalité de marque et servent de référence rapide.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Comment Brand Voice IA diffère-t-il d\'un guide de style?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Un guide de style est pour humains. Brand Voice IA est un ensemble d\'instructions que les modèles exécutent — il convertit le guide en prompts et règles.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'L\'IA peut-elle vraiment répliquer ma voix?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Avec des piliers clairs, de forts exemples on-brand et règles de vocabulaire explicites, oui. La cohérence sur ton et formalité est maintenue. Révision humaine reste nécessaire pour la qualité finale.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Quels garde-fous préviennent la dérive?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Utilisez une liste de phrases interdites dans chaque prompt, exécutez des contrôles QA d\'IA, exigez révision humaine pour contenu critique, et rafraîchissez vos exemples trimestriellement.',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'Brand Voice IA fonctionne-t-il pour contenu multilingue?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Oui. Piliers et règles de style s\'appliquent au contenu localisé, mais exemples on-brand doivent venir de chaque langue cible — pas traduits de l\'anglais.',
-            },
-          },
-        ],
-      },
       sections: {
         keyTakeaways: {
           id: 'key-takeaways',
@@ -2053,7 +1685,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Brand Voice IA est une configuration, pas un logiciel** — elle fonctionne via exemples et règles que vous définissez dans Jasper, HubSpot, Copy.ai et autres.',
             '**3–5 piliers + 5–10 exemples + une liste d\'évitement** = minimum fiable. Le contraste concret entraîne l\'IA plus vite que les règles seules.',
             '**Utilisez le même bloc dans chaque prompt** — génération, réecriture, QA. La cohérence maintient le ton entre canaux.',
-            '**Vérifiez avant publication** : « Est-ce on-brand? Quelles phrases dévient? » La détection automatique empêche la dérive.',
+            '**Vérifiez avant publication** : « Est-ce on-brand? Quelles phrases dévient? » Ce contrôle aide à repérer la dérive tôt.',
             '**Rafraîchissez trimestriellement** — vos profils doivent évoluer avec votre marque. Vérifiez tous les 6 mois la saturation.'
           ],
         },
@@ -2062,7 +1694,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Faits rapides',
           items: [
             '3–5 piliers de voix recommandés par profil',
-            '5–10 exemples on-brand minimum pour un entraînement fiable',
+            'Un point de départ pratique : 5 à 10 exemples conformes à la marque',
             '3–5 contre-exemples nécessaires pour l\'apprentissage par contraste',
             'Cycle de rafraîchissement trimestriel recommandé',
             'Jasper, Copy.ai, HubSpot, Semji et Blaze.ai offrent tous le profiling Brand Voice natif',
@@ -2086,19 +1718,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Comment les outils apprennent votre ton?',
           content: [
             '**La plupart des plateformes utilisent un processus simple : exemple → comparaison → application.** Vous donnez au modèle des piliers de voix, des exemples on-brand et off-brand, et un ensemble de vocabulaire interdit. Le modèle identifie les motifs : longueur de phrase, choix de mots, ton.',
-            '**Ensuite ce « vecteur de voix » — l\'ensemble de motifs interne — est injecté dans chaque nouveau prompt.** Quand vous dites « Génère un intro blog dans notre Brand Voice », le système utilise ces motifs comme filtre. Il peut générer « Utilisez des phrases courtes », « Utilisez des verbes actifs » ou « Évitez le mot \'révolutionnaire\' (interdit) ».',
+            '**L\'outil ajoute ensuite cette description de votre voix à chaque nouvelle demande.** Pour « Rédige une intro de blog dans notre voix », les règles enregistrées guident la réponse : phrases courtes, verbes actifs, mots bannis évités.',
           ],
           items: [
             '**Le contraste d\'exemples est clé** — pas seulement « c\'est bon » mais « c\'est bon, c\'est mauvais ». L\'IA apprend les limites plus vite des contre-exemples.',
             '**Les piliers agissent comme compression de traits** — au lieu de lire 3000 mots, l\'IA lit « clair, utile, confiant ».',
-            '**Le processus est itératif** — les générations précoces concordent 60–70 %. Après 3–5 cycles, vous atteignez 85–95 %.',
-            '**Le rafraîchissement saisonnier compte** — quand votre marque évolue, mettez à jour vos exemples. Une suite vieille de 6 mois devient trop lâche.'
+            '**Le processus est itératif :** les premiers brouillons demandent en général plus de retouches. Ajoutez les versions corrigées comme nouveaux exemples puis testez à nouveau.',
+            '**Actualiser compte :** quand votre marque évolue, mettez à jour vos exemples, sinon ils ne correspondent plus.'
           ],
         },
         toolProcessAdvanced: {
           id: 'tool-process-advanced',
           content: [
-            'Notez que les plateformes comme Jasper, HubSpot et Copy.ai stockent le modèle d\'entraînement côté serveur — vos exemples ne sont visibles que pour votre workspace. Pour mettre à jour votre Brand Voice, vous n\'avez pas besoin de reparamétrer le modèle ; introduisez simplement de nouveaux exemples et le changement s\'applique immédiatement.'
+            'Des plateformes comme Jasper et HubSpot enregistrent votre profil de voix dans votre compte. Pour le mettre à jour, vous ne réentraînez pas de modèle : vous modifiez les exemples ou les règles du profil.',
           ],
         },
         toolComparison: {
@@ -2106,14 +1738,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Outils comparés',
           content: [
             '**Cinq grandes plateformes supportent Brand Voice IA en 2026, chacune avec une approche différente.** Le tableau ci-dessous montre les différenciateurs clés pour sélectionner le bon outil.',
+            'Prix en dollars US affichés sur les pages tarifaires des éditeurs le 13 décembre 2026, hors taxes. [Jasper](https://www.jasper.ai/pricing) : l\'offre Pro comprend 1 siège et 2 Brand Voices. [Copy.ai](https://www.copy.ai/prices) : l\'offre Chat couvre 5 sièges. [Copy.ai](https://www.copy.ai/prices) et [Blaze.ai](https://www.blaze.ai/pricing) ne citent pas la voix de marque dans le détail de leurs offres (Blaze mentionne un Brand Kit), à vérifier avant l\'achat. [HubSpot](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai) : la voix de marque exige un abonnement Professional ou Enterprise et prend en charge l\'anglais, l\'espagnol, le portugais, le français, l\'allemand et le japonais. [Semji](https://semji.com/pricing/) : sur devis.',
           ],
           columns: ['Outil', 'Méthode d\'entraînement', 'Multilingue', 'Intégration SEO', 'Modèle tarifaire'],
           rows: [
-            { 'Outil': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', 'Méthode d\'entraînement': 'Exemples', 'Multilingue': 'Oui', 'Intégration SEO': 'Non', 'Modèle tarifaire': 'À partir de 39 $/utilisateur/mois' },
-            { 'Outil': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', 'Méthode d\'entraînement': 'Profils', 'Multilingue': 'Oui', 'Intégration SEO': 'Non', 'Modèle tarifaire': 'Forfaits payants à partir de 24 $/mois' },
-            { 'Outil': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', 'Méthode d\'entraînement': 'Setup', 'Multilingue': 'Limité', 'Intégration SEO': 'Oui (HubSpot SEO)', 'Modèle tarifaire': 'Groupé CRM' },
-            { 'Outil': '[Semji AI+](https://semji.com/features/brand-voice/)', 'Méthode d\'entraînement': 'Exemples + règles SEO', 'Multilingue': 'Oui', 'Intégration SEO': 'Oui (intégré)', 'Modèle tarifaire': 'Entreprise' },
-            { 'Outil': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', 'Méthode d\'entraînement': 'Générateur de profil', 'Multilingue': 'Oui', 'Intégration SEO': 'Non', 'Modèle tarifaire': 'À partir de 79 $/mois' },
+            { 'Outil': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', 'Méthode d\'entraînement': 'Exemples', 'Multilingue': 'Oui', 'Intégration SEO': 'Non', 'Modèle tarifaire': 'Pro 69 $/siège/mois ; 59 $ en annuel' },
+            { 'Outil': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', 'Méthode d\'entraînement': 'Profils', 'Multilingue': 'Oui', 'Intégration SEO': 'Non', 'Modèle tarifaire': 'Chat 29 $/mois ; 24 $ en annuel' },
+            { 'Outil': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', 'Méthode d\'entraînement': 'Setup', 'Multilingue': '6 langues', 'Intégration SEO': 'Oui (HubSpot SEO)', 'Modèle tarifaire': 'Professional ou Enterprise' },
+            { 'Outil': '[Semji AI+](https://semji.com/features/brand-voice/)', 'Méthode d\'entraînement': 'Exemples + règles SEO', 'Multilingue': 'Oui', 'Intégration SEO': 'Oui (intégré)', 'Modèle tarifaire': 'Sur devis' },
+            { 'Outil': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', 'Méthode d\'entraînement': 'Générateur de profil', 'Multilingue': 'Oui', 'Intégration SEO': 'Non', 'Modèle tarifaire': 'Dès 79 $/mois ; 52 $ en annuel' },
           ],
         },
         applications: {
@@ -2121,7 +1754,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Où s\'intègre Brand Voice IA?',
           content: [
             '**Brand Voice IA fonctionne mieux en deux scénarios : premier brouillon et révision (QA).** Vous ne l\'utilisez pas pour publier du contenu final ; vous l\'utilisez pour gagner du temps avant examen humain.',
-            '**Scénario premier brouillon :** un rédacteur débute avec un prompt Brand Voice : « Génère 5 alternatives d\'intro blog. » Le modèle produit cinq options. Le rédacteur choisit la meilleure, révise légèrement et c\'est fini — 10 minutes au lieu de 45.',
+            '**Scénario premier brouillon :** un rédacteur demande « Génère 5 alternatives d\'intro de blog dans notre voix », choisit la meilleure et la retouche, ce qui évite de partir d\'une page blanche.',
             '**Scénario QA :** votre équipe a 50 options de contenu générées. Vous exécutez un contrôle Brand Voice : « Pour chaque contenu, les phrases sont-elles on-brand? Sinon, relevez les déviations. » L\'IA marque tout ce qui ne correspond pas — l\'équipe répare rapidement ou rejette.',
           ],
           items: [
@@ -2135,7 +1768,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         applicationsConclusion: {
           id: 'applications-conclusion',
           content: [
-            'La clé est de traiter Brand Voice IA comme une **assistante rédactrice**, pas comme autrice. Elle génère basé sur vos règles, un humain révise, puis seul le contenu publié. C\'est la seule façon que scalabilité et qualité fonctionnent ensemble.'
+            'Traitez l\'IA de voix de marque comme une **assistante de rédaction**, pas comme une autrice : elle produit des brouillons selon vos règles, un humain les relit, puis seulement le contenu est publié.',
           ],
         },
         promptStructure: {
@@ -2160,22 +1793,22 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'brand-voice-example',
           title: 'Modèle de directives',
           content: [
-            '**Voici un vrai exemple de directives minimalistes pour une entreprise B2B SaaS :**'
+            '**Voici un exemple illustratif de directives pour une entreprise B2B SaaS (il ne provient pas d\'une entreprise réelle) :**',
           ],
           blockquote: 'Piliers : Clair, Utile, Confiant, Amical — pas prétentieux, pas marketing lourd, pas trop technique. Style : Phrases courtes (12–15 mots). Verbes actifs. Évitez jargon mais utilisez termes tech si précis. 30 % analogies et exemples, 70 % affirmations directes. Utiliser : « Vous » pas « l\'utilisateur ». « À la place » pas « Au contraire ». Éviter : « Puissant », « Interface », « révolutionnaire », « seamless ». Pas de points d\'exclamation (max 1 par paragraphe). Bon : « Brand Voice IA apprend de votre vrai contenu. » Mauvais : « Maximisez vos opérations de contenu avec notre technologie révolutionnaire! »',
-          blockquoteSource: '— Directives réelles d\'une entreprise, 2026',
+          blockquoteSource: 'Modèle donné à titre d\'exemple',
         },
         brandVoiceImplementation: {
           id: 'brand-voice-implementation',
           content: [
-            'Stockez ce template exact dans votre [bibliothèque de prompts](/fr/prompt-engineering/build-a-prompt-library) ou doc partagé que tous les rédacteurs peuvent accéder. Utilisez-le pour chaque Brand Voice prompt — génération, réecriture, QA, traduction. Le point est la répétition. À chaque utilisation, la sortie devient plus serrée.'
+            'Enregistrez ce modèle dans votre [bibliothèque de prompts](/fr/prompt-engineering/build-a-prompt-library) ou un document partagé et utilisez-le pour chaque demande : génération, réécriture, QA et traduction.',
           ],
         },
         guardrails: {
           id: 'guardrails',
           title: 'Comment prévenir la dérive?',
           content: [
-            '**La dérive de voix est réelle.** Un modèle peut dévier lentement avec le temps. Un rédacteur ajoute un nouvel exemple un peu trop lâche. Le suivant l\'utilise. Après quatre semaines, votre contenu sonne 10 % moins cohérent.',
+            '**La dérive de voix peut s\'installer lentement.** Un rédacteur ajoute un exemple un peu trop relâché, d\'autres le reprennent, et le contenu devient peu à peu moins cohérent.',
             '**La meilleure pratique est une stratégie trois couches : prévention, détection et correction.**',
           ],
           items: [
@@ -2184,7 +1817,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Couche 3 : Correction** — une fois la dérive détectée, manuellement révoyez et mettez à jour vos exemples d\'entraînement. Supprimez les faibles. Ajoutez 2–3 nouveaux contre-exemples.',
           ],
           callouts: [
-            { type: 'warning', label: 'Révision humaine requise', text: 'Sans révision humaine, la dérive apparaît en 3–4 semaines. Un éditeur doit vérifier au moins 10 % des sorties pour maintenir la cohérence.' },
+            { type: 'warning', label: 'Révision humaine requise', text: 'Sans relecture humaine, la dérive peut passer inaperçue. Un éditeur doit contrôler régulièrement un échantillon.' },
           ],
         },
         guardrailsConclusion: {
@@ -2193,6 +1826,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Avec ces garde-fous, Brand Voice IA renforce votre marque — elle scalabilise votre meilleur style créatif sur des centaines de contenus. Mais révision et rafraîchissement manuel sont essentiels.'
           ],
         },
+        voiceCheck: { id: 'voice-check', title: 'Comment vérifier qu\'un texte IA respecte la marque ?', content: [
+          '**Notez un échantillon de brouillons avec une grille courte avant de vous fier au profil de voix.** Prenez des textes que vos rédacteurs ont déjà classés conformes ou non, faites-les juger par le modèle sans les étiquettes, puis comparez. En cas de désaccord, précisez la règle ou ajoutez un exemple.',
+        ], items: [
+          '**Ton :** les piliers sont-ils respectés et le ton convient-il à la situation ? Une réponse au support sur un problème n\'a pas le registre d\'une annonce produit.',
+          '**Vocabulaire :** les termes préférés sont présents, les termes bannis absents.',
+          '**Fonction :** les règles de style n\'ont pas cassé les limites de longueur, les liens ou la tâche demandée.',
+          '**Faits :** vérifiez chaque affirmation auprès d\'une source validée. Un bon score de ton ne dit rien de l\'exactitude.',
+          '**Changements :** relancez les mêmes exemples après toute modification du bloc de voix, du modèle ou du message.',
+        ] },
+
         howToStart: {
           id: 'how-to-start',
           title: 'Comment commencer?',
@@ -2201,7 +1844,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Définissez 3–5 piliers.** Asseyez-vous et écrivez ce que votre marque *est*. « Clair, utile, confiant, amical ». Stockez-les.',
             '**Collectez 5–10 vrais exemples on-brand** et **3–5 contre-exemples.** Utilisez vos vrais archives marketing — intros blog, emails, posts.',
             '**Écrivez votre bloc d\'instructions Brand Voice.** Piliers + style + utiliser + éviter + exemples. 300–500 mots suffisent. Stockez dans une bibliothèque partagée.',
-            '**Commencez par trois générations par semaine.** Générez, révisez manuellement, stockez les meilleures comme nouveaux exemples d\'entraînement. Après 3–4 semaines, les générations seront bien meilleures.'
+            '**Commencez par quelques générations par semaine.** Relisez-les, gardez les meilleures comme nouveaux exemples et vérifiez que les brouillons suivants demandent moins de retouches.'
           ],
         },
         commonMistakes: {
@@ -2225,7 +1868,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               mistake: '**Ne jamais mettre à jour vos exemples.**',
-              problem: 'Après 6 semaines, vos anciens exemples ne correspondent plus à la nouvelle campagne. Dérive.',
+              problem: 'Après une nouvelle campagne, les anciens exemples ne correspondent souvent plus et les sorties dérivent.',
               fix: 'Tous les 3 mois : supprimez les 2–3 faibles exemples. Ajoutez 2–3 nouveaux.'
             }
           ],
@@ -2237,9 +1880,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**L\'environnement réglementaire et le contexte culturel affectent comment vous déployez Brand Voice IA.** Trois régions demandent attention spécifique.'
           ],
           items: [
-            '**UE — RGPD et AI Act :** toutes données d\'entraînement pour Brand Voice IA contenant infos personnelles relèvent du RGPD Article 6. L\'AI Act 2025–2026 peut aussi exiger divulgation si contenu généré est publié à audiences européennes. Pour les données clients comme exemples d\'entraînement, consultez votre équipe juridique. La recommandation CNIL est que données sensibles (financières, médicales, légales) doivent rester sur serveurs français/européens pour compliance.',
-            '**US — Directives FTC :** les directives 2023 sur le marketing AI s\'appliquent directement. Contenu généré qui fait des claims doit être factuellement correct — le cadre Brand Voice n\'exempt pas des règles de publicité véridique.',
-            '**Localisation globale :** Brand Voice doit adapter à contexte culturel, pas seulement traduire. Les mêmes piliers appliquées à copie française produisent différente sortie qu\'à copie anglaise US, car formalité et humour diffèrent culturellement. La voix française et japonaise a besoin d\'exemples faits dans ces langues — pas traduits de l\'anglais.'
+            '**UE : RGPD et AI Act :** les exemples contenant des données personnelles (e-mails clients, échanges de support) relèvent du RGPD, y compris la base légale de l\'article 6. [L\'article 50 de l\'AI Act](https://artificialintelligenceact.eu/article/50/) s\'applique depuis le 2 août 2026 : il vise les deepfakes et les textes générés par IA publiés pour informer le public sur des questions d\'intérêt public, sauf relecture humaine sous responsabilité éditoriale. Faites vérifier si vos contenus sont concernés.',
+            '**États-Unis : règles de la FTC :** les règles sur la publicité véridique s\'appliquent aux affirmations rédigées par IA comme aux autres. La [règle FTC annoncée en 2024](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) interdit les faux avis, y compris générés par IA.',
+            '**Localisation :** la voix de marque doit s\'adapter au contexte culturel, pas seulement être traduite. Formalité, franchise et humour sont perçus différemment. Rassemblez des exemples écrits dans chaque langue cible.',
           ],
         },
         faq: {
@@ -2254,6 +1897,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'L\'IA peut-elle vraiment répliquer ma voix?', a: 'Avec des piliers clairs, de forts exemples on-brand et règles de vocabulaire explicites, oui. La cohérence sur ton et formalité est maintenue. Révision humaine reste nécessaire pour la qualité finale.' },
             { q: 'Quels garde-fous préviennent la dérive?', a: 'Utilisez une liste de phrases interdites dans chaque prompt, exécutez des contrôles QA d\'IA, exigez révision humaine pour contenu critique, et rafraîchissez vos exemples trimestriellement.' },
             { q: 'Brand Voice IA fonctionne-t-il pour contenu multilingue?', a: 'Oui. Piliers et règles de style s\'appliquent au contenu localisé, mais exemples on-brand doivent venir de chaque langue cible — pas traduits de l\'anglais.' },
+            { q: 'Faut-il affiner un modèle pour qu\'il reconnaisse le ton de ma marque ?', a: 'En général pas au départ. Placez les règles et des exemples étiquetés dans le prompt ou un profil de voix, puis testez sur des brouillons déjà jugés par vos rédacteurs. Le fine-tuning ou un classifieur dédié ne se justifie que si ce test échoue régulièrement et que vous disposez de nombreux exemples vérifiés.' },
+            { q: 'Que doit contenir un brief de voix de marque en plus du ton ?', a: 'L\'audience, le positionnement (ce que vous proposez, pour qui et en quoi vous différez), les affirmations validées et les termes à éviter. Pour les outils d\'image, écrivez les règles visuelles sous forme de valeurs exactes : codes couleur, polices, usage du logo.' },
+            { q: 'Faut-il un outil payant ou un prompt de style suffit-il ?', a: 'Un bloc d\'instructions partagé dans un modèle généraliste suffit pour tester l\'idée et garde la même voix quand les rédacteurs changent, si tous utilisent le même bloc. Une plateforme payante ajoute profils enregistrés, accès en équipe et workflows. Comparez son prix à ce gain.' },
+            { q: 'Une voix IA peut-elle bien prononcer les noms de marque ?', a: 'C\'est une question de synthèse vocale, pas de rédaction. Vérifiez si l\'outil gère un dictionnaire de prononciation ou des balises phonétiques comme [SSML](https://www.w3.org/TR/speech-synthesis11/), ajoutez vos noms de marque et de produit, puis écoutez le résultat.' },
+            { q: 'Puis-je utiliser des e-mails clients ou des échanges de support comme exemples ?', a: 'Seulement avec une base légale. Retirez autant que possible les données personnelles. Le RGPD exige une base au titre de l\'article 6, et un contrat de sous-traitance (article 28) avec un prestataire qui traite ces données pour vous. Consultez votre juriste.' },
+            { q: 'L\'IA de voix de marque convient-elle à une petite équipe ?', a: 'Une petite équipe peut démarrer avec un bloc de voix d\'une page, quelques bons exemples et une relecture humaine. Vérifiez les conditions de traitement des données, le lieu d\'hébergement et le prix avant de déployer un outil payant.' },
           ],
         },
         relatedReading: {
@@ -2273,11 +1922,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'sources',
           title: 'Sources',
           items: [
-            '[Documentation officielle Jasper Brand Voice](https://www.jasper.ai)',
-            '[Profils Brand Voice de Copy.ai](https://www.copy.ai)',
-            '[Configuration Brand Voice HubSpot](https://www.hubspot.com)',
-            '[Exigences de transparence AI Act (2025–2026)](https://digital-strategy.ec.europa.eu)',
-            '[Recommandations CNIL sur l\'IA pour données sensibles](https://www.cnil.fr)',
+            '[Jasper Brand Voice](https://www.jasper.ai/features/brand-voice) — présentation des profils de voix',
+            '[HubSpot Knowledge Base](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai) — configuration, offres et langues prises en charge',
+            '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice) — page de la fonction voix de marque',
+            '[Semji AI+ Brand Voice](https://semji.com/features/brand-voice/) — page de la fonction voix de marque',
+            '[Nielsen Norman Group: tone of voice](https://www.nngroup.com/articles/tone-of-voice-dimensions/) — dimensions pour décrire un ton',
+            '[Regulation (EU) 2024/1689 (AI Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — règles de transparence de l\'article 50',
           ],
         },
       },
@@ -2297,13 +1947,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
       twitterTitle: 'ブランドボイスAI：2026年版5ステップガイド',
       twitterDescription: 'ブランドボイスAI → 自社トーンで毎回下書き。声の柱、ガードレール、ツール比較。実践ガイド付き。',
       publishDate: '2026-03-24',
-      dateModified: '2026-08-30',
-      lastFactChecked: '2026-06-14',
+      dateModified: '2026-12-13',
+      lastFactChecked: '2026-12-13',
       readTime: '8分で読める',
       educationalLevel: 'Beginner',
       audience: 'コンテンツマーケター、ブランドマネージャー、スケーラブルなコンテンツワークフロー構築チーム',
       primaryTerm: 'ブランドボイスAI',
-      next_refresh_due: '2026-12-03',
+      next_refresh_due: '2027-04-01',
       toc: [
         { label: '重要ポイント', anchor: 'key-takeaways' },
         { label: '要点', anchor: 'quick-facts' },
@@ -2314,6 +1964,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { label: 'AIをトレーニングする方法', anchor: 'prompt-structure' },
         { label: 'ガイドラインテンプレート', anchor: 'brand-voice-example' },
         { label: 'ドリフト防止', anchor: 'guardrails' },
+        { label: 'AIの文章がブランドに合うかを確認する方法', anchor: 'voice-check' },
         { label: 'スタート方法', anchor: 'how-to-start' },
         { label: '一般的なエラー', anchor: 'common-mistakes' },
         { label: '地域別考慮事項', anchor: 'regional-considerations' },
@@ -2328,7 +1979,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'ブランドボイスAI：AIをあなたのトーンに合わせてトレーニング',
         description: 'AIモデルを使ってブランドボイスを理解・適用する方法を学ぶ。音声柱、スタイルガイドライン、語彙規則、ガードレール。',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         inLanguage: 'ja',
         author: { '@type': 'Organization', name: 'PromptQuorum' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
@@ -2349,123 +2000,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: 'ブランドボイスでAIをトレーニング方法',
-        inLanguage: 'ja',
-        description: '5ステップガイド。ブランドトーン・スタイル・語彙に合致するコンテンツを生成するAIモデルをトレーニングします。',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: 'ボイス柱を定義', text: 'ブランドトーンを表す3～5個の形容詞を選択（例：「明確・有用・自信・親しみやすい」）。記録しておく — これがAIブリーフの基準になります。' },
-          { '@type': 'HowToStep', position: 2, name: 'ブランド内・外の例を集める', text: '5～10の実際なブランド内コピー（ブログ導入、メール、広告）と3～5の反例を集める。具体的な対比は、ルールだけより効果的にAIをトレーニングします。' },
-          { '@type': 'HowToStep', position: 3, name: '再利用可能な指示ブロック作成', text: 'テンプレート作成：ボイス柱、スタイル（形式度・文長・ユーモア）、使用（推奨表現）、回避（禁止表現）、例。共有ドキュメントまたはプロンプトライブラリに保存。' },
-          { '@type': 'HowToStep', position: 4, name: '一貫して適用', text: 'コンテンツ新規作成・編集・QAを問わず、同じボイスブロック使用。プロンプト間の一貫性がトーン一致をチャネル間で保ちます。' },
-          { '@type': 'HowToStep', position: 5, name: '公開前のボイスQAチェック', text: 'AI自体を使う：「これはガイドラインに沿ったもの?そうでなければ、どの文が外れている?」これが自動的にドリフトを検出します。' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'ja',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            'name': 'ブランドボイスAIとは?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'ブランドボイスAIは、汎用AIモデル上の設定層。例から特定トーン・スタイル・語彙学習、その後、生成・審査コンテンツにパターン適用。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'AIをブランドボイスに合わせてトレーニングするには?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '3～5柱定義、5～10ブランド内・3～5ブランド外例集め、再利用可能指示ブロック作成、毎生成・QAプロンプトに貼付。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'ブランドボイスAIをサポートするツール?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Jasper Brand Voice、HubSpot、Copy.ai Brand Voice、Semji、Blaze.ai がすべて再利用可能ボイスプロファイル定義・適用をサポート。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'ボイス柱とは?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'ボイス柱は3～5形容詞がブランド個性キャプチャ（例：「明確・有用・自信・親しみやすい」）。ライター・AIの両方に速記参照。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'ブランドボイスAIとスタイルガイド違い?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'スタイルガイドは人間向けドキュメント。ブランドボイスAIはAI実行可能な指示セット — ガイドをプロンプト・例・ルールに変換。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'AIは本当にボイス複製できる?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '明確な柱・強いブランド内例・明示的語彙ルールで、トーン・形式度・推奨表現の一貫性保つ。ほぼ全チームはAI初稿+人間確認の組み合わせ。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'ボイスドリフト防止ガードレール?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'すべてプロンプトに禁止表現リスト使用、AI QAチェック実行、高リスクは人間確認、訓練例を定期更新。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'マルチリンガルコンテンツで機能?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'はい。柱・スタイルはローカライズに適用。ただし、ブランド内例は各言語から出所 — 英語翻訳でない。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'METI AI Governance？',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '日本政府の枠組み（2024年）。企業AIは透明性・説明可能性・リスク管理に従う。ブランドボイスAI使用時、マーケティング主張は検証可能、訓練データはセキュア・プライベート。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'エンタープライズ展開ガイドライン?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'エンタープライズAI展開は政府ガイドライン・業界標準（FISC等）に従う。訓練データが顧客情報含む場合、セキュリティ・プライバシー確認必須。JOGA（Japanese Online Gaming Association）とFISC（金融）基準が中核。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'ブランドボイスAIは多言語コンテンツで機能?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'はい。ボイス柱とスタイルルールはローカライズコンテンツに適用。ただし、ブランド内例は各ターゲット言語から取得 — 英語からの翻訳ではない。',
-            },
-          },
-          {
-            '@type': 'Question',
-            'name': 'METI AI ガバナンスとは?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '日本政府は2024年METI AI Governance枠組みを発表。企業展開されるAIは透明性・説明可能性・リスク管理に準拠。ブランドボイスAI使用時、マーケティング主張は検証可能である必要あります。',
-            },
-          },
-        ],
-      },
       sections: {
         keyTakeaways: {
           id: 'key-takeaways',
@@ -2475,7 +2009,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**ブランドボイスAI = 設定**。ソフトウェアではない。Jasper・HubSpot・Copy.ai等で例とルールを通じ機能します。',
             '**3～5柱 + 5～10例 + 回避リスト = 最小要件**。具体的な対比がルール単独より効果的。',
             '**毎プロンプトで同じボイスブロック使用** — 生成・編集・QA。一貫性がチャネル間トーン保持。',
-            '**公開前にQAチェック**：「これはブランド内?外の場合、どの文が?」自動ドリフト検出。',
+            '**公開前にQAチェック**：「これはブランド内?外の場合、どの文が?」ドリフトの早期発見に役立ちます。',
             '**3か月ごと更新** — プロファイルがブランド進化に合わせて。6か月ごとに新規例で更新。'
           ],
         },
@@ -2484,7 +2018,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '要点',
           items: [
              'ボイス柱：3～5個推奨',
-            'ブランド内例：5～10個最小',
+            '出発点の目安：ブランド内の例を5～10個',
             '反例：3～5個必須。学習効果向上。',
             'QA更新サイクル：3か月推奨',
             '2026年版：Jasper・Copy.ai・HubSpot・Semji・Blaze.ai がネイティブサポート',
@@ -2508,19 +2042,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'ツールがトーンを学ぶ方法',
           content: [
             '**3段階：例 → 比較 → 適用**。ボイス柱・ブランド内例・ブランド外例・禁止語をモデルに与える。比較して、文長・語選択・トーンのパターン見つけ。',
-            '**「ボイスベクトル」 — 内部パターンセット — が毎新プロンプトに注入される。** 「ブランド内でブログ導入生成」と指示したら、システムはこのパターンをフィルタとして使用。「複雑文は避ける」「能動態使う」「\'革新的\'禁止」と生成。',
+            '**次に、ツールはこの声の説明を新しい依頼のたびに添えます。** 「自社の声でブログの導入を書いて」と頼むと、保存したルール（短い文、能動態、禁止語を避けるなど）が出力を導きます。',
           ],
           items: [
             '**対比が鍵** — 「良い・悪い」。AIはルール単独より対比から限界学習。',
             '**柱は特性圧縮** — 3000語を読む代わり、「明確・有用・自信」で実行。',
-            '**反復プロセス** — 初期は60～70%一致。3～5ラウンド後、85～95%。',
-            '**季節更新が重要** — ブランド進化時、例更新。6か月前の例は緩す。'
+            '**反復プロセス** — 初期の下書きは手直しが多くなりがちです。修正版を新しい例として加え、再テストします。',
+            '**例の更新が重要** — ブランドが変われば例も更新します。古い例は合わなくなります。'
           ],
         },
         toolProcessAdvanced: {
           id: 'tool-process-advanced',
           content: [
-            'Jasper・HubSpot・Copy.ai はサーバーサイドで訓練モデル保存。あなたの例・ボイスブロックはあなたのワークスペースのみ見える。更新するには、モデル再訓練不要。新例を導入したら、すぐに新生成に適用。'
+            'JasperやHubSpotは、ボイスプロファイルをアカウントに保存します。声を更新するときはモデルを再訓練せず、プロファイルの例やルールを変更します。',
           ],
         },
         toolComparison: {
@@ -2528,14 +2062,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'ツール比較',
           content: [
             '**2026年、5大プラットフォームがブランドボイスAI対応。各異なるアプローチ。** 以下は選定キー。',
+            '価格は2026年12月13日時点で各社の料金ページに掲載されていた米ドル表示（税別）です。[Jasper](https://www.jasper.ai/pricing)：Proは1ユーザー分と2つのBrand Voiceを含みます。[Copy.ai](https://www.copy.ai/prices)：Chatプランは5ユーザーまで。[Copy.ai](https://www.copy.ai/prices)と[Blaze.ai](https://www.blaze.ai/pricing)はプランの機能欄にブランドボイスを明記していないため（BlazeはBrand Kitを記載）、購入前に確認してください。[HubSpot](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai)：ブランドボイスはProfessionalまたはEnterpriseが必要で、英語、スペイン語、ポルトガル語、フランス語、ドイツ語、日本語に対応します。[Semji](https://semji.com/pricing/)：見積もりのみ。',
           ],
           columns: ['ツール', 'トレーニング方法', 'マルチ言語', 'SEO統合', '価格モデル'],
           rows: [
-            { 'ツール': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', 'トレーニング方法': '例導入', 'マルチ言語': 'はい', 'SEO統合': 'いいえ', '価格モデル': '$39/ユーザー/月〜' },
-            { 'ツール': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', 'トレーニング方法': 'プロファイル', 'マルチ言語': 'はい', 'SEO統合': 'いいえ', '価格モデル': '$24/月〜の有料プラン' },
-            { 'ツール': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', 'トレーニング方法': 'セットアップ', 'マルチ言語': '限定', 'SEO統合': 'はい（HubSpot SEO）', '価格モデル': 'CRM含' },
-            { 'ツール': '[Semji AI+](https://semji.com/features/brand-voice/)', 'トレーニング方法': '例+SEOルール', 'マルチ言語': 'はい', 'SEO統合': 'はい（内蔵）', '価格モデル': 'エンタープライズ' },
-            { 'ツール': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', 'トレーニング方法': 'プロファイル生成', 'マルチ言語': 'はい', 'SEO統合': 'いいえ', '価格モデル': '$79/月〜' },
+            { 'ツール': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', 'トレーニング方法': '例導入', 'マルチ言語': 'はい', 'SEO統合': 'いいえ', '価格モデル': 'Pro $69/人/月、年払い$59' },
+            { 'ツール': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', 'トレーニング方法': 'プロファイル', 'マルチ言語': 'はい', 'SEO統合': 'いいえ', '価格モデル': 'Chat $29/月、年払い$24' },
+            { 'ツール': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', 'トレーニング方法': 'セットアップ', 'マルチ言語': '6言語', 'SEO統合': 'はい（HubSpot SEO）', '価格モデル': 'ProfessionalかEnterprise' },
+            { 'ツール': '[Semji AI+](https://semji.com/features/brand-voice/)', 'トレーニング方法': '例+SEOルール', 'マルチ言語': 'はい', 'SEO統合': 'はい（内蔵）', '価格モデル': '見積もりのみ' },
+            { 'ツール': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', 'トレーニング方法': 'プロファイル生成', 'マルチ言語': 'はい', 'SEO統合': 'いいえ', '価格モデル': '$79/月〜、年払い$52' },
           ],
         },
         applications: {
@@ -2543,7 +2078,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'ワークフローの位置付け',
           content: [
             '**ブランドボイスAIは2シーン最適：初稿・QA。** 最終コンテンツ公開用でなく、時間短縮後、人間確認。',
-            '**初稿シーン：** ライターが「ブランド内でブログ導入5案生成」。モデルが5オプション提供。ライターが最良選択・軽く編集・完了 — 45分が10分。',
+            '**初稿シーン：** ライターが「ブランドの声でブログ導入を5案」と依頼し、最良の案を選んで直します。白紙から書くより手間を減らせます。',
             '**QA シーン：** チームが50のAI生成コンテンツ。QAプロンプト：「各が柱に一致?否の場合、どこが外れている?」AIが一致外をマーク — チームが修正または却下。',
           ],
           items: [
@@ -2557,7 +2092,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         applicationsConclusion: {
           id: 'applications-conclusion',
           content: [
-            'カギは、ブランドボイスAIを**アシスタント編集者**と見なす — 著者でなく。ルールに基づき生成し、人間が確認してから公開。これが スケール + 品質 の唯一の方法。'
+            'ブランドボイスAIは著者ではなく**編集アシスタント**として扱います。ルールに基づいて下書きを作り、人が確認してから公開します。',
           ],
         },
         promptStructure: {
@@ -2582,22 +2117,22 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'brand-voice-example',
           title: 'ガイドラインテンプレート',
           content: [
-            '**B2B SaaS企業の実例（最小主義）：**'
+            '**B2B SaaS企業を想定した例（実在企業のものではありません）：**',
           ],
-          blockquote: 'ボイス柱：明確・有用・自信・親しみやすい — 高級でなく、マーケティング強くなく、技術過度でない。スタイル：短文（平均12～15語）。能動態。業界用語避ける（ただし正確なら技術用語OK）。30%が類似・例、70%が直述。使用：「あなた」でなく「ユーザー」。「代わりに」でなく「対照」。回避：「パワフル」「インターフェース」「革新」「seamless」。感嘆符は段落1個まで。良い例：「ブランドボイスAIは実際コピーから学ぶ」。悪い例：「革新的AI音声技術で今すぐ最大化しましょう！」',
-          blockquoteSource: '— 実際のB2B SaaS企業、2026年',
+          blockquote: 'ボイス柱：明確・有用・自信・親しみやすい — 高級でなく、マーケティング強くなく、技術過度でない。スタイル：短文（平均12～15語）。能動態。業界用語避ける（ただし正確なら技術用語OK）。30%が類似・例、70%が直述。使用：「ユーザー」ではなく「あなた」。「代わりに」でなく「対照」。回避：「パワフル」「インターフェース」「革新」「seamless」。感嘆符は段落1個まで。良い例：「ブランドボイスAIは実際コピーから学ぶ」。悪い例：「革新的AI音声技術で今すぐ最大化しましょう！」',
+          blockquoteSource: '説明用のテンプレート例',
         },
         brandVoiceImplementation: {
           id: 'brand-voice-implementation',
           content: [
-            'このテンプレート正確に [プロンプトライブラリ](/ja/prompt-engineering/build-a-prompt-library)か共有Googleドキュメントに保存。すべてのボイスAIプロンプト — 生成・編集・QA・翻訳 — で使用。ポイントは繰り返し。毎使用で出力が更に精密に。'
+            'このテンプレートを[プロンプトライブラリ](/ja/prompt-engineering/build-a-prompt-library)や共有ドキュメントに保存し、生成・編集・QA・翻訳のすべてで使います。',
           ],
         },
         guardrails: {
           id: 'guardrails',
           title: 'ドリフト防止',
           content: [
-            '**ボイスドリフトは現実。** モデルが時間で徐々にずれ。一編集者が例をやや緩く追加。次が使う。4週間後、コピーが10%不一貫。飽和。',
+            '**ボイスドリフトは少しずつ起こります。** やや緩い例が追加され、ほかの人も使い回すと、文章の一貫性が徐々に下がります。',
             '**ベストプラクティス：3層戦略 — 予防・検出・修正**',
           ],
           items: [
@@ -2606,7 +2141,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**層3：修正** — ドリフト検出後、手動確認して訓練例更新。弱い例削除。2～3の新反例追加。',
           ],
           callouts: [
-            { type: 'warning', label: '人間レビュー必須', text: '人間なしで完全自動化したら、3～4週間でドリフト見える。編集者は最低10%確認して一貫性保つ。' },
+            { type: 'warning', label: '人間レビュー必須', text: '人の確認がないと、ドリフトに気づけないことがあります。編集者が定期的に出力の一部を確認してください。' },
           ],
         },
         guardrailsConclusion: {
@@ -2615,6 +2150,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'ガードレール等により、ブランドボイスAIは強化。単なる"汎用化回避"でなく、最良創意スタイルが数百コンテンツにスケール。ただし、手動確認・更新が必須。"一度設定・忘却"でない。'
           ],
         },
+        voiceCheck: { id: 'voice-check', title: 'AIの文章がブランドに合うかを確認する方法', content: [
+          '**ボイスプロファイルを信頼する前に、簡単な採点基準で下書きの見本を評価します。** 編集者がブランドに合う・合わないと判定済みの文章を、ラベルを伏せてモデルに判定させ、結果を比べます。食い違う箇所は、ルールを具体化するか例を追加します。',
+        ], items: [
+          '**トーン：** ボイス柱が守られ、場面に合っているか。不具合への問い合わせ回答と製品発表では、ふさわしい語調が異なります。',
+          '**語彙：** 推奨語が使われ、禁止語がないか。',
+          '**機能：** スタイル規則が文字数制限、リンク、本来の目的を損なっていないか。',
+          '**事実：** すべての主張を承認済みの情報源で確認します。トーンの評価が高くても、正確さは保証されません。',
+          '**変更時：** ボイスブロック、モデル、訴求内容を変えたら、同じ例で再テストします。',
+        ] },
+
         howToStart: {
           id: 'how-to-start',
           title: 'スタート方法',
@@ -2623,7 +2168,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**3～5ボイス柱定義。** 座って書く：ブランド*は*何か。「明確・有用・自信・親しみやすい・アクセス可能」。保存。',
             '**5～10実例ブランド内** と **3～5反例を集める。** 実マーケティング資料 — ブログ導入・メール・SNS投稿 — 自社または競合アーカイブから。',
             '**ボイス指示ブロック作成。** 柱+スタイル+使用+回避+例。300～500語で充分。共有ライブラリまたは Google Doc に。',
-            '**週3生成スタート。** 生成・手動編集・良い結果を新訓練例として保存。3～4週後、生成が格段に改善。これが訓練サイクル。'
+            '**週に数本の生成から始めます。** 手直しした良い結果を新しい例として保存し、以後の下書きの修正が減るかを確認します。'
           ],
         },
         commonMistakes: {
@@ -2647,7 +2192,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               mistake: '**例を更新しない**',
-              problem: '6週後、古い例が新キャンペーンに不適。ドリフト。',
+              problem: '新しいキャンペーン後は、以前の例が合わず、出力がずれることがあります。',
               fix: '3か月ごと：弱い例2～3削除。新例2～3追加。'
             }
           ],
@@ -2656,12 +2201,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'regional-considerations',
           title: '地域別考慮事項',
           content: [
-            '**日本と東アジアは、ブランドボイスAI展開の規制と文化背景で独自要件があります。** 3分野が重要。'
+            '**ブランドボイスAIの導入は、規制と文化の両面を考える必要があります。** 重要な点は3つです。',
           ],
           items: [
-            '**日本 — METI AI Governance・透明性：** 2024年、日本政府は METI AI Governance枠組みを発表。企業展開AI は透明性・説明可能性・リスク管理に従う。ブランドボイスAI使用時、マーケティング主張は検証可能。訓練データが顧客情報含む場合、FISC基準等のセキュリティ・プライバシー確認必須。',
-            '**東アジア — データ局所化と MLAI フレームワーク：** シンガポール・台湾・韓国は、データ残存地・MLAI（Multi-ASEAN Local AI）準拠要件あり。訓練データがローカルに保持されるプラットフォーム（Jasper Enterprise・HubSpot）が有利。',
-            '**多言語・文化的ボイス：** ブランドボイスは言語で適応必須。日本語のボイス柱を英語コピーに適用すると別出力になる（形式度・直接性・ユーモアが文化ごとに異なる）。日本語ボイスなら日本語例が必須 — 英語からの翻訳でない。'
+            '**日本：個人情報保護法とAIガイドライン：** 顧客情報を含む学習例には個人情報保護法が適用されます。経済産業省と総務省の「AI事業者ガイドライン」（2024年公表）も、透明性やリスク管理の参考になります。',
+            '**海外向け配信：** EUでは個人データにGDPRが適用され、[AI法第50条](https://artificialintelligenceact.eu/article/50/)が2026年8月2日から、ディープフェイクと公共の関心事を伝えるAI生成テキストに開示を求めています（人の確認と編集責任がある文章は例外）。米国では[2024年に公表されたFTC規則](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials)がAI生成を含む偽レビューを禁じています。',
+            '**言語と文化：** ブランドボイスは翻訳ではなく文化に合わせた調整が必要です。日本語のボイスには、日本語で書かれた例を使ってください。',
           ],
         },
         faq: {
@@ -2676,10 +2221,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'AIは本当にボイス複製できる?', a: '明確な柱・強いブランド内例・明示的語彙ルールで、トーン・形式度・推奨表現の一貫性保つ。ほぼ全チームはAI初稿+人間確認の組み合わせ。' },
             { q: 'ボイスドリフト防止ガードレール?', a: 'すべてプロンプトに禁止表現リスト使用、AI QAチェック実行、高リスクは人間確認、訓練例を定期更新。' },
             { q: 'マルチリンガルコンテンツで機能?', a: 'はい。柱・スタイルはローカライズに適用。ただし、ブランド内例は各言語から出所 — 英語翻訳でない。' },
-            { q: 'METI AI Governance？', a: '日本政府の枠組み（2024年）。企業AIは透明性・説明可能性・リスク管理に従う。ブランドボイスAI使用時、マーケティング主張は検証可能、訓練データはセキュア・プライベート。' },
-            { q: 'エンタープライズ展開ガイドライン?', a: 'エンタープライズAI展開は政府ガイドライン・業界標準（FISC等）に従う。訓練データが顧客情報含む場合、セキュリティ・プライバシー確認必須。JOGA（Japanese Online Gaming Association）とFISC（金融）基準が中核。' },
-            { q: 'ブランドボイスAIは多言語コンテンツで機能?', a: 'はい。ボイス柱とスタイルルールはローカライズコンテンツに適用。ただし、ブランド内例は各ターゲット言語から取得 — 英語からの翻訳ではない。' },
-            { q: 'METI AI ガバナンスとは?', a: '日本政府は2024年METI AI Governance枠組みを発表。企業展開されるAIは透明性・説明可能性・リスク管理に準拠。ブランドボイスAI使用時、マーケティング主張は検証可能である必要あります。' },
+            { q: 'ブランドのトーンを認識させるにはモデルのファインチューニングが必要ですか？', a: '多くの場合、最初は不要です。ルールとラベル付きの例をプロンプトやボイスプロファイルに入れ、編集者が判定済みの下書きで試してください。このテストが繰り返し失敗し、確認済みの例が多数ある場合に、ファインチューニングや専用の分類器を検討します。' },
+            { q: 'ボイス指示書にはトーン以外に何を入れるべきですか？', a: '対象読者、ポジショニング（何を、誰に、どう違うか）、承認済みの主張、避ける用語です。画像ツールには、カラーコード、フォント、ロゴの使い方を具体的な値で書きます。' },
+            { q: '有料のブランドボイスツールは必要ですか、それとも指示文で十分ですか？', a: '汎用AIで共有の指示ブロックを使えば、試すには十分です。全員が同じブロックを使えば、担当者が交代しても声を保てます。有料サービスはプロファイル保存、チーム利用、ワークフローが加わるため、その利点と料金を比べてください。' },
+            { q: 'AI音声はブランド名を正しく発音できますか？', a: 'これは文章作成ではなく音声合成の問題です。利用する音声ツールが発音辞書や[SSML](https://www.w3.org/TR/speech-synthesis11/)などの音素指定に対応するか確認し、ブランド名と製品名を登録して、実際に聞いて確かめます。' },
+            { q: '顧客のメールやサポート履歴を学習例に使えますか？', a: '適切な法的根拠がある場合に限ります。できるだけ個人情報を削除してください。日本では個人情報保護法に従い、利用目的の確認や委託先の管理が必要です。法務担当者に相談してください。' },
+            { q: '小規模なチームでもブランドボイスAIは使えますか？', a: '1ページのボイスブロック、少数の良い例、人による確認から始められます。有料ツールを導入する前に、データの取り扱い条件、保管場所、料金を確認してください。' },
           ],
         },
         relatedReading: {
@@ -2699,11 +2246,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'sources',
           title: 'ソース',
           items: [
-            '[Jasper Brand Voice — 公式ドキュメント](https://www.jasper.ai)',
-            '[Copy.ai ボイスプロファイル](https://www.copy.ai)',
-            '[HubSpot ブランドボイスセットアップ](https://www.hubspot.com)',
-            '[METI AI Governance 2024](https://www.meti.go.jp)',
-            '[FISC 情報セキュリティガイドライン](https://www.fisc.go.jp)',
+            '[Jasper Brand Voice](https://www.jasper.ai/features/brand-voice) — ボイスプロファイル機能の概要',
+            '[HubSpot Knowledge Base](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai) — 設定手順、対象プラン、対応言語',
+            '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice) — ブランドボイス機能のページ',
+            '[Semji AI+ Brand Voice](https://semji.com/features/brand-voice/) — ブランドボイス機能のページ',
+            '[Nielsen Norman Group: tone of voice](https://www.nngroup.com/articles/tone-of-voice-dimensions/) — トーンを表す評価軸',
+            '[Regulation (EU) 2024/1689 (AI Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — 第50条の透明性ルール',
           ],
         },
       },
@@ -2723,13 +2271,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
       twitterTitle: '品牌声音AI：2026年5步设置指南',
       twitterDescription: '品牌声音AI → 每份草稿都是你的语调。声音支柱、护栏和工具对比。实践配置指南。',
       publishDate: '2026-03-24',
-      dateModified: '2026-08-28',
-      lastFactChecked: '2026-06-14',
+      dateModified: '2026-12-13',
+      lastFactChecked: '2026-12-13',
       readTime: '阅读约8分钟',
       educationalLevel: 'Beginner',
       audience: '内容营销人员、品牌经理和构建可扩展AI内容工作流的营销团队',
       primaryTerm: '品牌声音AI',
-      next_refresh_due: '2026-12-03',
+      next_refresh_due: '2027-04-01',
       toc: [
         { label: '核心要点', anchor: 'key-takeaways' },
         { label: '快速事实', anchor: 'quick-facts' },
@@ -2740,6 +2288,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { label: '如何训练AI用你的品牌声音说话?', anchor: 'prompt-structure' },
         { label: '品牌声音指南模板是什么样的?', anchor: 'brand-voice-example' },
         { label: '如何防止AI稀释你的品牌声音?', anchor: 'guardrails' },
+        { label: '如何检查 AI 输出是否符合品牌？', anchor: 'voice-check' },
         { label: '如何开始使用品牌声音AI?', anchor: 'how-to-start' },
         { label: '训练品牌声音AI的常见错误', anchor: 'common-mistakes' },
         { label: '区域考虑因素', anchor: 'regional-considerations' },
@@ -2754,7 +2303,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: '品牌声音AI：训练AI匹配你的语调',
         description: '学习如何训练AI模型理解和应用你的品牌声音。包括语音支柱、风格指南、词汇规则和防护栏以大规模保持品牌一致性。',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-28',
+        dateModified: '2026-12-13',
         inLanguage: 'zh',
         author: { '@type': 'Organization', name: 'PromptQuorum' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
@@ -2775,37 +2324,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: '如何用你的品牌声音训练AI',
-        inLanguage: 'zh',
-        description: '5步指南。训练任何AI模型生成与你的品牌语调、风格和词汇匹配的内容。',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: '定义你的语音支柱', text: '选择3～5个描述你的品牌语调的形容词（例如"清晰、有用、自信、亲切"）。写下来——当你向AI简述时，这些会成为你的参考。' },
-          { '@type': 'HowToStep', position: 2, name: '收集品牌内和品牌外的示例', text: '收集5～10个真实的品牌内摘录（博客介绍、电子邮件、广告）和3～5个品牌外的反面例子。具体的对比比仅有规则更有效地训练AI。' },
-          { '@type': 'HowToStep', position: 3, name: '创建可重用的品牌声音指令块', text: '编写一个说明模板：语音支柱、风格（正式性、句长、幽默）、使用（首选短语）、避免（禁止短语）、示例。保存到共享文档或提示库。' },
-          { '@type': 'HowToStep', position: 4, name: '在生成、改写和质量保证中一致地应用它', text: '无论是起草新文案还是审计现有内容，都使用相同的语音块。提示间的一致性在渠道和团队中保持语调对齐。' },
-          { '@type': 'HowToStep', position: 5, name: '在发布前进行语音质量保证检查', text: '使用AI本身："这是品牌内容吗?如果不是，哪些句子偏离了，为什么?"这会在内容到达客户之前自动捕获漂移。' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'zh',
-        mainEntity: [
-          { '@type': 'Question', name: '什么是品牌声音AI?', acceptedAnswer: { '@type': 'Answer', text: '品牌声音AI是通用AI模型上的配置层，从示例文案中学习你的特定语调、风格和词汇，然后将这些模式应用于它生成或审查的每个内容。' } },
-          { '@type': 'Question', name: '如何训练AI匹配我的品牌声音?', acceptedAnswer: { '@type': 'Answer', text: '定义3～5个语音支柱，收集5～10个品牌内和3～5个品牌外的示例，编写可重用的语音指令块，并将其粘贴到每个生成或质量保证提示中。' } },
-          { '@type': 'Question', name: '哪些工具支持品牌声音AI?', acceptedAnswer: { '@type': 'Answer', text: 'Jasper\'s Brand Voice、HubSpot的品牌声音设置、Copy.ai Brand Voice、Semji AI+ Brand Voice和Blaze.ai都支持定义和应用可重用的语音配置文件。' } },
-          { '@type': 'Question', name: '什么是语音支柱?', acceptedAnswer: { '@type': 'Answer', text: '语音支柱是3～5个形容词，捕捉你的品牌个性——例如"清晰、有用、自信、亲切"。它们为作家和AI都充当速记参考。' } },
-          { '@type': 'Question', name: '品牌声音AI与风格指南有何不同?', acceptedAnswer: { '@type': 'Answer', text: '风格指南是人类阅读的文档。品牌声音AI是AI模型可以作用的指令集——它将风格指南转换为提示、示例和实时调节模型输出的规则。' } },
-          { '@type': 'Question', name: 'AI真的能准确复制我的品牌声音吗?', acceptedAnswer: { '@type': 'Answer', text: '有清晰的语音支柱、强有力的品牌内示例和明确的禁用/使用词汇规则，AI可以保持语调、正式性和首选措辞的一致性。大多数团队将AI用于初稿和质量保证，然后在发布前应用人工判断。' } },
-          { '@type': 'Question', name: '什么防护栏防止品牌声音漂移?', acceptedAnswer: { '@type': 'Answer', text: '在每个提示中使用简短的禁止短语列表，通过语音质量保证检查运行AI生成的批次，对高风险内容要求人工审查，并在品牌演变时定期刷新训练示例。' } },
-          { '@type': 'Question', name: '品牌声音AI是否适用于多语言内容?', acceptedAnswer: { '@type': 'Answer', text: '是的。语音支柱和风格规则适用于本地化内容，但品牌内示例必须来自每个目标语言——而不是从英文翻译。' } },
-          { '@type': 'Question', name: '中国数据安全法对品牌声音AI意味着什么?', acceptedAnswer: { '@type': 'Answer', text: '2021年《数据安全法》要求所有个人数据（客户邮件、支持记录）必须在中国境内存储和处理。训练数据包含用户信息时，使用本地托管服务商（阿里云、腾讯云）。确保与合规团队确认服务商认证。' } },
-          { '@type': 'Question', name: '企业部署合规性要求是什么?', acceptedAnswer: { '@type': 'Answer', text: '企业级AI部署（金融、医疗、法律）必须遵守政府指导和行业标准。许可证数据存留、加密、审计日志都是必需的。品牌声音AI用于客户通信时，所有生成内容必须完全可追踪和可审计。' } },
-        ],
-      },
       sections: {
         keyTakeaways: {
           id: 'key-takeaways',
@@ -2815,7 +2333,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**品牌声音AI不是软件——它是配置。** 在Jasper、HubSpot、Copy.ai中通过你定义的示例和规则运作。',
             '**3～5支柱 + 5～10示例 + 避免清单 = 最小可靠配置。** 具体对比比仅规则更有效地训练AI。',
             '**在每个提示中使用相同的语音块** ——生成、改写、质量保证。跨提示的一致性保持语调对齐。',
-            '**在发布前进行质量保证检查**。"这符合品牌吗?如果不是，哪些句子偏离?"自动捕获漂移。',
+            '**在发布前进行质量保证检查**。"这符合品牌吗?如果不是，哪些句子偏离?"有助于及早发现漂移。',
             '**每季度更新** ——语音配置应随品牌演变。每6个月检查饱和度和一致性。'
           ],
         },
@@ -2824,7 +2342,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '快速事实',
           items: [
             '3～5个语音支柱建议用于每个品牌配置文件',
-            '最少5～10个品牌内示例是可靠AI训练所必需的',
+            '实用的起点：准备 5～10 个符合品牌的示例',
             '包括3～5个品牌外反例以支持对比学习——AI从反面学习边界',
             '建议每季度更新语音配置周期以跟上品牌演变',
             '截至2026年，Jasper、Copy.ai、HubSpot、Semji和Blaze.ai都提供原生品牌声音配置',
@@ -2848,19 +2366,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '工具如何学习你的语调?',
           content: [
             '**大多数平台使用简单的三步过程：示例→比较→应用。** 你给模型一个语音支柱列表（你的个性）、品牌内示例（什么是正确的）、品牌外示例（什么要避免）和禁止词汇集。模型比较这些并找到模式：句子长度、词汇选择、语调。',
-            '**然后这个"语音向量"——模型的内部模式集——被注入到每个新提示。** 当你说"在我们的品牌声音中生成博客介绍"时，系统使用这些模式作为过滤器。它可能会说"避免复杂句子（不符合我们的支柱）"、"使用主动动词"或"停止，如果你想说\'创新\'（禁止）"。',
+            '**之后，工具会在每次新请求中附带这份声音说明。** 当你要求“用我们的品牌声音写博客开头”时，已保存的规则会引导输出，例如短句、主动语态、避开禁用词。',
           ],
           items: [
             '**示例对比是关键** ——不仅仅是"这很好"，而是"这很好，那很糟"。AI从反面学习边界比从规则单独学习要快。',
             '**支柱充当特征压缩** ——而不是阅读3000字，AI阅读"清晰、有用、自信"并将其应用于每个生成。',
-            '**该过程是迭代的** ——早期生成匹配60～70%。经过3～5轮反馈（手动改写+添加示例），你达到85～95%一致性。',
-            '**季节性刷新很重要** ——当你的品牌发展时，更新你的示例。6个月前的训练套件会变得太松散，需要新示例。'
+            '**这是一个迭代过程**——早期草稿通常需要更多修改。把修改后的版本加入示例并重新测试。',
+            '**更新示例很重要**——品牌发展后要更新示例，否则它们会不再适用。'
           ],
         },
         toolProcessAdvanced: {
           id: 'tool-process-advanced',
           content: [
-            '请注意，Jasper、HubSpot和Copy.ai等平台在服务器端存储训练模型——你的示例和语音块仅对你的工作区可见。这也意味着要更新你的品牌声音，你不需要重新训练你的模型；你只需引入新示例或调整你的块，更改立即对所有新生成适用。'
+            'Jasper、HubSpot 等平台把语音配置保存在你的账户中。更新品牌声音无需重新训练模型，只需调整配置中的示例或规则。',
           ],
         },
         toolComparison: {
@@ -2868,14 +2386,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '工具对比',
           content: [
             '**2026年，五个主要平台支持品牌声音AI，每个都有不同的训练方法和集成模型。** 下表显示关键差异化，帮助你为堆栈选择合适的工具。',
+            '价格为 2026 年 12 月 13 日各厂商定价页面所列的美元价格，不含税。[Jasper](https://www.jasper.ai/pricing)：Pro 含 1 个席位和 2 个 Brand Voice。[Copy.ai](https://www.copy.ai/prices)：Chat 方案支持 5 个席位。[Copy.ai](https://www.copy.ai/prices) 和 [Blaze.ai](https://www.blaze.ai/pricing) 的方案功能清单未明确列出品牌声音（Blaze 列有 Brand Kit），购买前请确认。[HubSpot](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai)：品牌声音需要 Professional 或 Enterprise 订阅，支持英语、西班牙语、葡萄牙语、法语、德语和日语。[Semji](https://semji.com/pricing/)：仅提供报价。',
           ],
           columns: ['工具', '语音训练方法', '多语言', 'SEO集成', '定价模型'],
           rows: [
-            { '工具': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', '语音训练方法': '插入示例', '多语言': '是', 'SEO集成': '否', '定价模型': '起价$39/用户/月' },
-            { '工具': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', '语音训练方法': '语音配置文件', '多语言': '是', 'SEO集成': '否', '定价模型': '付费计划（起价$24/月）' },
-            { '工具': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', '语音训练方法': '品牌声音设置', '多语言': '受限', 'SEO集成': '是（HubSpot SEO）', '定价模型': 'CRM捆绑' },
-            { '工具': '[Semji AI+](https://semji.com/features/brand-voice/)', '语音训练方法': '示例+SEO规则', '多语言': '是', 'SEO集成': '是（内置）', '定价模型': '企业' },
-            { '工具': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', '语音训练方法': '配置文件生成器', '多语言': '是', 'SEO集成': '否', '定价模型': '起价$79/月' },
+            { '工具': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', '语音训练方法': '插入示例', '多语言': '是', 'SEO集成': '否', '定价模型': 'Pro $69/席/月；年付 $59' },
+            { '工具': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', '语音训练方法': '语音配置文件', '多语言': '是', 'SEO集成': '否', '定价模型': 'Chat $29/月；年付 $24' },
+            { '工具': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', '语音训练方法': '品牌声音设置', '多语言': '6 种语言', 'SEO集成': '是（HubSpot SEO）', '定价模型': 'Professional 或 Enterprise' },
+            { '工具': '[Semji AI+](https://semji.com/features/brand-voice/)', '语音训练方法': '示例+SEO规则', '多语言': '是', 'SEO集成': '是（内置）', '定价模型': '仅报价' },
+            { '工具': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', '语音训练方法': '配置文件生成器', '多语言': '是', 'SEO集成': '否', '定价模型': '$79/月起；年付 $52' },
           ],
         },
         applications: {
@@ -2883,7 +2402,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '品牌声音AI在工作流中的位置?',
           content: [
             '**品牌声音AI在两个场景中效果最佳：初稿和审查（质量保证）。** 你不会用它来发布最终文案；你用它来节省时间，然后由人工编辑审查。',
-            '**初稿场景：** 营销人员或作者用品牌声音提示开始："生成我们品牌声音中的5个博客介绍替代方案。"模型提供四或五个选项。作者选择最好的，为本地细节修改两行，完成——10分钟而不是45分钟。',
+            '**初稿场景：** 作者提出“用我们的品牌声音给出 5 个博客开头”，选出最好的一个再修改，省去从零起草。',
             '**质量保证场景：** 团队有50个来自各种来源的AI生成内容选项。他们通过品牌声音质量保证检查：\"对于下面的每个内容，句子都符合品牌吗?如果不是，请指出偏差。\"AI标记一切不符合指南的内容——编辑快速修复或拒绝。',
           ],
           items: [
@@ -2897,7 +2416,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         applicationsConclusion: {
           id: 'applications-conclusion',
           content: [
-            '关键是将品牌声音AI视为**编辑助手**，而不是作者。它根据你的规则生成材料，人类审查它，只有这样才能发布。这是同时实现可扩展性和质量的唯一方式。'
+            '把品牌声音 AI 当作**编辑助手**而不是作者：它按你的规则生成草稿，经人工审核后再发布。',
           ],
         },
         promptStructure: {
@@ -2922,22 +2441,22 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'brand-voice-example',
           title: '品牌声音指南模板是什么样的?',
           content: [
-            '**这是一个真实的最小品牌声音指南示例，来自B2B SaaS公司：**'
+            '**以下是面向 B2B SaaS 公司的示意模板（并非来自真实公司）：**',
           ],
           blockquote: '语音支柱：清晰、有用、自信、友好——不傲慢、不营销语言过度、不过于技术性。风格：我们喜欢短句（平均12～15字）。主动动词。避免行话，但在精确时使用技术术语。我们的写作中30%是类比和示例，70%是直述。使用："你"，不是"用户"。"相反"，不是"对照"。"如果"，不是"在...的情况下"。避免："强大"、"界面"、"革命性"、"无缝"、"任何人"、感叹号（每段最多1个）。示例——好："品牌声音AI从你的真实文案学习并将这些模式应用于每个生成。"不好："现在用我们革命性的AI声音技术最大化你的内容操作！"',
-          blockquoteSource: '——来自真实B2B SaaS公司的品牌声音指令块，2026',
+          blockquoteSource: '示意模板',
         },
         brandVoiceImplementation: {
           id: 'brand-voice-implementation',
           content: [
-            '将这个确切的模板保存在你的[提示库](/zh/prompt-engineering/build-a-prompt-library)或所有作者可以访问的共享Google文档中。对每个品牌声音AI提示使用——生成、改写、质量保证、翻译。重点是重复。每次使用，输出都会更紧密。'
+            '把该模板保存在[提示库](/zh/prompt-engineering/build-a-prompt-library)或共享文档中，在生成、改写、质量检查和翻译时统一使用。',
           ],
         },
         guardrails: {
           id: 'guardrails',
           title: '如何防止AI稀释你的品牌声音?',
           content: [
-            '**品牌声音漂移是真实的。** AI模型可以随着时间的推移逐渐偏离。一个作者添加一个稍微太松散的新示例。下一个用户使用该示例。四周后，你的文案听起来少了10%的一致性。这就是饱和。',
+            '**品牌声音漂移可能悄然发生。** 有人加入一个偏随意的示例，其他人继续沿用，内容就会逐渐不一致。',
             '**最佳实践是三层战略：预防、检测和纠正。**',
           ],
           items: [
@@ -2946,15 +2465,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**第3层：纠正和刷新** ——一旦检测到漂移，手动审查并更新你的训练示例。删除最弱的2～3个示例。添加2～3个新的反例，准确显示不做什么。',
           ],
           callouts: [
-            { type: 'warning', label: '人工审查非可选', text: '如果你完全自动化运行品牌声音AI（AI生成和发布无人工接触），漂移在3～4周内会变得可见。编辑应审查至少10%的输出以保持一致性。' },
+            { type: 'warning', label: '人工审查非可选', text: '缺少人工审核时，漂移可能无人察觉。编辑应定期抽查输出。' },
           ],
         },
         guardrailsConclusion: {
           id: 'guardrails-conclusion',
           content: [
-            '有了这些防护栏，品牌声音AI增强你的品牌——它不仅防止通用输出，还在数百或数千个内容中扩展你最好的创意风格。但你必须手动审查和刷新才能使其工作。这不是"一次设置、永久遗忘"。'
+            '有了这些防护栏，品牌声音AI增强你的品牌——它不仅有助于减少通用输出，还在数百或数千个内容中扩展你最好的创意风格。但你必须手动审查和刷新才能使其工作。这不是"一次设置、永久遗忘"。'
           ],
         },
+        voiceCheck: { id: 'voice-check', title: '如何检查 AI 输出是否符合品牌？', content: [
+          '**在信任语音配置之前，先用简短的评分标准检查一批草稿。** 选取编辑已判定为符合或不符合品牌的文本，隐去标签让模型判断，再对比结果。出现分歧时，细化规则或补充示例。',
+        ], items: [
+          '**语调：** 是否遵守语音支柱，并适合当下场景？针对故障的客服回复与产品发布需要不同的语气。',
+          '**词汇：** 使用了首选用语，没有禁用词。',
+          '**功能：** 风格规则没有破坏字数限制、链接或任务本身。',
+          '**事实：** 每个主张都要对照已批准的来源核实。语调得分高并不代表内容准确。',
+          '**变更：** 修改语音指令块、模型或宣传信息后，用同一批样本重新测试。',
+        ] },
+
         howToStart: {
           id: 'how-to-start',
           title: '如何开始使用品牌声音AI?',
@@ -2963,7 +2492,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**定义3～5个语音支柱。** 坐下来写下你的品牌*是*什么。"清晰、有用、自信、友好、亲切"。保存它们。',
             '**收集5～10个真实品牌内示例**和**3～5个反例，显示什么不对。** 使用真实营销材料——来自你自己档案的博客介绍、电子邮件、社交媒体帖子。',
             '**写你的品牌声音指令块。** 支柱+风格+使用+避免+示例。300～500字就足够了。保存在共享提示库或Google文档中。',
-            '**从每周三次生成开始。** 生成内容，手动编辑语调，将最好的结果保存为新的训练示例。3～4周后，后来的生成看起来会好得多。这就是你的训练周期。'
+            '**每周先生成少量内容。** 修改后把最好的结果存为新示例，观察后续草稿是否需要更少改动。'
           ],
         },
         commonMistakes: {
@@ -2987,7 +2516,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               mistake: '**永远不更新你的示例。**',
-              problem: '6周后，你的原始示例不再适合你的新活动。但你仍使用相同的旧训练集。输出漂移。',
+              problem: '新活动上线后，原有示例往往不再适用，输出会偏离。',
               fix: '每3个月：删除最弱的2～3个示例。添加2～3个新的以反映当前活动。'
             }
           ],
@@ -2996,12 +2525,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'regional-considerations',
           title: '区域考虑因素',
           content: [
-            '**中国、亚太地区和全球范围对品牌声音AI的监管和合规环境有独特要求。** 企业部署三个关键领域需要关注。'
+            '**监管环境与文化语境都会影响品牌声音 AI 的部署方式。** 需要关注三点。',
           ],
           items: [
-            '**中国——《数据安全法》和本地存储：** 2021年《数据安全法》要求所有个人数据（客户邮件、支持票据）必须在中国境内存储和处理。如果训练数据包含客户信息，必须使用已认证的本地托管提供商，如阿里云或腾讯云。通过内部合规团队确认认证。品牌声音AI的任何生成都必须完全可追踪和可审计。',
-            '**亚太地区——多地区数据和MLAI框架：** 新加坡、台湾和韩国实施了多地区本地AI（MLAI）框架和数据驻留要求。如果你的企业跨越这些地区，确保你的AI平台支持本地数据存储且不在美国云上复制客户数据。企业应选择本地认证的供应商或在亚太地区有数据中心的全球平台（如Jasper Enterprise的亚太部署）。',
-            '**企业合规——许可证、审计和风险管理：** 金融、医疗和法律部门的品牌声音AI使用需遵守政府指导（METI AI Governance、中国CAC框架）和行业标准（FISC用于银行、JOGA用于在线游戏）。所有生成的内容必须可完全审计。保存生成日志、模型版本和人工审查批准。对于营销索赔，所有品牌声音AI输出必须经过事实检查——AI"语调"框架不豁免真实性或监管合规。'
+            '**中国：个人信息保护：** 含客户个人信息的训练示例适用《个人信息保护法》，数据出境还有专门规定。上线前请由法务确认处理依据和存储地点。',
+            '**面向海外发布：** 欧盟的个人数据适用 GDPR；[AI 法案第 50 条](https://artificialintelligenceact.eu/article/50/)自 2026 年 8 月 2 日起适用于深度伪造和就公共利益事项向公众提供信息的 AI 生成文本（经人工审核并有编辑责任的文本除外）。美国 [FTC 于 2024 年公布的规则](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials)禁止虚假评价，包括 AI 生成的评价。',
+            '**本地化：** 品牌声音需要适应文化语境，而不只是翻译。请收集用目标语言撰写的示例。',
           ],
         },
         faq: {
@@ -3016,8 +2545,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'AI真的能准确复制我的品牌声音吗?', a: '有清晰的语音支柱、强有力的品牌内示例和明确的禁用/使用词汇规则，AI可以保持语调、正式性和首选措辞的一致性。大多数团队将AI用于初稿和质量保证，然后在发布前应用人工判断。' },
             { q: '什么防护栏防止品牌声音漂移?', a: '在每个提示中使用简短的禁止短语列表，通过语音质量保证检查运行AI生成的批次，对高风险内容要求人工审查，并在品牌演变时定期刷新训练示例。' },
             { q: '品牌声音AI是否适用于多语言内容?', a: '是的。语音支柱和风格规则适用于本地化内容，但品牌内示例必须来自每个目标语言——而不是从英文翻译。' },
-            { q: '中国数据安全法对品牌声音AI意味着什么?', a: '所有个人数据必须在中国境内存储和处理。如果训练数据包含客户信息，使用阿里云或腾讯云等本地托管供应商。确认所有供应商都经过认证。品牌声音AI生成必须完全可追踪。' },
-            { q: '企业部署合规性要求是什么?', a: '金融、医疗和法律部门的部署必须遵守政府框架和行业标准。所有生成的内容必须可完全审计。保存日志和人工批准。品牌声音AI输出仍必须遵守事实检查和监管合规。' },
+            { q: '要让模型识别我的品牌语调，必须微调吗？', a: '起步阶段通常不需要。把规则和带标签的示例放进提示或语音配置，用编辑已评过的草稿测试。只有当测试反复失败且有大量审核过的示例时，才考虑微调或单独的分类器。' },
+            { q: '除语调外，品牌声音说明还应包含什么？', a: '目标受众、定位（提供什么、面向谁、有何不同）、已批准的宣传主张和应避免的词语。用于图像工具时，把视觉规则写成具体数值，如色值、字体和标志用法。' },
+            { q: '付费的品牌声音工具值得吗，还是一段风格提示就够了？', a: '在通用 AI 模型中共用一段指令，足以验证想法；只要所有人用同一段指令，换人写作也能保持一致。付费平台增加了配置存储、团队访问和工作流，请把价格与这些收益比较。' },
+            { q: 'AI 语音能正确读出品牌名称吗？', a: '这属于语音合成而非写作问题。确认语音工具是否支持发音词典或 [SSML](https://www.w3.org/TR/speech-synthesis11/) 等音素标记，添加品牌和产品名称，并实际试听。' },
+            { q: '可以用客户邮件或客服记录作为训练示例吗？', a: '必须有合法依据，并尽量删除个人信息。在中国大陆，处理个人信息适用《个人信息保护法》，向境外提供还需满足额外条件。请咨询法务。' },
+            { q: '小团队适合使用品牌声音 AI 吗？', a: '小团队可以从一页语音指令、少量优质示例和人工审核起步。部署付费工具前，请核实数据处理条款、存储地点和价格。' },
           ],
         },
         relatedReading: {
@@ -3037,11 +2570,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'sources',
           title: '来源',
           items: [
-            '[Jasper Brand Voice——官方文档](https://www.jasper.ai)',
-            '[Copy.ai品牌声音配置文件](https://www.copy.ai)',
-            '[HubSpot品牌声音设置](https://www.hubspot.com)',
-            '[中国《数据安全法》（2021）](https://www.cac.gov.cn)',
-            '[METI AI治理框架（日本）](https://www.meti.go.jp)',
+            '[Jasper Brand Voice](https://www.jasper.ai/features/brand-voice) — 语音配置功能概览',
+            '[HubSpot Knowledge Base](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai) — 设置步骤、订阅版本和支持语言',
+            '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice) — 品牌声音功能页面',
+            '[Semji AI+ Brand Voice](https://semji.com/features/brand-voice/) — 品牌声音功能页面',
+            '[Nielsen Norman Group: tone of voice](https://www.nngroup.com/articles/tone-of-voice-dimensions/) — 描述语调的维度',
+            '[Regulation (EU) 2024/1689 (AI Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — 第 50 条透明度规则',
           ],
         },
       },
@@ -3061,13 +2595,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
       twitterTitle: '브랜드 보이스 AI: 2026년을 위한 5단계 설정 가이드',
       twitterDescription: '브랜드 보이스 AI → 모든 초안에 귀사의 톤 적용. 보이스 필러, 가드레일, 도구 비교. 실용적인 설정 가이드 포함.',
       publishDate: '2026-03-24',
-      dateModified: '2026-08-30',
-      lastFactChecked: '2026-06-14',
+      dateModified: '2026-12-13',
+      lastFactChecked: '2026-12-13',
       readTime: '8분 읽기',
       educationalLevel: 'Beginner',
       audience: 'AI를 활용한 확장 가능한 콘텐츠 워크플로를 구축하는 콘텐츠 마케터, 브랜드 매니저 및 마케팅 팀',
       primaryTerm: '브랜드 보이스 AI',
-      next_refresh_due: '2026-12-03',
+      next_refresh_due: '2027-04-01',
       toc: [
         { label: '핵심 내용', anchor: 'key-takeaways' },
         { label: '빠른 사실', anchor: 'quick-facts' },
@@ -3078,6 +2612,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { label: 'AI가 브랜드 보이스로 말하도록 어떻게 훈련합니까?', anchor: 'prompt-structure' },
         { label: '브랜드 보이스 가이드라인 템플릿은 어떻게 생겼습니까?', anchor: 'brand-voice-example' },
         { label: 'AI가 브랜드 보이스를 희석시키는 것을 어떻게 방지합니까?', anchor: 'guardrails' },
+        { label: 'AI 결과물이 브랜드에 맞는지 어떻게 확인합니까?', anchor: 'voice-check' },
         { label: '브랜드 보이스로 AI 훈련을 어떻게 시작합니까?', anchor: 'how-to-start' },
         { label: '브랜드 보이스 AI 훈련 시 흔한 실수는 무엇입니까?', anchor: 'common-mistakes' },
         { label: '지역별 고려 사항', anchor: 'regional-considerations' },
@@ -3091,7 +2626,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: '브랜드 보이스 AI: 모델이 귀사의 톤에 맞게 작동하도록 훈련하는 방법',
         description: 'AI 모델이 브랜드 보이스를 이해하고 적용하도록 훈련하는 방법을 학습하십시오. 대규모로 브랜드 일관성을 유지하기 위한 보이스 필러, 스타일 가이드라인, 어휘 규칙, 가드레일을 포함합니다.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-30',
+        dateModified: '2026-12-13',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
         image: buildOgImageObject(OG_SLUG, 'ko'),
@@ -3110,35 +2645,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '@type': 'Thing', name: '콘텐츠 마케팅' },
         ],
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        name: '브랜드 보이스로 AI를 훈련하는 방법',
-        inLanguage: 'ko',
-        description: '모든 AI 모델이 귀사의 브랜드 톤, 스타일, 어휘에 맞는 콘텐츠를 생성하도록 훈련하는 5단계 가이드.',
-        step: [
-          { '@type': 'HowToStep', position: 1, name: '보이스 필러 정의', text: '브랜드 톤을 설명하는 형용사 3~5개를 선택하십시오(예: "명확한, 도움이 되는, 자신감 있는, 친근한"). 이를 기록해 두십시오. AI에게 브리핑할 때마다 이것이 참고 기준이 됩니다.' },
-          { '@type': 'HowToStep', position: 2, name: '온브랜드 및 오프브랜드 예시 수집', text: '온브랜드 실제 발췌문(블로그 인트로, 이메일, 광고) 5~10개와 피해야 할 내용을 보여주는 오프브랜드 반례 3~5개를 수집하십시오(너무 영업적, 너무 딱딱한 등). 구체적인 대조는 규칙만으로는 불가능한 효과적인 AI 훈련을 제공합니다.' },
-          { '@type': 'HowToStep', position: 3, name: '재사용 가능한 브랜드 보이스 지침 블록 생성', text: '단일 지침 템플릿을 작성하십시오: 보이스 필러, 스타일(격식체, 문장 길이, 유머), 사용 어휘(선호 문구), 금지 어휘(금지된 문구/톤), 온톤 예시. 공유 문서나 프롬프트 라이브러리에 저장하십시오.' },
-          { '@type': 'HowToStep', position: 4, name: '생성, 재작성, QA 전반에 걸쳐 일관되게 적용', text: '새 카피를 작성하든 기존 콘텐츠를 감사하든 동일한 보이스 블록을 사용하십시오. 프롬프트 전반에 걸친 일관성은 채널과 팀 전체에서 톤 정렬을 유지합니다.' },
-          { '@type': 'HowToStep', position: 5, name: '게시 전 보이스 QA 검사 실행', text: 'AI 자체를 활용하십시오: "보이스 가이드라인에 따르면 이것이 온브랜드입니까? 그렇지 않다면 어떤 문장이 벗어났는지, 그 이유는 무엇인지 표시해 주십시오." 이렇게 하면 콘텐츠가 고객에게 도달하기 전에 자동으로 변질을 감지합니다.' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'ko',
-        mainEntity: [
-          { '@type': 'Question', name: '브랜드 보이스 AI란 무엇입니까?', acceptedAnswer: { '@type': 'Answer', text: '브랜드 보이스 AI는 일반 AI 모델 위에 있는 구성 레이어로, 예시 카피에서 귀사의 특정 톤, 스타일, 어휘를 학습한 다음 생성하거나 검토하는 모든 콘텐츠에 해당 패턴을 적용합니다.' } },
-          { '@type': 'Question', name: 'AI가 브랜드 보이스에 맞도록 어떻게 훈련합니까?', acceptedAnswer: { '@type': 'Answer', text: '보이스 필러 3~5개를 정의하고, 온브랜드 예시 5~10개와 오프브랜드 반례 3~5개를 수집하고, 재사용 가능한 보이스 지침 블록을 작성하여 모든 생성 또는 QA 프롬프트에 붙여 넣으십시오.' } },
-          { '@type': 'Question', name: '브랜드 보이스 AI를 지원하는 도구는 무엇입니까?', acceptedAnswer: { '@type': 'Answer', text: 'Jasper의 Brand Voice, HubSpot의 브랜드 보이스 설정, Copy.ai Brand Voice, Semji AI+ Brand Voice, Blaze.ai는 모두 재사용 가능한 보이스 프로필 정의 및 적용을 지원합니다.' } },
-          { '@type': 'Question', name: '보이스 필러란 무엇입니까?', acceptedAnswer: { '@type': 'Answer', text: '보이스 필러는 브랜드 개성을 담아내는 형용사 3~5개입니다. 예를 들면 "명확한, 도움이 되는, 자신감 있는, 친근한"과 같습니다. 새 콘텐츠를 브리핑할 때마다 작성자와 AI 모두를 위한 약식 참고 기준 역할을 합니다.' } },
-          { '@type': 'Question', name: '브랜드 보이스 AI와 스타일 가이드의 차이는 무엇입니까?', acceptedAnswer: { '@type': 'Answer', text: '스타일 가이드는 사람이 읽는 문서입니다. 브랜드 보이스 AI는 AI 모델이 실행할 수 있는 지침 세트입니다. 스타일 가이드를 실시간으로 모델 출력을 조건화하는 프롬프트, 예시, 규칙으로 변환합니다.' } },
-          { '@type': 'Question', name: 'AI가 정말로 브랜드 보이스를 정확하게 재현할 수 있습니까?', acceptedAnswer: { '@type': 'Answer', text: '명확한 보이스 필러, 강력한 온톤 예시, 명시적인 해야 할 것/하지 말아야 할 것 어휘 규칙을 갖추면 AI는 톤, 격식체, 선호 표현을 일관되게 맞출 수 있습니다. 대부분의 팀은 초안 작성과 QA에 AI를 활용하고, 게시 전에 사람의 판단을 적용합니다.' } },
-          { '@type': 'Question', name: '브랜드 보이스 변질을 방지하는 가드레일은 무엇입니까?', acceptedAnswer: { '@type': 'Answer', text: '모든 프롬프트에 금지 문구 목록을 짧게 사용하고, AI 생성 배치를 보이스 QA 검사로 처리하고, 고위험 콘텐츠에 대해 사람의 검토를 요구하며, 브랜드가 발전함에 따라 훈련 예시를 주기적으로 갱신하십시오.' } },
-          { '@type': 'Question', name: '브랜드 보이스 AI는 다국어 콘텐츠에서도 작동합니까?', acceptedAnswer: { '@type': 'Answer', text: '예. 보이스 필러와 스타일 규칙은 현지화된 콘텐츠에도 적용됩니다. 다만 온톤 예시는 각 대상 언어에서 소싱해야 하며, 영어에서 번역해서는 안 됩니다.' } },
-        ],
       },
       sections: {
 
@@ -3159,7 +2665,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '빠른 사실',
           items: [
             '브랜드 보이스 프로필에 권장되는 보이스 필러 수: 3~5개',
-            '신뢰할 수 있는 AI 훈련에 필요한 최소 온브랜드 예시 수: 5~10개',
+            '실용적인 출발점: 온브랜드 예시 5~10개',
             '대조 학습을 위한 오프톤 예시 3~5개 포함 — AI는 반례에서 경계를 학습합니다',
             '브랜드 발전에 맞추기 위해 보이스 프로필 분기별 갱신 권장',
             '2026년 기준 Jasper, Copy.ai, HubSpot, Semji, Blaze.ai는 모두 네이티브 브랜드 보이스 프로파일링을 제공합니다',
@@ -3206,14 +2712,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '브랜드 보이스 AI 도구 비교',
           content: [
             '**2026년 기준 5개의 주요 플랫폼이 브랜드 보이스 AI를 지원하며, 각각 다른 훈련 방식과 통합 모델을 가지고 있습니다.** 아래 표는 스택에 적합한 도구를 선택하는 데 도움이 되는 주요 차별점을 다룹니다.',
+            '가격은 2026년 12월 13일 각 업체 요금 페이지에 표시된 미국 달러 기준이며 세금은 제외됩니다. [Jasper](https://www.jasper.ai/pricing): Pro는 1석과 Brand Voice 2개를 포함합니다. [Copy.ai](https://www.copy.ai/prices): Chat 플랜은 5석입니다. [Copy.ai](https://www.copy.ai/prices)와 [Blaze.ai](https://www.blaze.ai/pricing)는 플랜 기능 목록에 브랜드 보이스를 명시하지 않으므로(Blaze는 Brand Kit 표기) 구매 전에 확인하십시오. [HubSpot](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai): 브랜드 보이스는 Professional 또는 Enterprise 구독이 필요하며 영어, 스페인어, 포르투갈어, 프랑스어, 독일어, 일본어를 지원합니다. [Semji](https://semji.com/pricing/): 견적 문의만 가능합니다.',
           ],
           columns: ['도구', '보이스 훈련 방법', '다국어', 'SEO 통합', '가격 모델'],
           rows: [
-            { '도구': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', '보이스 훈련 방법': '예시 붙여 넣기', '다국어': '예', 'SEO 통합': '아니요', '가격 모델': '$39/사용자/월~' },
-            { '도구': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', '보이스 훈련 방법': '보이스 프로필', '다국어': '예', 'SEO 통합': '아니요', '가격 모델': '유료 플랜($24/월~)' },
-            { '도구': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', '보이스 훈련 방법': '브랜드 보이스 설정', '다국어': '제한적', 'SEO 통합': '예 (HubSpot SEO)', '가격 모델': 'CRM 번들' },
-            { '도구': '[Semji AI+](https://semji.com/features/brand-voice/)', '보이스 훈련 방법': '예시 + SEO 규칙', '다국어': '예', 'SEO 통합': '예 (내장)', '가격 모델': '엔터프라이즈' },
-            { '도구': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', '보이스 훈련 방법': '프로필 빌더', '다국어': '예', 'SEO 통합': '아니요', '가격 모델': '$79/월~' },
+            { '도구': '[Jasper Brand Voice](https://www.jasper.ai/brand-voice)', '보이스 훈련 방법': '예시 붙여 넣기', '다국어': '예', 'SEO 통합': '아니요', '가격 모델': 'Pro $69/석/월, 연간 $59' },
+            { '도구': '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice)', '보이스 훈련 방법': '보이스 프로필', '다국어': '예', 'SEO 통합': '아니요', '가격 모델': 'Chat $29/월, 연간 $24' },
+            { '도구': '[HubSpot Brand Voice](https://www.hubspot.com/products/content/brand-voice)', '보이스 훈련 방법': '브랜드 보이스 설정', '다국어': '6개 언어', 'SEO 통합': '예 (HubSpot SEO)', '가격 모델': 'Professional 또는 Enterprise' },
+            { '도구': '[Semji AI+](https://semji.com/features/brand-voice/)', '보이스 훈련 방법': '예시 + SEO 규칙', '다국어': '예', 'SEO 통합': '예 (내장)', '가격 모델': '견적 문의' },
+            { '도구': '[Blaze.ai](https://www.blaze.ai/ai-writer/ai-brand-voice)', '보이스 훈련 방법': '프로필 빌더', '다국어': '예', 'SEO 통합': '아니요', '가격 모델': '$79/월~, 연간 $52' },
           ],
         },
 
@@ -3262,7 +2769,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'brand-voice-example',
           title: '브랜드 보이스 가이드라인 템플릿은 어떻게 생겼습니까?',
           content: [
-            'AI와 함께 저장하고 재사용할 수 있는 일반적인 "브랜드 보이스" 지침은 다음과 같습니다(실제 사례에서 적용):',
+            'AI와 함께 저장하고 재사용할 수 있는 "브랜드 보이스" 지침 예시는 다음과 같습니다(설명용 템플릿이며 실제 기업의 자료가 아닙니다):',
           ],
           blockquote: '**스타일:** 전문적이지만 친근함. 전문가적이되 오만하지 않게. 과장 금지.\n**톤:** 차분하고, 명확하며, 지지적.\n**개성:** 복잡한 주제를 단순화합니다. 사람에게 말하며, 그들에게 말하지 않습니다.\n**사용:** "스마트한 계획," "명확성," "신뢰받는 파트너."\n**금지:** "혁신적인," "게임체인저," "폭발적인 성장을 잠금 해제."',
         },
@@ -3298,6 +2805,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
 
+        voiceCheck: { id: 'voice-check', title: 'AI 결과물이 브랜드에 맞는지 어떻게 확인합니까?', content: [
+          '**보이스 프로필을 신뢰하기 전에 짧은 평가 기준으로 초안 표본을 채점하십시오.** 편집자가 이미 온브랜드 또는 오프브랜드로 판정한 글을 라벨 없이 모델에게 평가하게 한 뒤 결과를 비교합니다. 판정이 다르면 규칙을 구체화하거나 예시를 추가합니다.',
+        ], items: [
+          '**톤:** 보이스 필러를 지키고 상황에 맞습니까? 문제를 다루는 고객 지원 답변과 제품 발표는 어조가 달라야 합니다.',
+          '**어휘:** 선호 용어는 쓰이고 금지 용어는 없어야 합니다.',
+          '**기능:** 스타일 규칙이 길이 제한, 링크, 본래 작업을 해치지 않았는지 확인합니다.',
+          '**사실:** 모든 주장을 승인된 출처와 대조합니다. 톤 점수가 높아도 정확성은 보장되지 않습니다.',
+          '**변경:** 보이스 블록, 모델, 메시지를 바꾸면 같은 표본으로 다시 테스트합니다.',
+        ] },
+
         howToStart: {
           id: 'how-to-start',
           title: '브랜드 보이스로 AI 훈련을 어떻게 시작합니까?',
@@ -3306,7 +2823,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**최고의 온브랜드 예시 5~10개와 오프브랜드 예시 3~5개를 수집하십시오.** 귀사의 보이스를 잘 보여주는 실제 카피(블로그 인트로, 이메일, 소셜 포스트, 광고)를 수집하십시오. 피하고 싶은 것을 보여주는 반례(너무 영업적, 너무 딱딱한, 너무 일상적)를 포함하십시오. 이렇게 하면 AI에게 학습할 구체적인 패턴을 제공합니다.',
             '**모든 프롬프트에 붙여 넣을 수 있는 재사용 가능한 브랜드 보이스 지침 블록을 작성하십시오.** 템플릿: \'보이스 필러: [형용사 3~5개]. 스타일: [격식체/일상체, 문장 길이, 유머]. 사용: [선호 문구]. 금지: [금지된 문구/톤]. 온톤 예시: [짧은 발췌문 1~2개].\' 공유 문서나 프롬프트 라이브러리에 저장하십시오.',
             '**생성, 재작성, QA 등 모든 콘텐츠에 걸쳐 보이스 지침을 일관되게 적용하십시오.** 새 카피를 작성하든 기존 콘텐츠를 감사하든 동일한 보이스 블록을 사용하십시오. 이것이 채널과 팀 전체에서 일관성을 유지합니다.',
-            '**게시 전에 AI 생성 콘텐츠를 \'보이스 QA\' 검사로 처리하십시오.** AI 자체를 활용하십시오: \'보이스 가이드라인에 따르면 이것이 온브랜드입니까? 그렇지 않다면 어떤 문장이 벗어났는지, 그 이유는 무엇인지 표시해 주십시오.\' 이렇게 하면 자동으로 변질을 감지합니다.',
+            '**게시 전에 AI 생성 콘텐츠를 \'보이스 QA\' 검사로 처리하십시오.** AI 자체를 활용하십시오: \'보이스 가이드라인에 따르면 이것이 온브랜드입니까? 그렇지 않다면 어떤 문장이 벗어났는지, 그 이유는 무엇인지 표시해 주십시오.\' 이렇게 하면 변질을 일찍 발견하는 데 도움이 됩니다.',
           ],
         },
 
@@ -3344,9 +2861,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**규제 환경과 문화적 맥락 모두 브랜드 보이스 AI 배포 방식에 영향을 미칩니다.** 세 가지 영역에 특별한 주의가 필요합니다.',
           ],
           items: [
-            '**EU — GDPR 및 EU AI Act:** 개인 정보를 포함하는 모든 브랜드 보이스 훈련 데이터(고객 이메일, 지원 내역)는 GDPR 제6조 처리 요건의 적용을 받습니다. 2025~2026년에 단계적으로 시행되는 EU AI Act의 투명성 조항은 AI 생성 마케팅 콘텐츠가 EU 청중에게 게시될 때 공개를 요구할 수 있습니다. 보이스 훈련 예시로 고객 데이터를 사용하기 전에 법무팀과 상담하십시오.',
-            '**미국 — FTC 가이드라인:** AI 생성 추천사 및 마케팅 주장에 관한 FTC의 2023년 지침은 브랜드 보이스 AI 출력물에 직접 적용됩니다. 제품이나 서비스에 대한 특정 주장을 하는 AI 생성 콘텐츠는 사실에 근거해야 합니다. "브랜드 보이스" 프레이밍은 추천사 또는 진실한 광고 규칙에서 면제되지 않습니다.',
-            '**현지화:** 브랜드 보이스는 단순히 번역하는 것이 아니라 문화적 맥락에 적응해야 합니다. 독일어 카피에 적용된 동일한 보이스 필러는 미국 영어 카피와 다른 출력을 낼 것입니다. 격식체, 직접성, 유머가 문화권마다 다르게 받아들여지기 때문입니다. 프랑스어 및 일본어 브랜드 보이스는 영어에서 번역하는 것이 아니라 진정한 현지 어조를 반영하기 위해 해당 언어로 소싱된 예시가 필요합니다.',
+            '**한국: 개인정보 보호법:** 고객 정보가 포함된 훈련 예시에는 개인정보 보호법이 적용되며 개인정보보호위원회가 감독합니다. 사용 전에 법무팀과 확인하십시오.',
+            '**해외 게시:** EU의 개인 데이터에는 GDPR이 적용되고, [AI 법 제50조](https://artificialintelligenceact.eu/article/50/)는 2026년 8월 2일부터 딥페이크와 공익 사안을 대중에게 알리는 AI 생성 텍스트에 적용됩니다(사람이 검토하고 편집 책임을 지는 글은 예외). 미국의 [2024년 발표 FTC 규칙](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials)은 AI 생성 리뷰를 포함한 가짜 리뷰를 금지합니다.',
+            '**현지화:** 브랜드 보이스는 번역이 아니라 문화적 맥락에 맞춰야 합니다. 대상 언어로 작성된 예시를 수집하십시오.',
           ],
         },
 
@@ -3362,6 +2879,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'AI가 정말로 브랜드 보이스를 정확하게 재현할 수 있습니까?', a: '명확한 보이스 필러, 강력한 온톤 예시, 명시적인 해야 할 것/하지 말아야 할 것 어휘 규칙을 갖추면 AI는 톤, 격식체, 선호 표현을 일관되게 맞출 수 있습니다. 특히 고위험 콘텐츠에 대해서는 사람의 검토 없이 모든 뉘앙스를 포착할 수 없습니다. 대부분의 팀은 초안 작성과 QA에 AI를 활용하고, 게시 전에 사람의 판단을 적용합니다.' },
             { q: '브랜드 보이스 변질을 방지하는 가드레일은 무엇입니까?', a: '모든 프롬프트에 금지 문구 목록을 짧게 사용하고, AI 생성 배치를 보이스 QA 검사로 처리하고, 고위험 콘텐츠(법률, 의료, 금융)에 대해 사람의 검토를 요구하며, 브랜드가 발전함에 따라 훈련 예시를 주기적으로 갱신하십시오. 이 없이는 모델이 점진적으로 일반적인 마케팅 언어로 변질됩니다.' },
             { q: '브랜드 보이스 AI는 다국어 콘텐츠에서도 작동합니까?', a: '예. 동일한 보이스 필러와 스타일 규칙이 현지화된 콘텐츠에도 적용됩니다. 다만 온톤 예시는 각 대상 언어에서 소싱해야 하며, 영어에서 번역해서는 안 됩니다. 톤은 문화적으로 특이적이므로 프랑스어 또는 일본어 브랜드 보이스에는 프랑스어 또는 일본어 예시 카피가 필요합니다.' },
+            { q: '브랜드 톤을 인식시키려면 모델을 파인튜닝해야 합니까?', a: '처음에는 대부분 필요하지 않습니다. 규칙과 라벨이 붙은 예시를 프롬프트나 보이스 프로필에 넣고, 편집자가 이미 평가한 초안으로 시험하십시오. 이 시험이 반복해서 실패하고 검토된 예시가 많을 때 파인튜닝이나 별도 분류기를 검토합니다.' },
+            { q: '보이스 브리프에는 톤 외에 무엇을 담아야 합니까?', a: '대상 고객, 포지셔닝(무엇을 누구에게 제공하고 어떻게 다른지), 승인된 주장, 피할 용어를 담습니다. 이미지 도구에는 색상 코드, 글꼴, 로고 사용법처럼 정확한 값으로 시각 규칙을 적으십시오.' },
+            { q: '유료 브랜드 보이스 도구가 필요합니까, 스타일 프롬프트로 충분합니까?', a: '범용 AI 모델에서 공유 지침 블록을 쓰는 것만으로도 아이디어를 시험할 수 있으며, 모두가 같은 블록을 쓰면 담당자가 바뀌어도 브랜드 목소리가 유지됩니다. 유료 플랫폼은 프로필 저장, 팀 접근, 워크플로를 더하므로 그 이점과 가격을 비교하십시오.' },
+            { q: 'AI 음성은 브랜드 용어를 올바르게 발음할 수 있습니까?', a: '이는 글쓰기가 아니라 음성 합성 문제입니다. 사용하는 음성 도구가 발음 사전이나 [SSML](https://www.w3.org/TR/speech-synthesis11/) 같은 음소 태그를 지원하는지 확인하고, 브랜드와 제품명을 추가한 뒤 직접 들어 보십시오.' },
+            { q: '고객 이메일이나 상담 기록을 훈련 예시로 써도 됩니까?', a: '적법한 근거가 있을 때만 가능합니다. 가능하면 개인정보를 삭제하십시오. 한국에서는 개인정보 보호법이 적용됩니다. 법무 담당자와 상담하십시오.' },
+            { q: '소규모 팀에도 브랜드 보이스 AI가 적합합니까?', a: '소규모 팀은 한 쪽 분량의 보이스 블록, 좋은 예시 몇 개, 사람의 검토로 시작할 수 있습니다. 유료 도구를 도입하기 전에 데이터 처리 조건, 저장 위치, 가격을 확인하십시오.' },
           ],
         },
 
@@ -3383,11 +2906,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'sources',
           title: '출처',
           items: [
-            '[Jasper Brand Voice 문서](https://www.jasper.ai/features/brand-voice) — 보이스 프로필 생성 및 적용 기능 개요',
-            '[HubSpot AI Brand Voice 설정](https://knowledge.hubspot.com/content/use-brand-voice-in-ai-assistant) — HubSpot AI 도구에서 브랜드 보이스 구성 공식 가이드',
-            '[Copy.ai Brand Voice 가이드](https://www.copy.ai/blog/brand-voice) — 브랜드 보이스 프로필 정의 및 적용 워크플로 문서',
-            '[Semji AI+ Brand Voice](https://semji.com/en/features/ai-content-assistant/) — SEO 통합 브랜드 보이스 생성 플랫폼',
-            '[Nielsen Norman Group — UX 라이팅에서의 보이스와 톤](https://www.nngroup.com/articles/tone-voice-ux/) — 톤 일관성 및 브랜드 인식에 관한 기초 연구',
+            '[Jasper Brand Voice](https://www.jasper.ai/features/brand-voice) — 보이스 프로필 기능 개요',
+            '[HubSpot Knowledge Base](https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai) — 설정 절차, 플랜, 지원 언어',
+            '[Copy.ai Brand Voice](https://www.copy.ai/features/brand-voice) — 브랜드 보이스 기능 페이지',
+            '[Semji AI+ Brand Voice](https://semji.com/features/brand-voice/) — 브랜드 보이스 기능 페이지',
+            '[Nielsen Norman Group: tone of voice](https://www.nngroup.com/articles/tone-of-voice-dimensions/) — 톤을 설명하는 평가 축',
+            '[Regulation (EU) 2024/1689 (AI Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — 제50조 투명성 규칙',
           ],
         },
 

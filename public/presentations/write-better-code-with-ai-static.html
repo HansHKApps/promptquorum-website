@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>How to Write Better Code With AI | PromptQuorum</title>
-    <meta name="description" content="Learn structured prompts, AI model selection, security workflows, and how to avoid 45% of code vulnerabilities." />
+    <meta name="description" content="Learn structured prompts, AI model selection, security workflows, and how to review AI code for vulnerabilities." />
     <meta property="og:title" content="How to Write Better Code With AI — PromptQuorum" />
     <meta property="og:type" content="website" />
     <link rel="canonical" href="https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai" />
@@ -409,1388 +409,1703 @@
     <script>
         const CONTENT = {
             en: {
-                title: 'How to Write Better Code With AI: Prompts, Models, and Security in 2026',
-                slides: [
+                "title": "How to Write Better Code With AI: Prompts, Models, and Security in 2026",
+                "slides": [
                     {
-                        type: 'title',
-                        h1: 'How to Write Better Code\nWith AI',
-                        subtitle: 'Master structured prompts, model selection, and security workflows',
-                        link: 'https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai'
+                        "type": "title",
+                        "h1": "How to Write Better Code\nWith AI",
+                        "subtitle": "Master structured prompts, model selection, and security workflows",
+                        "link": "https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai"
                     },
                     {
-                        type: 'list',
-                        h2: 'Structured Prompts: The Foundation',
-                        intro: '5 critical elements produce better code:',
-                        items: [
-                            '<strong>Role:</strong> "You are a senior Python backend engineer"',
-                            '<strong>Objective:</strong> What specific task to perform',
-                            '<strong>Constraints:</strong> Libraries, frameworks, and limitations',
-                            '<strong>Output format:</strong> "Return only code, no explanation"'
+                        "type": "list",
+                        "h2": "Structured Prompts: The Foundation",
+                        "intro": "5 critical elements produce better code:",
+                        "items": [
+                            "<strong>Role:</strong> \"You are a senior Python backend engineer\"",
+                            "<strong>Objective:</strong> What specific task to perform",
+                            "<strong>Constraints:</strong> Libraries, frameworks, and limitations",
+                            "<strong>Output format:</strong> \"Return only code, no explanation\""
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: '5-Step Prompt Structure',
-                        intro: '',
-                        items: [
-                            '1. Define your role and expertise level',
-                            '2. State the objective clearly (what to build)',
-                            '3. Specify constraints (frameworks, libraries)',
-                            '4. Define output format (code only, with comments)',
-                            '5. List edge cases to handle (null values, errors)'
+                        "type": "list",
+                        "h2": "5-Step Prompt Structure",
+                        "intro": "",
+                        "items": [
+                            "1. Define your role and expertise level",
+                            "2. State the objective clearly (what to build)",
+                            "3. Specify constraints (frameworks, libraries)",
+                            "4. Define output format (code only, with comments)",
+                            "5. List edge cases to handle (null values, errors)"
                         ]
                     },
                     {
-                        type: 'table',
-                        h2: 'Model Comparison for Coding Tasks',
-                        columns: ['Task', 'Best Model', 'Why'],
-                        rows: [
-                            { Task: 'React components', 'Best Model': 'Claude Opus 5', Why: 'Accurate JSX, prop handling' },
-                            { Task: 'Bug fixing', 'Best Model': 'Claude Opus 5', Why: 'Superior step-by-step traces' },
-                            { Task: 'Algorithm design', 'Best Model': 'GPT-5.6', Why: 'Strong reasoning, creativity' },
-                            { Task: 'Codebase analysis', 'Best Model': 'Gemini 3.1 Pro', Why: '2M token context' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Temperature Settings for Code',
-                        intro: 'Control randomness strategically:',
-                        items: [
-                            '<strong>Production (T=0.1–0.2):</strong> Deterministic, safe, consistent',
-                            '<strong>Brainstorming (T=0.7–0.9):</strong> Diverse options for exploration',
-                            '<strong>Why matters:</strong> Default 0.7–1.0 wrong for code, right for creative writing'
-                        ]
-                    },
-                    {
-                        type: 'table',
-                        h2: 'Context Window by Model',
-                        columns: ['Model', 'Context Window', 'Implication'],
-                        rows: [
-                            { Model: 'GPT-5.6', 'Context Window': '128k tokens', Implication: '~96,000 lines visible' },
-                            { Model: 'Claude Opus 5', 'Context Window': '1M tokens', Implication: 'Better multi-file context' },
-                            { Model: 'Gemini 3.1 Pro', 'Context Window': '2M tokens', Implication: 'Full codebase analysis' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Chain-of-Thought for Debugging',
-                        intro: 'Ask the model to reason before answering:',
-                        items: [
-                            'Trace execution step-by-step before producing code',
-                            'Identify exactly where logic breaks down',
-                            'Makes errors correctable, not requiring full regeneration'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'The Security Crisis: 45% Vulnerability Rate',
-                        intro: 'Three critical failure modes:',
-                        items: [
-                            '<strong>Hallucinated dependencies:</strong> 20% of AI code suggests non-existent packages',
-                            '<strong>Insecure implementations:</strong> SQL injection, weak crypto, poor sanitization',
-                            '<strong>Missing edge cases:</strong> No null checks, unhandled exceptions'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Code Quality & Security Stats',
-                        intro: 'Critical research findings:',
-                        items: [
-                            '<strong>45% of AI-generated code contains vulnerabilities</strong> (Veracode 2025)',
-                            '20% recommend hallucinated package names (University of Texas, Oklahoma)',
-                            '30–75% faster development — but requires security review before deploy'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '5 Common Mistakes to Avoid',
-                        intro: '',
-                        items: [
-                            '1. Treating AI output as production-ready (always review & lint)',
-                            '2. Vague prompts ("write a login system" vs. detailed JWT+bcrypt spec)',
-                            '3. Ignoring temperature (0.7–1.0 default is wrong for code)',
-                            '4. Accepting hallucinated packages (verify on PyPI/npm first)',
-                            '5. Not providing existing code context (AI needs to see your patterns)'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Workflow: Write Better Code',
-                        intro: '5–7 step systematic approach:',
-                        items: [
-                            '1. Define role and constraints upfront (no new packages, strict types)',
-                            '2. Structure prompt: role → objective → constraints → format → edge cases',
-                            '3. Use CoT for debugging: "trace step by step"',
-                            '4. Set T=0.1–0.2 for production code every session',
-                            '5. Run security linter + multi-model cross-check before deploy'
-                        ]
-                    },
-                    {
-                        type: 'faq',
-                        h2: 'Key FAQs',
-                        faqs: [
+                        "type": "table",
+                        "h2": "Model Comparison for Coding Tasks",
+                        "columns": [
+                            "Task",
+                            "Try first",
+                            "Why"
+                        ],
+                        "rows": [
                             {
-                                q: 'What\'s the best AI model for code in 2026?',
-                                a: 'Claude Opus 5 (backend, debugging), GPT-5.6 (algorithms), Gemini 3.1 Pro (large codebases), Llama 3.1 8B (local/privacy).'
+                                "Task": "React components",
+                                "Try first": "Claude Opus 5.5",
+                                "Why": "Anthropic positions it for agentic coding"
                             },
                             {
-                                q: 'Is AI-generated code safe to deploy?',
-                                a: 'No. 45% contains vulnerabilities. Always review, lint (Bandit/ESLint), and cross-check with multi-model dispatch.'
+                                "Task": "Bug fixing",
+                                "Try first": "Claude Opus 5.5",
+                                "Why": "Good at following a trace across several files"
                             },
                             {
-                                q: 'How much faster with AI coding tools?',
-                                a: '126% more projects/week in studies, but task-dependent. Complex integration takes 19% longer; requires discipline.'
+                                "Task": "Algorithm design",
+                                "Try first": "GPT-6.3 Astra",
+                                "Why": "OpenAI flagship for complex reasoning"
+                            },
+                            {
+                                "Task": "Codebase analysis",
+                                "Try first": "Gemini 4 Carbon",
+                                "Why": "1M-token context window"
                             }
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: 'Regional Variations & Compliance',
-                        intro: 'Three key strategies:',
-                        items: [
-                            '<strong>EU (GDPR):</strong> Mistral AI, local Ollama deployment, zero data egress',
-                            '<strong>China (PIPL):</strong> Qwen 3, DeepSeek V3, on-premise only',
-                            '<strong>Japan (METI):</strong> Llama 3.1 8B locally, 8GB RAM, data residency critical'
+                        "type": "list",
+                        "h2": "Temperature Settings for Code",
+                        "intro": "Control randomness strategically:",
+                        "items": [
+                            "Several current models reject or ignore temperature; where a model still accepts it, keep it low (0.1–0.2) for code",
+                            "Assuming every model has a temperature setting: Several current models reject or ignore it. Where it works, keep it at 0.1–0.2 for code; elsewhere, constrain the output in the prompt."
                         ]
                     },
                     {
-                        type: 'cta',
-                        h2: 'Try PromptQuorum Free',
-                        body: 'Multi-model dispatch to catch hallucinations and security issues before deployment.',
-                        cta: 'Start Free',
-                        href: 'https://www.promptquorum.com'
+                        "type": "table",
+                        "h2": "Context Window by Model",
+                        "columns": [
+                            "Model",
+                            "Context Window",
+                            "Implication"
+                        ],
+                        "rows": [
+                            {
+                                "Model": "GPT-6.3 Astra",
+                                "Context Window": "1.05M tokens",
+                                "Implication": "Room for large multi-file tasks"
+                            },
+                            {
+                                "Model": "Claude Opus 5.5",
+                                "Context Window": "1M tokens",
+                                "Implication": "Room for large multi-file tasks"
+                            },
+                            {
+                                "Model": "Gemini 4 Carbon",
+                                "Context Window": "1M tokens",
+                                "Implication": "Room for large multi-file tasks"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Chain-of-Thought for Debugging",
+                        "intro": "Ask the model to reason before answering:",
+                        "items": [
+                            "Trace execution step-by-step before producing code",
+                            "Identify exactly where logic breaks down",
+                            "Makes errors correctable, not requiring full regeneration"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Security: Review Every Output",
+                        "intro": "Three critical failure modes:",
+                        "items": [
+                            "<strong>Hallucinated dependencies:</strong> 19.7% of recommended packages in a 16-model study",
+                            "<strong>Insecure implementations:</strong> SQL injection, weak crypto, poor sanitization",
+                            "<strong>Missing edge cases:</strong> No null checks, unhandled exceptions"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Code Quality & Security Stats",
+                        "intro": "Critical research findings:",
+                        "items": [
+                            "<strong>About 38% of tasks without security guidance had a vulnerability</strong> (Veracode, Fall 2026)",
+                            "Hallucinated dependencies: 19.7% of recommended packages in a 16-model study",
+                            "55.8% faster on one controlled task; 19% slower for experienced developers in METR 2025"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "5 Common Mistakes to Avoid",
+                        "intro": "",
+                        "items": [
+                            "1. Treating AI output as production-ready (always review & lint)",
+                            "2. Vague prompts (\"write a login system\" vs. detailed JWT+bcrypt spec)",
+                            "3. Assuming temperature always works (several current models reject or ignore it)",
+                            "4. Accepting hallucinated packages (verify on PyPI/npm first)",
+                            "5. Not providing existing code context (AI needs to see your patterns)"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Workflow: Write Better Code",
+                        "intro": "5–7 step systematic approach:",
+                        "items": [
+                            "1. Define role and constraints upfront (no new packages, strict types)",
+                            "2. Structure prompt: role → objective → constraints → format → edge cases",
+                            "3. Use CoT for debugging: \"trace step by step\"",
+                            "4. Set temperature only on models that accept it",
+                            "5. Run security linter + multi-model cross-check before deploy"
+                        ]
+                    },
+                    {
+                        "type": "faq",
+                        "h2": "Key FAQs",
+                        "faqs": [
+                            {
+                                "q": "What's the best AI model for code in 2026?",
+                                "a": "Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon (cloud); Qwen3 8B (local). Test on your own tasks."
+                            },
+                            {
+                                "q": "Is AI-generated code safe to deploy?",
+                                "a": "No. Review, test and scan all AI code."
+                            },
+                            {
+                                "q": "How much faster with AI coding tools?",
+                                "a": "Task-dependent: from 55.8% faster to 19% slower in two studies."
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Regional Variations & Compliance",
+                        "intro": "Three key strategies:",
+                        "items": [
+                            "<strong>EU (GDPR):</strong> self-hosted open-weight models keep code in-house; GDPR still applies",
+                            "<strong>China:</strong> Qwen3.8, DeepSeek-V4; check which rules apply",
+                            "<strong>Japan:</strong> local model via Ollama keeps prompts on your machines"
+                        ]
+                    },
+                    {
+                        "type": "cta",
+                        "h2": "Try PromptQuorum Free",
+                        "body": "Multi-model dispatch to catch hallucinations and security issues before deployment.",
+                        "cta": "Start Free",
+                        "href": "https://www.promptquorum.com"
                     }
                 ]
             },
             de: {
-                title: 'Besseren Code mit KI schreiben: Prompts, Modelle und Sicherheit 2026',
-                slides: [
+                "title": "Besseren Code mit KI schreiben: Prompts, Modelle und Sicherheit 2026",
+                "slides": [
                     {
-                        type: 'title',
-                        h1: 'Besseren Code mit KI\nschreiben',
-                        subtitle: 'Strukturierte Prompts, Modellauswahl und Sicherheitsworkflows',
-                        link: 'https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=de'
+                        "type": "title",
+                        "h1": "Besseren Code mit KI\nschreiben",
+                        "subtitle": "Strukturierte Prompts, Modellauswahl und Sicherheitsworkflows",
+                        "link": "https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=de"
                     },
                     {
-                        type: 'list',
-                        h2: 'Strukturierte Prompts: Die Grundlage',
-                        intro: '5 kritische Elemente für besseren Code:',
-                        items: [
-                            '<strong>Rolle:</strong> "Du bist ein erfahrener Python Backend-Engineer"',
-                            '<strong>Ziel:</strong> Welche spezifische Aufgabe auszuführen',
-                            '<strong>Constraints:</strong> Bibliotheken, Frameworks und Grenzen',
-                            '<strong>Output-Format:</strong> "Gib nur Code zurück, keine Erklärung"'
+                        "type": "list",
+                        "h2": "Strukturierte Prompts: Die Grundlage",
+                        "intro": "5 kritische Elemente für besseren Code:",
+                        "items": [
+                            "<strong>Rolle:</strong> \"Du bist ein erfahrener Python Backend-Engineer\"",
+                            "<strong>Ziel:</strong> Welche spezifische Aufgabe auszuführen",
+                            "<strong>Constraints:</strong> Bibliotheken, Frameworks und Grenzen",
+                            "<strong>Output-Format:</strong> \"Gib nur Code zurück, keine Erklärung\""
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: '5-Schritte-Prompt-Struktur',
-                        intro: '',
-                        items: [
-                            '1. Definiere deine Rolle und Expertise',
-                            '2. Formuliere das Ziel klar (was gebaut werden soll)',
-                            '3. Spezifiziere Constraints (Frameworks, Bibliotheken)',
-                            '4. Definiere Output-Format (nur Code mit Kommentaren)',
-                            '5. Liste Edge Cases auf (Nullwerte, Fehler)'
+                        "type": "list",
+                        "h2": "5-Schritte-Prompt-Struktur",
+                        "intro": "",
+                        "items": [
+                            "1. Definiere deine Rolle und Expertise",
+                            "2. Formuliere das Ziel klar (was gebaut werden soll)",
+                            "3. Spezifiziere Constraints (Frameworks, Bibliotheken)",
+                            "4. Definiere Output-Format (nur Code mit Kommentaren)",
+                            "5. Liste Edge Cases auf (Nullwerte, Fehler)"
                         ]
                     },
                     {
-                        type: 'table',
-                        h2: 'Modellvergleich für Programmieraufgaben',
-                        columns: ['Aufgabe', 'Bestes Modell', 'Warum'],
-                        rows: [
-                            { Aufgabe: 'React-Komponenten', 'Bestes Modell': 'Claude Opus 5', Warum: 'Genaue JSX, Props' },
-                            { Aufgabe: 'Bug-Fixes', 'Bestes Modell': 'Claude Opus 5', Warum: 'Beste Traces' },
-                            { Aufgabe: 'Algorithmus-Design', 'Bestes Modell': 'GPT-5.6', Warum: 'Starkes Reasoning' },
-                            { Aufgabe: 'Codebase-Analyse', 'Bestes Modell': 'Gemini 3.1 Pro', Warum: '2M Token Kontext' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Temperatur-Einstellungen für Code',
-                        intro: 'Kontrolliere Zufälligkeit strategisch:',
-                        items: [
-                            '<strong>Production (T=0,1–0,2):</strong> Deterministisch, sicher, konsistent',
-                            '<strong>Brainstorming (T=0,7–0,9):</strong> Vielfältige Optionen zur Erkundung',
-                            '<strong>Warum wichtig:</strong> Standard 0,7–1,0 falsch für Code'
-                        ]
-                    },
-                    {
-                        type: 'table',
-                        h2: 'Kontext-Fenster pro Modell',
-                        columns: ['Modell', 'Kontext-Fenster', 'Auswirkung'],
-                        rows: [
-                            { Modell: 'GPT-5.6', 'Kontext-Fenster': '128k Token', Auswirkung: '~96.000 Zeilen sichtbar' },
-                            { Modell: 'Claude Opus 5', 'Kontext-Fenster': '1M Token', Auswirkung: 'Besserer Multi-File-Kontext' },
-                            { Modell: 'Gemini 3.1 Pro', 'Kontext-Fenster': '2M Token', Auswirkung: 'Vollständige Codebase-Analyse' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Chain-of-Thought für Debugging',
-                        intro: 'Bitte das Modell, vor der Antwort zu denken:',
-                        items: [
-                            'Trace Ausführung Schritt für Schritt vor Code-Produktion',
-                            'Identifiziere genau wo Logik bricht',
-                            'Machen Fehler korrigierbar, nicht komplette Neugenerierung nötig'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Die Sicherheitskrise: 45% Schwachstellen-Quote',
-                        intro: 'Drei kritische Fehlermodi:',
-                        items: [
-                            '<strong>Halluzinierte Abhängigkeiten:</strong> 20% schlagen nicht-existente Pakete vor',
-                            '<strong>Unsichere Implementierungen:</strong> SQL-Injection, schwache Krypto',
-                            '<strong>Fehlende Edge Cases:</strong> Keine Null-Checks, unbehandelte Exceptions'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Code-Qualität & Sicherheits-Statistiken',
-                        intro: 'Kritische Forschungsergebnisse:',
-                        items: [
-                            '<strong>45% des KI-generierten Codes enthält Schwachstellen</strong> (Veracode 2025)',
-                            '20% empfehlen halluzinierte Paketnamen',
-                            '30–75% schneller — aber Sicherheitsüberprüfung vor Deploy erforderlich'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '5 häufige Fehler zu vermeiden',
-                        intro: '',
-                        items: [
-                            '1. KI-Output als produktionsreif behandeln (immer überprüfen & linten)',
-                            '2. Vage Prompts (spezifische JWT+bcrypt-Spezifikation besser)',
-                            '3. Temperatur ignorieren (0,7–1,0 Standard falsch für Code)',
-                            '4. Halluzinierte Pakete akzeptieren (PyPI/npm erst überprüfen)',
-                            '5. Keinen bestehenden Code-Kontext geben (KI braucht Muster)'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Workflow: Besserer Code mit KI',
-                        intro: '5–7 schrittiger systematischer Ansatz:',
-                        items: [
-                            '1. Rolle und Constraints upfront definieren (keine neuen Pakete)',
-                            '2. Prompt strukturieren: Rolle → Ziel → Constraints → Format → Edge Cases',
-                            '3. CoT für Debugging verwenden: "Trace Schritt für Schritt"',
-                            '4. T=0,1–0,2 für Production Code in jeder Session setzen',
-                            '5. Security-Linter + Multi-Modell-Check vor Deploy durchführen'
-                        ]
-                    },
-                    {
-                        type: 'faq',
-                        h2: 'Wichtige FAQs',
-                        faqs: [
+                        "type": "table",
+                        "h2": "Modellvergleich für Programmieraufgaben",
+                        "columns": [
+                            "Aufgabe",
+                            "Zuerst testen",
+                            "Warum"
+                        ],
+                        "rows": [
                             {
-                                q: 'Was ist das beste KI-Modell für Code 2026?',
-                                a: 'Claude Opus 5 (Backend, Debugging), GPT-5.6 (Algorithmen), Gemini 3.1 Pro (große Codebases), Llama 3.1 8B (lokal/privat).'
+                                "Aufgabe": "React-Komponenten",
+                                "Zuerst testen": "Claude Opus 5.5",
+                                "Warum": "Von Anthropic für agentisches Coding gedacht"
                             },
                             {
-                                q: 'Ist KI-generierter Code sicher zum Bereitstellen?',
-                                a: 'Nein. 45% enthält Schwachstellen. Immer überprüfen, linten und mit Multi-Modell-Vergleich prüfen.'
+                                "Aufgabe": "Bug-Fixes",
+                                "Zuerst testen": "Claude Opus 5.5",
+                                "Warum": "Gut beim Verfolgen eines Fehlers über mehrere Dateien"
                             },
                             {
-                                q: 'Wie viel schneller mit KI-Codierungs-Tools?',
-                                a: '126% mehr Projekte/Woche in Studien, aber aufgaben-abhängig. Komplexe Integration dauert 19% länger.'
+                                "Aufgabe": "Algorithmus-Design",
+                                "Zuerst testen": "GPT-6.3 Astra",
+                                "Warum": "OpenAI-Flaggschiff für komplexes Reasoning"
+                            },
+                            {
+                                "Aufgabe": "Codebase-Analyse",
+                                "Zuerst testen": "Gemini 4 Carbon",
+                                "Warum": "Context Window von 1M Tokens"
                             }
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: 'Regionale Variationen & Compliance',
-                        intro: 'Drei Schlüsselstrategien:',
-                        items: [
-                            '<strong>EU (DSGVO):</strong> Mistral AI, lokales Ollama, null Daten-Ausstrom',
-                            '<strong>China (PIPL):</strong> Qwen 3, DeepSeek V3, nur On-Premise',
-                            '<strong>Japan (METI):</strong> Llama 3.1 8B lokal, Datenschutz kritisch'
+                        "type": "list",
+                        "h2": "Temperatur-Einstellungen für Code",
+                        "intro": "Kontrolliere Zufälligkeit strategisch:",
+                        "items": [
+                            "Mehrere aktuelle Modelle lehnen Temperature ab oder ignorieren sie; wo ein Modell den Wert noch annimmt, halten Sie ihn für Code niedrig (0,1–0,2)",
+                            "Annehmen, jedes Modell habe eine Temperature-Einstellung — Mehrere aktuelle Modelle lehnen sie ab oder ignorieren sie. Wo sie wirkt, halten Sie sie für Code bei 0,1–0,2; sonst grenzen Sie den Output im Prompt ein."
                         ]
                     },
                     {
-                        type: 'cta',
-                        h2: 'PromptQuorum kostenlos testen',
-                        body: 'Multi-Modell-Vergleich um Halluzinationen vor Deploy zu fangen.',
-                        cta: 'Kostenlos starten',
-                        href: 'https://www.promptquorum.com'
+                        "type": "table",
+                        "h2": "Kontext-Fenster pro Modell",
+                        "columns": [
+                            "Modell",
+                            "Kontext-Fenster",
+                            "Auswirkung"
+                        ],
+                        "rows": [
+                            {
+                                "Modell": "GPT-6.3 Astra",
+                                "Kontext-Fenster": "1.05M Tokens",
+                                "Auswirkung": "Platz für große Aufgaben über mehrere Dateien"
+                            },
+                            {
+                                "Modell": "Claude Opus 5.5",
+                                "Kontext-Fenster": "1M Tokens",
+                                "Auswirkung": "Platz für große Aufgaben über mehrere Dateien"
+                            },
+                            {
+                                "Modell": "Gemini 4 Carbon",
+                                "Kontext-Fenster": "1M Tokens",
+                                "Auswirkung": "Platz für große Aufgaben über mehrere Dateien"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Chain-of-Thought für Debugging",
+                        "intro": "Bitte das Modell, vor der Antwort zu denken:",
+                        "items": [
+                            "Trace Ausführung Schritt für Schritt vor Code-Produktion",
+                            "Identifiziere genau wo Logik bricht",
+                            "Machen Fehler korrigierbar, nicht komplette Neugenerierung nötig"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Sicherheit: Jeden Output prüfen",
+                        "intro": "Drei kritische Fehlermodi:",
+                        "items": [
+                            "<strong>Halluzinierte Abhängigkeiten:</strong> 19,7 % der empfohlenen Pakete in einer Studie mit 16 Modellen",
+                            "<strong>Unsichere Implementierungen:</strong> SQL-Injection, schwache Krypto",
+                            "<strong>Fehlende Edge Cases:</strong> Keine Null-Checks, unbehandelte Exceptions"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Code-Qualität & Sicherheits-Statistiken",
+                        "intro": "Kritische Forschungsergebnisse:",
+                        "items": [
+                            "<strong>Rund 38 % der Aufgaben ohne Sicherheitsvorgaben hatten eine Schwachstelle</strong> (Veracode, Herbst 2026)",
+                            "Halluzinierte Abhängigkeiten: 19,7 % der empfohlenen Pakete in einer Studie mit 16 Modellen",
+                            "55,8 % schneller bei einer Aufgabe; 19 % langsamer bei erfahrenen Entwicklern (METR 2025)"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "5 häufige Fehler zu vermeiden",
+                        "intro": "",
+                        "items": [
+                            "1. KI-Output als produktionsreif behandeln (immer überprüfen & linten)",
+                            "2. Vage Prompts (spezifische JWT+bcrypt-Spezifikation besser)",
+                            "3. Annehmen, Temperature wirke immer (mehrere Modelle lehnen sie ab)",
+                            "4. Halluzinierte Pakete akzeptieren (PyPI/npm erst überprüfen)",
+                            "5. Keinen bestehenden Code-Kontext geben (KI braucht Muster)"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Workflow: Besserer Code mit KI",
+                        "intro": "5–7 schrittiger systematischer Ansatz:",
+                        "items": [
+                            "1. Rolle und Constraints upfront definieren (keine neuen Pakete)",
+                            "2. Prompt strukturieren: Rolle → Ziel → Constraints → Format → Edge Cases",
+                            "3. CoT für Debugging verwenden: \"Trace Schritt für Schritt\"",
+                            "4. Temperature nur bei Modellen setzen, die sie annehmen",
+                            "5. Security-Linter + Multi-Modell-Check vor Deploy durchführen"
+                        ]
+                    },
+                    {
+                        "type": "faq",
+                        "h2": "Wichtige FAQs",
+                        "faqs": [
+                            {
+                                "q": "Was ist das beste KI-Modell für Code 2026?",
+                                "a": "Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon (Cloud); Qwen3 8B (lokal). An eigenen Aufgaben testen."
+                            },
+                            {
+                                "q": "Ist KI-generierter Code sicher zum Bereitstellen?",
+                                "a": "Nein. Jeden KI-Code prüfen, testen und scannen."
+                            },
+                            {
+                                "q": "Wie viel schneller mit KI-Codierungs-Tools?",
+                                "a": "Aufgabenabhängig: von 55,8 % schneller bis 19 % langsamer in zwei Studien."
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Regionale Variationen & Compliance",
+                        "intro": "Drei Schlüsselstrategien:",
+                        "items": [
+                            "<strong>EU (DSGVO):</strong> selbst gehostete Open-Weight-Modelle; die DSGVO gilt weiter",
+                            "<strong>China:</strong> Qwen3.8, DeepSeek-V4; Vorschriften prüfen",
+                            "<strong>Japan:</strong> lokales Modell über Ollama, Prompts bleiben intern"
+                        ]
+                    },
+                    {
+                        "type": "cta",
+                        "h2": "PromptQuorum kostenlos testen",
+                        "body": "Multi-Modell-Vergleich um Halluzinationen vor Deploy zu fangen.",
+                        "cta": "Kostenlos starten",
+                        "href": "https://www.promptquorum.com"
                     }
                 ]
             },
             fr: {
-                title: 'Comment écrire un meilleur code avec l\'IA: Prompts, modèles et sécurité 2026',
-                slides: [
+                "title": "Comment écrire un meilleur code avec l'IA: Prompts, modèles et sécurité 2026",
+                "slides": [
                     {
-                        type: 'title',
-                        h1: 'Écrire un meilleur code\navec l\'IA',
-                        subtitle: 'Maîtrise des prompts structurés, sélection de modèles et workflows de sécurité',
-                        link: 'https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=fr'
+                        "type": "title",
+                        "h1": "Écrire un meilleur code\navec l'IA",
+                        "subtitle": "Maîtrise des prompts structurés, sélection de modèles et workflows de sécurité",
+                        "link": "https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=fr"
                     },
                     {
-                        type: 'list',
-                        h2: 'Prompts structurés: La fondation',
-                        intro: '5 éléments critiques pour un meilleur code:',
-                        items: [
-                            '<strong>Rôle:</strong> "Tu es un ingénieur backend Python senior"',
-                            '<strong>Objectif:</strong> Quelle tâche spécifique accomplir',
-                            '<strong>Contraintes:</strong> Bibliothèques, frameworks et limitations',
-                            '<strong>Format de sortie:</strong> "Retourne seulement du code, pas d\'explication"'
+                        "type": "list",
+                        "h2": "Prompts structurés: La fondation",
+                        "intro": "5 éléments critiques pour un meilleur code:",
+                        "items": [
+                            "<strong>Rôle:</strong> \"Tu es un ingénieur backend Python senior\"",
+                            "<strong>Objectif:</strong> Quelle tâche spécifique accomplir",
+                            "<strong>Contraintes:</strong> Bibliothèques, frameworks et limitations",
+                            "<strong>Format de sortie:</strong> \"Retourne seulement du code, pas d'explication\""
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: 'Structure de prompt en 5 étapes',
-                        intro: '',
-                        items: [
-                            '1. Définir ton rôle et ton niveau d\'expertise',
-                            '2. Énoncer l\'objectif clairement (ce qu\'il faut construire)',
-                            '3. Spécifier les contraintes (frameworks, bibliothèques)',
-                            '4. Définir le format de sortie (code uniquement avec commentaires)',
-                            '5. Lister les cas limites à traiter (valeurs nulles, erreurs)'
+                        "type": "list",
+                        "h2": "Structure de prompt en 5 étapes",
+                        "intro": "",
+                        "items": [
+                            "1. Définir ton rôle et ton niveau d'expertise",
+                            "2. Énoncer l'objectif clairement (ce qu'il faut construire)",
+                            "3. Spécifier les contraintes (frameworks, bibliothèques)",
+                            "4. Définir le format de sortie (code uniquement avec commentaires)",
+                            "5. Lister les cas limites à traiter (valeurs nulles, erreurs)"
                         ]
                     },
                     {
-                        type: 'table',
-                        h2: 'Comparaison des modèles pour les tâches',
-                        columns: ['Tâche', 'Meilleur modèle', 'Pourquoi'],
-                        rows: [
-                            { Tâche: 'Composants React', 'Meilleur modèle': 'Claude Opus 5', Pourquoi: 'JSX précis, props' },
-                            { Tâche: 'Correction de bugs', 'Meilleur modèle': 'Claude Opus 5', Pourquoi: 'Meilleures traces' },
-                            { Tâche: 'Conception d\'algorithme', 'Meilleur modèle': 'GPT-5.6', Pourquoi: 'Raisonnement fort' },
-                            { Tâche: 'Analyse de codebase', 'Meilleur modèle': 'Gemini 3.1 Pro', Pourquoi: 'Contexte 2M tokens' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Paramètres de température pour code',
-                        intro: 'Contrôle l\'aléatoire stratégiquement:',
-                        items: [
-                            '<strong>Production (T=0,1–0,2):</strong> Déterministe, sûr, cohérent',
-                            '<strong>Brainstorming (T=0,7–0,9):</strong> Options diverses pour exploration',
-                            '<strong>Pourquoi important:</strong> Défaut 0,7–1,0 mauvais pour code'
-                        ]
-                    },
-                    {
-                        type: 'table',
-                        h2: 'Fenêtre de contexte par modèle',
-                        columns: ['Modèle', 'Fenêtre contexte', 'Implication'],
-                        rows: [
-                            { Modèle: 'GPT-5.6', 'Fenêtre contexte': '128k tokens', Implication: '~96.000 lignes visibles' },
-                            { Modèle: 'Claude Opus 5', 'Fenêtre contexte': '1M tokens', Implication: 'Meilleur contexte multi-fichiers' },
-                            { Modèle: 'Gemini 3.1 Pro', 'Fenêtre contexte': '2M tokens', Implication: 'Analyse codebase complète' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Chain-of-Thought pour debug',
-                        intro: 'Demande au modèle de réfléchir avant:',
-                        items: [
-                            'Trace exécution étape par étape avant produire code',
-                            'Identifie exactement où la logique échoue',
-                            'Rend les erreurs corrigeables, pas régénération complète'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'La crise de sécurité: 45% vulnérabilités',
-                        intro: 'Trois modes défaillance critiques:',
-                        items: [
-                            '<strong>Dépendances halluccinées:</strong> 20% suggèrent paquets inexistants',
-                            '<strong>Implémentations non sécurisées:</strong> Injection SQL, faible crypto',
-                            '<strong>Cas limites manquants:</strong> Pas de vérifs null, exceptions'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Qualité code & stats sécurité',
-                        intro: 'Résultats recherche critiques:',
-                        items: [
-                            '<strong>45% du code IA contient vulnérabilités</strong> (Veracode 2025)',
-                            '20% recommandent noms paquets halluccinés',
-                            '30–75% plus rapide — mais révision sécurité avant déploiement'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '5 erreurs courantes à éviter',
-                        intro: '',
-                        items: [
-                            '1. Traiter output IA comme prêt production (toujours vérifier & linter)',
-                            '2. Prompts vagues (spécification JWT+bcrypt mieux)',
-                            '3. Ignorer température (défaut 0,7–1,0 mauvais pour code)',
-                            '4. Accepter paquets halluccinés (vérifier PyPI/npm d\'abord)',
-                            '5. Pas de contexte code existant (IA a besoin de tes patterns)'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Workflow: Meilleur code avec IA',
-                        intro: 'Approche systématique 5–7 étapes:',
-                        items: [
-                            '1. Définir rôle et contraintes d\'avance (pas nouveaux paquets)',
-                            '2. Structurer prompt: Rôle → Objectif → Contraintes → Format → Cas limites',
-                            '3. Utiliser CoT pour debug: "Trace étape par étape"',
-                            '4. Définir T=0,1–0,2 pour code production chaque session',
-                            '5. Lancer linter sécurité + vérification multi-modèle avant déploiement'
-                        ]
-                    },
-                    {
-                        type: 'faq',
-                        h2: 'FAQs essentielles',
-                        faqs: [
+                        "type": "table",
+                        "h2": "Comparaison des modèles pour les tâches",
+                        "columns": [
+                            "Tâche",
+                            "À essayer d'abord",
+                            "Pourquoi"
+                        ],
+                        "rows": [
                             {
-                                q: 'Quel est le meilleur modèle IA pour code 2026?',
-                                a: 'Claude Opus 5 (backend, debug), GPT-5.6 (algorithmes), Gemini 3.1 Pro (grosses codebases), Llama 3.1 8B (local/privé).'
+                                "Tâche": "Composants React",
+                                "À essayer d'abord": "Claude Opus 5.5",
+                                "Pourquoi": "Anthropic le destine au codage agentique"
                             },
                             {
-                                q: 'Le code IA généré est-il sûr à déployer?',
-                                a: 'Non. 45% contient vulnérabilités. Toujours vérifier, linter et vérifier avec comparaison multi-modèle.'
+                                "Tâche": "Correction de bugs",
+                                "À essayer d'abord": "Claude Opus 5.5",
+                                "Pourquoi": "Bon pour suivre une erreur sur plusieurs fichiers"
                             },
                             {
-                                q: 'Combien plus rapide avec outils IA coding?',
-                                a: '126% plus projets/semaine en études, mais dépend tâche. Intégration complexe 19% plus lente.'
+                                "Tâche": "Conception d'algorithme",
+                                "À essayer d'abord": "GPT-6.3 Astra",
+                                "Pourquoi": "Modèle phare d'OpenAI pour raisonner"
+                            },
+                            {
+                                "Tâche": "Analyse de codebase",
+                                "À essayer d'abord": "Gemini 4 Carbon",
+                                "Pourquoi": "Fenêtre de contexte de 1M de tokens"
                             }
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: 'Variations régionales & conformité',
-                        intro: 'Trois stratégies clés:',
-                        items: [
-                            '<strong>UE (RGPD):</strong> Mistral AI, Ollama local, sortie données zéro',
-                            '<strong>Chine (PIPL):</strong> Qwen 3, DeepSeek V3, on-premise uniquement',
-                            '<strong>Japon (METI):</strong> Llama 3.1 8B local, résidence données critique'
+                        "type": "list",
+                        "h2": "Paramètres de température pour code",
+                        "intro": "Contrôle l'aléatoire stratégiquement:",
+                        "items": [
+                            "Plusieurs modèles actuels refusent ou ignorent la température ; si un modèle l'accepte encore, gardez-la basse (0,1–0,2) pour le code",
+                            "Croire que tous les modèles ont une température : plusieurs modèles actuels la refusent ou l'ignorent. Là où elle agit, gardez 0,1–0,2 pour le code ; ailleurs, cadrez la sortie dans le prompt."
                         ]
                     },
                     {
-                        type: 'cta',
-                        h2: 'Essaye PromptQuorum gratuitement',
-                        body: 'Dispatch multi-modèles pour attraper hallucinations avant déploiement.',
-                        cta: 'Commencer gratuit',
-                        href: 'https://www.promptquorum.com'
+                        "type": "table",
+                        "h2": "Fenêtre de contexte par modèle",
+                        "columns": [
+                            "Modèle",
+                            "Fenêtre contexte",
+                            "Implication"
+                        ],
+                        "rows": [
+                            {
+                                "Modèle": "GPT-6.3 Astra",
+                                "Fenêtre contexte": "1.05M de tokens",
+                                "Implication": "De la place pour de grandes tâches multi-fichiers"
+                            },
+                            {
+                                "Modèle": "Claude Opus 5.5",
+                                "Fenêtre contexte": "1M de tokens",
+                                "Implication": "De la place pour de grandes tâches multi-fichiers"
+                            },
+                            {
+                                "Modèle": "Gemini 4 Carbon",
+                                "Fenêtre contexte": "1M de tokens",
+                                "Implication": "De la place pour de grandes tâches multi-fichiers"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Chain-of-Thought pour debug",
+                        "intro": "Demande au modèle de réfléchir avant:",
+                        "items": [
+                            "Trace exécution étape par étape avant produire code",
+                            "Identifie exactement où la logique échoue",
+                            "Rend les erreurs corrigeables, pas régénération complète"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Sécurité : relire chaque sortie",
+                        "intro": "Trois modes défaillance critiques:",
+                        "items": [
+                            "<strong>Dépendances hallucinées :</strong> 19,7 % des paquets recommandés (étude sur 16 modèles)",
+                            "<strong>Implémentations non sécurisées:</strong> Injection SQL, faible crypto",
+                            "<strong>Cas limites manquants:</strong> Pas de vérifs null, exceptions"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Qualité code & stats sécurité",
+                        "intro": "Résultats recherche critiques:",
+                        "items": [
+                            "<strong>Environ 38 % des tâches sans consigne de sécurité avaient une faille</strong> (Veracode, automne 2026)",
+                            "Dépendances hallucinées : 19,7 % des paquets recommandés (étude sur 16 modèles)",
+                            "55,8 % plus vite sur une tâche ; 19 % plus lent pour des développeurs expérimentés (METR 2025)"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "5 erreurs courantes à éviter",
+                        "intro": "",
+                        "items": [
+                            "1. Traiter output IA comme prêt production (toujours vérifier & linter)",
+                            "2. Prompts vagues (spécification JWT+bcrypt mieux)",
+                            "3. Croire que la température agit toujours (plusieurs modèles la refusent)",
+                            "4. Accepter paquets halluccinés (vérifier PyPI/npm d'abord)",
+                            "5. Pas de contexte code existant (IA a besoin de tes patterns)"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Workflow: Meilleur code avec IA",
+                        "intro": "Approche systématique 5–7 étapes:",
+                        "items": [
+                            "1. Définir rôle et contraintes d'avance (pas nouveaux paquets)",
+                            "2. Structurer prompt: Rôle → Objectif → Contraintes → Format → Cas limites",
+                            "3. Utiliser CoT pour debug: \"Trace étape par étape\"",
+                            "4. Ne régler la température que si le modèle l'accepte",
+                            "5. Lancer linter sécurité + vérification multi-modèle avant déploiement"
+                        ]
+                    },
+                    {
+                        "type": "faq",
+                        "h2": "FAQs essentielles",
+                        "faqs": [
+                            {
+                                "q": "Quel est le meilleur modèle IA pour code 2026?",
+                                "a": "Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon (cloud) ; Qwen3 8B (local). Testez sur vos tâches."
+                            },
+                            {
+                                "q": "Le code IA généré est-il sûr à déployer?",
+                                "a": "Non. Relisez, testez et analysez tout code IA."
+                            },
+                            {
+                                "q": "Combien plus rapide avec outils IA coding?",
+                                "a": "Selon la tâche : de 55,8 % plus rapide à 19 % plus lent dans deux études."
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Variations régionales & conformité",
+                        "intro": "Trois stratégies clés:",
+                        "items": [
+                            "<strong>UE (RGPD) :</strong> modèles à poids ouverts auto-hébergés ; le RGPD s'applique toujours",
+                            "<strong>Chine :</strong> Qwen3.8, DeepSeek-V4 ; vérifier les règles",
+                            "<strong>Japon :</strong> modèle local via Ollama, les prompts restent en interne"
+                        ]
+                    },
+                    {
+                        "type": "cta",
+                        "h2": "Essaye PromptQuorum gratuitement",
+                        "body": "Dispatch multi-modèles pour attraper hallucinations avant déploiement.",
+                        "cta": "Commencer gratuit",
+                        "href": "https://www.promptquorum.com"
                     }
                 ]
             },
             ja: {
-                title: 'AIでより良いコードを書く方法：プロンプト、モデル、セキュリティ 2026年',
-                slides: [
+                "title": "AIでより良いコードを書く方法：プロンプト、モデル、セキュリティ 2026年",
+                "slides": [
                     {
-                        type: 'title',
-                        h1: 'AIでより良い\nコードを書く',
-                        subtitle: '構造化プロンプト、モデル選択、セキュリティワークフロー',
-                        link: 'https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=ja'
+                        "type": "title",
+                        "h1": "AIでより良い\nコードを書く",
+                        "subtitle": "構造化プロンプト、モデル選択、セキュリティワークフロー",
+                        "link": "https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=ja"
                     },
                     {
-                        type: 'list',
-                        h2: '構造化プロンプト：基礎',
-                        intro: 'より良いコードのための5つの重要要素:',
-                        items: [
-                            '<strong>ロール:</strong> 「あなたはシニアPythonバックエンドエンジニア」',
-                            '<strong>目的:</strong> 実行する特定のタスク',
-                            '<strong>制約:</strong> ライブラリ、フレームワーク、制限',
-                            '<strong>出力形式:</strong> 「コードのみを返す、説明なし」'
+                        "type": "list",
+                        "h2": "構造化プロンプト：基礎",
+                        "intro": "より良いコードのための5つの重要要素:",
+                        "items": [
+                            "<strong>ロール:</strong> 「あなたはシニアPythonバックエンドエンジニア」",
+                            "<strong>目的:</strong> 実行する特定のタスク",
+                            "<strong>制約:</strong> ライブラリ、フレームワーク、制限",
+                            "<strong>出力形式:</strong> 「コードのみを返す、説明なし」"
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: '5段階プロンプト構造',
-                        intro: '',
-                        items: [
-                            '1. ロールと専門知識を定義する',
-                            '2. 目的を明確に述べる（何を構築するか）',
-                            '3. 制約を指定（フレームワーク、ライブラリ）',
-                            '4. 出力形式を定義（コードのみ、コメント付き）',
-                            '5. 処理するエッジケースをリストアップ（null値、エラー）'
+                        "type": "list",
+                        "h2": "5段階プロンプト構造",
+                        "intro": "",
+                        "items": [
+                            "1. ロールと専門知識を定義する",
+                            "2. 目的を明確に述べる（何を構築するか）",
+                            "3. 制約を指定（フレームワーク、ライブラリ）",
+                            "4. 出力形式を定義（コードのみ、コメント付き）",
+                            "5. 処理するエッジケースをリストアップ（null値、エラー）"
                         ]
                     },
                     {
-                        type: 'table',
-                        h2: 'コーディングタスクのモデル比較',
-                        columns: ['タスク', '最適なモデル', '理由'],
-                        rows: [
-                            { タスク: 'React コンポーネント', '最適なモデル': 'Claude Opus 5', 理由: '正確なJSX、プロップ処理' },
-                            { タスク: 'バグ修正', '最適なモデル': 'Claude Opus 5', 理由: '優れたステップトレース' },
-                            { タスク: 'アルゴリズム設計', '最適なモデル': 'GPT-5.6', 理由: '強力な推論能力' },
-                            { タスク: 'コードベース分析', '最適なモデル': 'Gemini 3.1 Pro', 理由: '2M トークンコンテキスト' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'コード生成の温度設定',
-                        intro: '戦略的にランダム性を制御：',
-                        items: [
-                            '<strong>本番環境（T=0.1–0.2）:</strong> 決定論的、安全、一貫性',
-                            '<strong>ブレーンストーミング（T=0.7–0.9）:</strong> 多様なオプション',
-                            '<strong>重要な理由:</strong> デフォルト0.7–1.0はコード用に間違い'
-                        ]
-                    },
-                    {
-                        type: 'table',
-                        h2: 'モデル別のコンテキストウィンドウ',
-                        columns: ['モデル', 'コンテキストウィンドウ', '意味'],
-                        rows: [
-                            { モデル: 'GPT-5.6', 'コンテキストウィンドウ': '128k トークン', 意味: '約96,000行表示' },
-                            { モデル: 'Claude Opus 5', 'コンテキストウィンドウ': '1M トークン', 意味: 'マルチファイルコンテキスト' },
-                            { モデル: 'Gemini 3.1 Pro', 'コンテキストウィンドウ': '2M トークン', 意味: 'コードベース全体分析' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'デバッグ用Chain-of-Thought',
-                        intro: '回答前にモデルに考えさせる：',
-                        items: [
-                            'コード生成前に実行をステップバイステップでトレース',
-                            'ロジックが正確に どこで破綻するかを特定',
-                            'エラーを修正可能にする、完全な再生成は不要'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'セキュリティの危機：45%脆弱性率',
-                        intro: '3つの重大な失敗モード：',
-                        items: [
-                            '<strong>ハルシネーション依存関係:</strong> 20%が存在しないパッケージを提案',
-                            '<strong>不安全な実装:</strong> SQLインジェクション、弱い暗号化',
-                            '<strong>欠落したエッジケース:</strong> nullチェックなし、ハンドルされない例外'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'コード品質とセキュリティ統計',
-                        intro: '重要な研究結果：',
-                        items: [
-                            '<strong>AI生成コードの45%に脆弱性を含む</strong> (Veracode 2025)',
-                            '20%がハルシネーション名を推奨',
-                            '30–75%高速化 — ただしデプロイ前にセキュリティ確認が必須'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '5つの一般的な誤りを回避',
-                        intro: '',
-                        items: [
-                            '1. AI出力を本番環境対応と扱う（常に確認＆リント）',
-                            '2. 曖昧なプロンプト（詳細なJWT+bcrypt仕様が優先）',
-                            '3. 温度を無視（デフォルト0.7–1.0はコード用に間違い）',
-                            '4. ハルシネーションパッケージを受け入れる（PyPI/npm先に確認）',
-                            '5. 既存コード文脈を提供しない（AIはパターンを見る必要がある）'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'ワークフロー：AIでより良いコード',
-                        intro: '5～7ステップの体系的アプローチ：',
-                        items: [
-                            '1. ロールと制約を事前に定義（新しいパッケージなし）',
-                            '2. プロンプト構造化：ロール→目的→制約→形式→エッジケース',
-                            '3. デバッグにCoTを使用：「ステップバイステップでトレース」',
-                            '4. 毎セッションT=0.1–0.2を本番コード用に設定',
-                            '5. セキュリティリント＋マルチモデルチェック実行、デプロイ前'
-                        ]
-                    },
-                    {
-                        type: 'faq',
-                        h2: '重要なFAQ',
-                        faqs: [
+                        "type": "table",
+                        "h2": "コーディングタスクのモデル比較",
+                        "columns": [
+                            "タスク",
+                            "まず試すモデル",
+                            "理由"
+                        ],
+                        "rows": [
                             {
-                                q: '2026年のコード用最適AIモデルは？',
-                                a: 'Claude Opus 5（バックエンド、デバッグ）、GPT-5.6（アルゴリズム）、Gemini 3.1 Pro（大規模コードベース）、Llama 3.1 8B（ローカル/プライベート）。'
+                                "タスク": "React コンポーネント",
+                                "まず試すモデル": "Claude Opus 5.5",
+                                "理由": "Anthropicがエージェント型コーディング向けと説明"
                             },
                             {
-                                q: 'AI生成コードはデプロイ安全？',
-                                a: 'いいえ。45%に脆弱性。常に確認、リント、マルチモデル検証を実施。'
+                                "タスク": "バグ修正",
+                                "まず試すモデル": "Claude Opus 5.5",
+                                "理由": "複数ファイルにまたがる不具合の追跡向き"
                             },
                             {
-                                q: 'AIコーディングツールはどの程度高速化？',
-                                a: '研究では週あたり126%多くプロジェクト完了。ただしタスク依存。'
+                                "タスク": "アルゴリズム設計",
+                                "まず試すモデル": "GPT-6.3 Astra",
+                                "理由": "複雑な推論向けのOpenAI主力モデル"
+                            },
+                            {
+                                "タスク": "コードベース分析",
+                                "まず試すモデル": "Gemini 4 Carbon",
+                                "理由": "100万トークンのコンテキストウィンドウ"
                             }
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: '地域別バリエーションとコンプライアンス',
-                        intro: '3つの主要戦略：',
-                        items: [
-                            '<strong>EU（GDPR）:</strong> Mistral AI、ローカルOllama、ゼロデータ流出',
-                            '<strong>中国（PIPL）:</strong> Qwen 3、DeepSeek V3、オンプレミスのみ',
-                            '<strong>日本（METI）:</strong> Llama 3.1 8B ローカル、データレジデンシー重要'
+                        "type": "list",
+                        "h2": "コード生成の温度設定",
+                        "intro": "戦略的にランダム性を制御：",
+                        "items": [
+                            "現行の複数のモデルはTemperatureを拒否または無視します。まだ指定できるモデルでは、コード用に低め（0.1～0.2）にします",
+                            "どのモデルにもTemperatureがあると思い込む： 現行の複数のモデルは拒否または無視します。効くモデルではコード用に0.1～0.2、それ以外はプロンプトで出力を絞ります。"
                         ]
                     },
                     {
-                        type: 'cta',
-                        h2: 'PromptQuorumを無料で試す',
-                        body: 'マルチモデルディスパッチでハルシネーション検出、デプロイ前。',
-                        cta: '無料開始',
-                        href: 'https://www.promptquorum.com'
+                        "type": "table",
+                        "h2": "モデル別のコンテキストウィンドウ",
+                        "columns": [
+                            "モデル",
+                            "コンテキストウィンドウ",
+                            "意味"
+                        ],
+                        "rows": [
+                            {
+                                "モデル": "GPT-6.3 Astra",
+                                "コンテキストウィンドウ": "1.05M トークン",
+                                "意味": "複数ファイルの大きな作業に対応"
+                            },
+                            {
+                                "モデル": "Claude Opus 5.5",
+                                "コンテキストウィンドウ": "1M トークン",
+                                "意味": "複数ファイルの大きな作業に対応"
+                            },
+                            {
+                                "モデル": "Gemini 4 Carbon",
+                                "コンテキストウィンドウ": "1M トークン",
+                                "意味": "複数ファイルの大きな作業に対応"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "デバッグ用Chain-of-Thought",
+                        "intro": "回答前にモデルに考えさせる：",
+                        "items": [
+                            "コード生成前に実行をステップバイステップでトレース",
+                            "ロジックが正確に どこで破綻するかを特定",
+                            "エラーを修正可能にする、完全な再生成は不要"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "セキュリティ：すべての出力を確認",
+                        "intro": "3つの重大な失敗モード：",
+                        "items": [
+                            "<strong>架空の依存関係：</strong>16モデルの研究で推奨パッケージの19.7%",
+                            "<strong>不安全な実装:</strong> SQLインジェクション、弱い暗号化",
+                            "<strong>欠落したエッジケース:</strong> nullチェックなし、ハンドルされない例外"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "コード品質とセキュリティ統計",
+                        "intro": "重要な研究結果：",
+                        "items": [
+                            "<strong>セキュリティ指示のないタスクの約38%に脆弱性</strong>（Veracode、2026年秋）",
+                            "架空の依存関係：16モデルの研究で推奨パッケージの19.7%",
+                            "ある課題で55.8%高速化、経験者では19%遅延（METR 2025）"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "5つの一般的な誤りを回避",
+                        "intro": "",
+                        "items": [
+                            "1. AI出力を本番環境対応と扱う（常に確認＆リント）",
+                            "2. 曖昧なプロンプト（詳細なJWT+bcrypt仕様が優先）",
+                            "3. Temperatureが必ず効くと思い込む（拒否するモデルあり）",
+                            "4. ハルシネーションパッケージを受け入れる（PyPI/npm先に確認）",
+                            "5. 既存コード文脈を提供しない（AIはパターンを見る必要がある）"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "ワークフロー：AIでより良いコード",
+                        "intro": "5～7ステップの体系的アプローチ：",
+                        "items": [
+                            "1. ロールと制約を事前に定義（新しいパッケージなし）",
+                            "2. プロンプト構造化：ロール→目的→制約→形式→エッジケース",
+                            "3. デバッグにCoTを使用：「ステップバイステップでトレース」",
+                            "4. 指定できるモデルでのみTemperatureを設定",
+                            "5. セキュリティリント＋マルチモデルチェック実行、デプロイ前"
+                        ]
+                    },
+                    {
+                        "type": "faq",
+                        "h2": "重要なFAQ",
+                        "faqs": [
+                            {
+                                "q": "2026年のコード用最適AIモデルは？",
+                                "a": "Claude Opus 5.5、GPT-6.3 Astra、Gemini 4 Carbon（クラウド）、Qwen3 8B（ローカル）。自分のタスクで試す。"
+                            },
+                            {
+                                "q": "AI生成コードはデプロイ安全？",
+                                "a": "いいえ。すべてのAIコードをレビュー、テスト、スキャンする。"
+                            },
+                            {
+                                "q": "AIコーディングツールはどの程度高速化？",
+                                "a": "タスク次第：2つの研究で55.8%高速化から19%遅延まで。"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "地域別バリエーションとコンプライアンス",
+                        "intro": "3つの主要戦略：",
+                        "items": [
+                            "<strong>EU（GDPR）：</strong>自社ホストのオープンウェイトモデル。GDPRは引き続き適用",
+                            "<strong>中国：</strong>Qwen3.8、DeepSeek-V4。適用法令を確認",
+                            "<strong>日本：</strong>Ollamaのローカルモデルでプロンプトを社内に保持"
+                        ]
+                    },
+                    {
+                        "type": "cta",
+                        "h2": "PromptQuorumを無料で試す",
+                        "body": "マルチモデルディスパッチでハルシネーション検出、デプロイ前。",
+                        "cta": "無料開始",
+                        "href": "https://www.promptquorum.com"
                     }
                 ]
             },
             zh: {
-                title: '如何用AI写出更好的代码：提示词、模型和安全2026年',
-                slides: [
+                "title": "如何用AI写出更好的代码：提示词、模型和安全2026年",
+                "slides": [
                     {
-                        type: 'title',
-                        h1: '用AI写出\n更好的代码',
-                        subtitle: '掌握结构化提示词、模型选择和安全工作流',
-                        link: 'https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=zh'
+                        "type": "title",
+                        "h1": "用AI写出\n更好的代码",
+                        "subtitle": "掌握结构化提示词、模型选择和安全工作流",
+                        "link": "https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=zh"
                     },
                     {
-                        type: 'list',
-                        h2: '结构化提示词：基础',
-                        intro: '更好代码的5个关键要素：',
-                        items: [
-                            '<strong>角色：</strong> "你是资深Python后端工程师"',
-                            '<strong>目标：</strong> 要执行的具体任务',
-                            '<strong>约束：</strong> 库、框架和限制',
-                            '<strong>输出格式：</strong> "仅返回代码，无解释"'
+                        "type": "list",
+                        "h2": "结构化提示词：基础",
+                        "intro": "更好代码的5个关键要素：",
+                        "items": [
+                            "<strong>角色：</strong> \"你是资深Python后端工程师\"",
+                            "<strong>目标：</strong> 要执行的具体任务",
+                            "<strong>约束：</strong> 库、框架和限制",
+                            "<strong>输出格式：</strong> \"仅返回代码，无解释\""
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: '5步提示词结构',
-                        intro: '',
-                        items: [
-                            '1. 定义角色和专业水平',
-                            '2. 明确陈述目标（要构建什么）',
-                            '3. 指定约束（框架、库）',
-                            '4. 定义输出格式（仅代码带注释）',
-                            '5. 列出边界情况（null值、错误）'
+                        "type": "list",
+                        "h2": "5步提示词结构",
+                        "intro": "",
+                        "items": [
+                            "1. 定义角色和专业水平",
+                            "2. 明确陈述目标（要构建什么）",
+                            "3. 指定约束（框架、库）",
+                            "4. 定义输出格式（仅代码带注释）",
+                            "5. 列出边界情况（null值、错误）"
                         ]
                     },
                     {
-                        type: 'table',
-                        h2: '编程任务的模型比较',
-                        columns: ['任务', '最优模型', '原因'],
-                        rows: [
-                            { 任务: 'React组件', '最优模型': 'Claude Opus 5', 原因: '精准JSX、Props处理' },
-                            { 任务: 'Bug修复', '最优模型': 'Claude Opus 5', 原因: '优秀的步骤追踪' },
-                            { 任务: '算法设计', '最优模型': 'GPT-5.6', 原因: '强大推理能力' },
-                            { 任务: '代码库分析', '最优模型': 'Gemini 3.1 Pro', 原因: '2M token上下文' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '代码生成温度设置',
-                        intro: '战略性控制随机性：',
-                        items: [
-                            '<strong>生产环境（T=0.1–0.2）:</strong> 确定性、安全、一致',
-                            '<strong>头脑风暴（T=0.7–0.9）:</strong> 多样化选项供探索',
-                            '<strong>为什么重要：</strong> 默认0.7–1.0对代码错误'
-                        ]
-                    },
-                    {
-                        type: 'table',
-                        h2: '模型的上下文窗口',
-                        columns: ['模型', '上下文窗口', '意义'],
-                        rows: [
-                            { 模型: 'GPT-5.6', '上下文窗口': '128k tokens', 意义: '约96,000行可见' },
-                            { 模型: 'Claude Opus 5', '上下文窗口': '1M tokens', 意义: '更好的多文件上下文' },
-                            { 模型: 'Gemini 3.1 Pro', '上下文窗口': '2M tokens', 意义: '完整代码库分析' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '调试的思路链',
-                        intro: '在回答前让模型思考：',
-                        items: [
-                            '在生成代码前逐步追踪执行',
-                            '精确识别逻辑在哪里破裂',
-                            '使错误可修复，无需完全重新生成'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '安全危机：45%漏洞率',
-                        intro: '三种严重失败模式：',
-                        items: [
-                            '<strong>幻觉依赖：</strong> 20%建议不存在的包',
-                            '<strong>不安全实现：</strong> SQL注入、弱加密',
-                            '<strong>遗漏边界情况：</strong> 无null检查、未处理异常'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '代码质量和安全统计',
-                        intro: '关键研究发现：',
-                        items: [
-                            '<strong>45%的AI生成代码含有漏洞</strong> (Veracode 2025)',
-                            '20%建议虚构包名',
-                            '快30–75% — 但部署前需要安全检查'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '5个常见错误要避免',
-                        intro: '',
-                        items: [
-                            '1. 把AI输出当作生产就绪（总是检查和清理）',
-                            '2. 模糊提示词（详细JWT+bcrypt规范更好）',
-                            '3. 忽视温度（默认0.7–1.0对代码错误）',
-                            '4. 接受虚构包（先在PyPI/npm验证）',
-                            '5. 不提供现有代码背景（AI需要看模式）'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '工作流：用AI写更好代码',
-                        intro: '5–7步系统化方法：',
-                        items: [
-                            '1. 提前定义角色和约束（无新包）',
-                            '2. 结构化提示词：角色→目标→约束→格式→边界',
-                            '3. 调试用CoT："逐步追踪"',
-                            '4. 每次设定T=0.1–0.2用于生产代码',
-                            '5. 部署前运行安全清理器+多模型验证'
-                        ]
-                    },
-                    {
-                        type: 'faq',
-                        h2: '关键FAQ',
-                        faqs: [
+                        "type": "table",
+                        "h2": "编程任务的模型比较",
+                        "columns": [
+                            "任务",
+                            "建议先试",
+                            "原因"
+                        ],
+                        "rows": [
                             {
-                                q: '2026年最好的AI代码模型是什么？',
-                                a: 'Claude Opus 5（后端、调试）、GPT-5.6（算法）、Gemini 3.1 Pro（大型代码库）、Llama 3.1 8B（本地/隐私）。'
+                                "任务": "React组件",
+                                "建议先试": "Claude Opus 5.5",
+                                "原因": "Anthropic定位于代理式编程"
                             },
                             {
-                                q: 'AI生成代码能直接部署吗？',
-                                a: '不能。45%含有漏洞。总是检查、清理和多模型验证。'
+                                "任务": "Bug修复",
+                                "建议先试": "Claude Opus 5.5",
+                                "原因": "适合跨多个文件追踪问题"
                             },
                             {
-                                q: 'AI编码工具能快多少？',
-                                a: '研究显示每周多完成126%项目。但取决于任务类型。'
+                                "任务": "算法设计",
+                                "建议先试": "GPT-6.3 Astra",
+                                "原因": "OpenAI面向复杂推理的旗舰"
+                            },
+                            {
+                                "任务": "代码库分析",
+                                "建议先试": "Gemini 4 Carbon",
+                                "原因": "100万token上下文窗口"
                             }
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: '地域差异和合规性',
-                        intro: '三个关键策略：',
-                        items: [
-                            '<strong>欧盟（GDPR）:</strong> Mistral AI、本地Ollama、零数据流出',
-                            '<strong>中国（PIPL）:</strong> Qwen 3、DeepSeek V3、仅本地部署',
-                            '<strong>日本（METI）:</strong> 本地Llama 3.1 8B、数据驻留关键'
+                        "type": "list",
+                        "h2": "代码生成温度设置",
+                        "intro": "战略性控制随机性：",
+                        "items": [
+                            "多个现行模型拒绝或忽略温度参数；仍支持的模型写代码时应设低值（0.1–0.2）",
+                            "以为每个模型都有温度设置：多个现行模型拒绝或忽略它。生效时写代码设为0.1–0.2；否则在提示词中限定输出。"
                         ]
                     },
                     {
-                        type: 'cta',
-                        h2: '免费试用PromptQuorum',
-                        body: '多模型分发在部署前发现幻觉和漏洞。',
-                        cta: '免费开始',
-                        href: 'https://www.promptquorum.com'
+                        "type": "table",
+                        "h2": "模型的上下文窗口",
+                        "columns": [
+                            "模型",
+                            "上下文窗口",
+                            "意义"
+                        ],
+                        "rows": [
+                            {
+                                "模型": "GPT-6.3 Astra",
+                                "上下文窗口": "1.05M token",
+                                "意义": "可容纳大型多文件任务"
+                            },
+                            {
+                                "模型": "Claude Opus 5.5",
+                                "上下文窗口": "1M token",
+                                "意义": "可容纳大型多文件任务"
+                            },
+                            {
+                                "模型": "Gemini 4 Carbon",
+                                "上下文窗口": "1M token",
+                                "意义": "可容纳大型多文件任务"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "调试的思路链",
+                        "intro": "在回答前让模型思考：",
+                        "items": [
+                            "在生成代码前逐步追踪执行",
+                            "精确识别逻辑在哪里破裂",
+                            "使错误可修复，无需完全重新生成"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "安全：审查每份输出",
+                        "intro": "三种严重失败模式：",
+                        "items": [
+                            "<strong>幻觉依赖：</strong>16个模型的研究中，19.7%的推荐包是虚构的",
+                            "<strong>不安全实现：</strong> SQL注入、弱加密",
+                            "<strong>遗漏边界情况：</strong> 无null检查、未处理异常"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "代码质量和安全统计",
+                        "intro": "关键研究发现：",
+                        "items": [
+                            "<strong>未给安全指引的任务约38%存在漏洞</strong>（Veracode，2026年秋）",
+                            "幻觉依赖：16个模型的研究中，19.7%的推荐包是虚构的",
+                            "某任务快55.8%；经验丰富者慢19%（METR 2025）"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "5个常见错误要避免",
+                        "intro": "",
+                        "items": [
+                            "1. 把AI输出当作生产就绪（总是检查和清理）",
+                            "2. 模糊提示词（详细JWT+bcrypt规范更好）",
+                            "3. 以为温度总是有效（多个模型拒绝或忽略）",
+                            "4. 接受虚构包（先在PyPI/npm验证）",
+                            "5. 不提供现有代码背景（AI需要看模式）"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "工作流：用AI写更好代码",
+                        "intro": "5–7步系统化方法：",
+                        "items": [
+                            "1. 提前定义角色和约束（无新包）",
+                            "2. 结构化提示词：角色→目标→约束→格式→边界",
+                            "3. 调试用CoT：\"逐步追踪\"",
+                            "4. 仅对支持的模型设置温度",
+                            "5. 部署前运行安全清理器+多模型验证"
+                        ]
+                    },
+                    {
+                        "type": "faq",
+                        "h2": "关键FAQ",
+                        "faqs": [
+                            {
+                                "q": "2026年最好的AI代码模型是什么？",
+                                "a": "云端：Claude Opus 5.5、GPT-6.3 Astra、Gemini 4 Carbon；本地：Qwen3 8B。用自己的任务测试。"
+                            },
+                            {
+                                "q": "AI生成代码能直接部署吗？",
+                                "a": "不能。所有AI代码都要审查、测试和扫描。"
+                            },
+                            {
+                                "q": "AI编码工具能快多少？",
+                                "a": "取决于任务：两项研究中从快55.8%到慢19%。"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "地域差异和合规性",
+                        "intro": "三个关键策略：",
+                        "items": [
+                            "<strong>欧盟（GDPR）：</strong>自行部署开放权重模型；GDPR仍适用",
+                            "<strong>中国：</strong>Qwen3.8、DeepSeek-V4；确认适用法规",
+                            "<strong>日本：</strong>用Ollama运行本地模型，提示词留在内部"
+                        ]
+                    },
+                    {
+                        "type": "cta",
+                        "h2": "免费试用PromptQuorum",
+                        "body": "多模型分发在部署前发现幻觉和漏洞。",
+                        "cta": "免费开始",
+                        "href": "https://www.promptquorum.com"
                     }
                 ]
             },
             es: {
-                title: 'Escribir mejor código con IA: prompts, modelos y seguridad 2026',
-                slides: [
+                "title": "Escribir mejor código con IA: prompts, modelos y seguridad 2026",
+                "slides": [
                     {
-                        type: 'title',
-                        h1: 'Escribir mejor código\ncon IA',
-                        subtitle: 'Prompts estructurados, selección de modelo y flujos de seguridad',
-                        link: 'https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=es'
+                        "type": "title",
+                        "h1": "Escribir mejor código\ncon IA",
+                        "subtitle": "Prompts estructurados, selección de modelo y flujos de seguridad",
+                        "link": "https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=es"
                     },
                     {
-                        type: 'list',
-                        h2: 'Prompts estructurados: la base',
-                        intro: '5 elementos críticos para mejor código:',
-                        items: [
-                            '<strong>Rol:</strong> "Eres un Senior Python Backend Engineer"',
-                            '<strong>Objetivo:</strong> qué tarea concreta ejecutar',
-                            '<strong>Restricciones:</strong> bibliotecas, frameworks y límites',
-                            '<strong>Formato de salida:</strong> "Devuelve solo código, sin explicación"'
+                        "type": "list",
+                        "h2": "Prompts estructurados: la base",
+                        "intro": "5 elementos críticos para mejor código:",
+                        "items": [
+                            "<strong>Rol:</strong> \"Eres un Senior Python Backend Engineer\"",
+                            "<strong>Objetivo:</strong> qué tarea concreta ejecutar",
+                            "<strong>Restricciones:</strong> bibliotecas, frameworks y límites",
+                            "<strong>Formato de salida:</strong> \"Devuelve solo código, sin explicación\""
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: 'Estructura de prompt en 5 pasos',
-                        intro: '',
-                        items: [
-                            '1. Define tu rol y experiencia',
-                            '2. Enuncia el objetivo con claridad (qué construir)',
-                            '3. Especifica las restricciones (frameworks, bibliotecas)',
-                            '4. Define el formato de salida (solo código con comentarios)',
-                            '5. Enumera los casos límite (valores nulos, errores)'
+                        "type": "list",
+                        "h2": "Estructura de prompt en 5 pasos",
+                        "intro": "",
+                        "items": [
+                            "1. Define tu rol y experiencia",
+                            "2. Enuncia el objetivo con claridad (qué construir)",
+                            "3. Especifica las restricciones (frameworks, bibliotecas)",
+                            "4. Define el formato de salida (solo código con comentarios)",
+                            "5. Enumera los casos límite (valores nulos, errores)"
                         ]
                     },
                     {
-                        type: 'table',
-                        h2: 'Comparación de modelos para tareas de código',
-                        columns: ['Tarea', 'Mejor modelo', 'Por qué'],
-                        rows: [
-                            { Tarea: 'Componentes React', 'Mejor modelo': 'Claude Opus 5', 'Por qué': 'JSX y props precisos' },
-                            { Tarea: 'Corrección de bugs', 'Mejor modelo': 'Claude Opus 5', 'Por qué': 'Mejores trazas' },
-                            { Tarea: 'Diseño de algoritmos', 'Mejor modelo': 'GPT-5.6', 'Por qué': 'Razonamiento potente' },
-                            { Tarea: 'Análisis de base de código', 'Mejor modelo': 'Gemini 3.1 Pro', 'Por qué': 'Contexto de 2M tokens' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Ajustes de temperatura para código',
-                        intro: 'Controla la aleatoriedad de forma estratégica:',
-                        items: [
-                            '<strong>Producción (T=0,1–0,2):</strong> determinista, seguro, consistente',
-                            '<strong>Lluvia de ideas (T=0,7–0,9):</strong> opciones diversas para explorar',
-                            '<strong>Por qué importa:</strong> el valor por defecto 0,7–1,0 es incorrecto para código'
-                        ]
-                    },
-                    {
-                        type: 'table',
-                        h2: 'Ventana de contexto por modelo',
-                        columns: ['Modelo', 'Ventana de contexto', 'Implicación'],
-                        rows: [
-                            { Modelo: 'GPT-5.6', 'Ventana de contexto': '128k tokens', 'Implicación': '~96.000 líneas visibles' },
-                            { Modelo: 'Claude Opus 5', 'Ventana de contexto': '1M tokens', 'Implicación': 'Mejor contexto multiarchivo' },
-                            { Modelo: 'Gemini 3.1 Pro', 'Ventana de contexto': '2M tokens', 'Implicación': 'Análisis completo de la base de código' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Chain-of-Thought para depuración',
-                        intro: 'Pide al modelo que razone antes de responder:',
-                        items: [
-                            'Traza la ejecución paso a paso antes de producir código',
-                            'Identifica exactamente dónde se rompe la lógica',
-                            'Hace el error corregible sin regenerar toda la salida'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'La crisis de seguridad: 45 % de vulnerabilidades',
-                        intro: 'Tres modos de fallo críticos:',
-                        items: [
-                            '<strong>Dependencias alucinadas:</strong> 20 % sugiere paquetes inexistentes',
-                            '<strong>Implementaciones inseguras:</strong> inyección SQL, criptografía débil',
-                            '<strong>Casos límite ausentes:</strong> sin comprobación de nulos, excepciones sin tratar'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Estadísticas de calidad y seguridad',
-                        intro: 'Hallazgos clave de investigación:',
-                        items: [
-                            '<strong>45 % del código generado por IA contiene vulnerabilidades</strong> (Veracode 2025)',
-                            '20 % recomienda nombres de paquetes alucinados',
-                            '30–75 % más rápido — pero exige revisión de seguridad antes del despliegue'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '5 errores comunes que evitar',
-                        intro: '',
-                        items: [
-                            '1. Tratar la salida de IA como lista para producción (revisa y pasa linter siempre)',
-                            '2. Prompts vagos (mejor especificar JWT + bcrypt)',
-                            '3. Ignorar la temperatura (0,7–1,0 por defecto es incorrecto para código)',
-                            '4. Aceptar paquetes alucinados (verifica antes en PyPI/npm)',
-                            '5. No dar contexto del código existente (la IA necesita tus patrones)'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Flujo de trabajo: mejor código con IA',
-                        intro: 'Enfoque sistemático en 5 pasos:',
-                        items: [
-                            '1. Define rol y restricciones desde el principio (sin paquetes nuevos)',
-                            '2. Estructura el prompt: rol → objetivo → restricciones → formato → casos límite',
-                            '3. Usa CoT para depurar: "traza la ejecución paso a paso"',
-                            '4. Fija T=0,1–0,2 para código de producción en cada sesión',
-                            '5. Pasa linter de seguridad + verificación multimodelo antes del despliegue'
-                        ]
-                    },
-                    {
-                        type: 'faq',
-                        h2: 'Preguntas frecuentes clave',
-                        faqs: [
+                        "type": "table",
+                        "h2": "Comparación de modelos para tareas de código",
+                        "columns": [
+                            "Tarea",
+                            "Probar primero",
+                            "Por qué"
+                        ],
+                        "rows": [
                             {
-                                q: '¿Cuál es el mejor modelo de IA para código en 2026?',
-                                a: 'Claude Opus 5 (backend, depuración), GPT-5.6 (algoritmos), Gemini 3.1 Pro (bases de código grandes), Llama 3.1 8B (local y privado).'
+                                "Tarea": "Componentes React",
+                                "Probar primero": "Claude Opus 5.5",
+                                "Por qué": "Anthropic lo orienta a la programación agéntica"
                             },
                             {
-                                q: '¿Es seguro desplegar código generado por IA?',
-                                a: 'No. El 45 % contiene vulnerabilidades. Revisa siempre, pasa un linter y contrasta con varios modelos.'
+                                "Tarea": "Corrección de bugs",
+                                "Probar primero": "Claude Opus 5.5",
+                                "Por qué": "Bueno siguiendo un error por varios archivos"
                             },
                             {
-                                q: '¿Cuánto más rápido se trabaja con herramientas de IA?',
-                                a: '126 % más proyectos por semana en estudios, pero depende de la tarea: la integración compleja tarda un 19 % más.'
+                                "Tarea": "Diseño de algoritmos",
+                                "Probar primero": "GPT-6.3 Astra",
+                                "Por qué": "Modelo principal de OpenAI para razonar"
+                            },
+                            {
+                                "Tarea": "Análisis de base de código",
+                                "Probar primero": "Gemini 4 Carbon",
+                                "Por qué": "Ventana de contexto de 1M de tokens"
                             }
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: 'Variaciones regionales y cumplimiento',
-                        intro: 'Tres estrategias clave:',
-                        items: [
-                            '<strong>España/UE (RGPD y LOPD-GDD):</strong> Mistral AI, Ollama local, cero salida de datos',
-                            '<strong>China (PIPL):</strong> Qwen 3, DeepSeek V3, solo on-premise',
-                            '<strong>Japón (METI):</strong> Llama 3.1 8B local, residencia de datos crítica'
+                        "type": "list",
+                        "h2": "Ajustes de temperatura para código",
+                        "intro": "Controla la aleatoriedad de forma estratégica:",
+                        "items": [
+                            "Varios modelos actuales rechazan o ignoran la temperatura; si un modelo aún la admite, mantenla baja (0,1–0,2) para código",
+                            "Suponer que todos los modelos tienen temperatura: varios modelos actuales la rechazan o la ignoran. Donde funciona, mantenla en 0,1–0,2 para código; en los demás, acota la salida en el prompt."
                         ]
                     },
                     {
-                        type: 'cta',
-                        h2: 'Prueba PromptQuorum gratis',
-                        body: 'Comparación multimodelo para detectar alucinaciones antes del despliegue.',
-                        cta: 'Empezar gratis',
-                        href: 'https://www.promptquorum.com'
+                        "type": "table",
+                        "h2": "Ventana de contexto por modelo",
+                        "columns": [
+                            "Modelo",
+                            "Ventana de contexto",
+                            "Implicación"
+                        ],
+                        "rows": [
+                            {
+                                "Modelo": "GPT-6.3 Astra",
+                                "Ventana de contexto": "1.05M de tokens",
+                                "Implicación": "Espacio para tareas grandes de varios archivos"
+                            },
+                            {
+                                "Modelo": "Claude Opus 5.5",
+                                "Ventana de contexto": "1M de tokens",
+                                "Implicación": "Espacio para tareas grandes de varios archivos"
+                            },
+                            {
+                                "Modelo": "Gemini 4 Carbon",
+                                "Ventana de contexto": "1M de tokens",
+                                "Implicación": "Espacio para tareas grandes de varios archivos"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Chain-of-Thought para depuración",
+                        "intro": "Pide al modelo que razone antes de responder:",
+                        "items": [
+                            "Traza la ejecución paso a paso antes de producir código",
+                            "Identifica exactamente dónde se rompe la lógica",
+                            "Hace el error corregible sin regenerar toda la salida"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Seguridad: revisa cada resultado",
+                        "intro": "Tres modos de fallo críticos:",
+                        "items": [
+                            "<strong>Dependencias alucinadas:</strong> 19,7 % de los paquetes recomendados (estudio de 16 modelos)",
+                            "<strong>Implementaciones inseguras:</strong> inyección SQL, criptografía débil",
+                            "<strong>Casos límite ausentes:</strong> sin comprobación de nulos, excepciones sin tratar"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Estadísticas de calidad y seguridad",
+                        "intro": "Hallazgos clave de investigación:",
+                        "items": [
+                            "<strong>Cerca del 38 % de las tareas sin indicaciones de seguridad tenía una vulnerabilidad</strong> (Veracode, otoño 2026)",
+                            "Dependencias alucinadas: 19,7 % de los paquetes recomendados (estudio de 16 modelos)",
+                            "55,8 % más rápido en una tarea; 19 % más lento en expertos (METR 2025)"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "5 errores comunes que evitar",
+                        "intro": "",
+                        "items": [
+                            "1. Tratar la salida de IA como lista para producción (revisa y pasa linter siempre)",
+                            "2. Prompts vagos (mejor especificar JWT + bcrypt)",
+                            "3. Suponer que la temperatura siempre funciona (varios modelos la rechazan)",
+                            "4. Aceptar paquetes alucinados (verifica antes en PyPI/npm)",
+                            "5. No dar contexto del código existente (la IA necesita tus patrones)"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Flujo de trabajo: mejor código con IA",
+                        "intro": "Enfoque sistemático en 5 pasos:",
+                        "items": [
+                            "1. Define rol y restricciones desde el principio (sin paquetes nuevos)",
+                            "2. Estructura el prompt: rol → objetivo → restricciones → formato → casos límite",
+                            "3. Usa CoT para depurar: \"traza la ejecución paso a paso\"",
+                            "4. Fija la temperatura solo si el modelo la admite",
+                            "5. Pasa linter de seguridad + verificación multimodelo antes del despliegue"
+                        ]
+                    },
+                    {
+                        "type": "faq",
+                        "h2": "Preguntas frecuentes clave",
+                        "faqs": [
+                            {
+                                "q": "¿Cuál es el mejor modelo de IA para código en 2026?",
+                                "a": "Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon (nube); Qwen3 8B (local). Prueba con tus tareas."
+                            },
+                            {
+                                "q": "¿Es seguro desplegar código generado por IA?",
+                                "a": "No. Revisa, prueba y escanea todo código de IA."
+                            },
+                            {
+                                "q": "¿Cuánto más rápido se trabaja con herramientas de IA?",
+                                "a": "Depende: de 55,8 % más rápido a 19 % más lento en dos estudios."
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Variaciones regionales y cumplimiento",
+                        "intro": "Tres estrategias clave:",
+                        "items": [
+                            "<strong>UE (RGPD):</strong> modelos abiertos autoalojados; el RGPD sigue aplicándose",
+                            "<strong>China:</strong> Qwen3.8, DeepSeek-V4; revisa las normas",
+                            "<strong>Japón:</strong> modelo local con Ollama, los prompts se quedan en casa"
+                        ]
+                    },
+                    {
+                        "type": "cta",
+                        "h2": "Prueba PromptQuorum gratis",
+                        "body": "Comparación multimodelo para detectar alucinaciones antes del despliegue.",
+                        "cta": "Empezar gratis",
+                        "href": "https://www.promptquorum.com"
                     }
                 ]
             },
             pt: {
-                title: 'Escrever código melhor com IA: prompts, modelos e segurança 2026',
-                slides: [
+                "title": "Escrever código melhor com IA: prompts, modelos e segurança 2026",
+                "slides": [
                     {
-                        type: 'title',
-                        h1: 'Escrever código melhor\ncom IA',
-                        subtitle: 'Prompts estruturados, escolha de modelo e fluxos de segurança',
-                        link: 'https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=pt'
+                        "type": "title",
+                        "h1": "Escrever código melhor\ncom IA",
+                        "subtitle": "Prompts estruturados, escolha de modelo e fluxos de segurança",
+                        "link": "https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=pt"
                     },
                     {
-                        type: 'list',
-                        h2: 'Prompts estruturados: a base',
-                        intro: '5 elementos críticos para um código melhor:',
-                        items: [
-                            '<strong>Função:</strong> "Você é um Senior Python Backend Engineer"',
-                            '<strong>Objetivo:</strong> qual tarefa específica executar',
-                            '<strong>Restrições:</strong> bibliotecas, frameworks e limites',
-                            '<strong>Formato de saída:</strong> "Retorne apenas código, sem explicação"'
+                        "type": "list",
+                        "h2": "Prompts estruturados: a base",
+                        "intro": "5 elementos críticos para um código melhor:",
+                        "items": [
+                            "<strong>Função:</strong> \"Você é um Senior Python Backend Engineer\"",
+                            "<strong>Objetivo:</strong> qual tarefa específica executar",
+                            "<strong>Restrições:</strong> bibliotecas, frameworks e limites",
+                            "<strong>Formato de saída:</strong> \"Retorne apenas código, sem explicação\""
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: 'Estrutura de prompt em 5 passos',
-                        intro: '',
-                        items: [
-                            '1. Defina sua função e experiência',
-                            '2. Enuncie o objetivo com clareza (o que construir)',
-                            '3. Especifique as restrições (frameworks, bibliotecas)',
-                            '4. Defina o formato de saída (apenas código com comentários)',
-                            '5. Liste os casos extremos (valores nulos, erros)'
+                        "type": "list",
+                        "h2": "Estrutura de prompt em 5 passos",
+                        "intro": "",
+                        "items": [
+                            "1. Defina sua função e experiência",
+                            "2. Enuncie o objetivo com clareza (o que construir)",
+                            "3. Especifique as restrições (frameworks, bibliotecas)",
+                            "4. Defina o formato de saída (apenas código com comentários)",
+                            "5. Liste os casos extremos (valores nulos, erros)"
                         ]
                     },
                     {
-                        type: 'table',
-                        h2: 'Comparação de modelos para tarefas de código',
-                        columns: ['Tarefa', 'Melhor modelo', 'Por quê'],
-                        rows: [
-                            { Tarefa: 'Componentes React', 'Melhor modelo': 'Claude Opus 5', 'Por quê': 'JSX e props precisos' },
-                            { Tarefa: 'Correção de bugs', 'Melhor modelo': 'Claude Opus 5', 'Por quê': 'Melhores rastreamentos' },
-                            { Tarefa: 'Design de algoritmos', 'Melhor modelo': 'GPT-5.6', 'Por quê': 'Raciocínio forte' },
-                            { Tarefa: 'Análise da base de código', 'Melhor modelo': 'Gemini 3.1 Pro', 'Por quê': 'Contexto de 2M tokens' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Ajustes de temperatura para código',
-                        intro: 'Controle a aleatoriedade de forma estratégica:',
-                        items: [
-                            '<strong>Produção (T=0,1–0,2):</strong> determinístico, seguro, consistente',
-                            '<strong>Brainstorming (T=0,7–0,9):</strong> opções diversas para explorar',
-                            '<strong>Por que importa:</strong> o padrão 0,7–1,0 é errado para código'
-                        ]
-                    },
-                    {
-                        type: 'table',
-                        h2: 'Janela de contexto por modelo',
-                        columns: ['Modelo', 'Janela de contexto', 'Implicação'],
-                        rows: [
-                            { Modelo: 'GPT-5.6', 'Janela de contexto': '128k tokens', 'Implicação': '~96.000 linhas visíveis' },
-                            { Modelo: 'Claude Opus 5', 'Janela de contexto': '1M tokens', 'Implicação': 'Melhor contexto multiarquivo' },
-                            { Modelo: 'Gemini 3.1 Pro', 'Janela de contexto': '2M tokens', 'Implicação': 'Análise completa da base de código' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Chain-of-Thought para depuração',
-                        intro: 'Peça ao modelo que raciocine antes de responder:',
-                        items: [
-                            'Rastreie a execução passo a passo antes de produzir código',
-                            'Identifique exatamente onde a lógica quebra',
-                            'Torna o erro corrigível sem regenerar toda a saída'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'A crise de segurança: 45% de vulnerabilidades',
-                        intro: 'Três modos de falha críticos:',
-                        items: [
-                            '<strong>Dependências alucinadas:</strong> 20% sugerem pacotes inexistentes',
-                            '<strong>Implementações inseguras:</strong> injeção de SQL, criptografia fraca',
-                            '<strong>Casos extremos ausentes:</strong> sem verificação de nulos, exceções não tratadas'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Estatísticas de qualidade e segurança',
-                        intro: 'Principais achados de pesquisa:',
-                        items: [
-                            '<strong>45% do código gerado por IA contém vulnerabilidades</strong> (Veracode 2025)',
-                            '20% recomendam nomes de pacotes alucinados',
-                            '30–75% mais rápido — mas exige revisão de segurança antes do deploy'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '5 erros comuns a evitar',
-                        intro: '',
-                        items: [
-                            '1. Tratar a saída da IA como pronta para produção (sempre revise e rode o linter)',
-                            '2. Prompts vagos (melhor especificar JWT + bcrypt)',
-                            '3. Ignorar a temperatura (o padrão 0,7–1,0 é errado para código)',
-                            '4. Aceitar pacotes alucinados (verifique antes no PyPI/npm)',
-                            '5. Não dar contexto do código existente (a IA precisa dos seus padrões)'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Fluxo de trabalho: código melhor com IA',
-                        intro: 'Abordagem sistemática em 5 passos:',
-                        items: [
-                            '1. Defina função e restrições desde o início (sem pacotes novos)',
-                            '2. Estruture o prompt: função → objetivo → restrições → formato → casos extremos',
-                            '3. Use CoT para depurar: "rastreie a execução passo a passo"',
-                            '4. Defina T=0,1–0,2 para código de produção em toda sessão',
-                            '5. Rode linter de segurança + verificação multimodelo antes do deploy'
-                        ]
-                    },
-                    {
-                        type: 'faq',
-                        h2: 'Perguntas frequentes principais',
-                        faqs: [
+                        "type": "table",
+                        "h2": "Comparação de modelos para tarefas de código",
+                        "columns": [
+                            "Tarefa",
+                            "Testar primeiro",
+                            "Por quê"
+                        ],
+                        "rows": [
                             {
-                                q: 'Qual é o melhor modelo de IA para código em 2026?',
-                                a: 'Claude Opus 5 (backend, depuração), GPT-5.6 (algoritmos), Gemini 3.1 Pro (bases de código grandes), Llama 3.1 8B (local e privado).'
+                                "Tarefa": "Componentes React",
+                                "Testar primeiro": "Claude Opus 5.5",
+                                "Por quê": "A Anthropic o posiciona para programação agêntica"
                             },
                             {
-                                q: 'É seguro fazer deploy de código gerado por IA?',
-                                a: 'Não. 45% contém vulnerabilidades. Sempre revise, rode um linter e confronte com vários modelos.'
+                                "Tarefa": "Correção de bugs",
+                                "Testar primeiro": "Claude Opus 5.5",
+                                "Por quê": "Bom para rastrear um erro por vários arquivos"
                             },
                             {
-                                q: 'Quanto mais rápido se trabalha com ferramentas de IA?',
-                                a: '126% mais projetos por semana em estudos, mas depende da tarefa: integração complexa leva 19% mais tempo.'
+                                "Tarefa": "Design de algoritmos",
+                                "Testar primeiro": "GPT-6.3 Astra",
+                                "Por quê": "Modelo principal da OpenAI para raciocínio"
+                            },
+                            {
+                                "Tarefa": "Análise da base de código",
+                                "Testar primeiro": "Gemini 4 Carbon",
+                                "Por quê": "Janela de contexto de 1M de tokens"
                             }
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: 'Variações regionais e conformidade',
-                        intro: 'Três estratégias principais:',
-                        items: [
-                            '<strong>Brasil (LGPD/ANPD):</strong> Llama 3.1 8B ou Mistral Small via Ollama, zero saída de dados',
-                            '<strong>China (PIPL):</strong> Qwen 3, DeepSeek V3, apenas on-premise',
-                            '<strong>Japão (METI):</strong> Llama 3.1 8B local, residência de dados crítica'
+                        "type": "list",
+                        "h2": "Ajustes de temperatura para código",
+                        "intro": "Controle a aleatoriedade de forma estratégica:",
+                        "items": [
+                            "Vários modelos atuais rejeitam ou ignoram a temperatura; se um modelo ainda a aceita, mantenha-a baixa (0,1–0,2) para código",
+                            "Supor que todo modelo tem temperatura: vários modelos atuais a rejeitam ou ignoram. Onde funciona, mantenha 0,1–0,2 para código; nos demais, delimite a saída no prompt."
                         ]
                     },
                     {
-                        type: 'cta',
-                        h2: 'Teste o PromptQuorum gratuitamente',
-                        body: 'Comparação multimodelo para detectar alucinações antes do deploy.',
-                        cta: 'Começar grátis',
-                        href: 'https://www.promptquorum.com'
+                        "type": "table",
+                        "h2": "Janela de contexto por modelo",
+                        "columns": [
+                            "Modelo",
+                            "Janela de contexto",
+                            "Implicação"
+                        ],
+                        "rows": [
+                            {
+                                "Modelo": "GPT-6.3 Astra",
+                                "Janela de contexto": "1.05M de tokens",
+                                "Implicação": "Espaço para tarefas grandes com vários arquivos"
+                            },
+                            {
+                                "Modelo": "Claude Opus 5.5",
+                                "Janela de contexto": "1M de tokens",
+                                "Implicação": "Espaço para tarefas grandes com vários arquivos"
+                            },
+                            {
+                                "Modelo": "Gemini 4 Carbon",
+                                "Janela de contexto": "1M de tokens",
+                                "Implicação": "Espaço para tarefas grandes com vários arquivos"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Chain-of-Thought para depuração",
+                        "intro": "Peça ao modelo que raciocine antes de responder:",
+                        "items": [
+                            "Rastreie a execução passo a passo antes de produzir código",
+                            "Identifique exatamente onde a lógica quebra",
+                            "Torna o erro corrigível sem regenerar toda a saída"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Segurança: revise cada saída",
+                        "intro": "Três modos de falha críticos:",
+                        "items": [
+                            "<strong>Dependências alucinadas:</strong> 19,7% dos pacotes recomendados (estudo com 16 modelos)",
+                            "<strong>Implementações inseguras:</strong> injeção de SQL, criptografia fraca",
+                            "<strong>Casos extremos ausentes:</strong> sem verificação de nulos, exceções não tratadas"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Estatísticas de qualidade e segurança",
+                        "intro": "Principais achados de pesquisa:",
+                        "items": [
+                            "<strong>Cerca de 38% das tarefas sem orientação de segurança tinham vulnerabilidade</strong> (Veracode, outono 2026)",
+                            "Dependências alucinadas: 19,7% dos pacotes recomendados (estudo com 16 modelos)",
+                            "55,8% mais rápido em uma tarefa; 19% mais lento para experientes (METR 2025)"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "5 erros comuns a evitar",
+                        "intro": "",
+                        "items": [
+                            "1. Tratar a saída da IA como pronta para produção (sempre revise e rode o linter)",
+                            "2. Prompts vagos (melhor especificar JWT + bcrypt)",
+                            "3. Supor que a temperatura sempre funciona (vários modelos a rejeitam)",
+                            "4. Aceitar pacotes alucinados (verifique antes no PyPI/npm)",
+                            "5. Não dar contexto do código existente (a IA precisa dos seus padrões)"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Fluxo de trabalho: código melhor com IA",
+                        "intro": "Abordagem sistemática em 5 passos:",
+                        "items": [
+                            "1. Defina função e restrições desde o início (sem pacotes novos)",
+                            "2. Estruture o prompt: função → objetivo → restrições → formato → casos extremos",
+                            "3. Use CoT para depurar: \"rastreie a execução passo a passo\"",
+                            "4. Defina a temperatura só se o modelo aceitar",
+                            "5. Rode linter de segurança + verificação multimodelo antes do deploy"
+                        ]
+                    },
+                    {
+                        "type": "faq",
+                        "h2": "Perguntas frequentes principais",
+                        "faqs": [
+                            {
+                                "q": "Qual é o melhor modelo de IA para código em 2026?",
+                                "a": "Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon (nuvem); Qwen3 8B (local). Teste nas suas tarefas."
+                            },
+                            {
+                                "q": "É seguro fazer deploy de código gerado por IA?",
+                                "a": "Não. Revise, teste e analise todo código de IA."
+                            },
+                            {
+                                "q": "Quanto mais rápido se trabalha com ferramentas de IA?",
+                                "a": "Depende: de 55,8% mais rápido a 19% mais lento em dois estudos."
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Variações regionais e conformidade",
+                        "intro": "Três estratégias principais:",
+                        "items": [
+                            "<strong>Brasil (LGPD):</strong> avalie inferência local para dados pessoais",
+                            "<strong>China:</strong> Qwen3.8, DeepSeek-V4; verifique as regras",
+                            "<strong>Japão:</strong> modelo local via Ollama mantém os prompts internos"
+                        ]
+                    },
+                    {
+                        "type": "cta",
+                        "h2": "Teste o PromptQuorum gratuitamente",
+                        "body": "Comparação multimodelo para detectar alucinações antes do deploy.",
+                        "cta": "Começar grátis",
+                        "href": "https://www.promptquorum.com"
                     }
                 ]
             },
             ko: {
-                title: 'AI로 더 나은 코드 작성하기: 프롬프트, 모델, 보안 2026',
-                slides: [
+                "title": "AI로 더 나은 코드 작성하기: 프롬프트, 모델, 보안 2026",
+                "slides": [
                     {
-                        type: 'title',
-                        h1: 'AI로 더 나은\n코드 작성하기',
-                        subtitle: '구조화된 프롬프트, 모델 선택, 보안 워크플로',
-                        link: 'https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=ko'
+                        "type": "title",
+                        "h1": "AI로 더 나은\n코드 작성하기",
+                        "subtitle": "구조화된 프롬프트, 모델 선택, 보안 워크플로",
+                        "link": "https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=ko"
                     },
                     {
-                        type: 'list',
-                        h2: '구조화된 프롬프트: 기본기',
-                        intro: '더 나은 코드를 위한 5가지 핵심 요소:',
-                        items: [
-                            '<strong>역할:</strong> "당신은 시니어 Python 백엔드 엔지니어입니다"',
-                            '<strong>목표:</strong> 수행할 구체적인 작업',
-                            '<strong>제약 조건:</strong> 라이브러리, 프레임워크, 한계',
-                            '<strong>출력 형식:</strong> "설명 없이 코드만 반환하세요"'
+                        "type": "list",
+                        "h2": "구조화된 프롬프트: 기본기",
+                        "intro": "더 나은 코드를 위한 5가지 핵심 요소:",
+                        "items": [
+                            "<strong>역할:</strong> \"당신은 시니어 Python 백엔드 엔지니어입니다\"",
+                            "<strong>목표:</strong> 수행할 구체적인 작업",
+                            "<strong>제약 조건:</strong> 라이브러리, 프레임워크, 한계",
+                            "<strong>출력 형식:</strong> \"설명 없이 코드만 반환하세요\""
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: '5단계 프롬프트 구조',
-                        intro: '',
-                        items: [
-                            '1. 역할과 전문성을 정의한다',
-                            '2. 목표를 명확히 진술한다 (무엇을 만들 것인가)',
-                            '3. 제약 조건을 지정한다 (프레임워크, 라이브러리)',
-                            '4. 출력 형식을 정의한다 (주석 포함 코드만)',
-                            '5. 엣지 케이스를 나열한다 (널 값, 오류)'
+                        "type": "list",
+                        "h2": "5단계 프롬프트 구조",
+                        "intro": "",
+                        "items": [
+                            "1. 역할과 전문성을 정의한다",
+                            "2. 목표를 명확히 진술한다 (무엇을 만들 것인가)",
+                            "3. 제약 조건을 지정한다 (프레임워크, 라이브러리)",
+                            "4. 출력 형식을 정의한다 (주석 포함 코드만)",
+                            "5. 엣지 케이스를 나열한다 (널 값, 오류)"
                         ]
                     },
                     {
-                        type: 'table',
-                        h2: '코딩 작업별 모델 비교',
-                        columns: ['작업', '최적 모델', '이유'],
-                        rows: [
-                            { '작업': 'React 컴포넌트', '최적 모델': 'Claude Opus 5', '이유': '정확한 JSX와 props 처리' },
-                            { '작업': '버그 수정', '최적 모델': 'Claude Opus 5', '이유': '뛰어난 단계별 추적' },
-                            { '작업': '알고리즘 설계', '최적 모델': 'GPT-5.6', '이유': '강력한 추론 능력' },
-                            { '작업': '코드베이스 분석', '최적 모델': 'Gemini 3.1 Pro', '이유': '2M 토큰 컨텍스트' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '코드 생성을 위한 Temperature 설정',
-                        intro: '무작위성을 전략적으로 통제하세요:',
-                        items: [
-                            '<strong>프로덕션 (T=0.1–0.2):</strong> 결정적이고 안전하며 일관적',
-                            '<strong>브레인스토밍 (T=0.7–0.9):</strong> 탐색할 다양한 선택지',
-                            '<strong>중요한 이유:</strong> 기본값 0.7–1.0은 코드에 부적합'
-                        ]
-                    },
-                    {
-                        type: 'table',
-                        h2: '모델별 컨텍스트 창',
-                        columns: ['모델', '컨텍스트 창', '의미'],
-                        rows: [
-                            { '모델': 'GPT-5.6', '컨텍스트 창': '128k 토큰', '의미': '약 96,000줄 조회 가능' },
-                            { '모델': 'Claude Opus 5', '컨텍스트 창': '1M 토큰', '의미': '멀티파일 컨텍스트에 유리' },
-                            { '모델': 'Gemini 3.1 Pro', '컨텍스트 창': '2M 토큰', '의미': '전체 코드베이스 분석' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '디버깅을 위한 Chain-of-Thought',
-                        intro: '답변 전에 모델이 추론하도록 요청하세요:',
-                        items: [
-                            '코드를 내놓기 전에 실행을 단계별로 추적하게 한다',
-                            '논리가 깨지는 지점을 정확히 짚어낸다',
-                            '전체 재생성 없이 오류를 수정할 수 있게 된다'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '보안 문제: 45% 취약점 비율',
-                        intro: '세 가지 핵심 실패 유형:',
-                        items: [
-                            '<strong>환각 의존성:</strong> 20% 확률로 존재하지 않는 패키지를 제안',
-                            '<strong>안전하지 않은 구현:</strong> SQL 인젝션, 취약한 암호화',
-                            '<strong>누락된 엣지 케이스:</strong> 널 검사 없음, 처리되지 않은 예외'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '코드 품질 및 보안 통계',
-                        intro: '핵심 연구 결과:',
-                        items: [
-                            '<strong>AI 생성 코드의 45%에 취약점이 존재</strong> (Veracode 2025)',
-                            '20%는 환각된 패키지 이름을 추천',
-                            '30–75% 더 빠르지만 배포 전 보안 검토가 필수'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '피해야 할 5가지 흔한 실수',
-                        intro: '',
-                        items: [
-                            '1. AI 출력을 배포 준비된 코드로 취급 (항상 검토하고 린터 실행)',
-                            '2. 모호한 프롬프트 (JWT + bcrypt처럼 구체적으로 명시)',
-                            '3. Temperature 무시 (기본값 0.7–1.0은 코드에 부적합)',
-                            '4. 환각된 패키지 수용 (PyPI/npm에서 먼저 확인)',
-                            '5. 기존 코드 맥락 미제공 (AI에는 당신의 패턴이 필요)'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '워크플로: AI로 더 나은 코드 작성',
-                        intro: '5단계 체계적 접근법:',
-                        items: [
-                            '1. 역할과 제약 조건을 미리 정의한다 (새 패키지 금지)',
-                            '2. 프롬프트를 구조화한다: 역할 → 목표 → 제약 → 형식 → 엣지 케이스',
-                            '3. 디버깅에는 CoT를 쓴다: "실행을 단계별로 추적하세요"',
-                            '4. 매 세션 프로덕션 코드에는 T=0.1–0.2로 설정한다',
-                            '5. 배포 전 보안 린터와 멀티모델 교차 검증을 실행한다'
-                        ]
-                    },
-                    {
-                        type: 'faq',
-                        h2: '주요 자주 묻는 질문',
-                        faqs: [
+                        "type": "table",
+                        "h2": "코딩 작업별 모델 비교",
+                        "columns": [
+                            "작업",
+                            "먼저 시험할 모델",
+                            "이유"
+                        ],
+                        "rows": [
                             {
-                                q: '2026년 코드 작성에 가장 좋은 AI 모델은?',
-                                a: 'Claude Opus 5(백엔드·디버깅), GPT-5.6(알고리즘), Gemini 3.1 Pro(대규모 코드베이스), Llama 3.1 8B(로컬·프라이버시).'
+                                "작업": "React 컴포넌트",
+                                "먼저 시험할 모델": "Claude Opus 5.5",
+                                "이유": "Anthropic이 에이전트 코딩용으로 소개"
                             },
                             {
-                                q: 'AI가 생성한 코드를 바로 배포해도 안전한가요?',
-                                a: '아니요. 45%에 취약점이 있습니다. 항상 검토하고 린터를 실행하며 여러 모델로 교차 확인하세요.'
+                                "작업": "버그 수정",
+                                "먼저 시험할 모델": "Claude Opus 5.5",
+                                "이유": "여러 파일에 걸친 오류 추적에 적합"
                             },
                             {
-                                q: 'AI 코딩 도구를 쓰면 얼마나 빨라지나요?',
-                                a: '연구에서는 주당 126% 더 많은 프로젝트를 완료했지만 작업에 따라 다릅니다. 복잡한 통합 작업은 19% 더 오래 걸렸습니다.'
+                                "작업": "알고리즘 설계",
+                                "먼저 시험할 모델": "GPT-6.3 Astra",
+                                "이유": "복잡한 추론용 OpenAI 주력 모델"
+                            },
+                            {
+                                "작업": "코드베이스 분석",
+                                "먼저 시험할 모델": "Gemini 4 Carbon",
+                                "이유": "100만 토큰 컨텍스트 창"
                             }
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: '지역별 차이와 컴플라이언스',
-                        intro: '세 가지 핵심 전략:',
-                        items: [
-                            '<strong>한국 (개인정보보호법·PIPA):</strong> Ollama 기반 Llama 3.1 8B 로컬 실행, 외부 전송 없음',
-                            '<strong>중국 (PIPL):</strong> Qwen 3, DeepSeek V3, 온프레미스 전용',
-                            '<strong>EU (GDPR):</strong> Mistral AI, 로컬 Ollama, 데이터 유출 없음'
+                        "type": "list",
+                        "h2": "코드 생성을 위한 Temperature 설정",
+                        "intro": "무작위성을 전략적으로 통제하세요:",
+                        "items": [
+                            "여러 최신 모델은 Temperature를 거부하거나 무시합니다. 아직 지원하는 모델에서는 코드용으로 낮게(0.1–0.2) 설정하십시오",
+                            "모든 모델에 Temperature 설정이 있다고 가정하기: 여러 최신 모델은 거부하거나 무시합니다. 적용되는 모델에서는 코드에 0.1–0.2를 쓰고, 그 외에는 프롬프트로 출력을 제한하십시오."
                         ]
                     },
                     {
-                        type: 'cta',
-                        h2: 'PromptQuorum 무료로 사용해 보기',
-                        body: '배포 전에 환각을 잡아내는 멀티모델 비교.',
-                        cta: '무료로 시작하기',
-                        href: 'https://www.promptquorum.com'
+                        "type": "table",
+                        "h2": "모델별 컨텍스트 창",
+                        "columns": [
+                            "모델",
+                            "컨텍스트 창",
+                            "의미"
+                        ],
+                        "rows": [
+                            {
+                                "모델": "GPT-6.3 Astra",
+                                "컨텍스트 창": "1.05M 토큰",
+                                "의미": "대규모 다중 파일 작업에 여유"
+                            },
+                            {
+                                "모델": "Claude Opus 5.5",
+                                "컨텍스트 창": "1M 토큰",
+                                "의미": "대규모 다중 파일 작업에 여유"
+                            },
+                            {
+                                "모델": "Gemini 4 Carbon",
+                                "컨텍스트 창": "1M 토큰",
+                                "의미": "대규모 다중 파일 작업에 여유"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "디버깅을 위한 Chain-of-Thought",
+                        "intro": "답변 전에 모델이 추론하도록 요청하세요:",
+                        "items": [
+                            "코드를 내놓기 전에 실행을 단계별로 추적하게 한다",
+                            "논리가 깨지는 지점을 정확히 짚어낸다",
+                            "전체 재생성 없이 오류를 수정할 수 있게 된다"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "보안: 모든 출력을 검토",
+                        "intro": "세 가지 핵심 실패 유형:",
+                        "items": [
+                            "<strong>환각 의존성:</strong> 16개 모델 연구에서 추천 패키지의 19.7%",
+                            "<strong>안전하지 않은 구현:</strong> SQL 인젝션, 취약한 암호화",
+                            "<strong>누락된 엣지 케이스:</strong> 널 검사 없음, 처리되지 않은 예외"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "코드 품질 및 보안 통계",
+                        "intro": "핵심 연구 결과:",
+                        "items": [
+                            "<strong>보안 지침 없는 작업의 약 38%에 취약점</strong> (Veracode, 2026년 가을)",
+                            "환각 의존성: 16개 모델 연구에서 추천 패키지의 19.7%",
+                            "한 과제에서 55.8% 단축, 숙련자는 19% 지연 (METR 2025)"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "피해야 할 5가지 흔한 실수",
+                        "intro": "",
+                        "items": [
+                            "1. AI 출력을 배포 준비된 코드로 취급 (항상 검토하고 린터 실행)",
+                            "2. 모호한 프롬프트 (JWT + bcrypt처럼 구체적으로 명시)",
+                            "3. Temperature가 늘 통한다고 가정 (여러 모델이 거부)",
+                            "4. 환각된 패키지 수용 (PyPI/npm에서 먼저 확인)",
+                            "5. 기존 코드 맥락 미제공 (AI에는 당신의 패턴이 필요)"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "워크플로: AI로 더 나은 코드 작성",
+                        "intro": "5단계 체계적 접근법:",
+                        "items": [
+                            "1. 역할과 제약 조건을 미리 정의한다 (새 패키지 금지)",
+                            "2. 프롬프트를 구조화한다: 역할 → 목표 → 제약 → 형식 → 엣지 케이스",
+                            "3. 디버깅에는 CoT를 쓴다: \"실행을 단계별로 추적하세요\"",
+                            "4. 지원하는 모델에서만 Temperature 설정",
+                            "5. 배포 전 보안 린터와 멀티모델 교차 검증을 실행한다"
+                        ]
+                    },
+                    {
+                        "type": "faq",
+                        "h2": "주요 자주 묻는 질문",
+                        "faqs": [
+                            {
+                                "q": "2026년 코드 작성에 가장 좋은 AI 모델은?",
+                                "a": "Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon(클라우드), Qwen3 8B(로컬). 자신의 작업으로 시험."
+                            },
+                            {
+                                "q": "AI가 생성한 코드를 바로 배포해도 안전한가요?",
+                                "a": "아닙니다. 모든 AI 코드를 검토, 테스트, 스캔하십시오."
+                            },
+                            {
+                                "q": "AI 코딩 도구를 쓰면 얼마나 빨라지나요?",
+                                "a": "작업에 따라 다름: 두 연구에서 55.8% 단축부터 19% 지연까지."
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "지역별 차이와 컴플라이언스",
+                        "intro": "세 가지 핵심 전략:",
+                        "items": [
+                            "<strong>EU(GDPR):</strong> 자체 호스팅 오픈 웨이트 모델. GDPR은 계속 적용",
+                            "<strong>중국:</strong> Qwen3.8, DeepSeek-V4. 적용 규정 확인",
+                            "<strong>일본:</strong> Ollama 로컬 모델로 프롬프트를 내부에 유지"
+                        ]
+                    },
+                    {
+                        "type": "cta",
+                        "h2": "PromptQuorum 무료로 사용해 보기",
+                        "body": "배포 전에 환각을 잡아내는 멀티모델 비교.",
+                        "cta": "무료로 시작하기",
+                        "href": "https://www.promptquorum.com"
                     }
                 ]
             },
             ar: {
-                title: 'كتابة كود أفضل بالذكاء الاصطناعي: الموجّهات والنماذج والأمان 2026',
-                slides: [
+                "title": "كتابة كود أفضل بالذكاء الاصطناعي: الموجّهات والنماذج والأمان 2026",
+                "slides": [
                     {
-                        type: 'title',
-                        h1: 'كتابة كود أفضل\nبالذكاء الاصطناعي',
-                        subtitle: 'موجّهات منظمة، واختيار النموذج، وسير عمل أمني',
-                        link: 'https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=ar'
+                        "type": "title",
+                        "h1": "كتابة كود أفضل\nبالذكاء الاصطناعي",
+                        "subtitle": "موجّهات منظمة، واختيار النموذج، وسير عمل أمني",
+                        "link": "https://www.promptquorum.com/prompt-engineering/write-better-code-with-ai?lang=ar"
                     },
                     {
-                        type: 'list',
-                        h2: 'الموجّهات المنظمة: الأساس',
-                        intro: '5 عناصر حاسمة لكود أفضل:',
-                        items: [
-                            '<strong>الدور:</strong> "أنت Senior Python Backend Engineer"',
-                            '<strong>الهدف:</strong> ما المهمة المحددة المطلوب تنفيذها',
-                            '<strong>القيود:</strong> المكتبات والأطر والحدود',
-                            '<strong>تنسيق المخرجات:</strong> "أعد الكود فقط، بدون شرح"'
+                        "type": "list",
+                        "h2": "الموجّهات المنظمة: الأساس",
+                        "intro": "5 عناصر حاسمة لكود أفضل:",
+                        "items": [
+                            "<strong>الدور:</strong> \"أنت Senior Python Backend Engineer\"",
+                            "<strong>الهدف:</strong> ما المهمة المحددة المطلوب تنفيذها",
+                            "<strong>القيود:</strong> المكتبات والأطر والحدود",
+                            "<strong>تنسيق المخرجات:</strong> \"أعد الكود فقط، بدون شرح\""
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: 'بنية الموجّه في 5 خطوات',
-                        intro: '',
-                        items: [
-                            '1. حدّد دورك وخبرتك',
-                            '2. اذكر الهدف بوضوح (ما الذي تبنيه)',
-                            '3. حدّد القيود (الأطر والمكتبات)',
-                            '4. عرّف تنسيق المخرجات (كود فقط مع تعليقات)',
-                            '5. اذكر الحالات الحدية (القيم الفارغة والأخطاء)'
+                        "type": "list",
+                        "h2": "بنية الموجّه في 5 خطوات",
+                        "intro": "",
+                        "items": [
+                            "1. حدّد دورك وخبرتك",
+                            "2. اذكر الهدف بوضوح (ما الذي تبنيه)",
+                            "3. حدّد القيود (الأطر والمكتبات)",
+                            "4. عرّف تنسيق المخرجات (كود فقط مع تعليقات)",
+                            "5. اذكر الحالات الحدية (القيم الفارغة والأخطاء)"
                         ]
                     },
                     {
-                        type: 'table',
-                        h2: 'مقارنة النماذج لمهام البرمجة',
-                        columns: ['المهمة', 'أفضل نموذج', 'السبب'],
-                        rows: [
-                            { 'المهمة': 'مكوّنات React', 'أفضل نموذج': 'Claude Opus 5', 'السبب': 'دقة في JSX والخصائص' },
-                            { 'المهمة': 'إصلاح الأخطاء', 'أفضل نموذج': 'Claude Opus 5', 'السبب': 'أفضل تتبّع خطوة بخطوة' },
-                            { 'المهمة': 'تصميم الخوارزميات', 'أفضل نموذج': 'GPT-5.6', 'السبب': 'استدلال قوي' },
-                            { 'المهمة': 'تحليل قاعدة الكود', 'أفضل نموذج': 'Gemini 3.1 Pro', 'السبب': 'سياق 2M رمز' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'إعدادات Temperature للكود',
-                        intro: 'تحكّم في العشوائية بشكل استراتيجي:',
-                        items: [
-                            '<strong>الإنتاج (T=0.1–0.2):</strong> حتمي وآمن ومتّسق',
-                            '<strong>العصف الذهني (T=0.7–0.9):</strong> خيارات متنوعة للاستكشاف',
-                            '<strong>لماذا يهم:</strong> القيمة الافتراضية 0.7–1.0 غير مناسبة للكود'
-                        ]
-                    },
-                    {
-                        type: 'table',
-                        h2: 'نافذة السياق لكل نموذج',
-                        columns: ['النموذج', 'نافذة السياق', 'المعنى'],
-                        rows: [
-                            { 'النموذج': 'GPT-5.6', 'نافذة السياق': '128k رمز', 'المعنى': 'نحو 96,000 سطر مرئي' },
-                            { 'النموذج': 'Claude Opus 5', 'نافذة السياق': '1M رمز', 'المعنى': 'أفضل لسياق الملفات المتعددة' },
-                            { 'النموذج': 'Gemini 3.1 Pro', 'نافذة السياق': '2M رمز', 'المعنى': 'تحليل كامل لقاعدة الكود' }
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'Chain-of-Thought لتصحيح الأخطاء',
-                        intro: 'اطلب من النموذج أن يستدل قبل الإجابة:',
-                        items: [
-                            'تتبّع التنفيذ خطوة بخطوة قبل إنتاج الكود',
-                            'حدّد بدقة أين ينكسر المنطق',
-                            'يجعل الخطأ قابلًا للتصحيح دون إعادة توليد المخرجات كاملة'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'أزمة الأمان: نسبة ثغرات 45%',
-                        intro: 'ثلاثة أنماط فشل حرجة:',
-                        items: [
-                            '<strong>الاعتماديات المُهلوَسة:</strong> 20% تقترح حزمًا غير موجودة',
-                            '<strong>تنفيذات غير آمنة:</strong> حقن SQL وتشفير ضعيف',
-                            '<strong>حالات حدية مفقودة:</strong> لا فحص للقيم الفارغة، واستثناءات غير معالجة'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'إحصاءات جودة الكود والأمان',
-                        intro: 'أبرز نتائج الأبحاث:',
-                        items: [
-                            '<strong>45% من الكود المولَّد بالذكاء الاصطناعي يحتوي ثغرات</strong> (Veracode 2025)',
-                            '20% توصي بأسماء حزم مُهلوَسة',
-                            'أسرع بنسبة 30–75% — لكن المراجعة الأمنية قبل النشر ضرورية'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: '5 أخطاء شائعة يجب تجنّبها',
-                        intro: '',
-                        items: [
-                            '1. اعتبار مخرجات الذكاء الاصطناعي جاهزة للنشر (راجع وشغّل أداة الفحص دائمًا)',
-                            '2. الموجّهات الغامضة (الأفضل تحديد JWT + bcrypt صراحةً)',
-                            '3. تجاهل Temperature (الافتراضي 0.7–1.0 غير مناسب للكود)',
-                            '4. قبول الحزم المُهلوَسة (تحقّق أولًا من PyPI أو npm)',
-                            '5. عدم تقديم سياق الكود الحالي (النموذج يحتاج أنماطك)'
-                        ]
-                    },
-                    {
-                        type: 'list',
-                        h2: 'سير العمل: كود أفضل بالذكاء الاصطناعي',
-                        intro: 'منهج منظّم من 5 خطوات:',
-                        items: [
-                            '1. عرّف الدور والقيود منذ البداية (بدون حزم جديدة)',
-                            '2. نظّم الموجّه: الدور ← الهدف ← القيود ← التنسيق ← الحالات الحدية',
-                            '3. استخدم CoT للتصحيح: "تتبّع التنفيذ خطوة بخطوة"',
-                            '4. اضبط T=0.1–0.2 لكود الإنتاج في كل جلسة',
-                            '5. شغّل أداة فحص أمني وتحققًا متعدد النماذج قبل النشر'
-                        ]
-                    },
-                    {
-                        type: 'faq',
-                        h2: 'أهم الأسئلة الشائعة',
-                        faqs: [
+                        "type": "table",
+                        "h2": "مقارنة النماذج لمهام البرمجة",
+                        "columns": [
+                            "المهمة",
+                            "جرّب أولاً",
+                            "السبب"
+                        ],
+                        "rows": [
                             {
-                                q: 'ما أفضل نموذج ذكاء اصطناعي لكتابة الكود في 2026؟',
-                                a: 'Claude Opus 5 (الواجهة الخلفية والتصحيح)، وGPT-5.6 (الخوارزميات)، وGemini 3.1 Pro (قواعد الكود الكبيرة)، وLlama 3.1 8B (محليًا وبخصوصية).'
+                                "المهمة": "مكوّنات React",
+                                "جرّب أولاً": "Claude Opus 5.5",
+                                "السبب": "تقدمه Anthropic للبرمجة الوكيلية"
                             },
                             {
-                                q: 'هل نشر الكود المولَّد بالذكاء الاصطناعي مباشرةً آمن؟',
-                                a: 'لا. 45% منه يحتوي ثغرات. راجعه دائمًا، وشغّل أداة فحص أمني، وقارن بين عدة نماذج.'
+                                "المهمة": "إصلاح الأخطاء",
+                                "جرّب أولاً": "Claude Opus 5.5",
+                                "السبب": "جيد في تتبع خطأ عبر عدة ملفات"
                             },
                             {
-                                q: 'كم يزداد الإنتاج بأدوات البرمجة بالذكاء الاصطناعي؟',
-                                a: '126% مشاريع أكثر أسبوعيًا في الدراسات، لكن ذلك يعتمد على المهمة: التكامل المعقّد استغرق وقتًا أطول بنسبة 19%.'
+                                "المهمة": "تصميم الخوارزميات",
+                                "جرّب أولاً": "GPT-6.3 Astra",
+                                "السبب": "نموذج OpenAI الرئيسي للاستدلال"
+                            },
+                            {
+                                "المهمة": "تحليل قاعدة الكود",
+                                "جرّب أولاً": "Gemini 4 Carbon",
+                                "السبب": "نافذة سياق مليون رمز"
                             }
                         ]
                     },
                     {
-                        type: 'list',
-                        h2: 'الاختلافات الإقليمية والامتثال',
-                        intro: 'ثلاث استراتيجيات أساسية:',
-                        items: [
-                            '<strong>الخليج (PDPL):</strong> Llama 3.1 8B عبر Ollama محليًا، دون خروج أي بيانات',
-                            '<strong>الصين (PIPL):</strong> Qwen 3 وDeepSeek V3، على الخوادم المحلية فقط',
-                            '<strong>الاتحاد الأوروبي (GDPR):</strong> Mistral AI وOllama محليًا، دون تسرّب بيانات'
+                        "type": "list",
+                        "h2": "إعدادات Temperature للكود",
+                        "intro": "تحكّم في العشوائية بشكل استراتيجي:",
+                        "items": [
+                            "ترفض عدة نماذج حالية درجة الحرارة أو تتجاهلها؛ وإذا كان النموذج يقبلها فأبقها منخفضة (0.1–0.2) للكود",
+                            "افتراض أن لكل نموذج إعداد حرارة: ترفضها عدة نماذج حالية أو تتجاهلها. حيث تعمل أبقها بين 0.1 و0.2 للكود، وإلا فقيّد المخرجات في الطلب."
                         ]
                     },
                     {
-                        type: 'cta',
-                        h2: 'جرّب PromptQuorum مجانًا',
-                        body: 'مقارنة متعددة النماذج لاكتشاف الهلوسة قبل النشر.',
-                        cta: 'ابدأ مجانًا',
-                        href: 'https://www.promptquorum.com'
+                        "type": "table",
+                        "h2": "نافذة السياق لكل نموذج",
+                        "columns": [
+                            "النموذج",
+                            "نافذة السياق",
+                            "المعنى"
+                        ],
+                        "rows": [
+                            {
+                                "النموذج": "GPT-6.3 Astra",
+                                "نافذة السياق": "1.05M رمز",
+                                "المعنى": "تتسع لمهام كبيرة متعددة الملفات"
+                            },
+                            {
+                                "النموذج": "Claude Opus 5.5",
+                                "نافذة السياق": "1M رمز",
+                                "المعنى": "تتسع لمهام كبيرة متعددة الملفات"
+                            },
+                            {
+                                "النموذج": "Gemini 4 Carbon",
+                                "نافذة السياق": "1M رمز",
+                                "المعنى": "تتسع لمهام كبيرة متعددة الملفات"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "Chain-of-Thought لتصحيح الأخطاء",
+                        "intro": "اطلب من النموذج أن يستدل قبل الإجابة:",
+                        "items": [
+                            "تتبّع التنفيذ خطوة بخطوة قبل إنتاج الكود",
+                            "حدّد بدقة أين ينكسر المنطق",
+                            "يجعل الخطأ قابلًا للتصحيح دون إعادة توليد المخرجات كاملة"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "الأمان: راجع كل مخرج",
+                        "intro": "ثلاثة أنماط فشل حرجة:",
+                        "items": [
+                            "<strong>التبعيات المُهلوَسة:</strong> 19.7% من الحزم الموصى بها في دراسة على 16 نموذجاً",
+                            "<strong>تنفيذات غير آمنة:</strong> حقن SQL وتشفير ضعيف",
+                            "<strong>حالات حدية مفقودة:</strong> لا فحص للقيم الفارغة، واستثناءات غير معالجة"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "إحصاءات جودة الكود والأمان",
+                        "intro": "أبرز نتائج الأبحاث:",
+                        "items": [
+                            "<strong>نحو 38% من المهام بلا توجيه أمني فيها ثغرة</strong> (Veracode، خريف 2026)",
+                            "التبعيات المُهلوَسة: 19.7% من الحزم الموصى بها في دراسة على 16 نموذجاً",
+                            "أسرع 55.8% في مهمة واحدة؛ وأبطأ 19% للخبراء (METR 2025)"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "5 أخطاء شائعة يجب تجنّبها",
+                        "intro": "",
+                        "items": [
+                            "1. اعتبار مخرجات الذكاء الاصطناعي جاهزة للنشر (راجع وشغّل أداة الفحص دائمًا)",
+                            "2. الموجّهات الغامضة (الأفضل تحديد JWT + bcrypt صراحةً)",
+                            "3. افتراض أن درجة الحرارة تعمل دائماً (ترفضها عدة نماذج)",
+                            "4. قبول الحزم المُهلوَسة (تحقّق أولًا من PyPI أو npm)",
+                            "5. عدم تقديم سياق الكود الحالي (النموذج يحتاج أنماطك)"
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "سير العمل: كود أفضل بالذكاء الاصطناعي",
+                        "intro": "منهج منظّم من 5 خطوات:",
+                        "items": [
+                            "1. عرّف الدور والقيود منذ البداية (بدون حزم جديدة)",
+                            "2. نظّم الموجّه: الدور ← الهدف ← القيود ← التنسيق ← الحالات الحدية",
+                            "3. استخدم CoT للتصحيح: \"تتبّع التنفيذ خطوة بخطوة\"",
+                            "4. اضبط الحرارة فقط إذا قبلها النموذج",
+                            "5. شغّل أداة فحص أمني وتحققًا متعدد النماذج قبل النشر"
+                        ]
+                    },
+                    {
+                        "type": "faq",
+                        "h2": "أهم الأسئلة الشائعة",
+                        "faqs": [
+                            {
+                                "q": "ما أفضل نموذج ذكاء اصطناعي لكتابة الكود في 2026؟",
+                                "a": "Claude Opus 5.5 وGPT-6.3 Astra وGemini 4 Carbon (سحابية)؛ Qwen3 8B (محلي). اختبرها على مهامك."
+                            },
+                            {
+                                "q": "هل نشر الكود المولَّد بالذكاء الاصطناعي مباشرةً آمن؟",
+                                "a": "لا. راجع واختبر وافحص كل كود الذكاء الاصطناعي."
+                            },
+                            {
+                                "q": "كم يزداد الإنتاج بأدوات البرمجة بالذكاء الاصطناعي؟",
+                                "a": "حسب المهمة: من أسرع 55.8% إلى أبطأ 19% في دراستين."
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list",
+                        "h2": "الاختلافات الإقليمية والامتثال",
+                        "intro": "ثلاث استراتيجيات أساسية:",
+                        "items": [
+                            "<strong>الاتحاد الأوروبي (GDPR):</strong> نماذج مفتوحة مستضافة ذاتياً؛ ويظل GDPR سارياً",
+                            "<strong>الصين:</strong> Qwen3.8 وDeepSeek-V4؛ تحقق من القواعد",
+                            "<strong>اليابان:</strong> نموذج محلي عبر Ollama يُبقي الطلبات داخلياً"
+                        ]
+                    },
+                    {
+                        "type": "cta",
+                        "h2": "جرّب PromptQuorum مجانًا",
+                        "body": "مقارنة متعددة النماذج لاكتشاف الهلوسة قبل النشر.",
+                        "cta": "ابدأ مجانًا",
+                        "href": "https://www.promptquorum.com"
                     }
                 ]
             }

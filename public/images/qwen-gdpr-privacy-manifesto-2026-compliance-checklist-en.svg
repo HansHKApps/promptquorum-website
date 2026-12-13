@@ -9,7 +9,7 @@
 
   <rect x="18" y="70" width="764" height="48" fill="#F7F2FA" rx="4"/>
   <text x="40" y="100" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1C1B1F">Art. 5 — Data Minimisation</text>
-  <text x="330" y="100" font-family="system-ui, sans-serif" font-size="11" fill="#34A853">✅ Never leaves infrastructure</text>
+  <text x="330" y="100" font-family="system-ui, sans-serif" font-size="11" fill="#34A853">✅ Stays in-house here</text>
   <text x="565" y="100" font-family="system-ui, sans-serif" font-size="11" fill="#F4B400">⚠️ Transferred to provider</text>
   <rect x="18" y="122" width="764" height="48" fill="#FFFFFF" rx="4"/>
   <text x="40" y="152" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1C1B1F">Art. 25 — Data Protection by Design</text>

@@ -25,153 +25,153 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 
 const AFFILIATE_LINKS_EN = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
+    url: 'https://lambda.com/pricing',
     productName: 'Lambda Labs GPU Cloud (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '2.06-2.99/hr',
+    priceRange: '1.99-4.89/hr',
     label: 'Check Lambda Labs GPU pricing for a self-hosted marketing AI pilot',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0.34-2.69/hr',
+    priceRange: '0.34-4.39/hr',
     label: 'Check RunPod pricing for load-testing before you commit to hardware',
   },
 ]
 
 const AFFILIATE_LINKS_DE = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
+    url: 'https://lambda.com/pricing',
     productName: 'Lambda Labs GPU Cloud (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '2,06-2,99 $/Std.',
+    priceRange: '1,99-4,89 $/Std.',
     label: 'Lambda Labs GPU-Preise für einen selbst gehosteten Marketing-KI-Pilot prüfen',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod Cloud-GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0,34-2,69 $/Std.',
+    priceRange: '0,34-4,39 $/Std.',
     label: 'RunPod-Preise für Lasttests vor dem Hardwarekauf prüfen',
   },
 ]
 
 const AFFILIATE_LINKS_FR = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
+    url: 'https://lambda.com/pricing',
     productName: 'Lambda Labs GPU Cloud (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '2,06-2,99 $/h',
+    priceRange: '1,99-4,89 $/h',
     label: 'Voir les tarifs GPU Lambda Labs pour un pilote marketing auto-hébergé',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0,34-2,69 $/h',
+    priceRange: '0,34-4,39 $/h',
     label: "Voir les tarifs RunPod pour tester la charge avant d'investir",
   },
 ]
 
 const AFFILIATE_LINKS_JA = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
+    url: 'https://lambda.com/pricing',
     productName: 'Lambda Labs GPUクラウド (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '$2.06-2.99/時間',
+    priceRange: '$1.99-4.89/時間',
     label: '自己ホスト型マーケティングAIパイロット向けLambda Labs GPU料金を見る',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod クラウドGPU',
     productCategory: 'cloud-gpu',
-    priceRange: '$0.34-2.69/時間',
+    priceRange: '$0.34-4.39/時間',
     label: 'ハードウェア導入前の負荷テスト用RunPod料金を見る',
   },
 ]
 
 const AFFILIATE_LINKS_ZH = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
+    url: 'https://lambda.com/pricing',
     productName: 'Lambda Labs GPU云 (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '$2.06-2.99/小时',
+    priceRange: '$1.99-4.89/小时',
     label: '查看自托管营销AI试点的Lambda Labs GPU价格',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod 云GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '$0.34-2.69/小时',
+    priceRange: '$0.34-4.39/小时',
     label: '投入硬件前查看RunPod负载测试价格',
   },
 ]
 
 const AFFILIATE_LINKS_ES = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
+    url: 'https://lambda.com/pricing',
     productName: 'Lambda Labs GPU Cloud (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '2,06-2,99 $/h',
+    priceRange: '1,99-4,89 $/h',
     label: 'Ver precios de GPU de Lambda Labs para un piloto de marketing autoalojado',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0,34-2,69 $/h',
+    priceRange: '0,34-4,39 $/h',
     label: 'Ver precios de RunPod para pruebas de carga antes de invertir',
   },
 ]
 
 const AFFILIATE_LINKS_PT = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
+    url: 'https://lambda.com/pricing',
     productName: 'Lambda Labs GPU Cloud (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: 'US$ 2,06-2,99/h',
+    priceRange: 'US$ 1,99-4,89/h',
     label: 'Ver preços de GPU da Lambda Labs para um piloto de marketing auto-hospedado',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: 'US$ 0,34-2,69/h',
+    priceRange: 'US$ 0,34-4,39/h',
     label: 'Ver preços da RunPod para testes de carga antes de investir',
   },
 ]
 
 const AFFILIATE_LINKS_AR = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
+    url: 'https://lambda.com/pricing',
     productName: 'Lambda Labs GPU Cloud (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '2.06-2.99$/ساعة',
+    priceRange: '1.99-4.89$/ساعة',
     label: 'تحقق من أسعار Lambda Labs GPU لتجربة تسويق ذاتية الاستضافة',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0.34-2.69$/ساعة',
+    priceRange: '0.34-4.39$/ساعة',
     label: 'تحقق من أسعار RunPod لاختبار الحمل قبل الاستثمار في الأجهزة',
   },
 ]
 
 const AFFILIATE_LINKS_KO = [
   {
-    url: 'https://lambdalabs.com/service/gpu-cloud',
+    url: 'https://lambda.com/pricing',
     productName: 'Lambda Labs GPU 클라우드 (A100/H100)',
     productCategory: 'cloud-gpu',
-    priceRange: '$2.06-2.99/시간',
+    priceRange: '$1.99-4.89/시간',
     label: '자체 호스팅 마케팅 AI 파일럿용 Lambda Labs GPU 가격 확인',
   },
   {
     url: 'https://www.runpod.io/console/signup',
     productName: 'RunPod 클라우드 GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '$0.34-2.69/시간',
+    priceRange: '$0.34-4.39/시간',
     label: '하드웨어 투자 전 부하 테스트용 RunPod 가격 확인',
   },
 ]
@@ -180,22 +180,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Best AI-Powered Marketing Software for Enterprises 2026: Privacy-First Options Compared',
     seoTitle: 'Best AI Marketing Software for Enterprises (2026)',
     intro:
-      'AI now touches nearly every stage of the enterprise marketing funnel — drafting ad copy, generating on-brand content at scale, segmenting customers for personalization, and automating multi-step customer journeys. Mainstream platforms like HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, and Persado handle this on vendor-hosted infrastructure. For the workflows built on the most sensitive input a company holds — first-party customer data, proprietary brand guidelines, and unreleased campaign strategy — a self-hosted local-LLM approach keeps that content off third-party infrastructure entirely, and can cut per-token cost dramatically once content volume gets large. This guide compares both tracks, and covers the regulatory reality (GDPR/CCPA profiling and consent rules, FTC and EU AI Act disclosure expectations for AI-generated content) that applies regardless of which one you choose. For a hands-on, single-technique guide to prompting AI in your brand voice, see [Brand Voice AI: How to Train Models to Match Your Tone](/prompt-engineering/your-brand-voice-ai) — this article covers the enterprise platform-versus-self-hosted procurement decision, not prompt technique.',
+      'AI now touches nearly every stage of the enterprise marketing funnel — drafting ad copy, generating on-brand content at scale, segmenting customers for personalization, and automating multi-step customer journeys. Mainstream platforms like HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, and Persado handle this on vendor-hosted infrastructure. For the workflows built on the most sensitive input a company holds — first-party customer data, proprietary brand guidelines, and unreleased campaign strategy — a self-hosted local-LLM approach can keep that content away from third-party AI services when it runs on your own hardware, and can lower per-token cost once content volume gets large. This guide compares both tracks, and covers the regulatory reality (GDPR/CCPA profiling and consent rules, FTC and EU AI Act disclosure expectations for AI-generated content) that applies regardless of which one you choose. For a hands-on, single-technique guide to prompting AI in your brand voice, see [Brand Voice AI: How to Train Models to Match Your Tone](/prompt-engineering/your-brand-voice-ai) — this article covers the enterprise platform-versus-self-hosted procurement decision, not prompt technique.',
     metaDescription:
       'Compare mainstream AI-marketing platforms (HubSpot, Salesforce, Adobe, Jasper, Persado) against a self-hosted local-LLM approach for segmentation, brand voice, and content at scale.',
     twitterDescription:
       'AI-powered marketing software compared: mainstream vendor platforms vs. self-hosted local LLMs for customer segmentation, brand-voice content, and high-volume ad copy.',
     affiliateDisclosure: true,
     affiliatePage: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Mistral 7B'],
+    current_models_mentioned: [],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       'Enterprise marketing and CMO-office leaders and IT buyers evaluating AI-powered marketing software for content generation, personalization, and campaign automation.',
@@ -212,7 +212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ftc ai generated content disclosure',
     ],
     leadAnswerBlock:
-      '**Mainstream AI-marketing platforms — HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado — cover content generation, personalization, and campaign analytics through vendor-hosted AI, while a self-hosted local-LLM stack keeps the most sensitive marketing inputs (first-party customer data, unreleased campaign strategy, proprietary brand guidelines) off third-party infrastructure and cuts per-token cost at high content volume.** Which fits depends on how much control your legal, data, and finance teams need over customer-data flow and generation cost, not on which AI writes better copy.',
+      '**Mainstream AI-marketing platforms — HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado — cover content generation, personalization, and campaign analytics through vendor-hosted AI, while a self-hosted local-LLM stack keeps the most sensitive marketing inputs (first-party customer data, unreleased campaign strategy, proprietary brand guidelines) off third-party infrastructure and can lower per-token cost at high content volume.** Which fits depends on how much control your legal, data, and finance teams need over customer-data flow and generation cost, not on which AI writes better copy.',
     affiliateLinks: AFFILIATE_LINKS_EN,
     quickAnswerTop: {
       en: {
@@ -223,10 +223,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mainstream platforms bundle AI hosting, support, and integrations — fastest to deploy, data leaves your infrastructure',
           'Self-hosted local LLMs keep first-party customer data and unreleased campaign content on infrastructure you control',
           'Customer-data personalization intersects GDPR/CCPA profiling and consent requirements regardless of platform',
-          'AI-generated ad content carries FTC disclosure and EU AI Act Article 50 transparency considerations in some jurisdictions',
+          'AI-generated ad content can raise FTC deception questions and EU AI Act Article 50 transparency questions',
           'This is not legal advice — regulatory obligations vary by jurisdiction; consult counsel before deploying either approach',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -234,6 +234,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Quick Facts', anchor: '#quick-facts' },
       { label: 'Where AI Touches Marketing Workflows', anchor: '#use-case-map' },
       { label: 'Mainstream AI-Marketing Platforms Compared', anchor: '#commercial-platforms' },
+      { label: 'Published List Prices', anchor: '#platform-pricing' },
+      { label: 'How to Choose: Six Checks Before You Compare Features', anchor: '#how-to-choose' },
       { label: 'Regulatory Risk: Data Privacy & Ad Disclosure', anchor: '#regulatory-risk' },
       { label: 'The Self-Hosted Alternative', anchor: '#self-hosted-approach' },
       { label: 'Deploying a Self-Hosted Marketing AI Stack', anchor: '#deployment-steps' },
@@ -251,8 +253,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Mainstream AI-marketing platforms and a self-hosted local-LLM stack solve different problems, not competing versions of the same one.** HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, and Persado are the fastest path to production; self-hosting is the answer when customer data or content volume make that path expensive or risky.',
           '**Customer segmentation, brand-voice content generation, and high-volume content are the strongest self-hosting candidates** — each routinely touches data (first-party CRM/behavioral data, proprietary brand guidelines and past campaigns) or hits a cost curve that a company may not want handled by a third-party API at scale.',
-          '**Customer-data personalization is a regulated activity, not a generic feature** — GDPR profiling rules and CCPA/CPRA opt-out rights apply to AI-driven segmentation, commercial or self-hosted.',
-          '**AI-generated ad and marketing content carries disclosure considerations in some jurisdictions** — FTC guidance on endorsements/synthetic content in the U.S. and the EU AI Act\'s Article 50 transparency obligations for AI-generated content both apply depending on where the campaign runs.',
+          '**Customer-data personalization is a regulated activity, not a generic feature** — the GDPR right to object to direct-marketing profiling and the CCPA/CPRA right to opt out of the sale or sharing of personal information apply to AI-driven segmentation, commercial or self-hosted.',
+          '**AI-generated marketing content can carry disclosure duties** — the EU AI Act\'s Article 50 applies from 2 August 2026, and its disclosure duty for deployers targets deepfakes and public-interest text rather than every ad. In the U.S., the FTC bans deceptive claims and fake reviews, AI-generated ones included.',
           '**This is not legal advice.** Consent requirements, profiling restrictions, and AI-content disclosure rules vary by jurisdiction — consult qualified counsel before deploying any AI-driven personalization or content-generation workflow.',
           '**A single-technique guide to prompting a model in your brand voice lives separately** — see [Brand Voice AI: How to Train Models to Match Your Tone](/prompt-engineering/your-brand-voice-ai) for that specific skill.',
         ],
@@ -271,11 +273,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Quick Facts',
         items: [
-          '**GDPR profiling rules:** Article 22 of Regulation (EU) 2016/679 gives individuals rights around automated decision-making and profiling, which applies directly to AI-driven customer segmentation and personalization.',
-          '**CCPA/CPRA:** California consumers have the right to opt out of the sale/sharing of personal information and of certain automated-decision-making uses, including AI-driven marketing personalization.',
-          '**Mainstream platforms compared here:** HubSpot, Salesforce Marketing Cloud (Einstein), Adobe (Firefly/Sensei GenAI), Jasper, and Persado — each a real, currently active product, not a hypothetical.',
-          '**EU AI Act Article 50:** introduces transparency obligations for AI systems generating synthetic audio, image, video, or text content, relevant to AI-generated marketing creative distributed in the EU.',
-          '**Self-hosted infrastructure cost range:** roughly $0.34–$2.99/hour for cloud GPU capacity suitable for a mid-size (7–32B parameter) model pilot, before factoring in engineering time.',
+          '**GDPR profiling rules:** Article 21 of Regulation (EU) 2016/679 gives a right to object to direct-marketing profiling; Article 22 covers solely automated decisions with legal or similarly significant effects.',
+          '**CCPA/CPRA:** California consumers can opt out of the sale or sharing of personal information, including for cross-context behavioral advertising. The CPPA\'s rules on automated decision-making technology (compliance from 1 January 2027) state that advertising to a consumer is not a "significant decision" under those rules.',
+          '**Mainstream platforms compared here:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly and GenStudio), Jasper, Persado, and Jacquard.',
+          '**EU AI Act Article 50:** applies from 2 August 2026. Providers must mark synthetic output in machine-readable form; deployers must disclose deepfakes and AI-generated text published to inform the public on matters of public interest, with exceptions.',
+          '**Cloud GPU list prices:** about $0.34–$3.19 per GPU-hour, from an RTX 4090 on RunPod to an A100 80 GB on Lambda (list prices dated 13 December 2026), before engineering time.',
           '**This is not legal advice** — regulatory obligations for AI in marketing and advertising vary by jurisdiction and change over time; verify current requirements with counsel before deployment.',
         ],
       },
@@ -283,7 +285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'use-case-map',
         title: 'Where AI Actually Touches Marketing Workflows',
         content:
-          '**"AI in marketing" is not one product decision — it is six or more separate workflows with very different data-sensitivity and cost profiles.** Treating them as one buying decision is the first mistake most enterprises make.',
+          '**"AI in marketing" is not one product decision — it is six or more separate workflows with very different data-sensitivity and cost profiles.** Treating them as one buying decision is a common mistake.',
         columns: ['Marketing Workflow', 'Mainstream Tool Example', 'Data/Cost Sensitivity', 'Self-Hosted Fit'],
         rows: [
           { 'Marketing Workflow': 'Ad-copy generation', 'Mainstream Tool Example': 'Persado, Jasper', 'Data/Cost Sensitivity': 'High volume / cost', 'Self-Hosted Fit': 'Strong' },
@@ -301,18 +303,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**These platforms are real, currently active products with publicly documented AI features — none of the descriptions below are PromptQuorum test results, and none should be read as an endorsement of any vendor\'s compliance status.** Verify current feature scope and pricing directly with each vendor before purchasing.',
         items: [
-          '[HubSpot](https://www.hubspot.com) bundles AI-assisted content drafting and campaign tooling (its Breeze/Content Assistant features) directly into its marketing hub, making it a common entry point for AI in mid-market and enterprise marketing teams already using HubSpot for CRM and campaigns.',
-          '[Salesforce Marketing Cloud](https://www.salesforce.com/products/marketing-cloud/) applies its Einstein AI layer to customer segmentation, journey personalization, and predictive engagement scoring across a company\'s existing Salesforce customer data — the most common entry point for AI-driven personalization at large enterprises already on Salesforce.',
-          '[Adobe](https://www.adobe.com/products/firefly.html) offers generative content tools (Firefly) integrated across its Experience Cloud and Creative Cloud products, covering image/video generation for campaigns alongside its broader Sensei GenAI features for content and workflow automation.',
-          '[Jasper](https://www.jasper.ai) is an enterprise content-generation platform with a dedicated Brand Voice feature that trains a reusable style profile from sample copy, positioned specifically for consistent on-brand content at scale across large marketing teams.',
-          '[Persado](https://www.persado.com) applies AI-driven language optimization specifically to marketing and ad copy, testing and generating word-level variations aimed at measurable engagement lift rather than general-purpose content drafting.',
+          '[HubSpot](https://www.hubspot.com/products/artificial-intelligence) builds AI into its marketing hub: Breeze Assistant plus agents such as Content Agent and Campaign Agent, working on the CRM records you already keep in HubSpot.',
+          '[Salesforce Marketing Cloud](https://www.salesforce.com/marketing/) connects data, AI, and automation. Marketing Cloud Next includes a Campaign Agent that builds campaigns from goals and guardrails you set, with Data 360 as the customer data layer.',
+          '[Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain) groups its marketing AI under CX Enterprise, with GenStudio and Firefly for on-brand image, video, and campaign content, and a CX Enterprise Coworker agent inside GenStudio.',
+          '[Jasper](https://www.jasper.ai/pricing) is a marketing content platform with a Brand Voice feature that analyzes the tone of your existing content and applies it to new writing, plus agents for marketing workflows.',
+          '[Persado](https://www.persado.com) scores and optimizes marketing copy using predictions of how customers respond, offered as a studio for enterprise teams, an API, and a connector for AI assistants.',
+          '[Jacquard](https://www.jacquard.com) (formerly Phrasee) generates and checks brand copy for email, SMS, push, in-app, paid social, and web, with agents for performance, compliance, and brand rules.',
+        ],
+      },
+      platformPricing: {
+        id: 'platform-pricing',
+        title: 'Published List Prices',
+        content:
+          '**Several of these vendors publish entry prices, others quote per contract.** List prices dated 13 December 2026, in US dollars, before taxes, add-ons, and negotiated discounts.',
+        columns: ['Platform', 'Published price', 'What to check'],
+        rows: [
+          { 'Platform': '[HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)', 'Published price': 'From $3,600/month', 'What to check': '5 core seats, 10,000 contacts; $7,000 onboarding' },
+          { 'Platform': '[Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)', 'Published price': '$1,500 (Growth) / $3,250 (Advanced)', 'What to check': 'Per org per month, billed annually; add-ons extra' },
+          { 'Platform': '[Jasper Pro](https://www.jasper.ai/pricing)', 'Published price': '$59/seat/month yearly, $69 monthly', 'What to check': 'Business plan is quoted' },
+          { 'Platform': '[Persado](https://www.persado.com)', 'Published price': 'Connector from $49.99/month', 'What to check': 'Enterprise contract is quoted' },
+          { 'Platform': 'Adobe, Jacquard', 'Published price': 'Ask the vendor', 'What to check': 'No list price found on the pages we read' },
+        ],
+      },
+      howToChoose: {
+        id: 'how-to-choose',
+        title: 'How to Choose: Six Checks Before You Compare Features',
+        content:
+          '**Decide which workflow is stuck first, then compare only tools of that type.** A CRM-based platform, a content tool, and a copy optimizer solve different problems.',
+        items: [
+          '**Workflow:** name the step that costs the most time (segmentation, content production, campaign orchestration, copy testing, or reporting).',
+          '**Data connection:** check which CRM, marketing automation, ad, and web analytics data the tool can read, and what has to be migrated.',
+          '**Training and retention:** ask in writing whether your inputs train vendor models, where they are stored, and how long they are kept.',
+          '**Brand control and sign-off:** confirm who approves output, whether brand rules apply at generation time, and whether approvals are logged.',
+          '**Total cost:** add onboarding fees, seats, contact tiers, add-ons, usage credits, and migration work to the subscription price.',
+          '**Start narrow:** pilot one step with a human approval and one metric, then widen.',
         ],
       },
       regulatoryRisk: {
         id: 'regulatory-risk',
         title: 'Regulatory Risk: Data Privacy and Ad-Content Disclosure',
         content:
-          '**AI-driven customer personalization and AI-generated marketing content both sit inside regulated territory — this applies to every platform and approach in this guide equally, mainstream or self-hosted.** Under the GDPR (Regulation (EU) 2016/679), Article 22 addresses automated decision-making and profiling, which is directly relevant to AI-driven segmentation and personalization built on customer data. In the U.S., California\'s CCPA/CPRA gives consumers rights to opt out of the sale/sharing of personal information and of certain automated-decision-making uses. Separately, AI-generated advertising and marketing content carries disclosure considerations: the U.S. FTC has issued guidance on AI-generated endorsements and deceptive AI-assisted marketing practices, and the EU AI Act\'s Article 50 introduces transparency obligations for systems generating synthetic audio, image, video, or text content distributed in the EU.',
+          '**AI-driven customer personalization and AI-generated marketing content are both regulated territory, for every platform and approach in this guide.** Under the GDPR (Regulation (EU) 2016/679), Article 21 gives people the right to object to direct marketing, including related profiling, and Article 22 covers decisions based solely on automated processing that have legal or similarly significant effects. In California, the CCPA/CPRA gives consumers the right to opt out of the sale or sharing of personal information. The EU AI Act\'s Article 50 applies from 2 August 2026. In the U.S., FTC rules against deceptive claims and fake reviews also cover AI-generated content.',
         items: [
           '**This is not legal advice.** Which rules apply depends on your jurisdiction, the specific customer-data flow, and how the AI-generated content is distributed — obligations differ by law and change over time.',
           'A vendor stating its product includes "privacy-safe personalization" or "compliant AI content" is not the same as your specific deployment satisfying a specific jurisdiction\'s legal requirement — verify current documentation and legal applicability directly with counsel and the vendor, not from marketing copy.',
@@ -329,7 +360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Customer segmentation on first-party data:** a local LLM can cluster and score customers from behavioral and transaction data already in your CRM without that first-party data ever reaching a third-party API — the model runs on infrastructure you control, and segment definitions still require marketing-team sign-off before a campaign targets them.',
           '**Brand-voice fine-tuning and prompting:** proprietary brand guidelines and past campaign performance data are exactly the kind of material most companies do not want sitting in a third-party vendor\'s training or context pipeline — a local LLM can be prompted or lightly fine-tuned on that material entirely on infrastructure you control, reaching a similar practical outcome to a commercial brand-voice feature without the data leaving the building.',
-          '**High-volume content generation:** ad-copy variations, product-description generation, and localized campaign copy at scale run through per-token cloud APIs get expensive fast at enterprise volume — a self-hosted mid-size model amortizes that cost into fixed compute instead of a per-token bill, which usually pays off once volume is high and steady enough to justify the setup effort.',
+          '**High-volume content generation:** ad-copy variations, product-description generation, and localized campaign copy at scale run through per-token cloud APIs can get expensive at enterprise volume — a self-hosted mid-size model amortizes that cost into fixed compute instead of a per-token bill, which can pay off once volume is high and steady enough to justify the setup effort.',
           'For the RAG-platform and vector-database comparison behind a brand-voice or campaign-history retrieval build, see [best RAG tools for business documents](/power-local-llm/best-rag-tools-for-business-documents-2026) and [enterprise RAG and vector-database deployment](/power-local-llm/enterprise-rag-vector-database-deployment-guide); for the compliance control set once regulated personal data enters the pipeline, see [GDPR-compliant local RAG for sensitive documents](/power-local-llm/local-rag-for-private-business-data).',
         ],
       },
@@ -351,11 +382,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cost-comparison',
         title: 'Cost: SaaS Subscription vs Self-Hosted Infrastructure',
         content:
-          '**Mainstream platforms price per seat or per contact/send volume, typically via a custom enterprise quote; self-hosted infrastructure trades that predictable subscription for pay-as-you-go compute plus engineering time.** Neither is universally cheaper — the answer depends on content volume, in-house engineering capacity, and how much weight your organization puts on keeping first-party customer data off third-party infrastructure.',
+          '**Mainstream platforms price per seat, contact volume, or contract, with some list prices published and others quoted; self-hosted infrastructure trades that subscription for compute plus engineering time.** Neither is cheaper by default. A rented cloud GPU is also third-party infrastructure: pilot it with test data, or put a data-processing agreement in place first.',
         columns: ['Criterion', 'Mainstream platform', 'Self-hosted stack'],
         rows: [
-          { 'Criterion': 'Pricing model', 'Mainstream platform': 'Per-seat/contact volume, custom enterprise quote', 'Self-hosted stack': 'Pay-as-you-go compute + engineering time' },
-          { 'Criterion': 'Cloud GPU cost range', 'Mainstream platform': 'Bundled into subscription', 'Self-hosted stack': '~$0.34-2.99/hr (A100/H100 tier)' },
+          { 'Criterion': 'Pricing model', 'Mainstream platform': 'Per seat / contact volume / contract', 'Self-hosted stack': 'Pay-as-you-go compute + engineering time' },
+          { 'Criterion': 'Cloud GPU cost range', 'Mainstream platform': 'Bundled into subscription', 'Self-hosted stack': '~$1.19–4.89 per GPU-hour (A100/H100)' },
           { 'Criterion': 'Data location', 'Mainstream platform': 'Vendor-hosted infrastructure', 'Self-hosted stack': 'Infrastructure you control' },
           { 'Criterion': 'Marginal cost at high volume', 'Mainstream platform': 'Scales with per-token/send pricing', 'Self-hosted stack': 'Amortized into fixed compute' },
           { 'Criterion': 'Setup effort', 'Mainstream platform': 'Low — configure and go', 'Self-hosted stack': 'High — build, secure, maintain' },
@@ -365,7 +396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision-guide',
         title: 'Which Approach Fits Your Team?',
         content:
-          '**Most enterprises will run both tracks at once, not choose one exclusively — mainstream platforms for campaign management and broad analytics, self-hosted for the highest-sensitivity or highest-volume workflows.** Use the profiles below to decide per workflow, not per company.',
+          '**Many enterprises can run both tracks at once rather than choose one exclusively — mainstream platforms for campaign management and broad analytics, self-hosted for the highest-sensitivity or highest-volume workflows.** Use the profiles below to decide per workflow, not per company.',
         items: [
           '**Small marketing team, no dedicated engineering support:** use a mainstream platform for the whole workflow — the setup and maintenance burden of self-hosting is not worth it at this scale.',
           '**Enterprise with in-house engineering and high content volume (hundreds of ad-copy variants or product descriptions per month):** self-host content generation and ad-copy production specifically, where the per-token cost savings compound fastest.',
@@ -394,24 +425,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Regulation (EU) 2016/679 (GDPR), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Article 22 provisions on automated decision-making and profiling relevant to AI-driven personalization.',
           '[California Privacy Protection Agency: CCPA/CPRA](https://cppa.ca.gov/regulations/) — consumer opt-out rights around personal-information sale/sharing and automated decision-making technology.',
+          '[U.S. FTC: final rule banning fake reviews and testimonials](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — covers AI-generated fake reviews.',
           '[U.S. FTC: Guidance on AI and Advertising](https://www.ftc.gov/business-guidance/resources/aiming-truth-fairness-equity-your-companys-use-ai) — federal guidance relevant to AI-generated and AI-assisted marketing claims.',
           '[Regulation (EU) 2024/1689 (the EU AI Act), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — Article 50 transparency obligations for AI systems generating synthetic content.',
           '[vLLM documentation](https://docs.vllm.ai/) — OpenAI-compatible serving layer referenced for the self-hosted deployment pattern.',
+          '[CPPA: approved regulations text on automated decision-making technology](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — definition of significant decision and compliance date.',
+          'Vendor pricing pages: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
         ],
       },
       faq: {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
-          { q: 'Do I have to disclose that marketing content was generated by AI?', a: 'It depends on the jurisdiction and the content type. The EU AI Act\'s Article 50 introduces transparency obligations for AI systems generating synthetic audio, image, video, or text content distributed in the EU, and the U.S. FTC has issued guidance on deceptive AI-assisted marketing and endorsement practices. This is not legal advice — verify current disclosure requirements for your specific market and content type with counsel before publishing AI-generated marketing content.' },
-          { q: 'Which mainstream AI-marketing platforms are actually in active use today?', a: 'HubSpot (AI-assisted content and campaign tooling), Salesforce Marketing Cloud (Einstein AI for segmentation and personalization), Adobe (Firefly generative content within Experience Cloud/Creative Cloud), Jasper (enterprise content generation with a Brand Voice feature), and Persado (AI-driven ad-copy language optimization) are all real, currently active products with publicly documented AI features. Verify current feature scope directly with each vendor, since product capabilities change.' },
-          { q: 'Can a self-hosted local LLM replace HubSpot or Salesforce Marketing Cloud?', a: 'No — self-hosting is not positioned as a full marketing-platform replacement in this guide. It is a targeted alternative for the specific workflows where keeping data off third-party infrastructure or cutting per-token cost at scale matters most: customer segmentation, brand-voice content generation, and high-volume content production. Most enterprises run both tracks together rather than replacing one with the other.' },
+          { q: 'Do I have to disclose that marketing content was generated by AI?', a: 'It depends on the content and the market. The EU AI Act\'s Article 50 applies from 2 August 2026: providers of generative AI systems must mark output in machine-readable form, and deployers must disclose deepfakes and AI-generated text published to inform the public on matters of public interest, with exceptions. Ordinary ad copy is not automatically covered, but a synthetic person or scene can be. In the U.S., the FTC acts against deceptive claims and fake reviews, including AI-generated ones. This is not legal advice; check your case with counsel.' },
+          { q: 'Which mainstream AI-marketing platforms are actually in active use today?', a: 'HubSpot (Breeze Assistant and agents), Salesforce Marketing Cloud (Marketing Cloud Next with a Campaign Agent), Adobe (GenStudio and Firefly within CX Enterprise), Jasper (content generation with Brand Voice), Persado (copy scoring and optimization), and Jacquard (brand copy generation and checks) all document these AI features on their own sites. Verify current scope with each vendor, since products change.' },
+          { q: 'Can a self-hosted local LLM replace HubSpot or Salesforce Marketing Cloud?', a: 'No — self-hosting is not positioned as a full marketing-platform replacement in this guide. It is a targeted alternative for the specific workflows where keeping data off third-party infrastructure or cutting per-token cost at scale matters most: customer segmentation, brand-voice content generation, and high-volume content production. Running both tracks together is often more practical than replacing one with the other.' },
           { q: 'Does self-hosting customer segmentation satisfy GDPR or CCPA automatically?', a: 'No. Self-hosting removes one third-party data processor from the data-flow map, which is meaningful, but it does not by itself satisfy every applicable obligation — GDPR\'s profiling and consent rules, and CCPA/CPRA\'s opt-out rights, apply regardless of where the segmentation model runs. See the dedicated [GDPR-compliant local RAG guide](/power-local-llm/local-rag-for-private-business-data) for the fuller control set, and consult counsel for your specific deployment.' },
           { q: 'Is AI-generated ad copy compliant with FTC guidelines?', a: 'There is no blanket compliance status a tool or setup can claim. The FTC has issued guidance on deceptive AI-assisted marketing and endorsement practices that applies to AI-generated ad content regardless of which platform produced it, commercial or self-hosted. Verify current FTC guidance and how it applies to your specific ad content and market with counsel before publishing at scale.' },
           { q: 'What size local LLM is needed for content generation at scale?', a: 'These are largely structured-generation and classification tasks rather than open-ended reasoning, so a mid-size model in roughly the 7–32B parameter range, served through an OpenAI-compatible endpoint like vLLM, is typically sufficient. The right size depends on content volume, language coverage, and concurrency needs — pilot on a representative sample before committing to a specific model and hardware configuration.' },
           { q: 'Can a local LLM match a feature like Jasper\'s Brand Voice?', a: 'A local LLM can reach a similar practical outcome by grounding generation in a retrieval layer over your brand guidelines and top-performing past campaigns, or through prompt-based voice instructions, but it requires more setup than a commercial feature configured through a UI. It is a reasonable option specifically when the underlying brand material is sensitive enough that a company prefers it not sit in a third-party vendor\'s pipeline.' },
           { q: 'How does this guide differ from PromptQuorum\'s brand voice AI article?', a: 'The companion [Brand Voice AI: How to Train Models to Match Your Tone](/prompt-engineering/your-brand-voice-ai) guide is a hands-on, single-technique walkthrough — voice pillars, prompt templates, and tool comparison — aimed at individual marketers and brand managers. This article is the enterprise procurement decision: mainstream platforms versus a self-hosted stack, comparison economics, and the regulatory landscape, aimed at CMO-office and IT buyers.' },
           { q: 'Is customer-journey automation covered by a self-hosted approach?', a: 'Partially. Customer-journey automation (multi-step, trigger-based campaign sequencing) is moderate-fit for self-hosting in this guide\'s use-case map — the orchestration logic itself is not the sensitive part, but any generated content or segmentation decision feeding into that journey can be. Most enterprises keep journey orchestration on a mainstream platform and self-host only the content-generation or segmentation components feeding it.' },
+          { q: 'How do Jacquard and Persado compare for brand-safe marketing copy?', a: 'Both generate or optimize marketing copy for enterprise channels. Jacquard (formerly Phrasee) describes agents for performance, compliance, and brand rules across email, SMS, push, in-app, paid social, and web, with team sign-off. Persado describes scoring and optimizing content from predicted customer response, sold as a studio, an API, and a connector for AI assistants. PromptQuorum has not tested either; compare them on your own past campaigns.' },
+          { q: 'Are there alternatives to Salesforce Marketing Cloud that let you add AI step by step?', a: 'Yes. HubSpot adds AI agents on top of its own CRM records, Jasper can be used for content only, and Jacquard or Persado for copy only, alongside your existing sending platform. A self-hosted model can take one workflow such as ad variants. Check integration with your current stack before you add a layer.' },
+          { q: 'Which option handles multilingual marketing content?', a: 'Jasper lists translation agents in its Business plan. For self-hosting, pick a model that documents your target languages and test each language with native reviewers, because quality differs between languages. PromptQuorum has not tested these products or models for multilingual marketing quality.' },
+          { q: 'How should a marketing team be organised for generative AI?', a: 'Give each workflow one owner, name a brand reviewer who approves output before it reaches customers, involve a data-protection contact wherever personal data is used, and add an engineer only if you self-host. Track one metric per workflow, such as time per approved asset or cost per asset.' },
+          { q: 'Does this guide cover tools that monitor brand visibility in AI answers?', a: 'No. Tracking how AI assistants describe your brand is a separate category from the content and personalization platforms compared here. Some of these vendors offer related features: HubSpot lists an AEO tool (beta) and Jasper lists GEO agents in its Business plan.' },
         ],
       },
       relatedReading: {
@@ -434,7 +473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'en',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -454,21 +493,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Beste KI-Marketing-Software für Unternehmen 2026: Datenschutzfreundliche Optionen im Vergleich',
     seoTitle: 'Beste KI-Marketing-Software für Unternehmen (2026)',
     intro:
-      'KI berührt heute fast jede Phase des Marketing-Funnels im Unternehmen — vom Verfassen von Anzeigentexten über die Generierung markenkonformer Inhalte in großem Umfang bis zur Segmentierung von Kunden für Personalisierung und zur Automatisierung mehrstufiger Customer Journeys. Etablierte Plattformen wie HubSpot, Salesforce Marketing Cloud, Adobe, Jasper und Persado erledigen das auf Anbieter-Infrastruktur. Für die Workflows, die auf den sensibelsten Daten eines Unternehmens basieren — First-Party-Kundendaten, proprietäre Markenrichtlinien und unveröffentlichte Kampagnenstrategien — hält ein selbst gehosteter Local-LLM-Ansatz diese Inhalte vollständig von Drittanbieter-Infrastruktur fern und kann die Kosten pro Token bei hohem Content-Volumen deutlich senken. Dieser Leitfaden vergleicht beide Wege und behandelt die regulatorische Realität (DSGVO/CCPA-Profiling- und Einwilligungsregeln, FTC- und EU-KI-Verordnung-Kennzeichnungspflichten für KI-generierte Inhalte), die unabhängig von der Wahl gilt. Für eine praktische Anleitung zum Prompten in der eigenen Markenstimme siehe [Brand Voice AI: So trainieren Sie Modelle auf Ihren Tonfall](/de/prompt-engineering/your-brand-voice-ai) — dieser Artikel behandelt die Beschaffungsentscheidung zwischen Plattform und Self-Hosting, nicht die Prompt-Technik.',
+      'KI berührt heute fast jede Phase des Marketing-Funnels im Unternehmen — vom Verfassen von Anzeigentexten über die Generierung markenkonformer Inhalte in großem Umfang bis zur Segmentierung von Kunden für Personalisierung und zur Automatisierung mehrstufiger Customer Journeys. Etablierte Plattformen wie HubSpot, Salesforce Marketing Cloud, Adobe, Jasper und Persado erledigen das auf Anbieter-Infrastruktur. Für die Workflows, die auf den sensibelsten Daten eines Unternehmens basieren — First-Party-Kundendaten, proprietäre Markenrichtlinien und unveröffentlichte Kampagnenstrategien — kann ein selbst gehosteter Local-LLM-Ansatz auf eigener Hardware diese Inhalte von KI-Diensten Dritter fernhalten und die Kosten pro Token bei hohem Content-Volumen senken. Dieser Leitfaden vergleicht beide Wege und behandelt die regulatorische Realität (DSGVO/CCPA-Profiling- und Einwilligungsregeln, Regeln der FTC gegen Irreführung und Transparenzpflichten der EU-KI-Verordnung für KI-generierte Inhalte), die unabhängig von der Wahl gilt. Für eine praktische Anleitung zum Prompten in der eigenen Markenstimme siehe [Brand Voice AI: So trainieren Sie Modelle auf Ihren Tonfall](/de/prompt-engineering/your-brand-voice-ai) — dieser Artikel behandelt die Beschaffungsentscheidung zwischen Plattform und Self-Hosting, nicht die Prompt-Technik.',
     metaDescription:
       'Vergleich von KI-Marketing-Plattformen (HubSpot, Salesforce, Adobe, Jasper, Persado) mit selbst gehostetem Local-LLM-Ansatz für Segmentierung, Markenstimme und Content in großem Umfang.',
     twitterDescription:
       'KI-Marketing-Software im Vergleich: etablierte Anbieterplattformen vs. selbst gehostete Local LLMs für Kundensegmentierung, Markenstimme-Content und Anzeigentexte in großem Umfang.',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Mistral 7B'],
+    current_models_mentioned: [],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       'Marketing- und CMO-Verantwortliche sowie IT-Einkäufer in Unternehmen, die KI-gestützte Marketing-Software für Content-Generierung, Personalisierung und Kampagnenautomatisierung evaluieren.',
@@ -485,7 +524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ftc kennzeichnung ki content',
     ],
     leadAnswerBlock:
-      '**Etablierte KI-Marketing-Plattformen — HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado — decken Content-Generierung, Personalisierung und Kampagnenanalyse über Anbieter-KI ab, während ein selbst gehosteter Local-LLM-Stack die sensibelsten Marketing-Inputs (First-Party-Kundendaten, unveröffentlichte Kampagnenstrategie, proprietäre Markenrichtlinien) von Drittanbieter-Infrastruktur fernhält und die Kosten pro Token bei hohem Content-Volumen senkt.** Was passt, hängt davon ab, wie viel Kontrolle Ihr Rechts-, Daten- und Finanzteam über Kundendatenfluss und Generierungskosten benötigt — nicht davon, welche KI die besseren Texte schreibt.',
+      '**Etablierte KI-Marketing-Plattformen — HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado — decken Content-Generierung, Personalisierung und Kampagnenanalyse über Anbieter-KI ab, während ein selbst gehosteter Local-LLM-Stack die sensibelsten Marketing-Inputs (First-Party-Kundendaten, unveröffentlichte Kampagnenstrategie, proprietäre Markenrichtlinien) von Drittanbieter-Infrastruktur fernhält und die Kosten pro Token bei hohem Content-Volumen senken kann.** Was passt, hängt davon ab, wie viel Kontrolle Ihr Rechts-, Daten- und Finanzteam über Kundendatenfluss und Generierungskosten benötigt — nicht davon, welche KI die besseren Texte schreibt.',
     affiliateLinks: AFFILIATE_LINKS_DE,
     quickAnswerTop: {
       de: {
@@ -496,10 +535,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Etablierte Plattformen bündeln KI-Hosting, Support und Integrationen — am schnellsten einsatzbereit, Daten verlassen die eigene Infrastruktur',
           'Selbst gehostete Local LLMs halten First-Party-Kundendaten und unveröffentlichte Kampagneninhalte auf eigener Infrastruktur',
           'Kundendaten-Personalisierung berührt DSGVO/CCPA-Profiling- und Einwilligungsanforderungen unabhängig von der Plattform',
-          'KI-generierte Anzeigeninhalte unterliegen in manchen Rechtsräumen FTC-Kennzeichnungspflichten und den Transparenzvorgaben der EU-KI-Verordnung',
+          'KI-generierte Anzeigeninhalte können FTC-Fragen zur Irreführung und Transparenzfragen nach Artikel 50 der EU-KI-Verordnung aufwerfen',
           'Dies ist keine Rechtsberatung — regulatorische Pflichten unterscheiden sich je nach Rechtsraum; vor jedem Ansatz Rechtsberatung einholen',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -507,6 +546,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Kurzfakten', anchor: '#quick-facts' },
       { label: 'Wo KI Marketing-Workflows berührt', anchor: '#use-case-map' },
       { label: 'Etablierte KI-Marketing-Plattformen im Vergleich', anchor: '#commercial-platforms' },
+      { label: 'Veröffentlichte Listenpreise', anchor: '#platform-pricing' },
+      { label: 'Auswahl: Sechs Prüfpunkte vor dem Funktionsvergleich', anchor: '#how-to-choose' },
       { label: 'Regulatorisches Risiko: Datenschutz & Anzeigenkennzeichnung', anchor: '#regulatory-risk' },
       { label: 'Die selbst gehostete Alternative', anchor: '#self-hosted-approach' },
       { label: 'Einen selbst gehosteten Marketing-KI-Stack aufbauen', anchor: '#deployment-steps' },
@@ -524,8 +565,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Etablierte KI-Marketing-Plattformen und ein selbst gehosteter Local-LLM-Stack lösen unterschiedliche Probleme, nicht konkurrierende Versionen desselben.** HubSpot, Salesforce Marketing Cloud, Adobe, Jasper und Persado sind der schnellste Weg zur Produktion; Self-Hosting ist die Antwort, wenn Kundendaten oder Content-Volumen diesen Weg teuer oder riskant machen.',
           '**Kundensegmentierung, markenkonforme Content-Generierung und Content in großem Umfang sind die stärksten Kandidaten fürs Self-Hosting** — sie berühren regelmäßig sensible Daten (First-Party-CRM-/Verhaltensdaten, proprietäre Markenrichtlinien und vergangene Kampagnen) oder eine Kostenkurve, die ein Unternehmen bei Skalierung nicht über eine Drittanbieter-API abwickeln möchte.',
-          '**Personalisierung mit Kundendaten ist eine regulierte Tätigkeit, kein generisches Feature** — DSGVO-Profiling-Regeln und CCPA/CPRA-Opt-out-Rechte gelten für KI-gestützte Segmentierung, kommerziell oder selbst gehostet.',
-          '**KI-generierte Anzeigen- und Marketinginhalte bringen in manchen Rechtsräumen Kennzeichnungspflichten mit sich** — FTC-Leitlinien zu Endorsements/synthetischen Inhalten in den USA und die Transparenzpflichten aus Artikel 50 der EU-KI-Verordnung gelten je nach Verbreitungsort der Kampagne.',
+          '**Personalisierung mit Kundendaten ist eine regulierte Tätigkeit, kein generisches Feature** — das Widerspruchsrecht der DSGVO gegen Profiling für Direktwerbung und das CCPA/CPRA-Recht, dem Verkauf oder der Weitergabe personenbezogener Daten zu widersprechen, gelten für KI-gestützte Segmentierung, kommerziell oder selbst gehostet.',
+          '**KI-generierte Marketinginhalte können Kennzeichnungspflichten auslösen** — Artikel 50 der EU-KI-Verordnung gilt seit dem 2. August 2026; die Offenlegungspflicht für Betreiber zielt auf Deepfakes und Texte von öffentlichem Interesse, nicht auf jede Anzeige. In den USA verbietet die FTC irreführende Aussagen und gefälschte Bewertungen, auch KI-generierte.',
           '**Dies ist keine Rechtsberatung.** Einwilligungspflichten, Profiling-Beschränkungen und KI-Kennzeichnungsregeln unterscheiden sich je nach Rechtsraum — vor jedem KI-gestützten Personalisierungs- oder Content-Workflow qualifizierte Rechtsberatung einholen.',
           '**Eine reine Prompt-Technik-Anleitung zur eigenen Markenstimme gibt es separat** — siehe [Brand Voice AI: So trainieren Sie Modelle auf Ihren Tonfall](/de/prompt-engineering/your-brand-voice-ai) für diese spezifische Fertigkeit.',
         ],
@@ -544,11 +585,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Kurzfakten',
         items: [
-          '**DSGVO-Profiling-Regeln:** Artikel 22 der Verordnung (EU) 2016/679 gewährt Betroffenen Rechte im Zusammenhang mit automatisierter Entscheidungsfindung und Profiling, was direkt auf KI-gestützte Kundensegmentierung und Personalisierung zutrifft.',
-          '**CCPA/CPRA:** Kalifornische Verbraucher haben das Recht, dem Verkauf/der Weitergabe personenbezogener Daten und bestimmten automatisierten Entscheidungstechnologien zu widersprechen, einschließlich KI-gestützter Marketing-Personalisierung.',
-          '**Hier verglichene etablierte Plattformen:** HubSpot, Salesforce Marketing Cloud (Einstein), Adobe (Firefly/Sensei GenAI), Jasper und Persado — jeweils reale, aktuell aktive Produkte, keine Hypothese.',
-          '**Artikel 50 der EU-KI-Verordnung:** führt Transparenzpflichten für KI-Systeme ein, die synthetische Audio-, Bild-, Video- oder Textinhalte generieren — relevant für KI-generiertes Marketing-Kreativmaterial, das in der EU verbreitet wird.',
-          '**Kostenspanne Self-Hosted-Infrastruktur:** etwa 0,34–2,99 $/Stunde für Cloud-GPU-Kapazität, geeignet für einen Pilotversuch mit mittelgroßem Modell (7–32B Parameter), vor Einrechnung des Engineering-Aufwands.',
+          '**DSGVO-Profiling-Regeln:** Artikel 21 der Verordnung (EU) 2016/679 gibt ein Widerspruchsrecht gegen Profiling für Direktwerbung; Artikel 22 betrifft ausschließlich automatisierte Entscheidungen mit rechtlicher oder ähnlich erheblicher Wirkung.',
+          '**CCPA/CPRA:** Verbraucher in Kalifornien können dem Verkauf oder der Weitergabe personenbezogener Daten widersprechen, auch für kontextübergreifende verhaltensbasierte Werbung. Die CPPA-Regeln zu automatisierten Entscheidungstechnologien (Einhaltung ab 1. Januar 2027) stellen klar, dass Werbung an Verbraucher keine „significant decision“ im Sinne dieser Regeln ist.',
+          '**Hier verglichene etablierte Plattformen:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly und GenStudio), Jasper, Persado und Jacquard.',
+          '**Artikel 50 der EU-KI-Verordnung:** gilt seit dem 2. August 2026. Anbieter müssen synthetische Ausgaben maschinenlesbar markieren; Betreiber müssen Deepfakes und KI-generierte Texte zu Themen von öffentlichem Interesse offenlegen, mit Ausnahmen.',
+          '**Listenpreise für Cloud-GPUs:** etwa 0,34–3,19 $ pro GPU-Stunde, von einer RTX 4090 bei RunPod bis zu einer A100 80 GB bei Lambda (Listenpreise Stand 13. Dezember 2026), ohne Engineering-Aufwand.',
           '**Dies ist keine Rechtsberatung** — regulatorische Pflichten für KI im Marketing und in der Werbung unterscheiden sich je nach Rechtsraum und ändern sich mit der Zeit; aktuelle Anforderungen vor der Umsetzung mit Rechtsberatung abklären.',
         ],
       },
@@ -556,7 +597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'use-case-map',
         title: 'Wo KI tatsächlich Marketing-Workflows berührt',
         content:
-          '**"KI im Marketing" ist keine einzelne Kaufentscheidung — es sind sechs oder mehr separate Workflows mit sehr unterschiedlichen Datensensibilitäts- und Kostenprofilen.** Sie als eine Entscheidung zu behandeln, ist der erste Fehler, den die meisten Unternehmen machen.',
+          '**"KI im Marketing" ist keine einzelne Kaufentscheidung — es sind sechs oder mehr separate Workflows mit sehr unterschiedlichen Datensensibilitäts- und Kostenprofilen.** Sie als eine Entscheidung zu behandeln, ist ein häufiger Fehler.',
         columns: ['Marketing-Workflow', 'Beispiel etablierte Tools', 'Daten-/Kostensensibilität', 'Self-Hosted-Eignung'],
         rows: [
           { 'Marketing-Workflow': 'Anzeigentext-Generierung', 'Beispiel etablierte Tools': 'Persado, Jasper', 'Daten-/Kostensensibilität': 'Hohes Volumen/Kosten', 'Self-Hosted-Eignung': 'Stark' },
@@ -574,18 +615,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Diese Plattformen sind reale, aktuell aktive Produkte mit öffentlich dokumentierten KI-Funktionen — keine der folgenden Beschreibungen ist ein PromptQuorum-Testergebnis, und keine sollte als Empfehlung zum Compliance-Status eines Anbieters gelesen werden.** Aktuellen Funktionsumfang und Preise vor dem Kauf direkt beim jeweiligen Anbieter verifizieren.',
         items: [
-          '[HubSpot](https://www.hubspot.com) bündelt KI-gestützte Content-Erstellung und Kampagnen-Tools (Breeze/Content-Assistant-Funktionen) direkt in seinem Marketing-Hub — ein häufiger Einstiegspunkt für KI bei Mid-Market- und Unternehmens-Marketingteams, die HubSpot bereits für CRM und Kampagnen nutzen.',
-          '[Salesforce Marketing Cloud](https://www.salesforce.com/products/marketing-cloud/) wendet seine Einstein-KI-Schicht auf Kundensegmentierung, Journey-Personalisierung und prädiktives Engagement-Scoring auf Basis der vorhandenen Salesforce-Kundendaten an — der häufigste Einstiegspunkt für KI-gestützte Personalisierung in großen Unternehmen, die bereits Salesforce nutzen.',
-          '[Adobe](https://www.adobe.com/products/firefly.html) bietet generative Content-Tools (Firefly), integriert in Experience Cloud und Creative Cloud, für Bild-/Videogenerierung bei Kampagnen sowie die breiteren Sensei-GenAI-Funktionen für Content- und Workflow-Automatisierung.',
-          '[Jasper](https://www.jasper.ai) ist eine Enterprise-Content-Generierungsplattform mit einer dedizierten Brand-Voice-Funktion, die aus Beispieltexten ein wiederverwendbares Stilprofil trainiert — gezielt für konsistente, markenkonforme Inhalte in großem Umfang in großen Marketingteams.',
-          '[Persado](https://www.persado.com) wendet KI-gestützte Sprachoptimierung speziell auf Marketing- und Anzeigentexte an, testet und generiert Wort-Varianten mit dem Ziel messbarer Engagement-Steigerung statt allgemeiner Content-Erstellung.',
+          '[HubSpot](https://www.hubspot.com/products/artificial-intelligence) baut KI in seinen Marketing-Hub ein: Breeze Assistant und Agenten wie Content Agent und Campaign Agent, die mit den in HubSpot gepflegten CRM-Daten arbeiten.',
+          '[Salesforce Marketing Cloud](https://www.salesforce.com/marketing/) verbindet Daten, KI und Automatisierung. Marketing Cloud Next enthält einen Campaign Agent, der aus Ihren Zielen und Leitplanken Kampagnen baut, mit Data 360 als Kundendatenschicht.',
+          '[Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain) bündelt seine Marketing-KI unter CX Enterprise, mit GenStudio und Firefly für markenkonforme Bild-, Video- und Kampagneninhalte sowie einem CX-Enterprise-Coworker-Agenten in GenStudio.',
+          '[Jasper](https://www.jasper.ai/pricing) ist eine Content-Plattform für Marketing mit einer Brand-Voice-Funktion, die den Ton vorhandener Inhalte analysiert und auf neue Texte anwendet, sowie Agenten für Marketing-Workflows.',
+          '[Persado](https://www.persado.com) bewertet und optimiert Marketingtexte anhand von Vorhersagen zur Kundenreaktion, angeboten als Studio für Unternehmensteams, als API und als Anbindung an KI-Assistenten.',
+          '[Jacquard](https://www.jacquard.com) (früher Phrasee) erzeugt und prüft Markentexte für E-Mail, SMS, Push, In-App, Paid Social und Web, mit Agenten für Performance, Compliance und Markenregeln.',
+        ],
+      },
+      platformPricing: {
+        id: 'platform-pricing',
+        title: 'Veröffentlichte Listenpreise',
+        content:
+          '**Einige dieser Anbieter veröffentlichen Einstiegspreise, andere erstellen individuelle Angebote.** Listenpreise Stand 13. Dezember 2026 in US-Dollar, ohne Steuern, Zusatzmodule und verhandelte Rabatte.',
+        columns: ['Plattform', 'Veröffentlichter Preis', 'Zu prüfen'],
+        rows: [
+          { 'Plattform': '[HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)', 'Veröffentlichter Preis': 'Ab 3.600 $/Monat', 'Zu prüfen': '5 Core Seats, 10.000 Kontakte; 7.000 $ Onboarding' },
+          { 'Plattform': '[Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)', 'Veröffentlichter Preis': '1.500 $ (Growth) / 3.250 $ (Advanced)', 'Zu prüfen': 'Pro Organisation und Monat, jährlich; Add-ons extra' },
+          { 'Plattform': '[Jasper Pro](https://www.jasper.ai/pricing)', 'Veröffentlichter Preis': '59 $/Platz/Monat jährlich, 69 $ monatlich', 'Zu prüfen': 'Business-Tarif auf Angebot' },
+          { 'Plattform': '[Persado](https://www.persado.com)', 'Veröffentlichter Preis': 'Anbindung ab 49,99 $/Monat', 'Zu prüfen': 'Enterprise-Vertrag auf Angebot' },
+          { 'Plattform': 'Adobe, Jacquard', 'Veröffentlichter Preis': 'Beim Anbieter anfragen', 'Zu prüfen': 'Auf den gelesenen Seiten kein Listenpreis' },
+        ],
+      },
+      howToChoose: {
+        id: 'how-to-choose',
+        title: 'Auswahl: Sechs Prüfpunkte vor dem Funktionsvergleich',
+        content:
+          '**Legen Sie zuerst fest, welcher Workflow klemmt, und vergleichen Sie dann nur Tools dieses Typs.** CRM-basierte Plattform, Content-Tool und Textoptimierer lösen unterschiedliche Probleme.',
+        items: [
+          '**Workflow:** den Schritt benennen, der am meisten Zeit kostet (Segmentierung, Content-Produktion, Kampagnensteuerung, Texttests oder Reporting).',
+          '**Datenanbindung:** prüfen, welche CRM-, Marketing-Automation-, Anzeigen- und Webanalysedaten das Tool lesen kann und was migriert werden muss.',
+          '**Training und Aufbewahrung:** schriftlich klären, ob Ihre Eingaben Anbietermodelle trainieren, wo sie liegen und wie lange sie gespeichert werden.',
+          '**Markenkontrolle und Freigabe:** festlegen, wer Ergebnisse freigibt, ob Markenregeln bei der Erzeugung greifen und ob Freigaben protokolliert werden.',
+          '**Gesamtkosten:** Onboarding, Plätze, Kontaktstufen, Add-ons, Nutzungsguthaben und Migration zum Abopreis addieren.',
+          '**Klein starten:** einen Schritt mit menschlicher Freigabe und einer Kennzahl pilotieren, dann ausweiten.',
         ],
       },
       regulatoryRisk: {
         id: 'regulatory-risk',
         title: 'Regulatorisches Risiko: Datenschutz und Anzeigenkennzeichnung',
         content:
-          '**KI-gestützte Kundenpersonalisierung und KI-generierte Marketinginhalte bewegen sich beide in regulierten Bereichen — das gilt gleichermaßen für jede Plattform und jeden Ansatz in diesem Leitfaden, kommerziell oder selbst gehostet.** Nach der DSGVO (Verordnung (EU) 2016/679) regelt Artikel 22 automatisierte Entscheidungsfindung und Profiling, was direkt auf KI-gestützte Segmentierung und Personalisierung auf Basis von Kundendaten zutrifft. In den USA gewährt der kalifornische CCPA/CPRA Verbrauchern Rechte, dem Verkauf/der Weitergabe personenbezogener Daten und bestimmten automatisierten Entscheidungstechnologien zu widersprechen. Zusätzlich bringen KI-generierte Werbe- und Marketinginhalte Kennzeichnungsfragen mit sich: Die US-amerikanische FTC hat Leitlinien zu KI-generierten Endorsements und irreführenden KI-gestützten Marketingpraktiken veröffentlicht, und Artikel 50 der EU-KI-Verordnung führt Transparenzpflichten für Systeme ein, die synthetische Audio-, Bild-, Video- oder Textinhalte generieren, die in der EU verbreitet werden.',
+          '**KI-gestützte Kundenpersonalisierung und KI-generierte Marketinginhalte sind beide reguliertes Terrain, für jede Plattform und jeden Ansatz in diesem Leitfaden.** Nach der DSGVO (Verordnung (EU) 2016/679) gibt Artikel 21 Betroffenen das Recht, Direktwerbung einschließlich des damit verbundenen Profilings zu widersprechen; Artikel 22 betrifft ausschließlich automatisierte Entscheidungen mit rechtlicher oder ähnlich erheblicher Wirkung. In Kalifornien gibt der CCPA/CPRA das Recht, dem Verkauf oder der Weitergabe personenbezogener Daten zu widersprechen. Artikel 50 der EU-KI-Verordnung gilt seit dem 2. August 2026. In den USA erfassen die FTC-Regeln gegen irreführende Aussagen und gefälschte Bewertungen auch KI-generierte Inhalte.',
         items: [
           '**Dies ist keine Rechtsberatung.** Welche Regeln gelten, hängt vom Rechtsraum, dem konkreten Kundendatenfluss und der Art der Verbreitung des KI-generierten Inhalts ab — Pflichten unterscheiden sich je nach Gesetz und ändern sich mit der Zeit.',
           'Die Aussage eines Anbieters, sein Produkt biete "datenschutzsichere Personalisierung" oder "konforme KI-Inhalte", entspricht nicht automatisch der Erfüllung der spezifischen gesetzlichen Anforderungen eines bestimmten Rechtsraums durch Ihre konkrete Implementierung — aktuelle Dokumentation und rechtliche Anwendbarkeit direkt mit Rechtsberatung und Anbieter verifizieren, nicht anhand von Marketingmaterial.',
@@ -602,7 +672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Kundensegmentierung auf First-Party-Daten:** Ein Local LLM kann Kunden anhand von Verhaltens- und Transaktionsdaten aus dem CRM clustern und bewerten, ohne dass diese First-Party-Daten je eine Drittanbieter-API erreichen — das Modell läuft auf eigener Infrastruktur, und Segmentdefinitionen benötigen weiterhin eine Freigabe durch das Marketingteam, bevor eine Kampagne sie anspricht.',
           '**Fine-Tuning und Prompting der Markenstimme:** Proprietäre Markenrichtlinien und Daten zur Performance vergangener Kampagnen sind genau das Material, das die meisten Unternehmen ungern in der Trainings- oder Kontext-Pipeline eines Drittanbieters sehen — ein Local LLM lässt sich vollständig auf eigener Infrastruktur mit diesem Material prompten oder leicht fine-tunen und erreicht ein ähnliches praktisches Ergebnis wie eine kommerzielle Brand-Voice-Funktion, ohne dass die Daten das Haus verlassen.',
-          '**Content-Generierung in großem Umfang:** Anzeigentext-Varianten, Produktbeschreibungen und lokalisierter Kampagnentext im großen Stil über Cloud-APIs pro Token abgerechnet werden bei Unternehmensvolumen schnell teuer — ein selbst gehostetes mittelgroßes Modell überführt diese Kosten in fixe Rechenleistung statt in eine Pro-Token-Rechnung, was sich meist lohnt, sobald das Volumen hoch und stabil genug für den Setup-Aufwand ist.',
+          '**Content-Generierung in großem Umfang:** Anzeigentext-Varianten, Produktbeschreibungen und lokalisierter Kampagnentext im großen Stil über Cloud-APIs pro Token abgerechnet können bei Unternehmensvolumen teuer werden — ein selbst gehostetes mittelgroßes Modell überführt diese Kosten in fixe Rechenleistung statt in eine Pro-Token-Rechnung, was sich lohnen kann, sobald das Volumen hoch und stabil genug für den Setup-Aufwand ist.',
           'Für den Vergleich der RAG-Plattform und Vektordatenbank hinter einem Brand-Voice- oder Kampagnenhistorie-Retrieval-Aufbau siehe [beste RAG-Tools für Geschäftsdokumente](/de/power-local-llm/best-rag-tools-for-business-documents-2026) und [Enterprise-RAG- und Vektordatenbank-Bereitstellung](/de/power-local-llm/enterprise-rag-vector-database-deployment-guide); für das Compliance-Kontrollset, sobald regulierte personenbezogene Daten in die Pipeline gelangen, siehe [DSGVO-konformes lokales RAG für sensible Dokumente](/de/power-local-llm/local-rag-for-private-business-data).',
         ],
       },
@@ -624,11 +694,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cost-comparison',
         title: 'Kosten: SaaS-Abo vs. selbst gehostete Infrastruktur',
         content:
-          '**Etablierte Plattformen berechnen pro Sitzplatz oder Kontakt-/Versandvolumen, meist über ein individuelles Enterprise-Angebot; selbst gehostete Infrastruktur tauscht dieses planbare Abo gegen Pay-as-you-go-Rechenleistung plus Engineering-Aufwand.** Keines ist grundsätzlich günstiger — die Antwort hängt vom Content-Volumen, der internen Engineering-Kapazität und davon ab, wie viel Gewicht Ihr Unternehmen darauf legt, First-Party-Kundendaten von Drittanbieter-Infrastruktur fernzuhalten.',
+          '**Etablierte Plattformen rechnen nach Plätzen, Kontaktvolumen oder Vertrag ab, mit teils veröffentlichten, teils individuellen Preisen; selbst gehostete Infrastruktur tauscht dieses Abo gegen Rechenleistung plus Engineering-Aufwand.** Keines ist grundsätzlich günstiger. Auch eine gemietete Cloud-GPU ist Drittanbieter-Infrastruktur: mit Testdaten pilotieren oder vorher einen Auftragsverarbeitungsvertrag abschließen.',
         columns: ['Kriterium', 'Etablierte Plattform', 'Self-Hosted-Stack'],
         rows: [
-          { 'Kriterium': 'Preismodell', 'Etablierte Plattform': 'Pro Sitzplatz/Kontaktvolumen, individuelles Angebot', 'Self-Hosted-Stack': 'Pay-as-you-go Rechenleistung + Engineering-Zeit' },
-          { 'Kriterium': 'Cloud-GPU-Kostenspanne', 'Etablierte Plattform': 'Im Abo enthalten', 'Self-Hosted-Stack': '~0,34-2,99 $/Std. (A100/H100-Klasse)' },
+          { 'Kriterium': 'Preismodell', 'Etablierte Plattform': 'Pro Platz / Kontakte / Vertrag', 'Self-Hosted-Stack': 'Pay-as-you-go Rechenleistung + Engineering-Zeit' },
+          { 'Kriterium': 'Cloud-GPU-Kostenspanne', 'Etablierte Plattform': 'Im Abo enthalten', 'Self-Hosted-Stack': '~1,19–4,89 $ pro GPU-Stunde (A100/H100)' },
           { 'Kriterium': 'Datenstandort', 'Etablierte Plattform': 'Anbieter-Infrastruktur', 'Self-Hosted-Stack': 'Eigene Infrastruktur' },
           { 'Kriterium': 'Grenzkosten bei hohem Volumen', 'Etablierte Plattform': 'Skaliert mit Pro-Token/Versand-Preisen', 'Self-Hosted-Stack': 'In fixe Rechenleistung umgelegt' },
           { 'Kriterium': 'Einrichtungsaufwand', 'Etablierte Plattform': 'Niedrig — konfigurieren und loslegen', 'Self-Hosted-Stack': 'Hoch — aufbauen, absichern, warten' },
@@ -638,7 +708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision-guide',
         title: 'Welcher Ansatz passt zu Ihrem Team?',
         content:
-          '**Die meisten Unternehmen fahren beide Wege parallel, statt sich ausschließlich für einen zu entscheiden — etablierte Plattformen für Kampagnenmanagement und breite Analyse, Self-Hosting für die sensibelsten oder volumenstärksten Workflows.** Nutzen Sie die folgenden Profile, um pro Workflow zu entscheiden, nicht pro Unternehmen.',
+          '**Viele Unternehmen können beide Wege parallel fahren, statt sich ausschließlich für einen zu entscheiden — etablierte Plattformen für Kampagnenmanagement und breite Analyse, Self-Hosting für die sensibelsten oder volumenstärksten Workflows.** Nutzen Sie die folgenden Profile, um pro Workflow zu entscheiden, nicht pro Unternehmen.',
         items: [
           '**Kleines Marketingteam ohne dedizierte Engineering-Unterstützung:** eine etablierte Plattform für den gesamten Workflow nutzen — der Einrichtungs- und Wartungsaufwand von Self-Hosting lohnt sich bei dieser Größenordnung nicht.',
           '**Unternehmen mit eigenem Engineering und hohem Content-Volumen (Hunderte Anzeigentext-Varianten oder Produktbeschreibungen pro Monat):** speziell Content-Generierung und Anzeigentext-Produktion selbst hosten, wo sich die Einsparung bei den Pro-Token-Kosten am schnellsten summiert.',
@@ -667,24 +737,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Verordnung (EU) 2016/679 (DSGVO), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Artikel-22-Bestimmungen zu automatisierter Entscheidungsfindung und Profiling, relevant für KI-gestützte Personalisierung.',
           '[California Privacy Protection Agency: CCPA/CPRA](https://cppa.ca.gov/regulations/) — Verbraucherrechte zum Widerspruch gegen den Verkauf/die Weitergabe personenbezogener Daten und automatisierte Entscheidungstechnologie.',
+          '[US-FTC: Verbot gefälschter Bewertungen und Testimonials](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — erfasst auch KI-generierte Fake-Bewertungen.',
           '[US-FTC: Leitlinien zu KI und Werbung](https://www.ftc.gov/business-guidance/resources/aiming-truth-fairness-equity-your-companys-use-ai) — bundesweite Leitlinien relevant für KI-generierte und KI-gestützte Marketingaussagen.',
           '[Verordnung (EU) 2024/1689 (EU-KI-Verordnung), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — Artikel-50-Transparenzpflichten für KI-Systeme, die synthetische Inhalte generieren.',
           '[vLLM-Dokumentation](https://docs.vllm.ai/) — OpenAI-kompatible Serving-Schicht, referenziert für das selbst gehostete Bereitstellungsmuster.',
+          '[CPPA: beschlossener Verordnungstext zu automatisierten Entscheidungstechnologien](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — Definition der „significant decision“ und Stichtag.',
+          'Preisseiten der Anbieter: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
         ],
       },
       faq: {
         id: 'faq',
         title: 'Häufig gestellte Fragen',
         faqs: [
-          { q: 'Muss ich kennzeichnen, dass Marketinginhalte von KI erstellt wurden?', a: 'Das hängt vom Rechtsraum und der Art des Inhalts ab. Artikel 50 der EU-KI-Verordnung führt Transparenzpflichten für KI-Systeme ein, die synthetische Audio-, Bild-, Video- oder Textinhalte generieren, die in der EU verbreitet werden, und die US-amerikanische FTC hat Leitlinien zu irreführenden KI-gestützten Marketing- und Endorsement-Praktiken veröffentlicht. Dies ist keine Rechtsberatung — aktuelle Kennzeichnungspflichten für Ihren konkreten Markt und Inhaltstyp vor der Veröffentlichung mit Rechtsberatung klären.' },
-          { q: 'Welche etablierten KI-Marketing-Plattformen sind heute tatsächlich im aktiven Einsatz?', a: 'HubSpot (KI-gestützte Content- und Kampagnen-Tools), Salesforce Marketing Cloud (Einstein-KI für Segmentierung und Personalisierung), Adobe (generativer Content mit Firefly innerhalb von Experience Cloud/Creative Cloud), Jasper (Enterprise-Content-Generierung mit Brand-Voice-Funktion) und Persado (KI-gestützte Anzeigentext-Sprachoptimierung) sind alles reale, aktuell aktive Produkte mit öffentlich dokumentierten KI-Funktionen. Aktuellen Funktionsumfang direkt beim jeweiligen Anbieter verifizieren, da sich Produktfunktionen ändern.' },
-          { q: 'Kann ein selbst gehostetes Local LLM HubSpot oder Salesforce Marketing Cloud ersetzen?', a: 'Nein — Self-Hosting wird in diesem Leitfaden nicht als vollständiger Ersatz für eine Marketing-Plattform positioniert. Es ist eine gezielte Alternative für die Workflows, bei denen es am meisten zählt, Daten von Drittanbieter-Infrastruktur fernzuhalten oder die Pro-Token-Kosten bei Skalierung zu senken: Kundensegmentierung, markenkonforme Content-Generierung und Content-Produktion in großem Umfang. Die meisten Unternehmen fahren beide Wege parallel, statt einen zu ersetzen.' },
+          { q: 'Muss ich kennzeichnen, dass Marketinginhalte von KI erstellt wurden?', a: 'Das hängt vom Inhalt und vom Markt ab. Artikel 50 der EU-KI-Verordnung gilt seit dem 2. August 2026: Anbieter generativer KI-Systeme müssen Ausgaben maschinenlesbar markieren, und Betreiber müssen Deepfakes sowie KI-generierte Texte zu Themen von öffentlichem Interesse offenlegen, mit Ausnahmen. Gewöhnliche Anzeigentexte fallen nicht automatisch darunter, eine synthetische Person oder Szene aber möglicherweise schon. In den USA geht die FTC gegen irreführende Aussagen und gefälschte Bewertungen vor, auch gegen KI-generierte. Dies ist keine Rechtsberatung; lassen Sie Ihren Fall prüfen.' },
+          { q: 'Welche etablierten KI-Marketing-Plattformen sind heute tatsächlich im aktiven Einsatz?', a: 'HubSpot (Breeze Assistant und Agenten), Salesforce Marketing Cloud (Marketing Cloud Next mit Campaign Agent), Adobe (GenStudio und Firefly innerhalb von CX Enterprise), Jasper (Content-Erstellung mit Brand Voice), Persado (Textbewertung und -optimierung) und Jacquard (Markentexte erzeugen und prüfen) dokumentieren diese KI-Funktionen auf ihren eigenen Seiten. Den aktuellen Umfang beim Anbieter prüfen, da sich Produkte ändern.' },
+          { q: 'Kann ein selbst gehostetes Local LLM HubSpot oder Salesforce Marketing Cloud ersetzen?', a: 'Nein — Self-Hosting wird in diesem Leitfaden nicht als vollständiger Ersatz für eine Marketing-Plattform positioniert. Es ist eine gezielte Alternative für die Workflows, bei denen es am meisten zählt, Daten von Drittanbieter-Infrastruktur fernzuhalten oder die Pro-Token-Kosten bei Skalierung zu senken: Kundensegmentierung, markenkonforme Content-Generierung und Content-Produktion in großem Umfang. Beide Wege parallel zu fahren ist oft praktischer, als einen zu ersetzen.' },
           { q: 'Erfüllt Self-Hosting der Kundensegmentierung automatisch DSGVO oder CCPA?', a: 'Nein. Self-Hosting entfernt einen Drittanbieter-Auftragsverarbeiter aus der Datenflusskarte, was relevant ist, erfüllt aber nicht automatisch alle geltenden Pflichten — die Profiling- und Einwilligungsregeln der DSGVO sowie die Opt-out-Rechte von CCPA/CPRA gelten unabhängig davon, wo das Segmentierungsmodell läuft. Siehe den ausführlichen [DSGVO-konformen lokalen RAG-Leitfaden](/de/power-local-llm/local-rag-for-private-business-data) für das vollständige Kontrollset und holen Sie für Ihre konkrete Implementierung Rechtsberatung ein.' },
           { q: 'Ist KI-generierter Anzeigentext konform mit FTC-Leitlinien?', a: 'Es gibt keinen pauschalen Compliance-Status, den ein Tool oder Setup beanspruchen kann. Die FTC hat Leitlinien zu irreführenden KI-gestützten Marketing- und Endorsement-Praktiken veröffentlicht, die unabhängig davon gelten, welche Plattform den KI-generierten Anzeigeninhalt erzeugt hat, kommerziell oder selbst gehostet. Aktuelle FTC-Leitlinien und deren Anwendung auf Ihre konkreten Anzeigeninhalte und Ihren Markt vor der Veröffentlichung in großem Umfang mit Rechtsberatung klären.' },
           { q: 'Welche Modellgröße wird für Content-Generierung in großem Umfang benötigt?', a: 'Das sind größtenteils strukturierte Generierungs- und Klassifizierungsaufgaben statt offenes Reasoning, daher reicht meist ein mittelgroßes Modell im Bereich von etwa 7–32B Parametern über einen OpenAI-kompatiblen Endpunkt wie vLLM. Die richtige Größe hängt von Content-Volumen, Sprachabdeckung und Parallelitätsanforderungen ab — vor der Festlegung auf ein bestimmtes Modell und eine Hardware-Konfiguration an einer repräsentativen Stichprobe pilotieren.' },
           { q: 'Kann ein Local LLM eine Funktion wie Jaspers Brand Voice erreichen?', a: 'Ein Local LLM kann ein ähnliches praktisches Ergebnis erreichen, indem die Generierung in einer Retrieval-Schicht über Markenrichtlinien und die erfolgreichsten früheren Kampagnen verankert wird, oder über prompt-basierte Stimm-Anweisungen — das erfordert jedoch mehr Einrichtungsaufwand als eine über eine Oberfläche konfigurierte kommerzielle Funktion. Es ist eine sinnvolle Option speziell dann, wenn das zugrunde liegende Markenmaterial so sensibel ist, dass ein Unternehmen es lieber nicht in der Pipeline eines Drittanbieters sehen möchte.' },
           { q: 'Wie unterscheidet sich dieser Leitfaden vom Brand-Voice-AI-Artikel von PromptQuorum?', a: 'Der begleitende Leitfaden [Brand Voice AI: So trainieren Sie Modelle auf Ihren Tonfall](/de/prompt-engineering/your-brand-voice-ai) ist eine praktische Anleitung zu einer einzelnen Technik — Stimm-Säulen, Prompt-Vorlagen und Tool-Vergleich — gerichtet an einzelne Marketer und Brand Manager. Dieser Artikel ist die Beschaffungsentscheidung auf Unternehmensebene: etablierte Plattformen versus selbst gehosteter Stack, Kostenvergleich und regulatorische Landschaft, gerichtet an CMO-Verantwortliche und IT-Einkäufer.' },
           { q: 'Wird Customer-Journey-Automatisierung von einem Self-Hosted-Ansatz abgedeckt?', a: 'Teilweise. Customer-Journey-Automatisierung (mehrstufige, trigger-basierte Kampagnensequenzierung) hat in der Anwendungsfallkarte dieses Leitfadens eine moderate Self-Hosting-Eignung — die Orchestrierungslogik selbst ist nicht der sensible Teil, aber generierte Inhalte oder Segmentierungsentscheidungen, die in diese Journey einfließen, können es sein. Die meisten Unternehmen behalten die Journey-Orchestrierung auf einer etablierten Plattform und hosten nur die Content-Generierungs- oder Segmentierungskomponenten selbst.' },
+          { q: 'Wie unterscheiden sich Jacquard und Persado bei markensicheren Werbetexten?', a: 'Beide erzeugen oder optimieren Marketingtexte für Unternehmenskanäle. Jacquard (früher Phrasee) beschreibt Agenten für Performance, Compliance und Markenregeln für E-Mail, SMS, Push, In-App, Paid Social und Web mit Freigabe durch das Team. Persado beschreibt Bewertung und Optimierung anhand der vorhergesagten Kundenreaktion, angeboten als Studio, API und Anbindung an KI-Assistenten. PromptQuorum hat keines der beiden getestet; vergleichen Sie sie an eigenen früheren Kampagnen.' },
+          { q: 'Gibt es Alternativen zu Salesforce Marketing Cloud, bei denen sich KI schrittweise ergänzen lässt?', a: 'Ja. HubSpot setzt KI-Agenten auf die eigenen CRM-Daten, Jasper lässt sich nur für Content nutzen, Jacquard oder Persado nur für Texte neben der bestehenden Versandplattform. Ein selbst gehostetes Modell kann einen Workflow wie Anzeigenvarianten übernehmen. Vor jeder zusätzlichen Schicht die Integration in den bestehenden Stack prüfen.' },
+          { q: 'Welche Option eignet sich für mehrsprachige Marketinginhalte?', a: 'Jasper führt Übersetzungsagenten im Business-Tarif auf. Beim Self-Hosting ein Modell wählen, das Ihre Zielsprachen dokumentiert, und jede Sprache mit Muttersprachlern prüfen, weil die Qualität je Sprache abweicht. PromptQuorum hat diese Produkte und Modelle nicht auf mehrsprachige Marketingqualität getestet.' },
+          { q: 'Wie sollte ein Marketingteam für generative KI organisiert sein?', a: 'Jeder Workflow bekommt eine verantwortliche Person, eine Markenprüfung gibt Ergebnisse vor dem Kundenkontakt frei, bei personenbezogenen Daten wird der Datenschutz eingebunden, und Engineering kommt nur beim Self-Hosting dazu. Pro Workflow eine Kennzahl verfolgen, etwa Zeit oder Kosten pro freigegebenem Asset.' },
+          { q: 'Behandelt dieser Leitfaden Tools zur Beobachtung der Markensichtbarkeit in KI-Antworten?', a: 'Nein. Zu verfolgen, wie KI-Assistenten Ihre Marke beschreiben, ist eine eigene Kategorie neben den hier verglichenen Content- und Personalisierungsplattformen. Einige Anbieter haben verwandte Funktionen: HubSpot führt ein AEO-Tool (Beta) und Jasper GEO-Agenten im Business-Tarif auf.' },
         ],
       },
       relatedReading: {
@@ -707,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/de/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'de',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -727,21 +805,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Meilleurs logiciels marketing IA pour entreprises 2026 : options respectueuses de la confidentialité comparées',
     seoTitle: 'Meilleurs logiciels marketing IA pour entreprises (2026)',
     intro:
-      "L'IA touche désormais presque chaque étape du tunnel marketing en entreprise — rédaction de textes publicitaires, génération de contenu de marque à grande échelle, segmentation client pour la personnalisation, et automatisation de parcours clients multi-étapes. Les plateformes courantes comme HubSpot, Salesforce Marketing Cloud, Adobe, Jasper et Persado gèrent cela sur une infrastructure hébergée par l'éditeur. Pour les workflows construits sur les données les plus sensibles d'une entreprise — données clients de première partie, lignes directrices de marque propriétaires et stratégies de campagne non publiées — une approche auto-hébergée par LLM local garde ce contenu entièrement hors de l'infrastructure d'un tiers, et peut réduire drastiquement le coût par token quand le volume de contenu devient important. Ce guide compare les deux approches, et couvre la réalité réglementaire (règles de profilage et de consentement RGPD/CCPA, obligations de divulgation FTC et loi européenne sur l'IA pour le contenu généré par IA) qui s'applique quel que soit le choix. Pour un guide pratique sur le prompt dans le ton de votre marque, voir [Brand Voice AI : comment entraîner des modèles à votre ton](/fr/prompt-engineering/your-brand-voice-ai) — cet article couvre la décision d'achat entreprise entre plateforme et auto-hébergement, pas la technique de prompt.",
+      "L'IA touche désormais presque chaque étape du tunnel marketing en entreprise — rédaction de textes publicitaires, génération de contenu de marque à grande échelle, segmentation client pour la personnalisation, et automatisation de parcours clients multi-étapes. Les plateformes courantes comme HubSpot, Salesforce Marketing Cloud, Adobe, Jasper et Persado gèrent cela sur une infrastructure hébergée par l'éditeur. Pour les workflows construits sur les données les plus sensibles d'une entreprise — données clients de première partie, lignes directrices de marque propriétaires et stratégies de campagne non publiées — une approche auto-hébergée par LLM local peut, sur votre propre matériel, tenir ce contenu à l'écart des services d'IA tiers et réduire le coût par token quand le volume de contenu devient important. Ce guide compare les deux approches, et couvre la réalité réglementaire (règles de profilage et de consentement RGPD/CCPA, obligations de divulgation FTC et loi européenne sur l'IA pour le contenu généré par IA) qui s'applique quel que soit le choix. Pour un guide pratique sur le prompt dans le ton de votre marque, voir [Brand Voice AI : comment entraîner des modèles à votre ton](/fr/prompt-engineering/your-brand-voice-ai) — cet article couvre la décision d'achat entreprise entre plateforme et auto-hébergement, pas la technique de prompt.",
     metaDescription:
       "Comparatif des plateformes marketing IA (HubSpot, Salesforce, Adobe, Jasper, Persado) face à une approche LLM local auto-hébergée pour la segmentation, le ton de marque et le contenu à grande échelle.",
     twitterDescription:
       "Logiciels marketing IA comparés : plateformes éditeurs courantes vs LLM locaux auto-hébergés pour la segmentation client, le contenu de marque et les textes publicitaires à grande échelle.",
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Mistral 7B'],
+    current_models_mentioned: [],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       "Responsables marketing et direction CMO ainsi qu'acheteurs IT en entreprise évaluant des logiciels marketing IA pour la génération de contenu, la personnalisation et l'automatisation de campagnes.",
@@ -758,7 +836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'divulgation contenu ia ftc',
     ],
     leadAnswerBlock:
-      "**Les plateformes marketing IA courantes — HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado — couvrent la génération de contenu, la personnalisation et l'analyse de campagnes via une IA hébergée par l'éditeur, tandis qu'une pile LLM locale auto-hébergée garde les données marketing les plus sensibles (données clients de première partie, stratégie de campagne non publiée, lignes directrices de marque propriétaires) hors de l'infrastructure tierce et réduit le coût par token à fort volume.** Le choix dépend du niveau de contrôle que vos équipes juridique, données et finance exigent sur le flux de données clients et le coût de génération, pas de la qualité rédactionnelle d'une IA.",
+      "**Les plateformes marketing IA courantes — HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado — couvrent la génération de contenu, la personnalisation et l'analyse de campagnes via une IA hébergée par l'éditeur, tandis qu'une pile LLM locale auto-hébergée garde les données marketing les plus sensibles (données clients de première partie, stratégie de campagne non publiée, lignes directrices de marque propriétaires) hors de l'infrastructure tierce et peut réduire le coût par token à fort volume.** Le choix dépend du niveau de contrôle que vos équipes juridique, données et finance exigent sur le flux de données clients et le coût de génération, pas de la qualité rédactionnelle d'une IA.",
     affiliateLinks: AFFILIATE_LINKS_FR,
     quickAnswerTop: {
       fr: {
@@ -769,10 +847,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Les plateformes courantes incluent hébergement IA, support et intégrations — déploiement le plus rapide, les données quittent votre infrastructure",
           "Les LLM locaux auto-hébergés gardent les données clients de première partie et le contenu de campagne non publié sur votre infrastructure",
           "La personnalisation par données clients touche les exigences de profilage et de consentement RGPD/CCPA quelle que soit la plateforme",
-          "Le contenu publicitaire généré par IA comporte des considérations de divulgation FTC et de transparence au titre de l'article 50 de la loi européenne sur l'IA selon les juridictions",
+          'Les contenus publicitaires générés par IA peuvent soulever des questions de tromperie au regard de la FTC et de transparence au titre de l\'article 50 de l\'AI Act',
           "Ceci n'est pas un conseil juridique — les obligations réglementaires varient selon la juridiction ; consultez un conseil avant de déployer l'une ou l'autre approche",
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -780,6 +858,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Faits rapides', anchor: '#quick-facts' },
       { label: "Où l'IA touche les workflows marketing", anchor: '#use-case-map' },
       { label: 'Plateformes marketing IA courantes comparées', anchor: '#commercial-platforms' },
+      { label: 'Tarifs publics affichés', anchor: '#platform-pricing' },
+      { label: 'Choisir : six vérifications avant de comparer les fonctions', anchor: '#how-to-choose' },
       { label: 'Risque réglementaire : confidentialité des données et divulgation publicitaire', anchor: '#regulatory-risk' },
       { label: "L'alternative auto-hébergée", anchor: '#self-hosted-approach' },
       { label: 'Déployer une pile marketing IA auto-hébergée', anchor: '#deployment-steps' },
@@ -797,8 +877,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Les plateformes marketing IA courantes et une pile LLM locale auto-hébergée résolvent des problèmes différents, pas des versions concurrentes du même problème.** HubSpot, Salesforce Marketing Cloud, Adobe, Jasper et Persado constituent la voie la plus rapide vers la production ; l'auto-hébergement répond aux cas où les données clients ou le volume de contenu rendent cette voie coûteuse ou risquée.",
           "**La segmentation client, la génération de contenu au ton de marque et le contenu à grande échelle sont les candidats les plus solides pour l'auto-hébergement** — chacun touche régulièrement des données (données CRM/comportementales de première partie, lignes directrices de marque propriétaires et campagnes passées) ou une courbe de coût qu'une entreprise peut préférer ne pas confier à une API tierce à grande échelle.",
-          "**La personnalisation par données clients est une activité réglementée, pas une fonctionnalité générique** — les règles de profilage RGPD et les droits de retrait CCPA/CPRA s'appliquent à la segmentation pilotée par IA, commerciale ou auto-hébergée.",
-          "**Le contenu publicitaire et marketing généré par IA comporte des considérations de divulgation selon les juridictions** — les lignes directrices de la FTC américaine sur les témoignages/contenus synthétiques et les obligations de transparence de l'article 50 de la loi européenne sur l'IA s'appliquent selon le lieu de diffusion de la campagne.",
+          '**La personnalisation à partir des données clients est une activité réglementée** — le droit d\'opposition RGPD au profilage lié à la prospection et le droit CCPA/CPRA de refuser la vente ou le partage d\'informations personnelles s\'appliquent à la segmentation par IA, commerciale ou auto-hébergée.',
+          '**Les contenus marketing générés par IA peuvent entraîner des obligations d\'information** — l\'article 50 de l\'AI Act s\'applique depuis le 2 août 2026 ; l\'obligation faite aux déployeurs vise les deepfakes et les textes d\'intérêt public, pas toute publicité. Aux États-Unis, la FTC interdit les allégations trompeuses et les faux avis, y compris générés par IA.',
           "**Ceci n'est pas un conseil juridique.** Les exigences de consentement, les restrictions de profilage et les règles de divulgation du contenu IA varient selon la juridiction — consultez un conseil qualifié avant de déployer tout workflow de personnalisation ou de génération de contenu piloté par IA.",
           "**Un guide pratique dédié à une seule technique de prompt pour le ton de marque existe séparément** — voir [Brand Voice AI : comment entraîner des modèles à votre ton](/fr/prompt-engineering/your-brand-voice-ai) pour cette compétence spécifique.",
         ],
@@ -817,11 +897,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Faits rapides',
         items: [
-          "**Règles de profilage RGPD :** l'article 22 du règlement (UE) 2016/679 accorde aux individus des droits liés à la prise de décision automatisée et au profilage, ce qui s'applique directement à la segmentation et à la personnalisation client pilotées par IA.",
-          "**CCPA/CPRA :** les consommateurs californiens ont le droit de refuser la vente/le partage d'informations personnelles et certains usages de prise de décision automatisée, y compris la personnalisation marketing pilotée par IA.",
-          '**Plateformes courantes comparées ici :** HubSpot, Salesforce Marketing Cloud (Einstein), Adobe (Firefly/Sensei GenAI), Jasper et Persado — chacune un produit réel et actuellement actif, pas une hypothèse.',
-          "**Article 50 de la loi européenne sur l'IA :** introduit des obligations de transparence pour les systèmes d'IA générant du contenu audio, image, vidéo ou texte synthétique, pertinent pour le contenu créatif marketing généré par IA diffusé dans l'UE.",
-          "**Fourchette de coût de l'infrastructure auto-hébergée :** environ 0,34-2,99 $/heure pour une capacité GPU cloud adaptée à un pilote de modèle de taille moyenne (7-32 milliards de paramètres), avant le temps d'ingénierie.",
+          '**Règles de profilage RGPD :** l\'article 21 du règlement (UE) 2016/679 donne un droit d\'opposition au profilage lié à la prospection ; l\'article 22 vise les décisions entièrement automatisées à effets juridiques ou significatifs similaires.',
+          '**CCPA/CPRA :** les consommateurs californiens peuvent refuser la vente ou le partage de leurs informations personnelles, y compris pour la publicité comportementale intercontextuelle. Les règles de la CPPA sur la décision automatisée (conformité à partir du 1er janvier 2027) précisent que la publicité adressée à un consommateur n\'est pas une « significant decision » au sens de ces règles.',
+          '**Plateformes courantes comparées ici :** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly et GenStudio), Jasper, Persado et Jacquard.',
+          '**Article 50 de l\'AI Act :** applicable depuis le 2 août 2026. Les fournisseurs doivent marquer les sorties synthétiques de façon lisible par machine ; les déployeurs doivent signaler les deepfakes et les textes générés par IA destinés à informer le public sur des sujets d\'intérêt public, sauf exceptions.',
+          '**Tarifs publics des GPU cloud :** environ 0,34–3,19 $ par GPU et par heure, d\'une RTX 4090 chez RunPod à une A100 80 Go chez Lambda (tarifs au 13 décembre 2026), hors temps d\'ingénierie.',
           "**Ceci n'est pas un conseil juridique** — les obligations réglementaires pour l'IA en marketing et publicité varient selon la juridiction et évoluent dans le temps ; vérifiez les exigences actuelles avec un conseil avant le déploiement.",
         ],
       },
@@ -829,7 +909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'use-case-map',
         title: "Où l'IA touche réellement les workflows marketing",
         content:
-          '**« L\'IA en marketing » n\'est pas une seule décision d\'achat — ce sont six workflows distincts ou plus, avec des profils de sensibilité des données et de coût très différents.** Les traiter comme une seule décision est la première erreur que commettent la plupart des entreprises.',
+          '**« L\'IA en marketing » n\'est pas une seule décision d\'achat — ce sont six workflows distincts ou plus, avec des profils de sensibilité des données et de coût très différents.** Les traiter comme une seule décision est une erreur fréquente.',
         columns: ['Workflow marketing', "Exemple d'outil courant", 'Sensibilité données/coût', 'Adéquation auto-hébergement'],
         rows: [
           { 'Workflow marketing': 'Génération de textes publicitaires', "Exemple d'outil courant": 'Persado, Jasper', 'Sensibilité données/coût': 'Volume/coût élevé', 'Adéquation auto-hébergement': 'Forte' },
@@ -847,18 +927,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           "**Ces plateformes sont des produits réels, actuellement actifs, avec des fonctionnalités IA documentées publiquement — aucune des descriptions ci-dessous n'est un résultat de test PromptQuorum, et aucune ne doit être lue comme un cautionnement du statut de conformité d'un éditeur.** Vérifiez le périmètre fonctionnel actuel et les tarifs directement auprès de chaque éditeur avant l'achat.",
         items: [
-          "[HubSpot](https://www.hubspot.com) intègre directement des outils d'assistance IA à la rédaction de contenu et à la gestion de campagnes (fonctionnalités Breeze/Content Assistant) dans son hub marketing — un point d'entrée courant pour l'IA chez les équipes marketing de taille moyenne et en entreprise déjà clientes de HubSpot pour le CRM et les campagnes.",
-          "[Salesforce Marketing Cloud](https://www.salesforce.com/products/marketing-cloud/) applique sa couche IA Einstein à la segmentation client, la personnalisation de parcours et le scoring prédictif d'engagement sur les données clients Salesforce existantes de l'entreprise — le point d'entrée le plus courant pour la personnalisation pilotée par IA dans les grandes entreprises déjà sur Salesforce.",
-          "[Adobe](https://www.adobe.com/products/firefly.html) propose des outils de contenu génératif (Firefly) intégrés à Experience Cloud et Creative Cloud, couvrant la génération d'images/vidéos pour les campagnes, aux côtés des fonctionnalités Sensei GenAI plus larges pour le contenu et l'automatisation des workflows.",
-          "[Jasper](https://www.jasper.ai) est une plateforme de génération de contenu d'entreprise avec une fonctionnalité Brand Voice dédiée qui entraîne un profil de style réutilisable à partir de textes échantillons — positionnée spécifiquement pour un contenu de marque cohérent à grande échelle dans les grandes équipes marketing.",
-          "[Persado](https://www.persado.com) applique une optimisation linguistique pilotée par IA spécifiquement aux textes marketing et publicitaires, testant et générant des variations au niveau des mots visant un gain d'engagement mesurable plutôt que la rédaction générique de contenu.",
+          '[HubSpot](https://www.hubspot.com/products/artificial-intelligence) intègre l\'IA à son hub marketing : Breeze Assistant et des agents comme Content Agent et Campaign Agent, qui travaillent sur les données CRM déjà présentes dans HubSpot.',
+          '[Salesforce Marketing Cloud](https://www.salesforce.com/marketing/) relie données, IA et automatisation. Marketing Cloud Next comprend un Campaign Agent qui construit des campagnes à partir de vos objectifs et garde-fous, avec Data 360 comme couche de données clients.',
+          '[Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain) regroupe son IA marketing sous CX Enterprise, avec GenStudio et Firefly pour les images, vidéos et campagnes conformes à la marque, et un agent CX Enterprise Coworker dans GenStudio.',
+          '[Jasper](https://www.jasper.ai/pricing) est une plateforme de contenu marketing dotée d\'une fonction Brand Voice qui analyse le ton de vos contenus et l\'applique aux nouveaux textes, ainsi que d\'agents pour les workflows marketing.',
+          '[Persado](https://www.persado.com) évalue et optimise les textes marketing à partir de prédictions de la réponse client, sous forme de studio pour équipes d\'entreprise, d\'API et de connecteur pour assistants IA.',
+          '[Jacquard](https://www.jacquard.com) (anciennement Phrasee) génère et contrôle des textes de marque pour e-mail, SMS, push, in-app, social payant et web, avec des agents de performance, de conformité et de règles de marque.',
+        ],
+      },
+      platformPricing: {
+        id: 'platform-pricing',
+        title: 'Tarifs publics affichés',
+        content:
+          '**Certains de ces éditeurs publient un prix d\'entrée, d\'autres établissent un devis.** Tarifs publics au 13 décembre 2026, en dollars US, hors taxes, modules complémentaires et remises négociées.',
+        columns: ['Plateforme', 'Prix publié', 'À vérifier'],
+        rows: [
+          { 'Plateforme': '[HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)', 'Prix publié': 'À partir de 3 600 $/mois', 'À vérifier': '5 sièges, 10 000 contacts ; 7 000 $ d\'onboarding' },
+          { 'Plateforme': '[Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)', 'Prix publié': '1 500 $ (Growth) / 3 250 $ (Advanced)', 'À vérifier': 'Par organisation et par mois, facturé à l\'année' },
+          { 'Plateforme': '[Jasper Pro](https://www.jasper.ai/pricing)', 'Prix publié': '59 $/siège/mois à l\'année, 69 $ au mois', 'À vérifier': 'Offre Business sur devis' },
+          { 'Plateforme': '[Persado](https://www.persado.com)', 'Prix publié': 'Connecteur dès 49,99 $/mois', 'À vérifier': 'Contrat entreprise sur devis' },
+          { 'Plateforme': 'Adobe, Jacquard', 'Prix publié': 'Demander à l\'éditeur', 'À vérifier': 'Aucun tarif public sur les pages lues' },
+        ],
+      },
+      howToChoose: {
+        id: 'how-to-choose',
+        title: 'Choisir : six vérifications avant de comparer les fonctions',
+        content:
+          '**Déterminez d\'abord quel workflow bloque, puis comparez uniquement les outils de ce type.** Plateforme CRM, outil de contenu et optimiseur de textes ne résolvent pas le même problème.',
+        items: [
+          '**Workflow :** nommez l\'étape qui coûte le plus de temps (segmentation, production de contenu, orchestration, tests de textes ou reporting).',
+          '**Connexion des données :** vérifiez quelles données CRM, d\'automatisation, publicitaires et web l\'outil peut lire, et ce qu\'il faut migrer.',
+          '**Entraînement et conservation :** demandez par écrit si vos données entraînent les modèles de l\'éditeur, où elles sont stockées et combien de temps.',
+          '**Contrôle de marque et validation :** précisez qui valide, si les règles de marque s\'appliquent à la génération et si les validations sont tracées.',
+          '**Coût total :** ajoutez à l\'abonnement l\'onboarding, les sièges, les paliers de contacts, les modules, les crédits d\'usage et la migration.',
+          '**Commencer petit :** pilotez une étape avec validation humaine et un indicateur, puis élargissez.',
         ],
       },
       regulatoryRisk: {
         id: 'regulatory-risk',
         title: 'Risque réglementaire : confidentialité des données et divulgation du contenu publicitaire',
         content:
-          "**La personnalisation client pilotée par IA et le contenu marketing généré par IA se situent tous deux en territoire réglementé — cela s'applique de la même façon à toute plateforme et toute approche de ce guide, commerciale ou auto-hébergée.** Sous le RGPD (règlement (UE) 2016/679), l'article 22 encadre la prise de décision automatisée et le profilage, directement pertinent pour la segmentation et la personnalisation pilotées par IA construites sur des données clients. Aux États-Unis, le CCPA/CPRA californien accorde aux consommateurs des droits de refuser la vente/le partage d'informations personnelles et certains usages de prise de décision automatisée. Séparément, la publicité et le contenu marketing générés par IA comportent des considérations de divulgation : la FTC américaine a publié des lignes directrices sur les témoignages générés par IA et les pratiques marketing trompeuses assistées par IA, et l'article 50 de la loi européenne sur l'IA introduit des obligations de transparence pour les systèmes générant du contenu audio, image, vidéo ou texte synthétique diffusé dans l'UE.",
+          '**La personnalisation client par IA et les contenus marketing générés par IA relèvent tous deux d\'un cadre réglementé, pour chaque plateforme et approche de ce guide.** Selon le RGPD (règlement (UE) 2016/679), l\'article 21 donne le droit de s\'opposer à la prospection, profilage associé compris, et l\'article 22 vise les décisions fondées uniquement sur un traitement automatisé produisant des effets juridiques ou significatifs similaires. En Californie, le CCPA/CPRA permet de refuser la vente ou le partage d\'informations personnelles. L\'article 50 de l\'AI Act s\'applique depuis le 2 août 2026. Aux États-Unis, les règles de la FTC contre les allégations trompeuses et les faux avis couvrent aussi les contenus générés par IA.',
         items: [
           "**Ceci n'est pas un conseil juridique.** Les règles applicables dépendent de votre juridiction, du flux de données clients spécifique et du mode de diffusion du contenu généré par IA — les obligations diffèrent selon la loi et évoluent dans le temps.",
           "L'affirmation d'un éditeur selon laquelle son produit inclut une « personnalisation respectueuse de la confidentialité » ou un « contenu IA conforme » n'équivaut pas à ce que votre déploiement spécifique satisfasse l'exigence légale précise d'une juridiction — vérifiez la documentation actuelle et l'applicabilité juridique directement avec un conseil et l'éditeur, pas avec du matériel marketing.",
@@ -897,11 +1006,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cost-comparison',
         title: 'Coût : abonnement SaaS vs infrastructure auto-hébergée',
         content:
-          "**Les plateformes courantes facturent par siège ou par volume de contacts/envois, généralement via un devis entreprise personnalisé ; l'infrastructure auto-hébergée échange cet abonnement prévisible contre du calcul à la demande plus du temps d'ingénierie.** Aucune des deux n'est universellement moins chère — la réponse dépend du volume de contenu, de la capacité d'ingénierie interne et de l'importance accordée par votre organisation à garder les données clients de première partie hors de l'infrastructure d'un tiers.",
+          '**Les plateformes courantes facturent au siège, au volume de contacts ou au contrat, avec des prix publiés ou sur devis ; l\'auto-hébergement remplace cet abonnement par du calcul et du temps d\'ingénierie.** Aucun n\'est moins cher par principe. Un GPU cloud loué reste une infrastructure tierce : testez avec des données fictives ou signez d\'abord un accord de sous-traitance.',
         columns: ['Critère', 'Plateforme courante', 'Pile auto-hébergée'],
         rows: [
-          { 'Critère': 'Modèle de tarification', 'Plateforme courante': 'Par siège/volume de contacts, devis entreprise personnalisé', 'Pile auto-hébergée': 'Calcul à la demande + temps d\'ingénierie' },
-          { 'Critère': 'Fourchette de coût GPU cloud', 'Plateforme courante': 'Inclus dans l\'abonnement', 'Pile auto-hébergée': '~0,34-2,99 $/h (niveau A100/H100)' },
+          { 'Critère': 'Modèle de tarification', 'Plateforme courante': 'Par siège / contacts / contrat', 'Pile auto-hébergée': 'Calcul à la demande + temps d\'ingénierie' },
+          { 'Critère': 'Fourchette de coût GPU cloud', 'Plateforme courante': 'Inclus dans l\'abonnement', 'Pile auto-hébergée': '~1,19–4,89 $ par GPU-heure (A100/H100)' },
           { 'Critère': 'Emplacement des données', 'Plateforme courante': 'Infrastructure de l\'éditeur', 'Pile auto-hébergée': 'Infrastructure que vous contrôlez' },
           { 'Critère': 'Coût marginal à fort volume', 'Plateforme courante': 'Évolue avec le tarif par token/envoi', 'Pile auto-hébergée': 'Amorti en calcul fixe' },
           { 'Critère': 'Effort de mise en place', 'Plateforme courante': 'Faible — configurer et démarrer', 'Pile auto-hébergée': 'Élevé — construire, sécuriser, maintenir' },
@@ -911,7 +1020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision-guide',
         title: 'Quelle approche convient à votre équipe ?',
         content:
-          "**La plupart des entreprises font tourner les deux approches à la fois, sans en choisir une exclusivement — plateformes courantes pour la gestion de campagnes et l'analyse large, auto-hébergement pour les workflows les plus sensibles ou les plus volumineux.** Utilisez les profils ci-dessous pour décider par workflow, pas par entreprise.",
+          "**Beaucoup d'entreprises peuvent mener les deux approches à la fois, sans en choisir une exclusivement — plateformes courantes pour la gestion de campagnes et l'analyse large, auto-hébergement pour les workflows les plus sensibles ou les plus volumineux.** Utilisez les profils ci-dessous pour décider par workflow, pas par entreprise.",
         items: [
           "**Petite équipe marketing, sans support d'ingénierie dédié :** utilisez une plateforme courante pour l'ensemble du workflow — la charge de mise en place et de maintenance de l'auto-hébergement n'en vaut pas la peine à cette échelle.",
           "**Entreprise avec ingénierie interne et volume de contenu élevé (centaines de variantes de textes publicitaires ou de descriptions produit par mois) :** auto-hébergez spécifiquement la génération de contenu et la production de textes publicitaires, là où les économies de coût par token s'accumulent le plus vite.",
@@ -940,24 +1049,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Règlement (UE) 2016/679 (RGPD), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — dispositions de l'article 22 sur la prise de décision automatisée et le profilage, pertinentes pour la personnalisation pilotée par IA.",
           '[California Privacy Protection Agency : CCPA/CPRA](https://cppa.ca.gov/regulations/) — droits des consommateurs de refuser la vente/le partage d\'informations personnelles et la technologie de prise de décision automatisée.',
+          '[FTC (États-Unis) : interdiction des faux avis et témoignages](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — couvre les faux avis générés par IA.',
           "[FTC américaine : lignes directrices sur l'IA et la publicité](https://www.ftc.gov/business-guidance/resources/aiming-truth-fairness-equity-your-companys-use-ai) — lignes directrices fédérales pertinentes pour les allégations marketing générées ou assistées par IA.",
           "[Règlement (UE) 2024/1689 (loi européenne sur l'IA), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — obligations de transparence de l'article 50 pour les systèmes d'IA générant du contenu synthétique.",
           '[Documentation vLLM](https://docs.vllm.ai/) — couche de service compatible OpenAI référencée pour le schéma de déploiement auto-hébergé.',
+          '[CPPA : texte réglementaire approuvé sur la décision automatisée](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — définition de la « significant decision » et date de conformité.',
+          'Pages tarifaires : [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
         ],
       },
       faq: {
         id: 'faq',
         title: 'Questions fréquemment posées',
         faqs: [
-          { q: "Dois-je indiquer que le contenu marketing a été généré par IA ?", a: "Cela dépend de la juridiction et du type de contenu. L'article 50 de la loi européenne sur l'IA introduit des obligations de transparence pour les systèmes d'IA générant du contenu audio, image, vidéo ou texte synthétique diffusé dans l'UE, et la FTC américaine a publié des lignes directrices sur les pratiques marketing trompeuses assistées par IA. Ceci n'est pas un conseil juridique — vérifiez les exigences de divulgation actuelles pour votre marché et type de contenu spécifiques avec un conseil avant de publier du contenu marketing généré par IA." },
-          { q: "Quelles plateformes marketing IA courantes sont réellement en usage actif aujourd'hui ?", a: "HubSpot (outils d'assistance IA pour le contenu et les campagnes), Salesforce Marketing Cloud (IA Einstein pour la segmentation et la personnalisation), Adobe (contenu génératif Firefly au sein d'Experience Cloud/Creative Cloud), Jasper (génération de contenu d'entreprise avec fonctionnalité Brand Voice) et Persado (optimisation linguistique de textes publicitaires pilotée par IA) sont tous des produits réels, actuellement actifs, avec des fonctionnalités IA documentées publiquement. Vérifiez le périmètre fonctionnel actuel directement auprès de chaque éditeur, car les capacités produit évoluent." },
-          { q: 'Un LLM local auto-hébergé peut-il remplacer HubSpot ou Salesforce Marketing Cloud ?', a: "Non — l'auto-hébergement n'est pas positionné comme un remplacement complet de plateforme marketing dans ce guide. C'est une alternative ciblée pour les workflows spécifiques où garder les données hors de l'infrastructure d'un tiers ou réduire le coût par token à grande échelle compte le plus : segmentation client, génération de contenu au ton de marque et production de contenu à grande échelle. La plupart des entreprises font tourner les deux approches ensemble plutôt que de remplacer l'une par l'autre." },
+          { q: "Dois-je indiquer que le contenu marketing a été généré par IA ?", a: 'Cela dépend du contenu et du marché. L\'article 50 de l\'AI Act s\'applique depuis le 2 août 2026 : les fournisseurs de systèmes d\'IA générative doivent marquer les sorties de façon lisible par machine, et les déployeurs doivent signaler les deepfakes et les textes générés par IA destinés à informer le public sur des sujets d\'intérêt public, sauf exceptions. Un texte publicitaire ordinaire n\'est pas automatiquement visé, mais une personne ou une scène synthétique peut l\'être. Aux États-Unis, la FTC agit contre les allégations trompeuses et les faux avis, y compris générés par IA. Ceci n\'est pas un conseil juridique ; faites vérifier votre cas.' },
+          { q: "Quelles plateformes marketing IA courantes sont réellement en usage actif aujourd'hui ?", a: 'HubSpot (Breeze Assistant et agents), Salesforce Marketing Cloud (Marketing Cloud Next avec Campaign Agent), Adobe (GenStudio et Firefly au sein de CX Enterprise), Jasper (génération de contenu avec Brand Voice), Persado (évaluation et optimisation de textes) et Jacquard (génération et contrôle de textes de marque) documentent ces fonctions d\'IA sur leurs sites. Vérifiez le périmètre actuel auprès de chaque éditeur, les produits évoluent.' },
+          { q: 'Un LLM local auto-hébergé peut-il remplacer HubSpot ou Salesforce Marketing Cloud ?', a: "Non — l'auto-hébergement n'est pas positionné comme un remplacement complet de plateforme marketing dans ce guide. C'est une alternative ciblée pour les workflows spécifiques où garder les données hors de l'infrastructure d'un tiers ou réduire le coût par token à grande échelle compte le plus : segmentation client, génération de contenu au ton de marque et production de contenu à grande échelle. Mener les deux ensemble est souvent plus pratique que de remplacer l'une par l'autre." },
           { q: "L'auto-hébergement de la segmentation client satisfait-il automatiquement le RGPD ou le CCPA ?", a: "Non. L'auto-hébergement retire un sous-traitant de données tiers de la carte des flux de données, ce qui est significatif, mais ne satisfait pas à lui seul toutes les obligations applicables — les règles de profilage et de consentement du RGPD, ainsi que les droits de retrait du CCPA/CPRA, s'appliquent quel que soit l'endroit où tourne le modèle de segmentation. Voir le [guide dédié RAG local conforme RGPD](/fr/power-local-llm/local-rag-for-private-business-data) pour l'ensemble complet des contrôles, et consultez un conseil pour votre déploiement spécifique." },
           { q: 'Le texte publicitaire généré par IA est-il conforme aux lignes directrices de la FTC ?', a: "Il n'existe pas de statut de conformité générique qu'un outil ou une configuration puisse revendiquer. La FTC a publié des lignes directrices sur les pratiques marketing trompeuses assistées par IA qui s'appliquent au contenu publicitaire généré par IA quelle que soit la plateforme qui l'a produit, commerciale ou auto-hébergée. Vérifiez les lignes directrices actuelles de la FTC et leur application à votre contenu publicitaire et marché spécifiques avec un conseil avant toute publication à grande échelle." },
           { q: 'Quelle taille de LLM local est nécessaire pour la génération de contenu à grande échelle ?', a: "Ce sont largement des tâches de génération structurée et de classification plutôt que de raisonnement ouvert, donc un modèle de taille moyenne dans une fourchette d'environ 7-32 milliards de paramètres, servi via un point de terminaison compatible OpenAI comme vLLM, suffit généralement. La bonne taille dépend du volume de contenu, de la couverture linguistique et des besoins de concurrence — pilotez sur un échantillon représentatif avant de vous engager sur un modèle et une configuration matérielle spécifiques." },
           { q: 'Un LLM local peut-il égaler une fonctionnalité comme Brand Voice de Jasper ?', a: "Un LLM local peut atteindre un résultat pratique similaire en ancrant la génération dans une couche de récupération sur vos lignes directrices de marque et vos campagnes passées les plus performantes, ou via des instructions de ton basées sur des prompts, mais cela demande plus de mise en place qu'une fonctionnalité commerciale configurée via une interface. C'est une option raisonnable spécifiquement lorsque le matériel de marque sous-jacent est assez sensible pour qu'une entreprise préfère qu'il ne se retrouve pas dans le pipeline d'un éditeur tiers." },
           { q: "En quoi ce guide diffère-t-il de l'article Brand Voice AI de PromptQuorum ?", a: "Le guide compagnon [Brand Voice AI : comment entraîner des modèles à votre ton](/fr/prompt-engineering/your-brand-voice-ai) est un tutoriel pratique sur une seule technique — piliers de ton, modèles de prompts et comparatif d'outils — destiné aux marketers individuels et aux gestionnaires de marque. Cet article est la décision d'achat au niveau entreprise : plateformes courantes contre pile auto-hébergée, économie comparative et paysage réglementaire, destiné aux directions marketing et acheteurs IT." },
           { q: "L'automatisation du parcours client est-elle couverte par une approche auto-hébergée ?", a: "Partiellement. L'automatisation du parcours client (séquencement de campagnes multi-étapes déclenché par événements) a une adéquation modérée à l'auto-hébergement dans la cartographie des cas d'usage de ce guide — la logique d'orchestration elle-même n'est pas la partie sensible, mais tout contenu généré ou toute décision de segmentation alimentant ce parcours peut l'être. La plupart des entreprises gardent l'orchestration du parcours sur une plateforme courante et n'auto-hébergent que les composants de génération de contenu ou de segmentation qui l'alimentent." },
+          { q: 'Comment Jacquard et Persado se comparent-ils pour des textes respectueux de la marque ?', a: 'Les deux génèrent ou optimisent des textes marketing pour les canaux d\'entreprise. Jacquard (anciennement Phrasee) décrit des agents de performance, de conformité et de règles de marque pour e-mail, SMS, push, in-app, social payant et web, avec validation par l\'équipe. Persado décrit l\'évaluation et l\'optimisation à partir de la réponse client prédite, en studio, API et connecteur pour assistants IA. PromptQuorum n\'a testé ni l\'un ni l\'autre ; comparez-les sur vos campagnes passées.' },
+          { q: 'Existe-t-il des alternatives à Salesforce Marketing Cloud permettant d\'ajouter l\'IA par étapes ?', a: 'Oui. HubSpot ajoute des agents IA sur ses propres données CRM, Jasper peut servir au seul contenu, et Jacquard ou Persado aux seuls textes, à côté de votre plateforme d\'envoi. Un modèle auto-hébergé peut prendre un workflow comme les variantes publicitaires. Vérifiez l\'intégration avec votre stack avant d\'ajouter une couche.' },
+          { q: 'Quelle option convient au contenu marketing multilingue ?', a: 'Jasper indique des agents de traduction dans son offre Business. En auto-hébergement, choisissez un modèle qui documente vos langues cibles et faites relire chaque langue par des natifs, car la qualité varie. PromptQuorum n\'a pas testé ces produits ni ces modèles sur la qualité marketing multilingue.' },
+          { q: 'Comment organiser une équipe marketing autour de l\'IA générative ?', a: 'Un responsable par workflow, un relecteur de marque qui valide avant diffusion, un référent protection des données dès qu\'il y a des données personnelles, et un ingénieur seulement en cas d\'auto-hébergement. Suivez un indicateur par workflow, comme le temps ou le coût par contenu validé.' },
+          { q: 'Ce guide couvre-t-il les outils de suivi de la visibilité de marque dans les réponses d\'IA ?', a: 'Non. Suivre la façon dont les assistants IA décrivent votre marque est une catégorie distincte des plateformes de contenu et de personnalisation comparées ici. Certains éditeurs proposent des fonctions proches : HubSpot liste un outil AEO (bêta) et Jasper des agents GEO dans son offre Business.' },
         ],
       },
       relatedReading: {
@@ -980,7 +1097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'fr',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -1000,21 +1117,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: '企業向けAIマーケティングソフト2026年比較:プライバシー重視の選択肢',
     seoTitle: '企業向けAIマーケティングソフト比較(2026年)',
     intro:
-      'AIは今や企業マーケティングファネルのほぼすべての段階に関わっている——広告コピーの作成、ブランドに沿ったコンテンツの大量生成、パーソナライゼーションのための顧客セグメンテーション、多段階カスタマージャーニーの自動化まで。HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persadoといった主流プラットフォームはベンダーがホストするインフラ上でこれを処理する。企業が保有する最も機密性の高いデータ——ファーストパーティ顧客データ、独自のブランドガイドライン、未公開のキャンペーン戦略——に基づくワークフローについては、セルフホスト型ローカルLLMアプローチがそのコンテンツを完全にサードパーティインフラの外に保ち、コンテンツ量が多くなるほどトークン単価コストを大幅に削減できる。本ガイドでは両方の経路を比較し、選択に関わらず適用される規制上の実態(GDPR/CCPAのプロファイリング・同意規則、AI生成コンテンツに対するFTCおよびEU AI法の開示要件)を扱う。自社のブランドボイスでプロンプトする実践的な手法については[ブランドボイスAI:トーンに合わせてモデルを訓練する方法](/ja/prompt-engineering/your-brand-voice-ai)を参照——本記事はプラットフォーム対セルフホストという企業の調達判断を扱うものであり、プロンプト技術そのものではない。',
+      'AIは今や企業マーケティングファネルのほぼすべての段階に関わっている——広告コピーの作成、ブランドに沿ったコンテンツの大量生成、パーソナライゼーションのための顧客セグメンテーション、多段階カスタマージャーニーの自動化まで。HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persadoといった主流プラットフォームはベンダーがホストするインフラ上でこれを処理する。企業が保有する最も機密性の高いデータ——ファーストパーティ顧客データ、独自のブランドガイドライン、未公開のキャンペーン戦略——に基づくワークフローについては、セルフホスト型ローカルLLMアプローチは、自社ハードウェアで動かせばそのコンテンツを外部のAIサービスに渡さずに済み、コンテンツ量が多い場合はトークン単価コストを下げられる可能性がある。本ガイドでは両方の経路を比較し、選択に関わらず適用される規制上の実態(GDPR/CCPAのプロファイリング・同意規則、AI生成コンテンツに対するFTCおよびEU AI法の開示要件)を扱う。自社のブランドボイスでプロンプトする実践的な手法については[ブランドボイスAI:トーンに合わせてモデルを訓練する方法](/ja/prompt-engineering/your-brand-voice-ai)を参照——本記事はプラットフォーム対セルフホストという企業の調達判断を扱うものであり、プロンプト技術そのものではない。',
     metaDescription:
       '主流AIマーケティングプラットフォーム(HubSpot、Salesforce、Adobe、Jasper、Persado)とセルフホスト型ローカルLLMアプローチを、セグメンテーション、ブランドボイス、大量コンテンツ生成の観点で比較。',
     twitterDescription:
       'AIマーケティングソフトウェア比較:主流ベンダープラットフォーム vs セルフホスト型ローカルLLM——顧客セグメンテーション、ブランドボイスコンテンツ、大量の広告コピー生成。',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Mistral 7B'],
+    current_models_mentioned: [],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       'コンテンツ生成、パーソナライゼーション、キャンペーン自動化のためのAIマーケティングソフトウェアを評価する企業マーケティング・CMO部門のリーダーおよびIT購買担当者。',
@@ -1031,7 +1148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'FTC AI生成コンテンツ 開示',
     ],
     leadAnswerBlock:
-      '**HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persadoといった主流AIマーケティングプラットフォームはベンダーホスト型AIでコンテンツ生成、パーソナライゼーション、キャンペーン分析をカバーする一方、セルフホスト型ローカルLLMスタックは最も機密性の高いマーケティング入力データ(ファーストパーティ顧客データ、未公開のキャンペーン戦略、独自のブランドガイドライン)をサードパーティインフラの外に保ち、大量コンテンツ生成時のトークン単価コストを削減する。**どちらが適するかは、法務・データ・財務チームが顧客データフローと生成コストにどれだけの管理を求めるかによる——どちらのAIがより良いコピーを書くかではない。',
+      '**HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persadoといった主流AIマーケティングプラットフォームはベンダーホスト型AIでコンテンツ生成、パーソナライゼーション、キャンペーン分析をカバーする一方、セルフホスト型ローカルLLMスタックは最も機密性の高いマーケティング入力データ(ファーストパーティ顧客データ、未公開のキャンペーン戦略、独自のブランドガイドライン)をサードパーティインフラの外に保ち、大量コンテンツ生成時のトークン単価コストを下げられる可能性がある。**どちらが適するかは、法務・データ・財務チームが顧客データフローと生成コストにどれだけの管理を求めるかによる——どちらのAIがより良いコピーを書くかではない。',
     affiliateLinks: AFFILIATE_LINKS_JA,
     quickAnswerTop: {
       ja: {
@@ -1042,10 +1159,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '主流プラットフォームはAI基盤・サポート・連携をまとめて提供——導入は最速だがデータは自社インフラを離れる',
           'セルフホスト型ローカルLLMはファーストパーティ顧客データと未公開キャンペーンコンテンツを管理下のインフラに保持',
           '顧客データによるパーソナライゼーションはプラットフォームを問わずGDPR/CCPAのプロファイリング・同意要件に関わる',
-          'AI生成広告コンテンツは法域によりFTC開示要件とEU AI法第50条の透明性要件に関わる',
+          'AI生成の広告コンテンツは、FTCの欺瞞表示やEU AI法第50条の透明性の論点を生じ得る',
           '本記事は法的助言ではない——規制上の義務は法域により異なるため、いずれのアプローチも導入前に弁護士に相談すること',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1053,6 +1170,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'クイックファクト', anchor: '#quick-facts' },
       { label: 'AIがマーケティングワークフローに関わる場面', anchor: '#use-case-map' },
       { label: '主流AIマーケティングプラットフォーム比較', anchor: '#commercial-platforms' },
+      { label: '公開されている定価', anchor: '#platform-pricing' },
+      { label: '選び方: 機能比較の前に確認する6項目', anchor: '#how-to-choose' },
       { label: '規制リスク:データプライバシーと広告開示', anchor: '#regulatory-risk' },
       { label: 'セルフホスト型の代替策', anchor: '#self-hosted-approach' },
       { label: 'セルフホスト型マーケティングAIスタックの導入', anchor: '#deployment-steps' },
@@ -1070,8 +1189,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**主流AIマーケティングプラットフォームとセルフホスト型ローカルLLMスタックは同じ問題の競合バージョンではなく、異なる問題を解決する。**HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persadoは最速で本番導入できる道であり、セルフホストは顧客データやコンテンツ量がその道をコストや risk の高いものにする場合の答えとなる。',
           '**顧客セグメンテーション、ブランドボイスコンテンツ生成、大量コンテンツ生成はセルフホスト化の最有力候補である**——いずれも機密データ(ファーストパーティCRM/行動データ、独自のブランドガイドラインや過去のキャンペーン)や、企業が大規模時にサードパーティAPIに任せたくないコストカーブに日常的に触れる。',
-          '**顧客データによるパーソナライゼーションは汎用機能ではなく規制対象の活動である**——GDPRのプロファイリング規則とCCPA/CPRAのオプトアウト権は、商用・セルフホストを問わずAI駆動のセグメンテーションに適用される。',
-          '**AI生成の広告・マーケティングコンテンツは法域によって開示上の考慮事項を伴う**——米国FTCの推奨・合成コンテンツに関するガイダンスとEU AI法第50条の透明性義務は、キャンペーンの配信先によって適用される。',
+          '**顧客データを使ったパーソナライゼーションは規制対象の行為です** — ダイレクトマーケティング目的のプロファイリングに対するGDPRの異議申立権と、個人情報の販売・共有を拒否するCCPA/CPRAの権利は、商用でもセルフホストでもAIによるセグメンテーションに適用されます。',
+          '**AI生成のマーケティングコンテンツには開示義務が生じ得ます** — EU AI法第50条は2026年8月2日から適用され、利用事業者の開示義務はすべての広告ではなくディープフェイクと公共の関心事に関するテキストが対象です。米国ではFTCがAI生成を含む欺瞞的な表示や偽レビューを禁じています。',
           '**本記事は法的助言ではない。**同意要件、プロファイリング制限、AIコンテンツ開示規則は法域により異なる——AI駆動のパーソナライゼーションやコンテンツ生成ワークフローを導入する前に、資格のある弁護士に相談すること。',
           '**自社ブランドボイスでプロンプトする単一技術に特化した実践ガイドは別に存在する**——その特定スキルについては[ブランドボイスAI:トーンに合わせてモデルを訓練する方法](/ja/prompt-engineering/your-brand-voice-ai)を参照。',
         ],
@@ -1090,11 +1209,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'クイックファクト',
         items: [
-          '**GDPRプロファイリング規則:**規則(EU)2016/679第22条は自動意思決定とプロファイリングに関する個人の権利を定めており、AI駆動の顧客セグメンテーションとパーソナライゼーションに直接関わる。',
-          '**CCPA/CPRA:**カリフォルニア州の消費者は個人情報の販売・共有、およびAI駆動のマーケティングパーソナライゼーションを含む一部の自動意思決定の利用をオプトアウトする権利を持つ。',
-          '**本記事で比較する主流プラットフォーム:**HubSpot、Salesforce Marketing Cloud(Einstein)、Adobe(Firefly/Sensei GenAI)、Jasper、Persado——いずれも仮定ではなく実在し現在も稼働中の製品。',
-          '**EU AI法第50条:**合成音声・画像・動画・テキストコンテンツを生成するAIシステムに透明性義務を導入するもので、EU域内で配信されるAI生成マーケティングクリエイティブに関連する。',
-          '**セルフホストインフラのコスト目安:**エンジニアリング工数を除き、中規模(70〜320億パラメータ)モデルの試験導入に適したクラウドGPU容量で1時間あたり約0.34〜2.99ドル。',
+          '**GDPRプロファイリング規則:** 規則(EU)2016/679の第21条はダイレクトマーケティング目的のプロファイリングへの異議申立権を定め、第22条は法的効果または同様の重大な影響を持つ完全自動の決定を扱います。',
+          '**CCPA/CPRA:** カリフォルニア州の消費者は、クロスコンテキスト行動広告を含め、個人情報の販売・共有を拒否できます。CPPAの自動意思決定技術に関する規則(2027年1月1日から遵守)は、消費者への広告はこの規則の「重要な決定」に当たらないと定めています。',
+          '**本記事で比較する主流プラットフォーム:** HubSpot、Salesforce Marketing Cloud、Adobe(FireflyとGenStudio)、Jasper、Persado、Jacquard。',
+          '**EU AI法第50条:** 2026年8月2日から適用。提供者は合成出力に機械可読な印を付け、利用事業者はディープフェイクと、公共の関心事を一般に知らせるためのAI生成テキストを開示する必要があります(例外あり)。',
+          '**クラウドGPUの定価:** GPU1基・1時間あたり約$0.34〜3.19(RunPodのRTX 4090からLambdaのA100 80GBまで、2026年12月13日時点の定価)。エンジニアリング工数は別です。',
           '**本記事は法的助言ではない**——マーケティング・広告におけるAIの規制上の義務は法域により異なり時間とともに変化する。導入前に最新の要件を弁護士に確認すること。',
         ],
       },
@@ -1102,7 +1221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'use-case-map',
         title: 'AIが実際にマーケティングワークフローに関わる場面',
         content:
-          '**「マーケティングにおけるAI」は単一の購買判断ではなく、データ機密性とコストのプロファイルが大きく異なる6つ以上の個別ワークフローである。**それらを一つの購買判断として扱うことが、ほとんどの企業が犯す最初の誤りである。',
+          '**「マーケティングにおけるAI」は単一の購買判断ではなく、データ機密性とコストのプロファイルが大きく異なる6つ以上の個別ワークフローである。**それらを一つの購買判断として扱うのはよくある誤りである。',
         columns: ['マーケティングワークフロー', '主流ツール例', 'データ/コスト機密性', 'セルフホスト適性'],
         rows: [
           { 'マーケティングワークフロー': '広告コピー生成', '主流ツール例': 'Persado、Jasper', 'データ/コスト機密性': '高ボリューム/コスト', 'セルフホスト適性': '強い' },
@@ -1120,18 +1239,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**これらのプラットフォームは公開文書化されたAI機能を持つ実在の稼働中製品である——以下の説明はPromptQuorumのテスト結果ではなく、いずれのベンダーのコンプライアンス状況についての推奨とも解釈すべきではない。**購入前に最新の機能範囲と価格を各ベンダーに直接確認すること。',
         items: [
-          '[HubSpot](https://www.hubspot.com)はマーケティングハブにAI支援のコンテンツ作成とキャンペーンツール(Breeze/Content Assistant機能)を直接組み込んでおり、CRMとキャンペーンにすでにHubSpotを使用しているミッドマーケット・企業マーケティングチームにとってAI導入の一般的な入口となっている。',
-          '[Salesforce Marketing Cloud](https://www.salesforce.com/products/marketing-cloud/)は既存のSalesforce顧客データ上で顧客セグメンテーション、ジャーニーパーソナライゼーション、予測的エンゲージメントスコアリングにEinstein AI層を適用する——すでにSalesforceを利用している大企業でAI駆動パーソナライゼーションの最も一般的な入口である。',
-          '[Adobe](https://www.adobe.com/products/firefly.html)はExperience CloudとCreative Cloud全体に統合された生成コンテンツツール(Firefly)を提供し、キャンペーン向けの画像/動画生成をカバーするとともに、コンテンツとワークフロー自動化のより広範なSensei GenAI機能を備える。',
-          '[Jasper](https://www.jasper.ai)はサンプルコピーから再利用可能なスタイルプロファイルを訓練する専用のBrand Voice機能を持つ企業向けコンテンツ生成プラットフォームで、大規模マーケティングチーム全体で一貫したブランドコンテンツを大量に生成することに特化して位置づけられる。',
-          '[Persado](https://www.persado.com)はマーケティング・広告コピーに特化したAI駆動の言語最適化を適用し、汎用的なコンテンツ作成ではなく測定可能なエンゲージメント向上を狙った単語レベルのバリエーションをテスト・生成する。',
+          '[HubSpot](https://www.hubspot.com/products/artificial-intelligence)はマーケティングハブにAIを組み込んでいます。Breeze AssistantとContent Agent、Campaign Agentなどのエージェントが、HubSpot内のCRMデータを使って動作します。',
+          '[Salesforce Marketing Cloud](https://www.salesforce.com/marketing/)はデータ、AI、自動化をつなぎます。Marketing Cloud NextのCampaign Agentは設定した目標とガードレールからキャンペーンを組み立て、顧客データ層はData 360です。',
+          '[Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain)はマーケティングAIをCX Enterpriseにまとめ、GenStudioとFireflyでブランドに沿った画像・動画・キャンペーン素材を扱い、GenStudio内にCX Enterprise Coworkerエージェントを備えます。',
+          '[Jasper](https://www.jasper.ai/pricing)はマーケティング向けコンテンツプラットフォームです。既存コンテンツのトーンを分析して新しい文章に反映するBrand Voiceと、業務向けエージェントがあります。',
+          '[Persado](https://www.persado.com)は顧客の反応予測に基づいてマーケティング文言を採点・最適化します。企業チーム向けスタジオ、API、AIアシスタント向けコネクタとして提供されています。',
+          '[Jacquard](https://www.jacquard.com)(旧Phrasee)はメール、SMS、プッシュ、アプリ内、有料SNS、Web向けのブランド文言を生成・確認し、成果・コンプライアンス・ブランドルール用のエージェントを備えます。',
+        ],
+      },
+      platformPricing: {
+        id: 'platform-pricing',
+        title: '公開されている定価',
+        content:
+          '**入門価格を公開するベンダーもあれば、個別見積もりのベンダーもあります。** 2026年12月13日時点の米ドル定価で、税、追加オプション、値引き交渉は含みません。',
+        columns: ['プラットフォーム', '公開価格', '確認事項'],
+        rows: [
+          { 'プラットフォーム': '[HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)', '公開価格': '月額$3,600から', '確認事項': 'コアシート5、連絡先1万件、導入支援$7,000' },
+          { 'プラットフォーム': '[Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)', '公開価格': '$1,500(Growth)/ $3,250(Advanced)', '確認事項': '組織ごとの月額、年払い。追加機能は別料金' },
+          { 'プラットフォーム': '[Jasper Pro](https://www.jasper.ai/pricing)', '公開価格': '1席 年払い月$59、月払い$69', '確認事項': 'Businessは見積もり' },
+          { 'プラットフォーム': '[Persado](https://www.persado.com)', '公開価格': 'コネクタは月額$49.99から', '確認事項': 'エンタープライズ契約は見積もり' },
+          { 'プラットフォーム': 'Adobe、Jacquard', '公開価格': 'ベンダーに問い合わせ', '確認事項': '確認したページに定価なし' },
+        ],
+      },
+      howToChoose: {
+        id: 'how-to-choose',
+        title: '選び方: 機能比較の前に確認する6項目',
+        content:
+          '**まず滞っている業務を特定し、そのタイプのツールだけを比較してください。** CRM型プラットフォーム、コンテンツ制作ツール、文言最適化ツールは解決する課題が異なります。',
+        items: [
+          '**業務:** 最も時間がかかる工程(セグメンテーション、コンテンツ制作、キャンペーン運用、文言テスト、レポート)を決める。',
+          '**データ連携:** CRM、MA、広告、Web解析のどのデータを読めるか、何を移行する必要があるかを確認する。',
+          '**学習と保存:** 入力がベンダーのモデル学習に使われるか、保存場所と期間を書面で確認する。',
+          '**ブランド管理と承認:** 誰が承認するか、生成時にブランドルールが効くか、承認履歴が残るかを確認する。',
+          '**総コスト:** 利用料に導入費、席数、連絡先の段階、追加機能、利用クレジット、移行作業を加える。',
+          '**小さく始める:** 人の承認と指標を1つ決めて1工程で試し、その後広げる。',
         ],
       },
       regulatoryRisk: {
         id: 'regulatory-risk',
         title: '規制リスク:データプライバシーと広告コンテンツ開示',
         content:
-          '**AI駆動の顧客パーソナライゼーションとAI生成マーケティングコンテンツはいずれも規制対象領域に位置する——これは商用・セルフホストを問わず、本ガイドのあらゆるプラットフォームとアプローチに等しく適用される。**GDPR(規則(EU)2016/679)の下では、第22条が自動意思決定とプロファイリングを扱っており、顧客データに基づくAI駆動のセグメンテーションとパーソナライゼーションに直接関連する。米国ではカリフォルニア州のCCPA/CPRAが消費者に個人情報の販売・共有および一部の自動意思決定技術の利用をオプトアウトする権利を与えている。別途、AI生成の広告・マーケティングコンテンツには開示上の考慮事項が伴う:米国FTCはAI生成の推奨表示と誤解を招くAI支援マーケティング慣行に関するガイダンスを発行しており、EU AI法第50条はEU域内で配信される合成音声・画像・動画・テキストコンテンツを生成するシステムに透明性義務を導入している。',
+          '**AIによる顧客パーソナライゼーションとAI生成マーケティングコンテンツは、本記事のどのプラットフォーム・方式でも規制の対象領域です。** GDPR(規則(EU)2016/679)では、第21条が関連するプロファイリングを含むダイレクトマーケティングへの異議申立権を定め、第22条は法的効果または同様の重大な影響を持つ完全自動の決定を扱います。カリフォルニア州のCCPA/CPRAは個人情報の販売・共有を拒否する権利を定めています。EU AI法第50条は2026年8月2日から適用されます。米国では、欺瞞的な表示と偽レビューに関するFTCのルールがAI生成コンテンツにも及びます。',
         items: [
           '**本記事は法的助言ではない。**適用される規則は法域、具体的な顧客データフロー、AI生成コンテンツの配信方法によって異なる——義務は法律により異なり時間とともに変化する。',
           'ベンダーが自社製品に「プライバシーに配慮したパーソナライゼーション」や「コンプライアンス対応AIコンテンツ」が含まれると述べていても、それが特定の法域の法的要件を貴社の具体的な導入が満たしていることを意味しない——最新の文書化と法的適用性はマーケティング資料ではなく、弁護士とベンダーに直接確認すること。',
@@ -1170,11 +1318,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cost-comparison',
         title: 'コスト:SaaSサブスクリプション vs セルフホストインフラ',
         content:
-          '**主流プラットフォームは通常カスタム企業見積もりによりシート数または連絡先/送信ボリュームごとに課金する。セルフホストインフラはこの予測可能なサブスクリプションを従量課金の計算リソースとエンジニアリング工数と引き換える。**どちらが普遍的に安いというわけではない——答えはコンテンツ量、社内エンジニアリング能力、そして自社がファーストパーティ顧客データをサードパーティインフラの外に保つことにどれだけ重きを置くかによる。',
+          '**主流プラットフォームは席数、連絡先数、契約単位で課金し、定価公開と見積もりがあります。セルフホストはその利用料を計算資源と工数に置き換えます。** どちらが安いかは一概には言えません。レンタルするクラウドGPUも第三者のインフラです。テストデータで試すか、先にデータ処理契約を結んでください。',
         columns: ['基準', '主流プラットフォーム', 'セルフホストスタック'],
         rows: [
-          { '基準': '価格モデル', '主流プラットフォーム': 'シート/連絡先ボリュームごと、カスタム企業見積もり', 'セルフホストスタック': '従量課金の計算リソース+エンジニアリング工数' },
-          { '基準': 'クラウドGPUコスト目安', '主流プラットフォーム': 'サブスクリプションに含まれる', 'セルフホストスタック': '~$0.34-2.99/時間(A100/H100クラス)' },
+          { '基準': '価格モデル', '主流プラットフォーム': '席数 / 連絡先数 / 契約単位', 'セルフホストスタック': '従量課金の計算リソース+エンジニアリング工数' },
+          { '基準': 'クラウドGPUコスト目安', '主流プラットフォーム': 'サブスクリプションに含まれる', 'セルフホストスタック': 'GPU1時間 約$1.19〜4.89(A100/H100)' },
           { '基準': 'データ所在地', '主流プラットフォーム': 'ベンダーホスト型インフラ', 'セルフホストスタック': '管理下のインフラ' },
           { '基準': '大規模時の限界コスト', '主流プラットフォーム': 'トークン/送信単価に応じて増加', 'セルフホストスタック': '固定計算リソースに償却' },
           { '基準': '構築の手間', '主流プラットフォーム': '低い——設定してすぐ利用', 'セルフホストスタック': '高い——構築・保護・維持が必要' },
@@ -1184,7 +1332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision-guide',
         title: 'どちらのアプローチがチームに合うか',
         content:
-          '**ほとんどの企業はどちらか一方を排他的に選ぶのではなく、両方の経路を同時に運用する——キャンペーン管理や広範な分析には主流プラットフォームを、機密性や量が最も高いワークフローにはセルフホストを。**以下のプロファイルを使って企業単位ではなくワークフロー単位で判断すること。',
+          '**多くの企業は一方を排他的に選ばず、両方の経路を同時に運用できる——キャンペーン管理や広範な分析には主流プラットフォームを、機密性や量が最も高いワークフローにはセルフホストを。**以下のプロファイルを使って企業単位ではなくワークフロー単位で判断すること。',
         items: [
           '**専任のエンジニアリング支援がない小規模マーケティングチーム:**ワークフロー全体に主流プラットフォームを使う——この規模ではセルフホストの構築・維持の負担に見合わない。',
           '**社内エンジニアリングを持ち、コンテンツ量が多い企業(月に数百件の広告コピーバリエーションや商品説明):**トークン単価コストの削減効果が最も速く積み上がるコンテンツ生成と広告コピー制作を特にセルフホストする。',
@@ -1213,24 +1361,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[規則(EU)2016/679(GDPR)、EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj)——AI駆動パーソナライゼーションに関連する自動意思決定とプロファイリングに関する第22条の規定。',
           '[California Privacy Protection Agency:CCPA/CPRA](https://cppa.ca.gov/regulations/)——個人情報の販売・共有と自動意思決定技術に関する消費者のオプトアウト権。',
+          '[米FTC: 偽のレビュー・推薦を禁じる最終規則](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — AI生成の偽レビューも対象。',
           '[米国FTC:AIと広告に関するガイダンス](https://www.ftc.gov/business-guidance/resources/aiming-truth-fairness-equity-your-companys-use-ai)——AI生成・AI支援のマーケティング表示に関連する連邦ガイダンス。',
           '[規則(EU)2024/1689(EU AI法)、EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)——合成コンテンツを生成するAIシステムに対する第50条の透明性義務。',
           '[vLLMドキュメント](https://docs.vllm.ai/)——セルフホスト導入パターンの参考として挙げるOpenAI互換サービング層。',
+          '[CPPA: 自動意思決定技術に関する承認済み規則本文](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — 「重要な決定」の定義と遵守開始日。',
+          '料金ページ: [HubSpot](https://www.hubspot.com/pricing/marketing)、[Salesforce](https://www.salesforce.com/marketing/pricing/)、[Jasper](https://www.jasper.ai/pricing)、[RunPod](https://www.runpod.io/pricing)、[Lambda](https://lambda.com/pricing)。',
         ],
       },
       faq: {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
-          { q: 'マーケティングコンテンツがAIで生成されたことを開示する必要はあるか?', a: '法域とコンテンツの種類による。EU AI法第50条はEU域内で配信される合成音声・画像・動画・テキストコンテンツを生成するAIシステムに透明性義務を導入しており、米国FTCは誤解を招くAI支援マーケティングと推奨表示の慣行に関するガイダンスを発行している。本記事は法的助言ではない——AI生成マーケティングコンテンツを公開する前に、具体的な市場とコンテンツ種類における最新の開示要件を弁護士に確認すること。' },
-          { q: '今日実際に活発に利用されている主流AIマーケティングプラットフォームは何か?', a: 'HubSpot(AI支援のコンテンツ・キャンペーンツール)、Salesforce Marketing Cloud(セグメンテーション・パーソナライゼーション向けEinstein AI)、Adobe(Experience Cloud/Creative Cloud内のFirefly生成コンテンツ)、Jasper(Brand Voice機能を備えた企業向けコンテンツ生成)、Persado(AI駆動の広告コピー言語最適化)はいずれも公開文書化されたAI機能を持つ実在の稼働中製品である。製品機能は変化するため、最新の機能範囲は各ベンダーに直接確認すること。' },
-          { q: 'セルフホスト型ローカルLLMはHubSpotやSalesforce Marketing Cloudを置き換えられるか?', a: 'いいえ——本ガイドではセルフホストを完全なマーケティングプラットフォームの置き換えとして位置づけていない。それはデータをサードパーティインフラの外に保つこと、または大規模時のトークン単価コストを削減することが最も重要となる特定のワークフロー、すなわち顧客セグメンテーション、ブランドボイスコンテンツ生成、大量コンテンツ制作向けの的を絞った代替策である。ほとんどの企業は一方を置き換えるのではなく両方の経路を併用する。' },
+          { q: 'マーケティングコンテンツがAIで生成されたことを開示する必要はあるか?', a: '内容と市場によります。EU AI法第50条は2026年8月2日から適用され、生成AIの提供者は出力に機械可読な印を付け、利用事業者はディープフェイクと公共の関心事を知らせるAI生成テキストを開示する必要があります(例外あり)。通常の広告文が自動的に対象になるわけではありませんが、合成した人物や場面は対象になり得ます。米国ではFTCがAI生成を含む欺瞞的な表示や偽レビューを取り締まります。これは法的助言ではありません。個別の案件は専門家に確認してください。' },
+          { q: '今日実際に活発に利用されている主流AIマーケティングプラットフォームは何か?', a: 'HubSpot(Breeze Assistantとエージェント)、Salesforce Marketing Cloud(Campaign Agentを含むMarketing Cloud Next)、Adobe(CX Enterprise内のGenStudioとFirefly)、Jasper(Brand Voiceを備えたコンテンツ生成)、Persado(文言の採点と最適化)、Jacquard(ブランド文言の生成と確認)は、いずれも自社サイトでAI機能を公開しています。製品は変わるため、最新の範囲はベンダーに確認してください。' },
+          { q: 'セルフホスト型ローカルLLMはHubSpotやSalesforce Marketing Cloudを置き換えられるか?', a: 'いいえ——本ガイドではセルフホストを完全なマーケティングプラットフォームの置き換えとして位置づけていない。それはデータをサードパーティインフラの外に保つこと、または大規模時のトークン単価コストを削減することが最も重要となる特定のワークフロー、すなわち顧客セグメンテーション、ブランドボイスコンテンツ生成、大量コンテンツ制作向けの的を絞った代替策である。一方を置き換えるより、両方の経路を併用するほうが現実的な場合が多い。' },
           { q: '顧客セグメンテーションをセルフホスト化すればGDPRやCCPAを自動的に満たすか?', a: 'いいえ。セルフホスト化はデータフロー図から一つのサードパーティデータ処理者を取り除くという点で意味があるが、それだけですべての適用義務を満たすわけではない——GDPRのプロファイリング・同意規則、およびCCPA/CPRAのオプトアウト権は、セグメンテーションモデルがどこで動作するかにかかわらず適用される。詳細な管理項目については[GDPR準拠ローカルRAGガイド](/ja/power-local-llm/local-rag-for-private-business-data)を参照し、具体的な導入については弁護士に相談すること。' },
           { q: 'AI生成の広告コピーはFTCガイドラインに準拠しているか?', a: 'ツールや構成が主張できる一律のコンプライアンスステータスは存在しない。FTCは誤解を招くAI支援マーケティングと推奨表示の慣行に関するガイダンスを発行しており、これは商用・セルフホストを問わずどのプラットフォームが生成したAI広告コンテンツにも適用される。大規模に公開する前に、具体的な広告コンテンツと市場への最新のFTCガイダンスの適用について弁護士に確認すること。' },
           { q: '大量コンテンツ生成にはどのサイズのローカルLLMが必要か?', a: 'これらは自由形式の推論というよりも主に構造化生成と分類のタスクであるため、vLLMなどOpenAI互換エンドポイント経由で提供されるおおよそ70〜320億パラメータ規模の中規模モデルで通常十分である。適切なサイズはコンテンツ量、言語カバレッジ、並行処理の必要性による——特定のモデルとハードウェア構成を決定する前に、代表的なサンプルで試験導入すること。' },
           { q: 'ローカルLLMはJasperのBrand Voiceのような機能に匹敵できるか?', a: 'ローカルLLMは、ブランドガイドラインと過去の高実績キャンペーンに対する検索層に生成をグラウンディングするか、プロンプトベースのトーン指示を通じて、同様の実用的な結果に到達できるが、UIで設定する商用機能よりも多くの構築作業が必要である。基盤となるブランド資料がサードパーティベンダーのパイプラインに置きたくないほど機密性が高い場合に特に妥当な選択肢である。' },
           { q: '本ガイドはPromptQuorumのブランドボイスAI記事とどう違うのか?', a: '姉妹記事[ブランドボイスAI:トーンに合わせてモデルを訓練する方法](/ja/prompt-engineering/your-brand-voice-ai)は、トーンの柱、プロンプトテンプレート、ツール比較といった単一技術に特化した実践的なウォークスルーであり、個々のマーケターやブランドマネージャーを対象としている。本記事は主流プラットフォーム対セルフホストスタック、経済性の比較、規制環境という企業レベルの調達判断であり、CMO部門とIT購買担当者を対象としている。' },
           { q: 'カスタマージャーニー自動化はセルフホスト型アプローチでカバーされるか?', a: '部分的にカバーされる。カスタマージャーニー自動化(トリガーベースの多段階キャンペーンシーケンス)は本ガイドのユースケースマップでは中程度のセルフホスト適性を持つ——オーケストレーションロジック自体は機密性の高い部分ではないが、そのジャーニーに供給される生成コンテンツやセグメンテーション判断は機密性が高い場合がある。ほとんどの企業はジャーニーのオーケストレーションを主流プラットフォーム上に維持し、それに供給するコンテンツ生成やセグメンテーションのコンポーネントのみをセルフホストする。' },
+          { q: 'ブランドを守る広告文では、JacquardとPersadoはどう違いますか?', a: 'どちらも企業向けチャネルのマーケティング文言を生成または最適化します。Jacquard(旧Phrasee)は、メール、SMS、プッシュ、アプリ内、有料SNS、Web向けの成果・コンプライアンス・ブランドルールのエージェントと、チームの承認を説明しています。Persadoは顧客の反応予測に基づく採点と最適化を、スタジオ、API、AIアシスタント向けコネクタで提供すると説明しています。PromptQuorumはどちらもテストしていません。過去の自社キャンペーンで比較してください。' },
+          { q: 'AIを段階的に追加できる、Salesforce Marketing Cloudの代替はありますか?', a: 'あります。HubSpotは自社CRMデータ上にAIエージェントを追加でき、Jasperはコンテンツ制作だけ、JacquardやPersadoは文言だけを、既存の配信基盤と併用できます。セルフホストのモデルは広告バリエーションなど1業務を担えます。層を追加する前に既存環境との連携を確認してください。' },
+          { q: '多言語のマーケティングコンテンツにはどれが向いていますか?', a: 'JasperはBusinessプランに翻訳エージェントを掲げています。セルフホストでは対象言語への対応を明記したモデルを選び、品質は言語で差があるため各言語をネイティブが確認してください。PromptQuorumはこれらの製品やモデルの多言語マーケティング品質をテストしていません。' },
+          { q: '生成AIマーケティングのチーム体制はどう組むべきですか?', a: '業務ごとに担当者を1人置き、顧客に届く前に承認するブランド確認役を決め、個人データを扱う場合はデータ保護担当を加え、セルフホストする場合のみエンジニアを加えます。業務ごとに承認済み素材1件あたりの時間や費用などの指標を1つ追います。' },
+          { q: 'AIの回答でのブランド露出を監視するツールは扱いますか?', a: '扱いません。AIアシスタントが自社ブランドをどう説明するかの追跡は、本記事で比較するコンテンツ・パーソナライゼーション基盤とは別の分野です。関連機能を持つベンダーもあり、HubSpotはAEOツール(ベータ)、JasperはBusinessプランのGEOエージェントを掲げています。' },
         ],
       },
       relatedReading: {
@@ -1253,7 +1409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'ja',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -1274,21 +1430,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: '2026年企业级AI营销软件最佳选择:注重隐私的方案对比',
     seoTitle: '2026年企业AI营销软件对比',
     intro:
-      'AI如今几乎渗透企业营销漏斗的每一个环节——撰写广告文案、大规模生成符合品牌调性的内容、为个性化进行客户细分、自动化多步骤客户旅程。HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persado等主流平台在供应商托管的基础设施上处理这些工作。而对于基于企业最敏感数据构建的工作流——第一方客户数据、专有品牌准则、未发布的营销活动策略——自托管本地LLM方案能将这些内容完全排除在第三方基础设施之外,并且在内容量增大时能大幅降低单位token成本。本指南对比这两条路径,并涵盖无论选择哪种方案都适用的监管现实(GDPR/CCPA的画像与同意规则,以及FTC和欧盟AI法案对AI生成内容的披露要求)。若需要一份关于如何用品牌调性进行提示词编写的实操指南,请参阅[品牌声音AI:如何训练模型匹配你的语气](/zh/prompt-engineering/your-brand-voice-ai)——本文讨论的是平台与自托管之间的企业采购决策,而非提示词技巧本身。',
+      'AI如今几乎渗透企业营销漏斗的每一个环节——撰写广告文案、大规模生成符合品牌调性的内容、为个性化进行客户细分、自动化多步骤客户旅程。HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persado等主流平台在供应商托管的基础设施上处理这些工作。而对于基于企业最敏感数据构建的工作流——第一方客户数据、专有品牌准则、未发布的营销活动策略——自托管本地LLM方案如果运行在自有硬件上,可以让这些内容不经过第三方AI服务,并可能在内容量大时降低单位token成本。本指南对比这两条路径,并涵盖无论选择哪种方案都适用的监管现实(GDPR/CCPA的画像与同意规则,以及FTC和欧盟AI法案对AI生成内容的披露要求)。若需要一份关于如何用品牌调性进行提示词编写的实操指南,请参阅[品牌声音AI:如何训练模型匹配你的语气](/zh/prompt-engineering/your-brand-voice-ai)——本文讨论的是平台与自托管之间的企业采购决策,而非提示词技巧本身。',
     metaDescription:
       '对比主流AI营销平台(HubSpot、Salesforce、Adobe、Jasper、Persado)与自托管本地LLM方案在客户细分、品牌调性和大规模内容生成方面的表现。',
     twitterDescription:
       'AI营销软件对比:主流厂商平台 vs 自托管本地LLM——用于客户细分、品牌调性内容和大规模广告文案生成。',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Mistral 7B'],
+    current_models_mentioned: [],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       '正在评估AI营销软件以用于内容生成、个性化和营销活动自动化的企业营销及CMO办公室负责人和IT采购人员。',
@@ -1305,7 +1461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ftc ai生成内容披露',
     ],
     leadAnswerBlock:
-      '**HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persado等主流AI营销平台通过厂商托管的AI覆盖内容生成、个性化和营销活动分析,而自托管本地LLM技术栈能将最敏感的营销输入数据(第一方客户数据、未发布的营销活动策略、专有品牌准则)排除在第三方基础设施之外,并在内容量大时降低单位token成本。**哪种方案更合适,取决于法务、数据和财务团队需要对客户数据流和生成成本拥有多大控制权,而不是哪个AI写的文案更好。',
+      '**HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persado等主流AI营销平台通过厂商托管的AI覆盖内容生成、个性化和营销活动分析,而自托管本地LLM技术栈能将最敏感的营销输入数据(第一方客户数据、未发布的营销活动策略、专有品牌准则)排除在第三方基础设施之外,并可能在内容量大时降低单位token成本。**哪种方案更合适,取决于法务、数据和财务团队需要对客户数据流和生成成本拥有多大控制权,而不是哪个AI写的文案更好。',
     affiliateLinks: AFFILIATE_LINKS_ZH,
     quickAnswerTop: {
       zh: {
@@ -1316,10 +1472,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '主流平台捆绑AI托管、支持和集成——部署最快,但数据会离开你的基础设施',
           '自托管本地LLM将第一方客户数据和未发布的营销活动内容保留在你掌控的基础设施上',
           '无论使用哪个平台,基于客户数据的个性化都涉及GDPR/CCPA的画像与同意要求',
-          'AI生成的广告内容在某些司法辖区涉及FTC披露要求和欧盟AI法案第50条的透明度要求',
+          'AI生成的广告内容可能涉及FTC的欺骗性宣传问题和欧盟AI法案第50条的透明度问题',
           '本文不构成法律建议——监管义务因司法辖区而异;部署任一方案前请咨询法律顾问',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1327,6 +1483,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '快速要览', anchor: '#quick-facts' },
       { label: 'AI在营销工作流中的实际应用', anchor: '#use-case-map' },
       { label: '主流AI营销平台对比', anchor: '#commercial-platforms' },
+      { label: '公开标价', anchor: '#platform-pricing' },
+      { label: '如何选择:比较功能前先做六项检查', anchor: '#how-to-choose' },
       { label: '监管风险:数据隐私与广告披露', anchor: '#regulatory-risk' },
       { label: '自托管替代方案', anchor: '#self-hosted-approach' },
       { label: '部署自托管营销AI技术栈', anchor: '#deployment-steps' },
@@ -1344,8 +1502,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**主流AI营销平台和自托管本地LLM技术栈解决的是不同的问题,而不是同一问题的竞争版本。**HubSpot、Salesforce Marketing Cloud、Adobe、Jasper和Persado是最快投入生产的路径;当客户数据或内容量使这条路径变得昂贵或有风险时,自托管就是答案。',
           '**客户细分、品牌调性内容生成和大规模内容生成是自托管的最强候选场景**——它们都经常涉及敏感数据(第一方CRM/行为数据、专有品牌准则和过往营销活动)或企业在规模化时不愿交给第三方API处理的成本曲线。',
-          '**基于客户数据的个性化是一项受监管的活动,而非通用功能**——无论商用还是自托管,GDPR画像规则和CCPA/CPRA的选择退出权都适用于AI驱动的细分。',
-          '**AI生成的广告和营销内容在某些司法辖区涉及披露方面的考量**——美国FTC关于推荐/合成内容的指导意见和欧盟AI法案第50条的透明度义务,均取决于营销活动的投放地区。',
+          '**基于客户数据的个性化是受监管的活动** — GDPR下对直接营销相关画像的反对权,以及CCPA/CPRA下拒绝出售或共享个人信息的权利,适用于AI客户细分,无论使用商业平台还是自托管。',
+          '**AI生成的营销内容可能带来披露义务** — 欧盟AI法案第50条自2026年8月2日起适用,部署方的披露义务针对深度伪造和公共利益类文本,并非每一条广告。在美国,FTC禁止欺骗性宣传和虚假评价,包括AI生成的内容。',
           '**本文不构成法律建议。**同意要求、画像限制和AI内容披露规则因司法辖区而异——在部署任何AI驱动的个性化或内容生成工作流之前,请咨询合格的法律顾问。',
           '**关于用品牌调性进行提示词编写的单一技巧实操指南是单独存在的**——具体技巧请参阅[品牌声音AI:如何训练模型匹配你的语气](/zh/prompt-engineering/your-brand-voice-ai)。',
         ],
@@ -1364,11 +1522,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: '快速要览',
         items: [
-          '**GDPR画像规则:**《条例(EU)2016/679》第22条赋予个人在自动化决策和画像方面的权利,直接适用于AI驱动的客户细分和个性化。',
-          '**CCPA/CPRA:**加州消费者有权选择退出个人信息的出售/共享,以及包括AI驱动营销个性化在内的某些自动化决策用途。',
-          '**本文比较的主流平台:**HubSpot、Salesforce Marketing Cloud(Einstein)、Adobe(Firefly/Sensei GenAI)、Jasper和Persado——均为真实、当前活跃的产品,而非假设。',
-          '**欧盟AI法案第50条:**为生成合成音频、图像、视频或文本内容的AI系统引入透明度义务,与在欧盟境内投放的AI生成营销创意相关。',
-          '**自托管基础设施成本区间:**适合中型(70亿至320亿参数)模型试点的云GPU容量,大约每小时0.34至2.99美元,尚未计入工程时间成本。',
+          '**GDPR画像规则:**《条例(EU)2016/679》第21条赋予对直接营销画像的反对权;第22条针对产生法律效果或类似重大影响的完全自动化决定。',
+          '**CCPA/CPRA:** 加州消费者可以拒绝出售或共享其个人信息,包括用于跨情境行为广告。CPPA关于自动化决策技术的规则(自2027年1月1日起须遵守)明确,向消费者投放广告不属于该规则所称的“重大决定”。',
+          '**本文比较的主流平台:** HubSpot、Salesforce Marketing Cloud、Adobe(Firefly与GenStudio)、Jasper、Persado和Jacquard。',
+          '**欧盟AI法案第50条:** 自2026年8月2日起适用。提供方须以机器可读方式标记合成输出;部署方须披露深度伪造内容,以及为向公众通报公共利益事项而发布的AI生成文本(有例外)。',
+          '**云GPU标价:** 每GPU每小时约$0.34–3.19,从RunPod的RTX 4090到Lambda的A100 80GB(2026年12月13日标价),不含工程投入。',
           '**本文不构成法律建议**——营销和广告领域AI相关的监管义务因司法辖区而异,并随时间变化;部署前请向法律顾问核实最新要求。',
         ],
       },
@@ -1376,7 +1534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'use-case-map',
         title: 'AI实际在哪些环节触及营销工作流',
         content:
-          '**"营销中的AI"不是一个单一的采购决策——而是六个甚至更多数据敏感度和成本特征截然不同的独立工作流。**将它们当作一个采购决策来对待,是大多数企业犯的第一个错误。',
+          '**"营销中的AI"不是一个单一的采购决策——而是六个甚至更多数据敏感度和成本特征截然不同的独立工作流。**将它们当作一个采购决策来对待,是常见的错误。',
         columns: ['营销工作流', '主流工具示例', '数据/成本敏感度', '自托管适配度'],
         rows: [
           { '营销工作流': '广告文案生成', '主流工具示例': 'Persado、Jasper', '数据/成本敏感度': '高容量/成本', '自托管适配度': '强' },
@@ -1394,18 +1552,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**以下这些平台都是拥有公开文档记载AI功能的真实、当前活跃的产品——以下描述均非PromptQuorum的测试结果,也不应被解读为对任何厂商合规状态的背书。**购买前请直接向各厂商核实当前功能范围和定价。',
         items: [
-          '[HubSpot](https://www.hubspot.com)将AI辅助内容撰写和营销活动工具(Breeze/Content Assistant功能)直接整合到其营销中心,是已在使用HubSpot进行CRM和营销活动的中端市场及企业营销团队采用AI的常见入口。',
-          '[Salesforce Marketing Cloud](https://www.salesforce.com/products/marketing-cloud/)将其Einstein AI层应用于基于企业现有Salesforce客户数据的客户细分、旅程个性化和预测性参与度评分——是已使用Salesforce的大型企业采用AI驱动个性化的最常见入口。',
-          '[Adobe](https://www.adobe.com/products/firefly.html)提供整合于Experience Cloud和Creative Cloud的生成式内容工具(Firefly),涵盖营销活动的图像/视频生成,以及用于内容和工作流自动化的更广泛的Sensei GenAI功能。',
-          '[Jasper](https://www.jasper.ai)是一个企业内容生成平台,拥有专门的Brand Voice功能,可从示例文案中训练出可复用的风格档案——专门定位于在大型营销团队中大规模生成一致的品牌内容。',
-          '[Persado](https://www.persado.com)将AI驱动的语言优化专门应用于营销和广告文案,测试并生成词汇层面的变体,目标是可衡量的参与度提升,而非通用内容撰写。',
+          '[HubSpot](https://www.hubspot.com/products/artificial-intelligence)将AI内置于营销中心:Breeze Assistant以及Content Agent、Campaign Agent等智能体,基于你在HubSpot中已有的CRM数据工作。',
+          '[Salesforce Marketing Cloud](https://www.salesforce.com/marketing/)连接数据、AI与自动化。Marketing Cloud Next包含Campaign Agent,可按你设定的目标和边界生成营销活动,客户数据层为Data 360。',
+          '[Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain)将营销AI归入CX Enterprise,用GenStudio和Firefly制作符合品牌规范的图片、视频和活动内容,并在GenStudio中提供CX Enterprise Coworker智能体。',
+          '[Jasper](https://www.jasper.ai/pricing)是营销内容平台,其Brand Voice功能分析现有内容的语气并应用到新文案,另有面向营销流程的智能体。',
+          '[Persado](https://www.persado.com)根据对客户反应的预测为营销文案打分并优化,提供企业团队工作台、API以及AI助手连接器。',
+          '[Jacquard](https://www.jacquard.com)(原Phrasee)为邮件、短信、推送、应用内、付费社交和网页生成并检查品牌文案,配有效果、合规和品牌规则智能体。',
+        ],
+      },
+      platformPricing: {
+        id: 'platform-pricing',
+        title: '公开标价',
+        content:
+          '**部分厂商公开起步价,其余按合同报价。** 以下为2026年12月13日的美元标价,不含税费、附加模块和议价折扣。',
+        columns: ['平台', '公开价格', '需核对'],
+        rows: [
+          { '平台': '[HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)', '公开价格': '$3,600/月起', '需核对': '5个核心席位、1万联系人;$7,000实施费' },
+          { '平台': '[Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)', '公开价格': '$1,500(Growth)/ $3,250(Advanced)', '需核对': '按组织按月计,年付;附加模块另计' },
+          { '平台': '[Jasper Pro](https://www.jasper.ai/pricing)', '公开价格': '年付$59/席/月,月付$69', '需核对': 'Business版需询价' },
+          { '平台': '[Persado](https://www.persado.com)', '公开价格': '连接器$49.99/月起', '需核对': '企业合同需询价' },
+          { '平台': 'Adobe、Jacquard', '公开价格': '向厂商询价', '需核对': '所读页面未见标价' },
+        ],
+      },
+      howToChoose: {
+        id: 'how-to-choose',
+        title: '如何选择:比较功能前先做六项检查',
+        content:
+          '**先确定哪个工作流卡住了,再只比较该类型的工具。** CRM型平台、内容工具和文案优化工具解决的是不同问题。',
+        items: [
+          '**工作流:** 明确最耗时的环节(客户细分、内容生产、活动编排、文案测试或报表)。',
+          '**数据连接:** 核对工具能读取哪些CRM、营销自动化、广告和网站分析数据,以及需要迁移什么。',
+          '**训练与留存:** 书面确认你的输入是否用于训练厂商模型、存储位置和保存期限。',
+          '**品牌管控与审批:** 明确由谁审批、生成时是否套用品牌规则、审批是否留痕。',
+          '**总成本:** 在订阅费之外加上实施费、席位、联系人档位、附加模块、用量额度和迁移工作。',
+          '**小范围起步:** 用一个环节、人工审批和一个指标做试点,再扩展。',
         ],
       },
       regulatoryRisk: {
         id: 'regulatory-risk',
         title: '监管风险:数据隐私与广告内容披露',
         content:
-          '**AI驱动的客户个性化和AI生成的营销内容都处于受监管的领域——无论是商用平台还是自托管方案,本指南中的每一个平台和方案都同样适用这一点。**根据GDPR(《条例(EU)2016/679》),第22条涉及自动化决策和画像,与基于客户数据构建的AI驱动细分和个性化直接相关。在美国,加州的CCPA/CPRA赋予消费者选择退出个人信息出售/共享,以及某些自动化决策技术使用的权利。此外,AI生成的广告和营销内容还涉及披露方面的考量:美国FTC已发布关于AI生成推荐和具有欺骗性的AI辅助营销行为的指导意见,欧盟AI法案第50条为在欧盟境内投放的、生成合成音频、图像、视频或文本内容的系统引入了透明度义务。',
+          '**无论本文中的哪种平台或方案,AI客户个性化和AI生成营销内容都属于受监管领域。** 根据GDPR(条例(EU)2016/679),第21条赋予个人反对直接营销(含相关画像)的权利,第22条针对完全基于自动化处理且产生法律效果或类似重大影响的决定。在加州,CCPA/CPRA赋予消费者拒绝出售或共享个人信息的权利。欧盟AI法案第50条自2026年8月2日起适用。在美国,FTC针对欺骗性宣传和虚假评价的规则同样涵盖AI生成内容。',
         items: [
           '**本文不构成法律建议。**适用哪些规则取决于你所在的司法辖区、具体的客户数据流,以及AI生成内容的投放方式——义务因法律不同而异,并随时间变化。',
           '厂商声称其产品包含"隐私安全的个性化"或"合规的AI内容",并不等同于你的具体部署满足某个特定司法辖区的法律要求——请直接向法律顾问和厂商核实最新的文档和法律适用性,而非依赖营销文案。',
@@ -1444,11 +1631,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cost-comparison',
         title: '成本:SaaS订阅 vs 自托管基础设施',
         content:
-          '**主流平台通常按席位或联系人/发送量定价,一般通过定制的企业报价——自托管基础设施则用按需付费的算力加工程时间,换取这种可预测的订阅费用。**两者都不是普遍更便宜——答案取决于内容量、内部工程能力,以及企业对将第一方客户数据排除在第三方基础设施之外这件事有多重视。',
+          '**主流平台按席位、联系人数量或合同计费,有的公开标价,有的单独报价;自托管则把订阅费换成算力加工程投入。** 两者并无天然的便宜与否。租用的云GPU同样是第三方基础设施:请用测试数据试点,或先签署数据处理协议。',
         columns: ['标准', '主流平台', '自托管技术栈'],
         rows: [
-          { '标准': '定价模式', '主流平台': '按席位/联系人量,定制企业报价', '自托管技术栈': '按需付费算力+工程时间' },
-          { '标准': '云GPU成本区间', '主流平台': '包含在订阅中', '自托管技术栈': '约0.34-2.99美元/小时(A100/H100级别)' },
+          { '标准': '定价模式', '主流平台': '按席位 / 联系人 / 合同', '自托管技术栈': '按需付费算力+工程时间' },
+          { '标准': '云GPU成本区间', '主流平台': '包含在订阅中', '自托管技术栈': '每GPU每小时约$1.19–4.89(A100/H100)' },
           { '标准': '数据存放位置', '主流平台': '厂商托管基础设施', '自托管技术栈': '企业掌控的基础设施' },
           { '标准': '高容量下的边际成本', '主流平台': '随按token/发送定价扩大', '自托管技术栈': '摊入固定算力' },
           { '标准': '搭建工作量', '主流平台': '低——配置即可使用', '自托管技术栈': '高——需要搭建、加固、维护' },
@@ -1458,7 +1645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision-guide',
         title: '哪种方案适合你的团队',
         content:
-          '**大多数企业会同时运行这两条路径,而非只选其一——主流平台用于营销活动管理和广泛分析,自托管用于敏感度或内容量最高的工作流。**用下面的画像按工作流而非按企业来做判断。',
+          '**许多企业可以同时运行这两条路径,而非只选其一——主流平台用于营销活动管理和广泛分析,自托管用于敏感度或内容量最高的工作流。**用下面的画像按工作流而非按企业来做判断。',
         items: [
           '**没有专职工程支持的小型营销团队:**整个工作流都使用主流平台——在这种规模下,自托管的搭建和维护负担并不划算。',
           '**拥有内部工程能力且内容量大(每月数百个广告文案变体或产品描述)的企业:**专门自托管内容生成和广告文案生产,这是按token成本节省累积最快的环节。',
@@ -1487,24 +1674,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[《条例(EU)2016/679》(GDPR),EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj)——与AI驱动个性化相关的自动化决策和画像的第22条规定。',
           '[California Privacy Protection Agency:CCPA/CPRA](https://cppa.ca.gov/regulations/)——消费者对个人信息出售/共享及自动化决策技术的选择退出权。',
+          '[美国FTC:禁止虚假评价与推荐的最终规则](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — 涵盖AI生成的虚假评价。',
           '[美国FTC:关于AI与广告的指导意见](https://www.ftc.gov/business-guidance/resources/aiming-truth-fairness-equity-your-companys-use-ai)——与AI生成和AI辅助营销宣称相关的联邦指导意见。',
           '[《条例(EU)2024/1689》(欧盟AI法案),EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)——针对生成合成内容的AI系统的第50条透明度义务。',
           '[vLLM文档](https://docs.vllm.ai/)——本文引用作为自托管部署模式参考的OpenAI兼容服务层。',
+          '[CPPA:自动化决策技术的已批准法规文本](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — “重大决定”的定义与合规日期。',
+          '厂商价格页:[HubSpot](https://www.hubspot.com/pricing/marketing)、[Salesforce](https://www.salesforce.com/marketing/pricing/)、[Jasper](https://www.jasper.ai/pricing)、[RunPod](https://www.runpod.io/pricing)、[Lambda](https://lambda.com/pricing)。',
         ],
       },
       faq: {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: '我需要披露营销内容是由AI生成的吗?', a: '这取决于司法辖区和内容类型。欧盟AI法案第50条为在欧盟境内投放的、生成合成音频、图像、视频或文本内容的AI系统引入了透明度义务,美国FTC也已发布关于具有欺骗性的AI辅助营销和推荐行为的指导意见。本文不构成法律建议——在发布AI生成的营销内容之前,请就你所在的具体市场和内容类型,向法律顾问核实最新的披露要求。' },
-          { q: '如今哪些主流AI营销平台实际处于活跃使用状态?', a: 'HubSpot(AI辅助的内容和营销活动工具)、Salesforce Marketing Cloud(用于细分和个性化的Einstein AI)、Adobe(Experience Cloud/Creative Cloud中的Firefly生成内容)、Jasper(带Brand Voice功能的企业内容生成)和Persado(AI驱动的广告文案语言优化)都是拥有公开文档记载AI功能的真实、当前活跃的产品。由于产品功能会变化,请直接向各厂商核实当前的功能范围。' },
-          { q: '自托管本地LLM能取代HubSpot或Salesforce Marketing Cloud吗?', a: '不能——本指南并未将自托管定位为完整的营销平台替代方案。它是针对特定工作流的定向替代方案,适用于将数据排除在第三方基础设施之外或在规模化时降低单位token成本最为重要的场景:客户细分、品牌调性内容生成和大规模内容生产。大多数企业会同时运行这两条路径,而不是用一方取代另一方。' },
+          { q: '我需要披露营销内容是由AI生成的吗?', a: '取决于内容和市场。欧盟AI法案第50条自2026年8月2日起适用:生成式AI系统提供方须以机器可读方式标记输出,部署方须披露深度伪造内容以及向公众通报公共利益事项的AI生成文本(有例外)。普通广告文案并不自动适用,但合成人物或场景可能适用。在美国,FTC对欺骗性宣传和虚假评价(含AI生成)采取行动。本文不构成法律意见,具体情况请咨询律师。' },
+          { q: '如今哪些主流AI营销平台实际处于活跃使用状态?', a: 'HubSpot(Breeze Assistant及智能体)、Salesforce Marketing Cloud(含Campaign Agent的Marketing Cloud Next)、Adobe(CX Enterprise中的GenStudio和Firefly)、Jasper(带Brand Voice的内容生成)、Persado(文案评分与优化)和Jacquard(品牌文案生成与检查)均在各自网站公开了这些AI功能。产品会变化,请向厂商核实当前范围。' },
+          { q: '自托管本地LLM能取代HubSpot或Salesforce Marketing Cloud吗?', a: '不能——本指南并未将自托管定位为完整的营销平台替代方案。它是针对特定工作流的定向替代方案,适用于将数据排除在第三方基础设施之外或在规模化时降低单位token成本最为重要的场景:客户细分、品牌调性内容生成和大规模内容生产。同时运行两条路径往往比用一方取代另一方更现实。' },
           { q: '自托管客户细分能自动满足GDPR或CCPA吗?', a: '不能。自托管从数据流程图中移除了一个第三方数据处理者,这确实有意义,但这本身并不能满足所有适用义务——GDPR的画像和同意规则,以及CCPA/CPRA的选择退出权,无论细分模型运行在何处都同样适用。关于更完整的管控要点,请参阅专门的[GDPR合规本地RAG指南](/zh/power-local-llm/local-rag-for-private-business-data),并就你的具体部署咨询法律顾问。' },
           { q: 'AI生成的广告文案符合FTC指导意见吗?', a: '没有任何工具或配置可以声称拥有一概而论的合规状态。FTC已发布关于具有欺骗性的AI辅助营销和推荐行为的指导意见,无论生成AI广告内容的平台是商用还是自托管,都同样适用。在大规模发布之前,请就你的具体广告内容和市场,向法律顾问核实最新的FTC指导意见及其适用性。' },
           { q: '大规模内容生成需要多大的本地LLM?', a: '这些任务在很大程度上属于结构化生成和分类任务,而非开放式推理,因此通过vLLM等OpenAI兼容端点提供的、参数量约为70亿至320亿的中型模型通常已经足够。合适的规模取决于内容量、语言覆盖范围和并发需求——在确定具体模型和硬件配置之前,请先在具有代表性的样本上试点。' },
           { q: '本地LLM能达到像Jasper的Brand Voice那样的功能吗?', a: '本地LLM可以通过将生成建立在覆盖品牌准则和过往高绩效营销活动的检索层之上,或通过基于提示词的语气指令,达到类似的实际效果,但所需的搭建工作比通过界面配置的商用功能要多。当底层品牌材料的敏感程度使企业更希望它不进入第三方厂商的处理管道时,这是一个合理的选择。' },
           { q: '本指南与PromptQuorum的品牌声音AI文章有何不同?', a: '姊妹指南[品牌声音AI:如何训练模型匹配你的语气](/zh/prompt-engineering/your-brand-voice-ai)是一份聚焦单一技巧的实操走查——语气支柱、提示词模板和工具对比——面向个人营销人员和品牌经理。本文则是企业层面的采购决策:主流平台与自托管技术栈的对比、经济性比较,以及监管环境,面向CMO办公室和IT采购人员。' },
           { q: '自托管方案是否涵盖客户旅程自动化?', a: '部分涵盖。客户旅程自动化(基于触发条件的多步骤营销活动编排)在本指南的用例图谱中属于中等自托管适配度——编排逻辑本身并非敏感部分,但输入到该旅程中的生成内容或细分决策可能是敏感的。大多数企业会将旅程编排保留在主流平台上,只自托管为其提供输入的内容生成或细分组件。' },
+          { q: '在品牌安全的营销文案方面,Jacquard和Persado如何比较?', a: '两者都为企业渠道生成或优化营销文案。Jacquard(原Phrasee)称其配有面向邮件、短信、推送、应用内、付费社交和网页的效果、合规与品牌规则智能体,并由团队审批。Persado称其依据预测的客户反应进行评分和优化,以工作台、API和AI助手连接器形式提供。PromptQuorum未测试过这两款产品,请用自己的历史活动做对比。' },
+          { q: '有没有可以逐步加入AI的Salesforce Marketing Cloud替代方案?', a: '有。HubSpot在自有CRM数据上叠加AI智能体,Jasper可只用于内容,Jacquard或Persado可只用于文案,并与现有发送平台并行。自托管模型可接手广告变体等单一工作流。增加任何一层之前,先核对与现有系统的集成。' },
+          { q: '哪种方案适合多语言营销内容?', a: 'Jasper在Business版中列有翻译智能体。自托管时应选择明确支持目标语言的模型,并由母语者逐一审校,因为各语言质量不同。PromptQuorum未测试过这些产品或模型的多语言营销质量。' },
+          { q: '生成式AI营销团队应如何分工?', a: '每个工作流指定一名负责人,设定一名在内容触达客户前审批的品牌审核人,涉及个人数据时纳入数据保护联系人,仅在自托管时增加工程师。每个工作流跟踪一个指标,例如每件过审素材的时间或成本。' },
+          { q: '本文是否涵盖监测品牌在AI回答中可见度的工具?', a: '不涵盖。跟踪AI助手如何描述你的品牌,是与本文比较的内容和个性化平台不同的品类。部分厂商有相关功能:HubSpot列有AEO工具(测试版),Jasper在Business版中列有GEO智能体。' },
         ],
       },
       relatedReading: {
@@ -1527,7 +1722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'zh',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -1548,21 +1743,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Mejor software de marketing con IA para empresas 2026: opciones que priorizan la privacidad comparadas',
     seoTitle: 'Mejor software de marketing con IA para empresas (2026)',
     intro:
-      'La IA ya toca casi todas las etapas del embudo de marketing empresarial: redacción de textos publicitarios, generación de contenido de marca a gran escala, segmentación de clientes para personalización y automatización de recorridos de cliente en varios pasos. Plataformas habituales como HubSpot, Salesforce Marketing Cloud, Adobe, Jasper y Persado gestionan esto sobre infraestructura alojada por el proveedor. Para los flujos de trabajo construidos sobre los datos más sensibles que posee una empresa —datos de clientes de primera parte, directrices de marca propietarias y estrategias de campaña aún no publicadas— un enfoque autoalojado con LLM local mantiene ese contenido completamente fuera de infraestructura de terceros, y puede reducir drásticamente el coste por token cuando el volumen de contenido crece. Esta guía compara ambos caminos y aborda la realidad regulatoria (reglas de perfilado y consentimiento del RGPD/CCPA, expectativas de divulgación de la FTC y la Ley de IA de la UE para contenido generado por IA) que aplica sin importar cuál elijas. Para una guía práctica sobre cómo dar instrucciones a un modelo en el tono de tu marca, consulta [Brand Voice AI: cómo entrenar modelos para que coincidan con tu tono](/es/prompt-engineering/your-brand-voice-ai) —este artículo trata la decisión de compra empresarial entre plataforma y autoalojamiento, no la técnica de prompting.',
+      'La IA ya toca casi todas las etapas del embudo de marketing empresarial: redacción de textos publicitarios, generación de contenido de marca a gran escala, segmentación de clientes para personalización y automatización de recorridos de cliente en varios pasos. Plataformas habituales como HubSpot, Salesforce Marketing Cloud, Adobe, Jasper y Persado gestionan esto sobre infraestructura alojada por el proveedor. Para los flujos de trabajo construidos sobre los datos más sensibles que posee una empresa —datos de clientes de primera parte, directrices de marca propietarias y estrategias de campaña aún no publicadas— un enfoque autoalojado con LLM local puede, en tu propio hardware, mantener ese contenido fuera de servicios de IA de terceros y reducir el coste por token cuando el volumen de contenido crece. Esta guía compara ambos caminos y aborda la realidad regulatoria (reglas de perfilado y consentimiento del RGPD/CCPA, expectativas de divulgación de la FTC y la Ley de IA de la UE para contenido generado por IA) que aplica sin importar cuál elijas. Para una guía práctica sobre cómo dar instrucciones a un modelo en el tono de tu marca, consulta [Brand Voice AI: cómo entrenar modelos para que coincidan con tu tono](/es/prompt-engineering/your-brand-voice-ai) —este artículo trata la decisión de compra empresarial entre plataforma y autoalojamiento, no la técnica de prompting.',
     metaDescription:
       'Comparativa de plataformas de marketing con IA (HubSpot, Salesforce, Adobe, Jasper, Persado) frente a un enfoque autoalojado con LLM local para segmentación, voz de marca y contenido a gran escala.',
     twitterDescription:
       'Software de marketing con IA comparado: plataformas de proveedores habituales vs. LLM locales autoalojados para segmentación de clientes, contenido de marca y textos publicitarios a gran escala.',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Mistral 7B'],
+    current_models_mentioned: [],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       'Responsables de marketing y de la oficina del CMO, y compradores de TI en empresas que evalúan software de marketing con IA para generación de contenido, personalización y automatización de campañas.',
@@ -1579,7 +1774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'divulgacion contenido ia ftc',
     ],
     leadAnswerBlock:
-      '**Las plataformas de marketing con IA habituales —HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado— cubren generación de contenido, personalización y análisis de campañas mediante IA alojada por el proveedor, mientras que una pila de LLM local autoalojada mantiene fuera de infraestructura de terceros los datos de marketing más sensibles (datos de clientes de primera parte, estrategia de campaña no publicada, directrices de marca propietarias) y reduce el coste por token con volúmenes altos de contenido.** Qué opción encaja depende de cuánto control necesiten tus equipos legal, de datos y financiero sobre el flujo de datos de clientes y el coste de generación, no de qué IA escribe mejores textos.',
+      '**Las plataformas de marketing con IA habituales —HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado— cubren generación de contenido, personalización y análisis de campañas mediante IA alojada por el proveedor, mientras que una pila de LLM local autoalojada mantiene fuera de infraestructura de terceros los datos de marketing más sensibles (datos de clientes de primera parte, estrategia de campaña no publicada, directrices de marca propietarias) y puede reducir el coste por token con volúmenes altos de contenido.** Qué opción encaja depende de cuánto control necesiten tus equipos legal, de datos y financiero sobre el flujo de datos de clientes y el coste de generación, no de qué IA escribe mejores textos.',
     affiliateLinks: AFFILIATE_LINKS_ES,
     quickAnswerTop: {
       es: {
@@ -1590,10 +1785,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Las plataformas habituales incluyen alojamiento de IA, soporte e integraciones: despliegue más rápido, pero los datos salen de tu infraestructura',
           'Los LLM locales autoalojados mantienen los datos de clientes de primera parte y el contenido de campañas no publicado en infraestructura que controlas',
           'La personalización con datos de clientes toca los requisitos de perfilado y consentimiento del RGPD/CCPA sin importar la plataforma',
-          'El contenido publicitario generado por IA implica consideraciones de divulgación de la FTC y del artículo 50 de la Ley de IA de la UE en algunas jurisdicciones',
+          'El contenido publicitario generado por IA puede plantear cuestiones de engaño ante la FTC y de transparencia según el artículo 50 de la Ley de IA de la UE',
           'Esto no es asesoramiento legal: las obligaciones regulatorias varían según la jurisdicción; consulta con un abogado antes de desplegar cualquiera de los dos enfoques',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1601,6 +1796,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Datos rápidos', anchor: '#quick-facts' },
       { label: 'Dónde la IA toca los flujos de marketing', anchor: '#use-case-map' },
       { label: 'Plataformas de marketing con IA habituales comparadas', anchor: '#commercial-platforms' },
+      { label: 'Precios de lista publicados', anchor: '#platform-pricing' },
+      { label: 'Cómo elegir: seis comprobaciones antes de comparar funciones', anchor: '#how-to-choose' },
       { label: 'Riesgo regulatorio: privacidad de datos y divulgación publicitaria', anchor: '#regulatory-risk' },
       { label: 'La alternativa autoalojada', anchor: '#self-hosted-approach' },
       { label: 'Desplegar una pila de marketing con IA autoalojada', anchor: '#deployment-steps' },
@@ -1618,8 +1815,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Las plataformas de marketing con IA habituales y una pila de LLM local autoalojada resuelven problemas distintos, no versiones competidoras del mismo.** HubSpot, Salesforce Marketing Cloud, Adobe, Jasper y Persado son el camino más rápido a producción; el autoalojamiento es la respuesta cuando los datos de clientes o el volumen de contenido hacen que ese camino sea caro o arriesgado.',
           '**La segmentación de clientes, la generación de contenido con voz de marca y el contenido a gran escala son los candidatos más sólidos para autoalojar** —cada uno toca habitualmente datos (datos de CRM/comportamiento de primera parte, directrices de marca propietarias y campañas pasadas) o una curva de coste que una empresa puede no querer confiar a una API de terceros a gran escala.',
-          '**La personalización con datos de clientes es una actividad regulada, no una función genérica** —las reglas de perfilado del RGPD y los derechos de exclusión del CCPA/CPRA aplican a la segmentación impulsada por IA, comercial o autoalojada.',
-          '**El contenido publicitario y de marketing generado por IA conlleva consideraciones de divulgación en algunas jurisdicciones** —las directrices de la FTC de EE. UU. sobre testimonios/contenido sintético y las obligaciones de transparencia del artículo 50 de la Ley de IA de la UE aplican según dónde se distribuya la campaña.',
+          '**La personalización con datos de clientes es una actividad regulada** — el derecho de oposición del RGPD al perfilado para mercadotecnia directa y el derecho CCPA/CPRA a excluirse de la venta o compartición de información personal se aplican a la segmentación con IA, comercial o autoalojada.',
+          '**El contenido de marketing generado por IA puede conllevar deberes de información** — el artículo 50 de la Ley de IA de la UE se aplica desde el 2 de agosto de 2026; el deber de los responsables del despliegue apunta a deepfakes y textos de interés público, no a cada anuncio. En EE. UU., la FTC prohíbe las afirmaciones engañosas y las reseñas falsas, incluidas las generadas por IA.',
           '**Esto no es asesoramiento legal.** Los requisitos de consentimiento, las restricciones de perfilado y las reglas de divulgación de contenido de IA varían según la jurisdicción —consulta con un abogado cualificado antes de desplegar cualquier flujo de personalización o generación de contenido impulsado por IA.',
           '**Existe una guía práctica dedicada a una sola técnica de prompting para la voz de marca** —consulta [Brand Voice AI: cómo entrenar modelos para que coincidan con tu tono](/es/prompt-engineering/your-brand-voice-ai) para esa habilidad específica.',
         ],
@@ -1638,11 +1835,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Datos rápidos',
         items: [
-          '**Reglas de perfilado del RGPD:** el artículo 22 del Reglamento (UE) 2016/679 otorga a las personas derechos relacionados con la toma de decisiones automatizada y el perfilado, directamente aplicable a la segmentación y personalización de clientes impulsadas por IA.',
-          '**CCPA/CPRA:** los consumidores de California tienen derecho a excluirse de la venta/compartición de información personal y de ciertos usos de toma de decisiones automatizada, incluida la personalización de marketing impulsada por IA.',
-          '**Plataformas habituales comparadas aquí:** HubSpot, Salesforce Marketing Cloud (Einstein), Adobe (Firefly/Sensei GenAI), Jasper y Persado —cada una un producto real y actualmente activo, no una hipótesis.',
-          '**Artículo 50 de la Ley de IA de la UE:** introduce obligaciones de transparencia para sistemas de IA que generan contenido sintético de audio, imagen, vídeo o texto, relevante para creatividades de marketing generadas por IA distribuidas en la UE.',
-          '**Rango de coste de infraestructura autoalojada:** aproximadamente 0,34-2,99 $/hora para capacidad de GPU en la nube adecuada para un piloto con modelo de tamaño medio (7-32B parámetros), sin contar el tiempo de ingeniería.',
+          '**Reglas de perfilado del RGPD:** el artículo 21 del Reglamento (UE) 2016/679 da derecho a oponerse al perfilado para mercadotecnia directa; el artículo 22 trata decisiones únicamente automatizadas con efectos jurídicos o similares.',
+          '**CCPA/CPRA:** los consumidores de California pueden excluirse de la venta o compartición de su información personal, también para publicidad conductual entre contextos. Las normas de la CPPA sobre decisiones automatizadas (cumplimiento desde el 1 de enero de 2027) establecen que la publicidad dirigida a un consumidor no es una «significant decision» según esas normas.',
+          '**Plataformas habituales comparadas aquí:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly y GenStudio), Jasper, Persado y Jacquard.',
+          '**Artículo 50 de la Ley de IA de la UE:** se aplica desde el 2 de agosto de 2026. Los proveedores deben marcar las salidas sintéticas de forma legible por máquina; los responsables del despliegue deben revelar deepfakes y textos generados por IA publicados para informar al público sobre asuntos de interés público, con excepciones.',
+          '**Precios de lista de GPU en la nube:** unos 0,34–3,19 $ por GPU y hora, de una RTX 4090 en RunPod a una A100 de 80 GB en Lambda (precios de lista a 13 de diciembre de 2026), sin contar ingeniería.',
           '**Esto no es asesoramiento legal** —las obligaciones regulatorias para la IA en marketing y publicidad varían según la jurisdicción y cambian con el tiempo; verifica los requisitos actuales con un abogado antes del despliegue.',
         ],
       },
@@ -1650,7 +1847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'use-case-map',
         title: 'Dónde toca realmente la IA los flujos de marketing',
         content:
-          '**"IA en marketing" no es una única decisión de compra: son seis o más flujos de trabajo distintos con perfiles de sensibilidad de datos y coste muy diferentes.** Tratarlos como una sola decisión es el primer error que cometen la mayoría de las empresas.',
+          '**"IA en marketing" no es una única decisión de compra: son seis o más flujos de trabajo distintos con perfiles de sensibilidad de datos y coste muy diferentes.** Tratarlos como una sola decisión es un error frecuente.',
         columns: ['Flujo de marketing', 'Ejemplo de herramienta habitual', 'Sensibilidad de datos/coste', 'Idoneidad para autoalojar'],
         rows: [
           { 'Flujo de marketing': 'Generación de textos publicitarios', 'Ejemplo de herramienta habitual': 'Persado, Jasper', 'Sensibilidad de datos/coste': 'Volumen/coste alto', 'Idoneidad para autoalojar': 'Fuerte' },
@@ -1668,18 +1865,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Estas plataformas son productos reales y actualmente activos con funciones de IA documentadas públicamente —ninguna de las descripciones siguientes es un resultado de pruebas de PromptQuorum, y ninguna debe leerse como un respaldo al estado de cumplimiento de ningún proveedor.** Verifica el alcance actual de funciones y precios directamente con cada proveedor antes de comprar.',
         items: [
-          '[HubSpot](https://www.hubspot.com) integra directamente en su hub de marketing herramientas de redacción de contenido asistida por IA y de gestión de campañas (funciones Breeze/Content Assistant) —un punto de entrada habitual para la IA en equipos de marketing de mercado medio y empresariales que ya usan HubSpot para CRM y campañas.',
-          '[Salesforce Marketing Cloud](https://www.salesforce.com/products/marketing-cloud/) aplica su capa de IA Einstein a la segmentación de clientes, la personalización del recorrido y la puntuación predictiva de interacción sobre los datos de clientes de Salesforce que ya posee la empresa —el punto de entrada más habitual para la personalización impulsada por IA en grandes empresas que ya usan Salesforce.',
-          '[Adobe](https://www.adobe.com/products/firefly.html) ofrece herramientas de contenido generativo (Firefly) integradas en Experience Cloud y Creative Cloud, cubriendo la generación de imágenes/vídeos para campañas junto con las funciones más amplias de Sensei GenAI para contenido y automatización de flujos de trabajo.',
-          '[Jasper](https://www.jasper.ai) es una plataforma de generación de contenido empresarial con una función dedicada de Brand Voice que entrena un perfil de estilo reutilizable a partir de textos de muestra —posicionada específicamente para contenido de marca consistente a gran escala en equipos de marketing grandes.',
-          '[Persado](https://www.persado.com) aplica optimización lingüística impulsada por IA específicamente a textos de marketing y publicitarios, probando y generando variaciones a nivel de palabra orientadas a un aumento medible de la interacción en lugar de redacción de contenido general.',
+          '[HubSpot](https://www.hubspot.com/products/artificial-intelligence) integra la IA en su hub de marketing: Breeze Assistant y agentes como Content Agent y Campaign Agent, que trabajan con los datos de CRM que ya tienes en HubSpot.',
+          '[Salesforce Marketing Cloud](https://www.salesforce.com/marketing/) conecta datos, IA y automatización. Marketing Cloud Next incluye un Campaign Agent que crea campañas a partir de tus objetivos y límites, con Data 360 como capa de datos de clientes.',
+          '[Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain) agrupa su IA de marketing en CX Enterprise, con GenStudio y Firefly para imágenes, vídeo y campañas acordes con la marca, y un agente CX Enterprise Coworker dentro de GenStudio.',
+          '[Jasper](https://www.jasper.ai/pricing) es una plataforma de contenido de marketing con una función Brand Voice que analiza el tono de tus contenidos y lo aplica a nuevos textos, además de agentes para flujos de marketing.',
+          '[Persado](https://www.persado.com) puntúa y optimiza textos de marketing a partir de predicciones de la respuesta del cliente, como estudio para equipos empresariales, API y conector para asistentes de IA.',
+          '[Jacquard](https://www.jacquard.com) (antes Phrasee) genera y revisa textos de marca para email, SMS, push, in-app, social de pago y web, con agentes de rendimiento, cumplimiento y reglas de marca.',
+        ],
+      },
+      platformPricing: {
+        id: 'platform-pricing',
+        title: 'Precios de lista publicados',
+        content:
+          '**Algunos proveedores publican el precio de entrada y otros presupuestan por contrato.** Precios de lista a 13 de diciembre de 2026, en dólares estadounidenses, sin impuestos, complementos ni descuentos negociados.',
+        columns: ['Plataforma', 'Precio publicado', 'Qué revisar'],
+        rows: [
+          { 'Plataforma': '[HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)', 'Precio publicado': 'Desde 3.600 $/mes', 'Qué revisar': '5 puestos, 10.000 contactos; 7.000 $ de alta' },
+          { 'Plataforma': '[Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)', 'Precio publicado': '1.500 $ (Growth) / 3.250 $ (Advanced)', 'Qué revisar': 'Por organización y mes, facturación anual' },
+          { 'Plataforma': '[Jasper Pro](https://www.jasper.ai/pricing)', 'Precio publicado': '59 $/puesto/mes anual, 69 $ mensual', 'Qué revisar': 'Plan Business bajo presupuesto' },
+          { 'Plataforma': '[Persado](https://www.persado.com)', 'Precio publicado': 'Conector desde 49,99 $/mes', 'Qué revisar': 'Contrato empresarial bajo presupuesto' },
+          { 'Plataforma': 'Adobe, Jacquard', 'Precio publicado': 'Consultar al proveedor', 'Qué revisar': 'Sin precio de lista en las páginas leídas' },
+        ],
+      },
+      howToChoose: {
+        id: 'how-to-choose',
+        title: 'Cómo elegir: seis comprobaciones antes de comparar funciones',
+        content:
+          '**Decide primero qué flujo está atascado y compara solo herramientas de ese tipo.** Una plataforma basada en CRM, una de contenido y un optimizador de textos resuelven problemas distintos.',
+        items: [
+          '**Flujo:** nombra el paso que más tiempo cuesta (segmentación, producción de contenido, orquestación, pruebas de textos o informes).',
+          '**Conexión de datos:** comprueba qué datos de CRM, automatización, anuncios y analítica web puede leer la herramienta y qué hay que migrar.',
+          '**Entrenamiento y retención:** pide por escrito si tus datos entrenan modelos del proveedor, dónde se guardan y cuánto tiempo.',
+          '**Control de marca y aprobación:** define quién aprueba, si las reglas de marca se aplican al generar y si las aprobaciones quedan registradas.',
+          '**Coste total:** suma al precio de la suscripción el alta, puestos, tramos de contactos, complementos, créditos de uso y migración.',
+          '**Empieza acotado:** prueba un paso con aprobación humana y una métrica, y después amplía.',
         ],
       },
       regulatoryRisk: {
         id: 'regulatory-risk',
         title: 'Riesgo regulatorio: privacidad de datos y divulgación de contenido publicitario',
         content:
-          '**La personalización de clientes impulsada por IA y el contenido de marketing generado por IA se sitúan ambos en territorio regulado —esto aplica por igual a toda plataforma y enfoque de esta guía, comercial o autoalojado.** Bajo el RGPD (Reglamento (UE) 2016/679), el artículo 22 aborda la toma de decisiones automatizada y el perfilado, directamente relevante para la segmentación y personalización impulsadas por IA construidas sobre datos de clientes. En EE. UU., el CCPA/CPRA de California otorga a los consumidores derechos para excluirse de la venta/compartición de información personal y de ciertos usos de toma de decisiones automatizada. Por separado, la publicidad y el contenido de marketing generados por IA conllevan consideraciones de divulgación: la FTC de EE. UU. ha publicado directrices sobre testimonios generados por IA y prácticas de marketing asistidas por IA que resultan engañosas, y el artículo 50 de la Ley de IA de la UE introduce obligaciones de transparencia para sistemas que generan contenido sintético de audio, imagen, vídeo o texto distribuido en la UE.',
+          '**La personalización de clientes con IA y el contenido de marketing generado por IA son terreno regulado en todas las plataformas y enfoques de esta guía.** Según el RGPD (Reglamento (UE) 2016/679), el artículo 21 da derecho a oponerse a la mercadotecnia directa, incluido el perfilado relacionado, y el artículo 22 trata las decisiones basadas únicamente en tratamiento automatizado con efectos jurídicos o similares. En California, el CCPA/CPRA permite excluirse de la venta o compartición de información personal. El artículo 50 de la Ley de IA de la UE se aplica desde el 2 de agosto de 2026. En EE. UU., las normas de la FTC contra afirmaciones engañosas y reseñas falsas también abarcan el contenido generado por IA.',
         items: [
           '**Esto no es asesoramiento legal.** Qué reglas aplican depende de tu jurisdicción, el flujo de datos de clientes específico y cómo se distribuye el contenido generado por IA —las obligaciones difieren según la ley y cambian con el tiempo.',
           'Que un proveedor afirme que su producto incluye "personalización segura para la privacidad" o "contenido de IA conforme" no equivale a que tu implementación específica cumpla el requisito legal de una jurisdicción concreta —verifica la documentación actual y la aplicabilidad legal directamente con un abogado y el proveedor, no con material de marketing.',
@@ -1718,11 +1944,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cost-comparison',
         title: 'Coste: suscripción SaaS vs. infraestructura autoalojada',
         content:
-          '**Las plataformas habituales cobran por puesto o por volumen de contactos/envíos, normalmente mediante una cotización empresarial personalizada; la infraestructura autoalojada cambia esa suscripción predecible por cómputo de pago por uso más tiempo de ingeniería.** Ninguna de las dos es universalmente más barata —la respuesta depende del volumen de contenido, la capacidad de ingeniería interna y cuánto peso le da tu organización a mantener los datos de clientes de primera parte fuera de infraestructura de terceros.',
+          '**Las plataformas habituales cobran por puesto, volumen de contactos o contrato, con precios publicados o presupuestados; el autoalojamiento cambia esa suscripción por cómputo y horas de ingeniería.** Ninguno es más barato por defecto. Una GPU alquilada en la nube también es infraestructura de terceros: prueba con datos ficticios o firma antes un contrato de encargo del tratamiento.',
         columns: ['Criterio', 'Plataforma habitual', 'Pila autoalojada'],
         rows: [
-          { 'Criterio': 'Modelo de precios', 'Plataforma habitual': 'Por puesto/volumen de contactos, cotización empresarial personalizada', 'Pila autoalojada': 'Cómputo de pago por uso + tiempo de ingeniería' },
-          { 'Criterio': 'Rango de coste de GPU en la nube', 'Plataforma habitual': 'Incluido en la suscripción', 'Pila autoalojada': '~0,34-2,99 $/h (nivel A100/H100)' },
+          { 'Criterio': 'Modelo de precios', 'Plataforma habitual': 'Por puesto / contactos / contrato', 'Pila autoalojada': 'Cómputo de pago por uso + tiempo de ingeniería' },
+          { 'Criterio': 'Rango de coste de GPU en la nube', 'Plataforma habitual': 'Incluido en la suscripción', 'Pila autoalojada': '~1,19–4,89 $ por GPU-hora (A100/H100)' },
           { 'Criterio': 'Ubicación de los datos', 'Plataforma habitual': 'Infraestructura del proveedor', 'Pila autoalojada': 'Infraestructura que controlas' },
           { 'Criterio': 'Coste marginal a volumen alto', 'Plataforma habitual': 'Escala con precio por token/envío', 'Pila autoalojada': 'Amortizado en cómputo fijo' },
           { 'Criterio': 'Esfuerzo de configuración', 'Plataforma habitual': 'Bajo — configurar y listo', 'Pila autoalojada': 'Alto — construir, asegurar, mantener' },
@@ -1732,7 +1958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision-guide',
         title: '¿Qué enfoque encaja con tu equipo?',
         content:
-          '**La mayoría de las empresas ejecutarán ambos caminos a la vez, sin elegir uno de forma exclusiva —plataformas habituales para la gestión de campañas y el análisis amplio, autoalojamiento para los flujos de mayor sensibilidad o volumen.** Usa los perfiles siguientes para decidir por flujo de trabajo, no por empresa.',
+          '**Muchas empresas pueden ejecutar ambos caminos a la vez, sin elegir uno de forma exclusiva —plataformas habituales para la gestión de campañas y el análisis amplio, autoalojamiento para los flujos de mayor sensibilidad o volumen.** Usa los perfiles siguientes para decidir por flujo de trabajo, no por empresa.',
         items: [
           '**Equipo de marketing pequeño, sin soporte de ingeniería dedicado:** usa una plataforma habitual para todo el flujo de trabajo —la carga de configuración y mantenimiento del autoalojamiento no compensa a esta escala.',
           '**Empresa con ingeniería interna y volumen de contenido alto (cientos de variantes de textos publicitarios o descripciones de producto al mes):** autoaloja específicamente la generación de contenido y la producción de textos publicitarios, donde el ahorro de coste por token se acumula más rápido.',
@@ -1761,24 +1987,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reglamento (UE) 2016/679 (RGPD), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — disposiciones del artículo 22 sobre toma de decisiones automatizada y perfilado, relevantes para la personalización impulsada por IA.',
           '[California Privacy Protection Agency: CCPA/CPRA](https://cppa.ca.gov/regulations/) — derechos de los consumidores a excluirse de la venta/compartición de información personal y de la tecnología de toma de decisiones automatizada.',
+          '[FTC de EE. UU.: norma que prohíbe reseñas y testimonios falsos](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — incluye reseñas falsas generadas por IA.',
           '[FTC de EE. UU.: directrices sobre IA y publicidad](https://www.ftc.gov/business-guidance/resources/aiming-truth-fairness-equity-your-companys-use-ai) — directrices federales relevantes para afirmaciones de marketing generadas o asistidas por IA.',
           '[Reglamento (UE) 2024/1689 (Ley de IA de la UE), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — obligaciones de transparencia del artículo 50 para sistemas de IA que generan contenido sintético.',
           '[Documentación de vLLM](https://docs.vllm.ai/) — capa de servicio compatible con OpenAI referenciada para el patrón de despliegue autoalojado.',
+          '[CPPA: texto aprobado sobre tecnologías de decisión automatizada](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — definición de «significant decision» y fecha de cumplimiento.',
+          'Páginas de precios: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
         ],
       },
       faq: {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Tengo que divulgar que el contenido de marketing fue generado por IA?', a: 'Depende de la jurisdicción y del tipo de contenido. El artículo 50 de la Ley de IA de la UE introduce obligaciones de transparencia para sistemas de IA que generan contenido sintético de audio, imagen, vídeo o texto distribuido en la UE, y la FTC de EE. UU. ha publicado directrices sobre prácticas de marketing asistidas por IA que resultan engañosas. Esto no es asesoramiento legal —verifica los requisitos de divulgación actuales para tu mercado y tipo de contenido específicos con un abogado antes de publicar contenido de marketing generado por IA.' },
-          { q: '¿Qué plataformas de marketing con IA habituales están realmente en uso activo hoy?', a: 'HubSpot (herramientas de contenido y campañas asistidas por IA), Salesforce Marketing Cloud (IA Einstein para segmentación y personalización), Adobe (contenido generativo Firefly dentro de Experience Cloud/Creative Cloud), Jasper (generación de contenido empresarial con función Brand Voice) y Persado (optimización de lenguaje publicitario impulsada por IA) son todos productos reales y actualmente activos con funciones de IA documentadas públicamente. Verifica el alcance actual de funciones directamente con cada proveedor, ya que las capacidades del producto cambian.' },
-          { q: '¿Puede un LLM local autoalojado reemplazar a HubSpot o Salesforce Marketing Cloud?', a: 'No —esta guía no posiciona el autoalojamiento como un reemplazo completo de plataforma de marketing. Es una alternativa dirigida a los flujos de trabajo específicos donde más importa mantener los datos fuera de infraestructura de terceros o reducir el coste por token a gran escala: segmentación de clientes, generación de contenido con voz de marca y producción de contenido a gran escala. La mayoría de las empresas ejecutan ambos caminos juntos en lugar de reemplazar uno con otro.' },
+          { q: '¿Tengo que divulgar que el contenido de marketing fue generado por IA?', a: 'Depende del contenido y del mercado. El artículo 50 de la Ley de IA de la UE se aplica desde el 2 de agosto de 2026: los proveedores de IA generativa deben marcar las salidas de forma legible por máquina y los responsables del despliegue deben revelar deepfakes y textos generados por IA que informen al público sobre asuntos de interés público, con excepciones. Un texto publicitario corriente no queda cubierto automáticamente, pero una persona o escena sintética puede quedarlo. En EE. UU., la FTC actúa contra afirmaciones engañosas y reseñas falsas, también generadas por IA. Esto no es asesoramiento legal; consulta tu caso.' },
+          { q: '¿Qué plataformas de marketing con IA habituales están realmente en uso activo hoy?', a: 'HubSpot (Breeze Assistant y agentes), Salesforce Marketing Cloud (Marketing Cloud Next con Campaign Agent), Adobe (GenStudio y Firefly dentro de CX Enterprise), Jasper (generación de contenido con Brand Voice), Persado (puntuación y optimización de textos) y Jacquard (generación y revisión de textos de marca) documentan estas funciones de IA en sus propias webs. Verifica el alcance actual con cada proveedor, porque los productos cambian.' },
+          { q: '¿Puede un LLM local autoalojado reemplazar a HubSpot o Salesforce Marketing Cloud?', a: 'No —esta guía no posiciona el autoalojamiento como un reemplazo completo de plataforma de marketing. Es una alternativa dirigida a los flujos de trabajo específicos donde más importa mantener los datos fuera de infraestructura de terceros o reducir el coste por token a gran escala: segmentación de clientes, generación de contenido con voz de marca y producción de contenido a gran escala. Combinar ambos caminos suele ser más práctico que reemplazar uno con otro.' },
           { q: '¿El autoalojamiento de la segmentación de clientes satisface automáticamente el RGPD o la CCPA?', a: 'No. El autoalojamiento elimina un encargado del tratamiento de datos externo del mapa de flujo de datos, lo cual es significativo, pero no satisface por sí solo todas las obligaciones aplicables —las reglas de perfilado y consentimiento del RGPD, y los derechos de exclusión del CCPA/CPRA, aplican independientemente de dónde se ejecute el modelo de segmentación. Consulta la [guía dedicada de RAG local conforme al RGPD](/es/power-local-llm/local-rag-for-private-business-data) para el conjunto completo de controles, y consulta con un abogado para tu despliegue específico.' },
           { q: '¿El texto publicitario generado por IA cumple con las directrices de la FTC?', a: 'No existe un estado de cumplimiento general que una herramienta o configuración pueda reclamar. La FTC ha publicado directrices sobre prácticas de marketing asistidas por IA que resultan engañosas, aplicables al contenido publicitario generado por IA sin importar qué plataforma lo haya producido, comercial o autoalojada. Verifica las directrices actuales de la FTC y cómo aplican a tu contenido publicitario y mercado específicos con un abogado antes de publicar a gran escala.' },
           { q: '¿Qué tamaño de LLM local se necesita para la generación de contenido a gran escala?', a: 'Estas son en gran medida tareas de generación estructurada y clasificación en lugar de razonamiento abierto, así que un modelo de tamaño medio en el rango aproximado de 7-32B parámetros, servido mediante un endpoint compatible con OpenAI como vLLM, suele ser suficiente. El tamaño adecuado depende del volumen de contenido, la cobertura de idiomas y las necesidades de concurrencia —pilota sobre una muestra representativa antes de comprometerte con un modelo y una configuración de hardware específicos.' },
           { q: '¿Puede un LLM local igualar una función como Brand Voice de Jasper?', a: 'Un LLM local puede alcanzar un resultado práctico similar anclando la generación en una capa de recuperación sobre tus directrices de marca y las campañas pasadas de mejor rendimiento, o mediante instrucciones de tono basadas en prompts, pero requiere más configuración que una función comercial configurada mediante una interfaz. Es una opción razonable específicamente cuando el material de marca subyacente es lo bastante sensible como para que una empresa prefiera que no resida en el pipeline de un proveedor externo.' },
           { q: '¿En qué se diferencia esta guía del artículo de Brand Voice AI de PromptQuorum?', a: 'La guía complementaria [Brand Voice AI: cómo entrenar modelos para que coincidan con tu tono](/es/prompt-engineering/your-brand-voice-ai) es un recorrido práctico sobre una sola técnica —pilares de tono, plantillas de prompt y comparativa de herramientas— dirigido a marketers y gestores de marca individuales. Este artículo es la decisión de compra a nivel empresarial: plataformas habituales frente a pila autoalojada, economía comparativa y panorama regulatorio, dirigido a la oficina del CMO y a compradores de TI.' },
           { q: '¿Está cubierta la automatización del recorrido de cliente por un enfoque autoalojado?', a: 'Parcialmente. La automatización del recorrido de cliente (secuenciación de campañas de varios pasos basada en desencadenantes) tiene una idoneidad moderada para autoalojar en el mapa de casos de uso de esta guía —la lógica de orquestación en sí no es la parte sensible, pero cualquier contenido generado o decisión de segmentación que alimente ese recorrido puede serlo. La mayoría de las empresas mantienen la orquestación del recorrido en una plataforma habitual y solo autoalojan los componentes de generación de contenido o segmentación que la alimentan.' },
+          { q: '¿Cómo se comparan Jacquard y Persado en textos de marketing seguros para la marca?', a: 'Ambos generan u optimizan textos para canales empresariales. Jacquard (antes Phrasee) describe agentes de rendimiento, cumplimiento y reglas de marca para email, SMS, push, in-app, social de pago y web, con aprobación del equipo. Persado describe puntuación y optimización según la respuesta prevista del cliente, en formato estudio, API y conector para asistentes de IA. PromptQuorum no ha probado ninguno; compáralos con tus campañas anteriores.' },
+          { q: '¿Hay alternativas a Salesforce Marketing Cloud que permitan añadir IA paso a paso?', a: 'Sí. HubSpot añade agentes de IA sobre sus propios datos de CRM, Jasper puede usarse solo para contenido, y Jacquard o Persado solo para textos, junto a tu plataforma de envío. Un modelo autoalojado puede asumir un flujo como las variantes de anuncios. Comprueba la integración con tu stack antes de añadir una capa.' },
+          { q: '¿Qué opción sirve para contenido de marketing multilingüe?', a: 'Jasper incluye agentes de traducción en su plan Business. Si autoalojas, elige un modelo que documente tus idiomas objetivo y revisa cada idioma con hablantes nativos, porque la calidad varía. PromptQuorum no ha probado la calidad de marketing multilingüe de estos productos o modelos.' },
+          { q: '¿Cómo organizar un equipo de marketing con IA generativa?', a: 'Un responsable por flujo, un revisor de marca que apruebe antes de llegar al cliente, un contacto de protección de datos cuando haya datos personales y un ingeniero solo si autoalojas. Sigue una métrica por flujo, como tiempo o coste por pieza aprobada.' },
+          { q: '¿Cubre esta guía las herramientas que vigilan la visibilidad de marca en respuestas de IA?', a: 'No. Seguir cómo los asistentes de IA describen tu marca es una categoría distinta de las plataformas de contenido y personalización comparadas aquí. Algunos proveedores tienen funciones afines: HubSpot incluye una herramienta AEO (beta) y Jasper agentes GEO en su plan Business.' },
         ],
       },
       relatedReading: {
@@ -1801,7 +2035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'es',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -1821,21 +2055,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Melhor software de marketing com IA para empresas 2026: opções com foco em privacidade comparadas',
     seoTitle: 'Melhor software de marketing com IA para empresas (2026)',
     intro:
-      'A IA hoje está presente em quase todas as etapas do funil de marketing corporativo — redação de textos publicitários, geração de conteúdo alinhado à marca em grande escala, segmentação de clientes para personalização e automação de jornadas do cliente em várias etapas. Plataformas conhecidas como HubSpot, Salesforce Marketing Cloud, Adobe, Jasper e Persado fazem isso em infraestrutura hospedada pelo fornecedor. Para os fluxos de trabalho construídos sobre os dados mais sensíveis que uma empresa possui — dados de clientes de primeira parte, diretrizes de marca proprietárias e estratégias de campanha ainda não divulgadas —, uma abordagem autogerenciada com LLM local mantém esse conteúdo totalmente fora de infraestrutura de terceiros, e pode reduzir bastante o custo por token quando o volume de conteúdo é alto. Este guia compara os dois caminhos e aborda a realidade regulatória (regras de perfilamento e consentimento da LGPD/CCPA, expectativas de divulgação da FTC e da Lei de IA da UE para conteúdo gerado por IA) que se aplica independentemente da escolha. Para um guia prático sobre como dar instruções a um modelo no tom da sua marca, veja [Brand Voice AI: como treinar modelos para combinar com seu tom](/pt/prompt-engineering/your-brand-voice-ai) — este artigo trata da decisão de compra corporativa entre plataforma e autogerenciamento, não da técnica de prompt em si.',
+      'A IA hoje está presente em quase todas as etapas do funil de marketing corporativo — redação de textos publicitários, geração de conteúdo alinhado à marca em grande escala, segmentação de clientes para personalização e automação de jornadas do cliente em várias etapas. Plataformas conhecidas como HubSpot, Salesforce Marketing Cloud, Adobe, Jasper e Persado fazem isso em infraestrutura hospedada pelo fornecedor. Para os fluxos de trabalho construídos sobre os dados mais sensíveis que uma empresa possui — dados de clientes de primeira parte, diretrizes de marca proprietárias e estratégias de campanha ainda não divulgadas —, uma abordagem autogerenciada com LLM local pode, no seu próprio hardware, manter esse conteúdo fora de serviços de IA de terceiros e reduzir o custo por token quando o volume de conteúdo é alto. Este guia compara os dois caminhos e aborda a realidade regulatória (regras de perfilamento e consentimento da LGPD/CCPA, expectativas de divulgação da FTC e da Lei de IA da UE para conteúdo gerado por IA) que se aplica independentemente da escolha. Para um guia prático sobre como dar instruções a um modelo no tom da sua marca, veja [Brand Voice AI: como treinar modelos para combinar com seu tom](/pt/prompt-engineering/your-brand-voice-ai) — este artigo trata da decisão de compra corporativa entre plataforma e autogerenciamento, não da técnica de prompt em si.',
     metaDescription:
       'Comparação entre plataformas de marketing com IA (HubSpot, Salesforce, Adobe, Jasper, Persado) e uma abordagem autogerenciada com LLM local para segmentação, voz de marca e conteúdo em grande escala.',
     twitterDescription:
       'Softwares de marketing com IA comparados: plataformas de fornecedores conhecidos vs. LLMs locais autogerenciados para segmentação de clientes, conteúdo de marca e textos publicitários em grande escala.',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Mistral 7B'],
+    current_models_mentioned: [],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       'Líderes de marketing e da diretoria de marketing (CMO), além de compradores de TI em empresas que avaliam software de marketing com IA para geração de conteúdo, personalização e automação de campanhas.',
@@ -1852,7 +2086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'divulgacao conteudo ia ftc',
     ],
     leadAnswerBlock:
-      '**Plataformas de marketing com IA conhecidas — HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado — cobrem geração de conteúdo, personalização e análise de campanhas por meio de IA hospedada pelo fornecedor, enquanto uma pilha de LLM local autogerenciada mantém as entradas de marketing mais sensíveis (dados de clientes de primeira parte, estratégia de campanha não divulgada, diretrizes de marca proprietárias) fora de infraestrutura de terceiros e reduz o custo por token em alto volume de conteúdo.** A opção certa depende de quanto controle suas equipes jurídica, de dados e financeira precisam sobre o fluxo de dados de clientes e o custo de geração, não de qual IA escreve textos melhores.',
+      '**Plataformas de marketing com IA conhecidas — HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado — cobrem geração de conteúdo, personalização e análise de campanhas por meio de IA hospedada pelo fornecedor, enquanto uma pilha de LLM local autogerenciada mantém as entradas de marketing mais sensíveis (dados de clientes de primeira parte, estratégia de campanha não divulgada, diretrizes de marca proprietárias) fora de infraestrutura de terceiros e pode reduzir o custo por token em alto volume de conteúdo.** A opção certa depende de quanto controle suas equipes jurídica, de dados e financeira precisam sobre o fluxo de dados de clientes e o custo de geração, não de qual IA escreve textos melhores.',
     affiliateLinks: AFFILIATE_LINKS_PT,
     quickAnswerTop: {
       pt: {
@@ -1863,10 +2097,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Plataformas conhecidas incluem hospedagem de IA, suporte e integrações — implantação mais rápida, mas os dados saem da sua infraestrutura',
           'LLMs locais autogerenciados mantêm dados de clientes de primeira parte e conteúdo de campanhas não divulgado em infraestrutura sob seu controle',
           'A personalização com dados de clientes envolve requisitos de perfilamento e consentimento da LGPD/CCPA independentemente da plataforma',
-          'Conteúdo publicitário gerado por IA envolve considerações de divulgação da FTC e transparência do artigo 50 da Lei de IA da UE em algumas jurisdições',
+          'Conteúdo publicitário gerado por IA pode levantar questões de engano perante a FTC e de transparência pelo Artigo 50 da Lei de IA da UE',
           'Isto não é aconselhamento jurídico — as obrigações regulatórias variam por jurisdição; consulte um advogado antes de implantar qualquer uma das abordagens',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1874,6 +2108,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Fatos rápidos', anchor: '#quick-facts' },
       { label: 'Onde a IA toca os fluxos de marketing', anchor: '#use-case-map' },
       { label: 'Plataformas de marketing com IA conhecidas comparadas', anchor: '#commercial-platforms' },
+      { label: 'Preços de tabela publicados', anchor: '#platform-pricing' },
+      { label: 'Como escolher: seis verificações antes de comparar recursos', anchor: '#how-to-choose' },
       { label: 'Risco regulatório: privacidade de dados e divulgação publicitária', anchor: '#regulatory-risk' },
       { label: 'A alternativa autogerenciada', anchor: '#self-hosted-approach' },
       { label: 'Implantando uma pilha de marketing com IA autogerenciada', anchor: '#deployment-steps' },
@@ -1891,8 +2127,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Plataformas de marketing com IA conhecidas e uma pilha de LLM local autogerenciada resolvem problemas diferentes, não são versões concorrentes do mesmo problema.** HubSpot, Salesforce Marketing Cloud, Adobe, Jasper e Persado são o caminho mais rápido para produção; o autogerenciamento é a resposta quando dados de clientes ou volume de conteúdo tornam esse caminho caro ou arriscado.',
           '**Segmentação de clientes, geração de conteúdo com voz de marca e conteúdo em grande escala são os candidatos mais fortes para autogerenciar** — cada um lida regularmente com dados sensíveis (dados de CRM/comportamento de primeira parte, diretrizes de marca proprietárias e campanhas passadas) ou uma curva de custo que a empresa pode preferir não entregar a uma API de terceiros em escala.',
-          '**A personalização com dados de clientes é uma atividade regulada, não um recurso genérico** — as regras de perfilamento da LGPD e os direitos de exclusão da CCPA/CPRA se aplicam à segmentação orientada por IA, comercial ou autogerenciada.',
-          '**Conteúdo publicitário e de marketing gerado por IA envolve considerações de divulgação em algumas jurisdições** — as diretrizes da FTC dos EUA sobre depoimentos/conteúdo sintético e as obrigações de transparência do artigo 50 da Lei de IA da UE se aplicam conforme onde a campanha é veiculada.',
+          '**Personalização com dados de clientes é uma atividade regulada** — o direito de oposição ao marketing direto com perfilamento no GDPR, os direitos equivalentes da LGPD e o direito CCPA/CPRA de recusar a venda ou o compartilhamento de informações pessoais se aplicam à segmentação com IA, comercial ou autogerenciada.',
+          '**Conteúdo de marketing gerado por IA pode gerar deveres de informação** — o Artigo 50 da Lei de IA da UE se aplica desde 2 de agosto de 2026; o dever de quem implanta mira deepfakes e textos de interesse público, não todo anúncio. Nos EUA, a FTC proíbe alegações enganosas e avaliações falsas, inclusive geradas por IA.',
           '**Isto não é aconselhamento jurídico.** Requisitos de consentimento, restrições de perfilamento e regras de divulgação de conteúdo de IA variam por jurisdição — consulte um advogado qualificado antes de implantar qualquer fluxo de personalização ou geração de conteúdo orientado por IA.',
           '**Um guia prático dedicado a uma única técnica de prompt para voz de marca existe separadamente** — veja [Brand Voice AI: como treinar modelos para combinar com seu tom](/pt/prompt-engineering/your-brand-voice-ai) para essa habilidade específica.',
         ],
@@ -1912,10 +2148,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fatos rápidos',
         items: [
           '**Regras de perfilamento da LGPD:** a Lei Geral de Proteção de Dados (Lei nº 13.709/2018) trata do tratamento automatizado de dados pessoais e da revisão de decisões automatizadas, aplicável diretamente à segmentação e personalização de clientes orientadas por IA.',
-          '**CCPA/CPRA:** consumidores da Califórnia têm o direito de recusar a venda/compartilhamento de informações pessoais e certos usos de tecnologia de decisão automatizada, incluindo personalização de marketing orientada por IA.',
-          '**Plataformas conhecidas comparadas aqui:** HubSpot, Salesforce Marketing Cloud (Einstein), Adobe (Firefly/Sensei GenAI), Jasper e Persado — cada uma um produto real e atualmente ativo, não uma hipótese.',
-          '**Artigo 50 da Lei de IA da UE:** introduz obrigações de transparência para sistemas de IA que geram conteúdo sintético de áudio, imagem, vídeo ou texto, relevante para criativos de marketing gerados por IA distribuídos na UE.',
-          '**Faixa de custo de infraestrutura autogerenciada:** aproximadamente US$ 0,34-2,99/hora para capacidade de GPU em nuvem adequada a um piloto com modelo de porte médio (7-32B parâmetros), sem contar o tempo de engenharia.',
+          '**CCPA/CPRA:** consumidores da Califórnia podem recusar a venda ou o compartilhamento de informações pessoais, inclusive para publicidade comportamental entre contextos. As regras da CPPA sobre tecnologia de decisão automatizada (cumprimento a partir de 1º de janeiro de 2027) definem que publicidade ao consumidor não é uma "significant decision" para essas regras.',
+          '**Plataformas conhecidas comparadas aqui:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly e GenStudio), Jasper, Persado e Jacquard.',
+          '**Artigo 50 da Lei de IA da UE:** aplica-se desde 2 de agosto de 2026. Fornecedores devem marcar saídas sintéticas de forma legível por máquina; quem implanta deve informar deepfakes e textos gerados por IA publicados para informar o público sobre temas de interesse público, com exceções.',
+          '**Preços de tabela de GPU em nuvem:** cerca de US$ 0,34–3,19 por GPU-hora, de uma RTX 4090 na RunPod a uma A100 de 80 GB na Lambda (preços de tabela em 13 de dezembro de 2026), sem contar engenharia.',
           '**Isto não é aconselhamento jurídico** — as obrigações regulatórias para IA em marketing e publicidade variam por jurisdição e mudam ao longo do tempo; verifique os requisitos atuais com um advogado antes da implantação.',
         ],
       },
@@ -1923,7 +2159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'use-case-map',
         title: 'Onde a IA realmente toca os fluxos de marketing',
         content:
-          '**"IA em marketing" não é uma única decisão de compra — são seis ou mais fluxos de trabalho distintos, com perfis de sensibilidade de dados e custo muito diferentes.** Tratá-los como uma única decisão é o primeiro erro que a maioria das empresas comete.',
+          '**"IA em marketing" não é uma única decisão de compra — são seis ou mais fluxos de trabalho distintos, com perfis de sensibilidade de dados e custo muito diferentes.** Tratá-los como uma única decisão é um erro comum.',
         columns: ['Fluxo de marketing', 'Exemplo de ferramenta conhecida', 'Sensibilidade de dados/custo', 'Adequação ao autogerenciamento'],
         rows: [
           { 'Fluxo de marketing': 'Geração de textos publicitários', 'Exemplo de ferramenta conhecida': 'Persado, Jasper', 'Sensibilidade de dados/custo': 'Alto volume/custo', 'Adequação ao autogerenciamento': 'Forte' },
@@ -1941,18 +2177,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Essas plataformas são produtos reais e atualmente ativos, com recursos de IA documentados publicamente — nenhuma das descrições abaixo é resultado de teste da PromptQuorum, e nenhuma deve ser lida como endosso ao status de conformidade de qualquer fornecedor.** Verifique o escopo atual de recursos e preços diretamente com cada fornecedor antes de comprar.',
         items: [
-          '[HubSpot](https://www.hubspot.com) integra diretamente ao seu hub de marketing ferramentas de redação de conteúdo assistida por IA e de gestão de campanhas (recursos Breeze/Content Assistant) — um ponto de entrada comum para IA em equipes de marketing de médio porte e corporativas que já usam HubSpot para CRM e campanhas.',
-          '[Salesforce Marketing Cloud](https://www.salesforce.com/products/marketing-cloud/) aplica sua camada de IA Einstein à segmentação de clientes, personalização de jornada e pontuação preditiva de engajamento sobre os dados de clientes que a empresa já tem no Salesforce — o ponto de entrada mais comum para personalização orientada por IA em grandes empresas que já usam Salesforce.',
-          '[Adobe](https://www.adobe.com/products/firefly.html) oferece ferramentas de conteúdo generativo (Firefly) integradas ao Experience Cloud e ao Creative Cloud, cobrindo geração de imagem/vídeo para campanhas, além dos recursos mais amplos de Sensei GenAI para conteúdo e automação de fluxos de trabalho.',
-          '[Jasper](https://www.jasper.ai) é uma plataforma de geração de conteúdo corporativa com um recurso dedicado de Brand Voice que treina um perfil de estilo reutilizável a partir de textos de exemplo — posicionada especificamente para conteúdo consistente e alinhado à marca em grande escala em grandes equipes de marketing.',
-          '[Persado](https://www.persado.com) aplica otimização de linguagem orientada por IA especificamente a textos de marketing e publicitários, testando e gerando variações no nível de palavra voltadas a um ganho de engajamento mensurável, em vez de redação genérica de conteúdo.',
+          '[HubSpot](https://www.hubspot.com/products/artificial-intelligence) incorpora IA ao seu hub de marketing: Breeze Assistant e agentes como Content Agent e Campaign Agent, que trabalham com os dados de CRM que você já mantém no HubSpot.',
+          '[Salesforce Marketing Cloud](https://www.salesforce.com/marketing/) conecta dados, IA e automação. O Marketing Cloud Next inclui um Campaign Agent que monta campanhas a partir das suas metas e limites, com o Data 360 como camada de dados de clientes.',
+          '[Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain) reúne sua IA de marketing no CX Enterprise, com GenStudio e Firefly para imagens, vídeo e campanhas alinhadas à marca, além de um agente CX Enterprise Coworker no GenStudio.',
+          '[Jasper](https://www.jasper.ai/pricing) é uma plataforma de conteúdo de marketing com o recurso Brand Voice, que analisa o tom do seu conteúdo e o aplica a novos textos, além de agentes para fluxos de marketing.',
+          '[Persado](https://www.persado.com) pontua e otimiza textos de marketing com base em previsões de resposta do cliente, como estúdio para equipes corporativas, API e conector para assistentes de IA.',
+          '[Jacquard](https://www.jacquard.com) (antiga Phrasee) gera e revisa textos de marca para e-mail, SMS, push, in-app, social pago e web, com agentes de desempenho, conformidade e regras de marca.',
+        ],
+      },
+      platformPricing: {
+        id: 'platform-pricing',
+        title: 'Preços de tabela publicados',
+        content:
+          '**Alguns fornecedores publicam o preço inicial; outros cotam por contrato.** Preços de tabela em 13 de dezembro de 2026, em dólares americanos, sem impostos, complementos ou descontos negociados.',
+        columns: ['Plataforma', 'Preço publicado', 'O que conferir'],
+        rows: [
+          { 'Plataforma': '[HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)', 'Preço publicado': 'A partir de US$ 3.600/mês', 'O que conferir': '5 licenças, 10.000 contatos; US$ 7.000 de implantação' },
+          { 'Plataforma': '[Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)', 'Preço publicado': 'US$ 1.500 (Growth) / US$ 3.250 (Advanced)', 'O que conferir': 'Por organização/mês, cobrança anual' },
+          { 'Plataforma': '[Jasper Pro](https://www.jasper.ai/pricing)', 'Preço publicado': 'US$ 59/usuário/mês anual, US$ 69 mensal', 'O que conferir': 'Plano Business sob cotação' },
+          { 'Plataforma': '[Persado](https://www.persado.com)', 'Preço publicado': 'Conector a partir de US$ 49,99/mês', 'O que conferir': 'Contrato corporativo sob cotação' },
+          { 'Plataforma': 'Adobe, Jacquard', 'Preço publicado': 'Consultar o fornecedor', 'O que conferir': 'Sem preço de tabela nas páginas lidas' },
+        ],
+      },
+      howToChoose: {
+        id: 'how-to-choose',
+        title: 'Como escolher: seis verificações antes de comparar recursos',
+        content:
+          '**Defina primeiro qual fluxo está travado e compare só ferramentas desse tipo.** Plataforma baseada em CRM, ferramenta de conteúdo e otimizador de textos resolvem problemas diferentes.',
+        items: [
+          '**Fluxo:** nomeie a etapa que mais consome tempo (segmentação, produção de conteúdo, orquestração, testes de texto ou relatórios).',
+          '**Conexão de dados:** verifique quais dados de CRM, automação, anúncios e analytics a ferramenta lê e o que precisa ser migrado.',
+          '**Treinamento e retenção:** pergunte por escrito se suas entradas treinam modelos do fornecedor, onde ficam e por quanto tempo.',
+          '**Controle de marca e aprovação:** defina quem aprova, se as regras de marca valem na geração e se as aprovações ficam registradas.',
+          '**Custo total:** some à assinatura implantação, licenças, faixas de contatos, complementos, créditos de uso e migração.',
+          '**Comece pequeno:** teste uma etapa com aprovação humana e uma métrica, depois amplie.',
         ],
       },
       regulatoryRisk: {
         id: 'regulatory-risk',
         title: 'Risco regulatório: privacidade de dados e divulgação de conteúdo publicitário',
         content:
-          '**A personalização de clientes orientada por IA e o conteúdo de marketing gerado por IA estão ambos em território regulado — isso se aplica igualmente a toda plataforma e abordagem deste guia, comercial ou autogerenciada.** No Brasil, a LGPD (Lei nº 13.709/2018) trata do tratamento automatizado de dados pessoais e do direito à revisão de decisões automatizadas, diretamente relevante para a segmentação e personalização orientadas por IA construídas sobre dados de clientes. Nos EUA, a CCPA/CPRA da Califórnia dá aos consumidores o direito de recusar a venda/compartilhamento de informações pessoais e certos usos de tecnologia de decisão automatizada. Separadamente, publicidade e conteúdo de marketing gerados por IA envolvem considerações de divulgação: a FTC dos EUA publicou diretrizes sobre depoimentos gerados por IA e práticas de marketing enganosas assistidas por IA, e o artigo 50 da Lei de IA da UE introduz obrigações de transparência para sistemas que geram conteúdo sintético de áudio, imagem, vídeo ou texto distribuído na UE.',
+          '**Personalização de clientes com IA e conteúdo de marketing gerado por IA são território regulado em todas as plataformas e abordagens deste guia.** No GDPR (Regulamento (UE) 2016/679), o artigo 21 garante o direito de se opor ao marketing direto, incluindo o perfilamento relacionado, e o artigo 22 trata de decisões baseadas unicamente em tratamento automatizado com efeitos jurídicos ou similares; no Brasil, a LGPD define direitos próprios sobre o tratamento de dados. Na Califórnia, o CCPA/CPRA permite recusar a venda ou o compartilhamento de informações pessoais. O Artigo 50 da Lei de IA da UE se aplica desde 2 de agosto de 2026. Nos EUA, as regras da FTC contra alegações enganosas e avaliações falsas também alcançam conteúdo gerado por IA.',
         items: [
           '**Isto não é aconselhamento jurídico.** As regras aplicáveis dependem da sua jurisdição, do fluxo específico de dados de clientes e de como o conteúdo gerado por IA é distribuído — as obrigações diferem por lei e mudam ao longo do tempo.',
           'Um fornecedor afirmar que seu produto inclui "personalização segura para a privacidade" ou "conteúdo de IA em conformidade" não equivale à sua implantação específica atender ao requisito legal preciso de uma jurisdição — verifique a documentação atual e a aplicabilidade jurídica diretamente com um advogado e o fornecedor, não com material de marketing.',
@@ -1991,11 +2256,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cost-comparison',
         title: 'Custo: assinatura SaaS vs. infraestrutura autogerenciada',
         content:
-          '**Plataformas conhecidas cobram por assento ou por volume de contatos/envios, normalmente via cotação corporativa personalizada; a infraestrutura autogerenciada troca essa assinatura previsível por computação sob demanda mais tempo de engenharia.** Nenhuma das duas é universalmente mais barata — a resposta depende do volume de conteúdo, da capacidade de engenharia interna e de quanto peso sua organização dá a manter os dados de clientes de primeira parte fora de infraestrutura de terceiros.',
+          '**Plataformas conhecidas cobram por licença, volume de contatos ou contrato, com preços publicados ou sob cotação; o autogerenciamento troca essa assinatura por computação e horas de engenharia.** Nenhum é mais barato por padrão. Uma GPU alugada na nuvem também é infraestrutura de terceiros: teste com dados fictícios ou assine antes um contrato de tratamento de dados.',
         columns: ['Critério', 'Plataforma conhecida', 'Pilha autogerenciada'],
         rows: [
-          { 'Critério': 'Modelo de precificação', 'Plataforma conhecida': 'Por assento/volume de contatos, cotação corporativa personalizada', 'Pilha autogerenciada': 'Computação sob demanda + tempo de engenharia' },
-          { 'Critério': 'Faixa de custo de GPU em nuvem', 'Plataforma conhecida': 'Incluído na assinatura', 'Pilha autogerenciada': '~US$ 0,34-2,99/h (nível A100/H100)' },
+          { 'Critério': 'Modelo de precificação', 'Plataforma conhecida': 'Por licença / contatos / contrato', 'Pilha autogerenciada': 'Computação sob demanda + tempo de engenharia' },
+          { 'Critério': 'Faixa de custo de GPU em nuvem', 'Plataforma conhecida': 'Incluído na assinatura', 'Pilha autogerenciada': '~US$ 1,19–4,89 por GPU-hora (A100/H100)' },
           { 'Critério': 'Localização dos dados', 'Plataforma conhecida': 'Infraestrutura do fornecedor', 'Pilha autogerenciada': 'Infraestrutura sob seu controle' },
           { 'Critério': 'Custo marginal em alto volume', 'Plataforma conhecida': 'Escala com preço por token/envio', 'Pilha autogerenciada': 'Amortizado em computação fixa' },
           { 'Critério': 'Esforço de configuração', 'Plataforma conhecida': 'Baixo — configurar e usar', 'Pilha autogerenciada': 'Alto — construir, proteger, manter' },
@@ -2005,7 +2270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision-guide',
         title: 'Qual abordagem combina com sua equipe?',
         content:
-          '**A maioria das empresas vai rodar os dois caminhos ao mesmo tempo, sem escolher um exclusivamente — plataformas conhecidas para gestão de campanhas e análise ampla, autogerenciamento para os fluxos de maior sensibilidade ou volume.** Use os perfis abaixo para decidir por fluxo de trabalho, não por empresa.',
+          '**Muitas empresas podem rodar os dois caminhos ao mesmo tempo, sem escolher um exclusivamente — plataformas conhecidas para gestão de campanhas e análise ampla, autogerenciamento para os fluxos de maior sensibilidade ou volume.** Use os perfis abaixo para decidir por fluxo de trabalho, não por empresa.',
         items: [
           '**Equipe de marketing pequena, sem suporte de engenharia dedicado:** use uma plataforma conhecida para todo o fluxo de trabalho — o peso de configurar e manter o autogerenciamento não compensa nessa escala.',
           '**Empresa com engenharia própria e alto volume de conteúdo (centenas de variações de textos publicitários ou descrições de produtos por mês):** autogerencie especificamente a geração de conteúdo e a produção de textos publicitários, onde a economia de custo por token se acumula mais rápido.',
@@ -2034,24 +2299,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Lei Geral de Proteção de Dados (Lei nº 13.709/2018), Planalto](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) — disposições sobre tratamento automatizado de dados pessoais e revisão de decisões automatizadas, relevantes para personalização orientada por IA.',
           '[California Privacy Protection Agency: CCPA/CPRA](https://cppa.ca.gov/regulations/) — direitos dos consumidores de recusar a venda/compartilhamento de informações pessoais e tecnologia de decisão automatizada.',
+          '[FTC dos EUA: regra que proíbe avaliações e depoimentos falsos](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — abrange avaliações falsas geradas por IA.',
           '[FTC dos EUA: diretrizes sobre IA e publicidade](https://www.ftc.gov/business-guidance/resources/aiming-truth-fairness-equity-your-companys-use-ai) — diretrizes federais relevantes para alegações de marketing geradas ou assistidas por IA.',
           '[Regulamento (UE) 2024/1689 (Lei de IA da UE), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — obrigações de transparência do artigo 50 para sistemas de IA que geram conteúdo sintético.',
           '[Documentação do vLLM](https://docs.vllm.ai/) — camada de serviço compatível com OpenAI referenciada para o padrão de implantação autogerenciada.',
+          '[CPPA: texto aprovado sobre tecnologia de decisão automatizada](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — definição de "significant decision" e data de cumprimento.',
+          'Páginas de preços: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
         ],
       },
       faq: {
         id: 'faq',
         title: 'Perguntas frequentes',
         faqs: [
-          { q: 'Preciso divulgar que o conteúdo de marketing foi gerado por IA?', a: 'Depende da jurisdição e do tipo de conteúdo. O artigo 50 da Lei de IA da UE introduz obrigações de transparência para sistemas de IA que geram conteúdo sintético de áudio, imagem, vídeo ou texto distribuído na UE, e a FTC dos EUA publicou diretrizes sobre práticas de marketing enganosas assistidas por IA. Isto não é aconselhamento jurídico — verifique os requisitos de divulgação atuais para seu mercado e tipo de conteúdo específicos com um advogado antes de publicar conteúdo de marketing gerado por IA.' },
-          { q: 'Quais plataformas de marketing com IA conhecidas estão realmente em uso ativo hoje?', a: 'HubSpot (ferramentas de conteúdo e campanhas assistidas por IA), Salesforce Marketing Cloud (IA Einstein para segmentação e personalização), Adobe (conteúdo generativo Firefly dentro do Experience Cloud/Creative Cloud), Jasper (geração de conteúdo corporativa com recurso Brand Voice) e Persado (otimização de linguagem publicitária orientada por IA) são todos produtos reais e atualmente ativos, com recursos de IA documentados publicamente. Verifique o escopo atual de recursos diretamente com cada fornecedor, já que as capacidades do produto mudam.' },
-          { q: 'Um LLM local autogerenciado pode substituir o HubSpot ou o Salesforce Marketing Cloud?', a: 'Não — este guia não posiciona o autogerenciamento como um substituto completo de plataforma de marketing. É uma alternativa direcionada para os fluxos de trabalho específicos em que manter os dados fora de infraestrutura de terceiros ou reduzir o custo por token em escala mais importa: segmentação de clientes, geração de conteúdo com voz de marca e produção de conteúdo em grande escala. A maioria das empresas roda os dois caminhos juntos em vez de substituir um pelo outro.' },
+          { q: 'Preciso divulgar que o conteúdo de marketing foi gerado por IA?', a: 'Depende do conteúdo e do mercado. O Artigo 50 da Lei de IA da UE se aplica desde 2 de agosto de 2026: fornecedores de IA generativa devem marcar as saídas de forma legível por máquina, e quem implanta deve informar deepfakes e textos gerados por IA voltados a informar o público sobre temas de interesse público, com exceções. Um texto publicitário comum não é coberto automaticamente, mas uma pessoa ou cena sintética pode ser. Nos EUA, a FTC age contra alegações enganosas e avaliações falsas, inclusive geradas por IA. Isto não é aconselhamento jurídico; verifique o seu caso.' },
+          { q: 'Quais plataformas de marketing com IA conhecidas estão realmente em uso ativo hoje?', a: 'HubSpot (Breeze Assistant e agentes), Salesforce Marketing Cloud (Marketing Cloud Next com Campaign Agent), Adobe (GenStudio e Firefly no CX Enterprise), Jasper (geração de conteúdo com Brand Voice), Persado (pontuação e otimização de textos) e Jacquard (geração e revisão de textos de marca) documentam esses recursos de IA em seus próprios sites. Confirme o escopo atual com cada fornecedor, pois os produtos mudam.' },
+          { q: 'Um LLM local autogerenciado pode substituir o HubSpot ou o Salesforce Marketing Cloud?', a: 'Não — este guia não posiciona o autogerenciamento como um substituto completo de plataforma de marketing. É uma alternativa direcionada para os fluxos de trabalho específicos em que manter os dados fora de infraestrutura de terceiros ou reduzir o custo por token em escala mais importa: segmentação de clientes, geração de conteúdo com voz de marca e produção de conteúdo em grande escala. Usar os dois caminhos juntos costuma ser mais prático do que substituir um pelo outro.' },
           { q: 'Autogerenciar a segmentação de clientes atende automaticamente à LGPD ou à CCPA?', a: 'Não. O autogerenciamento remove um operador de dados terceiro do mapa de fluxo de dados, o que é significativo, mas não atende sozinho a todas as obrigações aplicáveis — as regras de perfilamento e consentimento da LGPD, e os direitos de exclusão da CCPA/CPRA, se aplicam independentemente de onde o modelo de segmentação roda. Veja o [guia dedicado de RAG local compatível com LGPD](/pt/power-local-llm/local-rag-for-private-business-data) para o conjunto completo de controles, e consulte um advogado para sua implantação específica.' },
           { q: 'O texto publicitário gerado por IA está em conformidade com as diretrizes da FTC?', a: 'Não existe um status de conformidade geral que uma ferramenta ou configuração possa reivindicar. A FTC publicou diretrizes sobre práticas de marketing enganosas assistidas por IA que se aplicam ao conteúdo publicitário gerado por IA independentemente de qual plataforma o produziu, comercial ou autogerenciada. Verifique as diretrizes atuais da FTC e como elas se aplicam ao seu conteúdo publicitário e mercado específicos com um advogado antes de publicar em grande escala.' },
           { q: 'Qual tamanho de LLM local é necessário para geração de conteúdo em grande escala?', a: 'São majoritariamente tarefas de geração estruturada e classificação, não de raciocínio aberto, então um modelo de porte médio na faixa aproximada de 7-32B parâmetros, servido via um endpoint compatível com OpenAI como o vLLM, geralmente é suficiente. O tamanho certo depende do volume de conteúdo, da cobertura de idiomas e das necessidades de concorrência — faça um piloto em uma amostra representativa antes de se comprometer com um modelo e configuração de hardware específicos.' },
           { q: 'Um LLM local consegue igualar um recurso como o Brand Voice do Jasper?', a: 'Um LLM local pode alcançar um resultado prático semelhante ancorando a geração em uma camada de recuperação sobre suas diretrizes de marca e as campanhas passadas de melhor desempenho, ou por meio de instruções de tom baseadas em prompt, mas exige mais configuração do que um recurso comercial configurado por uma interface. É uma opção razoável especificamente quando o material de marca subjacente é sensível o suficiente para que a empresa prefira que ele não fique no pipeline de um fornecedor terceiro.' },
           { q: 'Como este guia se diferencia do artigo Brand Voice AI da PromptQuorum?', a: 'O guia complementar [Brand Voice AI: como treinar modelos para combinar com seu tom](/pt/prompt-engineering/your-brand-voice-ai) é um passo a passo prático sobre uma única técnica — pilares de tom, modelos de prompt e comparação de ferramentas — voltado a profissionais de marketing e gestores de marca individuais. Este artigo é a decisão de compra em nível corporativo: plataformas conhecidas versus pilha autogerenciada, economia comparativa e panorama regulatório, voltado à diretoria de marketing (CMO) e a compradores de TI.' },
           { q: 'A automação da jornada do cliente é coberta por uma abordagem autogerenciada?', a: 'Parcialmente. A automação da jornada do cliente (sequenciamento de campanhas em várias etapas baseado em gatilhos) tem adequação moderada ao autogerenciamento no mapa de casos de uso deste guia — a lógica de orquestração em si não é a parte sensível, mas o conteúdo gerado ou as decisões de segmentação que alimentam essa jornada podem ser. A maioria das empresas mantém a orquestração da jornada em uma plataforma conhecida e autogerencia apenas os componentes de geração de conteúdo ou segmentação que a alimentam.' },
+          { q: 'Como Jacquard e Persado se comparam em textos seguros para a marca?', a: 'Ambos geram ou otimizam textos para canais corporativos. A Jacquard (antiga Phrasee) descreve agentes de desempenho, conformidade e regras de marca para e-mail, SMS, push, in-app, social pago e web, com aprovação da equipe. A Persado descreve pontuação e otimização pela resposta prevista do cliente, como estúdio, API e conector para assistentes de IA. A PromptQuorum não testou nenhuma delas; compare-as em campanhas anteriores suas.' },
+          { q: 'Há alternativas ao Salesforce Marketing Cloud que permitam adicionar IA em etapas?', a: 'Sim. A HubSpot adiciona agentes de IA sobre os próprios dados de CRM, o Jasper pode ser usado só para conteúdo, e Jacquard ou Persado só para textos, ao lado da sua plataforma de envio. Um modelo autogerenciado pode assumir um fluxo como variações de anúncios. Verifique a integração com o seu stack antes de adicionar uma camada.' },
+          { q: 'Qual opção atende conteúdo de marketing multilíngue?', a: 'O Jasper lista agentes de tradução no plano Business. No autogerenciamento, escolha um modelo que documente os idiomas desejados e revise cada um com falantes nativos, pois a qualidade varia. A PromptQuorum não testou a qualidade de marketing multilíngue desses produtos ou modelos.' },
+          { q: 'Como organizar uma equipe de marketing com IA generativa?', a: 'Um responsável por fluxo, um revisor de marca que aprove antes de chegar ao cliente, um contato de proteção de dados quando houver dados pessoais e um engenheiro apenas se houver autogerenciamento. Acompanhe uma métrica por fluxo, como tempo ou custo por peça aprovada.' },
+          { q: 'Este guia cobre ferramentas que monitoram a visibilidade da marca em respostas de IA?', a: 'Não. Acompanhar como assistentes de IA descrevem sua marca é uma categoria separada das plataformas de conteúdo e personalização comparadas aqui. Alguns fornecedores têm recursos relacionados: a HubSpot lista uma ferramenta AEO (beta) e o Jasper agentes GEO no plano Business.' },
         ],
       },
       relatedReading: {
@@ -2074,7 +2347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -2094,21 +2367,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'أفضل برامج التسويق بالذكاء الاصطناعي للمؤسسات 2026: مقارنة الخيارات التي تراعي الخصوصية',
     seoTitle: 'أفضل برامج التسويق بالذكاء الاصطناعي للمؤسسات (2026)',
     intro:
-      'أصبح الذكاء الاصطناعي اليوم حاضرًا في كل مرحلة تقريبًا من قمع التسويق المؤسسي — من صياغة نصوص الإعلانات إلى توليد المحتوى المتوافق مع العلامة التجارية على نطاق واسع، وتقسيم العملاء لأغراض التخصيص، وأتمتة رحلات العملاء متعددة الخطوات. تتعامل المنصات الشائعة مثل HubSpot وSalesforce Marketing Cloud وAdobe وJasper وPersado مع ذلك على بنية تحتية يستضيفها المورّد. أما بالنسبة لسير العمل المبني على أكثر البيانات حساسية التي تمتلكها الشركة — بيانات العملاء من الطرف الأول، وإرشادات العلامة التجارية الخاصة، واستراتيجيات الحملات غير المُعلنة — فإن نهج LLM محلي مستضاف ذاتيًا يبقي هذا المحتوى بعيدًا تمامًا عن البنية التحتية لطرف ثالث، ويمكن أن يخفّض تكلفة كل رمز (token) بشكل كبير عندما يكبر حجم المحتوى. يقارن هذا الدليل بين المسارين، ويتناول الواقع التنظيمي (قواعد التنميط والموافقة بموجب GDPR/CCPA، ومتطلبات الإفصاح لدى FTC وقانون الذكاء الاصطناعي الأوروبي بشأن المحتوى المُولَّد بالذكاء الاصطناعي) التي تنطبق بغض النظر عن الاختيار. للاطلاع على دليل عملي حول صياغة الأوامر (prompts) بنبرة علامتك التجارية، راجع [الذكاء الاصطناعي لصوت العلامة التجارية: كيفية تدريب النماذج على نبرتك](/ar/prompt-engineering/your-brand-voice-ai) — يتناول هذا المقال قرار الشراء المؤسسي بين المنصة والاستضافة الذاتية، وليس تقنية صياغة الأوامر نفسها.',
+      'أصبح الذكاء الاصطناعي اليوم حاضرًا في كل مرحلة تقريبًا من قمع التسويق المؤسسي — من صياغة نصوص الإعلانات إلى توليد المحتوى المتوافق مع العلامة التجارية على نطاق واسع، وتقسيم العملاء لأغراض التخصيص، وأتمتة رحلات العملاء متعددة الخطوات. تتعامل المنصات الشائعة مثل HubSpot وSalesforce Marketing Cloud وAdobe وJasper وPersado مع ذلك على بنية تحتية يستضيفها المورّد. أما بالنسبة لسير العمل المبني على أكثر البيانات حساسية التي تمتلكها الشركة — بيانات العملاء من الطرف الأول، وإرشادات العلامة التجارية الخاصة، واستراتيجيات الحملات غير المُعلنة — فإن نهج LLM محلي مستضاف ذاتيًا يمكنه، عند تشغيله على عتادك الخاص، إبقاء هذا المحتوى بعيدًا عن خدمات الذكاء الاصطناعي الخارجية وخفض تكلفة كل رمز (token) عندما يكبر حجم المحتوى. يقارن هذا الدليل بين المسارين، ويتناول الواقع التنظيمي (قواعد التنميط والموافقة بموجب GDPR/CCPA، ومتطلبات الإفصاح لدى FTC وقانون الذكاء الاصطناعي الأوروبي بشأن المحتوى المُولَّد بالذكاء الاصطناعي) التي تنطبق بغض النظر عن الاختيار. للاطلاع على دليل عملي حول صياغة الأوامر (prompts) بنبرة علامتك التجارية، راجع [الذكاء الاصطناعي لصوت العلامة التجارية: كيفية تدريب النماذج على نبرتك](/ar/prompt-engineering/your-brand-voice-ai) — يتناول هذا المقال قرار الشراء المؤسسي بين المنصة والاستضافة الذاتية، وليس تقنية صياغة الأوامر نفسها.',
     metaDescription:
       'مقارنة بين منصات التسويق بالذكاء الاصطناعي الشائعة (HubSpot وSalesforce وAdobe وJasper وPersado) ونهج LLM محلي مستضاف ذاتيًا للتقسيم وصوت العلامة التجارية والمحتوى على نطاق واسع.',
     twitterDescription:
       'مقارنة برامج التسويق بالذكاء الاصطناعي: منصات الموردين الشائعة مقابل نماذج LLM محلية مستضافة ذاتيًا لتقسيم العملاء ومحتوى العلامة التجارية ونصوص الإعلانات على نطاق واسع.',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Mistral 7B'],
+    current_models_mentioned: [],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       'قادة التسويق ومكتب المدير التنفيذي للتسويق ومشترو تقنية المعلومات في المؤسسات الذين يقيّمون برامج التسويق بالذكاء الاصطناعي لتوليد المحتوى والتخصيص وأتمتة الحملات.',
@@ -2125,7 +2398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'الإفصاح عن محتوى الذكاء الاصطناعي وFTC',
     ],
     leadAnswerBlock:
-      '**تغطي منصات التسويق بالذكاء الاصطناعي الشائعة — HubSpot وSalesforce Marketing Cloud وAdobe وJasper وPersado — توليد المحتوى والتخصيص وتحليل الحملات عبر ذكاء اصطناعي يستضيفه المورّد، بينما تُبقي حزمة LLM محلي مستضافة ذاتيًا أكثر مدخلات التسويق حساسية (بيانات العملاء من الطرف الأول، استراتيجية الحملات غير المُعلنة، إرشادات العلامة التجارية الخاصة) بعيدًا عن البنية التحتية لطرف ثالث وتُخفّض تكلفة كل رمز عند ارتفاع حجم المحتوى.** يعتمد الخيار الأنسب على مقدار السيطرة التي تحتاجها فرق القانون والبيانات والمالية على تدفق بيانات العملاء وتكلفة التوليد، وليس على أي ذكاء اصطناعي يكتب نصوصًا أفضل.',
+      '**تغطي منصات التسويق بالذكاء الاصطناعي الشائعة — HubSpot وSalesforce Marketing Cloud وAdobe وJasper وPersado — توليد المحتوى والتخصيص وتحليل الحملات عبر ذكاء اصطناعي يستضيفه المورّد، بينما تُبقي حزمة LLM محلي مستضافة ذاتيًا أكثر مدخلات التسويق حساسية (بيانات العملاء من الطرف الأول، استراتيجية الحملات غير المُعلنة، إرشادات العلامة التجارية الخاصة) بعيدًا عن البنية التحتية لطرف ثالث ويمكن أن تُخفّض تكلفة كل رمز عند ارتفاع حجم المحتوى.** يعتمد الخيار الأنسب على مقدار السيطرة التي تحتاجها فرق القانون والبيانات والمالية على تدفق بيانات العملاء وتكلفة التوليد، وليس على أي ذكاء اصطناعي يكتب نصوصًا أفضل.',
     affiliateLinks: AFFILIATE_LINKS_AR,
     quickAnswerTop: {
       ar: {
@@ -2136,10 +2409,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'المنصات الشائعة تجمع استضافة الذكاء الاصطناعي والدعم والتكاملات — الأسرع للنشر لكن البيانات تغادر بنيتك التحتية',
           'نماذج LLM المحلية المستضافة ذاتيًا تبقي بيانات العملاء من الطرف الأول ومحتوى الحملات غير المُعلن على بنية تحتية تسيطر عليها',
           'التخصيص المستند إلى بيانات العملاء يمسّ متطلبات التنميط والموافقة بموجب GDPR/CCPA بغض النظر عن المنصة',
-          'المحتوى الإعلاني المُولَّد بالذكاء الاصطناعي يحمل اعتبارات إفصاح لدى FTC وشفافية بموجب المادة 50 من قانون الذكاء الاصطناعي الأوروبي في بعض الولايات القضائية',
+          'قد يثير المحتوى الإعلاني المولّد بالذكاء الاصطناعي مسائل تتعلق بالتضليل لدى FTC وبالشفافية وفق المادة 50 من قانون الذكاء الاصطناعي الأوروبي',
           'هذا ليس استشارة قانونية — تختلف الالتزامات التنظيمية حسب الولاية القضائية؛ استشر محاميًا قبل نشر أي من النهجين',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2147,6 +2420,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'حقائق سريعة', anchor: '#quick-facts' },
       { label: 'أين يلامس الذكاء الاصطناعي سير عمل التسويق', anchor: '#use-case-map' },
       { label: 'مقارنة منصات التسويق بالذكاء الاصطناعي الشائعة', anchor: '#commercial-platforms' },
+      { label: 'أسعار القائمة المنشورة', anchor: '#platform-pricing' },
+      { label: 'كيف تختار: ستة فحوص قبل مقارنة الميزات', anchor: '#how-to-choose' },
       { label: 'المخاطر التنظيمية: خصوصية البيانات والإفصاح الإعلاني', anchor: '#regulatory-risk' },
       { label: 'البديل المستضاف ذاتيًا', anchor: '#self-hosted-approach' },
       { label: 'نشر حزمة تسويق بالذكاء الاصطناعي مستضافة ذاتيًا', anchor: '#deployment-steps' },
@@ -2164,8 +2439,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**تحل منصات التسويق بالذكاء الاصطناعي الشائعة وحزمة LLM محلي مستضافة ذاتيًا مشكلتين مختلفتين، وليستا نسختين متنافستين من المشكلة نفسها.** تُعد HubSpot وSalesforce Marketing Cloud وAdobe وJasper وPersado الطريق الأسرع للإنتاج؛ والاستضافة الذاتية هي الحل عندما تجعل بيانات العملاء أو حجم المحتوى ذلك الطريق مكلفًا أو محفوفًا بالمخاطر.',
           '**يُعد تقسيم العملاء وتوليد محتوى صوت العلامة التجارية والمحتوى على نطاق واسع من أقوى المرشحين للاستضافة الذاتية** — إذ يلامس كل منها بانتظام بيانات حساسة (بيانات CRM/سلوكية من الطرف الأول، إرشادات العلامة التجارية الخاصة والحملات السابقة) أو منحنى تكلفة قد لا ترغب الشركة في تسليمه لواجهة برمجة تطبيقات طرف ثالث عند التوسع.',
-          '**التخصيص المستند إلى بيانات العملاء نشاط منظَّم وليس ميزة عامة** — تنطبق قواعد التنميط في GDPR وحقوق الانسحاب بموجب CCPA/CPRA على التقسيم المدفوع بالذكاء الاصطناعي، سواء كان تجاريًا أو مستضافًا ذاتيًا.',
-          '**يحمل المحتوى الإعلاني والتسويقي المُولَّد بالذكاء الاصطناعي اعتبارات إفصاح في بعض الولايات القضائية** — تنطبق إرشادات FTC الأمريكية بشأن الشهادات/المحتوى الاصطناعي والتزامات الشفافية بموجب المادة 50 من قانون الذكاء الاصطناعي الأوروبي حسب مكان بث الحملة.',
+          '**التخصيص القائم على بيانات العملاء نشاط منظَّم قانونيًا** — ينطبق على تقسيم العملاء بالذكاء الاصطناعي، تجاريًا كان أو مستضافًا ذاتيًا، حقُّ الاعتراض في GDPR على التنميط المرتبط بالتسويق المباشر، وحقُّ CCPA/CPRA في الانسحاب من بيع المعلومات الشخصية أو مشاركتها.',
+          '**قد يترتب على المحتوى التسويقي المولّد بالذكاء الاصطناعي واجب إفصاح** — تنطبق المادة 50 من قانون الذكاء الاصطناعي الأوروبي منذ 2 أغسطس 2026، ويستهدف واجب الجهة المستخدمة التزييف العميق والنصوص ذات المصلحة العامة لا كل إعلان. وفي الولايات المتحدة تحظر FTC الادعاءات المضللة والمراجعات المزيفة، ومنها المولّدة بالذكاء الاصطناعي.',
           '**هذا ليس استشارة قانونية.** تختلف متطلبات الموافقة وقيود التنميط وقواعد الإفصاح عن محتوى الذكاء الاصطناعي حسب الولاية القضائية — استشر محاميًا مؤهلًا قبل نشر أي سير عمل تخصيص أو توليد محتوى مدفوع بالذكاء الاصطناعي.',
           '**يوجد دليل عملي مخصص لتقنية واحدة لصياغة الأوامر خاصة بصوت العلامة التجارية بشكل منفصل** — راجع [الذكاء الاصطناعي لصوت العلامة التجارية: كيفية تدريب النماذج على نبرتك](/ar/prompt-engineering/your-brand-voice-ai) لتلك المهارة المحددة.',
         ],
@@ -2184,11 +2459,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'حقائق سريعة',
         items: [
-          '**قواعد التنميط في GDPR:** تمنح المادة 22 من اللائحة (EU) 2016/679 الأفراد حقوقًا تتعلق باتخاذ القرار الآلي والتنميط، وهي تنطبق مباشرة على تقسيم العملاء والتخصيص المدفوعَين بالذكاء الاصطناعي.',
-          '**CCPA/CPRA:** يحق لمستهلكي كاليفورنيا الانسحاب من بيع/مشاركة المعلومات الشخصية ومن بعض استخدامات اتخاذ القرار الآلي، بما في ذلك التخصيص التسويقي المدفوع بالذكاء الاصطناعي.',
-          '**المنصات الشائعة التي تمت مقارنتها هنا:** HubSpot وSalesforce Marketing Cloud (Einstein) وAdobe (Firefly/Sensei GenAI) وJasper وPersado — كل منها منتج حقيقي ونشط حاليًا، وليس افتراضًا.',
-          '**المادة 50 من قانون الذكاء الاصطناعي الأوروبي:** تُدخل التزامات شفافية لأنظمة الذكاء الاصطناعي التي تُنتج محتوى صوتيًا أو صوريًا أو فيديو أو نصيًا اصطناعيًا، وهي ذات صلة بالمحتوى الإبداعي التسويقي المُولَّد بالذكاء الاصطناعي والموزَّع داخل الاتحاد الأوروبي.',
-          '**نطاق تكلفة البنية التحتية المستضافة ذاتيًا:** حوالي 0.34-2.99 دولار/ساعة لسعة معالج رسومي سحابي مناسبة لتجربة نموذج متوسط الحجم (7-32 مليار معلمة)، دون احتساب وقت الهندسة.',
+          '**قواعد التنميط في GDPR:** تمنح المادة 21 من اللائحة (EU) 2016/679 حق الاعتراض على التنميط المرتبط بالتسويق المباشر، وتتناول المادة 22 القرارات الآلية بالكامل ذات الأثر القانوني أو المماثل في أهميته.',
+          '**CCPA/CPRA:** يحق لمستهلكي كاليفورنيا الانسحاب من بيع معلوماتهم الشخصية أو مشاركتها، ومنها لأغراض الإعلان السلوكي عبر السياقات. وتنص قواعد CPPA بشأن تقنيات اتخاذ القرار الآلي (الامتثال من 1 يناير 2027) على أن توجيه الإعلان إلى المستهلك لا يُعدّ «قرارًا مهمًا» بموجب تلك القواعد.',
+          '**المنصات الشائعة المقارنة هنا:** HubSpot وSalesforce Marketing Cloud وAdobe (Firefly وGenStudio) وJasper وPersado وJacquard.',
+          '**المادة 50 من قانون الذكاء الاصطناعي الأوروبي:** تنطبق منذ 2 أغسطس 2026. على المزوّدين وسم المخرجات الاصطناعية بصيغة مقروءة آليًا، وعلى الجهات المستخدمة الإفصاح عن التزييف العميق والنصوص المولّدة التي تُنشر لإعلام الجمهور بشأن مسائل ذات مصلحة عامة، مع استثناءات.',
+          '**أسعار القائمة لوحدات GPU السحابية:** نحو 0.34–3.19$ لكل وحدة في الساعة، من RTX 4090 لدى RunPod إلى A100 بسعة 80GB لدى Lambda (أسعار القائمة في 13 ديسمبر 2026)، دون احتساب وقت الهندسة.',
           '**هذا ليس استشارة قانونية** — تختلف الالتزامات التنظيمية للذكاء الاصطناعي في التسويق والإعلان حسب الولاية القضائية وتتغير بمرور الوقت؛ تحقق من المتطلبات الحالية مع محامٍ قبل النشر.',
         ],
       },
@@ -2196,7 +2471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'use-case-map',
         title: 'أين يلامس الذكاء الاصطناعي فعليًا سير عمل التسويق',
         content:
-          '**"الذكاء الاصطناعي في التسويق" ليس قرار شراء واحدًا — بل هو ستة سير عمل منفصلة أو أكثر بملفات تعريف حساسية بيانات وتكلفة مختلفة جدًا.** التعامل معها كقرار شراء واحد هو أول خطأ ترتكبه معظم المؤسسات.',
+          '**"الذكاء الاصطناعي في التسويق" ليس قرار شراء واحدًا — بل هو ستة سير عمل منفصلة أو أكثر بملفات تعريف حساسية بيانات وتكلفة مختلفة جدًا.** التعامل معها كقرار شراء واحد خطأ شائع.',
         columns: ['سير عمل تسويقي', 'مثال أداة شائعة', 'حساسية البيانات/التكلفة', 'ملاءمة الاستضافة الذاتية'],
         rows: [
           { 'سير عمل تسويقي': 'توليد نصوص الإعلانات', 'مثال أداة شائعة': 'Persado وJasper', 'حساسية البيانات/التكلفة': 'حجم/تكلفة مرتفعة', 'ملاءمة الاستضافة الذاتية': 'قوية' },
@@ -2214,18 +2489,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**هذه المنصات منتجات حقيقية نشطة حاليًا بميزات ذكاء اصطناعي موثّقة علنًا — لا يمثل أي من الأوصاف أدناه نتائج اختبار من PromptQuorum، ولا ينبغي قراءة أي منها كتأييد لحالة امتثال أي مورّد.** تحقق من النطاق الحالي للميزات والأسعار مباشرة مع كل مورّد قبل الشراء.',
         items: [
-          '[HubSpot](https://www.hubspot.com) يدمج مباشرة في مركز التسويق الخاص به أدوات صياغة محتوى بمساعدة الذكاء الاصطناعي وأدوات إدارة الحملات (ميزات Breeze/Content Assistant) — وهي نقطة دخول شائعة للذكاء الاصطناعي لدى فرق التسويق في الشركات المتوسطة والكبيرة التي تستخدم بالفعل HubSpot لإدارة علاقات العملاء والحملات.',
-          '[Salesforce Marketing Cloud](https://www.salesforce.com/products/marketing-cloud/) يطبّق طبقة الذكاء الاصطناعي Einstein على تقسيم العملاء وتخصيص الرحلات وتقييم التفاعل التنبؤي بناءً على بيانات عملاء Salesforce الموجودة لدى الشركة — وهي نقطة الدخول الأكثر شيوعًا للتخصيص المدفوع بالذكاء الاصطناعي لدى المؤسسات الكبيرة التي تستخدم بالفعل Salesforce.',
-          '[Adobe](https://www.adobe.com/products/firefly.html) يقدّم أدوات محتوى توليدي (Firefly) مدمجة عبر Experience Cloud وCreative Cloud، تغطي توليد الصور/الفيديو للحملات إلى جانب ميزات Sensei GenAI الأوسع للمحتوى وأتمتة سير العمل.',
-          '[Jasper](https://www.jasper.ai) منصة توليد محتوى للمؤسسات تضم ميزة Brand Voice مخصصة تدرّب ملفًا نمطيًا قابلًا لإعادة الاستخدام من نصوص نموذجية — موضّعة تحديدًا لتوليد محتوى متوافق مع العلامة التجارية وثابت على نطاق واسع في فرق تسويق كبيرة.',
-          '[Persado](https://www.persado.com) يطبّق تحسين اللغة المدفوع بالذكاء الاصطناعي تحديدًا على نصوص التسويق والإعلانات، ويختبر ويولّد تنويعات على مستوى الكلمة تستهدف زيادة قابلة للقياس في التفاعل بدلًا من صياغة محتوى عامة.',
+          '[HubSpot](https://www.hubspot.com/products/artificial-intelligence) تدمج الذكاء الاصطناعي في مركز التسويق: Breeze Assistant ووكلاء مثل Content Agent وCampaign Agent تعمل على بيانات CRM الموجودة لديك في HubSpot.',
+          '[Salesforce Marketing Cloud](https://www.salesforce.com/marketing/) تربط البيانات والذكاء الاصطناعي والأتمتة. يتضمن Marketing Cloud Next وكيل Campaign Agent يبني الحملات من الأهداف والضوابط التي تحددها، مع Data 360 طبقةً لبيانات العملاء.',
+          '[Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain) تجمع ذكاءها التسويقي تحت CX Enterprise، مع GenStudio وFirefly لمحتوى الصور والفيديو والحملات المتوافق مع العلامة، ووكيل CX Enterprise Coworker داخل GenStudio.',
+          '[Jasper](https://www.jasper.ai/pricing) منصة محتوى تسويقي تتضمن ميزة Brand Voice التي تحلل نبرة محتواك الحالي وتطبقها على النصوص الجديدة، إضافةً إلى وكلاء لسير العمل التسويقي.',
+          '[Persado](https://www.persado.com) تقيّم النصوص التسويقية وتحسّنها استنادًا إلى تنبؤات باستجابة العملاء، وتقدَّم استوديو للفرق المؤسسية وواجهة API وموصلًا لمساعدي الذكاء الاصطناعي.',
+          '[Jacquard](https://www.jacquard.com) (سابقًا Phrasee) تولّد نصوص العلامة وتفحصها للبريد والرسائل القصيرة والإشعارات وداخل التطبيق والإعلانات الاجتماعية المدفوعة والويب، مع وكلاء للأداء والامتثال وقواعد العلامة.',
+        ],
+      },
+      platformPricing: {
+        id: 'platform-pricing',
+        title: 'أسعار القائمة المنشورة',
+        content:
+          '**تنشر بعض هذه الشركات سعر البداية، وتقدّم أخرى عرضًا لكل عقد.** أسعار القائمة في 13 ديسمبر 2026 بالدولار الأمريكي، دون الضرائب والإضافات والخصومات المتفاوض عليها.',
+        columns: ['المنصة', 'السعر المنشور', 'ما يجب التحقق منه'],
+        rows: [
+          { 'المنصة': '[HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)', 'السعر المنشور': 'من 3,600$ شهريًا', 'ما يجب التحقق منه': '5 مقاعد و10,000 جهة اتصال؛ 7,000$ للإعداد' },
+          { 'المنصة': '[Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)', 'السعر المنشور': '1,500$ (Growth) / 3,250$ (Advanced)', 'ما يجب التحقق منه': 'لكل مؤسسة شهريًا بفوترة سنوية' },
+          { 'المنصة': '[Jasper Pro](https://www.jasper.ai/pricing)', 'السعر المنشور': '59$ للمقعد شهريًا سنويًا، 69$ شهريًا', 'ما يجب التحقق منه': 'خطة Business بعرض سعر' },
+          { 'المنصة': '[Persado](https://www.persado.com)', 'السعر المنشور': 'الموصل من 49.99$ شهريًا', 'ما يجب التحقق منه': 'عقد المؤسسات بعرض سعر' },
+          { 'المنصة': 'Adobe وJacquard', 'السعر المنشور': 'اسأل المورّد', 'ما يجب التحقق منه': 'لا سعر قائمة في الصفحات المقروءة' },
+        ],
+      },
+      howToChoose: {
+        id: 'how-to-choose',
+        title: 'كيف تختار: ستة فحوص قبل مقارنة الميزات',
+        content:
+          '**حدّد أولًا سير العمل المتعثّر، ثم قارن أدوات ذلك النوع فقط.** منصة قائمة على CRM وأداة محتوى ومحسّن نصوص تحل مشكلات مختلفة.',
+        items: [
+          '**سير العمل:** سمِّ الخطوة الأكثر استهلاكًا للوقت (التقسيم أو إنتاج المحتوى أو تنسيق الحملات أو اختبار النصوص أو التقارير).',
+          '**ربط البيانات:** تحقق من بيانات CRM والأتمتة والإعلانات وتحليلات الويب التي تقرؤها الأداة وما يلزم ترحيله.',
+          '**التدريب والاحتفاظ:** اطلب كتابةً بيان ما إذا كانت مدخلاتك تدرّب نماذج المورّد، وأين تُخزّن وإلى متى.',
+          '**ضبط العلامة والاعتماد:** حدّد من يعتمد، وهل تُطبَّق قواعد العلامة عند التوليد، وهل تُسجَّل الاعتمادات.',
+          '**التكلفة الكلية:** أضف إلى الاشتراك رسوم الإعداد والمقاعد وشرائح جهات الاتصال والإضافات وأرصدة الاستخدام والترحيل.',
+          '**ابدأ بنطاق ضيق:** جرّب خطوة واحدة باعتماد بشري ومقياس واحد ثم وسّع.',
         ],
       },
       regulatoryRisk: {
         id: 'regulatory-risk',
         title: 'المخاطر التنظيمية: خصوصية البيانات والإفصاح عن المحتوى الإعلاني',
         content:
-          '**يقع كل من التخصيص المدفوع بالذكاء الاصطناعي للعملاء والمحتوى التسويقي المُولَّد بالذكاء الاصطناعي ضمن نطاق منظَّم — وينطبق ذلك بالتساوي على كل منصة ونهج في هذا الدليل، سواء كان تجاريًا أو مستضافًا ذاتيًا.** بموجب اللائحة العامة لحماية البيانات (GDPR، اللائحة (EU) 2016/679)، تتناول المادة 22 اتخاذ القرار الآلي والتنميط، وهو ما يرتبط مباشرة بالتقسيم والتخصيص المدفوعَين بالذكاء الاصطناعي والمبنيَّين على بيانات العملاء. وفي الولايات المتحدة، يمنح قانون CCPA/CPRA في كاليفورنيا المستهلكين حق الانسحاب من بيع/مشاركة المعلومات الشخصية ومن بعض استخدامات تقنية اتخاذ القرار الآلي. وبشكل منفصل، تحمل الإعلانات والمحتوى التسويقي المُولَّد بالذكاء الاصطناعي اعتبارات إفصاح: أصدرت لجنة التجارة الفيدرالية الأمريكية (FTC) إرشادات بشأن الشهادات المُولَّدة بالذكاء الاصطناعي وممارسات التسويق المضلِّلة بمساعدة الذكاء الاصطناعي، وتُدخل المادة 50 من قانون الذكاء الاصطناعي الأوروبي التزامات شفافية للأنظمة التي تُنتج محتوى صوتيًا أو صوريًا أو فيديو أو نصيًا اصطناعيًا موزَّعًا داخل الاتحاد الأوروبي.',
+          '**تخصيص العملاء بالذكاء الاصطناعي والمحتوى التسويقي المولّد به مجالان منظَّمان في كل منصة ونهج يتناوله هذا الدليل.** وفق GDPR (اللائحة (EU) 2016/679) تمنح المادة 21 حق الاعتراض على التسويق المباشر بما فيه التنميط المرتبط به، وتتناول المادة 22 القرارات القائمة على المعالجة الآلية وحدها ذات الأثر القانوني أو المماثل في أهميته. وفي كاليفورنيا يمنح CCPA/CPRA حق الانسحاب من بيع المعلومات الشخصية أو مشاركتها. وتنطبق المادة 50 من قانون الذكاء الاصطناعي الأوروبي منذ 2 أغسطس 2026. وفي الولايات المتحدة تشمل قواعد FTC ضد الادعاءات المضللة والمراجعات المزيفة المحتوى المولّد بالذكاء الاصطناعي أيضًا.',
         items: [
           '**هذا ليس استشارة قانونية.** تعتمد القواعد المنطبقة على ولايتك القضائية، وتدفق بيانات العملاء المحدد، وكيفية توزيع المحتوى المُولَّد بالذكاء الاصطناعي — وتختلف الالتزامات حسب القانون وتتغير بمرور الوقت.',
           'إن ذكر مورّد أن منتجه يتضمن "تخصيصًا آمنًا للخصوصية" أو "محتوى ذكاء اصطناعي متوافقًا" لا يعني أن نشرك المحدد يستوفي المتطلب القانوني الدقيق لولاية قضائية معينة — تحقق من الوثائق الحالية والانطباق القانوني مباشرة مع محامٍ والمورّد، وليس من المواد التسويقية.',
@@ -2264,11 +2568,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cost-comparison',
         title: 'التكلفة: اشتراك SaaS مقابل البنية التحتية المستضافة ذاتيًا',
         content:
-          '**تُسعّر المنصات الشائعة عادة حسب المقعد أو حجم جهات الاتصال/الإرسال، غالبًا عبر عرض سعر مؤسسي مخصص؛ تستبدل البنية التحتية المستضافة ذاتيًا هذا الاشتراك القابل للتنبؤ بحوسبة تدفع حسب الاستخدام بالإضافة إلى وقت هندسي.** لا يُعد أي منهما أرخص بشكل عام — تعتمد الإجابة على حجم المحتوى والقدرة الهندسية الداخلية ومدى الأهمية التي توليها مؤسستك لإبقاء بيانات العملاء من الطرف الأول بعيدًا عن البنية التحتية لطرف ثالث.',
+          '**تحاسب المنصات الشائعة بالمقعد أو حجم جهات الاتصال أو العقد، وبعض أسعارها منشور وبعضها بعرض سعر؛ أما الاستضافة الذاتية فتستبدل ذلك بالحوسبة ووقت الهندسة.** لا أحدهما أرخص تلقائيًا. ووحدة GPU السحابية المستأجرة بنية تحتية لطرف ثالث أيضًا: جرّبها ببيانات اختبارية أو أبرم اتفاقية معالجة بيانات أولًا.',
         columns: ['المعيار', 'المنصة الشائعة', 'الحزمة المستضافة ذاتيًا'],
         rows: [
-          { 'المعيار': 'نموذج التسعير', 'المنصة الشائعة': 'حسب المقعد/حجم جهات الاتصال، عرض سعر مؤسسي مخصص', 'الحزمة المستضافة ذاتيًا': 'حوسبة تدفع حسب الاستخدام + وقت هندسي' },
-          { 'المعيار': 'نطاق تكلفة المعالج الرسومي السحابي', 'المنصة الشائعة': 'مُضمَّن في الاشتراك', 'الحزمة المستضافة ذاتيًا': '~0.34-2.99$/ساعة (فئة A100/H100)' },
+          { 'المعيار': 'نموذج التسعير', 'المنصة الشائعة': 'بالمقعد / جهات الاتصال / العقد', 'الحزمة المستضافة ذاتيًا': 'حوسبة تدفع حسب الاستخدام + وقت هندسي' },
+          { 'المعيار': 'نطاق تكلفة المعالج الرسومي السحابي', 'المنصة الشائعة': 'مُضمَّن في الاشتراك', 'الحزمة المستضافة ذاتيًا': '~1.19–4.89$ لكل GPU في الساعة (A100/H100)' },
           { 'المعيار': 'موقع البيانات', 'المنصة الشائعة': 'بنية تحتية يستضيفها المورّد', 'الحزمة المستضافة ذاتيًا': 'بنية تحتية تسيطر عليها' },
           { 'المعيار': 'التكلفة الحدية عند الحجم المرتفع', 'المنصة الشائعة': 'تتصاعد مع تسعير الرمز/الإرسال', 'الحزمة المستضافة ذاتيًا': 'مُستهلكة ضمن حوسبة ثابتة' },
           { 'المعيار': 'جهد الإعداد', 'المنصة الشائعة': 'منخفض — الإعداد والانطلاق', 'الحزمة المستضافة ذاتيًا': 'مرتفع — البناء والتأمين والصيانة' },
@@ -2278,7 +2582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision-guide',
         title: 'أي نهج يناسب فريقك؟',
         content:
-          '**ستشغّل معظم المؤسسات المسارين في آنٍ واحد بدلًا من اختيار أحدهما حصريًا — المنصات الشائعة لإدارة الحملات والتحليل الواسع، والاستضافة الذاتية لسير العمل الأكثر حساسية أو حجمًا.** استخدم الملفات التعريفية أدناه للاختيار حسب سير العمل، وليس حسب المؤسسة.',
+          '**يمكن لكثير من المؤسسات تشغيل المسارين في آنٍ واحد بدلًا من اختيار أحدهما حصريًا — المنصات الشائعة لإدارة الحملات والتحليل الواسع، والاستضافة الذاتية لسير العمل الأكثر حساسية أو حجمًا.** استخدم الملفات التعريفية أدناه للاختيار حسب سير العمل، وليس حسب المؤسسة.',
         items: [
           '**فريق تسويق صغير بلا دعم هندسي مخصص:** استخدم منصة شائعة لسير العمل بالكامل — عبء إعداد وصيانة الاستضافة الذاتية لا يستحق العناء بهذا الحجم.',
           '**مؤسسة لديها هندسة داخلية وحجم محتوى مرتفع (مئات تنويعات نصوص الإعلانات أو أوصاف المنتجات شهريًا):** استضف ذاتيًا تحديدًا توليد المحتوى وإنتاج نصوص الإعلانات، حيث تتراكم وفورات التكلفة بالرمز بأسرع وتيرة.',
@@ -2307,24 +2611,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[اللائحة (EU) 2016/679 (GDPR)، EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — أحكام المادة 22 بشأن اتخاذ القرار الآلي والتنميط، ذات الصلة بالتخصيص المدفوع بالذكاء الاصطناعي.',
           '[هيئة حماية الخصوصية في كاليفورنيا: CCPA/CPRA](https://cppa.ca.gov/regulations/) — حقوق المستهلكين في الانسحاب من بيع/مشاركة المعلومات الشخصية وتقنية اتخاذ القرار الآلي.',
+          '[FTC الأمريكية: قاعدة حظر المراجعات والشهادات المزيفة](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — تشمل المراجعات المزيفة المولّدة بالذكاء الاصطناعي.',
           '[لجنة التجارة الفيدرالية الأمريكية (FTC): إرشادات بشأن الذكاء الاصطناعي والإعلان](https://www.ftc.gov/business-guidance/resources/aiming-truth-fairness-equity-your-companys-use-ai) — إرشادات فيدرالية ذات صلة بادعاءات التسويق المُولَّدة أو المدعومة بالذكاء الاصطناعي.',
           '[اللائحة (EU) 2024/1689 (قانون الذكاء الاصطناعي الأوروبي)، EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — التزامات الشفافية بموجب المادة 50 لأنظمة الذكاء الاصطناعي التي تُنتج محتوى اصطناعيًا.',
           '[وثائق vLLM](https://docs.vllm.ai/) — طبقة خدمة متوافقة مع OpenAI مُشار إليها لنمط النشر المستضاف ذاتيًا.',
+          '[CPPA: النص المعتمد بشأن تقنيات اتخاذ القرار الآلي](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — تعريف «القرار المهم» وتاريخ الامتثال.',
+          'صفحات الأسعار: [HubSpot](https://www.hubspot.com/pricing/marketing) و[Salesforce](https://www.salesforce.com/marketing/pricing/) و[Jasper](https://www.jasper.ai/pricing) و[RunPod](https://www.runpod.io/pricing) و[Lambda](https://lambda.com/pricing).',
         ],
       },
       faq: {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-          { q: 'هل يجب عليّ الإفصاح عن أن المحتوى التسويقي وُلِّد بالذكاء الاصطناعي؟', a: 'يعتمد ذلك على الولاية القضائية ونوع المحتوى. تُدخل المادة 50 من قانون الذكاء الاصطناعي الأوروبي التزامات شفافية لأنظمة الذكاء الاصطناعي التي تُنتج محتوى صوتيًا أو صوريًا أو فيديو أو نصيًا اصطناعيًا موزَّعًا داخل الاتحاد الأوروبي، وأصدرت لجنة التجارة الفيدرالية الأمريكية (FTC) إرشادات بشأن ممارسات التسويق المضلِّلة المدعومة بالذكاء الاصطناعي. هذا ليس استشارة قانونية — تحقق من متطلبات الإفصاح الحالية لسوقك ونوع المحتوى المحددين مع محامٍ قبل نشر محتوى تسويقي مُولَّد بالذكاء الاصطناعي.' },
-          { q: 'ما هي منصات التسويق بالذكاء الاصطناعي الشائعة المُستخدمة فعليًا وبنشاط اليوم؟', a: 'HubSpot (أدوات محتوى وحملات بمساعدة الذكاء الاصطناعي)، وSalesforce Marketing Cloud (ذكاء اصطناعي Einstein للتقسيم والتخصيص)، وAdobe (محتوى توليدي Firefly ضمن Experience Cloud/Creative Cloud)، وJasper (توليد محتوى للمؤسسات بميزة Brand Voice)، وPersado (تحسين لغة الإعلانات المدفوع بالذكاء الاصطناعي) هي جميعًا منتجات حقيقية ونشطة حاليًا بميزات ذكاء اصطناعي موثّقة علنًا. تحقق من النطاق الحالي للميزات مباشرة مع كل مورّد لأن قدرات المنتج تتغير.' },
-          { q: 'هل يمكن لنموذج LLM محلي مستضاف ذاتيًا أن يحل محل HubSpot أو Salesforce Marketing Cloud؟', a: 'لا — لا يضع هذا الدليل الاستضافة الذاتية كبديل كامل لمنصة تسويق. إنها بديل مستهدف لسير العمل المحدد الذي يهم فيه إبقاء البيانات بعيدة عن بنية تحتية طرف ثالث أو خفض تكلفة الرمز عند التوسع أكثر: تقسيم العملاء، توليد محتوى صوت العلامة التجارية، وإنتاج المحتوى على نطاق واسع. تُشغّل معظم المؤسسات المسارين معًا بدلًا من استبدال أحدهما بالآخر.' },
+          { q: 'هل يجب عليّ الإفصاح عن أن المحتوى التسويقي وُلِّد بالذكاء الاصطناعي؟', a: 'يعتمد ذلك على المحتوى والسوق. تنطبق المادة 50 من قانون الذكاء الاصطناعي الأوروبي منذ 2 أغسطس 2026: على مزوّدي الذكاء الاصطناعي التوليدي وسم المخرجات بصيغة مقروءة آليًا، وعلى الجهات المستخدمة الإفصاح عن التزييف العميق والنصوص المولّدة التي تُعلِم الجمهور بشأن مسائل ذات مصلحة عامة، مع استثناءات. ولا يشمل ذلك تلقائيًا النص الإعلاني العادي، لكن قد يشمل شخصًا أو مشهدًا اصطناعيًا. وفي الولايات المتحدة تتصرف FTC ضد الادعاءات المضللة والمراجعات المزيفة، ومنها المولّدة بالذكاء الاصطناعي. هذه ليست استشارة قانونية؛ راجع مختصًا بشأن حالتك.' },
+          { q: 'ما هي منصات التسويق بالذكاء الاصطناعي الشائعة المُستخدمة فعليًا وبنشاط اليوم؟', a: 'توثّق كل من HubSpot (Breeze Assistant ووكلاؤها) وSalesforce Marketing Cloud (Marketing Cloud Next مع Campaign Agent) وAdobe (GenStudio وFirefly ضمن CX Enterprise) وJasper (توليد المحتوى مع Brand Voice) وPersado (تقييم النصوص وتحسينها) وJacquard (توليد نصوص العلامة وفحصها) هذه الميزات على مواقعها. تحقق من النطاق الحالي لدى كل مورّد لأن المنتجات تتغير.' },
+          { q: 'هل يمكن لنموذج LLM محلي مستضاف ذاتيًا أن يحل محل HubSpot أو Salesforce Marketing Cloud؟', a: 'لا — لا يضع هذا الدليل الاستضافة الذاتية كبديل كامل لمنصة تسويق. إنها بديل مستهدف لسير العمل المحدد الذي يهم فيه إبقاء البيانات بعيدة عن بنية تحتية طرف ثالث أو خفض تكلفة الرمز عند التوسع أكثر: تقسيم العملاء، توليد محتوى صوت العلامة التجارية، وإنتاج المحتوى على نطاق واسع. غالبًا ما يكون تشغيل المسارين معًا أكثر عملية من استبدال أحدهما بالآخر.' },
           { q: 'هل تلبي الاستضافة الذاتية لتقسيم العملاء متطلبات GDPR أو CCPA تلقائيًا؟', a: 'لا. تُزيل الاستضافة الذاتية معالج بيانات خارجيًا واحدًا من خريطة تدفق البيانات، وهو أمر مهم، لكنه لا يلبي بمفرده جميع الالتزامات المنطبقة — تنطبق قواعد التنميط والموافقة في GDPR، وحقوق الانسحاب بموجب CCPA/CPRA، بغض النظر عن مكان تشغيل نموذج التقسيم. راجع [دليل RAG المحلي المتوافق مع GDPR](/ar/power-local-llm/local-rag-for-private-business-data) المخصص لمجموعة الضوابط الأكمل، واستشر محاميًا بخصوص نشرك المحدد.' },
           { q: 'هل نصوص الإعلانات المُولَّدة بالذكاء الاصطناعي متوافقة مع إرشادات FTC؟', a: 'لا توجد حالة امتثال عامة يمكن لأي أداة أو إعداد أن يدّعيها. أصدرت FTC إرشادات بشأن ممارسات التسويق المضلِّلة المدعومة بالذكاء الاصطناعي والتي تنطبق على المحتوى الإعلاني المُولَّد بالذكاء الاصطناعي بغض النظر عن المنصة التي أنتجته، سواء كانت تجارية أو مستضافة ذاتيًا. تحقق من إرشادات FTC الحالية وكيفية انطباقها على محتواك الإعلاني وسوقك المحددين مع محامٍ قبل النشر على نطاق واسع.' },
           { q: 'ما حجم نموذج LLM المحلي اللازم لتوليد المحتوى على نطاق واسع؟', a: 'هذه في الغالب مهام توليد مُهيكل وتصنيف وليست استدلالًا مفتوحًا، لذا يكفي عادة نموذج متوسط الحجم في نطاق يتراوح تقريبًا بين 7 و32 مليار معلمة، يُقدَّم عبر نقطة نهاية متوافقة مع OpenAI مثل vLLM. يعتمد الحجم المناسب على حجم المحتوى وتغطية اللغات ومتطلبات التزامن — جرّب على عينة تمثيلية قبل الالتزام بنموذج وتهيئة أجهزة محددين.' },
           { q: 'هل يمكن لنموذج LLM محلي أن يضاهي ميزة مثل Brand Voice من Jasper؟', a: 'يمكن لنموذج LLM محلي الوصول إلى نتيجة عملية مماثلة عبر إسناد التوليد إلى طبقة استرجاع فوق إرشادات علامتك التجارية وأفضل الحملات السابقة أداءً، أو عبر تعليمات نبرة قائمة على صياغة الأوامر، لكنه يتطلب إعدادًا أكثر من ميزة تجارية تُهيَّأ عبر واجهة. إنه خيار معقول تحديدًا عندما تكون مواد العلامة التجارية الأساسية حساسة بما يكفي لتفضّل الشركة ألا تكون ضمن خط أنابيب مورّد خارجي.' },
           { q: 'كيف يختلف هذا الدليل عن مقال الذكاء الاصطناعي لصوت العلامة التجارية من PromptQuorum؟', a: 'الدليل المرافق [الذكاء الاصطناعي لصوت العلامة التجارية: كيفية تدريب النماذج على نبرتك](/ar/prompt-engineering/your-brand-voice-ai) هو شرح عملي لتقنية واحدة — ركائز النبرة، وقوالب الأوامر، ومقارنة الأدوات — موجّه لمسوّقين ومديري علامات تجارية فرديين. أما هذا المقال فهو قرار الشراء على مستوى المؤسسة: المنصات الشائعة مقابل الحزمة المستضافة ذاتيًا، والاقتصاد المقارن، والمشهد التنظيمي، موجّه لمكتب المدير التنفيذي للتسويق ومشتري تقنية المعلومات.' },
           { q: 'هل تغطي الاستضافة الذاتية أتمتة رحلة العميل؟', a: 'جزئيًا. تتمتع أتمتة رحلة العميل (تسلسل حملات متعدد الخطوات قائم على المحفزات) بملاءمة معتدلة للاستضافة الذاتية في خريطة حالات الاستخدام في هذا الدليل — منطق التنسيق نفسه ليس الجزء الحساس، لكن أي محتوى مُولَّد أو قرار تقسيم يغذّي تلك الرحلة قد يكون كذلك. تحتفظ معظم المؤسسات بتنسيق الرحلة على منصة شائعة وتستضيف ذاتيًا فقط مكونات توليد المحتوى أو التقسيم التي تغذّيها.' },
+          { q: 'كيف تقارن Jacquard وPersado في النصوص التسويقية الآمنة للعلامة؟', a: 'كلتاهما تولّد أو تحسّن نصوصًا تسويقية لقنوات المؤسسات. تصف Jacquard (سابقًا Phrasee) وكلاء للأداء والامتثال وقواعد العلامة للبريد والرسائل القصيرة والإشعارات وداخل التطبيق والإعلانات الاجتماعية والويب، مع اعتماد الفريق. وتصف Persado التقييم والتحسين وفق الاستجابة المتوقعة للعميل، كاستوديو وواجهة API وموصل لمساعدي الذكاء الاصطناعي. لم تختبر PromptQuorum أيًا منهما؛ قارنهما على حملاتك السابقة.' },
+          { q: 'هل توجد بدائل لـ Salesforce Marketing Cloud تسمح بإضافة الذكاء الاصطناعي تدريجيًا؟', a: 'نعم. تضيف HubSpot وكلاء ذكاء اصطناعي فوق بيانات CRM لديها، ويمكن استخدام Jasper للمحتوى فقط، وJacquard أو Persado للنصوص فقط إلى جانب منصة الإرسال لديك. ويمكن لنموذج مستضاف ذاتيًا أن يتولى سير عمل واحدًا مثل متغيرات الإعلانات. تحقق من التكامل مع أنظمتك قبل إضافة أي طبقة.' },
+          { q: 'أي خيار يناسب المحتوى التسويقي متعدد اللغات؟', a: 'تُدرج Jasper وكلاء ترجمة ضمن خطة Business. وعند الاستضافة الذاتية اختر نموذجًا يوثّق لغاتك المستهدفة وراجع كل لغة مع ناطقين بها لأن الجودة تختلف. لم تختبر PromptQuorum هذه المنتجات أو النماذج في جودة التسويق متعدد اللغات.' },
+          { q: 'كيف يُنظَّم فريق التسويق للعمل بالذكاء الاصطناعي التوليدي؟', a: 'عيّن مسؤولًا لكل سير عمل، ومراجعًا للعلامة يعتمد المخرجات قبل وصولها إلى العملاء، وأشرك جهة حماية البيانات عند استخدام بيانات شخصية، وأضف مهندسًا فقط عند الاستضافة الذاتية. تتبّع مقياسًا واحدًا لكل سير عمل، كالوقت أو التكلفة لكل مادة معتمدة.' },
+          { q: 'هل يشمل هذا الدليل أدوات مراقبة ظهور العلامة في إجابات الذكاء الاصطناعي؟', a: 'لا. تتبّع كيفية وصف مساعدي الذكاء الاصطناعي لعلامتك فئة مستقلة عن منصات المحتوى والتخصيص المقارنة هنا. ولدى بعض الشركات ميزات ذات صلة: تُدرج HubSpot أداة AEO (تجريبية) وتُدرج Jasper وكلاء GEO ضمن خطة Business.' },
         ],
       },
       relatedReading: {
@@ -2347,7 +2659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'ar',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -2368,21 +2680,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
-    last_full_refresh: '2026-09-03',
-    next_refresh_due: '2027-03-03',
+    dateModified: '2026-12-13',
+    last_full_refresh: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: '2026년 기업용 AI 마케팅 소프트웨어 최적 비교: 프라이버시 중심 옵션',
     seoTitle: '2026년 기업용 AI 마케팅 소프트웨어 비교',
     intro:
-      'AI는 이제 기업 마케팅 퍼널의 거의 모든 단계에 관여합니다. 광고 카피 작성, 브랜드에 맞는 콘텐츠의 대규모 생성, 개인화를 위한 고객 세분화, 다단계 고객 여정 자동화까지 그렇습니다. HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado와 같은 주요 플랫폼은 이를 공급업체가 호스팅하는 인프라에서 처리합니다. 그러나 기업이 보유한 가장 민감한 데이터—퍼스트파티 고객 데이터, 자사 고유의 브랜드 가이드라인, 미공개 캠페인 전략—를 기반으로 하는 워크플로에는 셀프 호스팅형 로컬 LLM 접근 방식이 해당 콘텐츠를 서드파티 인프라에서 완전히 벗어나게 하며, 콘텐츠 양이 많아질수록 토큰당 비용을 크게 낮출 수 있습니다. 본 가이드는 두 경로를 비교하고, 어떤 방식을 선택하든 적용되는 규제 현실(GDPR/CCPA의 프로파일링 및 동의 규칙, AI 생성 콘텐츠에 대한 FTC 및 EU AI법 공개 요건)을 다룹니다. 브랜드 톤으로 프롬프트를 작성하는 실전 기법에 대해서는 [브랜드 보이스 AI: 모델을 당신의 톤에 맞게 훈련시키는 방법](/ko/prompt-engineering/your-brand-voice-ai)을 참고하십시오—본 글은 프롬프트 기법이 아니라 플랫폼 대 셀프 호스팅이라는 기업 구매 결정을 다룹니다.',
+      'AI는 이제 기업 마케팅 퍼널의 거의 모든 단계에 관여합니다. 광고 카피 작성, 브랜드에 맞는 콘텐츠의 대규모 생성, 개인화를 위한 고객 세분화, 다단계 고객 여정 자동화까지 그렇습니다. HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado와 같은 주요 플랫폼은 이를 공급업체가 호스팅하는 인프라에서 처리합니다. 그러나 기업이 보유한 가장 민감한 데이터—퍼스트파티 고객 데이터, 자사 고유의 브랜드 가이드라인, 미공개 캠페인 전략—를 기반으로 하는 워크플로에는 셀프 호스팅형 로컬 LLM 접근 방식이 자체 하드웨어에서 실행하면 해당 콘텐츠를 외부 AI 서비스에 보내지 않을 수 있고, 콘텐츠 양이 많을 때 토큰당 비용을 낮출 수 있습니다. 본 가이드는 두 경로를 비교하고, 어떤 방식을 선택하든 적용되는 규제 현실(GDPR/CCPA의 프로파일링 및 동의 규칙, AI 생성 콘텐츠에 대한 FTC 및 EU AI법 공개 요건)을 다룹니다. 브랜드 톤으로 프롬프트를 작성하는 실전 기법에 대해서는 [브랜드 보이스 AI: 모델을 당신의 톤에 맞게 훈련시키는 방법](/ko/prompt-engineering/your-brand-voice-ai)을 참고하십시오—본 글은 프롬프트 기법이 아니라 플랫폼 대 셀프 호스팅이라는 기업 구매 결정을 다룹니다.',
     metaDescription:
       '주요 AI 마케팅 플랫폼(HubSpot, Salesforce, Adobe, Jasper, Persado)과 셀프 호스팅형 로컬 LLM 접근 방식을 세분화, 브랜드 보이스, 대규모 콘텐츠 생성 측면에서 비교합니다.',
     twitterDescription:
       'AI 마케팅 소프트웨어 비교: 주요 공급업체 플랫폼 vs. 셀프 호스팅형 로컬 LLM—고객 세분화, 브랜드 보이스 콘텐츠, 대규모 광고 카피 생성.',
     affiliateDisclosure: true,
-    current_models_mentioned: ['Qwen2.5 7B', 'Qwen3.6', 'Llama 4 Scout', 'Mistral 7B'],
+    current_models_mentioned: [],
     current_hardware_mentioned: ['NVIDIA RTX 4090', 'NVIDIA A100 80GB'],
     audience:
       '콘텐츠 생성, 개인화, 캠페인 자동화를 위한 AI 마케팅 소프트웨어를 평가하는 기업 마케팅·CMO 조직 리더 및 IT 구매 담당자.',
@@ -2399,7 +2711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ftc ai 생성 콘텐츠 공개',
     ],
     leadAnswerBlock:
-      '**HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado와 같은 주요 AI 마케팅 플랫폼은 공급업체 호스팅 AI를 통해 콘텐츠 생성, 개인화, 캠페인 분석을 다루는 반면, 셀프 호스팅형 로컬 LLM 스택은 가장 민감한 마케팅 입력 데이터(퍼스트파티 고객 데이터, 미공개 캠페인 전략, 자사 고유 브랜드 가이드라인)를 서드파티 인프라 밖에 두고 대량 콘텐츠 생성 시 토큰당 비용을 낮춥니다.** 어느 쪽이 적합한지는 법무·데이터·재무 팀이 고객 데이터 흐름과 생성 비용에 얼마나 많은 통제권을 필요로 하는지에 달려 있지, 어느 AI가 더 나은 카피를 쓰는지에 달려 있지 않습니다.',
+      '**HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado와 같은 주요 AI 마케팅 플랫폼은 공급업체 호스팅 AI를 통해 콘텐츠 생성, 개인화, 캠페인 분석을 다루는 반면, 셀프 호스팅형 로컬 LLM 스택은 가장 민감한 마케팅 입력 데이터(퍼스트파티 고객 데이터, 미공개 캠페인 전략, 자사 고유 브랜드 가이드라인)를 서드파티 인프라 밖에 두고 대량 콘텐츠 생성 시 토큰당 비용을 낮출 수 있습니다.** 어느 쪽이 적합한지는 법무·데이터·재무 팀이 고객 데이터 흐름과 생성 비용에 얼마나 많은 통제권을 필요로 하는지에 달려 있지, 어느 AI가 더 나은 카피를 쓰는지에 달려 있지 않습니다.',
     affiliateLinks: AFFILIATE_LINKS_KO,
     quickAnswerTop: {
       ko: {
@@ -2410,10 +2722,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '주요 플랫폼은 AI 호스팅, 지원, 통합을 함께 제공—가장 빠르게 도입되지만 데이터는 자체 인프라를 벗어남',
           '셀프 호스팅형 로컬 LLM은 퍼스트파티 고객 데이터와 미공개 캠페인 콘텐츠를 통제 가능한 인프라에 유지',
           '고객 데이터 기반 개인화는 플랫폼과 무관하게 GDPR/CCPA의 프로파일링 및 동의 요건과 관련됨',
-          'AI 생성 광고 콘텐츠는 일부 관할권에서 FTC 공개 요건 및 EU AI법 제50조 투명성 요건과 관련됨',
+          'AI 생성 광고 콘텐츠는 FTC의 기만 표시 문제와 EU AI법 제50조의 투명성 문제를 제기할 수 있습니다',
           '본 글은 법률 자문이 아닙니다—규제 의무는 관할권에 따라 다르므로, 어느 방식을 도입하든 사전에 법률 자문을 구하십시오',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2421,6 +2733,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '빠른 사실', anchor: '#quick-facts' },
       { label: 'AI가 마케팅 워크플로에 관여하는 지점', anchor: '#use-case-map' },
       { label: '주요 AI 마케팅 플랫폼 비교', anchor: '#commercial-platforms' },
+      { label: '공개된 정가', anchor: '#platform-pricing' },
+      { label: '선택 방법: 기능 비교 전 여섯 가지 점검', anchor: '#how-to-choose' },
       { label: '규제 리스크: 데이터 프라이버시와 광고 공개', anchor: '#regulatory-risk' },
       { label: '셀프 호스팅 대안', anchor: '#self-hosted-approach' },
       { label: '셀프 호스팅형 마케팅 AI 스택 구축', anchor: '#deployment-steps' },
@@ -2438,8 +2752,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**주요 AI 마케팅 플랫폼과 셀프 호스팅형 로컬 LLM 스택은 동일한 문제의 경쟁 버전이 아니라 서로 다른 문제를 해결합니다.** HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado는 가장 빠르게 프로덕션에 도달하는 경로이며, 고객 데이터나 콘텐츠 양이 이 경로를 비싸거나 위험하게 만들 때 셀프 호스팅이 답이 됩니다.',
           '**고객 세분화, 브랜드 보이스 콘텐츠 생성, 대규모 콘텐츠는 셀프 호스팅의 가장 유력한 후보입니다**—각각 민감한 데이터(퍼스트파티 CRM/행동 데이터, 자사 고유 브랜드 가이드라인 및 과거 캠페인)나 기업이 대규모로 서드파티 API에 맡기고 싶어 하지 않을 수 있는 비용 곡선을 정기적으로 다룹니다.',
-          '**고객 데이터 기반 개인화는 일반적인 기능이 아니라 규제 대상 활동입니다**—GDPR 프로파일링 규칙과 CCPA/CPRA 옵트아웃 권리는 상업용이든 셀프 호스팅이든 AI 기반 세분화에 적용됩니다.',
-          '**AI 생성 광고 및 마케팅 콘텐츠는 일부 관할권에서 공개 관련 고려사항을 수반합니다**—미국 FTC의 추천/합성 콘텐츠 관련 지침과 EU AI법 제50조의 투명성 의무는 캠페인이 배포되는 지역에 따라 적용됩니다.',
+          '**고객 데이터 기반 개인화는 규제 대상 활동입니다** — 직접 마케팅 관련 프로파일링에 대한 GDPR의 반대권과 개인정보의 판매·공유를 거부할 CCPA/CPRA의 권리는 상용이든 셀프 호스팅이든 AI 고객 세분화에 적용됩니다.',
+          '**AI 생성 마케팅 콘텐츠에는 공개 의무가 따를 수 있습니다** — EU AI법 제50조는 2026년 8월 2일부터 적용되며, 배포자의 공개 의무는 모든 광고가 아니라 딥페이크와 공익 관련 텍스트를 대상으로 합니다. 미국에서는 FTC가 AI 생성물을 포함한 기만적 주장과 가짜 후기를 금지합니다.',
           '**본 글은 법률 자문이 아닙니다.** 동의 요건, 프로파일링 제한, AI 콘텐츠 공개 규칙은 관할권에 따라 다릅니다—AI 기반 개인화 또는 콘텐츠 생성 워크플로를 도입하기 전에 자격을 갖춘 법률 자문을 구하십시오.',
           '**브랜드 톤으로 프롬프트를 작성하는 단일 기법에 특화된 실전 가이드는 별도로 존재합니다**—해당 특정 기법은 [브랜드 보이스 AI: 모델을 당신의 톤에 맞게 훈련시키는 방법](/ko/prompt-engineering/your-brand-voice-ai)을 참고하십시오.',
         ],
@@ -2458,11 +2772,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: '빠른 사실',
         items: [
-          '**GDPR 프로파일링 규칙:** 규정 (EU) 2016/679 제22조는 자동화된 의사결정 및 프로파일링과 관련된 개인의 권리를 부여하며, 이는 AI 기반 고객 세분화 및 개인화에 직접 적용됩니다.',
-          '**CCPA/CPRA:** 캘리포니아 소비자는 개인정보의 판매/공유 및 AI 기반 마케팅 개인화를 포함한 특정 자동화된 의사결정 활용을 거부할 권리를 가집니다.',
-          '**본 글에서 비교하는 주요 플랫폼:** HubSpot, Salesforce Marketing Cloud(Einstein), Adobe(Firefly/Sensei GenAI), Jasper, Persado—모두 가정이 아닌 실제로 현재 운영 중인 제품입니다.',
-          '**EU AI법 제50조:** 합성 오디오, 이미지, 비디오, 텍스트 콘텐츠를 생성하는 AI 시스템에 대한 투명성 의무를 도입하며, EU에서 배포되는 AI 생성 마케팅 크리에이티브와 관련이 있습니다.',
-          '**셀프 호스팅 인프라 비용 범위:** 엔지니어링 시간을 제외하고 중형(70억~320억 파라미터) 모델 파일럿에 적합한 클라우드 GPU 용량 기준 시간당 약 0.34~2.99달러.',
+          '**GDPR 프로파일링 규칙:** 규정 (EU) 2016/679 제21조는 직접 마케팅 프로파일링에 반대할 권리를 부여하고, 제22조는 법적 효과 또는 이에 준하는 중대한 영향을 주는 완전 자동화 결정을 다룹니다.',
+          '**CCPA/CPRA:** 캘리포니아 소비자는 교차 맥락 행태 광고를 포함해 개인정보의 판매 또는 공유를 거부할 수 있습니다. CPPA의 자동화 의사결정 기술 규칙(2027년 1월 1일부터 준수)은 소비자 대상 광고가 해당 규칙상의 "중대한 결정"이 아니라고 규정합니다.',
+          '**여기서 비교하는 주요 플랫폼:** HubSpot, Salesforce Marketing Cloud, Adobe(Firefly 및 GenStudio), Jasper, Persado, Jacquard.',
+          '**EU AI법 제50조:** 2026년 8월 2일부터 적용됩니다. 제공자는 합성 출력물에 기계 판독 가능한 표시를 해야 하며, 배포자는 딥페이크와 공익 사안을 대중에게 알리기 위한 AI 생성 텍스트를 공개해야 합니다(예외 있음).',
+          '**클라우드 GPU 정가:** GPU당 시간당 약 $0.34–3.19(RunPod의 RTX 4090부터 Lambda의 A100 80GB까지, 2026년 12월 13일 정가 기준)이며 엔지니어링 시간은 별도입니다.',
           '**본 글은 법률 자문이 아닙니다**—마케팅 및 광고 분야 AI 관련 규제 의무는 관할권에 따라 다르며 시간이 지남에 따라 변경됩니다. 도입 전 법률 자문을 통해 최신 요건을 확인하십시오.',
         ],
       },
@@ -2470,7 +2784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'use-case-map',
         title: 'AI가 실제로 마케팅 워크플로에 관여하는 지점',
         content:
-          '**"마케팅에서의 AI"는 단일한 구매 결정이 아니라 데이터 민감도와 비용 특성이 매우 다른 여섯 개 이상의 개별 워크플로입니다.** 이를 하나의 구매 결정으로 취급하는 것이 대부분의 기업이 저지르는 첫 번째 실수입니다.',
+          '**"마케팅에서의 AI"는 단일한 구매 결정이 아니라 데이터 민감도와 비용 특성이 매우 다른 여섯 개 이상의 개별 워크플로입니다.** 이를 하나의 구매 결정으로 취급하는 것은 흔한 실수입니다.',
         columns: ['마케팅 워크플로', '주요 도구 예시', '데이터/비용 민감도', '셀프 호스팅 적합도'],
         rows: [
           { '마케팅 워크플로': '광고 카피 생성', '주요 도구 예시': 'Persado, Jasper', '데이터/비용 민감도': '높은 물량/비용', '셀프 호스팅 적합도': '강함' },
@@ -2488,18 +2802,47 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**이들 플랫폼은 공개적으로 문서화된 AI 기능을 갖춘 실제 운영 중인 제품입니다—아래 설명 중 어느 것도 PromptQuorum의 테스트 결과가 아니며, 어느 공급업체의 컴플라이언스 상태에 대한 보증으로 읽어서도 안 됩니다.** 구매 전 각 공급업체에 직접 현재 기능 범위와 가격을 확인하십시오.',
         items: [
-          '[HubSpot](https://www.hubspot.com)은 AI 지원 콘텐츠 작성 및 캠페인 도구(Breeze/Content Assistant 기능)를 마케팅 허브에 직접 통합했으며, CRM과 캠페인에 이미 HubSpot을 사용 중인 중견·대기업 마케팅 팀에게 AI 도입의 흔한 진입점입니다.',
-          '[Salesforce Marketing Cloud](https://www.salesforce.com/products/marketing-cloud/)는 기업이 이미 보유한 Salesforce 고객 데이터에 Einstein AI 계층을 적용하여 고객 세분화, 여정 개인화, 예측적 참여도 스코어링을 수행합니다—이미 Salesforce를 사용 중인 대기업에서 AI 기반 개인화의 가장 흔한 진입점입니다.',
-          '[Adobe](https://www.adobe.com/products/firefly.html)는 Experience Cloud와 Creative Cloud 전반에 통합된 생성형 콘텐츠 도구(Firefly)를 제공하며, 캠페인용 이미지/영상 생성과 함께 콘텐츠 및 워크플로 자동화를 위한 더 광범위한 Sensei GenAI 기능을 포함합니다.',
-          '[Jasper](https://www.jasper.ai)는 샘플 카피로부터 재사용 가능한 스타일 프로필을 훈련하는 전용 Brand Voice 기능을 갖춘 기업용 콘텐츠 생성 플랫폼으로, 대규모 마케팅 팀 전반에서 일관된 브랜드 콘텐츠를 대량 생성하는 데 특화되어 있습니다.',
-          '[Persado](https://www.persado.com)는 AI 기반 언어 최적화를 마케팅 및 광고 카피에 특화하여 적용하며, 일반적인 콘텐츠 작성이 아니라 측정 가능한 참여도 향상을 목표로 단어 수준의 변형을 테스트하고 생성합니다.',
+          '[HubSpot](https://www.hubspot.com/products/artificial-intelligence)은 마케팅 허브에 AI를 내장합니다. Breeze Assistant와 Content Agent, Campaign Agent 같은 에이전트가 HubSpot의 CRM 데이터를 바탕으로 작동합니다.',
+          '[Salesforce Marketing Cloud](https://www.salesforce.com/marketing/)는 데이터, AI, 자동화를 연결합니다. Marketing Cloud Next의 Campaign Agent는 설정한 목표와 가드레일에 따라 캠페인을 만들며 고객 데이터 계층은 Data 360입니다.',
+          '[Adobe](https://news.adobe.com/news/2026/11/adobe-agentic-ai-content-supply-chain)는 마케팅 AI를 CX Enterprise로 묶고, GenStudio와 Firefly로 브랜드에 맞는 이미지·영상·캠페인 콘텐츠를 만들며 GenStudio 안에 CX Enterprise Coworker 에이전트를 둡니다.',
+          '[Jasper](https://www.jasper.ai/pricing)는 마케팅 콘텐츠 플랫폼으로, 기존 콘텐츠의 어조를 분석해 새 글에 적용하는 Brand Voice 기능과 마케팅 업무용 에이전트를 제공합니다.',
+          '[Persado](https://www.persado.com)는 고객 반응 예측을 바탕으로 마케팅 문구를 평가하고 최적화하며, 기업 팀용 스튜디오, API, AI 어시스턴트 커넥터로 제공됩니다.',
+          '[Jacquard](https://www.jacquard.com)(구 Phrasee)는 이메일, SMS, 푸시, 인앱, 유료 소셜, 웹용 브랜드 문구를 생성하고 점검하며 성과·컴플라이언스·브랜드 규칙 에이전트를 둡니다.',
+        ],
+      },
+      platformPricing: {
+        id: 'platform-pricing',
+        title: '공개된 정가',
+        content:
+          '**일부 업체는 시작 가격을 공개하고, 다른 업체는 계약별로 견적을 냅니다.** 2026년 12월 13일 기준 미국 달러 정가이며 세금, 추가 기능, 협상 할인은 제외합니다.',
+        columns: ['플랫폼', '공개 가격', '확인 사항'],
+        rows: [
+          { '플랫폼': '[HubSpot Marketing Hub Enterprise](https://www.hubspot.com/pricing/marketing)', '공개 가격': '월 $3,600부터', '확인 사항': '코어 시트 5개, 연락처 1만 건, 도입비 $7,000' },
+          { '플랫폼': '[Marketing Cloud Next](https://www.salesforce.com/marketing/pricing/)', '공개 가격': '$1,500(Growth) / $3,250(Advanced)', '확인 사항': '조직당 월, 연간 청구, 추가 기능 별도' },
+          { '플랫폼': '[Jasper Pro](https://www.jasper.ai/pricing)', '공개 가격': '연간 시트당 월 $59, 월간 $69', '확인 사항': 'Business 요금제는 견적' },
+          { '플랫폼': '[Persado](https://www.persado.com)', '공개 가격': '커넥터 월 $49.99부터', '확인 사항': '엔터프라이즈 계약은 견적' },
+          { '플랫폼': 'Adobe, Jacquard', '공개 가격': '업체에 문의', '확인 사항': '확인한 페이지에 정가 없음' },
+        ],
+      },
+      howToChoose: {
+        id: 'how-to-choose',
+        title: '선택 방법: 기능 비교 전 여섯 가지 점검',
+        content:
+          '**먼저 막혀 있는 워크플로를 정하고 같은 유형의 도구만 비교하십시오.** CRM 기반 플랫폼, 콘텐츠 도구, 문구 최적화 도구는 서로 다른 문제를 해결합니다.',
+        items: [
+          '**워크플로:** 시간이 가장 많이 드는 단계(세분화, 콘텐츠 제작, 캠페인 운영, 문구 테스트, 보고)를 정합니다.',
+          '**데이터 연결:** 도구가 어떤 CRM, 마케팅 자동화, 광고, 웹 분석 데이터를 읽는지와 이전할 항목을 확인합니다.',
+          '**학습과 보관:** 입력이 업체 모델 학습에 쓰이는지, 저장 위치와 기간을 서면으로 확인합니다.',
+          '**브랜드 통제와 승인:** 승인 담당자, 생성 시 브랜드 규칙 적용 여부, 승인 기록 여부를 정합니다.',
+          '**총비용:** 구독료에 도입비, 시트, 연락처 구간, 추가 기능, 사용 크레딧, 이전 작업을 더합니다.',
+          '**작게 시작:** 한 단계를 사람의 승인과 지표 하나로 시험한 뒤 확대합니다.',
         ],
       },
       regulatoryRisk: {
         id: 'regulatory-risk',
         title: '규제 리스크: 데이터 프라이버시와 광고 콘텐츠 공개',
         content:
-          '**AI 기반 고객 개인화와 AI 생성 마케팅 콘텐츠는 모두 규제 영역에 속합니다—이는 상업용이든 셀프 호스팅이든 본 가이드의 모든 플랫폼과 방식에 동일하게 적용됩니다.** GDPR(규정 (EU) 2016/679)에서는 제22조가 자동화된 의사결정 및 프로파일링을 다루며, 이는 고객 데이터를 기반으로 구축된 AI 기반 세분화 및 개인화와 직접 관련됩니다. 미국에서는 캘리포니아의 CCPA/CPRA가 소비자에게 개인정보의 판매/공유 및 특정 자동화된 의사결정 기술 활용을 거부할 권리를 부여합니다. 별도로 AI 생성 광고 및 마케팅 콘텐츠는 공개 관련 고려사항을 수반합니다. 미국 FTC는 AI 생성 추천 및 기만적인 AI 지원 마케팅 관행에 관한 지침을 발표했으며, EU AI법 제50조는 EU 내에서 배포되는 합성 오디오, 이미지, 비디오, 텍스트 콘텐츠를 생성하는 시스템에 투명성 의무를 도입합니다.',
+          '**AI 고객 개인화와 AI 생성 마케팅 콘텐츠는 이 가이드의 모든 플랫폼과 방식에서 규제 영역입니다.** GDPR(규정 (EU) 2016/679) 제21조는 관련 프로파일링을 포함한 직접 마케팅에 반대할 권리를 부여하고, 제22조는 법적 효과 또는 이에 준하는 중대한 영향을 주는 완전 자동화 결정을 다룹니다. 캘리포니아의 CCPA/CPRA는 개인정보의 판매 또는 공유를 거부할 권리를 부여합니다. EU AI법 제50조는 2026년 8월 2일부터 적용됩니다. 미국에서는 기만적 주장과 가짜 후기에 대한 FTC 규칙이 AI 생성 콘텐츠에도 적용됩니다.',
         items: [
           '**본 글은 법률 자문이 아닙니다.** 적용되는 규칙은 관할권, 구체적인 고객 데이터 흐름, AI 생성 콘텐츠의 배포 방식에 따라 다르며—의무는 법률마다 다르고 시간이 지남에 따라 변경됩니다.',
           '공급업체가 자사 제품에 "프라이버시에 안전한 개인화" 또는 "컴플라이언스를 준수하는 AI 콘텐츠"가 포함되어 있다고 명시했다고 해서, 귀사의 구체적인 도입이 특정 관할권의 법적 요건을 충족한다는 의미는 아닙니다—마케팅 자료가 아니라 법률 자문 및 공급업체를 통해 최신 문서와 법적 적용 가능성을 직접 확인하십시오.',
@@ -2538,11 +2881,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cost-comparison',
         title: '비용: SaaS 구독 vs. 셀프 호스팅 인프라',
         content:
-          '**주요 플랫폼은 일반적으로 맞춤형 기업 견적을 통해 좌석당 또는 연락처/발송 물량당 가격을 책정합니다. 셀프 호스팅 인프라는 이 예측 가능한 구독을 종량제 연산 자원과 엔지니어링 시간으로 대체합니다.** 어느 쪽이 보편적으로 더 저렴한 것은 아닙니다—답은 콘텐츠 양, 사내 엔지니어링 역량, 그리고 조직이 퍼스트파티 고객 데이터를 서드파티 인프라에서 벗어나게 하는 데 얼마나 무게를 두는지에 달려 있습니다.',
+          '**주요 플랫폼은 시트, 연락처 규모, 계약 단위로 과금하며 일부는 정가를 공개하고 일부는 견적을 냅니다. 셀프 호스팅은 구독료 대신 컴퓨팅과 엔지니어링 시간이 듭니다.** 어느 쪽이 더 저렴하다고 단정할 수 없습니다. 임대하는 클라우드 GPU도 서드파티 인프라이므로 테스트 데이터로 시험하거나 먼저 개인정보 처리 위탁 계약을 체결하십시오.',
         columns: ['기준', '주요 플랫폼', '셀프 호스팅 스택'],
         rows: [
-          { '기준': '가격 모델', '주요 플랫폼': '좌석/연락처 물량당, 맞춤형 기업 견적', '셀프 호스팅 스택': '종량제 연산 자원 + 엔지니어링 시간' },
-          { '기준': '클라우드 GPU 비용 범위', '주요 플랫폼': '구독에 포함', '셀프 호스팅 스택': '~시간당 0.34-2.99달러(A100/H100급)' },
+          { '기준': '가격 모델', '주요 플랫폼': '시트 / 연락처 / 계약 단위', '셀프 호스팅 스택': '종량제 연산 자원 + 엔지니어링 시간' },
+          { '기준': '클라우드 GPU 비용 범위', '주요 플랫폼': '구독에 포함', '셀프 호스팅 스택': 'GPU 시간당 약 $1.19–4.89(A100/H100)' },
           { '기준': '데이터 위치', '주요 플랫폼': '공급업체 호스팅 인프라', '셀프 호스팅 스택': '통제 가능한 인프라' },
           { '기준': '높은 물량에서의 한계 비용', '주요 플랫폼': '토큰/발송당 가격에 따라 증가', '셀프 호스팅 스택': '고정 연산 자원으로 상각' },
           { '기준': '구축 노력', '주요 플랫폼': '낮음—설정 후 바로 사용', '셀프 호스팅 스택': '높음—구축, 보안, 유지관리 필요' },
@@ -2552,7 +2895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision-guide',
         title: '어떤 방식이 팀에 적합한가',
         content:
-          '**대부분의 기업은 하나만 배타적으로 선택하지 않고 두 경로를 동시에 운영합니다—캠페인 관리와 광범위한 분석에는 주요 플랫폼을, 민감도나 물량이 가장 높은 워크플로에는 셀프 호스팅을.** 아래 프로필을 사용하여 기업 단위가 아니라 워크플로 단위로 판단하십시오.',
+          '**많은 기업은 하나만 배타적으로 선택하지 않고 두 경로를 동시에 운영할 수 있습니다—캠페인 관리와 광범위한 분석에는 주요 플랫폼을, 민감도나 물량이 가장 높은 워크플로에는 셀프 호스팅을.** 아래 프로필을 사용하여 기업 단위가 아니라 워크플로 단위로 판단하십시오.',
         items: [
           '**전담 엔지니어링 지원이 없는 소규모 마케팅 팀:** 전체 워크플로에 주요 플랫폼을 사용하십시오—이 규모에서는 셀프 호스팅의 구축 및 유지관리 부담이 이득에 비해 크지 않습니다.',
           '**사내 엔지니어링을 보유하고 콘텐츠 양이 많은 기업(매월 수백 건의 광고 카피 변형이나 제품 설명):** 토큰당 비용 절감이 가장 빠르게 누적되는 콘텐츠 생성과 광고 카피 제작을 특별히 셀프 호스팅하십시오.',
@@ -2581,24 +2924,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[규정 (EU) 2016/679(GDPR), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj)—AI 기반 개인화와 관련된 자동화된 의사결정 및 프로파일링에 관한 제22조 규정.',
           '[California Privacy Protection Agency: CCPA/CPRA](https://cppa.ca.gov/regulations/)—개인정보 판매/공유 및 자동화된 의사결정 기술에 대한 소비자 옵트아웃 권리.',
+          '[미국 FTC: 가짜 후기·추천 금지 최종 규칙](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) — AI 생성 가짜 후기도 포함합니다.',
           '[미국 FTC: AI와 광고에 관한 지침](https://www.ftc.gov/business-guidance/resources/aiming-truth-fairness-equity-your-companys-use-ai)—AI 생성 및 AI 지원 마케팅 주장과 관련된 연방 지침.',
           '[규정 (EU) 2024/1689(EU AI법), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)—합성 콘텐츠를 생성하는 AI 시스템에 대한 제50조 투명성 의무.',
           '[vLLM 문서](https://docs.vllm.ai/)—셀프 호스팅형 구축 패턴을 위해 참조한 OpenAI 호환 서빙 계층.',
+          '[CPPA: 자동화 의사결정 기술에 관한 승인 규정 본문](https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf) — "중대한 결정"의 정의와 준수 시점.',
+          '업체 가격 페이지: [HubSpot](https://www.hubspot.com/pricing/marketing), [Salesforce](https://www.salesforce.com/marketing/pricing/), [Jasper](https://www.jasper.ai/pricing), [RunPod](https://www.runpod.io/pricing), [Lambda](https://lambda.com/pricing).',
         ],
       },
       faq: {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: '마케팅 콘텐츠가 AI로 생성되었다는 사실을 공개해야 하나요?', a: '관할권과 콘텐츠 유형에 따라 다릅니다. EU AI법 제50조는 EU에서 배포되는 합성 오디오, 이미지, 비디오, 텍스트 콘텐츠를 생성하는 AI 시스템에 투명성 의무를 도입하며, 미국 FTC는 기만적인 AI 지원 마케팅 관행에 관한 지침을 발표했습니다. 본 글은 법률 자문이 아닙니다—AI 생성 마케팅 콘텐츠를 게시하기 전에 귀사의 구체적인 시장과 콘텐츠 유형에 대한 최신 공개 요건을 법률 자문을 통해 확인하십시오.' },
-          { q: '오늘날 실제로 활발히 사용되는 주요 AI 마케팅 플랫폼은 무엇인가요?', a: 'HubSpot(AI 지원 콘텐츠 및 캠페인 도구), Salesforce Marketing Cloud(세분화 및 개인화를 위한 Einstein AI), Adobe(Experience Cloud/Creative Cloud 내 Firefly 생성 콘텐츠), Jasper(Brand Voice 기능을 갖춘 기업용 콘텐츠 생성), Persado(AI 기반 광고 카피 언어 최적화)는 모두 공개적으로 문서화된 AI 기능을 갖춘 실제 운영 중인 제품입니다. 제품 기능은 변경되므로 각 공급업체에 직접 최신 기능 범위를 확인하십시오.' },
-          { q: '셀프 호스팅형 로컬 LLM이 HubSpot이나 Salesforce Marketing Cloud를 대체할 수 있나요?', a: '아니요—본 가이드는 셀프 호스팅을 완전한 마케팅 플랫폼 대체재로 제시하지 않습니다. 이는 데이터를 서드파티 인프라 밖에 두거나 규모 확장 시 토큰당 비용을 낮추는 것이 가장 중요한 특정 워크플로, 즉 고객 세분화, 브랜드 보이스 콘텐츠 생성, 대규모 콘텐츠 제작을 위한 표적화된 대안입니다. 대부분의 기업은 하나를 다른 하나로 대체하기보다 두 경로를 함께 운영합니다.' },
+          { q: '마케팅 콘텐츠가 AI로 생성되었다는 사실을 공개해야 하나요?', a: '콘텐츠와 시장에 따라 다릅니다. EU AI법 제50조는 2026년 8월 2일부터 적용됩니다. 생성형 AI 제공자는 출력물에 기계 판독 가능한 표시를 해야 하고, 배포자는 딥페이크와 공익 사안을 대중에게 알리는 AI 생성 텍스트를 공개해야 합니다(예외 있음). 일반 광고 문구가 자동으로 해당되지는 않지만 합성 인물이나 장면은 해당될 수 있습니다. 미국에서는 FTC가 AI 생성물을 포함한 기만적 주장과 가짜 후기를 단속합니다. 이는 법률 자문이 아니므로 구체적 사안은 전문가에게 확인하십시오.' },
+          { q: '오늘날 실제로 활발히 사용되는 주요 AI 마케팅 플랫폼은 무엇인가요?', a: 'HubSpot(Breeze Assistant와 에이전트), Salesforce Marketing Cloud(Campaign Agent가 포함된 Marketing Cloud Next), Adobe(CX Enterprise의 GenStudio와 Firefly), Jasper(Brand Voice를 갖춘 콘텐츠 생성), Persado(문구 평가와 최적화), Jacquard(브랜드 문구 생성과 점검)는 모두 자사 사이트에 이러한 AI 기능을 설명합니다. 제품은 바뀌므로 현재 범위는 업체에 확인하십시오.' },
+          { q: '셀프 호스팅형 로컬 LLM이 HubSpot이나 Salesforce Marketing Cloud를 대체할 수 있나요?', a: '아니요—본 가이드는 셀프 호스팅을 완전한 마케팅 플랫폼 대체재로 제시하지 않습니다. 이는 데이터를 서드파티 인프라 밖에 두거나 규모 확장 시 토큰당 비용을 낮추는 것이 가장 중요한 특정 워크플로, 즉 고객 세분화, 브랜드 보이스 콘텐츠 생성, 대규모 콘텐츠 제작을 위한 표적화된 대안입니다. 하나를 다른 하나로 대체하기보다 두 경로를 함께 운영하는 편이 현실적인 경우가 많습니다.' },
           { q: '고객 세분화를 셀프 호스팅하면 자동으로 GDPR이나 CCPA를 충족하나요?', a: '아니요. 셀프 호스팅은 데이터 흐름도에서 서드파티 데이터 처리자 하나를 제거한다는 점에서 의미가 있지만, 그 자체로 모든 적용 의무를 충족하지는 않습니다—GDPR의 프로파일링 및 동의 규칙, CCPA/CPRA의 옵트아웃 권리는 세분화 모델이 어디에서 실행되든 동일하게 적용됩니다. 더 완전한 통제 항목은 전용 [GDPR 준수 로컬 RAG 가이드](/ko/power-local-llm/local-rag-for-private-business-data)를 참고하고, 구체적인 도입에 대해서는 법률 자문을 구하십시오.' },
           { q: 'AI 생성 광고 카피는 FTC 지침을 준수하나요?', a: '도구나 구성이 주장할 수 있는 포괄적인 컴플라이언스 상태는 존재하지 않습니다. FTC는 기만적인 AI 지원 마케팅 관행에 관한 지침을 발표했으며, 이는 상업용이든 셀프 호스팅이든 어떤 플랫폼이 AI 광고 콘텐츠를 생성했는지와 무관하게 적용됩니다. 대규모로 게시하기 전에 귀사의 구체적인 광고 콘텐츠와 시장에 대한 최신 FTC 지침 및 그 적용 여부를 법률 자문을 통해 확인하십시오.' },
           { q: '대규모 콘텐츠 생성에는 어느 정도 크기의 로컬 LLM이 필요한가요?', a: '이는 대체로 개방형 추론이 아니라 구조화된 생성 및 분류 작업이므로, vLLM과 같은 OpenAI 호환 엔드포인트를 통해 제공되는 약 70억~320억 파라미터 범위의 중형 모델이면 보통 충분합니다. 적절한 크기는 콘텐츠 양, 언어 커버리지, 동시성 요구사항에 따라 달라집니다—특정 모델과 하드웨어 구성을 확정하기 전에 대표성 있는 샘플로 시범 운영하십시오.' },
           { q: '로컬 LLM이 Jasper의 Brand Voice 같은 기능에 필적할 수 있나요?', a: '로컬 LLM은 브랜드 가이드라인과 과거 고성과 캠페인에 대한 검색 계층에 생성을 그라운딩하거나 프롬프트 기반 톤 지시를 통해 유사한 실질적 결과에 도달할 수 있지만, UI를 통해 구성하는 상업용 기능보다 더 많은 구축 작업이 필요합니다. 이는 기본 브랜드 자료가 서드파티 공급업체의 파이프라인에 두고 싶지 않을 만큼 민감할 때 특히 합리적인 선택입니다.' },
           { q: '본 가이드는 PromptQuorum의 브랜드 보이스 AI 글과 어떻게 다른가요?', a: '자매 가이드인 [브랜드 보이스 AI: 모델을 당신의 톤에 맞게 훈련시키는 방법](/ko/prompt-engineering/your-brand-voice-ai)은 톤 필러, 프롬프트 템플릿, 도구 비교 등 단일 기법에 초점을 맞춘 실전 안내서로, 개별 마케터와 브랜드 매니저를 대상으로 합니다. 본 글은 주요 플랫폼 대 셀프 호스팅 스택, 비교 경제성, 규제 환경이라는 기업 차원의 구매 결정을 다루며, CMO 조직과 IT 구매 담당자를 대상으로 합니다.' },
           { q: '고객 여정 자동화는 셀프 호스팅 방식으로 다룰 수 있나요?', a: '부분적으로 가능합니다. 고객 여정 자동화(트리거 기반 다단계 캠페인 시퀀싱)는 본 가이드의 사용 사례 맵에서 셀프 호스팅 적합도가 중간 수준입니다—오케스트레이션 로직 자체는 민감한 부분이 아니지만, 해당 여정에 입력되는 생성 콘텐츠나 세분화 결정은 민감할 수 있습니다. 대부분의 기업은 여정 오케스트레이션을 주요 플랫폼에 유지하고, 이를 뒷받침하는 콘텐츠 생성이나 세분화 구성요소만 셀프 호스팅합니다.' },
+          { q: '브랜드 안전 광고 문구에서 Jacquard와 Persado는 어떻게 다릅니까?', a: '둘 다 기업 채널용 마케팅 문구를 생성하거나 최적화합니다. Jacquard(구 Phrasee)는 이메일, SMS, 푸시, 인앱, 유료 소셜, 웹을 위한 성과·컴플라이언스·브랜드 규칙 에이전트와 팀 승인을 설명합니다. Persado는 예측한 고객 반응에 따른 평가와 최적화를 스튜디오, API, AI 어시스턴트 커넥터로 제공한다고 설명합니다. PromptQuorum은 두 제품을 테스트하지 않았으므로 과거 자사 캠페인으로 비교하십시오.' },
+          { q: 'AI를 단계적으로 추가할 수 있는 Salesforce Marketing Cloud 대안이 있습니까?', a: '있습니다. HubSpot은 자사 CRM 데이터 위에 AI 에이전트를 더하고, Jasper는 콘텐츠에만, Jacquard나 Persado는 문구에만 기존 발송 플랫폼과 함께 쓸 수 있습니다. 셀프 호스팅 모델은 광고 변형 같은 한 가지 워크플로를 맡을 수 있습니다. 계층을 추가하기 전에 기존 시스템 연동을 확인하십시오.' },
+          { q: '다국어 마케팅 콘텐츠에는 어떤 선택이 적합합니까?', a: 'Jasper는 Business 요금제에 번역 에이전트를 안내합니다. 셀프 호스팅은 대상 언어 지원을 명시한 모델을 고르고, 언어마다 품질이 다르므로 원어민이 각각 검토해야 합니다. PromptQuorum은 이들 제품이나 모델의 다국어 마케팅 품질을 테스트하지 않았습니다.' },
+          { q: '생성형 AI 마케팅 팀은 어떻게 구성해야 합니까?', a: '워크플로마다 책임자를 두고, 고객에게 전달되기 전에 승인하는 브랜드 검토자를 정하며, 개인정보를 쓰면 개인정보 담당자를 참여시키고, 셀프 호스팅할 때만 엔지니어를 더합니다. 승인 자산당 시간이나 비용처럼 워크플로별 지표 하나를 추적합니다.' },
+          { q: 'AI 답변 속 브랜드 노출을 모니터링하는 도구도 다룹니까?', a: '다루지 않습니다. AI 어시스턴트가 브랜드를 어떻게 설명하는지 추적하는 것은 여기서 비교한 콘텐츠·개인화 플랫폼과 별개의 분야입니다. 일부 업체에는 관련 기능이 있습니다. HubSpot은 AEO 도구(베타)를, Jasper는 Business 요금제의 GEO 에이전트를 안내합니다.' },
         ],
       },
       relatedReading: {
@@ -2621,7 +2972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'ko',
       datePublished: '2026-09-03',
-      dateModified: '2026-09-03',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',

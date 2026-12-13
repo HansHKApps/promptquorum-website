@@ -76,7 +76,7 @@ export const LEARNING_PATHS: LearningPath[] = [
     terms: [
       'RAG (Retrieval-Augmented Generation)',
       'Embedding model',
-      'Vector database',
+      'Vector store',
       'Document chunking',
       'Semantic search',
       'Hybrid retrieval',
@@ -218,16 +218,16 @@ export const LEARNING_PATHS: LearningPath[] = [
 // =============================================================================
 
 export const TRENDING_TERMS_2026: TrendingTerm[] = [
-  { rank: 1, term: 'Agentic RAG', reason: 'Agents that retrieve + reason autonomously are the dominant production AI pattern in 2026.' },
-  { rank: 2, term: 'LangGraph', reason: 'Stateful multi-agent orchestration framework adopted by most production teams.' },
+  { rank: 1, term: 'Agentic RAG', reason: 'Agents decide when and what to retrieve while they work through a task.' },
+  { rank: 2, term: 'LangGraph', reason: 'Framework for stateful agent and multi-agent workflows.' },
   { rank: 3, term: 'Context engineering', reason: 'What "prompt engineering" is called when managing multi-turn agents and memory.' },
-  { rank: 4, term: 'Extended thinking (Claude)', reason: 'Claude\'s configurable reasoning budget — replaces manual CoT for complex tasks.' },
-  { rank: 5, term: 'LLM-as-a-Judge', reason: 'Scalable eval method replacing human raters in most CI/CD AI testing pipelines.' },
-  { rank: 6, term: 'Grounding', reason: 'Mandatory for compliance-sensitive AI (finance, legal, medical) post-2025 regulations.' },
-  { rank: 7, term: 'MCP (Model Context Protocol)', reason: 'Anthropic-backed protocol for standardizing tool/resource access across agents.' },
-  { rank: 8, term: 'Prompt Injection', reason: 'Top security vulnerability for AI systems — most production teams now test for this.' },
-  { rank: 9, term: 'Vector database', reason: 'Core infrastructure component for every RAG and long-term memory implementation.' },
-  { rank: 10, term: 'Evals (evaluation suite)', reason: 'Production AI without evals is now considered engineering malpractice — industry standard.' },
+  { rank: 4, term: 'Extended thinking (Claude)', reason: 'Claude feature that lets the model reason before it answers.' },
+  { rank: 5, term: 'LLM-as-a-Judge', reason: 'Uses a model to score outputs, which scales beyond manual review; calibrate it against human judgments.' },
+  { rank: 6, term: 'Grounding', reason: 'Ties answers to real sources, which matters in finance, legal and medical work.' },
+  { rank: 7, term: 'MCP (Model Context Protocol)', reason: 'Open standard, introduced by Anthropic, for connecting AI applications to tools and data.' },
+  { rank: 8, term: 'Prompt Injection', reason: 'Listed as LLM01 in the OWASP Top 10 for LLM applications.' },
+  { rank: 9, term: 'Vector store', reason: 'Common infrastructure for RAG and long-term agent memory.' },
+  { rank: 10, term: 'Evals (evaluation suite)', reason: 'Repeatable tests are how teams notice when a prompt or model change breaks behaviour.' },
 ]
 
 // =============================================================================

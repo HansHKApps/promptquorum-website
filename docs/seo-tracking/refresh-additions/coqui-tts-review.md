@@ -1,0 +1,415 @@
+
+## 2026-12-13 (vs origin/main)
+- Coqui TTS is an open-source, local text-to-speech and voice-cloning toolkit descended from Mozilla\'s TTS project, originally built by the startup Coqui AI, which shut down its paid services in December 2023. The original repository, [coqui-ai/TTS](https://github.com/coqui-ai/TTS), has had no new co
+- **Coqui TTS is an open-source, local text-to-speech and voice-cloning toolkit, originally built by the startup Coqui AI, which shut down its paid services in December 2023.** The original repository, [coqui-ai/TTS](https://github.com/coqui-ai/TTS), has not been updated since February 2024. Install t
+- Coqui TTS is worth using if you want a flexible, local text-to-speech toolkit that supports multiple model architectures (VITS, Tacotron2, and the XTTS v2 voice-cloning model) with broad language coverage. It descends from Mozilla\'s TTS research project and was developed by the startup Coqui AI. Th
+- Coqui AI shut down its paid services in December 2023; the original coqui-ai/TTS repository has had no new commits since February 2024.
+- Latest package release: coqui-tts v0.28.0, published October 19, 2026, per PyPI.
+- Install Errors and How to Fix Them
+- Coqui TTS is an open-source, local text-to-speech and voice-cloning toolkit descended from Mozilla\'s TTS project, whose original company, Coqui AI, shut down its paid services in December 2023, leaving the original repository unmaintained since February 2024 — but an actively maintained community f
+- Coqui AI shut down its paid cloud services in December 2023; the original coqui-ai/TTS GitHub repository has had no new commits since February 2024.
+- Latest package release: coqui-tts v0.28.0, published October 19, 2026, per PyPI.
+- Install `coqui-tts` (the maintained fork), not the original `TTS` package name from the now-unmaintained coqui-ai/TTS repository, if you want a version that receives updates. See the Install and Run section below. Install PyTorch first, because it is no longer included automatically.
+- **Coqui TTS traces back to [Mozilla\'s TTS project](https://github.com/mozilla/TTS)**, a Mozilla research effort into open-source speech technology. After Mozilla cut back its speech research, several of its former engineers, including Eren Gölge, Kelly Davis, Josh Meyer, and Reuben Morais, founded 
+- **Coqui AI raised a $3.3 million seed round in March 2023** ([as listed by CB Insights](https://www.cbinsights.com/company/coqui/financials)) and offered both an open-source toolkit and paid cloud services, including hosted access to its voice-cloning model, XTTS. Its paid services went offline in D
+- **The original repository, [coqui-ai/TTS](https://github.com/coqui-ai/TTS), remains publicly available on GitHub** under its MPL-2.0 license, but has had no new commits since February 2024, and GitHub does not show it as formally archived — in practice, it receives no active development or bug fixes
+- **A community fork, [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS), continues development.** It is maintained under the [Idiap Research Institute](https://www.idiap.ch/), a Swiss research institute, and is published to PyPI under the package name `coqui-tts` (distinct from the original 
+- **Model training and fine-tuning.** Beyond running pretrained models, the toolkit includes training scripts and dataset-analysis utilities for building or fine-tuning a custom voice model.
+- **Voice-cloning models and voice conversion.** Per the documentation, YourTTS, XTTS, Tortoise and Bark can clone a voice from reference audio, and FreeVC, kNN-VC and OpenVoice convert a recording into another voice. Since 0.27.0, a cloned voice can be cached under a speaker ID and reused.
+- **Check each model\'s license.** The 1,100-plus language coverage comes from Meta\'s Fairseq MMS models, published under [CC-BY-NC 4.0](https://huggingface.co/facebook/mms-tts-deu), which does not allow commercial use.
+- **The `coqui-tts` package documents XTTS v2 usage directly**, with the model loaded as `TTS("tts_models/multilingual/multi-dataset/xtts_v2")`, since the toolkit is the primary supported way to run XTTS v2 outside of directly using the model weights through another inference stack. See PromptQuorum\'
+- Install PyTorch and torchaudio first: since coqui-tts 0.27.4, PyTorch is no longer installed automatically, and PyTorch 2.9 or newer also needs torchcodec. The project recommends uv in a virtual environment: `uv pip install torch torchaudio torchcodec --torch-backend=auto`, then `uv pip install coqu
+- Call `.to("cuda")` on the `TTS` object to run inference on an NVIDIA GPU, which helps with XTTS v2 in particular. The older `gpu=True` constructor argument is deprecated.
+- Install Errors and How to Fix Them
+- Most first-run errors with coqui-tts come from the package split or from PyTorch, which you now install yourself.
+- **Coqpit fork error.** If you see `coqui-tts switched to a forked version of Coqpit, but you still have the original package installed`, an old `coqpit` package conflicts with the fork. Run `pip uninstall coqpit` → `pip install coqpit-config`, or start in a fresh virtual environment.
+- **PyTorch or torchaudio missing.** Install both with the official PyTorch instructions for your CPU, CUDA or ROCm setup before importing `TTS`.
+- **torchcodec error.** With PyTorch 2.9 or newer, install `torchcodec` as well.
+- **Old `TTS` package will not install.** The last `TTS` release, 0.22.0, supports Python below 3.12. Install `coqui-tts` instead.
+- **No local Python setup.** The project publishes Docker images: `ghcr.io/idiap/coqui-tts-cpu` for CPU and `ghcr.io/idiap/coqui-tts` for NVIDIA GPUs.
+- **The XTTS v2 model is licensed separately, under the Coqui Public Model License (CPML), which is non-commercial** — this applies to the model weights and their generated audio outputs, not to the Coqui TTS toolkit code that runs them. See PromptQuorum\'s [XTTS v2 review](/power-local-llm/xtts-v2-re
+- **Building on the original, unmaintained repository.** If you `pip install TTS` (the original package name) rather than `pip install coqui-tts` (the maintained fork), you are building on code that has received no updates since February 2024 — check which package a tutorial or dependency actually ref
+- **Cloning a voice without permission.** The project documentation says voice cloning must not be used to impersonate people without their consent or to deceive. Ask the speaker first; laws on voice and likeness differ by country. This is not legal advice.
+- [XTTS v2](/power-local-llm/xtts-v2-review)
+- English-focused TTS research model with reference-speaker support
+- The original coqui-ai/TTS repository is not actively maintained — it has had no new commits since February 2024, after the company Coqui AI shut down its paid services in December 2023. An actively maintained community fork, idiap/coqui-ai-TTS, continues development under the Idiap Research Institut
+- TTS is the original PyPI package name, tied to the unmaintained coqui-ai/TTS repository with no updates since February 2024. coqui-tts is the actively maintained fork\'s package name, published from the idiap/coqui-ai-TTS repository under the Idiap Research Institute, with regular releases including
+- Coqui AI, the company behind Coqui TTS, ended its paid hosted services in December 2023 and announced its shutdown in early January 2024. Press reports point to funding and monetization difficulties. The open-source toolkit remained available, and development continued on a community fork.
+- The latest release of the actively maintained coqui-tts package is v0.28.0, published October 19, 2026, per its PyPI listing. The fork\'s repository was last updated on December 10, 2026.
+- Which languages does Coqui TTS support?
+- XTTS v2, run through coqui-tts, supports 17 languages: en, es, fr, de, it, pt, pl, tr, ru, nl, cs, ar, zh-cn, ja, hu, ko, hi. Set the code with the `language` argument. Single-language models also exist, for example `tts_models/de/thorsten/tacotron2-DDC` for German. PromptQuorum has not tested outpu
+- How do I download Coqui TTS?
+- The project ships Coqui TTS as a Python package and Docker images, not as a desktop installer. Install PyTorch and torchaudio, then run `pip install coqui-tts`, or pull `ghcr.io/idiap/coqui-tts-cpu`. Model files download when you first use a model.
+- How do I fix the "switched to a forked version of Coqpit" error?
+- It means the original `coqpit` package is still installed next to the fork. Run `pip uninstall coqpit` → `pip install coqpit-config`, or create a fresh virtual environment and install coqui-tts there.
+- Coqui TTS is a genuinely useful case study in what happens to open-source infrastructure after the company behind it shuts down: the original repository went quiet in February 2024, but the software did not disappear — a research institute picked up maintenance, renamed the package, and kept shippin
+- [coqui-tts installation documentation](https://coqui-tts.readthedocs.io/en/latest/installation.html)
+- [Josh Meyer: Coqui shutdown announcement](https://x.com/_josh_meyer_/status/1742522906041635166)
+- [CB Insights: Coqui funding](https://www.cbinsights.com/company/coqui/financials)
+- [Meta MMS German model card (CC-BY-NC 4.0)](https://huggingface.co/facebook/mms-tts-deu)
+- [XTTS v2 Review](/power-local-llm/xtts-v2-review) — a full breakdown of the voice-cloning model this toolkit can run.
+- Coqui TTS ist ein Open-Source-Toolkit für lokale Sprachsynthese und Voice-Cloning, das von Mozillas TTS-Projekt abstammt und ursprünglich vom Start-up Coqui AI entwickelt wurde, das seine kostenpflichtigen Dienste im Dezember 2023 einstellte. Das ursprüngliche Repository, [coqui-ai/TTS](https://gith
+- **Coqui TTS ist ein Open-Source-Toolkit für lokale Sprachsynthese und Voice-Cloning, ursprünglich vom Start-up Coqui AI entwickelt, das seine kostenpflichtigen Dienste im Dezember 2023 einstellte.** Das ursprüngliche Repository, [coqui-ai/TTS](https://github.com/coqui-ai/TTS), wurde seit Februar 202
+- Coqui TTS lohnt sich, wenn Sie ein flexibles, lokales Text-zu-Sprache-Toolkit wollen, das mehrere Modellarchitekturen unterstützt (VITS, Tacotron2 und das Voice-Cloning-Modell XTTS v2) mit breiter Sprachabdeckung. Es stammt von Mozillas TTS-Forschungsprojekt ab und wurde vom Start-up Coqui AI entwic
+- Coqui AI stellte seine kostenpflichtigen Dienste im Dezember 2023 ein; das ursprüngliche coqui-ai/TTS-Repository hat seit Februar 2024 keine neuen Commits mehr erhalten.
+- Aktuelles Paket-Release: coqui-tts v0.28.0, veröffentlicht am 19. Oktober 2026, laut PyPI.
+- Installationsfehler und ihre Behebung
+- Coqui TTS ist ein Open-Source-Toolkit für lokale Sprachsynthese und Voice-Cloning, das von Mozillas TTS-Projekt abstammt; das ursprüngliche Unternehmen, Coqui AI, stellte seine kostenpflichtigen Dienste im Dezember 2023 ein, wodurch das ursprüngliche Repository seit Februar 2024 ungepflegt ist — doc
+- Coqui AI stellte seine kostenpflichtigen Cloud-Dienste im Dezember 2023 ein; das ursprüngliche GitHub-Repository coqui-ai/TTS hat seit Februar 2024 keine neuen Commits mehr erhalten.
+- Aktuelles Paket-Release: coqui-tts v0.28.0, veröffentlicht am 19. Oktober 2026, laut PyPI.
+- Installieren Sie `coqui-tts` (den gepflegten Fork), nicht den ursprünglichen Paketnamen `TTS` aus dem inzwischen ungepflegten coqui-ai/TTS-Repository, wenn Sie eine Version wollen, die Updates erhält. Siehe Abschnitt „Installieren und ausführen" unten. Installieren Sie zuerst PyTorch, denn es wird n
+- **Coqui TTS geht auf [Mozillas TTS-Projekt](https://github.com/mozilla/TTS) zurück**, ein Mozilla-Forschungsprojekt zu Open-Source-Sprachtechnologie. Nachdem Mozilla seine Sprachforschung zurückgefahren hatte, gründeten mehrere ehemalige Ingenieure, darunter Eren Gölge, Kelly Davis, Josh Meyer und R
+- **Coqui AI sammelte im März 2023 eine Seed-Finanzierung von 3,3 Millionen US-Dollar ein** ([laut CB Insights](https://www.cbinsights.com/company/coqui/financials)) und bot ein Open-Source-Toolkit sowie kostenpflichtige Cloud-Dienste an, darunter gehosteten Zugang zum Voice-Cloning-Modell XTTS. Die k
+- **Das ursprüngliche Repository, [coqui-ai/TTS](https://github.com/coqui-ai/TTS), bleibt auf GitHub öffentlich verfügbar** unter seiner MPL-2.0-Lizenz, hat aber seit Februar 2024 keine neuen Commits mehr erhalten, und GitHub zeigt es nicht als formal archiviert an — in der Praxis erhält es keine akti
+- **Ein Community-Fork, [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS), führt die Entwicklung fort.** Er wird vom [Idiap Research Institute](https://www.idiap.ch/), einem Schweizer Forschungsinstitut, gepflegt und auf PyPI unter dem Paketnamen `coqui-tts` veröffentlicht (getrennt vom ursp
+- **Modelltraining und Fine-Tuning.** Über das Ausführen vortrainierter Modelle hinaus enthält das Toolkit Trainingsskripte und Werkzeuge zur Datensatzanalyse, um ein eigenes Stimmmodell zu erstellen oder feinabzustimmen.
+- **Cloning-Modelle und Stimmkonvertierung.** Laut Dokumentation können YourTTS, XTTS, Tortoise und Bark eine Stimme aus Referenzaudio klonen; FreeVC, kNN-VC und OpenVoice wandeln eine Aufnahme in eine andere Stimme um. Seit 0.27.0 lässt sich eine geklonte Stimme unter einer Sprecher-ID zwischenspeich
+- **Lizenz jedes Modells prüfen.** Die Abdeckung von über 1.100 Sprachen stammt von Metas Fairseq-MMS-Modellen unter [CC-BY-NC 4.0](https://huggingface.co/facebook/mms-tts-deu), die keine kommerzielle Nutzung erlaubt.
+- **Das `coqui-tts`-Paket dokumentiert die XTTS-v2-Nutzung direkt**, mit dem Modell geladen als `TTS("tts_models/multilingual/multi-dataset/xtts_v2")`, da das Toolkit der primäre unterstützte Weg ist, XTTS v2 auszuführen, außer die Modellgewichte direkt über einen anderen Inferenz-Stack zu verwenden. 
+- Installieren Sie zuerst PyTorch und torchaudio: Seit coqui-tts 0.27.4 wird PyTorch nicht mehr automatisch mitinstalliert, und ab PyTorch 2.9 ist zusätzlich torchcodec nötig. Das Projekt empfiehlt uv in einer virtuellen Umgebung: `uv pip install torch torchaudio torchcodec --torch-backend=auto`, dana
+- Rufen Sie `.to("cuda")` auf dem `TTS`-Objekt auf, um die Inferenz auf einer NVIDIA-GPU auszuführen, was besonders bei XTTS v2 hilft. Das ältere Konstruktor-Argument `gpu=True` ist veraltet.
+- Installationsfehler und ihre Behebung
+- Die meisten Fehler beim ersten Start von coqui-tts entstehen durch die Paketaufteilung oder durch PyTorch, das Sie nun selbst installieren.
+- **Coqpit-Fork-Fehler.** Erscheint `coqui-tts switched to a forked version of Coqpit, but you still have the original package installed`, kollidiert ein altes `coqpit`-Paket mit dem Fork. Führen Sie `pip uninstall coqpit` → `pip install coqpit-config` aus oder beginnen Sie mit einer neuen virtuellen 
+- **PyTorch oder torchaudio fehlt.** Installieren Sie beide nach der offiziellen PyTorch-Anleitung für CPU, CUDA oder ROCm, bevor Sie `TTS` importieren.
+- **torchcodec-Fehler.** Ab PyTorch 2.9 installieren Sie zusätzlich `torchcodec`.
+- **Altes `TTS`-Paket lässt sich nicht installieren.** Das letzte `TTS`-Release 0.22.0 unterstützt nur Python unter 3.12. Installieren Sie stattdessen `coqui-tts`.
+- **Ohne lokale Python-Einrichtung.** Das Projekt veröffentlicht Docker-Images: `ghcr.io/idiap/coqui-tts-cpu` für CPU und `ghcr.io/idiap/coqui-tts` für NVIDIA-GPUs.
+- **Das XTTS-v2-Modell ist separat lizenziert, unter der Coqui Public Model License (CPML), die nicht-kommerziell ist** — dies gilt für die Modellgewichte und deren generierte Audio-Ausgaben, nicht für den Coqui-TTS-Toolkit-Code, der sie ausführt. Siehe PromptQuorums [XTTS-v2-Test](/de/power-local-llm
+- **Aufbau auf dem ursprünglichen, ungepflegten Repository.** Wenn Sie `pip install TTS` (den ursprünglichen Paketnamen) statt `pip install coqui-tts` (den gepflegten Fork) ausführen, bauen Sie auf Code auf, der seit Februar 2024 keine Updates erhalten hat — prüfen Sie, welches Paket ein Tutorial oder
+- **Stimmen ohne Erlaubnis klonen.** Laut Projektdokumentation darf Voice-Cloning nicht dazu dienen, Personen ohne Einwilligung nachzuahmen oder zu täuschen. Fragen Sie die betreffende Person vorher; das Recht an Stimme und Persönlichkeit ist je nach Land verschieden. Dies ist keine Rechtsberatung.
+- [XTTS v2](/de/power-local-llm/xtts-v2-review)
+- Auf Englisch ausgerichtetes TTS-Forschungsmodell mit Referenzsprecher
+- Das ursprüngliche coqui-ai/TTS-Repository wird nicht mehr aktiv gepflegt — es hat seit Februar 2024 keine neuen Commits mehr erhalten, nachdem das Unternehmen Coqui AI im Dezember 2023 seine kostenpflichtigen Dienste einstellte. Ein aktiv gepflegter Community-Fork, idiap/coqui-ai-TTS, führt die Entw
+- TTS ist der ursprüngliche PyPI-Paketname, gebunden an das ungepflegte coqui-ai/TTS-Repository ohne Updates seit Februar 2024. coqui-tts ist der Paketname des aktiv gepflegten Forks, veröffentlicht aus dem idiap/coqui-ai-TTS-Repository unter dem Idiap Research Institute, mit regelmäßigen Releases bis
+- Coqui AI, das Unternehmen hinter Coqui TTS, stellte seine kostenpflichtigen gehosteten Dienste im Dezember 2023 ein und gab Anfang Januar 2024 sein Ende bekannt. Presseberichte verweisen auf Probleme bei Finanzierung und Monetarisierung. Das Open-Source-Toolkit blieb verfügbar, die Entwicklung ging 
+- Das aktuellste Release des aktiv gepflegten coqui-tts-Pakets ist v0.28.0, veröffentlicht am 19. Oktober 2026, laut PyPI-Eintrag. Das Repository des Forks wurde zuletzt am 10. Dezember 2026 aktualisiert.
+- Ja. XTTS v2, ausgeführt über coqui-tts, unterstützt 17 Sprachen, darunter Deutsch: en, es, fr, de, it, pt, pl, tr, ru, nl, cs, ar, zh-cn, ja, hu, ko, hi. Den Code setzen Sie mit dem Argument `language="de"`. Außerdem gibt es einsprachige Modelle wie `tts_models/de/thorsten/tacotron2-DDC`. PromptQuor
+- Wie lade ich Coqui TTS herunter?
+- Das Projekt liefert Coqui TTS als Python-Paket und als Docker-Images aus, nicht als Desktop-Installer. Installieren Sie PyTorch und torchaudio und dann `pip install coqui-tts`, oder laden Sie `ghcr.io/idiap/coqui-tts-cpu`. Modelldateien werden bei der ersten Nutzung heruntergeladen.
+- Wie behebe ich den Fehler „switched to a forked version of Coqpit“?
+- Er bedeutet, dass das ursprüngliche Paket `coqpit` noch neben dem Fork installiert ist. Führen Sie `pip uninstall coqpit` → `pip install coqpit-config` aus oder legen Sie eine neue virtuelle Umgebung an und installieren Sie coqui-tts dort.
+- Coqui TTS ist eine wirklich nützliche Fallstudie darüber, was mit Open-Source-Infrastruktur passiert, nachdem das dahinterstehende Unternehmen schließt: Das ursprüngliche Repository verstummte im Februar 2024, doch die Software verschwand nicht — ein Forschungsinstitut übernahm die Pflege, benannte 
+- [Installationsdokumentation von coqui-tts](https://coqui-tts.readthedocs.io/en/latest/installation.html)
+- [Josh Meyer: Ankündigung zum Ende von Coqui](https://x.com/_josh_meyer_/status/1742522906041635166)
+- [CB Insights: Finanzierung von Coqui](https://www.cbinsights.com/company/coqui/financials)
+- [Modellkarte Meta MMS Deutsch (CC-BY-NC 4.0)](https://huggingface.co/facebook/mms-tts-deu)
+- [XTTS-v2-Test](/de/power-local-llm/xtts-v2-review) — eine vollständige Aufschlüsselung des Voice-Cloning-Modells, das dieses Toolkit ausführen kann.
+- Coqui TTS est un kit open source de synthèse vocale et de clonage de voix en local, descendant du projet TTS de Mozilla, créé à l\'origine par la start-up Coqui AI, qui a fermé ses services payants en décembre 2023. Le dépôt d\'origine, [coqui-ai/TTS](https://github.com/coqui-ai/TTS), n\'a reçu aucu
+- **Coqui TTS est un kit open source de synthèse vocale et de clonage de voix en local, créé à l\'origine par la start-up Coqui AI, qui a fermé ses services payants en décembre 2023.** Le dépôt d\'origine, [coqui-ai/TTS](https://github.com/coqui-ai/TTS), n\'a pas été mis à jour depuis février 2024. In
+- Coqui TTS vaut le détour si vous voulez un kit de synthèse vocale local flexible qui prend en charge plusieurs architectures de modèles (VITS, Tacotron2 et le modèle de clonage vocal XTTS v2) avec une large couverture linguistique. Il descend du projet de recherche TTS de Mozilla et a été développé 
+- Coqui AI a fermé ses services payants en décembre 2023 ; le dépôt d\'origine coqui-ai/TTS n\'a reçu aucun nouveau commit depuis février 2024.
+- Dernière version du package : coqui-tts v0.28.0, publiée le 19 octobre 2026, selon PyPI.
+- Erreurs d\'installation et solutions
+- Coqui TTS est un kit open source de synthèse vocale et de clonage de voix en local, descendant du projet TTS de Mozilla, dont l\'entreprise d\'origine, Coqui AI, a fermé ses services payants en décembre 2023, laissant le dépôt d\'origine sans maintenance depuis février 2024 — mais un fork communauta
+- Coqui AI a fermé ses services cloud payants en décembre 2023 ; le dépôt GitHub d\'origine coqui-ai/TTS n\'a reçu aucun nouveau commit depuis février 2024.
+- Dernière version du package : coqui-tts v0.28.0, publiée le 19 octobre 2026, selon PyPI.
+- Installez `coqui-tts` (le fork maintenu), pas l\'ancien nom de package `TTS` du dépôt coqui-ai/TTS désormais sans maintenance, si vous voulez une version qui reçoit des mises à jour. Voir la section Installer et exécuter ci-dessous. Installez d\'abord PyTorch, car il n\'est plus inclus automatiqueme
+- **Coqui TTS remonte au [projet TTS de Mozilla](https://github.com/mozilla/TTS)**, un projet de recherche de Mozilla sur la technologie vocale open source. Après la réduction des recherches vocales de Mozilla, plusieurs anciens ingénieurs, dont Eren Gölge, Kelly Davis, Josh Meyer et Reuben Morais, on
+- **Coqui AI a levé 3,3 millions de dollars en amorçage en mars 2023** ([selon CB Insights](https://www.cbinsights.com/company/coqui/financials)) et proposait un kit open source et des services cloud payants, dont un accès hébergé au modèle de clonage vocal XTTS. Ses services payants ont été mis hors 
+- **Le dépôt d\'origine, [coqui-ai/TTS](https://github.com/coqui-ai/TTS), reste publiquement disponible sur GitHub** sous sa licence MPL-2.0, mais n\'a reçu aucun nouveau commit depuis février 2024, et GitHub ne l\'affiche pas comme formellement archivé — en pratique, il ne reçoit aucun développement 
+- **Un fork communautaire, [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS), poursuit le développement.** Il est maintenu par l\'[Institut de recherche Idiap](https://www.idiap.ch/), un institut de recherche suisse, et publié sur PyPI sous le nom de package `coqui-tts` (distinct du nom de p
+- **Entraînement et fine-tuning.** Au-delà des modèles préentraînés, le kit inclut des scripts d\'entraînement et des outils d\'analyse de jeux de données pour créer ou affiner un modèle de voix personnalisé.
+- **Modèles de clonage et conversion de voix.** Selon la documentation, YourTTS, XTTS, Tortoise et Bark peuvent cloner une voix à partir d\'un audio de référence ; FreeVC, kNN-VC et OpenVoice convertissent un enregistrement dans une autre voix. Depuis la 0.27.0, une voix clonée peut être mise en cache
+- **Vérifiez la licence de chaque modèle.** La couverture de plus de 1 100 langues vient des modèles Fairseq MMS de Meta, sous [CC-BY-NC 4.0](https://huggingface.co/facebook/mms-tts-deu), qui interdit l\'usage commercial.
+- **Le package `coqui-tts` documente directement l\'utilisation de XTTS v2**, le modèle étant chargé comme `TTS("tts_models/multilingual/multi-dataset/xtts_v2")`, car le kit est le principal moyen pris en charge pour exécuter XTTS v2 en dehors d\'une utilisation directe des poids du modèle via une aut
+- Installez d\'abord PyTorch et torchaudio : depuis coqui-tts 0.27.4, PyTorch n\'est plus installé automatiquement, et à partir de PyTorch 2.9 il faut aussi torchcodec. Le projet recommande uv dans un environnement virtuel : `uv pip install torch torchaudio torchcodec --torch-backend=auto`, puis `uv p
+- Appelez `.to("cuda")` sur l\'objet `TTS` pour exécuter l\'inférence sur un GPU NVIDIA, ce qui aide surtout XTTS v2. L\'ancien argument `gpu=True` du constructeur est obsolète.
+- Erreurs d\'installation et solutions
+- La plupart des erreurs au premier lancement de coqui-tts viennent de la séparation des packages ou de PyTorch, à installer désormais vous-même.
+- **Erreur du fork Coqpit.** Si vous voyez `coqui-tts switched to a forked version of Coqpit, but you still have the original package installed`, un ancien package `coqpit` entre en conflit avec le fork. Exécutez `pip uninstall coqpit` → `pip install coqpit-config`, ou repartez d\'un environnement vir
+- **PyTorch ou torchaudio manquant.** Installez les deux selon les instructions officielles de PyTorch (CPU, CUDA ou ROCm) avant d\'importer `TTS`.
+- **Erreur torchcodec.** Avec PyTorch 2.9 ou plus récent, installez aussi `torchcodec`.
+- **L\'ancien package `TTS` ne s\'installe pas.** La dernière version, `TTS` 0.22.0, exige Python antérieur à 3.12. Installez plutôt `coqui-tts`.
+- **Sans installation Python locale.** Le projet publie des images Docker : `ghcr.io/idiap/coqui-tts-cpu` pour CPU et `ghcr.io/idiap/coqui-tts` pour les GPU NVIDIA.
+- **Le modèle XTTS v2 est sous licence distincte, la Coqui Public Model License (CPML), non commerciale** — cela s\'applique aux poids du modèle et à leurs sorties audio générées, pas au code du kit Coqui TTS qui les exécute. Voir l\'[avis XTTS v2](/fr/power-local-llm/xtts-v2-review) de PromptQuorum p
+- **Construire sur le dépôt d\'origine non maintenu.** Si vous exécutez `pip install TTS` (l\'ancien nom de package) plutôt que `pip install coqui-tts` (le fork maintenu), vous construisez sur du code qui n\'a reçu aucune mise à jour depuis février 2024 — vérifiez quel package un tutoriel ou une dépen
+- **Cloner une voix sans autorisation.** La documentation du projet indique que le clonage vocal ne doit pas servir à usurper l\'identité d\'une personne sans son consentement ni à tromper. Demandez d\'abord son accord ; le droit à la voix varie selon les pays. Ceci n\'est pas un conseil juridique.
+- [XTTS v2](/fr/power-local-llm/xtts-v2-review)
+- Modèle TTS de recherche centré sur l\'anglais, avec voix de référence
+- Le dépôt d\'origine coqui-ai/TTS n\'est plus activement maintenu — il n\'a reçu aucun nouveau commit depuis février 2024, après que l\'entreprise Coqui AI a fermé ses services payants en décembre 2023. Un fork communautaire activement maintenu, idiap/coqui-ai-TTS, poursuit le développement sous l\'I
+- TTS est le nom de package PyPI d\'origine, lié au dépôt coqui-ai/TTS non maintenu sans mise à jour depuis février 2024. coqui-tts est le nom de package du fork activement maintenu, publié depuis le dépôt idiap/coqui-ai-TTS sous l\'Institut de recherche Idiap, avec des versions régulières incluant v0
+- Coqui AI, l\'entreprise derrière Coqui TTS, a mis fin à ses services hébergés payants en décembre 2023 et annoncé sa fermeture début janvier 2024. La presse évoque des difficultés de financement et de monétisation. Le kit open source est resté disponible et le développement s\'est poursuivi sur un f
+- La dernière version du package coqui-tts activement maintenu est v0.28.0, publiée le 19 octobre 2026, selon son entrée PyPI. Le dépôt du fork a été mis à jour pour la dernière fois le 10 décembre 2026.
+- Coqui TTS fonctionne-t-il en français ?
+- Oui. XTTS v2, exécuté via coqui-tts, prend en charge 17 langues dont le français : en, es, fr, de, it, pt, pl, tr, ru, nl, cs, ar, zh-cn, ja, hu, ko, hi. Indiquez `language="fr"`. Il existe aussi des modèles monolingues. PromptQuorum n\'a pas testé la qualité de sortie par langue.
+- Comment télécharger Coqui TTS ?
+- Le projet distribue Coqui TTS sous forme de package Python et d\'images Docker, pas d\'installateur de bureau. Installez PyTorch et torchaudio, puis `pip install coqui-tts`, ou récupérez `ghcr.io/idiap/coqui-tts-cpu`. Les fichiers de modèle se téléchargent à la première utilisation.
+- Comment corriger l\'erreur « switched to a forked version of Coqpit » ?
+- Elle signifie que le package `coqpit` d\'origine est encore installé à côté du fork. Exécutez `pip uninstall coqpit` → `pip install coqpit-config`, ou créez un environnement virtuel neuf et installez-y coqui-tts.
+- Coqui TTS est une étude de cas réellement utile sur ce qui arrive à une infrastructure open source après la fermeture de l\'entreprise qui la porte : le dépôt d\'origine s\'est tu en février 2024, mais le logiciel n\'a pas disparu — un institut de recherche a repris la maintenance, renommé le packag
+- [Documentation d\'installation de coqui-tts](https://coqui-tts.readthedocs.io/en/latest/installation.html)
+- [Josh Meyer : annonce de la fermeture de Coqui](https://x.com/_josh_meyer_/status/1742522906041635166)
+- [CB Insights : financement de Coqui](https://www.cbinsights.com/company/coqui/financials)
+- [Fiche du modèle allemand Meta MMS (CC-BY-NC 4.0)](https://huggingface.co/facebook/mms-tts-deu)
+- [Avis XTTS v2](/fr/power-local-llm/xtts-v2-review) — une analyse complète du modèle de clonage vocal que ce kit peut exécuter.
+- Coqui TTS es un kit de código abierto para síntesis de voz y clonación de voz local, descendiente del proyecto TTS de Mozilla, creado originalmente por la startup Coqui AI, que cerró sus servicios de pago en diciembre de 2023. El repositorio original, [coqui-ai/TTS](https://github.com/coqui-ai/TTS),
+- **Coqui TTS es un kit de código abierto de síntesis de voz y clonación de voz local, creado originalmente por la startup Coqui AI, que cerró sus servicios de pago en diciembre de 2023.** El repositorio original, [coqui-ai/TTS](https://github.com/coqui-ai/TTS), no se ha actualizado desde febrero de 2
+- Coqui TTS vale la pena si quieres un kit de síntesis de voz local flexible que soporte varias arquitecturas de modelo (VITS, Tacotron2 y el modelo de clonación de voz XTTS v2) con amplia cobertura de idiomas. Desciende del proyecto de investigación TTS de Mozilla y fue desarrollado por la startup Co
+- Coqui AI cerró sus servicios de pago en diciembre de 2023; el repositorio original coqui-ai/TTS no ha recibido nuevos commits desde febrero de 2024.
+- Última versión del paquete: coqui-tts v0.28.0, publicada el 19 de octubre de 2026, según PyPI.
+- Errores de instalación y cómo resolverlos
+- Coqui TTS es un kit de código abierto de síntesis de voz y clonación de voz local descendiente del proyecto TTS de Mozilla, cuya empresa original, Coqui AI, cerró sus servicios de pago en diciembre de 2023, dejando el repositorio original sin mantenimiento desde febrero de 2024 — pero un fork comuni
+- Coqui AI cerró sus servicios de nube de pago en diciembre de 2023; el repositorio original de GitHub coqui-ai/TTS no ha recibido nuevos commits desde febrero de 2024.
+- Última versión del paquete: coqui-tts v0.28.0, publicada el 19 de octubre de 2026, según PyPI.
+- Instala `coqui-tts` (el fork mantenido), no el nombre de paquete original `TTS` del repositorio coqui-ai/TTS ahora sin mantenimiento, si quieres una versión que reciba actualizaciones. Ver la sección Instalar y ejecutar más abajo. Instala primero PyTorch, porque ya no se incluye automáticamente.
+- **Coqui TTS se remonta al [proyecto TTS de Mozilla](https://github.com/mozilla/TTS)**, una investigación de Mozilla sobre tecnología de voz de código abierto. Cuando Mozilla redujo su investigación de voz, varios de sus antiguos ingenieros, entre ellos Eren Gölge, Kelly Davis, Josh Meyer y Reuben Mo
+- **Coqui AI recaudó 3,3 millones de dólares en una ronda semilla en marzo de 2023** ([según CB Insights](https://www.cbinsights.com/company/coqui/financials)) y ofrecía un kit de código abierto y servicios de nube de pago, incluido el acceso alojado a su modelo de clonación de voz XTTS. Sus servicios
+- **El repositorio original, [coqui-ai/TTS](https://github.com/coqui-ai/TTS), permanece públicamente disponible en GitHub** bajo su licencia MPL-2.0, pero no ha recibido nuevos commits desde febrero de 2024, y GitHub no lo muestra como formalmente archivado — en la práctica, no recibe desarrollo activ
+- **Un fork comunitario, [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS), continúa el desarrollo.** Está mantenido por el [Instituto de Investigación Idiap](https://www.idiap.ch/), un instituto de investigación suizo, y se publica en PyPI bajo el nombre de paquete `coqui-tts` (distinto del
+- **Entrenamiento y ajuste fino.** Además de ejecutar modelos preentrenados, el kit incluye scripts de entrenamiento y utilidades de análisis de datos para crear o ajustar un modelo de voz propio.
+- **Modelos de clonación y conversión de voz.** Según la documentación, YourTTS, XTTS, Tortoise y Bark pueden clonar una voz a partir de audio de referencia; FreeVC, kNN-VC y OpenVoice convierten una grabación a otra voz. Desde la 0.27.0, una voz clonada puede guardarse en caché con un identificador d
+- **Revisa la licencia de cada modelo.** La cobertura de más de 1.100 idiomas procede de los modelos Fairseq MMS de Meta, con licencia [CC-BY-NC 4.0](https://huggingface.co/facebook/mms-tts-deu), que no permite el uso comercial.
+- **El paquete `coqui-tts` documenta directamente el uso de XTTS v2**, con el modelo cargado como `TTS("tts_models/multilingual/multi-dataset/xtts_v2")`, ya que el kit es la vía principal soportada para ejecutar XTTS v2 fuera de usar directamente los pesos del modelo mediante otro stack de inferencia.
+- Instala primero PyTorch y torchaudio: desde coqui-tts 0.27.4, PyTorch ya no se instala automáticamente, y con PyTorch 2.9 o posterior también hace falta torchcodec. El proyecto recomienda uv en un entorno virtual: `uv pip install torch torchaudio torchcodec --torch-backend=auto` y después `uv pip in
+- Llama a `.to("cuda")` sobre el objeto `TTS` para ejecutar la inferencia en una GPU NVIDIA, algo que ayuda sobre todo con XTTS v2. El antiguo argumento `gpu=True` del constructor está obsoleto.
+- Errores de instalación y cómo resolverlos
+- La mayoría de los errores al empezar con coqui-tts vienen de la división de paquetes o de PyTorch, que ahora instalas tú.
+- **Error del fork de Coqpit.** Si ves `coqui-tts switched to a forked version of Coqpit, but you still have the original package installed`, un paquete `coqpit` antiguo choca con el fork. Ejecuta `pip uninstall coqpit` → `pip install coqpit-config` o empieza con un entorno virtual nuevo.
+- **Falta PyTorch o torchaudio.** Instala ambos con las instrucciones oficiales de PyTorch (CPU, CUDA o ROCm) antes de importar `TTS`.
+- **Error de torchcodec.** Con PyTorch 2.9 o posterior, instala también `torchcodec`.
+- **El paquete `TTS` antiguo no se instala.** La última versión, `TTS` 0.22.0, requiere Python anterior a 3.12. Instala `coqui-tts`.
+- **Sin instalar Python.** El proyecto publica imágenes Docker: `ghcr.io/idiap/coqui-tts-cpu` para CPU y `ghcr.io/idiap/coqui-tts` para GPU NVIDIA.
+- **El modelo XTTS v2 tiene licencia separada, bajo la Coqui Public Model License (CPML), que es no comercial** — esto se aplica a los pesos del modelo y sus salidas de audio generadas, no al código del kit Coqui TTS que los ejecuta. Ver el [análisis de XTTS v2](/es/power-local-llm/xtts-v2-review) de 
+- **Construir sobre el repositorio original sin mantenimiento.** Si ejecutas `pip install TTS` (el nombre de paquete original) en lugar de `pip install coqui-tts` (el fork mantenido), estás construyendo sobre código que no ha recibido actualizaciones desde febrero de 2024 — comprueba qué paquete refer
+- **Clonar una voz sin permiso.** La documentación del proyecto indica que la clonación de voz no debe usarse para suplantar a nadie sin su consentimiento ni para engañar. Pide permiso antes; el derecho sobre la voz varía según el país. Esto no es asesoramiento legal.
+- [XTTS v2](/es/power-local-llm/xtts-v2-review)
+- Modelo TTS de investigación centrado en inglés, con voz de referencia
+- El repositorio original coqui-ai/TTS ya no se mantiene activamente — no ha recibido nuevos commits desde febrero de 2024, tras el cierre de los servicios de pago de la empresa Coqui AI en diciembre de 2023. Un fork comunitario activamente mantenido, idiap/coqui-ai-TTS, continúa el desarrollo bajo el
+- TTS es el nombre de paquete original de PyPI, ligado al repositorio coqui-ai/TTS sin mantenimiento y sin actualizaciones desde febrero de 2024. coqui-tts es el nombre de paquete del fork activamente mantenido, publicado desde el repositorio idiap/coqui-ai-TTS bajo el Instituto de Investigación Idiap
+- Coqui AI, la empresa detrás de Coqui TTS, terminó sus servicios alojados de pago en diciembre de 2023 y anunció su cierre a principios de enero de 2024. La prensa apunta a dificultades de financiación y monetización. El kit de código abierto siguió disponible y el desarrollo continuó en un fork comu
+- La última versión del paquete coqui-tts, mantenido activamente, es v0.28.0, publicada el 19 de octubre de 2026, según su entrada en PyPI. El repositorio del fork se actualizó por última vez el 10 de diciembre de 2026.
+- ¿Coqui TTS funciona en español?
+- Sí. XTTS v2, ejecutado con coqui-tts, admite 17 idiomas, incluido el español: en, es, fr, de, it, pt, pl, tr, ru, nl, cs, ar, zh-cn, ja, hu, ko, hi. Indica `language="es"`. También hay modelos de un solo idioma. PromptQuorum no ha probado la calidad de salida por idioma.
+- ¿Cómo descargo Coqui TTS?
+- El proyecto distribuye Coqui TTS como paquete de Python e imágenes Docker, no como instalador de escritorio. Instala PyTorch y torchaudio y ejecuta `pip install coqui-tts`, o descarga `ghcr.io/idiap/coqui-tts-cpu`. Los modelos se descargan la primera vez que los usas.
+- ¿Cómo soluciono el error «switched to a forked version of Coqpit»?
+- Significa que el paquete `coqpit` original sigue instalado junto al fork. Ejecuta `pip uninstall coqpit` → `pip install coqpit-config`, o crea un entorno virtual nuevo e instala allí coqui-tts.
+- Coqui TTS es un caso de estudio genuinamente útil sobre qué le ocurre a una infraestructura de código abierto tras el cierre de la empresa que la respalda: el repositorio original enmudeció en febrero de 2024, pero el software no desapareció — un instituto de investigación asumió el mantenimiento, r
+- [Documentación de instalación de coqui-tts](https://coqui-tts.readthedocs.io/en/latest/installation.html)
+- [Josh Meyer: anuncio del cierre de Coqui](https://x.com/_josh_meyer_/status/1742522906041635166)
+- [CB Insights: financiación de Coqui](https://www.cbinsights.com/company/coqui/financials)
+- [Ficha del modelo alemán Meta MMS (CC-BY-NC 4.0)](https://huggingface.co/facebook/mms-tts-deu)
+- [Análisis de XTTS v2](/es/power-local-llm/xtts-v2-review) — un desglose completo del modelo de clonación de voz que este kit puede ejecutar.
+- Coqui TTSは、MozillaのTTSプロジェクトから派生したオープンソースのローカル音声合成・音声クローニング・ツールキットです。もともとはスタートアップ企業Coqui AIが開発しましたが、同社は2023年12月に有料サービスを終了しました。元のリポジトリ[coqui-ai/TTS](https://github.com/coqui-ai/TTS)は2024年2月以降新しいコミットがなく、積極的には保守されていません(MPL-2.0ライセンスの下では引き続き公開されています)。開発は現在、コミュニティフォークの[idiap/coqui-ai-TTS](https://github.c
+- **Coqui TTSは、もともとスタートアップ企業Coqui AIが開発したオープンソースのローカル音声合成・音声クローニング・ツールキットで、同社は2023年12月に有料サービスを終了しました。** 元のリポジトリ[coqui-ai/TTS](https://github.com/coqui-ai/TTS)は2024年2月以降更新されていません。代わりに、積極的に保守されているコミュニティフォークをインストールしてください:`pip install coqui-tts`。これは[idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TT
+- Coqui TTSは、複数のモデルアーキテクチャ(VITS、Tacotron2、音声クローニングモデルのXTTS v2)を幅広い言語対応でサポートする、柔軟なローカル音声合成ツールキットが欲しい場合に価値があります。MozillaのTTS研究プロジェクトから派生し、スタートアップ企業Coqui AIが開発しました。同社は2023年12月に有料サービスを終了し、元のリポジトリcoqui-ai/TTSは2024年2月以降新しいコミットがありません — 積極的には保守されていませんが、MPL-2.0ライセンスの下でダウンロード可能なまま残っています。はい、保守されているバージョンは存在します:開発は
+- Coqui AIは2023年12月に有料サービスを終了;元のcoqui-ai/TTSリポジトリは2024年2月以降新しいコミットがない。
+- 最新のパッケージリリース:coqui-tts v0.28.0、2026年10月19日公開(PyPIによる)。
+- Coqui TTSはMozillaのTTSプロジェクトから派生したオープンソースのローカル音声合成・音声クローニング・ツールキットで、元の企業Coqui AIは2023年12月に有料サービスを終了し、元のリポジトリは2024年2月以降保守されていないが、積極的に保守されているコミュニティフォークidiap/coqui-ai-TTSがIdiap研究所の下で開発を継続している。
+- Coqui AIは2023年12月に有料クラウドサービスを終了;元のGitHubリポジトリcoqui-ai/TTSは2024年2月以降新しいコミットがない。
+- 最新のパッケージリリース:coqui-tts v0.28.0、2026年10月19日公開(PyPIによる)。
+- 更新を受け取るバージョンが欲しい場合は、今は保守されていないcoqui-ai/TTSリポジトリ由来の元のパッケージ名`TTS`ではなく、`coqui-tts`(保守されているフォーク)をインストールしてください。下記の「インストールと実行」セクションを参照。PyTorchは自動では含まれないため、先にインストールしてください。
+- **Coqui TTSは[MozillaのTTSプロジェクト](https://github.com/mozilla/TTS)にさかのぼります。** これはオープンソース音声技術に関するMozillaの研究プロジェクトでした。Mozillaが音声研究を縮小した後、Eren Gölge、Kelly Davis、Josh Meyer、Reuben Moraisら元エンジニアが2021年にスタートアップCoqui AIを設立し、テキスト読み上げツールキット(Coqui TTS)と音声認識ツールキット(Coqui STT)を公開しました。
+- **Coqui AIは2023年3月にシード資金330万ドルを調達し**([CB Insightsの掲載情報](https://www.cbinsights.com/company/coqui/financials))、オープンソースツールキットと、音声クローニングモデルXTTSへのホスト型アクセスを含む有料クラウドサービスを提供していました。有料サービスは2023年12月に停止し、共同創業者のJosh Meyerが2024年1月初めに[会社の閉鎖を発表しました](https://x.com/_josh_meyer_/status/1742522906041635166)。
+- **元のリポジトリ[coqui-ai/TTS](https://github.com/coqui-ai/TTS)は、GitHub上でMPL-2.0ライセンスの下で公開され続けています**が、2024年2月以降新しいコミットはなく、GitHub上で正式にアーカイブ済みとは表示されていません — 実際には、積極的な開発やバグ修正は行われていません。
+- **コミュニティフォークの[idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS)が開発を継続しています。** これはスイスの研究機関である[Idiap研究所](https://www.idiap.ch/)によって保守され、PyPIには元のパッケージ名`TTS`とは別に`coqui-tts`というパッケージ名で公開されています。そのREADMEは明示的に「元の、保守されていないリポジトリのフォーク」であると述べており、リリース履歴は継続的な更新を示しています。音声クローニングキャッシュを追加したv0.27.0リリースや、2026年1
+- **モデルの学習とファインチューニング。** 事前学習モデルの実行に加え、独自の音声モデルを作成・調整するための学習スクリプトとデータセット分析ツールが含まれます。
+- **クローニング対応モデルと声質変換。** ドキュメントによれば、YourTTS、XTTS、Tortoise、Barkは参照音声から声をクローンでき、FreeVC、kNN-VC、OpenVoiceは録音を別の声に変換します。0.27.0以降、クローンした声は話者IDでキャッシュして再利用できます。
+- **モデルごとのライセンスを確認してください。** 1,100以上の言語対応はMetaのFairseq MMSモデルによるもので、[CC-BY-NC 4.0](https://huggingface.co/facebook/mms-tts-deu)のため商用利用はできません。
+- **`coqui-tts`パッケージはXTTS v2の使用方法を直接文書化しており**、モデルは`TTS("tts_models/multilingual/multi-dataset/xtts_v2")`としてロードされます。これは、別の推論スタックを通じてモデルの重みを直接使用する以外で、XTTS v2を実行する主要なサポート方法がこのツールキットだからです。そのモデルのライセンスと機能の完全な内訳については、PromptQuorumの専用[XTTS v2レビュー](/ja/power-local-llm/xtts-v2-review)を参照してください。
+- 先にPyTorchとtorchaudioをインストールします。coqui-tts 0.27.4以降、PyTorchは自動では入らず、PyTorch 2.9以上ではtorchcodecも必要です。プロジェクトは仮想環境でのuvを推奨しています:`uv pip install torch torchaudio torchcodec --torch-backend=auto`、続けて`uv pip install coqui-tts`(`pip`でも可)。対応はPython 3.10から3.14です。古い`TTS`ではなく`coqui-tts`を使ってください。
+- `TTS`オブジェクトで`.to("cuda")`を呼び出すと、NVIDIA GPUで推論できます。特にXTTS v2で効果があります。コンストラクタの古い引数`gpu=True`は非推奨です。
+- coqui-ttsの初回起動エラーの多くは、パッケージの分離か、自分で入れる必要があるPyTorchが原因です。
+- **Coqpitフォークのエラー。** `coqui-tts switched to a forked version of Coqpit, but you still have the original package installed`と表示される場合、古い`coqpit`パッケージがフォークと競合しています。`pip uninstall coqpit` → `pip install coqpit-config`を実行するか、新しい仮想環境を作ってください。
+- **PyTorchまたはtorchaudioがない。** `TTS`を読み込む前に、CPU・CUDA・ROCmに合わせてPyTorch公式の手順で両方を入れます。
+- **torchcodecのエラー。** PyTorch 2.9以上では`torchcodec`も入れてください。
+- **古い`TTS`がインストールできない。** 最後のリリース`TTS` 0.22.0はPython 3.12未満のみ対応です。`coqui-tts`を使ってください。
+- **ローカルのPython環境を用意しない場合。** CPU用`ghcr.io/idiap/coqui-tts-cpu`とNVIDIA GPU用`ghcr.io/idiap/coqui-tts`のDockerイメージが公開されています。
+- **XTTS v2モデルは別途、Coqui Public Model License(CPML)の下でライセンスされており、これは非商用です** — これはモデルの重みと生成された音声出力に適用され、それらを実行するCoqui TTSツールキットのコードには適用されません。そのライセンスの完全な内訳については、PromptQuorumの[XTTS v2レビュー](/ja/power-local-llm/xtts-v2-review)を参照してください。
+- **元の、保守されていないリポジトリを基盤にすること。** `pip install coqui-tts`(保守されているフォーク)ではなく`pip install TTS`(元のパッケージ名)を実行した場合、2024年2月以降更新のないコードを基盤にすることになります — 依存する前に、チュートリアルや依存関係が実際にどのパッケージを参照しているか確認してください。
+- **許可なく声をクローンすること。** プロジェクトのドキュメントは、本人の同意なくなりすましたり欺いたりする目的で音声クローニングを使ってはならないとしています。事前に本人の許可を得てください。声や肖像に関する法律は国によって異なります。これは法的助言ではありません。
+- [XTTS v2](/ja/power-local-llm/xtts-v2-review)
+- 元のcoqui-ai/TTSリポジトリは積極的に保守されていません — 企業Coqui AIが2023年12月に有料サービスを終了して以降、2024年2月から新しいコミットがありません。積極的に保守されているコミュニティフォークidiap/coqui-ai-TTSがIdiap研究所の下で開発を継続しており、PyPIにはcoqui-ttsパッケージとして公開され、2026年10月時点でもリリースが続いています。
+- TTSは元のPyPIパッケージ名で、2024年2月以降更新のない、保守されていないcoqui-ai/TTSリポジトリに紐づいています。coqui-ttsは積極的に保守されているフォークのパッケージ名で、Idiap研究所の下のidiap/coqui-ai-TTSリポジトリから公開され、2026年10月のv0.28.0を含む定期的なリリースがあります。更新を受け取るバージョンにはcoqui-ttsをインストールしてください。
+- Coqui TTSの開発元Coqui AIは、2023年12月に有料ホストサービスを終了し、2024年1月初めに会社の閉鎖を発表しました。報道では資金調達と収益化の難しさが指摘されています。オープンソースのツールキットは利用可能なままで、開発はコミュニティフォークで続いています。
+- PyPIの登録情報によれば、積極的に保守されているcoqui-ttsの最新リリースはv0.28.0で、2026年10月19日に公開されました。フォークのリポジトリの最終更新は2026年12月10日です。
+- はい。coqui-ttsで動かすXTTS v2は日本語を含む17言語に対応します:en, es, fr, de, it, pt, pl, tr, ru, nl, cs, ar, zh-cn, ja, hu, ko, hi。`language="ja"`を指定します。日本語処理には`coqui-tts[ja]`の追加依存関係があります。PromptQuorumは言語ごとの出力品質をテストしていません。
+- デスクトップ用インストーラーではなく、PythonパッケージとDockerイメージとして配布されています。PyTorchとtorchaudioを入れて`pip install coqui-tts`を実行するか、`ghcr.io/idiap/coqui-tts-cpu`を取得してください。モデルは初回使用時にダウンロードされます。
+- 「switched to a forked version of Coqpit」エラーはどう直しますか。
+- 元の`coqpit`パッケージがフォークと併存していることを示します。`pip uninstall coqpit` → `pip install coqpit-config`を実行するか、新しい仮想環境を作ってcoqui-ttsを入れてください。
+- Coqui TTSは、開発元の企業が閉鎖した後にオープンソースインフラに何が起こるかを示す、実に有用なケーススタディです。元のリポジトリは2024年2月に静まり返りましたが、ソフトウェアが消えることはありませんでした — 研究機関が保守を引き継ぎ、パッケージ名を変更し、2026年まで継続してリリースを出し続けています。今日これを評価する誰にとっても、実践的な結論はシンプルです:元の`TTS`パッケージではなく`coqui-tts`をインストールし、ツールキットのMPL-2.0ライセンスが、実行できるXTTS v2モデルの非商用CPMLライセンスとは別物であることを理解してください。ツールキット
+- [coqui-ttsのインストール手順](https://coqui-tts.readthedocs.io/en/latest/installation.html)
+- [Josh Meyer:Coqui閉鎖の発表](https://x.com/_josh_meyer_/status/1742522906041635166)
+- [CB Insights:Coquiの資金調達](https://www.cbinsights.com/company/coqui/financials)
+- [Meta MMSドイツ語モデルカード(CC-BY-NC 4.0)](https://huggingface.co/facebook/mms-tts-deu)
+- [XTTS v2レビュー](/ja/power-local-llm/xtts-v2-review) — このツールキットが実行できる音声クローニングモデルの完全な内訳。
+- Coqui TTS é um kit de código aberto para síntese de voz e clonagem de voz local, descendente do projeto TTS da Mozilla, criado originalmente pela startup Coqui AI, que encerrou seus serviços pagos em dezembro de 2023. O repositório original, [coqui-ai/TTS](https://github.com/coqui-ai/TTS), não receb
+- **Coqui TTS é um kit de código aberto de síntese de voz e clonagem de voz local, criado originalmente pela startup Coqui AI, que encerrou seus serviços pagos em dezembro de 2023.** O repositório original, [coqui-ai/TTS](https://github.com/coqui-ai/TTS), não é atualizado desde fevereiro de 2024. Inst
+- O Coqui TTS vale a pena se você quer um kit de síntese de voz local flexível que suporte várias arquiteturas de modelo (VITS, Tacotron2 e o modelo de clonagem de voz XTTS v2) com ampla cobertura de idiomas. Ele descende do projeto de pesquisa TTS da Mozilla e foi desenvolvido pela startup Coqui AI. 
+- A Coqui AI encerrou seus serviços pagos em dezembro de 2023; o repositório original coqui-ai/TTS não recebe novos commits desde fevereiro de 2024.
+- Última versão do pacote: coqui-tts v0.28.0, publicada em 19 de outubro de 2026, segundo o PyPI.
+- Erros de instalação e como resolver
+- Coqui TTS é um kit de código aberto de síntese de voz e clonagem de voz local descendente do projeto TTS da Mozilla, cuja empresa original, Coqui AI, encerrou seus serviços pagos em dezembro de 2023, deixando o repositório original sem manutenção desde fevereiro de 2024 — mas um fork da comunidade m
+- A Coqui AI encerrou seus serviços de nuvem pagos em dezembro de 2023; o repositório original do GitHub coqui-ai/TTS não recebe novos commits desde fevereiro de 2024.
+- Última versão do pacote: coqui-tts v0.28.0, publicada em 19 de outubro de 2026, segundo o PyPI.
+- Instale `coqui-tts` (o fork mantido), não o nome de pacote original `TTS` do repositório coqui-ai/TTS agora sem manutenção, se você quer uma versão que recebe atualizações. Veja a seção Instalar e executar abaixo. Instale primeiro o PyTorch, pois ele não vem mais incluído automaticamente.
+- **O Coqui TTS remonta ao [projeto TTS da Mozilla](https://github.com/mozilla/TTS)**, uma pesquisa da Mozilla em tecnologia de voz de código aberto. Depois que a Mozilla reduziu sua pesquisa de voz, vários ex-engenheiros, incluindo Eren Gölge, Kelly Davis, Josh Meyer e Reuben Morais, fundaram em 2021
+- **A Coqui AI levantou 3,3 milhões de dólares em uma rodada seed em março de 2023** ([segundo a CB Insights](https://www.cbinsights.com/company/coqui/financials)) e oferecia um kit de código aberto e serviços pagos na nuvem, incluindo acesso hospedado ao modelo de clonagem de voz XTTS. Os serviços pa
+- **O repositório original, [coqui-ai/TTS](https://github.com/coqui-ai/TTS), permanece publicamente disponível no GitHub** sob sua licença MPL-2.0, mas não recebe novos commits desde fevereiro de 2024, e o GitHub não o mostra como formalmente arquivado — na prática, ele não recebe desenvolvimento ativ
+- **Um fork comunitário, [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS), continua o desenvolvimento.** Ele é mantido pelo [Instituto de Pesquisa Idiap](https://www.idiap.ch/), um instituto de pesquisa suíço, e publicado no PyPI sob o nome de pacote `coqui-tts` (distinto do nome de pacote 
+- **Treinamento e ajuste fino.** Além de executar modelos pré-treinados, o kit inclui scripts de treinamento e utilitários de análise de dados para criar ou ajustar um modelo de voz próprio.
+- **Modelos de clonagem e conversão de voz.** Segundo a documentação, YourTTS, XTTS, Tortoise e Bark podem clonar uma voz a partir de um áudio de referência; FreeVC, kNN-VC e OpenVoice convertem uma gravação para outra voz. Desde a 0.27.0, uma voz clonada pode ficar em cache com um ID de locutor.
+- **Confira a licença de cada modelo.** A cobertura de mais de 1.100 idiomas vem dos modelos Fairseq MMS da Meta, sob [CC-BY-NC 4.0](https://huggingface.co/facebook/mms-tts-deu), que não permite uso comercial.
+- **O pacote `coqui-tts` documenta diretamente o uso do XTTS v2**, com o modelo carregado como `TTS("tts_models/multilingual/multi-dataset/xtts_v2")`, já que o kit é a forma principal suportada de executar o XTTS v2 fora de usar diretamente os pesos do modelo através de outra pilha de inferência. Veja
+- Instale primeiro o PyTorch e o torchaudio: desde o coqui-tts 0.27.4, o PyTorch não é mais instalado automaticamente, e com PyTorch 2.9 ou superior também é preciso o torchcodec. O projeto recomenda o uv em um ambiente virtual: `uv pip install torch torchaudio torchcodec --torch-backend=auto` e depoi
+- Chame `.to("cuda")` no objeto `TTS` para rodar a inferência em uma GPU NVIDIA, o que ajuda principalmente o XTTS v2. O argumento antigo `gpu=True` do construtor está obsoleto.
+- Erros de instalação e como resolver
+- A maioria dos erros no primeiro uso do coqui-tts vem da divisão de pacotes ou do PyTorch, que agora você instala.
+- **Erro do fork do Coqpit.** Se aparecer `coqui-tts switched to a forked version of Coqpit, but you still have the original package installed`, um pacote `coqpit` antigo conflita com o fork. Execute `pip uninstall coqpit` → `pip install coqpit-config` ou comece em um ambiente virtual novo.
+- **PyTorch ou torchaudio ausente.** Instale os dois pelas instruções oficiais do PyTorch (CPU, CUDA ou ROCm) antes de importar `TTS`.
+- **Erro de torchcodec.** Com PyTorch 2.9 ou superior, instale também o `torchcodec`.
+- **O pacote `TTS` antigo não instala.** A última versão, `TTS` 0.22.0, exige Python anterior ao 3.12. Instale o `coqui-tts`.
+- **Sem configurar Python.** O projeto publica imagens Docker: `ghcr.io/idiap/coqui-tts-cpu` para CPU e `ghcr.io/idiap/coqui-tts` para GPUs NVIDIA.
+- **O modelo XTTS v2 é licenciado separadamente, sob a Coqui Public Model License (CPML), que é não comercial** — isso se aplica aos pesos do modelo e suas saídas de áudio geradas, não ao código do kit Coqui TTS que os executa. Veja a [análise do XTTS v2](/pt/power-local-llm/xtts-v2-review) do PromptQ
+- **Construir sobre o repositório original sem manutenção.** Se você executar `pip install TTS` (o nome de pacote original) em vez de `pip install coqui-tts` (o fork mantido), está construindo sobre código que não recebe atualizações desde fevereiro de 2024 — verifique a qual pacote um tutorial ou dep
+- **Clonar uma voz sem permissão.** A documentação do projeto diz que a clonagem de voz não deve ser usada para se passar por alguém sem consentimento nem para enganar. Peça autorização antes; o direito sobre a voz varia de país para país. Isto não é aconselhamento jurídico.
+- [XTTS v2](/pt/power-local-llm/xtts-v2-review)
+- Modelo TTS de pesquisa focado em inglês, com voz de referência
+- O repositório original coqui-ai/TTS não é mais mantido ativamente — não recebe novos commits desde fevereiro de 2024, após a empresa Coqui AI encerrar seus serviços pagos em dezembro de 2023. Um fork da comunidade mantido ativamente, idiap/coqui-ai-TTS, continua o desenvolvimento sob o Instituto de 
+- TTS é o nome de pacote original do PyPI, ligado ao repositório coqui-ai/TTS sem manutenção e sem atualizações desde fevereiro de 2024. coqui-tts é o nome de pacote do fork mantido ativamente, publicado a partir do repositório idiap/coqui-ai-TTS sob o Instituto de Pesquisa Idiap, com versões regulare
+- A Coqui AI, empresa por trás do Coqui TTS, encerrou seus serviços hospedados pagos em dezembro de 2023 e anunciou o fim das atividades no início de janeiro de 2024. A imprensa aponta dificuldades de financiamento e monetização. O kit de código aberto continuou disponível e o desenvolvimento seguiu e
+- A última versão do pacote coqui-tts, mantido ativamente, é a v0.28.0, publicada em 19 de outubro de 2026, segundo seu registro no PyPI. O repositório do fork foi atualizado pela última vez em 10 de dezembro de 2026.
+- O Coqui TTS funciona em português?
+- Sim. O XTTS v2, executado pelo coqui-tts, suporta 17 idiomas, incluindo português: en, es, fr, de, it, pt, pl, tr, ru, nl, cs, ar, zh-cn, ja, hu, ko, hi. Use `language="pt"`. Também existem modelos de um único idioma. A PromptQuorum não testou a qualidade de saída por idioma.
+- O projeto distribui o Coqui TTS como pacote Python e imagens Docker, não como instalador de desktop. Instale PyTorch e torchaudio e rode `pip install coqui-tts`, ou baixe `ghcr.io/idiap/coqui-tts-cpu`. Os arquivos de modelo são baixados no primeiro uso.
+- Como corrigir o erro "switched to a forked version of Coqpit"?
+- Ele indica que o pacote `coqpit` original ainda está instalado junto com o fork. Execute `pip uninstall coqpit` → `pip install coqpit-config`, ou crie um ambiente virtual novo e instale o coqui-tts nele.
+- O Coqui TTS é um estudo de caso genuinamente útil sobre o que acontece com uma infraestrutura de código aberto após o fechamento da empresa por trás dela: o repositório original ficou silencioso em fevereiro de 2024, mas o software não desapareceu — um instituto de pesquisa assumiu a manutenção, ren
+- [Documentação de instalação do coqui-tts](https://coqui-tts.readthedocs.io/en/latest/installation.html)
+- [Josh Meyer: anúncio do fim da Coqui](https://x.com/_josh_meyer_/status/1742522906041635166)
+- [CB Insights: financiamento da Coqui](https://www.cbinsights.com/company/coqui/financials)
+- [Ficha do modelo alemão Meta MMS (CC-BY-NC 4.0)](https://huggingface.co/facebook/mms-tts-deu)
+- [Análise do XTTS v2](/pt/power-local-llm/xtts-v2-review) — uma análise completa do modelo de clonagem de voz que este kit pode executar.
+- Coqui TTS هي مجموعة أدوات مفتوحة المصدر لتحويل النص إلى كلام واستنساخ الصوت محليًا، منحدرة من مشروع Mozilla TTS، طوّرتها في الأصل شركة Coqui AI الناشئة التي أغلقت خدماتها المدفوعة في ديسمبر 2023. المستودع الأصلي، [coqui-ai/TTS](https://github.com/coqui-ai/TTS)، لم يتلقَّ أي التزامات (commits) جديدة 
+- **Coqui TTS هي مجموعة أدوات مفتوحة المصدر لتحويل النص إلى كلام واستنساخ الصوت محليًا، طوّرتها في الأصل شركة Coqui AI الناشئة التي أغلقت خدماتها المدفوعة في ديسمبر 2023.** المستودع الأصلي، [coqui-ai/TTS](https://github.com/coqui-ai/TTS)، لم يُحدَّث منذ فبراير 2024. ثبّت بدلًا منه النسخة المجتمعية الم
+- يستحق Coqui TTS الاستخدام إذا كنت تريد مجموعة أدوات مرنة لتحويل النص إلى كلام محليًا تدعم عدة معماريات نماذج (VITS وTacotron2 ونموذج استنساخ الصوت XTTS v2) مع تغطية لغوية واسعة. ينحدر من مشروع أبحاث Mozilla TTS، وطوّرته شركة Coqui AI الناشئة. أغلقت الشركة خدماتها المدفوعة في ديسمبر 2023، ومستودعها ا
+- أغلقت Coqui AI خدماتها المدفوعة في ديسمبر 2023؛ ومستودع coqui-ai/TTS الأصلي لم يتلقَّ التزامات جديدة منذ فبراير 2024.
+- أحدث إصدار للحزمة: coqui-tts v0.28.0، صدر في 19 أكتوبر 2026، حسب PyPI.
+- Coqui TTS مجموعة أدوات مفتوحة المصدر لتحويل النص إلى كلام واستنساخ الصوت محليًا، منحدرة من مشروع Mozilla TTS؛ أغلقت الشركة الأصلية، Coqui AI، خدماتها المدفوعة في ديسمبر 2023، تاركةً المستودع الأصلي دون صيانة منذ فبراير 2024 — لكن فرعًا مجتمعيًا مُصانًا فعليًا، idiap/coqui-ai-TTS، يواصل التطوير تحت م
+- أغلقت Coqui AI خدماتها السحابية المدفوعة في ديسمبر 2023؛ ومستودع GitHub الأصلي coqui-ai/TTS لم يتلقَّ التزامات جديدة منذ فبراير 2024.
+- أحدث إصدار للحزمة: coqui-tts v0.28.0، صدر في 19 أكتوبر 2026، حسب PyPI.
+- ثبّت `coqui-tts` (الفرع المُصان)، وليس اسم الحزمة الأصلي `TTS` من مستودع coqui-ai/TTS غير المُصان الآن، إذا كنت تريد نسخة تتلقى تحديثات. انظر قسم التثبيت والتشغيل أدناه. ثبّت PyTorch أولًا لأنه لم يعد مضمَّنًا تلقائيًا.
+- **يعود أصل Coqui TTS إلى [مشروع Mozilla TTS](https://github.com/mozilla/TTS)**، وهو بحث أجرته Mozilla حول تقنية الصوت مفتوحة المصدر. بعد أن قلّصت Mozilla أبحاثها الصوتية، أسّس عدد من مهندسيها السابقين، بينهم Eren Gölge وKelly Davis وJosh Meyer وReuben Morais، شركة Coqui AI الناشئة عام 2021، وأصدروا 
+- **جمعت Coqui AI مبلغ 3.3 مليون دولار في جولة تمويل أولية في مارس 2023** ([وفق CB Insights](https://www.cbinsights.com/company/coqui/financials))، وقدّمت مجموعة أدوات مفتوحة المصدر وخدمات سحابية مدفوعة، منها وصول مُستضاف إلى نموذج استنساخ الصوت XTTS. توقفت خدماتها المدفوعة في ديسمبر 2023، و[أعلن الشر
+- **يظل المستودع الأصلي، [coqui-ai/TTS](https://github.com/coqui-ai/TTS)، متاحًا للجمهور على GitHub** بموجب ترخيص MPL-2.0، لكنه لم يتلقَّ التزامات جديدة منذ فبراير 2024، ولا يُظهره GitHub كمؤرشف رسميًا — عمليًا، لا يتلقى تطويرًا نشطًا ولا إصلاحات أخطاء.
+- **يواصل فرع مجتمعي، [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS)، التطوير.** يصونه [معهد Idiap للأبحاث](https://www.idiap.ch/)، وهو معهد أبحاث سويسري، ويُنشر على PyPI باسم حزمة `coqui-tts` (مختلف عن اسم الحزمة الأصلي `TTS`). يذكر ملف README الخاص به صراحةً أنه "فرع من المستودع الأصلي 
+- **تدريب النماذج وضبطها.** إلى جانب تشغيل النماذج المُدرَّبة مسبقًا، تتضمن المجموعة نصوص تدريب وأدوات لتحليل البيانات لبناء نموذج صوت مخصص أو ضبطه.
+- **نماذج الاستنساخ وتحويل الصوت.** بحسب الوثائق، تستطيع YourTTS وXTTS وTortoise وBark استنساخ صوت من تسجيل مرجعي، وتحوّل FreeVC وkNN-VC وOpenVoice تسجيلًا إلى صوت آخر. ومنذ 0.27.0 يمكن تخزين الصوت المستنسخ مؤقتًا بمعرّف متحدث وإعادة استخدامه.
+- **تحقق من رخصة كل نموذج.** تغطية أكثر من 1,100 لغة تأتي من نماذج Fairseq MMS من Meta المرخصة بـ [CC-BY-NC 4.0](https://huggingface.co/facebook/mms-tts-deu)، وهي لا تسمح بالاستخدام التجاري.
+- **توثّق حزمة `coqui-tts` استخدام XTTS v2 مباشرةً**، إذ يُحمَّل النموذج كـ`TTS("tts_models/multilingual/multi-dataset/xtts_v2")`، لأن مجموعة الأدوات هي الطريقة الأساسية المدعومة لتشغيل XTTS v2 خارج استخدام أوزان النموذج مباشرة عبر مكدس استدلال آخر. راجع [مراجعة XTTS v2 المخصصة](/ar/power-local-llm/xt
+- ثبّت PyTorch وtorchaudio أولًا: منذ الإصدار coqui-tts 0.27.4 لم يعد PyTorch يُثبَّت تلقائيًا، ومع PyTorch 2.9 أو أحدث يلزم أيضًا torchcodec. يوصي المشروع باستخدام uv داخل بيئة افتراضية: `uv pip install torch torchaudio torchcodec --torch-backend=auto` ثم `uv pip install coqui-tts` (ويصلح `pip` أيضًا
+- استدعِ `.to("cuda")` على كائن `TTS` لتشغيل الاستدلال على معالج رسومي NVIDIA، وهو مفيد خصوصًا مع XTTS v2. أما المعامل القديم `gpu=True` في دالة الإنشاء فهو مهمل.
+- معظم أخطاء التشغيل الأول لـ coqui-tts سببها انقسام الحزم أو PyTorch الذي تثبّته الآن بنفسك.
+- **خطأ فرع Coqpit.** إذا ظهرت الرسالة `coqui-tts switched to a forked version of Coqpit, but you still have the original package installed` فهناك حزمة `coqpit` قديمة تتعارض مع الفرع. نفّذ `pip uninstall coqpit` → `pip install coqpit-config` أو ابدأ ببيئة افتراضية جديدة.
+- **PyTorch أو torchaudio غير مثبّت.** ثبّتهما وفق تعليمات PyTorch الرسمية (CPU أو CUDA أو ROCm) قبل استيراد `TTS`.
+- **خطأ torchcodec.** مع PyTorch 2.9 أو أحدث ثبّت `torchcodec` أيضًا.
+- **تعذّر تثبيت حزمة `TTS` القديمة.** آخر إصدار `TTS` 0.22.0 يدعم Python الأقدم من 3.12 فقط. ثبّت `coqui-tts` بدلًا منها.
+- **دون إعداد Python محليًا.** ينشر المشروع صور Docker: `ghcr.io/idiap/coqui-tts-cpu` للمعالج و`ghcr.io/idiap/coqui-tts` لمعالجات NVIDIA الرسومية.
+- **نموذج XTTS v2 مرخّص بشكل منفصل، بموجب Coqui Public Model License (CPML)، وهو غير تجاري** — وينطبق ذلك على أوزان النموذج ومخرجاته الصوتية المولَّدة، وليس على كود مجموعة أدوات Coqui TTS التي تُشغّله. راجع [مراجعة XTTS v2](/ar/power-local-llm/xtts-v2-review) من PromptQuorum لتفصيل كامل لذلك الترخيص.
+- **البناء على المستودع الأصلي غير المُصان.** إذا شغّلت `pip install TTS` (اسم الحزمة الأصلي) بدلًا من `pip install coqui-tts` (الفرع المُصان)، فأنت تبني على كود لم يتلقَّ تحديثات منذ فبراير 2024 — تحقق من الحزمة التي يشير إليها فعليًا أي درس تعليمي أو اعتمادية قبل الاعتماد عليها.
+- **استنساخ صوت دون إذن.** تنص وثائق المشروع على عدم استخدام استنساخ الصوت لانتحال شخصية أحد دون موافقته أو للخداع. اطلب إذن صاحب الصوت أولًا، فقوانين الصوت والصورة تختلف بين الدول. هذه ليست استشارة قانونية.
+- [XTTS v2](/ar/power-local-llm/xtts-v2-review)
+- نموذج TTS بحثي يركز على الإنجليزية ويدعم متحدثًا مرجعيًا
+- لم يعد مستودع coqui-ai/TTS الأصلي يُصان بنشاط — لم يتلقَّ التزامات جديدة منذ فبراير 2024، بعد أن أغلقت شركة Coqui AI خدماتها المدفوعة في ديسمبر 2023. يواصل فرع مجتمعي مُصان فعليًا، idiap/coqui-ai-TTS، التطوير تحت معهد Idiap للأبحاث ويُنشر على PyPI باسم حزمة coqui-tts، مع إصدارات حديثة حتى أكتوبر 202
+- TTS هو اسم حزمة PyPI الأصلي، المرتبط بمستودع coqui-ai/TTS غير المُصان بلا تحديثات منذ فبراير 2024. أما coqui-tts فهو اسم حزمة الفرع المُصان فعليًا، يُنشر من مستودع idiap/coqui-ai-TTS تحت معهد Idiap للأبحاث، مع إصدارات منتظمة تشمل v0.28.0 في أكتوبر 2026. ثبّت coqui-tts للحصول على نسخة تتلقى تحديثات.
+- أنهت Coqui AI، الشركة التي تقف خلف Coqui TTS، خدماتها المُستضافة المدفوعة في ديسمبر 2023، وأعلنت إغلاقها مطلع يناير 2024. وتشير تقارير صحفية إلى صعوبات في التمويل وتحقيق الإيرادات. بقيت مجموعة الأدوات مفتوحة المصدر متاحة، واستمر التطوير في فرع مجتمعي.
+- أحدث إصدار لحزمة coqui-tts المُصانة هو v0.28.0، صدر في 19 أكتوبر 2026، وفق سجلها على PyPI. وكان آخر تحديث لمستودع الفرع في 10 ديسمبر 2026.
+- هل يدعم Coqui TTS اللغة العربية؟
+- نعم. يدعم XTTS v2 المشغَّل عبر coqui-tts‏ 17 لغة منها العربية: en, es, fr, de, it, pt, pl, tr, ru, nl, cs, ar, zh-cn, ja, hu, ko, hi. حدّد `language="ar"`. لم تختبر PromptQuorum جودة الإخراج لكل لغة.
+- يوزّع المشروع Coqui TTS كحزمة Python وصور Docker، لا كمُثبِّت لسطح المكتب. ثبّت PyTorch وtorchaudio ثم نفّذ `pip install coqui-tts`، أو اسحب `ghcr.io/idiap/coqui-tts-cpu`. تُنزَّل ملفات النماذج عند أول استخدام.
+- كيف أصلح خطأ "switched to a forked version of Coqpit"؟
+- يعني أن حزمة `coqpit` الأصلية ما زالت مثبّتة إلى جانب الفرع. نفّذ `pip uninstall coqpit` → `pip install coqpit-config`، أو أنشئ بيئة افتراضية جديدة وثبّت فيها coqui-tts.
+- يُعد Coqui TTS دراسة حالة مفيدة حقًا حول ما يحدث للبنية التحتية مفتوحة المصدر بعد إغلاق الشركة القائمة عليها: صمت المستودع الأصلي في فبراير 2024، لكن البرمجية لم تختفِ — تولى معهد أبحاث الصيانة، وأعاد تسمية الحزمة، واستمر في إصدار الإصدارات حتى عام 2026. بالنسبة لأي شخص يُقيّمه اليوم، الخلاصة العملي
+- [وثائق تثبيت coqui-tts](https://coqui-tts.readthedocs.io/en/latest/installation.html)
+- [Josh Meyer: إعلان إغلاق Coqui](https://x.com/_josh_meyer_/status/1742522906041635166)
+- [CB Insights: تمويل Coqui](https://www.cbinsights.com/company/coqui/financials)
+- [بطاقة نموذج Meta MMS الألماني (CC-BY-NC 4.0)](https://huggingface.co/facebook/mms-tts-deu)
+- [مراجعة XTTS v2](/ar/power-local-llm/xtts-v2-review) — تفصيل كامل لنموذج استنساخ الصوت الذي يمكن لهذه المجموعة تشغيله.
+- Coqui TTS是一个开源的本地文本转语音与声音克隆工具包,起源于Mozilla的TTS项目,最初由初创公司Coqui AI打造,该公司已于2023年12月关闭其付费服务。原始仓库[coqui-ai/TTS](https://github.com/coqui-ai/TTS)自2024年2月起没有新提交,已不再积极维护,但仍以MPL-2.0许可证公开可用。开发工作在社区分支[idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS)中继续进行,由[Idiap研究所](https://www.idiap.ch/)维护,并以`coqui-t
+- **Coqui TTS是一个开源的本地文本转语音与声音克隆工具包,最初由初创公司Coqui AI打造,该公司已于2023年12月关闭其付费服务。** 原始仓库[coqui-ai/TTS](https://github.com/coqui-ai/TTS)自2024年2月起未再更新。请改为安装积极维护的社区分支:`pip install coqui-tts`,它来自[idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS),由[Idiap研究所](https://www.idiap.ch/)维护。该工具包采用MPL-2.0许可证,是运行声
+- 如果你想要一个支持多种模型架构(VITS、Tacotron2以及声音克隆模型XTTS v2)、语言覆盖广泛的灵活本地文本转语音工具包,Coqui TTS值得使用。它源自Mozilla的TTS研究项目,由初创公司Coqui AI开发。该公司于2023年12月关闭付费服务,其原始仓库coqui-ai/TTS自2024年2月起没有新提交 —— 已不再积极维护,但仍可在MPL-2.0许可证下下载。是的,存在一个受维护的版本:开发工作在社区分支idiap/coqui-ai-TTS中继续,由Idiap研究所维护,并以coqui-tts包名发布在PyPI上,发布记录一直延续到2026年10月。如果你只想要最
+- Coqui AI于2023年12月关闭付费服务;原始的coqui-ai/TTS仓库自2024年2月起没有新提交。
+- 最新软件包版本:coqui-tts v0.28.0,据PyPI显示于2026年10月19日发布。
+- Coqui TTS是一个源自Mozilla TTS项目的开源本地文本转语音与声音克隆工具包,其原始公司Coqui AI已于2023年12月关闭付费服务,使原始仓库自2024年2月起处于无人维护状态——但积极维护的社区分支idiap/coqui-ai-TTS仍在Idiap研究所的支持下持续开发。
+- Coqui AI于2023年12月关闭付费云服务;原始GitHub仓库coqui-ai/TTS自2024年2月起没有新提交。
+- 最新软件包版本:coqui-tts v0.28.0,据PyPI显示于2026年10月19日发布。
+- 如果你想要一个能接收更新的版本,请安装`coqui-tts`(受维护的分支),而不是来自如今无人维护的coqui-ai/TTS仓库的原始包名`TTS`。参见下方的"安装与运行"部分。请先安装PyTorch,因为它不再自动附带。
+- **Coqui TTS可追溯至[Mozilla的TTS项目](https://github.com/mozilla/TTS)**,这是Mozilla针对开源语音技术的研究项目。在Mozilla缩减语音研究后,包括Eren Gölge、Kelly Davis、Josh Meyer和Reuben Morais在内的多名前工程师于2021年创立了初创公司Coqui AI,推出了文本转语音工具包(Coqui TTS)和语音转文本工具包(Coqui STT)。
+- **Coqui AI于2023年3月完成330万美元种子轮融资**([据CB Insights](https://www.cbinsights.com/company/coqui/financials)),提供开源工具包和付费云服务,包括对声音克隆模型XTTS的托管访问。其付费服务于2023年12月下线,联合创始人Josh Meyer于2024年1月初[宣布公司关闭](https://x.com/_josh_meyer_/status/1742522906041635166)。
+- **原始仓库[coqui-ai/TTS](https://github.com/coqui-ai/TTS)在MPL-2.0许可证下仍在GitHub上公开可用**,但自2024年2月起没有新提交,GitHub也未将其正式标记为已归档——实际上,它已不再获得积极开发或错误修复。
+- **社区分支[idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS)延续了开发工作。** 它由瑞士研究机构[Idiap研究所](https://www.idiap.ch/)维护,并以`coqui-tts`这一包名发布在PyPI上(区别于原始包名`TTS`)。其README明确说明这是"原始未维护仓库的分支",其发布历史显示持续的更新,包括添加了声音克隆缓存的v0.27.0版本,以及2026年1月26日发布的v0.27.5版本。v0.28.0于2026年10月19日发布,仓库在2026年12月10日仍有提交。
+- **模型训练与微调。** 除了运行预训练模型,工具包还提供训练脚本和数据集分析工具,用于构建或微调自定义声音模型。
+- **克隆模型与声音转换。** 文档显示,YourTTS、XTTS、Tortoise和Bark可以根据参考音频克隆声音,FreeVC、kNN-VC和OpenVoice可将录音转换为另一种声音。从0.27.0起,克隆的声音可按说话人ID缓存并重复使用。
+- **请核对每个模型的许可证。** 1,100多种语言的覆盖来自Meta的Fairseq MMS模型,采用[CC-BY-NC 4.0](https://huggingface.co/facebook/mms-tts-deu),不允许商业使用。
+- **`coqui-tts`包直接记录了XTTS v2的使用方法**,模型通过`TTS("tts_models/multilingual/multi-dataset/xtts_v2")`加载,因为除了通过其他推理栈直接使用模型权重之外,该工具包是运行XTTS v2的主要受支持方式。有关该模型许可证和能力的完整分解,请参阅PromptQuorum专门的[XTTS v2评测](/zh/power-local-llm/xtts-v2-review)。
+- 请先安装PyTorch和torchaudio:从coqui-tts 0.27.4起,PyTorch不再自动安装,PyTorch 2.9及以上还需要torchcodec。项目推荐在虚拟环境中使用uv:先执行`uv pip install torch torchaudio torchcodec --torch-backend=auto`,再执行`uv pip install coqui-tts`(用`pip`也可以)。支持Python 3.10至3.14。请使用`coqui-tts`,不要用旧的`TTS`包名。
+- 在`TTS`对象上调用`.to("cuda")`即可在NVIDIA GPU上推理,对XTTS v2帮助尤其明显。构造函数的旧参数`gpu=True`已弃用。
+- coqui-tts首次运行的多数错误来自软件包拆分,或需要自行安装的PyTorch。
+- **Coqpit分支错误。** 如果看到`coqui-tts switched to a forked version of Coqpit, but you still have the original package installed`,说明旧的`coqpit`包与分支版本冲突。执行`pip uninstall coqpit` → `pip install coqpit-config`,或新建虚拟环境。
+- **缺少PyTorch或torchaudio。** 在导入`TTS`之前,按PyTorch官方说明(CPU、CUDA或ROCm)安装两者。
+- **torchcodec错误。** 使用PyTorch 2.9及以上时,还需安装`torchcodec`。
+- **旧`TTS`包无法安装。** 最后版本`TTS` 0.22.0仅支持Python 3.12以下。请改装`coqui-tts`。
+- **不想配置本地Python。** 项目提供Docker镜像:CPU版`ghcr.io/idiap/coqui-tts-cpu`,NVIDIA GPU版`ghcr.io/idiap/coqui-tts`。
+- **XTTS v2模型另外采用Coqui Public Model License(CPML)许可证,该许可证为非商业性质** —— 这适用于模型权重及其生成的音频输出,而不适用于运行它们的Coqui TTS工具包代码。有关该许可证的完整分解,请参阅PromptQuorum的[XTTS v2评测](/zh/power-local-llm/xtts-v2-review)。
+- **基于原始的、无人维护的仓库进行构建。** 如果你运行`pip install TTS`(原始包名)而不是`pip install coqui-tts`(受维护的分支),你所构建的代码自2024年2月起就没有获得过更新——在依赖某个教程或依赖项之前,请先确认它实际引用的是哪个包。
+- **未经许可克隆他人声音。** 项目文档指出,不得在未经本人同意的情况下用声音克隆冒充他人或进行欺骗。请先征得本人同意;各国关于声音和肖像的法律不同。本文不构成法律建议。
+- [XTTS v2](/zh/power-local-llm/xtts-v2-review)
+- 原始的coqui-ai/TTS仓库已不再积极维护——自公司Coqui AI于2023年12月关闭付费服务后,自2024年2月起没有新提交。积极维护的社区分支idiap/coqui-ai-TTS在Idiap研究所的支持下继续开发,并以coqui-tts包名发布在PyPI上,发布记录一直延续到2026年10月。
+- TTS是原始的PyPI包名,与无人维护的coqui-ai/TTS仓库绑定,自2024年2月起没有更新。coqui-tts是积极维护的分支的包名,从Idiap研究所旗下的idiap/coqui-ai-TTS仓库发布,有定期发布记录,包括2026年10月的v0.28.0。安装coqui-tts可获得能持续接收更新的版本。
+- Coqui TTS背后的公司Coqui AI于2023年12月停止付费托管服务,并于2024年1月初宣布关闭。媒体报道认为原因与融资和商业变现困难有关。开源工具包仍然可用,开发工作在社区分支中继续。
+- 根据PyPI页面,积极维护的coqui-tts最新版本为v0.28.0,发布于2026年10月19日。该分支仓库最近一次更新是2026年12月10日。
+- 支持。通过coqui-tts运行的XTTS v2支持17种语言,包括中文:en, es, fr, de, it, pt, pl, tr, ru, nl, cs, ar, zh-cn, ja, hu, ko, hi。用`language="zh-cn"`指定中文;中文处理另有`coqui-tts[zh]`可选依赖。PromptQuorum未测试各语言的输出质量。
+- 项目以Python包和Docker镜像形式发布,而不是桌面安装程序。安装PyTorch和torchaudio后执行`pip install coqui-tts`,或拉取`ghcr.io/idiap/coqui-tts-cpu`。模型文件在首次使用时下载。
+- 如何解决“switched to a forked version of Coqpit”错误?
+- 这说明原版`coqpit`包仍与分支版本同时安装。执行`pip uninstall coqpit` → `pip install coqpit-config`,或新建虚拟环境后安装coqui-tts。
+- Coqui TTS是一个非常有价值的案例研究,展示了当背后的公司关闭后开源基础设施会发生什么:原始仓库在2024年2月归于沉寂,但软件本身并未消失——一家研究机构接手了维护工作,重新命名了包,并持续发布版本直至2026年。对于今天评估它的任何人来说,实用的结论很简单:安装`coqui-tts`,而不是原始的`TTS`包,并要理解该工具包的MPL-2.0许可证与它可运行的XTTS v2模型的非商业CPML许可证是相互独立的。作为一个工具包,它的优势在于跨模型架构的灵活性,而不是在任何单一使用场景下都是最快或最简单的选择——为此,可将本评测与PromptQuorum关于[Piper](/zh/po
+- [coqui-tts安装文档](https://coqui-tts.readthedocs.io/en/latest/installation.html)
+- [Josh Meyer:Coqui关闭公告](https://x.com/_josh_meyer_/status/1742522906041635166)
+- [CB Insights:Coqui融资信息](https://www.cbinsights.com/company/coqui/financials)
+- [Meta MMS德语模型卡(CC-BY-NC 4.0)](https://huggingface.co/facebook/mms-tts-deu)
+- [XTTS v2评测](/zh/power-local-llm/xtts-v2-review) —— 对该工具包可运行的声音克隆模型的完整拆解。
+- Coqui TTS는 Mozilla의 TTS 프로젝트에서 파생된 오픈소스 로컬 음성 합성 및 음성 복제 툴킷으로, 원래 스타트업 Coqui AI가 개발했으며 이 회사는 2023년 12월에 유료 서비스를 종료했습니다. 원본 저장소인 [coqui-ai/TTS](https://github.com/coqui-ai/TTS)는 2024년 2월 이후 새로운 커밋이 없어 더 이상 적극적으로 관리되지 않지만, MPL-2.0 라이선스 하에 계속 공개되어 있습니다. 개발은 커뮤니티 포크인 [idiap/coqui-ai-TTS](https://github.
+- **Coqui TTS는 원래 스타트업 Coqui AI가 개발한 오픈소스 로컬 음성 합성 및 음성 복제 툴킷이며, 이 회사는 2023년 12월에 유료 서비스를 종료했습니다.** 원본 저장소인 [coqui-ai/TTS](https://github.com/coqui-ai/TTS)는 2024년 2월 이후 업데이트되지 않았습니다. 대신 적극적으로 관리되는 커뮤니티 포크를 설치하십시오: `pip install coqui-tts`이며, 이는 [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS
+- 여러 모델 아키텍처(VITS, Tacotron2, 음성 복제 모델 XTTS v2)를 폭넓은 언어 지원과 함께 지원하는 유연한 로컬 음성 합성 툴킷을 원한다면 Coqui TTS는 사용할 가치가 있습니다. Mozilla의 TTS 연구 프로젝트에서 파생되었으며 스타트업 Coqui AI가 개발했습니다. 이 회사는 2023년 12월에 유료 서비스를 종료했고, 원본 저장소인 coqui-ai/TTS는 2024년 2월 이후 새로운 커밋이 없습니다 — 더 이상 적극적으로 관리되지 않지만, MPL-2.0 라이선스 하에 여전히 다운로드할 수 있습니다.
+- Coqui AI는 2023년 12월에 유료 서비스를 종료; 원본 coqui-ai/TTS 저장소는 2024년 2월 이후 새로운 커밋이 없음.
+- 최신 패키지 릴리스: coqui-tts v0.28.0, PyPI 기준 2026년 10월 19일 공개.
+- Coqui TTS는 Mozilla의 TTS 프로젝트에서 파생된 오픈소스 로컬 음성 합성 및 음성 복제 툴킷으로, 원래 회사인 Coqui AI는 2023년 12월에 유료 서비스를 종료하여 원본 저장소가 2024년 2월부터 관리되지 않고 있지만, 적극적으로 관리되는 커뮤니티 포크인 idiap/coqui-ai-TTS가 Idiap 연구소 아래에서 개발을 이어가고 있습니다.
+- Coqui AI는 2023년 12월에 유료 클라우드 서비스를 종료; 원본 GitHub 저장소 coqui-ai/TTS는 2024년 2월 이후 새로운 커밋이 없음.
+- 최신 패키지 릴리스: coqui-tts v0.28.0, PyPI 기준 2026년 10월 19일 공개.
+- 업데이트를 계속 받는 버전을 원한다면, 지금은 관리되지 않는 coqui-ai/TTS 저장소 유래의 원래 패키지명 `TTS`가 아니라 `coqui-tts`(관리되는 포크)를 설치하십시오. 아래의 설치 및 실행 섹션을 참고하십시오. PyTorch는 더 이상 자동 포함되지 않으므로 먼저 설치하십시오.
+- **Coqui TTS는 [Mozilla의 TTS 프로젝트](https://github.com/mozilla/TTS)로 거슬러 올라갑니다.** 이는 Mozilla의 오픈소스 음성 기술 연구 프로젝트였습니다. Mozilla가 음성 연구를 축소한 뒤 Eren Gölge, Kelly Davis, Josh Meyer, Reuben Morais를 포함한 전직 엔지니어들이 2021년 스타트업 Coqui AI를 설립하고, 텍스트 음성 변환 툴킷(Coqui TTS)과 음성 텍스트 변환 툴킷(Coqui STT)을 출시했습니다.
+- **Coqui AI는 2023년 3월 시드 라운드로 330만 달러를 유치했으며**([CB Insights 기준](https://www.cbinsights.com/company/coqui/financials)), 오픈소스 툴킷과 음성 복제 모델 XTTS의 호스팅 접근을 포함한 유료 클라우드 서비스를 제공했습니다. 유료 서비스는 2023년 12월 중단되었고, 공동 창업자 Josh Meyer가 2024년 1월 초 [회사 폐업을 발표했습니다](https://x.com/_josh_meyer_/status/1742522906041635166)
+- **원본 저장소인 [coqui-ai/TTS](https://github.com/coqui-ai/TTS)는 MPL-2.0 라이선스 하에 GitHub에서 계속 공개되어 있지만**, 2024년 2월 이후 새로운 커밋이 없으며 GitHub도 이를 공식적으로 보관 처리된 것으로 표시하지 않습니다 — 실제로는 적극적인 개발이나 버그 수정을 받지 못하고 있습니다.
+- **커뮤니티 포크인 [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS)가 개발을 이어가고 있습니다.** 이는 스위스 연구 기관인 [Idiap 연구소](https://www.idiap.ch/)가 관리하며, PyPI에는 원래 패키지명 `TTS`와 구별되는 `coqui-tts`라는 패키지명으로 배포됩니다. 해당 README는 이를 "원본의, 관리되지 않는 저장소의 포크"라고 명시적으로 밝히고 있으며, 릴리스 이력은 음성 복제 캐시를 추가한 v0.27.0 릴리스와 2026년 1월 26
+- **모델 훈련과 파인튜닝.** 사전 훈련 모델 실행 외에도 맞춤 음성 모델을 만들거나 조정하는 훈련 스크립트와 데이터세트 분석 도구를 제공합니다.
+- **복제 지원 모델과 음성 변환.** 문서에 따르면 YourTTS, XTTS, Tortoise, Bark는 참조 음성으로 목소리를 복제하고, FreeVC, kNN-VC, OpenVoice는 녹음을 다른 목소리로 변환합니다. 0.27.0부터 복제한 목소리를 화자 ID로 캐시해 재사용할 수 있습니다.
+- **모델별 라이선스를 확인하십시오.** 1,100개 이상의 언어 지원은 Meta의 Fairseq MMS 모델에서 나오며, [CC-BY-NC 4.0](https://huggingface.co/facebook/mms-tts-deu)이라 상업적 사용이 허용되지 않습니다.
+- **`coqui-tts` 패키지는 XTTS v2 사용법을 직접 문서화하고 있으며**, 모델은 `TTS("tts_models/multilingual/multi-dataset/xtts_v2")`로 로드됩니다. 이는 다른 추론 스택을 통해 모델 가중치를 직접 사용하는 것 외에, 이 툴킷이 XTTS v2를 실행하는 주요 지원 방법이기 때문입니다. 해당 모델의 라이선스와 기능에 대한 전체 분석은 PromptQuorum의 전용 [XTTS v2 리뷰](/ko/power-local-llm/xtts-v2-review)를 참고하십시오.
+- 먼저 PyTorch와 torchaudio를 설치합니다. coqui-tts 0.27.4부터 PyTorch는 자동으로 설치되지 않으며, PyTorch 2.9 이상에서는 torchcodec도 필요합니다. 프로젝트는 가상 환경에서 uv 사용을 권장합니다: `uv pip install torch torchaudio torchcodec --torch-backend=auto` 실행 후 `uv pip install coqui-tts`(`pip`도 가능). Python 3.10부터 3.14까지 지원합니다. 예전 `TTS`가 아니라 `coqui-tt
+- `TTS` 객체에서 `.to("cuda")`를 호출하면 NVIDIA GPU에서 추론합니다. 특히 XTTS v2에 도움이 됩니다. 생성자의 예전 인자 `gpu=True`는 더 이상 권장되지 않습니다.
+- coqui-tts 첫 실행 오류의 대부분은 패키지 분리 또는 직접 설치해야 하는 PyTorch 때문입니다.
+- **Coqpit 포크 오류.** `coqui-tts switched to a forked version of Coqpit, but you still have the original package installed` 메시지가 나오면 예전 `coqpit` 패키지가 포크와 충돌하는 것입니다. `pip uninstall coqpit` → `pip install coqpit-config`를 실행하거나 새 가상 환경을 만드십시오.
+- **PyTorch 또는 torchaudio 누락.** `TTS`를 불러오기 전에 PyTorch 공식 안내(CPU, CUDA, ROCm)에 따라 둘 다 설치하십시오.
+- **torchcodec 오류.** PyTorch 2.9 이상에서는 `torchcodec`도 설치하십시오.
+- **예전 `TTS` 패키지가 설치되지 않음.** 마지막 릴리스 `TTS` 0.22.0은 Python 3.12 미만만 지원합니다. `coqui-tts`를 설치하십시오.
+- **로컬 Python 설정 없이.** 프로젝트는 Docker 이미지를 제공합니다: CPU용 `ghcr.io/idiap/coqui-tts-cpu`, NVIDIA GPU용 `ghcr.io/idiap/coqui-tts`.
+- **XTTS v2 모델은 별도로 Coqui Public Model License(CPML) 하에 라이선스되어 있으며, 이는 비상업적입니다** — 이는 모델 가중치와 그 생성된 오디오 출력에 적용되며, 이를 실행하는 Coqui TTS 툴킷 코드에는 적용되지 않습니다. 해당 라이선스에 대한 전체 분석은 PromptQuorum의 [XTTS v2 리뷰](/ko/power-local-llm/xtts-v2-review)를 참고하십시오.
+- **원본의, 관리되지 않는 저장소를 기반으로 구축하는 경우.** `pip install coqui-tts`(관리되는 포크) 대신 `pip install TTS`(원본 패키지명)를 실행하면, 2024년 2월 이후 업데이트를 받지 못한 코드를 기반으로 구축하는 것입니다 — 의존하기 전에 튜토리얼이나 의존성이 실제로 어떤 패키지를 참조하는지 확인하십시오.
+- **허락 없이 목소리 복제하기.** 프로젝트 문서는 본인 동의 없이 타인을 사칭하거나 속이는 데 음성 복제를 사용해서는 안 된다고 명시합니다. 먼저 당사자의 허락을 받으십시오. 목소리와 초상에 관한 법은 국가마다 다릅니다. 이는 법률 자문이 아닙니다.
+- [XTTS v2](/ko/power-local-llm/xtts-v2-review)
+- 영어 중심 TTS 연구 모델, 참조 화자 지원
+- 원본 coqui-ai/TTS 저장소는 더 이상 적극적으로 관리되지 않습니다 — 회사 Coqui AI가 2023년 12월 유료 서비스를 종료한 이후, 2024년 2월부터 새로운 커밋이 없습니다. 적극적으로 관리되는 커뮤니티 포크인 idiap/coqui-ai-TTS가 Idiap 연구소 아래에서 개발을 이어가고 있으며, PyPI에 coqui-tts 패키지로 배포되고 있고, 2026년 10월까지도 릴리스가 이어지고 있습니다.
+- TTS는 원본 PyPI 패키지명으로, 2024년 2월 이후 업데이트가 없는 관리되지 않는 coqui-ai/TTS 저장소와 연결되어 있습니다. coqui-tts는 적극적으로 관리되는 포크의 패키지명으로, Idiap 연구소 아래의 idiap/coqui-ai-TTS 저장소에서 배포되며, 2026년 10월의 v0.28.0를 포함해 정기적으로 릴리스됩니다. 업데이트를 계속 받는 버전을 원한다면 coqui-tts를 설치하십시오.
+- Coqui TTS의 개발사 Coqui AI는 2023년 12월 유료 호스팅 서비스를 종료하고 2024년 1월 초 폐업을 발표했습니다. 언론 보도는 자금 조달과 수익화의 어려움을 원인으로 지목합니다. 오픈소스 툴킷은 계속 사용할 수 있으며, 개발은 커뮤니티 포크에서 이어지고 있습니다.
+- PyPI 등록 정보에 따르면 적극적으로 관리되는 coqui-tts의 최신 릴리스는 v0.28.0이며, 2026년 10월 19일에 공개되었습니다. 포크 저장소의 마지막 업데이트는 2026년 12월 10일입니다.
+- 예. coqui-tts로 실행하는 XTTS v2는 한국어를 포함한 17개 언어를 지원합니다: en, es, fr, de, it, pt, pl, tr, ru, nl, cs, ar, zh-cn, ja, hu, ko, hi. `language="ko"`를 지정합니다. 한국어 처리를 위한 `coqui-tts[ko]` 선택 의존성이 있습니다. PromptQuorum은 언어별 출력 품질을 테스트하지 않았습니다.
+- 프로젝트는 데스크톱 설치 프로그램이 아니라 Python 패키지와 Docker 이미지로 배포합니다. PyTorch와 torchaudio를 설치한 뒤 `pip install coqui-tts`를 실행하거나 `ghcr.io/idiap/coqui-tts-cpu`를 받으십시오. 모델 파일은 처음 사용할 때 다운로드됩니다.
+- "switched to a forked version of Coqpit" 오류는 어떻게 해결합니까?
+- 원래 `coqpit` 패키지가 포크와 함께 설치되어 있다는 뜻입니다. `pip uninstall coqpit` → `pip install coqpit-config`를 실행하거나 새 가상 환경에 coqui-tts를 설치하십시오.
+- Coqui TTS는 배후 회사가 문을 닫은 후 오픈소스 인프라에 무슨 일이 일어나는지 보여주는 진정으로 유용한 사례 연구입니다: 원본 저장소는 2024년 2월에 조용해졌지만 소프트웨어는 사라지지 않았습니다 — 한 연구 기관이 관리를 이어받아 패키지명을 바꾸고 2026년까지 계속 릴리스를 출시했습니다. 오늘날 이를 평가하는 누구에게나 실용적인 결론은 간단합니다: 원본 `TTS` 패키지가 아니라 `coqui-tts`를 설치하고, 툴킷의 MPL-2.0 라이선스가 실행 가능한 XTTS v2 모델의 비상업적 CPML 라이선스와는 별개라는 점
+- [coqui-tts 설치 문서](https://coqui-tts.readthedocs.io/en/latest/installation.html)
+- [Josh Meyer: Coqui 폐업 발표](https://x.com/_josh_meyer_/status/1742522906041635166)
+- [CB Insights: Coqui 투자 정보](https://www.cbinsights.com/company/coqui/financials)
+- [Meta MMS 독일어 모델 카드(CC-BY-NC 4.0)](https://huggingface.co/facebook/mms-tts-deu)
+- [XTTS v2 리뷰](/ko/power-local-llm/xtts-v2-review) — 이 툴킷이 실행할 수 있는 음성 복제 모델의 전체 분석.

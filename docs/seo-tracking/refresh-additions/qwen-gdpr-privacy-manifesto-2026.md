@@ -1,0 +1,818 @@
+
+## 2026-12-13 (vs origin/main)
+- Every prompt sent to a cloud AI leaves your systems. If it reaches a server outside the EEA and contains personal data, GDPR Chapter V requires a legal basis for the transfer. Running open-weight models such as Qwen3.8-27B on your own hardware avoids that transfer for inference. This manifesto makes
+- Qwen 3 run locally can avoid GDPR Article 44 transfers when nothing sends data out. EU data residency and DPA requirements explained.
+- **Running an open-weight Qwen model on your own EU hardware avoids a GDPR third-country transfer for your prompts, as long as nothing in the setup sends data out. Qwen3.8-27B is Apache 2.0, and its [model card](https://huggingface.co/Qwen/Qwen3.8-27B) reports 90.3 on LiveCodeBench v6 (vendor-reporte
+- Why are open-weight local LLMs like Qwen easier to use under GDPR?
+- A cloud AI API sends your prompts to the provider. If the processing happens outside the EEA, you need a Chapter V basis such as an adequacy decision or Standard Contractual Clauses. A model on your own hardware does not create that transfer. Lawful basis, security and record-keeping duties still ap
+- Cloud AI outside the EEA = a data transfer that needs a Chapter V basis
+- Local model = prompts are processed on your own hardware, not by a provider
+- Qwen3.8-27B: Apache 2.0, 90.3 on LiveCodeBench v6 per its model card (vendor figure)
+- Qwen Chat and Alibaba Cloud APIs are hosted services with their own terms
+- Open weights can be tested and pinned to one version
+- Is Qwen Safe? Where Your Data Goes
+- **Architecture matters**: Running open weights on your own EU hardware keeps prompts away from outside providers, so inference itself creates no third-country transfer.
+- **Qwen3.8-27B**: Apache 2.0, 90.3 on LiveCodeBench v6 and 61.7 on SWE-bench Pro per its model card (vendor figures). It suits a 24 GB GPU. GDPR compliance still depends on your controls and lawful basis.
+- **GDPR Articles 25, 32, 44**: Local deployment supports data protection by design (Art. 25) and security measures (Art. 32) and can avoid third-country transfers (Art. 44). It does not meet these duties on its own.
+- **EU AI Act**: Duties for general-purpose AI model providers have applied since 2 August 2025. Running a published model inside your own organisation normally makes you a deployer, not the model provider.
+- **The counter-argument**: Cloud providers offer DPAs, SCCs, the EU-US Data Privacy Framework and EU data residency. These are valid tools; local processing removes one layer of the assessment.
+- Data you do not send to a provider cannot leak from that provider
+- Data that is not sent to a provider cannot be exposed in a breach at that provider. Local inference removes the external API, but your own systems still need to be secured.
+- [Standard Contractual Clauses (SCCs) under GDPR Article 46](https://eur-lex.europa.eu/eli/reg/2016/679/oj) legitimize the transfer and create legal accountability between controller and recipient. Post-Schrems II, SCCs must be supplemented by a [Transfer Impact Assessment](https://edpb.europa.eu/our
+- Article 53 of the EU AI Act requires providers of general-purpose AI models to keep documentation, adopt a copyright policy and publish a summary of training content. Open-source models without systemic risk are exempt from part of the documentation duty. Open weights also let you test model behavio
+- Local models are now strong enough for many tasks
+- Qwen3.8-27B reports 90.3 on LiveCodeBench v6 and 61.7 on SWE-bench Pro on its [model card](https://huggingface.co/Qwen/Qwen3.8-27B). These are vendor figures: test the model on your own tasks before you replace a cloud service.
+- Apache 2.0, used by Qwen3.8-27B and Qwen4-35B-A3B, grants perpetual rights to use, modify and distribute under its conditions. A provider can change hosted API terms. Some other Qwen models use Qwen\'s own licences.
+- No single model optimises cost, quality, latency, and compliance simultaneously. Routing tasks by type — local open-weight for GDPR-sensitive data, cloud for non-sensitive scale tasks — narrows the set of data flows you have to assess.
+- Closed cloud AI models present a structural GDPR problem that contracts can manage but not remove. When you send a prompt to OpenAI, Anthropic, or Google, you transfer data to their servers. The model processes it. Depending on the product and settings, logging, abuse monitoring or model training ma
+- The [Schrems II ruling of the EU Court of Justice (C-311/18)](https://curia.europa.eu/juris/document/document.jsf?text=&docid=228677&pageIndex=0&doclang=EN&mode=lst&dir=&occ=first&part=1&cid=2748) held that Standard Contractual Clauses may need supplementary measures where the destination country do
+- EU data protection authorities look closely at cloud AI: the [Italian Garante temporarily restricted ChatGPT in 2023](https://www.garanteprivacy.it/), the [Polish UODO opened proceedings on a ChatGPT complaint](https://uodo.gov.pl/), and the [Hamburg data protection authority published guidance on u
+- Closed cloud AI models create structural GDPR transfer obligations. [Standard Contractual Clauses](https://eur-lex.europa.eu/eli/reg/2016/679/oj) legitimize transfers and create accountability under Article 46, but must be supplemented by [Transfer Impact Assessment](https://edpb.europa.eu/our-work-
+- Open-weight models publish the trained model parameters — the numerical values that define the model\'s behaviour. This distinguishes them from open-source models (which also publish training code) and closed APIs (which publish neither). The [Qwen 3 family](https://huggingface.co/Qwen), [Llama](htt
+- Reproducibility is the second benefit. When a cloud provider updates or retires a model, your prompts, test suites and expected outputs can change. A local open-weight model stays on the version you downloaded.
+- Licence terms are the third benefit. Apache 2.0 grants perpetual rights to use these models under its conditions, while hosted API providers can change prices, usage policies and model availability. Check the licence of the exact model, because not every Qwen release is Apache 2.0.
+- The newest open release listed here is [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (Apache 2.0). PromptQuorum found no downloadable weights for [Qwen4-Max](https://qwen.ai/blog?id=qwen4-max) on [Qwen\'s Hugging Face page](https://huggingface.co/Qwen), so check hosting terms for it ins
+- Is Qwen Safe? Where Your Data Goes
+- Safety depends on how you use Qwen, not only on who made it. Downloaded weights and hosted services handle data differently.
+- For Qwen Chat, a third-party review by [VDF AI](https://vdf.ai/blog/is-qwen-safe/) reports that the privacy policy names Singapore as the storage location, allows de-identified content to be used for training and offers an opt-out by email. Read the current [Qwen privacy policy](https://qwen.ai/priv
+- For the API, [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/regions/) lists a Frankfurt region with a European Union deployment scope. With a Global scope, requests can be processed outside the EU, so choose the scope deliberately and sign a data processing agreement.
+- Local use still needs checks: confirm that your runtime, editor plug-ins and logs send nothing out. The [Qwen Code data privacy page](https://qwenlm.github.io/qwen-code-docs/1.x/en/users/data-privacy/) documents a usage statistics setting you can turn off. PromptQuorum has not tested the network beh
+- Open weights on your hardware
+- Telemetry, plug-ins, logs
+- Alibaba Cloud Model Studio API
+- Depends on region and scope
+- EU scope in Frankfurt, DPA
+- The model provider you choose
+- Qwen4-35B-A3B and Qwen3.8-27B
+- Qwen3.5 and Qwen3.6 open models
+- Qwen Community License 1.0
+- Verify the licence on the model\'s Hugging Face page before production use. The two custom Qwen licences require a separate licence for some model-as-a-service or AI work assistant businesses; internal use is excluded from that requirement.
+- The GDPR articles most relevant to AI deployment, comparing local open weights with a cloud API. The local column assumes self-hosting with no telemetry and no outside access.
+- [Art. 5](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Data Minimisation
+- ✅ Stays in-house in this setup
+- [Art. 25](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Data Protection by Design
+- [Art. 32](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Technical Measures
+- [Art. 44](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Cross-Border Transfers
+- [Art. 28](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Processor Obligations
+- Local LLM deployment supports [GDPR Article 25](https://eur-lex.europa.eu/eli/reg/2016/679/oj) (data protection by design) and can avoid [Article 44](https://eur-lex.europa.eu/eli/reg/2016/679/oj) transfer duties because prompts are not sent to an outside provider.
+- The [EU AI Act (Regulation 2024/1689)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) entered into force on 1 August 2024 and applies in stages. Article 53 duties for general-purpose AI (GPAI) model providers have applied since 2 August 2025. Article 55 adds duties for models with systemic risk, pr
+- Article 53 requires technical documentation, information for downstream providers, a copyright policy and a public summary of training content. Free and open-source models without systemic risk are exempt from the first two, not from the copyright policy or the summary. Article 55 adds model evaluat
+- An organisation that runs Qwen3.8-27B internally is normally a deployer, not the model provider. Deployers still have duties, including AI literacy, the prohibited practices and the Article 50 transparency rules, which have applied since 2 August 2026. If you substantially modify a model or ship you
+- In practice, the model duties sit mainly with model makers. Running a published model locally does not remove your GDPR or deployer duties.
+- The Qwen model cards cited here do not state training compute. A 27B model is generally expected to be far below the 10^25 FLOP presumption, but follow [EU AI Office](https://digital-strategy.ec.europa.eu/en/policies/ai-office) guidance.
+- This is correct. Microsoft Azure, AWS and Google Cloud offer EU regions. Anthropic and OpenAI offer DPAs with EU SCCs, and certified US companies can rely on the EU-US Data Privacy Framework. For many organisations, especially those without ML infrastructure teams, cloud AI with the right safeguards
+- The key variable is data sensitivity. For general-purpose tasks without personal data, cloud AI is operationally superior. For healthcare, legal, financial services, and any prompt containing personal data at scale, local open-weight LLMs are usually the simpler architecture to assess.
+- [Qwen 3.6 vs Claude Sonnet 5 vs DeepSeek API: Local or Cloud](/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [How to Run Qwen Locally: Ollama and LM Studio Guide](/local-llms/run-qwen-locally-guide-2026)
+- [Is Qwen GDPR Compliant? Short Answer](/prompt-bites/is-qwen-gdpr-compliant)
+- No. It requires a lawful basis for processing and, for transfers outside the EEA, a Chapter V mechanism: an adequacy decision (such as the EU-US Data Privacy Framework for certified US companies) or safeguards such as SCCs. You also need a data processing agreement and data minimisation. Local LLMs 
+- Is DeepSeek\'s hosted service suitable for EU personal data?
+- Treat it as high risk. DeepSeek\'s [privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) says it processes and stores personal data in China, which has no EU adequacy decision. You would need a Chapter V safeguard and a transfer assessment, so ask your DPO first. The
+- In part. Internal use of a published model normally makes you a deployer, with duties such as AI literacy, the prohibited practices and applicable transparency rules. Article 53 model duties fall on the model provider. If you modify the model substantially or offer your own AI system, your role can 
+- Is Qwen3.8-27B Apache 2.0 licensed?
+- Yes, according to its Hugging Face model card. That does not apply to every Qwen release: Qwen3.8-Flash-Next and Qwen3.8-2.4T-A95B use Qwen\'s own licences. Verify the licence of the exact model before production use.
+- What is the EU AI Act\'s systemic risk threshold?
+- A general-purpose AI model is presumed to have systemic risk when its training compute exceeds 10^25 FLOPs, and the Commission can also designate models. The threshold concerns training of the model, not the compute you use to run it. Not every provider publishes training compute.
+- Is Qwen safe to use, and does it send data to China?
+- It depends on the route. Downloaded weights run by a local tool process prompts on your machine. Hosted services process them on provider servers: the [Model Studio regions](https://www.alibabacloud.com/help/en/model-studio/regions/) include Beijing, and Global scopes can process requests outside th
+- Is Qwen banned or restricted in the EU?
+- PromptQuorum has not found an EU-wide ban on Qwen. Limits can still come from your employer, sector rules, your transfer assessment or the licence of a specific model. Check the current position before a regulated rollout.
+- Does Qwen Chat use my data for training?
+- A [VDF AI review](https://vdf.ai/blog/is-qwen-safe/) reports that the Qwen Chat policy allows de-identified content to be used for training, with an opt-out by email, and that business data sent to Model Studio is not used for training by default. Confirm both in the current terms.
+- [Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [GDPR, Regulation 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [EU AI Act, Regulation 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [European Commission adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)
+- [EDPB Recommendations 01/2020](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer-tools_en)
+- [Alibaba Cloud Model Studio regions](https://www.alibabacloud.com/help/en/model-studio/regions/)
+- [Qwen privacy policy](https://qwen.ai/privacypolicy)
+- [VDF AI: Is Qwen safe?](https://vdf.ai/blog/is-qwen-safe/)
+- [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- Cada prompt enviado a una IA en la nube sale de tus sistemas. Si llega a un servidor fuera del EEE y contiene datos personales, el capítulo V del RGPD exige una base jurídica para la transferencia. Ejecutar modelos de pesos abiertos como Qwen3.8-27B en hardware propio evita esa transferencia en la i
+- Qwen 3 en local puede evitar transferencias del Artículo 44 del RGPD si nada envía datos fuera. Residencia de datos en la UE.
+- **Ejecutar un modelo Qwen de pesos abiertos en tu propio hardware dentro de la UE evita que tus prompts se transfieran a un tercer país, siempre que nada en la instalación envíe datos al exterior. Qwen3.8-27B tiene licencia Apache 2.0 y su [ficha de modelo](https://huggingface.co/Qwen/Qwen3.8-27B) i
+- ¿Por qué los LLM locales de pesos abiertos como Qwen son más fáciles de usar con el RGPD?
+- Una API de IA en la nube envía tus prompts al proveedor. Si el tratamiento ocurre fuera del EEE, necesitas una base del capítulo V, como una decisión de adecuación o cláusulas contractuales tipo. Un modelo en tu propio hardware no genera esa transferencia. La base jurídica, la seguridad y los regist
+- IA en la nube fuera del EEE = transferencia que necesita una base del capítulo V
+- Modelo local = los prompts se procesan en tu hardware, no en un proveedor
+- Qwen3.8-27B: Apache 2.0, 90,3 en LiveCodeBench v6 según su ficha (cifra del fabricante)
+- Qwen Chat y las API de Alibaba Cloud son servicios alojados con sus condiciones
+- Los pesos abiertos se pueden probar y fijar en una versión
+- ¿Es seguro Qwen? Adónde van tus datos
+- **La arquitectura importa**: con pesos abiertos en tu hardware dentro de la UE los prompts no llegan a proveedores externos, así que la inferencia no crea transferencias a terceros países.
+- **Qwen3.8-27B**: Apache 2.0, 90,3 en LiveCodeBench v6 y 61,7 en SWE-bench Pro según su ficha (cifras del fabricante). Encaja en una GPU de 24 GB. El cumplimiento del RGPD sigue dependiendo de tus controles y tu base jurídica.
+- **RGPD artículos 25, 32 y 44**: el despliegue local apoya la protección desde el diseño (art. 25) y las medidas de seguridad (art. 32), y puede evitar transferencias a terceros países (art. 44). Por sí solo no cumple esas obligaciones.
+- **Ley de IA de la UE**: las obligaciones de los proveedores de modelos de IA de uso general se aplican desde el 2 de agosto de 2025. Ejecutar internamente un modelo publicado te convierte normalmente en responsable del despliegue, no en proveedor del modelo.
+- **El contraargumento**: los proveedores de nube ofrecen DPA, cláusulas tipo, el Marco de Privacidad de Datos UE-EE. UU. y residencia de datos en la UE. Son herramientas válidas; el tratamiento local elimina un paso de la evaluación.
+- Los datos que no envías a un proveedor no pueden filtrarse desde ese proveedor
+- Los datos que no se envían a un proveedor no pueden quedar expuestos en una brecha suya. La inferencia local elimina la API externa, pero tus propios sistemas siguen necesitando protección.
+- Las [Cláusulas Contractuales Estándar (SCCs) del Artículo 46 del RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj) legitiman la transferencia y crean responsabilidad legal entre el responsable y el destinatario. Tras Schrems II, las SCCs deben complementarse con una [Evaluación de Impacto de la T
+- El artículo 53 de la Ley de IA exige a los proveedores de modelos de uso general documentación, una política de derechos de autor y un resumen del contenido de entrenamiento. Los modelos de código abierto sin riesgo sistémico quedan exentos de parte de la documentación. Los pesos abiertos permiten a
+- Los modelos locales ya bastan para muchas tareas
+- Qwen3.8-27B declara 90,3 en LiveCodeBench v6 y 61,7 en SWE-bench Pro en su [ficha de modelo](https://huggingface.co/Qwen/Qwen3.8-27B). Son cifras del fabricante: prueba el modelo con tus tareas antes de sustituir un servicio en la nube.
+- Apache 2.0, usada por Qwen3.8-27B y Qwen4-35B-A3B, concede bajo sus condiciones derechos perpetuos de uso, modificación y distribución. El proveedor de una API alojada puede cambiar sus condiciones. Otros modelos Qwen usan licencias propias.
+- Ningún modelo único optimiza coste, calidad, latencia y cumplimiento simultáneamente. Enrutar tareas por tipo — pesos abiertos locales para datos sensibles al RGPD, nube para tareas de escala no sensibles — reduce los flujos de datos que hay que evaluar.
+- Los modelos de IA en la nube cerrados presentan un problema estructural del RGPD que los contratos pueden gestionar, pero no eliminar. Cuando envías un prompt a OpenAI, Anthropic o Google, transfieres datos a sus servidores. El modelo los procesa. Según el producto y la configuración, el registro, e
+- La [sentencia Schrems II del Tribunal de Justicia de la UE (C-311/18)](https://curia.europa.eu/juris/document/document.jsf?text=&docid=228677&pageIndex=0&doclang=EN&mode=lst&dir=&occ=first&part=1&cid=2748) estableció que las cláusulas contractuales tipo pueden requerir medidas complementarias cuando
+- Las autoridades de protección de datos de la UE vigilan de cerca la IA en la nube: el [Garante italiano restringió temporalmente ChatGPT en 2023](https://www.garanteprivacy.it/), la [UODO polaca abrió un procedimiento por una reclamación sobre ChatGPT](https://uodo.gov.pl/) y la [autoridad de Hambur
+- Los modelos de IA en la nube cerrados crean obligaciones estructurales de transferencia según el RGPD. Las [Cláusulas Contractuales Estándar](https://eur-lex.europa.eu/eli/reg/2016/679/oj) legitiman las transferencias y crean responsabilidad según el Artículo 46, pero deben complementarse con una [E
+- Los modelos de pesos abiertos publican los parámetros del modelo entrenado — los valores numéricos que definen el comportamiento del modelo. Esto los distingue de los modelos de código abierto (que también publican el código de entrenamiento) y de las APIs cerradas (que no publican ninguno). La [fam
+- La reproducibilidad es la segunda ventaja. Cuando un proveedor de nube actualiza o retira un modelo, tus prompts, pruebas y resultados esperados pueden cambiar. Un modelo local de pesos abiertos se queda en la versión que descargaste.
+- La licencia es la tercera ventaja. Apache 2.0 concede bajo sus condiciones derechos de uso perpetuos, mientras que un proveedor de API alojada puede cambiar precios, normas de uso y modelos disponibles. Revisa la licencia del modelo exacto, porque no todas las versiones de Qwen son Apache 2.0.
+- La versión abierta más reciente citada aquí es [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (Apache 2.0). PromptQuorum no encontró pesos descargables de [Qwen4-Max](https://qwen.ai/blog?id=qwen4-max) en la [página de Qwen en Hugging Face](https://huggingface.co/Qwen), así que revisa su
+- ¿Es seguro Qwen? Adónde van tus datos
+- La seguridad depende de cómo uses Qwen, no solo de quién lo creó. Los pesos descargados y los servicios alojados tratan los datos de forma distinta.
+- Sobre Qwen Chat, un análisis de un tercero, [VDF AI](https://vdf.ai/blog/is-qwen-safe/), indica que la política de privacidad señala Singapur como lugar de almacenamiento, permite entrenar con contenido desidentificado y ofrece exclusión por correo. Lee la [política de privacidad de Qwen](https://qw
+- Para la API, [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/regions/) ofrece una región en Fráncfort con ámbito Unión Europea. Con un ámbito Global las solicitudes pueden procesarse fuera de la UE: elige el ámbito de forma consciente y firma un contrato de encargo del
+- El uso local también exige comprobaciones: confirma que el motor, los complementos del editor y los registros no envían nada fuera. La [página de privacidad de Qwen Code](https://qwenlm.github.io/qwen-code-docs/1.x/en/users/data-privacy/) documenta un ajuste de estadísticas de uso que puedes desacti
+- Pesos abiertos en tu hardware
+- Telemetría, complementos, registros
+- API de Alibaba Cloud Model Studio
+- Ámbito UE en Fráncfort, DPA
+- Qwen Chat y aplicación Qwen
+- Política, exclusión de entrenamiento
+- En el proveedor de modelo elegido
+- Qwen4-35B-A3B y Qwen3.8-27B
+- Modelos abiertos Qwen3.5 y Qwen3.6
+- Qwen Community License 1.0
+- Verifica la licencia en la página de Hugging Face del modelo antes de usarlo en producción. Las dos licencias propias de Qwen exigen una licencia aparte para ciertos negocios de modelo como servicio o asistente de trabajo con IA; el uso interno queda excluido de ese requisito.
+- Los artículos del RGPD más relevantes para desplegar IA, comparando pesos abiertos locales con una API en la nube. La columna local supone autoalojamiento sin telemetría ni acceso externo.
+- [Art. 5](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Minimización de Datos
+- ✅ En este montaje, todo queda en casa
+- [Art. 25](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Protección de Datos por Diseño
+- [Art. 32](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Medidas Técnicas
+- [Art. 44](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Transferencias Transfronterizas
+- [Art. 28](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Obligaciones del Encargado
+- Un LLM local apoya el [artículo 25 del RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj) (protección desde el diseño) y puede evitar las obligaciones de transferencia del [artículo 44](https://eur-lex.europa.eu/eli/reg/2016/679/oj), porque los prompts no se envían a un proveedor externo.
+- La [Ley de IA de la UE (Reglamento 2024/1689)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) entró en vigor el 1 de agosto de 2024 y se aplica por fases. Las obligaciones del artículo 53 para proveedores de modelos de IA de uso general se aplican desde el 2 de agosto de 2025. El artículo 55 añade 
+- El artículo 53 exige documentación técnica, información para proveedores posteriores, una política de derechos de autor y un resumen público del contenido de entrenamiento. Los modelos libres y de código abierto sin riesgo sistémico quedan exentos de las dos primeras, no de la política ni del resume
+- Una organización que ejecuta Qwen3.8-27B internamente es normalmente responsable del despliegue, no proveedora del modelo. Aun así tiene obligaciones, como la alfabetización en IA, las prácticas prohibidas y la transparencia del artículo 50, aplicable desde el 2 de agosto de 2026. Si modificas susta
+- En la práctica, las obligaciones sobre el modelo recaen sobre todo en quienes lo crean. Ejecutar en local un modelo publicado no elimina tus obligaciones del RGPD ni de despliegue.
+- Las fichas de Qwen citadas aquí no indican el cómputo de entrenamiento. Un modelo de 27B debería estar muy por debajo del umbral de presunción de 10^25 FLOPs, pero sigue las orientaciones de la [Oficina de IA](https://digital-strategy.ec.europa.eu/en/policies/ai-office).
+- Es cierto. Microsoft Azure, AWS y Google Cloud ofrecen regiones en la UE. Anthropic y OpenAI ofrecen DPA con cláusulas tipo, y las empresas estadounidenses certificadas pueden acogerse al Marco de Privacidad de Datos. Para muchas organizaciones, sobre todo sin equipo de infraestructura de ML, la IA 
+- La variable clave es la sensibilidad de los datos. Para tareas de propósito general sin datos personales, la IA en la nube es operativamente superior. Para sanidad, servicios legales, servicios financieros y cualquier prompt que contenga datos personales a escala, los LLMs locales de pesos abiertos 
+- [Qwen 3.6 vs Claude Sonnet 5 vs API de DeepSeek: local o nube](/es/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [Por qué empresas de la UE pasan a Qwen en local](/es/blog/eu-companies-local-qwen-gdpr-shift)
+- [Cómo ejecutar Qwen en local: guía de Ollama y LM Studio](/es/local-llms/run-qwen-locally-guide-2026)
+- [Cumplimiento empresarial con LLM locales](/es/local-llms/enterprise-compliance-local-llms)
+- [¿Cumple Qwen el RGPD? Respuesta corta](/es/prompt-bites/is-qwen-gdpr-compliant)
+- ¿Prohíbe el RGPD la IA en la nube a las organizaciones de la UE?
+- No. Exige una base jurídica para el tratamiento y, para transferencias fuera del EEE, un mecanismo del capítulo V: una decisión de adecuación (como el Marco de Privacidad de Datos para empresas estadounidenses certificadas) o garantías como las cláusulas tipo. Además, contrato de encargo y minimizac
+- ¿Sirve el servicio alojado de DeepSeek para datos personales de la UE?
+- Trátalo como de alto riesgo. La [política de privacidad de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) dice que trata y almacena datos personales en China, que no tiene decisión de adecuación de la UE. Harían falta una garantía del capítulo V y una evaluación de l
+- ¿Se aplica la Ley de IA a un Qwen ejecutado en local?
+- En parte. El uso interno de un modelo publicado te convierte normalmente en responsable del despliegue, con obligaciones como alfabetización en IA, prácticas prohibidas y transparencia cuando proceda. Las obligaciones del artículo 53 recaen en el proveedor del modelo. Si lo modificas sustancialmente
+- ¿Tiene Qwen3.8-27B licencia Apache 2.0?
+- Sí, según su ficha en Hugging Face. No ocurre con todas las versiones: Qwen3.8-Flash-Next y Qwen3.8-2.4T-A95B usan licencias propias de Qwen. Verifica la licencia del modelo exacto antes de producción.
+- ¿Cuál es el umbral de riesgo sistémico de la Ley de IA?
+- Se presume riesgo sistémico en un modelo de IA de uso general cuando su cómputo de entrenamiento supera 10^25 FLOPs, y la Comisión también puede designar modelos. El umbral se refiere al entrenamiento, no al cómputo para ejecutarlo. No todos los proveedores publican esa cifra.
+- ¿Es seguro Qwen y envía datos a China?
+- Depende de la vía de uso. Los pesos descargados en una herramienta local procesan los prompts en tu equipo. Los servicios alojados los procesan en servidores del proveedor: las [regiones de Model Studio](https://www.alibabacloud.com/help/en/model-studio/regions/) incluyen Pekín, y los ámbitos Global
+- ¿Está Qwen prohibido o restringido en la UE?
+- PromptQuorum no ha encontrado una prohibición de Qwen en toda la UE. Puede haber límites por tu empresa, normas sectoriales, tu evaluación de transferencia o la licencia de un modelo. Comprueba la situación antes de un despliegue regulado.
+- ¿Usa Qwen Chat mis datos para entrenar?
+- Según un [análisis de VDF AI](https://vdf.ai/blog/is-qwen-safe/), la política de Qwen Chat permite entrenar con contenido desidentificado, con exclusión por correo, y la API de Model Studio no entrena por defecto con datos empresariales. Confirma ambos puntos en las condiciones vigentes.
+- [Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [GDPR, Regulation 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [EU AI Act, Regulation 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [European Commission adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)
+- [EDPB Recommendations 01/2020](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer-tools_en)
+- [Alibaba Cloud Model Studio regions](https://www.alibabacloud.com/help/en/model-studio/regions/)
+- [Qwen privacy policy](https://qwen.ai/privacypolicy)
+- [VDF AI: Is Qwen safe?](https://vdf.ai/blog/is-qwen-safe/)
+- [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- كل أمر ترسله إلى ذكاء اصطناعي سحابي يغادر أنظمتك. وإذا وصل إلى خادم خارج المنطقة الاقتصادية الأوروبية وتضمّن بيانات شخصية، يشترط الفصل الخامس من GDPR أساسًا قانونيًا للنقل. تشغيل نماذج ذات أوزان مفتوحة مثل Qwen3.8-27B على أجهزتك يتجنب هذا النقل أثناء الاستدلال. يدافع هذا البيان عن النماذج المحلية ذا
+- ⁨Qwen 3⁩ المنشور محليًا يمكنه تجنب النقل بموجب المادة ⁨44⁩ من ⁨GDPR⁩ ما دام لا شيء يرسل البيانات خارجًا. ⁨Apache 2.0⁩، ⁨90.3% LiveCodeBench v6⁩، ⁨24 GB VRAM⁩.
+- **تشغيل نموذج Qwen مفتوح الأوزان على أجهزتك داخل الاتحاد الأوروبي يتجنب نقل أوامرك إلى دولة ثالثة، ما دام لا يوجد في الإعداد ما يرسل البيانات إلى الخارج. يصدر Qwen3.8-27B برخصة Apache 2.0، وتذكر [بطاقة النموذج](https://huggingface.co/Qwen/Qwen3.8-27B) نتيجة 90.3 في LiveCodeBench v6 (رقم الشركة المطو
+- لماذا يسهل استخدام النماذج المحلية مفتوحة الأوزان مثل Qwen في ظل GDPR؟
+- ترسل واجهة الذكاء الاصطناعي السحابي أوامرك إلى المزوّد. وإذا جرت المعالجة خارج المنطقة الاقتصادية الأوروبية فأنت بحاجة إلى أساس وفق الفصل الخامس، مثل قرار الملاءمة أو البنود التعاقدية القياسية. النموذج على أجهزتك لا ينشئ هذا النقل. وتبقى التزامات الأساس القانوني والأمن وحفظ السجلات. ويُعد Qwen3.8-27
+- ذكاء سحابي خارج المنطقة الأوروبية = نقل بيانات يحتاج أساسًا من الفصل الخامس
+- نموذج محلي = تُعالج الأوامر على أجهزتك لا لدى المزوّد
+- Qwen3.8-27B: رخصة Apache 2.0 و90.3 في LiveCodeBench v6 بحسب البطاقة (رقم المطوّر)
+- Qwen Chat وواجهات Alibaba Cloud خدمات مستضافة بشروطها الخاصة
+- يمكن اختبار الأوزان المفتوحة وتثبيتها على إصدار واحد
+- هل Qwen آمن؟ أين تذهب بياناتك
+- **البنية مهمة**: تشغيل الأوزان المفتوحة على أجهزتك في الاتحاد الأوروبي يبقي الأوامر بعيدًا عن المزوّدين الخارجيين، فلا ينشئ الاستدلال نفسه نقلًا إلى دولة ثالثة.
+- **Qwen3.8-27B**: رخصة Apache 2.0، و90.3 في LiveCodeBench v6 و61.7 في SWE-bench Pro بحسب بطاقته (أرقام المطوّر). يناسب بطاقة بسعة 24 GB. ويظل الامتثال لـ GDPR رهنًا بضوابطك وأساسك القانوني.
+- **المواد 25 و32 و44 من GDPR**: يدعم النشر المحلي حماية البيانات بالتصميم (المادة 25) والتدابير الأمنية (المادة 32)، ويمكنه تجنب النقل إلى دول ثالثة (المادة 44). لكنه لا يفي بهذه الالتزامات وحده.
+- **قانون الذكاء الاصطناعي الأوروبي**: تسري التزامات مزوّدي نماذج الذكاء الاصطناعي للأغراض العامة منذ 2 أغسطس 2025. وتشغيل نموذج منشور داخل مؤسستك يجعلك عادةً ناشرًا للنظام (deployer) لا مزوّدًا للنموذج.
+- **الحجة المضادة**: يقدّم مزوّدو السحابة اتفاقيات معالجة البيانات وSCCs وإطار خصوصية البيانات بين الاتحاد الأوروبي والولايات المتحدة وإقامة البيانات في الاتحاد. هذه أدوات صالحة، والمعالجة المحلية تختصر خطوة من التقييم.
+- البيانات التي لا ترسلها إلى مزوّد لا يمكن أن تتسرب من عنده
+- البيانات التي لا تُرسل إلى مزوّد لا يمكن أن تنكشف في اختراق لديه. يزيل الاستدلال المحلي الواجهة الخارجية، لكن أنظمتك تظل بحاجة إلى التأمين.
+- تُضفي [البنود التعاقدية القياسية (SCCs) بموجب المادة 46 من GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj) الشرعية على النقل وتنشئ مسؤولية قانونية بين المتحكم والمستلم. بعد قضية Schrems II، يجب استكمال SCCs بـ [تقييم أثر النقل](https://edpb.europa.eu/our-work-tools/our-documents/recommendations
+- تُلزم المادة 53 من قانون الذكاء الاصطناعي الأوروبي مزوّدي النماذج للأغراض العامة بالتوثيق وسياسة لحقوق النشر وملخص لمحتوى التدريب. وتُعفى النماذج مفتوحة المصدر التي لا تحمل مخاطر منهجية من جزء من التوثيق. كما تتيح الأوزان المفتوحة اختبار سلوك النموذج بنفسك.
+- أصبحت النماذج المحلية كافية لكثير من المهام
+- يذكر Qwen3.8-27B في [بطاقة النموذج](https://huggingface.co/Qwen/Qwen3.8-27B) نتيجة 90.3 في LiveCodeBench v6 و61.7 في SWE-bench Pro. هذه أرقام المطوّر: اختبر النموذج على مهامك قبل أن تستبدل به خدمة سحابية.
+- تمنح رخصة Apache 2.0، المستخدمة في Qwen3.8-27B وQwen4-35B-A3B، حقوقًا دائمة للاستخدام والتعديل والتوزيع وفق شروطها. ويمكن للمزوّد تغيير شروط الواجهة المستضافة. وتستخدم نماذج Qwen أخرى رخصًا خاصة.
+- لا يوجد نموذج واحد يحسّن التكلفة والجودة والكمون والامتثال في آن واحد. توجيه المهام حسب النوع — الأوزان المفتوحة المحلية للبيانات الحساسة لـ GDPR، والسحابة للمهام واسعة النطاق غير الحساسة — يقلّل تدفقات البيانات التي عليك تقييمها.
+- تطرح نماذج الذكاء الاصطناعي السحابية المغلقة مشكلة هيكلية في GDPR يمكن للعقود إدارتها لا إزالتها. عندما ترسل أمرًا إلى OpenAI أو Anthropic أو Google، فإنك تنقل البيانات إلى خوادمها. يعالجها النموذج. وبحسب المنتج وإعداداته قد تشمل هذه البيانات عمليات التسجيل أو مراقبة إساءة الاستخدام أو التدريب. تُضف
+- قضى [حكم Schrems II لمحكمة العدل الأوروبية (C-311/18)](https://curia.europa.eu/juris/document/document.jsf?text=&docid=228677&pageIndex=0&doclang=EN&mode=lst&dir=&occ=first&part=1&cid=2748) بأن البنود التعاقدية القياسية قد تحتاج إلى تدابير إضافية عندما لا يوفر بلد الوجهة حماية مكافئة في جوهرها. وتشر
+- تتابع سلطات حماية البيانات الأوروبية الذكاء الاصطناعي السحابي عن كثب: [قيّدت الهيئة الإيطالية Garante خدمة ChatGPT مؤقتًا في 2023](https://www.garanteprivacy.it/)، و[فتحت الهيئة البولندية UODO إجراءً بشأن شكوى ضد ChatGPT](https://uodo.gov.pl/)، و[نشرت سلطة هامبورغ إرشادات لاستخدام روبوتات المحادثة](
+- تخلق نماذج الذكاء الاصطناعي السحابية المغلقة التزامات نقل هيكلية بموجب GDPR. تُضفي [البنود التعاقدية القياسية](https://eur-lex.europa.eu/eli/reg/2016/679/oj) الشرعية على عمليات النقل وتنشئ مسؤولية بموجب المادة 46، لكن يجب استكمالها بـ [تقييم أثر النقل](https://edpb.europa.eu/our-work-tools/our-docum
+- تنشر النماذج ذات الأوزان المفتوحة معاملات النموذج المدرَّب — القيم العددية التي تحدد سلوك النموذج. هذا يميّزها عن النماذج مفتوحة المصدر (التي تنشر أيضًا كود التدريب) وعن واجهات API المغلقة (التي لا تنشر أيًا منهما). [عائلة Qwen 3](https://huggingface.co/Qwen) و[Llama](https://www.llama.com/) و[نماذج
+- قابلية الاستنساخ هي الفائدة الثانية. حين يحدّث المزوّد السحابي نموذجًا أو يوقفه قد تتغير أوامرك واختباراتك ومخرجاتك المتوقعة. أما النموذج المحلي مفتوح الأوزان فيبقى على الإصدار الذي نزّلته.
+- الرخصة هي الفائدة الثالثة. تمنح Apache 2.0 حقوق استخدام دائمة وفق شروطها، بينما يستطيع مزوّدو الواجهات المستضافة تغيير الأسعار وسياسات الاستخدام والنماذج المتاحة. تحقق من رخصة النموذج المحدد، فليست كل إصدارات Qwen برخصة Apache 2.0.
+- أحدث إصدار مفتوح مذكور هنا هو [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (رخصة Apache 2.0). لم تعثر PromptQuorum على أوزان قابلة للتنزيل لـ [Qwen4-Max](https://qwen.ai/blog?id=qwen4-max) في [صفحة Qwen على Hugging Face](https://huggingface.co/Qwen)، فتحقق من شروط الاستضافة بدل التخطيط
+- هل Qwen آمن؟ أين تذهب بياناتك
+- تتوقف السلامة على طريقة استخدامك Qwen لا على مطوّره فقط. فالأوزان المنزّلة والخدمات المستضافة تتعامل مع البيانات بطرق مختلفة.
+- بالنسبة إلى Qwen Chat، يذكر تحليل من طرف ثالث هو [VDF AI](https://vdf.ai/blog/is-qwen-safe/) أن سياسة الخصوصية تحدد سنغافورة مكانًا للتخزين، وتسمح بالتدريب على محتوى منزوع الهوية، وتتيح الانسحاب بالبريد الإلكتروني. اقرأ [سياسة خصوصية Qwen](https://qwen.ai/privacypolicy) السارية قبل إدخال بيانات شخصي
+- أما الواجهة البرمجية، فتعرض [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/regions/) منطقة فرانكفورت بنطاق نشر خاص بالاتحاد الأوروبي. ومع النطاق العالمي قد تُعالج الطلبات خارج الاتحاد، فاختر النطاق بوعي ووقّع اتفاقية معالجة بيانات.
+- الاستخدام المحلي يحتاج أيضًا إلى تحقق: تأكد من أن بيئة التشغيل وإضافات المحرر والسجلات لا ترسل شيئًا إلى الخارج. وتوثّق [صفحة خصوصية Qwen Code](https://qwenlm.github.io/qwen-code-docs/1.x/en/users/data-privacy/) إعدادًا لإحصاءات الاستخدام يمكنك تعطيله. لم تختبر PromptQuorum سلوك الشبكة لكل أداة.
+- القياس عن بعد والإضافات والسجلات
+- نطاق الاتحاد في فرانكفورت وDPA
+- السياسة والانسحاب من التدريب
+- لدى مزوّد النموذج المختار
+- Qwen4-35B-A3B وQwen3.8-27B
+- نماذج Qwen3.5 وQwen3.6 المفتوحة
+- Qwen Community License 1.0
+- تحقق من الرخصة في صفحة النموذج على Hugging Face قبل الإنتاج. تشترط رخصتا Qwen الخاصتان رخصة منفصلة لبعض أعمال النموذج كخدمة أو مساعد العمل الذكي، ويُستثنى الاستخدام الداخلي من هذا الشرط.
+- مواد GDPR الأكثر صلة بنشر الذكاء الاصطناعي، مع مقارنة الأوزان المفتوحة المحلية بالواجهة السحابية. يفترض عمود المحلي استضافة ذاتية بلا قياس عن بعد ولا وصول خارجي.
+- [المادة 5](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — تقليل البيانات
+- ✅ تبقى داخليًا في هذا الإعداد
+- [المادة 25](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — حماية البيانات بالتصميم
+- [المادة 32](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — التدابير التقنية
+- [المادة 44](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — عمليات النقل عبر الحدود
+- [المادة 28](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — التزامات المعالج
+- يدعم النشر المحلي [المادة 25 من GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj) (حماية البيانات بالتصميم)، ويمكنه تجنب التزامات النقل في [المادة 44](https://eur-lex.europa.eu/eli/reg/2016/679/oj) لأن الأوامر لا تُرسل إلى مزوّد خارجي.
+- دخل [قانون الذكاء الاصطناعي الأوروبي (اللائحة 2024/1689)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) حيز النفاذ في 1 أغسطس 2024 ويُطبّق على مراحل. تسري التزامات المادة 53 على مزوّدي النماذج للأغراض العامة منذ 2 أغسطس 2025. وتضيف المادة 55 التزامات على النماذج ذات المخاطر المنهجية، المفترضة عند 
+- تشترط المادة 53 توثيقًا تقنيًا ومعلومات للمزوّدين اللاحقين وسياسة لحقوق النشر وملخصًا عامًا لمحتوى التدريب. وتُعفى النماذج الحرة مفتوحة المصدر بلا مخاطر منهجية من الأولين، لا من سياسة حقوق النشر والملخص. وتضيف المادة 55 تقييم النموذج باختبارات عدائية، والإبلاغ عن الحوادث الجسيمة إلى [مكتب الذكاء الا
+- المؤسسة التي تشغّل Qwen3.8-27B داخليًا هي عادةً ناشر للنظام لا مزوّد للنموذج. ومع ذلك تقع عليها التزامات، منها الإلمام بالذكاء الاصطناعي والممارسات المحظورة وقواعد الشفافية في المادة 50 السارية منذ 2 أغسطس 2026. وإذا عدّلت النموذج تعديلًا جوهريًا أو طرحت نظامك الخاص فاطلب مشورة قانونية بشأن دورك.
+- عمليًا، تقع التزامات النموذج أساسًا على مطوّريه. وتشغيل نموذج منشور محليًا لا يُسقط التزاماتك بموجب GDPR أو بصفتك ناشرًا.
+- لا تذكر بطاقات Qwen المستشهد بها هنا حوسبة التدريب. يُتوقع أن يكون نموذج 27B أدنى كثيرًا من عتبة الافتراض 10^25 FLOPs، لكن تابع إرشادات [مكتب الذكاء الاصطناعي](https://digital-strategy.ec.europa.eu/en/policies/ai-office).
+- هذا صحيح. تقدّم Microsoft Azure وAWS وGoogle Cloud مناطق داخل الاتحاد الأوروبي. وتقدّم Anthropic وOpenAI اتفاقيات معالجة مع SCCs، ويمكن للشركات الأمريكية المعتمدة الاستناد إلى إطار خصوصية البيانات. وبالنسبة لكثير من المؤسسات، خاصة دون فريق لبنية تعلم الآلة، يُعد الذكاء السحابي بالضمانات المناسبة خيا
+- المتغير الرئيسي هو حساسية البيانات. للمهام العامة دون بيانات شخصية، يتفوق الذكاء الاصطناعي السحابي تشغيليًا. للرعاية الصحية والخدمات القانونية والخدمات المالية وأي أمر يحتوي على بيانات شخصية على نطاق واسع، تكون نماذج LLM المحلية ذات الأوزان المفتوحة عادةً البنية الأسهل تقييمًا.
+- [مقارنة Qwen 3.6 وClaude Sonnet 5 وواجهة DeepSeek: محلي أم سحابي](/ar/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [لماذا تتجه شركات أوروبية إلى Qwen المحلي](/ar/blog/eu-companies-local-qwen-gdpr-shift)
+- [تشغيل Qwen محليًا: دليل Ollama وLM Studio](/ar/local-llms/run-qwen-locally-guide-2026)
+- [الامتثال المؤسسي مع النماذج المحلية](/ar/local-llms/enterprise-compliance-local-llms)
+- [هل Qwen متوافق مع GDPR؟ إجابة قصيرة](/ar/prompt-bites/is-qwen-gdpr-compliant)
+- لا. يشترط أساسًا قانونيًا للمعالجة، وآلية من الفصل الخامس للنقل خارج المنطقة الاقتصادية الأوروبية: قرار ملاءمة (مثل إطار خصوصية البيانات للشركات الأمريكية المعتمدة) أو ضمانات مثل SCCs. ويلزم أيضًا اتفاقية معالجة وتقليل البيانات. ومع النموذج المحلي تزول مسألة النقل أثناء الاستدلال.
+- هل تصلح خدمة DeepSeek المستضافة لبيانات شخصية من الاتحاد الأوروبي؟
+- تعامل معها بوصفها عالية المخاطر. تنص [سياسة خصوصية DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) على معالجة البيانات الشخصية وتخزينها في الصين، ولا يوجد قرار ملاءمة أوروبي للصين. ستحتاج إلى ضمانة من الفصل الخامس وتقييم للنقل، فاستشر مسؤول حماية البيانات أولًا. أما ت
+- هل ينطبق قانون الذكاء الاصطناعي الأوروبي على Qwen المحلي؟
+- جزئيًا. الاستخدام الداخلي لنموذج منشور يجعلك عادةً ناشرًا، مع التزامات مثل الإلمام بالذكاء الاصطناعي والممارسات المحظورة وقواعد الشفافية المنطبقة. وتقع التزامات المادة 53 على مزوّد النموذج. وقد يتغير دورك إذا عدّلت النموذج جوهريًا أو قدّمت نظامك الخاص.
+- هل Qwen3.8-27B مرخّص برخصة Apache 2.0؟
+- نعم، وفق بطاقة النموذج على Hugging Face. ولا ينطبق ذلك على كل الإصدارات: يستخدم Qwen3.8-Flash-Next وQwen3.8-2.4T-A95B رخص Qwen الخاصة. تحقق من رخصة النموذج المحدد قبل الإنتاج.
+- ما عتبة المخاطر المنهجية في قانون الذكاء الاصطناعي الأوروبي؟
+- يُفترض أن نموذج الأغراض العامة يحمل مخاطر منهجية عندما تتجاوز حوسبة تدريبه 10^25 FLOPs، ويمكن للمفوضية أيضًا تصنيف نماذج. تتعلق العتبة بالتدريب لا بالحوسبة المستخدمة للتشغيل. ولا ينشر كل مزوّد هذا الرقم.
+- هل Qwen آمن، وهل يرسل البيانات إلى الصين؟
+- يعتمد على طريقة الاستخدام. الأوزان المنزّلة في أداة محلية تعالج الأوامر على جهازك. أما الخدمات المستضافة فتعالجها على خوادم المزوّد: تشمل [مناطق Model Studio](https://www.alibabacloud.com/help/en/model-studio/regions/) بكين، وقد يعالج النطاق العالمي الطلبات خارج المنطقة المستدعاة. ويُذكر أن Qwen Cha
+- هل Qwen محظور أو مقيّد في الاتحاد الأوروبي؟
+- لم تعثر PromptQuorum على حظر لـ Qwen على مستوى الاتحاد الأوروبي. وقد تأتي القيود من جهة عملك أو قواعد القطاع أو تقييم النقل أو رخصة نموذج بعينه. تحقق من الوضع قبل النشر في قطاع منظَّم.
+- هل يستخدم Qwen Chat بياناتي للتدريب؟
+- يذكر [تحليل VDF AI](https://vdf.ai/blog/is-qwen-safe/) أن سياسة Qwen Chat تسمح بالتدريب على محتوى منزوع الهوية مع إمكانية الانسحاب بالبريد، وأن واجهة Model Studio لا تتدرب افتراضيًا على بيانات الأعمال. تأكد من الأمرين في الشروط السارية.
+- [Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [GDPR, Regulation 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [EU AI Act, Regulation 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [European Commission adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)
+- [EDPB Recommendations 01/2020](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer-tools_en)
+- [Alibaba Cloud Model Studio regions](https://www.alibabacloud.com/help/en/model-studio/regions/)
+- [Qwen privacy policy](https://qwen.ai/privacypolicy)
+- [VDF AI: Is Qwen safe?](https://vdf.ai/blog/is-qwen-safe/)
+- [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- Jeder Prompt an eine Cloud-KI verlässt Ihre Systeme. Landet er auf einem Server außerhalb des EWR und enthält personenbezogene Daten, verlangt Kapitel V der DSGVO eine Rechtsgrundlage für die Übermittlung. Wer Open-Weight-Modelle wie Qwen3.8-27B auf eigener Hardware betreibt, vermeidet diese Übermit
+- Qwen lokal betreiben: Was das für die DSGVO bedeutet, wann Art. 44 nicht greift und worauf Sie bei gehostetem Qwen achten müssen.
+- **Wenn Sie ein Open-Weight-Modell von Qwen auf eigener Hardware in der EU betreiben, entsteht für Ihre Prompts keine Drittlandübermittlung, sofern nichts in der Umgebung Daten nach außen sendet. Qwen3.8-27B steht unter Apache 2.0, die [Modellkarte](https://huggingface.co/Qwen/Qwen3.8-27B) nennt 90,3
+- Warum sind lokale Open-Weight-LLMs wie Qwen unter der DSGVO einfacher einzusetzen?
+- Eine Cloud-KI-API sendet Ihre Prompts an den Anbieter. Findet die Verarbeitung außerhalb des EWR statt, brauchen Sie eine Grundlage nach Kapitel V, etwa einen Angemessenheitsbeschluss oder Standardvertragsklauseln. Ein Modell auf eigener Hardware erzeugt diese Übermittlung nicht. Rechtsgrundlage, Si
+- Cloud-KI außerhalb des EWR = Datenübermittlung mit Grundlage nach Kapitel V
+- Lokales Modell = Prompts werden auf eigener Hardware verarbeitet, nicht beim Anbieter
+- Qwen3.8-27B: Apache 2.0, 90,3 bei LiveCodeBench v6 laut Modellkarte (Herstellerwert)
+- Qwen Chat und die APIs von Alibaba Cloud sind gehostete Dienste mit eigenen Bedingungen
+- Open Weights lassen sich testen und auf eine Version festlegen
+- **Die Architektur zählt**: Open Weights auf eigener Hardware in der EU halten Prompts von externen Anbietern fern, sodass die Inferenz selbst keine Drittlandübermittlung erzeugt.
+- **Qwen3.8-27B**: Apache 2.0, 90,3 bei LiveCodeBench v6 und 61,7 bei SWE-bench Pro laut Modellkarte (Herstellerwerte). Passt zu einer GPU mit 24 GB. Die DSGVO-Konformität hängt weiter von Ihren Maßnahmen und Ihrer Rechtsgrundlage ab.
+- **DSGVO Art. 25, 32, 44**: Ein lokaler Betrieb unterstützt Datenschutz durch Technikgestaltung (Art. 25) und Sicherheitsmaßnahmen (Art. 32) und kann Drittlandübermittlungen (Art. 44) vermeiden. Allein erfüllt er diese Pflichten nicht.
+- **KI-Verordnung**: Die Pflichten für Anbieter von KI-Modellen mit allgemeinem Verwendungszweck gelten seit dem 2. August 2025. Wer ein veröffentlichtes Modell intern betreibt, ist in der Regel Betreiber, nicht Anbieter des Modells.
+- **Das Gegenargument**: Cloud-Anbieter bieten AVVs, Standardvertragsklauseln, das EU-US Data Privacy Framework und Datenresidenz in der EU. Das sind gültige Instrumente; lokale Verarbeitung erspart einen Prüfschritt.
+- Diese Grundsätze spiegeln die Position von PromptQuorum zu KI-Architektur und EU-Datengovernance wider. Sie sind als Ausgangspunkt für organisatorische KI-Richtlinien gedacht, nicht als Rechtsberatung.
+- Daten, die Sie nicht an einen Anbieter senden, können dort nicht abfließen
+- Daten, die nicht an einen Anbieter gehen, können bei einem Vorfall dort nicht offengelegt werden. Lokale Inferenz entfernt die externe API, Ihre eigenen Systeme müssen Sie trotzdem absichern.
+- DSGVO-Konformität durch Architektur ist stärker als DSGVO-Konformität durch Vertrag
+- [Standardvertragsklauseln (SCCs) nach DSGVO Art. 46](https://eur-lex.europa.eu/eli/reg/2016/679/oj) legitimieren die Übertragung und begründen eine rechtliche Verantwortlichkeit zwischen Verantwortlichem und Empfänger. Nach Schrems II müssen SCCs durch eine [Transfer Impact Assessment](https://edpb.
+- Open Weights ermöglichen eine Auditierbarkeit, die geschlossene APIs nicht bieten können
+- Art. 53 der KI-Verordnung verpflichtet Anbieter von KI-Modellen mit allgemeinem Verwendungszweck zu Dokumentation, einer Urheberrechtsstrategie und einer Zusammenfassung der Trainingsinhalte. Open-Source-Modelle ohne systemisches Risiko sind von einem Teil der Dokumentationspflicht ausgenommen. Open
+- Lokale Modelle reichen inzwischen für viele Aufgaben
+- Qwen3.8-27B erreicht laut [Modellkarte](https://huggingface.co/Qwen/Qwen3.8-27B) 90,3 bei LiveCodeBench v6 und 61,7 bei SWE-bench Pro. Das sind Herstellerwerte: Testen Sie das Modell mit eigenen Aufgaben, bevor Sie einen Cloud-Dienst ersetzen.
+- Datensouveränität ist ein Wettbewerbsvorteil für EU-Organisationen
+- EU-Datenschutzstandards entwickeln sich zum globalen Maßstab. Organisationen mit ausgereifter lokaler KI-Infrastruktur werden mit weniger regulatorischen Umstellungen konfrontiert sein, je mehr sich die internationale KI-Governance an EU-typische Anforderungen annähert.
+- Lizenztransparenz ist eine Voraussetzung für verantwortungsvolle KI-Bereitstellung
+- Apache 2.0, genutzt von Qwen3.8-27B und Qwen4-35B-A3B, gewährt unter seinen Bedingungen dauerhafte Rechte zur Nutzung, Änderung und Verbreitung. Bedingungen gehosteter APIs kann der Anbieter ändern. Einige andere Qwen-Modelle nutzen eigene Qwen-Lizenzen.
+- Kein einzelnes Modell optimiert gleichzeitig Kosten, Qualität, Latenz und Compliance. Aufgaben nach Typ zu routen — lokale Open Weights für DSGVO-sensible Daten, Cloud für unsensible Skalierungsaufgaben — verringert die Zahl der Datenflüsse, die Sie prüfen müssen.
+- Dieses Manifest argumentiert nicht, dass Cloud-KI in der EU unbrauchbar sei. Es argumentiert, dass lokale Open-Weight-Modelle der Standard für datensensible Aufgaben sein sollten, während Cloud-APIs eine Opt-in-Option für Aufgaben darstellen, bei denen DSGVO-Pflichten ausdrücklich geprüft und erfüll
+- Geschlossene Cloud-KI-Modelle stellen ein strukturelles DSGVO-Problem dar, das Verträge zwar regeln, aber nicht beseitigen können. Wenn Sie einen Prompt an OpenAI, Anthropic oder Google senden, übertragen Sie Daten an deren Server. Das Modell verarbeitet sie. Je nach Produkt und Einstellungen können
+- Das [Schrems-II-Urteil des EuGH (C-311/18)](https://curia.europa.eu/juris/document/document.jsf?text=&docid=228677&pageIndex=0&doclang=EN&mode=lst&dir=&occ=first&part=1&cid=2748) hat entschieden, dass Standardvertragsklauseln zusätzliche Maßnahmen erfordern können, wenn das Zielland kein im Wesentli
+- Die Datenschutzaufsicht in der EU schaut bei Cloud-KI genau hin: Der [italienische Garante hat ChatGPT 2023 vorübergehend eingeschränkt](https://www.garanteprivacy.it/), die [polnische UODO hat ein Verfahren zu einer ChatGPT-Beschwerde eröffnet](https://uodo.gov.pl/), und die [Hamburger Datenschutza
+- Über das regulatorische Risiko hinaus gibt es ein wirtschaftliches Argument: Jeder Prompt an eine Cloud-API ist eine Offenlegung der Wissensarbeit Ihrer Organisation an ein Drittsystem. Code, Kundenkommunikation, interne Dokumente und Produktpläne haben alle einen kommerziellen Wert. Die Frage laute
+- Geschlossene Cloud-KI-Modelle schaffen strukturelle DSGVO-Übertragungspflichten. [Standardvertragsklauseln](https://eur-lex.europa.eu/eli/reg/2016/679/oj) legitimieren Übertragungen und begründen Verantwortlichkeit nach Art. 46, müssen jedoch nach Schrems II durch eine [Transfer Impact Assessment](h
+- Wenn Sie einen Prompt in ein Cloud-KI-Tool eingeben, wird dieser Text an den Server des Anbieters in einem anderen Land gesendet. Rechtsverträge (SCCs) bedeuten, dass Sie den Anbieter zur Verantwortung ziehen können, falls etwas schiefgeht, und schaffen eine Rechtsgrundlage für die Übertragung — Ihr
+- DSGVO-Datenfluss-Vergleich: Cloud-KI überträgt Anfragen an Nicht-EU-Server (USA/China) und löst eine Art.-44-Übertragungspflicht aus, während ein lokales LLM wie Qwen3.8-27B die Daten ohne Übertragung und ohne Art.-44-Verpflichtung auf EU-Hardware hält.
+- Open-Weight-Modelle veröffentlichen die trainierten Modellparameter — die numerischen Werte, die das Verhalten des Modells definieren. Das unterscheidet sie von Open-Source-Modellen (die zusätzlich den Trainingscode veröffentlichen) und geschlossenen APIs (die weder das eine noch das andere veröffen
+- Auditierbarkeit ist der erste Vorteil. Ein CISO kann verifizieren, dass Qwen3.8-27B exakt die von [Alibaba Cloud (Tongyi Lab)](https://huggingface.co/Qwen) veröffentlichten Gewichte ausführt, die Architektur prüfen und adversariale Tests am lokalen Deployment durchführen. Nichts davon ist mit einer 
+- Reproduzierbarkeit ist der zweite Vorteil. Wenn ein Cloud-Anbieter ein Modell aktualisiert oder abschaltet, können sich Prompts, Testsuiten und erwartete Ausgaben anders verhalten. Ein lokales Open-Weight-Modell bleibt auf der heruntergeladenen Version.
+- Die Lizenz ist der dritte Vorteil. Apache 2.0 gewährt unter seinen Bedingungen dauerhafte Nutzungsrechte, während Anbieter gehosteter APIs Preise, Nutzungsregeln und Modellangebot ändern können. Prüfen Sie die Lizenz des konkreten Modells, denn nicht jede Qwen-Version steht unter Apache 2.0.
+- Die neueste hier genannte offene Version ist [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (Apache 2.0). PromptQuorum hat auf der [Hugging-Face-Seite von Qwen](https://huggingface.co/Qwen) keine herunterladbaren Gewichte für [Qwen4-Max](https://qwen.ai/blog?id=qwen4-max) gefunden. Prüfe
+- Ist Qwen sicher? Wohin Ihre Daten gehen
+- Die Sicherheit hängt davon ab, wie Sie Qwen nutzen, nicht nur vom Hersteller. Heruntergeladene Gewichte und gehostete Dienste behandeln Daten unterschiedlich.
+- Zu Qwen Chat berichtet eine Analyse des Drittanbieters [VDF AI](https://vdf.ai/blog/is-qwen-safe/), die Datenschutzerklärung nenne Singapur als Speicherort, erlaube das Training mit de-identifizierten Inhalten und sehe einen Widerspruch per E-Mail vor. Lesen Sie die aktuelle [Qwen-Datenschutzerkläru
+- Für die API führt [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/regions/) eine Region Frankfurt mit einem Bereitstellungsbereich Europäische Union auf. Mit dem Bereich Global können Anfragen außerhalb der EU verarbeitet werden. Wählen Sie den Bereich bewusst und schl
+- Auch die lokale Nutzung braucht Kontrolle: Prüfen Sie, dass Laufzeitumgebung, Editor-Plugins und Protokolle nichts nach außen senden. Die [Datenschutzseite von Qwen Code](https://qwenlm.github.io/qwen-code-docs/1.x/en/users/data-privacy/) beschreibt eine Einstellung für Nutzungsstatistiken, die Sie 
+- Open Weights auf eigener Hardware
+- Telemetrie, Plugins, Protokolle
+- API von Alibaba Cloud Model Studio
+- Je nach Region und Bereich
+- EU-Bereich in Frankfurt, AVV
+- Richtlinie, Trainings-Widerspruch
+- Beim gewählten Modellanbieter
+- Einstellung Nutzungsstatistik
+- Lizenzbedingungen bestimmen, ob ein Modell kommerziell genutzt, verbreitet und fein abgestimmt werden kann. Prüfen Sie die relevante Lizenz vor dem Produktiv-Deployment. Verifizieren Sie alle Lizenzinformationen anhand der offiziellen Hugging-Face-Modellkarte.
+- Qwen4-35B-A3B und Qwen3.8-27B
+- Offene Modelle Qwen3.5 und Qwen3.6
+- Qwen Community License 1.0
+- Prüfen Sie vor dem Produktivbetrieb die Lizenz auf der Hugging-Face-Seite des Modells. Die beiden eigenen Qwen-Lizenzen verlangen für manche Model-as-a-Service- oder KI-Arbeitsassistenz-Geschäfte eine gesonderte Lizenz; die interne Nutzung ist davon ausgenommen.
+- DSGVO Artikel-für-Artikel-Passung
+- Die für den KI-Einsatz wichtigsten DSGVO-Artikel, lokale Open Weights im Vergleich zur Cloud-API. Die lokale Spalte setzt Eigenbetrieb ohne Telemetrie und ohne Zugriff von außen voraus.
+- [Art. 5](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Datenminimierung
+- ✅ Bleiben in diesem Aufbau intern
+- ⚠️ Daten werden an den Anbieter übertragen — Minimierung erfordert sorgfältiges Prompt-Design
+- [Art. 25](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Datenschutz durch Technikgestaltung
+- ✅ Architektur verhindert Übertragung durch Design
+- ⚠️ Erfordert vertragliche und technische Kontrollen, um sich einem Schutz auf Designebene anzunähern
+- [Art. 32](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Technische Maßnahmen
+- ✅ Verschlüsselung im Ruhezustand und bei der Übertragung unter direkter Kontrolle der Organisation
+- ⚠️ Anbieter implementiert Maßnahmen; Organisation muss verifizieren und dokumentieren
+- [Art. 44](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Grenzüberschreitende Übertragungen
+- ✅ Keine Übertragung — Art. 44 findet keine Anwendung
+- ❌ Übertragung findet statt — erfordert Angemessenheitsbeschluss, SCC oder BCR
+- [Art. 28](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Pflichten des Auftragsverarbeiters
+- Ein lokaler LLM-Betrieb unterstützt [Art. 25 DSGVO](https://eur-lex.europa.eu/eli/reg/2016/679/oj) (Datenschutz durch Technikgestaltung) und kann Übermittlungspflichten nach [Art. 44](https://eur-lex.europa.eu/eli/reg/2016/679/oj) vermeiden, weil Prompts nicht an externe Anbieter gehen.
+- DSGVO-Konformitäts-Checkliste im Vergleich von lokalem LLM und Cloud-API über Art. 5 (Datenminimierung), Art. 25 (Datenschutz durch Technikgestaltung), Art. 32 (technische Maßnahmen), Art. 44 (grenzüberschreitende Übertragungen) und Art. 28 (Pflichten des Auftragsverarbeiters).
+- Die [KI-Verordnung (Verordnung 2024/1689)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) ist am 1. August 2024 in Kraft getreten und gilt stufenweise. Die Pflichten nach Art. 53 für Anbieter von KI-Modellen mit allgemeinem Verwendungszweck gelten seit dem 2. August 2025. Art. 55 ergänzt Pflichten 
+- Art. 53 verlangt technische Dokumentation, Informationen für nachgelagerte Anbieter, eine Urheberrechtsstrategie und eine öffentliche Zusammenfassung der Trainingsinhalte. Freie und quelloffene Modelle ohne systemisches Risiko sind von den ersten beiden Pflichten ausgenommen, nicht von Urheberrechts
+- Eine Organisation, die Qwen3.8-27B intern betreibt, ist in der Regel Betreiber, nicht Anbieter des Modells. Betreiber haben dennoch Pflichten, etwa KI-Kompetenz, die verbotenen Praktiken und die Transparenzregeln des Art. 50, die seit dem 2. August 2026 gelten. Wenn Sie ein Modell wesentlich verände
+- In der Praxis liegen die Modellpflichten vor allem bei den Modellherstellern. Der lokale Betrieb eines veröffentlichten Modells befreit nicht von DSGVO- oder Betreiberpflichten.
+- Die hier zitierten Qwen-Modellkarten nennen keine Trainingsrechenleistung. Ein 27B-Modell dürfte weit unter der Vermutungsschwelle von 10^25 FLOPs liegen; verfolgen Sie dennoch die Hinweise des [KI-Büros](https://digital-strategy.ec.europa.eu/en/policies/ai-office).
+- Das stärkste Gegenargument gegen lokale Open-Weight-LLMs für die EU-Compliance lautet: "Cloud-Anbieter bieten EU-Datenresidenz, SCCs und detaillierte AVVs — das sind rechtlich gültige und operativ einfachere Optionen als die Verwaltung einer lokalen Inferenz-Infrastruktur."
+- Das ist richtig. Microsoft Azure, AWS und Google Cloud bieten EU-Regionen. Anthropic und OpenAI bieten AVVs mit EU-Standardvertragsklauseln, und zertifizierte US-Unternehmen können sich auf das EU-US Data Privacy Framework stützen. Für viele Organisationen, besonders ohne Team für ML-Infrastruktur, 
+- Die Position dieses Manifests lautet nicht "Cloud ist nicht konform" — sondern "lokale Open Weights sind aus Compliance-Sicht strukturell einfacher, und die Qualitätslücke ist inzwischen klein genug, dass sich dieser Kompromiss lohnt." Eine Organisation mit 5 Ingenieuren und ohne GPU-Budget sollte C
+- Die entscheidende Variable ist die Datensensibilität. Für allgemeine Aufgaben ohne personenbezogene Daten ist Cloud-KI operativ überlegen. Für Gesundheitswesen, Rechts- und Finanzdienstleistungen sowie jeden Prompt, der personenbezogene Daten in großem Umfang enthält, sind lokale Open-Weight-LLMs me
+- [Qwen 3.6 vs. Claude Sonnet 5 vs. DeepSeek API: lokal oder Cloud](/de/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [Warum EU-Unternehmen auf lokales Qwen wechseln](/de/blog/eu-companies-local-qwen-gdpr-shift)
+- [Qwen lokal betreiben: Anleitung für Ollama und LM Studio](/de/local-llms/run-qwen-locally-guide-2026)
+- [Compliance im Unternehmen mit lokalen LLMs](/de/local-llms/enterprise-compliance-local-llms)
+- [Ist Qwen DSGVO-konform? Kurzantwort](/de/prompt-bites/is-qwen-gdpr-compliant)
+- Verbietet die DSGVO Cloud-KI für EU-Organisationen?
+- Nein. Sie verlangt eine Rechtsgrundlage für die Verarbeitung und für Übermittlungen außerhalb des EWR ein Instrument nach Kapitel V: einen Angemessenheitsbeschluss (etwa das EU-US Data Privacy Framework für zertifizierte US-Unternehmen) oder Garantien wie Standardvertragsklauseln. Dazu kommen Auftra
+- Eignet sich der gehostete Dienst von DeepSeek für personenbezogene Daten aus der EU?
+- Behandeln Sie ihn als hohes Risiko. Laut [Datenschutzerklärung von DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) werden personenbezogene Daten in China verarbeitet und gespeichert; für China gibt es keinen Angemessenheitsbeschluss der EU. Nötig wären eine Garantie n
+- Gilt die KI-Verordnung für den lokalen Betrieb von Qwen?
+- Teilweise. Wer ein veröffentlichtes Modell intern nutzt, ist in der Regel Betreiber mit Pflichten wie KI-Kompetenz, verbotenen Praktiken und einschlägigen Transparenzregeln. Die Modellpflichten nach Art. 53 treffen den Anbieter des Modells. Bei wesentlichen Änderungen oder einem eigenen KI-System ka
+- Steht Qwen3.8-27B unter Apache 2.0?
+- Ja, laut Modellkarte auf Hugging Face. Das gilt nicht für jede Qwen-Version: Qwen3.8-Flash-Next und Qwen3.8-2.4T-A95B nutzen eigene Qwen-Lizenzen. Prüfen Sie vor dem Produktivbetrieb die Lizenz des konkreten Modells.
+- Wie hoch ist die Schwelle für systemisches Risiko in der KI-Verordnung?
+- Bei einem KI-Modell mit allgemeinem Verwendungszweck wird systemisches Risiko vermutet, wenn die Trainingsrechenleistung 10^25 FLOPs übersteigt; die Kommission kann Modelle auch benennen. Die Schwelle betrifft das Training, nicht die Rechenleistung beim Betrieb. Nicht jeder Anbieter veröffentlicht d
+- Ist Qwen sicher, und sendet es Daten nach China?
+- Das hängt vom Nutzungsweg ab. Heruntergeladene Gewichte in einem lokalen Werkzeug verarbeiten Prompts auf Ihrem Rechner. Gehostete Dienste verarbeiten sie auf Servern des Anbieters: Zu den [Regionen von Model Studio](https://www.alibabacloud.com/help/en/model-studio/regions/) gehört Peking, und Glob
+- Ist Qwen in der EU verboten oder eingeschränkt?
+- PromptQuorum hat kein EU-weites Verbot von Qwen gefunden. Einschränkungen können sich dennoch aus Vorgaben des Arbeitgebers, Branchenregeln, Ihrer Transferprüfung oder der Lizenz eines Modells ergeben. Prüfen Sie den aktuellen Stand vor einem regulierten Rollout.
+- Nutzt Qwen Chat meine Daten zum Training?
+- Laut einer [Analyse von VDF AI](https://vdf.ai/blog/is-qwen-safe/) erlaubt die Richtlinie von Qwen Chat das Training mit de-identifizierten Inhalten mit Widerspruch per E-Mail, und die Model-Studio-API trainiert standardmäßig nicht mit Geschäftsdaten. Bestätigen Sie beides in den aktuellen Bedingung
+- [Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [GDPR, Regulation 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [EU AI Act, Regulation 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [European Commission adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)
+- [EDPB Recommendations 01/2020](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer-tools_en)
+- [Alibaba Cloud Model Studio regions](https://www.alibabacloud.com/help/en/model-studio/regions/)
+- [Qwen privacy policy](https://qwen.ai/privacypolicy)
+- [VDF AI: Is Qwen safe?](https://vdf.ai/blog/is-qwen-safe/)
+- [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- Chaque prompt envoyé à une IA cloud quitte vos systèmes. S\'il atteint un serveur hors de l\'EEE et contient des données personnelles, le chapitre V du RGPD impose une base juridique pour le transfert. Exécuter des modèles open-weight comme Qwen3.8-27B sur votre propre matériel évite ce transfert lo
+- Qwen en local et RGPD : quand l\'article 44 ne s\'applique pas, obligations du règlement IA et points à vérifier avec un Qwen hébergé.
+- **Exécuter un modèle Qwen open-weight sur votre propre matériel dans l\'UE évite tout transfert de vos prompts vers un pays tiers, tant que rien dans l\'installation n\'envoie de données à l\'extérieur. Qwen3.8-27B est sous Apache 2.0 et sa [fiche de modèle](https://huggingface.co/Qwen/Qwen3.8-27B) 
+- Pourquoi les LLM locaux open-weight comme Qwen sont-ils plus simples à utiliser au regard du RGPD ?
+- Une API d\'IA cloud envoie vos prompts au fournisseur. Si le traitement a lieu hors de l\'EEE, il faut une base au titre du chapitre V, comme une décision d\'adéquation ou des clauses contractuelles types. Un modèle sur votre matériel ne crée pas ce transfert. La base légale, la sécurité et la tenue
+- IA cloud hors EEE = transfert de données nécessitant une base du chapitre V
+- Modèle local = prompts traités sur votre matériel, pas chez un fournisseur
+- Qwen3.8-27B : Apache 2.0, 90,3 sur LiveCodeBench v6 selon sa fiche (chiffre éditeur)
+- Qwen Chat et les API Alibaba Cloud sont des services hébergés avec leurs conditions
+- Les poids ouverts se testent et se figent sur une version
+- **L\'architecture compte** : des poids ouverts sur votre matériel dans l\'UE tiennent les prompts à l\'écart des fournisseurs externes ; l\'inférence ne crée donc aucun transfert vers un pays tiers.
+- **Qwen3.8-27B** : Apache 2.0, 90,3 sur LiveCodeBench v6 et 61,7 sur SWE-bench Pro selon sa fiche (chiffres éditeur). Adapté à un GPU de 24 Go. La conformité RGPD dépend toujours de vos mesures et de votre base légale.
+- **RGPD articles 25, 32, 44** : le déploiement local soutient la protection dès la conception (art. 25) et la sécurité (art. 32), et peut éviter les transferts vers des pays tiers (art. 44). Il ne suffit pas à lui seul.
+- **Règlement IA** : les obligations des fournisseurs de modèles d\'IA à usage général s\'appliquent depuis le 2 août 2025. Exécuter en interne un modèle publié fait en principe de vous un déployeur, pas le fournisseur du modèle.
+- **Le contre-argument** : les fournisseurs cloud proposent des DPA, des CCT, le Data Privacy Framework UE-États-Unis et la résidence des données dans l\'UE. Ce sont des outils valables ; le traitement local retire une étape d\'analyse.
+- Les données non envoyées à un fournisseur ne peuvent pas fuiter chez lui
+- Des données non envoyées à un fournisseur ne peuvent pas être exposées par une violation chez lui. L\'inférence locale supprime l\'API externe, mais vos systèmes restent à sécuriser.
+- Les [Clauses Contractuelles Types (CCT) de l\'Article 46 du RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj) légitiment le transfert et créent une responsabilité juridique entre responsable et destinataire. Après Schrems II, les CCT doivent être complétées par une [analyse d\'impact du transfert
+- L\'article 53 du règlement IA impose aux fournisseurs de modèles à usage général une documentation, une politique sur le droit d\'auteur et un résumé des données d\'entraînement. Les modèles open source sans risque systémique sont dispensés d\'une partie de la documentation. Les poids ouverts permet
+- Les modèles locaux suffisent désormais à de nombreuses tâches
+- Qwen3.8-27B affiche 90,3 sur LiveCodeBench v6 et 61,7 sur SWE-bench Pro dans sa [fiche de modèle](https://huggingface.co/Qwen/Qwen3.8-27B). Ce sont des chiffres de l\'éditeur : testez le modèle sur vos tâches avant de remplacer un service cloud.
+- La licence Apache 2.0, utilisée par Qwen3.8-27B et Qwen4-35B-A3B, accorde sous ses conditions des droits perpétuels d\'usage, de modification et de diffusion. Un fournisseur peut modifier les conditions d\'une API hébergée. D\'autres modèles Qwen utilisent des licences propres à Qwen.
+- Aucun modèle unique n\'optimise simultanément coût, qualité, latence et conformité. Router les tâches par type — poids ouverts locaux pour les données sensibles au RGPD, cloud pour les tâches à grande échelle non sensibles — réduit le nombre de flux de données à évaluer.
+- Les modèles d\'IA cloud fermés posent un problème structurel au regard du RGPD que des contrats peuvent encadrer mais pas supprimer. Lorsque vous envoyez un prompt à OpenAI, Anthropic ou Google, vous transférez des données vers leurs serveurs. Le modèle les traite. Selon le produit et les réglages, 
+- L\'[arrêt Schrems II de la Cour de justice de l\'UE (C-311/18)](https://curia.europa.eu/juris/document/document.jsf?text=&docid=228677&pageIndex=0&doclang=EN&mode=lst&dir=&occ=first&part=1&cid=2748) a jugé que les clauses contractuelles types peuvent exiger des mesures supplémentaires lorsque le pay
+- Les autorités de protection des données de l\'UE examinent de près l\'IA cloud : le [Garante italien a restreint temporairement ChatGPT en 2023](https://www.garanteprivacy.it/), l\'[UODO polonaise a ouvert une procédure sur une plainte visant ChatGPT](https://uodo.gov.pl/) et l\'[autorité de Hambour
+- Les modèles d\'IA cloud fermés créent des obligations structurelles de transfert au regard du RGPD. Les [Clauses Contractuelles Types](https://eur-lex.europa.eu/eli/reg/2016/679/oj) légitiment les transferts et créent une responsabilité au titre de l\'Article 46, mais doivent être complétées par une
+- Les modèles à poids ouverts publient les paramètres du modèle entraîné — les valeurs numériques qui définissent le comportement du modèle. Cela les distingue des modèles open source (qui publient aussi le code d\'entraînement) et des API fermées (qui ne publient ni l\'un ni l\'autre). La [famille Qw
+- La reproductibilité est le deuxième avantage. Quand un fournisseur cloud met à jour ou retire un modèle, vos prompts, tests et résultats attendus peuvent changer. Un modèle local open-weight reste sur la version téléchargée.
+- La licence est le troisième avantage. Apache 2.0 accorde sous ses conditions des droits d\'usage perpétuels, tandis qu\'un fournisseur d\'API hébergée peut changer prix, règles d\'usage et modèles disponibles. Vérifiez la licence du modèle exact : toutes les versions de Qwen ne sont pas sous Apache 
+- La version ouverte la plus récente citée ici est [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (Apache 2.0). PromptQuorum n\'a pas trouvé de poids téléchargeables pour [Qwen4-Max](https://qwen.ai/blog?id=qwen4-max) sur la [page Hugging Face de Qwen](https://huggingface.co/Qwen) : vérifi
+- Qwen est-il sûr ? Où vont vos données
+- La sécurité dépend de la façon dont vous utilisez Qwen, pas seulement de son éditeur. Poids téléchargés et services hébergés traitent les données différemment.
+- Pour Qwen Chat, une analyse tierce de [VDF AI](https://vdf.ai/blog/is-qwen-safe/) indique que la politique de confidentialité désigne Singapour comme lieu de stockage, autorise l\'entraînement sur des contenus désidentifiés et prévoit une opposition par e-mail. Lisez la [politique de confidentialité
+- Pour l\'API, [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/regions/) propose une région Francfort avec un périmètre Union européenne. Avec un périmètre Global, les requêtes peuvent être traitées hors de l\'UE : choisissez le périmètre en connaissance de cause et sign
+- L\'usage local demande aussi des contrôles : vérifiez que le moteur, les extensions d\'éditeur et les journaux n\'envoient rien à l\'extérieur. La [page de confidentialité de Qwen Code](https://qwenlm.github.io/qwen-code-docs/1.x/en/users/data-privacy/) documente un réglage de statistiques d\'usage 
+- Poids ouverts sur votre matériel
+- Télémétrie, extensions, journaux
+- API Alibaba Cloud Model Studio
+- Selon région et périmètre
+- Périmètre UE à Francfort, DPA
+- Qwen Chat et application Qwen
+- Politique, refus d\'entraînement
+- Chez le fournisseur de modèle choisi
+- Qwen4-35B-A3B et Qwen3.8-27B
+- Modèles ouverts Qwen3.5 et Qwen3.6
+- Qwen Community License 1.0
+- Vérifiez la licence sur la page Hugging Face du modèle avant la mise en production. Les deux licences propres à Qwen exigent une licence distincte pour certaines activités de modèle en tant que service ou d\'assistant de travail IA ; l\'usage interne n\'est pas concerné.
+- Les articles du RGPD les plus pertinents pour le déploiement de l\'IA, poids ouverts locaux comparés à une API cloud. La colonne locale suppose un auto-hébergement sans télémétrie ni accès externe.
+- [Art. 5](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Minimisation des Données
+- ✅ Restent en interne dans ce montage
+- [Art. 25](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Protection des Données dès la Conception
+- [Art. 32](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Mesures Techniques
+- [Art. 44](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Transferts Transfrontaliers
+- [Art. 28](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Obligations du Sous-traitant
+- Un LLM local soutient l\'[article 25 du RGPD](https://eur-lex.europa.eu/eli/reg/2016/679/oj) (protection dès la conception) et peut éviter les obligations de transfert de l\'[article 44](https://eur-lex.europa.eu/eli/reg/2016/679/oj), car les prompts ne sont pas envoyés à un fournisseur externe.
+- Le [règlement IA (règlement 2024/1689)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) est entré en vigueur le 1er août 2024 et s\'applique par étapes. Les obligations de l\'article 53 pour les fournisseurs de modèles d\'IA à usage général s\'appliquent depuis le 2 août 2025. L\'article 55 ajoute d
+- L\'article 53 exige une documentation technique, des informations pour les fournisseurs en aval, une politique sur le droit d\'auteur et un résumé public des données d\'entraînement. Les modèles libres et open source sans risque systémique sont dispensés des deux premières, pas de la politique de dr
+- Une organisation qui exécute Qwen3.8-27B en interne est en principe un déployeur, pas le fournisseur du modèle. Elle garde des obligations, dont la maîtrise de l\'IA, les pratiques interdites et la transparence de l\'article 50, applicable depuis le 2 août 2026. Si vous modifiez substantiellement un
+- En pratique, les obligations liées au modèle pèsent surtout sur ses éditeurs. Exécuter localement un modèle publié ne supprime ni vos obligations RGPD ni celles de déployeur.
+- Les fiches Qwen citées ici n\'indiquent pas le calcul d\'entraînement. Un modèle 27B devrait être très inférieur au seuil de présomption de 10^25 FLOPs, mais suivez les orientations du [Bureau de l\'IA](https://digital-strategy.ec.europa.eu/en/policies/ai-office).
+- C\'est exact. Microsoft Azure, AWS et Google Cloud proposent des régions dans l\'UE. Anthropic et OpenAI proposent des DPA avec des CCT, et les entreprises américaines certifiées peuvent s\'appuyer sur le Data Privacy Framework. Pour beaucoup d\'organisations, surtout sans équipe d\'infrastructure M
+- La variable clé est la sensibilité des données. Pour les tâches à usage général sans données personnelles, l\'IA cloud est opérationnellement supérieure. Pour la santé, le juridique, les services financiers et tout prompt contenant des données personnelles à grande échelle, les LLM locaux à poids ou
+- [Qwen 3.6 vs Claude Sonnet 5 vs API DeepSeek : local ou cloud](/fr/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [Pourquoi des entreprises de l\'UE passent à Qwen en local](/fr/blog/eu-companies-local-qwen-gdpr-shift)
+- [Exécuter Qwen en local : guide Ollama et LM Studio](/fr/local-llms/run-qwen-locally-guide-2026)
+- [Conformité en entreprise avec les LLM locaux](/fr/local-llms/enterprise-compliance-local-llms)
+- [Qwen est-il conforme au RGPD ? Réponse courte](/fr/prompt-bites/is-qwen-gdpr-compliant)
+- Le RGPD interdit-il l\'IA cloud aux organisations de l\'UE ?
+- Non. Il exige une base légale pour le traitement et, pour les transferts hors EEE, un mécanisme du chapitre V : décision d\'adéquation (comme le Data Privacy Framework pour les entreprises américaines certifiées) ou garanties comme les clauses contractuelles types. Il faut aussi un contrat de sous-t
+- Le service hébergé de DeepSeek convient-il aux données personnelles de l\'UE ?
+- Considérez-le comme à haut risque. La [politique de confidentialité de DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) indique que les données personnelles sont traitées et stockées en Chine, sans décision d\'adéquation de l\'UE. Il faudrait une garantie du chapitre V
+- Le règlement IA s\'applique-t-il à un Qwen exécuté en local ?
+- En partie. Utiliser en interne un modèle publié fait en principe de vous un déployeur, tenu à la maîtrise de l\'IA, aux interdictions et aux règles de transparence applicables. Les obligations de l\'article 53 visent le fournisseur du modèle. Une modification substantielle ou votre propre système d\
+- Qwen3.8-27B est-il sous licence Apache 2.0 ?
+- Oui, d\'après sa fiche sur Hugging Face. Ce n\'est pas le cas de toutes les versions : Qwen3.8-Flash-Next et Qwen3.8-2.4T-A95B utilisent des licences propres à Qwen. Vérifiez la licence du modèle exact avant la production.
+- Quel est le seuil de risque systémique du règlement IA ?
+- Un modèle d\'IA à usage général est présumé présenter un risque systémique lorsque son calcul d\'entraînement dépasse 10^25 FLOPs ; la Commission peut aussi désigner des modèles. Le seuil porte sur l\'entraînement, pas sur le calcul utilisé pour l\'exécuter. Tous les éditeurs ne publient pas ce chif
+- Qwen est-il sûr et envoie-t-il des données en Chine ?
+- Cela dépend de l\'usage. Des poids téléchargés, exécutés par un outil local, traitent les prompts sur votre machine. Les services hébergés les traitent sur les serveurs du fournisseur : les [régions de Model Studio](https://www.alibabacloud.com/help/en/model-studio/regions/) incluent Pékin, et les p
+- Qwen est-il interdit ou restreint dans l\'UE ?
+- PromptQuorum n\'a pas trouvé d\'interdiction de Qwen à l\'échelle de l\'UE. Des limites peuvent venir de votre employeur, de règles sectorielles, de votre analyse de transfert ou de la licence d\'un modèle. Vérifiez la situation avant un déploiement réglementé.
+- Qwen Chat utilise-t-il mes données pour l\'entraînement ?
+- Selon une [analyse de VDF AI](https://vdf.ai/blog/is-qwen-safe/), la politique de Qwen Chat autorise l\'entraînement sur des contenus désidentifiés, avec opposition par e-mail, et l\'API Model Studio n\'entraîne pas par défaut sur les données professionnelles. Confirmez les deux dans les conditions 
+- [Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [GDPR, Regulation 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [EU AI Act, Regulation 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [European Commission adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)
+- [EDPB Recommendations 01/2020](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer-tools_en)
+- [Alibaba Cloud Model Studio regions](https://www.alibabacloud.com/help/en/model-studio/regions/)
+- [Qwen privacy policy](https://qwen.ai/privacypolicy)
+- [VDF AI: Is Qwen safe?](https://vdf.ai/blog/is-qwen-safe/)
+- [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- クラウドAIに送るプロンプトは、すべて自社システムの外に出ます。EEA域外のサーバーに届き、個人データを含む場合、GDPR第V章は移転の法的根拠を求めます。Qwen3.8-27Bのようなオープンウェイトモデルを自社ハードウェアで動かせば、推論でのその移転は生じません。本マニフェストは、機微なデータにはローカルのオープンウェイトLLMを標準にすべき理由を示し、関連するGDPRの条文、EU AI法の義務、反論を整理し、ホスト型のQwenを使う場合の違いも説明します。日本の組織は、個人情報保護法と経済産業省などのAI事業者ガイドラインも併せて確認してください。
+- QwenをローカルでGDPRの下で使う方法。第44条の移転が生じない条件、EU AI法の義務、ホスト型Qwenの確認点を解説します。
+- **オープンウェイトのQwenモデルをEU内の自社ハードウェアで動かせば、構成内の何かがデータを外部へ送らない限り、プロンプトの第三国移転は生じません。Qwen3.8-27BはApache 2.0で、[モデルカード](https://huggingface.co/Qwen/Qwen3.8-27B)はLiveCodeBench v6で90.3を報告しています（開発元の公表値）。ホスト型のQwenは別の話です。個人データを送る前に、事業者、リージョン、利用条件を確認してください。**
+- なぜQwenのようなオープンウェイトのローカルLLMはGDPRの下で使いやすいのですか？
+- クラウドAI APIはプロンプトを事業者に送ります。処理がEEA域外で行われる場合、十分性認定や標準契約条項（SCC）など第V章の根拠が必要です。自社ハードウェア上のモデルではこの移転は生じません。ただし、適法性の根拠、安全管理、記録の義務は残ります。Qwen3.8-27B（Apache 2.0）は24 GBのGPUで使える現実的な選択肢です。
+- EEA域外のクラウドAI＝第V章の根拠が必要なデータ移転
+- ローカルモデル＝プロンプトは事業者ではなく自社ハードウェアで処理
+- Qwen3.8-27B：Apache 2.0、モデルカード上のLiveCodeBench v6は90.3（開発元の値）
+- Qwen ChatとAlibaba CloudのAPIは独自の条件を持つホスト型サービス
+- オープンウェイトは自分で検証でき、版を固定できます
+- **構成が重要**：EU内の自社ハードウェアでオープンウェイトを動かせば、プロンプトは外部事業者に渡らず、推論そのものでは第三国移転が生じません。
+- **Qwen3.8-27B**：Apache 2.0。モデルカードではLiveCodeBench v6が90.3、SWE-bench Proが61.7（開発元の値）。24 GBのGPUに適します。GDPR対応は自社の管理策と適法性の根拠に左右されます。
+- **GDPR第25条・第32条・第44条**：ローカル展開はデータ保護バイデザイン（第25条）と安全管理措置（第32条）を支え、第三国移転（第44条）を避けられます。それだけで義務を満たすわけではありません。
+- **EU AI法**：汎用目的AIモデル提供者の義務は2025年8月2日から適用されています。公開モデルを社内で動かす組織は通常、モデル提供者ではなく導入者（デプロイヤー）です。
+- **反論**：クラウド事業者はDPA、SCC、EU-米国データプライバシーフレームワーク、EU内のデータ保管を提供します。いずれも有効な手段で、ローカル処理は評価の手順を一つ減らします。
+- 事業者に送らないデータは、その事業者から漏れることがない
+- 事業者に送らないデータは、その事業者での漏えいによって流出することがありません。ローカル推論は外部APIをなくしますが、自社システムの保護は引き続き必要です。
+- [GDPR第46条に基づく標準契約条項（SCC）](https://eur-lex.europa.eu/eli/reg/2016/679/oj)は転送を正当化し、管理者と受領者の間に法的責任を生じさせます。Schrems II判決後、SCCは受領国がGDPRと同等の保護を提供するかを評価する[転送影響評価（TIA）](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer-tools_en)で補完する必要がありま
+- EU AI法第53条は、汎用目的AIモデルの提供者に文書化、著作権ポリシー、学習データ概要の公表を求めます。システミックリスクのないオープンソースモデルは文書化義務の一部が免除されます。オープンウェイトなら、モデルの挙動を自分で検証することもできます。
+- ローカルモデルは多くの作業に十分な水準になっています
+- Qwen3.8-27Bは[モデルカード](https://huggingface.co/Qwen/Qwen3.8-27B)でLiveCodeBench v6が90.3、SWE-bench Proが61.7と報告しています。開発元の値なので、クラウドサービスを置き換える前に自社の作業で検証してください。
+- Qwen3.8-27BとQwen4-35B-A3Bが採用するApache 2.0は、条件の範囲で使用、改変、配布の永続的な権利を与えます。ホスト型APIの条件は事業者が変更できます。他のQwenモデルには独自ライセンスのものもあります。
+- コスト、品質、レイテンシ、コンプライアンスを同時に最適化できる単一モデルは存在しません。タスクの種類に応じたルーティング — GDPRに機微なデータにはローカルオープンウェイト、機微でない大規模タスクにはクラウド — により、評価が必要なデータの流れを絞れます。
+- クローズドなクラウドAIモデルは、契約で管理はできても取り除けない構造的なGDPR問題を抱えています。OpenAI、Anthropic、Googleにプロンプトを送信すると、そのデータは各社のサーバーに転送されます。モデルがこれを処理します。製品や設定によっては、ログ記録、不正利用監視、モデル学習がこのデータに関わる場合があります。[GDPR第46条に基づく標準契約条項（SCC）](https://eur-lex.europa.eu/eli/reg/2016/679/oj)は転送を正当化し、管理者と受領者の間に法的責任を生じさせますが、データ転送自体を防ぐものではありません。
+- [EU司法裁判所のSchrems II判決（C-311/18）](https://curia.europa.eu/juris/document/document.jsf?text=&docid=228677&pageIndex=0&doclang=EN&mode=lst&dir=&occ=first&part=1&cid=2748)は、移転先が本質的に同等の保護を提供しない場合、標準契約条項に補完措置が必要になり得ると判断しました。[EDPB勧告01/2020](https://edpb.europa.eu/our-work-tools/our-documents/recommendation
+- EUのデータ保護当局はクラウドAIを注視しています。[イタリアのGaranteは2023年にChatGPTを一時的に制限し](https://www.garanteprivacy.it/)、[ポーランドのUODOはChatGPTに関する苦情の手続きを開始し](https://uodo.gov.pl/)、[ハンブルクの当局はLLMチャットボット利用の指針を公表しました](https://datenschutz-hamburg.de/)。クラウドAIは適合を前提にせず、評価して使ってください。
+- クローズドなクラウドAIモデルは、GDPR上の構造的な転送義務を生じさせます。[標準契約条項](https://eur-lex.europa.eu/eli/reg/2016/679/oj)は第46条に基づき転送を正当化し責任を生じさせますが、Schrems II判決後は[転送影響評価](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer-tools_en)で補完する必要があります。データを外部に送るものがなけ
+- オープンウェイトモデルは、学習済みモデルのパラメータ — モデルの挙動を定義する数値 — を公開します。これにより、学習コードも公開するオープンソースモデルや、どちらも公開しないクローズドAPIと区別されます。[Qwen 3ファミリー](https://huggingface.co/Qwen)、[Llama](https://www.llama.com/)、[Mistralモデル](https://huggingface.co/mistralai)はオープンウェイトです。誰でもパラメータをダウンロードし、推論を実行し、ファインチューニングし、アーキテクチャを検査できます。
+- 再現性が第2の利点です。クラウド事業者がモデルを更新または終了すると、プロンプト、テスト、期待する出力が変わることがあります。ローカルのオープンウェイトモデルは、ダウンロードした版のままです。
+- ライセンスが第3の利点です。Apache 2.0は条件の範囲で永続的な利用権を与えますが、ホスト型APIの事業者は料金、利用規定、提供モデルを変更できます。すべてのQwenがApache 2.0ではないため、使うモデルのライセンスを確認してください。
+- ここで挙げる最新の公開版は[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（Apache 2.0）です。PromptQuorumは[QwenのHugging Faceページ](https://huggingface.co/Qwen)で[Qwen4-Max](https://qwen.ai/blog?id=qwen4-max)のダウンロード可能な重みを確認できませんでした。ローカル実行を前提にせず、ホスティング条件を確認してください。
+- 安全性は開発元だけでなく、Qwenの使い方で決まります。ダウンロードした重みとホスト型サービスでは、データの扱いが異なります。
+- Qwen Chatについて、第三者の[VDF AI](https://vdf.ai/blog/is-qwen-safe/)の分析は、プライバシーポリシーが保存先をシンガポールとし、非識別化した内容の学習利用を認め、メールでのオプトアウトがあると報告しています。個人データを入力する前に、現行の[Qwenのプライバシーポリシー](https://qwen.ai/privacypolicy)を読んでください。
+- APIでは、[Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/regions/)にフランクフルトリージョンと欧州連合の展開スコープがあります。Globalスコープではリクエストが EU 域外で処理される可能性があるため、スコープを意識して選び、データ処理契約を結んでください。
+- ローカル利用でも確認が必要です。実行環境、エディタのプラグイン、ログが外部に何も送らないことを確かめてください。[Qwen Codeのデータプライバシーのページ](https://qwenlm.github.io/qwen-code-docs/1.x/en/users/data-privacy/)には、無効にできる利用統計の設定が記載されています。PromptQuorumはすべてのツールの通信挙動をテストしていません。
+- Alibaba Cloud Model StudioのAPI
+- Qwen4-35B-A3BとQwen3.8-27B
+- Qwen Community License 1.0
+- 本番利用の前に、各モデルのHugging Faceページでライセンスを確認してください。Qwen独自の2つのライセンスは、一部のModel-as-a-ServiceやAI業務アシスタント事業に別ライセンスを求めます。社内利用はこの要件の対象外です。
+- AI展開に特に関係するGDPRの条文を、ローカルのオープンウェイトとクラウドAPIで比較します。ローカル列は、テレメトリも外部アクセスもない自社運用が前提です。
+- [第5条](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — データ最小化
+- [第25条](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 設計によるデータ保護
+- [第32条](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 技術的措置
+- [第44条](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 越境転送
+- [第28条](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 処理者の義務
+- ローカルLLMは[GDPR第25条](https://eur-lex.europa.eu/eli/reg/2016/679/oj)（データ保護バイデザイン）を支え、プロンプトを外部事業者に送らないため[第44条](https://eur-lex.europa.eu/eli/reg/2016/679/oj)の移転義務を避けられます。
+- [EU AI法（規則2024/1689）](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)は2024年8月1日に発効し、段階的に適用されます。汎用目的AIモデル提供者への第53条の義務は2025年8月2日から適用されています。第55条はシステミックリスクのあるモデルに義務を追加し、学習計算量が10^25 FLOPsを超えると該当が推定されます。[AIに関するデジタルオムニバス](https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus/)（規則2026/1744）によ
+- 第53条は技術文書、下流の提供者への情報、著作権ポリシー、学習内容の公開概要を求めます。システミックリスクのない自由でオープンソースのモデルは最初の2つが免除されますが、著作権ポリシーと概要は免除されません。第55条は敵対的テストを含むモデル評価、[AI Office](https://digital-strategy.ec.europa.eu/en/policies/ai-office)への重大インシデント報告、サイバーセキュリティを追加します。独自ライセンスが同法上のオープンソースに当たるかは法的な判断です。
+- Qwen3.8-27Bを社内で動かす組織は通常、モデル提供者ではなく導入者です。それでもAIリテラシー、禁止される行為、2026年8月2日から適用される第50条の透明性義務などがあります。モデルを大きく改変する場合や自社のAIシステムを提供する場合は、立場について法的助言を受けてください。
+- 実務上、モデルに関する義務は主に開発元が負います。公開モデルをローカルで動かしても、GDPRや導入者の義務はなくなりません。
+- ここで引用したQwenのモデルカードには学習計算量の記載がありません。27Bモデルは10^25 FLOPsの推定基準を大きく下回ると考えられますが、[AI Office](https://digital-strategy.ec.europa.eu/en/policies/ai-office)の指針を確認してください。
+- その通りです。Microsoft Azure、AWS、Google CloudはEUリージョンを提供します。AnthropicとOpenAIはSCCを含むDPAを提供し、認証を受けた米国企業はデータプライバシーフレームワークを利用できます。MLインフラの担当がない組織などでは、適切な保護措置を備えたクラウドAIは正当な選択です。
+- 鍵となる変数はデータの機微性です。個人データを含まない汎用タスクでは、クラウドAIの方が運用面で優れています。医療、法務、金融サービス、および大規模に個人データを含むあらゆるプロンプトについては、通常、ローカルのオープンウェイトLLMのほうが評価しやすい構成です。
+- [Qwen 3.6・Claude Sonnet 5・DeepSeek API比較：ローカルかクラウドか](/ja/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [EU企業がローカルQwenに移る理由](/ja/blog/eu-companies-local-qwen-gdpr-shift)
+- [Qwenをローカルで動かす：OllamaとLM Studioのガイド](/ja/local-llms/run-qwen-locally-guide-2026)
+- [ローカルLLMによる企業コンプライアンス](/ja/local-llms/enterprise-compliance-local-llms)
+- [QwenはGDPRに準拠している？短い回答](/ja/prompt-bites/is-qwen-gdpr-compliant)
+- GDPRはEUの組織のクラウドAI利用を禁止していますか？
+- いいえ。処理には適法性の根拠が必要で、EEA域外への移転には第V章の仕組みが必要です。十分性認定（認証を受けた米国企業向けのデータプライバシーフレームワークなど）か、SCCのような保護措置です。データ処理契約とデータ最小化も必要です。ローカルLLMなら推論での移転の問題はなくなります。
+- DeepSeekのホスト型サービスはEUの個人データに使えますか？
+- 高リスクとして扱ってください。[DeepSeekのプライバシーポリシー](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)は、個人データを中国で処理し保存するとしています。中国にはEUの十分性認定がありません。第V章の保護措置と移転評価が必要になるため、先にDPOに相談してください。DeepSeekの重みを自社ハードウェアで動かす場合は別です。
+- ローカルで動かすQwenにEU AI法は適用されますか？
+- 一部は適用されます。公開モデルを社内で使う組織は通常、導入者として、AIリテラシー、禁止行為、該当する透明性ルールなどの義務を負います。第53条のモデル義務はモデル提供者のものです。大きな改変や自社AIシステムの提供で立場が変わることがあります。
+- Qwen3.8-27BはApache 2.0ライセンスですか？
+- はい、Hugging Faceのモデルカードによればそうです。すべての版ではありません。Qwen3.8-Flash-NextとQwen3.8-2.4T-A95BはQwen独自のライセンスです。本番前に使うモデルのライセンスを確認してください。
+- 汎用目的AIモデルは、学習計算量が10^25 FLOPsを超えるとシステミックリスクがあると推定され、欧州委員会が指定することもあります。基準は学習に関するもので、実行に使う計算量ではありません。すべての開発元がこの値を公表しているわけではありません。
+- Qwenは安全ですか？データは中国に送られますか？
+- 使い方によります。ダウンロードした重みをローカルのツールで動かせば、プロンプトは自分のマシンで処理されます。ホスト型サービスは事業者のサーバーで処理します。[Model Studioのリージョン](https://www.alibabacloud.com/help/en/model-studio/regions/)には北京があり、Globalスコープでは呼び出したリージョン外で処理される場合があります。Qwen Chatはシンガポールに保存すると報告されています。
+- PromptQuorumはEU全域のQwen禁止措置を確認していません。ただし勤務先の規定、業界ルール、移転評価、モデルのライセンスによる制限はあり得ます。規制業種で導入する前に最新の状況を確認してください。
+- Qwen Chatは入力データを学習に使いますか？
+- [VDF AIの分析](https://vdf.ai/blog/is-qwen-safe/)は、Qwen Chatのポリシーが非識別化した内容の学習利用を認め、メールでオプトアウトできること、Model Studio APIは業務データを既定では学習に使わないことを報告しています。現行の条件で両方を確認してください。
+- [Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [GDPR, Regulation 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [EU AI Act, Regulation 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [European Commission adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)
+- [EDPB Recommendations 01/2020](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer-tools_en)
+- [Alibaba Cloud Model Studio regions](https://www.alibabacloud.com/help/en/model-studio/regions/)
+- [Qwen privacy policy](https://qwen.ai/privacypolicy)
+- [VDF AI: Is Qwen safe?](https://vdf.ai/blog/is-qwen-safe/)
+- [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- 发送给云端AI的每一条提示词都会离开你的系统。如果它到达EEA以外的服务器并包含个人数据，GDPR第五章要求传输有法律依据。在自有硬件上运行Qwen3.8-27B这类开放权重模型，推理环节就不会产生这种传输。本宣言说明为何敏感数据应默认使用本地开放权重LLM，梳理相关GDPR条款、欧盟AI法义务和反方观点，并说明改用托管版Qwen会有什么不同。
+- 在GDPR下本地运行Qwen：第44条传输何时不会发生、欧盟AI法的义务，以及使用托管版Qwen前要核查什么。
+- **在欧盟境内的自有硬件上运行开放权重的Qwen模型，只要环境中没有任何组件向外发送数据，你的提示词就不会传输到第三国。Qwen3.8-27B采用Apache 2.0许可，其[模型卡](https://huggingface.co/Qwen/Qwen3.8-27B)公布的LiveCodeBench v6成绩为90.3（厂商数据）。托管版Qwen服务是另一回事：发送个人数据前请核查服务商、区域和条款。**
+- 为什么Qwen这类开放权重本地LLM在GDPR下更容易使用？
+- 云端AI API会把提示词发给服务商。如果处理发生在EEA以外，就需要第五章规定的依据，例如充分性认定或标准合同条款。运行在自有硬件上的模型不会产生这种传输。合法性基础、安全和记录义务依然适用。Qwen3.8-27B（Apache 2.0）是24 GB显卡上的实用选择。
+- EEA以外的云端AI = 需要第五章依据的数据传输
+- 本地模型 = 提示词在自有硬件上处理，而不是在服务商处
+- Qwen3.8-27B：Apache 2.0，模型卡公布LiveCodeBench v6为90.3（厂商数据）
+- Qwen Chat和阿里云API是有各自条款的托管服务
+- **架构很重要**：在欧盟境内自有硬件上运行开放权重，提示词不会交给外部服务商，推理本身不会产生第三国传输。
+- **Qwen3.8-27B**：Apache 2.0；模型卡公布LiveCodeBench v6为90.3、SWE-bench Pro为61.7（厂商数据）。适合24 GB显卡。GDPR合规仍取决于你的管控措施和合法性基础。
+- **GDPR第25、32、44条**：本地部署有助于落实设计阶段的数据保护（第25条）和安全措施（第32条），并可避免第三国传输（第44条）。但仅靠部署方式并不能满足这些义务。
+- **欧盟AI法**：通用AI模型提供者的义务自2025年8月2日起适用。在组织内部运行公开发布的模型，通常使你成为部署者，而不是模型提供者。
+- **反方观点**：云服务商提供DPA、标准合同条款、欧美数据隐私框架和欧盟数据驻留。这些都是有效工具；本地处理则少了一层评估。
+- 没有发送给服务商的数据，不会因服务商的安全事件而泄露。本地推理去掉了外部API，但你自己的系统仍需保护。
+- [GDPR第46条下的标准合同条款（SCC）](https://eur-lex.europa.eu/eli/reg/2016/679/oj)使传输合法化，并在数据控制者和接收方之间建立法律责任。Schrems II判决后，SCC必须辅以[传输影响评估](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer-tools_en)，评估接收方司法辖区是否提供与GDPR相当的保护。本地部署通过从根本上阻止传输发生，完全
+- 欧盟AI法第53条要求通用AI模型提供者保存技术文档、制定版权政策并公开训练内容摘要。没有系统性风险的开源模型可豁免部分文档义务。开放权重还让你能够自行测试模型行为。
+- Qwen3.8-27B的[模型卡](https://huggingface.co/Qwen/Qwen3.8-27B)公布LiveCodeBench v6为90.3、SWE-bench Pro为61.7。这些是厂商数据：在替换云服务前，请用自己的任务测试。
+- Qwen3.8-27B和Qwen4-35B-A3B采用的Apache 2.0，在其条件下授予永久的使用、修改和分发权利。托管API的条款可由服务商更改。另一些Qwen模型使用Qwen自有许可。
+- 没有任何单一模型能同时优化成本、质量、延迟和合规性。按任务类型路由 — 对GDPR敏感数据使用本地开放权重模型，对非敏感的大规模任务使用云端 — 可以减少需要评估的数据流。
+- 封闭式云AI模型存在合同可以管理但无法消除的结构性GDPR问题。当您向OpenAI、Anthropic或Google发送提示词时，数据会被传输至其服务器。模型对其进行处理。视产品和设置而定，日志记录、滥用监控或模型训练可能涉及这些数据。[GDPR第46条下的标准合同条款（SCC）](https://eur-lex.europa.eu/eli/reg/2016/679/oj)使传输合法化，并在数据控制者和接收方之间建立法律责任 — 但并不能阻止数据传输的发生。
+- [欧盟法院Schrems II判决（C-311/18）](https://curia.europa.eu/juris/document/document.jsf?text=&docid=228677&pageIndex=0&doclang=EN&mode=lst&dir=&occ=first&part=1&cid=2748)认定，当目的地国家不能提供实质等同的保护时，标准合同条款可能需要补充措施。[EDPB第01/2020号建议](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendation
+- 欧盟数据保护机构密切关注云端AI：[意大利Garante在2023年临时限制了ChatGPT](https://www.garanteprivacy.it/)，[波兰UODO就一项ChatGPT投诉启动了程序](https://uodo.gov.pl/)，[汉堡数据保护机构发布了LLM聊天机器人使用指引](https://datenschutz-hamburg.de/)。使用云端AI应当先评估，而不是默认合规。
+- 封闭式云AI模型在GDPR下产生结构性的传输义务。[标准合同条款](https://eur-lex.europa.eu/eli/reg/2016/679/oj)根据第46条使传输合法化并建立责任，但在Schrems II判决后必须辅以[传输影响评估](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer-tools_en)。只要没有组件向外发送数据，本地部署就不会产生传输。
+- 开放权重模型发布经过训练的模型参数 — 即定义模型行为的数值。这使其区别于开源模型（同时发布训练代码）和封闭API（两者都不发布）。[Qwen 3系列](https://huggingface.co/Qwen)、[Llama](https://www.llama.com/)和[Mistral模型](https://huggingface.co/mistralai)都是开放权重的：任何人都可以下载参数、运行推理、微调并检查架构。
+- 可复现性是第二个优势。云服务商更新或下线模型时，你的提示词、测试集和预期输出可能随之改变。本地开放权重模型会保持在你下载的版本。
+- 许可条款是第三个优势。Apache 2.0在其条件下授予永久使用权，而托管API服务商可以更改价格、使用政策和可用模型。并非所有Qwen版本都是Apache 2.0，请核对具体模型的许可。
+- 本文提到的最新开放版本是[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（Apache 2.0）。PromptQuorum在[Qwen的Hugging Face页面](https://huggingface.co/Qwen)上未找到可下载的[Qwen4-Max](https://qwen.ai/blog?id=qwen4-max)权重，请核查其托管条款，而不要计划本地运行。
+- 是否安全取决于你如何使用Qwen，而不仅是谁开发了它。下载的权重和托管服务处理数据的方式不同。
+- 关于Qwen Chat，第三方[VDF AI](https://vdf.ai/blog/is-qwen-safe/)的分析称，其隐私政策将新加坡列为存储地，允许使用去标识化内容进行训练，并可通过电子邮件退出。输入个人数据前，请阅读现行的[Qwen隐私政策](https://qwen.ai/privacypolicy)。
+- API方面，[阿里云Model Studio](https://www.alibabacloud.com/help/en/model-studio/regions/)设有法兰克福区域和欧盟部署范围。选择Global范围时，请求可能在欧盟以外处理，因此应审慎选择范围并签订数据处理协议。
+- 本地使用同样需要检查：确认运行时、编辑器插件和日志不向外发送任何内容。[Qwen Code数据隐私页面](https://qwenlm.github.io/qwen-code-docs/1.x/en/users/data-privacy/)记载了可关闭的使用统计设置。PromptQuorum并未测试所有工具的网络行为。
+- Qwen4-35B-A3B与Qwen3.8-27B
+- Qwen Community License 1.0
+- 用于生产前，请在模型的Hugging Face页面核实许可。两份Qwen自有许可要求部分模型即服务或AI工作助手业务另行取得许可；内部使用不受该要求约束。
+- 下面是与AI部署最相关的GDPR条款，对比本地开放权重与云端API。本地一列假设自行托管，且无遥测、无外部访问。
+- [第5条](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 数据最小化
+- [第25条](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 设计阶段的数据保护
+- [第32条](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 技术措施
+- [第44条](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 跨境传输
+- [第28条](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 处理者义务
+- 本地LLM部署有助于落实[GDPR第25条](https://eur-lex.europa.eu/eli/reg/2016/679/oj)（设计阶段的数据保护），并且由于提示词不发给外部服务商，可避免[第44条](https://eur-lex.europa.eu/eli/reg/2016/679/oj)的传输义务。
+- [欧盟AI法（第2024/1689号条例）](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)于2024年8月1日生效，分阶段适用。通用AI模型提供者的第53条义务自2025年8月2日起适用。第55条对具有系统性风险的模型增加义务，训练算力超过10^25 FLOPs即推定具有该风险。[AI数字综合法案](https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus/)（第2026/1744号条例）将高风险义务推迟至2027年12月2日（附件三）和2028年8月2日（附件一产
+- 第53条要求技术文档、向下游提供者提供信息、版权政策以及公开的训练内容摘要。没有系统性风险的自由开源模型豁免前两项，但不豁免版权政策和摘要。第55条增加包含对抗测试的模型评估、向[欧盟AI办公室](https://digital-strategy.ec.europa.eu/en/policies/ai-office)报告严重事件以及网络安全保护。自有许可是否构成该法意义上的开源，属于法律问题。
+- 在内部运行Qwen3.8-27B的组织通常是部署者，而不是模型提供者。部署者仍有义务，包括AI素养、禁止行为以及自2026年8月2日起适用的第50条透明度规则。如果你对模型做出实质性修改或对外提供自己的AI系统，请就自身角色咨询法律意见。
+- 实践中，模型相关义务主要由模型开发方承担。在本地运行公开模型并不免除GDPR义务或部署者义务。
+- 本文引用的Qwen模型卡未说明训练算力。27B模型预计远低于10^25 FLOPs的推定门槛，但仍应关注[欧盟AI办公室](https://digital-strategy.ec.europa.eu/en/policies/ai-office)的指引。
+- 这一点没有错。Microsoft Azure、AWS和Google Cloud都提供欧盟区域。Anthropic和OpenAI提供含标准合同条款的DPA，通过认证的美国企业可依据欧美数据隐私框架。对许多组织，尤其是没有ML基础设施团队的组织，配备适当保障的云端AI是正当选择。
+- 关键变量是数据敏感度。对于不涉及个人数据的通用任务，云AI在运营上更具优势。而对于医疗、法律、金融服务，以及任何大规模涉及个人数据的提示词，本地开放权重LLM通常是更容易评估的架构。
+- [Qwen 3.6 vs Claude Sonnet 5 vs DeepSeek API：本地还是云端](/zh/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [欧盟企业为何转向本地Qwen](/zh/blog/eu-companies-local-qwen-gdpr-shift)
+- [如何本地运行Qwen：Ollama与LM Studio指南](/zh/local-llms/run-qwen-locally-guide-2026)
+- [使用本地LLM满足企业合规](/zh/local-llms/enterprise-compliance-local-llms)
+- [Qwen符合GDPR吗？简短回答](/zh/prompt-bites/is-qwen-gdpr-compliant)
+- 不禁止。处理需要合法性基础，向EEA以外传输需要第五章机制：充分性认定（如面向认证美国企业的欧美数据隐私框架）或标准合同条款等保障措施。还需要数据处理协议和数据最小化。使用本地LLM时，推理环节不存在传输问题。
+- DeepSeek的托管服务适合处理欧盟个人数据吗？
+- 应视为高风险。[DeepSeek隐私政策](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)称其在中国处理和存储个人数据，而中国没有欧盟充分性认定。你需要第五章保障措施和传输评估，请先咨询数据保护官。在自有硬件上运行DeepSeek开放权重则是另一种情况。
+- 部分适用。内部使用公开模型通常使你成为部署者，需履行AI素养、禁止行为和适用的透明度规则等义务。第53条的模型义务由模型提供者承担。实质性修改模型或提供自己的AI系统可能改变你的角色。
+- Qwen3.8-27B采用Apache 2.0许可吗？
+- 是的，依据其Hugging Face模型卡。并非所有版本如此：Qwen3.8-Flash-Next和Qwen3.8-2.4T-A95B使用Qwen自有许可。投入生产前请核对具体模型的许可。
+- 通用AI模型的训练算力超过10^25 FLOPs即推定具有系统性风险，欧盟委员会也可以指定模型。门槛针对模型训练，而不是运行时使用的算力。并非每家提供者都公布该数值。
+- 取决于使用方式。下载的权重在本地工具中运行时，提示词在你的设备上处理。托管服务在服务商服务器上处理：[Model Studio区域](https://www.alibabacloud.com/help/en/model-studio/regions/)包括北京，Global范围可能在调用区域之外处理请求。据报道，Qwen Chat将数据存储在新加坡。
+- PromptQuorum未发现欧盟层面对Qwen的禁令。限制仍可能来自雇主规定、行业规则、你的传输评估或具体模型的许可。在受监管场景部署前请核实现状。
+- [VDF AI的分析](https://vdf.ai/blog/is-qwen-safe/)称，Qwen Chat政策允许使用去标识化内容训练，可通过电子邮件退出，而Model Studio API默认不使用企业数据训练。请在现行条款中核实这两点。
+- [Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [GDPR, Regulation 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [EU AI Act, Regulation 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [European Commission adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)
+- [EDPB Recommendations 01/2020](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer-tools_en)
+- [Alibaba Cloud Model Studio regions](https://www.alibabacloud.com/help/en/model-studio/regions/)
+- [Qwen privacy policy](https://qwen.ai/privacypolicy)
+- [VDF AI: Is Qwen safe?](https://vdf.ai/blog/is-qwen-safe/)
+- [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- Todo prompt enviado a uma IA na nuvem sai dos seus sistemas. Se ele chega a um servidor fora do EEE e contém dados pessoais, o Capítulo V do GDPR exige uma base legal para a transferência. Rodar modelos de pesos abertos como o Qwen3.8-27B em hardware próprio evita essa transferência na inferência. E
+- O Qwen 3 local pode evitar transferências do Artigo 44 do GDPR se nada enviar dados para fora. Residência de dados na UE.
+- **Rodar um modelo Qwen de pesos abertos no seu próprio hardware na UE evita que seus prompts sejam transferidos a um terceiro país, desde que nada na instalação envie dados para fora. O Qwen3.8-27B usa a licença Apache 2.0 e sua [ficha de modelo](https://huggingface.co/Qwen/Qwen3.8-27B) informa 90,3
+- Por que LLMs locais de pesos abertos como o Qwen são mais fáceis de usar sob o GDPR?
+- Uma API de IA na nuvem envia seus prompts ao fornecedor. Se o tratamento ocorre fora do EEE, você precisa de uma base do Capítulo V, como uma decisão de adequação ou cláusulas contratuais padrão. Um modelo no seu próprio hardware não cria essa transferência. Base legal, segurança e registros continu
+- IA na nuvem fora do EEE = transferência que precisa de base do Capítulo V
+- Modelo local = prompts processados no seu hardware, não em um fornecedor
+- Qwen3.8-27B: Apache 2.0, 90,3 no LiveCodeBench v6 pela ficha (número do fabricante)
+- Qwen Chat e as APIs da Alibaba Cloud são serviços hospedados com termos próprios
+- Pesos abertos podem ser testados e fixados em uma versão
+- O Qwen é seguro? Para onde vão seus dados
+- **A arquitetura importa**: pesos abertos no seu hardware na UE mantêm os prompts longe de fornecedores externos, então a inferência não cria transferência a terceiros países.
+- **Qwen3.8-27B**: Apache 2.0, 90,3 no LiveCodeBench v6 e 61,7 no SWE-bench Pro pela ficha (números do fabricante). Cabe em uma GPU de 24 GB. A conformidade com o GDPR ainda depende dos seus controles e da base legal.
+- **GDPR artigos 25, 32 e 44**: a implantação local apoia a proteção desde a concepção (art. 25) e as medidas de segurança (art. 32) e pode evitar transferências a terceiros países (art. 44). Sozinha, não cumpre essas obrigações.
+- **Lei de IA da UE**: as obrigações de provedores de modelos de IA de uso geral valem desde 2 de agosto de 2025. Rodar internamente um modelo publicado normalmente faz de você o implantador, não o provedor do modelo.
+- **O contra-argumento**: provedores de nuvem oferecem DPAs, cláusulas padrão, o Data Privacy Framework UE-EUA e residência de dados na UE. São ferramentas válidas; o processamento local elimina uma etapa da avaliação.
+- Dados que você não envia a um fornecedor não podem vazar dele
+- Dados que não são enviados a um fornecedor não podem vazar em um incidente dele. A inferência local elimina a API externa, mas seus próprios sistemas ainda precisam de proteção.
+- As [Cláusulas Contratuais Padrão (SCCs) do Artigo 46 do GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj) legitimam a transferência e criam responsabilidade legal entre o controlador e o destinatário. Após Schrems II, as SCCs devem ser complementadas por uma [Avaliação de Impacto da Transferência
+- O artigo 53 da Lei de IA exige de provedores de modelos de uso geral documentação, uma política de direitos autorais e um resumo do conteúdo de treinamento. Modelos de código aberto sem risco sistêmico ficam isentos de parte da documentação. Pesos abertos também permitem testar você mesmo o comporta
+- Modelos locais já bastam para muitas tarefas
+- O Qwen3.8-27B informa 90,3 no LiveCodeBench v6 e 61,7 no SWE-bench Pro na [ficha do modelo](https://huggingface.co/Qwen/Qwen3.8-27B). São números do fabricante: teste o modelo com suas tarefas antes de substituir um serviço na nuvem.
+- A Apache 2.0, usada pelo Qwen3.8-27B e pelo Qwen4-35B-A3B, concede sob suas condições direitos perpétuos de uso, modificação e distribuição. O provedor de uma API hospedada pode mudar os termos. Outros modelos Qwen usam licenças próprias.
+- Nenhum modelo único otimiza custo, qualidade, latência e conformidade simultaneamente. Rotear tarefas por tipo — pesos abertos locais para dados sensíveis ao GDPR, nuvem para tarefas de escala não sensíveis — reduz os fluxos de dados que precisam ser avaliados.
+- Os modelos de IA na nuvem fechados apresentam um problema estrutural do GDPR que contratos podem administrar, mas não eliminar. Quando você envia um prompt à OpenAI, à Anthropic ou ao Google, transfere dados para os servidores deles. O modelo os processa. Conforme o produto e as configurações, logs,
+- A [decisão Schrems II do Tribunal de Justiça da UE (C-311/18)](https://curia.europa.eu/juris/document/document.jsf?text=&docid=228677&pageIndex=0&doclang=EN&mode=lst&dir=&occ=first&part=1&cid=2748) estabeleceu que cláusulas contratuais padrão podem exigir medidas complementares quando o país de dest
+- As autoridades de proteção de dados da UE observam de perto a IA na nuvem: o [Garante italiano restringiu temporariamente o ChatGPT em 2023](https://www.garanteprivacy.it/), a [UODO polonesa abriu um processo sobre uma reclamação contra o ChatGPT](https://uodo.gov.pl/) e a [autoridade de Hamburgo pu
+- Os modelos de IA na nuvem fechados criam obrigações estruturais de transferência segundo o GDPR. As [Cláusulas Contratuais Padrão](https://eur-lex.europa.eu/eli/reg/2016/679/oj) legitimam as transferências e criam responsabilidade segundo o Artigo 46, mas devem ser complementadas por uma [Avaliação 
+- Os modelos de pesos abertos publicam os parâmetros do modelo treinado — os valores numéricos que definem o comportamento do modelo. Isso os distingue dos modelos de código aberto (que também publicam o código de treinamento) e das APIs fechadas (que não publicam nenhum). A [família Qwen 3](https://h
+- A reprodutibilidade é o segundo benefício. Quando um provedor de nuvem atualiza ou retira um modelo, seus prompts, testes e resultados esperados podem mudar. Um modelo local de pesos abertos permanece na versão baixada.
+- A licença é o terceiro benefício. A Apache 2.0 concede sob suas condições direitos de uso perpétuos, enquanto provedores de APIs hospedadas podem mudar preços, regras de uso e modelos disponíveis. Confira a licença do modelo exato, pois nem toda versão do Qwen é Apache 2.0.
+- A versão aberta mais recente citada aqui é o [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (Apache 2.0). A PromptQuorum não encontrou pesos para download do [Qwen4-Max](https://qwen.ai/blog?id=qwen4-max) na [página do Qwen no Hugging Face](https://huggingface.co/Qwen); confira os termos
+- O Qwen é seguro? Para onde vão seus dados
+- A segurança depende de como você usa o Qwen, não apenas de quem o criou. Pesos baixados e serviços hospedados tratam dados de formas diferentes.
+- Sobre o Qwen Chat, uma análise de terceiros da [VDF AI](https://vdf.ai/blog/is-qwen-safe/) informa que a política de privacidade indica Singapura como local de armazenamento, permite treinar com conteúdo desidentificado e oferece recusa por e-mail. Leia a [política de privacidade do Qwen](https://qw
+- Para a API, o [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/regions/) lista uma região em Frankfurt com escopo União Europeia. Com um escopo Global, as requisições podem ser processadas fora da UE: escolha o escopo com atenção e assine um contrato de operador.
+- O uso local também exige verificação: confirme que o runtime, os plugins do editor e os logs não enviam nada para fora. A [página de privacidade do Qwen Code](https://qwenlm.github.io/qwen-code-docs/1.x/en/users/data-privacy/) documenta um ajuste de estatísticas de uso que você pode desativar. A Pro
+- Pesos abertos no seu hardware
+- Telemetria, plugins, logs
+- API do Alibaba Cloud Model Studio
+- Depende da região e do escopo
+- Escopo UE em Frankfurt, DPA
+- Política, recusa de treinamento
+- No provedor de modelo escolhido
+- Qwen4-35B-A3B e Qwen3.8-27B
+- Modelos abertos Qwen3.5 e Qwen3.6
+- Qwen Community License 1.0
+- Variantes antigas do Qwen
+- Confira a licença na página do modelo no Hugging Face antes do uso em produção. As duas licenças próprias do Qwen exigem licença separada para alguns negócios de modelo como serviço ou assistente de trabalho com IA; o uso interno fica fora dessa exigência.
+- Os artigos do GDPR mais relevantes para implantar IA, comparando pesos abertos locais com uma API na nuvem. A coluna local pressupõe auto-hospedagem sem telemetria nem acesso externo.
+- [Art. 5](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Minimização de Dados
+- ✅ Nesta configuração, ficam internos
+- [Art. 25](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Proteção de Dados desde a Concepção
+- [Art. 32](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Medidas Técnicas
+- [Art. 44](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Transferências Internacionais
+- [Art. 28](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — Obrigações do Operador
+- Um LLM local apoia o [artigo 25 do GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj) (proteção desde a concepção) e pode evitar as obrigações de transferência do [artigo 44](https://eur-lex.europa.eu/eli/reg/2016/679/oj), porque os prompts não são enviados a um fornecedor externo.
+- A [Lei de IA da UE (Regulamento 2024/1689)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) entrou em vigor em 1º de agosto de 2024 e se aplica em etapas. As obrigações do artigo 53 para provedores de modelos de IA de uso geral valem desde 2 de agosto de 2025. O artigo 55 acrescenta obrigações para 
+- O artigo 53 exige documentação técnica, informações para provedores a jusante, uma política de direitos autorais e um resumo público do conteúdo de treinamento. Modelos livres e de código aberto sem risco sistêmico ficam isentos das duas primeiras, não da política nem do resumo. O artigo 55 acrescen
+- Uma organização que roda o Qwen3.8-27B internamente é normalmente implantadora, não provedora do modelo. Ainda assim tem obrigações, como letramento em IA, práticas proibidas e a transparência do artigo 50, aplicável desde 2 de agosto de 2026. Se você modificar substancialmente um modelo ou oferecer
+- Na prática, as obrigações sobre o modelo recaem principalmente sobre quem o cria. Rodar localmente um modelo publicado não elimina suas obrigações de GDPR nem de implantador.
+- As fichas do Qwen citadas aqui não informam a computação de treinamento. Um modelo de 27B deve ficar muito abaixo do limite de presunção de 10^25 FLOPs, mas acompanhe as orientações do [Gabinete de IA](https://digital-strategy.ec.europa.eu/en/policies/ai-office).
+- Isso é correto. Microsoft Azure, AWS e Google Cloud oferecem regiões na UE. Anthropic e OpenAI oferecem DPAs com cláusulas padrão, e empresas dos EUA certificadas podem usar o Data Privacy Framework. Para muitas organizações, sobretudo sem equipe de infraestrutura de ML, a IA na nuvem com as garanti
+- A variável-chave é a sensibilidade dos dados. Para tarefas de propósito geral sem dados pessoais, a IA na nuvem é operacionalmente superior. Para saúde, serviços jurídicos, serviços financeiros e qualquer prompt que contenha dados pessoais em escala, os LLMs locais de pesos abertos costumam ser a ar
+- [Qwen 3.6 vs Claude Sonnet 5 vs API DeepSeek: local ou nuvem](/pt/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [Por que empresas da UE estão migrando para o Qwen local](/pt/blog/eu-companies-local-qwen-gdpr-shift)
+- [Como rodar o Qwen localmente: guia de Ollama e LM Studio](/pt/local-llms/run-qwen-locally-guide-2026)
+- [O Qwen é compatível com o GDPR? Resposta curta](/pt/prompt-bites/is-qwen-gdpr-compliant)
+- O GDPR proíbe IA na nuvem para organizações da UE?
+- Não. Ele exige base legal para o tratamento e, para transferências fora do EEE, um mecanismo do Capítulo V: decisão de adequação (como o Data Privacy Framework para empresas dos EUA certificadas) ou garantias como cláusulas padrão. Também são necessários contrato de operador e minimização. Com um LL
+- O serviço hospedado do DeepSeek serve para dados pessoais da UE?
+- Trate como alto risco. A [política de privacidade do DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) diz que trata e armazena dados pessoais na China, que não tem decisão de adequação da UE. Seriam necessárias uma garantia do Capítulo V e uma avaliação da transferênci
+- A Lei de IA da UE se aplica a um Qwen rodando localmente?
+- Em parte. O uso interno de um modelo publicado normalmente faz de você implantador, com deveres como letramento em IA, práticas proibidas e transparência quando aplicável. As obrigações do artigo 53 recaem sobre o provedor do modelo. Se você modificar substancialmente o modelo ou oferecer seu própri
+- O Qwen3.8-27B é licenciado sob Apache 2.0?
+- Sim, segundo a ficha no Hugging Face. Isso não vale para toda versão: Qwen3.8-Flash-Next e Qwen3.8-2.4T-A95B usam licenças próprias do Qwen. Confira a licença do modelo exato antes da produção.
+- Qual é o limite de risco sistêmico da Lei de IA da UE?
+- Presume-se risco sistêmico em um modelo de IA de uso geral quando a computação de treinamento passa de 10^25 FLOPs, e a Comissão também pode designar modelos. O limite se refere ao treinamento, não à computação para executá-lo. Nem todo provedor publica esse número.
+- O Qwen é seguro e envia dados para a China?
+- Depende do caminho de uso. Pesos baixados em uma ferramenta local processam os prompts na sua máquina. Serviços hospedados os processam em servidores do fornecedor: as [regiões do Model Studio](https://www.alibabacloud.com/help/en/model-studio/regions/) incluem Pequim, e escopos Global podem process
+- O Qwen é proibido ou restrito na UE?
+- A PromptQuorum não encontrou uma proibição do Qwen em toda a UE. Limites podem vir do seu empregador, de regras setoriais, da sua avaliação de transferência ou da licença de um modelo. Confira a situação antes de uma implantação regulada.
+- O Qwen Chat usa meus dados para treinamento?
+- Segundo uma [análise da VDF AI](https://vdf.ai/blog/is-qwen-safe/), a política do Qwen Chat permite treinar com conteúdo desidentificado, com recusa por e-mail, e a API do Model Studio não treina com dados empresariais por padrão. Confirme os dois pontos nos termos em vigor.
+- [Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [GDPR, Regulation 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [EU AI Act, Regulation 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [European Commission adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)
+- [EDPB Recommendations 01/2020](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer-tools_en)
+- [Alibaba Cloud Model Studio regions](https://www.alibabacloud.com/help/en/model-studio/regions/)
+- [Qwen privacy policy](https://qwen.ai/privacypolicy)
+- [VDF AI: Is Qwen safe?](https://vdf.ai/blog/is-qwen-safe/)
+- [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+- 클라우드 AI에 보내는 모든 프롬프트는 조직의 시스템을 벗어납니다. EEA 밖의 서버에 도달하고 개인 데이터를 포함한다면 GDPR 제5장은 이전의 법적 근거를 요구합니다. Qwen3.8-27B 같은 오픈 웨이트 모델을 자체 하드웨어에서 실행하면 추론 과정에서 이러한 이전이 발생하지 않습니다. 이 선언문은 민감한 데이터에는 로컬 오픈 웨이트 LLM을 기본으로 해야 하는 이유를 제시하고, 관련 GDPR 조항, EU AI 법의 의무, 반론을 살펴보며, 호스팅형 Qwen을 사용할 때 달라지는 점을 설명합니다.
+- Qwen 3를 로컬에서 실행하고 외부 전송이 없으면 GDPR 제44조 이전을 피할 수 있습니다. EU 데이터 거주 요건 및 DPA 요건을 설명합니다.
+- **EU 내 자체 하드웨어에서 오픈 웨이트 Qwen 모델을 실행하면, 구성 요소 어디에서도 데이터를 외부로 보내지 않는 한 프롬프트가 제3국으로 이전되지 않습니다. Qwen3.8-27B는 Apache 2.0이며 [모델 카드](https://huggingface.co/Qwen/Qwen3.8-27B)는 LiveCodeBench v6 90.3을 보고합니다(개발사 수치). 호스팅형 Qwen 서비스는 다른 경우이므로 개인 데이터를 보내기 전에 제공자, 리전, 약관을 확인해야 합니다.**
+- Qwen 같은 오픈 웨이트 로컬 LLM은 왜 GDPR에서 사용하기 쉽습니까?
+- 클라우드 AI API는 프롬프트를 제공자에게 보냅니다. 처리가 EEA 밖에서 이뤄지면 적정성 결정이나 표준계약조항 같은 제5장의 근거가 필요합니다. 자체 하드웨어의 모델은 이러한 이전을 만들지 않습니다. 적법 근거, 보안, 기록 의무는 그대로 적용됩니다. Qwen3.8-27B(Apache 2.0)는 24 GB GPU에서 쓸 수 있는 현실적인 선택입니다.
+- EEA 밖의 클라우드 AI = 제5장 근거가 필요한 데이터 이전
+- 로컬 모델 = 프롬프트를 제공자가 아닌 자체 하드웨어에서 처리
+- Qwen3.8-27B: Apache 2.0, 모델 카드 기준 LiveCodeBench v6 90.3(개발사 수치)
+- Qwen Chat과 Alibaba Cloud API는 자체 약관이 있는 호스팅 서비스
+- 오픈 웨이트는 직접 검증하고 버전을 고정할 수 있습니다
+- **아키텍처가 중요합니다**: EU 내 자체 하드웨어에서 오픈 웨이트를 실행하면 프롬프트가 외부 제공자에게 가지 않으므로 추론 자체는 제3국 이전을 만들지 않습니다.
+- **Qwen3.8-27B**: Apache 2.0. 모델 카드 기준 LiveCodeBench v6 90.3, SWE-bench Pro 61.7(개발사 수치). 24 GB GPU에 적합합니다. GDPR 준수는 여전히 조직의 통제와 적법 근거에 달려 있습니다.
+- **GDPR 제25·32·44조**: 로컬 배포는 설계 단계의 데이터 보호(제25조)와 보안 조치(제32조)를 뒷받침하고 제3국 이전(제44조)을 피할 수 있습니다. 그것만으로 의무가 충족되지는 않습니다.
+- **EU AI 법**: 범용 AI 모델 제공자의 의무는 2025년 8월 2일부터 적용됩니다. 공개된 모델을 조직 내부에서 실행하면 일반적으로 모델 제공자가 아니라 배포자(deployer)가 됩니다.
+- **반론**: 클라우드 제공자는 DPA, SCC, EU-미국 데이터 프라이버시 프레임워크, EU 데이터 상주를 제공합니다. 모두 유효한 수단이며, 로컬 처리는 평가 단계를 하나 줄입니다.
+- 제공자에게 보내지 않은 데이터는 그 제공자에게서 유출될 수 없습니다
+- 제공자에게 보내지 않은 데이터는 제공자의 침해 사고로 노출되지 않습니다. 로컬 추론은 외부 API를 없애지만 자체 시스템은 계속 보호해야 합니다.
+- [GDPR 제46조에 따른 표준 계약 조항(SCC)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)은 이전을 정당화하고 관리자와 수신자 간의 법적 책임을 형성합니다. Schrems II 이후 SCC는 수신국이 GDPR과 동등한 보호를 제공하는지를 평가하는 [이전 영향 평가(Transfer Impact Assessment)](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measur
+- EU AI 법 제53조는 범용 AI 모델 제공자에게 문서화, 저작권 정책, 학습 콘텐츠 요약 공개를 요구합니다. 시스템 리스크가 없는 오픈 소스 모델은 문서화 의무의 일부가 면제됩니다. 오픈 웨이트는 모델 동작을 직접 시험할 수도 있게 합니다.
+- Qwen3.8-27B는 [모델 카드](https://huggingface.co/Qwen/Qwen3.8-27B)에서 LiveCodeBench v6 90.3, SWE-bench Pro 61.7을 보고합니다. 개발사 수치이므로 클라우드 서비스를 대체하기 전에 자체 작업으로 시험하십시오.
+- Qwen3.8-27B와 Qwen4-35B-A3B가 사용하는 Apache 2.0은 조건에 따라 사용, 수정, 배포의 영구적 권리를 부여합니다. 호스팅 API 약관은 제공자가 바꿀 수 있습니다. 다른 일부 Qwen 모델은 Qwen 자체 라이선스를 사용합니다.
+- 어떤 단일 모델도 비용, 품질, 지연 시간 및 컴플라이언스를 동시에 최적화하지 못합니다. 작업 유형별 라우팅 — GDPR에 민감한 데이터는 로컬 오픈 웨이트, 비민감한 대규모 작업은 클라우드 — 을 하면 평가해야 할 데이터 흐름이 줄어듭니다.
+- 폐쇄형 클라우드 AI 모델은 계약으로 관리할 수는 있어도 없앨 수는 없는 구조적 GDPR 문제를 제기합니다. OpenAI, Anthropic 또는 Google에 프롬프트를 보내면 해당 서버로 데이터가 이전됩니다. 모델이 이를 처리합니다. 제품과 설정에 따라 로깅, 남용 모니터링, 모델 학습에 해당 데이터가 관련될 수 있습니다. [GDPR 제46조에 따른 표준 계약 조항(SCC)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)은 이전을 정당화하고 관리자와 수신자 간의 법적 책임을 형성합니다 — 그
+- [EU 사법재판소의 Schrems II 판결(C-311/18)](https://curia.europa.eu/juris/document/document.jsf?text=&docid=228677&pageIndex=0&doclang=EN&mode=lst&dir=&occ=first&part=1&cid=2748)은 이전 대상국이 본질적으로 동등한 보호를 제공하지 않으면 표준계약조항에 보완 조치가 필요할 수 있다고 판단했습니다. [EDPB 권고 01/2020](https://edpb.europa.eu/our-work-tools/our-docu
+- EU 개인정보 감독기관은 클라우드 AI를 면밀히 살핍니다. [이탈리아 Garante는 2023년 ChatGPT를 일시 제한했고](https://www.garanteprivacy.it/), [폴란드 UODO는 ChatGPT 관련 민원 절차를 개시했으며](https://uodo.gov.pl/), [함부르크 감독기관은 LLM 챗봇 이용 지침을 공개했습니다](https://datenschutz-hamburg.de/). 클라우드 AI는 준수를 전제하지 말고 평가해야 합니다.
+- 폐쇄형 클라우드 AI 모델은 구조적 GDPR 이전 의무를 형성합니다. [표준 계약 조항(SCC)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)은 제46조에 따라 이전을 정당화하고 책임을 형성합니다만, Schrems II 이후에는 [이전 영향 평가](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer-tools_en)로 보완되어야 합니
+- 오픈 웨이트 모델은 훈련된 모델 파라미터 — 모델의 동작을 정의하는 수치 값 — 를 공개합니다. 이는 훈련 코드도 공개하는 오픈소스 모델, 그리고 어느 것도 공개하지 않는 폐쇄형 API와 구별됩니다. [Qwen 3 패밀리](https://huggingface.co/Qwen), [Llama](https://www.llama.com/), 그리고 [Mistral 모델](https://huggingface.co/mistralai)은 오픈 웨이트입니다: 누구나 파라미터를 다운로드하고, 추론을 실행하고, 파인튜닝하고, 아키텍처를 검사할 수 있
+- 재현성은 두 번째 장점입니다. 클라우드 제공자가 모델을 갱신하거나 종료하면 프롬프트, 테스트, 예상 출력이 달라질 수 있습니다. 로컬 오픈 웨이트 모델은 내려받은 버전을 유지합니다.
+- 라이선스는 세 번째 장점입니다. Apache 2.0은 조건에 따라 영구적 사용권을 부여하지만, 호스팅 API 제공자는 가격, 이용 정책, 제공 모델을 바꿀 수 있습니다. 모든 Qwen 버전이 Apache 2.0은 아니므로 해당 모델의 라이선스를 확인하십시오.
+- 여기서 언급한 최신 공개 버전은 [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)(Apache 2.0)입니다. PromptQuorum은 [Qwen의 Hugging Face 페이지](https://huggingface.co/Qwen)에서 [Qwen4-Max](https://qwen.ai/blog?id=qwen4-max)의 다운로드 가능한 가중치를 찾지 못했습니다. 로컬 실행을 계획하기보다 호스팅 조건을 확인하십시오.
+- 안전성은 개발사뿐 아니라 Qwen을 어떻게 사용하는지에 달려 있습니다. 내려받은 가중치와 호스팅 서비스는 데이터를 다르게 처리합니다.
+- Qwen Chat에 대해 제3자인 [VDF AI](https://vdf.ai/blog/is-qwen-safe/)의 분석은 개인정보 처리방침이 저장 위치를 싱가포르로 명시하고, 비식별 콘텐츠의 학습 이용을 허용하며, 이메일로 거부할 수 있다고 전합니다. 개인 데이터를 입력하기 전에 현행 [Qwen 개인정보 처리방침](https://qwen.ai/privacypolicy)을 읽으십시오.
+- API의 경우 [Alibaba Cloud Model Studio](https://www.alibabacloud.com/help/en/model-studio/regions/)는 유럽연합 배포 범위가 있는 프랑크푸르트 리전을 제공합니다. Global 범위에서는 요청이 EU 밖에서 처리될 수 있으므로 범위를 신중히 선택하고 데이터 처리 계약을 체결하십시오.
+- 로컬 사용에도 확인이 필요합니다. 런타임, 편집기 플러그인, 로그가 외부로 아무것도 보내지 않는지 점검하십시오. [Qwen Code 데이터 프라이버시 페이지](https://qwenlm.github.io/qwen-code-docs/1.x/en/users/data-privacy/)에는 끌 수 있는 사용 통계 설정이 설명되어 있습니다. PromptQuorum은 모든 도구의 네트워크 동작을 시험하지 않았습니다.
+- Alibaba Cloud Model Studio API
+- Qwen4-35B-A3B, Qwen3.8-27B
+- Qwen Community License 1.0
+- 운영 환경에 쓰기 전에 모델의 Hugging Face 페이지에서 라이선스를 확인하십시오. Qwen 자체 라이선스 두 종은 일부 서비스형 모델(MaaS) 또는 AI 업무 도우미 사업에 별도 라이선스를 요구하며, 내부 사용은 이 요건에서 제외됩니다.
+- AI 배포와 가장 관련 있는 GDPR 조항을 로컬 오픈 웨이트와 클라우드 API로 비교합니다. 로컬 열은 원격 측정과 외부 접근이 없는 자체 호스팅을 전제합니다.
+- [제5조](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 데이터 최소화
+- [제25조](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 설계에 의한 데이터 보호
+- [제32조](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 기술적 조치
+- [제44조](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 국경 간 이전
+- [제28조](https://eur-lex.europa.eu/eli/reg/2016/679/oj) — 처리자 의무
+- 로컬 LLM 배포는 [GDPR 제25조](https://eur-lex.europa.eu/eli/reg/2016/679/oj)(설계 단계의 데이터 보호)를 뒷받침하며, 프롬프트를 외부 제공자에게 보내지 않으므로 [제44조](https://eur-lex.europa.eu/eli/reg/2016/679/oj) 이전 의무를 피할 수 있습니다.
+- [EU AI 법(규정 2024/1689)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)은 2024년 8월 1일 발효되어 단계적으로 적용됩니다. 범용 AI 모델 제공자에 대한 제53조 의무는 2025년 8월 2일부터 적용됩니다. 제55조는 시스템 리스크 모델에 의무를 추가하며, 학습 연산량이 10^25 FLOP를 넘으면 해당한다고 추정합니다. [AI 디지털 옴니버스](https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus/)(
+- 제53조는 기술 문서, 하위 제공자를 위한 정보, 저작권 정책, 학습 콘텐츠의 공개 요약을 요구합니다. 시스템 리스크가 없는 자유·오픈 소스 모델은 앞의 두 가지가 면제되지만 저작권 정책과 요약은 면제되지 않습니다. 제55조는 적대적 테스트를 포함한 모델 평가, [EU AI Office](https://digital-strategy.ec.europa.eu/en/policies/ai-office)에 대한 중대 사고 보고, 사이버보안을 추가합니다. 자체 라이선스가 이 법의 오픈 소스에 해당하는지는 법률 판단이 필요합니다.
+- Qwen3.8-27B를 내부에서 실행하는 조직은 일반적으로 모델 제공자가 아니라 배포자입니다. 그래도 AI 리터러시, 금지 행위, 2026년 8월 2일부터 적용되는 제50조 투명성 규정 등의 의무가 있습니다. 모델을 크게 수정하거나 자체 AI 시스템을 제공한다면 역할에 대해 법률 자문을 받으십시오.
+- 실무에서 모델 관련 의무는 주로 모델 개발사에 있습니다. 공개 모델을 로컬에서 실행해도 GDPR 의무나 배포자 의무는 사라지지 않습니다.
+- 여기서 인용한 Qwen 모델 카드에는 학습 연산량이 명시되어 있지 않습니다. 27B 모델은 10^25 FLOP 추정 기준에 크게 못 미칠 것으로 예상되지만 [EU AI Office](https://digital-strategy.ec.europa.eu/en/policies/ai-office) 지침을 확인하십시오.
+- 맞는 말입니다. Microsoft Azure, AWS, Google Cloud는 EU 리전을 제공합니다. Anthropic과 OpenAI는 SCC를 포함한 DPA를 제공하며, 인증받은 미국 기업은 데이터 프라이버시 프레임워크를 근거로 할 수 있습니다. 특히 ML 인프라 팀이 없는 많은 조직에는 적절한 보호 조치를 갖춘 클라우드 AI가 정당한 선택입니다.
+- 핵심 변수는 데이터 민감도입니다. 개인 데이터가 없는 일반 목적 작업의 경우 클라우드 AI가 운영적으로 우수합니다. 의료, 법률, 금융 서비스, 그리고 대규모로 개인 데이터를 포함하는 모든 프롬프트의 경우, 로컬 오픈 웨이트 LLM이 대체로 평가하기 더 쉬운 아키텍처입니다.
+- [Qwen 3.6 vs Claude Sonnet 5 vs DeepSeek API: 로컬인가 클라우드인가](/ko/local-llms/qwen-vs-claude-vs-deepseek-local-2026)
+- [EU 기업이 로컬 Qwen으로 전환하는 이유](/ko/blog/eu-companies-local-qwen-gdpr-shift)
+- [Qwen 로컬 실행: Ollama와 LM Studio 가이드](/ko/local-llms/run-qwen-locally-guide-2026)
+- [로컬 LLM을 활용한 기업 컴플라이언스](/ko/local-llms/enterprise-compliance-local-llms)
+- [Qwen은 GDPR을 준수합니까? 짧은 답변](/ko/prompt-bites/is-qwen-gdpr-compliant)
+- GDPR은 EU 조직의 클라우드 AI 사용을 금지합니까?
+- 아닙니다. 처리에는 적법 근거가 필요하고, EEA 밖으로의 이전에는 제5장 수단이 필요합니다. 적정성 결정(인증된 미국 기업용 데이터 프라이버시 프레임워크 등) 또는 SCC 같은 보호 조치입니다. 데이터 처리 계약과 데이터 최소화도 필요합니다. 로컬 LLM을 쓰면 추론 과정의 이전 문제가 없어집니다.
+- DeepSeek 호스팅 서비스는 EU 개인 데이터에 적합합니까?
+- 고위험으로 취급하십시오. [DeepSeek 개인정보 처리방침](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)은 개인 데이터를 중국에서 처리하고 저장한다고 밝히며, 중국에는 EU 적정성 결정이 없습니다. 제5장 보호 조치와 이전 평가가 필요하므로 먼저 DPO와 상의하십시오. DeepSeek 가중치를 자체 하드웨어에서 실행하는 것은 다른 경우입니다.
+- EU AI 법은 로컬 Qwen 배포에 적용됩니까?
+- 일부 적용됩니다. 공개 모델을 내부에서 사용하면 일반적으로 배포자가 되며 AI 리터러시, 금지 행위, 해당 투명성 규정 같은 의무가 있습니다. 제53조 모델 의무는 모델 제공자에게 있습니다. 모델을 크게 수정하거나 자체 AI 시스템을 제공하면 역할이 달라질 수 있습니다.
+- Qwen3.8-27B는 Apache 2.0 라이선스입니까?
+- 예, Hugging Face 모델 카드에 따르면 그렇습니다. 모든 버전이 그런 것은 아닙니다. Qwen3.8-Flash-Next와 Qwen3.8-2.4T-A95B는 Qwen 자체 라이선스를 사용합니다. 운영 전에 해당 모델의 라이선스를 확인하십시오.
+- EU AI 법의 시스템 리스크 기준은 무엇입니까?
+- 범용 AI 모델은 학습 연산량이 10^25 FLOP를 넘으면 시스템 리스크가 있다고 추정되며, 집행위원회가 지정할 수도 있습니다. 기준은 학습에 관한 것이지 실행에 쓰는 연산량이 아닙니다. 모든 제공자가 이 값을 공개하지는 않습니다.
+- Qwen은 안전합니까? 데이터를 중국으로 보냅니까?
+- 사용 경로에 따라 다릅니다. 내려받은 가중치를 로컬 도구에서 실행하면 프롬프트는 본인 컴퓨터에서 처리됩니다. 호스팅 서비스는 제공자 서버에서 처리합니다. [Model Studio 리전](https://www.alibabacloud.com/help/en/model-studio/regions/)에는 베이징이 있고, Global 범위는 호출한 리전 밖에서 처리할 수 있습니다. Qwen Chat은 싱가포르에 저장하는 것으로 알려져 있습니다.
+- PromptQuorum은 EU 차원의 Qwen 금지 조치를 확인하지 못했습니다. 다만 회사 규정, 업종 규칙, 이전 평가, 특정 모델의 라이선스에 따른 제한이 있을 수 있습니다. 규제 분야에 배포하기 전에 현황을 확인하십시오.
+- Qwen Chat은 내 데이터를 학습에 사용합니까?
+- [VDF AI 분석](https://vdf.ai/blog/is-qwen-safe/)은 Qwen Chat 정책이 비식별 콘텐츠의 학습 이용을 허용하고 이메일로 거부할 수 있으며, Model Studio API는 기본적으로 업무 데이터를 학습에 쓰지 않는다고 전합니다. 현행 약관에서 두 가지를 확인하십시오.
+- [Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [GDPR, Regulation 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+- [EU AI Act, Regulation 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+- [European Commission adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)
+- [EDPB Recommendations 01/2020](https://edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer-tools_en)
+- [Alibaba Cloud Model Studio regions](https://www.alibabacloud.com/help/en/model-studio/regions/)
+- [Qwen privacy policy](https://qwen.ai/privacypolicy)
+- [VDF AI: Is Qwen safe?](https://vdf.ai/blog/is-qwen-safe/)
+- [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)

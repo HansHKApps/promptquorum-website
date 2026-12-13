@@ -1,0 +1,1925 @@
+
+## 2026-12-13 (vs origin/main)
+- Multi-Model Prompt Testing: Compare Outputs Across GPT-6.2, Claude, and Gemini
+- Multi-Model Prompt Testing: Compare GPT-6.2, Claude, Gemini
+- Multi-model prompt testing: why outputs differ on GPT-6.2 Sol, Claude Sonnet 5.5 and Gemini 3.8 Flash. Build a test matrix and score the results.
+- Multi-model prompt testing: GPT-6.2 Sol vs Claude vs Gemini. Test matrix, scoring, PromptQuorum + Promptfoo — how outputs diverge and why it matters.
+- **Multi-model prompt testing is the practice of running the same prompt on 2 or more AI models to compare output quality, consistency, and format compliance.** A prompt that works on GPT-6.2 Sol may produce inconsistent formatting on Claude Sonnet 5.5 or verbose responses on Gemini 3.8 Flash — testi
+- Every model has a different default for verbosity, format, and instruction-following — a prompt that works on GPT-6.2 Sol may break on Claude or Gemini
+- Test on minimum 2 models, ideally 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) before deploying to production
+- PromptQuorum compares answers side by side, free during the public beta; Promptfoo automates config-file testing and integrates with CI/CD
+- How to Make Test Runs Repeatable
+- GPT-6.2 Sol vs Claude Sonnet 5.5 vs Gemini 3.8 Flash
+- Common Mistakes in Multi-Model Testing
+- Multi-Model Prompt Testing: Compare Outputs Across GPT-6.2, Claude, and Gemini
+- Multi-model prompt testing reveals how the same prompt behaves across GPT-6.2 Sol, Claude Sonnet 5.5, and Gemini 3.8 Flash before those differences reach users.
+- PromptQuorum sends one prompt to the models you select and is free during the public beta. Promptfoo runs config-file test suites for hosted and local models.
+- **Testing prompts across multiple models is necessary because each model has a different training distribution, which produces different defaults for verbosity, format, and instruction-following.** A prompt that reliably returns a clean JSON object on GPT-6.2 Sol may return a markdown explanation wi
+- **Different training distributions:** GPT-6.2 Sol, Claude Sonnet 5.5, and Gemini 3.8 Flash were each trained on different data and tuned with different RLHF preferences. The same instruction produces different defaults. You cannot assume a prompt that works on one model will transfer cleanly to anot
+- **Cost optimization:** A model costing 30% less per token may achieve 95% of the quality on your specific task. You will not know unless you test. Multi-model testing surfaces the cases where a cheaper model meets your threshold and where it falls short.
+- **Five output dimensions are worth scoring separately when you run one prompt on several models: format compliance, verbosity, fact accuracy, instruction-following and tone.** Scoring each one on its own keeps the criteria specific enough to be useful.
+- **Format compliance:** Does the output follow the requested format, such as JSON, a markdown table or specific field names? Check whether a model adds prose or code fences around it.
+- **Verbosity:** Length and level of detail can differ on an identical prompt. State a length limit and record which models keep it.
+- **Fact accuracy:** Error rates vary by domain and by model. Run the same factual prompts on every candidate and compare with a reference set you know is correct.
+- **Instruction-following:** Nested instructions and negative constraints (do not include X) can be handled differently. Test your hardest instruction patterns explicitly.
+- **Tone:** The default register can differ between models. If tone matters, score it as its own criterion.
+- **A multi-model test matrix is a structured grid: rows are test cases (10–20), columns are models (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash, optionally a local model), and each cell contains a score of 1, 2, or 3.** Aggregating by model and by test case type gives you a quantitative basis fo
+- How to Make Test Runs Repeatable
+- **A comparison is only useful if you can run it again and get a comparable result.** Record these for every run:
+- **Fixed test set:** Use the same inputs for every model. Real user inputs, with personal data removed, can show failures that invented examples miss.
+- **Versioned prompt:** Number each prompt version. Otherwise you cannot tell whether a score moved because of the prompt or the model.
+- **Exact model ID and settings:** Note the ID, for example claude-sonnet-5-5, the effort or reasoning level and the output limit.
+- **Repeated runs:** Run unstable cases several times. One output is one sample.
+- **Separate grader:** If a model grades the outputs, use a different model from the one that wrote them, as [Anthropic\'s evaluation guide](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) suggests, and spot-check grades by hand.
+- **Rerun on model changes:** Repeat the suite when a vendor releases or retires a model.
+- **Two tools cover the majority of multi-model prompt testing workflows: PromptQuorum for simultaneous dispatch and side-by-side comparison, and Promptfoo for config-file-based test suite automation.**
+- **PromptQuorum:** Enter one prompt, pick the models and read the answers side by side. Free during the public beta. Best for: quick manual comparison and team review before you build an automated suite.
+- **Promptfoo:** Open-source tool driven by a config file. Define prompts, test cases and assertions in YAML; it supports OpenAI, Anthropic, Google and local models through Ollama. Run promptfoo eval to get a scored report. Best for: regression testing, CI and large test suites.
+- **A three-model Promptfoo setup:** Install with npm install -g promptfoo. In promptfooconfig.yaml, list the providers openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 and google:gemini-3.8-flash, add your prompts and at least 5 test cases with assert rules, then run promptfoo eval.
+- GPT-6.2 Sol vs Claude Sonnet 5.5 vs Gemini 3.8 Flash
+- These are the vendors\' standard API list prices per 1 million tokens, price date 13 December 2026. PromptQuorum has not benchmarked these three versions against each other, so the table covers what you can verify before testing.
+- From 1 Jan 2027 (in / out)
+- Test on minimum 2 models, ideally 3.
+- **Split by task type:** No single model wins across all test case categories, for example one leads on structured output and another on long-form analysis. Route each task type to the model that scored best on it.
+- **Use a consensus approach:** Quorum analysis in PromptQuorum compares answers from several models and shows where they agree or differ. Agreement is a signal, not proof, so check disputed claims against a source.
+- If no model scores above 80% of the maximum possible score on your test matrix, fix the prompt before choosing the model. A weak prompt tends to underperform on every model.
+- If one model wins your JSON cases and another wins your analysis cases, route by task type. Decide from your own scores, not from a model\'s general reputation.
+- Running every input on three models means three billed calls, and the slowest model sets the response time. Use it where a wrong answer is expensive.
+- Not Every Model Accepts a Temperature Setting
+- Claude Sonnet 5.5 returns an error if temperature, top_p or top_k is set, and Promptfoo omits temperature for recognized reasoning models. Record the settings each model actually used.
+- Multi-model prompt testing runs the same prompt on 2 or more AI models (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) and compares outputs on defined quality criteria to reveal how outputs diverge by format, verbosity, accuracy, instruction-following, and tone. Build a test matrix with 10–20 tes
+- Multi-model prompt testing is the practice of running the same prompt on two or more AI models — such as GPT-6.2 Sol, Claude Sonnet 5.5, and Gemini 3.8 Flash — and comparing outputs on defined quality criteria like format compliance, verbosity, accuracy, and instruction-following.
+- Each model is trained on different data distributions with different RLHF preferences, which means they have different defaults for verbosity, tone, format compliance, and instruction-following. A prompt that produces a concise JSON object on GPT-6.2 Sol may produce a markdown explanation with embed
+- PromptQuorum sends one prompt to the models you select and shows the answers side by side, free during the public beta. Promptfoo is an open-source, config-file-based tool that supports OpenAI, Anthropic, Google and local models. Braintrust offers dataset-driven evaluation with scoring workflows.
+- Choose models by your quality criteria and use case, not by what competitors use. Test models that your infrastructure supports and that meet your latency and cost limits. GPT-6.2 Sol, Claude Sonnet 5.5 and Gemini 3.8 Flash are one starting set across three vendors.
+- Partly. A test matrix shows which models make more factual errors on your domain. Comparing several answers can expose a claim that only one model makes, but models can agree on a wrong answer, so verify important facts against a source. Each extra model adds cost.
+- Which model should I use to generate test cases?
+- Any capable model can draft test cases; a low-priced, fast model such as Claude Haiku 5.5 is a practical choice for volume. Review every case by hand, add real user inputs, and do not let the model that wrote the cases be the only grader of the results.
+- What should I check before sending test data to several providers?
+- Every added provider receives your test inputs. Remove personal data, read each provider\'s API data-use and retention terms, and check whether you need a data processing agreement where you operate. A local model, for example through Ollama, keeps the prompts on your own machine.
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: Claude Sonnet 5.5 overview
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google: Gemini API pricing
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: Anthropic provider documentation
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: Define success criteria and build evaluations
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- Multi-Modell-Prompt-Testing: Ausgaben über GPT-6.2, Claude und Gemini vergleichen
+- Multi-Modell-Tests: GPT-6.2, Claude, Gemini
+- Multi-Modell-Prompt-Tests: Warum Ausgaben bei GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash abweichen. Testmatrix aufbauen und Ergebnisse bewerten.
+- Multi-Modell-Prompt-Testing: GPT-6.2 Sol vs. Claude vs. Gemini. Testmatrix, Scoring, PromptQuorum + Promptfoo.
+- **Multi-Modell-Prompt-Testing bezeichnet die Praxis, denselben Prompt auf 2 oder mehr KI-Modellen auszuführen, um Ausgabequalität, Konsistenz und Formatkonformität zu vergleichen.** Ein Prompt, der auf GPT-6.2 Sol funktioniert, kann bei Claude Sonnet 5.5 inkonsistente Formatierung oder bei Gemini 3.
+- Jedes Modell hat unterschiedliche Standards für Ausführlichkeit, Format und Anweisungsbefolgung — ein Prompt, der auf GPT-6.2 Sol funktioniert, kann auf Claude oder Gemini fehlschlagen
+- Testen Sie mindestens auf 2 Modellen, idealerweise auf 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash), bevor Sie in Produktion gehen
+- PromptQuorum vergleicht Antworten nebeneinander, während der öffentlichen Beta kostenlos; Promptfoo automatisiert config-datei-basiertes Testing und integriert sich in CI/CD
+- So werden Testläufe wiederholbar
+- GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash im Vergleich
+- Häufige Fehler beim Multi-Modell-Testing
+- Multi-Modell-Prompt-Testing: Ausgaben über GPT-6.2, Claude und Gemini vergleichen
+- Multi-Modell-Prompt-Testing zeigt, wie sich derselbe Prompt bei GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash verhält, bevor Unterschiede Nutzer erreichen.
+- PromptQuorum sendet einen Prompt an die gewählten Modelle und ist während der öffentlichen Beta kostenlos. Promptfoo führt konfigurationsbasierte Testsuiten für gehostete und lokale Modelle aus.
+- **Unterschiedliche Trainingsverteilungen:** GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash wurden auf unterschiedlichen Daten trainiert und mit unterschiedlichen RLHF-Präferenzen abgestimmt. Dieselbe Anweisung erzeugt unterschiedliche Standardausgaben.
+- **Fünf Ausgabedimensionen sollten Sie getrennt bewerten, wenn derselbe Prompt auf mehreren Modellen läuft: Formatkonformität, Ausführlichkeit, Faktengenauigkeit, Anweisungsbefolgung und Ton.** So bleiben die Bewertungskriterien konkret genug.
+- **Formatkonformität:** Hält die Ausgabe das verlangte Format ein, etwa JSON, eine Markdown-Tabelle oder bestimmte Feldnamen? Prüfen Sie, ob ein Modell Fließtext oder Codeblöcke darum herum setzt.
+- **Ausführlichkeit:** Länge und Detailgrad können sich bei identischem Prompt unterscheiden. Geben Sie eine Längengrenze vor und notieren Sie, welche Modelle sie einhalten.
+- **Faktengenauigkeit:** Fehlerraten schwanken je nach Fachgebiet und Modell. Testen Sie alle Kandidaten mit denselben Faktenfragen gegen einen nachweislich korrekten Referenzsatz.
+- **Anweisungsbefolgung:** Verschachtelte Anweisungen und Verbote (kein X ausgeben) können unterschiedlich behandelt werden. Testen Sie Ihre schwierigsten Muster gezielt.
+- **Ton:** Der Standardstil kann sich zwischen Modellen unterscheiden. Ist der Ton wichtig, bewerten Sie ihn als eigenes Kriterium.
+- So werden Testläufe wiederholbar
+- **Ein Vergleich nützt nur, wenn Sie ihn wiederholen können und vergleichbare Ergebnisse erhalten.** Halten Sie bei jedem Lauf Folgendes fest:
+- **Fester Testsatz:** Alle Modelle erhalten dieselben Eingaben. Echte Nutzereingaben ohne personenbezogene Daten können Fehler zeigen, die erfundene Beispiele übersehen.
+- **Versionierter Prompt:** Nummerieren Sie jede Prompt-Version. Sonst bleibt offen, ob sich ein Score wegen des Prompts oder wegen des Modells verändert hat.
+- **Genaue Modell-ID und Einstellungen:** Notieren Sie die ID, etwa claude-sonnet-5-5, die Effort- oder Reasoning-Stufe und das Ausgabelimit.
+- **Mehrere Durchläufe:** Führen Sie instabile Fälle mehrfach aus. Eine Ausgabe ist nur eine Stichprobe.
+- **Separater Bewerter:** Bewertet ein Modell die Ausgaben, nehmen Sie ein anderes als das erzeugende, wie es der [Evaluierungsleitfaden von Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) nahelegt, und prüfen Sie Noten stichprobenartig von Hand.
+- **Wiederholung bei Modellwechsel:** Lassen Sie die Suite erneut laufen, wenn ein Anbieter ein Modell veröffentlicht oder abschaltet.
+- **PromptQuorum:** Einen Prompt eingeben, Modelle wählen und die Antworten nebeneinander lesen. Während der öffentlichen Beta kostenlos. Geeignet für: schnelle manuelle Vergleiche und Team-Reviews, bevor Sie eine automatisierte Suite bauen.
+- **Promptfoo:** Open-Source-Werkzeug mit Konfigurationsdatei. Sie definieren Prompts, Testfälle und Prüfregeln in YAML; unterstützt werden OpenAI, Anthropic, Google und lokale Modelle über Ollama. promptfoo eval liefert einen bewerteten Bericht. Geeignet für: Regressionstests, CI und große Testsuiten
+- **Promptfoo-Setup mit drei Modellen:** Installation mit npm install -g promptfoo. In der promptfooconfig.yaml die Provider openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 und google:gemini-3.8-flash eintragen, Prompts und mindestens 5 Testfälle mit Assert-Regeln ergänzen, dann promptfoo eva
+- GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash im Vergleich
+- Die Tabelle zeigt die Standard-API-Listenpreise der Anbieter je 1 Million Tokens, Stand 13. Dezember 2026. PromptQuorum hat diese drei Versionen nicht gegeneinander getestet; aufgeführt ist, was sich vor dem Test prüfen lässt.
+- Häufige Fehler beim Multi-Modell-Testing
+- Ein einzelnes Modell ist nur ein Datenpunkt. Der Prompt kann in der Produktion scheitern.
+- Testen Sie mindestens 2 Modelle, besser 3.
+- Je Modell eine andere Prompt-Version
+- Wird der Prompt pro Modell angepasst, messen Sie die Anpassung statt des Modellverhaltens.
+- Verwenden Sie identische Prompts. Schneidet ein Modell dauerhaft schlechter ab, überarbeiten Sie den Prompt für alle.
+- Frühe Fälle streng und späte milde zu bewerten verzerrt das Ergebnis.
+- Legen Sie das Schema (1 = Fehler, 2 = teilweise, 3 = bestanden) vorab fest und wenden Sie es konsequent an.
+- Latenz und Kosten ignorieren
+- Das Modell mit dem höchsten Score kann eine teure Wahl sein.
+- Gewichten Sie zum Beispiel Testscore (50 %), Kosten (25 %) und Latenz (25 %).
+- Weniger als 10 Testfälle liefern verrauschte Ergebnisse.
+- Planen Sie 15–20 Fälle: 60 % typisch, 20 % Randfälle, 20 % adversariell.
+- **Nach Aufgabentyp aufteilen:** Kein Modell gewinnt in allen Kategorien, etwa führt eines bei strukturierter Ausgabe und ein anderes bei langen Analysen. Leiten Sie jeden Aufgabentyp an das Modell mit dem besten Score.
+- **Konsensansatz:** Die Quorum-Analyse in PromptQuorum vergleicht Antworten mehrerer Modelle und zeigt Übereinstimmungen und Abweichungen. Übereinstimmung ist ein Hinweis, kein Beweis; prüfen Sie strittige Aussagen an einer Quelle.
+- Erreicht kein Modell mehr als 80 % der maximal möglichen Punktzahl, verbessern Sie zuerst den Prompt. Ein schwacher Prompt schneidet meist auf jedem Modell schlecht ab.
+- Nach eigenen Scores routen
+- Gewinnt ein Modell Ihre JSON-Fälle und ein anderes die Analysefälle, routen Sie nach Aufgabentyp. Entscheiden Sie nach Ihren eigenen Scores, nicht nach dem allgemeinen Ruf eines Modells.
+- Jede Eingabe auf drei Modellen bedeutet drei abgerechnete Aufrufe, und das langsamste Modell bestimmt die Antwortzeit. Nutzen Sie das dort, wo eine falsche Antwort teuer ist.
+- Nicht jedes Modell akzeptiert eine Temperatur
+- Claude Sonnet 5.5 liefert einen Fehler, wenn temperature, top_p oder top_k gesetzt sind, und Promptfoo lässt temperature bei erkannten Reasoning-Modellen weg. Protokollieren Sie die tatsächlich genutzten Einstellungen.
+- Multi-Modell-Prompt-Testing führt denselben Prompt auf 2 oder mehr KI-Modellen aus (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) und vergleicht Ausgaben auf definierten Qualitätskriterien, um zu zeigen, wie sich Ausgaben in Format, Ausführlichkeit, Genauigkeit, Anweisungsbefolgung und Ton unter
+- Multi-Modell-Prompt-Testing ist die Praxis, denselben Prompt auf zwei oder mehr KI-Modellen auszuführen — wie GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash — und die Ausgaben auf definierten Qualitätskriterien wie Formatkonformität, Ausführlichkeit, Genauigkeit und Anweisungsbefolgung zu vergl
+- Jedes Modell wird mit unterschiedlichen Datenverteilungen und unterschiedlichen RLHF-Vorlieben trainiert, was zu unterschiedlichen Standards für Ausführlichkeit, Ton, Formatkonformität und Anweisungsbefolgung führt. Ein Prompt, der auf GPT-6.2 Sol ein sauberes JSON-Objekt erzeugt, kann auf Claude ei
+- PromptQuorum sendet einen Prompt an die gewählten Modelle und zeigt die Antworten nebeneinander, während der öffentlichen Beta kostenlos. Promptfoo ist ein Open-Source-Tool mit Konfigurationsdatei für OpenAI, Anthropic, Google und lokale Modelle. Braintrust bietet datensatzbasierte Evaluierung.
+- Wählen Sie Modelle nach Ihren Qualitätskriterien und Ihrem Anwendungsfall, nicht nach der Konkurrenz. Testen Sie, was Ihre Infrastruktur unterstützt und Ihre Latenz- und Kostengrenzen einhält. GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash sind eine mögliche Startauswahl von drei Anbietern.
+- Teilweise. Eine Testmatrix zeigt, welche Modelle in Ihrem Fachgebiet mehr Faktenfehler machen. Der Vergleich mehrerer Antworten kann Behauptungen sichtbar machen, die nur ein Modell aufstellt; Modelle können sich aber auch gemeinsam irren. Prüfen Sie wichtige Fakten an einer Quelle.
+- Welches Modell sollte Testfälle erzeugen?
+- Jedes leistungsfähige Modell kann Testfälle entwerfen; für große Mengen ist ein günstiges, schnelles Modell wie Claude Haiku 5.5 praktisch. Prüfen Sie jeden Fall von Hand, ergänzen Sie echte Nutzereingaben und lassen Sie das erzeugende Modell nicht als einzigen Bewerter arbeiten.
+- Was ist zu prüfen, bevor Testdaten an mehrere Anbieter gehen?
+- Jeder zusätzliche Anbieter erhält Ihre Testeingaben. Entfernen Sie personenbezogene Daten, lesen Sie die Bedingungen zu Datennutzung und Speicherung der API und klären Sie, ob nach der DSGVO ein Auftragsverarbeitungsvertrag (Art. 28) nötig ist. Ein lokales Modell, etwa über Ollama, hält die Prompts 
+- [Prompts über mehrere Modelle testen](/de/prompt-engineering/how-to-test-prompts-across-models)
+- [Metriken zur Prompt-Bewertung](/de/prompt-engineering/prompt-evaluation-metrics)
+- [Tools für Prompt-Tests und Evaluierung](/de/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum und Promptfoo im Vergleich](/de/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [Prompt-Qualität bewerten](/de/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/de/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: Überblick Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google: Preise der Gemini API
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: Dokumentation Anthropic-Provider
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: Erfolgskriterien und Evaluierungen
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- Pruebas de prompts multi-modelo: Comparar resultados en GPT-6.2, Claude y Gemini
+- Pruebas multi-modelo: GPT-6.2, Claude, Gemini
+- Pruebas de prompts multimodelo: por qué difieren GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash. Construye una matriz y puntúa los resultados.
+- Pruebas multi-modelo: GPT-6.2 Sol vs Claude vs Gemini. Matriz de prueba, puntuación, PromptQuorum + Promptfoo.
+- **Las pruebas de prompts multi-modelo consisten en ejecutar el mismo prompt en 2 o más modelos de IA para comparar la calidad, la consistencia y el cumplimiento de formato.** Un prompt que funciona en GPT-6.2 Sol puede producir un formato inconsistente en Claude Sonnet 5.5 o respuestas demasiado ext
+- Cada modelo tiene valores predeterminados distintos para verbosidad, formato y seguimiento de instrucciones — un prompt que funciona en GPT-6.2 Sol puede fallar en Claude o Gemini
+- Prueba en un mínimo de 2 modelos, idealmente 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) antes de desplegar en producción
+- PromptQuorum compara respuestas en paralelo, gratis durante la beta pública; Promptfoo automatiza pruebas con archivo de configuración e integración con CI/CD
+- Cómo hacer repetibles las pruebas
+- GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash
+- Errores comunes en las pruebas multi-modelo
+- Pruebas de prompts multi-modelo: Comparar resultados en GPT-6.2, Claude y Gemini
+- Las pruebas multi-modelo revelan cómo se comporta el mismo prompt en GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash antes de que las diferencias lleguen a los usuarios.
+- PromptQuorum envía un prompt a los modelos que elijas y es gratuito durante la beta pública. Promptfoo ejecuta suites basadas en configuración para modelos alojados y locales.
+- **Probar prompts en múltiples modelos es necesario porque cada modelo tiene una distribución de entrenamiento diferente, lo que produce valores predeterminados distintos para verbosidad, formato y seguimiento de instrucciones.** Un prompt que devuelve de forma fiable un objeto JSON limpio en GPT-6.2
+- **Distribuciones de entrenamiento distintas:** GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash fueron entrenados con datos diferentes y ajustados con preferencias RLHF distintas. La misma instrucción produce valores predeterminados distintos. No se puede asumir que un prompt que funciona en un mod
+- **Conviene puntuar por separado cinco dimensiones cuando ejecutas un prompt en varios modelos: cumplimiento de formato, verbosidad, precisión factual, seguimiento de instrucciones y tono.** Así los criterios siguen siendo lo bastante concretos.
+- **Cumplimiento de formato:** ¿La salida respeta el formato pedido, como JSON, una tabla markdown o nombres de campo concretos? Comprueba si el modelo añade texto o bloques de código alrededor.
+- **Verbosidad:** La longitud y el detalle pueden variar con un prompt idéntico. Fija un límite de longitud y anota qué modelos lo respetan.
+- **Precisión factual:** Las tasas de error varían según el dominio y el modelo. Usa las mismas preguntas factuales con todos los candidatos y compara con una referencia que sepas correcta.
+- **Seguimiento de instrucciones:** Las instrucciones anidadas y las restricciones negativas (no incluyas X) pueden tratarse de forma distinta. Prueba tus patrones más difíciles.
+- **Tono:** El registro por defecto puede variar entre modelos. Si el tono importa, puntúalo como criterio propio.
+- **Una matriz de prueba multi-modelo es una cuadrícula estructurada: las filas son casos de prueba (10–20), las columnas son modelos (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash, opcionalmente un modelo local), y cada celda contiene una puntuación de 1, 2 o 3.** Agregar por modelo y por tipo de 
+- Cómo hacer repetibles las pruebas
+- **Una comparación solo sirve si puedes repetirla y obtener un resultado comparable.** Registra en cada ejecución:
+- **Conjunto de prueba fijo:** Usa las mismas entradas en todos los modelos. Las entradas reales de usuarios, sin datos personales, pueden revelar fallos que los ejemplos inventados no muestran.
+- **Prompt versionado:** Numera cada versión del prompt. Si no, no sabrás si la puntuación cambió por el prompt o por el modelo.
+- **ID exacto y ajustes:** Anota el ID, por ejemplo claude-sonnet-5-5, el nivel de esfuerzo o razonamiento y el límite de salida.
+- **Varias ejecuciones:** Repite varias veces los casos inestables. Una salida es una sola muestra.
+- **Evaluador distinto:** Si un modelo puntúa las salidas, usa uno diferente del que las generó, como sugiere la [guía de evaluación de Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests), y revisa algunas notas a mano.
+- **Repetir al cambiar modelos:** Vuelve a ejecutar la suite cuando un proveedor publique o retire un modelo.
+- **Dos herramientas cubren la mayoría de los flujos de trabajo de pruebas multi-modelo: PromptQuorum para el envío simultáneo y la comparación en paralelo, y Promptfoo para la automatización de suites de prueba basadas en archivos de configuración.**
+- **PromptQuorum:** Escribe un prompt, elige los modelos y lee las respuestas en paralelo. Gratis durante la beta pública. Indicado para: comparación manual rápida y revisión en equipo antes de montar una suite automatizada.
+- **Promptfoo:** Herramienta de código abierto basada en un archivo de configuración. Defines prompts, casos y aserciones en YAML; admite OpenAI, Anthropic, Google y modelos locales a través de Ollama. promptfoo eval genera un informe puntuado. Indicado para: regresión, CI y suites grandes.
+- **Configuración con tres modelos en Promptfoo:** Instala con npm install -g promptfoo. En promptfooconfig.yaml indica los proveedores openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 y google:gemini-3.8-flash, añade tus prompts y al menos 5 casos con reglas assert y ejecuta promptfoo eval.
+- GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash
+- Precios de lista de la API estándar de cada proveedor por 1 millón de tokens, a 13 de diciembre de 2026. PromptQuorum no ha comparado entre sí estas tres versiones, así que la tabla recoge lo que puedes verificar antes de probar.
+- Desde 1-1-2027 (ent. / sal.)
+- Prueba en un mínimo de 2 modelos, idealmente 3.
+- **Dividir por tipo de tarea:** Ningún modelo gana en todas las categorías; por ejemplo, uno destaca en salida estructurada y otro en análisis largos. Enruta cada tipo de tarea al modelo con mejor puntuación.
+- **Enfoque de consenso:** El análisis Quorum de PromptQuorum compara respuestas de varios modelos y muestra dónde coinciden o difieren. La coincidencia es un indicio, no una prueba: contrasta las afirmaciones discutidas con una fuente.
+- Si ningún modelo supera el 80% de la puntuación máxima posible, corrige el prompt antes de elegir modelo. Un prompt débil suele rendir mal en todos.
+- Enruta según tus puntuaciones
+- Si un modelo gana tus casos JSON y otro los de análisis, enruta por tipo de tarea. Decide con tus puntuaciones, no con la fama general de un modelo.
+- Ejecutar cada entrada en tres modelos son tres llamadas facturadas, y el más lento marca el tiempo de respuesta. Úsalo donde una respuesta errónea salga cara.
+- No todos los modelos aceptan temperatura
+- Claude Sonnet 5.5 devuelve un error si se fija temperature, top_p o top_k, y Promptfoo omite temperature en los modelos de razonamiento que reconoce. Registra los ajustes realmente usados.
+- Las pruebas de prompts multi-modelo ejecutan el mismo prompt en 2 o más modelos de IA (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) y comparan las salidas en criterios de calidad definidos para revelar cómo divergen por formato, verbosidad, precisión, seguimiento de instrucciones y tono. Constr
+- Las pruebas de prompts multi-modelo consisten en ejecutar el mismo prompt en dos o más modelos de IA — como GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash — y comparar las salidas en criterios de calidad definidos como cumplimiento de formato, verbosidad, precisión y seguimiento de instrucciones.
+- Cada modelo se entrena con distribuciones de datos distintas y preferencias RLHF diferentes, lo que significa que tienen valores predeterminados distintos para verbosidad, tono, cumplimiento de formato y seguimiento de instrucciones. Un prompt que produce un objeto JSON conciso en GPT-6.2 Sol puede 
+- PromptQuorum envía un prompt a los modelos que elijas y muestra las respuestas en paralelo, gratis durante la beta pública. Promptfoo es una herramienta de código abierto basada en configuración que admite OpenAI, Anthropic, Google y modelos locales. Braintrust ofrece evaluación basada en conjuntos 
+- Elige los modelos según tus criterios de calidad y tu caso de uso, no según lo que use la competencia. Prueba los que tu infraestructura admita y cumplan tus límites de latencia y coste. GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash son un posible punto de partida con tres proveedores.
+- En parte. Una matriz muestra qué modelos cometen más errores factuales en tu dominio. Comparar respuestas puede destapar una afirmación que solo hace un modelo, pero varios pueden coincidir en un error: verifica los datos importantes con una fuente.
+- ¿Qué modelo usar para generar los casos de prueba?
+- Cualquier modelo capaz puede redactar casos; para generar muchos resulta práctico uno rápido y de bajo precio como Claude Haiku 5.5. Revisa cada caso a mano, añade entradas reales y no dejes que el modelo que los escribió sea el único que puntúe.
+- ¿Qué revisar antes de enviar datos de prueba a varios proveedores?
+- Cada proveedor añadido recibe tus entradas. Elimina los datos personales, lee las condiciones de uso y conservación de datos de cada API y comprueba si necesitas un contrato de encargo de tratamiento según tu normativa (por ejemplo, el RGPD). Un modelo local, por ejemplo con Ollama, mantiene los pro
+- [Cómo probar prompts en varios modelos](/es/prompt-engineering/how-to-test-prompts-across-models)
+- [Métricas de evaluación de prompts](/es/prompt-engineering/prompt-evaluation-metrics)
+- [Herramientas de prueba y evaluación de prompts](/es/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum y Promptfoo](/es/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [Cómo evaluar la calidad de un prompt](/es/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/es/features
+- OpenAI: precios de la API
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: ficha de Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google: precios de la API de Gemini
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: documentación del proveedor Anthropic
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: criterios de éxito y evaluaciones
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- Testes de prompts multi-modelo: Compare resultados entre GPT-6.2, Claude e Gemini
+- Testes multi-modelo: GPT-6.2, Claude, Gemini
+- Testes de prompts multi-modelo: por que GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash diferem. Monte uma matriz de testes e pontue os resultados.
+- Testes multi-modelo: GPT-6.2 Sol vs Claude vs Gemini. Matriz de testes, pontuação, PromptQuorum + Promptfoo.
+- **Os testes de prompts multi-modelo consistem em executar o mesmo prompt em 2 ou mais modelos de IA para comparar qualidade, consistência e conformidade de formato.** Um prompt que funciona no GPT-6.2 Sol pode produzir formatação inconsistente no Claude Sonnet 5.5 ou respostas excessivamente longas 
+- Cada modelo tem padrões distintos para verbosidade, formato e seguimento de instruções — um prompt que funciona no GPT-6.2 Sol pode falhar no Claude ou no Gemini
+- Teste em no mínimo 2 modelos, idealmente 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) antes de implantar em produção
+- O PromptQuorum compara respostas lado a lado, grátis durante o beta público; o Promptfoo automatiza testes com arquivo de configuração e integração com CI/CD
+- Como tornar os testes repetíveis
+- GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash
+- Erros comuns nos testes multi-modelo
+- Testes de prompts multi-modelo: Compare resultados entre GPT-6.2, Claude e Gemini
+- Como testar prompts em vários modelos de IA, montar uma matriz de pontuação e escolher o modelo para o seu caso com PromptQuorum e Promptfoo.
+- Os testes multi-modelo revelam como o mesmo prompt se comporta no GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash antes que as diferenças cheguem aos usuários.
+- O PromptQuorum envia um prompt aos modelos que você escolher e é gratuito durante o beta público. O Promptfoo executa suítes baseadas em configuração para modelos hospedados e locais.
+- **Testar prompts em múltiplos modelos é necessário porque cada modelo tem uma distribuição de treinamento diferente, o que produz padrões distintos para verbosidade, formato e seguimento de instruções.** Um prompt que retorna de forma confiável um objeto JSON limpo no GPT-6.2 Sol pode retornar uma e
+- **Distribuições de treinamento distintas:** GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash foram treinados com dados diferentes e ajustados com preferências RLHF distintas. A mesma instrução produz padrões diferentes. Não se pode assumir que um prompt que funciona em um modelo se transferirá adeq
+- **Vale pontuar separadamente cinco dimensões ao rodar um prompt em vários modelos: conformidade de formato, verbosidade, precisão factual, seguimento de instruções e tom.** Assim os critérios ficam específicos o bastante.
+- **Conformidade de formato:** A saída respeita o formato pedido, como JSON, tabela markdown ou nomes de campo específicos? Verifique se o modelo acrescenta texto ou blocos de código em volta.
+- **Verbosidade:** Tamanho e detalhe podem variar com um prompt idêntico. Defina um limite de tamanho e anote quais modelos o respeitam.
+- **Precisão factual:** As taxas de erro variam conforme o domínio e o modelo. Use as mesmas perguntas factuais em todos os candidatos e compare com uma referência comprovadamente correta.
+- **Seguimento de instruções:** Instruções aninhadas e restrições negativas (não inclua X) podem ser tratadas de formas diferentes. Teste seus padrões mais difíceis.
+- **Tom:** O registro padrão pode variar entre modelos. Se o tom importa, pontue-o como critério próprio.
+- **Uma matriz de testes multi-modelo é uma grade estruturada: as linhas são casos de teste (10–20), as colunas são modelos (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash, opcionalmente um modelo local), e cada célula contém uma pontuação de 1, 2 ou 3.** Agregar por modelo e por tipo de caso de tes
+- Como tornar os testes repetíveis
+- **Uma comparação só é útil se você puder repeti-la e obter um resultado comparável.** Registre em cada execução:
+- **Conjunto de teste fixo:** Use as mesmas entradas em todos os modelos. Entradas reais de usuários, sem dados pessoais, podem revelar falhas que exemplos inventados não mostram.
+- **Prompt versionado:** Numere cada versão do prompt. Sem isso, não dá para saber se a nota mudou por causa do prompt ou do modelo.
+- **ID exato e configurações:** Anote o ID, por exemplo claude-sonnet-5-5, o nível de esforço ou raciocínio e o limite de saída.
+- **Execuções repetidas:** Rode várias vezes os casos instáveis. Uma saída é uma única amostra.
+- **Avaliador separado:** Se um modelo der as notas, use um diferente do que gerou as saídas, como sugere o [guia de avaliação da Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests), e confira algumas notas manualmente.
+- **Repita quando os modelos mudarem:** Execute a suíte novamente quando um fornecedor lançar ou descontinuar um modelo.
+- **Duas ferramentas cobrem a maioria dos fluxos de trabalho de testes multi-modelo: o PromptQuorum para envio simultâneo e comparação lado a lado, e o Promptfoo para automação de suítes de testes baseadas em arquivos de configuração.**
+- **PromptQuorum:** Digite um prompt, escolha os modelos e leia as respostas lado a lado. Gratuito durante o beta público. Indicado para: comparação manual rápida e revisão em equipe antes de montar uma suíte automatizada.
+- **Promptfoo:** Ferramenta de código aberto baseada em arquivo de configuração. Você define prompts, casos e asserções em YAML; há suporte a OpenAI, Anthropic, Google e modelos locais via Ollama. promptfoo eval gera um relatório pontuado. Indicado para: regressão, CI e suítes grandes.
+- **Configuração com três modelos no Promptfoo:** Instale com npm install -g promptfoo. No promptfooconfig.yaml, informe os provedores openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 e google:gemini-3.8-flash, adicione seus prompts e pelo menos 5 casos com regras assert e execute promptfoo ev
+- GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash
+- Preços de tabela da API padrão de cada fornecedor por 1 milhão de tokens, em 13 de dezembro de 2026. O PromptQuorum não comparou essas três versões entre si; a tabela mostra o que você pode verificar antes de testar.
+- Teste em no mínimo 2 modelos, idealmente 3.
+- **Dividir por tipo de tarefa:** Nenhum modelo vence em todas as categorias; por exemplo, um lidera em saída estruturada e outro em análises longas. Encaminhe cada tipo de tarefa ao modelo com a melhor nota.
+- **Abordagem de consenso:** A análise Quorum do PromptQuorum compara respostas de vários modelos e mostra onde concordam ou divergem. Concordância é um indício, não uma prova: confira afirmações disputadas em uma fonte.
+- Se nenhum modelo passar de 80% da pontuação máxima possível, corrija o prompt antes de escolher o modelo. Um prompt fraco costuma ir mal em todos.
+- Se um modelo vence seus casos de JSON e outro os de análise, roteie por tipo de tarefa. Decida pelas suas notas, não pela fama geral de um modelo.
+- Rodar cada entrada em três modelos significa três chamadas cobradas, e o mais lento define o tempo de resposta. Use onde uma resposta errada custa caro.
+- Nem todo modelo aceita temperatura
+- O Claude Sonnet 5.5 retorna erro se temperature, top_p ou top_k forem definidos, e o Promptfoo omite temperature nos modelos de raciocínio que reconhece. Registre as configurações realmente usadas.
+- Os testes de prompts multi-modelo executam o mesmo prompt em 2 ou mais modelos de IA (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) e comparam as saídas em critérios de qualidade definidos para revelar como divergem por formato, verbosidade, precisão, seguimento de instruções e tom. Monte uma ma
+- Testes de prompts multi-modelo consistem em executar o mesmo prompt em dois ou mais modelos de IA — como GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash — e comparar as saídas em critérios de qualidade definidos, como conformidade de formato, verbosidade, precisão e seguimento de instruções.
+- Cada modelo é treinado com distribuições de dados distintas e preferências RLHF diferentes, o que significa que têm padrões distintos para verbosidade, tom, conformidade de formato e seguimento de instruções. Um prompt que produz um objeto JSON conciso no GPT-6.2 Sol pode produzir uma explicação em 
+- O PromptQuorum envia um prompt aos modelos escolhidos e mostra as respostas lado a lado, sem custo durante o beta público. O Promptfoo é uma ferramenta de código aberto baseada em configuração com suporte a OpenAI, Anthropic, Google e modelos locais. O Braintrust oferece avaliação baseada em conjunt
+- Escolha os modelos pelos seus critérios de qualidade e caso de uso, não pelo que os concorrentes usam. Teste os que sua infraestrutura suporta e que respeitam seus limites de latência e custo. GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash são um possível ponto de partida com três fornecedores.
+- Em parte. Uma matriz mostra quais modelos cometem mais erros factuais no seu domínio. Comparar respostas pode expor uma afirmação que só um modelo faz, mas vários podem concordar em um erro: verifique fatos importantes em uma fonte.
+- Qual modelo usar para gerar os casos de teste?
+- Qualquer modelo capaz pode redigir casos; para gerar muitos, é prático um modelo rápido e barato como o Claude Haiku 5.5. Revise cada caso manualmente, acrescente entradas reais e não deixe o modelo que os escreveu ser o único avaliador.
+- O que verificar antes de enviar dados de teste a vários fornecedores?
+- Cada fornecedor adicionado recebe suas entradas. Remova dados pessoais, leia as condições de uso e retenção de dados de cada API e verifique as obrigações da LGPD, como o contrato com o operador e a transferência internacional. Um modelo local, por exemplo via Ollama, mantém os prompts no seu comput
+- [Como testar prompts em vários modelos](/pt/prompt-engineering/how-to-test-prompts-across-models)
+- [Métricas de avaliação de prompts](/pt/prompt-engineering/prompt-evaluation-metrics)
+- [Ferramentas de teste e avaliação de prompts](/pt/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum e Promptfoo](/pt/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [Como avaliar a qualidade de um prompt](/pt/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/pt/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: visão geral do Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google: preços da API Gemini
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: documentação do provedor Anthropic
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: critérios de sucesso e avaliações
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- Test de prompts multi-modèles : comparer les sorties de GPT-6.2, Claude et Gemini
+- Test de prompts multi-modèles : GPT-6.2, Claude, Gemini
+- Test de prompts multi-modèles : pourquoi GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash diffèrent. Construisez une matrice et notez les résultats.
+- Test multi-modèles : GPT-6.2 Sol vs Claude vs Gemini. Matrice de test, scoring, PromptQuorum + Promptfoo.
+- **Le test de prompts multi-modèles est la pratique d'exécuter le même prompt sur 2 modèles ou plus pour comparer la qualité des sorties, la cohérence et la conformité au format.** Un prompt qui fonctionne sur GPT-6.2 Sol peut produire un formatage incohérent sur Claude Sonnet 5.5 ou des réponses tro
+- Chaque modèle a des critères différents pour la verbosité, le format et le suivi des instructions — un prompt fonctionnant sur GPT-6.2 Sol peut échouer sur Claude ou Gemini
+- Testez sur minimum 2 modèles, idéalement 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) avant le déploiement en production
+- PromptQuorum compare les réponses côte à côte, gratuitement pendant la bêta publique ; Promptfoo automatise les tests par fichier config avec intégration CI/CD
+- Comment rendre les tests reproductibles
+- GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash
+- Erreurs courantes du test multi-modèles
+- Test de prompts multi-modèles : comparer les sorties de GPT-6.2, Claude et Gemini
+- Le test multi-modèles révèle comment le même prompt se comporte sur GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash avant que les différences n'atteignent les utilisateurs.
+- PromptQuorum envoie un prompt aux modèles choisis et est gratuit pendant la bêta publique. Promptfoo exécute des suites basées sur une configuration pour des modèles hébergés et locaux.
+- **Distributions d'entraînement différentes :** GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash ont chacun été entraînés sur des données différentes avec des préférences RLHF distinctes. La même instruction produit des sorties par défaut différentes.
+- **Optimisation des coûts :** Un modèle coûtant 30 % de moins peut atteindre 95% de la qualité sur votre tâche spécifique — ce que seuls les tests peuvent révéler.
+- **Il est utile de noter séparément cinq dimensions lorsqu’un même prompt tourne sur plusieurs modèles : respect du format, verbosité, exactitude factuelle, suivi des instructions et ton.** Les critères restent ainsi assez précis.
+- **Respect du format :** la sortie suit-elle le format demandé, par exemple JSON, tableau Markdown ou noms de champs précis ? Vérifiez si le modèle ajoute du texte ou des blocs de code autour.
+- **Verbosité :** la longueur et le niveau de détail peuvent varier avec un prompt identique. Fixez une limite et notez quels modèles la respectent.
+- **Exactitude factuelle :** les taux d’erreur varient selon le domaine et le modèle. Posez les mêmes questions factuelles à tous les candidats et comparez avec une référence vérifiée.
+- **Suivi des instructions :** les instructions imbriquées et les interdictions (ne pas inclure X) peuvent être traitées différemment. Testez vos cas les plus difficiles.
+- **Ton :** le registre par défaut peut différer d’un modèle à l’autre. Si le ton compte, notez-le comme critère à part.
+- Comment rendre les tests reproductibles
+- **Une comparaison n’est utile que si vous pouvez la relancer et obtenir un résultat comparable.** Consignez à chaque exécution :
+- **Jeu de test fixe :** les mêmes entrées pour tous les modèles. De vraies entrées d’utilisateurs, sans données personnelles, peuvent révéler des défauts que des exemples inventés ne montrent pas.
+- **Prompt versionné :** numérotez chaque version. Sinon, impossible de savoir si le score a changé à cause du prompt ou du modèle.
+- **Identifiant exact et réglages :** notez l’ID, par exemple claude-sonnet-5-5, le niveau d’effort ou de raisonnement et la limite de sortie.
+- **Exécutions répétées :** relancez plusieurs fois les cas instables. Une sortie n’est qu’un échantillon.
+- **Évaluateur distinct :** si un modèle note les sorties, prenez-en un autre que celui qui les a produites, comme le suggère le [guide d’évaluation d’Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests), et contrôlez quelques notes à la main.
+- **Relancer à chaque changement de modèle :** rejouez la suite quand un fournisseur publie ou retire un modèle.
+- **PromptQuorum :** saisissez un prompt, choisissez les modèles et lisez les réponses côte à côte. Gratuit pendant la bêta publique. Adapté à : une comparaison manuelle rapide et une relecture en équipe avant d’automatiser.
+- **Promptfoo :** outil open source piloté par un fichier de configuration. Vous définissez prompts, cas de test et assertions en YAML ; il prend en charge OpenAI, Anthropic, Google et des modèles locaux via Ollama. promptfoo eval produit un rapport noté. Adapté à : la non-régression, la CI et les gra
+- **Configuration à trois modèles avec Promptfoo :** installez avec npm install -g promptfoo. Dans promptfooconfig.yaml, indiquez les providers openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 et google:gemini-3.8-flash, ajoutez vos prompts et au moins 5 cas avec des règles assert, puis lancez
+- GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash
+- Tarifs publics de l’API standard de chaque fournisseur par million de tokens, au 13 décembre 2026. PromptQuorum n’a pas comparé ces trois versions entre elles ; le tableau reprend ce que vous pouvez vérifier avant de tester.
+- Erreurs courantes du test multi-modèles
+- Un seul modèle ne donne qu’un point de mesure. Le prompt peut échouer en production.
+- Testez au moins 2 modèles, idéalement 3.
+- Une version du prompt par modèle
+- Adapter le prompt à chaque modèle revient à mesurer l’adaptation et non le comportement du modèle.
+- Utilisez des prompts identiques. Si un modèle reste en retrait, révisez le prompt pour tous.
+- Noter sévèrement les premiers cas puis avec indulgence biaise le résultat.
+- Définissez le barème (1 = échec, 2 = partiel, 3 = réussi) à l’avance et appliquez-le tel quel.
+- Ignorer la latence et le coût
+- Le modèle le mieux noté peut être un choix onéreux.
+- Pondérez par exemple le score (50 %), le coût (25 %) et la latence (25 %).
+- Moins de 10 cas de test donnent des résultats bruités.
+- Visez 15 à 20 cas : 60 % typiques, 20 % limites, 20 % adversariaux.
+- **Diviser par type de tâche :** aucun modèle ne gagne dans toutes les catégories ; l’un peut mener sur la sortie structurée, un autre sur les analyses longues. Routez chaque type de tâche vers le mieux noté.
+- **Approche par consensus :** l’analyse Quorum de PromptQuorum compare les réponses de plusieurs modèles et montre accords et divergences. Un accord est un indice, pas une preuve : vérifiez les affirmations contestées à la source.
+- Si aucun modèle ne dépasse 80 % du score maximal possible, corrigez d’abord le prompt. Un prompt faible réussit en général mal sur tous les modèles.
+- Si un modèle remporte vos cas JSON et un autre vos analyses, routez par type de tâche. Décidez d’après vos scores, pas d’après la réputation d’un modèle.
+- Le consensus coûte plus cher
+- Exécuter chaque entrée sur trois modèles, c’est trois appels facturés, et le plus lent fixe le délai de réponse. Réservez-le aux cas où une erreur coûte cher.
+- Tous les modèles n’acceptent pas la température
+- Claude Sonnet 5.5 renvoie une erreur si temperature, top_p ou top_k est défini, et Promptfoo omet temperature pour les modèles de raisonnement qu’il reconnaît. Notez les réglages réellement appliqués.
+- Le test multi-modèles exécute le même prompt sur 2+ modèles IA (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) et compare les sorties sur des critères définis : format, verbosité, exactitude, suivi d'instructions, ton. Construisez une matrice avec 10–20 cas de test et scoring 1/2/3 pour quantifie
+- C'est la pratique d'exécuter le même prompt sur 2+ modèles IA (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) et de comparer les sorties sur des critères définis : conformité du format, verbosité, exactitude et suivi des instructions.
+- Chaque modèle est entraîné sur des distributions de données différentes avec différentes préférences RLHF. Un prompt produisant un objet JSON concis sur GPT-6.2 Sol peut produire une explication markdown sur Claude.
+- PromptQuorum envoie un prompt aux modèles choisis et affiche les réponses côte à côte, gratuitement pendant la bêta publique. Promptfoo est un outil open source basé sur une configuration, compatible avec OpenAI, Anthropic, Google et des modèles locaux. Braintrust propose une évaluation fondée sur d
+- Choisissez selon vos critères de qualité et votre usage, pas selon la concurrence. Testez les modèles que votre infrastructure accepte et qui respectent vos limites de latence et de coût. GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash forment une sélection de départ possible chez trois fournisse
+- En partie. Une matrice montre quels modèles commettent le plus d’erreurs factuelles dans votre domaine. Comparer les réponses peut révéler une affirmation propre à un seul modèle, mais plusieurs peuvent se tromper ensemble : vérifiez les faits importants à la source.
+- Quel modèle utiliser pour générer les cas de test ?
+- Tout modèle capable peut rédiger des cas ; pour en produire beaucoup, un modèle rapide et peu coûteux comme Claude Haiku 5.5 est pratique. Relisez chaque cas, ajoutez des entrées réelles et ne laissez pas le modèle rédacteur être le seul évaluateur.
+- Que vérifier avant d’envoyer des données de test à plusieurs fournisseurs ?
+- Chaque fournisseur ajouté reçoit vos entrées. Retirez les données personnelles, lisez les conditions d’utilisation et de conservation des données de chaque API et vérifiez vos obligations RGPD, notamment le contrat de sous-traitance ; la CNIL publie des recommandations sur l’IA. Un modèle local, via
+- [Tester des prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models)
+- [Métriques d’évaluation des prompts](/fr/prompt-engineering/prompt-evaluation-metrics)
+- [Outils de test et d’évaluation de prompts](/fr/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum et Promptfoo](/fr/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [Évaluer la qualité d’un prompt](/fr/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/fr/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic : présentation de Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google : tarifs de l’API Gemini
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo : documentation du provider Anthropic
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic : critères de réussite et évaluations
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- マルチモデルプロンプトテスト：GPT-6.2、Claude、Geminiの出力比較
+- マルチモデルプロンプトテスト：GPT-6.2、Claude、Gemini比較
+- マルチモデルプロンプトテスト：GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashで出力が異なる理由と、テストマトリクスの作り方。
+- マルチモデルテスト：GPT-6.2 Sol vs Claude vs Gemini。テストマトリクス、スコアリング、PromptQuorum + Promptfoo。
+- **マルチモデルプロンプトテストとは、同じプロンプトを2つ以上のAIモデルで実行し、出力品質、一貫性、フォーマット準拠を比較する手法です。** GPT-6.2 Solで動作するプロンプトが、Claude Sonnet 5.5では一貫性のないフォーマットを生成したり、Gemini 3.8 Flashでは冗長な回答を生成したりすることがあります。
+- すべてのモデルは冗長性、フォーマット、指示の遵守について異なるデフォルト設定を持っています。GPT-6.2 Solで動作するプロンプトはClaudeやGeminiで失敗する可能性があります
+- 本番環境に展開する前に、最小限2つのモデル（理想的には3つ以上：GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flash）でテストしてください
+- PromptQuorumは回答を並べて比較でき、公開ベータ期間中は無料です。Promptfooはファイルベースのテストを自動化し、CI/CDに統合します
+- GPT-6.2 Sol・Claude Sonnet 5.5・Gemini 3.8 Flash比較
+- マルチモデルプロンプトテスト：GPT-6.2、Claude、Geminiの出力比較
+- マルチモデルテストにより、同じプロンプトがGPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashでどのように動作するかを、ユーザーに届く前に把握できます。
+- PromptQuorumは選んだモデルに1つのプロンプトを送り、パブリックベータ期間中は無料です。Promptfooはホスト型とローカルのモデル向けに設定ファイル形式のテストスイートを実行します。
+- **異なる学習データ分布：** GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashはそれぞれ異なるデータで学習され、異なるRLHF設定で調整されています。同じ指示が異なるデフォルト出力を生成します。
+- **同じプロンプトを複数モデルで実行するときは、フォーマット準拠、冗長性、事実の正確性、指示の遵守、トーンの5項目を個別に採点すると有効です。** 項目を分けることで評価基準が具体的になります。
+- **フォーマット準拠：** JSONやMarkdownの表、指定のフィールド名など、求めた形式に従っていますか。前後に説明文やコードブロックが付くかも確認します。
+- **冗長性：** 同一のプロンプトでも長さや詳しさは変わることがあります。長さの上限を指定し、守れるモデルを記録します。
+- **事実の正確性：** 誤りの割合は分野とモデルで異なります。全候補に同じ事実質問を出し、正しいと確認済みの参照データと比べます。
+- **指示の遵守：** 入れ子の指示や否定の制約（Xを含めないなど）は扱いが分かれることがあります。最も難しいパターンを明示的にテストします。
+- **トーン：** 既定の文体はモデルによって異なる場合があります。重要なら独立した基準として採点します。
+- **比較は、もう一度実行して同等の結果が得られて初めて役立ちます。** 実行のたびに次を記録します。
+- **固定のテストセット：** 全モデルに同じ入力を使います。個人情報を除いた実際のユーザー入力は、作例では見えない失敗を示すことがあります。
+- **プロンプトの版管理：** 版に番号を付けます。そうしないと、スコアの変化がプロンプトかモデルか区別できません。
+- **正確なモデルIDと設定：** claude-sonnet-5-5などのID、effortや推論レベル、出力上限を控えます。
+- **複数回の実行：** 結果が安定しないケースは何度か実行します。1回の出力は1サンプルにすぎません。
+- **別の採点モデル：** モデルに採点させる場合は、出力を作ったモデルとは別のものを使い（[Anthropicの評価ガイド](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)の推奨）、一部は人が確認します。
+- **モデル変更時の再実行：** ベンダーがモデルを公開または終了したら、テストを再実行します。
+- **PromptQuorum：** プロンプトを1つ入力し、モデルを選ぶと回答を並べて確認できます。パブリックベータ期間中は無料です。向いている用途：自動化の前の手早い手動比較とチームレビュー。
+- **Promptfoo：** 設定ファイルで動くオープンソースツールです。YAMLにプロンプト、テストケース、アサーションを定義します。OpenAI、Anthropic、Google、Ollama経由のローカルモデルに対応し、promptfoo evalで採点レポートを出力します。向いている用途：回帰テスト、CI、大規模なテストスイート。
+- **Promptfooで3モデルを設定する：** npm install -g promptfooで導入し、promptfooconfig.yamlにプロバイダーopenai:gpt-6.2-sol、anthropic:messages:claude-sonnet-5-5、google:gemini-3.8-flashを指定します。プロンプトとassert付きのテストケースを5件以上追加し、promptfoo evalを実行します。
+- GPT-6.2 Sol・Claude Sonnet 5.5・Gemini 3.8 Flash比較
+- 各社の標準APIの公表価格（100万トークンあたり、2026年12月13日時点）です。PromptQuorumはこの3バージョンを相互にテストしていないため、表にはテスト前に確認できる情報を載せています。
+- 1モデルはデータ点が1つだけです。本番でプロンプトが失敗する恐れがあります。
+- モデル別に調整すると、モデルの挙動ではなく調整の効果を測ることになります。
+- 全モデルで同一のプロンプトを使い、成績が低い場合は全モデル共通で修正します。
+- 基準（1＝失敗、2＝部分的、3＝合格）を先に定め、一貫して適用します。
+- 最高スコアのモデルが高コストな選択になることがあります。
+- 例えばテストスコア50%、コスト25%、レイテンシ25%で重み付けします。
+- 15～20件を目安にします（典型60%、エッジ20%、敵対的20%）。
+- **タスクタイプ別に分割：** 全カテゴリで勝つモデルがない場合です（例：構造化出力は一方、長文分析は別のモデル）。タスクごとに最高スコアのモデルへ振り分けます。
+- **コンセンサスアプローチ：** PromptQuorumのQuorum分析は複数モデルの回答を比較し、一致点と相違点を示します。一致は手がかりであって証明ではないため、争点は情報源で確認してください。
+- どのモデルも満点の80%を超えない場合は、モデル選定の前にプロンプトを直します。弱いプロンプトはどのモデルでも成績が伸びにくくなります。
+- JSONのケースと分析のケースで勝者が異なるなら、タスク別に振り分けます。モデルの一般的な評判ではなく、自分のスコアで判断します。
+- 各入力を3モデルで実行すると課金される呼び出しは3回になり、応答時間は最も遅いモデルに左右されます。誤答の損失が大きい場面で使います。
+- Claude Sonnet 5.5はtemperature、top_p、top_kを指定するとエラーを返し、Promptfooは認識した推論モデルではtemperatureを省きます。実際に使われた設定を記録してください。
+- マルチモデルテストは、同じプロンプトを2つ以上のAIモデル（GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flash）で実行し、フォーマット、冗長性、正確性、指示の遵守、トーンで出力を比較します。10〜20のテストケースと1/2/3スコアリングで、本番要件に最適なモデルを定量化します。80%未満のモデルは拒否し、プロンプトを修正してください。PromptQuorum（公開ベータ期間中は無料）で並列テスト、またはPromptfooでファイル設定自動化とCI/CD統合を使用します。
+- マルチモデルプロンプトテストは、同じプロンプトをGPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashなど2つ以上のAIモデルで実行し、フォーマット準拠、冗長性、正確性、指示の遵守などの品質基準で出力を比較する手法です。
+- 各モデルは異なるデータ分布と異なるRLHF設定で学習されており、冗長性、トーン、フォーマット準拠、指示の遵守に異なるデフォルトがあります。GPT-6.2 SolでクリーンなJSONオブジェクトを生成するプロンプトが、ClaudeではMarkdownの説明を生成する可能性があります。
+- PromptQuorumは選んだモデルにプロンプトを送り、回答を並べて表示します（パブリックベータ中は無料）。Promptfooは設定ファイル形式のオープンソースツールで、OpenAI、Anthropic、Google、ローカルモデルに対応します。Braintrustはデータセットに基づく評価を提供します。
+- 競合ではなく、自社の品質基準と用途で選びます。インフラで利用でき、レイテンシとコストの上限を満たすモデルをテストします。GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashは3社にまたがる出発点の一例です。
+- マルチモデルテストでハルシネーションを減らせますか？
+- 部分的には可能です。テストマトリクスで、対象分野で事実誤りが多いモデルが分かります。回答を比べると1つのモデルだけの主張を見つけられますが、複数モデルがそろって誤ることもあるため、重要な事実は情報源で確認してください。
+- テストケースの生成にはどのモデルを使うべきですか？
+- 十分な能力のあるモデルならどれでも下書きできます。大量に作るなら、Claude Haiku 5.5のような低価格で高速なモデルが実用的です。全ケースを人が確認し、実際の入力を加え、生成したモデルだけに採点させないでください。
+- 複数のプロバイダーにテストデータを送る前に何を確認すべきですか？
+- 追加した各社が入力を受け取ります。個人情報を除き、各APIのデータ利用と保存の条件を読み、個人情報保護法（APPI）上の委託や越境移転の扱いを確認してください。総務省・経済産業省の「AI事業者ガイドライン」も参考になります。Ollamaなどのローカルモデルならプロンプトは自分の端末内にとどまります。
+- [複数モデルでのプロンプトテスト方法](/ja/prompt-engineering/how-to-test-prompts-across-models)
+- [プロンプト評価の指標](/ja/prompt-engineering/prompt-evaluation-metrics)
+- [プロンプトテスト・評価ツール](/ja/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust・PromptHub・Vellum・Promptfoo比較](/ja/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [プロンプト品質の評価方法](/ja/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/ja/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic：Claude Sonnet 5.5の概要
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo：Anthropicプロバイダーのドキュメント
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- 多模型提示词测试：比较GPT-6.2、Claude和Gemini的输出
+- 多模型提示词测试：GPT-6.2、Claude、Gemini比较
+- 多模型提示词测试：GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash输出为何不同，以及如何构建测试矩阵、对结果评分。
+- 多模型测试：GPT-6.2 Sol vs Claude vs Gemini。测试矩阵、评分、PromptQuorum + Promptfoo。
+- **多模型提示词测试是在2个或更多AI模型上运行相同提示词、比较输出质量、一致性和格式合规性的实践方法。** 在GPT-6.2 Sol上有效的提示词，可能在Claude Sonnet 5.5上产生不一致的格式，或在Gemini 3.8 Flash上产生冗长的回答。
+- 多模型提示词测试：比较GPT-6.2、Claude和Gemini的输出
+- 多模型测试在差异影响用户前揭示相同提示词在GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash上的行为差异。
+- PromptQuorum把一个提示词发送给所选模型，公开测试版期间免费。Promptfoo为托管和本地模型运行基于配置文件的测试套件。
+- **不同的训练数据分布：** GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash各自在不同数据上训练，使用不同的RLHF偏好进行调整。相同指令产生不同的默认输出。
+- **在多个模型上运行同一提示词时，建议分别评分5个维度：格式合规性、详细程度、事实准确性、指令遵守和语气。** 分开评分可让标准足够具体。
+- **格式合规性：** 输出是否符合要求的格式，例如JSON、Markdown表格或指定字段名？检查模型是否在前后添加说明文字或代码块。
+- **详细程度：** 同一提示词下，长度和细节可能不同。设定长度上限，记录哪些模型能遵守。
+- **事实准确性：** 错误率因领域和模型而异。向所有候选模型提同样的事实问题，并与已确认正确的参考集比较。
+- **指令遵守：** 嵌套指令和否定约束（不要包含X）的处理可能不同。请专门测试最难的指令模式。
+- **语气：** 默认语体可能因模型而异。如果语气重要，请将其单列为评分标准。
+- **只有能够重新运行并得到可比结果，对比才有意义。** 每次运行请记录：
+- **固定测试集：** 所有模型使用相同输入。去除个人信息后的真实用户输入，可能暴露编造示例看不出的问题。
+- **提示词版本：** 为每个版本编号，否则无法判断分数变化来自提示词还是模型。
+- **准确的模型ID和设置：** 记录ID（如claude-sonnet-5-5）、effort或推理级别以及输出上限。
+- **重复运行：** 对不稳定的用例多跑几次。单次输出只是一个样本。
+- **独立评分模型：** 如果用模型打分，请换一个与生成输出不同的模型（参见[Anthropic评测指南](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)），并人工抽查。
+- **模型变更时重跑：** 厂商发布或下线模型时，重新运行整套测试。
+- **PromptQuorum：** 输入一个提示词，选择模型，并排查看回答。公开测试版期间免费。适合：搭建自动化套件之前的快速人工对比和团队评审。
+- **Promptfoo：** 基于配置文件的开源工具。在YAML中定义提示词、测试用例和断言，支持OpenAI、Anthropic、Google以及通过Ollama运行的本地模型。运行promptfoo eval生成评分报告。适合：回归测试、CI和大型测试套件。
+- **用Promptfoo配置三个模型：** 执行npm install -g promptfoo安装。在promptfooconfig.yaml中填写提供商openai:gpt-6.2-sol、anthropic:messages:claude-sonnet-5-5和google:gemini-3.8-flash，加入提示词和至少5个带assert规则的测试用例，然后运行promptfoo eval。
+- GPT-6.2 Sol、Claude Sonnet 5.5与Gemini 3.8 Flash对比
+- 以下为各厂商标准API的公开价格（每100万token，截至2026年12月13日）。PromptQuorum尚未对这三个版本做过相互测试，因此表中只列出测试前可核实的信息。
+- 单个模型只是一个数据点，提示词可能在生产环境中失败。
+- 按模型修改提示词，测到的是改写效果，而不是模型行为。
+- 所有模型使用相同提示词；若某模型持续偏弱，则为所有模型统一修订。
+- 先定好标准（1=失败，2=部分，3=通过），并始终一致执行。
+- 例如按测试得分50%、成本25%、延迟25%加权。
+- 目标15至20个：60%典型、20%边缘、20%对抗。
+- **按任务类型拆分：** 没有模型在所有类别中胜出，例如一个擅长结构化输出，另一个擅长长文分析。把每类任务路由到得分最高的模型。
+- **共识方法：** PromptQuorum的Quorum分析对比多个模型的回答，显示一致与分歧之处。一致只是线索而非证明，有争议的说法请查证来源。
+- 如果没有模型超过最高分的80%，先修改提示词再选模型。薄弱的提示词在各模型上往往都表现不佳。
+- 如果JSON用例和分析用例的胜者不同，就按任务类型路由。依据自己的得分，而不是模型的一般口碑。
+- 每条输入跑三个模型就是三次计费调用，响应时间由最慢的模型决定。适合答错代价高的场景。
+- Claude Sonnet 5.5在设置temperature、top_p或top_k时会返回错误，Promptfoo对识别出的推理模型会省略temperature。请记录实际生效的设置。
+- 多模型提示词测试在GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash等2个或以上AI模型上运行相同提示词，并根据格式、冗长性、准确性、指令遵守和语气比较输出。使用10-20个测试用例和1/2/3评分标准构建测试矩阵，以定量依据选择最适合部署的模型。低于最高分数80%的模型应在选择前修复提示词。使用PromptQuorum（公开测试版期间免费）进行并排比较，或使用Promptfoo进行基于YAML配置的测试自动化和CI/CD集成。测试数据包含个人信息时，发送给任何提供商之前请先脱敏。
+- 多模型提示词测试是在GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash等两个或更多AI模型上运行相同提示词，并根据格式合规性、详细程度、事实准确性和指令遵守等定义标准比较输出的实践方法。
+- PromptQuorum把提示词发送给所选模型并并排显示回答，公开测试版期间免费。Promptfoo是基于配置文件的开源工具，支持OpenAI、Anthropic、Google和本地模型。Braintrust提供基于数据集的评测。
+- 应按自身质量标准和使用场景选择，而不是跟随竞争对手。测试基础设施支持且满足延迟和成本上限的模型。GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash是覆盖三家厂商的一种起步组合。
+- 部分可以。测试矩阵能显示哪些模型在你的领域事实错误更多。对比回答可发现只有某个模型提出的说法，但多个模型也可能一起出错，重要事实请查证来源。
+- 任何能力足够的模型都可以起草用例；要大量生成时，像Claude Haiku 5.5这样低价、快速的模型较实用。请逐条人工检查，加入真实输入，不要让生成用例的模型成为唯一评分者。
+- 每增加一个提供商，就多一方收到你的输入。请移除个人信息，阅读各API的数据使用和保留条款；在中国处理数据时，还要核查《个人信息保护法》和《数据安全法》下的告知同意与数据出境要求。通过Ollama等运行本地模型时，提示词留在本机。
+- [如何跨模型测试提示词](/zh/prompt-engineering/how-to-test-prompts-across-models)
+- [提示词评估指标](/zh/prompt-engineering/prompt-evaluation-metrics)
+- [提示词测试与评估工具](/zh/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust、PromptHub、Vellum与Promptfoo对比](/zh/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [如何评估提示词质量](/zh/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/zh/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic：Claude Sonnet 5.5概览
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- https://ai.google.dev/gemini-api/docs/pricing
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- 建议对格式、详细程度、准确性、指令遵守和语气这5个维度分别评分。
+- 用10至20个测试用例和1/2/3评分标准，让模型选择有量化依据。
+- 如果没有模型超过最高分的80%，先修改提示词，再选模型。
+- PromptQuorum公开测试版期间免费对比；Promptfoo用YAML配置运行测试套件并接入CI/CD。
+- 每增加一个提供商，测试输入就多发给一方：发送前先移除个人信息。
+- 准备一个用同样用例测试过的备用模型，以应对主模型API故障。
+- GPT-6.2 Sol、Claude Sonnet 5.5与Gemini 3.8 Flash对比
+- اختبار النماذج المتعددة للـ ⁨prompt⁩: مقارنة المخرجات عبر ⁨GPT-6.2⁩ و⁨Claude⁩ و⁨Gemini⁩
+- اختبار النماذج المتعددة: ⁨GPT-6.2⁩ و⁨Claude⁩ و⁨Gemini⁩
+- اختبار الـ prompt متعدد النماذج: لماذا تختلف مخرجات GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash، وكيف تبني مصفوفة اختبار.
+- اختبار الـ ⁨prompt⁩ متعدد النماذج: ⁨GPT-6.2 Sol⁩ مقابل ⁨Claude⁩ مقابل ⁨Gemini⁩. مصفوفة الاختبار والتقييم و⁨PromptQuorum + Promptfoo⁩.
+- **اختبار الـ prompt متعدد النماذج هو ممارسة تشغيل الـ prompt ذاته على نموذجَين أو أكثر من نماذج الذكاء الاصطناعي لمقارنة جودة المخرجات واتساقها والامتثال للتنسيق.** قد ينتج prompt يعمل على GPT-6.2 Sol تنسيقًا غير متسق على Claude Sonnet 5.5 أو إجابات مطولة على Gemini 3.8 Flash — يكشف الاختبار النموذج
+- لكل نموذج إعدادات افتراضية مختلفة للإسهاب والتنسيق واتباع التعليمات — prompt يعمل على GPT-6.2 Sol قد يفشل على Claude أو Gemini
+- اختبر على نموذجَين على الأقل، ويُفضَّل 3 أو أكثر (GPT-6.2 Sol، Claude Sonnet 5.5، Gemini 3.8 Flash) قبل النشر في بيئة الإنتاج
+- PromptQuorum يقارن الإجابات جنبًا إلى جنب، مجانًا خلال المرحلة التجريبية العامة؛ Promptfoo يؤتمت الاختبار بملف ضبط ويتكامل مع CI/CD
+- كيف تجعل الاختبارات قابلة للتكرار
+- مقارنة GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash
+- الأخطاء الشائعة في اختبار النماذج المتعددة
+- اختبار النماذج المتعددة للـ prompt: مقارنة المخرجات عبر GPT-6.2 وClaude وGemini
+- يكشف اختبار النماذج المتعددة كيف يتصرف الـ prompt ذاته على GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash قبل أن تصل الفروق إلى المستخدمين.
+- يرسل PromptQuorum الـ prompt إلى النماذج التي تختارها وهو مجاني خلال الإصدار التجريبي العام. ويشغّل Promptfoo مجموعات اختبار قائمة على ملفات ضبط للنماذج المستضافة والمحلية.
+- **اختبار الـ prompts عبر نماذج متعددة ضروري لأن لكل نموذج توزيع تدريب مختلف يُنتج إعدادات افتراضية متباينة للإسهاب والتنسيق واتباع التعليمات.** prompt يُعيد بشكل موثوق كائن JSON نظيفًا على GPT-6.2 Sol قد يُعيد شرحًا بصيغة markdown مع JSON مضمّن على Claude Sonnet 5.5 — مما يُعطّل التحليل اللاحق.
+- **توزيعات تدريب مختلفة:** تم تدريب GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash على بيانات مختلفة وضُبطت بتفضيلات RLHF متباينة. التعليمة ذاتها تُنتج إعدادات افتراضية مختلفة. لا يمكنك افتراض أن prompt يعمل على نموذج واحد سينتقل بسلاسة إلى نموذج آخر.
+- **يُستحسن تقييم خمسة أبعاد كلًّا على حدة عند تشغيل prompt واحد على عدة نماذج: الالتزام بالتنسيق، والإسهاب، ودقة المعلومات، واتباع التعليمات، والنبرة.** بذلك تبقى معايير التقييم محددة بما يكفي.
+- **الالتزام بالتنسيق:** هل تتبع المخرجات التنسيق المطلوب مثل JSON أو جدول markdown أو أسماء حقول محددة؟ تحقّق مما إذا كان النموذج يضيف نصًا أو كتل شيفرة حوله.
+- **الإسهاب:** قد يختلف الطول ومستوى التفصيل مع الـ prompt ذاته. حدد حدًا للطول وسجّل النماذج التي تلتزم به.
+- **دقة المعلومات:** تختلف معدلات الخطأ حسب المجال والنموذج. اطرح الأسئلة الواقعية نفسها على كل المرشحين وقارنها بمرجع تعرف أنه صحيح.
+- **اتباع التعليمات:** قد تُعالَج التعليمات المتداخلة والقيود السلبية (لا تُدرج X) بطرق مختلفة. اختبر أصعب أنماطك صراحةً.
+- **النبرة:** قد يختلف الأسلوب الافتراضي بين النماذج. إذا كانت النبرة مهمة فقيّمها معيارًا مستقلًا.
+- **مصفوفة اختبار متعدد النماذج هي شبكة منظمة: الصفوف هي حالات الاختبار (10–20)، والأعمدة هي النماذج (GPT-6.2 Sol، Claude Sonnet 5.5، Gemini 3.8 Flash، واختياريًا نموذج محلي)، وكل خلية تحتوي على درجة 1 أو 2 أو 3.** يمنحك تجميع البيانات حسب النموذج ونوع حالة الاختبار أساسًا كميًا لاختيار النموذج.
+- كيف تجعل الاختبارات قابلة للتكرار
+- **لا تفيد المقارنة إلا إذا استطعت إعادتها والحصول على نتيجة قابلة للمقارنة.** سجّل في كل تشغيل ما يلي:
+- **مجموعة اختبار ثابتة:** استخدم المدخلات نفسها لكل النماذج. مدخلات المستخدمين الحقيقية بعد حذف البيانات الشخصية قد تكشف أخطاء لا تظهر في الأمثلة المصطنعة.
+- **إصدارات الـ prompt:** رقّم كل إصدار، وإلا فلن تعرف إن تغيّرت الدرجة بسبب الـ prompt أم النموذج.
+- **معرّف النموذج والإعدادات بدقة:** دوّن المعرّف مثل claude-sonnet-5-5 ومستوى الجهد أو الاستدلال وحد المخرجات.
+- **تشغيل متكرر:** كرّر الحالات غير المستقرة عدة مرات، فالمخرج الواحد عينة واحدة.
+- **مُقيِّم منفصل:** إذا قيّم نموذج المخرجات فاختر نموذجًا غير الذي أنتجها، كما يقترح [دليل التقييم من Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)، وراجع بعض الدرجات يدويًا.
+- **أعد التشغيل عند تغيّر النماذج:** كرّر المجموعة حين يطلق مزوّد نموذجًا أو يوقفه.
+- **أداتان تغطيان معظم سير عمل اختبار الـ prompt متعدد النماذج: PromptQuorum للإرسال المتزامن والمقارنة الجانبية، وPromptfoo لأتمتة مجموعات الاختبار القائمة على ملفات الضبط.**
+- **PromptQuorum:** أدخل prompt واحدًا واختر النماذج واقرأ الإجابات جنبًا إلى جنب. مجاني خلال الإصدار التجريبي العام. مناسب لـ: المقارنة اليدوية السريعة ومراجعة الفريق قبل بناء مجموعة اختبار آلية.
+- **Promptfoo:** أداة مفتوحة المصدر تعمل بملف ضبط. تعرّف فيه بصيغة YAML الـ prompts وحالات الاختبار وقواعد التحقق، وتدعم OpenAI وAnthropic وGoogle والنماذج المحلية عبر Ollama. الأمر promptfoo eval يُنتج تقريرًا مُقيَّمًا. مناسبة لـ: اختبار الانحدار وCI والمجموعات الكبيرة.
+- **إعداد ثلاثة نماذج في Promptfoo:** ثبّت الأداة عبر npm install -g promptfoo. في الملف promptfooconfig.yaml أضف المزوّدين openai:gpt-6.2-sol وanthropic:messages:claude-sonnet-5-5 وgoogle:gemini-3.8-flash، ثم الـ prompts وخمس حالات اختبار على الأقل مع قواعد assert، وشغّل promptfoo eval.
+- مقارنة GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash
+- الأسعار المعلنة لواجهة API القياسية لدى كل مزوّد لكل مليون token حتى 13 ديسمبر 2026. لم يختبر PromptQuorum هذه الإصدارات الثلاثة بعضها مقابل بعض، لذا يعرض الجدول ما يمكنك التحقق منه قبل الاختبار.
+- اختبر على نموذجَين على الأقل، ويُفضَّل 3.
+- **التقسيم حسب نوع المهمة:** لا يفوز نموذج واحد في كل الفئات، فقد يتقدم أحدها في المخرجات المنظمة وآخر في التحليل المطوّل. وجّه كل نوع مهمة إلى النموذج الأعلى درجة فيه.
+- **نهج التوافق:** يقارن تحليل Quorum في PromptQuorum إجابات عدة نماذج ويُظهر مواضع الاتفاق والاختلاف. الاتفاق مؤشر لا دليل، فتحقّق من الادعاءات المختلف عليها من مصدر.
+- إذا لم يتجاوز أي نموذج 80% من الدرجة القصوى الممكنة فأصلح الـ prompt قبل اختيار النموذج. الـ prompt الضعيف يضعف أداؤه عادةً على كل النماذج.
+- إذا فاز نموذج في حالات JSON وآخر في حالات التحليل فوجّه حسب نوع المهمة. اعتمد على درجاتك لا على السمعة العامة للنموذج.
+- تشغيل كل مدخل على ثلاثة نماذج يعني ثلاثة استدعاءات مدفوعة، ويحدد أبطؤها زمن الاستجابة. استخدمه حيث تكون الإجابة الخاطئة مكلفة.
+- ليست كل النماذج تقبل درجة الحرارة
+- يُعيد Claude Sonnet 5.5 خطأً عند ضبط temperature أو top_p أو top_k، ويحذف Promptfoo قيمة temperature لنماذج الاستدلال التي يتعرف عليها. سجّل الإعدادات المستخدمة فعليًا.
+- يُشغّل اختبار الـ prompt متعدد النماذج الـ prompt ذاته على نموذجَين أو أكثر (GPT-6.2 Sol، Claude Sonnet 5.5، Gemini 3.8 Flash) ويقارن المخرجات وفق معايير جودة محددة للكشف عن التباين في التنسيق والإسهاب والدقة واتباع التعليمات والنبرة. ابنِ مصفوفة اختبار من 10–20 حالة ونظام تقييم 1/2/3 لتحديد النموذج
+- اختبار الـ prompt متعدد النماذج هو ممارسة تشغيل الـ prompt ذاته على نموذجَين أو أكثر من نماذج الذكاء الاصطناعي — مثل GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash — ومقارنة المخرجات وفق معايير جودة محددة كالامتثال للتنسيق والإسهاب والدقة واتباع التعليمات.
+- يُدرَّب كل نموذج على توزيعات بيانات مختلفة بتفضيلات RLHF متباينة، مما يعني أن لكل منها إعدادات افتراضية مختلفة للإسهاب والنبرة والامتثال للتنسيق واتباع التعليمات. prompt يُنتج كائن JSON موجزًا على GPT-6.2 Sol قد يُنتج شرحًا بصيغة markdown مع JSON مضمّن على Claude، وفقرة مطولة مع JSON مدفون بداخلها ع
+- يرسل PromptQuorum الـ prompt إلى النماذج المختارة ويعرض الإجابات جنبًا إلى جنب، مجانًا خلال الإصدار التجريبي العام. Promptfoo أداة مفتوحة المصدر تعمل بملف ضبط وتدعم OpenAI وAnthropic وGoogle والنماذج المحلية. ويوفر Braintrust تقييمًا قائمًا على مجموعات البيانات.
+- اختر النماذج وفق معايير الجودة وحالة الاستخدام لا وفق ما يستخدمه المنافسون. اختبر ما تدعمه بنيتك التحتية ويلتزم بحدود زمن الاستجابة والتكلفة. تمثل GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash نقطة بداية ممكنة من ثلاثة مزوّدين.
+- جزئيًا. تُظهر مصفوفة الاختبار أي النماذج يرتكب أخطاء واقعية أكثر في مجالك. وقد تكشف مقارنة الإجابات ادعاءً ينفرد به نموذج، لكن عدة نماذج قد تخطئ معًا، فتحقّق من الحقائق المهمة من مصدر.
+- أي نموذج أستخدم لتوليد حالات الاختبار؟
+- يستطيع أي نموذج قادر صياغة الحالات؛ ولإنتاج عدد كبير يُعد نموذج سريع ومنخفض السعر مثل Claude Haiku 5.5 خيارًا عمليًا. راجع كل حالة يدويًا وأضف مدخلات حقيقية، ولا تجعل النموذج الذي كتبها المقيِّم الوحيد.
+- ما الذي يجب التحقق منه قبل إرسال بيانات الاختبار إلى عدة مزوّدين؟
+- يستلم كل مزوّد تضيفه مدخلاتك. احذف البيانات الشخصية، واقرأ شروط استخدام البيانات والاحتفاظ بها لكل API، وتحقق من متطلبات أنظمة حماية البيانات المطبقة عليك، مثل نظام حماية البيانات الشخصية السعودي، ومنها نقل البيانات خارج البلد. النموذج المحلي، عبر Ollama مثلًا، يُبقي الـ prompts على جهازك.
+- [كيفية اختبار الـ prompts عبر نماذج متعددة](/ar/prompt-engineering/how-to-test-prompts-across-models)
+- [مقاييس تقييم الـ prompt](/ar/prompt-engineering/prompt-evaluation-metrics)
+- [أدوات اختبار الـ prompts وتقييمها](/ar/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [مقارنة Braintrust وPromptHub وVellum وPromptfoo](/ar/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [كيف تقيّم جودة الـ prompt](/ar/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/ar/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: نظرة على Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: توثيق مزوّد Anthropic
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: معايير النجاح وبناء التقييمات
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- 멀티모델 프롬프트 테스트: GPT-6.2, Claude, Gemini 출력 비교
+- 멀티모델 프롬프트 테스트: GPT-6.2, Claude, Gemini 비교
+- 멀티모델 프롬프트 테스트: GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash의 출력이 다른 이유와 테스트 매트릭스 구축 방법을 안내합니다.
+- 멀티모델 테스트: GPT-6.2 Sol vs Claude vs Gemini. 테스트 매트릭스, 채점, PromptQuorum + Promptfoo.
+- **멀티모델 프롬프트 테스트란 동일한 프롬프트를 2개 이상의 AI 모델에서 실행하여 출력 품질, 일관성, 서식 준수를 비교하는 방법입니다.** GPT-6.2 Sol에서 작동하는 프롬프트가 Claude Sonnet 5.5에서는 일관성 없는 서식을 생성하거나, Gemini 3.8 Flash에서는 장황한 응답을 생성할 수 있습니다. 테스트를 통해 품질 기준에 가장 적합한 모델을 파악할 수 있습니다.
+- 모든 모델은 상세도, 서식, 지시 준수에 대한 기본값이 다릅니다. GPT-6.2 Sol에서 작동하는 프롬프트가 Claude나 Gemini에서는 실패할 수 있습니다.
+- 프로덕션 배포 전 최소 2개 모델, 이상적으로는 3개 이상(GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash)에서 테스트하십시오.
+- PromptQuorum은 나란히 비교 기능을 제공하며 공개 베타 기간에는 무료입니다. Promptfoo는 구성 파일 기반 테스트를 자동화하고 CI/CD와 통합됩니다.
+- GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash 비교
+- 멀티모델 프롬프트 테스트: GPT-6.2, Claude, Gemini 출력 비교
+- 멀티모델 테스트는 동일한 프롬프트가 GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash에서 어떻게 동작하는지 사용자에게 도달하기 전에 파악하게 해줍니다.
+- PromptQuorum은 선택한 모델에 프롬프트를 보내며 공개 베타 기간에는 무료입니다. Promptfoo는 호스팅 및 로컬 모델용 구성 파일 기반 테스트 스위트를 실행합니다.
+- **여러 모델에서 프롬프트를 테스트하는 것이 필요한 이유는 각 모델이 다른 학습 데이터 분포를 가지고 있어 상세도, 서식, 지시 준수에 대한 기본값이 달라지기 때문입니다.** GPT-6.2 Sol에서 깔끔한 JSON 객체를 안정적으로 반환하는 프롬프트가 Claude Sonnet 5.5에서는 JSON이 포함된 마크다운 설명을 반환하여 후속 파싱을 중단시킬 수 있습니다.
+- **다른 학습 데이터 분포:** GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash는 각각 다른 데이터로 학습되었고 다른 RLHF 설정으로 조정되었습니다. 동일한 지시가 다른 기본 출력을 생성합니다. 한 모델에서 작동하는 프롬프트가 다른 모델로 깔끔하게 이전될 것이라고 가정할 수 없습니다.
+- **하나의 프롬프트를 여러 모델에서 실행할 때는 서식 준수, 상세도, 사실 정확성, 지시 준수, 어조의 다섯 가지를 따로 채점하는 것이 좋습니다.** 그래야 채점 기준이 충분히 구체적으로 유지됩니다.
+- **서식 준수:** JSON, 마크다운 표, 지정한 필드명 등 요청한 형식을 따릅니까? 앞뒤에 설명문이나 코드 블록을 덧붙이는지 확인하십시오.
+- **상세도:** 같은 프롬프트에서도 길이와 세부 수준이 달라질 수 있습니다. 길이 제한을 정하고 어떤 모델이 지키는지 기록하십시오.
+- **사실 정확성:** 오류 비율은 분야와 모델에 따라 다릅니다. 모든 후보에 같은 사실 질문을 하고 검증된 참조 자료와 비교하십시오.
+- **지시 준수:** 중첩 지시와 부정 제약(X를 포함하지 말 것)은 처리 방식이 다를 수 있습니다. 가장 어려운 패턴을 직접 테스트하십시오.
+- **어조:** 기본 문체는 모델마다 다를 수 있습니다. 어조가 중요하면 별도 기준으로 채점하십시오.
+- **멀티모델 테스트 매트릭스는 구조화된 그리드입니다: 행은 테스트 케이스(10~20개), 열은 모델(GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash, 선택적으로 로컬 모델), 각 셀에는 1, 2, 3 중 하나의 점수가 포함됩니다.** 모델별 및 테스트 케이스 유형별로 집계하면 모델 선택의 정량적 근거를 얻을 수 있습니다.
+- **비교는 다시 실행해 비교 가능한 결과를 얻을 수 있어야 쓸모가 있습니다.** 실행할 때마다 다음을 기록하십시오.
+- **고정된 테스트 세트:** 모든 모델에 같은 입력을 사용합니다. 개인정보를 제거한 실제 사용자 입력은 지어낸 예시에서 보이지 않는 실패를 드러낼 수 있습니다.
+- **프롬프트 버전 관리:** 버전마다 번호를 붙입니다. 그렇지 않으면 점수 변화가 프롬프트 때문인지 모델 때문인지 알 수 없습니다.
+- **정확한 모델 ID와 설정:** claude-sonnet-5-5 같은 ID, effort 또는 추론 수준, 출력 한도를 남깁니다.
+- **반복 실행:** 결과가 불안정한 케이스는 여러 번 실행합니다. 출력 하나는 표본 하나일 뿐입니다.
+- **별도의 채점 모델:** 모델이 채점한다면 [Anthropic 평가 가이드](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)의 제안대로 출력을 만든 모델과 다른 모델을 쓰고 일부는 사람이 확인합니다.
+- **모델 변경 시 재실행:** 공급사가 모델을 출시하거나 종료하면 테스트를 다시 돌립니다.
+- **두 가지 도구가 대부분의 멀티모델 프롬프트 테스트 워크플로우를 처리합니다: 동시 전송 및 나란히 비교를 위한 PromptQuorum, 구성 파일 기반 테스트 스위트 자동화를 위한 Promptfoo.**
+- **PromptQuorum:** 프롬프트 하나를 입력하고 모델을 선택하면 답변을 나란히 볼 수 있습니다. 공개 베타 기간에는 무료입니다. 적합한 용도: 자동화 전의 빠른 수동 비교와 팀 검토.
+- **Promptfoo:** 구성 파일로 동작하는 오픈소스 도구입니다. YAML에 프롬프트, 테스트 케이스, assert 규칙을 정의하며 OpenAI, Anthropic, Google, Ollama 기반 로컬 모델을 지원합니다. promptfoo eval로 채점 보고서를 만듭니다. 적합한 용도: 회귀 테스트, CI, 대규모 테스트 스위트.
+- **Promptfoo에 세 모델 설정:** npm install -g promptfoo로 설치한 뒤 promptfooconfig.yaml에 openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5, google:gemini-3.8-flash 프로바이더를 지정하고, 프롬프트와 assert 규칙이 있는 테스트 케이스 5개 이상을 추가한 다음 promptfoo eval을 실행합니다.
+- GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash 비교
+- 각 공급사의 표준 API 정가(100만 토큰당, 2026년 12월 13일 기준)입니다. PromptQuorum은 이 세 버전을 서로 비교 테스트하지 않았으므로, 표에는 테스트 전에 확인할 수 있는 정보만 담았습니다.
+- 최소 2개 모델, 이상적으로는 3개에서 테스트하십시오.
+- **작업 유형별 분할:** 모든 범주에서 이기는 모델이 없는 경우입니다. 예를 들어 한 모델은 구조화 출력, 다른 모델은 장문 분석에서 앞설 수 있습니다. 유형별로 점수가 가장 높은 모델에 배정하십시오.
+- **합의 접근법:** PromptQuorum의 Quorum 분석은 여러 모델의 답변을 비교해 일치점과 차이점을 보여줍니다. 일치는 단서일 뿐 증명이 아니므로 논쟁이 되는 주장은 출처로 확인하십시오.
+- 어떤 모델도 최대 점수의 80%를 넘지 못하면 모델을 고르기 전에 프롬프트를 수정하십시오. 약한 프롬프트는 대개 모든 모델에서 성과가 낮습니다.
+- JSON 케이스와 분석 케이스의 승자가 다르면 작업 유형별로 배정하십시오. 모델의 일반적인 평판이 아니라 자신의 점수로 판단하십시오.
+- 모든 입력을 세 모델에서 실행하면 과금 호출이 세 번이고, 응답 시간은 가장 느린 모델이 정합니다. 오답의 대가가 큰 경우에 사용하십시오.
+- Claude Sonnet 5.5는 temperature, top_p, top_k를 지정하면 오류를 반환하고, Promptfoo는 인식한 추론 모델에서 temperature를 생략합니다. 실제 적용된 설정을 기록하십시오.
+- 멀티모델 프롬프트 테스트는 동일한 프롬프트를 2개 이상의 AI 모델(GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash)에서 실행하고 서식, 상세도, 정확성, 지시 준수, 어조에 따라 출력이 어떻게 달라지는지 파악하기 위해 정의된 품질 기준으로 출력을 비교합니다. 10~20개 테스트 케이스와 1/2/3 채점 기준이 있는 테스트 매트릭스를 구축하여 어떤 모델이 프로덕션 품질 요건에 가장 적합한지 정량화하십시오. 80% 미만인 모델은 거부하고 프롬프트를 수정하십시오. 동시 테스트에는 PromptQuo
+- 멀티모델 프롬프트 테스트는 GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash와 같은 두 개 이상의 AI 모델에서 동일한 프롬프트를 실행하고, 서식 준수, 상세도, 정확성, 지시 준수와 같은 정의된 품질 기준으로 출력을 비교하는 방법입니다.
+- 각 모델은 다른 데이터 분포와 다른 RLHF 설정으로 학습되었기 때문에, 상세도, 어조, 서식 준수, 지시 준수에 대한 기본값이 다릅니다. GPT-6.2 Sol에서 간결한 JSON 객체를 생성하는 프롬프트가 Claude에서는 JSON이 포함된 마크다운 설명을, Gemini에서는 JSON이 내부에 묻혀 있는 장황한 단락을 생성할 수 있습니다.
+- PromptQuorum은 선택한 모델에 프롬프트를 보내 답변을 나란히 보여주며 공개 베타 기간에는 무료입니다. Promptfoo는 구성 파일 기반 오픈소스 도구로 OpenAI, Anthropic, Google, 로컬 모델을 지원합니다. Braintrust는 데이터셋 기반 평가를 제공합니다.
+- 경쟁사가 아니라 품질 기준과 사용 사례에 맞춰 고르십시오. 인프라에서 지원되고 지연 시간·비용 한도를 충족하는 모델을 테스트합니다. GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash는 세 공급사를 아우르는 시작 조합의 한 예입니다.
+- 부분적으로 가능합니다. 테스트 매트릭스로 해당 분야에서 사실 오류가 더 많은 모델을 알 수 있습니다. 답변을 비교하면 한 모델만 내놓는 주장을 찾을 수 있지만 여러 모델이 함께 틀릴 수도 있으므로 중요한 사실은 출처로 확인하십시오.
+- 테스트 케이스는 어떤 모델로 생성해야 합니까?
+- 충분한 성능의 모델이면 초안을 만들 수 있습니다. 대량 생성에는 Claude Haiku 5.5처럼 저렴하고 빠른 모델이 실용적입니다. 모든 케이스를 직접 검토하고 실제 입력을 추가하며, 케이스를 만든 모델만 채점자로 두지 마십시오.
+- 여러 제공업체에 테스트 데이터를 보내기 전에 무엇을 확인해야 합니까?
+- 제공업체를 추가할 때마다 입력을 받는 곳이 늘어납니다. 개인정보를 제거하고 각 API의 데이터 이용·보관 조건을 읽은 뒤, 개인정보 보호법(PIPA)상 처리 위탁과 국외 이전 요건을 확인하십시오. Ollama 등으로 실행하는 로컬 모델은 프롬프트가 내 컴퓨터에 남습니다.
+- [여러 모델에서 프롬프트 테스트하는 방법](/ko/prompt-engineering/how-to-test-prompts-across-models)
+- [프롬프트 평가 지표](/ko/prompt-engineering/prompt-evaluation-metrics)
+- [프롬프트 테스트·평가 도구](/ko/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum, Promptfoo 비교](/ko/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [프롬프트 품질 평가 방법](/ko/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/ko/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: Claude Sonnet 5.5 개요
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: Anthropic 프로바이더 문서
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+
+## 2026-12-13 (vs origin/main)
+- Multi-Model Prompt Testing: Compare Outputs Across GPT-6.2, Claude, and Gemini
+- Multi-Model Prompt Testing: Compare GPT-6.2, Claude, Gemini
+- Multi-model prompt testing: why outputs differ on GPT-6.2 Sol, Claude Sonnet 5.5 and Gemini 3.8 Flash. Build a test matrix and score the results.
+- Multi-model prompt testing: GPT-6.2 Sol vs Claude vs Gemini. Test matrix, scoring, PromptQuorum + Promptfoo — how outputs diverge and why it matters.
+- **Multi-model prompt testing is the practice of running the same prompt on 2 or more AI models to compare output quality, consistency, and format compliance.** A prompt that works on GPT-6.2 Sol may produce inconsistent formatting on Claude Sonnet 5.5 or verbose responses on Gemini 3.8 Flash — testi
+- Every model has a different default for verbosity, format, and instruction-following — a prompt that works on GPT-6.2 Sol may break on Claude or Gemini
+- Test on minimum 2 models, ideally 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) before deploying to production
+- PromptQuorum compares answers side by side, free during the public beta; Promptfoo automates config-file testing and integrates with CI/CD
+- How to Make Test Runs Repeatable
+- GPT-6.2 Sol vs Claude Sonnet 5.5 vs Gemini 3.8 Flash
+- Common Mistakes in Multi-Model Testing
+- Multi-Model Prompt Testing: Compare Outputs Across GPT-6.2, Claude, and Gemini
+- Multi-model prompt testing reveals how the same prompt behaves across GPT-6.2 Sol, Claude Sonnet 5.5, and Gemini 3.8 Flash before those differences reach users.
+- PromptQuorum sends one prompt to the models you select and is free during the public beta. Promptfoo runs config-file test suites for hosted and local models.
+- **Testing prompts across multiple models is necessary because each model has a different training distribution, which produces different defaults for verbosity, format, and instruction-following.** A prompt that reliably returns a clean JSON object on GPT-6.2 Sol may return a markdown explanation wi
+- **Different training distributions:** GPT-6.2 Sol, Claude Sonnet 5.5, and Gemini 3.8 Flash were each trained on different data and tuned with different RLHF preferences. The same instruction produces different defaults. You cannot assume a prompt that works on one model will transfer cleanly to anot
+- **Cost optimization:** A model costing 30% less per token may achieve 95% of the quality on your specific task. You will not know unless you test. Multi-model testing surfaces the cases where a cheaper model meets your threshold and where it falls short.
+- **Five output dimensions are worth scoring separately when you run one prompt on several models: format compliance, verbosity, fact accuracy, instruction-following and tone.** Scoring each one on its own keeps the criteria specific enough to be useful.
+- **Format compliance:** Does the output follow the requested format, such as JSON, a markdown table or specific field names? Check whether a model adds prose or code fences around it.
+- **Verbosity:** Length and level of detail can differ on an identical prompt. State a length limit and record which models keep it.
+- **Fact accuracy:** Error rates vary by domain and by model. Run the same factual prompts on every candidate and compare with a reference set you know is correct.
+- **Instruction-following:** Nested instructions and negative constraints (do not include X) can be handled differently. Test your hardest instruction patterns explicitly.
+- **Tone:** The default register can differ between models. If tone matters, score it as its own criterion.
+- **A multi-model test matrix is a structured grid: rows are test cases (10–20), columns are models (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash, optionally a local model), and each cell contains a score of 1, 2, or 3.** Aggregating by model and by test case type gives you a quantitative basis fo
+- How to Make Test Runs Repeatable
+- **A comparison is only useful if you can run it again and get a comparable result.** Record these for every run:
+- **Fixed test set:** Use the same inputs for every model. Real user inputs, with personal data removed, can show failures that invented examples miss.
+- **Versioned prompt:** Number each prompt version. Otherwise you cannot tell whether a score moved because of the prompt or the model.
+- **Exact model ID and settings:** Note the ID, for example claude-sonnet-5-5, the effort or reasoning level and the output limit.
+- **Repeated runs:** Run unstable cases several times. One output is one sample.
+- **Separate grader:** If a model grades the outputs, use a different model from the one that wrote them, as [Anthropic\'s evaluation guide](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) suggests, and spot-check grades by hand.
+- **Rerun on model changes:** Repeat the suite when a vendor releases or retires a model.
+- **Two tools cover two different jobs in multi-model prompt testing: PromptQuorum for simultaneous dispatch and side-by-side comparison, and Promptfoo for config-file-based test suite automation.**
+- **PromptQuorum:** Enter one prompt, pick the models and read the answers side by side. Free during the public beta. Best for: quick manual comparison and team review before you build an automated suite.
+- **Promptfoo:** Open-source tool driven by a config file. Define prompts, test cases and assertions in YAML; it supports OpenAI, Anthropic, Google and local models through Ollama. Run promptfoo eval to get a scored report. Best for: regression testing, CI and large test suites.
+- **A three-model Promptfoo setup:** Install with npm install -g promptfoo. In promptfooconfig.yaml, list the providers openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 and google:gemini-3.8-flash, add your prompts and at least 5 test cases with assert rules, then run promptfoo eval.
+- GPT-6.2 Sol vs Claude Sonnet 5.5 vs Gemini 3.8 Flash
+- These are the vendors\' standard API list prices per 1 million tokens, price date 13 December 2026. PromptQuorum has not benchmarked these three versions against each other, so the table covers what you can verify before testing.
+- From 1 Jan 2027 (in / out)
+- Test on minimum 2 models, ideally 3.
+- **Split by task type:** No single model wins across all test case categories, for example one leads on structured output and another on long-form analysis. Route each task type to the model that scored best on it.
+- **Use a consensus approach:** Quorum analysis in PromptQuorum compares answers from several models and shows where they agree or differ. Agreement is a signal, not proof, so check disputed claims against a source.
+- If no model scores above 80% of the maximum possible score on your test matrix, fix the prompt before choosing the model. A weak prompt tends to underperform on every model.
+- If one model wins your JSON cases and another wins your analysis cases, route by task type. Decide from your own scores, not from a model\'s general reputation.
+- Running every input on three models means three billed calls, and the slowest model sets the response time. Use it where a wrong answer is expensive.
+- Not Every Model Accepts a Temperature Setting
+- Claude Sonnet 5.5 returns an error if temperature, top_p or top_k is set, and Promptfoo omits temperature for recognized reasoning models. Record the settings each model actually used.
+- Multi-model prompt testing runs the same prompt on 2 or more AI models (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) and compares outputs on defined quality criteria to reveal how outputs diverge by format, verbosity, accuracy, instruction-following, and tone. Build a test matrix with 10–20 tes
+- Multi-model prompt testing is the practice of running the same prompt on two or more AI models — such as GPT-6.2 Sol, Claude Sonnet 5.5, and Gemini 3.8 Flash — and comparing outputs on defined quality criteria like format compliance, verbosity, accuracy, and instruction-following.
+- Each model is trained on different data distributions with different RLHF preferences, which means they have different defaults for verbosity, tone, format compliance, and instruction-following. A prompt that produces a concise JSON object on GPT-6.2 Sol may produce a markdown explanation with embed
+- PromptQuorum sends one prompt to the models you select and shows the answers side by side, free during the public beta. Promptfoo is an open-source, config-file-based tool that supports OpenAI, Anthropic, Google and local models. Braintrust offers dataset-driven evaluation with scoring workflows.
+- Choose models by your quality criteria and use case, not by what competitors use. Test models that your infrastructure supports and that meet your latency and cost limits. GPT-6.2 Sol, Claude Sonnet 5.5 and Gemini 3.8 Flash are one starting set across three vendors.
+- Partly. A test matrix shows which models make more factual errors on your domain. Comparing several answers can expose a claim that only one model makes, but models can agree on a wrong answer, so verify important facts against a source. Each extra model adds cost.
+- Which model should I use to generate test cases?
+- Any capable model can draft test cases; a low-priced, fast model such as Claude Haiku 5.5 is a practical choice for volume. Review every case by hand, add real user inputs, and do not let the model that wrote the cases be the only grader of the results.
+- What should I check before sending test data to several providers?
+- Every added provider receives your test inputs. Remove personal data, read each provider\'s API data-use and retention terms, and check whether you need a data processing agreement where you operate. A local model, for example through Ollama, keeps the prompts on your own machine. This is not legal 
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: Claude Sonnet 5.5 overview
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google: Gemini API pricing
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: Anthropic provider documentation
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: Define success criteria and build evaluations
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- Multi-Modell-Prompt-Testing: Ausgaben über GPT-6.2, Claude und Gemini vergleichen
+- Multi-Modell-Tests: GPT-6.2, Claude, Gemini
+- Multi-Modell-Prompt-Tests: Warum Ausgaben bei GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash abweichen. Testmatrix aufbauen und Ergebnisse bewerten.
+- Multi-Modell-Prompt-Testing: GPT-6.2 Sol vs. Claude vs. Gemini. Testmatrix, Scoring, PromptQuorum + Promptfoo.
+- **Multi-Modell-Prompt-Testing bezeichnet die Praxis, denselben Prompt auf 2 oder mehr KI-Modellen auszuführen, um Ausgabequalität, Konsistenz und Formatkonformität zu vergleichen.** Ein Prompt, der auf GPT-6.2 Sol funktioniert, kann bei Claude Sonnet 5.5 inkonsistente Formatierung oder bei Gemini 3.
+- Jedes Modell hat unterschiedliche Standards für Ausführlichkeit, Format und Anweisungsbefolgung — ein Prompt, der auf GPT-6.2 Sol funktioniert, kann auf Claude oder Gemini fehlschlagen
+- Testen Sie mindestens auf 2 Modellen, idealerweise auf 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash), bevor Sie in Produktion gehen
+- PromptQuorum vergleicht Antworten nebeneinander, während der öffentlichen Beta kostenlos; Promptfoo automatisiert config-datei-basiertes Testing und integriert sich in CI/CD
+- So werden Testläufe wiederholbar
+- GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash im Vergleich
+- Häufige Fehler beim Multi-Modell-Testing
+- Multi-Modell-Prompt-Testing: Ausgaben über GPT-6.2, Claude und Gemini vergleichen
+- Multi-Modell-Prompt-Testing zeigt, wie sich derselbe Prompt bei GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash verhält, bevor Unterschiede Nutzer erreichen.
+- PromptQuorum sendet einen Prompt an die gewählten Modelle und ist während der öffentlichen Beta kostenlos. Promptfoo führt konfigurationsbasierte Testsuiten für gehostete und lokale Modelle aus.
+- **Unterschiedliche Trainingsverteilungen:** GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash wurden auf unterschiedlichen Daten trainiert und mit unterschiedlichen RLHF-Präferenzen abgestimmt. Dieselbe Anweisung erzeugt unterschiedliche Standardausgaben.
+- **Fünf Ausgabedimensionen sollten Sie getrennt bewerten, wenn derselbe Prompt auf mehreren Modellen läuft: Formatkonformität, Ausführlichkeit, Faktengenauigkeit, Anweisungsbefolgung und Ton.** So bleiben die Bewertungskriterien konkret genug.
+- **Formatkonformität:** Hält die Ausgabe das verlangte Format ein, etwa JSON, eine Markdown-Tabelle oder bestimmte Feldnamen? Prüfen Sie, ob ein Modell Fließtext oder Codeblöcke darum herum setzt.
+- **Ausführlichkeit:** Länge und Detailgrad können sich bei identischem Prompt unterscheiden. Geben Sie eine Längengrenze vor und notieren Sie, welche Modelle sie einhalten.
+- **Faktengenauigkeit:** Fehlerraten schwanken je nach Fachgebiet und Modell. Testen Sie alle Kandidaten mit denselben Faktenfragen gegen einen nachweislich korrekten Referenzsatz.
+- **Anweisungsbefolgung:** Verschachtelte Anweisungen und Verbote (kein X ausgeben) können unterschiedlich behandelt werden. Testen Sie Ihre schwierigsten Muster gezielt.
+- **Ton:** Der Standardstil kann sich zwischen Modellen unterscheiden. Ist der Ton wichtig, bewerten Sie ihn als eigenes Kriterium.
+- So werden Testläufe wiederholbar
+- **Ein Vergleich nützt nur, wenn Sie ihn wiederholen können und vergleichbare Ergebnisse erhalten.** Halten Sie bei jedem Lauf Folgendes fest:
+- **Fester Testsatz:** Alle Modelle erhalten dieselben Eingaben. Echte Nutzereingaben ohne personenbezogene Daten können Fehler zeigen, die erfundene Beispiele übersehen.
+- **Versionierter Prompt:** Nummerieren Sie jede Prompt-Version. Sonst bleibt offen, ob sich ein Score wegen des Prompts oder wegen des Modells verändert hat.
+- **Genaue Modell-ID und Einstellungen:** Notieren Sie die ID, etwa claude-sonnet-5-5, die Effort- oder Reasoning-Stufe und das Ausgabelimit.
+- **Mehrere Durchläufe:** Führen Sie instabile Fälle mehrfach aus. Eine Ausgabe ist nur eine Stichprobe.
+- **Separater Bewerter:** Bewertet ein Modell die Ausgaben, nehmen Sie ein anderes als das erzeugende, wie es der [Evaluierungsleitfaden von Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) nahelegt, und prüfen Sie Noten stichprobenartig von Hand.
+- **Wiederholung bei Modellwechsel:** Lassen Sie die Suite erneut laufen, wenn ein Anbieter ein Modell veröffentlicht oder abschaltet.
+- **Zwei Tools übernehmen beim Multi-Modell-Prompt-Testing zwei verschiedene Aufgaben: PromptQuorum für simultane Übermittlung und Nebeneinandervergleiche sowie Promptfoo für konfigurationsbasierte Testautomatisierung.**
+- **PromptQuorum:** Einen Prompt eingeben, Modelle wählen und die Antworten nebeneinander lesen. Während der öffentlichen Beta kostenlos. Geeignet für: schnelle manuelle Vergleiche und Team-Reviews, bevor Sie eine automatisierte Suite bauen.
+- **Promptfoo:** Open-Source-Werkzeug mit Konfigurationsdatei. Sie definieren Prompts, Testfälle und Prüfregeln in YAML; unterstützt werden OpenAI, Anthropic, Google und lokale Modelle über Ollama. promptfoo eval liefert einen bewerteten Bericht. Geeignet für: Regressionstests, CI und große Testsuiten
+- **Promptfoo-Setup mit drei Modellen:** Installation mit npm install -g promptfoo. In der promptfooconfig.yaml die Provider openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 und google:gemini-3.8-flash eintragen, Prompts und mindestens 5 Testfälle mit Assert-Regeln ergänzen, dann promptfoo eva
+- GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash im Vergleich
+- Die Tabelle zeigt die Standard-API-Listenpreise der Anbieter je 1 Million Tokens, Stand 13. Dezember 2026. PromptQuorum hat diese drei Versionen nicht gegeneinander getestet; aufgeführt ist, was sich vor dem Test prüfen lässt.
+- Häufige Fehler beim Multi-Modell-Testing
+- Ein einzelnes Modell ist nur ein Datenpunkt. Der Prompt kann in der Produktion scheitern.
+- Testen Sie mindestens 2 Modelle, besser 3.
+- Je Modell eine andere Prompt-Version
+- Wird der Prompt pro Modell angepasst, messen Sie die Anpassung statt des Modellverhaltens.
+- Verwenden Sie identische Prompts. Schneidet ein Modell dauerhaft schlechter ab, überarbeiten Sie den Prompt für alle.
+- Frühe Fälle streng und späte milde zu bewerten verzerrt das Ergebnis.
+- Legen Sie das Schema (1 = Fehler, 2 = teilweise, 3 = bestanden) vorab fest und wenden Sie es konsequent an.
+- Latenz und Kosten ignorieren
+- Das Modell mit dem höchsten Score kann eine teure Wahl sein.
+- Gewichten Sie zum Beispiel Testscore (50 %), Kosten (25 %) und Latenz (25 %).
+- Weniger als 10 Testfälle liefern verrauschte Ergebnisse.
+- Planen Sie 15–20 Fälle: 60 % typisch, 20 % Randfälle, 20 % adversariell.
+- **Nach Aufgabentyp aufteilen:** Kein Modell gewinnt in allen Kategorien, etwa führt eines bei strukturierter Ausgabe und ein anderes bei langen Analysen. Leiten Sie jeden Aufgabentyp an das Modell mit dem besten Score.
+- **Konsensansatz:** Die Quorum-Analyse in PromptQuorum vergleicht Antworten mehrerer Modelle und zeigt Übereinstimmungen und Abweichungen. Übereinstimmung ist ein Hinweis, kein Beweis; prüfen Sie strittige Aussagen an einer Quelle.
+- Erreicht kein Modell mehr als 80 % der maximal möglichen Punktzahl, verbessern Sie zuerst den Prompt. Ein schwacher Prompt schneidet meist auf jedem Modell schlecht ab.
+- Nach eigenen Scores routen
+- Gewinnt ein Modell Ihre JSON-Fälle und ein anderes die Analysefälle, routen Sie nach Aufgabentyp. Entscheiden Sie nach Ihren eigenen Scores, nicht nach dem allgemeinen Ruf eines Modells.
+- Jede Eingabe auf drei Modellen bedeutet drei abgerechnete Aufrufe, und das langsamste Modell bestimmt die Antwortzeit. Nutzen Sie das dort, wo eine falsche Antwort teuer ist.
+- Nicht jedes Modell akzeptiert eine Temperatur
+- Claude Sonnet 5.5 liefert einen Fehler, wenn temperature, top_p oder top_k gesetzt sind, und Promptfoo lässt temperature bei erkannten Reasoning-Modellen weg. Protokollieren Sie die tatsächlich genutzten Einstellungen.
+- Multi-Modell-Prompt-Testing führt denselben Prompt auf 2 oder mehr KI-Modellen aus (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) und vergleicht Ausgaben auf definierten Qualitätskriterien, um zu zeigen, wie sich Ausgaben in Format, Ausführlichkeit, Genauigkeit, Anweisungsbefolgung und Ton unter
+- Multi-Modell-Prompt-Testing ist die Praxis, denselben Prompt auf zwei oder mehr KI-Modellen auszuführen — wie GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash — und die Ausgaben auf definierten Qualitätskriterien wie Formatkonformität, Ausführlichkeit, Genauigkeit und Anweisungsbefolgung zu vergl
+- Jedes Modell wird mit unterschiedlichen Datenverteilungen und unterschiedlichen RLHF-Vorlieben trainiert, was zu unterschiedlichen Standards für Ausführlichkeit, Ton, Formatkonformität und Anweisungsbefolgung führt. Ein Prompt, der auf GPT-6.2 Sol ein sauberes JSON-Objekt erzeugt, kann auf Claude ei
+- PromptQuorum sendet einen Prompt an die gewählten Modelle und zeigt die Antworten nebeneinander, während der öffentlichen Beta kostenlos. Promptfoo ist ein Open-Source-Tool mit Konfigurationsdatei für OpenAI, Anthropic, Google und lokale Modelle. Braintrust bietet datensatzbasierte Evaluierung.
+- Wählen Sie Modelle nach Ihren Qualitätskriterien und Ihrem Anwendungsfall, nicht nach der Konkurrenz. Testen Sie, was Ihre Infrastruktur unterstützt und Ihre Latenz- und Kostengrenzen einhält. GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash sind eine mögliche Startauswahl von drei Anbietern.
+- Teilweise. Eine Testmatrix zeigt, welche Modelle in Ihrem Fachgebiet mehr Faktenfehler machen. Der Vergleich mehrerer Antworten kann Behauptungen sichtbar machen, die nur ein Modell aufstellt; Modelle können sich aber auch gemeinsam irren. Prüfen Sie wichtige Fakten an einer Quelle.
+- Welches Modell sollte Testfälle erzeugen?
+- Jedes leistungsfähige Modell kann Testfälle entwerfen; für große Mengen ist ein günstiges, schnelles Modell wie Claude Haiku 5.5 praktisch. Prüfen Sie jeden Fall von Hand, ergänzen Sie echte Nutzereingaben und lassen Sie das erzeugende Modell nicht als einzigen Bewerter arbeiten.
+- Was ist zu prüfen, bevor Testdaten an mehrere Anbieter gehen?
+- Jeder zusätzliche Anbieter erhält Ihre Testeingaben. Entfernen Sie personenbezogene Daten, lesen Sie die Bedingungen zu Datennutzung und Speicherung der API und klären Sie, ob nach der DSGVO ein Auftragsverarbeitungsvertrag (Art. 28) nötig ist. Ein lokales Modell, etwa über Ollama, hält die Prompts 
+- [Prompts über mehrere Modelle testen](/de/prompt-engineering/how-to-test-prompts-across-models)
+- [Metriken zur Prompt-Bewertung](/de/prompt-engineering/prompt-evaluation-metrics)
+- [Tools für Prompt-Tests und Evaluierung](/de/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum und Promptfoo im Vergleich](/de/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [Prompt-Qualität bewerten](/de/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/de/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: Überblick Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google: Preise der Gemini API
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: Dokumentation Anthropic-Provider
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: Erfolgskriterien und Evaluierungen
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- Pruebas de prompts multi-modelo: Comparar resultados en GPT-6.2, Claude y Gemini
+- Pruebas multi-modelo: GPT-6.2, Claude, Gemini
+- Pruebas de prompts multimodelo: por qué difieren GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash. Construye una matriz y puntúa los resultados.
+- Pruebas multi-modelo: GPT-6.2 Sol vs Claude vs Gemini. Matriz de prueba, puntuación, PromptQuorum + Promptfoo.
+- **Las pruebas de prompts multi-modelo consisten en ejecutar el mismo prompt en 2 o más modelos de IA para comparar la calidad, la consistencia y el cumplimiento de formato.** Un prompt que funciona en GPT-6.2 Sol puede producir un formato inconsistente en Claude Sonnet 5.5 o respuestas demasiado ext
+- Cada modelo tiene valores predeterminados distintos para verbosidad, formato y seguimiento de instrucciones — un prompt que funciona en GPT-6.2 Sol puede fallar en Claude o Gemini
+- Prueba en un mínimo de 2 modelos, idealmente 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) antes de desplegar en producción
+- PromptQuorum compara respuestas en paralelo, gratis durante la beta pública; Promptfoo automatiza pruebas con archivo de configuración e integración con CI/CD
+- Cómo hacer repetibles las pruebas
+- GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash
+- Errores comunes en las pruebas multi-modelo
+- Pruebas de prompts multi-modelo: Comparar resultados en GPT-6.2, Claude y Gemini
+- Las pruebas multi-modelo revelan cómo se comporta el mismo prompt en GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash antes de que las diferencias lleguen a los usuarios.
+- PromptQuorum envía un prompt a los modelos que elijas y es gratuito durante la beta pública. Promptfoo ejecuta suites basadas en configuración para modelos alojados y locales.
+- **Probar prompts en múltiples modelos es necesario porque cada modelo tiene una distribución de entrenamiento diferente, lo que produce valores predeterminados distintos para verbosidad, formato y seguimiento de instrucciones.** Un prompt que devuelve de forma fiable un objeto JSON limpio en GPT-6.2
+- **Distribuciones de entrenamiento distintas:** GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash fueron entrenados con datos diferentes y ajustados con preferencias RLHF distintas. La misma instrucción produce valores predeterminados distintos. No se puede asumir que un prompt que funciona en un mod
+- **Conviene puntuar por separado cinco dimensiones cuando ejecutas un prompt en varios modelos: cumplimiento de formato, verbosidad, precisión factual, seguimiento de instrucciones y tono.** Así los criterios siguen siendo lo bastante concretos.
+- **Cumplimiento de formato:** ¿La salida respeta el formato pedido, como JSON, una tabla markdown o nombres de campo concretos? Comprueba si el modelo añade texto o bloques de código alrededor.
+- **Verbosidad:** La longitud y el detalle pueden variar con un prompt idéntico. Fija un límite de longitud y anota qué modelos lo respetan.
+- **Precisión factual:** Las tasas de error varían según el dominio y el modelo. Usa las mismas preguntas factuales con todos los candidatos y compara con una referencia que sepas correcta.
+- **Seguimiento de instrucciones:** Las instrucciones anidadas y las restricciones negativas (no incluyas X) pueden tratarse de forma distinta. Prueba tus patrones más difíciles.
+- **Tono:** El registro por defecto puede variar entre modelos. Si el tono importa, puntúalo como criterio propio.
+- **Una matriz de prueba multi-modelo es una cuadrícula estructurada: las filas son casos de prueba (10–20), las columnas son modelos (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash, opcionalmente un modelo local), y cada celda contiene una puntuación de 1, 2 o 3.** Agregar por modelo y por tipo de 
+- Cómo hacer repetibles las pruebas
+- **Una comparación solo sirve si puedes repetirla y obtener un resultado comparable.** Registra en cada ejecución:
+- **Conjunto de prueba fijo:** Usa las mismas entradas en todos los modelos. Las entradas reales de usuarios, sin datos personales, pueden revelar fallos que los ejemplos inventados no muestran.
+- **Prompt versionado:** Numera cada versión del prompt. Si no, no sabrás si la puntuación cambió por el prompt o por el modelo.
+- **ID exacto y ajustes:** Anota el ID, por ejemplo claude-sonnet-5-5, el nivel de esfuerzo o razonamiento y el límite de salida.
+- **Varias ejecuciones:** Repite varias veces los casos inestables. Una salida es una sola muestra.
+- **Evaluador distinto:** Si un modelo puntúa las salidas, usa uno diferente del que las generó, como sugiere la [guía de evaluación de Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests), y revisa algunas notas a mano.
+- **Repetir al cambiar modelos:** Vuelve a ejecutar la suite cuando un proveedor publique o retire un modelo.
+- **Dos herramientas cubren dos tareas distintas en las pruebas multi-modelo: PromptQuorum para el envío simultáneo y la comparación en paralelo, y Promptfoo para la automatización de suites de prueba basadas en archivos de configuración.**
+- **PromptQuorum:** Escribe un prompt, elige los modelos y lee las respuestas en paralelo. Gratis durante la beta pública. Indicado para: comparación manual rápida y revisión en equipo antes de montar una suite automatizada.
+- **Promptfoo:** Herramienta de código abierto basada en un archivo de configuración. Defines prompts, casos y aserciones en YAML; admite OpenAI, Anthropic, Google y modelos locales a través de Ollama. promptfoo eval genera un informe puntuado. Indicado para: regresión, CI y suites grandes.
+- **Configuración con tres modelos en Promptfoo:** Instala con npm install -g promptfoo. En promptfooconfig.yaml indica los proveedores openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 y google:gemini-3.8-flash, añade tus prompts y al menos 5 casos con reglas assert y ejecuta promptfoo eval.
+- GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash
+- Precios de lista de la API estándar de cada proveedor por 1 millón de tokens, a 13 de diciembre de 2026. PromptQuorum no ha comparado entre sí estas tres versiones, así que la tabla recoge lo que puedes verificar antes de probar.
+- Desde 1-1-2027 (ent. / sal.)
+- Prueba en un mínimo de 2 modelos, idealmente 3.
+- **Dividir por tipo de tarea:** Ningún modelo gana en todas las categorías; por ejemplo, uno destaca en salida estructurada y otro en análisis largos. Enruta cada tipo de tarea al modelo con mejor puntuación.
+- **Enfoque de consenso:** El análisis Quorum de PromptQuorum compara respuestas de varios modelos y muestra dónde coinciden o difieren. La coincidencia es un indicio, no una prueba: contrasta las afirmaciones discutidas con una fuente.
+- Si ningún modelo supera el 80% de la puntuación máxima posible, corrige el prompt antes de elegir modelo. Un prompt débil suele rendir mal en todos.
+- Enruta según tus puntuaciones
+- Si un modelo gana tus casos JSON y otro los de análisis, enruta por tipo de tarea. Decide con tus puntuaciones, no con la fama general de un modelo.
+- Ejecutar cada entrada en tres modelos son tres llamadas facturadas, y el más lento marca el tiempo de respuesta. Úsalo donde una respuesta errónea salga cara.
+- No todos los modelos aceptan temperatura
+- Claude Sonnet 5.5 devuelve un error si se fija temperature, top_p o top_k, y Promptfoo omite temperature en los modelos de razonamiento que reconoce. Registra los ajustes realmente usados.
+- Las pruebas de prompts multi-modelo ejecutan el mismo prompt en 2 o más modelos de IA (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) y comparan las salidas en criterios de calidad definidos para revelar cómo divergen por formato, verbosidad, precisión, seguimiento de instrucciones y tono. Constr
+- Las pruebas de prompts multi-modelo consisten en ejecutar el mismo prompt en dos o más modelos de IA — como GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash — y comparar las salidas en criterios de calidad definidos como cumplimiento de formato, verbosidad, precisión y seguimiento de instrucciones.
+- Cada modelo se entrena con distribuciones de datos distintas y preferencias RLHF diferentes, lo que significa que tienen valores predeterminados distintos para verbosidad, tono, cumplimiento de formato y seguimiento de instrucciones. Un prompt que produce un objeto JSON conciso en GPT-6.2 Sol puede 
+- PromptQuorum envía un prompt a los modelos que elijas y muestra las respuestas en paralelo, gratis durante la beta pública. Promptfoo es una herramienta de código abierto basada en configuración que admite OpenAI, Anthropic, Google y modelos locales. Braintrust ofrece evaluación basada en conjuntos 
+- Elige los modelos según tus criterios de calidad y tu caso de uso, no según lo que use la competencia. Prueba los que tu infraestructura admita y cumplan tus límites de latencia y coste. GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash son un posible punto de partida con tres proveedores.
+- En parte. Una matriz muestra qué modelos cometen más errores factuales en tu dominio. Comparar respuestas puede destapar una afirmación que solo hace un modelo, pero varios pueden coincidir en un error: verifica los datos importantes con una fuente.
+- ¿Qué modelo usar para generar los casos de prueba?
+- Cualquier modelo capaz puede redactar casos; para generar muchos resulta práctico uno rápido y de bajo precio como Claude Haiku 5.5. Revisa cada caso a mano, añade entradas reales y no dejes que el modelo que los escribió sea el único que puntúe.
+- ¿Qué revisar antes de enviar datos de prueba a varios proveedores?
+- Cada proveedor añadido recibe tus entradas. Elimina los datos personales, lee las condiciones de uso y conservación de datos de cada API y comprueba si necesitas un contrato de encargo de tratamiento según tu normativa (por ejemplo, el RGPD). Un modelo local, por ejemplo con Ollama, mantiene los pro
+- [Cómo probar prompts en varios modelos](/es/prompt-engineering/how-to-test-prompts-across-models)
+- [Métricas de evaluación de prompts](/es/prompt-engineering/prompt-evaluation-metrics)
+- [Herramientas de prueba y evaluación de prompts](/es/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum y Promptfoo](/es/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [Cómo evaluar la calidad de un prompt](/es/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/es/features
+- OpenAI: precios de la API
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: ficha de Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google: precios de la API de Gemini
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: documentación del proveedor Anthropic
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: criterios de éxito y evaluaciones
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- Testes de prompts multi-modelo: Compare resultados entre GPT-6.2, Claude e Gemini
+- Testes multi-modelo: GPT-6.2, Claude, Gemini
+- Testes de prompts multi-modelo: por que GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash diferem. Monte uma matriz de testes e pontue os resultados.
+- Testes multi-modelo: GPT-6.2 Sol vs Claude vs Gemini. Matriz de testes, pontuação, PromptQuorum + Promptfoo.
+- **Os testes de prompts multi-modelo consistem em executar o mesmo prompt em 2 ou mais modelos de IA para comparar qualidade, consistência e conformidade de formato.** Um prompt que funciona no GPT-6.2 Sol pode produzir formatação inconsistente no Claude Sonnet 5.5 ou respostas excessivamente longas 
+- Cada modelo tem padrões distintos para verbosidade, formato e seguimento de instruções — um prompt que funciona no GPT-6.2 Sol pode falhar no Claude ou no Gemini
+- Teste em no mínimo 2 modelos, idealmente 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) antes de implantar em produção
+- O PromptQuorum compara respostas lado a lado, grátis durante o beta público; o Promptfoo automatiza testes com arquivo de configuração e integração com CI/CD
+- Como tornar os testes repetíveis
+- GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash
+- Erros comuns nos testes multi-modelo
+- Testes de prompts multi-modelo: Compare resultados entre GPT-6.2, Claude e Gemini
+- Como testar prompts em vários modelos de IA, montar uma matriz de pontuação e escolher o modelo para o seu caso com PromptQuorum e Promptfoo.
+- Os testes multi-modelo revelam como o mesmo prompt se comporta no GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash antes que as diferenças cheguem aos usuários.
+- O PromptQuorum envia um prompt aos modelos que você escolher e é gratuito durante o beta público. O Promptfoo executa suítes baseadas em configuração para modelos hospedados e locais.
+- **Testar prompts em múltiplos modelos é necessário porque cada modelo tem uma distribuição de treinamento diferente, o que produz padrões distintos para verbosidade, formato e seguimento de instruções.** Um prompt que retorna de forma confiável um objeto JSON limpo no GPT-6.2 Sol pode retornar uma e
+- **Distribuições de treinamento distintas:** GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash foram treinados com dados diferentes e ajustados com preferências RLHF distintas. A mesma instrução produz padrões diferentes. Não se pode assumir que um prompt que funciona em um modelo se transferirá adeq
+- **Vale pontuar separadamente cinco dimensões ao rodar um prompt em vários modelos: conformidade de formato, verbosidade, precisão factual, seguimento de instruções e tom.** Assim os critérios ficam específicos o bastante.
+- **Conformidade de formato:** A saída respeita o formato pedido, como JSON, tabela markdown ou nomes de campo específicos? Verifique se o modelo acrescenta texto ou blocos de código em volta.
+- **Verbosidade:** Tamanho e detalhe podem variar com um prompt idêntico. Defina um limite de tamanho e anote quais modelos o respeitam.
+- **Precisão factual:** As taxas de erro variam conforme o domínio e o modelo. Use as mesmas perguntas factuais em todos os candidatos e compare com uma referência comprovadamente correta.
+- **Seguimento de instruções:** Instruções aninhadas e restrições negativas (não inclua X) podem ser tratadas de formas diferentes. Teste seus padrões mais difíceis.
+- **Tom:** O registro padrão pode variar entre modelos. Se o tom importa, pontue-o como critério próprio.
+- **Uma matriz de testes multi-modelo é uma grade estruturada: as linhas são casos de teste (10–20), as colunas são modelos (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash, opcionalmente um modelo local), e cada célula contém uma pontuação de 1, 2 ou 3.** Agregar por modelo e por tipo de caso de tes
+- Como tornar os testes repetíveis
+- **Uma comparação só é útil se você puder repeti-la e obter um resultado comparável.** Registre em cada execução:
+- **Conjunto de teste fixo:** Use as mesmas entradas em todos os modelos. Entradas reais de usuários, sem dados pessoais, podem revelar falhas que exemplos inventados não mostram.
+- **Prompt versionado:** Numere cada versão do prompt. Sem isso, não dá para saber se a nota mudou por causa do prompt ou do modelo.
+- **ID exato e configurações:** Anote o ID, por exemplo claude-sonnet-5-5, o nível de esforço ou raciocínio e o limite de saída.
+- **Execuções repetidas:** Rode várias vezes os casos instáveis. Uma saída é uma única amostra.
+- **Avaliador separado:** Se um modelo der as notas, use um diferente do que gerou as saídas, como sugere o [guia de avaliação da Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests), e confira algumas notas manualmente.
+- **Repita quando os modelos mudarem:** Execute a suíte novamente quando um fornecedor lançar ou descontinuar um modelo.
+- **Duas ferramentas cobrem duas tarefas diferentes nos testes multi-modelo: o PromptQuorum para envio simultâneo e comparação lado a lado, e o Promptfoo para automação de suítes de testes baseadas em arquivos de configuração.**
+- **PromptQuorum:** Digite um prompt, escolha os modelos e leia as respostas lado a lado. Gratuito durante o beta público. Indicado para: comparação manual rápida e revisão em equipe antes de montar uma suíte automatizada.
+- **Promptfoo:** Ferramenta de código aberto baseada em arquivo de configuração. Você define prompts, casos e asserções em YAML; há suporte a OpenAI, Anthropic, Google e modelos locais via Ollama. promptfoo eval gera um relatório pontuado. Indicado para: regressão, CI e suítes grandes.
+- **Configuração com três modelos no Promptfoo:** Instale com npm install -g promptfoo. No promptfooconfig.yaml, informe os provedores openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 e google:gemini-3.8-flash, adicione seus prompts e pelo menos 5 casos com regras assert e execute promptfoo ev
+- GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash
+- Preços de tabela da API padrão de cada fornecedor por 1 milhão de tokens, em 13 de dezembro de 2026. O PromptQuorum não comparou essas três versões entre si; a tabela mostra o que você pode verificar antes de testar.
+- Teste em no mínimo 2 modelos, idealmente 3.
+- **Dividir por tipo de tarefa:** Nenhum modelo vence em todas as categorias; por exemplo, um lidera em saída estruturada e outro em análises longas. Encaminhe cada tipo de tarefa ao modelo com a melhor nota.
+- **Abordagem de consenso:** A análise Quorum do PromptQuorum compara respostas de vários modelos e mostra onde concordam ou divergem. Concordância é um indício, não uma prova: confira afirmações disputadas em uma fonte.
+- Se nenhum modelo passar de 80% da pontuação máxima possível, corrija o prompt antes de escolher o modelo. Um prompt fraco costuma ir mal em todos.
+- Se um modelo vence seus casos de JSON e outro os de análise, roteie por tipo de tarefa. Decida pelas suas notas, não pela fama geral de um modelo.
+- Rodar cada entrada em três modelos significa três chamadas cobradas, e o mais lento define o tempo de resposta. Use onde uma resposta errada custa caro.
+- Nem todo modelo aceita temperatura
+- O Claude Sonnet 5.5 retorna erro se temperature, top_p ou top_k forem definidos, e o Promptfoo omite temperature nos modelos de raciocínio que reconhece. Registre as configurações realmente usadas.
+- Os testes de prompts multi-modelo executam o mesmo prompt em 2 ou mais modelos de IA (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) e comparam as saídas em critérios de qualidade definidos para revelar como divergem por formato, verbosidade, precisão, seguimento de instruções e tom. Monte uma ma
+- Testes de prompts multi-modelo consistem em executar o mesmo prompt em dois ou mais modelos de IA — como GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash — e comparar as saídas em critérios de qualidade definidos, como conformidade de formato, verbosidade, precisão e seguimento de instruções.
+- Cada modelo é treinado com distribuições de dados distintas e preferências RLHF diferentes, o que significa que têm padrões distintos para verbosidade, tom, conformidade de formato e seguimento de instruções. Um prompt que produz um objeto JSON conciso no GPT-6.2 Sol pode produzir uma explicação em 
+- O PromptQuorum envia um prompt aos modelos escolhidos e mostra as respostas lado a lado, sem custo durante o beta público. O Promptfoo é uma ferramenta de código aberto baseada em configuração com suporte a OpenAI, Anthropic, Google e modelos locais. O Braintrust oferece avaliação baseada em conjunt
+- Escolha os modelos pelos seus critérios de qualidade e caso de uso, não pelo que os concorrentes usam. Teste os que sua infraestrutura suporta e que respeitam seus limites de latência e custo. GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash são um possível ponto de partida com três fornecedores.
+- Em parte. Uma matriz mostra quais modelos cometem mais erros factuais no seu domínio. Comparar respostas pode expor uma afirmação que só um modelo faz, mas vários podem concordar em um erro: verifique fatos importantes em uma fonte.
+- Qual modelo usar para gerar os casos de teste?
+- Qualquer modelo capaz pode redigir casos; para gerar muitos, é prático um modelo rápido e barato como o Claude Haiku 5.5. Revise cada caso manualmente, acrescente entradas reais e não deixe o modelo que os escreveu ser o único avaliador.
+- O que verificar antes de enviar dados de teste a vários fornecedores?
+- Cada fornecedor adicionado recebe suas entradas. Remova dados pessoais, leia as condições de uso e retenção de dados de cada API e verifique as obrigações da LGPD, como o contrato com o operador e a transferência internacional. Um modelo local, por exemplo via Ollama, mantém os prompts no seu comput
+- [Como testar prompts em vários modelos](/pt/prompt-engineering/how-to-test-prompts-across-models)
+- [Métricas de avaliação de prompts](/pt/prompt-engineering/prompt-evaluation-metrics)
+- [Ferramentas de teste e avaliação de prompts](/pt/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum e Promptfoo](/pt/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [Como avaliar a qualidade de um prompt](/pt/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/pt/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: visão geral do Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google: preços da API Gemini
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: documentação do provedor Anthropic
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: critérios de sucesso e avaliações
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- Test de prompts multi-modèles : comparer les sorties de GPT-6.2, Claude et Gemini
+- Test de prompts multi-modèles : GPT-6.2, Claude, Gemini
+- Test de prompts multi-modèles : pourquoi GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash diffèrent. Construisez une matrice et notez les résultats.
+- Test multi-modèles : GPT-6.2 Sol vs Claude vs Gemini. Matrice de test, scoring, PromptQuorum + Promptfoo.
+- **Le test de prompts multi-modèles est la pratique d'exécuter le même prompt sur 2 modèles ou plus pour comparer la qualité des sorties, la cohérence et la conformité au format.** Un prompt qui fonctionne sur GPT-6.2 Sol peut produire un formatage incohérent sur Claude Sonnet 5.5 ou des réponses tro
+- Chaque modèle a des critères différents pour la verbosité, le format et le suivi des instructions — un prompt fonctionnant sur GPT-6.2 Sol peut échouer sur Claude ou Gemini
+- Testez sur minimum 2 modèles, idéalement 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) avant le déploiement en production
+- PromptQuorum compare les réponses côte à côte, gratuitement pendant la bêta publique ; Promptfoo automatise les tests par fichier config avec intégration CI/CD
+- Comment rendre les tests reproductibles
+- GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash
+- Erreurs courantes du test multi-modèles
+- Test de prompts multi-modèles : comparer les sorties de GPT-6.2, Claude et Gemini
+- Le test multi-modèles révèle comment le même prompt se comporte sur GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash avant que les différences n'atteignent les utilisateurs.
+- PromptQuorum envoie un prompt aux modèles choisis et est gratuit pendant la bêta publique. Promptfoo exécute des suites basées sur une configuration pour des modèles hébergés et locaux.
+- **Distributions d'entraînement différentes :** GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash ont chacun été entraînés sur des données différentes avec des préférences RLHF distinctes. La même instruction produit des sorties par défaut différentes.
+- **Optimisation des coûts :** Un modèle coûtant 30 % de moins peut atteindre 95% de la qualité sur votre tâche spécifique — ce que seuls les tests peuvent révéler.
+- **Il est utile de noter séparément cinq dimensions lorsqu’un même prompt tourne sur plusieurs modèles : respect du format, verbosité, exactitude factuelle, suivi des instructions et ton.** Les critères restent ainsi assez précis.
+- **Respect du format :** la sortie suit-elle le format demandé, par exemple JSON, tableau Markdown ou noms de champs précis ? Vérifiez si le modèle ajoute du texte ou des blocs de code autour.
+- **Verbosité :** la longueur et le niveau de détail peuvent varier avec un prompt identique. Fixez une limite et notez quels modèles la respectent.
+- **Exactitude factuelle :** les taux d’erreur varient selon le domaine et le modèle. Posez les mêmes questions factuelles à tous les candidats et comparez avec une référence vérifiée.
+- **Suivi des instructions :** les instructions imbriquées et les interdictions (ne pas inclure X) peuvent être traitées différemment. Testez vos cas les plus difficiles.
+- **Ton :** le registre par défaut peut différer d’un modèle à l’autre. Si le ton compte, notez-le comme critère à part.
+- Comment rendre les tests reproductibles
+- **Une comparaison n’est utile que si vous pouvez la relancer et obtenir un résultat comparable.** Consignez à chaque exécution :
+- **Jeu de test fixe :** les mêmes entrées pour tous les modèles. De vraies entrées d’utilisateurs, sans données personnelles, peuvent révéler des défauts que des exemples inventés ne montrent pas.
+- **Prompt versionné :** numérotez chaque version. Sinon, impossible de savoir si le score a changé à cause du prompt ou du modèle.
+- **Identifiant exact et réglages :** notez l’ID, par exemple claude-sonnet-5-5, le niveau d’effort ou de raisonnement et la limite de sortie.
+- **Exécutions répétées :** relancez plusieurs fois les cas instables. Une sortie n’est qu’un échantillon.
+- **Évaluateur distinct :** si un modèle note les sorties, prenez-en un autre que celui qui les a produites, comme le suggère le [guide d’évaluation d’Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests), et contrôlez quelques notes à la main.
+- **Relancer à chaque changement de modèle :** rejouez la suite quand un fournisseur publie ou retire un modèle.
+- **Deux outils couvrent deux tâches différentes : PromptQuorum pour l'envoi simultané et la comparaison côte à côte, et Promptfoo pour l'automatisation basée sur des fichiers de configuration.**
+- **PromptQuorum :** saisissez un prompt, choisissez les modèles et lisez les réponses côte à côte. Gratuit pendant la bêta publique. Adapté à : une comparaison manuelle rapide et une relecture en équipe avant d’automatiser.
+- **Promptfoo :** outil open source piloté par un fichier de configuration. Vous définissez prompts, cas de test et assertions en YAML ; il prend en charge OpenAI, Anthropic, Google et des modèles locaux via Ollama. promptfoo eval produit un rapport noté. Adapté à : la non-régression, la CI et les gra
+- **Configuration à trois modèles avec Promptfoo :** installez avec npm install -g promptfoo. Dans promptfooconfig.yaml, indiquez les providers openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 et google:gemini-3.8-flash, ajoutez vos prompts et au moins 5 cas avec des règles assert, puis lancez
+- GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash
+- Tarifs publics de l’API standard de chaque fournisseur par million de tokens, au 13 décembre 2026. PromptQuorum n’a pas comparé ces trois versions entre elles ; le tableau reprend ce que vous pouvez vérifier avant de tester.
+- Erreurs courantes du test multi-modèles
+- Un seul modèle ne donne qu’un point de mesure. Le prompt peut échouer en production.
+- Testez au moins 2 modèles, idéalement 3.
+- Une version du prompt par modèle
+- Adapter le prompt à chaque modèle revient à mesurer l’adaptation et non le comportement du modèle.
+- Utilisez des prompts identiques. Si un modèle reste en retrait, révisez le prompt pour tous.
+- Noter sévèrement les premiers cas puis avec indulgence biaise le résultat.
+- Définissez le barème (1 = échec, 2 = partiel, 3 = réussi) à l’avance et appliquez-le tel quel.
+- Ignorer la latence et le coût
+- Le modèle le mieux noté peut être un choix onéreux.
+- Pondérez par exemple le score (50 %), le coût (25 %) et la latence (25 %).
+- Moins de 10 cas de test donnent des résultats bruités.
+- Visez 15 à 20 cas : 60 % typiques, 20 % limites, 20 % adversariaux.
+- **Diviser par type de tâche :** aucun modèle ne gagne dans toutes les catégories ; l’un peut mener sur la sortie structurée, un autre sur les analyses longues. Routez chaque type de tâche vers le mieux noté.
+- **Approche par consensus :** l’analyse Quorum de PromptQuorum compare les réponses de plusieurs modèles et montre accords et divergences. Un accord est un indice, pas une preuve : vérifiez les affirmations contestées à la source.
+- Si aucun modèle ne dépasse 80 % du score maximal possible, corrigez d’abord le prompt. Un prompt faible réussit en général mal sur tous les modèles.
+- Si un modèle remporte vos cas JSON et un autre vos analyses, routez par type de tâche. Décidez d’après vos scores, pas d’après la réputation d’un modèle.
+- Le consensus coûte plus cher
+- Exécuter chaque entrée sur trois modèles, c’est trois appels facturés, et le plus lent fixe le délai de réponse. Réservez-le aux cas où une erreur coûte cher.
+- Tous les modèles n’acceptent pas la température
+- Claude Sonnet 5.5 renvoie une erreur si temperature, top_p ou top_k est défini, et Promptfoo omet temperature pour les modèles de raisonnement qu’il reconnaît. Notez les réglages réellement appliqués.
+- Le test multi-modèles exécute le même prompt sur 2+ modèles IA (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) et compare les sorties sur des critères définis : format, verbosité, exactitude, suivi d'instructions, ton. Construisez une matrice avec 10–20 cas de test et scoring 1/2/3 pour quantifie
+- C'est la pratique d'exécuter le même prompt sur 2+ modèles IA (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) et de comparer les sorties sur des critères définis : conformité du format, verbosité, exactitude et suivi des instructions.
+- Chaque modèle est entraîné sur des distributions de données différentes avec différentes préférences RLHF. Un prompt produisant un objet JSON concis sur GPT-6.2 Sol peut produire une explication markdown sur Claude.
+- PromptQuorum envoie un prompt aux modèles choisis et affiche les réponses côte à côte, gratuitement pendant la bêta publique. Promptfoo est un outil open source basé sur une configuration, compatible avec OpenAI, Anthropic, Google et des modèles locaux. Braintrust propose une évaluation fondée sur d
+- Choisissez selon vos critères de qualité et votre usage, pas selon la concurrence. Testez les modèles que votre infrastructure accepte et qui respectent vos limites de latence et de coût. GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash forment une sélection de départ possible chez trois fournisse
+- En partie. Une matrice montre quels modèles commettent le plus d’erreurs factuelles dans votre domaine. Comparer les réponses peut révéler une affirmation propre à un seul modèle, mais plusieurs peuvent se tromper ensemble : vérifiez les faits importants à la source.
+- Quel modèle utiliser pour générer les cas de test ?
+- Tout modèle capable peut rédiger des cas ; pour en produire beaucoup, un modèle rapide et peu coûteux comme Claude Haiku 5.5 est pratique. Relisez chaque cas, ajoutez des entrées réelles et ne laissez pas le modèle rédacteur être le seul évaluateur.
+- Que vérifier avant d’envoyer des données de test à plusieurs fournisseurs ?
+- Chaque fournisseur ajouté reçoit vos entrées. Retirez les données personnelles, lisez les conditions d’utilisation et de conservation des données de chaque API et vérifiez vos obligations RGPD, notamment le contrat de sous-traitance ; la CNIL publie des recommandations sur l’IA. Un modèle local, via
+- [Tester des prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models)
+- [Métriques d’évaluation des prompts](/fr/prompt-engineering/prompt-evaluation-metrics)
+- [Outils de test et d’évaluation de prompts](/fr/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum et Promptfoo](/fr/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [Évaluer la qualité d’un prompt](/fr/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/fr/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic : présentation de Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google : tarifs de l’API Gemini
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo : documentation du provider Anthropic
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic : critères de réussite et évaluations
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- マルチモデルプロンプトテスト：GPT-6.2、Claude、Geminiの出力比較
+- マルチモデルプロンプトテスト：GPT-6.2、Claude、Gemini比較
+- マルチモデルプロンプトテスト：GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashで出力が異なる理由と、テストマトリクスの作り方。
+- マルチモデルテスト：GPT-6.2 Sol vs Claude vs Gemini。テストマトリクス、スコアリング、PromptQuorum + Promptfoo。
+- **マルチモデルプロンプトテストとは、同じプロンプトを2つ以上のAIモデルで実行し、出力品質、一貫性、フォーマット準拠を比較する手法です。** GPT-6.2 Solで動作するプロンプトが、Claude Sonnet 5.5では一貫性のないフォーマットを生成したり、Gemini 3.8 Flashでは冗長な回答を生成したりすることがあります。
+- すべてのモデルは冗長性、フォーマット、指示の遵守について異なるデフォルト設定を持っています。GPT-6.2 Solで動作するプロンプトはClaudeやGeminiで失敗する可能性があります
+- 本番環境に展開する前に、最小限2つのモデル（理想的には3つ以上：GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flash）でテストしてください
+- PromptQuorumは回答を並べて比較でき、公開ベータ期間中は無料です。Promptfooはファイルベースのテストを自動化し、CI/CDに統合します
+- GPT-6.2 Sol・Claude Sonnet 5.5・Gemini 3.8 Flash比較
+- マルチモデルプロンプトテスト：GPT-6.2、Claude、Geminiの出力比較
+- マルチモデルテストにより、同じプロンプトがGPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashでどのように動作するかを、ユーザーに届く前に把握できます。
+- PromptQuorumは選んだモデルに1つのプロンプトを送り、パブリックベータ期間中は無料です。Promptfooはホスト型とローカルのモデル向けに設定ファイル形式のテストスイートを実行します。
+- **異なる学習データ分布：** GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashはそれぞれ異なるデータで学習され、異なるRLHF設定で調整されています。同じ指示が異なるデフォルト出力を生成します。
+- **同じプロンプトを複数モデルで実行するときは、フォーマット準拠、冗長性、事実の正確性、指示の遵守、トーンの5項目を個別に採点すると有効です。** 項目を分けることで評価基準が具体的になります。
+- **フォーマット準拠：** JSONやMarkdownの表、指定のフィールド名など、求めた形式に従っていますか。前後に説明文やコードブロックが付くかも確認します。
+- **冗長性：** 同一のプロンプトでも長さや詳しさは変わることがあります。長さの上限を指定し、守れるモデルを記録します。
+- **事実の正確性：** 誤りの割合は分野とモデルで異なります。全候補に同じ事実質問を出し、正しいと確認済みの参照データと比べます。
+- **指示の遵守：** 入れ子の指示や否定の制約（Xを含めないなど）は扱いが分かれることがあります。最も難しいパターンを明示的にテストします。
+- **トーン：** 既定の文体はモデルによって異なる場合があります。重要なら独立した基準として採点します。
+- **比較は、もう一度実行して同等の結果が得られて初めて役立ちます。** 実行のたびに次を記録します。
+- **固定のテストセット：** 全モデルに同じ入力を使います。個人情報を除いた実際のユーザー入力は、作例では見えない失敗を示すことがあります。
+- **プロンプトの版管理：** 版に番号を付けます。そうしないと、スコアの変化がプロンプトかモデルか区別できません。
+- **正確なモデルIDと設定：** claude-sonnet-5-5などのID、effortや推論レベル、出力上限を控えます。
+- **複数回の実行：** 結果が安定しないケースは何度か実行します。1回の出力は1サンプルにすぎません。
+- **別の採点モデル：** モデルに採点させる場合は、出力を作ったモデルとは別のものを使い（[Anthropicの評価ガイド](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)の推奨）、一部は人が確認します。
+- **モデル変更時の再実行：** ベンダーがモデルを公開または終了したら、テストを再実行します。
+- **2つのツールが異なる2つの作業を担います：PromptQuorum（同時送信と並べて比較）とPromptfoo（設定ファイルベースのテスト自動化）。**
+- **PromptQuorum：** プロンプトを1つ入力し、モデルを選ぶと回答を並べて確認できます。パブリックベータ期間中は無料です。向いている用途：自動化の前の手早い手動比較とチームレビュー。
+- **Promptfoo：** 設定ファイルで動くオープンソースツールです。YAMLにプロンプト、テストケース、アサーションを定義します。OpenAI、Anthropic、Google、Ollama経由のローカルモデルに対応し、promptfoo evalで採点レポートを出力します。向いている用途：回帰テスト、CI、大規模なテストスイート。
+- **Promptfooで3モデルを設定する：** npm install -g promptfooで導入し、promptfooconfig.yamlにプロバイダーopenai:gpt-6.2-sol、anthropic:messages:claude-sonnet-5-5、google:gemini-3.8-flashを指定します。プロンプトとassert付きのテストケースを5件以上追加し、promptfoo evalを実行します。
+- GPT-6.2 Sol・Claude Sonnet 5.5・Gemini 3.8 Flash比較
+- 各社の標準APIの公表価格（100万トークンあたり、2026年12月13日時点）です。PromptQuorumはこの3バージョンを相互にテストしていないため、表にはテスト前に確認できる情報を載せています。
+- 1モデルはデータ点が1つだけです。本番でプロンプトが失敗する恐れがあります。
+- モデル別に調整すると、モデルの挙動ではなく調整の効果を測ることになります。
+- 全モデルで同一のプロンプトを使い、成績が低い場合は全モデル共通で修正します。
+- 基準（1＝失敗、2＝部分的、3＝合格）を先に定め、一貫して適用します。
+- 最高スコアのモデルが高コストな選択になることがあります。
+- 例えばテストスコア50%、コスト25%、レイテンシ25%で重み付けします。
+- 15～20件を目安にします（典型60%、エッジ20%、敵対的20%）。
+- **タスクタイプ別に分割：** 全カテゴリで勝つモデルがない場合です（例：構造化出力は一方、長文分析は別のモデル）。タスクごとに最高スコアのモデルへ振り分けます。
+- **コンセンサスアプローチ：** PromptQuorumのQuorum分析は複数モデルの回答を比較し、一致点と相違点を示します。一致は手がかりであって証明ではないため、争点は情報源で確認してください。
+- どのモデルも満点の80%を超えない場合は、モデル選定の前にプロンプトを直します。弱いプロンプトはどのモデルでも成績が伸びにくくなります。
+- JSONのケースと分析のケースで勝者が異なるなら、タスク別に振り分けます。モデルの一般的な評判ではなく、自分のスコアで判断します。
+- 各入力を3モデルで実行すると課金される呼び出しは3回になり、応答時間は最も遅いモデルに左右されます。誤答の損失が大きい場面で使います。
+- Claude Sonnet 5.5はtemperature、top_p、top_kを指定するとエラーを返し、Promptfooは認識した推論モデルではtemperatureを省きます。実際に使われた設定を記録してください。
+- マルチモデルテストは、同じプロンプトを2つ以上のAIモデル（GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flash）で実行し、フォーマット、冗長性、正確性、指示の遵守、トーンで出力を比較します。10〜20のテストケースと1/2/3スコアリングで、本番要件に最適なモデルを定量化します。80%未満のモデルは拒否し、プロンプトを修正してください。PromptQuorum（公開ベータ期間中は無料）で並列テスト、またはPromptfooでファイル設定自動化とCI/CD統合を使用します。
+- マルチモデルプロンプトテストは、同じプロンプトをGPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashなど2つ以上のAIモデルで実行し、フォーマット準拠、冗長性、正確性、指示の遵守などの品質基準で出力を比較する手法です。
+- 各モデルは異なるデータ分布と異なるRLHF設定で学習されており、冗長性、トーン、フォーマット準拠、指示の遵守に異なるデフォルトがあります。GPT-6.2 SolでクリーンなJSONオブジェクトを生成するプロンプトが、ClaudeではMarkdownの説明を生成する可能性があります。
+- PromptQuorumは選んだモデルにプロンプトを送り、回答を並べて表示します（パブリックベータ中は無料）。Promptfooは設定ファイル形式のオープンソースツールで、OpenAI、Anthropic、Google、ローカルモデルに対応します。Braintrustはデータセットに基づく評価を提供します。
+- 競合ではなく、自社の品質基準と用途で選びます。インフラで利用でき、レイテンシとコストの上限を満たすモデルをテストします。GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashは3社にまたがる出発点の一例です。
+- マルチモデルテストでハルシネーションを減らせますか？
+- 部分的には可能です。テストマトリクスで、対象分野で事実誤りが多いモデルが分かります。回答を比べると1つのモデルだけの主張を見つけられますが、複数モデルがそろって誤ることもあるため、重要な事実は情報源で確認してください。
+- テストケースの生成にはどのモデルを使うべきですか？
+- 十分な能力のあるモデルならどれでも下書きできます。大量に作るなら、Claude Haiku 5.5のような低価格で高速なモデルが実用的です。全ケースを人が確認し、実際の入力を加え、生成したモデルだけに採点させないでください。
+- 複数のプロバイダーにテストデータを送る前に何を確認すべきですか？
+- 追加した各社が入力を受け取ります。個人情報を除き、各APIのデータ利用と保存の条件を読み、個人情報保護法（APPI）上の委託や越境移転の扱いを確認してください。総務省・経済産業省の「AI事業者ガイドライン」も参考になります。Ollamaなどのローカルモデルならプロンプトは自分の端末内にとどまります。これは法的助言ではありません。
+- [複数モデルでのプロンプトテスト方法](/ja/prompt-engineering/how-to-test-prompts-across-models)
+- [プロンプト評価の指標](/ja/prompt-engineering/prompt-evaluation-metrics)
+- [プロンプトテスト・評価ツール](/ja/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust・PromptHub・Vellum・Promptfoo比較](/ja/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [プロンプト品質の評価方法](/ja/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/ja/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic：Claude Sonnet 5.5の概要
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo：Anthropicプロバイダーのドキュメント
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- 多模型提示词测试：比较GPT-6.2、Claude和Gemini的输出
+- 多模型提示词测试：GPT-6.2、Claude、Gemini比较
+- 多模型提示词测试：GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash输出为何不同，以及如何构建测试矩阵、对结果评分。
+- 多模型测试：GPT-6.2 Sol vs Claude vs Gemini。测试矩阵、评分、PromptQuorum + Promptfoo。
+- **多模型提示词测试是在2个或更多AI模型上运行相同提示词、比较输出质量、一致性和格式合规性的实践方法。** 在GPT-6.2 Sol上有效的提示词，可能在Claude Sonnet 5.5上产生不一致的格式，或在Gemini 3.8 Flash上产生冗长的回答。
+- 多模型提示词测试：比较GPT-6.2、Claude和Gemini的输出
+- 多模型测试在差异影响用户前揭示相同提示词在GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash上的行为差异。
+- PromptQuorum把一个提示词发送给所选模型，公开测试版期间免费。Promptfoo为托管和本地模型运行基于配置文件的测试套件。
+- **不同的训练数据分布：** GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash各自在不同数据上训练，使用不同的RLHF偏好进行调整。相同指令产生不同的默认输出。
+- **在多个模型上运行同一提示词时，建议分别评分5个维度：格式合规性、详细程度、事实准确性、指令遵守和语气。** 分开评分可让标准足够具体。
+- **格式合规性：** 输出是否符合要求的格式，例如JSON、Markdown表格或指定字段名？检查模型是否在前后添加说明文字或代码块。
+- **详细程度：** 同一提示词下，长度和细节可能不同。设定长度上限，记录哪些模型能遵守。
+- **事实准确性：** 错误率因领域和模型而异。向所有候选模型提同样的事实问题，并与已确认正确的参考集比较。
+- **指令遵守：** 嵌套指令和否定约束（不要包含X）的处理可能不同。请专门测试最难的指令模式。
+- **语气：** 默认语体可能因模型而异。如果语气重要，请将其单列为评分标准。
+- **只有能够重新运行并得到可比结果，对比才有意义。** 每次运行请记录：
+- **固定测试集：** 所有模型使用相同输入。去除个人信息后的真实用户输入，可能暴露编造示例看不出的问题。
+- **提示词版本：** 为每个版本编号，否则无法判断分数变化来自提示词还是模型。
+- **准确的模型ID和设置：** 记录ID（如claude-sonnet-5-5）、effort或推理级别以及输出上限。
+- **重复运行：** 对不稳定的用例多跑几次。单次输出只是一个样本。
+- **独立评分模型：** 如果用模型打分，请换一个与生成输出不同的模型（参见[Anthropic评测指南](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)），并人工抽查。
+- **模型变更时重跑：** 厂商发布或下线模型时，重新运行整套测试。
+- **两个工具分别承担多模型提示词测试中的两类任务：PromptQuorum用于同时分发和并排比较，Promptfoo用于基于配置文件的测试自动化。**
+- **PromptQuorum：** 输入一个提示词，选择模型，并排查看回答。公开测试版期间免费。适合：搭建自动化套件之前的快速人工对比和团队评审。
+- **Promptfoo：** 基于配置文件的开源工具。在YAML中定义提示词、测试用例和断言，支持OpenAI、Anthropic、Google以及通过Ollama运行的本地模型。运行promptfoo eval生成评分报告。适合：回归测试、CI和大型测试套件。
+- **用Promptfoo配置三个模型：** 执行npm install -g promptfoo安装。在promptfooconfig.yaml中填写提供商openai:gpt-6.2-sol、anthropic:messages:claude-sonnet-5-5和google:gemini-3.8-flash，加入提示词和至少5个带assert规则的测试用例，然后运行promptfoo eval。
+- GPT-6.2 Sol、Claude Sonnet 5.5与Gemini 3.8 Flash对比
+- 以下为各厂商标准API的公开价格（每100万token，截至2026年12月13日）。PromptQuorum尚未对这三个版本做过相互测试，因此表中只列出测试前可核实的信息。
+- 单个模型只是一个数据点，提示词可能在生产环境中失败。
+- 按模型修改提示词，测到的是改写效果，而不是模型行为。
+- 所有模型使用相同提示词；若某模型持续偏弱，则为所有模型统一修订。
+- 先定好标准（1=失败，2=部分，3=通过），并始终一致执行。
+- 例如按测试得分50%、成本25%、延迟25%加权。
+- 目标15至20个：60%典型、20%边缘、20%对抗。
+- **按任务类型拆分：** 没有模型在所有类别中胜出，例如一个擅长结构化输出，另一个擅长长文分析。把每类任务路由到得分最高的模型。
+- **共识方法：** PromptQuorum的Quorum分析对比多个模型的回答，显示一致与分歧之处。一致只是线索而非证明，有争议的说法请查证来源。
+- 如果没有模型超过最高分的80%，先修改提示词再选模型。薄弱的提示词在各模型上往往都表现不佳。
+- 如果JSON用例和分析用例的胜者不同，就按任务类型路由。依据自己的得分，而不是模型的一般口碑。
+- 每条输入跑三个模型就是三次计费调用，响应时间由最慢的模型决定。适合答错代价高的场景。
+- Claude Sonnet 5.5在设置temperature、top_p或top_k时会返回错误，Promptfoo对识别出的推理模型会省略temperature。请记录实际生效的设置。
+- 多模型提示词测试在GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash等2个或以上AI模型上运行相同提示词，并根据格式、冗长性、准确性、指令遵守和语气比较输出。使用10-20个测试用例和1/2/3评分标准构建测试矩阵，以定量依据选择最适合部署的模型。低于最高分数80%的模型应在选择前修复提示词。使用PromptQuorum（公开测试版期间免费）进行并排比较，或使用Promptfoo进行基于YAML配置的测试自动化和CI/CD集成。测试数据包含个人信息时，发送给任何提供商之前请先脱敏。
+- 多模型提示词测试是在GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash等两个或更多AI模型上运行相同提示词，并根据格式合规性、详细程度、事实准确性和指令遵守等定义标准比较输出的实践方法。
+- PromptQuorum把提示词发送给所选模型并并排显示回答，公开测试版期间免费。Promptfoo是基于配置文件的开源工具，支持OpenAI、Anthropic、Google和本地模型。Braintrust提供基于数据集的评测。
+- 应按自身质量标准和使用场景选择，而不是跟随竞争对手。测试基础设施支持且满足延迟和成本上限的模型。GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash是覆盖三家厂商的一种起步组合。
+- 部分可以。测试矩阵能显示哪些模型在你的领域事实错误更多。对比回答可发现只有某个模型提出的说法，但多个模型也可能一起出错，重要事实请查证来源。
+- 任何能力足够的模型都可以起草用例；要大量生成时，像Claude Haiku 5.5这样低价、快速的模型较实用。请逐条人工检查，加入真实输入，不要让生成用例的模型成为唯一评分者。
+- 每增加一个提供商，就多一方收到你的输入。请移除个人信息，阅读各API的数据使用和保留条款；在中国处理数据时，还要核查《个人信息保护法》和《数据安全法》下的告知同意与数据出境要求。通过Ollama等运行本地模型时，提示词留在本机。本文不构成法律建议。
+- [如何跨模型测试提示词](/zh/prompt-engineering/how-to-test-prompts-across-models)
+- [提示词评估指标](/zh/prompt-engineering/prompt-evaluation-metrics)
+- [提示词测试与评估工具](/zh/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust、PromptHub、Vellum与Promptfoo对比](/zh/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [如何评估提示词质量](/zh/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/zh/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic：Claude Sonnet 5.5概览
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- https://ai.google.dev/gemini-api/docs/pricing
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- 建议对格式、详细程度、准确性、指令遵守和语气这5个维度分别评分。
+- 用10至20个测试用例和1/2/3评分标准，让模型选择有量化依据。
+- 如果没有模型超过最高分的80%，先修改提示词，再选模型。
+- PromptQuorum公开测试版期间免费对比；Promptfoo用YAML配置运行测试套件并接入CI/CD。
+- 每增加一个提供商，测试输入就多发给一方：发送前先移除个人信息。
+- 准备一个用同样用例测试过的备用模型，以应对主模型API故障。
+- GPT-6.2 Sol、Claude Sonnet 5.5与Gemini 3.8 Flash对比
+- اختبار النماذج المتعددة للـ ⁨prompt⁩: مقارنة المخرجات عبر ⁨GPT-6.2⁩ و⁨Claude⁩ و⁨Gemini⁩
+- اختبار النماذج المتعددة: ⁨GPT-6.2⁩ و⁨Claude⁩ و⁨Gemini⁩
+- اختبار الـ prompt متعدد النماذج: لماذا تختلف مخرجات GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash، وكيف تبني مصفوفة اختبار.
+- اختبار الـ ⁨prompt⁩ متعدد النماذج: ⁨GPT-6.2 Sol⁩ مقابل ⁨Claude⁩ مقابل ⁨Gemini⁩. مصفوفة الاختبار والتقييم و⁨PromptQuorum + Promptfoo⁩.
+- **اختبار الـ prompt متعدد النماذج هو ممارسة تشغيل الـ prompt ذاته على نموذجَين أو أكثر من نماذج الذكاء الاصطناعي لمقارنة جودة المخرجات واتساقها والامتثال للتنسيق.** قد ينتج prompt يعمل على GPT-6.2 Sol تنسيقًا غير متسق على Claude Sonnet 5.5 أو إجابات مطولة على Gemini 3.8 Flash — يكشف الاختبار النموذج
+- لكل نموذج إعدادات افتراضية مختلفة للإسهاب والتنسيق واتباع التعليمات — prompt يعمل على GPT-6.2 Sol قد يفشل على Claude أو Gemini
+- اختبر على نموذجَين على الأقل، ويُفضَّل 3 أو أكثر (GPT-6.2 Sol، Claude Sonnet 5.5، Gemini 3.8 Flash) قبل النشر في بيئة الإنتاج
+- PromptQuorum يقارن الإجابات جنبًا إلى جنب، مجانًا خلال المرحلة التجريبية العامة؛ Promptfoo يؤتمت الاختبار بملف ضبط ويتكامل مع CI/CD
+- كيف تجعل الاختبارات قابلة للتكرار
+- مقارنة GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash
+- الأخطاء الشائعة في اختبار النماذج المتعددة
+- اختبار النماذج المتعددة للـ prompt: مقارنة المخرجات عبر GPT-6.2 وClaude وGemini
+- يكشف اختبار النماذج المتعددة كيف يتصرف الـ prompt ذاته على GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash قبل أن تصل الفروق إلى المستخدمين.
+- يرسل PromptQuorum الـ prompt إلى النماذج التي تختارها وهو مجاني خلال الإصدار التجريبي العام. ويشغّل Promptfoo مجموعات اختبار قائمة على ملفات ضبط للنماذج المستضافة والمحلية.
+- **اختبار الـ prompts عبر نماذج متعددة ضروري لأن لكل نموذج توزيع تدريب مختلف يُنتج إعدادات افتراضية متباينة للإسهاب والتنسيق واتباع التعليمات.** prompt يُعيد بشكل موثوق كائن JSON نظيفًا على GPT-6.2 Sol قد يُعيد شرحًا بصيغة markdown مع JSON مضمّن على Claude Sonnet 5.5 — مما يُعطّل التحليل اللاحق.
+- **توزيعات تدريب مختلفة:** تم تدريب GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash على بيانات مختلفة وضُبطت بتفضيلات RLHF متباينة. التعليمة ذاتها تُنتج إعدادات افتراضية مختلفة. لا يمكنك افتراض أن prompt يعمل على نموذج واحد سينتقل بسلاسة إلى نموذج آخر.
+- **يُستحسن تقييم خمسة أبعاد كلًّا على حدة عند تشغيل prompt واحد على عدة نماذج: الالتزام بالتنسيق، والإسهاب، ودقة المعلومات، واتباع التعليمات، والنبرة.** بذلك تبقى معايير التقييم محددة بما يكفي.
+- **الالتزام بالتنسيق:** هل تتبع المخرجات التنسيق المطلوب مثل JSON أو جدول markdown أو أسماء حقول محددة؟ تحقّق مما إذا كان النموذج يضيف نصًا أو كتل شيفرة حوله.
+- **الإسهاب:** قد يختلف الطول ومستوى التفصيل مع الـ prompt ذاته. حدد حدًا للطول وسجّل النماذج التي تلتزم به.
+- **دقة المعلومات:** تختلف معدلات الخطأ حسب المجال والنموذج. اطرح الأسئلة الواقعية نفسها على كل المرشحين وقارنها بمرجع تعرف أنه صحيح.
+- **اتباع التعليمات:** قد تُعالَج التعليمات المتداخلة والقيود السلبية (لا تُدرج X) بطرق مختلفة. اختبر أصعب أنماطك صراحةً.
+- **النبرة:** قد يختلف الأسلوب الافتراضي بين النماذج. إذا كانت النبرة مهمة فقيّمها معيارًا مستقلًا.
+- **مصفوفة اختبار متعدد النماذج هي شبكة منظمة: الصفوف هي حالات الاختبار (10–20)، والأعمدة هي النماذج (GPT-6.2 Sol، Claude Sonnet 5.5، Gemini 3.8 Flash، واختياريًا نموذج محلي)، وكل خلية تحتوي على درجة 1 أو 2 أو 3.** يمنحك تجميع البيانات حسب النموذج ونوع حالة الاختبار أساسًا كميًا لاختيار النموذج.
+- كيف تجعل الاختبارات قابلة للتكرار
+- **لا تفيد المقارنة إلا إذا استطعت إعادتها والحصول على نتيجة قابلة للمقارنة.** سجّل في كل تشغيل ما يلي:
+- **مجموعة اختبار ثابتة:** استخدم المدخلات نفسها لكل النماذج. مدخلات المستخدمين الحقيقية بعد حذف البيانات الشخصية قد تكشف أخطاء لا تظهر في الأمثلة المصطنعة.
+- **إصدارات الـ prompt:** رقّم كل إصدار، وإلا فلن تعرف إن تغيّرت الدرجة بسبب الـ prompt أم النموذج.
+- **معرّف النموذج والإعدادات بدقة:** دوّن المعرّف مثل claude-sonnet-5-5 ومستوى الجهد أو الاستدلال وحد المخرجات.
+- **تشغيل متكرر:** كرّر الحالات غير المستقرة عدة مرات، فالمخرج الواحد عينة واحدة.
+- **مُقيِّم منفصل:** إذا قيّم نموذج المخرجات فاختر نموذجًا غير الذي أنتجها، كما يقترح [دليل التقييم من Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)، وراجع بعض الدرجات يدويًا.
+- **أعد التشغيل عند تغيّر النماذج:** كرّر المجموعة حين يطلق مزوّد نموذجًا أو يوقفه.
+- **أداتان تؤديان مهمتين مختلفتين في اختبار الـ prompt متعدد النماذج: PromptQuorum للإرسال المتزامن والمقارنة الجانبية، وPromptfoo لأتمتة مجموعات الاختبار القائمة على ملفات الضبط.**
+- **PromptQuorum:** أدخل prompt واحدًا واختر النماذج واقرأ الإجابات جنبًا إلى جنب. مجاني خلال الإصدار التجريبي العام. مناسب لـ: المقارنة اليدوية السريعة ومراجعة الفريق قبل بناء مجموعة اختبار آلية.
+- **Promptfoo:** أداة مفتوحة المصدر تعمل بملف ضبط. تعرّف فيه بصيغة YAML الـ prompts وحالات الاختبار وقواعد التحقق، وتدعم OpenAI وAnthropic وGoogle والنماذج المحلية عبر Ollama. الأمر promptfoo eval يُنتج تقريرًا مُقيَّمًا. مناسبة لـ: اختبار الانحدار وCI والمجموعات الكبيرة.
+- **إعداد ثلاثة نماذج في Promptfoo:** ثبّت الأداة عبر npm install -g promptfoo. في الملف promptfooconfig.yaml أضف المزوّدين openai:gpt-6.2-sol وanthropic:messages:claude-sonnet-5-5 وgoogle:gemini-3.8-flash، ثم الـ prompts وخمس حالات اختبار على الأقل مع قواعد assert، وشغّل promptfoo eval.
+- مقارنة GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash
+- الأسعار المعلنة لواجهة API القياسية لدى كل مزوّد لكل مليون token حتى 13 ديسمبر 2026. لم يختبر PromptQuorum هذه الإصدارات الثلاثة بعضها مقابل بعض، لذا يعرض الجدول ما يمكنك التحقق منه قبل الاختبار.
+- اختبر على نموذجَين على الأقل، ويُفضَّل 3.
+- **التقسيم حسب نوع المهمة:** لا يفوز نموذج واحد في كل الفئات، فقد يتقدم أحدها في المخرجات المنظمة وآخر في التحليل المطوّل. وجّه كل نوع مهمة إلى النموذج الأعلى درجة فيه.
+- **نهج التوافق:** يقارن تحليل Quorum في PromptQuorum إجابات عدة نماذج ويُظهر مواضع الاتفاق والاختلاف. الاتفاق مؤشر لا دليل، فتحقّق من الادعاءات المختلف عليها من مصدر.
+- إذا لم يتجاوز أي نموذج 80% من الدرجة القصوى الممكنة فأصلح الـ prompt قبل اختيار النموذج. الـ prompt الضعيف يضعف أداؤه عادةً على كل النماذج.
+- إذا فاز نموذج في حالات JSON وآخر في حالات التحليل فوجّه حسب نوع المهمة. اعتمد على درجاتك لا على السمعة العامة للنموذج.
+- تشغيل كل مدخل على ثلاثة نماذج يعني ثلاثة استدعاءات مدفوعة، ويحدد أبطؤها زمن الاستجابة. استخدمه حيث تكون الإجابة الخاطئة مكلفة.
+- ليست كل النماذج تقبل درجة الحرارة
+- يُعيد Claude Sonnet 5.5 خطأً عند ضبط temperature أو top_p أو top_k، ويحذف Promptfoo قيمة temperature لنماذج الاستدلال التي يتعرف عليها. سجّل الإعدادات المستخدمة فعليًا.
+- يُشغّل اختبار الـ prompt متعدد النماذج الـ prompt ذاته على نموذجَين أو أكثر (GPT-6.2 Sol، Claude Sonnet 5.5، Gemini 3.8 Flash) ويقارن المخرجات وفق معايير جودة محددة للكشف عن التباين في التنسيق والإسهاب والدقة واتباع التعليمات والنبرة. ابنِ مصفوفة اختبار من 10–20 حالة ونظام تقييم 1/2/3 لتحديد النموذج
+- اختبار الـ prompt متعدد النماذج هو ممارسة تشغيل الـ prompt ذاته على نموذجَين أو أكثر من نماذج الذكاء الاصطناعي — مثل GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash — ومقارنة المخرجات وفق معايير جودة محددة كالامتثال للتنسيق والإسهاب والدقة واتباع التعليمات.
+- يُدرَّب كل نموذج على توزيعات بيانات مختلفة بتفضيلات RLHF متباينة، مما يعني أن لكل منها إعدادات افتراضية مختلفة للإسهاب والنبرة والامتثال للتنسيق واتباع التعليمات. prompt يُنتج كائن JSON موجزًا على GPT-6.2 Sol قد يُنتج شرحًا بصيغة markdown مع JSON مضمّن على Claude، وفقرة مطولة مع JSON مدفون بداخلها ع
+- يرسل PromptQuorum الـ prompt إلى النماذج المختارة ويعرض الإجابات جنبًا إلى جنب، مجانًا خلال الإصدار التجريبي العام. Promptfoo أداة مفتوحة المصدر تعمل بملف ضبط وتدعم OpenAI وAnthropic وGoogle والنماذج المحلية. ويوفر Braintrust تقييمًا قائمًا على مجموعات البيانات.
+- اختر النماذج وفق معايير الجودة وحالة الاستخدام لا وفق ما يستخدمه المنافسون. اختبر ما تدعمه بنيتك التحتية ويلتزم بحدود زمن الاستجابة والتكلفة. تمثل GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash نقطة بداية ممكنة من ثلاثة مزوّدين.
+- جزئيًا. تُظهر مصفوفة الاختبار أي النماذج يرتكب أخطاء واقعية أكثر في مجالك. وقد تكشف مقارنة الإجابات ادعاءً ينفرد به نموذج، لكن عدة نماذج قد تخطئ معًا، فتحقّق من الحقائق المهمة من مصدر.
+- أي نموذج أستخدم لتوليد حالات الاختبار؟
+- يستطيع أي نموذج قادر صياغة الحالات؛ ولإنتاج عدد كبير يُعد نموذج سريع ومنخفض السعر مثل Claude Haiku 5.5 خيارًا عمليًا. راجع كل حالة يدويًا وأضف مدخلات حقيقية، ولا تجعل النموذج الذي كتبها المقيِّم الوحيد.
+- ما الذي يجب التحقق منه قبل إرسال بيانات الاختبار إلى عدة مزوّدين؟
+- يستلم كل مزوّد تضيفه مدخلاتك. احذف البيانات الشخصية، واقرأ شروط استخدام البيانات والاحتفاظ بها لكل API، وتحقق من متطلبات أنظمة حماية البيانات المطبقة عليك، مثل نظام حماية البيانات الشخصية السعودي، ومنها نقل البيانات خارج البلد. النموذج المحلي، عبر Ollama مثلًا، يُبقي الـ prompts على جهازك. هذا ليس ا
+- [كيفية اختبار الـ prompts عبر نماذج متعددة](/ar/prompt-engineering/how-to-test-prompts-across-models)
+- [مقاييس تقييم الـ prompt](/ar/prompt-engineering/prompt-evaluation-metrics)
+- [أدوات اختبار الـ prompts وتقييمها](/ar/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [مقارنة Braintrust وPromptHub وVellum وPromptfoo](/ar/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [كيف تقيّم جودة الـ prompt](/ar/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/ar/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: نظرة على Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: توثيق مزوّد Anthropic
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: معايير النجاح وبناء التقييمات
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- 멀티모델 프롬프트 테스트: GPT-6.2, Claude, Gemini 출력 비교
+- 멀티모델 프롬프트 테스트: GPT-6.2, Claude, Gemini 비교
+- 멀티모델 프롬프트 테스트: GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash의 출력이 다른 이유와 테스트 매트릭스 구축 방법을 안내합니다.
+- 멀티모델 테스트: GPT-6.2 Sol vs Claude vs Gemini. 테스트 매트릭스, 채점, PromptQuorum + Promptfoo.
+- **멀티모델 프롬프트 테스트란 동일한 프롬프트를 2개 이상의 AI 모델에서 실행하여 출력 품질, 일관성, 서식 준수를 비교하는 방법입니다.** GPT-6.2 Sol에서 작동하는 프롬프트가 Claude Sonnet 5.5에서는 일관성 없는 서식을 생성하거나, Gemini 3.8 Flash에서는 장황한 응답을 생성할 수 있습니다. 테스트를 통해 품질 기준에 가장 적합한 모델을 파악할 수 있습니다.
+- 모든 모델은 상세도, 서식, 지시 준수에 대한 기본값이 다릅니다. GPT-6.2 Sol에서 작동하는 프롬프트가 Claude나 Gemini에서는 실패할 수 있습니다.
+- 프로덕션 배포 전 최소 2개 모델, 이상적으로는 3개 이상(GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash)에서 테스트하십시오.
+- PromptQuorum은 나란히 비교 기능을 제공하며 공개 베타 기간에는 무료입니다. Promptfoo는 구성 파일 기반 테스트를 자동화하고 CI/CD와 통합됩니다.
+- GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash 비교
+- 멀티모델 프롬프트 테스트: GPT-6.2, Claude, Gemini 출력 비교
+- 멀티모델 테스트는 동일한 프롬프트가 GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash에서 어떻게 동작하는지 사용자에게 도달하기 전에 파악하게 해줍니다.
+- PromptQuorum은 선택한 모델에 프롬프트를 보내며 공개 베타 기간에는 무료입니다. Promptfoo는 호스팅 및 로컬 모델용 구성 파일 기반 테스트 스위트를 실행합니다.
+- **여러 모델에서 프롬프트를 테스트하는 것이 필요한 이유는 각 모델이 다른 학습 데이터 분포를 가지고 있어 상세도, 서식, 지시 준수에 대한 기본값이 달라지기 때문입니다.** GPT-6.2 Sol에서 깔끔한 JSON 객체를 안정적으로 반환하는 프롬프트가 Claude Sonnet 5.5에서는 JSON이 포함된 마크다운 설명을 반환하여 후속 파싱을 중단시킬 수 있습니다.
+- **다른 학습 데이터 분포:** GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash는 각각 다른 데이터로 학습되었고 다른 RLHF 설정으로 조정되었습니다. 동일한 지시가 다른 기본 출력을 생성합니다. 한 모델에서 작동하는 프롬프트가 다른 모델로 깔끔하게 이전될 것이라고 가정할 수 없습니다.
+- **하나의 프롬프트를 여러 모델에서 실행할 때는 서식 준수, 상세도, 사실 정확성, 지시 준수, 어조의 다섯 가지를 따로 채점하는 것이 좋습니다.** 그래야 채점 기준이 충분히 구체적으로 유지됩니다.
+- **서식 준수:** JSON, 마크다운 표, 지정한 필드명 등 요청한 형식을 따릅니까? 앞뒤에 설명문이나 코드 블록을 덧붙이는지 확인하십시오.
+- **상세도:** 같은 프롬프트에서도 길이와 세부 수준이 달라질 수 있습니다. 길이 제한을 정하고 어떤 모델이 지키는지 기록하십시오.
+- **사실 정확성:** 오류 비율은 분야와 모델에 따라 다릅니다. 모든 후보에 같은 사실 질문을 하고 검증된 참조 자료와 비교하십시오.
+- **지시 준수:** 중첩 지시와 부정 제약(X를 포함하지 말 것)은 처리 방식이 다를 수 있습니다. 가장 어려운 패턴을 직접 테스트하십시오.
+- **어조:** 기본 문체는 모델마다 다를 수 있습니다. 어조가 중요하면 별도 기준으로 채점하십시오.
+- **멀티모델 테스트 매트릭스는 구조화된 그리드입니다: 행은 테스트 케이스(10~20개), 열은 모델(GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash, 선택적으로 로컬 모델), 각 셀에는 1, 2, 3 중 하나의 점수가 포함됩니다.** 모델별 및 테스트 케이스 유형별로 집계하면 모델 선택의 정량적 근거를 얻을 수 있습니다.
+- **비교는 다시 실행해 비교 가능한 결과를 얻을 수 있어야 쓸모가 있습니다.** 실행할 때마다 다음을 기록하십시오.
+- **고정된 테스트 세트:** 모든 모델에 같은 입력을 사용합니다. 개인정보를 제거한 실제 사용자 입력은 지어낸 예시에서 보이지 않는 실패를 드러낼 수 있습니다.
+- **프롬프트 버전 관리:** 버전마다 번호를 붙입니다. 그렇지 않으면 점수 변화가 프롬프트 때문인지 모델 때문인지 알 수 없습니다.
+- **정확한 모델 ID와 설정:** claude-sonnet-5-5 같은 ID, effort 또는 추론 수준, 출력 한도를 남깁니다.
+- **반복 실행:** 결과가 불안정한 케이스는 여러 번 실행합니다. 출력 하나는 표본 하나일 뿐입니다.
+- **별도의 채점 모델:** 모델이 채점한다면 [Anthropic 평가 가이드](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)의 제안대로 출력을 만든 모델과 다른 모델을 쓰고 일부는 사람이 확인합니다.
+- **모델 변경 시 재실행:** 공급사가 모델을 출시하거나 종료하면 테스트를 다시 돌립니다.
+- **두 가지 도구가 멀티모델 프롬프트 테스트의 서로 다른 두 작업을 맡습니다: 동시 전송 및 나란히 비교를 위한 PromptQuorum, 구성 파일 기반 테스트 스위트 자동화를 위한 Promptfoo.**
+- **PromptQuorum:** 프롬프트 하나를 입력하고 모델을 선택하면 답변을 나란히 볼 수 있습니다. 공개 베타 기간에는 무료입니다. 적합한 용도: 자동화 전의 빠른 수동 비교와 팀 검토.
+- **Promptfoo:** 구성 파일로 동작하는 오픈소스 도구입니다. YAML에 프롬프트, 테스트 케이스, assert 규칙을 정의하며 OpenAI, Anthropic, Google, Ollama 기반 로컬 모델을 지원합니다. promptfoo eval로 채점 보고서를 만듭니다. 적합한 용도: 회귀 테스트, CI, 대규모 테스트 스위트.
+- **Promptfoo에 세 모델 설정:** npm install -g promptfoo로 설치한 뒤 promptfooconfig.yaml에 openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5, google:gemini-3.8-flash 프로바이더를 지정하고, 프롬프트와 assert 규칙이 있는 테스트 케이스 5개 이상을 추가한 다음 promptfoo eval을 실행합니다.
+- GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash 비교
+- 각 공급사의 표준 API 정가(100만 토큰당, 2026년 12월 13일 기준)입니다. PromptQuorum은 이 세 버전을 서로 비교 테스트하지 않았으므로, 표에는 테스트 전에 확인할 수 있는 정보만 담았습니다.
+- 최소 2개 모델, 이상적으로는 3개에서 테스트하십시오.
+- **작업 유형별 분할:** 모든 범주에서 이기는 모델이 없는 경우입니다. 예를 들어 한 모델은 구조화 출력, 다른 모델은 장문 분석에서 앞설 수 있습니다. 유형별로 점수가 가장 높은 모델에 배정하십시오.
+- **합의 접근법:** PromptQuorum의 Quorum 분석은 여러 모델의 답변을 비교해 일치점과 차이점을 보여줍니다. 일치는 단서일 뿐 증명이 아니므로 논쟁이 되는 주장은 출처로 확인하십시오.
+- 어떤 모델도 최대 점수의 80%를 넘지 못하면 모델을 고르기 전에 프롬프트를 수정하십시오. 약한 프롬프트는 대개 모든 모델에서 성과가 낮습니다.
+- JSON 케이스와 분석 케이스의 승자가 다르면 작업 유형별로 배정하십시오. 모델의 일반적인 평판이 아니라 자신의 점수로 판단하십시오.
+- 모든 입력을 세 모델에서 실행하면 과금 호출이 세 번이고, 응답 시간은 가장 느린 모델이 정합니다. 오답의 대가가 큰 경우에 사용하십시오.
+- Claude Sonnet 5.5는 temperature, top_p, top_k를 지정하면 오류를 반환하고, Promptfoo는 인식한 추론 모델에서 temperature를 생략합니다. 실제 적용된 설정을 기록하십시오.
+- 멀티모델 프롬프트 테스트는 동일한 프롬프트를 2개 이상의 AI 모델(GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash)에서 실행하고 서식, 상세도, 정확성, 지시 준수, 어조에 따라 출력이 어떻게 달라지는지 파악하기 위해 정의된 품질 기준으로 출력을 비교합니다. 10~20개 테스트 케이스와 1/2/3 채점 기준이 있는 테스트 매트릭스를 구축하여 어떤 모델이 프로덕션 품질 요건에 가장 적합한지 정량화하십시오. 80% 미만인 모델은 거부하고 프롬프트를 수정하십시오. 동시 테스트에는 PromptQuo
+- 멀티모델 프롬프트 테스트는 GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash와 같은 두 개 이상의 AI 모델에서 동일한 프롬프트를 실행하고, 서식 준수, 상세도, 정확성, 지시 준수와 같은 정의된 품질 기준으로 출력을 비교하는 방법입니다.
+- 각 모델은 다른 데이터 분포와 다른 RLHF 설정으로 학습되었기 때문에, 상세도, 어조, 서식 준수, 지시 준수에 대한 기본값이 다릅니다. GPT-6.2 Sol에서 간결한 JSON 객체를 생성하는 프롬프트가 Claude에서는 JSON이 포함된 마크다운 설명을, Gemini에서는 JSON이 내부에 묻혀 있는 장황한 단락을 생성할 수 있습니다.
+- PromptQuorum은 선택한 모델에 프롬프트를 보내 답변을 나란히 보여주며 공개 베타 기간에는 무료입니다. Promptfoo는 구성 파일 기반 오픈소스 도구로 OpenAI, Anthropic, Google, 로컬 모델을 지원합니다. Braintrust는 데이터셋 기반 평가를 제공합니다.
+- 경쟁사가 아니라 품질 기준과 사용 사례에 맞춰 고르십시오. 인프라에서 지원되고 지연 시간·비용 한도를 충족하는 모델을 테스트합니다. GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash는 세 공급사를 아우르는 시작 조합의 한 예입니다.
+- 부분적으로 가능합니다. 테스트 매트릭스로 해당 분야에서 사실 오류가 더 많은 모델을 알 수 있습니다. 답변을 비교하면 한 모델만 내놓는 주장을 찾을 수 있지만 여러 모델이 함께 틀릴 수도 있으므로 중요한 사실은 출처로 확인하십시오.
+- 테스트 케이스는 어떤 모델로 생성해야 합니까?
+- 충분한 성능의 모델이면 초안을 만들 수 있습니다. 대량 생성에는 Claude Haiku 5.5처럼 저렴하고 빠른 모델이 실용적입니다. 모든 케이스를 직접 검토하고 실제 입력을 추가하며, 케이스를 만든 모델만 채점자로 두지 마십시오.
+- 여러 제공업체에 테스트 데이터를 보내기 전에 무엇을 확인해야 합니까?
+- 제공업체를 추가할 때마다 입력을 받는 곳이 늘어납니다. 개인정보를 제거하고 각 API의 데이터 이용·보관 조건을 읽은 뒤, 개인정보 보호법(PIPA)상 처리 위탁과 국외 이전 요건을 확인하십시오. Ollama 등으로 실행하는 로컬 모델은 프롬프트가 내 컴퓨터에 남습니다. 이는 법률 자문이 아닙니다.
+- [여러 모델에서 프롬프트 테스트하는 방법](/ko/prompt-engineering/how-to-test-prompts-across-models)
+- [프롬프트 평가 지표](/ko/prompt-engineering/prompt-evaluation-metrics)
+- [프롬프트 테스트·평가 도구](/ko/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum, Promptfoo 비교](/ko/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [프롬프트 품질 평가 방법](/ko/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/ko/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: Claude Sonnet 5.5 개요
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: Anthropic 프로바이더 문서
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+
+## 2026-12-13 (vs origin/main)
+- Multi-Model Prompt Testing: Compare Outputs Across GPT-6.2, Claude, and Gemini
+- Multi-Model Prompt Testing: Compare GPT-6.2, Claude, Gemini
+- Multi-model prompt testing: why outputs differ on GPT-6.2 Sol, Claude Sonnet 5.5 and Gemini 3.8 Flash. Build a test matrix and score the results.
+- Multi-model prompt testing: GPT-6.2 Sol vs Claude vs Gemini. Test matrix, scoring, PromptQuorum + Promptfoo — how outputs diverge and why it matters.
+- **Multi-model prompt testing is the practice of running the same prompt on 2 or more AI models to compare output quality, consistency, and format compliance.** A prompt that works on GPT-6.2 Sol may produce inconsistent formatting on Claude Sonnet 5.5 or verbose responses on Gemini 3.8 Flash — testi
+- Models can differ in their defaults for verbosity, format, and instruction-following — a prompt that works on GPT-6.2 Sol may break on Claude or Gemini
+- Test on minimum 2 models, ideally 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) before deploying to production
+- PromptQuorum compares answers side by side, free during the public beta; Promptfoo automates config-file testing and integrates with CI/CD
+- How to Make Test Runs Repeatable
+- GPT-6.2 Sol vs Claude Sonnet 5.5 vs Gemini 3.8 Flash
+- Common Mistakes in Multi-Model Testing
+- Multi-Model Prompt Testing: Compare Outputs Across GPT-6.2, Claude, and Gemini
+- Multi-model prompt testing reveals how the same prompt behaves across GPT-6.2 Sol, Claude Sonnet 5.5, and Gemini 3.8 Flash before those differences reach users.
+- PromptQuorum sends one prompt to the models you select and is free during the public beta. Promptfoo runs config-file test suites for hosted and local models.
+- **Testing prompts across multiple models is necessary because each model has a different training distribution, which produces different defaults for verbosity, format, and instruction-following.** A prompt that reliably returns a clean JSON object on GPT-6.2 Sol may return a markdown explanation wi
+- **Different training distributions:** GPT-6.2 Sol, Claude Sonnet 5.5, and Gemini 3.8 Flash were each trained on different data and tuned with different RLHF preferences. The same instruction produces different defaults. You cannot assume a prompt that works on one model will transfer cleanly to anot
+- **Cost optimization:** A model costing 30% less per token may achieve 95% of the quality on your specific task. You will not know unless you test. Multi-model testing surfaces the cases where a cheaper model meets your threshold and where it falls short.
+- **Five output dimensions are worth scoring separately when you run one prompt on several models: format compliance, verbosity, fact accuracy, instruction-following and tone.** Scoring each one on its own keeps the criteria specific enough to be useful.
+- **Format compliance:** Does the output follow the requested format, such as JSON, a markdown table or specific field names? Check whether a model adds prose or code fences around it.
+- **Verbosity:** Length and level of detail can differ on an identical prompt. State a length limit and record which models keep it.
+- **Fact accuracy:** Error rates vary by domain and by model. Run the same factual prompts on every candidate and compare with a reference set you know is correct.
+- **Instruction-following:** Nested instructions and negative constraints (do not include X) can be handled differently. Test your hardest instruction patterns explicitly.
+- **Tone:** The default register can differ between models. If tone matters, score it as its own criterion.
+- **A multi-model test matrix is a structured grid: rows are test cases (10–20), columns are models (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash, optionally a local model), and each cell contains a score of 1, 2, or 3.** Aggregating by model and by test case type gives you a quantitative basis fo
+- How to Make Test Runs Repeatable
+- **A comparison is only useful if you can run it again and get a comparable result.** Record these for every run:
+- **Fixed test set:** Use the same inputs for every model. Real user inputs, with personal data removed, can show failures that invented examples miss.
+- **Versioned prompt:** Number each prompt version. Otherwise you cannot tell whether a score moved because of the prompt or the model.
+- **Exact model ID and settings:** Note the ID, for example claude-sonnet-5-5, the effort or reasoning level and the output limit.
+- **Repeated runs:** Run unstable cases several times. One output is one sample.
+- **Separate grader:** If a model grades the outputs, use a different model from the one that wrote them, as [Anthropic\'s evaluation guide](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) suggests, and spot-check grades by hand.
+- **Rerun on model changes:** Repeat the suite when a vendor releases or retires a model.
+- **Two tools cover two different jobs in multi-model prompt testing: PromptQuorum for simultaneous dispatch and side-by-side comparison, and Promptfoo for config-file-based test suite automation.**
+- **PromptQuorum:** Enter one prompt, pick the models and read the answers side by side. Free during the public beta. Best for: quick manual comparison and team review before you build an automated suite.
+- **Promptfoo:** Open-source tool driven by a config file. Define prompts, test cases and assertions in YAML; it supports OpenAI, Anthropic, Google and local models through Ollama. Run promptfoo eval to get a scored report. Best for: regression testing, CI and large test suites.
+- **A three-model Promptfoo setup:** Install with npm install -g promptfoo. In promptfooconfig.yaml, list the providers openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 and google:gemini-3.8-flash, add your prompts and at least 5 test cases with assert rules, then run promptfoo eval.
+- GPT-6.2 Sol vs Claude Sonnet 5.5 vs Gemini 3.8 Flash
+- These are the vendors\' standard API list prices per 1 million tokens, price date 13 December 2026. PromptQuorum has not benchmarked these three versions against each other, so the table covers what you can verify before testing.
+- From 1 Jan 2027 (in / out)
+- Test on minimum 2 models, ideally 3.
+- **Split by task type:** No single model wins across all test case categories, for example one leads on structured output and another on long-form analysis. Route each task type to the model that scored best on it.
+- **Use a consensus approach:** Quorum analysis in PromptQuorum compares answers from several models and shows where they agree or differ. Agreement is a signal, not proof, so check disputed claims against a source.
+- If no model scores above 80% of the maximum possible score on your test matrix, fix the prompt before choosing the model. A weak prompt tends to underperform on every model.
+- If one model wins your JSON cases and another wins your analysis cases, route by task type. Decide from your own scores, not from a model\'s general reputation.
+- Running every input on three models means three billed calls, and the slowest model sets the response time. Use it where a wrong answer is expensive.
+- Not Every Model Accepts a Temperature Setting
+- Claude Sonnet 5.5 returns an error if temperature, top_p or top_k is set, and Promptfoo omits temperature for recognized reasoning models. Record the settings each model actually used.
+- Multi-model prompt testing runs the same prompt on 2 or more AI models (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) and compares outputs on defined quality criteria to reveal how outputs diverge by format, verbosity, accuracy, instruction-following, and tone. Build a test matrix with 10–20 tes
+- Multi-model prompt testing is the practice of running the same prompt on two or more AI models — such as GPT-6.2 Sol, Claude Sonnet 5.5, and Gemini 3.8 Flash — and comparing outputs on defined quality criteria like format compliance, verbosity, accuracy, and instruction-following.
+- Each model is trained on different data distributions with different RLHF preferences, which means they have different defaults for verbosity, tone, format compliance, and instruction-following. A prompt that produces a concise JSON object on GPT-6.2 Sol may produce a markdown explanation with embed
+- PromptQuorum sends one prompt to the models you select and shows the answers side by side, free during the public beta. Promptfoo is an open-source, config-file-based tool that supports OpenAI, Anthropic, Google and local models. Braintrust offers dataset-driven evaluation with scoring workflows.
+- Choose models by your quality criteria and use case, not by what competitors use. Test models that your infrastructure supports and that meet your latency and cost limits. GPT-6.2 Sol, Claude Sonnet 5.5 and Gemini 3.8 Flash are one starting set across three vendors.
+- Partly. A test matrix shows which models make more factual errors on your domain. Comparing several answers can expose a claim that only one model makes, but models can agree on a wrong answer, so verify important facts against a source. Each extra model adds cost.
+- Which model should I use to generate test cases?
+- Any capable model can draft test cases; a low-priced, fast model such as Claude Haiku 5.5 is a practical choice for volume. Review every case by hand, add real user inputs, and do not let the model that wrote the cases be the only grader of the results.
+- What should I check before sending test data to several providers?
+- Every added provider receives your test inputs. Remove personal data, read each provider\'s API data-use and retention terms, and check whether you need a data processing agreement where you operate. A local model, for example through Ollama, keeps the prompts on your own machine. This is not legal 
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: Claude Sonnet 5.5 overview
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google: Gemini API pricing
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: Anthropic provider documentation
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: Define success criteria and build evaluations
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- Multi-Modell-Prompt-Testing: Ausgaben über GPT-6.2, Claude und Gemini vergleichen
+- Multi-Modell-Tests: GPT-6.2, Claude, Gemini
+- Multi-Modell-Prompt-Tests: Warum Ausgaben bei GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash abweichen. Testmatrix aufbauen und Ergebnisse bewerten.
+- Multi-Modell-Prompt-Testing: GPT-6.2 Sol vs. Claude vs. Gemini. Testmatrix, Scoring, PromptQuorum + Promptfoo.
+- **Multi-Modell-Prompt-Testing bezeichnet die Praxis, denselben Prompt auf 2 oder mehr KI-Modellen auszuführen, um Ausgabequalität, Konsistenz und Formatkonformität zu vergleichen.** Ein Prompt, der auf GPT-6.2 Sol funktioniert, kann bei Claude Sonnet 5.5 inkonsistente Formatierung oder bei Gemini 3.
+- Modelle können sich in ihren Standards unterscheiden bei Ausführlichkeit, Format und Anweisungsbefolgung — ein Prompt, der auf GPT-6.2 Sol funktioniert, kann auf Claude oder Gemini fehlschlagen
+- Testen Sie mindestens auf 2 Modellen, idealerweise auf 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash), bevor Sie in Produktion gehen
+- PromptQuorum vergleicht Antworten nebeneinander, während der öffentlichen Beta kostenlos; Promptfoo automatisiert config-datei-basiertes Testing und integriert sich in CI/CD
+- So werden Testläufe wiederholbar
+- GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash im Vergleich
+- Häufige Fehler beim Multi-Modell-Testing
+- Multi-Modell-Prompt-Testing: Ausgaben über GPT-6.2, Claude und Gemini vergleichen
+- Multi-Modell-Prompt-Testing zeigt, wie sich derselbe Prompt bei GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash verhält, bevor Unterschiede Nutzer erreichen.
+- PromptQuorum sendet einen Prompt an die gewählten Modelle und ist während der öffentlichen Beta kostenlos. Promptfoo führt konfigurationsbasierte Testsuiten für gehostete und lokale Modelle aus.
+- **Unterschiedliche Trainingsverteilungen:** GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash wurden auf unterschiedlichen Daten trainiert und mit unterschiedlichen RLHF-Präferenzen abgestimmt. Dieselbe Anweisung erzeugt unterschiedliche Standardausgaben.
+- **Fünf Ausgabedimensionen sollten Sie getrennt bewerten, wenn derselbe Prompt auf mehreren Modellen läuft: Formatkonformität, Ausführlichkeit, Faktengenauigkeit, Anweisungsbefolgung und Ton.** So bleiben die Bewertungskriterien konkret genug.
+- **Formatkonformität:** Hält die Ausgabe das verlangte Format ein, etwa JSON, eine Markdown-Tabelle oder bestimmte Feldnamen? Prüfen Sie, ob ein Modell Fließtext oder Codeblöcke darum herum setzt.
+- **Ausführlichkeit:** Länge und Detailgrad können sich bei identischem Prompt unterscheiden. Geben Sie eine Längengrenze vor und notieren Sie, welche Modelle sie einhalten.
+- **Faktengenauigkeit:** Fehlerraten schwanken je nach Fachgebiet und Modell. Testen Sie alle Kandidaten mit denselben Faktenfragen gegen einen nachweislich korrekten Referenzsatz.
+- **Anweisungsbefolgung:** Verschachtelte Anweisungen und Verbote (kein X ausgeben) können unterschiedlich behandelt werden. Testen Sie Ihre schwierigsten Muster gezielt.
+- **Ton:** Der Standardstil kann sich zwischen Modellen unterscheiden. Ist der Ton wichtig, bewerten Sie ihn als eigenes Kriterium.
+- So werden Testläufe wiederholbar
+- **Ein Vergleich nützt nur, wenn Sie ihn wiederholen können und vergleichbare Ergebnisse erhalten.** Halten Sie bei jedem Lauf Folgendes fest:
+- **Fester Testsatz:** Alle Modelle erhalten dieselben Eingaben. Echte Nutzereingaben ohne personenbezogene Daten können Fehler zeigen, die erfundene Beispiele übersehen.
+- **Versionierter Prompt:** Nummerieren Sie jede Prompt-Version. Sonst bleibt offen, ob sich ein Score wegen des Prompts oder wegen des Modells verändert hat.
+- **Genaue Modell-ID und Einstellungen:** Notieren Sie die ID, etwa claude-sonnet-5-5, die Effort- oder Reasoning-Stufe und das Ausgabelimit.
+- **Mehrere Durchläufe:** Führen Sie instabile Fälle mehrfach aus. Eine Ausgabe ist nur eine Stichprobe.
+- **Separater Bewerter:** Bewertet ein Modell die Ausgaben, nehmen Sie ein anderes als das erzeugende, wie es der [Evaluierungsleitfaden von Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) nahelegt, und prüfen Sie Noten stichprobenartig von Hand.
+- **Wiederholung bei Modellwechsel:** Lassen Sie die Suite erneut laufen, wenn ein Anbieter ein Modell veröffentlicht oder abschaltet.
+- **Zwei Tools übernehmen beim Multi-Modell-Prompt-Testing zwei verschiedene Aufgaben: PromptQuorum für simultane Übermittlung und Nebeneinandervergleiche sowie Promptfoo für konfigurationsbasierte Testautomatisierung.**
+- **PromptQuorum:** Einen Prompt eingeben, Modelle wählen und die Antworten nebeneinander lesen. Während der öffentlichen Beta kostenlos. Geeignet für: schnelle manuelle Vergleiche und Team-Reviews, bevor Sie eine automatisierte Suite bauen.
+- **Promptfoo:** Open-Source-Werkzeug mit Konfigurationsdatei. Sie definieren Prompts, Testfälle und Prüfregeln in YAML; unterstützt werden OpenAI, Anthropic, Google und lokale Modelle über Ollama. promptfoo eval liefert einen bewerteten Bericht. Geeignet für: Regressionstests, CI und große Testsuiten
+- **Promptfoo-Setup mit drei Modellen:** Installation mit npm install -g promptfoo. In der promptfooconfig.yaml die Provider openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 und google:gemini-3.8-flash eintragen, Prompts und mindestens 5 Testfälle mit Assert-Regeln ergänzen, dann promptfoo eva
+- GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash im Vergleich
+- Die Tabelle zeigt die Standard-API-Listenpreise der Anbieter je 1 Million Tokens, Stand 13. Dezember 2026. PromptQuorum hat diese drei Versionen nicht gegeneinander getestet; aufgeführt ist, was sich vor dem Test prüfen lässt.
+- Häufige Fehler beim Multi-Modell-Testing
+- Ein einzelnes Modell ist nur ein Datenpunkt. Der Prompt kann in der Produktion scheitern.
+- Testen Sie mindestens 2 Modelle, besser 3.
+- Je Modell eine andere Prompt-Version
+- Wird der Prompt pro Modell angepasst, messen Sie die Anpassung statt des Modellverhaltens.
+- Verwenden Sie identische Prompts. Schneidet ein Modell dauerhaft schlechter ab, überarbeiten Sie den Prompt für alle.
+- Frühe Fälle streng und späte milde zu bewerten verzerrt das Ergebnis.
+- Legen Sie das Schema (1 = Fehler, 2 = teilweise, 3 = bestanden) vorab fest und wenden Sie es konsequent an.
+- Latenz und Kosten ignorieren
+- Das Modell mit dem höchsten Score kann eine teure Wahl sein.
+- Gewichten Sie zum Beispiel Testscore (50 %), Kosten (25 %) und Latenz (25 %).
+- Weniger als 10 Testfälle liefern verrauschte Ergebnisse.
+- Planen Sie 15–20 Fälle: 60 % typisch, 20 % Randfälle, 20 % adversariell.
+- **Nach Aufgabentyp aufteilen:** Kein Modell gewinnt in allen Kategorien, etwa führt eines bei strukturierter Ausgabe und ein anderes bei langen Analysen. Leiten Sie jeden Aufgabentyp an das Modell mit dem besten Score.
+- **Konsensansatz:** Die Quorum-Analyse in PromptQuorum vergleicht Antworten mehrerer Modelle und zeigt Übereinstimmungen und Abweichungen. Übereinstimmung ist ein Hinweis, kein Beweis; prüfen Sie strittige Aussagen an einer Quelle.
+- Erreicht kein Modell mehr als 80 % der maximal möglichen Punktzahl, verbessern Sie zuerst den Prompt. Ein schwacher Prompt schneidet meist auf jedem Modell schlecht ab.
+- Nach eigenen Scores routen
+- Gewinnt ein Modell Ihre JSON-Fälle und ein anderes die Analysefälle, routen Sie nach Aufgabentyp. Entscheiden Sie nach Ihren eigenen Scores, nicht nach dem allgemeinen Ruf eines Modells.
+- Jede Eingabe auf drei Modellen bedeutet drei abgerechnete Aufrufe, und das langsamste Modell bestimmt die Antwortzeit. Nutzen Sie das dort, wo eine falsche Antwort teuer ist.
+- Nicht jedes Modell akzeptiert eine Temperatur
+- Claude Sonnet 5.5 liefert einen Fehler, wenn temperature, top_p oder top_k gesetzt sind, und Promptfoo lässt temperature bei erkannten Reasoning-Modellen weg. Protokollieren Sie die tatsächlich genutzten Einstellungen.
+- Multi-Modell-Prompt-Testing führt denselben Prompt auf 2 oder mehr KI-Modellen aus (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) und vergleicht Ausgaben auf definierten Qualitätskriterien, um zu zeigen, wie sich Ausgaben in Format, Ausführlichkeit, Genauigkeit, Anweisungsbefolgung und Ton unter
+- Multi-Modell-Prompt-Testing ist die Praxis, denselben Prompt auf zwei oder mehr KI-Modellen auszuführen — wie GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash — und die Ausgaben auf definierten Qualitätskriterien wie Formatkonformität, Ausführlichkeit, Genauigkeit und Anweisungsbefolgung zu vergl
+- Jedes Modell wird mit unterschiedlichen Datenverteilungen und unterschiedlichen RLHF-Vorlieben trainiert, was zu unterschiedlichen Standards für Ausführlichkeit, Ton, Formatkonformität und Anweisungsbefolgung führt. Ein Prompt, der auf GPT-6.2 Sol ein sauberes JSON-Objekt erzeugt, kann auf Claude ei
+- PromptQuorum sendet einen Prompt an die gewählten Modelle und zeigt die Antworten nebeneinander, während der öffentlichen Beta kostenlos. Promptfoo ist ein Open-Source-Tool mit Konfigurationsdatei für OpenAI, Anthropic, Google und lokale Modelle. Braintrust bietet datensatzbasierte Evaluierung.
+- Wählen Sie Modelle nach Ihren Qualitätskriterien und Ihrem Anwendungsfall, nicht nach der Konkurrenz. Testen Sie, was Ihre Infrastruktur unterstützt und Ihre Latenz- und Kostengrenzen einhält. GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 3.8 Flash sind eine mögliche Startauswahl von drei Anbietern.
+- Teilweise. Eine Testmatrix zeigt, welche Modelle in Ihrem Fachgebiet mehr Faktenfehler machen. Der Vergleich mehrerer Antworten kann Behauptungen sichtbar machen, die nur ein Modell aufstellt; Modelle können sich aber auch gemeinsam irren. Prüfen Sie wichtige Fakten an einer Quelle.
+- Welches Modell sollte Testfälle erzeugen?
+- Jedes leistungsfähige Modell kann Testfälle entwerfen; für große Mengen ist ein günstiges, schnelles Modell wie Claude Haiku 5.5 praktisch. Prüfen Sie jeden Fall von Hand, ergänzen Sie echte Nutzereingaben und lassen Sie das erzeugende Modell nicht als einzigen Bewerter arbeiten.
+- Was ist zu prüfen, bevor Testdaten an mehrere Anbieter gehen?
+- Jeder zusätzliche Anbieter erhält Ihre Testeingaben. Entfernen Sie personenbezogene Daten, lesen Sie die Bedingungen zu Datennutzung und Speicherung der API und klären Sie, ob nach der DSGVO ein Auftragsverarbeitungsvertrag (Art. 28) nötig ist. Ein lokales Modell, etwa über Ollama, hält die Prompts 
+- [Prompts über mehrere Modelle testen](/de/prompt-engineering/how-to-test-prompts-across-models)
+- [Metriken zur Prompt-Bewertung](/de/prompt-engineering/prompt-evaluation-metrics)
+- [Tools für Prompt-Tests und Evaluierung](/de/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum und Promptfoo im Vergleich](/de/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [Prompt-Qualität bewerten](/de/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/de/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: Überblick Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google: Preise der Gemini API
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: Dokumentation Anthropic-Provider
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: Erfolgskriterien und Evaluierungen
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- Pruebas de prompts multi-modelo: Comparar resultados en GPT-6.2, Claude y Gemini
+- Pruebas multi-modelo: GPT-6.2, Claude, Gemini
+- Pruebas de prompts multimodelo: por qué difieren GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash. Construye una matriz y puntúa los resultados.
+- Pruebas multi-modelo: GPT-6.2 Sol vs Claude vs Gemini. Matriz de prueba, puntuación, PromptQuorum + Promptfoo.
+- **Las pruebas de prompts multi-modelo consisten en ejecutar el mismo prompt en 2 o más modelos de IA para comparar la calidad, la consistencia y el cumplimiento de formato.** Un prompt que funciona en GPT-6.2 Sol puede producir un formato inconsistente en Claude Sonnet 5.5 o respuestas demasiado ext
+- Los modelos pueden tener valores predeterminados distintos para verbosidad, formato y seguimiento de instrucciones — un prompt que funciona en GPT-6.2 Sol puede fallar en Claude o Gemini
+- Prueba en un mínimo de 2 modelos, idealmente 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) antes de desplegar en producción
+- PromptQuorum compara respuestas en paralelo, gratis durante la beta pública; Promptfoo automatiza pruebas con archivo de configuración e integración con CI/CD
+- Cómo hacer repetibles las pruebas
+- GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash
+- Errores comunes en las pruebas multi-modelo
+- Pruebas de prompts multi-modelo: Comparar resultados en GPT-6.2, Claude y Gemini
+- Las pruebas multi-modelo revelan cómo se comporta el mismo prompt en GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash antes de que las diferencias lleguen a los usuarios.
+- PromptQuorum envía un prompt a los modelos que elijas y es gratuito durante la beta pública. Promptfoo ejecuta suites basadas en configuración para modelos alojados y locales.
+- **Probar prompts en múltiples modelos es necesario porque cada modelo tiene una distribución de entrenamiento diferente, lo que produce valores predeterminados distintos para verbosidad, formato y seguimiento de instrucciones.** Un prompt que devuelve de forma fiable un objeto JSON limpio en GPT-6.2
+- **Distribuciones de entrenamiento distintas:** GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash fueron entrenados con datos diferentes y ajustados con preferencias RLHF distintas. La misma instrucción produce valores predeterminados distintos. No se puede asumir que un prompt que funciona en un mod
+- **Conviene puntuar por separado cinco dimensiones cuando ejecutas un prompt en varios modelos: cumplimiento de formato, verbosidad, precisión factual, seguimiento de instrucciones y tono.** Así los criterios siguen siendo lo bastante concretos.
+- **Cumplimiento de formato:** ¿La salida respeta el formato pedido, como JSON, una tabla markdown o nombres de campo concretos? Comprueba si el modelo añade texto o bloques de código alrededor.
+- **Verbosidad:** La longitud y el detalle pueden variar con un prompt idéntico. Fija un límite de longitud y anota qué modelos lo respetan.
+- **Precisión factual:** Las tasas de error varían según el dominio y el modelo. Usa las mismas preguntas factuales con todos los candidatos y compara con una referencia que sepas correcta.
+- **Seguimiento de instrucciones:** Las instrucciones anidadas y las restricciones negativas (no incluyas X) pueden tratarse de forma distinta. Prueba tus patrones más difíciles.
+- **Tono:** El registro por defecto puede variar entre modelos. Si el tono importa, puntúalo como criterio propio.
+- **Una matriz de prueba multi-modelo es una cuadrícula estructurada: las filas son casos de prueba (10–20), las columnas son modelos (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash, opcionalmente un modelo local), y cada celda contiene una puntuación de 1, 2 o 3.** Agregar por modelo y por tipo de 
+- Cómo hacer repetibles las pruebas
+- **Una comparación solo sirve si puedes repetirla y obtener un resultado comparable.** Registra en cada ejecución:
+- **Conjunto de prueba fijo:** Usa las mismas entradas en todos los modelos. Las entradas reales de usuarios, sin datos personales, pueden revelar fallos que los ejemplos inventados no muestran.
+- **Prompt versionado:** Numera cada versión del prompt. Si no, no sabrás si la puntuación cambió por el prompt o por el modelo.
+- **ID exacto y ajustes:** Anota el ID, por ejemplo claude-sonnet-5-5, el nivel de esfuerzo o razonamiento y el límite de salida.
+- **Varias ejecuciones:** Repite varias veces los casos inestables. Una salida es una sola muestra.
+- **Evaluador distinto:** Si un modelo puntúa las salidas, usa uno diferente del que las generó, como sugiere la [guía de evaluación de Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests), y revisa algunas notas a mano.
+- **Repetir al cambiar modelos:** Vuelve a ejecutar la suite cuando un proveedor publique o retire un modelo.
+- **Dos herramientas cubren dos tareas distintas en las pruebas multi-modelo: PromptQuorum para el envío simultáneo y la comparación en paralelo, y Promptfoo para la automatización de suites de prueba basadas en archivos de configuración.**
+- **PromptQuorum:** Escribe un prompt, elige los modelos y lee las respuestas en paralelo. Gratis durante la beta pública. Indicado para: comparación manual rápida y revisión en equipo antes de montar una suite automatizada.
+- **Promptfoo:** Herramienta de código abierto basada en un archivo de configuración. Defines prompts, casos y aserciones en YAML; admite OpenAI, Anthropic, Google y modelos locales a través de Ollama. promptfoo eval genera un informe puntuado. Indicado para: regresión, CI y suites grandes.
+- **Configuración con tres modelos en Promptfoo:** Instala con npm install -g promptfoo. En promptfooconfig.yaml indica los proveedores openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 y google:gemini-3.8-flash, añade tus prompts y al menos 5 casos con reglas assert y ejecuta promptfoo eval.
+- GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash
+- Precios de lista de la API estándar de cada proveedor por 1 millón de tokens, a 13 de diciembre de 2026. PromptQuorum no ha comparado entre sí estas tres versiones, así que la tabla recoge lo que puedes verificar antes de probar.
+- Desde 1-1-2027 (ent. / sal.)
+- Prueba en un mínimo de 2 modelos, idealmente 3.
+- **Dividir por tipo de tarea:** Ningún modelo gana en todas las categorías; por ejemplo, uno destaca en salida estructurada y otro en análisis largos. Enruta cada tipo de tarea al modelo con mejor puntuación.
+- **Enfoque de consenso:** El análisis Quorum de PromptQuorum compara respuestas de varios modelos y muestra dónde coinciden o difieren. La coincidencia es un indicio, no una prueba: contrasta las afirmaciones discutidas con una fuente.
+- Si ningún modelo supera el 80% de la puntuación máxima posible, corrige el prompt antes de elegir modelo. Un prompt débil suele rendir mal en todos.
+- Enruta según tus puntuaciones
+- Si un modelo gana tus casos JSON y otro los de análisis, enruta por tipo de tarea. Decide con tus puntuaciones, no con la fama general de un modelo.
+- Ejecutar cada entrada en tres modelos son tres llamadas facturadas, y el más lento marca el tiempo de respuesta. Úsalo donde una respuesta errónea salga cara.
+- No todos los modelos aceptan temperatura
+- Claude Sonnet 5.5 devuelve un error si se fija temperature, top_p o top_k, y Promptfoo omite temperature en los modelos de razonamiento que reconoce. Registra los ajustes realmente usados.
+- Las pruebas de prompts multi-modelo ejecutan el mismo prompt en 2 o más modelos de IA (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) y comparan las salidas en criterios de calidad definidos para revelar cómo divergen por formato, verbosidad, precisión, seguimiento de instrucciones y tono. Constr
+- Las pruebas de prompts multi-modelo consisten en ejecutar el mismo prompt en dos o más modelos de IA — como GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash — y comparar las salidas en criterios de calidad definidos como cumplimiento de formato, verbosidad, precisión y seguimiento de instrucciones.
+- Cada modelo se entrena con distribuciones de datos distintas y preferencias RLHF diferentes, lo que significa que tienen valores predeterminados distintos para verbosidad, tono, cumplimiento de formato y seguimiento de instrucciones. Un prompt que produce un objeto JSON conciso en GPT-6.2 Sol puede 
+- PromptQuorum envía un prompt a los modelos que elijas y muestra las respuestas en paralelo, gratis durante la beta pública. Promptfoo es una herramienta de código abierto basada en configuración que admite OpenAI, Anthropic, Google y modelos locales. Braintrust ofrece evaluación basada en conjuntos 
+- Elige los modelos según tus criterios de calidad y tu caso de uso, no según lo que use la competencia. Prueba los que tu infraestructura admita y cumplan tus límites de latencia y coste. GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 3.8 Flash son un posible punto de partida con tres proveedores.
+- En parte. Una matriz muestra qué modelos cometen más errores factuales en tu dominio. Comparar respuestas puede destapar una afirmación que solo hace un modelo, pero varios pueden coincidir en un error: verifica los datos importantes con una fuente.
+- ¿Qué modelo usar para generar los casos de prueba?
+- Cualquier modelo capaz puede redactar casos; para generar muchos resulta práctico uno rápido y de bajo precio como Claude Haiku 5.5. Revisa cada caso a mano, añade entradas reales y no dejes que el modelo que los escribió sea el único que puntúe.
+- ¿Qué revisar antes de enviar datos de prueba a varios proveedores?
+- Cada proveedor añadido recibe tus entradas. Elimina los datos personales, lee las condiciones de uso y conservación de datos de cada API y comprueba si necesitas un contrato de encargo de tratamiento según tu normativa (por ejemplo, el RGPD). Un modelo local, por ejemplo con Ollama, mantiene los pro
+- [Cómo probar prompts en varios modelos](/es/prompt-engineering/how-to-test-prompts-across-models)
+- [Métricas de evaluación de prompts](/es/prompt-engineering/prompt-evaluation-metrics)
+- [Herramientas de prueba y evaluación de prompts](/es/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum y Promptfoo](/es/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [Cómo evaluar la calidad de un prompt](/es/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/es/features
+- OpenAI: precios de la API
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: ficha de Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google: precios de la API de Gemini
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: documentación del proveedor Anthropic
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: criterios de éxito y evaluaciones
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- Testes de prompts multi-modelo: Compare resultados entre GPT-6.2, Claude e Gemini
+- Testes multi-modelo: GPT-6.2, Claude, Gemini
+- Testes de prompts multi-modelo: por que GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash diferem. Monte uma matriz de testes e pontue os resultados.
+- Testes multi-modelo: GPT-6.2 Sol vs Claude vs Gemini. Matriz de testes, pontuação, PromptQuorum + Promptfoo.
+- **Os testes de prompts multi-modelo consistem em executar o mesmo prompt em 2 ou mais modelos de IA para comparar qualidade, consistência e conformidade de formato.** Um prompt que funciona no GPT-6.2 Sol pode produzir formatação inconsistente no Claude Sonnet 5.5 ou respostas excessivamente longas 
+- Os modelos podem ter padrões distintos para verbosidade, formato e seguimento de instruções — um prompt que funciona no GPT-6.2 Sol pode falhar no Claude ou no Gemini
+- Teste em no mínimo 2 modelos, idealmente 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) antes de implantar em produção
+- O PromptQuorum compara respostas lado a lado, grátis durante o beta público; o Promptfoo automatiza testes com arquivo de configuração e integração com CI/CD
+- Como tornar os testes repetíveis
+- GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash
+- Erros comuns nos testes multi-modelo
+- Testes de prompts multi-modelo: Compare resultados entre GPT-6.2, Claude e Gemini
+- Como testar prompts em vários modelos de IA, montar uma matriz de pontuação e escolher o modelo para o seu caso com PromptQuorum e Promptfoo.
+- Os testes multi-modelo revelam como o mesmo prompt se comporta no GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash antes que as diferenças cheguem aos usuários.
+- O PromptQuorum envia um prompt aos modelos que você escolher e é gratuito durante o beta público. O Promptfoo executa suítes baseadas em configuração para modelos hospedados e locais.
+- **Testar prompts em múltiplos modelos é necessário porque cada modelo tem uma distribuição de treinamento diferente, o que produz padrões distintos para verbosidade, formato e seguimento de instruções.** Um prompt que retorna de forma confiável um objeto JSON limpo no GPT-6.2 Sol pode retornar uma e
+- **Distribuições de treinamento distintas:** GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash foram treinados com dados diferentes e ajustados com preferências RLHF distintas. A mesma instrução produz padrões diferentes. Não se pode assumir que um prompt que funciona em um modelo se transferirá adeq
+- **Vale pontuar separadamente cinco dimensões ao rodar um prompt em vários modelos: conformidade de formato, verbosidade, precisão factual, seguimento de instruções e tom.** Assim os critérios ficam específicos o bastante.
+- **Conformidade de formato:** A saída respeita o formato pedido, como JSON, tabela markdown ou nomes de campo específicos? Verifique se o modelo acrescenta texto ou blocos de código em volta.
+- **Verbosidade:** Tamanho e detalhe podem variar com um prompt idêntico. Defina um limite de tamanho e anote quais modelos o respeitam.
+- **Precisão factual:** As taxas de erro variam conforme o domínio e o modelo. Use as mesmas perguntas factuais em todos os candidatos e compare com uma referência comprovadamente correta.
+- **Seguimento de instruções:** Instruções aninhadas e restrições negativas (não inclua X) podem ser tratadas de formas diferentes. Teste seus padrões mais difíceis.
+- **Tom:** O registro padrão pode variar entre modelos. Se o tom importa, pontue-o como critério próprio.
+- **Uma matriz de testes multi-modelo é uma grade estruturada: as linhas são casos de teste (10–20), as colunas são modelos (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash, opcionalmente um modelo local), e cada célula contém uma pontuação de 1, 2 ou 3.** Agregar por modelo e por tipo de caso de tes
+- Como tornar os testes repetíveis
+- **Uma comparação só é útil se você puder repeti-la e obter um resultado comparável.** Registre em cada execução:
+- **Conjunto de teste fixo:** Use as mesmas entradas em todos os modelos. Entradas reais de usuários, sem dados pessoais, podem revelar falhas que exemplos inventados não mostram.
+- **Prompt versionado:** Numere cada versão do prompt. Sem isso, não dá para saber se a nota mudou por causa do prompt ou do modelo.
+- **ID exato e configurações:** Anote o ID, por exemplo claude-sonnet-5-5, o nível de esforço ou raciocínio e o limite de saída.
+- **Execuções repetidas:** Rode várias vezes os casos instáveis. Uma saída é uma única amostra.
+- **Avaliador separado:** Se um modelo der as notas, use um diferente do que gerou as saídas, como sugere o [guia de avaliação da Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests), e confira algumas notas manualmente.
+- **Repita quando os modelos mudarem:** Execute a suíte novamente quando um fornecedor lançar ou descontinuar um modelo.
+- **Duas ferramentas cobrem duas tarefas diferentes nos testes multi-modelo: o PromptQuorum para envio simultâneo e comparação lado a lado, e o Promptfoo para automação de suítes de testes baseadas em arquivos de configuração.**
+- **PromptQuorum:** Digite um prompt, escolha os modelos e leia as respostas lado a lado. Gratuito durante o beta público. Indicado para: comparação manual rápida e revisão em equipe antes de montar uma suíte automatizada.
+- **Promptfoo:** Ferramenta de código aberto baseada em arquivo de configuração. Você define prompts, casos e asserções em YAML; há suporte a OpenAI, Anthropic, Google e modelos locais via Ollama. promptfoo eval gera um relatório pontuado. Indicado para: regressão, CI e suítes grandes.
+- **Configuração com três modelos no Promptfoo:** Instale com npm install -g promptfoo. No promptfooconfig.yaml, informe os provedores openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 e google:gemini-3.8-flash, adicione seus prompts e pelo menos 5 casos com regras assert e execute promptfoo ev
+- GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash
+- Preços de tabela da API padrão de cada fornecedor por 1 milhão de tokens, em 13 de dezembro de 2026. O PromptQuorum não comparou essas três versões entre si; a tabela mostra o que você pode verificar antes de testar.
+- Teste em no mínimo 2 modelos, idealmente 3.
+- **Dividir por tipo de tarefa:** Nenhum modelo vence em todas as categorias; por exemplo, um lidera em saída estruturada e outro em análises longas. Encaminhe cada tipo de tarefa ao modelo com a melhor nota.
+- **Abordagem de consenso:** A análise Quorum do PromptQuorum compara respostas de vários modelos e mostra onde concordam ou divergem. Concordância é um indício, não uma prova: confira afirmações disputadas em uma fonte.
+- Se nenhum modelo passar de 80% da pontuação máxima possível, corrija o prompt antes de escolher o modelo. Um prompt fraco costuma ir mal em todos.
+- Se um modelo vence seus casos de JSON e outro os de análise, roteie por tipo de tarefa. Decida pelas suas notas, não pela fama geral de um modelo.
+- Rodar cada entrada em três modelos significa três chamadas cobradas, e o mais lento define o tempo de resposta. Use onde uma resposta errada custa caro.
+- Nem todo modelo aceita temperatura
+- O Claude Sonnet 5.5 retorna erro se temperature, top_p ou top_k forem definidos, e o Promptfoo omite temperature nos modelos de raciocínio que reconhece. Registre as configurações realmente usadas.
+- Os testes de prompts multi-modelo executam o mesmo prompt em 2 ou mais modelos de IA (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) e comparam as saídas em critérios de qualidade definidos para revelar como divergem por formato, verbosidade, precisão, seguimento de instruções e tom. Monte uma ma
+- Testes de prompts multi-modelo consistem em executar o mesmo prompt em dois ou mais modelos de IA — como GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash — e comparar as saídas em critérios de qualidade definidos, como conformidade de formato, verbosidade, precisão e seguimento de instruções.
+- Cada modelo é treinado com distribuições de dados distintas e preferências RLHF diferentes, o que significa que têm padrões distintos para verbosidade, tom, conformidade de formato e seguimento de instruções. Um prompt que produz um objeto JSON conciso no GPT-6.2 Sol pode produzir uma explicação em 
+- O PromptQuorum envia um prompt aos modelos escolhidos e mostra as respostas lado a lado, sem custo durante o beta público. O Promptfoo é uma ferramenta de código aberto baseada em configuração com suporte a OpenAI, Anthropic, Google e modelos locais. O Braintrust oferece avaliação baseada em conjunt
+- Escolha os modelos pelos seus critérios de qualidade e caso de uso, não pelo que os concorrentes usam. Teste os que sua infraestrutura suporta e que respeitam seus limites de latência e custo. GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 3.8 Flash são um possível ponto de partida com três fornecedores.
+- Em parte. Uma matriz mostra quais modelos cometem mais erros factuais no seu domínio. Comparar respostas pode expor uma afirmação que só um modelo faz, mas vários podem concordar em um erro: verifique fatos importantes em uma fonte.
+- Qual modelo usar para gerar os casos de teste?
+- Qualquer modelo capaz pode redigir casos; para gerar muitos, é prático um modelo rápido e barato como o Claude Haiku 5.5. Revise cada caso manualmente, acrescente entradas reais e não deixe o modelo que os escreveu ser o único avaliador.
+- O que verificar antes de enviar dados de teste a vários fornecedores?
+- Cada fornecedor adicionado recebe suas entradas. Remova dados pessoais, leia as condições de uso e retenção de dados de cada API e verifique as obrigações da LGPD, como o contrato com o operador e a transferência internacional. Um modelo local, por exemplo via Ollama, mantém os prompts no seu comput
+- [Como testar prompts em vários modelos](/pt/prompt-engineering/how-to-test-prompts-across-models)
+- [Métricas de avaliação de prompts](/pt/prompt-engineering/prompt-evaluation-metrics)
+- [Ferramentas de teste e avaliação de prompts](/pt/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum e Promptfoo](/pt/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [Como avaliar a qualidade de um prompt](/pt/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/pt/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: visão geral do Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google: preços da API Gemini
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: documentação do provedor Anthropic
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: critérios de sucesso e avaliações
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- Test de prompts multi-modèles : comparer les sorties de GPT-6.2, Claude et Gemini
+- Test de prompts multi-modèles : GPT-6.2, Claude, Gemini
+- Test de prompts multi-modèles : pourquoi GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash diffèrent. Construisez une matrice et notez les résultats.
+- Test multi-modèles : GPT-6.2 Sol vs Claude vs Gemini. Matrice de test, scoring, PromptQuorum + Promptfoo.
+- **Le test de prompts multi-modèles est la pratique d'exécuter le même prompt sur 2 modèles ou plus pour comparer la qualité des sorties, la cohérence et la conformité au format.** Un prompt qui fonctionne sur GPT-6.2 Sol peut produire un formatage incohérent sur Claude Sonnet 5.5 ou des réponses tro
+- Les modèles peuvent avoir des réglages par défaut différents pour la verbosité, le format et le suivi des instructions — un prompt fonctionnant sur GPT-6.2 Sol peut échouer sur Claude ou Gemini
+- Testez sur minimum 2 modèles, idéalement 3+ (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) avant le déploiement en production
+- PromptQuorum compare les réponses côte à côte, gratuitement pendant la bêta publique ; Promptfoo automatise les tests par fichier config avec intégration CI/CD
+- Comment rendre les tests reproductibles
+- GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash
+- Erreurs courantes du test multi-modèles
+- Test de prompts multi-modèles : comparer les sorties de GPT-6.2, Claude et Gemini
+- Le test multi-modèles révèle comment le même prompt se comporte sur GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash avant que les différences n'atteignent les utilisateurs.
+- PromptQuorum envoie un prompt aux modèles choisis et est gratuit pendant la bêta publique. Promptfoo exécute des suites basées sur une configuration pour des modèles hébergés et locaux.
+- **Distributions d'entraînement différentes :** GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash ont chacun été entraînés sur des données différentes avec des préférences RLHF distinctes. La même instruction produit des sorties par défaut différentes.
+- **Optimisation des coûts :** Un modèle coûtant 30 % de moins peut atteindre 95% de la qualité sur votre tâche spécifique — ce que seuls les tests peuvent révéler.
+- **Il est utile de noter séparément cinq dimensions lorsqu’un même prompt tourne sur plusieurs modèles : respect du format, verbosité, exactitude factuelle, suivi des instructions et ton.** Les critères restent ainsi assez précis.
+- **Respect du format :** la sortie suit-elle le format demandé, par exemple JSON, tableau Markdown ou noms de champs précis ? Vérifiez si le modèle ajoute du texte ou des blocs de code autour.
+- **Verbosité :** la longueur et le niveau de détail peuvent varier avec un prompt identique. Fixez une limite et notez quels modèles la respectent.
+- **Exactitude factuelle :** les taux d’erreur varient selon le domaine et le modèle. Posez les mêmes questions factuelles à tous les candidats et comparez avec une référence vérifiée.
+- **Suivi des instructions :** les instructions imbriquées et les interdictions (ne pas inclure X) peuvent être traitées différemment. Testez vos cas les plus difficiles.
+- **Ton :** le registre par défaut peut différer d’un modèle à l’autre. Si le ton compte, notez-le comme critère à part.
+- Comment rendre les tests reproductibles
+- **Une comparaison n’est utile que si vous pouvez la relancer et obtenir un résultat comparable.** Consignez à chaque exécution :
+- **Jeu de test fixe :** les mêmes entrées pour tous les modèles. De vraies entrées d’utilisateurs, sans données personnelles, peuvent révéler des défauts que des exemples inventés ne montrent pas.
+- **Prompt versionné :** numérotez chaque version. Sinon, impossible de savoir si le score a changé à cause du prompt ou du modèle.
+- **Identifiant exact et réglages :** notez l’ID, par exemple claude-sonnet-5-5, le niveau d’effort ou de raisonnement et la limite de sortie.
+- **Exécutions répétées :** relancez plusieurs fois les cas instables. Une sortie n’est qu’un échantillon.
+- **Évaluateur distinct :** si un modèle note les sorties, prenez-en un autre que celui qui les a produites, comme le suggère le [guide d’évaluation d’Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests), et contrôlez quelques notes à la main.
+- **Relancer à chaque changement de modèle :** rejouez la suite quand un fournisseur publie ou retire un modèle.
+- **Deux outils couvrent deux tâches différentes : PromptQuorum pour l'envoi simultané et la comparaison côte à côte, et Promptfoo pour l'automatisation basée sur des fichiers de configuration.**
+- **PromptQuorum :** saisissez un prompt, choisissez les modèles et lisez les réponses côte à côte. Gratuit pendant la bêta publique. Adapté à : une comparaison manuelle rapide et une relecture en équipe avant d’automatiser.
+- **Promptfoo :** outil open source piloté par un fichier de configuration. Vous définissez prompts, cas de test et assertions en YAML ; il prend en charge OpenAI, Anthropic, Google et des modèles locaux via Ollama. promptfoo eval produit un rapport noté. Adapté à : la non-régression, la CI et les gra
+- **Configuration à trois modèles avec Promptfoo :** installez avec npm install -g promptfoo. Dans promptfooconfig.yaml, indiquez les providers openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5 et google:gemini-3.8-flash, ajoutez vos prompts et au moins 5 cas avec des règles assert, puis lancez
+- GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash
+- Tarifs publics de l’API standard de chaque fournisseur par million de tokens, au 13 décembre 2026. PromptQuorum n’a pas comparé ces trois versions entre elles ; le tableau reprend ce que vous pouvez vérifier avant de tester.
+- Erreurs courantes du test multi-modèles
+- Un seul modèle ne donne qu’un point de mesure. Le prompt peut échouer en production.
+- Testez au moins 2 modèles, idéalement 3.
+- Une version du prompt par modèle
+- Adapter le prompt à chaque modèle revient à mesurer l’adaptation et non le comportement du modèle.
+- Utilisez des prompts identiques. Si un modèle reste en retrait, révisez le prompt pour tous.
+- Noter sévèrement les premiers cas puis avec indulgence biaise le résultat.
+- Définissez le barème (1 = échec, 2 = partiel, 3 = réussi) à l’avance et appliquez-le tel quel.
+- Ignorer la latence et le coût
+- Le modèle le mieux noté peut être un choix onéreux.
+- Pondérez par exemple le score (50 %), le coût (25 %) et la latence (25 %).
+- Moins de 10 cas de test donnent des résultats bruités.
+- Visez 15 à 20 cas : 60 % typiques, 20 % limites, 20 % adversariaux.
+- **Diviser par type de tâche :** aucun modèle ne gagne dans toutes les catégories ; l’un peut mener sur la sortie structurée, un autre sur les analyses longues. Routez chaque type de tâche vers le mieux noté.
+- **Approche par consensus :** l’analyse Quorum de PromptQuorum compare les réponses de plusieurs modèles et montre accords et divergences. Un accord est un indice, pas une preuve : vérifiez les affirmations contestées à la source.
+- Si aucun modèle ne dépasse 80 % du score maximal possible, corrigez d’abord le prompt. Un prompt faible réussit en général mal sur tous les modèles.
+- Si un modèle remporte vos cas JSON et un autre vos analyses, routez par type de tâche. Décidez d’après vos scores, pas d’après la réputation d’un modèle.
+- Le consensus coûte plus cher
+- Exécuter chaque entrée sur trois modèles, c’est trois appels facturés, et le plus lent fixe le délai de réponse. Réservez-le aux cas où une erreur coûte cher.
+- Tous les modèles n’acceptent pas la température
+- Claude Sonnet 5.5 renvoie une erreur si temperature, top_p ou top_k est défini, et Promptfoo omet temperature pour les modèles de raisonnement qu’il reconnaît. Notez les réglages réellement appliqués.
+- Le test multi-modèles exécute le même prompt sur 2+ modèles IA (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) et compare les sorties sur des critères définis : format, verbosité, exactitude, suivi d'instructions, ton. Construisez une matrice avec 10–20 cas de test et scoring 1/2/3 pour quantifie
+- C'est la pratique d'exécuter le même prompt sur 2+ modèles IA (GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash) et de comparer les sorties sur des critères définis : conformité du format, verbosité, exactitude et suivi des instructions.
+- Chaque modèle est entraîné sur des distributions de données différentes avec différentes préférences RLHF. Un prompt produisant un objet JSON concis sur GPT-6.2 Sol peut produire une explication markdown sur Claude.
+- PromptQuorum envoie un prompt aux modèles choisis et affiche les réponses côte à côte, gratuitement pendant la bêta publique. Promptfoo est un outil open source basé sur une configuration, compatible avec OpenAI, Anthropic, Google et des modèles locaux. Braintrust propose une évaluation fondée sur d
+- Choisissez selon vos critères de qualité et votre usage, pas selon la concurrence. Testez les modèles que votre infrastructure accepte et qui respectent vos limites de latence et de coût. GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 3.8 Flash forment une sélection de départ possible chez trois fournisse
+- En partie. Une matrice montre quels modèles commettent le plus d’erreurs factuelles dans votre domaine. Comparer les réponses peut révéler une affirmation propre à un seul modèle, mais plusieurs peuvent se tromper ensemble : vérifiez les faits importants à la source.
+- Quel modèle utiliser pour générer les cas de test ?
+- Tout modèle capable peut rédiger des cas ; pour en produire beaucoup, un modèle rapide et peu coûteux comme Claude Haiku 5.5 est pratique. Relisez chaque cas, ajoutez des entrées réelles et ne laissez pas le modèle rédacteur être le seul évaluateur.
+- Que vérifier avant d’envoyer des données de test à plusieurs fournisseurs ?
+- Chaque fournisseur ajouté reçoit vos entrées. Retirez les données personnelles, lisez les conditions d’utilisation et de conservation des données de chaque API et vérifiez vos obligations RGPD, notamment le contrat de sous-traitance ; la CNIL publie des recommandations sur l’IA. Un modèle local, via
+- [Tester des prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models)
+- [Métriques d’évaluation des prompts](/fr/prompt-engineering/prompt-evaluation-metrics)
+- [Outils de test et d’évaluation de prompts](/fr/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum et Promptfoo](/fr/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [Évaluer la qualité d’un prompt](/fr/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/fr/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic : présentation de Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- Google : tarifs de l’API Gemini
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo : documentation du provider Anthropic
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic : critères de réussite et évaluations
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- マルチモデルプロンプトテスト：GPT-6.2、Claude、Geminiの出力比較
+- マルチモデルプロンプトテスト：GPT-6.2、Claude、Gemini比較
+- マルチモデルプロンプトテスト：GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashで出力が異なる理由と、テストマトリクスの作り方。
+- マルチモデルテスト：GPT-6.2 Sol vs Claude vs Gemini。テストマトリクス、スコアリング、PromptQuorum + Promptfoo。
+- **マルチモデルプロンプトテストとは、同じプロンプトを2つ以上のAIモデルで実行し、出力品質、一貫性、フォーマット準拠を比較する手法です。** GPT-6.2 Solで動作するプロンプトが、Claude Sonnet 5.5では一貫性のないフォーマットを生成したり、Gemini 3.8 Flashでは冗長な回答を生成したりすることがあります。
+- 冗長性、フォーマット、指示の遵守のデフォルトはモデルごとに異なる場合があります。GPT-6.2 Solで動作するプロンプトはClaudeやGeminiで失敗する可能性があります
+- 本番環境に展開する前に、最小限2つのモデル（理想的には3つ以上：GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flash）でテストしてください
+- PromptQuorumは回答を並べて比較でき、公開ベータ期間中は無料です。Promptfooはファイルベースのテストを自動化し、CI/CDに統合します
+- GPT-6.2 Sol・Claude Sonnet 5.5・Gemini 3.8 Flash比較
+- マルチモデルプロンプトテスト：GPT-6.2、Claude、Geminiの出力比較
+- マルチモデルテストにより、同じプロンプトがGPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashでどのように動作するかを、ユーザーに届く前に把握できます。
+- PromptQuorumは選んだモデルに1つのプロンプトを送り、パブリックベータ期間中は無料です。Promptfooはホスト型とローカルのモデル向けに設定ファイル形式のテストスイートを実行します。
+- **異なる学習データ分布：** GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashはそれぞれ異なるデータで学習され、異なるRLHF設定で調整されています。同じ指示が異なるデフォルト出力を生成します。
+- **同じプロンプトを複数モデルで実行するときは、フォーマット準拠、冗長性、事実の正確性、指示の遵守、トーンの5項目を個別に採点すると有効です。** 項目を分けることで評価基準が具体的になります。
+- **フォーマット準拠：** JSONやMarkdownの表、指定のフィールド名など、求めた形式に従っていますか。前後に説明文やコードブロックが付くかも確認します。
+- **冗長性：** 同一のプロンプトでも長さや詳しさは変わることがあります。長さの上限を指定し、守れるモデルを記録します。
+- **事実の正確性：** 誤りの割合は分野とモデルで異なります。全候補に同じ事実質問を出し、正しいと確認済みの参照データと比べます。
+- **指示の遵守：** 入れ子の指示や否定の制約（Xを含めないなど）は扱いが分かれることがあります。最も難しいパターンを明示的にテストします。
+- **トーン：** 既定の文体はモデルによって異なる場合があります。重要なら独立した基準として採点します。
+- **比較は、もう一度実行して同等の結果が得られて初めて役立ちます。** 実行のたびに次を記録します。
+- **固定のテストセット：** 全モデルに同じ入力を使います。個人情報を除いた実際のユーザー入力は、作例では見えない失敗を示すことがあります。
+- **プロンプトの版管理：** 版に番号を付けます。そうしないと、スコアの変化がプロンプトかモデルか区別できません。
+- **正確なモデルIDと設定：** claude-sonnet-5-5などのID、effortや推論レベル、出力上限を控えます。
+- **複数回の実行：** 結果が安定しないケースは何度か実行します。1回の出力は1サンプルにすぎません。
+- **別の採点モデル：** モデルに採点させる場合は、出力を作ったモデルとは別のものを使い（[Anthropicの評価ガイド](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)の推奨）、一部は人が確認します。
+- **モデル変更時の再実行：** ベンダーがモデルを公開または終了したら、テストを再実行します。
+- **2つのツールが異なる2つの作業を担います：PromptQuorum（同時送信と並べて比較）とPromptfoo（設定ファイルベースのテスト自動化）。**
+- **PromptQuorum：** プロンプトを1つ入力し、モデルを選ぶと回答を並べて確認できます。パブリックベータ期間中は無料です。向いている用途：自動化の前の手早い手動比較とチームレビュー。
+- **Promptfoo：** 設定ファイルで動くオープンソースツールです。YAMLにプロンプト、テストケース、アサーションを定義します。OpenAI、Anthropic、Google、Ollama経由のローカルモデルに対応し、promptfoo evalで採点レポートを出力します。向いている用途：回帰テスト、CI、大規模なテストスイート。
+- **Promptfooで3モデルを設定する：** npm install -g promptfooで導入し、promptfooconfig.yamlにプロバイダーopenai:gpt-6.2-sol、anthropic:messages:claude-sonnet-5-5、google:gemini-3.8-flashを指定します。プロンプトとassert付きのテストケースを5件以上追加し、promptfoo evalを実行します。
+- GPT-6.2 Sol・Claude Sonnet 5.5・Gemini 3.8 Flash比較
+- 各社の標準APIの公表価格（100万トークンあたり、2026年12月13日時点）です。PromptQuorumはこの3バージョンを相互にテストしていないため、表にはテスト前に確認できる情報を載せています。
+- 1モデルはデータ点が1つだけです。本番でプロンプトが失敗する恐れがあります。
+- モデル別に調整すると、モデルの挙動ではなく調整の効果を測ることになります。
+- 全モデルで同一のプロンプトを使い、成績が低い場合は全モデル共通で修正します。
+- 基準（1＝失敗、2＝部分的、3＝合格）を先に定め、一貫して適用します。
+- 最高スコアのモデルが高コストな選択になることがあります。
+- 例えばテストスコア50%、コスト25%、レイテンシ25%で重み付けします。
+- 15～20件を目安にします（典型60%、エッジ20%、敵対的20%）。
+- **タスクタイプ別に分割：** 全カテゴリで勝つモデルがない場合です（例：構造化出力は一方、長文分析は別のモデル）。タスクごとに最高スコアのモデルへ振り分けます。
+- **コンセンサスアプローチ：** PromptQuorumのQuorum分析は複数モデルの回答を比較し、一致点と相違点を示します。一致は手がかりであって証明ではないため、争点は情報源で確認してください。
+- どのモデルも満点の80%を超えない場合は、モデル選定の前にプロンプトを直します。弱いプロンプトはどのモデルでも成績が伸びにくくなります。
+- JSONのケースと分析のケースで勝者が異なるなら、タスク別に振り分けます。モデルの一般的な評判ではなく、自分のスコアで判断します。
+- 各入力を3モデルで実行すると課金される呼び出しは3回になり、応答時間は最も遅いモデルに左右されます。誤答の損失が大きい場面で使います。
+- Claude Sonnet 5.5はtemperature、top_p、top_kを指定するとエラーを返し、Promptfooは認識した推論モデルではtemperatureを省きます。実際に使われた設定を記録してください。
+- マルチモデルテストは、同じプロンプトを2つ以上のAIモデル（GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flash）で実行し、フォーマット、冗長性、正確性、指示の遵守、トーンで出力を比較します。10〜20のテストケースと1/2/3スコアリングで、本番要件に最適なモデルを定量化します。80%未満のモデルは拒否し、プロンプトを修正してください。PromptQuorum（公開ベータ期間中は無料）で並列テスト、またはPromptfooでファイル設定自動化とCI/CD統合を使用します。
+- マルチモデルプロンプトテストは、同じプロンプトをGPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashなど2つ以上のAIモデルで実行し、フォーマット準拠、冗長性、正確性、指示の遵守などの品質基準で出力を比較する手法です。
+- 各モデルは異なるデータ分布と異なるRLHF設定で学習されており、冗長性、トーン、フォーマット準拠、指示の遵守に異なるデフォルトがあります。GPT-6.2 SolでクリーンなJSONオブジェクトを生成するプロンプトが、ClaudeではMarkdownの説明を生成する可能性があります。
+- PromptQuorumは選んだモデルにプロンプトを送り、回答を並べて表示します（パブリックベータ中は無料）。Promptfooは設定ファイル形式のオープンソースツールで、OpenAI、Anthropic、Google、ローカルモデルに対応します。Braintrustはデータセットに基づく評価を提供します。
+- 競合ではなく、自社の品質基準と用途で選びます。インフラで利用でき、レイテンシとコストの上限を満たすモデルをテストします。GPT-6.2 Sol、Claude Sonnet 5.5、Gemini 3.8 Flashは3社にまたがる出発点の一例です。
+- マルチモデルテストでハルシネーションを減らせますか？
+- 部分的には可能です。テストマトリクスで、対象分野で事実誤りが多いモデルが分かります。回答を比べると1つのモデルだけの主張を見つけられますが、複数モデルがそろって誤ることもあるため、重要な事実は情報源で確認してください。
+- テストケースの生成にはどのモデルを使うべきですか？
+- 十分な能力のあるモデルならどれでも下書きできます。大量に作るなら、Claude Haiku 5.5のような低価格で高速なモデルが実用的です。全ケースを人が確認し、実際の入力を加え、生成したモデルだけに採点させないでください。
+- 複数のプロバイダーにテストデータを送る前に何を確認すべきですか？
+- 追加した各社が入力を受け取ります。個人情報を除き、各APIのデータ利用と保存の条件を読み、個人情報保護法（APPI）上の委託や越境移転の扱いを確認してください。総務省・経済産業省の「AI事業者ガイドライン」も参考になります。Ollamaなどのローカルモデルならプロンプトは自分の端末内にとどまります。これは法的助言ではありません。
+- [複数モデルでのプロンプトテスト方法](/ja/prompt-engineering/how-to-test-prompts-across-models)
+- [プロンプト評価の指標](/ja/prompt-engineering/prompt-evaluation-metrics)
+- [プロンプトテスト・評価ツール](/ja/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust・PromptHub・Vellum・Promptfoo比較](/ja/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [プロンプト品質の評価方法](/ja/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/ja/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic：Claude Sonnet 5.5の概要
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo：Anthropicプロバイダーのドキュメント
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- 多模型提示词测试：比较GPT-6.2、Claude和Gemini的输出
+- 多模型提示词测试：GPT-6.2、Claude、Gemini比较
+- 多模型提示词测试：GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash输出为何不同，以及如何构建测试矩阵、对结果评分。
+- 多模型测试：GPT-6.2 Sol vs Claude vs Gemini。测试矩阵、评分、PromptQuorum + Promptfoo。
+- **多模型提示词测试是在2个或更多AI模型上运行相同提示词、比较输出质量、一致性和格式合规性的实践方法。** 在GPT-6.2 Sol上有效的提示词，可能在Claude Sonnet 5.5上产生不一致的格式，或在Gemini 3.8 Flash上产生冗长的回答。
+- 多模型提示词测试：比较GPT-6.2、Claude和Gemini的输出
+- 多模型测试在差异影响用户前揭示相同提示词在GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash上的行为差异。
+- PromptQuorum把一个提示词发送给所选模型，公开测试版期间免费。Promptfoo为托管和本地模型运行基于配置文件的测试套件。
+- **不同的训练数据分布：** GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash各自在不同数据上训练，使用不同的RLHF偏好进行调整。相同指令产生不同的默认输出。
+- **在多个模型上运行同一提示词时，建议分别评分5个维度：格式合规性、详细程度、事实准确性、指令遵守和语气。** 分开评分可让标准足够具体。
+- **格式合规性：** 输出是否符合要求的格式，例如JSON、Markdown表格或指定字段名？检查模型是否在前后添加说明文字或代码块。
+- **详细程度：** 同一提示词下，长度和细节可能不同。设定长度上限，记录哪些模型能遵守。
+- **事实准确性：** 错误率因领域和模型而异。向所有候选模型提同样的事实问题，并与已确认正确的参考集比较。
+- **指令遵守：** 嵌套指令和否定约束（不要包含X）的处理可能不同。请专门测试最难的指令模式。
+- **语气：** 默认语体可能因模型而异。如果语气重要，请将其单列为评分标准。
+- **只有能够重新运行并得到可比结果，对比才有意义。** 每次运行请记录：
+- **固定测试集：** 所有模型使用相同输入。去除个人信息后的真实用户输入，可能暴露编造示例看不出的问题。
+- **提示词版本：** 为每个版本编号，否则无法判断分数变化来自提示词还是模型。
+- **准确的模型ID和设置：** 记录ID（如claude-sonnet-5-5）、effort或推理级别以及输出上限。
+- **重复运行：** 对不稳定的用例多跑几次。单次输出只是一个样本。
+- **独立评分模型：** 如果用模型打分，请换一个与生成输出不同的模型（参见[Anthropic评测指南](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)），并人工抽查。
+- **模型变更时重跑：** 厂商发布或下线模型时，重新运行整套测试。
+- **两个工具分别承担多模型提示词测试中的两类任务：PromptQuorum用于同时分发和并排比较，Promptfoo用于基于配置文件的测试自动化。**
+- **PromptQuorum：** 输入一个提示词，选择模型，并排查看回答。公开测试版期间免费。适合：搭建自动化套件之前的快速人工对比和团队评审。
+- **Promptfoo：** 基于配置文件的开源工具。在YAML中定义提示词、测试用例和断言，支持OpenAI、Anthropic、Google以及通过Ollama运行的本地模型。运行promptfoo eval生成评分报告。适合：回归测试、CI和大型测试套件。
+- **用Promptfoo配置三个模型：** 执行npm install -g promptfoo安装。在promptfooconfig.yaml中填写提供商openai:gpt-6.2-sol、anthropic:messages:claude-sonnet-5-5和google:gemini-3.8-flash，加入提示词和至少5个带assert规则的测试用例，然后运行promptfoo eval。
+- GPT-6.2 Sol、Claude Sonnet 5.5与Gemini 3.8 Flash对比
+- 以下为各厂商标准API的公开价格（每100万token，截至2026年12月13日）。PromptQuorum尚未对这三个版本做过相互测试，因此表中只列出测试前可核实的信息。
+- 单个模型只是一个数据点，提示词可能在生产环境中失败。
+- 按模型修改提示词，测到的是改写效果，而不是模型行为。
+- 所有模型使用相同提示词；若某模型持续偏弱，则为所有模型统一修订。
+- 先定好标准（1=失败，2=部分，3=通过），并始终一致执行。
+- 例如按测试得分50%、成本25%、延迟25%加权。
+- 目标15至20个：60%典型、20%边缘、20%对抗。
+- **按任务类型拆分：** 没有模型在所有类别中胜出，例如一个擅长结构化输出，另一个擅长长文分析。把每类任务路由到得分最高的模型。
+- **共识方法：** PromptQuorum的Quorum分析对比多个模型的回答，显示一致与分歧之处。一致只是线索而非证明，有争议的说法请查证来源。
+- 如果没有模型超过最高分的80%，先修改提示词再选模型。薄弱的提示词在各模型上往往都表现不佳。
+- 如果JSON用例和分析用例的胜者不同，就按任务类型路由。依据自己的得分，而不是模型的一般口碑。
+- 每条输入跑三个模型就是三次计费调用，响应时间由最慢的模型决定。适合答错代价高的场景。
+- Claude Sonnet 5.5在设置temperature、top_p或top_k时会返回错误，Promptfoo对识别出的推理模型会省略temperature。请记录实际生效的设置。
+- 多模型提示词测试在GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash等2个或以上AI模型上运行相同提示词，并根据格式、冗长性、准确性、指令遵守和语气比较输出。使用10-20个测试用例和1/2/3评分标准构建测试矩阵，以定量依据选择最适合部署的模型。低于最高分数80%的模型应在选择前修复提示词。使用PromptQuorum（公开测试版期间免费）进行并排比较，或使用Promptfoo进行基于YAML配置的测试自动化和CI/CD集成。测试数据包含个人信息时，发送给任何提供商之前请先脱敏。
+- 多模型提示词测试是在GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash等两个或更多AI模型上运行相同提示词，并根据格式合规性、详细程度、事实准确性和指令遵守等定义标准比较输出的实践方法。
+- PromptQuorum把提示词发送给所选模型并并排显示回答，公开测试版期间免费。Promptfoo是基于配置文件的开源工具，支持OpenAI、Anthropic、Google和本地模型。Braintrust提供基于数据集的评测。
+- 应按自身质量标准和使用场景选择，而不是跟随竞争对手。测试基础设施支持且满足延迟和成本上限的模型。GPT-6.2 Sol、Claude Sonnet 5.5和Gemini 3.8 Flash是覆盖三家厂商的一种起步组合。
+- 部分可以。测试矩阵能显示哪些模型在你的领域事实错误更多。对比回答可发现只有某个模型提出的说法，但多个模型也可能一起出错，重要事实请查证来源。
+- 任何能力足够的模型都可以起草用例；要大量生成时，像Claude Haiku 5.5这样低价、快速的模型较实用。请逐条人工检查，加入真实输入，不要让生成用例的模型成为唯一评分者。
+- 每增加一个提供商，就多一方收到你的输入。请移除个人信息，阅读各API的数据使用和保留条款；在中国处理数据时，还要核查《个人信息保护法》和《数据安全法》下的告知同意与数据出境要求。通过Ollama等运行本地模型时，提示词留在本机。本文不构成法律建议。
+- [如何跨模型测试提示词](/zh/prompt-engineering/how-to-test-prompts-across-models)
+- [提示词评估指标](/zh/prompt-engineering/prompt-evaluation-metrics)
+- [提示词测试与评估工具](/zh/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust、PromptHub、Vellum与Promptfoo对比](/zh/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [如何评估提示词质量](/zh/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/zh/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic：Claude Sonnet 5.5概览
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- https://ai.google.dev/gemini-api/docs/pricing
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- 建议对格式、详细程度、准确性、指令遵守和语气这5个维度分别评分。
+- 用10至20个测试用例和1/2/3评分标准，让模型选择有量化依据。
+- 如果没有模型超过最高分的80%，先修改提示词，再选模型。
+- PromptQuorum公开测试版期间免费对比；Promptfoo用YAML配置运行测试套件并接入CI/CD。
+- 每增加一个提供商，测试输入就多发给一方：发送前先移除个人信息。
+- 准备一个用同样用例测试过的备用模型，以应对主模型API故障。
+- GPT-6.2 Sol、Claude Sonnet 5.5与Gemini 3.8 Flash对比
+- اختبار النماذج المتعددة للـ ⁨prompt⁩: مقارنة المخرجات عبر ⁨GPT-6.2⁩ و⁨Claude⁩ و⁨Gemini⁩
+- اختبار النماذج المتعددة: ⁨GPT-6.2⁩ و⁨Claude⁩ و⁨Gemini⁩
+- اختبار الـ prompt متعدد النماذج: لماذا تختلف مخرجات GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash، وكيف تبني مصفوفة اختبار.
+- اختبار الـ ⁨prompt⁩ متعدد النماذج: ⁨GPT-6.2 Sol⁩ مقابل ⁨Claude⁩ مقابل ⁨Gemini⁩. مصفوفة الاختبار والتقييم و⁨PromptQuorum + Promptfoo⁩.
+- **اختبار الـ prompt متعدد النماذج هو ممارسة تشغيل الـ prompt ذاته على نموذجَين أو أكثر من نماذج الذكاء الاصطناعي لمقارنة جودة المخرجات واتساقها والامتثال للتنسيق.** قد ينتج prompt يعمل على GPT-6.2 Sol تنسيقًا غير متسق على Claude Sonnet 5.5 أو إجابات مطولة على Gemini 3.8 Flash — يكشف الاختبار النموذج
+- قد تختلف الإعدادات الافتراضية بين النماذج في الإسهاب والتنسيق واتباع التعليمات — prompt يعمل على GPT-6.2 Sol قد يفشل على Claude أو Gemini
+- اختبر على نموذجَين على الأقل، ويُفضَّل 3 أو أكثر (GPT-6.2 Sol، Claude Sonnet 5.5، Gemini 3.8 Flash) قبل النشر في بيئة الإنتاج
+- PromptQuorum يقارن الإجابات جنبًا إلى جنب، مجانًا خلال المرحلة التجريبية العامة؛ Promptfoo يؤتمت الاختبار بملف ضبط ويتكامل مع CI/CD
+- كيف تجعل الاختبارات قابلة للتكرار
+- مقارنة GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash
+- الأخطاء الشائعة في اختبار النماذج المتعددة
+- اختبار النماذج المتعددة للـ prompt: مقارنة المخرجات عبر GPT-6.2 وClaude وGemini
+- يكشف اختبار النماذج المتعددة كيف يتصرف الـ prompt ذاته على GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash قبل أن تصل الفروق إلى المستخدمين.
+- يرسل PromptQuorum الـ prompt إلى النماذج التي تختارها وهو مجاني خلال الإصدار التجريبي العام. ويشغّل Promptfoo مجموعات اختبار قائمة على ملفات ضبط للنماذج المستضافة والمحلية.
+- **اختبار الـ prompts عبر نماذج متعددة ضروري لأن لكل نموذج توزيع تدريب مختلف يُنتج إعدادات افتراضية متباينة للإسهاب والتنسيق واتباع التعليمات.** prompt يُعيد بشكل موثوق كائن JSON نظيفًا على GPT-6.2 Sol قد يُعيد شرحًا بصيغة markdown مع JSON مضمّن على Claude Sonnet 5.5 — مما يُعطّل التحليل اللاحق.
+- **توزيعات تدريب مختلفة:** تم تدريب GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash على بيانات مختلفة وضُبطت بتفضيلات RLHF متباينة. التعليمة ذاتها تُنتج إعدادات افتراضية مختلفة. لا يمكنك افتراض أن prompt يعمل على نموذج واحد سينتقل بسلاسة إلى نموذج آخر.
+- **يُستحسن تقييم خمسة أبعاد كلًّا على حدة عند تشغيل prompt واحد على عدة نماذج: الالتزام بالتنسيق، والإسهاب، ودقة المعلومات، واتباع التعليمات، والنبرة.** بذلك تبقى معايير التقييم محددة بما يكفي.
+- **الالتزام بالتنسيق:** هل تتبع المخرجات التنسيق المطلوب مثل JSON أو جدول markdown أو أسماء حقول محددة؟ تحقّق مما إذا كان النموذج يضيف نصًا أو كتل شيفرة حوله.
+- **الإسهاب:** قد يختلف الطول ومستوى التفصيل مع الـ prompt ذاته. حدد حدًا للطول وسجّل النماذج التي تلتزم به.
+- **دقة المعلومات:** تختلف معدلات الخطأ حسب المجال والنموذج. اطرح الأسئلة الواقعية نفسها على كل المرشحين وقارنها بمرجع تعرف أنه صحيح.
+- **اتباع التعليمات:** قد تُعالَج التعليمات المتداخلة والقيود السلبية (لا تُدرج X) بطرق مختلفة. اختبر أصعب أنماطك صراحةً.
+- **النبرة:** قد يختلف الأسلوب الافتراضي بين النماذج. إذا كانت النبرة مهمة فقيّمها معيارًا مستقلًا.
+- **مصفوفة اختبار متعدد النماذج هي شبكة منظمة: الصفوف هي حالات الاختبار (10–20)، والأعمدة هي النماذج (GPT-6.2 Sol، Claude Sonnet 5.5، Gemini 3.8 Flash، واختياريًا نموذج محلي)، وكل خلية تحتوي على درجة 1 أو 2 أو 3.** يمنحك تجميع البيانات حسب النموذج ونوع حالة الاختبار أساسًا كميًا لاختيار النموذج.
+- كيف تجعل الاختبارات قابلة للتكرار
+- **لا تفيد المقارنة إلا إذا استطعت إعادتها والحصول على نتيجة قابلة للمقارنة.** سجّل في كل تشغيل ما يلي:
+- **مجموعة اختبار ثابتة:** استخدم المدخلات نفسها لكل النماذج. مدخلات المستخدمين الحقيقية بعد حذف البيانات الشخصية قد تكشف أخطاء لا تظهر في الأمثلة المصطنعة.
+- **إصدارات الـ prompt:** رقّم كل إصدار، وإلا فلن تعرف إن تغيّرت الدرجة بسبب الـ prompt أم النموذج.
+- **معرّف النموذج والإعدادات بدقة:** دوّن المعرّف مثل claude-sonnet-5-5 ومستوى الجهد أو الاستدلال وحد المخرجات.
+- **تشغيل متكرر:** كرّر الحالات غير المستقرة عدة مرات، فالمخرج الواحد عينة واحدة.
+- **مُقيِّم منفصل:** إذا قيّم نموذج المخرجات فاختر نموذجًا غير الذي أنتجها، كما يقترح [دليل التقييم من Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)، وراجع بعض الدرجات يدويًا.
+- **أعد التشغيل عند تغيّر النماذج:** كرّر المجموعة حين يطلق مزوّد نموذجًا أو يوقفه.
+- **أداتان تؤديان مهمتين مختلفتين في اختبار الـ prompt متعدد النماذج: PromptQuorum للإرسال المتزامن والمقارنة الجانبية، وPromptfoo لأتمتة مجموعات الاختبار القائمة على ملفات الضبط.**
+- **PromptQuorum:** أدخل prompt واحدًا واختر النماذج واقرأ الإجابات جنبًا إلى جنب. مجاني خلال الإصدار التجريبي العام. مناسب لـ: المقارنة اليدوية السريعة ومراجعة الفريق قبل بناء مجموعة اختبار آلية.
+- **Promptfoo:** أداة مفتوحة المصدر تعمل بملف ضبط. تعرّف فيه بصيغة YAML الـ prompts وحالات الاختبار وقواعد التحقق، وتدعم OpenAI وAnthropic وGoogle والنماذج المحلية عبر Ollama. الأمر promptfoo eval يُنتج تقريرًا مُقيَّمًا. مناسبة لـ: اختبار الانحدار وCI والمجموعات الكبيرة.
+- **إعداد ثلاثة نماذج في Promptfoo:** ثبّت الأداة عبر npm install -g promptfoo. في الملف promptfooconfig.yaml أضف المزوّدين openai:gpt-6.2-sol وanthropic:messages:claude-sonnet-5-5 وgoogle:gemini-3.8-flash، ثم الـ prompts وخمس حالات اختبار على الأقل مع قواعد assert، وشغّل promptfoo eval.
+- مقارنة GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash
+- الأسعار المعلنة لواجهة API القياسية لدى كل مزوّد لكل مليون token حتى 13 ديسمبر 2026. لم يختبر PromptQuorum هذه الإصدارات الثلاثة بعضها مقابل بعض، لذا يعرض الجدول ما يمكنك التحقق منه قبل الاختبار.
+- اختبر على نموذجَين على الأقل، ويُفضَّل 3.
+- **التقسيم حسب نوع المهمة:** لا يفوز نموذج واحد في كل الفئات، فقد يتقدم أحدها في المخرجات المنظمة وآخر في التحليل المطوّل. وجّه كل نوع مهمة إلى النموذج الأعلى درجة فيه.
+- **نهج التوافق:** يقارن تحليل Quorum في PromptQuorum إجابات عدة نماذج ويُظهر مواضع الاتفاق والاختلاف. الاتفاق مؤشر لا دليل، فتحقّق من الادعاءات المختلف عليها من مصدر.
+- إذا لم يتجاوز أي نموذج 80% من الدرجة القصوى الممكنة فأصلح الـ prompt قبل اختيار النموذج. الـ prompt الضعيف يضعف أداؤه عادةً على كل النماذج.
+- إذا فاز نموذج في حالات JSON وآخر في حالات التحليل فوجّه حسب نوع المهمة. اعتمد على درجاتك لا على السمعة العامة للنموذج.
+- تشغيل كل مدخل على ثلاثة نماذج يعني ثلاثة استدعاءات مدفوعة، ويحدد أبطؤها زمن الاستجابة. استخدمه حيث تكون الإجابة الخاطئة مكلفة.
+- ليست كل النماذج تقبل درجة الحرارة
+- يُعيد Claude Sonnet 5.5 خطأً عند ضبط temperature أو top_p أو top_k، ويحذف Promptfoo قيمة temperature لنماذج الاستدلال التي يتعرف عليها. سجّل الإعدادات المستخدمة فعليًا.
+- يُشغّل اختبار الـ prompt متعدد النماذج الـ prompt ذاته على نموذجَين أو أكثر (GPT-6.2 Sol، Claude Sonnet 5.5، Gemini 3.8 Flash) ويقارن المخرجات وفق معايير جودة محددة للكشف عن التباين في التنسيق والإسهاب والدقة واتباع التعليمات والنبرة. ابنِ مصفوفة اختبار من 10–20 حالة ونظام تقييم 1/2/3 لتحديد النموذج
+- اختبار الـ prompt متعدد النماذج هو ممارسة تشغيل الـ prompt ذاته على نموذجَين أو أكثر من نماذج الذكاء الاصطناعي — مثل GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash — ومقارنة المخرجات وفق معايير جودة محددة كالامتثال للتنسيق والإسهاب والدقة واتباع التعليمات.
+- يُدرَّب كل نموذج على توزيعات بيانات مختلفة بتفضيلات RLHF متباينة، مما يعني أن لكل منها إعدادات افتراضية مختلفة للإسهاب والنبرة والامتثال للتنسيق واتباع التعليمات. prompt يُنتج كائن JSON موجزًا على GPT-6.2 Sol قد يُنتج شرحًا بصيغة markdown مع JSON مضمّن على Claude، وفقرة مطولة مع JSON مدفون بداخلها ع
+- يرسل PromptQuorum الـ prompt إلى النماذج المختارة ويعرض الإجابات جنبًا إلى جنب، مجانًا خلال الإصدار التجريبي العام. Promptfoo أداة مفتوحة المصدر تعمل بملف ضبط وتدعم OpenAI وAnthropic وGoogle والنماذج المحلية. ويوفر Braintrust تقييمًا قائمًا على مجموعات البيانات.
+- اختر النماذج وفق معايير الجودة وحالة الاستخدام لا وفق ما يستخدمه المنافسون. اختبر ما تدعمه بنيتك التحتية ويلتزم بحدود زمن الاستجابة والتكلفة. تمثل GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 3.8 Flash نقطة بداية ممكنة من ثلاثة مزوّدين.
+- جزئيًا. تُظهر مصفوفة الاختبار أي النماذج يرتكب أخطاء واقعية أكثر في مجالك. وقد تكشف مقارنة الإجابات ادعاءً ينفرد به نموذج، لكن عدة نماذج قد تخطئ معًا، فتحقّق من الحقائق المهمة من مصدر.
+- أي نموذج أستخدم لتوليد حالات الاختبار؟
+- يستطيع أي نموذج قادر صياغة الحالات؛ ولإنتاج عدد كبير يُعد نموذج سريع ومنخفض السعر مثل Claude Haiku 5.5 خيارًا عمليًا. راجع كل حالة يدويًا وأضف مدخلات حقيقية، ولا تجعل النموذج الذي كتبها المقيِّم الوحيد.
+- ما الذي يجب التحقق منه قبل إرسال بيانات الاختبار إلى عدة مزوّدين؟
+- يستلم كل مزوّد تضيفه مدخلاتك. احذف البيانات الشخصية، واقرأ شروط استخدام البيانات والاحتفاظ بها لكل API، وتحقق من متطلبات أنظمة حماية البيانات المطبقة عليك، مثل نظام حماية البيانات الشخصية السعودي، ومنها نقل البيانات خارج البلد. النموذج المحلي، عبر Ollama مثلًا، يُبقي الـ prompts على جهازك. هذا ليس ا
+- [كيفية اختبار الـ prompts عبر نماذج متعددة](/ar/prompt-engineering/how-to-test-prompts-across-models)
+- [مقاييس تقييم الـ prompt](/ar/prompt-engineering/prompt-evaluation-metrics)
+- [أدوات اختبار الـ prompts وتقييمها](/ar/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [مقارنة Braintrust وPromptHub وVellum وPromptfoo](/ar/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [كيف تقيّم جودة الـ prompt](/ar/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/ar/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: نظرة على Claude Sonnet 5.5
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: توثيق مزوّد Anthropic
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- Anthropic: معايير النجاح وبناء التقييمات
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
+- 멀티모델 프롬프트 테스트: GPT-6.2, Claude, Gemini 출력 비교
+- 멀티모델 프롬프트 테스트: GPT-6.2, Claude, Gemini 비교
+- 멀티모델 프롬프트 테스트: GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash의 출력이 다른 이유와 테스트 매트릭스 구축 방법을 안내합니다.
+- 멀티모델 테스트: GPT-6.2 Sol vs Claude vs Gemini. 테스트 매트릭스, 채점, PromptQuorum + Promptfoo.
+- **멀티모델 프롬프트 테스트란 동일한 프롬프트를 2개 이상의 AI 모델에서 실행하여 출력 품질, 일관성, 서식 준수를 비교하는 방법입니다.** GPT-6.2 Sol에서 작동하는 프롬프트가 Claude Sonnet 5.5에서는 일관성 없는 서식을 생성하거나, Gemini 3.8 Flash에서는 장황한 응답을 생성할 수 있습니다. 테스트를 통해 품질 기준에 가장 적합한 모델을 파악할 수 있습니다.
+- 모델마다 상세도, 서식, 지시 준수의 기본값이 다를 수 있습니다. GPT-6.2 Sol에서 작동하는 프롬프트가 Claude나 Gemini에서는 실패할 수 있습니다.
+- 프로덕션 배포 전 최소 2개 모델, 이상적으로는 3개 이상(GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash)에서 테스트하십시오.
+- PromptQuorum은 나란히 비교 기능을 제공하며 공개 베타 기간에는 무료입니다. Promptfoo는 구성 파일 기반 테스트를 자동화하고 CI/CD와 통합됩니다.
+- GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash 비교
+- 멀티모델 프롬프트 테스트: GPT-6.2, Claude, Gemini 출력 비교
+- 멀티모델 테스트는 동일한 프롬프트가 GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash에서 어떻게 동작하는지 사용자에게 도달하기 전에 파악하게 해줍니다.
+- PromptQuorum은 선택한 모델에 프롬프트를 보내며 공개 베타 기간에는 무료입니다. Promptfoo는 호스팅 및 로컬 모델용 구성 파일 기반 테스트 스위트를 실행합니다.
+- **여러 모델에서 프롬프트를 테스트하는 것이 필요한 이유는 각 모델이 다른 학습 데이터 분포를 가지고 있어 상세도, 서식, 지시 준수에 대한 기본값이 달라지기 때문입니다.** GPT-6.2 Sol에서 깔끔한 JSON 객체를 안정적으로 반환하는 프롬프트가 Claude Sonnet 5.5에서는 JSON이 포함된 마크다운 설명을 반환하여 후속 파싱을 중단시킬 수 있습니다.
+- **다른 학습 데이터 분포:** GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash는 각각 다른 데이터로 학습되었고 다른 RLHF 설정으로 조정되었습니다. 동일한 지시가 다른 기본 출력을 생성합니다. 한 모델에서 작동하는 프롬프트가 다른 모델로 깔끔하게 이전될 것이라고 가정할 수 없습니다.
+- **하나의 프롬프트를 여러 모델에서 실행할 때는 서식 준수, 상세도, 사실 정확성, 지시 준수, 어조의 다섯 가지를 따로 채점하는 것이 좋습니다.** 그래야 채점 기준이 충분히 구체적으로 유지됩니다.
+- **서식 준수:** JSON, 마크다운 표, 지정한 필드명 등 요청한 형식을 따릅니까? 앞뒤에 설명문이나 코드 블록을 덧붙이는지 확인하십시오.
+- **상세도:** 같은 프롬프트에서도 길이와 세부 수준이 달라질 수 있습니다. 길이 제한을 정하고 어떤 모델이 지키는지 기록하십시오.
+- **사실 정확성:** 오류 비율은 분야와 모델에 따라 다릅니다. 모든 후보에 같은 사실 질문을 하고 검증된 참조 자료와 비교하십시오.
+- **지시 준수:** 중첩 지시와 부정 제약(X를 포함하지 말 것)은 처리 방식이 다를 수 있습니다. 가장 어려운 패턴을 직접 테스트하십시오.
+- **어조:** 기본 문체는 모델마다 다를 수 있습니다. 어조가 중요하면 별도 기준으로 채점하십시오.
+- **멀티모델 테스트 매트릭스는 구조화된 그리드입니다: 행은 테스트 케이스(10~20개), 열은 모델(GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash, 선택적으로 로컬 모델), 각 셀에는 1, 2, 3 중 하나의 점수가 포함됩니다.** 모델별 및 테스트 케이스 유형별로 집계하면 모델 선택의 정량적 근거를 얻을 수 있습니다.
+- **비교는 다시 실행해 비교 가능한 결과를 얻을 수 있어야 쓸모가 있습니다.** 실행할 때마다 다음을 기록하십시오.
+- **고정된 테스트 세트:** 모든 모델에 같은 입력을 사용합니다. 개인정보를 제거한 실제 사용자 입력은 지어낸 예시에서 보이지 않는 실패를 드러낼 수 있습니다.
+- **프롬프트 버전 관리:** 버전마다 번호를 붙입니다. 그렇지 않으면 점수 변화가 프롬프트 때문인지 모델 때문인지 알 수 없습니다.
+- **정확한 모델 ID와 설정:** claude-sonnet-5-5 같은 ID, effort 또는 추론 수준, 출력 한도를 남깁니다.
+- **반복 실행:** 결과가 불안정한 케이스는 여러 번 실행합니다. 출력 하나는 표본 하나일 뿐입니다.
+- **별도의 채점 모델:** 모델이 채점한다면 [Anthropic 평가 가이드](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)의 제안대로 출력을 만든 모델과 다른 모델을 쓰고 일부는 사람이 확인합니다.
+- **모델 변경 시 재실행:** 공급사가 모델을 출시하거나 종료하면 테스트를 다시 돌립니다.
+- **두 가지 도구가 멀티모델 프롬프트 테스트의 서로 다른 두 작업을 맡습니다: 동시 전송 및 나란히 비교를 위한 PromptQuorum, 구성 파일 기반 테스트 스위트 자동화를 위한 Promptfoo.**
+- **PromptQuorum:** 프롬프트 하나를 입력하고 모델을 선택하면 답변을 나란히 볼 수 있습니다. 공개 베타 기간에는 무료입니다. 적합한 용도: 자동화 전의 빠른 수동 비교와 팀 검토.
+- **Promptfoo:** 구성 파일로 동작하는 오픈소스 도구입니다. YAML에 프롬프트, 테스트 케이스, assert 규칙을 정의하며 OpenAI, Anthropic, Google, Ollama 기반 로컬 모델을 지원합니다. promptfoo eval로 채점 보고서를 만듭니다. 적합한 용도: 회귀 테스트, CI, 대규모 테스트 스위트.
+- **Promptfoo에 세 모델 설정:** npm install -g promptfoo로 설치한 뒤 promptfooconfig.yaml에 openai:gpt-6.2-sol, anthropic:messages:claude-sonnet-5-5, google:gemini-3.8-flash 프로바이더를 지정하고, 프롬프트와 assert 규칙이 있는 테스트 케이스 5개 이상을 추가한 다음 promptfoo eval을 실행합니다.
+- GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash 비교
+- 각 공급사의 표준 API 정가(100만 토큰당, 2026년 12월 13일 기준)입니다. PromptQuorum은 이 세 버전을 서로 비교 테스트하지 않았으므로, 표에는 테스트 전에 확인할 수 있는 정보만 담았습니다.
+- 최소 2개 모델, 이상적으로는 3개에서 테스트하십시오.
+- **작업 유형별 분할:** 모든 범주에서 이기는 모델이 없는 경우입니다. 예를 들어 한 모델은 구조화 출력, 다른 모델은 장문 분석에서 앞설 수 있습니다. 유형별로 점수가 가장 높은 모델에 배정하십시오.
+- **합의 접근법:** PromptQuorum의 Quorum 분석은 여러 모델의 답변을 비교해 일치점과 차이점을 보여줍니다. 일치는 단서일 뿐 증명이 아니므로 논쟁이 되는 주장은 출처로 확인하십시오.
+- 어떤 모델도 최대 점수의 80%를 넘지 못하면 모델을 고르기 전에 프롬프트를 수정하십시오. 약한 프롬프트는 대개 모든 모델에서 성과가 낮습니다.
+- JSON 케이스와 분석 케이스의 승자가 다르면 작업 유형별로 배정하십시오. 모델의 일반적인 평판이 아니라 자신의 점수로 판단하십시오.
+- 모든 입력을 세 모델에서 실행하면 과금 호출이 세 번이고, 응답 시간은 가장 느린 모델이 정합니다. 오답의 대가가 큰 경우에 사용하십시오.
+- Claude Sonnet 5.5는 temperature, top_p, top_k를 지정하면 오류를 반환하고, Promptfoo는 인식한 추론 모델에서 temperature를 생략합니다. 실제 적용된 설정을 기록하십시오.
+- 멀티모델 프롬프트 테스트는 동일한 프롬프트를 2개 이상의 AI 모델(GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash)에서 실행하고 서식, 상세도, 정확성, 지시 준수, 어조에 따라 출력이 어떻게 달라지는지 파악하기 위해 정의된 품질 기준으로 출력을 비교합니다. 10~20개 테스트 케이스와 1/2/3 채점 기준이 있는 테스트 매트릭스를 구축하여 어떤 모델이 프로덕션 품질 요건에 가장 적합한지 정량화하십시오. 80% 미만인 모델은 거부하고 프롬프트를 수정하십시오. 동시 테스트에는 PromptQuo
+- 멀티모델 프롬프트 테스트는 GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash와 같은 두 개 이상의 AI 모델에서 동일한 프롬프트를 실행하고, 서식 준수, 상세도, 정확성, 지시 준수와 같은 정의된 품질 기준으로 출력을 비교하는 방법입니다.
+- 각 모델은 다른 데이터 분포와 다른 RLHF 설정으로 학습되었기 때문에, 상세도, 어조, 서식 준수, 지시 준수에 대한 기본값이 다릅니다. GPT-6.2 Sol에서 간결한 JSON 객체를 생성하는 프롬프트가 Claude에서는 JSON이 포함된 마크다운 설명을, Gemini에서는 JSON이 내부에 묻혀 있는 장황한 단락을 생성할 수 있습니다.
+- PromptQuorum은 선택한 모델에 프롬프트를 보내 답변을 나란히 보여주며 공개 베타 기간에는 무료입니다. Promptfoo는 구성 파일 기반 오픈소스 도구로 OpenAI, Anthropic, Google, 로컬 모델을 지원합니다. Braintrust는 데이터셋 기반 평가를 제공합니다.
+- 경쟁사가 아니라 품질 기준과 사용 사례에 맞춰 고르십시오. 인프라에서 지원되고 지연 시간·비용 한도를 충족하는 모델을 테스트합니다. GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash는 세 공급사를 아우르는 시작 조합의 한 예입니다.
+- 부분적으로 가능합니다. 테스트 매트릭스로 해당 분야에서 사실 오류가 더 많은 모델을 알 수 있습니다. 답변을 비교하면 한 모델만 내놓는 주장을 찾을 수 있지만 여러 모델이 함께 틀릴 수도 있으므로 중요한 사실은 출처로 확인하십시오.
+- 테스트 케이스는 어떤 모델로 생성해야 합니까?
+- 충분한 성능의 모델이면 초안을 만들 수 있습니다. 대량 생성에는 Claude Haiku 5.5처럼 저렴하고 빠른 모델이 실용적입니다. 모든 케이스를 직접 검토하고 실제 입력을 추가하며, 케이스를 만든 모델만 채점자로 두지 마십시오.
+- 여러 제공업체에 테스트 데이터를 보내기 전에 무엇을 확인해야 합니까?
+- 제공업체를 추가할 때마다 입력을 받는 곳이 늘어납니다. 개인정보를 제거하고 각 API의 데이터 이용·보관 조건을 읽은 뒤, 개인정보 보호법(PIPA)상 처리 위탁과 국외 이전 요건을 확인하십시오. Ollama 등으로 실행하는 로컬 모델은 프롬프트가 내 컴퓨터에 남습니다. 이는 법률 자문이 아닙니다.
+- [여러 모델에서 프롬프트 테스트하는 방법](/ko/prompt-engineering/how-to-test-prompts-across-models)
+- [프롬프트 평가 지표](/ko/prompt-engineering/prompt-evaluation-metrics)
+- [프롬프트 테스트·평가 도구](/ko/prompt-engineering/best-prompt-testing-evaluation-tools)
+- [Braintrust, PromptHub, Vellum, Promptfoo 비교](/ko/prompt-engineering/braintrust-vs-prompthub-vs-vellum-vs-promptfoo)
+- [프롬프트 품질 평가 방법](/ko/prompt-engineering/how-to-evaluate-prompt-quality)
+- https://www.promptquorum.com/ko/features
+- https://developers.openai.com/api/docs/pricing
+- Anthropic: Claude Sonnet 5.5 개요
+- https://platform.claude.com/docs/en/models/sonnet-5-5/overview
+- https://ai.google.dev/gemini-api/docs/pricing
+- Promptfoo: Anthropic 프로바이더 문서
+- https://www.promptfoo.dev/docs/providers/anthropic/
+- https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
