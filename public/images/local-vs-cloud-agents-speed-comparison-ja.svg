@@ -17,7 +17,7 @@
   <text x="48" y="230" font-size="12" fill="#49454F" font-family="system-ui, sans-serif">無制限 (ベンダー)</text>
 
   <text x="48" y="260" font-weight="700" fill="#1C1B1F" font-family="system-ui, sans-serif">コスト:</text>
-  <text x="48" y="280" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">$20/1M トークン</text>
+  <text x="48" y="280" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">$4〜4.50/1M トークン</text>
 
   <!-- Right Panel: Local Agents (Slower) -->
   <rect x="432" y="55" width="340" height="260" rx="6" fill="#FFFFFF" stroke="#EA4335" stroke-width="2"/>

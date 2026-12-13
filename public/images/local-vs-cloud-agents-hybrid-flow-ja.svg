@@ -37,7 +37,7 @@
   <circle cx="300" cy="260" r="22" fill="#6750A4"/>
   <text x="300" y="268" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="system-ui, sans-serif">4</text>
   <text x="300" y="305" font-size="13" font-weight="700" fill="#1C1B1F" text-anchor="middle" font-family="system-ui, sans-serif">クラウド エージェント</text>
-  <text x="300" y="325" font-family="'SF Mono', Monaco, monospace" font-size="10" fill="#49454F" text-anchor="middle">GPT-4</text>
+  <text x="300" y="325" font-family="'SF Mono', Monaco, monospace" font-size="10" fill="#49454F" text-anchor="middle">GPT-5.6</text>
 
   <!-- Cloud results box -->
   <rect x="240" y="330" width="120" height="18" rx="3" fill="#E3F2FD" stroke="#1976D2" stroke-width="1"/>
