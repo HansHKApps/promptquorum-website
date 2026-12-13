@@ -334,10 +334,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Solair AI](/power-local-llm/solair-ai-review)',
-            Platforms: 'iOS',
-            'Price and license': 'Free, closed source',
+            Platforms: 'iOS, iPadOS, macOS, watchOS, visionOS',
+            'Price and license': 'Freemium (one-time Pro), closed source',
             'Where models run': 'On the device, optional own-key cloud fallback',
-            'Key difference': 'iPhone only, local first',
+            'Key difference': 'Apple devices only, local first',
           },
           {
             App: '[PocketPal AI](/power-local-llm/pocketpal-ai-review)',
@@ -765,10 +765,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Solair AI](/de/power-local-llm/solair-ai-review)',
-            Plattformen: 'iOS',
-            'Preis und Lizenz': 'Kostenlos, geschlossener Quellcode',
+            Plattformen: 'iOS, iPadOS, macOS, watchOS, visionOS',
+            'Preis und Lizenz': 'Freemium (einmaliges Pro), geschlossener Quellcode',
             'Wo die Modelle laufen': 'Auf dem Gerät, optionaler Cloud-Fallback mit eigenem Schlüssel',
-            'Wichtigster Unterschied': 'Nur iPhone, lokal zuerst',
+            'Wichtigster Unterschied': 'Nur Apple-Geräte, lokal zuerst',
           },
           {
             App: '[PocketPal AI](/de/power-local-llm/pocketpal-ai-review)',
@@ -1196,10 +1196,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Application: '[Solair AI](/fr/power-local-llm/solair-ai-review)',
-            Plateformes: 'iOS',
-            'Prix et licence': 'Gratuit, code fermé',
+            Plateformes: 'iOS, iPadOS, macOS, watchOS, visionOS',
+            'Prix et licence': 'Freemium (Pro en achat unique), code fermé',
             'Où tournent les modèles': 'Sur l\'appareil, repli cloud facultatif avec votre clé',
-            'Différence clé': 'iPhone uniquement, local d\'abord',
+            'Différence clé': 'Appareils Apple uniquement, local d’abord',
           },
           {
             Application: '[PocketPal AI](/fr/power-local-llm/pocketpal-ai-review)',
@@ -1621,10 +1621,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'アプリ': '[Solair AI](/ja/power-local-llm/solair-ai-review)',
-            'プラットフォーム': 'iOS',
-            '価格とライセンス': '無料、クローズドソース',
+            'プラットフォーム': 'iOS, iPadOS, macOS, watchOS, visionOS',
+            '価格とライセンス': 'フリーミアム（Proは買い切り）、クローズドソース',
             'モデルの実行場所': '端末上、任意で自分のキーによるクラウド代替',
-            '主な違い': 'iPhone専用でローカル優先',
+            '主な違い': 'Appleデバイスのみ、ローカル優先',
           },
           {
             'アプリ': '[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)',
@@ -2044,10 +2044,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '应用': '[Solair AI](/zh/power-local-llm/solair-ai-review)',
-            '平台': 'iOS',
-            '价格与许可证': '免费，闭源',
+            '平台': 'iOS, iPadOS, macOS, watchOS, visionOS',
+            '价格与许可证': '免费增值（Pro 一次性购买），闭源',
             '模型运行位置': '设备端，可选用自己密钥的云端回退',
-            '主要区别': '仅限 iPhone，本地优先',
+            '主要区别': '仅限 Apple 设备，本地优先',
           },
           {
             '应用': '[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)',
@@ -2475,10 +2475,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Solair AI](/es/power-local-llm/solair-ai-review)',
-            Plataformas: 'iOS',
-            'Precio y licencia': 'Gratis, código cerrado',
+            Plataformas: 'iOS, iPadOS, macOS, watchOS, visionOS',
+            'Precio y licencia': 'Freemium (Pro de pago único), código cerrado',
             'Dónde se ejecutan los modelos': 'En el dispositivo, respaldo opcional en la nube con tu clave',
-            'Diferencia clave': 'Solo iPhone, primero local',
+            'Diferencia clave': 'Solo dispositivos Apple, local primero',
           },
           {
             App: '[PocketPal AI](/es/power-local-llm/pocketpal-ai-review)',
@@ -2906,10 +2906,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Aplicativo: '[Solair AI](/pt/power-local-llm/solair-ai-review)',
-            Plataformas: 'iOS',
-            'Preço e licença': 'Grátis, código fechado',
+            Plataformas: 'iOS, iPadOS, macOS, watchOS, visionOS',
+            'Preço e licença': 'Freemium (Pro em compra única), código fechado',
             'Onde os modelos rodam': 'No aparelho, alternativa opcional na nuvem com sua chave',
-            'Diferença-chave': 'Somente iPhone, local em primeiro lugar',
+            'Diferença-chave': 'Somente dispositivos Apple, local primeiro',
           },
           {
             Aplicativo: '[PocketPal AI](/pt/power-local-llm/pocketpal-ai-review)',
@@ -3331,10 +3331,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'التطبيق': '[Solair AI](/ar/power-local-llm/solair-ai-review)',
-            'المنصات': 'iOS',
-            'السعر والترخيص': 'مجاني، مغلق المصدر',
+            'المنصات': 'iOS, iPadOS, macOS, watchOS, visionOS',
+            'السعر والترخيص': 'مجاني مع Pro بدفعة واحدة، مغلق المصدر',
             'مكان تشغيل النماذج': 'على الجهاز، مع بديل سحابي اختياري بمفتاحك',
-            'الفرق الرئيسي': 'iPhone فقط، والأولوية للمحلي',
+            'الفرق الرئيسي': 'أجهزة Apple فقط، المحلي أولًا',
           },
           {
             'التطبيق': '[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)',
@@ -3756,10 +3756,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '앱': '[Solair AI](/ko/power-local-llm/solair-ai-review)',
-            '플랫폼': 'iOS',
-            '가격 및 라이선스': '무료, 비공개 소스',
+            '플랫폼': 'iOS, iPadOS, macOS, watchOS, visionOS',
+            '가격 및 라이선스': '부분 유료(Pro 일회성 구매), 비공개 소스',
             '모델 실행 위치': '기기 내, 선택적으로 내 키를 쓰는 클라우드 대체',
-            '핵심 차이점': 'iPhone 전용, 로컬 우선',
+            '핵심 차이점': 'Apple 기기 전용, 로컬 우선',
           },
           {
             '앱': '[PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)',
