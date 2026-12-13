@@ -1,0 +1,1242 @@
+
+## 2026-12-13 (vs origin/main)
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), built by developer [Siddhesh Sonar](https://github.com/Siddhesh2377) and published as open source under the [MIT license](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE), is a free Android app that ru
+- **ToolNeuron is a free, open-source (MIT) Android app that runs GGUF language models entirely on-device via llama.cpp, with document RAG, voice input/output, and an OpenAI-compatible local HTTP server — no cloud component, no telemetry, per the project\'s own README.** The optional web search is the
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Releases and Project Status
+- Security: local data is encrypted with Android Keystore AES-256-GCM; you can add an Argon2id-protected app password or choose "No lock", per the source code.
+- Release status: latest tagged release [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) from May 16, 2026; the repository was last updated November 26, 2026.
+- **ToolNeuron is available from Google Play or as a direct APK download from its GitHub Releases page.** The Play listing shows May 16, 2026 as its last update, the same date as release v3.0.
+- Releases and Project Status
+- **The latest tagged ToolNeuron release is [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) from May 16, 2026; the [repository](https://github.com/Siddhesh2377/ToolNeuron) was last updated on November 26, 2026.** PromptQuorum has not tested the app, so the points below come from t
+- v3.0 was a ground-up rewrite that raised the minimum to Android 12 and added vision, web search, image generation, and an app guide.
+- The November 26, 2026 commits include fixes for keystore fallback, document-embedding models, model-store sorting, and loading large models. No newer tagged release than v3.0 was listed.
+- Open reports on GitHub include [web search not working properly](https://github.com/Siddhesh2377/ToolNeuron/issues/102) and [a crash when loading a Gemma 4 E2B vision model on Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- The Play release note says updating to the new version deletes all previous data and chats. Save anything you need first.
+- On first run you choose "App password" (at least 6 digits) or "No lock", per the setup screen in the source code. You can change this later in settings.
+- Beyond chat, the project\'s README and [v3.0 release notes](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) list: document RAG over PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV, and plain text; image input with vision models; voice input and output through sher
+- **ToolNeuron\'s stated design goal is to avoid any cloud dependency: no Google Play services requirement, no telemetry, and no server-side component for its core chat and RAG features, per the project\'s own README.**  This is reinforced by an unusually detailed, publicly documented security archite
+- Local data is protected with an Android Keystore-backed AES-256-GCM key (StrongBox-preferred where the device supports it), per the project\'s security documentation. If you turn on the app password, it is checked with Argon2id, repeated wrong entries trigger an escalating lockout, and an optional p
+- **No cloud model for core features.** Chat, RAG, and voice run on the device, per the project\'s README. Model and plugin downloads and the optional web search use the internet.
+- **Encrypted local storage.** Chats, documents, and keys are protected with Android Keystore AES-256-GCM, per the project\'s documentation; the app password is optional.
+- Encrypted local storage protects stored data, and the optional app password keeps others out of the app.
+- Free, open source (AGPL-3.0)
+- Cloud or self-hosted APIs, not on-device
+- A client for your own API keys or your own Ollama / LM Studio server
+- GGUF on device via llama.cpp, or remote APIs
+- Simpler chat client that can also use remote providers
+- **Privacy-conscious users who value a documented security model.** Encrypted local storage and an optional app password go beyond a privacy policy statement.
+- Yes. ToolNeuron is free to install and open source under the MIT license, and the Google Play description states no subscriptions or paywalls. The repository mentions a planned pro license, but no paid tier was documented when this page was written.
+- Yes, for chat, document RAG, and voice once the models are downloaded. You need a connection to download models and plugins, to update the app, and for the optional web search, which sends queries to DuckDuckGo.
+- ToolNeuron is free and open source and bundles RAG, voice, a local API server, and plugins. [Layla](/power-local-llm/layla-review) is a $19.99 paid, closed-source app for Android and iOS with a persona and roleplay focus and an optional cloud mode. [RikkaHub](/power-local-llm/rikkahub-review) is a f
+- Is ToolNeuron safe to use?
+- The source code is public, stored data is encrypted with Android Keystore, and the Play data safety section shows the developer declares no data collected or shared. PromptQuorum has not audited the code or tested the app.
+- Where can I download the ToolNeuron APK?
+- From [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (file app-release.apk, about 79 MB for v3.0) or from [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Prefer these two sources over third-party APK mirrors.
+- Why does the Google Play description mention Android 8.0 and Apache 2.0?
+- The listing text appears to describe an older version. The repository license file is MIT, and v3.0 requires Android 12 (API 31) or newer.
+- Will updating ToolNeuron delete my chats?
+- It can. The Play release note says updating to the new version deletes all previous data and chats as a security migration. Save anything you need before updating.
+- Is ToolNeuron still maintained?
+- The repository was last updated on November 26, 2026. The latest tagged release is v3.0 from May 16, 2026.
+- Android users who want a free, open-source, privacy-focused app with more than plain chat should try it; readers who want an iPhone app, a simpler single-purpose client, or a more established track record should consider [Layla](/power-local-llm/layla-review) or [PocketPal AI](/power-local-llm/pocke
+- [ToolNeuron GitHub repository](https://github.com/Siddhesh2377/ToolNeuron) — README, license, security documentation, and source code.
+- [ToolNeuron v3.0 release notes](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — features, Android 12 requirement, and known issues.
+- [RikkaHub Review](/power-local-llm/rikkahub-review) — a free, open-source Android client for cloud and self-hosted AI APIs.
+- [Maid Review](/power-local-llm/maid-review) — a free, open-source Android chat app for local GGUF models and remote APIs.
+- [PocketPal AI Review](/power-local-llm/pocketpal-ai-review) — a free, open-source local AI app for iOS and Android.
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), entwickelt von [Siddhesh Sonar](https://github.com/Siddhesh2377) und als Open Source unter der [MIT-Lizenz](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE) veröffentlicht, ist eine kostenlose Android-
+- **ToolNeuron ist eine kostenlose, quelloffene (MIT) Android-App, die GGUF-Sprachmodelle vollständig auf dem Gerät über llama.cpp ausführt, mit Dokumenten-RAG, Sprachein-/ausgabe und einem OpenAI-kompatiblen lokalen HTTP-Server — ohne Cloud-Komponente, ohne Telemetrie, laut eigenem README des Projekt
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Ja, wenn Sie eine kostenlose, quelloffene Android-App möchten, die KI-Modelle vollständig auf dem Gerät mit verschlüsseltem lokalem Speicher und ohne Cloud-Abhängigkeit ausführt, und Ihr Telefon Android 12 oder neuer nutzt. Sie fügt Dokumenten-Chat (RAG), Sprachein-/ausgabe und einen lokalen OpenAI-
+- Der lokale Speicher ist mit Android Keystore AES-256-GCM verschlüsselt; ein App-Passwort (Argon2id) ist optional.
+- Releases und Projektstand
+- Sicherheit: Lokale Daten sind mit Android Keystore AES-256-GCM verschlüsselt; laut Quellcode können Sie ein App-Passwort mit Argon2id setzen oder "No lock" wählen.
+- Release-Stand: neuestes getaggtes Release [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) vom 16. Mai 2026; das Repository wurde zuletzt am 26. November 2026 aktualisiert.
+- **ToolNeuron ist über Google Play oder als direkter APK-Download von der GitHub-Releases-Seite erhältlich.** Der Play-Eintrag nennt als letztes Update den 16. Mai 2026, dasselbe Datum wie Release v3.0.
+- Releases und Projektstand
+- **Das neueste getaggte ToolNeuron-Release ist [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) vom 16. Mai 2026; das [Repository](https://github.com/Siddhesh2377/ToolNeuron) wurde zuletzt am 26. November 2026 aktualisiert.** PromptQuorum hat die App nicht getestet; die folgenden 
+- v3.0 war eine Neuentwicklung von Grund auf, hob das Minimum auf Android 12 an und brachte Vision, Websuche, Bildgenerierung und eine App-Anleitung.
+- Die Commits vom 26. November 2026 enthalten Korrekturen beim Keystore-Ausweichweg, bei Embedding-Modellen für Dokumente, bei der Sortierung im Modell-Store und beim Laden großer Modelle. Ein neueres getaggtes Release als v3.0 war nicht aufgeführt.
+- Offene Meldungen auf GitHub betreffen unter anderem [eine nicht richtig funktionierende Websuche](https://github.com/Siddhesh2377/ToolNeuron/issues/102) und [einen Absturz beim Laden eines Gemma-4-E2B-Vision-Modells unter Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- Laut Play-Versionshinweis löscht das Update auf die neue Version alle bisherigen Daten und Chats. Sichern Sie vorher, was Sie brauchen.
+- Beim ersten Start wählen Sie laut Einrichtungsbildschirm im Quellcode "App password" (mindestens 6 Ziffern) oder "No lock". Das lässt sich später in den Einstellungen ändern.
+- Über den Chat hinaus nennen README und [Release-Notes zu v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0): Dokumenten-RAG über PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV und Klartext; Bildeingabe mit Vision-Modellen; Sprachein- und -ausgabe über sherpa-o
+- **Das erklärte Designziel von ToolNeuron ist es, jede Cloud-Abhängigkeit zu vermeiden: kein Google-Play-Dienst erforderlich, keine Telemetrie und keine serverseitige Komponente für die zentralen Chat- und RAG-Funktionen, laut eigenem README des Projekts.** Untermauert wird das durch eine ungewöhnlic
+- Lokale Daten sind laut Sicherheitsdokumentation mit einem über den Android Keystore abgesicherten AES-256-GCM-Schlüssel geschützt (StrongBox bevorzugt, sofern unterstützt). Wenn Sie das App-Passwort aktivieren, wird es mit Argon2id geprüft, wiederholte Fehleingaben führen zu länger werdenden Sperren
+- **Kein Cloud-Modell für zentrale Funktionen.** Chat, RAG und Sprache laufen laut README auf dem Gerät. Modell- und Plugin-Downloads sowie die optionale Websuche nutzen das Internet.
+- **Verschlüsselter lokaler Speicher.** Chats, Dokumente und Schlüssel sind laut Projektdokumentation mit Android Keystore AES-256-GCM geschützt; das App-Passwort ist optional.
+- Verschlüsselter lokaler Speicher schützt die Daten, das optionale App-Passwort hält andere aus der App heraus.
+- Kostenlos, quelloffen (AGPL-3.0)
+- Cloud- oder eigene APIs, nicht auf dem Gerät
+- Client für eigene API-Schlüssel oder einen eigenen Ollama- / LM-Studio-Server
+- GGUF auf dem Gerät per llama.cpp oder Remote-APIs
+- Einfacherer Chat-Client, der auch Remote-Anbieter nutzen kann
+- **Datenschutzbewusste Nutzer, die ein dokumentiertes Sicherheitsmodell schätzen.** Verschlüsselter lokaler Speicher und ein optionales App-Passwort gehen über eine Datenschutzerklärung hinaus.
+- Ja. ToolNeuron ist kostenlos installierbar und unter der MIT-Lizenz quelloffen; die Play-Beschreibung nennt keine Abos und keine Bezahlschranken. Das Repository erwähnt eine geplante Pro-Lizenz, eine kostenpflichtige Stufe war beim Verfassen dieser Seite jedoch nicht dokumentiert.
+- Ja, für Chat, Dokumenten-RAG und Sprache, sobald die Modelle heruntergeladen sind. Eine Verbindung brauchen Sie für Modell- und Plugin-Downloads, App-Updates und die optionale Websuche, die Anfragen an DuckDuckGo sendet.
+- ToolNeuron ist kostenlos, quelloffen und bündelt RAG, Sprache, einen lokalen API-Server und Plugins. [Layla](/de/power-local-llm/layla-review) ist eine kostenpflichtige, quellcodegeschlossene App für 19,99 $ für Android und iOS mit Persona- und Rollenspiel-Fokus und optionalem Cloud-Modus. [RikkaHub
+- Der Quellcode ist öffentlich, gespeicherte Daten sind über den Android Keystore verschlüsselt, und laut Play-Datensicherheitsabschnitt gibt der Entwickler an, keine Daten zu erheben oder weiterzugeben. PromptQuorum hat weder den Code geprüft noch die App getestet.
+- Wo kann ich die ToolNeuron-APK herunterladen?
+- Über [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (Datei app-release.apk, etwa 79 MB für v3.0) oder über [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Ziehen Sie diese beiden Quellen APK-Spiegelseiten von Dritten vor.
+- Warum nennt die Google-Play-Beschreibung Android 8.0 und Apache 2.0?
+- Der Eintragstext beschreibt offenbar eine ältere Version. Die Lizenzdatei im Repository ist MIT, und v3.0 benötigt Android 12 (API 31) oder neuer.
+- Löscht ein ToolNeuron-Update meine Chats?
+- Das kann passieren. Laut Play-Versionshinweis löscht das Update auf die neue Version im Rahmen einer Sicherheitsmigration alle bisherigen Daten und Chats. Sichern Sie vorher, was Sie brauchen.
+- Wird ToolNeuron noch gepflegt?
+- Das Repository wurde zuletzt am 26. November 2026 aktualisiert. Das neueste getaggte Release ist v3.0 vom 16. Mai 2026.
+- Android-Nutzer, die eine kostenlose, quelloffene, auf Datenschutz ausgelegte App mit mehr als reinem Chat möchten, sollten sie ausprobieren; Leser, die eine iPhone-App, einen einfacheren Einzelzweck-Client oder eine etabliertere Erfolgsbilanz möchten, sollten stattdessen [Layla](/de/power-local-llm/
+- [ToolNeuron-Repository auf GitHub](https://github.com/Siddhesh2377/ToolNeuron) — README, Lizenz, Sicherheitsdokumentation und Quellcode.
+- [Release-Notes zu ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — Funktionen, Voraussetzung Android 12 und bekannte Probleme.
+- [RikkaHub-Rezension](/de/power-local-llm/rikkahub-review) — ein kostenloser, quelloffener Android-Client für Cloud- und selbst gehostete KI-APIs.
+- [Maid-Rezension](/de/power-local-llm/maid-review) — eine kostenlose, quelloffene Android-Chat-App für lokale GGUF-Modelle und Remote-APIs.
+- [PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review) — eine kostenlose, quelloffene App für lokale KI auf iOS und Android.
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), développée par [Siddhesh Sonar](https://github.com/Siddhesh2377) et publiée en open source sous [licence MIT](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE), est une application Android gratuite qui 
+- **ToolNeuron est une application Android gratuite et open source (MIT) qui exécute des modèles de langage GGUF entièrement sur l\'appareil via llama.cpp, avec RAG documentaire, entrée/sortie vocale et un serveur HTTP local compatible OpenAI — sans composante cloud, sans télémétrie, selon le README d
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Oui, si vous voulez une application Android gratuite et open source qui exécute des modèles d\'IA entièrement sur l\'appareil avec un stockage local chiffré et sans dépendance au cloud, et que votre téléphone tourne sous Android 12 ou une version plus récente. Elle ajoute le chat documentaire (RAG),
+- Le stockage local est chiffré avec Android Keystore AES-256-GCM ; le mot de passe d\'application (Argon2id) est facultatif.
+- Versions et état du projet
+- Sécurité : les données locales sont chiffrées avec Android Keystore AES-256-GCM ; selon le code source, vous pouvez ajouter un mot de passe protégé par Argon2id ou choisir « No lock ».
+- État des versions : dernière version publiée [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) du 16 mai 2026 ; dépôt mis à jour pour la dernière fois le 26 novembre 2026.
+- **ToolNeuron est disponible sur Google Play ou en téléchargement direct d\'APK depuis sa page GitHub Releases.** La fiche Play indique le 16 mai 2026 comme dernière mise à jour, la même date que la version v3.0.
+- Versions et état du projet
+- **La dernière version publiée de ToolNeuron est la [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) du 16 mai 2026 ; le [dépôt](https://github.com/Siddhesh2377/ToolNeuron) a été mis à jour pour la dernière fois le 26 novembre 2026.** PromptQuorum n\'a pas testé l\'application ; l
+- La v3.0 est une réécriture complète qui relève le minimum à Android 12 et ajoute la vision, la recherche web, la génération d\'images et un guide intégré.
+- Les commits du 26 novembre 2026 corrigent notamment le repli du keystore, les modèles d\'embedding pour documents, le tri du catalogue de modèles et le chargement de grands modèles. Aucune version publiée après la v3.0 n\'était listée.
+- Des signalements ouverts sur GitHub concernent notamment [une recherche web défaillante](https://github.com/Siddhesh2377/ToolNeuron/issues/102) et [un plantage au chargement d\'un modèle de vision Gemma 4 E2B sous Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- Selon la note de version Play, la mise à jour vers la nouvelle version efface toutes les données et conversations antérieures. Sauvegardez d\'abord ce qui compte.
+- Au premier lancement, vous choisissez « App password » (au moins 6 chiffres) ou « No lock », selon l\'écran de configuration du code source. Ce choix reste modifiable dans les réglages.
+- Au-delà du chat, le README et les [notes de la v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) mentionnent : RAG documentaire sur PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV et texte brut ; images en entrée avec des modèles de vision ; voix en entrée et 
+- **L\'objectif de conception déclaré de ToolNeuron est d\'éviter toute dépendance au cloud : aucun service Google Play requis, aucune télémétrie, et aucune composante côté serveur pour ses fonctionnalités principales de chat et de RAG, selon le README du projet.** Cela s\'appuie sur une architecture 
+- Selon la documentation de sécurité, les données locales sont protégées par une clé AES-256-GCM adossée à l\'Android Keystore (StrongBox privilégié si disponible). Si vous activez le mot de passe d\'application, il est vérifié avec Argon2id, les erreurs répétées déclenchent un verrouillage croissant 
+- **Aucun modèle cloud pour les fonctions principales.** Chat, RAG et voix s\'exécutent sur l\'appareil, selon le README. Les téléchargements de modèles et de plugins et la recherche web facultative utilisent Internet.
+- **Stockage local chiffré.** Conversations, documents et clés sont protégés par Android Keystore AES-256-GCM, selon la documentation ; le mot de passe d\'application est facultatif.
+- Le stockage chiffré protège les données, et le mot de passe facultatif empêche les tiers d\'ouvrir l\'application.
+- Gratuite, open source (AGPL-3.0)
+- API cloud ou auto-hébergées, pas sur l\'appareil
+- Client pour vos clés API ou votre serveur Ollama / LM Studio
+- Android uniquement (v3.0.0)
+- GGUF sur l\'appareil (llama.cpp) ou API distantes
+- Client de chat plus simple, avec fournisseurs distants possibles
+- **Les utilisateurs soucieux de confidentialité qui apprécient un modèle de sécurité documenté.** Le stockage chiffré et un mot de passe facultatif vont au-delà d\'une simple politique de confidentialité.
+- Oui. ToolNeuron s\'installe gratuitement et est open source sous licence MIT ; la description Google Play annonce aucun abonnement ni accès payant. Le dépôt évoque une licence pro envisagée, mais aucune offre payante n\'était documentée lors de la rédaction.
+- Oui, pour le chat, le RAG documentaire et la voix une fois les modèles téléchargés. Une connexion est nécessaire pour télécharger modèles et plugins, mettre à jour l\'application et utiliser la recherche web facultative, qui envoie les requêtes à DuckDuckGo.
+- ToolNeuron est gratuite, open source et réunit RAG, voix, serveur API local et plugins. [Layla](/fr/power-local-llm/layla-review) est une application payante (19,99 $) au code fermé pour Android et iOS, axée sur les personnages et le jeu de rôle, avec un mode cloud facultatif. [RikkaHub](/fr/power-l
+- ToolNeuron est-elle sûre ?
+- Le code source est public, les données stockées sont chiffrées via Android Keystore et, dans la rubrique Sécurité des données de Play, le développeur déclare ne collecter ni partager aucune donnée. PromptQuorum n\'a ni audité le code ni testé l\'application.
+- Où télécharger l\'APK de ToolNeuron ?
+- Sur [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (fichier app-release.apk, environ 79 Mo pour la v3.0) ou sur [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Préférez ces deux sources aux miroirs d\'APK tiers.
+- Pourquoi la description Google Play mentionne-t-elle Android 8.0 et Apache 2.0 ?
+- Le texte de la fiche semble décrire une ancienne version. Le fichier de licence du dépôt est MIT et la v3.0 exige Android 12 (API 31) ou plus récent.
+- La mise à jour de ToolNeuron efface-t-elle mes conversations ?
+- C\'est possible. Selon la note de version Play, la mise à jour vers la nouvelle version efface toutes les données et conversations antérieures lors d\'une migration de sécurité. Sauvegardez d\'abord ce qui compte.
+- ToolNeuron est-elle encore maintenue ?
+- Le dépôt a été mis à jour pour la dernière fois le 26 novembre 2026. La dernière version publiée est la v3.0 du 16 mai 2026.
+- Les utilisateurs Android qui veulent une application gratuite, open source et axée sur la confidentialité offrant plus qu\'un simple chat devraient l\'essayer ; les lecteurs qui veulent une application iPhone, un client mono-fonction plus simple, ou un historique plus établi devraient plutôt envisag
+- [Dépôt GitHub de ToolNeuron](https://github.com/Siddhesh2377/ToolNeuron) — README, licence, documentation de sécurité et code source.
+- [Notes de version ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — fonctions, prérequis Android 12 et problèmes connus.
+- [Avis RikkaHub](/fr/power-local-llm/rikkahub-review) — un client Android gratuit et open source pour des API d\'IA cloud ou auto-hébergées.
+- [Avis Maid](/fr/power-local-llm/maid-review) — une application Android gratuite et open source pour modèles GGUF locaux et API distantes.
+- [Avis PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — une application d\'IA locale gratuite et open source pour iOS et Android.
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), desarrollada por [Siddhesh Sonar](https://github.com/Siddhesh2377) y publicada como código abierto bajo la [licencia MIT](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE), es una app gratuita para Andr
+- **ToolNeuron es una app Android gratuita y de código abierto (MIT) que ejecuta modelos de lenguaje GGUF por completo en el dispositivo mediante llama.cpp, con RAG documental, entrada/salida de voz y un servidor HTTP local compatible con OpenAI — sin componente en la nube, sin telemetría, según el pr
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Sí, si quieres una app Android gratuita y de código abierto que ejecute modelos de IA totalmente en el dispositivo con almacenamiento local cifrado y sin dependencia de la nube, y tu teléfono usa Android 12 o posterior. Añade chat documental (RAG), entrada/salida de voz y un servidor API local compa
+- El almacenamiento local se cifra con Android Keystore AES-256-GCM; la contraseña de app (Argon2id) es opcional.
+- Versiones y estado del proyecto
+- Seguridad: los datos locales se cifran con Android Keystore AES-256-GCM; según el código fuente, puedes añadir una contraseña protegida con Argon2id o elegir "No lock".
+- Estado de versiones: la última versión publicada es [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0), del 16 de mayo de 2026; el repositorio se actualizó por última vez el 26 de noviembre de 2026.
+- **ToolNeuron está disponible en Google Play o como descarga directa de APK desde su página de GitHub Releases.** La ficha de Play indica el 16 de mayo de 2026 como última actualización, la misma fecha que la versión v3.0.
+- Versiones y estado del proyecto
+- **La última versión publicada de ToolNeuron es la [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0), del 16 de mayo de 2026; el [repositorio](https://github.com/Siddhesh2377/ToolNeuron) se actualizó por última vez el 26 de noviembre de 2026.** PromptQuorum no ha probado la app; lo
+- La v3.0 fue una reescritura completa que elevó el mínimo a Android 12 y añadió visión, búsqueda web, generación de imágenes y una guía integrada.
+- Los commits del 26 de noviembre de 2026 incluyen correcciones en la alternativa del keystore, los modelos de embeddings para documentos, la ordenación del catálogo de modelos y la carga de modelos grandes. No figuraba ninguna versión publicada posterior a la v3.0.
+- Entre los avisos abiertos en GitHub hay [una búsqueda web que no funciona bien](https://github.com/Siddhesh2377/ToolNeuron/issues/102) y [un cierre al cargar un modelo de visión Gemma 4 E2B en Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- Según la nota de versión de Play, actualizar a la nueva versión borra todos los datos y chats anteriores. Guarda antes lo que necesites.
+- En el primer inicio eliges "App password" (al menos 6 dígitos) o "No lock", según la pantalla de configuración del código fuente. Puedes cambiarlo después en los ajustes.
+- Además del chat, el README y las [notas de la v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) incluyen: RAG documental sobre PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV y texto plano; entrada de imágenes con modelos de visión; voz de entrada y salida con
+- **El objetivo de diseño declarado de ToolNeuron es evitar cualquier dependencia de la nube: no requiere servicios de Google Play, no hay telemetría y no hay componente en el servidor para sus funciones principales de chat y RAG, según el propio README del proyecto.** Esto se refuerza con una arquite
+- Según la documentación de seguridad, los datos locales están protegidos con una clave AES-256-GCM respaldada por Android Keystore (StrongBox preferido si existe). Si activas la contraseña de app, se verifica con Argon2id, los fallos repetidos provocan bloqueos cada vez más largos y un PIN de pánico 
+- **Sin modelo en la nube para las funciones principales.** Chat, RAG y voz se ejecutan en el dispositivo, según el README. Las descargas de modelos y plugins y la búsqueda web opcional usan internet.
+- **Almacenamiento local cifrado.** Chats, documentos y claves están protegidos con Android Keystore AES-256-GCM, según la documentación; la contraseña de app es opcional.
+- El almacenamiento cifrado protege los datos, y la contraseña opcional impide que otros abran la app.
+- Gratuita, código abierto (AGPL-3.0)
+- APIs en la nube o propias, no en el móvil
+- Cliente para tus claves API o tu servidor Ollama / LM Studio
+- GGUF en el móvil (llama.cpp) o APIs remotas
+- Cliente de chat más simple que admite proveedores remotos
+- **Usuarios preocupados por la privacidad que valoran un modelo de seguridad documentado.** El almacenamiento cifrado y una contraseña opcional van más allá de una política de privacidad.
+- Sí. ToolNeuron se instala gratis y es de código abierto bajo licencia MIT, y la descripción de Google Play indica que no hay suscripciones ni muros de pago. El repositorio menciona una licencia pro prevista, pero no había ningún plan de pago documentado al escribir esta página.
+- Sí, para chat, RAG documental y voz una vez descargados los modelos. Necesitas conexión para descargar modelos y plugins, actualizar la app y usar la búsqueda web opcional, que envía las consultas a DuckDuckGo.
+- ToolNeuron es gratuita, de código abierto y reúne RAG, voz, un servidor API local y plugins. [Layla](/es/power-local-llm/layla-review) es una app de pago (19,99 $) de código cerrado para Android e iOS, centrada en personajes y juego de rol, con un modo en la nube opcional. [RikkaHub](/es/power-local
+- El código fuente es público, los datos almacenados se cifran con Android Keystore y, en la sección de seguridad de datos de Play, el desarrollador declara que no recoge ni comparte datos. PromptQuorum no ha auditado el código ni probado la app.
+- ¿Dónde descargo el APK de ToolNeuron?
+- En [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (archivo app-release.apk, unos 79 MB en la v3.0) o en [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Prefiere estas dos fuentes a las webs de APK de terceros.
+- ¿Por qué la descripción de Google Play menciona Android 8.0 y Apache 2.0?
+- El texto de la ficha parece describir una versión anterior. El archivo de licencia del repositorio es MIT y la v3.0 requiere Android 12 (API 31) o posterior.
+- ¿Actualizar ToolNeuron borra mis chats?
+- Puede ocurrir. Según la nota de versión de Play, actualizar a la nueva versión borra todos los datos y chats anteriores por una migración de seguridad. Guarda antes lo que necesites.
+- ¿Se sigue manteniendo ToolNeuron?
+- El repositorio se actualizó por última vez el 26 de noviembre de 2026. La última versión publicada es la v3.0, del 16 de mayo de 2026.
+- Los usuarios de Android que quieran una app gratuita, de código abierto y centrada en la privacidad con más que un chat simple deberían probarla; los lectores que quieran una app para iPhone, un cliente de un solo propósito más simple o un historial más establecido deberían considerar en su lugar [L
+- [Repositorio de ToolNeuron en GitHub](https://github.com/Siddhesh2377/ToolNeuron) — README, licencia, documentación de seguridad y código fuente.
+- [Notas de la versión ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — funciones, requisito de Android 12 y problemas conocidos.
+- [Reseña de RikkaHub](/es/power-local-llm/rikkahub-review) — un cliente Android gratuito y de código abierto para APIs de IA en la nube o autoalojadas.
+- [Reseña de Maid](/es/power-local-llm/maid-review) — una app Android gratuita y de código abierto para modelos GGUF locales y APIs remotas.
+- [Reseña de PocketPal AI](/es/power-local-llm/pocketpal-ai-review) — una app gratuita y de código abierto de IA local para iOS y Android.
+- O [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), desenvolvido por [Siddhesh Sonar](https://github.com/Siddhesh2377) e publicado como código aberto sob a [licença MIT](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE), é um app Android gratuito que e
+- **O ToolNeuron é um app Android gratuito e de código aberto (MIT) que executa modelos de linguagem GGUF totalmente no dispositivo via llama.cpp, com RAG de documentos, entrada/saída de voz e um servidor HTTP local compatível com OpenAI — sem componente na nuvem, sem telemetria, segundo o próprio REA
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Sim, se você quer um app Android gratuito e de código aberto que execute modelos de IA totalmente no dispositivo com armazenamento local criptografado e sem dependência de nuvem, e seu celular usa Android 12 ou mais recente. Ele adiciona chat com documentos (RAG), entrada/saída de voz e um servidor 
+- O armazenamento local é criptografado com Android Keystore AES-256-GCM; a senha do app (Argon2id) é opcional.
+- Versões e situação do projeto
+- Segurança: os dados locais são criptografados com Android Keystore AES-256-GCM; segundo o código-fonte, você pode definir uma senha protegida com Argon2id ou escolher "No lock".
+- Situação das versões: a última versão publicada é a [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0), de 16 de maio de 2026; o repositório foi atualizado pela última vez em 26 de novembro de 2026.
+- **O ToolNeuron está disponível no Google Play ou como download direto de APK na página do GitHub Releases.** A ficha da Play Store indica 16 de maio de 2026 como última atualização, a mesma data da versão v3.0.
+- Versões e situação do projeto
+- **A última versão publicada do ToolNeuron é a [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0), de 16 de maio de 2026; o [repositório](https://github.com/Siddhesh2377/ToolNeuron) foi atualizado pela última vez em 26 de novembro de 2026.** A PromptQuorum não testou o app; os ponto
+- A v3.0 foi uma reescrita completa que elevou o mínimo para Android 12 e adicionou visão, busca na web, geração de imagens e um guia no app.
+- Os commits de 26 de novembro de 2026 trazem correções na alternativa do keystore, nos modelos de embedding para documentos, na ordenação da loja de modelos e no carregamento de modelos grandes. Não havia versão publicada posterior à v3.0.
+- Entre os relatos abertos no GitHub estão [a busca na web que não funciona direito](https://github.com/Siddhesh2377/ToolNeuron/issues/102) e [uma falha ao carregar um modelo de visão Gemma 4 E2B no Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- Segundo a nota de versão da Play Store, atualizar para a nova versão apaga todos os dados e chats anteriores. Salve antes o que precisar.
+- Na primeira execução, você escolhe "App password" (pelo menos 6 dígitos) ou "No lock", segundo a tela de configuração no código-fonte. Dá para mudar depois nas configurações.
+- Além do chat, o README e as [notas da v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) listam: RAG de documentos em PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV e texto simples; entrada de imagens com modelos de visão; voz de entrada e saída com sherpa-onn
+- **O objetivo de design declarado do ToolNeuron é evitar qualquer dependência de nuvem: nenhum serviço do Google Play exigido, nenhuma telemetria e nenhum componente do lado do servidor para seus recursos principais de chat e RAG, segundo o próprio README do projeto.** Isso é reforçado por uma arquit
+- Segundo a documentação de segurança, os dados locais são protegidos por uma chave AES-256-GCM apoiada no Android Keystore (StrongBox preferido quando disponível). Se você ativar a senha do app, ela é verificada com Argon2id, erros repetidos geram bloqueios cada vez mais longos e um PIN de pânico opc
+- **Sem modelo na nuvem para os recursos principais.** Chat, RAG e voz rodam no aparelho, segundo o README. Downloads de modelos e plugins e a busca na web opcional usam a internet.
+- **Armazenamento local criptografado.** Chats, documentos e chaves são protegidos com Android Keystore AES-256-GCM, segundo a documentação; a senha do app é opcional.
+- O armazenamento criptografado protege os dados, e a senha opcional impede que outras pessoas abram o app.
+- Gratuito, código aberto (AGPL-3.0)
+- APIs na nuvem ou próprias, não no aparelho
+- Cliente para suas chaves de API ou seu servidor Ollama / LM Studio
+- GGUF no aparelho (llama.cpp) ou APIs remotas
+- Cliente de chat mais simples que aceita provedores remotos
+- **Usuários preocupados com privacidade que valorizam um modelo de segurança documentado.** O armazenamento criptografado e uma senha opcional vão além de uma política de privacidade.
+- Sim. O ToolNeuron é gratuito para instalar e tem código aberto sob licença MIT, e a descrição no Google Play informa que não há assinaturas nem paywalls. O repositório menciona uma licença pro planejada, mas não havia plano pago documentado quando esta página foi escrita.
+- Sim, para chat, RAG de documentos e voz depois que os modelos são baixados. É preciso conexão para baixar modelos e plugins, atualizar o app e usar a busca na web opcional, que envia as consultas ao DuckDuckGo.
+- O ToolNeuron é gratuito, de código aberto e reúne RAG, voz, um servidor de API local e plugins. O [Layla](/pt/power-local-llm/layla-review) é um app pago (US$ 19,99) de código fechado para Android e iOS, voltado a personagens e roleplay, com modo na nuvem opcional. O [RikkaHub](/pt/power-local-llm/r
+- O código-fonte é público, os dados armazenados são criptografados com Android Keystore e, na seção de segurança de dados da Play Store, o desenvolvedor declara não coletar nem compartilhar dados. A PromptQuorum não auditou o código nem testou o app.
+- Onde baixar o APK do ToolNeuron?
+- No [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (arquivo app-release.apk, cerca de 79 MB na v3.0) ou no [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Prefira essas duas fontes a sites de APK de terceiros.
+- Por que a descrição no Google Play menciona Android 8.0 e Apache 2.0?
+- O texto da ficha parece descrever uma versão antiga. O arquivo de licença do repositório é MIT, e a v3.0 exige Android 12 (API 31) ou mais recente.
+- Atualizar o ToolNeuron apaga meus chats?
+- Pode apagar. Segundo a nota de versão da Play Store, atualizar para a nova versão apaga todos os dados e chats anteriores em uma migração de segurança. Salve antes o que precisar.
+- O ToolNeuron ainda é mantido?
+- O repositório foi atualizado pela última vez em 26 de novembro de 2026. A última versão publicada é a v3.0, de 16 de maio de 2026.
+- Usuários Android que querem um app gratuito, de código aberto e focado em privacidade com mais do que um chat simples devem experimentá-lo; leitores que querem um app para iPhone, um cliente de propósito único mais simples ou um histórico mais consolidado devem considerar em vez disso [Layla](/pt/po
+- [Repositório do ToolNeuron no GitHub](https://github.com/Siddhesh2377/ToolNeuron) — README, licença, documentação de segurança e código-fonte.
+- [Notas da versão ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — recursos, requisito de Android 12 e problemas conhecidos.
+- [Análise do RikkaHub](/pt/power-local-llm/rikkahub-review) — um cliente Android gratuito e de código aberto para APIs de IA na nuvem ou auto-hospedadas.
+- [Análise do Maid](/pt/power-local-llm/maid-review) — um app Android gratuito e de código aberto para modelos GGUF locais e APIs remotas.
+- [Análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) — um app gratuito e de código aberto de IA local para iOS e Android.
+- 開発者[Siddhesh Sonar](https://github.com/Siddhesh2377)が開発し、[MITライセンス](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE)のもとでオープンソースとして公開されている[ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)は、llama.cpp経由でGGUFモデルを端末上で実行する無料のAndroidアプリで、ドキュメントRAG、音声入出力、OpenA
+- **ToolNeuronは、[llama.cpp](https://github.com/ggml-org/llama.cpp)経由でGGUF言語モデルを完全に端末上で実行する無料・オープンソース(MIT)のAndroidアプリで、ドキュメントRAG、音声入出力、OpenAI互換のローカルHTTPサーバーを備えています——プロジェクト自身のREADMEによれば、クラウドコンポーネントもテレメトリもありません。** 任意のウェブ検索は「クラウドなし」の例外で、検索クエリはDuckDuckGoに送信されます。開発者[Siddhesh Sonar](https://github.com/Siddhe
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- はい、暗号化されたローカルストレージを備え、クラウド依存なしにAIモデルを完全に端末上で実行できる無料のオープンソースAndroidアプリを求めていて、端末がAndroid 12以降を使用している場合はおすすめです。単純なチャットに加えて、ドキュメントチャット(RAG)、音声入出力、ローカルのOpenAI互換APIサーバーが追加されます——多くの単機能チャットアプリには見られない機能です。iPhoneアプリが必要な場合(Android専用のため)や、より大規模で成熟したキュレーション済みモデルライブラリを好む場合は見送り、まずLaylaやMaidと比較してください。
+- ローカルストレージはAndroid Keystore AES-256-GCMで暗号化されます。アプリパスワード(Argon2id)は任意です。
+- セキュリティ:ローカルデータはAndroid Keystore AES-256-GCMで暗号化されます。ソースコードによれば、Argon2idで保護されるアプリパスワードを追加するか「No lock」を選べます。
+- リリース状況:最新のタグ付きリリースは2026年5月16日の[v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)で、リポジトリの最終更新は2026年11月26日です。
+- **ToolNeuronはGoogle Play、またはGitHub Releasesページからの直接APKダウンロードで入手できます。** Playの掲載ページの最終更新日はv3.0と同じ2026年5月16日です。
+- **ToolNeuronの最新のタグ付きリリースは2026年5月16日の[v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)で、[リポジトリ](https://github.com/Siddhesh2377/ToolNeuron)の最終更新は2026年11月26日です。** PromptQuorumはこのアプリをテストしていません。以下はプロジェクトとPlayの掲載情報に基づきます。
+- v3.0は一からの書き直しで、最低要件がAndroid 12になり、ビジョン、ウェブ検索、画像生成、アプリ内ガイドが追加されました。
+- 2026年11月26日のコミットには、キーストアの代替処理、文書用の埋め込みモデル、モデルストアの並べ替え、大きなモデルの読み込みに関する修正が含まれます。v3.0より新しいタグ付きリリースは掲載されていませんでした。
+- GitHubの未解決の報告には、[ウェブ検索が正しく動かない](https://github.com/Siddhesh2377/ToolNeuron/issues/102)、[Android 16でGemma 4 E2Bのビジョンモデルを読み込むとクラッシュする](https://github.com/Siddhesh2377/ToolNeuron/issues/132)などがあります。
+- Playのリリースノートによれば、新バージョンへの更新で以前のデータとチャットはすべて削除されます。必要なものは先に保存してください。
+- ソースコードの初期設定画面によれば、初回起動時に「App password」(6桁以上の数字)か「No lock」を選びます。後から設定で変更できます。
+- チャット以外にも、READMEと[v3.0のリリースノート](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)には次が挙げられています:PDF、DOCX、XLSX、PPTX、ODT、EPUB、RTF、Markdown、HTML、JSON、XML、CSV、テキストに対応するドキュメントRAG、ビジョンモデルでの画像入力、sherpa-onnx(VITS、Piper、Whisper)による音声入出力、Snapdragon NPU上のStable Diffusion 1.5とSDXLによる端末内の画像生成(他のチップではCPU
+- **ToolNeuronが掲げる設計目標は、クラウド依存を一切避けることです:Google Playサービス不要、テレメトリなし、そして中核となるチャット機能とRAG機能にサーバー側コンポーネントを持たない——プロジェクト自身のREADMEによる。** これは、一文だけのプライバシー声明ではなく、異例なほど詳細に公開文書化されたセキュリティアーキテクチャによって裏付けられています。任意のウェブ検索は「クラウドなし」の例外で、検索クエリはDuckDuckGoに送信されます。
+- セキュリティドキュメントによれば、ローカルデータはAndroid Keystoreに裏打ちされたAES-256-GCM鍵(対応端末ではStrongBoxを優先)で保護されます。アプリパスワードを有効にすると、Argon2idで照合され、誤入力を繰り返すと段階的に長くロックされ、任意のパニックPINでローカルデータを消去できます。
+- **中核機能にクラウドモデルは使いません。** READMEによれば、チャット・RAG・音声は端末上で動作します。モデルやプラグインのダウンロードと任意のウェブ検索はインターネットを使います。
+- **暗号化されたローカルストレージ。** ドキュメントによれば、チャット・文書・鍵はAndroid Keystore AES-256-GCMで保護されます。アプリパスワードは任意です。
+- 暗号化された保存領域がデータを守り、任意のアプリパスワードで他人がアプリを開けないようにできます。
+- 自分のAPIキーやOllama / LM Studioサーバー向けクライアント
+- 端末内のGGUF(llama.cpp)またはリモートAPI
+- リモート提供元も使える、よりシンプルなチャットアプリ
+- **文書化されたセキュリティモデルを重視するプライバシー意識の高いユーザー。** 暗号化された保存領域と任意のアプリパスワードは、プライバシーポリシーの記述だけにとどまりません。
+- はい。ToolNeuronは無料でインストールでき、MITライセンスのオープンソースです。Google Playの説明文にはサブスクリプションや有料の制限はないと記載されています。リポジトリには予定されているProライセンスへの言及がありますが、本ページ作成時点で有料プランは記載されていませんでした。
+- はい。モデルをダウンロードした後は、チャット、ドキュメントRAG、音声がオフラインで使えます。モデルやプラグインの取得、アプリの更新、任意のウェブ検索(クエリはDuckDuckGoに送信)には接続が必要です。
+- ToolNeuronは無料・オープンソースで、RAG、音声、ローカルAPIサーバー、プラグインをまとめて備えています。[Layla](/ja/power-local-llm/layla-review)は19.99ドルの有料・クローズドソースのAndroid/iOSアプリで、ペルソナ・ロールプレイ重視、任意のクラウドモードがあります。[RikkaHub](/ja/power-local-llm/rikkahub-review)はクラウドや自己ホストのAPI向けの無料オープンソースAndroidクライアントで、スマホ自体ではモデルを実行しません。
+- ソースコードは公開され、保存データはAndroid Keystoreで暗号化されます。Playの「データセーフティ」で開発者はデータを収集も共有もしないと申告しています。PromptQuorumはコードの監査もアプリのテストも行っていません。
+- ToolNeuronのAPKはどこでダウンロードできますか?
+- [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases)(v3.0のapp-release.apk、約79 MB)か[Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)から入手できます。第三者のAPK配布サイトよりもこの2つを優先してください。
+- Google Playの説明にAndroid 8.0やApache 2.0とあるのはなぜですか?
+- 掲載文は古いバージョンを説明していると見られます。リポジトリのライセンスファイルはMITで、v3.0にはAndroid 12(API 31)以降が必要です。
+- ToolNeuronを更新するとチャットは消えますか?
+- 消える可能性があります。Playのリリースノートによれば、セキュリティ移行のため、新バージョンへの更新で以前のデータとチャットはすべて削除されます。必要なものは先に保存してください。
+- リポジトリの最終更新は2026年11月26日です。最新のタグ付きリリースは2026年5月16日のv3.0です。
+- 単純なチャット以上のものを備えた無料・オープンソースでプライバシー重視のアプリを求めるAndroidユーザーは試してみるべきです。iPhoneアプリ、よりシンプルな単機能クライアント、あるいはより確立された実績を求める読者は、代わりに[Layla](/ja/power-local-llm/layla-review)や[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)を検討してください。
+- [ToolNeuronのGitHubリポジトリ](https://github.com/Siddhesh2377/ToolNeuron) — README、ライセンス、セキュリティ文書、ソースコード。
+- [ToolNeuron v3.0リリースノート](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — 機能、Android 12の要件、既知の問題。
+- [RikkaHubレビュー](/ja/power-local-llm/rikkahub-review) — クラウドや自己ホストのAI API向けの無料オープンソースAndroidクライアント。
+- [Maidレビュー](/ja/power-local-llm/maid-review) — ローカルのGGUFモデルとリモートAPIに対応する無料オープンソースのAndroidチャットアプリ。
+- [PocketPal AIレビュー](/ja/power-local-llm/pocketpal-ai-review) — iOSとAndroid向けの無料オープンソースのローカルAIアプリ。
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)由开发者[Siddhesh Sonar](https://github.com/Siddhesh2377)开发,并以[MIT许可证](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE)开源发布,是一款免费的Android应用,通过llama.cpp在设备端运行GGUF语言模型,并配备文档RAG、语音输入输出、兼容OpenAI的本地HTTP服务器,以及构建在其
+- **ToolNeuron是一款免费开源(MIT)的Android应用,通过[llama.cpp](https://github.com/ggml-org/llama.cpp)在设备端完整运行GGUF语言模型,并配备文档RAG、语音输入输出和兼容OpenAI的本地HTTP服务器——根据该项目自身的README,没有云端组件,没有遥测。** 可选的网页搜索是"无云端"的例外:搜索内容会发送给DuckDuckGo。由开发者[Siddhesh Sonar](https://github.com/Siddhesh2377)打造,该应用使用基于Android Keystore的AES-256-GCM加密来
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- 值得,如果你想要一款免费开源的Android应用,能够在完全加密本地存储、无需依赖云端的情况下于设备端运行AI模型,并且你的手机运行Android 12或更高版本。它在纯聊天之上增加了文档聊天(RAG)、语音输入输出,以及本地兼容OpenAI的API服务器——这些功能是许多单一用途聊天应用所不具备的。如果你需要iPhone应用(它仅支持Android)或更倾向于规模更大、更成熟的精选模型库,可以跳过它;不妨先将其与Layla或Maid做比较。
+- 本地存储使用Android Keystore AES-256-GCM加密;应用密码(Argon2id)为可选项。
+- 安全性:本地数据使用Android Keystore AES-256-GCM加密;根据源代码,你可以设置由Argon2id保护的应用密码,也可以选择"No lock"。
+- 版本状态:最新的标记版本是2026年5月16日的[v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0);代码库最近一次更新是2026年11月26日。
+- **ToolNeuron可通过Google Play获取,也可从其GitHub Releases页面直接下载APK。** Play页面显示的最近更新日期是2026年5月16日,与v3.0发布日期相同。
+- **ToolNeuron最新的标记版本是2026年5月16日的[v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0);[代码库](https://github.com/Siddhesh2377/ToolNeuron)最近一次更新是2026年11月26日。** PromptQuorum未测试过该应用,以下内容来自项目方和Play页面。
+- v3.0是从零重写的版本,最低要求提高到Android 12,并新增视觉、网页搜索、图像生成和应用内指南。
+- 2026年11月26日的提交包含对密钥库回退、文档嵌入模型、模型商店排序和大模型加载的修复。页面上没有比v3.0更新的标记版本。
+- GitHub上未解决的反馈包括[网页搜索无法正常工作](https://github.com/Siddhesh2377/ToolNeuron/issues/102)和[在Android 16上加载Gemma 4 E2B视觉模型时崩溃](https://github.com/Siddhesh2377/ToolNeuron/issues/132)。
+- Play更新说明称,升级到新版本会删除此前的所有数据和聊天记录。请先保存需要的内容。
+- 根据源代码中的设置界面,首次运行时可选择"App password"(至少6位数字)或"No lock",之后可在设置中更改。
+- 除聊天外,README和[v3.0发布说明](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)还列出:支持PDF、DOCX、XLSX、PPTX、ODT、EPUB、RTF、Markdown、HTML、JSON、XML、CSV和纯文本的文档RAG;视觉模型的图片输入;通过sherpa-onnx(VITS、Piper、Whisper)的语音输入输出;在Snapdragon NPU上用Stable Diffusion 1.5和SDXL本地生成图像,其他芯片则回退到CPU;面向局域网、带访问令牌和网页界面的OpenAI兼容HTTP
+- **根据该项目自身的README,ToolNeuron声明的设计目标是避免任何云端依赖:无需Google Play服务,没有遥测,其核心聊天和RAG功能也没有服务器端组件。** 支撑这一点的,是一套异常详尽、公开记录的安全架构,而非一句简单的隐私声明。可选的网页搜索是"无云端"的例外:搜索内容会发送给DuckDuckGo。
+- 根据安全文档,本地数据由基于Android Keystore的AES-256-GCM密钥保护(设备支持时优先使用StrongBox)。启用应用密码后,密码经Argon2id校验,多次输错会触发逐步加长的锁定,可选的紧急PIN可清除本地应用数据。
+- **核心功能不使用云端模型。** 根据README,聊天、RAG和语音在设备上运行。下载模型和插件以及可选的网页搜索会使用网络。
+- **加密的本地存储。** 根据项目文档,聊天、文档和密钥由Android Keystore AES-256-GCM保护;应用密码为可选项。
+- 加密存储保护数据,可选的应用密码可阻止他人打开应用。
+- 用于自有API密钥或Ollama / LM Studio服务器的客户端
+- **重视文档化安全模型的隐私意识用户。** 加密存储和可选的应用密码,比一纸隐私政策更进一步。
+- 是的。ToolNeuron可免费安装,以MIT许可证开源,Google Play描述称没有订阅或付费墙。代码库提到计划中的Pro许可证,但撰写本页时没有记载任何付费版本。
+- 可以。模型下载完成后,聊天、文档RAG和语音可离线使用。下载模型和插件、更新应用,以及可选的网页搜索(查询发送给DuckDuckGo)需要联网。
+- ToolNeuron免费开源,集成了RAG、语音、本地API服务器和插件。[Layla](/zh/power-local-llm/layla-review)是售价19.99美元的闭源付费应用,支持Android和iOS,专注角色扮演,并提供可选云端模式。[RikkaHub](/zh/power-local-llm/rikkahub-review)是面向云端或自建API的免费开源Android客户端,本身不在手机上运行模型。
+- 源代码公开,存储数据通过Android Keystore加密,开发者在Play数据安全部分声明不收集也不分享数据。PromptQuorum未审计过代码,也未测试过该应用。
+- 可从[GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases)(v3.0的app-release.apk,约79 MB)或[Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)下载。请优先使用这两个来源,而非第三方APK镜像站。
+- 为什么Google Play描述里写的是Android 8.0和Apache 2.0?
+- 页面文字看起来描述的是旧版本。代码库的许可证文件是MIT,v3.0要求Android 12(API 31)或更高版本。
+- 有可能。Play更新说明称,出于安全迁移,升级到新版本会删除此前的所有数据和聊天记录。请先保存需要的内容。
+- 代码库最近一次更新是2026年11月26日。最新的标记版本是2026年5月16日的v3.0。
+- 希望获得一款免费、开源、注重隐私且功能不止于纯聊天的应用的Android用户,应该尝试它;希望使用iPhone应用、更简单的单一用途客户端,或更成熟使用记录的读者,则应考虑改用[Layla](/zh/power-local-llm/layla-review)或[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)。
+- [ToolNeuron的GitHub代码库](https://github.com/Siddhesh2377/ToolNeuron) — README、许可证、安全文档和源代码。
+- [ToolNeuron v3.0发布说明](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — 功能、Android 12要求和已知问题。
+- [RikkaHub评测](/zh/power-local-llm/rikkahub-review) — 面向云端和自建AI API的免费开源Android客户端。
+- [Maid评测](/zh/power-local-llm/maid-review) — 支持本地GGUF模型和远程API的免费开源Android聊天应用。
+- [PocketPal AI评测](/zh/power-local-llm/pocketpal-ai-review) — 支持iOS和Android的免费开源本地AI应用。
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)، من تطوير [Siddhesh Sonar](https://github.com/Siddhesh2377) ومنشور كمصدر مفتوح بموجب [رخصة MIT](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE)، هو تطبيق أندرويد مجاني يشغّل نماذج لغوية بصيغة GGUF على 
+- **ToolNeuron تطبيق أندرويد مجاني ومفتوح المصدر (MIT) يشغّل نماذج لغوية بصيغة GGUF بالكامل على الجهاز عبر [llama.cpp](https://github.com/ggml-org/llama.cpp)، مع استرجاع معزز بالبيانات للمستندات، وإدخال/إخراج صوتي، وخادم HTTP محلي متوافق مع OpenAI — دون أي مكوّن سحابي، ودون قياس عن بُعد، وفق ملف READM
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- نعم، إذا كنت تريد تطبيق أندرويد مجانيًا ومفتوح المصدر يشغّل نماذج ذكاء اصطناعي بالكامل على الجهاز مع تخزين محلي مشفّر ودون اعتماد على السحابة، وهاتفك يعمل بنظام أندرويد 12 أو أحدث. يضيف التطبيق دردشة المستندات (RAG)، وإدخال/إخراج صوتي، وخادم API محلي متوافق مع OpenAI فوق الدردشة البسيطة — وهي ميزات 
+- يُشفَّر التخزين المحلي باستخدام Android Keystore AES-256-GCM، وكلمة مرور التطبيق (Argon2id) اختيارية.
+- الأمان: تُشفَّر البيانات المحلية باستخدام Android Keystore AES-256-GCM، ووفق الشيفرة المصدرية يمكنك إضافة كلمة مرور محمية بـ Argon2id أو اختيار "No lock".
+- حالة الإصدارات: أحدث إصدار موسوم هو [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) بتاريخ 16 مايو 2026، وآخر تحديث للمستودع في 26 نوفمبر 2026.
+- **يتوفر ToolNeuron عبر Google Play أو كتنزيل مباشر لملف APK من صفحته على GitHub Releases.** تُظهر صفحة Play أن آخر تحديث في 16 مايو 2026، وهو تاريخ الإصدار v3.0 نفسه.
+- **أحدث إصدار موسوم من ToolNeuron هو [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) بتاريخ 16 مايو 2026، وآخر تحديث لـ[المستودع](https://github.com/Siddhesh2377/ToolNeuron) في 26 نوفمبر 2026.** لم تختبر PromptQuorum التطبيق، والنقاط التالية من المشروع ومن صفحة Play.
+- كان v3.0 إعادة كتابة كاملة رفعت الحد الأدنى إلى أندرويد 12 وأضافت الرؤية والبحث على الويب وتوليد الصور ودليلًا داخل التطبيق.
+- تتضمن تعديلات 26 نوفمبر 2026 إصلاحات للرجوع في مخزن المفاتيح ونماذج التضمين للمستندات وترتيب متجر النماذج وتحميل النماذج الكبيرة. ولم يكن هناك إصدار موسوم أحدث من v3.0.
+- من البلاغات المفتوحة على GitHub [عدم عمل البحث على الويب جيدًا](https://github.com/Siddhesh2377/ToolNeuron/issues/102) و[تعطل عند تحميل نموذج رؤية Gemma 4 E2B على أندرويد 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- تذكر ملاحظة الإصدار على Play أن التحديث إلى النسخة الجديدة يحذف كل البيانات والمحادثات السابقة. احفظ ما تحتاجه أولًا.
+- وفق شاشة الإعداد في الشيفرة المصدرية، تختار عند أول تشغيل "App password" (6 أرقام على الأقل) أو "No lock"، ويمكنك تغيير ذلك لاحقًا من الإعدادات.
+- إلى جانب الدردشة، يذكر ملف README و[ملاحظات الإصدار v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0): الاسترجاع المعزز من مستندات PDF وDOCX وXLSX وPPTX وODT وEPUB وRTF وMarkdown وHTML وJSON وXML وCSV والنص العادي؛ وإدخال الصور مع نماذج الرؤية؛ وإدخال وإخراج صوتي عبر sherpa-onnx (V
+- **وفق ملف README الخاص بالمشروع، فإن هدف التصميم المعلَن لـ ToolNeuron هو تجنّب أي اعتماد على السحابة: لا حاجة إلى خدمات Google Play، ولا قياس عن بُعد، ولا مكوّن من جانب الخادم لميزاته الأساسية في الدردشة والاسترجاع المعزز بالبيانات.** ويُعزَّز ذلك ببنية أمان موثّقة علنًا وبتفصيل غير معتاد، بدلًا من
+- وفق وثائق الأمان، تُحمى البيانات المحلية بمفتاح AES-256-GCM مدعوم بـ Android Keystore (مع تفضيل StrongBox عند توفره). وإذا فعّلت كلمة مرور التطبيق، يجري التحقق منها بـ Argon2id، وتؤدي المحاولات الخاطئة المتكررة إلى إغلاق تزداد مدته، ويمسح رمز PIN للطوارئ (اختياري) بيانات التطبيق المحلية.
+- **لا نموذج سحابيًا للميزات الأساسية.** تعمل الدردشة والاسترجاع المعزز والصوت على الجهاز وفق README. أما تنزيل النماذج والإضافات والبحث الاختياري على الويب فتستخدم الإنترنت.
+- **تخزين محلي مشفّر.** وفق وثائق المشروع، تُحمى المحادثات والمستندات والمفاتيح باستخدام Android Keystore AES-256-GCM، وكلمة مرور التطبيق اختيارية.
+- يحمي التخزين المشفّر البيانات، وتمنع كلمة المرور الاختيارية الآخرين من فتح التطبيق.
+- مجاني، مفتوح المصدر (AGPL-3.0)
+- واجهات سحابية أو ذاتية، لا تشغيل على الهاتف
+- عميل لمفاتيح API الخاصة بك أو لخادم Ollama / LM Studio
+- GGUF على الجهاز (llama.cpp) أو واجهات بعيدة
+- عميل دردشة أبسط يدعم أيضًا المزودين البعيدين
+- **المستخدمون المهتمون بالخصوصية الذين يقدّرون نموذج أمان موثّقًا.** يتجاوز التخزين المشفّر وكلمة المرور الاختيارية مجرد سياسة خصوصية.
+- نعم. تثبيت ToolNeuron مجاني وهو مفتوح المصدر برخصة MIT، ويذكر وصف Google Play أنه بلا اشتراكات ولا جدران دفع. يشير المستودع إلى رخصة احترافية مزمعة، لكن لم تكن أي فئة مدفوعة موثقة عند كتابة هذه الصفحة.
+- نعم، للدردشة والاسترجاع من المستندات والصوت بعد تنزيل النماذج. تحتاج إلى اتصال لتنزيل النماذج والإضافات وتحديث التطبيق واستخدام البحث الاختياري على الويب الذي يرسل الاستعلامات إلى DuckDuckGo.
+- ToolNeuron مجاني ومفتوح المصدر ويجمع الاسترجاع المعزز والصوت وخادم API محليًا والإضافات. [Layla](/ar/power-local-llm/layla-review) تطبيق مدفوع مغلق المصدر بسعر 19.99 دولارًا لأندرويد وiOS، يركّز على الشخصيات ولعب الأدوار مع وضع سحابي اختياري. و[RikkaHub](/ar/power-local-llm/rikkahub-review) عميل أند
+- هل استخدام ToolNeuron آمن؟
+- الشيفرة المصدرية علنية، والبيانات المخزنة مشفّرة عبر Android Keystore، ويصرّح المطوّر في قسم أمان البيانات على Play بأنه لا يجمع بيانات ولا يشاركها. لم تدقق PromptQuorum الشيفرة ولم تختبر التطبيق.
+- أين يمكنني تنزيل ملف APK لـ ToolNeuron؟
+- من [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (الملف app-release.apk بحجم نحو 79 ميغابايت للإصدار v3.0) أو من [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). فضّل هذين المصدرين على مواقع APK الخارجية.
+- لماذا يذكر وصف Google Play أندرويد 8.0 ورخصة Apache 2.0؟
+- يبدو أن نص الصفحة يصف إصدارًا أقدم. ملف الرخصة في المستودع هو MIT، ويتطلب v3.0 أندرويد 12 (API 31) أو أحدث.
+- هل يحذف تحديث ToolNeuron محادثاتي؟
+- قد يحدث ذلك. تذكر ملاحظة الإصدار على Play أن التحديث إلى النسخة الجديدة يحذف كل البيانات والمحادثات السابقة ضمن ترحيل أمني. احفظ ما تحتاجه أولًا.
+- هل لا يزال ToolNeuron قيد الصيانة؟
+- آخر تحديث للمستودع في 26 نوفمبر 2026، وأحدث إصدار موسوم هو v3.0 بتاريخ 16 مايو 2026.
+- ينبغي لمستخدمي أندرويد الراغبين في تطبيق مجاني ومفتوح المصدر يركّز على الخصوصية ويقدّم أكثر من مجرد دردشة تجربته؛ أما القراء الراغبون في تطبيق لآيفون، أو عميل أبسط أحادي الغرض، أو سجل أكثر رسوخًا، فينبغي أن يفكروا بدلًا من ذلك في [Layla](/ar/power-local-llm/layla-review) أو [PocketPal AI](/ar/power-
+- [مستودع ToolNeuron على GitHub](https://github.com/Siddhesh2377/ToolNeuron) — ملف README والرخصة ووثائق الأمان والشيفرة المصدرية.
+- [ملاحظات إصدار ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — الميزات ومتطلب أندرويد 12 والمشكلات المعروفة.
+- [مراجعة RikkaHub](/ar/power-local-llm/rikkahub-review) — عميل أندرويد مجاني ومفتوح المصدر لواجهات الذكاء الاصطناعي السحابية أو المستضافة ذاتيًا.
+- [مراجعة Maid](/ar/power-local-llm/maid-review) — تطبيق دردشة أندرويد مجاني ومفتوح المصدر لنماذج GGUF المحلية والواجهات البعيدة.
+- [مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) — تطبيق مجاني ومفتوح المصدر للذكاء الاصطناعي المحلي على iOS وأندرويد.
+- 개발자 [Siddhesh Sonar](https://github.com/Siddhesh2377)가 개발하고 [MIT 라이선스](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE)로 오픈소스 공개된 [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)은 llama.cpp를 통해 GGUF 언어 모델을 기기 내에서 실행하는 무료 안드로이드 앱으로, 문서 RAG, 음성 입출력, Ope
+- **ToolNeuron은 [llama.cpp](https://github.com/ggml-org/llama.cpp)를 통해 GGUF 언어 모델을 완전히 기기 내에서 실행하는 무료 오픈소스(MIT) 안드로이드 앱으로, 문서 RAG, 음성 입출력, OpenAI 호환 로컬 HTTP 서버를 제공합니다——프로젝트 자체 README에 따르면 클라우드 구성 요소도, 텔레메트리도 없습니다.** 선택 기능인 웹 검색은 "클라우드 없음"의 예외로, 검색어를 DuckDuckGo로 보냅니다. 개발자 [Siddhesh Sonar](https://githu
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- 암호화된 로컬 저장소로 클라우드 의존 없이 AI 모델을 완전히 기기 내에서 실행하는 무료 오픈소스 안드로이드 앱을 원하고, 사용 중인 휴대폰이 안드로이드 12 이상이라면 그렇습니다. 단순 채팅에 더해 문서 채팅(RAG), 음성 입출력, 로컬 OpenAI 호환 API 서버를 제공하는데, 이는 많은 단일 목적 채팅 앱에는 없는 기능입니다. 아이폰 앱이 필요하거나(이 앱은 안드로이드 전용입니다) 훨씬 더 크고 정착된 큐레이션 모델 라이브러리를 선호한다면 건너뛰고, 먼저 Layla나 Maid와 비교해 보세요.
+- 로컬 저장소는 Android Keystore AES-256-GCM으로 암호화되며, 앱 비밀번호(Argon2id)는 선택 사항입니다.
+- 보안: 로컬 데이터는 Android Keystore AES-256-GCM으로 암호화됩니다. 소스 코드에 따르면 Argon2id로 보호되는 앱 비밀번호를 추가하거나 "No lock"을 선택할 수 있습니다.
+- 릴리스 현황: 최신 태그 릴리스는 2026년 5월 16일의 [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)이며, 저장소는 2026년 11월 26일에 마지막으로 업데이트되었습니다.
+- **ToolNeuron은 구글 플레이 또는 GitHub Releases 페이지에서의 직접 APK 다운로드로 이용할 수 있습니다.** 플레이 페이지의 마지막 업데이트 날짜는 v3.0과 같은 2026년 5월 16일입니다.
+- **ToolNeuron의 최신 태그 릴리스는 2026년 5월 16일의 [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)이며, [저장소](https://github.com/Siddhesh2377/ToolNeuron)는 2026년 11월 26일에 마지막으로 업데이트되었습니다.** PromptQuorum은 이 앱을 테스트하지 않았으며, 아래 내용은 프로젝트와 플레이 페이지를 바탕으로 합니다.
+- v3.0은 처음부터 다시 작성한 버전으로, 최소 요구 사항이 안드로이드 12로 올라가고 비전, 웹 검색, 이미지 생성, 앱 안내가 추가되었습니다.
+- 2026년 11월 26일 커밋에는 키스토어 대체 처리, 문서 임베딩 모델, 모델 스토어 정렬, 대형 모델 로딩 수정이 포함됩니다. v3.0보다 새로운 태그 릴리스는 없었습니다.
+- GitHub의 미해결 보고에는 [웹 검색이 제대로 작동하지 않는 문제](https://github.com/Siddhesh2377/ToolNeuron/issues/102)와 [Android 16에서 Gemma 4 E2B 비전 모델을 불러올 때의 충돌](https://github.com/Siddhesh2377/ToolNeuron/issues/132)이 있습니다.
+- 플레이 릴리스 노트에 따르면 새 버전으로 업데이트하면 이전 데이터와 채팅이 모두 삭제됩니다. 필요한 내용은 먼저 저장하세요.
+- 소스 코드의 설정 화면에 따르면 첫 실행 때 "App password"(숫자 6자리 이상) 또는 "No lock"을 선택합니다. 나중에 설정에서 바꿀 수 있습니다.
+- 채팅 외에도 README와 [v3.0 릴리스 노트](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)에는 다음이 있습니다: PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV, 일반 텍스트 문서 RAG, 비전 모델의 이미지 입력, sherpa-onnx(VITS, Piper, Whisper) 음성 입출력, Snapdragon NPU에서의 Stable Diffusion 1.5와 SDXL 로컬 이미지 생성
+- **프로젝트 자체 README에 따르면 ToolNeuron이 내세우는 설계 목표는 클라우드 의존을 완전히 피하는 것입니다: 구글 플레이 서비스 불필요, 텔레메트리 없음, 핵심 채팅과 RAG 기능에 서버 측 구성 요소 없음.** 이는 한 줄짜리 개인정보 보호 주장이 아니라, 이례적으로 상세하고 공개적으로 문서화된 보안 아키텍처로 뒷받침됩니다. 선택 기능인 웹 검색은 "클라우드 없음"의 예외로, 검색어를 DuckDuckGo로 보냅니다.
+- 보안 문서에 따르면 로컬 데이터는 Android Keystore 기반 AES-256-GCM 키로 보호됩니다(지원 시 StrongBox 우선). 앱 비밀번호를 켜면 Argon2id로 확인하고, 잘못된 입력이 반복되면 잠금 시간이 늘어나며, 선택 사항인 비상 PIN은 로컬 앱 데이터를 삭제합니다.
+- **핵심 기능에는 클라우드 모델을 쓰지 않습니다.** README에 따르면 채팅, RAG, 음성은 기기에서 실행됩니다. 모델·플러그인 다운로드와 선택적 웹 검색은 인터넷을 사용합니다.
+- **암호화된 로컬 저장소.** 프로젝트 문서에 따르면 채팅, 문서, 키는 Android Keystore AES-256-GCM으로 보호되며, 앱 비밀번호는 선택 사항입니다.
+- 암호화된 저장소가 데이터를 보호하고, 선택 사항인 앱 비밀번호로 타인의 앱 실행을 막을 수 있습니다.
+- 본인 API 키나 Ollama / LM Studio 서버용 클라이언트
+- 기기 내 GGUF(llama.cpp) 또는 원격 API
+- 원격 제공업체도 쓸 수 있는 더 단순한 채팅 앱
+- **문서화된 보안 모델을 중시하는 프라이버시 중시 사용자.** 암호화 저장소와 선택적 앱 비밀번호는 개인정보 처리방침 문구를 넘어섭니다.
+- 네. ToolNeuron은 무료로 설치할 수 있고 MIT 라이선스 오픈소스이며, 구글 플레이 설명에는 구독이나 유료 장벽이 없다고 나와 있습니다. 저장소에는 계획 중인 Pro 라이선스 언급이 있지만, 이 페이지를 작성할 때 문서화된 유료 요금제는 없었습니다.
+- 네. 모델을 내려받은 뒤에는 채팅, 문서 RAG, 음성을 오프라인으로 쓸 수 있습니다. 모델·플러그인 다운로드, 앱 업데이트, 선택적 웹 검색(검색어는 DuckDuckGo로 전송)에는 연결이 필요합니다.
+- ToolNeuron은 무료 오픈소스이며 RAG, 음성, 로컬 API 서버, 플러그인을 함께 제공합니다. [Layla](/ko/power-local-llm/layla-review)는 19.99달러의 유료 폐쇄형 Android·iOS 앱으로, 페르소나·롤플레이 중심이며 선택적 클라우드 모드가 있습니다. [RikkaHub](/ko/power-local-llm/rikkahub-review)는 클라우드나 자체 호스팅 API용 무료 오픈소스 안드로이드 클라이언트로, 휴대폰에서 직접 모델을 실행하지 않습니다.
+- ToolNeuron은 안전하게 쓸 수 있습니까?
+- 소스 코드가 공개되어 있고 저장 데이터는 Android Keystore로 암호화되며, 개발자는 플레이 데이터 보안 항목에서 데이터를 수집하거나 공유하지 않는다고 신고했습니다. PromptQuorum은 코드를 감사하거나 앱을 테스트하지 않았습니다.
+- ToolNeuron APK는 어디에서 내려받습니까?
+- [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases)(v3.0의 app-release.apk, 약 79 MB) 또는 [구글 플레이](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)에서 받을 수 있습니다. 제3자 APK 미러보다 이 두 곳을 이용하세요.
+- 구글 플레이 설명에 Android 8.0과 Apache 2.0이 나오는 이유는 무엇입니까?
+- 페이지 문구가 이전 버전을 설명하는 것으로 보입니다. 저장소의 라이선스 파일은 MIT이며, v3.0은 안드로이드 12(API 31) 이상이 필요합니다.
+- ToolNeuron을 업데이트하면 채팅이 삭제됩니까?
+- 삭제될 수 있습니다. 플레이 릴리스 노트에 따르면 보안 마이그레이션으로 인해 새 버전으로 업데이트하면 이전 데이터와 채팅이 모두 삭제됩니다. 필요한 내용은 먼저 저장하세요.
+- ToolNeuron은 아직 유지보수되고 있습니까?
+- 저장소는 2026년 11월 26일에 마지막으로 업데이트되었습니다. 최신 태그 릴리스는 2026년 5월 16일의 v3.0입니다.
+- 단순 채팅 이상을 갖춘 무료·오픈소스·프라이버시 중심 앱을 원하는 안드로이드 사용자라면 시도해 볼 만합니다. 아이폰 앱, 더 단순한 단일 목적 클라이언트, 또는 더 확립된 실적을 원하는 독자는 대신 [Layla](/ko/power-local-llm/layla-review)나 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)를 고려해야 합니다.
+- [ToolNeuron GitHub 저장소](https://github.com/Siddhesh2377/ToolNeuron) — README, 라이선스, 보안 문서, 소스 코드.
+- [ToolNeuron v3.0 릴리스 노트](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — 기능, 안드로이드 12 요구 사항, 알려진 문제.
+- [RikkaHub 리뷰](/ko/power-local-llm/rikkahub-review) — 클라우드·자체 호스팅 AI API용 무료 오픈소스 안드로이드 클라이언트.
+- [Maid 리뷰](/ko/power-local-llm/maid-review) — 로컬 GGUF 모델과 원격 API를 지원하는 무료 오픈소스 안드로이드 채팅 앱.
+- [PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review) — iOS와 안드로이드용 무료 오픈소스 로컬 AI 앱.
+
+## 2026-12-13 (vs origin/main)
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), built by developer [Siddhesh Sonar](https://github.com/Siddhesh2377) and published as open source under the [MIT license](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE), is a free Android app that ru
+- **ToolNeuron is a free, open-source (MIT) Android app that runs GGUF language models entirely on-device via llama.cpp, with document RAG, voice input/output, and an OpenAI-compatible local HTTP server — no cloud component, no telemetry, per the project\'s own README.** The optional web search is the
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Releases and Project Status
+- Security: local data is encrypted with Android Keystore AES-256-GCM; you can add an Argon2id-protected app password or choose "No lock", per the source code.
+- Release status: latest tagged release [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) from May 16, 2026; the repository was last updated November 26, 2026.
+- **ToolNeuron is available from Google Play or as a direct APK download from its GitHub Releases page.** The Play listing shows May 16, 2026 as its last update, the same date as release v3.0.
+- Releases and Project Status
+- **The latest tagged ToolNeuron release is [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) from May 16, 2026; the [repository](https://github.com/Siddhesh2377/ToolNeuron) was last updated on November 26, 2026.** PromptQuorum has not tested the app, so the points below come from t
+- v3.0 was a ground-up rewrite that raised the minimum to Android 12 and added vision, web search, image generation, and an app guide.
+- The November 26, 2026 commits include fixes for keystore fallback, document-embedding models, model-store sorting, and loading large models. No newer tagged release than v3.0 was listed.
+- Open reports on GitHub include [web search not working properly](https://github.com/Siddhesh2377/ToolNeuron/issues/102) and [a crash when loading a Gemma 4 E2B vision model on Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- The Play release note says updating to the new version deletes all previous data and chats. Save anything you need first.
+- On first run you choose "App password" (at least 6 digits) or "No lock", per the setup screen in the source code. You can change this later in settings.
+- Beyond chat, the project\'s README and [v3.0 release notes](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) list: document RAG over PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV, and plain text; image input with vision models; voice input and output through sher
+- **ToolNeuron\'s stated design goal is to avoid any cloud dependency: no Google Play services requirement, no telemetry, and no server-side component for its core chat and RAG features, per the project\'s own README.**  This is reinforced by an unusually detailed, publicly documented security archite
+- Local data is protected with an Android Keystore-backed AES-256-GCM key (StrongBox-preferred where the device supports it), per the project\'s security documentation. If you turn on the app password, it is checked with Argon2id, repeated wrong entries trigger an escalating lockout, and an optional p
+- **No cloud model for core features.** Chat, RAG, and voice run on the device, per the project\'s README. Model and plugin downloads and the optional web search use the internet.
+- **Encrypted local storage.** Chats, documents, and keys are protected with Android Keystore AES-256-GCM, per the project\'s documentation; the app password is optional.
+- Encrypted local storage protects stored data, and the optional app password keeps others out of the app.
+- Free, open source (AGPL-3.0)
+- Cloud or self-hosted APIs, not on-device
+- A client for your own API keys or your own Ollama / LM Studio server
+- GGUF on device via llama.cpp, or remote APIs
+- Simpler chat client that can also use remote providers
+- **Privacy-conscious users who value a documented security model.** Encrypted local storage and an optional app password go beyond a privacy policy statement.
+- Yes. ToolNeuron is free to install and open source under the MIT license, and the Google Play description states no subscriptions or paywalls. The repository mentions a planned pro license, but no paid tier was documented when this page was written.
+- Yes, for chat, document RAG, and voice once the models are downloaded. You need a connection to download models and plugins, to update the app, and for the optional web search, which sends queries to DuckDuckGo.
+- ToolNeuron is free and open source and bundles RAG, voice, a local API server, and plugins. [Layla](/power-local-llm/layla-review) is a $19.99 paid, closed-source app for Android and iOS with a persona and roleplay focus and an optional cloud mode. [RikkaHub](/power-local-llm/rikkahub-review) is a f
+- Is ToolNeuron safe to use?
+- The source code is public, stored data is encrypted with Android Keystore, and the Play data safety section shows the developer declares no data collected or shared. PromptQuorum has not audited the code or tested the app.
+- Where can I download the ToolNeuron APK?
+- From [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (file app-release.apk, about 79 MB for v3.0) or from [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Prefer these two sources over third-party APK mirrors.
+- Why does the Google Play description mention Android 8.0 and Apache 2.0?
+- The listing text appears to describe an older version. The repository license file is MIT, and v3.0 requires Android 12 (API 31) or newer.
+- Will updating ToolNeuron delete my chats?
+- It can. According to the Play release note, a security migration wipes earlier chats and data when you move to the new version. Back up what you need first.
+- Is ToolNeuron still maintained?
+- The repository was last updated on November 26, 2026. The latest tagged release is v3.0 from May 16, 2026.
+- Android users who want a free, open-source, privacy-focused app with more than plain chat should try it; readers who want an iPhone app, a simpler single-purpose client, or a more established track record should consider [Layla](/power-local-llm/layla-review) or [PocketPal AI](/power-local-llm/pocke
+- [ToolNeuron GitHub repository](https://github.com/Siddhesh2377/ToolNeuron) — README, license, security documentation, and source code.
+- [ToolNeuron v3.0 release notes](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — features, Android 12 requirement, and known issues.
+- [RikkaHub Review](/power-local-llm/rikkahub-review) — a free, open-source Android client for cloud and self-hosted AI APIs.
+- [Maid Review](/power-local-llm/maid-review) — a free, open-source Android chat app for local GGUF models and remote APIs.
+- [PocketPal AI Review](/power-local-llm/pocketpal-ai-review) — a free, open-source local AI app for iOS and Android.
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), entwickelt von [Siddhesh Sonar](https://github.com/Siddhesh2377) und als Open Source unter der [MIT-Lizenz](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE) veröffentlicht, ist eine kostenlose Android-
+- **ToolNeuron ist eine kostenlose, quelloffene (MIT) Android-App, die GGUF-Sprachmodelle vollständig auf dem Gerät über llama.cpp ausführt, mit Dokumenten-RAG, Sprachein-/ausgabe und einem OpenAI-kompatiblen lokalen HTTP-Server — ohne Cloud-Komponente, ohne Telemetrie, laut eigenem README des Projekt
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Ja, wenn Sie eine kostenlose, quelloffene Android-App möchten, die KI-Modelle vollständig auf dem Gerät mit verschlüsseltem lokalem Speicher und ohne Cloud-Abhängigkeit ausführt, und Ihr Telefon Android 12 oder neuer nutzt. Sie fügt Dokumenten-Chat (RAG), Sprachein-/ausgabe und einen lokalen OpenAI-
+- Der lokale Speicher ist mit Android Keystore AES-256-GCM verschlüsselt; ein App-Passwort (Argon2id) ist optional.
+- Releases und Projektstand
+- Sicherheit: Lokale Daten sind mit Android Keystore AES-256-GCM verschlüsselt; laut Quellcode können Sie ein App-Passwort mit Argon2id setzen oder "No lock" wählen.
+- Release-Stand: neuestes getaggtes Release [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) vom 16. Mai 2026; das Repository wurde zuletzt am 26. November 2026 aktualisiert.
+- **ToolNeuron ist über Google Play oder als direkter APK-Download von der GitHub-Releases-Seite erhältlich.** Der Play-Eintrag nennt als letztes Update den 16. Mai 2026, dasselbe Datum wie Release v3.0.
+- Releases und Projektstand
+- **Das neueste getaggte ToolNeuron-Release ist [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) vom 16. Mai 2026; das [Repository](https://github.com/Siddhesh2377/ToolNeuron) wurde zuletzt am 26. November 2026 aktualisiert.** PromptQuorum hat die App nicht getestet; die folgenden 
+- v3.0 war eine Neuentwicklung von Grund auf, hob das Minimum auf Android 12 an und brachte Vision, Websuche, Bildgenerierung und eine App-Anleitung.
+- Die Commits vom 26. November 2026 enthalten Korrekturen beim Keystore-Ausweichweg, bei Embedding-Modellen für Dokumente, bei der Sortierung im Modell-Store und beim Laden großer Modelle. Ein neueres getaggtes Release als v3.0 war nicht aufgeführt.
+- Offene Meldungen auf GitHub betreffen unter anderem [eine nicht richtig funktionierende Websuche](https://github.com/Siddhesh2377/ToolNeuron/issues/102) und [einen Absturz beim Laden eines Gemma-4-E2B-Vision-Modells unter Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- Laut Play-Versionshinweis löscht das Update auf die neue Version alle bisherigen Daten und Chats. Sichern Sie vorher, was Sie brauchen.
+- Beim ersten Start wählen Sie laut Einrichtungsbildschirm im Quellcode "App password" (mindestens 6 Ziffern) oder "No lock". Das lässt sich später in den Einstellungen ändern.
+- Über den Chat hinaus nennen README und [Release-Notes zu v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0): Dokumenten-RAG über PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV und Klartext; Bildeingabe mit Vision-Modellen; Sprachein- und -ausgabe über sherpa-o
+- **Das erklärte Designziel von ToolNeuron ist es, jede Cloud-Abhängigkeit zu vermeiden: kein Google-Play-Dienst erforderlich, keine Telemetrie und keine serverseitige Komponente für die zentralen Chat- und RAG-Funktionen, laut eigenem README des Projekts.** Untermauert wird das durch eine ungewöhnlic
+- Lokale Daten sind laut Sicherheitsdokumentation mit einem über den Android Keystore abgesicherten AES-256-GCM-Schlüssel geschützt (StrongBox bevorzugt, sofern unterstützt). Wenn Sie das App-Passwort aktivieren, wird es mit Argon2id geprüft, wiederholte Fehleingaben führen zu länger werdenden Sperren
+- **Kein Cloud-Modell für zentrale Funktionen.** Chat, RAG und Sprache laufen laut README auf dem Gerät. Modell- und Plugin-Downloads sowie die optionale Websuche nutzen das Internet.
+- **Verschlüsselter lokaler Speicher.** Chats, Dokumente und Schlüssel sind laut Projektdokumentation mit Android Keystore AES-256-GCM geschützt; das App-Passwort ist optional.
+- Verschlüsselter lokaler Speicher schützt die Daten, das optionale App-Passwort hält andere aus der App heraus.
+- Kostenlos, quelloffen (AGPL-3.0)
+- Cloud- oder eigene APIs, nicht auf dem Gerät
+- Client für eigene API-Schlüssel oder einen eigenen Ollama- / LM-Studio-Server
+- GGUF auf dem Gerät per llama.cpp oder Remote-APIs
+- Einfacherer Chat-Client, der auch Remote-Anbieter nutzen kann
+- **Datenschutzbewusste Nutzer, die ein dokumentiertes Sicherheitsmodell schätzen.** Verschlüsselter lokaler Speicher und ein optionales App-Passwort gehen über eine Datenschutzerklärung hinaus.
+- Ja. ToolNeuron ist kostenlos installierbar und unter der MIT-Lizenz quelloffen; die Play-Beschreibung nennt keine Abos und keine Bezahlschranken. Das Repository erwähnt eine geplante Pro-Lizenz, eine kostenpflichtige Stufe war beim Verfassen dieser Seite jedoch nicht dokumentiert.
+- Ja, für Chat, Dokumenten-RAG und Sprache, sobald die Modelle heruntergeladen sind. Eine Verbindung brauchen Sie für Modell- und Plugin-Downloads, App-Updates und die optionale Websuche, die Anfragen an DuckDuckGo sendet.
+- ToolNeuron ist kostenlos, quelloffen und bündelt RAG, Sprache, einen lokalen API-Server und Plugins. [Layla](/de/power-local-llm/layla-review) ist eine kostenpflichtige, quellcodegeschlossene App für 19,99 $ für Android und iOS mit Persona- und Rollenspiel-Fokus und optionalem Cloud-Modus. [RikkaHub
+- Der Quellcode ist öffentlich, gespeicherte Daten sind über den Android Keystore verschlüsselt, und laut Play-Datensicherheitsabschnitt gibt der Entwickler an, keine Daten zu erheben oder weiterzugeben. PromptQuorum hat weder den Code geprüft noch die App getestet.
+- Wo kann ich die ToolNeuron-APK herunterladen?
+- Über [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (Datei app-release.apk, etwa 79 MB für v3.0) oder über [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Ziehen Sie diese beiden Quellen APK-Spiegelseiten von Dritten vor.
+- Warum nennt die Google-Play-Beschreibung Android 8.0 und Apache 2.0?
+- Der Eintragstext beschreibt offenbar eine ältere Version. Die Lizenzdatei im Repository ist MIT, und v3.0 benötigt Android 12 (API 31) oder neuer.
+- Löscht ein ToolNeuron-Update meine Chats?
+- Das kann passieren. Laut Play-Versionshinweis löscht das Update auf die neue Version im Rahmen einer Sicherheitsmigration alle bisherigen Daten und Chats. Sichern Sie vorher, was Sie brauchen.
+- Wird ToolNeuron noch gepflegt?
+- Das Repository wurde zuletzt am 26. November 2026 aktualisiert. Das neueste getaggte Release ist v3.0 vom 16. Mai 2026.
+- Android-Nutzer, die eine kostenlose, quelloffene, auf Datenschutz ausgelegte App mit mehr als reinem Chat möchten, sollten sie ausprobieren; Leser, die eine iPhone-App, einen einfacheren Einzelzweck-Client oder eine etabliertere Erfolgsbilanz möchten, sollten stattdessen [Layla](/de/power-local-llm/
+- [ToolNeuron-Repository auf GitHub](https://github.com/Siddhesh2377/ToolNeuron) — README, Lizenz, Sicherheitsdokumentation und Quellcode.
+- [Release-Notes zu ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — Funktionen, Voraussetzung Android 12 und bekannte Probleme.
+- [RikkaHub-Rezension](/de/power-local-llm/rikkahub-review) — ein kostenloser, quelloffener Android-Client für Cloud- und selbst gehostete KI-APIs.
+- [Maid-Rezension](/de/power-local-llm/maid-review) — eine kostenlose, quelloffene Android-Chat-App für lokale GGUF-Modelle und Remote-APIs.
+- [PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review) — eine kostenlose, quelloffene App für lokale KI auf iOS und Android.
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), développée par [Siddhesh Sonar](https://github.com/Siddhesh2377) et publiée en open source sous [licence MIT](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE), est une application Android gratuite qui 
+- **ToolNeuron est une application Android gratuite et open source (MIT) qui exécute des modèles de langage GGUF entièrement sur l\'appareil via llama.cpp, avec RAG documentaire, entrée/sortie vocale et un serveur HTTP local compatible OpenAI — sans composante cloud, sans télémétrie, selon le README d
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Oui, si vous voulez une application Android gratuite et open source qui exécute des modèles d\'IA entièrement sur l\'appareil avec un stockage local chiffré et sans dépendance au cloud, et que votre téléphone tourne sous Android 12 ou une version plus récente. Elle ajoute le chat documentaire (RAG),
+- Le stockage local est chiffré avec Android Keystore AES-256-GCM ; le mot de passe d\'application (Argon2id) est facultatif.
+- Versions et état du projet
+- Sécurité : les données locales sont chiffrées avec Android Keystore AES-256-GCM ; selon le code source, vous pouvez ajouter un mot de passe protégé par Argon2id ou choisir « No lock ».
+- État des versions : dernière version publiée [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) du 16 mai 2026 ; dépôt mis à jour pour la dernière fois le 26 novembre 2026.
+- **ToolNeuron est disponible sur Google Play ou en téléchargement direct d\'APK depuis sa page GitHub Releases.** La fiche Play indique le 16 mai 2026 comme dernière mise à jour, la même date que la version v3.0.
+- Versions et état du projet
+- **La dernière version publiée de ToolNeuron est la [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) du 16 mai 2026 ; le [dépôt](https://github.com/Siddhesh2377/ToolNeuron) a été mis à jour pour la dernière fois le 26 novembre 2026.** PromptQuorum n\'a pas testé l\'application ; l
+- La v3.0 est une réécriture complète qui relève le minimum à Android 12 et ajoute la vision, la recherche web, la génération d\'images et un guide intégré.
+- Les commits du 26 novembre 2026 corrigent notamment le repli du keystore, les modèles d\'embedding pour documents, le tri du catalogue de modèles et le chargement de grands modèles. Aucune version publiée après la v3.0 n\'était listée.
+- Des signalements ouverts sur GitHub concernent notamment [une recherche web défaillante](https://github.com/Siddhesh2377/ToolNeuron/issues/102) et [un plantage au chargement d\'un modèle de vision Gemma 4 E2B sous Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- Selon la note de version Play, la mise à jour vers la nouvelle version efface toutes les données et conversations antérieures. Sauvegardez d\'abord ce qui compte.
+- Au premier lancement, vous choisissez « App password » (au moins 6 chiffres) ou « No lock », selon l\'écran de configuration du code source. Ce choix reste modifiable dans les réglages.
+- Au-delà du chat, le README et les [notes de la v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) mentionnent : RAG documentaire sur PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV et texte brut ; images en entrée avec des modèles de vision ; voix en entrée et 
+- **L\'objectif de conception déclaré de ToolNeuron est d\'éviter toute dépendance au cloud : aucun service Google Play requis, aucune télémétrie, et aucune composante côté serveur pour ses fonctionnalités principales de chat et de RAG, selon le README du projet.** Cela s\'appuie sur une architecture 
+- Selon la documentation de sécurité, les données locales sont protégées par une clé AES-256-GCM adossée à l\'Android Keystore (StrongBox privilégié si disponible). Si vous activez le mot de passe d\'application, il est vérifié avec Argon2id, les erreurs répétées déclenchent un verrouillage croissant 
+- **Aucun modèle cloud pour les fonctions principales.** Chat, RAG et voix s\'exécutent sur l\'appareil, selon le README. Les téléchargements de modèles et de plugins et la recherche web facultative utilisent Internet.
+- **Stockage local chiffré.** Conversations, documents et clés sont protégés par Android Keystore AES-256-GCM, selon la documentation ; le mot de passe d\'application est facultatif.
+- Le stockage chiffré protège les données, et le mot de passe facultatif empêche les tiers d\'ouvrir l\'application.
+- Gratuite, open source (AGPL-3.0)
+- API cloud ou auto-hébergées, pas sur l\'appareil
+- Client pour vos clés API ou votre serveur Ollama / LM Studio
+- Android uniquement (v3.0.0)
+- GGUF sur l\'appareil (llama.cpp) ou API distantes
+- Client de chat plus simple, avec fournisseurs distants possibles
+- **Les utilisateurs soucieux de confidentialité qui apprécient un modèle de sécurité documenté.** Le stockage chiffré et un mot de passe facultatif vont au-delà d\'une simple politique de confidentialité.
+- Oui. ToolNeuron s\'installe gratuitement et est open source sous licence MIT ; la description Google Play annonce aucun abonnement ni accès payant. Le dépôt évoque une licence pro envisagée, mais aucune offre payante n\'était documentée lors de la rédaction.
+- Oui, pour le chat, le RAG documentaire et la voix une fois les modèles téléchargés. Une connexion est nécessaire pour télécharger modèles et plugins, mettre à jour l\'application et utiliser la recherche web facultative, qui envoie les requêtes à DuckDuckGo.
+- ToolNeuron est gratuite, open source et réunit RAG, voix, serveur API local et plugins. [Layla](/fr/power-local-llm/layla-review) est une application payante (19,99 $) au code fermé pour Android et iOS, axée sur les personnages et le jeu de rôle, avec un mode cloud facultatif. [RikkaHub](/fr/power-l
+- ToolNeuron est-elle sûre ?
+- Le code source est public, les données stockées sont chiffrées via Android Keystore et, dans la rubrique Sécurité des données de Play, le développeur déclare ne collecter ni partager aucune donnée. PromptQuorum n\'a ni audité le code ni testé l\'application.
+- Où télécharger l\'APK de ToolNeuron ?
+- Sur [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (fichier app-release.apk, environ 79 Mo pour la v3.0) ou sur [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Préférez ces deux sources aux miroirs d\'APK tiers.
+- Pourquoi la description Google Play mentionne-t-elle Android 8.0 et Apache 2.0 ?
+- Le texte de la fiche semble décrire une ancienne version. Le fichier de licence du dépôt est MIT et la v3.0 exige Android 12 (API 31) ou plus récent.
+- La mise à jour de ToolNeuron efface-t-elle mes conversations ?
+- C\'est possible. Selon la note de version Play, la mise à jour vers la nouvelle version efface toutes les données et conversations antérieures lors d\'une migration de sécurité. Sauvegardez d\'abord ce qui compte.
+- ToolNeuron est-elle encore maintenue ?
+- Le dépôt a été mis à jour pour la dernière fois le 26 novembre 2026. La dernière version publiée est la v3.0 du 16 mai 2026.
+- Les utilisateurs Android qui veulent une application gratuite, open source et axée sur la confidentialité offrant plus qu\'un simple chat devraient l\'essayer ; les lecteurs qui veulent une application iPhone, un client mono-fonction plus simple, ou un historique plus établi devraient plutôt envisag
+- [Dépôt GitHub de ToolNeuron](https://github.com/Siddhesh2377/ToolNeuron) — README, licence, documentation de sécurité et code source.
+- [Notes de version ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — fonctions, prérequis Android 12 et problèmes connus.
+- [Avis RikkaHub](/fr/power-local-llm/rikkahub-review) — un client Android gratuit et open source pour des API d\'IA cloud ou auto-hébergées.
+- [Avis Maid](/fr/power-local-llm/maid-review) — une application Android gratuite et open source pour modèles GGUF locaux et API distantes.
+- [Avis PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — une application d\'IA locale gratuite et open source pour iOS et Android.
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), desarrollada por [Siddhesh Sonar](https://github.com/Siddhesh2377) y publicada como código abierto bajo la [licencia MIT](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE), es una app gratuita para Andr
+- **ToolNeuron es una app Android gratuita y de código abierto (MIT) que ejecuta modelos de lenguaje GGUF por completo en el dispositivo mediante llama.cpp, con RAG documental, entrada/salida de voz y un servidor HTTP local compatible con OpenAI — sin componente en la nube, sin telemetría, según el pr
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Sí, si quieres una app Android gratuita y de código abierto que ejecute modelos de IA totalmente en el dispositivo con almacenamiento local cifrado y sin dependencia de la nube, y tu teléfono usa Android 12 o posterior. Añade chat documental (RAG), entrada/salida de voz y un servidor API local compa
+- El almacenamiento local se cifra con Android Keystore AES-256-GCM; la contraseña de app (Argon2id) es opcional.
+- Versiones y estado del proyecto
+- Seguridad: los datos locales se cifran con Android Keystore AES-256-GCM; según el código fuente, puedes añadir una contraseña protegida con Argon2id o elegir "No lock".
+- Estado de versiones: la última versión publicada es [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0), del 16 de mayo de 2026; el repositorio se actualizó por última vez el 26 de noviembre de 2026.
+- **ToolNeuron está disponible en Google Play o como descarga directa de APK desde su página de GitHub Releases.** La ficha de Play indica el 16 de mayo de 2026 como última actualización, la misma fecha que la versión v3.0.
+- Versiones y estado del proyecto
+- **La última versión publicada de ToolNeuron es la [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0), del 16 de mayo de 2026; el [repositorio](https://github.com/Siddhesh2377/ToolNeuron) se actualizó por última vez el 26 de noviembre de 2026.** PromptQuorum no ha probado la app; lo
+- La v3.0 fue una reescritura completa que elevó el mínimo a Android 12 y añadió visión, búsqueda web, generación de imágenes y una guía integrada.
+- Los commits del 26 de noviembre de 2026 incluyen correcciones en la alternativa del keystore, los modelos de embeddings para documentos, la ordenación del catálogo de modelos y la carga de modelos grandes. No figuraba ninguna versión publicada posterior a la v3.0.
+- Entre los avisos abiertos en GitHub hay [una búsqueda web que no funciona bien](https://github.com/Siddhesh2377/ToolNeuron/issues/102) y [un cierre al cargar un modelo de visión Gemma 4 E2B en Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- Según la nota de versión de Play, actualizar a la nueva versión borra todos los datos y chats anteriores. Guarda antes lo que necesites.
+- En el primer inicio eliges "App password" (al menos 6 dígitos) o "No lock", según la pantalla de configuración del código fuente. Puedes cambiarlo después en los ajustes.
+- Además del chat, el README y las [notas de la v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) incluyen: RAG documental sobre PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV y texto plano; entrada de imágenes con modelos de visión; voz de entrada y salida con
+- **El objetivo de diseño declarado de ToolNeuron es evitar cualquier dependencia de la nube: no requiere servicios de Google Play, no hay telemetría y no hay componente en el servidor para sus funciones principales de chat y RAG, según el propio README del proyecto.** Esto se refuerza con una arquite
+- Según la documentación de seguridad, los datos locales están protegidos con una clave AES-256-GCM respaldada por Android Keystore (StrongBox preferido si existe). Si activas la contraseña de app, se verifica con Argon2id, los fallos repetidos provocan bloqueos cada vez más largos y un PIN de pánico 
+- **Sin modelo en la nube para las funciones principales.** Chat, RAG y voz se ejecutan en el dispositivo, según el README. Las descargas de modelos y plugins y la búsqueda web opcional usan internet.
+- **Almacenamiento local cifrado.** Chats, documentos y claves están protegidos con Android Keystore AES-256-GCM, según la documentación; la contraseña de app es opcional.
+- El almacenamiento cifrado protege los datos, y la contraseña opcional impide que otros abran la app.
+- Gratuita, código abierto (AGPL-3.0)
+- APIs en la nube o propias, no en el móvil
+- Cliente para tus claves API o tu servidor Ollama / LM Studio
+- GGUF en el móvil (llama.cpp) o APIs remotas
+- Cliente de chat más simple que admite proveedores remotos
+- **Usuarios preocupados por la privacidad que valoran un modelo de seguridad documentado.** El almacenamiento cifrado y una contraseña opcional van más allá de una política de privacidad.
+- Sí. ToolNeuron se instala gratis y es de código abierto bajo licencia MIT, y la descripción de Google Play indica que no hay suscripciones ni muros de pago. El repositorio menciona una licencia pro prevista, pero no había ningún plan de pago documentado al escribir esta página.
+- Sí, para chat, RAG documental y voz una vez descargados los modelos. Necesitas conexión para descargar modelos y plugins, actualizar la app y usar la búsqueda web opcional, que envía las consultas a DuckDuckGo.
+- ToolNeuron es gratuita, de código abierto y reúne RAG, voz, un servidor API local y plugins. [Layla](/es/power-local-llm/layla-review) es una app de pago (19,99 $) de código cerrado para Android e iOS, centrada en personajes y juego de rol, con un modo en la nube opcional. [RikkaHub](/es/power-local
+- El código fuente es público, los datos almacenados se cifran con Android Keystore y, en la sección de seguridad de datos de Play, el desarrollador declara que no recoge ni comparte datos. PromptQuorum no ha auditado el código ni probado la app.
+- ¿Dónde descargo el APK de ToolNeuron?
+- En [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (archivo app-release.apk, unos 79 MB en la v3.0) o en [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Prefiere estas dos fuentes a las webs de APK de terceros.
+- ¿Por qué la descripción de Google Play menciona Android 8.0 y Apache 2.0?
+- El texto de la ficha parece describir una versión anterior. El archivo de licencia del repositorio es MIT y la v3.0 requiere Android 12 (API 31) o posterior.
+- ¿Actualizar ToolNeuron borra mis chats?
+- Puede ocurrir. Según la nota de versión de Play, actualizar a la nueva versión borra todos los datos y chats anteriores por una migración de seguridad. Guarda antes lo que necesites.
+- ¿Se sigue manteniendo ToolNeuron?
+- El repositorio se actualizó por última vez el 26 de noviembre de 2026. La última versión publicada es la v3.0, del 16 de mayo de 2026.
+- Los usuarios de Android que quieran una app gratuita, de código abierto y centrada en la privacidad con más que un chat simple deberían probarla; los lectores que quieran una app para iPhone, un cliente de un solo propósito más simple o un historial más establecido deberían considerar en su lugar [L
+- [Repositorio de ToolNeuron en GitHub](https://github.com/Siddhesh2377/ToolNeuron) — README, licencia, documentación de seguridad y código fuente.
+- [Notas de la versión ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — funciones, requisito de Android 12 y problemas conocidos.
+- [Reseña de RikkaHub](/es/power-local-llm/rikkahub-review) — un cliente Android gratuito y de código abierto para APIs de IA en la nube o autoalojadas.
+- [Reseña de Maid](/es/power-local-llm/maid-review) — una app Android gratuita y de código abierto para modelos GGUF locales y APIs remotas.
+- [Reseña de PocketPal AI](/es/power-local-llm/pocketpal-ai-review) — una app gratuita y de código abierto de IA local para iOS y Android.
+- O [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), desenvolvido por [Siddhesh Sonar](https://github.com/Siddhesh2377) e publicado como código aberto sob a [licença MIT](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE), é um app Android gratuito que e
+- **O ToolNeuron é um app Android gratuito e de código aberto (MIT) que executa modelos de linguagem GGUF totalmente no dispositivo via llama.cpp, com RAG de documentos, entrada/saída de voz e um servidor HTTP local compatível com OpenAI — sem componente na nuvem, sem telemetria, segundo o próprio REA
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Sim, se você quer um app Android gratuito e de código aberto que execute modelos de IA totalmente no dispositivo com armazenamento local criptografado e sem dependência de nuvem, e seu celular usa Android 12 ou mais recente. Ele adiciona chat com documentos (RAG), entrada/saída de voz e um servidor 
+- O armazenamento local é criptografado com Android Keystore AES-256-GCM; a senha do app (Argon2id) é opcional.
+- Versões e situação do projeto
+- Segurança: os dados locais são criptografados com Android Keystore AES-256-GCM; segundo o código-fonte, você pode definir uma senha protegida com Argon2id ou escolher "No lock".
+- Situação das versões: a última versão publicada é a [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0), de 16 de maio de 2026; o repositório foi atualizado pela última vez em 26 de novembro de 2026.
+- **O ToolNeuron está disponível no Google Play ou como download direto de APK na página do GitHub Releases.** A ficha da Play Store indica 16 de maio de 2026 como última atualização, a mesma data da versão v3.0.
+- Versões e situação do projeto
+- **A última versão publicada do ToolNeuron é a [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0), de 16 de maio de 2026; o [repositório](https://github.com/Siddhesh2377/ToolNeuron) foi atualizado pela última vez em 26 de novembro de 2026.** A PromptQuorum não testou o app; os ponto
+- A v3.0 foi uma reescrita completa que elevou o mínimo para Android 12 e adicionou visão, busca na web, geração de imagens e um guia no app.
+- Os commits de 26 de novembro de 2026 trazem correções na alternativa do keystore, nos modelos de embedding para documentos, na ordenação da loja de modelos e no carregamento de modelos grandes. Não havia versão publicada posterior à v3.0.
+- Entre os relatos abertos no GitHub estão [a busca na web que não funciona direito](https://github.com/Siddhesh2377/ToolNeuron/issues/102) e [uma falha ao carregar um modelo de visão Gemma 4 E2B no Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- Segundo a nota de versão da Play Store, atualizar para a nova versão apaga todos os dados e chats anteriores. Salve antes o que precisar.
+- Na primeira execução, você escolhe "App password" (pelo menos 6 dígitos) ou "No lock", segundo a tela de configuração no código-fonte. Dá para mudar depois nas configurações.
+- Além do chat, o README e as [notas da v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) listam: RAG de documentos em PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV e texto simples; entrada de imagens com modelos de visão; voz de entrada e saída com sherpa-onn
+- **O objetivo de design declarado do ToolNeuron é evitar qualquer dependência de nuvem: nenhum serviço do Google Play exigido, nenhuma telemetria e nenhum componente do lado do servidor para seus recursos principais de chat e RAG, segundo o próprio README do projeto.** Isso é reforçado por uma arquit
+- Segundo a documentação de segurança, os dados locais são protegidos por uma chave AES-256-GCM apoiada no Android Keystore (StrongBox preferido quando disponível). Se você ativar a senha do app, ela é verificada com Argon2id, erros repetidos geram bloqueios cada vez mais longos e um PIN de pânico opc
+- **Sem modelo na nuvem para os recursos principais.** Chat, RAG e voz rodam no aparelho, segundo o README. Downloads de modelos e plugins e a busca na web opcional usam a internet.
+- **Armazenamento local criptografado.** Chats, documentos e chaves são protegidos com Android Keystore AES-256-GCM, segundo a documentação; a senha do app é opcional.
+- O armazenamento criptografado protege os dados, e a senha opcional impede que outras pessoas abram o app.
+- Gratuito, código aberto (AGPL-3.0)
+- APIs na nuvem ou próprias, não no aparelho
+- Cliente para suas chaves de API ou seu servidor Ollama / LM Studio
+- GGUF no aparelho (llama.cpp) ou APIs remotas
+- Cliente de chat mais simples que aceita provedores remotos
+- **Usuários preocupados com privacidade que valorizam um modelo de segurança documentado.** O armazenamento criptografado e uma senha opcional vão além de uma política de privacidade.
+- Sim. O ToolNeuron é gratuito para instalar e tem código aberto sob licença MIT, e a descrição no Google Play informa que não há assinaturas nem paywalls. O repositório menciona uma licença pro planejada, mas não havia plano pago documentado quando esta página foi escrita.
+- Sim, para chat, RAG de documentos e voz depois que os modelos são baixados. É preciso conexão para baixar modelos e plugins, atualizar o app e usar a busca na web opcional, que envia as consultas ao DuckDuckGo.
+- O ToolNeuron é gratuito, de código aberto e reúne RAG, voz, um servidor de API local e plugins. O [Layla](/pt/power-local-llm/layla-review) é um app pago (US$ 19,99) de código fechado para Android e iOS, voltado a personagens e roleplay, com modo na nuvem opcional. O [RikkaHub](/pt/power-local-llm/r
+- O código-fonte é público, os dados armazenados são criptografados com Android Keystore e, na seção de segurança de dados da Play Store, o desenvolvedor declara não coletar nem compartilhar dados. A PromptQuorum não auditou o código nem testou o app.
+- Onde baixar o APK do ToolNeuron?
+- No [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (arquivo app-release.apk, cerca de 79 MB na v3.0) ou no [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Prefira essas duas fontes a sites de APK de terceiros.
+- Por que a descrição no Google Play menciona Android 8.0 e Apache 2.0?
+- O texto da ficha parece descrever uma versão antiga. O arquivo de licença do repositório é MIT, e a v3.0 exige Android 12 (API 31) ou mais recente.
+- Atualizar o ToolNeuron apaga meus chats?
+- Pode apagar. Segundo a nota de versão da Play Store, atualizar para a nova versão apaga todos os dados e chats anteriores em uma migração de segurança. Salve antes o que precisar.
+- O ToolNeuron ainda é mantido?
+- O repositório foi atualizado pela última vez em 26 de novembro de 2026. A última versão publicada é a v3.0, de 16 de maio de 2026.
+- Usuários Android que querem um app gratuito, de código aberto e focado em privacidade com mais do que um chat simples devem experimentá-lo; leitores que querem um app para iPhone, um cliente de propósito único mais simples ou um histórico mais consolidado devem considerar em vez disso [Layla](/pt/po
+- [Repositório do ToolNeuron no GitHub](https://github.com/Siddhesh2377/ToolNeuron) — README, licença, documentação de segurança e código-fonte.
+- [Notas da versão ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — recursos, requisito de Android 12 e problemas conhecidos.
+- [Análise do RikkaHub](/pt/power-local-llm/rikkahub-review) — um cliente Android gratuito e de código aberto para APIs de IA na nuvem ou auto-hospedadas.
+- [Análise do Maid](/pt/power-local-llm/maid-review) — um app Android gratuito e de código aberto para modelos GGUF locais e APIs remotas.
+- [Análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) — um app gratuito e de código aberto de IA local para iOS e Android.
+- 開発者[Siddhesh Sonar](https://github.com/Siddhesh2377)が開発し、[MITライセンス](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE)のもとでオープンソースとして公開されている[ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)は、llama.cpp経由でGGUFモデルを端末上で実行する無料のAndroidアプリで、ドキュメントRAG、音声入出力、OpenA
+- **ToolNeuronは、[llama.cpp](https://github.com/ggml-org/llama.cpp)経由でGGUF言語モデルを完全に端末上で実行する無料・オープンソース(MIT)のAndroidアプリで、ドキュメントRAG、音声入出力、OpenAI互換のローカルHTTPサーバーを備えています——プロジェクト自身のREADMEによれば、クラウドコンポーネントもテレメトリもありません。** 任意のウェブ検索は「クラウドなし」の例外で、検索クエリはDuckDuckGoに送信されます。開発者[Siddhesh Sonar](https://github.com/Siddhe
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- はい、暗号化されたローカルストレージを備え、クラウド依存なしにAIモデルを完全に端末上で実行できる無料のオープンソースAndroidアプリを求めていて、端末がAndroid 12以降を使用している場合はおすすめです。単純なチャットに加えて、ドキュメントチャット(RAG)、音声入出力、ローカルのOpenAI互換APIサーバーが追加されます——多くの単機能チャットアプリには見られない機能です。iPhoneアプリが必要な場合(Android専用のため)や、より大規模で成熟したキュレーション済みモデルライブラリを好む場合は見送り、まずLaylaやMaidと比較してください。
+- ローカルストレージはAndroid Keystore AES-256-GCMで暗号化されます。アプリパスワード(Argon2id)は任意です。
+- セキュリティ:ローカルデータはAndroid Keystore AES-256-GCMで暗号化されます。ソースコードによれば、Argon2idで保護されるアプリパスワードを追加するか「No lock」を選べます。
+- リリース状況:最新のタグ付きリリースは2026年5月16日の[v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)で、リポジトリの最終更新は2026年11月26日です。
+- **ToolNeuronはGoogle Play、またはGitHub Releasesページからの直接APKダウンロードで入手できます。** Playの掲載ページの最終更新日はv3.0と同じ2026年5月16日です。
+- **ToolNeuronの最新のタグ付きリリースは2026年5月16日の[v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)で、[リポジトリ](https://github.com/Siddhesh2377/ToolNeuron)の最終更新は2026年11月26日です。** PromptQuorumはこのアプリをテストしていません。以下はプロジェクトとPlayの掲載情報に基づきます。
+- v3.0は一からの書き直しで、最低要件がAndroid 12になり、ビジョン、ウェブ検索、画像生成、アプリ内ガイドが追加されました。
+- 2026年11月26日のコミットには、キーストアの代替処理、文書用の埋め込みモデル、モデルストアの並べ替え、大きなモデルの読み込みに関する修正が含まれます。v3.0より新しいタグ付きリリースは掲載されていませんでした。
+- GitHubの未解決の報告には、[ウェブ検索が正しく動かない](https://github.com/Siddhesh2377/ToolNeuron/issues/102)、[Android 16でGemma 4 E2Bのビジョンモデルを読み込むとクラッシュする](https://github.com/Siddhesh2377/ToolNeuron/issues/132)などがあります。
+- Playのリリースノートによれば、新バージョンへの更新で以前のデータとチャットはすべて削除されます。必要なものは先に保存してください。
+- ソースコードの初期設定画面によれば、初回起動時に「App password」(6桁以上の数字)か「No lock」を選びます。後から設定で変更できます。
+- チャット以外にも、READMEと[v3.0のリリースノート](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)には次が挙げられています:PDF、DOCX、XLSX、PPTX、ODT、EPUB、RTF、Markdown、HTML、JSON、XML、CSV、テキストに対応するドキュメントRAG、ビジョンモデルでの画像入力、sherpa-onnx(VITS、Piper、Whisper)による音声入出力、Snapdragon NPU上のStable Diffusion 1.5とSDXLによる端末内の画像生成(他のチップではCPU
+- **ToolNeuronが掲げる設計目標は、クラウド依存を一切避けることです:Google Playサービス不要、テレメトリなし、そして中核となるチャット機能とRAG機能にサーバー側コンポーネントを持たない——プロジェクト自身のREADMEによる。** これは、一文だけのプライバシー声明ではなく、異例なほど詳細に公開文書化されたセキュリティアーキテクチャによって裏付けられています。任意のウェブ検索は「クラウドなし」の例外で、検索クエリはDuckDuckGoに送信されます。
+- セキュリティドキュメントによれば、ローカルデータはAndroid Keystoreに裏打ちされたAES-256-GCM鍵(対応端末ではStrongBoxを優先)で保護されます。アプリパスワードを有効にすると、Argon2idで照合され、誤入力を繰り返すと段階的に長くロックされ、任意のパニックPINでローカルデータを消去できます。
+- **中核機能にクラウドモデルは使いません。** READMEによれば、チャット・RAG・音声は端末上で動作します。モデルやプラグインのダウンロードと任意のウェブ検索はインターネットを使います。
+- **暗号化されたローカルストレージ。** ドキュメントによれば、チャット・文書・鍵はAndroid Keystore AES-256-GCMで保護されます。アプリパスワードは任意です。
+- 暗号化された保存領域がデータを守り、任意のアプリパスワードで他人がアプリを開けないようにできます。
+- 自分のAPIキーやOllama / LM Studioサーバー向けクライアント
+- 端末内のGGUF(llama.cpp)またはリモートAPI
+- リモート提供元も使える、よりシンプルなチャットアプリ
+- **文書化されたセキュリティモデルを重視するプライバシー意識の高いユーザー。** 暗号化された保存領域と任意のアプリパスワードは、プライバシーポリシーの記述だけにとどまりません。
+- はい。ToolNeuronは無料でインストールでき、MITライセンスのオープンソースです。Google Playの説明文にはサブスクリプションや有料の制限はないと記載されています。リポジトリには予定されているProライセンスへの言及がありますが、本ページ作成時点で有料プランは記載されていませんでした。
+- はい。モデルをダウンロードした後は、チャット、ドキュメントRAG、音声がオフラインで使えます。モデルやプラグインの取得、アプリの更新、任意のウェブ検索(クエリはDuckDuckGoに送信)には接続が必要です。
+- ToolNeuronは無料・オープンソースで、RAG、音声、ローカルAPIサーバー、プラグインをまとめて備えています。[Layla](/ja/power-local-llm/layla-review)は19.99ドルの有料・クローズドソースのAndroid/iOSアプリで、ペルソナ・ロールプレイ重視、任意のクラウドモードがあります。[RikkaHub](/ja/power-local-llm/rikkahub-review)はクラウドや自己ホストのAPI向けの無料オープンソースAndroidクライアントで、スマホ自体ではモデルを実行しません。
+- ソースコードは公開され、保存データはAndroid Keystoreで暗号化されます。Playの「データセーフティ」で開発者はデータを収集も共有もしないと申告しています。PromptQuorumはコードの監査もアプリのテストも行っていません。
+- ToolNeuronのAPKはどこでダウンロードできますか?
+- [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases)(v3.0のapp-release.apk、約79 MB)か[Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)から入手できます。第三者のAPK配布サイトよりもこの2つを優先してください。
+- Google Playの説明にAndroid 8.0やApache 2.0とあるのはなぜですか?
+- 掲載文は古いバージョンを説明していると見られます。リポジトリのライセンスファイルはMITで、v3.0にはAndroid 12(API 31)以降が必要です。
+- ToolNeuronを更新するとチャットは消えますか?
+- 消える可能性があります。Playのリリースノートによれば、セキュリティ移行のため、新バージョンへの更新で以前のデータとチャットはすべて削除されます。必要なものは先に保存してください。
+- リポジトリの最終更新は2026年11月26日です。最新のタグ付きリリースは2026年5月16日のv3.0です。
+- 単純なチャット以上のものを備えた無料・オープンソースでプライバシー重視のアプリを求めるAndroidユーザーは試してみるべきです。iPhoneアプリ、よりシンプルな単機能クライアント、あるいはより確立された実績を求める読者は、代わりに[Layla](/ja/power-local-llm/layla-review)や[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)を検討してください。
+- [ToolNeuronのGitHubリポジトリ](https://github.com/Siddhesh2377/ToolNeuron) — README、ライセンス、セキュリティ文書、ソースコード。
+- [ToolNeuron v3.0リリースノート](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — 機能、Android 12の要件、既知の問題。
+- [RikkaHubレビュー](/ja/power-local-llm/rikkahub-review) — クラウドや自己ホストのAI API向けの無料オープンソースAndroidクライアント。
+- [Maidレビュー](/ja/power-local-llm/maid-review) — ローカルのGGUFモデルとリモートAPIに対応する無料オープンソースのAndroidチャットアプリ。
+- [PocketPal AIレビュー](/ja/power-local-llm/pocketpal-ai-review) — iOSとAndroid向けの無料オープンソースのローカルAIアプリ。
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)由开发者[Siddhesh Sonar](https://github.com/Siddhesh2377)开发,并以[MIT许可证](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE)开源发布,是一款免费的Android应用,通过llama.cpp在设备端运行GGUF语言模型,并配备文档RAG、语音输入输出、兼容OpenAI的本地HTTP服务器,以及构建在其
+- **ToolNeuron是一款免费开源(MIT)的Android应用,通过[llama.cpp](https://github.com/ggml-org/llama.cpp)在设备端完整运行GGUF语言模型,并配备文档RAG、语音输入输出和兼容OpenAI的本地HTTP服务器——根据该项目自身的README,没有云端组件,没有遥测。** 可选的网页搜索是"无云端"的例外:搜索内容会发送给DuckDuckGo。由开发者[Siddhesh Sonar](https://github.com/Siddhesh2377)打造,该应用使用基于Android Keystore的AES-256-GCM加密来
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- 值得,如果你想要一款免费开源的Android应用,能够在完全加密本地存储、无需依赖云端的情况下于设备端运行AI模型,并且你的手机运行Android 12或更高版本。它在纯聊天之上增加了文档聊天(RAG)、语音输入输出,以及本地兼容OpenAI的API服务器——这些功能是许多单一用途聊天应用所不具备的。如果你需要iPhone应用(它仅支持Android)或更倾向于规模更大、更成熟的精选模型库,可以跳过它;不妨先将其与Layla或Maid做比较。
+- 本地存储使用Android Keystore AES-256-GCM加密;应用密码(Argon2id)为可选项。
+- 安全性:本地数据使用Android Keystore AES-256-GCM加密;根据源代码,你可以设置由Argon2id保护的应用密码,也可以选择"No lock"。
+- 版本状态:最新的标记版本是2026年5月16日的[v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0);代码库最近一次更新是2026年11月26日。
+- **ToolNeuron可通过Google Play获取,也可从其GitHub Releases页面直接下载APK。** Play页面显示的最近更新日期是2026年5月16日,与v3.0发布日期相同。
+- **ToolNeuron最新的标记版本是2026年5月16日的[v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0);[代码库](https://github.com/Siddhesh2377/ToolNeuron)最近一次更新是2026年11月26日。** PromptQuorum未测试过该应用,以下内容来自项目方和Play页面。
+- v3.0是从零重写的版本,最低要求提高到Android 12,并新增视觉、网页搜索、图像生成和应用内指南。
+- 2026年11月26日的提交包含对密钥库回退、文档嵌入模型、模型商店排序和大模型加载的修复。页面上没有比v3.0更新的标记版本。
+- GitHub上未解决的反馈包括[网页搜索无法正常工作](https://github.com/Siddhesh2377/ToolNeuron/issues/102)和[在Android 16上加载Gemma 4 E2B视觉模型时崩溃](https://github.com/Siddhesh2377/ToolNeuron/issues/132)。
+- Play更新说明称,升级到新版本会删除此前的所有数据和聊天记录。请先保存需要的内容。
+- 根据源代码中的设置界面,首次运行时可选择"App password"(至少6位数字)或"No lock",之后可在设置中更改。
+- 除聊天外,README和[v3.0发布说明](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)还列出:支持PDF、DOCX、XLSX、PPTX、ODT、EPUB、RTF、Markdown、HTML、JSON、XML、CSV和纯文本的文档RAG;视觉模型的图片输入;通过sherpa-onnx(VITS、Piper、Whisper)的语音输入输出;在Snapdragon NPU上用Stable Diffusion 1.5和SDXL本地生成图像,其他芯片则回退到CPU;面向局域网、带访问令牌和网页界面的OpenAI兼容HTTP
+- **根据该项目自身的README,ToolNeuron声明的设计目标是避免任何云端依赖:无需Google Play服务,没有遥测,其核心聊天和RAG功能也没有服务器端组件。** 支撑这一点的,是一套异常详尽、公开记录的安全架构,而非一句简单的隐私声明。可选的网页搜索是"无云端"的例外:搜索内容会发送给DuckDuckGo。
+- 根据安全文档,本地数据由基于Android Keystore的AES-256-GCM密钥保护(设备支持时优先使用StrongBox)。启用应用密码后,密码经Argon2id校验,多次输错会触发逐步加长的锁定,可选的紧急PIN可清除本地应用数据。
+- **核心功能不使用云端模型。** 根据README,聊天、RAG和语音在设备上运行。下载模型和插件以及可选的网页搜索会使用网络。
+- **加密的本地存储。** 根据项目文档,聊天、文档和密钥由Android Keystore AES-256-GCM保护;应用密码为可选项。
+- 加密存储保护数据,可选的应用密码可阻止他人打开应用。
+- 用于自有API密钥或Ollama / LM Studio服务器的客户端
+- **重视文档化安全模型的隐私意识用户。** 加密存储和可选的应用密码,比一纸隐私政策更进一步。
+- 是的。ToolNeuron可免费安装,以MIT许可证开源,Google Play描述称没有订阅或付费墙。代码库提到计划中的Pro许可证,但撰写本页时没有记载任何付费版本。
+- 可以。模型下载完成后,聊天、文档RAG和语音可离线使用。下载模型和插件、更新应用,以及可选的网页搜索(查询发送给DuckDuckGo)需要联网。
+- ToolNeuron免费开源,集成了RAG、语音、本地API服务器和插件。[Layla](/zh/power-local-llm/layla-review)是售价19.99美元的闭源付费应用,支持Android和iOS,专注角色扮演,并提供可选云端模式。[RikkaHub](/zh/power-local-llm/rikkahub-review)是面向云端或自建API的免费开源Android客户端,本身不在手机上运行模型。
+- 源代码公开,存储数据通过Android Keystore加密,开发者在Play数据安全部分声明不收集也不分享数据。PromptQuorum未审计过代码,也未测试过该应用。
+- 可从[GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases)(v3.0的app-release.apk,约79 MB)或[Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)下载。请优先使用这两个来源,而非第三方APK镜像站。
+- 为什么Google Play描述里写的是Android 8.0和Apache 2.0?
+- 页面文字看起来描述的是旧版本。代码库的许可证文件是MIT,v3.0要求Android 12(API 31)或更高版本。
+- 有可能。Play更新说明称,出于安全迁移,升级到新版本会删除此前的所有数据和聊天记录。请先保存需要的内容。
+- 代码库最近一次更新是2026年11月26日。最新的标记版本是2026年5月16日的v3.0。
+- 希望获得一款免费、开源、注重隐私且功能不止于纯聊天的应用的Android用户,应该尝试它;希望使用iPhone应用、更简单的单一用途客户端,或更成熟使用记录的读者,则应考虑改用[Layla](/zh/power-local-llm/layla-review)或[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)。
+- [ToolNeuron的GitHub代码库](https://github.com/Siddhesh2377/ToolNeuron) — README、许可证、安全文档和源代码。
+- [ToolNeuron v3.0发布说明](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — 功能、Android 12要求和已知问题。
+- [RikkaHub评测](/zh/power-local-llm/rikkahub-review) — 面向云端和自建AI API的免费开源Android客户端。
+- [Maid评测](/zh/power-local-llm/maid-review) — 支持本地GGUF模型和远程API的免费开源Android聊天应用。
+- [PocketPal AI评测](/zh/power-local-llm/pocketpal-ai-review) — 支持iOS和Android的免费开源本地AI应用。
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)، من تطوير [Siddhesh Sonar](https://github.com/Siddhesh2377) ومنشور كمصدر مفتوح بموجب [رخصة MIT](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE)، هو تطبيق أندرويد مجاني يشغّل نماذج لغوية بصيغة GGUF على 
+- **ToolNeuron تطبيق أندرويد مجاني ومفتوح المصدر (MIT) يشغّل نماذج لغوية بصيغة GGUF بالكامل على الجهاز عبر [llama.cpp](https://github.com/ggml-org/llama.cpp)، مع استرجاع معزز بالبيانات للمستندات، وإدخال/إخراج صوتي، وخادم HTTP محلي متوافق مع OpenAI — دون أي مكوّن سحابي، ودون قياس عن بُعد، وفق ملف READM
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- نعم، إذا كنت تريد تطبيق أندرويد مجانيًا ومفتوح المصدر يشغّل نماذج ذكاء اصطناعي بالكامل على الجهاز مع تخزين محلي مشفّر ودون اعتماد على السحابة، وهاتفك يعمل بنظام أندرويد 12 أو أحدث. يضيف التطبيق دردشة المستندات (RAG)، وإدخال/إخراج صوتي، وخادم API محلي متوافق مع OpenAI فوق الدردشة البسيطة — وهي ميزات 
+- يُشفَّر التخزين المحلي باستخدام Android Keystore AES-256-GCM، وكلمة مرور التطبيق (Argon2id) اختيارية.
+- الأمان: تُشفَّر البيانات المحلية باستخدام Android Keystore AES-256-GCM، ووفق الشيفرة المصدرية يمكنك إضافة كلمة مرور محمية بـ Argon2id أو اختيار "No lock".
+- حالة الإصدارات: أحدث إصدار موسوم هو [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) بتاريخ 16 مايو 2026، وآخر تحديث للمستودع في 26 نوفمبر 2026.
+- **يتوفر ToolNeuron عبر Google Play أو كتنزيل مباشر لملف APK من صفحته على GitHub Releases.** تُظهر صفحة Play أن آخر تحديث في 16 مايو 2026، وهو تاريخ الإصدار v3.0 نفسه.
+- **أحدث إصدار موسوم من ToolNeuron هو [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) بتاريخ 16 مايو 2026، وآخر تحديث لـ[المستودع](https://github.com/Siddhesh2377/ToolNeuron) في 26 نوفمبر 2026.** لم تختبر PromptQuorum التطبيق، والنقاط التالية من المشروع ومن صفحة Play.
+- كان v3.0 إعادة كتابة كاملة رفعت الحد الأدنى إلى أندرويد 12 وأضافت الرؤية والبحث على الويب وتوليد الصور ودليلًا داخل التطبيق.
+- تتضمن تعديلات 26 نوفمبر 2026 إصلاحات للرجوع في مخزن المفاتيح ونماذج التضمين للمستندات وترتيب متجر النماذج وتحميل النماذج الكبيرة. ولم يكن هناك إصدار موسوم أحدث من v3.0.
+- من البلاغات المفتوحة على GitHub [عدم عمل البحث على الويب جيدًا](https://github.com/Siddhesh2377/ToolNeuron/issues/102) و[تعطل عند تحميل نموذج رؤية Gemma 4 E2B على أندرويد 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- تذكر ملاحظة الإصدار على Play أن التحديث إلى النسخة الجديدة يحذف كل البيانات والمحادثات السابقة. احفظ ما تحتاجه أولًا.
+- وفق شاشة الإعداد في الشيفرة المصدرية، تختار عند أول تشغيل "App password" (6 أرقام على الأقل) أو "No lock"، ويمكنك تغيير ذلك لاحقًا من الإعدادات.
+- إلى جانب الدردشة، يذكر ملف README و[ملاحظات الإصدار v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0): الاسترجاع المعزز من مستندات PDF وDOCX وXLSX وPPTX وODT وEPUB وRTF وMarkdown وHTML وJSON وXML وCSV والنص العادي؛ وإدخال الصور مع نماذج الرؤية؛ وإدخال وإخراج صوتي عبر sherpa-onnx (V
+- **وفق ملف README الخاص بالمشروع، فإن هدف التصميم المعلَن لـ ToolNeuron هو تجنّب أي اعتماد على السحابة: لا حاجة إلى خدمات Google Play، ولا قياس عن بُعد، ولا مكوّن من جانب الخادم لميزاته الأساسية في الدردشة والاسترجاع المعزز بالبيانات.** ويُعزَّز ذلك ببنية أمان موثّقة علنًا وبتفصيل غير معتاد، بدلًا من
+- وفق وثائق الأمان، تُحمى البيانات المحلية بمفتاح AES-256-GCM مدعوم بـ Android Keystore (مع تفضيل StrongBox عند توفره). وإذا فعّلت كلمة مرور التطبيق، يجري التحقق منها بـ Argon2id، وتؤدي المحاولات الخاطئة المتكررة إلى إغلاق تزداد مدته، ويمسح رمز PIN للطوارئ (اختياري) بيانات التطبيق المحلية.
+- **لا نموذج سحابيًا للميزات الأساسية.** تعمل الدردشة والاسترجاع المعزز والصوت على الجهاز وفق README. أما تنزيل النماذج والإضافات والبحث الاختياري على الويب فتستخدم الإنترنت.
+- **تخزين محلي مشفّر.** وفق وثائق المشروع، تُحمى المحادثات والمستندات والمفاتيح باستخدام Android Keystore AES-256-GCM، وكلمة مرور التطبيق اختيارية.
+- يحمي التخزين المشفّر البيانات، وتمنع كلمة المرور الاختيارية الآخرين من فتح التطبيق.
+- مجاني، مفتوح المصدر (AGPL-3.0)
+- واجهات سحابية أو ذاتية، لا تشغيل على الهاتف
+- عميل لمفاتيح API الخاصة بك أو لخادم Ollama / LM Studio
+- GGUF على الجهاز (llama.cpp) أو واجهات بعيدة
+- عميل دردشة أبسط يدعم أيضًا المزودين البعيدين
+- **المستخدمون المهتمون بالخصوصية الذين يقدّرون نموذج أمان موثّقًا.** يتجاوز التخزين المشفّر وكلمة المرور الاختيارية مجرد سياسة خصوصية.
+- نعم. تثبيت ToolNeuron مجاني وهو مفتوح المصدر برخصة MIT، ويذكر وصف Google Play أنه بلا اشتراكات ولا جدران دفع. يشير المستودع إلى رخصة احترافية مزمعة، لكن لم تكن أي فئة مدفوعة موثقة عند كتابة هذه الصفحة.
+- نعم، للدردشة والاسترجاع من المستندات والصوت بعد تنزيل النماذج. تحتاج إلى اتصال لتنزيل النماذج والإضافات وتحديث التطبيق واستخدام البحث الاختياري على الويب الذي يرسل الاستعلامات إلى DuckDuckGo.
+- ToolNeuron مجاني ومفتوح المصدر ويجمع الاسترجاع المعزز والصوت وخادم API محليًا والإضافات. [Layla](/ar/power-local-llm/layla-review) تطبيق مدفوع مغلق المصدر بسعر 19.99 دولارًا لأندرويد وiOS، يركّز على الشخصيات ولعب الأدوار مع وضع سحابي اختياري. و[RikkaHub](/ar/power-local-llm/rikkahub-review) عميل أند
+- هل استخدام ToolNeuron آمن؟
+- الشيفرة المصدرية علنية، والبيانات المخزنة مشفّرة عبر Android Keystore، ويصرّح المطوّر في قسم أمان البيانات على Play بأنه لا يجمع بيانات ولا يشاركها. لم تدقق PromptQuorum الشيفرة ولم تختبر التطبيق.
+- أين يمكنني تنزيل ملف APK لـ ToolNeuron؟
+- من [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (الملف app-release.apk بحجم نحو 79 ميغابايت للإصدار v3.0) أو من [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). فضّل هذين المصدرين على مواقع APK الخارجية.
+- لماذا يذكر وصف Google Play أندرويد 8.0 ورخصة Apache 2.0؟
+- يبدو أن نص الصفحة يصف إصدارًا أقدم. ملف الرخصة في المستودع هو MIT، ويتطلب v3.0 أندرويد 12 (API 31) أو أحدث.
+- هل يحذف تحديث ToolNeuron محادثاتي؟
+- قد يحدث ذلك. تذكر ملاحظة الإصدار على Play أن التحديث إلى النسخة الجديدة يحذف كل البيانات والمحادثات السابقة ضمن ترحيل أمني. احفظ ما تحتاجه أولًا.
+- هل لا يزال ToolNeuron قيد الصيانة؟
+- آخر تحديث للمستودع في 26 نوفمبر 2026، وأحدث إصدار موسوم هو v3.0 بتاريخ 16 مايو 2026.
+- ينبغي لمستخدمي أندرويد الراغبين في تطبيق مجاني ومفتوح المصدر يركّز على الخصوصية ويقدّم أكثر من مجرد دردشة تجربته؛ أما القراء الراغبون في تطبيق لآيفون، أو عميل أبسط أحادي الغرض، أو سجل أكثر رسوخًا، فينبغي أن يفكروا بدلًا من ذلك في [Layla](/ar/power-local-llm/layla-review) أو [PocketPal AI](/ar/power-
+- [مستودع ToolNeuron على GitHub](https://github.com/Siddhesh2377/ToolNeuron) — ملف README والرخصة ووثائق الأمان والشيفرة المصدرية.
+- [ملاحظات إصدار ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — الميزات ومتطلب أندرويد 12 والمشكلات المعروفة.
+- [مراجعة RikkaHub](/ar/power-local-llm/rikkahub-review) — عميل أندرويد مجاني ومفتوح المصدر لواجهات الذكاء الاصطناعي السحابية أو المستضافة ذاتيًا.
+- [مراجعة Maid](/ar/power-local-llm/maid-review) — تطبيق دردشة أندرويد مجاني ومفتوح المصدر لنماذج GGUF المحلية والواجهات البعيدة.
+- [مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) — تطبيق مجاني ومفتوح المصدر للذكاء الاصطناعي المحلي على iOS وأندرويد.
+- 개발자 [Siddhesh Sonar](https://github.com/Siddhesh2377)가 개발하고 [MIT 라이선스](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE)로 오픈소스 공개된 [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)은 llama.cpp를 통해 GGUF 언어 모델을 기기 내에서 실행하는 무료 안드로이드 앱으로, 문서 RAG, 음성 입출력, Ope
+- **ToolNeuron은 [llama.cpp](https://github.com/ggml-org/llama.cpp)를 통해 GGUF 언어 모델을 완전히 기기 내에서 실행하는 무료 오픈소스(MIT) 안드로이드 앱으로, 문서 RAG, 음성 입출력, OpenAI 호환 로컬 HTTP 서버를 제공합니다——프로젝트 자체 README에 따르면 클라우드 구성 요소도, 텔레메트리도 없습니다.** 선택 기능인 웹 검색은 "클라우드 없음"의 예외로, 검색어를 DuckDuckGo로 보냅니다. 개발자 [Siddhesh Sonar](https://githu
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- 암호화된 로컬 저장소로 클라우드 의존 없이 AI 모델을 완전히 기기 내에서 실행하는 무료 오픈소스 안드로이드 앱을 원하고, 사용 중인 휴대폰이 안드로이드 12 이상이라면 그렇습니다. 단순 채팅에 더해 문서 채팅(RAG), 음성 입출력, 로컬 OpenAI 호환 API 서버를 제공하는데, 이는 많은 단일 목적 채팅 앱에는 없는 기능입니다. 아이폰 앱이 필요하거나(이 앱은 안드로이드 전용입니다) 훨씬 더 크고 정착된 큐레이션 모델 라이브러리를 선호한다면 건너뛰고, 먼저 Layla나 Maid와 비교해 보세요.
+- 로컬 저장소는 Android Keystore AES-256-GCM으로 암호화되며, 앱 비밀번호(Argon2id)는 선택 사항입니다.
+- 보안: 로컬 데이터는 Android Keystore AES-256-GCM으로 암호화됩니다. 소스 코드에 따르면 Argon2id로 보호되는 앱 비밀번호를 추가하거나 "No lock"을 선택할 수 있습니다.
+- 릴리스 현황: 최신 태그 릴리스는 2026년 5월 16일의 [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)이며, 저장소는 2026년 11월 26일에 마지막으로 업데이트되었습니다.
+- **ToolNeuron은 구글 플레이 또는 GitHub Releases 페이지에서의 직접 APK 다운로드로 이용할 수 있습니다.** 플레이 페이지의 마지막 업데이트 날짜는 v3.0과 같은 2026년 5월 16일입니다.
+- **ToolNeuron의 최신 태그 릴리스는 2026년 5월 16일의 [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)이며, [저장소](https://github.com/Siddhesh2377/ToolNeuron)는 2026년 11월 26일에 마지막으로 업데이트되었습니다.** PromptQuorum은 이 앱을 테스트하지 않았으며, 아래 내용은 프로젝트와 플레이 페이지를 바탕으로 합니다.
+- v3.0은 처음부터 다시 작성한 버전으로, 최소 요구 사항이 안드로이드 12로 올라가고 비전, 웹 검색, 이미지 생성, 앱 안내가 추가되었습니다.
+- 2026년 11월 26일 커밋에는 키스토어 대체 처리, 문서 임베딩 모델, 모델 스토어 정렬, 대형 모델 로딩 수정이 포함됩니다. v3.0보다 새로운 태그 릴리스는 없었습니다.
+- GitHub의 미해결 보고에는 [웹 검색이 제대로 작동하지 않는 문제](https://github.com/Siddhesh2377/ToolNeuron/issues/102)와 [Android 16에서 Gemma 4 E2B 비전 모델을 불러올 때의 충돌](https://github.com/Siddhesh2377/ToolNeuron/issues/132)이 있습니다.
+- 플레이 릴리스 노트에 따르면 새 버전으로 업데이트하면 이전 데이터와 채팅이 모두 삭제됩니다. 필요한 내용은 먼저 저장하세요.
+- 소스 코드의 설정 화면에 따르면 첫 실행 때 "App password"(숫자 6자리 이상) 또는 "No lock"을 선택합니다. 나중에 설정에서 바꿀 수 있습니다.
+- 채팅 외에도 README와 [v3.0 릴리스 노트](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)에는 다음이 있습니다: PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV, 일반 텍스트 문서 RAG, 비전 모델의 이미지 입력, sherpa-onnx(VITS, Piper, Whisper) 음성 입출력, Snapdragon NPU에서의 Stable Diffusion 1.5와 SDXL 로컬 이미지 생성
+- **프로젝트 자체 README에 따르면 ToolNeuron이 내세우는 설계 목표는 클라우드 의존을 완전히 피하는 것입니다: 구글 플레이 서비스 불필요, 텔레메트리 없음, 핵심 채팅과 RAG 기능에 서버 측 구성 요소 없음.** 이는 한 줄짜리 개인정보 보호 주장이 아니라, 이례적으로 상세하고 공개적으로 문서화된 보안 아키텍처로 뒷받침됩니다. 선택 기능인 웹 검색은 "클라우드 없음"의 예외로, 검색어를 DuckDuckGo로 보냅니다.
+- 보안 문서에 따르면 로컬 데이터는 Android Keystore 기반 AES-256-GCM 키로 보호됩니다(지원 시 StrongBox 우선). 앱 비밀번호를 켜면 Argon2id로 확인하고, 잘못된 입력이 반복되면 잠금 시간이 늘어나며, 선택 사항인 비상 PIN은 로컬 앱 데이터를 삭제합니다.
+- **핵심 기능에는 클라우드 모델을 쓰지 않습니다.** README에 따르면 채팅, RAG, 음성은 기기에서 실행됩니다. 모델·플러그인 다운로드와 선택적 웹 검색은 인터넷을 사용합니다.
+- **암호화된 로컬 저장소.** 프로젝트 문서에 따르면 채팅, 문서, 키는 Android Keystore AES-256-GCM으로 보호되며, 앱 비밀번호는 선택 사항입니다.
+- 암호화된 저장소가 데이터를 보호하고, 선택 사항인 앱 비밀번호로 타인의 앱 실행을 막을 수 있습니다.
+- 본인 API 키나 Ollama / LM Studio 서버용 클라이언트
+- 기기 내 GGUF(llama.cpp) 또는 원격 API
+- 원격 제공업체도 쓸 수 있는 더 단순한 채팅 앱
+- **문서화된 보안 모델을 중시하는 프라이버시 중시 사용자.** 암호화 저장소와 선택적 앱 비밀번호는 개인정보 처리방침 문구를 넘어섭니다.
+- 네. ToolNeuron은 무료로 설치할 수 있고 MIT 라이선스 오픈소스이며, 구글 플레이 설명에는 구독이나 유료 장벽이 없다고 나와 있습니다. 저장소에는 계획 중인 Pro 라이선스 언급이 있지만, 이 페이지를 작성할 때 문서화된 유료 요금제는 없었습니다.
+- 네. 모델을 내려받은 뒤에는 채팅, 문서 RAG, 음성을 오프라인으로 쓸 수 있습니다. 모델·플러그인 다운로드, 앱 업데이트, 선택적 웹 검색(검색어는 DuckDuckGo로 전송)에는 연결이 필요합니다.
+- ToolNeuron은 무료 오픈소스이며 RAG, 음성, 로컬 API 서버, 플러그인을 함께 제공합니다. [Layla](/ko/power-local-llm/layla-review)는 19.99달러의 유료 폐쇄형 Android·iOS 앱으로, 페르소나·롤플레이 중심이며 선택적 클라우드 모드가 있습니다. [RikkaHub](/ko/power-local-llm/rikkahub-review)는 클라우드나 자체 호스팅 API용 무료 오픈소스 안드로이드 클라이언트로, 휴대폰에서 직접 모델을 실행하지 않습니다.
+- ToolNeuron은 안전하게 쓸 수 있습니까?
+- 소스 코드가 공개되어 있고 저장 데이터는 Android Keystore로 암호화되며, 개발자는 플레이 데이터 보안 항목에서 데이터를 수집하거나 공유하지 않는다고 신고했습니다. PromptQuorum은 코드를 감사하거나 앱을 테스트하지 않았습니다.
+- ToolNeuron APK는 어디에서 내려받습니까?
+- [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases)(v3.0의 app-release.apk, 약 79 MB) 또는 [구글 플레이](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)에서 받을 수 있습니다. 제3자 APK 미러보다 이 두 곳을 이용하세요.
+- 구글 플레이 설명에 Android 8.0과 Apache 2.0이 나오는 이유는 무엇입니까?
+- 페이지 문구가 이전 버전을 설명하는 것으로 보입니다. 저장소의 라이선스 파일은 MIT이며, v3.0은 안드로이드 12(API 31) 이상이 필요합니다.
+- ToolNeuron을 업데이트하면 채팅이 삭제됩니까?
+- 삭제될 수 있습니다. 플레이 릴리스 노트에 따르면 보안 마이그레이션으로 인해 새 버전으로 업데이트하면 이전 데이터와 채팅이 모두 삭제됩니다. 필요한 내용은 먼저 저장하세요.
+- ToolNeuron은 아직 유지보수되고 있습니까?
+- 저장소는 2026년 11월 26일에 마지막으로 업데이트되었습니다. 최신 태그 릴리스는 2026년 5월 16일의 v3.0입니다.
+- 단순 채팅 이상을 갖춘 무료·오픈소스·프라이버시 중심 앱을 원하는 안드로이드 사용자라면 시도해 볼 만합니다. 아이폰 앱, 더 단순한 단일 목적 클라이언트, 또는 더 확립된 실적을 원하는 독자는 대신 [Layla](/ko/power-local-llm/layla-review)나 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)를 고려해야 합니다.
+- [ToolNeuron GitHub 저장소](https://github.com/Siddhesh2377/ToolNeuron) — README, 라이선스, 보안 문서, 소스 코드.
+- [ToolNeuron v3.0 릴리스 노트](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — 기능, 안드로이드 12 요구 사항, 알려진 문제.
+- [RikkaHub 리뷰](/ko/power-local-llm/rikkahub-review) — 클라우드·자체 호스팅 AI API용 무료 오픈소스 안드로이드 클라이언트.
+- [Maid 리뷰](/ko/power-local-llm/maid-review) — 로컬 GGUF 모델과 원격 API를 지원하는 무료 오픈소스 안드로이드 채팅 앱.
+- [PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review) — iOS와 안드로이드용 무료 오픈소스 로컬 AI 앱.
+
+## 2026-12-13 (vs origin/main)
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), built by developer [Siddhesh Sonar](https://github.com/Siddhesh2377) and published as open source under the [MIT license](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE), is a free Android app that ru
+- **ToolNeuron is a free, open-source (MIT) Android app that runs GGUF language models entirely on-device via llama.cpp, with document RAG, voice input/output, and an OpenAI-compatible local HTTP server — no cloud component, no telemetry, per the project\'s own README.** The optional web search is the
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Releases and Project Status
+- Security: local data is encrypted with Android Keystore AES-256-GCM; you can add an Argon2id-protected app password or choose "No lock", per the source code.
+- Release status: latest tagged release [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) from May 16, 2026; the repository was last updated November 26, 2026.
+- **ToolNeuron is available from Google Play or as a direct APK download from its GitHub Releases page.** The Play listing shows May 16, 2026 as its last update, the same date as release v3.0.
+- Releases and Project Status
+- **The latest tagged ToolNeuron release is [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) from May 16, 2026; the [repository](https://github.com/Siddhesh2377/ToolNeuron) was last updated on November 26, 2026.** PromptQuorum has not tested the app, so the points below come from t
+- v3.0 was a ground-up rewrite that raised the minimum to Android 12 and added vision, web search, image generation, and an app guide.
+- The November 26, 2026 commits include fixes for keystore fallback, document-embedding models, model-store sorting, and loading large models. No newer tagged release than v3.0 was listed.
+- Open reports on GitHub include [web search not working properly](https://github.com/Siddhesh2377/ToolNeuron/issues/102) and [a crash when loading a Gemma 4 E2B vision model on Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- The Play release note says updating to the new version deletes all previous data and chats. Save anything you need first.
+- On first run you choose "App password" (at least 6 digits) or "No lock", per the setup screen in the source code. You can change this later in settings.
+- Beyond chat, the project\'s README and [v3.0 release notes](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) list: document RAG over PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV, and plain text; image input with vision models; voice input and output through sher
+- This is a broader feature set than a single-purpose chat client, and each feature runs through the same on-device engine rather than calling out to a cloud service, per the project\'s documentation. The optional web search is the exception.
+- **ToolNeuron\'s stated design goal is to avoid any cloud dependency: no Google Play services requirement, no telemetry, and no server-side component for its core chat and RAG features, per the project\'s own README.**  This is reinforced by a detailed, publicly documented security architecture rathe
+- Local data is protected with an Android Keystore-backed AES-256-GCM key (StrongBox-preferred where the device supports it), per the project\'s security documentation. If you turn on the app password, it is checked with Argon2id, repeated wrong entries trigger an escalating lockout, and an optional p
+- **No cloud model for core features.** Chat, RAG, and voice run on the device, per the project\'s README. Model and plugin downloads and the optional web search use the internet.
+- **Encrypted local storage.** Chats, documents, and keys are protected with Android Keystore AES-256-GCM, per the project\'s documentation; the app password is optional.
+- Encrypted local storage protects stored data, and the optional app password keeps others out of the app.
+- Bundles RAG, voice, local API server, and plugins alongside chat
+- Free, open source (AGPL-3.0)
+- Cloud or self-hosted APIs, not on-device
+- A client for your own API keys or your own Ollama / LM Studio server
+- GGUF on device via llama.cpp, or remote APIs
+- Simpler chat client that can also use remote providers
+- **Privacy-conscious users who value a documented security model.** Encrypted local storage and an optional app password go beyond a privacy policy statement.
+- Yes. ToolNeuron is free to install and open source under the MIT license, and the Google Play description states no subscriptions or paywalls. The repository mentions a planned pro license, but no paid tier was documented when this page was written.
+- Yes, for chat, document RAG, and voice once the models are downloaded. You need a connection to download models and plugins, to update the app, and for the optional web search, which sends queries to DuckDuckGo.
+- ToolNeuron is free and open source and bundles RAG, voice, a local API server, and plugins. [Layla](/power-local-llm/layla-review) is a $19.99 paid, closed-source app for Android and iOS with a persona and roleplay focus and an optional cloud mode. [RikkaHub](/power-local-llm/rikkahub-review) is a f
+- Is ToolNeuron safe to use?
+- The source code is public, stored data is encrypted with Android Keystore, and the Play data safety section shows the developer declares no data collected or shared. PromptQuorum has not audited the code or tested the app.
+- Where can I download the ToolNeuron APK?
+- From [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (file app-release.apk, about 79 MB for v3.0) or from [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Prefer these two sources over third-party APK mirrors.
+- Why does the Google Play description mention Android 8.0 and Apache 2.0?
+- The listing text appears to describe an older version. The repository license file is MIT, and v3.0 requires Android 12 (API 31) or newer.
+- Will updating ToolNeuron delete my chats?
+- It can. According to the Play release note, a security migration wipes earlier chats and data when you move to the new version. Back up what you need first.
+- Is ToolNeuron still maintained?
+- The repository was last updated on November 26, 2026. The latest tagged release is v3.0 from May 16, 2026.
+- Android users who want a free, open-source, privacy-focused app with more than plain chat should try it; readers who want an iPhone app, a simpler single-purpose client, or a more established track record should consider [Layla](/power-local-llm/layla-review) or [PocketPal AI](/power-local-llm/pocke
+- [ToolNeuron GitHub repository](https://github.com/Siddhesh2377/ToolNeuron) — README, license, security documentation, and source code.
+- [ToolNeuron v3.0 release notes](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — features, Android 12 requirement, and known issues.
+- [RikkaHub Review](/power-local-llm/rikkahub-review) — a free, open-source Android client for cloud and self-hosted AI APIs.
+- [Maid Review](/power-local-llm/maid-review) — a free, open-source Android chat app for local GGUF models and remote APIs.
+- [PocketPal AI Review](/power-local-llm/pocketpal-ai-review) — a free, open-source local AI app for iOS and Android.
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), entwickelt von [Siddhesh Sonar](https://github.com/Siddhesh2377) und als Open Source unter der [MIT-Lizenz](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE) veröffentlicht, ist eine kostenlose Android-
+- **ToolNeuron ist eine kostenlose, quelloffene (MIT) Android-App, die GGUF-Sprachmodelle vollständig auf dem Gerät über llama.cpp ausführt, mit Dokumenten-RAG, Sprachein-/ausgabe und einem OpenAI-kompatiblen lokalen HTTP-Server — ohne Cloud-Komponente, ohne Telemetrie, laut eigenem README des Projekt
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Ja, wenn Sie eine kostenlose, quelloffene Android-App möchten, die KI-Modelle vollständig auf dem Gerät mit verschlüsseltem lokalem Speicher und ohne Cloud-Abhängigkeit ausführt, und Ihr Telefon Android 12 oder neuer nutzt. Sie fügt Dokumenten-Chat (RAG), Sprachein-/ausgabe und einen lokalen OpenAI-
+- Der lokale Speicher ist mit Android Keystore AES-256-GCM verschlüsselt; ein App-Passwort (Argon2id) ist optional.
+- Releases und Projektstand
+- Sicherheit: Lokale Daten sind mit Android Keystore AES-256-GCM verschlüsselt; laut Quellcode können Sie ein App-Passwort mit Argon2id setzen oder "No lock" wählen.
+- Open-Source-Status: MIT-Lizenz, Quellcode veröffentlicht auf [GitHub](https://github.com/Siddhesh2377/ToolNeuron) — unabhängig prüfbar, anders als quellcodegeschlossene Alternativen.
+- Release-Stand: neuestes getaggtes Release [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) vom 16. Mai 2026; das Repository wurde zuletzt am 26. November 2026 aktualisiert.
+- **ToolNeuron ist über Google Play oder als direkter APK-Download von der GitHub-Releases-Seite erhältlich.** Der Play-Eintrag nennt als letztes Update den 16. Mai 2026, dasselbe Datum wie Release v3.0.
+- Releases und Projektstand
+- **Das neueste getaggte ToolNeuron-Release ist [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) vom 16. Mai 2026; das [Repository](https://github.com/Siddhesh2377/ToolNeuron) wurde zuletzt am 26. November 2026 aktualisiert.** PromptQuorum hat die App nicht getestet; die folgenden 
+- v3.0 war eine Neuentwicklung von Grund auf, hob das Minimum auf Android 12 an und brachte Vision, Websuche, Bildgenerierung und eine App-Anleitung.
+- Die Commits vom 26. November 2026 enthalten Korrekturen beim Keystore-Ausweichweg, bei Embedding-Modellen für Dokumente, bei der Sortierung im Modell-Store und beim Laden großer Modelle. Ein neueres getaggtes Release als v3.0 war nicht aufgeführt.
+- Offene Meldungen auf GitHub betreffen unter anderem [eine nicht richtig funktionierende Websuche](https://github.com/Siddhesh2377/ToolNeuron/issues/102) und [einen Absturz beim Laden eines Gemma-4-E2B-Vision-Modells unter Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- Laut Play-Versionshinweis löscht das Update auf die neue Version alle bisherigen Daten und Chats. Sichern Sie vorher, was Sie brauchen.
+- Beim ersten Start wählen Sie laut Einrichtungsbildschirm im Quellcode "App password" (mindestens 6 Ziffern) oder "No lock". Das lässt sich später in den Einstellungen ändern.
+- Über den Chat hinaus nennen README und [Release-Notes zu v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0): Dokumenten-RAG über PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV und Klartext; Bildeingabe mit Vision-Modellen; Sprachein- und -ausgabe über sherpa-o
+- Das ist ein breiteres Funktionsspektrum als bei einem Einzelzweck-Chat-Client, und jede Funktion läuft laut Dokumentation des Projekts über dieselbe On-Device-Engine, statt einen Cloud-Dienst aufzurufen. Ausnahme ist die optionale Websuche.
+- **Das erklärte Designziel von ToolNeuron ist es, jede Cloud-Abhängigkeit zu vermeiden: kein Google-Play-Dienst erforderlich, keine Telemetrie und keine serverseitige Komponente für die zentralen Chat- und RAG-Funktionen, laut eigenem README des Projekts.** Untermauert wird das durch eine detailliert
+- Lokale Daten sind laut Sicherheitsdokumentation mit einem über den Android Keystore abgesicherten AES-256-GCM-Schlüssel geschützt (StrongBox bevorzugt, sofern unterstützt). Wenn Sie das App-Passwort aktivieren, wird es mit Argon2id geprüft, wiederholte Fehleingaben führen zu länger werdenden Sperren
+- **Kein Cloud-Modell für zentrale Funktionen.** Chat, RAG und Sprache laufen laut README auf dem Gerät. Modell- und Plugin-Downloads sowie die optionale Websuche nutzen das Internet.
+- **Verschlüsselter lokaler Speicher.** Chats, Dokumente und Schlüssel sind laut Projektdokumentation mit Android Keystore AES-256-GCM geschützt; das App-Passwort ist optional.
+- Verschlüsselter lokaler Speicher schützt die Daten, das optionale App-Passwort hält andere aus der App heraus.
+- Bündelt RAG, Sprache, lokaler API-Server und Plugins neben dem Chat
+- Kostenlos, quelloffen (AGPL-3.0)
+- Cloud- oder eigene APIs, nicht auf dem Gerät
+- Client für eigene API-Schlüssel oder einen eigenen Ollama- / LM-Studio-Server
+- GGUF auf dem Gerät per llama.cpp oder Remote-APIs
+- Einfacherer Chat-Client, der auch Remote-Anbieter nutzen kann
+- **Datenschutzbewusste Nutzer, die ein dokumentiertes Sicherheitsmodell schätzen.** Verschlüsselter lokaler Speicher und ein optionales App-Passwort gehen über eine Datenschutzerklärung hinaus.
+- Ja. ToolNeuron ist kostenlos installierbar und unter der MIT-Lizenz quelloffen; die Play-Beschreibung nennt keine Abos und keine Bezahlschranken. Das Repository erwähnt eine geplante Pro-Lizenz, eine kostenpflichtige Stufe war beim Verfassen dieser Seite jedoch nicht dokumentiert.
+- Ja, für Chat, Dokumenten-RAG und Sprache, sobald die Modelle heruntergeladen sind. Eine Verbindung brauchen Sie für Modell- und Plugin-Downloads, App-Updates und die optionale Websuche, die Anfragen an DuckDuckGo sendet.
+- ToolNeuron ist kostenlos, quelloffen und bündelt RAG, Sprache, einen lokalen API-Server und Plugins. [Layla](/de/power-local-llm/layla-review) ist eine kostenpflichtige, quellcodegeschlossene App für 19,99 $ für Android und iOS mit Persona- und Rollenspiel-Fokus und optionalem Cloud-Modus. [RikkaHub
+- Der Quellcode ist öffentlich, gespeicherte Daten sind über den Android Keystore verschlüsselt, und laut Play-Datensicherheitsabschnitt gibt der Entwickler an, keine Daten zu erheben oder weiterzugeben. PromptQuorum hat weder den Code geprüft noch die App getestet.
+- Wo kann ich die ToolNeuron-APK herunterladen?
+- Über [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (Datei app-release.apk, etwa 79 MB für v3.0) oder über [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Ziehen Sie diese beiden Quellen APK-Spiegelseiten von Dritten vor.
+- Warum nennt die Google-Play-Beschreibung Android 8.0 und Apache 2.0?
+- Der Eintragstext beschreibt offenbar eine ältere Version. Die Lizenzdatei im Repository ist MIT, und v3.0 benötigt Android 12 (API 31) oder neuer.
+- Löscht ein ToolNeuron-Update meine Chats?
+- Das kann passieren. Laut Play-Versionshinweis löscht das Update auf die neue Version im Rahmen einer Sicherheitsmigration alle bisherigen Daten und Chats. Sichern Sie vorher, was Sie brauchen.
+- Wird ToolNeuron noch gepflegt?
+- Das Repository wurde zuletzt am 26. November 2026 aktualisiert. Das neueste getaggte Release ist v3.0 vom 16. Mai 2026.
+- Android-Nutzer, die eine kostenlose, quelloffene, auf Datenschutz ausgelegte App mit mehr als reinem Chat möchten, sollten sie ausprobieren; Leser, die eine iPhone-App, einen einfacheren Einzelzweck-Client oder eine etabliertere Erfolgsbilanz möchten, sollten stattdessen [Layla](/de/power-local-llm/
+- [ToolNeuron-Repository auf GitHub](https://github.com/Siddhesh2377/ToolNeuron) — README, Lizenz, Sicherheitsdokumentation und Quellcode.
+- [Release-Notes zu ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — Funktionen, Voraussetzung Android 12 und bekannte Probleme.
+- [RikkaHub-Rezension](/de/power-local-llm/rikkahub-review) — ein kostenloser, quelloffener Android-Client für Cloud- und selbst gehostete KI-APIs.
+- [Maid-Rezension](/de/power-local-llm/maid-review) — eine kostenlose, quelloffene Android-Chat-App für lokale GGUF-Modelle und Remote-APIs.
+- [PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review) — eine kostenlose, quelloffene App für lokale KI auf iOS und Android.
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), développée par [Siddhesh Sonar](https://github.com/Siddhesh2377) et publiée en open source sous [licence MIT](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE), est une application Android gratuite qui 
+- **ToolNeuron est une application Android gratuite et open source (MIT) qui exécute des modèles de langage GGUF entièrement sur l\'appareil via llama.cpp, avec RAG documentaire, entrée/sortie vocale et un serveur HTTP local compatible OpenAI — sans composante cloud, sans télémétrie, selon le README d
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Oui, si vous voulez une application Android gratuite et open source qui exécute des modèles d\'IA entièrement sur l\'appareil avec un stockage local chiffré et sans dépendance au cloud, et que votre téléphone tourne sous Android 12 ou une version plus récente. Elle ajoute le chat documentaire (RAG),
+- Le stockage local est chiffré avec Android Keystore AES-256-GCM ; le mot de passe d\'application (Argon2id) est facultatif.
+- Versions et état du projet
+- Sécurité : les données locales sont chiffrées avec Android Keystore AES-256-GCM ; selon le code source, vous pouvez ajouter un mot de passe protégé par Argon2id ou choisir « No lock ».
+- État des versions : dernière version publiée [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) du 16 mai 2026 ; dépôt mis à jour pour la dernière fois le 26 novembre 2026.
+- **ToolNeuron est disponible sur Google Play ou en téléchargement direct d\'APK depuis sa page GitHub Releases.** La fiche Play indique le 16 mai 2026 comme dernière mise à jour, la même date que la version v3.0.
+- Versions et état du projet
+- **La dernière version publiée de ToolNeuron est la [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) du 16 mai 2026 ; le [dépôt](https://github.com/Siddhesh2377/ToolNeuron) a été mis à jour pour la dernière fois le 26 novembre 2026.** PromptQuorum n\'a pas testé l\'application ; l
+- La v3.0 est une réécriture complète qui relève le minimum à Android 12 et ajoute la vision, la recherche web, la génération d\'images et un guide intégré.
+- Les commits du 26 novembre 2026 corrigent notamment le repli du keystore, les modèles d\'embedding pour documents, le tri du catalogue de modèles et le chargement de grands modèles. Aucune version publiée après la v3.0 n\'était listée.
+- Des signalements ouverts sur GitHub concernent notamment [une recherche web défaillante](https://github.com/Siddhesh2377/ToolNeuron/issues/102) et [un plantage au chargement d\'un modèle de vision Gemma 4 E2B sous Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- Selon la note de version Play, la mise à jour vers la nouvelle version efface toutes les données et conversations antérieures. Sauvegardez d\'abord ce qui compte.
+- Au premier lancement, vous choisissez « App password » (au moins 6 chiffres) ou « No lock », selon l\'écran de configuration du code source. Ce choix reste modifiable dans les réglages.
+- Au-delà du chat, le README et les [notes de la v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) mentionnent : RAG documentaire sur PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV et texte brut ; images en entrée avec des modèles de vision ; voix en entrée et 
+- C\'est un ensemble de fonctionnalités plus large qu\'un client de chat mono-fonction, et chaque fonctionnalité passe par le même moteur sur l\'appareil plutôt que d\'appeler un service cloud, selon la documentation du projet. La recherche web facultative fait exception.
+- **L\'objectif de conception déclaré de ToolNeuron est d\'éviter toute dépendance au cloud : aucun service Google Play requis, aucune télémétrie, et aucune composante côté serveur pour ses fonctionnalités principales de chat et de RAG, selon le README du projet.** Cela s\'appuie sur une architecture 
+- Selon la documentation de sécurité, les données locales sont protégées par une clé AES-256-GCM adossée à l\'Android Keystore (StrongBox privilégié si disponible). Si vous activez le mot de passe d\'application, il est vérifié avec Argon2id, les erreurs répétées déclenchent un verrouillage croissant 
+- **Aucun modèle cloud pour les fonctions principales.** Chat, RAG et voix s\'exécutent sur l\'appareil, selon le README. Les téléchargements de modèles et de plugins et la recherche web facultative utilisent Internet.
+- **Stockage local chiffré.** Conversations, documents et clés sont protégés par Android Keystore AES-256-GCM, selon la documentation ; le mot de passe d\'application est facultatif.
+- Le stockage chiffré protège les données, et le mot de passe facultatif empêche les tiers d\'ouvrir l\'application.
+- Réunit RAG, voix, serveur API local et plugins en plus du chat
+- Gratuite, open source (AGPL-3.0)
+- API cloud ou auto-hébergées, pas sur l\'appareil
+- Client pour vos clés API ou votre serveur Ollama / LM Studio
+- Android uniquement (v3.0.0)
+- GGUF sur l\'appareil (llama.cpp) ou API distantes
+- Client de chat plus simple, avec fournisseurs distants possibles
+- **Les utilisateurs soucieux de confidentialité qui apprécient un modèle de sécurité documenté.** Le stockage chiffré et un mot de passe facultatif vont au-delà d\'une simple politique de confidentialité.
+- Oui. ToolNeuron s\'installe gratuitement et est open source sous licence MIT ; la description Google Play annonce aucun abonnement ni accès payant. Le dépôt évoque une licence pro envisagée, mais aucune offre payante n\'était documentée lors de la rédaction.
+- Oui, pour le chat, le RAG documentaire et la voix une fois les modèles téléchargés. Une connexion est nécessaire pour télécharger modèles et plugins, mettre à jour l\'application et utiliser la recherche web facultative, qui envoie les requêtes à DuckDuckGo.
+- ToolNeuron est gratuite, open source et réunit RAG, voix, serveur API local et plugins. [Layla](/fr/power-local-llm/layla-review) est une application payante (19,99 $) au code fermé pour Android et iOS, axée sur les personnages et le jeu de rôle, avec un mode cloud facultatif. [RikkaHub](/fr/power-l
+- ToolNeuron est-elle sûre ?
+- Le code source est public, les données stockées sont chiffrées via Android Keystore et, dans la rubrique Sécurité des données de Play, le développeur déclare ne collecter ni partager aucune donnée. PromptQuorum n\'a ni audité le code ni testé l\'application.
+- Où télécharger l\'APK de ToolNeuron ?
+- Sur [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (fichier app-release.apk, environ 79 Mo pour la v3.0) ou sur [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Préférez ces deux sources aux miroirs d\'APK tiers.
+- Pourquoi la description Google Play mentionne-t-elle Android 8.0 et Apache 2.0 ?
+- Le texte de la fiche semble décrire une ancienne version. Le fichier de licence du dépôt est MIT et la v3.0 exige Android 12 (API 31) ou plus récent.
+- La mise à jour de ToolNeuron efface-t-elle mes conversations ?
+- C\'est possible. Selon la note de version Play, la mise à jour vers la nouvelle version efface toutes les données et conversations antérieures lors d\'une migration de sécurité. Sauvegardez d\'abord ce qui compte.
+- ToolNeuron est-elle encore maintenue ?
+- Le dépôt a été mis à jour pour la dernière fois le 26 novembre 2026. La dernière version publiée est la v3.0 du 16 mai 2026.
+- Les utilisateurs Android qui veulent une application gratuite, open source et axée sur la confidentialité offrant plus qu\'un simple chat devraient l\'essayer ; les lecteurs qui veulent une application iPhone, un client mono-fonction plus simple, ou un historique plus établi devraient plutôt envisag
+- [Dépôt GitHub de ToolNeuron](https://github.com/Siddhesh2377/ToolNeuron) — README, licence, documentation de sécurité et code source.
+- [Notes de version ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — fonctions, prérequis Android 12 et problèmes connus.
+- [Avis RikkaHub](/fr/power-local-llm/rikkahub-review) — un client Android gratuit et open source pour des API d\'IA cloud ou auto-hébergées.
+- [Avis Maid](/fr/power-local-llm/maid-review) — une application Android gratuite et open source pour modèles GGUF locaux et API distantes.
+- [Avis PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — une application d\'IA locale gratuite et open source pour iOS et Android.
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), desarrollada por [Siddhesh Sonar](https://github.com/Siddhesh2377) y publicada como código abierto bajo la [licencia MIT](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE), es una app gratuita para Andr
+- **ToolNeuron es una app Android gratuita y de código abierto (MIT) que ejecuta modelos de lenguaje GGUF por completo en el dispositivo mediante llama.cpp, con RAG documental, entrada/salida de voz y un servidor HTTP local compatible con OpenAI — sin componente en la nube, sin telemetría, según el pr
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Sí, si quieres una app Android gratuita y de código abierto que ejecute modelos de IA totalmente en el dispositivo con almacenamiento local cifrado y sin dependencia de la nube, y tu teléfono usa Android 12 o posterior. Añade chat documental (RAG), entrada/salida de voz y un servidor API local compa
+- El almacenamiento local se cifra con Android Keystore AES-256-GCM; la contraseña de app (Argon2id) es opcional.
+- Versiones y estado del proyecto
+- Seguridad: los datos locales se cifran con Android Keystore AES-256-GCM; según el código fuente, puedes añadir una contraseña protegida con Argon2id o elegir "No lock".
+- Estado de versiones: la última versión publicada es [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0), del 16 de mayo de 2026; el repositorio se actualizó por última vez el 26 de noviembre de 2026.
+- **ToolNeuron está disponible en Google Play o como descarga directa de APK desde su página de GitHub Releases.** La ficha de Play indica el 16 de mayo de 2026 como última actualización, la misma fecha que la versión v3.0.
+- Versiones y estado del proyecto
+- **La última versión publicada de ToolNeuron es la [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0), del 16 de mayo de 2026; el [repositorio](https://github.com/Siddhesh2377/ToolNeuron) se actualizó por última vez el 26 de noviembre de 2026.** PromptQuorum no ha probado la app; lo
+- La v3.0 fue una reescritura completa que elevó el mínimo a Android 12 y añadió visión, búsqueda web, generación de imágenes y una guía integrada.
+- Los commits del 26 de noviembre de 2026 incluyen correcciones en la alternativa del keystore, los modelos de embeddings para documentos, la ordenación del catálogo de modelos y la carga de modelos grandes. No figuraba ninguna versión publicada posterior a la v3.0.
+- Entre los avisos abiertos en GitHub hay [una búsqueda web que no funciona bien](https://github.com/Siddhesh2377/ToolNeuron/issues/102) y [un cierre al cargar un modelo de visión Gemma 4 E2B en Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- Según la nota de versión de Play, actualizar a la nueva versión borra todos los datos y chats anteriores. Guarda antes lo que necesites.
+- En el primer inicio eliges "App password" (al menos 6 dígitos) o "No lock", según la pantalla de configuración del código fuente. Puedes cambiarlo después en los ajustes.
+- Además del chat, el README y las [notas de la v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) incluyen: RAG documental sobre PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV y texto plano; entrada de imágenes con modelos de visión; voz de entrada y salida con
+- Es un conjunto de funciones más amplio que el de un cliente de chat de un solo propósito, y cada función pasa por el mismo motor en el dispositivo en lugar de llamar a un servicio en la nube, según la documentación del proyecto. La excepción es la búsqueda web opcional.
+- **El objetivo de diseño declarado de ToolNeuron es evitar cualquier dependencia de la nube: no requiere servicios de Google Play, no hay telemetría y no hay componente en el servidor para sus funciones principales de chat y RAG, según el propio README del proyecto.** Esto se refuerza con una arquite
+- Según la documentación de seguridad, los datos locales están protegidos con una clave AES-256-GCM respaldada por Android Keystore (StrongBox preferido si existe). Si activas la contraseña de app, se verifica con Argon2id, los fallos repetidos provocan bloqueos cada vez más largos y un PIN de pánico 
+- **Sin modelo en la nube para las funciones principales.** Chat, RAG y voz se ejecutan en el dispositivo, según el README. Las descargas de modelos y plugins y la búsqueda web opcional usan internet.
+- **Almacenamiento local cifrado.** Chats, documentos y claves están protegidos con Android Keystore AES-256-GCM, según la documentación; la contraseña de app es opcional.
+- El almacenamiento cifrado protege los datos, y la contraseña opcional impide que otros abran la app.
+- Reúne RAG, voz, servidor API local y plugins además del chat
+- Gratuita, código abierto (AGPL-3.0)
+- APIs en la nube o propias, no en el móvil
+- Cliente para tus claves API o tu servidor Ollama / LM Studio
+- GGUF en el móvil (llama.cpp) o APIs remotas
+- Cliente de chat más simple que admite proveedores remotos
+- **Usuarios preocupados por la privacidad que valoran un modelo de seguridad documentado.** El almacenamiento cifrado y una contraseña opcional van más allá de una política de privacidad.
+- Sí. ToolNeuron se instala gratis y es de código abierto bajo licencia MIT, y la descripción de Google Play indica que no hay suscripciones ni muros de pago. El repositorio menciona una licencia pro prevista, pero no había ningún plan de pago documentado al escribir esta página.
+- Sí, para chat, RAG documental y voz una vez descargados los modelos. Necesitas conexión para descargar modelos y plugins, actualizar la app y usar la búsqueda web opcional, que envía las consultas a DuckDuckGo.
+- ToolNeuron es gratuita, de código abierto y reúne RAG, voz, un servidor API local y plugins. [Layla](/es/power-local-llm/layla-review) es una app de pago (19,99 $) de código cerrado para Android e iOS, centrada en personajes y juego de rol, con un modo en la nube opcional. [RikkaHub](/es/power-local
+- El código fuente es público, los datos almacenados se cifran con Android Keystore y, en la sección de seguridad de datos de Play, el desarrollador declara que no recoge ni comparte datos. PromptQuorum no ha auditado el código ni probado la app.
+- ¿Dónde descargo el APK de ToolNeuron?
+- En [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (archivo app-release.apk, unos 79 MB en la v3.0) o en [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Prefiere estas dos fuentes a las webs de APK de terceros.
+- ¿Por qué la descripción de Google Play menciona Android 8.0 y Apache 2.0?
+- El texto de la ficha parece describir una versión anterior. El archivo de licencia del repositorio es MIT y la v3.0 requiere Android 12 (API 31) o posterior.
+- ¿Actualizar ToolNeuron borra mis chats?
+- Puede ocurrir. Según la nota de versión de Play, actualizar a la nueva versión borra todos los datos y chats anteriores por una migración de seguridad. Guarda antes lo que necesites.
+- ¿Se sigue manteniendo ToolNeuron?
+- El repositorio se actualizó por última vez el 26 de noviembre de 2026. La última versión publicada es la v3.0, del 16 de mayo de 2026.
+- Los usuarios de Android que quieran una app gratuita, de código abierto y centrada en la privacidad con más que un chat simple deberían probarla; los lectores que quieran una app para iPhone, un cliente de un solo propósito más simple o un historial más establecido deberían considerar en su lugar [L
+- [Repositorio de ToolNeuron en GitHub](https://github.com/Siddhesh2377/ToolNeuron) — README, licencia, documentación de seguridad y código fuente.
+- [Notas de la versión ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — funciones, requisito de Android 12 y problemas conocidos.
+- [Reseña de RikkaHub](/es/power-local-llm/rikkahub-review) — un cliente Android gratuito y de código abierto para APIs de IA en la nube o autoalojadas.
+- [Reseña de Maid](/es/power-local-llm/maid-review) — una app Android gratuita y de código abierto para modelos GGUF locales y APIs remotas.
+- [Reseña de PocketPal AI](/es/power-local-llm/pocketpal-ai-review) — una app gratuita y de código abierto de IA local para iOS y Android.
+- O [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron), desenvolvido por [Siddhesh Sonar](https://github.com/Siddhesh2377) e publicado como código aberto sob a [licença MIT](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE), é um app Android gratuito que e
+- **O ToolNeuron é um app Android gratuito e de código aberto (MIT) que executa modelos de linguagem GGUF totalmente no dispositivo via llama.cpp, com RAG de documentos, entrada/saída de voz e um servidor HTTP local compatível com OpenAI — sem componente na nuvem, sem telemetria, segundo o próprio REA
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- Sim, se você quer um app Android gratuito e de código aberto que execute modelos de IA totalmente no dispositivo com armazenamento local criptografado e sem dependência de nuvem, e seu celular usa Android 12 ou mais recente. Ele adiciona chat com documentos (RAG), entrada/saída de voz e um servidor 
+- O armazenamento local é criptografado com Android Keystore AES-256-GCM; a senha do app (Argon2id) é opcional.
+- Versões e situação do projeto
+- Segurança: os dados locais são criptografados com Android Keystore AES-256-GCM; segundo o código-fonte, você pode definir uma senha protegida com Argon2id ou escolher "No lock".
+- Situação das versões: a última versão publicada é a [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0), de 16 de maio de 2026; o repositório foi atualizado pela última vez em 26 de novembro de 2026.
+- **O ToolNeuron está disponível no Google Play ou como download direto de APK na página do GitHub Releases.** A ficha da Play Store indica 16 de maio de 2026 como última atualização, a mesma data da versão v3.0.
+- Versões e situação do projeto
+- **A última versão publicada do ToolNeuron é a [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0), de 16 de maio de 2026; o [repositório](https://github.com/Siddhesh2377/ToolNeuron) foi atualizado pela última vez em 26 de novembro de 2026.** A PromptQuorum não testou o app; os ponto
+- A v3.0 foi uma reescrita completa que elevou o mínimo para Android 12 e adicionou visão, busca na web, geração de imagens e um guia no app.
+- Os commits de 26 de novembro de 2026 trazem correções na alternativa do keystore, nos modelos de embedding para documentos, na ordenação da loja de modelos e no carregamento de modelos grandes. Não havia versão publicada posterior à v3.0.
+- Entre os relatos abertos no GitHub estão [a busca na web que não funciona direito](https://github.com/Siddhesh2377/ToolNeuron/issues/102) e [uma falha ao carregar um modelo de visão Gemma 4 E2B no Android 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- Segundo a nota de versão da Play Store, atualizar para a nova versão apaga todos os dados e chats anteriores. Salve antes o que precisar.
+- Na primeira execução, você escolhe "App password" (pelo menos 6 dígitos) ou "No lock", segundo a tela de configuração no código-fonte. Dá para mudar depois nas configurações.
+- Além do chat, o README e as [notas da v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) listam: RAG de documentos em PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV e texto simples; entrada de imagens com modelos de visão; voz de entrada e saída com sherpa-onn
+- É um conjunto de recursos mais amplo do que um cliente de chat de propósito único, e cada recurso passa pelo mesmo mecanismo no dispositivo em vez de acionar um serviço na nuvem, segundo a documentação do projeto. A exceção é a busca na web opcional.
+- **O objetivo de design declarado do ToolNeuron é evitar qualquer dependência de nuvem: nenhum serviço do Google Play exigido, nenhuma telemetria e nenhum componente do lado do servidor para seus recursos principais de chat e RAG, segundo o próprio README do projeto.** Isso é reforçado por uma arquit
+- Segundo a documentação de segurança, os dados locais são protegidos por uma chave AES-256-GCM apoiada no Android Keystore (StrongBox preferido quando disponível). Se você ativar a senha do app, ela é verificada com Argon2id, erros repetidos geram bloqueios cada vez mais longos e um PIN de pânico opc
+- **Sem modelo na nuvem para os recursos principais.** Chat, RAG e voz rodam no aparelho, segundo o README. Downloads de modelos e plugins e a busca na web opcional usam a internet.
+- **Armazenamento local criptografado.** Chats, documentos e chaves são protegidos com Android Keystore AES-256-GCM, segundo a documentação; a senha do app é opcional.
+- O armazenamento criptografado protege os dados, e a senha opcional impede que outras pessoas abram o app.
+- Reúne RAG, voz, servidor de API local e plugins além do chat
+- Gratuito, código aberto (AGPL-3.0)
+- APIs na nuvem ou próprias, não no aparelho
+- Cliente para suas chaves de API ou seu servidor Ollama / LM Studio
+- GGUF no aparelho (llama.cpp) ou APIs remotas
+- Cliente de chat mais simples que aceita provedores remotos
+- **Usuários preocupados com privacidade que valorizam um modelo de segurança documentado.** O armazenamento criptografado e uma senha opcional vão além de uma política de privacidade.
+- Sim. O ToolNeuron é gratuito para instalar e tem código aberto sob licença MIT, e a descrição no Google Play informa que não há assinaturas nem paywalls. O repositório menciona uma licença pro planejada, mas não havia plano pago documentado quando esta página foi escrita.
+- Sim, para chat, RAG de documentos e voz depois que os modelos são baixados. É preciso conexão para baixar modelos e plugins, atualizar o app e usar a busca na web opcional, que envia as consultas ao DuckDuckGo.
+- O ToolNeuron é gratuito, de código aberto e reúne RAG, voz, um servidor de API local e plugins. O [Layla](/pt/power-local-llm/layla-review) é um app pago (US$ 19,99) de código fechado para Android e iOS, voltado a personagens e roleplay, com modo na nuvem opcional. O [RikkaHub](/pt/power-local-llm/r
+- O código-fonte é público, os dados armazenados são criptografados com Android Keystore e, na seção de segurança de dados da Play Store, o desenvolvedor declara não coletar nem compartilhar dados. A PromptQuorum não auditou o código nem testou o app.
+- Onde baixar o APK do ToolNeuron?
+- No [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (arquivo app-release.apk, cerca de 79 MB na v3.0) ou no [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). Prefira essas duas fontes a sites de APK de terceiros.
+- Por que a descrição no Google Play menciona Android 8.0 e Apache 2.0?
+- O texto da ficha parece descrever uma versão antiga. O arquivo de licença do repositório é MIT, e a v3.0 exige Android 12 (API 31) ou mais recente.
+- Atualizar o ToolNeuron apaga meus chats?
+- Pode apagar. Segundo a nota de versão da Play Store, atualizar para a nova versão apaga todos os dados e chats anteriores em uma migração de segurança. Salve antes o que precisar.
+- O ToolNeuron ainda é mantido?
+- O repositório foi atualizado pela última vez em 26 de novembro de 2026. A última versão publicada é a v3.0, de 16 de maio de 2026.
+- Usuários Android que querem um app gratuito, de código aberto e focado em privacidade com mais do que um chat simples devem experimentá-lo; leitores que querem um app para iPhone, um cliente de propósito único mais simples ou um histórico mais consolidado devem considerar em vez disso [Layla](/pt/po
+- [Repositório do ToolNeuron no GitHub](https://github.com/Siddhesh2377/ToolNeuron) — README, licença, documentação de segurança e código-fonte.
+- [Notas da versão ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — recursos, requisito de Android 12 e problemas conhecidos.
+- [Análise do RikkaHub](/pt/power-local-llm/rikkahub-review) — um cliente Android gratuito e de código aberto para APIs de IA na nuvem ou auto-hospedadas.
+- [Análise do Maid](/pt/power-local-llm/maid-review) — um app Android gratuito e de código aberto para modelos GGUF locais e APIs remotas.
+- [Análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) — um app gratuito e de código aberto de IA local para iOS e Android.
+- 開発者[Siddhesh Sonar](https://github.com/Siddhesh2377)が開発し、[MITライセンス](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE)のもとでオープンソースとして公開されている[ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)は、llama.cpp経由でGGUFモデルを端末上で実行する無料のAndroidアプリで、ドキュメントRAG、音声入出力、OpenA
+- **ToolNeuronは、[llama.cpp](https://github.com/ggml-org/llama.cpp)経由でGGUF言語モデルを完全に端末上で実行する無料・オープンソース(MIT)のAndroidアプリで、ドキュメントRAG、音声入出力、OpenAI互換のローカルHTTPサーバーを備えています——プロジェクト自身のREADMEによれば、クラウドコンポーネントもテレメトリもありません。** 任意のウェブ検索は「クラウドなし」の例外で、検索クエリはDuckDuckGoに送信されます。開発者[Siddhesh Sonar](https://github.com/Siddhe
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- はい、暗号化されたローカルストレージを備え、クラウド依存なしにAIモデルを完全に端末上で実行できる無料のオープンソースAndroidアプリを求めていて、端末がAndroid 12以降を使用している場合はおすすめです。単純なチャットに加えて、ドキュメントチャット(RAG)、音声入出力、ローカルのOpenAI互換APIサーバーが追加されます——多くの単機能チャットアプリには見られない機能です。iPhoneアプリが必要な場合(Android専用のため)や、より大規模で成熟したキュレーション済みモデルライブラリを好む場合は見送り、まずLaylaやMaidと比較してください。
+- ローカルストレージはAndroid Keystore AES-256-GCMで暗号化されます。アプリパスワード(Argon2id)は任意です。
+- セキュリティ:ローカルデータはAndroid Keystore AES-256-GCMで暗号化されます。ソースコードによれば、Argon2idで保護されるアプリパスワードを追加するか「No lock」を選べます。
+- リリース状況:最新のタグ付きリリースは2026年5月16日の[v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)で、リポジトリの最終更新は2026年11月26日です。
+- **ToolNeuronはGoogle Play、またはGitHub Releasesページからの直接APKダウンロードで入手できます。** Playの掲載ページの最終更新日はv3.0と同じ2026年5月16日です。
+- **ToolNeuronの最新のタグ付きリリースは2026年5月16日の[v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)で、[リポジトリ](https://github.com/Siddhesh2377/ToolNeuron)の最終更新は2026年11月26日です。** PromptQuorumはこのアプリをテストしていません。以下はプロジェクトとPlayの掲載情報に基づきます。
+- v3.0は一からの書き直しで、最低要件がAndroid 12になり、ビジョン、ウェブ検索、画像生成、アプリ内ガイドが追加されました。
+- 2026年11月26日のコミットには、キーストアの代替処理、文書用の埋め込みモデル、モデルストアの並べ替え、大きなモデルの読み込みに関する修正が含まれます。v3.0より新しいタグ付きリリースは掲載されていませんでした。
+- GitHubの未解決の報告には、[ウェブ検索が正しく動かない](https://github.com/Siddhesh2377/ToolNeuron/issues/102)、[Android 16でGemma 4 E2Bのビジョンモデルを読み込むとクラッシュする](https://github.com/Siddhesh2377/ToolNeuron/issues/132)などがあります。
+- Playのリリースノートによれば、新バージョンへの更新で以前のデータとチャットはすべて削除されます。必要なものは先に保存してください。
+- ソースコードの初期設定画面によれば、初回起動時に「App password」(6桁以上の数字)か「No lock」を選びます。後から設定で変更できます。
+- チャット以外にも、READMEと[v3.0のリリースノート](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)には次が挙げられています:PDF、DOCX、XLSX、PPTX、ODT、EPUB、RTF、Markdown、HTML、JSON、XML、CSV、テキストに対応するドキュメントRAG、ビジョンモデルでの画像入力、sherpa-onnx(VITS、Piper、Whisper)による音声入出力、Snapdragon NPU上のStable Diffusion 1.5とSDXLによる端末内の画像生成(他のチップではCPU
+- これは単機能のチャットクライアントよりも幅広い機能セットであり、プロジェクトのドキュメントによれば、各機能はクラウドサービスを呼び出すのではなく、同じオンデバイスエンジンを通じて動作します。例外は任意のウェブ検索です。
+- **ToolNeuronが掲げる設計目標は、クラウド依存を一切避けることです:Google Playサービス不要、テレメトリなし、そして中核となるチャット機能とRAG機能にサーバー側コンポーネントを持たない——プロジェクト自身のREADMEによる。** これは、一文だけのプライバシー声明ではなく、詳細に公開文書化されたセキュリティアーキテクチャによって裏付けられています。任意のウェブ検索は「クラウドなし」の例外で、検索クエリはDuckDuckGoに送信されます。
+- セキュリティドキュメントによれば、ローカルデータはAndroid Keystoreに裏打ちされたAES-256-GCM鍵(対応端末ではStrongBoxを優先)で保護されます。アプリパスワードを有効にすると、Argon2idで照合され、誤入力を繰り返すと段階的に長くロックされ、任意のパニックPINでローカルデータを消去できます。
+- **中核機能にクラウドモデルは使いません。** READMEによれば、チャット・RAG・音声は端末上で動作します。モデルやプラグインのダウンロードと任意のウェブ検索はインターネットを使います。
+- **暗号化されたローカルストレージ。** ドキュメントによれば、チャット・文書・鍵はAndroid Keystore AES-256-GCMで保護されます。アプリパスワードは任意です。
+- 暗号化された保存領域がデータを守り、任意のアプリパスワードで他人がアプリを開けないようにできます。
+- チャットに加えてRAG、音声、ローカルAPIサーバー、プラグイン
+- 自分のAPIキーやOllama / LM Studioサーバー向けクライアント
+- 端末内のGGUF(llama.cpp)またはリモートAPI
+- リモート提供元も使える、よりシンプルなチャットアプリ
+- **文書化されたセキュリティモデルを重視するプライバシー意識の高いユーザー。** 暗号化された保存領域と任意のアプリパスワードは、プライバシーポリシーの記述だけにとどまりません。
+- はい。ToolNeuronは無料でインストールでき、MITライセンスのオープンソースです。Google Playの説明文にはサブスクリプションや有料の制限はないと記載されています。リポジトリには予定されているProライセンスへの言及がありますが、本ページ作成時点で有料プランは記載されていませんでした。
+- はい。モデルをダウンロードした後は、チャット、ドキュメントRAG、音声がオフラインで使えます。モデルやプラグインの取得、アプリの更新、任意のウェブ検索(クエリはDuckDuckGoに送信)には接続が必要です。
+- ToolNeuronは無料・オープンソースで、RAG、音声、ローカルAPIサーバー、プラグインをまとめて備えています。[Layla](/ja/power-local-llm/layla-review)は19.99ドルの有料・クローズドソースのAndroid/iOSアプリで、ペルソナ・ロールプレイ重視、任意のクラウドモードがあります。[RikkaHub](/ja/power-local-llm/rikkahub-review)はクラウドや自己ホストのAPI向けの無料オープンソースAndroidクライアントで、スマホ自体ではモデルを実行しません。
+- ソースコードは公開され、保存データはAndroid Keystoreで暗号化されます。Playの「データセーフティ」で開発者はデータを収集も共有もしないと申告しています。PromptQuorumはコードの監査もアプリのテストも行っていません。
+- ToolNeuronのAPKはどこでダウンロードできますか?
+- [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases)(v3.0のapp-release.apk、約79 MB)か[Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)から入手できます。第三者のAPK配布サイトよりもこの2つを優先してください。
+- Google Playの説明にAndroid 8.0やApache 2.0とあるのはなぜですか?
+- 掲載文は古いバージョンを説明していると見られます。リポジトリのライセンスファイルはMITで、v3.0にはAndroid 12(API 31)以降が必要です。
+- ToolNeuronを更新するとチャットは消えますか?
+- 消える可能性があります。Playのリリースノートによれば、セキュリティ移行のため、新バージョンへの更新で以前のデータとチャットはすべて削除されます。必要なものは先に保存してください。
+- リポジトリの最終更新は2026年11月26日です。最新のタグ付きリリースは2026年5月16日のv3.0です。
+- 単純なチャット以上のものを備えた無料・オープンソースでプライバシー重視のアプリを求めるAndroidユーザーは試してみるべきです。iPhoneアプリ、よりシンプルな単機能クライアント、あるいはより確立された実績を求める読者は、代わりに[Layla](/ja/power-local-llm/layla-review)や[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)を検討してください。
+- [ToolNeuronのGitHubリポジトリ](https://github.com/Siddhesh2377/ToolNeuron) — README、ライセンス、セキュリティ文書、ソースコード。
+- [ToolNeuron v3.0リリースノート](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — 機能、Android 12の要件、既知の問題。
+- [RikkaHubレビュー](/ja/power-local-llm/rikkahub-review) — クラウドや自己ホストのAI API向けの無料オープンソースAndroidクライアント。
+- [Maidレビュー](/ja/power-local-llm/maid-review) — ローカルのGGUFモデルとリモートAPIに対応する無料オープンソースのAndroidチャットアプリ。
+- [PocketPal AIレビュー](/ja/power-local-llm/pocketpal-ai-review) — iOSとAndroid向けの無料オープンソースのローカルAIアプリ。
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)由开发者[Siddhesh Sonar](https://github.com/Siddhesh2377)开发,并以[MIT许可证](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE)开源发布,是一款免费的Android应用,通过llama.cpp在设备端运行GGUF语言模型,并配备文档RAG、语音输入输出、兼容OpenAI的本地HTTP服务器,以及构建在其
+- **ToolNeuron是一款免费开源(MIT)的Android应用,通过[llama.cpp](https://github.com/ggml-org/llama.cpp)在设备端完整运行GGUF语言模型,并配备文档RAG、语音输入输出和兼容OpenAI的本地HTTP服务器——根据该项目自身的README,没有云端组件,没有遥测。** 可选的网页搜索是"无云端"的例外:搜索内容会发送给DuckDuckGo。由开发者[Siddhesh Sonar](https://github.com/Siddhesh2377)打造,该应用使用基于Android Keystore的AES-256-GCM加密来
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- 值得,如果你想要一款免费开源的Android应用,能够在完全加密本地存储、无需依赖云端的情况下于设备端运行AI模型,并且你的手机运行Android 12或更高版本。它在纯聊天之上增加了文档聊天(RAG)、语音输入输出,以及本地兼容OpenAI的API服务器——这些功能是许多单一用途聊天应用所不具备的。如果你需要iPhone应用(它仅支持Android)或更倾向于规模更大、更成熟的精选模型库,可以跳过它;不妨先将其与Layla或Maid做比较。
+- 本地存储使用Android Keystore AES-256-GCM加密;应用密码(Argon2id)为可选项。
+- 安全性:本地数据使用Android Keystore AES-256-GCM加密;根据源代码,你可以设置由Argon2id保护的应用密码,也可以选择"No lock"。
+- 版本状态:最新的标记版本是2026年5月16日的[v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0);代码库最近一次更新是2026年11月26日。
+- **ToolNeuron可通过Google Play获取,也可从其GitHub Releases页面直接下载APK。** Play页面显示的最近更新日期是2026年5月16日,与v3.0发布日期相同。
+- **ToolNeuron最新的标记版本是2026年5月16日的[v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0);[代码库](https://github.com/Siddhesh2377/ToolNeuron)最近一次更新是2026年11月26日。** PromptQuorum未测试过该应用,以下内容来自项目方和Play页面。
+- v3.0是从零重写的版本,最低要求提高到Android 12,并新增视觉、网页搜索、图像生成和应用内指南。
+- 2026年11月26日的提交包含对密钥库回退、文档嵌入模型、模型商店排序和大模型加载的修复。页面上没有比v3.0更新的标记版本。
+- GitHub上未解决的反馈包括[网页搜索无法正常工作](https://github.com/Siddhesh2377/ToolNeuron/issues/102)和[在Android 16上加载Gemma 4 E2B视觉模型时崩溃](https://github.com/Siddhesh2377/ToolNeuron/issues/132)。
+- Play更新说明称,升级到新版本会删除此前的所有数据和聊天记录。请先保存需要的内容。
+- 根据源代码中的设置界面,首次运行时可选择"App password"(至少6位数字)或"No lock",之后可在设置中更改。
+- 除聊天外,README和[v3.0发布说明](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)还列出:支持PDF、DOCX、XLSX、PPTX、ODT、EPUB、RTF、Markdown、HTML、JSON、XML、CSV和纯文本的文档RAG;视觉模型的图片输入;通过sherpa-onnx(VITS、Piper、Whisper)的语音输入输出;在Snapdragon NPU上用Stable Diffusion 1.5和SDXL本地生成图像,其他芯片则回退到CPU;面向局域网、带访问令牌和网页界面的OpenAI兼容HTTP
+- 这是一个比单一用途聊天客户端更广泛的功能集,根据该项目的文档,每项功能都通过同一个端侧引擎运行,而非调用云服务。可选的网页搜索除外。
+- **根据该项目自身的README,ToolNeuron声明的设计目标是避免任何云端依赖:无需Google Play服务,没有遥测,其核心聊天和RAG功能也没有服务器端组件。** 支撑这一点的,是一套详尽、公开记录的安全架构,而非一句简单的隐私声明。可选的网页搜索是"无云端"的例外:搜索内容会发送给DuckDuckGo。
+- 根据安全文档,本地数据由基于Android Keystore的AES-256-GCM密钥保护(设备支持时优先使用StrongBox)。启用应用密码后,密码经Argon2id校验,多次输错会触发逐步加长的锁定,可选的紧急PIN可清除本地应用数据。
+- **核心功能不使用云端模型。** 根据README,聊天、RAG和语音在设备上运行。下载模型和插件以及可选的网页搜索会使用网络。
+- **加密的本地存储。** 根据项目文档,聊天、文档和密钥由Android Keystore AES-256-GCM保护;应用密码为可选项。
+- 加密存储保护数据,可选的应用密码可阻止他人打开应用。
+- 用于自有API密钥或Ollama / LM Studio服务器的客户端
+- **重视文档化安全模型的隐私意识用户。** 加密存储和可选的应用密码,比一纸隐私政策更进一步。
+- 是的。ToolNeuron可免费安装,以MIT许可证开源,Google Play描述称没有订阅或付费墙。代码库提到计划中的Pro许可证,但撰写本页时没有记载任何付费版本。
+- 可以。模型下载完成后,聊天、文档RAG和语音可离线使用。下载模型和插件、更新应用,以及可选的网页搜索(查询发送给DuckDuckGo)需要联网。
+- ToolNeuron免费开源,集成了RAG、语音、本地API服务器和插件。[Layla](/zh/power-local-llm/layla-review)是售价19.99美元的闭源付费应用,支持Android和iOS,专注角色扮演,并提供可选云端模式。[RikkaHub](/zh/power-local-llm/rikkahub-review)是面向云端或自建API的免费开源Android客户端,本身不在手机上运行模型。
+- 源代码公开,存储数据通过Android Keystore加密,开发者在Play数据安全部分声明不收集也不分享数据。PromptQuorum未审计过代码,也未测试过该应用。
+- 可从[GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases)(v3.0的app-release.apk,约79 MB)或[Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)下载。请优先使用这两个来源,而非第三方APK镜像站。
+- 为什么Google Play描述里写的是Android 8.0和Apache 2.0?
+- 页面文字看起来描述的是旧版本。代码库的许可证文件是MIT,v3.0要求Android 12(API 31)或更高版本。
+- 有可能。Play更新说明称,出于安全迁移,升级到新版本会删除此前的所有数据和聊天记录。请先保存需要的内容。
+- 代码库最近一次更新是2026年11月26日。最新的标记版本是2026年5月16日的v3.0。
+- 希望获得一款免费、开源、注重隐私且功能不止于纯聊天的应用的Android用户,应该尝试它;希望使用iPhone应用、更简单的单一用途客户端,或更成熟使用记录的读者,则应考虑改用[Layla](/zh/power-local-llm/layla-review)或[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)。
+- [ToolNeuron的GitHub代码库](https://github.com/Siddhesh2377/ToolNeuron) — README、许可证、安全文档和源代码。
+- [ToolNeuron v3.0发布说明](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — 功能、Android 12要求和已知问题。
+- [RikkaHub评测](/zh/power-local-llm/rikkahub-review) — 面向云端和自建AI API的免费开源Android客户端。
+- [Maid评测](/zh/power-local-llm/maid-review) — 支持本地GGUF模型和远程API的免费开源Android聊天应用。
+- [PocketPal AI评测](/zh/power-local-llm/pocketpal-ai-review) — 支持iOS和Android的免费开源本地AI应用。
+- [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)، من تطوير [Siddhesh Sonar](https://github.com/Siddhesh2377) ومنشور كمصدر مفتوح بموجب [رخصة MIT](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE)، هو تطبيق أندرويد مجاني يشغّل نماذج لغوية بصيغة GGUF على 
+- **ToolNeuron تطبيق أندرويد مجاني ومفتوح المصدر (MIT) يشغّل نماذج لغوية بصيغة GGUF بالكامل على الجهاز عبر [llama.cpp](https://github.com/ggml-org/llama.cpp)، مع استرجاع معزز بالبيانات للمستندات، وإدخال/إخراج صوتي، وخادم HTTP محلي متوافق مع OpenAI — دون أي مكوّن سحابي، ودون قياس عن بُعد، وفق ملف READM
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- نعم، إذا كنت تريد تطبيق أندرويد مجانيًا ومفتوح المصدر يشغّل نماذج ذكاء اصطناعي بالكامل على الجهاز مع تخزين محلي مشفّر ودون اعتماد على السحابة، وهاتفك يعمل بنظام أندرويد 12 أو أحدث. يضيف التطبيق دردشة المستندات (RAG)، وإدخال/إخراج صوتي، وخادم API محلي متوافق مع OpenAI فوق الدردشة البسيطة — وهي ميزات 
+- يُشفَّر التخزين المحلي باستخدام Android Keystore AES-256-GCM، وكلمة مرور التطبيق (Argon2id) اختيارية.
+- الأمان: تُشفَّر البيانات المحلية باستخدام Android Keystore AES-256-GCM، ووفق الشيفرة المصدرية يمكنك إضافة كلمة مرور محمية بـ Argon2id أو اختيار "No lock".
+- حالة الإصدارات: أحدث إصدار موسوم هو [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) بتاريخ 16 مايو 2026، وآخر تحديث للمستودع في 26 نوفمبر 2026.
+- **يتوفر ToolNeuron عبر Google Play أو كتنزيل مباشر لملف APK من صفحته على GitHub Releases.** تُظهر صفحة Play أن آخر تحديث في 16 مايو 2026، وهو تاريخ الإصدار v3.0 نفسه.
+- **أحدث إصدار موسوم من ToolNeuron هو [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) بتاريخ 16 مايو 2026، وآخر تحديث لـ[المستودع](https://github.com/Siddhesh2377/ToolNeuron) في 26 نوفمبر 2026.** لم تختبر PromptQuorum التطبيق، والنقاط التالية من المشروع ومن صفحة Play.
+- كان v3.0 إعادة كتابة كاملة رفعت الحد الأدنى إلى أندرويد 12 وأضافت الرؤية والبحث على الويب وتوليد الصور ودليلًا داخل التطبيق.
+- تتضمن تعديلات 26 نوفمبر 2026 إصلاحات للرجوع في مخزن المفاتيح ونماذج التضمين للمستندات وترتيب متجر النماذج وتحميل النماذج الكبيرة. ولم يكن هناك إصدار موسوم أحدث من v3.0.
+- من البلاغات المفتوحة على GitHub [عدم عمل البحث على الويب جيدًا](https://github.com/Siddhesh2377/ToolNeuron/issues/102) و[تعطل عند تحميل نموذج رؤية Gemma 4 E2B على أندرويد 16](https://github.com/Siddhesh2377/ToolNeuron/issues/132).
+- تذكر ملاحظة الإصدار على Play أن التحديث إلى النسخة الجديدة يحذف كل البيانات والمحادثات السابقة. احفظ ما تحتاجه أولًا.
+- وفق شاشة الإعداد في الشيفرة المصدرية، تختار عند أول تشغيل "App password" (6 أرقام على الأقل) أو "No lock"، ويمكنك تغيير ذلك لاحقًا من الإعدادات.
+- إلى جانب الدردشة، يذكر ملف README و[ملاحظات الإصدار v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0): الاسترجاع المعزز من مستندات PDF وDOCX وXLSX وPPTX وODT وEPUB وRTF وMarkdown وHTML وJSON وXML وCSV والنص العادي؛ وإدخال الصور مع نماذج الرؤية؛ وإدخال وإخراج صوتي عبر sherpa-onnx (V
+- وهذه مجموعة ميزات أوسع من عميل دردشة أحادي الغرض، وتعمل كل ميزة، وفق وثائق المشروع، عبر المحرك نفسه على الجهاز بدلًا من استدعاء خدمة سحابية. ويُستثنى من ذلك البحث الاختياري على الويب.
+- **وفق ملف README الخاص بالمشروع، فإن هدف التصميم المعلَن لـ ToolNeuron هو تجنّب أي اعتماد على السحابة: لا حاجة إلى خدمات Google Play، ولا قياس عن بُعد، ولا مكوّن من جانب الخادم لميزاته الأساسية في الدردشة والاسترجاع المعزز بالبيانات.** ويُعزَّز ذلك ببنية أمان موثّقة علنًا وبتفصيل، بدلًا من ادعاء خصو
+- وفق وثائق الأمان، تُحمى البيانات المحلية بمفتاح AES-256-GCM مدعوم بـ Android Keystore (مع تفضيل StrongBox عند توفره). وإذا فعّلت كلمة مرور التطبيق، يجري التحقق منها بـ Argon2id، وتؤدي المحاولات الخاطئة المتكررة إلى إغلاق تزداد مدته، ويمسح رمز PIN للطوارئ (اختياري) بيانات التطبيق المحلية.
+- **لا نموذج سحابيًا للميزات الأساسية.** تعمل الدردشة والاسترجاع المعزز والصوت على الجهاز وفق README. أما تنزيل النماذج والإضافات والبحث الاختياري على الويب فتستخدم الإنترنت.
+- **تخزين محلي مشفّر.** وفق وثائق المشروع، تُحمى المحادثات والمستندات والمفاتيح باستخدام Android Keystore AES-256-GCM، وكلمة مرور التطبيق اختيارية.
+- يحمي التخزين المشفّر البيانات، وتمنع كلمة المرور الاختيارية الآخرين من فتح التطبيق.
+- يجمع استرجاعًا معزز بالبيانات، وصوت، وخادم API محلي، وإضافات إلى جانب الدردشة
+- مجاني، مفتوح المصدر (AGPL-3.0)
+- واجهات سحابية أو ذاتية، لا تشغيل على الهاتف
+- عميل لمفاتيح API الخاصة بك أو لخادم Ollama / LM Studio
+- GGUF على الجهاز (llama.cpp) أو واجهات بعيدة
+- عميل دردشة أبسط يدعم أيضًا المزودين البعيدين
+- **المستخدمون المهتمون بالخصوصية الذين يقدّرون نموذج أمان موثّقًا.** يتجاوز التخزين المشفّر وكلمة المرور الاختيارية مجرد سياسة خصوصية.
+- نعم. تثبيت ToolNeuron مجاني وهو مفتوح المصدر برخصة MIT، ويذكر وصف Google Play أنه بلا اشتراكات ولا جدران دفع. يشير المستودع إلى رخصة احترافية مزمعة، لكن لم تكن أي فئة مدفوعة موثقة عند كتابة هذه الصفحة.
+- نعم، للدردشة والاسترجاع من المستندات والصوت بعد تنزيل النماذج. تحتاج إلى اتصال لتنزيل النماذج والإضافات وتحديث التطبيق واستخدام البحث الاختياري على الويب الذي يرسل الاستعلامات إلى DuckDuckGo.
+- ToolNeuron مجاني ومفتوح المصدر ويجمع الاسترجاع المعزز والصوت وخادم API محليًا والإضافات. [Layla](/ar/power-local-llm/layla-review) تطبيق مدفوع مغلق المصدر بسعر 19.99 دولارًا لأندرويد وiOS، يركّز على الشخصيات ولعب الأدوار مع وضع سحابي اختياري. و[RikkaHub](/ar/power-local-llm/rikkahub-review) عميل أند
+- هل استخدام ToolNeuron آمن؟
+- الشيفرة المصدرية علنية، والبيانات المخزنة مشفّرة عبر Android Keystore، ويصرّح المطوّر في قسم أمان البيانات على Play بأنه لا يجمع بيانات ولا يشاركها. لم تدقق PromptQuorum الشيفرة ولم تختبر التطبيق.
+- أين يمكنني تنزيل ملف APK لـ ToolNeuron؟
+- من [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases) (الملف app-release.apk بحجم نحو 79 ميغابايت للإصدار v3.0) أو من [Google Play](https://play.google.com/store/apps/details?id=com.dark.tool_neuron). فضّل هذين المصدرين على مواقع APK الخارجية.
+- لماذا يذكر وصف Google Play أندرويد 8.0 ورخصة Apache 2.0؟
+- يبدو أن نص الصفحة يصف إصدارًا أقدم. ملف الرخصة في المستودع هو MIT، ويتطلب v3.0 أندرويد 12 (API 31) أو أحدث.
+- هل يحذف تحديث ToolNeuron محادثاتي؟
+- قد يحدث ذلك. تذكر ملاحظة الإصدار على Play أن التحديث إلى النسخة الجديدة يحذف كل البيانات والمحادثات السابقة ضمن ترحيل أمني. احفظ ما تحتاجه أولًا.
+- هل لا يزال ToolNeuron قيد الصيانة؟
+- آخر تحديث للمستودع في 26 نوفمبر 2026، وأحدث إصدار موسوم هو v3.0 بتاريخ 16 مايو 2026.
+- ينبغي لمستخدمي أندرويد الراغبين في تطبيق مجاني ومفتوح المصدر يركّز على الخصوصية ويقدّم أكثر من مجرد دردشة تجربته؛ أما القراء الراغبون في تطبيق لآيفون، أو عميل أبسط أحادي الغرض، أو سجل أكثر رسوخًا، فينبغي أن يفكروا بدلًا من ذلك في [Layla](/ar/power-local-llm/layla-review) أو [PocketPal AI](/ar/power-
+- [مستودع ToolNeuron على GitHub](https://github.com/Siddhesh2377/ToolNeuron) — ملف README والرخصة ووثائق الأمان والشيفرة المصدرية.
+- [ملاحظات إصدار ToolNeuron v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — الميزات ومتطلب أندرويد 12 والمشكلات المعروفة.
+- [مراجعة RikkaHub](/ar/power-local-llm/rikkahub-review) — عميل أندرويد مجاني ومفتوح المصدر لواجهات الذكاء الاصطناعي السحابية أو المستضافة ذاتيًا.
+- [مراجعة Maid](/ar/power-local-llm/maid-review) — تطبيق دردشة أندرويد مجاني ومفتوح المصدر لنماذج GGUF المحلية والواجهات البعيدة.
+- [مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) — تطبيق مجاني ومفتوح المصدر للذكاء الاصطناعي المحلي على iOS وأندرويد.
+- 개발자 [Siddhesh Sonar](https://github.com/Siddhesh2377)가 개발하고 [MIT 라이선스](https://github.com/Siddhesh2377/ToolNeuron/blob/re-write/LICENSE)로 오픈소스 공개된 [ToolNeuron](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)은 llama.cpp를 통해 GGUF 언어 모델을 기기 내에서 실행하는 무료 안드로이드 앱으로, 문서 RAG, 음성 입출력, Ope
+- **ToolNeuron은 [llama.cpp](https://github.com/ggml-org/llama.cpp)를 통해 GGUF 언어 모델을 완전히 기기 내에서 실행하는 무료 오픈소스(MIT) 안드로이드 앱으로, 문서 RAG, 음성 입출력, OpenAI 호환 로컬 HTTP 서버를 제공합니다——프로젝트 자체 README에 따르면 클라우드 구성 요소도, 텔레메트리도 없습니다.** 선택 기능인 웹 검색은 "클라우드 없음"의 예외로, 검색어를 DuckDuckGo로 보냅니다. 개발자 [Siddhesh Sonar](https://githu
+- Yes, if you want a free, open-source Android app that runs AI models fully on-device with encrypted local storage and no cloud dependency, and your phone runs Android 12 or newer. It adds document chat (RAG), voice input/output, and a local OpenAI-compatible API server on top of plain chat — feature
+- Local storage is encrypted with Android Keystore AES-256-GCM; an app password (Argon2id) is optional.
+- 암호화된 로컬 저장소로 클라우드 의존 없이 AI 모델을 완전히 기기 내에서 실행하는 무료 오픈소스 안드로이드 앱을 원하고, 사용 중인 휴대폰이 안드로이드 12 이상이라면 그렇습니다. 단순 채팅에 더해 문서 채팅(RAG), 음성 입출력, 로컬 OpenAI 호환 API 서버를 제공하는데, 이는 많은 단일 목적 채팅 앱에는 없는 기능입니다. 아이폰 앱이 필요하거나(이 앱은 안드로이드 전용입니다) 훨씬 더 크고 정착된 큐레이션 모델 라이브러리를 선호한다면 건너뛰고, 먼저 Layla나 Maid와 비교해 보세요.
+- 로컬 저장소는 Android Keystore AES-256-GCM으로 암호화되며, 앱 비밀번호(Argon2id)는 선택 사항입니다.
+- 보안: 로컬 데이터는 Android Keystore AES-256-GCM으로 암호화됩니다. 소스 코드에 따르면 Argon2id로 보호되는 앱 비밀번호를 추가하거나 "No lock"을 선택할 수 있습니다.
+- 릴리스 현황: 최신 태그 릴리스는 2026년 5월 16일의 [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)이며, 저장소는 2026년 11월 26일에 마지막으로 업데이트되었습니다.
+- **ToolNeuron은 구글 플레이 또는 GitHub Releases 페이지에서의 직접 APK 다운로드로 이용할 수 있습니다.** 플레이 페이지의 마지막 업데이트 날짜는 v3.0과 같은 2026년 5월 16일입니다.
+- **ToolNeuron의 최신 태그 릴리스는 2026년 5월 16일의 [v3.0](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)이며, [저장소](https://github.com/Siddhesh2377/ToolNeuron)는 2026년 11월 26일에 마지막으로 업데이트되었습니다.** PromptQuorum은 이 앱을 테스트하지 않았으며, 아래 내용은 프로젝트와 플레이 페이지를 바탕으로 합니다.
+- v3.0은 처음부터 다시 작성한 버전으로, 최소 요구 사항이 안드로이드 12로 올라가고 비전, 웹 검색, 이미지 생성, 앱 안내가 추가되었습니다.
+- 2026년 11월 26일 커밋에는 키스토어 대체 처리, 문서 임베딩 모델, 모델 스토어 정렬, 대형 모델 로딩 수정이 포함됩니다. v3.0보다 새로운 태그 릴리스는 없었습니다.
+- GitHub의 미해결 보고에는 [웹 검색이 제대로 작동하지 않는 문제](https://github.com/Siddhesh2377/ToolNeuron/issues/102)와 [Android 16에서 Gemma 4 E2B 비전 모델을 불러올 때의 충돌](https://github.com/Siddhesh2377/ToolNeuron/issues/132)이 있습니다.
+- 플레이 릴리스 노트에 따르면 새 버전으로 업데이트하면 이전 데이터와 채팅이 모두 삭제됩니다. 필요한 내용은 먼저 저장하세요.
+- 소스 코드의 설정 화면에 따르면 첫 실행 때 "App password"(숫자 6자리 이상) 또는 "No lock"을 선택합니다. 나중에 설정에서 바꿀 수 있습니다.
+- 채팅 외에도 README와 [v3.0 릴리스 노트](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0)에는 다음이 있습니다: PDF, DOCX, XLSX, PPTX, ODT, EPUB, RTF, Markdown, HTML, JSON, XML, CSV, 일반 텍스트 문서 RAG, 비전 모델의 이미지 입력, sherpa-onnx(VITS, Piper, Whisper) 음성 입출력, Snapdragon NPU에서의 Stable Diffusion 1.5와 SDXL 로컬 이미지 생성
+- 이는 단일 목적 채팅 클라이언트보다 더 폭넓은 기능 집합이며, 프로젝트 문서에 따르면 각 기능은 클라우드 서비스를 호출하는 대신 동일한 온디바이스 엔진을 통해 작동합니다. 선택 기능인 웹 검색은 예외입니다.
+- **프로젝트 자체 README에 따르면 ToolNeuron이 내세우는 설계 목표는 클라우드 의존을 완전히 피하는 것입니다: 구글 플레이 서비스 불필요, 텔레메트리 없음, 핵심 채팅과 RAG 기능에 서버 측 구성 요소 없음.** 이는 한 줄짜리 개인정보 보호 주장이 아니라, 상세하고 공개적으로 문서화된 보안 아키텍처로 뒷받침됩니다. 선택 기능인 웹 검색은 "클라우드 없음"의 예외로, 검색어를 DuckDuckGo로 보냅니다.
+- 보안 문서에 따르면 로컬 데이터는 Android Keystore 기반 AES-256-GCM 키로 보호됩니다(지원 시 StrongBox 우선). 앱 비밀번호를 켜면 Argon2id로 확인하고, 잘못된 입력이 반복되면 잠금 시간이 늘어나며, 선택 사항인 비상 PIN은 로컬 앱 데이터를 삭제합니다.
+- **핵심 기능에는 클라우드 모델을 쓰지 않습니다.** README에 따르면 채팅, RAG, 음성은 기기에서 실행됩니다. 모델·플러그인 다운로드와 선택적 웹 검색은 인터넷을 사용합니다.
+- **암호화된 로컬 저장소.** 프로젝트 문서에 따르면 채팅, 문서, 키는 Android Keystore AES-256-GCM으로 보호되며, 앱 비밀번호는 선택 사항입니다.
+- 암호화된 저장소가 데이터를 보호하고, 선택 사항인 앱 비밀번호로 타인의 앱 실행을 막을 수 있습니다.
+- 채팅에 더해 RAG, 음성, 로컬 API 서버, 플러그인
+- 본인 API 키나 Ollama / LM Studio 서버용 클라이언트
+- 기기 내 GGUF(llama.cpp) 또는 원격 API
+- 원격 제공업체도 쓸 수 있는 더 단순한 채팅 앱
+- **문서화된 보안 모델을 중시하는 프라이버시 중시 사용자.** 암호화 저장소와 선택적 앱 비밀번호는 개인정보 처리방침 문구를 넘어섭니다.
+- 네. ToolNeuron은 무료로 설치할 수 있고 MIT 라이선스 오픈소스이며, 구글 플레이 설명에는 구독이나 유료 장벽이 없다고 나와 있습니다. 저장소에는 계획 중인 Pro 라이선스 언급이 있지만, 이 페이지를 작성할 때 문서화된 유료 요금제는 없었습니다.
+- 네. 모델을 내려받은 뒤에는 채팅, 문서 RAG, 음성을 오프라인으로 쓸 수 있습니다. 모델·플러그인 다운로드, 앱 업데이트, 선택적 웹 검색(검색어는 DuckDuckGo로 전송)에는 연결이 필요합니다.
+- ToolNeuron은 무료 오픈소스이며 RAG, 음성, 로컬 API 서버, 플러그인을 함께 제공합니다. [Layla](/ko/power-local-llm/layla-review)는 19.99달러의 유료 폐쇄형 Android·iOS 앱으로, 페르소나·롤플레이 중심이며 선택적 클라우드 모드가 있습니다. [RikkaHub](/ko/power-local-llm/rikkahub-review)는 클라우드나 자체 호스팅 API용 무료 오픈소스 안드로이드 클라이언트로, 휴대폰에서 직접 모델을 실행하지 않습니다.
+- ToolNeuron은 안전하게 쓸 수 있습니까?
+- 소스 코드가 공개되어 있고 저장 데이터는 Android Keystore로 암호화되며, 개발자는 플레이 데이터 보안 항목에서 데이터를 수집하거나 공유하지 않는다고 신고했습니다. PromptQuorum은 코드를 감사하거나 앱을 테스트하지 않았습니다.
+- ToolNeuron APK는 어디에서 내려받습니까?
+- [GitHub Releases](https://github.com/Siddhesh2377/ToolNeuron/releases)(v3.0의 app-release.apk, 약 79 MB) 또는 [구글 플레이](https://play.google.com/store/apps/details?id=com.dark.tool_neuron)에서 받을 수 있습니다. 제3자 APK 미러보다 이 두 곳을 이용하세요.
+- 구글 플레이 설명에 Android 8.0과 Apache 2.0이 나오는 이유는 무엇입니까?
+- 페이지 문구가 이전 버전을 설명하는 것으로 보입니다. 저장소의 라이선스 파일은 MIT이며, v3.0은 안드로이드 12(API 31) 이상이 필요합니다.
+- ToolNeuron을 업데이트하면 채팅이 삭제됩니까?
+- 삭제될 수 있습니다. 플레이 릴리스 노트에 따르면 보안 마이그레이션으로 인해 새 버전으로 업데이트하면 이전 데이터와 채팅이 모두 삭제됩니다. 필요한 내용은 먼저 저장하세요.
+- ToolNeuron은 아직 유지보수되고 있습니까?
+- 저장소는 2026년 11월 26일에 마지막으로 업데이트되었습니다. 최신 태그 릴리스는 2026년 5월 16일의 v3.0입니다.
+- 단순 채팅 이상을 갖춘 무료·오픈소스·프라이버시 중심 앱을 원하는 안드로이드 사용자라면 시도해 볼 만합니다. 아이폰 앱, 더 단순한 단일 목적 클라이언트, 또는 더 확립된 실적을 원하는 독자는 대신 [Layla](/ko/power-local-llm/layla-review)나 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)를 고려해야 합니다.
+- [ToolNeuron GitHub 저장소](https://github.com/Siddhesh2377/ToolNeuron) — README, 라이선스, 보안 문서, 소스 코드.
+- [ToolNeuron v3.0 릴리스 노트](https://github.com/Siddhesh2377/ToolNeuron/releases/tag/v3.0) — 기능, 안드로이드 12 요구 사항, 알려진 문제.
+- [RikkaHub 리뷰](/ko/power-local-llm/rikkahub-review) — 클라우드·자체 호스팅 AI API용 무료 오픈소스 안드로이드 클라이언트.
+- [Maid 리뷰](/ko/power-local-llm/maid-review) — 로컬 GGUF 모델과 원격 API를 지원하는 무료 오픈소스 안드로이드 채팅 앱.
+- [PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review) — iOS와 안드로이드용 무료 오픈소스 로컬 AI 앱.
