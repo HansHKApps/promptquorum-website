@@ -1,0 +1,375 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- **DiffusionBee is a free, open-source, macOS-only desktop app that packages Stable Diffusion behind a one-click `.dmg` installer and a point-and-click interface — no Python, terminal, or node editor required.** The app is [AGPL-3.0](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob
+-  stars and 727 forks. According to diffusionbee.com, it runs offline once a model is downloaded, ships separate builds for Apple Silicon and Intel Macs, and offers text-to-image, image-to-image, inpainting/generative fill, upscaling, and a canvas mode — at the cost of no official Windows build (a wa
+- Repository: divamgupta/diffusionbee-stable-diffusion-ui, created September 2022, 
+- + stars and 727 forks (GitHub API)
+- Latest tagged GitHub release: 2.5.3 (August 14, 2024); last upstream update (repository push): October 30, 2024. The official download page links build 2.5.1
+- Per diffusionbee.com, generation runs offline on your own Mac once a model is downloaded — no account or internet connection needed for image generation itself
+- + GitHub stars and 727 forks, repository created September 2022 by [Divam Gupta](https://github.com/divamgupta)
+- Per diffusionbee.com, generation runs offline on your Mac once a model is downloaded
+- Latest tagged GitHub release is 2.5.3 (August 14, 2024); last upstream update October 30, 2024; the download page serves 2.5.1 builds
+- Video tools and Illusion Generator: the official site also lists tools for animations and videos and for illusion images
+- Verified against [diffusionbee.com](https://diffusionbee.com) and the GitHub repository's [license file](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE). This review did not find any paid DiffusionBee tier, cloud add-on, or in-app purchase to report.
+- macOS — Apple Silicon, 2.5.3 (GitHub release)
+- [DiffusionBee_MPS_arm64-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_arm64-2.5.3.dmg)
+- macOS — Intel, 2.5.3 (GitHub release)
+- [DiffusionBee_MPS_Intel-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_Intel-2.5.3.dmg)
+- diffusionbee.com's download page links build 2.5.1, while GitHub's [Releases page](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases) has the newer 2.5.3 (August 14, 2024) with .dmg files for both Mac architectures. The 2.5.3 release notes list Flux.1 support (Apple Silicon, ma
+- **DiffusionBee runs on macOS only.** The official site lists macOS 13.1 or later as the minimum system version, with Apple Silicon (M1, M2, M3, and newer) recommended for speed and Intel Macs supported but noticeably slower without dedicated graphics. The project's [README](https://github.com/divamg
+- You want a large ecosystem of community extensions and custom scripts — [AUTOMATIC1111](/power-local-llm/automatic1111-review) is built around community extensions
+- You need an app that is updated often — the latest GitHub release dates from August 2024, so check support for the model you want before relying on it
+- DiffusionBee is the narrowest of the four: macOS only, with a fixed set of built-in tools and no Python setup. ComfyUI also has a [desktop installer](https://www.comfy.org/download), and ComfyUI, Fooocus and AUTOMATIC1111 all run on Windows and Linux, which DiffusionBee does not.
+- The divamgupta/diffusionbee-stable-diffusion-ui GitHub repository has more than 
+-  stars and 727 forks (GitHub API).
+- The repository is not archived, but it has been quiet: the latest tagged GitHub release is 2.5.3 from August 14, 2024, and the last upstream update (repository push) was on October 30, 2024. Check the repository before you rely on DiffusionBee for ongoing work.
+- DiffusionBee is a packaged macOS app with a fixed set of tools. ComfyUI adds a node-graph workflow editor and also offers a desktop installer; AUTOMATIC1111 and Fooocus are web interfaces you run locally. Unlike DiffusionBee, all three also run on Windows and Linux in addition to Mac.
+- DiffusionBee is a free, open-source Mac app that creates images with Stable Diffusion on your own computer. You install a .dmg file, type a prompt and get a picture, without setting up Python or using the terminal.
+- Where do I download DiffusionBee, and what is the latest version?
+- Download it from [diffusionbee.com/download](https://diffusionbee.com/download) or from [GitHub Releases](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases). The newest tagged release is 2.5.3 (August 14, 2024); the official download page links the older 2.5.1 build.
+- Is DiffusionBee safe to use?
+- The source code is public under AGPL-3.0, and the vendor says prompts, models and images never leave your device. PromptQuorum has not audited the code or the network traffic. Download only from diffusionbee.com or the GitHub releases. The [documentation](https://github.com/divamgupta/diffusionbee-s
+- Why does DiffusionBee say I need to update it to use a model?
+- Flux.1 support arrived in [release 2.5.3](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3), for Apple Silicon on macOS 13 or later, while the official download page links 2.5.1. Installing 2.5.3 from GitHub is the step to try; PromptQuorum has not tested whether it 
+- How do I add a model or uninstall DiffusionBee?
+- According to the [project documentation](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md), written for version 1.5.1, you import a downloaded .ckpt model file through Settings with \"add new model\". To uninstall, move DiffusionBee.app to the Trash an
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md
+- DiffusionBee documentation
+- Custom models, image sharing and uninstall steps (written for version 1.5.1).
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3
+- DiffusionBee 2.5.3 release notes
+- Flux.1 support, textual inversion embeddings, NSFW blocking.
+- https://www.comfy.org/download
+- Desktop installer for ComfyUI.
+- [AUTOMATIC1111 Review: Stable Diffusion WebUI Explained](/power-local-llm/automatic1111-review) — the tool built around community extensions for readers who outgrow DiffusionBee\'s built-in feature set.
+- [DiffusionBear Review](/power-local-llm/diffusionbear-review) — a separate app with a similar name, compared with DiffusionBee there.
+- **DiffusionBee ist eine kostenlose, quelloffene, ausschließlich für macOS verfügbare Desktop-App, die Stable Diffusion hinter einem `.dmg`-Installer per Klick und einer point-and-click-Oberfläche verpackt — ohne Python, Terminal oder Node-Editor.** Die App steht unter [AGPL-3.0](https://github.com/d
+-  Stars. Laut diffusionbee.com läuft sie offline, sobald ein Modell heruntergeladen ist, bietet separate Builds für Apple Silicon und Intel-Macs sowie Text-zu-Bild, Bild-zu-Bild, Inpainting/Generative Fill, Upscaling und einen Canvas-Modus — auf Kosten eines fehlenden offiziellen Windows-Builds (nur 
+- Repository: divamgupta/diffusionbee-stable-diffusion-ui, erstellt im September 2022, 
+- + Stars und 727 Forks (GitHub API)
+- Letztes getaggtes GitHub-Release: 2.5.3 (14. August 2024); letzte Aktualisierung im Repository (Push): 30. Oktober 2024. Die offizielle Download-Seite verlinkt Build 2.5.1
+- Laut diffusionbee.com läuft die Generierung offline auf dem eigenen Mac, sobald ein Modell heruntergeladen ist — kein Konto oder Internetzugang für die Bildgenerierung selbst nötig
+- + GitHub-Stars und 727 Forks, Repository im September 2022 von [Divam Gupta](https://github.com/divamgupta) erstellt
+- Laut diffusionbee.com läuft die Generierung offline auf dem Mac, sobald ein Modell heruntergeladen ist
+- Letztes getaggtes GitHub-Release ist 2.5.3 (14. August 2024); letzte Aktualisierung am 30. Oktober 2024; die Download-Seite liefert 2.5.1-Builds
+- Video-Tools und Illusion Generator: Die offizielle Seite nennt außerdem Werkzeuge für Animationen und Videos sowie für Illusionsbilder
+- Verifiziert anhand von [diffusionbee.com](https://diffusionbee.com) und der [Lizenzdatei](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE) des GitHub-Repositorys. Diese Bewertung fand keine kostenpflichtige DiffusionBee-Stufe, kein Cloud-Add-on und keinen In-App-Ka
+- macOS — Apple Silicon, 2.5.3 (GitHub-Release)
+- [DiffusionBee_MPS_arm64-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_arm64-2.5.3.dmg)
+- macOS — Intel, 2.5.3 (GitHub-Release)
+- [DiffusionBee_MPS_Intel-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_Intel-2.5.3.dmg)
+- Die Download-Seite von diffusionbee.com verlinkt Build 2.5.1, während die [Releases-Seite](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases) auf GitHub die neuere Version 2.5.3 (14. August 2024) mit .dmg-Dateien für beide Mac-Architekturen enthält. Die Release Notes zu 2.5.3 n
+- **DiffusionBee läuft ausschließlich unter macOS.** Die offizielle Seite nennt macOS 13.1 oder neuer als Mindestversion, wobei Apple Silicon (M1, M2, M3 und neuer) für Geschwindigkeit empfohlen wird und Intel-Macs unterstützt, aber ohne dedizierte Grafik spürbar langsamer sind. Die [README](https://g
+- Sie ein großes Ökosystem an Community-Erweiterungen und eigenen Skripten wünschen — [AUTOMATIC1111](/de/power-local-llm/automatic1111-review) ist auf Community-Erweiterungen ausgelegt
+- Sie eine häufig aktualisierte App benötigen — das letzte GitHub-Release stammt von August 2024; prüfen Sie vorher, ob Ihr Wunschmodell unterstützt wird
+- DiffusionBee ist das engste der vier Tools: nur macOS, mit festen eingebauten Werkzeugen und ohne Python-Setup. Auch ComfyUI hat einen [Desktop-Installer](https://www.comfy.org/download), und ComfyUI, Fooocus und AUTOMATIC1111 laufen alle unter Windows und Linux, DiffusionBee nicht.
+- Das GitHub-Repository divamgupta/diffusionbee-stable-diffusion-ui hat mehr als 
+-  Stars und 727 Forks (GitHub API).
+- Das Repository ist nicht archiviert, aber ruhig geworden: Das letzte getaggte GitHub-Release ist 2.5.3 vom 14. August 2024, die letzte Aktualisierung (Push) erfolgte am 30. Oktober 2024. Prüfen Sie das Repository, bevor Sie sich dauerhaft auf DiffusionBee verlassen.
+- DiffusionBee ist eine verpackte macOS-App mit festem Werkzeugumfang. ComfyUI bringt einen Node-Graph-Workflow-Editor mit und bietet ebenfalls einen Desktop-Installer; AUTOMATIC1111 und Fooocus sind Weboberflächen, die Sie lokal ausführen. Anders als DiffusionBee laufen alle drei neben Mac auch unter
+- DiffusionBee ist eine kostenlose, quelloffene Mac-App, die mit Stable Diffusion Bilder auf Ihrem eigenen Rechner erzeugt. Sie installieren eine .dmg-Datei, geben einen Prompt ein und erhalten ein Bild, ohne Python einzurichten oder das Terminal zu nutzen.
+- Wo lade ich DiffusionBee herunter, und was ist die neueste Version?
+- Auf [diffusionbee.com/download](https://diffusionbee.com/download) oder unter [GitHub Releases](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases). Das neueste getaggte Release ist 2.5.3 (14. August 2024); die offizielle Download-Seite verlinkt den älteren Build 2.5.1.
+- Der Quellcode ist unter AGPL-3.0 öffentlich, und laut Anbieter verlassen Prompts, Modelle und Bilder Ihr Gerät nicht. PromptQuorum hat weder den Code noch den Netzwerkverkehr geprüft. Laden Sie nur von diffusionbee.com oder aus den GitHub-Releases. Laut der [Dokumentation](https://github.com/divamgu
+- Warum verlangt DiffusionBee ein Update, um ein Modell zu nutzen?
+- Die Flux.1-Unterstützung kam mit [Release 2.5.3](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3), für Apple Silicon ab macOS 13, während die offizielle Download-Seite 2.5.1 verlinkt. Die Installation von 2.5.3 aus GitHub ist der naheliegende Schritt; PromptQuorum h
+- Wie füge ich ein Modell hinzu oder deinstalliere DiffusionBee?
+- Laut der [Projektdokumentation](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md), geschrieben für Version 1.5.1, importieren Sie eine heruntergeladene .ckpt-Modelldatei in den Einstellungen über „add new model“. Zum Deinstallieren legen Sie DiffusionB
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md
+- DiffusionBee Dokumentation
+- Eigene Modelle, Bilder teilen und Deinstallation (für Version 1.5.1 geschrieben).
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3
+- DiffusionBee 2.5.3 Release Notes
+- Flux.1-Unterstützung, Textual-Inversion-Embeddings, NSFW-Blockierung.
+- https://www.comfy.org/download
+- Desktop-Installer für ComfyUI.
+- [AUTOMATIC1111 Review: Stable Diffusion WebUI erklärt](/de/power-local-llm/automatic1111-review) — das auf Community-Erweiterungen ausgelegte Tool für alle, die DiffusionBees eingebaute Funktionen übersteigen.
+- [DiffusionBear Review](/de/power-local-llm/diffusionbear-review) — eine eigenständige App mit ähnlichem Namen, dort mit DiffusionBee verglichen.
+- **DiffusionBee est une application de bureau gratuite, open source, exclusivement macOS, qui intègre Stable Diffusion derrière un installeur `.dmg` en un clic et une interface pointer-cliquer — sans Python, terminal ni éditeur de nœuds.** L'application est sous licence [AGPL-3.0](https://github.com/
+-  étoiles. Selon diffusionbee.com, elle fonctionne hors ligne une fois un modèle téléchargé, propose des builds séparés pour Apple Silicon et Mac Intel, et offre texte-vers-image, image-vers-image, inpainting/generative fill, upscaling et un mode canvas — au prix d'une absence de build Windows offici
+- Dépôt : divamgupta/diffusionbee-stable-diffusion-ui, créé en septembre 2022, plus de 
+-  étoiles et 727 forks (API GitHub)
+- Dernière release taguée sur GitHub : 2.5.3 (14 août 2024) ; dernière mise à jour du dépôt (push) : 30 octobre 2024. La page de téléchargement officielle propose la version 2.5.1
+- Selon diffusionbee.com, la génération fonctionne hors ligne sur votre Mac une fois un modèle téléchargé — aucun compte ni connexion internet requis pour la génération d'images elle-même
+-  étoiles GitHub et 727 forks, dépôt créé en septembre 2022 par [Divam Gupta](https://github.com/divamgupta)
+- Selon diffusionbee.com, la génération fonctionne hors ligne sur votre Mac une fois un modèle téléchargé
+- La dernière release GitHub taguée est 2.5.3 (14 août 2024) ; dernière mise à jour le 30 octobre 2024 ; la page de téléchargement fournit les builds 2.5.1
+- Outils vidéo et Illusion Generator : le site officiel cite aussi des outils pour animations et vidéos et pour les images d\'illusion
+- Vérifié sur [diffusionbee.com](https://diffusionbee.com) et le [fichier de licence](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE) du dépôt GitHub. Cette évaluation n'a trouvé aucune offre DiffusionBee payante, module cloud ou achat intégré.
+- macOS — Apple Silicon, 2.5.3 (release GitHub)
+- [DiffusionBee_MPS_arm64-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_arm64-2.5.3.dmg)
+- macOS — Intel, 2.5.3 (release GitHub)
+- [DiffusionBee_MPS_Intel-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_Intel-2.5.3.dmg)
+- La page de téléchargement de diffusionbee.com pointe vers la version 2.5.1, alors que la [page Releases](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases) de GitHub propose la 2.5.3 (14 août 2024), plus récente, avec des fichiers .dmg pour les deux architectures Mac. Les notes
+- **DiffusionBee fonctionne uniquement sous macOS.** Le site officiel indique macOS 13.1 ou ultérieur comme version système minimale, Apple Silicon (M1, M2, M3 et plus récent) étant recommandé pour la rapidité, tandis que les Mac Intel sont pris en charge mais nettement plus lents sans carte graphique
+- Vous voulez un large écosystème d'extensions communautaires et de scripts personnalisés — [AUTOMATIC1111](/fr/power-local-llm/automatic1111-review) est conçu autour des extensions communautaires
+- Vous voulez une application mise à jour souvent — la dernière release GitHub date d\'août 2024 ; vérifiez d\'abord que le modèle voulu est pris en charge
+- Extensions communautaires
+- DiffusionBee est le plus restreint des quatre : macOS uniquement, outils intégrés fixes et aucune installation Python. ComfyUI dispose aussi d'un [installeur de bureau](https://www.comfy.org/download), et ComfyUI, Fooocus et AUTOMATIC1111 fonctionnent tous sous Windows et Linux, pas DiffusionBee.
+- Le dépôt GitHub divamgupta/diffusionbee-stable-diffusion-ui compte plus de 
+-  étoiles et 727 forks, vérifié via l'API GitHub.
+- Le dépôt n'est pas archivé, mais il est peu actif : la dernière release GitHub taguée est la 2.5.3 du 14 août 2024, et la dernière mise à jour (push) date du 30 octobre 2024. Vérifiez le dépôt avant de compter durablement sur DiffusionBee.
+- DiffusionBee est une application macOS packagée avec un ensemble d'outils fixe. ComfyUI ajoute un éditeur de workflows à nœuds et propose aussi un installeur de bureau ; AUTOMATIC1111 et Fooocus sont des interfaces web à exécuter en local. Contrairement à DiffusionBee, les trois fonctionnent aussi s
+- Qu'est-ce que DiffusionBee ?
+- DiffusionBee est une application Mac gratuite et open source qui crée des images avec Stable Diffusion sur votre propre ordinateur. Vous installez un fichier .dmg, saisissez un prompt et obtenez une image, sans configurer Python ni utiliser le terminal.
+- Où télécharger DiffusionBee et quelle est la dernière version ?
+- Sur [diffusionbee.com/download](https://diffusionbee.com/download) ou dans les [releases GitHub](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases). La release taguée la plus récente est la 2.5.3 (14 août 2024) ; la page officielle propose encore la version 2.5.1.
+- DiffusionBee est-il sûr ?
+- Le code source est public sous AGPL-3.0, et l'éditeur affirme que prompts, modèles et images ne quittent jamais votre appareil. PromptQuorum n'a audité ni le code ni le trafic réseau. Téléchargez uniquement depuis diffusionbee.com ou les releases GitHub. Selon la [documentation](https://github.com/d
+- Pourquoi DiffusionBee demande-t-il une mise à jour pour utiliser un modèle ?
+- La prise en charge de Flux.1 est arrivée avec la [release 2.5.3](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3), pour Apple Silicon sous macOS 13 ou ultérieur, alors que la page officielle propose la 2.5.1. Installer la 2.5.3 depuis GitHub est la piste à essayer ;
+- Comment ajouter un modèle ou désinstaller DiffusionBee ?
+- D'après la [documentation du projet](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md), rédigée pour la version 1.5.1, vous importez un fichier de modèle .ckpt via les réglages, avec « add new model ». Pour désinstaller, placez DiffusionBee.app dans la
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md
+- Documentation DiffusionBee
+- Modèles personnalisés, partage d\'images et désinstallation (rédigée pour la version 1.5.1).
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3
+- Notes de version DiffusionBee 2.5.3
+- Prise en charge de Flux.1, textual inversion, blocage NSFW.
+- https://www.comfy.org/download
+- Installeur de bureau pour ComfyUI.
+- [AUTOMATIC1111 Review : Stable Diffusion WebUI expliqué](/fr/power-local-llm/automatic1111-review) — l'outil conçu autour des extensions communautaires pour ceux qui dépassent les fonctionnalités intégrées de DiffusionBee.
+- [Test de DiffusionBear](/fr/power-local-llm/diffusionbear-review) — une application distincte au nom proche, comparée à DiffusionBee.
+- **DiffusionBeeは、Stable Diffusionをワンクリックの`.dmg`インストーラーとポイント&クリックのインターフェースにパッケージ化した、無料・オープンソース・macOS専用のデスクトップアプリです** — Python、ターミナル、ノードエディタは一切不要です。このアプリは[AGPL-3.0](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE)ライセンスで、[Divam Gupta](https://github.com/divamgupta)氏によっ
+- を超えるスターを獲得しています。diffusionbee.comによると、モデルをダウンロードすればオフラインで動作し、Apple SiliconとIntel Mac向けに別々のビルドを提供し、text-to-image、image-to-image、インペインティング/ジェネレーティブフィル、アップスケーリング、キャンバスモードを備えています — 一方で公式Windowsビルドは存在せず(ウェイトリストのみ)、[ComfyUI](/ja/power-local-llm/comfyui-review)、[Fooocus](/ja/power-local-llm/fooocus-review)、
+- リポジトリ: divamgupta/diffusionbee-stable-diffusion-ui、2022年9月作成、
+- 超のスター・727フォーク(GitHub API)
+- 最新のタグ付きGitHubリリース: 2.5.3(2024年8月14日)。リポジトリの最終更新(push)は2024年10月30日。公式ダウンロードページは2.5.1ビルドを配布
+- diffusionbee.comによると、モデルをダウンロードすれば自分のMac上でオフライン生成が可能 — 画像生成自体にはアカウントやインターネット接続は不要
+- 超、フォーク727。リポジトリは2022年9月に[Divam Gupta](https://github.com/divamgupta)氏が作成
+- diffusionbee.comによると、モデルをダウンロードすれば生成はMac上でオフライン動作
+- 最新のタグ付きGitHubリリースは2.5.3(2024年8月14日)、最終更新は2024年10月30日。ダウンロードページは2.5.1ビルドを配布
+- 動画ツールとIllusion Generator: 公式サイトにはアニメーション・動画の生成ツールや錯視画像のツールも掲載されています
+- [diffusionbee.com](https://diffusionbee.com)およびGitHubリポジトリの[ライセンスファイル](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE)に基づき確認済み。本レビューでは、有料のDiffusionBeeプラン、クラウドアドオン、アプリ内課金は見つかりませんでした。
+- macOS — Apple Silicon、2.5.3(GitHubリリース)
+- [DiffusionBee_MPS_arm64-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_arm64-2.5.3.dmg)
+- macOS — Intel、2.5.3(GitHubリリース)
+- [DiffusionBee_MPS_Intel-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_Intel-2.5.3.dmg)
+- diffusionbee.comのダウンロードページは2.5.1ビルドにリンクしていますが、GitHubの[Releasesページ](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases)にはより新しい2.5.3(2024年8月14日)があり、両方のMacアーキテクチャ向け.dmgファイルがあります。2.5.3のリリースノートには、Flux.1対応(Apple Silicon、macOS 13以降)、外部テキストインバージョン埋め込み、NSFW画像のブロック機能が挙げられています。インストール後にアプリ内
+- **DiffusionBeeはmacOS専用です。** 公式サイトでは最低システムバージョンとしてmacOS 13.1以降が挙げられており、速度の面ではApple Silicon(M1、M2、M3以降)が推奨され、Intel Macはサポートされているものの、専用グラフィックがない場合は明らかに遅くなります。プロジェクトの[README](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui#readme)にはより低い最小要件(IntelはmacOS 12.3.1、M1/M2は11.0)が書かれていますが、現行の配布版では
+- コミュニティによる拡張機能やカスタムスクリプトの豊富なエコシステムが欲しい — [AUTOMATIC1111](/ja/power-local-llm/automatic1111-review)はコミュニティ拡張機能を中心に作られている
+- 頻繁に更新されるアプリを求めている — 最新のGitHubリリースは2024年8月のものなので、使いたいモデルに対応するか事前に確認すること
+- DiffusionBeeは4つの中で対象が最も限定されています。macOS専用で、内蔵ツールは固定、Pythonの準備は不要です。ComfyUIにも[デスクトップインストーラー](https://www.comfy.org/download)があり、ComfyUI・Fooocus・AUTOMATIC1111はいずれもWindowsとLinuxで動作しますが、DiffusionBeeは対応していません。
+- divamgupta/diffusionbee-stable-diffusion-ui GitHubリポジトリは、
+- を超えるスターと727のフォークを持っています(GitHub API)。
+- リポジトリはアーカイブされていませんが、動きは少ない状態です。最新のタグ付きリリースは2024年8月14日の2.5.3で、最後の更新(push)は2024年10月30日です。継続的に使う前にGitHubリポジトリを確認してください。
+- DiffusionBeeは機能が固定されたパッケージ型のmacOSアプリです。ComfyUIはノードグラフのワークフローエディタを備え、デスクトップインストーラーも提供しています。AUTOMATIC1111とFooocusはローカルで動かすWeb UIです。DiffusionBeeと違い、3つともMacに加えてWindowsとLinuxでも動作します。
+- DiffusionBeeは、Stable Diffusionを使って自分のMac上で画像を生成する、無料のオープンソースアプリです。.dmgファイルをインストールしてプロンプトを入力するだけで画像が作れ、Pythonの設定やターミナル操作は不要です。
+- DiffusionBeeはどこでダウンロードでき、最新版はどれですか?
+- [diffusionbee.com/download](https://diffusionbee.com/download)または[GitHub Releases](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases)から入手できます。最新のタグ付きリリースは2.5.3(2024年8月14日)ですが、公式ダウンロードページは旧版の2.5.1ビルドにリンクしています。
+- ソースコードはAGPL-3.0で公開されており、開発元はプロンプト・モデル・画像が端末外に出ないと説明しています。PromptQuorumはコードも通信内容も監査していません。diffusionbee.comかGitHubのリリースからのみ入手してください。[ドキュメント](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md)(バージョン1.5.1向け)によると、画像の共有機能は画像とプロンプトをarthub.aiへアップロードし、アカウントが必要です。
+- モデルを使うのに「アップデートが必要」と表示されるのはなぜですか?
+- Flux.1への対応は[リリース2.5.3](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3)で追加され(Apple Silicon、macOS 13以降)、公式ダウンロードページは2.5.1にリンクしています。GitHubから2.5.3をインストールするのが試すべき手順ですが、表示が消えるかどうかPromptQuorumはテストしていません。[FLUX.1 schnell](https://huggingface.co/black-forest-labs/FLUX.1-schn
+- モデルの追加やDiffusionBeeのアンインストール方法は?
+- バージョン1.5.1向けの[プロジェクトのドキュメント](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md)によると、ダウンロードした.ckptモデルファイルは設定の「add new model」から読み込みます。アンインストールするには、DiffusionBee.appをゴミ箱に移し、ホームフォルダの隠しフォルダ.diffusionbeeを削除します。このフォルダには生成画像も入っています。
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md
+- カスタムモデル、画像共有、アンインストール手順(バージョン1.5.1向け)。
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3
+- DiffusionBee 2.5.3リリースノート
+- Flux.1対応、テキストインバージョン、NSFWブロック。
+- https://www.comfy.org/download
+- [AUTOMATIC1111レビュー: Stable Diffusion WebUIを解説](/ja/power-local-llm/automatic1111-review) — DiffusionBeeの内蔵機能セットでは物足りなくなった読者向けの、コミュニティ拡張機能を中心としたツール。
+- [DiffusionBearレビュー](/ja/power-local-llm/diffusionbear-review) — 名前の似た別のアプリで、DiffusionBeeと比較しています。
+- **DiffusionBee是一款免费、开源、仅支持macOS的桌面应用,将Stable Diffusion打包在一键式`.dmg`安装包和点选式界面之后——无需Python、终端或节点编辑器。** 该应用采用[AGPL-3.0](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE)许可证,由[Divam Gupta](https://github.com/divamgupta)开发,其GitHub仓库([divamgupta/diffusionbee-stable-diffusi
+- 颗星。据 diffusionbee.com,下载模型后即可离线运行,分别为Apple Silicon和Intel Mac提供独立构建,并提供文生图、图生图、局部重绘/生成式填充、放大和画布模式——代价是没有官方Windows版本(仅有候补名单),且控制精细度不如[ComfyUI](/zh/power-local-llm/comfyui-review)、[Fooocus](/zh/power-local-llm/fooocus-review)或[AUTOMATIC1111](/zh/power-local-llm/automatic1111-review)。
+- 仓库:divamgupta/diffusionbee-stable-diffusion-ui,创建于2022年9月,拥有超过
+- 最新的 GitHub 标记版本:2.5.3(2024年8月14日);仓库最后一次更新(推送)为2024年10月30日。官方下载页面提供的是2.5.1版本
+- 据 diffusionbee.com,模型下载完成后,生成过程在你自己的 Mac 上离线运行——图像生成本身无需账户或联网
+- 颗GitHub星标和727次分叉,仓库由[Divam Gupta](https://github.com/divamgupta)于2022年9月创建
+- 据 diffusionbee.com,模型下载完成后,生成在 Mac 上离线进行
+- 最新的 GitHub 标记版本是2.5.3(2024年8月14日);最后更新于2024年10月30日;下载页面提供2.5.1版本
+- 视频工具与 Illusion Generator:官网还列出了生成动画、视频的工具以及错觉图像工具
+- 已根据[diffusionbee.com](https://diffusionbee.com)和GitHub仓库的[许可证文件](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE)核实。本文未发现任何付费的DiffusionBee套餐、云端附加服务或应用内购买项目。
+- macOS — Apple Silicon,2.5.3(GitHub 发布版)
+- [DiffusionBee_MPS_arm64-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_arm64-2.5.3.dmg)
+- macOS — Intel,2.5.3(GitHub 发布版)
+- [DiffusionBee_MPS_Intel-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_Intel-2.5.3.dmg)
+- diffusionbee.com 的下载页面链接的是2.5.1版本,而 GitHub 的[发布页面](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases)提供更新的2.5.3(2024年8月14日),包含两种 Mac 架构的 .dmg 文件。2.5.3 的发布说明列出了 Flux.1 支持(Apple Silicon,macOS 13 或更高版本)、外部 textual inversion 嵌入,以及屏蔽 NSFW 图像的选项。安装后请核对应用中显示的版本号。
+- **DiffusionBee仅支持macOS。** 官网列出的最低系统版本为macOS 13.1或更高,推荐使用Apple Silicon(M1、M2、M3及更新型号)以获得更快速度,Intel Mac虽受支持,但在没有独立显卡的情况下速度明显较慢。项目的 [README](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui#readme) 列出的最低版本更低(Intel 为 macOS 12.3.1,M1/M2 为 11.0),但对于当前下载版本,请以 13.1 为准。
+- 你想要丰富的社区扩展和自定义脚本生态——[AUTOMATIC1111](/zh/power-local-llm/automatic1111-review)以社区扩展为核心
+- 你需要一款经常更新的应用——最新的 GitHub 版本发布于2024年8月,使用前请确认它支持你想用的模型
+- DiffusionBee 是四者中范围最窄的:仅支持 macOS,内置工具固定,无需配置 Python。ComfyUI 也有[桌面安装程序](https://www.comfy.org/download),并且 ComfyUI、Fooocus 和 AUTOMATIC1111 都能在 Windows 和 Linux 上运行,DiffusionBee 则不能。
+- 据 GitHub API 数据,divamgupta/diffusionbee-stable-diffusion-ui这个GitHub仓库拥有超过
+- 该仓库没有归档,但更新很少:最新的 GitHub 标记版本是2024年8月14日发布的2.5.3,最后一次更新(推送)在2024年10月30日。长期依赖 DiffusionBee 之前,请先查看仓库。
+- DiffusionBee 是一款功能固定的 macOS 打包应用。ComfyUI 提供节点图工作流编辑器,也有桌面安装程序;AUTOMATIC1111 和 Fooocus 是在本地运行的网页界面。与 DiffusionBee 不同,这三者除 Mac 外还支持 Windows 和 Linux。
+- DiffusionBee 是一款免费开源的 Mac 应用,用 Stable Diffusion 在你自己的电脑上生成图像。安装 .dmg 文件、输入提示词即可出图,无需配置 Python 或使用终端。
+- 在哪里下载 DiffusionBee?最新版本是哪个?
+- 可从 [diffusionbee.com/download](https://diffusionbee.com/download) 或 [GitHub 发布页面](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases)下载。最新的标记版本是2.5.3(2024年8月14日),而官方下载页面链接的是较旧的2.5.1版本。
+- 源代码以 AGPL-3.0 公开,开发方称提示词、模型和图像不会离开你的设备。PromptQuorum 未审计其代码或网络流量。请只从 diffusionbee.com 或 GitHub 发布页面下载。据[项目文档](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md)(针对 1.5.1 版本编写),分享图像会将图像连同提示词上传到 arthub.ai,并需要注册账号。
+- 为什么 DiffusionBee 提示需要更新才能使用某个模型?
+- Flux.1 支持是在 [2.5.3 版本](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3)中加入的(Apple Silicon,macOS 13 或更高版本),而官方下载页面链接的是2.5.1。可以尝试从 GitHub 安装2.5.3;PromptQuorum 尚未测试这样能否消除该提示。[FLUX.1 schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) 采用 Apache-2.0 许可证,[FL
+- 根据针对 1.5.1 版本编写的[项目文档](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md),可在设置中通过\"add new model\"导入下载好的 .ckpt 模型文件。卸载时,将 DiffusionBee.app 移到废纸篓,并删除个人目录中的隐藏文件夹 .diffusionbee,其中也保存着你生成的图像。
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md
+- 自定义模型、图像分享与卸载步骤(针对 1.5.1 版本)。
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3
+- Flux.1 支持、textual inversion、NSFW 屏蔽。
+- https://www.comfy.org/download
+- [AUTOMATIC1111评测:详解Stable Diffusion WebUI](/zh/power-local-llm/automatic1111-review) —— 面向那些超出DiffusionBee内置功能集需求的读者,以社区扩展为核心的工具。
+- [DiffusionBear 评测](/zh/power-local-llm/diffusionbear-review)——名称相近的另一款应用,文中与 DiffusionBee 做了比较。
+- **DiffusionBee es una aplicación de escritorio gratuita, de código abierto y exclusiva para macOS que empaqueta Stable Diffusion tras un instalador `.dmg` de un clic y una interfaz de apuntar y hacer clic, sin necesidad de Python, terminal ni editor de nodos.** La app tiene licencia [AGPL-3.0](https
+-  estrellas. Según diffusionbee.com, funciona sin conexión una vez descargado un modelo, ofrece builds independientes para Apple Silicon y Mac Intel, y cuenta con texto a imagen, imagen a imagen, inpainting/generative fill, escalado de imágenes y un modo lienzo, a costa de no tener build oficial para
+- Repositorio: divamgupta/diffusionbee-stable-diffusion-ui, creado en septiembre de 2022, más de 
+-  estrellas y 727 forks (API de GitHub)
+- Última release etiquetada en GitHub: 2.5.3 (14 de agosto de 2024); última actualización del repositorio (push): 30 de octubre de 2024. La página oficial de descarga ofrece la build 2.5.1
+- Según diffusionbee.com, la generación funciona sin conexión en tu Mac una vez descargado un modelo — no se necesita cuenta ni conexión a internet para la generación de imágenes en sí
+-  estrellas en GitHub y 727 forks, repositorio creado en septiembre de 2022 por [Divam Gupta](https://github.com/divamgupta)
+- Según diffusionbee.com, la generación funciona sin conexión en tu Mac una vez descargado un modelo
+- La última release etiquetada en GitHub es 2.5.3 (14 de agosto de 2024); última actualización el 30 de octubre de 2024; la página de descarga ofrece builds 2.5.1
+- Herramientas de vídeo e Illusion Generator: el sitio oficial también cita herramientas para animaciones y vídeos y para imágenes de ilusión
+- Verificado con [diffusionbee.com](https://diffusionbee.com) y el [archivo de licencia](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE) del repositorio de GitHub. Esta reseña no encontró ningún nivel de pago, complemento en la nube ni compra dentro de la app de Dif
+- macOS — Apple Silicon, 2.5.3 (release de GitHub)
+- [DiffusionBee_MPS_arm64-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_arm64-2.5.3.dmg)
+- macOS — Intel, 2.5.3 (release de GitHub)
+- [DiffusionBee_MPS_Intel-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_Intel-2.5.3.dmg)
+- La página de descarga de diffusionbee.com enlaza la build 2.5.1, mientras que la [página de Releases](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases) de GitHub tiene la versión más nueva, 2.5.3 (14 de agosto de 2024), con archivos .dmg para ambas arquitecturas de Mac. Las no
+- **DiffusionBee funciona solo en macOS.** El sitio oficial indica macOS 13.1 o posterior como versión mínima del sistema, recomendando Apple Silicon (M1, M2, M3 y más recientes) por velocidad, y admitiendo Mac Intel aunque notablemente más lentos sin gráficos dedicados. El [README](https://github.com
+- Quieres un amplio ecosistema de extensiones de la comunidad y scripts personalizados — [AUTOMATIC1111](/es/power-local-llm/automatic1111-review) está pensado en torno a las extensiones de la comunidad
+- Necesitas una app que se actualice a menudo — la última release de GitHub es de agosto de 2024, así que comprueba antes que admita el modelo que quieres
+- Extensiones de la comunidad
+- DiffusionBee es la más limitada de las cuatro: solo macOS, herramientas integradas fijas y sin configurar Python. ComfyUI también tiene un [instalador de escritorio](https://www.comfy.org/download), y ComfyUI, Fooocus y AUTOMATIC1111 funcionan en Windows y Linux, cosa que DiffusionBee no hace.
+- El repositorio de GitHub divamgupta/diffusionbee-stable-diffusion-ui tiene más de 
+-  estrellas y 727 forks, verificado mediante la API de GitHub.
+- El repositorio no está archivado, pero tiene poca actividad: la última release etiquetada en GitHub es la 2.5.3 del 14 de agosto de 2024 y la última actualización (push) fue el 30 de octubre de 2024. Revisa el repositorio antes de depender de DiffusionBee a largo plazo.
+- DiffusionBee es una app empaquetada para macOS con un conjunto fijo de herramientas. ComfyUI añade un editor de flujos con grafo de nodos y también ofrece un instalador de escritorio; AUTOMATIC1111 y Fooocus son interfaces web que ejecutas en local. A diferencia de DiffusionBee, los tres funcionan a
+- DiffusionBee es una app gratuita y de código abierto para Mac que crea imágenes con Stable Diffusion en tu propio ordenador. Instalas un archivo .dmg, escribes un prompt y obtienes una imagen, sin configurar Python ni usar la terminal.
+- ¿Dónde descargo DiffusionBee y cuál es la última versión?
+- En [diffusionbee.com/download](https://diffusionbee.com/download) o en [GitHub Releases](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases). La release etiquetada más reciente es la 2.5.3 (14 de agosto de 2024); la página oficial enlaza la build anterior, 2.5.1.
+- El código fuente es público bajo AGPL-3.0 y el proveedor afirma que los prompts, modelos e imágenes no salen de tu dispositivo. PromptQuorum no ha auditado el código ni el tráfico de red. Descárgalo solo desde diffusionbee.com o las releases de GitHub. Según la [documentación](https://github.com/div
+- ¿Por qué DiffusionBee pide actualizar para usar un modelo?
+- La compatibilidad con Flux.1 llegó en la [release 2.5.3](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3), para Apple Silicon con macOS 13 o posterior, mientras que la página oficial enlaza la 2.5.1. Instalar la 2.5.3 desde GitHub es el paso a probar; PromptQuorum n
+- ¿Cómo añado un modelo o desinstalo DiffusionBee?
+- Según la [documentación del proyecto](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md), escrita para la versión 1.5.1, importas un archivo de modelo .ckpt desde los ajustes con «add new model». Para desinstalar, mueve DiffusionBee.app a la papelera y 
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md
+- Documentación de DiffusionBee
+- Modelos propios, compartir imágenes y desinstalación (escrita para la versión 1.5.1).
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3
+- Notas de la versión DiffusionBee 2.5.3
+- Compatibilidad con Flux.1, textual inversion, bloqueo NSFW.
+- https://www.comfy.org/download
+- Instalador de escritorio de ComfyUI.
+- [Reseña de AUTOMATIC1111: Stable Diffusion WebUI explicado](/es/power-local-llm/automatic1111-review) — la herramienta pensada en torno a las extensiones para quienes se quedan cortos con las funciones integradas de DiffusionBee.
+- [Análisis de DiffusionBear](/es/power-local-llm/diffusionbear-review) — una app distinta con un nombre parecido, comparada allí con DiffusionBee.
+- **O DiffusionBee é um aplicativo de desktop gratuito, de código aberto e exclusivo para macOS que embala o Stable Diffusion atrás de um instalador `.dmg` de um clique e uma interface point-and-click — sem necessidade de Python, terminal ou editor de nós.** O app tem licença [AGPL-3.0](https://github
+-  estrelas. Segundo o diffusionbee.com, ele roda offline depois que um modelo é baixado, oferece builds separadas para Apple Silicon e Mac Intel, e conta com texto para imagem, imagem para imagem, inpainting/generative fill, upscaling de imagem e um modo canvas — ao custo de não ter build oficial par
+- Repositório: divamgupta/diffusionbee-stable-diffusion-ui, criado em setembro de 2022, com mais de 
+-  estrelas e 727 forks (API do GitHub)
+- Última release marcada no GitHub: 2.5.3 (14 de agosto de 2024); última atualização do repositório (push): 30 de outubro de 2024. A página oficial de download oferece a build 2.5.1
+- Segundo o diffusionbee.com, a geração roda offline no seu Mac depois que um modelo é baixado — não é necessária conta nem conexão à internet para a geração de imagens em si
+-  estrelas no GitHub e 727 forks, repositório criado em setembro de 2022 por [Divam Gupta](https://github.com/divamgupta)
+- Segundo o diffusionbee.com, a geração roda offline no Mac depois que um modelo é baixado
+- A última release marcada no GitHub é a 2.5.3 (14 de agosto de 2024); última atualização em 30 de outubro de 2024; a página de download entrega builds 2.5.1
+- Ferramentas de vídeo e Illusion Generator: o site oficial também lista ferramentas para animações e vídeos e para imagens de ilusão
+- Verificado com base no [diffusionbee.com](https://diffusionbee.com) e no [arquivo de licença](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE) do repositório do GitHub. Esta análise não encontrou nenhum plano pago, complemento em nuvem ou compra dentro do app do Di
+- macOS — Apple Silicon, 2.5.3 (release do GitHub)
+- [DiffusionBee_MPS_arm64-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_arm64-2.5.3.dmg)
+- macOS — Intel, 2.5.3 (release do GitHub)
+- [DiffusionBee_MPS_Intel-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_Intel-2.5.3.dmg)
+- A página de download do diffusionbee.com aponta para a build 2.5.1, enquanto a [página de Releases](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases) do GitHub tem a versão mais nova, 2.5.3 (14 de agosto de 2024), com arquivos .dmg para as duas arquiteturas de Mac. As notas da
+- **O DiffusionBee roda apenas no macOS.** O site oficial lista macOS 13.1 ou superior como versão mínima do sistema, com Apple Silicon (M1, M2, M3 e mais recentes) recomendado para velocidade, e Mac Intel suportado, porém visivelmente mais lento sem placa gráfica dedicada. O [README](https://github.c
+- Você quer um amplo ecossistema de extensões da comunidade e scripts personalizados — o [AUTOMATIC1111](/pt/power-local-llm/automatic1111-review) é voltado para extensões da comunidade
+- Você precisa de um app atualizado com frequência — a última release do GitHub é de agosto de 2024, então confira antes se ele suporta o modelo que você quer
+- O DiffusionBee é o mais restrito dos quatro: só macOS, ferramentas integradas fixas e sem configurar Python. O ComfyUI também tem um [instalador para desktop](https://www.comfy.org/download), e ComfyUI, Fooocus e AUTOMATIC1111 funcionam no Windows e no Linux, o que o DiffusionBee não faz.
+- O repositório do GitHub divamgupta/diffusionbee-stable-diffusion-ui tem mais de 
+-  estrelas e 727 forks, verificado via API do GitHub.
+- O repositório não está arquivado, mas anda parado: a última release marcada no GitHub é a 2.5.3, de 14 de agosto de 2024, e a última atualização (push) foi em 30 de outubro de 2024. Confira o repositório antes de depender do DiffusionBee no longo prazo.
+- O DiffusionBee é um app empacotado para macOS com um conjunto fixo de ferramentas. O ComfyUI traz um editor de fluxos em grafo de nós e também oferece um instalador para desktop; AUTOMATIC1111 e Fooocus são interfaces web que você roda localmente. Diferentemente do DiffusionBee, os três também funci
+- O DiffusionBee é um app gratuito e de código aberto para Mac que cria imagens com Stable Diffusion no seu próprio computador. Você instala um arquivo .dmg, digita um prompt e recebe uma imagem, sem configurar Python nem usar o terminal.
+- Onde baixo o DiffusionBee e qual é a versão mais recente?
+- Em [diffusionbee.com/download](https://diffusionbee.com/download) ou nas [releases do GitHub](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases). A release marcada mais recente é a 2.5.3 (14 de agosto de 2024); a página oficial ainda aponta para a build 2.5.1.
+- O código-fonte é público sob AGPL-3.0, e o fornecedor afirma que prompts, modelos e imagens não saem do seu dispositivo. A PromptQuorum não auditou o código nem o tráfego de rede. Baixe apenas do diffusionbee.com ou das releases do GitHub. Segundo a [documentação](https://github.com/divamgupta/diffu
+- Por que o DiffusionBee pede atualização para usar um modelo?
+- O suporte ao Flux.1 chegou na [release 2.5.3](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3), para Apple Silicon com macOS 13 ou superior, enquanto a página oficial aponta para a 2.5.1. Instalar a 2.5.3 pelo GitHub é o passo a tentar; a PromptQuorum não testou se 
+- Como adiciono um modelo ou desinstalo o DiffusionBee?
+- Segundo a [documentação do projeto](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md), escrita para a versão 1.5.1, você importa um arquivo de modelo .ckpt nas configurações, em \"add new model\". Para desinstalar, mova o DiffusionBee.app para o Lixo e
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md
+- Documentação do DiffusionBee
+- Modelos personalizados, compartilhamento de imagens e desinstalação (escrita para a versão 1.5.1).
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3
+- Notas da versão DiffusionBee 2.5.3
+- Suporte ao Flux.1, textual inversion, bloqueio NSFW.
+- https://www.comfy.org/download
+- Instalador para desktop do ComfyUI.
+- [AUTOMATIC1111 Review: Stable Diffusion WebUI explicado](/pt/power-local-llm/automatic1111-review) — a ferramenta voltada para extensões da comunidade para leitores que ultrapassam o conjunto de funcionalidades embutidas do DiffusionBee.
+- [Análise do DiffusionBear](/pt/power-local-llm/diffusionbear-review) — um app diferente com nome parecido, comparado lá com o DiffusionBee.
+- **DiffusionBee تطبيق سطح مكتب مجاني ومفتوح المصدر ومقتصر على macOS، يُغلّف Stable Diffusion خلف حزمة تثبيت `.dmg` بنقرة واحدة وواجهة تعتمد على التأشير والنقر — دون الحاجة إلى Python أو الطرفية أو محرر عُقد.** التطبيق مرخّص بموجب [AGPL-3.0](https://github.com/divamgupta/diffusionbee-stable-diffusion-
+-  نجمة. ووفقًا لـ diffusionbee.com يعمل بلا إنترنت بعد تنزيل النموذج، ويوفر إصدارات منفصلة لأجهزة Apple Silicon وMac Intel، ويشمل تحويل النص إلى صورة، والصورة إلى صورة، والتعبئة التوليدية/الإنباتينغ، وتحسين دقة الصور، ووضع لوحة رسم — على حساب عدم وجود إصدار رسمي لـ Windows (قائمة انتظار فقط) وتحكم أق
+- المستودع: divamgupta/diffusionbee-stable-diffusion-ui، أُنشئ في سبتمبر 2022، أكثر من 
+-  نجمة و727 تفرعًا (واجهة برمجة GitHub)
+- أحدث إصدار موسوم على GitHub: 2.5.3 (14 أغسطس 2024)، وآخر تحديث للمستودع (push): 30 أكتوبر 2024. صفحة التنزيل الرسمية تقدّم الإصدار 2.5.1
+- وفقًا لـ diffusionbee.com، يعمل التوليد بلا إنترنت على جهاز Mac بعد تنزيل النموذج — لا حاجة لحساب أو اتصال إنترنت لعملية توليد الصور نفسها
+-  نجمة على GitHub و727 تفرعًا، أُنشئ المستودع في سبتمبر 2022 بواسطة [Divam Gupta](https://github.com/divamgupta)
+- وفقًا لـ diffusionbee.com، يعمل التوليد دون اتصال على جهاز Mac بعد تنزيل النموذج
+- أحدث إصدار موسوم على GitHub هو 2.5.3 (14 أغسطس 2024)، وآخر تحديث في 30 أكتوبر 2024، وصفحة التنزيل تقدّم الإصدار 2.5.1
+- أدوات الفيديو وIllusion Generator: يذكر الموقع الرسمي أيضًا أدوات للرسوم المتحركة والفيديو ولصور الخدع البصرية
+- تم التحقق من ذلك عبر [diffusionbee.com](https://diffusionbee.com) و[ملف الرخصة](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE) في مستودع GitHub. لم تعثر هذه المراجعة على أي خطة مدفوعة لـ DiffusionBee، أو إضافة سحابية، أو عملية شراء داخل التطبيق.
+- macOS — Apple Silicon، 2.5.3 (إصدار GitHub)
+- [DiffusionBee_MPS_arm64-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_arm64-2.5.3.dmg)
+- macOS — Intel، 2.5.3 (إصدار GitHub)
+- [DiffusionBee_MPS_Intel-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_Intel-2.5.3.dmg)
+- تشير صفحة التنزيل على diffusionbee.com إلى الإصدار 2.5.1، بينما تتضمن [صفحة الإصدارات](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases) على GitHub الإصدار الأحدث 2.5.3 (14 أغسطس 2024) مع ملفات .dmg لمعماريتي Mac. تذكر ملاحظات الإصدار 2.5.3 دعم Flux.1 (لأجهزة Apple Silicon مع 
+- **يعمل DiffusionBee على macOS فقط.** يذكر الموقع الرسمي أن macOS 13.1 أو أحدث هو الحد الأدنى لإصدار النظام، مع التوصية باستخدام Apple Silicon (M1، M2، M3 وما بعدها) من أجل السرعة، بينما أجهزة Mac ذات معالج Intel مدعومة لكنها أبطأ بشكل ملحوظ دون كرت رسومات مخصص. يذكر ملف [README](https://github.com/d
+- تريد نظامًا بيئيًا واسعًا من إضافات المجتمع والسكربتات المخصصة — يمتلك [AUTOMATIC1111](/ar/power-local-llm/automatic1111-review) نظامًا قائمًا على إضافات المجتمع
+- تحتاج إلى تطبيق يُحدَّث كثيرًا — أحدث إصدار على GitHub يعود إلى أغسطس 2024، لذا تأكد أولًا من دعمه للنموذج الذي تريده
+- DiffusionBee هو الأضيق نطاقًا بين الأربعة: يعمل على macOS فقط، بأدوات مدمجة ثابتة ودون إعداد Python. يوفّر ComfyUI أيضًا [مثبّتًا لسطح المكتب](https://www.comfy.org/download)، وتعمل ComfyUI وFooocus وAUTOMATIC1111 جميعها على Windows وLinux، بخلاف DiffusionBee.
+- يمتلك مستودع GitHub الخاص بـ divamgupta/diffusionbee-stable-diffusion-ui أكثر من 
+-  نجمة و727 تفرعًا، وقد تم التحقق من ذلك عبر واجهة برمجة GitHub.
+- المستودع غير مؤرشف، لكنه قليل النشاط: أحدث إصدار موسوم على GitHub هو 2.5.3 بتاريخ 14 أغسطس 2024، وآخر تحديث (push) كان في 30 أكتوبر 2024. راجع المستودع قبل الاعتماد على DiffusionBee على المدى الطويل.
+- DiffusionBee تطبيق macOS معبأ بمجموعة أدوات ثابتة. يضيف ComfyUI محرر سير عمل بالعقد ويوفّر أيضًا مثبّتًا لسطح المكتب، أما AUTOMATIC1111 وFooocus فواجهات ويب تشغّلها محليًا. وعلى خلاف DiffusionBee، تعمل الأدوات الثلاث على Windows وLinux إضافةً إلى Mac.
+- DiffusionBee تطبيق Mac مجاني ومفتوح المصدر يولّد الصور باستخدام Stable Diffusion على حاسوبك. تثبّت ملف .dmg وتكتب وصفًا نصيًا فتحصل على صورة، دون إعداد Python أو استخدام الطرفية.
+- من أين أنزّل DiffusionBee وما أحدث إصدار؟
+- من [diffusionbee.com/download](https://diffusionbee.com/download) أو من [إصدارات GitHub](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases). أحدث إصدار موسوم هو 2.5.3 (14 أغسطس 2024)، بينما تشير صفحة التنزيل الرسمية إلى الإصدار الأقدم 2.5.1.
+- الكود المصدري منشور بموجب AGPL-3.0، ويقول المطوّر إن الأوصاف والنماذج والصور لا تغادر جهازك. لم تُدقّق PromptQuorum الكود أو حركة الشبكة. نزّله فقط من diffusionbee.com أو من إصدارات GitHub. وتفيد [الوثائق](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.
+- لماذا يطلب DiffusionBee التحديث لاستخدام نموذج؟
+- أُضيف دعم Flux.1 في [الإصدار 2.5.3](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3) لأجهزة Apple Silicon مع macOS 13 أو أحدث، بينما تشير صفحة التنزيل الرسمية إلى 2.5.1. الخطوة التي يمكن تجربتها هي تثبيت 2.5.3 من GitHub، ولم تختبر PromptQuorum ما إذا كان ذلك يزيل ال
+- كيف أضيف نموذجًا أو أزيل DiffusionBee؟
+- بحسب [وثائق المشروع](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md) المكتوبة للإصدار 1.5.1، تستورد ملف نموذج .ckpt من الإعدادات عبر \"add new model\". ولإزالة التطبيق، انقل DiffusionBee.app إلى سلة المهملات واحذف المجلد المخفي .diffusionbee في مجلدك
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md
+- النماذج المخصصة ومشاركة الصور وخطوات الإزالة (مكتوبة للإصدار 1.5.1).
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3
+- ملاحظات الإصدار DiffusionBee 2.5.3
+- دعم Flux.1 وtextual inversion وحجب NSFW.
+- https://www.comfy.org/download
+- مثبّت سطح المكتب لـ ComfyUI.
+- [مراجعة AUTOMATIC1111: شرح Stable Diffusion WebUI](/ar/power-local-llm/automatic1111-review) — الأداة القائمة على إضافات المجتمع لمن تجاوزت احتياجاتهم مجموعة ميزات DiffusionBee المدمجة.
+- [مراجعة DiffusionBear](/ar/power-local-llm/diffusionbear-review) — تطبيق مختلف باسم مشابه، مع مقارنة بينه وبين DiffusionBee.
+- **DiffusionBee는 무료 오픈소스이며 macOS 전용인 데스크톱 앱으로, Stable Diffusion을 원클릭 `.dmg` 설치 파일과 클릭 방식 인터페이스 뒤에 패키징합니다** — Python, 터미널, 노드 에디터가 전혀 필요 없습니다. 이 앱은 [AGPL-3.0](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE) 라이선스이며, [Divam Gupta](https://github.com/divamgupta)가 개발했고,
+- 개가 넘는 스타를 받았습니다. diffusionbee.com에 따르면 모델을 다운로드하면 오프라인으로 작동하며, Apple Silicon과 Intel Mac용으로 별도의 빌드를 제공하고, 텍스트-이미지 변환, 이미지-이미지 변환, 인페인팅/생성형 채우기, 업스케일링, 캔버스 모드를 갖추고 있습니다 — 다만 공식 Windows 빌드가 없고(대기자 명단만 존재), [ComfyUI](/ko/power-local-llm/comfyui-review), [Fooocus](/ko/power-local-llm/fooocus-review), [AU
+- 저장소: divamgupta/diffusionbee-stable-diffusion-ui, 2022년 9월 생성, 
+- 개 이상의 스타와 727개 포크(GitHub API)
+- 최신 태그 GitHub 릴리스: 2.5.3(2024년 8월 14일), 저장소의 마지막 업데이트(push): 2024년 10월 30일. 공식 다운로드 페이지는 2.5.1 빌드를 제공
+- diffusionbee.com에 따르면 모델 다운로드 후 자신의 Mac에서 오프라인 생성 — 이미지 생성 자체에는 계정이나 인터넷 연결이 필요 없음
+- 개 이상, 포크 727개, 저장소는 2022년 9월 [Divam Gupta](https://github.com/divamgupta)가 생성
+- diffusionbee.com에 따르면 모델 다운로드 후 Mac에서 오프라인으로 생성됨
+- 최신 태그 GitHub 릴리스는 2.5.3(2024년 8월 14일), 마지막 업데이트는 2024년 10월 30일이며 다운로드 페이지는 2.5.1 빌드를 제공
+- 비디오 도구와 Illusion Generator: 공식 사이트에는 애니메이션·영상 생성 도구와 착시 이미지 도구도 나와 있습니다
+- [diffusionbee.com](https://diffusionbee.com)과 GitHub 저장소의 [라이선스 파일](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/LICENSE)을 근거로 확인함. 본 리뷰에서는 DiffusionBee의 유료 플랜, 클라우드 부가 서비스, 앱 내 구매 항목을 찾지 못했습니다.
+- macOS — Apple Silicon, 2.5.3(GitHub 릴리스)
+- [DiffusionBee_MPS_arm64-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_arm64-2.5.3.dmg)
+- macOS — Intel, 2.5.3(GitHub 릴리스)
+- [DiffusionBee_MPS_Intel-2.5.3.dmg](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_Intel-2.5.3.dmg)
+- diffusionbee.com의 다운로드 페이지는 2.5.1 빌드로 연결되지만, GitHub [릴리스 페이지](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases)에는 더 새로운 2.5.3(2024년 8월 14일)이 두 Mac 아키텍처용 .dmg 파일과 함께 있습니다. 2.5.3 릴리스 노트에는 Flux.1 지원(Apple Silicon, macOS 13 이상), 외부 textual inversion 임베딩, NSFW 이미지 차단 옵션이 나와 있습니다. 설
+- **DiffusionBee는 macOS에서만 작동합니다.** 공식 사이트에는 최소 시스템 버전으로 macOS 13.1 이상이 명시되어 있으며, 속도를 위해 Apple Silicon(M1, M2, M3 이상)을 권장하고, Intel Mac은 지원되지만 전용 그래픽이 없으면 눈에 띄게 느려집니다. 프로젝트의 [README](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui#readme)에는 더 낮은 최소 버전(Intel은 macOS 12.3.1, M1/M2는 11.0)이 나
+- 커뮤니티 확장 기능과 커스텀 스크립트의 폭넓은 생태계를 원하는 경우 — [AUTOMATIC1111](/ko/power-local-llm/automatic1111-review)은 커뮤니티 확장 기능을 중심으로 만들어졌음
+- 자주 업데이트되는 앱이 필요한 경우 — 최신 GitHub 릴리스가 2024년 8월 것이므로, 원하는 모델을 지원하는지 먼저 확인할 것
+- DiffusionBee는 네 도구 중 범위가 가장 좁습니다. macOS 전용이고 내장 도구가 고정되어 있으며 Python 설정이 필요 없습니다. ComfyUI에도 [데스크톱 설치 프로그램](https://www.comfy.org/download)이 있고, ComfyUI·Fooocus·AUTOMATIC1111은 모두 Windows와 Linux에서 작동하지만 DiffusionBee는 그렇지 않습니다.
+- divamgupta/diffusionbee-stable-diffusion-ui GitHub 저장소는 GitHub API 기준 
+- 개가 넘는 스타와 727개의 포크를 갖고 있습니다.
+- 저장소는 보관 처리되지 않았지만 활동이 적습니다. 최신 태그 GitHub 릴리스는 2024년 8월 14일의 2.5.3이고, 마지막 업데이트(push)는 2024년 10월 30일입니다. DiffusionBee를 장기간 사용하려면 먼저 저장소를 확인하세요.
+- DiffusionBee는 도구 구성이 고정된 패키지형 macOS 앱입니다. ComfyUI는 노드 그래프 워크플로 편집기를 제공하며 데스크톱 설치 프로그램도 있고, AUTOMATIC1111과 Fooocus는 로컬에서 실행하는 웹 UI입니다. DiffusionBee와 달리 세 도구 모두 Mac 외에 Windows와 Linux에서도 작동합니다.
+- DiffusionBee는 Stable Diffusion으로 내 컴퓨터에서 이미지를 생성하는 무료 오픈소스 Mac 앱입니다. .dmg 파일을 설치하고 프롬프트를 입력하면 이미지가 나오며, Python 설정이나 터미널이 필요 없습니다.
+- DiffusionBee는 어디에서 다운로드하며 최신 버전은 무엇인가요?
+- [diffusionbee.com/download](https://diffusionbee.com/download) 또는 [GitHub 릴리스](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases)에서 받을 수 있습니다. 최신 태그 릴리스는 2.5.3(2024년 8월 14일)이며, 공식 다운로드 페이지는 이전 2.5.1 빌드로 연결됩니다.
+- 소스 코드는 AGPL-3.0으로 공개되어 있고, 개발사는 프롬프트·모델·이미지가 기기를 벗어나지 않는다고 설명합니다. PromptQuorum은 코드나 네트워크 트래픽을 감사하지 않았습니다. diffusionbee.com 또는 GitHub 릴리스에서만 받으세요. [문서](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md)(1.5.1 버전 기준)에 따르면 이미지 공유 기능은 이미지와 프롬프트를 arthub.ai에 
+- 모델을 쓰려면 업데이트하라는 메시지가 왜 나오나요?
+- Flux.1 지원은 [2.5.3 릴리스](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3)에서 추가되었고(Apple Silicon, macOS 13 이상), 공식 다운로드 페이지는 2.5.1로 연결됩니다. GitHub에서 2.5.3을 설치해 보는 것이 시도할 방법이며, 메시지가 사라지는지는 PromptQuorum이 테스트하지 않았습니다. [FLUX.1 schnell](https://huggingface.co/black-forest-la
+- 모델 추가나 DiffusionBee 삭제는 어떻게 하나요?
+- 1.5.1 버전 기준의 [프로젝트 문서](https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md)에 따르면, 내려받은 .ckpt 모델 파일은 설정의 \"add new model\"로 가져옵니다. 삭제하려면 DiffusionBee.app을 휴지통으로 옮기고 홈 폴더의 숨김 폴더 .diffusionbee를 지우세요. 이 폴더에는 생성한 이미지도 들어 있습니다.
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/blob/master/docs/DOCUMENTATION.md
+- 커스텀 모델, 이미지 공유, 삭제 방법(1.5.1 버전 기준).
+- https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/tag/2.5.3
+- DiffusionBee 2.5.3 릴리스 노트
+- Flux.1 지원, textual inversion, NSFW 차단.
+- https://www.comfy.org/download
+- [AUTOMATIC1111 리뷰: Stable Diffusion WebUI 해설](/ko/power-local-llm/automatic1111-review) — DiffusionBee의 내장 기능 세트를 넘어서는 독자를 위한, 커뮤니티 확장 기능 중심의 도구.
+- [DiffusionBear 리뷰](/ko/power-local-llm/diffusionbear-review) — 이름이 비슷한 별개의 앱으로, DiffusionBee와 비교합니다.
