@@ -1,5 +1,5 @@
 // Local AI App Directory — OpenMontage (layer: video)
-// Added 2026-10-17 on request. Facts from github.com/calesthio/OpenMontage (README, LICENSE, GitHub API)
+// Added 2026-10-17 on request. Facts from github.com/OpenMontageInc/OpenMontage (README, LICENSE, GitHub API)
 // and openmontage.video, read 2026-10-17. The website's "OpenMontage Studio" desktop app is private alpha
 // (waitlist) — the listed, usable product is the open-source repo driven by an AI coding agent.
 
@@ -17,17 +17,17 @@ export const app: ToolRecord = {
   license: 'AGPL-3.0',
   price: 'free', // software is free; cloud media providers (image/video/TTS APIs) you connect bill separately — the README's showcase films cite roughly $1–5 of provider cost, verified 2026-10-17
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // CPU is enough for stock-footage/image-based videos with cloud providers; free local video generation needs a GPU and depends on the chosen model (README: Wan 2.2/2.1, Hunyuan 1.5, LTX2, CogVideo); no single floor stated, verified 2026-10-17
-  stars: 68951, // github.com/calesthio/OpenMontage, GitHub API 2026-10-17
+  stars: 87340, // github.com/OpenMontageInc/OpenMontage, GitHub API 2026-12-13
   addedDate: '2026-10-17',
   status: 'listed',
   uses: ['agent', 'image'],
   url: 'openmontage.video',
   storeLinks: {
-    github: 'https://github.com/calesthio/OpenMontage',
+    github: 'https://github.com/OpenMontageInc/OpenMontage',
     web: 'https://www.openmontage.video/',
   },
   installEffort: 'terminal-setup',
-  installEvidence: 'README Quick Start (2026-10-17): needs Python 3.10+, FFmpeg and Node.js 18+, then `make setup` and a .env with provider keys; no GitHub Releases published (releases API returns 404). The website\'s desktop "Studio" is private alpha / waitlist, so no installer is available yet.',
+  installEvidence: 'README Quick Start (2026-12-13): needs Python 3.10+, FFmpeg and a patched Node.js release (22.23.4+ / 24.22.1+ / 26.12.1+), then `make setup` and a .env with provider keys; no GitHub Releases published (releases API returns 404). The website\'s desktop "Studio" is private alpha / waitlist, so no installer is available yet.',
   tagline: {
     en: 'Open-source agentic video production: your AI coding assistant researches, scripts, generates and renders finished videos',
     de: 'Open-Source-Videoproduktion per KI-Agent: Dein Coding-Assistent recherchiert, schreibt Skripte, erzeugt Material und rendert fertige Videos',
@@ -42,7 +42,7 @@ export const app: ToolRecord = {
   reviewSlug: 'openmontage-review', // dedicated PromptQuorum review — added 2026-10-17
   // Comparison attributes: verified against the project's README on 2026-10-17; a missing key = not stated there, never false.
   compare: { videoGeneration: true },
-  lastVerifiedDate: '2026-10-17',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API: last push 2026-10-16 (no releases published), read 2026-10-17
-  lastUpstreamUpdateSource: 'https://github.com/calesthio/OpenMontage',
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-12-11', // GitHub API: last push 2026-12-11 (no releases published), read 2026-12-13
+  lastUpstreamUpdateSource: 'https://github.com/OpenMontageInc/OpenMontage',
 }

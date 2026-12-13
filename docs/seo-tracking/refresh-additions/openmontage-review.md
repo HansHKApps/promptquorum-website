@@ -1,0 +1,386 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- OpenMontage is an open-source, AGPL-3.0 toolkit that turns an AI coding assistant such as Claude Code, Cursor or Copilot into a video production studio: you describe a video in plain language, and the agent researches, scripts, generates media, edits and renders it. The code lives in the [OpenMontag
+- OpenMontage is published under the AGPL-3.0 licence in the [OpenMontageInc/OpenMontage repository](https://github.com/OpenMontageInc/OpenMontage); it moved there from the personal account calesthio. The last push was on 11 December 2026, so the project is actively developed.
+- GitHub stars: ${starsFor('en')('openmontage')}
+- OpenMontage is an open-source pipeline that lets an AI coding assistant plan, generate and render complete videos, with approval gates and cost estimates along the way.
+- Backlot: a local storyboard board shows stages, scene cards, provider choices and spend, and asset generation pauses on it for your approval
+- Feature list from the [README](https://github.com/OpenMontageInc/OpenMontage) and the [website](https://www.openmontage.video/); the project changes daily, so check the repository for the current state.
+- The README describes cost estimates, a $10 default total cap and a $0.50 approval threshold. The shipped settings use warn mode, and an open [issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) reports that no production code creates the cost tracker.
+- Free with your own tools, agent and provider accounts, per the [Studio terms](https://www.openmontage.video/terms.html); no subscription prices are published
+- The showcase costs are the project\'s own figures for its demo films, not a quote for your video. All amounts are vendor figures in US dollars.
+- Python 3.10 or later, FFmpeg, a patched Node.js release (22.23.4+, 24.22.1+ or 26.12.1+) and an assistant such as Claude Code, Cursor, Copilot, Windsurf or Codex
+- `git clone https://github.com/OpenMontageInc/OpenMontage.git`, then `cd OpenMontage` and `make setup`
+- [OpenMontageInc/OpenMontage on GitHub](https://github.com/OpenMontageInc/OpenMontage)
+- No version number; last push 11 December 2026
+- On your computer per the website (Windows, or an Apple Silicon Mac with macOS 26 or later), with Claude Code or Codex; credit-funded work goes to outside suppliers, and OpenAI moderates most of those prompts
+- The Studio data-flow statements come from the website privacy policy, updated 12 December 2026: Studio sends account and device identifiers to OpenMontage and, after you accept a collection notice, also collects prompts, final assistant responses and scripts. This review did not inspect network traf
+- You want approval gates on script and scenes before paid generation, and you will set spending limits with each provider
+- You need the software itself to enforce a hard spending cap on every paid call
+- The counts differ by source: the repository description says 12 pipelines and 100+ tools, the README says 10+ pipelines and tabulates 11, and the pipeline folder holds 12 production manifests plus a test one
+- No price for Studio subscription plans or credits has been published
+- The budget gap in [issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) matches a search of the source code, where the cost tracker is created only in tests; no paid production was run
+- The assistant you choose receives your prompts, and each connected provider receives the requests sent to it. Studio also collects prompts, final responses and scripts after you accept its collection notice, and says it uses them to understand usage and improve Studio.
+- Is OpenMontage (Open Montage) free?
+- Yes, the software is free under AGPL-3.0. You still pay for your coding assistant and for any cloud media providers; stock footage and offline narration avoid generation fees.
+- How do I install and use OpenMontage?
+- Install Python 3.10+, FFmpeg, a patched Node.js release and a coding assistant. Run `git clone https://github.com/OpenMontageInc/OpenMontage.git` and `make setup`, open the folder in your assistant and describe the video you want.
+- Does OpenMontage need a GPU?
+- Not for cloud providers, stock footage or offline Piper narration. You need a GPU for the local video models, and the README states no minimum VRAM.
+- Do the budget limits stop every paid API call?
+- Not on their own. The shipped `config.yaml` uses warn mode, and the open [issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) reports that no production code creates the cost tracker. Set spending limits with each provider.
+- Can I use OpenMontage commercially?
+- AGPL-3.0 allows commercial use but carries source-sharing duties, including for modified versions offered over a network. The Remotion renderer has [its own licence](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md): free for individuals, non-profits and companies with up to 3 employees
+- Is OpenMontage Studio available in the EU?
+- Not yet. The [Studio terms](https://www.openmontage.video/terms.html), updated 26 November 2026, say it is not available in the EU, EEA, UK or Turkey, and they also shut out other places, among them Hong Kong, Macau and mainland China. The GitHub toolkit is not covered by them.
+- https://github.com/OpenMontageInc/OpenMontage
+- https://github.com/OpenMontageInc/OpenMontage/blob/main/docs/PROVIDERS.md
+- Studio platforms and availability.
+- Data handling for the website and Studio, updated 12 December 2026.
+- https://github.com/OpenMontageInc/OpenMontage/issues/723
+- Issue #723: budget enforcement
+- Open report that the cost tracker is not wired into production code.
+- https://www.openmontage.video/terms.html
+- Free use, territorial limits and payments, updated 26 November 2026.
+- https://github.com/remotion-dev/remotion/blob/main/LICENSE.md
+- Who may use the renderer for free and who needs a company licence.
+- OpenMontage ist ein Open-Source-Toolkit unter AGPL-3.0, das einen KI-Coding-Assistenten wie Claude Code, Cursor oder Copilot in ein Videostudio verwandelt: Sie beschreiben ein Video in einfacher Sprache, und der Agent recherchiert, schreibt das Skript, erzeugt Medien, schneidet und rendert. Der Code
+- OpenMontage wird unter der Lizenz AGPL-3.0 im [Repository OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) veröffentlicht; dorthin ist es vom persönlichen Konto calesthio umgezogen. Der letzte Push erfolgte am 11. Dezember 2026, das Projekt wird also aktiv weiterentwickelt.
+- GitHub-Sterne: ${starsFor('de')('openmontage')}
+- OpenMontage ist eine Open-Source-Pipeline, mit der ein KI-Coding-Assistent komplette Videos plant, erzeugt und rendert – mit Freigabeschritten und Kostenschätzungen unterwegs.
+- Backlot: Ein lokales Storyboard-Board zeigt Stufen, Szenenkarten, Anbieterwahl und Ausgaben; die Asset-Erzeugung hält dort für Ihre Freigabe an
+- Funktionsliste aus dem [README](https://github.com/OpenMontageInc/OpenMontage) und von der [Website](https://www.openmontage.video/); das Projekt ändert sich täglich, den aktuellen Stand finden Sie im Repository.
+- Das README beschreibt Kostenschätzungen, ein Standardlimit von 10 $ und eine Freigabeschwelle von 0,50 $. Ausgeliefert wird der Warnmodus, und das offene [Issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) meldet, dass kein Produktivcode den Kostenzähler erzeugt.
+- Laut [Studio-Bedingungen](https://www.openmontage.video/terms.html) kostenlos mit eigenen Werkzeugen, eigenem Agenten und eigenen Anbieterkonten; Abo-Preise sind nicht veröffentlicht
+- Die Showcase-Kosten sind die Angaben des Projekts für seine Demofilme, kein Angebot für Ihr Video. Alle Beträge sind Herstellerangaben in US-Dollar.
+- Python 3.10 oder neuer, FFmpeg, ein gepatchtes Node.js-Release (22.23.4+, 24.22.1+ oder 26.12.1+) und ein Assistent wie Claude Code, Cursor, Copilot, Windsurf oder Codex
+- `git clone https://github.com/OpenMontageInc/OpenMontage.git`, danach `cd OpenMontage` und `make setup`
+- [OpenMontageInc/OpenMontage auf GitHub](https://github.com/OpenMontageInc/OpenMontage)
+- Keine Versionsnummer; letzter Push am 11. Dezember 2026
+- Laut Website auf Ihrem Rechner (Windows oder Mac mit Apple Silicon ab macOS 26), mit Claude Code oder Codex; Credit-Aufträge gehen an externe Dienstleister, und OpenAI prüft die meisten dieser Prompts
+- Die Angaben zum Datenfluss von Studio stammen aus der Datenschutzerklärung der Website, Stand 12. Dezember 2026: Studio sendet Konto- und Geräte-IDs an OpenMontage und erfasst nach Ihrer Zustimmung zu einem Erhebungshinweis auch Prompts, finale Antworten des Assistenten und Skripte. Diese Review hat
+- Sie Skript und Szenen vor kostenpflichtiger Generierung freigeben möchten und Ausgabenlimits bei jedem Anbieter selbst setzen
+- Sie brauchen, dass die Software selbst ein hartes Ausgabenlimit für jeden kostenpflichtigen Aufruf durchsetzt
+- Die Zahlen unterscheiden sich je nach Quelle: Die Repository-Beschreibung nennt 12 Pipelines und über 100 Werkzeuge, das README spricht von mehr als 10 Pipelines und tabelliert 11, und der Pipeline-Ordner enthält 12 Produktionsmanifeste plus ein Testmanifest
+- Für Studio-Abos oder Credits ist kein Preis veröffentlicht
+- Die Budgetlücke aus [Issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) deckt sich mit einer Suche im Quellcode: Der Kostenzähler wird nur in Tests erzeugt; eine kostenpflichtige Produktion wurde nicht durchgeführt
+- Der gewählte Assistent erhält Ihre Prompts, und jeder angebundene Anbieter erhält die an ihn gesendeten Anfragen. Studio erfasst nach Ihrer Zustimmung zum Erhebungshinweis außerdem Prompts, finale Antworten und Skripte und nutzt sie nach eigenen Angaben, um die Nutzung zu verstehen und Studio zu ver
+- Ist OpenMontage (Open Montage) kostenlos?
+- Ja, die Software steht kostenlos unter AGPL-3.0. Sie zahlen weiterhin für Ihren Coding-Assistenten und für angebundene Cloud-Medienanbieter; Stock-Material und Offline-Sprachausgabe vermeiden Generierungsgebühren.
+- Wie installiere und nutze ich OpenMontage?
+- Installieren Sie Python 3.10+, FFmpeg, ein gepatchtes Node.js-Release und einen Coding-Assistenten. Führen Sie `git clone https://github.com/OpenMontageInc/OpenMontage.git` und `make setup` aus, öffnen Sie den Ordner im Assistenten und beschreiben Sie das gewünschte Video.
+- Braucht OpenMontage eine GPU?
+- Nicht für Cloud-Anbieter, Stock-Material oder die Offline-Stimme Piper. Für die lokalen Videomodelle brauchen Sie eine GPU; das README nennt keinen Mindest-VRAM.
+- Stoppen die Budgetlimits jeden kostenpflichtigen API-Aufruf?
+- Nicht von allein. Die ausgelieferte `config.yaml` nutzt den Warnmodus, und das offene [Issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) meldet, dass kein Produktivcode den Kostenzähler erzeugt. Setzen Sie Ausgabenlimits bei jedem Anbieter.
+- Darf ich OpenMontage kommerziell nutzen?
+- AGPL-3.0 erlaubt die kommerzielle Nutzung, bringt aber Pflichten zur Weitergabe des Quellcodes mit sich, auch für geänderte Versionen, die über ein Netzwerk angeboten werden. Der Renderer Remotion hat [eine eigene Lizenz](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md): kostenlos für 
+- Ist OpenMontage Studio in der EU verfügbar?
+- Noch nicht. Laut [Studio-Bedingungen](https://www.openmontage.video/terms.html) vom 26. November 2026 ist es in der EU, im EWR, im Vereinigten Königreich und in der Türkei nicht verfügbar; ausgeschlossen sind weitere Gebiete, darunter Festlandchina, Hongkong und Macau. Diese Bedingungen gelten nicht
+- https://github.com/OpenMontageInc/OpenMontage
+- https://github.com/OpenMontageInc/OpenMontage/blob/main/docs/PROVIDERS.md
+- Plattformen und Verfügbarkeit von Studio.
+- Datenverarbeitung für Website und Studio, Stand 12. Dezember 2026.
+- https://github.com/OpenMontageInc/OpenMontage/issues/723
+- Issue #723: Durchsetzung des Budgets
+- Offene Meldung, dass der Kostenzähler nicht in den Produktivcode eingebunden ist.
+- https://www.openmontage.video/terms.html
+- Nutzungsbedingungen von OpenMontage Studio
+- Kostenlose Nutzung, Gebietsbeschränkungen und Zahlungen, Stand 26. November 2026.
+- https://github.com/remotion-dev/remotion/blob/main/LICENSE.md
+- Wer den Renderer kostenlos nutzen darf und wer eine Firmenlizenz braucht.
+- OpenMontage est une boîte à outils open source sous licence AGPL-3.0 qui transforme un assistant de code IA tel que Claude Code, Cursor ou Copilot en studio de production vidéo : vous décrivez une vidéo en langage courant, puis l’agent fait les recherches, écrit le script, génère les médias, monte e
+- OpenMontage est publié sous licence AGPL-3.0 dans le [dépôt OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) ; il y a été transféré depuis le compte personnel calesthio. Le dernier push date du 11 décembre 2026 : le projet est donc activement développé.
+- Étoiles GitHub : ${starsFor('fr')('openmontage')}
+- OpenMontage est une chaîne open source qui permet à un assistant de code IA de planifier, générer et rendre des vidéos complètes, avec des validations et des estimations de coût en cours de route.
+- Backlot : un tableau de storyboard local affiche les étapes, les fiches de scène, les fournisseurs choisis et les dépenses, et la génération des médias s’y arrête pour votre validation
+- Liste des fonctions tirée du [README](https://github.com/OpenMontageInc/OpenMontage) et du [site](https://www.openmontage.video/) ; le projet évolue chaque jour, consultez le dépôt pour l’état actuel.
+- Le README décrit des estimations de coût, un plafond par défaut de 10 $ et un seuil de validation de 0,50 $. La configuration livrée est en mode avertissement, et le [ticket #723](https://github.com/OpenMontageInc/OpenMontage/issues/723), ouvert, signale qu’aucun code de production ne crée le compte
+- Gratuit avec vos propres outils, agent et comptes fournisseurs, selon les [conditions de Studio](https://www.openmontage.video/terms.html) ; aucun prix d’abonnement n’est publié
+- Les coûts des vidéos de démonstration sont les chiffres du projet, pas un devis pour votre vidéo. Tous les montants sont des chiffres d’éditeur en dollars américains.
+- Python 3.10 ou plus, FFmpeg, une version corrigée de Node.js (22.23.4+, 24.22.1+ ou 26.12.1+) et un assistant comme Claude Code, Cursor, Copilot, Windsurf ou Codex
+- `git clone https://github.com/OpenMontageInc/OpenMontage.git`, puis `cd OpenMontage` et `make setup`
+- [OpenMontageInc/OpenMontage sur GitHub](https://github.com/OpenMontageInc/OpenMontage)
+- Aucun numéro de version ; dernier push le 11 décembre 2026
+- Sur votre ordinateur selon le site (Windows, ou Mac Apple Silicon sous macOS 26 ou plus), avec Claude Code ou Codex ; le travail payé en crédits part chez des prestataires externes, et OpenAI modère la plupart de ces prompts
+- Les informations sur les flux de données de Studio viennent de la politique de confidentialité du site, mise à jour le 12 décembre 2026 : Studio envoie des identifiants de compte et d’appareil à OpenMontage et, après acceptation d’un avis de collecte, recueille aussi les prompts, les réponses finale
+- Vous voulez valider le script et les scènes avant toute génération payante, et vous fixerez des limites de dépense chez chaque fournisseur
+- Vous avez besoin que le logiciel impose lui-même un plafond strict à chaque appel payant
+- Les chiffres diffèrent selon la source : la description du dépôt annonce 12 pipelines et plus de 100 outils, le README parle de plus de 10 pipelines et en liste 11, et le dossier des pipelines contient 12 manifestes de production et un de test
+- Aucun prix n’est publié pour les abonnements ou les crédits de Studio
+- La faille de budget décrite dans le [ticket #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) correspond à une recherche dans le code source, où le compteur de coûts n’est créé que dans les tests ; aucune production payante n’a été lancée
+- L’assistant choisi reçoit vos prompts, et chaque fournisseur connecté reçoit les requêtes qui lui sont envoyées. Après acceptation de son avis de collecte, Studio recueille aussi les prompts, les réponses finales et les scripts, et dit les utiliser pour comprendre l’usage et améliorer Studio.
+- OpenMontage (Open Montage) est-il gratuit ?
+- Oui, le logiciel est gratuit sous AGPL-3.0. Vous payez toujours votre assistant de code et les fournisseurs de médias cloud ; les séquences de banques d’images et la narration hors ligne évitent les frais de génération.
+- Comment installer et utiliser OpenMontage ?
+- Installez Python 3.10+, FFmpeg, une version corrigée de Node.js et un assistant de code. Lancez `git clone https://github.com/OpenMontageInc/OpenMontage.git` puis `make setup`, ouvrez le dossier dans votre assistant et décrivez la vidéo voulue.
+- OpenMontage nécessite-t-il un GPU ?
+- Pas pour les fournisseurs cloud, les banques de séquences ou la narration hors ligne Piper. Il faut un GPU pour les modèles vidéo locaux, et le README n’indique aucune VRAM minimale.
+- Les limites de budget bloquent-elles tous les appels d’API payants ?
+- Pas à elles seules. Le `config.yaml` livré est en mode avertissement, et le [ticket #723](https://github.com/OpenMontageInc/OpenMontage/issues/723), ouvert, signale qu’aucun code de production ne crée le compteur de coûts. Fixez des limites chez chaque fournisseur.
+- Peut-on utiliser OpenMontage à des fins commerciales ?
+- L’AGPL-3.0 autorise l’usage commercial mais impose de partager le code source, y compris pour des versions modifiées proposées via un réseau. Le moteur de rendu Remotion a [sa propre licence](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md) : gratuite pour les particuliers, les organis
+- OpenMontage Studio est-il disponible dans l’UE ?
+- Pas encore. Les [conditions de Studio](https://www.openmontage.video/terms.html), mises à jour le 26 novembre 2026, indiquent qu’il n’est pas disponible dans l’UE, l’EEE, au Royaume-Uni ni en Turquie, et excluent d’autres territoires, dont la Chine continentale, Hong Kong et Macao. Ces conditions ne
+- https://github.com/OpenMontageInc/OpenMontage
+- https://github.com/OpenMontageInc/OpenMontage/blob/main/docs/PROVIDERS.md
+- Plateformes et disponibilité de Studio.
+- Traitement des données du site et de Studio, mis à jour le 12 décembre 2026.
+- https://github.com/OpenMontageInc/OpenMontage/issues/723
+- Ticket #723 : application du budget
+- Signalement ouvert : le compteur de coûts n’est pas branché au code de production.
+- https://www.openmontage.video/terms.html
+- Conditions d’OpenMontage Studio
+- Usage gratuit, limites territoriales et paiements, mises à jour le 26 novembre 2026.
+- https://github.com/remotion-dev/remotion/blob/main/LICENSE.md
+- Qui peut utiliser le moteur gratuitement et qui doit prendre une licence d’entreprise.
+- OpenMontage es un kit de herramientas de código abierto con licencia AGPL-3.0 que convierte a un asistente de programación con IA, como Claude Code, Cursor o Copilot, en un estudio de producción de vídeo: describes un vídeo en lenguaje natural y el agente investiga, escribe el guion, genera los medi
+- OpenMontage se publica con licencia AGPL-3.0 en el [repositorio OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage), al que se trasladó desde la cuenta personal calesthio. El último push fue el 11 de diciembre de 2026, así que el proyecto se desarrolla activamente.
+- Estrellas en GitHub: ${starsFor('es')('openmontage')}
+- OpenMontage es un flujo de código abierto que permite a un asistente de programación con IA planificar, generar y renderizar vídeos completos, con aprobaciones y estimaciones de coste por el camino.
+- Backlot: un panel de storyboard local muestra etapas, fichas de escena, proveedores elegidos y gasto, y la generación de recursos se detiene allí hasta que la apruebas
+- Lista de funciones tomada del [README](https://github.com/OpenMontageInc/OpenMontage) y del [sitio web](https://www.openmontage.video/); el proyecto cambia a diario, consulta el repositorio para ver el estado actual.
+- El README describe estimaciones de coste, un tope predeterminado de 10 $ y un umbral de aprobación de 0,50 $. La configuración incluida usa el modo de aviso, y la [incidencia #723](https://github.com/OpenMontageInc/OpenMontage/issues/723), abierta, señala que ningún código de producción crea el cont
+- Gratis con tus propias herramientas, agente y cuentas de proveedor, según las [condiciones de Studio](https://www.openmontage.video/terms.html); no hay precios de suscripción publicados
+- Los costes de las demos son cifras del propio proyecto, no un presupuesto para tu vídeo. Todos los importes son cifras del fabricante en dólares estadounidenses.
+- Python 3.10 o posterior, FFmpeg, una versión parcheada de Node.js (22.23.4+, 24.22.1+ o 26.12.1+) y un asistente como Claude Code, Cursor, Copilot, Windsurf o Codex
+- `git clone https://github.com/OpenMontageInc/OpenMontage.git`, luego `cd OpenMontage` y `make setup`
+- [OpenMontageInc/OpenMontage en GitHub](https://github.com/OpenMontageInc/OpenMontage)
+- Sin número de versión; último push el 11 de diciembre de 2026
+- En tu equipo según la web (Windows o Mac con Apple Silicon y macOS 26 o posterior), con Claude Code o Codex; el trabajo pagado con créditos va a proveedores externos, y OpenAI modera la mayoría de esos prompts
+- Los datos sobre el flujo de información de Studio proceden de la política de privacidad de la web, actualizada el 12 de diciembre de 2026: Studio envía identificadores de cuenta y dispositivo a OpenMontage y, tras aceptar un aviso de recogida, recoge además prompts, respuestas finales del asistente 
+- Quieres aprobar guion y escenas antes de cualquier generación de pago, y fijarás límites de gasto en cada proveedor
+- Necesitas que el propio software imponga un tope estricto a cada llamada de pago
+- Las cifras varían según la fuente: la descripción del repositorio dice 12 pipelines y más de 100 herramientas, el README habla de más de 10 pipelines y enumera 11, y la carpeta de pipelines contiene 12 manifiestos de producción y uno de prueba
+- No se ha publicado ningún precio para suscripciones ni créditos de Studio
+- El fallo de presupuesto de la [incidencia #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) coincide con una búsqueda en el código fuente, donde el contador de costes solo se crea en las pruebas; no se ejecutó ninguna producción de pago
+- El asistente que elijas recibe tus prompts, y cada proveedor conectado recibe las peticiones que se le envían. Studio además recoge prompts, respuestas finales y guiones tras aceptar su aviso de recogida, y afirma usarlos para entender el uso y mejorar Studio.
+- ¿OpenMontage (Open Montage) es gratis?
+- Sí, el software es gratuito bajo AGPL-3.0. Sigues pagando tu asistente de programación y los proveedores de medios en la nube; el material de archivo y la narración sin conexión evitan los costes de generación.
+- ¿Cómo se instala y se usa OpenMontage?
+- Instala Python 3.10+, FFmpeg, una versión parcheada de Node.js y un asistente de programación. Ejecuta `git clone https://github.com/OpenMontageInc/OpenMontage.git` y `make setup`, abre la carpeta en tu asistente y describe el vídeo que quieres.
+- ¿OpenMontage necesita GPU?
+- No para proveedores en la nube, material de archivo o la narración sin conexión con Piper. Necesitas GPU para los modelos de vídeo locales, y el README no indica una VRAM mínima.
+- ¿Los límites de presupuesto frenan todas las llamadas de pago?
+- Por sí solos, no. El `config.yaml` incluido usa el modo de aviso, y la [incidencia #723](https://github.com/OpenMontageInc/OpenMontage/issues/723), abierta, señala que ningún código de producción crea el contador de costes. Fija límites de gasto en cada proveedor.
+- ¿Puedo usar OpenMontage con fines comerciales?
+- AGPL-3.0 permite el uso comercial, pero obliga a compartir el código fuente, también en versiones modificadas ofrecidas por red. El motor Remotion tiene [su propia licencia](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md): gratis para particulares, entidades sin ánimo de lucro y empre
+- ¿OpenMontage Studio está disponible en la UE?
+- Todavía no. Las [condiciones de Studio](https://www.openmontage.video/terms.html), actualizadas el 26 de noviembre de 2026, indican que no está disponible en la UE, el EEE, el Reino Unido ni Turquía, y excluyen otros lugares, como China continental, Hong Kong y Macao. Esas condiciones no cubren el c
+- https://github.com/OpenMontageInc/OpenMontage
+- https://github.com/OpenMontageInc/OpenMontage/blob/main/docs/PROVIDERS.md
+- Plataformas y disponibilidad de Studio.
+- Tratamiento de datos de la web y de Studio, actualizada el 12 de diciembre de 2026.
+- https://github.com/OpenMontageInc/OpenMontage/issues/723
+- Incidencia #723: control del presupuesto
+- Aviso abierto de que el contador de costes no está conectado al código de producción.
+- https://www.openmontage.video/terms.html
+- Condiciones de OpenMontage Studio
+- Uso gratuito, límites territoriales y pagos, actualizadas el 26 de noviembre de 2026.
+- https://github.com/remotion-dev/remotion/blob/main/LICENSE.md
+- Quién puede usar el motor gratis y quién necesita licencia de empresa.
+- OpenMontageは、Claude CodeやCursor、CopilotといったAIコーディングアシスタントを動画制作スタジオに変える、AGPL-3.0のオープンソースツールキットです。作りたい動画を普通の言葉で伝えると、エージェントがリサーチ、脚本、素材生成、編集、レンダリングまで進めます。コードは[GitHubリポジトリ OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)にあります。公式サイト[openmontage.video](https://www.openmontage.vide
+- OpenMontageはAGPL-3.0ライセンスで[OpenMontageInc/OpenMontageリポジトリ](https://github.com/OpenMontageInc/OpenMontage)に公開されています。個人アカウントcalesthioから移管されました。最後のプッシュは2026年12月11日で、開発は継続しています。
+- GitHubスター数：${starsFor('ja')('openmontage')}
+- OpenMontageは、AIコーディングアシスタントが動画全体を企画・生成・レンダリングするオープンソースのパイプラインで、途中に承認ステップとコスト見積もりがあります。
+- Backlot：ローカルの絵コンテボードに、各工程、シーンカード、選ばれた提供元、支出が表示され、素材生成はそこで承認待ちになります
+- 機能一覧は[README](https://github.com/OpenMontageInc/OpenMontage)と[公式サイト](https://www.openmontage.video/)によるものです。プロジェクトは日々変わるため、最新の状態はリポジトリで確認してください。
+- READMEはコスト見積もり、標準上限10ドル、承認しきい値0.50ドルを説明しています。同梱設定は警告モードで、未解決の[Issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723)は、本番コードがコスト追跡機能を生成していないと報告しています。
+- [Studio利用規約](https://www.openmontage.video/terms.html)によると、自分のツール、エージェント、提供元アカウントを使う場合は無料。サブスクリプション料金は未公開
+- デモ作品の費用はプロジェクト自身の数値で、あなたの動画の見積もりではありません。金額はすべて提供元が示す米ドル建ての値です。
+- Python 3.10以降、FFmpeg、修正済みのNode.jsリリース（22.23.4以降、24.22.1以降、26.12.1以降）、Claude Code、Cursor、Copilot、Windsurf、Codexなどのアシスタント
+- `git clone https://github.com/OpenMontageInc/OpenMontage.git`、続いて`cd OpenMontage`と`make setup`
+- [GitHubのOpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
+- バージョン番号なし。最終プッシュは2026年12月11日
+- 公式サイトによれば手元のコンピューター上で動作（Windows、またはmacOS 26以降のApple Silicon Mac）し、Claude CodeかCodexを使用。クレジット払いの処理は外部事業者に送られ、そのプロンプトの大半はOpenAIが審査
+- Studioのデータの流れに関する記述は、2026年12月12日更新のサイトのプライバシーポリシーに基づきます。StudioはアカウントとデバイスのIDをOpenMontageに送信し、収集に関する通知への同意後は、プロンプト、アシスタントの最終回答、台本も収集します。本レビューはリポジトリとStudioのどちらの通信も検査していません。
+- 有料生成の前に台本とシーンを承認したく、支出上限は各提供元側で自分で設定する方
+- すべての有料呼び出しに対する厳格な支出上限を、ソフト自体に強制してほしい場合
+- 数は情報源によって異なります。リポジトリの説明は12本のパイプラインと100以上のツール、READMEは10以上と記して表に11本を掲載し、パイプラインのフォルダーには制作用マニフェスト12本とテスト用1本があります
+- Studioのサブスクリプションやクレジットの料金は公開されていません
+- [Issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723)の予算に関する欠落は、ソースコードの検索結果とも一致します。コスト追跡機能が生成されるのはテスト内だけです。有料の制作は実行していません
+- 選んだアシスタントがプロンプトを受け取り、接続した各提供元は自分宛てのリクエストを受け取ります。Studioは収集通知への同意後、プロンプト、最終回答、台本も収集し、利用状況の把握とStudioの改善に使うとしています。
+- OpenMontage（Open Montage）は無料ですか？
+- はい、ソフトウェアはAGPL-3.0で無料です。ただしコーディングアシスタントとクラウドのメディア提供元の費用は別途かかります。ストック素材とオフライン音声なら生成料金を避けられます。
+- OpenMontageのインストール方法と使い方は？
+- Python 3.10以降、FFmpeg、修正済みのNode.js、コーディングアシスタントを用意します。`git clone https://github.com/OpenMontageInc/OpenMontage.git`と`make setup`を実行し、フォルダーをアシスタントで開いて作りたい動画を説明します。
+- クラウド提供元、ストック素材、オフライン音声のPiperを使うなら不要です。ローカル動画モデルにはGPUが必要で、READMEは最低VRAMを示していません。
+- 予算上限はすべての有料API呼び出しを止めますか？
+- それだけでは止まりません。同梱の`config.yaml`は警告モードで、未解決の[Issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723)は本番コードがコスト追跡機能を生成していないと報告しています。各提供元側で支出上限を設定してください。
+- AGPL-3.0は商用利用を認めますが、ネットワーク経由で提供する改変版を含め、ソースコード公開の義務があります。レンダラーのRemotionには[独自のライセンス](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md)があり、個人、非営利団体、従業員3人以下の企業は無料です。提供元の規約と素材の権利も確認してください。これは法的助言ではありません。
+- OpenMontage StudioはEUで使えますか？
+- まだ使えません。2026年11月26日更新の[Studio利用規約](https://www.openmontage.video/terms.html)は、EU、EEA、英国、トルコでは提供していないとし、中国本土、香港、マカオなども対象外です。この規約はGitHubのツールキットには適用されません。
+- https://github.com/OpenMontageInc/OpenMontage
+- https://github.com/OpenMontageInc/OpenMontage/blob/main/docs/PROVIDERS.md
+- サイトとStudioのデータの扱い。2026年12月12日更新。
+- https://github.com/OpenMontageInc/OpenMontage/issues/723
+- コスト追跡機能が本番コードに組み込まれていないという未解決の報告。
+- https://www.openmontage.video/terms.html
+- 無料利用、地域制限、支払い。2026年11月26日更新。
+- https://github.com/remotion-dev/remotion/blob/main/LICENSE.md
+- レンダラーを無料で使える対象と、企業ライセンスが必要な対象。
+- OpenMontage 是一个采用 AGPL-3.0 许可的开源工具包，能把 Claude Code、Cursor 或 Copilot 这类 AI 编程助手变成视频制作工作室：你用日常语言描述想要的视频，智能体就会完成调研、写脚本、生成素材、剪辑和渲染。代码托管在 [GitHub 仓库 OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)；官网 [openmontage.video](https://www.openmontage.video/) 还预告了一款独立的桌面应用 OpenMontage 
+- OpenMontage 以 AGPL-3.0 许可证发布在 [OpenMontageInc/OpenMontage 仓库](https://github.com/OpenMontageInc/OpenMontage)，该仓库由个人账号 calesthio 迁移而来。最近一次推送是 2026年12月11日，说明项目仍在积极开发。
+- GitHub 星标：${starsFor('zh')('openmontage')}
+- OpenMontage 是一套开源流水线，让 AI 编程助手规划、生成并渲染完整视频，过程中设有审批环节和费用估算。
+- Backlot：本地分镜看板显示各阶段、场景卡片、所选服务商和支出，素材生成会在此暂停等待你批准
+- 功能列表来自 [README](https://github.com/OpenMontageInc/OpenMontage) 和[官网](https://www.openmontage.video/)；项目每天都在变化，当前状态请以仓库为准。
+- README 介绍了费用估算、默认总额上限 10 美元和 0.50 美元审批阈值。随附设置为警告模式，未关闭的 [Issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) 指出生产代码从未创建费用追踪器。
+- 据 [Studio 条款](https://www.openmontage.video/terms.html)，使用自己的工具、智能体和服务商账号时免费；订阅价格尚未公布
+- 示例影片的费用是项目方自己给出的数字，并非你的视频报价。所有金额均为厂商公布的美元数值。
+- Python 3.10 或更高版本、FFmpeg、已打安全补丁的 Node.js 版本（22.23.4+、24.22.1+ 或 26.12.1+），以及 Claude Code、Cursor、Copilot、Windsurf 或 Codex 等助手
+- `git clone https://github.com/OpenMontageInc/OpenMontage.git`，然后运行 `cd OpenMontage` 和 `make setup`
+- [GitHub 上的 OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
+- 据官网在你的电脑上运行（Windows，或搭载 macOS 26 及以上的 Apple 芯片 Mac），配合 Claude Code 或 Codex；用积分支付的任务会发给外部供应商，其中多数提示词由 OpenAI 审核
+- 有关 Studio 数据流向的说明来自官网隐私政策（2026年12月12日更新）：Studio 会向 OpenMontage 发送账号和设备标识符；在你接受收集声明后，还会收集提示词、助手的最终回复和脚本。本评测未检查仓库或 Studio 的网络流量。
+- 你希望在付费生成前审批脚本和场景，并会在各服务商处自行设置支出上限
+- 你需要软件本身对每一次付费调用强制执行硬性支出上限
+- 各来源的数字不一：仓库简介称有 12 条流水线和 100 多个工具，README 称 10 多条并列出 11 条，流水线目录内有 12 个生产清单和 1 个测试清单
+- [Issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) 所述的预算缺口与源代码检索结果一致：费用追踪器只在测试中创建；未运行任何付费制作
+- 你选择的助手会收到你的提示词，每个接入的服务商会收到发给它的请求。在你接受收集声明后，Studio 还会收集提示词、最终回复和脚本，并称用于了解使用情况和改进 Studio。
+- OpenMontage（Open Montage）是免费的吗？
+- 是的，软件按 AGPL-3.0 免费提供。编程助手和云端媒体服务商仍需付费；使用素材库影片和离线配音可避免生成费用。
+- 先安装 Python 3.10+、FFmpeg、已打补丁的 Node.js 和一款编程助手，运行 `git clone https://github.com/OpenMontageInc/OpenMontage.git` 和 `make setup`，在助手中打开文件夹并描述你想要的视频。
+- 使用云端服务商、素材库影片或离线配音 Piper 时不需要。运行本地视频模型需要 GPU，README 未说明最低显存。
+- 仅靠设置不行。随附的 `config.yaml` 为警告模式，未关闭的 [Issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) 指出生产代码从未创建费用追踪器。请在各服务商处设置支出上限。
+- AGPL-3.0 允许商用，但附带公开源代码的义务，通过网络提供的修改版本也包括在内。渲染器 Remotion 有[单独的许可](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md)：个人、非营利组织和不超过 3 名员工的公司可免费使用。请核对服务商条款和素材版权；本文不构成法律意见。
+- OpenMontage Studio 在欧盟或中国大陆可用吗？
+- 目前不可用。2026年11月26日更新的 [Studio 条款](https://www.openmontage.video/terms.html) 写明，欧盟、欧洲经济区、英国和土耳其暂未开放，中国大陆、香港和澳门等地区也被排除。这些条款不适用于 GitHub 工具包。
+- https://github.com/OpenMontageInc/OpenMontage
+- https://github.com/OpenMontageInc/OpenMontage/blob/main/docs/PROVIDERS.md
+- 网站与 Studio 的数据处理方式，2026年12月12日更新。
+- https://github.com/OpenMontageInc/OpenMontage/issues/723
+- https://www.openmontage.video/terms.html
+- 免费使用、地区限制与付款，2026年11月26日更新。
+- https://github.com/remotion-dev/remotion/blob/main/LICENSE.md
+- O OpenMontage é um kit de ferramentas de código aberto sob a licença AGPL-3.0 que transforma um assistente de programação com IA, como Claude Code, Cursor ou Copilot, em um estúdio de produção de vídeo: você descreve um vídeo em linguagem simples e o agente pesquisa, escreve o roteiro, gera as mídia
+- O OpenMontage é publicado sob a licença AGPL-3.0 no [repositório OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage), para onde foi transferido da conta pessoal calesthio. O último push foi em 11 de dezembro de 2026, portanto o projeto está em desenvolvimento ativo.
+- Estrelas no GitHub: ${starsFor('pt')('openmontage')}
+- O OpenMontage é um pipeline de código aberto que permite a um assistente de código com IA planejar, gerar e renderizar vídeos completos, com aprovações e estimativas de custo pelo caminho.
+- Backlot: um painel local de storyboard mostra etapas, cartões de cena, provedores escolhidos e gastos, e a geração de recursos pausa ali até você aprovar
+- Lista de recursos do [README](https://github.com/OpenMontageInc/OpenMontage) e do [site](https://www.openmontage.video/); o projeto muda todos os dias, então consulte o repositório para ver o estado atual.
+- O README descreve estimativas de custo, um teto padrão de US$ 10 e um limite de aprovação de US$ 0,50. A configuração incluída usa o modo de aviso, e a [issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723), aberta, relata que nenhum código de produção cria o contador de custos.
+- Grátis com suas próprias ferramentas, agente e contas de provedor, segundo os [termos do Studio](https://www.openmontage.video/terms.html); não há preços de assinatura publicados
+- Os custos das demonstrações são números do próprio projeto, não um orçamento para o seu vídeo. Todos os valores são informados pelo fornecedor em dólares americanos.
+- Python 3.10 ou mais recente, FFmpeg, uma versão corrigida do Node.js (22.23.4+, 24.22.1+ ou 26.12.1+) e um assistente como Claude Code, Cursor, Copilot, Windsurf ou Codex
+- `git clone https://github.com/OpenMontageInc/OpenMontage.git`, depois `cd OpenMontage` e `make setup`
+- [OpenMontageInc/OpenMontage no GitHub](https://github.com/OpenMontageInc/OpenMontage)
+- Sem número de versão; último push em 11 de dezembro de 2026
+- No seu computador, segundo o site (Windows ou Mac com Apple Silicon e macOS 26 ou mais recente), com Claude Code ou Codex; o trabalho pago com créditos vai para fornecedores externos, e a OpenAI modera a maioria desses prompts
+- As informações sobre o fluxo de dados do Studio vêm da política de privacidade do site, atualizada em 12 de dezembro de 2026: o Studio envia identificadores de conta e dispositivo à OpenMontage e, depois que você aceita um aviso de coleta, coleta também prompts, respostas finais do assistente e rote
+- Você quer aprovar roteiro e cenas antes de qualquer geração paga e vai definir limites de gasto em cada provedor
+- Você precisa que o próprio software imponha um teto rígido a cada chamada paga
+- Os números variam conforme a fonte: a descrição do repositório diz 12 pipelines e mais de 100 ferramentas, o README fala em mais de 10 pipelines e lista 11, e a pasta de pipelines contém 12 manifestos de produção e um de teste
+- Nenhum preço foi publicado para assinaturas ou créditos do Studio
+- A falha de orçamento descrita na [issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) coincide com uma busca no código-fonte, onde o contador de custos só é criado nos testes; nenhuma produção paga foi executada
+- O assistente escolhido recebe seus prompts, e cada provedor conectado recebe as solicitações enviadas a ele. O Studio também coleta prompts, respostas finais e roteiros depois que você aceita o aviso de coleta, e diz usá-los para entender o uso e melhorar o Studio.
+- O OpenMontage (Open Montage) é grátis?
+- Sim, o software é gratuito sob a AGPL-3.0. Você continua pagando o assistente de código e os provedores de mídia na nuvem; imagens de arquivo e narração offline evitam taxas de geração.
+- Como instalar e usar o OpenMontage?
+- Instale o Python 3.10+, o FFmpeg, uma versão corrigida do Node.js e um assistente de código. Execute `git clone https://github.com/OpenMontageInc/OpenMontage.git` e `make setup`, abra a pasta no assistente e descreva o vídeo desejado.
+- O OpenMontage precisa de GPU?
+- Não para provedores na nuvem, imagens de arquivo ou narração offline com Piper. Você precisa de GPU para os modelos de vídeo locais, e o README não informa VRAM mínima.
+- Os limites de orçamento barram todas as chamadas pagas de API?
+- Sozinhos, não. O `config.yaml` incluído usa o modo de aviso, e a [issue #723](https://github.com/OpenMontageInc/OpenMontage/issues/723), aberta, relata que nenhum código de produção cria o contador de custos. Defina limites de gasto em cada provedor.
+- Posso usar o OpenMontage comercialmente?
+- A AGPL-3.0 permite uso comercial, mas exige o compartilhamento do código-fonte, inclusive em versões modificadas oferecidas pela rede. O renderizador Remotion tem [licença própria](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md): gratuita para pessoas físicas, organizações sem fins lu
+- O OpenMontage Studio está disponível na União Europeia?
+- Ainda não. Os [termos do Studio](https://www.openmontage.video/terms.html), atualizados em 26 de novembro de 2026, informam que ele não está disponível na UE, no EEE, no Reino Unido nem na Turquia e excluem outros locais, como China continental, Hong Kong e Macau. Esses termos não abrangem o kit de 
+- https://github.com/OpenMontageInc/OpenMontage
+- https://github.com/OpenMontageInc/OpenMontage/blob/main/docs/PROVIDERS.md
+- Plataformas e disponibilidade do Studio.
+- Tratamento de dados do site e do Studio, atualizada em 12 de dezembro de 2026.
+- https://github.com/OpenMontageInc/OpenMontage/issues/723
+- Issue #723: controle de orçamento
+- Relato aberto de que o contador de custos não está ligado ao código de produção.
+- https://www.openmontage.video/terms.html
+- Termos do OpenMontage Studio
+- Uso gratuito, limites territoriais e pagamentos, atualizados em 26 de novembro de 2026.
+- https://github.com/remotion-dev/remotion/blob/main/LICENSE.md
+- Quem pode usar o renderizador de graça e quem precisa de licença empresarial.
+- OpenMontage مجموعة أدوات مفتوحة المصدر برخصة AGPL-3.0 تحوّل مساعد برمجة بالذكاء الاصطناعي مثل Claude Code أو Cursor أو Copilot إلى استوديو لإنتاج الفيديو: تصف الفيديو بلغة بسيطة، فيقوم الوكيل بالبحث وكتابة السيناريو وتوليد المواد والمونتاج والتصيير. الشيفرة موجودة في [مستودع GitHub‏ OpenMontageInc/O
+- يُنشر OpenMontage بترخيص AGPL-3.0 في [مستودع OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)، وقد انتقل إليه من الحساب الشخصي calesthio. كان آخر دفع للشيفرة في 11 ديسمبر 2026، أي أن المشروع قيد التطوير النشط.
+- نجوم GitHub: ${starsFor('ar')('openmontage')}
+- OpenMontage خط إنتاج مفتوح المصدر يتيح لمساعد برمجة بالذكاء الاصطناعي تخطيط مقاطع فيديو كاملة وتوليدها وإخراجها، مع خطوات موافقة وتقديرات للتكلفة أثناء العمل.
+- Backlot: لوحة قصة مصورة محلية تعرض المراحل وبطاقات المشاهد والمزوّدين المختارين والإنفاق، ويتوقف توليد المواد عندها حتى توافق
+- قائمة الميزات من [README](https://github.com/OpenMontageInc/OpenMontage) و[الموقع الرسمي](https://www.openmontage.video/)؛ يتغير المشروع يوميًا، فراجع المستودع لمعرفة حالته الحالية.
+- يصف ملف README تقديرات للتكلفة وحدًّا إجماليًا افتراضيًا قدره 10 دولارات وعتبة موافقة قدرها 0.50 دولار. الإعدادات المرفقة في وضع التحذير، وتفيد [المشكلة #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) المفتوحة بأن شيفرة الإنتاج لا تنشئ متتبّع التكلفة.
+- مجاني مع أدواتك ووكيلك وحسابات المزوّدين الخاصة بك وفق [شروط Studio](https://www.openmontage.video/terms.html)؛ ولم تُنشر أسعار اشتراك
+- تكاليف الأفلام التجريبية أرقام المشروع نفسه وليست عرض سعر لمقطعك. جميع المبالغ أرقام معلنة من المزوّد بالدولار الأمريكي.
+- Python 3.10 أو أحدث، وFFmpeg، وإصدار مُرقّع من Node.js (22.23.4+ أو 24.22.1+ أو 26.12.1+)، ومساعد مثل Claude Code أو Cursor أو Copilot أو Windsurf أو Codex
+- `git clone https://github.com/OpenMontageInc/OpenMontage.git` ثم `cd OpenMontage` و`make setup`
+- [OpenMontageInc/OpenMontage على GitHub](https://github.com/OpenMontageInc/OpenMontage)
+- لا يوجد رقم إصدار؛ آخر دفع في 11 ديسمبر 2026
+- على حاسوبك وفق الموقع (Windows أو Mac بمعالج Apple Silicon ونظام macOS 26 أو أحدث) مع Claude Code أو Codex؛ العمل المدفوع بالأرصدة يُرسل إلى مورّدين خارجيين، وتراجع OpenAI معظم هذه الأوامر
+- البيانات المتعلقة بتدفق المعلومات في Studio مأخوذة من سياسة خصوصية الموقع المحدّثة في 12 ديسمبر 2026: يرسل Studio معرّفات الحساب والجهاز إلى OpenMontage، وبعد قبولك إشعار الجمع يجمع أيضًا الأوامر وردود المساعد النهائية والنصوص. لم تفحص هذه المراجعة حركة الشبكة للمستودع ولا لـ Studio.
+- تريد الموافقة على السيناريو والمشاهد قبل أي توليد مدفوع، وستضع حدود الإنفاق لدى كل مزوّد بنفسك
+- تحتاج إلى أن يفرض البرنامج نفسه سقف إنفاق صارمًا على كل استدعاء مدفوع
+- تختلف الأرقام بحسب المصدر: وصف المستودع يذكر 12 خط إنتاج وأكثر من 100 أداة، ويقول README إنها أكثر من 10 ويعرض 11 في جدول، ويضم مجلد خطوط الإنتاج 12 ملف إنتاج وملف اختبار واحدًا
+- لم يُنشر أي سعر لاشتراكات Studio أو أرصدته
+- تتفق ثغرة الميزانية في [المشكلة #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) مع بحث في الشيفرة المصدرية، إذ لا يُنشأ متتبّع التكلفة إلا في الاختبارات؛ ولم يُشغّل أي إنتاج مدفوع
+- يتلقى المساعد الذي تختاره أوامرك، ويتلقى كل مزوّد متصل الطلبات المرسلة إليه. ويجمع Studio أيضًا الأوامر والردود النهائية والنصوص بعد قبولك إشعار الجمع، ويقول إنه يستخدمها لفهم الاستخدام وتحسين Studio.
+- هل OpenMontage (اوبن مونتاج) مجاني؟
+- نعم، البرنامج مجاني بترخيص AGPL-3.0. لكنك تدفع مقابل مساعد البرمجة ومزوّدي الوسائط السحابيين؛ ويجنّبك استخدام اللقطات الجاهزة والتعليق الصوتي دون اتصال رسوم التوليد.
+- كيف أثبّت OpenMontage وأستخدمه؟
+- ثبّت Python 3.10+ وFFmpeg وإصدارًا مُرقّعًا من Node.js ومساعد برمجة. شغّل `git clone https://github.com/OpenMontageInc/OpenMontage.git` ثم `make setup`، وافتح المجلد في المساعد وصِف الفيديو الذي تريده.
+- هل يحتاج OpenMontage إلى معالج رسوميات؟
+- لا يحتاج إليه مع المزوّدين السحابيين أو اللقطات الجاهزة أو صوت Piper دون اتصال. تحتاج إلى GPU لنماذج الفيديو المحلية، ولا يذكر README حدًّا أدنى لذاكرة VRAM.
+- هل توقف حدود الميزانية كل استدعاء API مدفوع؟
+- ليست كافية وحدها. ملف `config.yaml` المرفق في وضع التحذير، وتفيد [المشكلة #723](https://github.com/OpenMontageInc/OpenMontage/issues/723) المفتوحة بأن شيفرة الإنتاج لا تنشئ متتبّع التكلفة. ضع حدود إنفاق لدى كل مزوّد.
+- هل يمكنني استخدام OpenMontage تجاريًا؟
+- يسمح AGPL-3.0 بالاستخدام التجاري لكنه يفرض التزامات بمشاركة الشيفرة المصدرية، بما يشمل النسخ المعدلة المقدمة عبر الشبكة. ولمحرك الإخراج Remotion [ترخيصه الخاص](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md): مجاني للأفراد والمنظمات غير الربحية والشركات التي لا يتجاوز عدد موظفيها 3. ر
+- هل OpenMontage Studio متاح في الاتحاد الأوروبي؟
+- ليس بعد. تنص [شروط Studio](https://www.openmontage.video/terms.html) المحدّثة في 26 نوفمبر 2026 على أنه غير متاح في الاتحاد الأوروبي والمنطقة الاقتصادية الأوروبية والمملكة المتحدة وتركيا، وتستثني مناطق أخرى منها البر الرئيسي للصين وهونغ كونغ وماكاو. ولا تشمل هذه الشروط حزمة الأدوات على GitHub.
+- https://github.com/OpenMontageInc/OpenMontage
+- https://github.com/OpenMontageInc/OpenMontage/blob/main/docs/PROVIDERS.md
+- منصات Studio ومدى توافره.
+- معالجة البيانات في الموقع وStudio، محدّثة في 12 ديسمبر 2026.
+- https://github.com/OpenMontageInc/OpenMontage/issues/723
+- المشكلة #723: تطبيق الميزانية
+- بلاغ مفتوح بأن متتبّع التكلفة غير موصول بشيفرة الإنتاج.
+- https://www.openmontage.video/terms.html
+- الاستخدام المجاني والقيود الإقليمية والدفع، محدّثة في 26 نوفمبر 2026.
+- https://github.com/remotion-dev/remotion/blob/main/LICENSE.md
+- من يحق له استخدام محرك الإخراج مجانًا ومن يحتاج إلى ترخيص شركة.
+- OpenMontage는 Claude Code, Cursor, Copilot 같은 AI 코딩 어시스턴트를 영상 제작 스튜디오로 바꿔 주는 AGPL-3.0 오픈소스 툴킷입니다. 만들고 싶은 영상을 일상적인 말로 설명하면 에이전트가 조사, 대본 작성, 소재 생성, 편집, 렌더링까지 진행합니다. 코드는 [GitHub 저장소 OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)에 있으며, 공식 사이트 [openmontage.video](https://www.op
+- OpenMontage는 AGPL-3.0 라이선스로 [OpenMontageInc/OpenMontage 저장소](https://github.com/OpenMontageInc/OpenMontage)에 공개되어 있으며, 개인 계정 calesthio에서 이곳으로 옮겨졌습니다. 마지막 푸시는 2026년 12월 11일로, 프로젝트는 활발히 개발되고 있습니다.
+- GitHub 스타: ${starsFor('ko')('openmontage')}
+- OpenMontage는 AI 코딩 어시스턴트가 완성 영상을 기획, 생성, 렌더링하는 오픈소스 파이프라인이며, 중간에 승인 단계와 비용 추정이 있습니다.
+- Backlot: 로컬 스토리보드 화면에 단계, 장면 카드, 선택된 제공업체, 지출이 표시되며, 소재 생성은 여기서 승인을 기다립니다
+- 기능 목록은 [README](https://github.com/OpenMontageInc/OpenMontage)와 [공식 사이트](https://www.openmontage.video/)를 근거로 합니다. 프로젝트는 매일 바뀌므로 현재 상태는 저장소에서 확인하십시오.
+- README는 비용 추정, 기본 총한도 10달러, 승인 기준 0.50달러를 설명합니다. 기본 설정은 경고 모드이며, 미해결 [이슈 #723](https://github.com/OpenMontageInc/OpenMontage/issues/723)은 실제 코드가 비용 추적기를 생성하지 않는다고 보고합니다.
+- [Studio 약관](https://www.openmontage.video/terms.html)에 따르면 자신의 도구, 에이전트, 제공업체 계정을 쓰면 무료이며, 구독 가격은 공개되지 않았습니다
+- 데모 영상 비용은 프로젝트가 밝힌 수치이며 사용자의 영상 견적이 아닙니다. 모든 금액은 제공사가 밝힌 미국 달러 기준입니다.
+- Python 3.10 이상, FFmpeg, 패치된 Node.js 릴리스(22.23.4+, 24.22.1+ 또는 26.12.1+), Claude Code, Cursor, Copilot, Windsurf, Codex 같은 어시스턴트
+- `git clone https://github.com/OpenMontageInc/OpenMontage.git` 실행 후 `cd OpenMontage`, `make setup`
+- [GitHub의 OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
+- 버전 번호 없음. 마지막 푸시는 2026년 12월 11일
+- 웹사이트에 따르면 사용자 컴퓨터에서 실행되며(Windows 또는 macOS 26 이상의 Apple Silicon Mac) Claude Code나 Codex를 사용합니다. 크레딧 작업은 외부 업체로 전송되고, 그 프롬프트 대부분은 OpenAI가 검수합니다
+- Studio의 데이터 흐름 설명은 2026년 12월 12일에 갱신된 웹사이트 개인정보 처리방침에 근거합니다. Studio는 계정과 기기 식별자를 OpenMontage로 보내며, 수집 안내에 동의하면 프롬프트, 어시스턴트의 최종 답변, 대본도 수집합니다. 이 리뷰는 저장소나 Studio의 네트워크 트래픽을 검사하지 않았습니다.
+- 유료 생성 전에 대본과 장면을 승인하고 싶고, 지출 한도는 각 제공업체에서 직접 설정할 분
+- 모든 유료 호출에 대한 엄격한 지출 한도를 소프트웨어가 직접 강제해야 하는 경우
+- 수치는 출처마다 다릅니다. 저장소 설명은 파이프라인 12개와 100개 이상의 도구를, README는 10개 이상이라 하며 표에 11개를 싣고, 파이프라인 폴더에는 제작용 매니페스트 12개와 테스트용 1개가 있습니다
+- Studio 구독이나 크레딧의 가격은 공개되지 않았습니다
+- [이슈 #723](https://github.com/OpenMontageInc/OpenMontage/issues/723)의 예산 문제는 소스 코드 검색 결과와도 일치합니다. 비용 추적기는 테스트에서만 생성됩니다. 유료 제작은 실행하지 않았습니다
+- 선택한 어시스턴트가 프롬프트를 받고, 연결한 각 제공업체는 자신에게 보낸 요청을 받습니다. Studio는 수집 안내에 동의하면 프롬프트, 최종 답변, 대본도 수집하며, 사용 현황 파악과 Studio 개선에 쓴다고 밝힙니다.
+- OpenMontage(오픈몽타주)는 무료인가요?
+- 네, 소프트웨어는 AGPL-3.0으로 무료입니다. 코딩 어시스턴트와 클라우드 미디어 제공업체 비용은 따로 듭니다. 스톡 영상과 오프라인 내레이션을 쓰면 생성 비용을 피할 수 있습니다.
+- OpenMontage는 어떻게 설치하고 사용하나요?
+- Python 3.10+, FFmpeg, 패치된 Node.js, 코딩 어시스턴트를 설치합니다. `git clone https://github.com/OpenMontageInc/OpenMontage.git`과 `make setup`을 실행한 뒤, 어시스턴트에서 폴더를 열고 원하는 영상을 설명하면 됩니다.
+- 클라우드 제공업체, 스톡 영상, 오프라인 음성 Piper를 쓰면 필요 없습니다. 로컬 영상 모델에는 GPU가 필요하며, README는 최소 VRAM을 명시하지 않습니다.
+- 예산 한도가 모든 유료 API 호출을 막아 주나요?
+- 설정만으로는 그렇지 않습니다. 기본 `config.yaml`은 경고 모드이며, 미해결 [이슈 #723](https://github.com/OpenMontageInc/OpenMontage/issues/723)은 실제 코드가 비용 추적기를 생성하지 않는다고 보고합니다. 각 제공업체에서 지출 한도를 설정하세요.
+- OpenMontage를 상업적으로 사용할 수 있나요?
+- AGPL-3.0은 상업적 이용을 허용하지만, 네트워크로 제공하는 수정 버전을 포함해 소스 코드 공개 의무가 따릅니다. 렌더러 Remotion에는 [별도 라이선스](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md)가 있어 개인, 비영리 단체, 직원 3명 이하 회사는 무료입니다. 제공업체 약관과 소재 권리를 확인하세요. 법률 자문이 아닙니다.
+- OpenMontage Studio는 EU에서 쓸 수 있나요?
+- 아직 안 됩니다. 2026년 11월 26일 갱신된 [Studio 약관](https://www.openmontage.video/terms.html)은 EU, EEA, 영국, 튀르키예에서 제공하지 않는다고 밝히며, 중국 본토, 홍콩, 마카오 등도 제외합니다. 이 약관은 GitHub 툴킷에는 적용되지 않습니다.
+- https://github.com/OpenMontageInc/OpenMontage
+- https://github.com/OpenMontageInc/OpenMontage/blob/main/docs/PROVIDERS.md
+- 웹사이트와 Studio의 데이터 처리 방식. 2026년 12월 12일 갱신.
+- https://github.com/OpenMontageInc/OpenMontage/issues/723
+- 비용 추적기가 실제 코드에 연결되지 않았다는 미해결 보고.
+- https://www.openmontage.video/terms.html
+- 무료 이용, 지역 제한, 결제. 2026년 11월 26일 갱신.
+- https://github.com/remotion-dev/remotion/blob/main/LICENSE.md
+- 렌더러를 무료로 쓸 수 있는 대상과 회사 라이선스가 필요한 대상.
