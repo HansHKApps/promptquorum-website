@@ -1,11 +1,6 @@
 // Local AI App Directory — Chatty-mini (layer: mobile)
-// New ToolRecord — Chatty-mini already had a table row in
-// local-llm-software-directory-2026.ts (all 9 locales, mobile-edge section)
-// and a dedicated review article (chatty-mini-review.ts), but no ToolRecord
-// file existed, so it was invisible to TOTAL_TOOL_COUNT and the hub page's
-// filters. Facts below are taken directly from the article's own existing row
-// text and storeLinks URL — not independently re-verified in this pass.
-// DRAFT — enrichment fields ('TODO'/null) are unverified and pending human review.
+// Facts re-verified 2026-12-13 against the Google Play listing, github.com/instance001/chatty-mini
+// (README, user manual, LICENSE) and instance001.github.io/privacy/chatty-mini.html.
 
 import type { ToolRecord } from './types'
 
@@ -14,20 +9,21 @@ export const app: ToolRecord = {
   name: 'Chatty-mini',
   categories: ['general-chat-clients'],
   interfaces: ['mobile'],
-  locality: 'local',
+  locality: 'hybrid', // local GGUF by default; optional bring-your-own-key cloud providers (Play listing, privacy policy)
   platforms: ['android'],
   worksWith: null,
   engine: 'builtin',
-  license: 'Free (unconfirmed)',
+  license: 'AGPL-3.0',
   price: 'free',
   hardware: null, // not documented in the source article row or otherwise researched
-  stars: null, // no public repo referenced in the source article
+  stars: null, // repo github.com/instance001/chatty-mini, no stars at check time
   addedDate: null, // not derivable from the source article
   status: 'listed',
   uses: ['phone', 'chat'],
-  url: null,
+  url: 'github.com/instance001/chatty-mini',
   storeLinks: {
     googlePlay: 'https://play.google.com/store/apps/details?id=io.instance001.chatmini',
+    github: 'https://github.com/instance001/chatty-mini',
   },
   tagline: {
     en: 'Runs GGUF models offline on Android, portrait-first, from indie developer Fractal Media Infrastructure',
@@ -42,6 +38,6 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'chatty-mini-review', // dedicated PromptQuorum review
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-09-15', // Google Play updated-on, read 2026-10-16
-  lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=io.instance001.chatmini',
+  lastUpstreamUpdate: '2026-10-14', // last GitHub push (newer than the Play update of 2026-09-15), read 2026-12-13
+  lastUpstreamUpdateSource: 'https://github.com/instance001/chatty-mini',
 }
