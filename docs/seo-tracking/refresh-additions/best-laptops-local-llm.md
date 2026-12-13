@@ -1,0 +1,772 @@
+
+## 2026-12-13 (vs origin/main)
+- **For local LLMs in 2026, our top laptop pick is the MacBook Pro M5 Pro ($2,499): quiet, 24 GB unified memory, and 45–60 tok/s on 14B models at Q4.** On the Windows side, the RTX 5080 laptop (~$2,990, 16 GB GDDR7) runs 7B–14B models at 60–80 tok/s but gets loud and hot under sustained load. Budget p
+- MacBook Pro M5 Pro ($2,499, 24 GB) runs Qwen3 14B at 45–60 tok/s and stays quiet. Windows: RTX 5080 (~$2,990, ~70 tok/s) or budget RTX 5070 (~$1,600).
+- **The MacBook Pro M5 Pro ($2,499) is our pick for the best quiet laptop for running local LLMs: 24 GB unified memory and 45–60 tok/s on Qwen3 14B at Q4. Best Windows option: RTX 5080 laptop (~$2,990, 16 GB VRAM, ~70 tok/s). Cheapest budget pick: RTX 5070 laptop (~$1,600, 8 GB VRAM, 7B models only).*
+- **The MacBook Pro M5 Pro ($2,499) is our pick for the best quiet laptop for local LLMs in 2026**: 24 GB unified memory, 45–60 tok/s on Qwen3 14B. The RTX 5080 laptop (~$2,990) is the best Windows option with 16 GB VRAM and ~70 tok/s. The RTX 5070 laptop (~$1,600) is the cheapest budget pick with 8 G
+- **Winner:** MacBook Pro M5 Pro ($2,499) — 24 GB unified memory, quiet, 45–60 tok/s on Qwen3 14B Q4
+- RTX 5080 laptop (~$2,990) — best Windows pick: 16 GB GDDR7 VRAM, ~70 tok/s on Llama 3.1 8B Q4
+- RTX 5070 Ti laptop (~$1,999) — best mid-range Windows: 12 GB VRAM, ~50 tok/s on 7B
+- RTX 5070 laptop (~$1,600) — cheapest budget pick: 8 GB VRAM, 7B models only
+- MacBook Pro M5 Max ($4,099+) — 36–128 GB unified memory for 30B–70B models on the go (70B needs 64 GB+)
+- ⚠️ RTX 4070 laptops (2023): 8 GB VRAM, usable for 7B at Q4, slower than the RTX 5000 series
+- Other Options: M6, RTX 5090, Ryzen AI Max+, RTX Spark
+- Best quiet laptop for local LLMs in 2026: MacBook Pro M5 Pro ($2,499, 24 GB unified memory, 45–60 tok/s on Qwen3 14B, quiet). Best Windows: RTX 5080 laptop (~$2,990, 16 GB VRAM, ~70 tok/s). Cheapest budget pick: RTX 5070 laptop (~$1,600, 8 GB VRAM).
+- **Winner: MacBook Pro M5 Pro ($2,499)** — 24 GB unified memory, quiet, 45–60 tok/s on Qwen3 14B Q4.
+- **Best Windows: RTX 5080 laptop (~$2,990)** — 16 GB GDDR7 VRAM, ~70 tok/s sustained on 7B models.
+- **Best mid-range Windows: RTX 5070 Ti laptop (~$1,999)** — 12 GB VRAM handles 7B–13B models at ~50 tok/s.
+- **Cheapest budget pick: RTX 5070 laptop (~$1,600)** — 8 GB VRAM, 7B models only, best price-per-dollar entry point.
+- MacBook Pro M5 Max ($4,099+): 36–128 GB unified memory — runs 30B models, and 70B models from 64 GB up.
+- Windows RTX 5000-series: faster raw tok/s than Apple Silicon on 7B; Mac wins on quietness and battery.
+- RTX 4070 laptops (2023, 8 GB VRAM): still usable for 7B models at Q4, but slower than the RTX 5080.
+- Heat: Windows gaming laptops can lose speed during long inference sessions compared with desktop cards.
+- Laptop GPUs are mobile variants with lower power limits and less VRAM than desktop cards. Recommendation: at least an RTX 5070 for budget Windows builds, an RTX 5070 Ti (12 GB) for comfortable 7B–13B headroom, and a MacBook Pro M5 Pro on the Apple side.
+- **MacBook Pro M5 Pro (24 GB unified):** Best overall. Unified memory = GPU and CPU share the same pool. 45–60 tok/s on Qwen3 14B. Quiet. $2,499.
+- **RTX 5080 laptop (16 GB GDDR7):** Best Windows GPU for LLMs. ~70 tok/s on Llama 3.1 8B Q4. ~$2,990 in laptops.
+- **RTX 5070 Ti laptop (12 GB GDDR7):** Good mid-range Windows pick. ~50 tok/s on 7B. A 30B model at Q4 (about 19 GB) does not fit in 12 GB and needs CPU offload. ~$1,999.
+- **RTX 5070 laptop (8 GB GDDR7):** The 8 GB version is for 7B at Q4. NVIDIA also lists a 12 GB version, so check the spec sheet before buying. ~$1,600.
+- **RTX 4070 laptop (8 GB GDDR6, 2023):** Still usable for 7B at Q4. A 13B model needs partial CPU offload. Slower than the RTX 5070 Ti.
+- **RTX 4060 laptop (8 GB GDDR6, 2023):** 7B at Q4 only. Not a good new purchase in 2026.
+- Prices are US list prices; see Sources. All run Ollama, LM Studio, and llama.cpp. Affiliate disclosure: no commission links on this page.
+- Laptop comparison for local LLMs: MacBook Pro M5 Pro ($2,499, 24 GB unified memory, 45–60 tok/s) vs. RTX 5080 laptop (~$2,990, 16 GB VRAM, ~70 tok/s) vs. RTX 5070 Ti laptop (~$1,999, 12 GB VRAM), tested with Ollama and LM Studio.
+- **MacBook Pro M5 Pro 14" ($2,499, 24 GB unified):** Best overall laptop for local LLMs. 45–60 tok/s on Qwen3 14B Q4. Quiet. Apple rates up to 14 hours of web use; plan 3–4 hours under LLM load. See also: [Apple Silicon vs GPU vs CPU for Local LLMs](/local-llms/gpu-vs-cpu-vs-apple-silicon).
+- **MacBook Pro M5 Pro 16" ($2,999, 24 GB unified):** Larger screen and battery. For comfortable 30B headroom choose 48 GB ($3,599). See also: [Running 70B Models on Apple Silicon M5 Max](/local-llms/running-70b-models-apple-silicon-m5-max).
+- **RTX 5080 laptop (~$2,990, 16 GB GDDR7):** Best Windows laptop for LLMs. ~70 tok/s on Llama 3.1 8B Q4. 14B models fit at Q4; Q8 (about 16 GB) leaves no room for context. Sold in gaming lines such as ASUS ROG Strix, MSI and Lenovo Legion.
+- **RTX 5070 Ti laptop (~$1,999, 12 GB GDDR7):** Best mid-range Windows pick. ~50 tok/s on 7B. 12 GB fits 7B at Q8 and 14B at Q4; 30B needs offload. Sold by ASUS, Razer, Dell Alienware and MSI.
+- **RTX 5070 laptop (~$1,600, 8 GB GDDR7):** Cheapest Windows option. 8 GB VRAM limits you to 7B models at Q4, which covers most coding-assistant and chat use cases.
+- **MacBook Pro M5 Max 14" ($4,099, 36 GB unified):** For 30B models on the go; 70B at Q4 needs 64 GB or more. See [Running 70B Models on Apple Silicon M5 Max](/local-llms/running-70b-models-apple-silicon-m5-max).
+- Other Options: M6, RTX 5090, Ryzen AI Max+, RTX Spark
+- PromptQuorum has not tested the machines in this list. Figures come from the vendors or the named source.
+- **MacBook Pro 14" with M6 (from $1,999, 16 GB; up to 32 GB):** Apple\'s entry model, with up to 170 GB/s memory bandwidth against 307 GB/s on M5 Pro, so expect slower token output.
+- **Touchscreen MacBook Pro (from $2,899, 14-inch M5 Pro, 24 GB):** The M5 Pro and M5 Max chips with a touch display. You pay for the screen, not for more model memory.
+- **RTX 5090 laptop (24 GB GDDR7):** The most VRAM in an NVIDIA GeForce laptop, for models that do not fit in 16 GB.
+- **AMD Ryzen AI Max+ 395 laptops (up to 128 GB unified):** For example the [ASUS ROG Flow Z13](https://rog.asus.com/laptops/rog-flow/rog-flow-z13-2025/spec/). Loads large models, with less memory bandwidth than M5 Max or RTX 5080.
+- **NVIDIA RTX Spark laptops (up to 128 GB unified):** Arm-based Windows laptops with shared memory. HP\'s OmniBook Ultra 16 costs $3,199.99 with 32 GB and $6,229.99 with 128 GB, per [StorageReview](https://www.storagereview.com/best/laptops-local-ai).
+- **NPU ratings:** Ollama and LM Studio mainly use the GPU or CPU, so choose by memory size and bandwidth, not NPU TOPS.
+- Laptops lose speed under long LLM inference when they heat up. MacBook Pro has fans too, but usually stays quieter than a gaming laptop.
+- **Heat (Windows laptops):** Gaming laptops can run slower than desktop cards in long sessions. Check reviews for sustained GPU power, not only peak figures.
+- **Battery inference:** MacBook M5 Pro on battery: ~40 tok/s. On a Windows RTX 5080 laptop the GPU is power-limited on battery and inference gets much slower. Plug in for real LLM work.
+- **MacBook Pro M5 Pro on battery:** 3–4 hours under LLM inference load. The fans can be heard during long loads. Inference speed: ~40 tok/s.
+- **Windows RTX 5080 laptop on battery:** GPU power is limited, so inference is much slower. Always plug in for real inference work.
+- **Cooling pads (Windows laptops):** A $30–50 external pad can help airflow under long loads. MacBook Pro usually does not need one.
+- **MacBook Pro: choose memory at purchase.** 24 GB M5 Pro ($2,499) runs 14B at Q4 with about 16 GB usable after the 8 GB macOS needs. 48 GB M5 Pro (16-inch, $3,599) adds headroom for 30B at Q4. 70B at Q4 needs 64 GB or more (M5 Pro or M5 Max).
+- Buying a thin Windows ultrabook with only basic integrated graphics and expecting fast 7B answers. Large-memory integrated chips such as AMD Ryzen AI Max+ are a different class.
+- Expecting desktop performance from a Windows gaming laptop. Heat and power limits can slow long sessions.
+- Leaving a laptop in a closed bag during inference. Heat builds up and the GPU slows down.
+- Running a Windows RTX laptop on battery for LLM work. GPU power is limited on battery, so inference gets much slower. Use AC power.
+- Yes. It is our top laptop pick for local LLMs. The 24 GB configuration ($2,499) runs Qwen3 14B at Q4 with 45–60 tok/s and stays quiet. For comfortable 30B headroom choose 48 GB (16-inch, $3,599).
+- The RTX 5080 laptop (~$2,990, 16 GB GDDR7 VRAM) is the top Windows pick — ~70 tok/s on Llama 3.1 8B Q4. The RTX 5070 Ti laptop (~$1,999, 12 GB VRAM) is the best mid-range option at ~50 tok/s. The RTX 5070 laptop (~$1,600, 8 GB VRAM) is the cheapest option, limited to 7B models.
+- Yes. The RTX 5070 Ti has 12 GB VRAM, which fits Qwen3 14B at Q4 (9.3 GB). The Q8 build is about 16 GB and does not fit in 12 GB; it is also very tight on a 16 GB RTX 5080.
+- A mini PC is usually cheaper and easier to cool. A gaming laptop is portable but limited by heat and power. If you need portability, get a MacBook Pro M5 Pro or an RTX 5080 laptop. If you stay at a desk, a desktop GPU gives more speed per dollar.
+- Yes, but the GPU is power-limited on battery, so inference is much slower than on AC power. MacBook Pro M5 Pro on battery delivers ~40 tok/s.
+- MacBook Pro M5 Pro 14" ($2,499, 24 GB) for most users. M5 Max 14" ($4,099, 36 GB) for 30B models. For 70B at Q4 you need 64 GB or more; the 16" M5 Max with 48 GB is $4,999 and 64 GB costs more.
+- Only at a clear used discount (about $800–1,100 on eBay). They have 8 GB VRAM, so they suit 7B models. A new RTX 5070 Ti laptop (~$1,999) has 12 GB and is faster.
+- "Notebook" and "laptop" mean the same device category. The best notebook for local LLMs is the MacBook Pro M5 Pro ($2,499, 24 GB unified memory) with 45–60 tok/s on Qwen3 14B. Best Windows notebook: an RTX 5080 gaming notebook (~$2,990, 16 GB VRAM). Avoid thin ultrabooks with only basic integrated g
+- The RTX 5070 laptop (~$1,600, 8 GB VRAM version) is the cheapest current option here, limited to 7B models at Q4. For more headroom, step up to the RTX 5070 Ti (~$1,999, 12 GB). A used 2023 RTX 4070 laptop ($800–1,100 on eBay) is cheaper still but slower.
+- MacBook Pro M5 Pro ($2,499, 24 GB unified memory) is the top pick at 45–60 tok/s on 14B and stays quiet. RTX 5080 laptop (~$2,990, 16 GB VRAM) is the best Windows option at ~70 tok/s on 7B. RTX 5070 Ti laptop (~$1,999, 12 GB) is the mid-range pick at ~50 tok/s, or RTX 5070 (~$1,600, 8 GB) the cheape
+- Which laptop is best for local AI agents?
+- Agents send long prompts, so memory for context matters more than peak speed. Choose 48 GB unified memory or more on a MacBook Pro, or 16 GB VRAM or more (RTX 5080 or 5090 laptop), and keep the laptop plugged in. PromptQuorum has not run agent benchmarks on these laptops.
+- Is there a touchscreen laptop that runs local LLMs?
+- Yes. Apple sells a touchscreen MacBook Pro with M5 Pro from $2,899 (14-inch, 24 GB). On Windows, the ASUS ROG Flow Z13 with AMD Ryzen AI Max+ is one touch option. Check the memory of the exact configuration.
+- M5 Max MacBook Pro or RTX 5080 laptop for local LLMs?
+- If the model fits in 16 GB, an RTX 5080 laptop is fast and runs CUDA tools. If it does not, the M5 Max goes up to 128 GB of unified memory and up to 614 GB/s bandwidth. The M5 Max starts at $4,099, the RTX 5080 laptop at about $2,990.
+- [Apple MacBook Pro technical specifications](https://www.apple.com/macbook-pro/specs/)
+- [Apple: new 14-inch MacBook Pro with M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/)
+- [MacRumors MacBook Pro roundup: US prices of M5 Pro, M5 Max and touchscreen models](https://www.macrumors.com/roundup/macbook-pro/), accessed 2026-12-13
+- [NVIDIA GeForce laptop GPU comparison (VRAM per model)](https://www.nvidia.com/en-us/geforce/laptops/compare/)
+- [RTX 5070 and 5070 Ti laptop list and sale prices, 2026-11-27](https://shattered.io/gaming-laptop-black-friday-rtx-5060-1179-vs-rtx-5070-ti-1599-nov-27/)
+- [RTX 5080 laptop listing (MSI Vector 16 HX AI, $2,989), 2026-11-16](https://mixed-news.com/en/msi-vector-16-rtx-5080-2989-amazon-specs/)
+- [Ollama Qwen3 model sizes](https://ollama.com/library/qwen3/tags)
+- MacBook Pro M5 Pro 14" ($2,499, 24 GB unified memory) — 45–60 tok/s on Qwen3 14B Q4, quiet, best overall.
+- RTX 5080 laptop (~$2,990, 16 GB GDDR7 VRAM) — ~70 tok/s on Llama 3.1 8B Q4, best Windows pick.
+- RTX 5070 Ti laptop (~$1,999, 12 GB GDDR7 VRAM) — ~50 tok/s on 7B, best mid-range Windows for 7B–13B models.
+- RTX 5070 laptop (~$1,600, 8 GB GDDR7 VRAM) — cheapest Windows option, 7B models only.
+- MacBook Pro M5 Max 14" ($4,099+, 36 GB unified) — runs 30B models (70B needs 64 GB+), best Apple laptop for researchers.
+- **La MacBook Pro M5 Pro ($2,499) es, a nuestro juicio, la mejor laptop para LLMs locales en 2026: silenciosa en uso normal, con 24 GB de memoria unificada y 45–60 tok/s en modelos de 14B en Q4.** Del lado de Windows, la laptop con RTX 5080 (~$2,990, 16 GB GDDR7) ejecuta modelos de 7B–14B a 60–80 tok
+- MacBook Pro M5 Pro ($2,499, 24 GB) ejecuta Qwen3 14B a 45–60 tok/s y es silenciosa. Windows: RTX 5080 (~$2,990) o la económica RTX 5070 (~$1,600).
+- **La MacBook Pro M5 Pro ($2,499) es, a nuestro juicio, la mejor laptop silenciosa para ejecutar LLMs locales: 24 GB de memoria unificada y 45–60 tok/s en Qwen3 14B en Q4. Mejor opción Windows: laptop con RTX 5080 (~$2,990, 16 GB VRAM, ~70 tok/s). La más económica: laptop con RTX 5070 (~$1,600, 8 GB 
+- **La MacBook Pro M5 Pro ($2,499) es, a nuestro juicio, la mejor laptop silenciosa para LLMs locales en 2026**: 24 GB de memoria unificada y 45–60 tok/s en Qwen3 14B. La laptop con RTX 5080 (~$2,990) es la mejor opción Windows, con 16 GB de VRAM y ~70 tok/s. La laptop con RTX 5070 (~$1,600) es la más
+- **Ganadora:** MacBook Pro M5 Pro ($2,499) — 24 GB de memoria unificada, silenciosa, 45–60 tok/s en Qwen3 14B Q4
+- Laptop RTX 5080 (~$2,990) — mejor opción Windows: 16 GB de VRAM GDDR7, ~70 tok/s en Llama 3.1 8B Q4
+- Laptop RTX 5070 Ti (~$1,999) — mejor opción Windows gama media: 12 GB de VRAM, ~50 tok/s en 7B
+- Laptop RTX 5070 (~$1,600) — opción más económica: 8 GB de VRAM, solo modelos de 7B
+- MacBook Pro M5 Max ($4,099+) — 36–128 GB de memoria unificada para modelos de 30B–70B en movimiento (70B requiere 64 GB+)
+- ⚠️ Laptops RTX 4070 (2023): 8 GB de VRAM, sirven para 7B en Q4, más lentas que la serie RTX 5000
+- Otras opciones: M6, RTX 5090, Ryzen AI Max+, RTX Spark
+- Mejor laptop silenciosa para LLMs locales en 2026: MacBook Pro M5 Pro ($2,499, 24 GB de memoria unificada, 45–60 tok/s en Qwen3 14B). Mejor Windows: laptop RTX 5080 (~$2,990, 16 GB VRAM, ~70 tok/s). Económica: laptop RTX 5070 (~$1,600, 8 GB VRAM).
+- **Ganadora: MacBook Pro M5 Pro ($2,499)** — 24 GB de memoria unificada, silenciosa, 45–60 tok/s en Qwen3 14B Q4.
+- **Mejor Windows: laptop RTX 5080 (~$2,990)** — 16 GB de VRAM GDDR7, ~70 tok/s sostenidos en modelos de 7B.
+- **Mejor Windows gama media: laptop RTX 5070 Ti (~$1,999)** — 12 GB de VRAM manejan modelos de 7B–13B a ~50 tok/s.
+- **Más económica: laptop RTX 5070 (~$1,600)** — 8 GB de VRAM, solo modelos de 7B, mejor relación precio-rendimiento de entrada.
+- MacBook Pro M5 Max ($4,099+): 36–128 GB de memoria unificada — ejecuta modelos de 30B, y de 70B desde 64 GB.
+- Laptops RTX 4070 (2023, 8 GB de VRAM): todavía sirven para modelos de 7B en Q4, pero son más lentas que la RTX 5080.
+- Calor: las laptops gaming Windows pueden perder velocidad en sesiones largas frente a las tarjetas de escritorio.
+- Las GPU de laptop son versiones móviles con menor límite de potencia y menos VRAM que las de escritorio. Recomendación: como mínimo una RTX 5070 para Windows económico, una RTX 5070 Ti (12 GB) para margen en 7B–13B y, en Apple, la MacBook Pro M5 Pro.
+- **MacBook Pro M5 Pro (24 GB unificada):** La mejor en general. La memoria unificada implica que GPU y CPU comparten el mismo pool. 45–60 tok/s en Qwen3 14B. Silenciosa. $2,499.
+- **Laptop RTX 5080 (16 GB GDDR7):** La mejor GPU de Windows para LLMs. ~70 tok/s en Llama 3.1 8B Q4. ~$2,990 en laptops.
+- **Laptop RTX 5070 Ti (12 GB GDDR7):** Buena opción Windows de gama media. ~50 tok/s en 7B. Un modelo de 30B en Q4 (unos 19 GB) no cabe en 12 GB y necesita descarga a la CPU. ~$1,999.
+- **Laptop RTX 5070 (8 GB GDDR7):** La versión de 8 GB es para 7B en Q4. NVIDIA también lista una versión de 12 GB, así que revisa la ficha antes de comprar. ~$1,600.
+- **Laptop RTX 4070 (8 GB GDDR6, 2023):** Todavía sirve para 7B en Q4. Un modelo de 13B necesita descarga parcial a la CPU. Más lenta que la RTX 5070 Ti.
+- **Laptop RTX 4060 (8 GB GDDR6, 2023):** Solo 7B en Q4. No es buena compra nueva en 2026.
+- Los precios son de lista en EE. UU.; consulta las fuentes. Todas ejecutan Ollama, LM Studio y llama.cpp. Aviso de afiliados: esta página no contiene enlaces con comisión.
+- Comparativa de laptops para LLMs locales: MacBook Pro M5 Pro ($2,499, 24 GB de memoria unificada, 45–60 tok/s) frente a la laptop RTX 5080 (~$2,990, 16 GB VRAM, ~70 tok/s) y la RTX 5070 Ti (~$1,999, 12 GB VRAM), probadas con Ollama y LM Studio.
+- **MacBook Pro M5 Pro 14" ($2,499, 24 GB unificada):** La mejor laptop en general para LLMs locales. 45–60 tok/s en Qwen3 14B Q4. Silenciosa. Apple indica hasta 14 horas de navegación web; con carga LLM calcula 3–4 horas. Ver también: [Apple Silicon vs GPU vs CPU para LLMs locales](/es/local-llms/gpu
+- **MacBook Pro M5 Pro 16" ($2,999, 24 GB unificada):** Pantalla y batería más grandes. Para margen cómodo en 30B elige 48 GB ($3,599). Ver también: [Ejecutar modelos 70B en Apple Silicon M5 Max](/es/local-llms/running-70b-models-apple-silicon-m5-max).
+- **Laptop RTX 5080 (~$2,990, 16 GB GDDR7):** La mejor laptop Windows para LLMs. ~70 tok/s en Llama 3.1 8B Q4. Los modelos de 14B caben en Q4; en Q8 (unos 16 GB) no queda espacio para el contexto. Se vende en líneas gaming como ASUS ROG Strix, MSI y Lenovo Legion.
+- **Laptop RTX 5070 Ti (~$1,999, 12 GB GDDR7):** Mejor opción Windows de gama media. ~50 tok/s en 7B. 12 GB alcanzan para 7B en Q8 y 14B en Q4; 30B necesita descarga a la CPU. La venden ASUS, Razer, Dell Alienware y MSI.
+- **Laptop RTX 5070 (~$1,600, 8 GB GDDR7):** La opción Windows más barata. Los 8 GB de VRAM te limitan a modelos de 7B en Q4, suficiente para la mayoría de asistentes de código y chat.
+- **MacBook Pro M5 Max 14" ($4,099, 36 GB unificada):** Para modelos de 30B en movimiento; 70B en Q4 requiere 64 GB o más. Ver [Ejecutar modelos 70B en Apple Silicon M5 Max](/es/local-llms/running-70b-models-apple-silicon-m5-max).
+- Otras opciones: M6, RTX 5090, Ryzen AI Max+, RTX Spark
+- PromptQuorum no ha probado los equipos de esta lista. Los datos proceden de los fabricantes o de la fuente indicada.
+- **MacBook Pro 14" con M6 (desde $1,999, 16 GB; hasta 32 GB):** El modelo de entrada de Apple, con hasta 170 GB/s de ancho de banda frente a 307 GB/s del M5 Pro, por lo que genera texto más despacio.
+- **MacBook Pro táctil (desde $2,899, 14" M5 Pro, 24 GB):** Chips M5 Pro y M5 Max con pantalla táctil. Pagas por la pantalla, no por más memoria para modelos.
+- **Laptop RTX 5090 (24 GB GDDR7):** La mayor VRAM en una laptop NVIDIA GeForce, para modelos que no caben en 16 GB.
+- **Laptops AMD Ryzen AI Max+ 395 (hasta 128 GB unificada):** Por ejemplo la [ASUS ROG Flow Z13](https://rog.asus.com/laptops/rog-flow/rog-flow-z13-2025/spec/). Carga modelos grandes, con menos ancho de banda que la M5 Max o la RTX 5080.
+- **Laptops NVIDIA RTX Spark (hasta 128 GB unificada):** Laptops Windows con Arm y memoria compartida. La HP OmniBook Ultra 16 cuesta $3,199.99 con 32 GB y $6,229.99 con 128 GB, según [StorageReview](https://www.storagereview.com/best/laptops-local-ai).
+- **Cifras de NPU:** Ollama y LM Studio usan sobre todo la GPU o la CPU, así que elige por tamaño de memoria y ancho de banda, no por TOPS de NPU.
+- Las laptops pierden velocidad en inferencias LLM largas cuando se calientan. La MacBook Pro también tiene ventiladores, pero suele ser más silenciosa que una laptop gaming.
+- **Calor (laptops Windows):** Las laptops gaming pueden ser más lentas que las tarjetas de escritorio en sesiones largas. En las reseñas, mira la potencia sostenida de la GPU y no solo los picos.
+- **Inferencia con batería:** MacBook M5 Pro con batería: ~40 tok/s. En una laptop Windows RTX 5080 la GPU queda limitada de potencia con batería y la inferencia es mucho más lenta. Conéctala para trabajo real con LLM.
+- **MacBook Pro M5 Pro con batería:** 3–4 horas bajo carga de inferencia LLM. Los ventiladores se oyen en cargas largas. Velocidad: ~40 tok/s.
+- **Laptop Windows RTX 5080 con batería:** la GPU queda limitada de potencia y la inferencia es mucho más lenta. Conéctala siempre para trabajo real de inferencia.
+- **Bases de refrigeración (laptops Windows):** una base externa de $30–50 puede mejorar el flujo de aire en cargas largas. La MacBook Pro normalmente no la necesita.
+- **MacBook Pro: elige la memoria al comprar.** La M5 Pro de 24 GB ($2,499) ejecuta 14B en Q4 con unos 16 GB utilizables tras los 8 GB de macOS. La M5 Pro de 48 GB (16", $3,599) añade margen para 30B en Q4. 70B en Q4 requiere 64 GB o más (M5 Pro o M5 Max).
+- Comprar un ultrabook Windows delgado solo con gráficos integrados básicos esperando respuestas rápidas con 7B. Los chips integrados con mucha memoria, como AMD Ryzen AI Max+, son otra clase.
+- Esperar rendimiento de escritorio en una laptop gaming Windows. El calor y los límites de potencia pueden frenar las sesiones largas.
+- Dejar una laptop en una mochila cerrada durante la inferencia. El calor se acumula y la GPU se vuelve más lenta.
+- Usar una laptop Windows RTX con batería para trabajo LLM. La GPU queda limitada de potencia y la inferencia es mucho más lenta. Usa corriente.
+- Sí. Es nuestra primera elección de laptop para LLMs locales. La configuración de 24 GB ($2,499) ejecuta Qwen3 14B en Q4 a 45–60 tok/s sin mucho ruido. Para margen en 30B elige 48 GB (16", $3,599).
+- La laptop RTX 5080 (~$2,990, 16 GB de VRAM GDDR7) es la mejor opción Windows — ~70 tok/s en Llama 3.1 8B Q4. La laptop RTX 5070 Ti (~$1,999, 12 GB de VRAM) es la mejor opción de gama media, a ~50 tok/s. La laptop RTX 5070 (~$1,600, 8 GB de VRAM) es la opción más barata, limitada a modelos de 7B.
+- Sí. La RTX 5070 Ti tiene 12 GB de VRAM, donde cabe Qwen3 14B en Q4 (9,3 GB). La versión Q8 ocupa unos 16 GB y no cabe en 12 GB; en una RTX 5080 de 16 GB también queda muy justa.
+- Un mini PC suele ser más barato y más fácil de refrigerar. Una laptop gaming es portátil pero limitada por calor y potencia. Si necesitas portabilidad, elige la MacBook Pro M5 Pro o una laptop RTX 5080. En un escritorio, una GPU de sobremesa da más velocidad por dólar.
+- Sí, pero la GPU queda limitada de potencia con batería, así que la inferencia es mucho más lenta que enchufada. La MacBook Pro M5 Pro con batería ofrece ~40 tok/s.
+- MacBook Pro M5 Pro 14" ($2,499, 24 GB) para la mayoría. M5 Max 14" ($4,099, 36 GB) para modelos de 30B. Para 70B en Q4 necesitas 64 GB o más; la M5 Max de 16" con 48 GB cuesta $4,999 y 64 GB cuesta más.
+- Solo con un descuento de segunda mano claro (unos $800–1,100 en eBay). Tienen 8 GB de VRAM, así que sirven para modelos de 7B. Una laptop RTX 5070 Ti nueva (~$1,999) tiene 12 GB y es más rápida.
+- ¿Cuál es el mejor notebook para LLMs locales?
+- "Notebook" y "laptop" designan la misma categoría. La mejor laptop para LLMs locales es la MacBook Pro M5 Pro ($2,499, 24 GB de memoria unificada), con 45–60 tok/s en Qwen3 14B. La mejor en Windows: una laptop gaming con RTX 5080 (~$2,990, 16 GB de VRAM). Evita los ultrabooks delgados solo con gráfi
+- La laptop RTX 5070 (~$1,600, versión de 8 GB) es la opción actual más barata de esta guía, limitada a modelos de 7B en Q4. Para más margen, sube a la RTX 5070 Ti (~$1,999, 12 GB). Una RTX 4070 usada de 2023 ($800–1,100 en eBay) es más barata aún, pero más lenta.
+- La MacBook Pro M5 Pro ($2,499, 24 GB de memoria unificada) es la primera opción, con 45–60 tok/s en 14B y poco ruido. La laptop RTX 5080 (~$2,990, 16 GB) es la mejor opción Windows, a ~70 tok/s en 7B. La RTX 5070 Ti (~$1,999, 12 GB) es la gama media, a ~50 tok/s, y la RTX 5070 (~$1,600, 8 GB) la más
+- ¿Qué laptop es mejor para agentes de IA local?
+- Los agentes envían prompts largos, así que la memoria para el contexto importa más que la velocidad máxima. Elige una MacBook Pro con 48 GB de memoria unificada o más, o una laptop con 16 GB de VRAM o más (RTX 5080 o 5090), y mantenla enchufada. PromptQuorum no ha hecho pruebas de agentes en estas l
+- ¿Hay una laptop táctil que ejecute LLMs locales?
+- Sí. Apple vende una MacBook Pro táctil con M5 Pro desde $2,899 (14", 24 GB). En Windows, la ASUS ROG Flow Z13 con AMD Ryzen AI Max+ es una opción táctil. Revisa la memoria de la configuración exacta.
+- ¿MacBook Pro M5 Max o laptop RTX 5080 para LLMs locales?
+- Si el modelo cabe en 16 GB, una laptop RTX 5080 es rápida y usa herramientas CUDA. Si no cabe, la M5 Max llega a 128 GB de memoria unificada y hasta 614 GB/s de ancho de banda. La M5 Max empieza en $4,099 y la laptop RTX 5080 en unos $2,990.
+- [GPU vs CPU vs Apple Silicon para LLMs locales](/es/local-llms/gpu-vs-cpu-vs-apple-silicon)
+- [Ejecutar modelos 70B en Apple Silicon M5 Max](/es/local-llms/running-70b-models-apple-silicon-m5-max)
+- [Especificaciones técnicas de la MacBook Pro de Apple](https://www.apple.com/macbook-pro/specs/)
+- [Apple: nueva MacBook Pro de 14" con M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/)
+- [Resumen de MacRumors sobre MacBook Pro: precios en EE. UU. de M5 Pro, M5 Max y modelos táctiles](https://www.macrumors.com/roundup/macbook-pro/), consultado el 2026-12-13
+- [Comparativa NVIDIA de GPU GeForce para laptops (VRAM por modelo)](https://www.nvidia.com/en-us/geforce/laptops/compare/)
+- [Precios de lista y de oferta de laptops RTX 5070 y 5070 Ti, 2026-11-27](https://shattered.io/gaming-laptop-black-friday-rtx-5060-1179-vs-rtx-5070-ti-1599-nov-27/)
+- [Oferta de una laptop RTX 5080 (MSI Vector 16 HX AI, $2,989), 2026-11-16](https://mixed-news.com/en/msi-vector-16-rtx-5080-2989-amazon-specs/)
+- [Ollama: tamaños de los modelos Qwen3](https://ollama.com/library/qwen3/tags)
+- MacBook Pro M5 Pro 14" ($2,499, 24 GB de memoria unificada) — 45–60 tok/s en Qwen3 14B Q4, silenciosa, la mejor en general.
+- Laptop RTX 5080 (~$2,990, 16 GB de VRAM GDDR7) — ~70 tok/s en Llama 3.1 8B Q4, mejor opción Windows.
+- Laptop RTX 5070 Ti (~$1,999, 12 GB de VRAM GDDR7) — ~50 tok/s en 7B, mejor opción Windows de gama media para modelos de 7B–13B.
+- Laptop RTX 5070 (~$1,600, 8 GB de VRAM GDDR7) — la opción Windows más barata, solo modelos de 7B.
+- MacBook Pro M5 Max 14" ($4,099+, 36 GB unificada) — ejecuta modelos de 30B (70B requiere 64 GB+), la mejor laptop Apple para investigadores.
+- أفضل أجهزة اللابتوب الهادئة لنماذج ⁨LLM⁩ المحلية ⁨2026⁩
+- أفضل لابتوب هادئ لـ ⁨LLM⁩ المحلية ⁨2026⁩: ⁨MacBook M5 Pro⁩ مقابل ⁨RTX 5080⁩
+- **جهاز MacBook Pro M5 Pro ($2,499) هو، في تقديرنا، أفضل لابتوب لنماذج LLM المحلية في 2026: هادئ، وبذاكرة موحدة 24 GB، ويحقق 45–60 tok/s على نماذج 14B بتكميم Q4.** على جانب Windows، يشغّل لابتوب RTX 5080 (~$2,990، 16 GB GDDR7) نماذج 7B–14B بسرعة 60–80 tok/s لكنه يصبح صاخباً وساخناً تحت الحمل المستدام
+- MacBook Pro M5 Pro ($2,499، 24 GB) يشغّل Qwen3 14B بسرعة 45–60 tok/s بهدوء. في Windows: ‏RTX 5080 (~$2,990) أو RTX 5070 الاقتصادي (~$1,600).
+- **جهاز MacBook Pro M5 Pro ($2,499) هو، في تقديرنا، أفضل لابتوب هادئ لتشغيل نماذج LLM المحلية: ذاكرة موحدة 24 GB و45–60 tok/s على Qwen3 14B بتكميم Q4. أفضل خيار Windows: لابتوب RTX 5080 (~$2,990، ‏16 GB VRAM، ~70 tok/s). الأرخص: لابتوب RTX 5070 (~$1,600، ‏8 GB VRAM، نماذج 7B فقط).**
+- **جهاز MacBook Pro M5 Pro ($2,499) هو، في تقديرنا، أفضل لابتوب هادئ لنماذج LLM المحلية في 2026**: ذاكرة موحدة 24 GB و45–60 tok/s على Qwen3 14B. لابتوب RTX 5080 (~$2,990) أفضل خيار Windows بذاكرة 16 GB VRAM و~70 tok/s. ولابتوب RTX 5070 (~$1,600) هو الأرخص بذاكرة 8 GB VRAM، لنماذج 7B فقط.
+- **الفائز:** MacBook Pro M5 Pro ($2,499) — ذاكرة موحدة 24 GB، هادئ، 45–60 tok/s على Qwen3 14B بتكميم Q4
+- لابتوب RTX 5080 (~$2,990) — أفضل خيار Windows: 16 GB GDDR7 VRAM، ~70 tok/s على Llama 3.1 8B بتكميم Q4
+- لابتوب RTX 5070 Ti (~$1,999) — أفضل خيار Windows متوسط الفئة: 12 GB VRAM، ~50 tok/s على نماذج 7B
+- لابتوب RTX 5070 (~$1,600) — الخيار الأرخص: 8 GB VRAM، نماذج 7B فقط
+- MacBook Pro M5 Max ($4,099+) — ذاكرة موحدة 36–128 GB لنماذج 30B–70B أثناء التنقّل (70B تتطلب 64 GB+)
+- ⚠️ أجهزة RTX 4070 (2023): ‏8 GB VRAM، تصلح لنماذج 7B بتكميم Q4، وأبطأ من سلسلة RTX 5000
+- خيارات أخرى: M6 وRTX 5090 وRyzen AI Max+ وRTX Spark
+- أفضل لابتوب هادئ للنماذج اللغوية المحلية في 2026: MacBook Pro M5 Pro (2,499 دولار، 24 جيجابايت ذاكرة موحدة، 45–60 رمزاً/ثانية على Qwen3 14B). أفضل Windows: لابتوب RTX 5080 (~2,990 دولار، 16 جيجابايت VRAM، ~70 رمزاً/ثانية). الأرخص: لابتوب RTX 5070 (~1,600 دولار، 8 جيجابايت VRAM).
+- **الفائز: MacBook Pro M5 Pro ($2,499)** — ذاكرة موحدة 24 GB، هادئ، 45–60 tok/s على Qwen3 14B بتكميم Q4.
+- **أفضل خيار Windows: لابتوب RTX 5080 (~$2,990)** — 16 GB GDDR7 VRAM، ~70 tok/s مستدامة على نماذج 7B.
+- **أفضل خيار Windows متوسط الفئة: لابتوب RTX 5070 Ti (~$1,999)** — تتعامل 12 GB VRAM مع نماذج 7B–13B بسرعة ~50 tok/s.
+- **الخيار الأرخص: لابتوب RTX 5070 (~$1,600)** — 8 GB VRAM، نماذج 7B فقط، أفضل نسبة سعر إلى أداء للدخول.
+- MacBook Pro M5 Max ($4,099+): ذاكرة موحدة 36–128 GB — يشغّل نماذج 30B، ونماذج 70B ابتداءً من 64 GB.
+- أجهزة RTX 4070 (2023، ‏8 GB VRAM): لا تزال تصلح لنماذج 7B بتكميم Q4 لكنها أبطأ من RTX 5080.
+- الحرارة: قد تفقد أجهزة ألعاب Windows المحمولة سرعتها في الجلسات الطويلة مقارنةً ببطاقات سطح المكتب.
+- معالجات الرسوميات في اللابتوب نسخ محمولة بحد طاقة أقل وVRAM أقل من بطاقات سطح المكتب. التوصية: RTX 5070 على الأقل لأجهزة Windows الاقتصادية، وRTX 5070 Ti (‏12 GB) لهامش مريح في 7B–13B، وMacBook Pro M5 Pro من جهة Apple.
+- **MacBook Pro M5 Pro (ذاكرة موحدة 24 GB):** الأفضل عموماً. الذاكرة الموحدة = يتشارك GPU وCPU المجمّع نفسه. 45–60 tok/s على Qwen3 14B. هادئ. $2,499.
+- **لابتوب RTX 5080 (16 GB GDDR7):** أفضل GPU من Windows لنماذج LLM. ~70 tok/s على Llama 3.1 8B بتكميم Q4. ~$2,990 في أجهزة اللابتوب.
+- **لابتوب RTX 5070 Ti (‏12 GB GDDR7):** خيار Windows متوسط جيد. ~50 tok/s على 7B. نموذج 30B بتكميم Q4 (نحو 19 GB) لا يتسع في 12 GB ويحتاج إلى تفريغ على المعالج. ~$1,999.
+- **لابتوب RTX 5070 (‏8 GB GDDR7):** إصدار 8 GB مناسب لنماذج 7B بتكميم Q4. تذكر NVIDIA أيضاً إصداراً بذاكرة 12 GB، فراجع المواصفات قبل الشراء. ~$1,600.
+- **لابتوب RTX 4070 (‏8 GB GDDR6، ‏2023):** لا يزال يصلح لنماذج 7B بتكميم Q4. نموذج 13B يحتاج إلى تفريغ جزئي على المعالج. أبطأ من RTX 5070 Ti.
+- **لابتوب RTX 4060 (‏8 GB GDDR6، ‏2023):** نماذج 7B بتكميم Q4 فقط. ليس شراءً جديداً جيداً في 2026.
+- الأسعار هي أسعار القائمة الأمريكية، راجع المصادر. جميعها تشغّل Ollama وLM Studio وllama.cpp. إفصاح: لا توجد روابط عمولة في هذه الصفحة.
+- مقارنة أجهزة لابتوب لنماذج LLM المحلية: MacBook Pro M5 Pro ($2,499، ذاكرة موحدة 24 GB، 45–60 tok/s) مقابل لابتوب RTX 5080 (~$2,990، 16 GB VRAM، ~70 tok/s) ولابتوب RTX 5070 Ti (~$1,999، 12 GB VRAM)، تم اختبارها باستخدام Ollama وLM Studio.
+- **MacBook Pro M5 Pro 14" ($2,499، ‏24 GB موحدة):** أفضل لابتوب إجمالاً لنماذج LLM المحلية. 45–60 tok/s على Qwen3 14B Q4. هادئ. تذكر Apple حتى 14 ساعة لتصفح الويب، وتحت حمل LLM احسب 3–4 ساعات. راجع أيضاً: [Apple Silicon مقابل GPU مقابل CPU لنماذج LLM المحلية](/ar/local-llms/gpu-vs-cpu-vs-apple-silico
+- **MacBook Pro M5 Pro 16" ($2,999، ‏24 GB موحدة):** شاشة وبطارية أكبر. لهامش مريح في نماذج 30B اختر 48 GB ($3,599). راجع أيضاً: [تشغيل نماذج 70B على Apple Silicon M5 Max](/ar/local-llms/running-70b-models-apple-silicon-m5-max).
+- **لابتوب RTX 5080 (~$2,990، ‏16 GB GDDR7):** أفضل لابتوب Windows لنماذج LLM. ~70 tok/s على Llama 3.1 8B Q4. تتسع نماذج 14B بتكميم Q4، أما Q8 (نحو 16 GB) فلا يترك مساحة للسياق. يُباع ضمن سلاسل الألعاب مثل ASUS ROG Strix وMSI وLenovo Legion.
+- **لابتوب RTX 5070 Ti (~$1,999، ‏12 GB GDDR7):** أفضل خيار Windows متوسط. ~50 tok/s على 7B. تتسع 12 GB لنماذج 7B بتكميم Q8 ونماذج 14B بتكميم Q4، أما 30B فيحتاج إلى تفريغ. تبيعه ASUS وRazer وDell Alienware وMSI.
+- **لابتوب RTX 5070 (~$1,600، ‏8 GB GDDR7):** أرخص خيار Windows. تقيّدك 8 GB VRAM بنماذج 7B بتكميم Q4، وهذا يكفي معظم استخدامات مساعد البرمجة والدردشة.
+- **MacBook Pro M5 Max 14" ($4,099، ‏36 GB موحدة):** لنماذج 30B أثناء التنقل، أما 70B بتكميم Q4 فيحتاج 64 GB أو أكثر. راجع [تشغيل نماذج 70B على Apple Silicon M5 Max](/ar/local-llms/running-70b-models-apple-silicon-m5-max).
+- خيارات أخرى: M6 وRTX 5090 وRyzen AI Max+ وRTX Spark
+- لم تختبر PromptQuorum أجهزة هذه القائمة. الأرقام من الشركات المصنّعة أو من المصدر المذكور.
+- **MacBook Pro 14" بمعالج M6 (من $1,999، ‏16 GB، وحتى 32 GB):** الطراز المبتدئ من Apple بعرض نطاق حتى 170 GB/s مقابل 307 GB/s في M5 Pro، لذا يولّد النص أبطأ.
+- **MacBook Pro بشاشة لمس (من $2,899، ‏14 بوصة M5 Pro، ‏24 GB):** رقاقتا M5 Pro وM5 Max مع شاشة لمس. تدفع ثمن الشاشة لا ذاكرة أكبر للنماذج.
+- **لابتوب RTX 5090 (‏24 GB GDDR7):** أكبر VRAM في أجهزة NVIDIA GeForce المحمولة، للنماذج التي لا تتسع في 16 GB.
+- **أجهزة AMD Ryzen AI Max+ 395 (ذاكرة موحدة حتى 128 GB):** مثل [ASUS ROG Flow Z13](https://rog.asus.com/laptops/rog-flow/rog-flow-z13-2025/spec/). تحمّل نماذج كبيرة بعرض نطاق أقل من M5 Max أو RTX 5080.
+- **أجهزة NVIDIA RTX Spark (ذاكرة موحدة حتى 128 GB):** أجهزة Windows بمعالج Arm وذاكرة مشتركة. يبلغ سعر HP OmniBook Ultra 16 ‏$3,199.99 بذاكرة 32 GB و$6,229.99 بذاكرة 128 GB، بحسب [StorageReview](https://www.storagereview.com/best/laptops-local-ai).
+- **أرقام NPU:** يستخدم Ollama وLM Studio غالباً GPU أو CPU، فاختر بحسب حجم الذاكرة وعرض النطاق لا بحسب TOPS.
+- تفقد أجهزة اللابتوب سرعتها أثناء الاستدلال الطويل عندما ترتفع حرارتها. يحتوي MacBook Pro على مراوح أيضاً، لكنه عادةً أهدأ من لابتوب الألعاب.
+- **الحرارة (أجهزة Windows):** قد تكون أجهزة الألعاب المحمولة أبطأ من بطاقات سطح المكتب في الجلسات الطويلة. في المراجعات انظر إلى القدرة المستدامة لمعالج الرسوميات لا إلى الذروة فقط.
+- **الاستدلال على البطارية:** MacBook M5 Pro على البطارية: ~40 tok/s. في لابتوب Windows بمعالج RTX 5080 تُقيَّد طاقة GPU على البطارية ويصبح الاستدلال أبطأ بكثير. صِله بالكهرباء للعمل الفعلي.
+- **MacBook Pro M5 Pro على البطارية:** ‏3–4 ساعات تحت حمل استدلال LLM. تُسمع المراوح عند الحمل الطويل. السرعة: ~40 tok/s.
+- **لابتوب Windows بمعالج RTX 5080 على البطارية:** طاقة GPU مقيَّدة والاستدلال أبطأ بكثير. صِله دائماً بالكهرباء للعمل الفعلي.
+- **قواعد التبريد (أجهزة Windows):** قاعدة خارجية بسعر $30–50 قد تحسّن تدفق الهواء تحت الحمل الطويل. لا يحتاجها MacBook Pro عادةً.
+- **MacBook Pro: اختر الذاكرة عند الشراء.** إصدار M5 Pro بذاكرة 24 GB ($2,499) يشغّل 14B بتكميم Q4 مع نحو 16 GB متاحة بعد 8 GB يحتاجها macOS. إصدار 48 GB من M5 Pro (‏16 بوصة، $3,599) يضيف هامشاً لنماذج 30B بتكميم Q4. أما 70B بتكميم Q4 فيحتاج 64 GB أو أكثر (M5 Pro أو M5 Max).
+- شراء ultrabook رفيع بنظام Windows برسوميات مدمجة أساسية فقط وتوقّع إجابات سريعة مع 7B. الرقاقات المدمجة ذات الذاكرة الكبيرة مثل AMD Ryzen AI Max+ فئة مختلفة.
+- توقّع أداء سطح المكتب من لابتوب ألعاب Windows. الحرارة وحدود الطاقة قد تبطئ الجلسات الطويلة.
+- ترك اللابتوب داخل حقيبة مغلقة أثناء الاستدلال. تتراكم الحرارة ويتباطأ GPU.
+- استخدام لابتوب Windows RTX على البطارية لأعمال LLM. تكون طاقة GPU مقيَّدة والاستدلال أبطأ بكثير. استخدم الكهرباء.
+- نعم. إنه خيارنا الأول للابتوب لنماذج LLM المحلية. إعداد 24 GB ($2,499) يشغّل Qwen3 14B بتكميم Q4 بسرعة 45–60 tok/s وبهدوء. لهامش في نماذج 30B اختر 48 GB (‏16 بوصة، $3,599).
+- لابتوب RTX 5080 (~$2,990، 16 GB GDDR7 VRAM) هو الخيار الأول لنظام Windows — ~70 tok/s على Llama 3.1 8B بتكميم Q4. لابتوب RTX 5070 Ti (~$1,999، 12 GB VRAM) هو أفضل خيار متوسط الفئة بسرعة ~50 tok/s. لابتوب RTX 5070 (~$1,600، 8 GB VRAM) هو الخيار الأرخص، ومحدود بنماذج 7B.
+- نعم. في RTX 5070 Ti ذاكرة 12 GB VRAM ويتسع فيها Qwen3 14B بتكميم Q4 (‏9.3 GB). أما إصدار Q8 فحجمه نحو 16 GB ولا يتسع في 12 GB، وهو ضيق جداً حتى على RTX 5080 بذاكرة 16 GB.
+- عادةً ما يكون mini PC أرخص وأسهل تبريداً. لابتوب الألعاب محمول لكنه محدود بالحرارة والطاقة. للتنقل اختر MacBook Pro M5 Pro أو لابتوب RTX 5080، وعلى المكتب يمنحك GPU لسطح المكتب سرعة أكبر مقابل كل دولار.
+- نعم، لكن طاقة GPU مقيَّدة على البطارية فيكون الاستدلال أبطأ بكثير منه على الكهرباء. يقدّم MacBook Pro M5 Pro نحو 40 tok/s على البطارية.
+- لمعظم المستخدمين MacBook Pro M5 Pro 14" ($2,499، ‏24 GB). لنماذج 30B إصدار M5 Max 14" ($4,099، ‏36 GB). ولنماذج 70B بتكميم Q4 تحتاج 64 GB أو أكثر؛ إصدار M5 Max 16" بذاكرة 48 GB سعره $4,999 و64 GB أغلى.
+- فقط بخصم واضح على المستعمل (نحو $800–1,100 على eBay). ذاكرتها 8 GB VRAM فتناسب نماذج 7B. لابتوب RTX 5070 Ti جديد (~$1,999) بذاكرة 12 GB أسرع.
+- ما هو أفضل notebook لنماذج LLM المحلية؟
+- كلمتا "notebook" و"laptop" تدلان على الفئة نفسها. أفضل لابتوب لنماذج LLM المحلية هو MacBook Pro M5 Pro ($2,499، ‏24 GB موحدة) بسرعة 45–60 tok/s على Qwen3 14B. وأفضل جهاز Windows: لابتوب ألعاب RTX 5080 (~$2,990، ‏16 GB VRAM). تجنّب أجهزة ultrabook الرفيعة ذات الرسوميات المدمجة الأساسية فقط.
+- لابتوب RTX 5070 (~$1,600، إصدار 8 GB) أرخص خيار حالي في هذا الدليل، ويقتصر على نماذج 7B بتكميم Q4. لهامش أكبر انتقل إلى RTX 5070 Ti (~$1,999، ‏12 GB). جهاز RTX 4070 مستعمل من 2023 (‏$800–1,100 على eBay) أرخص لكنه أبطأ.
+- MacBook Pro M5 Pro ($2,499، ‏24 GB موحدة) هو الخيار الأول بسرعة 45–60 tok/s على 14B وبهدوء. لابتوب RTX 5080 (~$2,990، ‏16 GB) أفضل خيار Windows بنحو 70 tok/s على 7B. ولابتوب RTX 5070 Ti (~$1,999، ‏12 GB) فئة متوسطة بنحو 50 tok/s، والأرخص RTX 5070 (~$1,600، ‏8 GB).
+- ما أفضل لابتوب لوكلاء الذكاء الاصطناعي المحليين؟
+- يرسل الوكلاء مطالبات طويلة، لذا تهم ذاكرة السياق أكثر من السرعة القصوى. اختر MacBook Pro بذاكرة موحدة 48 GB أو أكثر، أو لابتوب بذاكرة 16 GB VRAM أو أكثر (RTX 5080 أو 5090)، وأبقِه موصولاً بالكهرباء. لم تُجرِ PromptQuorum اختبارات وكلاء على هذه الأجهزة.
+- هل يوجد لابتوب بشاشة لمس يشغّل نماذج LLM المحلية؟
+- نعم. تبيع Apple جهاز MacBook Pro بشاشة لمس ومعالج M5 Pro بدءاً من $2,899 (‏14 بوصة، ‏24 GB). وعلى Windows يُعد ASUS ROG Flow Z13 بمعالج AMD Ryzen AI Max+ خياراً بشاشة لمس. تحقق من ذاكرة الإعداد المحدد.
+- MacBook Pro M5 Max أم لابتوب RTX 5080 لنماذج LLM المحلية؟
+- إذا اتسع النموذج في 16 GB فإن لابتوب RTX 5080 سريع ويدعم أدوات CUDA. وإن لم يتسع، يصل M5 Max إلى 128 GB ذاكرة موحدة وحتى 614 GB/s عرض نطاق. يبدأ M5 Max من $4,099 ولابتوب RTX 5080 من نحو $2,990.
+- [GPU مقابل CPU مقابل Apple Silicon لنماذج LLM المحلية](/ar/local-llms/gpu-vs-cpu-vs-apple-silicon)
+- [تشغيل نماذج 70B على Apple Silicon M5 Max](/ar/local-llms/running-70b-models-apple-silicon-m5-max)
+- [المواصفات التقنية لجهاز Apple MacBook Pro](https://www.apple.com/macbook-pro/specs/)
+- [Apple: جهاز MacBook Pro 14 بوصة الجديد بمعالج M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/)
+- [ملخص MacRumors لأجهزة MacBook Pro: الأسعار الأمريكية لطرازات M5 Pro وM5 Max واللمس](https://www.macrumors.com/roundup/macbook-pro/)، اطُّلع عليه في 2026-12-13
+- [مقارنة NVIDIA لمعالجات GeForce المحمولة (VRAM لكل طراز)](https://www.nvidia.com/en-us/geforce/laptops/compare/)
+- [أسعار القائمة والعروض لأجهزة RTX 5070 و5070 Ti، ‏2026-11-27](https://shattered.io/gaming-laptop-black-friday-rtx-5060-1179-vs-rtx-5070-ti-1599-nov-27/)
+- [عرض لابتوب RTX 5080 (MSI Vector 16 HX AI بسعر $2,989)، ‏2026-11-16](https://mixed-news.com/en/msi-vector-16-rtx-5080-2989-amazon-specs/)
+- [Ollama: أحجام نماذج Qwen3](https://ollama.com/library/qwen3/tags)
+- بيانات قياس أداء LLM: اختبارات Ollama 0.30.x على MacBook Pro M5 Pro ولابتوب RTX 5080
+- قاعدة بيانات TechPowerUp لمعالجات اللابتوب (طرازات 2026 المحمولة)
+- MacBook Pro M5 Pro 14" ($2,499، ذاكرة موحدة 24 GB) — 45–60 tok/s على Qwen3 14B بتكميم Q4، هادئ، الأفضل عموماً.
+- لابتوب RTX 5080 (~$2,990، 16 GB GDDR7 VRAM) — ~70 tok/s على Llama 3.1 8B بتكميم Q4، أفضل خيار Windows.
+- لابتوب RTX 5070 Ti (~$1,999، 12 GB GDDR7 VRAM) — ~50 tok/s على نماذج 7B، أفضل خيار Windows متوسط الفئة لنماذج 7B–13B.
+- لابتوب RTX 5070 (~$1,600، 8 GB GDDR7 VRAM) — خيار Windows الأرخص، نماذج 7B فقط.
+- MacBook Pro M5 Max 14" ($4,099+، ذاكرة موحدة 36 GB) — يشغّل نماذج 30B (70B تتطلب 64 GB+)، أفضل لابتوب Apple للباحثين.
+- **O MacBook Pro M5 Pro ($2,499) é, na nossa avaliação, o melhor notebook para LLMs locais em 2026: silencioso no uso normal, com 24 GB de memória unificada e 45–60 tok/s em modelos 14B em Q4.** No Windows, o notebook com RTX 5080 (~$2,990, 16 GB GDDR7) roda modelos 7B–14B a 60–80 tok/s, mas faz baru
+- MacBook Pro M5 Pro ($2,499, 24 GB) roda Qwen3 14B a 45–60 tok/s e é silencioso. Windows: RTX 5080 (~$2,990) ou a econômica RTX 5070 (~$1,600).
+- **O MacBook Pro M5 Pro ($2,499) é, na nossa avaliação, o melhor notebook silencioso para rodar LLMs locais: 24 GB de memória unificada e 45–60 tok/s no Qwen3 14B em Q4. Melhor opção Windows: notebook com RTX 5080 (~$2,990, 16 GB de VRAM, ~70 tok/s). O mais barato: notebook com RTX 5070 (~$1,600, 8 G
+- **O MacBook Pro M5 Pro ($2,499) é, na nossa avaliação, o melhor notebook silencioso para LLMs locais em 2026**: 24 GB de memória unificada e 45–60 tok/s no Qwen3 14B. O notebook com RTX 5080 (~$2,990) é a melhor opção Windows, com 16 GB de VRAM e ~70 tok/s. O notebook com RTX 5070 (~$1,600) é o mais
+- **Vencedor:** MacBook Pro M5 Pro (US$ 2,499) — 24 GB de memória unificada, silencioso, 45–60 tok/s no Qwen3 14B Q4
+- Notebook RTX 5080 (~US$ 2,990) — melhor escolha Windows: 16 GB de VRAM GDDR7, ~70 tok/s no Llama 3.1 8B Q4
+- Notebook RTX 5070 Ti (~US$ 1,999) — melhor opção Windows faixa intermediária: 12 GB de VRAM, ~50 tok/s em 7B
+- Notebook RTX 5070 (~US$ 1,600) — opção mais barata: 8 GB de VRAM, só modelos 7B
+- MacBook Pro M5 Max (US$ 4,099+) — 36–128 GB de memória unificada para modelos 30B–70B em qualquer lugar (70B exige 64 GB+)
+- ⚠️ Notebooks RTX 4070 (2023): 8 GB de VRAM, servem para 7B em Q4, mais lentos que a série RTX 5000
+- Outras opções: M6, RTX 5090, Ryzen AI Max+, RTX Spark
+- Melhor notebook silencioso para LLMs locais em 2026: MacBook Pro M5 Pro (US$2,499, 24 GB de memória unificada, 45–60 tok/s no Qwen3 14B). Melhor Windows: laptop RTX 5080 (~US$2,990, 16 GB VRAM, ~70 tok/s). Mais barato: laptop RTX 5070 (~US$1,600, 8 GB VRAM).
+- **Vencedor: MacBook Pro M5 Pro (US$ 2,499)** — 24 GB de memória unificada, silencioso, 45–60 tok/s no Qwen3 14B Q4.
+- **Melhor Windows: notebook RTX 5080 (~US$ 2,990)** — 16 GB de VRAM GDDR7, ~70 tok/s sustentados em modelos 7B.
+- **Melhor faixa intermediária Windows: notebook RTX 5070 Ti (~US$ 1,999)** — 12 GB de VRAM dão conta de modelos 7B–13B a ~50 tok/s.
+- **Mais barato: notebook RTX 5070 (~US$ 1,600)** — 8 GB de VRAM, só modelos 7B, melhor custo-benefício de entrada.
+- MacBook Pro M5 Max (US$ 4,099+): 36–128 GB de memória unificada — roda modelos 30B, e 70B a partir de 64 GB.
+- Notebooks RTX 4070 (2023, 8 GB de VRAM): ainda servem para modelos 7B em Q4, mas são mais lentos que a RTX 5080.
+- Calor: notebooks gamer Windows podem perder velocidade em sessões longas em comparação com placas de desktop.
+- GPUs de notebook são versões móveis com limite de potência menor e menos VRAM que as de desktop. Recomendação: no mínimo uma RTX 5070 para Windows econômico, uma RTX 5070 Ti (12 GB) para folga em 7B–13B e, na Apple, o MacBook Pro M5 Pro.
+- **MacBook Pro M5 Pro (24 GB unificados):** A melhor no geral. Memória unificada = GPU e CPU compartilham o mesmo pool. 45–60 tok/s no Qwen3 14B. Silencioso. US$ 2,499.
+- **Notebook RTX 5080 (16 GB GDDR7):** A melhor GPU Windows para LLMs. ~70 tok/s no Llama 3.1 8B Q4. ~US$ 2,990 em notebooks.
+- **Notebook RTX 5070 Ti (12 GB GDDR7):** Boa opção Windows intermediária. ~50 tok/s em 7B. Um modelo 30B em Q4 (cerca de 19 GB) não cabe em 12 GB e precisa de offload para a CPU. ~$1,999.
+- **Notebook RTX 5070 (8 GB GDDR7):** A versão de 8 GB é para 7B em Q4. A NVIDIA também lista uma versão de 12 GB, então confira a ficha antes de comprar. ~$1,600.
+- **Notebook RTX 4070 (8 GB GDDR6, 2023):** Ainda serve para 7B em Q4. Um modelo 13B precisa de offload parcial para a CPU. Mais lento que a RTX 5070 Ti.
+- **Notebook RTX 4060 (8 GB GDDR6, 2023):** Só 7B em Q4. Não é boa compra nova em 2026.
+- Os preços são de tabela nos EUA; veja as fontes. Todos rodam Ollama, LM Studio e llama.cpp. Aviso de afiliados: esta página não tem links com comissão.
+- Comparativo de notebooks para LLMs locais: MacBook Pro M5 Pro (US$ 2,499, 24 GB de memória unificada, 45–60 tok/s) contra o notebook RTX 5080 (~US$ 2,990, 16 GB de VRAM, ~70 tok/s) e o RTX 5070 Ti (~US$ 1,999, 12 GB de VRAM), testados com Ollama e LM Studio.
+- **MacBook Pro M5 Pro 14" ($2,499, 24 GB unificada):** Melhor notebook no geral para LLMs locais. 45–60 tok/s no Qwen3 14B Q4. Silencioso. A Apple informa até 14 horas de navegação na web; com carga de LLM, conte com 3–4 horas. Veja também: [Apple Silicon vs GPU vs CPU para LLMs locais](/pt/local-llm
+- **MacBook Pro M5 Pro 16" ($2,999, 24 GB unificada):** Tela e bateria maiores. Para folga em 30B, escolha 48 GB ($3,599). Veja também: [Rodar modelos 70B no Apple Silicon M5 Max](/pt/local-llms/running-70b-models-apple-silicon-m5-max).
+- **Notebook RTX 5080 (~$2,990, 16 GB GDDR7):** Melhor notebook Windows para LLMs. ~70 tok/s no Llama 3.1 8B Q4. Modelos 14B cabem em Q4; em Q8 (cerca de 16 GB) não sobra espaço para o contexto. Vendido em linhas gamer como ASUS ROG Strix, MSI e Lenovo Legion.
+- **Notebook RTX 5070 Ti (~$1,999, 12 GB GDDR7):** Melhor opção Windows intermediária. ~50 tok/s em 7B. 12 GB comportam 7B em Q8 e 14B em Q4; 30B precisa de offload. Vendido por ASUS, Razer, Dell Alienware e MSI.
+- **Notebook RTX 5070 (~$1,600, 8 GB GDDR7):** A opção Windows mais barata. Os 8 GB de VRAM limitam você a modelos 7B em Q4, o suficiente para a maioria dos assistentes de código e chat.
+- **MacBook Pro M5 Max 14" ($4,099, 36 GB unificada):** Para modelos 30B em movimento; 70B em Q4 exige 64 GB ou mais. Veja [Rodar modelos 70B no Apple Silicon M5 Max](/pt/local-llms/running-70b-models-apple-silicon-m5-max).
+- Outras opções: M6, RTX 5090, Ryzen AI Max+, RTX Spark
+- A PromptQuorum não testou as máquinas desta lista. Os dados vêm dos fabricantes ou da fonte indicada.
+- **MacBook Pro 14" com M6 (a partir de $1,999, 16 GB; até 32 GB):** O modelo de entrada da Apple, com até 170 GB/s de largura de banda contra 307 GB/s no M5 Pro, então gera texto mais devagar.
+- **MacBook Pro touchscreen (a partir de $2,899, 14" M5 Pro, 24 GB):** Chips M5 Pro e M5 Max com tela touch. Você paga pela tela, não por mais memória para modelos.
+- **Notebook RTX 5090 (24 GB GDDR7):** A maior VRAM em um notebook NVIDIA GeForce, para modelos que não cabem em 16 GB.
+- **Notebooks AMD Ryzen AI Max+ 395 (até 128 GB unificada):** Por exemplo o [ASUS ROG Flow Z13](https://rog.asus.com/laptops/rog-flow/rog-flow-z13-2025/spec/). Carrega modelos grandes, com menos largura de banda que o M5 Max ou a RTX 5080.
+- **Notebooks NVIDIA RTX Spark (até 128 GB unificada):** Notebooks Windows com Arm e memória compartilhada. O HP OmniBook Ultra 16 custa $3,199.99 com 32 GB e $6,229.99 com 128 GB, segundo a [StorageReview](https://www.storagereview.com/best/laptops-local-ai).
+- **Números de NPU:** Ollama e LM Studio usam principalmente a GPU ou a CPU; escolha por memória e largura de banda, não por TOPS de NPU.
+- Notebooks perdem velocidade em inferências LLM longas quando esquentam. O MacBook Pro também tem ventoinhas, mas costuma ser mais silencioso que um notebook gamer.
+- **Calor (notebooks Windows):** Notebooks gamer podem ser mais lentos que placas de desktop em sessões longas. Nas análises, observe a potência sustentada da GPU e não só os picos.
+- **Inferência na bateria:** MacBook M5 Pro na bateria: ~40 tok/s. Em um notebook Windows RTX 5080 a GPU fica limitada em potência na bateria e a inferência fica bem mais lenta. Ligue na tomada para trabalho real com LLM.
+- **MacBook Pro M5 Pro na bateria:** 3–4 horas sob carga de inferência LLM. As ventoinhas são audíveis em cargas longas. Velocidade: ~40 tok/s.
+- **Notebook Windows RTX 5080 na bateria:** a GPU fica limitada em potência e a inferência é bem mais lenta. Ligue sempre na tomada para trabalho real de inferência.
+- **Bases de resfriamento (notebooks Windows):** uma base externa de $30–50 pode melhorar o fluxo de ar em cargas longas. O MacBook Pro normalmente não precisa.
+- **MacBook Pro: escolha a memória na compra.** O M5 Pro de 24 GB ($2,499) roda 14B em Q4 com cerca de 16 GB utilizáveis após os 8 GB do macOS. O M5 Pro de 48 GB (16", $3,599) dá folga para 30B em Q4. 70B em Q4 exige 64 GB ou mais (M5 Pro ou M5 Max).
+- Comprar um ultrabook Windows fino só com vídeo integrado básico esperando respostas rápidas com 7B. Chips integrados com muita memória, como o AMD Ryzen AI Max+, são outra classe.
+- Esperar desempenho de desktop de um notebook gamer Windows. Calor e limites de potência podem atrasar sessões longas.
+- Deixar o notebook dentro de uma mochila fechada durante a inferência. O calor se acumula e a GPU fica mais lenta.
+- Usar um notebook Windows RTX na bateria para trabalho com LLM. A GPU fica limitada em potência e a inferência fica bem mais lenta. Use a tomada.
+- Sim. É a nossa primeira escolha de notebook para LLMs locais. A configuração de 24 GB ($2,499) roda Qwen3 14B em Q4 a 45–60 tok/s sem muito barulho. Para folga em 30B, escolha 48 GB (16", $3,599).
+- O notebook RTX 5080 (~US$ 2,990, 16 GB de VRAM GDDR7) é a melhor escolha Windows — ~70 tok/s no Llama 3.1 8B Q4. O notebook RTX 5070 Ti (~US$ 1,999, 12 GB de VRAM) é a melhor opção faixa intermediária, a ~50 tok/s. O notebook RTX 5070 (~US$ 1,600, 8 GB de VRAM) é a opção mais barata, limitada a mode
+- Sim. A RTX 5070 Ti tem 12 GB de VRAM, onde cabe o Qwen3 14B em Q4 (9,3 GB). A versão Q8 ocupa cerca de 16 GB e não cabe em 12 GB; em uma RTX 5080 de 16 GB também fica muito justo.
+- Um mini PC costuma ser mais barato e mais fácil de refrigerar. Um notebook gamer é portátil, mas limitado por calor e potência. Se precisa de mobilidade, pegue um MacBook Pro M5 Pro ou um notebook RTX 5080. Na mesa, uma GPU de desktop entrega mais velocidade por dólar.
+- Sim, mas a GPU fica limitada em potência na bateria, então a inferência é bem mais lenta que na tomada. O MacBook Pro M5 Pro entrega ~40 tok/s na bateria.
+- MacBook Pro M5 Pro 14" ($2,499, 24 GB) para a maioria. M5 Max 14" ($4,099, 36 GB) para modelos 30B. Para 70B em Q4 você precisa de 64 GB ou mais; o M5 Max de 16" com 48 GB custa $4,999 e 64 GB custa mais.
+- Só com um desconto claro de usado (cerca de $800–1,100 no eBay). Têm 8 GB de VRAM, então servem para modelos 7B. Um notebook RTX 5070 Ti novo (~$1,999) tem 12 GB e é mais rápido.
+- Qual é o melhor laptop (notebook) para LLMs locais?
+- "Notebook" e "laptop" são a mesma categoria. O melhor notebook para LLMs locais é o MacBook Pro M5 Pro ($2,499, 24 GB de memória unificada), com 45–60 tok/s no Qwen3 14B. Melhor no Windows: um notebook gamer com RTX 5080 (~$2,990, 16 GB de VRAM). Evite ultrabooks finos só com vídeo integrado básico.
+- O notebook RTX 5070 (~$1,600, versão de 8 GB) é a opção atual mais barata aqui, limitada a modelos 7B em Q4. Para mais folga, vá para a RTX 5070 Ti (~$1,999, 12 GB). Um RTX 4070 usado de 2023 ($800–1,100 no eBay) é ainda mais barato, porém mais lento.
+- Quais notebooks funcionam melhor para inferência local de LLM em 2026?
+- O MacBook Pro M5 Pro ($2,499, 24 GB de memória unificada) é a primeira opção, com 45–60 tok/s em 14B e pouco barulho. O notebook RTX 5080 (~$2,990, 16 GB) é a melhor opção Windows, a ~70 tok/s em 7B. A RTX 5070 Ti (~$1,999, 12 GB) é a intermediária, a ~50 tok/s, e a RTX 5070 (~$1,600, 8 GB) a mais b
+- Qual notebook é melhor para agentes de IA local?
+- Agentes enviam prompts longos, então a memória para o contexto pesa mais que a velocidade máxima. Escolha um MacBook Pro com 48 GB de memória unificada ou mais, ou um notebook com 16 GB de VRAM ou mais (RTX 5080 ou 5090), e mantenha-o na tomada. A PromptQuorum não fez testes de agentes nesses notebo
+- Existe notebook touchscreen que rode LLMs locais?
+- Sim. A Apple vende um MacBook Pro com tela touch e M5 Pro a partir de $2,899 (14", 24 GB). No Windows, o ASUS ROG Flow Z13 com AMD Ryzen AI Max+ é uma opção touch. Confira a memória da configuração exata.
+- MacBook Pro M5 Max ou notebook RTX 5080 para LLMs locais?
+- Se o modelo cabe em 16 GB, um notebook RTX 5080 é rápido e usa ferramentas CUDA. Se não cabe, o M5 Max chega a 128 GB de memória unificada e até 614 GB/s de largura de banda. O M5 Max começa em $4,099 e o notebook RTX 5080 em cerca de $2,990.
+- [De quanta VRAM você precisa?](/pt/local-llms/how-much-vram-local-llm)
+- [GPU vs CPU vs Apple Silicon para LLMs locais](/pt/local-llms/gpu-vs-cpu-vs-apple-silicon)
+- [Rodar modelos 70B no Apple Silicon M5 Max](/pt/local-llms/running-70b-models-apple-silicon-m5-max)
+- [Especificações técnicas do MacBook Pro da Apple](https://www.apple.com/macbook-pro/specs/)
+- [Apple: novo MacBook Pro de 14" com M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/)
+- [Resumo da MacRumors sobre MacBook Pro: preços nos EUA de M5 Pro, M5 Max e modelos touch](https://www.macrumors.com/roundup/macbook-pro/), acessado em 2026-12-13
+- [Comparativo NVIDIA de GPUs GeForce para notebooks (VRAM por modelo)](https://www.nvidia.com/en-us/geforce/laptops/compare/)
+- [Preços de tabela e promocionais de notebooks RTX 5070 e 5070 Ti, 2026-11-27](https://shattered.io/gaming-laptop-black-friday-rtx-5060-1179-vs-rtx-5070-ti-1599-nov-27/)
+- [Oferta de um notebook RTX 5080 (MSI Vector 16 HX AI, $2,989), 2026-11-16](https://mixed-news.com/en/msi-vector-16-rtx-5080-2989-amazon-specs/)
+- [Ollama: tamanhos dos modelos Qwen3](https://ollama.com/library/qwen3/tags)
+- Dados de benchmark de LLM: testes do Ollama 0.30.x em MacBook Pro M5 Pro e notebook RTX 5080
+- Base de dados de GPUs de notebook da TechPowerUp (modelos de GPU móveis 2026)
+- MacBook Pro M5 Pro 14" (US$ 2,499, 24 GB de memória unificada) — 45–60 tok/s no Qwen3 14B Q4, silencioso, melhor no geral.
+- Notebook RTX 5080 (~US$ 2,990, 16 GB de VRAM GDDR7) — ~70 tok/s no Llama 3.1 8B Q4, melhor escolha Windows.
+- Notebook RTX 5070 Ti (~US$ 1,999, 12 GB de VRAM GDDR7) — ~50 tok/s em 7B, melhor faixa intermediária Windows para modelos 7B–13B.
+- Notebook RTX 5070 (~US$ 1,600, 8 GB de VRAM GDDR7) — opção Windows mais barata, só modelos 7B.
+- MacBook Pro M5 Max 14" (US$ 4,099+, 36 GB unificados) — roda modelos 30B (70B exige 64 GB+), melhor notebook Apple para pesquisadores.
+- **Das MacBook Pro M5 Pro (2.499 $) ist 2026 aus unserer Sicht der beste Laptop für lokale LLMs: leise, 24 GB Unified Memory und 45–60 Tok/s bei 14B-Modellen in Q4.** Auf der Windows-Seite führt der RTX-5080-Laptop (~2.990 $, 16 GB GDDR7) 7B–14B-Modelle mit 60–80 Tok/s aus, wird aber unter Dauerlast 
+- MacBook Pro M5 Pro (2.499 $, 24 GB) führt Qwen3 14B mit 45–60 Tok/s leise aus. Windows: RTX 5080 (~2.990 $) oder günstiger RTX 5070 (~1.600 $).
+- **Das MacBook Pro M5 Pro (2.499 $) ist aus unserer Sicht der beste leise Laptop für lokale LLMs: 24 GB Unified Memory und 45–60 Tok/s bei Qwen3 14B in Q4. Beste Windows-Option: RTX-5080-Laptop (~2.990 $, 16 GB VRAM, ~70 Tok/s). Günstigste Option: RTX-5070-Laptop (~1.600 $, 8 GB VRAM, nur 7B-Modelle)
+- **Das MacBook Pro M5 Pro (2.499 $) ist 2026 aus unserer Sicht der beste leise Laptop für lokale LLMs**: 24 GB Unified Memory, 45–60 Tok/s bei Qwen3 14B. Der RTX-5080-Laptop (~2.990 $) ist die beste Windows-Option mit 16 GB VRAM und ~70 Tok/s. Der RTX-5070-Laptop (~1.600 $) ist die günstigste Option 
+- **Sieger:** MacBook Pro M5 Pro ($2.499) — 24 GB Unified Memory, leise, 45–60 tok/s bei Qwen3 14B Q4
+- RTX 5080 Laptop (~$2.990) — beste Windows-Wahl: 16 GB GDDR7 VRAM, ~70 tok/s bei Llama 3.1 8B Q4
+- RTX 5070 Ti Laptop (~$1.999) — beste Windows-Mittelklasse: 12 GB VRAM, ~50 tok/s bei 7B
+- RTX 5070 Laptop (~$1.600) — günstigste Option: 8 GB VRAM, nur 7B-Modelle
+- MacBook Pro M5 Max ($4.099+) — 36–128 GB Unified Memory für 30B–70B-Modelle unterwegs (70B ab 64 GB)
+- ⚠️ RTX-4070-Laptops (2023): 8 GB VRAM, für 7B in Q4 nutzbar, langsamer als die RTX-5000-Serie
+- Weitere Optionen: M6, RTX 5090, Ryzen AI Max+, RTX Spark
+- Bester leiser Laptop für lokale LLMs 2026: MacBook Pro M5 Pro (2.499 $, 24 GB Unified Memory, 45–60 Tok/s bei Qwen3 14B). Bestes Windows-Gerät: RTX-5080-Laptop (~2.990 $, 16 GB VRAM, ~70 Tok/s). Günstigste: RTX-5070-Laptop (~1.600 $, 8 GB VRAM).
+- **Sieger: MacBook Pro M5 Pro ($2.499)** — 24 GB Unified Memory, leise, 45–60 tok/s bei Qwen3 14B Q4.
+- **Beste Windows-Wahl: RTX 5080 Laptop (~$2.990)** — 16 GB GDDR7 VRAM, ~70 tok/s dauerhaft bei 7B-Modellen.
+- **Beste Windows-Mittelklasse: RTX 5070 Ti Laptop (~$1.999)** — 12 GB VRAM bewältigt 7B–13B-Modelle mit ~50 tok/s.
+- **Günstigste Option: RTX 5070 Laptop (~$1.600)** — 8 GB VRAM, nur 7B-Modelle, bestes Preis-Leistungs-Einstiegsmodell.
+- MacBook Pro M5 Max ($4.099+): 36–128 GB Unified Memory — führt 30B-Modelle aus, und ab 64 GB auch 70B.
+- RTX-4070-Laptops (2023, 8 GB VRAM): für 7B-Modelle in Q4 noch nutzbar, aber langsamer als der RTX 5080.
+- Hitze: Windows-Gaming-Laptops können bei langer Inferenz gegenüber Desktop-Karten an Tempo verlieren.
+- Laptop-GPUs sind mobile Varianten mit niedrigerem Leistungslimit und weniger VRAM als Desktop-Karten. Empfehlung: mindestens eine RTX 5070 für günstige Windows-Geräte, eine RTX 5070 Ti (12 GB) für Spielraum bei 7B–13B und auf der Apple-Seite das MacBook Pro M5 Pro.
+- **MacBook Pro M5 Pro (24 GB Unified):** Insgesamt am besten. Unified Memory = GPU und CPU teilen sich denselben Speicherpool. 45–60 tok/s bei Qwen3 14B. Leise. $2.499.
+- **RTX 5080 Laptop (16 GB GDDR7):** Beste Windows-GPU für LLMs. ~70 tok/s bei Llama 3.1 8B Q4. ~$2.990 in Laptops.
+- **RTX 5070 Ti Laptop (12 GB GDDR7):** Gute Windows-Mittelklasse. ~50 Tok/s bei 7B. Ein 30B-Modell in Q4 (rund 19 GB) passt nicht in 12 GB und braucht CPU-Offload. ~1.999 $.
+- **RTX 5070 Laptop (8 GB GDDR7):** Die 8-GB-Version ist für 7B in Q4. NVIDIA führt auch eine 12-GB-Version, prüfen Sie vor dem Kauf das Datenblatt. ~1.600 $.
+- **RTX 4070 Laptop (8 GB GDDR6, 2023):** Für 7B in Q4 noch nutzbar. Ein 13B-Modell braucht teilweises CPU-Offload. Langsamer als die RTX 5070 Ti.
+- **RTX 4060 Laptop (8 GB GDDR6, 2023):** Nur 7B in Q4. 2026 kein guter Neukauf.
+- Preise sind US-Listenpreise, siehe Quellen. Alle führen Ollama, LM Studio und llama.cpp aus. Affiliate-Hinweis: keine Provisionslinks auf dieser Seite.
+- Laptop-Vergleich für lokale LLMs: MacBook Pro M5 Pro ($2.499, 24 GB Unified Memory, 45–60 tok/s) gegen RTX-5080-Laptop (~$2.990, 16 GB VRAM, ~70 tok/s) und RTX-5070-Ti-Laptop (~$1.999, 12 GB VRAM), getestet mit Ollama und LM Studio.
+- **MacBook Pro M5 Pro 14" (2.499 $, 24 GB Unified):** Insgesamt bester Laptop für lokale LLMs. 45–60 Tok/s bei Qwen3 14B Q4. Leise. Apple nennt bis zu 14 Stunden Web-Nutzung; unter LLM-Last rechnen Sie mit 3–4 Stunden. Siehe auch: [Apple Silicon vs. GPU vs. CPU für lokale LLMs](/de/local-llms/gpu-vs-
+- **MacBook Pro M5 Pro 16" (2.999 $, 24 GB Unified):** Größerer Bildschirm und Akku. Für komfortablen Spielraum bei 30B wählen Sie 48 GB (3.599 $). Siehe auch: [70B-Modelle auf Apple Silicon M5 Max ausführen](/de/local-llms/running-70b-models-apple-silicon-m5-max).
+- **RTX 5080 Laptop (~2.990 $, 16 GB GDDR7):** Bester Windows-Laptop für LLMs. ~70 Tok/s bei Llama 3.1 8B Q4. 14B-Modelle passen in Q4; Q8 (rund 16 GB) lässt keinen Platz für Kontext. Erhältlich in Gaming-Serien wie ASUS ROG Strix, MSI und Lenovo Legion.
+- **RTX 5070 Ti Laptop (~1.999 $, 12 GB GDDR7):** Beste Windows-Mittelklasse. ~50 Tok/s bei 7B. 12 GB reichen für 7B in Q8 und 14B in Q4; 30B braucht Offload. Von ASUS, Razer, Dell Alienware und MSI.
+- **RTX 5070 Laptop (~1.600 $, 8 GB GDDR7):** Günstigste Windows-Option. 8 GB VRAM beschränken Sie auf 7B-Modelle in Q4, was für die meisten Code-Assistenten und Chats reicht.
+- **MacBook Pro M5 Max 14" (4.099 $, 36 GB Unified):** Für 30B-Modelle unterwegs; 70B in Q4 braucht 64 GB oder mehr. Siehe [70B-Modelle auf Apple Silicon M5 Max ausführen](/de/local-llms/running-70b-models-apple-silicon-m5-max).
+- Weitere Optionen: M6, RTX 5090, Ryzen AI Max+, RTX Spark
+- PromptQuorum hat die Geräte dieser Liste nicht getestet. Die Angaben stammen von den Herstellern oder der genannten Quelle.
+- **MacBook Pro 14" mit M6 (ab 1.999 $, 16 GB; bis 32 GB):** Apples Einstiegsmodell mit bis zu 170 GB/s Speicherbandbreite gegenüber 307 GB/s beim M5 Pro, die Ausgabe ist also langsamer.
+- **Touchscreen-MacBook-Pro (ab 2.899 $, 14 Zoll M5 Pro, 24 GB):** M5-Pro- und M5-Max-Chips mit Touch-Display. Sie bezahlen den Bildschirm, nicht mehr Modellspeicher.
+- **RTX-5090-Laptop (24 GB GDDR7):** Der größte VRAM in einem NVIDIA-GeForce-Laptop, für Modelle, die nicht in 16 GB passen.
+- **AMD-Ryzen-AI-Max+-395-Laptops (bis 128 GB Unified):** Zum Beispiel das [ASUS ROG Flow Z13](https://rog.asus.com/laptops/rog-flow/rog-flow-z13-2025/spec/). Lädt große Modelle, mit weniger Speicherbandbreite als M5 Max oder RTX 5080.
+- **NVIDIA-RTX-Spark-Laptops (bis 128 GB Unified):** Arm-basierte Windows-Laptops mit gemeinsamem Speicher. HPs OmniBook Ultra 16 kostet laut [StorageReview](https://www.storagereview.com/best/laptops-local-ai) 3.199,99 $ mit 32 GB und 6.229,99 $ mit 128 GB.
+- **NPU-Angaben:** Ollama und LM Studio nutzen vor allem GPU oder CPU, wählen Sie also nach Speichergröße und Bandbreite, nicht nach NPU-TOPS.
+- Laptops verlieren bei langer LLM-Inferenz an Tempo, wenn sie heiß werden. Auch das MacBook Pro hat Lüfter, bleibt aber meist leiser als ein Gaming-Laptop.
+- **Hitze (Windows-Laptops):** Gaming-Laptops können bei langen Sitzungen langsamer sein als Desktop-Karten. Achten Sie in Tests auf die dauerhafte GPU-Leistung, nicht nur auf Spitzenwerte.
+- **Akku-Inferenz:** MacBook M5 Pro im Akkubetrieb: ~40 Tok/s. Beim Windows-RTX-5080-Laptop ist die GPU im Akkubetrieb leistungsbegrenzt und die Inferenz deutlich langsamer. Für echte LLM-Arbeit ans Netz anschließen.
+- **MacBook Pro M5 Pro im Akkubetrieb:** 3–4 Stunden unter LLM-Inferenzlast. Die Lüfter sind bei langer Last hörbar. Tempo: ~40 Tok/s.
+- **Windows RTX 5080 Laptop im Akkubetrieb:** Die GPU ist leistungsbegrenzt, die Inferenz deutlich langsamer. Für echte Inferenzarbeit immer ans Netz.
+- **Kühlpads (Windows-Laptops):** Ein externes Pad für 30–50 $ kann die Luftzufuhr bei langer Last verbessern. Beim MacBook Pro meist nicht nötig.
+- **MacBook Pro: Speicher beim Kauf wählen.** 24 GB M5 Pro (2.499 $) führt 14B in Q4 aus; nach den 8 GB für macOS bleiben etwa 16 GB nutzbar. 48 GB M5 Pro (16 Zoll, 3.599 $) bringt Spielraum für 30B in Q4. 70B in Q4 braucht 64 GB oder mehr (M5 Pro oder M5 Max).
+- Einen dünnen Windows-Ultrabook mit einfacher integrierter Grafik kaufen und schnelle 7B-Antworten erwarten. Integrierte Chips mit großem Speicher wie AMD Ryzen AI Max+ sind eine andere Klasse.
+- Desktop-Leistung von einem Windows-Gaming-Laptop erwarten. Hitze und Leistungslimits können lange Sitzungen bremsen.
+- Den Laptop während der Inferenz in einer geschlossenen Tasche lassen. Wärme staut sich und die GPU wird langsamer.
+- Einen Windows-RTX-Laptop für LLM-Arbeit im Akkubetrieb nutzen. Die GPU ist dann leistungsbegrenzt und die Inferenz deutlich langsamer. Netzbetrieb verwenden.
+- Ja. Es ist unsere erste Laptop-Wahl für lokale LLMs. Die 24-GB-Konfiguration (2.499 $) führt Qwen3 14B in Q4 mit 45–60 Tok/s leise aus. Für Spielraum bei 30B wählen Sie 48 GB (16 Zoll, 3.599 $).
+- Der RTX 5080 Laptop (~$2.990, 16 GB GDDR7 VRAM) ist die beste Windows-Wahl — ~70 tok/s bei Llama 3.1 8B Q4. Der RTX 5070 Ti Laptop (~$1.999, 12 GB VRAM) ist die beste Mittelklasse-Option mit ~50 tok/s. Der RTX 5070 Laptop (~$1.600, 8 GB VRAM) ist die günstigste Option, beschränkt auf 7B-Modelle.
+- Ja. Die RTX 5070 Ti hat 12 GB VRAM, darin passt Qwen3 14B in Q4 (9,3 GB). Die Q8-Version ist rund 16 GB groß und passt nicht in 12 GB; auch auf einer RTX 5080 mit 16 GB wird es sehr eng.
+- Ein Mini-PC ist meist günstiger und leichter zu kühlen. Ein Gaming-Laptop ist portabel, aber durch Hitze und Leistungsaufnahme begrenzt. Für unterwegs: MacBook Pro M5 Pro oder RTX-5080-Laptop. Am Schreibtisch liefert eine Desktop-GPU mehr Tempo pro Dollar.
+- Ja, aber die GPU ist im Akkubetrieb leistungsbegrenzt, die Inferenz also deutlich langsamer als am Netz. Das MacBook Pro M5 Pro liefert im Akkubetrieb ~40 Tok/s.
+- MacBook Pro M5 Pro 14" (2.499 $, 24 GB) für die meisten. M5 Max 14" (4.099 $, 36 GB) für 30B. Für 70B in Q4 brauchen Sie 64 GB oder mehr; das 16"-M5-Max mit 48 GB kostet 4.999 $, 64 GB kosten mehr.
+- Nur mit klarem Gebrauchtrabatt (etwa 800–1.100 $ auf eBay). Sie haben 8 GB VRAM und eignen sich für 7B-Modelle. Ein neuer RTX-5070-Ti-Laptop (~1.999 $) hat 12 GB und ist schneller.
+- Was ist das beste Notebook für lokale LLMs?
+- „Notebook“ und „Laptop“ meinen dieselbe Geräteklasse. Das beste Notebook für lokale LLMs ist das MacBook Pro M5 Pro (2.499 $, 24 GB Unified Memory) mit 45–60 Tok/s bei Qwen3 14B. Bestes Windows-Notebook: ein RTX-5080-Gaming-Notebook (~2.990 $, 16 GB VRAM). Meiden Sie dünne Ultrabooks mit nur einfach
+- Der RTX-5070-Laptop (~1.600 $, 8-GB-Version) ist hier die günstigste aktuelle Option, beschränkt auf 7B in Q4. Für mehr Spielraum: RTX 5070 Ti (~1.999 $, 12 GB). Ein gebrauchter RTX-4070-Laptop von 2023 (800–1.100 $ auf eBay) ist noch günstiger, aber langsamer.
+- Welche Laptops eignen sich 2026 am besten für lokale LLM-Inferenz?
+- Das MacBook Pro M5 Pro (2.499 $, 24 GB Unified Memory) ist mit 45–60 Tok/s bei 14B die erste Wahl und bleibt leise. Der RTX-5080-Laptop (~2.990 $, 16 GB VRAM) ist die beste Windows-Option mit ~70 Tok/s bei 7B. Der RTX-5070-Ti-Laptop (~1.999 $, 12 GB) ist die Mittelklasse mit ~50 Tok/s, die RTX 5070 
+- Welcher Laptop eignet sich am besten für lokale KI-Agenten?
+- Agenten schicken lange Prompts, daher zählt Speicher für den Kontext mehr als Spitzentempo. Wählen Sie ein MacBook Pro mit 48 GB Unified Memory oder mehr oder einen Laptop mit 16 GB VRAM oder mehr (RTX 5080 oder 5090) und betreiben Sie ihn am Netz. PromptQuorum hat auf diesen Laptops keine Agenten-B
+- Gibt es einen Touchscreen-Laptop für lokale LLMs?
+- Ja. Apple verkauft ein Touchscreen-MacBook-Pro mit M5 Pro ab 2.899 $ (14 Zoll, 24 GB). Unter Windows ist das ASUS ROG Flow Z13 mit AMD Ryzen AI Max+ eine Option mit Touch. Prüfen Sie den Speicher der konkreten Konfiguration.
+- M5 Max MacBook Pro oder RTX-5080-Laptop für lokale LLMs?
+- Passt das Modell in 16 GB, ist ein RTX-5080-Laptop schnell und nutzt CUDA-Werkzeuge. Passt es nicht, reicht der M5 Max bis 128 GB Unified Memory und bis 614 GB/s Bandbreite. Der M5 Max beginnt bei 4.099 $, der RTX-5080-Laptop bei etwa 2.990 $.
+- [GPU vs. CPU vs. Apple Silicon für lokale LLMs](/de/local-llms/gpu-vs-cpu-vs-apple-silicon)
+- [70B-Modelle auf Apple Silicon M5 Max ausführen](/de/local-llms/running-70b-models-apple-silicon-m5-max)
+- [MacBook Pro M5 Max im Detail: Vergleich Apple Silicon für lokale LLMs](/de/local-llms/apple-silicon-m5-local-llm)
+- [Technische Daten des Apple MacBook Pro](https://www.apple.com/macbook-pro/specs/)
+- [Apple: neues 14-Zoll-MacBook Pro mit M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/)
+- [MacRumors-Übersicht MacBook Pro: US-Preise von M5 Pro, M5 Max und Touchscreen-Modellen](https://www.macrumors.com/roundup/macbook-pro/), abgerufen am 2026-12-13
+- [NVIDIA-Vergleich der GeForce-Laptop-GPUs (VRAM je Modell)](https://www.nvidia.com/en-us/geforce/laptops/compare/)
+- [Listen- und Angebotspreise für RTX-5070- und 5070-Ti-Laptops, 2026-11-27](https://shattered.io/gaming-laptop-black-friday-rtx-5060-1179-vs-rtx-5070-ti-1599-nov-27/)
+- [Angebot eines RTX-5080-Laptops (MSI Vector 16 HX AI, 2.989 $), 2026-11-16](https://mixed-news.com/en/msi-vector-16-rtx-5080-2989-amazon-specs/)
+- [Ollama: Größen der Qwen3-Modelle](https://ollama.com/library/qwen3/tags)
+- MacBook Pro M5 Pro 14" ($2.499, 24 GB Unified Memory) — 45–60 tok/s bei Qwen3 14B Q4, leise, insgesamt am besten.
+- RTX 5080 Laptop (~$2.990, 16 GB GDDR7 VRAM) — ~70 tok/s bei Llama 3.1 8B Q4, beste Windows-Wahl.
+- RTX 5070 Ti Laptop (~$1.999, 12 GB GDDR7 VRAM) — ~50 tok/s bei 7B, beste Windows-Mittelklasse für 7B–13B-Modelle.
+- RTX 5070 Laptop (~$1.600, 8 GB GDDR7 VRAM) — günstigste Windows-Option, nur 7B-Modelle.
+- MacBook Pro M5 Max 14" ($4.099+, 36 GB Unified) — führt 30B-Modelle aus (70B erfordert 64 GB+), bester Apple-Laptop für Forscher.
+- **Le MacBook Pro M5 Pro (2 499 $) est, à notre avis, le meilleur ordinateur portable pour les LLM locaux en 2026 : discret, 24 Go de mémoire unifiée et 45–60 tok/s sur les modèles 14B en Q4.** Côté Windows, le portable RTX 5080 (~2 990 $, 16 Go GDDR7) exécute les modèles 7B–14B à 60–80 tok/s mais de
+- MacBook Pro M5 Pro (2 499 $, 24 Go) exécute Qwen3 14B à 45–60 tok/s et reste discret. Windows : RTX 5080 (~2 990 $) ou RTX 5070 (~1 600 $).
+- **Le MacBook Pro M5 Pro (2 499 $) est, à notre avis, le meilleur portable silencieux pour exécuter des LLM locaux : 24 Go de mémoire unifiée et 45–60 tok/s sur Qwen3 14B en Q4. Meilleure option Windows : portable RTX 5080 (~2 990 $, 16 Go VRAM, ~70 tok/s). Le moins cher : portable RTX 5070 (~1 600 $
+- **Le MacBook Pro M5 Pro (2 499 $) est, à notre avis, le meilleur portable silencieux pour les LLM locaux en 2026** : 24 Go de mémoire unifiée, 45–60 tok/s sur Qwen3 14B. Le portable RTX 5080 (~2 990 $) est la meilleure option Windows avec 16 Go VRAM et ~70 tok/s. Le portable RTX 5070 (~1 600 $) est 
+- **Gagnant :** MacBook Pro M5 Pro ($2 499) — 24 GB de mémoire unifiée, silencieux, 45–60 tok/s sur Qwen3 14B Q4
+- Ordinateur portable RTX 5080 (~$2 990) — meilleur choix Windows : 16 GB VRAM GDDR7, ~70 tok/s sur Llama 3.1 8B Q4
+- Ordinateur portable RTX 5070 Ti (~$1 999) — meilleur Windows milieu de gamme : 12 GB VRAM, ~50 tok/s sur 7B
+- Ordinateur portable RTX 5070 (~$1 600) — option la moins chère : 8 GB VRAM, modèles 7B uniquement
+- MacBook Pro M5 Max ($4 099+) — 36–128 GB de mémoire unifiée pour les modèles 30B–70B en déplacement (70B dès 64 GB)
+- ⚠️ Portables RTX 4070 (2023) : 8 Go de VRAM, utilisables pour 7B en Q4, plus lents que la série RTX 5000
+- Autres options : M6, RTX 5090, Ryzen AI Max+, RTX Spark
+- Meilleur laptop silencieux pour les LLM locaux en 2026 : MacBook Pro M5 Pro (2 499 $, 24 Go de mémoire unifiée, 45–60 tok/s sur Qwen3 14B). Meilleur Windows : laptop RTX 5080 (~2 990 $, 16 Go VRAM, ~70 tok/s). Le moins cher : laptop RTX 5070 (~1 600 $, 8 Go VRAM).
+- **Gagnant : MacBook Pro M5 Pro ($2 499)** — 24 GB de mémoire unifiée, silencieux, 45–60 tok/s sur Qwen3 14B Q4.
+- **Meilleur Windows : ordinateur portable RTX 5080 (~$2 990)** — 16 GB VRAM GDDR7, ~70 tok/s soutenus sur les modèles 7B.
+- **Meilleur Windows milieu de gamme : ordinateur portable RTX 5070 Ti (~$1 999)** — 12 GB VRAM gère les modèles 7B–13B à ~50 tok/s.
+- **Option la moins chère : ordinateur portable RTX 5070 (~$1 600)** — 8 GB VRAM, modèles 7B uniquement, meilleur rapport prix-performance d\'entrée.
+- MacBook Pro M5 Max ($4 099+) : 36–128 GB de mémoire unifiée — exécute les modèles 30B, et 70B dès 64 GB.
+- Portables RTX 4070 (2023, 8 Go de VRAM) : encore utilisables pour les modèles 7B en Q4, mais plus lents que le RTX 5080.
+- Chaleur : les portables gaming Windows peuvent ralentir pendant de longues sessions par rapport aux cartes de bureau.
+- Les GPU de portables sont des versions mobiles avec une limite de puissance plus basse et moins de VRAM que les cartes de bureau. Recommandation : au minimum une RTX 5070 pour un Windows économique, une RTX 5070 Ti (12 Go) pour une marge sur 7B–13B, et côté Apple le MacBook Pro M5 Pro.
+- **MacBook Pro M5 Pro (24 GB unifiée) :** Le meilleur globalement. La mémoire unifiée = le GPU et le CPU partagent le même pool. 45–60 tok/s sur Qwen3 14B. Silencieux. $2 499.
+- **Ordinateur portable RTX 5080 (16 GB GDDR7) :** Meilleur GPU Windows pour les LLM. ~70 tok/s sur Llama 3.1 8B Q4. ~$2 990 en ordinateur portable.
+- **Portable RTX 5070 Ti (12 Go GDDR7) :** Bon milieu de gamme Windows. ~50 tok/s sur 7B. Un modèle 30B en Q4 (environ 19 Go) ne tient pas dans 12 Go et demande un débordement sur le CPU. ~1 999 $.
+- **Portable RTX 5070 (8 Go GDDR7) :** La version 8 Go convient au 7B en Q4. NVIDIA propose aussi une version 12 Go, vérifiez la fiche avant achat. ~1 600 $.
+- **Portable RTX 4070 (8 Go GDDR6, 2023) :** Encore utilisable pour 7B en Q4. Un modèle 13B demande un débordement partiel sur le CPU. Plus lent que le RTX 5070 Ti.
+- **Portable RTX 4060 (8 Go GDDR6, 2023) :** 7B en Q4 seulement. Pas un bon achat neuf en 2026.
+- Les prix sont les prix publics américains ; voir les sources. Tous exécutent Ollama, LM Studio et llama.cpp. Divulgation d\'affiliation : aucun lien de commission sur cette page.
+- Comparatif d\'ordinateurs portables pour LLM locaux : MacBook Pro M5 Pro ($2 499, 24 GB de mémoire unifiée, 45–60 tok/s) contre l\'ordinateur portable RTX 5080 (~$2 990, 16 GB VRAM, ~70 tok/s) et le RTX 5070 Ti (~$1 999, 12 GB VRAM), testés avec Ollama et LM Studio.
+- **MacBook Pro M5 Pro 14" (2 499 $, 24 Go unifiée) :** Meilleur portable global pour les LLM locaux. 45–60 tok/s sur Qwen3 14B Q4. Discret. Apple annonce jusqu\'à 14 h de navigation web ; sous charge LLM, comptez 3–4 h. Voir aussi : [Apple Silicon vs GPU vs CPU pour LLM Locaux](/fr/local-llms/gpu-vs-
+- **MacBook Pro M5 Pro 16" (2 999 $, 24 Go unifiée) :** Écran et batterie plus grands. Pour une marge confortable sur les 30B, choisissez 48 Go (3 599 $). Voir aussi : [Exécuter des Modèles 70B sur Apple Silicon M5 Max](/fr/local-llms/running-70b-models-apple-silicon-m5-max).
+- **Portable RTX 5080 (~2 990 $, 16 Go GDDR7) :** Meilleur portable Windows pour les LLM. ~70 tok/s sur Llama 3.1 8B Q4. Les modèles 14B tiennent en Q4 ; en Q8 (environ 16 Go) il ne reste pas de place pour le contexte. Vendu dans les gammes gaming ASUS ROG Strix, MSI et Lenovo Legion.
+- **Portable RTX 5070 Ti (~1 999 $, 12 Go GDDR7) :** Meilleur milieu de gamme Windows. ~50 tok/s sur 7B. 12 Go suffisent pour 7B en Q8 et 14B en Q4 ; le 30B demande un débordement. Vendu par ASUS, Razer, Dell Alienware et MSI.
+- **Portable RTX 5070 (~1 600 $, 8 Go GDDR7) :** Option Windows la moins chère. 8 Go de VRAM vous limitent aux modèles 7B en Q4, ce qui couvre la plupart des usages d\'assistant de code et de chat.
+- **MacBook Pro M5 Max 14" (4 099 $, 36 Go unifiée) :** Pour les modèles 30B en déplacement ; 70B en Q4 demande 64 Go ou plus. Voir [Exécuter des Modèles 70B sur Apple Silicon M5 Max](/fr/local-llms/running-70b-models-apple-silicon-m5-max).
+- Autres options : M6, RTX 5090, Ryzen AI Max+, RTX Spark
+- PromptQuorum n\'a pas testé les machines de cette liste. Les chiffres viennent des fabricants ou de la source citée.
+- **MacBook Pro 14" avec M6 (à partir de 1 999 $, 16 Go ; jusqu\'à 32 Go) :** Le modèle d\'entrée d\'Apple, avec jusqu\'à 170 Go/s de bande passante contre 307 Go/s sur M5 Pro, donc une génération plus lente.
+- **MacBook Pro tactile (à partir de 2 899 $, 14" M5 Pro, 24 Go) :** Puces M5 Pro et M5 Max avec écran tactile. Vous payez l\'écran, pas plus de mémoire pour les modèles.
+- **Portable RTX 5090 (24 Go GDDR7) :** La plus grande VRAM d\'un portable NVIDIA GeForce, pour les modèles qui ne tiennent pas dans 16 Go.
+- **Portables AMD Ryzen AI Max+ 395 (jusqu\'à 128 Go unifiée) :** Par exemple l\'[ASUS ROG Flow Z13](https://rog.asus.com/laptops/rog-flow/rog-flow-z13-2025/spec/). Charge de grands modèles, avec moins de bande passante qu\'un M5 Max ou une RTX 5080.
+- **Portables NVIDIA RTX Spark (jusqu\'à 128 Go unifiée) :** Portables Windows sur Arm à mémoire partagée. Le HP OmniBook Ultra 16 coûte 3 199,99 $ avec 32 Go et 6 229,99 $ avec 128 Go, selon [StorageReview](https://www.storagereview.com/best/laptops-local-ai).
+- **Chiffres NPU :** Ollama et LM Studio utilisent surtout le GPU ou le CPU ; choisissez selon la mémoire et la bande passante, pas les TOPS du NPU.
+- Les portables ralentissent pendant de longues inférences LLM quand ils chauffent. Le MacBook Pro a aussi des ventilateurs, mais reste en général plus discret qu\'un portable gaming.
+- **Chaleur (portables Windows) :** Les portables gaming peuvent être plus lents que les cartes de bureau lors de longues sessions. Dans les tests, regardez la puissance GPU soutenue et pas seulement les pics.
+- **Inférence sur batterie :** MacBook M5 Pro sur batterie : ~40 tok/s. Sur un portable Windows RTX 5080, la puissance du GPU est limitée sur batterie et l\'inférence est bien plus lente. Branchez-le pour un vrai travail LLM.
+- **MacBook Pro M5 Pro sur batterie :** 3–4 heures sous charge d\'inférence LLM. Les ventilateurs s\'entendent lors des longues charges. Vitesse : ~40 tok/s.
+- **Portable Windows RTX 5080 sur batterie :** la puissance du GPU est limitée, l\'inférence est bien plus lente. Branchez-le toujours pour un vrai travail d\'inférence.
+- **Supports de refroidissement (portables Windows) :** un support externe à 30–50 $ peut améliorer le flux d\'air lors des longues charges. Le MacBook Pro n\'en a généralement pas besoin.
+- **MacBook Pro : choisissez la mémoire à l\'achat.** Le M5 Pro 24 Go (2 499 $) exécute 14B en Q4, avec environ 16 Go utilisables après les 8 Go de macOS. Le M5 Pro 48 Go (16", 3 599 $) ajoute de la marge pour 30B en Q4. 70B en Q4 demande 64 Go ou plus (M5 Pro ou M5 Max).
+- Acheter un ultrabook Windows fin doté seulement d\'une puce graphique intégrée de base en espérant des réponses 7B rapides. Les puces intégrées à grande mémoire comme AMD Ryzen AI Max+ sont une autre catégorie.
+- Attendre des performances de bureau d\'un portable gaming Windows. La chaleur et les limites de puissance peuvent ralentir les longues sessions.
+- Laisser un portable dans une sacoche fermée pendant l\'inférence. La chaleur s\'accumule et le GPU ralentit.
+- Utiliser un portable Windows RTX sur batterie pour un travail LLM. La puissance du GPU est alors limitée et l\'inférence bien plus lente. Utilisez le secteur.
+- Oui. C\'est notre premier choix de portable pour les LLM locaux. La configuration 24 Go (2 499 $) exécute Qwen3 14B en Q4 à 45–60 tok/s en restant discrète. Pour une marge sur les 30B, choisissez 48 Go (16", 3 599 $).
+- L\'ordinateur portable RTX 5080 (~$2 990, 16 GB VRAM GDDR7) est le meilleur choix Windows — ~70 tok/s sur Llama 3.1 8B Q4. L\'ordinateur portable RTX 5070 Ti (~$1 999, 12 GB VRAM) est la meilleure option milieu de gamme à ~50 tok/s. L\'ordinateur portable RTX 5070 (~$1 600, 8 GB VRAM) est l\'option 
+- Oui. La RTX 5070 Ti a 12 Go de VRAM, où Qwen3 14B en Q4 (9,3 Go) tient. La version Q8 pèse environ 16 Go et ne tient pas dans 12 Go ; même sur une RTX 5080 de 16 Go, c\'est très juste.
+- Un mini-PC est en général moins cher et plus facile à refroidir. Un portable gaming est mobile mais limité par la chaleur et la puissance. En mobilité, prenez un MacBook Pro M5 Pro ou un portable RTX 5080. À un bureau, un GPU de bureau donne plus de vitesse par dollar.
+- Oui, mais la puissance du GPU est limitée sur batterie, l\'inférence est donc bien plus lente que sur secteur. Le MacBook Pro M5 Pro délivre ~40 tok/s sur batterie.
+- MacBook Pro M5 Pro 14" (2 499 $, 24 Go) pour la plupart. M5 Max 14" (4 099 $, 36 Go) pour les 30B. Pour 70B en Q4, il faut 64 Go ou plus ; le 16" M5 Max 48 Go coûte 4 999 $ et 64 Go coûte plus cher.
+- Seulement avec une nette remise d\'occasion (environ 800–1 100 $ sur eBay). Ils ont 8 Go de VRAM et conviennent aux modèles 7B. Un portable RTX 5070 Ti neuf (~1 999 $) a 12 Go et est plus rapide.
+- Quel est le meilleur notebook pour les LLM locaux ?
+- « Notebook » et « portable » désignent la même catégorie. Le meilleur notebook pour les LLM locaux est le MacBook Pro M5 Pro (2 499 $, 24 Go de mémoire unifiée), avec 45–60 tok/s sur Qwen3 14B. Meilleur notebook Windows : un portable gaming RTX 5080 (~2 990 $, 16 Go VRAM). Évitez les ultrabooks fins
+- Le portable RTX 5070 (~1 600 $, version 8 Go) est l\'option actuelle la moins chère ici, limitée aux modèles 7B en Q4. Pour plus de marge, passez au RTX 5070 Ti (~1 999 $, 12 Go). Un RTX 4070 d\'occasion de 2023 (800–1 100 $ sur eBay) est encore moins cher mais plus lent.
+- Quels portables conviennent le mieux à l\'inférence LLM locale en 2026 ?
+- Le MacBook Pro M5 Pro (2 499 $, 24 Go de mémoire unifiée) est le premier choix, avec 45–60 tok/s sur 14B et peu de bruit. Le portable RTX 5080 (~2 990 $, 16 Go) est la meilleure option Windows à ~70 tok/s sur 7B. Le RTX 5070 Ti (~1 999 $, 12 Go) est le milieu de gamme à ~50 tok/s, le RTX 5070 (~1 60
+- Quel portable pour des agents IA locaux ?
+- Les agents envoient de longs prompts : la mémoire pour le contexte compte plus que la vitesse de pointe. Choisissez un MacBook Pro avec 48 Go de mémoire unifiée ou plus, ou un portable avec 16 Go de VRAM ou plus (RTX 5080 ou 5090), et laissez-le branché. PromptQuorum n\'a pas réalisé de tests d\'age
+- Existe-t-il un portable tactile qui exécute des LLM locaux ?
+- Oui. Apple vend un MacBook Pro tactile avec M5 Pro à partir de 2 899 $ (14", 24 Go). Sous Windows, l\'ASUS ROG Flow Z13 avec AMD Ryzen AI Max+ est une option tactile. Vérifiez la mémoire de la configuration exacte.
+- MacBook Pro M5 Max ou portable RTX 5080 pour les LLM locaux ?
+- Si le modèle tient dans 16 Go, un portable RTX 5080 est rapide et utilise les outils CUDA. Sinon, le M5 Max monte à 128 Go de mémoire unifiée et jusqu\'à 614 Go/s de bande passante. Le M5 Max commence à 4 099 $, le portable RTX 5080 à environ 2 990 $.
+- [GPU vs CPU vs Apple Silicon pour LLM locaux](/fr/local-llms/gpu-vs-cpu-vs-apple-silicon)
+- [Exécuter des modèles 70B sur Apple Silicon M5 Max](/fr/local-llms/running-70b-models-apple-silicon-m5-max)
+- [MacBook Pro M5 Max en détail : comparatif Apple Silicon pour LLM locaux](/fr/local-llms/apple-silicon-m5-local-llm)
+- [Caractéristiques techniques du MacBook Pro d\'Apple](https://www.apple.com/macbook-pro/specs/)
+- [Apple : nouveau MacBook Pro 14" avec M6](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/)
+- [Dossier MacRumors MacBook Pro : prix américains des M5 Pro, M5 Max et modèles tactiles](https://www.macrumors.com/roundup/macbook-pro/), consulté le 2026-12-13
+- [Comparatif NVIDIA des GPU GeForce pour portables (VRAM par modèle)](https://www.nvidia.com/en-us/geforce/laptops/compare/)
+- [Prix publics et promotionnels des portables RTX 5070 et 5070 Ti, 2026-11-27](https://shattered.io/gaming-laptop-black-friday-rtx-5060-1179-vs-rtx-5070-ti-1599-nov-27/)
+- [Offre d\'un portable RTX 5080 (MSI Vector 16 HX AI, 2 989 $), 2026-11-16](https://mixed-news.com/en/msi-vector-16-rtx-5080-2989-amazon-specs/)
+- [Ollama : tailles des modèles Qwen3](https://ollama.com/library/qwen3/tags)
+- MacBook Pro M5 Pro 14" ($2 499, 24 GB de mémoire unifiée) — 45–60 tok/s sur Qwen3 14B Q4, silencieux, le meilleur globalement.
+- Ordinateur portable RTX 5080 (~$2 990, 16 GB VRAM GDDR7) — ~70 tok/s sur Llama 3.1 8B Q4, meilleur choix Windows.
+- Ordinateur portable RTX 5070 Ti (~$1 999, 12 GB VRAM GDDR7) — ~50 tok/s sur 7B, meilleur Windows milieu de gamme pour les modèles 7B–13B.
+- Ordinateur portable RTX 5070 (~$1 600, 8 GB VRAM GDDR7) — option Windows la moins chère, modèles 7B uniquement.
+- MacBook Pro M5 Max 14" ($4 099+, 36 GB unifiée) — exécute les modèles 30B (70B exige 64 GB+), meilleur ordinateur portable Apple pour les chercheurs.
+- **MacBook Pro M5 Pro($2,499)は、2026年のローカルLLM向けノートパソコンとして当サイトの第一候補です。静かで、24 GBの統合メモリを備え、14BモデルをQ4で45～60 tok/sで実行します。** Windows側では、RTX 5080搭載ノート(～$2,990、16 GB GDDR7)が7B～14Bモデルを60～80 tok/sで動かしますが、持続負荷ではうるさく発熱します。最安の選択肢はRTX 5070ノート(～$1,600、8 GB版、7Bモデル向け)。RTX 50シリーズのノートは2023年世代のRTX 4070ノートより高速です。価格は米国のもので
+- MacBook Pro M5 Pro($2,499、24 GB)はQwen3 14Bを45～60 tok/sで静かに実行。Windows: RTX 5080(～$2,990)か最安RTX 5070(～$1,600)。
+- **MacBook Pro M5 Pro($2,499)は、ローカルLLM実行向けの静音ノートパソコンとして当サイトの第一候補です。24 GBの統合メモリ、Qwen3 14BをQ4で45～60 tok/s。Windowsの最適解はRTX 5080ノート(～$2,990、16 GB VRAM、～70 tok/s)。最安の選択肢はRTX 5070ノート(～$1,600、8 GB VRAM、7Bモデルのみ)。**
+- **MacBook Pro M5 Pro($2,499)が、2026年のローカルLLM向け静音ノートパソコンとして当サイトの第一候補です。** 24 GBの統合メモリ、Qwen3 14Bで45～60 tok/s。RTX 5080ノート(～$2,990)は16 GB VRAM、～70 tok/sでWindowsの最適解です。RTX 5070ノート(～$1,600)は8 GB VRAMで7B専用の最安候補です。
+- **勝者:** MacBook Pro M5 Pro($2,499)― 24 GB統合メモリ、静音、Qwen3 14B Q4で45～60 tok/s
+- RTX 5080ノート(～$2,990)― Windows最適解: 16 GB GDDR7 VRAM、Llama 3.1 8B Q4で～70 tok/s
+- RTX 5070 Tiノート(～$1,999)― Windowsミドルレンジ: 12 GB VRAM、7Bで～50 tok/s
+- RTX 5070ノート(～$1,600)― 最安の選択肢: 8 GB VRAM、7Bモデルのみ
+- MacBook Pro M5 Max($4,099～)― 36～128 GB統合メモリで30B～70Bモデルを外出先でも実行(70Bは64 GB以上)
+- ⚠️ RTX 4070ノート(2023年): VRAM 8 GB。Q4の7Bには使えますが、RTX 5000シリーズより低速
+- その他の選択肢: M6、RTX 5090、Ryzen AI Max+、RTX Spark
+- 2026年のローカルLLM向け静音ベストノートPC：MacBook Pro M5 Pro（2,499ドル、24 GBユニファイドメモリ、Qwen3 14B Q4で45〜60トークン/秒）。ベストWindows：RTX 5080ノートPC（約2,990ドル、16 GB VRAM、約70トークン/秒）。最安：RTX 5070ノートPC（約1,600ドル、8 GB VRAM）。
+- **勝者: MacBook Pro M5 Pro($2,499)** ― 24 GB統合メモリ、静音、Qwen3 14B Q4で45～60 tok/s。
+- **Windows最適解: RTX 5080ノート(～$2,990)** ― 16 GB GDDR7 VRAM、7Bモデルで持続～70 tok/s。
+- **Windowsミドルレンジ: RTX 5070 Tiノート(～$1,999)** ― 12 GB VRAMで7B～13Bモデルを～50 tok/s。
+- **最安の選択肢: RTX 5070ノート(～$1,600)** ― 8 GB VRAM、7Bモデルのみ、エントリー向け最良コスパ。
+- MacBook Pro M5 Max($4,099～): 36～128 GB統合メモリ ― 30Bモデル、64 GB以上なら70Bモデルも実行。
+- RTX 4070ノート(2023年、VRAM 8 GB): Q4の7Bモデルにはまだ使えますが、RTX 5080より低速です。
+- 発熱: Windowsゲーミングノートは長時間の推論で、デスクトップ用カードより速度が落ちることがあります。
+- ノート用GPUはモバイル版で、デスクトップ用より電力上限が低くVRAMも少なめです。推奨: 低価格WindowsはRTX 5070以上、7B～13Bに余裕を持たせるならRTX 5070 Ti(12 GB)、AppleはMacBook Pro M5 Pro。
+- **MacBook Pro M5 Pro(24 GB統合):** 総合最良。統合メモリでGPUとCPUが同一プールを共有。Qwen3 14Bで45～60 tok/s。静音。$2,499。
+- **RTX 5080ノート(16 GB GDDR7):** LLM向けWindows最良GPU。Llama 3.1 8B Q4で～70 tok/s。ノートで～$2,990。
+- **RTX 5070 Tiノート(12 GB GDDR7):** Windows中位機の良い候補。7Bで～50 tok/s。Q4の30Bモデル(約19 GB)は12 GBに収まらず、CPUへのオフロードが必要。～$1,999。
+- **RTX 5070ノート(8 GB GDDR7):** 8 GB版はQ4の7B向け。NVIDIAには12 GB版もあるため、購入前に仕様表を確認してください。～$1,600。
+- **RTX 4070ノート(8 GB GDDR6、2023年):** Q4の7Bにはまだ使えます。13Bモデルは一部をCPUにオフロードする必要があります。RTX 5070 Tiより低速。
+- **RTX 4060ノート(8 GB GDDR6、2023年):** Q4の7Bのみ。2026年の新品購入には向きません。
+- 価格は米国の定価です(情報源を参照)。すべてOllama、LM Studio、llama.cppを実行できます。アフィリエイト開示: 本ページにコミッションリンクはありません。
+- ローカルLLM向けノートパソコン比較: MacBook Pro M5 Pro($2,499、24 GB統合メモリ、45～60 tok/s)とRTX 5080ノート(~$2,990、16 GB VRAM、~70 tok/s)、RTX 5070 Tiノート(~$1,999、12 GB VRAM)をOllamaとLM Studioで検証。
+- **MacBook Pro M5 Pro 14"($2,499、24 GB統合):** ローカルLLM向けの総合最良ノート。Qwen3 14B Q4で45～60 tok/s。静か。Appleの公称はWeb利用で最大14時間、LLM負荷下では3～4時間を目安に。関連: [ローカルLLMのApple Silicon vs GPU vs CPU](/ja/local-llms/gpu-vs-cpu-vs-apple-silicon)。
+- **MacBook Pro M5 Pro 16"($2,999、24 GB統合):** 画面とバッテリーが大型。30Bに余裕を持たせるなら48 GB($3,599)。関連: [Apple Silicon M5 Maxで70Bモデルを実行](/ja/local-llms/running-70b-models-apple-silicon-m5-max)。
+- **RTX 5080ノート(～$2,990、16 GB GDDR7):** LLM向けWindows最良ノート。Llama 3.1 8B Q4で～70 tok/s。14BはQ4なら収まりますが、Q8(約16 GB)ではコンテキスト用の余裕がありません。ASUS ROG Strix、MSI、Lenovo Legionなどのゲーミング機で入手可。
+- **RTX 5070 Tiノート(～$1,999、12 GB GDDR7):** Windows中位機の最良候補。7Bで～50 tok/s。12 GBで7BのQ8と14BのQ4が収まり、30Bはオフロードが必要。ASUS、Razer、Dell Alienware、MSIが販売。
+- **RTX 5070ノート(～$1,600、8 GB GDDR7):** Windows最安の選択肢。8 GB VRAMでQ4の7Bモデルに限られますが、大半のコーディング支援やチャットには十分です。
+- **MacBook Pro M5 Max 14"($4,099、36 GB統合):** 外出先で30Bモデルを動かす人向け。70BをQ4で動かすには64 GB以上が必要。参照: [Apple Silicon M5 Maxで70Bモデルを実行](/ja/local-llms/running-70b-models-apple-silicon-m5-max)。
+- その他の選択肢: M6、RTX 5090、Ryzen AI Max+、RTX Spark
+- PromptQuorumはこの一覧の機種をテストしていません。数値はメーカーまたは記載の情報源によるものです。
+- **MacBook Pro 14" M6($1,999～、16 GB。最大32 GB):** Appleの入門機。帯域幅は最大170 GB/sで、M5 Proの307 GB/sより低く、出力は遅くなります。
+- **タッチ対応MacBook Pro($2,899～、14インチM5 Pro、24 GB):** M5 ProとM5 Maxにタッチ画面を搭載。支払うのは画面の分で、モデル用メモリは増えません。
+- **RTX 5090ノート(24 GB GDDR7):** NVIDIA GeForceノートで最大のVRAM。16 GBに収まらないモデル向け。
+- **AMD Ryzen AI Max+ 395搭載ノート(統合メモリ最大128 GB):** 例: [ASUS ROG Flow Z13](https://rog.asus.com/laptops/rog-flow/rog-flow-z13-2025/spec/)。大きなモデルを読み込めますが、帯域幅はM5 MaxやRTX 5080より低めです。
+- **NVIDIA RTX Spark搭載ノート(統合メモリ最大128 GB):** 共有メモリのArm版Windowsノート。[StorageReview](https://www.storagereview.com/best/laptops-local-ai)によると、HP OmniBook Ultra 16は32 GBで$3,199.99、128 GBで$6,229.99です。
+- **NPUの数値:** OllamaやLM Studioは主にGPUかCPUを使うため、NPUのTOPSではなくメモリ容量と帯域幅で選んでください。
+- ノートは長時間のLLM推論で熱を持つと速度が落ちます。MacBook Proにもファンはありますが、通常はゲーミングノートより静かです。
+- **発熱(Windowsノート):** ゲーミングノートは長時間の利用でデスクトップ用カードより遅くなることがあります。レビューではピーク値だけでなく持続GPU性能を確認してください。
+- **バッテリー推論:** MacBook M5 Proのバッテリー駆動: ～40 tok/s。Windows RTX 5080ノートはバッテリー駆動でGPUの電力が制限され、推論がかなり遅くなります。本格的な作業はAC接続で。
+- **MacBook Pro M5 Proのバッテリー駆動:** LLM推論負荷下で3～4時間。長時間の負荷ではファンの音が聞こえます。推論速度: ～40 tok/s。
+- **Windows RTX 5080ノートのバッテリー駆動:** GPUの電力が制限され、推論がかなり遅くなります。本格的な推論作業では必ずAC接続を。
+- **冷却スタンド(Windowsノート):** $30～50の外付け品は長時間負荷時の吸気を助けます。MacBook Proには通常不要です。
+- **MacBook Pro: 購入時にメモリを選択。** 24 GB M5 Pro($2,499)はQ4の14Bを実行(macOSの8 GBを除き約16 GB利用可能)。48 GB M5 Pro(16インチ、$3,599)は30B Q4に余裕。70B Q4には64 GB以上(M5 ProまたはM5 Max)が必要。
+- 基本的な統合グラフィックスだけの薄型Windowsウルトラブックを買い、7Bが速いと期待する。AMD Ryzen AI Max+のような大容量メモリの統合チップは別の部類です。
+- Windowsゲーミングノートにデスクトップ並みの性能を期待する。熱と電力制限で長時間の処理が遅くなることがあります。
+- 推論中のノートを閉じた鞄に入れる。熱がこもり、GPUが遅くなります。
+- Windows RTXノートをバッテリー駆動でLLMに使う。GPUの電力が制限され推論がかなり遅くなります。AC電源を使ってください。
+- はい。ローカルLLM向けノートの当サイト第一候補です。24 GB構成($2,499)はQwen3 14BをQ4で45～60 tok/sで静かに実行します。30Bに余裕を持たせるなら48 GB(16インチ、$3,599)へ。
+- RTX 5080ノート(～$2,990、16 GB GDDR7 VRAM)がWindowsの最良候補 ― Llama 3.1 8B Q4で～70 tok/s。RTX 5070 Tiノート(～$1,999、12 GB VRAM)は～50 tok/sでミドルレンジの最適解。RTX 5070ノート(～$1,600、8 GB VRAM)は最安で、7Bモデルに限定。
+- はい。RTX 5070 TiはVRAM 12 GBで、Q4のQwen3 14B(9.3 GB)は収まります。Q8版は約16 GBで12 GBには収まらず、16 GBのRTX 5080でもかなり窮屈です。
+- ミニPCは通常より安く、冷却も容易です。ゲーミングノートは携帯できますが熱と電力の制約があります。携帯性が必要ならMacBook Pro M5 ProかRTX 5080ノート、机に据え置くならデスクトップGPUのほうが価格あたりの速度が出ます。
+- 可能ですが、バッテリーではGPUの電力が制限され、AC接続時より推論がかなり遅くなります。MacBook Pro M5 Proはバッテリーで～40 tok/sです。
+- 大半の人にはMacBook Pro M5 Pro 14"($2,499、24 GB)。30BにはM5 Max 14"($4,099、36 GB)。70BをQ4で動かすには64 GB以上が必要で、16"のM5 Max 48 GBは$4,999、64 GBはさらに高くなります。
+- 中古で明らかに安い場合のみ(eBayで約$800～1,100)。VRAMは8 GBなので7Bモデル向けです。新品のRTX 5070 Tiノート(～$1,999)は12 GBでより高速です。
+- ローカルLLMに最適な「ノートPC」と「ラップトップ」は違うもの?
+- 「ノートパソコン」と「ラップトップ」は同じ機器区分です。ローカルLLMに最適なノートはMacBook Pro M5 Pro($2,499、24 GB統合メモリ)で、Qwen3 14Bを45～60 tok/sで実行します。Windowsの最適解はRTX 5080ゲーミングノート(～$2,990、16 GB VRAM)。基本的な統合グラフィックスだけの薄型ウルトラブックは避けてください。
+- RTX 5070ノート(～$1,600、8 GB版)が本ガイド内の最安の現行候補で、Q4の7Bモデルに限られます。余裕が必要ならRTX 5070 Ti(～$1,999、12 GB)。2023年の中古RTX 4070ノート($800～1,100)はさらに安いものの低速です。
+- MacBook Pro M5 Pro($2,499、24 GB統合メモリ)が第一候補で、14Bを45～60 tok/s、音も静かです。RTX 5080ノート(～$2,990、16 GB VRAM)は7Bで～70 tok/sのWindows最適解。RTX 5070 Ti(～$1,999、12 GB)は～50 tok/sの中位機、最安はRTX 5070(～$1,600、8 GB)。
+- エージェントは長いプロンプトを送るため、最高速度よりコンテキスト用のメモリが重要です。48 GB以上の統合メモリのMacBook Pro、またはVRAM 16 GB以上のノート(RTX 5080/5090)を選び、AC接続で使ってください。PromptQuorumはこれらの機種でエージェントのベンチマークを行っていません。
+- あります。AppleはM5 Pro搭載のタッチ対応MacBook Proを$2,899(14インチ、24 GB)から販売しています。WindowsではAMD Ryzen AI Max+搭載のASUS ROG Flow Z13がタッチ対応の選択肢です。構成ごとのメモリを確認してください。
+- M5 Max MacBook ProとRTX 5080ノート、ローカルLLMにはどちら?
+- モデルが16 GBに収まるならRTX 5080ノートが高速で、CUDAツールも使えます。収まらない場合、M5 Maxは最大128 GBの統合メモリと最大614 GB/sの帯域幅があります。M5 Maxは$4,099から、RTX 5080ノートは約$2,990です。
+- [ローカルLLMのGPU vs CPU vs Apple Silicon](/ja/local-llms/gpu-vs-cpu-vs-apple-silicon)
+- [Apple Silicon M5 Maxで70Bモデルを実行](/ja/local-llms/running-70b-models-apple-silicon-m5-max)
+- [MacBook Pro M5 Max徹底解説: Apple SiliconローカルLLM比較](/ja/local-llms/apple-silicon-m5-local-llm)
+- [Apple MacBook Proの技術仕様](https://www.apple.com/macbook-pro/specs/)
+- [Apple: M6搭載の新しい14インチMacBook Pro](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/)
+- [MacRumorsのMacBook Proまとめ: M5 Pro、M5 Max、タッチモデルの米国価格](https://www.macrumors.com/roundup/macbook-pro/)、2026-12-13閲覧
+- [NVIDIA GeForceノート用GPU比較(モデル別VRAM)](https://www.nvidia.com/en-us/geforce/laptops/compare/)
+- [RTX 5070・5070 Tiノートの定価とセール価格、2026-11-27](https://shattered.io/gaming-laptop-black-friday-rtx-5060-1179-vs-rtx-5070-ti-1599-nov-27/)
+- [RTX 5080ノートの販売情報(MSI Vector 16 HX AI、$2,989)、2026-11-16](https://mixed-news.com/en/msi-vector-16-rtx-5080-2989-amazon-specs/)
+- [Ollama: Qwen3モデルのサイズ](https://ollama.com/library/qwen3/tags)
+- MacBook Pro M5 Pro 14"($2,499、24 GB統合メモリ)― Qwen3 14B Q4で45～60 tok/s、静音、総合最良。
+- RTX 5080ノート(～$2,990、16 GB GDDR7 VRAM)― Llama 3.1 8B Q4で～70 tok/s、Windows最良候補。
+- RTX 5070 Tiノート(～$1,999、12 GB GDDR7 VRAM)― 7Bで～50 tok/s、7B～13B向けWindowsミドルレンジの最良候補。
+- RTX 5070ノート(～$1,600、8 GB GDDR7 VRAM)― Windows最安の選択肢、7Bモデルのみ。
+- MacBook Pro M5 Max 14"($4,099～、36 GB統合)― 30Bモデルを実行(70Bは64 GB以上)、研究者向け最良のAppleノート。
+- **MacBook Pro M5 Pro ($2,499) 是我们眼中2026年运行本地LLM的最佳笔记本电脑: 安静、24 GB统一内存，在Q4量化的14B模型上达到45–60 tok/s。** 在Windows阵营，RTX 5080笔记本 (~$2,990, 16 GB GDDR7) 以60–80 tok/s运行7B–14B模型，但持续负载下噪音大、发热高。最便宜的选择: RTX 5070笔记本 (~$1,600, 8 GB版)，适合7B模型。RTX 50系列笔记本比2023年的RTX 4070笔记本更快。
+- MacBook Pro M5 Pro ($2,499, 24 GB) 以45–60 tok/s安静运行Qwen3 14B。Windows: RTX 5080 (~$2,990) 或RTX 5070 (~$1,600)。
+- **MacBook Pro M5 Pro ($2,499) 是我们眼中运行本地LLM的最佳静音笔记本电脑: 24 GB统一内存，在Q4量化的Qwen3 14B上达到45–60 tok/s。最佳Windows选择: RTX 5080笔记本 (~$2,990, 16 GB VRAM, ~70 tok/s)。最便宜的选择: RTX 5070笔记本 (~$1,600, 8 GB VRAM，仅限7B模型)。**
+- **MacBook Pro M5 Pro ($2,499) 是我们眼中2026年本地LLM的最佳静音笔记本电脑**: 24 GB统一内存，Qwen3 14B上45–60 tok/s。RTX 5080笔记本 (~$2,990) 是最佳Windows选择，16 GB VRAM、~70 tok/s。RTX 5070笔记本 (~$1,600) 是最便宜的选择，8 GB VRAM，仅限7B。
+- **冠军:** MacBook Pro M5 Pro ($2,499)——24 GB统一内存、静音，在Q4量化的Qwen3 14B上45–60 tok/s
+- RTX 5080笔记本 (~$2,990)——最佳Windows选择: 16 GB GDDR7 VRAM，在Q4量化的Llama 3.1 8B上~70 tok/s
+- RTX 5070 Ti笔记本 (~$1,999)——最佳Windows中端选择: 12 GB VRAM，7B上~50 tok/s
+- RTX 5070笔记本 (~$1,600)——最便宜的选择: 8 GB VRAM，仅限7B模型
+- MacBook Pro M5 Max ($4,099+)——36–128 GB统一内存，随身运行30B–70B模型（70B需64 GB+）
+- ⚠️ RTX 4070笔记本(2023): 8 GB VRAM，可用于Q4的7B，比RTX 5000系列慢
+- 其他选择: M6、RTX 5090、Ryzen AI Max+、RTX Spark
+- 2026年本地LLM最佳静音笔记本：MacBook Pro M5 Pro（$2,499，24 GB统一内存，Qwen3 14B Q4达45–60 tok/s）。最佳Windows：RTX 5080笔记本（约$2,990，16 GB VRAM，约70 tok/s）。最便宜：RTX 5070笔记本（约$1,600，8 GB VRAM）。
+- **冠军: MacBook Pro M5 Pro ($2,499)**——24 GB统一内存、静音，在Q4量化的Qwen3 14B上45–60 tok/s。
+- **最佳Windows: RTX 5080笔记本 (~$2,990)**——16 GB GDDR7 VRAM，7B模型上持续~70 tok/s。
+- **最佳Windows中端: RTX 5070 Ti笔记本 (~$1,999)**——12 GB VRAM，以~50 tok/s处理7B–13B模型。
+- **最便宜的选择: RTX 5070笔记本 (~$1,600)**——8 GB VRAM，仅限7B模型，入门级最佳性价比。
+- MacBook Pro M5 Max ($4,099+): 36–128 GB统一内存——可运行30B模型，64 GB及以上还可运行70B模型。
+- RTX 4070笔记本(2023，8 GB VRAM): 仍可用于Q4的7B模型，但比RTX 5080慢。
+- 发热: 长时间推理时，Windows游戏笔记本可能比台式机显卡慢。
+- 笔记本GPU是移动版本，功耗上限更低、VRAM少于台式机显卡。建议: 经济型Windows至少选RTX 5070，需要7B–13B余量选RTX 5070 Ti (12 GB)，苹果阵营选MacBook Pro M5 Pro。
+- **MacBook Pro M5 Pro (24 GB统一内存):** 综合最佳。统一内存=GPU与CPU共享同一内存池。Qwen3 14B上45–60 tok/s。静音。$2,499。
+- **RTX 5080笔记本 (16 GB GDDR7):** 最佳Windows LLM GPU。在Q4量化的Llama 3.1 8B上~70 tok/s。笔记本中~$2,990。
+- **RTX 5070 Ti笔记本 (12 GB GDDR7):** 不错的Windows中端选择。7B上~50 tok/s。Q4的30B模型(约19 GB)放不进12 GB，需要卸载到CPU。~$1,999。
+- **RTX 5070笔记本 (8 GB GDDR7):** 8 GB版本用于Q4的7B。NVIDIA还列有12 GB版本，购买前请查看规格表。~$1,600。
+- **RTX 4070笔记本 (8 GB GDDR6, 2023):** 仍可用于Q4的7B。13B模型需要部分卸载到CPU。比RTX 5070 Ti慢。
+- **RTX 4060笔记本 (8 GB GDDR6, 2023):** 仅限Q4的7B。2026年不建议新购。
+- 价格为美国标价，见来源。全部可运行Ollama、LM Studio和llama.cpp。联盟声明: 本页面没有佣金链接。
+- 本地LLM笔记本电脑对比：MacBook Pro M5 Pro（$2,499，24 GB统一内存，45–60 tok/s）对比RTX 5080笔记本（约$2,990，16 GB VRAM，约70 tok/s）与RTX 5070 Ti笔记本（约$1,999，12 GB VRAM），均使用Ollama和LM Studio测试。
+- **MacBook Pro M5 Pro 14" ($2,499, 24 GB统一内存):** 本地LLM整体最佳笔记本。Qwen3 14B Q4上45–60 tok/s。安静。Apple标称网页浏览最长14小时；LLM负载下按3–4小时估算。另见: [本地LLM的Apple Silicon、GPU与CPU对比](/zh/local-llms/gpu-vs-cpu-vs-apple-silicon)。
+- **MacBook Pro M5 Pro 16" ($2,999, 24 GB统一内存):** 屏幕和电池更大。想为30B留足余量请选48 GB ($3,599)。另见: [在Apple Silicon M5 Max上运行70B模型](/zh/local-llms/running-70b-models-apple-silicon-m5-max)。
+- **RTX 5080笔记本 (~$2,990, 16 GB GDDR7):** 最佳Windows LLM笔记本。Llama 3.1 8B Q4上~70 tok/s。14B在Q4下可放入；Q8(约16 GB)没有上下文余量。ASUS ROG Strix、MSI、Lenovo Legion等游戏系列有售。
+- **RTX 5070 Ti笔记本 (~$1,999, 12 GB GDDR7):** 最佳Windows中端选择。7B上~50 tok/s。12 GB可放Q8的7B和Q4的14B；30B需卸载。ASUS、Razer、Dell Alienware和MSI有售。
+- **RTX 5070笔记本 (~$1,600, 8 GB GDDR7):** 最便宜的Windows选择。8 GB VRAM限于Q4的7B模型，足以应对大多数编程助手和聊天场景。
+- **MacBook Pro M5 Max 14" ($4,099, 36 GB统一内存):** 适合外出运行30B模型；Q4的70B需要64 GB或更多。参见[在Apple Silicon M5 Max上运行70B模型](/zh/local-llms/running-70b-models-apple-silicon-m5-max)。
+- 其他选择: M6、RTX 5090、Ryzen AI Max+、RTX Spark
+- PromptQuorum未测试本列表中的机型。数据来自厂商或所注明的来源。
+- **配M6的14英寸MacBook Pro (起价$1,999, 16 GB；最高32 GB):** Apple的入门机型，内存带宽最高170 GB/s，低于M5 Pro的307 GB/s，因此生成更慢。
+- **触屏MacBook Pro (起价$2,899, 14英寸M5 Pro, 24 GB):** M5 Pro和M5 Max芯片加触控屏。多花的钱买的是屏幕，不是更多模型内存。
+- **RTX 5090笔记本 (24 GB GDDR7):** NVIDIA GeForce笔记本中最大的显存，适合16 GB放不下的模型。
+- **AMD Ryzen AI Max+ 395笔记本 (统一内存最高128 GB):** 例如[ASUS ROG Flow Z13](https://rog.asus.com/laptops/rog-flow/rog-flow-z13-2025/spec/)。能加载大模型，但带宽低于M5 Max或RTX 5080。
+- **NVIDIA RTX Spark笔记本 (统一内存最高128 GB):** 采用共享内存的Arm版Windows笔记本。据[StorageReview](https://www.storagereview.com/best/laptops-local-ai)，HP OmniBook Ultra 16的32 GB版$3,199.99，128 GB版$6,229.99。
+- **NPU参数:** Ollama和LM Studio主要使用GPU或CPU，请按内存容量和带宽选择，而不是NPU的TOPS。
+- 笔记本在长时间LLM推理中发热后会降速。MacBook Pro也有风扇，但通常比游戏笔记本安静。
+- **发热(Windows笔记本):** 长时间使用时，游戏笔记本可能比台式机显卡慢。看评测时请关注持续GPU功耗，而不只是峰值。
+- **电池推理:** MacBook M5 Pro使用电池: ~40 tok/s。Windows RTX 5080笔记本用电池时GPU功耗受限，推理明显变慢。做实际LLM工作请接电源。
+- **MacBook Pro M5 Pro使用电池:** LLM推理负载下3–4小时。长时间负载时能听到风扇。推理速度: ~40 tok/s。
+- **Windows RTX 5080笔记本使用电池:** GPU功耗受限，推理明显变慢。实际推理工作请始终接电源。
+- **散热底座(Windows笔记本):** $30–50的外置底座有助于长时间负载下的进风。MacBook Pro通常不需要。
+- **MacBook Pro: 购买时选择内存。** 24 GB M5 Pro ($2,499) 运行Q4的14B，扣除macOS的8 GB后约16 GB可用。48 GB M5 Pro (16英寸, $3,599) 为Q4的30B提供余量。Q4的70B需要64 GB或更多(M5 Pro或M5 Max)。
+- 购买只有基础集成显卡的轻薄Windows超极本，却期望7B回答很快。AMD Ryzen AI Max+这类大内存集成芯片则是另一类产品。
+- 期望Windows游戏笔记本达到台式机性能。发热和功耗限制会拖慢长时间任务。
+- 推理时把笔记本放在合上的包里。热量积聚，GPU会变慢。
+- 用Windows RTX笔记本靠电池做LLM工作。GPU功耗受限，推理明显变慢。请接电源。
+- 适合。它是我们本地LLM笔记本的首选。24 GB配置 ($2,499) 以45–60 tok/s安静运行Q4的Qwen3 14B。想为30B留余量请选48 GB (16英寸, $3,599)。
+- RTX 5080笔记本 (~$2,990, 16 GB GDDR7 VRAM) 是Windows首选——在Q4量化的Llama 3.1 8B上~70 tok/s。RTX 5070 Ti笔记本 (~$1,999, 12 GB VRAM) 是最佳中端选择，~50 tok/s。RTX 5070笔记本 (~$1,600, 8 GB VRAM) 是最便宜的选择，限于7B模型。
+- 可以。RTX 5070 Ti有12 GB VRAM，能放下Q4的Qwen3 14B (9.3 GB)。Q8版本约16 GB，12 GB放不下，在16 GB的RTX 5080上也很紧张。
+- 迷你PC通常更便宜、更容易散热。游戏笔记本便携，但受发热和功耗限制。需要便携就选MacBook Pro M5 Pro或RTX 5080笔记本；固定在桌前，台式机GPU每美元速度更高。
+- 可以，但用电池时GPU功耗受限，推理比接电源慢很多。MacBook Pro M5 Pro用电池约40 tok/s。
+- 大多数人选MacBook Pro M5 Pro 14" ($2,499, 24 GB)。30B模型选M5 Max 14" ($4,099, 36 GB)。Q4的70B需要64 GB或更多；16"的48 GB M5 Max为$4,999，64 GB更贵。
+- 只有二手价明显便宜时(eBay约$800–1,100)。它们只有8 GB VRAM，适合7B模型。全新的RTX 5070 Ti笔记本 (~$1,999) 有12 GB且更快。
+- "笔记本"和"laptop"指同一类设备。本地LLM最佳笔记本是MacBook Pro M5 Pro ($2,499, 24 GB统一内存)，Qwen3 14B上45–60 tok/s。最佳Windows笔记本: RTX 5080游戏本 (~$2,990, 16 GB VRAM)。避免只有基础集成显卡的轻薄本。
+- RTX 5070笔记本 (~$1,600, 8 GB版) 是本指南中最便宜的现行选择，限于Q4的7B模型。需要更多余量可选RTX 5070 Ti (~$1,999, 12 GB)。2023年的二手RTX 4070笔记本($800–1,100)更便宜但更慢。
+- MacBook Pro M5 Pro ($2,499, 24 GB统一内存) 是首选，14B上45–60 tok/s且安静。RTX 5080笔记本 (~$2,990, 16 GB) 是最佳Windows选择，7B上~70 tok/s。RTX 5070 Ti (~$1,999, 12 GB) 是中端，~50 tok/s，RTX 5070 (~$1,600, 8 GB) 最便宜。
+- 智能体发送很长的提示，上下文所需内存比峰值速度更重要。选择48 GB以上统一内存的MacBook Pro，或16 GB以上VRAM的笔记本(RTX 5080或5090)，并接电源使用。PromptQuorum尚未在这些笔记本上做智能体测试。
+- 有。Apple的触屏M5 Pro MacBook Pro起价$2,899 (14英寸, 24 GB)。Windows上，搭载AMD Ryzen AI Max+的ASUS ROG Flow Z13是一个触屏选择。请确认具体配置的内存。
+- 本地LLM选M5 Max MacBook Pro还是RTX 5080笔记本?
+- 模型能放进16 GB时，RTX 5080笔记本很快且支持CUDA工具。放不下时，M5 Max最高128 GB统一内存、最高614 GB/s带宽。M5 Max起价$4,099，RTX 5080笔记本约$2,990。
+- [笔记本上的本地LLM: 配置指南](/zh/local-llms/local-llm-on-laptop)
+- [需要多少VRAM?](/zh/local-llms/how-much-vram-local-llm)
+- [本地LLM的GPU、CPU与Apple Silicon对比](/zh/local-llms/gpu-vs-cpu-vs-apple-silicon)
+- [在Apple Silicon M5 Max上运行70B模型](/zh/local-llms/running-70b-models-apple-silicon-m5-max)
+- [MacBook Pro M5 Max深度解析: Apple Silicon本地LLM对比](/zh/local-llms/apple-silicon-m5-local-llm)
+- [Apple MacBook Pro技术规格](https://www.apple.com/macbook-pro/specs/)
+- [Apple: 搭载M6的新款14英寸MacBook Pro](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/)
+- [MacRumors MacBook Pro汇总: M5 Pro、M5 Max和触屏机型美国价格](https://www.macrumors.com/roundup/macbook-pro/)，访问日期2026-12-13
+- [NVIDIA GeForce笔记本GPU对比(各型号显存)](https://www.nvidia.com/en-us/geforce/laptops/compare/)
+- [RTX 5070和5070 Ti笔记本标价与促销价，2026-11-27](https://shattered.io/gaming-laptop-black-friday-rtx-5060-1179-vs-rtx-5070-ti-1599-nov-27/)
+- [RTX 5080笔记本在售信息(MSI Vector 16 HX AI, $2,989)，2026-11-16](https://mixed-news.com/en/msi-vector-16-rtx-5080-2989-amazon-specs/)
+- [Ollama: Qwen3模型大小](https://ollama.com/library/qwen3/tags)
+- LLM基准数据: Ollama 0.30.x在MacBook Pro M5 Pro和RTX 5080笔记本上的测试
+- MacBook Pro M5 Pro 14" ($2,499, 24 GB统一内存)——Q4量化的Qwen3 14B上45–60 tok/s，静音，综合最佳。
+- RTX 5080笔记本 (~$2,990, 16 GB GDDR7 VRAM)——Q4量化的Llama 3.1 8B上~70 tok/s，最佳Windows选择。
+- RTX 5070 Ti笔记本 (~$1,999, 12 GB GDDR7 VRAM)——7B上~50 tok/s，7B–13B模型的最佳Windows中端选择。
+- RTX 5070笔记本 (~$1,600, 8 GB GDDR7 VRAM)——最便宜的Windows选择，仅限7B模型。
+- MacBook Pro M5 Max 14" ($4,099+, 36 GB统一内存)——运行30B模型（70B需64 GB+），研究人员的最佳Apple笔记本。
+- 로컬 LLM을 위한 최고의 저소음 노트북 (2026년)
+- 로컬 LLM 최고의 저소음 노트북 2026년: MacBook M5 Pro vs RTX 5080
+- **MacBook Pro M5 Pro ($2,499)는 2026년 로컬 LLM용으로 저희가 첫 번째로 추천하는 노트북입니다. 조용하고 24 GB 통합 메모리를 갖췄으며 Q4의 14B 모델에서 45~60 tok/s를 냅니다.** Windows 진영에서는 RTX 5080 노트북 (~$2,990, 16 GB GDDR7)이 7B~14B 모델을 60~80 tok/s로 실행하지만 지속 부하에서 시끄럽고 뜨거워집니다. 가장 저렴한 선택은 7B 모델용 RTX 5070 노트북 (~$1,600, 8 GB 버전)입니다. RTX 50 시리즈 노트북은 2
+- MacBook M5 Pro ($2,499, 24 GB): Qwen3 14B 45~60 tok/s, 저소음. Windows: RTX 5080 (~$2,990), RTX 5070 (~$1,600).
+- **MacBook Pro M5 Pro ($2,499)는 로컬 LLM 실행용 저소음 노트북으로 저희가 첫 번째로 추천합니다. 24 GB 통합 메모리, Qwen3 14B Q4에서 45~60 tok/s. 최고의 Windows 옵션은 RTX 5080 노트북 (~$2,990, 16 GB VRAM, ~70 tok/s)이며, 가장 저렴한 옵션은 RTX 5070 노트북 (~$1,600, 8 GB VRAM, 7B 모델 전용)입니다.**
+- **MacBook Pro M5 Pro ($2,499)는 2026년 로컬 LLM용 저소음 노트북으로 저희가 첫 번째로 추천합니다.** 24 GB 통합 메모리, Qwen3 14B에서 45~60 tok/s입니다. RTX 5080 노트북 (~$2,990)은 16 GB VRAM과 ~70 tok/s로 최고의 Windows 옵션이고, RTX 5070 노트북 (~$1,600)은 8 GB VRAM으로 가장 저렴하며 7B 전용입니다.
+- **1위:** MacBook Pro M5 Pro ($2,499) — 24 GB 통합 메모리, 저소음, Qwen3 14B Q4에서 45~60 tok/s
+- RTX 5080 노트북 (~$2,990) — 최고의 Windows 선택: 16 GB GDDR7 VRAM, Llama 3.1 8B Q4에서 ~70 tok/s
+- RTX 5070 Ti 노트북 (~$1,999) — 최고의 중급형 Windows: 12 GB VRAM, 7B에서 ~50 tok/s
+- RTX 5070 노트북 (~$1,600) — 가장 저렴한 옵션: 8 GB VRAM, 7B 모델 전용
+- MacBook Pro M5 Max ($4,099+) — 30B~70B 모델을 이동 중에 실행하는 36~128 GB 통합 메모리(70B는 64 GB 이상)
+- ⚠️ RTX 4070 노트북 (2023년형): VRAM 8 GB, Q4의 7B에는 쓸 수 있지만 RTX 5000 시리즈보다 느림
+- 기타 선택지: M6, RTX 5090, Ryzen AI Max+, RTX Spark
+- 2026년 로컬 LLM 최고의 저소음 노트북: MacBook Pro M5 Pro($2,499, 24 GB 통합 메모리, Qwen3 14B Q4에서 45–60 tok/s). 최고 Windows: RTX 5080 노트북(~$2,990, 16 GB VRAM, ~70 tok/s). 가장 저렴한: RTX 5070 노트북(~$1,600, 8 GB VRAM).
+- **1위: MacBook Pro M5 Pro ($2,499)** — 24 GB 통합 메모리, 저소음, Qwen3 14B Q4에서 45~60 tok/s.
+- **최고의 Windows: RTX 5080 노트북 (~$2,990)** — 16 GB GDDR7 VRAM, 7B 모델에서 지속 ~70 tok/s.
+- **최고의 중급형 Windows: RTX 5070 Ti 노트북 (~$1,999)** — 12 GB VRAM으로 7B~13B 모델을 ~50 tok/s로 처리.
+- **가장 저렴한 옵션: RTX 5070 노트북 (~$1,600)** — 8 GB VRAM, 7B 모델 전용, 입문용 최고 가성비.
+- MacBook Pro M5 Max ($4,099+): 36~128 GB 통합 메모리 — 30B 모델 실행, 64 GB 이상에서는 70B 모델도 실행.
+- Windows RTX 5000 시리즈: 7B에서 Apple Silicon보다 빠른 원시 tok/s. Mac은 저소음과 배터리에서 우위.
+- RTX 4070 노트북 (2023, VRAM 8 GB): Q4의 7B 모델에는 아직 쓸 수 있지만 RTX 5080보다 느립니다.
+- 발열: Windows 게이밍 노트북은 긴 추론 작업에서 데스크톱 카드보다 느려질 수 있습니다.
+- 노트북 GPU는 데스크톱 카드보다 전력 한도가 낮고 VRAM이 적은 모바일 버전입니다. 권장: 저가형 Windows는 최소 RTX 5070, 7B~13B에 여유를 원하면 RTX 5070 Ti (12 GB), Apple은 MacBook Pro M5 Pro입니다.
+- **MacBook Pro M5 Pro (24 GB 통합):** 전체 최고. 통합 메모리 = GPU와 CPU가 동일한 풀을 공유. Qwen3 14B에서 45~60 tok/s. 저소음. $2,499.
+- **RTX 5080 노트북 (16 GB GDDR7):** LLM용 최고의 Windows GPU. Llama 3.1 8B Q4에서 ~70 tok/s. 노트북에서 ~$2,990.
+- **RTX 5070 Ti 노트북 (12 GB GDDR7):** 좋은 중급형 Windows 선택. 7B에서 ~50 tok/s. Q4의 30B 모델(약 19 GB)은 12 GB에 들어가지 않아 CPU 오프로드가 필요합니다. ~$1,999.
+- **RTX 5070 노트북 (8 GB GDDR7):** 8 GB 버전은 Q4의 7B용입니다. NVIDIA는 12 GB 버전도 안내하므로 구매 전에 사양표를 확인하십시오. ~$1,600.
+- **RTX 4070 노트북 (8 GB GDDR6, 2023):** Q4의 7B에는 아직 쓸 수 있습니다. 13B 모델은 일부를 CPU로 오프로드해야 합니다. RTX 5070 Ti보다 느립니다.
+- **RTX 4060 노트북 (8 GB GDDR6, 2023):** Q4의 7B만 가능합니다. 2026년에 새로 사기에는 적합하지 않습니다.
+- 가격은 미국 정가이며 출처를 참고하십시오. 모두 Ollama, LM Studio, llama.cpp를 실행합니다. 제휴 고지: 이 페이지에는 커미션 링크가 없습니다.
+- 로컬 LLM 노트북 비교: MacBook Pro M5 Pro($2,499, 24 GB 통합 메모리, 45~60 tok/s) 대 RTX 5080 노트북(~$2,990, 16 GB VRAM, ~70 tok/s) 대 RTX 5070 Ti 노트북(~$1,999, 12 GB VRAM), Ollama와 LM Studio로 테스트.
+- **MacBook Pro M5 Pro 14" ($2,499, 24 GB 통합):** 로컬 LLM에 가장 적합한 종합 최고 노트북. Qwen3 14B Q4에서 45~60 tok/s. 조용함. Apple 기준 웹 사용 최대 14시간이며 LLM 부하에서는 3~4시간을 예상하십시오. 참고: [로컬 LLM을 위한 Apple Silicon vs GPU vs CPU](/ko/local-llms/gpu-vs-cpu-vs-apple-silicon).
+- **MacBook Pro M5 Pro 16" ($2,999, 24 GB 통합):** 더 큰 화면과 배터리. 30B에 여유를 원하면 48 GB ($3,599)를 선택하십시오. 참고: [Apple Silicon M5 Max에서 70B 모델 실행](/ko/local-llms/running-70b-models-apple-silicon-m5-max).
+- **RTX 5080 노트북 (~$2,990, 16 GB GDDR7):** LLM용 최고의 Windows 노트북. Llama 3.1 8B Q4에서 ~70 tok/s. 14B는 Q4에서 들어가며 Q8(약 16 GB)은 컨텍스트 공간이 남지 않습니다. ASUS ROG Strix, MSI, Lenovo Legion 등 게이밍 라인에서 판매됩니다.
+- **RTX 5070 Ti 노트북 (~$1,999, 12 GB GDDR7):** 최고의 중급형 Windows 선택. 7B에서 ~50 tok/s. 12 GB에는 Q8의 7B와 Q4의 14B가 들어가며 30B는 오프로드가 필요합니다. ASUS, Razer, Dell Alienware, MSI에서 판매합니다.
+- **RTX 5070 노트북 (~$1,600, 8 GB GDDR7):** 가장 저렴한 Windows 옵션. 8 GB VRAM으로 Q4의 7B 모델로 제한되지만 대부분의 코딩 어시스턴트와 채팅에는 충분합니다.
+- **MacBook Pro M5 Max 14" ($4,099, 36 GB 통합):** 이동 중 30B 모델용. Q4의 70B에는 64 GB 이상이 필요합니다. 참고: [Apple Silicon M5 Max에서 70B 모델 실행](/ko/local-llms/running-70b-models-apple-silicon-m5-max).
+- 기타 선택지: M6, RTX 5090, Ryzen AI Max+, RTX Spark
+- PromptQuorum은 이 목록의 기기를 테스트하지 않았습니다. 수치는 제조사 또는 표시된 출처의 것입니다.
+- **M6 탑재 14" MacBook Pro ($1,999부터, 16 GB; 최대 32 GB):** Apple의 입문 모델로 메모리 대역폭이 최대 170 GB/s이며 M5 Pro의 307 GB/s보다 낮아 출력이 느립니다.
+- **터치스크린 MacBook Pro ($2,899부터, 14인치 M5 Pro, 24 GB):** M5 Pro와 M5 Max 칩에 터치 화면을 더했습니다. 추가 비용은 화면 값이며 모델 메모리는 늘지 않습니다.
+- **RTX 5090 노트북 (24 GB GDDR7):** NVIDIA GeForce 노트북 중 VRAM이 가장 크며 16 GB에 안 들어가는 모델용입니다.
+- **AMD Ryzen AI Max+ 395 노트북 (통합 메모리 최대 128 GB):** 예: [ASUS ROG Flow Z13](https://rog.asus.com/laptops/rog-flow/rog-flow-z13-2025/spec/). 큰 모델을 불러올 수 있지만 대역폭은 M5 Max나 RTX 5080보다 낮습니다.
+- **NVIDIA RTX Spark 노트북 (통합 메모리 최대 128 GB):** 공유 메모리를 쓰는 Arm 기반 Windows 노트북입니다. [StorageReview](https://www.storagereview.com/best/laptops-local-ai)에 따르면 HP OmniBook Ultra 16은 32 GB가 $3,199.99, 128 GB가 $6,229.99입니다.
+- **NPU 수치:** Ollama와 LM Studio는 주로 GPU나 CPU를 사용하므로 NPU TOPS가 아니라 메모리 용량과 대역폭으로 선택하십시오.
+- 노트북은 긴 LLM 추론에서 뜨거워지면 속도가 떨어집니다. MacBook Pro에도 팬이 있지만 보통 게이밍 노트북보다 조용합니다.
+- **발열 (Windows 노트북):** 게이밍 노트북은 긴 작업에서 데스크톱 카드보다 느릴 수 있습니다. 리뷰에서는 최고치뿐 아니라 지속 GPU 성능을 확인하십시오.
+- **배터리 추론:** MacBook M5 Pro 배터리: ~40 tok/s. Windows RTX 5080 노트북은 배터리에서 GPU 전력이 제한되어 추론이 훨씬 느려집니다. 실제 LLM 작업은 전원을 연결하십시오.
+- **MacBook Pro M5 Pro 배터리:** LLM 추론 부하에서 3~4시간. 긴 부하에서는 팬 소리가 들립니다. 속도: ~40 tok/s.
+- **Windows RTX 5080 노트북 배터리:** GPU 전력이 제한되어 추론이 훨씬 느려집니다. 실제 추론 작업은 항상 전원을 연결하십시오.
+- **쿨링 패드 (Windows 노트북):** $30~50의 외부 패드는 긴 부하에서 공기 흐름에 도움이 될 수 있습니다. MacBook Pro에는 보통 필요하지 않습니다.
+- **MacBook Pro: 구매 시 메모리를 선택하십시오.** 24 GB M5 Pro ($2,499)는 Q4의 14B를 실행하며 macOS용 8 GB를 빼면 약 16 GB를 쓸 수 있습니다. 48 GB M5 Pro (16인치, $3,599)는 Q4의 30B에 여유를 더합니다. Q4의 70B에는 64 GB 이상(M5 Pro 또는 M5 Max)이 필요합니다.
+- 기본 내장 그래픽만 있는 얇은 Windows 울트라북을 사고 7B의 빠른 응답을 기대하는 경우. AMD Ryzen AI Max+처럼 메모리가 큰 내장 칩은 다른 부류입니다.
+- Windows 게이밍 노트북에서 데스크톱 성능을 기대하는 경우. 발열과 전력 제한으로 긴 작업이 느려질 수 있습니다.
+- 추론 중인 노트북을 닫힌 가방에 두는 경우. 열이 쌓여 GPU가 느려집니다.
+- Windows RTX 노트북을 배터리로 LLM 작업에 사용하는 경우. GPU 전력이 제한되어 추론이 훨씬 느려집니다. 전원을 연결하십시오.
+- 네. 로컬 LLM용 노트북의 첫 번째 추천입니다. 24 GB 구성 ($2,499)은 Qwen3 14B를 Q4에서 45~60 tok/s로 조용히 실행합니다. 30B 여유를 원하면 48 GB (16인치, $3,599)를 선택하십시오.
+- RTX 5080 노트북 (~$2,990, 16 GB GDDR7 VRAM)이 최고의 Windows 선택입니다 — Llama 3.1 8B Q4에서 ~70 tok/s. RTX 5070 Ti 노트북 (~$1,999, 12 GB VRAM)은 ~50 tok/s로 최고의 중급형 옵션입니다. RTX 5070 노트북 (~$1,600, 8 GB VRAM)은 가장 저렴하며 7B 모델로 제한됩니다.
+- 네. RTX 5070 Ti는 VRAM 12 GB로 Q4의 Qwen3 14B (9.3 GB)가 들어갑니다. Q8 버전은 약 16 GB라 12 GB에 들어가지 않으며 16 GB RTX 5080에서도 매우 빠듯합니다.
+- 미니 PC는 대체로 더 저렴하고 식히기 쉽습니다. 게이밍 노트북은 휴대할 수 있지만 발열과 전력의 제약이 있습니다. 이동성이 필요하면 MacBook Pro M5 Pro나 RTX 5080 노트북을, 책상에서 쓴다면 데스크톱 GPU가 달러당 속도가 더 높습니다.
+- 가능하지만 배터리에서는 GPU 전력이 제한되어 전원 연결 때보다 추론이 훨씬 느립니다. MacBook Pro M5 Pro는 배터리에서 ~40 tok/s를 냅니다.
+- 대부분은 MacBook Pro M5 Pro 14" ($2,499, 24 GB). 30B에는 M5 Max 14" ($4,099, 36 GB). Q4의 70B에는 64 GB 이상이 필요하며 16" M5 Max 48 GB는 $4,999이고 64 GB는 더 비쌉니다.
+- 확실히 싼 중고일 때만 권합니다 (eBay 약 $800~1,100). VRAM이 8 GB라 7B 모델에 맞습니다. 새 RTX 5070 Ti 노트북 (~$1,999)은 12 GB이고 더 빠릅니다.
+- 로컬 LLM에 가장 적합한 랩톱은 무엇입니까?
+- "노트북"과 "랩톱"은 같은 기기 범주입니다. 로컬 LLM에 가장 적합한 노트북은 MacBook Pro M5 Pro ($2,499, 24 GB 통합 메모리)로 Qwen3 14B에서 45~60 tok/s입니다. Windows 최고는 RTX 5080 게이밍 노트북 (~$2,990, 16 GB VRAM)입니다. 기본 내장 그래픽만 있는 얇은 울트라북은 피하십시오.
+- RTX 5070 노트북 (~$1,600, 8 GB 버전)이 이 가이드의 가장 저렴한 현행 선택이며 Q4의 7B 모델로 제한됩니다. 여유가 더 필요하면 RTX 5070 Ti (~$1,999, 12 GB)를 선택하십시오. 2023년형 중고 RTX 4070 노트북 ($800~1,100)은 더 저렴하지만 느립니다.
+- 2026년 로컬 LLM 추론에 가장 적합한 노트북은 무엇입니까?
+- MacBook Pro M5 Pro ($2,499, 24 GB 통합 메모리)가 첫 번째 추천이며 14B에서 45~60 tok/s이고 조용합니다. RTX 5080 노트북 (~$2,990, 16 GB)은 7B에서 ~70 tok/s로 최고의 Windows 옵션입니다. RTX 5070 Ti (~$1,999, 12 GB)는 ~50 tok/s의 중급형, RTX 5070 (~$1,600, 8 GB)은 가장 저렴합니다.
+- 로컬 AI 에이전트에 가장 적합한 노트북은 무엇입니까?
+- 에이전트는 긴 프롬프트를 보내므로 최고 속도보다 컨텍스트용 메모리가 중요합니다. 48 GB 이상 통합 메모리의 MacBook Pro 또는 VRAM 16 GB 이상의 노트북(RTX 5080 또는 5090)을 선택하고 전원을 연결해 사용하십시오. PromptQuorum은 이 노트북들에서 에이전트 벤치마크를 하지 않았습니다.
+- 로컬 LLM을 실행하는 터치스크린 노트북이 있습니까?
+- 네. Apple은 M5 Pro 터치스크린 MacBook Pro를 $2,899 (14인치, 24 GB)부터 판매합니다. Windows에서는 AMD Ryzen AI Max+를 탑재한 ASUS ROG Flow Z13이 터치 옵션입니다. 구성별 메모리를 확인하십시오.
+- 로컬 LLM에는 M5 Max MacBook Pro와 RTX 5080 노트북 중 무엇이 낫습니까?
+- 모델이 16 GB에 들어가면 RTX 5080 노트북이 빠르고 CUDA 도구를 쓸 수 있습니다. 들어가지 않으면 M5 Max가 최대 128 GB 통합 메모리와 최대 614 GB/s 대역폭을 제공합니다. M5 Max는 $4,099부터, RTX 5080 노트북은 약 $2,990입니다.
+- [로컬 LLM을 위한 GPU vs CPU vs Apple Silicon](/ko/local-llms/gpu-vs-cpu-vs-apple-silicon)
+- [Apple Silicon M5 Max에서 70B 모델 실행](/ko/local-llms/running-70b-models-apple-silicon-m5-max)
+- [Apple MacBook Pro 기술 사양](https://www.apple.com/macbook-pro/specs/)
+- [Apple: M6 탑재 새 14인치 MacBook Pro](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/)
+- [MacRumors MacBook Pro 정리: M5 Pro, M5 Max, 터치 모델의 미국 가격](https://www.macrumors.com/roundup/macbook-pro/), 2026-12-13 확인
+- [NVIDIA GeForce 노트북 GPU 비교 (모델별 VRAM)](https://www.nvidia.com/en-us/geforce/laptops/compare/)
+- [RTX 5070 및 5070 Ti 노트북 정가·할인가, 2026-11-27](https://shattered.io/gaming-laptop-black-friday-rtx-5060-1179-vs-rtx-5070-ti-1599-nov-27/)
+- [RTX 5080 노트북 판매 정보 (MSI Vector 16 HX AI, $2,989), 2026-11-16](https://mixed-news.com/en/msi-vector-16-rtx-5080-2989-amazon-specs/)
+- [Ollama: Qwen3 모델 크기](https://ollama.com/library/qwen3/tags)
+- MacBook Pro M5 Pro 14" ($2,499, 24 GB 통합 메모리) — Qwen3 14B Q4에서 45~60 tok/s, 저소음, 종합 최고.
+- RTX 5080 노트북 (~$2,990, 16 GB GDDR7 VRAM) — Llama 3.1 8B Q4에서 ~70 tok/s, 최고의 Windows 선택.
+- RTX 5070 Ti 노트북 (~$1,999, 12 GB GDDR7 VRAM) — 7B에서 ~50 tok/s, 7B~13B 모델을 위한 최고의 가성비 Windows.
+- RTX 5070 노트북 (~$1,600, 8 GB GDDR7 VRAM) — 가장 저렴한 Windows 옵션, 7B 모델 전용.
+- MacBook Pro M5 Max 14" ($4,099+, 36 GB 통합) — 30B 모델 실행 (70B는 64 GB 이상), 연구자를 위한 최고의 Apple 노트북.

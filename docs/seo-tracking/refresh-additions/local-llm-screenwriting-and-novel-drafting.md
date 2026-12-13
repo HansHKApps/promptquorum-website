@@ -1,0 +1,1315 @@
+
+## 2026-12-13 (vs origin/main)
+- Model starting points (specs from the model cards): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B; PromptQuorum has not benchmarked them for fiction.
+- Context window planning rule: models list 128K–1M tokens; plan around about 32K per generation, because long-context quality is uneven.
+- Low-refusal fine-tunes such as Hermes 4.3 36B use the same workflow for mature fiction; check each model\'s licence.
+- **Context window planning rule: 128K–1M tokens listed, about 32K planned.** Models use the middle of long inputs less reliably ("Lost in the Middle"), so plan around about 32K tokens (~24,000 words) per generation and use the session document technique, not the full manuscript.
+- **Pick a model you can run, then test it on one of your own scenes.** Dense models in the 27B–31B class (Qwen3.8-27B, Gemma 4 31B) and Llama 3.3 70B are common starting points; PromptQuorum has not benchmarked any of them for fiction, and public creative-writing leaderboards rank models differently 
+- **Low-refusal models (Hermes 4.3 36B) slot into this workflow without setup changes.** For mature fiction, swap the Ollama model; the session document and scene generation techniques are identical. Check each model\'s licence for your use.
+- **Model starting points (from the model cards):** Qwen3.8-27B (dense, Apache-2.0, 262,144-token context), Gemma 4 31B (dense, Apache-2.0, 256K context), Llama 3.3 70B (dense, 128K context, Llama 3.3 Community License).
+- **Context window planning limit:** ~32K tokens (~24,000 words) per generation; models list 128K–1M tokens, which is a ceiling, not a quality guarantee.
+- **Writing tools that pair with Ollama:** Scrivener (paste output; no documented plugin API), Obsidian (via local plugin or scripts), VS Code (via Cline or direct API calls), plain terminal.
+- **Low-refusal option:** Hermes 4.3 36B (Seed-OSS-36B base) for mature fiction; same workflow, same session document technique.
+- Context planning: a 32K-token (~24,000 words) working limit versus the 128K–1M tokens that open models now list.
+- **Plan around about 32K tokens per generation, even when a model lists far more.** This is a conservative PromptQuorum planning rule, not a measured limit: long-context research (Liu et al., "Lost in the Middle") found that models use information at the start and end of a long input more reliably th
+- **Ollama exposes an OpenAI-compatible API at localhost that a growing ecosystem of writer-facing tools connects to.** The options below are common ways to connect them.
+- Cline extension → Ollama (the Continue extension is no longer maintained)
+- [localprose.com](https://www.localprose.com/en)
+- Dedicated app with built-in local AI (AI features in the paid Pro licence)
+- Writers who want one app for structure, characters and local AI help
+- [novelmage.com](https://novelmage.com/)
+- Paid desktop app; connects to Ollama and LM Studio
+- Novelists who want character and location tracking with a local model
+- **Long-form drafting has different model requirements than short-form fiction.** Context adherence, instruction-following consistency across extended sessions, and the ability to maintain voice over multiple generation calls are the decision-relevant factors. The rows below are starting points taken
+- Qwen3.8-27B or Gemma 4 31B
+- Qwen3.8-27B or Llama 3.3 70B
+- Built on Seed-OSS-36B; Nous Research describes broadly neutral alignment and lower refusal rates; Apache-2.0; hybrid reasoning mode
+- **Pasting the full manuscript into the context.** Even when a model lists a 128K–1M window, long inputs are used less reliably, so plan around about 32K tokens. Use the session document technique — compressed character sheets and chapter summaries — instead.
+- [Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B) and [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B) — parameters, native context (262,144 and 1,048,576 tokens), Apache-2.0
+- [Gemma 4 31B model card](https://huggingface.co/google/gemma-4-31B-it) — dense 31B, 256K context, Apache 2.0
+- [Hermes 4.3 36B model card](https://huggingface.co/NousResearch/Hermes-4.3-36B) — Seed-OSS-36B base, hybrid reasoning, "broadly neutral alignment"
+- [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3) — 2.8T total and 104B active parameters, about 1M context, Kimi K3 License
+- [Command A+ documentation](https://docs.cohere.com/docs/command-a-plus) and [Mistral Large 4 announcement](https://mistral.ai/news/mistral-large-4-oss/) — parameter counts and licences of the server-class models
+- [Scrivener release notes](https://www.literatureandlatte.com/scrivener/release-notes) — versions 3.4.0 to 3.5.2 (December 2025): no plugin or API entries; "Scrivener itself contains no AI"
+- [LM Studio documentation](https://lmstudio.ai/docs/app/basics) and [presets](https://lmstudio.ai/docs/app/presets) — loading models, system prompt presets
+- [LocalProse](https://www.localprose.com/en) and [Novel Mage](https://novelmage.com/) — vendor pages for two dedicated writing apps
+- [Continue repository](https://github.com/continuedev/continue) — states it is no longer actively maintained
+- Models list 128K to 1M tokens, but PromptQuorum recommends planning around about 32K tokens (~24,000 words) per generation, because long-context research finds that models use the middle of long inputs less reliably. That is a conservative planning rule, not a measured limit for every model, so test
+- For screenwriters who need to generate mature content (violence, dark psychology, morally complex characters), a local model gives you control over the model and its refusal behaviour — some hosted models decline or soften content that appears in dramatic scripts, and hosted policies change over tim
+- Can I run Kimi K3 locally for novel drafting?
+- Not on consumer hardware. Kimi K3 lists about 1M tokens of context, but it is a mixture-of-experts model with 2.8 trillion total parameters (104 billion active). At 4 bits the weights alone would be roughly 1.4 TB (PromptQuorum estimate), so it needs a multi-GPU server. For fully local work, a 27B–7
+- Qwen4-35B-A3B lists a native context of 1,048,576 tokens, and Qwen3.8-27B lists 262,144 tokens natively, extensible up to 1,000,000 (per their model cards). A long context needs memory for the KV cache on top of the weights, so a million-token run needs far more memory than a typical consumer setup;
+- What are good local LLMs for writing novels?
+- Common starting points are Qwen3.8-27B or Gemma 4 31B for a 24 GB GPU, and Llama 3.3 70B if you have about 40 GB or more for a 4-bit build (estimate). Hermes 4.3 36B is a low-refusal option for mature fiction. PromptQuorum has not benchmarked any of them for fiction, so generate the same scene with 
+- What prompt makes a local LLM write the next chapter?
+- Do not ask for a whole chapter at once. Split it into scenes from your beat sheet and prompt each one: "Follow the session document. Chapter 5, scene 2. POV: [name]. The scene must: [one sentence]. End on: [image or feeling]. Write about 400 words. No summary, only the scene." After each scene, add 
+- How do I use LM Studio for novel writing?
+- Install LM Studio, download a model in the Discover tab and load it in the Chat tab. Put your session document and writing instructions into the system prompt and save them as a Preset, which bundles a system prompt with its settings. Set the model\'s context length in My Models (gear icon) large en
+- Does privacy law still apply when I write with a local LLM?
+- Running the model locally means your prompts are not sent to a cloud provider, but it does not switch off data protection law. If your prompts contain data about real people, rules such as the GDPR or your local equivalent can still apply. Purely invented characters are a different case. This is gen
+- What legal limits apply to sexual or violent fiction written with a local LLM?
+- The law applies to the text whether a person or a model wrote it. Content involving minors, obscenity and depictions of violence are regulated differently from country to country, especially when you publish or share the text. Running the model locally changes none of this. Check the law where you l
+- [Continue.dev vs Cline vs Aider: Best Local Coding Assistant](/power-local-llm/continue-dev-vs-cline-vs-aider-local) — editor extensions for code that can also draft prose against a local model; note that the Continue repository is no longer maintained.
+- Modelos de partida (datos de las fichas de modelo): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B; PromptQuorum no los ha evaluado para ficción.
+- Regla de planificación de la ventana de contexto: los modelos anuncian 128K–1M tokens; planifica en torno a 32K por generación, porque la calidad con contextos largos es irregular.
+- Los fine-tunes con pocos rechazos, como Hermes 4.3 36B, usan el mismo flujo para ficción madura; revisa la licencia de cada modelo.
+- **Regla de planificación de la ventana de contexto: 128K–1M tokens anunciados, unos 32K planificados.** Los modelos usan con menos fiabilidad el medio de entradas largas ("Lost in the Middle"); planifica unos 32K tokens por generación.
+- **Elige un modelo que puedas ejecutar y pruébalo con una escena tuya.** Los modelos densos de la clase 27B–31B (Qwen3.8-27B, Gemma 4 31B) y Llama 3.3 70B son puntos de partida habituales; PromptQuorum no ha evaluado ninguno para ficción, y las clasificaciones públicas de escritura creativa puntúan l
+- **Los modelos con pocos rechazos (Hermes 4.3 36B) encajan en este flujo de trabajo sin cambios de configuración.** Para ficción madura, cambia el modelo de Ollama; las técnicas de documento de sesión y generación de escenas son idénticas. Revisa la licencia de cada modelo para tu uso.
+- **Modelos de partida (según las fichas de modelo):** Qwen3.8-27B (denso, Apache-2.0, contexto de 262.144 tokens), Gemma 4 31B (denso, Apache-2.0, contexto de 256K), Llama 3.3 70B (denso, contexto de 128K, Llama 3.3 Community License).
+- **Límite de planificación de la ventana de contexto:** ~32K tokens (~24.000 palabras) por generación; los modelos anuncian 128K–1M tokens, que es un techo, no una garantía de calidad.
+- **Herramientas de escritura que funcionan con Ollama:** Scrivener (pega la salida; sin API de plugins documentada), Obsidian (mediante plugin local o scripts), VS Code (mediante Cline o llamadas API directas), terminal pura.
+- **Opción con pocos rechazos:** Hermes 4.3 36B (base Seed-OSS-36B) para ficción madura; mismo flujo de trabajo, misma técnica de documento de sesión.
+- Planificación del contexto: límite de trabajo de 32K tokens (~24.000 palabras) frente a los 128K–1M anunciados.
+- **Planifica en torno a 32K tokens por generación, aunque un modelo anuncie mucho más.** Es una regla de planificación prudente de PromptQuorum, no un límite medido: la investigación sobre contextos largos (Liu et al., "Lost in the Middle") encontró que los modelos usan con más fiabilidad la informac
+- **Ollama expone una API compatible con OpenAI en localhost a la que se conecta un ecosistema creciente de herramientas orientadas a escritores.** Estas son formas habituales de conectarlas.
+- Extensión Extensión Cline → Ollama (la extensión Continue ya no se mantiene)
+- [localprose.com](https://www.localprose.com/en)
+- App específica con IA local integrada (funciones de IA en la licencia Pro de pago)
+- Quien quiere estructura, personajes e IA local en una sola app
+- [novelmage.com](https://novelmage.com/)
+- App de escritorio de pago; se conecta a Ollama y LM Studio
+- Novelistas que quieren seguir personajes y lugares con un modelo local
+- **La redacción de formato largo tiene requisitos de modelo diferentes a los de la ficción de formato corto.** La adherencia al contexto, la consistencia en el seguimiento de instrucciones a lo largo de sesiones extensas y la capacidad de mantener la voz en múltiples llamadas de generación son los fa
+- Qwen3.8-27B o Gemma 4 31B
+- Qwen3.8-27B o Llama 3.3 70B
+- Base Seed-OSS-36B; Nous Research describe una alineación en general neutral y menos rechazos; Apache-2.0; modo de razonamiento híbrido
+- **Pegar el manuscrito completo en el contexto.** Aunque un modelo anuncie una ventana de 128K–1M, las entradas largas se usan con menos fiabilidad, así que planifica en torno a 32K tokens. Usa la técnica del documento de sesión — fichas de personajes y resúmenes de capítulos comprimidos.
+- [Ficha de modelo Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) y [ficha de modelo Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — parámetros, contexto nativo (262.144 y 1.048.576 tokens), Apache-2.0
+- [Ficha de modelo Gemma 4 31B](https://huggingface.co/google/gemma-4-31B-it) — 31B denso, contexto de 256K, Apache 2.0
+- [Ficha de modelo Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B) — base Seed-OSS-36B, razonamiento híbrido, "broadly neutral alignment"
+- [Ficha de modelo Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) — 2,8 billones de parámetros totales y 104.000 millones activos, cerca de 1M de contexto, Kimi K3 License
+- [Documentación de Command A+](https://docs.cohere.com/docs/command-a-plus) y [anuncio de Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — parámetros y licencias de los modelos de servidor
+- [Notas de versión de Scrivener](https://www.literatureandlatte.com/scrivener/release-notes) — versiones 3.4.0 a 3.5.2 (diciembre de 2025): sin entradas de plugins ni API; "Scrivener itself contains no AI"
+- [Documentación de LM Studio](https://lmstudio.ai/docs/app/basics) y [presets](https://lmstudio.ai/docs/app/presets) — carga de modelos y presets de prompt de sistema
+- [LocalProse](https://www.localprose.com/en) y [Novel Mage](https://novelmage.com/) — páginas de los fabricantes de dos aplicaciones de escritura
+- [Repositorio de Continue](https://github.com/continuedev/continue) — indica que ya no se mantiene activamente
+- Los modelos anuncian de 128K a 1M tokens, pero PromptQuorum recomienda planificar en torno a 32K tokens (~24.000 palabras) por generación, porque la investigación sobre contextos largos indica que los modelos usan con menos fiabilidad el medio de entradas largas. Es una regla de planificación pruden
+- Para guionistas que necesitan generar contenido maduro (violencia, psicología oscura, personajes moralmente complejos), un modelo local da control sobre el modelo y su comportamiento de rechazo: algunos modelos alojados rechazan o suavizan contenido que aparece en guiones dramáticos, y las políticas
+- ¿Puedo ejecutar Kimi K3 en local para redactar novelas?
+- No en hardware de consumo. Kimi K3 anuncia cerca de 1M de tokens de contexto, pero es un modelo mixture-of-experts con 2,8 billones de parámetros totales (104.000 millones activos). A 4 bits, solo los pesos rondarían 1,4 TB (estimación de PromptQuorum), así que necesita un servidor con varias GPU. P
+- Qwen4-35B-A3B anuncia un contexto nativo de 1.048.576 tokens y Qwen3.8-27B anuncia 262.144 nativos, ampliables hasta 1.000.000 (según sus fichas). Un contexto largo necesita memoria para la caché KV además de los pesos, así que una ejecución de un millón de tokens exige mucha más memoria que un equi
+- ¿Qué LLM locales sirven para escribir novelas?
+- Puntos de partida habituales: Qwen3.8-27B o Gemma 4 31B para una GPU de 24 GB, y Llama 3.3 70B si dispones de unos 40 GB o más para una versión de 4 bits (estimación). Hermes 4.3 36B es una opción con pocos rechazos para ficción madura. PromptQuorum no ha evaluado ninguno para ficción: genera la mis
+- ¿Qué prompt hace que un LLM local escriba el siguiente capítulo?
+- No pidas el capítulo entero de una vez. Divídelo en escenas según tu beat sheet y pide cada una: «Sigue el documento de sesión. Capítulo 5, escena 2. POV: [nombre]. La escena debe: [una frase]. Termina con: [imagen o sensación]. Unas 400 palabras. Sin resumen, solo la escena». Después añade dos fras
+- ¿Cómo uso LM Studio para escribir novelas?
+- Instala LM Studio, descarga un modelo en la pestaña Discover y cárgalo en la pestaña Chat. Pon el documento de sesión y las instrucciones en el prompt de sistema y guárdalo como Preset, que agrupa el prompt de sistema con sus ajustes. En My Models (icono de engranaje) fija una longitud de contexto s
+- ¿Se aplica la ley de privacidad si escribo con un LLM local?
+- Ejecutar el modelo en local significa que tus prompts no se envían a un proveedor en la nube, pero no desactiva la protección de datos. Si incluyes datos de personas reales, pueden aplicarse normas como el RGPD o la ley equivalente de tu país. Los personajes inventados son otro caso. Esto es informa
+- ¿Qué límites legales tiene la ficción sexual o violenta escrita con un LLM local?
+- La ley se aplica al texto tanto si lo escribe una persona como un modelo. Los contenidos con menores, la obscenidad y la violencia se regulan de forma distinta según el país, sobre todo al publicar o compartir. Ejecutar el modelo en local no cambia nada de eso. Consulta la normativa de donde vives y
+- [Continue.dev vs Cline vs Aider: mejor asistente de código local](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local) — extensiones de editor para código que también pueden redactar prosa con un modelo local; el repositorio de Continue ya no se mantiene.
+- Modell-Ausgangspunkte (Angaben laut Modellkarten): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B; PromptQuorum hat sie nicht für Fiktion getestet.
+- Faustregel zum Kontextfenster: Modelle geben 128K–1M Token an; pro Generierung etwa 32.000 einplanen, weil die Qualität bei langen Kontexten uneinheitlich ist.
+- Low-Refusal-Fine-Tunes wie Hermes 4.3 36B nutzen denselben Workflow für reife Fiktion; die Lizenz des jeweiligen Modells prüfen.
+- **Faustregel zum Kontextfenster: 128K–1M Token angegeben, etwa 32K geplant.** Modelle nutzen die Mitte langer Eingaben weniger zuverlässig („Lost in the Middle“); etwa 32.000 Token pro Generierung einplanen.
+- **Ein Modell wählen, das sich ausführen lässt, und es an einer eigenen Szene testen.** Dichte Modelle der 27B–31B-Klasse (Qwen3.8-27B, Gemma 4 31B) und Llama 3.3 70B sind gängige Ausgangspunkte; PromptQuorum hat keines davon für Fiktion getestet, und öffentliche Ranglisten zum kreativen Schreiben be
+- **Low-Refusal-Modelle (Hermes 4.3 36B) fügen sich ohne Setup-Änderungen in diesen Workflow ein.** Für reife Fiktion das Ollama-Modell wechseln; Session-Dokument- und Szenengenerierungs-Techniken bleiben identisch. Die Lizenz jedes Modells für den eigenen Einsatz prüfen.
+- **Modell-Ausgangspunkte (laut Modellkarten):** Qwen3.8-27B (dicht, Apache-2.0, 262.144 Token Kontext), Gemma 4 31B (dicht, Apache-2.0, 256K Kontext), Llama 3.3 70B (dicht, 128K Kontext, Llama 3.3 Community License).
+- **Planungsgrenze für das Kontextfenster:** ~32.000 Token (~24.000 Wörter) pro Generierung; Modelle geben 128K–1M Token an — das ist eine Obergrenze, keine Qualitätsgarantie.
+- **Schreibtools, die mit Ollama funktionieren:** Scrivener (Ausgabe einfügen; keine dokumentierte Plugin-API), Obsidian (über lokales Plugin oder Skripte), VS Code (über Cline oder direkte API-Aufrufe), reines Terminal.
+- **Low-Refusal-Option:** Hermes 4.3 36B (Basis Seed-OSS-36B) für reife Fiktion; gleicher Workflow, gleiche Session-Dokument-Technik.
+- Kontextplanung: 32K Token (~24.000 Wörter) als Arbeitsgrenze, gegenüber den 128K–1M Token, die offene Modelle angeben.
+- **Pro Generierung etwa 32.000 Token einplanen — auch wenn ein Modell weit mehr angibt.** Das ist eine vorsichtige PromptQuorum-Planungsregel, kein gemessenes Limit: Forschung zu langen Kontexten (Liu et al., „Lost in the Middle“) fand, dass Modelle Informationen am Anfang und am Ende einer langen Ei
+- **Ollama stellt eine OpenAI-kompatible API auf localhost bereit, mit der eine wachsende Zahl von autorenseitigen Tools verbindet.** Die folgenden Wege sind gängig.
+- Cline-Erweiterung → Ollama (die Continue-Erweiterung wird nicht mehr gepflegt)
+- [localprose.com](https://www.localprose.com/en)
+- Spezielle App mit eingebauter lokaler KI (KI-Funktionen in der kostenpflichtigen Pro-Lizenz)
+- Autoren, die Struktur, Figuren und lokale KI-Hilfe in einer App wollen
+- [novelmage.com](https://novelmage.com/)
+- Kostenpflichtige Desktop-App; verbindet sich mit Ollama und LM Studio
+- Romanautoren, die Figuren und Orte verfolgen und lokal arbeiten wollen
+- **Langform-Drafting hat andere Modellanforderungen als Kurzformfiktion.** Kontextadhärenz, konsistente Instruktionsbefolgung über lange Sitzungen und die Fähigkeit, die Stimme über mehrere Generierungsaufrufe beizubehalten, sind die entscheidenden Faktoren. Die Zeilen unten sind Ausgangspunkte aus d
+- Qwen3.8-27B oder Gemma 4 31B
+- Qwen3.8-27B oder Llama 3.3 70B
+- Basis Seed-OSS-36B; Nous Research beschreibt eine weitgehend neutrale Ausrichtung und geringere Ablehnungsraten; Apache-2.0; hybrider Reasoning-Modus
+- **Das vollständige Manuskript in den Kontext einfügen.** Auch wenn ein Modell ein 128K–1M-Fenster angibt, werden lange Eingaben weniger zuverlässig genutzt — daher etwa 32.000 Token einplanen. Stattdessen die Session-Dokument-Technik verwenden — komprimierte Charakterbögen und Kapitelzusammenfassung
+- [Qwen3.8-27B-Modellkarte](https://huggingface.co/Qwen/Qwen3.8-27B) und [Qwen4-35B-A3B-Modellkarte](https://huggingface.co/Qwen/Qwen4-35B-A3B) — Parameter, nativer Kontext (262.144 bzw. 1.048.576 Token), Apache-2.0
+- [Gemma-4-31B-Modellkarte](https://huggingface.co/google/gemma-4-31B-it) — dichtes 31B-Modell, 256K Kontext, Apache 2.0
+- [Hermes-4.3-36B-Modellkarte](https://huggingface.co/NousResearch/Hermes-4.3-36B) — Basis Seed-OSS-36B, hybrides Reasoning, „broadly neutral alignment“
+- [Kimi-K3-Modellkarte](https://huggingface.co/moonshotai/Kimi-K3) — 2,8 Billionen Gesamt- und 104 Milliarden aktive Parameter, rund 1 Mio. Kontext, Kimi K3 License
+- [Command-A+-Dokumentation](https://docs.cohere.com/docs/command-a-plus) und [Ankündigung zu Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — Parameterzahlen und Lizenzen der Serverklassen-Modelle
+- [Scrivener-Release-Notes](https://www.literatureandlatte.com/scrivener/release-notes) — Versionen 3.4.0 bis 3.5.2 (Dezember 2025): keine Plugin- oder API-Einträge; „Scrivener itself contains no AI“
+- [LM-Studio-Dokumentation](https://lmstudio.ai/docs/app/basics) und [Presets](https://lmstudio.ai/docs/app/presets) — Modelle laden, System-Prompt-Presets
+- [LocalProse](https://www.localprose.com/en) und [Novel Mage](https://novelmage.com/) — Herstellerseiten zweier spezieller Schreib-Apps
+- [Continue-Repository](https://github.com/continuedev/continue) — vermerkt, dass es nicht mehr aktiv gepflegt wird
+- Modelle geben 128K bis 1M Token an, doch PromptQuorum empfiehlt, pro Generierung etwa 32.000 Token (~24.000 Wörter) einzuplanen, weil Forschung zu langen Kontexten zeigt, dass Modelle die Mitte langer Eingaben weniger zuverlässig nutzen. Das ist eine vorsichtige Planungsregel, kein gemessenes Limit 
+- Für Drehbuchautoren, die reife Inhalte erzeugen müssen (Gewalt, dunkle Psychologie, moralisch komplexe Figuren), gibt ein lokales Modell Kontrolle über das Modell und sein Ablehnungsverhalten — manche gehostete Modelle lehnen Inhalte ab oder entschärfen sie, die in dramatischen Drehbüchern vorkommen
+- Kann ich Kimi K3 lokal für das Roman-Drafting betreiben?
+- Nicht auf Consumer-Hardware. Kimi K3 gibt rund 1 Mio. Token Kontext an, ist aber ein Mixture-of-Experts-Modell mit 2,8 Billionen Gesamtparametern (104 Milliarden aktiv). Bei 4 Bit wären allein die Gewichte rund 1,4 TB groß (PromptQuorum-Schätzung), dafür braucht es einen Multi-GPU-Server. Für rein l
+- Qwen4-35B-A3B gibt einen nativen Kontext von 1.048.576 Token an, Qwen3.8-27B nativ 262.144 Token, erweiterbar auf bis zu 1.000.000 (laut Modellkarten). Ein langer Kontext braucht zusätzlich zu den Gewichten Speicher für den KV-Cache; ein Lauf mit einer Million Token braucht daher weit mehr Speicher 
+- Bei vollständig lokalen Modellen (Ollama auf eigener Hardware, keine Cloud-API) werden Prompts nicht an einen Cloud-Anbieter übertragen. Das Datenschutzrecht entfällt dadurch aber nicht: Fließen Daten realer Personen in Prompts ein, können DSGVO-Grundsätze wie Datenminimierung und Zweckbindung gelte
+- Das Strafrecht gilt für Texte unabhängig davon, ob ein Mensch oder ein Modell sie erzeugt. Nach § 184b StGB ist auch das Verbreiten fiktiver kinderpornografischer Inhalte strafbar; § 184c StGB betrifft jugendpornografische Inhalte, § 131 StGB Gewaltdarstellungen. Ein lokaler Betrieb ändert daran nic
+- Welche lokalen LLMs eignen sich zum Romanschreiben?
+- Gängige Ausgangspunkte sind Qwen3.8-27B oder Gemma 4 31B für eine 24-GB-GPU und Llama 3.3 70B, wenn rund 40 GB oder mehr für eine 4-Bit-Version bereitstehen (Schätzung). Hermes 4.3 36B ist eine Low-Refusal-Option für reife Fiktion. PromptQuorum hat keines davon für Fiktion getestet. Erzeugen Sie dah
+- Mit welchem Prompt schreibt ein lokales LLM das nächste Kapitel?
+- Fordern Sie nicht das ganze Kapitel auf einmal an. Teilen Sie es anhand des Beat Sheets in Szenen und geben Sie jede einzeln vor: „Halte dich an das Session-Dokument. Kapitel 5, Szene 2. POV: [Name]. Die Szene muss: [ein Satz]. Ende mit: [Bild oder Gefühl]. Etwa 400 Wörter. Keine Zusammenfassung, nu
+- Wie nutze ich LM Studio zum Romanschreiben?
+- Installieren Sie LM Studio, laden Sie im Tab „Discover“ ein Modell herunter und starten Sie es im Tab „Chat“. Legen Sie Session-Dokument und Schreibanweisungen in den System-Prompt und speichern Sie beides als Preset, das einen System-Prompt mit Einstellungen bündelt. Stellen Sie unter „My Models“ (
+- [Continue.dev vs Cline vs Aider: Bester lokaler Coding-Assistent](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local) — Editor-Erweiterungen für Code, die mit einem lokalen Modell auch Prosa entwerfen können; das Continue-Repository wird nicht mehr gepflegt.
+- Modèles de départ (données des fiches de modèle) : Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B ; PromptQuorum ne les a pas évalués pour la fiction.
+- Règle de planification de la fenêtre de contexte : les modèles annoncent 128K–1M tokens ; prévoir environ 32 000 par génération, car la qualité sur contexte long est inégale.
+- Les fine-tunes à faible taux de refus, comme Hermes 4.3 36B, suivent le même workflow pour la fiction adulte ; vérifier la licence de chaque modèle.
+- **Règle de planification de la fenêtre de contexte : 128K–1M tokens annoncés, environ 32K prévus.** Les modèles exploitent moins fiablement le milieu des longues entrées (« Lost in the Middle ») ; prévoir environ 32 000 tokens par génération plutôt que de coller le manuscrit complet.
+- **Choisir un modèle que l\'on peut exécuter, puis le tester sur l\'une de ses propres scènes.** Les modèles denses de la classe 27B–31B (Qwen3.8-27B, Gemma 4 31B) et Llama 3.3 70B sont des points de départ courants ; PromptQuorum n\'en a évalué aucun pour la fiction, et les classements publics d\'éc
+- **Les modèles à faible taux de refus (Hermes 4.3 36B) s\'intègrent sans changement de configuration.** Pour la fiction adulte, changer le modèle Ollama ; les techniques du document de session et de génération de scènes restent identiques. Vérifier la licence de chaque modèle pour son usage.
+- **Modèles de départ (d\'après les fiches de modèle) :** Qwen3.8-27B (dense, Apache-2.0, contexte de 262 144 tokens), Gemma 4 31B (dense, Apache-2.0, contexte de 256K), Llama 3.3 70B (dense, contexte de 128K, Llama 3.3 Community License).
+- **Limite de planification de la fenêtre de contexte :** ~32 000 tokens (~24 000 mots) par génération ; les modèles annoncent 128K–1M tokens, ce qui est un plafond, pas une garantie de qualité.
+- **Outils d\'écriture compatibles Ollama :** Scrivener (coller la sortie ; pas d\'API de plugins documentée), Obsidian (via plugin local ou scripts), VS Code (via Cline ou appels API directs), terminal brut.
+- **Option à faible taux de refus :** Hermes 4.3 36B (base Seed-OSS-36B) pour la fiction adulte ; même workflow, même technique du document de session.
+- Planification du contexte : limite de travail de 32K tokens (~24 000 mots) contre 128K–1M annoncés par les modèles.
+- **Prévoir environ 32 000 tokens par génération, même quand un modèle en annonce bien davantage.** Il s\'agit d\'une règle de planification prudente de PromptQuorum, non d\'une limite mesurée : la recherche sur les contextes longs (Liu et al., « Lost in the Middle ») a constaté que les modèles exploi
+- **Ollama expose une API compatible OpenAI sur localhost qu\'un écosystème croissant d\'outils orientés auteurs connecte.** Voici des façons courantes de les connecter.
+- Extension Extension Cline → Ollama (l\'extension Continue n\'est plus maintenue)
+- [localprose.com](https://www.localprose.com/en)
+- Application dédiée avec IA locale intégrée (fonctions IA dans la licence Pro payante)
+- Ceux qui veulent structure, personnages et IA locale au même endroit
+- [novelmage.com](https://novelmage.com/)
+- Application de bureau payante ; se connecte à Ollama et LM Studio
+- Romanciers qui suivent personnages et lieux avec un modèle local
+- **Le long format a des exigences différentes de la fiction courte.** L\'adhérence au contexte, la cohérence du suivi des instructions sur des sessions longues et la capacité à maintenir la voix sur plusieurs appels de génération sont les facteurs décisifs. Les lignes ci-dessous sont des points de dé
+- Qwen3.8-27B ou Gemma 4 31B
+- Qwen3.8-27B ou Llama 3.3 70B
+- Base Seed-OSS-36B ; Nous Research décrit un alignement globalement neutre et moins de refus ; Apache-2.0 ; mode de raisonnement hybride
+- **Coller le manuscrit complet dans le contexte.** Même quand un modèle annonce une fenêtre de 128K–1M, les longues entrées sont exploitées moins fiablement ; il faut donc prévoir environ 32 000 tokens. Utiliser la technique du document de session — fiches de personnages et résumés de chapitres compr
+- [Fiche de modèle Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) et [fiche de modèle Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — paramètres, contexte natif (262 144 et 1 048 576 tokens), Apache-2.0
+- [Fiche de modèle Gemma 4 31B](https://huggingface.co/google/gemma-4-31B-it) — 31B dense, contexte de 256K, Apache 2.0
+- [Fiche de modèle Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B) — base Seed-OSS-36B, raisonnement hybride, « broadly neutral alignment »
+- [Fiche de modèle Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) — 2 800 milliards de paramètres au total, 104 milliards actifs, environ 1M de contexte, Kimi K3 License
+- [Documentation Command A+](https://docs.cohere.com/docs/command-a-plus) et [annonce de Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — nombre de paramètres et licences des modèles de serveur
+- [Documentation LM Studio](https://lmstudio.ai/docs/app/basics) et [presets](https://lmstudio.ai/docs/app/presets) — chargement des modèles, presets de prompt système
+- [LocalProse](https://www.localprose.com/en) et [Novel Mage](https://novelmage.com/) — pages éditeur de deux applications d\'écriture
+- [Dépôt Continue](https://github.com/continuedev/continue) — indique qu\'il n\'est plus activement maintenu
+- Les modèles annoncent de 128K à 1M tokens, mais PromptQuorum recommande de prévoir environ 32 000 tokens (~24 000 mots) par génération, car la recherche sur les contextes longs montre que les modèles exploitent moins fiablement le milieu des longues entrées. C\'est une règle de planification prudent
+- Pour les scénaristes qui doivent générer du contenu adulte (violence, psychologie sombre, personnages moralement complexes), un modèle local donne le contrôle du modèle et de son comportement de refus — certains modèles hébergés refusent ou adoucissent des contenus présents dans les scripts dramatiq
+- Puis-je exécuter Kimi K3 en local pour rédiger un roman ?
+- Pas sur du matériel grand public. Kimi K3 annonce environ 1M de tokens de contexte, mais c\'est un modèle mixture-of-experts de 2 800 milliards de paramètres (104 milliards actifs). En 4 bits, les seuls poids pèseraient environ 1,4 To (estimation PromptQuorum) : il faut un serveur multi-GPU. Pour tr
+- Qwen4-35B-A3B annonce un contexte natif de 1 048 576 tokens et Qwen3.8-27B 262 144 tokens natifs, extensibles jusqu\'à 1 000 000 (d\'après leurs fiches). Un long contexte demande de la mémoire pour le cache KV en plus des poids ; une exécution à un million de tokens exige donc bien plus qu\'une conf
+- Avec des modèles entièrement locaux (Ollama sur votre matériel, sans API cloud), les prompts ne sont pas envoyés à un fournisseur cloud. Cela ne supprime pas la protection des données : si des données de personnes réelles figurent dans les prompts, les principes du RGPD, comme la minimisation et la 
+- La loi s\'applique au texte, qu\'il soit écrit par une personne ou par un modèle. Le Code pénal, notamment les articles 227-23 et 227-24, encadre les contenus impliquant des mineurs et la diffusion de messages violents ou pornographiques accessibles aux mineurs ; leur application à une fiction écrit
+- Quels LLM locaux conviennent à l\'écriture de romans ?
+- Points de départ courants : Qwen3.8-27B ou Gemma 4 31B pour un GPU de 24 Go, et Llama 3.3 70B avec environ 40 Go ou plus pour une version 4 bits (estimation). Hermes 4.3 36B est une option à faible taux de refus pour la fiction adulte. PromptQuorum n\'en a évalué aucun pour la fiction : générez la m
+- Quel prompt fait écrire le chapitre suivant à un LLM local ?
+- Ne demandez pas le chapitre entier d\'un coup. Découpez-le en scènes d\'après votre beat sheet et demandez chacune : « Suis le document de session. Chapitre 5, scène 2. POV : [nom]. La scène doit : [une phrase]. Termine sur : [image ou sensation]. Environ 400 mots. Pas de résumé, seulement la scène.
+- Comment utiliser LM Studio pour écrire un roman ?
+- Installez LM Studio, téléchargez un modèle dans l\'onglet Discover et chargez-le dans l\'onglet Chat. Placez le document de session et les consignes dans le prompt système et enregistrez-les en Preset, qui regroupe prompt système et réglages. Dans My Models (roue dentée), choisissez une longueur de 
+- [Continue.dev vs Cline vs Aider : meilleur assistant de code local](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local) — extensions d\'éditeur pour le code, utilisables aussi pour rédiger de la prose avec un modèle local ; le dépôt Continue n\'est plus maintenu.
+- モデルの出発点（モデルカードの仕様）：Qwen3.8-27B、Gemma 4 31B、Llama 3.3 70B。PromptQuorumは小説向けに評価していません。
+- コンテキストウィンドウの計画目安：モデルは128K〜1Mトークンを掲げますが、長いコンテキストでは品質が不均一なため、1回の生成は約32Kで計画します。
+- Hermes 4.3 36Bのような拒否の少ないファインチューンも同じワークフローで成熟したフィクションに使えます。モデルごとのライセンスを確認してください。
+- **コンテキストウィンドウの計画目安：掲げられているのは128K〜1Mトークン、計画は約32K。** モデルは長い入力の中間を使う信頼性が下がる（「Lost in the Middle」）ため、1回の生成は約32Kトークン（〜24,000語）で計画し、原稿全体ではなくセッションドキュメント技術を使ってください。
+- **実行できるモデルを選び、自分のシーンで試してください。** 27B〜31Bクラスの密モデル（Qwen3.8-27B、Gemma 4 31B）とLlama 3.3 70Bが一般的な出発点です。PromptQuorumはどれも小説向けに評価しておらず、公開されている創作ライティングのリーダーボードもモデルの順位付けが一致しません。
+- **拒否の少ないモデル（Hermes 4.3 36B）はセットアップ変更なしに組み込めます。** 成熟したフィクション向けには、Ollamaのモデルを切り替えるだけ；セッションドキュメントと生成技術は同一です。用途に合うか、モデルごとのライセンスを確認してください。
+- **モデルの出発点（モデルカードより）：** Qwen3.8-27B（密、Apache-2.0、コンテキスト262,144トークン）、Gemma 4 31B（密、Apache-2.0、コンテキスト256K）、Llama 3.3 70B（密、コンテキスト128K、Llama 3.3 Community License）。
+- **コンテキストウィンドウの計画上限：** 1回の生成あたり〜32Kトークン（〜24,000語）；モデルは128K〜1Mトークンを掲げますが、これは上限であり品質の保証ではありません。
+- **Ollamaと連携するライティングツール：** Scrivener（出力を貼り付け；文書化されたプラグインAPIなし）、Obsidian（プラグインまたはスクリプト経由）、VS Code（Cline経由）、ターミナル。
+- **拒否の少ないオプション：** 成熟したフィクション向けHermes 4.3 36B（Seed-OSS-36Bベース）；同じワークフロー、同じセッションドキュメント技術。
+- コンテキスト計画：作業上限は32Kトークン（約24,000語）。オープンモデルは128K〜1Mトークンを掲げる。
+- **モデルがはるかに大きなウィンドウを掲げていても、1回の生成あたり約32Kトークンで計画してください。** これはPromptQuorumの慎重な計画ルールであり、測定された上限ではありません：長いコンテキストの研究（Liu et al.「Lost in the Middle」）では、モデルは長い入力の先頭と末尾の情報を中間の情報より確実に使い、入力が長くなるほど品質が下がり得ることが報告されています。新しいモデルはさらに大きなウィンドウを掲げており——Qwen3.8-27Bはネイティブで262,144トークン、Gemma 4 31Bは256K——ご自身のモデルで試す必要があります。小説では
+- **OllamaはローカルホストでOpenAI互換APIを公開しており、成長しているライター向けツールのエコシステムが接続しています。** 以下は一般的な接続方法です。
+- Cline拡張機能→Ollama（Continue拡張機能は保守終了）
+- [localprose.com](https://www.localprose.com/en)
+- ローカルAIを内蔵した専用アプリ（AI機能は有料のPro版）
+- 構成・キャラクター管理とローカルAI支援を1つのアプリで使いたい人
+- [novelmage.com](https://novelmage.com/)
+- 有料のデスクトップアプリ。OllamaとLM Studioに接続
+- キャラクターや場所を追跡しながらローカルモデルで書きたい小説家
+- **長編執筆には短編フィクションとは異なるモデル要件があります。** コンテキスト遵守性、長いセッションにわたる命令追随の一貫性、複数の生成呼び出しにわたって声を維持する能力が意思決定に関連する要素です。以下の行は各モデルカードに基づく出発点であり、PromptQuorumはこれらのモデルを小説向けに評価していません。公開されている創作ライティングのリーダーボードもモデルの順位付けが一致しないため、自分のシーンで2つの候補を試してください。Command A+（総パラメータ2,180億、アクティブ250億、Apache 2.0）やMistral Large 4（総パラメータ1兆、Mistral
+- Qwen3.8-27BまたはGemma 4 31B
+- Qwen3.8-27BまたはLlama 3.3 70B
+- Seed-OSS-36Bベース；Nous Researchはおおむね中立的なアラインメントと低い拒否率と説明；Apache-2.0；ハイブリッド推論モード
+- **原稿全体をコンテキストに貼り付ける。** モデルが128K〜1Mのウィンドウを掲げていても、長い入力は使われる信頼性が下がるため、約32Kトークンで計画します。セッションドキュメント技術——圧縮したキャラクターシートと章サマリー——を使ってください。
+- [Qwen3.8-27Bモデルカード](https://huggingface.co/Qwen/Qwen3.8-27B)および[Qwen4-35B-A3Bモデルカード](https://huggingface.co/Qwen/Qwen4-35B-A3B) — パラメータ、ネイティブコンテキスト（262,144と1,048,576トークン）、Apache-2.0
+- [Gemma 4 31Bモデルカード](https://huggingface.co/google/gemma-4-31B-it) — 密31B、256Kコンテキスト、Apache 2.0
+- [Hermes 4.3 36Bモデルカード](https://huggingface.co/NousResearch/Hermes-4.3-36B) — Seed-OSS-36Bベース、ハイブリッド推論、「broadly neutral alignment」
+- [Kimi K3モデルカード](https://huggingface.co/moonshotai/Kimi-K3) — 総パラメータ2.8兆・アクティブ1,040億、約100万コンテキスト、Kimi K3 License
+- [Command A+ドキュメント](https://docs.cohere.com/docs/command-a-plus)および[Mistral Large 4の発表](https://mistral.ai/news/mistral-large-4-oss/) — サーバークラスモデルのパラメータ数とライセンス
+- [Scrivenerリリースノート](https://www.literatureandlatte.com/scrivener/release-notes) — 3.4.0〜3.5.2（2025年12月）：プラグインやAPIの記載なし；「Scrivener itself contains no AI」
+- [LM Studioドキュメント](https://lmstudio.ai/docs/app/basics)と[プリセット](https://lmstudio.ai/docs/app/presets) — モデルの読み込みとシステムプロンプトのプリセット
+- [LocalProse](https://www.localprose.com/en)と[Novel Mage](https://novelmage.com/) — 執筆専用アプリ2つの開発元ページ
+- [Continueのリポジトリ](https://github.com/continuedev/continue) — 積極的な保守を終了したと記載
+- 用途によって最適なモデルは異なり、PromptQuorumはこれらのモデルを小説向けに評価していません。出発点としては、27B〜31Bクラスの密モデル（Qwen3.8-27BまたはGemma 4 31B。どちらもモデルカードで256K以上のコンテキストとApacheライセンスが確認できます）か、実績のある70BクラスのLlama 3.3 70Bが現実的です。ビートシートやアウトラインにはアクティブパラメータが少なく生成が速いQwen4-35B-A3Bも選択肢です。ダイアログパスやFountain形式の出力は、ご自身のシーンで2つのモデルを比べて、キャラクターのレジスターやフォーマットに合う方を
+- 成熟したコンテンツ（暴力、暗い心理、道徳的に複雑なキャラクター）を生成する必要がある脚本家にとって、ローカルモデルはモデルとその拒否の挙動を自分で制御できる点が利点です——ホスト型モデルの中にはドラマチックな脚本に現れる内容を拒否したり和らげたりするものがあり、ホスト型の方針は時間とともに変わります。Hermes 4.3 36Bのような拒否の少ないローカルモデルは組み込みの拒否が少ないものの、生成・公開する内容の責任は自分にあります。フォーマットの一貫性は主にシステムプロンプトの指示で決まり、どちらでも機能します。選択は主にコンテンツの制御、プライバシー、コストの問題です。PromptQuor
+- 一般消費者向けハードウェアでは使えません。Kimi K3は約100万トークンのコンテキストを掲げていますが、総パラメータ2.8兆（アクティブ1,040億）のMixture-of-Expertsモデルです。4ビットでも重みだけで約1.4TB（PromptQuorumの推定）となり、マルチGPUサーバーが必要です。完全にローカルで書くなら、27B〜70Bの密モデルとセッションドキュメント技術で小説の長さに対応できます。PromptQuorumはKimi K3を試していません。
+- モデルカードによると、Qwen4-35B-A3Bはネイティブで1,048,576トークン、Qwen3.8-27Bはネイティブで262,144トークン（最大1,000,000まで拡張可能）のコンテキストを掲げています。長いコンテキストには重みに加えてKVキャッシュ用のメモリが必要で、100万トークンの実行には一般的な消費者向け環境よりはるかに多くのメモリが要ります。PromptQuorumは必要量を測定していません。この記事のセッションドキュメント技術は、100万トークンに頼らず一貫した長編を出力するためのものです。
+- 完全にローカルなモデル（自分のハードウェア上のOllamaなど、クラウドAPIなし）では、プロンプトはクラウド事業者に送信されません。ただし個人情報保護法の適用がなくなるわけではありません。実在する人物の情報をプロンプトに含める場合は、利用目的や安全管理の原則が関係する可能性があります。架空の人物だけを扱う場合は事情が異なります。一般的な情報であり、法的助言ではありません。
+- 法律は、文章を人が書いたかモデルが生成したかに関係なく適用されます。刑法175条のわいせつ物頒布等の罪は文章にも適用され得ます（最高裁のチャタレー事件判決は小説の翻訳をめぐるものでした）。未成年者を扱う内容には他の法律や各サービスの規約も関わります。ローカル実行でも責任は変わりません。公開前に専門家へ相談してください。これは法的助言ではありません。
+- ローカルLLMに小説の続きを書かせるプロンプトは？
+- 章全体を一度に頼まず、ビートシートをもとにシーンに分けて指示します。例：「セッションドキュメントに従ってください。第5章・シーン2。視点：[名前]。このシーンで起きること：[1文]。最後は[情景または感情]で締める。約800字。要約せず本文だけを書いてください。」書けたら章サマリーに2文追記し、次のシーンを指示します。日本語で書く場合は、出力言語を日本語と明記してください。
+- LM Studioで小説を書くにはどう使いますか？
+- LM Studioをインストールし、Discoverタブでモデルをダウンロードして、Chatタブで読み込みます。セッションドキュメントと執筆の指示をシステムプロンプトに入れ、設定とまとめてPresetとして保存します。My Models（歯車アイコン）で、セッションドキュメントとシーンが収まるコンテキスト長（目安として8,192トークン以上）を設定してください。1チャットにつき1シーンを依頼し、次のシーンは新しいチャットで始めます。
+- [Continue.dev vs Cline vs Aider：ベストローカルコーディングアシスタント](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local) — ローカルモデルで文章の下書きにも使えるコード用エディタ拡張の比較。なおContinueのリポジトリは保守を終了しています。
+- 模型起点（来自模型卡的规格）：Qwen3.8-27B、Gemma 4 31B、Llama 3.3 70B；PromptQuorum未针对小说写作对它们做过评测。
+- 上下文窗口规划规则：模型标称128K–1M token；每次生成按约32K规划，因为长上下文的质量并不稳定。
+- Hermes 4.3 36B等低拒答微调模型可用同一工作流写成熟小说；请查看各模型的许可证。
+- **上下文窗口规划规则：标称128K–1M token，规划约32K。** 模型对长输入中间部分的利用可靠性较低（"Lost in the Middle"），因此每次生成按约32K token（约24,000字）规划，并使用会话文档技术而非整部手稿。
+- **选一个自己能运行的模型，并用自己的一个场景来测试。** 27B–31B级稠密模型（Qwen3.8-27B、Gemma 4 31B）和Llama 3.3 70B是常见的起点；PromptQuorum未针对小说写作评测其中任何一个，公开的创意写作排行榜对模型的排名也互不一致。
+- **低拒答模型（Hermes 4.3 36B）无需更改设置即可融入工作流。** 对于成熟小说，只需切换Ollama模型；会话文档和场景生成技术完全相同。请按自己的用途查看各模型的许可证。
+- **模型起点（来自模型卡）：** Qwen3.8-27B（稠密，Apache-2.0，262,144 token上下文）、Gemma 4 31B（稠密，Apache-2.0，256K上下文）、Llama 3.3 70B（稠密，128K上下文，Llama 3.3 Community License）。
+- **上下文窗口规划上限：** 每次生成约32K token（约24,000字）；模型标称128K–1M token，这是上限，而非质量保证。
+- **与Ollama配合的写作工具：** Scrivener（粘贴输出；无公开文档的插件API）、Obsidian（通过本地插件或脚本）、VS Code（通过Cline或直接API调用）、纯终端。
+- **低拒答选项：** 成熟小说用Hermes 4.3 36B（基于Seed-OSS-36B）；相同工作流，相同会话文档技术。
+- 上下文规划：工作上限32K token（约24,000字），开源模型标称128K–1M token。
+- **即使模型标称大得多的窗口，每次生成也应按约32K token规划。** 这是PromptQuorum的保守规划规则，而非实测上限：长上下文研究（Liu等，"Lost in the Middle"）发现，模型对长输入开头和结尾信息的利用比对中间信息更可靠，并且随着输入变长质量可能下降。较新的模型标称更大的窗口——Qwen3.8-27B原生标称262,144 token，Gemma 4 31B标称256K——因此应自己测试所用模型。对小说而言，粘贴目前的手稿并要求下一章仍是最不可靠的做法，而且长上下文还会占用更多内存，因为KV缓存会随之增长。\n\nMoonshot AI的Kimi K3标称约
+- **Ollama在本地主机上暴露一个OpenAI兼容API，越来越多的面向作者的工具生态系统与之连接。** 以下是常见的连接方式。
+- Cline扩展→Ollama（Continue扩展已停止维护）
+- [localprose.com](https://www.localprose.com/en)
+- 希望在一个应用里管理结构、人物并使用本地AI的作者
+- [novelmage.com](https://novelmage.com/)
+- 付费桌面应用；可连接Ollama和LM Studio
+- **长篇写作与短篇小说的模型要求不同。** 上下文遵循性、跨长会话的指令跟随一致性，以及跨多次生成调用维持声音的能力，是决策相关因素。下面各行是取自各模型卡的起点；PromptQuorum未针对小说写作评测这些模型，公开的创意写作排行榜对模型的排名也互不一致，因此请用自己的一个场景测试两个候选模型。Command A+（总参数2,180亿，激活250亿，Apache 2.0）和Mistral Large 4（总参数1万亿，Mistral Ecosystem Open-Weight许可）等服务器级开源模型超出了消费级硬件的范围。关于所有使用场景的更广泛模型概览，参见[本地LLM最佳选择2026]
+- Qwen3.8-27B或Llama 3.3 70B
+- 基于Seed-OSS-36B；Nous Research称其对齐总体中立、拒答率较低；Apache-2.0许可证；混合推理模式
+- **将完整手稿粘贴到上下文中。** 即使模型标称128K–1M的窗口，长输入的利用可靠性也较低，因此应按约32K token规划。改用会话文档技术——压缩的角色卡和章节摘要。
+- [Qwen3.8-27B模型卡](https://huggingface.co/Qwen/Qwen3.8-27B)和[Qwen4-35B-A3B模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B) — 参数、原生上下文（262,144与1,048,576 token）、Apache-2.0
+- [Gemma 4 31B模型卡](https://huggingface.co/google/gemma-4-31B-it) — 稠密31B、256K上下文、Apache 2.0
+- [Hermes 4.3 36B模型卡](https://huggingface.co/NousResearch/Hermes-4.3-36B) — 基于Seed-OSS-36B、混合推理、"broadly neutral alignment"
+- [Kimi K3模型卡](https://huggingface.co/moonshotai/Kimi-K3) — 总参数2.8万亿、激活1040亿、约100万上下文、Kimi K3 License
+- [Command A+文档](https://docs.cohere.com/docs/command-a-plus)和[Mistral Large 4发布公告](https://mistral.ai/news/mistral-large-4-oss/) — 服务器级模型的参数量与许可
+- [Scrivener发布说明](https://www.literatureandlatte.com/scrivener/release-notes) — 3.4.0至3.5.2（2025年12月）：没有插件或API条目；"Scrivener itself contains no AI"
+- [LM Studio文档](https://lmstudio.ai/docs/app/basics)与[预设](https://lmstudio.ai/docs/app/presets) — 加载模型、系统提示预设
+- [LocalProse](https://www.localprose.com/en)与[Novel Mage](https://novelmage.com/) — 两款专用写作应用的厂商页面
+- [Continue代码仓库](https://github.com/continuedev/continue) — 注明已不再积极维护
+- 模型标称128K至1M token，但PromptQuorum建议每次生成按约32K token（约24,000字）规划，因为长上下文研究表明模型对长输入中间部分的利用可靠性较低。这是保守的规划规则，而非对每个模型实测的上限，因此请测试你自己的模型。会话文档技术把工作上下文控制在4,000–6,000 token以内，因此每次生成调用都远低于这一范围。
+- 对于需要生成成熟内容（暴力、阴暗心理、道德复杂的角色）的编剧，本地模型让你可以控制模型及其拒答行为——一些托管模型会拒绝或淡化戏剧剧本中常出现的内容，而且托管服务的政策会随时间变化。Hermes 4.3 36B这类低拒答本地模型内置的拒答较少，但你仍需对自己生成和发布的内容负责。格式一致性主要取决于系统提示词中的指令，两者都适用。选择主要取决于内容控制、隐私和成本；PromptQuorum没有针对剧本写作比较托管模型与本地模型的输出质量。
+- 消费级硬件不行。Kimi K3标称约100万token上下文，但它是总参数2.8万亿、激活1040亿的混合专家模型。4位量化下仅权重就约1.4 TB（PromptQuorum估算），需要多GPU服务器。要完全本地写作，27B到70B的稠密模型加会话文档技术即可胜任长篇。PromptQuorum没有测试过Kimi K3。
+- 据模型卡，Qwen4-35B-A3B标称原生1,048,576 token上下文，Qwen3.8-27B标称原生262,144 token、最高可扩展到1,000,000。长上下文除权重外还需要KV缓存内存，因此运行百万token所需内存远超典型消费级配置；PromptQuorum没有测量具体需求。本文的会话文档技术正是为此设计：无需百万token窗口也能获得一致的长篇输出。
+- 对于完全本地的模型（在自己硬件上运行Ollama，无云端API），提示内容不会发送给云服务商。但这并不意味着个人信息保护法不适用：如果提示词包含真实人物的信息，最小必要、目的限制等原则可能适用。纯虚构人物是另一种情况。本内容为一般性信息，不构成法律建议。
+- 法律对文字内容同样适用，无论由人还是模型生成。《刑法》第363条和第364条涉及制作、复制、出版、贩卖、传播淫秽物品，涉及未成年人的内容受到严格禁止，网络发布还受相关网络内容规定约束。本地运行并不改变这些责任。发布敏感内容前请咨询律师；本内容不构成法律建议。
+- 常见起点是：24 GB显卡用Qwen3.8-27B或Gemma 4 31B；如果有约40 GB以上内存运行4位版本（估算），可用Llama 3.3 70B。成熟题材可考虑低拒答的Hermes 4.3 36B。PromptQuorum没有针对小说做过评测，建议在Ollama或LM Studio里用两个模型生成同一场景，保留语气更合适的那个。Gemma 4的模型卡称其在140多种语言上预训练，写中文时值得注意。
+- 安装LM Studio，在Discover标签页下载模型，在Chat标签页加载。把会话文档和写作要求放进系统提示，并保存为Preset（系统提示与参数的组合）。在My Models（齿轮图标）里把上下文长度设得足够容纳会话文档和场景，例如8,192 token或更高。每个对话只让它写一个场景，下一个场景新开对话。
+- [Continue.dev vs Cline vs Aider：最佳本地编程助手](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 这些代码编辑器扩展也可配合本地模型起草文字；注意Continue代码仓库已停止维护。
+- Modelos de partida (dados dos cartões de modelo): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B; a PromptQuorum não os avaliou para ficção.
+- Regra de planejamento da janela de contexto: os modelos anunciam 128K–1M tokens; planeje cerca de 32K por geração, porque a qualidade em contextos longos é irregular.
+- Fine-tunes com poucas recusas, como o Hermes 4.3 36B, usam o mesmo fluxo para ficção madura; confira a licença de cada modelo.
+- **Regra de planejamento da janela de contexto: 128K–1M tokens anunciados, cerca de 32K planejados.** Os modelos usam com menos confiabilidade o meio de entradas longas ("Lost in the Middle"); planeje cerca de 32K tokens por geração.
+- **Escolha um modelo que você consiga executar e teste-o com uma cena sua.** Modelos densos da classe 27B–31B (Qwen3.8-27B, Gemma 4 31B) e o Llama 3.3 70B são pontos de partida comuns; a PromptQuorum não avaliou nenhum deles para ficção, e os rankings públicos de escrita criativa classificam os model
+- **Os modelos com poucas recusas (Hermes 4.3 36B) se encaixam nesse fluxo de trabalho sem mudanças de configuração.** Para ficção madura, troque o modelo do Ollama; as técnicas de documento de sessão e geração de cenas são idênticas. Confira a licença de cada modelo para o seu uso.
+- **Modelos de partida (conforme os cartões de modelo):** Qwen3.8-27B (denso, Apache-2.0, contexto de 262.144 tokens), Gemma 4 31B (denso, Apache-2.0, contexto de 256K), Llama 3.3 70B (denso, contexto de 128K, Llama 3.3 Community License).
+- **Limite de planejamento da janela de contexto:** ~32K tokens (~24.000 palavras) por geração; os modelos anunciam 128K–1M tokens, que é um teto, não uma garantia de qualidade.
+- **Ferramentas de escrita que funcionam com o Ollama:** Scrivener (cole a saída; sem API de plugins documentada), Obsidian (por meio de plugin local ou scripts), VS Code (por meio do Cline ou chamadas de API diretas), terminal puro.
+- **Opção com poucas recusas:** Hermes 4.3 36B (base Seed-OSS-36B) para ficção madura; mesmo fluxo de trabalho, mesma técnica de documento de sessão.
+- Planejamento de contexto: limite de trabalho de 32K tokens (~24.000 palavras) contra os 128K–1M anunciados.
+- **Planeje cerca de 32K tokens por geração, mesmo quando um modelo anuncia muito mais.** Essa é uma regra de planejamento prudente da PromptQuorum, não um limite medido: pesquisas sobre contextos longos (Liu et al., "Lost in the Middle") constataram que os modelos usam com mais confiabilidade as info
+- **O Ollama expõe uma API compatível com OpenAI em localhost à qual se conecta um ecossistema crescente de ferramentas voltadas para escritores.** Estas são formas comuns de conectá-las.
+- Extensão Extensão Cline → Ollama (a extensão Continue não é mais mantida)
+- [localprose.com](https://www.localprose.com/en)
+- App dedicado com IA local integrada (recursos de IA na licença Pro paga)
+- Quem quer estrutura, personagens e IA local em um só app
+- [novelmage.com](https://novelmage.com/)
+- App de desktop pago; conecta ao Ollama e ao LM Studio
+- Romancistas que querem rastrear personagens e lugares com modelo local
+- **A redação de formato longo tem requisitos de modelo diferentes dos da ficção de formato curto.** A aderência ao contexto, a consistência no seguimento de instruções ao longo de sessões extensas e a capacidade de manter a voz em múltiplas chamadas de geração são os fatores decisivos. As linhas abai
+- Qwen3.8-27B ou Gemma 4 31B
+- Qwen3.8-27B ou Llama 3.3 70B
+- Base Seed-OSS-36B; a Nous Research descreve um alinhamento em geral neutro e menos recusas; Apache-2.0; modo de raciocínio híbrido
+- **Colar o manuscrito completo no contexto.** Mesmo quando um modelo anuncia uma janela de 128K–1M, entradas longas são usadas com menos confiabilidade, então planeje cerca de 32K tokens. Use a técnica do documento de sessão — fichas de personagens e resumos de capítulos comprimidos.
+- [Cartão de modelo Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) e [cartão de modelo Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — parâmetros, contexto nativo (262.144 e 1.048.576 tokens), Apache-2.0
+- [Cartão de modelo Gemma 4 31B](https://huggingface.co/google/gemma-4-31B-it) — 31B denso, contexto de 256K, Apache 2.0
+- [Cartão de modelo Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B) — base Seed-OSS-36B, raciocínio híbrido, "broadly neutral alignment"
+- [Cartão de modelo Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) — 2,8 trilhões de parâmetros totais, 104 bilhões ativos, cerca de 1M de contexto, Kimi K3 License
+- [Documentação do Command A+](https://docs.cohere.com/docs/command-a-plus) e [anúncio do Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — parâmetros e licenças dos modelos de servidor
+- [Documentação do LM Studio](https://lmstudio.ai/docs/app/basics) e [presets](https://lmstudio.ai/docs/app/presets) — carregamento de modelos e presets de prompt de sistema
+- [LocalProse](https://www.localprose.com/en) e [Novel Mage](https://novelmage.com/) — páginas dos fabricantes de dois aplicativos de escrita
+- [Repositório do Continue](https://github.com/continuedev/continue) — informa que não é mais mantido ativamente
+- Os modelos anunciam de 128K a 1M tokens, mas a PromptQuorum recomenda planejar cerca de 32K tokens (~24.000 palavras) por geração, porque pesquisas sobre contextos longos mostram que os modelos usam com menos confiabilidade o meio de entradas longas. É uma regra de planejamento prudente, não um limi
+- Para roteiristas que precisam gerar conteúdo maduro (violência, psicologia sombria, personagens moralmente complexos), um modelo local dá controle sobre o modelo e seu comportamento de recusa — alguns modelos hospedados recusam ou suavizam conteúdo que aparece em roteiros dramáticos, e as políticas 
+- Posso rodar o Kimi K3 localmente para redigir romances?
+- Não em hardware de consumo. O Kimi K3 anuncia cerca de 1M de tokens de contexto, mas é um modelo mixture-of-experts com 2,8 trilhões de parâmetros (104 bilhões ativos). Em 4 bits, só os pesos teriam cerca de 1,4 TB (estimativa do PromptQuorum), o que exige um servidor com várias GPUs. Para trabalhar
+- O Qwen4-35B-A3B anuncia contexto nativo de 1.048.576 tokens e o Qwen3.8-27B, 262.144 nativos, extensíveis até 1.000.000 (segundo os cartões de modelo). Um contexto longo precisa de memória para o cache KV além dos pesos, então rodar um milhão de tokens exige muito mais memória que uma configuração d
+- Quais LLMs locais servem para escrever romances?
+- Pontos de partida comuns: Qwen3.8-27B ou Gemma 4 31B para uma GPU de 24 GB, e Llama 3.3 70B se houver cerca de 40 GB ou mais para uma versão em 4 bits (estimativa). O Hermes 4.3 36B é uma opção com poucas recusas para ficção madura. O PromptQuorum não avaliou nenhum deles para ficção: gere a mesma c
+- Qual prompt faz um LLM local escrever o próximo capítulo?
+- Não peça o capítulo inteiro de uma vez. Divida-o em cenas com base no beat sheet e peça cada uma: “Siga o documento de sessão. Capítulo 5, cena 2. POV: [nome]. A cena precisa: [uma frase]. Termine com: [imagem ou sensação]. Cerca de 400 palavras. Sem resumo, só a cena.” Depois acrescente duas frases
+- Como usar o LM Studio para escrever romances?
+- Instale o LM Studio, baixe um modelo na aba Discover e carregue-o na aba Chat. Coloque o documento de sessão e as instruções no prompt de sistema e salve como Preset, que reúne prompt de sistema e ajustes. Em My Models (ícone de engrenagem), defina um comprimento de contexto suficiente para o docume
+- A lei de privacidade se aplica quando escrevo com um LLM local?
+- Rodar o modelo localmente significa que seus prompts não são enviados a um provedor de nuvem, mas não desliga a proteção de dados. Se houver dados de pessoas reais nos prompts, a LGPD ou outra lei local pode se aplicar. Personagens totalmente inventados são outro caso. Isto é informação geral, não a
+- Que limites legais valem para ficção sexual ou violenta escrita com um LLM local?
+- A lei vale para o texto, escrito por uma pessoa ou por um modelo. Conteúdo envolvendo menores, obscenidade e violência são tratados de forma diferente em cada país, sobretudo na publicação ou no compartilhamento. Rodar o modelo localmente não muda isso. Verifique a lei onde você mora e publica; não 
+- [Continue.dev vs Cline vs Aider: melhor assistente de código local](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local) — extensões de editor para código que também podem redigir prosa com um modelo local; o repositório do Continue não é mais mantido.
+- نماذج للبدء (مواصفات من بطاقات النماذج): Qwen3.8-27B وGemma 4 31B وLlama 3.3 70B؛ لم تقيّمها PromptQuorum للخيال.
+- قاعدة تخطيط نافذة السياق: تعلن النماذج عن 128K–1M رمزاً؛ خطِّط لنحو 32K في كل عملية توليد لأن جودة السياقات الطويلة غير متسقة.
+- النماذج المضبوطة بقليل من الرفض مثل Hermes 4.3 36B تعمل بسير العمل نفسه للخيال الناضج؛ تحقق من ترخيص كل نموذج.
+- **قاعدة تخطيط نافذة السياق: 128K–1M رمزاً معلنة، ونحو 32K مخطَّطة.** تستخدم النماذج منتصف المدخلات الطويلة بموثوقية أقل ("Lost in the Middle")؛ خطِّط لنحو 32K رمز (~24,000 كلمة) في كل عملية توليد واستخدم تقنية وثيقة الجلسة بدلاً من المخطوطة كاملة.
+- **اختر نموذجاً يمكنك تشغيله ثم جرِّبه على مشهد من كتابتك.** النماذج الكثيفة من فئة 27B–31B (Qwen3.8-27B وGemma 4 31B) وLlama 3.3 70B نقاط انطلاق شائعة؛ لم تقيّم PromptQuorum أياً منها للخيال، وتصنّف لوحات الصدارة العامة للكتابة الإبداعية النماذج بشكل مختلف.
+- **النماذج المضبوطة بقليل من الرفض (Hermes 4.3 36B) تندمج في سير العمل هذا بدون تغييرات في الإعداد.** للخيال الناضج، غيِّر نموذج Ollama؛ تقنيات وثيقة الجلسة وتوليد المشاهد متطابقة. تحقق من ترخيص كل نموذج لاستخدامك.
+- **نماذج للبدء (من بطاقات النماذج):** Qwen3.8-27B (كثيف، Apache-2.0، سياق 262,144 رمز)، Gemma 4 31B (كثيف، Apache-2.0، سياق 256K)، Llama 3.3 70B (كثيف، سياق 128K، Llama 3.3 Community License).
+- **حد تخطيط نافذة السياق:** ~32K رمز (~24,000 كلمة) في كل عملية توليد؛ تعلن النماذج عن 128K–1M رمزاً، وهذا سقف وليس ضماناً للجودة.
+- **أدوات الكتابة التي تعمل مع Ollama:** Scrivener (الصق الناتج؛ بلا API موثّقة للإضافات)، Obsidian (عبر إضافة محلية أو سكريبتات)، VS Code (عبر Cline أو استدعاءات API مباشرة)، الطرفية الخالصة.
+- **خيار قليل الرفض:** Hermes 4.3 36B (أساس Seed-OSS-36B) للخيال الناضج؛ نفس سير العمل، نفس تقنية وثيقة الجلسة.
+- تخطيط السياق: حد عمل بـ32K رمز (~24,000 كلمة) مقابل 128K–1M رمز تعلنها النماذج المفتوحة.
+- **خطِّط لنحو 32K رمز في كل عملية توليد، حتى عندما يعلن النموذج عن أكثر من ذلك بكثير.** هذه قاعدة تخطيط حذرة من PromptQuorum وليست حداً مقيساً: وجدت أبحاث السياقات الطويلة (Liu وآخرون، "Lost in the Middle") أن النماذج تستخدم المعلومات في بداية المدخل الطويل ونهايته بموثوقية أكبر من المعلومات في منتصف
+- إضافة إضافة Cline ← Ollama (إضافة Continue لم تعد تُصان)
+- [localprose.com](https://www.localprose.com/en)
+- تطبيق متخصص بذكاء اصطناعي محلي مدمج (ميزات الذكاء الاصطناعي في ترخيص Pro المدفوع)
+- من يريد البنية والشخصيات والمساعدة المحلية في تطبيق واحد
+- [novelmage.com](https://novelmage.com/)
+- تطبيق سطح مكتب مدفوع؛ يتصل بـ Ollama وLM Studio
+- الروائيون الذين يتتبعون الشخصيات والأماكن بنموذج محلي
+- **للكتابة الطويلة متطلبات نماذج مختلفة عن الخيال القصير.** الالتزام بالسياق والاتساق في اتباع التعليمات عبر جلسات ممتدة والقدرة على الحفاظ على الصوت عبر استدعاءات توليد متعددة هي العوامل الحاسمة. الصفوف أدناه نقاط انطلاق مأخوذة من بطاقة كل نموذج؛ لم تقيّم PromptQuorum هذه النماذج للخيال، وتصنّف لوحا
+- Qwen3.8-27B أو Gemma 4 31B
+- Qwen3.8-27B أو Llama 3.3 70B
+- أساس Seed-OSS-36B؛ تصف Nous Research توافقاً محايداً بوجه عام ونسب رفض أقل؛ Apache-2.0؛ وضع استدلال هجين
+- **لصق المخطوطة الكاملة في السياق.** حتى عندما يعلن النموذج عن نافذة 128K–1M، تُستخدم المدخلات الطويلة بموثوقية أقل، لذا خطِّط لنحو 32K رمز. استخدم تقنية وثيقة الجلسة — بطاقات شخصيات وملخصات فصول مضغوطة.
+- [بطاقة نموذج Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) و[بطاقة نموذج Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — المعاملات والسياق الأصلي (262,144 و1,048,576 رمز)، Apache-2.0
+- [بطاقة نموذج Gemma 4 31B](https://huggingface.co/google/gemma-4-31B-it) — نموذج كثيف بحجم 31B، وسياق 256K، وApache 2.0
+- [بطاقة نموذج Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B) — أساس Seed-OSS-36B، واستدلال هجين، و"broadly neutral alignment"
+- [بطاقة نموذج Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) — إجمالي 2.8 تريليون معامل و104 مليارات نشطة، سياق نحو مليون رمز، Kimi K3 License
+- [توثيق Command A+](https://docs.cohere.com/docs/command-a-plus) و[إعلان Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — أعداد المعاملات وتراخيص نماذج الخوادم
+- [ملاحظات إصدار Scrivener](https://www.literatureandlatte.com/scrivener/release-notes) — الإصدارات من 3.4.0 إلى 3.5.2 (ديسمبر 2025): لا إدخالات للإضافات أو API؛ "Scrivener itself contains no AI"
+- [توثيق LM Studio](https://lmstudio.ai/docs/app/basics) و[الإعدادات المسبقة](https://lmstudio.ai/docs/app/presets) — تحميل النماذج وإعدادات موجّه النظام
+- [LocalProse](https://www.localprose.com/en) و[Novel Mage](https://novelmage.com/) — صفحتا الشركتين لتطبيقَي كتابة متخصصَين
+- [مستودع Continue](https://github.com/continuedev/continue) — يذكر أنه لم يعد يُصان بنشاط
+- تعلن النماذج عن 128K إلى 1M رمز، لكن PromptQuorum توصي بالتخطيط لنحو 32K رمز (~24,000 كلمة) في كل عملية توليد، لأن أبحاث السياقات الطويلة تُظهر أن النماذج تستخدم منتصف المدخلات الطويلة بموثوقية أقل. هذه قاعدة تخطيط حذرة وليست حداً مقيساً لكل نموذج، لذا اختبر نموذجك. تُبقي تقنية وثيقة الجلسة سياق الع
+- بالنسبة لكتّاب السيناريو الذين يحتاجون إلى توليد محتوى ناضج (عنف، علم نفس مظلم، شخصيات معقدة أخلاقياً)، يمنحك النموذج المحلي تحكماً في النموذج وسلوك الرفض لديه — فبعض النماذج المستضافة ترفض أو تخفف محتوى يظهر في السيناريوهات الدرامية، وتتغير سياسات الخدمات المستضافة بمرور الوقت. والنموذج المحلي قليل
+- هل يمكنني تشغيل Kimi K3 محلياً لصياغة الروايات؟
+- ليس على أجهزة المستهلكين. يعلن Kimi K3 عن سياق بنحو مليون رمز، لكنه نموذج mixture-of-experts بإجمالي 2.8 تريليون معامل (104 مليارات نشطة). عند 4 بت ستبلغ الأوزان وحدها نحو 1.4 TB (تقدير PromptQuorum)، فيحتاج إلى خادم بعدة وحدات GPU. للعمل محلياً بالكامل يكفي نموذج كثيف بحجم 27B–70B مع تقنية وثيقة ال
+- يعلن Qwen4-35B-A3B عن سياق أصلي بحجم 1,048,576 رمز، ويعلن Qwen3.8-27B عن 262,144 رمز أصلياً قابلة للتمديد حتى 1,000,000 (بحسب بطاقتي النموذجين). يحتاج السياق الطويل إلى ذاكرة KV فوق الأوزان، لذا يتطلب تشغيل مليون رمز ذاكرة أكبر بكثير من إعداد المستهلك المعتاد؛ ولم تقِس PromptQuorum هذا المتطلب. وقد 
+- ما نماذج LLM المحلية المناسبة لكتابة الروايات؟
+- نقاط البداية الشائعة: Qwen3.8-27B أو Gemma 4 31B لبطاقة بذاكرة 24 GB، وLlama 3.3 70B إذا توفرت نحو 40 GB أو أكثر لنسخة 4 بت (تقدير). ويُعد Hermes 4.3 36B خياراً قليل الرفض للخيال الناضج. لم تقيّم PromptQuorum أياً منها للخيال، لذا ولِّد المشهد نفسه بنموذجين في Ollama أو LM Studio واحتفظ بالأنسب صوتا
+- ما الموجّه الذي يجعل نموذجاً محلياً يكتب الفصل التالي؟
+- لا تطلب الفصل كله دفعة واحدة. قسّمه إلى مشاهد من ورقة الإيقاعات واطلب كل مشهد: «اتبع وثيقة الجلسة. الفصل 5، المشهد 2. وجهة النظر: [الاسم]. يجب أن يحقق المشهد: [جملة واحدة]. انتهِ بـ: [صورة أو شعور]. نحو 400 كلمة. بلا تلخيص، المشهد فقط». ثم أضف جملتين إلى ملخص الفصل واطلب المشهد التالي.
+- كيف أستخدم LM Studio لكتابة الروايات؟
+- ثبّت LM Studio ونزّل نموذجاً من تبويب Discover وحمّله في تبويب Chat. ضع وثيقة الجلسة وتعليمات الكتابة في موجّه النظام واحفظها كـ Preset يجمع موجّه النظام وإعداداته. من My Models (أيقونة الترس) اضبط طول سياق يتسع للوثيقة والمشهد، مثلاً 8,192 رمزاً أو أكثر. اطلب مشهداً واحداً في كل محادثة ثم ابدأ محاد
+- هل ينطبق قانون الخصوصية عند الكتابة بنموذج محلي؟
+- تشغيل النموذج محلياً يعني أن موجّهاتك لا تُرسل إلى مزود سحابي، لكنه لا يلغي حماية البيانات. إذا تضمنت الموجّهات بيانات أشخاص حقيقيين فقد تنطبق أنظمة مثل نظام حماية البيانات الشخصية (PDPL) أو GDPR. والشخصيات المختلقة تماماً حالة مختلفة. هذه معلومات عامة وليست استشارة قانونية.
+- ما الحدود القانونية للخيال الجنسي أو العنيف المكتوب بنموذج محلي؟
+- يسري القانون على النص سواء كتبه إنسان أو نموذج. ويختلف تنظيم المحتوى المتعلق بالقاصرين والمواد الفاحشة والعنف من بلد إلى آخر، خاصة عند النشر أو المشاركة، وكثير من الدول العربية يشدد القيود. تشغيل النموذج محلياً لا يغيّر ذلك. راجع قانون بلدك قبل النشر؛ هذه ليست استشارة قانونية.
+- [Continue.dev مقابل Cline مقابل Aider: أفضل مساعد كود محلي](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local) — إضافات محررات للكود يمكن استخدامها أيضاً لصياغة النثر بنموذج محلي؛ ومستودع Continue لم يعد يُصان.
+- 모델 출발점(모델 카드의 사양): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B. PromptQuorum은 소설용으로 평가하지 않았습니다.
+- 컨텍스트 윈도 계획 기준: 모델은 128K–1M 토큰을 내세우지만 긴 컨텍스트의 품질은 고르지 않으므로 1회 생성당 약 32K로 계획하십시오.
+- Hermes 4.3 36B 같은 거부가 적은 fine-tune도 같은 워크플로로 성숙한 소설에 쓸 수 있습니다. 모델별 라이선스를 확인하십시오.
+- **컨텍스트 윈도 계획 기준: 명목상 128K–1M 토큰, 계획은 약 32K.** 모델은 긴 입력의 중간을 덜 안정적으로 활용하므로("Lost in the Middle") 1회 생성당 약 32K 토큰(약 24,000 단어)으로 계획하고, 전체 원고 대신 세션 문서 기법을 사용하십시오.
+- **실행할 수 있는 모델을 고르고, 본인의 장면으로 시험해 보십시오.** 27B–31B급 dense 모델(Qwen3.8-27B, Gemma 4 31B)과 Llama 3.3 70B가 흔한 출발점입니다. PromptQuorum은 이 중 어느 것도 소설용으로 평가하지 않았으며, 공개된 창작 글쓰기 리더보드도 모델 순위가 서로 다릅니다.
+- **거부가 적은 모델(Hermes 4.3 36B)은 설정 변경 없이 이 워크플로에 적합합니다.** 성숙한 소설을 위해 Ollama 모델만 전환하면 되며, 세션 문서 및 장면 생성 기법은 동일합니다. 용도에 맞는지 모델별 라이선스를 확인하십시오.
+- **모델 출발점(모델 카드 기준):** Qwen3.8-27B(dense, Apache-2.0, 262,144 토큰 컨텍스트), Gemma 4 31B(dense, Apache-2.0, 256K 컨텍스트), Llama 3.3 70B(dense, 128K 컨텍스트, Llama 3.3 Community License).
+- **컨텍스트 윈도 계획 상한:** 1회 생성당 ~32K 토큰(~24,000 단어); 모델은 128K–1M 토큰을 내세우지만 이는 상한일 뿐 품질 보증이 아닙니다.
+- **Ollama와 함께 작동하는 집필 도구:** Scrivener (출력 붙여넣기; 문서화된 플러그인 API 없음), Obsidian (로컬 플러그인 또는 스크립트를 통해), VS Code (Cline 또는 직접 API 호출을 통해), 순수 터미널.
+- **거부가 적은 옵션:** 성숙한 소설을 위한 Hermes 4.3 36B(Seed-OSS-36B 기반); 동일한 워크플로, 동일한 세션 문서 기법.
+- 컨텍스트 계획: 작업 상한 32K 토큰(약 24,000단어), 오픈 모델은 128K–1M 토큰을 내세움.
+- **모델이 훨씬 큰 윈도를 내세우더라도 1회 생성당 약 32K 토큰으로 계획하십시오.** 이는 PromptQuorum의 보수적인 계획 규칙이며 측정된 한계가 아닙니다. 긴 컨텍스트 연구(Liu 외, "Lost in the Middle")에서는 모델이 긴 입력의 처음과 끝에 있는 정보를 중간에 있는 정보보다 더 안정적으로 활용하고, 입력이 길어질수록 품질이 떨어질 수 있다고 보고되어 있습니다. 새 모델은 훨씬 큰 윈도를 내세우므로 — Qwen3.8-27B는 네이티브 262,144 토큰, Gemma 4 31B는 256K — 사용하는 모
+- **Ollama는 로컬호스트에서 OpenAI 호환 API를 노출하며, 점점 더 많은 작가 지향 도구들이 이에 연결됩니다.** 다음은 흔히 쓰는 연결 방법입니다.
+- Cline 확장 → Ollama(Continue 확장은 유지보수 중단)
+- [localprose.com](https://www.localprose.com/en)
+- 로컬 AI가 내장된 전용 앱(AI 기능은 유료 Pro 라이선스)
+- 구조·인물 관리와 로컬 AI 도움을 한 앱에서 원하는 작가
+- [novelmage.com](https://novelmage.com/)
+- 유료 데스크톱 앱; Ollama와 LM Studio에 연결
+- 인물·장소를 추적하며 로컬 모델로 쓰려는 소설가
+- **장문 집필은 단편 소설과 다른 모델 요구 사항을 가집니다.** 컨텍스트 준수, 긴 세션에 걸친 일관된 지시 따르기, 여러 생성 호출에 걸쳐 목소리를 유지하는 능력이 결정적 요소입니다. 아래 행은 각 모델 카드에서 가져온 출발점이며, PromptQuorum은 이 모델들을 소설용으로 평가하지 않았습니다. 공개된 창작 글쓰기 리더보드도 모델 순위가 서로 다르므로, 본인의 장면으로 두 후보를 시험하십시오. Command A+(총 파라미터 2,180억 개, 활성 250억 개, Apache 2.0)와 Mistral Large 4(총 1조 
+- Qwen3.8-27B 또는 Gemma 4 31B
+- Qwen3.8-27B 또는 Llama 3.3 70B
+- Seed-OSS-36B 기반; Nous Research는 대체로 중립적인 정렬과 낮은 거부율이라고 설명; Apache-2.0; 하이브리드 추론 모드
+- **전체 원고를 컨텍스트에 붙여넣기.** 모델이 128K–1M 윈도를 내세우더라도 긴 입력은 덜 안정적으로 활용되므로 약 32K 토큰으로 계획하십시오. 세션 문서 기법 — 압축된 인물 카드와 챕터 요약 — 을 사용하십시오.
+- [Qwen3.8-27B 모델 카드](https://huggingface.co/Qwen/Qwen3.8-27B) 및 [Qwen4-35B-A3B 모델 카드](https://huggingface.co/Qwen/Qwen4-35B-A3B) — 파라미터, 네이티브 컨텍스트(262,144 및 1,048,576 토큰), Apache-2.0
+- [Gemma 4 31B 모델 카드](https://huggingface.co/google/gemma-4-31B-it) — dense 31B, 256K 컨텍스트, Apache 2.0
+- [Hermes 4.3 36B 모델 카드](https://huggingface.co/NousResearch/Hermes-4.3-36B) — Seed-OSS-36B 기반, 하이브리드 추론, "broadly neutral alignment"
+- [Kimi K3 모델 카드](https://huggingface.co/moonshotai/Kimi-K3) — 총 2.8조·활성 1,040억 파라미터, 약 100만 컨텍스트, Kimi K3 License
+- [Command A+ 문서](https://docs.cohere.com/docs/command-a-plus) 및 [Mistral Large 4 발표](https://mistral.ai/news/mistral-large-4-oss/) — 서버급 모델의 파라미터 수와 라이선스
+- [Scrivener 릴리스 노트](https://www.literatureandlatte.com/scrivener/release-notes) — 3.4.0~3.5.2(2025년 12월): 플러그인·API 항목 없음; "Scrivener itself contains no AI"
+- [LM Studio 문서](https://lmstudio.ai/docs/app/basics) 및 [프리셋](https://lmstudio.ai/docs/app/presets) — 모델 로드와 시스템 프롬프트 프리셋
+- [LocalProse](https://www.localprose.com/en) 및 [Novel Mage](https://novelmage.com/) — 전용 집필 앱 두 곳의 개발사 페이지
+- [Continue 저장소](https://github.com/continuedev/continue) — 더 이상 적극적으로 유지보수하지 않는다고 명시
+- 성숙한 콘텐츠(폭력, 어두운 심리, 도덕적으로 복잡한 인물)를 생성해야 하는 시나리오 작가에게 로컬 모델은 모델과 거부 동작을 직접 통제할 수 있다는 이점이 있습니다 — 일부 호스팅 모델은 드라마 시나리오에 나오는 내용을 거부하거나 완화하며, 호스팅 서비스의 정책은 시간이 지나며 바뀝니다. Hermes 4.3 36B 같은 거부가 적은 로컬 모델은 내장된 거부가 적지만, 생성하고 공개하는 콘텐츠에 대한 책임은 여전히 본인에게 있습니다. 형식 일관성은 주로 시스템 프롬프트의 지시에 달려 있으며 둘 다 작동합니다. 선택은 주로 콘텐츠 통
+- 소설 집필에 Kimi K3를 로컬에서 실행할 수 있습니까?
+- 소비자용 하드웨어에서는 어렵습니다. Kimi K3는 약 100만 토큰 컨텍스트를 내세우지만 총 2.8조 파라미터(활성 1,040억)의 mixture-of-experts 모델입니다. 4비트에서도 가중치만 약 1.4TB(PromptQuorum 추정)라 다중 GPU 서버가 필요합니다. 완전 로컬 작업에는 27B~70B dense 모델과 세션 문서 기법으로 장편 분량을 다룰 수 있습니다. PromptQuorum은 Kimi K3를 테스트하지 않았습니다.
+- 모델 카드에 따르면 Qwen4-35B-A3B는 네이티브 1,048,576 토큰, Qwen3.8-27B는 네이티브 262,144 토큰(최대 1,000,000까지 확장)을 내세웁니다. 긴 컨텍스트는 가중치 외에 KV 캐시용 메모리가 필요하므로 100만 토큰 실행에는 일반 소비자 구성보다 훨씬 많은 메모리가 필요합니다. PromptQuorum은 필요량을 측정하지 않았습니다. 이 글의 세션 문서 기법은 100만 토큰 윈도 없이도 일관된 장문을 얻기 위한 방법입니다.
+- 소설 쓰기에 적합한 로컬 LLM은 무엇입니까?
+- 일반적인 출발점은 24GB GPU라면 Qwen3.8-27B 또는 Gemma 4 31B, 4비트 버전에 약 40GB 이상을 쓸 수 있다면(추정) Llama 3.3 70B입니다. 성숙한 소설에는 거부가 적은 Hermes 4.3 36B를 고려할 수 있습니다. PromptQuorum은 소설용으로 평가하지 않았으므로 Ollama나 LM Studio에서 같은 장면을 두 모델로 생성해 목소리가 맞는 쪽을 고르십시오. 한국어 모델은 [로컬 한국어 모델 안내](/ko/prompt-bites/best-korean-language-models-loca
+- 로컬 LLM에게 다음 챕터를 쓰게 하는 프롬프트는 무엇입니까?
+- 챕터 전체를 한 번에 요청하지 마십시오. 비트 시트를 바탕으로 장면을 나눠 각각 지시합니다. “세션 문서를 따르십시오. 5장 2장면. POV: [이름]. 이 장면에서 일어날 일: [한 문장]. [이미지 또는 감정]으로 끝내십시오. 약 800자. 요약 없이 장면만 쓰십시오.” 그다음 챕터 요약에 두 문장을 추가하고 다음 장면을 지시합니다.
+- LM Studio로 소설을 쓰려면 어떻게 합니까?
+- LM Studio를 설치하고 Discover 탭에서 모델을 내려받은 뒤 Chat 탭에서 불러옵니다. 세션 문서와 집필 지시를 시스템 프롬프트에 넣고 설정과 함께 Preset으로 저장합니다. My Models(톱니바퀴 아이콘)에서 세션 문서와 장면을 담을 컨텍스트 길이(예: 8,192 토큰 이상)를 설정합니다. 대화당 한 장면만 요청하고 다음 장면은 새 대화에서 시작합니다.
+- 로컬 LLM으로 글을 써도 개인정보 보호법이 적용됩니까?
+- 모델을 로컬에서 실행하면 프롬프트가 클라우드 업체로 전송되지 않지만 개인정보 보호 의무가 사라지는 것은 아닙니다. 프롬프트에 실존 인물의 정보가 있으면 개인정보 보호법(PIPA) 등이 적용될 수 있습니다. 완전히 창작된 인물은 다른 경우입니다. 일반 정보이며 법률 자문이 아닙니다.
+- 로컬 LLM으로 쓴 성적·폭력적 소설에는 어떤 법적 제한이 있습니까?
+- 법은 사람이 썼든 모델이 생성했든 글에 적용됩니다. 미성년자 관련 내용, 음란물, 폭력 묘사는 나라마다 다르게 규제되며 특히 게시·공유할 때 그렇습니다. 로컬 실행은 이 책임을 바꾸지 않습니다. 게시 전에 거주·게시 지역의 법을 확인하십시오. 법률 자문이 아닙니다.
+- [Continue.dev vs Cline vs Aider: 최고의 로컬 코드 보조](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 로컬 모델로 산문 초안에도 쓸 수 있는 코드 편집기 확장 비교. 참고로 Continue 저장소는 유지보수가 중단되었습니다.
+
+## 2026-12-13 (vs origin/main)
+- Model starting points (specs from the model cards): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B; PromptQuorum has not benchmarked them for fiction.
+- Context window planning rule: models list 128K–1M tokens; plan around about 32K per generation, because long-context quality is uneven.
+- Low-refusal fine-tunes such as Hermes 4.3 36B use the same workflow for mature fiction; check each model\'s licence.
+- **Context window planning rule: 128K–1M tokens listed, about 32K planned.** Models use the middle of long inputs less reliably ("Lost in the Middle"), so plan around about 32K tokens (~24,000 words) per generation and use the session document technique, not the full manuscript.
+- **Pick a model you can run, then test it on one of your own scenes.** Dense models in the 27B–31B class (Qwen3.8-27B, Gemma 4 31B) and Llama 3.3 70B are common starting points; PromptQuorum has not benchmarked any of them for fiction, and public creative-writing leaderboards rank models differently 
+- **Low-refusal models (Hermes 4.3 36B) slot into this workflow without setup changes.** For mature fiction, swap the Ollama model; the session document and scene generation techniques are identical. Check each model\'s licence for your use.
+- **Model starting points (from the model cards):** Qwen3.8-27B (dense, Apache-2.0, 262,144-token context), Gemma 4 31B (dense, Apache-2.0, 256K context), Llama 3.3 70B (dense, 128K context, Llama 3.3 Community License).
+- **Context window planning limit:** ~32K tokens (~24,000 words) per generation; models list 128K–1M tokens, which is a ceiling, not a quality guarantee.
+- **Writing tools that pair with Ollama:** Scrivener (paste output; no documented plugin API), Obsidian (via local plugin or scripts), VS Code (via Cline or direct API calls), plain terminal.
+- **Low-refusal option:** Hermes 4.3 36B (Seed-OSS-36B base) for mature fiction; same workflow, same session document technique.
+- Context planning: a 32K-token (~24,000 words) working limit versus the 128K–1M tokens that open models now list.
+- **Plan around about 32K tokens per generation, even when a model lists far more.** This is a conservative PromptQuorum planning rule, not a measured limit: long-context research (Liu et al., "Lost in the Middle") found that models use information at the start and end of a long input more reliably th
+- **Ollama exposes an OpenAI-compatible API at localhost that a growing ecosystem of writer-facing tools connects to.** The options below are common ways to connect them.
+- Cline extension → Ollama (the Continue extension is no longer maintained)
+- [localprose.com](https://www.localprose.com/en)
+- Dedicated app with built-in local AI (AI features in the paid Pro licence)
+- Writers who want one app for structure, characters and local AI help
+- [novelmage.com](https://novelmage.com/)
+- Paid desktop app; connects to Ollama and LM Studio
+- Novelists who want character and location tracking with a local model
+- A simple integration to start with is Obsidian + the Copilot plugin pointed at Ollama. Your session document lives in an Obsidian note, your manuscript chapters live in the same vault, and you generate directly in the same app without switching contexts. The Copilot plugin passes selected text or th
+- **Long-form drafting has different model requirements than short-form fiction.** Context adherence, instruction-following consistency across extended sessions, and the ability to maintain voice over multiple generation calls are the decision-relevant factors. The rows below are starting points taken
+- Qwen3.8-27B or Gemma 4 31B
+- Qwen3.8-27B or Llama 3.3 70B
+- Built on Seed-OSS-36B; Nous Research describes broadly neutral alignment and lower refusal rates; Apache-2.0; hybrid reasoning mode
+- **Pasting the full manuscript into the context.** Even when a model lists a 128K–1M window, long inputs are used less reliably, so plan around about 32K tokens. Use the session document technique — compressed character sheets and chapter summaries — instead.
+- [Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B) and [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B) — parameters, native context (262,144 and 1,048,576 tokens), Apache-2.0
+- [Gemma 4 31B model card](https://huggingface.co/google/gemma-4-31B-it) — dense 31B, 256K context, Apache 2.0
+- [Hermes 4.3 36B model card](https://huggingface.co/NousResearch/Hermes-4.3-36B) — Seed-OSS-36B base, hybrid reasoning, "broadly neutral alignment"
+- [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3) — 2.8T total and 104B active parameters, about 1M context, Kimi K3 License
+- [Command A+ documentation](https://docs.cohere.com/docs/command-a-plus) and [Mistral Large 4 announcement](https://mistral.ai/news/mistral-large-4-oss/) — parameter counts and licences of the server-class models
+- [Scrivener release notes](https://www.literatureandlatte.com/scrivener/release-notes) — versions 3.4.0 to 3.5.2 (December 2025): no plugin or API entries; "Scrivener itself contains no AI"
+- [LM Studio documentation](https://lmstudio.ai/docs/app/basics) and [presets](https://lmstudio.ai/docs/app/presets) — loading models, system prompt presets
+- [LocalProse](https://www.localprose.com/en) and [Novel Mage](https://novelmage.com/) — vendor pages for two dedicated writing apps
+- [Continue repository](https://github.com/continuedev/continue) — states it is no longer actively maintained
+- Models list 128K to 1M tokens, but PromptQuorum recommends planning around about 32K tokens (~24,000 words) per generation, because long-context research finds that models use the middle of long inputs less reliably. That is a conservative planning rule, not a measured limit for every model, so test
+- For screenwriters who need to generate mature content (violence, dark psychology, morally complex characters), a local model gives you control over the model and its refusal behaviour — some hosted models decline or soften content that appears in dramatic scripts, and hosted policies change over tim
+- Three-step approach: (1) Add the character\'s speech register to the session document ("formal, avoids contractions, starts sentences with qualifications like \'It seems to me that...\'"). (2) Generate 3–5 sample lines of dialogue from this character in a neutral context as a calibration step at ses
+- Can I run Kimi K3 locally for novel drafting?
+- Not on consumer hardware. Kimi K3 lists about 1M tokens of context, but it is a mixture-of-experts model with 2.8 trillion total parameters (104 billion active). At 4 bits the weights alone would be roughly 1.4 TB (PromptQuorum estimate), so it needs a multi-GPU server. For fully local work, a 27B–7
+- Qwen4-35B-A3B lists a native context of 1,048,576 tokens, and Qwen3.8-27B lists 262,144 tokens natively, extensible up to 1,000,000 (per their model cards). A long context needs memory for the KV cache on top of the weights, so a million-token run needs far more memory than a typical consumer setup;
+- What are good local LLMs for writing novels?
+- Common starting points are Qwen3.8-27B or Gemma 4 31B for a 24 GB GPU, and Llama 3.3 70B if you have about 40 GB or more for a 4-bit build (estimate). Hermes 4.3 36B is a low-refusal option for mature fiction. PromptQuorum has not benchmarked any of them for fiction, so generate the same scene with 
+- What prompt makes a local LLM write the next chapter?
+- Do not ask for a whole chapter at once. Split it into scenes from your beat sheet and prompt each one: "Follow the session document. Chapter 5, scene 2. POV: [name]. The scene must: [one sentence]. End on: [image or feeling]. Write about 400 words. No summary, only the scene." After each scene, add 
+- How do I use LM Studio for novel writing?
+- Install LM Studio, download a model in the Discover tab and load it in the Chat tab. Put your session document and writing instructions into the system prompt and save them as a Preset, which bundles a system prompt with its settings. Set the model\'s context length in My Models (gear icon) large en
+- Does privacy law still apply when I write with a local LLM?
+- Running the model locally means your prompts are not sent to a cloud provider, but it does not switch off data protection law. If your prompts contain data about real people, rules such as the GDPR or your local equivalent can still apply. Purely invented characters are a different case. This is gen
+- What legal limits apply to sexual or violent fiction written with a local LLM?
+- The law applies to the text whether a person or a model wrote it. Content involving minors, obscenity and depictions of violence are regulated differently from country to country, especially when you publish or share the text. Running the model locally changes none of this. Check the law where you l
+- [Continue.dev vs Cline vs Aider: Best Local Coding Assistant](/power-local-llm/continue-dev-vs-cline-vs-aider-local) — editor extensions for code that can also draft prose against a local model; note that the Continue repository is no longer maintained.
+- Modelos de partida (datos de las fichas de modelo): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B; PromptQuorum no los ha evaluado para ficción.
+- Regla de planificación de la ventana de contexto: los modelos anuncian 128K–1M tokens; planifica en torno a 32K por generación, porque la calidad con contextos largos es irregular.
+- Los fine-tunes con pocos rechazos, como Hermes 4.3 36B, usan el mismo flujo para ficción madura; revisa la licencia de cada modelo.
+- **Regla de planificación de la ventana de contexto: 128K–1M tokens anunciados, unos 32K planificados.** Los modelos usan con menos fiabilidad el medio de entradas largas ("Lost in the Middle"); planifica unos 32K tokens por generación.
+- **Elige un modelo que puedas ejecutar y pruébalo con una escena tuya.** Los modelos densos de la clase 27B–31B (Qwen3.8-27B, Gemma 4 31B) y Llama 3.3 70B son puntos de partida habituales; PromptQuorum no ha evaluado ninguno para ficción, y las clasificaciones públicas de escritura creativa puntúan l
+- **Los modelos con pocos rechazos (Hermes 4.3 36B) encajan en este flujo de trabajo sin cambios de configuración.** Para ficción madura, cambia el modelo de Ollama; las técnicas de documento de sesión y generación de escenas son idénticas. Revisa la licencia de cada modelo para tu uso.
+- **Modelos de partida (según las fichas de modelo):** Qwen3.8-27B (denso, Apache-2.0, contexto de 262.144 tokens), Gemma 4 31B (denso, Apache-2.0, contexto de 256K), Llama 3.3 70B (denso, contexto de 128K, Llama 3.3 Community License).
+- **Límite de planificación de la ventana de contexto:** ~32K tokens (~24.000 palabras) por generación; los modelos anuncian 128K–1M tokens, que es un techo, no una garantía de calidad.
+- **Herramientas de escritura que funcionan con Ollama:** Scrivener (pega la salida; sin API de plugins documentada), Obsidian (mediante plugin local o scripts), VS Code (mediante Cline o llamadas API directas), terminal pura.
+- **Opción con pocos rechazos:** Hermes 4.3 36B (base Seed-OSS-36B) para ficción madura; mismo flujo de trabajo, misma técnica de documento de sesión.
+- Planificación del contexto: límite de trabajo de 32K tokens (~24.000 palabras) frente a los 128K–1M anunciados.
+- **Planifica en torno a 32K tokens por generación, aunque un modelo anuncie mucho más.** Es una regla de planificación prudente de PromptQuorum, no un límite medido: la investigación sobre contextos largos (Liu et al., "Lost in the Middle") encontró que los modelos usan con más fiabilidad la informac
+- **Ollama expone una API compatible con OpenAI en localhost a la que se conecta un ecosistema creciente de herramientas orientadas a escritores.** Estas son formas habituales de conectarlas.
+- Extensión Extensión Cline → Ollama (la extensión Continue ya no se mantiene)
+- [localprose.com](https://www.localprose.com/en)
+- App específica con IA local integrada (funciones de IA en la licencia Pro de pago)
+- Quien quiere estructura, personajes e IA local en una sola app
+- [novelmage.com](https://novelmage.com/)
+- App de escritorio de pago; se conecta a Ollama y LM Studio
+- Novelistas que quieren seguir personajes y lugares con un modelo local
+- Una integración sencilla para empezar es Obsidian + el plugin Copilot apuntando a Ollama. Tu documento de sesión vive en una nota de Obsidian, los capítulos de tu manuscrito viven en el mismo vault y generas directamente en la misma app sin cambiar de contexto. El plugin Copilot pasa el texto selecc
+- **La redacción de formato largo tiene requisitos de modelo diferentes a los de la ficción de formato corto.** La adherencia al contexto, la consistencia en el seguimiento de instrucciones a lo largo de sesiones extensas y la capacidad de mantener la voz en múltiples llamadas de generación son los fa
+- Qwen3.8-27B o Gemma 4 31B
+- Qwen3.8-27B o Llama 3.3 70B
+- Base Seed-OSS-36B; Nous Research describe una alineación en general neutral y menos rechazos; Apache-2.0; modo de razonamiento híbrido
+- **Pegar el manuscrito completo en el contexto.** Aunque un modelo anuncie una ventana de 128K–1M, las entradas largas se usan con menos fiabilidad, así que planifica en torno a 32K tokens. Usa la técnica del documento de sesión — fichas de personajes y resúmenes de capítulos comprimidos.
+- [Ficha de modelo Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) y [ficha de modelo Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — parámetros, contexto nativo (262.144 y 1.048.576 tokens), Apache-2.0
+- [Ficha de modelo Gemma 4 31B](https://huggingface.co/google/gemma-4-31B-it) — 31B denso, contexto de 256K, Apache 2.0
+- [Ficha de modelo Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B) — base Seed-OSS-36B, razonamiento híbrido, "broadly neutral alignment"
+- [Ficha de modelo Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) — 2,8 billones de parámetros totales y 104.000 millones activos, cerca de 1M de contexto, Kimi K3 License
+- [Documentación de Command A+](https://docs.cohere.com/docs/command-a-plus) y [anuncio de Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — parámetros y licencias de los modelos de servidor
+- [Notas de versión de Scrivener](https://www.literatureandlatte.com/scrivener/release-notes) — versiones 3.4.0 a 3.5.2 (diciembre de 2025): sin entradas de plugins ni API; "Scrivener itself contains no AI"
+- [Documentación de LM Studio](https://lmstudio.ai/docs/app/basics) y [presets](https://lmstudio.ai/docs/app/presets) — carga de modelos y presets de prompt de sistema
+- [LocalProse](https://www.localprose.com/en) y [Novel Mage](https://novelmage.com/) — páginas de los fabricantes de dos aplicaciones de escritura
+- [Repositorio de Continue](https://github.com/continuedev/continue) — indica que ya no se mantiene activamente
+- Los modelos anuncian de 128K a 1M tokens, pero PromptQuorum recomienda planificar en torno a 32K tokens (~24.000 palabras) por generación, porque la investigación sobre contextos largos indica que los modelos usan con menos fiabilidad el medio de entradas largas. Es una regla de planificación pruden
+- Para guionistas que necesitan generar contenido maduro (violencia, psicología oscura, personajes moralmente complejos), un modelo local da control sobre el modelo y su comportamiento de rechazo: algunos modelos alojados rechazan o suavizan contenido que aparece en guiones dramáticos, y las políticas
+- Enfoque de tres pasos: (1) Agrega el registro de habla del personaje al documento de sesión ("formal, evita contracciones, comienza las oraciones con calificaciones como \'Me parece que...\'"). (2) Genera 3–5 líneas de diálogo de muestra de este personaje en un contexto neutral como paso de calibrac
+- ¿Puedo ejecutar Kimi K3 en local para redactar novelas?
+- No en hardware de consumo. Kimi K3 anuncia cerca de 1M de tokens de contexto, pero es un modelo mixture-of-experts con 2,8 billones de parámetros totales (104.000 millones activos). A 4 bits, solo los pesos rondarían 1,4 TB (estimación de PromptQuorum), así que necesita un servidor con varias GPU. P
+- Qwen4-35B-A3B anuncia un contexto nativo de 1.048.576 tokens y Qwen3.8-27B anuncia 262.144 nativos, ampliables hasta 1.000.000 (según sus fichas). Un contexto largo necesita memoria para la caché KV además de los pesos, así que una ejecución de un millón de tokens exige mucha más memoria que un equi
+- ¿Qué LLM locales sirven para escribir novelas?
+- Puntos de partida habituales: Qwen3.8-27B o Gemma 4 31B para una GPU de 24 GB, y Llama 3.3 70B si dispones de unos 40 GB o más para una versión de 4 bits (estimación). Hermes 4.3 36B es una opción con pocos rechazos para ficción madura. PromptQuorum no ha evaluado ninguno para ficción: genera la mis
+- ¿Qué prompt hace que un LLM local escriba el siguiente capítulo?
+- No pidas el capítulo entero de una vez. Divídelo en escenas según tu beat sheet y pide cada una: «Sigue el documento de sesión. Capítulo 5, escena 2. POV: [nombre]. La escena debe: [una frase]. Termina con: [imagen o sensación]. Unas 400 palabras. Sin resumen, solo la escena». Después añade dos fras
+- ¿Cómo uso LM Studio para escribir novelas?
+- Instala LM Studio, descarga un modelo en la pestaña Discover y cárgalo en la pestaña Chat. Pon el documento de sesión y las instrucciones en el prompt de sistema y guárdalo como Preset, que agrupa el prompt de sistema con sus ajustes. En My Models (icono de engranaje) fija una longitud de contexto s
+- ¿Se aplica la ley de privacidad si escribo con un LLM local?
+- Ejecutar el modelo en local significa que tus prompts no se envían a un proveedor en la nube, pero no desactiva la protección de datos. Si incluyes datos de personas reales, pueden aplicarse normas como el RGPD o la ley equivalente de tu país. Los personajes inventados son otro caso. Esto es informa
+- ¿Qué límites legales tiene la ficción sexual o violenta escrita con un LLM local?
+- La ley se aplica al texto tanto si lo escribe una persona como un modelo. Los contenidos con menores, la obscenidad y la violencia se regulan de forma distinta según el país, sobre todo al publicar o compartir. Ejecutar el modelo en local no cambia nada de eso. Consulta la normativa de donde vives y
+- [Continue.dev vs Cline vs Aider: mejor asistente de código local](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local) — extensiones de editor para código que también pueden redactar prosa con un modelo local; el repositorio de Continue ya no se mantiene.
+- Modell-Ausgangspunkte (Angaben laut Modellkarten): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B; PromptQuorum hat sie nicht für Fiktion getestet.
+- Faustregel zum Kontextfenster: Modelle geben 128K–1M Token an; pro Generierung etwa 32.000 einplanen, weil die Qualität bei langen Kontexten uneinheitlich ist.
+- Low-Refusal-Fine-Tunes wie Hermes 4.3 36B nutzen denselben Workflow für reife Fiktion; die Lizenz des jeweiligen Modells prüfen.
+- **Faustregel zum Kontextfenster: 128K–1M Token angegeben, etwa 32K geplant.** Modelle nutzen die Mitte langer Eingaben weniger zuverlässig („Lost in the Middle“); etwa 32.000 Token pro Generierung einplanen.
+- **Ein Modell wählen, das sich ausführen lässt, und es an einer eigenen Szene testen.** Dichte Modelle der 27B–31B-Klasse (Qwen3.8-27B, Gemma 4 31B) und Llama 3.3 70B sind gängige Ausgangspunkte; PromptQuorum hat keines davon für Fiktion getestet, und öffentliche Ranglisten zum kreativen Schreiben be
+- **Low-Refusal-Modelle (Hermes 4.3 36B) fügen sich ohne Setup-Änderungen in diesen Workflow ein.** Für reife Fiktion das Ollama-Modell wechseln; Session-Dokument- und Szenengenerierungs-Techniken bleiben identisch. Die Lizenz jedes Modells für den eigenen Einsatz prüfen.
+- **Modell-Ausgangspunkte (laut Modellkarten):** Qwen3.8-27B (dicht, Apache-2.0, 262.144 Token Kontext), Gemma 4 31B (dicht, Apache-2.0, 256K Kontext), Llama 3.3 70B (dicht, 128K Kontext, Llama 3.3 Community License).
+- **Planungsgrenze für das Kontextfenster:** ~32.000 Token (~24.000 Wörter) pro Generierung; Modelle geben 128K–1M Token an — das ist eine Obergrenze, keine Qualitätsgarantie.
+- **Schreibtools, die mit Ollama funktionieren:** Scrivener (Ausgabe einfügen; keine dokumentierte Plugin-API), Obsidian (über lokales Plugin oder Skripte), VS Code (über Cline oder direkte API-Aufrufe), reines Terminal.
+- **Low-Refusal-Option:** Hermes 4.3 36B (Basis Seed-OSS-36B) für reife Fiktion; gleicher Workflow, gleiche Session-Dokument-Technik.
+- Kontextplanung: 32K Token (~24.000 Wörter) als Arbeitsgrenze, gegenüber den 128K–1M Token, die offene Modelle angeben.
+- **Pro Generierung etwa 32.000 Token einplanen — auch wenn ein Modell weit mehr angibt.** Das ist eine vorsichtige PromptQuorum-Planungsregel, kein gemessenes Limit: Forschung zu langen Kontexten (Liu et al., „Lost in the Middle“) fand, dass Modelle Informationen am Anfang und am Ende einer langen Ei
+- **Ollama stellt eine OpenAI-kompatible API auf localhost bereit, mit der eine wachsende Zahl von autorenseitigen Tools verbindet.** Die folgenden Wege sind gängig.
+- Cline-Erweiterung → Ollama (die Continue-Erweiterung wird nicht mehr gepflegt)
+- [localprose.com](https://www.localprose.com/en)
+- Spezielle App mit eingebauter lokaler KI (KI-Funktionen in der kostenpflichtigen Pro-Lizenz)
+- Autoren, die Struktur, Figuren und lokale KI-Hilfe in einer App wollen
+- [novelmage.com](https://novelmage.com/)
+- Kostenpflichtige Desktop-App; verbindet sich mit Ollama und LM Studio
+- Romanautoren, die Figuren und Orte verfolgen und lokal arbeiten wollen
+- Eine einfache Integration zum Einstieg: Obsidian + das Copilot-Plugin, das auf Ollama zeigt. Session-Dokument und Manuskriptkapitel im selben Vault, Generierung direkt in derselben App ohne Kontextwechsel. Siehe [Obsidian + Lokale LLM-Plugins](/de/power-local-llm/local-llm-with-obsidian-2026) für de
+- **Langform-Drafting hat andere Modellanforderungen als Kurzformfiktion.** Kontextadhärenz, konsistente Instruktionsbefolgung über lange Sitzungen und die Fähigkeit, die Stimme über mehrere Generierungsaufrufe beizubehalten, sind die entscheidenden Faktoren. Die Zeilen unten sind Ausgangspunkte aus d
+- Qwen3.8-27B oder Gemma 4 31B
+- Qwen3.8-27B oder Llama 3.3 70B
+- Basis Seed-OSS-36B; Nous Research beschreibt eine weitgehend neutrale Ausrichtung und geringere Ablehnungsraten; Apache-2.0; hybrider Reasoning-Modus
+- **Das vollständige Manuskript in den Kontext einfügen.** Auch wenn ein Modell ein 128K–1M-Fenster angibt, werden lange Eingaben weniger zuverlässig genutzt — daher etwa 32.000 Token einplanen. Stattdessen die Session-Dokument-Technik verwenden — komprimierte Charakterbögen und Kapitelzusammenfassung
+- [Qwen3.8-27B-Modellkarte](https://huggingface.co/Qwen/Qwen3.8-27B) und [Qwen4-35B-A3B-Modellkarte](https://huggingface.co/Qwen/Qwen4-35B-A3B) — Parameter, nativer Kontext (262.144 bzw. 1.048.576 Token), Apache-2.0
+- [Gemma-4-31B-Modellkarte](https://huggingface.co/google/gemma-4-31B-it) — dichtes 31B-Modell, 256K Kontext, Apache 2.0
+- [Hermes-4.3-36B-Modellkarte](https://huggingface.co/NousResearch/Hermes-4.3-36B) — Basis Seed-OSS-36B, hybrides Reasoning, „broadly neutral alignment“
+- [Kimi-K3-Modellkarte](https://huggingface.co/moonshotai/Kimi-K3) — 2,8 Billionen Gesamt- und 104 Milliarden aktive Parameter, rund 1 Mio. Kontext, Kimi K3 License
+- [Command-A+-Dokumentation](https://docs.cohere.com/docs/command-a-plus) und [Ankündigung zu Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — Parameterzahlen und Lizenzen der Serverklassen-Modelle
+- [Scrivener-Release-Notes](https://www.literatureandlatte.com/scrivener/release-notes) — Versionen 3.4.0 bis 3.5.2 (Dezember 2025): keine Plugin- oder API-Einträge; „Scrivener itself contains no AI“
+- [LM-Studio-Dokumentation](https://lmstudio.ai/docs/app/basics) und [Presets](https://lmstudio.ai/docs/app/presets) — Modelle laden, System-Prompt-Presets
+- [LocalProse](https://www.localprose.com/en) und [Novel Mage](https://novelmage.com/) — Herstellerseiten zweier spezieller Schreib-Apps
+- [Continue-Repository](https://github.com/continuedev/continue) — vermerkt, dass es nicht mehr aktiv gepflegt wird
+- Modelle geben 128K bis 1M Token an, doch PromptQuorum empfiehlt, pro Generierung etwa 32.000 Token (~24.000 Wörter) einzuplanen, weil Forschung zu langen Kontexten zeigt, dass Modelle die Mitte langer Eingaben weniger zuverlässig nutzen. Das ist eine vorsichtige Planungsregel, kein gemessenes Limit 
+- Für Drehbuchautoren, die reife Inhalte erzeugen müssen (Gewalt, dunkle Psychologie, moralisch komplexe Figuren), gibt ein lokales Modell Kontrolle über das Modell und sein Ablehnungsverhalten — manche gehostete Modelle lehnen Inhalte ab oder entschärfen sie, die in dramatischen Drehbüchern vorkommen
+- Kann ich Kimi K3 lokal für das Roman-Drafting betreiben?
+- Nicht auf Consumer-Hardware. Kimi K3 gibt rund 1 Mio. Token Kontext an, ist aber ein Mixture-of-Experts-Modell mit 2,8 Billionen Gesamtparametern (104 Milliarden aktiv). Bei 4 Bit wären allein die Gewichte rund 1,4 TB groß (PromptQuorum-Schätzung), dafür braucht es einen Multi-GPU-Server. Für rein l
+- Qwen4-35B-A3B gibt einen nativen Kontext von 1.048.576 Token an, Qwen3.8-27B nativ 262.144 Token, erweiterbar auf bis zu 1.000.000 (laut Modellkarten). Ein langer Kontext braucht zusätzlich zu den Gewichten Speicher für den KV-Cache; ein Lauf mit einer Million Token braucht daher weit mehr Speicher 
+- Bei vollständig lokalen Modellen (Ollama auf eigener Hardware, keine Cloud-API) werden Prompts nicht an einen Cloud-Anbieter übertragen. Das Datenschutzrecht entfällt dadurch aber nicht: Fließen Daten realer Personen in Prompts ein, können DSGVO-Grundsätze wie Datenminimierung und Zweckbindung gelte
+- Das Strafrecht gilt für Texte unabhängig davon, ob ein Mensch oder ein Modell sie erzeugt. Nach § 184b StGB ist auch das Verbreiten fiktiver kinderpornografischer Inhalte strafbar; § 184c StGB betrifft jugendpornografische Inhalte, § 131 StGB Gewaltdarstellungen. Ein lokaler Betrieb ändert daran nic
+- Welche lokalen LLMs eignen sich zum Romanschreiben?
+- Gängige Ausgangspunkte sind Qwen3.8-27B oder Gemma 4 31B für eine 24-GB-GPU und Llama 3.3 70B, wenn rund 40 GB oder mehr für eine 4-Bit-Version bereitstehen (Schätzung). Hermes 4.3 36B ist eine Low-Refusal-Option für reife Fiktion. PromptQuorum hat keines davon für Fiktion getestet. Erzeugen Sie dah
+- Mit welchem Prompt schreibt ein lokales LLM das nächste Kapitel?
+- Fordern Sie nicht das ganze Kapitel auf einmal an. Teilen Sie es anhand des Beat Sheets in Szenen und geben Sie jede einzeln vor: „Halte dich an das Session-Dokument. Kapitel 5, Szene 2. POV: [Name]. Die Szene muss: [ein Satz]. Ende mit: [Bild oder Gefühl]. Etwa 400 Wörter. Keine Zusammenfassung, nu
+- Wie nutze ich LM Studio zum Romanschreiben?
+- Installieren Sie LM Studio, laden Sie im Tab „Discover“ ein Modell herunter und starten Sie es im Tab „Chat“. Legen Sie Session-Dokument und Schreibanweisungen in den System-Prompt und speichern Sie beides als Preset, das einen System-Prompt mit Einstellungen bündelt. Stellen Sie unter „My Models“ (
+- [Continue.dev vs Cline vs Aider: Bester lokaler Coding-Assistent](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local) — Editor-Erweiterungen für Code, die mit einem lokalen Modell auch Prosa entwerfen können; das Continue-Repository wird nicht mehr gepflegt.
+- Modèles de départ (données des fiches de modèle) : Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B ; PromptQuorum ne les a pas évalués pour la fiction.
+- Règle de planification de la fenêtre de contexte : les modèles annoncent 128K–1M tokens ; prévoir environ 32 000 par génération, car la qualité sur contexte long est inégale.
+- Les fine-tunes à faible taux de refus, comme Hermes 4.3 36B, suivent le même workflow pour la fiction adulte ; vérifier la licence de chaque modèle.
+- **Règle de planification de la fenêtre de contexte : 128K–1M tokens annoncés, environ 32K prévus.** Les modèles exploitent moins fiablement le milieu des longues entrées (« Lost in the Middle ») ; prévoir environ 32 000 tokens par génération plutôt que de coller le manuscrit complet.
+- **Choisir un modèle que l\'on peut exécuter, puis le tester sur l\'une de ses propres scènes.** Les modèles denses de la classe 27B–31B (Qwen3.8-27B, Gemma 4 31B) et Llama 3.3 70B sont des points de départ courants ; PromptQuorum n\'en a évalué aucun pour la fiction, et les classements publics d\'éc
+- **Les modèles à faible taux de refus (Hermes 4.3 36B) s\'intègrent sans changement de configuration.** Pour la fiction adulte, changer le modèle Ollama ; les techniques du document de session et de génération de scènes restent identiques. Vérifier la licence de chaque modèle pour son usage.
+- **Modèles de départ (d\'après les fiches de modèle) :** Qwen3.8-27B (dense, Apache-2.0, contexte de 262 144 tokens), Gemma 4 31B (dense, Apache-2.0, contexte de 256K), Llama 3.3 70B (dense, contexte de 128K, Llama 3.3 Community License).
+- **Limite de planification de la fenêtre de contexte :** ~32 000 tokens (~24 000 mots) par génération ; les modèles annoncent 128K–1M tokens, ce qui est un plafond, pas une garantie de qualité.
+- **Outils d\'écriture compatibles Ollama :** Scrivener (coller la sortie ; pas d\'API de plugins documentée), Obsidian (via plugin local ou scripts), VS Code (via Cline ou appels API directs), terminal brut.
+- **Option à faible taux de refus :** Hermes 4.3 36B (base Seed-OSS-36B) pour la fiction adulte ; même workflow, même technique du document de session.
+- Planification du contexte : limite de travail de 32K tokens (~24 000 mots) contre 128K–1M annoncés par les modèles.
+- **Prévoir environ 32 000 tokens par génération, même quand un modèle en annonce bien davantage.** Il s\'agit d\'une règle de planification prudente de PromptQuorum, non d\'une limite mesurée : la recherche sur les contextes longs (Liu et al., « Lost in the Middle ») a constaté que les modèles exploi
+- **Ollama expose une API compatible OpenAI sur localhost qu\'un écosystème croissant d\'outils orientés auteurs connecte.** Voici des façons courantes de les connecter.
+- Extension Extension Cline → Ollama (l\'extension Continue n\'est plus maintenue)
+- [localprose.com](https://www.localprose.com/en)
+- Application dédiée avec IA locale intégrée (fonctions IA dans la licence Pro payante)
+- Ceux qui veulent structure, personnages et IA locale au même endroit
+- [novelmage.com](https://novelmage.com/)
+- Application de bureau payante ; se connecte à Ollama et LM Studio
+- Romanciers qui suivent personnages et lieux avec un modèle local
+- Une intégration simple pour commencer : Obsidian + le plugin Copilot pointant vers Ollama. Le document de session, les chapitres du manuscrit et la génération dans la même appli sans changement de contexte. Voir [Obsidian + Plugins LLM locaux](/fr/power-local-llm/local-llm-with-obsidian-2026) pour l
+- **Le long format a des exigences différentes de la fiction courte.** L\'adhérence au contexte, la cohérence du suivi des instructions sur des sessions longues et la capacité à maintenir la voix sur plusieurs appels de génération sont les facteurs décisifs. Les lignes ci-dessous sont des points de dé
+- Qwen3.8-27B ou Gemma 4 31B
+- Qwen3.8-27B ou Llama 3.3 70B
+- Base Seed-OSS-36B ; Nous Research décrit un alignement globalement neutre et moins de refus ; Apache-2.0 ; mode de raisonnement hybride
+- **Coller le manuscrit complet dans le contexte.** Même quand un modèle annonce une fenêtre de 128K–1M, les longues entrées sont exploitées moins fiablement ; il faut donc prévoir environ 32 000 tokens. Utiliser la technique du document de session — fiches de personnages et résumés de chapitres compr
+- [Fiche de modèle Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) et [fiche de modèle Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — paramètres, contexte natif (262 144 et 1 048 576 tokens), Apache-2.0
+- [Fiche de modèle Gemma 4 31B](https://huggingface.co/google/gemma-4-31B-it) — 31B dense, contexte de 256K, Apache 2.0
+- [Fiche de modèle Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B) — base Seed-OSS-36B, raisonnement hybride, « broadly neutral alignment »
+- [Fiche de modèle Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) — 2 800 milliards de paramètres au total, 104 milliards actifs, environ 1M de contexte, Kimi K3 License
+- [Documentation Command A+](https://docs.cohere.com/docs/command-a-plus) et [annonce de Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — nombre de paramètres et licences des modèles de serveur
+- [Documentation LM Studio](https://lmstudio.ai/docs/app/basics) et [presets](https://lmstudio.ai/docs/app/presets) — chargement des modèles, presets de prompt système
+- [LocalProse](https://www.localprose.com/en) et [Novel Mage](https://novelmage.com/) — pages éditeur de deux applications d\'écriture
+- [Dépôt Continue](https://github.com/continuedev/continue) — indique qu\'il n\'est plus activement maintenu
+- Les modèles annoncent de 128K à 1M tokens, mais PromptQuorum recommande de prévoir environ 32 000 tokens (~24 000 mots) par génération, car la recherche sur les contextes longs montre que les modèles exploitent moins fiablement le milieu des longues entrées. C\'est une règle de planification prudent
+- Pour les scénaristes qui doivent générer du contenu adulte (violence, psychologie sombre, personnages moralement complexes), un modèle local donne le contrôle du modèle et de son comportement de refus — certains modèles hébergés refusent ou adoucissent des contenus présents dans les scripts dramatiq
+- Puis-je exécuter Kimi K3 en local pour rédiger un roman ?
+- Pas sur du matériel grand public. Kimi K3 annonce environ 1M de tokens de contexte, mais c\'est un modèle mixture-of-experts de 2 800 milliards de paramètres (104 milliards actifs). En 4 bits, les seuls poids pèseraient environ 1,4 To (estimation PromptQuorum) : il faut un serveur multi-GPU. Pour tr
+- Qwen4-35B-A3B annonce un contexte natif de 1 048 576 tokens et Qwen3.8-27B 262 144 tokens natifs, extensibles jusqu\'à 1 000 000 (d\'après leurs fiches). Un long contexte demande de la mémoire pour le cache KV en plus des poids ; une exécution à un million de tokens exige donc bien plus qu\'une conf
+- Avec des modèles entièrement locaux (Ollama sur votre matériel, sans API cloud), les prompts ne sont pas envoyés à un fournisseur cloud. Cela ne supprime pas la protection des données : si des données de personnes réelles figurent dans les prompts, les principes du RGPD, comme la minimisation et la 
+- La loi s\'applique au texte, qu\'il soit écrit par une personne ou par un modèle. Le Code pénal, notamment les articles 227-23 et 227-24, encadre les contenus impliquant des mineurs et la diffusion de messages violents ou pornographiques accessibles aux mineurs ; leur application à une fiction écrit
+- Quels LLM locaux conviennent à l\'écriture de romans ?
+- Points de départ courants : Qwen3.8-27B ou Gemma 4 31B pour un GPU de 24 Go, et Llama 3.3 70B avec environ 40 Go ou plus pour une version 4 bits (estimation). Hermes 4.3 36B est une option à faible taux de refus pour la fiction adulte. PromptQuorum n\'en a évalué aucun pour la fiction : générez la m
+- Quel prompt fait écrire le chapitre suivant à un LLM local ?
+- Ne demandez pas le chapitre entier d\'un coup. Découpez-le en scènes d\'après votre beat sheet et demandez chacune : « Suis le document de session. Chapitre 5, scène 2. POV : [nom]. La scène doit : [une phrase]. Termine sur : [image ou sensation]. Environ 400 mots. Pas de résumé, seulement la scène.
+- Comment utiliser LM Studio pour écrire un roman ?
+- Installez LM Studio, téléchargez un modèle dans l\'onglet Discover et chargez-le dans l\'onglet Chat. Placez le document de session et les consignes dans le prompt système et enregistrez-les en Preset, qui regroupe prompt système et réglages. Dans My Models (roue dentée), choisissez une longueur de 
+- [Continue.dev vs Cline vs Aider : meilleur assistant de code local](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local) — extensions d\'éditeur pour le code, utilisables aussi pour rédiger de la prose avec un modèle local ; le dépôt Continue n\'est plus maintenu.
+- モデルの出発点（モデルカードの仕様）：Qwen3.8-27B、Gemma 4 31B、Llama 3.3 70B。PromptQuorumは小説向けに評価していません。
+- コンテキストウィンドウの計画目安：モデルは128K〜1Mトークンを掲げますが、長いコンテキストでは品質が不均一なため、1回の生成は約32Kで計画します。
+- Hermes 4.3 36Bのような拒否の少ないファインチューンも同じワークフローで成熟したフィクションに使えます。モデルごとのライセンスを確認してください。
+- **コンテキストウィンドウの計画目安：掲げられているのは128K〜1Mトークン、計画は約32K。** モデルは長い入力の中間を使う信頼性が下がる（「Lost in the Middle」）ため、1回の生成は約32Kトークン（〜24,000語）で計画し、原稿全体ではなくセッションドキュメント技術を使ってください。
+- **実行できるモデルを選び、自分のシーンで試してください。** 27B〜31Bクラスの密モデル（Qwen3.8-27B、Gemma 4 31B）とLlama 3.3 70Bが一般的な出発点です。PromptQuorumはどれも小説向けに評価しておらず、公開されている創作ライティングのリーダーボードもモデルの順位付けが一致しません。
+- **拒否の少ないモデル（Hermes 4.3 36B）はセットアップ変更なしに組み込めます。** 成熟したフィクション向けには、Ollamaのモデルを切り替えるだけ；セッションドキュメントと生成技術は同一です。用途に合うか、モデルごとのライセンスを確認してください。
+- **モデルの出発点（モデルカードより）：** Qwen3.8-27B（密、Apache-2.0、コンテキスト262,144トークン）、Gemma 4 31B（密、Apache-2.0、コンテキスト256K）、Llama 3.3 70B（密、コンテキスト128K、Llama 3.3 Community License）。
+- **コンテキストウィンドウの計画上限：** 1回の生成あたり〜32Kトークン（〜24,000語）；モデルは128K〜1Mトークンを掲げますが、これは上限であり品質の保証ではありません。
+- **Ollamaと連携するライティングツール：** Scrivener（出力を貼り付け；文書化されたプラグインAPIなし）、Obsidian（プラグインまたはスクリプト経由）、VS Code（Cline経由）、ターミナル。
+- **拒否の少ないオプション：** 成熟したフィクション向けHermes 4.3 36B（Seed-OSS-36Bベース）；同じワークフロー、同じセッションドキュメント技術。
+- コンテキスト計画：作業上限は32Kトークン（約24,000語）。オープンモデルは128K〜1Mトークンを掲げる。
+- **モデルがはるかに大きなウィンドウを掲げていても、1回の生成あたり約32Kトークンで計画してください。** これはPromptQuorumの慎重な計画ルールであり、測定された上限ではありません：長いコンテキストの研究（Liu et al.「Lost in the Middle」）では、モデルは長い入力の先頭と末尾の情報を中間の情報より確実に使い、入力が長くなるほど品質が下がり得ることが報告されています。新しいモデルはさらに大きなウィンドウを掲げており——Qwen3.8-27Bはネイティブで262,144トークン、Gemma 4 31Bは256K——ご自身のモデルで試す必要があります。小説では
+- **OllamaはローカルホストでOpenAI互換APIを公開しており、成長しているライター向けツールのエコシステムが接続しています。** 以下は一般的な接続方法です。
+- Cline拡張機能→Ollama（Continue拡張機能は保守終了）
+- [localprose.com](https://www.localprose.com/en)
+- ローカルAIを内蔵した専用アプリ（AI機能は有料のPro版）
+- 構成・キャラクター管理とローカルAI支援を1つのアプリで使いたい人
+- [novelmage.com](https://novelmage.com/)
+- 有料のデスクトップアプリ。OllamaとLM Studioに接続
+- キャラクターや場所を追跡しながらローカルモデルで書きたい小説家
+- 始めやすいシンプルな統合：ObsidianにOllamaを向けたCopilotプラグイン。セッションドキュメントはObsidianノートに、原稿の章は同じVaultに、コンテキストを切り替えることなく同じアプリで直接生成できます。詳細は[Obsidian＋ローカルLLMプラグイン](/ja/power-local-llm/local-llm-with-obsidian-2026)を参照。
+- **長編執筆には短編フィクションとは異なるモデル要件があります。** コンテキスト遵守性、長いセッションにわたる命令追随の一貫性、複数の生成呼び出しにわたって声を維持する能力が意思決定に関連する要素です。以下の行は各モデルカードに基づく出発点であり、PromptQuorumはこれらのモデルを小説向けに評価していません。公開されている創作ライティングのリーダーボードもモデルの順位付けが一致しないため、自分のシーンで2つの候補を試してください。Command A+（総パラメータ2,180億、アクティブ250億、Apache 2.0）やMistral Large 4（総パラメータ1兆、Mistral
+- Qwen3.8-27BまたはGemma 4 31B
+- Qwen3.8-27BまたはLlama 3.3 70B
+- Seed-OSS-36Bベース；Nous Researchはおおむね中立的なアラインメントと低い拒否率と説明；Apache-2.0；ハイブリッド推論モード
+- **原稿全体をコンテキストに貼り付ける。** モデルが128K〜1Mのウィンドウを掲げていても、長い入力は使われる信頼性が下がるため、約32Kトークンで計画します。セッションドキュメント技術——圧縮したキャラクターシートと章サマリー——を使ってください。
+- [Qwen3.8-27Bモデルカード](https://huggingface.co/Qwen/Qwen3.8-27B)および[Qwen4-35B-A3Bモデルカード](https://huggingface.co/Qwen/Qwen4-35B-A3B) — パラメータ、ネイティブコンテキスト（262,144と1,048,576トークン）、Apache-2.0
+- [Gemma 4 31Bモデルカード](https://huggingface.co/google/gemma-4-31B-it) — 密31B、256Kコンテキスト、Apache 2.0
+- [Hermes 4.3 36Bモデルカード](https://huggingface.co/NousResearch/Hermes-4.3-36B) — Seed-OSS-36Bベース、ハイブリッド推論、「broadly neutral alignment」
+- [Kimi K3モデルカード](https://huggingface.co/moonshotai/Kimi-K3) — 総パラメータ2.8兆・アクティブ1,040億、約100万コンテキスト、Kimi K3 License
+- [Command A+ドキュメント](https://docs.cohere.com/docs/command-a-plus)および[Mistral Large 4の発表](https://mistral.ai/news/mistral-large-4-oss/) — サーバークラスモデルのパラメータ数とライセンス
+- [Scrivenerリリースノート](https://www.literatureandlatte.com/scrivener/release-notes) — 3.4.0〜3.5.2（2025年12月）：プラグインやAPIの記載なし；「Scrivener itself contains no AI」
+- [LM Studioドキュメント](https://lmstudio.ai/docs/app/basics)と[プリセット](https://lmstudio.ai/docs/app/presets) — モデルの読み込みとシステムプロンプトのプリセット
+- [LocalProse](https://www.localprose.com/en)と[Novel Mage](https://novelmage.com/) — 執筆専用アプリ2つの開発元ページ
+- [Continueのリポジトリ](https://github.com/continuedev/continue) — 積極的な保守を終了したと記載
+- 用途によって最適なモデルは異なり、PromptQuorumはこれらのモデルを小説向けに評価していません。出発点としては、27B〜31Bクラスの密モデル（Qwen3.8-27BまたはGemma 4 31B。どちらもモデルカードで256K以上のコンテキストとApacheライセンスが確認できます）か、実績のある70BクラスのLlama 3.3 70Bが現実的です。ビートシートやアウトラインにはアクティブパラメータが少なく生成が速いQwen4-35B-A3Bも選択肢です。ダイアログパスやFountain形式の出力は、ご自身のシーンで2つのモデルを比べて、キャラクターのレジスターやフォーマットに合う方を
+- 成熟したコンテンツ（暴力、暗い心理、道徳的に複雑なキャラクター）を生成する必要がある脚本家にとって、ローカルモデルはモデルとその拒否の挙動を自分で制御できる点が利点です——ホスト型モデルの中にはドラマチックな脚本に現れる内容を拒否したり和らげたりするものがあり、ホスト型の方針は時間とともに変わります。Hermes 4.3 36Bのような拒否の少ないローカルモデルは組み込みの拒否が少ないものの、生成・公開する内容の責任は自分にあります。フォーマットの一貫性は主にシステムプロンプトの指示で決まり、どちらでも機能します。選択は主にコンテンツの制御、プライバシー、コストの問題です。PromptQuor
+- 一般消費者向けハードウェアでは使えません。Kimi K3は約100万トークンのコンテキストを掲げていますが、総パラメータ2.8兆（アクティブ1,040億）のMixture-of-Expertsモデルです。4ビットでも重みだけで約1.4TB（PromptQuorumの推定）となり、マルチGPUサーバーが必要です。完全にローカルで書くなら、27B〜70Bの密モデルとセッションドキュメント技術で小説の長さに対応できます。PromptQuorumはKimi K3を試していません。
+- モデルカードによると、Qwen4-35B-A3Bはネイティブで1,048,576トークン、Qwen3.8-27Bはネイティブで262,144トークン（最大1,000,000まで拡張可能）のコンテキストを掲げています。長いコンテキストには重みに加えてKVキャッシュ用のメモリが必要で、100万トークンの実行には一般的な消費者向け環境よりはるかに多くのメモリが要ります。PromptQuorumは必要量を測定していません。この記事のセッションドキュメント技術は、100万トークンに頼らず一貫した長編を出力するためのものです。
+- 完全にローカルなモデル（自分のハードウェア上のOllamaなど、クラウドAPIなし）では、プロンプトはクラウド事業者に送信されません。ただし個人情報保護法の適用がなくなるわけではありません。実在する人物の情報をプロンプトに含める場合は、利用目的や安全管理の原則が関係する可能性があります。架空の人物だけを扱う場合は事情が異なります。一般的な情報であり、法的助言ではありません。
+- 法律は、文章を人が書いたかモデルが生成したかに関係なく適用されます。刑法175条のわいせつ物頒布等の罪は文章にも適用され得ます（最高裁のチャタレー事件判決は小説の翻訳をめぐるものでした）。未成年者を扱う内容には他の法律や各サービスの規約も関わります。ローカル実行でも責任は変わりません。公開前に専門家へ相談してください。これは法的助言ではありません。
+- ローカルLLMに小説の続きを書かせるプロンプトは？
+- 章全体を一度に頼まず、ビートシートをもとにシーンに分けて指示します。例：「セッションドキュメントに従ってください。第5章・シーン2。視点：[名前]。このシーンで起きること：[1文]。最後は[情景または感情]で締める。約800字。要約せず本文だけを書いてください。」書けたら章サマリーに2文追記し、次のシーンを指示します。日本語で書く場合は、出力言語を日本語と明記してください。
+- LM Studioで小説を書くにはどう使いますか？
+- LM Studioをインストールし、Discoverタブでモデルをダウンロードして、Chatタブで読み込みます。セッションドキュメントと執筆の指示をシステムプロンプトに入れ、設定とまとめてPresetとして保存します。My Models（歯車アイコン）で、セッションドキュメントとシーンが収まるコンテキスト長（目安として8,192トークン以上）を設定してください。1チャットにつき1シーンを依頼し、次のシーンは新しいチャットで始めます。
+- [Continue.dev vs Cline vs Aider：ベストローカルコーディングアシスタント](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local) — ローカルモデルで文章の下書きにも使えるコード用エディタ拡張の比較。なおContinueのリポジトリは保守を終了しています。
+- 模型起点（来自模型卡的规格）：Qwen3.8-27B、Gemma 4 31B、Llama 3.3 70B；PromptQuorum未针对小说写作对它们做过评测。
+- 上下文窗口规划规则：模型标称128K–1M token；每次生成按约32K规划，因为长上下文的质量并不稳定。
+- Hermes 4.3 36B等低拒答微调模型可用同一工作流写成熟小说；请查看各模型的许可证。
+- **上下文窗口规划规则：标称128K–1M token，规划约32K。** 模型对长输入中间部分的利用可靠性较低（"Lost in the Middle"），因此每次生成按约32K token（约24,000字）规划，并使用会话文档技术而非整部手稿。
+- **选一个自己能运行的模型，并用自己的一个场景来测试。** 27B–31B级稠密模型（Qwen3.8-27B、Gemma 4 31B）和Llama 3.3 70B是常见的起点；PromptQuorum未针对小说写作评测其中任何一个，公开的创意写作排行榜对模型的排名也互不一致。
+- **低拒答模型（Hermes 4.3 36B）无需更改设置即可融入工作流。** 对于成熟小说，只需切换Ollama模型；会话文档和场景生成技术完全相同。请按自己的用途查看各模型的许可证。
+- **模型起点（来自模型卡）：** Qwen3.8-27B（稠密，Apache-2.0，262,144 token上下文）、Gemma 4 31B（稠密，Apache-2.0，256K上下文）、Llama 3.3 70B（稠密，128K上下文，Llama 3.3 Community License）。
+- **上下文窗口规划上限：** 每次生成约32K token（约24,000字）；模型标称128K–1M token，这是上限，而非质量保证。
+- **与Ollama配合的写作工具：** Scrivener（粘贴输出；无公开文档的插件API）、Obsidian（通过本地插件或脚本）、VS Code（通过Cline或直接API调用）、纯终端。
+- **低拒答选项：** 成熟小说用Hermes 4.3 36B（基于Seed-OSS-36B）；相同工作流，相同会话文档技术。
+- 上下文规划：工作上限32K token（约24,000字），开源模型标称128K–1M token。
+- **即使模型标称大得多的窗口，每次生成也应按约32K token规划。** 这是PromptQuorum的保守规划规则，而非实测上限：长上下文研究（Liu等，"Lost in the Middle"）发现，模型对长输入开头和结尾信息的利用比对中间信息更可靠，并且随着输入变长质量可能下降。较新的模型标称更大的窗口——Qwen3.8-27B原生标称262,144 token，Gemma 4 31B标称256K——因此应自己测试所用模型。对小说而言，粘贴目前的手稿并要求下一章仍是最不可靠的做法，而且长上下文还会占用更多内存，因为KV缓存会随之增长。\n\nMoonshot AI的Kimi K3标称约
+- **Ollama在本地主机上暴露一个OpenAI兼容API，越来越多的面向作者的工具生态系统与之连接。** 以下是常见的连接方式。
+- Cline扩展→Ollama（Continue扩展已停止维护）
+- [localprose.com](https://www.localprose.com/en)
+- 希望在一个应用里管理结构、人物并使用本地AI的作者
+- [novelmage.com](https://novelmage.com/)
+- 付费桌面应用；可连接Ollama和LM Studio
+- 一个便于上手的简单集成：Obsidian＋指向Ollama的Copilot插件。会话文档在Obsidian笔记中，手稿章节在同一个Vault中，无需切换上下文即可在同一应用中直接生成。详见[Obsidian＋本地LLM插件](/zh/power-local-llm/local-llm-with-obsidian-2026)深度指南。
+- **长篇写作与短篇小说的模型要求不同。** 上下文遵循性、跨长会话的指令跟随一致性，以及跨多次生成调用维持声音的能力，是决策相关因素。下面各行是取自各模型卡的起点；PromptQuorum未针对小说写作评测这些模型，公开的创意写作排行榜对模型的排名也互不一致，因此请用自己的一个场景测试两个候选模型。Command A+（总参数2,180亿，激活250亿，Apache 2.0）和Mistral Large 4（总参数1万亿，Mistral Ecosystem Open-Weight许可）等服务器级开源模型超出了消费级硬件的范围。关于所有使用场景的更广泛模型概览，参见[本地LLM最佳选择2026]
+- Qwen3.8-27B或Llama 3.3 70B
+- 基于Seed-OSS-36B；Nous Research称其对齐总体中立、拒答率较低；Apache-2.0许可证；混合推理模式
+- **将完整手稿粘贴到上下文中。** 即使模型标称128K–1M的窗口，长输入的利用可靠性也较低，因此应按约32K token规划。改用会话文档技术——压缩的角色卡和章节摘要。
+- [Qwen3.8-27B模型卡](https://huggingface.co/Qwen/Qwen3.8-27B)和[Qwen4-35B-A3B模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B) — 参数、原生上下文（262,144与1,048,576 token）、Apache-2.0
+- [Gemma 4 31B模型卡](https://huggingface.co/google/gemma-4-31B-it) — 稠密31B、256K上下文、Apache 2.0
+- [Hermes 4.3 36B模型卡](https://huggingface.co/NousResearch/Hermes-4.3-36B) — 基于Seed-OSS-36B、混合推理、"broadly neutral alignment"
+- [Kimi K3模型卡](https://huggingface.co/moonshotai/Kimi-K3) — 总参数2.8万亿、激活1040亿、约100万上下文、Kimi K3 License
+- [Command A+文档](https://docs.cohere.com/docs/command-a-plus)和[Mistral Large 4发布公告](https://mistral.ai/news/mistral-large-4-oss/) — 服务器级模型的参数量与许可
+- [Scrivener发布说明](https://www.literatureandlatte.com/scrivener/release-notes) — 3.4.0至3.5.2（2025年12月）：没有插件或API条目；"Scrivener itself contains no AI"
+- [LM Studio文档](https://lmstudio.ai/docs/app/basics)与[预设](https://lmstudio.ai/docs/app/presets) — 加载模型、系统提示预设
+- [LocalProse](https://www.localprose.com/en)与[Novel Mage](https://novelmage.com/) — 两款专用写作应用的厂商页面
+- [Continue代码仓库](https://github.com/continuedev/continue) — 注明已不再积极维护
+- 模型标称128K至1M token，但PromptQuorum建议每次生成按约32K token（约24,000字）规划，因为长上下文研究表明模型对长输入中间部分的利用可靠性较低。这是保守的规划规则，而非对每个模型实测的上限，因此请测试你自己的模型。会话文档技术把工作上下文控制在4,000–6,000 token以内，因此每次生成调用都远低于这一范围。
+- 对于需要生成成熟内容（暴力、阴暗心理、道德复杂的角色）的编剧，本地模型让你可以控制模型及其拒答行为——一些托管模型会拒绝或淡化戏剧剧本中常出现的内容，而且托管服务的政策会随时间变化。Hermes 4.3 36B这类低拒答本地模型内置的拒答较少，但你仍需对自己生成和发布的内容负责。格式一致性主要取决于系统提示词中的指令，两者都适用。选择主要取决于内容控制、隐私和成本；PromptQuorum没有针对剧本写作比较托管模型与本地模型的输出质量。
+- 消费级硬件不行。Kimi K3标称约100万token上下文，但它是总参数2.8万亿、激活1040亿的混合专家模型。4位量化下仅权重就约1.4 TB（PromptQuorum估算），需要多GPU服务器。要完全本地写作，27B到70B的稠密模型加会话文档技术即可胜任长篇。PromptQuorum没有测试过Kimi K3。
+- 据模型卡，Qwen4-35B-A3B标称原生1,048,576 token上下文，Qwen3.8-27B标称原生262,144 token、最高可扩展到1,000,000。长上下文除权重外还需要KV缓存内存，因此运行百万token所需内存远超典型消费级配置；PromptQuorum没有测量具体需求。本文的会话文档技术正是为此设计：无需百万token窗口也能获得一致的长篇输出。
+- 对于完全本地的模型（在自己硬件上运行Ollama，无云端API），提示内容不会发送给云服务商。但这并不意味着个人信息保护法不适用：如果提示词包含真实人物的信息，最小必要、目的限制等原则可能适用。纯虚构人物是另一种情况。本内容为一般性信息，不构成法律建议。
+- 法律对文字内容同样适用，无论由人还是模型生成。《刑法》第363条和第364条涉及制作、复制、出版、贩卖、传播淫秽物品，涉及未成年人的内容受到严格禁止，网络发布还受相关网络内容规定约束。本地运行并不改变这些责任。发布敏感内容前请咨询律师；本内容不构成法律建议。
+- 常见起点是：24 GB显卡用Qwen3.8-27B或Gemma 4 31B；如果有约40 GB以上内存运行4位版本（估算），可用Llama 3.3 70B。成熟题材可考虑低拒答的Hermes 4.3 36B。PromptQuorum没有针对小说做过评测，建议在Ollama或LM Studio里用两个模型生成同一场景，保留语气更合适的那个。Gemma 4的模型卡称其在140多种语言上预训练，写中文时值得注意。
+- 安装LM Studio，在Discover标签页下载模型，在Chat标签页加载。把会话文档和写作要求放进系统提示，并保存为Preset（系统提示与参数的组合）。在My Models（齿轮图标）里把上下文长度设得足够容纳会话文档和场景，例如8,192 token或更高。每个对话只让它写一个场景，下一个场景新开对话。
+- [Continue.dev vs Cline vs Aider：最佳本地编程助手](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 这些代码编辑器扩展也可配合本地模型起草文字；注意Continue代码仓库已停止维护。
+- Modelos de partida (dados dos cartões de modelo): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B; a PromptQuorum não os avaliou para ficção.
+- Regra de planejamento da janela de contexto: os modelos anunciam 128K–1M tokens; planeje cerca de 32K por geração, porque a qualidade em contextos longos é irregular.
+- Fine-tunes com poucas recusas, como o Hermes 4.3 36B, usam o mesmo fluxo para ficção madura; confira a licença de cada modelo.
+- **Regra de planejamento da janela de contexto: 128K–1M tokens anunciados, cerca de 32K planejados.** Os modelos usam com menos confiabilidade o meio de entradas longas ("Lost in the Middle"); planeje cerca de 32K tokens por geração.
+- **Escolha um modelo que você consiga executar e teste-o com uma cena sua.** Modelos densos da classe 27B–31B (Qwen3.8-27B, Gemma 4 31B) e o Llama 3.3 70B são pontos de partida comuns; a PromptQuorum não avaliou nenhum deles para ficção, e os rankings públicos de escrita criativa classificam os model
+- **Os modelos com poucas recusas (Hermes 4.3 36B) se encaixam nesse fluxo de trabalho sem mudanças de configuração.** Para ficção madura, troque o modelo do Ollama; as técnicas de documento de sessão e geração de cenas são idênticas. Confira a licença de cada modelo para o seu uso.
+- **Modelos de partida (conforme os cartões de modelo):** Qwen3.8-27B (denso, Apache-2.0, contexto de 262.144 tokens), Gemma 4 31B (denso, Apache-2.0, contexto de 256K), Llama 3.3 70B (denso, contexto de 128K, Llama 3.3 Community License).
+- **Limite de planejamento da janela de contexto:** ~32K tokens (~24.000 palavras) por geração; os modelos anunciam 128K–1M tokens, que é um teto, não uma garantia de qualidade.
+- **Ferramentas de escrita que funcionam com o Ollama:** Scrivener (cole a saída; sem API de plugins documentada), Obsidian (por meio de plugin local ou scripts), VS Code (por meio do Cline ou chamadas de API diretas), terminal puro.
+- **Opção com poucas recusas:** Hermes 4.3 36B (base Seed-OSS-36B) para ficção madura; mesmo fluxo de trabalho, mesma técnica de documento de sessão.
+- Planejamento de contexto: limite de trabalho de 32K tokens (~24.000 palavras) contra os 128K–1M anunciados.
+- **Planeje cerca de 32K tokens por geração, mesmo quando um modelo anuncia muito mais.** Essa é uma regra de planejamento prudente da PromptQuorum, não um limite medido: pesquisas sobre contextos longos (Liu et al., "Lost in the Middle") constataram que os modelos usam com mais confiabilidade as info
+- **O Ollama expõe uma API compatível com OpenAI em localhost à qual se conecta um ecossistema crescente de ferramentas voltadas para escritores.** Estas são formas comuns de conectá-las.
+- Extensão Extensão Cline → Ollama (a extensão Continue não é mais mantida)
+- [localprose.com](https://www.localprose.com/en)
+- App dedicado com IA local integrada (recursos de IA na licença Pro paga)
+- Quem quer estrutura, personagens e IA local em um só app
+- [novelmage.com](https://novelmage.com/)
+- App de desktop pago; conecta ao Ollama e ao LM Studio
+- Romancistas que querem rastrear personagens e lugares com modelo local
+- Uma integração simples para começar é Obsidian + o plugin Copilot apontando para o Ollama. O seu documento de sessão vive em uma nota do Obsidian, os capítulos do seu manuscrito vivem no mesmo vault e você gera diretamente no mesmo app sem trocar de contexto. O plugin Copilot passa o texto seleciona
+- **A redação de formato longo tem requisitos de modelo diferentes dos da ficção de formato curto.** A aderência ao contexto, a consistência no seguimento de instruções ao longo de sessões extensas e a capacidade de manter a voz em múltiplas chamadas de geração são os fatores decisivos. As linhas abai
+- Qwen3.8-27B ou Gemma 4 31B
+- Qwen3.8-27B ou Llama 3.3 70B
+- Base Seed-OSS-36B; a Nous Research descreve um alinhamento em geral neutro e menos recusas; Apache-2.0; modo de raciocínio híbrido
+- **Colar o manuscrito completo no contexto.** Mesmo quando um modelo anuncia uma janela de 128K–1M, entradas longas são usadas com menos confiabilidade, então planeje cerca de 32K tokens. Use a técnica do documento de sessão — fichas de personagens e resumos de capítulos comprimidos.
+- [Cartão de modelo Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) e [cartão de modelo Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — parâmetros, contexto nativo (262.144 e 1.048.576 tokens), Apache-2.0
+- [Cartão de modelo Gemma 4 31B](https://huggingface.co/google/gemma-4-31B-it) — 31B denso, contexto de 256K, Apache 2.0
+- [Cartão de modelo Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B) — base Seed-OSS-36B, raciocínio híbrido, "broadly neutral alignment"
+- [Cartão de modelo Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) — 2,8 trilhões de parâmetros totais, 104 bilhões ativos, cerca de 1M de contexto, Kimi K3 License
+- [Documentação do Command A+](https://docs.cohere.com/docs/command-a-plus) e [anúncio do Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — parâmetros e licenças dos modelos de servidor
+- [Documentação do LM Studio](https://lmstudio.ai/docs/app/basics) e [presets](https://lmstudio.ai/docs/app/presets) — carregamento de modelos e presets de prompt de sistema
+- [LocalProse](https://www.localprose.com/en) e [Novel Mage](https://novelmage.com/) — páginas dos fabricantes de dois aplicativos de escrita
+- [Repositório do Continue](https://github.com/continuedev/continue) — informa que não é mais mantido ativamente
+- Os modelos anunciam de 128K a 1M tokens, mas a PromptQuorum recomenda planejar cerca de 32K tokens (~24.000 palavras) por geração, porque pesquisas sobre contextos longos mostram que os modelos usam com menos confiabilidade o meio de entradas longas. É uma regra de planejamento prudente, não um limi
+- Para roteiristas que precisam gerar conteúdo maduro (violência, psicologia sombria, personagens moralmente complexos), um modelo local dá controle sobre o modelo e seu comportamento de recusa — alguns modelos hospedados recusam ou suavizam conteúdo que aparece em roteiros dramáticos, e as políticas 
+- Abordagem de três passos: (1) Adicione o registro de fala do personagem ao documento de sessão ("formal, evita contrações, começa as frases com qualificações como \'Parece-me que...\'"). (2) Gere 3–5 linhas de diálogo de amostra desse personagem em um contexto neutro como passo de calibração no iníc
+- Posso rodar o Kimi K3 localmente para redigir romances?
+- Não em hardware de consumo. O Kimi K3 anuncia cerca de 1M de tokens de contexto, mas é um modelo mixture-of-experts com 2,8 trilhões de parâmetros (104 bilhões ativos). Em 4 bits, só os pesos teriam cerca de 1,4 TB (estimativa do PromptQuorum), o que exige um servidor com várias GPUs. Para trabalhar
+- O Qwen4-35B-A3B anuncia contexto nativo de 1.048.576 tokens e o Qwen3.8-27B, 262.144 nativos, extensíveis até 1.000.000 (segundo os cartões de modelo). Um contexto longo precisa de memória para o cache KV além dos pesos, então rodar um milhão de tokens exige muito mais memória que uma configuração d
+- Quais LLMs locais servem para escrever romances?
+- Pontos de partida comuns: Qwen3.8-27B ou Gemma 4 31B para uma GPU de 24 GB, e Llama 3.3 70B se houver cerca de 40 GB ou mais para uma versão em 4 bits (estimativa). O Hermes 4.3 36B é uma opção com poucas recusas para ficção madura. O PromptQuorum não avaliou nenhum deles para ficção: gere a mesma c
+- Qual prompt faz um LLM local escrever o próximo capítulo?
+- Não peça o capítulo inteiro de uma vez. Divida-o em cenas com base no beat sheet e peça cada uma: “Siga o documento de sessão. Capítulo 5, cena 2. POV: [nome]. A cena precisa: [uma frase]. Termine com: [imagem ou sensação]. Cerca de 400 palavras. Sem resumo, só a cena.” Depois acrescente duas frases
+- Como usar o LM Studio para escrever romances?
+- Instale o LM Studio, baixe um modelo na aba Discover e carregue-o na aba Chat. Coloque o documento de sessão e as instruções no prompt de sistema e salve como Preset, que reúne prompt de sistema e ajustes. Em My Models (ícone de engrenagem), defina um comprimento de contexto suficiente para o docume
+- A lei de privacidade se aplica quando escrevo com um LLM local?
+- Rodar o modelo localmente significa que seus prompts não são enviados a um provedor de nuvem, mas não desliga a proteção de dados. Se houver dados de pessoas reais nos prompts, a LGPD ou outra lei local pode se aplicar. Personagens totalmente inventados são outro caso. Isto é informação geral, não a
+- Que limites legais valem para ficção sexual ou violenta escrita com um LLM local?
+- A lei vale para o texto, escrito por uma pessoa ou por um modelo. Conteúdo envolvendo menores, obscenidade e violência são tratados de forma diferente em cada país, sobretudo na publicação ou no compartilhamento. Rodar o modelo localmente não muda isso. Verifique a lei onde você mora e publica; não 
+- [Continue.dev vs Cline vs Aider: melhor assistente de código local](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local) — extensões de editor para código que também podem redigir prosa com um modelo local; o repositório do Continue não é mais mantido.
+- نماذج للبدء (مواصفات من بطاقات النماذج): Qwen3.8-27B وGemma 4 31B وLlama 3.3 70B؛ لم تقيّمها PromptQuorum للخيال.
+- قاعدة تخطيط نافذة السياق: تعلن النماذج عن 128K–1M رمزاً؛ خطِّط لنحو 32K في كل عملية توليد لأن جودة السياقات الطويلة غير متسقة.
+- النماذج المضبوطة بقليل من الرفض مثل Hermes 4.3 36B تعمل بسير العمل نفسه للخيال الناضج؛ تحقق من ترخيص كل نموذج.
+- **قاعدة تخطيط نافذة السياق: 128K–1M رمزاً معلنة، ونحو 32K مخطَّطة.** تستخدم النماذج منتصف المدخلات الطويلة بموثوقية أقل ("Lost in the Middle")؛ خطِّط لنحو 32K رمز (~24,000 كلمة) في كل عملية توليد واستخدم تقنية وثيقة الجلسة بدلاً من المخطوطة كاملة.
+- **اختر نموذجاً يمكنك تشغيله ثم جرِّبه على مشهد من كتابتك.** النماذج الكثيفة من فئة 27B–31B (Qwen3.8-27B وGemma 4 31B) وLlama 3.3 70B نقاط انطلاق شائعة؛ لم تقيّم PromptQuorum أياً منها للخيال، وتصنّف لوحات الصدارة العامة للكتابة الإبداعية النماذج بشكل مختلف.
+- **النماذج المضبوطة بقليل من الرفض (Hermes 4.3 36B) تندمج في سير العمل هذا بدون تغييرات في الإعداد.** للخيال الناضج، غيِّر نموذج Ollama؛ تقنيات وثيقة الجلسة وتوليد المشاهد متطابقة. تحقق من ترخيص كل نموذج لاستخدامك.
+- **نماذج للبدء (من بطاقات النماذج):** Qwen3.8-27B (كثيف، Apache-2.0، سياق 262,144 رمز)، Gemma 4 31B (كثيف، Apache-2.0، سياق 256K)، Llama 3.3 70B (كثيف، سياق 128K، Llama 3.3 Community License).
+- **حد تخطيط نافذة السياق:** ~32K رمز (~24,000 كلمة) في كل عملية توليد؛ تعلن النماذج عن 128K–1M رمزاً، وهذا سقف وليس ضماناً للجودة.
+- **أدوات الكتابة التي تعمل مع Ollama:** Scrivener (الصق الناتج؛ بلا API موثّقة للإضافات)، Obsidian (عبر إضافة محلية أو سكريبتات)، VS Code (عبر Cline أو استدعاءات API مباشرة)، الطرفية الخالصة.
+- **خيار قليل الرفض:** Hermes 4.3 36B (أساس Seed-OSS-36B) للخيال الناضج؛ نفس سير العمل، نفس تقنية وثيقة الجلسة.
+- تخطيط السياق: حد عمل بـ32K رمز (~24,000 كلمة) مقابل 128K–1M رمز تعلنها النماذج المفتوحة.
+- **خطِّط لنحو 32K رمز في كل عملية توليد، حتى عندما يعلن النموذج عن أكثر من ذلك بكثير.** هذه قاعدة تخطيط حذرة من PromptQuorum وليست حداً مقيساً: وجدت أبحاث السياقات الطويلة (Liu وآخرون، "Lost in the Middle") أن النماذج تستخدم المعلومات في بداية المدخل الطويل ونهايته بموثوقية أكبر من المعلومات في منتصف
+- إضافة إضافة Cline ← Ollama (إضافة Continue لم تعد تُصان)
+- [localprose.com](https://www.localprose.com/en)
+- تطبيق متخصص بذكاء اصطناعي محلي مدمج (ميزات الذكاء الاصطناعي في ترخيص Pro المدفوع)
+- من يريد البنية والشخصيات والمساعدة المحلية في تطبيق واحد
+- [novelmage.com](https://novelmage.com/)
+- تطبيق سطح مكتب مدفوع؛ يتصل بـ Ollama وLM Studio
+- الروائيون الذين يتتبعون الشخصيات والأماكن بنموذج محلي
+- من طرق التكامل البسيطة للبدء Obsidian + إضافة Copilot موجَّهة لـ Ollama. وثيقة جلستك تعيش في ملاحظة Obsidian، وفصول مخطوطتك تعيش في نفس المستودع، وتولِّد مباشرة في نفس التطبيق دون تبديل السياق. انظر [Obsidian + إضافات النموذج اللغوي المحلي](/ar/power-local-llm/local-llm-with-obsidian-2026) للدليل ال
+- **للكتابة الطويلة متطلبات نماذج مختلفة عن الخيال القصير.** الالتزام بالسياق والاتساق في اتباع التعليمات عبر جلسات ممتدة والقدرة على الحفاظ على الصوت عبر استدعاءات توليد متعددة هي العوامل الحاسمة. الصفوف أدناه نقاط انطلاق مأخوذة من بطاقة كل نموذج؛ لم تقيّم PromptQuorum هذه النماذج للخيال، وتصنّف لوحا
+- Qwen3.8-27B أو Gemma 4 31B
+- Qwen3.8-27B أو Llama 3.3 70B
+- أساس Seed-OSS-36B؛ تصف Nous Research توافقاً محايداً بوجه عام ونسب رفض أقل؛ Apache-2.0؛ وضع استدلال هجين
+- **لصق المخطوطة الكاملة في السياق.** حتى عندما يعلن النموذج عن نافذة 128K–1M، تُستخدم المدخلات الطويلة بموثوقية أقل، لذا خطِّط لنحو 32K رمز. استخدم تقنية وثيقة الجلسة — بطاقات شخصيات وملخصات فصول مضغوطة.
+- [بطاقة نموذج Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) و[بطاقة نموذج Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — المعاملات والسياق الأصلي (262,144 و1,048,576 رمز)، Apache-2.0
+- [بطاقة نموذج Gemma 4 31B](https://huggingface.co/google/gemma-4-31B-it) — نموذج كثيف بحجم 31B، وسياق 256K، وApache 2.0
+- [بطاقة نموذج Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B) — أساس Seed-OSS-36B، واستدلال هجين، و"broadly neutral alignment"
+- [بطاقة نموذج Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) — إجمالي 2.8 تريليون معامل و104 مليارات نشطة، سياق نحو مليون رمز، Kimi K3 License
+- [توثيق Command A+](https://docs.cohere.com/docs/command-a-plus) و[إعلان Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — أعداد المعاملات وتراخيص نماذج الخوادم
+- [ملاحظات إصدار Scrivener](https://www.literatureandlatte.com/scrivener/release-notes) — الإصدارات من 3.4.0 إلى 3.5.2 (ديسمبر 2025): لا إدخالات للإضافات أو API؛ "Scrivener itself contains no AI"
+- [توثيق LM Studio](https://lmstudio.ai/docs/app/basics) و[الإعدادات المسبقة](https://lmstudio.ai/docs/app/presets) — تحميل النماذج وإعدادات موجّه النظام
+- [LocalProse](https://www.localprose.com/en) و[Novel Mage](https://novelmage.com/) — صفحتا الشركتين لتطبيقَي كتابة متخصصَين
+- [مستودع Continue](https://github.com/continuedev/continue) — يذكر أنه لم يعد يُصان بنشاط
+- تعلن النماذج عن 128K إلى 1M رمز، لكن PromptQuorum توصي بالتخطيط لنحو 32K رمز (~24,000 كلمة) في كل عملية توليد، لأن أبحاث السياقات الطويلة تُظهر أن النماذج تستخدم منتصف المدخلات الطويلة بموثوقية أقل. هذه قاعدة تخطيط حذرة وليست حداً مقيساً لكل نموذج، لذا اختبر نموذجك. تُبقي تقنية وثيقة الجلسة سياق الع
+- بالنسبة لكتّاب السيناريو الذين يحتاجون إلى توليد محتوى ناضج (عنف، علم نفس مظلم، شخصيات معقدة أخلاقياً)، يمنحك النموذج المحلي تحكماً في النموذج وسلوك الرفض لديه — فبعض النماذج المستضافة ترفض أو تخفف محتوى يظهر في السيناريوهات الدرامية، وتتغير سياسات الخدمات المستضافة بمرور الوقت. والنموذج المحلي قليل
+- نهج ثلاثي الخطوات: (1) أضف سجل كلام الشخصية إلى وثيقة الجلسة. (2) ولِّد 3–5 أسطر حوار مثالية لهذه الشخصية في سياق محايد كخطوة معايرة في بداية الجلسة. (3) استخدم تلك الأسطر كمثال في أمر الحوار: "اكتب الحوار بنفس السجل الموجود في هذه الأمثلة: [الصق الأمثلة]." تساعد خطوة المعايرة على إبقاء صوت الشخصية 
+- هل يمكنني تشغيل Kimi K3 محلياً لصياغة الروايات؟
+- ليس على أجهزة المستهلكين. يعلن Kimi K3 عن سياق بنحو مليون رمز، لكنه نموذج mixture-of-experts بإجمالي 2.8 تريليون معامل (104 مليارات نشطة). عند 4 بت ستبلغ الأوزان وحدها نحو 1.4 TB (تقدير PromptQuorum)، فيحتاج إلى خادم بعدة وحدات GPU. للعمل محلياً بالكامل يكفي نموذج كثيف بحجم 27B–70B مع تقنية وثيقة ال
+- يعلن Qwen4-35B-A3B عن سياق أصلي بحجم 1,048,576 رمز، ويعلن Qwen3.8-27B عن 262,144 رمز أصلياً قابلة للتمديد حتى 1,000,000 (بحسب بطاقتي النموذجين). يحتاج السياق الطويل إلى ذاكرة KV فوق الأوزان، لذا يتطلب تشغيل مليون رمز ذاكرة أكبر بكثير من إعداد المستهلك المعتاد؛ ولم تقِس PromptQuorum هذا المتطلب. وقد 
+- ما نماذج LLM المحلية المناسبة لكتابة الروايات؟
+- نقاط البداية الشائعة: Qwen3.8-27B أو Gemma 4 31B لبطاقة بذاكرة 24 GB، وLlama 3.3 70B إذا توفرت نحو 40 GB أو أكثر لنسخة 4 بت (تقدير). ويُعد Hermes 4.3 36B خياراً قليل الرفض للخيال الناضج. لم تقيّم PromptQuorum أياً منها للخيال، لذا ولِّد المشهد نفسه بنموذجين في Ollama أو LM Studio واحتفظ بالأنسب صوتا
+- ما الموجّه الذي يجعل نموذجاً محلياً يكتب الفصل التالي؟
+- لا تطلب الفصل كله دفعة واحدة. قسّمه إلى مشاهد من ورقة الإيقاعات واطلب كل مشهد: «اتبع وثيقة الجلسة. الفصل 5، المشهد 2. وجهة النظر: [الاسم]. يجب أن يحقق المشهد: [جملة واحدة]. انتهِ بـ: [صورة أو شعور]. نحو 400 كلمة. بلا تلخيص، المشهد فقط». ثم أضف جملتين إلى ملخص الفصل واطلب المشهد التالي.
+- كيف أستخدم LM Studio لكتابة الروايات؟
+- ثبّت LM Studio ونزّل نموذجاً من تبويب Discover وحمّله في تبويب Chat. ضع وثيقة الجلسة وتعليمات الكتابة في موجّه النظام واحفظها كـ Preset يجمع موجّه النظام وإعداداته. من My Models (أيقونة الترس) اضبط طول سياق يتسع للوثيقة والمشهد، مثلاً 8,192 رمزاً أو أكثر. اطلب مشهداً واحداً في كل محادثة ثم ابدأ محاد
+- هل ينطبق قانون الخصوصية عند الكتابة بنموذج محلي؟
+- تشغيل النموذج محلياً يعني أن موجّهاتك لا تُرسل إلى مزود سحابي، لكنه لا يلغي حماية البيانات. إذا تضمنت الموجّهات بيانات أشخاص حقيقيين فقد تنطبق أنظمة مثل نظام حماية البيانات الشخصية (PDPL) أو GDPR. والشخصيات المختلقة تماماً حالة مختلفة. هذه معلومات عامة وليست استشارة قانونية.
+- ما الحدود القانونية للخيال الجنسي أو العنيف المكتوب بنموذج محلي؟
+- يسري القانون على النص سواء كتبه إنسان أو نموذج. ويختلف تنظيم المحتوى المتعلق بالقاصرين والمواد الفاحشة والعنف من بلد إلى آخر، خاصة عند النشر أو المشاركة، وكثير من الدول العربية يشدد القيود. تشغيل النموذج محلياً لا يغيّر ذلك. راجع قانون بلدك قبل النشر؛ هذه ليست استشارة قانونية.
+- [Continue.dev مقابل Cline مقابل Aider: أفضل مساعد كود محلي](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local) — إضافات محررات للكود يمكن استخدامها أيضاً لصياغة النثر بنموذج محلي؛ ومستودع Continue لم يعد يُصان.
+- 모델 출발점(모델 카드의 사양): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B. PromptQuorum은 소설용으로 평가하지 않았습니다.
+- 컨텍스트 윈도 계획 기준: 모델은 128K–1M 토큰을 내세우지만 긴 컨텍스트의 품질은 고르지 않으므로 1회 생성당 약 32K로 계획하십시오.
+- Hermes 4.3 36B 같은 거부가 적은 fine-tune도 같은 워크플로로 성숙한 소설에 쓸 수 있습니다. 모델별 라이선스를 확인하십시오.
+- **컨텍스트 윈도 계획 기준: 명목상 128K–1M 토큰, 계획은 약 32K.** 모델은 긴 입력의 중간을 덜 안정적으로 활용하므로("Lost in the Middle") 1회 생성당 약 32K 토큰(약 24,000 단어)으로 계획하고, 전체 원고 대신 세션 문서 기법을 사용하십시오.
+- **실행할 수 있는 모델을 고르고, 본인의 장면으로 시험해 보십시오.** 27B–31B급 dense 모델(Qwen3.8-27B, Gemma 4 31B)과 Llama 3.3 70B가 흔한 출발점입니다. PromptQuorum은 이 중 어느 것도 소설용으로 평가하지 않았으며, 공개된 창작 글쓰기 리더보드도 모델 순위가 서로 다릅니다.
+- **거부가 적은 모델(Hermes 4.3 36B)은 설정 변경 없이 이 워크플로에 적합합니다.** 성숙한 소설을 위해 Ollama 모델만 전환하면 되며, 세션 문서 및 장면 생성 기법은 동일합니다. 용도에 맞는지 모델별 라이선스를 확인하십시오.
+- **모델 출발점(모델 카드 기준):** Qwen3.8-27B(dense, Apache-2.0, 262,144 토큰 컨텍스트), Gemma 4 31B(dense, Apache-2.0, 256K 컨텍스트), Llama 3.3 70B(dense, 128K 컨텍스트, Llama 3.3 Community License).
+- **컨텍스트 윈도 계획 상한:** 1회 생성당 ~32K 토큰(~24,000 단어); 모델은 128K–1M 토큰을 내세우지만 이는 상한일 뿐 품질 보증이 아닙니다.
+- **Ollama와 함께 작동하는 집필 도구:** Scrivener (출력 붙여넣기; 문서화된 플러그인 API 없음), Obsidian (로컬 플러그인 또는 스크립트를 통해), VS Code (Cline 또는 직접 API 호출을 통해), 순수 터미널.
+- **거부가 적은 옵션:** 성숙한 소설을 위한 Hermes 4.3 36B(Seed-OSS-36B 기반); 동일한 워크플로, 동일한 세션 문서 기법.
+- 컨텍스트 계획: 작업 상한 32K 토큰(약 24,000단어), 오픈 모델은 128K–1M 토큰을 내세움.
+- **모델이 훨씬 큰 윈도를 내세우더라도 1회 생성당 약 32K 토큰으로 계획하십시오.** 이는 PromptQuorum의 보수적인 계획 규칙이며 측정된 한계가 아닙니다. 긴 컨텍스트 연구(Liu 외, "Lost in the Middle")에서는 모델이 긴 입력의 처음과 끝에 있는 정보를 중간에 있는 정보보다 더 안정적으로 활용하고, 입력이 길어질수록 품질이 떨어질 수 있다고 보고되어 있습니다. 새 모델은 훨씬 큰 윈도를 내세우므로 — Qwen3.8-27B는 네이티브 262,144 토큰, Gemma 4 31B는 256K — 사용하는 모
+- **Ollama는 로컬호스트에서 OpenAI 호환 API를 노출하며, 점점 더 많은 작가 지향 도구들이 이에 연결됩니다.** 다음은 흔히 쓰는 연결 방법입니다.
+- Cline 확장 → Ollama(Continue 확장은 유지보수 중단)
+- [localprose.com](https://www.localprose.com/en)
+- 로컬 AI가 내장된 전용 앱(AI 기능은 유료 Pro 라이선스)
+- 구조·인물 관리와 로컬 AI 도움을 한 앱에서 원하는 작가
+- [novelmage.com](https://novelmage.com/)
+- 유료 데스크톱 앱; Ollama와 LM Studio에 연결
+- 인물·장소를 추적하며 로컬 모델로 쓰려는 소설가
+- 시작하기에 간단한 통합은 Ollama를 가리키는 Obsidian + Copilot 플러그인입니다. 세션 문서는 Obsidian 노트에 있고, 원고 챕터는 동일한 vault에 있으며, 컨텍스트 전환 없이 동일한 앱에서 직접 생성합니다. Copilot 플러그인은 선택한 텍스트 또는 현재 노트를 Ollama에 전달하고 인라인으로 완성을 반환합니다. 상세 가이드는 [Obsidian + 로컬 LLM 플러그인](/ko/power-local-llm/local-llm-with-obsidian-2026)을 참조하십시오.
+- **장문 집필은 단편 소설과 다른 모델 요구 사항을 가집니다.** 컨텍스트 준수, 긴 세션에 걸친 일관된 지시 따르기, 여러 생성 호출에 걸쳐 목소리를 유지하는 능력이 결정적 요소입니다. 아래 행은 각 모델 카드에서 가져온 출발점이며, PromptQuorum은 이 모델들을 소설용으로 평가하지 않았습니다. 공개된 창작 글쓰기 리더보드도 모델 순위가 서로 다르므로, 본인의 장면으로 두 후보를 시험하십시오. Command A+(총 파라미터 2,180억 개, 활성 250억 개, Apache 2.0)와 Mistral Large 4(총 1조 
+- Qwen3.8-27B 또는 Gemma 4 31B
+- Qwen3.8-27B 또는 Llama 3.3 70B
+- Seed-OSS-36B 기반; Nous Research는 대체로 중립적인 정렬과 낮은 거부율이라고 설명; Apache-2.0; 하이브리드 추론 모드
+- **전체 원고를 컨텍스트에 붙여넣기.** 모델이 128K–1M 윈도를 내세우더라도 긴 입력은 덜 안정적으로 활용되므로 약 32K 토큰으로 계획하십시오. 세션 문서 기법 — 압축된 인물 카드와 챕터 요약 — 을 사용하십시오.
+- [Qwen3.8-27B 모델 카드](https://huggingface.co/Qwen/Qwen3.8-27B) 및 [Qwen4-35B-A3B 모델 카드](https://huggingface.co/Qwen/Qwen4-35B-A3B) — 파라미터, 네이티브 컨텍스트(262,144 및 1,048,576 토큰), Apache-2.0
+- [Gemma 4 31B 모델 카드](https://huggingface.co/google/gemma-4-31B-it) — dense 31B, 256K 컨텍스트, Apache 2.0
+- [Hermes 4.3 36B 모델 카드](https://huggingface.co/NousResearch/Hermes-4.3-36B) — Seed-OSS-36B 기반, 하이브리드 추론, "broadly neutral alignment"
+- [Kimi K3 모델 카드](https://huggingface.co/moonshotai/Kimi-K3) — 총 2.8조·활성 1,040억 파라미터, 약 100만 컨텍스트, Kimi K3 License
+- [Command A+ 문서](https://docs.cohere.com/docs/command-a-plus) 및 [Mistral Large 4 발표](https://mistral.ai/news/mistral-large-4-oss/) — 서버급 모델의 파라미터 수와 라이선스
+- [Scrivener 릴리스 노트](https://www.literatureandlatte.com/scrivener/release-notes) — 3.4.0~3.5.2(2025년 12월): 플러그인·API 항목 없음; "Scrivener itself contains no AI"
+- [LM Studio 문서](https://lmstudio.ai/docs/app/basics) 및 [프리셋](https://lmstudio.ai/docs/app/presets) — 모델 로드와 시스템 프롬프트 프리셋
+- [LocalProse](https://www.localprose.com/en) 및 [Novel Mage](https://novelmage.com/) — 전용 집필 앱 두 곳의 개발사 페이지
+- [Continue 저장소](https://github.com/continuedev/continue) — 더 이상 적극적으로 유지보수하지 않는다고 명시
+- 성숙한 콘텐츠(폭력, 어두운 심리, 도덕적으로 복잡한 인물)를 생성해야 하는 시나리오 작가에게 로컬 모델은 모델과 거부 동작을 직접 통제할 수 있다는 이점이 있습니다 — 일부 호스팅 모델은 드라마 시나리오에 나오는 내용을 거부하거나 완화하며, 호스팅 서비스의 정책은 시간이 지나며 바뀝니다. Hermes 4.3 36B 같은 거부가 적은 로컬 모델은 내장된 거부가 적지만, 생성하고 공개하는 콘텐츠에 대한 책임은 여전히 본인에게 있습니다. 형식 일관성은 주로 시스템 프롬프트의 지시에 달려 있으며 둘 다 작동합니다. 선택은 주로 콘텐츠 통
+- 세 단계 접근법: (1) 세션 문서에 인물의 말하기 방식을 추가하십시오 ("격식체, 축약형 피하기, \'제 생각에는...\'과 같은 수식어로 문장 시작"). (2) 세션 시작 시 보정 단계로서 중립적인 컨텍스트에서 이 인물의 샘플 대화 3–5 줄을 생성하십시오. (3) 대화 프롬프트에서 해당 샘플 줄을 예시로 사용하십시오: "이 예시들과 동일한 어조로 대화를 작성하라: [샘플 붙여넣기]." 보정 단계는 인물의 목소리를 일관되게 유지하는 데 도움이 됩니다.
+- 소설 집필에 Kimi K3를 로컬에서 실행할 수 있습니까?
+- 소비자용 하드웨어에서는 어렵습니다. Kimi K3는 약 100만 토큰 컨텍스트를 내세우지만 총 2.8조 파라미터(활성 1,040억)의 mixture-of-experts 모델입니다. 4비트에서도 가중치만 약 1.4TB(PromptQuorum 추정)라 다중 GPU 서버가 필요합니다. 완전 로컬 작업에는 27B~70B dense 모델과 세션 문서 기법으로 장편 분량을 다룰 수 있습니다. PromptQuorum은 Kimi K3를 테스트하지 않았습니다.
+- 모델 카드에 따르면 Qwen4-35B-A3B는 네이티브 1,048,576 토큰, Qwen3.8-27B는 네이티브 262,144 토큰(최대 1,000,000까지 확장)을 내세웁니다. 긴 컨텍스트는 가중치 외에 KV 캐시용 메모리가 필요하므로 100만 토큰 실행에는 일반 소비자 구성보다 훨씬 많은 메모리가 필요합니다. PromptQuorum은 필요량을 측정하지 않았습니다. 이 글의 세션 문서 기법은 100만 토큰 윈도 없이도 일관된 장문을 얻기 위한 방법입니다.
+- 소설 쓰기에 적합한 로컬 LLM은 무엇입니까?
+- 일반적인 출발점은 24GB GPU라면 Qwen3.8-27B 또는 Gemma 4 31B, 4비트 버전에 약 40GB 이상을 쓸 수 있다면(추정) Llama 3.3 70B입니다. 성숙한 소설에는 거부가 적은 Hermes 4.3 36B를 고려할 수 있습니다. PromptQuorum은 소설용으로 평가하지 않았으므로 Ollama나 LM Studio에서 같은 장면을 두 모델로 생성해 목소리가 맞는 쪽을 고르십시오. 한국어 모델은 [로컬 한국어 모델 안내](/ko/prompt-bites/best-korean-language-models-loca
+- 로컬 LLM에게 다음 챕터를 쓰게 하는 프롬프트는 무엇입니까?
+- 챕터 전체를 한 번에 요청하지 마십시오. 비트 시트를 바탕으로 장면을 나눠 각각 지시합니다. “세션 문서를 따르십시오. 5장 2장면. POV: [이름]. 이 장면에서 일어날 일: [한 문장]. [이미지 또는 감정]으로 끝내십시오. 약 800자. 요약 없이 장면만 쓰십시오.” 그다음 챕터 요약에 두 문장을 추가하고 다음 장면을 지시합니다.
+- LM Studio로 소설을 쓰려면 어떻게 합니까?
+- LM Studio를 설치하고 Discover 탭에서 모델을 내려받은 뒤 Chat 탭에서 불러옵니다. 세션 문서와 집필 지시를 시스템 프롬프트에 넣고 설정과 함께 Preset으로 저장합니다. My Models(톱니바퀴 아이콘)에서 세션 문서와 장면을 담을 컨텍스트 길이(예: 8,192 토큰 이상)를 설정합니다. 대화당 한 장면만 요청하고 다음 장면은 새 대화에서 시작합니다.
+- 로컬 LLM으로 글을 써도 개인정보 보호법이 적용됩니까?
+- 모델을 로컬에서 실행하면 프롬프트가 클라우드 업체로 전송되지 않지만 개인정보 보호 의무가 사라지는 것은 아닙니다. 프롬프트에 실존 인물의 정보가 있으면 개인정보 보호법(PIPA) 등이 적용될 수 있습니다. 완전히 창작된 인물은 다른 경우입니다. 일반 정보이며 법률 자문이 아닙니다.
+- 로컬 LLM으로 쓴 성적·폭력적 소설에는 어떤 법적 제한이 있습니까?
+- 법은 사람이 썼든 모델이 생성했든 글에 적용됩니다. 미성년자 관련 내용, 음란물, 폭력 묘사는 나라마다 다르게 규제되며 특히 게시·공유할 때 그렇습니다. 로컬 실행은 이 책임을 바꾸지 않습니다. 게시 전에 거주·게시 지역의 법을 확인하십시오. 법률 자문이 아닙니다.
+- [Continue.dev vs Cline vs Aider: 최고의 로컬 코드 보조](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 로컬 모델로 산문 초안에도 쓸 수 있는 코드 편집기 확장 비교. 참고로 Continue 저장소는 유지보수가 중단되었습니다.
+
+## 2026-12-13 (vs origin/main)
+- Model starting points (specs from the model cards): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B; PromptQuorum has not benchmarked them for fiction.
+- Context window planning rule: models list 128K–1M tokens; plan around about 32K per generation, because long-context quality is uneven.
+- Low-refusal fine-tunes such as Hermes 4.3 36B use the same workflow for mature fiction; check each model\'s licence.
+- **Context window planning rule: 128K–1M tokens listed, about 32K planned.** Models use the middle of long inputs less reliably ("Lost in the Middle"), so plan around about 32K tokens (~24,000 words) per generation and use the session document technique, not the full manuscript.
+- **Pick a model you can run, then test it on one of your own scenes.** Dense models in the 27B–31B class (Qwen3.8-27B, Gemma 4 31B) and Llama 3.3 70B are common starting points; PromptQuorum has not benchmarked any of them for fiction, and public creative-writing leaderboards rank models differently 
+- **Low-refusal models (Hermes 4.3 36B) slot into this workflow without setup changes.** For mature fiction, swap the Ollama model; the session document and scene generation techniques are identical. Check each model\'s licence for your use.
+- **Model starting points (from the model cards):** Qwen3.8-27B (dense, Apache-2.0, 262,144-token context), Gemma 4 31B (dense, Apache-2.0, 256K context), Llama 3.3 70B (dense, 128K context, Llama 3.3 Community License).
+- **Context window planning limit:** ~32K tokens (~24,000 words) per generation; models list 128K–1M tokens, which is a ceiling, not a quality guarantee.
+- **Writing tools that pair with Ollama:** Scrivener (paste output; no documented plugin API), Obsidian (via local plugin or scripts), VS Code (via Cline or direct API calls), plain terminal.
+- **Low-refusal option:** Hermes 4.3 36B (Seed-OSS-36B base) for mature fiction; same workflow, same session document technique.
+- Context planning: a 32K-token (~24,000 words) working limit versus the 128K–1M tokens that open models now list.
+- **Plan around about 32K tokens per generation, even when a model lists far more.** This is a conservative PromptQuorum planning rule, not a measured limit: long-context research (Liu et al., "Lost in the Middle") found that models use information at the start and end of a long input more reliably th
+- **Ollama exposes an OpenAI-compatible API at localhost that a growing ecosystem of writer-facing tools connects to.** The options below are common ways to connect them.
+- Cline extension → Ollama (the Continue extension is no longer maintained)
+- [localprose.com](https://www.localprose.com/en)
+- Dedicated app with built-in local AI (AI features in the paid Pro licence)
+- Writers who want one app for structure, characters and local AI help
+- [novelmage.com](https://novelmage.com/)
+- Paid desktop app; connects to Ollama and LM Studio
+- Novelists who want character and location tracking with a local model
+- A simple integration to start with is Obsidian + the Copilot plugin pointed at Ollama. Your session document lives in an Obsidian note, your manuscript chapters live in the same vault, and you generate directly in the same app without switching contexts. The Copilot plugin passes selected text or th
+- **Long-form drafting has different model requirements than short-form fiction.** Context adherence, instruction-following consistency across extended sessions, and the ability to maintain voice over multiple generation calls are the decision-relevant factors. The rows below are starting points taken
+- Qwen3.8-27B or Gemma 4 31B
+- Qwen3.8-27B or Llama 3.3 70B
+- Built on Seed-OSS-36B; Nous Research describes broadly neutral alignment and lower refusal rates; Apache-2.0; hybrid reasoning mode
+- **Pasting the full manuscript into the context.** Even when a model lists a 128K–1M window, long inputs are used less reliably, so plan around about 32K tokens. Use the session document technique — compressed character sheets and chapter summaries — instead.
+- [Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B) and [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B) — parameters, native context (262,144 and 1,048,576 tokens), Apache-2.0
+- [Gemma 4 31B model card](https://huggingface.co/google/gemma-4-31B-it) — dense 31B, 256K context, Apache 2.0
+- [Hermes 4.3 36B model card](https://huggingface.co/NousResearch/Hermes-4.3-36B) — Seed-OSS-36B base, hybrid reasoning, "broadly neutral alignment"
+- [Kimi K3 model card](https://huggingface.co/moonshotai/Kimi-K3) — 2.8T total and 104B active parameters, about 1M context, Kimi K3 License
+- [Command A+ documentation](https://docs.cohere.com/docs/command-a-plus) and [Mistral Large 4 announcement](https://mistral.ai/news/mistral-large-4-oss/) — parameter counts and licences of the server-class models
+- [Scrivener release notes](https://www.literatureandlatte.com/scrivener/release-notes) — versions 3.4.0 to 3.5.2 (December 2025): no plugin or API entries; "Scrivener itself contains no AI"
+- [LM Studio documentation](https://lmstudio.ai/docs/app/basics) and [presets](https://lmstudio.ai/docs/app/presets) — loading models, system prompt presets
+- [LocalProse](https://www.localprose.com/en) and [Novel Mage](https://novelmage.com/) — vendor pages for two dedicated writing apps
+- [Continue repository](https://github.com/continuedev/continue) — states it is no longer actively maintained
+- Models list 128K to 1M tokens, but PromptQuorum recommends planning around about 32K tokens (~24,000 words) per generation, because long-context research finds that models use the middle of long inputs less reliably. That is a conservative planning rule, not a measured limit for every model, so test
+- For screenwriters who need to generate mature content (violence, dark psychology, morally complex characters), a local model gives you control over the model and its refusal behaviour — some hosted models decline or soften content that appears in dramatic scripts, and hosted policies change over tim
+- Three-step approach: (1) Add the character\'s speech register to the session document ("formal, avoids contractions, starts sentences with qualifications like \'It seems to me that...\'"). (2) Generate 3–5 sample lines of dialogue from this character in a neutral context as a calibration step at ses
+- Can I run Kimi K3 locally for novel drafting?
+- Not on consumer hardware. Kimi K3 lists about 1M tokens of context, but it is a mixture-of-experts model with 2.8 trillion total parameters (104 billion active). At 4 bits the weights alone would be roughly 1.4 TB (PromptQuorum estimate), so it needs a multi-GPU server. For fully local work, a 27B–7
+- Qwen4-35B-A3B lists a native context of 1,048,576 tokens, and Qwen3.8-27B lists 262,144 tokens natively, extensible up to 1,000,000 (per their model cards). A long context needs memory for the KV cache on top of the weights, so a million-token run needs far more memory than a typical consumer setup;
+- What are good local LLMs for writing novels?
+- Common starting points are Qwen3.8-27B or Gemma 4 31B for a 24 GB GPU, and Llama 3.3 70B if you have about 40 GB or more for a 4-bit build (estimate). Hermes 4.3 36B is a low-refusal option for mature fiction. PromptQuorum has not benchmarked any of them for fiction, so generate the same scene with 
+- What prompt makes a local LLM write the next chapter?
+- Do not ask for a whole chapter at once. Split it into scenes from your beat sheet and prompt each one: "Follow the session document. Chapter 5, scene 2. POV: [name]. The scene must: [one sentence]. End on: [image or feeling]. Write about 400 words. No summary, only the scene." After each scene, add 
+- How do I use LM Studio for novel writing?
+- Install LM Studio, download a model in the Discover tab and load it in the Chat tab. Put your session document and writing instructions into the system prompt and save them as a Preset, which bundles a system prompt with its settings. Set the model\'s context length in My Models (gear icon) large en
+- Does privacy law still apply when I write with a local LLM?
+- Running the model locally means your prompts are not sent to a cloud provider, but it does not switch off data protection law. If your prompts contain data about real people, rules such as the GDPR or your local equivalent can still apply. Purely invented characters are a different case. This is gen
+- What legal limits apply to sexual or violent fiction written with a local LLM?
+- The law applies to the text whether a person or a model wrote it. Content involving minors, obscenity and depictions of violence are regulated differently from country to country, especially when you publish or share the text. Running the model locally changes none of this. Check the law where you l
+- [Continue.dev vs Cline vs Aider: Best Local Coding Assistant](/power-local-llm/continue-dev-vs-cline-vs-aider-local) — editor extensions for code that can also draft prose against a local model; note that the Continue repository is no longer maintained.
+- Modelos de partida (datos de las fichas de modelo): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B; PromptQuorum no los ha evaluado para ficción.
+- Regla de planificación de la ventana de contexto: los modelos anuncian 128K–1M tokens; planifica en torno a 32K por generación, porque la calidad con contextos largos es irregular.
+- Los fine-tunes con pocos rechazos, como Hermes 4.3 36B, usan el mismo flujo para ficción madura; revisa la licencia de cada modelo.
+- **Regla de planificación de la ventana de contexto: 128K–1M tokens anunciados, unos 32K planificados.** Los modelos usan con menos fiabilidad el medio de entradas largas ("Lost in the Middle"); planifica unos 32K tokens por generación.
+- **Elige un modelo que puedas ejecutar y pruébalo con una escena tuya.** Los modelos densos de la clase 27B–31B (Qwen3.8-27B, Gemma 4 31B) y Llama 3.3 70B son puntos de partida habituales; PromptQuorum no ha evaluado ninguno para ficción, y las clasificaciones públicas de escritura creativa puntúan l
+- **Los modelos con pocos rechazos (Hermes 4.3 36B) encajan en este flujo de trabajo sin cambios de configuración.** Para ficción madura, cambia el modelo de Ollama; las técnicas de documento de sesión y generación de escenas son idénticas. Revisa la licencia de cada modelo para tu uso.
+- **Modelos de partida (según las fichas de modelo):** Qwen3.8-27B (denso, Apache-2.0, contexto de 262.144 tokens), Gemma 4 31B (denso, Apache-2.0, contexto de 256K), Llama 3.3 70B (denso, contexto de 128K, Llama 3.3 Community License).
+- **Límite de planificación de la ventana de contexto:** ~32K tokens (~24.000 palabras) por generación; los modelos anuncian 128K–1M tokens, que es un techo, no una garantía de calidad.
+- **Herramientas de escritura que funcionan con Ollama:** Scrivener (pega la salida; sin API de plugins documentada), Obsidian (mediante plugin local o scripts), VS Code (mediante Cline o llamadas API directas), terminal pura.
+- **Opción con pocos rechazos:** Hermes 4.3 36B (base Seed-OSS-36B) para ficción madura; mismo flujo de trabajo, misma técnica de documento de sesión.
+- Planificación del contexto: límite de trabajo de 32K tokens (~24.000 palabras) frente a los 128K–1M anunciados.
+- **Planifica en torno a 32K tokens por generación, aunque un modelo anuncie mucho más.** Es una regla de planificación prudente de PromptQuorum, no un límite medido: la investigación sobre contextos largos (Liu et al., "Lost in the Middle") encontró que los modelos usan con más fiabilidad la informac
+- **Ollama expone una API compatible con OpenAI en localhost a la que se conecta un ecosistema creciente de herramientas orientadas a escritores.** Estas son formas habituales de conectarlas.
+- Extensión Extensión Cline → Ollama (la extensión Continue ya no se mantiene)
+- [localprose.com](https://www.localprose.com/en)
+- App específica con IA local integrada (funciones de IA en la licencia Pro de pago)
+- Quien quiere estructura, personajes e IA local en una sola app
+- [novelmage.com](https://novelmage.com/)
+- App de escritorio de pago; se conecta a Ollama y LM Studio
+- Novelistas que quieren seguir personajes y lugares con un modelo local
+- Una integración sencilla para empezar es Obsidian + el plugin Copilot apuntando a Ollama. Tu documento de sesión vive en una nota de Obsidian, los capítulos de tu manuscrito viven en el mismo vault y generas directamente en la misma app sin cambiar de contexto. El plugin Copilot pasa el texto selecc
+- **La redacción de formato largo tiene requisitos de modelo diferentes a los de la ficción de formato corto.** La adherencia al contexto, la consistencia en el seguimiento de instrucciones a lo largo de sesiones extensas y la capacidad de mantener la voz en múltiples llamadas de generación son los fa
+- Qwen3.8-27B o Gemma 4 31B
+- Qwen3.8-27B o Llama 3.3 70B
+- Base Seed-OSS-36B; Nous Research describe una alineación en general neutral y menos rechazos; Apache-2.0; modo de razonamiento híbrido
+- **Pegar el manuscrito completo en el contexto.** Aunque un modelo anuncie una ventana de 128K–1M, las entradas largas se usan con menos fiabilidad, así que planifica en torno a 32K tokens. Usa la técnica del documento de sesión — fichas de personajes y resúmenes de capítulos comprimidos.
+- [Ficha de modelo Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) y [ficha de modelo Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — parámetros, contexto nativo (262.144 y 1.048.576 tokens), Apache-2.0
+- [Ficha de modelo Gemma 4 31B](https://huggingface.co/google/gemma-4-31B-it) — 31B denso, contexto de 256K, Apache 2.0
+- [Ficha de modelo Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B) — base Seed-OSS-36B, razonamiento híbrido, "broadly neutral alignment"
+- [Ficha de modelo Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) — 2,8 billones de parámetros totales y 104.000 millones activos, cerca de 1M de contexto, Kimi K3 License
+- [Documentación de Command A+](https://docs.cohere.com/docs/command-a-plus) y [anuncio de Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — parámetros y licencias de los modelos de servidor
+- [Notas de versión de Scrivener](https://www.literatureandlatte.com/scrivener/release-notes) — versiones 3.4.0 a 3.5.2 (diciembre de 2025): sin entradas de plugins ni API; "Scrivener itself contains no AI"
+- [Documentación de LM Studio](https://lmstudio.ai/docs/app/basics) y [presets](https://lmstudio.ai/docs/app/presets) — carga de modelos y presets de prompt de sistema
+- [LocalProse](https://www.localprose.com/en) y [Novel Mage](https://novelmage.com/) — páginas de los fabricantes de dos aplicaciones de escritura
+- [Repositorio de Continue](https://github.com/continuedev/continue) — indica que ya no se mantiene activamente
+- Los modelos anuncian de 128K a 1M tokens, pero PromptQuorum recomienda planificar en torno a 32K tokens (~24.000 palabras) por generación, porque la investigación sobre contextos largos indica que los modelos usan con menos fiabilidad el medio de entradas largas. Es una regla de planificación pruden
+- Para guionistas que necesitan generar contenido maduro (violencia, psicología oscura, personajes moralmente complejos), un modelo local da control sobre el modelo y su comportamiento de rechazo: algunos modelos alojados rechazan o suavizan contenido que aparece en guiones dramáticos, y las políticas
+- Enfoque de tres pasos: (1) Agrega el registro de habla del personaje al documento de sesión ("formal, evita contracciones, comienza las oraciones con calificaciones como \'Me parece que...\'"). (2) Genera 3–5 líneas de diálogo de muestra de este personaje en un contexto neutral como paso de calibrac
+- ¿Puedo ejecutar Kimi K3 en local para redactar novelas?
+- No en hardware de consumo. Kimi K3 anuncia cerca de 1M de tokens de contexto, pero es un modelo mixture-of-experts con 2,8 billones de parámetros totales (104.000 millones activos). A 4 bits, solo los pesos rondarían 1,4 TB (estimación de PromptQuorum), así que necesita un servidor con varias GPU. P
+- Qwen4-35B-A3B anuncia un contexto nativo de 1.048.576 tokens y Qwen3.8-27B anuncia 262.144 nativos, ampliables hasta 1.000.000 (según sus fichas). Un contexto largo necesita memoria para la caché KV además de los pesos, así que una ejecución de un millón de tokens exige mucha más memoria que un equi
+- ¿Qué LLM locales sirven para escribir novelas?
+- Puntos de partida habituales: Qwen3.8-27B o Gemma 4 31B para una GPU de 24 GB, y Llama 3.3 70B si dispones de unos 40 GB o más para una versión de 4 bits (estimación). Hermes 4.3 36B es una opción con pocos rechazos para ficción madura. PromptQuorum no ha evaluado ninguno para ficción: genera la mis
+- ¿Qué prompt hace que un LLM local escriba el siguiente capítulo?
+- No pidas el capítulo entero de una vez. Divídelo en escenas según tu beat sheet y pide cada una: «Sigue el documento de sesión. Capítulo 5, escena 2. POV: [nombre]. La escena debe: [una frase]. Termina con: [imagen o sensación]. Unas 400 palabras. Sin resumen, solo la escena». Después añade dos fras
+- ¿Cómo uso LM Studio para escribir novelas?
+- Instala LM Studio, descarga un modelo en la pestaña Discover y cárgalo en la pestaña Chat. Pon el documento de sesión y las instrucciones en el prompt de sistema y guárdalo como Preset, que agrupa el prompt de sistema con sus ajustes. En My Models (icono de engranaje) fija una longitud de contexto s
+- ¿Se aplica la ley de privacidad si escribo con un LLM local?
+- Ejecutar el modelo en local significa que tus prompts no se envían a un proveedor en la nube, pero no desactiva la protección de datos. Si incluyes datos de personas reales, pueden aplicarse normas como el RGPD o la ley equivalente de tu país. Los personajes inventados son otro caso. Esto es informa
+- ¿Qué límites legales tiene la ficción sexual o violenta escrita con un LLM local?
+- La ley se aplica al texto tanto si lo escribe una persona como un modelo. Los contenidos con menores, la obscenidad y la violencia se regulan de forma distinta según el país, sobre todo al publicar o compartir. Ejecutar el modelo en local no cambia nada de eso. Consulta la normativa de donde vives y
+- [Continue.dev vs Cline vs Aider: mejor asistente de código local](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local) — extensiones de editor para código que también pueden redactar prosa con un modelo local; el repositorio de Continue ya no se mantiene.
+- Modell-Ausgangspunkte (Angaben laut Modellkarten): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B; PromptQuorum hat sie nicht für Fiktion getestet.
+- Faustregel zum Kontextfenster: Modelle geben 128K–1M Token an; pro Generierung etwa 32.000 einplanen, weil die Qualität bei langen Kontexten uneinheitlich ist.
+- Low-Refusal-Fine-Tunes wie Hermes 4.3 36B nutzen denselben Workflow für reife Fiktion; die Lizenz des jeweiligen Modells prüfen.
+- **Faustregel zum Kontextfenster: 128K–1M Token angegeben, etwa 32K geplant.** Modelle nutzen die Mitte langer Eingaben weniger zuverlässig („Lost in the Middle“); etwa 32.000 Token pro Generierung einplanen.
+- **Ein Modell wählen, das sich ausführen lässt, und es an einer eigenen Szene testen.** Dichte Modelle der 27B–31B-Klasse (Qwen3.8-27B, Gemma 4 31B) und Llama 3.3 70B sind gängige Ausgangspunkte; PromptQuorum hat keines davon für Fiktion getestet, und öffentliche Ranglisten zum kreativen Schreiben be
+- **Low-Refusal-Modelle (Hermes 4.3 36B) fügen sich ohne Setup-Änderungen in diesen Workflow ein.** Für reife Fiktion das Ollama-Modell wechseln; Session-Dokument- und Szenengenerierungs-Techniken bleiben identisch. Die Lizenz jedes Modells für den eigenen Einsatz prüfen.
+- **Modell-Ausgangspunkte (laut Modellkarten):** Qwen3.8-27B (dicht, Apache-2.0, 262.144 Token Kontext), Gemma 4 31B (dicht, Apache-2.0, 256K Kontext), Llama 3.3 70B (dicht, 128K Kontext, Llama 3.3 Community License).
+- **Planungsgrenze für das Kontextfenster:** ~32.000 Token (~24.000 Wörter) pro Generierung; Modelle geben 128K–1M Token an — das ist eine Obergrenze, keine Qualitätsgarantie.
+- **Schreibtools, die mit Ollama funktionieren:** Scrivener (Ausgabe einfügen; keine dokumentierte Plugin-API), Obsidian (über lokales Plugin oder Skripte), VS Code (über Cline oder direkte API-Aufrufe), reines Terminal.
+- **Low-Refusal-Option:** Hermes 4.3 36B (Basis Seed-OSS-36B) für reife Fiktion; gleicher Workflow, gleiche Session-Dokument-Technik.
+- Kontextplanung: 32K Token (~24.000 Wörter) als Arbeitsgrenze, gegenüber den 128K–1M Token, die offene Modelle angeben.
+- **Pro Generierung etwa 32.000 Token einplanen — auch wenn ein Modell weit mehr angibt.** Das ist eine vorsichtige PromptQuorum-Planungsregel, kein gemessenes Limit: Forschung zu langen Kontexten (Liu et al., „Lost in the Middle“) fand, dass Modelle Informationen am Anfang und am Ende einer langen Ei
+- **Ollama stellt eine OpenAI-kompatible API auf localhost bereit, mit der eine wachsende Zahl von autorenseitigen Tools verbindet.** Die folgenden Wege sind gängig.
+- Cline-Erweiterung → Ollama (die Continue-Erweiterung wird nicht mehr gepflegt)
+- [localprose.com](https://www.localprose.com/en)
+- Spezielle App mit eingebauter lokaler KI (KI-Funktionen in der kostenpflichtigen Pro-Lizenz)
+- Autoren, die Struktur, Figuren und lokale KI-Hilfe in einer App wollen
+- [novelmage.com](https://novelmage.com/)
+- Kostenpflichtige Desktop-App; verbindet sich mit Ollama und LM Studio
+- Romanautoren, die Figuren und Orte verfolgen und lokal arbeiten wollen
+- Eine einfache Integration zum Einstieg: Obsidian + das Copilot-Plugin, das auf Ollama zeigt. Session-Dokument und Manuskriptkapitel im selben Vault, Generierung direkt in derselben App ohne Kontextwechsel. Siehe [Obsidian + Lokale LLM-Plugins](/de/power-local-llm/local-llm-with-obsidian-2026) für de
+- **Langform-Drafting hat andere Modellanforderungen als Kurzformfiktion.** Kontextadhärenz, konsistente Instruktionsbefolgung über lange Sitzungen und die Fähigkeit, die Stimme über mehrere Generierungsaufrufe beizubehalten, sind die entscheidenden Faktoren. Die Zeilen unten sind Ausgangspunkte aus d
+- Qwen3.8-27B oder Gemma 4 31B
+- Qwen3.8-27B oder Llama 3.3 70B
+- Basis Seed-OSS-36B; Nous Research beschreibt eine weitgehend neutrale Ausrichtung und geringere Ablehnungsraten; Apache-2.0; hybrider Reasoning-Modus
+- **Das vollständige Manuskript in den Kontext einfügen.** Auch wenn ein Modell ein 128K–1M-Fenster angibt, werden lange Eingaben weniger zuverlässig genutzt — daher etwa 32.000 Token einplanen. Stattdessen die Session-Dokument-Technik verwenden — komprimierte Charakterbögen und Kapitelzusammenfassung
+- [Qwen3.8-27B-Modellkarte](https://huggingface.co/Qwen/Qwen3.8-27B) und [Qwen4-35B-A3B-Modellkarte](https://huggingface.co/Qwen/Qwen4-35B-A3B) — Parameter, nativer Kontext (262.144 bzw. 1.048.576 Token), Apache-2.0
+- [Gemma-4-31B-Modellkarte](https://huggingface.co/google/gemma-4-31B-it) — dichtes 31B-Modell, 256K Kontext, Apache 2.0
+- [Hermes-4.3-36B-Modellkarte](https://huggingface.co/NousResearch/Hermes-4.3-36B) — Basis Seed-OSS-36B, hybrides Reasoning, „broadly neutral alignment“
+- [Kimi-K3-Modellkarte](https://huggingface.co/moonshotai/Kimi-K3) — 2,8 Billionen Gesamt- und 104 Milliarden aktive Parameter, rund 1 Mio. Kontext, Kimi K3 License
+- [Command-A+-Dokumentation](https://docs.cohere.com/docs/command-a-plus) und [Ankündigung zu Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — Parameterzahlen und Lizenzen der Serverklassen-Modelle
+- [Scrivener-Release-Notes](https://www.literatureandlatte.com/scrivener/release-notes) — Versionen 3.4.0 bis 3.5.2 (Dezember 2025): keine Plugin- oder API-Einträge; „Scrivener itself contains no AI“
+- [LM-Studio-Dokumentation](https://lmstudio.ai/docs/app/basics) und [Presets](https://lmstudio.ai/docs/app/presets) — Modelle laden, System-Prompt-Presets
+- [LocalProse](https://www.localprose.com/en) und [Novel Mage](https://novelmage.com/) — Herstellerseiten zweier spezieller Schreib-Apps
+- [Continue-Repository](https://github.com/continuedev/continue) — vermerkt, dass es nicht mehr aktiv gepflegt wird
+- Modelle geben 128K bis 1M Token an, doch PromptQuorum empfiehlt, pro Generierung etwa 32.000 Token (~24.000 Wörter) einzuplanen, weil Forschung zu langen Kontexten zeigt, dass Modelle die Mitte langer Eingaben weniger zuverlässig nutzen. Das ist eine vorsichtige Planungsregel, kein gemessenes Limit 
+- Für Drehbuchautoren, die reife Inhalte erzeugen müssen (Gewalt, dunkle Psychologie, moralisch komplexe Figuren), gibt ein lokales Modell Kontrolle über das Modell und sein Ablehnungsverhalten — manche gehostete Modelle lehnen Inhalte ab oder entschärfen sie, die in dramatischen Drehbüchern vorkommen
+- Kann ich Kimi K3 lokal für das Roman-Drafting betreiben?
+- Nicht auf Consumer-Hardware. Kimi K3 gibt rund 1 Mio. Token Kontext an, ist aber ein Mixture-of-Experts-Modell mit 2,8 Billionen Gesamtparametern (104 Milliarden aktiv). Bei 4 Bit wären allein die Gewichte rund 1,4 TB groß (PromptQuorum-Schätzung), dafür braucht es einen Multi-GPU-Server. Für rein l
+- Qwen4-35B-A3B gibt einen nativen Kontext von 1.048.576 Token an, Qwen3.8-27B nativ 262.144 Token, erweiterbar auf bis zu 1.000.000 (laut Modellkarten). Ein langer Kontext braucht zusätzlich zu den Gewichten Speicher für den KV-Cache; ein Lauf mit einer Million Token braucht daher weit mehr Speicher 
+- Bei vollständig lokalen Modellen (Ollama auf eigener Hardware, keine Cloud-API) werden Prompts nicht an einen Cloud-Anbieter übertragen. Das Datenschutzrecht entfällt dadurch aber nicht: Fließen Daten realer Personen in Prompts ein, können DSGVO-Grundsätze wie Datenminimierung und Zweckbindung gelte
+- Das Strafrecht gilt für Texte unabhängig davon, ob ein Mensch oder ein Modell sie erzeugt. Nach § 184b StGB ist auch das Verbreiten fiktiver kinderpornografischer Inhalte strafbar; § 184c StGB betrifft jugendpornografische Inhalte, § 131 StGB Gewaltdarstellungen. Ein lokaler Betrieb ändert daran nic
+- Welche lokalen LLMs eignen sich zum Romanschreiben?
+- Gängige Ausgangspunkte sind Qwen3.8-27B oder Gemma 4 31B für eine 24-GB-GPU und Llama 3.3 70B, wenn rund 40 GB oder mehr für eine 4-Bit-Version bereitstehen (Schätzung). Hermes 4.3 36B ist eine Low-Refusal-Option für reife Fiktion. PromptQuorum hat keines davon für Fiktion getestet. Erzeugen Sie dah
+- Mit welchem Prompt schreibt ein lokales LLM das nächste Kapitel?
+- Fordern Sie nicht das ganze Kapitel auf einmal an. Teilen Sie es anhand des Beat Sheets in Szenen und geben Sie jede einzeln vor: „Halte dich an das Session-Dokument. Kapitel 5, Szene 2. POV: [Name]. Die Szene muss: [ein Satz]. Ende mit: [Bild oder Gefühl]. Etwa 400 Wörter. Keine Zusammenfassung, nu
+- Wie nutze ich LM Studio zum Romanschreiben?
+- Installieren Sie LM Studio, laden Sie im Tab „Discover“ ein Modell herunter und starten Sie es im Tab „Chat“. Legen Sie Session-Dokument und Schreibanweisungen in den System-Prompt und speichern Sie beides als Preset, das einen System-Prompt mit Einstellungen bündelt. Stellen Sie unter „My Models“ (
+- [Continue.dev vs Cline vs Aider: Bester lokaler Coding-Assistent](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local) — Editor-Erweiterungen für Code, die mit einem lokalen Modell auch Prosa entwerfen können; das Continue-Repository wird nicht mehr gepflegt.
+- Modèles de départ (données des fiches de modèle) : Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B ; PromptQuorum ne les a pas évalués pour la fiction.
+- Règle de planification de la fenêtre de contexte : les modèles annoncent 128K–1M tokens ; prévoir environ 32 000 par génération, car la qualité sur contexte long est inégale.
+- Les fine-tunes à faible taux de refus, comme Hermes 4.3 36B, suivent le même workflow pour la fiction adulte ; vérifier la licence de chaque modèle.
+- **Règle de planification de la fenêtre de contexte : 128K–1M tokens annoncés, environ 32K prévus.** Les modèles exploitent moins fiablement le milieu des longues entrées (« Lost in the Middle ») ; prévoir environ 32 000 tokens par génération plutôt que de coller le manuscrit complet.
+- **Choisir un modèle que l\'on peut exécuter, puis le tester sur l\'une de ses propres scènes.** Les modèles denses de la classe 27B–31B (Qwen3.8-27B, Gemma 4 31B) et Llama 3.3 70B sont des points de départ courants ; PromptQuorum n\'en a évalué aucun pour la fiction, et les classements publics d\'éc
+- **Les modèles à faible taux de refus (Hermes 4.3 36B) s\'intègrent sans changement de configuration.** Pour la fiction adulte, changer le modèle Ollama ; les techniques du document de session et de génération de scènes restent identiques. Vérifier la licence de chaque modèle pour son usage.
+- **Modèles de départ (d\'après les fiches de modèle) :** Qwen3.8-27B (dense, Apache-2.0, contexte de 262 144 tokens), Gemma 4 31B (dense, Apache-2.0, contexte de 256K), Llama 3.3 70B (dense, contexte de 128K, Llama 3.3 Community License).
+- **Limite de planification de la fenêtre de contexte :** ~32 000 tokens (~24 000 mots) par génération ; les modèles annoncent 128K–1M tokens, ce qui est un plafond, pas une garantie de qualité.
+- **Outils d\'écriture compatibles Ollama :** Scrivener (coller la sortie ; pas d\'API de plugins documentée), Obsidian (via plugin local ou scripts), VS Code (via Cline ou appels API directs), terminal brut.
+- **Option à faible taux de refus :** Hermes 4.3 36B (base Seed-OSS-36B) pour la fiction adulte ; même workflow, même technique du document de session.
+- Planification du contexte : limite de travail de 32K tokens (~24 000 mots) contre 128K–1M annoncés par les modèles.
+- **Prévoir environ 32 000 tokens par génération, même quand un modèle en annonce bien davantage.** Il s\'agit d\'une règle de planification prudente de PromptQuorum, non d\'une limite mesurée : la recherche sur les contextes longs (Liu et al., « Lost in the Middle ») a constaté que les modèles exploi
+- **Ollama expose une API compatible OpenAI sur localhost qu\'un écosystème croissant d\'outils orientés auteurs connecte.** Voici des façons courantes de les connecter.
+- Extension Extension Cline → Ollama (l\'extension Continue n\'est plus maintenue)
+- [localprose.com](https://www.localprose.com/en)
+- Application dédiée avec IA locale intégrée (fonctions IA dans la licence Pro payante)
+- Ceux qui veulent structure, personnages et IA locale au même endroit
+- [novelmage.com](https://novelmage.com/)
+- Application de bureau payante ; se connecte à Ollama et LM Studio
+- Romanciers qui suivent personnages et lieux avec un modèle local
+- Une intégration simple pour commencer : Obsidian + le plugin Copilot pointant vers Ollama. Le document de session, les chapitres du manuscrit et la génération dans la même appli sans changement de contexte. Voir [Obsidian + Plugins LLM locaux](/fr/power-local-llm/local-llm-with-obsidian-2026) pour l
+- **Le long format a des exigences différentes de la fiction courte.** L\'adhérence au contexte, la cohérence du suivi des instructions sur des sessions longues et la capacité à maintenir la voix sur plusieurs appels de génération sont les facteurs décisifs. Les lignes ci-dessous sont des points de dé
+- Qwen3.8-27B ou Gemma 4 31B
+- Qwen3.8-27B ou Llama 3.3 70B
+- Base Seed-OSS-36B ; Nous Research décrit un alignement globalement neutre et moins de refus ; Apache-2.0 ; mode de raisonnement hybride
+- **Coller le manuscrit complet dans le contexte.** Même quand un modèle annonce une fenêtre de 128K–1M, les longues entrées sont exploitées moins fiablement ; il faut donc prévoir environ 32 000 tokens. Utiliser la technique du document de session — fiches de personnages et résumés de chapitres compr
+- [Fiche de modèle Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) et [fiche de modèle Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — paramètres, contexte natif (262 144 et 1 048 576 tokens), Apache-2.0
+- [Fiche de modèle Gemma 4 31B](https://huggingface.co/google/gemma-4-31B-it) — 31B dense, contexte de 256K, Apache 2.0
+- [Fiche de modèle Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B) — base Seed-OSS-36B, raisonnement hybride, « broadly neutral alignment »
+- [Fiche de modèle Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) — 2 800 milliards de paramètres au total, 104 milliards actifs, environ 1M de contexte, Kimi K3 License
+- [Documentation Command A+](https://docs.cohere.com/docs/command-a-plus) et [annonce de Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — nombre de paramètres et licences des modèles de serveur
+- [Documentation LM Studio](https://lmstudio.ai/docs/app/basics) et [presets](https://lmstudio.ai/docs/app/presets) — chargement des modèles, presets de prompt système
+- [LocalProse](https://www.localprose.com/en) et [Novel Mage](https://novelmage.com/) — pages éditeur de deux applications d\'écriture
+- [Dépôt Continue](https://github.com/continuedev/continue) — indique qu\'il n\'est plus activement maintenu
+- Les modèles annoncent de 128K à 1M tokens, mais PromptQuorum recommande de prévoir environ 32 000 tokens (~24 000 mots) par génération, car la recherche sur les contextes longs montre que les modèles exploitent moins fiablement le milieu des longues entrées. C\'est une règle de planification prudent
+- Pour les scénaristes qui doivent générer du contenu adulte (violence, psychologie sombre, personnages moralement complexes), un modèle local donne le contrôle du modèle et de son comportement de refus — certains modèles hébergés refusent ou adoucissent des contenus présents dans les scripts dramatiq
+- Puis-je exécuter Kimi K3 en local pour rédiger un roman ?
+- Pas sur du matériel grand public. Kimi K3 annonce environ 1M de tokens de contexte, mais c\'est un modèle mixture-of-experts de 2 800 milliards de paramètres (104 milliards actifs). En 4 bits, les seuls poids pèseraient environ 1,4 To (estimation PromptQuorum) : il faut un serveur multi-GPU. Pour tr
+- Qwen4-35B-A3B annonce un contexte natif de 1 048 576 tokens et Qwen3.8-27B 262 144 tokens natifs, extensibles jusqu\'à 1 000 000 (d\'après leurs fiches). Un long contexte demande de la mémoire pour le cache KV en plus des poids ; une exécution à un million de tokens exige donc bien plus qu\'une conf
+- Avec des modèles entièrement locaux (Ollama sur votre matériel, sans API cloud), les prompts ne sont pas envoyés à un fournisseur cloud. Cela ne supprime pas la protection des données : si des données de personnes réelles figurent dans les prompts, les principes du RGPD, comme la minimisation et la 
+- La loi s\'applique au texte, qu\'il soit écrit par une personne ou par un modèle. Le Code pénal, notamment les articles 227-23 et 227-24, encadre les contenus impliquant des mineurs et la diffusion de messages violents ou pornographiques accessibles aux mineurs ; leur application à une fiction écrit
+- Quels LLM locaux conviennent à l\'écriture de romans ?
+- Points de départ courants : Qwen3.8-27B ou Gemma 4 31B pour un GPU de 24 Go, et Llama 3.3 70B avec environ 40 Go ou plus pour une version 4 bits (estimation). Hermes 4.3 36B est une option à faible taux de refus pour la fiction adulte. PromptQuorum n\'en a évalué aucun pour la fiction : générez la m
+- Quel prompt fait écrire le chapitre suivant à un LLM local ?
+- Ne demandez pas le chapitre entier d\'un coup. Découpez-le en scènes d\'après votre beat sheet et demandez chacune : « Suis le document de session. Chapitre 5, scène 2. POV : [nom]. La scène doit : [une phrase]. Termine sur : [image ou sensation]. Environ 400 mots. Pas de résumé, seulement la scène.
+- Comment utiliser LM Studio pour écrire un roman ?
+- Installez LM Studio, téléchargez un modèle dans l\'onglet Discover et chargez-le dans l\'onglet Chat. Placez le document de session et les consignes dans le prompt système et enregistrez-les en Preset, qui regroupe prompt système et réglages. Dans My Models (roue dentée), choisissez une longueur de 
+- [Continue.dev vs Cline vs Aider : meilleur assistant de code local](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local) — extensions d\'éditeur pour le code, utilisables aussi pour rédiger de la prose avec un modèle local ; le dépôt Continue n\'est plus maintenu.
+- モデルの出発点（モデルカードの仕様）：Qwen3.8-27B、Gemma 4 31B、Llama 3.3 70B。PromptQuorumは小説向けに評価していません。
+- コンテキストウィンドウの計画目安：モデルは128K〜1Mトークンを掲げますが、長いコンテキストでは品質が不均一なため、1回の生成は約32Kで計画します。
+- Hermes 4.3 36Bのような拒否の少ないファインチューンも同じワークフローで成熟したフィクションに使えます。モデルごとのライセンスを確認してください。
+- **コンテキストウィンドウの計画目安：掲げられているのは128K〜1Mトークン、計画は約32K。** モデルは長い入力の中間を使う信頼性が下がる（「Lost in the Middle」）ため、1回の生成は約32Kトークン（〜24,000語）で計画し、原稿全体ではなくセッションドキュメント技術を使ってください。
+- **実行できるモデルを選び、自分のシーンで試してください。** 27B〜31Bクラスの密モデル（Qwen3.8-27B、Gemma 4 31B）とLlama 3.3 70Bが一般的な出発点です。PromptQuorumはどれも小説向けに評価しておらず、公開されている創作ライティングのリーダーボードもモデルの順位付けが一致しません。
+- **拒否の少ないモデル（Hermes 4.3 36B）はセットアップ変更なしに組み込めます。** 成熟したフィクション向けには、Ollamaのモデルを切り替えるだけ；セッションドキュメントと生成技術は同一です。用途に合うか、モデルごとのライセンスを確認してください。
+- **モデルの出発点（モデルカードより）：** Qwen3.8-27B（密、Apache-2.0、コンテキスト262,144トークン）、Gemma 4 31B（密、Apache-2.0、コンテキスト256K）、Llama 3.3 70B（密、コンテキスト128K、Llama 3.3 Community License）。
+- **コンテキストウィンドウの計画上限：** 1回の生成あたり〜32Kトークン（〜24,000語）；モデルは128K〜1Mトークンを掲げますが、これは上限であり品質の保証ではありません。
+- **Ollamaと連携するライティングツール：** Scrivener（出力を貼り付け；文書化されたプラグインAPIなし）、Obsidian（プラグインまたはスクリプト経由）、VS Code（Cline経由）、ターミナル。
+- **拒否の少ないオプション：** 成熟したフィクション向けHermes 4.3 36B（Seed-OSS-36Bベース）；同じワークフロー、同じセッションドキュメント技術。
+- コンテキスト計画：作業上限は32Kトークン（約24,000語）。オープンモデルは128K〜1Mトークンを掲げる。
+- **モデルがはるかに大きなウィンドウを掲げていても、1回の生成あたり約32Kトークンで計画してください。** これはPromptQuorumの慎重な計画ルールであり、測定された上限ではありません：長いコンテキストの研究（Liu et al.「Lost in the Middle」）では、モデルは長い入力の先頭と末尾の情報を中間の情報より確実に使い、入力が長くなるほど品質が下がり得ることが報告されています。新しいモデルはさらに大きなウィンドウを掲げており——Qwen3.8-27Bはネイティブで262,144トークン、Gemma 4 31Bは256K——ご自身のモデルで試す必要があります。小説では
+- **OllamaはローカルホストでOpenAI互換APIを公開しており、成長しているライター向けツールのエコシステムが接続しています。** 以下は一般的な接続方法です。
+- Cline拡張機能→Ollama（Continue拡張機能は保守終了）
+- [localprose.com](https://www.localprose.com/en)
+- ローカルAIを内蔵した専用アプリ（AI機能は有料のPro版）
+- 構成・キャラクター管理とローカルAI支援を1つのアプリで使いたい人
+- [novelmage.com](https://novelmage.com/)
+- 有料のデスクトップアプリ。OllamaとLM Studioに接続
+- キャラクターや場所を追跡しながらローカルモデルで書きたい小説家
+- 始めやすいシンプルな統合：ObsidianにOllamaを向けたCopilotプラグイン。セッションドキュメントはObsidianノートに、原稿の章は同じVaultに、コンテキストを切り替えることなく同じアプリで直接生成できます。詳細は[Obsidian＋ローカルLLMプラグイン](/ja/power-local-llm/local-llm-with-obsidian-2026)を参照。
+- **長編執筆には短編フィクションとは異なるモデル要件があります。** コンテキスト遵守性、長いセッションにわたる命令追随の一貫性、複数の生成呼び出しにわたって声を維持する能力が意思決定に関連する要素です。以下の行は各モデルカードに基づく出発点であり、PromptQuorumはこれらのモデルを小説向けに評価していません。公開されている創作ライティングのリーダーボードもモデルの順位付けが一致しないため、自分のシーンで2つの候補を試してください。Command A+（総パラメータ2,180億、アクティブ250億、Apache 2.0）やMistral Large 4（総パラメータ1兆、Mistral
+- Qwen3.8-27BまたはGemma 4 31B
+- Qwen3.8-27BまたはLlama 3.3 70B
+- Seed-OSS-36Bベース；Nous Researchはおおむね中立的なアラインメントと低い拒否率と説明；Apache-2.0；ハイブリッド推論モード
+- **原稿全体をコンテキストに貼り付ける。** モデルが128K〜1Mのウィンドウを掲げていても、長い入力は使われる信頼性が下がるため、約32Kトークンで計画します。セッションドキュメント技術——圧縮したキャラクターシートと章サマリー——を使ってください。
+- [Qwen3.8-27Bモデルカード](https://huggingface.co/Qwen/Qwen3.8-27B)および[Qwen4-35B-A3Bモデルカード](https://huggingface.co/Qwen/Qwen4-35B-A3B) — パラメータ、ネイティブコンテキスト（262,144と1,048,576トークン）、Apache-2.0
+- [Gemma 4 31Bモデルカード](https://huggingface.co/google/gemma-4-31B-it) — 密31B、256Kコンテキスト、Apache 2.0
+- [Hermes 4.3 36Bモデルカード](https://huggingface.co/NousResearch/Hermes-4.3-36B) — Seed-OSS-36Bベース、ハイブリッド推論、「broadly neutral alignment」
+- [Kimi K3モデルカード](https://huggingface.co/moonshotai/Kimi-K3) — 総パラメータ2.8兆・アクティブ1,040億、約100万コンテキスト、Kimi K3 License
+- [Command A+ドキュメント](https://docs.cohere.com/docs/command-a-plus)および[Mistral Large 4の発表](https://mistral.ai/news/mistral-large-4-oss/) — サーバークラスモデルのパラメータ数とライセンス
+- [Scrivenerリリースノート](https://www.literatureandlatte.com/scrivener/release-notes) — 3.4.0〜3.5.2（2025年12月）：プラグインやAPIの記載なし；「Scrivener itself contains no AI」
+- [LM Studioドキュメント](https://lmstudio.ai/docs/app/basics)と[プリセット](https://lmstudio.ai/docs/app/presets) — モデルの読み込みとシステムプロンプトのプリセット
+- [LocalProse](https://www.localprose.com/en)と[Novel Mage](https://novelmage.com/) — 執筆専用アプリ2つの開発元ページ
+- [Continueのリポジトリ](https://github.com/continuedev/continue) — 積極的な保守を終了したと記載
+- 用途によって最適なモデルは異なり、PromptQuorumはこれらのモデルを小説向けに評価していません。出発点としては、27B〜31Bクラスの密モデル（Qwen3.8-27BまたはGemma 4 31B。どちらもモデルカードで256K以上のコンテキストとApacheライセンスが確認できます）か、実績のある70BクラスのLlama 3.3 70Bが現実的です。ビートシートやアウトラインにはアクティブパラメータが少なく生成が速いQwen4-35B-A3Bも選択肢です。ダイアログパスやFountain形式の出力は、ご自身のシーンで2つのモデルを比べて、キャラクターのレジスターやフォーマットに合う方を
+- 成熟したコンテンツ（暴力、暗い心理、道徳的に複雑なキャラクター）を生成する必要がある脚本家にとって、ローカルモデルはモデルとその拒否の挙動を自分で制御できる点が利点です——ホスト型モデルの中にはドラマチックな脚本に現れる内容を拒否したり和らげたりするものがあり、ホスト型の方針は時間とともに変わります。Hermes 4.3 36Bのような拒否の少ないローカルモデルは組み込みの拒否が少ないものの、生成・公開する内容の責任は自分にあります。フォーマットの一貫性は主にシステムプロンプトの指示で決まり、どちらでも機能します。選択は主にコンテンツの制御、プライバシー、コストの問題です。PromptQuor
+- 一般消費者向けハードウェアでは使えません。Kimi K3は約100万トークンのコンテキストを掲げていますが、総パラメータ2.8兆（アクティブ1,040億）のMixture-of-Expertsモデルです。4ビットでも重みだけで約1.4TB（PromptQuorumの推定）となり、マルチGPUサーバーが必要です。完全にローカルで書くなら、27B〜70Bの密モデルとセッションドキュメント技術で小説の長さに対応できます。PromptQuorumはKimi K3を試していません。
+- モデルカードによると、Qwen4-35B-A3Bはネイティブで1,048,576トークン、Qwen3.8-27Bはネイティブで262,144トークン（最大1,000,000まで拡張可能）のコンテキストを掲げています。長いコンテキストには重みに加えてKVキャッシュ用のメモリが必要で、100万トークンの実行には一般的な消費者向け環境よりはるかに多くのメモリが要ります。PromptQuorumは必要量を測定していません。この記事のセッションドキュメント技術は、100万トークンに頼らず一貫した長編を出力するためのものです。
+- 完全にローカルなモデル（自分のハードウェア上のOllamaなど、クラウドAPIなし）では、プロンプトはクラウド事業者に送信されません。ただし個人情報保護法の適用がなくなるわけではありません。実在する人物の情報をプロンプトに含める場合は、利用目的や安全管理の原則が関係する可能性があります。架空の人物だけを扱う場合は事情が異なります。一般的な情報であり、法的助言ではありません。
+- 法律は、文章を人が書いたかモデルが生成したかに関係なく適用されます。刑法175条のわいせつ物頒布等の罪は文章にも適用され得ます（最高裁のチャタレー事件判決は小説の翻訳をめぐるものでした）。未成年者を扱う内容には他の法律や各サービスの規約も関わります。ローカル実行でも責任は変わりません。公開前に専門家へ相談してください。これは法的助言ではありません。
+- ローカルLLMに小説の続きを書かせるプロンプトは？
+- 章全体を一度に頼まず、ビートシートをもとにシーンに分けて指示します。例：「セッションドキュメントに従ってください。第5章・シーン2。視点：[名前]。このシーンで起きること：[1文]。最後は[情景または感情]で締める。約800字。要約せず本文だけを書いてください。」書けたら章サマリーに2文追記し、次のシーンを指示します。日本語で書く場合は、出力言語を日本語と明記してください。
+- LM Studioで小説を書くにはどう使いますか？
+- LM Studioをインストールし、Discoverタブでモデルをダウンロードして、Chatタブで読み込みます。セッションドキュメントと執筆の指示をシステムプロンプトに入れ、設定とまとめてPresetとして保存します。My Models（歯車アイコン）で、セッションドキュメントとシーンが収まるコンテキスト長（目安として8,192トークン以上）を設定してください。1チャットにつき1シーンを依頼し、次のシーンは新しいチャットで始めます。
+- [Continue.dev vs Cline vs Aider：ベストローカルコーディングアシスタント](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local) — ローカルモデルで文章の下書きにも使えるコード用エディタ拡張の比較。なおContinueのリポジトリは保守を終了しています。
+- 模型起点（来自模型卡的规格）：Qwen3.8-27B、Gemma 4 31B、Llama 3.3 70B；PromptQuorum未针对小说写作对它们做过评测。
+- 上下文窗口规划规则：模型标称128K–1M token；每次生成按约32K规划，因为长上下文的质量并不稳定。
+- Hermes 4.3 36B等低拒答微调模型可用同一工作流写成熟小说；请查看各模型的许可证。
+- **上下文窗口规划规则：标称128K–1M token，规划约32K。** 模型对长输入中间部分的利用可靠性较低（"Lost in the Middle"），因此每次生成按约32K token（约24,000字）规划，并使用会话文档技术而非整部手稿。
+- **选一个自己能运行的模型，并用自己的一个场景来测试。** 27B–31B级稠密模型（Qwen3.8-27B、Gemma 4 31B）和Llama 3.3 70B是常见的起点；PromptQuorum未针对小说写作评测其中任何一个，公开的创意写作排行榜对模型的排名也互不一致。
+- **低拒答模型（Hermes 4.3 36B）无需更改设置即可融入工作流。** 对于成熟小说，只需切换Ollama模型；会话文档和场景生成技术完全相同。请按自己的用途查看各模型的许可证。
+- **模型起点（来自模型卡）：** Qwen3.8-27B（稠密，Apache-2.0，262,144 token上下文）、Gemma 4 31B（稠密，Apache-2.0，256K上下文）、Llama 3.3 70B（稠密，128K上下文，Llama 3.3 Community License）。
+- **上下文窗口规划上限：** 每次生成约32K token（约24,000字）；模型标称128K–1M token，这是上限，而非质量保证。
+- **与Ollama配合的写作工具：** Scrivener（粘贴输出；无公开文档的插件API）、Obsidian（通过本地插件或脚本）、VS Code（通过Cline或直接API调用）、纯终端。
+- **低拒答选项：** 成熟小说用Hermes 4.3 36B（基于Seed-OSS-36B）；相同工作流，相同会话文档技术。
+- 上下文规划：工作上限32K token（约24,000字），开源模型标称128K–1M token。
+- **即使模型标称大得多的窗口，每次生成也应按约32K token规划。** 这是PromptQuorum的保守规划规则，而非实测上限：长上下文研究（Liu等，"Lost in the Middle"）发现，模型对长输入开头和结尾信息的利用比对中间信息更可靠，并且随着输入变长质量可能下降。较新的模型标称更大的窗口——Qwen3.8-27B原生标称262,144 token，Gemma 4 31B标称256K——因此应自己测试所用模型。对小说而言，粘贴目前的手稿并要求下一章仍是最不可靠的做法，而且长上下文还会占用更多内存，因为KV缓存会随之增长。\n\nMoonshot AI的Kimi K3标称约
+- **Ollama在本地主机上暴露一个OpenAI兼容API，越来越多的面向作者的工具生态系统与之连接。** 以下是常见的连接方式。
+- Cline扩展→Ollama（Continue扩展已停止维护）
+- [localprose.com](https://www.localprose.com/en)
+- 希望在一个应用里管理结构、人物并使用本地AI的作者
+- [novelmage.com](https://novelmage.com/)
+- 付费桌面应用；可连接Ollama和LM Studio
+- 一个便于上手的简单集成：Obsidian＋指向Ollama的Copilot插件。会话文档在Obsidian笔记中，手稿章节在同一个Vault中，无需切换上下文即可在同一应用中直接生成。详见[Obsidian＋本地LLM插件](/zh/power-local-llm/local-llm-with-obsidian-2026)深度指南。
+- **长篇写作与短篇小说的模型要求不同。** 上下文遵循性、跨长会话的指令跟随一致性，以及跨多次生成调用维持声音的能力，是决策相关因素。下面各行是取自各模型卡的起点；PromptQuorum未针对小说写作评测这些模型，公开的创意写作排行榜对模型的排名也互不一致，因此请用自己的一个场景测试两个候选模型。Command A+（总参数2,180亿，激活250亿，Apache 2.0）和Mistral Large 4（总参数1万亿，Mistral Ecosystem Open-Weight许可）等服务器级开源模型超出了消费级硬件的范围。关于所有使用场景的更广泛模型概览，参见[本地LLM最佳选择2026]
+- Qwen3.8-27B或Llama 3.3 70B
+- 基于Seed-OSS-36B；Nous Research称其对齐总体中立、拒答率较低；Apache-2.0许可证；混合推理模式
+- **将完整手稿粘贴到上下文中。** 即使模型标称128K–1M的窗口，长输入的利用可靠性也较低，因此应按约32K token规划。改用会话文档技术——压缩的角色卡和章节摘要。
+- [Qwen3.8-27B模型卡](https://huggingface.co/Qwen/Qwen3.8-27B)和[Qwen4-35B-A3B模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B) — 参数、原生上下文（262,144与1,048,576 token）、Apache-2.0
+- [Gemma 4 31B模型卡](https://huggingface.co/google/gemma-4-31B-it) — 稠密31B、256K上下文、Apache 2.0
+- [Hermes 4.3 36B模型卡](https://huggingface.co/NousResearch/Hermes-4.3-36B) — 基于Seed-OSS-36B、混合推理、"broadly neutral alignment"
+- [Kimi K3模型卡](https://huggingface.co/moonshotai/Kimi-K3) — 总参数2.8万亿、激活1040亿、约100万上下文、Kimi K3 License
+- [Command A+文档](https://docs.cohere.com/docs/command-a-plus)和[Mistral Large 4发布公告](https://mistral.ai/news/mistral-large-4-oss/) — 服务器级模型的参数量与许可
+- [Scrivener发布说明](https://www.literatureandlatte.com/scrivener/release-notes) — 3.4.0至3.5.2（2025年12月）：没有插件或API条目；"Scrivener itself contains no AI"
+- [LM Studio文档](https://lmstudio.ai/docs/app/basics)与[预设](https://lmstudio.ai/docs/app/presets) — 加载模型、系统提示预设
+- [LocalProse](https://www.localprose.com/en)与[Novel Mage](https://novelmage.com/) — 两款专用写作应用的厂商页面
+- [Continue代码仓库](https://github.com/continuedev/continue) — 注明已不再积极维护
+- 模型标称128K至1M token，但PromptQuorum建议每次生成按约32K token（约24,000字）规划，因为长上下文研究表明模型对长输入中间部分的利用可靠性较低。这是保守的规划规则，而非对每个模型实测的上限，因此请测试你自己的模型。会话文档技术把工作上下文控制在4,000–6,000 token以内，因此每次生成调用都远低于这一范围。
+- 对于需要生成成熟内容（暴力、阴暗心理、道德复杂的角色）的编剧，本地模型让你可以控制模型及其拒答行为——一些托管模型会拒绝或淡化戏剧剧本中常出现的内容，而且托管服务的政策会随时间变化。Hermes 4.3 36B这类低拒答本地模型内置的拒答较少，但你仍需对自己生成和发布的内容负责。格式一致性主要取决于系统提示词中的指令，两者都适用。选择主要取决于内容控制、隐私和成本；PromptQuorum没有针对剧本写作比较托管模型与本地模型的输出质量。
+- 消费级硬件不行。Kimi K3标称约100万token上下文，但它是总参数2.8万亿、激活1040亿的混合专家模型。4位量化下仅权重就约1.4 TB（PromptQuorum估算），需要多GPU服务器。要完全本地写作，27B到70B的稠密模型加会话文档技术即可胜任长篇。PromptQuorum没有测试过Kimi K3。
+- 据模型卡，Qwen4-35B-A3B标称原生1,048,576 token上下文，Qwen3.8-27B标称原生262,144 token、最高可扩展到1,000,000。长上下文除权重外还需要KV缓存内存，因此运行百万token所需内存远超典型消费级配置；PromptQuorum没有测量具体需求。本文的会话文档技术正是为此设计：无需百万token窗口也能获得一致的长篇输出。
+- 对于完全本地的模型（在自己硬件上运行Ollama，无云端API），提示内容不会发送给云服务商。但这并不意味着个人信息保护法不适用：如果提示词包含真实人物的信息，最小必要、目的限制等原则可能适用。纯虚构人物是另一种情况。本内容为一般性信息，不构成法律建议。
+- 法律对文字内容同样适用，无论由人还是模型生成。《刑法》第363条和第364条涉及制作、复制、出版、贩卖、传播淫秽物品，涉及未成年人的内容受到严格禁止，网络发布还受相关网络内容规定约束。本地运行并不改变这些责任。发布敏感内容前请咨询律师；本内容不构成法律建议。
+- 常见起点是：24 GB显卡用Qwen3.8-27B或Gemma 4 31B；如果有约40 GB以上内存运行4位版本（估算），可用Llama 3.3 70B。成熟题材可考虑低拒答的Hermes 4.3 36B。PromptQuorum没有针对小说做过评测，建议在Ollama或LM Studio里用两个模型生成同一场景，保留语气更合适的那个。Gemma 4的模型卡称其在140多种语言上预训练，写中文时值得注意。
+- 安装LM Studio，在Discover标签页下载模型，在Chat标签页加载。把会话文档和写作要求放进系统提示，并保存为Preset（系统提示与参数的组合）。在My Models（齿轮图标）里把上下文长度设得足够容纳会话文档和场景，例如8,192 token或更高。每个对话只让它写一个场景，下一个场景新开对话。
+- [Continue.dev vs Cline vs Aider：最佳本地编程助手](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 这些代码编辑器扩展也可配合本地模型起草文字；注意Continue代码仓库已停止维护。
+- Modelos de partida (dados dos cartões de modelo): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B; a PromptQuorum não os avaliou para ficção.
+- Regra de planejamento da janela de contexto: os modelos anunciam 128K–1M tokens; planeje cerca de 32K por geração, porque a qualidade em contextos longos é irregular.
+- Fine-tunes com poucas recusas, como o Hermes 4.3 36B, usam o mesmo fluxo para ficção madura; confira a licença de cada modelo.
+- **Regra de planejamento da janela de contexto: 128K–1M tokens anunciados, cerca de 32K planejados.** Os modelos usam com menos confiabilidade o meio de entradas longas ("Lost in the Middle"); planeje cerca de 32K tokens por geração.
+- **Escolha um modelo que você consiga executar e teste-o com uma cena sua.** Modelos densos da classe 27B–31B (Qwen3.8-27B, Gemma 4 31B) e o Llama 3.3 70B são pontos de partida comuns; a PromptQuorum não avaliou nenhum deles para ficção, e os rankings públicos de escrita criativa classificam os model
+- **Os modelos com poucas recusas (Hermes 4.3 36B) se encaixam nesse fluxo de trabalho sem mudanças de configuração.** Para ficção madura, troque o modelo do Ollama; as técnicas de documento de sessão e geração de cenas são idênticas. Confira a licença de cada modelo para o seu uso.
+- **Modelos de partida (conforme os cartões de modelo):** Qwen3.8-27B (denso, Apache-2.0, contexto de 262.144 tokens), Gemma 4 31B (denso, Apache-2.0, contexto de 256K), Llama 3.3 70B (denso, contexto de 128K, Llama 3.3 Community License).
+- **Limite de planejamento da janela de contexto:** ~32K tokens (~24.000 palavras) por geração; os modelos anunciam 128K–1M tokens, que é um teto, não uma garantia de qualidade.
+- **Ferramentas de escrita que funcionam com o Ollama:** Scrivener (cole a saída; sem API de plugins documentada), Obsidian (por meio de plugin local ou scripts), VS Code (por meio do Cline ou chamadas de API diretas), terminal puro.
+- **Opção com poucas recusas:** Hermes 4.3 36B (base Seed-OSS-36B) para ficção madura; mesmo fluxo de trabalho, mesma técnica de documento de sessão.
+- Planejamento de contexto: limite de trabalho de 32K tokens (~24.000 palavras) contra os 128K–1M anunciados.
+- **Planeje cerca de 32K tokens por geração, mesmo quando um modelo anuncia muito mais.** Essa é uma regra de planejamento prudente da PromptQuorum, não um limite medido: pesquisas sobre contextos longos (Liu et al., "Lost in the Middle") constataram que os modelos usam com mais confiabilidade as info
+- **O Ollama expõe uma API compatível com OpenAI em localhost à qual se conecta um ecossistema crescente de ferramentas voltadas para escritores.** Estas são formas comuns de conectá-las.
+- Extensão Extensão Cline → Ollama (a extensão Continue não é mais mantida)
+- [localprose.com](https://www.localprose.com/en)
+- App dedicado com IA local integrada (recursos de IA na licença Pro paga)
+- Quem quer estrutura, personagens e IA local em um só app
+- [novelmage.com](https://novelmage.com/)
+- App de desktop pago; conecta ao Ollama e ao LM Studio
+- Romancistas que querem rastrear personagens e lugares com modelo local
+- Uma integração simples para começar é Obsidian + o plugin Copilot apontando para o Ollama. O seu documento de sessão vive em uma nota do Obsidian, os capítulos do seu manuscrito vivem no mesmo vault e você gera diretamente no mesmo app sem trocar de contexto. O plugin Copilot passa o texto seleciona
+- **A redação de formato longo tem requisitos de modelo diferentes dos da ficção de formato curto.** A aderência ao contexto, a consistência no seguimento de instruções ao longo de sessões extensas e a capacidade de manter a voz em múltiplas chamadas de geração são os fatores decisivos. As linhas abai
+- Qwen3.8-27B ou Gemma 4 31B
+- Qwen3.8-27B ou Llama 3.3 70B
+- Base Seed-OSS-36B; a Nous Research descreve um alinhamento em geral neutro e menos recusas; Apache-2.0; modo de raciocínio híbrido
+- **Colar o manuscrito completo no contexto.** Mesmo quando um modelo anuncia uma janela de 128K–1M, entradas longas são usadas com menos confiabilidade, então planeje cerca de 32K tokens. Use a técnica do documento de sessão — fichas de personagens e resumos de capítulos comprimidos.
+- [Cartão de modelo Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) e [cartão de modelo Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — parâmetros, contexto nativo (262.144 e 1.048.576 tokens), Apache-2.0
+- [Cartão de modelo Gemma 4 31B](https://huggingface.co/google/gemma-4-31B-it) — 31B denso, contexto de 256K, Apache 2.0
+- [Cartão de modelo Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B) — base Seed-OSS-36B, raciocínio híbrido, "broadly neutral alignment"
+- [Cartão de modelo Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) — 2,8 trilhões de parâmetros totais, 104 bilhões ativos, cerca de 1M de contexto, Kimi K3 License
+- [Documentação do Command A+](https://docs.cohere.com/docs/command-a-plus) e [anúncio do Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — parâmetros e licenças dos modelos de servidor
+- [Documentação do LM Studio](https://lmstudio.ai/docs/app/basics) e [presets](https://lmstudio.ai/docs/app/presets) — carregamento de modelos e presets de prompt de sistema
+- [LocalProse](https://www.localprose.com/en) e [Novel Mage](https://novelmage.com/) — páginas dos fabricantes de dois aplicativos de escrita
+- [Repositório do Continue](https://github.com/continuedev/continue) — informa que não é mais mantido ativamente
+- Os modelos anunciam de 128K a 1M tokens, mas a PromptQuorum recomenda planejar cerca de 32K tokens (~24.000 palavras) por geração, porque pesquisas sobre contextos longos mostram que os modelos usam com menos confiabilidade o meio de entradas longas. É uma regra de planejamento prudente, não um limi
+- Para roteiristas que precisam gerar conteúdo maduro (violência, psicologia sombria, personagens moralmente complexos), um modelo local dá controle sobre o modelo e seu comportamento de recusa — alguns modelos hospedados recusam ou suavizam conteúdo que aparece em roteiros dramáticos, e as políticas 
+- Abordagem de três passos: (1) Adicione o registro de fala do personagem ao documento de sessão ("formal, evita contrações, começa as frases com qualificações como \'Parece-me que...\'"). (2) Gere 3–5 linhas de diálogo de amostra desse personagem em um contexto neutro como passo de calibração no iníc
+- Posso rodar o Kimi K3 localmente para redigir romances?
+- Não em hardware de consumo. O Kimi K3 anuncia cerca de 1M de tokens de contexto, mas é um modelo mixture-of-experts com 2,8 trilhões de parâmetros (104 bilhões ativos). Em 4 bits, só os pesos teriam cerca de 1,4 TB (estimativa do PromptQuorum), o que exige um servidor com várias GPUs. Para trabalhar
+- O Qwen4-35B-A3B anuncia contexto nativo de 1.048.576 tokens e o Qwen3.8-27B, 262.144 nativos, extensíveis até 1.000.000 (segundo os cartões de modelo). Um contexto longo precisa de memória para o cache KV além dos pesos, então rodar um milhão de tokens exige muito mais memória que uma configuração d
+- Quais LLMs locais servem para escrever romances?
+- Pontos de partida comuns: Qwen3.8-27B ou Gemma 4 31B para uma GPU de 24 GB, e Llama 3.3 70B se houver cerca de 40 GB ou mais para uma versão em 4 bits (estimativa). O Hermes 4.3 36B é uma opção com poucas recusas para ficção madura. O PromptQuorum não avaliou nenhum deles para ficção: gere a mesma c
+- Qual prompt faz um LLM local escrever o próximo capítulo?
+- Não peça o capítulo inteiro de uma vez. Divida-o em cenas com base no beat sheet e peça cada uma: “Siga o documento de sessão. Capítulo 5, cena 2. POV: [nome]. A cena precisa: [uma frase]. Termine com: [imagem ou sensação]. Cerca de 400 palavras. Sem resumo, só a cena.” Depois acrescente duas frases
+- Como usar o LM Studio para escrever romances?
+- Instale o LM Studio, baixe um modelo na aba Discover e carregue-o na aba Chat. Coloque o documento de sessão e as instruções no prompt de sistema e salve como Preset, que reúne prompt de sistema e ajustes. Em My Models (ícone de engrenagem), defina um comprimento de contexto suficiente para o docume
+- A lei de privacidade se aplica quando escrevo com um LLM local?
+- Rodar o modelo localmente significa que seus prompts não são enviados a um provedor de nuvem, mas não desliga a proteção de dados. Se houver dados de pessoas reais nos prompts, a LGPD ou outra lei local pode se aplicar. Personagens totalmente inventados são outro caso. Isto é informação geral, não a
+- Que limites legais valem para ficção sexual ou violenta escrita com um LLM local?
+- A lei vale para o texto, escrito por uma pessoa ou por um modelo. Conteúdo envolvendo menores, obscenidade e violência são tratados de forma diferente em cada país, sobretudo na publicação ou no compartilhamento. Rodar o modelo localmente não muda isso. Verifique a lei onde você mora e publica; não 
+- [Continue.dev vs Cline vs Aider: melhor assistente de código local](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local) — extensões de editor para código que também podem redigir prosa com um modelo local; o repositório do Continue não é mais mantido.
+- نماذج للبدء (مواصفات من بطاقات النماذج): Qwen3.8-27B وGemma 4 31B وLlama 3.3 70B؛ لم تقيّمها PromptQuorum للخيال.
+- قاعدة تخطيط نافذة السياق: تعلن النماذج عن 128K–1M رمزاً؛ خطِّط لنحو 32K في كل عملية توليد لأن جودة السياقات الطويلة غير متسقة.
+- النماذج المضبوطة بقليل من الرفض مثل Hermes 4.3 36B تعمل بسير العمل نفسه للخيال الناضج؛ تحقق من ترخيص كل نموذج.
+- **قاعدة تخطيط نافذة السياق: 128K–1M رمزاً معلنة، ونحو 32K مخطَّطة.** تستخدم النماذج منتصف المدخلات الطويلة بموثوقية أقل ("Lost in the Middle")؛ خطِّط لنحو 32K رمز (~24,000 كلمة) في كل عملية توليد واستخدم تقنية وثيقة الجلسة بدلاً من المخطوطة كاملة.
+- **اختر نموذجاً يمكنك تشغيله ثم جرِّبه على مشهد من كتابتك.** النماذج الكثيفة من فئة 27B–31B (Qwen3.8-27B وGemma 4 31B) وLlama 3.3 70B نقاط انطلاق شائعة؛ لم تقيّم PromptQuorum أياً منها للخيال، وتصنّف لوحات الصدارة العامة للكتابة الإبداعية النماذج بشكل مختلف.
+- **النماذج المضبوطة بقليل من الرفض (Hermes 4.3 36B) تندمج في سير العمل هذا بدون تغييرات في الإعداد.** للخيال الناضج، غيِّر نموذج Ollama؛ تقنيات وثيقة الجلسة وتوليد المشاهد متطابقة. تحقق من ترخيص كل نموذج لاستخدامك.
+- **نماذج للبدء (من بطاقات النماذج):** Qwen3.8-27B (كثيف، Apache-2.0، سياق 262,144 رمز)، Gemma 4 31B (كثيف، Apache-2.0، سياق 256K)، Llama 3.3 70B (كثيف، سياق 128K، Llama 3.3 Community License).
+- **حد تخطيط نافذة السياق:** ~32K رمز (~24,000 كلمة) في كل عملية توليد؛ تعلن النماذج عن 128K–1M رمزاً، وهذا سقف وليس ضماناً للجودة.
+- **أدوات الكتابة التي تعمل مع Ollama:** Scrivener (الصق الناتج؛ بلا API موثّقة للإضافات)، Obsidian (عبر إضافة محلية أو سكريبتات)، VS Code (عبر Cline أو استدعاءات API مباشرة)، الطرفية الخالصة.
+- **خيار قليل الرفض:** Hermes 4.3 36B (أساس Seed-OSS-36B) للخيال الناضج؛ نفس سير العمل، نفس تقنية وثيقة الجلسة.
+- تخطيط السياق: حد عمل بـ32K رمز (~24,000 كلمة) مقابل 128K–1M رمز تعلنها النماذج المفتوحة.
+- **خطِّط لنحو 32K رمز في كل عملية توليد، حتى عندما يعلن النموذج عن أكثر من ذلك بكثير.** هذه قاعدة تخطيط حذرة من PromptQuorum وليست حداً مقيساً: وجدت أبحاث السياقات الطويلة (Liu وآخرون، "Lost in the Middle") أن النماذج تستخدم المعلومات في بداية المدخل الطويل ونهايته بموثوقية أكبر من المعلومات في منتصف
+- إضافة إضافة Cline ← Ollama (إضافة Continue لم تعد تُصان)
+- [localprose.com](https://www.localprose.com/en)
+- تطبيق متخصص بذكاء اصطناعي محلي مدمج (ميزات الذكاء الاصطناعي في ترخيص Pro المدفوع)
+- من يريد البنية والشخصيات والمساعدة المحلية في تطبيق واحد
+- [novelmage.com](https://novelmage.com/)
+- تطبيق سطح مكتب مدفوع؛ يتصل بـ Ollama وLM Studio
+- الروائيون الذين يتتبعون الشخصيات والأماكن بنموذج محلي
+- تكامل بسيط للبدء هو Obsidian + إضافة Copilot موجَّهة لـ Ollama. وثيقة جلستك تعيش في ملاحظة Obsidian، وفصول مخطوطتك تعيش في نفس المستودع، وتولِّد مباشرة في نفس التطبيق دون تبديل السياق. انظر [Obsidian + إضافات النموذج اللغوي المحلي](/ar/power-local-llm/local-llm-with-obsidian-2026) للدليل التفصيلي.
+- **للكتابة الطويلة متطلبات نماذج مختلفة عن الخيال القصير.** الالتزام بالسياق والاتساق في اتباع التعليمات عبر جلسات ممتدة والقدرة على الحفاظ على الصوت عبر استدعاءات توليد متعددة هي العوامل الحاسمة. الصفوف أدناه نقاط انطلاق مأخوذة من بطاقة كل نموذج؛ لم تقيّم PromptQuorum هذه النماذج للخيال، وتصنّف لوحا
+- Qwen3.8-27B أو Gemma 4 31B
+- Qwen3.8-27B أو Llama 3.3 70B
+- أساس Seed-OSS-36B؛ تصف Nous Research توافقاً محايداً بوجه عام ونسب رفض أقل؛ Apache-2.0؛ وضع استدلال هجين
+- **لصق المخطوطة الكاملة في السياق.** حتى عندما يعلن النموذج عن نافذة 128K–1M، تُستخدم المدخلات الطويلة بموثوقية أقل، لذا خطِّط لنحو 32K رمز. استخدم تقنية وثيقة الجلسة — بطاقات شخصيات وملخصات فصول مضغوطة.
+- [بطاقة نموذج Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) و[بطاقة نموذج Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — المعاملات والسياق الأصلي (262,144 و1,048,576 رمز)، Apache-2.0
+- [بطاقة نموذج Gemma 4 31B](https://huggingface.co/google/gemma-4-31B-it) — نموذج كثيف بحجم 31B، وسياق 256K، وApache 2.0
+- [بطاقة نموذج Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B) — أساس Seed-OSS-36B، واستدلال هجين، و"broadly neutral alignment"
+- [بطاقة نموذج Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) — إجمالي 2.8 تريليون معامل و104 مليارات نشطة، سياق نحو مليون رمز، Kimi K3 License
+- [توثيق Command A+](https://docs.cohere.com/docs/command-a-plus) و[إعلان Mistral Large 4](https://mistral.ai/news/mistral-large-4-oss/) — أعداد المعاملات وتراخيص نماذج الخوادم
+- [ملاحظات إصدار Scrivener](https://www.literatureandlatte.com/scrivener/release-notes) — الإصدارات من 3.4.0 إلى 3.5.2 (ديسمبر 2025): لا إدخالات للإضافات أو API؛ "Scrivener itself contains no AI"
+- [توثيق LM Studio](https://lmstudio.ai/docs/app/basics) و[الإعدادات المسبقة](https://lmstudio.ai/docs/app/presets) — تحميل النماذج وإعدادات موجّه النظام
+- [LocalProse](https://www.localprose.com/en) و[Novel Mage](https://novelmage.com/) — صفحتا الشركتين لتطبيقَي كتابة متخصصَين
+- [مستودع Continue](https://github.com/continuedev/continue) — يذكر أنه لم يعد يُصان بنشاط
+- تعلن النماذج عن 128K إلى 1M رمز، لكن PromptQuorum توصي بالتخطيط لنحو 32K رمز (~24,000 كلمة) في كل عملية توليد، لأن أبحاث السياقات الطويلة تُظهر أن النماذج تستخدم منتصف المدخلات الطويلة بموثوقية أقل. هذه قاعدة تخطيط حذرة وليست حداً مقيساً لكل نموذج، لذا اختبر نموذجك. تُبقي تقنية وثيقة الجلسة سياق الع
+- بالنسبة لكتّاب السيناريو الذين يحتاجون إلى توليد محتوى ناضج (عنف، علم نفس مظلم، شخصيات معقدة أخلاقياً)، يمنحك النموذج المحلي تحكماً في النموذج وسلوك الرفض لديه — فبعض النماذج المستضافة ترفض أو تخفف محتوى يظهر في السيناريوهات الدرامية، وتتغير سياسات الخدمات المستضافة بمرور الوقت. والنموذج المحلي قليل
+- نهج ثلاثي الخطوات: (1) أضف سجل كلام الشخصية إلى وثيقة الجلسة. (2) ولِّد 3–5 أسطر حوار مثالية لهذه الشخصية في سياق محايد كخطوة معايرة في بداية الجلسة. (3) استخدم تلك الأسطر كمثال في أمر الحوار: "اكتب الحوار بنفس السجل الموجود في هذه الأمثلة: [الصق الأمثلة]." تساعد خطوة المعايرة على إبقاء صوت الشخصية 
+- هل يمكنني تشغيل Kimi K3 محلياً لصياغة الروايات؟
+- ليس على أجهزة المستهلكين. يعلن Kimi K3 عن سياق بنحو مليون رمز، لكنه نموذج mixture-of-experts بإجمالي 2.8 تريليون معامل (104 مليارات نشطة). عند 4 بت ستبلغ الأوزان وحدها نحو 1.4 TB (تقدير PromptQuorum)، فيحتاج إلى خادم بعدة وحدات GPU. للعمل محلياً بالكامل يكفي نموذج كثيف بحجم 27B–70B مع تقنية وثيقة ال
+- يعلن Qwen4-35B-A3B عن سياق أصلي بحجم 1,048,576 رمز، ويعلن Qwen3.8-27B عن 262,144 رمز أصلياً قابلة للتمديد حتى 1,000,000 (بحسب بطاقتي النموذجين). يحتاج السياق الطويل إلى ذاكرة KV فوق الأوزان، لذا يتطلب تشغيل مليون رمز ذاكرة أكبر بكثير من إعداد المستهلك المعتاد؛ ولم تقِس PromptQuorum هذا المتطلب. وقد 
+- ما نماذج LLM المحلية المناسبة لكتابة الروايات؟
+- نقاط البداية الشائعة: Qwen3.8-27B أو Gemma 4 31B لبطاقة بذاكرة 24 GB، وLlama 3.3 70B إذا توفرت نحو 40 GB أو أكثر لنسخة 4 بت (تقدير). ويُعد Hermes 4.3 36B خياراً قليل الرفض للخيال الناضج. لم تقيّم PromptQuorum أياً منها للخيال، لذا ولِّد المشهد نفسه بنموذجين في Ollama أو LM Studio واحتفظ بالأنسب صوتا
+- ما الموجّه الذي يجعل نموذجاً محلياً يكتب الفصل التالي؟
+- لا تطلب الفصل كله دفعة واحدة. قسّمه إلى مشاهد من ورقة الإيقاعات واطلب كل مشهد: «اتبع وثيقة الجلسة. الفصل 5، المشهد 2. وجهة النظر: [الاسم]. يجب أن يحقق المشهد: [جملة واحدة]. انتهِ بـ: [صورة أو شعور]. نحو 400 كلمة. بلا تلخيص، المشهد فقط». ثم أضف جملتين إلى ملخص الفصل واطلب المشهد التالي.
+- كيف أستخدم LM Studio لكتابة الروايات؟
+- ثبّت LM Studio ونزّل نموذجاً من تبويب Discover وحمّله في تبويب Chat. ضع وثيقة الجلسة وتعليمات الكتابة في موجّه النظام واحفظها كـ Preset يجمع موجّه النظام وإعداداته. من My Models (أيقونة الترس) اضبط طول سياق يتسع للوثيقة والمشهد، مثلاً 8,192 رمزاً أو أكثر. اطلب مشهداً واحداً في كل محادثة ثم ابدأ محاد
+- هل ينطبق قانون الخصوصية عند الكتابة بنموذج محلي؟
+- تشغيل النموذج محلياً يعني أن موجّهاتك لا تُرسل إلى مزود سحابي، لكنه لا يلغي حماية البيانات. إذا تضمنت الموجّهات بيانات أشخاص حقيقيين فقد تنطبق أنظمة مثل نظام حماية البيانات الشخصية (PDPL) أو GDPR. والشخصيات المختلقة تماماً حالة مختلفة. هذه معلومات عامة وليست استشارة قانونية.
+- ما الحدود القانونية للخيال الجنسي أو العنيف المكتوب بنموذج محلي؟
+- يسري القانون على النص سواء كتبه إنسان أو نموذج. ويختلف تنظيم المحتوى المتعلق بالقاصرين والمواد الفاحشة والعنف من بلد إلى آخر، خاصة عند النشر أو المشاركة، وكثير من الدول العربية يشدد القيود. تشغيل النموذج محلياً لا يغيّر ذلك. راجع قانون بلدك قبل النشر؛ هذه ليست استشارة قانونية.
+- [Continue.dev مقابل Cline مقابل Aider: أفضل مساعد كود محلي](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local) — إضافات محررات للكود يمكن استخدامها أيضاً لصياغة النثر بنموذج محلي؛ ومستودع Continue لم يعد يُصان.
+- 모델 출발점(모델 카드의 사양): Qwen3.8-27B, Gemma 4 31B, Llama 3.3 70B. PromptQuorum은 소설용으로 평가하지 않았습니다.
+- 컨텍스트 윈도 계획 기준: 모델은 128K–1M 토큰을 내세우지만 긴 컨텍스트의 품질은 고르지 않으므로 1회 생성당 약 32K로 계획하십시오.
+- Hermes 4.3 36B 같은 거부가 적은 fine-tune도 같은 워크플로로 성숙한 소설에 쓸 수 있습니다. 모델별 라이선스를 확인하십시오.
+- **컨텍스트 윈도 계획 기준: 명목상 128K–1M 토큰, 계획은 약 32K.** 모델은 긴 입력의 중간을 덜 안정적으로 활용하므로("Lost in the Middle") 1회 생성당 약 32K 토큰(약 24,000 단어)으로 계획하고, 전체 원고 대신 세션 문서 기법을 사용하십시오.
+- **실행할 수 있는 모델을 고르고, 본인의 장면으로 시험해 보십시오.** 27B–31B급 dense 모델(Qwen3.8-27B, Gemma 4 31B)과 Llama 3.3 70B가 흔한 출발점입니다. PromptQuorum은 이 중 어느 것도 소설용으로 평가하지 않았으며, 공개된 창작 글쓰기 리더보드도 모델 순위가 서로 다릅니다.
+- **거부가 적은 모델(Hermes 4.3 36B)은 설정 변경 없이 이 워크플로에 적합합니다.** 성숙한 소설을 위해 Ollama 모델만 전환하면 되며, 세션 문서 및 장면 생성 기법은 동일합니다. 용도에 맞는지 모델별 라이선스를 확인하십시오.
+- **모델 출발점(모델 카드 기준):** Qwen3.8-27B(dense, Apache-2.0, 262,144 토큰 컨텍스트), Gemma 4 31B(dense, Apache-2.0, 256K 컨텍스트), Llama 3.3 70B(dense, 128K 컨텍스트, Llama 3.3 Community License).
+- **컨텍스트 윈도 계획 상한:** 1회 생성당 ~32K 토큰(~24,000 단어); 모델은 128K–1M 토큰을 내세우지만 이는 상한일 뿐 품질 보증이 아닙니다.
+- **Ollama와 함께 작동하는 집필 도구:** Scrivener (출력 붙여넣기; 문서화된 플러그인 API 없음), Obsidian (로컬 플러그인 또는 스크립트를 통해), VS Code (Cline 또는 직접 API 호출을 통해), 순수 터미널.
+- **거부가 적은 옵션:** 성숙한 소설을 위한 Hermes 4.3 36B(Seed-OSS-36B 기반); 동일한 워크플로, 동일한 세션 문서 기법.
+- 컨텍스트 계획: 작업 상한 32K 토큰(약 24,000단어), 오픈 모델은 128K–1M 토큰을 내세움.
+- **모델이 훨씬 큰 윈도를 내세우더라도 1회 생성당 약 32K 토큰으로 계획하십시오.** 이는 PromptQuorum의 보수적인 계획 규칙이며 측정된 한계가 아닙니다. 긴 컨텍스트 연구(Liu 외, "Lost in the Middle")에서는 모델이 긴 입력의 처음과 끝에 있는 정보를 중간에 있는 정보보다 더 안정적으로 활용하고, 입력이 길어질수록 품질이 떨어질 수 있다고 보고되어 있습니다. 새 모델은 훨씬 큰 윈도를 내세우므로 — Qwen3.8-27B는 네이티브 262,144 토큰, Gemma 4 31B는 256K — 사용하는 모
+- **Ollama는 로컬호스트에서 OpenAI 호환 API를 노출하며, 점점 더 많은 작가 지향 도구들이 이에 연결됩니다.** 다음은 흔히 쓰는 연결 방법입니다.
+- Cline 확장 → Ollama(Continue 확장은 유지보수 중단)
+- [localprose.com](https://www.localprose.com/en)
+- 로컬 AI가 내장된 전용 앱(AI 기능은 유료 Pro 라이선스)
+- 구조·인물 관리와 로컬 AI 도움을 한 앱에서 원하는 작가
+- [novelmage.com](https://novelmage.com/)
+- 유료 데스크톱 앱; Ollama와 LM Studio에 연결
+- 인물·장소를 추적하며 로컬 모델로 쓰려는 소설가
+- 시작하기에 간단한 통합은 Ollama를 가리키는 Obsidian + Copilot 플러그인입니다. 세션 문서는 Obsidian 노트에 있고, 원고 챕터는 동일한 vault에 있으며, 컨텍스트 전환 없이 동일한 앱에서 직접 생성합니다. Copilot 플러그인은 선택한 텍스트 또는 현재 노트를 Ollama에 전달하고 인라인으로 완성을 반환합니다. 상세 가이드는 [Obsidian + 로컬 LLM 플러그인](/ko/power-local-llm/local-llm-with-obsidian-2026)을 참조하십시오.
+- **장문 집필은 단편 소설과 다른 모델 요구 사항을 가집니다.** 컨텍스트 준수, 긴 세션에 걸친 일관된 지시 따르기, 여러 생성 호출에 걸쳐 목소리를 유지하는 능력이 결정적 요소입니다. 아래 행은 각 모델 카드에서 가져온 출발점이며, PromptQuorum은 이 모델들을 소설용으로 평가하지 않았습니다. 공개된 창작 글쓰기 리더보드도 모델 순위가 서로 다르므로, 본인의 장면으로 두 후보를 시험하십시오. Command A+(총 파라미터 2,180억 개, 활성 250억 개, Apache 2.0)와 Mistral Large 4(총 1조 
+- Qwen3.8-27B 또는 Gemma 4 31B
+- Qwen3.8-27B 또는 Llama 3.3 70B
+- Seed-OSS-36B 기반; Nous Research는 대체로 중립적인 정렬과 낮은 거부율이라고 설명; Apache-2.0; 하이브리드 추론 모드
+- **전체 원고를 컨텍스트에 붙여넣기.** 모델이 128K–1M 윈도를 내세우더라도 긴 입력은 덜 안정적으로 활용되므로 약 32K 토큰으로 계획하십시오. 세션 문서 기법 — 압축된 인물 카드와 챕터 요약 — 을 사용하십시오.
+- [Qwen3.8-27B 모델 카드](https://huggingface.co/Qwen/Qwen3.8-27B) 및 [Qwen4-35B-A3B 모델 카드](https://huggingface.co/Qwen/Qwen4-35B-A3B) — 파라미터, 네이티브 컨텍스트(262,144 및 1,048,576 토큰), Apache-2.0
+- [Gemma 4 31B 모델 카드](https://huggingface.co/google/gemma-4-31B-it) — dense 31B, 256K 컨텍스트, Apache 2.0
+- [Hermes 4.3 36B 모델 카드](https://huggingface.co/NousResearch/Hermes-4.3-36B) — Seed-OSS-36B 기반, 하이브리드 추론, "broadly neutral alignment"
+- [Kimi K3 모델 카드](https://huggingface.co/moonshotai/Kimi-K3) — 총 2.8조·활성 1,040억 파라미터, 약 100만 컨텍스트, Kimi K3 License
+- [Command A+ 문서](https://docs.cohere.com/docs/command-a-plus) 및 [Mistral Large 4 발표](https://mistral.ai/news/mistral-large-4-oss/) — 서버급 모델의 파라미터 수와 라이선스
+- [Scrivener 릴리스 노트](https://www.literatureandlatte.com/scrivener/release-notes) — 3.4.0~3.5.2(2025년 12월): 플러그인·API 항목 없음; "Scrivener itself contains no AI"
+- [LM Studio 문서](https://lmstudio.ai/docs/app/basics) 및 [프리셋](https://lmstudio.ai/docs/app/presets) — 모델 로드와 시스템 프롬프트 프리셋
+- [LocalProse](https://www.localprose.com/en) 및 [Novel Mage](https://novelmage.com/) — 전용 집필 앱 두 곳의 개발사 페이지
+- [Continue 저장소](https://github.com/continuedev/continue) — 더 이상 적극적으로 유지보수하지 않는다고 명시
+- 성숙한 콘텐츠(폭력, 어두운 심리, 도덕적으로 복잡한 인물)를 생성해야 하는 시나리오 작가에게 로컬 모델은 모델과 거부 동작을 직접 통제할 수 있다는 이점이 있습니다 — 일부 호스팅 모델은 드라마 시나리오에 나오는 내용을 거부하거나 완화하며, 호스팅 서비스의 정책은 시간이 지나며 바뀝니다. Hermes 4.3 36B 같은 거부가 적은 로컬 모델은 내장된 거부가 적지만, 생성하고 공개하는 콘텐츠에 대한 책임은 여전히 본인에게 있습니다. 형식 일관성은 주로 시스템 프롬프트의 지시에 달려 있으며 둘 다 작동합니다. 선택은 주로 콘텐츠 통
+- 세 단계 접근법: (1) 세션 문서에 인물의 말하기 방식을 추가하십시오 ("격식체, 축약형 피하기, \'제 생각에는...\'과 같은 수식어로 문장 시작"). (2) 세션 시작 시 보정 단계로서 중립적인 컨텍스트에서 이 인물의 샘플 대화 3–5 줄을 생성하십시오. (3) 대화 프롬프트에서 해당 샘플 줄을 예시로 사용하십시오: "이 예시들과 동일한 어조로 대화를 작성하라: [샘플 붙여넣기]." 보정 단계는 인물의 목소리를 일관되게 유지하는 데 도움이 됩니다.
+- 소설 집필에 Kimi K3를 로컬에서 실행할 수 있습니까?
+- 소비자용 하드웨어에서는 어렵습니다. Kimi K3는 약 100만 토큰 컨텍스트를 내세우지만 총 2.8조 파라미터(활성 1,040억)의 mixture-of-experts 모델입니다. 4비트에서도 가중치만 약 1.4TB(PromptQuorum 추정)라 다중 GPU 서버가 필요합니다. 완전 로컬 작업에는 27B~70B dense 모델과 세션 문서 기법으로 장편 분량을 다룰 수 있습니다. PromptQuorum은 Kimi K3를 테스트하지 않았습니다.
+- 모델 카드에 따르면 Qwen4-35B-A3B는 네이티브 1,048,576 토큰, Qwen3.8-27B는 네이티브 262,144 토큰(최대 1,000,000까지 확장)을 내세웁니다. 긴 컨텍스트는 가중치 외에 KV 캐시용 메모리가 필요하므로 100만 토큰 실행에는 일반 소비자 구성보다 훨씬 많은 메모리가 필요합니다. PromptQuorum은 필요량을 측정하지 않았습니다. 이 글의 세션 문서 기법은 100만 토큰 윈도 없이도 일관된 장문을 얻기 위한 방법입니다.
+- 소설 쓰기에 적합한 로컬 LLM은 무엇입니까?
+- 일반적인 출발점은 24GB GPU라면 Qwen3.8-27B 또는 Gemma 4 31B, 4비트 버전에 약 40GB 이상을 쓸 수 있다면(추정) Llama 3.3 70B입니다. 성숙한 소설에는 거부가 적은 Hermes 4.3 36B를 고려할 수 있습니다. PromptQuorum은 소설용으로 평가하지 않았으므로 Ollama나 LM Studio에서 같은 장면을 두 모델로 생성해 목소리가 맞는 쪽을 고르십시오. 한국어 모델은 [로컬 한국어 모델 안내](/ko/prompt-bites/best-korean-language-models-loca
+- 로컬 LLM에게 다음 챕터를 쓰게 하는 프롬프트는 무엇입니까?
+- 챕터 전체를 한 번에 요청하지 마십시오. 비트 시트를 바탕으로 장면을 나눠 각각 지시합니다. “세션 문서를 따르십시오. 5장 2장면. POV: [이름]. 이 장면에서 일어날 일: [한 문장]. [이미지 또는 감정]으로 끝내십시오. 약 800자. 요약 없이 장면만 쓰십시오.” 그다음 챕터 요약에 두 문장을 추가하고 다음 장면을 지시합니다.
+- LM Studio로 소설을 쓰려면 어떻게 합니까?
+- LM Studio를 설치하고 Discover 탭에서 모델을 내려받은 뒤 Chat 탭에서 불러옵니다. 세션 문서와 집필 지시를 시스템 프롬프트에 넣고 설정과 함께 Preset으로 저장합니다. My Models(톱니바퀴 아이콘)에서 세션 문서와 장면을 담을 컨텍스트 길이(예: 8,192 토큰 이상)를 설정합니다. 대화당 한 장면만 요청하고 다음 장면은 새 대화에서 시작합니다.
+- 로컬 LLM으로 글을 써도 개인정보 보호법이 적용됩니까?
+- 모델을 로컬에서 실행하면 프롬프트가 클라우드 업체로 전송되지 않지만 개인정보 보호 의무가 사라지는 것은 아닙니다. 프롬프트에 실존 인물의 정보가 있으면 개인정보 보호법(PIPA) 등이 적용될 수 있습니다. 완전히 창작된 인물은 다른 경우입니다. 일반 정보이며 법률 자문이 아닙니다.
+- 로컬 LLM으로 쓴 성적·폭력적 소설에는 어떤 법적 제한이 있습니까?
+- 법은 사람이 썼든 모델이 생성했든 글에 적용됩니다. 미성년자 관련 내용, 음란물, 폭력 묘사는 나라마다 다르게 규제되며 특히 게시·공유할 때 그렇습니다. 로컬 실행은 이 책임을 바꾸지 않습니다. 게시 전에 거주·게시 지역의 법을 확인하십시오. 법률 자문이 아닙니다.
+- [Continue.dev vs Cline vs Aider: 최고의 로컬 코드 보조](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 로컬 모델로 산문 초안에도 쓸 수 있는 코드 편집기 확장 비교. 참고로 Continue 저장소는 유지보수가 중단되었습니다.

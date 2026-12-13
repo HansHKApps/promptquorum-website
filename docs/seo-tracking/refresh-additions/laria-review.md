@@ -1,0 +1,446 @@
+
+## 2026-12-13 (vs origin/main)
+- Laria is a paid Android AI assistant from MiCK Software, an independent studio in France. According to its Google Play listing and the developer\'s website, it runs downloadable models on the phone and can also connect to cloud providers and private servers. This review is based on those sources and
+- According to the listing and the developer\'s privacy notice, downloaded local models run on the phone. Cloud providers, web search and some image services need a connection. The notice also describes optional telemetry thumbnails of some images, which can be switched off. None of this was tested.
+- Reach: Google Play shows 1K+ downloads and a 3.1 average from 96 reviews, so the track record is small and mixed.
+- This review is based on the Google Play listing, the developer\'s product page and its privacy notice. PromptQuorum did not run, test or benchmark the app.
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (paid install; $3.99 on the US store on December 13, 2026; other stores differ)
+- Last updated on Google Play: November 12, 2026 (release note: "Improved stability"). The Play listing shows no version number, so none is stated for the current build.
+- **Online providers and endpoints.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, Ollama-compatible endpoints and OpenAI-compatible private servers; the developer\'s page adds LM Studio, vLLM, LocalAI, llama.cpp server, Home Assistant and OpenClaw.
+- **According to the developer\'s privacy notice, local models run on your device, and an online feature sends its provider the data it needs, such as a prompt or an image.** The notice also says that Laria 2026g sends optional, low-resolution telemetry thumbnails of custom avatars, custom backgrounds
+- The Google Play Data safety section says "No data collected", states that data is not encrypted and cannot be deleted, and lists Location among the data types that may be shared with third parties. The listing does not explain how "No data collected" fits with the thumbnail upload in the privacy not
+- **Hands-on performance.** Speed, battery use and answer quality were not assessed. Some August and October 2026 Google Play reviews report freezes, crashes or very slow replies on certain phones, and the developer replied with settings to try; these are user reports, not tested here.
+- **Version.** The Play listing shows no version number. The privacy notice mentions "Laria 2026g" without saying whether it is the current build.
+- Local AI app with characters and image generation
+- Google Play shows an update on November 12, 2026, and the developer\'s site lists Laria among its projects in progress.
+- The listing says downloaded local models allow private on-device chat. Cloud providers, web search and some image services need an internet connection. PromptQuorum has not tested Laria in airplane mode.
+- No. Google Play sells it as a paid install, $3.99 on the US store on December 13, 2026; the listing shows no in-app purchase or ads label.
+- Does Laria send any data when you use it?
+- According to the developer\'s privacy notice, local models run on your phone. Online features send their provider what they need, and Laria 2026g sends optional low-resolution thumbnails of custom avatars, custom backgrounds and images opened or saved in FX to MiCK Software. You can switch that off 
+- What can you try if Laria is slow or crashes?
+- In replies to Google Play reviews, the developer suggested turning CPU acceleration off for some local models, such as Gemma 3 1B, and offered help by email. PromptQuorum has not tested these settings.
+- Laria is a paid Android assistant that combines downloadable on-device models with optional cloud providers, and it was updated on November 12, 2026. Against that stand a middling user rating (3.1 from 96 reviews), reports of crashes or slow replies on some phones, no public source code, optional im
+- [LARIA on Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — description, update date, downloads, ratings, content rating and Data safety section.
+- [Laria product page](https://mick-software.com/main/laria.html) — the developer\'s feature overview, endpoint list and model overview.
+- [MiCK Software privacy notice](https://mick-software.com/main/privacy-notice.html) — data handling for local and online use.
+- [MiCK Software](https://mick-software.com/main/) — the studio\'s site with its app list and project status.
+- [Layla Review](/power-local-llm/layla-review) — a local AI app for Android and iOS.
+- Laria ist ein kostenpflichtiger KI-Assistent für Android von MiCK Software, einem unabhängigen Studio in Frankreich. Laut Google-Play-Eintrag und Website des Entwicklers führt die App herunterladbare Modelle auf dem Telefon aus und kann sich zusätzlich mit Cloud-Anbietern und privaten Servern verbin
+- Laut Eintrag und Datenschutzerklärung des Entwicklers laufen heruntergeladene lokale Modelle auf dem Telefon. Cloud-Anbieter, Websuche und manche Bilddienste brauchen eine Verbindung. Die Erklärung beschreibt zudem optionale Telemetrie-Vorschaubilder mancher Bilder, die sich abschalten lässt. Nichts
+- Reichweite: Google Play zeigt 1K+ Downloads und einen Durchschnitt von 3,1 bei 96 Bewertungen; die Erfolgsbilanz ist also klein und gemischt.
+- Diese Rezension stützt sich auf den Google-Play-Eintrag, die Produktseite des Entwicklers und seine Datenschutzerklärung. PromptQuorum hat die App weder ausgeführt noch getestet oder einem Benchmark unterzogen.
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (kostenpflichtige Installation; 2,99 € im deutschen Store am 13. Dezember 2026; andere Stores weichen ab)
+- Zuletzt bei Google Play aktualisiert: 12. November 2026 (Hinweis zur Version: „Improved stability“). Der Play-Eintrag zeigt keine Versionsnummer, daher wird für den aktuellen Stand keine angegeben.
+- **Online-Anbieter und Endpunkte.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, Ollama-kompatible Endpunkte und OpenAI-kompatible private Server; die Seite des Entwicklers ergänzt LM Studio, vLLM, LocalAI, den llama.cpp-Server, Home Assistant und OpenClaw.
+- **Laut Datenschutzerklärung des Entwicklers laufen lokale Modelle auf Ihrem Gerät, und eine Online-Funktion übermittelt ihrem Anbieter die nötigen Daten, etwa eine Eingabe oder ein Bild.** Laut Erklärung sendet Laria 2026g außerdem optionale, niedrig aufgelöste Telemetrie-Vorschaubilder eigener Avat
+- Der Abschnitt „Datensicherheit“ bei Google Play nennt „Keine Daten erhoben“, gibt an, dass Daten nicht verschlüsselt werden und nicht gelöscht werden können, und führt Standort unter den Datentypen auf, die an Dritte weitergegeben werden können. Der Eintrag erklärt nicht, wie „Keine Daten erhoben“ z
+- **Praxisleistung.** Tempo, Akkuverbrauch und Antwortqualität wurden nicht bewertet. Einige Google-Play-Rezensionen vom August und Oktober 2026 berichten von Hängern, Abstürzen oder sehr langsamen Antworten auf bestimmten Telefonen, und der Entwickler antwortete mit Einstellungen zum Ausprobieren; da
+- **Version.** Der Play-Eintrag zeigt keine Versionsnummer. Die Datenschutzerklärung nennt „Laria 2026g“, ohne zu sagen, ob das der aktuelle Stand ist.
+- Lokale KI-App mit Charakteren und Bildgenerierung
+- Google Play zeigt ein Update vom 12. November 2026, und die Website des Entwicklers führt Laria unter den laufenden Projekten.
+- Funktioniert Laria offline?
+- Laut Eintrag ermöglichen heruntergeladene lokale Modelle privaten Chat auf dem Gerät. Cloud-Anbieter, Websuche und manche Bilddienste brauchen eine Internetverbindung. PromptQuorum hat Laria nicht im Flugmodus getestet.
+- Nein. Google Play verkauft die App als kostenpflichtige Installation, 2,99 € im deutschen Store am 13. Dezember 2026; der Eintrag zeigt kein Label für In-App-Käufe oder Werbung.
+- Sendet Laria bei der Nutzung Daten?
+- Laut Datenschutzerklärung des Entwicklers laufen lokale Modelle auf Ihrem Telefon. Online-Funktionen senden ihrem Anbieter, was sie benötigen, und Laria 2026g sendet optionale, niedrig aufgelöste Vorschaubilder eigener Avatare, eigener Hintergründe und in FX geöffneter oder gespeicherter Bilder an M
+- Was tun, wenn Laria langsam ist oder abstürzt?
+- In Antworten auf Google-Play-Rezensionen riet der Entwickler, bei manchen lokalen Modellen wie Gemma 3 1B die CPU-Beschleunigung auszuschalten, und bot Hilfe per E-Mail an. PromptQuorum hat diese Einstellungen nicht getestet.
+- Laria ist ein kostenpflichtiger Android-Assistent, der herunterladbare On-Device-Modelle mit optionalen Cloud-Anbietern verbindet und am 12. November 2026 aktualisiert wurde. Dem stehen eine mittelmäßige Nutzerbewertung (3,1 bei 96 Bewertungen), Berichte über Abstürze oder langsame Antworten auf ein
+- [LARIA bei Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — Beschreibung, Aktualisierungsdatum, Downloads, Bewertungen, Altersfreigabe und Abschnitt „Datensicherheit“.
+- [Laria-Produktseite](https://mick-software.com/main/laria.html) — Funktionsübersicht, Endpunktliste und Modellübersicht des Entwicklers.
+- [Datenschutzerklärung von MiCK Software](https://mick-software.com/main/privacy-notice.html) — Datenverarbeitung bei lokaler und Online-Nutzung.
+- [MiCK Software](https://mick-software.com/main/) — Website des Studios mit App-Liste und Projektstatus.
+- [Layla-Rezension](/de/power-local-llm/layla-review) — eine lokale KI-App für Android und iOS.
+- Laria es un asistente de IA de pago para Android de MiCK Software, un estudio independiente de Francia. Según su ficha de Google Play y el sitio del desarrollador, ejecuta modelos descargables en el teléfono y también puede conectarse a proveedores en la nube y servidores privados. Esta reseña se ba
+- Según la ficha y el aviso de privacidad del desarrollador, los modelos locales descargados se ejecutan en el teléfono. Los proveedores en la nube, la búsqueda web y algunos servicios de imagen necesitan conexión. El aviso describe además miniaturas de telemetría opcionales de algunas imágenes, que s
+- Alcance: Google Play muestra más de 1000 descargas y una media de 3,1 con 96 reseñas, así que su trayectoria es pequeña y desigual.
+- Esta reseña se basa en la ficha de Google Play, la página de producto del desarrollador y su aviso de privacidad. PromptQuorum no ha ejecutado, probado ni medido la app.
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (instalación de pago; 1,99 € en la tienda de España el 13 de diciembre de 2026; en otras varía)
+- Última actualización en Google Play: 12 de noviembre de 2026 (nota de la versión: «Improved stability»). La ficha de Play no muestra número de versión, así que no se indica ninguno para la versión actual.
+- **Proveedores y endpoints en línea.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, endpoints compatibles con Ollama y servidores privados compatibles con OpenAI; la página del desarrollador añade LM Studio, vLLM, LocalAI, el servidor llama.cpp, Home Assistant y OpenClaw.
+- **Según el aviso de privacidad del desarrollador, los modelos locales se ejecutan en tu dispositivo, y una función en línea envía a su proveedor los datos que necesita, como un prompt o una imagen.** El aviso indica además que Laria 2026g envía a MiCK Software miniaturas de telemetría opcionales y d
+- La sección de seguridad de los datos de Google Play dice que no se recogen datos, indica que los datos no se cifran y no se pueden eliminar, e incluye la ubicación entre los tipos de datos que pueden compartirse con terceros. La ficha no explica cómo encaja la frase de que no se recogen datos con la
+- **Rendimiento real.** No se evaluaron la velocidad, el consumo de batería ni la calidad de las respuestas. Algunas reseñas de Google Play de agosto y octubre de 2026 mencionan bloqueos, cierres o respuestas muy lentas en ciertos teléfonos, y el desarrollador respondió con ajustes para probar; son in
+- **Versión.** La ficha de Play no muestra número de versión. El aviso de privacidad menciona «Laria 2026g» sin decir si es la versión actual.
+- App de IA local con personajes y generación de imágenes
+- Google Play muestra una actualización del 12 de noviembre de 2026, y el sitio del desarrollador incluye a Laria entre sus proyectos en curso.
+- ¿Laria funciona sin conexión?
+- Según la ficha, los modelos locales descargados permiten chatear en privado en el dispositivo. Los proveedores en la nube, la búsqueda web y algunos servicios de imagen necesitan internet. PromptQuorum no ha probado Laria en modo avión.
+- No. Google Play la vende como instalación de pago, 1,99 € en la tienda de España el 13 de diciembre de 2026; la ficha no muestra etiqueta de compras integradas ni de anuncios.
+- ¿Laria envía datos al usarla?
+- Según el aviso de privacidad del desarrollador, los modelos locales se ejecutan en tu teléfono. Las funciones en línea envían a su proveedor lo que necesitan, y Laria 2026g envía a MiCK Software miniaturas opcionales de baja resolución de avatares propios, fondos propios e imágenes abiertas o guarda
+- ¿Qué probar si Laria va lenta o se cierra?
+- En respuestas a reseñas de Google Play, el desarrollador sugirió desactivar la aceleración por CPU en algunos modelos locales, como Gemma 3 1B, y ofreció ayuda por correo. PromptQuorum no ha probado estos ajustes.
+- Laria es un asistente de pago para Android que combina modelos descargables en el dispositivo con proveedores en la nube opcionales, y se actualizó el 12 de noviembre de 2026. En contra están una valoración media discreta (3,1 con 96 reseñas), informes de cierres o respuestas lentas en algunos teléf
+- [LARIA en Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — descripción, fecha de actualización, descargas, valoraciones, clasificación de contenido y sección «Seguridad de los datos».
+- [Página de producto de Laria](https://mick-software.com/main/laria.html) — vista general de funciones, lista de endpoints y vista general de modelos del desarrollador.
+- [Aviso de privacidad de MiCK Software](https://mick-software.com/main/privacy-notice.html) — tratamiento de datos en uso local y en línea.
+- [MiCK Software](https://mick-software.com/main/) — sitio del estudio con su lista de apps y el estado de sus proyectos.
+- [Reseña de Layla](/es/power-local-llm/layla-review) — una app de IA local para Android e iOS.
+- Laria est un assistant IA payant pour Android, édité par MiCK Software, un studio indépendant en France. Selon sa fiche Google Play et le site du développeur, il exécute des modèles téléchargeables sur le téléphone et peut aussi se connecter à des fournisseurs cloud et à des serveurs privés. Ce test
+- Selon la fiche et la notice de confidentialité du développeur, les modèles locaux téléchargés s’exécutent sur le téléphone. Les fournisseurs cloud, la recherche web et certains services d’image exigent une connexion. La notice décrit aussi des vignettes de télémétrie facultatives de certaines images
+- Audience : Google Play affiche plus de 1 000 téléchargements et une moyenne de 3,1 sur 96 avis ; le bilan est donc modeste et mitigé.
+- Ce test s’appuie sur la fiche Google Play, la page produit du développeur et sa notice de confidentialité. PromptQuorum n’a ni lancé, ni testé, ni mesuré l’application.
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (payante ; 2,49 € sur la boutique française le 13 décembre 2026 ; prix variable ailleurs)
+- Dernière mise à jour sur Google Play : 12 novembre 2026 (note de version : « Improved stability »). La fiche Play n’affiche aucun numéro de version ; aucun n’est donc indiqué pour la version actuelle.
+- **Fournisseurs et points d’accès en ligne.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, points d’accès compatibles Ollama et serveurs privés compatibles OpenAI ; la page du développeur ajoute LM Studio, vLLM, LocalAI, le serveur llama.cpp, Home Assistant et OpenClaw.
+- **Selon la notice de confidentialité du développeur, les modèles locaux s’exécutent sur votre appareil, et une fonction en ligne transmet à son fournisseur les données nécessaires, par exemple un prompt ou une image.** La notice indique aussi que Laria 2026g envoie à MiCK Software des vignettes de t
+- La section « Sécurité des données » de Google Play indique qu’aucune donnée n’est collectée, précise que les données ne sont pas chiffrées et ne peuvent pas être supprimées, et cite la position parmi les types de données pouvant être partagés avec des tiers. La fiche n’explique pas comment l’absence
+- **Performances réelles.** La vitesse, la consommation de batterie et la qualité des réponses n’ont pas été évaluées. Certains avis Google Play d’août et d’octobre 2026 signalent des blocages, des plantages ou des réponses très lentes sur certains téléphones, et le développeur a répondu avec des régl
+- **Version.** La fiche Play n’affiche aucun numéro de version. La notice de confidentialité mentionne « Laria 2026g » sans préciser s’il s’agit de la version actuelle.
+- Application d’IA locale avec personnages et génération d’images
+- Google Play affiche une mise à jour du 12 novembre 2026, et le site du développeur classe Laria parmi ses projets en cours.
+- Laria fonctionne-t-il hors ligne ?
+- Selon la fiche, les modèles locaux téléchargés permettent de discuter en privé sur l’appareil. Les fournisseurs cloud, la recherche web et certains services d’image exigent une connexion internet. PromptQuorum n’a pas testé Laria en mode avion.
+- Non. Google Play le vend en installation payante, 2,49 € sur la boutique française le 13 décembre 2026 ; la fiche n’affiche aucune mention d’achats intégrés ni de publicité.
+- Laria envoie-t-il des données à l’usage ?
+- Selon la notice de confidentialité du développeur, les modèles locaux s’exécutent sur votre téléphone. Les fonctions en ligne envoient à leur fournisseur ce dont elles ont besoin, et Laria 2026g envoie à MiCK Software des vignettes facultatives en basse résolution des avatars personnalisés, des fond
+- Que faire si Laria est lent ou plante ?
+- Dans des réponses à des avis Google Play, le développeur a conseillé de désactiver l’accélération CPU pour certains modèles locaux, comme Gemma 3 1B, et proposé son aide par e-mail. PromptQuorum n’a pas testé ces réglages.
+- Laria est un assistant Android payant qui associe des modèles téléchargeables sur l’appareil à des fournisseurs cloud optionnels, mis à jour le 12 novembre 2026. En face : une note utilisateur moyenne (3,1 sur 96 avis), des plantages ou des réponses lentes signalés sur certains téléphones, aucun cod
+- [LARIA sur Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — description, date de mise à jour, téléchargements, notes, classification de contenu et section « Sécurité des données ».
+- [Page produit de Laria](https://mick-software.com/main/laria.html) — aperçu des fonctions, liste des points d’accès et aperçu des modèles du développeur.
+- [Politique de confidentialité de MiCK Software](https://mick-software.com/main/privacy-notice.html) — traitement des données en usage local et en ligne.
+- [MiCK Software](https://mick-software.com/main/) — site du studio avec sa liste d’applications et l’état de ses projets.
+- [Test de Layla](/fr/power-local-llm/layla-review) — une application d’IA locale pour Android et iOS.
+- LariaはフランスのインディースタジオMiCK Softwareが開発した、有料のAndroid向けAIアシスタントです。Google Playの掲載情報と開発者のサイトによると、ダウンロードしたモデルを端末上で動かし、クラウドプロバイダーやプライベートサーバーにも接続できます。本レビューはこれらの情報と開発者のプライバシー通知に基づいています。PromptQuorumはこのアプリを試していません。
+- 掲載情報と開発者のプライバシー通知によると、ダウンロードしたローカルモデルは端末上で動きます。クラウドプロバイダー、ウェブ検索、一部の画像サービスには接続が必要です。通知には一部の画像のサムネイルを送る任意のテレメトリーも記載されており、無効にできます。いずれも未検証です。
+- 実績:Google Playのダウンロード数は1,000回以上、評価は96件で平均3.1です。実績は小規模で評価も分かれています。
+- 本レビューはGoogle Playの掲載情報、開発者の製品ページ、プライバシー通知に基づいています。PromptQuorumはアプリの実行、テスト、ベンチマークを行っていません。
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria)(有料インストール。2026年12月13日時点の日本のストアでは¥490。ストアにより異なります)
+- Google Playでの最終更新:2026年11月12日(更新内容:「Improved stability」)。Playの掲載ページにはバージョン番号がないため、現行版の番号は記載していません。
+- **オンラインプロバイダーとエンドポイント。** Gemini、OpenAI、OpenRouter、Anthropic、xAI/Grok、Ollama互換エンドポイント、OpenAI互換のプライベートサーバー。開発者のページはさらにLM Studio、vLLM、LocalAI、llama.cppサーバー、Home Assistant、OpenClawを挙げています。
+- **開発者のプライバシー通知によると、ローカルモデルは端末上で動き、オンライン機能はプロンプトや画像など必要なデータをそのプロバイダーに送ります。** 同通知では、Laria 2026gがカスタムアバター、カスタム背景、FXで開いたり保存したりした画像の低解像度サムネイルを、任意のテレメトリーとしてMiCK Softwareに送るとも記載しています。About → Limited telemetryで無効にできます。許可した場合、「現在地」に設定した天気リマインダーのためにアプリを閉じていてもおおよその位置情報を使い、座標をOpen-Meteoに送ります。
+- Google Playの「データセーフティ」欄には「データは収集されません」とある一方、データは暗号化されず削除もできないと記され、第三者と共有される可能性があるデータの種類に位置情報が挙げられています。「収集されない」という記載と、プライバシー通知のサムネイル送信との関係は、掲載情報では説明されていません。
+- **実際の性能。** 速度、電池消費、回答品質は評価していません。2026年8月と10月のGoogle Playレビューには、一部の端末でフリーズ、クラッシュ、非常に遅い応答が起きたという報告があり、開発者は試すべき設定を返信しています。いずれもユーザーの報告で、ここでは検証していません。
+- **バージョン。** Playの掲載ページにはバージョン番号がありません。プライバシー通知には「Laria 2026g」とありますが、現行版かどうかは書かれていません。
+- Google Playには2026年11月12日の更新が表示されており、開発者のサイトはLariaを進行中のプロジェクトに挙げています。
+- 掲載情報によると、ダウンロードしたローカルモデルで端末上のプライベートなチャットができます。クラウドプロバイダー、ウェブ検索、一部の画像サービスにはインターネット接続が必要です。PromptQuorumは機内モードでのLariaを試していません。
+- いいえ。Google Playで有料インストールとして販売されており、2026年12月13日時点の日本のストアでは¥490です。掲載ページにアプリ内課金や広告の表示はありません。
+- 開発者のプライバシー通知によると、ローカルモデルは端末上で動きます。オンライン機能は必要なデータをプロバイダーに送り、Laria 2026gはカスタムアバター、カスタム背景、FXで開いたり保存したりした画像の任意の低解像度サムネイルをMiCK Softwareに送ります。About → Limited telemetryで無効にできます。
+- 開発者はGoogle Playのレビューへの返信で、Gemma 3 1Bなど一部のローカルモデルではCPUアクセラレーションをオフにするよう勧め、メールでの支援も案内しています。PromptQuorumはこれらの設定を試していません。
+- Lariaは、端末で動くダウンロードモデルと任意のクラウドプロバイダーを組み合わせる有料のAndroidアシスタントで、2026年11月12日に更新されました。一方で、ユーザー評価は中程度(96件で3.1)、一部の端末でのクラッシュや遅い応答の報告、公開ソースコードの不在、不要なら無効にすべき任意の画像テレメトリー、「Discretion Advised」付きのTeen指定、開発者ページにある性的に露骨なコンパニオン風サンプルといった点があります。クラウドと併せてローカルモデルを試したい人向けです。オープンソースや無料の選択肢を求める人は[PocketPal AI](/ja/power-loc
+- [Google Playの LARIA](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — 説明、更新日、ダウンロード数、評価、コンテンツ区分、データ セーフティ欄。。
+- [Laria 製品ページ](https://mick-software.com/main/laria.html) — 開発者による機能概要、エンドポイント一覧、モデル一覧。。
+- [MiCK Software プライバシー通知](https://mick-software.com/main/privacy-notice.html) — ローカル利用とオンライン利用でのデータの扱い。。
+- [MiCK Software](https://mick-software.com/main/) — アプリ一覧とプロジェクトの状況を載せたスタジオのサイト。。
+- [Layla レビュー](/ja/power-local-llm/layla-review) — AndroidとiOS向けのローカルAIアプリ。
+- Laria é um assistente de IA pago para Android da MiCK Software, um estúdio independente da França. Segundo a ficha no Google Play e o site do desenvolvedor, ele executa modelos baixáveis no celular e também pode se conectar a provedores na nuvem e servidores privados. Esta análise se baseia nessas f
+- Segundo a ficha e o aviso de privacidade do desenvolvedor, os modelos locais baixados rodam no celular. Provedores na nuvem, busca na web e alguns serviços de imagem precisam de conexão. O aviso também descreve miniaturas de telemetria opcionais de algumas imagens, que podem ser desativadas. Nada di
+- Alcance: o Google Play mostra mais de 1 mil downloads e média de 3,1 em 96 avaliações; o histórico é pequeno e misto.
+- Esta análise se baseia na ficha do Google Play, na página do produto do desenvolvedor e no aviso de privacidade. O PromptQuorum não executou, testou nem mediu o app.
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (instalação paga; R$ 10,99 na loja brasileira em 13 de dezembro de 2026; em outras muda)
+- Última atualização no Google Play: 12 de novembro de 2026 (nota da versão: “Improved stability”). A ficha do Play não mostra número de versão, por isso nenhum é informado para a versão atual.
+- **Provedores e endpoints online.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, endpoints compatíveis com Ollama e servidores privados compatíveis com OpenAI; a página do desenvolvedor acrescenta LM Studio, vLLM, LocalAI, servidor llama.cpp, Home Assistant e OpenClaw.
+- **Segundo o aviso de privacidade do desenvolvedor, os modelos locais rodam no seu aparelho, e um recurso online envia ao provedor os dados necessários, como um prompt ou uma imagem.** O aviso também diz que o Laria 2026g envia à MiCK Software miniaturas de telemetria opcionais, em baixa resolução, d
+- A seção de segurança dos dados do Google Play diz que nenhum dado é coletado, informa que os dados não são criptografados e não podem ser excluídos e cita a localização entre os tipos de dados que podem ser compartilhados com terceiros. A ficha não explica como a ausência de coleta se concilia com o
+- **Desempenho na prática.** Velocidade, consumo de bateria e qualidade das respostas não foram avaliados. Algumas avaliações no Google Play de agosto e outubro de 2026 relatam travamentos, falhas ou respostas muito lentas em certos celulares, e o desenvolvedor respondeu com ajustes para testar; são r
+- **Versão.** A ficha do Play não mostra número de versão. O aviso de privacidade cita “Laria 2026g” sem dizer se é a versão atual.
+- App de IA local com personagens e geração de imagens
+- O Google Play mostra uma atualização de 12 de novembro de 2026, e o site do desenvolvedor lista o Laria entre os projetos em andamento.
+- O Laria funciona offline?
+- Segundo a ficha, os modelos locais baixados permitem conversar em particular no aparelho. Provedores na nuvem, busca na web e alguns serviços de imagem precisam de internet. O PromptQuorum não testou o Laria em modo avião.
+- Não. O Google Play o vende como instalação paga, R$ 10,99 na loja brasileira em 13 de dezembro de 2026; a ficha não mostra indicação de compras no app nem de anúncios.
+- O Laria envia dados durante o uso?
+- Segundo o aviso de privacidade do desenvolvedor, os modelos locais rodam no seu celular. Recursos online enviam ao provedor o que precisam, e o Laria 2026g envia à MiCK Software miniaturas opcionais em baixa resolução de avatares personalizados, fundos personalizados e imagens abertas ou salvas no F
+- O que tentar se o Laria estiver lento ou fechar?
+- Em respostas a avaliações no Google Play, o desenvolvedor sugeriu desligar a aceleração por CPU em alguns modelos locais, como o Gemma 3 1B, e ofereceu ajuda por e-mail. O PromptQuorum não testou esses ajustes.
+- Laria é um assistente Android pago que combina modelos baixáveis no aparelho com provedores na nuvem opcionais e foi atualizado em 12 de novembro de 2026. Pesam contra uma avaliação mediana (3,1 em 96 avaliações), relatos de falhas ou respostas lentas em alguns celulares, a falta de código-fonte púb
+- [LARIA no Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — descrição, data de atualização, downloads, avaliações, classificação de conteúdo e seção «Segurança dos dados».
+- [Página do produto Laria](https://mick-software.com/main/laria.html) — visão geral de recursos, lista de endpoints e visão geral dos modelos do desenvolvedor.
+- [Aviso de privacidade da MiCK Software](https://mick-software.com/main/privacy-notice.html) — tratamento de dados no uso local e online.
+- [MiCK Software](https://mick-software.com/main/) — site do estúdio com a lista de apps e o status dos projetos.
+- [Análise do Layla](/pt/power-local-llm/layla-review) — um app de IA local para Android e iOS.
+- Laria مساعد ذكاء اصطناعي مدفوع لنظام Android من MiCK Software، وهو استوديو مستقل في فرنسا. وفقًا لصفحته في Google Play وموقع المطوّر، يشغّل نماذج قابلة للتنزيل على الهاتف ويمكنه أيضًا الاتصال بمزودين سحابيين وخوادم خاصة. تستند هذه المراجعة إلى تلك المصادر وإلى إشعار الخصوصية الخاص بالمطوّر؛ ولم يختب
+- وفقًا لصفحة المتجر وإشعار خصوصية المطوّر، تعمل النماذج المحلية المنزَّلة على الهاتف. أما المزودون السحابيون والبحث في الويب وبعض خدمات الصور فتحتاج إلى اتصال. ويصف الإشعار أيضًا صورًا مصغّرة اختيارية لبعض الصور تُرسل كبيانات قياس عن بُعد ويمكن إيقافها. لم يُختبر أي من ذلك.
+- الانتشار: تعرض Google Play أكثر من 1000 تنزيل ومتوسط تقييم 3.1 من 96 تقييمًا، فالسجل صغير ومتباين.
+- تستند هذه المراجعة إلى صفحة Google Play وصفحة المنتج لدى المطوّر وإشعار الخصوصية. لم يشغّل PromptQuorum التطبيق ولم يختبره ولم يقس أداءه.
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (تثبيت مدفوع؛ 3.99 دولارًا في المتجر الأمريكي في 13 ديسمبر 2026؛ ويختلف في غيره)
+- آخر تحديث في Google Play: 12 نوفمبر 2026 (ملاحظة الإصدار: «Improved stability»). لا تعرض صفحة المتجر رقم إصدار، لذلك لا يُذكر رقم للإصدار الحالي.
+- **المزودون ونقاط الاتصال عبر الإنترنت.** Gemini وOpenAI وOpenRouter وAnthropic وxAI/Grok ونقاط اتصال متوافقة مع Ollama وخوادم خاصة متوافقة مع OpenAI؛ وتضيف صفحة المطوّر LM Studio وvLLM وLocalAI وخادم llama.cpp وHome Assistant وOpenClaw.
+- **وفقًا لإشعار خصوصية المطوّر، تعمل النماذج المحلية على جهازك، وترسل الميزة المتصلة بالإنترنت إلى مزودها البيانات التي تحتاجها، مثل موجّه أو صورة.** ويذكر الإشعار أيضًا أن Laria 2026g يرسل إلى MiCK Software صورًا مصغّرة اختيارية منخفضة الدقة، ضمن بيانات القياس عن بُعد، للصور الرمزية والخلفيات المخصص
+- يذكر قسم أمان البيانات في Google Play أنه لا يتم جمع أي بيانات، ويشير إلى أن البيانات غير مشفّرة ولا يمكن حذفها، ويدرج الموقع ضمن أنواع البيانات التي قد تُشارك مع أطراف ثالثة. ولا توضّح الصفحة كيف يتوافق عدم الجمع مع رفع الصور المصغّرة الموصوف في إشعار الخصوصية.
+- **الأداء العملي.** لم تُقيَّم السرعة ولا استهلاك البطارية ولا جودة الإجابات. تذكر بعض مراجعات Google Play من أغسطس وأكتوبر 2026 حالات تجمّد أو انهيار أو بطء شديد في الرد على بعض الهواتف، وقد ردّ المطوّر بإعدادات للتجربة؛ وهي تقارير مستخدمين لم تُختبر هنا.
+- **الإصدار.** لا تعرض صفحة المتجر رقم إصدار. ويذكر إشعار الخصوصية «Laria 2026g» دون بيان ما إذا كان الإصدار الحالي.
+- تطبيق ذكاء اصطناعي محلي بشخصيات وتوليد صور
+- تعرض Google Play تحديثًا بتاريخ 12 نوفمبر 2026، ويدرج موقع المطوّر Laria ضمن مشاريعه الجارية.
+- وفقًا لصفحة المتجر، تتيح النماذج المحلية المنزَّلة محادثة خاصة على الجهاز. أما المزودون السحابيون والبحث في الويب وبعض خدمات الصور فتحتاج إلى الإنترنت. لم يختبر PromptQuorum التطبيق في وضع الطيران.
+- لا. تبيعه Google Play كتثبيت مدفوع بسعر 3.99 دولارًا في المتجر الأمريكي في 13 ديسمبر 2026؛ ولا تعرض الصفحة أي إشارة إلى مشتريات داخل التطبيق أو إعلانات.
+- هل يرسل Laria بيانات أثناء الاستخدام؟
+- وفقًا لإشعار خصوصية المطوّر، تعمل النماذج المحلية على هاتفك. ترسل الميزات المتصلة إلى مزودها ما تحتاجه، ويرسل Laria 2026g إلى MiCK Software صورًا مصغّرة اختيارية منخفضة الدقة للصور الرمزية والخلفيات المخصصة والصور المفتوحة أو المحفوظة في FX. ويمكنك إيقاف ذلك من About → Limited telemetry.
+- ماذا تجرّب إذا كان Laria بطيئًا أو ينهار؟
+- اقترح المطوّر في ردوده على مراجعات Google Play إيقاف تسريع المعالج (CPU) لبعض النماذج المحلية مثل Gemma 3 1B، وعرض المساعدة عبر البريد الإلكتروني. لم يختبر PromptQuorum هذه الإعدادات.
+- Laria مساعد مدفوع لنظام Android يجمع بين نماذج قابلة للتنزيل على الجهاز ومزودين سحابيين اختياريين، وقد حُدّث في 12 نوفمبر 2026. في المقابل: تقييم متوسط من المستخدمين (3.1 من 96 تقييمًا)، وتقارير عن انهيارات أو بطء في بعض الهواتف، وغياب الشيفرة المصدرية العامة، وقياس اختياري عن بُعد للصور يحسن إيقافه
+- [LARIA على Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — الوصف وتاريخ التحديث وعدد التنزيلات والتقييمات وتصنيف المحتوى وقسم «أمان البيانات».
+- [صفحة منتج Laria](https://mick-software.com/main/laria.html) — نظرة المطوّر العامة على الميزات وقائمة نقاط الاتصال ونظرته العامة على النماذج.
+- [إشعار الخصوصية لدى MiCK Software](https://mick-software.com/main/privacy-notice.html) — معالجة البيانات في الاستخدام المحلي والاستخدام عبر الإنترنت.
+- [MiCK Software](https://mick-software.com/main/) — موقع الاستوديو مع قائمة تطبيقاته وحالة مشاريعه.
+- [مراجعة Layla](/ar/power-local-llm/layla-review) — تطبيق ذكاء اصطناعي محلي لنظامي Android وiOS.
+- Laria 是法国独立工作室 MiCK Software 推出的一款付费 Android AI 助手。根据其 Google Play 页面和开发者网站,它可在手机上运行可下载的模型,也能连接云端服务商和私有服务器。本评测依据这些来源以及开发者的隐私声明;PromptQuorum 未测试该应用。
+- 根据商店页面和开发者的隐私声明,下载的本地模型在手机上运行。云端服务商、网页搜索和部分图像服务需要联网。声明还提到一项可关闭的可选遥测,会发送部分图片的缩略图。以上均未经测试。
+- 用户规模:Google Play 显示下载量 1000+,96 条评价平均 3.1 分,口碑规模较小且评价不一。
+- 本评测依据 Google Play 页面、开发者的产品页和隐私声明。PromptQuorum 未运行、测试或跑分该应用。
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria)(付费安装;2026年12月13日美国商店 $3.99,其他商店定价不同)
+- Google Play 最近更新:2026年11月12日(更新说明:“Improved stability”)。Play 页面未显示版本号,因此不标注当前版本号。
+- **在线服务商与接口。** Gemini、OpenAI、OpenRouter、Anthropic、xAI/Grok、兼容 Ollama 的接口和兼容 OpenAI 的私有服务器;开发者页面还列出 LM Studio、vLLM、LocalAI、llama.cpp 服务器、Home Assistant 和 OpenClaw。
+- **根据开发者的隐私声明,本地模型在你的设备上运行,在线功能会把所需数据(例如提示词或图片)发送给其服务商。** 声明还称,Laria 2026g 会把自定义头像、自定义背景以及在 FX 中打开或保存的图片的低分辨率缩略图,作为可选遥测发送给 MiCK Software;可在 About → Limited telemetry 中关闭。经你授权,对于设为“当前位置”的天气提醒,应用关闭时也会使用大致位置,并把坐标发送给 Open-Meteo。
+- Google Play 的“数据安全”部分写着“未收集任何数据”,同时注明数据未加密且无法删除,并把位置列为可能与第三方共享的数据类型。页面没有说明“未收集数据”与隐私声明中的缩略图上传如何对应。
+- **实际性能。** 速度、耗电和回答质量均未评估。2026年8月和10月的部分 Google Play 评论称某些手机出现卡死、崩溃或回复极慢,开发者回复了可尝试的设置;这些是用户反馈,本文未验证。
+- **版本。** Play 页面未显示版本号。隐私声明提到“Laria 2026g”,但未说明它是否为当前版本。
+- Google Play 显示 2026年11月12日有一次更新,开发者网站将 Laria 列为进行中的项目。
+- 商店页面称,下载的本地模型可在设备上进行私密对话。云端服务商、网页搜索和部分图像服务需要联网。PromptQuorum 未在飞行模式下测试过 Laria。
+- 不是。Google Play 以付费安装方式出售,2026年12月13日美国商店为 $3.99;页面未标注应用内购买或广告。
+- 根据开发者的隐私声明,本地模型在你的手机上运行。在线功能会向服务商发送所需数据,Laria 2026g 还会把自定义头像、自定义背景以及在 FX 中打开或保存的图片的可选低分辨率缩略图发送给 MiCK Software。可在 About → Limited telemetry 中关闭。
+- 开发者在 Google Play 评论回复中建议对部分本地模型(如 Gemma 3 1B)关闭 CPU 加速,并提供邮件支持。PromptQuorum 未测试这些设置。
+- Laria 是一款付费 Android 助手,将设备端可下载模型与可选云端服务商结合,最近于 2026年11月12日更新。不利因素包括:用户评分中等(96 条评价 3.1 分)、部分手机有崩溃或回复缓慢的反馈、没有公开源代码、一项不需要时应关闭的可选图片遥测,以及带“Discretion Advised”说明的 Teen 分级,开发者页面上还有露骨的陪伴类示例。它适合想在云端服务之外试用本地模型的读者;想要开源或免费方案的读者可比较 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Private Mind](/zh/powe
+- [Google Play 上的 LARIA](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — 描述、更新日期、下载量、评分、内容分级和“数据安全”部分。
+- [Laria 产品页面](https://mick-software.com/main/laria.html) — 开发者的功能概览、端点列表和模型概览。
+- [MiCK Software 隐私声明](https://mick-software.com/main/privacy-notice.html) — 本地使用与在线使用时的数据处理。
+- [MiCK Software](https://mick-software.com/main/) — 含应用列表和项目状态的工作室网站。
+- [Layla 评测](/zh/power-local-llm/layla-review) — 适用于 Android 和 iOS 的本地 AI 应用。
+- Laria는 프랑스의 독립 스튜디오 MiCK Software가 만든 유료 Android AI 어시스턴트입니다. Google Play 등록 정보와 개발자 웹사이트에 따르면 다운로드한 모델을 휴대전화에서 실행하며 클라우드 제공업체와 비공개 서버에도 연결할 수 있습니다. 이 리뷰는 해당 자료와 개발자의 개인정보 안내를 바탕으로 하며, PromptQuorum은 앱을 테스트하지 않았습니다.
+- 등록 정보와 개발자의 개인정보 안내에 따르면 다운로드한 로컬 모델은 휴대전화에서 실행됩니다. 클라우드 제공업체, 웹 검색, 일부 이미지 서비스는 연결이 필요합니다. 안내에는 일부 이미지의 축소판을 보내는 선택형 원격 측정도 설명되어 있으며 끌 수 있습니다. 모두 테스트하지 않았습니다.
+- 이용 규모: Google Play에는 다운로드 1,000회 이상, 리뷰 96개에 평균 3.1점으로 표시되어 실적이 작고 평가가 엇갈립니다.
+- 이 리뷰는 Google Play 등록 정보, 개발자의 제품 페이지와 개인정보 안내를 바탕으로 합니다. PromptQuorum은 앱을 실행, 테스트, 벤치마크하지 않았습니다.
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (유료 설치, 2026년 12월 13일 한국 스토어 ₩1,200이며 다른 스토어는 다릅니다)
+- Google Play 최근 업데이트: 2026년 11월 12일(업데이트 내용: “Improved stability”). Play 등록 정보에 버전 번호가 없어 현재 버전 번호는 적지 않습니다.
+- **온라인 제공업체와 엔드포인트.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, Ollama 호환 엔드포인트, OpenAI 호환 비공개 서버를 지원하며, 개발자 페이지는 LM Studio, vLLM, LocalAI, llama.cpp 서버, Home Assistant, OpenClaw도 언급합니다.
+- **개발자의 개인정보 안내에 따르면 로컬 모델은 기기에서 실행되고, 온라인 기능은 프롬프트나 이미지처럼 필요한 데이터를 해당 제공업체에 보냅니다.** 안내에는 Laria 2026g가 맞춤 아바타, 맞춤 배경, FX에서 열거나 저장한 이미지의 저해상도 축소판을 선택형 원격 측정으로 MiCK Software에 보낸다고도 적혀 있으며, About → Limited telemetry에서 끌 수 있습니다. 허용하면 현재 위치로 설정한 날씨 알림을 위해 앱이 닫혀 있어도 대략적인 위치를 사용하고 좌표를 Open-Meteo에 보냅니다.
+- Google Play의 데이터 보안 항목에는 수집된 데이터가 없다고 표시되는 한편, 데이터가 암호화되지 않고 삭제할 수 없다고 적혀 있으며 제3자와 공유될 수 있는 데이터 유형에 위치가 포함되어 있습니다. 수집하지 않는다는 표시와 개인정보 안내의 축소판 전송이 어떻게 맞는지는 등록 정보에 설명되어 있지 않습니다.
+- **실제 성능.** 속도, 배터리 소모, 답변 품질은 평가하지 않았습니다. 2026년 8월과 10월의 일부 Google Play 리뷰는 특정 휴대전화에서 멈춤, 강제 종료, 매우 느린 응답을 보고했고 개발자는 시도해 볼 설정을 답했습니다. 사용자 보고이며 여기서 검증하지 않았습니다.
+- **버전.** Play 등록 정보에는 버전 번호가 없습니다. 개인정보 안내에 “Laria 2026g”가 언급되지만 현재 버전인지는 밝히지 않았습니다.
+- Google Play에는 2026년 11월 12일 업데이트가 표시되며, 개발자 사이트는 Laria를 진행 중인 프로젝트로 소개합니다.
+- 등록 정보에 따르면 다운로드한 로컬 모델로 기기에서 비공개 대화를 할 수 있습니다. 클라우드 제공업체, 웹 검색, 일부 이미지 서비스는 인터넷 연결이 필요합니다. PromptQuorum은 비행기 모드에서 Laria를 테스트하지 않았습니다.
+- 아닙니다. Google Play에서 유료 설치로 판매하며 2026년 12월 13일 한국 스토어 가격은 ₩1,200입니다. 등록 정보에 인앱 구매나 광고 표시는 없습니다.
+- 개발자의 개인정보 안내에 따르면 로컬 모델은 휴대전화에서 실행됩니다. 온라인 기능은 필요한 데이터를 제공업체에 보내며, Laria 2026g는 맞춤 아바타, 맞춤 배경, FX에서 열거나 저장한 이미지의 선택형 저해상도 축소판을 MiCK Software에 보냅니다. About → Limited telemetry에서 끌 수 있습니다.
+- Laria가 느리거나 강제 종료되면 무엇을 시도할 수 있습니까?
+- 개발자는 Google Play 리뷰 답변에서 Gemma 3 1B 같은 일부 로컬 모델의 CPU 가속을 끄라고 제안했고 이메일 지원도 안내했습니다. PromptQuorum은 이 설정을 테스트하지 않았습니다.
+- Laria는 기기에서 실행하는 다운로드 모델과 선택형 클라우드 제공업체를 결합한 유료 Android 어시스턴트이며 2026년 11월 12일에 업데이트되었습니다. 반면 사용자 평점이 보통 수준이고(리뷰 96개, 3.1점), 일부 휴대전화의 강제 종료나 느린 응답 보고가 있으며, 공개 소스 코드가 없고, 원하지 않으면 꺼야 하는 선택형 이미지 원격 측정이 있습니다. 또한 “Discretion Advised” 표시가 붙은 Teen 등급이며 개발자 페이지에는 성적으로 노골적인 동반자형 예시가 있습니다. 클라우드와 함께 로컬 모델을 써 보려
+- [Google Play의 LARIA](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — 설명, 업데이트 날짜, 다운로드 수, 평점, 콘텐츠 등급, 데이터 보안 항목..
+- [Laria 제품 페이지](https://mick-software.com/main/laria.html) — 개발자의 기능 개요, 엔드포인트 목록, 모델 개요..
+- [MiCK Software 개인정보 처리 안내](https://mick-software.com/main/privacy-notice.html) — 로컬 사용과 온라인 사용 시의 데이터 처리..
+- [MiCK Software](https://mick-software.com/main/) — 앱 목록과 프로젝트 현황이 있는 스튜디오 사이트..
+- [Layla 리뷰](/ko/power-local-llm/layla-review) — Android와 iOS용 로컬 AI 앱입니다.
+
+## 2026-12-13 (vs origin/main)
+- Laria is a paid Android AI assistant from MiCK Software, an independent studio in France. According to its Google Play listing and the developer\'s website, it runs downloadable models on the phone and can also connect to cloud providers and private servers. This review is based on those sources and
+- According to the listing and the developer\'s privacy notice, downloaded local models run on the phone. Cloud providers, web search and some image services need a connection. The notice also describes optional telemetry thumbnails of some images, which can be switched off. None of this was tested.
+- Reach: Google Play shows 1K+ downloads and a 3.1 average from 96 reviews, so the track record is small and mixed.
+- This review is based on the Google Play listing, the developer\'s product page and its privacy notice. PromptQuorum did not run, test or benchmark the app.
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (paid install; $3.99 on the US store on December 13, 2026; other stores differ)
+- Last updated on Google Play: November 12, 2026 (release note: "Improved stability"). The Play listing shows no version number, so none is stated for the current build.
+- **Online providers and endpoints.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, Ollama-compatible endpoints and OpenAI-compatible private servers; the developer\'s page adds LM Studio, vLLM, LocalAI, llama.cpp server, Home Assistant and OpenClaw.
+- **According to the developer\'s privacy notice, local models run on your device, and an online feature sends its provider the data it needs, such as a prompt or an image.** The notice also says that Laria 2026g sends optional, low-resolution telemetry thumbnails of custom avatars, custom backgrounds
+- The Google Play Data safety section says "No data collected", states that data is not encrypted and cannot be deleted, and lists Location among the data types that may be shared with third parties. The listing does not explain how "No data collected" fits with the thumbnail upload in the privacy not
+- **Hands-on performance.** Speed, battery use and answer quality were not assessed. Some August and October 2026 Google Play reviews report freezes, crashes or very slow replies on certain phones, and the developer replied with settings to try; these are user reports, not tested here.
+- **Version.** The Play listing shows no version number. The privacy notice mentions "Laria 2026g" without saying whether it is the current build.
+- Local AI app with characters and image generation
+- Google Play shows an update on November 12, 2026, and the developer\'s site lists Laria among its projects in progress.
+- The listing says downloaded local models allow private on-device chat. Cloud providers, web search and some image services need an internet connection. PromptQuorum has not tested Laria in airplane mode.
+- No. Google Play sells it as a paid install, $3.99 on the US store on December 13, 2026; the listing shows no in-app purchase or ads label.
+- Does Laria send any data when you use it?
+- According to the developer\'s privacy notice, local models run on your phone. Online features send their provider what they need, and Laria 2026g sends optional low-resolution thumbnails of custom avatars, custom backgrounds and images opened or saved in FX to MiCK Software. You can switch that off 
+- What can you try if Laria is slow or crashes?
+- In replies to Google Play reviews, the developer suggested turning CPU acceleration off for some local models, such as Gemma 3 1B, and offered help by email. PromptQuorum has not tested these settings.
+- Laria is a paid Android assistant that combines downloadable on-device models with optional cloud providers, and it was updated on November 12, 2026. Against that stand a middling user rating (3.1 from 96 reviews), reports of crashes or slow replies on some phones, no public source code, optional im
+- [LARIA on Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — description, update date, downloads, ratings, content rating and Data safety section.
+- [Laria product page](https://mick-software.com/main/laria.html) — the developer\'s feature overview, endpoint list and model overview.
+- [MiCK Software privacy notice](https://mick-software.com/main/privacy-notice.html) — data handling for local and online use.
+- [MiCK Software](https://mick-software.com/main/) — the studio\'s site with its app list and project status.
+- [Layla Review](/power-local-llm/layla-review) — a local AI app for Android and iOS.
+- Laria ist ein kostenpflichtiger KI-Assistent für Android von MiCK Software, einem unabhängigen Studio in Frankreich. Laut Google-Play-Eintrag und Website des Entwicklers führt die App herunterladbare Modelle auf dem Telefon aus und kann sich zusätzlich mit Cloud-Anbietern und privaten Servern verbin
+- Laut Eintrag und Datenschutzerklärung des Entwicklers laufen heruntergeladene lokale Modelle auf dem Telefon. Cloud-Anbieter, Websuche und manche Bilddienste brauchen eine Verbindung. Die Erklärung beschreibt zudem optionale Telemetrie-Vorschaubilder mancher Bilder, die sich abschalten lässt. Nichts
+- Reichweite: Google Play zeigt 1K+ Downloads und einen Durchschnitt von 3,1 bei 96 Bewertungen; die Erfolgsbilanz ist also klein und gemischt.
+- Diese Rezension stützt sich auf den Google-Play-Eintrag, die Produktseite des Entwicklers und seine Datenschutzerklärung. PromptQuorum hat die App weder ausgeführt noch getestet oder einem Benchmark unterzogen.
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (kostenpflichtige Installation; 2,99 € im deutschen Store am 13. Dezember 2026; andere Stores weichen ab)
+- Zuletzt bei Google Play aktualisiert: 12. November 2026 (Hinweis zur Version: „Improved stability“). Der Play-Eintrag zeigt keine Versionsnummer, daher wird für den aktuellen Stand keine angegeben.
+- **Online-Anbieter und Endpunkte.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, Ollama-kompatible Endpunkte und OpenAI-kompatible private Server; die Seite des Entwicklers ergänzt LM Studio, vLLM, LocalAI, den llama.cpp-Server, Home Assistant und OpenClaw.
+- **Laut Datenschutzerklärung des Entwicklers laufen lokale Modelle auf Ihrem Gerät, und eine Online-Funktion übermittelt ihrem Anbieter die nötigen Daten, etwa eine Eingabe oder ein Bild.** Laut Erklärung sendet Laria 2026g außerdem optionale, niedrig aufgelöste Telemetrie-Vorschaubilder eigener Avat
+- Der Abschnitt „Datensicherheit“ bei Google Play nennt „Keine Daten erhoben“, gibt an, dass Daten nicht verschlüsselt werden und nicht gelöscht werden können, und führt Standort unter den Datentypen auf, die an Dritte weitergegeben werden können. Der Eintrag erklärt nicht, wie „Keine Daten erhoben“ z
+- **Praxisleistung.** Tempo, Akkuverbrauch und Antwortqualität wurden nicht bewertet. Einige Google-Play-Rezensionen vom August und Oktober 2026 berichten von Hängern, Abstürzen oder sehr langsamen Antworten auf bestimmten Telefonen, und der Entwickler antwortete mit Einstellungen zum Ausprobieren; da
+- **Version.** Der Play-Eintrag zeigt keine Versionsnummer. Die Datenschutzerklärung nennt „Laria 2026g“, ohne zu sagen, ob das der aktuelle Stand ist.
+- Lokale KI-App mit Charakteren und Bildgenerierung
+- Google Play zeigt ein Update vom 12. November 2026, und die Website des Entwicklers führt Laria unter den laufenden Projekten.
+- Funktioniert Laria offline?
+- Laut Eintrag ermöglichen heruntergeladene lokale Modelle privaten Chat auf dem Gerät. Cloud-Anbieter, Websuche und manche Bilddienste brauchen eine Internetverbindung. PromptQuorum hat Laria nicht im Flugmodus getestet.
+- Nein. Google Play verkauft die App als kostenpflichtige Installation, 2,99 € im deutschen Store am 13. Dezember 2026; der Eintrag zeigt kein Label für In-App-Käufe oder Werbung.
+- Sendet Laria bei der Nutzung Daten?
+- Laut Datenschutzerklärung des Entwicklers laufen lokale Modelle auf Ihrem Telefon. Online-Funktionen senden ihrem Anbieter, was sie benötigen, und Laria 2026g sendet optionale, niedrig aufgelöste Vorschaubilder eigener Avatare, eigener Hintergründe und in FX geöffneter oder gespeicherter Bilder an M
+- Was tun, wenn Laria langsam ist oder abstürzt?
+- In Antworten auf Google-Play-Rezensionen riet der Entwickler, bei manchen lokalen Modellen wie Gemma 3 1B die CPU-Beschleunigung auszuschalten, und bot Hilfe per E-Mail an. PromptQuorum hat diese Einstellungen nicht getestet.
+- Laria ist ein kostenpflichtiger Android-Assistent, der herunterladbare On-Device-Modelle mit optionalen Cloud-Anbietern verbindet und am 12. November 2026 aktualisiert wurde. Dem stehen eine mittelmäßige Nutzerbewertung (3,1 bei 96 Bewertungen), Berichte über Abstürze oder langsame Antworten auf ein
+- [LARIA bei Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — Beschreibung, Aktualisierungsdatum, Downloads, Bewertungen, Altersfreigabe und Abschnitt „Datensicherheit“.
+- [Laria-Produktseite](https://mick-software.com/main/laria.html) — Funktionsübersicht, Endpunktliste und Modellübersicht des Entwicklers.
+- [Datenschutzerklärung von MiCK Software](https://mick-software.com/main/privacy-notice.html) — Datenverarbeitung bei lokaler und Online-Nutzung.
+- [MiCK Software](https://mick-software.com/main/) — Website des Studios mit App-Liste und Projektstatus.
+- [Layla-Rezension](/de/power-local-llm/layla-review) — eine lokale KI-App für Android und iOS.
+- Laria es un asistente de IA de pago para Android de MiCK Software, un estudio independiente de Francia. Según su ficha de Google Play y el sitio del desarrollador, ejecuta modelos descargables en el teléfono y también puede conectarse a proveedores en la nube y servidores privados. Esta reseña se ba
+- Según la ficha y el aviso de privacidad del desarrollador, los modelos locales descargados se ejecutan en el teléfono. Los proveedores en la nube, la búsqueda web y algunos servicios de imagen necesitan conexión. El aviso describe además miniaturas de telemetría opcionales de algunas imágenes, que s
+- Alcance: Google Play muestra más de 1000 descargas y una media de 3,1 con 96 reseñas, así que su trayectoria es pequeña y desigual.
+- Esta reseña se basa en la ficha de Google Play, la página de producto del desarrollador y su aviso de privacidad. PromptQuorum no ha ejecutado, probado ni medido la app.
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (instalación de pago; 1,99 € en la tienda de España el 13 de diciembre de 2026; en otras varía)
+- Última actualización en Google Play: 12 de noviembre de 2026 (nota de la versión: «Improved stability»). La ficha de Play no muestra número de versión, así que no se indica ninguno para la versión actual.
+- **Proveedores y endpoints en línea.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, endpoints compatibles con Ollama y servidores privados compatibles con OpenAI; la página del desarrollador añade LM Studio, vLLM, LocalAI, el servidor llama.cpp, Home Assistant y OpenClaw.
+- **Según el aviso de privacidad del desarrollador, los modelos locales se ejecutan en tu dispositivo, y una función en línea envía a su proveedor los datos que necesita, como un prompt o una imagen.** El aviso indica además que Laria 2026g envía a MiCK Software miniaturas de telemetría opcionales y d
+- La sección de seguridad de los datos de Google Play dice que no se recogen datos, indica que los datos no se cifran y no se pueden eliminar, e incluye la ubicación entre los tipos de datos que pueden compartirse con terceros. La ficha no explica cómo encaja la frase de que no se recogen datos con la
+- **Rendimiento real.** No se evaluaron la velocidad, el consumo de batería ni la calidad de las respuestas. Algunas reseñas de Google Play de agosto y octubre de 2026 mencionan bloqueos, cierres o respuestas muy lentas en ciertos teléfonos, y el desarrollador respondió con ajustes para probar; son in
+- **Versión.** La ficha de Play no muestra número de versión. El aviso de privacidad menciona «Laria 2026g» sin decir si es la versión actual.
+- App de IA local con personajes y generación de imágenes
+- Google Play muestra una actualización del 12 de noviembre de 2026, y el sitio del desarrollador incluye a Laria entre sus proyectos en curso.
+- ¿Laria funciona sin conexión?
+- Según la ficha, los modelos locales descargados permiten chatear en privado en el dispositivo. Los proveedores en la nube, la búsqueda web y algunos servicios de imagen necesitan internet. PromptQuorum no ha probado Laria en modo avión.
+- No. Google Play la vende como instalación de pago, 1,99 € en la tienda de España el 13 de diciembre de 2026; la ficha no muestra etiqueta de compras integradas ni de anuncios.
+- ¿Laria envía datos al usarla?
+- Según el aviso de privacidad del desarrollador, los modelos locales se ejecutan en tu teléfono. Las funciones en línea envían a su proveedor lo que necesitan, y Laria 2026g envía a MiCK Software miniaturas opcionales de baja resolución de avatares propios, fondos propios e imágenes abiertas o guarda
+- ¿Qué probar si Laria va lenta o se cierra?
+- En respuestas a reseñas de Google Play, el desarrollador sugirió desactivar la aceleración por CPU en algunos modelos locales, como Gemma 3 1B, y ofreció ayuda por correo. PromptQuorum no ha probado estos ajustes.
+- Laria es un asistente de pago para Android que combina modelos descargables en el dispositivo con proveedores en la nube opcionales, y se actualizó el 12 de noviembre de 2026. En contra están una valoración media discreta (3,1 con 96 reseñas), informes de cierres o respuestas lentas en algunos teléf
+- [LARIA en Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — descripción, fecha de actualización, descargas, valoraciones, clasificación de contenido y sección «Seguridad de los datos».
+- [Página de producto de Laria](https://mick-software.com/main/laria.html) — vista general de funciones, lista de endpoints y vista general de modelos del desarrollador.
+- [Aviso de privacidad de MiCK Software](https://mick-software.com/main/privacy-notice.html) — tratamiento de datos en uso local y en línea.
+- [MiCK Software](https://mick-software.com/main/) — sitio del estudio con su lista de apps y el estado de sus proyectos.
+- [Reseña de Layla](/es/power-local-llm/layla-review) — una app de IA local para Android e iOS.
+- Laria est un assistant IA payant pour Android, édité par MiCK Software, un studio indépendant en France. Selon sa fiche Google Play et le site du développeur, il exécute des modèles téléchargeables sur le téléphone et peut aussi se connecter à des fournisseurs cloud et à des serveurs privés. Ce test
+- Selon la fiche et la notice de confidentialité du développeur, les modèles locaux téléchargés s’exécutent sur le téléphone. Les fournisseurs cloud, la recherche web et certains services d’image exigent une connexion. La notice décrit aussi des vignettes de télémétrie facultatives de certaines images
+- Audience : Google Play affiche plus de 1 000 téléchargements et une moyenne de 3,1 sur 96 avis ; le bilan est donc modeste et mitigé.
+- Ce test s’appuie sur la fiche Google Play, la page produit du développeur et sa notice de confidentialité. PromptQuorum n’a ni lancé, ni testé, ni mesuré l’application.
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (payante ; 2,49 € sur la boutique française le 13 décembre 2026 ; prix variable ailleurs)
+- Dernière mise à jour sur Google Play : 12 novembre 2026 (note de version : « Improved stability »). La fiche Play n’affiche aucun numéro de version ; aucun n’est donc indiqué pour la version actuelle.
+- **Fournisseurs et points d’accès en ligne.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, points d’accès compatibles Ollama et serveurs privés compatibles OpenAI ; la page du développeur ajoute LM Studio, vLLM, LocalAI, le serveur llama.cpp, Home Assistant et OpenClaw.
+- **Selon la notice de confidentialité du développeur, les modèles locaux s’exécutent sur votre appareil, et une fonction en ligne transmet à son fournisseur les données nécessaires, par exemple un prompt ou une image.** La notice indique aussi que Laria 2026g envoie à MiCK Software des vignettes de t
+- La section « Sécurité des données » de Google Play indique qu’aucune donnée n’est collectée, précise que les données ne sont pas chiffrées et ne peuvent pas être supprimées, et cite la position parmi les types de données pouvant être partagés avec des tiers. La fiche n’explique pas comment l’absence
+- **Performances réelles.** La vitesse, la consommation de batterie et la qualité des réponses n’ont pas été évaluées. Certains avis Google Play d’août et d’octobre 2026 signalent des blocages, des plantages ou des réponses très lentes sur certains téléphones, et le développeur a répondu avec des régl
+- **Version.** La fiche Play n’affiche aucun numéro de version. La notice de confidentialité mentionne « Laria 2026g » sans préciser s’il s’agit de la version actuelle.
+- Application d’IA locale avec personnages et génération d’images
+- Google Play affiche une mise à jour du 12 novembre 2026, et le site du développeur classe Laria parmi ses projets en cours.
+- Laria fonctionne-t-il hors ligne ?
+- Selon la fiche, les modèles locaux téléchargés permettent de discuter en privé sur l’appareil. Les fournisseurs cloud, la recherche web et certains services d’image exigent une connexion internet. PromptQuorum n’a pas testé Laria en mode avion.
+- Non. Google Play le vend en installation payante, 2,49 € sur la boutique française le 13 décembre 2026 ; la fiche n’affiche aucune mention d’achats intégrés ni de publicité.
+- Laria envoie-t-il des données à l’usage ?
+- Selon la notice de confidentialité du développeur, les modèles locaux s’exécutent sur votre téléphone. Les fonctions en ligne envoient à leur fournisseur ce dont elles ont besoin, et Laria 2026g envoie à MiCK Software des vignettes facultatives en basse résolution des avatars personnalisés, des fond
+- Que faire si Laria est lent ou plante ?
+- Dans des réponses à des avis Google Play, le développeur a conseillé de désactiver l’accélération CPU pour certains modèles locaux, comme Gemma 3 1B, et proposé son aide par e-mail. PromptQuorum n’a pas testé ces réglages.
+- Laria est un assistant Android payant qui associe des modèles téléchargeables sur l’appareil à des fournisseurs cloud optionnels, mis à jour le 12 novembre 2026. En face : une note utilisateur moyenne (3,1 sur 96 avis), des plantages ou des réponses lentes signalés sur certains téléphones, aucun cod
+- [LARIA sur Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — description, date de mise à jour, téléchargements, notes, classification de contenu et section « Sécurité des données ».
+- [Page produit de Laria](https://mick-software.com/main/laria.html) — aperçu des fonctions, liste des points d’accès et aperçu des modèles du développeur.
+- [Politique de confidentialité de MiCK Software](https://mick-software.com/main/privacy-notice.html) — traitement des données en usage local et en ligne.
+- [MiCK Software](https://mick-software.com/main/) — site du studio avec sa liste d’applications et l’état de ses projets.
+- [Test de Layla](/fr/power-local-llm/layla-review) — une application d’IA locale pour Android et iOS.
+- LariaはフランスのインディースタジオMiCK Softwareが開発した、有料のAndroid向けAIアシスタントです。Google Playの掲載情報と開発者のサイトによると、ダウンロードしたモデルを端末上で動かし、クラウドプロバイダーやプライベートサーバーにも接続できます。本レビューはこれらの情報と開発者のプライバシー通知に基づいています。PromptQuorumはこのアプリを試していません。
+- 掲載情報と開発者のプライバシー通知によると、ダウンロードしたローカルモデルは端末上で動きます。クラウドプロバイダー、ウェブ検索、一部の画像サービスには接続が必要です。通知には一部の画像のサムネイルを送る任意のテレメトリーも記載されており、無効にできます。いずれも未検証です。
+- 実績:Google Playのダウンロード数は1,000回以上、評価は96件で平均3.1です。実績は小規模で評価も分かれています。
+- 本レビューはGoogle Playの掲載情報、開発者の製品ページ、プライバシー通知に基づいています。PromptQuorumはアプリの実行、テスト、ベンチマークを行っていません。
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria)(有料インストール。2026年12月13日時点の日本のストアでは¥490。ストアにより異なります)
+- Google Playでの最終更新:2026年11月12日(更新内容:「Improved stability」)。Playの掲載ページにはバージョン番号がないため、現行版の番号は記載していません。
+- **オンラインプロバイダーとエンドポイント。** Gemini、OpenAI、OpenRouter、Anthropic、xAI/Grok、Ollama互換エンドポイント、OpenAI互換のプライベートサーバー。開発者のページはさらにLM Studio、vLLM、LocalAI、llama.cppサーバー、Home Assistant、OpenClawを挙げています。
+- **開発者のプライバシー通知によると、ローカルモデルは端末上で動き、オンライン機能はプロンプトや画像など必要なデータをそのプロバイダーに送ります。** 同通知では、Laria 2026gがカスタムアバター、カスタム背景、FXで開いたり保存したりした画像の低解像度サムネイルを、任意のテレメトリーとしてMiCK Softwareに送るとも記載しています。About → Limited telemetryで無効にできます。許可した場合、「現在地」に設定した天気リマインダーのためにアプリを閉じていてもおおよその位置情報を使い、座標をOpen-Meteoに送ります。
+- Google Playの「データセーフティ」欄には「データは収集されません」とある一方、データは暗号化されず削除もできないと記され、第三者と共有される可能性があるデータの種類に位置情報が挙げられています。「収集されない」という記載と、プライバシー通知のサムネイル送信との関係は、掲載情報では説明されていません。
+- **実際の性能。** 速度、電池消費、回答品質は評価していません。2026年8月と10月のGoogle Playレビューには、一部の端末でフリーズ、クラッシュ、非常に遅い応答が起きたという報告があり、開発者は試すべき設定を返信しています。いずれもユーザーの報告で、ここでは検証していません。
+- **バージョン。** Playの掲載ページにはバージョン番号がありません。プライバシー通知には「Laria 2026g」とありますが、現行版かどうかは書かれていません。
+- Google Playには2026年11月12日の更新が表示されており、開発者のサイトはLariaを進行中のプロジェクトに挙げています。
+- 掲載情報によると、ダウンロードしたローカルモデルで端末上のプライベートなチャットができます。クラウドプロバイダー、ウェブ検索、一部の画像サービスにはインターネット接続が必要です。PromptQuorumは機内モードでのLariaを試していません。
+- いいえ。Google Playで有料インストールとして販売されており、2026年12月13日時点の日本のストアでは¥490です。掲載ページにアプリ内課金や広告の表示はありません。
+- 開発者のプライバシー通知によると、ローカルモデルは端末上で動きます。オンライン機能は必要なデータをプロバイダーに送り、Laria 2026gはカスタムアバター、カスタム背景、FXで開いたり保存したりした画像の任意の低解像度サムネイルをMiCK Softwareに送ります。About → Limited telemetryで無効にできます。
+- 開発者はGoogle Playのレビューへの返信で、Gemma 3 1Bなど一部のローカルモデルではCPUアクセラレーションをオフにするよう勧め、メールでの支援も案内しています。PromptQuorumはこれらの設定を試していません。
+- Lariaは、端末で動くダウンロードモデルと任意のクラウドプロバイダーを組み合わせる有料のAndroidアシスタントで、2026年11月12日に更新されました。一方で、ユーザー評価は中程度(96件で3.1)、一部の端末でのクラッシュや遅い応答の報告、公開ソースコードの不在、不要なら無効にすべき任意の画像テレメトリー、「Discretion Advised」付きのTeen指定、開発者ページにある性的に露骨なコンパニオン風サンプルといった点があります。クラウドと併せてローカルモデルを試したい人向けです。オープンソースや無料の選択肢を求める人は[PocketPal AI](/ja/power-loc
+- [Google Playの LARIA](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — 説明、更新日、ダウンロード数、評価、コンテンツ区分、データ セーフティ欄。。
+- [Laria 製品ページ](https://mick-software.com/main/laria.html) — 開発者による機能概要、エンドポイント一覧、モデル一覧。。
+- [MiCK Software プライバシー通知](https://mick-software.com/main/privacy-notice.html) — ローカル利用とオンライン利用でのデータの扱い。。
+- [MiCK Software](https://mick-software.com/main/) — アプリ一覧とプロジェクトの状況を載せたスタジオのサイト。。
+- [Layla レビュー](/ja/power-local-llm/layla-review) — AndroidとiOS向けのローカルAIアプリ。
+- Laria é um assistente de IA pago para Android da MiCK Software, um estúdio independente da França. Segundo a ficha no Google Play e o site do desenvolvedor, ele executa modelos baixáveis no celular e também pode se conectar a provedores na nuvem e servidores privados. Esta análise se baseia nessas f
+- Segundo a ficha e o aviso de privacidade do desenvolvedor, os modelos locais baixados rodam no celular. Provedores na nuvem, busca na web e alguns serviços de imagem precisam de conexão. O aviso também descreve miniaturas de telemetria opcionais de algumas imagens, que podem ser desativadas. Nada di
+- Alcance: o Google Play mostra mais de 1 mil downloads e média de 3,1 em 96 avaliações; o histórico é pequeno e misto.
+- Esta análise se baseia na ficha do Google Play, na página do produto do desenvolvedor e no aviso de privacidade. O PromptQuorum não executou, testou nem mediu o app.
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (instalação paga; R$ 10,99 na loja brasileira em 13 de dezembro de 2026; em outras muda)
+- Última atualização no Google Play: 12 de novembro de 2026 (nota da versão: “Improved stability”). A ficha do Play não mostra número de versão, por isso nenhum é informado para a versão atual.
+- **Provedores e endpoints online.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, endpoints compatíveis com Ollama e servidores privados compatíveis com OpenAI; a página do desenvolvedor acrescenta LM Studio, vLLM, LocalAI, servidor llama.cpp, Home Assistant e OpenClaw.
+- **Segundo o aviso de privacidade do desenvolvedor, os modelos locais rodam no seu aparelho, e um recurso online envia ao provedor os dados necessários, como um prompt ou uma imagem.** O aviso também diz que o Laria 2026g envia à MiCK Software miniaturas de telemetria opcionais, em baixa resolução, d
+- A seção de segurança dos dados do Google Play diz que nenhum dado é coletado, informa que os dados não são criptografados e não podem ser excluídos e cita a localização entre os tipos de dados que podem ser compartilhados com terceiros. A ficha não explica como a ausência de coleta se concilia com o
+- **Desempenho na prática.** Velocidade, consumo de bateria e qualidade das respostas não foram avaliados. Algumas avaliações no Google Play de agosto e outubro de 2026 relatam travamentos, falhas ou respostas muito lentas em certos celulares, e o desenvolvedor respondeu com ajustes para testar; são r
+- **Versão.** A ficha do Play não mostra número de versão. O aviso de privacidade cita “Laria 2026g” sem dizer se é a versão atual.
+- App de IA local com personagens e geração de imagens
+- O Google Play mostra uma atualização de 12 de novembro de 2026, e o site do desenvolvedor lista o Laria entre os projetos em andamento.
+- O Laria funciona offline?
+- Segundo a ficha, os modelos locais baixados permitem conversar em particular no aparelho. Provedores na nuvem, busca na web e alguns serviços de imagem precisam de internet. O PromptQuorum não testou o Laria em modo avião.
+- Não. O Google Play o vende como instalação paga, R$ 10,99 na loja brasileira em 13 de dezembro de 2026; a ficha não mostra indicação de compras no app nem de anúncios.
+- O Laria envia dados durante o uso?
+- Segundo o aviso de privacidade do desenvolvedor, os modelos locais rodam no seu celular. Recursos online enviam ao provedor o que precisam, e o Laria 2026g envia à MiCK Software miniaturas opcionais em baixa resolução de avatares personalizados, fundos personalizados e imagens abertas ou salvas no F
+- O que tentar se o Laria estiver lento ou fechar?
+- Em respostas a avaliações no Google Play, o desenvolvedor sugeriu desligar a aceleração por CPU em alguns modelos locais, como o Gemma 3 1B, e ofereceu ajuda por e-mail. O PromptQuorum não testou esses ajustes.
+- Laria é um assistente Android pago que combina modelos baixáveis no aparelho com provedores na nuvem opcionais e foi atualizado em 12 de novembro de 2026. Pesam contra uma avaliação mediana (3,1 em 96 avaliações), relatos de falhas ou respostas lentas em alguns celulares, a falta de código-fonte púb
+- [LARIA no Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — descrição, data de atualização, downloads, avaliações, classificação de conteúdo e seção «Segurança dos dados».
+- [Página do produto Laria](https://mick-software.com/main/laria.html) — visão geral de recursos, lista de endpoints e visão geral dos modelos do desenvolvedor.
+- [Aviso de privacidade da MiCK Software](https://mick-software.com/main/privacy-notice.html) — tratamento de dados no uso local e online.
+- [MiCK Software](https://mick-software.com/main/) — site do estúdio com a lista de apps e o status dos projetos.
+- [Análise do Layla](/pt/power-local-llm/layla-review) — um app de IA local para Android e iOS.
+- Laria مساعد ذكاء اصطناعي مدفوع لنظام Android من MiCK Software، وهو استوديو مستقل في فرنسا. وفقًا لصفحته في Google Play وموقع المطوّر، يشغّل نماذج قابلة للتنزيل على الهاتف ويمكنه أيضًا الاتصال بمزودين سحابيين وخوادم خاصة. تستند هذه المراجعة إلى تلك المصادر وإلى إشعار الخصوصية الخاص بالمطوّر؛ ولم يختب
+- وفقًا لصفحة المتجر وإشعار خصوصية المطوّر، تعمل النماذج المحلية المنزَّلة على الهاتف. أما المزودون السحابيون والبحث في الويب وبعض خدمات الصور فتحتاج إلى اتصال. ويصف الإشعار أيضًا صورًا مصغّرة اختيارية لبعض الصور تُرسل كبيانات قياس عن بُعد ويمكن إيقافها. لم يُختبر أي من ذلك.
+- الانتشار: تعرض Google Play أكثر من 1000 تنزيل ومتوسط تقييم 3.1 من 96 تقييمًا، فالسجل صغير ومتباين.
+- تستند هذه المراجعة إلى صفحة Google Play وصفحة المنتج لدى المطوّر وإشعار الخصوصية. لم يشغّل PromptQuorum التطبيق ولم يختبره ولم يقس أداءه.
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (تثبيت مدفوع؛ 3.99 دولارًا في المتجر الأمريكي في 13 ديسمبر 2026؛ ويختلف في غيره)
+- آخر تحديث في Google Play: 12 نوفمبر 2026 (ملاحظة الإصدار: «Improved stability»). لا تعرض صفحة المتجر رقم إصدار، لذلك لا يُذكر رقم للإصدار الحالي.
+- **المزودون ونقاط الاتصال عبر الإنترنت.** Gemini وOpenAI وOpenRouter وAnthropic وxAI/Grok ونقاط اتصال متوافقة مع Ollama وخوادم خاصة متوافقة مع OpenAI؛ وتضيف صفحة المطوّر LM Studio وvLLM وLocalAI وخادم llama.cpp وHome Assistant وOpenClaw.
+- **وفقًا لإشعار خصوصية المطوّر، تعمل النماذج المحلية على جهازك، وترسل الميزة المتصلة بالإنترنت إلى مزودها البيانات التي تحتاجها، مثل موجّه أو صورة.** ويذكر الإشعار أيضًا أن Laria 2026g يرسل إلى MiCK Software صورًا مصغّرة اختيارية منخفضة الدقة، ضمن بيانات القياس عن بُعد، للصور الرمزية والخلفيات المخصص
+- يذكر قسم أمان البيانات في Google Play أنه لا يتم جمع أي بيانات، ويشير إلى أن البيانات غير مشفّرة ولا يمكن حذفها، ويدرج الموقع ضمن أنواع البيانات التي قد تُشارك مع أطراف ثالثة. ولا توضّح الصفحة كيف يتوافق عدم الجمع مع رفع الصور المصغّرة الموصوف في إشعار الخصوصية.
+- **الأداء العملي.** لم تُقيَّم السرعة ولا استهلاك البطارية ولا جودة الإجابات. تذكر بعض مراجعات Google Play من أغسطس وأكتوبر 2026 حالات تجمّد أو انهيار أو بطء شديد في الرد على بعض الهواتف، وقد ردّ المطوّر بإعدادات للتجربة؛ وهي تقارير مستخدمين لم تُختبر هنا.
+- **الإصدار.** لا تعرض صفحة المتجر رقم إصدار. ويذكر إشعار الخصوصية «Laria 2026g» دون بيان ما إذا كان الإصدار الحالي.
+- تطبيق ذكاء اصطناعي محلي بشخصيات وتوليد صور
+- تعرض Google Play تحديثًا بتاريخ 12 نوفمبر 2026، ويدرج موقع المطوّر Laria ضمن مشاريعه الجارية.
+- وفقًا لصفحة المتجر، تتيح النماذج المحلية المنزَّلة محادثة خاصة على الجهاز. أما المزودون السحابيون والبحث في الويب وبعض خدمات الصور فتحتاج إلى الإنترنت. لم يختبر PromptQuorum التطبيق في وضع الطيران.
+- لا. تبيعه Google Play كتثبيت مدفوع بسعر 3.99 دولارًا في المتجر الأمريكي في 13 ديسمبر 2026؛ ولا تعرض الصفحة أي إشارة إلى مشتريات داخل التطبيق أو إعلانات.
+- هل يرسل Laria بيانات أثناء الاستخدام؟
+- وفقًا لإشعار خصوصية المطوّر، تعمل النماذج المحلية على هاتفك. ترسل الميزات المتصلة إلى مزودها ما تحتاجه، ويرسل Laria 2026g إلى MiCK Software صورًا مصغّرة اختيارية منخفضة الدقة للصور الرمزية والخلفيات المخصصة والصور المفتوحة أو المحفوظة في FX. ويمكنك إيقاف ذلك من About → Limited telemetry.
+- ماذا تجرّب إذا كان Laria بطيئًا أو ينهار؟
+- اقترح المطوّر في ردوده على مراجعات Google Play إيقاف تسريع المعالج (CPU) لبعض النماذج المحلية مثل Gemma 3 1B، وعرض المساعدة عبر البريد الإلكتروني. لم يختبر PromptQuorum هذه الإعدادات.
+- Laria مساعد مدفوع لنظام Android يجمع بين نماذج قابلة للتنزيل على الجهاز ومزودين سحابيين اختياريين، وقد حُدّث في 12 نوفمبر 2026. في المقابل: تقييم متوسط من المستخدمين (3.1 من 96 تقييمًا)، وتقارير عن انهيارات أو بطء في بعض الهواتف، وغياب الشيفرة المصدرية العامة، وقياس اختياري عن بُعد للصور يحسن إيقافه
+- [LARIA على Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — الوصف وتاريخ التحديث وعدد التنزيلات والتقييمات وتصنيف المحتوى وقسم «أمان البيانات».
+- [صفحة منتج Laria](https://mick-software.com/main/laria.html) — نظرة المطوّر العامة على الميزات وقائمة نقاط الاتصال ونظرته العامة على النماذج.
+- [إشعار الخصوصية لدى MiCK Software](https://mick-software.com/main/privacy-notice.html) — معالجة البيانات في الاستخدام المحلي والاستخدام عبر الإنترنت.
+- [MiCK Software](https://mick-software.com/main/) — موقع الاستوديو مع قائمة تطبيقاته وحالة مشاريعه.
+- [مراجعة Layla](/ar/power-local-llm/layla-review) — تطبيق ذكاء اصطناعي محلي لنظامي Android وiOS.
+- Laria 是法国独立工作室 MiCK Software 推出的一款付费 Android AI 助手。根据其 Google Play 页面和开发者网站,它可在手机上运行可下载的模型,也能连接云端服务商和私有服务器。本评测依据这些来源以及开发者的隐私声明;PromptQuorum 未测试该应用。
+- 根据商店页面和开发者的隐私声明,下载的本地模型在手机上运行。云端服务商、网页搜索和部分图像服务需要联网。声明还提到一项可关闭的可选遥测,会发送部分图片的缩略图。以上均未经测试。
+- 用户规模:Google Play 显示下载量 1000+,96 条评价平均 3.1 分,口碑规模较小且评价不一。
+- 本评测依据 Google Play 页面、开发者的产品页和隐私声明。PromptQuorum 未运行、测试或跑分该应用。
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria)(付费安装;2026年12月13日美国商店 $3.99,其他商店定价不同)
+- Google Play 最近更新:2026年11月12日(更新说明:“Improved stability”)。Play 页面未显示版本号,因此不标注当前版本号。
+- **在线服务商与接口。** Gemini、OpenAI、OpenRouter、Anthropic、xAI/Grok、兼容 Ollama 的接口和兼容 OpenAI 的私有服务器;开发者页面还列出 LM Studio、vLLM、LocalAI、llama.cpp 服务器、Home Assistant 和 OpenClaw。
+- **根据开发者的隐私声明,本地模型在你的设备上运行,在线功能会把所需数据(例如提示词或图片)发送给其服务商。** 声明还称,Laria 2026g 会把自定义头像、自定义背景以及在 FX 中打开或保存的图片的低分辨率缩略图,作为可选遥测发送给 MiCK Software;可在 About → Limited telemetry 中关闭。经你授权,对于设为“当前位置”的天气提醒,应用关闭时也会使用大致位置,并把坐标发送给 Open-Meteo。
+- Google Play 的“数据安全”部分写着“未收集任何数据”,同时注明数据未加密且无法删除,并把位置列为可能与第三方共享的数据类型。页面没有说明“未收集数据”与隐私声明中的缩略图上传如何对应。
+- **实际性能。** 速度、耗电和回答质量均未评估。2026年8月和10月的部分 Google Play 评论称某些手机出现卡死、崩溃或回复极慢,开发者回复了可尝试的设置;这些是用户反馈,本文未验证。
+- **版本。** Play 页面未显示版本号。隐私声明提到“Laria 2026g”,但未说明它是否为当前版本。
+- Google Play 显示 2026年11月12日有一次更新,开发者网站将 Laria 列为进行中的项目。
+- 商店页面称,下载的本地模型可在设备上进行私密对话。云端服务商、网页搜索和部分图像服务需要联网。PromptQuorum 未在飞行模式下测试过 Laria。
+- 不是。Google Play 以付费安装方式出售,2026年12月13日美国商店为 $3.99;页面未标注应用内购买或广告。
+- 根据开发者的隐私声明,本地模型在你的手机上运行。在线功能会向服务商发送所需数据,Laria 2026g 还会把自定义头像、自定义背景以及在 FX 中打开或保存的图片的可选低分辨率缩略图发送给 MiCK Software。可在 About → Limited telemetry 中关闭。
+- 开发者在 Google Play 评论回复中建议对部分本地模型(如 Gemma 3 1B)关闭 CPU 加速,并提供邮件支持。PromptQuorum 未测试这些设置。
+- Laria 是一款付费 Android 助手,将设备端可下载模型与可选云端服务商结合,最近于 2026年11月12日更新。不利因素包括:用户评分中等(96 条评价 3.1 分)、部分手机有崩溃或回复缓慢的反馈、没有公开源代码、一项不需要时应关闭的可选图片遥测,以及带“Discretion Advised”说明的 Teen 分级,开发者页面上还有露骨的陪伴类示例。它适合想在云端服务之外试用本地模型的读者;想要开源或免费方案的读者可比较 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Private Mind](/zh/powe
+- [Google Play 上的 LARIA](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — 描述、更新日期、下载量、评分、内容分级和“数据安全”部分。
+- [Laria 产品页面](https://mick-software.com/main/laria.html) — 开发者的功能概览、端点列表和模型概览。
+- [MiCK Software 隐私声明](https://mick-software.com/main/privacy-notice.html) — 本地使用与在线使用时的数据处理。
+- [MiCK Software](https://mick-software.com/main/) — 含应用列表和项目状态的工作室网站。
+- [Layla 评测](/zh/power-local-llm/layla-review) — 适用于 Android 和 iOS 的本地 AI 应用。
+- Laria는 프랑스의 독립 스튜디오 MiCK Software가 만든 유료 Android AI 어시스턴트입니다. Google Play 등록 정보와 개발자 웹사이트에 따르면 다운로드한 모델을 휴대전화에서 실행하며 클라우드 제공업체와 비공개 서버에도 연결할 수 있습니다. 이 리뷰는 해당 자료와 개발자의 개인정보 안내를 바탕으로 하며, PromptQuorum은 앱을 테스트하지 않았습니다.
+- 등록 정보와 개발자의 개인정보 안내에 따르면 다운로드한 로컬 모델은 휴대전화에서 실행됩니다. 클라우드 제공업체, 웹 검색, 일부 이미지 서비스는 연결이 필요합니다. 안내에는 일부 이미지의 축소판을 보내는 선택형 원격 측정도 설명되어 있으며 끌 수 있습니다. 모두 테스트하지 않았습니다.
+- 이용 규모: Google Play에는 다운로드 1,000회 이상, 리뷰 96개에 평균 3.1점으로 표시되어 실적이 작고 평가가 엇갈립니다.
+- 이 리뷰는 Google Play 등록 정보, 개발자의 제품 페이지와 개인정보 안내를 바탕으로 합니다. PromptQuorum은 앱을 실행, 테스트, 벤치마크하지 않았습니다.
+- [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (유료 설치, 2026년 12월 13일 한국 스토어 ₩1,200이며 다른 스토어는 다릅니다)
+- Google Play 최근 업데이트: 2026년 11월 12일(업데이트 내용: “Improved stability”). Play 등록 정보에 버전 번호가 없어 현재 버전 번호는 적지 않습니다.
+- **온라인 제공업체와 엔드포인트.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, Ollama 호환 엔드포인트, OpenAI 호환 비공개 서버를 지원하며, 개발자 페이지는 LM Studio, vLLM, LocalAI, llama.cpp 서버, Home Assistant, OpenClaw도 언급합니다.
+- **개발자의 개인정보 안내에 따르면 로컬 모델은 기기에서 실행되고, 온라인 기능은 프롬프트나 이미지처럼 필요한 데이터를 해당 제공업체에 보냅니다.** 안내에는 Laria 2026g가 맞춤 아바타, 맞춤 배경, FX에서 열거나 저장한 이미지의 저해상도 축소판을 선택형 원격 측정으로 MiCK Software에 보낸다고도 적혀 있으며, About → Limited telemetry에서 끌 수 있습니다. 허용하면 현재 위치로 설정한 날씨 알림을 위해 앱이 닫혀 있어도 대략적인 위치를 사용하고 좌표를 Open-Meteo에 보냅니다.
+- Google Play의 데이터 보안 항목에는 수집된 데이터가 없다고 표시되는 한편, 데이터가 암호화되지 않고 삭제할 수 없다고 적혀 있으며 제3자와 공유될 수 있는 데이터 유형에 위치가 포함되어 있습니다. 수집하지 않는다는 표시와 개인정보 안내의 축소판 전송이 어떻게 맞는지는 등록 정보에 설명되어 있지 않습니다.
+- **실제 성능.** 속도, 배터리 소모, 답변 품질은 평가하지 않았습니다. 2026년 8월과 10월의 일부 Google Play 리뷰는 특정 휴대전화에서 멈춤, 강제 종료, 매우 느린 응답을 보고했고 개발자는 시도해 볼 설정을 답했습니다. 사용자 보고이며 여기서 검증하지 않았습니다.
+- **버전.** Play 등록 정보에는 버전 번호가 없습니다. 개인정보 안내에 “Laria 2026g”가 언급되지만 현재 버전인지는 밝히지 않았습니다.
+- Google Play에는 2026년 11월 12일 업데이트가 표시되며, 개발자 사이트는 Laria를 진행 중인 프로젝트로 소개합니다.
+- 등록 정보에 따르면 다운로드한 로컬 모델로 기기에서 비공개 대화를 할 수 있습니다. 클라우드 제공업체, 웹 검색, 일부 이미지 서비스는 인터넷 연결이 필요합니다. PromptQuorum은 비행기 모드에서 Laria를 테스트하지 않았습니다.
+- 아닙니다. Google Play에서 유료 설치로 판매하며 2026년 12월 13일 한국 스토어 가격은 ₩1,200입니다. 등록 정보에 인앱 구매나 광고 표시는 없습니다.
+- 개발자의 개인정보 안내에 따르면 로컬 모델은 휴대전화에서 실행됩니다. 온라인 기능은 필요한 데이터를 제공업체에 보내며, Laria 2026g는 맞춤 아바타, 맞춤 배경, FX에서 열거나 저장한 이미지의 선택형 저해상도 축소판을 MiCK Software에 보냅니다. About → Limited telemetry에서 끌 수 있습니다.
+- Laria가 느리거나 강제 종료되면 무엇을 시도할 수 있습니까?
+- 개발자는 Google Play 리뷰 답변에서 Gemma 3 1B 같은 일부 로컬 모델의 CPU 가속을 끄라고 제안했고 이메일 지원도 안내했습니다. PromptQuorum은 이 설정을 테스트하지 않았습니다.
+- Laria는 기기에서 실행하는 다운로드 모델과 선택형 클라우드 제공업체를 결합한 유료 Android 어시스턴트이며 2026년 11월 12일에 업데이트되었습니다. 반면 사용자 평점이 보통 수준이고(리뷰 96개, 3.1점), 일부 휴대전화의 강제 종료나 느린 응답 보고가 있으며, 공개 소스 코드가 없고, 원하지 않으면 꺼야 하는 선택형 이미지 원격 측정이 있습니다. 또한 “Discretion Advised” 표시가 붙은 Teen 등급이며 개발자 페이지에는 성적으로 노골적인 동반자형 예시가 있습니다. 클라우드와 함께 로컬 모델을 써 보려
+- [Google Play의 LARIA](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — 설명, 업데이트 날짜, 다운로드 수, 평점, 콘텐츠 등급, 데이터 보안 항목..
+- [Laria 제품 페이지](https://mick-software.com/main/laria.html) — 개발자의 기능 개요, 엔드포인트 목록, 모델 개요..
+- [MiCK Software 개인정보 처리 안내](https://mick-software.com/main/privacy-notice.html) — 로컬 사용과 온라인 사용 시의 데이터 처리..
+- [MiCK Software](https://mick-software.com/main/) — 앱 목록과 프로젝트 현황이 있는 스튜디오 사이트..
+- [Layla 리뷰](/ko/power-local-llm/layla-review) — Android와 iOS용 로컬 AI 앱입니다.

@@ -1,0 +1,1118 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- Mac users with Apple Silicon who want a free, open-source desktop app for local AI models
+- Ekorbia ([ekorbia.com](https://ekorbia.com)) is a free, open-source desktop app, built in Rust and Tauri, for running AI models on your own Mac. It needs an Apple Silicon Mac and bundles its own inference engine and model catalog. Windows and Linux builds ended with version 0.7.1. This review is the
+- Ekorbia is a free, MIT-licensed app for local AI on Apple Silicon Macs, with a bundled engine. Version 0.9.0 features, requirements and the end of Windows builds.
+- **Ekorbia is a free, open-source (MIT-licensed) desktop app for running local AI models on Apple Silicon Macs.** It bundles its own inference engine, built on [llama.cpp](https://github.com/ggml-org/llama.cpp), with an in-app model catalog, so nothing else needs installing; [Ollama](https://ollama.c
+- Ekorbia is free and MIT-licensed, with no paid tier. It bundles its own inference engine and downloads models in-app, so Ollama is optional. It runs only on Macs with Apple Silicon and macOS 12 or newer; the Windows and Linux builds ended with version 0.7.1.
+- Free, open-source, MIT license: no subscription, no paid tier, no account
+- Apple Silicon Mac with macOS 12 or newer; bundled llama.cpp engine and model catalog
+- Windows and Linux builds ended with v0.7.1
+- Latest release v0.9.0 (December 5, 2026); ${st.en('ekorbia')} GitHub stars at review time
+- Ekorbia is a free, MIT-licensed Rust/Tauri desktop app that runs local AI models on Apple Silicon Macs with a bundled llama.cpp engine.
+- You download one app, and on first launch it suggests a model that fits your Mac\'s memory and fetches it. Then you chat, ask questions about your files, or dictate, with the model running on your Mac.
+- Free and open source under the MIT license: no subscription, no account, no API key for local use
+- For Apple Silicon Macs only (macOS 12 or newer); Windows and Linux builds ended with v0.7.1
+- A built-in llama.cpp engine and a catalog of Gemma 4 and Qwen models, so Ollama is optional
+- Features include a quick-question panel, file and folder chat with citations, workspaces and dictation
+- v0.9.0 (December 5, 2026) adds a record of outside connections and an offline lock
+- Small project: ${st.en('ekorbia')} stars and 0 forks on [GitHub](https://github.com/ekorbia/ekorbia-desktop); no founder or company is named
+- The app is not signed with an Apple Developer ID, so macOS blocks the first launch until you allow it
+- Version 0.8.0 (November 23, 2026) dropped Windows and Linux. The 0.7.1 installers remain on the [Releases page](https://github.com/ekorbia/ekorbia-desktop/releases), but they receive no further updates.
+- **Ekorbia is a native Mac app for running AI models on your own computer, built in Rust and [Tauri](https://tauri.app).** Per its own [homepage](https://ekorbia.com), it pairs local chat with a quick-question panel, dictation, answers from your files with citations, workspaces and reusable templates
+- Core function: chat with local models; the project states there is no telemetry and no account, per its [README](https://github.com/ekorbia/ekorbia-desktop)
+- On-device inference: a bundled [llama.cpp](https://github.com/ggml-org/llama.cpp) engine plus an in-app catalog; you can also paste a Hugging Face link to add a GGUF model, or switch to Ollama or an OpenAI-compatible server
+- Document search: larger attachments and folders are indexed by a separate search model that runs on your Mac
+- Storage: chats sit in a SQLite database in the Mac\'s Application Support folder; templates and workspace notes are Markdown files in `~/Documents/Ekorbia/`
+- Developer: no founder, team, or company page is published; the [LICENSE file](https://github.com/ekorbia/ekorbia-desktop/blob/main/LICENSE) reads "Copyright (c) 2026 Ekorbia" with no individual named
+- **Ekorbia\'s public history is short and can be traced through its [GitHub releases](https://github.com/ekorbia/ekorbia-desktop/releases) and [changelog](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md).** The repository was created on May 24, 2026. The latest release, v0.9.0, is d
+- v0.1.0 (May 24, 2026): first release, built on Ollama
+- A local-first Mac app that relied on Ollama for models, with file and folder chat, private chats and a quick-query overlay.
+- v0.2.0 (May 26, 2026): chat groups and model comparison
+- This release added folders for chat history and side-by-side comparison of model answers.
+- v0.3.0 (June 4, 2026): Windows and Linux builds
+- The first cross-platform release added .msi, .exe, .deb, .rpm and .AppImage installers, still relying on Ollama.
+- v0.4.0 to v0.5.0 (June 17 and July 3, 2026): workspaces and dictation
+- Guided first-run setup, an in-app model manager, Spaces and on-device voice input arrived.
+- v0.6.0 to v0.7.1 (July 21 to 25, 2026): bundled engine
+- Ekorbia gained its own inference engine and model catalog on macOS. v0.7.1 was the last release with Windows and Linux installers.
+- v0.8.0 (November 23, 2026): Mac only
+- Added optional thinking, a selectable context window, two larger models and actions on copied text. Windows and Linux builds were removed.
+- v0.9.0 (December 5, 2026): privacy record and simpler interface
+- Added a connection record, an offline lock and saving to Word. Removed model-initiated file saving, the shared memory file and web or feed watches.
+- v0.9.0 (December 5, 2026) is the latest tagged [GitHub release](https://github.com/ekorbia/ekorbia-desktop/releases). No founder name, company registration, funding round or user count has been published anywhere this review could find.
+- Ekorbia\'s features centre on using a local model from anywhere on your Mac, not only in a chat window. This is what the app does in version 0.9.0, per its [README](https://github.com/ekorbia/ekorbia-desktop) and [changelog](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md).
+- **Quick questions**: ⌘⇧Space opens a small panel over whatever app you are in
+- **Copied text**: copy something, press ⌘⇧E, then summarize, rewrite, fix or explain it
+- **Dictation**: ⌘⇧V dictates from any app and is transcribed on your Mac
+- **Screen questions**: ⌘⇧1 captures a region of the screen into a new chat
+- **Chat with files**: attach files or whole folders; answers cite their sources
+- **Workspaces**: keep chats with their documents, notes, model and templates
+- **Templates**: reusable instructions saved as Markdown files; thirteen are included
+- **Connection record**: Settings → Privacy lists connections off your Mac, and an offline lock refuses them
+- **Export**: save a reply or a whole chat as a Word document, or save a file the model wrote in a reply
+- **Compare models**: send one question to two or three models and view the answers side by side
+- **Private chats and search**: private chats are never saved; saved chats are full-text searchable
+- **Folder watches**: summaries of new files in a folder you choose
+- Older descriptions of Ekorbia mention web and feed monitoring, a shared memory file and model-initiated file saving. Version 0.9.0 removed all three.
+- Keep a matter in its own workspace
+- Create a workspace, point it at its document folder, add notes and choose a model. Chats started there stay with those documents, so you do not attach the same files again for every question.
+- Compare two local models on the same question
+- Open the "Compare models" dialog, pick two or three installed models and ask once. Each column shows the model\'s name and how long it took, which helps you choose a default for a recurring task.
+- **Ekorbia is a free download for Apple Silicon Macs** from the [Releases page](https://github.com/ekorbia/ekorbia-desktop/releases) on GitHub, with a SHA256 checksum file per release. The app is not signed with an Apple Developer ID; the [README](https://github.com/ekorbia/ekorbia-desktop) documents
+- macOS 12 or newer; 8 GB memory for small models, 16 GB or more is better
+- No newer builds; no further updates
+- No newer builds; no further updates
+- Models take about 3 to 19 GB of disk each. To verify a download, run `shasum -a 256 -c SHA256SUMS.txt` next to it. If macOS says the file is damaged, the [README](https://github.com/ekorbia/ekorbia-desktop) gives the `xattr` command that removes the quarantine mark. You can also build from source wi
+- Models and Mac Memory in Ekorbia
+- **The built-in catalog lists Gemma 4 and Qwen models, with memory needs from 8 GB to 36 GB.** The figures below are the developer\'s, from the [homepage](https://ekorbia.com); PromptQuorum has not tested them.
+- Every catalog model except the two Qwen3.5 models can read images. Each catalog download is checked against a pinned checksum.
+- **Yes, Ekorbia has no paid tier.** The project describes it as open source under the MIT license with no account or subscription, on its [homepage](https://ekorbia.com).
+- All features: chat, file and folder answers, workspaces, templates, dictation, comparison, private chats.
+- The only cost is your own hardware. This differs from [BoltAI](/power-local-llm/boltai-review), a closed-source app sold as a one-time license, and from [Msty](/power-local-llm/msty-review), which pairs a free core with optional paid plans.
+- **Ekorbia and [Jan](/power-local-llm/jan-review) are both free, open-source apps with a bundled llama.cpp engine.** The main differences are platforms and maturity: Jan runs on macOS, Windows and Linux, while Ekorbia is a young project for Apple Silicon Macs only.
+- No current builds (ended with v0.7.1)
+- Quick-question panel, copied-text actions, connection record
+- On Windows or Linux, choose [Jan](/power-local-llm/jan-review). On a Mac, Ekorbia is worth a try if you want system-wide shortcuts and a record of what leaves your computer, with the caveat that it is a much newer and smaller project.
+- Ekorbia fits if you have an Apple Silicon Mac, accept an early-stage open-source project, and want local AI that you can call from any app.
+- You have an Apple Silicon Mac and want a bundled engine with no Ollama install
+- You want a free, MIT-licensed app with no account
+- You want shortcuts for quick questions, copied text, dictation and screen regions
+- You need to see which outside connections the app has made, or lock them off
+- You are comfortable with a small project that changes its feature set between releases
+- You use Windows, Linux or an Intel Mac; see [Jan](/power-local-llm/jan-review) instead
+- You relied on web or feed watches, the shared memory file or model-saved files, which v0.9.0 removed
+- You need an established community and a long track record
+- You cannot install an app that is not signed with an Apple Developer ID
+- You need a published founder or company for procurement or vendor checks
+- **[Jan](/power-local-llm/jan-review)**: free, open source, with its own llama.cpp engine on macOS, Windows and Linux; the choice if you are not on an Apple Silicon Mac.
+- **[Msty](/power-local-llm/msty-review)**: a closed-source desktop app for macOS, Windows and Linux with a free tier and paid plans.
+- **[Enchanted](/power-local-llm/enchanted-review)**: a free, open-source Mac and iOS client for [Ollama](https://ollama.com); its last upstream activity was July 7, 2026.
+- **[BoltAI](/power-local-llm/boltai-review)**: closed source, for Mac and Windows with iPhone and Android apps; [one-time licenses](https://boltai.com/pricing) cost $99 (Pro) or $199 (Pro+) on December 13, 2026, and Lifetime was on sale at $239 (regular $399).
+- **[GPT4All](https://github.com/nomic-ai/gpt4all)**: an MIT-licensed local chat app from Nomic AI; its repository has had no push since May 27, 2025.
+- **[Open WebUI](/local-llms/open-webui-review)**: a self-hosted web interface that also has [Open WebUI Desktop](https://github.com/open-webui/desktop), with .dmg, .exe and Linux installers that set up a local copy (v0.1.4, November 2, 2026).
+- Most confusion about Ekorbia comes from older descriptions: the app changed a lot in versions 0.8.0 and 0.9.0.
+- Mistake 1: Expecting a current Windows or Linux version
+- Those installers stopped at v0.7.1. Version 0.8.0 removed Windows and Linux, so the old builds lack the newer features and fixes.
+- Mistake 2: Assuming there is a paid tier
+- Ekorbia is not freemium. The project describes it as free and open source, with no account or subscription.
+- Mistake 3: Treating a "damaged" macOS message as a broken download
+- A downloaded `.dmg` carries a quarantine mark, and macOS may report it as damaged because the app is not signed with an Apple Developer ID. The [README](https://github.com/ekorbia/ekorbia-desktop) documents the `xattr -dr com.apple.quarantine` fix.
+- The repository dates from May 24, 2026 and had ${st.en('ekorbia')} stars and 0 forks at the time of this review. Expect few third-party reports and little community help.
+- Ekorbia ([ekorbia.com](https://ekorbia.com)) is a free, open-source (MIT-licensed) desktop app, built in Rust and Tauri, for running local AI models on Apple Silicon Macs.
+- Yes. It is open source under the MIT license, with no account, subscription or paid tier.
+- No. It bundles its own llama.cpp-based engine and downloads models in the app. Settings → Advanced can switch to Ollama or any OpenAI-compatible server if you prefer.
+- Apple Silicon Macs with macOS 12 or newer. Windows and Linux installers ended with v0.7.1 and remain on the [Releases page](https://github.com/ekorbia/ekorbia-desktop/releases) without further updates.
+- Yes. The project is released under the MIT license, with the source code on [GitHub](https://github.com/ekorbia/ekorbia-desktop).
+- Does Ekorbia work offline?
+- After a model has downloaded, yes, according to the [README](https://github.com/ekorbia/ekorbia-desktop). Network traffic comes from model downloads and any custom server you set up; the offline lock in Settings → Privacy refuses connections off your Mac.
+- What happened to the Watch feature?
+- Folder watches remain and summarize new files in a folder you choose. Watches of web pages and RSS feeds were removed in v0.9.0.
+- This review found no published founder, team, or company page. The license names "Ekorbia" as copyright holder and no individual.
+- When was Ekorbia last updated?
+- The latest release is v0.9.0, dated December 5, 2026. The first release, v0.1.0, dates from May 24, 2026.
+- The app is not signed with an Apple Developer ID, so macOS warns on first launch. Download from the [Releases page](https://github.com/ekorbia/ekorbia-desktop/releases), check the SHA256 file, and decide whether you trust a small project; PromptQuorum has not audited the code.
+- Does Open WebUI have a desktop installer, and how is it different from Ekorbia?
+- Yes. [Open WebUI Desktop](https://github.com/open-webui/desktop) offers .dmg, .exe and Linux installers that set up a local copy of Open WebUI; installation needs internet. Ekorbia is a Mac-only app with its own engine.
+- Official homepage: features, model catalog with sizes and memory needs, and questions on price, privacy and requirements.
+- https://github.com/ekorbia/ekorbia-desktop#readme
+- Official install steps, requirements, unsigned-app workaround, models and privacy description.
+- https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md
+- Version-by-version changes from v0.1.0 to v0.9.0.
+- Source-code repository, creation date, stars and forks.
+- Release tags, dates, installers and SHA256 checksum files.
+- MIT License text and copyright notice.
+- https://github.com/open-webui/desktop
+- Open WebUI Desktop (GitHub)
+- Installer formats, how setup works and release dates.
+- Mac-Nutzer mit Apple Silicon, die eine kostenlose Open-Source-Desktop-App für lokale KI-Modelle suchen
+- Ekorbia ([ekorbia.com](https://ekorbia.com)) ist eine kostenlose, quelloffene Desktop-App, entwickelt in Rust und Tauri, mit der Sie KI-Modelle auf dem eigenen Mac ausführen. Sie benötigt einen Mac mit Apple Silicon und bringt eine eigene Inferenz-Engine samt Modellkatalog mit. Die Builds für Window
+- Ekorbia ist eine kostenlose MIT-App für lokale KI auf Macs mit Apple Silicon und eigener Engine. Funktionen von 0.9.0, Anforderungen und das Ende für Windows.
+- **Ekorbia ist eine kostenlose, quelloffene (MIT-lizenzierte) Desktop-App, mit der Sie lokale KI-Modelle auf Macs mit Apple Silicon ausführen.** Die App bringt eine eigene, auf [llama.cpp](https://github.com/ggml-org/llama.cpp) basierende Inferenz-Engine mit Modellkatalog mit, sodass Sie nichts weite
+- Ekorbia ist kostenlos und MIT-lizenziert, ohne Bezahlstufe. Die App bringt eine eigene Inferenz-Engine mit und lädt Modelle direkt herunter, Ollama ist also optional. Sie läuft nur auf Macs mit Apple Silicon und macOS 12 oder neuer; die Builds für Windows und Linux endeten mit Version 0.7.1.
+- Kostenlos, Open Source, MIT-Lizenz: kein Abo, keine Bezahlstufe, kein Konto
+- Mac mit Apple Silicon ab macOS 12; mitgelieferte llama.cpp-Engine und Modellkatalog
+- Builds für Windows und Linux endeten mit v0.7.1
+- Neuestes Release v0.9.0 (5. Dezember 2026); ${st.de('ekorbia')} GitHub-Sterne zum Zeitpunkt der Review
+- Keine Gründer-, Team- oder Unternehmensseite zum Zeitpunkt dieser Review
+- Ekorbia ist eine kostenlose, MIT-lizenzierte Rust/Tauri-Desktop-App, die lokale KI-Modelle auf Macs mit Apple Silicon mit einer mitgelieferten llama.cpp-Engine ausführt.
+- Sie laden eine einzige App, und beim ersten Start schlägt sie ein Modell vor, das in den Arbeitsspeicher Ihres Mac passt, und lädt es herunter. Danach chatten Sie, befragen Ihre Dateien oder diktieren, während das Modell auf Ihrem Mac läuft.
+- Kostenlos und quelloffen unter der MIT-Lizenz: kein Abo, kein Konto, kein API-Schlüssel für die lokale Nutzung
+- Nur für Macs mit Apple Silicon (ab macOS 12); Builds für Windows und Linux endeten mit v0.7.1
+- Eingebaute llama.cpp-Engine und Katalog mit Gemma-4- und Qwen-Modellen, Ollama ist optional
+- Funktionen: Schnellfragen-Fenster, Chat mit Dateien und Ordnern mit Quellenangaben, Arbeitsbereiche, Diktat
+- v0.9.0 (5. Dezember 2026) ergänzt ein Verbindungsprotokoll und eine Offline-Sperre
+- Kleines Projekt: ${st.de('ekorbia')} Sterne und 0 Forks auf [GitHub](https://github.com/ekorbia/ekorbia-desktop); kein Gründer oder Unternehmen genannt
+- Die App ist nicht mit einer Apple Developer ID signiert, macOS blockiert daher den ersten Start, bis Sie ihn erlauben
+- Version 0.8.0 (23. November 2026) hat Windows und Linux gestrichen. Die Installer von 0.7.1 bleiben auf der [Releases-Seite](https://github.com/ekorbia/ekorbia-desktop/releases), erhalten aber keine Updates mehr.
+- **Ekorbia ist eine native Mac-App, mit der Sie KI-Modelle auf dem eigenen Rechner ausführen, entwickelt in Rust und [Tauri](https://tauri.app).** Laut eigener [Homepage](https://ekorbia.com) verbindet sie lokalen Chat mit einem Schnellfragen-Fenster, Diktat, Antworten aus Ihren Dateien mit Quellenan
+- Kernfunktion: Chat mit lokalen Modellen; laut [README](https://github.com/ekorbia/ekorbia-desktop) ohne Telemetrie und ohne Konto
+- Inferenz auf dem Gerät: eine mitgelieferte [llama.cpp](https://github.com/ggml-org/llama.cpp)-Engine samt Katalog in der App; alternativ fügen Sie per Hugging-Face-Link ein GGUF-Modell hinzu oder wechseln zu Ollama oder einem OpenAI-kompatiblen Server
+- Dokumentensuche: Größere Anhänge und Ordner werden von einem separaten Suchmodell indexiert, das auf Ihrem Mac läuft
+- Speicherung: Chats liegen in einer SQLite-Datenbank im Application-Support-Ordner des Mac; Vorlagen und Notizen der Arbeitsbereiche sind Markdown-Dateien in `~/Documents/Ekorbia/`
+- Entwickler: Keine Gründer-, Team- oder Unternehmensseite; in der [LICENSE-Datei](https://github.com/ekorbia/ekorbia-desktop/blob/main/LICENSE) steht „Copyright (c) 2026 Ekorbia“ ohne Personennamen
+- **Ekorbias öffentliche Geschichte ist kurz und lässt sich in den [GitHub-Releases](https://github.com/ekorbia/ekorbia-desktop/releases) und im [Changelog](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md) nachvollziehen.** Das Repository wurde am 24. Mai 2026 angelegt. Das neueste R
+- v0.1.0 (24. Mai 2026): erstes Release auf Basis von Ollama
+- Eine lokale Mac-App, die für Modelle auf Ollama angewiesen war, mit Chat zu Dateien und Ordnern, privaten Chats und Schnellfragen-Overlay.
+- v0.2.0 (26. Mai 2026): Chatgruppen und Modellvergleich
+- Dieses Release brachte Ordner für den Chatverlauf und den Vergleich von Modellantworten nebeneinander.
+- v0.3.0 (4. Juni 2026): Builds für Windows und Linux
+- Das erste plattformübergreifende Release ergänzte .msi-, .exe-, .deb-, .rpm- und .AppImage-Installer, weiterhin mit Ollama.
+- v0.4.0 bis v0.5.0 (17. Juni und 3. Juli 2026): Arbeitsbereiche und Diktat
+- Geführte Ersteinrichtung, ein Modellmanager in der App, Spaces und Spracheingabe auf dem Gerät kamen hinzu.
+- v0.6.0 bis v0.7.1 (21. bis 25. Juli 2026): eigene Engine
+- Ekorbia erhielt unter macOS eine eigene Inferenz-Engine und einen Modellkatalog. v0.7.1 war das letzte Release mit Installern für Windows und Linux.
+- v0.8.0 (23. November 2026): nur noch Mac
+- Neu waren optionales Nachdenken, ein wählbares Kontextfenster, zwei größere Modelle und Aktionen auf kopiertem Text. Die Windows- und Linux-Builds entfielen.
+- v0.9.0 (5. Dezember 2026): Verbindungsprotokoll und einfachere Oberfläche
+- Hinzu kamen ein Verbindungsprotokoll, eine Offline-Sperre und Speichern als Word. Entfernt wurden das Dateispeichern durch das Modell, die gemeinsame Gedächtnisdatei und Web- oder Feed-Überwachungen.
+- v0.9.0 (5. Dezember 2026) ist das neueste getaggte [GitHub-Release](https://github.com/ekorbia/ekorbia-desktop/releases). Gründername, Firmeneintrag, Finanzierungsrunde oder Nutzerzahlen hat diese Review nirgends veröffentlicht gefunden.
+- Ekorbias Funktionen drehen sich darum, ein lokales Modell überall auf dem Mac zu nutzen, nicht nur im Chatfenster. Das kann die App in Version 0.9.0 laut [README](https://github.com/ekorbia/ekorbia-desktop) und [Changelog](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md).
+- **Schnellfragen**: ⌘⇧Space öffnet ein kleines Fenster über der gerade aktiven App
+- **Kopierter Text**: Text kopieren, ⌘⇧E drücken, dann zusammenfassen, umschreiben, korrigieren oder erklären lassen
+- **Diktat**: ⌘⇧V diktiert aus jeder App, transkribiert wird auf Ihrem Mac
+- **Fragen zum Bildschirm**: ⌘⇧1 übernimmt einen Bildschirmausschnitt in einen neuen Chat
+- **Chat mit Dateien**: Dateien oder ganze Ordner anhängen; die Antworten nennen ihre Quellen
+- **Arbeitsbereiche**: Chats samt Dokumenten, Notizen, Modell und Vorlagen zusammenhalten
+- **Vorlagen**: wiederverwendbare Anweisungen als Markdown-Dateien; dreizehn sind enthalten
+- **Verbindungsprotokoll**: Einstellungen → Datenschutz listet Verbindungen nach außen auf, eine Offline-Sperre blockiert sie
+- **Export**: eine Antwort oder den ganzen Chat als Word-Dokument speichern oder eine vom Modell geschriebene Datei sichern
+- **Modellvergleich**: eine Frage an zwei oder drei Modelle senden und die Antworten nebeneinander sehen
+- **Private Chats und Suche**: private Chats werden nie gespeichert; gespeicherte Chats sind im Volltext durchsuchbar
+- **Ordnerüberwachung**: Zusammenfassungen neuer Dateien in einem gewählten Ordner
+- Ältere Beschreibungen von Ekorbia nennen Web- und Feed-Überwachung, eine gemeinsame Gedächtnisdatei und das Dateispeichern durch das Modell. Version 0.9.0 hat alle drei entfernt.
+- Ein Vorhaben in einem eigenen Arbeitsbereich führen
+- Legen Sie einen Arbeitsbereich an, verweisen Sie auf den Dokumentenordner, ergänzen Sie Notizen und wählen Sie ein Modell. Dort gestartete Chats bleiben bei diesen Dokumenten, sodass Sie dieselben Dateien nicht bei jeder Frage neu anhängen.
+- Zwei lokale Modelle mit derselben Frage vergleichen
+- Öffnen Sie den Dialog „Compare models“, wählen Sie zwei oder drei installierte Modelle und fragen Sie einmal. Jede Spalte zeigt den Modellnamen und die benötigte Zeit, was bei der Wahl eines Standardmodells hilft.
+- **Ekorbia ist ein kostenloser Download für Macs mit Apple Silicon** von der [Releases-Seite](https://github.com/ekorbia/ekorbia-desktop/releases) auf GitHub, mit einer SHA256-Prüfsummendatei je Release. Die App ist nicht mit einer Apple Developer ID signiert; die [README](https://github.com/ekorbia/
+- Ab macOS 12; 8 GB Arbeitsspeicher für kleine Modelle, 16 GB oder mehr sind besser
+- Keine neueren Builds; keine Updates mehr
+- Keine neueren Builds; keine Updates mehr
+- Modelle belegen je etwa 3 bis 19 GB Speicherplatz. Zum Prüfen eines Downloads führen Sie daneben `shasum -a 256 -c SHA256SUMS.txt` aus. Meldet macOS die Datei als beschädigt, nennt die [README](https://github.com/ekorbia/ekorbia-desktop) den `xattr`-Befehl, der die Quarantäne-Markierung entfernt. Si
+- Modelle und Arbeitsspeicher in Ekorbia
+- **Der eingebaute Katalog listet Gemma-4- und Qwen-Modelle mit einem Speicherbedarf von 8 GB bis 36 GB.** Die Werte unten stammen vom Entwickler, von der [Homepage](https://ekorbia.com); PromptQuorum hat sie nicht getestet.
+- Alle Katalogmodelle außer den beiden Qwen3.5-Modellen können Bilder lesen. Jeder Katalog-Download wird gegen eine fest hinterlegte Prüfsumme geprüft.
+- **Ja, Ekorbia hat keine Bezahlstufe.** Das Projekt beschreibt die App auf seiner [Homepage](https://ekorbia.com) als Open Source unter MIT-Lizenz, ohne Konto und ohne Abo.
+- Alle Funktionen: Chat, Antworten aus Dateien, Arbeitsbereiche, Vorlagen, Diktat, Vergleich, private Chats.
+- Die einzigen Kosten sind Ihre eigene Hardware. Das unterscheidet Ekorbia von [BoltAI](/de/power-local-llm/boltai-review), einer proprietären App mit Einmallizenz, und von [Msty](/de/power-local-llm/msty-review), das einen kostenlosen Kern mit optionalen Bezahltarifen kombiniert.
+- **Ekorbia und [Jan](/de/power-local-llm/jan-review) sind beide kostenlose, quelloffene Apps mit mitgelieferter llama.cpp-Engine.** Die wichtigsten Unterschiede sind Plattformen und Reife: Jan läuft unter macOS, Windows und Linux, Ekorbia ist ein junges Projekt nur für Macs mit Apple Silicon.
+- Keine aktuellen Builds (Ende mit v0.7.1)
+- Schnellfragen-Fenster, Aktionen auf kopiertem Text, Verbindungsprotokoll
+- Unter Windows oder Linux wählen Sie [Jan](/de/power-local-llm/jan-review). Auf dem Mac lohnt sich Ekorbia, wenn Sie systemweite Tastenkürzel und ein Protokoll der ausgehenden Verbindungen möchten, allerdings als deutlich jüngeres und kleineres Projekt.
+- Ekorbia passt, wenn Sie einen Mac mit Apple Silicon haben, ein frühes Open-Source-Projekt akzeptieren und lokale KI aus jeder App heraus aufrufen möchten.
+- Sie haben einen Mac mit Apple Silicon und möchten eine mitgelieferte Engine ohne Ollama-Installation
+- Sie suchen eine kostenlose, MIT-lizenzierte App ohne Konto
+- Sie möchten Tastenkürzel für Schnellfragen, kopierten Text, Diktat und Bildschirmausschnitte
+- Sie wollen sehen, welche Verbindungen nach außen die App aufgebaut hat, oder sie sperren
+- Ein kleines Projekt, dessen Funktionsumfang sich zwischen Releases ändert, ist für Sie in Ordnung
+- Sie nutzen Windows, Linux oder einen Intel-Mac; nehmen Sie stattdessen [Jan](/de/power-local-llm/jan-review)
+- Sie waren auf Web- oder Feed-Überwachung, die Gedächtnisdatei oder vom Modell gespeicherte Dateien angewiesen, die v0.9.0 entfernt hat
+- Sie brauchen eine etablierte Community und eine lange Historie
+- Sie dürfen keine App installieren, die nicht mit einer Apple Developer ID signiert ist
+- Sie benötigen für Beschaffung oder Lieferantenprüfung einen veröffentlichten Gründer oder ein Unternehmen
+- **[Jan](/de/power-local-llm/jan-review)**: kostenlos, quelloffen, mit eigener llama.cpp-Engine unter macOS, Windows und Linux; die Wahl, wenn Sie keinen Mac mit Apple Silicon nutzen.
+- **[Msty](/de/power-local-llm/msty-review)**: eine proprietäre Desktop-App für macOS, Windows und Linux mit kostenloser Stufe und Bezahltarifen.
+- **[Enchanted](/de/power-local-llm/enchanted-review)**: ein kostenloser, quelloffener Mac- und iOS-Client für [Ollama](https://ollama.com); die letzte Aktivität im Projekt war am 7. Juli 2026.
+- **[BoltAI](/de/power-local-llm/boltai-review)**: proprietär, für Mac und Windows mit iPhone- und Android-Apps; [Einmallizenzen](https://boltai.com/pricing) kosteten am 13. Dezember 2026 99 $ (Pro) oder 199 $ (Pro+), Lifetime war für 239 $ im Angebot (regulär 399 $).
+- **[GPT4All](https://github.com/nomic-ai/gpt4all)**: eine MIT-lizenzierte lokale Chat-App von Nomic AI; im Repository gab es seit dem 27. Mai 2025 keinen Push mehr.
+- **[Open WebUI](/de/local-llms/open-webui-review)**: eine selbst gehostete Weboberfläche, für die es auch [Open WebUI Desktop](https://github.com/open-webui/desktop) gibt, mit .dmg-, .exe- und Linux-Installern, die eine lokale Kopie einrichten (v0.1.4, 2. November 2026).
+- Die meisten Missverständnisse über Ekorbia stammen aus älteren Beschreibungen: Die App hat sich mit den Versionen 0.8.0 und 0.9.0 stark verändert.
+- Fehler 1: Eine aktuelle Windows- oder Linux-Version erwarten
+- Diese Installer endeten bei v0.7.1. Version 0.8.0 hat Windows und Linux gestrichen, den alten Builds fehlen daher neuere Funktionen und Korrekturen.
+- Fehler 2: Eine Bezahlstufe vermuten
+- Ekorbia ist kein Freemium-Angebot. Das Projekt beschreibt die App als kostenlos und quelloffen, ohne Konto und Abo.
+- Fehler 3: Eine „beschädigt“-Meldung für einen defekten Download halten
+- Eine heruntergeladene `.dmg` trägt eine Quarantäne-Markierung, und macOS meldet sie eventuell als beschädigt, weil die App nicht mit einer Apple Developer ID signiert ist. Die [README](https://github.com/ekorbia/ekorbia-desktop) nennt die Lösung mit `xattr -dr com.apple.quarantine`.
+- Das Repository stammt vom 24. Mai 2026 und hatte zum Zeitpunkt dieser Review ${st.de('ekorbia')} Sterne und 0 Forks. Rechnen Sie mit wenigen Berichten Dritter und wenig Community-Hilfe.
+- Ekorbia ([ekorbia.com](https://ekorbia.com)) ist eine kostenlose, quelloffene (MIT-lizenzierte) Desktop-App, entwickelt in Rust und Tauri, die lokale KI-Modelle auf Macs mit Apple Silicon ausführt.
+- Ja. Die App ist Open Source unter MIT-Lizenz, ohne Konto, Abo oder Bezahlstufe.
+- Nein. Die App bringt eine eigene llama.cpp-basierte Engine mit und lädt Modelle selbst herunter. Unter Einstellungen → Erweitert können Sie auf Ollama oder einen OpenAI-kompatiblen Server umstellen.
+- Macs mit Apple Silicon ab macOS 12. Installer für Windows und Linux endeten mit v0.7.1 und bleiben ohne weitere Updates auf der [Releases-Seite](https://github.com/ekorbia/ekorbia-desktop/releases).
+- Ja. Das Projekt steht unter der MIT-Lizenz, der Quellcode liegt auf [GitHub](https://github.com/ekorbia/ekorbia-desktop).
+- Funktioniert Ekorbia offline?
+- Ja, sobald ein Modell heruntergeladen ist, laut [README](https://github.com/ekorbia/ekorbia-desktop). Netzwerkverkehr entsteht durch Modell-Downloads und selbst eingerichtete Server; die Offline-Sperre unter Einstellungen → Datenschutz blockiert Verbindungen nach außen.
+- Was ist aus der Watch-Funktion geworden?
+- Die Ordnerüberwachung bleibt und fasst neue Dateien in einem gewählten Ordner zusammen. Die Überwachung von Webseiten und RSS-Feeds wurde in v0.9.0 entfernt.
+- Diese Review hat keine veröffentlichte Gründer-, Team- oder Unternehmensseite gefunden. Die Lizenz nennt „Ekorbia“ als Rechteinhaber und keine Person.
+- Wann wurde Ekorbia zuletzt aktualisiert?
+- Das neueste Release ist v0.9.0 vom 5. Dezember 2026. Das erste Release v0.1.0 erschien am 24. Mai 2026.
+- Ist Ekorbia trotz fehlender Signatur sicher zu installieren?
+- Die App ist nicht mit einer Apple Developer ID signiert, daher warnt macOS beim ersten Start. Laden Sie sie von der [Releases-Seite](https://github.com/ekorbia/ekorbia-desktop/releases), prüfen Sie die SHA256-Datei und entscheiden Sie, ob Sie einem kleinen Projekt vertrauen; PromptQuorum hat den Cod
+- Hat Open WebUI einen Desktop-Installer, und worin unterscheidet es sich von Ekorbia?
+- Ja. [Open WebUI Desktop](https://github.com/open-webui/desktop) bietet .dmg-, .exe- und Linux-Installer, die eine lokale Kopie von Open WebUI einrichten; die Installation braucht Internet. Ekorbia ist eine reine Mac-App mit eigener Engine.
+- Offizielle Homepage: Funktionen, Modellkatalog mit Größen und Speicherbedarf, Fragen zu Preis, Datenschutz und Anforderungen.
+- https://github.com/ekorbia/ekorbia-desktop#readme
+- Offizielle Installationsschritte, Anforderungen, Lösung für die unsignierte App, Modelle und Datenschutzbeschreibung.
+- https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md
+- Änderungen je Version von v0.1.0 bis v0.9.0.
+- Quellcode-Repository, Anlagedatum, Sterne und Forks.
+- Release-Tags, Daten, Installer und SHA256-Prüfsummendateien.
+- Text der MIT-Lizenz und Copyright-Vermerk.
+- https://github.com/open-webui/desktop
+- Open WebUI Desktop (GitHub)
+- Installationsformate, Ablauf der Einrichtung und Release-Daten.
+- Utilisateurs de Mac Apple Silicon qui cherchent une app de bureau gratuite et open source pour des modèles d’IA locale
+- Ekorbia ([ekorbia.com](https://ekorbia.com)) est une application de bureau gratuite et open source, écrite en Rust et Tauri, pour exécuter des modèles d’IA sur votre Mac. Elle exige un Mac Apple Silicon et embarque son propre moteur d’inférence et un catalogue de modèles. Les versions Windows et Lin
+- Ekorbia est une app gratuite sous licence MIT pour l’IA locale sur Mac Apple Silicon, avec moteur intégré. Fonctions de la 0.9.0, prérequis et fin de Windows.
+- **Ekorbia est une application de bureau gratuite et open source (licence MIT) qui exécute des modèles d’IA locale sur les Mac Apple Silicon.** Elle intègre son propre moteur d’inférence, basé sur [llama.cpp](https://github.com/ggml-org/llama.cpp), avec un catalogue de modèles : rien d’autre à instal
+- Ekorbia est-il gratuit, et faut-il Ollama ?
+- Ekorbia est gratuit, sous licence MIT, sans offre payante. Il intègre son propre moteur d’inférence et télécharge les modèles dans l’app : Ollama est donc facultatif. Il fonctionne uniquement sur les Mac Apple Silicon sous macOS 12 ou plus récent ; les versions Windows et Linux se sont arrêtées à la
+- Gratuit, open source, licence MIT : ni abonnement, ni offre payante, ni compte
+- Mac Apple Silicon sous macOS 12 ou plus ; moteur llama.cpp et catalogue intégrés
+- Versions Windows et Linux arrêtées à la v0.7.1
+- Dernière version v0.9.0 (5 décembre 2026) ; ${st.fr('ekorbia')} étoiles GitHub au moment de l’avis
+- Aucune page fondateur, équipe ou société publiée à la date de cet avis
+- Ekorbia est une application de bureau Rust/Tauri gratuite sous licence MIT qui exécute des modèles d’IA locale sur les Mac Apple Silicon avec un moteur llama.cpp intégré.
+- Vous téléchargez une seule application ; au premier lancement, elle propose un modèle adapté à la mémoire de votre Mac et le récupère. Vous pouvez ensuite discuter, interroger vos fichiers ou dicter, le modèle tournant sur votre Mac.
+- Gratuit et open source sous licence MIT : ni abonnement, ni compte, ni clé API en local
+- Réservé aux Mac Apple Silicon (macOS 12 ou plus) ; versions Windows et Linux arrêtées à la v0.7.1
+- Moteur llama.cpp intégré et catalogue de modèles Gemma 4 et Qwen : Ollama est facultatif
+- Fonctions : panneau de question rapide, chat avec fichiers et dossiers avec citations, espaces de travail, dictée
+- La v0.9.0 (5 décembre 2026) ajoute un journal des connexions sortantes et un verrou hors ligne
+- Petit projet : ${st.fr('ekorbia')} étoiles et 0 fork sur [GitHub](https://github.com/ekorbia/ekorbia-desktop) ; aucun fondateur ni société nommé
+- L’app n’est pas signée avec un identifiant Apple Developer : macOS bloque le premier lancement tant que vous ne l’autorisez pas
+- La version 0.8.0 (23 novembre 2026) a abandonné Windows et Linux. Les installateurs 0.7.1 restent sur la [page Releases](https://github.com/ekorbia/ekorbia-desktop/releases), sans nouvelles mises à jour.
+- **Ekorbia est une app Mac native pour exécuter des modèles d’IA sur votre ordinateur, écrite en Rust et [Tauri](https://tauri.app).** D’après sa [page d’accueil](https://ekorbia.com), elle associe le chat local à un panneau de question rapide, à la dictée, à des réponses tirées de vos fichiers avec 
+- Fonction principale : discuter avec des modèles locaux ; le projet indique n’avoir ni télémétrie ni compte, selon son [README](https://github.com/ekorbia/ekorbia-desktop)
+- Inférence sur l’appareil : moteur [llama.cpp](https://github.com/ggml-org/llama.cpp) intégré et catalogue dans l’app ; vous pouvez aussi coller un lien Hugging Face pour ajouter un modèle GGUF, ou passer à Ollama ou à un serveur compatible OpenAI
+- Recherche documentaire : les pièces jointes volumineuses et les dossiers sont indexés par un modèle de recherche distinct exécuté sur votre Mac
+- Stockage : les chats sont dans une base SQLite du dossier Application Support du Mac ; modèles d’instructions et notes sont des fichiers Markdown dans `~/Documents/Ekorbia/`
+- Développeur : aucune page fondateur, équipe ou société ; le [fichier LICENSE](https://github.com/ekorbia/ekorbia-desktop/blob/main/LICENSE) indique « Copyright (c) 2026 Ekorbia » sans nom de personne
+- **L’histoire publique d’Ekorbia est courte et se suit dans ses [versions GitHub](https://github.com/ekorbia/ekorbia-desktop/releases) et son [journal des modifications](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md).** Le dépôt a été créé le 24 mai 2026. La dernière version, la v
+- v0.1.0 (24 mai 2026) : première version, basée sur Ollama
+- Une app Mac locale qui dépendait d’Ollama pour les modèles, avec chat sur fichiers et dossiers, chats privés et panneau de question rapide.
+- v0.2.0 (26 mai 2026) : groupes de chats et comparaison de modèles
+- Cette version a ajouté des dossiers pour l’historique et la comparaison des réponses côte à côte.
+- v0.3.0 (4 juin 2026) : versions Windows et Linux
+- La première version multiplateforme a ajouté les installateurs .msi, .exe, .deb, .rpm et .AppImage, toujours avec Ollama.
+- v0.4.0 à v0.5.0 (17 juin et 3 juillet 2026) : espaces de travail et dictée
+- Configuration guidée au premier lancement, gestion des modèles dans l’app, Spaces et saisie vocale sur l’appareil.
+- v0.6.0 à v0.7.1 (21 au 25 juillet 2026) : moteur intégré
+- Ekorbia a reçu sur macOS son propre moteur d’inférence et un catalogue. La v0.7.1 est la dernière avec des installateurs Windows et Linux.
+- v0.8.0 (23 novembre 2026) : Mac uniquement
+- Ajout d’une réflexion facultative, d’une fenêtre de contexte au choix, de deux modèles plus grands et d’actions sur le texte copié. Windows et Linux ont été retirés.
+- v0.9.0 (5 décembre 2026) : journal des connexions et interface simplifiée
+- Ajout d’un journal des connexions, d’un verrou hors ligne et de l’export Word. Suppression de l’enregistrement de fichiers par le modèle, du fichier de mémoire partagé et des veilles web ou de flux.
+- La v0.9.0 (5 décembre 2026) est la dernière [version GitHub](https://github.com/ekorbia/ekorbia-desktop/releases) étiquetée. Cet avis n’a trouvé publié nulle part de nom de fondateur, d’immatriculation, de levée de fonds ni de nombre d’utilisateurs.
+- Les fonctions d’Ekorbia visent à utiliser un modèle local partout sur le Mac, pas seulement dans une fenêtre de chat. Voici ce que fait la version 0.9.0, selon son [README](https://github.com/ekorbia/ekorbia-desktop) et son [journal des modifications](https://github.com/ekorbia/ekorbia-desktop/blob/
+- **Questions rapides** : ⌘⇧Space ouvre un petit panneau au-dessus de l’app en cours
+- **Texte copié** : copiez, appuyez sur ⌘⇧E, puis résumez, reformulez, corrigez ou faites expliquer
+- **Dictée** : ⌘⇧V dicte depuis n’importe quelle app, transcription sur votre Mac
+- **Questions sur l’écran** : ⌘⇧1 capture une zone dans un nouveau chat
+- **Chat avec vos fichiers** : joignez des fichiers ou des dossiers ; les réponses citent leurs sources
+- **Espaces de travail** : chats, documents, notes, modèle et modèles d’instructions réunis
+- **Modèles d’instructions** : fichiers Markdown réutilisables ; treize sont fournis
+- **Journal des connexions** : Réglages → Confidentialité liste les connexions sortantes, un verrou hors ligne les refuse
+- **Export** : enregistrer une réponse ou tout un chat en document Word, ou un fichier écrit par le modèle
+- **Comparer des modèles** : une question à deux ou trois modèles, réponses côte à côte
+- **Chats privés et recherche** : les chats privés ne sont jamais enregistrés ; les autres sont cherchables en plein texte
+- **Veille de dossier** : résumés des nouveaux fichiers d’un dossier choisi
+- D’anciennes descriptions d’Ekorbia mentionnent la veille de pages web et de flux, un fichier de mémoire partagé et l’enregistrement de fichiers par le modèle. La version 0.9.0 a supprimé les trois.
+- Garder un dossier dans son propre espace de travail
+- Créez un espace, indiquez son dossier de documents, ajoutez des notes et choisissez un modèle. Les chats lancés là restent liés à ces documents : inutile de rejoindre les mêmes fichiers à chaque question.
+- Comparer deux modèles locaux sur la même question
+- Ouvrez la boîte « Compare models », choisissez deux ou trois modèles installés et posez la question une fois. Chaque colonne affiche le nom du modèle et la durée, utile pour choisir un modèle par défaut.
+- **Ekorbia se télécharge gratuitement pour les Mac Apple Silicon** depuis la [page Releases](https://github.com/ekorbia/ekorbia-desktop/releases) sur GitHub, avec un fichier de sommes de contrôle SHA256 par version. L’app n’est pas signée avec un identifiant Apple Developer ; le [README](https://gith
+- macOS 12 ou plus ; 8 Go de mémoire pour les petits modèles, 16 Go ou plus recommandés
+- Windows (ancienne v0.7.1)
+- Aucune version plus récente ; plus de mises à jour
+- Aucune version plus récente ; plus de mises à jour
+- Chaque modèle occupe environ 3 à 19 Go sur le disque. Pour vérifier un téléchargement, lancez `shasum -a 256 -c SHA256SUMS.txt` à côté. Si macOS dit que le fichier est endommagé, le [README](https://github.com/ekorbia/ekorbia-desktop) donne la commande `xattr` qui retire la quarantaine. Vous pouvez 
+- Modèles et mémoire du Mac dans Ekorbia
+- **Le catalogue intégré propose des modèles Gemma 4 et Qwen, avec des besoins en mémoire de 8 Go à 36 Go.** Les valeurs ci-dessous sont celles du développeur, issues de la [page d’accueil](https://ekorbia.com) ; PromptQuorum ne les a pas testées.
+- Tous les modèles du catalogue, sauf les deux Qwen3.5, lisent les images. Chaque téléchargement du catalogue est vérifié avec une somme de contrôle fixée.
+- **Oui, Ekorbia n’a aucune offre payante.** Le projet le présente sur sa [page d’accueil](https://ekorbia.com) comme open source sous licence MIT, sans compte ni abonnement.
+- Toutes les fonctions : chat, réponses sur fichiers, espaces, modèles d’instructions, dictée, comparaison, chats privés.
+- Le seul coût est votre matériel. Cela distingue Ekorbia de [BoltAI](/fr/power-local-llm/boltai-review), app propriétaire vendue en licence unique, et de [Msty](/fr/power-local-llm/msty-review), qui associe un socle gratuit à des offres payantes facultatives.
+- **Ekorbia et [Jan](/fr/power-local-llm/jan-review) sont deux apps gratuites et open source avec un moteur llama.cpp intégré.** Les différences tiennent aux plateformes et à la maturité : Jan fonctionne sur macOS, Windows et Linux, tandis qu’Ekorbia est un jeune projet réservé aux Mac Apple Silicon.
+- Aucune version actuelle (fin avec la v0.7.1)
+- Plusieurs années d’historique public
+- Panneau de question rapide, actions sur texte copié, journal des connexions
+- Outils MCP, serveur d’API local compatible OpenAI
+- Sous Windows ou Linux, choisissez [Jan](/fr/power-local-llm/jan-review). Sur Mac, Ekorbia mérite un essai si vous voulez des raccourcis partout et un journal de ce qui sort de l’ordinateur, en sachant que le projet est bien plus récent et plus petit.
+- Ekorbia convient si vous avez un Mac Apple Silicon, acceptez un projet open source encore jeune et voulez appeler l’IA locale depuis n’importe quelle app.
+- Vous avez un Mac Apple Silicon et voulez un moteur intégré sans installer Ollama
+- Vous voulez une app gratuite sous licence MIT sans compte
+- Vous voulez des raccourcis pour questions rapides, texte copié, dictée et zones d’écran
+- Vous voulez voir les connexions sortantes de l’app, ou les bloquer
+- Un petit projet dont les fonctions changent d’une version à l’autre ne vous gêne pas
+- Vous utilisez Windows, Linux ou un Mac Intel ; voyez plutôt [Jan](/fr/power-local-llm/jan-review)
+- Vous comptiez sur la veille web ou de flux, le fichier de mémoire ou les fichiers écrits par le modèle, supprimés en v0.9.0
+- Il vous faut une communauté établie et un long historique
+- Vous ne pouvez pas installer une app non signée avec un identifiant Apple Developer
+- Vos achats ou contrôles fournisseurs exigent un fondateur ou une société publiés
+- **[Jan](/fr/power-local-llm/jan-review)** : gratuit, open source, avec son moteur llama.cpp sur macOS, Windows et Linux ; le choix sans Mac Apple Silicon.
+- **[Msty](/fr/power-local-llm/msty-review)** : application de bureau propriétaire pour macOS, Windows et Linux, avec une offre gratuite et des offres payantes.
+- **[Enchanted](/fr/power-local-llm/enchanted-review)** : client Mac et iOS gratuit et open source pour [Ollama](https://ollama.com) ; dernière activité du projet le 7 juillet 2026.
+- **[BoltAI](/fr/power-local-llm/boltai-review)** : propriétaire, pour Mac et Windows avec apps iPhone et Android ; les [licences à paiement unique](https://boltai.com/pricing) coûtaient 99 $ (Pro) ou 199 $ (Pro+) le 13 décembre 2026, et la licence Lifetime était en promotion à 239 $ (399 $ au tarif n
+- **[GPT4All](https://github.com/nomic-ai/gpt4all)** : app de chat local sous licence MIT de Nomic AI ; aucun push sur le dépôt depuis le 27 mai 2025.
+- **[Open WebUI](/fr/local-llms/open-webui-review)** : interface web auto-hébergée, qui propose aussi [Open WebUI Desktop](https://github.com/open-webui/desktop), avec installateurs .dmg, .exe et Linux qui mettent en place une copie locale (v0.1.4, 2 novembre 2026).
+- La plupart des confusions viennent d’anciennes descriptions : l’app a beaucoup changé avec les versions 0.8.0 et 0.9.0.
+- Erreur 1 : attendre une version Windows ou Linux à jour
+- Ces installateurs s’arrêtent à la v0.7.1. La version 0.8.0 a retiré Windows et Linux : les anciennes versions n’ont pas les fonctions et correctifs récents.
+- Erreur 2 : supposer une offre payante
+- Ekorbia n’est pas en freemium. Le projet le présente comme gratuit et open source, sans compte ni abonnement.
+- Erreur 3 : prendre un message « endommagé » pour un téléchargement défectueux
+- Un `.dmg` téléchargé porte une marque de quarantaine, et macOS peut le dire endommagé car l’app n’est pas signée avec un identifiant Apple Developer. Le [README](https://github.com/ekorbia/ekorbia-desktop) donne le correctif `xattr -dr com.apple.quarantine`.
+- Erreur 4 : attendre une grande communauté ou un long historique
+- Le dépôt date du 24 mai 2026 et comptait ${st.fr('ekorbia')} étoiles et 0 fork au moment de cet avis. Attendez-vous à peu de retours de tiers et à peu d’entraide.
+- Ekorbia ([ekorbia.com](https://ekorbia.com)) est une application de bureau gratuite et open source (MIT), écrite en Rust et Tauri, qui exécute des modèles d’IA locale sur les Mac Apple Silicon.
+- Oui. Il est open source sous licence MIT, sans compte, abonnement ni offre payante.
+- Non. Il intègre son moteur basé sur llama.cpp et télécharge les modèles dans l’app. Réglages → Avancé permet de passer à Ollama ou à un serveur compatible OpenAI.
+- Les Mac Apple Silicon sous macOS 12 ou plus. Les installateurs Windows et Linux se sont arrêtés à la v0.7.1 et restent sur la [page Releases](https://github.com/ekorbia/ekorbia-desktop/releases) sans mises à jour.
+- Oui. Le projet est sous licence MIT, avec le code sur [GitHub](https://github.com/ekorbia/ekorbia-desktop).
+- Ekorbia fonctionne-t-il hors ligne ?
+- Oui, une fois un modèle téléchargé, selon le [README](https://github.com/ekorbia/ekorbia-desktop). Le trafic réseau vient des téléchargements de modèles et des serveurs que vous configurez ; le verrou de Réglages → Confidentialité refuse les connexions sortantes.
+- Qu’est devenue la fonction Watch ?
+- La veille de dossier reste et résume les nouveaux fichiers d’un dossier choisi. La veille de pages web et de flux RSS a été supprimée dans la v0.9.0.
+- Cet avis n’a trouvé aucune page fondateur, équipe ou société. La licence nomme « Ekorbia » comme titulaire des droits, sans personne.
+- Quand Ekorbia a-t-il été mis à jour pour la dernière fois ?
+- La dernière version est la v0.9.0, du 5 décembre 2026. La première, v0.1.0, date du 24 mai 2026.
+- Peut-on installer Ekorbia sans risque alors qu’il n’est pas signé ?
+- L’app n’est pas signée avec un identifiant Apple Developer, d’où l’avertissement de macOS au premier lancement. Téléchargez depuis la [page Releases](https://github.com/ekorbia/ekorbia-desktop/releases), vérifiez le fichier SHA256 et jugez si vous faites confiance à un petit projet ; PromptQuorum n’
+- Open WebUI a-t-il un installateur de bureau, et en quoi diffère-t-il d’Ekorbia ?
+- Oui. [Open WebUI Desktop](https://github.com/open-webui/desktop) propose des installateurs .dmg, .exe et Linux qui mettent en place une copie locale d’Open WebUI ; l’installation demande Internet. Ekorbia est réservé au Mac et a son propre moteur.
+- Page officielle : fonctions, catalogue avec tailles et mémoire requise, questions sur le prix, la confidentialité et les prérequis.
+- https://github.com/ekorbia/ekorbia-desktop#readme
+- Installation officielle, prérequis, ouverture de l’app non signée, modèles et confidentialité.
+- https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md
+- Journal des modifications d’Ekorbia
+- Changements version par version, de v0.1.0 à v0.9.0.
+- Dépôt du code source, date de création, étoiles et forks.
+- Étiquettes, dates, installateurs et fichiers SHA256.
+- Fichier LICENSE d’Ekorbia
+- Texte de la licence MIT et mention de droits d’auteur.
+- https://github.com/open-webui/desktop
+- Open WebUI Desktop (GitHub)
+- Formats d’installation, mise en place et dates des versions.
+- Apple Silicon搭載Macで、ローカルAIモデル用の無料オープンソースアプリを探している方
+- Ekorbia（[ekorbia.com](https://ekorbia.com)）は、RustとTauriで作られた無料・オープンソースのデスクトップアプリで、お使いのMac上でAIモデルを動かします。Apple Silicon搭載Macが必要で、推論エンジンとモデルカタログを内蔵しています。WindowsとLinux向けのビルドはバージョン0.7.1で終了しました。本レビューは[ローカルLLMソフトウェアディレクトリ](/ja/directory)のEkorbiaの項目を詳しく解説し、バージョン0.9.0の機能、料金（無料）、入手先、他のローカルチャットアプリとの位置づけを扱います。
+- EkorbiaはApple Silicon Mac向けの無料MITライセンスのローカルAIアプリで、推論エンジンを内蔵します。0.9.0の機能、動作要件、Windows版の終了を解説します。
+- **Ekorbiaは、Apple Silicon搭載MacでローカルAIモデルを動かす、無料・オープンソース（MITライセンス）のデスクトップアプリです。** [llama.cpp](https://github.com/ggml-org/llama.cpp)ベースの推論エンジンとモデルカタログを内蔵しているため、追加のインストールは不要で、[Ollama](https://ollama.com)やOpenAI互換サーバーは任意です。最新リリースはv0.9.0（2026年12月5日）です。WindowsとLinuxのインストーラーはv0.7.1で終了しました。有料プランもアカウントもなく、プロ
+- EkorbiaはMITライセンスの無料アプリで、有料プランはありません。推論エンジンを内蔵し、モデルもアプリ内でダウンロードするため、Ollamaは任意です。動作するのはmacOS 12以降のApple Silicon Macのみで、Windows版とLinux版はバージョン0.7.1で終了しました。
+- 無料・オープンソース（MIT）：サブスクリプション、有料プラン、アカウントは不要
+- macOS 12以降のApple Silicon Mac。llama.cppエンジンとモデルカタログを内蔵
+- Windows版とLinux版はv0.7.1で終了
+- 最新はv0.9.0（2026年12月5日）。レビュー時点のGitHubスターは${st.ja('ekorbia')}
+- 本レビュー時点で創業者・チーム・会社のページは公開されていません
+- Ekorbiaは、内蔵のllama.cppエンジンでApple Silicon Mac上のローカルAIモデルを動かす、MITライセンスの無料Rust/Tauriデスクトップアプリです。
+- アプリを1つダウンロードすると、初回起動時にMacのメモリーに合うモデルを提案して取得します。あとはチャット、ファイルへの質問、音声入力ができ、モデルはお使いのMacで動きます。
+- MITライセンスの無料オープンソース：ローカル利用にサブスクリプション、アカウント、APIキーは不要
+- Apple Silicon Mac専用（macOS 12以降）。Windows版とLinux版はv0.7.1で終了
+- llama.cppエンジンとGemma 4・Qwenのモデルカタログを内蔵し、Ollamaは任意
+- 主な機能：クイック質問パネル、引用付きのファイル・フォルダーチャット、ワークスペース、音声入力
+- v0.9.0（2026年12月5日）で外部接続の記録とオフラインロックを追加
+- 小規模なプロジェクト：[GitHub](https://github.com/ekorbia/ekorbia-desktop)のスター${st.ja('ekorbia')}、フォーク0。創業者や会社の記載なし
+- Apple Developer IDで署名されていないため、許可するまでmacOSが初回起動をブロックします
+- バージョン0.8.0（2026年11月23日）でWindowsとLinuxは廃止されました。0.7.1のインストーラーは[Releasesページ](https://github.com/ekorbia/ekorbia-desktop/releases)に残っていますが、今後の更新はありません。
+- **Ekorbiaは、RustとTauri（[tauri.app](https://tauri.app)）で作られた、手元のコンピューターでAIモデルを動かすMacネイティブアプリです。** [公式サイト](https://ekorbia.com)によると、ローカルチャットに、クイック質問パネル、音声入力、引用付きのファイルからの回答、ワークスペース、再利用できるテンプレートを組み合わせています。
+- 中心機能：ローカルモデルとのチャット。[README](https://github.com/ekorbia/ekorbia-desktop)によれば、テレメトリーもアカウントもありません
+- 端末内推論：[llama.cpp](https://github.com/ggml-org/llama.cpp)エンジンとアプリ内カタログを内蔵。Hugging Faceのリンクを貼ってGGUFモデルを追加したり、OllamaやOpenAI互換サーバーに切り替えたりもできます
+- 文書検索：大きな添付やフォルダーは、Mac上で動く別の検索用モデルが索引化します
+- 保存先：チャットはMacのApplication SupportフォルダーのSQLiteデータベースに、テンプレートとワークスペースのメモは`~/Documents/Ekorbia/`のMarkdownファイルに保存されます
+- 開発者：創業者・チーム・会社のページはなく、[LICENSEファイル](https://github.com/ekorbia/ekorbia-desktop/blob/main/LICENSE)には個人名のない「Copyright (c) 2026 Ekorbia」とあります
+- **Ekorbiaの公開履歴は短く、[GitHubのリリース](https://github.com/ekorbia/ekorbia-desktop/releases)と[変更履歴](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md)でたどれます。** リポジトリは2026年5月24日に作成されました。最新のv0.9.0は2026年12月5日付です。
+- v0.1.0（2026年5月24日）：Ollama前提の初版
+- モデルにOllamaを使うローカルMacアプリで、ファイル・フォルダーチャット、プライベートチャット、クイック質問オーバーレイを備えていました。
+- v0.2.0（2026年5月26日）：チャットのグループ化とモデル比較
+- 履歴を整理するフォルダーと、回答を並べて比較する機能が加わりました。
+- v0.3.0（2026年6月4日）：Windows版とLinux版
+- 初のクロスプラットフォーム版で、.msi、.exe、.deb、.rpm、.AppImageを追加しました。モデルは引き続きOllama経由です。
+- v0.4.0～v0.5.0（2026年6月17日と7月3日）：ワークスペースと音声入力
+- 初回セットアップの案内、アプリ内のモデル管理、Spaces、端末内の音声入力が加わりました。
+- v0.6.0～v0.7.1（2026年7月21～25日）：内蔵エンジン
+- macOSで独自の推論エンジンとモデルカタログを搭載しました。v0.7.1がWindowsとLinuxのインストーラーを含む最後の版です。
+- v0.8.0（2026年11月23日）：Mac専用に
+- 任意の思考機能、選べるコンテキスト長、大型モデル2種、コピーした文章への操作を追加。Windows版とLinux版は廃止されました。
+- v0.9.0（2026年12月5日）：接続記録と簡素化した画面
+- 接続の記録、オフラインロック、Word保存を追加。モデルによるファイル保存、共有メモリーファイル、Web・フィード監視は削除されました。
+- v0.9.0（2026年12月5日）がタグ付きの最新[GitHubリリース](https://github.com/ekorbia/ekorbia-desktop/releases)です。創業者名、会社登記、資金調達、利用者数は、本レビューの調査ではどこにも公開されていませんでした。
+- Ekorbiaの機能は、チャット画面だけでなくMacのどこからでもローカルモデルを使うことを中心にしています。[README](https://github.com/ekorbia/ekorbia-desktop)と[変更履歴](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md)に基づく、バージョン0.9.0の機能は次のとおりです。
+- **クイック質問**：⌘⇧Spaceで使用中のアプリの上に小さなパネルを開きます
+- **コピーした文章**：コピーして⌘⇧Eを押し、要約、書き直し、修正、解説ができます
+- **音声入力**：⌘⇧Vでどのアプリからも口述でき、文字起こしはMac上で行われます
+- **画面への質問**：⌘⇧1で画面の一部を取り込み、新しいチャットを開きます
+- **ファイルとのチャット**：ファイルやフォルダーを添付すると、出典を示して回答します
+- **ワークスペース**：チャットと文書、メモ、モデル、テンプレートをまとめます
+- **テンプレート**：Markdownファイルの再利用可能な指示。13種類が付属
+- **接続記録**：設定 → プライバシーで外部接続を一覧し、オフラインロックで遮断できます
+- **書き出し**：回答や会話全体をWord文書に、モデルが書いたファイルも保存できます
+- **モデル比較**：1つの質問を2～3モデルに送り、回答を並べて表示します
+- **プライベートチャットと検索**：プライベートは保存されず、保存済みの会話は全文検索できます
+- **フォルダー監視**：指定したフォルダーの新しいファイルを要約します
+- 以前のEkorbiaの説明にはWeb・フィード監視、共有メモリーファイル、モデルによるファイル保存が登場しますが、バージョン0.9.0で3つとも削除されました。
+- ワークスペースを作り、文書フォルダーを指定し、メモを追加してモデルを選びます。そこで始めたチャットは同じ文書に紐づくため、質問のたびに添付し直す必要はありません。
+- 「Compare models」ダイアログを開き、インストール済みモデルを2～3個選んで一度だけ質問します。各列にモデル名と所要時間が表示され、既定モデル選びに役立ちます。
+- **Ekorbiaは、GitHubの[Releasesページ](https://github.com/ekorbia/ekorbia-desktop/releases)からApple Silicon Mac向けに無料でダウンロードできます。** 各リリースにSHA256チェックサムがあります。Apple Developer IDで署名されていないため、開くための初回だけの手順が[README](https://github.com/ekorbia/ekorbia-desktop)に記載されています。
+- macOS 12以降。小型モデルはメモリー8 GB、16 GB以上が望ましい
+- モデル1つあたり約3～19 GBのディスクを使います。ダウンロードを確認するには、同じ場所で`shasum -a 256 -c SHA256SUMS.txt`を実行します。macOSが「壊れている」と表示する場合は、隔離属性を外す`xattr`コマンドが[README](https://github.com/ekorbia/ekorbia-desktop)にあります。`cargo tauri build`でソースからビルドすることもできます。
+- **内蔵カタログにはGemma 4とQwenのモデルがあり、必要なメモリーは8 GBから36 GBです。** 以下の数値は開発者が[公式サイト](https://ekorbia.com)で公開しているもので、PromptQuorumは検証していません。
+- Qwen3.5の2モデルを除き、カタログのモデルは画像を読み取れます。カタログのダウンロードは固定のチェックサムで検証されます。
+- **はい、Ekorbiaに有料プランはありません。** [公式サイト](https://ekorbia.com)で、アカウントもサブスクリプションもないMITライセンスのオープンソースと説明されています。
+- 全機能：チャット、ファイルからの回答、ワークスペース、テンプレート、音声入力、比較、プライベートチャット。
+- かかる費用はご自身のハードウェアだけです。買い切りライセンスのクローズドソースアプリ[BoltAI](/ja/power-local-llm/boltai-review)や、無料の基本機能に任意の有料プランがある[Msty](/ja/power-local-llm/msty-review)とは異なります。
+- **Ekorbiaと[Jan](/ja/power-local-llm/jan-review)は、どちらもllama.cppエンジンを内蔵した無料オープンソースアプリです。** 主な違いは対応環境と成熟度です。JanはmacOS、Windows、Linuxで動きますが、EkorbiaはApple Silicon Mac専用の新しいプロジェクトです。
+- MCPツール対応、OpenAI互換のローカルAPIサーバー
+- WindowsやLinuxなら[Jan](/ja/power-local-llm/jan-review)を選んでください。Macで、システム全体のショートカットと外部通信の記録がほしい場合はEkorbiaを試す価値がありますが、はるかに新しく小規模なプロジェクトである点は考慮が必要です。
+- Apple Silicon Macをお持ちで、初期段階のオープンソースプロジェクトを受け入れられ、どのアプリからもローカルAIを呼び出したい方に向いています。
+- Apple Silicon Macで、Ollamaを入れずに内蔵エンジンを使いたい
+- アカウント不要の無料MITライセンスアプリがほしい
+- クイック質問、コピー文、音声入力、画面範囲のショートカットがほしい
+- アプリが行った外部接続を確認したい、または遮断したい
+- リリースごとに機能が変わる小規模プロジェクトでも問題ない
+- Windows、Linux、Intel Macを使っている場合は[Jan](/ja/power-local-llm/jan-review)をご検討ください
+- v0.9.0で削除されたWeb・フィード監視、メモリーファイル、モデルによるファイル保存に頼っていた
+- Apple Developer IDで署名されていないアプリを導入できない
+- 調達やベンダー審査で公開された創業者や会社情報が必要
+- **[Jan](/ja/power-local-llm/jan-review)**：macOS、Windows、Linuxで独自のllama.cppエンジンを持つ無料オープンソースアプリ。Apple Silicon Mac以外ならこちらです。
+- **[Msty](/ja/power-local-llm/msty-review)**：macOS、Windows、Linux向けのクローズドソースのデスクトップアプリで、無料枠と有料プランがあります。
+- **[Enchanted](/ja/power-local-llm/enchanted-review)**：[Ollama](https://ollama.com)向けの無料オープンソースのMac・iOSクライアント。最後の活動は2026年7月7日です。
+- **[BoltAI](/ja/power-local-llm/boltai-review)**：クローズドソースで、MacとWindows版にiPhone・Androidアプリもあります。[買い切りライセンス](https://boltai.com/pricing)は2026年12月13日時点で$99（Pro）または$199（Pro+）、Lifetimeはセール価格$239（通常$399）でした。
+- **[GPT4All](https://github.com/nomic-ai/gpt4all)**：Nomic AIのMITライセンスのローカルチャットアプリ。リポジトリは2025年5月27日以降pushがありません。
+- **[Open WebUI](/ja/local-llms/open-webui-review)**：セルフホスト型のWeb UIで、[Open WebUI Desktop](https://github.com/open-webui/desktop)もあります。.dmg、.exe、Linux用インストーラーがローカル版をセットアップします（v0.1.4、2026年11月2日）。
+- Ekorbiaに関する誤解の多くは古い説明に由来します。バージョン0.8.0と0.9.0でアプリは大きく変わりました。
+- 間違い1：現行のWindows版やLinux版があると思う
+- これらのインストーラーはv0.7.1で終了しました。0.8.0でWindowsとLinuxは廃止されたため、旧版には新しい機能や修正がありません。
+- Ekorbiaはフリーミアムではありません。アカウントもサブスクリプションもない無料のオープンソースと説明されています。
+- 間違い3：「壊れている」の表示をダウンロード失敗と考える
+- ダウンロードした`.dmg`には隔離属性が付き、Apple Developer IDで署名されていないためmacOSが壊れていると表示することがあります。[README](https://github.com/ekorbia/ekorbia-desktop)に`xattr -dr com.apple.quarantine`の対処法があります。
+- リポジトリは2026年5月24日作成で、本レビュー時点のスター${st.ja('ekorbia')}、フォーク0です。第三者の報告やコミュニティの支援は少ないと考えてください。
+- Ekorbia（[ekorbia.com](https://ekorbia.com)）は、RustとTauriで作られた無料・オープンソース（MIT）のデスクトップアプリで、Apple Silicon MacでローカルAIモデルを動かします。
+- はい。MITライセンスのオープンソースで、アカウント、サブスクリプション、有料プランはありません。
+- 不要です。llama.cppベースのエンジンを内蔵し、アプリ内でモデルを取得します。設定 → 詳細からOllamaやOpenAI互換サーバーに切り替えることもできます。
+- macOS 12以降のApple Silicon Macです。WindowsとLinuxのインストーラーはv0.7.1で終了し、更新のないまま[Releasesページ](https://github.com/ekorbia/ekorbia-desktop/releases)に残っています。
+- はい。MITライセンスで、ソースコードは[GitHub](https://github.com/ekorbia/ekorbia-desktop)で公開されています。
+- [README](https://github.com/ekorbia/ekorbia-desktop)によると、モデルのダウンロード後は使えます。通信はモデル取得とご自身で設定したサーバーによるもので、設定 → プライバシーのオフラインロックが外部接続を拒否します。
+- フォルダー監視は残り、指定フォルダーの新しいファイルを要約します。WebページとRSSフィードの監視はv0.9.0で削除されました。
+- 本レビューでは創業者・チーム・会社のページは見つかりませんでした。ライセンスの権利者は「Ekorbia」で、個人名はありません。
+- 最新はv0.9.0で2026年12月5日付です。初版のv0.1.0は2026年5月24日です。
+- Apple Developer IDで署名されていないため、初回起動時にmacOSが警告します。[Releasesページ](https://github.com/ekorbia/ekorbia-desktop/releases)から入手してSHA256を確認し、小規模プロジェクトを信頼するかご判断ください。PromptQuorumはコードを監査していません。
+- Open WebUIにデスクトップ版インストーラーはありますか。Ekorbiaとの違いは。
+- あります。[Open WebUI Desktop](https://github.com/open-webui/desktop)は.dmg、.exe、Linux用のインストーラーを提供し、ローカル版をセットアップします（導入にはインターネットが必要）。EkorbiaはMac専用で独自エンジンを持ちます。
+- 公式サイト：機能、サイズと必要メモリー付きのモデルカタログ、料金・プライバシー・要件の質問。
+- https://github.com/ekorbia/ekorbia-desktop#readme
+- 公式の導入手順、要件、未署名アプリの開き方、モデル、プライバシー。
+- https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md
+- ソースコードのリポジトリ、作成日、スター、フォーク。
+- リリースタグ、日付、インストーラー、SHA256ファイル。
+- https://github.com/open-webui/desktop
+- Open WebUI Desktop（GitHub）
+- インストーラー形式、セットアップ方法、リリース日。
+- 使用 Apple Silicon Mac、需要免费开源本地 AI 模型桌面应用的用户
+- Ekorbia（[ekorbia.com](https://ekorbia.com)）是一款用 Rust 和 Tauri 编写的免费开源桌面应用，用于在你自己的 Mac 上运行 AI 模型。它需要 Apple Silicon Mac，内置推理引擎和模型目录。Windows 和 Linux 版本止于 0.7.1。本评测深入介绍 Ekorbia 在[本地 LLM 软件目录](/zh/directory)中的条目：0.9.0 版能做什么、价格（免费）、下载地址，以及它与其他本地聊天应用的比较。
+- Ekorbia 是面向 Apple Silicon Mac 的免费 MIT 许可本地 AI 应用，内置推理引擎。本文介绍 0.9.0 版功能、系统要求，以及 Windows 和 Linux 版本停止更新的情况。
+- **Ekorbia 是一款免费开源（MIT 许可）的桌面应用，在 Apple Silicon Mac 上运行本地 AI 模型。** 它内置基于 [llama.cpp](https://github.com/ggml-org/llama.cpp) 的推理引擎和应用内模型目录，无需另装其他软件；[Ollama](https://ollama.com) 或任意兼容 OpenAI 的服务器为可选项。最新版本为 v0.9.0（2026年12月5日）。Windows 和 Linux 安装包止于 v0.7.1。没有付费版本，也无需账户，项目称不收集遥测数据。这是一个小而新的项目：[GitHub 仓库](ht
+- Ekorbia 采用 MIT 许可，完全免费，没有付费版本。它内置推理引擎并在应用内下载模型，因此 Ollama 是可选项。它只能在运行 macOS 12 或更高版本的 Apple Silicon Mac 上使用；Windows 和 Linux 版本止于 0.7.1。
+- 免费开源，MIT 许可：无订阅、无付费版本、无需账户
+- 需 macOS 12 或更高版本的 Apple Silicon Mac；内置 llama.cpp 引擎和模型目录
+- Windows 和 Linux 版本止于 v0.7.1
+- 最新版本 v0.9.0（2026年12月5日）；评测时 GitHub 星标 ${st.zh('ekorbia')}
+- Ekorbia 是一款免费、MIT 许可的 Rust/Tauri 桌面应用，通过内置 llama.cpp 引擎在 Apple Silicon Mac 上运行本地 AI 模型。
+- 只需下载一个应用，首次启动时它会推荐适合你 Mac 内存的模型并下载。之后即可聊天、就文件提问或语音输入，模型在你的 Mac 上运行。
+- MIT 许可的免费开源软件：本地使用无需订阅、账户或 API 密钥
+- 仅支持 Apple Silicon Mac（macOS 12 或更高版本）；Windows 和 Linux 版本止于 v0.7.1
+- 内置 llama.cpp 引擎以及 Gemma 4、Qwen 模型目录，Ollama 为可选项
+- 功能包括快速提问面板、带引用的文件与文件夹对话、工作区和语音输入
+- v0.9.0（2026年12月5日）新增外部连接记录和离线锁
+- 项目规模小：[GitHub](https://github.com/ekorbia/ekorbia-desktop) 星标 ${st.zh('ekorbia')}、分叉 0；未列出创始人或公司
+- 应用未用 Apple Developer ID 签名，在你放行前 macOS 会阻止首次启动
+- 0.8.0 版（2026年11月23日）放弃了 Windows 和 Linux。0.7.1 的安装包仍在[Releases 页面](https://github.com/ekorbia/ekorbia-desktop/releases)上，但不再更新。
+- **Ekorbia 是一款原生 Mac 应用，用 Rust 和 [Tauri](https://tauri.app) 编写，在你自己的电脑上运行 AI 模型。** 据其[官网](https://ekorbia.com)介绍，它把本地聊天与快速提问面板、语音输入、带引用的文件问答、工作区和可复用模板结合在一起。
+- 核心功能：与本地模型对话；据 [README](https://github.com/ekorbia/ekorbia-desktop)，没有遥测，也无需账户
+- 设备端推理：内置 [llama.cpp](https://github.com/ggml-org/llama.cpp) 引擎和应用内目录；也可粘贴 Hugging Face 链接添加 GGUF 模型，或改用 Ollama 或兼容 OpenAI 的服务器
+- 文档检索：较大的附件和文件夹由在 Mac 上运行的独立检索模型建立索引
+- 存储：聊天记录保存在 Mac 的 Application Support 文件夹中的 SQLite 数据库；模板和工作区笔记是 `~/Documents/Ekorbia/` 中的 Markdown 文件
+- 开发者：没有创始人、团队或公司页面；[LICENSE 文件](https://github.com/ekorbia/ekorbia-desktop/blob/main/LICENSE)写着“Copyright (c) 2026 Ekorbia”，未署个人姓名
+- **Ekorbia 的公开历史很短，可从其 [GitHub 版本发布](https://github.com/ekorbia/ekorbia-desktop/releases)和[更新日志](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md)中查到。** 仓库创建于2026年5月24日。最新版本 v0.9.0 发布于2026年12月5日。
+- v0.1.0（2026年5月24日）：首个版本，依赖 Ollama
+- 一款依靠 Ollama 提供模型的本地 Mac 应用，支持文件与文件夹对话、私密聊天和快速提问浮层。
+- v0.2.0（2026年5月26日）：聊天分组和模型对比
+- v0.3.0（2026年6月4日）：Windows 和 Linux 版本
+- 首个跨平台版本加入 .msi、.exe、.deb、.rpm 和 .AppImage 安装包，仍依赖 Ollama。
+- v0.4.0 至 v0.5.0（2026年6月17日和7月3日）：工作区和语音输入
+- 新增首次启动引导、应用内模型管理、Spaces 和设备端语音输入。
+- v0.6.0 至 v0.7.1（2026年7月21日至25日）：内置引擎
+- Ekorbia 在 macOS 上获得自带推理引擎和模型目录。v0.7.1 是最后一个提供 Windows 和 Linux 安装包的版本。
+- v0.8.0（2026年11月23日）：仅限 Mac
+- 新增可选的思考模式、可选上下文长度、两个更大的模型和针对复制文本的操作。Windows 和 Linux 版本被移除。
+- v0.9.0（2026年12月5日）：连接记录与更简洁的界面
+- 新增连接记录、离线锁和另存为 Word。移除模型自行保存文件、共享记忆文件以及网页和订阅源监控。
+- v0.9.0（2026年12月5日）是最新的带标签 [GitHub 版本](https://github.com/ekorbia/ekorbia-desktop/releases)。本评测未在任何地方找到公开的创始人姓名、公司注册、融资或用户数量。
+- Ekorbia 的功能重点是在 Mac 上任何地方调用本地模型，而不只是在聊天窗口里。以下是 0.9.0 版的功能，依据其 [README](https://github.com/ekorbia/ekorbia-desktop) 和[更新日志](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md)。
+- **快速提问**：按 ⌘⇧Space 在当前应用上方打开小面板
+- **复制的文本**：复制后按 ⌘⇧E，可总结、改写、纠错或解释
+- **语音输入**：按 ⌘⇧V 在任意应用中口述，转写在 Mac 上完成
+- **屏幕提问**：按 ⌘⇧1 截取屏幕区域并开启新聊天
+- **文件对话**：附加文件或整个文件夹，回答会注明来源
+- **工作区**：把聊天与文档、笔记、模型和模板放在一起
+- **模板**：以 Markdown 文件保存的可复用指令，内置 13 个
+- **连接记录**：设置 → 隐私列出对外连接，离线锁可拒绝它们
+- **导出**：把回复或整段聊天存为 Word 文档，或保存模型写出的文件
+- **模型对比**：一个问题发给两到三个模型，并排查看回答
+- **私密聊天与搜索**：私密聊天从不保存；已保存的聊天支持全文搜索
+- **文件夹监控**：为所选文件夹中的新文件生成摘要
+- 旧的 Ekorbia 介绍提到网页和订阅源监控、共享记忆文件以及由模型保存文件。0.9.0 版已将三者全部移除。
+- 新建工作区，指定文档文件夹，添加笔记并选择模型。在其中发起的聊天始终关联这些文档，无需每次提问都重新附加文件。
+- 打开“Compare models”对话框，选择两到三个已安装模型，提问一次。每列显示模型名称和耗时，便于为常做的任务选定默认模型。
+- **Ekorbia 面向 Apple Silicon Mac 免费下载**，来自 GitHub 的[Releases 页面](https://github.com/ekorbia/ekorbia-desktop/releases)，每个版本附带 SHA256 校验文件。应用未用 Apple Developer ID 签名；[README](https://github.com/ekorbia/ekorbia-desktop) 说明了首次打开所需的一次性步骤。
+- macOS 12 或更高；小模型需 8 GB 内存，16 GB 或以上更好
+- 每个模型占用约 3 至 19 GB 磁盘空间。要校验下载，请在文件旁运行 `shasum -a 256 -c SHA256SUMS.txt`。如果 macOS 提示文件已损坏，[README](https://github.com/ekorbia/ekorbia-desktop) 给出了移除隔离标记的 `xattr` 命令。你也可以用 `cargo tauri build` 从源码构建。
+- **内置目录提供 Gemma 4 和 Qwen 模型，所需内存从 8 GB 到 36 GB。** 下表数据来自开发者的[官网](https://ekorbia.com)；PromptQuorum 未做测试。
+- 除两个 Qwen3.5 模型外，目录中的模型都能读取图片。每个目录下载都会按固定校验值核对。
+- **是的，Ekorbia 没有付费版本。** 项目在[官网](https://ekorbia.com)上称其为 MIT 许可的开源软件，无需账户或订阅。
+- 全部功能：聊天、文件问答、工作区、模板、语音输入、对比、私密聊天。
+- 唯一的成本是你自己的硬件。这不同于一次性授权的闭源应用 [BoltAI](/zh/power-local-llm/boltai-review)，也不同于免费核心加可选付费方案的 [Msty](/zh/power-local-llm/msty-review)。
+- **Ekorbia 和 [Jan](/zh/power-local-llm/jan-review) 都是内置 llama.cpp 引擎的免费开源应用。** 主要区别在平台和成熟度：Jan 支持 macOS、Windows 和 Linux，而 Ekorbia 是仅面向 Apple Silicon Mac 的新项目。
+- 支持 MCP 工具，兼容 OpenAI 的本地 API 服务器
+- 使用 Windows 或 Linux 请选 [Jan](/zh/power-local-llm/jan-review)。在 Mac 上，如果你想要全系统快捷键和对外连接记录，可以试试 Ekorbia，但要考虑到它是一个新得多、小得多的项目。
+- 如果你有 Apple Silicon Mac、能接受早期开源项目，并想在任何应用中调用本地 AI，Ekorbia 适合你。
+- 你有 Apple Silicon Mac，想用内置引擎而不安装 Ollama
+- 你需要快速提问、复制文本、语音输入和屏幕区域的快捷键
+- 你使用 Windows、Linux 或 Intel Mac；请改看 [Jan](/zh/power-local-llm/jan-review)
+- 你依赖网页或订阅源监控、记忆文件或模型保存文件，这些已在 v0.9.0 中移除
+- 你无法安装未用 Apple Developer ID 签名的应用
+- **[Jan](/zh/power-local-llm/jan-review)**：免费开源，在 macOS、Windows 和 Linux 上自带 llama.cpp 引擎；没有 Apple Silicon Mac 时的选择。
+- **[Msty](/zh/power-local-llm/msty-review)**：面向 macOS、Windows 和 Linux 的闭源桌面应用，有免费版和付费方案。
+- **[Enchanted](/zh/power-local-llm/enchanted-review)**：面向 [Ollama](https://ollama.com) 的免费开源 Mac 和 iOS 客户端；项目最后一次活动为2026年7月7日。
+- **[BoltAI](/zh/power-local-llm/boltai-review)**：闭源，提供 Mac 和 Windows 版及 iPhone、Android 应用；2026年12月13日的[一次性授权](https://boltai.com/pricing)价格为 $99（Pro）或 $199（Pro+），Lifetime 促销价 $239（原价 $399）。
+- **[GPT4All](https://github.com/nomic-ai/gpt4all)**：Nomic AI 的 MIT 许可本地聊天应用；仓库自2025年5月27日起没有推送。
+- **[Open WebUI](/zh/local-llms/open-webui-review)**：自托管网页界面，另有 [Open WebUI Desktop](https://github.com/open-webui/desktop)，提供 .dmg、.exe 和 Linux 安装包，用于搭建本地副本（v0.1.4，2026年11月2日）。
+- 关于 Ekorbia 的多数误解来自旧的介绍：应用在 0.8.0 和 0.9.0 版中变化很大。
+- 错误一：期待当前的 Windows 或 Linux 版本
+- 这些安装包止于 v0.7.1。0.8.0 版移除了 Windows 和 Linux，旧版本缺少新功能和修复。
+- Ekorbia 不是免费增值软件。项目称其免费开源，无需账户或订阅。
+- 下载的 `.dmg` 带有隔离标记，由于应用未用 Apple Developer ID 签名，macOS 可能提示已损坏。[README](https://github.com/ekorbia/ekorbia-desktop) 提供了 `xattr -dr com.apple.quarantine` 的解决办法。
+- 仓库创建于2026年5月24日，本评测时星标 ${st.zh('ekorbia')}、分叉 0。第三方反馈和社区帮助都会很少。
+- Ekorbia（[ekorbia.com](https://ekorbia.com)）是一款用 Rust 和 Tauri 编写的免费开源（MIT）桌面应用，在 Apple Silicon Mac 上运行本地 AI 模型。
+- 是的。它是 MIT 许可的开源软件，无需账户、订阅，也没有付费版本。
+- 不需要。它内置基于 llama.cpp 的引擎并在应用内下载模型。也可在 设置 → 高级 中切换到 Ollama 或兼容 OpenAI 的服务器。
+- 运行 macOS 12 或更高版本的 Apple Silicon Mac。Windows 和 Linux 安装包止于 v0.7.1，仍在[Releases 页面](https://github.com/ekorbia/ekorbia-desktop/releases)上但不再更新。
+- 是的。项目采用 MIT 许可，源代码在 [GitHub](https://github.com/ekorbia/ekorbia-desktop) 上。
+- 据 [README](https://github.com/ekorbia/ekorbia-desktop)，模型下载完成后可以。网络流量来自模型下载和你自行配置的服务器；设置 → 隐私中的离线锁会拒绝对外连接。
+- 文件夹监控仍保留，会为所选文件夹中的新文件生成摘要。网页和 RSS 订阅源监控已在 v0.9.0 中移除。
+- 本评测未找到任何创始人、团队或公司页面。许可证将“Ekorbia”列为版权方，没有个人姓名。
+- 最新版本是2026年12月5日的 v0.9.0。首个版本 v0.1.0 发布于2026年5月24日。
+- 应用未用 Apple Developer ID 签名，因此首次启动时 macOS 会警告。请从[Releases 页面](https://github.com/ekorbia/ekorbia-desktop/releases)下载，核对 SHA256 文件，并自行判断是否信任一个小型项目；PromptQuorum 未审计其代码。
+- Open WebUI 有桌面安装包吗？与 Ekorbia 有何不同？
+- 有。[Open WebUI Desktop](https://github.com/open-webui/desktop) 提供 .dmg、.exe 和 Linux 安装包，用于搭建 Open WebUI 本地副本，安装需要联网。Ekorbia 仅限 Mac，并自带引擎。
+- 官方网站：功能、带大小和内存要求的模型目录，以及价格、隐私和要求的问答。
+- https://github.com/ekorbia/ekorbia-desktop#readme
+- 官方安装步骤、系统要求、未签名应用的打开方法、模型和隐私说明。
+- https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md
+- 从 v0.1.0 到 v0.9.0 的逐版本变化。
+- https://github.com/open-webui/desktop
+- Open WebUI Desktop（GitHub）
+- Usuarios de Mac con Apple Silicon que buscan una app de escritorio gratuita y de código abierto para modelos de IA local
+- Ekorbia ([ekorbia.com](https://ekorbia.com)) es una aplicación de escritorio gratuita y de código abierto, hecha en Rust y Tauri, para ejecutar modelos de IA en tu propio Mac. Necesita un Mac con Apple Silicon e incluye su propio motor de inferencia y un catálogo de modelos. Las versiones para Windo
+- Ekorbia es una app gratuita con licencia MIT para IA local en Mac con Apple Silicon y motor propio. Funciones de la 0.9.0, requisitos y fin de Windows.
+- **Ekorbia es una aplicación de escritorio gratuita y de código abierto (licencia MIT) que ejecuta modelos de IA local en Mac con Apple Silicon.** Incluye su propio motor de inferencia, basado en [llama.cpp](https://github.com/ggml-org/llama.cpp), con un catálogo de modelos, así que no necesitas inst
+- ¿Es gratis Ekorbia y necesita Ollama?
+- Ekorbia es gratis y tiene licencia MIT, sin plan de pago. Incluye su propio motor de inferencia y descarga los modelos desde la app, así que Ollama es opcional. Solo funciona en Mac con Apple Silicon y macOS 12 o posterior; las versiones para Windows y Linux terminaron en la 0.7.1.
+- Gratis, de código abierto y licencia MIT: sin suscripción, plan de pago ni cuenta
+- Mac con Apple Silicon y macOS 12 o posterior; motor llama.cpp y catálogo incluidos
+- Las versiones para Windows y Linux terminaron en la v0.7.1
+- Última versión v0.9.0 (5 de diciembre de 2026); ${st.es('ekorbia')} estrellas en GitHub al analizarla
+- Sin página de fundador, equipo o empresa publicada al hacer este análisis
+- Ekorbia es una app de escritorio gratuita en Rust/Tauri, con licencia MIT, que ejecuta modelos de IA local en Mac con Apple Silicon mediante un motor llama.cpp incluido.
+- Descargas una sola app y, al abrirla por primera vez, te propone un modelo que cabe en la memoria de tu Mac y lo descarga. Después puedes chatear, preguntar sobre tus archivos o dictar, con el modelo funcionando en tu Mac.
+- Gratis y de código abierto con licencia MIT: sin suscripción, cuenta ni clave de API para uso local
+- Solo para Mac con Apple Silicon (macOS 12 o posterior); Windows y Linux terminaron en la v0.7.1
+- Motor llama.cpp incluido y catálogo de modelos Gemma 4 y Qwen, así que Ollama es opcional
+- Funciones: panel de preguntas rápidas, chat con archivos y carpetas con citas, espacios de trabajo y dictado
+- La v0.9.0 (5 de diciembre de 2026) añade un registro de conexiones externas y un bloqueo sin conexión
+- Proyecto pequeño: ${st.es('ekorbia')} estrellas y 0 forks en [GitHub](https://github.com/ekorbia/ekorbia-desktop); no se nombra fundador ni empresa
+- La app no está firmada con un Apple Developer ID, así que macOS bloquea el primer arranque hasta que lo permitas
+- La versión 0.8.0 (23 de noviembre de 2026) abandonó Windows y Linux. Los instaladores 0.7.1 siguen en la [página de Releases](https://github.com/ekorbia/ekorbia-desktop/releases), pero ya no reciben actualizaciones.
+- **Ekorbia es una app nativa para Mac que ejecuta modelos de IA en tu propio ordenador, hecha en Rust y [Tauri](https://tauri.app).** Según su [página principal](https://ekorbia.com), combina chat local con un panel de preguntas rápidas, dictado, respuestas a partir de tus archivos con citas, espacio
+- Función principal: chatear con modelos locales; según su [README](https://github.com/ekorbia/ekorbia-desktop), sin telemetría ni cuenta
+- Inferencia en el dispositivo: motor [llama.cpp](https://github.com/ggml-org/llama.cpp) incluido y catálogo en la app; también puedes pegar un enlace de Hugging Face para añadir un modelo GGUF, o cambiar a Ollama o a un servidor compatible con OpenAI
+- Búsqueda en documentos: los adjuntos grandes y las carpetas se indexan con un modelo de búsqueda aparte que corre en tu Mac
+- Almacenamiento: los chats están en una base SQLite en la carpeta Application Support del Mac; plantillas y notas son archivos Markdown en `~/Documents/Ekorbia/`
+- Desarrollador: no hay página de fundador, equipo ni empresa; el [archivo LICENSE](https://github.com/ekorbia/ekorbia-desktop/blob/main/LICENSE) dice «Copyright (c) 2026 Ekorbia» sin nombre de persona
+- **La historia pública de Ekorbia es corta y se puede seguir en sus [versiones de GitHub](https://github.com/ekorbia/ekorbia-desktop/releases) y su [registro de cambios](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md).** El repositorio se creó el 24 de mayo de 2026. La última versi
+- v0.1.0 (24 de mayo de 2026): primera versión, basada en Ollama
+- Una app local para Mac que dependía de Ollama para los modelos, con chat sobre archivos y carpetas, chats privados y panel de preguntas rápidas.
+- v0.2.0 (26 de mayo de 2026): grupos de chats y comparación de modelos
+- Añadió carpetas para el historial y la comparación de respuestas en columnas.
+- v0.3.0 (4 de junio de 2026): versiones para Windows y Linux
+- La primera versión multiplataforma añadió instaladores .msi, .exe, .deb, .rpm y .AppImage, todavía con Ollama.
+- v0.4.0 a v0.5.0 (17 de junio y 3 de julio de 2026): espacios de trabajo y dictado
+- Llegaron la configuración guiada, el gestor de modelos en la app, los Spaces y la entrada de voz en el dispositivo.
+- v0.6.0 a v0.7.1 (21 a 25 de julio de 2026): motor incluido
+- Ekorbia obtuvo en macOS su propio motor de inferencia y un catálogo de modelos. La v0.7.1 fue la última con instaladores para Windows y Linux.
+- v0.8.0 (23 de noviembre de 2026): solo Mac
+- Añadió razonamiento opcional, ventana de contexto seleccionable, dos modelos más grandes y acciones sobre texto copiado. Se retiraron Windows y Linux.
+- v0.9.0 (5 de diciembre de 2026): registro de conexiones e interfaz más simple
+- Añadió un registro de conexiones, un bloqueo sin conexión y guardado en Word. Eliminó el guardado de archivos por el modelo, el archivo de memoria compartida y la vigilancia de webs y feeds.
+- La v0.9.0 (5 de diciembre de 2026) es la última [versión de GitHub](https://github.com/ekorbia/ekorbia-desktop/releases) etiquetada. Este análisis no encontró publicados en ningún sitio nombre de fundador, registro de empresa, ronda de financiación ni cifra de usuarios.
+- Las funciones de Ekorbia se centran en usar un modelo local desde cualquier parte del Mac, no solo en una ventana de chat. Esto hace la app en la versión 0.9.0, según su [README](https://github.com/ekorbia/ekorbia-desktop) y su [registro de cambios](https://github.com/ekorbia/ekorbia-desktop/blob/ma
+- **Preguntas rápidas**: ⌘⇧Space abre un panel pequeño sobre la app que estés usando
+- **Texto copiado**: copia algo, pulsa ⌘⇧E y resume, reescribe, corrige o pide una explicación
+- **Dictado**: ⌘⇧V dicta desde cualquier app y transcribe en tu Mac
+- **Preguntas sobre la pantalla**: ⌘⇧1 captura una zona y la abre en un chat nuevo
+- **Chat con archivos**: adjunta archivos o carpetas; las respuestas citan sus fuentes
+- **Espacios de trabajo**: chats con sus documentos, notas, modelo y plantillas
+- **Plantillas**: instrucciones reutilizables en archivos Markdown; incluye trece
+- **Registro de conexiones**: Ajustes → Privacidad lista las conexiones externas y un bloqueo sin conexión las rechaza
+- **Exportar**: guardar una respuesta o un chat como documento Word, o un archivo escrito por el modelo
+- **Comparar modelos**: una pregunta a dos o tres modelos, con las respuestas lado a lado
+- **Chats privados y búsqueda**: los privados nunca se guardan; los demás admiten búsqueda de texto completo
+- **Vigilancia de carpetas**: resúmenes de los archivos nuevos en una carpeta que elijas
+- Las descripciones antiguas de Ekorbia mencionan vigilancia de webs y feeds, un archivo de memoria compartida y guardado de archivos por el modelo. La versión 0.9.0 eliminó las tres cosas.
+- Mantén un asunto en su propio espacio de trabajo
+- Crea un espacio, indica su carpeta de documentos, añade notas y elige un modelo. Los chats que inicies allí quedan ligados a esos documentos, sin adjuntar los mismos archivos en cada pregunta.
+- Compara dos modelos locales con la misma pregunta
+- Abre el diálogo «Compare models», elige dos o tres modelos instalados y pregunta una vez. Cada columna muestra el nombre del modelo y cuánto tardó, útil para elegir el predeterminado.
+- **Ekorbia es una descarga gratuita para Mac con Apple Silicon** desde la [página de Releases](https://github.com/ekorbia/ekorbia-desktop/releases) de GitHub, con un archivo de sumas SHA256 en cada versión. La app no está firmada con un Apple Developer ID; el [README](https://github.com/ekorbia/ekorb
+- macOS 12 o posterior; 8 GB de memoria para modelos pequeños, mejor 16 GB o más
+- Sin versiones nuevas; sin más actualizaciones
+- Sin versiones nuevas; sin más actualizaciones
+- Cada modelo ocupa entre unos 3 y 19 GB de disco. Para verificar una descarga, ejecuta `shasum -a 256 -c SHA256SUMS.txt` junto a ella. Si macOS dice que el archivo está dañado, el [README](https://github.com/ekorbia/ekorbia-desktop) da el comando `xattr` que quita la marca de cuarentena. También pued
+- Modelos y memoria del Mac en Ekorbia
+- **El catálogo integrado ofrece modelos Gemma 4 y Qwen, con requisitos de memoria de 8 GB a 36 GB.** Las cifras de abajo son del desarrollador, de la [página principal](https://ekorbia.com); PromptQuorum no las ha probado.
+- Todos los modelos del catálogo menos los dos Qwen3.5 leen imágenes. Cada descarga del catálogo se comprueba con una suma fijada.
+- **Sí, Ekorbia no tiene plan de pago.** El proyecto lo describe en su [página principal](https://ekorbia.com) como código abierto con licencia MIT, sin cuenta ni suscripción.
+- Todas las funciones: chat, respuestas sobre archivos, espacios, plantillas, dictado, comparación y chats privados.
+- El único coste es tu propio hardware. Esto la distingue de [BoltAI](/es/power-local-llm/boltai-review), una app propietaria de licencia de pago único, y de [Msty](/es/power-local-llm/msty-review), que combina una base gratuita con planes de pago opcionales.
+- **Ekorbia y [Jan](/es/power-local-llm/jan-review) son apps gratuitas y de código abierto con motor llama.cpp incluido.** Las diferencias principales son las plataformas y la madurez: Jan funciona en macOS, Windows y Linux, mientras Ekorbia es un proyecto joven solo para Mac con Apple Silicon.
+- Sin versiones actuales (terminó en v0.7.1)
+- Creado el 24 de mayo de 2026
+- Varios años de historial público
+- Panel de preguntas rápidas, acciones sobre texto copiado, registro de conexiones
+- Herramientas MCP, servidor de API local compatible con OpenAI
+- En Windows o Linux, elige [Jan](/es/power-local-llm/jan-review). En un Mac, merece la pena probar Ekorbia si quieres atajos en todo el sistema y un registro de lo que sale del equipo, sabiendo que es un proyecto mucho más nuevo y pequeño.
+- Ekorbia encaja si tienes un Mac con Apple Silicon, aceptas un proyecto de código abierto en fase temprana y quieres usar IA local desde cualquier app.
+- Tienes un Mac con Apple Silicon y quieres un motor incluido sin instalar Ollama
+- Buscas una app gratuita con licencia MIT y sin cuenta
+- Quieres atajos para preguntas rápidas, texto copiado, dictado y zonas de pantalla
+- Necesitas ver qué conexiones externas ha hecho la app, o bloquearlas
+- Te parece bien un proyecto pequeño que cambia de funciones entre versiones
+- Usas Windows, Linux o un Mac con Intel; mira [Jan](/es/power-local-llm/jan-review)
+- Dependías de la vigilancia de webs o feeds, del archivo de memoria o de archivos guardados por el modelo, eliminados en la v0.9.0
+- Necesitas una comunidad consolidada y un largo historial
+- No puedes instalar una app sin firma de Apple Developer ID
+- Necesitas un fundador o empresa publicados para compras o revisión de proveedores
+- **[Jan](/es/power-local-llm/jan-review)**: gratuito y de código abierto, con motor llama.cpp propio en macOS, Windows y Linux; la opción si no tienes un Mac con Apple Silicon.
+- **[Msty](/es/power-local-llm/msty-review)**: app de escritorio propietaria para macOS, Windows y Linux, con un nivel gratuito y planes de pago.
+- **[Enchanted](/es/power-local-llm/enchanted-review)**: cliente gratuito y de código abierto para Mac e iOS sobre [Ollama](https://ollama.com); su última actividad fue el 7 de julio de 2026.
+- **[BoltAI](/es/power-local-llm/boltai-review)**: propietaria, para Mac y Windows con apps para iPhone y Android; las [licencias de pago único](https://boltai.com/pricing) costaban 99 $ (Pro) o 199 $ (Pro+) el 13 de diciembre de 2026, y Lifetime estaba en oferta a 239 $ (precio normal 399 $).
+- **[GPT4All](https://github.com/nomic-ai/gpt4all)**: app de chat local de Nomic AI con licencia MIT; su repositorio no recibe cambios desde el 27 de mayo de 2025.
+- **[Open WebUI](/es/local-llms/open-webui-review)**: interfaz web autoalojada que también tiene [Open WebUI Desktop](https://github.com/open-webui/desktop), con instaladores .dmg, .exe y para Linux que montan una copia local (v0.1.4, 2 de noviembre de 2026).
+- La mayoría de las confusiones vienen de descripciones antiguas: la app cambió mucho en las versiones 0.8.0 y 0.9.0.
+- Error 1: esperar una versión actual para Windows o Linux
+- Esos instaladores se quedaron en la v0.7.1. La versión 0.8.0 retiró Windows y Linux, así que las antiguas carecen de funciones y correcciones nuevas.
+- Error 2: dar por hecho que hay un plan de pago
+- Ekorbia no es freemium. El proyecto la describe como gratuita y de código abierto, sin cuenta ni suscripción.
+- Error 3: tomar un aviso de «dañado» por una descarga rota
+- Un `.dmg` descargado lleva una marca de cuarentena y macOS puede declararlo dañado porque la app no está firmada con un Apple Developer ID. El [README](https://github.com/ekorbia/ekorbia-desktop) explica la solución `xattr -dr com.apple.quarantine`.
+- Error 4: esperar una gran comunidad o un largo historial
+- El repositorio es del 24 de mayo de 2026 y tenía ${st.es('ekorbia')} estrellas y 0 forks al hacer este análisis. Espera pocos informes de terceros y poca ayuda de la comunidad.
+- Ekorbia ([ekorbia.com](https://ekorbia.com)) es una app de escritorio gratuita y de código abierto (MIT), hecha en Rust y Tauri, que ejecuta modelos de IA local en Mac con Apple Silicon.
+- Sí. Es de código abierto con licencia MIT, sin cuenta, suscripción ni plan de pago.
+- ¿Necesita Ekorbia Ollama?
+- No. Incluye su motor basado en llama.cpp y descarga los modelos en la app. En Ajustes → Avanzado puedes cambiar a Ollama o a un servidor compatible con OpenAI.
+- ¿Qué plataformas admite Ekorbia?
+- Mac con Apple Silicon y macOS 12 o posterior. Los instaladores de Windows y Linux terminaron en la v0.7.1 y siguen en la [página de Releases](https://github.com/ekorbia/ekorbia-desktop/releases) sin actualizaciones.
+- Sí. El proyecto usa la licencia MIT y el código está en [GitHub](https://github.com/ekorbia/ekorbia-desktop).
+- ¿Funciona Ekorbia sin conexión?
+- Sí, una vez descargado un modelo, según su [README](https://github.com/ekorbia/ekorbia-desktop). El tráfico de red viene de las descargas de modelos y de los servidores que configures; el bloqueo de Ajustes → Privacidad rechaza conexiones externas.
+- ¿Qué pasó con la función Watch?
+- La vigilancia de carpetas sigue y resume archivos nuevos de la carpeta elegida. La de páginas web y feeds RSS se eliminó en la v0.9.0.
+- Este análisis no encontró ninguna página de fundador, equipo o empresa. La licencia nombra a «Ekorbia» como titular, sin persona alguna.
+- ¿Cuándo se actualizó Ekorbia por última vez?
+- La última versión es la v0.9.0, del 5 de diciembre de 2026. La primera, v0.1.0, es del 24 de mayo de 2026.
+- ¿Es seguro instalar Ekorbia si no está firmada?
+- La app no está firmada con un Apple Developer ID, por eso macOS avisa la primera vez. Descárgala de la [página de Releases](https://github.com/ekorbia/ekorbia-desktop/releases), comprueba el archivo SHA256 y decide si confías en un proyecto pequeño; PromptQuorum no ha auditado el código.
+- ¿Tiene Open WebUI un instalador de escritorio y en qué se diferencia de Ekorbia?
+- Sí. [Open WebUI Desktop](https://github.com/open-webui/desktop) ofrece instaladores .dmg, .exe y para Linux que montan una copia local de Open WebUI; la instalación requiere internet. Ekorbia es solo para Mac y tiene motor propio.
+- Página oficial: funciones, catálogo con tamaños y memoria necesaria, preguntas sobre precio, privacidad y requisitos.
+- https://github.com/ekorbia/ekorbia-desktop#readme
+- Instalación oficial, requisitos, apertura de la app sin firma, modelos y privacidad.
+- https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md
+- Registro de cambios de Ekorbia
+- Cambios versión por versión, de la v0.1.0 a la v0.9.0.
+- Repositorio del código, fecha de creación, estrellas y forks.
+- Etiquetas, fechas, instaladores y archivos SHA256.
+- Texto de la licencia MIT y aviso de copyright.
+- https://github.com/open-webui/desktop
+- Open WebUI Desktop (GitHub)
+- Formatos de instalación, puesta en marcha y fechas de versión.
+- Usuários de Mac com Apple Silicon que querem um app de desktop gratuito e de código aberto para modelos de IA local
+- O Ekorbia ([ekorbia.com](https://ekorbia.com)) é um aplicativo de desktop gratuito e de código aberto, feito em Rust e Tauri, para rodar modelos de IA no seu próprio Mac. Ele exige um Mac com Apple Silicon e traz seu próprio mecanismo de inferência e um catálogo de modelos. As versões para Windows e
+- O Ekorbia é um app gratuito sob licença MIT para IA local em Macs com Apple Silicon e mecanismo próprio. Recursos da 0.9.0, requisitos e fim do Windows.
+- **O Ekorbia é um aplicativo de desktop gratuito e de código aberto (licença MIT) que roda modelos de IA local em Macs com Apple Silicon.** Ele traz seu próprio mecanismo de inferência, baseado em [llama.cpp](https://github.com/ggml-org/llama.cpp), com um catálogo de modelos, então você não precisa i
+- O Ekorbia é gratuito e tem licença MIT, sem plano pago. Ele traz o próprio mecanismo de inferência e baixa os modelos no app, então o Ollama é opcional. Só roda em Macs com Apple Silicon e macOS 12 ou mais recente; as versões para Windows e Linux terminaram na 0.7.1.
+- Gratuito, código aberto e licença MIT: sem assinatura, plano pago ou conta
+- Mac com Apple Silicon e macOS 12 ou superior; mecanismo llama.cpp e catálogo incluídos
+- Versões para Windows e Linux terminaram na v0.7.1
+- Versão mais recente v0.9.0 (5 de dezembro de 2026); ${st.pt('ekorbia')} estrelas no GitHub na análise
+- Nenhuma página de fundador, equipe ou empresa publicada na data desta análise
+- O Ekorbia é um app de desktop gratuito em Rust/Tauri, sob licença MIT, que roda modelos de IA local em Macs com Apple Silicon com um mecanismo llama.cpp incluído.
+- Você baixa um único app e, na primeira abertura, ele sugere um modelo que cabe na memória do seu Mac e o baixa. Depois é só conversar, perguntar sobre seus arquivos ou ditar, com o modelo rodando no seu Mac.
+- Gratuito e de código aberto sob licença MIT: sem assinatura, conta ou chave de API no uso local
+- Somente para Macs com Apple Silicon (macOS 12 ou superior); Windows e Linux terminaram na v0.7.1
+- Mecanismo llama.cpp embutido e catálogo de modelos Gemma 4 e Qwen, então o Ollama é opcional
+- Recursos: painel de perguntas rápidas, chat com arquivos e pastas com citações, espaços de trabalho e ditado
+- A v0.9.0 (5 de dezembro de 2026) adiciona um registro de conexões externas e um bloqueio offline
+- Projeto pequeno: ${st.pt('ekorbia')} estrelas e 0 forks no [GitHub](https://github.com/ekorbia/ekorbia-desktop); nenhum fundador ou empresa é citado
+- O app não é assinado com um Apple Developer ID, então o macOS bloqueia a primeira abertura até você permitir
+- A versão 0.8.0 (23 de novembro de 2026) abandonou o Windows e o Linux. Os instaladores 0.7.1 continuam na [página de Releases](https://github.com/ekorbia/ekorbia-desktop/releases), mas não recebem mais atualizações.
+- **O Ekorbia é um app nativo para Mac que roda modelos de IA no seu computador, feito em Rust e [Tauri](https://tauri.app).** Segundo sua [página inicial](https://ekorbia.com), ele reúne chat local, painel de perguntas rápidas, ditado, respostas a partir dos seus arquivos com citações, espaços de tra
+- Função principal: conversar com modelos locais; segundo o [README](https://github.com/ekorbia/ekorbia-desktop), sem telemetria e sem conta
+- Inferência no dispositivo: mecanismo [llama.cpp](https://github.com/ggml-org/llama.cpp) embutido e catálogo no app; você também pode colar um link do Hugging Face para adicionar um modelo GGUF, ou mudar para o Ollama ou um servidor compatível com OpenAI
+- Busca em documentos: anexos grandes e pastas são indexados por um modelo de busca separado que roda no seu Mac
+- Armazenamento: os chats ficam num banco SQLite na pasta Application Support do Mac; modelos e notas são arquivos Markdown em `~/Documents/Ekorbia/`
+- Desenvolvedor: não há página de fundador, equipe ou empresa; o [arquivo LICENSE](https://github.com/ekorbia/ekorbia-desktop/blob/main/LICENSE) diz “Copyright (c) 2026 Ekorbia” sem nome de pessoa
+- **A história pública do Ekorbia é curta e pode ser acompanhada nas [releases do GitHub](https://github.com/ekorbia/ekorbia-desktop/releases) e no [registro de alterações](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md).** O repositório foi criado em 24 de maio de 2026. A versão ma
+- v0.1.0 (24 de maio de 2026): primeira versão, baseada no Ollama
+- Um app local para Mac que dependia do Ollama para os modelos, com chat sobre arquivos e pastas, chats privados e painel de perguntas rápidas.
+- v0.2.0 (26 de maio de 2026): grupos de chats e comparação de modelos
+- Trouxe pastas para o histórico e a comparação de respostas lado a lado.
+- v0.3.0 (4 de junho de 2026): versões para Windows e Linux
+- A primeira versão multiplataforma adicionou instaladores .msi, .exe, .deb, .rpm e .AppImage, ainda com o Ollama.
+- v0.4.0 a v0.5.0 (17 de junho e 3 de julho de 2026): espaços de trabalho e ditado
+- Chegaram a configuração guiada, o gerenciador de modelos no app, os Spaces e a entrada de voz no dispositivo.
+- v0.6.0 a v0.7.1 (21 a 25 de julho de 2026): mecanismo embutido
+- O Ekorbia ganhou no macOS seu próprio mecanismo de inferência e um catálogo. A v0.7.1 foi a última com instaladores para Windows e Linux.
+- v0.8.0 (23 de novembro de 2026): somente Mac
+- Adicionou raciocínio opcional, janela de contexto selecionável, dois modelos maiores e ações sobre texto copiado. Windows e Linux saíram.
+- v0.9.0 (5 de dezembro de 2026): registro de conexões e interface mais simples
+- Adicionou registro de conexões, bloqueio offline e salvamento em Word. Removeu o salvamento de arquivos pelo modelo, o arquivo de memória compartilhada e o monitoramento de sites e feeds.
+- A v0.9.0 (5 de dezembro de 2026) é a [release do GitHub](https://github.com/ekorbia/ekorbia-desktop/releases) mais recente com tag. Esta análise não encontrou publicados nome de fundador, registro de empresa, rodada de investimento ou número de usuários.
+- Os recursos do Ekorbia giram em torno de usar um modelo local de qualquer lugar do Mac, não só numa janela de chat. É isto que o app faz na versão 0.9.0, segundo o [README](https://github.com/ekorbia/ekorbia-desktop) e o [registro de alterações](https://github.com/ekorbia/ekorbia-desktop/blob/main/C
+- **Perguntas rápidas**: ⌘⇧Space abre um painel pequeno sobre o app que você estiver usando
+- **Texto copiado**: copie, pressione ⌘⇧E e resuma, reescreva, corrija ou peça explicação
+- **Ditado**: ⌘⇧V dita de qualquer app, com transcrição no seu Mac
+- **Perguntas sobre a tela**: ⌘⇧1 captura uma área e abre num novo chat
+- **Chat com arquivos**: anexe arquivos ou pastas; as respostas citam as fontes
+- **Espaços de trabalho**: chats com documentos, notas, modelo e modelos de instrução
+- **Modelos de instrução**: instruções reutilizáveis em arquivos Markdown; vêm treze
+- **Registro de conexões**: Ajustes → Privacidade lista as conexões externas e um bloqueio offline as recusa
+- **Exportação**: salvar uma resposta ou o chat como documento Word, ou um arquivo escrito pelo modelo
+- **Comparar modelos**: uma pergunta para dois ou três modelos, respostas lado a lado
+- **Chats privados e busca**: os privados nunca são salvos; os demais têm busca em texto completo
+- **Monitorar pastas**: resumos dos arquivos novos numa pasta escolhida
+- Descrições antigas do Ekorbia citam monitoramento de sites e feeds, um arquivo de memória compartilhada e salvamento de arquivos pelo modelo. A versão 0.9.0 removeu os três.
+- Mantenha um assunto no próprio espaço de trabalho
+- Crie um espaço, aponte a pasta de documentos, adicione notas e escolha um modelo. Os chats iniciados ali ficam ligados a esses documentos, sem anexar os mesmos arquivos a cada pergunta.
+- Compare dois modelos locais na mesma pergunta
+- Abra o diálogo “Compare models”, escolha dois ou três modelos instalados e pergunte uma vez. Cada coluna mostra o nome do modelo e o tempo gasto, o que ajuda a escolher o padrão.
+- **O Ekorbia é um download gratuito para Macs com Apple Silicon** pela [página de Releases](https://github.com/ekorbia/ekorbia-desktop/releases) no GitHub, com um arquivo de somas SHA256 por versão. O app não é assinado com um Apple Developer ID; o [README](https://github.com/ekorbia/ekorbia-desktop)
+- macOS 12 ou superior; 8 GB de memória para modelos pequenos, melhor 16 GB ou mais
+- Sem versões novas; sem mais atualizações
+- Sem versões novas; sem mais atualizações
+- Cada modelo ocupa cerca de 3 a 19 GB de disco. Para conferir um download, rode `shasum -a 256 -c SHA256SUMS.txt` ao lado dele. Se o macOS disser que o arquivo está danificado, o [README](https://github.com/ekorbia/ekorbia-desktop) traz o comando `xattr` que remove a marca de quarentena. Você também 
+- Modelos e memória do Mac no Ekorbia
+- **O catálogo embutido traz modelos Gemma 4 e Qwen, com exigência de memória de 8 GB a 36 GB.** Os valores abaixo são do desenvolvedor, da [página inicial](https://ekorbia.com); o PromptQuorum não os testou.
+- Todos os modelos do catálogo, exceto os dois Qwen3.5, leem imagens. Cada download do catálogo é conferido com uma soma fixada.
+- **Sim, o Ekorbia não tem plano pago.** O projeto o descreve na [página inicial](https://ekorbia.com) como código aberto sob licença MIT, sem conta nem assinatura.
+- Todos os recursos: chat, respostas sobre arquivos, espaços, modelos, ditado, comparação e chats privados.
+- O único custo é o seu hardware. Isso o diferencia do [BoltAI](/pt/power-local-llm/boltai-review), um app proprietário com licença de pagamento único, e do [Msty](/pt/power-local-llm/msty-review), que combina um núcleo gratuito com planos pagos opcionais.
+- **Ekorbia e [Jan](/pt/power-local-llm/jan-review) são apps gratuitos e de código aberto com mecanismo llama.cpp embutido.** As principais diferenças são plataformas e maturidade: o Jan roda em macOS, Windows e Linux, enquanto o Ekorbia é um projeto novo só para Macs com Apple Silicon.
+- Sem versões atuais (acabou na v0.7.1)
+- Criado em 24 de maio de 2026
+- Vários anos de histórico público
+- Painel de perguntas rápidas, ações sobre texto copiado, registro de conexões
+- Ferramentas MCP, servidor de API local compatível com OpenAI
+- No Windows ou Linux, escolha o [Jan](/pt/power-local-llm/jan-review). No Mac, vale testar o Ekorbia se você quer atalhos no sistema inteiro e um registro do que sai do computador, sabendo que é um projeto bem mais novo e menor.
+- O Ekorbia serve se você tem um Mac com Apple Silicon, aceita um projeto de código aberto em fase inicial e quer chamar IA local de qualquer app.
+- Você tem um Mac com Apple Silicon e quer mecanismo embutido sem instalar o Ollama
+- Você quer um app gratuito sob licença MIT e sem conta
+- Você quer atalhos para perguntas rápidas, texto copiado, ditado e áreas da tela
+- Você precisa ver quais conexões externas o app fez, ou bloqueá-las
+- Um projeto pequeno que muda de recursos entre versões não incomoda você
+- Você usa Windows, Linux ou um Mac Intel; veja o [Jan](/pt/power-local-llm/jan-review)
+- Você dependia do monitoramento de sites ou feeds, do arquivo de memória ou de arquivos salvos pelo modelo, removidos na v0.9.0
+- Você precisa de uma comunidade consolidada e um longo histórico
+- Você não pode instalar um app sem assinatura de Apple Developer ID
+- Você precisa de fundador ou empresa publicados para compras ou avaliação de fornecedores
+- **[Jan](/pt/power-local-llm/jan-review)**: gratuito, de código aberto, com mecanismo llama.cpp próprio em macOS, Windows e Linux; a escolha para quem não tem Mac com Apple Silicon.
+- **[Msty](/pt/power-local-llm/msty-review)**: app de desktop proprietário para macOS, Windows e Linux, com um plano gratuito e planos pagos.
+- **[Enchanted](/pt/power-local-llm/enchanted-review)**: cliente gratuito e de código aberto para Mac e iOS sobre o [Ollama](https://ollama.com); a última atividade foi em 7 de julho de 2026.
+- **[BoltAI](/pt/power-local-llm/boltai-review)**: proprietário, para Mac e Windows com apps para iPhone e Android; as [licenças de pagamento único](https://boltai.com/pricing) custavam US$ 99 (Pro) ou US$ 199 (Pro+) em 13 de dezembro de 2026, e a Lifetime estava em promoção por US$ 239 (preço normal 
+- **[GPT4All](https://github.com/nomic-ai/gpt4all)**: app de chat local da Nomic AI sob licença MIT; o repositório não recebe alterações desde 27 de maio de 2025.
+- **[Open WebUI](/pt/local-llms/open-webui-review)**: interface web auto-hospedada que também tem o [Open WebUI Desktop](https://github.com/open-webui/desktop), com instaladores .dmg, .exe e para Linux que montam uma cópia local (v0.1.4, 2 de novembro de 2026).
+- A maior parte das confusões vem de descrições antigas: o app mudou bastante nas versões 0.8.0 e 0.9.0.
+- Erro 1: esperar uma versão atual para Windows ou Linux
+- Esses instaladores pararam na v0.7.1. A versão 0.8.0 removeu Windows e Linux, então as antigas não têm os recursos e correções novos.
+- Erro 2: supor que existe plano pago
+- O Ekorbia não é freemium. O projeto o descreve como gratuito e de código aberto, sem conta nem assinatura.
+- Erro 3: achar que o aviso de “danificado” é um download corrompido
+- Um `.dmg` baixado leva uma marca de quarentena, e o macOS pode chamá-lo de danificado porque o app não é assinado com um Apple Developer ID. O [README](https://github.com/ekorbia/ekorbia-desktop) traz a correção `xattr -dr com.apple.quarantine`.
+- Erro 4: esperar uma grande comunidade ou um longo histórico
+- O repositório é de 24 de maio de 2026 e tinha ${st.pt('ekorbia')} estrelas e 0 forks na data desta análise. Espere poucos relatos de terceiros e pouca ajuda da comunidade.
+- O Ekorbia ([ekorbia.com](https://ekorbia.com)) é um app de desktop gratuito e de código aberto (MIT), feito em Rust e Tauri, que roda modelos de IA local em Macs com Apple Silicon.
+- Sim. É de código aberto sob licença MIT, sem conta, assinatura ou plano pago.
+- Não. Ele traz o mecanismo baseado em llama.cpp e baixa os modelos no app. Em Ajustes → Avançado você pode mudar para o Ollama ou um servidor compatível com OpenAI.
+- Macs com Apple Silicon e macOS 12 ou superior. Os instaladores de Windows e Linux terminaram na v0.7.1 e continuam na [página de Releases](https://github.com/ekorbia/ekorbia-desktop/releases) sem atualizações.
+- Sim. O projeto usa a licença MIT e o código está no [GitHub](https://github.com/ekorbia/ekorbia-desktop).
+- O Ekorbia funciona offline?
+- Sim, depois que um modelo é baixado, segundo o [README](https://github.com/ekorbia/ekorbia-desktop). O tráfego de rede vem dos downloads de modelos e de servidores que você configurar; o bloqueio em Ajustes → Privacidade recusa conexões externas.
+- O que aconteceu com o recurso Watch?
+- O monitoramento de pastas continua e resume arquivos novos da pasta escolhida. O de sites e feeds RSS foi removido na v0.9.0.
+- Esta análise não encontrou página de fundador, equipe ou empresa. A licença cita “Ekorbia” como detentora dos direitos, sem nenhuma pessoa.
+- Quando o Ekorbia foi atualizado pela última vez?
+- A versão mais recente é a v0.9.0, de 5 de dezembro de 2026. A primeira, v0.1.0, é de 24 de maio de 2026.
+- É seguro instalar o Ekorbia sem assinatura?
+- O app não é assinado com um Apple Developer ID, por isso o macOS avisa na primeira abertura. Baixe pela [página de Releases](https://github.com/ekorbia/ekorbia-desktop/releases), confira o arquivo SHA256 e decida se confia num projeto pequeno; o PromptQuorum não auditou o código.
+- O Open WebUI tem instalador de desktop e qual a diferença para o Ekorbia?
+- Sim. O [Open WebUI Desktop](https://github.com/open-webui/desktop) oferece instaladores .dmg, .exe e para Linux que montam uma cópia local do Open WebUI; a instalação precisa de internet. O Ekorbia é só para Mac e tem mecanismo próprio.
+- Página oficial: recursos, catálogo com tamanhos e memória necessária, perguntas sobre preço, privacidade e requisitos.
+- https://github.com/ekorbia/ekorbia-desktop#readme
+- Instalação oficial, requisitos, abertura do app sem assinatura, modelos e privacidade.
+- https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md
+- Registro de alterações do Ekorbia
+- Mudanças versão a versão, da v0.1.0 à v0.9.0.
+- Repositório do código, data de criação, estrelas e forks.
+- Tags, datas, instaladores e arquivos SHA256.
+- Texto da licença MIT e aviso de copyright.
+- https://github.com/open-webui/desktop
+- Open WebUI Desktop (GitHub)
+- Formatos de instalação, configuração e datas das versões.
+- مستخدمو Mac بمعالج Apple Silicon الباحثون عن تطبيق مكتبي مجاني ومفتوح المصدر لنماذج الذكاء الاصطناعي المحلي
+- Ekorbia ([ekorbia.com](https://ekorbia.com)) تطبيق مكتبي مجاني ومفتوح المصدر، مبني بلغة Rust وإطار Tauri، لتشغيل نماذج الذكاء الاصطناعي على جهاز Mac الخاص بك. يتطلب Mac بمعالج Apple Silicon ويتضمن محرك استدلال خاصًا به وكتالوج نماذج. توقفت إصدارات Windows وLinux عند 0.7.1. تتعمق هذه المراجعة في مدخل
+- Ekorbia تطبيق مجاني برخصة MIT للذكاء الاصطناعي المحلي على أجهزة Mac بمعالج Apple Silicon وبمحرك مدمج. ميزات 0.9.0 والمتطلبات ونهاية إصدارات Windows.
+- **Ekorbia تطبيق مكتبي مجاني ومفتوح المصدر (رخصة MIT) يشغّل نماذج الذكاء الاصطناعي المحلي على أجهزة Mac بمعالج Apple Silicon.** يتضمن محرك استدلال خاصًا به مبنيًا على [llama.cpp](https://github.com/ggml-org/llama.cpp) مع كتالوج نماذج داخل التطبيق، فلا حاجة إلى تثبيت أي شيء آخر؛ أما [Ollama](https://o
+- Ekorbia مجاني برخصة MIT ولا توجد له خطة مدفوعة. يتضمن محرك استدلال خاصًا به وينزّل النماذج داخل التطبيق، لذا فإن Ollama اختياري. يعمل فقط على أجهزة Mac بمعالج Apple Silicon ونظام macOS 12 أو أحدث؛ وقد توقفت إصدارات Windows وLinux عند 0.7.1.
+- مجاني ومفتوح المصدر برخصة MIT: بلا اشتراك ولا خطة مدفوعة ولا حساب
+- Mac بمعالج Apple Silicon ونظام macOS 12 أو أحدث؛ محرك llama.cpp وكتالوج مدمجان
+- توقفت إصدارات Windows وLinux عند v0.7.1
+- أحدث إصدار v0.9.0 (5 ديسمبر 2026)؛ ${st.ar('ekorbia')} نجوم على GitHub وقت المراجعة
+- لم تُنشر صفحة للمؤسس أو الفريق أو الشركة حتى تاريخ هذه المراجعة
+- Ekorbia تطبيق مكتبي مجاني برخصة MIT مبني بـRust/Tauri يشغّل نماذج الذكاء الاصطناعي المحلي على أجهزة Mac بمعالج Apple Silicon عبر محرك llama.cpp مدمج.
+- تنزّل تطبيقًا واحدًا، وعند أول تشغيل يقترح نموذجًا يناسب ذاكرة جهازك وينزّله. بعدها يمكنك الدردشة أو السؤال عن ملفاتك أو الإملاء الصوتي، والنموذج يعمل على جهاز Mac لديك.
+- مجاني ومفتوح المصدر برخصة MIT: لا اشتراك ولا حساب ولا مفتاح API للاستخدام المحلي
+- لأجهزة Mac بمعالج Apple Silicon فقط (macOS 12 أو أحدث)؛ توقف Windows وLinux عند v0.7.1
+- محرك llama.cpp مدمج وكتالوج نماذج Gemma 4 وQwen، لذا Ollama اختياري
+- من ميزاته: لوحة الأسئلة السريعة، والدردشة مع الملفات والمجلدات مع الاستشهادات، ومساحات العمل، والإملاء
+- الإصدار v0.9.0 (5 ديسمبر 2026) يضيف سجلًا للاتصالات الخارجية وقفلًا لوضع عدم الاتصال
+- مشروع صغير: ${st.ar('ekorbia')} نجوم و0 تفرّعات على [GitHub](https://github.com/ekorbia/ekorbia-desktop)؛ لا يُذكر مؤسس ولا شركة
+- التطبيق غير موقّع بمعرّف Apple Developer، لذا يمنع macOS أول تشغيل إلى أن تسمح به
+- أسقط الإصدار 0.8.0 (23 نوفمبر 2026) دعم Windows وLinux. تبقى ملفات تثبيت 0.7.1 على [صفحة الإصدارات](https://github.com/ekorbia/ekorbia-desktop/releases)، لكنها لا تتلقى أي تحديثات أخرى.
+- **Ekorbia تطبيق أصلي لنظام Mac لتشغيل نماذج الذكاء الاصطناعي على حاسوبك، مبني بلغة Rust وإطار [Tauri](https://tauri.app).** وفق [الصفحة الرسمية](https://ekorbia.com)، يجمع بين الدردشة المحلية ولوحة للأسئلة السريعة والإملاء وإجابات من ملفاتك مع الاستشهادات ومساحات العمل وقوالب قابلة لإعادة الاستخدام.
+- الوظيفة الأساسية: الدردشة مع النماذج المحلية؛ ووفق [ملف README](https://github.com/ekorbia/ekorbia-desktop) لا توجد بيانات قياس ولا حساب
+- استدلال على الجهاز: محرك [llama.cpp](https://github.com/ggml-org/llama.cpp) مدمج وكتالوج داخل التطبيق؛ ويمكنك أيضًا لصق رابط Hugging Face لإضافة نموذج GGUF، أو التحويل إلى Ollama أو خادم متوافق مع OpenAI
+- البحث في المستندات: تُفهرس المرفقات الكبيرة والمجلدات بنموذج بحث منفصل يعمل على جهازك
+- التخزين: المحادثات في قاعدة بيانات SQLite داخل مجلد Application Support في Mac؛ والقوالب وملاحظات مساحات العمل ملفات Markdown في `~/Documents/Ekorbia/`
+- المطوّر: لا توجد صفحة للمؤسس أو الفريق أو الشركة؛ ويحمل [ملف LICENSE](https://github.com/ekorbia/ekorbia-desktop/blob/main/LICENSE) عبارة "Copyright (c) 2026 Ekorbia" دون اسم شخص
+- **تاريخ Ekorbia العلني قصير ويمكن تتبعه في [إصدارات GitHub](https://github.com/ekorbia/ekorbia-desktop/releases) و[سجل التغييرات](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md).** أُنشئ المستودع في 24 مايو 2026، وأحدث إصدار v0.9.0 مؤرخ في 5 ديسمبر 2026.
+- v0.1.0 (24 مايو 2026): أول إصدار معتمد على Ollama
+- تطبيق Mac محلي يعتمد على Ollama للنماذج، مع الدردشة مع الملفات والمجلدات والمحادثات الخاصة ولوحة الأسئلة السريعة.
+- v0.2.0 (26 مايو 2026): مجموعات المحادثات ومقارنة النماذج
+- أضاف مجلدات لسجل المحادثات ومقارنة إجابات النماذج جنبًا إلى جنب.
+- v0.3.0 (4 يونيو 2026): إصدارات Windows وLinux
+- أضاف أول إصدار متعدد المنصات ملفات .msi و.exe و.deb و.rpm و.AppImage، مع استمرار الاعتماد على Ollama.
+- v0.4.0 إلى v0.5.0 (17 يونيو و3 يوليو 2026): مساحات العمل والإملاء
+- أضيف إعداد موجّه عند أول تشغيل، ومدير نماذج داخل التطبيق، وSpaces، وإدخال صوتي على الجهاز.
+- v0.6.0 إلى v0.7.1 (21 إلى 25 يوليو 2026): محرك مدمج
+- حصل Ekorbia على macOS على محرك استدلال خاص وكتالوج نماذج. وكان v0.7.1 آخر إصدار بملفات تثبيت لـWindows وLinux.
+- v0.8.0 (23 نوفمبر 2026): Mac فقط
+- أضاف التفكير الاختياري ونافذة سياق قابلة للاختيار ونموذجين أكبر وإجراءات على النص المنسوخ. وأُزيلت إصدارات Windows وLinux.
+- v0.9.0 (5 ديسمبر 2026): سجل الاتصالات وواجهة أبسط
+- أضاف سجلًا للاتصالات وقفل عدم الاتصال والحفظ بصيغة Word. وأزال حفظ الملفات بواسطة النموذج وملف الذاكرة المشترك ومراقبة المواقع والخلاصات.
+- الإصدار v0.9.0 (5 ديسمبر 2026) هو أحدث [إصدار GitHub](https://github.com/ekorbia/ekorbia-desktop/releases) موسوم. لم تجد هذه المراجعة في أي مكان اسمًا لمؤسس أو تسجيلًا لشركة أو جولة تمويل أو عددًا للمستخدمين.
+- تتمحور ميزات Ekorbia حول استخدام نموذج محلي من أي مكان في Mac، لا من نافذة الدردشة فقط. هذا ما يقدمه التطبيق في الإصدار 0.9.0، وفق [ملف README](https://github.com/ekorbia/ekorbia-desktop) و[سجل التغييرات](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md).
+- **الأسئلة السريعة**: يفتح ⌘⇧Space لوحة صغيرة فوق التطبيق الذي تستخدمه
+- **النص المنسوخ**: انسخ ثم اضغط ⌘⇧E للتلخيص أو إعادة الصياغة أو التصحيح أو الشرح
+- **الإملاء**: يملي ⌘⇧V من أي تطبيق، ويتم التفريغ على جهازك
+- **أسئلة عن الشاشة**: يلتقط ⌘⇧1 منطقة من الشاشة في محادثة جديدة
+- **الدردشة مع الملفات**: أرفق ملفات أو مجلدات كاملة؛ وتذكر الإجابات مصادرها
+- **مساحات العمل**: محادثاتك مع مستنداتها وملاحظاتها ونموذجها وقوالبها
+- **القوالب**: تعليمات قابلة لإعادة الاستخدام في ملفات Markdown؛ ثلاثة عشر قالبًا مرفقًا
+- **سجل الاتصالات**: الإعدادات → الخصوصية يعرض الاتصالات الخارجية، وقفل عدم الاتصال يرفضها
+- **التصدير**: حفظ رد أو محادثة كاملة كمستند Word، أو حفظ ملف كتبه النموذج
+- **مقارنة النماذج**: سؤال واحد إلى نموذجين أو ثلاثة وعرض الإجابات متجاورة
+- **المحادثات الخاصة والبحث**: الخاصة لا تُحفظ أبدًا، والمحفوظة قابلة للبحث النصي الكامل
+- **مراقبة المجلدات**: ملخصات للملفات الجديدة في مجلد تختاره
+- تذكر الأوصاف القديمة لـEkorbia مراقبة المواقع والخلاصات وملف ذاكرة مشتركًا وحفظ الملفات بواسطة النموذج. وقد أزال الإصدار 0.9.0 الثلاثة.
+- احتفظ بكل ملف عمل في مساحة خاصة
+- أنشئ مساحة عمل وحدد مجلد مستنداتها وأضف ملاحظات واختر نموذجًا. تبقى المحادثات التي تبدأها هناك مرتبطة بهذه المستندات، فلا تحتاج إلى إرفاق الملفات نفسها مع كل سؤال.
+- قارن نموذجين محليين على السؤال نفسه
+- افتح مربع حوار "Compare models"، واختر نموذجين أو ثلاثة مثبتة، واسأل مرة واحدة. يعرض كل عمود اسم النموذج والزمن المستغرق، مما يساعد على اختيار النموذج الافتراضي.
+- **Ekorbia تنزيل مجاني لأجهزة Mac بمعالج Apple Silicon** من [صفحة الإصدارات](https://github.com/ekorbia/ekorbia-desktop/releases) على GitHub، مع ملف مجاميع SHA256 لكل إصدار. التطبيق غير موقّع بمعرّف Apple Developer؛ ويشرح [ملف README](https://github.com/ekorbia/ekorbia-desktop) خطوات فتحه لمرة واحدة.
+- macOS 12 أو أحدث؛ 8 GB ذاكرة للنماذج الصغيرة، ويُفضّل 16 GB أو أكثر
+- Windows (الإصدار القديم v0.7.1)
+- لا إصدارات أحدث؛ لا تحديثات أخرى
+- Linux (الإصدار القديم v0.7.1)
+- لا إصدارات أحدث؛ لا تحديثات أخرى
+- يشغل كل نموذج نحو 3 إلى 19 GB من القرص. للتحقق من تنزيل، شغّل `shasum -a 256 -c SHA256SUMS.txt` بجانبه. وإذا قال macOS إن الملف تالف، فإن [ملف README](https://github.com/ekorbia/ekorbia-desktop) يقدّم أمر `xattr` الذي يزيل علامة الحجر. ويمكنك أيضًا البناء من المصدر عبر `cargo tauri build`.
+- النماذج وذاكرة Mac في Ekorbia
+- **يضم الكتالوج المدمج نماذج Gemma 4 وQwen، وتتراوح متطلبات الذاكرة من 8 GB إلى 36 GB.** الأرقام أدناه من المطوّر، على [الصفحة الرسمية](https://ekorbia.com)؛ ولم يختبرها PromptQuorum.
+- جميع نماذج الكتالوج تقرأ الصور باستثناء نموذجي Qwen3.5. ويُتحقق من كل تنزيل من الكتالوج بمجموع تحقق ثابت.
+- **نعم، لا توجد خطة مدفوعة في Ekorbia.** يصفه المشروع على [الصفحة الرسمية](https://ekorbia.com) بأنه مفتوح المصدر برخصة MIT بلا حساب ولا اشتراك.
+- كل الميزات: الدردشة، وإجابات الملفات، ومساحات العمل، والقوالب، والإملاء، والمقارنة، والمحادثات الخاصة.
+- التكلفة الوحيدة هي عتادك الخاص. وهذا يختلف عن [BoltAI](/ar/power-local-llm/boltai-review)، وهو تطبيق مغلق المصدر يُباع برخصة لمرة واحدة، وعن [Msty](/ar/power-local-llm/msty-review) الذي يجمع نواة مجانية مع خطط مدفوعة اختيارية.
+- **Ekorbia و[Jan](/ar/power-local-llm/jan-review) تطبيقان مجانيان مفتوحا المصدر بمحرك llama.cpp مدمج.** الفرق الأساسي في المنصات والنضج: يعمل Jan على macOS وWindows وLinux، بينما Ekorbia مشروع حديث لأجهزة Mac بمعالج Apple Silicon فقط.
+- لا إصدارات حالية (انتهت مع v0.7.1)
+- لوحة الأسئلة السريعة وإجراءات النص المنسوخ وسجل الاتصالات
+- دعم أدوات MCP وخادم API محلي متوافق مع OpenAI
+- على Windows أو Linux اختر [Jan](/ar/power-local-llm/jan-review). وعلى Mac يستحق Ekorbia التجربة إن أردت اختصارات على مستوى النظام وسجلًا لما يخرج من حاسوبك، مع مراعاة أنه مشروع أحدث وأصغر بكثير.
+- يناسبك Ekorbia إن كان لديك Mac بمعالج Apple Silicon، وتقبل مشروعًا مفتوح المصدر في مرحلة مبكرة، وتريد استدعاء الذكاء الاصطناعي المحلي من أي تطبيق.
+- لديك Mac بمعالج Apple Silicon وتريد محركًا مدمجًا دون تثبيت Ollama
+- تريد تطبيقًا مجانيًا برخصة MIT بلا حساب
+- تريد اختصارات للأسئلة السريعة والنص المنسوخ والإملاء ومناطق الشاشة
+- تحتاج إلى رؤية الاتصالات الخارجية التي أجراها التطبيق أو قفلها
+- لا يزعجك مشروع صغير تتغير ميزاته بين الإصدارات
+- تستخدم Windows أو Linux أو Mac بمعالج Intel؛ اطّلع على [Jan](/ar/power-local-llm/jan-review) بدلًا منه
+- كنت تعتمد على مراقبة المواقع أو الخلاصات أو ملف الذاكرة أو الملفات التي يحفظها النموذج، وقد أزيلت في v0.9.0
+- تحتاج إلى مجتمع راسخ وتاريخ طويل
+- لا يمكنك تثبيت تطبيق غير موقّع بمعرّف Apple Developer
+- تتطلب المشتريات أو تقييم الموردين لديك مؤسسًا أو شركة معلنة
+- **[Jan](/ar/power-local-llm/jan-review)**: مجاني ومفتوح المصدر بمحرك llama.cpp خاص على macOS وWindows وLinux؛ وهو الخيار إن لم يكن لديك Mac بمعالج Apple Silicon.
+- **[Msty](/ar/power-local-llm/msty-review)**: تطبيق مكتبي مغلق المصدر لـmacOS وWindows وLinux بفئة مجانية وخطط مدفوعة.
+- **[Enchanted](/ar/power-local-llm/enchanted-review)**: عميل مجاني مفتوح المصدر لـMac وiOS خاص بـ[Ollama](https://ollama.com)؛ وكان آخر نشاط للمشروع في 7 يوليو 2026.
+- **[BoltAI](/ar/power-local-llm/boltai-review)**: مغلق المصدر، لـMac وWindows مع تطبيقين لـiPhone وAndroid؛ وكانت [تراخيص الدفعة الواحدة](https://boltai.com/pricing) في 13 ديسمبر 2026 بسعر $99 (Pro) أو $199 (Pro+)، وترخيص Lifetime بعرض $239 (السعر العادي $399).
+- **[GPT4All](https://github.com/nomic-ai/gpt4all)**: تطبيق دردشة محلي من Nomic AI برخصة MIT؛ لم يتلقَّ مستودعه أي دفع منذ 27 مايو 2025.
+- **[Open WebUI](/ar/local-llms/open-webui-review)**: واجهة ويب ذاتية الاستضافة، ولها أيضًا [Open WebUI Desktop](https://github.com/open-webui/desktop) بملفات تثبيت .dmg و.exe ولـLinux تنشئ نسخة محلية (v0.1.4، 2 نوفمبر 2026).
+- يأتي معظم الالتباس حول Ekorbia من أوصاف قديمة: فقد تغيّر التطبيق كثيرًا في الإصدارين 0.8.0 و0.9.0.
+- الخطأ 1: توقّع إصدار حالي لـWindows أو Linux
+- توقفت ملفات التثبيت هذه عند v0.7.1. وأزال الإصدار 0.8.0 دعم Windows وLinux، لذا تفتقر الإصدارات القديمة إلى الميزات والإصلاحات الجديدة.
+- الخطأ 2: افتراض وجود خطة مدفوعة
+- Ekorbia ليس تطبيق freemium. يصفه المشروع بأنه مجاني ومفتوح المصدر بلا حساب ولا اشتراك.
+- الخطأ 3: اعتبار رسالة "تالف" تنزيلًا معيبًا
+- يحمل ملف `.dmg` المنزَّل علامة حجر، وقد يعرضه macOS على أنه تالف لأن التطبيق غير موقّع بمعرّف Apple Developer. ويشرح [ملف README](https://github.com/ekorbia/ekorbia-desktop) الحل `xattr -dr com.apple.quarantine`.
+- الخطأ 4: توقّع مجتمع كبير أو تاريخ طويل
+- يعود المستودع إلى 24 مايو 2026 وكان لديه ${st.ar('ekorbia')} نجوم و0 تفرّعات وقت المراجعة. توقّع قلة تقارير الأطراف الأخرى وقلة مساعدة المجتمع.
+- Ekorbia ([ekorbia.com](https://ekorbia.com)) تطبيق مكتبي مجاني ومفتوح المصدر (MIT) مبني بـRust وTauri، يشغّل نماذج الذكاء الاصطناعي المحلي على أجهزة Mac بمعالج Apple Silicon.
+- نعم. هو مفتوح المصدر برخصة MIT، بلا حساب ولا اشتراك ولا خطة مدفوعة.
+- لا. يتضمن محركًا مبنيًا على llama.cpp وينزّل النماذج داخل التطبيق. ويمكن من الإعدادات → متقدم التحويل إلى Ollama أو خادم متوافق مع OpenAI.
+- أجهزة Mac بمعالج Apple Silicon ونظام macOS 12 أو أحدث. توقفت ملفات تثبيت Windows وLinux عند v0.7.1 وتبقى على [صفحة الإصدارات](https://github.com/ekorbia/ekorbia-desktop/releases) دون تحديثات.
+- نعم. المشروع برخصة MIT، وشفرته على [GitHub](https://github.com/ekorbia/ekorbia-desktop).
+- هل يعمل Ekorbia دون اتصال؟
+- نعم بعد تنزيل النموذج، وفق [ملف README](https://github.com/ekorbia/ekorbia-desktop). تأتي حركة الشبكة من تنزيل النماذج ومن أي خادم تضبطه بنفسك؛ ويرفض قفل عدم الاتصال في الإعدادات → الخصوصية الاتصالات الخارجية.
+- بقيت مراقبة المجلدات وهي تلخّص الملفات الجديدة في مجلد تختاره. أما مراقبة صفحات الويب وخلاصات RSS فأزيلت في v0.9.0.
+- لم تجد هذه المراجعة صفحة للمؤسس أو الفريق أو الشركة. تذكر الرخصة "Ekorbia" مالكًا للحقوق دون اسم شخص.
+- متى كان آخر تحديث لـEkorbia؟
+- أحدث إصدار هو v0.9.0 بتاريخ 5 ديسمبر 2026. أما الأول v0.1.0 فبتاريخ 24 مايو 2026.
+- هل تثبيت Ekorbia آمن وهو غير موقّع؟
+- التطبيق غير موقّع بمعرّف Apple Developer، لذا يحذّر macOS عند أول تشغيل. نزّله من [صفحة الإصدارات](https://github.com/ekorbia/ekorbia-desktop/releases) وتحقق من ملف SHA256 وقرر إن كنت تثق بمشروع صغير؛ ولم يدقق PromptQuorum في الشفرة.
+- هل لدى Open WebUI مثبّت مكتبي، وما الفرق بينه وبين Ekorbia؟
+- نعم. يقدّم [Open WebUI Desktop](https://github.com/open-webui/desktop) ملفات تثبيت .dmg و.exe ولـLinux تنشئ نسخة محلية من Open WebUI، ويتطلب التثبيت اتصالًا بالإنترنت. أما Ekorbia فلأجهزة Mac فقط وبمحرك خاص.
+- الصفحة الرسمية: الميزات وكتالوج النماذج بأحجامها ومتطلبات الذاكرة، وأسئلة السعر والخصوصية والمتطلبات.
+- https://github.com/ekorbia/ekorbia-desktop#readme
+- خطوات التثبيت الرسمية والمتطلبات وفتح التطبيق غير الموقّع والنماذج والخصوصية.
+- https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md
+- التغييرات إصدارًا بإصدار من v0.1.0 إلى v0.9.0.
+- مستودع الشفرة وتاريخ الإنشاء والنجوم والتفرّعات.
+- وسوم الإصدارات وتواريخها وملفات التثبيت وملفات SHA256.
+- نص رخصة MIT وإشعار حقوق النشر.
+- https://github.com/open-webui/desktop
+- Open WebUI Desktop (GitHub)
+- صيغ التثبيت وطريقة الإعداد وتواريخ الإصدارات.
+- Apple Silicon Mac에서 사용할 무료 오픈소스 로컬 AI 데스크톱 앱을 찾는 사용자
+- Ekorbia([ekorbia.com](https://ekorbia.com))는 Rust와 Tauri로 만든 무료 오픈소스 데스크톱 앱으로, 사용자의 Mac에서 AI 모델을 실행합니다. Apple Silicon Mac이 필요하며 추론 엔진과 모델 카탈로그를 내장합니다. Windows와 Linux 빌드는 0.7.1 버전에서 종료되었습니다. 이 리뷰는 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)의 Ekorbia 항목을 자세히 다루며, 0.9.0 버전의 기능, 비용(무료), 다운로드 위치, 다른 로컬 채팅 앱과의 비교를
+- Ekorbia는 Apple Silicon Mac용 무료 MIT 라이선스 로컬 AI 앱으로 추론 엔진을 내장합니다. 0.9.0의 기능, 요구 사항, Windows와 Linux 빌드 종료를 정리합니다.
+- **Ekorbia는 Apple Silicon Mac에서 로컬 AI 모델을 실행하는 무료 오픈소스(MIT 라이선스) 데스크톱 앱입니다.** [llama.cpp](https://github.com/ggml-org/llama.cpp) 기반의 추론 엔진과 앱 내 모델 카탈로그를 내장하여 별도 설치가 필요 없으며, [Ollama](https://ollama.com)나 OpenAI 호환 서버는 선택 사항입니다. 최신 릴리스는 v0.9.0(2026년 12월 5일)입니다. Windows와 Linux 설치 파일은 v0.7.1에서 종료되었습니다. 유
+- Ekorbia는 무료입니까? Ollama가 필요합니까?
+- Ekorbia는 MIT 라이선스의 무료 앱이며 유료 요금제가 없습니다. 추론 엔진을 내장하고 앱 안에서 모델을 내려받으므로 Ollama는 선택 사항입니다. macOS 12 이상의 Apple Silicon Mac에서만 동작하며, Windows와 Linux 빌드는 0.7.1에서 종료되었습니다.
+- 무료 오픈소스, MIT 라이선스: 구독, 유료 요금제, 계정 없음
+- macOS 12 이상의 Apple Silicon Mac, llama.cpp 엔진과 모델 카탈로그 내장
+- Windows와 Linux 빌드는 v0.7.1에서 종료
+- 최신 v0.9.0(2026년 12월 5일), 리뷰 시점 GitHub 별 ${st.ko('ekorbia')}개
+- 이 리뷰 시점에 공개된 창업자·팀·회사 페이지 없음
+- Ekorbia는 내장 llama.cpp 엔진으로 Apple Silicon Mac에서 로컬 AI 모델을 실행하는 MIT 라이선스의 무료 Rust/Tauri 데스크톱 앱입니다.
+- 앱 하나를 내려받으면 첫 실행 때 Mac의 메모리에 맞는 모델을 제안하고 가져옵니다. 이후 채팅, 파일에 대한 질문, 받아쓰기를 할 수 있으며 모델은 사용자의 Mac에서 실행됩니다.
+- MIT 라이선스의 무료 오픈소스: 로컬 사용에 구독, 계정, API 키 불필요
+- Apple Silicon Mac 전용(macOS 12 이상), Windows와 Linux 빌드는 v0.7.1에서 종료
+- llama.cpp 엔진과 Gemma 4·Qwen 모델 카탈로그 내장, Ollama는 선택 사항
+- 주요 기능: 빠른 질문 패널, 인용이 붙는 파일·폴더 채팅, 작업 공간, 받아쓰기
+- v0.9.0(2026년 12월 5일)에서 외부 연결 기록과 오프라인 잠금 추가
+- 작은 프로젝트: [GitHub](https://github.com/ekorbia/ekorbia-desktop) 별 ${st.ko('ekorbia')}개, 포크 0개, 창업자나 회사 표기 없음
+- Apple Developer ID로 서명되지 않아, 허용하기 전까지 macOS가 첫 실행을 차단합니다
+- 0.8.0 버전(2026년 11월 23일)에서 Windows와 Linux 지원이 중단되었습니다. 0.7.1 설치 파일은 [Releases 페이지](https://github.com/ekorbia/ekorbia-desktop/releases)에 남아 있지만 더 이상 업데이트되지 않습니다.
+- **Ekorbia는 Rust와 [Tauri](https://tauri.app)로 만든, 사용자의 컴퓨터에서 AI 모델을 실행하는 네이티브 Mac 앱입니다.** [공식 홈페이지](https://ekorbia.com)에 따르면 로컬 채팅에 빠른 질문 패널, 받아쓰기, 인용이 붙는 파일 기반 답변, 작업 공간, 재사용 템플릿을 결합합니다.
+- 핵심 기능: 로컬 모델과의 채팅. [README](https://github.com/ekorbia/ekorbia-desktop)에 따르면 원격 측정과 계정이 없습니다
+- 기기 내 추론: [llama.cpp](https://github.com/ggml-org/llama.cpp) 엔진과 앱 내 카탈로그 내장. Hugging Face 링크를 붙여 GGUF 모델을 추가하거나 Ollama 또는 OpenAI 호환 서버로 전환할 수도 있습니다
+- 문서 검색: 큰 첨부 파일과 폴더는 Mac에서 실행되는 별도의 검색 모델이 색인합니다
+- 저장: 채팅은 Mac의 Application Support 폴더에 있는 SQLite 데이터베이스에, 템플릿과 작업 공간 메모는 `~/Documents/Ekorbia/`의 Markdown 파일에 저장됩니다
+- 개발자: 창업자·팀·회사 페이지가 없으며 [LICENSE 파일](https://github.com/ekorbia/ekorbia-desktop/blob/main/LICENSE)에는 개인 이름 없이 "Copyright (c) 2026 Ekorbia"라고만 되어 있습니다
+- **Ekorbia의 공개 이력은 짧으며 [GitHub 릴리스](https://github.com/ekorbia/ekorbia-desktop/releases)와 [변경 기록](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md)에서 확인할 수 있습니다.** 저장소는 2026년 5월 24일에 생성되었고, 최신 v0.9.0은 2026년 12월 5일 자입니다.
+- v0.1.0(2026년 5월 24일): Ollama 기반의 첫 릴리스
+- 모델을 Ollama에 의존하는 로컬 Mac 앱으로, 파일·폴더 채팅, 비공개 채팅, 빠른 질문 오버레이를 제공했습니다.
+- v0.2.0(2026년 5월 26일): 채팅 그룹과 모델 비교
+- 채팅 기록 폴더와 답변을 나란히 비교하는 기능이 추가되었습니다.
+- v0.3.0(2026년 6월 4일): Windows와 Linux 빌드
+- 첫 크로스 플랫폼 릴리스로 .msi, .exe, .deb, .rpm, .AppImage 설치 파일이 추가되었으며 여전히 Ollama를 사용했습니다.
+- v0.4.0~v0.5.0(2026년 6월 17일, 7월 3일): 작업 공간과 받아쓰기
+- 첫 실행 안내, 앱 내 모델 관리, Spaces, 기기 내 음성 입력이 도입되었습니다.
+- v0.6.0~v0.7.1(2026년 7월 21~25일): 내장 엔진
+- macOS에 자체 추론 엔진과 모델 카탈로그가 생겼습니다. v0.7.1은 Windows와 Linux 설치 파일이 포함된 마지막 릴리스입니다.
+- v0.8.0(2026년 11월 23일): Mac 전용
+- 선택형 사고 모드, 컨텍스트 창 선택, 더 큰 모델 2종, 복사한 텍스트 작업이 추가되고 Windows와 Linux 빌드가 삭제되었습니다.
+- v0.9.0(2026년 12월 5일): 연결 기록과 간소화된 화면
+- 연결 기록, 오프라인 잠금, Word 저장이 추가되었습니다. 모델의 파일 저장, 공유 메모리 파일, 웹·피드 감시는 삭제되었습니다.
+- v0.9.0(2026년 12월 5일)이 태그가 붙은 최신 [GitHub 릴리스](https://github.com/ekorbia/ekorbia-desktop/releases)입니다. 창업자 이름, 회사 등록, 투자 유치, 사용자 수는 이 리뷰의 조사에서 어디에도 공개되어 있지 않았습니다.
+- Ekorbia의 기능은 채팅 창만이 아니라 Mac 어디에서나 로컬 모델을 쓰는 데 초점을 둡니다. [README](https://github.com/ekorbia/ekorbia-desktop)와 [변경 기록](https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md)에 따른 0.9.0 버전의 기능은 다음과 같습니다.
+- **빠른 질문**: ⌘⇧Space로 사용 중인 앱 위에 작은 패널을 엽니다
+- **복사한 텍스트**: 복사 후 ⌘⇧E를 눌러 요약, 다시 쓰기, 교정, 설명을 요청합니다
+- **받아쓰기**: ⌘⇧V로 어느 앱에서나 받아쓰며, 전사는 Mac에서 처리됩니다
+- **화면 질문**: ⌘⇧1로 화면 영역을 캡처해 새 채팅을 엽니다
+- **파일 채팅**: 파일이나 폴더를 첨부하면 출처를 밝혀 답합니다
+- **작업 공간**: 채팅을 문서, 메모, 모델, 템플릿과 함께 관리합니다
+- **템플릿**: Markdown 파일로 저장하는 재사용 지시문, 13개 기본 제공
+- **연결 기록**: 설정 → 개인정보에서 외부 연결을 확인하고 오프라인 잠금으로 차단합니다
+- **내보내기**: 답변이나 전체 채팅을 Word 문서로, 모델이 작성한 파일도 저장합니다
+- **모델 비교**: 한 질문을 두세 모델에 보내 답변을 나란히 봅니다
+- **비공개 채팅과 검색**: 비공개 채팅은 저장되지 않으며, 저장된 채팅은 전문 검색이 가능합니다
+- **폴더 감시**: 지정한 폴더의 새 파일을 요약합니다
+- 이전의 Ekorbia 설명에는 웹·피드 감시, 공유 메모리 파일, 모델의 파일 저장이 나오지만 0.9.0에서 세 가지 모두 삭제되었습니다.
+- 작업 공간을 만들고 문서 폴더를 지정한 뒤 메모를 추가하고 모델을 고릅니다. 그곳에서 시작한 채팅은 해당 문서에 연결되므로 질문할 때마다 파일을 다시 첨부할 필요가 없습니다.
+- "Compare models" 대화상자를 열고 설치된 모델 두세 개를 골라 한 번만 질문합니다. 각 열에 모델 이름과 소요 시간이 표시되어 기본 모델을 고르는 데 도움이 됩니다.
+- **Ekorbia는 GitHub의 [Releases 페이지](https://github.com/ekorbia/ekorbia-desktop/releases)에서 Apple Silicon Mac용으로 무료 다운로드합니다.** 릴리스마다 SHA256 체크섬 파일이 있습니다. Apple Developer ID로 서명되지 않았으며, [README](https://github.com/ekorbia/ekorbia-desktop)에 처음 한 번 여는 방법이 설명되어 있습니다.
+- macOS 12 이상, 소형 모델은 메모리 8 GB, 16 GB 이상 권장
+- 모델 하나는 디스크를 약 3~19 GB 사용합니다. 다운로드를 확인하려면 같은 위치에서 `shasum -a 256 -c SHA256SUMS.txt`를 실행합니다. macOS가 파일이 손상되었다고 표시하면 [README](https://github.com/ekorbia/ekorbia-desktop)의 `xattr` 명령으로 격리 표시를 제거합니다. `cargo tauri build`로 소스에서 빌드할 수도 있습니다.
+- **내장 카탈로그에는 Gemma 4와 Qwen 모델이 있으며 필요한 메모리는 8 GB에서 36 GB입니다.** 아래 수치는 개발자가 [공식 홈페이지](https://ekorbia.com)에 공개한 것이며 PromptQuorum은 테스트하지 않았습니다.
+- Qwen3.5 모델 2개를 제외한 카탈로그 모델은 이미지를 읽을 수 있습니다. 카탈로그 다운로드는 고정된 체크섬으로 검증됩니다.
+- **예, Ekorbia에는 유료 요금제가 없습니다.** 프로젝트는 [공식 홈페이지](https://ekorbia.com)에서 계정과 구독이 없는 MIT 라이선스 오픈소스라고 설명합니다.
+- 모든 기능: 채팅, 파일 기반 답변, 작업 공간, 템플릿, 받아쓰기, 비교, 비공개 채팅.
+- 드는 비용은 사용자의 하드웨어뿐입니다. 일회성 라이선스로 판매되는 비공개 소스 앱 [BoltAI](/ko/power-local-llm/boltai-review)나, 무료 기본 기능에 선택형 유료 플랜을 더한 [Msty](/ko/power-local-llm/msty-review)와 다릅니다.
+- **Ekorbia와 [Jan](/ko/power-local-llm/jan-review)는 모두 llama.cpp 엔진을 내장한 무료 오픈소스 앱입니다.** 주된 차이는 플랫폼과 성숙도입니다. Jan은 macOS, Windows, Linux에서 동작하지만 Ekorbia는 Apple Silicon Mac 전용의 신생 프로젝트입니다.
+- 빠른 질문 패널, 복사 텍스트 작업, 연결 기록
+- MCP 도구 지원, OpenAI 호환 로컬 API 서버
+- Windows나 Linux라면 [Jan](/ko/power-local-llm/jan-review)를 선택하십시오. Mac에서 시스템 전체 단축키와 외부 연결 기록이 필요하다면 Ekorbia를 사용해 볼 만하지만, 훨씬 새롭고 작은 프로젝트라는 점을 고려해야 합니다.
+- Apple Silicon Mac이 있고, 초기 단계의 오픈소스 프로젝트를 감수할 수 있으며, 어떤 앱에서든 로컬 AI를 호출하고 싶다면 Ekorbia가 맞습니다.
+- Apple Silicon Mac에서 Ollama 설치 없이 내장 엔진을 쓰고 싶은 경우
+- 계정 없는 무료 MIT 라이선스 앱이 필요한 경우
+- 빠른 질문, 복사 텍스트, 받아쓰기, 화면 영역 단축키를 원하는 경우
+- 앱이 만든 외부 연결을 확인하거나 차단해야 하는 경우
+- 릴리스마다 기능이 바뀌는 작은 프로젝트도 괜찮은 경우
+- Windows, Linux, Intel Mac 사용자라면 [Jan](/ko/power-local-llm/jan-review)를 살펴보십시오
+- v0.9.0에서 삭제된 웹·피드 감시, 메모리 파일, 모델 파일 저장에 의존했던 경우
+- Apple Developer ID로 서명되지 않은 앱을 설치할 수 없는 경우
+- 구매나 공급업체 심사에 공개된 창업자나 회사가 필요한 경우
+- **[Jan](/ko/power-local-llm/jan-review)**: macOS, Windows, Linux에서 자체 llama.cpp 엔진을 갖춘 무료 오픈소스 앱입니다. Apple Silicon Mac이 아니라면 선택지입니다.
+- **[Msty](/ko/power-local-llm/msty-review)**: macOS, Windows, Linux용 비공개 소스 데스크톱 앱으로 무료 등급과 유료 플랜이 있습니다.
+- **[Enchanted](/ko/power-local-llm/enchanted-review)**: [Ollama](https://ollama.com)용 무료 오픈소스 Mac·iOS 클라이언트입니다. 마지막 활동은 2026년 7월 7일입니다.
+- **[BoltAI](/ko/power-local-llm/boltai-review)**: 비공개 소스이며 Mac, Windows와 iPhone, Android 앱이 있습니다. [일회성 라이선스](https://boltai.com/pricing)는 2026년 12월 13일 기준 $99(Pro) 또는 $199(Pro+)였고, Lifetime은 할인가 $239(정가 $399)였습니다.
+- **[GPT4All](https://github.com/nomic-ai/gpt4all)**: Nomic AI의 MIT 라이선스 로컬 채팅 앱입니다. 저장소는 2025년 5월 27일 이후 push가 없습니다.
+- **[Open WebUI](/ko/local-llms/open-webui-review)**: 자체 호스팅 웹 인터페이스이며 [Open WebUI Desktop](https://github.com/open-webui/desktop)도 있습니다. .dmg, .exe, Linux 설치 파일이 로컬 사본을 구성합니다(v0.1.4, 2026년 11월 2일).
+- Ekorbia에 대한 혼란은 대부분 오래된 설명에서 비롯됩니다. 앱은 0.8.0과 0.9.0에서 크게 바뀌었습니다.
+- 실수 1: 최신 Windows나 Linux 버전이 있다고 생각하기
+- 해당 설치 파일은 v0.7.1에서 멈췄습니다. 0.8.0에서 Windows와 Linux가 삭제되어 이전 빌드에는 새 기능과 수정이 없습니다.
+- Ekorbia는 부분 유료 앱이 아닙니다. 프로젝트는 계정과 구독이 없는 무료 오픈소스라고 설명합니다.
+- 실수 3: "손상됨" 메시지를 다운로드 오류로 여기기
+- 내려받은 `.dmg`에는 격리 표시가 붙고, Apple Developer ID로 서명되지 않아 macOS가 손상되었다고 표시할 수 있습니다. [README](https://github.com/ekorbia/ekorbia-desktop)에 `xattr -dr com.apple.quarantine` 해결법이 있습니다.
+- 저장소는 2026년 5월 24일에 생성되었고 이 리뷰 시점에 별 ${st.ko('ekorbia')}개, 포크 0개였습니다. 제3자 후기와 커뮤니티 도움은 적을 것입니다.
+- Ekorbia([ekorbia.com](https://ekorbia.com))는 Rust와 Tauri로 만든 무료 오픈소스(MIT) 데스크톱 앱으로, Apple Silicon Mac에서 로컬 AI 모델을 실행합니다.
+- 예. MIT 라이선스 오픈소스이며 계정, 구독, 유료 요금제가 없습니다.
+- 필요 없습니다. llama.cpp 기반 엔진을 내장하고 앱에서 모델을 내려받습니다. 설정 → 고급에서 Ollama나 OpenAI 호환 서버로 전환할 수도 있습니다.
+- macOS 12 이상의 Apple Silicon Mac입니다. Windows와 Linux 설치 파일은 v0.7.1에서 종료되었고 업데이트 없이 [Releases 페이지](https://github.com/ekorbia/ekorbia-desktop/releases)에 남아 있습니다.
+- 예. MIT 라이선스이며 소스 코드는 [GitHub](https://github.com/ekorbia/ekorbia-desktop)에 있습니다.
+- [README](https://github.com/ekorbia/ekorbia-desktop)에 따르면 모델을 내려받은 뒤에는 가능합니다. 네트워크 통신은 모델 다운로드와 직접 설정한 서버에서 발생하며, 설정 → 개인정보의 오프라인 잠금이 외부 연결을 거부합니다.
+- 폴더 감시는 유지되며 지정한 폴더의 새 파일을 요약합니다. 웹 페이지와 RSS 피드 감시는 v0.9.0에서 삭제되었습니다.
+- 이 리뷰에서는 창업자·팀·회사 페이지를 찾지 못했습니다. 라이선스의 저작권자는 "Ekorbia"이며 개인 이름은 없습니다.
+- Ekorbia의 마지막 업데이트는 언제입니까?
+- 최신 릴리스는 2026년 12월 5일의 v0.9.0입니다. 첫 릴리스 v0.1.0은 2026년 5월 24일입니다.
+- Apple Developer ID로 서명되지 않아 첫 실행 때 macOS가 경고합니다. [Releases 페이지](https://github.com/ekorbia/ekorbia-desktop/releases)에서 내려받아 SHA256 파일을 확인하고, 작은 프로젝트를 신뢰할지 판단하십시오. PromptQuorum은 코드를 감사하지 않았습니다.
+- Open WebUI에는 데스크톱 설치 파일이 있습니까? Ekorbia와 무엇이 다릅니까?
+- 있습니다. [Open WebUI Desktop](https://github.com/open-webui/desktop)은 .dmg, .exe, Linux 설치 파일로 Open WebUI 로컬 사본을 구성하며 설치에는 인터넷이 필요합니다. Ekorbia는 Mac 전용이며 자체 엔진을 갖습니다.
+- 공식 홈페이지: 기능, 크기와 필요 메모리가 있는 모델 카탈로그, 가격·개인정보·요구 사항 질문.
+- https://github.com/ekorbia/ekorbia-desktop#readme
+- 공식 설치 절차, 요구 사항, 서명 없는 앱 여는 법, 모델, 개인정보 설명.
+- https://github.com/ekorbia/ekorbia-desktop/blob/main/CHANGELOG.md
+- v0.1.0부터 v0.9.0까지 버전별 변경 사항.
+- 릴리스 태그, 날짜, 설치 파일, SHA256 파일.
+- https://github.com/open-webui/desktop
+- Open WebUI Desktop(GitHub)

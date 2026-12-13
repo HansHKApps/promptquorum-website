@@ -1,0 +1,484 @@
+
+## 2026-12-13 (vs origin/main)
+- ALLPOWERS is a portable-power and solar brand from China: its Japanese site places the head office in Guangzhou. Its R4000 power station is charged by solar panels and is not grid-tied, while the BS2500 PRO and BS5000 PRO are balcony storage systems that can feed a home grid. PromptQuorum has not te
+- **ALLPOWERS is a Chinese portable-power and solar brand headquartered in Guangzhou; the company\'s Chinese site dates the Guangzhou company to May 2010, and its international store uses the name HK ALLPOWERS TECH LIMITED.** Its range covers foldable solar panels, portable power stations such as the 
+- Country: ALLPOWERS is a Chinese brand with its head office in Guangzhou, according to the FAQ of its Japanese site; it also names bases in the US, Germany and Japan.
+- Founding: the company\'s Chinese site dates the Guangzhou company to May 2010; an older Made-in-China supplier listing gives October 2008 for Allpowers Industrial International and calls it a branch of Aoneng Group. ALLPOWERS\' own pages do not confirm the Aoneng link.
+- The flagship portable power station R4000 has 3,456Wh, 3,600W continuous AC, 6,000W peak and 2,000W maximum solar input; it was listed at $1,899.00 on 30 August 2026.
+- ALLPOWERS states that it sells in more than 30 countries and regions, and runs affiliate programmes through Awin, AvantLink and GoAffPro.
+- For balconies, ALLPOWERS offers the BS2500 PRO (2.6kWh) and BS5000 PRO (5.2kWh) storage systems with 2,400W output; the R4000 and other portable stations do not feed the home grid.
+- PromptQuorum found no published VDE-AR-N 4105 or UL 3700 certificate for any ALLPOWERS product, and has not tested the hardware.
+- Head office in Guangzhou, China; Guangzhou company dated May 2010 on its own Chinese site; bases in the US, Germany and Japan.
+- ALLPOWERS is run from Guangzhou, China. The company\'s Chinese site names Guangzhou Allpowers Energy Technology Co. (广州奥鹏能源科技有限公司), established in May 2010, plus ALLPOWERS units in the US, Japan and Germany. The international online store appears under the name HK ALLPOWERS TECH LIMITED, and a suppl
+- ALLPOWERS is a Chinese portable-power and solar brand with its head office in Guangzhou.
+- ALLPOWERS sells portable batteries, foldable solar panels and, for Europe, balcony storage systems that connect to the home grid.
+- Dates as given on the company\'s Chinese site; launch dates of individual power stations were not confirmed.
+- The company\'s Chinese site dates the Guangzhou company to May 2010, records a new solar product series in 2012, and lists units in the US and Japan in 2022 and in Germany in 2023. An older supplier listing gives October 2008 as the founding month of Allpowers Industrial International, so sources di
+- ALLPOWERS\' portable power stations range from compact units such as the S200 (154Wh) to the R4000, which offers 3,456Wh of LiFePO4 capacity, 3,600W continuous AC output (6,000W peak) and up to 2,000W of solar input, listed at $1,899.00 on 30 August 2026. The R4000 can be charged by ALLPOWERS\' fold
+- Balcony Storage: BS2500 PRO and BS5000 PRO
+- ALLPOWERS does sell balcony solar storage: the BS2500 PRO and BS5000 PRO combine a battery, solar chargers and an inverter in one housing and can feed power into the home grid. The figures below come from manufacturer data as reported by Best Batteries and Vantour; PromptQuorum has not tested either
+- BS2500 PRO: 2.6kWh LiFePO4, expandable to 7.8kWh by linking three units, 2,400W output, 800W microinverter, two MPPT inputs for up to 2,000W of panels, IP65, 38.8kg.
+- BS5000 PRO: 5.2kWh semi-solid LFP, expandable to 15.6kWh, 2,400W output, two MPPT inputs, IP65, 65kg.
+- Both are listed with a 5-year warranty and a backup switchover below 15ms. Best Batteries notes that the BS5000 PRO is a 230V EU model.
+- Grid-connected storage is subject to local rules (registration, feed-in limits such as 800VA in Germany). Check them and ask a qualified electrician. This is not legal or electrical advice.
+- Global Distribution and Local Rules
+- ALLPOWERS states sales in more than 30 countries and regions; US plug-in solar rules differ by state.
+- ALLPOWERS states that it sells in more than 30 countries and regions, mainly Western Europe, North America, East Asia, Eastern Europe and the Middle East. It runs affiliate programmes through Awin (US and Canada merchant #40342), AvantLink and GoAffPro. A portable power station that only feeds its o
+- ALLPOWERS sells panels, portable power stations and balcony storage; in-house cell and electronics production was not confirmed.
+- The balcony solar supply chain has three layers: panel makers, microinverter and battery makers, and kit resellers. ALLPOWERS sells finished products directly to consumers: foldable panels, portable power stations and, with the BS PRO series, storage with a built-in microinverter. Its Japanese site 
+- No published UL 3700 or VDE-AR-N 4105 certificate was found for any ALLPOWERS product.
+- PromptQuorum found no published UL 3700 or VDE-AR-N 4105 certificate for any ALLPOWERS product. This refers to the sources listed on this page. This matters less for portable power stations, which do not export power into the home grid, and matters directly for the BS2500 PRO and BS5000 PRO, which d
+- The brand belongs to a Guangzhou company: its Chinese site names Guangzhou Allpowers Energy Technology Co., and the international store uses HK ALLPOWERS TECH LIMITED. A supplier listing calls Allpowers Industrial International a branch of Aoneng Group, which ALLPOWERS\' own pages do not confirm.
+- The company\'s Chinese site dates the Guangzhou company to May 2010. An older Made-in-China listing gives October 2008 for Allpowers Industrial International, so sources differ.
+- Does ALLPOWERS sell a balcony solar system?
+- Yes. The BS2500 PRO (2.6kWh) and BS5000 PRO (5.2kWh) are balcony storage systems with a built-in inverter that can feed the home grid. The portable power stations, including the R4000, do not. PromptQuorum found no published VDE-AR-N 4105 certificate for the BS PRO systems.
+- What is ALLPOWERS\' flagship portable power station?
+- The R4000: 3,456Wh of LiFePO4 capacity, 3,600W continuous AC (6,000W peak) and up to 2,000W solar input, listed at $1,899.00 on 30 August 2026. It is not grid-tied, so it is not a like-for-like substitute for a balcony solar storage system.
+- PromptQuorum found no published UL 3700 or VDE-AR-N 4105 certificate for any ALLPOWERS product. Ask the manufacturer for the declaration of conformity before you connect a system to the grid.
+- Which country is ALLPOWERS from?
+- China. The FAQ of the ALLPOWERS Japanese site says the head office is in Guangzhou, with bases in the US, Germany and Japan. The Japanese company is ALLPOWERS株式会社 in Machida, Tokyo.
+- A Made-in-China supplier listing describes Allpowers Industrial International as a branch of Aoneng Group. Neither ALLPOWERS\' own pages nor any Aoneng Group statement that PromptQuorum saw confirms this.
+- How does ALLPOWERS compare with EcoFlow or Anker SOLIX?
+- EcoFlow and Anker SOLIX design their own balcony hardware and sell it directly. ALLPOWERS also sells directly, with panels, portable stations and the BS PRO storage systems; which cells and electronics it designs itself was not confirmed.
+- A portable station such as the R4000 can be charged by panels on a balcony and power devices through its sockets, but it does not feed the home grid. For grid feed-in, look at the BS PRO systems and check your local rules first.
+- What warranty does ALLPOWERS give?
+- The FAQ of the Japanese site states 24 months from purchase, while Best Batteries and Vantour list 5 years for the BS PRO storage systems. Terms differ by model and store, so check the terms for your purchase.
+- [EcoFlow](/balcony-solar/ecoflow-balcony-solar) — balcony solar company profile with its STREAM line
+- [Anker SOLIX](/balcony-solar/anker-solix-balcony-solar) — balcony solar company profile
+- [APsystems](/balcony-solar/apsystems-microinverter-balcony-solar) — microinverter maker behind the EZ1
+- [ALLPOWERS Japan: FAQ](https://allpowers.jp/pages/faq)
+- [ALLPOWERS Chinese company page](https://allpowers.com/cn/ALLPOWERS/index.aspx)
+- [ALLPOWERS online store: About us](https://iallpowers.com/pages/about-us)
+- [Made-in-China: Allpowers Industrial International listing](https://allpowers.en.made-in-china.com/)
+- [Best Batteries: BS2500 PRO data](https://en.best-batteries.com/solar/allpowers-bs2500/)
+- [Vantour: BS2500 PRO and BS5000 PRO](https://www.vantour.net/allpowers-bs2500-bs5000-review/)
+- [IFA Berlin exhibitor entry: ALLPOWERS](https://www.ifa-berlin.com/exhibitors/allpowers)
+- ALLPOWERS ist eine Marke für tragbare Stromversorgung und Solartechnik aus China: Die japanische Website nennt Guangzhou als Hauptsitz. Die Powerstation R4000 wird über Solarpanels geladen und ist nicht netzgekoppelt, während BS2500 PRO und BS5000 PRO Balkonspeicher sind, die ins Hausnetz einspeisen
+- **ALLPOWERS ist eine chinesische Marke für tragbare Stromversorgung und Solartechnik mit Hauptsitz in Guangzhou; die chinesische Firmenseite datiert die Gesellschaft in Guangzhou auf Mai 2010, der internationale Shop verwendet den Namen HK ALLPOWERS TECH LIMITED.** Das Sortiment umfasst faltbare Sol
+- Herkunft: ALLPOWERS ist laut FAQ der japanischen Website eine chinesische Marke mit Hauptsitz in Guangzhou; dort werden auch Standorte in den USA, Deutschland und Japan genannt.
+- Gründung: Die chinesische Firmenseite datiert die Gesellschaft in Guangzhou auf Mai 2010; ein älterer Lieferanteneintrag bei Made-in-China nennt für Allpowers Industrial International Oktober 2008 und bezeichnet die Firma als Zweig der Aoneng Group. Eigene Seiten von ALLPOWERS bestätigen die Aoneng-
+- Die tragbare Powerstation R4000 bietet 3.456 Wh, 3.600 W Dauerleistung AC, 6.000 W Spitze und maximal 2.000 W Solareingang; sie war am 30. August 2026 für 1.899,00 $ gelistet.
+- ALLPOWERS gibt an, in mehr als 30 Ländern und Regionen zu verkaufen, und betreibt Partnerprogramme über Awin, AvantLink und GoAffPro.
+- Für Balkone bietet ALLPOWERS die Speicher BS2500 PRO (2,6 kWh) und BS5000 PRO (5,2 kWh) mit 2.400 W Ausgangsleistung an; die R4000 und andere tragbare Stationen speisen nicht ins Hausnetz ein.
+- PromptQuorum hat für kein ALLPOWERS-Produkt ein veröffentlichtes Zertifikat nach VDE-AR-N 4105 oder UL 3700 gefunden und die Geräte nicht getestet.
+- Hauptsitz in Guangzhou, China; Gesellschaft in Guangzhou laut eigener chinesischer Seite seit Mai 2010; Standorte in den USA, Deutschland und Japan.
+- ALLPOWERS wird von Guangzhou in China aus geführt. Die chinesische Firmenseite nennt die Guangzhou Allpowers Energy Technology Co. (广州奥鹏能源科技有限公司), gegründet im Mai 2010, sowie ALLPOWERS-Gesellschaften in den USA, Japan und Deutschland. Der internationale Onlineshop tritt unter dem Namen HK ALLPOWERS
+- ALLPOWERS ist eine chinesische Marke für tragbare Stromversorgung und Solartechnik mit Hauptsitz in Guangzhou.
+- ALLPOWERS verkauft tragbare Akkus, faltbare Solarpanels und für Europa Balkonspeicher mit Anschluss an das Hausnetz.
+- Daten laut chinesischer Firmenseite; Starttermine einzelner Powerstationen wurden nicht bestätigt.
+- Die chinesische Firmenseite datiert die Gesellschaft in Guangzhou auf Mai 2010, verzeichnet 2012 eine neue Solar-Produktreihe und führt Gesellschaften in den USA und Japan 2022 sowie in Deutschland 2023 auf. Ein älterer Lieferanteneintrag nennt Oktober 2008 als Gründungsmonat von Allpowers Industria
+- Die tragbaren Powerstationen von ALLPOWERS reichen von kompakten Geräten wie der S200 (154 Wh) bis zur R4000 mit 3.456 Wh LiFePO4-Kapazität, 3.600 W Dauerleistung AC (6.000 W Spitze) und bis zu 2.000 W Solareingang, gelistet für 1.899,00 $ am 30. August 2026. Die R4000 lässt sich mit den faltbaren P
+- Balkonspeicher: BS2500 PRO und BS5000 PRO
+- ALLPOWERS verkauft durchaus Balkonspeicher: BS2500 PRO und BS5000 PRO vereinen Batterie, Solarladeregler und Wechselrichter in einem Gehäuse und können Strom ins Hausnetz einspeisen. Die folgenden Werte sind Herstellerangaben, wiedergegeben von Best Batteries und Vantour; PromptQuorum hat keines der
+- BS2500 PRO: 2,6 kWh LiFePO4, durch Koppeln von drei Einheiten auf 7,8 kWh erweiterbar, 2.400 W Ausgangsleistung, 800-W-Mikrowechselrichter, zwei MPPT-Eingänge für bis zu 2.000 W Panelleistung, IP65, 38,8 kg.
+- BS5000 PRO: 5,2 kWh Semi-Solid-LFP, erweiterbar auf 15,6 kWh, 2.400 W Ausgangsleistung, zwei MPPT-Eingänge, IP65, 65 kg.
+- Für beide werden 5 Jahre Garantie und eine Notstrom-Umschaltzeit unter 15 ms angegeben. Laut Best Batteries ist die BS5000 PRO ein 230-V-Modell für die EU.
+- Netzgekoppelte Speicher unterliegen örtlichen Vorschriften (Registrierung, Einspeisegrenzen wie 800 VA in Deutschland). Prüfen Sie diese und ziehen Sie eine Elektrofachkraft hinzu. Keine Rechts- oder Elektroberatung.
+- Globaler Vertrieb und örtliche Regeln
+- ALLPOWERS gibt Verkäufe in mehr als 30 Ländern und Regionen an; die US-Regeln für Steckersolar unterscheiden sich je nach Bundesstaat.
+- ALLPOWERS gibt an, in mehr als 30 Ländern und Regionen zu verkaufen, vor allem in Westeuropa, Nordamerika, Ostasien, Osteuropa und im Nahen Osten. Partnerprogramme laufen über Awin (Händlerkonto für USA und Kanada Nr. 40342), AvantLink und GoAffPro. Eine tragbare Powerstation, die nur die eigenen St
+- ALLPOWERS verkauft Panels, tragbare Powerstationen und Balkonspeicher; eine eigene Zell- und Elektronikfertigung wurde nicht bestätigt.
+- Die Lieferkette für Balkonkraftwerke hat drei Ebenen: Panelhersteller, Hersteller von Mikrowechselrichtern und Batterien sowie Kit-Wiederverkäufer. ALLPOWERS verkauft fertige Produkte direkt an Verbraucher: faltbare Panels, tragbare Powerstationen und mit der BS-PRO-Reihe Speicher mit eingebautem Mi
+- Für kein ALLPOWERS-Produkt wurde ein veröffentlichtes Zertifikat nach UL 3700 oder VDE-AR-N 4105 gefunden.
+- PromptQuorum hat für kein ALLPOWERS-Produkt ein veröffentlichtes Zertifikat nach UL 3700 oder VDE-AR-N 4105 gefunden. Das bezieht sich auf die auf dieser Seite genannten Quellen. Bei tragbaren Powerstationen, die nicht ins Hausnetz einspeisen, ist das weniger wichtig; bei BS2500 PRO und BS5000 PRO, 
+- Die Marke gehört zu einem Unternehmen in Guangzhou: Die chinesische Firmenseite nennt die Guangzhou Allpowers Energy Technology Co., der internationale Shop verwendet HK ALLPOWERS TECH LIMITED. Ein Lieferanteneintrag bezeichnet Allpowers Industrial International als Zweig der Aoneng Group; eigene Se
+- Die chinesische Firmenseite datiert die Gesellschaft in Guangzhou auf Mai 2010. Ein älterer Eintrag bei Made-in-China nennt für Allpowers Industrial International Oktober 2008, die Quellen weichen also ab.
+- Verkauft ALLPOWERS ein Balkonkraftwerk-System?
+- Ja. BS2500 PRO (2,6 kWh) und BS5000 PRO (5,2 kWh) sind Balkonspeicher mit eingebautem Wechselrichter, die ins Hausnetz einspeisen können. Die tragbaren Powerstationen einschließlich der R4000 tun das nicht. Ein veröffentlichtes VDE-AR-N-4105-Zertifikat für die BS-PRO-Systeme hat PromptQuorum nicht g
+- Was ist die wichtigste tragbare Powerstation von ALLPOWERS?
+- Die R4000: 3.456 Wh LiFePO4-Kapazität, 3.600 W Dauerleistung AC (6.000 W Spitze) und bis zu 2.000 W Solareingang, gelistet für 1.899,00 $ am 30. August 2026. Sie ist nicht netzgekoppelt und damit kein gleichwertiger Ersatz für einen Balkonspeicher.
+- Ist ALLPOWERS-Hardware nach UL 3700 zertifiziert?
+- PromptQuorum hat für kein ALLPOWERS-Produkt ein veröffentlichtes Zertifikat nach UL 3700 oder VDE-AR-N 4105 gefunden. Fordern Sie die Konformitätserklärung beim Hersteller an, bevor Sie ein System ans Netz anschließen.
+- Aus welchem Land kommt ALLPOWERS?
+- Aus China. Laut FAQ der japanischen ALLPOWERS-Website liegt der Hauptsitz in Guangzhou, mit Standorten in den USA, Deutschland und Japan. Die japanische Gesellschaft ist die ALLPOWERS株式会社 in Machida, Tokio.
+- Ein Lieferanteneintrag bei Made-in-China bezeichnet Allpowers Industrial International als Zweig der Aoneng Group. Weder eigene Seiten von ALLPOWERS noch eine von PromptQuorum gesichtete Erklärung der Aoneng Group bestätigen das.
+- Wie unterscheidet sich ALLPOWERS von EcoFlow oder Anker SOLIX?
+- EcoFlow und Anker SOLIX entwickeln eigene Balkon-Hardware und verkaufen sie direkt. ALLPOWERS verkauft ebenfalls direkt: Panels, tragbare Stationen und die BS-PRO-Speicher. Welche Zellen und Elektronik das Unternehmen selbst entwickelt, wurde nicht bestätigt.
+- Eine tragbare Station wie die R4000 lässt sich über Panels auf dem Balkon laden und versorgt Geräte über ihre Steckdosen, speist aber nicht ins Hausnetz ein. Für die Einspeisung kommen die BS-PRO-Systeme in Frage; prüfen Sie vorher die örtlichen Regeln.
+- Welche Garantie gibt ALLPOWERS?
+- Die FAQ der japanischen Website nennt 24 Monate ab Kauf, Best Batteries und Vantour führen für die BS-PRO-Speicher 5 Jahre auf. Die Bedingungen unterscheiden sich je nach Modell und Shop; prüfen Sie die Bedingungen für Ihren Kauf.
+- [EcoFlow](/de/balcony-solar/ecoflow-balcony-solar) — Balkonkraftwerk-Firmenprofil mit der STREAM-Serie
+- [Anker SOLIX](/de/balcony-solar/anker-solix-balcony-solar) — Balkonkraftwerk-Firmenprofil
+- [APsystems](/de/balcony-solar/apsystems-microinverter-balcony-solar) — Mikrowechselrichter-Hersteller des EZ1
+- [ALLPOWERS Japan: FAQ](https://allpowers.jp/pages/faq)
+- [Chinesische Firmenseite von ALLPOWERS](https://allpowers.com/cn/ALLPOWERS/index.aspx)
+- [ALLPOWERS-Onlineshop: Über uns](https://iallpowers.com/pages/about-us)
+- [Made-in-China: Eintrag Allpowers Industrial International](https://allpowers.en.made-in-china.com/)
+- [Best Batteries: Daten zur BS2500 PRO](https://en.best-batteries.com/solar/allpowers-bs2500/)
+- [Vantour: BS2500 PRO und BS5000 PRO](https://www.vantour.net/allpowers-bs2500-bs5000-review/)
+- [IFA-Berlin-Ausstellereintrag: ALLPOWERS](https://www.ifa-berlin.com/exhibitors/allpowers)
+- ALLPOWERS est une marque chinoise d\'énergie portable et de solaire : son site japonais situe le siège à Guangzhou. La station R4000 se recharge par panneaux solaires sans être raccordée au réseau, tandis que les BS2500 PRO et BS5000 PRO sont des batteries de balcon capables d\'injecter dans le rése
+- **ALLPOWERS est une marque chinoise d\'énergie portable et de solaire dont le siège est à Guangzhou ; le site chinois de l\'entreprise date la société de Guangzhou de mai 2010 et la boutique internationale utilise le nom HK ALLPOWERS TECH LIMITED.** La gamme comprend des panneaux pliables, des stati
+- Pays : ALLPOWERS est une marque chinoise dont le siège est à Guangzhou selon la FAQ de son site japonais, qui cite aussi des implantations aux États-Unis, en Allemagne et au Japon.
+- Création : le site chinois date la société de Guangzhou de mai 2010 ; une ancienne fiche fournisseur sur Made-in-China donne octobre 2008 pour Allpowers Industrial International et la présente comme une branche d\'Aoneng Group. Les pages d\'ALLPOWERS ne confirment pas ce lien.
+- La station portable R4000 offre 3 456 Wh, 3 600 W en continu, 6 000 W en pointe et 2 000 W d\'entrée solaire au maximum ; elle était affichée à 1 899,00 $ le 30 août 2026.
+- ALLPOWERS indique vendre dans plus de 30 pays et régions et propose des programmes d\'affiliation via Awin, AvantLink et GoAffPro.
+- Pour les balcons, ALLPOWERS propose les batteries BS2500 PRO (2,6 kWh) et BS5000 PRO (5,2 kWh) avec 2 400 W de sortie ; la R4000 et les autres stations portables n\'injectent pas dans le réseau domestique.
+- PromptQuorum n\'a trouvé aucun certificat VDE-AR-N 4105 ou UL 3700 publié pour un produit ALLPOWERS et n\'a pas testé le matériel.
+- Siège à Guangzhou, en Chine ; société de Guangzhou datée de mai 2010 sur son site chinois ; implantations aux États-Unis, en Allemagne et au Japon.
+- ALLPOWERS est dirigée depuis Guangzhou, en Chine. Le site chinois de l\'entreprise cite Guangzhou Allpowers Energy Technology Co. (广州奥鹏能源科技有限公司), créée en mai 2010, ainsi que des entités ALLPOWERS aux États-Unis, au Japon et en Allemagne. La boutique en ligne internationale porte le nom HK ALLPOWERS
+- ALLPOWERS est une marque chinoise d\'énergie portable et de solaire dont le siège est à Guangzhou.
+- ALLPOWERS vend des batteries portables, des panneaux pliables et, pour l\'Europe, des batteries de balcon reliées au réseau domestique.
+- Dates indiquées sur le site chinois ; les dates de lancement des stations n\'ont pas été confirmées.
+- Le site chinois date la société de Guangzhou de mai 2010, mentionne une nouvelle série de produits solaires en 2012 et des entités aux États-Unis et au Japon en 2022, puis en Allemagne en 2023. Une ancienne fiche fournisseur donne octobre 2008 pour la création d\'Allpowers Industrial International :
+- Les stations portables d\'ALLPOWERS vont de modèles compacts comme la S200 (154 Wh) à la R4000 : 3 456 Wh en LiFePO4, 3 600 W en continu (6 000 W en pointe) et jusqu\'à 2 000 W d\'entrée solaire, affichée à 1 899,00 $ le 30 août 2026. La R4000 se recharge avec les panneaux pliables d\'ALLPOWERS et a
+- Batteries de balcon : BS2500 PRO et BS5000 PRO
+- ALLPOWERS vend bien du stockage solaire de balcon : les BS2500 PRO et BS5000 PRO réunissent batterie, chargeurs solaires et onduleur dans un seul boîtier et peuvent injecter dans le réseau domestique. Les chiffres ci-dessous sont des données fabricant rapportées par Best Batteries et Vantour ; Promp
+- BS2500 PRO : 2,6 kWh LiFePO4, extensible à 7,8 kWh en reliant trois unités, 2 400 W de sortie, micro-onduleur de 800 W, deux entrées MPPT jusqu\'à 2 000 W de panneaux, IP65, 38,8 kg.
+- BS5000 PRO : 5,2 kWh LFP semi-solide, extensible à 15,6 kWh, 2 400 W de sortie, deux entrées MPPT, IP65, 65 kg.
+- Les deux sont annoncés avec une garantie de 5 ans et un basculement de secours en moins de 15 ms. Best Batteries précise que la BS5000 PRO est un modèle UE 230 V.
+- Le stockage raccordé au réseau est soumis à des règles locales (déclaration, limites d\'injection, par exemple 800 VA en Allemagne). Vérifiez-les et consultez un électricien qualifié. Ceci n\'est pas un conseil juridique ni électrique.
+- Distribution mondiale et règles locales
+- ALLPOWERS indique vendre dans plus de 30 pays et régions ; aux États-Unis, les règles du solaire enfichable varient selon l\'État.
+- ALLPOWERS indique vendre dans plus de 30 pays et régions, surtout en Europe de l\'Ouest, en Amérique du Nord, en Asie de l\'Est, en Europe de l\'Est et au Moyen-Orient. Ses programmes d\'affiliation passent par Awin (marchand États-Unis et Canada n° 40342), AvantLink et GoAffPro. Une station portabl
+- ALLPOWERS vend des panneaux, des stations portables et des batteries de balcon ; une fabrication interne des cellules et de l\'électronique n\'a pas été confirmée.
+- La filière du solaire de balcon compte trois niveaux : fabricants de panneaux, fabricants de micro-onduleurs et de batteries, et revendeurs de kits. ALLPOWERS vend des produits finis directement aux particuliers : panneaux pliables, stations portables et, avec la série BS PRO, des batteries à micro-
+- Aucun certificat UL 3700 ou VDE-AR-N 4105 publié n\'a été trouvé pour un produit ALLPOWERS.
+- PromptQuorum n\'a trouvé aucun certificat UL 3700 ou VDE-AR-N 4105 publié pour un produit ALLPOWERS. Cela vaut pour les sources citées sur cette page. C\'est moins important pour les stations portables, qui n\'injectent pas dans le réseau, et directement pertinent pour les BS2500 PRO et BS5000 PRO, 
+- À qui appartient ALLPOWERS ?
+- La marque appartient à une société de Guangzhou : le site chinois cite Guangzhou Allpowers Energy Technology Co. et la boutique internationale utilise HK ALLPOWERS TECH LIMITED. Une fiche fournisseur présente Allpowers Industrial International comme une branche d\'Aoneng Group, ce que les pages d\'A
+- Quand ALLPOWERS a-t-elle été créée ?
+- Le site chinois date la société de Guangzhou de mai 2010. Une ancienne fiche sur Made-in-China donne octobre 2008 pour Allpowers Industrial International : les sources divergent.
+- ALLPOWERS vend-elle un système solaire de balcon ?
+- Oui. Les BS2500 PRO (2,6 kWh) et BS5000 PRO (5,2 kWh) sont des batteries de balcon à onduleur intégré pouvant injecter dans le réseau domestique. Les stations portables, dont la R4000, ne le font pas. PromptQuorum n\'a trouvé aucun certificat VDE-AR-N 4105 publié pour les systèmes BS PRO.
+- Quelle est la station portable phare d\'ALLPOWERS ?
+- La R4000 : 3 456 Wh en LiFePO4, 3 600 W en continu (6 000 W en pointe) et jusqu\'à 2 000 W d\'entrée solaire, affichée à 1 899,00 $ le 30 août 2026. N\'étant pas raccordée au réseau, elle ne remplace pas à l\'identique une batterie de balcon.
+- Le matériel ALLPOWERS est-il certifié UL 3700 ?
+- PromptQuorum n\'a trouvé aucun certificat UL 3700 ou VDE-AR-N 4105 publié pour un produit ALLPOWERS. Demandez la déclaration de conformité au fabricant avant de raccorder un système au réseau.
+- De quel pays vient ALLPOWERS ?
+- De Chine. La FAQ du site japonais d\'ALLPOWERS situe le siège à Guangzhou, avec des implantations aux États-Unis, en Allemagne et au Japon. La société japonaise est ALLPOWERS株式会社, à Machida (Tokyo).
+- Une fiche fournisseur sur Made-in-China présente Allpowers Industrial International comme une branche d\'Aoneng Group. Ni les pages d\'ALLPOWERS ni une déclaration d\'Aoneng Group consultée par PromptQuorum ne le confirment.
+- Comment ALLPOWERS se compare-t-elle à EcoFlow ou Anker SOLIX ?
+- EcoFlow et Anker SOLIX conçoivent leur propre matériel de balcon et le vendent en direct. ALLPOWERS vend aussi en direct : panneaux, stations portables et batteries BS PRO. Les cellules et l\'électronique qu\'elle conçoit elle-même n\'ont pas été confirmées.
+- Une station ALLPOWERS peut-elle servir pour le solaire de balcon ?
+- Une station portable comme la R4000 peut être rechargée par des panneaux sur un balcon et alimenter des appareils par ses prises, mais elle n\'injecte pas dans le réseau. Pour l\'injection, regardez les systèmes BS PRO et vérifiez d\'abord les règles locales.
+- Quelle garantie propose ALLPOWERS ?
+- La FAQ du site japonais indique 24 mois à compter de l\'achat, tandis que Best Batteries et Vantour annoncent 5 ans pour les batteries BS PRO. Les conditions varient selon le modèle et la boutique : vérifiez celles de votre achat.
+- [EcoFlow](/fr/balcony-solar/ecoflow-balcony-solar) — profil d\'entreprise avec la gamme STREAM
+- [Anker SOLIX](/fr/balcony-solar/anker-solix-balcony-solar) — profil d\'entreprise du solaire de balcon
+- [APsystems](/fr/balcony-solar/apsystems-microinverter-balcony-solar) — fabricant du micro-onduleur EZ1
+- [ALLPOWERS Japon : FAQ](https://allpowers.jp/pages/faq)
+- [Page chinoise de l\'entreprise ALLPOWERS](https://allpowers.com/cn/ALLPOWERS/index.aspx)
+- [Boutique ALLPOWERS : À propos](https://iallpowers.com/pages/about-us)
+- [Made-in-China : fiche Allpowers Industrial International](https://allpowers.en.made-in-china.com/)
+- [Best Batteries : données de la BS2500 PRO](https://en.best-batteries.com/solar/allpowers-bs2500/)
+- [Vantour : BS2500 PRO et BS5000 PRO](https://www.vantour.net/allpowers-bs2500-bs5000-review/)
+- [Fiche exposant IFA Berlin : ALLPOWERS](https://www.ifa-berlin.com/exhibitors/allpowers)
+- ALLPOWERSは中国のポータブル電源・ソーラーブランドで、日本公式サイトは本社所在地を広州としています。ポータブル電源R4000はソーラーパネルで充電する製品で系統連系はしませんが、BS2500 PROとBS5000 PROは家庭の電力系統へ給電できるベランダ向け蓄電システムです。PromptQuorumはいずれの製品もテストしていません。
+- **ALLPOWERSは中国・広州に本社を置くポータブル電源・ソーラーブランドです。中国語の会社サイトは広州の会社の設立を2010年5月としており、海外向けストアではHK ALLPOWERS TECH LIMITEDの名称が使われています。** 折りたたみ式ソーラーパネル、R4000などのポータブル電源（3,456Wh、定格AC出力3,600W、瞬間最大6,000W、ソーラー入力2,000W、2026年8月30日の掲載価格$1,899.00）、系統連系型のベランダ向け蓄電システムBS2500 PRO／BS5000 PROを扱っています。PromptQuorumは、ALLPOWERS製品について
+- どこの国：日本公式サイトのFAQによると、ALLPOWERSは本社を中国の広州に置くブランドで、アメリカ、ドイツ、日本にも拠点があります。
+- 設立：中国語の会社サイトは広州の会社の設立を2010年5月としています。Made-in-Chinaの古いサプライヤー掲載情報はAllpowers Industrial Internationalを2008年10月設立、Aoneng Groupの支社と記載していますが、ALLPOWERS自身のページではこの関係は確認できません。
+- ポータブル電源R4000は3,456Wh、定格AC出力3,600W、瞬間最大6,000W、ソーラー入力最大2,000Wで、2026年8月30日の掲載価格は$1,899.00でした。
+- ALLPOWERSは30以上の国と地域で販売しているとし、Awin、AvantLink、GoAffProのアフィリエイトプログラムを運営しています。
+- ベランダ向けには出力2,400Wの蓄電システムBS2500 PRO（2.6kWh）とBS5000 PRO（5.2kWh）があります。R4000などのポータブル電源は家庭の系統へ給電しません。
+- PromptQuorumはALLPOWERS製品のVDE-AR-N 4105またはUL 3700の公開認証書を確認できておらず、実機テストもしていません。
+- 本社は中国・広州。中国語の会社サイトでは広州の会社の設立は2010年5月。米国、ドイツ、日本に拠点。
+- ALLPOWERSは中国の広州を本拠としています。中国語の会社サイトには、2010年5月設立の広州奥鹏能源科技有限公司と、米国、日本、ドイツのALLPOWERS法人が記載されています。海外向けオンラインストアはHK ALLPOWERS TECH LIMITED、サプライヤー掲載情報はAllpowers Industrial International Limitedの名称を使っています。製品はモバイルバッテリーや折りたたみパネルから、ポータブル電源、ベランダ向け蓄電システムまで揃っています。
+- ALLPOWERSは中国・広州に本社を置くポータブル電源・ソーラーブランドです。
+- ALLPOWERSはポータブル電源と折りたたみソーラーパネルを販売し、欧州向けには家庭の系統につなぐベランダ向け蓄電システムも扱っています。
+- 中国語の会社サイトに基づく年表。各ポータブル電源の発売日は確認できていません。
+- 中国語の会社サイトは、広州の会社の設立を2010年5月とし、2012年に新しいソーラー製品シリーズ、2022年に米国と日本の法人、2023年にドイツの法人を記載しています。古いサプライヤー掲載情報はAllpowers Industrial Internationalの設立を2008年10月としており、情報源によって異なります。ベランダ向け蓄電システムBS2500 PROは2026年に発表されました。各世代のポータブル電源の発売日は確認できていません。
+- ALLPOWERSのポータブル電源は、S200（154Wh）などの小型機からR4000まであります。R4000はLiFePO4容量3,456Wh、定格AC出力3,600W（瞬間最大6,000W）、ソーラー入力最大2,000Wで、2026年8月30日の掲載価格は$1,899.00でした。ALLPOWERSの折りたたみパネルで充電し、本体のコンセントから機器に給電します。系統連系製品ではないため、ソーラー電力を家庭の分電盤へ送ることはできません。その用途には下記のBS PROシステムがあります。
+- ベランダ向け蓄電システム：BS2500 PROとBS5000 PRO
+- ALLPOWERSはベランダソーラー向けの蓄電システムも販売しています。BS2500 PROとBS5000 PROは蓄電池、ソーラー充電器、インバーターを一体化し、家庭の系統へ給電できます。以下の数値はBest BatteriesとVantourが伝えるメーカー公表値で、PromptQuorumはどちらもテストしていません。
+- BS2500 PRO：LiFePO4 2.6kWh、3台連結で7.8kWhまで拡張、出力2,400W、800Wマイクロインバーター、MPPT入力2系統（パネル最大2,000W）、IP65、38.8kg。
+- BS5000 PRO：半固体LFP 5.2kWh、15.6kWhまで拡張、出力2,400W、MPPT入力2系統、IP65、65kg。
+- 両機とも5年保証、バックアップ切替15ms未満とされています。Best Batteriesによると、BS5000 PROはEU向けの230Vモデルです。
+- 系統連系する蓄電システムは地域の規則（届出、ドイツの800VAのような出力上限など）の対象です。規則を確認し、有資格の電気工事士に相談してください。本記事は法律や電気工事の助言ではありません。
+- ALLPOWERSは30以上の国と地域で販売しているとしています。米国のプラグインソーラーの規則は州ごとに異なります。
+- ALLPOWERSは30以上の国と地域で販売しているとし、主な市場は西欧、北米、東アジア、東欧、中東です。アフィリエイトプログラムはAwin（米国・カナダのマーチャント番号40342）、AvantLink、GoAffProを利用しています。本体のコンセントだけに給電するポータブル電源は系統連系機器ではありませんが、家庭の系統へ給電する蓄電システムは地域のプラグインソーラー規則の対象で、米国では州ごとに異なります。接続する前にお住まいの地域の規則を確認してください。
+- ALLPOWERSはパネル、ポータブル電源、ベランダ向け蓄電システムを販売。セルや電子回路の自社製造は確認できていません。
+- ベランダソーラーのサプライチェーンは、パネルメーカー、マイクロインバーター・蓄電池メーカー、キット再販業者の3層です。ALLPOWERSは折りたたみパネル、ポータブル電源、そしてBS PROシリーズのマイクロインバーター内蔵蓄電システムといった完成品を消費者に直接販売しています。日本公式サイトは、10年以上自社工場で生産していると説明しています。どのバッテリーセルや制御回路を自社設計しているかは、PromptQuorumでは確認できていません。
+- ALLPOWERS製品のUL 3700またはVDE-AR-N 4105の公開認証書は確認できませんでした。
+- PromptQuorumは、ALLPOWERS製品についてUL 3700またはVDE-AR-N 4105の公開された認証書を確認できていません。これは本ページに掲載した出典の範囲での確認です。系統へ給電しないポータブル電源では影響は小さいものの、給電するBS2500 PROとBS5000 PROでは直接関係します。Best BatteriesとVantourは両システムの保護等級をIP65としていますが、これは防塵・防水性能を示すもので、系統接続の認可ではありません。系統連系モデルを購入する前に、ALLPOWERSへ適合宣言書を請求してください。
+- 広州の会社です。中国語の会社サイトは広州奥鹏能源科技有限公司を、海外向けストアはHK ALLPOWERS TECH LIMITEDを名称としています。サプライヤー掲載情報はAllpowers Industrial InternationalをAoneng Groupの支社と記載していますが、ALLPOWERS自身のページでは確認できません。
+- 中国語の会社サイトは広州の会社の設立を2010年5月としています。Made-in-Chinaの古い掲載情報はAllpowers Industrial Internationalを2008年10月設立としており、情報源によって異なります。
+- ALLPOWERSはベランダソーラー向けシステムを販売していますか？
+- はい。BS2500 PRO（2.6kWh）とBS5000 PRO（5.2kWh）はインバーター内蔵のベランダ向け蓄電システムで、家庭の系統へ給電できます。R4000などのポータブル電源は給電できません。BS PROのVDE-AR-N 4105の公開認証書は確認できていません。
+- ALLPOWERSの主力ポータブル電源は何ですか？
+- R4000です。LiFePO4容量3,456Wh、定格AC出力3,600W（瞬間最大6,000W）、ソーラー入力最大2,000Wで、2026年8月30日の掲載価格は$1,899.00でした。系統連系しないため、ベランダ向け蓄電システムの代わりにはなりません。
+- ALLPOWERSの製品はUL 3700認証を取得していますか？
+- PromptQuorumは、ALLPOWERS製品のUL 3700またはVDE-AR-N 4105の公開認証書を確認できていません。系統につなぐ前に、メーカーへ適合宣言書を請求してください。
+- 中国です。ALLPOWERSの日本公式サイトのFAQは本社を中国の広州とし、アメリカ、ドイツ、日本にも拠点があるとしています。日本法人は東京都町田市のALLPOWERS株式会社です。
+- Made-in-Chinaのサプライヤー掲載情報は、Allpowers Industrial InternationalをAoneng Groupの支社と記載しています。ALLPOWERS自身のページにも、PromptQuorumが確認した範囲のAoneng Groupの発表にも、これを裏付ける記載はありません。
+- ALLPOWERSはEcoFlowやAnker SOLIXとどう違いますか？
+- EcoFlowとAnker SOLIXはベランダ向け機器を自社設計して直販しています。ALLPOWERSもパネル、ポータブル電源、BS PRO蓄電システムを直販しています。どのセルや回路を自社設計しているかは確認できていません。
+- ALLPOWERSのポータブル電源はベランダソーラーに使えますか？
+- R4000などはベランダのパネルで充電し、本体のコンセントから機器に給電できますが、家庭の系統へは給電しません。系統へ給電するならBS PROシステムが候補で、先に地域の規則を確認してください。
+- 日本公式サイトのFAQは購入日から24か月としています。一方、Best BatteriesとVantourはBS PRO蓄電システムを5年保証としています。条件は機種や購入先で異なるため、購入時の保証条件を確認してください。
+- [EcoFlow](/ja/balcony-solar/ecoflow-balcony-solar) — STREAMシリーズを持つベランダソーラー企業プロフィール
+- [Anker SOLIX](/ja/balcony-solar/anker-solix-balcony-solar) — ベランダソーラー企業プロフィール
+- [APsystems](/ja/balcony-solar/apsystems-microinverter-balcony-solar) — EZ1を手がけるマイクロインバーターメーカー
+- [ALLPOWERS日本公式サイト：よくある質問](https://allpowers.jp/pages/faq)
+- [ALLPOWERSの中国語会社ページ](https://allpowers.com/cn/ALLPOWERS/index.aspx)
+- [ALLPOWERSオンラインストア：会社紹介](https://iallpowers.com/pages/about-us)
+- [Made-in-China：Allpowers Industrial Internationalの掲載情報](https://allpowers.en.made-in-china.com/)
+- [Best Batteries：BS2500 PROのデータ](https://en.best-batteries.com/solar/allpowers-bs2500/)
+- [Vantour：BS2500 PROとBS5000 PRO](https://www.vantour.net/allpowers-bs2500-bs5000-review/)
+- [IFA Berlin出展者情報：ALLPOWERS](https://www.ifa-berlin.com/exhibitors/allpowers)
+- ALLPOWERS是来自中国的便携电源与太阳能品牌，其日本官网称总部位于广州。R4000电源站通过太阳能板充电，不并网；BS2500 PRO和BS5000 PRO则是可向家庭电网送电的阳台储能系统。PromptQuorum未测试过其中任何产品。
+- **ALLPOWERS是总部位于广州的中国便携电源与太阳能品牌；公司中文网站称广州公司成立于2010年5月，国际网店使用HK ALLPOWERS TECH LIMITED这一名称。** 产品包括折叠太阳能板、R4000等便携电源站（3,456Wh，持续交流输出3,600W，峰值6,000W，太阳能输入2,000W，2026年8月30日标价$1,899.00），以及并网阳台储能系统BS2500 PRO和BS5000 PRO。PromptQuorum未找到任何ALLPOWERS产品公开发布的VDE-AR-N 4105或UL 3700认证证书。
+- 国别：据日本官网的常见问题，ALLPOWERS是总部位于中国广州的品牌，在美国、德国和日本也设有据点。
+- 成立时间：公司中文网站称广州公司成立于2010年5月；Made-in-China上一条较早的供应商信息称Allpowers Industrial International成立于2008年10月，并称其为Aoneng Group的分支。ALLPOWERS自身页面未证实与Aoneng的关系。
+- 便携电源站R4000容量3,456Wh，持续交流输出3,600W，峰值6,000W，太阳能输入最高2,000W；2026年8月30日标价$1,899.00。
+- ALLPOWERS称产品销往30多个国家和地区，并通过Awin、AvantLink和GoAffPro运营联盟计划。
+- 阳台场景有BS2500 PRO（2.6kWh）和BS5000 PRO（5.2kWh）储能系统，输出2,400W；R4000等便携电源站不向家庭电网送电。
+- PromptQuorum未找到任何ALLPOWERS产品公开发布的VDE-AR-N 4105或UL 3700证书，也未做实机测试。
+- 总部位于中国广州；公司中文网站称广州公司成立于2010年5月；在美国、德国和日本设有据点。
+- ALLPOWERS以中国广州为总部。公司中文网站列出2010年5月成立的广州奥鹏能源科技有限公司，以及美国、日本和德国的ALLPOWERS公司。国际网店以HK ALLPOWERS TECH LIMITED名义运营，供应商信息则使用Allpowers Industrial International Limited。产品从充电宝、折叠太阳能板到便携电源站和阳台储能系统。
+- ALLPOWERS是总部位于广州的中国便携电源与太阳能品牌。
+- ALLPOWERS销售便携电池和折叠太阳能板，并面向欧洲销售接入家庭电网的阳台储能系统。
+- 日期以公司中文网站为准；各款电源站的上市日期未获确认。
+- 公司中文网站称广州公司成立于2010年5月，2012年发布新的太阳能产品系列，并记载2022年设立美国和日本公司、2023年设立德国公司。一条较早的供应商信息称Allpowers Industrial International成立于2008年10月，各来源说法不一。阳台储能系统BS2500 PRO于2026年发布。PromptQuorum未确认各代电源站的上市日期。
+- ALLPOWERS便携电源站从S200（154Wh）等小型机到R4000。R4000配备3,456Wh磷酸铁锂电池，持续交流输出3,600W（峰值6,000W），太阳能输入最高2,000W，2026年8月30日标价$1,899.00。它可用ALLPOWERS折叠太阳能板充电，并通过自带插座为设备供电。它不是并网产品，不会把太阳能电力送入家庭配电箱；如需并网，可看下文的BS PRO系统。
+- 阳台储能：BS2500 PRO与BS5000 PRO
+- ALLPOWERS确实销售阳台太阳能储能系统：BS2500 PRO和BS5000 PRO把电池、太阳能充电器和逆变器集成在一个机身内，可向家庭电网送电。以下数据为Best Batteries和Vantour转述的厂商参数，PromptQuorum未测试这两款系统。
+- BS2500 PRO：2.6kWh磷酸铁锂，三台串联可扩至7.8kWh，输出2,400W，800W微型逆变器，双MPPT输入最高支持2,000W组件，IP65，38.8kg。
+- BS5000 PRO：5.2kWh半固态磷酸铁锂，可扩至15.6kWh，输出2,400W，双MPPT输入，IP65，65kg。
+- 两款均标称5年质保、备电切换时间低于15ms。Best Batteries指出BS5000 PRO为230V欧盟型号。
+- 并网储能受当地法规约束（如登记要求、德国800VA的功率上限）。请核实规定并咨询持证电工。本文不构成法律或电气方面的建议。
+- ALLPOWERS称产品销往30多个国家和地区；美国各州的插电式太阳能规定不同。
+- ALLPOWERS称产品销往30多个国家和地区，主要是西欧、北美、东亚、东欧和中东。联盟计划通过Awin（美国和加拿大商户编号40342）、AvantLink和GoAffPro运营。只给自带插座供电的便携电源站不属于并网设备；向家庭电网送电的储能系统则受当地插电式太阳能规定约束，美国各州规定不同。连接前请先核实所在地的规定。
+- ALLPOWERS销售太阳能板、便携电源站和阳台储能系统；电芯和电子部件是否自产未获确认。
+- 阳台光伏供应链分三层：组件厂商、微型逆变器和电池厂商、套装经销商。ALLPOWERS向消费者直接销售成品：折叠太阳能板、便携电源站，以及BS PRO系列内置微型逆变器的储能系统。其日本官网称公司在自有工厂生产已超过十年。哪些电芯和控制电路由ALLPOWERS自行设计，PromptQuorum未能确认。
+- 未找到任何ALLPOWERS产品公开发布的UL 3700或VDE-AR-N 4105证书。
+- PromptQuorum未找到任何ALLPOWERS产品公开发布的UL 3700或VDE-AR-N 4105证书。以上以本页所列资料来源为限。对不向电网送电的便携电源站影响较小，对会送电的BS2500 PRO和BS5000 PRO则直接相关。Best Batteries和Vantour称这两款系统为IP65防护等级，该等级描述防尘防水，并非并网许可。购买并网型号前，请向ALLPOWERS索取符合性声明。
+- 品牌属于广州的公司：中文网站列出广州奥鹏能源科技有限公司，国际网店使用HK ALLPOWERS TECH LIMITED。一条供应商信息称Allpowers Industrial International是Aoneng Group的分支，ALLPOWERS自身页面未予证实。
+- 公司中文网站称广州公司成立于2010年5月。Made-in-China上一条较早的信息称Allpowers Industrial International成立于2008年10月，各来源说法不一。
+- 销售。BS2500 PRO（2.6kWh）和BS5000 PRO（5.2kWh）是内置逆变器的阳台储能系统，可向家庭电网送电。R4000等便携电源站不能。PromptQuorum未找到BS PRO系统公开的VDE-AR-N 4105证书。
+- R4000：3,456Wh磷酸铁锂，持续交流输出3,600W（峰值6,000W），太阳能输入最高2,000W，2026年8月30日标价$1,899.00。它不并网，不能等同于阳台储能系统。
+- PromptQuorum未找到任何ALLPOWERS产品公开发布的UL 3700或VDE-AR-N 4105证书。把系统接入电网前，请向厂商索取符合性声明。
+- 中国。ALLPOWERS日本官网的常见问题称总部位于广州，在美国、德国和日本设有据点。日本公司为位于东京町田市的ALLPOWERS株式会社。
+- Made-in-China上的一条供应商信息称Allpowers Industrial International是奥能集团（Aoneng Group）的分支。ALLPOWERS自身页面以及PromptQuorum所见材料中均没有奥能集团方面的证实。
+- ALLPOWERS与EcoFlow、Anker SOLIX相比如何？
+- EcoFlow和Anker SOLIX自行设计阳台硬件并直销。ALLPOWERS同样直销太阳能板、便携电源站和BS PRO储能系统；其自行设计哪些电芯和电路未获确认。
+- R4000这类便携电源站可由阳台上的太阳能板充电，并通过插座为设备供电，但不向家庭电网送电。如需并网送电，可考虑BS PRO系统，并先核实当地规定。
+- 日本官网的常见问题称自购买日起24个月，Best Batteries和Vantour则称BS PRO储能系统质保5年。条款因型号和购买渠道而异，请核实所购产品的条款。
+- [EcoFlow](/zh/balcony-solar/ecoflow-balcony-solar) — 拥有STREAM系列的阳台光伏企业档案
+- [Anker SOLIX](/zh/balcony-solar/anker-solix-balcony-solar) — 阳台光伏企业档案
+- [APsystems](/zh/balcony-solar/apsystems-microinverter-balcony-solar) — EZ1微型逆变器厂商
+- [ALLPOWERS日本官网：常见问题](https://allpowers.jp/pages/faq)
+- [ALLPOWERS中文公司页面](https://allpowers.com/cn/ALLPOWERS/index.aspx)
+- [ALLPOWERS网店：关于我们](https://iallpowers.com/pages/about-us)
+- [Made-in-China：Allpowers Industrial International信息](https://allpowers.en.made-in-china.com/)
+- [Best Batteries：BS2500 PRO数据](https://en.best-batteries.com/solar/allpowers-bs2500/)
+- [Vantour：BS2500 PRO与BS5000 PRO](https://www.vantour.net/allpowers-bs2500-bs5000-review/)
+- [IFA柏林展商信息：ALLPOWERS](https://www.ifa-berlin.com/exhibitors/allpowers)
+- ALLPOWERS es una marca china de energía portátil y solar: su sitio japonés sitúa la sede en Guangzhou. La estación R4000 se carga con paneles solares y no se conecta a la red, mientras que las BS2500 PRO y BS5000 PRO son baterías de balcón que pueden inyectar en la red doméstica. PromptQuorum no ha 
+- **ALLPOWERS es una marca china de energía portátil y solar con sede en Guangzhou; el sitio chino de la empresa fecha la compañía de Guangzhou en mayo de 2010 y su tienda internacional usa el nombre HK ALLPOWERS TECH LIMITED.** Su gama incluye paneles plegables, estaciones portátiles como la R4000 (3
+- País: ALLPOWERS es una marca china con sede en Guangzhou según las preguntas frecuentes de su sitio japonés, que también cita bases en Estados Unidos, Alemania y Japón.
+- Fundación: el sitio chino fecha la compañía de Guangzhou en mayo de 2010; una ficha antigua de proveedor en Made-in-China da octubre de 2008 para Allpowers Industrial International Limited y la describe como filial de Aoneng Group. Las páginas de ALLPOWERS no confirman ese vínculo.
+- La estación portátil R4000 ofrece 3.456 Wh, 3.600 W continuos, 6.000 W de pico y un máximo de 2.000 W de entrada solar; figuraba a $1,899.00 el 30 de agosto de 2026.
+- ALLPOWERS afirma vender en más de 30 países y regiones y tiene programas de afiliados en Awin, AvantLink y GoAffPro.
+- Para balcones ofrece las baterías BS2500 PRO (2,6 kWh) y BS5000 PRO (5,2 kWh) con 2.400 W de salida; la R4000 y las demás estaciones portátiles no inyectan en la red de casa.
+- PromptQuorum no encontró certificados VDE-AR-N 4105 o UL 3700 publicados para ningún producto de ALLPOWERS y no ha probado los equipos.
+- Sede en Guangzhou, China; compañía de Guangzhou fechada en mayo de 2010 en su sitio chino; bases en Estados Unidos, Alemania y Japón.
+- ALLPOWERS se dirige desde Guangzhou, China. El sitio chino de la empresa cita a Guangzhou Allpowers Energy Technology Co. (广州奥鹏能源科技有限公司), creada en mayo de 2010, además de sociedades ALLPOWERS en Estados Unidos, Japón y Alemania. La tienda internacional aparece como HK ALLPOWERS TECH LIMITED y una f
+- ALLPOWERS es una marca china de energía portátil y solar con sede en Guangzhou.
+- ALLPOWERS vende baterías portátiles, paneles plegables y, para Europa, baterías de balcón que se conectan a la red de casa.
+- Fechas según el sitio chino; no se confirmaron las fechas de lanzamiento de cada estación.
+- El sitio chino fecha la compañía de Guangzhou en mayo de 2010, recoge una nueva serie solar en 2012 y sociedades en Estados Unidos y Japón en 2022 y en Alemania en 2023. Una ficha antigua de proveedor sitúa la fundación de Allpowers Industrial International en octubre de 2008, así que las fuentes di
+- Las estaciones portátiles de ALLPOWERS van desde equipos compactos como la S200 (154 Wh) hasta la R4000: 3.456 Wh de LiFePO4, 3.600 W continuos (6.000 W de pico) y hasta 2.000 W de entrada solar, a $1,899.00 el 30 de agosto de 2026. La R4000 se carga con los paneles plegables de ALLPOWERS y alimenta
+- Baterías de balcón: BS2500 PRO y BS5000 PRO
+- ALLPOWERS sí vende almacenamiento solar de balcón: las BS2500 PRO y BS5000 PRO reúnen batería, cargadores solares e inversor en una sola carcasa y pueden inyectar en la red doméstica. Las cifras son datos del fabricante recogidos por Best Batteries y Vantour; PromptQuorum no ha probado ninguno de lo
+- BS2500 PRO: 2,6 kWh LiFePO4, ampliable a 7,8 kWh uniendo tres unidades, 2.400 W de salida, microinversor de 800 W, dos entradas MPPT para hasta 2.000 W de paneles, IP65, 38,8 kg.
+- BS5000 PRO: 5,2 kWh LFP semisólido, ampliable a 15,6 kWh, 2.400 W de salida, dos entradas MPPT, IP65, 65 kg.
+- Ambas figuran con 5 años de garantía y conmutación de respaldo en menos de 15 ms. Best Batteries señala que la BS5000 PRO es un modelo de 230 V para la UE.
+- El almacenamiento conectado a red está sujeto a normas locales (registro, límites de inyección como 800 VA en Alemania). Consúltalas y pide ayuda a un electricista cualificado. Esto no es asesoramiento legal ni eléctrico.
+- Distribución global y normas locales
+- ALLPOWERS afirma vender en más de 30 países y regiones; en Estados Unidos las normas de solar enchufable varían según el estado.
+- ALLPOWERS afirma vender en más de 30 países y regiones, sobre todo en Europa occidental, Norteamérica, Asia oriental, Europa del Este y Oriente Medio. Sus programas de afiliados funcionan en Awin (comercio de Estados Unidos y Canadá n.º 40342), AvantLink y GoAffPro. Una estación portátil que solo al
+- ALLPOWERS vende paneles, estaciones portátiles y baterías de balcón; no se confirmó que fabrique sus celdas y electrónica.
+- La cadena del solar de balcón tiene tres niveles: fabricantes de paneles, fabricantes de microinversores y baterías, y revendedores de kits. ALLPOWERS vende productos terminados directamente al consumidor: paneles plegables, estaciones portátiles y, con la serie BS PRO, baterías con microinversor in
+- No se encontró ningún certificado UL 3700 o VDE-AR-N 4105 publicado para productos de ALLPOWERS.
+- PromptQuorum no encontró ningún certificado UL 3700 o VDE-AR-N 4105 publicado para productos de ALLPOWERS. Esto se refiere a las fuentes citadas en esta página. Importa menos en las estaciones portátiles, que no inyectan en la red, y afecta directamente a las BS2500 PRO y BS5000 PRO, que sí lo hacen
+- ¿A quién pertenece ALLPOWERS?
+- La marca pertenece a una empresa de Guangzhou: el sitio chino cita a Guangzhou Allpowers Energy Technology Co. y la tienda internacional usa HK ALLPOWERS TECH LIMITED. Una ficha de proveedor describe a Allpowers Industrial International Limited como filial de Aoneng Group, algo que las páginas de AL
+- El sitio chino fecha la compañía de Guangzhou en mayo de 2010. Una ficha antigua en Made-in-China da octubre de 2008 para Allpowers Industrial International, así que las fuentes difieren.
+- ¿ALLPOWERS vende un sistema solar de balcón?
+- Sí. Las BS2500 PRO (2,6 kWh) y BS5000 PRO (5,2 kWh) son baterías de balcón con inversor integrado que pueden inyectar en la red de casa. Las estaciones portátiles, incluida la R4000, no. PromptQuorum no encontró un certificado VDE-AR-N 4105 publicado para los sistemas BS PRO.
+- ¿Cuál es la estación portátil principal de ALLPOWERS?
+- La R4000: 3.456 Wh de LiFePO4, 3.600 W continuos (6.000 W de pico) y hasta 2.000 W de entrada solar, a $1,899.00 el 30 de agosto de 2026. Al no conectarse a la red, no sustituye a una batería de balcón.
+- ¿Los equipos ALLPOWERS tienen certificación UL 3700?
+- PromptQuorum no encontró certificados UL 3700 o VDE-AR-N 4105 publicados para ningún producto de ALLPOWERS. Pide la declaración de conformidad al fabricante antes de conectar un sistema a la red.
+- ¿De dónde es la empresa ALLPOWERS?
+- De China. Las preguntas frecuentes del sitio japonés de ALLPOWERS sitúan la sede en Guangzhou, con bases en Estados Unidos, Alemania y Japón. La sociedad japonesa es ALLPOWERS株式会社, en Machida (Tokio).
+- Una ficha de proveedor en Made-in-China describe a Allpowers Industrial International como filial de Aoneng Group. Ni las páginas de ALLPOWERS ni ningún comunicado de Aoneng Group que haya visto PromptQuorum lo confirman.
+- ¿En qué se diferencia ALLPOWERS de EcoFlow o Anker SOLIX?
+- EcoFlow y Anker SOLIX diseñan su propio equipo de balcón y lo venden directamente. ALLPOWERS también vende directo: paneles, estaciones portátiles y baterías BS PRO. No se confirmó qué celdas y electrónica diseña ella misma.
+- ¿Se puede usar una estación ALLPOWERS para solar de balcón?
+- Una estación portátil como la R4000 puede cargarse con paneles en el balcón y alimentar aparatos desde sus enchufes, pero no inyecta en la red. Para inyectar, mira los sistemas BS PRO y revisa antes las normas locales.
+- ¿Qué garantía ofrece ALLPOWERS?
+- El sitio japonés indica 24 meses desde la compra, mientras que Best Batteries y Vantour señalan 5 años para las baterías BS PRO. Las condiciones cambian según el modelo y la tienda; revisa las de tu compra.
+- [EcoFlow](/es/balcony-solar/ecoflow-balcony-solar) — perfil de empresa con la gama STREAM
+- [Anker SOLIX](/es/balcony-solar/anker-solix-balcony-solar) — perfil de empresa de solar de balcón
+- [APsystems](/es/balcony-solar/apsystems-microinverter-balcony-solar) — fabricante del microinversor EZ1
+- [ALLPOWERS Japón: preguntas frecuentes](https://allpowers.jp/pages/faq)
+- [Página china de la empresa ALLPOWERS](https://allpowers.com/cn/ALLPOWERS/index.aspx)
+- [Tienda ALLPOWERS: Quiénes somos](https://iallpowers.com/pages/about-us)
+- [Made-in-China: ficha de Allpowers Industrial International](https://allpowers.en.made-in-china.com/)
+- [Best Batteries: datos de la BS2500 PRO](https://en.best-batteries.com/solar/allpowers-bs2500/)
+- [Vantour: BS2500 PRO y BS5000 PRO](https://www.vantour.net/allpowers-bs2500-bs5000-review/)
+- [Ficha de expositor en IFA Berlin: ALLPOWERS](https://www.ifa-berlin.com/exhibitors/allpowers)
+- A ALLPOWERS é uma marca chinesa de energia portátil e solar: o site japonês da empresa informa a sede em Guangzhou. A estação R4000 é carregada por painéis solares e não se conecta à rede, enquanto a BS2500 PRO e a BS5000 PRO são baterias de varanda que podem injetar energia na rede da casa. A Promp
+- **A ALLPOWERS é uma marca chinesa de energia portátil e solar com sede em Guangzhou; o site chinês da empresa data a companhia de Guangzhou em maio de 2010, e a loja internacional usa o nome HK ALLPOWERS TECH LIMITED.** A linha inclui painéis dobráveis, estações portáteis como a R4000 (3.456 Wh, 3.6
+- País: a ALLPOWERS é uma marca chinesa com sede em Guangzhou, segundo as perguntas frequentes do site japonês, que também cita bases nos Estados Unidos, na Alemanha e no Japão.
+- Fundação: o site chinês data a companhia de Guangzhou em maio de 2010; um cadastro antigo de fornecedor na Made-in-China indica outubro de 2008 para a Allpowers Industrial International e a descreve como filial do Aoneng Group. As páginas da ALLPOWERS não confirmam esse vínculo.
+- A estação portátil R4000 tem 3.456 Wh, 3.600 W contínuos, 6.000 W de pico e até 2.000 W de entrada solar; estava listada a $1,899.00 em 30 de agosto de 2026.
+- A ALLPOWERS informa vender em mais de 30 países e regiões e mantém programas de afiliados na Awin, AvantLink e GoAffPro.
+- Para varandas, oferece as baterias BS2500 PRO (2,6 kWh) e BS5000 PRO (5,2 kWh) com 2.400 W de saída; a R4000 e as outras estações portáteis não injetam na rede da casa.
+- A PromptQuorum não encontrou certificado VDE-AR-N 4105 ou UL 3700 publicado para nenhum produto da ALLPOWERS e não testou os equipamentos.
+- Sede em Guangzhou, China; companhia de Guangzhou datada de maio de 2010 no site chinês; bases nos Estados Unidos, na Alemanha e no Japão.
+- A ALLPOWERS é comandada de Guangzhou, na China. O site chinês da empresa cita a Guangzhou Allpowers Energy Technology Co. (广州奥鹏能源科技有限公司), criada em maio de 2010, além de empresas ALLPOWERS nos Estados Unidos, no Japão e na Alemanha. A loja internacional aparece como HK ALLPOWERS TECH LIMITED, e um c
+- A ALLPOWERS é uma marca chinesa de energia portátil e solar com sede em Guangzhou.
+- A ALLPOWERS vende baterias portáteis, painéis dobráveis e, para a Europa, baterias de varanda ligadas à rede da casa.
+- Datas conforme o site chinês; datas de lançamento de cada estação não foram confirmadas.
+- O site chinês data a companhia de Guangzhou em maio de 2010, registra uma nova linha solar em 2012 e empresas nos Estados Unidos e no Japão em 2022 e na Alemanha em 2023. Um cadastro antigo de fornecedor aponta outubro de 2008 como fundação da Allpowers Industrial International, então as fontes dive
+- As estações portáteis da ALLPOWERS vão de modelos compactos como a S200 (154 Wh) até a R4000: 3.456 Wh em LiFePO4, 3.600 W contínuos (6.000 W de pico) e até 2.000 W de entrada solar, listada a $1,899.00 em 30 de agosto de 2026. A R4000 pode ser carregada com os painéis dobráveis da ALLPOWERS e alime
+- Baterias de varanda: BS2500 PRO e BS5000 PRO
+- A ALLPOWERS vende, sim, armazenamento solar de varanda: a BS2500 PRO e a BS5000 PRO reúnem bateria, carregadores solares e inversor em um só gabinete e podem injetar na rede da casa. Os números abaixo são dados do fabricante relatados pela Best Batteries e pela Vantour; a PromptQuorum não testou nen
+- BS2500 PRO: 2,6 kWh LiFePO4, expansível a 7,8 kWh ligando três unidades, 2.400 W de saída, microinversor de 800 W, duas entradas MPPT para até 2.000 W de painéis, IP65, 38,8 kg.
+- BS5000 PRO: 5,2 kWh LFP semissólido, expansível a 15,6 kWh, 2.400 W de saída, duas entradas MPPT, IP65, 65 kg.
+- Ambas aparecem com 5 anos de garantia e troca para reserva em menos de 15 ms. A Best Batteries observa que a BS5000 PRO é um modelo de 230 V para a UE.
+- Armazenamento conectado à rede segue regras locais (registro, limites de injeção como 800 VA na Alemanha). Verifique-as e consulte um eletricista qualificado. Isto não é orientação jurídica nem elétrica.
+- Distribuição global e regras locais
+- A ALLPOWERS informa vender em mais de 30 países e regiões; nos Estados Unidos, as regras de solar plug-in variam por estado.
+- A ALLPOWERS informa vender em mais de 30 países e regiões, principalmente na Europa Ocidental, América do Norte, Leste Asiático, Europa Oriental e Oriente Médio. Os programas de afiliados funcionam na Awin (lojista dos Estados Unidos e Canadá nº 40342), AvantLink e GoAffPro. Uma estação portátil que
+- A ALLPOWERS vende painéis, estações portáteis e baterias de varanda; a fabricação própria de células e eletrônica não foi confirmada.
+- A cadeia do solar de varanda tem três níveis: fabricantes de painéis, fabricantes de microinversores e baterias e revendedores de kits. A ALLPOWERS vende produtos prontos direto ao consumidor: painéis dobráveis, estações portáteis e, com a série BS PRO, baterias com microinversor integrado. Segundo 
+- Nenhum certificado UL 3700 ou VDE-AR-N 4105 publicado foi encontrado para produtos da ALLPOWERS.
+- A PromptQuorum não encontrou certificado UL 3700 ou VDE-AR-N 4105 publicado para nenhum produto da ALLPOWERS. Isso se refere às fontes citadas nesta página. Isso pesa menos nas estações portáteis, que não injetam na rede, e importa diretamente na BS2500 PRO e na BS5000 PRO, que injetam. A Best Batte
+- Quem é o dono da ALLPOWERS?
+- A marca pertence a uma empresa de Guangzhou: o site chinês cita a Guangzhou Allpowers Energy Technology Co., e a loja internacional usa HK ALLPOWERS TECH LIMITED. Um cadastro de fornecedor descreve a Allpowers Industrial International como filial do Aoneng Group, o que as páginas da ALLPOWERS não co
+- O site chinês data a companhia de Guangzhou em maio de 2010. Um cadastro antigo na Made-in-China indica outubro de 2008 para a Allpowers Industrial International, então as fontes divergem.
+- A ALLPOWERS vende um sistema solar de varanda?
+- Sim. A BS2500 PRO (2,6 kWh) e a BS5000 PRO (5,2 kWh) são baterias de varanda com inversor integrado que podem injetar na rede da casa. As estações portáteis, incluindo a R4000, não. A PromptQuorum não encontrou certificado VDE-AR-N 4105 publicado para os sistemas BS PRO.
+- Qual é a principal estação portátil da ALLPOWERS?
+- A R4000: 3.456 Wh em LiFePO4, 3.600 W contínuos (6.000 W de pico) e até 2.000 W de entrada solar, listada a $1,899.00 em 30 de agosto de 2026. Por não se conectar à rede, não substitui uma bateria de varanda.
+- Os equipamentos da ALLPOWERS têm certificação UL 3700?
+- A PromptQuorum não encontrou certificado UL 3700 ou VDE-AR-N 4105 publicado para nenhum produto da ALLPOWERS. Peça a declaração de conformidade ao fabricante antes de ligar um sistema à rede.
+- A ALLPOWERS é de qual país?
+- Da China. As perguntas frequentes do site japonês da ALLPOWERS informam a sede em Guangzhou, com bases nos Estados Unidos, na Alemanha e no Japão. A empresa japonesa é a ALLPOWERS株式会社, em Machida (Tóquio).
+- Um cadastro de fornecedor na Made-in-China descreve a Allpowers Industrial International como filial do Aoneng Group. Nem as páginas da ALLPOWERS nem algum comunicado do Aoneng Group visto pela PromptQuorum confirmam isso.
+- Como a ALLPOWERS se compara à EcoFlow ou à Anker SOLIX?
+- A EcoFlow e a Anker SOLIX projetam o próprio equipamento de varanda e vendem direto. A ALLPOWERS também vende direto: painéis, estações portáteis e baterias BS PRO. Não foi confirmado quais células e eletrônica ela mesma projeta.
+- Dá para usar uma estação ALLPOWERS em solar de varanda?
+- Uma estação portátil como a R4000 pode ser carregada por painéis na varanda e alimentar aparelhos pelas tomadas, mas não injeta na rede. Para injetar, veja os sistemas BS PRO e confira antes as regras locais.
+- Qual é a garantia da ALLPOWERS?
+- O site japonês informa 24 meses a partir da compra, enquanto a Best Batteries e a Vantour indicam 5 anos para as baterias BS PRO. As condições mudam conforme o modelo e a loja; confira as da sua compra.
+- [EcoFlow](/pt/balcony-solar/ecoflow-balcony-solar) — perfil de empresa com a linha STREAM
+- [Anker SOLIX](/pt/balcony-solar/anker-solix-balcony-solar) — perfil de empresa de solar de varanda
+- [APsystems](/pt/balcony-solar/apsystems-microinverter-balcony-solar) — fabricante do microinversor EZ1
+- [ALLPOWERS Japão: perguntas frequentes](https://allpowers.jp/pages/faq)
+- [Página chinesa da empresa ALLPOWERS](https://allpowers.com/cn/ALLPOWERS/index.aspx)
+- [Loja ALLPOWERS: Sobre nós](https://iallpowers.com/pages/about-us)
+- [Made-in-China: cadastro da Allpowers Industrial International](https://allpowers.en.made-in-china.com/)
+- [Best Batteries: dados da BS2500 PRO](https://en.best-batteries.com/solar/allpowers-bs2500/)
+- [Vantour: BS2500 PRO e BS5000 PRO](https://www.vantour.net/allpowers-bs2500-bs5000-review/)
+- [Perfil de expositor na IFA Berlin: ALLPOWERS](https://www.ifa-berlin.com/exhibitors/allpowers)
+- ALLPOWERS علامة صينية للطاقة المحمولة والطاقة الشمسية، ويذكر موقعها الياباني أن مقرها الرئيسي في قوانغتشو. تُشحن محطة R4000 بالألواح الشمسية ولا ترتبط بالشبكة، أما BS2500 PRO وBS5000 PRO فنظاما تخزين للشرفات يمكنهما ضخ الكهرباء في شبكة المنزل. لم تختبر PromptQuorum أياً من هذه المنتجات.
+- **ALLPOWERS علامة صينية للطاقة المحمولة والطاقة الشمسية مقرها قوانغتشو؛ ويؤرخ موقع الشركة الصيني تأسيس شركة قوانغتشو بشهر مايو 2010، ويستخدم المتجر الدولي اسم HK ALLPOWERS TECH LIMITED.** تشمل المنتجات ألواحاً قابلة للطي، ومحطات طاقة محمولة مثل R4000 (‏3,456Wh، خرج متردد مستمر 3,600W، ذروة 6,000W، د
+- البلد: ALLPOWERS علامة صينية مقرها قوانغتشو وفق صفحة الأسئلة الشائعة في موقعها الياباني، التي تذكر أيضاً مكاتب في الولايات المتحدة وألمانيا واليابان.
+- التأسيس: يؤرخ الموقع الصيني شركة قوانغتشو بمايو 2010؛ بينما يذكر إدراج قديم لمورّد على Made-in-China أكتوبر 2008 لشركة Allpowers Industrial International ويصفها بأنها فرع من Aoneng Group. ولا تؤكد صفحات ALLPOWERS هذه الصلة.
+- توفر المحطة المحمولة R4000 سعة 3,456Wh وخرجاً مستمراً 3,600W وذروة 6,000W ودخلاً شمسياً أقصاه 2,000W؛ وكان سعرها المعروض $1,899.00 في 30 أغسطس 2026.
+- تقول ALLPOWERS إنها تبيع في أكثر من 30 دولة ومنطقة، وتدير برامج تسويق بالعمولة عبر Awin وAvantLink وGoAffPro.
+- للشرفات تقدم ALLPOWERS نظامي BS2500 PRO (‏2.6kWh) وBS5000 PRO (‏5.2kWh) بخرج 2,400W؛ أما R4000 وغيرها من المحطات المحمولة فلا تغذي شبكة المنزل.
+- لم تجد PromptQuorum شهادة منشورة وفق VDE-AR-N 4105 أو UL 3700 لأي منتج من ALLPOWERS، ولم تختبر الأجهزة.
+- المقر في قوانغتشو بالصين؛ شركة قوانغتشو مؤرخة بمايو 2010 في موقعها الصيني؛ مكاتب في الولايات المتحدة وألمانيا واليابان.
+- تُدار ALLPOWERS من قوانغتشو في الصين. يذكر موقع الشركة الصيني شركة Guangzhou Allpowers Energy Technology Co. (‏广州奥鹏能源科技有限公司) التي تأسست في مايو 2010، إضافة إلى شركات ALLPOWERS في الولايات المتحدة واليابان وألمانيا. يظهر المتجر الإلكتروني الدولي باسم HK ALLPOWERS TECH LIMITED، ويظهر إدراج المورّد باس
+- ALLPOWERS علامة صينية للطاقة المحمولة والطاقة الشمسية مقرها قوانغتشو.
+- تبيع ALLPOWERS بطاريات محمولة وألواحاً قابلة للطي، وتقدم لأوروبا أنظمة تخزين للشرفات تتصل بشبكة المنزل.
+- التواريخ وفق الموقع الصيني للشركة؛ لم تُؤكد تواريخ إطلاق كل محطة على حدة.
+- يؤرخ الموقع الصيني شركة قوانغتشو بمايو 2010، ويذكر سلسلة منتجات شمسية جديدة في 2012، وشركات في الولايات المتحدة واليابان في 2022 وفي ألمانيا في 2023. ويذكر إدراج قديم لمورّد أن Allpowers Industrial International تأسست في أكتوبر 2008، فالمصادر متباينة. وقُدم نظام تخزين الشرفات BS2500 PRO في 2026. لم 
+- تمتد محطات ALLPOWERS المحمولة من أجهزة صغيرة مثل S200 (‏154Wh) إلى R4000 التي توفر 3,456Wh من بطاريات LiFePO4، وخرجاً مستمراً 3,600W (ذروة 6,000W)، ودخلاً شمسياً حتى 2,000W، بسعر معروض $1,899.00 في 30 أغسطس 2026. يمكن شحن R4000 بألواح ALLPOWERS القابلة للطي، وهي تغذي الأجهزة من مقابسها الخاصة. ليست 
+- تخزين الشرفات: BS2500 PRO وBS5000 PRO
+- تبيع ALLPOWERS فعلاً أنظمة تخزين شمسية للشرفات: يجمع BS2500 PRO وBS5000 PRO البطارية وشواحن الألواح والمحول في هيكل واحد، ويمكنهما ضخ الكهرباء في شبكة المنزل. الأرقام التالية بيانات المصنّع كما نقلتها Best Batteries وVantour، ولم تختبر PromptQuorum أياً من النظامين.
+- BS2500 PRO: سعة 2.6kWh ‏LiFePO4 قابلة للتوسعة إلى 7.8kWh بربط ثلاث وحدات، خرج 2,400W، محول دقيق 800W، مدخلا MPPT حتى 2,000W من الألواح، IP65، وزن 38.8kg.
+- BS5000 PRO: سعة 5.2kWh ‏LFP شبه صلبة قابلة للتوسعة إلى 15.6kWh، خرج 2,400W، مدخلا MPPT، ‏IP65، وزن 65kg.
+- يُذكر للنظامين ضمان 5 سنوات وتحويل احتياطي في أقل من 15ms. وتشير Best Batteries إلى أن BS5000 PRO طراز أوروبي 230V.
+- يخضع التخزين المتصل بالشبكة لقواعد محلية (التسجيل وحدود الضخ مثل 800VA في ألمانيا). تحقق منها واستشر كهربائياً مؤهلاً. هذا ليس استشارة قانونية أو كهربائية.
+- التوزيع العالمي والقواعد المحلية
+- تقول ALLPOWERS إنها تبيع في أكثر من 30 دولة ومنطقة؛ وتختلف قواعد الطاقة الشمسية القابلة للتوصيل بين الولايات الأمريكية.
+- تقول ALLPOWERS إنها تبيع في أكثر من 30 دولة ومنطقة، أبرزها أوروبا الغربية وأمريكا الشمالية وشرق آسيا وأوروبا الشرقية والشرق الأوسط. وتدير برامج العمولة عبر Awin (تاجر الولايات المتحدة وكندا رقم 40342) وAvantLink وGoAffPro. المحطة المحمولة التي تغذي مقابسها فقط ليست جهازاً متصلاً بالشبكة؛ أما نظام ال
+- تبيع ALLPOWERS الألواح والمحطات المحمولة وأنظمة تخزين الشرفات؛ ولم يُؤكد تصنيعها الداخلي للخلايا والإلكترونيات.
+- تتكون سلسلة توريد الطاقة الشمسية للشرفات من ثلاث طبقات: مصنعو الألواح، ومصنعو المحولات الدقيقة والبطاريات، وموزعو الأطقم. تبيع ALLPOWERS منتجات جاهزة مباشرة للمستهلك: ألواح قابلة للطي، ومحطات محمولة، ومع سلسلة BS PRO أنظمة تخزين بمحول دقيق مدمج. ويقول موقعها الياباني إنها تصنّع في مصنعها الخاص منذ أ
+- لم يُعثر على شهادة منشورة وفق UL 3700 أو VDE-AR-N 4105 لأي منتج من ALLPOWERS.
+- لم تجد PromptQuorum شهادة منشورة وفق UL 3700 أو VDE-AR-N 4105 لأي منتج من ALLPOWERS. ويقتصر ذلك على المصادر المذكورة في هذه الصفحة. وهذا أقل أهمية للمحطات المحمولة التي لا تضخ في الشبكة، وذو صلة مباشرة بنظامي BS2500 PRO وBS5000 PRO اللذين يفعلان ذلك. تذكر Best Batteries وVantour درجة حماية IP65 للنظ
+- تعود العلامة إلى شركة في قوانغتشو: يذكر الموقع الصيني Guangzhou Allpowers Energy Technology Co.، ويستخدم المتجر الدولي HK ALLPOWERS TECH LIMITED. ويصف إدراج مورّد Allpowers Industrial International بأنها فرع من Aoneng Group، ولا تؤكد صفحات ALLPOWERS ذلك.
+- يؤرخ الموقع الصيني شركة قوانغتشو بمايو 2010. ويذكر إدراج قديم على Made-in-China أكتوبر 2008 لشركة Allpowers Industrial International، فالمصادر متباينة.
+- هل تبيع ALLPOWERS نظام طاقة شمسية للشرفة؟
+- نعم. BS2500 PRO (‏2.6kWh) وBS5000 PRO (‏5.2kWh) نظاما تخزين للشرفات بمحول مدمج يمكنهما تغذية شبكة المنزل، بخلاف المحطات المحمولة ومنها R4000. ولم تجد PromptQuorum شهادة VDE-AR-N 4105 منشورة لنظامي BS PRO.
+- ما أبرز محطة طاقة محمولة لدى ALLPOWERS؟
+- R4000: سعة LiFePO4 تبلغ 3,456Wh، وخرج مستمر 3,600W (ذروة 6,000W)، ودخل شمسي حتى 2,000W، بسعر معروض $1,899.00 في 30 أغسطس 2026. ولأنها لا ترتبط بالشبكة فلا تحل محل نظام تخزين الشرفة.
+- هل تحمل أجهزة ALLPOWERS شهادة UL 3700؟
+- لم تجد PromptQuorum شهادة منشورة وفق UL 3700 أو VDE-AR-N 4105 لأي منتج من ALLPOWERS. اطلب إعلان المطابقة من المصنّع قبل ربط أي نظام بالشبكة.
+- من الصين. تذكر الأسئلة الشائعة في موقع ALLPOWERS الياباني أن المقر في قوانغتشو، مع مكاتب في الولايات المتحدة وألمانيا واليابان. والشركة اليابانية هي ALLPOWERS株式会社 في ماتشيدا بطوكيو.
+- يصف إدراج مورّد على Made-in-China شركة Allpowers Industrial International بأنها فرع من Aoneng Group. ولا تؤكد ذلك صفحات ALLPOWERS نفسها ولا أي بيان من Aoneng Group اطلعت عليه PromptQuorum.
+- كيف تقارن ALLPOWERS مع EcoFlow أو Anker SOLIX؟
+- تصمم EcoFlow وAnker SOLIX أجهزة الشرفات الخاصة بهما وتبيعانها مباشرة. وتبيع ALLPOWERS مباشرة أيضاً: الألواح والمحطات المحمولة وأنظمة BS PRO. ولم يُؤكد أي خلايا وإلكترونيات تصممها بنفسها.
+- هل يمكن استخدام محطة ALLPOWERS للطاقة الشمسية في الشرفة؟
+- يمكن شحن محطة محمولة مثل R4000 بألواح على الشرفة وتشغيل الأجهزة من مقابسها، لكنها لا تغذي شبكة المنزل. للتغذية انظر أنظمة BS PRO وتحقق أولاً من القواعد المحلية.
+- ما الضمان الذي تقدمه ALLPOWERS؟
+- يذكر الموقع الياباني 24 شهراً من تاريخ الشراء، بينما تذكر Best Batteries وVantour خمس سنوات لنظامي BS PRO. تختلف الشروط حسب الطراز والمتجر، فتحقق من شروط عملية الشراء.
+- [EcoFlow](/ar/balcony-solar/ecoflow-balcony-solar) — ملف شركة مع سلسلة STREAM
+- [Anker SOLIX](/ar/balcony-solar/anker-solix-balcony-solar) — ملف شركة للطاقة الشمسية للشرفات
+- [APsystems](/ar/balcony-solar/apsystems-microinverter-balcony-solar) — مصنّع المحول الدقيق EZ1
+- [ALLPOWERS اليابان: الأسئلة الشائعة](https://allpowers.jp/pages/faq)
+- [صفحة الشركة الصينية لـ ALLPOWERS](https://allpowers.com/cn/ALLPOWERS/index.aspx)
+- [متجر ALLPOWERS: من نحن](https://iallpowers.com/pages/about-us)
+- [Made-in-China: إدراج Allpowers Industrial International](https://allpowers.en.made-in-china.com/)
+- [Best Batteries: بيانات BS2500 PRO](https://en.best-batteries.com/solar/allpowers-bs2500/)
+- [Vantour: ‏BS2500 PRO وBS5000 PRO](https://www.vantour.net/allpowers-bs2500-bs5000-review/)
+- [بيانات العارض في IFA Berlin: ‏ALLPOWERS](https://www.ifa-berlin.com/exhibitors/allpowers)
+- ALLPOWERS는 중국의 휴대용 전원 및 태양광 브랜드로, 일본 공식 사이트는 본사를 광저우로 안내합니다. R4000 파워스테이션은 태양광 패널로 충전하며 계통에 연결되지 않지만, BS2500 PRO와 BS5000 PRO는 가정 전력망에 전기를 보낼 수 있는 발코니용 저장 시스템입니다. PromptQuorum은 이 제품들을 테스트하지 않았습니다.
+- **ALLPOWERS는 광저우에 본사를 둔 중국의 휴대용 전원 및 태양광 브랜드입니다. 회사의 중국어 사이트는 광저우 법인의 설립을 2010년 5월로 기재하며, 해외 스토어는 HK ALLPOWERS TECH LIMITED라는 명칭을 사용합니다.** 접이식 태양광 패널, R4000 같은 휴대용 파워스테이션(3,456Wh, 정격 AC 출력 3,600W, 순간 최대 6,000W, 태양광 입력 2,000W, 2026년 8월 30일 게시가 $1,899.00), 계통 연계형 발코니 저장 시스템 BS2500 PRO와 BS5000 PRO를 판매합
+- 국가: 일본 공식 사이트 FAQ에 따르면 ALLPOWERS는 광저우에 본사를 둔 중국 브랜드이며, 미국, 독일, 일본에도 거점이 있습니다.
+- 설립: 중국어 사이트는 광저우 법인의 설립을 2010년 5월로 기재합니다. Made-in-China의 오래된 공급업체 정보는 Allpowers Industrial International의 설립을 2008년 10월로 적고 Aoneng Group의 지사로 설명하지만, ALLPOWERS 자체 페이지에서는 이 관계를 확인할 수 없습니다.
+- 휴대용 파워스테이션 R4000은 3,456Wh, 정격 3,600W, 순간 최대 6,000W, 태양광 입력 최대 2,000W이며, 2026년 8월 30일 게시가는 $1,899.00였습니다.
+- ALLPOWERS는 30개 이상의 국가와 지역에서 판매한다고 밝히며 Awin, AvantLink, GoAffPro를 통해 제휴 프로그램을 운영합니다.
+- 발코니용으로는 출력 2,400W의 BS2500 PRO(2.6kWh)와 BS5000 PRO(5.2kWh) 저장 시스템이 있으며, R4000 등 휴대용 제품은 가정 전력망에 전기를 보내지 않습니다.
+- PromptQuorum은 ALLPOWERS 제품의 공개된 VDE-AR-N 4105 또는 UL 3700 인증서를 확인하지 못했고 실물 테스트도 하지 않았습니다.
+- 본사는 중국 광저우. 중국어 사이트 기준 광저우 법인 설립은 2010년 5월. 미국, 독일, 일본에 거점.
+- ALLPOWERS는 중국 광저우에서 운영됩니다. 회사의 중국어 사이트는 2010년 5월 설립된 Guangzhou Allpowers Energy Technology Co.(广州奥鹏能源科技有限公司)와 미국, 일본, 독일의 ALLPOWERS 법인을 소개합니다. 해외 온라인 스토어는 HK ALLPOWERS TECH LIMITED, 공급업체 정보는 Allpowers Industrial International Limited라는 명칭을 사용합니다. 제품군은 보조배터리와 접이식 패널부터 휴대용 파워스테이션과 발코니 저장 시스템까지입니다.
+- ALLPOWERS는 광저우에 본사를 둔 중국의 휴대용 전원 및 태양광 브랜드입니다.
+- ALLPOWERS는 휴대용 배터리와 접이식 패널을 판매하며, 유럽용으로 가정 전력망에 연결하는 발코니 저장 시스템도 제공합니다.
+- 중국어 사이트 기준 연표. 개별 파워스테이션의 출시일은 확인하지 못했습니다.
+- 중국어 사이트는 광저우 법인의 설립을 2010년 5월로, 2012년 새 태양광 제품 시리즈를, 2022년 미국과 일본 법인, 2023년 독일 법인을 기재합니다. 오래된 공급업체 정보는 Allpowers Industrial International의 설립을 2008년 10월로 적고 있어 출처마다 다릅니다. 발코니 저장 시스템 BS2500 PRO는 2026년에 공개됐습니다. 파워스테이션 세대별 출시일은 확인하지 못했습니다.
+- ALLPOWERS 휴대용 파워스테이션은 S200(154Wh) 같은 소형부터 R4000까지 있습니다. R4000은 LiFePO4 3,456Wh, 정격 AC 3,600W(순간 최대 6,000W), 태양광 입력 최대 2,000W이며 2026년 8월 30일 게시가는 $1,899.00였습니다. ALLPOWERS 접이식 패널로 충전하고 자체 콘센트로 기기에 전원을 공급합니다. 계통 연계 제품이 아니어서 태양광 전력을 집의 분전반으로 보내지 않으며, 이 용도로는 아래의 BS PRO 시스템이 있습니다.
+- 발코니 저장 시스템: BS2500 PRO와 BS5000 PRO
+- ALLPOWERS는 발코니 태양광 저장 시스템도 판매합니다. BS2500 PRO와 BS5000 PRO는 배터리, 태양광 충전기, 인버터를 하나로 묶었으며 가정 전력망에 전기를 보낼 수 있습니다. 아래 수치는 Best Batteries와 Vantour가 전한 제조사 자료이며, PromptQuorum은 두 제품을 테스트하지 않았습니다.
+- BS2500 PRO: LiFePO4 2.6kWh, 3대 연결 시 7.8kWh까지 확장, 출력 2,400W, 800W 마이크로인버터, MPPT 입력 2개(패널 최대 2,000W), IP65, 38.8kg.
+- BS5000 PRO: 반고체 LFP 5.2kWh, 15.6kWh까지 확장, 출력 2,400W, MPPT 입력 2개, IP65, 65kg.
+- 두 제품 모두 5년 보증, 15ms 미만의 비상 전환으로 안내됩니다. Best Batteries에 따르면 BS5000 PRO는 EU용 230V 모델입니다.
+- 계통 연계 저장 장치는 지역 규정(등록, 독일의 800VA 같은 출력 제한)을 따라야 합니다. 규정을 확인하고 자격을 갖춘 전기 기술자와 상담하십시오. 이 글은 법률 또는 전기 자문이 아닙니다.
+- ALLPOWERS는 30개 이상의 국가와 지역에서 판매한다고 밝힙니다. 미국의 플러그인 태양광 규정은 주마다 다릅니다.
+- ALLPOWERS는 30개 이상의 국가와 지역에서 판매한다고 밝히며, 주요 시장은 서유럽, 북미, 동아시아, 동유럽, 중동입니다. 제휴 프로그램은 Awin(미국·캐나다 판매자 번호 40342), AvantLink, GoAffPro를 이용합니다. 자체 콘센트에만 전원을 공급하는 휴대용 파워스테이션은 계통 연계 장비가 아니지만, 가정 전력망에 전기를 보내는 저장 시스템은 지역의 플러그인 태양광 규정을 따라야 하며 미국은 주마다 다릅니다. 연결하기 전에 거주지 규정을 확인하십시오.
+- ALLPOWERS는 패널, 휴대용 파워스테이션, 발코니 저장 시스템을 판매합니다. 셀과 전자부품의 자체 생산은 확인되지 않았습니다.
+- 발코니 태양광 공급망은 패널 제조사, 마이크로인버터·배터리 제조사, 키트 재판매업체의 세 층으로 나뉩니다. ALLPOWERS는 접이식 패널, 휴대용 파워스테이션, 그리고 BS PRO 시리즈의 마이크로인버터 내장 저장 시스템 같은 완제품을 소비자에게 직접 판매합니다. 일본 공식 사이트는 10년 넘게 자체 공장에서 생산해 왔다고 설명합니다. ALLPOWERS가 어떤 셀과 제어 회로를 직접 설계하는지는 확인하지 못했습니다.
+- ALLPOWERS 제품의 공개된 UL 3700 또는 VDE-AR-N 4105 인증서는 확인되지 않았습니다.
+- PromptQuorum은 ALLPOWERS 제품에 대해 공개된 UL 3700 또는 VDE-AR-N 4105 인증서를 확인하지 못했습니다. 이는 이 페이지에 적힌 출처를 기준으로 합니다. 계통에 전기를 보내지 않는 휴대용 제품에는 영향이 적지만, 전기를 보내는 BS2500 PRO와 BS5000 PRO에는 직접 관련됩니다. Best Batteries와 Vantour는 두 시스템의 보호 등급을 IP65로 기재합니다. 이는 방진·방수 성능이며 계통 연결 승인이 아닙니다. 계통 연계 모델을 구매하기 전에 ALLPOWERS에 적합성 선언서를 
+- 광저우의 회사가 운영하는 브랜드입니다. 중국어 사이트는 Guangzhou Allpowers Energy Technology Co.를, 해외 스토어는 HK ALLPOWERS TECH LIMITED를 사용합니다. 한 공급업체 정보는 Allpowers Industrial International을 Aoneng Group의 지사로 설명하지만 ALLPOWERS 자체 페이지에서는 확인되지 않습니다.
+- 중국어 사이트는 광저우 법인의 설립을 2010년 5월로 기재합니다. Made-in-China의 오래된 정보는 Allpowers Industrial International의 설립을 2008년 10월로 적고 있어 출처마다 다릅니다.
+- ALLPOWERS는 발코니 태양광 시스템을 판매합니까?
+- 예. BS2500 PRO(2.6kWh)와 BS5000 PRO(5.2kWh)는 인버터를 내장한 발코니 저장 시스템으로 가정 전력망에 전기를 보낼 수 있습니다. R4000 등 휴대용 제품은 불가능합니다. BS PRO의 공개된 VDE-AR-N 4105 인증서는 확인하지 못했습니다.
+- ALLPOWERS의 대표 휴대용 파워스테이션은 무엇입니까?
+- R4000입니다. LiFePO4 3,456Wh, 정격 AC 3,600W(순간 최대 6,000W), 태양광 입력 최대 2,000W이며 2026년 8월 30일 게시가는 $1,899.00였습니다. 계통에 연결되지 않으므로 발코니 저장 시스템을 그대로 대체하지는 않습니다.
+- ALLPOWERS 제품은 UL 3700 인증을 받았습니까?
+- PromptQuorum은 ALLPOWERS 제품의 공개된 UL 3700 또는 VDE-AR-N 4105 인증서를 확인하지 못했습니다. 시스템을 계통에 연결하기 전에 제조사에 적합성 선언서를 요청하십시오.
+- 중국입니다. ALLPOWERS 일본 공식 사이트의 FAQ는 본사를 광저우로 안내하며 미국, 독일, 일본에도 거점이 있다고 설명합니다. 일본 법인은 도쿄 마치다시의 ALLPOWERS株式会社입니다.
+- Made-in-China의 공급업체 정보는 Allpowers Industrial International을 Aoneng Group의 지사로 설명합니다. ALLPOWERS 자체 페이지나 PromptQuorum이 확인한 Aoneng Group의 발표에서는 이를 확인할 수 없습니다.
+- ALLPOWERS는 EcoFlow나 Anker SOLIX와 어떻게 다릅니까?
+- EcoFlow와 Anker SOLIX는 발코니용 장비를 직접 설계해 직접 판매합니다. ALLPOWERS도 패널, 휴대용 파워스테이션, BS PRO 저장 시스템을 직접 판매합니다. 어떤 셀과 회로를 직접 설계하는지는 확인되지 않았습니다.
+- ALLPOWERS 파워스테이션을 발코니 태양광에 쓸 수 있습니까?
+- R4000 같은 휴대용 제품은 발코니 패널로 충전하고 콘센트로 기기에 전원을 공급할 수 있지만 가정 전력망에는 보내지 않습니다. 계통 송전이 필요하면 BS PRO 시스템을 살펴보고 먼저 지역 규정을 확인하십시오.
+- 일본 공식 사이트 FAQ는 구매일로부터 24개월로 안내하며, Best Batteries와 Vantour는 BS PRO 저장 시스템의 보증을 5년으로 기재합니다. 조건은 모델과 판매처에 따라 다르므로 구매 조건을 확인하십시오.
+- [EcoFlow](/ko/balcony-solar/ecoflow-balcony-solar) — STREAM 시리즈를 갖춘 발코니 태양광 기업 소개
+- [Anker SOLIX](/ko/balcony-solar/anker-solix-balcony-solar) — 발코니 태양광 기업 소개
+- [APsystems](/ko/balcony-solar/apsystems-microinverter-balcony-solar) — EZ1 마이크로인버터 제조사
+- [ALLPOWERS 일본: 자주 묻는 질문](https://allpowers.jp/pages/faq)
+- [ALLPOWERS 중국어 회사 페이지](https://allpowers.com/cn/ALLPOWERS/index.aspx)
+- [ALLPOWERS 온라인 스토어: 회사 소개](https://iallpowers.com/pages/about-us)
+- [Made-in-China: Allpowers Industrial International 정보](https://allpowers.en.made-in-china.com/)
+- [Best Batteries: BS2500 PRO 데이터](https://en.best-batteries.com/solar/allpowers-bs2500/)
+- [Vantour: BS2500 PRO와 BS5000 PRO](https://www.vantour.net/allpowers-bs2500-bs5000-review/)
+- [IFA Berlin 참가업체 정보: ALLPOWERS](https://www.ifa-berlin.com/exhibitors/allpowers)

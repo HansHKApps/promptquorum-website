@@ -55,10 +55,10 @@ export const PROFILE_META: Record<string, ProfileMeta> = {
   'enphase-microinverter-balcony-solar': meta('inverter', 'NASDAQ-notiert (ENPH), erst seit kurzem im Balkon-Markt'),
 
   // Portable-power-station / battery brands — not part of the "kit-reseller layer" grouping above.
-  'allpowers-balcony-solar': meta('storage', 'Hongkong — Powerstation, nicht netzgekoppelt'),
+  'allpowers-balcony-solar': meta('storage', 'Guangzhou — Powerstationen und Balkonspeicher BS PRO'),
   'jackery-balcony-solar': meta('storage', 'Mutterfirma an der Shenzhen-Börse (ChiNext) seit 2022'),
   'bluetti-balcony-solar': meta('storage', 'Balco-Serie seit 2026, bisher nur Deutschland und Frankreich'),
-  'renogy-balcony-solar': meta('storage', 'Kein netzgekoppeltes Produkt — Fokus auf Off-Grid-Technik'),
+  'renogy-balcony-solar': meta('storage', 'Stecker-Sets in Deutschland und UK, in den USA Inseltechnik'),
 
   // Pure reseller.
   'green-solar-pluginenergy-balcony-solar': meta('reseller', 'Österreich/Deutschland — reiner Wiederverkauf, keine Eigenfertigung'),

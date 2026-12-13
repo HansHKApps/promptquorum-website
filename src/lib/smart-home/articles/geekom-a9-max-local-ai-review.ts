@@ -5,12 +5,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'monthly',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-25',
-    last_full_refresh: '2026-08-25',
+    last_full_refresh: '2026-12-13',
     next_seo_review_due: '2026-10-01',
     last_seo_review: '2026-08-25',
     current_hardware_mentioned: ['Ryzen AI 9 HX 370', 'Ryzen AI 9 HX 470', 'Radeon 890M', 'GEEKOM A9 Max', 'Beelink SER8', 'Minisforum UM890 Pro'],
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     heroImage: '/images/geekom-a9-max-local-ai-review-overview-hero-en.webp',
     affiliateDisclosure: true,
@@ -18,11 +19,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'GEEKOM A9 Max Review (2026): Is It the Best Mini PC for Local AI?',
     seoTitle: 'GEEKOM A9 Max Review 2026 — Local AI & Home Server',
     intro:
-      'The GEEKOM A9 Max is a premium mini PC built on the AMD Ryzen AI 9 HX 370 or HX 470 (12 cores, Radeon 890M, up to 128 GB DDR5). For a local-AI smart home it is the headroom pick: it runs Home Assistant, Frigate, and a 7B–13B model on Ollama with room to spare. But its price has moved significantly since launch — GEEKOM\'s own current pricing runs $1,299–1,599 (GEEKOM official store list price, HX 370/32GB/1TB to HX 470/32GB/2TB), well above the $1,099–1,299 this review originally quoted. That gap changes the recommendation: this review verifies current specs and pricing against GEEKOM\'s own listing, sets honest expectations for local-LLM speed, and says exactly who should still buy it at today\'s price versus who should buy a Beelink SER8 instead.',
+      'The GEEKOM A9 Max is a premium mini PC built on the AMD Ryzen AI 9 HX 370 or HX 470 (12 cores, Radeon 890M, up to 128 GB DDR5). For a local-AI smart home it is the headroom pick: it runs Home Assistant, Frigate, and a 7B–13B model on Ollama with room to spare. The catch is price: on December 13, 2026 GEEKOM\'s US store showed $1,599 (regular price $2,079) for the HX 470/32 GB/2 TB version, well above the $1,099–1,299 this review originally quoted. This review checks specs and prices against GEEKOM\'s listing and independent reviews, sets honest expectations for local-LLM speed, and says who should buy it and who should buy a Beelink SER8 instead.',
     metaDescription:
       'GEEKOM A9 Max review 2026: Ryzen AI 9 HX 370/HX 470, Radeon 890M, up to 128GB DDR5, config prices. Runs Home Assistant + 7B–13B local LLM; premium verdict.',
     twitterDescription:
-      'GEEKOM A9 Max (2026): Ryzen AI 9 HX 370/HX 470, 128 GB DDR5 ceiling, Wi-Fi 7, now $1,299–1,599. The NPU does not speed up LLMs — RAM and the iGPU do. Here is who should actually buy it.',
+      'GEEKOM A9 Max (2026): Ryzen AI 9 HX 370/HX 470, 128 GB DDR5 ceiling, Wi-Fi 7, $1,599 on GEEKOM\'s US store. The NPU does not speed up Ollama; RAM and the iGPU do. Here is who should buy it.',
     readTime: '10 min read',
     educationalLevel: 'Intermediate',
     audience: 'Buyers deciding whether the GEEKOM A9 Max is worth its premium price for a local-AI home server',
@@ -35,20 +36,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen ai 9 hx 370 mini pc',
     ],
     leadAnswerBlock:
-      '**Yes, but only if you need the headroom — the GEEKOM A9 Max (Ryzen AI 9 HX 370/HX 470, Radeon 890M, up to 128 GB DDR5) is the most capable mini PC in this comparison set for local AI, and it now costs $1,299–1,599 (GEEKOM official store list price), roughly 1.6–2x the Beelink SER8\'s official $799 list price (24GB/1TB).** Buy it for the 128 GB RAM ceiling, dual NVMe, Wi-Fi 7, and vision headroom. Don\'t buy it just because the spec sheet says "AI" — if you only need Home Assistant plus a 7B model, the SER8 does that for well under two-thirds of the price.',
+      '**Yes, but only if you need the headroom: the GEEKOM A9 Max (Ryzen AI 9 HX 370/HX 470, Radeon 890M, up to 128 GB DDR5) has the highest RAM ceiling in this comparison set, and GEEKOM\'s US store showed $1,599 for the HX 470/32 GB/2 TB version on December 13, 2026, about twice the Beelink SER8\'s $799 list price (24GB/1TB).** Buy it for the 128 GB RAM ceiling, two NVMe slots, Wi-Fi 7, and USB4. Don\'t buy it just because the spec sheet says "AI": if you only need Home Assistant plus a 7B model, the SER8 does that for about half the price.',
     quickAnswerTop: {
       en: {
         question: 'Is the GEEKOM A9 Max good for local AI and Home Assistant?',
         answer:
-          'Yes, but it is a premium pick whose price has risen since launch. The Ryzen AI 9 HX 370 (12 cores/24 threads), Radeon 890M iGPU, and up to 128 GB of DDR5 run Home Assistant, Ollama, Whisper, and Frigate on one box with large headroom — a 7B–8B model is comfortable and 13B–14B (4-bit) fits with room for context. Its NPU (80 TOPS total on HX 370, 86 TOPS on HX 470) helps vision tasks like Frigate but does not accelerate local LLMs, which run on the CPU and iGPU. GEEKOM currently prices it at $1,299–1,599 (GEEKOM official store list price, volatile) — roughly 1.6–2x the Beelink SER8\'s official $799 list price (24GB/1TB) — so it is a headroom-and-future-proofing buy, not a value one.',
+          'Yes, but it is a premium pick. The Ryzen AI 9 HX 370 or HX 470 (12 cores/24 threads), Radeon 890M iGPU, and up to 128 GB of DDR5 run Home Assistant, Ollama, Whisper, and Frigate on one box with large headroom; a 7B–8B model is comfortable and 13B–14B (4-bit) fits with room for context. The NPU does not speed up Ollama or llama.cpp. GEEKOM\'s US store showed $1,599 for the HX 470/32 GB/2 TB version on December 13, 2026, about twice the Beelink SER8\'s $799 list price (24GB/1TB), so it is a headroom buy, not a value one.',
         bullets: [
           'CPU: Ryzen AI 9 HX 370 or HX 470 — 12 cores / 24 threads, Radeon 890M (16 CU, RDNA 3.5)',
           'RAM: 32 GB DDR5 standard, two SO-DIMM slots, up to 128 GB (user-replaceable)',
           'Local LLM (estimated from specs): 7B–8B comfortable, 13B–14B 4-bit fits; 64–128 GB opens 30B–70B (slow, bandwidth-limited)',
-          'NPU (80–86 TOPS total) helps Frigate vision, not LLM speed; the iGPU and RAM bandwidth set LLM latency',
-          'Price: GEEKOM lists $1,299 (HX370/32GB/1TB) to $1,599 (HX470/32GB/2TB) — a Beelink SER8 covers most needs from $799 (24GB/1TB, official store list price)',
+          'NPU does not speed up Ollama; RAM bandwidth and the iGPU set LLM speed',
+          'Price: $1,599 for HX470/32GB/2TB on GEEKOM\'s US store (December 13, 2026); a Beelink SER8 lists at $799 (24GB/1TB)',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -70,8 +71,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'The GEEKOM A9 Max is a premium Ryzen AI 9 mini PC, now priced at $1,299–1,599, that runs Home Assistant plus a 7B–13B local LLM with a 128 GB RAM ceiling for headroom a Beelink SER8 cannot match.' },
-      { type: 'plain-terms', content: 'A mini PC is a small, quiet computer you can leave on all day. The A9 Max is a high-end one: a fast processor, strong built-in graphics, and space for a lot of memory. That memory ceiling is why it can run bigger AI models than cheaper boxes — but it now costs considerably more than it did at launch, and its dedicated AI chip (the NPU) helps camera detection, not the chat model.' },
+      { type: 'one-sentence', content: 'The GEEKOM A9 Max is a premium Ryzen AI 9 mini PC, $1,599 on GEEKOM\'s US store for the HX 470/32 GB/2 TB version, that runs Home Assistant plus a 7B–13B local LLM with a 128 GB RAM ceiling a Beelink SER8 cannot match.' },
+      { type: 'plain-terms', content: 'A mini PC is a small computer you can leave on all day. The A9 Max is a high-end one: a fast processor, strong built-in graphics, and space for a lot of memory. That memory ceiling is why it can run bigger AI models than cheaper boxes. It costs considerably more than it did at launch, and its dedicated AI chip (the NPU) does not make the chat model faster in common tools such as Ollama.' },
     ],
     sections: {
       disclosure: {
@@ -87,9 +88,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'The A9 Max runs Home Assistant, Frigate, Whisper, and a 7B–13B local LLM on one box with real headroom',
           'Ryzen AI 9 HX 370/HX 470: 12 cores/24 threads, Radeon 890M iGPU, up to 128 GB DDR5 (two user-replaceable SO-DIMMs)',
-          'Price has risen sharply since launch — GEEKOM now lists $1,299–1,599 (GEEKOM official store list price), not the $1,099–1,299 this review originally quoted',
-          'Local-LLM speed comes from the iGPU and RAM bandwidth — the 80–86-TOPS NPU accelerates vision, not chat models',
-          'At current pricing it is roughly 1.6–2x a [Beelink SER8](/smart-home/beelink-ser8-local-ai-review) ($799 for 24GB/1TB, official store list price) — buy it for the 128 GB ceiling, dual NVMe, and Wi-Fi 7, not to save money',
+          'GEEKOM\'s US store showed $1,599 (regular $2,079) for HX 470/32 GB/2 TB on December 13, 2026, above the $1,099–1,299 this review originally quoted',
+          'Local-LLM speed comes from the iGPU and RAM bandwidth; the NPU does not speed up Ollama or llama.cpp',
+          'At $1,599 it is about twice a [Beelink SER8](/smart-home/beelink-ser8-local-ai-review) ($799 list for 24GB/1TB); buy it for the 128 GB ceiling, two NVMe slots, and Wi-Fi 7, not to save money',
           'Made in China — factor 2026 US/EU import measures into landed cost (see trade note)',
         ],
       },
@@ -99,7 +100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Buy the GEEKOM A9 Max if you want a single mini PC that runs a local-AI smart home with years of headroom, and the current price premium over a Beelink SER8 is one you\'re willing to pay for that headroom.** Its 12-core Ryzen AI 9, Radeon 890M iGPU, and 128 GB RAM ceiling make it the most future-proof box in this comparison set. If your goal is the cheapest capable machine, stop here and read the SER8 review instead — the A9 Max is overkill for a hub plus a single 7B model.\n\n**Don\'t buy the A9 Max just because it says "AI."** If you only want Home Assistant and a few Zigbee devices, it is overkill. If you want Home Assistant + local AI + Frigate + storage + automation on one machine, it becomes much easier to justify — but only at a price you\'ve actually checked, not the number this page had at launch.',
         affiliateLinks: [
-          { label: 'Check current GEEKOM A9 Max price', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,299–1,599' },
+          { label: 'Check current GEEKOM A9 Max price', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       whoShouldBuy: {
@@ -123,7 +124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: 'Specifications',
         content:
-          '**All specs below were verified directly against GEEKOM\'s own current product listing in August 2026.** GEEKOM sells two CPU variants under the A9 Max name: the HX 370 (80 TOPS total AI performance) and the newer, pricier "2026 Edition" HX 470 (86 TOPS total, 55 TOPS from the NPU) — confirm which one you\'re buying, since pricing and TOPS figures differ.',
+          '**The specs below come from GEEKOM\'s own product listing, cross-checked with independent reviews.** GEEKOM sells two CPU variants under the A9 Max name: the HX 370 (80 TOPS total AI performance) and the newer "2026 Edition" HX 470 (86 TOPS total, 55 TOPS from the NPU). Confirm which one you are buying, since price and TOPS figures differ.',
         columns: ['Spec', 'GEEKOM A9 Max'],
         rows: [
           { Spec: 'CPU', 'GEEKOM A9 Max': 'AMD Ryzen AI 9 HX 370 or HX 470 (Zen 5, 4 nm)' },
@@ -132,13 +133,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Spec: 'NPU', 'GEEKOM A9 Max': 'XDNA 2 — 80 TOPS total (HX 370) or 86 TOPS total / 55 TOPS NPU (HX 470)' },
           { Spec: 'RAM', 'GEEKOM A9 Max': '32 GB DDR5 SO-DIMM standard; 2 slots; up to 128 GB (user-replaceable, dual-channel)' },
           { Spec: 'Storage', 'GEEKOM A9 Max': 'M.2 2280 NVMe Gen4 (up to 4 TB) + M.2 2230 NVMe Gen4 (up to 4 TB); 1–2 TB shipped' },
-          { Spec: 'Ports', 'GEEKOM A9 Max': '2× USB4 (40 Gbps, DP-Alt, PD), 5× USB-A 3.2 Gen2 (10 Gbps), 2× HDMI 2.1 (4K@120Hz), SD 4.0 reader, 3.5 mm' },
+          { Spec: 'Ports', 'GEEKOM A9 Max': '2× USB4 (40 Gbps, DP-Alt, PD), 5× USB-A 3.2 Gen2, 1× USB 2.0, 2× HDMI 2.1 (4K@120Hz), SD 4.0 reader, 3.5 mm' },
           { Spec: 'Networking', 'GEEKOM A9 Max': '2× 2.5GbE, Wi-Fi 7 (3D spatial antennas), Bluetooth 5.4' },
           { Spec: 'Displays', 'GEEKOM A9 Max': 'Up to four 4K displays, or a single 8K display' },
           { Spec: 'TDP', 'GEEKOM A9 Max': '54 W' },
           { Spec: 'Dimensions', 'GEEKOM A9 Max': '135 × 132 × 46 mm' },
           { Spec: 'OS', 'GEEKOM A9 Max': 'Windows 11 Pro 24H2 (Linux/Proxmox install supported)' },
-          { Spec: 'Price (32GB/1TB, HX370)', 'GEEKOM A9 Max': '$1,299 (GEEKOM official store list price — volatile, check current price)' },
+          { Spec: 'Price (32GB/1TB, HX370)', 'GEEKOM A9 Max': '$1,299 on October 25, 2026 (no longer shown on the product page on December 13, 2026)' },
         ],
         items: [
           'No discrete GPU: all AI inference runs on the CPU and Radeon 890M iGPU sharing system RAM.',
@@ -162,11 +163,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Model size': '70B+', 'Fit on A9 Max': 'Loads at 128GB, slow', Verdict: 'Not the machine to buy specifically for this workload' },
         ],
         items: [
-          'Ollama, LM Studio, and llama.cpp all run well; the Radeon 890M is used through Vulkan or ROCm backends.',
-          'The NPU accelerates vision workloads such as Frigate object detection — it does not speed up local LLMs, which the runtimes place on the CPU/iGPU. Don\'t buy this expecting the advertised TOPS number to translate into faster chat responses.',
+          'Ollama, LM Studio, and llama.cpp run on this hardware; the Radeon 890M can be used through Vulkan, or through ROCm, which may need extra setup on an integrated GPU.',
+          'The NPU does not speed up Ollama or llama.cpp; AMD\'s [Lemonade server](https://github.com/lemonade-sdk/lemonade) can run some models on XDNA 2 NPUs. For cameras, [Frigate\'s docs](https://docs.frigate.video/configuration/object_detectors/) list AMD XDNA 2 only as a community-supported option, currently qualified on Ryzen AI Max 300, so plan on a supported accelerator such as a Coral.',
           'Home Assistant plus Ollama plus Whisper plus Frigate fit together on 32 GB; add RAM if you want a larger model alongside camera recording.',
-          '54 W sustained under load keeps always-on running cost modest; see [Ollama on Home Assistant](/smart-home/home-assistant-ollama-integration) to wire the model in.',
+          'The APU is configured for 54 W; [Clubic measured](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html) up to 95.2 W at the wall for the whole HX 470 unit and about 40 W in everyday use. See [Ollama on Home Assistant](/smart-home/home-assistant-ollama-integration) to wire the model in.',
           'For VRAM and quantization depth across boxes, see the cross-cluster [local LLM hardware guide](/local-llms/local-llm-hardware-guide).',
+          'One independent figure: [Windows Central](https://www.windowscentral.com/hardware/desktops/geekom-a9-max-review) reports about 25 tokens per second for gpt-oss:20b on the HX 370 version (LM Studio, Radeon 890M, 4k context, 16 GB assigned to the iGPU). PromptQuorum has not tested this unit.',
+          'Check the memory layout before you buy: [Notebookcheck](https://www.notebookcheck.net/Geekom-A9-Max-focuses-on-upgradeability-but-is-it-really-worth-it.1308532.0.html) reviewed a unit with a single 32 GB module, which limits memory bandwidth and iGPU performance, while Clubic\'s unit had two 16 GB modules.',
         ],
         affiliateLinks: [
           { label: 'Check current GEEKOM A9 Max price', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC' },
@@ -187,21 +190,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-config',
         title: 'Which Configuration Should You Buy?',
         content:
-          '**GEEKOM currently sells the A9 Max as HX370/32GB/1TB, HX370/32GB/2TB, and HX470/32GB/2TB, with 64GB and 128GB reachable via the user-replaceable SO-DIMM slots.** Prices below reflect GEEKOM\'s own listing — always verify the live price and any active discount code before buying.',
+          '**GEEKOM has sold the A9 Max as HX370/32GB/1TB, HX370/32GB/2TB, and HX470/32GB/2TB, with 64 GB and 128 GB reachable through the two SO-DIMM slots.** On December 13, 2026 the US product page showed a price only for the HX 470 version; the HX 370 figures below are GEEKOM\'s list prices of October 25, 2026. Check the live price before buying.',
         columns: ['Configuration', 'Official list price', 'Best for'],
         rows: [
-          { Configuration: 'HX370 / 32GB / 1TB', 'Official list price': '$1,299', 'Best for': 'Home Assistant, office, development, small local models — buy if price is the priority' },
-          { Configuration: 'HX370 / 32GB / 2TB', 'Official list price': '$1,399', 'Best for': 'Best overall starting point — enough RAM for most users, enough storage for several local models' },
-          { Configuration: 'HX470 / 32GB / 2TB ("2026 Edition")', 'Official list price': '$1,599', 'Best for': 'Only if extra NPU TOPS or the newer CPU matter to you — doesn\'t speed up local LLMs' },
+          { Configuration: 'HX370 / 32GB / 1TB', 'Official list price': '$1,299 (October 25, 2026)', 'Best for': 'Home Assistant, office, development, small local models — buy if price is the priority' },
+          { Configuration: 'HX370 / 32GB / 2TB', 'Official list price': '$1,399 (October 25, 2026)', 'Best for': 'Lower-cost start with enough RAM and storage, if still on sale' },
+          { Configuration: 'HX470 / 32GB / 2TB ("2026 Edition")', 'Official list price': '$1,599 (regular $2,079)', 'Best for': 'The version priced on the US store now; NPU gain does not speed up Ollama' },
           { Configuration: '64GB (self-upgraded)', 'Official list price': 'Base price + SO-DIMM kit cost', 'Best for': 'Serious local AI — our preferred configuration if available at a reasonable premium' },
           { Configuration: '128GB (self-upgraded)', 'Official list price': 'Base price + SO-DIMM kit cost', 'Best for': 'Only with a specific workload that needs it — large models, multiple services, heavy RAG' },
         ],
         items: [
-          'GEEKOM frequently runs discount codes (e.g. 10–15% off) — check for an active promo before paying list price.',
+          'On December 13, 2026 GEEKOM advertised a $200 discount code for the HX 470 version; check whether a promo is active before paying.',
           'Don\'t buy 128 GB simply because the spec sheet supports it — price the RAM upgrade and match it to an actual workload first.',
         ],
         affiliateLinks: [
-          { label: 'Check HX370/32GB/2TB price', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX370/32GB/2TB', productCategory: 'Mini PC', priceRange: '$1,399' },
+          { label: 'Check HX470/32GB/2TB price', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX470/32GB/2TB', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       vsSer8: {
@@ -215,7 +218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Factor: 'Storage', 'A9 Max': '2× NVMe (2280+2230)', 'Beelink SER8': '2× NVMe (1× SATA)' },
           { Factor: 'Networking', 'A9 Max': '2× 2.5GbE, Wi-Fi 7', 'Beelink SER8': '1× 2.5GbE, Wi-Fi 6' },
           { Factor: 'USB4', 'A9 Max': '2 ports', 'Beelink SER8': 'None' },
-          { Factor: 'Price (official list)', 'A9 Max': '$1,299–1,599', 'Beelink SER8': '$799 (24GB/1TB) / 32GB: check listing' },
+          { Factor: 'Price (official list)', 'A9 Max': '$1,599 (HX470/32GB/2TB)', 'Beelink SER8': '$799 (24GB/1TB) / 32GB: check listing' },
           { Factor: 'Best for', 'A9 Max': 'Maximum headroom, years of runway', 'Beelink SER8': 'Best value for HA + a 7B model' },
         ],
         items: [
@@ -232,7 +235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'A9 Max vs Minisforum UM890 Pro',
         content: '**Another comparison worth making before you buy.**',
         items: [
-          '**Buy the UM890 Pro** for value and local-AI capability with an OCuLink port that keeps a discrete-GPU upgrade path open — its official store lists $439.90 barebone and $823.90 with 32 GB/1TB (currently sold out), still well under the A9 Max.',
+          '**Buy the UM890 Pro** for value and local-AI capability with an OCuLink port that keeps a discrete-GPU upgrade path open — its official store lists $439.90 barebone and $823.90 with 32 GB/1TB (sold out on 12 December 2026), still well under the A9 Max.',
           '**Buy the A9 Max** for maximum compact-system headroom and connectivity — its strongest differentiators are the Radeon 890M, up to 128 GB, Wi-Fi 7, dual 2.5GbE, and dual USB4 in a genuinely premium compact platform.',
           'If the UM890 Pro is substantially cheaper at purchase time — which it usually is — the value argument favors Minisforum. We\'re not going to hide that on this page; it actually makes the eventual A9 Max recommendation more credible when we do point to it.',
         ],
@@ -248,12 +251,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Current price': '~$600–700', 'Our take': 'Easy call — but GEEKOM doesn\'t price it this low; this tier belongs to the SER8/UM890 Pro' },
           { 'Current price': '~$800–1,000', 'Our take': 'Strong recommendation for serious local AI, if you find it at this price' },
-          { 'Current price': '~$1,100–1,300', 'Our take': 'Buy only if you need the RAM/connectivity headroom — GEEKOM\'s current entry price' },
-          { 'Current price': '~$1,500+', 'Our take': 'Compare very carefully against discrete-GPU desktop systems before buying' },
+          { 'Current price': '~$1,300–1,600', 'Our take': 'Buy only if you need the RAM and connectivity headroom; GEEKOM\'s current level' },
+          { 'Current price': '~$1,700+', 'Our take': 'Compare very carefully against discrete-GPU desktop systems before buying' },
         ],
         items: [
-          '**Price rule we\'d apply ourselves:** if the A9 Max is only ~$100–200 more than the closest alternative at the moment you\'re buying, the extra headroom is usually worthwhile. If the premium is several hundred dollars — which is the current situation at GEEKOM\'s $1,299–1,599 pricing versus the SER8\'s $799 — compare the SER8 and UM890 Pro seriously before buying.',
-          'GEEKOM\'s pricing has moved up materially since this review first published — treat any dollar figure on this page as a snapshot of GEEKOM\'s official store list price, not a promise.',
+          '**Price rule we\'d apply ourselves:** if the A9 Max is only ~$100–200 more than the closest alternative when you buy, the extra headroom is usually worthwhile. If the premium is several hundred dollars, as with $1,599 against the SER8\'s $799 (with less RAM and storage in that configuration), compare the SER8 and UM890 Pro seriously first.',
+          'GEEKOM\'s pricing has moved up since this review first published; treat any dollar figure here as a snapshot of the official store price, not a promise.',
         ],
       },
       prosCons: {
@@ -266,12 +269,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '12-core Ryzen AI 9 with Radeon 890M — strong iGPU for a mini PC',
           'User-replaceable SO-DIMM RAM and dual M.2 slots — you can upgrade later',
           'Wi-Fi 7, dual 2.5GbE, two USB4 ports — well connected for a home server',
-          'Runs at a modest 54 W for an always-on box',
+          '54 W APU configuration in a compact chassis',
           '**Cons**',
-          'Expensive — $1,299–1,599, well above this review\'s original $1,099–1,299 figure',
-          'The NPU does not accelerate local LLMs — a common misconception this page exists partly to correct',
+          'Expensive: $1,599 for the HX 470 version, well above this review\'s original $1,099–1,299 figure',
+          'The NPU does not speed up Ollama or llama.cpp, a common misconception this page corrects',
           'iGPU + shared-memory design is bandwidth-limited for very large models',
-          'Active cooling — it is not silent under sustained load, despite marketing language',
+          'Active cooling: not silent under heavy load ([Clubic](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html) measured above 45 dB)',
           'Overkill if you only run Home Assistant plus a 7B model',
         ],
       },
@@ -281,22 +284,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**The A9 Max is manufactured in China, so its landed price reflects 2026 trade measures — a reason to treat any price as a moving target.** The facts below are buyer context, not editorial opinion.',
         items: [
-          'US: Section 301 tariffs on Chinese electronics remain in force in 2026; the separate 2025 "IEEPA" tariffs were struck down by the Supreme Court in February 2026 and replaced by a temporary, capped Section 122 tariff. The sub-$800 duty-free "de minimis" exemption for direct imports has also ended.',
-          'EU (affects DE/FR): there is no broad EU tariff on finished mini PCs, but from July 2026 the €150 duty-free threshold on low-value direct-from-China parcels was removed and a small per-parcel handling fee added.',
-          'Net effect: verify the current price at the retailer before buying — the figures in this review are indicative and based on GEEKOM\'s official store list price.',
+          'US: Section 301 tariffs on many Chinese goods remain; the 2025 "IEEPA" tariffs were struck down by the Supreme Court in February 2026, the temporary Section 122 surcharge expired on July 24, 2026 as new Section 301 duties took effect, and the sub-$800 "de minimis" exemption has ended.',
+          'EU (affects DE/FR): since July 1, 2026 a temporary €3 customs duty per item category applies to low-value parcels up to €150 from outside the EU, and an EU handling fee was scheduled from November 1, 2026.',
+          'Net effect: verify the current price at the retailer before buying; the figures in this review are indicative.',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: 'Where to Buy & Current Price',
         content:
-          '**Prices move week to week, so check the live price rather than trusting a fixed figure.** GEEKOM\'s own store lists the HX370/32GB/1TB configuration at $1,299, HX370/32GB/2TB at $1,399, and the newer HX470/32GB/2TB "2026 Edition" at $1,599 — GEEKOM has also run promotional discount codes on its own store.',
+          '**Prices move often, so check the live price.** On December 13, 2026 GEEKOM\'s US store showed the HX 470/32 GB/2 TB "2026 Edition" at $1,599 (regular price $2,079) with a $200 discount code advertised. [TechRadar](https://www.techradar.com/computing/geekom-a9-max-mini-pc-2026-review) reported an HX 370 base configuration from $1,399 on the US store.',
         items: [
           'Confirm the exact SKU (HX 370 vs HX 470, RAM and storage capacity) before ordering — pricing and specs differ, and GEEKOM has sold multiple generations under the "A9 Max" name.',
           'Check for an active discount code at checkout — GEEKOM has run 10–15% off promotions on its own store.',
         ],
         affiliateLinks: [
-          { label: 'Check current price — GEEKOM official store', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,299–1,599' },
+          { label: 'Check current price — GEEKOM official store', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       alternatives: {
@@ -307,14 +310,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'GEEKOM A9 Max vs. Beelink SER8 spec comparison: Ryzen AI 9 HX 370 (12c/24t) with a 128 GB RAM ceiling and 7B–70B model fit versus Ryzen 7 8845HS (8c/16t) with a ~64–96 GB ceiling and 7B–14B comfortable fit.',
         columns: ['Mini PC', 'Price (approx.)', 'RAM ceiling', 'Best for'],
         rows: [
-          { 'Mini PC': 'GEEKOM A9 Max', 'Price (approx.)': '$1,299–1,599', 'RAM ceiling': '128 GB', 'Best for': 'Maximum headroom + connectivity' },
+          { 'Mini PC': 'GEEKOM A9 Max', 'Price (approx.)': '$1,599 (HX470/2TB)', 'RAM ceiling': '128 GB', 'Best for': 'Maximum headroom + connectivity' },
           { 'Mini PC': 'Beelink SER8', 'Price (approx.)': '$799 (24GB/1TB)', 'RAM ceiling': '~64–96 GB', 'Best for': 'Best value for HA + 7B model' },
           { 'Mini PC': 'Minisforum UM890 Pro', 'Price (approx.)': '$439.90–823.90', 'RAM ceiling': '~96 GB', 'Best for': 'Value + eGPU upgrade path via OCuLink' },
-          { 'Mini PC': 'GMKtec G3 Plus', 'Price (approx.)': '$399.99–499.99 (list, sold out)', 'RAM ceiling': '32 GB', 'Best for': 'Budget HA hub, light AI as a bonus' },
-          { 'Mini PC': 'Beelink EQ14', 'Price (approx.)': '$385 (list, pre-order)', 'RAM ceiling': '16 GB', 'Best for': 'Budget HA, dual 2.5GbE' },
+          { 'Mini PC': 'GMKtec G3 Plus', 'Price (approx.)': '$329.99 (16GB/512GB list)', 'RAM ceiling': '32 GB', 'Best for': 'Budget HA hub, light AI as a bonus' },
+          { 'Mini PC': 'Beelink EQ14', 'Price (approx.)': '$389 (list, pre-order)', 'RAM ceiling': '16 GB', 'Best for': 'Budget HA, dual 2.5GbE' },
         ],
         items: [
-          '[Beelink SER8](/smart-home/beelink-ser8-local-ai-review) — the value pick: Ryzen 7 8845HS, runs a 7B model comfortably for well under two-thirds of the A9 Max\'s price',
+          '[Beelink SER8](/smart-home/beelink-ser8-local-ai-review): the value pick with Ryzen 7 8845HS, runs a 7B model comfortably at about half the A9 Max\'s price',
           '[Minisforum UM890 Pro](/smart-home/minisforum-um890-pro-local-ai-review) — adds an OCuLink port for an external GPU if you want faster large-model inference later, at a much lower entry price',
           '[Beelink EQ14](/smart-home/beelink-eq14-local-ai-review) — budget Intel N150 box for Home Assistant plus a tiny model',
           '[GMKtec G3 Plus](/smart-home/gmktec-g3-plus-local-ai-review) — another budget N150 option with upgradeable RAM',
@@ -328,7 +331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**This review has not been hands-on tested by PromptQuorum on a physical unit.** It is built from GEEKOM\'s own published specifications, independent third-party reviews, and price research, clearly separated so you know what\'s confirmed versus estimated.',
         items: [
           '**Manufacturer-confirmed:** CPU variants, RAM type and ceiling, storage interfaces, ports, TDP, dimensions, official pricing — sourced directly from GEEKOM\'s own product listing.',
-          '**Independent observations (third-party reviews, not PromptQuorum):** power draw under load, thermal and noise behavior, and real-world benchmark scores — cross-referenced from independent reviewers who have physically tested units.',
+          '**Independent observations (third-party reviews, not PromptQuorum):** power draw, noise, and model speed, taken from reviewers who had a unit, such as Clubic, Windows Central, TechRadar, and Notebookcheck.',
           '**PromptQuorum assessment:** local-AI and Home Assistant suitability, the comparison against the SER8 and UM890 Pro, and the buy/skip recommendations — editorial judgment applied to the confirmed specs and independent findings above, not a new physical test.',
         ],
       },
@@ -336,16 +339,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
-          { q: 'What is the current price of the GEEKOM A9 Max?', a: 'GEEKOM\'s own store lists the HX370/32GB/1TB configuration at $1,299, HX370/32GB/2TB at $1,399, and the newer HX470/32GB/2TB "2026 Edition" at $1,599 (GEEKOM official store list prices). This is materially higher than the $1,099–1,299 this review originally quoted — check the live price and any active discount code before buying.' },
+          { q: 'What is the current price of the GEEKOM A9 Max?', a: 'On December 13, 2026 GEEKOM\'s US store showed $1,599 (regular price $2,079) for the HX470/32GB/2TB "2026 Edition", with a $200 discount code advertised. The HX370 versions listed at $1,299 (1TB) and $1,399 (2TB) on October 25, 2026 were not priced on the product page. All are above the $1,099–1,299 this review originally quoted.' },
           { q: 'Can the GEEKOM A9 Max run local LLMs?', a: 'Yes. With 32 GB of RAM it comfortably runs a 7B–8B model on Ollama and fits a 13B–14B model at 4-bit quantization with room for context. This is estimated from its verified hardware rather than a fixed benchmark, because speed depends on the model, quantization, and backend.' },
           { q: 'How big a model fits in its RAM?', a: 'At 32 GB, up to a 13B–14B model at 4-bit is realistic. Upgrading to 64 GB opens 30B-class models, and the 128 GB ceiling lets a 70B model load at 4-bit — though very large models run slowly because the iGPU shares system memory and has no dedicated VRAM.' },
-          { q: 'Does the NPU make local LLMs faster?', a: 'No. The NPU (80 TOPS total on HX370, 86 TOPS on HX470) accelerates vision and some Windows AI features, but mainstream local-LLM runtimes such as Ollama and llama.cpp run the model on the CPU and Radeon 890M iGPU. Treat the NPU as a benefit for Frigate camera detection, not chat-model speed.' },
-          { q: 'Is the A9 Max good for Home Assistant and always-on use?', a: 'Yes. It runs Home Assistant, Ollama, Whisper, and Frigate together with headroom, and its 54 W sustained draw keeps always-on running cost modest. Its dual 2.5GbE and Wi-Fi 7 also suit a wired home-server role.' },
+          { q: 'Does the NPU make local LLMs faster?', a: 'Not in the common tools. Ollama and llama.cpp run the model on the CPU and Radeon 890M iGPU. AMD\'s Lemonade server can run some models on XDNA 2 NPUs. For Frigate cameras, the official docs list XDNA 2 only as community-supported, so do not count on the NPU.' },
+          { q: 'Is the A9 Max good for Home Assistant and always-on use?', a: 'Yes. It runs Home Assistant, Ollama, Whisper, and Frigate together with headroom. Plan for about 40 W in everyday use at the wall and up to 95.2 W under the heaviest load, as Clubic measured on the HX 470 version. Its two 2.5GbE ports and Wi-Fi 7 suit a home-server role.' },
           { q: 'Is the RAM upgradeable?', a: 'Yes. The A9 Max uses two standard DDR5 SO-DIMM slots that are user-replaceable, so you can start at 32 GB and move to 64 GB or 128 GB later. This is a genuine advantage over mini PCs with soldered memory.' },
-          { q: 'Is the A9 Max worth it over a Beelink SER8?', a: 'Only if you want the extra headroom. The SER8 runs Home Assistant plus a 7B model for roughly half to two-thirds of the A9 Max\'s current price. The A9 Max is worth the premium if you need the 128 GB RAM ceiling, dual NVMe, Wi-Fi 7, or vision headroom for the years ahead — not by default.' },
-          { q: 'Is the A9 Max better than the Minisforum UM890 Pro?', a: 'Not universally. The A9 Max\'s advantages are the Radeon 890M platform, 128 GB memory ceiling, Wi-Fi 7, dual 2.5GbE, and dual USB4. The UM890 Pro, at $439.90 barebone to $823.90 with 32 GB (currently sold out at the official store), is very often the better value choice — check current pricing on both before deciding.' },
+          { q: 'Is the A9 Max worth it over a Beelink SER8?', a: 'Only if you want the extra headroom. The SER8 runs Home Assistant plus a 7B model for about half of the A9 Max\'s $1,599. The A9 Max is worth the premium if you need the 128 GB RAM ceiling, two NVMe slots, Wi-Fi 7, or USB4 for the years ahead, not by default.' },
+          { q: 'Is the A9 Max better than the Minisforum UM890 Pro?', a: 'Not universally. The A9 Max\'s advantages are the Radeon 890M platform, 128 GB memory ceiling, Wi-Fi 7, dual 2.5GbE, and dual USB4. The UM890 Pro, at $439.90 barebone to $823.90 with 32 GB (sold out at the official store on 12 December 2026), is very often the better value choice — check current pricing on both before deciding.' },
           { q: 'Can it run 70B models?', a: 'A 128 GB configuration gives you enough system memory to experiment with large quantized models, but that does not mean 70B inference will be fast. If 70B performance is a primary requirement, a dedicated high-VRAM GPU system is generally the better choice.' },
-          { q: 'Where is the GEEKOM A9 Max made, and does that affect price?', a: 'It is manufactured in China. In 2026 US import measures (Section 301 tariffs, the end of the sub-$800 de minimis exemption) and the EU removal of the €150 low-value parcel exemption can affect landed cost, so check the current retailer price rather than relying on a fixed number.' },
+          { q: 'Where is the GEEKOM A9 Max made, and does that affect price?', a: 'It is manufactured in China. US import measures (Section 301 tariffs and the end of the sub-$800 de minimis exemption) and the EU\'s €3 duty on low-value parcels since July 1, 2026 can affect landed cost, so check the current retailer price.' },
+          { q: 'Is the HX 470 faster than the HX 370 for local LLMs?', a: 'Do not expect a large difference in Ollama. Both have 12 cores/24 threads and the Radeon 890M; the HX 470 boosts to 5.2 GHz (HX 370: 5.1 GHz) and is rated at 86 TOPS total against 80. [Gizmodo](https://gizmodo.com/geekom-a9-max-2026-review-not-much-max-about-it-2000779985)\'s reviewer advised the older Ryzen AI 300 version over the HX 470 for the price. PromptQuorum has not benchmarked either.' },
+          { q: 'How loud is the GEEKOM A9 Max and how much power does it use?', a: 'Clubic\'s review of the HX 470 version measured up to 95.2 W at the wall, about 65 W in heavy work and 40 W in everyday use, with fan noise above 45 dB under the heaviest loads. PromptQuorum has not tested this unit.' },
+          { q: 'Does the GEEKOM A9 Max have OCuLink or eGPU support?', a: 'GEEKOM\'s port list shows no OCuLink. It has two USB4 ports, which TechRadar names as a way to attach an external GPU. If OCuLink matters to you, the [Minisforum UM890 Pro](/smart-home/minisforum-um890-pro-local-ai-review) has it. PromptQuorum has not tested an external GPU on this unit.' },
         ],
       },
       relatedReading: {
@@ -367,9 +373,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'Review',
       name: 'GEEKOM A9 Max Review (2026): Is It the Best Mini PC for Local AI?',
       reviewBody:
-        'The GEEKOM A9 Max is a premium Ryzen AI 9 mini PC that runs Home Assistant plus a 7B–13B local LLM with a 128 GB RAM ceiling. Priced at $1,299–1,599 (up from $1,099–1,299 at launch), it is a headroom and future-proofing pick, roughly 1.6–2x a Beelink SER8.',
+        'The GEEKOM A9 Max is a premium Ryzen AI 9 mini PC that runs Home Assistant plus a 7B–13B local LLM with a 128 GB RAM ceiling. At $1,599 on GEEKOM\'s US store for the HX 470/32 GB/2 TB version (above the $1,099–1,299 quoted at launch), it is a headroom pick, about twice a Beelink SER8.',
       datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -395,20 +401,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'monthly',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-25',
-    last_full_refresh: '2026-08-25',
+    last_full_refresh: '2026-12-13',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     heroImage: '/images/geekom-a9-max-local-ai-review-overview-hero-de.webp',
     affiliateDisclosure: true,
     title: 'GEEKOM-A9-Max-Rezension (2026): Der beste Mini-PC für lokale KI?',
     seoTitle: 'GEEKOM-A9-Max-Rezension 2026 — Lokale KI & Heimserver',
     intro:
-      'Der GEEKOM A9 Max ist ein Premium-Mini-PC auf Basis des AMD Ryzen AI 9 HX 370 oder HX 470 (12 Kerne, Radeon 890M, bis zu 128 GB DDR5). Für ein Smart Home mit lokaler KI ist er die Wahl mit maximalem Spielraum: Er betreibt Home Assistant, Frigate und ein 7B–13B-Modell auf Ollama mit Reserve. Doch der Preis ist seit dem Launch deutlich gestiegen — GEEKOMs offizieller Store-Listenpreis in den USA liegt bei 1.299–1.599 $ (je nach Konfiguration und Rabattcode), deutlich über den 1.099–1.299 $, die diese Rezension ursprünglich nannte. Diese Lücke verändert die Empfehlung: Diese Rezension prüft aktuelle Spezifikationen und Preise gegen GEEKOMs eigenen Store, setzt ehrliche Erwartungen an die Geschwindigkeit lokaler LLMs und sagt genau, wer ihn zum heutigen Preis noch kaufen sollte — und wer stattdessen zum Beelink SER8 greifen sollte.',
+      'Der GEEKOM A9 Max ist ein Premium-Mini-PC mit AMD Ryzen AI 9 HX 370 oder HX 470 (12 Kerne, Radeon 890M, bis zu 128 GB DDR5). Für ein Smart Home mit lokaler KI ist er die Wahl mit viel Spielraum: Er betreibt Home Assistant, Frigate und ein 7B–13B-Modell auf Ollama mit Reserve. Der Haken ist der Preis: Am 13. Dezember 2026 zeigte GEEKOMs US-Store 1.599 $ (regulär 2.079 $) für die Variante HX 470/32 GB/2 TB, deutlich über den 1.099–1.299 $, die diese Rezension ursprünglich nannte. Diese Rezension gleicht Spezifikationen und Preise mit GEEKOMs Angebot und unabhängigen Tests ab, setzt ehrliche Erwartungen an die Geschwindigkeit lokaler LLMs und sagt, wer ihn kaufen sollte und wer besser zum Beelink SER8 greift.',
     metaDescription:
       'GEEKOM A9 Max Rezension 2026: Ryzen AI 9 HX 370/HX 470, Radeon 890M, bis 128 GB DDR5, Preis je Variante. Home Assistant + 7B–13B-LLM, Urteil zum Aufpreis.',
     twitterDescription:
-      'GEEKOM A9 Max (2026): Ryzen AI 9 HX 370/HX 470, 128-GB-DDR5-Obergrenze, Wi-Fi 7, jetzt ab 1.299 $ (US-Listenpreis). Der NPU beschleunigt keine LLMs — RAM und iGPU tun das. Wer ihn wirklich kaufen sollte.',
+      'GEEKOM A9 Max (2026): Ryzen AI 9 HX 370/HX 470, bis 128 GB DDR5, Wi-Fi 7, 1.599 $ im US-Store. Die NPU macht Ollama nicht schneller, RAM und iGPU tun das. Wer ihn kaufen sollte.',
     readTime: '10 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'Käufer, die entscheiden, ob sich der Aufpreis des GEEKOM A9 Max für einen lokalen KI-Heimserver lohnt',
@@ -421,20 +428,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen ai 9 hx 370 mini pc',
     ],
     leadAnswerBlock:
-      '**Ja, aber nur wenn Sie den Spielraum brauchen — der GEEKOM A9 Max (Ryzen AI 9 HX 370/HX 470, Radeon 890M, bis zu 128 GB DDR5) ist der leistungsfähigste Mini-PC in diesem Vergleich für lokale KI, und er kostet jetzt 1.299–1.599 $ (Listenpreis im offiziellen GEEKOM-Store), etwa das 1,6- bis 2-Fache des SER8-Listenpreises von 799 $ (24GB/1TB).** Kaufen Sie ihn für die 128-GB-RAM-Obergrenze, doppeltes NVMe, Wi-Fi 7 und Vision-Spielraum. Kaufen Sie ihn nicht nur, weil auf dem Datenblatt „KI" steht — wenn Sie nur Home Assistant plus ein 7B-Modell brauchen, erledigt das der SER8 für deutlich weniger als zwei Drittel des Preises.',
+      '**Ja, aber nur, wenn Sie den Spielraum brauchen: Der GEEKOM A9 Max (Ryzen AI 9 HX 370/HX 470, Radeon 890M, bis 128 GB DDR5) hat die höchste RAM-Obergrenze in diesem Vergleich, und GEEKOMs US-Store zeigte am 13. Dezember 2026 für die Variante HX 470/32 GB/2 TB 1.599 $, rund das Doppelte des Listenpreises des Beelink SER8 von 799 $ (24GB/1TB).** Kaufen Sie ihn wegen der 128-GB-Obergrenze, zweier NVMe-Steckplätze, Wi-Fi 7 und USB4. Kaufen Sie ihn nicht nur, weil im Datenblatt „KI“ steht: Wenn Sie nur Home Assistant plus ein 7B-Modell brauchen, erledigt das der SER8 für etwa den halben Preis.',
     quickAnswerTop: {
       de: {
         question: 'Ist der GEEKOM A9 Max gut für lokale KI und Home Assistant?',
         answer:
-          'Ja, aber er ist eine Premium-Wahl, deren Preis seit dem Launch gestiegen ist. Der Ryzen AI 9 HX 370 (12 Kerne/24 Threads), die Radeon-890M-iGPU und bis zu 128 GB DDR5 betreiben Home Assistant, Ollama, Whisper und Frigate auf einer Box mit großem Spielraum — ein 7B–8B-Modell läuft komfortabel, und 13B–14B (4-Bit) passt mit Raum für Kontext. Der NPU (80 TOPS gesamt beim HX 370, 86 TOPS beim HX 470) hilft bei Vision-Aufgaben wie Frigate, beschleunigt aber keine lokalen LLMs. GEEKOM verlangt aktuell 1.299–1.599 $ (Listenpreis im offiziellen Store, schwankend) — etwa das 1,6- bis 2-Fache des SER8-Listenpreises von 799 $ (24GB/1TB) —, ist also ein Kauf für Spielraum und Zukunftssicherheit, kein Preis-Leistungs-Kauf.',
+          'Ja, aber es ist eine Premium-Wahl. Der Ryzen AI 9 HX 370 oder HX 470 (12 Kerne/24 Threads), die Radeon-890M-iGPU und bis zu 128 GB DDR5 betreiben Home Assistant, Ollama, Whisper und Frigate auf einem Gerät mit viel Reserve; ein 7B–8B-Modell läuft komfortabel, 13B–14B (4-Bit) passt mit Platz für Kontext. Die NPU beschleunigt Ollama und llama.cpp nicht. GEEKOMs US-Store zeigte am 13. Dezember 2026 für HX 470/32 GB/2 TB 1.599 $, rund das Doppelte des SER8-Listenpreises von 799 $ (24GB/1TB). Es ist ein Kauf für Spielraum, nicht für Preis-Leistung.',
         bullets: [
           'CPU: Ryzen AI 9 HX 370 oder HX 470 — 12 Kerne / 24 Threads, Radeon 890M (16 CU, RDNA 3.5)',
           'RAM: 32 GB DDR5 im Standard, zwei SO-DIMM-Steckplätze, bis zu 128 GB (austauschbar)',
           'Lokales LLM (aus Specs geschätzt): 7B–8B komfortabel, 13B–14B in 4-Bit passt; 64–128 GB öffnet 30B–70B (langsam, bandbreitenbegrenzt)',
-          'NPU (80–86 TOPS gesamt) hilft bei Frigate-Vision, nicht bei LLM-Geschwindigkeit; iGPU und RAM-Bandbreite bestimmen die LLM-Latenz',
-          'Preis: GEEKOM listet 1.299–1.599 $ je nach Konfiguration (offizieller Store-Listenpreis) — ein Beelink SER8 deckt die meisten Bedürfnisse ab 799 $ (24GB/1TB, offizieller Listenpreis)',
+          'Die NPU beschleunigt Ollama nicht; RAM-Bandbreite und iGPU bestimmen das LLM-Tempo',
+          'Preis: 1.599 $ für HX470/32GB/2TB im US-Store (13. Dezember 2026); Beelink SER8 listet bei 799 $ (24GB/1TB)',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -456,8 +463,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Der GEEKOM A9 Max ist ein Premium-Mini-PC mit Ryzen AI 9, jetzt ab 1.299 $, der Home Assistant plus ein 7B–13B-lokales LLM mit einer 128-GB-RAM-Obergrenze betreibt, die ein Beelink SER8 nicht erreicht.' },
-      { type: 'plain-terms', content: 'Ein Mini-PC ist ein kleiner, leiser Computer, der den ganzen Tag laufen kann. Der A9 Max ist ein High-End-Modell: schneller Prozessor, starke integrierte Grafik und Platz für viel Speicher. Diese Speicherobergrenze ist der Grund, warum er größere KI-Modelle betreiben kann als günstigere Boxen — aber er kostet inzwischen deutlich mehr als beim Launch, und sein dedizierter KI-Chip (der NPU) hilft bei der Kameraerkennung, nicht beim Chat-Modell.' },
+      { type: 'one-sentence', content: 'Der GEEKOM A9 Max ist ein Premium-Mini-PC mit Ryzen AI 9, im US-Store 1.599 $ für HX 470/32 GB/2 TB, der Home Assistant plus ein lokales 7B–13B-LLM betreibt und mit bis zu 128 GB RAM Spielraum bietet, den ein Beelink SER8 nicht hat.' },
+      { type: 'plain-terms', content: 'Ein Mini-PC ist ein kleiner Computer, den man den ganzen Tag laufen lassen kann. Der A9 Max ist ein hochwertiger: schneller Prozessor, starke integrierte Grafik und Platz für viel Arbeitsspeicher. Deshalb laufen auf ihm größere KI-Modelle als auf günstigeren Boxen. Er kostet deutlich mehr als zum Marktstart, und sein KI-Chip (NPU) macht das Chatmodell in gängigen Werkzeugen wie Ollama nicht schneller.' },
     ],
     sections: {
       disclosure: {
@@ -473,9 +480,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Der A9 Max betreibt Home Assistant, Frigate, Whisper und ein 7B–13B-lokales LLM auf einer Box mit echtem Spielraum',
           'Ryzen AI 9 HX 370/HX 470: 12 Kerne/24 Threads, Radeon-890M-iGPU, bis zu 128 GB DDR5 (zwei austauschbare SO-DIMMs)',
-          'Der Preis ist seit dem Launch deutlich gestiegen — GEEKOM verlangt jetzt 1.299–1.599 $ (offizieller Store-Listenpreis), nicht die 1.099–1.299 $, die diese Rezension ursprünglich nannte',
-          'Lokale-LLM-Geschwindigkeit kommt von iGPU und RAM-Bandbreite — der 80–86-TOPS-NPU beschleunigt Vision, nicht Chat-Modelle',
-          'Zum aktuellen Preis kostet er etwa das 1,6- bis 2-Fache eines [Beelink SER8](/de/smart-home/beelink-ser8-local-ai-review) (799 $ für 24GB/1TB, offizieller Listenpreis) — kaufen Sie ihn für die 128-GB-Obergrenze, doppeltes NVMe und Wi-Fi 7, nicht um zu sparen',
+          'GEEKOMs US-Store zeigte am 13. Dezember 2026 1.599 $ (regulär 2.079 $) für HX 470/32 GB/2 TB, mehr als die ursprünglich genannten 1.099–1.299 $',
+          'Das LLM-Tempo kommt von iGPU und RAM-Bandbreite; die NPU beschleunigt Ollama und llama.cpp nicht',
+          'Mit 1.599 $ kostet er etwa das Doppelte eines [Beelink SER8](/de/smart-home/beelink-ser8-local-ai-review) (Listenpreis 799 $, 24GB/1TB); kaufen Sie ihn wegen 128 GB, zwei NVMe-Plätzen und Wi-Fi 7, nicht zum Sparen',
           'In China gefertigt — kalkulieren Sie die US-/EU-Importmaßnahmen 2026 in die Endkosten ein (siehe Zollhinweis)',
         ],
       },
@@ -485,7 +492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Kaufen Sie den GEEKOM A9 Max, wenn Sie einen einzelnen Mini-PC wollen, der ein Smart Home mit lokaler KI über Jahre mit Spielraum betreibt, und Sie bereit sind, den aktuellen Preisaufschlag gegenüber einem Beelink SER8 für diesen Spielraum zu zahlen.** Sein 12-Kern-Ryzen-AI-9, die Radeon-890M-iGPU und die 128-GB-RAM-Obergrenze machen ihn zur zukunftssichersten Box in diesem Vergleich. Wenn Ihr Ziel die günstigste fähige Maschine ist, lesen Sie stattdessen den SER8-Test — der A9 Max ist für eine Zentrale plus ein einzelnes 7B-Modell überdimensioniert.\n\n**Kaufen Sie den A9 Max nicht nur, weil „KI" draufsteht.** Wenn Sie nur Home Assistant und ein paar Zigbee-Geräte wollen, ist er überdimensioniert. Wenn Sie Home Assistant plus lokale KI plus Frigate plus Speicher plus Automatisierung auf einer Maschine wollen, wird er deutlich leichter zu rechtfertigen — aber nur zu einem Preis, den Sie tatsächlich geprüft haben, nicht zu der Zahl, die diese Seite beim Launch hatte.',
         affiliateLinks: [
-          { label: 'Aktuellen GEEKOM-A9-Max-Preis prüfen', url: 'https://www.geekom.de/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '1.299–1.599 $' },
+          { label: 'Aktuellen GEEKOM-A9-Max-Preis prüfen', url: 'https://www.geekom.de/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '1.599 $' },
         ],
       },
       whoShouldBuy: {
@@ -509,7 +516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: 'Spezifikationen',
         content:
-          '**Alle Spezifikationen unten wurden im August 2026 direkt gegen GEEKOMs eigenes aktuelles Angebot geprüft.** GEEKOM verkauft zwei CPU-Varianten unter dem Namen A9 Max: den HX 370 (80 TOPS Gesamt-KI-Leistung) und das neuere, teurere „2026 Edition"-Modell mit HX 470 (86 TOPS gesamt, 55 TOPS vom NPU) — prüfen Sie, welche Variante Sie kaufen, da sich Preis und TOPS-Werte unterscheiden.',
+          '**Die folgenden Spezifikationen stammen aus GEEKOMs eigenem Angebot und wurden mit unabhängigen Tests abgeglichen.** GEEKOM verkauft zwei CPU-Varianten unter dem Namen A9 Max: den HX 370 (80 TOPS Gesamt-KI-Leistung) und die neuere „2026 Edition“ mit HX 470 (86 TOPS gesamt, 55 TOPS NPU). Prüfen Sie, welche Sie kaufen, denn Preis und TOPS unterscheiden sich.',
         columns: ['Spezifikation', 'GEEKOM A9 Max'],
         rows: [
           { Spezifikation: 'CPU', 'GEEKOM A9 Max': 'AMD Ryzen AI 9 HX 370 oder HX 470 (Zen 5, 4 nm)' },
@@ -518,13 +525,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Spezifikation: 'NPU', 'GEEKOM A9 Max': 'XDNA 2 — 80 TOPS gesamt (HX 370) oder 86 TOPS gesamt / 55 TOPS NPU (HX 470)' },
           { Spezifikation: 'RAM', 'GEEKOM A9 Max': '32 GB DDR5-SO-DIMM im Standard; 2 Steckplätze; bis zu 128 GB (austauschbar, Dual-Channel)' },
           { Spezifikation: 'Speicher', 'GEEKOM A9 Max': 'M.2 2280 NVMe Gen4 (bis zu 4 TB) + M.2 2230 NVMe Gen4 (bis zu 4 TB); 1–2 TB im Lieferumfang' },
-          { Spezifikation: 'Anschlüsse', 'GEEKOM A9 Max': '2× USB4 (40 Gbit/s, DP-Alt, PD), 5× USB-A 3.2 Gen2 (10 Gbit/s), 2× HDMI 2.1 (4K@120Hz), SD-4.0-Leser, 3,5 mm' },
+          { Spezifikation: 'Anschlüsse', 'GEEKOM A9 Max': '2× USB4 (40 Gbit/s, DP-Alt, PD), 5× USB-A 3.2 Gen2, 1× USB 2.0, 2× HDMI 2.1 (4K@120Hz), SD-4.0-Leser, 3,5 mm' },
           { Spezifikation: 'Netzwerk', 'GEEKOM A9 Max': '2× 2,5GbE, Wi-Fi 7 (3D-Raumantennen), Bluetooth 5.4' },
           { Spezifikation: 'Displays', 'GEEKOM A9 Max': 'Bis zu vier 4K-Displays oder ein einzelnes 8K-Display' },
           { Spezifikation: 'TDP', 'GEEKOM A9 Max': '54 W' },
           { Spezifikation: 'Abmessungen', 'GEEKOM A9 Max': '135 × 132 × 46 mm' },
           { Spezifikation: 'Betriebssystem', 'GEEKOM A9 Max': 'Windows 11 Pro 24H2 (Linux/Proxmox-Installation unterstützt)' },
-          { Spezifikation: 'Preis (32GB/2TB, HX370)', 'GEEKOM A9 Max': 'ab 1.399 $ (offizieller Store-Listenpreis — schwankend, aktuellen Preis prüfen)' },
+          { Spezifikation: 'Preis (32GB/1TB, HX370)', 'GEEKOM A9 Max': '1.299 $ am 25. Oktober 2026 (am 13. Dezember 2026 nicht mehr auf der Produktseite)' },
         ],
         items: [
           'Keine dedizierte GPU: die gesamte KI-Inferenz läuft auf der CPU und der Radeon-890M-iGPU, die sich den System-RAM teilen.',
@@ -548,11 +555,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Modellgröße: '70B+', 'Passung auf A9 Max': 'Lädt bei 128 GB, langsam', Urteil: 'Nicht die Maschine, die man speziell dafür kaufen sollte' },
         ],
         items: [
-          'Ollama, LM Studio und llama.cpp laufen alle gut; die Radeon 890M wird über Vulkan- oder ROCm-Backends genutzt.',
-          'Der NPU beschleunigt Vision-Aufgaben wie die Frigate-Objekterkennung — er beschleunigt keine lokalen LLMs, die die Laufzeiten auf CPU/iGPU platzieren. Kaufen Sie nicht in Erwartung, dass sich der beworbene TOPS-Wert in schnellere Chat-Antworten übersetzt.',
+          'Ollama, LM Studio und llama.cpp laufen auf dieser Hardware; die Radeon 890M lässt sich über Vulkan nutzen oder über ROCm, das bei einer integrierten GPU zusätzliche Einrichtung erfordern kann.',
+          'Die NPU beschleunigt Ollama und llama.cpp nicht; AMDs [Lemonade Server](https://github.com/lemonade-sdk/lemonade) kann einige Modelle auf XDNA-2-NPUs ausführen. Für Kameras führt die [Frigate-Dokumentation](https://docs.frigate.video/configuration/object_detectors/) AMD XDNA 2 nur als von der Community unterstützt, derzeit qualifiziert für Ryzen AI Max 300. Planen Sie daher einen unterstützten Beschleuniger wie den Coral ein.',
           'Home Assistant plus Ollama plus Whisper plus Frigate passen gemeinsam auf 32 GB; fügen Sie RAM hinzu, wenn Sie ein größeres Modell neben der Kameraaufzeichnung wollen.',
-          'Anhaltende 54 W unter Last halten die Dauerbetriebskosten moderat; siehe [Ollama mit Home Assistant verbinden](/de/smart-home/home-assistant-ollama-integration), um das Modell einzubinden.',
+          'Die APU ist auf 54 W konfiguriert; [Clubic maß](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html) beim ganzen HX-470-Gerät bis zu 95,2 W an der Steckdose und etwa 40 W im Alltag. Siehe [Ollama in Home Assistant](/de/smart-home/home-assistant-ollama-integration), um das Modell einzubinden.',
           'Für VRAM- und Quantisierungstiefe über verschiedene Boxen hinweg siehe den [Hardware-Guide für lokale LLMs](/de/local-llms/local-llm-hardware-guide).',
+          'Ein unabhängiger Wert: [Windows Central](https://www.windowscentral.com/hardware/desktops/geekom-a9-max-review) berichtet von rund 25 Token pro Sekunde für gpt-oss:20b auf der HX-370-Variante (LM Studio, Radeon 890M, 4k Kontext, 16 GB für die iGPU). PromptQuorum hat dieses Gerät nicht getestet.',
+          'Prüfen Sie vor dem Kauf die Speicherbestückung: [Notebookcheck](https://www.notebookcheck.net/Geekom-A9-Max-focuses-on-upgradeability-but-is-it-really-worth-it.1308532.0.html) testete ein Gerät mit nur einem 32-GB-Modul, was Speicherbandbreite und iGPU-Leistung begrenzt; das Gerät von Clubic hatte zwei 16-GB-Module.',
         ],
         affiliateLinks: [
           { label: 'Aktuellen GEEKOM-A9-Max-Preis prüfen', url: 'https://www.geekom.de/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC' },
@@ -573,21 +582,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-config',
         title: 'Welche Konfiguration sollten Sie kaufen?',
         content:
-          '**GEEKOM verkauft den A9 Max aktuell als HX370/32GB/1TB, HX370/32GB/2TB und HX470/32GB/2TB, wobei 64 GB und 128 GB über die austauschbaren SO-DIMM-Steckplätze erreichbar sind.** Die Preise unten sind US-Listenpreise aus GEEKOMs offiziellem Store (am 2026-10-25 geprüft); Preise in Ihrem Land weichen ab — prüfen Sie vor dem Kauf immer den Live-Preis und einen eventuell aktiven Rabattcode.',
+          '**GEEKOM hat den A9 Max als HX370/32GB/1TB, HX370/32GB/2TB und HX470/32GB/2TB verkauft; 64 GB und 128 GB sind über die zwei SO-DIMM-Steckplätze möglich.** Am 13. Dezember 2026 zeigte die US-Produktseite nur für die HX-470-Version einen Preis; die HX-370-Werte sind GEEKOMs Listenpreise vom 25. Oktober 2026. Prüfen Sie vor dem Kauf den aktuellen Preis.',
         columns: ['Konfiguration', 'Listenpreis (US-Store)', 'Am besten für'],
         rows: [
-          { Konfiguration: 'HX370 / 32GB / 1TB', 'Listenpreis (US-Store)': '1.299 $', 'Am besten für': 'Home Assistant, Büro, Entwicklung, kleine lokale Modelle — kaufen, wenn der Preis Priorität hat' },
-          { Konfiguration: 'HX370 / 32GB / 2TB', 'Listenpreis (US-Store)': '1.399 $', 'Am besten für': 'Bester Gesamteinstieg — genug RAM für die meisten Nutzer, genug Speicher für mehrere lokale Modelle' },
-          { Konfiguration: 'HX470 / 32GB / 2TB („2026 Edition")', 'Listenpreis (US-Store)': '1.599 $', 'Am besten für': 'Nur bei Interesse an zusätzlichen NPU-TOPS oder neuerer CPU — beschleunigt lokale LLMs nicht' },
+          { Konfiguration: 'HX370 / 32GB / 1TB', 'Listenpreis (US-Store)': '1.299 $ (25. Oktober 2026)', 'Am besten für': 'Home Assistant, Büro, Entwicklung, kleine lokale Modelle — kaufen, wenn der Preis Priorität hat' },
+          { Konfiguration: 'HX370 / 32GB / 2TB', 'Listenpreis (US-Store)': '1.399 $ (25. Oktober 2026)', 'Am besten für': 'Günstigerer Einstieg mit genug RAM und Speicher, falls noch erhältlich' },
+          { Konfiguration: 'HX470 / 32GB / 2TB („2026 Edition")', 'Listenpreis (US-Store)': '1.599 $ (regulär 2.079 $)', 'Am besten für': 'Aktuell im US-Store bepreist; der NPU-Zuwachs beschleunigt Ollama nicht' },
           { Konfiguration: '64 GB (selbst aufgerüstet)', 'Listenpreis (US-Store)': 'Grundpreis + Kosten für SO-DIMM-Kit', 'Am besten für': 'Ernsthafte lokale KI — unsere bevorzugte Konfiguration, wenn zu vertretbarem Aufpreis verfügbar' },
           { Konfiguration: '128 GB (selbst aufgerüstet)', 'Listenpreis (US-Store)': 'Grundpreis + Kosten für SO-DIMM-Kit', 'Am besten für': 'Nur bei einem konkreten Workload, der es braucht — große Modelle, mehrere Dienste, umfangreiches RAG' },
         ],
         items: [
-          'GEEKOM bietet häufig Rabattcodes (z. B. 10–15 % Rabatt) an — prüfen Sie vor dem Kauf zum Listenpreis auf eine aktive Aktion.',
+          'Am 13. Dezember 2026 warb GEEKOM mit einem 200-$-Rabattcode für die HX-470-Version; prüfen Sie vor dem Bezahlen, ob eine Aktion läuft.',
           'Kaufen Sie nicht 128 GB nur, weil das Datenblatt es unterstützt — kalkulieren Sie das RAM-Upgrade und gleichen Sie es zuerst mit einem konkreten Workload ab.',
         ],
         affiliateLinks: [
-          { label: 'Preis für HX370/32GB/2TB prüfen', url: 'https://www.geekom.de/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX370/32GB/2TB', productCategory: 'Mini PC', priceRange: '1.399 $' },
+          { label: 'Preis für HX470/32GB/2TB prüfen', url: 'https://www.geekom.de/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX470/32GB/2TB', productCategory: 'Mini PC', priceRange: '1.599 $' },
         ],
       },
       vsSer8: {
@@ -601,7 +610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Faktor: 'Speicher', 'A9 Max': '2× NVMe (2280+2230)', 'Beelink SER8': '2× NVMe (1× SATA)' },
           { Faktor: 'Netzwerk', 'A9 Max': '2× 2,5GbE, Wi-Fi 7', 'Beelink SER8': '1× 2,5GbE, Wi-Fi 6' },
           { Faktor: 'USB4', 'A9 Max': '2 Anschlüsse', 'Beelink SER8': 'Keine' },
-          { Faktor: 'Preis (Listenpreis)', 'A9 Max': '1.299–1.599 $', 'Beelink SER8': '799 $ (24GB/1TB) / 32GB: Listing prüfen' },
+          { Faktor: 'Preis (Listenpreis)', 'A9 Max': '1.599 $ (HX470/32GB/2TB)', 'Beelink SER8': '799 $ (24GB/1TB) / 32GB: Listing prüfen' },
           { Faktor: 'Am besten für', 'A9 Max': 'Maximaler Spielraum, jahrelange Reserve', 'Beelink SER8': 'Beste Preis-Leistung für HA + 7B-Modell' },
         ],
         items: [
@@ -618,7 +627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'A9 Max vs. Minisforum UM890 Pro',
         content: '**Ein weiterer Vergleich, den Sie vor dem Kauf anstellen sollten.**',
         items: [
-          '**Kaufen Sie den UM890 Pro** für Preis-Leistung und lokale KI-Fähigkeit mit einem OCuLink-Anschluss, der einen Aufrüstpfad zu einer dedizierten GPU offenhält — im offiziellen Store kostet er 439,90 $ als Barebone und 823,90 $ mit 32 GB/1TB (derzeit ausverkauft), weiterhin deutlich unter dem A9 Max.',
+          '**Kaufen Sie den UM890 Pro** für Preis-Leistung und lokale KI-Fähigkeit mit einem OCuLink-Anschluss, der einen Aufrüstpfad zu einer dedizierten GPU offenhält — im offiziellen Store kostet er 439,90 $ als Barebone und 823,90 $ mit 32 GB/1TB (am 12. Dezember 2026 ausverkauft), weiterhin deutlich unter dem A9 Max.',
           '**Kaufen Sie den A9 Max** für maximalen Spielraum und Konnektivität in einem kompakten System — seine stärksten Unterscheidungsmerkmale sind die Radeon 890M, bis zu 128 GB, Wi-Fi 7, doppeltes 2,5GbE und doppeltes USB4 in einer echt hochwertigen kompakten Plattform.',
           'Wenn der UM890 Pro zum Kaufzeitpunkt deutlich günstiger ist — was meist der Fall ist —, spricht das Preis-Leistungs-Argument für Minisforum. Das verstecken wir auf dieser Seite nicht; es macht die eventuelle A9-Max-Empfehlung glaubwürdiger, wenn wir doch darauf verweisen.',
         ],
@@ -634,12 +643,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Aktueller Preis': '~600–700 $', 'Unsere Einschätzung': 'Leichte Empfehlung — aber so günstig bietet GEEKOM ihn aktuell nicht; diese Stufe gehört SER8/UM890 Pro' },
           { 'Aktueller Preis': '~800–1.000 $', 'Unsere Einschätzung': 'Starke Empfehlung für ernsthafte lokale KI, falls Sie ihn zu diesem Preis finden' },
-          { 'Aktueller Preis': '~1.100–1.300 $', 'Unsere Einschätzung': 'Nur bei konkretem Bedarf an RAM-/Konnektivitäts-Spielraum — GEEKOMs aktueller Einstiegspreis' },
-          { 'Aktueller Preis': '~1.500 $+', 'Unsere Einschätzung': 'Vor dem Kauf sehr genau mit Desktop-Systemen mit dedizierter GPU vergleichen' },
+          { 'Aktueller Preis': '~1.300–1.600 $', 'Unsere Einschätzung': 'Nur bei Bedarf an RAM- und Anschluss-Spielraum; GEEKOMs aktuelles Niveau' },
+          { 'Aktueller Preis': '~1.700 $+', 'Unsere Einschätzung': 'Vor dem Kauf sehr genau mit Desktop-Systemen mit dedizierter GPU vergleichen' },
         ],
         items: [
-          '**Preisregel, die wir selbst anwenden würden:** Wenn der A9 Max zum Kaufzeitpunkt nur ~100–200 $ mehr kostet als die nächstliegende Alternative, lohnt sich der zusätzliche Spielraum meist. Wenn der Aufpreis mehrere Hundert Dollar beträgt — was bei GEEKOMs aktuellem Preis von 1.299–1.599 $ gegenüber den 799 $ des SER8 der Fall ist —, vergleichen Sie SER8 und UM890 Pro ernsthaft, bevor Sie kaufen.',
-          'GEEKOMs Preise sind seit der Erstveröffentlichung dieser Rezension deutlich gestiegen — behandeln Sie jede Zahl auf dieser Seite als Momentaufnahme der US-Listenpreise im offiziellen Store, nicht als Versprechen.',
+          '**Preisregel, die wir selbst anwenden würden:** Kostet der A9 Max beim Kauf nur ~100–200 $ mehr als die nächste Alternative, lohnt sich der Spielraum meist. Beträgt der Aufpreis mehrere Hundert Dollar, wie bei 1.599 $ gegenüber 799 $ beim SER8 (dort mit weniger RAM und Speicher), sollten Sie SER8 und UM890 Pro ernsthaft vergleichen.',
+          'GEEKOMs Preise sind seit der Erstveröffentlichung gestiegen; behandeln Sie jede Dollar-Angabe hier als Momentaufnahme des offiziellen Store-Preises, nicht als Zusage.',
         ],
       },
       prosCons: {
@@ -652,12 +661,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '12-Kern-Ryzen-AI-9 mit Radeon 890M — starke iGPU für einen Mini-PC',
           'Austauschbarer SO-DIMM-RAM und zwei M.2-Steckplätze — Sie können später aufrüsten',
           'Wi-Fi 7, doppeltes 2,5GbE, zwei USB4-Anschlüsse — gut vernetzt für einen Heimserver',
-          'Läuft mit moderaten 54 W für eine Dauerbetrieb-Box',
+          '54-W-APU-Konfiguration im kompakten Gehäuse',
           '**Nachteile**',
-          'Teuer — 1.299–1.599 $ (offizieller Store-Listenpreis), deutlich über der ursprünglichen Zahl von 1.099–1.299 $ in dieser Rezension',
-          'Der NPU beschleunigt keine lokalen LLMs — ein verbreiteter Irrtum, den diese Seite teilweise richtigstellen soll',
+          'Teuer: 1.599 $ für die HX-470-Version, deutlich über dem ursprünglichen Wert von 1.099–1.299 $',
+          'Die NPU beschleunigt Ollama und llama.cpp nicht, ein verbreitetes Missverständnis',
           'iGPU- und geteiltes-Speicher-Design ist für sehr große Modelle bandbreitenbegrenzt',
-          'Aktive Kühlung — trotz Marketing-Sprache nicht lautlos unter Dauerlast',
+          'Aktive Kühlung: unter hoher Last nicht leise ([Clubic](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html) maß über 45 dB)',
           'Überdimensioniert, wenn Sie nur Home Assistant plus ein 7B-Modell betreiben',
         ],
       },
@@ -667,22 +676,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Der A9 Max wird in China gefertigt, sodass sein Endpreis die Handelsmaßnahmen 2026 widerspiegelt — ein Grund, jeden Preis als bewegliches Ziel zu behandeln.** Die folgenden Fakten sind Käuferkontext, keine redaktionelle Meinung.',
         items: [
-          'USA: Die Section-301-Zölle auf chinesische Elektronik gelten 2026 weiterhin; die separaten „IEEPA"-Zölle von 2025 wurden im Februar 2026 vom Obersten Gerichtshof gekippt und durch einen befristeten, gedeckelten Section-122-Zoll ersetzt. Die zollfreie „De-minimis"-Ausnahme unter 800 USD für Direktimporte ist ebenfalls entfallen.',
-          'EU (betrifft DE/FR): Es gibt keinen breiten EU-Zoll auf fertige Mini-PCs, aber ab Juli 2026 wurde die zollfreie 150-€-Grenze für geringwertige Direktsendungen aus China aufgehoben und eine kleine Bearbeitungsgebühr pro Sendung eingeführt.',
-          'Nettoeffekt: Prüfen Sie den aktuellen Preis beim Händler vor dem Kauf — die Zahlen in dieser Rezension sind indikativ und beziehen sich auf die US-Listenpreise im offiziellen Store.',
+          'USA: Section-301-Zölle auf viele chinesische Waren bestehen fort; die „IEEPA“-Zölle von 2025 kippte der Supreme Court im Februar 2026, der befristete Section-122-Aufschlag lief am 24. Juli 2026 aus, als neue Section-301-Zölle in Kraft traten, und die De-minimis-Ausnahme unter 800 USD ist beendet.',
+          'EU (betrifft DE/FR): Seit dem 1. Juli 2026 gilt ein befristeter Zoll von 3 € je Warenkategorie für Sendungen bis 150 € aus Drittländern; eine EU-Bearbeitungsgebühr war ab dem 1. November 2026 vorgesehen.',
+          'Fazit: Prüfen Sie vor dem Kauf den aktuellen Händlerpreis; die Zahlen in dieser Rezension sind Richtwerte.',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: 'Wo kaufen & aktueller Preis',
         content:
-          '**Die Preise ändern sich von Woche zu Woche, prüfen Sie also den Live-Preis statt einer festen Zahl zu vertrauen.** GEEKOMs offizieller US-Store listet die Konfiguration HX370/32GB/1TB zu 1.299 $, HX370/32GB/2TB zu 1.399 $ und die neuere HX470/32GB/2TB „2026 Edition" zu 1.599 $ (Listenpreise, am 2026-10-25 geprüft; Preise in Ihrem Land weichen ab).',
+          '**Preise ändern sich oft, prüfen Sie also den aktuellen Preis.** Am 13. Dezember 2026 zeigte GEEKOMs US-Store die HX 470/32 GB/2 TB „2026 Edition“ für 1.599 $ (regulär 2.079 $) mit beworbenem 200-$-Rabattcode. [TechRadar](https://www.techradar.com/computing/geekom-a9-max-mini-pc-2026-review) nannte für die HX-370-Basisversion im US-Store einen Preis ab 1.399 $.',
         items: [
           'Bestätigen Sie die genaue SKU (HX 370 vs. HX 470, RAM- und Speicherkapazität) vor der Bestellung — Preise und Spezifikationen unterscheiden sich, und GEEKOM hat mehrere Generationen unter dem Namen „A9 Max" verkauft.',
           'Prüfen Sie beim Checkout auf einen aktiven Rabattcode — GEEKOM hat in seinem eigenen Store 10–15 % Rabattaktionen durchgeführt.',
         ],
         affiliateLinks: [
-          { label: 'Aktuellen Preis prüfen — GEEKOM offizieller Store', url: 'https://www.geekom.de/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '1.299–1.599 $' },
+          { label: 'Aktuellen Preis prüfen — GEEKOM offizieller Store', url: 'https://www.geekom.de/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '1.599 $' },
         ],
       },
       alternatives: {
@@ -693,14 +702,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'GEEKOM A9 Max vs. Beelink SER8 im Spezifikationsvergleich: Ryzen AI 9 HX 370 (12K/24T) mit 128-GB-RAM-Obergrenze und 7B–70B-Modellpassung gegenüber Ryzen 7 8845HS (8K/16T) mit ~64–96-GB-Obergrenze und komfortabler 7B–14B-Passung.',
         columns: ['Mini-PC', 'Preis (ca.)', 'RAM-Obergrenze', 'Am besten für'],
         rows: [
-          { 'Mini-PC': 'GEEKOM A9 Max', 'Preis (ca.)': '1.299–1.599 $', 'RAM-Obergrenze': '128 GB', 'Am besten für': 'Maximaler Spielraum + Konnektivität' },
+          { 'Mini-PC': 'GEEKOM A9 Max', 'Preis (ca.)': '1.599 $ (HX470/2TB)', 'RAM-Obergrenze': '128 GB', 'Am besten für': 'Maximaler Spielraum + Konnektivität' },
           { 'Mini-PC': 'Beelink SER8', 'Preis (ca.)': '799 $ (24GB/1TB)', 'RAM-Obergrenze': '~64–96 GB', 'Am besten für': 'Beste Preis-Leistung für HA + 7B-Modell' },
           { 'Mini-PC': 'Minisforum UM890 Pro', 'Preis (ca.)': '439,90–823,90 $', 'RAM-Obergrenze': '~96 GB', 'Am besten für': 'Preis-Leistung + eGPU-Aufrüstpfad via OCuLink' },
-          { 'Mini-PC': 'GMKtec G3 Plus', 'Preis (ca.)': '399,99–499,99 $ (Liste, ausverkauft)', 'RAM-Obergrenze': '32 GB', 'Am besten für': 'Günstige HA-Zentrale, leichte KI als Bonus' },
-          { 'Mini-PC': 'Beelink EQ14', 'Preis (ca.)': '385 $ (Liste, Vorbestellung)', 'RAM-Obergrenze': '16 GB', 'Am besten für': 'Günstige HA, doppeltes 2,5GbE' },
+          { 'Mini-PC': 'GMKtec G3 Plus', 'Preis (ca.)': '329,99 $ (16GB/512GB, Liste)', 'RAM-Obergrenze': '32 GB', 'Am besten für': 'Günstige HA-Zentrale, leichte KI als Bonus' },
+          { 'Mini-PC': 'Beelink EQ14', 'Preis (ca.)': '389 $ (Liste, Vorbestellung)', 'RAM-Obergrenze': '16 GB', 'Am besten für': 'Günstige HA, doppeltes 2,5GbE' },
         ],
         items: [
-          '[Beelink SER8](/de/smart-home/beelink-ser8-local-ai-review) — die Preis-Leistungs-Wahl: Ryzen 7 8845HS, betreibt komfortabel ein 7B-Modell für deutlich weniger als zwei Drittel des A9-Max-Preises',
+          '[Beelink SER8](/de/smart-home/beelink-ser8-local-ai-review): die Preis-Leistungs-Wahl mit Ryzen 7 8845HS, betreibt ein 7B-Modell komfortabel für etwa den halben Preis des A9 Max',
           '[Minisforum UM890 Pro](/de/smart-home/minisforum-um890-pro-local-ai-review) — bietet einen OCuLink-Anschluss für eine externe GPU, falls Sie später schnellere Inferenz großer Modelle wollen, zu deutlich niedrigerem Einstiegspreis',
           '[Beelink EQ14](/de/smart-home/beelink-eq14-local-ai-review) — günstige Intel-N150-Box für Home Assistant plus ein winziges Modell',
           '[GMKtec G3 Plus](/de/smart-home/gmktec-g3-plus-local-ai-review) — eine weitere günstige N150-Option mit aufrüstbarem RAM',
@@ -711,10 +720,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'methodology',
         title: 'Wie wir dieses Gerät bewerten',
         content:
-          '**Diese Rezension wurde nicht praktisch an einem physischen Gerät von PromptQuorum getestet.** Er basiert auf GEEKOMs eigenen veröffentlichten Spezifikationen, unabhängigen Testquellen und Preisrecherche, klar getrennt, damit Sie wissen, was bestätigt und was geschätzt ist.',
+          '**Diese Rezension wurde nicht praktisch an einem physischen Gerät von PromptQuorum getestet.** Sie basiert auf GEEKOMs eigenen veröffentlichten Spezifikationen, unabhängigen Testquellen und Preisrecherche, klar getrennt, damit Sie wissen, was bestätigt und was geschätzt ist.',
         items: [
           '**Herstellerbestätigt:** CPU-Varianten, RAM-Typ und -Obergrenze, Speicherschnittstellen, Anschlüsse, TDP, Abmessungen, offizieller Preis — direkt aus GEEKOMs eigenem Produktangebot.',
-          '**Unabhängige Beobachtungen (Testquellen Dritter, nicht PromptQuorum):** Stromverbrauch unter Last, thermisches und Lautstärkeverhalten sowie reale Benchmark-Werte — abgeglichen mit unabhängigen Testern, die physische Geräte getestet haben.',
+          '**Unabhängige Beobachtungen (Tests Dritter, nicht PromptQuorum):** Leistungsaufnahme, Lautstärke und Modelltempo von Testern mit eigenem Gerät, etwa Clubic, Windows Central, TechRadar und Notebookcheck.',
           '**Einschätzung von PromptQuorum:** Eignung für lokale KI und Home Assistant, der Vergleich mit SER8 und UM890 Pro sowie die Kauf-/Verzicht-Empfehlungen — redaktionelles Urteil auf Basis der bestätigten Specs und unabhängigen Befunde oben, kein neuer physischer Test.',
         ],
       },
@@ -722,18 +731,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Häufig gestellte Fragen',
         faqs: [
-          { q: 'Wie viel kostet der GEEKOM A9 Max aktuell?', a: 'GEEKOMs offizieller US-Store listet die Konfiguration HX370/32GB/1TB zu 1.299 $, HX370/32GB/2TB zu 1.399 $ und die neuere HX470/32GB/2TB „2026 Edition" zu 1.599 $ (Listenpreise, am 2026-10-25 geprüft; Preise in Ihrem Land weichen ab). Das liegt deutlich über den 1.099–1.299 $, die diese Rezension ursprünglich nannte — prüfen Sie den Live-Preis und einen eventuell aktiven Rabattcode vor dem Kauf.' },
+          { q: 'Wie viel kostet der GEEKOM A9 Max aktuell?', a: 'Am 13. Dezember 2026 zeigte GEEKOMs US-Store 1.599 $ (regulär 2.079 $) für die HX470/32GB/2TB „2026 Edition“ mit beworbenem 200-$-Rabattcode. Die HX370-Varianten, am 25. Oktober 2026 mit 1.299 $ (1TB) und 1.399 $ (2TB) gelistet, hatten auf der Produktseite keinen Preis. Alle liegen über den ursprünglich genannten 1.099–1.299 $.' },
           { q: 'Kann der GEEKOM A9 Max lokale LLMs betreiben?', a: 'Ja. Mit 32 GB RAM betreibt er komfortabel ein 7B–8B-Modell auf Ollama und passt ein 13B–14B-Modell in 4-Bit-Quantisierung mit Raum für Kontext. Dies ist aus seiner geprüften Hardware geschätzt, kein fester Benchmark, da die Geschwindigkeit vom Modell, der Quantisierung und dem Backend abhängt.' },
           { q: 'Wie groß darf ein Modell für seinen RAM sein?', a: 'Bei 32 GB ist ein 13B–14B-Modell in 4-Bit realistisch. Die Aufrüstung auf 64 GB öffnet Modelle der 30B-Klasse, und die 128-GB-Obergrenze lässt ein 70B-Modell in 4-Bit laden — sehr große Modelle laufen jedoch langsam, da die iGPU sich den Systemspeicher teilt und keinen dedizierten VRAM hat.' },
-          { q: 'Macht der NPU lokale LLMs schneller?', a: 'Nein. Der NPU (80 TOPS gesamt beim HX370, 86 TOPS beim HX470) beschleunigt Vision- und einige Windows-KI-Funktionen, doch gängige lokale-LLM-Laufzeiten wie Ollama und llama.cpp führen das Modell auf CPU und Radeon-890M-iGPU aus. Betrachten Sie den NPU als Vorteil für die Frigate-Kameraerkennung, nicht für die Chat-Modell-Geschwindigkeit.' },
-          { q: 'Ist der A9 Max gut für Home Assistant und Dauerbetrieb?', a: 'Ja. Er betreibt Home Assistant, Ollama, Whisper und Frigate gemeinsam mit Spielraum, und sein anhaltender Verbrauch von 54 W hält die Dauerbetriebskosten moderat. Doppeltes 2,5GbE und Wi-Fi 7 eignen sich zudem für eine kabelgebundene Heimserver-Rolle.' },
+          { q: 'Macht die NPU lokale LLMs schneller?', a: 'In den gängigen Werkzeugen nicht. Ollama und llama.cpp rechnen auf CPU und Radeon-890M-iGPU. AMDs Lemonade Server kann einige Modelle auf XDNA-2-NPUs ausführen. Für Frigate-Kameras führt die offizielle Dokumentation XDNA 2 nur als Community-Lösung, verlassen Sie sich also nicht auf die NPU.' },
+          { q: 'Ist der A9 Max gut für Home Assistant und Dauerbetrieb?', a: 'Ja. Home Assistant, Ollama, Whisper und Frigate laufen zusammen mit Reserve. Rechnen Sie mit etwa 40 W im Alltag an der Steckdose und bis zu 95,2 W unter höchster Last, wie Clubic an der HX-470-Version maß. Die zwei 2,5GbE-Anschlüsse und Wi-Fi 7 passen zur Heimserver-Rolle.' },
           { q: 'Ist der RAM aufrüstbar?', a: 'Ja. Der A9 Max nutzt zwei standardmäßige DDR5-SO-DIMM-Steckplätze, die nutzerseitig austauschbar sind, sodass Sie mit 32 GB starten und später auf 64 GB oder 128 GB umsteigen können. Das ist ein echter Vorteil gegenüber Mini-PCs mit verlötetem Speicher.' },
-          { q: 'Lohnt sich der A9 Max gegenüber einem Beelink SER8?', a: 'Nur, wenn Sie den zusätzlichen Spielraum wollen. Der SER8 betreibt Home Assistant plus ein 7B-Modell für etwa die Hälfte bis zwei Drittel des aktuellen A9-Max-Preises. Der A9 Max lohnt den Aufpreis, wenn Sie die 128-GB-RAM-Obergrenze, doppeltes NVMe, Wi-Fi 7 oder Vision-Spielraum für die kommenden Jahre brauchen — nicht standardmäßig.' },
-          { q: 'Ist der A9 Max besser als der Minisforum UM890 Pro?', a: 'Nicht grundsätzlich. Die Vorteile des A9 Max sind die Radeon-890M-Plattform, die 128-GB-Speicherobergrenze, Wi-Fi 7, doppeltes 2,5GbE und doppeltes USB4. Der UM890 Pro ist bei 439,90 $ (Barebone) bis 823,90 $ (mit 32 GB, derzeit im offiziellen Store ausverkauft) sehr oft die bessere Preis-Leistungs-Wahl — prüfen Sie vor der Entscheidung die aktuellen Preise beider.' },
+          { q: 'Lohnt sich der A9 Max gegenüber einem Beelink SER8?', a: 'Nur, wenn Sie den zusätzlichen Spielraum wollen. Der SER8 betreibt Home Assistant plus ein 7B-Modell für etwa die Hälfte der 1.599 $ des A9 Max. Der Aufpreis lohnt sich für 128 GB RAM, zwei NVMe-Plätze, Wi-Fi 7 oder USB4 über Jahre, nicht automatisch.' },
+          { q: 'Ist der A9 Max besser als der Minisforum UM890 Pro?', a: 'Nicht grundsätzlich. Die Vorteile des A9 Max sind die Radeon-890M-Plattform, die 128-GB-Speicherobergrenze, Wi-Fi 7, doppeltes 2,5GbE und doppeltes USB4. Der UM890 Pro ist bei 439,90 $ (Barebone) bis 823,90 $ (mit 32 GB, am 12. Dezember 2026 im offiziellen Store ausverkauft) sehr oft die bessere Preis-Leistungs-Wahl — prüfen Sie vor der Entscheidung die aktuellen Preise beider.' },
           { q: 'Kann er 70B-Modelle betreiben?', a: 'Eine 128-GB-Konfiguration gibt Ihnen genug Systemspeicher, um mit großen quantisierten Modellen zu experimentieren, bedeutet aber nicht, dass die 70B-Inferenz schnell sein wird. Wenn 70B-Leistung eine primäre Anforderung ist, ist ein dediziertes System mit viel VRAM in der Regel die bessere Wahl.' },
-          { q: 'Wo wird der GEEKOM A9 Max gefertigt, und beeinflusst das den Preis?', a: 'Er wird in China gefertigt. 2026 können US-Importmaßnahmen (Section-301-Zölle, das Ende der De-minimis-Ausnahme unter 800 USD) und die EU-Aufhebung der 150-€-Grenze für geringwertige Sendungen die Endkosten beeinflussen, prüfen Sie also den aktuellen Händlerpreis, statt sich auf eine feste Zahl zu verlassen.' },
-          { q: 'Muss ich bei der Nutzung des GEEKOM A9 Max für lokale KI die DSGVO beachten?', a: 'Genau die lokale Verarbeitung erleichtert die DSGVO-Konformität. Weil Home Assistant, das lokale Modell und Frigate die Daten auf dem Gerät halten, verlassen personenbezogene Daten nicht Ihr Netzwerk — das unterstützt die Datenresidenz- und Verarbeitungspflichten nach DSGVO-Artikel 28 und passt zu den BSI-Grundschutz-Katalogen. Für sensible Anwendungsfälle dokumentieren Sie den Datenfluss und sichern das Gerät im Netzwerk ab.' },
-          { q: 'Ist der A9 Max für den deutschen Mittelstand geeignet?', a: 'Für rechenintensive lokale KI-Anwendungen ja, aber der hohe Preis relativiert die Preis-Leistung. Kleine und mittlere Unternehmen im DACH-Raum, die eine leistungsfähige, erweiterbare lokale KI-Zentrale mit viel RAM-Spielraum brauchen, finden im A9 Max eine solide Basis; für einfachere Automatisierungsaufgaben ist ein Beelink SER8 oder Minisforum UM890 Pro oft die wirtschaftlichere Wahl. Orientieren Sie sich für IT-Sicherheit an den BSI-Grundschutz-Katalogen.' },
+          { q: 'Wo wird der GEEKOM A9 Max gefertigt, und beeinflusst das den Preis?', a: 'Er wird in China hergestellt. US-Importmaßnahmen (Section-301-Zölle, Ende der De-minimis-Ausnahme unter 800 USD) und der EU-Zoll von 3 € auf Kleinsendungen seit dem 1. Juli 2026 können den Endpreis beeinflussen; prüfen Sie den aktuellen Händlerpreis.' },
+          { q: 'Muss ich bei der Nutzung des GEEKOM A9 Max für lokale KI die DSGVO beachten?', a: 'Ja, die DSGVO gilt auch bei lokaler Verarbeitung, sobald personenbezogene Daten anfallen, etwa Kameraaufnahmen von Personen. Bleiben Home Assistant, das lokale Modell und Frigate ohne Cloud-Anbindung auf dem Gerät, entfällt für diese Daten die Übermittlung an externe KI-Anbieter. Das kann die Einhaltung erleichtern, ersetzt aber weder eine Rechtsgrundlage noch eine rechtliche Prüfung.' },
+          { q: 'Ist der A9 Max für den deutschen Mittelstand geeignet?', a: 'Für rechenintensive lokale KI-Anwendungen ja, aber der hohe Preis relativiert die Preis-Leistung. Kleine und mittlere Unternehmen im DACH-Raum, die eine leistungsfähige, erweiterbare lokale KI-Zentrale mit viel RAM-Spielraum brauchen, finden im A9 Max eine solide Basis; für einfachere Automatisierungsaufgaben ist ein Beelink SER8 oder Minisforum UM890 Pro oft die wirtschaftlichere Wahl. Für die IT-Sicherheit bietet der IT-Grundschutz des BSI Orientierung.' },
+          { q: 'Ist der HX 470 bei lokalen LLMs schneller als der HX 370?', a: 'Erwarten Sie in Ollama keinen großen Unterschied. Beide haben 12 Kerne/24 Threads und die Radeon 890M; der HX 470 taktet bis 5,2 GHz (HX 370: 5,1 GHz) und ist mit 86 statt 80 TOPS gesamt angegeben. Der Tester von [Gizmodo](https://gizmodo.com/geekom-a9-max-2026-review-not-much-max-about-it-2000779985) riet wegen des Preises zur älteren Ryzen-AI-300-Version statt zum HX 470. PromptQuorum hat keines der beiden gemessen.' },
+          { q: 'Wie laut ist der GEEKOM A9 Max und wie viel Strom braucht er?', a: 'Der Test von Clubic zur HX-470-Version maß bis zu 95,2 W an der Steckdose, etwa 65 W bei schwerer Arbeit und 40 W im Alltag, mit Lüftergeräusch über 45 dB unter höchster Last. PromptQuorum hat dieses Gerät nicht getestet.' },
+          { q: 'Hat der GEEKOM A9 Max OCuLink oder unterstützt er eine eGPU?', a: 'GEEKOMs Anschlussliste nennt kein OCuLink. Er hat zwei USB4-Anschlüsse, die TechRadar als Weg für eine externe GPU nennt. Wenn OCuLink wichtig ist, bietet der [Minisforum UM890 Pro](/de/smart-home/minisforum-um890-pro-local-ai-review) diesen Anschluss. PromptQuorum hat an diesem Gerät keine externe GPU getestet.' },
         ],
       },
       relatedReading: {
@@ -755,9 +767,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'Review',
       name: 'GEEKOM-A9-Max-Rezension (2026): Der beste Mini-PC für lokale KI?',
       reviewBody:
-        'Der GEEKOM A9 Max ist ein Premium-Mini-PC mit Ryzen AI 9, der Home Assistant plus ein 7B–13B-lokales LLM mit einer 128-GB-RAM-Obergrenze betreibt. Zum Listenpreis von 1.299–1.599 $ im offiziellen Store (gestiegen von 1.099–1.299 $ beim Launch) ist er ein Kauf für Spielraum und Zukunftssicherheit, etwa das 1,6- bis 2-Fache eines Beelink SER8.',
+        'Der GEEKOM A9 Max ist ein Premium-Mini-PC mit Ryzen AI 9, der Home Assistant plus ein lokales 7B–13B-LLM betreibt und bis zu 128 GB RAM unterstützt. Mit 1.599 $ im US-Store für HX 470/32 GB/2 TB (mehr als die anfangs genannten 1.099–1.299 $) ist er eine Wahl für Spielraum, etwa doppelt so teuer wie ein Beelink SER8.',
       datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -783,20 +795,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'monthly',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-25',
-    last_full_refresh: '2026-08-25',
+    last_full_refresh: '2026-12-13',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     heroImage: '/images/geekom-a9-max-local-ai-review-overview-hero-fr.webp',
     affiliateDisclosure: true,
     title: 'Test GEEKOM A9 Max (2026) : le meilleur mini-PC pour l\'IA locale ?',
     seoTitle: 'Test GEEKOM A9 Max 2026 — IA locale & serveur domestique',
     intro:
-      "Le GEEKOM A9 Max est un mini-PC premium construit autour de l'AMD Ryzen AI 9 HX 370 ou HX 470 (12 cœurs, Radeon 890M, jusqu'à 128 Go de DDR5). Pour une maison connectée à IA locale, c'est le choix qui offre le plus de marge : il fait tourner Home Assistant, Frigate et un modèle 7B–13B sur Ollama avec de la réserve. Mais son prix a nettement augmenté depuis son lancement — le prix catalogue de la boutique officielle GEEKOM aux États-Unis se situe entre 1 299 $ et 1 599 $ (selon la configuration et les codes promo), bien au-dessus des 1 099–1 299 $ annoncés initialement dans ce test. Cet écart change la recommandation : ce test vérifie les spécifications et les prix actuels face à la boutique de GEEKOM, fixe des attentes honnêtes sur la vitesse des LLM locaux, et indique précisément qui devrait encore l'acheter au prix actuel — et qui devrait plutôt choisir un Beelink SER8.",
+      'Le GEEKOM A9 Max est un mini PC haut de gamme sur AMD Ryzen AI 9 HX 370 ou HX 470 (12 cœurs, Radeon 890M, jusqu\'à 128 Go de DDR5). Pour une maison connectée avec IA locale, c\'est le choix de la marge : il fait tourner Home Assistant, Frigate et un modèle 7B–13B sur Ollama avec de la réserve. Le point faible est le prix : le 13 décembre 2026, la boutique US de GEEKOM affichait 1 599 $ (prix normal 2 079 $) pour la version HX 470/32 Go/2 To, bien au-dessus des 1 099–1 299 $ cités à l\'origine. Ce test compare specs et prix avec l\'offre de GEEKOM et des tests indépendants, et dit qui doit l\'acheter ou préférer un Beelink SER8.',
     metaDescription:
       "Test GEEKOM A9 Max 2026 : Ryzen AI 9 HX 370/HX 470, Radeon 890M, 128 Go DDR5 max, prix par config. Home Assistant + LLM 7B–13B, verdict sur le surcoût.",
     twitterDescription:
-      "GEEKOM A9 Max (2026) : Ryzen AI 9 HX 370/HX 470, plafond de 128 Go DDR5, Wi-Fi 7, désormais à partir de 1 299 $ (prix catalogue US). Le NPU n'accélère pas les LLM — la RAM et l'iGPU si. Qui devrait vraiment l'acheter.",
+      'GEEKOM A9 Max (2026) : Ryzen AI 9 HX 370/HX 470, jusqu\'à 128 Go DDR5, Wi-Fi 7, 1 599 $ sur la boutique US. Le NPU n\'accélère pas Ollama ; la RAM et l\'iGPU comptent. Qui doit l\'acheter.',
     readTime: '10 min de lecture',
     educationalLevel: 'Intermediate',
     audience: "Acheteurs qui se demandent si le surcoût du GEEKOM A9 Max vaut le coup pour un serveur domestique à IA locale",
@@ -809,20 +822,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen ai 9 hx 370 mini pc',
     ],
     leadAnswerBlock:
-      "**Oui, mais seulement si vous avez besoin de cette marge — le GEEKOM A9 Max (Ryzen AI 9 HX 370/HX 470, Radeon 890M, jusqu'à 128 Go de DDR5) est le mini-PC le plus capable de ce comparatif pour l'IA locale, et il coûte désormais 1 299–1 599 $ (prix catalogue de la boutique officielle GEEKOM), soit environ 1,6 à 2 fois le prix catalogue du SER8 (799 $, 24 Go/1 To).** Achetez-le pour le plafond de 128 Go de RAM, le double NVMe, le Wi-Fi 7 et la marge pour la vision par ordinateur. Ne l'achetez pas simplement parce que la fiche technique dit « IA » — si vous avez seulement besoin de Home Assistant plus un modèle 7B, le SER8 fait le travail pour nettement moins des deux tiers du prix.",
+      '**Oui, mais seulement si vous avez besoin de la marge : le GEEKOM A9 Max (Ryzen AI 9 HX 370/HX 470, Radeon 890M, jusqu\'à 128 Go DDR5) a le plafond de RAM le plus élevé de ce comparatif, et la boutique US de GEEKOM affichait le 13 décembre 2026 1 599 $ pour la version HX 470/32 Go/2 To, soit environ le double du prix catalogue du Beelink SER8, 799 $ (24 Go/1 To).** Achetez-le pour les 128 Go, les deux emplacements NVMe, le Wi-Fi 7 et l\'USB4. Pas seulement parce que la fiche dit « IA » : pour Home Assistant et un modèle 7B, le SER8 suffit à environ moitié prix.',
     quickAnswerTop: {
       fr: {
         question: "Le GEEKOM A9 Max est-il bon pour l'IA locale et Home Assistant ?",
         answer:
-          "Oui, mais c'est un choix premium dont le prix a augmenté depuis le lancement. Le Ryzen AI 9 HX 370 (12 cœurs/24 threads), le GPU intégré Radeon 890M et jusqu'à 128 Go de DDR5 font tourner Home Assistant, Ollama, Whisper et Frigate sur une seule machine avec une large marge — un modèle 7B–8B tourne confortablement et un 13B–14B (4 bits) tient avec de la place pour le contexte. Son NPU (80 TOPS au total sur le HX 370, 86 TOPS sur le HX 470) aide les tâches de vision comme Frigate mais n'accélère pas les LLM locaux. GEEKOM le facture actuellement 1 299–1 599 $ (prix catalogue de la boutique officielle, volatil) — environ 1,6 à 2 fois le prix catalogue du SER8 (799 $, 24 Go/1 To) — c'est donc un achat pour la marge et la pérennité, pas pour le rapport qualité-prix.",
+          'Oui, mais c\'est un choix haut de gamme. Le Ryzen AI 9 HX 370 ou HX 470 (12 cœurs/24 threads), l\'iGPU Radeon 890M et jusqu\'à 128 Go de DDR5 font tourner Home Assistant, Ollama, Whisper et Frigate sur un seul boîtier avec de la réserve ; un modèle 7B–8B est à l\'aise, un 13B–14B (4 bits) tient avec de la place pour le contexte. Le NPU n\'accélère ni Ollama ni llama.cpp. La boutique US affichait 1 599 $ pour HX 470/32 Go/2 To le 13 décembre 2026, environ le double des 799 $ du SER8 (24 Go/1 To) : on paie la marge, pas le rapport qualité-prix.',
         bullets: [
           'CPU : Ryzen AI 9 HX 370 ou HX 470 — 12 cœurs / 24 threads, Radeon 890M (16 CU, RDNA 3.5)',
           'RAM : 32 Go DDR5 en standard, deux emplacements SO-DIMM, jusqu\'à 128 Go (remplaçable)',
           "LLM local (estimé d'après les specs) : 7B–8B confortable, 13B–14B en 4 bits tient ; 64–128 Go ouvre 30B–70B (lent, limité par la bande passante)",
-          "NPU (80–86 TOPS au total) aide la vision de Frigate, pas la vitesse des LLM ; l'iGPU et la bande passante RAM déterminent la latence des LLM",
-          "Prix : GEEKOM affiche 1 299–1 599 $ selon la configuration (prix catalogue de la boutique officielle) — un Beelink SER8 couvre l'essentiel des besoins à partir de 799 $ (24 Go/1 To, prix catalogue officiel)",
+          'Le NPU n\'accélère pas Ollama ; bande passante RAM et iGPU fixent la vitesse LLM',
+          'Prix : 1 599 $ en HX470/32 Go/2 To sur la boutique US (13 décembre 2026) ; Beelink SER8 à 799 $ (24 Go/1 To)',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -844,8 +857,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: "Le GEEKOM A9 Max est un mini-PC premium à Ryzen AI 9, désormais à partir de 1 299 $, qui fait tourner Home Assistant plus un LLM local 7B–13B avec un plafond de 128 Go de RAM qu'un Beelink SER8 ne peut pas égaler." },
-      { type: 'plain-terms', content: "Un mini-PC est un petit ordinateur silencieux que vous pouvez laisser allumé toute la journée. L'A9 Max est un modèle haut de gamme : processeur rapide, graphismes intégrés puissants et beaucoup de place pour la mémoire. Ce plafond mémoire est la raison pour laquelle il peut faire tourner des modèles d'IA plus grands que des boîtiers moins chers — mais il coûte désormais bien plus cher qu'au lancement, et sa puce IA dédiée (le NPU) aide la détection des caméras, pas le modèle de chat." },
+      { type: 'one-sentence', content: 'Le GEEKOM A9 Max est un mini PC Ryzen AI 9 haut de gamme, à 1 599 $ sur la boutique US en HX 470/32 Go/2 To, qui fait tourner Home Assistant et un LLM local 7B–13B avec un plafond de 128 Go de RAM que le Beelink SER8 n\'atteint pas.' },
+      { type: 'plain-terms', content: 'Un mini PC est un petit ordinateur qu\'on peut laisser allumé toute la journée. L\'A9 Max est un modèle haut de gamme : processeur rapide, bonne partie graphique intégrée et place pour beaucoup de mémoire, ce qui permet de faire tourner des modèles d\'IA plus gros. Il coûte nettement plus qu\'au lancement, et sa puce IA (NPU) n\'accélère pas le modèle de discussion dans des outils courants comme Ollama.' },
     ],
     sections: {
       disclosure: {
@@ -861,9 +874,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "L'A9 Max fait tourner Home Assistant, Frigate, Whisper et un LLM local 7B–13B sur une seule machine avec une vraie marge",
           "Ryzen AI 9 HX 370/HX 470 : 12 cœurs/24 threads, iGPU Radeon 890M, jusqu'à 128 Go de DDR5 (deux SO-DIMM remplaçables)",
-          "Le prix a fortement augmenté depuis le lancement — GEEKOM demande désormais 1 299–1 599 $ (prix catalogue de la boutique officielle), pas les 1 099–1 299 $ annoncés initialement dans ce test",
-          "La vitesse des LLM locaux vient de l'iGPU et de la bande passante RAM — le NPU de 80–86 TOPS accélère la vision, pas les modèles de chat",
-          "Au prix actuel, il coûte environ 1,6 à 2 fois un [Beelink SER8](/fr/smart-home/beelink-ser8-local-ai-review) (799 $ pour 24 Go/1 To, prix catalogue officiel) — achetez-le pour le plafond de 128 Go, le double NVMe et le Wi-Fi 7, pas pour économiser",
+          'La boutique US affichait 1 599 $ (prix normal 2 079 $) en HX 470/32 Go/2 To le 13 décembre 2026, plus que les 1 099–1 299 $ cités à l\'origine',
+          'La vitesse des LLM vient de l\'iGPU et de la bande passante RAM ; le NPU n\'accélère ni Ollama ni llama.cpp',
+          'À 1 599 $, il coûte environ deux fois un [Beelink SER8](/fr/smart-home/beelink-ser8-local-ai-review) (799 $ en 24 Go/1 To) ; achetez-le pour les 128 Go, les deux NVMe et le Wi-Fi 7, pas pour économiser',
           'Fabriqué en Chine — intégrez les mesures douanières US/UE de 2026 dans le coût final (voir la note commerciale)',
         ],
       },
@@ -873,7 +886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           "**Achetez le GEEKOM A9 Max si vous voulez un seul mini-PC qui fait tourner une maison connectée à IA locale avec des années de marge devant vous, et que vous acceptez de payer le surcoût actuel par rapport à un Beelink SER8 pour cette marge.** Son Ryzen AI 9 à 12 cœurs, son iGPU Radeon 890M et son plafond de 128 Go de RAM en font le boîtier le plus pérenne de ce comparatif. Si votre objectif est la machine capable la moins chère, arrêtez-vous ici et lisez plutôt le test du SER8 — l'A9 Max est surdimensionné pour un hub plus un seul modèle 7B.\n\n**N'achetez pas l'A9 Max simplement parce qu'il est étiqueté « IA ».** Si vous voulez seulement Home Assistant et quelques appareils Zigbee, c'est surdimensionné. Si vous voulez Home Assistant + IA locale + Frigate + stockage + automatisation sur une seule machine, cela devient beaucoup plus facile à justifier — mais seulement à un prix que vous avez réellement vérifié, pas au chiffre que cette page affichait au lancement.",
         affiliateLinks: [
-          { label: 'Vérifier le prix actuel du GEEKOM A9 Max', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '1 299–1 599 $' },
+          { label: 'Vérifier le prix actuel du GEEKOM A9 Max', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '1 599 $' },
         ],
       },
       whoShouldBuy: {
@@ -897,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: 'Spécifications',
         content:
-          "**Toutes les spécifications ci-dessous ont été vérifiées directement sur l'offre actuelle de GEEKOM en août 2026.** GEEKOM vend deux variantes de CPU sous le nom A9 Max : le HX 370 (80 TOPS de performance IA totale) et le modèle « 2026 Edition » plus récent et plus cher avec le HX 470 (86 TOPS au total, 55 TOPS pour le NPU) — vérifiez laquelle vous achetez, car le prix et les TOPS diffèrent.",
+          '**Les spécifications ci-dessous viennent de la fiche produit de GEEKOM, recoupée avec des tests indépendants.** GEEKOM vend deux processeurs sous le nom A9 Max : le HX 370 (80 TOPS de performance IA totale) et la « 2026 Edition » HX 470 (86 TOPS au total, dont 55 TOPS pour le NPU). Vérifiez la version, car prix et TOPS diffèrent.',
         columns: ['Spécification', 'GEEKOM A9 Max'],
         rows: [
           { Spécification: 'CPU', 'GEEKOM A9 Max': 'AMD Ryzen AI 9 HX 370 ou HX 470 (Zen 5, 4 nm)' },
@@ -906,13 +919,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Spécification: 'NPU', 'GEEKOM A9 Max': 'XDNA 2 — 80 TOPS au total (HX 370) ou 86 TOPS au total / 55 TOPS NPU (HX 470)' },
           { Spécification: 'RAM', 'GEEKOM A9 Max': "32 Go DDR5 SO-DIMM en standard ; 2 emplacements ; jusqu'à 128 Go (remplaçable, double canal)" },
           { Spécification: 'Stockage', 'GEEKOM A9 Max': "M.2 2280 NVMe Gen4 (jusqu'à 4 To) + M.2 2230 NVMe Gen4 (jusqu'à 4 To) ; 1–2 To livré" },
-          { Spécification: 'Ports', 'GEEKOM A9 Max': '2× USB4 (40 Gbps, DP-Alt, PD), 5× USB-A 3.2 Gen2 (10 Gbps), 2× HDMI 2.1 (4K@120Hz), lecteur SD 4.0, 3,5 mm' },
+          { Spécification: 'Ports', 'GEEKOM A9 Max': '2× USB4 (40 Gbps, DP-Alt, PD), 5× USB-A 3.2 Gen2, 1× USB 2.0, 2× HDMI 2.1 (4K@120Hz), lecteur SD 4.0, 3,5 mm' },
           { Spécification: 'Réseau', 'GEEKOM A9 Max': '2× 2,5GbE, Wi-Fi 7 (antennes 3D), Bluetooth 5.4' },
           { Spécification: 'Écrans', 'GEEKOM A9 Max': "Jusqu'à quatre écrans 4K, ou un seul écran 8K" },
           { Spécification: 'TDP', 'GEEKOM A9 Max': '54 W' },
           { Spécification: 'Dimensions', 'GEEKOM A9 Max': '135 × 132 × 46 mm' },
           { Spécification: 'OS', 'GEEKOM A9 Max': 'Windows 11 Pro 24H2 (installation Linux/Proxmox prise en charge)' },
-          { Spécification: 'Prix (32 Go/2 To, HX370)', 'GEEKOM A9 Max': "à partir de 1 399 $ (prix catalogue de la boutique officielle — volatil, vérifier le prix actuel)" },
+          { Spécification: 'Prix (32 Go/1 To, HX370)', 'GEEKOM A9 Max': '1 299 $ le 25 octobre 2026 (plus affiché sur la fiche le 13 décembre 2026)' },
         ],
         items: [
           "Pas de GPU dédiée : toute l'inférence IA tourne sur le CPU et l'iGPU Radeon 890M qui partagent la RAM système.",
@@ -936,11 +949,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Taille du modèle': '70B+', 'Adéquation sur A9 Max': 'Charge à 128 Go, lentement', Verdict: "Pas la machine à acheter spécifiquement pour cet usage" },
         ],
         items: [
-          "Ollama, LM Studio et llama.cpp tournent tous bien ; la Radeon 890M est exploitée via les backends Vulkan ou ROCm.",
-          "Le NPU accélère les tâches de vision comme la détection d'objets de Frigate — il n'accélère pas les LLM locaux, que les runtimes placent sur le CPU/l'iGPU. N'achetez pas en pensant que le chiffre de TOPS annoncé se traduira par des réponses de chat plus rapides.",
+          "Ollama, LM Studio et llama.cpp fonctionnent sur ce matériel ; la Radeon 890M s\'utilise via Vulkan, ou via ROCm, qui peut demander une configuration supplémentaire sur un GPU intégré.",
+          'Le NPU n\'accélère ni Ollama ni llama.cpp ; le [serveur Lemonade](https://github.com/lemonade-sdk/lemonade) d\'AMD peut exécuter certains modèles sur les NPU XDNA 2. Pour les caméras, la [documentation Frigate](https://docs.frigate.video/configuration/object_detectors/) ne classe XDNA 2 d\'AMD que comme support communautaire, qualifié pour l\'instant sur Ryzen AI Max 300 : prévoyez un accélérateur pris en charge, comme un Coral.',
           "Home Assistant plus Ollama plus Whisper plus Frigate tiennent ensemble sur 32 Go ; ajoutez de la RAM si vous voulez un modèle plus grand en plus de l'enregistrement des caméras.",
-          "54 W en charge soutenue maintiennent un coût de fonctionnement permanent modéré ; voir [Connecter Ollama à Home Assistant](/fr/smart-home/home-assistant-ollama-integration) pour brancher le modèle.",
+          'L\'APU est réglé à 54 W ; [Clubic a mesuré](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html) jusqu\'à 95,2 W à la prise pour la machine HX 470 entière et environ 40 W en usage courant. Voir [Ollama dans Home Assistant](/fr/smart-home/home-assistant-ollama-integration) pour relier le modèle.',
           "Pour la profondeur de VRAM et de quantification sur différents boîtiers, voir le [guide matériel LLM local](/fr/local-llms/local-llm-hardware-guide).",
+          'Un chiffre indépendant : [Windows Central](https://www.windowscentral.com/hardware/desktops/geekom-a9-max-review) rapporte environ 25 tokens par seconde sur gpt-oss:20b avec la version HX 370 (LM Studio, Radeon 890M, contexte 4k, 16 Go alloués à l\'iGPU). PromptQuorum n\'a pas testé cet appareil.',
+          'Vérifiez la configuration mémoire avant d\'acheter : [Notebookcheck](https://www.notebookcheck.net/Geekom-A9-Max-focuses-on-upgradeability-but-is-it-really-worth-it.1308532.0.html) a testé un exemplaire avec une seule barrette de 32 Go, ce qui limite la bande passante et l\'iGPU ; celui de Clubic avait deux barrettes de 16 Go.',
         ],
         affiliateLinks: [
           { label: 'Vérifier le prix actuel du GEEKOM A9 Max', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC' },
@@ -961,21 +976,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-config',
         title: 'Quelle configuration devriez-vous acheter ?',
         content:
-          "**GEEKOM vend actuellement l'A9 Max en HX370/32Go/1To, HX370/32Go/2To et HX470/32Go/2To, les 64 Go et 128 Go étant accessibles via les emplacements SO-DIMM remplaçables.** Les prix ci-dessous sont des prix catalogue américains de la boutique officielle GEEKOM (vérifiés le 2026-10-25) ; les prix dans votre pays diffèrent — vérifiez toujours le prix en direct et un éventuel code promo actif avant d'acheter.",
+          '**GEEKOM a vendu l\'A9 Max en HX370/32 Go/1 To, HX370/32 Go/2 To et HX470/32 Go/2 To ; 64 et 128 Go sont possibles via les deux emplacements SO-DIMM.** Le 13 décembre 2026, la fiche US n\'affichait un prix que pour la version HX 470 ; les montants HX 370 sont les prix catalogue du 25 octobre 2026. Vérifiez le prix avant d\'acheter.',
         columns: ['Configuration', 'Prix catalogue (boutique US)', 'Idéal pour'],
         rows: [
-          { Configuration: 'HX370 / 32 Go / 1 To', 'Prix catalogue (boutique US)': '1 299 $', 'Idéal pour': 'Home Assistant, bureautique, développement, petits modèles locaux — à acheter si le prix est la priorité' },
-          { Configuration: 'HX370 / 32 Go / 2 To', 'Prix catalogue (boutique US)': '1 399 $', 'Idéal pour': "Meilleur point de départ global — assez de RAM pour la plupart des utilisateurs, assez de stockage pour plusieurs modèles locaux" },
-          { Configuration: 'HX470 / 32 Go / 2 To (« 2026 Edition »)', 'Prix catalogue (boutique US)': '1 599 $', 'Idéal pour': "Seulement si les TOPS supplémentaires du NPU ou le CPU plus récent vous importent spécifiquement — ils n'accélèrent pas sensiblement les LLM locaux" },
+          { Configuration: 'HX370 / 32 Go / 1 To', 'Prix catalogue (boutique US)': '1 299 $ (25 octobre 2026)', 'Idéal pour': 'Home Assistant, bureautique, développement, petits modèles locaux — à acheter si le prix est la priorité' },
+          { Configuration: 'HX370 / 32 Go / 2 To', 'Prix catalogue (boutique US)': '1 399 $ (25 octobre 2026)', 'Idéal pour': 'Entrée moins chère avec assez de RAM et de stockage, si encore en vente' },
+          { Configuration: 'HX470 / 32 Go / 2 To (« 2026 Edition »)', 'Prix catalogue (boutique US)': '1 599 $ (normal 2 079 $)', 'Idéal pour': 'Version affichée aujourd\'hui ; le gain NPU n\'accélère pas Ollama' },
           { Configuration: '64 Go (mis à niveau soi-même)', 'Prix catalogue (boutique US)': 'Prix de base + coût du kit SO-DIMM', 'Idéal pour': "IA locale sérieuse — notre configuration préférée si disponible à un surcoût raisonnable" },
           { Configuration: '128 Go (mis à niveau soi-même)', 'Prix catalogue (boutique US)': 'Prix de base + coût du kit SO-DIMM', 'Idéal pour': 'Seulement avec une charge de travail précise qui le nécessite — grands modèles, plusieurs services, RAG lourd' },
         ],
         items: [
-          "GEEKOM propose fréquemment des codes promo (par ex. 10–15 % de réduction) — vérifiez une offre active avant de payer le prix affiché.",
+          'Le 13 décembre 2026, GEEKOM mettait en avant un code de 200 $ sur la version HX 470 ; vérifiez qu\'une promo est active avant de payer.',
           "N'achetez pas 128 Go simplement parce que la fiche technique le prend en charge — chiffrez la mise à niveau RAM et faites-la correspondre à un usage réel d'abord.",
         ],
         affiliateLinks: [
-          { label: 'Vérifier le prix du HX370/32Go/2To', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX370/32Go/2To', productCategory: 'Mini PC', priceRange: '1 399 $' },
+          { label: 'Vérifier le prix du HX470/32Go/2To', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX470/32Go/2To', productCategory: 'Mini PC', priceRange: '1 599 $' },
         ],
       },
       vsSer8: {
@@ -989,7 +1004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Facteur: 'Stockage', 'A9 Max': '2× NVMe (2280+2230)', 'Beelink SER8': '2× NVMe (1× SATA)' },
           { Facteur: 'Réseau', 'A9 Max': '2× 2,5GbE, Wi-Fi 7', 'Beelink SER8': '1× 2,5GbE, Wi-Fi 6' },
           { Facteur: 'USB4', 'A9 Max': '2 ports', 'Beelink SER8': 'Aucun' },
-          { Facteur: 'Prix (catalogue)', 'A9 Max': '1 299–1 599 $', 'Beelink SER8': '799 $ (24 Go/1 To) / 32 Go : voir la fiche' },
+          { Facteur: 'Prix (catalogue)', 'A9 Max': '1 599 $ (HX470/32 Go/2 To)', 'Beelink SER8': '799 $ (24 Go/1 To) / 32 Go : voir la fiche' },
           { Facteur: 'Idéal pour', 'A9 Max': 'Marge maximale, réserve pour des années', 'Beelink SER8': 'Meilleur rapport qualité-prix pour HA + modèle 7B' },
         ],
         items: [
@@ -1006,7 +1021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'A9 Max vs Minisforum UM890 Pro',
         content: "**Une autre comparaison à faire avant d'acheter.**",
         items: [
-          "**Achetez le UM890 Pro** pour le rapport qualité-prix et la capacité en IA locale, avec un port OCuLink qui garde ouverte une voie de mise à niveau vers une GPU dédiée — sa boutique officielle l'affiche à 439,90 $ en barebone et 823,90 $ avec 32 Go/1 To (actuellement épuisé), toujours bien en dessous de l'A9 Max.",
+          "**Achetez le UM890 Pro** pour le rapport qualité-prix et la capacité en IA locale, avec un port OCuLink qui garde ouverte une voie de mise à niveau vers une GPU dédiée — sa boutique officielle l'affiche à 439,90 $ en barebone et 823,90 $ avec 32 Go/1 To (épuisé le 12 décembre 2026), toujours bien en dessous de l'A9 Max.",
           "**Achetez l'A9 Max** pour la marge maximale et la connectivité dans un système compact — ses plus forts atouts sont la Radeon 890M, jusqu'à 128 Go, le Wi-Fi 7, le double 2,5GbE et le double USB4 dans une plateforme compacte vraiment haut de gamme.",
           "Si le UM890 Pro est nettement moins cher au moment de l'achat — ce qui est généralement le cas —, l'argument du rapport qualité-prix penche pour Minisforum. Nous ne le cachons pas sur cette page ; cela rend d'ailleurs la recommandation finale de l'A9 Max plus crédible quand nous y renvoyons malgré tout.",
         ],
@@ -1022,12 +1037,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Prix actuel': '~600–700 $', 'Notre avis': "Recommandation facile — mais GEEKOM ne propose actuellement pas l'A9 Max à ce prix ; ce niveau revient au SER8/UM890 Pro" },
           { 'Prix actuel': '~800–1 000 $', 'Notre avis': 'Forte recommandation pour une IA locale sérieuse, si vous le trouvez à ce prix' },
-          { 'Prix actuel': '~1 100–1 300 $', 'Notre avis': "À acheter seulement si vous avez spécifiquement besoin de la marge RAM/connectivité — c'est à peu près le prix d'entrée actuel de GEEKOM" },
-          { 'Prix actuel': '~1 500 $+', 'Notre avis': 'Comparez très soigneusement avec des systèmes de bureau à GPU dédiée avant d\'acheter' },
+          { 'Prix actuel': '~1 300–1 600 $', 'Notre avis': 'Seulement si la marge RAM et connectique vous est utile ; niveau actuel' },
+          { 'Prix actuel': '~1 700 $+', 'Notre avis': 'Comparez très soigneusement avec des systèmes de bureau à GPU dédiée avant d\'acheter' },
         ],
         items: [
-          "**Règle de prix que nous appliquerions nous-mêmes :** si l'A9 Max ne coûte qu'environ 100–200 $ de plus que l'alternative la plus proche au moment de l'achat, la marge supplémentaire vaut généralement le coup. Si le surcoût atteint plusieurs centaines de dollars — ce qui est la situation actuelle avec le prix de GEEKOM à 1 299–1 599 $ contre 799 $ pour le SER8 —, comparez sérieusement le SER8 et le UM890 Pro avant d'acheter.",
-          "Le prix de GEEKOM a nettement augmenté depuis la première publication de ce test — considérez tout chiffre en dollars sur cette page comme une photo des prix catalogue de la boutique officielle, pas une promesse.",
+          '**Notre règle de prix :** si l\'A9 Max ne coûte que ~100–200 $ de plus que l\'alternative la plus proche, la marge vaut souvent le coup. Si l\'écart atteint plusieurs centaines de dollars, comme avec 1 599 $ face aux 799 $ du SER8 (avec moins de RAM et de stockage dans cette version), comparez sérieusement avec le SER8 et l\'UM890 Pro.',
+          'Les prix de GEEKOM ont monté depuis la première publication ; prenez tout montant ici comme un instantané de la boutique officielle, pas comme une promesse.',
         ],
       },
       prosCons: {
@@ -1040,12 +1055,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ryzen AI 9 à 12 cœurs avec Radeon 890M — iGPU puissante pour un mini-PC',
           'RAM SO-DIMM remplaçable et deux emplacements M.2 — vous pouvez évoluer plus tard',
           'Wi-Fi 7, double 2,5GbE, deux ports USB4 — bien connecté pour un serveur domestique',
-          'Fonctionne à des 54 W modérés pour une machine en fonctionnement permanent',
+          'APU configuré à 54 W dans un boîtier compact',
           '**Inconvénients**',
-          'Cher — 1 299–1 599 $ (prix catalogue de la boutique officielle), bien au-dessus du chiffre initial de 1 099–1 299 $ de ce test',
-          "Le NPU n'accélère pas les LLM locaux — une idée reçue courante que cette page vise en partie à corriger",
+          'Cher : 1 599 $ en version HX 470, bien au-dessus des 1 099–1 299 $ d\'origine',
+          'Le NPU n\'accélère ni Ollama ni llama.cpp, une confusion fréquente',
           "La conception iGPU + mémoire partagée est limitée en bande passante pour les très grands modèles",
-          "Refroidissement actif — pas silencieux sous charge soutenue malgré le discours marketing",
+          'Refroidissement actif : pas silencieux en forte charge ([Clubic](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html) a mesuré plus de 45 dB)',
           'Surdimensionné si vous ne faites tourner que Home Assistant plus un modèle 7B',
         ],
       },
@@ -1055,22 +1070,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           "**L'A9 Max est fabriqué en Chine, donc son prix rendu reflète les mesures commerciales de 2026 — une raison de traiter tout prix de cette page comme une cible mouvante.** Les faits ci-dessous sont un contexte acheteur, pas une opinion éditoriale.",
         items: [
-          "USA : les droits Section 301 sur l'électronique chinoise restent en vigueur en 2026 ; les droits « IEEPA » distincts de 2025 ont été invalidés par la Cour suprême en février 2026 et remplacés par un droit Section 122 temporaire et plafonné. L'exemption de minimis en franchise de droits sous 800 $ pour les importations directes a également pris fin.",
-          "UE (concerne DE/FR) : il n'y a pas de droit UE large sur les mini-PC finis, mais depuis juillet 2026 le seuil de franchise de 150 € sur les colis directs de faible valeur en provenance de Chine a été supprimé et de petits frais de traitement par colis ajoutés.",
-          "Effet net : vérifiez le prix actuel chez le revendeur avant d'acheter — les chiffres de ce test sont indicatifs et reposent sur les prix catalogue de la boutique officielle GEEKOM.",
+          'USA : les droits Section 301 sur de nombreux produits chinois restent en place ; la Cour suprême a annulé les droits « IEEPA » de 2025 en février 2026, la surtaxe temporaire Section 122 a expiré le 24 juillet 2026 alors que de nouveaux droits Section 301 entraient en vigueur, et l\'exonération « de minimis » sous 800 $ a pris fin.',
+          'UE (concerne FR/DE) : depuis le 1er juillet 2026, un droit de douane temporaire de 3 € par catégorie d\'article s\'applique aux colis jusqu\'à 150 € venant hors UE ; des frais de traitement européens étaient prévus à partir du 1er novembre 2026.',
+          'En pratique : vérifiez le prix du revendeur avant d\'acheter ; les montants de ce test sont indicatifs.',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: 'Où acheter et prix actuel',
         content:
-          "**Les prix bougent d'une semaine à l'autre, vérifiez donc le prix en direct plutôt que de vous fier à un chiffre figé.** La boutique officielle américaine de GEEKOM affiche la configuration HX370/32Go/1To à 1 299 $, la HX370/32Go/2To à 1 399 $ et la plus récente HX470/32Go/2To « 2026 Edition » à 1 599 $ (prix catalogue, vérifiés le 2026-10-25 ; les prix dans votre pays diffèrent).",
+          '**Les prix bougent souvent : vérifiez le prix en direct.** Le 13 décembre 2026, la boutique US de GEEKOM affichait la « 2026 Edition » HX 470/32 Go/2 To à 1 599 $ (prix normal 2 079 $) avec un code de 200 $ mis en avant. [TechRadar](https://www.techradar.com/computing/geekom-a9-max-mini-pc-2026-review) indiquait une version de base HX 370 à partir de 1 399 $ sur la boutique US.',
         items: [
           "Confirmez le SKU exact (HX 370 vs HX 470, capacité de RAM et de stockage) avant de commander — le prix et les spécifications diffèrent, et GEEKOM a vendu plusieurs générations sous le nom « A9 Max ».",
           "Vérifiez un code promo actif au moment du paiement — GEEKOM a proposé des réductions de 10 à 15 % sur sa propre boutique.",
         ],
         affiliateLinks: [
-          { label: 'Vérifier le prix actuel — boutique officielle GEEKOM', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '1 299–1 599 $' },
+          { label: 'Vérifier le prix actuel — boutique officielle GEEKOM', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '1 599 $' },
         ],
       },
       alternatives: {
@@ -1081,14 +1096,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'Comparaison des spécifications GEEKOM A9 Max vs Beelink SER8 : Ryzen AI 9 HX 370 (12c/24t) avec un plafond de 128 Go de RAM et une adéquation 7B–70B contre Ryzen 7 8845HS (8c/16t) avec un plafond de ~64–96 Go et une adéquation confortable 7B–14B.',
         columns: ['Mini-PC', 'Prix (env.)', 'Plafond RAM', 'Idéal pour'],
         rows: [
-          { 'Mini-PC': 'GEEKOM A9 Max', 'Prix (env.)': '1 299–1 599 $', 'Plafond RAM': '128 Go', 'Idéal pour': 'Marge maximale + connectivité' },
+          { 'Mini-PC': 'GEEKOM A9 Max', 'Prix (env.)': '1 599 $ (HX470/2 To)', 'Plafond RAM': '128 Go', 'Idéal pour': 'Marge maximale + connectivité' },
           { 'Mini-PC': 'Beelink SER8', 'Prix (env.)': '799 $ (24 Go/1 To)', 'Plafond RAM': '~64–96 Go', 'Idéal pour': 'Meilleur rapport qualité-prix pour HA + modèle 7B' },
           { 'Mini-PC': 'Minisforum UM890 Pro', 'Prix (env.)': '439,90–823,90 $', 'Plafond RAM': '~96 Go', 'Idéal pour': 'Rapport qualité-prix + voie eGPU via OCuLink' },
-          { 'Mini-PC': 'GMKtec G3 Plus', 'Prix (env.)': '399,99–499,99 $ (catalogue, épuisé)', 'Plafond RAM': '32 Go', 'Idéal pour': 'Hub HA économique, IA légère en bonus' },
-          { 'Mini-PC': 'Beelink EQ14', 'Prix (env.)': '385 $ (catalogue, précommande)', 'Plafond RAM': '16 Go', 'Idéal pour': 'HA économique, double 2,5GbE' },
+          { 'Mini-PC': 'GMKtec G3 Plus', 'Prix (env.)': '329,99 $ (16/512 Go, catalogue)', 'Plafond RAM': '32 Go', 'Idéal pour': 'Hub HA économique, IA légère en bonus' },
+          { 'Mini-PC': 'Beelink EQ14', 'Prix (env.)': '389 $ (catalogue, précommande)', 'Plafond RAM': '16 Go', 'Idéal pour': 'HA économique, double 2,5GbE' },
         ],
         items: [
-          "[Beelink SER8](/fr/smart-home/beelink-ser8-local-ai-review) — le choix qualité-prix : Ryzen 7 8845HS, fait tourner confortablement un modèle 7B pour nettement moins des deux tiers du prix de l'A9 Max",
+          '[Beelink SER8](/fr/smart-home/beelink-ser8-local-ai-review) : le choix rapport qualité-prix avec le Ryzen 7 8845HS, un modèle 7B à l\'aise pour environ la moitié du prix de l\'A9 Max',
           "[Minisforum UM890 Pro](/fr/smart-home/minisforum-um890-pro-local-ai-review) — ajoute un port OCuLink pour une GPU externe si vous voulez une inférence de grands modèles plus rapide plus tard, à un prix d'entrée bien plus bas",
           "[Beelink EQ14](/fr/smart-home/beelink-eq14-local-ai-review) — boîtier Intel N150 économique pour Home Assistant plus un tout petit modèle",
           "[GMKtec G3 Plus](/fr/smart-home/gmktec-g3-plus-local-ai-review) — une autre option N150 économique avec RAM évolutive",
@@ -1102,7 +1117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Ce test n'a pas fait l'objet d'un test pratique sur un appareil physique par PromptQuorum.** Il est construit à partir des spécifications publiées par GEEKOM lui-même, de tests indépendants et de recherches de prix, clairement séparés afin que vous sachiez ce qui est confirmé et ce qui est estimé.",
         items: [
           "**Confirmé par le fabricant :** variantes de CPU, type et plafond de RAM, interfaces de stockage, ports, TDP, dimensions, prix officiel — provenant directement de l'offre produit de GEEKOM.",
-          "**Observations indépendantes (tests tiers, pas PromptQuorum) :** consommation en charge, comportement thermique et sonore, et scores de benchmarks réels — recoupés avec des testeurs indépendants ayant testé physiquement des appareils.",
+          '**Observations indépendantes (tests tiers, pas PromptQuorum) :** consommation, bruit et vitesse des modèles, relevés par des testeurs ayant eu la machine, comme Clubic, Windows Central, TechRadar et Notebookcheck.',
           "**Évaluation de PromptQuorum :** adéquation pour l'IA locale et Home Assistant, la comparaison avec le SER8 et le UM890 Pro, et les recommandations d'achat — jugement éditorial appliqué aux spécifications confirmées et aux constats indépendants ci-dessus, pas un nouveau test physique.",
         ],
       },
@@ -1110,16 +1125,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Questions fréquentes',
         faqs: [
-          { q: 'Quel est le prix actuel du GEEKOM A9 Max ?', a: "La boutique officielle américaine de GEEKOM affiche la configuration HX370/32Go/1To à 1 299 $, la HX370/32Go/2To à 1 399 $ et la plus récente HX470/32Go/2To « 2026 Edition » à 1 599 $ (prix catalogue, vérifiés le 2026-10-25 ; les prix dans votre pays diffèrent). C'est nettement au-dessus des 1 099–1 299 $ annoncés initialement dans ce test — vérifiez le prix en direct et un éventuel code promo actif avant d'acheter." },
+          { q: 'Quel est le prix actuel du GEEKOM A9 Max ?', a: 'Le 13 décembre 2026, la boutique US de GEEKOM affichait 1 599 $ (prix normal 2 079 $) pour la « 2026 Edition » HX470/32 Go/2 To, avec un code de 200 $ mis en avant. Les versions HX370, à 1 299 $ (1 To) et 1 399 $ (2 To) le 25 octobre 2026, n\'avaient plus de prix sur la fiche. Toutes dépassent les 1 099–1 299 $ cités à l\'origine.' },
           { q: 'Le GEEKOM A9 Max peut-il faire tourner des LLM locaux ?', a: "Oui. Avec 32 Go de RAM, il fait tourner confortablement un modèle 7B–8B sur Ollama et fait tenir un modèle 13B–14B en quantification 4 bits avec de la place pour le contexte. Ceci est estimé d'après son matériel vérifié, pas un benchmark fixe, car la vitesse dépend du modèle, de la quantification et du backend." },
           { q: 'Quelle taille de modèle tient dans sa RAM ?', a: "À 32 Go, un modèle 13B–14B en 4 bits est réaliste. Passer à 64 Go ouvre les modèles de classe 30B, et le plafond de 128 Go permet de charger un modèle 70B en 4 bits — mais les très grands modèles tournent lentement car l'iGPU partage la mémoire système et n'a pas de VRAM dédiée." },
-          { q: 'Le NPU rend-il les LLM locaux plus rapides ?', a: "Non. Le NPU (80 TOPS au total sur le HX370, 86 TOPS sur le HX470) accélère la vision et certaines fonctionnalités IA de Windows, mais les runtimes LLM locaux courants comme Ollama et llama.cpp exécutent le modèle sur le CPU et l'iGPU Radeon 890M. Considérez le NPU comme un avantage pour la détection caméra de Frigate, pas pour la vitesse du modèle de chat." },
-          { q: "L'A9 Max convient-il à Home Assistant et à un usage permanent ?", a: "Oui. Il fait tourner Home Assistant, Ollama, Whisper et Frigate ensemble avec de la marge, et sa consommation soutenue de 54 W maintient un coût de fonctionnement permanent modéré. Son double 2,5GbE et son Wi-Fi 7 conviennent aussi à un rôle de serveur domestique filaire." },
+          { q: 'Le NPU rend-il les LLM locaux plus rapides ?', a: 'Pas avec les outils courants. Ollama et llama.cpp calculent sur le CPU et l\'iGPU Radeon 890M. Le serveur Lemonade d\'AMD peut exécuter certains modèles sur les NPU XDNA 2. Pour les caméras Frigate, la documentation officielle ne classe XDNA 2 qu\'en support communautaire : ne comptez pas sur le NPU.' },
+          { q: "L'A9 Max convient-il à Home Assistant et à un usage permanent ?", a: 'Oui. Home Assistant, Ollama, Whisper et Frigate tournent ensemble avec de la marge. Comptez environ 40 W à la prise en usage courant et jusqu\'à 95,2 W en charge maximale, selon les mesures de Clubic sur la version HX 470. Ses deux ports 2,5GbE et le Wi-Fi 7 conviennent à un serveur domestique.' },
           { q: 'La RAM est-elle évolutive ?', a: "Oui. L'A9 Max utilise deux emplacements SO-DIMM DDR5 standard remplaçables par l'utilisateur, vous pouvez donc démarrer à 32 Go et passer à 64 Go ou 128 Go plus tard. C'est un vrai avantage face aux mini-PC à mémoire soudée." },
-          { q: "L'A9 Max vaut-il le coup face à un Beelink SER8 ?", a: "Seulement si vous voulez la marge supplémentaire. Le SER8 fait tourner Home Assistant plus un modèle 7B pour environ la moitié aux deux tiers du prix actuel de l'A9 Max. L'A9 Max justifie le surcoût si vous avez besoin du plafond de 128 Go de RAM, du double NVMe, du Wi-Fi 7 ou de la marge pour la vision pour les années à venir — pas par défaut." },
-          { q: "L'A9 Max est-il meilleur que le Minisforum UM890 Pro ?", a: "Pas universellement. Les avantages de l'A9 Max sont la plateforme Radeon 890M, le plafond mémoire de 128 Go, le Wi-Fi 7, le double 2,5GbE et le double USB4. Le UM890 Pro, à 439,90 $ en barebone et 823,90 $ avec 32 Go (actuellement épuisé dans la boutique officielle), est très souvent le meilleur choix qualité-prix — vérifiez les prix actuels des deux avant de décider." },
+          { q: "L'A9 Max vaut-il le coup face à un Beelink SER8 ?", a: 'Seulement si vous voulez la marge supplémentaire. Le SER8 fait tourner Home Assistant et un modèle 7B pour environ la moitié des 1 599 $ de l\'A9 Max. Le surcoût se justifie pour 128 Go de RAM, deux NVMe, le Wi-Fi 7 ou l\'USB4 sur la durée, pas par défaut.' },
+          { q: "L'A9 Max est-il meilleur que le Minisforum UM890 Pro ?", a: "Pas universellement. Les avantages de l'A9 Max sont la plateforme Radeon 890M, le plafond mémoire de 128 Go, le Wi-Fi 7, le double 2,5GbE et le double USB4. Le UM890 Pro, à 439,90 $ en barebone et 823,90 $ avec 32 Go (épuisé dans la boutique officielle le 12 décembre 2026), est très souvent le meilleur choix qualité-prix — vérifiez les prix actuels des deux avant de décider." },
           { q: 'Peut-il faire tourner des modèles 70B ?', a: "Une configuration à 128 Go vous donne assez de mémoire système pour expérimenter avec de grands modèles quantifiés, mais cela ne signifie pas que l'inférence en 70B sera rapide. Si la performance en 70B est une exigence principale, un système dédié avec beaucoup de VRAM est généralement le meilleur choix." },
-          { q: 'Où le GEEKOM A9 Max est-il fabriqué, et cela affecte-t-il le prix ?', a: "Il est fabriqué en Chine. En 2026, les mesures d'importation américaines (droits Section 301, fin de l'exemption de minimis sous 800 $) et la suppression par l'UE de l'exemption de 150 € pour les colis de faible valeur peuvent affecter le coût rendu, alors vérifiez le prix actuel chez le revendeur plutôt que de vous fier à un chiffre figé." },
+          { q: 'Où le GEEKOM A9 Max est-il fabriqué, et cela affecte-t-il le prix ?', a: 'Il est fabriqué en Chine. Les mesures d\'importation américaines (droits Section 301, fin de l\'exonération de minimis sous 800 $) et le droit européen de 3 € sur les petits colis depuis le 1er juillet 2026 peuvent peser sur le prix final ; vérifiez le prix du revendeur.' },
+          { q: 'Le HX 470 est-il plus rapide que le HX 370 pour les LLM locaux ?', a: 'N\'attendez pas un grand écart dans Ollama. Les deux ont 12 cœurs/24 threads et la Radeon 890M ; le HX 470 monte à 5,2 GHz (HX 370 : 5,1 GHz) et annonce 86 TOPS au total contre 80. Le testeur de [Gizmodo](https://gizmodo.com/geekom-a9-max-2026-review-not-much-max-about-it-2000779985) conseillait l\'ancienne version Ryzen AI 300 plutôt que le HX 470 vu le prix. PromptQuorum n\'a mesuré aucun des deux.' },
+          { q: 'Le GEEKOM A9 Max est-il bruyant et combien consomme-t-il ?', a: 'Le test de Clubic sur la version HX 470 a relevé jusqu\'à 95,2 W à la prise, environ 65 W en travaux lourds et 40 W en usage courant, avec un ventilateur au-delà de 45 dB en charge maximale. PromptQuorum n\'a pas testé cet appareil.' },
+          { q: 'Le GEEKOM A9 Max a-t-il de l\'OCuLink ou accepte-t-il un eGPU ?', a: 'La liste des ports de GEEKOM ne mentionne pas d\'OCuLink. Il a deux ports USB4, que TechRadar cite pour brancher un GPU externe. Si l\'OCuLink compte, le [Minisforum UM890 Pro](/fr/smart-home/minisforum-um890-pro-local-ai-review) en propose. PromptQuorum n\'a pas testé de GPU externe sur cet appareil.' },
         ],
       },
       relatedReading: {
@@ -1141,9 +1159,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'Review',
       name: "Test GEEKOM A9 Max (2026) : le meilleur mini-PC pour l'IA locale ?",
       reviewBody:
-        "Le GEEKOM A9 Max est un mini-PC premium à Ryzen AI 9 qui fait tourner Home Assistant plus un LLM local 7B–13B avec un plafond de 128 Go de RAM. Au prix catalogue de 1 299–1 599 $ (boutique officielle ; en hausse par rapport aux 1 099–1 299 $ du lancement), c'est un achat pour la marge et la pérennité, environ 1,6 à 2 fois un Beelink SER8.",
+        'Le GEEKOM A9 Max est un mini PC Ryzen AI 9 haut de gamme qui fait tourner Home Assistant et un LLM local 7B–13B, avec jusqu\'à 128 Go de RAM. À 1 599 $ sur la boutique US en HX 470/32 Go/2 To (plus que les 1 099–1 299 $ cités au lancement), c\'est un choix de marge, environ deux fois le prix d\'un Beelink SER8.',
       datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -1169,20 +1187,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'monthly',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-25',
-    last_full_refresh: '2026-08-25',
+    last_full_refresh: '2026-12-13',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     heroImage: '/images/geekom-a9-max-local-ai-review-overview-hero-es.webp',
     affiliateDisclosure: true,
     title: 'Análisis del GEEKOM A9 Max (2026): ¿el mejor mini PC para IA local?',
     seoTitle: 'GEEKOM A9 Max 2026 — IA local y servidor doméstico',
     intro:
-      "El GEEKOM A9 Max es un mini PC premium construido sobre el AMD Ryzen AI 9 HX 370 o HX 470 (12 núcleos, Radeon 890M, hasta 128 GB de DDR5). Para un hogar inteligente con IA local, es la opción con más margen: ejecuta Home Assistant, Frigate y un modelo 7B–13B en Ollama con espacio de sobra. Pero su precio ha subido de forma notable desde su lanzamiento — el precio actual ronda los 1.439 € en España (idealo.es, agosto de 2026) y entre $1.299 y $1.599 USD en Estados Unidos (precio oficial de GEEKOM), muy por encima del rango que citaba originalmente este análisis. Esa diferencia cambia la recomendación: este análisis verifica las especificaciones y los precios actuales frente a la tienda oficial de GEEKOM, fija expectativas honestas sobre la velocidad de los LLM locales, y dice exactamente quién debería comprarlo al precio actual — y quién debería elegir un Beelink SER8 en su lugar.",
+      'El GEEKOM A9 Max es un mini PC premium con AMD Ryzen AI 9 HX 370 o HX 470 (12 núcleos, Radeon 890M, hasta 128 GB DDR5). Para una casa inteligente con IA local es la opción con margen: ejecuta Home Assistant, Frigate y un modelo 7B–13B en Ollama con holgura. El problema es el precio: el 13 de diciembre de 2026 la tienda estadounidense de GEEKOM mostraba $1.599 (precio normal $2.079) para la versión HX 470/32 GB/2 TB, muy por encima de los $1.099–1.299 que citaba al principio este análisis. Aquí contrastamos especificaciones y precios con la oferta de GEEKOM y análisis independientes, y decimos quién debe comprarlo y quién mejor un Beelink SER8.',
     metaDescription:
       "Análisis GEEKOM A9 Max 2026: Ryzen AI 9 HX 370/470, Radeon 890M, hasta 128GB DDR5, precio por config. Home Assistant + LLM 7B–13B, ¿vale el sobreprecio?",
     twitterDescription:
-      "GEEKOM A9 Max (2026): Ryzen AI 9 HX 370/HX 470, tope de 128 GB DDR5, Wi-Fi 7, ahora desde 1.439 € / $1.299 USD. El NPU no acelera los LLM — la RAM y la iGPU sí. Quién debería comprarlo realmente.",
+      'GEEKOM A9 Max (2026): Ryzen AI 9 HX 370/HX 470, hasta 128 GB DDR5, Wi-Fi 7, $1.599 en la tienda de EE. UU. La NPU no acelera Ollama; cuentan la RAM y la iGPU. Quién debe comprarlo.',
     readTime: '10 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores decidiendo si el sobreprecio del GEEKOM A9 Max vale la pena para un servidor doméstico de IA local',
@@ -1195,20 +1214,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen ai 9 hx 370 mini pc',
     ],
     leadAnswerBlock:
-      '**Sí, pero solo si realmente necesitas ese margen — el GEEKOM A9 Max (Ryzen AI 9 HX 370/HX 470, Radeon 890M, hasta 128 GB de DDR5) es el mini PC más capaz de esta comparativa para IA local, y ahora cuesta desde 1.439 € en España o $1.299–1.599 USD en Estados Unidos, aproximadamente 1,6 a 2 veces el precio de lista oficial de $799 del Beelink SER8 (24GB/1TB).** Cómpralo por el tope de 128 GB de RAM, el NVMe doble, el Wi-Fi 7 y el margen para visión por computadora. No lo compres solo porque la ficha técnica diga "IA" — si solo necesitas Home Assistant más un modelo 7B, el SER8 hace el mismo trabajo por bastante menos de dos tercios del precio.',
+      '**Sí, pero solo si necesitas el margen: el GEEKOM A9 Max (Ryzen AI 9 HX 370/HX 470, Radeon 890M, hasta 128 GB DDR5) tiene el tope de RAM más alto de esta comparativa, y el 13 de diciembre de 2026 la tienda de EE. UU. de GEEKOM mostraba $1.599 para la versión HX 470/32 GB/2 TB, aproximadamente el doble de los $799 de lista del Beelink SER8 (24GB/1TB).** Cómpralo por los 128 GB, las dos ranuras NVMe, Wi-Fi 7 y USB4. No solo porque la ficha diga "IA": para Home Assistant y un modelo 7B, el SER8 basta por cerca de la mitad.',
     quickAnswerTop: {
       es: {
         question: '¿Es bueno el GEEKOM A9 Max para IA local y Home Assistant?',
         answer:
-          'Sí, pero es una opción premium cuyo precio ha subido desde el lanzamiento. El Ryzen AI 9 HX 370 (12 núcleos/24 hilos), la iGPU Radeon 890M y hasta 128 GB de DDR5 ejecutan Home Assistant, Ollama, Whisper y Frigate en una sola máquina con amplio margen — un modelo 7B–8B funciona con comodidad y un 13B–14B (4 bits) cabe con espacio para contexto. Su NPU (80 TOPS en total en el HX 370, 86 TOPS en el HX 470) ayuda en tareas de visión como Frigate pero no acelera los LLM locales. GEEKOM lo cobra actualmente entre $1.299 y $1.599 USD (precio de lista oficial de GEEKOM, volátil) — aproximadamente 1,6 a 2 veces el precio de lista oficial de $799 del Beelink SER8 (24GB/1TB) — por lo que es una compra por margen y durabilidad, no por relación calidad-precio.',
+          'Sí, pero es una elección premium. El Ryzen AI 9 HX 370 o HX 470 (12 núcleos/24 hilos), la iGPU Radeon 890M y hasta 128 GB de DDR5 ejecutan Home Assistant, Ollama, Whisper y Frigate en una sola máquina con holgura; un 7B–8B va cómodo y un 13B–14B (4 bits) cabe con espacio para contexto. La NPU no acelera Ollama ni llama.cpp. La tienda de EE. UU. mostraba $1.599 para HX 470/32 GB/2 TB el 13 de diciembre de 2026, cerca del doble de los $799 del SER8 (24GB/1TB): pagas margen, no relación calidad-precio.',
         bullets: [
           'CPU: Ryzen AI 9 HX 370 o HX 470 — 12 núcleos/24 hilos, Radeon 890M (16 CU, RDNA 3.5)',
           'RAM: 32 GB DDR5 de serie, dos ranuras SO-DIMM, hasta 128 GB (reemplazable por el usuario)',
           'LLM local (estimado a partir de las especificaciones): 7B–8B cómodo, 13B–14B en 4 bits cabe; 64–128 GB abre 30B–70B (lento, limitado por el ancho de banda)',
-          'El NPU (80–86 TOPS en total) ayuda a la visión de Frigate, no a la velocidad de LLM; la iGPU y el ancho de banda de RAM determinan la latencia del LLM',
-          'Precio: GEEKOM lo lista entre $1.299 y $1.599 USD según la configuración (precio de lista oficial de GEEKOM) — un Beelink SER8 cubre la mayoría de las necesidades desde $799 (24GB/1TB, precio de lista de la tienda oficial)',
+          'La NPU no acelera Ollama; el ancho de banda de la RAM y la iGPU marcan la velocidad',
+          'Precio: $1.599 en HX470/32GB/2TB en la tienda de EE. UU. (13 de diciembre de 2026); Beelink SER8: $799 (24GB/1TB)',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1230,8 +1249,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Preguntas frecuentes', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'El GEEKOM A9 Max es un mini PC premium con Ryzen AI 9, ahora desde 1.439 € / $1.299 USD, que ejecuta Home Assistant más un LLM local 7B–13B con un tope de 128 GB de RAM que un Beelink SER8 no puede igualar.' },
-      { type: 'plain-terms', content: 'Un mini PC es un ordenador pequeño y silencioso que puedes dejar encendido todo el día. El A9 Max es uno de gama alta: procesador rápido, gráficos integrados potentes y mucho espacio para memoria. Ese tope de memoria es la razón por la que puede ejecutar modelos de IA más grandes que equipos más baratos — pero ahora cuesta bastante más que al lanzamiento, y su chip de IA dedicado (el NPU) ayuda a la detección de cámaras, no al modelo de chat.' },
+      { type: 'one-sentence', content: 'El GEEKOM A9 Max es un mini PC premium con Ryzen AI 9, a $1.599 en la tienda de EE. UU. en HX 470/32 GB/2 TB, que ejecuta Home Assistant más un LLM local 7B–13B con un tope de 128 GB de RAM que el Beelink SER8 no alcanza.' },
+      { type: 'plain-terms', content: 'Un mini PC es un ordenador pequeño que puedes dejar encendido todo el día. El A9 Max es de gama alta: procesador rápido, gráficos integrados potentes y sitio para mucha memoria, por eso puede con modelos de IA más grandes. Cuesta bastante más que en su lanzamiento, y su chip de IA (NPU) no acelera el modelo de chat en herramientas habituales como Ollama.' },
     ],
     sections: {
       disclosure: {
@@ -1247,9 +1266,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'El A9 Max ejecuta Home Assistant, Frigate, Whisper y un LLM local 7B–13B en una sola máquina con margen real',
           'Ryzen AI 9 HX 370/HX 470: 12 núcleos/24 hilos, iGPU Radeon 890M, hasta 128 GB de DDR5 (dos SO-DIMM reemplazables por el usuario)',
-          'El precio ha subido mucho desde el lanzamiento — GEEKOM cobra ahora $1.299–1.599 USD (precio de lista oficial de GEEKOM), no el rango que citaba originalmente este análisis',
-          'La velocidad del LLM local viene de la iGPU y el ancho de banda de RAM — el NPU de 80–86 TOPS acelera la visión, no los modelos de chat',
-          'Al precio actual, cuesta aproximadamente 1,6 a 2 veces un [Beelink SER8](/es/smart-home/beelink-ser8-local-ai-review) ($799 por 24GB/1TB, precio de lista de la tienda oficial) — cómpralo por el tope de 128 GB, el NVMe doble y el Wi-Fi 7, no para ahorrar',
+          'La tienda de EE. UU. mostraba $1.599 (normal $2.079) en HX 470/32 GB/2 TB el 13 de diciembre de 2026, más que los $1.099–1.299 citados al principio',
+          'La velocidad de los LLM viene de la iGPU y del ancho de banda de la RAM; la NPU no acelera Ollama ni llama.cpp',
+          'A $1.599 cuesta cerca del doble que un [Beelink SER8](/es/smart-home/beelink-ser8-local-ai-review) ($799 en 24GB/1TB); cómpralo por los 128 GB, las dos NVMe y Wi-Fi 7, no para ahorrar',
           'Fabricado en China — ten en cuenta las medidas de importación de EE. UU./UE de 2026 en el coste final (ver la nota sobre aranceles)',
         ],
       },
@@ -1259,7 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           "**Compra el GEEKOM A9 Max si quieres un único mini PC que ejecute un hogar inteligente con IA local con años de margen por delante, y estás dispuesto a pagar el sobreprecio actual frente a un Beelink SER8 por ese margen.** Su Ryzen AI 9 de 12 núcleos, la iGPU Radeon 890M y el tope de 128 GB de RAM lo convierten en el equipo con más futuro de esta comparativa. Si tu objetivo es la máquina capaz más barata, para aquí y lee la reseña del SER8 en su lugar — el A9 Max es excesivo para un hub más un solo modelo 7B.\n\n**No compres el A9 Max solo porque diga «IA».** Si solo quieres Home Assistant y unos pocos dispositivos Zigbee, es excesivo. Si quieres Home Assistant + IA local + Frigate + almacenamiento + automatización en una sola máquina, se vuelve mucho más fácil de justificar — pero solo a un precio que hayas comprobado realmente, no al número que mostraba esta página en su lanzamiento.",
         affiliateLinks: [
-          { label: 'Ver precio actual del GEEKOM A9 Max', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1.299–1.599 / desde 1.439 €' },
+          { label: 'Ver precio actual del GEEKOM A9 Max', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1.599' },
         ],
       },
       whoShouldBuy: {
@@ -1283,7 +1302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: 'Especificaciones',
         content:
-          "**Todas las especificaciones siguientes se verificaron directamente contra la página de producto actual de GEEKOM en agosto de 2026.** GEEKOM vende dos variantes de CPU bajo el nombre A9 Max: el HX 370 (80 TOPS de rendimiento total de IA) y el modelo «2026 Edition» más nuevo y caro con el HX 470 (86 TOPS en total, 55 TOPS del NPU) — confirma cuál estás comprando, ya que el precio y las cifras de TOPS difieren.",
+          '**Las especificaciones siguientes vienen de la ficha de GEEKOM, contrastada con análisis independientes.** GEEKOM vende dos procesadores bajo el nombre A9 Max: el HX 370 (80 TOPS de rendimiento total de IA) y la "2026 Edition" con HX 470 (86 TOPS en total, 55 TOPS de NPU). Confirma cuál compras, porque cambian precio y TOPS.',
         columns: ['Especificación', 'GEEKOM A9 Max'],
         rows: [
           { Especificación: 'CPU', 'GEEKOM A9 Max': 'AMD Ryzen AI 9 HX 370 o HX 470 (Zen 5, 4 nm)' },
@@ -1292,13 +1311,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Especificación: 'NPU', 'GEEKOM A9 Max': 'XDNA 2 — 80 TOPS en total (HX 370) o 86 TOPS en total / 55 TOPS de NPU (HX 470)' },
           { Especificación: 'RAM', 'GEEKOM A9 Max': '32 GB DDR5 SO-DIMM de serie; 2 ranuras; hasta 128 GB (reemplazable por el usuario, doble canal)' },
           { Especificación: 'Almacenamiento', 'GEEKOM A9 Max': 'M.2 2280 NVMe Gen4 (hasta 4 TB) + M.2 2230 NVMe Gen4 (hasta 4 TB); 1–2 TB de fábrica' },
-          { Especificación: 'Puertos', 'GEEKOM A9 Max': '2× USB4 (40 Gbps, DP-Alt, PD), 5× USB-A 3.2 Gen2 (10 Gbps), 2× HDMI 2.1 (4K@120Hz), lector SD 4.0, 3,5 mm' },
+          { Especificación: 'Puertos', 'GEEKOM A9 Max': '2× USB4 (40 Gbps, DP-Alt, PD), 5× USB-A 3.2 Gen2, 1× USB 2.0, 2× HDMI 2.1 (4K@120Hz), lector SD 4.0, 3,5 mm' },
           { Especificación: 'Red', 'GEEKOM A9 Max': '2× 2,5GbE, Wi-Fi 7 (antenas espaciales 3D), Bluetooth 5.4' },
           { Especificación: 'Pantallas', 'GEEKOM A9 Max': 'Hasta cuatro pantallas 4K, o una sola pantalla 8K' },
           { Especificación: 'TDP', 'GEEKOM A9 Max': '54 W' },
           { Especificación: 'Dimensiones', 'GEEKOM A9 Max': '135 × 132 × 46 mm' },
           { Especificación: 'SO', 'GEEKOM A9 Max': 'Windows 11 Pro 24H2 (instalación de Linux/Proxmox compatible)' },
-          { Especificación: 'Precio (32GB/2TB, HX370)', 'GEEKOM A9 Max': 'desde 1.439 € en España (idealo.es, ago. 2026 — volátil, verifica el precio actual)' },
+          { Especificación: 'Precio (32GB/1TB, HX370)', 'GEEKOM A9 Max': '$1.299 el 25 de octubre de 2026 (ya no aparecía en la ficha el 13 de diciembre de 2026)' },
         ],
         items: [
           'Sin GPU dedicada: toda la inferencia de IA se ejecuta en la CPU y la iGPU Radeon 890M, que comparten la RAM del sistema.',
@@ -1322,11 +1341,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tamaño del modelo': '70B+', 'Adecuación en el A9 Max': 'Carga con 128 GB, lentamente', Veredicto: 'No es la máquina a comprar específicamente para esta carga de trabajo' },
         ],
         items: [
-          'Ollama, LM Studio y llama.cpp funcionan bien; la Radeon 890M se usa a través de los backends Vulkan o ROCm.',
-          'El NPU acelera cargas de trabajo de visión como la detección de objetos de Frigate — no acelera los LLM locales, que los runtimes colocan en la CPU/iGPU. No compres esperando que la cifra de TOPS anunciada se traduzca en respuestas de chat más rápidas.',
+          'Ollama, LM Studio y llama.cpp funcionan en este hardware; la Radeon 890M puede usarse con Vulkan, o con ROCm, que puede requerir configuración adicional en una GPU integrada.',
+          'La NPU no acelera Ollama ni llama.cpp; el [servidor Lemonade](https://github.com/lemonade-sdk/lemonade) de AMD puede ejecutar algunos modelos en NPU XDNA 2. Para cámaras, la [documentación de Frigate](https://docs.frigate.video/configuration/object_detectors/) solo ofrece AMD XDNA 2 con soporte de la comunidad, validado por ahora en Ryzen AI Max 300: prevé un acelerador compatible como Coral.',
           'Home Assistant más Ollama más Whisper más Frigate caben juntos en 32 GB; añade RAM si quieres un modelo más grande junto con la grabación de cámaras.',
-          '54 W sostenidos bajo carga mantienen el coste de funcionamiento continuo moderado; consulta [Conectar Ollama a Home Assistant](/es/smart-home/home-assistant-ollama-integration) para integrar el modelo.',
+          'La APU está configurada a 54 W; [Clubic midió](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html) hasta 95,2 W en el enchufe para el equipo HX 470 completo y unos 40 W en uso normal. Consulta [Ollama en Home Assistant](/es/smart-home/home-assistant-ollama-integration) para conectar el modelo.',
           'Para profundidad de VRAM y cuantización entre distintos equipos, consulta la [guía de hardware para LLM local](/es/local-llms/local-llm-hardware-guide), que cubre varios clústeres.',
+          'Un dato independiente: [Windows Central](https://www.windowscentral.com/hardware/desktops/geekom-a9-max-review) informa de unos 25 tokens por segundo con gpt-oss:20b en la versión HX 370 (LM Studio, Radeon 890M, contexto de 4k, 16 GB asignados a la iGPU). PromptQuorum no ha probado este equipo.',
+          'Comprueba la memoria antes de comprar: [Notebookcheck](https://www.notebookcheck.net/Geekom-A9-Max-focuses-on-upgradeability-but-is-it-really-worth-it.1308532.0.html) analizó una unidad con un solo módulo de 32 GB, lo que limita el ancho de banda y la iGPU; la de Clubic llevaba dos módulos de 16 GB.',
         ],
         affiliateLinks: [
           { label: 'Ver precio actual del GEEKOM A9 Max', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC' },
@@ -1347,21 +1368,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-config',
         title: '¿Qué configuración deberías comprar?',
         content:
-          "**GEEKOM vende actualmente el A9 Max como HX370/32GB/1TB, HX370/32GB/2TB y HX470/32GB/2TB, con 64 GB y 128 GB alcanzables mediante las ranuras SO-DIMM reemplazables por el usuario.** Los precios de abajo reflejan el precio de lista oficial de GEEKOM (USD) y, para España, idealo.es (agosto de 2026) — verifica siempre el precio en vivo y cualquier código de descuento activo antes de comprar.",
+          '**GEEKOM ha vendido el A9 Max como HX370/32GB/1TB, HX370/32GB/2TB y HX470/32GB/2TB; 64 GB y 128 GB son posibles con las dos ranuras SO-DIMM.** El 13 de diciembre de 2026 la ficha de EE. UU. solo mostraba precio para la versión HX 470; las cifras HX 370 son precios de lista del 25 de octubre de 2026. Revisa el precio antes de comprar.',
         columns: ['Configuración', 'Precio aprox.', 'Ideal para'],
         rows: [
-          { Configuración: 'HX370 / 32GB / 1TB', 'Precio aprox.': '$1.299 USD', 'Ideal para': 'Home Assistant, oficina, desarrollo, modelos locales pequeños — cómpralo si el precio es la prioridad' },
-          { Configuración: 'HX370 / 32GB / 2TB', 'Precio aprox.': '$1.399 USD / desde 1.439 € en España', 'Ideal para': 'Mejor punto de partida general — RAM y almacenamiento suficientes para varios modelos locales' },
-          { Configuración: 'HX470 / 32GB / 2TB («2026 Edition»)', 'Precio aprox.': '$1.599 USD', 'Ideal para': 'Solo si te importan los TOPS extra del NPU o la CPU nueva — no acelera los LLM locales' },
+          { Configuración: 'HX370 / 32GB / 1TB', 'Precio aprox.': '$1.299 (25 de octubre de 2026)', 'Ideal para': 'Home Assistant, oficina, desarrollo, modelos locales pequeños — cómpralo si el precio es la prioridad' },
+          { Configuración: 'HX370 / 32GB / 2TB', 'Precio aprox.': '$1.399 (25 de octubre de 2026)', 'Ideal para': 'Entrada más barata con RAM y espacio suficientes, si sigue a la venta' },
+          { Configuración: 'HX470 / 32GB / 2TB («2026 Edition»)', 'Precio aprox.': '$1.599 (normal $2.079)', 'Ideal para': 'La versión con precio hoy; la mejora de NPU no acelera Ollama' },
           { Configuración: '64 GB (ampliado por tu cuenta)', 'Precio aprox.': 'Precio base + coste del kit SO-DIMM', 'Ideal para': 'IA local seria — nuestra configuración preferida si está disponible con un sobreprecio razonable' },
           { Configuración: '128 GB (ampliado por tu cuenta)', 'Precio aprox.': 'Precio base + coste del kit SO-DIMM', 'Ideal para': 'Solo con una carga de trabajo concreta que lo necesite — modelos grandes, varios servicios, RAG pesado' },
         ],
         items: [
-          "GEEKOM ofrece con frecuencia códigos de descuento (por ejemplo, 10–15 % de descuento) — comprueba si hay una promoción activa antes de pagar el precio de lista.",
+          'El 13 de diciembre de 2026 GEEKOM anunciaba un código de $200 para la versión HX 470; comprueba si hay promoción activa antes de pagar.',
           "No compres 128 GB solo porque la ficha técnica lo admita — calcula el coste de la ampliación de RAM y compáralo primero con una carga de trabajo real.",
         ],
         affiliateLinks: [
-          { label: 'Ver precio del HX370/32GB/2TB', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX370/32GB/2TB', productCategory: 'Mini PC', priceRange: '$1.399 / 1.439 €' },
+          { label: 'Ver precio del HX470/32GB/2TB', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX470/32GB/2TB', productCategory: 'Mini PC', priceRange: '$1.599' },
         ],
       },
       vsSer8: {
@@ -1375,7 +1396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Factor: 'Almacenamiento', 'A9 Max': '2× NVMe (2280+2230)', 'Beelink SER8': '2× NVMe (1× SATA)' },
           { Factor: 'Red', 'A9 Max': '2× 2,5GbE, Wi-Fi 7', 'Beelink SER8': '1× 2,5GbE, Wi-Fi 6' },
           { Factor: 'USB4', 'A9 Max': '2 puertos', 'Beelink SER8': 'Ninguno' },
-          { Factor: 'Precio (lista oficial)', 'A9 Max': '$1.299–1.599 / desde 1.439 €', 'Beelink SER8': '$799 (24GB/1TB) / 32GB: ver listado' },
+          { Factor: 'Precio (lista oficial)', 'A9 Max': '$1.599 (HX470/32GB/2TB)', 'Beelink SER8': '$799 (24GB/1TB) / 32GB: ver listado' },
           { Factor: 'Ideal para', 'A9 Max': 'Máximo margen, años de recorrido', 'Beelink SER8': 'Mejor relación calidad-precio para HA + modelo 7B' },
         ],
         items: [
@@ -1392,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'A9 Max vs Minisforum UM890 Pro',
         content: '**Otra comparación que vale la pena hacer antes de comprar.**',
         items: [
-          '**Compra el UM890 Pro** por la relación calidad-precio y la capacidad de IA local, con un puerto OCuLink que mantiene abierta una vía de actualización a una GPU dedicada — su tienda oficial lista $439,90 sin RAM/SSD y $823,90 con 32 GB/1TB (actualmente agotado), muy por debajo del A9 Max.',
+          '**Compra el UM890 Pro** por la relación calidad-precio y la capacidad de IA local, con un puerto OCuLink que mantiene abierta una vía de actualización a una GPU dedicada — su tienda oficial lista $439,90 sin RAM/SSD y $823,90 con 32 GB/1TB (agotado el 12 de diciembre de 2026), muy por debajo del A9 Max.',
           '**Compra el A9 Max** por el máximo margen y conectividad en un sistema compacto — sus mayores diferenciadores son la Radeon 890M, hasta 128 GB, el Wi-Fi 7, el 2,5GbE doble y el USB4 doble en una plataforma compacta genuinamente premium.',
           'Si el UM890 Pro es sustancialmente más barato en el momento de la compra — que suele ser el caso —, el argumento de la relación calidad-precio favorece a Minisforum. No lo ocultamos en esta página; de hecho, eso hace que la eventual recomendación del A9 Max sea más creíble cuando aun así apuntamos a él.',
         ],
@@ -1408,12 +1429,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Precio actual (EE. UU.)': '~$600–700', 'Nuestra opinión': 'Fácil de recomendar — pero GEEKOM no lo vende tan barato; este nivel es del SER8/UM890 Pro' },
           { 'Precio actual (EE. UU.)': '~$800–1.000', 'Nuestra opinión': 'Recomendación fuerte para IA local seria, si lo encuentras a este precio' },
-          { 'Precio actual (EE. UU.)': '~$1.100–1.300', 'Nuestra opinión': 'Solo si necesitas el margen de RAM/conectividad — precio de entrada actual de GEEKOM' },
-          { 'Precio actual (EE. UU.)': '~$1.500+', 'Nuestra opinión': 'Compara con mucho cuidado con sistemas de escritorio con GPU dedicada antes de comprar' },
+          { 'Precio actual (EE. UU.)': '~$1.300–1.600', 'Nuestra opinión': 'Solo si necesitas margen de RAM y conectividad; el nivel actual de GEEKOM' },
+          { 'Precio actual (EE. UU.)': '~$1.700+', 'Nuestra opinión': 'Compara con mucho cuidado con sistemas de escritorio con GPU dedicada antes de comprar' },
         ],
         items: [
-          '**Regla de precio que aplicaríamos nosotros mismos:** si el A9 Max cuesta solo unos $100–200 más que la alternativa más cercana en el momento de la compra, el margen extra suele valer la pena. Si el sobreprecio llega a varios cientos de dólares — que es la situación actual con el precio de GEEKOM de $1.299–1.599 frente a los $799 del SER8 —, compara seriamente el SER8 y el UM890 Pro antes de comprar.',
-          'El precio de GEEKOM ha subido de forma notable desde que se publicó este análisis por primera vez — trata cualquier cifra en esta página como una foto del precio de lista oficial de GEEKOM, no como una promesa.',
+          '**Regla de precio que aplicaríamos:** si el A9 Max cuesta solo ~$100–200 más que la alternativa más cercana, el margen suele compensar. Si la diferencia es de varios cientos de dólares, como con $1.599 frente a los $799 del SER8 (con menos RAM y almacenamiento en esa versión), compara en serio con el SER8 y el UM890 Pro.',
+          'Los precios de GEEKOM han subido desde la primera publicación; toma cualquier cifra como una foto del precio de la tienda oficial, no como una promesa.',
         ],
       },
       prosCons: {
@@ -1426,12 +1447,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ryzen AI 9 de 12 núcleos con Radeon 890M — iGPU potente para un mini PC',
           'RAM SO-DIMM reemplazable por el usuario y dos ranuras M.2 — puedes ampliar más adelante',
           'Wi-Fi 7, 2,5GbE doble, dos puertos USB4 — bien conectado para un servidor doméstico',
-          'Funciona a unos moderados 54 W para una máquina siempre encendida',
+          'APU configurada a 54 W en un chasis compacto',
           '**Desventajas**',
-          'Caro — $1.299–1.599 (precio de lista oficial de GEEKOM) / desde 1.439 € (idealo.es, agosto de 2026), muy por encima de la cifra original que citaba este análisis',
-          'El NPU no acelera los LLM locales — un error común que esta página existe en parte para corregir',
+          'Caro: $1.599 la versión HX 470, muy por encima de los $1.099–1.299 originales',
+          'La NPU no acelera Ollama ni llama.cpp, una confusión habitual',
           'El diseño de iGPU + memoria compartida está limitado por el ancho de banda en modelos muy grandes',
-          'Refrigeración activa — no es silenciosa bajo carga sostenida pese al discurso de marketing',
+          'Refrigeración activa: no es silencioso con carga alta ([Clubic](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html) midió más de 45 dB)',
           'Excesivo si solo ejecutas Home Assistant más un modelo 7B',
         ],
       },
@@ -1441,9 +1462,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**El A9 Max se fabrica en China, por lo que su precio final refleja las medidas comerciales de 2026 — una razón para tratar cualquier precio de esta página como un objetivo móvil.** Los hechos siguientes son contexto para el comprador, no opinión editorial.',
         items: [
-          'EE. UU.: los aranceles de la Sección 301 sobre electrónica china siguen vigentes en 2026; los aranceles «IEEPA» de 2025 fueron anulados por el Tribunal Supremo en febrero de 2026 y sustituidos por un arancel temporal y limitado de la Sección 122. La exención de minimis libre de impuestos por debajo de $800 para importaciones directas también terminó.',
-          'UE (afecta a DE/FR): no hay un arancel amplio de la UE sobre mini PC terminados, pero desde julio de 2026 se eliminó el umbral de exención de 150 € para paquetes directos de bajo valor procedentes de China, y se añadió una pequeña tasa de gestión por paquete.',
-          'España/LatAm: verifica el precio en la tienda oficial de GEEKOM, en Amazon.es o en tu mercado local, ya que los aranceles y el tipo de cambio hacen que el precio final varíe bastante fuera de Estados Unidos.',
+          'EE. UU.: siguen los aranceles de la Sección 301 sobre muchos productos chinos; el Tribunal Supremo anuló los aranceles "IEEPA" de 2025 en febrero de 2026, el recargo temporal de la Sección 122 expiró el 24 de julio de 2026 al entrar en vigor nuevos aranceles de la Sección 301, y terminó la exención "de minimis" por debajo de $800.',
+          'UE (afecta a España): desde el 1 de julio de 2026 se aplica un derecho de aduana temporal de 3 € por categoría de artículo a envíos de hasta 150 € desde fuera de la UE; estaba prevista una tasa de gestión europea desde el 1 de noviembre de 2026.',
+          'En la práctica: comprueba el precio del vendedor antes de comprar; las cifras de este análisis son orientativas.',
           'Efecto neto: verifica el precio actual en el minorista antes de comprar — las cifras de este análisis son indicativas y se basan en el precio de lista oficial de GEEKOM y, para España, en idealo.es (agosto de 2026).',
         ],
       },
@@ -1451,13 +1472,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'where-to-buy',
         title: 'Dónde comprar y precio actual',
         content:
-          '**Los precios cambian semana a semana, así que verifica el precio en vivo en vez de confiar en una cifra fija.** La propia tienda oficial de GEEKOM lista la configuración HX370/32GB/1TB a $1.299, la HX370/32GB/2TB a $1.399, y la más nueva HX470/32GB/2TB «2026 Edition» a $1.599 en Estados Unidos (precio de lista); en España, idealo.es mostraba en agosto de 2026 una configuración desde 1.439 €.',
+          '**Los precios cambian a menudo: revisa el precio en directo.** El 13 de diciembre de 2026 la tienda de EE. UU. de GEEKOM mostraba la "2026 Edition" HX 470/32 GB/2 TB a $1.599 (normal $2.079) con un código de $200 anunciado. [TechRadar](https://www.techradar.com/computing/geekom-a9-max-mini-pc-2026-review) indicaba una versión base HX 370 desde $1.399 en la tienda de EE. UU. En España, idealo.es mostraba en agosto de 2026 una configuración desde 1.439 €.',
         items: [
           'Confirma el SKU exacto (HX 370 vs HX 470, capacidad de RAM y almacenamiento) antes de pedir — el precio y las especificaciones difieren, y GEEKOM ha vendido varias generaciones bajo el nombre «A9 Max».',
           'Comprueba si hay un código de descuento activo al pagar — GEEKOM ha ofrecido promociones de 10–15 % de descuento en su propia tienda.',
         ],
         affiliateLinks: [
-          { label: 'Ver precio actual — tienda oficial GEEKOM', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1.299–1.599 / desde 1.439 €' },
+          { label: 'Ver precio actual — tienda oficial GEEKOM', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1.599' },
         ],
       },
       alternatives: {
@@ -1468,14 +1489,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'Comparación de especificaciones GEEKOM A9 Max vs Beelink SER8: Ryzen AI 9 HX 370 (12n/24h) con un tope de 128 GB de RAM y adecuación a modelos 7B–70B frente a Ryzen 7 8845HS (8n/16h) con un tope de ~64–96 GB y adecuación cómoda a 7B–14B.',
         columns: ['Mini PC', 'Precio (aprox.)', 'Tope de RAM', 'Ideal para'],
         rows: [
-          { 'Mini PC': 'GEEKOM A9 Max', 'Precio (aprox.)': '$1.299–1.599 / desde 1.439 €', 'Tope de RAM': '128 GB', 'Ideal para': 'Máximo margen + conectividad' },
+          { 'Mini PC': 'GEEKOM A9 Max', 'Precio (aprox.)': '$1.599 (HX470/2TB)', 'Tope de RAM': '128 GB', 'Ideal para': 'Máximo margen + conectividad' },
           { 'Mini PC': 'Beelink SER8', 'Precio (aprox.)': '$799 (24GB/1TB)', 'Tope de RAM': '~64–96 GB', 'Ideal para': 'Mejor relación calidad-precio para HA + modelo 7B' },
           { 'Mini PC': 'Minisforum UM890 Pro', 'Precio (aprox.)': '$439,90–823,90', 'Tope de RAM': '~96 GB', 'Ideal para': 'Relación calidad-precio + vía eGPU vía OCuLink' },
-          { 'Mini PC': 'GMKtec G3 Plus', 'Precio (aprox.)': '$399,99–499,99 (lista, agotado)', 'Tope de RAM': '32 GB', 'Ideal para': 'Hub HA económico, IA ligera de regalo' },
-          { 'Mini PC': 'Beelink EQ14', 'Precio (aprox.)': '$385 (lista, reserva)', 'Tope de RAM': '16 GB', 'Ideal para': 'HA económico, 2,5GbE doble' },
+          { 'Mini PC': 'GMKtec G3 Plus', 'Precio (aprox.)': '$329,99 (16/512 GB, lista)', 'Tope de RAM': '32 GB', 'Ideal para': 'Hub HA económico, IA ligera de regalo' },
+          { 'Mini PC': 'Beelink EQ14', 'Precio (aprox.)': '$389 (lista, preventa)', 'Tope de RAM': '16 GB', 'Ideal para': 'HA económico, 2,5GbE doble' },
         ],
         items: [
-          '[Beelink SER8](/es/smart-home/beelink-ser8-local-ai-review) — la opción de calidad-precio: Ryzen 7 8845HS, ejecuta con comodidad un modelo 7B por bastante menos de dos tercios del precio del A9 Max',
+          '[Beelink SER8](/es/smart-home/beelink-ser8-local-ai-review): la opción calidad-precio con Ryzen 7 8845HS, mueve un 7B con comodidad por cerca de la mitad del precio del A9 Max',
           '[Minisforum UM890 Pro](/es/smart-home/minisforum-um890-pro-local-ai-review) — añade un puerto OCuLink para una GPU externa si más adelante quieres inferencia más rápida de modelos grandes, a un precio de entrada mucho menor',
           '[Beelink EQ14](/es/smart-home/beelink-eq14-local-ai-review) — equipo económico con Intel N150 para Home Assistant más un modelo pequeño',
           '[GMKtec G3 Plus](/es/smart-home/gmktec-g3-plus-local-ai-review) — otra opción económica con N150 y RAM ampliable',
@@ -1489,7 +1510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Este análisis no ha pasado por una prueba práctica en un equipo físico por parte de PromptQuorum.** Está construido a partir de las especificaciones publicadas por la propia GEEKOM, análisis independientes de terceros e investigación de precios, claramente separados para que sepas qué está confirmado y qué es una estimación.',
         items: [
           '**Confirmado por el fabricante:** variantes de CPU, tipo y tope de RAM, interfaces de almacenamiento, puertos, TDP, dimensiones, precio oficial — obtenidos directamente de la página de producto de GEEKOM.',
-          '**Observaciones independientes (análisis de terceros, no de PromptQuorum):** consumo bajo carga, comportamiento térmico y sonoro, y resultados reales de benchmarks — contrastados con revisores independientes que han probado físicamente unidades.',
+          '**Observaciones independientes (análisis de terceros, no de PromptQuorum):** consumo, ruido y velocidad de los modelos, de probadores que tuvieron el equipo, como Clubic, Windows Central, TechRadar y Notebookcheck.',
           '**Evaluación de PromptQuorum:** adecuación para IA local y Home Assistant, la comparación con el SER8 y el UM890 Pro, y las recomendaciones de compra/no compra — juicio editorial aplicado a las especificaciones confirmadas y a los hallazgos independientes anteriores, no una nueva prueba física.',
         ],
       },
@@ -1497,16 +1518,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Cuál es el precio actual del GEEKOM A9 Max?', a: 'La propia tienda de GEEKOM lista la configuración HX370/32GB/1TB a $1.299, la HX370/32GB/2TB a $1.399, y la más nueva HX470/32GB/2TB «2026 Edition» a $1.599 en Estados Unidos (precio de lista oficial); en España, idealo.es mostraba en agosto de 2026 una configuración desde 1.439 €. Esto es notablemente más alto que la cifra original que citaba este análisis — verifica el precio en vivo y cualquier código de descuento activo antes de comprar.' },
+          { q: '¿Cuál es el precio actual del GEEKOM A9 Max?', a: 'El 13 de diciembre de 2026 la tienda de EE. UU. de GEEKOM mostraba $1.599 (normal $2.079) para la "2026 Edition" HX470/32GB/2TB, con un código de $200 anunciado. Las versiones HX370, a $1.299 (1TB) y $1.399 (2TB) el 25 de octubre de 2026, ya no tenían precio en la ficha. Todas superan los $1.099–1.299 citados al principio. En España, idealo.es mostraba en agosto de 2026 una configuración desde 1.439 €.' },
           { q: '¿Puede el GEEKOM A9 Max ejecutar LLM locales?', a: 'Sí. Con 32 GB de RAM, ejecuta con comodidad un modelo 7B–8B en Ollama y hace caber un modelo 13B–14B en cuantización de 4 bits con espacio para contexto. Esto es una estimación a partir de su hardware verificado, no un benchmark fijo, porque la velocidad depende del modelo, la cuantización y el backend.' },
           { q: '¿Qué tamaño de modelo cabe en su RAM?', a: 'Con 32 GB, un modelo 13B–14B en 4 bits es realista. Actualizar a 64 GB abre los modelos de clase 30B, y el tope de 128 GB permite cargar un modelo 70B en 4 bits — aunque los modelos muy grandes funcionan lentamente porque la iGPU comparte la memoria del sistema y no tiene VRAM dedicada.' },
-          { q: '¿El NPU hace que los LLM locales sean más rápidos?', a: 'No. El NPU (80 TOPS en total en el HX370, 86 TOPS en el HX470) acelera la visión y algunas funciones de IA de Windows, pero los runtimes de LLM local habituales como Ollama y llama.cpp ejecutan el modelo en la CPU y la iGPU Radeon 890M. Considera el NPU una ventaja para la detección de cámaras de Frigate, no para la velocidad del modelo de chat.' },
-          { q: '¿Es bueno el A9 Max para Home Assistant y uso permanente?', a: 'Sí. Ejecuta Home Assistant, Ollama, Whisper y Frigate juntos con margen, y su consumo sostenido de 54 W mantiene el coste de funcionamiento continuo moderado. Su 2,5GbE doble y Wi-Fi 7 también sirven bien para un papel de servidor doméstico cableado.' },
+          { q: '¿El NPU hace que los LLM locales sean más rápidos?', a: 'No en las herramientas habituales. Ollama y llama.cpp calculan en la CPU y la iGPU Radeon 890M. El servidor Lemonade de AMD puede ejecutar algunos modelos en NPU XDNA 2. Para cámaras con Frigate, la documentación oficial solo da XDNA 2 con soporte comunitario: no cuentes con la NPU.' },
+          { q: '¿Es bueno el A9 Max para Home Assistant y uso permanente?', a: 'Sí. Home Assistant, Ollama, Whisper y Frigate funcionan juntos con margen. Cuenta con unos 40 W en el enchufe en uso normal y hasta 95,2 W con la máxima carga, según midió Clubic en la versión HX 470. Sus dos puertos 2,5GbE y Wi-Fi 7 encajan con un servidor doméstico.' },
           { q: '¿Es ampliable la RAM?', a: 'Sí. El A9 Max usa dos ranuras SO-DIMM DDR5 estándar reemplazables por el usuario, así que puedes empezar con 32 GB y pasar a 64 GB o 128 GB más adelante. Esa es una ventaja real frente a los mini PC con memoria soldada.' },
-          { q: '¿Vale la pena el A9 Max frente a un Beelink SER8?', a: 'Solo si quieres el margen extra. El SER8 ejecuta Home Assistant más un modelo 7B por aproximadamente la mitad o dos tercios del precio actual del A9 Max. El A9 Max justifica el sobreprecio si necesitas el tope de 128 GB de RAM, el NVMe doble, el Wi-Fi 7 o el margen para visión por computadora para los próximos años — no por defecto.' },
-          { q: '¿Es el A9 Max mejor que el Minisforum UM890 Pro?', a: 'No de forma universal. Las ventajas del A9 Max son la plataforma Radeon 890M, el tope de memoria de 128 GB, el Wi-Fi 7, el 2,5GbE doble y el USB4 doble. El UM890 Pro, a $439,90 sin RAM/SSD y $823,90 con 32 GB (actualmente agotado en la tienda oficial), es muy a menudo la mejor opción de calidad-precio — comprueba el precio actual de ambos antes de decidir.' },
+          { q: '¿Vale la pena el A9 Max frente a un Beelink SER8?', a: 'Solo si quieres ese margen extra. El SER8 ejecuta Home Assistant y un modelo 7B por cerca de la mitad de los $1.599 del A9 Max. El sobreprecio se justifica por los 128 GB de RAM, las dos NVMe, Wi-Fi 7 o USB4 a largo plazo, no por defecto.' },
+          { q: '¿Es el A9 Max mejor que el Minisforum UM890 Pro?', a: 'No de forma universal. Las ventajas del A9 Max son la plataforma Radeon 890M, el tope de memoria de 128 GB, el Wi-Fi 7, el 2,5GbE doble y el USB4 doble. El UM890 Pro, a $439,90 sin RAM/SSD y $823,90 con 32 GB (agotado en la tienda oficial el 12 de diciembre de 2026), es muy a menudo la mejor opción de calidad-precio — comprueba el precio actual de ambos antes de decidir.' },
           { q: '¿Puede ejecutar modelos de 70B?', a: 'Una configuración de 128 GB te da suficiente memoria de sistema para experimentar con modelos grandes cuantizados, pero eso no significa que la inferencia en 70B vaya a ser rápida. Si el rendimiento en 70B es un requisito principal, un sistema dedicado con mucha VRAM suele ser la mejor opción.' },
-          { q: '¿Dónde se fabrica el GEEKOM A9 Max, y afecta eso al precio?', a: 'Se fabrica en China. En 2026, las medidas de importación de EE. UU. (aranceles de la Sección 301, el fin de la exención de minimis por debajo de $800) y la eliminación por la UE de la exención de 150 € para paquetes de bajo valor pueden afectar al coste final, así que verifica el precio actual del minorista en lugar de confiar en una cifra fija.' },
+          { q: '¿Dónde se fabrica el GEEKOM A9 Max, y afecta eso al precio?', a: 'Se fabrica en China. Las medidas de importación de EE. UU. (aranceles de la Sección 301 y el fin de la exención de minimis por debajo de $800) y el derecho europeo de 3 € sobre paquetes pequeños desde el 1 de julio de 2026 pueden afectar al precio final; comprueba el precio del vendedor.' },
+          { q: '¿Es el HX 470 más rápido que el HX 370 con LLM locales?', a: 'No esperes una gran diferencia en Ollama. Ambos tienen 12 núcleos/24 hilos y la Radeon 890M; el HX 470 sube hasta 5,2 GHz (HX 370: 5,1 GHz) y declara 86 TOPS en total frente a 80. El analista de [Gizmodo](https://gizmodo.com/geekom-a9-max-2026-review-not-much-max-about-it-2000779985) recomendó la versión anterior Ryzen AI 300 antes que el HX 470 por el precio. PromptQuorum no ha medido ninguno.' },
+          { q: '¿Hace mucho ruido el GEEKOM A9 Max y cuánto consume?', a: 'El análisis de Clubic de la versión HX 470 midió hasta 95,2 W en el enchufe, unos 65 W en trabajo pesado y 40 W en uso normal, con el ventilador por encima de 45 dB en carga máxima. PromptQuorum no ha probado este equipo.' },
+          { q: '¿Tiene OCuLink o admite una eGPU el GEEKOM A9 Max?', a: 'La lista de puertos de GEEKOM no incluye OCuLink. Tiene dos puertos USB4, que TechRadar menciona para conectar una GPU externa. Si el OCuLink es importante, el [Minisforum UM890 Pro](/es/smart-home/minisforum-um890-pro-local-ai-review) lo tiene. PromptQuorum no ha probado una GPU externa en este equipo.' },
         ],
       },
       relatedReading: {
@@ -1528,9 +1552,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'Review',
       name: 'Análisis del GEEKOM A9 Max (2026): ¿el mejor mini PC para IA local?',
       reviewBody:
-        'El GEEKOM A9 Max es un mini PC premium con Ryzen AI 9 que ejecuta Home Assistant más un LLM local 7B–13B con un tope de 128 GB de RAM. Con un precio de lista oficial de $1.299–1.599 (desde 1.439 € en España según idealo.es, agosto de 2026; en aumento respecto al lanzamiento), es una compra por margen y durabilidad, aproximadamente 1,6 a 2 veces un Beelink SER8.',
+        'El GEEKOM A9 Max es un mini PC premium con Ryzen AI 9 que ejecuta Home Assistant y un LLM local 7B–13B, con hasta 128 GB de RAM. A $1.599 en la tienda de EE. UU. en HX 470/32 GB/2 TB (más que los $1.099–1.299 citados en el lanzamiento), es una compra por margen, cerca del doble que un Beelink SER8.',
       datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -1556,20 +1580,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'monthly',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-25',
-    last_full_refresh: '2026-08-25',
+    last_full_refresh: '2026-12-13',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     heroImage: '/images/geekom-a9-max-local-ai-review-overview-hero-ja.webp',
     affiliateDisclosure: true,
     title: 'GEEKOM A9 Max レビュー（2026）：ローカルAIに最適なミニPCか？',
     seoTitle: 'GEEKOM A9 Maxレビュー2026：ローカルAI機',
     intro:
-      'GEEKOM A9 MaxはAMD Ryzen AI 9 HX 370またはHX 470（12コア、Radeon 890M、最大128GB DDR5）を搭載したプレミアムミニPCです。ローカルAIスマートホーム向けとしては最も余裕のある選択肢で、Home Assistant、Frigate、Ollama上の7B〜13Bモデルを余裕を持って実行できます。しかし発売以来、価格は大きく上昇しています——GEEKOM公式ストア（米国）の定価は$1,299–1,599（構成やクーポンにより変動）で、このレビューが当初示した$1,099–1,299を大きく上回っています。この価格差は推奨内容に影響します。本レビューはGEEKOM公式の現行仕様と価格を検証し、ローカルLLM速度について現実的な期待値を示し、現在の価格で誰が実際に購入すべきか——そして誰がBeelink SER8を選ぶべきか——を明確にします。',
+      'GEEKOM A9 Maxは、AMD Ryzen AI 9 HX 370またはHX 470（12コア、Radeon 890M、最大128GB DDR5）を搭載したプレミアムミニPCです。ローカルAIのスマートホームでは余裕重視の選択肢で、Home Assistant、Frigate、Ollamaの7B〜13Bモデルを余裕をもって動かせます。課題は価格です。2026年12月13日時点で、GEEKOMの米国ストアはHX 470/32GB/2TB版を$1,599（通常$2,079）と表示していました。当初の$1,099〜1,299より大幅に高い水準です。本レビューは仕様と価格をGEEKOMの掲載情報と第三者レビューで確認し、誰が買うべきか、誰がBeelink SER8を選ぶべきかを示します。',
     metaDescription:
       'GEEKOM A9 Maxレビュー2026：Ryzen AI 9 HX 370/HX 470、Radeon 890M、最大128GB DDR5。HA＋7B〜13Bのローカルモデル実行、価格に見合うか判定。',
     twitterDescription:
-      'GEEKOM A9 Max（2026）：Ryzen AI 9 HX 370/HX 470、128GB DDR5上限、Wi-Fi 7、現在$1,299〜（米国公式定価）。NPUはLLMを高速化しません——RAMとiGPUがカギです。誰が実際に買うべきか。',
+      'GEEKOM A9 Max（2026）：Ryzen AI 9 HX 370/HX 470、最大128GB DDR5、Wi-Fi 7、米国ストアで$1,599。NPUはOllamaを高速化せず、効くのはRAMとiGPUです。買うべき人を解説。',
     readTime: '10分で読める',
     educationalLevel: 'Intermediate',
     audience: 'GEEKOM A9 MaxがローカルAIホームサーバーとして価格に見合うか判断したい購入者',
@@ -1582,20 +1607,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen ai 9 hx 370 ミニpc',
     ],
     leadAnswerBlock:
-      '**はい、ただし余裕が本当に必要な場合に限ります——GEEKOM A9 Max（Ryzen AI 9 HX 370/HX 470、Radeon 890M、最大128GB DDR5）はこの比較の中で最もローカルAIに強力なミニPCですが、現在の価格は$1,299–1,599（GEEKOM公式ストアの定価）と、Beelink SER8の公式定価$799（24GB/1TB）のおおよそ1.6〜2倍です。** 128GBのRAM上限、デュアルNVMe、Wi-Fi 7、ビジョン処理の余裕のために購入してください。仕様書に「AI」と書いてあるからという理由だけで買わないでください——Home Assistantと7Bモデルだけで十分なら、SER8が3分の2に満たない価格でその役目を果たします。',
+      '**はい。ただし余裕が必要な人向けです。GEEKOM A9 Max（Ryzen AI 9 HX 370/HX 470、Radeon 890M、最大128GB DDR5）は本比較でRAM上限が最も高く、2026年12月13日の米国ストアではHX 470/32GB/2TB版が$1,599で、Beelink SER8の定価$799（24GB/1TB）の約2倍でした。** 128GBの上限、NVMe 2スロット、Wi-Fi 7、USB4が目的なら選ぶ価値があります。仕様表の「AI」だけで買うのはおすすめしません。Home Assistantと7Bモデルだけなら、SER8が約半額で足ります。',
     quickAnswerTop: {
       ja: {
         question: 'GEEKOM A9 Maxはローカルとホームアシスタントに適していますか？',
         answer:
-          'はい、ただし発売以来価格が上昇したプレミアムな選択です。Ryzen AI 9 HX 370（12コア/24スレッド）、Radeon 890M iGPU、そして最大128GBのDDR5は、Home Assistant、Ollama、Whisper、Frigateを1台で大きな余裕を持って実行します——7B〜8Bモデルは快適に動き、13B〜14B（4ビット）はコンテキストの余地を残して収まります。NPU（HX370で合計80TOPS、HX470で86TOPS）はFrigateなどのビジョン処理に役立ちますが、ローカルLLMは高速化しません。GEEKOMの現在価格は$1,299–1,599（公式ストアの定価、変動あり）——Beelink SER8の公式定価$799（24GB/1TB）のおおよそ1.6〜2倍——であり、コスパではなく余裕と将来性のための購入です。',
+          'はい、ただしプレミアムな選択です。Ryzen AI 9 HX 370またはHX 470（12コア/24スレッド）、Radeon 890M iGPU、最大128GB DDR5で、Home Assistant、Ollama、Whisper、Frigateを1台で余裕をもって動かせます。7B〜8Bは快適で、13B〜14B（4bit）もコンテキスト込みで収まります。NPUはOllamaやllama.cppを高速化しません。2026年12月13日の米国ストアではHX 470/32GB/2TBが$1,599で、SER8の$799（24GB/1TB）の約2倍でした。コスパではなく余裕を買うモデルです。',
         bullets: [
           'CPU：Ryzen AI 9 HX 370またはHX 470——12コア/24スレッド、Radeon 890M（16 CU、RDNA 3.5）',
           'RAM：標準32GB DDR5、SO-DIMMスロット2基、最大128GB（交換可能）',
           'ローカルLLM（仕様からの推定）：7B〜8Bは快適、13B〜14Bは4ビットで収まる；64〜128GBで30B〜70Bが開ける（遅く、帯域幅に制約あり）',
-          'NPU（合計80〜86TOPS）はFrigateのビジョン処理に役立つが、LLM速度には寄与しない；iGPUとRAM帯域幅がLLMのレイテンシを決める',
-          '価格：GEEKOMは構成により$1,299–1,599で販売（GEEKOM公式ストアの定価）——Beelink SER8なら$799（24GB/1TB、公式ストアの定価）からほとんどのニーズをカバー',
+          'NPUはOllamaを速くしない。LLM速度はRAM帯域とiGPUで決まる',
+          '価格：米国ストアでHX470/32GB/2TBが$1,599（2026年12月13日）。Beelink SER8は$799（24GB/1TB）',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1617,8 +1642,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'GEEKOM A9 MaxはRyzen AI 9搭載のプレミアムミニPCで、現在$1,299からとなり、Home Assistantと7B〜13Bのローカルモデルを、Beelink SER8には及ばない128GBのRAM上限で実行します。' },
-      { type: 'plain-terms', content: 'ミニPCとは、一日中つけっぱなしにできる小型で静かなコンピューターです。A9 Maxはその中でも高性能なモデルで、高速なプロセッサ、強力な内蔵グラフィックス、そして大量のメモリを搭載できる余地があります。このメモリ上限のおかげで安価なボックスより大きなAIモデルを動かせますが、発売時よりかなり高価になっており、専用AIチップ（NPU）はチャットモデルではなくカメラ検出に役立つものです。' },
+      { type: 'one-sentence', content: 'GEEKOM A9 Maxは、米国ストアでHX 470/32GB/2TB版が$1,599のRyzen AI 9搭載プレミアムミニPCで、Home AssistantとローカルLLM（7B〜13B）を動かせ、128GBというBeelink SER8にはないRAM上限があります。' },
+      { type: 'plain-terms', content: 'ミニPCは一日中つけておける小型コンピューターです。A9 Maxは上位機で、高速なプロセッサー、強力な内蔵グラフィックス、大容量メモリの余地があるため、安価な機種より大きなAIモデルを動かせます。発売時よりかなり高くなっており、AI専用チップ（NPU）はOllamaのような一般的なツールでは会話モデルを速くしません。' },
     ],
     sections: {
       disclosure: {
@@ -1634,9 +1659,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'A9 MaxはHome Assistant、Frigate、Whisper、7B〜13Bのローカルモデルを1台で余裕を持って実行できる',
           'Ryzen AI 9 HX 370/HX 470：12コア/24スレッド、Radeon 890M iGPU、最大128GB DDR5（交換可能なSO-DIMM2基）',
-          '発売以来価格が大きく上昇——GEEKOMは現在$1,299–1,599（公式ストアの定価）で販売しており、このレビューが当初示した$1,099–1,299を上回る',
-          'ローカルLLMの速度はiGPUとRAM帯域幅に由来する——80〜86TOPSのNPUはビジョン処理を高速化するが、チャットモデルではない',
-          '現在の価格では[Beelink SER8](/ja/smart-home/beelink-ser8-local-ai-review)（24GB/1TBで$799、公式ストアの定価）のおおよそ1.6〜2倍——128GB上限、デュアルNVMe、Wi-Fi 7のために購入すべきで、節約のためではない',
+          '2026年12月13日の米国ストアはHX 470/32GB/2TBが$1,599（通常$2,079）で、当初の$1,099〜1,299を上回る',
+          'LLMの速度はiGPUとRAM帯域で決まり、NPUはOllamaやllama.cppを高速化しない',
+          '$1,599は[Beelink SER8](/ja/smart-home/beelink-ser8-local-ai-review)（24GB/1TBで$799）の約2倍。節約ではなく128GB、NVMe 2基、Wi-Fi 7のために買う機種',
           '中国製——2026年の米国・EU輸入措置を最終価格に織り込んで考える必要がある（貿易に関する注記を参照）',
         ],
       },
@@ -1646,7 +1671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**GEEKOM A9 Maxは、何年も余裕を持ってローカルAIスマートホームを運用できる1台のミニPCが欲しく、その余裕のために現在のBeelink SER8との価格差を払う意思がある場合に購入してください。** 12コアのRyzen AI 9、Radeon 890M iGPU、128GBのRAM上限は、この比較の中で最も将来性のあるボックスです。もし目的が最も安価で十分な性能のマシンであれば、ここで立ち止まって代わりにSER8のレビューを読んでください——A9 Maxはハブと1つの7Bモデルだけには過剰な性能です。\n\n**「AI」と書いてあるからという理由だけでA9 Maxを買わないでください。** Home AssistantといくつかのZigbeeデバイスだけが目的なら、これは過剰性能です。Home Assistant＋ローカルAI＋Frigate＋ストレージ＋自動化を1台でまとめたいなら、正当化しやすくなります——ただしそれは実際に確認した価格であるべきで、このページが発売時に示していた数字ではありません。',
         affiliateLinks: [
-          { label: 'GEEKOM A9 Maxの現在価格を確認', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,299–1,599' },
+          { label: 'GEEKOM A9 Maxの現在価格を確認', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       whoShouldBuy: {
@@ -1670,7 +1695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: '仕様',
         content:
-          '**以下のすべての仕様は2026年8月にGEEKOM公式の現行商品情報と直接照合して検証しました。** GEEKOMはA9 Maxという名称で2つのCPUバリアントを販売しています：HX 370（合計80 TOPSのAI性能）と、より新しく高価な「2026 Edition」のHX 470（合計86 TOPS、うちNPUが55 TOPS）——価格とTOPS値が異なるため、どちらを購入するか確認してください。',
+          '**以下の仕様はGEEKOM自身の製品ページを基に、第三者レビューと照合したものです。** A9 MaxにはHX 370版（AI総合80 TOPS）と新しい「2026 Edition」のHX 470版（総合86 TOPS、NPU 55 TOPS）があります。価格とTOPSが異なるため、どちらを買うか確認してください。',
         columns: ['仕様', 'GEEKOM A9 Max'],
         rows: [
           { 仕様: 'CPU', 'GEEKOM A9 Max': 'AMD Ryzen AI 9 HX 370またはHX 470（Zen 5、4nm）' },
@@ -1679,13 +1704,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 仕様: 'NPU', 'GEEKOM A9 Max': 'XDNA 2——合計80 TOPS（HX370）または合計86 TOPS／NPU単体55 TOPS（HX470）' },
           { 仕様: 'RAM', 'GEEKOM A9 Max': '標準32GB DDR5 SO-DIMM；2スロット；最大128GB（交換可能、デュアルチャネル）' },
           { 仕様: 'ストレージ', 'GEEKOM A9 Max': 'M.2 2280 NVMe Gen4（最大4TB）＋M.2 2230 NVMe Gen4（最大4TB）；出荷時1〜2TB' },
-          { 仕様: 'ポート', 'GEEKOM A9 Max': 'USB4×2（40Gbps、DP-Alt、PD）、USB-A 3.2 Gen2×5（10Gbps）、HDMI 2.1×2（4K@120Hz）、SD 4.0リーダー、3.5mm' },
+          { 仕様: 'ポート', 'GEEKOM A9 Max': 'USB4×2（40Gbps、DP-Alt、PD）、USB-A 3.2 Gen2×5、USB 2.0×1、HDMI 2.1×2（4K@120Hz）、SD 4.0リーダー、3.5mm' },
           { 仕様: 'ネットワーク', 'GEEKOM A9 Max': '2.5GbE×2、Wi-Fi 7（3Dスペーシャルアンテナ）、Bluetooth 5.4' },
           { 仕様: 'ディスプレイ', 'GEEKOM A9 Max': '最大4台の4Kディスプレイ、または1台の8Kディスプレイ' },
           { 仕様: 'TDP', 'GEEKOM A9 Max': '54W' },
           { 仕様: '寸法', 'GEEKOM A9 Max': '135×132×46mm' },
           { 仕様: 'OS', 'GEEKOM A9 Max': 'Windows 11 Pro 24H2（Linux/Proxmoxのインストールに対応）' },
-          { 仕様: '価格（32GB/2TB、HX370）', 'GEEKOM A9 Max': '$1,399〜（公式ストアの定価、変動あり、現在価格を確認）' },
+          { 仕様: '価格（32GB/1TB、HX370）', 'GEEKOM A9 Max': '$1,299（2026年10月25日。12月13日には製品ページに価格表示なし）' },
         ],
         items: [
           '専用GPUなし：すべてのAI推論はCPUとRadeon 890M iGPUで行われ、システムRAMを共有します。',
@@ -1709,11 +1734,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { モデルサイズ: '70B以上', 'A9 Maxでの適合': '128GBで読み込み可能、低速', 評価: 'この用途のためだけに買うべきマシンではない' },
         ],
         items: [
-          'Ollama、LM Studio、llama.cppはいずれも問題なく動作します。Radeon 890MはVulkanまたはROCmバックエンド経由で利用されます。',
-          'NPUはFrigateの物体検出のようなビジョン処理を高速化しますが、ランタイムがCPU/iGPUに配置するローカルLLMは高速化しません。宣伝されているTOPS値がチャット応答の高速化につながると期待して購入しないでください。',
+          'Ollama、LM Studio、llama.cppはこのハードウェアで動作します。Radeon 890MはVulkanで利用でき、ROCmも使えますが、内蔵GPUでは追加設定が必要な場合があります。',
+          'NPUはOllamaやllama.cppを高速化しません。AMDの[Lemonade Server](https://github.com/lemonade-sdk/lemonade)はXDNA 2 NPUで一部のモデルを実行できます。カメラについては、[Frigateの公式文書](https://docs.frigate.video/configuration/object_detectors/)ではAMD XDNA 2はコミュニティ対応のみで、現時点の検証対象はRyzen AI Max 300です。Coralなど対応アクセラレーターを想定してください。',
           'Home Assistant、Ollama、Whisper、Frigateは32GBでまとめて収まります。カメラ録画と並行してより大きなモデルを使いたい場合はRAMを追加してください。',
-          '負荷時の持続54Wにより常時稼働のコストは控えめです。モデルを組み込むには[OllamaをHome Assistantに接続する](/ja/smart-home/home-assistant-ollama-integration)を参照してください。',
+          'APUは54W設定です。[Clubicの測定](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html)ではHX 470版の本体全体でコンセント側最大95.2W、日常使用で約40Wでした。モデルの接続は[Home AssistantでOllamaを使う](/ja/smart-home/home-assistant-ollama-integration)を参照してください。',
           '各機種のVRAMと量子化の深さについては、クラスタ横断の[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide)を参照してください。',
+          '第三者の数値：[Windows Central](https://www.windowscentral.com/hardware/desktops/geekom-a9-max-review)はHX 370版でgpt-oss:20bが約25トークン/秒と報告しています（LM Studio、Radeon 890M、コンテキスト4k、iGPUに16GB割り当て）。PromptQuorumは本機をテストしていません。',
+          '購入前にメモリ構成を確認してください。[Notebookcheck](https://www.notebookcheck.net/Geekom-A9-Max-focuses-on-upgradeability-but-is-it-really-worth-it.1308532.0.html)がレビューした個体は32GBモジュール1枚で、帯域とiGPU性能が制限されていました。Clubicの個体は16GBが2枚でした。',
         ],
         affiliateLinks: [
           { label: 'GEEKOM A9 Maxの現在価格を確認', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC' },
@@ -1734,21 +1761,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-config',
         title: 'どの構成を購入すべきか',
         content:
-          '**GEEKOMは現在、HX370/32GB/1TB、HX370/32GB/2TB、HX470/32GB/2TBとしてA9 Maxを販売しており、64GBと128GBは交換可能なSO-DIMMスロット経由で到達できます。** 以下の価格はGEEKOM公式ストア（米国）の定価（2026-10-25確認）で、日本国内の価格とは異なります——購入前に必ずライブ価格と有効なクーポンコードを確認してください。',
+          '**GEEKOMはA9 MaxをHX370/32GB/1TB、HX370/32GB/2TB、HX470/32GB/2TBで販売してきました。64GBと128GBは2つのSO-DIMMスロットで実現できます。** 2026年12月13日の米国製品ページで価格が表示されていたのはHX 470版のみです。HX 370の金額は2026年10月25日の定価です。購入前に最新価格を確認してください。',
         columns: ['構成', 'おおよその価格', '最適な用途'],
         rows: [
-          { 構成: 'HX370 / 32GB / 1TB', 'おおよその価格': '$1,299', '最適な用途': 'Home Assistant、オフィス、開発、小型ローカルモデル——価格優先なら購入' },
-          { 構成: 'HX370 / 32GB / 2TB', 'おおよその価格': '$1,399', '最適な用途': '総合的に最良の出発点——ほとんどのユーザーに十分なRAM、複数のローカルモデルに十分なストレージ' },
-          { 構成: 'HX470 / 32GB / 2TB（「2026 Edition」）', 'おおよその価格': '$1,599', '最適な用途': '追加のNPU TOPSや新しいCPUが特に重要な場合のみ——ローカルLLMを目に見えて高速化するものではない' },
+          { 構成: 'HX370 / 32GB / 1TB', 'おおよその価格': '$1,299（2026年10月25日）', '最適な用途': 'Home Assistant、オフィス、開発、小型ローカルモデル——価格優先なら購入' },
+          { 構成: 'HX370 / 32GB / 2TB', 'おおよその価格': '$1,399（2026年10月25日）', '最適な用途': '販売中なら、RAMと容量が足りる手頃な入門構成' },
+          { 構成: 'HX470 / 32GB / 2TB（「2026 Edition」）', 'おおよその価格': '$1,599（通常$2,079）', '最適な用途': '現在価格表示がある版。NPUの向上はOllamaを速くしない' },
           { 構成: '64GB（自己アップグレード）', 'おおよその価格': '本体価格＋SO-DIMMキット費用', '最適な用途': '本格的なローカルAI——適正な追加費用で入手できるなら、これが推奨構成' },
           { 構成: '128GB（自己アップグレード）', 'おおよその価格': '本体価格＋SO-DIMMキット費用', '最適な用途': 'それを必要とする具体的なワークロードがある場合のみ——大規模モデル、複数サービス、重いRAG' },
         ],
         items: [
-          'GEEKOMは頻繁にクーポンコード（5〜15%割引など）を提供しています——定価で支払う前に有効なクーポンを確認してください。',
+          '2026年12月13日時点でGEEKOMはHX 470版向けに$200の割引コードを告知していました。支払い前にキャンペーンの有無を確認してください。',
           '仕様書がサポートしているというだけの理由で128GBを購入しないでください——まずRAMアップグレードの価格を確認し、実際のワークロードと照らし合わせてください。',
         ],
         affiliateLinks: [
-          { label: 'HX370/32GB/2TBの価格を確認', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX370/32GB/2TB', productCategory: 'Mini PC', priceRange: '$1,399' },
+          { label: 'HX470/32GB/2TBの価格を確認', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX470/32GB/2TB', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       vsSer8: {
@@ -1762,7 +1789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 要素: 'ストレージ', 'A9 Max': 'NVMe×2（2280+2230）', 'Beelink SER8': 'NVMe×2（うち1つはSATA）' },
           { 要素: 'ネットワーク', 'A9 Max': '2.5GbE×2、Wi-Fi 7', 'Beelink SER8': '2.5GbE×1、Wi-Fi 6' },
           { 要素: 'USB4', 'A9 Max': '2ポート', 'Beelink SER8': 'なし' },
-          { 要素: '価格', 'A9 Max': '$1,299–1,599', 'Beelink SER8': '$799（24GB/1TB）／32GB：要確認' },
+          { 要素: '価格', 'A9 Max': '$1,599（HX470/32GB/2TB）', 'Beelink SER8': '$799（24GB/1TB）／32GB：要確認' },
           { 要素: '最適な用途', 'A9 Max': '最大限の余裕、長期的な余力', 'Beelink SER8': 'HA＋7Bモデルの最良コスパ' },
         ],
         items: [
@@ -1779,7 +1806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'A9 Max vs Minisforum UM890 Pro',
         content: '**購入前にもう一つ検討すべき比較です。**',
         items: [
-          '**UM890 Proを選ぶ**理由：コスパとローカルAI能力、そして後で専用GPUへのアップグレード経路を残すOCuLinkポート——公式ストアの定価は裸機で$439.90、32GB/1TB構成で$823.90（現在売り切れ）と、A9 Maxよりかなり下です。',
+          '**UM890 Proを選ぶ**理由：コスパとローカルAI能力、そして後で専用GPUへのアップグレード経路を残すOCuLinkポート——公式ストアの定価は裸機で$439.90、32GB/1TB構成で$823.90（2026年12月12日時点で売り切れ）と、A9 Maxよりかなり下です。',
           '**A9 Maxを選ぶ**理由：コンパクトなシステムとしての最大限の余裕と接続性——最大の差別化要因はRadeon 890M、最大128GB、Wi-Fi 7、デュアル2.5GbE、デュアルUSB4を備えた本当にプレミアムなコンパクトプラットフォームであることです。',
           'UM890 Proが購入時点で大幅に安ければ——通常はそうですが——コスパの議論はMinisforumに軍配が上がります。それをこのページで隠すつもりはありません。むしろそれでもA9 Maxを勧める場合、その推奨の信頼性が高まります。',
         ],
@@ -1795,12 +1822,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '現在の価格': '約$600–700', '私たちの見解': '簡単に推奨できる——ただしGEEKOMは現在A9 Maxをこの価格では提供していません；この価格帯はSER8/UM890 Proの領域です' },
           { '現在の価格': '約$800–1,000', '私たちの見解': '本格的なローカルAI向けに強く推奨——この価格で見つけられれば' },
-          { '現在の価格': '約$1,100–1,300', '私たちの見解': 'RAM/接続性の余裕が具体的に必要な場合のみ購入——これがおおよそGEEKOMの現在の入門価格帯です' },
-          { '現在の価格': '約$1,500以上', '私たちの見解': '購入前にデスクトップの専用GPUシステムと非常に注意深く比較してください' },
+          { '現在の価格': '約$1,300〜1,600', '私たちの見解': 'RAMと接続性の余裕が必要な場合のみ。GEEKOMの現在の水準' },
+          { '現在の価格': '約$1,700以上', '私たちの見解': '購入前にデスクトップの専用GPUシステムと非常に注意深く比較してください' },
         ],
         items: [
-          '**私たち自身が適用する価格ルール：** 購入時点でA9 Maxが最も近い代替案より$100–200程度しか高くないなら、追加の余裕は通常価値があります。GEEKOMの現在価格（$1,299–1,599）とSER8（$799）のように、差額が数百ドルに及ぶ現在の状況では、購入前にSER8とUM890 Proを真剣に比較してください。',
-          'GEEKOMの価格はこのレビューの初回公開以来大きく上昇しています——このページ上のどの金額も、米国公式ストアの定価のスナップショットとして扱い、約束された金額として扱わないでください。',
+          '**私たちの価格ルール：**A9 Maxが最も近い代替機より約$100〜200高いだけなら、余裕に価値があることが多いです。SER8の$799に対する$1,599（SER8のその構成はRAMと容量が少ない）のように数百ドルの差があるなら、SER8とUM890 Proを真剣に比較してください。',
+          'GEEKOMの価格は本レビュー初公開時より上がっています。ここに記した金額は公式ストア価格のある時点の値で、保証ではありません。',
         ],
       },
       prosCons: {
@@ -1813,12 +1840,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Radeon 890Mを搭載した12コアのRyzen AI 9——ミニPCとしては強力なiGPU',
           '交換可能なSO-DIMM RAMとデュアルM.2スロット——後からアップグレード可能',
           'Wi-Fi 7、デュアル2.5GbE、USB4ポート2基——ホームサーバーとして接続性が高い',
-          '常時稼働のボックスとして控えめな54Wで動作',
+          'コンパクト筐体で54W設定のAPU',
           '**短所**',
-          '高価——公式ストアの定価で$1,299–1,599と、このレビューの当初価格帯（$1,099–1,299）を大きく上回る',
-          'NPUはローカルLLMを高速化しない——このページが一部訂正しようとしているよくある誤解',
+          '高価：HX 470版は$1,599で、当初の$1,099〜1,299を大きく上回る',
+          'NPUはOllamaやllama.cppを高速化しない（よくある誤解）',
           'iGPU＋共有メモリ設計は非常に大きなモデルでは帯域幅に制約される',
-          'アクティブ冷却——マーケティング上の表現に反し、持続負荷下では静音ではない',
+          'アクティブ冷却：高負荷時は静かではない（[Clubic](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html)は45dB超を測定）',
           'Home Assistantと7Bモデルだけを運用するなら過剰性能',
         ],
       },
@@ -1828,22 +1855,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**A9 Maxは中国で製造されているため、最終価格は2026年の貿易措置を反映しています——このページのどの価格も動く目標として扱うべき理由です。** 以下の事実は購入者向けの背景情報であり、編集上の意見ではありません。',
         items: [
-          '米国：中国製電子機器に対するセクション301関税は2026年も引き続き有効です。2025年の別個の「IEEPA」関税は2026年2月に最高裁判所により無効とされ、期間限定で上限のあるセクション122関税に置き換えられました。直接輸入に対する800ドル未満の免税「デミニマス」免除も終了しました。',
-          'EU（DE/FRに影響）：完成品ミニPCに対する広範なEU関税はありませんが、2026年7月から中国からの低額直送小包に対する150ユーロの免税基準が撤廃され、小包ごとの少額の取扱手数料が追加されました。',
-          '正味の影響：購入前に販売業者の現在価格を確認してください——このレビューの数字は目安であり、米国公式ストアの定価に基づいています。',
+          '米国：多くの中国製品への301条関税は継続。2025年の「IEEPA」関税は2026年2月に最高裁が無効とし、暫定の122条追加関税は2026年7月24日に失効して同日に新たな301条関税が発効しました。800ドル未満の「デミニミス」免税も終了しています。',
+          'EU：2026年7月1日から、EU域外からの150ユーロ以下の小口貨物には品目分類ごとに3ユーロの暫定関税がかかります。2026年11月1日からのEU手数料も予定されていました。',
+          '結論：購入前に販売店の現在価格を確認してください。本レビューの金額は目安です。',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: '購入先と現在価格',
         content:
-          '**価格は週ごとに変動するため、固定の数字を信頼するのではなくライブ価格を確認してください。** GEEKOM公式ストア（米国）では、HX370/32GB/1TB構成が$1,299、HX370/32GB/2TBが$1,399、新しいHX470/32GB/2TB「2026 Edition」が$1,599です（定価、2026-10-25確認。日本国内の価格とは異なります）。',
+          '**価格はよく変わるため、最新価格を確認してください。** 2026年12月13日、GEEKOMの米国ストアはHX 470/32GB/2TBの「2026 Edition」を$1,599（通常$2,079）で表示し、$200の割引コードを告知していました。[TechRadar](https://www.techradar.com/computing/geekom-a9-max-mini-pc-2026-review)はHX 370の基本構成が米国ストアで$1,399からと報じています。',
         items: [
           '注文前に正確なSKU（HX 370かHX 470か、RAMとストレージ容量）を確認してください——価格と仕様が異なり、GEEKOMは「A9 Max」という名称で複数世代を販売しています。',
           'チェックアウト時に有効なクーポンコードを確認してください——GEEKOMは公式ストアやAmazonで5〜15%割引のプロモーションを実施しています。',
         ],
         affiliateLinks: [
-          { label: '現在価格を確認——Amazon.co.jp', url: 'https://www.amazon.co.jp/s?k=GEEKOM+A9+Max', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,299–1,599' },
+          { label: '現在価格を確認——Amazon.co.jp', url: 'https://www.amazon.co.jp/s?k=GEEKOM+A9+Max', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       alternatives: {
@@ -1854,14 +1881,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'GEEKOM A9 Max対Beelink SER8の仕様比較：128GBのRAM上限と7B〜70Bモデル適合を持つRyzen AI 9 HX 370（12C/24T）対、約64〜96GB上限と快適な7B〜14B適合を持つRyzen 7 8845HS（8C/16T）。',
         columns: ['ミニPC', '価格（目安）', 'RAM上限', '最適な用途'],
         rows: [
-          { 'ミニPC': 'GEEKOM A9 Max', '価格（目安）': '$1,299–1,599', 'RAM上限': '128GB', '最適な用途': '最大限の余裕＋接続性' },
+          { 'ミニPC': 'GEEKOM A9 Max', '価格（目安）': '$1,599（HX470/2TB）', 'RAM上限': '128GB', '最適な用途': '最大限の余裕＋接続性' },
           { 'ミニPC': 'Beelink SER8', '価格（目安）': '$799（24GB/1TB）', 'RAM上限': '約64〜96GB', '最適な用途': 'HA＋7Bモデルの最良コスパ' },
           { 'ミニPC': 'Minisforum UM890 Pro', '価格（目安）': '$439.90–823.90', 'RAM上限': '約96GB', '最適な用途': 'コスパ＋OCuLink経由のeGPUアップグレード経路' },
-          { 'ミニPC': 'GMKtec G3 Plus', '価格（目安）': '$399.99〜499.99（定価・在庫切れ）', 'RAM上限': '32GB', '最適な用途': '安価なHAハブ、ボーナスとしての軽量AI' },
-          { 'ミニPC': 'Beelink EQ14', '価格（目安）': '$385（定価・予約受付）', 'RAM上限': '16GB', '最適な用途': '安価なHA、デュアル2.5GbE' },
+          { 'ミニPC': 'GMKtec G3 Plus', '価格（目安）': '$329.99（16/512GB定価）', 'RAM上限': '32GB', '最適な用途': '安価なHAハブ、ボーナスとしての軽量AI' },
+          { 'ミニPC': 'Beelink EQ14', '価格（目安）': '$389（定価・予約販売）', 'RAM上限': '16GB', '最適な用途': '安価なHA、デュアル2.5GbE' },
         ],
         items: [
-          '[Beelink SER8](/ja/smart-home/beelink-ser8-local-ai-review)——コスパの選択：Ryzen 7 8845HS、A9 Maxの3分の2に満たない価格で7Bモデルを快適に実行',
+          '[Beelink SER8](/ja/smart-home/beelink-ser8-local-ai-review)：Ryzen 7 8845HS搭載のコスパ重視の選択肢。A9 Maxの約半額で7Bモデルを快適に動かせます',
           '[Minisforum UM890 Pro](/ja/smart-home/minisforum-um890-pro-local-ai-review)——後でより高速な大規模モデル推論が欲しい場合に外部GPUを接続できるOCuLinkポートを追加、はるかに低い入門価格',
           '[Beelink EQ14](/ja/smart-home/beelink-eq14-local-ai-review)——Home Assistantと小型モデル向けの安価なIntel N150ボックス',
           '[GMKtec G3 Plus](/ja/smart-home/gmktec-g3-plus-local-ai-review)——アップグレード可能なRAMを備えたもう一つの安価なN150オプション',
@@ -1875,7 +1902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**このレビューはPromptQuorumによる実機の実地テストを経ていません。** GEEKOM自身が公開した仕様、独立系レビュー情報源、価格調査に基づいて構成されており、何が確認済みで何が推定かを明確に区別しています。',
         items: [
           '**メーカー確認済み：** CPUバリアント、RAMの種類と上限、ストレージインターフェース、ポート、TDP、寸法、公式価格——GEEKOM自身の商品情報から直接取得。',
-          '**独立系の観察（第三者のレビュー、PromptQuorumではない）：** 負荷時の消費電力、熱・騒音特性、実際のベンチマークスコア——実機を検証した独立系レビュアーと照合。',
+          '**第三者の観察（PromptQuorumではありません）：**消費電力、騒音、モデル速度は、Clubic、Windows Central、TechRadar、Notebookcheckなど実機を扱ったレビューに基づきます。',
           '**PromptQuorumの評価：** ローカルAIとHome Assistantへの適合性、SER8やUM890 Proとの比較、購入/見送りの推奨——上記の確認済み仕様と独立系の知見に基づく編集上の判断であり、新たな実機テストではありません。',
         ],
       },
@@ -1883,16 +1910,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
-          { q: 'GEEKOM A9 Maxの現在価格はいくらですか？', a: 'GEEKOM公式ストア（米国）の定価は、HX370/32GB/1TBが$1,299、HX370/32GB/2TBが$1,399、新しいHX470/32GB/2TB「2026 Edition」が$1,599です（2026-10-25確認。日本国内の価格とは異なります）。これはこのレビューが当初示していた$1,099–1,299を大幅に上回っています——購入前にライブ価格と有効なクーポンコードを確認してください。' },
+          { q: 'GEEKOM A9 Maxの現在価格はいくらですか？', a: '2026年12月13日、GEEKOMの米国ストアはHX470/32GB/2TB「2026 Edition」を$1,599（通常$2,079）と表示し、$200の割引コードを告知していました。2026年10月25日に$1,299（1TB）と$1,399（2TB）だったHX370版は、製品ページに価格がありませんでした。いずれも当初の$1,099〜1,299を上回ります（日本国内価格とは異なります）。' },
           { q: 'GEEKOM A9 Maxはローカルllmを実行できますか？', a: 'はい。32GBのRAMがあれば、Ollama上で7B〜8Bモデルを快適に実行し、13B〜14Bモデルを4ビット量子化でコンテキストの余地を残して収めます。これは検証済みハードウェアからの推定であり、固定のベンチマークではありません。速度はモデル、量子化、バックエンドに依存するためです。' },
           { q: 'RAMにはどのくらいの大きさのモデルが収まりますか？', a: '32GBでは、13B〜14Bモデルを4ビットで動かすのが現実的です。64GBへのアップグレードで30Bクラスのモデルが視野に入り、128GBの上限では70Bモデルを4ビットで読み込めます——ただし非常に大きなモデルは、iGPUがシステムメモリを共有し専用VRAMを持たないため低速に動作します。' },
-          { q: 'NPUはローカルLLMを高速化しますか？', a: 'いいえ。NPU（HX370で合計80TOPS、HX470で86TOPS）はビジョン処理やいくつかのWindows AI機能を高速化しますが、Ollamaやllama.cppなどの主流のローカルLLMランタイムはCPUとRadeon 890M iGPUでモデルを実行します。NPUはFrigateのカメラ検出には有利ですが、チャットモデルの速度には寄与しないと考えてください。' },
-          { q: 'A9 MaxはHome Assistantや常時稼働の用途に適していますか？', a: 'はい。Home Assistant、Ollama、Whisper、Frigateを余裕を持ってまとめて実行でき、持続54Wの消費電力により常時稼働のコストは控えめです。デュアル2.5GbEとWi-Fi 7も有線ホームサーバーとしての役割に適しています。' },
+          { q: 'NPUはローカルLLMを高速化しますか？', a: '一般的なツールではしません。Ollamaとllama.cppはCPUとRadeon 890M iGPUで推論します。AMDのLemonade ServerはXDNA 2 NPUで一部のモデルを実行できます。FrigateのカメラではXDNA 2は公式文書上コミュニティ対応のみなので、NPUを当てにしないでください。' },
+          { q: 'A9 MaxはHome Assistantや常時稼働の用途に適していますか？', a: 'はい。Home Assistant、Ollama、Whisper、Frigateを余裕をもって同時に動かせます。ClubicがHX 470版で測定した値では、コンセント側で日常約40W、最大負荷で95.2Wです。2.5GbE×2とWi-Fi 7はホームサーバーに向いています。' },
           { q: 'RAMはアップグレード可能ですか？', a: 'はい。A9 Maxは標準的なDDR5 SO-DIMMスロット2基を使用しており、ユーザーが交換可能です。32GBから始めて後から64GBや128GBに移行できます。これは半田付けされたメモリを持つミニPCに対する真の利点です。' },
-          { q: 'Beelink SER8よりA9 Maxを買う価値はありますか？', a: '追加の余裕が欲しい場合のみです。SER8はHome Assistantと7Bモデルを、A9 Maxの現在価格のおおよそ半分から3分の2の価格で実行します。128GBのRAM上限、デュアルNVMe、Wi-Fi 7、または今後数年のビジョン処理の余裕が必要な場合にA9 Maxの追加費用に価値があります——標準的な選択ではありません。' },
-          { q: 'A9 MaxはMinisforum UM890 Proより優れていますか？', a: '一律にそうとは言えません。A9 Maxの利点はRadeon 890Mプラットフォーム、128GBのメモリ上限、Wi-Fi 7、デュアル2.5GbE、デュアルUSB4です。UM890 Proは裸機$439.90、32GB構成$823.90（公式ストアでは現在売り切れ）と、非常にしばしば優れたコスパの選択です——決める前に両方の現在価格を確認してください。' },
+          { q: 'Beelink SER8よりA9 Maxを買う価値はありますか？', a: '余裕がほしい場合だけです。SER8はA9 Maxの$1,599の約半額でHome Assistantと7Bモデルを動かせます。128GB RAM、NVMe 2基、Wi-Fi 7、USB4を長期的に使うなら上乗せの価値がありますが、無条件ではありません。' },
+          { q: 'A9 MaxはMinisforum UM890 Proより優れていますか？', a: '一律にそうとは言えません。A9 Maxの利点はRadeon 890Mプラットフォーム、128GBのメモリ上限、Wi-Fi 7、デュアル2.5GbE、デュアルUSB4です。UM890 Proは裸機$439.90、32GB構成$823.90（公式ストアでは2026年12月12日時点で売り切れ）と、非常にしばしば優れたコスパの選択です——決める前に両方の現在価格を確認してください。' },
           { q: '70Bモデルを実行できますか？', a: '128GB構成であれば大規模な量子化モデルを試すのに十分なシステムメモリが得られますが、それは70B推論が高速であることを意味しません。70Bの性能が主な要件であるなら、一般的には大容量VRAMを備えた専用GPUシステムの方が良い選択です。' },
-          { q: 'GEEKOM A9 Maxはどこで製造されており、それは価格に影響しますか？', a: '中国で製造されています。2026年の米国輸入措置（セクション301関税、800ドル未満のデミニマス免除の終了）とEUによる150ユーロの低額小包免除の撤廃は最終コストに影響する可能性があるため、固定の数字に頼るのではなく現在の販売業者価格を確認してください。' },
+          { q: 'GEEKOM A9 Maxはどこで製造されており、それは価格に影響しますか？', a: '中国で製造されています。米国の輸入措置（301条関税、800ドル未満のデミニミス免税の終了）や、2026年7月1日からのEUの小口貨物3ユーロ関税が総額に影響することがあるため、販売店の現在価格を確認してください。' },
+          { q: 'ローカルLLMではHX 470はHX 370より速いですか？', a: 'Ollamaでは大きな差は期待できません。どちらも12コア/24スレッドとRadeon 890Mで、HX 470は最大5.2GHz（HX 370は5.1GHz）、総合86 TOPS（同80 TOPS）です。[Gizmodo](https://gizmodo.com/geekom-a9-max-2026-review-not-much-max-about-it-2000779985)のレビュアーは価格を理由にHX 470より旧世代のRyzen AI 300版を勧めています。PromptQuorumはどちらも測定していません。' },
+          { q: 'GEEKOM A9 Maxの騒音と消費電力はどのくらいですか？', a: 'ClubicのHX 470版レビューでは、コンセント側で最大95.2W、重い作業で約65W、日常使用で約40W、最大負荷時のファン音は45dB超でした。PromptQuorumは本機をテストしていません。' },
+          { q: 'GEEKOM A9 MaxにOCuLinkはありますか？eGPUは使えますか？', a: 'GEEKOMのポート一覧にOCuLinkはありません。USB4が2ポートあり、TechRadarは外付けGPUの接続手段として挙げています。OCuLinkが必要なら[Minisforum UM890 Pro](/ja/smart-home/minisforum-um890-pro-local-ai-review)にあります。PromptQuorumは本機で外付けGPUをテストしていません。' },
         ],
       },
       relatedReading: {
@@ -1914,9 +1944,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'Review',
       name: 'GEEKOM A9 Max レビュー（2026）：ローカルAIに最適なミニPCか？',
       reviewBody:
-        'GEEKOM A9 MaxはRyzen AI 9搭載のプレミアムミニPCで、Home Assistantと7B〜13Bのローカルモデルを128GBのRAM上限で実行します。公式ストアの定価は$1,299–1,599（発売時から上昇）であり、余裕と将来性のための購入で、Beelink SER8のおおよそ1.6〜2倍です。',
+        'GEEKOM A9 MaxはRyzen AI 9搭載のプレミアムミニPCで、Home AssistantとローカルLLM（7B〜13B）を動かせ、RAMは最大128GBです。米国ストアでHX 470/32GB/2TB版が$1,599（発売時に掲載した$1,099〜1,299より高い）の、Beelink SER8の約2倍となる余裕重視の一台です。',
       datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -1941,20 +1971,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'monthly',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-25',
-    last_full_refresh: '2026-08-25',
+    last_full_refresh: '2026-12-13',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     heroImage: '/images/geekom-a9-max-local-ai-review-overview-hero-zh.webp',
     affiliateDisclosure: true,
     title: 'GEEKOM A9 Max 评测（2026）：本地AI最佳迷你主机？',
     seoTitle: 'GEEKOM A9 Max评测2026：本地AI主机',
     intro:
-      'GEEKOM A9 Max是一款搭载AMD Ryzen AI 9 HX 370或HX 470（12核、Radeon 890M、最高128GB DDR5）的高端迷你主机。对于本地AI智能家居而言，它是余量最充裕的选择——能够宽裕地运行Home Assistant、Frigate，以及Ollama上的7B–13B模型。但自发布以来，它的价格已大幅上涨——GEEKOM官方目前的售价为$1,299–1,599（GEEKOM官方商店标价，视配置和促销码而定），远高于本文最初报道的$1,099–1,299。这一价差改变了推荐结论：本评测对照GEEKOM官方页面核实了最新规格和价格，对本地LLM速度给出诚实的预期，并明确说明在当前价格下谁仍应购买它——以及谁应该改选Beelink SER8。',
+      'GEEKOM A9 Max是一款高端迷你主机，搭载AMD Ryzen AI 9 HX 370或HX 470（12核、Radeon 890M、最高128GB DDR5）。对本地AI智能家居来说，它是余量最足的选择：可在一台机器上运行Home Assistant、Frigate和Ollama上的7B–13B模型。问题在于价格：2026年12月13日，GEEKOM美国商店将HX 470/32GB/2TB版标价$1,599（原价$2,079），远高于本文最初引用的$1,099–1,299。本评测对照GEEKOM页面和独立评测核对规格与价格，说明谁该买它，谁更应选Beelink SER8。',
     metaDescription:
       'GEEKOM A9 Max评测2026：Ryzen AI 9 HX 370/HX 470，Radeon 890M，最高128GB DDR5。运行Home Assistant加7B–13B本地LLM，评判溢价是否值得。',
     twitterDescription:
-      'GEEKOM A9 Max（2026）：Ryzen AI 9 HX 370/HX 470，128GB DDR5上限，Wi-Fi 7，现售$1,299–1,599。NPU不会加速LLM——RAM和核显才是关键。谁真正该买它。',
+      'GEEKOM A9 Max（2026）：Ryzen AI 9 HX 370/HX 470，最高128GB DDR5，Wi-Fi 7，美国商店$1,599。NPU不会让Ollama变快，关键是内存和核显。看看谁该买。',
     readTime: '阅读约10分钟',
     educationalLevel: 'Intermediate',
     audience: '正在判断GEEKOM A9 Max的高价是否值得用作本地AI家庭服务器的买家',
@@ -1967,20 +1998,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen ai 9 hx 370 迷你主机',
     ],
     leadAnswerBlock:
-      '**值得——但仅限于你确实需要这份余量：GEEKOM A9 Max（Ryzen AI 9 HX 370/HX 470，Radeon 890M，最高128GB DDR5）是本对比中本地AI能力最强的迷你主机，目前售价$1,299–1,599（GEEKOM官方商店标价），大约是Beelink SER8官方标价$799（24GB/1TB）的1.6–2倍。** 为128GB内存上限、双NVMe、Wi-Fi 7和视觉处理余量而购买它。不要只因为规格表上写着"AI"就下单——如果你只需要Home Assistant加一个7B模型，SER8能以不到三分之二的价格完成同样的工作。',
+      '**值得，但只适合确实需要余量的人：GEEKOM A9 Max（Ryzen AI 9 HX 370/HX 470、Radeon 890M、最高128GB DDR5）在本次对比中内存上限最高；2026年12月13日，GEEKOM美国商店的HX 470/32GB/2TB版标价$1,599，约为Beelink SER8定价$799（24GB/1TB）的两倍。** 为128GB上限、双NVMe插槽、Wi-Fi 7和USB4而买。别只因参数表写着“AI”就买：如果只需Home Assistant加一个7B模型，SER8大约半价就够。',
     quickAnswerTop: {
       zh: {
         question: 'GEEKOM A9 Max适合本地AI和Home Assistant吗？',
         answer:
-          '适合，但这是一款自发布以来涨价的高端选择。Ryzen AI 9 HX 370（12核/24线程）、Radeon 890M核显，以及最高128GB的DDR5，能在一台主机上宽裕地运行Home Assistant、Ollama、Whisper和Frigate——7B–8B模型运行舒适，13B–14B（4-bit）也能装下并留有上下文空间。它的NPU（HX370总计80 TOPS，HX470为86 TOPS）有助于Frigate等视觉任务，但不会加速本地LLM。GEEKOM目前定价$1,299–1,599（GEEKOM官方商店标价，价格波动）——大约是Beelink SER8官方标价$799（24GB/1TB）的1.6–2倍——因此这是一笔为余量和面向未来买单的投资，而不是高性价比之选。',
+          '适合，但属于高端选择。Ryzen AI 9 HX 370或HX 470（12核/24线程）、Radeon 890M核显和最高128GB DDR5，可在一台机器上从容运行Home Assistant、Ollama、Whisper和Frigate；7B–8B模型很轻松，13B–14B（4-bit）连同上下文也放得下。NPU不会加速Ollama或llama.cpp。2026年12月13日美国商店HX 470/32GB/2TB标价$1,599，约为SER8 $799（24GB/1TB）的两倍，买的是余量而不是性价比。',
         bullets: [
           'CPU：Ryzen AI 9 HX 370或HX 470——12核/24线程，Radeon 890M（16 CU，RDNA 3.5）',
           '内存：标准32GB DDR5，两个SO-DIMM插槽，最高可扩展至128GB（用户可更换）',
           '本地LLM（基于规格的估算）：7B–8B运行舒适，13B–14B（4-bit）可装下；64–128GB可运行30B–70B（速度较慢，受带宽限制）',
-          'NPU（总计80–86 TOPS）有助于Frigate视觉处理，但不影响LLM速度；核显和内存带宽决定LLM延迟',
-          '价格：GEEKOM按配置定价$1,299–1,599（GEEKOM官方商店标价）——Beelink SER8起价$799（24GB/1TB，官方商店标价）即可满足大多数需求',
+          'NPU不会让Ollama变快；LLM速度取决于内存带宽和核显',
+          '价格：美国商店HX470/32GB/2TB为$1,599（2026年12月13日）；Beelink SER8为$799（24GB/1TB）',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2002,8 +2033,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '常见问题', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'GEEKOM A9 Max是一款搭载Ryzen AI 9的高端迷你主机，现售$1,299–1,599，能运行Home Assistant加7B–13B本地LLM，128GB的内存上限是Beelink SER8望尘莫及的。' },
-      { type: 'plain-terms', content: '迷你主机是一种小巧、安静、可以整天开机的电脑。A9 Max是其中的高端型号：处理器速度快，内置显卡强劲，还有足够的空间安装大容量内存。正是这个内存上限让它能运行比廉价机型更大的AI模型——但它现在的售价也比发布时高出不少，而且它专用的AI芯片（NPU）帮的是摄像头识别的忙，不是聊天模型。' },
+      { type: 'one-sentence', content: 'GEEKOM A9 Max是搭载Ryzen AI 9的高端迷你主机，美国商店HX 470/32GB/2TB版$1,599，可运行Home Assistant和7B–13B本地LLM，128GB内存上限是Beelink SER8达不到的。' },
+      { type: 'plain-terms', content: '迷你主机是可以全天开机的小电脑。A9 Max属于高端型号：处理器快、核显强、可装大量内存，所以能运行比便宜机型更大的AI模型。它比发布时贵了不少，而且其AI芯片（NPU）在Ollama等常见工具中并不会让聊天模型变快。' },
     ],
     sections: {
       disclosure: {
@@ -2019,9 +2050,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'A9 Max能在一台主机上运行Home Assistant、Frigate、Whisper和7B–13B本地LLM，且留有充足余量',
           'Ryzen AI 9 HX 370/HX 470：12核/24线程，Radeon 890M核显，最高128GB DDR5（两条用户可更换的SO-DIMM）',
-          '发布以来价格大幅上涨——GEEKOM目前定价$1,299–1,599（GEEKOM官方商店标价），而不是本文最初报道的$1,099–1,299',
-          '本地LLM速度来自核显和内存带宽——80–86 TOPS的NPU加速的是视觉处理，不是聊天模型',
-          '按当前价格计算，大约是[Beelink SER8](/zh/smart-home/beelink-ser8-local-ai-review)（24GB/1TB官方商店标价$799）的1.6–2倍——购买它是为了128GB上限、双NVMe和Wi-Fi 7，不是为了省钱',
+          '2026年12月13日美国商店HX 470/32GB/2TB标价$1,599（原价$2,079），高于本文最初引用的$1,099–1,299',
+          'LLM速度来自核显和内存带宽；NPU不会加速Ollama或llama.cpp',
+          '$1,599约为[Beelink SER8](/zh/smart-home/beelink-ser8-local-ai-review)（24GB/1TB $799）的两倍；为128GB、双NVMe和Wi-Fi 7而买，而不是为省钱',
           '中国制造——需要将2026年美国/欧盟的进口措施计入到岸成本中（详见贸易须知部分）',
         ],
       },
@@ -2031,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**如果你想要一台能运行本地AI智能家居、并留有多年余量的迷你主机，并且愿意为这份余量支付相对Beelink SER8的当前溢价，那就购买GEEKOM A9 Max。** 12核的Ryzen AI 9、Radeon 890M核显和128GB的内存上限，使它成为本对比中最具前瞻性的机型。如果你的目标是性价比最高的可用机型，到此为止，去看SER8的评测吧——对于仅运行网关加单个7B模型的场景，A9 Max配置过剩。\n\n**不要只因为它标榜"AI"就购买A9 Max。** 如果你只想要Home Assistant和几个Zigbee设备，它就是配置过剩。如果你想要在一台机器上运行Home Assistant＋本地AI＋Frigate＋存储＋自动化，它就更容易说得通——但前提是你实际核实过价格，而不是这个页面发布时显示的那个数字。',
         affiliateLinks: [
-          { label: '查看GEEKOM A9 Max当前价格', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,299–1,599' },
+          { label: '查看GEEKOM A9 Max当前价格', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       whoShouldBuy: {
@@ -2055,7 +2086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: '规格参数',
         content:
-          '**以下所有规格均于2026年8月直接对照GEEKOM官方当前商品页面核实。** GEEKOM在"A9 Max"这一名称下销售两种CPU版本：HX 370（总计80 TOPS AI性能）和更新、更贵的"2026版"HX 470（总计86 TOPS，其中NPU单独55 TOPS）——由于定价和TOPS数值不同，请确认你购买的是哪一款。',
+          '**以下规格来自GEEKOM官方产品页，并与独立评测核对。** A9 Max有两种处理器版本：HX 370（AI总算力80 TOPS）和较新的“2026版”HX 470（总算力86 TOPS，NPU 55 TOPS）。价格和TOPS不同，请确认所买版本。',
         columns: ['规格', 'GEEKOM A9 Max'],
         rows: [
           { 规格: 'CPU', 'GEEKOM A9 Max': 'AMD Ryzen AI 9 HX 370或HX 470（Zen 5，4nm）' },
@@ -2064,13 +2095,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 规格: 'NPU', 'GEEKOM A9 Max': 'XDNA 2——总计80 TOPS（HX370）或总计86 TOPS／NPU单独55 TOPS（HX470）' },
           { 规格: '内存', 'GEEKOM A9 Max': '标准32GB DDR5 SO-DIMM；2个插槽；最高128GB（用户可更换，双通道）' },
           { 规格: '存储', 'GEEKOM A9 Max': 'M.2 2280 NVMe Gen4（最高4TB）＋ M.2 2230 NVMe Gen4（最高4TB）；出厂1–2TB' },
-          { 规格: '接口', 'GEEKOM A9 Max': 'USB4×2（40Gbps，DP-Alt，PD），USB-A 3.2 Gen2×5（10Gbps），HDMI 2.1×2（4K@120Hz），SD 4.0读卡器，3.5mm' },
+          { 规格: '接口', 'GEEKOM A9 Max': 'USB4×2（40Gbps，DP-Alt，PD），USB-A 3.2 Gen2×5，USB 2.0×1，HDMI 2.1×2（4K@120Hz），SD 4.0读卡器，3.5mm' },
           { 规格: '网络', 'GEEKOM A9 Max': '2.5GbE×2，Wi-Fi 7（3D空间天线），蓝牙5.4' },
           { 规格: '显示输出', 'GEEKOM A9 Max': '最多支持4台4K显示器，或1台8K显示器' },
           { 规格: 'TDP', 'GEEKOM A9 Max': '54W' },
           { 规格: '尺寸', 'GEEKOM A9 Max': '135×132×46mm' },
           { 规格: '操作系统', 'GEEKOM A9 Max': 'Windows 11 Pro 24H2（支持安装Linux/Proxmox）' },
-          { 规格: '价格（32GB/2TB，HX370）', 'GEEKOM A9 Max': '约$1,399起（GEEKOM官方商店标价，价格波动，请查看当前价格）' },
+          { 规格: '价格（32GB/1TB，HX370）', 'GEEKOM A9 Max': '$1,299（2026年10月25日；12月13日产品页已不显示）' },
         ],
         items: [
           '无独立显卡：所有AI推理都在CPU和Radeon 890M核显上运行，并共享系统内存。',
@@ -2094,11 +2125,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '模型大小': '70B以上', '在A9 Max上的适配情况': '128GB下可加载，但速度慢', 结论: '不建议专门为此用途购买这台机器' },
         ],
         items: [
-          'Ollama、LM Studio和llama.cpp都能正常运行；Radeon 890M通过Vulkan或ROCm后端调用。',
-          'NPU能加速Frigate物体检测等视觉任务——但不会加速本地LLM，因为运行时会把LLM放在CPU/核显上执行。不要以为宣传的TOPS数值会转化为更快的聊天响应速度。',
+          'Ollama、LM Studio和llama.cpp可在这套硬件上运行；Radeon 890M可通过Vulkan调用，也可用ROCm，但集成显卡上可能需要额外设置。',
+          'NPU不会加速Ollama或llama.cpp；AMD的[Lemonade Server](https://github.com/lemonade-sdk/lemonade)可在XDNA 2 NPU上运行部分模型。摄像头方面，[Frigate官方文档](https://docs.frigate.video/configuration/object_detectors/)仅将AMD XDNA 2列为社区支持，目前只在Ryzen AI Max 300上验证过，建议准备Coral等受支持的加速器。',
           'Home Assistant、Ollama、Whisper和Frigate能在32GB内存下共存；如果想在录制摄像头画面的同时运行更大的模型，请增加内存。',
-          '负载下持续54W的功耗让常年开机的运行成本保持适中；参见[将Ollama连接到Home Assistant](/zh/smart-home/home-assistant-ollama-integration)接入模型。',
+          'APU设定为54W；[Clubic实测](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html)HX 470整机插座端最高95.2W，日常约40W。接入模型见[在Home Assistant中使用Ollama](/zh/smart-home/home-assistant-ollama-integration)。',
           '关于各机型的显存与量化深度对比，参见跨集群的[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide)。',
+          '一项独立数据：[Windows Central](https://www.windowscentral.com/hardware/desktops/geekom-a9-max-review)称HX 370版运行gpt-oss:20b约25 tokens/秒（LM Studio、Radeon 890M、4k上下文、核显分配16GB）。PromptQuorum未测试过本机。',
+          '购买前请确认内存配置：[Notebookcheck](https://www.notebookcheck.net/Geekom-A9-Max-focuses-on-upgradeability-but-is-it-really-worth-it.1308532.0.html)评测的机器只有一根32GB内存条，带宽和核显性能受限；Clubic的机器是两根16GB。',
         ],
         affiliateLinks: [
           { label: '查看GEEKOM A9 Max当前价格', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC' },
@@ -2119,21 +2152,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-config',
         title: '应该购买哪个配置？',
         content:
-          '**GEEKOM目前将A9 Max分为HX370/32GB/1TB、HX370/32GB/2TB和HX470/32GB/2TB三种配置在售，64GB和128GB可通过用户可更换的SO-DIMM插槽实现。** 以下价格反映了GEEKOM官方商店的标价——购买前请务必核实实时价格和是否有有效的优惠码。',
+          '**GEEKOM出售过HX370/32GB/1TB、HX370/32GB/2TB和HX470/32GB/2TB版本；两个SO-DIMM插槽可升级到64GB或128GB。** 2026年12月13日美国产品页只显示HX 470版价格；HX 370金额为2026年10月25日的定价。购买前请核实实时价格。',
         columns: ['配置', '大致价格', '最适合'],
         rows: [
-          { 配置: 'HX370 / 32GB / 1TB', '大致价格': '$1,299', '最适合': 'Home Assistant、办公、开发、小型本地模型——价格优先时选它' },
-          { 配置: 'HX370 / 32GB / 2TB', '大致价格': '$1,399', '最适合': '综合最佳起点——对大多数用户来说内存够用，存储空间也足以容纳多个本地模型' },
-          { 配置: 'HX470 / 32GB / 2TB（"2026版"）', '大致价格': '$1,599', '最适合': '仅当额外的NPU TOPS或更新的CPU对你确实重要时——它并不会明显加速本地LLM' },
+          { 配置: 'HX370 / 32GB / 1TB', '大致价格': '$1,299（2026年10月25日）', '最适合': 'Home Assistant、办公、开发、小型本地模型——价格优先时选它' },
+          { 配置: 'HX370 / 32GB / 2TB', '大致价格': '$1,399（2026年10月25日）', '最适合': '若仍在售，是内存和容量够用的较低价起点' },
+          { 配置: 'HX470 / 32GB / 2TB（"2026版"）', '大致价格': '$1,599（原价$2,079）', '最适合': '目前标价的版本；NPU提升不会让Ollama变快' },
           { 配置: '64GB（自行升级）', '大致价格': '基础价格＋SO-DIMM套件费用', '最适合': '严肃的本地AI用途——如果溢价合理，这是我们的首选配置' },
           { 配置: '128GB（自行升级）', '大致价格': '基础价格＋SO-DIMM套件费用', '最适合': '仅当有明确需要它的工作负载时——大模型、多服务、繁重的RAG' },
         ],
         items: [
-          'GEEKOM经常提供优惠码（例如10–15%折扣）——按标价付款前请先查看是否有有效促销。',
+          '2026年12月13日，GEEKOM为HX 470版宣传了$200优惠码；付款前请确认活动是否有效。',
           '不要仅仅因为规格表支持就购买128GB——先核算内存升级的价格，并对照实际的工作负载来决定。',
         ],
         affiliateLinks: [
-          { label: '查看HX370/32GB/2TB价格', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX370/32GB/2TB', productCategory: 'Mini PC', priceRange: '$1,399' },
+          { label: '查看HX470/32GB/2TB价格', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX470/32GB/2TB', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       vsSer8: {
@@ -2147,7 +2180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 因素: '存储', 'A9 Max': '2×NVMe（2280+2230）', 'Beelink SER8': '2×NVMe（其中1个为SATA）' },
           { 因素: '网络', 'A9 Max': '2×2.5GbE，Wi-Fi 7', 'Beelink SER8': '1×2.5GbE，Wi-Fi 6' },
           { 因素: 'USB4', 'A9 Max': '2个接口', 'Beelink SER8': '无' },
-          { 因素: '价格', 'A9 Max': '$1,299–1,599', 'Beelink SER8': '$799（24GB/1TB）／32GB请查看列表' },
+          { 因素: '价格', 'A9 Max': '$1,599（HX470/32GB/2TB）', 'Beelink SER8': '$799（24GB/1TB）／32GB请查看列表' },
           { 因素: '最适合', 'A9 Max': '最大余量，多年使用空间', 'Beelink SER8': 'HA加7B模型的最佳性价比' },
         ],
         items: [
@@ -2164,7 +2197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'A9 Max对比Minisforum UM890 Pro',
         content: '**购买前值得做的另一项对比。**',
         items: [
-          '**选择UM890 Pro**是为了性价比和本地AI能力，它的OCuLink接口还为未来升级独立显卡保留了一条通路——官方商店标价为裸机版$439.90、配32GB/1TB版$823.90（目前缺货），仍远低于A9 Max。',
+          '**选择UM890 Pro**是为了性价比和本地AI能力，它的OCuLink接口还为未来升级独立显卡保留了一条通路——官方商店标价为裸机版$439.90、配32GB/1TB版$823.90（2026年12月12日缺货），仍远低于A9 Max。',
           '**选择A9 Max**是为了在紧凑机型中获得最大余量和连接性——它最突出的差异化优势是Radeon 890M、最高128GB内存、Wi-Fi 7、双2.5GbE和双USB4，这些都集中在一台真正高端的紧凑平台上。',
           '如果购买时UM890 Pro的价格明显更低——这通常是事实——那么性价比这一论点就更有利于Minisforum。我们不会在这个页面上回避这一点；当我们最终仍然推荐A9 Max时，这反而让这个推荐更可信。',
         ],
@@ -2180,12 +2213,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '当前价格': '约$600–700', '我们的看法': '容易推荐——但GEEKOM目前并没有把A9 Max定在这么低的价位；这个价位属于SER8/UM890 Pro的领域' },
           { '当前价格': '约$800–1,000', '我们的看法': '如果能以这个价格买到，强烈推荐用于严肃的本地AI' },
-          { '当前价格': '约$1,100–1,300', '我们的看法': '只有当你确实需要内存/连接性余量时才购买——这大致是GEEKOM目前的入门价格' },
-          { '当前价格': '约$1,500以上', '我们的看法': '购买前请与配备独立显卡的台式机系统仔细比较' },
+          { '当前价格': '约$1,300–1,600', '我们的看法': '仅当需要内存和接口余量时购买；GEEKOM目前水平' },
+          { '当前价格': '约$1,700以上', '我们的看法': '购买前请与配备独立显卡的台式机系统仔细比较' },
         ],
         items: [
-          '**我们自己会采用的价格原则：** 如果购买时A9 Max只比最接近的替代品贵$100–200左右，那么这份额外余量通常是值得的。如果溢价达到数百美元——正如目前GEEKOM定价$1,299–1,599而SER8只要$799的情况——那么在购买前请认真比较SER8和UM890 Pro。',
-          'GEEKOM的定价自本评测首次发布以来已明显上涨——请把本页上的任何美元数字都当作GEEKOM官方商店标价的一个快照，而不是一个承诺。',
+          '**我们自己会用的价格规则：**若A9 Max只比最接近的替代品贵约$100–200，多出的余量通常值得。若差价达数百美元，例如$1,599对SER8的$799（该配置内存和存储较少），请认真比较SER8和UM890 Pro。',
+          '自本评测首发以来GEEKOM价格已上涨；文中任何金额只是官方商店价格的某一时点记录，并非承诺。',
         ],
       },
       prosCons: {
@@ -2198,12 +2231,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '12核Ryzen AI 9搭配Radeon 890M——对迷你主机而言核显相当强劲',
           '用户可更换的SO-DIMM内存和双M.2插槽——之后可以升级',
           'Wi-Fi 7、双2.5GbE、两个USB4接口——作为家庭服务器连接性很好',
-          '常年开机机型只消耗适中的54W',
+          '紧凑机身内APU设定54W',
           '**缺点**',
-          '价格昂贵——GEEKOM官方商店标价为$1,299–1,599，远高于本评测最初报道的$1,099–1,299',
-          'NPU不会加速本地LLM——这是本页部分意图纠正的一个常见误解',
+          '价格高：HX 470版$1,599，远高于最初的$1,099–1,299',
+          'NPU不会加速Ollama或llama.cpp，这是常见误解',
           '核显＋共享内存设计在处理超大模型时会受到带宽限制',
-          '主动散热——尽管宣传语声称如此，持续负载下并非静音',
+          '主动散热：高负载下并不安静（[Clubic](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html)实测超过45 dB）',
           '如果只运行Home Assistant加一个7B模型，配置就过剩了',
         ],
       },
@@ -2213,22 +2246,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**A9 Max在中国制造，因此其到岸价格反映了2026年的贸易措施——这也是应将本页任何价格视为随时变动目标的原因。** 以下事实是买家背景信息，不代表编辑立场。',
         items: [
-          '美国：针对中国电子产品的301条款关税在2026年依然有效；另外2025年的"IEEPA"关税已于2026年2月被最高法院裁定无效，并被临时性、有上限的122条款关税取代。针对直接进口低于800美元货物的免税"最低限度"豁免也已终止。',
-          '欧盟（影响DE/FR）：针对成品迷你主机没有广泛的欧盟关税，但自2026年7月起，针对中国直邮低价值包裹的150欧元免税门槛已被取消，并加征了少量的每件包裹处理费。',
-          '净效应：购买前请核实零售商的当前价格——本评测中的数字仅供参考，以GEEKOM官方商店标价为准。',
+          '美国：对许多中国商品的301条款关税仍然有效；最高法院于2026年2月推翻了2025年的“IEEPA”关税，临时的122条款附加税于2026年7月24日到期，同日新的301条款关税生效，800美元以下的“小额免税”也已结束。',
+          '欧盟：自2026年7月1日起，来自欧盟以外、价值150欧元以下的小包裹按商品类别加收3欧元临时关税；原定自2026年11月1日起另收欧盟处理费。',
+          '结论：购买前请核实零售商当前价格；本文金额仅供参考。',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: '购买渠道与当前价格',
         content:
-          '**价格每周都在变动，因此请核实实时价格，而不要依赖某个固定数字。** GEEKOM官方商店将HX370/32GB/1TB配置标价为$1,299，HX370/32GB/2TB为$1,399，更新的HX470/32GB/2TB"2026版"为$1,599——GEEKOM官方商店也经常推出促销优惠码。',
+          '**价格经常变动，请查看实时价格。** 2026年12月13日，GEEKOM美国商店将HX 470/32GB/2TB“2026版”标价$1,599（原价$2,079），并宣传$200优惠码。[TechRadar](https://www.techradar.com/computing/geekom-a9-max-mini-pc-2026-review)称美国商店HX 370基础版起价$1,399。',
         items: [
           '下单前请确认确切的型号（HX 370还是HX 470、内存和存储容量）——定价和规格有所不同，而且GEEKOM在"A9 Max"这一名称下销售过多代产品。',
           '结账时留意是否有有效的优惠码——GEEKOM在官方商店经常推出10–15%的折扣活动。',
         ],
         affiliateLinks: [
-          { label: '查看当前价格——GEEKOM官方商店', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,299–1,599' },
+          { label: '查看当前价格——GEEKOM官方商店', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       alternatives: {
@@ -2239,14 +2272,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'GEEKOM A9 Max与Beelink SER8规格对比：Ryzen AI 9 HX 370（12核/24线程）拥有128GB内存上限和7B–70B模型适配能力，对比Ryzen 7 8845HS（8核/16线程）拥有约64–96GB上限和舒适的7B–14B适配能力。',
         columns: ['迷你主机', '价格（大致）', '内存上限', '最适合'],
         rows: [
-          { '迷你主机': 'GEEKOM A9 Max', '价格（大致）': '$1,299–1,599', '内存上限': '128GB', '最适合': '最大余量＋连接性' },
+          { '迷你主机': 'GEEKOM A9 Max', '价格（大致）': '$1,599（HX470/2TB）', '内存上限': '128GB', '最适合': '最大余量＋连接性' },
           { '迷你主机': 'Beelink SER8', '价格（大致）': '$799（24GB/1TB）', '内存上限': '约64–96GB', '最适合': 'HA加7B模型的最佳性价比' },
           { '迷你主机': 'Minisforum UM890 Pro', '价格（大致）': '$439.90–823.90', '内存上限': '约96GB', '最适合': '性价比＋通过OCuLink的eGPU升级路径' },
-          { '迷你主机': 'GMKtec G3 Plus', '价格（大致）': '399.99–499.99美元（标价，缺货）', '内存上限': '32GB', '最适合': '经济型HA中枢，附带轻量AI' },
-          { '迷你主机': 'Beelink EQ14', '价格（大致）': '385美元（标价，预订）', '内存上限': '16GB', '最适合': '经济型HA，双2.5GbE' },
+          { '迷你主机': 'GMKtec G3 Plus', '价格（大致）': '$329.99（16/512GB定价）', '内存上限': '32GB', '最适合': '经济型HA中枢，附带轻量AI' },
+          { '迷你主机': 'Beelink EQ14', '价格（大致）': '$389（定价，预订）', '内存上限': '16GB', '最适合': '经济型HA，双2.5GbE' },
         ],
         items: [
-          '[Beelink SER8](/zh/smart-home/beelink-ser8-local-ai-review)——性价比之选：Ryzen 7 8845HS，以不到A9 Max三分之二的价格舒适运行7B模型',
+          '[Beelink SER8](/zh/smart-home/beelink-ser8-local-ai-review)：性价比之选，搭载Ryzen 7 8845HS，大约以A9 Max一半的价格即可从容运行7B模型',
           '[Minisforum UM890 Pro](/zh/smart-home/minisforum-um890-pro-local-ai-review)——加装OCuLink接口，若日后想要更快的大模型推理可外接显卡，入门价格更低得多',
           '[Beelink EQ14](/zh/smart-home/beelink-eq14-local-ai-review)——面向Home Assistant加小型模型的经济型Intel N150机型',
           '[GMKtec G3 Plus](/zh/smart-home/gmktec-g3-plus-local-ai-review)——另一款配备可升级内存的经济型N150选项',
@@ -2260,7 +2293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**本评测并未由PromptQuorum对实机进行过动手测试。** 内容基于GEEKOM官方公布的规格、独立评测来源以及价格调研构成，并明确区分了哪些是已核实信息、哪些是估算内容。',
         items: [
           '**厂商已确认：** CPU版本、内存类型与上限、存储接口、接口、TDP、尺寸、官方定价——直接来源于GEEKOM官方商品页面。',
-          '**独立观察（第三方评测，非PromptQuorum）：** 负载下功耗、散热与噪音表现，以及真实的基准测试成绩——与实际测试过设备的独立评测者的结论进行了交叉核对。',
+          '**独立观察（第三方评测，非PromptQuorum）：**功耗、噪音和模型速度来自实际拿到机器的评测方，如Clubic、Windows Central、TechRadar和Notebookcheck。',
           '**PromptQuorum的评估：** 对本地AI和Home Assistant的适用性、与SER8及UM890 Pro的对比，以及购买/跳过的建议——这是基于上述已确认规格和独立发现所做的编辑判断，而非新的实机测试。',
         ],
       },
@@ -2268,16 +2301,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: 'GEEKOM A9 Max目前的价格是多少？', a: 'GEEKOM官方商店将HX370/32GB/1TB配置标价为$1,299，HX370/32GB/2TB为$1,399，更新的HX470/32GB/2TB"2026版"为$1,599。这明显高于本评测最初报道的$1,099–1,299——购买前请核实实时价格以及是否有有效的优惠码。' },
+          { q: 'GEEKOM A9 Max目前的价格是多少？', a: '2026年12月13日，GEEKOM美国商店将HX470/32GB/2TB“2026版”标价$1,599（原价$2,079），并宣传$200优惠码。2026年10月25日标价$1,299（1TB）和$1,399（2TB）的HX370版本在产品页已无价格。它们都高于本文最初引用的$1,099–1,299。' },
           { q: 'GEEKOM A9 Max能运行本地LLM吗？', a: '可以。在32GB内存下，它能在Ollama上舒适运行7B–8B模型，并以4-bit量化装下13B–14B模型且留有上下文空间。这是基于其已验证硬件的估算，而非固定基准，因为速度取决于模型、量化方式和推理后端。' },
           { q: '它的内存能装下多大的模型？', a: '在32GB下，运行4-bit的13B–14B模型是现实可行的。升级到64GB可以运行30B级别的模型，128GB上限可以4-bit加载70B模型——不过超大模型运行较慢，因为核显与系统共享内存，没有专用显存。' },
-          { q: 'NPU能让本地LLM运行更快吗？', a: '不能。NPU（HX370总计80 TOPS，HX470为86 TOPS）能加速视觉处理和部分Windows AI功能，但主流的本地LLM运行时（如Ollama和llama.cpp）会把模型放在CPU和Radeon 890M核显上运行。请把NPU视为对Frigate摄像头检测有利的因素，而不是提升聊天模型速度的因素。' },
-          { q: 'A9 Max适合Home Assistant和常年开机使用吗？', a: '适合。它能宽裕地同时运行Home Assistant、Ollama、Whisper和Frigate，负载下持续54W的功耗让常年开机的运行成本保持适中。双2.5GbE和Wi-Fi 7也适合有线家庭服务器的角色。' },
+          { q: 'NPU能让本地LLM运行更快吗？', a: '在常见工具中不会。Ollama和llama.cpp在CPU和Radeon 890M核显上推理。AMD的Lemonade Server可在XDNA 2 NPU上运行部分模型。Frigate官方文档仅将XDNA 2列为社区支持，不要指望NPU。' },
+          { q: 'A9 Max适合Home Assistant和常年开机使用吗？', a: '适合。Home Assistant、Ollama、Whisper和Frigate可从容同时运行。按Clubic对HX 470版的实测，插座端日常约40W，最高负载95.2W。双2.5GbE和Wi-Fi 7适合做家庭服务器。' },
           { q: '内存可以升级吗？', a: '可以。A9 Max使用两条标准的DDR5 SO-DIMM插槽，用户可自行更换，因此你可以从32GB起步，之后升级到64GB或128GB。相比焊死内存的迷你主机，这是一个真正的优势。' },
-          { q: '相比Beelink SER8，A9 Max值得买吗？', a: '只有当你需要额外的余量时才值得。SER8能以A9 Max当前价格的大约一半到三分之二运行Home Assistant加一个7B模型。如果你在未来几年内需要128GB内存上限、双NVMe、Wi-Fi 7或视觉处理余量，那么A9 Max的溢价才值得——而不是默认如此。' },
-          { q: 'A9 Max比Minisforum UM890 Pro更好吗？', a: '并非一概而论。A9 Max的优势在于Radeon 890M平台、128GB内存上限、Wi-Fi 7、双2.5GbE和双USB4。而售价为裸机版$439.90、配32GB版$823.90（官方商店目前缺货）的UM890 Pro往往是更具性价比的选择——决定之前请核实两者的当前价格。' },
+          { q: '相比Beelink SER8，A9 Max值得买吗？', a: '只有需要额外余量时才值得。SER8大约用A9 Max $1,599一半的价格即可运行Home Assistant和7B模型。若长期需要128GB内存、双NVMe、Wi-Fi 7或USB4，加价才合理。' },
+          { q: 'A9 Max比Minisforum UM890 Pro更好吗？', a: '并非一概而论。A9 Max的优势在于Radeon 890M平台、128GB内存上限、Wi-Fi 7、双2.5GbE和双USB4。而售价为裸机版$439.90、配32GB版$823.90（官方商店2026年12月12日缺货）的UM890 Pro往往是更具性价比的选择——决定之前请核实两者的当前价格。' },
           { q: '它能运行70B模型吗？', a: '128GB配置能提供足够的系统内存来尝试大型量化模型，但这并不意味着70B推理速度会很快。如果70B性能是你的主要需求，一般来说配备大容量显存的专用GPU系统才是更好的选择。' },
-          { q: 'GEEKOM A9 Max在哪里制造，这会影响价格吗？', a: '它在中国制造。2026年，美国的进口措施（301条款关税、低于800美元的最低限度豁免终止）以及欧盟取消150欧元低价值包裹豁免，都可能影响到岸成本，因此请核实零售商的当前价格，而不要依赖固定数字。' },
+          { q: 'GEEKOM A9 Max在哪里制造，这会影响价格吗？', a: '它在中国制造。美国进口措施（301条款关税、800美元以下小额免税终止）以及欧盟自2026年7月1日起对小包裹征收的3欧元关税都可能影响到手价，请核实零售商当前价格。' },
+          { q: '运行本地LLM时HX 470比HX 370快吗？', a: '在Ollama中不要指望明显差距。两者都是12核/24线程和Radeon 890M；HX 470最高5.2GHz（HX 370为5.1GHz），总算力86 TOPS对80 TOPS。[Gizmodo](https://gizmodo.com/geekom-a9-max-2026-review-not-much-max-about-it-2000779985)评测者考虑到价格，建议选上一代Ryzen AI 300版本而非HX 470。PromptQuorum两者都未实测。' },
+          { q: 'GEEKOM A9 Max噪音大吗？功耗多少？', a: 'Clubic对HX 470版的评测测得插座端最高95.2W，重负载工作约65W，日常约40W，最高负载下风扇噪音超过45 dB。PromptQuorum未测试过本机。' },
+          { q: 'GEEKOM A9 Max有OCuLink或支持外接显卡吗？', a: 'GEEKOM的接口列表没有OCuLink。它有两个USB4接口，TechRadar提到可用来接外置GPU。如果看重OCuLink，[Minisforum UM890 Pro](/zh/smart-home/minisforum-um890-pro-local-ai-review)具备。PromptQuorum未在本机测试过外接GPU。' },
         ],
       },
       relatedReading: {
@@ -2299,9 +2335,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'Review',
       name: 'GEEKOM A9 Max 评测（2026）：本地AI最佳迷你主机？',
       reviewBody:
-        'GEEKOM A9 Max是一款搭载Ryzen AI 9的高端迷你主机，能运行Home Assistant加7B–13B本地LLM，内存上限达128GB。GEEKOM官方商店标价为$1,299–1,599（较发布时的$1,099–1,299有所上涨），这是一笔为余量和面向未来买单的投资，大约是Beelink SER8的1.6–2倍。',
+        'GEEKOM A9 Max是搭载Ryzen AI 9的高端迷你主机，可运行Home Assistant和7B–13B本地LLM，内存最高128GB。美国商店HX 470/32GB/2TB版$1,599（高于发布时引用的$1,099–1,299），约为Beelink SER8的两倍，是为余量而买的机型。',
       datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -2326,20 +2362,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'monthly',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-25',
-    last_full_refresh: '2026-08-25',
+    last_full_refresh: '2026-12-13',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     heroImage: '/images/geekom-a9-max-local-ai-review-overview-hero-ko.webp',
     affiliateDisclosure: true,
     title: 'GEEKOM A9 Max 리뷰(2026): 로컬 AI에 최적인 미니PC인가?',
     seoTitle: 'GEEKOM A9 Max 리뷰 2026 — 로컬 AI & 홈서버',
     intro:
-      'GEEKOM A9 Max는 AMD Ryzen AI 9 HX 370 또는 HX 470(12코어, Radeon 890M, 최대 128GB DDR5)을 탑재한 프리미엄 미니PC입니다. 로컬 AI 스마트홈용으로는 여유 공간이 가장 넉넉한 선택지로, Home Assistant, Frigate, Ollama 상의 7B–13B 모델을 여유롭게 실행합니다. 하지만 출시 이후 가격이 크게 상승했습니다 — GEEKOM 공식 현재 가격은 $1,299–1,599(GEEKOM 공식 스토어 정가, 구성과 할인 코드에 따라 다름)로, 이 리뷰가 처음 언급했던 $1,099–1,299를 크게 웃돕니다. 이 격차는 추천 내용을 바꿉니다. 이 리뷰는 GEEKOM 공식 페이지를 기준으로 최신 사양과 가격을 검증하고, 로컬 LLM 속도에 대해 현실적인 기대치를 제시하며, 현재 가격 기준으로 누가 여전히 구매해야 하는지 — 그리고 누가 대신 Beelink SER8을 선택해야 하는지 정확히 알려드립니다.',
+      'GEEKOM A9 Max는 AMD Ryzen AI 9 HX 370 또는 HX 470(12코어, Radeon 890M, 최대 128GB DDR5)을 탑재한 프리미엄 미니PC입니다. 로컬 AI 스마트홈에서는 여유를 중시하는 선택지로, Home Assistant, Frigate, Ollama의 7B–13B 모델을 여유 있게 구동합니다. 문제는 가격입니다. 2026년 12월 13일 GEEKOM 미국 스토어는 HX 470/32GB/2TB 버전을 $1,599(정가 $2,079)로 표시했고, 이는 처음 안내한 $1,099–1,299보다 훨씬 높습니다. 이 리뷰는 사양과 가격을 GEEKOM 페이지와 독립 리뷰로 확인하고, 누가 사야 하고 누가 Beelink SER8을 골라야 하는지 안내합니다.',
     metaDescription:
       'GEEKOM A9 Max 리뷰 2026: Ryzen AI 9 HX 370/470, Radeon 890M, 최대 128GB DDR5. HA와 7B–13B 로컬 LLM 실행, 가격 판단.',
     twitterDescription:
-      'GEEKOM A9 Max(2026): Ryzen AI 9 HX 370/HX 470, 128GB DDR5 상한, Wi-Fi 7, 현재 $1,299–1,599부터. NPU는 LLM을 가속하지 않습니다 — RAM과 iGPU가 핵심입니다. 누가 실제로 구매해야 할까요.',
+      'GEEKOM A9 Max(2026): Ryzen AI 9 HX 370/HX 470, 최대 128GB DDR5, Wi-Fi 7, 미국 스토어 $1,599. NPU는 Ollama를 빠르게 하지 않으며 RAM과 iGPU가 중요합니다. 누가 사야 할까요.',
     readTime: '10분 읽기',
     educationalLevel: 'Intermediate',
     audience: 'GEEKOM A9 Max의 프리미엄 가격이 로컬 AI 홈서버로서 가치가 있는지 판단하려는 구매자',
@@ -2352,20 +2389,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen ai 9 hx 370 미니pc',
     ],
     leadAnswerBlock:
-      '**네, 하지만 그만한 여유 공간이 실제로 필요한 경우에만 그렇습니다 — GEEKOM A9 Max(Ryzen AI 9 HX 370/HX 470, Radeon 890M, 최대 128GB DDR5)는 이 비교군에서 로컬 AI에 가장 강력한 미니PC이며, 현재 가격은 $1,299–1,599(GEEKOM 공식 스토어 정가)로 Beelink SER8 공식 정가 $799(24GB/1TB)의 약 1.6~2배입니다.** 128GB RAM 상한, 듀얼 NVMe, Wi-Fi 7, 비전 처리 여유를 위해 구매하세요. 스펙시트에 "AI"라고 쓰여 있다는 이유만으로 구매하지 마세요 — Home Assistant와 7B 모델만 필요하다면 SER8이 3분의 2도 안 되는 가격으로 같은 역할을 합니다.',
+      '**예, 다만 여유가 필요한 경우에 한합니다. GEEKOM A9 Max(Ryzen AI 9 HX 370/HX 470, Radeon 890M, 최대 128GB DDR5)는 이 비교에서 RAM 상한이 가장 높고, 2026년 12월 13일 GEEKOM 미국 스토어의 HX 470/32GB/2TB 버전은 $1,599로 Beelink SER8 정가 $799(24GB/1TB)의 약 두 배였습니다.** 128GB 상한, NVMe 슬롯 2개, Wi-Fi 7, USB4 때문에 구매하십시오. 사양표의 “AI”만 보고 사지는 마십시오. Home Assistant와 7B 모델만 필요하다면 SER8이 약 절반 가격에 해냅니다.',
     quickAnswerTop: {
       ko: {
         question: 'GEEKOM A9 Max는 로컬 AI와 Home Assistant에 적합한가요?',
         answer:
-          '네, 다만 출시 이후 가격이 오른 프리미엄 선택지입니다. Ryzen AI 9 HX 370(12코어/24스레드), Radeon 890M iGPU, 그리고 최대 128GB의 DDR5는 Home Assistant, Ollama, Whisper, Frigate를 한 대에서 넉넉한 여유를 두고 실행합니다 — 7B–8B 모델은 편안하게 동작하고 13B–14B(4비트)는 컨텍스트 여유를 남기고 들어갑니다. NPU(HX370은 총 80 TOPS, HX470은 86 TOPS)는 Frigate 같은 비전 작업에 도움이 되지만 로컬 LLM을 가속하지는 않습니다. GEEKOM은 현재 $1,299–1,599(GEEKOM 공식 스토어 정가, 변동 가능)에 판매하며 — Beelink SER8 공식 정가 $799(24GB/1TB)의 약 1.6~2배 — 따라서 이는 가성비가 아니라 여유와 미래 대비를 위한 구매입니다.',
+          '예, 다만 프리미엄 선택입니다. Ryzen AI 9 HX 370 또는 HX 470(12코어/24스레드), Radeon 890M iGPU, 최대 128GB DDR5로 Home Assistant, Ollama, Whisper, Frigate를 한 대에서 여유 있게 구동합니다. 7B–8B는 편안하고 13B–14B(4비트)도 컨텍스트 여유를 두고 들어갑니다. NPU는 Ollama나 llama.cpp를 가속하지 않습니다. 2026년 12월 13일 미국 스토어의 HX 470/32GB/2TB는 $1,599로 SER8 $799(24GB/1TB)의 약 두 배였으므로 가성비가 아닌 여유를 사는 제품입니다.',
         bullets: [
           'CPU: Ryzen AI 9 HX 370 또는 HX 470 — 12코어/24스레드, Radeon 890M(16 CU, RDNA 3.5)',
           'RAM: 기본 32GB DDR5, SO-DIMM 슬롯 2개, 최대 128GB(사용자 교체 가능)',
           '로컬 LLM(사양 기반 추정): 7B–8B 편안함, 13B–14B는 4비트로 들어감; 64–128GB에서 30B–70B 가능(느리고 대역폭 제한)',
-          'NPU(총 80–86 TOPS)는 Frigate 비전에 도움이 되지만 LLM 속도와는 무관; iGPU와 RAM 대역폭이 LLM 지연 시간을 결정',
-          '가격: GEEKOM은 구성에 따라 $1,299–1,599에 판매(GEEKOM 공식 스토어 정가) — Beelink SER8은 $799(24GB/1TB, 공식 스토어 정가)부터로 대부분의 요구를 충족',
+          'NPU는 Ollama를 빠르게 하지 않으며, LLM 속도는 RAM 대역폭과 iGPU가 결정',
+          '가격: 미국 스토어 HX470/32GB/2TB $1,599(2026년 12월 13일), Beelink SER8 $799(24GB/1TB)',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2387,8 +2424,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'GEEKOM A9 Max는 Ryzen AI 9를 탑재한 프리미엄 미니PC로, 현재 $1,299–1,599에 판매되며 Home Assistant와 7B–13B 로컬 LLM을 Beelink SER8이 따라올 수 없는 128GB RAM 상한으로 실행합니다.' },
-      { type: 'plain-terms', content: '미니PC는 하루 종일 켜둘 수 있는 작고 조용한 컴퓨터입니다. A9 Max는 고급형으로, 빠른 프로세서, 강력한 내장 그래픽, 그리고 대용량 메모리를 위한 공간을 갖추고 있습니다. 이 메모리 상한 덕분에 저렴한 기기보다 더 큰 AI 모델을 실행할 수 있지만, 출시 당시보다 가격이 상당히 올랐고, 전용 AI 칩(NPU)은 채팅 모델이 아니라 카메라 인식을 돕는 역할을 합니다.' },
+      { type: 'one-sentence', content: 'GEEKOM A9 Max는 미국 스토어에서 HX 470/32GB/2TB 버전이 $1,599인 Ryzen AI 9 프리미엄 미니PC로, Home Assistant와 7B–13B 로컬 LLM을 구동하며 Beelink SER8에는 없는 128GB RAM 상한을 갖췄습니다.' },
+      { type: 'plain-terms', content: '미니PC는 하루 종일 켜 둘 수 있는 작은 컴퓨터입니다. A9 Max는 고급형으로 빠른 프로세서, 강한 내장 그래픽, 큰 메모리 여유를 갖춰 저가형보다 큰 AI 모델을 돌릴 수 있습니다. 출시 때보다 훨씬 비싸졌고, AI 전용 칩(NPU)은 Ollama 같은 일반 도구에서 채팅 모델을 빠르게 해 주지 않습니다.' },
     ],
     sections: {
       disclosure: {
@@ -2404,9 +2441,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'A9 Max는 Home Assistant, Frigate, Whisper, 그리고 7B–13B 로컬 LLM을 한 대에서 실질적인 여유를 두고 실행합니다',
           'Ryzen AI 9 HX 370/HX 470: 12코어/24스레드, Radeon 890M iGPU, 최대 128GB DDR5(사용자 교체 가능한 SO-DIMM 2개)',
-          '출시 이후 가격이 크게 상승 — GEEKOM은 현재 $1,299–1,599에 판매하며, 이는 이 리뷰가 처음 언급했던 $1,099–1,299가 아닙니다',
-          '로컬 LLM 속도는 iGPU와 RAM 대역폭에서 나옵니다 — 80–86 TOPS의 NPU는 비전을 가속하지, 채팅 모델을 가속하지 않습니다',
-          '현재 가격 기준으로는 [Beelink SER8](/ko/smart-home/beelink-ser8-local-ai-review)(24GB/1TB 공식 스토어 정가 $799)의 약 1.6~2배입니다 — 128GB 상한, 듀얼 NVMe, Wi-Fi 7을 위해 구매하는 것이지 절약을 위한 것이 아닙니다',
+          '2026년 12월 13일 미국 스토어의 HX 470/32GB/2TB는 $1,599(정가 $2,079)로, 처음 안내한 $1,099–1,299보다 높음',
+          'LLM 속도는 iGPU와 RAM 대역폭에서 나오며 NPU는 Ollama·llama.cpp를 가속하지 않음',
+          '$1,599는 [Beelink SER8](/ko/smart-home/beelink-ser8-local-ai-review)(24GB/1TB $799)의 약 두 배. 절약이 아니라 128GB, NVMe 2개, Wi-Fi 7을 위해 구매할 제품',
           '중국산 — 2026년 미국/EU 수입 조치를 최종 비용에 반영해야 합니다(관세 관련 참고 사항 참조)',
         ],
       },
@@ -2416,7 +2453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**로컬 AI 스마트홈을 몇 년간 여유롭게 운영할 수 있는 미니PC 한 대를 원하고, 그 여유를 위해 Beelink SER8 대비 현재의 가격 프리미엄을 기꺼이 지불할 의향이 있다면 GEEKOM A9 Max를 구매하세요.** 12코어 Ryzen AI 9, Radeon 890M iGPU, 128GB RAM 상한은 이 비교군에서 가장 미래 대비가 잘된 기기로 만들어줍니다. 목표가 가장 저렴하면서도 충분한 성능의 기기라면 여기서 멈추고 대신 SER8 리뷰를 읽으세요 — A9 Max는 허브와 단일 7B 모델용으로는 과잉 사양입니다.\n\n**단지 "AI"라고 적혀 있다는 이유만으로 A9 Max를 구매하지 마세요.** Home Assistant와 몇 개의 Zigbee 기기만 원한다면 과잉 사양입니다. Home Assistant + 로컬 AI + Frigate + 스토리지 + 자동화를 한 대에서 원한다면 훨씬 정당화하기 쉬워집니다 — 다만 실제로 확인한 가격 기준이어야 하며, 이 페이지가 출시 당시 보여줬던 숫자여서는 안 됩니다.',
         affiliateLinks: [
-          { label: 'GEEKOM A9 Max 현재 가격 확인', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,299–1,599' },
+          { label: 'GEEKOM A9 Max 현재 가격 확인', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       whoShouldBuy: {
@@ -2440,7 +2477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: '사양',
         content:
-          '**아래 모든 사양은 2026년 8월에 GEEKOM 공식 현재 제품 페이지와 직접 대조하여 검증했습니다.** GEEKOM은 "A9 Max"라는 이름으로 두 가지 CPU 버전을 판매합니다: HX 370(총 80 TOPS AI 성능)과 더 새롭고 비싼 "2026 에디션"의 HX 470(총 86 TOPS, NPU 단독 55 TOPS) — 가격과 TOPS 수치가 다르므로 구매하려는 것이 어느 쪽인지 확인하세요.',
+          '**아래 사양은 GEEKOM 제품 페이지를 바탕으로 독립 리뷰와 대조한 것입니다.** A9 Max는 HX 370(총 AI 성능 80 TOPS)과 최신 “2026 Edition” HX 470(총 86 TOPS, NPU 55 TOPS) 두 가지입니다. 가격과 TOPS가 다르니 어느 버전인지 확인하십시오.',
         columns: ['사양', 'GEEKOM A9 Max'],
         rows: [
           { 사양: 'CPU', 'GEEKOM A9 Max': 'AMD Ryzen AI 9 HX 370 또는 HX 470(Zen 5, 4nm)' },
@@ -2449,13 +2486,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 사양: 'NPU', 'GEEKOM A9 Max': 'XDNA 2 — 총 80 TOPS(HX370) 또는 총 86 TOPS/NPU 단독 55 TOPS(HX470)' },
           { 사양: 'RAM', 'GEEKOM A9 Max': '기본 32GB DDR5 SO-DIMM; 슬롯 2개; 최대 128GB(사용자 교체 가능, 듀얼 채널)' },
           { 사양: '저장장치', 'GEEKOM A9 Max': 'M.2 2280 NVMe Gen4(최대 4TB) + M.2 2230 NVMe Gen4(최대 4TB); 출고 시 1–2TB' },
-          { 사양: '포트', 'GEEKOM A9 Max': 'USB4×2(40Gbps, DP-Alt, PD), USB-A 3.2 Gen2×5(10Gbps), HDMI 2.1×2(4K@120Hz), SD 4.0 리더, 3.5mm' },
+          { 사양: '포트', 'GEEKOM A9 Max': 'USB4×2(40Gbps, DP-Alt, PD), USB-A 3.2 Gen2×5, USB 2.0×1, HDMI 2.1×2(4K@120Hz), SD 4.0 리더, 3.5mm' },
           { 사양: '네트워킹', 'GEEKOM A9 Max': '2.5GbE×2, Wi-Fi 7(3D 공간 안테나), 블루투스 5.4' },
           { 사양: '디스플레이', 'GEEKOM A9 Max': '최대 4K 디스플레이 4대, 또는 8K 디스플레이 1대' },
           { 사양: 'TDP', 'GEEKOM A9 Max': '54W' },
           { 사양: '크기', 'GEEKOM A9 Max': '135×132×46mm' },
           { 사양: 'OS', 'GEEKOM A9 Max': 'Windows 11 Pro 24H2(Linux/Proxmox 설치 지원)' },
-          { 사양: '가격(32GB/2TB, HX370)', 'GEEKOM A9 Max': '$1,399부터(GEEKOM 공식 스토어 정가, 변동 가능, 현재 가격 확인)' },
+          { 사양: '가격(32GB/1TB, HX370)', 'GEEKOM A9 Max': '$1,299(2026년 10월 25일. 12월 13일 제품 페이지에는 표시 없음)' },
         ],
         items: [
           '전용 GPU 없음: 모든 AI 추론은 CPU와 Radeon 890M iGPU에서 실행되며 시스템 RAM을 공유합니다.',
@@ -2479,11 +2516,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '모델 크기': '70B 이상', 'A9 Max에서의 적합도': '128GB에서 로드는 되지만 느림', 평가: '이 작업만을 위해 구매할 기기는 아님' },
         ],
         items: [
-          'Ollama, LM Studio, llama.cpp 모두 잘 동작합니다; Radeon 890M은 Vulkan 또는 ROCm 백엔드를 통해 사용됩니다.',
-          'NPU는 Frigate 객체 감지 같은 비전 작업을 가속하지만, 런타임이 CPU/iGPU에 배치하는 로컬 LLM은 가속하지 않습니다. 홍보되는 TOPS 수치가 더 빠른 채팅 응답으로 이어질 것이라 기대하고 구매하지 마세요.',
+          'Ollama, LM Studio, llama.cpp는 이 하드웨어에서 동작합니다. Radeon 890M은 Vulkan으로 사용할 수 있고 ROCm도 가능하지만 내장 GPU에서는 추가 설정이 필요할 수 있습니다.',
+          'NPU는 Ollama나 llama.cpp를 가속하지 않습니다. AMD의 [Lemonade Server](https://github.com/lemonade-sdk/lemonade)는 XDNA 2 NPU에서 일부 모델을 실행할 수 있습니다. 카메라의 경우 [Frigate 공식 문서](https://docs.frigate.video/configuration/object_detectors/)는 AMD XDNA 2를 커뮤니티 지원으로만 안내하며 현재 Ryzen AI Max 300에서 검증되었습니다. Coral 같은 지원 가속기를 준비하십시오.',
           'Home Assistant, Ollama, Whisper, Frigate는 32GB에서 함께 잘 동작합니다; 카메라 녹화와 함께 더 큰 모델을 원한다면 RAM을 추가하세요.',
-          '부하 시 지속되는 54W는 상시 가동 비용을 적당한 수준으로 유지합니다; 모델을 연결하려면 [Ollama를 Home Assistant에 연결하기](/ko/smart-home/home-assistant-ollama-integration)를 참고하세요.',
+          'APU는 54W로 설정되어 있습니다. [Clubic 측정](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html)에서 HX 470 본체는 콘센트 기준 최대 95.2W, 일상 사용 약 40W였습니다. 모델 연결은 [Home Assistant에서 Ollama 사용](/ko/smart-home/home-assistant-ollama-integration)을 참고하십시오.',
           '기기별 VRAM 및 양자화 깊이에 대해서는 클러스터 전반의 [로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide)를 참고하세요.',
+          '독립 측정 예: [Windows Central](https://www.windowscentral.com/hardware/desktops/geekom-a9-max-review)은 HX 370 버전에서 gpt-oss:20b가 초당 약 25토큰이라고 보도했습니다(LM Studio, Radeon 890M, 4k 컨텍스트, iGPU에 16GB 할당). PromptQuorum은 이 제품을 테스트하지 않았습니다.',
+          '구매 전 메모리 구성을 확인하십시오. [Notebookcheck](https://www.notebookcheck.net/Geekom-A9-Max-focuses-on-upgradeability-but-is-it-really-worth-it.1308532.0.html)가 리뷰한 제품은 32GB 모듈 1개여서 대역폭과 iGPU 성능이 제한되었고, Clubic의 제품은 16GB 모듈 2개였습니다.',
         ],
         affiliateLinks: [
           { label: 'GEEKOM A9 Max 현재 가격 확인', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC' },
@@ -2504,21 +2543,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-config',
         title: '어떤 구성을 구매해야 하는가?',
         content:
-          '**GEEKOM은 현재 A9 Max를 HX370/32GB/1TB, HX370/32GB/2TB, HX470/32GB/2TB로 판매하며, 64GB와 128GB는 사용자 교체 가능한 SO-DIMM 슬롯을 통해 도달할 수 있습니다.** 아래 가격은 GEEKOM 공식 스토어 정가를 반영한 것입니다 — 구매 전에 항상 실시간 가격과 유효한 할인 코드를 확인하세요.',
+          '**GEEKOM은 HX370/32GB/1TB, HX370/32GB/2TB, HX470/32GB/2TB 구성을 판매해 왔으며, SO-DIMM 슬롯 2개로 64GB와 128GB까지 확장할 수 있습니다.** 2026년 12월 13일 미국 제품 페이지에는 HX 470 버전의 가격만 표시되었고, HX 370 금액은 2026년 10월 25일 정가입니다. 구매 전 최신 가격을 확인하십시오.',
         columns: ['구성', '대략적인 가격', '최적 용도'],
         rows: [
-          { 구성: 'HX370 / 32GB / 1TB', '대략적인 가격': '$1,299', '최적 용도': 'Home Assistant, 사무용, 개발, 소형 로컬 모델 — 가격이 우선이면 구매' },
-          { 구성: 'HX370 / 32GB / 2TB', '대략적인 가격': '$1,399', '최적 용도': '전반적으로 가장 좋은 출발점 — 대부분 사용자에게 충분한 RAM, 여러 로컬 모델을 위한 충분한 저장 공간' },
-          { 구성: 'HX470 / 32GB / 2TB("2026 에디션")', '대략적인 가격': '$1,599', '최적 용도': '추가 NPU TOPS나 최신 CPU가 특별히 중요한 경우에만 — 로컬 LLM을 눈에 띄게 가속하지는 않음' },
+          { 구성: 'HX370 / 32GB / 1TB', '대략적인 가격': '$1,299(2026년 10월 25일)', '최적 용도': 'Home Assistant, 사무용, 개발, 소형 로컬 모델 — 가격이 우선이면 구매' },
+          { 구성: 'HX370 / 32GB / 2TB', '대략적인 가격': '$1,399(2026년 10월 25일)', '최적 용도': '판매 중이라면 RAM과 저장공간이 충분한 저렴한 시작 구성' },
+          { 구성: 'HX470 / 32GB / 2TB("2026 에디션")', '대략적인 가격': '$1,599(정가 $2,079)', '최적 용도': '현재 가격이 표시된 버전. NPU 향상은 Ollama를 빠르게 하지 않음' },
           { 구성: '64GB(직접 업그레이드)', '대략적인 가격': '기본 가격 + SO-DIMM 키트 비용', '최적 용도': '진지한 로컬 AI — 합리적인 추가 비용으로 구매 가능하다면 저희가 선호하는 구성' },
           { 구성: '128GB(직접 업그레이드)', '대략적인 가격': '기본 가격 + SO-DIMM 키트 비용', '최적 용도': '그것을 필요로 하는 구체적인 워크로드가 있을 때만 — 대형 모델, 다중 서비스, 무거운 RAG' },
         ],
         items: [
-          'GEEKOM은 자주 할인 코드(예: 10–15% 할인)를 제공합니다 — 정가로 결제하기 전에 유효한 프로모션이 있는지 확인하세요.',
+          '2026년 12월 13일 GEEKOM은 HX 470 버전용 $200 할인 코드를 안내했습니다. 결제 전에 행사 여부를 확인하십시오.',
           '스펙시트가 지원한다는 이유만으로 128GB를 구매하지 마세요 — RAM 업그레이드 비용을 먼저 계산하고 실제 워크로드와 맞춰보세요.',
         ],
         affiliateLinks: [
-          { label: 'HX370/32GB/2TB 가격 확인', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX370/32GB/2TB', productCategory: 'Mini PC', priceRange: '$1,399' },
+          { label: 'HX470/32GB/2TB 가격 확인', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX470/32GB/2TB', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       vsSer8: {
@@ -2532,7 +2571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 요소: '저장장치', 'A9 Max': 'NVMe×2(2280+2230)', 'Beelink SER8': 'NVMe×2(SATA 1개 포함)' },
           { 요소: '네트워킹', 'A9 Max': '2.5GbE×2, Wi-Fi 7', 'Beelink SER8': '2.5GbE×1, Wi-Fi 6' },
           { 요소: 'USB4', 'A9 Max': '2포트', 'Beelink SER8': '없음' },
-          { 요소: '가격', 'A9 Max': '$1,299–1,599', 'Beelink SER8': '$799(24GB/1TB) / 32GB는 목록 확인' },
+          { 요소: '가격', 'A9 Max': '$1,599(HX470/32GB/2TB)', 'Beelink SER8': '$799(24GB/1TB) / 32GB는 목록 확인' },
           { 요소: '최적 용도', 'A9 Max': '최대 여유, 수년간의 여지', 'Beelink SER8': 'HA + 7B 모델을 위한 최고 가성비' },
         ],
         items: [
@@ -2549,7 +2588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'A9 Max vs Minisforum UM890 Pro',
         content: '**구매 전에 해볼 만한 또 다른 비교입니다.**',
         items: [
-          '**UM890 Pro를 선택하세요** — 가성비와 로컬 AI 성능, 그리고 디스크리트 GPU로의 업그레이드 경로를 열어두는 OCuLink 포트를 위해서입니다. 공식 스토어 정가는 베어본 $439.90, 32GB/1TB 구성 $823.90(현재 품절)으로, 여전히 A9 Max보다 훨씬 저렴합니다.',
+          '**UM890 Pro를 선택하세요** — 가성비와 로컬 AI 성능, 그리고 디스크리트 GPU로의 업그레이드 경로를 열어두는 OCuLink 포트를 위해서입니다. 공식 스토어 정가는 베어본 $439.90, 32GB/1TB 구성 $823.90(2026년 12월 12일 기준 품절)으로, 여전히 A9 Max보다 훨씬 저렴합니다.',
           '**A9 Max를 선택하세요** — 컴팩트 시스템으로서 최대한의 여유 공간과 연결성을 위해서입니다. 가장 큰 차별점은 Radeon 890M, 최대 128GB, Wi-Fi 7, 듀얼 2.5GbE, 듀얼 USB4를 갖춘 진짜 프리미엄 컴팩트 플랫폼이라는 점입니다.',
           '구매 시점에 UM890 Pro가 훨씬 저렴하다면 — 대체로 그렇습니다 — 가성비 논리는 Minisforum 쪽에 유리해집니다. 저희는 이 페이지에서 그 사실을 숨기지 않습니다. 오히려 그럼에도 A9 Max를 추천할 때 그 추천이 더 신뢰할 만해집니다.',
         ],
@@ -2565,12 +2604,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '현재 가격': '~$600–700', '저희의 견해': '쉽게 추천할 수 있음 — 다만 GEEKOM은 현재 A9 Max를 이 정도로 낮은 가격에 제공하지 않으며, 이 구간은 SER8/UM890 Pro의 영역입니다' },
           { '현재 가격': '~$800–1,000', '저희의 견해': '이 가격에 찾을 수 있다면 진지한 로컬 AI용으로 강력 추천' },
-          { '현재 가격': '~$1,100–1,300', '저희의 견해': 'RAM/연결성 여유가 구체적으로 필요할 때만 구매 — 이는 대략 GEEKOM의 현재 진입 가격입니다' },
-          { '현재 가격': '~$1,500 이상', '저희의 견해': '구매 전 디스크리트 GPU를 갖춘 데스크톱 시스템과 매우 신중하게 비교하세요' },
+          { '현재 가격': '약 $1,300–1,600', '저희의 견해': 'RAM과 연결성 여유가 필요할 때만. GEEKOM의 현재 수준' },
+          { '현재 가격': '약 $1,700 이상', '저희의 견해': '구매 전 디스크리트 GPU를 갖춘 데스크톱 시스템과 매우 신중하게 비교하세요' },
         ],
         items: [
-          '**저희가 직접 적용할 가격 원칙:** 구매 시점에 A9 Max가 가장 가까운 대안보다 약 $100–200 정도만 더 비싸다면, 추가 여유는 대체로 그만한 가치가 있습니다. GEEKOM의 현재 가격 $1,299–1,599와 SER8의 $799처럼 프리미엄이 수백 달러에 달한다면, 구매 전에 SER8과 UM890 Pro를 진지하게 비교하세요.',
-          'GEEKOM의 가격은 이 리뷰가 처음 게재된 이후 크게 상승했습니다 — 이 페이지의 어떤 달러 수치든 약속이 아니라 GEEKOM 공식 스토어 정가의 스냅샷으로 여기세요.',
+          '**저희가 적용할 가격 규칙:** A9 Max가 가장 가까운 대안보다 약 $100–200만 비싸다면 여유분은 대체로 가치가 있습니다. SER8 $799 대비 $1,599처럼(SER8의 해당 구성은 RAM과 저장공간이 적음) 수백 달러 차이라면 SER8과 UM890 Pro를 진지하게 비교하십시오.',
+          'GEEKOM 가격은 최초 게시 이후 올랐습니다. 이 페이지의 금액은 공식 스토어의 특정 시점 가격이며 보장이 아닙니다.',
         ],
       },
       prosCons: {
@@ -2583,12 +2622,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Radeon 890M을 갖춘 12코어 Ryzen AI 9 — 미니PC치고 강력한 iGPU',
           '사용자 교체 가능한 SO-DIMM RAM과 듀얼 M.2 슬롯 — 나중에 업그레이드 가능',
           'Wi-Fi 7, 듀얼 2.5GbE, 두 개의 USB4 포트 — 홈서버로서 연결성이 우수함',
-          '상시 가동 기기치고 적당한 54W로 동작',
+          '작은 본체에 54W 설정 APU',
           '**단점**',
-          '비쌈 — GEEKOM 공식 스토어 정가 $1,299–1,599로, 이 리뷰의 최초 수치인 $1,099–1,299를 크게 웃돎',
-          'NPU는 로컬 LLM을 가속하지 않음 — 이 페이지가 부분적으로 바로잡으려는 흔한 오해',
+          '비쌈: HX 470 버전 $1,599로 최초 $1,099–1,299보다 크게 높음',
+          'NPU는 Ollama·llama.cpp를 가속하지 않음(흔한 오해)',
           'iGPU + 공유 메모리 설계는 매우 큰 모델에서 대역폭 제한을 받음',
-          '능동 냉각 — 마케팅 문구와 달리 지속 부하에서는 무소음이 아님',
+          '액티브 쿨링: 고부하에서는 조용하지 않음([Clubic](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html) 45dB 초과 측정)',
           'Home Assistant와 7B 모델만 실행한다면 과잉 사양',
         ],
       },
@@ -2598,22 +2637,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**A9 Max는 중국에서 제조되므로 최종 가격은 2026년 무역 조치를 반영합니다 — 이 페이지의 어떤 가격도 움직이는 목표로 취급해야 하는 이유입니다.** 아래 사실은 구매자 참고 정보이며, 편집상의 의견이 아닙니다.',
         items: [
-          '미국: 중국산 전자제품에 대한 섹션 301 관세는 2026년에도 계속 유효합니다. 별도의 2025년 "IEEPA" 관세는 2026년 2월 대법원에 의해 무효화되었고, 기간이 한정되고 상한이 있는 섹션 122 관세로 대체되었습니다. 직접 수입 800달러 미만에 대한 면세 "최소 기준" 예외도 종료되었습니다.',
-          'EU(DE/FR에 영향): 완제품 미니PC에 대한 광범위한 EU 관세는 없지만, 2026년 7월부터 중국발 저가 직배송 소포에 대한 150유로 면세 기준이 폐지되고 소포당 소액의 처리 수수료가 추가되었습니다.',
-          '순효과: 구매 전 소매업체의 현재 가격을 확인하세요 — 이 리뷰의 수치는 참고용이며 GEEKOM 공식 스토어 정가를 기준으로 합니다.',
+          '미국: 다수 중국 제품에 대한 301조 관세는 유지됩니다. 2025년 “IEEPA” 관세는 2026년 2월 대법원이 무효화했고, 임시 122조 추가 관세는 2026년 7월 24일 만료되며 같은 날 새 301조 관세가 발효되었습니다. 800달러 미만 “소액 면세”도 종료되었습니다.',
+          'EU: 2026년 7월 1일부터 EU 밖에서 오는 150유로 이하 소포에는 품목 분류당 3유로의 임시 관세가 부과되며, 2026년 11월 1일부터 EU 처리 수수료가 예정되어 있었습니다.',
+          '정리: 구매 전에 판매처의 현재 가격을 확인하십시오. 이 리뷰의 금액은 참고용입니다.',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: '구매처와 현재 가격',
         content:
-          '**가격은 매주 변동하므로 고정된 수치를 믿기보다 실시간 가격을 확인하세요.** GEEKOM 공식 스토어는 HX370/32GB/1TB 구성을 정가 $1,299, HX370/32GB/2TB를 $1,399, 더 새로운 HX470/32GB/2TB "2026 에디션"을 $1,599에 판매하고 있습니다 — GEEKOM은 자체 스토어에서 프로모션 할인 코드도 자주 운영합니다.',
+          '**가격은 자주 바뀌므로 실시간 가격을 확인하십시오.** 2026년 12월 13일 GEEKOM 미국 스토어는 HX 470/32GB/2TB “2026 Edition”을 $1,599(정가 $2,079)로 표시하고 $200 할인 코드를 안내했습니다. [TechRadar](https://www.techradar.com/computing/geekom-a9-max-mini-pc-2026-review)는 HX 370 기본 구성이 미국 스토어에서 $1,399부터라고 전했습니다.',
         items: [
           '주문 전 정확한 SKU(HX 370 vs HX 470, RAM 및 저장 용량)를 확인하세요 — 가격과 사양이 다르며, GEEKOM은 "A9 Max"라는 이름으로 여러 세대를 판매했습니다.',
           '결제 시 유효한 할인 코드가 있는지 확인하세요 — GEEKOM은 자체 스토어에서 10–15% 할인 프로모션을 운영해 왔습니다.',
         ],
         affiliateLinks: [
-          { label: '현재 가격 확인 — GEEKOM 공식 스토어', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,299–1,599' },
+          { label: '현재 가격 확인 — GEEKOM 공식 스토어', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       alternatives: {
@@ -2624,14 +2663,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'GEEKOM A9 Max와 Beelink SER8 사양 비교: 128GB RAM 상한과 7B–70B 모델 적합도를 갖춘 Ryzen AI 9 HX 370(12코어/24스레드) 대 약 64–96GB 상한과 편안한 7B–14B 적합도를 갖춘 Ryzen 7 8845HS(8코어/16스레드).',
         columns: ['미니PC', '가격(대략)', 'RAM 상한', '최적 용도'],
         rows: [
-          { '미니PC': 'GEEKOM A9 Max', '가격(대략)': '$1,299–1,599', 'RAM 상한': '128GB', '최적 용도': '최대 여유 + 연결성' },
+          { '미니PC': 'GEEKOM A9 Max', '가격(대략)': '$1,599(HX470/2TB)', 'RAM 상한': '128GB', '최적 용도': '최대 여유 + 연결성' },
           { '미니PC': 'Beelink SER8', '가격(대략)': '$799(24GB/1TB)', 'RAM 상한': '약 64–96GB', '최적 용도': 'HA + 7B 모델을 위한 최고 가성비' },
           { '미니PC': 'Minisforum UM890 Pro', '가격(대략)': '$439.90–823.90', 'RAM 상한': '약 96GB', '최적 용도': '가성비 + OCuLink를 통한 eGPU 업그레이드 경로' },
-          { '미니PC': 'GMKtec G3 Plus', '가격(대략)': '$399.99–499.99(정가, 품절)', 'RAM 상한': '32GB', '최적 용도': '저렴한 HA 허브, 보너스로 가벼운 AI' },
-          { '미니PC': 'Beelink EQ14', '가격(대략)': '$385(정가, 예약 주문)', 'RAM 상한': '16GB', '최적 용도': '저렴한 HA, 듀얼 2.5GbE' },
+          { '미니PC': 'GMKtec G3 Plus', '가격(대략)': '$329.99(16/512GB 정가)', 'RAM 상한': '32GB', '최적 용도': '저렴한 HA 허브, 보너스로 가벼운 AI' },
+          { '미니PC': 'Beelink EQ14', '가격(대략)': '$389(정가, 예약 주문)', 'RAM 상한': '16GB', '최적 용도': '저렴한 HA, 듀얼 2.5GbE' },
         ],
         items: [
-          '[Beelink SER8](/ko/smart-home/beelink-ser8-local-ai-review) — 가성비 선택: Ryzen 7 8845HS, A9 Max 가격의 3분의 2도 안 되는 가격으로 7B 모델을 편안하게 실행',
+          '[Beelink SER8](/ko/smart-home/beelink-ser8-local-ai-review): Ryzen 7 8845HS를 탑재한 가성비 선택지로, A9 Max의 약 절반 가격에 7B 모델을 편안하게 구동합니다',
           '[Minisforum UM890 Pro](/ko/smart-home/minisforum-um890-pro-local-ai-review) — 나중에 더 빠른 대형 모델 추론을 원한다면 외장 GPU를 위한 OCuLink 포트를 추가하며, 진입 가격이 훨씬 낮음',
           '[Beelink EQ14](/ko/smart-home/beelink-eq14-local-ai-review) — Home Assistant와 소형 모델을 위한 저렴한 Intel N150 기기',
           '[GMKtec G3 Plus](/ko/smart-home/gmktec-g3-plus-local-ai-review) — 업그레이드 가능한 RAM을 갖춘 또 다른 저렴한 N150 옵션',
@@ -2645,7 +2684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**이 리뷰는 PromptQuorum이 실제 기기를 직접 테스트한 결과가 아닙니다.** GEEKOM 자체가 공개한 사양, 독립적인 리뷰 출처, 그리고 가격 조사를 바탕으로 작성되었으며, 무엇이 확인된 것이고 무엇이 추정치인지 명확히 구분했습니다.',
         items: [
           '**제조사 확인:** CPU 버전, RAM 종류와 상한, 저장장치 인터페이스, 포트, TDP, 크기, 공식 가격 — GEEKOM 자체 제품 페이지에서 직접 가져왔습니다.',
-          '**독립적인 관찰(PromptQuorum이 아닌 제3자 리뷰):** 부하 시 전력 소비, 발열 및 소음 특성, 실제 벤치마크 점수 — 실제 기기를 테스트한 독립 리뷰어와 대조했습니다.',
+          '**독립 관찰(PromptQuorum이 아닌 제3자 리뷰):** 전력 소비, 소음, 모델 속도는 Clubic, Windows Central, TechRadar, Notebookcheck처럼 실물을 다룬 리뷰에서 가져왔습니다.',
           '**PromptQuorum의 평가:** 로컬 AI와 Home Assistant 적합성, SER8 및 UM890 Pro와의 비교, 구매/건너뛰기 추천 — 위의 확인된 사양과 독립적인 결과에 적용한 편집상의 판단이며, 새로운 실물 테스트가 아닙니다.',
         ],
       },
@@ -2653,16 +2692,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: 'GEEKOM A9 Max의 현재 가격은 얼마인가요?', a: 'GEEKOM 공식 스토어는 HX370/32GB/1TB 구성을 정가 $1,299, HX370/32GB/2TB를 $1,399, 더 새로운 HX470/32GB/2TB "2026 에디션"을 $1,599에 판매합니다. 이는 이 리뷰가 처음 언급했던 $1,099–1,299를 크게 웃돕니다 — 구매 전 실시간 가격과 유효한 할인 코드를 확인하세요.' },
+          { q: 'GEEKOM A9 Max의 현재 가격은 얼마인가요?', a: '2026년 12월 13일 GEEKOM 미국 스토어는 HX470/32GB/2TB “2026 Edition”을 $1,599(정가 $2,079)로 표시하고 $200 할인 코드를 안내했습니다. 2026년 10월 25일에 $1,299(1TB), $1,399(2TB)였던 HX370 버전은 제품 페이지에 가격이 없었습니다. 모두 처음 언급한 $1,099–1,299보다 높습니다.' },
           { q: 'GEEKOM A9 Max는 로컬 LLM을 실행할 수 있나요?', a: '네. 32GB RAM으로 Ollama에서 7B–8B 모델을 편안하게 실행하고, 13B–14B 모델을 4비트 양자화로 컨텍스트 여유를 두고 담을 수 있습니다. 이는 검증된 하드웨어에서 나온 추정치이며 고정된 벤치마크가 아닙니다. 속도는 모델, 양자화, 백엔드에 따라 달라지기 때문입니다.' },
           { q: 'RAM에 얼마나 큰 모델이 들어가나요?', a: '32GB에서는 4비트 13B–14B 모델이 현실적입니다. 64GB로 업그레이드하면 30B급 모델이 열리고, 128GB 상한에서는 70B 모델을 4비트로 로드할 수 있습니다 — 다만 iGPU가 시스템 메모리를 공유하고 전용 VRAM이 없기 때문에 매우 큰 모델은 느리게 동작합니다.' },
-          { q: 'NPU가 로컬 LLM을 더 빠르게 만들어주나요?', a: '아닙니다. NPU(HX370은 총 80 TOPS, HX470은 86 TOPS)는 비전 처리와 일부 Windows AI 기능을 가속하지만, Ollama나 llama.cpp 같은 주류 로컬 LLM 런타임은 CPU와 Radeon 890M iGPU에서 모델을 실행합니다. NPU는 Frigate 카메라 인식에는 도움이 되지만 채팅 모델 속도에는 도움이 되지 않는다고 생각하세요.' },
-          { q: 'A9 Max는 Home Assistant와 상시 가동에 적합한가요?', a: '네. Home Assistant, Ollama, Whisper, Frigate를 여유롭게 함께 실행하며, 부하 시 지속되는 54W 소비 전력은 상시 가동 비용을 적당한 수준으로 유지합니다. 듀얼 2.5GbE와 Wi-Fi 7도 유선 홈서버 역할에 적합합니다.' },
+          { q: 'NPU가 로컬 LLM을 더 빠르게 만들어주나요?', a: '일반적인 도구에서는 아닙니다. Ollama와 llama.cpp는 CPU와 Radeon 890M iGPU에서 추론합니다. AMD Lemonade Server는 XDNA 2 NPU에서 일부 모델을 실행할 수 있습니다. Frigate 카메라의 경우 공식 문서상 XDNA 2는 커뮤니티 지원뿐이므로 NPU에 기대지 마십시오.' },
+          { q: 'A9 Max는 Home Assistant와 상시 가동에 적합한가요?', a: '예. Home Assistant, Ollama, Whisper, Frigate를 여유 있게 함께 구동합니다. Clubic의 HX 470 측정 기준 콘센트 소비는 일상 약 40W, 최대 부하 95.2W입니다. 2.5GbE 2개와 Wi-Fi 7은 홈서버 용도에 맞습니다.' },
           { q: 'RAM은 업그레이드 가능한가요?', a: '네. A9 Max는 사용자가 교체 가능한 두 개의 표준 DDR5 SO-DIMM 슬롯을 사용하므로, 32GB로 시작해 나중에 64GB나 128GB로 옮겨갈 수 있습니다. 이는 메모리가 납땜된 미니PC 대비 진정한 장점입니다.' },
-          { q: 'Beelink SER8보다 A9 Max를 살 가치가 있나요?', a: '추가 여유가 필요한 경우에만 그렇습니다. SER8은 A9 Max의 현재 가격의 대략 절반에서 3분의 2 가격으로 Home Assistant와 7B 모델을 실행합니다. 앞으로 몇 년간 128GB RAM 상한, 듀얼 NVMe, Wi-Fi 7, 또는 비전 처리 여유가 필요하다면 A9 Max의 프리미엄은 그만한 가치가 있습니다 — 기본값으로 그런 것은 아닙니다.' },
-          { q: 'A9 Max가 Minisforum UM890 Pro보다 나은가요?', a: '일률적으로 그렇지는 않습니다. A9 Max의 장점은 Radeon 890M 플랫폼, 128GB 메모리 상한, Wi-Fi 7, 듀얼 2.5GbE, 듀얼 USB4입니다. 베어본 $439.90, 32GB 구성 $823.90(공식 스토어에서 현재 품절)인 UM890 Pro가 매우 자주 더 나은 가성비 선택입니다 — 결정하기 전에 둘의 현재 가격을 확인하세요.' },
+          { q: 'Beelink SER8보다 A9 Max를 살 가치가 있나요?', a: '추가 여유가 필요할 때만 그렇습니다. SER8은 A9 Max $1,599의 약 절반으로 Home Assistant와 7B 모델을 구동합니다. 128GB RAM, NVMe 2개, Wi-Fi 7, USB4를 장기간 쓸 계획이면 웃돈이 정당화되지만 기본값은 아닙니다.' },
+          { q: 'A9 Max가 Minisforum UM890 Pro보다 나은가요?', a: '일률적으로 그렇지는 않습니다. A9 Max의 장점은 Radeon 890M 플랫폼, 128GB 메모리 상한, Wi-Fi 7, 듀얼 2.5GbE, 듀얼 USB4입니다. 베어본 $439.90, 32GB 구성 $823.90(공식 스토어에서 2026년 12월 12일 기준 품절)인 UM890 Pro가 매우 자주 더 나은 가성비 선택입니다 — 결정하기 전에 둘의 현재 가격을 확인하세요.' },
           { q: '70B 모델을 실행할 수 있나요?', a: '128GB 구성은 대형 양자화 모델을 실험하기에 충분한 시스템 메모리를 제공하지만, 그렇다고 70B 추론이 빠르다는 의미는 아닙니다. 70B 성능이 주된 요구 사항이라면 일반적으로 대용량 VRAM을 갖춘 전용 GPU 시스템이 더 나은 선택입니다.' },
-          { q: 'GEEKOM A9 Max는 어디서 제조되며, 이것이 가격에 영향을 미치나요?', a: '중국에서 제조됩니다. 2026년 미국의 수입 조치(섹션 301 관세, 800달러 미만 최소 기준 면제 종료)와 EU의 150유로 저가 소포 면제 폐지는 최종 비용에 영향을 줄 수 있으므로, 고정된 숫자에 의존하기보다 현재 소매업체 가격을 확인하세요.' },
+          { q: 'GEEKOM A9 Max는 어디서 제조되며, 이것이 가격에 영향을 미치나요?', a: '중국에서 제조됩니다. 미국 수입 조치(301조 관세, 800달러 미만 소액 면세 종료)와 2026년 7월 1일부터의 EU 소포 3유로 관세가 최종 가격에 영향을 줄 수 있으므로 판매처의 현재 가격을 확인하십시오.' },
+          { q: '로컬 LLM에서 HX 470이 HX 370보다 빠릅니까?', a: 'Ollama에서는 큰 차이를 기대하기 어렵습니다. 둘 다 12코어/24스레드와 Radeon 890M이며, HX 470은 최대 5.2GHz(HX 370은 5.1GHz), 총 86 TOPS(대비 80 TOPS)입니다. [Gizmodo](https://gizmodo.com/geekom-a9-max-2026-review-not-much-max-about-it-2000779985) 리뷰어는 가격을 이유로 HX 470보다 이전 세대 Ryzen AI 300 버전을 권했습니다. PromptQuorum은 둘 다 측정하지 않았습니다.' },
+          { q: 'GEEKOM A9 Max의 소음과 전력 소비는 어느 정도입니까?', a: 'Clubic의 HX 470 리뷰에서는 콘센트 기준 최대 95.2W, 고부하 작업 약 65W, 일상 사용 약 40W였고, 최대 부하에서 팬 소음이 45dB를 넘었습니다. PromptQuorum은 이 제품을 테스트하지 않았습니다.' },
+          { q: 'GEEKOM A9 Max에 OCuLink가 있거나 eGPU를 지원합니까?', a: 'GEEKOM의 포트 목록에는 OCuLink가 없습니다. USB4 포트가 2개 있으며 TechRadar는 외장 GPU 연결 수단으로 언급합니다. OCuLink가 중요하다면 [Minisforum UM890 Pro](/ko/smart-home/minisforum-um890-pro-local-ai-review)에 있습니다. PromptQuorum은 이 제품에서 외장 GPU를 테스트하지 않았습니다.' },
         ],
       },
       relatedReading: {
@@ -2684,9 +2726,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'Review',
       name: 'GEEKOM A9 Max 리뷰(2026): 로컬 AI에 최적인 미니PC인가?',
       reviewBody:
-        'GEEKOM A9 Max는 Ryzen AI 9를 탑재한 프리미엄 미니PC로, Home Assistant와 7B–13B 로컬 LLM을 128GB RAM 상한으로 실행합니다. GEEKOM 공식 스토어 정가는 $1,299–1,599(출시 당시 $1,099–1,299에서 상승)이며, 여유와 미래 대비를 위한 구매로 Beelink SER8의 약 1.6~2배입니다.',
+        'GEEKOM A9 Max는 Home Assistant와 7B–13B 로컬 LLM을 구동하며 RAM을 최대 128GB까지 지원하는 Ryzen AI 9 프리미엄 미니PC입니다. 미국 스토어 HX 470/32GB/2TB 버전이 $1,599(출시 때 안내한 $1,099–1,299보다 높음)로, Beelink SER8의 약 두 배인 여유 중심 제품입니다.',
       datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -2711,20 +2753,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'monthly',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-25',
-    last_full_refresh: '2026-08-25',
+    last_full_refresh: '2026-12-13',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     heroImage: '/images/geekom-a9-max-local-ai-review-overview-hero-pt.webp',
     affiliateDisclosure: true,
     title: 'Análise do GEEKOM A9 Max (2026): o melhor mini PC para IA local?',
     seoTitle: 'GEEKOM A9 Max 2026 — IA local e servidor doméstico',
     intro:
-      'O GEEKOM A9 Max é um mini PC premium construído sobre o AMD Ryzen AI 9 HX 370 ou HX 470 (12 núcleos, Radeon 890M, até 128 GB de DDR5). Para uma casa inteligente com IA local, é a opção com mais folga: roda o Home Assistant, o Frigate e um modelo 7B–13B no Ollama com espaço de sobra. Mas o preço subiu significativamente desde o lançamento — o preço atual da GEEKOM nos EUA fica entre US$1.299 e US$1.599 (preço de lista oficial da GEEKOM, conforme a configuração e cupons), bem acima da faixa original citada nesta análise. Essa diferença muda a recomendação: esta análise verifica as especificações e os preços atuais na loja oficial da GEEKOM, define expectativas honestas sobre a velocidade de LLMs locais, e diz exatamente quem ainda deveria comprá-lo no preço de hoje — e quem deveria escolher um Beelink SER8 em vez disso.',
+      'O GEEKOM A9 Max é um mini PC premium com AMD Ryzen AI 9 HX 370 ou HX 470 (12 núcleos, Radeon 890M, até 128 GB DDR5). Para uma casa inteligente com IA local, é a escolha com folga: roda Home Assistant, Frigate e um modelo 7B–13B no Ollama com sobra. O porém é o preço: em 13 de dezembro de 2026 a loja da GEEKOM nos EUA mostrava US$1.599 (preço normal US$2.079) para a versão HX 470/32 GB/2 TB, bem acima dos US$1.099–1.299 citados originalmente. Esta análise compara especificações e preços com a oferta da GEEKOM e análises independentes, e diz quem deve comprar e quem deve escolher um Beelink SER8.',
     metaDescription:
       'Análise GEEKOM A9 Max 2026: Ryzen AI 9 HX 370/470, Radeon 890M, até 128 GB DDR5, preço por config. Home Assistant + LLM 7B–13B, vale o preço premium?',
     twitterDescription:
-      'GEEKOM A9 Max (2026): Ryzen AI 9 HX 370/HX 470, teto de 128 GB DDR5, Wi-Fi 7, agora US$1.299–1.599. O NPU não acelera LLMs — a RAM e a iGPU sim. Quem deveria realmente comprar.',
+      'GEEKOM A9 Max (2026): Ryzen AI 9 HX 370/HX 470, até 128 GB DDR5, Wi-Fi 7, US$1.599 na loja dos EUA. A NPU não acelera o Ollama; RAM e iGPU contam. Veja quem deve comprar.',
     readTime: '10 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores decidindo se o preço premium do GEEKOM A9 Max vale a pena para um servidor doméstico de IA local',
@@ -2737,20 +2780,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen ai 9 hx 370 mini pc',
     ],
     leadAnswerBlock:
-      "**Sim, mas só se você realmente precisar dessa folga — o GEEKOM A9 Max (Ryzen AI 9 HX 370/HX 470, Radeon 890M, até 128 GB de DDR5) é o mini PC mais capaz desta comparação para IA local, e agora custa US$1.299–1.599 nos EUA (preço de lista oficial da GEEKOM), cerca de 1,6 a 2 vezes o preço de lista oficial de US$799 do Beelink SER8 (24GB/1TB).** Compre-o pelo teto de 128 GB de RAM, o NVMe duplo, o Wi-Fi 7 e a folga para visão computacional. Não compre só porque a ficha técnica diz \"IA\" — se você só precisa de Home Assistant mais um modelo 7B, o SER8 faz o trabalho por bem menos de dois terços do preço.",
+      '**Sim, mas só se você precisa da folga: o GEEKOM A9 Max (Ryzen AI 9 HX 370/HX 470, Radeon 890M, até 128 GB DDR5) tem o maior teto de RAM desta comparação, e em 13 de dezembro de 2026 a loja da GEEKOM nos EUA mostrava US$1.599 para a versão HX 470/32 GB/2 TB, cerca do dobro do preço de lista do Beelink SER8, US$799 (24GB/1TB).** Compre pelos 128 GB, pelos dois slots NVMe, Wi-Fi 7 e USB4. Não só porque a ficha diz "IA": para Home Assistant e um modelo 7B, o SER8 resolve por cerca de metade.',
     quickAnswerTop: {
       pt: {
         question: 'O GEEKOM A9 Max é bom para IA local e Home Assistant?',
         answer:
-          'Sim, mas é uma escolha premium cujo preço subiu desde o lançamento. O Ryzen AI 9 HX 370 (12 núcleos/24 threads), a iGPU Radeon 890M e até 128 GB de DDR5 rodam o Home Assistant, o Ollama, o Whisper e o Frigate em uma única máquina com grande folga — um modelo 7B–8B roda confortavelmente e um 13B–14B (4 bits) cabe com espaço para contexto. Seu NPU (80 TOPS no total no HX 370, 86 TOPS no HX 470) ajuda em tarefas de visão como o Frigate, mas não acelera LLMs locais. A GEEKOM cobra atualmente US$1.299–1.599 nos EUA (preço de lista oficial da GEEKOM, volátil) — cerca de 1,6 a 2 vezes o preço de lista oficial de US$799 do Beelink SER8 (24GB/1TB) — portanto é uma compra pela folga e pela longevidade, não pelo custo-benefício.',
+          'Sim, mas é uma escolha premium. O Ryzen AI 9 HX 370 ou HX 470 (12 núcleos/24 threads), a iGPU Radeon 890M e até 128 GB de DDR5 rodam Home Assistant, Ollama, Whisper e Frigate em uma só máquina com folga; um 7B–8B roda confortável e um 13B–14B (4 bits) cabe com espaço para contexto. A NPU não acelera Ollama nem llama.cpp. A loja dos EUA mostrava US$1.599 para HX 470/32 GB/2 TB em 13 de dezembro de 2026, cerca do dobro dos US$799 do SER8 (24GB/1TB): você paga pela folga, não pelo custo-benefício.',
         bullets: [
           'CPU: Ryzen AI 9 HX 370 ou HX 470 — 12 núcleos/24 threads, Radeon 890M (16 CU, RDNA 3.5)',
           'RAM: 32 GB DDR5 padrão, dois slots SO-DIMM, até 128 GB (substituível pelo usuário)',
           'LLM local (estimado a partir das especificações): 7B–8B confortável, 13B–14B em 4 bits cabe; 64–128 GB abre 30B–70B (lento, limitado por largura de banda)',
-          'NPU (80–86 TOPS no total) ajuda na visão do Frigate, não na velocidade de LLM; a iGPU e a largura de banda de RAM definem a latência do LLM',
-          'Preço: a GEEKOM lista de US$1.299 a US$1.599 nos EUA conforme a configuração (preço de lista oficial da GEEKOM) — um Beelink SER8 cobre a maioria das necessidades a partir de US$799 (24GB/1TB, preço de lista da loja oficial)',
+          'A NPU não acelera o Ollama; banda da RAM e iGPU definem a velocidade do LLM',
+          'Preço: US$1.599 em HX470/32GB/2TB na loja dos EUA (13 de dezembro de 2026); Beelink SER8: US$799 (24GB/1TB)',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2772,8 +2815,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Perguntas frequentes', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'O GEEKOM A9 Max é um mini PC premium com Ryzen AI 9, agora custando US$1.299–1.599 nos EUA, que roda o Home Assistant mais um LLM local 7B–13B com um teto de 128 GB de RAM que um Beelink SER8 não alcança.' },
-      { type: 'plain-terms', content: 'Um mini PC é um computador pequeno e silencioso que você pode deixar ligado o dia todo. O A9 Max é um modelo topo de linha: processador rápido, gráficos integrados fortes e espaço para bastante memória. Esse teto de memória é o motivo pelo qual ele consegue rodar modelos de IA maiores do que máquinas mais baratas — mas agora custa consideravelmente mais do que no lançamento, e seu chip de IA dedicado (o NPU) ajuda na detecção de câmeras, não no modelo de chat.' },
+      { type: 'one-sentence', content: 'O GEEKOM A9 Max é um mini PC premium com Ryzen AI 9, por US$1.599 na loja dos EUA em HX 470/32 GB/2 TB, que roda Home Assistant e um LLM local 7B–13B com teto de 128 GB de RAM que o Beelink SER8 não alcança.' },
+      { type: 'plain-terms', content: 'Um mini PC é um computador pequeno que pode ficar ligado o dia todo. O A9 Max é topo de linha: processador rápido, boa parte gráfica integrada e espaço para muita memória, por isso aguenta modelos de IA maiores. Custa bem mais que no lançamento, e o chip de IA (NPU) não acelera o modelo de conversa em ferramentas comuns como o Ollama.' },
     ],
     sections: {
       disclosure: {
@@ -2789,9 +2832,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'O A9 Max roda o Home Assistant, o Frigate, o Whisper e um LLM local 7B–13B em uma única máquina com folga real',
           'Ryzen AI 9 HX 370/HX 470: 12 núcleos/24 threads, iGPU Radeon 890M, até 128 GB de DDR5 (dois SO-DIMMs substituíveis pelo usuário)',
-          'O preço subiu bastante desde o lançamento — a GEEKOM cobra agora US$1.299–1.599 nos EUA (preço de lista oficial da GEEKOM), não a faixa original citada nesta análise',
-          'A velocidade de LLM local vem da iGPU e da largura de banda de RAM — o NPU de 80–86 TOPS acelera a visão computacional, não os modelos de chat',
-          'No preço atual, custa cerca de 1,6 a 2 vezes um [Beelink SER8](/pt/smart-home/beelink-ser8-local-ai-review) (US$799 por 24GB/1TB, preço de lista da loja oficial) — compre-o pelo teto de 128 GB, o NVMe duplo e o Wi-Fi 7, não para economizar',
+          'A loja dos EUA mostrava US$1.599 (normal US$2.079) em HX 470/32 GB/2 TB em 13 de dezembro de 2026, mais que os US$1.099–1.299 citados antes',
+          'A velocidade do LLM vem da iGPU e da banda da RAM; a NPU não acelera Ollama nem llama.cpp',
+          'Por US$1.599 custa cerca do dobro de um [Beelink SER8](/pt/smart-home/beelink-ser8-local-ai-review) (US$799 em 24GB/1TB); compre pelos 128 GB, dois NVMe e Wi-Fi 7, não para economizar',
           'Fabricado na China — considere as medidas de importação de 2026 dos EUA/UE no custo final (veja o contexto sobre tarifas)',
         ],
       },
@@ -2801,7 +2844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Compre o GEEKOM A9 Max se você quer um único mini PC que rode uma casa inteligente com IA local com anos de folga pela frente, e estiver disposto a pagar o prêmio atual sobre um Beelink SER8 por essa folga.** Seu Ryzen AI 9 de 12 núcleos, a iGPU Radeon 890M e o teto de 128 GB de RAM o tornam a máquina mais duradoura desta comparação. Se seu objetivo é a máquina capaz mais barata, pare por aqui e leia a análise do SER8 — o A9 Max é exagerado para um hub mais um único modelo 7B.\n\n**Não compre o A9 Max só porque diz \"IA\".** Se você só quer Home Assistant e alguns dispositivos Zigbee, é exagerado. Se você quer Home Assistant + IA local + Frigate + armazenamento + automação em uma única máquina, fica muito mais fácil de justificar — mas apenas a um preço que você realmente conferiu, não ao número que esta página tinha no lançamento.',
         affiliateLinks: [
-          { label: 'Ver preço atual do GEEKOM A9 Max', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: 'US$1.299–1.599' },
+          { label: 'Ver preço atual do GEEKOM A9 Max', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: 'US$1.599' },
         ],
       },
       whoShouldBuy: {
@@ -2825,7 +2868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: 'Especificações',
         content:
-          '**Todas as especificações abaixo foram verificadas diretamente na página oficial atual da GEEKOM em agosto de 2026.** A GEEKOM vende duas variantes de CPU sob o nome A9 Max: o HX 370 (80 TOPS de desempenho total de IA) e a "2026 Edition" mais nova e cara com o HX 470 (86 TOPS no total, 55 TOPS do NPU) — confirme qual você está comprando, já que o preço e os TOPS diferem.',
+          '**As especificações abaixo vêm da página da GEEKOM, conferidas com análises independentes.** A GEEKOM vende dois processadores com o nome A9 Max: o HX 370 (80 TOPS de desempenho total de IA) e a "2026 Edition" com HX 470 (86 TOPS no total, 55 TOPS na NPU). Confirme qual você está comprando, pois preço e TOPS mudam.',
         columns: ['Especificação', 'GEEKOM A9 Max'],
         rows: [
           { Especificação: 'CPU', 'GEEKOM A9 Max': 'AMD Ryzen AI 9 HX 370 ou HX 470 (Zen 5, 4 nm)' },
@@ -2834,13 +2877,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Especificação: 'NPU', 'GEEKOM A9 Max': 'XDNA 2 — 80 TOPS no total (HX 370) ou 86 TOPS no total / 55 TOPS de NPU (HX 470)' },
           { Especificação: 'RAM', 'GEEKOM A9 Max': '32 GB DDR5 SO-DIMM padrão; 2 slots; até 128 GB (substituível pelo usuário, canal duplo)' },
           { Especificação: 'Armazenamento', 'GEEKOM A9 Max': 'M.2 2280 NVMe Gen4 (até 4 TB) + M.2 2230 NVMe Gen4 (até 4 TB); 1–2 TB de fábrica' },
-          { Especificação: 'Portas', 'GEEKOM A9 Max': '2× USB4 (40 Gbps, DP-Alt, PD), 5× USB-A 3.2 Gen2 (10 Gbps), 2× HDMI 2.1 (4K@120Hz), leitor SD 4.0, 3,5 mm' },
+          { Especificação: 'Portas', 'GEEKOM A9 Max': '2× USB4 (40 Gbps, DP-Alt, PD), 5× USB-A 3.2 Gen2, 1× USB 2.0, 2× HDMI 2.1 (4K@120Hz), leitor SD 4.0, 3,5 mm' },
           { Especificação: 'Rede', 'GEEKOM A9 Max': '2× 2,5GbE, Wi-Fi 7 (antenas espaciais 3D), Bluetooth 5.4' },
           { Especificação: 'Telas', 'GEEKOM A9 Max': 'Até quatro telas 4K, ou uma única tela 8K' },
           { Especificação: 'TDP', 'GEEKOM A9 Max': '54 W' },
           { Especificação: 'Dimensões', 'GEEKOM A9 Max': '135 × 132 × 46 mm' },
           { Especificação: 'SO', 'GEEKOM A9 Max': 'Windows 11 Pro 24H2 (instalação de Linux/Proxmox suportada)' },
-          { Especificação: 'Preço (32GB/2TB, HX370)', 'GEEKOM A9 Max': 'a partir de US$1.399 nos EUA (preço de lista oficial da GEEKOM — volátil, verifique o preço atual)' },
+          { Especificação: 'Preço (32GB/1TB, HX370)', 'GEEKOM A9 Max': 'US$1.299 em 25 de outubro de 2026 (já não aparecia na página em 13 de dezembro de 2026)' },
         ],
         items: [
           'Sem GPU dedicada: toda a inferência de IA roda na CPU e na iGPU Radeon 890M, que compartilham a RAM do sistema.',
@@ -2864,11 +2907,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tamanho do modelo': '70B+', 'Adequação no A9 Max': 'Carrega com 128GB, lentamente', Veredito: 'Não é a máquina para comprar especificamente para essa carga de trabalho' },
         ],
         items: [
-          'Ollama, LM Studio e llama.cpp rodam bem; a Radeon 890M é usada através dos backends Vulkan ou ROCm.',
-          'O NPU acelera cargas de trabalho de visão como a detecção de objetos do Frigate — não acelera LLMs locais, que os runtimes colocam na CPU/iGPU. Não compre esperando que o número de TOPS anunciado se traduza em respostas de chat mais rápidas.',
+          'Ollama, LM Studio e llama.cpp rodam neste hardware; a Radeon 890M pode ser usada via Vulkan, ou via ROCm, que pode exigir configuração extra numa GPU integrada.',
+          'A NPU não acelera Ollama nem llama.cpp; o [servidor Lemonade](https://github.com/lemonade-sdk/lemonade) da AMD consegue rodar alguns modelos em NPUs XDNA 2. Para câmeras, a [documentação do Frigate](https://docs.frigate.video/configuration/object_detectors/) traz o AMD XDNA 2 apenas com suporte da comunidade, por ora validado no Ryzen AI Max 300: planeje um acelerador compatível, como o Coral.',
           'Home Assistant mais Ollama mais Whisper mais Frigate cabem juntos em 32 GB; adicione RAM se quiser um modelo maior junto com a gravação de câmeras.',
-          '54 W sustentados sob carga mantêm o custo de operação contínua moderado; veja [Conectar o Ollama ao Home Assistant](/pt/smart-home/home-assistant-ollama-integration) para integrar o modelo.',
+          'A APU está configurada em 54 W; a [Clubic mediu](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html) até 95,2 W na tomada para a máquina HX 470 inteira e cerca de 40 W no uso comum. Veja [Ollama no Home Assistant](/pt/smart-home/home-assistant-ollama-integration) para ligar o modelo.',
           'Para profundidade de VRAM e quantização entre diferentes máquinas, veja o [guia de hardware para LLM local](/pt/local-llms/local-llm-hardware-guide), que cobre vários clusters.',
+          'Um número independente: o [Windows Central](https://www.windowscentral.com/hardware/desktops/geekom-a9-max-review) relata cerca de 25 tokens por segundo no gpt-oss:20b com a versão HX 370 (LM Studio, Radeon 890M, contexto de 4k, 16 GB para a iGPU). A PromptQuorum não testou este aparelho.',
+          'Confira a memória antes de comprar: a [Notebookcheck](https://www.notebookcheck.net/Geekom-A9-Max-focuses-on-upgradeability-but-is-it-really-worth-it.1308532.0.html) analisou uma unidade com um único módulo de 32 GB, o que limita a banda e a iGPU; a da Clubic tinha dois módulos de 16 GB.',
         ],
         affiliateLinks: [
           { label: 'Ver preço atual do GEEKOM A9 Max', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC' },
@@ -2889,21 +2934,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-config',
         title: 'Qual configuração você deveria comprar?',
         content:
-          '**A GEEKOM vende atualmente o A9 Max como HX370/32GB/1TB, HX370/32GB/2TB e HX470/32GB/2TB, com 64GB e 128GB acessíveis pelos slots SO-DIMM substituíveis pelo usuário.** Os preços abaixo refletem o preço de lista oficial da loja da GEEKOM — sempre verifique o preço ao vivo e qualquer cupom de desconto ativo antes de comprar.',
+          '**A GEEKOM já vendeu o A9 Max como HX370/32GB/1TB, HX370/32GB/2TB e HX470/32GB/2TB; 64 GB e 128 GB são possíveis pelos dois slots SO-DIMM.** Em 13 de dezembro de 2026 a página dos EUA só mostrava preço para a versão HX 470; os valores HX 370 são preços de lista de 25 de outubro de 2026. Confira o preço antes de comprar.',
         columns: ['Configuração', 'Preço de lista oficial', 'Melhor para'],
         rows: [
-          { Configuração: 'HX370 / 32GB / 1TB', 'Preço de lista oficial': 'US$1.299', 'Melhor para': 'Home Assistant, escritório, desenvolvimento, modelos locais pequenos — compre se o preço é a prioridade' },
-          { Configuração: 'HX370 / 32GB / 2TB', 'Preço de lista oficial': 'US$1.399', 'Melhor para': 'Melhor ponto de partida geral — RAM e armazenamento suficientes para vários modelos locais' },
-          { Configuração: 'HX470 / 32GB / 2TB ("2026 Edition")', 'Preço de lista oficial': 'US$1.599', 'Melhor para': 'Só se os TOPS extras do NPU ou a CPU nova importarem para você — não acelera LLMs locais' },
+          { Configuração: 'HX370 / 32GB / 1TB', 'Preço de lista oficial': 'US$1.299 (25 de outubro de 2026)', 'Melhor para': 'Home Assistant, escritório, desenvolvimento, modelos locais pequenos — compre se o preço é a prioridade' },
+          { Configuração: 'HX370 / 32GB / 2TB', 'Preço de lista oficial': 'US$1.399 (25 de outubro de 2026)', 'Melhor para': 'Entrada mais barata com RAM e espaço suficientes, se ainda à venda' },
+          { Configuração: 'HX470 / 32GB / 2TB ("2026 Edition")', 'Preço de lista oficial': 'US$1.599 (normal US$2.079)', 'Melhor para': 'A versão com preço hoje; o ganho de NPU não acelera o Ollama' },
           { Configuração: '64GB (atualizado por conta própria)', 'Preço de lista oficial': 'Preço base + custo do kit SO-DIMM', 'Melhor para': 'IA local séria — nossa configuração preferida se disponível com um prêmio razoável' },
           { Configuração: '128GB (atualizado por conta própria)', 'Preço de lista oficial': 'Preço base + custo do kit SO-DIMM', 'Melhor para': 'Só com uma carga de trabalho específica que precise disso — modelos grandes, múltiplos serviços, RAG pesado' },
         ],
         items: [
-          'A GEEKOM frequentemente tem cupons de desconto (por exemplo, 10–15% off) — verifique uma promoção ativa antes de pagar o preço de tabela.',
+          'Em 13 de dezembro de 2026 a GEEKOM anunciava um cupom de US$200 para a versão HX 470; veja se há promoção ativa antes de pagar.',
           'Não compre 128 GB só porque a ficha técnica suporta — calcule o custo da atualização de RAM e combine com uma carga de trabalho real primeiro.',
         ],
         affiliateLinks: [
-          { label: 'Ver preço do HX370/32GB/2TB', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX370/32GB/2TB', productCategory: 'Mini PC', priceRange: 'US$1.399' },
+          { label: 'Ver preço do HX470/32GB/2TB', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX470/32GB/2TB', productCategory: 'Mini PC', priceRange: 'US$1.599' },
         ],
       },
       vsSer8: {
@@ -2917,7 +2962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Fator: 'Armazenamento', 'A9 Max': '2× NVMe (2280+2230)', 'Beelink SER8': '2× NVMe (1× SATA)' },
           { Fator: 'Rede', 'A9 Max': '2× 2,5GbE, Wi-Fi 7', 'Beelink SER8': '1× 2,5GbE, Wi-Fi 6' },
           { Fator: 'USB4', 'A9 Max': '2 portas', 'Beelink SER8': 'Nenhuma' },
-          { Fator: 'Preço (lista oficial)', 'A9 Max': 'US$1.299–1.599', 'Beelink SER8': 'US$799 (24GB/1TB) / 32GB: ver listagem' },
+          { Fator: 'Preço (lista oficial)', 'A9 Max': 'US$1.599 (HX470/32GB/2TB)', 'Beelink SER8': 'US$799 (24GB/1TB) / 32GB: ver listagem' },
           { Fator: 'Melhor para', 'A9 Max': 'Folga máxima, anos de fôlego', 'Beelink SER8': 'Melhor custo-benefício para HA + modelo 7B' },
         ],
         items: [
@@ -2934,7 +2979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'A9 Max vs Minisforum UM890 Pro',
         content: '**Outra comparação que vale a pena fazer antes de comprar.**',
         items: [
-          '**Compre o UM890 Pro** pelo custo-benefício e pela capacidade de IA local, com uma porta OCuLink que mantém aberto um caminho de atualização para uma GPU dedicada — a loja oficial lista US$439,90 sem RAM/SSD e US$823,90 com 32 GB/1TB (atualmente esgotado), bem abaixo do A9 Max. No Brasil, considerando impostos de importação, uma configuração equivalente parte de aproximadamente R$ 3.900.',
+          '**Compre o UM890 Pro** pelo custo-benefício e pela capacidade de IA local, com uma porta OCuLink que mantém aberto um caminho de atualização para uma GPU dedicada — a loja oficial lista US$439,90 sem RAM/SSD e US$823,90 com 32 GB/1TB (esgotado em 12 de dezembro de 2026), bem abaixo do A9 Max. No Brasil, considerando impostos de importação, uma configuração equivalente parte de aproximadamente R$ 3.900.',
           '**Compre o A9 Max** pela folga máxima e conectividade em um sistema compacto — seus maiores diferenciais são a Radeon 890M, até 128 GB, Wi-Fi 7, 2,5GbE duplo e USB4 duplo em uma plataforma compacta genuinamente premium.',
           'Se o UM890 Pro for substancialmente mais barato no momento da compra — o que geralmente é o caso —, o argumento do custo-benefício favorece a Minisforum. Não escondemos isso nesta página; isso, na verdade, torna a eventual recomendação do A9 Max mais confiável quando ainda assim apontamos para ele.',
         ],
@@ -2950,12 +2995,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Preço atual (EUA)': '~US$600–700', 'Nossa opinião': 'Fácil de recomendar — mas a GEEKOM não pratica esse preço; essa faixa é do SER8/UM890 Pro' },
           { 'Preço atual (EUA)': '~US$800–1.000', 'Nossa opinião': 'Recomendação forte para IA local séria, se você encontrar nesse preço' },
-          { 'Preço atual (EUA)': '~US$1.100–1.300', 'Nossa opinião': 'Só se precisar da folga de RAM/conectividade — preço de entrada atual da GEEKOM' },
-          { 'Preço atual (EUA)': '~US$1.500+', 'Nossa opinião': 'Compare com muito cuidado com sistemas desktop com GPU dedicada antes de comprar' },
+          { 'Preço atual (EUA)': '~US$1.300–1.600', 'Nossa opinião': 'Só se você precisa da folga de RAM e conexões; o nível atual da GEEKOM' },
+          { 'Preço atual (EUA)': '~US$1.700+', 'Nossa opinião': 'Compare com muito cuidado com sistemas desktop com GPU dedicada antes de comprar' },
         ],
         items: [
-          '**Regra de preço que aplicaríamos nós mesmos:** se o A9 Max custar apenas cerca de US$100–200 a mais que a alternativa mais próxima no momento da compra, a folga extra geralmente vale a pena. Se o prêmio chegar a várias centenas de dólares — que é a situação atual com o preço da GEEKOM de US$1.299–1.599 contra os US$799 do SER8 —, compare seriamente o SER8 e o UM890 Pro antes de comprar.',
-          'O preço da GEEKOM subiu materialmente desde que esta análise foi publicada pela primeira vez — trate qualquer valor em dólar nesta página como uma foto do preço de lista oficial da GEEKOM, não uma promessa. No Brasil, impostos de importação e câmbio fazem o preço final variar ainda mais.',
+          '**Regra de preço que aplicaríamos:** se o A9 Max custar só ~US$100–200 a mais que a alternativa mais próxima, a folga costuma compensar. Se a diferença for de centenas de dólares, como US$1.599 contra US$799 do SER8 (com menos RAM e armazenamento nessa versão), compare a sério com o SER8 e o UM890 Pro.',
+          'Os preços da GEEKOM subiram desde a primeira publicação; trate qualquer valor como um retrato do preço da loja oficial, não como promessa.',
         ],
       },
       prosCons: {
@@ -2968,12 +3013,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ryzen AI 9 de 12 núcleos com Radeon 890M — iGPU forte para um mini PC',
           'RAM SO-DIMM substituível pelo usuário e dois slots M.2 — você pode atualizar depois',
           'Wi-Fi 7, 2,5GbE duplo, duas portas USB4 — bem conectado para um servidor doméstico',
-          'Roda a 54 W moderados para uma máquina sempre ligada',
+          'APU configurada em 54 W num gabinete compacto',
           '**Contras**',
-          'Caro — US$1.299–1.599 (preço de lista oficial da GEEKOM), bem acima do valor original citado nesta análise',
-          'O NPU não acelera LLMs locais — um equívoco comum que esta página existe em parte para corrigir',
+          'Caro: US$1.599 na versão HX 470, bem acima dos US$1.099–1.299 originais',
+          'A NPU não acelera Ollama nem llama.cpp, um engano comum',
           'O design de iGPU + memória compartilhada é limitado por largura de banda para modelos muito grandes',
-          'Resfriamento ativo — não é silencioso sob carga sustentada, apesar do discurso de marketing',
+          'Refrigeração ativa: não é silencioso sob carga alta (a [Clubic](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html) mediu mais de 45 dB)',
           'Exagerado se você só roda Home Assistant mais um modelo 7B',
         ],
       },
@@ -2983,9 +3028,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**O A9 Max é fabricado na China, então seu preço final reflete as medidas comerciais de 2026 — um motivo para tratar qualquer preço nesta página como um alvo em movimento.** Os fatos abaixo são contexto para o comprador, não opinião editorial.',
         items: [
-          'EUA: as tarifas da Seção 301 sobre eletrônicos chineses continuam em vigor em 2026; as tarifas separadas "IEEPA" de 2025 foram derrubadas pela Suprema Corte em fevereiro de 2026 e substituídas por uma tarifa temporária e limitada da Seção 122. A isenção de minimis livre de impostos abaixo de US$800 para importações diretas também terminou.',
-          'UE (afeta DE/FR): não há uma tarifa ampla da UE sobre mini PCs prontos, mas a partir de julho de 2026 o limite de isenção de €150 para pacotes de baixo valor vindos diretamente da China foi removido, com uma pequena taxa de manuseio por pacote adicionada.',
-          'Brasil: impostos de importação e a variação cambial fazem o preço final oscilar bastante — compare o preço na loja oficial da GEEKOM, na Amazon.com.br e em varejistas locais antes de comprar, e confirme se o preço já inclui tributos ou se há custos adicionais na alfândega.',
+          'EUA: as tarifas da Seção 301 sobre muitos produtos chineses continuam; a Suprema Corte derrubou as tarifas "IEEPA" de 2025 em fevereiro de 2026, a sobretaxa temporária da Seção 122 expirou em 24 de julho de 2026 quando novas tarifas da Seção 301 entraram em vigor, e a isenção "de minimis" abaixo de US$800 acabou.',
+          'UE: desde 1º de julho de 2026 vale um imposto de importação temporário de €3 por categoria de item em encomendas de até €150 vindas de fora da UE; uma taxa de manuseio europeia estava prevista a partir de 1º de novembro de 2026.',
+          'Na prática: confira o preço do varejista antes de comprar; os valores desta análise são indicativos.',
           'Efeito líquido: verifique o preço atual no varejista antes de comprar — os números desta análise são indicativos e baseados no preço de lista oficial da GEEKOM.',
         ],
       },
@@ -2993,14 +3038,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'where-to-buy',
         title: 'Onde comprar e preço atual',
         content:
-          '**Os preços mudam semana a semana, então verifique o preço ao vivo em vez de confiar em um número fixo.** A própria loja oficial da GEEKOM lista, como preço de lista, a configuração HX370/32GB/1TB a US$1.299, a HX370/32GB/2TB a US$1.399, e a mais nova HX470/32GB/2TB "2026 Edition" a US$1.599 — a GEEKOM também costuma rodar cupons de desconto em sua própria loja.',
+          '**Os preços mudam com frequência: confira o preço atual.** Em 13 de dezembro de 2026 a loja da GEEKOM nos EUA mostrava a "2026 Edition" HX 470/32 GB/2 TB por US$1.599 (normal US$2.079) com um cupom de US$200 anunciado. O [TechRadar](https://www.techradar.com/computing/geekom-a9-max-mini-pc-2026-review) indicava uma versão base HX 370 a partir de US$1.399 na loja dos EUA.',
         items: [
           'Confirme o SKU exato (HX 370 vs HX 470, capacidade de RAM e armazenamento) antes de pedir — o preço e as especificações diferem, e a GEEKOM já vendeu várias gerações sob o nome "A9 Max".',
           'Verifique um cupom de desconto ativo no checkout — a GEEKOM já rodou promoções de 10–15% de desconto em sua própria loja.',
           'No Brasil, compare o preço na loja oficial, na Amazon.com.br e em varejistas locais, já que impostos de importação e câmbio afetam bastante o preço final.',
         ],
         affiliateLinks: [
-          { label: 'Ver preço atual — loja oficial GEEKOM', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: 'US$1.299–1.599' },
+          { label: 'Ver preço atual — loja oficial GEEKOM', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: 'US$1.599' },
         ],
       },
       alternatives: {
@@ -3011,14 +3056,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'Comparação de especificações GEEKOM A9 Max vs Beelink SER8: Ryzen AI 9 HX 370 (12n/24t) com teto de 128 GB de RAM e adequação a modelos 7B–70B contra Ryzen 7 8845HS (8n/16t) com teto de ~64–96 GB e adequação confortável a 7B–14B.',
         columns: ['Mini PC', 'Preço (aprox.)', 'Teto de RAM', 'Melhor para'],
         rows: [
-          { 'Mini PC': 'GEEKOM A9 Max', 'Preço (aprox.)': 'US$1.299–1.599', 'Teto de RAM': '128 GB', 'Melhor para': 'Folga máxima + conectividade' },
+          { 'Mini PC': 'GEEKOM A9 Max', 'Preço (aprox.)': 'US$1.599 (HX470/2TB)', 'Teto de RAM': '128 GB', 'Melhor para': 'Folga máxima + conectividade' },
           { 'Mini PC': 'Beelink SER8', 'Preço (aprox.)': 'US$799 (24GB/1TB)', 'Teto de RAM': '~64–96 GB', 'Melhor para': 'Melhor custo-benefício para HA + modelo 7B' },
           { 'Mini PC': 'Minisforum UM890 Pro', 'Preço (aprox.)': 'US$439,90–823,90', 'Teto de RAM': '~96 GB', 'Melhor para': 'Custo-benefício + caminho de upgrade eGPU via OCuLink' },
-          { 'Mini PC': 'GMKtec G3 Plus', 'Preço (aprox.)': 'US$399,99–499,99 (tabela, esgotado)', 'Teto de RAM': '32 GB', 'Melhor para': 'Hub HA econômico, IA leve como bônus' },
-          { 'Mini PC': 'Beelink EQ14', 'Preço (aprox.)': 'US$385 (tabela, pré-venda)', 'Teto de RAM': '16 GB', 'Melhor para': 'HA econômico, 2,5GbE duplo' },
+          { 'Mini PC': 'GMKtec G3 Plus', 'Preço (aprox.)': 'US$329,99 (16/512 GB, lista)', 'Teto de RAM': '32 GB', 'Melhor para': 'Hub HA econômico, IA leve como bônus' },
+          { 'Mini PC': 'Beelink EQ14', 'Preço (aprox.)': 'US$389 (lista, pré-venda)', 'Teto de RAM': '16 GB', 'Melhor para': 'HA econômico, 2,5GbE duplo' },
         ],
         items: [
-          '[Beelink SER8](/pt/smart-home/beelink-ser8-local-ai-review) — a escolha de custo-benefício: Ryzen 7 8845HS, roda confortavelmente um modelo 7B por bem menos de dois terços do preço do A9 Max',
+          '[Beelink SER8](/pt/smart-home/beelink-ser8-local-ai-review): a escolha de custo-benefício com Ryzen 7 8845HS, roda um 7B com conforto por cerca de metade do preço do A9 Max',
           '[Minisforum UM890 Pro](/pt/smart-home/minisforum-um890-pro-local-ai-review) — adiciona uma porta OCuLink para uma GPU externa se você quiser inferência mais rápida de modelos grandes depois, a um preço de entrada muito mais baixo',
           '[Beelink EQ14](/pt/smart-home/beelink-eq14-local-ai-review) — máquina econômica com Intel N150 para Home Assistant mais um modelo pequeno',
           '[GMKtec G3 Plus](/pt/smart-home/gmktec-g3-plus-local-ai-review) — outra opção econômica com N150 e RAM atualizável',
@@ -3032,7 +3077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Esta análise não passou por um teste prático em um aparelho físico pela PromptQuorum.** Ela é construída a partir das especificações publicadas pela própria GEEKOM, de análises independentes de terceiros e de pesquisa de preços, claramente separadas para que você saiba o que é confirmado e o que é estimado.',
         items: [
           '**Confirmado pelo fabricante:** variantes de CPU, tipo e teto de RAM, interfaces de armazenamento, portas, TDP, dimensões, preço oficial — obtidos diretamente da página de produto da GEEKOM.',
-          '**Observações independentes (análises de terceiros, não da PromptQuorum):** consumo de energia sob carga, comportamento térmico e sonoro, e resultados reais de benchmark — cruzados com revisores independentes que testaram fisicamente unidades.',
+          '**Observações independentes (análises de terceiros, não da PromptQuorum):** consumo, ruído e velocidade dos modelos, de avaliadores que tiveram o aparelho, como Clubic, Windows Central, TechRadar e Notebookcheck.',
           '**Avaliação da PromptQuorum:** adequação para IA local e Home Assistant, a comparação com o SER8 e o UM890 Pro, e as recomendações de compra/não compra — julgamento editorial aplicado às especificações confirmadas e aos achados independentes acima, não um novo teste físico.',
         ],
       },
@@ -3040,16 +3085,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Perguntas frequentes',
         faqs: [
-          { q: 'Qual é o preço atual do GEEKOM A9 Max?', a: 'A própria loja da GEEKOM lista a configuração HX370/32GB/1TB a US$1.299, a HX370/32GB/2TB a US$1.399, e a mais nova HX470/32GB/2TB "2026 Edition" a US$1.599 (preço de lista oficial). Isso é materialmente mais alto que o valor original citado nesta análise — verifique o preço ao vivo e qualquer cupom de desconto ativo antes de comprar. No Brasil, verifique o preço em lojas locais, já que impostos e câmbio afetam bastante o valor final.' },
+          { q: 'Qual é o preço atual do GEEKOM A9 Max?', a: 'Em 13 de dezembro de 2026 a loja da GEEKOM nos EUA mostrava US$1.599 (normal US$2.079) para a "2026 Edition" HX470/32GB/2TB, com um cupom de US$200 anunciado. As versões HX370, a US$1.299 (1TB) e US$1.399 (2TB) em 25 de outubro de 2026, já não tinham preço na página. Todas passam dos US$1.099–1.299 citados originalmente.' },
           { q: 'O GEEKOM A9 Max consegue rodar LLMs locais?', a: 'Sim. Com 32 GB de RAM, ele roda confortavelmente um modelo 7B–8B no Ollama e cabe um modelo 13B–14B em quantização de 4 bits com espaço para contexto. Isso é estimado a partir do hardware verificado, não um benchmark fixo, porque a velocidade depende do modelo, da quantização e do backend.' },
           { q: 'Que tamanho de modelo cabe na sua RAM?', a: 'Com 32 GB, um modelo 13B–14B em 4 bits é realista. Atualizar para 64 GB abre modelos de classe 30B, e o teto de 128 GB permite carregar um modelo 70B em 4 bits — embora modelos muito grandes rodem lentamente porque a iGPU compartilha a memória do sistema e não tem VRAM dedicada.' },
-          { q: 'O NPU torna os LLMs locais mais rápidos?', a: 'Não. O NPU (80 TOPS no total no HX370, 86 TOPS no HX470) acelera visão computacional e alguns recursos de IA do Windows, mas runtimes de LLM local populares como o Ollama e o llama.cpp rodam o modelo na CPU e na iGPU Radeon 890M. Trate o NPU como uma vantagem para a detecção de câmeras do Frigate, não para a velocidade do modelo de chat.' },
-          { q: 'O A9 Max é bom para Home Assistant e uso contínuo?', a: 'Sim. Ele roda o Home Assistant, o Ollama, o Whisper e o Frigate juntos com folga, e seu consumo sustentado de 54 W mantém o custo de operação contínua moderado. Seu 2,5GbE duplo e Wi-Fi 7 também servem bem a um papel de servidor doméstico cabeado.' },
+          { q: 'O NPU torna os LLMs locais mais rápidos?', a: 'Não nas ferramentas comuns. Ollama e llama.cpp calculam na CPU e na iGPU Radeon 890M. O servidor Lemonade da AMD roda alguns modelos em NPUs XDNA 2. Para câmeras no Frigate, a documentação oficial traz o XDNA 2 só com suporte da comunidade, então não conte com a NPU.' },
+          { q: 'O A9 Max é bom para Home Assistant e uso contínuo?', a: 'Sim. Home Assistant, Ollama, Whisper e Frigate rodam juntos com folga. Conte com cerca de 40 W na tomada no uso comum e até 95,2 W na carga máxima, como a Clubic mediu na versão HX 470. As duas portas 2,5GbE e o Wi-Fi 7 combinam com um servidor doméstico.' },
           { q: 'A RAM é atualizável?', a: 'Sim. O A9 Max usa dois slots SO-DIMM DDR5 padrão substituíveis pelo usuário, então você pode começar com 32 GB e migrar para 64 GB ou 128 GB depois. Essa é uma vantagem real sobre mini PCs com memória soldada.' },
-          { q: 'Vale a pena o A9 Max em vez de um Beelink SER8?', a: 'Só se você quiser a folga extra. O SER8 roda o Home Assistant mais um modelo 7B por cerca de metade a dois terços do preço atual do A9 Max. O A9 Max vale o prêmio se você precisar do teto de 128 GB de RAM, do NVMe duplo, do Wi-Fi 7 ou da folga para visão computacional nos próximos anos — não por padrão.' },
-          { q: 'O A9 Max é melhor que o Minisforum UM890 Pro?', a: 'Não universalmente. As vantagens do A9 Max são a plataforma Radeon 890M, o teto de memória de 128 GB, o Wi-Fi 7, o 2,5GbE duplo e o USB4 duplo. O UM890 Pro, a US$439,90 sem RAM/SSD e US$823,90 com 32 GB (atualmente esgotado na loja oficial), é com muita frequência a melhor escolha de custo-benefício — confira o preço atual de ambos antes de decidir.' },
+          { q: 'Vale a pena o A9 Max em vez de um Beelink SER8?', a: 'Só se você quiser essa folga extra. O SER8 roda Home Assistant e um modelo 7B por cerca de metade dos US$1.599 do A9 Max. O preço maior se justifica pelos 128 GB de RAM, dois NVMe, Wi-Fi 7 ou USB4 ao longo dos anos, não automaticamente.' },
+          { q: 'O A9 Max é melhor que o Minisforum UM890 Pro?', a: 'Não universalmente. As vantagens do A9 Max são a plataforma Radeon 890M, o teto de memória de 128 GB, o Wi-Fi 7, o 2,5GbE duplo e o USB4 duplo. O UM890 Pro, a US$439,90 sem RAM/SSD e US$823,90 com 32 GB (esgotado na loja oficial em 12 de dezembro de 2026), é com muita frequência a melhor escolha de custo-benefício — confira o preço atual de ambos antes de decidir.' },
           { q: 'Ele consegue rodar modelos de 70B?', a: 'Uma configuração de 128 GB dá memória de sistema suficiente para experimentar com modelos grandes quantizados, mas isso não significa que a inferência em 70B será rápida. Se o desempenho em 70B é um requisito principal, um sistema dedicado com bastante VRAM geralmente é a melhor escolha.' },
-          { q: 'Onde o GEEKOM A9 Max é fabricado, e isso afeta o preço?', a: 'Ele é fabricado na China. Em 2026, as medidas de importação dos EUA (tarifas da Seção 301, o fim da isenção de minimis abaixo de US$800) e a remoção pela UE da isenção de €150 para pacotes de baixo valor podem afetar o custo final, então verifique o preço atual do varejista em vez de confiar em um número fixo.' },
+          { q: 'Onde o GEEKOM A9 Max é fabricado, e isso afeta o preço?', a: 'Ele é fabricado na China. Medidas de importação dos EUA (tarifas da Seção 301 e o fim da isenção de minimis abaixo de US$800) e o imposto europeu de €3 sobre pacotes pequenos desde 1º de julho de 2026 podem afetar o preço final; confira o preço do varejista.' },
+          { q: 'O HX 470 é mais rápido que o HX 370 em LLMs locais?', a: 'Não espere grande diferença no Ollama. Os dois têm 12 núcleos/24 threads e a Radeon 890M; o HX 470 chega a 5,2 GHz (HX 370: 5,1 GHz) e informa 86 TOPS no total contra 80. O avaliador do [Gizmodo](https://gizmodo.com/geekom-a9-max-2026-review-not-much-max-about-it-2000779985) recomendou a versão anterior Ryzen AI 300 em vez do HX 470 por causa do preço. A PromptQuorum não mediu nenhum dos dois.' },
+          { q: 'O GEEKOM A9 Max faz muito barulho e quanto consome?', a: 'A análise da Clubic da versão HX 470 mediu até 95,2 W na tomada, cerca de 65 W em trabalho pesado e 40 W no uso comum, com a ventoinha acima de 45 dB na carga máxima. A PromptQuorum não testou este aparelho.' },
+          { q: 'O GEEKOM A9 Max tem OCuLink ou aceita eGPU?', a: 'A lista de portas da GEEKOM não traz OCuLink. Ele tem duas portas USB4, que o TechRadar cita para ligar uma GPU externa. Se o OCuLink for importante, o [Minisforum UM890 Pro](/pt/smart-home/minisforum-um890-pro-local-ai-review) oferece. A PromptQuorum não testou GPU externa neste aparelho.' },
         ],
       },
       relatedReading: {
@@ -3071,9 +3119,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'Review',
       name: 'Análise do GEEKOM A9 Max (2026): o melhor mini PC para IA local?',
       reviewBody:
-        'O GEEKOM A9 Max é um mini PC premium com Ryzen AI 9 que roda o Home Assistant mais um LLM local 7B–13B com um teto de 128 GB de RAM. Com preço de lista oficial de US$1.299–1.599 nos EUA (subindo em relação ao valor de lançamento), é uma compra pela folga e pela longevidade, cerca de 1,6 a 2 vezes um Beelink SER8.',
+        'O GEEKOM A9 Max é um mini PC premium com Ryzen AI 9 que roda Home Assistant e um LLM local 7B–13B, com até 128 GB de RAM. Por US$1.599 na loja dos EUA em HX 470/32 GB/2 TB (mais que os US$1.099–1.299 citados no lançamento), é uma compra pela folga, cerca do dobro de um Beelink SER8.',
       datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -3099,20 +3147,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'monthly',
     publishDate: '2026-07-03',
-    dateModified: '2026-10-25',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-25',
-    last_full_refresh: '2026-08-25',
+    last_full_refresh: '2026-12-13',
+    designSkin: 'hub',
     theme: 'Decision & Comparison',
     heroImage: '/images/geekom-a9-max-local-ai-review-overview-hero-ar.webp',
     affiliateDisclosure: true,
     title: 'مراجعة GEEKOM A9 Max (2026): هل هو الأفضل للذكاء الاصطناعي المحلي؟',
     seoTitle: 'مراجعة GEEKOM A9 Max 2026: ذكاء اصطناعي محلي وخادم',
     intro:
-      'GEEKOM A9 Max هو جهاز كمبيوتر مصغّر متميز مبني على معالج AMD Ryzen AI 9 HX 370 أو HX 470 (12 نواة، رسومات Radeon 890M، حتى 128GB من ذاكرة DDR5). بالنسبة لمنزل ذكي بذكاء اصطناعي محلي، فهو الخيار الأكثر اتساعًا: يشغّل Home Assistant وFrigate ونموذجًا بحجم 7B–13B على Ollama مع هامش واسع. لكن سعره ارتفع بشكل ملحوظ منذ الإطلاق — يبلغ سعر GEEKOM الرسمي الحالي في الولايات المتحدة بين 1,299 و1,599 دولارًا (سعر القائمة في متجر GEEKOM الرسمي، حسب التكوين وأكواد الخصم)، وهو أعلى بكثير من النطاق الذي ذكرته هذه المراجعة في البداية. هذه الفجوة تغيّر التوصية: تتحقق هذه المراجعة من المواصفات والأسعار الحالية مقابل صفحة GEEKOM الرسمية، وتضع توقعات صادقة حول سرعة نماذج اللغة المحلية، وتوضح بدقة من ينبغي أن يشتريه بالسعر الحالي — ومن ينبغي أن يختار Beelink SER8 بدلًا منه.',
+      'GEEKOM A9 Max كمبيوتر مصغّر فاخر بمعالج AMD Ryzen AI 9 HX 370 أو HX 470 (12 نواة، Radeon 890M، حتى 128 GB DDR5). لمنزل ذكي بذكاء اصطناعي محلي هو خيار المساحة الإضافية: يشغّل Home Assistant وFrigate ونموذج 7B–13B على Ollama بارتياح. المشكلة في السعر: في 13 ديسمبر 2026 عرض متجر GEEKOM الأمريكي $1,599 (السعر العادي $2,079) لنسخة HX 470/32 GB/2 TB، أي أعلى بكثير من $1,099–1,299 التي ذكرتها المراجعة أولاً. تقارن هذه المراجعة المواصفات والأسعار بعرض GEEKOM ومراجعات مستقلة، وتوضّح من يشتريه ومن يختار Beelink SER8.',
     metaDescription:
       'مراجعة GEEKOM A9 Max 2026: Ryzen AI 9 HX 370/470، Radeon 890M، حتى 128GB DDR5، السعر لكل تكوين. يشغّل Home Assistant مع LLM 7B–13B؛ هل يستحق السعر؟',
     twitterDescription:
-      'GEEKOM A9 Max (2026): Ryzen AI 9 HX 370/HX 470، سقف ذاكرة 128GB من DDR5، Wi-Fi 7، الآن بسعر $1,299–1,599. وحدة NPU لا تسرّع نماذج اللغة — الذاكرة ومعالج الرسوميات المدمج هما الأساس. إليك من يجب أن يشتريه فعليًا.',
+      'GEEKOM A9 Max (2026): Ryzen AI 9 HX 370/HX 470، حتى 128 GB DDR5، Wi-Fi 7، بسعر $1,599 في المتجر الأمريكي. وحدة NPU لا تسرّع Ollama؛ المهم RAM وiGPU. من ينبغي أن يشتريه.',
     readTime: '10 دقائق للقراءة',
     educationalLevel: 'Intermediate',
     audience: 'المشترون الذين يقررون ما إذا كان السعر المرتفع لجهاز GEEKOM A9 Max يستحق الشراء كخادم منزلي بذكاء اصطناعي محلي',
@@ -3125,20 +3174,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ryzen ai 9 hx 370 كمبيوتر مصغر',
     ],
     leadAnswerBlock:
-      '**نعم، لكن فقط إذا كنت بحاجة فعلية لهذا الهامش — يُعد GEEKOM A9 Max (Ryzen AI 9 HX 370/HX 470، رسومات Radeon 890M، حتى 128GB من DDR5) أقوى جهاز كمبيوتر مصغّر في هذه المقارنة للذكاء الاصطناعي المحلي، ويبلغ سعره الآن 1,299–1,599 دولارًا في الولايات المتحدة (سعر القائمة في متجر GEEKOM الرسمي)، أي ما يقارب 1.6 إلى 2 ضعف سعر القائمة الرسمي لجهاز Beelink SER8 البالغ 799 دولارًا (24GB/1TB).** اشترِه من أجل سقف ذاكرة 128GB، وفتحتَي NVMe، وWi-Fi 7، وهامش معالجة الرؤية. لا تشترِه لمجرد أن ورقة المواصفات تذكر كلمة "AI" — إذا كنت تحتاج فقط Home Assistant مع نموذج 7B، فإن SER8 يؤدي نفس المهمة بأقل بكثير من ثلثي السعر.',
+      '**نعم، لكن فقط إذا كنت تحتاج المساحة الإضافية: لدى GEEKOM A9 Max (Ryzen AI 9 HX 370/HX 470، Radeon 890M، حتى 128 GB DDR5) أعلى سقف ذاكرة في هذه المقارنة، وعرض متجر GEEKOM الأمريكي في 13 ديسمبر 2026 نسخة HX 470/32 GB/2 TB بسعر $1,599، أي نحو ضعف سعر قائمة Beelink SER8 البالغ $799 (24GB/1TB).** اشتره من أجل سقف 128 GB ومنفذي NVMe وWi-Fi 7 وUSB4. لا تشتره لمجرد أن المواصفات تقول "AI": إن احتجت فقط Home Assistant ونموذج 7B فيكفي SER8 بنحو نصف السعر.',
     quickAnswerTop: {
       ar: {
         question: 'هل يُعد GEEKOM A9 Max جيدًا للذكاء الاصطناعي المحلي وHome Assistant؟',
         answer:
-          'نعم، لكنه خيار متميز ارتفع سعره منذ الإطلاق. يشغّل معالج Ryzen AI 9 HX 370 (12 نواة/24 خيطًا)، ورسومات Radeon 890M المدمجة، وحتى 128GB من DDR5، برامج Home Assistant وOllama وWhisper وFrigate على جهاز واحد بهامش واسع — يعمل نموذج 7B–8B بارتياح، ويتسع نموذج 13B–14B (بدقة 4 بت) مع مساحة للسياق. تساعد وحدة NPU (80 TOPS إجمالاً على HX 370، و86 TOPS على HX 470) في مهام الرؤية مثل Frigate لكنها لا تسرّع نماذج اللغة المحلية. تفرض GEEKOM حاليًا سعرًا يتراوح بين 1,299 و1,599 دولارًا (سعر القائمة في متجر GEEKOM الرسمي، متقلب) — أي ما يقارب 1.6 إلى 2 ضعف سعر القائمة الرسمي لجهاز Beelink SER8 البالغ 799 دولارًا (24GB/1TB) — لذا فهو شراء من أجل الهامش ومقاومة التقادم، لا من أجل القيمة مقابل السعر.',
+          'نعم، لكنه خيار فاخر. معالج Ryzen AI 9 HX 370 أو HX 470 (12 نواة/24 خيطًا) ومعالج الرسوميات Radeon 890M وحتى 128 GB من DDR5 تشغّل Home Assistant وOllama وWhisper وFrigate على جهاز واحد بارتياح؛ نموذج 7B–8B مريح و13B–14B (4-bit) يتّسع مع مكان للسياق. وحدة NPU لا تسرّع Ollama ولا llama.cpp. عرض المتجر الأمريكي $1,599 لنسخة HX 470/32 GB/2 TB في 13 ديسمبر 2026، نحو ضعف سعر SER8 البالغ $799 (24GB/1TB): أنت تدفع مقابل المساحة لا مقابل القيمة.',
         bullets: [
           'المعالج: Ryzen AI 9 HX 370 أو HX 470 — 12 نواة/24 خيطًا، رسومات Radeon 890M (16 وحدة حوسبة، RDNA 3.5)',
           'الذاكرة: 32GB من DDR5 قياسيًا، فتحتا SO-DIMM، حتى 128GB (قابلة للاستبدال من المستخدم)',
           'نموذج لغوي محلي (تقدير من المواصفات): 7B–8B مريح، 13B–14B بدقة 4 بت يتسع؛ 64–128GB تفتح المجال لـ30B–70B (بطيء، محدود بعرض النطاق الترددي)',
-          'وحدة NPU (80–86 TOPS إجمالاً) تساعد رؤية Frigate، لا سرعة نماذج اللغة؛ معالج الرسوميات المدمج وعرض النطاق الترددي للذاكرة هما ما يحددان زمن استجابة نموذج اللغة',
-          'السعر: تُدرج GEEKOM أسعارًا بين 1,299 و1,599 دولارًا حسب التكوين (سعر القائمة في متجر GEEKOM الرسمي) — يغطي Beelink SER8 معظم الاحتياجات بدءًا من 799 دولارًا (24GB/1TB، سعر القائمة في المتجر الرسمي)',
+          'وحدة NPU لا تسرّع Ollama؛ عرض نطاق RAM وiGPU يحددان سرعة LLM',
+          'السعر: $1,599 لنسخة HX470/32GB/2TB في المتجر الأمريكي (13 ديسمبر 2026)؛ Beelink SER8 بسعر $799 (24GB/1TB)',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3160,8 +3209,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'GEEKOM A9 Max هو جهاز كمبيوتر مصغّر متميز بمعالج Ryzen AI 9، يبلغ سعره الآن 1,299–1,599 دولارًا في الولايات المتحدة، ويشغّل Home Assistant مع نموذج لغوي محلي 7B–13B بسقف ذاكرة 128GB لا يضاهيه Beelink SER8.' },
-      { type: 'plain-terms', content: 'الكمبيوتر المصغّر هو جهاز صغير وهادئ يمكن تركه يعمل طوال اليوم. A9 Max هو نموذج راقٍ منه: معالج سريع، ورسومات مدمجة قوية، ومساحة كبيرة للذاكرة. سقف الذاكرة هذا هو سبب قدرته على تشغيل نماذج ذكاء اصطناعي أكبر من الأجهزة الأرخص — لكنه أصبح الآن أغلى بكثير مما كان عليه عند الإطلاق، وشريحته المخصصة للذكاء الاصطناعي (وحدة NPU) تساعد في كشف الكاميرات، وليس في نموذج الدردشة.' },
+      { type: 'one-sentence', content: 'GEEKOM A9 Max كمبيوتر مصغّر فاخر بمعالج Ryzen AI 9، بسعر $1,599 في المتجر الأمريكي لنسخة HX 470/32 GB/2 TB، يشغّل Home Assistant مع LLM محلي 7B–13B وبسقف ذاكرة 128 GB لا يبلغه Beelink SER8.' },
+      { type: 'plain-terms', content: 'الكمبيوتر المصغّر جهاز صغير يمكن تركه يعمل طوال اليوم. A9 Max من الفئة العليا: معالج سريع ورسوميات مدمجة قوية ومساحة لذاكرة كبيرة، لذلك يشغّل نماذج ذكاء اصطناعي أكبر من الأجهزة الأرخص. صار أغلى بكثير من وقت الإطلاق، وشريحة الذكاء الاصطناعي فيه (NPU) لا تسرّع نموذج المحادثة في أدوات شائعة مثل Ollama.' },
     ],
     sections: {
       disclosure: {
@@ -3177,9 +3226,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'يشغّل A9 Max برامج Home Assistant وFrigate وWhisper ونموذجًا لغويًا محليًا 7B–13B على جهاز واحد بهامش حقيقي',
           'Ryzen AI 9 HX 370/HX 470: 12 نواة/24 خيطًا، رسومات Radeon 890M المدمجة، حتى 128GB من DDR5 (فتحتا SO-DIMM قابلتان للاستبدال من المستخدم)',
-          'ارتفع السعر بشكل كبير منذ الإطلاق — تفرض GEEKOM الآن سعرًا يتراوح بين 1,299 و1,599 دولارًا في الولايات المتحدة (سعر القائمة في متجر GEEKOM الرسمي)، وليس النطاق الذي ذكرته هذه المراجعة في البداية',
-          'تأتي سرعة نموذج اللغة المحلي من معالج الرسوميات المدمج وعرض النطاق الترددي للذاكرة — وحدة NPU بقدرة 80–86 TOPS تسرّع الرؤية، لا نماذج الدردشة',
-          'بالسعر الحالي، يبلغ ثمنه نحو 1.6 إلى 2 ضعف سعر [Beelink SER8](/ar/smart-home/beelink-ser8-local-ai-review) (799 دولارًا لطراز 24GB/1TB، سعر القائمة في المتجر الرسمي) — اشترِه من أجل سقف الـ128GB وفتحتَي NVMe وWi-Fi 7، لا من أجل التوفير',
+          'عرض المتجر الأمريكي $1,599 (العادي $2,079) لنسخة HX 470/32 GB/2 TB في 13 ديسمبر 2026، أعلى من $1,099–1,299 المذكورة أولاً',
+          'سرعة LLM تأتي من iGPU وعرض نطاق RAM؛ وحدة NPU لا تسرّع Ollama ولا llama.cpp',
+          'بسعر $1,599 يكلف نحو ضعف [Beelink SER8](/ar/smart-home/beelink-ser8-local-ai-review) ($799 لنسخة 24GB/1TB)؛ اشتره من أجل 128 GB ومنفذي NVMe وWi-Fi 7 لا للتوفير',
           'مُصنَّع في الصين — احسب تدابير الاستيراد الأمريكية/الأوروبية لعام 2026 ضمن التكلفة النهائية (راجع ملاحظة السياسة التجارية)',
         ],
       },
@@ -3189,7 +3238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**اشترِ GEEKOM A9 Max إذا كنت تريد جهاز كمبيوتر مصغّر واحد يشغّل منزلًا ذكيًا بذكاء اصطناعي محلي مع هامش يكفي لسنوات، وكنت مستعدًا لدفع الفارق الحالي في السعر مقابل Beelink SER8 مقابل هذا الهامش.** يجعله معالج Ryzen AI 9 ذو الـ12 نواة، ورسومات Radeon 890M المدمجة، وسقف ذاكرة 128GB الجهاز الأكثر مقاومة للتقادم في هذه المقارنة. إذا كان هدفك هو الجهاز الأرخص القادر على أداء المهمة، فتوقف هنا واقرأ مراجعة SER8 بدلًا من ذلك — A9 Max مبالغ فيه لمركز مع نموذج 7B واحد فقط.\n\n**لا تشترِ A9 Max لمجرد أنه يحمل كلمة "AI".** إذا كنت تريد فقط Home Assistant وبعض أجهزة Zigbee، فهو مبالغ فيه. إذا كنت تريد Home Assistant + ذكاء اصطناعي محلي + Frigate + تخزين + أتمتة على جهاز واحد، يصبح تبريره أسهل بكثير — لكن فقط بسعر تحققت منه فعليًا، لا بالرقم الذي كانت تعرضه هذه الصفحة عند الإطلاق.',
         affiliateLinks: [
-          { label: 'تحقق من السعر الحالي لـGEEKOM A9 Max', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,299–1,599' },
+          { label: 'تحقق من السعر الحالي لـGEEKOM A9 Max', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       whoShouldBuy: {
@@ -3213,7 +3262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'specs',
         title: 'المواصفات',
         content:
-          '**تم التحقق من جميع المواصفات أدناه مباشرة مقابل صفحة منتج GEEKOM الرسمية الحالية في أغسطس 2026.** تبيع GEEKOM نسختين من المعالج تحت اسم A9 Max: HX 370 (بإجمالي أداء ذكاء اصطناعي يبلغ 80 TOPS) وطراز "2026 Edition" الأحدث والأغلى بمعالج HX 470 (86 TOPS إجمالاً، منها 55 TOPS من وحدة NPU) — تأكد من أيهما تشتري، لأن السعر وقيم TOPS تختلفان.',
+          '**المواصفات أدناه من صفحة منتج GEEKOM نفسها مع مطابقتها بمراجعات مستقلة.** تبيع GEEKOM معالجين باسم A9 Max: ‏HX 370 (إجمالي أداء AI ‏80 TOPS) ونسخة "2026 Edition" بمعالج HX 470 (‏86 TOPS إجمالاً، منها 55 TOPS لوحدة NPU). تأكد من النسخة لأن السعر وTOPS يختلفان.',
         columns: ['المواصفة', 'GEEKOM A9 Max'],
         rows: [
           { المواصفة: 'المعالج', 'GEEKOM A9 Max': 'AMD Ryzen AI 9 HX 370 أو HX 470 (Zen 5، 4 نانومتر)' },
@@ -3222,13 +3271,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { المواصفة: 'وحدة NPU', 'GEEKOM A9 Max': 'XDNA 2 — 80 TOPS إجمالاً (HX 370) أو 86 TOPS إجمالاً / 55 TOPS للـNPU فقط (HX 470)' },
           { المواصفة: 'الذاكرة', 'GEEKOM A9 Max': '32GB من DDR5 SO-DIMM قياسيًا؛ فتحتان؛ حتى 128GB (قابلة للاستبدال من المستخدم، بقناة مزدوجة)' },
           { المواصفة: 'التخزين', 'GEEKOM A9 Max': 'M.2 2280 NVMe Gen4 (حتى 4 تيرابايت) + M.2 2230 NVMe Gen4 (حتى 4 تيرابايت)؛ 1–2 تيرابايت عند الشحن' },
-          { المواصفة: 'المنافذ', 'GEEKOM A9 Max': 'USB4×2 (40Gbps)، USB-A 3.2×5 (10Gbps)، HDMI 2.1×2، قارئ SD 4.0، 3.5مم' },
+          { المواصفة: 'المنافذ', 'GEEKOM A9 Max': 'USB4×2 (40Gbps)، USB-A 3.2×5 (10Gbps)، USB 2.0×1، HDMI 2.1×2، قارئ SD 4.0، 3.5مم' },
           { المواصفة: 'الشبكة', 'GEEKOM A9 Max': 'منفذا 2.5GbE، وWi-Fi 7 (هوائيات مكانية ثلاثية الأبعاد)، وبلوتوث 5.4' },
           { المواصفة: 'الشاشات', 'GEEKOM A9 Max': 'حتى أربع شاشات 4K، أو شاشة واحدة بدقة 8K' },
           { المواصفة: 'استهلاك الطاقة (TDP)', 'GEEKOM A9 Max': '54 واط' },
           { المواصفة: 'الأبعاد', 'GEEKOM A9 Max': '135 × 132 × 46 ملم' },
           { المواصفة: 'نظام التشغيل', 'GEEKOM A9 Max': 'Windows 11 Pro 24H2 (تثبيت Linux/Proxmox مدعوم)' },
-          { المواصفة: 'السعر (32GB/2TB، HX370)', 'GEEKOM A9 Max': 'يبدأ من 1,399 دولارًا (سعر القائمة في متجر GEEKOM الرسمي — متقلب، تحقق من السعر الحالي)' },
+          { المواصفة: 'السعر (32GB/1TB، HX370)', 'GEEKOM A9 Max': '$1,299 في 25 أكتوبر 2026 (لم يعد ظاهرًا في صفحة المنتج في 13 ديسمبر 2026)' },
         ],
         items: [
           'بلا وحدة معالجة رسومات منفصلة: تعمل كل عمليات استدلال الذكاء الاصطناعي على المعالج ومعالج الرسوميات المدمج Radeon 890M اللذين يتشاركان ذاكرة النظام.',
@@ -3252,11 +3301,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'حجم النموذج': '70B فأكثر', 'الملاءمة على A9 Max': 'يُحمَّل عند 128GB، ببطء', التقييم: 'ليس الجهاز الذي يُشترى خصيصًا لهذا العبء' },
         ],
         items: [
-          'يعمل كل من Ollama وLM Studio وllama.cpp بشكل جيد؛ يُستخدم Radeon 890M عبر واجهات Vulkan أو ROCm.',
-          'تسرّع وحدة NPU مهام الرؤية مثل كشف الأجسام في Frigate — لكنها لا تسرّع نماذج اللغة المحلية التي تضعها بيئات التشغيل على المعالج/معالج الرسوميات المدمج. لا تشترِ متوقعًا أن يترجم رقم TOPS المُعلن إلى ردود دردشة أسرع.',
+          'تعمل Ollama وLM Studio وllama.cpp على هذا العتاد؛ ويمكن استخدام Radeon 890M عبر Vulkan، أو عبر ROCm الذي قد يحتاج إعدادًا إضافيًا على معالج رسوميات مدمج.',
+          'وحدة NPU لا تسرّع Ollama ولا llama.cpp؛ يستطيع [خادم Lemonade](https://github.com/lemonade-sdk/lemonade) من AMD تشغيل بعض النماذج على وحدات XDNA 2. للكاميرات، تذكر [وثائق Frigate](https://docs.frigate.video/configuration/object_detectors/) دعم AMD XDNA 2 من المجتمع فقط، ومؤهَّل حاليًا على Ryzen AI Max 300، لذا خطط لمسرّع مدعوم مثل Coral.',
           'تتسع Home Assistant وOllama وWhisper وFrigate معًا في 32GB؛ أضِف ذاكرة إذا أردت نموذجًا أكبر جنبًا إلى جنب مع تسجيل الكاميرات.',
-          'يحافظ استهلاك 54 واط المستمر تحت الحمل على تكلفة تشغيل معتدلة على مدار الساعة؛ راجع [ربط Ollama بـHome Assistant](/ar/smart-home/home-assistant-ollama-integration) لتوصيل النموذج.',
+          'وحدة APU مضبوطة على 54 W؛ [قاست Clubic](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html) حتى 95.2 W من المقبس للجهاز كاملاً بنسخة HX 470 ونحو 40 W في الاستخدام اليومي. انظر [Ollama في Home Assistant](/ar/smart-home/home-assistant-ollama-integration) لربط النموذج.',
           'لمزيد حول عمق ذاكرة الفيديو والتكميم عبر الأجهزة المختلفة، راجع [دليل أجهزة نماذج اللغة المحلية](/ar/local-llms/local-llm-hardware-guide) الشامل.',
+          'رقم مستقل: يذكر [Windows Central](https://www.windowscentral.com/hardware/desktops/geekom-a9-max-review) نحو 25 رمزًا في الثانية مع gpt-oss:20b على نسخة HX 370 (‏LM Studio، وRadeon 890M، وسياق 4k، وتخصيص 16 GB للرسوميات). لم تختبر PromptQuorum هذا الجهاز.',
+          'تحقق من توزيع الذاكرة قبل الشراء: راجعت [Notebookcheck](https://www.notebookcheck.net/Geekom-A9-Max-focuses-on-upgradeability-but-is-it-really-worth-it.1308532.0.html) وحدة بشريحة واحدة سعة 32 GB، ما يحد عرض النطاق وأداء iGPU، بينما حملت وحدة Clubic شريحتين سعة 16 GB.',
         ],
         affiliateLinks: [
           { label: 'تحقق من السعر الحالي لـGEEKOM A9 Max', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC' },
@@ -3277,21 +3328,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-config',
         title: 'أي تكوين يجب أن تشتري؟',
         content:
-          '**تبيع GEEKOM حاليًا A9 Max بتكوينات HX370/32GB/1TB وHX370/32GB/2TB وHX470/32GB/2TB، مع إمكانية الوصول إلى 64GB و128GB عبر فتحتَي SO-DIMM القابلتين للاستبدال من المستخدم.** تعكس الأسعار أدناه أسعار القائمة في متجر GEEKOM الرسمي — تحقق دائمًا من السعر المباشر وأي كود خصم فعّال قبل الشراء.',
+          '**باعت GEEKOM الجهاز بنسخ HX370/32GB/1TB وHX370/32GB/2TB وHX470/32GB/2TB، ويمكن الوصول إلى 64 GB و128 GB عبر منفذي SO-DIMM.** في 13 ديسمبر 2026 عرضت صفحة المنتج الأمريكية سعر نسخة HX 470 فقط؛ أرقام HX 370 هي أسعار القائمة في 25 أكتوبر 2026. تحقق من السعر قبل الشراء.',
         columns: ['التكوين', 'سعر القائمة الرسمي', 'الأفضل لـ'],
         rows: [
-          { التكوين: 'HX370 / 32GB / 1TB', 'سعر القائمة الرسمي': '1,299 دولارًا', 'الأفضل لـ': 'Home Assistant، والمكتب، والتطوير، والنماذج المحلية الصغيرة — اشترِه إذا كان السعر هو الأولوية' },
-          { التكوين: 'HX370 / 32GB / 2TB', 'سعر القائمة الرسمي': '1,399 دولارًا', 'الأفضل لـ': 'أفضل نقطة انطلاق شاملة — ذاكرة كافية لمعظم المستخدمين، وتخزين كافٍ لعدة نماذج محلية' },
-          { التكوين: 'HX470 / 32GB / 2TB ("2026 Edition")', 'سعر القائمة الرسمي': '1,599 دولارًا', 'الأفضل لـ': 'فقط إذا كانت TOPS الإضافية أو المعالج الأحدث مهمَّين لك — لا تسرّع نماذج اللغة المحلية' },
+          { التكوين: 'HX370 / 32GB / 1TB', 'سعر القائمة الرسمي': '$1,299 (25 أكتوبر 2026)', 'الأفضل لـ': 'Home Assistant، والمكتب، والتطوير، والنماذج المحلية الصغيرة — اشترِه إذا كان السعر هو الأولوية' },
+          { التكوين: 'HX370 / 32GB / 2TB', 'سعر القائمة الرسمي': '$1,399 (25 أكتوبر 2026)', 'الأفضل لـ': 'بداية أرخص بذاكرة وتخزين كافيين إن كانت ما تزال معروضة' },
+          { التكوين: 'HX470 / 32GB / 2TB ("2026 Edition")', 'سعر القائمة الرسمي': '$1,599 (العادي $2,079)', 'الأفضل لـ': 'النسخة المسعّرة حاليًا؛ زيادة NPU لا تسرّع Ollama' },
           { التكوين: '64GB (ترقية ذاتية)', 'سعر القائمة الرسمي': 'السعر الأساسي + تكلفة عتاد SO-DIMM', 'الأفضل لـ': 'الذكاء الاصطناعي المحلي الجاد — تكويننا المفضل إذا توفر بفارق سعر معقول' },
           { التكوين: '128GB (ترقية ذاتية)', 'سعر القائمة الرسمي': 'السعر الأساسي + تكلفة عتاد SO-DIMM', 'الأفضل لـ': 'فقط مع عبء عمل محدد يحتاجها — نماذج كبيرة، خدمات متعددة، RAG ثقيل' },
         ],
         items: [
-          'تقدّم GEEKOM أكواد خصم بشكل متكرر (مثل خصم 10–15%) — تحقق من وجود عرض فعّال قبل الدفع بالسعر المُعلن.',
+          'في 13 ديسمبر 2026 أعلنت GEEKOM رمز خصم بقيمة $200 لنسخة HX 470؛ تحقق من وجود عرض فعّال قبل الدفع.',
           'لا تشترِ 128GB لمجرد أن ورقة المواصفات تدعمها — احسب تكلفة ترقية الذاكرة وطابقها مع عبء عمل فعلي أولاً.',
         ],
         affiliateLinks: [
-          { label: 'تحقق من سعر HX370/32GB/2TB', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX370/32GB/2TB', productCategory: 'Mini PC', priceRange: '$1,399' },
+          { label: 'تحقق من سعر HX470/32GB/2TB', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max HX470/32GB/2TB', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       vsSer8: {
@@ -3305,7 +3356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { العامل: 'التخزين', 'A9 Max': 'منفذا NVMe (2280+2230)', 'Beelink SER8': 'منفذا NVMe (أحدهما SATA)' },
           { العامل: 'الشبكة', 'A9 Max': 'منفذا 2.5GbE، وWi-Fi 7', 'Beelink SER8': 'منفذ 2.5GbE واحد، وWi-Fi 6' },
           { العامل: 'USB4', 'A9 Max': 'منفذان', 'Beelink SER8': 'لا يوجد' },
-          { العامل: 'السعر (القائمة الرسمية)', 'A9 Max': '1,299–1,599 دولارًا', 'Beelink SER8': '799 دولارًا (24GB/1TB) / 32GB: راجع القائمة' },
+          { العامل: 'السعر (القائمة الرسمية)', 'A9 Max': '$1,599 (HX470/32GB/2TB)', 'Beelink SER8': '799 دولارًا (24GB/1TB) / 32GB: راجع القائمة' },
           { العامل: 'الأفضل لـ', 'A9 Max': 'أقصى هامش، فسحة تدوم سنوات', 'Beelink SER8': 'أفضل قيمة مقابل السعر لـHA + نموذج 7B' },
         ],
         items: [
@@ -3322,7 +3373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'A9 Max مقابل Minisforum UM890 Pro',
         content: '**مقارنة أخرى تستحق النظر قبل الشراء.**',
         items: [
-          '**اشترِ UM890 Pro** من أجل القيمة مقابل السعر وقدرة الذكاء الاصطناعي المحلي، مع منفذ OCuLink الذي يبقي مسار الترقية إلى وحدة معالجة رسومات منفصلة مفتوحًا — يدرج متجره الرسمي 439.90 دولارًا بدون ذاكرة/تخزين و823.90 دولارًا مع 32GB/1TB (نفد من المخزون حاليًا)، وهو أقل بكثير من A9 Max.',
+          '**اشترِ UM890 Pro** من أجل القيمة مقابل السعر وقدرة الذكاء الاصطناعي المحلي، مع منفذ OCuLink الذي يبقي مسار الترقية إلى وحدة معالجة رسومات منفصلة مفتوحًا — يدرج متجره الرسمي 439.90 دولارًا بدون ذاكرة/تخزين و823.90 دولارًا مع 32GB/1TB (نفد من المخزون في 12 ديسمبر 2026)، وهو أقل بكثير من A9 Max.',
           '**اشترِ A9 Max** من أجل أقصى هامش وموصلية في نظام مدمج — أبرز ما يميزه هو Radeon 890M، وحتى 128GB، وWi-Fi 7، وشبكة 2.5GbE مزدوجة، وUSB4 مزدوج، ضمن منصة مدمجة راقية فعليًا.',
           'إذا كان UM890 Pro أرخص بكثير وقت الشراء — وهذا غالبًا ما يحدث — فإن حجة القيمة مقابل السعر تصب في صالح Minisforum. لن نخفي ذلك في هذه الصفحة؛ بل إن ذلك يجعل التوصية النهائية بـA9 Max أكثر مصداقية عندما نشير إليه رغم ذلك.',
         ],
@@ -3338,12 +3389,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'السعر الحالي': '~600–700 دولار', رأينا: 'توصية سهلة — لكن GEEKOM لا تسعّر A9 Max حاليًا بهذا الانخفاض؛ هذه الفئة السعرية من نصيب SER8/UM890 Pro' },
           { 'السعر الحالي': '~800–1,000 دولار', رأينا: 'توصية قوية للذكاء الاصطناعي المحلي الجاد، إذا وجدته بهذا السعر' },
-          { 'السعر الحالي': '~1,100–1,300 دولار', رأينا: 'اشترِه فقط إذا كنت بحاجة تحديدًا لهامش الذاكرة/الاتصال — وهذا يقارب سعر الدخول الحالي لدى GEEKOM' },
-          { 'السعر الحالي': '~1,500 دولار فأكثر', رأينا: 'قارن بعناية شديدة مع أنظمة سطح المكتب ذات وحدة معالجة الرسومات المنفصلة قبل الشراء' },
+          { 'السعر الحالي': '~$1,300–1,600', رأينا: 'اشترِ فقط إن احتجت مساحة الذاكرة والمنافذ؛ المستوى الحالي لدى GEEKOM' },
+          { 'السعر الحالي': '~$1,700+', رأينا: 'قارن بعناية شديدة مع أنظمة سطح المكتب ذات وحدة معالجة الرسومات المنفصلة قبل الشراء' },
         ],
         items: [
-          '**قاعدة السعر التي سنطبّقها بأنفسنا:** إذا كان A9 Max أغلى بنحو 100–200 دولار فقط من أقرب بديل وقت الشراء، فإن الهامش الإضافي يستحق ذلك عادةً. إذا وصل الفارق إلى عدة مئات من الدولارات — كما هو الحال حاليًا مع سعر GEEKOM البالغ 1,299–1,599 دولارًا مقابل 799 دولارًا لـSER8 — فقارن بجدية بين SER8 وUM890 Pro قبل الشراء.',
-          'ارتفع سعر GEEKOM بشكل ملموس منذ نشر هذه المراجعة لأول مرة — تعامل مع أي رقم بالدولار في هذه الصفحة كلقطة لسعر القائمة في متجر GEEKOM الرسمي، لا كوعد ثابت.',
+          '**قاعدة السعر التي نطبقها:** إذا زاد سعر A9 Max بنحو $100–200 فقط عن أقرب بديل فالمساحة الإضافية تستحق غالبًا. وإذا كان الفرق مئات الدولارات، مثل $1,599 مقابل $799 لجهاز SER8 (بذاكرة وتخزين أقل في تلك النسخة)، فقارن بجدية مع SER8 وUM890 Pro.',
+          'ارتفعت أسعار GEEKOM منذ النشر الأول؛ اعتبر أي رقم هنا لقطة لسعر المتجر الرسمي لا وعدًا.',
         ],
       },
       prosCons: {
@@ -3356,12 +3407,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'معالج Ryzen AI 9 بـ12 نواة مع رسومات Radeon 890M — رسومات مدمجة قوية لجهاز مصغّر',
           'ذاكرة SO-DIMM قابلة للاستبدال من المستخدم وفتحتا M.2 — يمكن الترقية لاحقًا',
           'Wi-Fi 7، وشبكة 2.5GbE مزدوجة، ومنفذا USB4 — اتصال جيد لخادم منزلي',
-          'يعمل باستهلاك معتدل يبلغ 54 واط لجهاز يعمل باستمرار',
+          'APU مضبوطة على 54 W في هيكل مدمج',
           '**السلبيات**',
-          'باهظ الثمن — 1,299–1,599 دولارًا (سعر القائمة في متجر GEEKOM الرسمي)، أعلى بكثير من الرقم الأصلي الذي ذكرته هذه المراجعة',
-          'وحدة NPU لا تسرّع نماذج اللغة المحلية — وهذا سوء فهم شائع تسعى هذه الصفحة جزئيًا لتصحيحه',
+          'غالٍ: $1,599 لنسخة HX 470، أعلى بكثير من $1,099–1,299 الأصلية',
+          'وحدة NPU لا تسرّع Ollama ولا llama.cpp، وهو التباس شائع',
           'تصميم الرسومات المدمجة مع الذاكرة المشتركة محدود بعرض النطاق الترددي للنماذج الكبيرة جدًا',
-          'تبريد نشط — ليس صامتًا تحت الحمل المستمر رغم لغة التسويق',
+          'تبريد نشط: ليس صامتًا تحت الحمل العالي ([Clubic](https://www.clubic.com/test-produit-616117-test-geekom-a9-max-la-puissance-colossale-d-amd-dans-un-boitier-minuscule.html) قاست أكثر من 45 dB)',
           'مبالغ فيه إذا كنت تشغّل فقط Home Assistant مع نموذج 7B',
         ],
       },
@@ -3371,22 +3422,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**يُصنَّع A9 Max في الصين، لذا يعكس سعره النهائي إجراءات التجارة لعام 2026 — وهذا سبب لمعاملة أي سعر في هذه الصفحة كهدف متحرك.** الحقائق أدناه هي سياق للمشتري، وليست رأيًا تحريريًا.',
         items: [
-          'الولايات المتحدة: تظل رسوم القسم 301 على الإلكترونيات الصينية سارية في 2026؛ وقد أبطلت المحكمة العليا في فبراير 2026 رسوم "IEEPA" المنفصلة لعام 2025 واستُبدلت برسوم مؤقتة محدودة السقف بموجب القسم 122. كما انتهى الإعفاء الجمركي "الحد الأدنى" للواردات المباشرة دون 800 دولار.',
-          'الاتحاد الأوروبي (يؤثر على ألمانيا/فرنسا): لا توجد رسوم أوروبية واسعة على أجهزة الكمبيوتر المصغّرة الجاهزة، لكن اعتبارًا من يوليو 2026 أُلغي حد الإعفاء الجمركي البالغ 150 يورو للطرود المباشرة منخفضة القيمة من الصين، وأُضيفت رسوم معالجة صغيرة لكل طرد.',
-          'الأثر الصافي: تحقق من السعر الحالي لدى تاجر التجزئة قبل الشراء — الأرقام في هذه المراجعة إرشادية وتستند إلى سعر القائمة في متجر GEEKOM الرسمي.',
+          'الولايات المتحدة: تبقى رسوم المادة 301 على كثير من السلع الصينية؛ ألغت المحكمة العليا رسوم "IEEPA" لعام 2025 في فبراير 2026، وانتهت الرسوم المؤقتة بموجب المادة 122 في 24 يوليو 2026 مع سريان رسوم جديدة بموجب المادة 301، وانتهى إعفاء "de minimis" دون $800.',
+          'الاتحاد الأوروبي: منذ 1 يوليو 2026 تُفرض رسوم جمركية مؤقتة قدرها €3 لكل فئة سلعة على الطرود حتى €150 من خارج الاتحاد، وكانت رسوم مناولة أوروبية مقررة من 1 نوفمبر 2026.',
+          'الخلاصة: تحقق من سعر البائع قبل الشراء؛ أرقام هذه المراجعة استرشادية.',
         ],
       },
       whereToBuy: {
         id: 'where-to-buy',
         title: 'أين تشتري والسعر الحالي',
         content:
-          '**تتغير الأسعار أسبوعيًا، لذا تحقق من السعر المباشر بدلًا من الاعتماد على رقم ثابت.** يعرض متجر GEEKOM الرسمي، بسعر القائمة، تكوين HX370/32GB/1TB بسعر 1,299 دولارًا، وHX370/32GB/2TB بسعر 1,399 دولارًا، وطراز HX470/32GB/2TB الأحدث "2026 Edition" بسعر 1,599 دولارًا — كما تدير GEEKOM أكواد خصم ترويجية في متجرها الخاص.',
+          '**الأسعار تتغير كثيرًا، فتحقق من السعر الحالي.** في 13 ديسمبر 2026 عرض متجر GEEKOM الأمريكي نسخة "2026 Edition" ‏HX 470/32 GB/2 TB بسعر $1,599 (العادي $2,079) مع رمز خصم $200. وذكرت [TechRadar](https://www.techradar.com/computing/geekom-a9-max-mini-pc-2026-review) أن النسخة الأساسية HX 370 تبدأ من $1,399 في المتجر الأمريكي.',
         items: [
           'تأكد من الطراز الدقيق (HX 370 أم HX 470، وسعة الذاكرة والتخزين) قبل الطلب — تختلف الأسعار والمواصفات، وقد باعت GEEKOM عدة أجيال تحت اسم "A9 Max".',
           'تحقق من وجود كود خصم فعّال عند الدفع — أدارت GEEKOM عروضًا بخصم 10–15% في متجرها الخاص.',
         ],
         affiliateLinks: [
-          { label: 'تحقق من السعر الحالي — متجر GEEKOM الرسمي', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,299–1,599' },
+          { label: 'تحقق من السعر الحالي — متجر GEEKOM الرسمي', url: 'https://www.geekompc.com/geekom-a9-max-mini-pc/', productName: 'GEEKOM A9 Max', productCategory: 'Mini PC', priceRange: '$1,599' },
         ],
       },
       alternatives: {
@@ -3397,14 +3448,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         imageCaption: 'مقارنة مواصفات GEEKOM A9 Max مقابل Beelink SER8: معالج Ryzen AI 9 HX 370 (12 نواة/24 خيطًا) بسقف ذاكرة 128GB وملاءمة لنماذج 7B–70B مقابل معالج Ryzen 7 8845HS (8 أنوية/16 خيطًا) بسقف ~64–96GB وملاءمة مريحة لنماذج 7B–14B.',
         columns: ['الكمبيوتر المصغّر', 'السعر (تقريبي)', 'سقف الذاكرة', 'الأفضل لـ'],
         rows: [
-          { 'الكمبيوتر المصغّر': 'GEEKOM A9 Max', 'السعر (تقريبي)': '$1,299–1,599', 'سقف الذاكرة': '128GB', 'الأفضل لـ': 'أقصى هامش + موصلية' },
+          { 'الكمبيوتر المصغّر': 'GEEKOM A9 Max', 'السعر (تقريبي)': '$1,599 (HX470/2TB)', 'سقف الذاكرة': '128GB', 'الأفضل لـ': 'أقصى هامش + موصلية' },
           { 'الكمبيوتر المصغّر': 'Beelink SER8', 'السعر (تقريبي)': '$799 (24GB/1TB)', 'سقف الذاكرة': '~64–96GB', 'الأفضل لـ': 'أفضل قيمة مقابل السعر لـHA + نموذج 7B' },
           { 'الكمبيوتر المصغّر': 'Minisforum UM890 Pro', 'السعر (تقريبي)': '$439.90–823.90', 'سقف الذاكرة': '~96GB', 'الأفضل لـ': 'قيمة مقابل السعر + مسار ترقية eGPU عبر OCuLink' },
-          { 'الكمبيوتر المصغّر': 'GMKtec G3 Plus', 'السعر (تقريبي)': '‎$399.99–499.99‎ (قائمة رسمية، نفد)', 'سقف الذاكرة': '32GB', 'الأفضل لـ': 'مركز HA اقتصادي، مع ذكاء اصطناعي خفيف كإضافة' },
-          { 'الكمبيوتر المصغّر': 'Beelink EQ14', 'السعر (تقريبي)': '‎$385‎ (قائمة رسمية، طلب مسبق)', 'سقف الذاكرة': '16GB', 'الأفضل لـ': 'HA اقتصادي، شبكة 2.5GbE مزدوجة' },
+          { 'الكمبيوتر المصغّر': 'GMKtec G3 Plus', 'السعر (تقريبي)': '$329.99 (16/512GB، القائمة)', 'سقف الذاكرة': '32GB', 'الأفضل لـ': 'مركز HA اقتصادي، مع ذكاء اصطناعي خفيف كإضافة' },
+          { 'الكمبيوتر المصغّر': 'Beelink EQ14', 'السعر (تقريبي)': '$389 (القائمة، طلب مسبق)', 'سقف الذاكرة': '16GB', 'الأفضل لـ': 'HA اقتصادي، شبكة 2.5GbE مزدوجة' },
         ],
         items: [
-          '[Beelink SER8](/ar/smart-home/beelink-ser8-local-ai-review) — خيار القيمة مقابل السعر: Ryzen 7 8845HS، يشغّل نموذج 7B بارتياح بأقل بكثير من ثلثي سعر A9 Max',
+          '[Beelink SER8](/ar/smart-home/beelink-ser8-local-ai-review): خيار القيمة بمعالج Ryzen 7 8845HS، يشغّل نموذج 7B بارتياح بنحو نصف سعر A9 Max',
           '[Minisforum UM890 Pro](/ar/smart-home/minisforum-um890-pro-local-ai-review) — يضيف منفذ OCuLink لوحدة معالجة رسومات خارجية إذا أردت استدلالًا أسرع لنماذج أكبر لاحقًا، بسعر دخول أقل بكثير',
           '[Beelink EQ14](/ar/smart-home/beelink-eq14-local-ai-review) — جهاز اقتصادي بمعالج Intel N150 لـHome Assistant مع نموذج صغير',
           '[GMKtec G3 Plus](/ar/smart-home/gmktec-g3-plus-local-ai-review) — خيار اقتصادي آخر بمعالج N150 وذاكرة قابلة للترقية',
@@ -3418,7 +3469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**لم تخضع هذه المراجعة لاختبار عملي على جهاز فعلي من قِبل PromptQuorum.** بل بُنيت على المواصفات التي نشرتها GEEKOM نفسها، ومراجعات مستقلة من طرف ثالث، وأبحاث الأسعار، مع فصل واضح بين ما هو مؤكد وما هو تقديري.',
         items: [
           '**مؤكد من الشركة المصنّعة:** نسخ المعالج، ونوع وسقف الذاكرة، وواجهات التخزين، والمنافذ، واستهلاك الطاقة (TDP)، والأبعاد، والسعر الرسمي — مأخوذة مباشرة من صفحة منتج GEEKOM.',
-          '**ملاحظات مستقلة (مراجعات طرف ثالث، وليست من PromptQuorum):** استهلاك الطاقة تحت الحمل، والسلوك الحراري والصوتي، ونتائج اختبارات الأداء الفعلية — تمت مقارنتها مع مراجعين مستقلين اختبروا أجهزة فعلية.',
+          '**ملاحظات مستقلة (مراجعات أطراف أخرى وليست PromptQuorum):** استهلاك الطاقة والضجيج وسرعة النماذج من مراجعين امتلكوا الجهاز، مثل Clubic وWindows Central وTechRadar وNotebookcheck.',
           '**تقييم PromptQuorum:** ملاءمة الذكاء الاصطناعي المحلي وHome Assistant، والمقارنة مع SER8 وUM890 Pro، وتوصيات الشراء/التجاوز — حكم تحريري مطبَّق على المواصفات المؤكدة والنتائج المستقلة أعلاه، وليس اختبارًا فعليًا جديدًا.',
         ],
       },
@@ -3426,16 +3477,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-          { q: 'ما هو السعر الحالي لجهاز GEEKOM A9 Max؟', a: 'يعرض متجر GEEKOM الرسمي تكوين HX370/32GB/1TB بسعر 1,299 دولارًا، وHX370/32GB/2TB بسعر 1,399 دولارًا، وطراز HX470/32GB/2TB الأحدث "2026 Edition" بسعر 1,599 دولارًا (سعر القائمة الرسمي). وهذا أعلى بكثير من الرقم الأصلي الذي ذكرته هذه المراجعة — تحقق من السعر المباشر وأي كود خصم فعّال قبل الشراء.' },
+          { q: 'ما هو السعر الحالي لجهاز GEEKOM A9 Max؟', a: 'في 13 ديسمبر 2026 عرض متجر GEEKOM الأمريكي $1,599 (العادي $2,079) لنسخة "2026 Edition" ‏HX470/32GB/2TB مع رمز خصم $200. أما نسخ HX370، المسعّرة في 25 أكتوبر 2026 بـ $1,299 (1TB) و$1,399 (2TB)، فلم يعد لها سعر في صفحة المنتج. وكلها أعلى من $1,099–1,299 المذكورة أولاً.' },
           { q: 'هل يستطيع GEEKOM A9 Max تشغيل نماذج لغوية محلية؟', a: 'نعم. بذاكرة 32GB، يشغّل بارتياح نموذجًا بحجم 7B–8B على Ollama، ويتسع لنموذج 13B–14B بتكميم 4 بت مع مساحة للسياق. هذا تقدير مبني على أجهزته المُتحقَّق منها، وليس معيارًا ثابتًا، لأن السرعة تعتمد على النموذج والتكميم وبيئة التشغيل.' },
           { q: 'ما حجم النموذج الذي يتسع في ذاكرته؟', a: 'عند 32GB، يُعد نموذج 13B–14B بتكميم 4 بت واقعيًا. ترقية الذاكرة إلى 64GB تفتح المجال لنماذج من فئة 30B، ويسمح سقف 128GB بتحميل نموذج 70B بتكميم 4 بت — رغم أن النماذج الكبيرة جدًا تعمل ببطء لأن الرسومات المدمجة تتشارك ذاكرة النظام ولا تملك ذاكرة فيديو مخصصة.' },
-          { q: 'هل تجعل وحدة NPU نماذج اللغة المحلية أسرع؟', a: 'لا. تسرّع وحدة NPU (80 TOPS إجمالاً على HX370، و86 TOPS على HX470) الرؤية وبعض ميزات الذكاء الاصطناعي في Windows، لكن بيئات تشغيل نماذج اللغة المحلية الشائعة مثل Ollama وllama.cpp تشغّل النموذج على المعالج ورسومات Radeon 890M المدمجة. اعتبر وحدة NPU فائدة لكشف الكاميرات في Frigate، لا لسرعة نموذج الدردشة.' },
-          { q: 'هل A9 Max جيد لـHome Assistant والاستخدام المستمر؟', a: 'نعم. يشغّل Home Assistant وOllama وWhisper وFrigate معًا بهامش واسع، ويحافظ استهلاكه المستمر البالغ 54 واط على تكلفة تشغيل معتدلة على مدار الساعة. كما تناسب شبكة 2.5GbE المزدوجة وWi-Fi 7 دور خادم منزلي سلكي.' },
+          { q: 'هل تجعل وحدة NPU نماذج اللغة المحلية أسرع؟', a: 'ليس في الأدوات الشائعة. يعمل Ollama وllama.cpp على المعالج ورسوميات Radeon 890M. يستطيع خادم Lemonade من AMD تشغيل بعض النماذج على XDNA 2. ولكاميرات Frigate تذكر الوثائق الرسمية دعم XDNA 2 من المجتمع فقط، فلا تعتمد على NPU.' },
+          { q: 'هل A9 Max جيد لـHome Assistant والاستخدام المستمر؟', a: 'نعم. تعمل Home Assistant وOllama وWhisper وFrigate معًا بارتياح. توقع نحو 40 W من المقبس في الاستخدام اليومي وحتى 95.2 W عند أقصى حمل، وفق قياس Clubic لنسخة HX 470. منفذا 2.5GbE وWi-Fi 7 يناسبان دور الخادم المنزلي.' },
           { q: 'هل الذاكرة قابلة للترقية؟', a: 'نعم. يستخدم A9 Max فتحتَي SO-DIMM قياسيتين من نوع DDR5 قابلتين للاستبدال من المستخدم، لذا يمكنك البدء بـ32GB ثم الانتقال إلى 64GB أو 128GB لاحقًا. هذه ميزة حقيقية مقارنة بأجهزة الكمبيوتر المصغّرة ذات الذاكرة الملحومة.' },
-          { q: 'هل يستحق A9 Max الشراء بدلًا من Beelink SER8؟', a: 'فقط إذا كنت تريد الهامش الإضافي. يشغّل SER8 برنامج Home Assistant مع نموذج 7B بنحو نصف إلى ثلثي سعر A9 Max الحالي. يستحق A9 Max الفارق في السعر إذا احتجت سقف ذاكرة 128GB، أو منفذَي NVMe، أو Wi-Fi 7، أو هامش معالجة الرؤية للسنوات القادمة — لا كخيار افتراضي.' },
-          { q: 'هل A9 Max أفضل من Minisforum UM890 Pro؟', a: 'ليس بشكل مطلق. تكمن مزايا A9 Max في منصة Radeon 890M، وسقف ذاكرة 128GB، وWi-Fi 7، وشبكة 2.5GbE مزدوجة، وUSB4 مزدوج. أما UM890 Pro بسعر 439.90 دولارًا بدون ذاكرة/تخزين و823.90 دولارًا مع 32GB (نفد من المخزون حاليًا في المتجر الرسمي)، فغالبًا ما يكون الخيار الأفضل من حيث القيمة مقابل السعر — تحقق من السعر الحالي لكليهما قبل اتخاذ القرار.' },
+          { q: 'هل يستحق A9 Max الشراء بدلًا من Beelink SER8؟', a: 'فقط إذا أردت المساحة الإضافية. يشغّل SER8 ‏Home Assistant ونموذج 7B بنحو نصف سعر A9 Max البالغ $1,599. تستحق الزيادة من أجل 128 GB ومنفذي NVMe وWi-Fi 7 أو USB4 لسنوات قادمة، لا تلقائيًا.' },
+          { q: 'هل A9 Max أفضل من Minisforum UM890 Pro؟', a: 'ليس بشكل مطلق. تكمن مزايا A9 Max في منصة Radeon 890M، وسقف ذاكرة 128GB، وWi-Fi 7، وشبكة 2.5GbE مزدوجة، وUSB4 مزدوج. أما UM890 Pro بسعر 439.90 دولارًا بدون ذاكرة/تخزين و823.90 دولارًا مع 32GB (نفد من المخزون في 12 ديسمبر 2026 في المتجر الرسمي)، فغالبًا ما يكون الخيار الأفضل من حيث القيمة مقابل السعر — تحقق من السعر الحالي لكليهما قبل اتخاذ القرار.' },
           { q: 'هل يمكنه تشغيل نماذج بحجم 70B؟', a: 'يوفر تكوين 128GB ذاكرة نظام كافية لتجربة نماذج كبيرة مكممة، لكن هذا لا يعني أن استدلال 70B سيكون سريعًا. إذا كان أداء 70B متطلبًا أساسيًا، فإن نظامًا مخصصًا بذاكرة فيديو كبيرة يُعد عمومًا الخيار الأفضل.' },
-          { q: 'أين يُصنَّع GEEKOM A9 Max، وهل يؤثر ذلك على السعر؟', a: 'يُصنَّع في الصين. في عام 2026، يمكن أن تؤثر إجراءات الاستيراد الأمريكية (رسوم القسم 301، وإنهاء إعفاء الحد الأدنى دون 800 دولار) وإلغاء الاتحاد الأوروبي إعفاء الطرود منخفضة القيمة البالغ 150 يورو على التكلفة النهائية، لذا تحقق من سعر تاجر التجزئة الحالي بدلًا من الاعتماد على رقم ثابت.' },
+          { q: 'أين يُصنَّع GEEKOM A9 Max، وهل يؤثر ذلك على السعر؟', a: 'يُصنَّع في الصين. قد تؤثر إجراءات الاستيراد الأمريكية (رسوم المادة 301 وإنهاء إعفاء de minimis دون $800) ورسوم الاتحاد الأوروبي €3 على الطرود الصغيرة منذ 1 يوليو 2026 على السعر النهائي، فتحقق من سعر البائع.' },
+          { q: 'هل معالج HX 470 أسرع من HX 370 في نماذج LLM المحلية؟', a: 'لا تتوقع فرقًا كبيرًا في Ollama. كلاهما 12 نواة/24 خيطًا مع Radeon 890M؛ يصل HX 470 إلى 5.2 GHz (مقابل 5.1 GHz لـ HX 370) ويُذكر له 86 TOPS إجمالاً مقابل 80. نصح مراجع [Gizmodo](https://gizmodo.com/geekom-a9-max-2026-review-not-much-max-about-it-2000779985) بالإصدار السابق Ryzen AI 300 بدل HX 470 بسبب السعر. لم تقس PromptQuorum أيًا منهما.' },
+          { q: 'ما مدى ضجيج GEEKOM A9 Max وكم يستهلك من الطاقة؟', a: 'قاست مراجعة Clubic لنسخة HX 470 حتى 95.2 W من المقبس، ونحو 65 W في العمل الثقيل و40 W في الاستخدام اليومي، مع ضجيج مروحة يتجاوز 45 dB عند أقصى حمل. لم تختبر PromptQuorum هذا الجهاز.' },
+          { q: 'هل يدعم GEEKOM A9 Max منفذ OCuLink أو بطاقة رسوميات خارجية؟', a: 'لا تذكر قائمة منافذ GEEKOM منفذ OCuLink. لديه منفذا USB4 وتشير TechRadar إليهما لتوصيل GPU خارجي. إذا كان OCuLink مهمًا فهو متوفر في [Minisforum UM890 Pro](/ar/smart-home/minisforum-um890-pro-local-ai-review). لم تختبر PromptQuorum بطاقة خارجية على هذا الجهاز.' },
         ],
       },
       relatedReading: {
@@ -3457,9 +3511,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'Review',
       name: 'مراجعة GEEKOM A9 Max (2026): هل هو الأفضل للذكاء الاصطناعي المحلي؟',
       reviewBody:
-        'GEEKOM A9 Max هو جهاز كمبيوتر مصغّر متميز بمعالج Ryzen AI 9 يشغّل Home Assistant مع نموذج لغوي محلي 7B–13B بسقف ذاكرة 128GB. بسعر القائمة الرسمي 1,299–1,599 دولارًا (ارتفاعًا عن سعر الإطلاق)، فهو شراء من أجل الهامش ومقاومة التقادم، بنحو 1.6 إلى 2 ضعف سعر Beelink SER8.',
+        'GEEKOM A9 Max كمبيوتر مصغّر فاخر بمعالج Ryzen AI 9 يشغّل Home Assistant مع LLM محلي 7B–13B ويدعم ذاكرة حتى 128 GB. بسعر $1,599 في المتجر الأمريكي لنسخة HX 470/32 GB/2 TB (أعلى من $1,099–1,299 المذكورة عند الإطلاق)، فهو شراء من أجل المساحة، نحو ضعف سعر Beelink SER8.',
       datePublished: '2026-07-03',
-      dateModified: '2026-10-25',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Organization',
         name: 'PromptQuorum',

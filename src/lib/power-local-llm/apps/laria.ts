@@ -11,6 +11,10 @@
 // Storefront prices read 2026-10-26 via Play JSON-LD with hl/gl set: US $4.99, DE 4.49 EUR, FR 2.90 EUR, ES 2.90 EUR, JP 790 JPY,
 // BR R$ 10,99, KR 1,200 KRW, SA 16 SAR (ZH/AR text uses the US USD price per docs/geo-translation.md).
 // Last upstream update 2026-10-23 (3 days before today) => no stale warning.
+// Re-verified 2026-12-13: Play "Updated on Nov 12, 2026" (release note "Improved stability"), 3.1 from 96 reviews, US $3.99,
+// DE 2.99 EUR, FR 2.49 EUR, ES 1.99 EUR, JP 490 JPY, BR R$ 10.99, KR 1,200 KRW, SA 11.99 SAR (lines above show the 2026-10-26 reading).
+// Privacy notice now says "Laria 2026g" sends optional low-resolution thumbnails (custom avatars, backgrounds, FX images) to MiCK
+// Software, can be switched off; the earlier "no data collected with a local model" sentence is gone.
 // Not hands-on tested by PromptQuorum.
 
 import type { ToolRecord } from './types'
@@ -20,12 +24,12 @@ export const app: ToolRecord = {
   name: 'Laria',
   categories: ['general-chat-clients', 'image-generation'],
   interfaces: ['mobile'],
-  locality: 'hybrid', // listing + developer privacy notice: downloadable local models run on the phone (no data collected with a local model); optional cloud providers and custom endpoints send prompts out
+  locality: 'hybrid', // listing + developer privacy notice: downloadable local models run on the phone; optional cloud providers and custom endpoints send prompts out; the privacy notice also describes optional image-thumbnail telemetry
   platforms: ['android'], // Google Play only; no iOS or desktop build found on the developer's site
   worksWith: ['Ollama', 'LM Studio', 'llama.cpp', 'OpenAI-compatible servers', 'OpenRouter'], // endpoint list from the developer's product page (also Gemini, OpenAI, Anthropic, xAI, vLLM, LocalAI, Home Assistant, OpenClaw)
   engine: 'both', // downloadable on-device models (model zoo with LiteRT, ONNX and GGUF builds named by the developer) plus optional online providers and private endpoints
   license: 'Closed source', // no public source repository found
-  price: 'paid', // $4.99 on the US Play storefront (paid install, no free tier shown); in-app purchases or ads are not labelled on the listing
+  price: 'paid', // $3.99 on the US Play storefront (paid install, no free tier shown); in-app purchases or ads are not labelled on the listing
   hardware: null, // no RAM/storage requirement stated; the listing says performance depends on the device
   stars: null,
   addedDate: '2026-10-26',
@@ -37,7 +41,7 @@ export const app: ToolRecord = {
     web: 'https://mick-software.com/main/laria.html',
   },
   installEffort: 'installer',
-  installEvidence: 'Google Play listing com.mick.genai.laria (paid install, $4.99 US storefront, updated 2026-10-23), developer page mick-software.com/main/laria.html "Download on Play Store", read 2026-10-26',
+  installEvidence: 'Google Play listing com.mick.genai.laria (paid install, $3.99 US storefront, updated 2026-11-12), developer page mick-software.com/main/laria.html "Download on Play Store", read 2026-10-26',
   installOn: ['android'],
   tagline: {
     en: 'Paid Android assistant with downloadable on-device models, customizable AI identities, image tools and optional cloud providers',
@@ -56,8 +60,8 @@ export const app: ToolRecord = {
   // importModels is not stated — left unset, never false.
   compare: { offline: true, modelDownloads: true, visionInput: true, voice: true },
   reviewSlug: 'laria-review',
-  verdict: 'Worth a look for Android users who want a paid, recently updated assistant that mixes downloadable on-device models with optional cloud providers, and who accept a closed-source app with a low user rating (2.9 from 89 reviews) and crash reports on some phones.',
-  lastVerifiedDate: '2026-10-26',
-  lastUpstreamUpdate: '2026-10-23', // Google Play "Updated on Oct 23, 2026"
+  verdict: 'Worth a look for Android users who want a paid, recently updated assistant that mixes downloadable on-device models with optional cloud providers, and who accept a closed-source app with a middling user rating (3.1 from 96 reviews), reports of crashes or slow replies on some phones, and optional image-thumbnail telemetry that can be switched off.',
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-11-12', // Google Play "Updated on Nov 12, 2026", read 2026-12-13
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.mick.genai.laria',
 }

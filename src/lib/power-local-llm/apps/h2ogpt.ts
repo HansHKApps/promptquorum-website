@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   license: 'Apache 2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // per github.com/h2oai/h2ogpt docs/README_CPU.md + docs/README_GPU.md: dedicated CPU-only mode (via llama.cpp/GPT4All) is officially documented alongside GPU mode; neither doc states a fixed minimum RAM/VRAM figure, it scales with the model loaded, verified 2026-09-13
-  stars: 12000,
+  stars: 11913,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['serve'],
@@ -37,12 +37,12 @@ export const app: ToolRecord = {
     ko: '많은 엔터프라이즈 기능을 갖춘 데스크톱 및 서버',
   },
   reviewSlug: 'h2ogpt-review-2026', // dedicated PromptQuorum review — pinned to #1 in the article index
-  pqReview: { date: '2026-09-20', version: '0.2.1', versionSourceUrl: 'https://github.com/h2oai/h2ogpt/releases/tag/0.2.1' },
+  pqReview: { date: '2026-12-13', version: '0.2.1', versionSourceUrl: 'https://github.com/h2oai/h2ogpt/releases/tag/0.2.1' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { localLlm: true, dockerDeploy: true, apiServer: true, multiFormat: true },
   // GitHub repo archived 2026-02-26 (per its review; GitHub API archived=true, checked 2026-09-21)
   upstreamStatus: { state: 'archived', since: '2026-02-26' },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2025-10-09', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2025-10-09', // GitHub API (latest release or push, whichever is newer), re-checked 2026-12-13 (last push 2025-10-09, newer than release 0.2.1)
   lastUpstreamUpdateSource: 'https://github.com/h2oai/h2ogpt',
 }

@@ -1,0 +1,874 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- Developers on an Apple Silicon Mac, Linux or Windows PC who want to keep using the Claude Code CLI against a locally-run open-weight model instead of Anthropic\'s cloud API
+- claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) is a free, open-source, unofficial project that lets you keep using Anthropic\'s [Claude Code](https://github.com/anthropics/claude-code) command-line tool while a locally-run, open-w
+- claude-code-local is an unofficial, open-source server that lets the Claude Code CLI run on local open-weight models on Mac, Linux or Windows.
+- **claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) is a free, open-source, unofficial, third-party project — it is not made by Anthropic and not officially affiliated with or endorsed by Anthropic.** It runs a local server that answ
+- claude-code-local is a free, open-source, unofficial local server that lets Anthropic\'s official Claude Code CLI work with a locally-run open-weight model instead of Anthropic\'s cloud API. It runs on Apple Silicon Macs (MLX) and on Linux and Windows (llama.cpp). It does not run Anthropic\'s Claude
+- Free and open source under the MIT License, built by independent developer Matt Macosko
+- Mac with Apple Silicon (M1 or newer) and Python 3.12, or a Linux or Windows PC with git, Python 3 and Claude Code
+- Does not run Claude itself — Claude Code\'s requests go to a local open-weight model through an Anthropic-API-compatible server
+- Model is picked by memory: from Qwen 3.5 2B on an 8 GB Mac up to Qwen 3.8 27B on 96 GB and up
+- GitHub repository ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) shows ${st.en('claude-code-local')} stars; latest release v1.0.0
+- Mac and Linux installer: `curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`
+- Setup Notes: Context, Manual Start, Switching Back
+- claude-code-local is a free, open-source, unofficial server that lets Anthropic\'s Claude Code CLI run against a locally-hosted open-weight model on a Mac, Linux or Windows computer, instead of Anthropic\'s Claude model or cloud API.
+- It does not put Claude on your computer. A small server on your machine takes Claude Code\'s requests and hands them to a different, open-weight AI model running on your own hardware, so the claude command keeps working without a per-token bill.
+- Runs an Anthropic-API-compatible local server: MLX on Apple Silicon, llama.cpp on Linux and Windows
+- Needs Claude Code (the installer adds it on a Mac if missing) and, on a Mac, Python 3.12
+- Setup picks a model by memory: Qwen 3.5 2B (8 GB Mac) up to Qwen 3.8 27B (96 GB and up)
+- After a usage limit: type `exit`, then `keep going`, and the same conversation continues on a local or free cloud model
+- Privacy check: not every launcher switches off Claude Code\'s background traffic — see the offline section before relying on it
+- GitHub repository ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) shows ${st.en('claude-code-local')} stars; latest release v1.0.0 (November 3, 2026)
+- **claude-code-local is a local server, not a chat app or an IDE.** It sits between Anthropic\'s [Claude Code](https://github.com/anthropics/claude-code) CLI and a locally-run open-weight model, answers in the Anthropic Messages API format and turns each model\'s own tool-call format into Claude Code
+- Core function: an Anthropic-API-compatible server (`proxy/server.py`) that Claude Code reaches through the `ANTHROPIC_BASE_URL` and `ANTHROPIC_API_KEY` environment variables; it listens on `127.0.0.1` only
+- Inference engine: [MLX](https://github.com/ml-explore/mlx) on Apple Silicon Macs; a pinned [llama.cpp](https://github.com/ggml-org/llama.cpp) build on Linux and Windows
+- Developer: Matt Macosko, an independent developer in Humboldt, California, per the README; other contributors are credited there
+- Claude Code itself is still Anthropic\'s program. The installer adds it on a Mac if it is missing; Anthropic\'s own install command is `curl -fsSL https://claude.ai/install.sh | bash`. claude-code-local replaces the server Claude Code talks to, not the client.
+- The GitHub repository was created on **March 26, 2026**. After three releases up to August, the project shipped five more in October and reached v1.0.0 in November 2026.
+- v0.4.0 and v0.4.1 — October 15 and 25, 2026: parser fixes, `keep going` and a security fix
+- v0.4.0 fixed cases where the server dropped tool calls or arguments, and added `keep going`. v0.4.1 fixed a high-severity flaw ([GHSA-xqc9-f3vr-p5pp](https://github.com/nicedreamzapp/claude-code-local/security/advisories/GHSA-xqc9-f3vr-p5pp)) in which a folder name could run a command through the us
+- v0.5.0 to v0.7.0 — October 29 to 31, 2026: Linux, Windows, add-ons, small Macs
+- v0.5.0 added Linux and Windows through llama.cpp, v0.6.0 added installable add-ons (voice, browser, phone and others), and v0.7.0 added model tiers for 8 GB and 16 GB Macs plus a `doctor` check script.
+- v1.0.0 — November 3, 2026: first 1.0 release
+- Collects the October work under one version number, shown by the server, the installers and the doctor report.
+- Versions and dates come from the [GitHub Releases page](https://github.com/nicedreamzapp/claude-code-local/releases). Latest release: v1.0.0, November 3, 2026; last change to code or documentation: December 10, 2026. The repository shows ${st.en('claude-code-local')} stars (GitHub API).
+- **Claude Code, redirected locally** — the core use case: keep using the `claude` CLI exactly as normal, but have it answer from a model running on your own computer instead of Anthropic\'s cloud
+- **`keep going`** — after a usage limit, type `exit`, then `keep going`: the last conversation in that folder resumes on a local model or a free OpenRouter model. An optional hook does this automatically on a Mac
+- **Browser add-on** — the locally-run model can drive your real Brave browser through the separate browser-agent project
+- **Phone add-on** — Mac only: send commands to Claude Code on your Mac from an iPhone over iMessage
+- **Traffic isolation** — some launchers set four Claude Code environment variables that switch off non-essential background calls; check connections with `lsof -a -i -p "$(pgrep -d, -f claude)"`
+- Voice, browser, phone, remote-screen and failover add-ons are separate projects by the same developer. The installer can add them (`--with all` on Mac, `CCL_WITH=all` on Windows); some are Mac only or Windows only.
+- Claude Code reports that you hit your usage limit. Type `exit`, then `keep going`, and pick a model: the same conversation continues. Note that a free cloud model sends the conversation to OpenRouter; only the local choices keep it on your machine.
+- Set up an offline coding environment
+- Install it, then set the four traffic variables yourself before starting the local session, because the default launchers do not all set them (see Common Mistakes). Start the model and confirm with `lsof -a -i -p "$(pgrep -d, -f claude)"` that the only connection is `localhost:4000`. That check cove
+- On a Mac, `setup.sh` reads your memory and picks the model: a 16 GB MacBook gets Qwen 3.5 4B with a 16K context, a 96 GB or larger Mac gets Qwen 3.8 27B. On small Macs, ask for one clear step at a time.
+- **claude-code-local installs from source with a script.** On a Mac it needs Apple Silicon (M1 or newer) and Python 3.12; on Linux and Windows it needs git, Python 3 and Claude Code.
+- Windows installer (PowerShell)
+- `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`
+- `curl -fsSL https://claude.ai/install.sh | bash`
+- These one-line installers run a remote script directly. To read it first, clone the repository and run `bash setup.sh` on a Mac. `bash ~/claude-code-local/uninstall.sh` removes the install.
+- Local models run at no per-token cost, using your own computer\'s hardware and electricity
+- **Hardware needs depend on the model.** On a Mac, `setup.sh` picks by unified memory; on Linux and Windows the installer looks at your NVIDIA or AMD GPU, or CPU and RAM.
+- Qwen 3.5 2B, 8-bit, 16K context
+- Qwen 3.5 4B, bf16, 16K context
+- Gemma 4 12B, 4-bit (abliterated build)
+- Gemma 4 31B, 4-bit (abliterated build)
+- Linux / Windows, 24 GB NVIDIA
+- Linux / Windows, 12 GB NVIDIA
+- **Note on abliterated models:** the setup script\'s picks for 32 to 95 GB Macs are abliterated builds, meaning their built-in refusals are turned down, and each model\'s own license still applies. Set `MLX_MODEL` to use a standard build instead. Developer-reported for the small tiers on an M4 Pro: a
+- Whether this project fits depends on whether you specifically want to keep the Claude Code CLI workflow while swapping in a local model, and whether you have suitable hardware (an Apple Silicon Mac, or a Linux or Windows PC).
+- You have an Apple Silicon Mac, or a Linux or Windows PC, with enough memory for a model you find useful
+- You expect the Mac experience on every system: `keep going` by hook, the phone add-on and failover are Mac only, and Linux and Windows run on llama.cpp instead of MLX
+- **[oMLX](https://github.com/jundot/omlx)** — a general Apple Silicon MLX server with SSD-backed caching that also offers an Anthropic Messages API and Claude Code optimizations; the closest MLX alternative. See the [oMLX review](/power-local-llm/omlx-review).
+- **[Ollama](https://docs.ollama.com/api/anthropic-compatibility)** — supports a subset of the Anthropic Messages API, so Claude Code can point straight at it with `ANTHROPIC_BASE_URL=http://localhost:11434`; the simpler route if you already use Ollama.
+- **[claude-code-router](https://github.com/musistudio/claude-code-router)** — routes Claude Code requests across several providers and models, local or cloud.
+- Setup Notes: Context Window, Manual Start and Switching Back to Claude
+- These are the points that usually decide whether a local Claude Code session is usable.
+- Start the server with `bash ~/claude-code-local/scripts/start-mlx-server.sh`, then in your project folder run `ANTHROPIC_BASE_URL=http://localhost:4000 ANTHROPIC_API_KEY=sk-local claude --model claude-sonnet-4-6`. The model name is only a label; the server answers with whatever model it loaded.
+- Context window on small Macs
+- The 8 GB and 16 GB tiers cap the context at 16K tokens. A task that overflows it makes Claude Code compact and can lose the thread, so keep requests short and specific.
+- Switch back to cloud Claude
+- The install does not change the plain `claude` command. Start `claude` without the local variables and it uses your Anthropic plan again.
+- Ollama or claude-code-local?
+- The developer\'s [own benchmark](https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/vs-ollama.md) on a Mac mini M4 Pro reports similar pass rates on 10 coding tasks, with claude-code-local finishing a typical task 2.8x faster on Qwen 3.5 2B and 1.2x faster on the 4B. It is developer-r
+- Anthropic\'s [gateway documentation](https://code.claude.com/docs/en/llm-gateway) says it does not support routing Claude Code to non-Claude models. A Claude Code update can therefore change how local setups behave.
+- Claude Code makes background calls to Anthropic even with a local base URL, unless four variables switch them off: `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS`. The project\'s [quicks
+- claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) is a free, open-source, unofficial local server that lets Anthropic\'s Claude Code CLI work with a locally-run open-weight model instead of Anthropic\'s cloud API, on Apple Silicon Ma
+- On a Mac, Apple Silicon (M1 or newer) and Python 3.12; the setup has tiers from 8 GB up. On Linux and Windows the installer picks a llama.cpp model for your NVIDIA or AMD GPU, or for the CPU alone. More memory allows larger models.
+- It can, but not automatically in every launcher. Set the four variables `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS` and check with `lsof -a -i -p "$(pgrep -d, -f claude)"`. Choosing 
+- Mac and Linux: `curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`. Windows PowerShell: `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`. On a Mac you can instead clone the repository, read `setup.sh` and
+- On a Mac, setup picks Qwen 3.5 2B or 4B, Gemma 4 12B or 31B, or Qwen 3.8 27B by memory. Other models, including Qwen4 35B-A3B and Hermes 4 14B, can be downloaded and selected by hand.
+- Matt Macosko, an independent developer in Humboldt, California, according to the project\'s README. The README also lists outside contributors.
+- The GitHub repository was created on March 26, 2026, and v0.1.0 followed on May 8, 2026. The current release is v1.0.0 (November 3, 2026).
+- Does Claude Code run locally? Can I run a Claude model on my own computer?
+- The Claude Code program runs on your computer, but it normally sends requests to Anthropic\'s cloud. Claude models cannot be downloaded. With claude-code-local, Claude Code talks to a different, open-weight model on your machine.
+- Can I use claude-code-local on Windows or Linux?
+- Yes, since v0.5.0 (October 29, 2026). Both use llama.cpp instead of MLX. You need git, Python 3 and Claude Code.
+- Does Claude Code work with oMLX or Ollama instead?
+- Yes, both offer an Anthropic-style endpoint that Claude Code can point at, so claude-code-local is not required. Anthropic states that it does not support routing Claude Code to non-Claude models through a gateway.
+- What can I do when Claude Code says the 5-hour limit is reached?
+- Wait for the reset, pay for extra usage, or continue locally: with claude-code-local installed, type `exit`, then `keep going`.
+- Official release history, v0.1.0 to v1.0.0.
+- https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/quickstart.md
+- claude-code-local quickstart
+- Manual start, model switching and which launchers set the traffic variables.
+- https://code.claude.com/docs/en/llm-gateway
+- Claude Code gateway documentation (Anthropic)
+- Anthropic\'s statement that it does not support routing Claude Code to non-Claude models.
+- https://docs.ollama.com/api/anthropic-compatibility
+- Ollama: Anthropic compatibility
+- Ollama\'s documentation of its Anthropic-style API.
+- Entwickler mit Apple-Silicon-Mac, Linux- oder Windows-PC, die die Claude-Code-CLI mit einem lokal laufenden offenen Modell statt mit Anthropics Cloud-API weiter nutzen möchten
+- claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) ist ein kostenloses, quelloffenes, inoffizielles Projekt, mit dem Sie Anthropics Kommandozeilen-Tool [Claude Code](https://github.com/anthropics/claude-code) weiter nutzen, während st
+- claude-code-local: inoffizieller Open-Source-Server, mit dem die Claude-Code-CLI auf Mac, Linux oder Windows mit lokalen offenen Modellen läuft.
+- **claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) ist ein kostenloses, quelloffenes, inoffizielles Drittanbieter-Projekt — nicht von Anthropic entwickelt und nicht offiziell mit Anthropic verbunden oder unterstützt.** Ein lokaler S
+- claude-code-local ist ein kostenloser, quelloffener, inoffizieller lokaler Server, mit dem Anthropics offizielle Claude-Code-CLI mit einem lokal laufenden offenen Modell statt mit Anthropics Cloud-API arbeitet. Er läuft auf Apple-Silicon-Macs (MLX) sowie unter Linux und Windows (llama.cpp). Anthropi
+- Kostenlos und quelloffen unter MIT-Lizenz, entwickelt vom unabhängigen Entwickler Matt Macosko
+- Mac mit Apple Silicon (M1 oder neuer) und Python 3.12, oder Linux-/Windows-PC mit git, Python 3 und Claude Code
+- Claude selbst läuft nicht — die Anfragen von Claude Code gehen über einen Anthropic-API-kompatiblen Server an ein lokales offenes Modell
+- Modellwahl nach Arbeitsspeicher: von Qwen 3.5 2B bei 8 GB bis Qwen 3.8 27B ab 96 GB
+- Das GitHub-Repository ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) zeigt ${st.de('claude-code-local')} Sterne; neueste Version v1.0.0
+- Installer für Mac und Linux: `curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`
+- Einrichtung: Kontext, manueller Start, Rückwechsel
+- claude-code-local ist ein kostenloser, quelloffener, inoffizieller Server, mit dem Anthropics Claude-Code-CLI auf Mac, Linux oder Windows gegen ein lokal gehostetes offenes Modell statt gegen Anthropics Claude-Modell oder Cloud-API läuft.
+- Claude wird dadurch nicht auf Ihrem Rechner installiert. Ein kleiner lokaler Server nimmt die Anfragen von Claude Code an und gibt sie an ein anderes, offenes KI-Modell auf Ihrer eigenen Hardware weiter — der Befehl claude funktioniert ohne Abrechnung pro Token weiter.
+- Lokaler Anthropic-API-kompatibler Server: MLX auf Apple Silicon, llama.cpp unter Linux und Windows
+- Benötigt Claude Code (der Installer ergänzt es auf dem Mac, falls es fehlt) und auf dem Mac Python 3.12
+- Das Setup wählt nach Arbeitsspeicher: Qwen 3.5 2B (8-GB-Mac) bis Qwen 3.8 27B (ab 96 GB)
+- Nach dem Nutzungslimit: `exit` eingeben, dann `keep going` — dieselbe Unterhaltung läuft mit einem lokalen oder kostenlosen Cloud-Modell weiter
+- Datenschutz prüfen: Nicht jeder Launcher schaltet den Hintergrundverkehr von Claude Code ab — siehe die Hinweise zum Offline-Betrieb
+- Das GitHub-Repository ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) zeigt ${st.de('claude-code-local')} Sterne; neueste Version v1.0.0 (3. November 2026)
+- **claude-code-local ist ein lokaler Server, keine Chat-App und keine IDE.** Er sitzt zwischen Anthropics CLI [Claude Code](https://github.com/anthropics/claude-code) und einem lokalen offenen Modell, antwortet im Format der Anthropic Messages API und übersetzt das Tool-Call-Format des jeweiligen Mod
+- Kernfunktion: ein Anthropic-API-kompatibler Server (`proxy/server.py`), den Claude Code über die Umgebungsvariablen `ANTHROPIC_BASE_URL` und `ANTHROPIC_API_KEY` erreicht; er lauscht nur auf `127.0.0.1`
+- Inferenz-Engine: [MLX](https://github.com/ml-explore/mlx) auf Apple-Silicon-Macs; ein fest versionierter Build von [llama.cpp](https://github.com/ggml-org/llama.cpp) unter Linux und Windows
+- Entwickler: Matt Macosko, unabhängiger Entwickler aus Humboldt, Kalifornien, laut README; weitere Mitwirkende werden dort genannt
+- Claude Code selbst bleibt Anthropics Programm. Der Installer ergänzt es auf dem Mac, falls es fehlt; Anthropics eigener Installationsbefehl lautet `curl -fsSL https://claude.ai/install.sh | bash`. claude-code-local ersetzt den Server, mit dem Claude Code spricht, nicht den Client.
+- Das GitHub-Repository wurde am **26. März 2026** angelegt. Nach drei Versionen bis August folgten im Oktober fünf weitere, im November 2026 erschien v1.0.0.
+- v0.4.0 und v0.4.1 — 15. und 25. Oktober 2026: Parser-Fixes, `keep going` und Sicherheitskorrektur
+- v0.4.0 behob Fälle, in denen der Server Tool-Aufrufe oder Argumente verlor, und brachte `keep going`. v0.4.1 schloss eine als hoch eingestufte Lücke ([GHSA-xqc9-f3vr-p5pp](https://github.com/nicedreamzapp/claude-code-local/security/advisories/GHSA-xqc9-f3vr-p5pp)), durch die ein Ordnername über den 
+- v0.5.0 bis v0.7.0 — 29. bis 31. Oktober 2026: Linux, Windows, Add-ons, kleine Macs
+- v0.5.0 brachte Linux und Windows über llama.cpp, v0.6.0 installierbare Add-ons (u. a. Sprache, Browser, Telefon), v0.7.0 Modellstufen für Macs mit 8 und 16 GB sowie das Prüfskript `doctor`.
+- v1.0.0 — 3. November 2026: erste 1.0-Version
+- Fasst die Arbeit aus dem Oktober unter einer Versionsnummer zusammen, die Server, Installer und Doctor-Bericht anzeigen.
+- Versionen und Daten stammen von der [GitHub-Releases-Seite](https://github.com/nicedreamzapp/claude-code-local/releases). Neueste Version: v1.0.0, 3. November 2026; letzte Änderung an Code oder Dokumentation: 10. Dezember 2026. Das Repository zeigt ${st.de('claude-code-local')} Sterne (GitHub-API).
+- **Claude Code, lokal umgeleitet** — der zentrale Anwendungsfall: nutzen Sie die `claude`-CLI genau wie gewohnt weiter, lassen Sie sie aber von einem Modell antworten, das auf Ihrem eigenen Rechner läuft, statt von Anthropics Cloud
+- **`keep going`** — nach dem Nutzungslimit `exit` und dann `keep going` eingeben: Die letzte Unterhaltung im Ordner läuft mit einem lokalen Modell oder einem kostenlosen OpenRouter-Modell weiter. Auf dem Mac erledigt das optional ein Hook automatisch
+- **Browser-Add-on** — das lokale Modell kann über das separate Projekt browser-agent Ihren echten Brave-Browser steuern
+- **Telefon-Add-on** — nur Mac: Befehle per iMessage vom iPhone an Claude Code auf dem Mac senden
+- **Verkehrsisolierung** — manche Launcher setzen vier Umgebungsvariablen von Claude Code, die nicht notwendige Hintergrundaufrufe abschalten; Verbindungen prüfen Sie mit `lsof -a -i -p "$(pgrep -d, -f claude)"`
+- Die Add-ons für Sprache, Browser, Telefon, Fernzugriff und Failover sind eigene Projekte desselben Entwicklers. Der Installer kann sie mitinstallieren (`--with all` auf dem Mac, `CCL_WITH=all` unter Windows); einige gibt es nur für Mac oder nur für Windows.
+- Claude Code meldet, dass Ihr Nutzungslimit erreicht ist. Geben Sie `exit` und dann `keep going` ein und wählen Sie ein Modell: Dieselbe Unterhaltung läuft weiter. Ein kostenloses Cloud-Modell überträgt die Unterhaltung an OpenRouter; nur die lokalen Optionen behalten sie auf Ihrem Rechner.
+- Eine offline arbeitende Coding-Umgebung einrichten
+- Installieren Sie das Projekt und setzen Sie vor der lokalen Sitzung die vier Verkehrsvariablen selbst, da nicht alle Standard-Launcher sie setzen (siehe Häufige Fehler). Starten Sie das Modell und prüfen Sie mit `lsof -a -i -p "$(pgrep -d, -f claude)"`, dass nur `localhost:4000` verbunden ist. Diese
+- Auf dem Mac liest `setup.sh` den Arbeitsspeicher und wählt das Modell: Ein MacBook mit 16 GB erhält Qwen 3.5 4B mit 16K Kontext, ein Mac ab 96 GB Qwen 3.8 27B. Auf kleinen Macs sollten Sie einen klaren Schritt nach dem anderen anfordern.
+- **claude-code-local wird per Skript aus dem Quellcode installiert.** Auf dem Mac sind Apple Silicon (M1 oder neuer) und Python 3.12 nötig, unter Linux und Windows git, Python 3 und Claude Code.
+- Windows-Installer (PowerShell)
+- `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`
+- `curl -fsSL https://claude.ai/install.sh | bash`
+- Diese Einzeiler führen ein entferntes Skript direkt aus. Wer es vorher lesen möchte, klont auf dem Mac das Repository und startet `bash setup.sh`. `bash ~/claude-code-local/uninstall.sh` entfernt die Installation.
+- Lokale Modelle laufen ohne Kosten pro Token, unter Nutzung der eigenen Hardware und des eigenen Stroms
+- **Der Hardware-Bedarf hängt vom Modell ab.** Auf dem Mac wählt `setup.sh` nach Unified Memory; unter Linux und Windows prüft der Installer NVIDIA- oder AMD-GPU bzw. CPU und RAM.
+- Qwen 3.5 2B, 8 Bit, 16K Kontext
+- Qwen 3.5 4B, bf16, 16K Kontext
+- Gemma 4 12B, 4 Bit (abliterierter Build)
+- Gemma 4 31B, 4 Bit (abliterierter Build)
+- Linux/Windows, NVIDIA 24 GB
+- Linux/Windows, NVIDIA 12 GB
+- **Hinweis zu abliterierten Modellen:** Für Macs mit 32 bis 95 GB wählt das Setup-Skript abliterierte Builds, deren eingebaute Verweigerungen reduziert sind; die Lizenz des jeweiligen Modells gilt weiter. Mit `MLX_MODEL` wählen Sie stattdessen einen Standard-Build. Laut Entwickler auf einem M4 Pro: b
+- Ob dieses Projekt zu Ihnen passt, hängt davon ab, ob Sie gezielt den Claude-Code-CLI-Workflow beibehalten und dabei ein lokales Modell einsetzen möchten, und ob Sie über passende Hardware verfügen (Apple-Silicon-Mac oder Linux-/Windows-PC).
+- Sie einen Apple-Silicon-Mac oder einen Linux- bzw. Windows-PC mit genug Speicher für ein für Sie brauchbares Modell haben
+- Sie auf jedem System den Mac-Funktionsumfang erwarten: Der `keep going`-Hook, das Telefon-Add-on und Failover gibt es nur für den Mac, und Linux und Windows nutzen llama.cpp statt MLX
+- **[oMLX](https://github.com/jundot/omlx)** — ein allgemeiner MLX-Server für Apple Silicon mit SSD-Cache, der ebenfalls eine Anthropic Messages API und Optimierungen für Claude Code bietet; die nächste MLX-Alternative. Siehe den [oMLX-Testbericht](/de/power-local-llm/omlx-review).
+- **[Ollama](https://docs.ollama.com/api/anthropic-compatibility)** — unterstützt einen Teil der Anthropic Messages API, sodass Claude Code direkt mit `ANTHROPIC_BASE_URL=http://localhost:11434` darauf zeigen kann; der einfachere Weg, wenn Sie Ollama schon nutzen.
+- **[claude-code-router](https://github.com/musistudio/claude-code-router)** — verteilt Anfragen von Claude Code auf mehrere Anbieter und Modelle, lokal oder in der Cloud.
+- Einrichtungshinweise: Kontextfenster, manueller Start und Rückwechsel zu Claude
+- Diese Punkte entscheiden meist darüber, ob eine lokale Claude-Code-Sitzung brauchbar ist.
+- Starten Sie den Server mit `bash ~/claude-code-local/scripts/start-mlx-server.sh` und führen Sie dann im Projektordner `ANTHROPIC_BASE_URL=http://localhost:4000 ANTHROPIC_API_KEY=sk-local claude --model claude-sonnet-4-6` aus. Der Modellname ist nur ein Etikett; der Server antwortet mit dem geladene
+- Kontextfenster auf kleinen Macs
+- Die Stufen für 8 und 16 GB begrenzen den Kontext auf 16K Token. Sprengt eine Aufgabe diese Grenze, komprimiert Claude Code und kann den Faden verlieren. Halten Sie Anfragen kurz und konkret.
+- Die Installation ändert den normalen Befehl `claude` nicht. Ohne die lokalen Variablen gestartet, nutzt `claude` wieder Ihren Anthropic-Tarif.
+- Ollama oder claude-code-local?
+- Der [eigene Benchmark](https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/vs-ollama.md) des Entwicklers auf einem Mac mini M4 Pro nennt ähnliche Erfolgsquoten bei 10 Coding-Aufgaben; eine typische Aufgabe endete mit claude-code-local bei Qwen 3.5 2B 2,8-mal und beim 4B 1,2-mal schnell
+- Laut Anthropics [Gateway-Dokumentation](https://code.claude.com/docs/en/llm-gateway) wird die Weiterleitung von Claude Code an Nicht-Claude-Modelle nicht unterstützt. Ein Update von Claude Code kann das Verhalten lokaler Setups daher ändern.
+- Claude Code ruft auch mit lokaler Basis-URL im Hintergrund Anthropic auf, sofern diese vier Variablen das nicht abschalten: `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS`. Laut [Quickst
+- claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) ist ein kostenloser, quelloffener, inoffizieller lokaler Server, mit dem Anthropics Claude-Code-CLI auf Apple-Silicon-Macs, Linux und Windows mit einem lokalen offenen Modell statt mi
+- Auf dem Mac Apple Silicon (M1 oder neuer) und Python 3.12; die Modellstufen beginnen bei 8 GB. Unter Linux und Windows wählt der Installer ein llama.cpp-Modell passend zu NVIDIA- oder AMD-GPU oder nur zur CPU. Mehr Speicher erlaubt größere Modelle.
+- Möglich, aber nicht in jedem Launcher automatisch. Setzen Sie die vier Variablen `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS` und prüfen Sie mit `lsof -a -i -p "$(pgrep -d, -f claude)
+- Mac und Linux: `curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`. Windows PowerShell: `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`. Auf dem Mac können Sie auch das Repository klonen, `setup.sh` lese
+- Auf dem Mac wählt das Setup je nach Speicher Qwen 3.5 2B oder 4B, Gemma 4 12B oder 31B oder Qwen 3.8 27B. Weitere Modelle wie Qwen4 35B-A3B und Hermes 4 14B lassen sich manuell laden und auswählen.
+- Matt Macosko, unabhängiger Entwickler aus Humboldt, Kalifornien, laut README des Projekts. Das README nennt auch externe Mitwirkende.
+- Das GitHub-Repository wurde am 26. März 2026 angelegt, v0.1.0 folgte am 8. Mai 2026. Aktuell ist v1.0.0 (3. November 2026).
+- claude-code-local ist ein lokal betriebener Server: Im lokalen Pfad beantwortet ein offenes Modell auf Ihrem eigenen Rechner die Anfragen. Ob und welche DSGVO-Pflichten für Sie bestehen, hängt von Ihrer Nutzung ab und muss im Einzelfall geprüft werden. Claude Code kann ohne die vier Verkehrsvariable
+- Für kleine und mittlere Unternehmen mit passender Hardware und Erfahrung mit der Claude-Code-CLI kann claude-code-local eine Möglichkeit sein, Coding-Unterstützung mit lokalen Modellen zu erproben. Es ist ein inoffizielles Projekt eines unabhängigen Entwicklers ohne SLA oder Hersteller-Support. Prüf
+- Läuft Claude Code lokal? Kann ich ein Claude-Modell auf meinem Rechner betreiben?
+- Das Programm Claude Code läuft auf Ihrem Rechner, schickt Anfragen aber normalerweise an Anthropics Cloud. Claude-Modelle können nicht heruntergeladen werden. Mit claude-code-local spricht Claude Code mit einem anderen, offenen Modell auf Ihrem Gerät.
+- Kann ich claude-code-local unter Windows oder Linux nutzen?
+- Ja, seit v0.5.0 (29. Oktober 2026). Beide verwenden llama.cpp statt MLX. Sie brauchen git, Python 3 und Claude Code.
+- Funktioniert Claude Code stattdessen auch mit oMLX oder Ollama?
+- Ja, beide bieten einen Endpunkt im Anthropic-Format, auf den Claude Code zeigen kann; claude-code-local ist dafür nicht nötig. Anthropic erklärt, die Weiterleitung von Claude Code über ein Gateway an Nicht-Claude-Modelle nicht zu unterstützen.
+- Was tun, wenn Claude Code meldet, das 5-Stunden-Limit sei erreicht?
+- Auf das Zurücksetzen warten, zusätzliche Nutzung bezahlen oder lokal weiterarbeiten: Mit installiertem claude-code-local geben Sie `exit` und dann `keep going` ein.
+- Offizielle Versionshistorie von v0.1.0 bis v1.0.0.
+- https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/quickstart.md
+- claude-code-local Quickstart
+- Manueller Start, Modellwechsel und welche Launcher die Verkehrsvariablen setzen.
+- https://code.claude.com/docs/en/llm-gateway
+- Gateway-Dokumentation zu Claude Code (Anthropic)
+- Anthropics Aussage, die Weiterleitung von Claude Code an Nicht-Claude-Modelle nicht zu unterstützen.
+- https://docs.ollama.com/api/anthropic-compatibility
+- Ollama: Anthropic-Kompatibilität
+- Ollamas Dokumentation der API im Anthropic-Format.
+- Développeurs sur Mac Apple Silicon, Linux ou Windows qui souhaitent continuer à utiliser la CLI Claude Code avec un modèle ouvert exécuté localement plutôt qu\'avec l\'API cloud d\'Anthropic
+- claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) est un projet gratuit, open source et non officiel qui permet de continuer à utiliser l\'outil en ligne de commande [Claude Code](https://github.com/anthropics/claude-code) d\'Anthrop
+- claude-code-local : serveur open source non officiel qui fait fonctionner la CLI Claude Code avec des modèles ouverts locaux sur Mac, Linux ou Windows.
+- **claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) est un projet tiers gratuit, open source et non officiel — il n\'est pas réalisé par Anthropic ni officiellement affilié ou approuvé par Anthropic.** Un serveur local répond au form
+- claude-code-local est un serveur local gratuit, open source et non officiel qui permet à la CLI officielle Claude Code d\'Anthropic de fonctionner avec un modèle ouvert exécuté localement au lieu de l\'API cloud d\'Anthropic. Il tourne sur les Mac Apple Silicon (MLX), sous Linux et sous Windows (lla
+- Gratuit et open source sous licence MIT, développé par le développeur indépendant Matt Macosko
+- Mac Apple Silicon (M1 ou plus récent) avec Python 3.12, ou PC Linux/Windows avec git, Python 3 et Claude Code
+- Ne fait pas tourner Claude : les requêtes de Claude Code vont vers un modèle ouvert local via un serveur compatible avec l\'API Anthropic
+- Modèle choisi selon la mémoire : de Qwen 3.5 2B sur un Mac 8 Go à Qwen 3.8 27B à partir de 96 Go
+- Le dépôt GitHub ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) affiche ${st.fr('claude-code-local')} étoiles ; dernière version v1.0.0
+- Installateur Mac et Linux : `curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`
+- Réglages : contexte, démarrage manuel, retour au cloud
+- claude-code-local est un serveur gratuit, open source et non officiel qui fait fonctionner la CLI Claude Code d\'Anthropic avec un modèle ouvert hébergé localement sur Mac, Linux ou Windows, au lieu du modèle Claude ou de l\'API cloud d\'Anthropic.
+- Il n\'installe pas Claude sur votre ordinateur. Un petit serveur local reçoit les requêtes de Claude Code et les transmet à un autre modèle d\'IA ouvert exécuté sur votre matériel : la commande claude continue de fonctionner sans facturation au jeton.
+- Serveur local compatible avec l\'API Anthropic : MLX sur Apple Silicon, llama.cpp sous Linux et Windows
+- Nécessite Claude Code (l\'installateur l\'ajoute sur Mac s\'il manque) et, sur Mac, Python 3.12
+- L\'installation choisit le modèle selon la mémoire : Qwen 3.5 2B (Mac 8 Go) à Qwen 3.8 27B (96 Go et plus)
+- Après une limite d\'utilisation : tapez `exit`, puis `keep going`, et la même conversation continue avec un modèle local ou cloud gratuit
+- Confidentialité : tous les lanceurs ne coupent pas le trafic d\'arrière-plan de Claude Code — lisez la partie hors ligne avant de vous y fier
+- Le dépôt GitHub ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) affiche ${st.fr('claude-code-local')} étoiles ; dernière version v1.0.0 (3 novembre 2026)
+- **claude-code-local est un serveur local, pas une application de chat ni un IDE.** Il se place entre la CLI [Claude Code](https://github.com/anthropics/claude-code) d\'Anthropic et un modèle ouvert local, répond au format de l\'API Messages d\'Anthropic et convertit le format d\'appel d\'outils de c
+- Fonction principale : un serveur compatible avec l\'API Anthropic (`proxy/server.py`), atteint par Claude Code via les variables `ANTHROPIC_BASE_URL` et `ANTHROPIC_API_KEY` ; il n\'écoute que sur `127.0.0.1`
+- Moteur d\'inférence : [MLX](https://github.com/ml-explore/mlx) sur les Mac Apple Silicon ; une version figée de [llama.cpp](https://github.com/ggml-org/llama.cpp) sous Linux et Windows
+- Développeur : Matt Macosko, développeur indépendant à Humboldt, en Californie, selon le README ; d\'autres contributeurs y sont cités
+- Claude Code reste le programme d\'Anthropic. L\'installateur l\'ajoute sur Mac s\'il manque ; la commande d\'installation d\'Anthropic est `curl -fsSL https://claude.ai/install.sh | bash`. claude-code-local remplace le serveur auquel Claude Code s\'adresse, pas le client.
+- Le dépôt GitHub a été créé le **26 mars 2026**. Après trois versions jusqu\'en août, le projet en a publié cinq autres en octobre puis la v1.0.0 en novembre 2026.
+- v0.4.0 et v0.4.1 — 15 et 25 octobre 2026 : correctifs d\'analyse, `keep going` et sécurité
+- La v0.4.0 a corrigé des cas où le serveur perdait des appels d\'outils ou des arguments et a ajouté `keep going`. La v0.4.1 a corrigé une faille de gravité élevée ([GHSA-xqc9-f3vr-p5pp](https://github.com/nicedreamzapp/claude-code-local/security/advisories/GHSA-xqc9-f3vr-p5pp)) par laquelle un nom d
+- v0.5.0 à v0.7.0 — du 29 au 31 octobre 2026 : Linux, Windows, modules, petits Mac
+- La v0.5.0 a ajouté Linux et Windows via llama.cpp, la v0.6.0 des modules installables (voix, navigateur, téléphone, etc.) et la v0.7.0 des paliers pour les Mac de 8 et 16 Go ainsi qu\'un script de vérification `doctor`.
+- v1.0.0 — 3 novembre 2026 : première version 1.0
+- Rassemble le travail d\'octobre sous un seul numéro de version, affiché par le serveur, les installateurs et le rapport doctor.
+- Versions et dates issues de la [page GitHub Releases](https://github.com/nicedreamzapp/claude-code-local/releases). Dernière version : v1.0.0, 3 novembre 2026 ; dernière modification du code ou de la documentation : 10 décembre 2026. Le dépôt affiche ${st.fr('claude-code-local')} étoiles (API GitHub
+- **Claude Code, redirigé en local** — le cas d\'usage principal : continuer à utiliser la CLI `claude` exactement comme d\'habitude, mais en la faisant répondre par un modèle exécuté sur votre propre ordinateur plutôt que par le cloud d\'Anthropic
+- **`keep going`** — après une limite d\'utilisation, tapez `exit` puis `keep going` : la dernière conversation du dossier reprend avec un modèle local ou un modèle OpenRouter gratuit. Sur Mac, un hook facultatif le fait automatiquement
+- **Module navigateur** — le modèle local peut piloter votre vrai navigateur Brave grâce au projet séparé browser-agent
+- **Module téléphone** — Mac uniquement : envoyez des commandes à Claude Code sur votre Mac depuis un iPhone par iMessage
+- **Isolation du trafic** — certains lanceurs définissent quatre variables de Claude Code qui coupent les appels d\'arrière-plan non essentiels ; vérifiez les connexions avec `lsof -a -i -p "$(pgrep -d, -f claude)"`
+- Les modules voix, navigateur, téléphone, écran distant et bascule sont des projets distincts du même développeur. L\'installateur peut les ajouter (`--with all` sur Mac, `CCL_WITH=all` sous Windows) ; certains sont réservés au Mac ou à Windows.
+- Claude Code indique que vous avez atteint votre limite d\'utilisation. Tapez `exit`, puis `keep going`, et choisissez un modèle : la même conversation continue. Un modèle cloud gratuit envoie la conversation à OpenRouter ; seuls les choix locaux la gardent sur votre machine.
+- Mettre en place un environnement de codage hors ligne
+- Installez le projet, puis définissez vous-même les quatre variables de trafic avant la session locale, car les lanceurs par défaut ne les définissent pas tous (voir Erreurs courantes). Lancez le modèle et vérifiez avec `lsof -a -i -p "$(pgrep -d, -f claude)"` que la seule connexion est `localhost:40
+- Sur Mac, `setup.sh` lit la mémoire et choisit le modèle : un MacBook 16 Go reçoit Qwen 3.5 4B avec 16K de contexte, un Mac de 96 Go ou plus Qwen 3.8 27B. Sur un petit Mac, demandez une étape claire à la fois.
+- **claude-code-local s\'installe depuis les sources avec un script.** Sur Mac, il faut Apple Silicon (M1 ou plus récent) et Python 3.12 ; sous Linux et Windows, git, Python 3 et Claude Code.
+- Installateur Windows (PowerShell)
+- `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`
+- `curl -fsSL https://claude.ai/install.sh | bash`
+- Ces commandes d\'une ligne exécutent directement un script distant. Pour le lire d\'abord, clonez le dépôt et lancez `bash setup.sh` sur Mac. `bash ~/claude-code-local/uninstall.sh` supprime l\'installation.
+- Les modèles locaux fonctionnent sans coût par jeton, en utilisant le matériel et l\'électricité de votre propre ordinateur
+- **Les besoins matériels dépendent du modèle.** Sur Mac, `setup.sh` choisit selon la mémoire unifiée ; sous Linux et Windows, l\'installateur examine le GPU NVIDIA ou AMD, ou le processeur et la RAM.
+- Qwen 3.5 2B, 8 bits, contexte 16K
+- Qwen 3.5 4B, bf16, contexte 16K
+- Gemma 4 12B, 4 bits (version ablitérée)
+- Gemma 4 31B, 4 bits (version ablitérée)
+- Linux / Windows, NVIDIA 24 Go
+- Linux / Windows, NVIDIA 12 Go
+- **À propos des modèles ablitérés :** pour les Mac de 32 à 95 Go, le script d\'installation choisit des versions ablitérées, dont les refus intégrés sont réduits ; la licence de chaque modèle reste applicable. Définissez `MLX_MODEL` pour utiliser une version standard. Chiffres du développeur sur M4 P
+- La pertinence de ce projet dépend de si vous voulez spécifiquement conserver le workflow de la CLI Claude Code tout en y substituant un modèle local, et de si vous disposez d\'un matériel adapté (Mac Apple Silicon, ou PC Linux ou Windows).
+- Vous avez un Mac Apple Silicon, ou un PC Linux ou Windows, avec assez de mémoire pour un modèle qui vous convient
+- Vous attendez l\'expérience Mac sur tous les systèmes : le hook `keep going`, le module téléphone et la bascule sont réservés au Mac, et Linux et Windows utilisent llama.cpp au lieu de MLX
+- **[oMLX](https://github.com/jundot/omlx)** — un serveur MLX généraliste pour Apple Silicon avec cache sur SSD, qui propose aussi une API Messages d\'Anthropic et des optimisations pour Claude Code ; l\'alternative MLX la plus proche. Voir l\'[avis sur oMLX](/fr/power-local-llm/omlx-review).
+- **[Ollama](https://docs.ollama.com/api/anthropic-compatibility)** — prend en charge une partie de l\'API Messages d\'Anthropic : Claude Code peut le viser directement avec `ANTHROPIC_BASE_URL=http://localhost:11434` ; la voie la plus simple si vous utilisez déjà Ollama.
+- **[claude-code-router](https://github.com/musistudio/claude-code-router)** — répartit les requêtes de Claude Code entre plusieurs fournisseurs et modèles, locaux ou cloud.
+- Réglages : fenêtre de contexte, démarrage manuel et retour à Claude
+- Ces points décident généralement si une session Claude Code locale est exploitable.
+- Lancez le serveur avec `bash ~/claude-code-local/scripts/start-mlx-server.sh`, puis, dans le dossier du projet, exécutez `ANTHROPIC_BASE_URL=http://localhost:4000 ANTHROPIC_API_KEY=sk-local claude --model claude-sonnet-4-6`. Le nom du modèle n\'est qu\'une étiquette ; le serveur répond avec le modèl
+- Fenêtre de contexte sur petit Mac
+- Les paliers 8 et 16 Go plafonnent le contexte à 16K jetons. Une tâche qui dépasse déclenche la compaction de Claude Code, qui peut perdre le fil. Faites des demandes courtes et précises.
+- Revenir à Claude dans le cloud
+- L\'installation ne modifie pas la commande `claude`. Lancée sans les variables locales, elle utilise de nouveau votre abonnement Anthropic.
+- Ollama ou claude-code-local ?
+- Le [benchmark du développeur](https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/vs-ollama.md), sur un Mac mini M4 Pro, annonce des taux de réussite proches sur 10 tâches de code et une tâche type terminée 2.8x plus vite avec claude-code-local sur Qwen 3.5 2B et 1.2x sur le 4B. Ce son
+- La [documentation des passerelles](https://code.claude.com/docs/en/llm-gateway) d\'Anthropic indique que le routage de Claude Code vers des modèles non Claude n\'est pas pris en charge. Une mise à jour de Claude Code peut donc modifier le comportement des configurations locales.
+- Claude Code contacte Anthropic en arrière-plan même avec une URL de base locale, sauf si quatre variables coupent ces appels : `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS`. Le [guide 
+- claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) est un serveur local gratuit, open source et non officiel qui permet à la CLI Claude Code d\'Anthropic de fonctionner avec un modèle ouvert local au lieu de l\'API cloud d\'Anthropic,
+- Sur Mac, Apple Silicon (M1 ou plus récent) et Python 3.12 ; les paliers commencent à 8 Go. Sous Linux et Windows, l\'installateur choisit un modèle llama.cpp selon le GPU NVIDIA ou AMD, ou pour le seul processeur. Plus de mémoire permet des modèles plus grands.
+- C\'est possible, mais pas automatiquement avec tous les lanceurs. Définissez les quatre variables `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS` et vérifiez avec `lsof -a -i -p "$(pgrep
+- Mac et Linux : `curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`. Windows PowerShell : `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`. Sur Mac, vous pouvez aussi cloner le dépôt, lire `setup.sh` puis 
+- Sur Mac, l\'installation choisit selon la mémoire Qwen 3.5 2B ou 4B, Gemma 4 12B ou 31B, ou Qwen 3.8 27B. D\'autres modèles, dont Qwen4 35B-A3B et Hermes 4 14B, peuvent être téléchargés et sélectionnés à la main.
+- Matt Macosko, développeur indépendant à Humboldt, en Californie, selon le README du projet. Le README cite aussi des contributeurs externes.
+- Le dépôt GitHub a été créé le 26 mars 2026 et la v0.1.0 a suivi le 8 mai 2026. La version actuelle est la v1.0.0 (3 novembre 2026).
+- Claude Code fonctionne-t-il en local ? Puis-je faire tourner un modèle Claude chez moi ?
+- Le programme Claude Code s\'exécute sur votre ordinateur mais envoie normalement ses requêtes au cloud d\'Anthropic. Les modèles Claude ne sont pas téléchargeables. Avec claude-code-local, Claude Code dialogue avec un autre modèle ouvert sur votre machine.
+- Puis-je utiliser claude-code-local sous Windows ou Linux ?
+- Oui, depuis la v0.5.0 (29 octobre 2026). Les deux utilisent llama.cpp au lieu de MLX. Il faut git, Python 3 et Claude Code.
+- Claude Code fonctionne-t-il plutôt avec oMLX ou Ollama ?
+- Oui, les deux proposent un point d\'accès au format Anthropic que Claude Code peut viser ; claude-code-local n\'est donc pas indispensable. Anthropic précise ne pas prendre en charge le routage de Claude Code vers des modèles non Claude via une passerelle.
+- Que faire quand Claude Code annonce que la limite de 5 heures est atteinte ?
+- Attendre la réinitialisation, payer un usage supplémentaire ou continuer en local : avec claude-code-local installé, tapez `exit` puis `keep going`.
+- Historique officiel des versions, de la v0.1.0 à la v1.0.0.
+- https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/quickstart.md
+- Guide de démarrage de claude-code-local
+- Démarrage manuel, changement de modèle et lanceurs qui définissent les variables de trafic.
+- https://code.claude.com/docs/en/llm-gateway
+- Documentation des passerelles Claude Code (Anthropic)
+- Déclaration d\'Anthropic : le routage de Claude Code vers des modèles non Claude n\'est pas pris en charge.
+- https://docs.ollama.com/api/anthropic-compatibility
+- Ollama : compatibilité Anthropic
+- Documentation d\'Ollama sur son API au format Anthropic.
+- 使用Apple Silicon Mac、Linux或Windows电脑，希望继续用Claude Code CLI、但改用本地开放权重模型而非Anthropic云端API的开发者
+- claude-code-local（[github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)）是一个免费、开源的非官方项目：你照常使用Anthropic的命令行工具[Claude Code](https://github.com/anthropics/claude-code)，回答问题的却是运行在你自己电脑上的开放权重模型，而不是Anthropic的云端API。它**并非Anthropic出品，与Anthropic没有官方关联，也未获其认可**，并且**不会*
+- claude-code-local是非官方开源服务器，让Claude Code CLI在Mac、Linux或Windows上用本地开放权重模型运行，而不是调用Anthropic的云端Claude。
+- **claude-code-local（[github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)）是免费、开源、非官方的第三方项目，并非Anthropic开发，与Anthropic没有官方关联或认可。** 本地服务器按Anthropic API格式应答，因此官方`claude` CLI可通过`ANTHROPIC_BASE_URL`指向你自己的电脑，由Qwen、Gemma等本地开放模型代替Claude回答。它在Apple Silicon Mac上使用MLX，在L
+- claude-code-local是免费、开源的非官方本地服务器，让Anthropic官方的Claude Code CLI配合本地运行的开放权重模型，而不是Anthropic的云端API。它支持Apple Silicon Mac（MLX）以及Linux和Windows（llama.cpp）。它不会离线运行Claude模型，也不是Anthropic的产品或关联产品。
+- MIT许可证下免费开源，由独立开发者Matt Macosko开发
+- 需要Apple Silicon（M1及以上）Mac和Python 3.12，或装有git、Python 3和Claude Code的Linux/Windows电脑
+- 不运行Claude：Claude Code的请求经由兼容Anthropic API的服务器发给本地开放模型
+- 按内存选模型：8 GB Mac用Qwen 3.5 2B，96 GB及以上用Qwen 3.8 27B
+- GitHub仓库（[github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)）有${st.zh('claude-code-local')}颗星，最新版本v1.0.0
+- Mac和Linux安装命令：`curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`
+- claude-code-local是免费、开源的非官方服务器，让Anthropic的Claude Code CLI在Mac、Linux或Windows上配合本地开放权重模型运行，而不使用Anthropic的Claude模型或云端API。
+- 它不会把Claude装进你的电脑。一个本地小服务器接收Claude Code的请求，转给运行在你自己硬件上的另一个开放AI模型，claude命令照常可用，且没有按token计费。
+- 兼容Anthropic API的本地服务器：Apple Silicon用MLX，Linux和Windows用llama.cpp
+- 需要Claude Code（Mac上缺失时安装脚本会自动添加），Mac还需Python 3.12
+- 安装脚本按内存选模型：8 GB Mac用Qwen 3.5 2B，96 GB及以上用Qwen 3.8 27B
+- 达到用量上限后：输入`exit`，再输入`keep going`，同一对话在本地模型或免费云端模型上继续
+- 隐私提示：并非所有启动器都会关闭Claude Code的后台流量，离线使用前请先看相关说明
+- GitHub仓库（[github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)）有${st.zh('claude-code-local')}颗星，最新版本v1.0.0（2026年11月3日）
+- **claude-code-local是本地服务器，不是聊天应用，也不是IDE。** 它位于Anthropic的[Claude Code](https://github.com/anthropics/claude-code) CLI与本地开放模型之间，按Anthropic Messages API格式应答，并把各模型自有的工具调用格式转换成Claude Code的工具调用。其[GitHub README](https://github.com/nicedreamzapp/claude-code-local)称其目标是在Claude用量耗尽后能在本地继续工作。
+- 核心功能：兼容Anthropic API的服务器（`proxy/server.py`），Claude Code通过`ANTHROPIC_BASE_URL`和`ANTHROPIC_API_KEY`连接；仅监听`127.0.0.1`
+- 推理引擎：Apple Silicon Mac使用[MLX](https://github.com/ml-explore/mlx)；Linux和Windows使用固定版本的[llama.cpp](https://github.com/ggml-org/llama.cpp)
+- 开发者：据README，是加利福尼亚州Humboldt的独立开发者Matt Macosko；其他贡献者也列在README中
+- Claude Code本身仍是Anthropic的程序。Mac上缺失时安装脚本会添加；Anthropic官方安装命令为`curl -fsSL https://claude.ai/install.sh | bash`。claude-code-local替换的是Claude Code所连接的服务器，而不是客户端。
+- GitHub仓库创建于**2026年3月26日**。到8月共发布三个版本，10月又发布五个，2026年11月发布v1.0.0。
+- v0.4.0与v0.4.1（2026年10月15日和25日）：解析器修复、`keep going`与安全修复
+- v0.4.0修复了服务器丢失工具调用或参数的问题，并加入`keep going`。v0.4.1修复了一个高危漏洞（[GHSA-xqc9-f3vr-p5pp](https://github.com/nicedreamzapp/claude-code-local/security/advisories/GHSA-xqc9-f3vr-p5pp)）：文件夹名称可通过用量上限钩子执行命令。旧版本用户请更新。
+- v0.5.0至v0.7.0（2026年10月29日至31日）：Linux、Windows、插件、小内存Mac
+- v0.5.0通过llama.cpp支持Linux和Windows，v0.6.0加入可安装插件（语音、浏览器、手机等），v0.7.0为8 GB和16 GB Mac增加模型档位和`doctor`检查脚本。
+- v1.0.0（2026年11月3日）：首个1.0版本
+- 把10月的工作归入同一版本号，服务器、安装脚本和doctor报告都会显示它。
+- 版本和日期来自[GitHub Releases页面](https://github.com/nicedreamzapp/claude-code-local/releases)。最新版本：v1.0.0，2026年11月3日；代码或文档最后修改：2026年12月10日。仓库有${st.zh('claude-code-local')}颗星（GitHub API）。
+- **Claude Code 本地重定向**——核心使用场景：照常使用 `claude` CLI，但让它由运行在你自己电脑上的模型作答，而不是 Anthropic 云端
+- **`keep going`**：达到用量上限后输入`exit`，再输入`keep going`，该文件夹最近的对话会在本地模型或免费的OpenRouter模型上继续。Mac上可用可选钩子自动完成
+- **浏览器插件**：本地模型可通过独立项目browser-agent操控你真实的Brave浏览器
+- **手机插件**（仅Mac）：用iPhone通过iMessage向Mac上的Claude Code发送指令
+- **流量隔离**：部分启动器会设置Claude Code的四个环境变量，关闭非必要的后台请求；可用`lsof -a -i -p "$(pgrep -d, -f claude)"`检查连接
+- 语音、浏览器、手机、远程屏幕和故障切换插件是同一开发者的独立项目。安装脚本可一并添加（Mac用`--with all`，Windows用`CCL_WITH=all`）；有些仅限Mac或仅限Windows。
+- Claude Code提示已达到用量上限。输入`exit`，再输入`keep going`并选择模型，同一对话继续进行。注意：免费云端模型会把对话发送给OpenRouter，只有本地选项才把对话留在你的电脑上。
+- 安装后，在开始本地会话前请自行设置四个流量变量，因为默认启动器并非都会设置（见常见错误）。启动模型，并用`lsof -a -i -p "$(pgrep -d, -f claude)"`确认唯一连接是`localhost:4000`。该检查只覆盖claude进程；要做到真正的物理隔离，请断开网络。
+- 在Mac上，`setup.sh`读取内存并选模型：16 GB的MacBook得到Qwen 3.5 4B（16K上下文），96 GB及以上得到Qwen 3.8 27B。小内存Mac上请一次只提一个明确步骤。
+- **claude-code-local通过脚本从源码安装。** Mac需要Apple Silicon（M1及以上）和Python 3.12；Linux和Windows需要git、Python 3和Claude Code。
+- `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`
+- `curl -fsSL https://claude.ai/install.sh | bash`
+- 这些单行命令会直接运行远程脚本。如想先阅读，可在Mac上克隆仓库并运行`bash setup.sh`。用`bash ~/claude-code-local/uninstall.sh`卸载。
+- 本地模型运行没有单次调用成本，只需使用你自己电脑的硬件和电力
+- **硬件需求取决于模型。** Mac上`setup.sh`按统一内存选择；Linux和Windows上安装脚本检查NVIDIA或AMD显卡，或CPU与内存。
+- Gemma 4 12B，4位（abliterated版）
+- Gemma 4 31B，4位（abliterated版）
+- Linux/Windows，24 GB NVIDIA
+- Linux/Windows，12 GB NVIDIA
+- **关于abliterated模型：** 对32至95 GB的Mac，安装脚本选择的是abliterated版本，即内置拒答被削弱；各模型的许可证仍然适用。可设置`MLX_MODEL`改用标准版。开发者在M4 Pro上报告：16 GB约占峰值10.6 GB、每秒22个token，8 GB为4.2 GB、每秒92个token。Qwen4 35B-A3B可用`bash scripts/download-and-import.sh qwen4`添加（4位，约32 GB）。PromptQuorum未测试这些模型和数据。
+- 这个项目是否适合你，取决于你是否特别希望在换用本地模型的同时，保留 Claude Code CLI 的工作流程，以及你是否具备合适的硬件（Apple Silicon Mac，或Linux/Windows电脑）。
+- 你有Apple Silicon Mac，或Linux、Windows电脑，且内存足以运行对你有用的模型
+- 你期望各系统都有Mac上的体验：`keep going`钩子、手机插件和故障切换仅限Mac，Linux和Windows使用llama.cpp而非MLX
+- **[oMLX](https://github.com/jundot/omlx)**：通用的Apple Silicon MLX服务器，带SSD缓存，同样提供Anthropic Messages API和针对Claude Code的优化，是最接近的MLX替代方案。见[oMLX评测](/zh/power-local-llm/omlx-review)。
+- **[Ollama](https://docs.ollama.com/api/anthropic-compatibility)**：支持部分Anthropic Messages API，可用`ANTHROPIC_BASE_URL=http://localhost:11434`让Claude Code直接连接；已经在用Ollama的话这是更简单的途径。
+- **[claude-code-router](https://github.com/musistudio/claude-code-router)**：把Claude Code的请求分发到多个本地或云端的提供商和模型。
+- 本地Claude Code会话是否好用，通常取决于以下几点。
+- 用`bash ~/claude-code-local/scripts/start-mlx-server.sh`启动服务器，然后在项目文件夹中运行`ANTHROPIC_BASE_URL=http://localhost:4000 ANTHROPIC_API_KEY=sk-local claude --model claude-sonnet-4-6`。模型名称只是标签，服务器用实际加载的模型应答。
+- 8 GB和16 GB档位的上下文上限为16K token。超出时Claude Code会压缩内容，可能丢失线索。请把请求写得简短具体。
+- 安装不会改动普通的`claude`命令。不带本地变量启动，即重新使用你的Anthropic套餐。
+- 选Ollama还是claude-code-local？
+- 开发者在Mac mini M4 Pro上的[自测](https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/vs-ollama.md)称，10个编码任务的通过率相近，典型任务在Qwen 3.5 2B上快2.8倍、4B上快1.2倍。这是开发者数据，PromptQuorum未测试。
+- Anthropic的[网关文档](https://code.claude.com/docs/en/llm-gateway)表示不支持把Claude Code接到非Claude模型。因此Claude Code更新后，本地配置的表现可能改变。
+- 即使设置了本地基础URL，Claude Code仍会在后台联系Anthropic，除非用这四个变量关闭：`CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS`。项目的[快速入门](https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/quickstart
+- claude-code-local（[github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)）是免费、开源的非官方本地服务器，让Anthropic的Claude Code CLI在Apple Silicon Mac、Linux和Windows上配合本地开放模型使用，而不是Anthropic的云端API。
+- Mac需要Apple Silicon（M1及以上）和Python 3.12，档位从8 GB起。Linux和Windows上安装脚本按NVIDIA或AMD显卡、或仅CPU选择llama.cpp模型。内存越大可用模型越大。
+- 可以，但并非每个启动器都自动做到。请设置四个变量`CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS`并用`lsof -a -i -p "$(pgrep -d, -f claude)"`检查。在`keep going`中选免费云端模型会把对话发给OpenRouter。
+- Mac和Linux：`curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`。Windows PowerShell：`irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`。在Mac上也可以克隆仓库、阅读`setup.sh`后运行`bash setup.sh`。
+- 在Mac上按内存选择Qwen 3.5 2B或4B、Gemma 4 12B或31B，或Qwen 3.8 27B。Qwen4 35B-A3B、Hermes 4 14B等其他模型可手动下载并指定。
+- 据项目README，是加利福尼亚州Humboldt的独立开发者Matt Macosko。README还列出了外部贡献者。
+- GitHub仓库创建于2026年3月26日，v0.1.0于2026年5月8日发布。当前版本为v1.0.0（2026年11月3日）。
+- Claude Code能在本地运行吗？我能在自己的电脑上运行Claude模型吗？
+- Claude Code这个程序运行在你的电脑上，但通常把请求发到Anthropic的云端。Claude模型无法下载。使用claude-code-local时，Claude Code对话的是你电脑上的另一个开放模型。
+- claude-code-local能在Windows或Linux上用吗？
+- 可以，从v0.5.0（2026年10月29日）起支持。两者使用llama.cpp而非MLX，需要git、Python 3和Claude Code。
+- Claude Code也能配合oMLX或Ollama吗？
+- 可以，两者都提供Anthropic风格的端点供Claude Code连接，所以claude-code-local并非必需。Anthropic声明不支持通过网关把Claude Code接到非Claude模型。
+- Claude Code提示达到5小时上限时怎么办？
+- 等待重置、付费增加用量，或在本地继续：装好claude-code-local后，输入`exit`，再输入`keep going`。
+- https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/quickstart.md
+- https://code.claude.com/docs/en/llm-gateway
+- Claude Code网关文档（Anthropic）
+- Anthropic声明不支持把Claude Code接到非Claude模型。
+- https://docs.ollama.com/api/anthropic-compatibility
+- Ollama关于其Anthropic风格API的文档。
+- Desarrolladores con Mac Apple Silicon, Linux o Windows que quieren seguir usando la CLI de Claude Code con un modelo de pesos abiertos ejecutado en local en vez de la API en la nube de Anthropic
+- claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) es un proyecto gratuito, de código abierto y no oficial que te permite seguir usando la herramienta de línea de comandos [Claude Code](https://github.com/anthropics/claude-code) de An
+- claude-code-local: servidor no oficial y de código abierto para usar la CLI de Claude Code en local con modelos abiertos en Mac, Linux o Windows.
+- **claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) es un proyecto de terceros gratuito, de código abierto y no oficial: no lo ha creado Anthropic ni está afiliado ni respaldado por Anthropic.** Un servidor local responde en el forma
+- claude-code-local es un servidor local gratuito, de código abierto y no oficial que permite que la CLI oficial de Claude Code de Anthropic funcione con un modelo de pesos abiertos en local en vez de la API en la nube de Anthropic. Se ejecuta en Mac con Apple Silicon (MLX), Linux y Windows (llama.cpp
+- Gratis y de código abierto con licencia MIT, creado por el desarrollador independiente Matt Macosko
+- Mac con Apple Silicon (M1 o posterior) y Python 3.12, o PC con Linux o Windows con git, Python 3 y Claude Code
+- No ejecuta Claude: las peticiones de Claude Code van a un modelo abierto local a través de un servidor compatible con la API de Anthropic
+- El modelo se elige según la memoria: de Qwen 3.5 2B en un Mac de 8 GB a Qwen 3.8 27B desde 96 GB
+- El repositorio de GitHub ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) tiene ${st.es('claude-code-local')} estrellas; última versión v1.0.0
+- Instalador para Mac y Linux: `curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`
+- Configuración: contexto, arranque manual y vuelta a la nube
+- claude-code-local es un servidor gratuito, de código abierto y no oficial que permite usar la CLI de Claude Code de Anthropic con un modelo de pesos abiertos alojado en local en Mac, Linux o Windows, en lugar del modelo Claude o la API en la nube de Anthropic.
+- No instala Claude en tu equipo. Un pequeño servidor local recibe las peticiones de Claude Code y las pasa a otro modelo de IA abierto que corre en tu propio hardware, así que el comando claude sigue funcionando sin pagar por token.
+- Servidor local compatible con la API de Anthropic: MLX en Apple Silicon, llama.cpp en Linux y Windows
+- Necesita Claude Code (el instalador lo añade en Mac si falta) y, en Mac, Python 3.12
+- La instalación elige modelo según la memoria: Qwen 3.5 2B (Mac de 8 GB) hasta Qwen 3.8 27B (96 GB o más)
+- Tras un límite de uso: escribe `exit` y luego `keep going`, y la misma conversación sigue en un modelo local o en uno gratuito en la nube
+- Privacidad: no todos los lanzadores desactivan el tráfico en segundo plano de Claude Code; revisa la parte sin conexión antes de confiar en ello
+- El repositorio de GitHub ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) tiene ${st.es('claude-code-local')} estrellas; última versión v1.0.0 (3 de noviembre de 2026)
+- **claude-code-local es un servidor local, no una app de chat ni un IDE.** Se sitúa entre la CLI [Claude Code](https://github.com/anthropics/claude-code) de Anthropic y un modelo abierto local, responde en el formato de la API Messages de Anthropic y convierte el formato de llamadas a herramientas de
+- Función principal: un servidor compatible con la API de Anthropic (`proxy/server.py`) al que Claude Code llega con las variables `ANTHROPIC_BASE_URL` y `ANTHROPIC_API_KEY`; solo escucha en `127.0.0.1`
+- Motor de inferencia: [MLX](https://github.com/ml-explore/mlx) en Mac con Apple Silicon; una compilación fijada de [llama.cpp](https://github.com/ggml-org/llama.cpp) en Linux y Windows
+- Desarrollador: Matt Macosko, desarrollador independiente de Humboldt, California, según el README; allí se citan otros colaboradores
+- Claude Code sigue siendo el programa de Anthropic. El instalador lo añade en Mac si falta; el comando de instalación de Anthropic es `curl -fsSL https://claude.ai/install.sh | bash`. claude-code-local sustituye el servidor con el que habla Claude Code, no el cliente.
+- El repositorio de GitHub se creó el **26 de marzo de 2026**. Tras tres versiones hasta agosto, el proyecto publicó cinco más en octubre y llegó a la v1.0.0 en noviembre de 2026.
+- v0.4.0 y v0.4.1 — 15 y 25 de octubre de 2026: arreglos del analizador, `keep going` y seguridad
+- La v0.4.0 corrigió casos en los que el servidor perdía llamadas a herramientas o argumentos y añadió `keep going`. La v0.4.1 corrigió un fallo de gravedad alta ([GHSA-xqc9-f3vr-p5pp](https://github.com/nicedreamzapp/claude-code-local/security/advisories/GHSA-xqc9-f3vr-p5pp)) por el que el nombre de 
+- v0.5.0 a v0.7.0 — del 29 al 31 de octubre de 2026: Linux, Windows, complementos y Mac pequeños
+- La v0.5.0 añadió Linux y Windows con llama.cpp, la v0.6.0 complementos instalables (voz, navegador, teléfono y otros) y la v0.7.0 niveles para Mac de 8 y 16 GB, además de un script de comprobación `doctor`.
+- v1.0.0 — 3 de noviembre de 2026: primera versión 1.0
+- Reúne el trabajo de octubre bajo un único número de versión, que muestran el servidor, los instaladores y el informe doctor.
+- Versiones y fechas de la [página de GitHub Releases](https://github.com/nicedreamzapp/claude-code-local/releases). Última versión: v1.0.0, 3 de noviembre de 2026; último cambio de código o documentación: 10 de diciembre de 2026. El repositorio tiene ${st.es('claude-code-local')} estrellas (API de Gi
+- **Claude Code, redirigido localmente** — el caso de uso principal: sigue usando la CLI `claude` exactamente como siempre, pero haz que responda desde un modelo que se ejecuta en tu propio equipo en lugar de la nube de Anthropic
+- **`keep going`** — tras un límite de uso, escribe `exit` y después `keep going`: la última conversación de esa carpeta sigue con un modelo local o uno gratuito de OpenRouter. En Mac, un hook opcional lo hace solo
+- **Complemento de navegador** — el modelo local puede manejar tu navegador Brave real mediante el proyecto aparte browser-agent
+- **Complemento de teléfono** — solo Mac: envía órdenes a Claude Code en tu Mac desde un iPhone por iMessage
+- **Aislamiento del tráfico** — algunos lanzadores fijan cuatro variables de Claude Code que desactivan llamadas en segundo plano no esenciales; comprueba las conexiones con `lsof -a -i -p "$(pgrep -d, -f claude)"`
+- Los complementos de voz, navegador, teléfono, pantalla remota y conmutación son proyectos aparte del mismo desarrollador. El instalador puede añadirlos (`--with all` en Mac, `CCL_WITH=all` en Windows); algunos son solo para Mac o solo para Windows.
+- Claude Code avisa de que has alcanzado tu límite de uso. Escribe `exit`, luego `keep going`, y elige un modelo: la misma conversación continúa. Ten en cuenta que un modelo gratuito en la nube envía la conversación a OpenRouter; solo las opciones locales la mantienen en tu equipo.
+- Configurar un entorno de programación sin conexión
+- Instálalo y define tú mismo las cuatro variables de tráfico antes de la sesión local, porque no todos los lanzadores por defecto las fijan (ver Errores comunes). Arranca el modelo y confirma con `lsof -a -i -p "$(pgrep -d, -f claude)"` que la única conexión es `localhost:4000`. Esa comprobación solo
+- En Mac, `setup.sh` lee la memoria y elige el modelo: un MacBook de 16 GB recibe Qwen 3.5 4B con 16K de contexto; un Mac de 96 GB o más, Qwen 3.8 27B. En Mac pequeños, pide un paso claro cada vez.
+- **claude-code-local se instala desde el código con un script.** En Mac necesita Apple Silicon (M1 o posterior) y Python 3.12; en Linux y Windows, git, Python 3 y Claude Code.
+- Instalador para Windows (PowerShell)
+- `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`
+- `curl -fsSL https://claude.ai/install.sh | bash`
+- Estos comandos de una línea ejecutan directamente un script remoto. Si prefieres leerlo antes, clona el repositorio y ejecuta `bash setup.sh` en Mac. `bash ~/claude-code-local/uninstall.sh` elimina la instalación.
+- Los modelos locales se ejecutan sin costo por token, usando el hardware y la electricidad de tu propio equipo
+- **El hardware necesario depende del modelo.** En Mac, `setup.sh` elige según la memoria unificada; en Linux y Windows el instalador revisa la GPU NVIDIA o AMD, o la CPU y la RAM.
+- Qwen 3.5 2B, 8 bits, contexto 16K
+- Qwen 3.5 4B, bf16, contexto 16K
+- Gemma 4 12B, 4 bits (versión abliterada)
+- Gemma 4 31B, 4 bits (versión abliterada)
+- Linux / Windows, NVIDIA 24 GB
+- Linux / Windows, NVIDIA 12 GB
+- **Sobre los modelos abliterados:** para Mac de 32 a 95 GB, el script de instalación elige versiones abliteradas, con las negativas integradas reducidas; la licencia de cada modelo sigue vigente. Define `MLX_MODEL` para usar una versión estándar. Datos del desarrollador en un M4 Pro: unos 10.6 GB de 
+- Que este proyecto te resulte útil depende de si específicamente quieres mantener el flujo de trabajo de la CLI de Claude Code mientras cambias a un modelo local, y de si tienes un hardware adecuado (Mac con Apple Silicon, o PC con Linux o Windows).
+- Tienes un Mac con Apple Silicon, o un PC con Linux o Windows, con memoria suficiente para un modelo que te resulte útil
+- Esperas la experiencia de Mac en todos los sistemas: el hook de `keep going`, el complemento de teléfono y la conmutación son solo para Mac, y Linux y Windows usan llama.cpp en lugar de MLX
+- **[oMLX](https://github.com/jundot/omlx)** — un servidor MLX general para Apple Silicon con caché en SSD que también ofrece la API Messages de Anthropic y optimizaciones para Claude Code; la alternativa MLX más cercana. Ver la [reseña de oMLX](/es/power-local-llm/omlx-review).
+- **[Ollama](https://docs.ollama.com/api/anthropic-compatibility)** — admite parte de la API Messages de Anthropic, así que Claude Code puede apuntar directamente con `ANTHROPIC_BASE_URL=http://localhost:11434`; la vía más simple si ya usas Ollama.
+- **[claude-code-router](https://github.com/musistudio/claude-code-router)** — reparte las peticiones de Claude Code entre varios proveedores y modelos, locales o en la nube.
+- Notas de configuración: contexto, arranque manual y vuelta a Claude
+- Estos puntos suelen decidir si una sesión local de Claude Code es utilizable.
+- Inicia el servidor con `bash ~/claude-code-local/scripts/start-mlx-server.sh` y después, en la carpeta del proyecto, ejecuta `ANTHROPIC_BASE_URL=http://localhost:4000 ANTHROPIC_API_KEY=sk-local claude --model claude-sonnet-4-6`. El nombre del modelo es solo una etiqueta; el servidor responde con el 
+- Ventana de contexto en Mac pequeños
+- Los niveles de 8 y 16 GB limitan el contexto a 16K tokens. Si una tarea lo supera, Claude Code compacta y puede perder el hilo. Haz peticiones cortas y concretas.
+- Volver a Claude en la nube
+- La instalación no cambia el comando `claude`. Si lo arrancas sin las variables locales, vuelve a usar tu plan de Anthropic.
+- ¿Ollama o claude-code-local?
+- El [benchmark del desarrollador](https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/vs-ollama.md) en un Mac mini M4 Pro indica tasas de acierto similares en 10 tareas de código y una tarea típica terminada 2.8x más rápido con claude-code-local en Qwen 3.5 2B y 1.2x en el 4B. Son datos
+- La [documentación de pasarelas](https://code.claude.com/docs/en/llm-gateway) de Anthropic dice que no admite dirigir Claude Code a modelos que no sean Claude. Una actualización de Claude Code puede cambiar el comportamiento de las configuraciones locales.
+- Claude Code hace llamadas en segundo plano a Anthropic incluso con una URL base local, salvo que cuatro variables las desactiven: `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS`. La [guí
+- claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) es un servidor local gratuito, de código abierto y no oficial que permite que la CLI de Claude Code de Anthropic funcione con un modelo abierto local en vez de la API en la nube de An
+- En Mac, Apple Silicon (M1 o posterior) y Python 3.12; los niveles empiezan en 8 GB. En Linux y Windows el instalador elige un modelo de llama.cpp según la GPU NVIDIA o AMD, o solo para la CPU. Con más memoria caben modelos mayores.
+- Puede, pero no automáticamente en todos los lanzadores. Define las cuatro variables `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS` y compruébalo con `lsof -a -i -p "$(pgrep -d, -f claud
+- Mac y Linux: `curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`. Windows PowerShell: `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`. En Mac también puedes clonar el repositorio, leer `setup.sh` y ejecu
+- En Mac, la instalación elige según la memoria Qwen 3.5 2B o 4B, Gemma 4 12B o 31B, o Qwen 3.8 27B. Otros modelos, como Qwen4 35B-A3B y Hermes 4 14B, se pueden descargar y seleccionar a mano.
+- Matt Macosko, desarrollador independiente de Humboldt, California, según el README del proyecto. El README también cita colaboradores externos.
+- El repositorio de GitHub se creó el 26 de marzo de 2026 y la v0.1.0 llegó el 8 de mayo de 2026. La versión actual es la v1.0.0 (3 de noviembre de 2026).
+- ¿Claude Code se ejecuta en local? ¿Puedo ejecutar un modelo Claude en mi equipo?
+- El programa Claude Code se ejecuta en tu equipo, pero normalmente envía las peticiones a la nube de Anthropic. Los modelos Claude no se pueden descargar. Con claude-code-local, Claude Code habla con otro modelo abierto en tu máquina.
+- ¿Puedo usar claude-code-local en Windows o Linux?
+- Sí, desde la v0.5.0 (29 de octubre de 2026). Ambos usan llama.cpp en lugar de MLX. Necesitas git, Python 3 y Claude Code.
+- ¿Claude Code funciona también con oMLX u Ollama?
+- Sí, ambos ofrecen un punto de acceso al estilo de Anthropic al que puede apuntar Claude Code, así que claude-code-local no es imprescindible. Anthropic indica que no admite dirigir Claude Code a modelos que no sean Claude a través de una pasarela.
+- ¿Qué hago cuando Claude Code dice que se alcanzó el límite de 5 horas?
+- Esperar al reinicio, pagar uso extra o seguir en local: con claude-code-local instalado, escribe `exit` y luego `keep going`.
+- Historial oficial de versiones, de la v0.1.0 a la v1.0.0.
+- https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/quickstart.md
+- Guía de inicio de claude-code-local
+- Arranque manual, cambio de modelo y qué lanzadores fijan las variables de tráfico.
+- https://code.claude.com/docs/en/llm-gateway
+- Documentación de pasarelas de Claude Code (Anthropic)
+- Anthropic declara que no admite dirigir Claude Code a modelos que no sean Claude.
+- https://docs.ollama.com/api/anthropic-compatibility
+- Ollama: compatibilidad con Anthropic
+- Documentación de Ollama sobre su API al estilo de Anthropic.
+- Apple Silicon Mac、Linux、Windows PCで、AnthropicのクラウドAPIではなくローカルのオープンウェイトモデルを使ってClaude Code CLIを使い続けたい開発者
+- claude-code-local（[github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)）は、無料・オープンソースの非公式プロジェクトです。Anthropicのコマンドラインツール[Claude Code](https://github.com/anthropics/claude-code)をそのまま使いながら、AnthropicのクラウドAPIの代わりに自分のコンピューターで動くオープンウェイトモデルに回答させます。**Anthropicが作ったものでは
+- claude-code-localは非公式のオープンソースサーバーです。Mac、Linux、Windowsで、Claude Code CLIをローカルのオープンモデルで動かせます。
+- **claude-code-local（[github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)）は無料・オープンソースの非公式な第三者プロジェクトで、Anthropicが開発したものではなく、提携や推奨の関係もありません。** ローカルサーバーがAnthropic API形式で応答するため、公式の`claude` CLIを`ANTHROPIC_BASE_URL`で自分のマシンに向けると、Claudeの代わりにQwenやGemmaなどのローカルのオープンモデル
+- claude-code-localは無料・オープンソースの非公式ローカルサーバーです。Anthropic公式のClaude Code CLIを、AnthropicのクラウドAPIではなくローカルのオープンウェイトモデルで使えるようにします。Apple Silicon Mac（MLX）、Linux、Windows（llama.cpp）で動きます。AnthropicのClaudeモデルをオフラインで動かすものではなく、Anthropic製でも提携製品でもありません。
+- MITライセンスの無料オープンソース。独立開発者Matt Macoskoが開発
+- Apple Silicon（M1以降）のMacとPython 3.12、またはgit・Python 3・Claude Codeを入れたLinux／Windows PC
+- Claudeは動きません。Claude Codeのリクエストは、Anthropic API互換サーバー経由でローカルのオープンモデルに送られます
+- モデルはメモリで決まります。8 GBのMacはQwen 3.5 2B、96 GB以上はQwen 3.8 27B
+- GitHubリポジトリ（[github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)）のスター数は${st.ja('claude-code-local')}、最新版はv1.0.0
+- MacとLinux用インストーラー：`curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`
+- 設定メモ：コンテキスト、手動起動、クラウドへの復帰
+- claude-code-localは無料・オープンソースの非公式サーバーで、AnthropicのClaudeモデルやクラウドAPIの代わりに、Mac・Linux・Windows上のローカルなオープンウェイトモデルでClaude Code CLIを動かします。
+- Claudeがパソコンに入るわけではありません。小さなローカルサーバーがClaude Codeのリクエストを受け取り、自分のハードウェアで動く別のオープンなAIモデルに渡すので、claudeコマンドはトークン課金なしで使い続けられます。
+- Anthropic API互換のローカルサーバー。Apple SiliconはMLX、LinuxとWindowsはllama.cpp
+- Claude Codeが必要（Macでは未導入ならインストーラーが追加）。MacではPython 3.12も必要
+- セットアップがメモリに応じてモデルを選びます（8 GB MacはQwen 3.5 2B、96 GB以上はQwen 3.8 27B）
+- 使用上限に達したら`exit`、続けて`keep going`。同じ会話をローカルまたは無料クラウドモデルで続けられます
+- プライバシー注意：Claude Codeのバックグラウンド通信を止めないランチャーもあります。オフライン利用前に確認してください
+- GitHubリポジトリ（[github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)）のスター数は${st.ja('claude-code-local')}、最新版はv1.0.0（2026年11月3日）
+- **claude-code-localはローカルサーバーで、チャットアプリでもIDEでもありません。** Anthropicの[Claude Code](https://github.com/anthropics/claude-code) CLIとローカルのオープンモデルの間に入り、Anthropic Messages API形式で応答し、各モデル独自のツール呼び出し形式をClaude Codeのツール呼び出しに変換します。[GitHubのREADME](https://github.com/nicedreamzapp/claude-code-local)では、Claudeの利用枠を使い切った
+- 中心機能：Anthropic API互換サーバー（`proxy/server.py`）。Claude Codeは`ANTHROPIC_BASE_URL`と`ANTHROPIC_API_KEY`で接続します。待ち受けは`127.0.0.1`のみです
+- 推論エンジン：Apple Silicon Macは[MLX](https://github.com/ml-explore/mlx)、LinuxとWindowsはバージョンを固定した[llama.cpp](https://github.com/ggml-org/llama.cpp)
+- 開発者：READMEによればカリフォルニア州Humboldtの独立開発者Matt Macosko。ほかの貢献者もREADMEに記載されています
+- Claude Code本体はAnthropicのプログラムのままです。Macで未導入の場合はインストーラーが追加します。Anthropic公式のインストールコマンドは`curl -fsSL https://claude.ai/install.sh | bash`です。claude-code-localが置き換えるのはClaude Codeの接続先サーバーで、クライアントではありません。
+- GitHubリポジトリは**2026年3月26日**に作成されました。8月までに3回のリリースがあり、10月にさらに5回、2026年11月にv1.0.0が公開されました。
+- v0.4.0・v0.4.1（2026年10月15日・25日）：パーサー修正、`keep going`、セキュリティ修正
+- v0.4.0はサーバーがツール呼び出しや引数を取りこぼす不具合を直し、`keep going`を追加しました。v0.4.1は、フォルダ名を使って上限フック経由でコマンドが実行され得る深刻度「高」の脆弱性（[GHSA-xqc9-f3vr-p5pp](https://github.com/nicedreamzapp/claude-code-local/security/advisories/GHSA-xqc9-f3vr-p5pp)）を修正しました。以前の版は更新してください。
+- v0.5.0～v0.7.0（2026年10月29～31日）：Linux、Windows、アドオン、小型Mac
+- v0.5.0でllama.cppによるLinuxとWindowsに対応し、v0.6.0で追加機能（音声、ブラウザ、電話など）、v0.7.0で8 GB・16 GB Mac向けの区分と確認スクリプト`doctor`が加わりました。
+- v1.0.0（2026年11月3日）：最初の1.0版
+- 10月の変更を一つのバージョン番号にまとめたもので、サーバー、インストーラー、doctorレポートに表示されます。
+- バージョンと日付は[GitHub Releasesページ](https://github.com/nicedreamzapp/claude-code-local/releases)によります。最新版はv1.0.0（2026年11月3日）、コードまたはドキュメントの最終更新は2026年12月10日です。リポジトリのスター数は${st.ja('claude-code-local')}です（GitHub API）。
+- **Claude Codeのローカルへのリダイレクト** — コアとなる使い方: `claude` CLIをこれまで通り使い続けながら、Anthropicのクラウドではなく自分のコンピューター上で動くモデルに答えさせる
+- **`keep going`**：使用上限後に`exit`、続けて`keep going`と入力すると、そのフォルダの直前の会話をローカルモデルか無料のOpenRouterモデルで再開します。Macでは任意のフックで自動化できます
+- **ブラウザ追加機能**：別プロジェクトのbrowser-agentを通じて、ローカルモデルが実際のBraveブラウザを操作できます
+- **電話追加機能**（Macのみ）：iPhoneからiMessageでMac上のClaude Codeに指示を送れます
+- **通信の分離**：一部のランチャーはClaude Codeの4つの環境変数を設定し、不要なバックグラウンド通信を止めます。接続は`lsof -a -i -p "$(pgrep -d, -f claude)"`で確認できます
+- 音声、ブラウザ、電話、リモート画面、フェイルオーバーの追加機能は、同じ開発者の別プロジェクトです。インストーラーで追加できます（Macは`--with all`、Windowsは`CCL_WITH=all`）。Mac専用やWindows専用のものもあります。
+- Claude Codeが使用上限に達したと表示します。`exit`、続けて`keep going`と入力してモデルを選ぶと、同じ会話が続きます。無料クラウドモデルを選ぶと会話はOpenRouterに送られます。マシン内にとどまるのはローカルの選択肢だけです。
+- インストール後、ローカルセッションを始める前に4つの通信変数を自分で設定してください。標準ランチャーがすべて設定するわけではありません（よくある間違いを参照）。モデルを起動し、`lsof -a -i -p "$(pgrep -d, -f claude)"`で接続が`localhost:4000`だけであることを確認します。この確認はclaudeプロセスのみが対象です。本当のエアギャップにはネットワークを切断してください。
+- Macでは`setup.sh`がメモリを読んでモデルを選びます。16 GBのMacBookはQwen 3.5 4B（コンテキスト16K）、96 GB以上のMacはQwen 3.8 27Bです。小型Macでは一度に一つの明確な作業を依頼してください。
+- **claude-code-localはスクリプトでソースからインストールします。** MacではApple Silicon（M1以降）とPython 3.12、LinuxとWindowsではgit、Python 3、Claude Codeが必要です。
+- Windows用インストーラー（PowerShell）
+- `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`
+- `curl -fsSL https://claude.ai/install.sh | bash`
+- これらのワンライナーは外部のスクリプトを直接実行します。先に内容を読みたい場合は、Macでリポジトリをクローンして`bash setup.sh`を実行してください。`bash ~/claude-code-local/uninstall.sh`でアンインストールできます。
+- ローカルモデルは自分のコンピューターのハードウェアと電力を使うため、トークンごとの課金は発生しない
+- **必要なハードウェアはモデルによって変わります。** Macでは`setup.sh`がユニファイドメモリで選び、LinuxとWindowsではインストーラーがNVIDIA／AMD GPU、またはCPUとRAMを調べます。
+- Qwen 3.5 2B（8ビット、16Kコンテキスト）
+- Qwen 3.5 4B（bf16、16Kコンテキスト）
+- Gemma 4 12B（4ビット、abliterated版）
+- Gemma 4 31B（4ビット、abliterated版）
+- Linux/Windows NVIDIA 24 GB
+- Linux/Windows NVIDIA 12 GB
+- **abliteratedモデルについて：** 32～95 GBのMacでは、セットアップスクリプトは組み込みの拒否動作を弱めたabliterated版を選びます。各モデルのライセンスは引き続き適用されます。標準版を使うには`MLX_MODEL`を指定してください。開発者によるM4 Proでの数値は、16 GBでピーク約10.6 GB・毎秒22トークン、8 GBで4.2 GB・毎秒92トークンです。Qwen4 35B-A3Bは`bash scripts/download-and-import.sh qwen4`で追加できます（4ビット、約32 GB）。PromptQuorumはこれらのモデルや
+- このプロジェクトが合うかどうかは、Claude Code CLIのワークフローを維持したまま特にローカルモデルに切り替えたいかどうか、そして適したハードウェア（Apple Silicon Mac、またはLinux／Windows PC）を持っているかどうかにかかっています。
+- Apple Silicon Mac、またはLinux／Windows PCがあり、実用になるモデルを動かせるメモリがある
+- どのOSでもMacと同じ体験を期待する場合：`keep going`のフック、電話機能、フェイルオーバーはMac専用で、LinuxとWindowsはMLXではなくllama.cppを使います
+- **[oMLX](https://github.com/jundot/omlx)**：SSDキャッシュを備えた汎用のApple Silicon向けMLXサーバー。Anthropic Messages APIとClaude Code向け最適化もあり、MLXでは最も近い代替です。[oMLXレビュー](/ja/power-local-llm/omlx-review)を参照。
+- **[Ollama](https://docs.ollama.com/api/anthropic-compatibility)**：Anthropic Messages APIの一部に対応し、`ANTHROPIC_BASE_URL=http://localhost:11434`でClaude Codeを直接向けられます。すでにOllamaを使っているなら手軽な方法です。
+- **[claude-code-router](https://github.com/musistudio/claude-code-router)**：Claude Codeのリクエストを、ローカルやクラウドの複数のプロバイダーとモデルに振り分けます。
+- 設定メモ：コンテキスト長、手動起動、Claudeへの切り戻し
+- このセクションでは、ローカルのClaude Codeが実用になるかを左右する点をまとめます。
+- `bash ~/claude-code-local/scripts/start-mlx-server.sh`でサーバーを起動し、プロジェクトのフォルダで`ANTHROPIC_BASE_URL=http://localhost:4000 ANTHROPIC_API_KEY=sk-local claude --model claude-sonnet-4-6`を実行します。モデル名はラベルにすぎず、サーバーは読み込んだモデルで応答します。
+- 8 GBと16 GBの区分はコンテキストが16Kトークンまでです。超えるとClaude Codeが圧縮し、流れを見失うことがあります。依頼は短く具体的にしてください。
+- インストールしても通常の`claude`コマンドは変わりません。ローカル用の変数なしで起動すれば、Anthropicのプランを使います。
+- Ollamaとclaude-code-localのどちらか
+- Mac mini M4 Proでの[開発者自身のベンチマーク](https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/vs-ollama.md)では、10件のコーディング課題の成功率はほぼ同じで、典型的な課題の完了はQwen 3.5 2Bで2.8倍、4Bで1.2倍claude-code-localが速いと報告されています。開発者の数値で、PromptQuorumはテストしていません。
+- Anthropicの[ゲートウェイ文書](https://code.claude.com/docs/en/llm-gateway)は、非ClaudeモデルへのClaude Codeの接続をサポートしないとしています。Claude Codeの更新でローカル構成の動作が変わる可能性があります。
+- ローカルのベースURLを設定しても、次の4つの変数で止めない限り、Claude CodeはAnthropicへのバックグラウンド通信を行います：`CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS`。プロジェクトの[クイックスタート](https://github.com/nicedreamzapp/claude-code-loc
+- claude-code-local（[github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)）は無料・オープンソースの非公式ローカルサーバーで、Apple Silicon Mac、Linux、Windowsで、AnthropicのClaude Code CLIをクラウドAPIではなくローカルのオープンモデルで使えるようにします。
+- MacではApple Silicon（M1以降）とPython 3.12が必要で、区分は8 GBからあります。LinuxとWindowsではインストーラーがNVIDIA／AMD GPUまたはCPU向けのllama.cppモデルを選びます。メモリが多いほど大きなモデルを使えます。
+- 可能ですが、すべてのランチャーで自動的にそうなるわけではありません。4つの変数`CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS`を設定し、`lsof -a -i -p "$(pgrep -d, -f claude)"`で確認してください。`keep going`で無料クラウドモデルを選ぶと会話はOpenRouterに送られます
+- MacとLinux：`curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`。Windows PowerShell：`irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`。Macではリポジトリをクローンし、`setup.sh`を読んでから`bash setup.sh`を実行する方法もあります。
+- Macではメモリに応じてQwen 3.5の2Bか4B、Gemma 4の12Bか31B、またはQwen 3.8 27Bが選ばれます。Qwen4 35B-A3BやHermes 4 14Bなどは手動でダウンロードして指定できます。
+- プロジェクトのREADMEによれば、カリフォルニア州Humboldtの独立開発者Matt Macoskoです。READMEには外部の貢献者も記載されています。
+- GitHubリポジトリは2026年3月26日に作成され、v0.1.0は2026年5月8日に公開されました。現在の版はv1.0.0（2026年11月3日）です。
+- Claude Codeはローカルで動きますか。Claudeモデルを自分のPCで実行できますか。
+- Claude Codeというプログラムは手元のPCで動きますが、通常はリクエストをAnthropicのクラウドに送ります。Claudeモデルはダウンロードできません。claude-code-localを使うと、Claude Codeは手元の別のオープンモデルとやり取りします。
+- claude-code-localはWindowsやLinuxで使えますか。
+- はい。v0.5.0（2026年10月29日）から対応しています。MLXではなくllama.cppを使います。git、Python 3、Claude Codeが必要です。
+- Claude CodeはoMLXやOllamaでも使えますか。
+- はい。どちらもAnthropic形式のエンドポイントがあり、Claude Codeを向けられるので、claude-code-localは必須ではありません。Anthropicは、ゲートウェイ経由でClaude Codeを非Claudeモデルに接続することをサポートしないと述べています。
+- Claude Codeに5時間の上限に達したと表示されたらどうすればよいですか。
+- リセットを待つ、追加利用分を支払う、またはローカルで続けます。claude-code-localを入れていれば、`exit`に続けて`keep going`と入力します。
+- v0.1.0からv1.0.0までの公式リリース履歴。
+- https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/quickstart.md
+- claude-code-local クイックスタート
+- 手動起動、モデル切り替え、通信変数を設定するランチャーの説明。
+- https://code.claude.com/docs/en/llm-gateway
+- Claude Codeのゲートウェイ文書（Anthropic）
+- 非ClaudeモデルへのClaude Codeの接続はサポートしないというAnthropicの記述。
+- https://docs.ollama.com/api/anthropic-compatibility
+- Anthropic形式APIに関するOllamaの文書。
+- Apple Silicon Mac, Linux 또는 Windows PC에서 Anthropic 클라우드 API 대신 로컬 오픈 웨이트 모델로 Claude Code CLI를 계속 사용하려는 개발자
+- claude-code-local([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local))은 무료 오픈소스 비공식 프로젝트입니다. Anthropic의 명령줄 도구 [Claude Code](https://github.com/anthropics/claude-code)를 그대로 사용하되, Anthropic 클라우드 API 대신 사용자의 컴퓨터에서 실행되는 오픈 웨이트 모델이 답합니다. **Anthropic이 만든 것이 아니
+- claude-code-local은 비공식 오픈소스 서버로, Claude Code CLI를 Mac, Linux, Windows에서 로컬 오픈 모델로 실행하게 해 줍니다.
+- **claude-code-local([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local))은 무료 오픈소스 비공식 서드파티 프로젝트이며, Anthropic이 만들지 않았고 공식 제휴나 승인 관계도 없습니다.** 로컬 서버가 Anthropic API 형식으로 응답하므로 공식 `claude` CLI를 `ANTHROPIC_BASE_URL`로 내 컴퓨터에 연결하면 Claude 대신 Qwen이나 Gemma 같은 로컬 오픈 
+- claude-code-local은 무료 오픈소스 비공식 로컬 서버로, Anthropic 공식 Claude Code CLI가 Anthropic 클라우드 API 대신 로컬 오픈 웨이트 모델과 작동하게 합니다. Apple Silicon Mac(MLX)과 Linux, Windows(llama.cpp)에서 실행됩니다. Claude 모델을 오프라인으로 실행하지 않으며 Anthropic이 만들었거나 제휴한 제품이 아닙니다.
+- MIT 라이선스의 무료 오픈소스이며 독립 개발자 Matt Macosko가 개발합니다
+- Apple Silicon(M1 이상) Mac과 Python 3.12, 또는 git, Python 3, Claude Code가 설치된 Linux/Windows PC가 필요합니다
+- Claude는 실행되지 않으며 Claude Code의 요청은 Anthropic API 호환 서버를 거쳐 로컬 오픈 모델로 갑니다
+- 메모리에 따라 모델이 정해집니다. 8 GB Mac은 Qwen 3.5 2B, 96 GB 이상은 Qwen 3.8 27B입니다
+- GitHub 저장소([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local))의 스타는 ${st.ko('claude-code-local')}개이며 최신 버전은 v1.0.0입니다
+- Mac·Linux 설치 명령: `curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`
+- 설정 참고: 컨텍스트, 수동 실행, 클라우드 복귀
+- claude-code-local은 무료 오픈소스 비공식 서버로, Anthropic의 Claude 모델이나 클라우드 API 대신 Mac, Linux, Windows의 로컬 오픈 웨이트 모델로 Claude Code CLI를 실행합니다.
+- Claude가 컴퓨터에 설치되는 것은 아닙니다. 작은 로컬 서버가 Claude Code의 요청을 받아 내 하드웨어에서 동작하는 다른 오픈 AI 모델에 전달하므로, 토큰 요금 없이 claude 명령을 계속 사용할 수 있습니다.
+- Anthropic API 호환 로컬 서버: Apple Silicon은 MLX, Linux와 Windows는 llama.cpp
+- Claude Code가 필요합니다(Mac에 없으면 설치 스크립트가 추가). Mac에는 Python 3.12도 필요합니다
+- 설치 스크립트가 메모리에 맞춰 모델을 고릅니다. 8 GB Mac은 Qwen 3.5 2B, 96 GB 이상은 Qwen 3.8 27B입니다
+- 사용 한도에 도달하면 `exit` 후 `keep going`을 입력합니다. 같은 대화가 로컬 또는 무료 클라우드 모델에서 이어집니다
+- 개인정보 주의: 모든 실행기가 Claude Code의 백그라운드 통신을 끄지는 않으므로 오프라인 사용 전에 확인하십시오
+- GitHub 저장소([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local))의 스타는 ${st.ko('claude-code-local')}개이며 최신 버전은 v1.0.0(2026년 11월 3일)입니다
+- **claude-code-local은 로컬 서버이며 채팅 앱이나 IDE가 아닙니다.** Anthropic의 [Claude Code](https://github.com/anthropics/claude-code) CLI와 로컬 오픈 모델 사이에서 Anthropic Messages API 형식으로 응답하고, 모델마다 다른 도구 호출 형식을 Claude Code의 도구 호출로 바꿉니다. [GitHub README](https://github.com/nicedreamzapp/claude-code-local)는 Claude 사용량이 소진되었을
+- 핵심 기능: Anthropic API 호환 서버(`proxy/server.py`). Claude Code는 `ANTHROPIC_BASE_URL`과 `ANTHROPIC_API_KEY`로 연결하며 서버는 `127.0.0.1`에서만 수신합니다
+- 추론 엔진: Apple Silicon Mac은 [MLX](https://github.com/ml-explore/mlx), Linux와 Windows는 버전이 고정된 [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- 개발자: README에 따르면 캘리포니아 Humboldt의 독립 개발자 Matt Macosko이며, 다른 기여자도 README에 적혀 있습니다
+- Claude Code 자체는 그대로 Anthropic의 프로그램입니다. Mac에 없으면 설치 스크립트가 추가하며, Anthropic의 공식 설치 명령은 `curl -fsSL https://claude.ai/install.sh | bash`입니다. claude-code-local이 바꾸는 것은 Claude Code가 접속하는 서버이지 클라이언트가 아닙니다.
+- GitHub 저장소는 **2026년 3월 26일**에 만들어졌습니다. 8월까지 세 번 릴리스한 뒤 10월에 다섯 번 더 출시했고 2026년 11월에 v1.0.0이 나왔습니다.
+- v0.4.0, v0.4.1 — 2026년 10월 15일과 25일: 파서 수정, `keep going`, 보안 수정
+- v0.4.0은 서버가 도구 호출이나 인자를 누락하던 문제를 고치고 `keep going`을 추가했습니다. v0.4.1은 폴더 이름이 한도 훅을 통해 명령을 실행할 수 있던 심각도 높음 취약점([GHSA-xqc9-f3vr-p5pp](https://github.com/nicedreamzapp/claude-code-local/security/advisories/GHSA-xqc9-f3vr-p5pp))을 수정했습니다. 이전 설치본은 업데이트하십시오.
+- v0.5.0~v0.7.0 — 2026년 10월 29~31일: Linux, Windows, 추가 기능, 소형 Mac
+- v0.5.0은 llama.cpp로 Linux와 Windows를 지원하고, v0.6.0은 음성·브라우저·전화 등 추가 기능을, v0.7.0은 8 GB·16 GB Mac용 모델 구간과 점검 스크립트 `doctor`를 추가했습니다.
+- v1.0.0 — 2026년 11월 3일: 첫 1.0 버전
+- 10월 작업을 하나의 버전 번호로 묶었으며 서버, 설치 스크립트, doctor 보고서에 표시됩니다.
+- 버전과 날짜는 [GitHub Releases 페이지](https://github.com/nicedreamzapp/claude-code-local/releases) 기준입니다. 최신 버전은 v1.0.0(2026년 11월 3일), 코드나 문서의 마지막 변경은 2026년 12월 10일입니다. 저장소의 스타는 ${st.ko('claude-code-local')}개입니다(GitHub API).
+- **로컬로 리디렉션된 Claude Code** — 핵심 사용 사례: `claude` CLI를 평소와 똑같이 사용하되, Anthropic의 클라우드 대신 사용자 자신의 컴퓨터에서 실행되는 모델이 응답하도록 함
+- **`keep going`** — 사용 한도 후 `exit`, 이어서 `keep going`을 입력하면 해당 폴더의 마지막 대화가 로컬 모델이나 무료 OpenRouter 모델에서 이어집니다. Mac에서는 선택형 훅으로 자동화할 수 있습니다
+- **브라우저 추가 기능** — 별도 프로젝트 browser-agent를 통해 로컬 모델이 실제 Brave 브라우저를 조작할 수 있습니다
+- **전화 추가 기능** — Mac 전용: iPhone에서 iMessage로 Mac의 Claude Code에 명령을 보냅니다
+- **통신 격리** — 일부 실행기는 Claude Code 환경 변수 네 개를 설정해 불필요한 백그라운드 통신을 끕니다. 연결은 `lsof -a -i -p "$(pgrep -d, -f claude)"`로 확인합니다
+- 음성, 브라우저, 전화, 원격 화면, 장애 전환 추가 기능은 같은 개발자의 별도 프로젝트입니다. 설치 스크립트로 함께 추가할 수 있으며(Mac은 `--with all`, Windows는 `CCL_WITH=all`), 일부는 Mac 또는 Windows 전용입니다.
+- Claude Code가 사용 한도에 도달했다고 알립니다. `exit` 후 `keep going`을 입력하고 모델을 고르면 같은 대화가 이어집니다. 무료 클라우드 모델은 대화를 OpenRouter로 보내며, 로컬 선택지만 대화를 내 컴퓨터에 남깁니다.
+- 설치한 뒤 로컬 세션을 시작하기 전에 통신 변수 네 개를 직접 설정하십시오. 기본 실행기가 모두 설정하지는 않습니다(흔한 실수 참고). 모델을 실행하고 `lsof -a -i -p "$(pgrep -d, -f claude)"`로 연결이 `localhost:4000`뿐인지 확인합니다. 이 확인은 claude 프로세스만 대상으로 합니다. 진정한 에어갭이 필요하면 네트워크를 끊으십시오.
+- Mac에서는 `setup.sh`가 메모리를 읽고 모델을 고릅니다. 16 GB MacBook은 Qwen 3.5 4B(컨텍스트 16K), 96 GB 이상 Mac은 Qwen 3.8 27B입니다. 소형 Mac에서는 한 번에 한 단계씩 분명하게 요청하십시오.
+- **claude-code-local은 스크립트로 소스에서 설치합니다.** Mac은 Apple Silicon(M1 이상)과 Python 3.12, Linux와 Windows는 git, Python 3, Claude Code가 필요합니다.
+- Windows 설치 스크립트(PowerShell)
+- `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`
+- `curl -fsSL https://claude.ai/install.sh | bash`
+- 이 한 줄 명령은 원격 스크립트를 바로 실행합니다. 먼저 읽어 보려면 Mac에서 저장소를 복제해 `bash setup.sh`를 실행하십시오. `bash ~/claude-code-local/uninstall.sh`로 제거합니다.
+- 로컬 모델은 사용자 자신의 컴퓨터 하드웨어와 전기를 사용하므로 토큰당 비용이 발생하지 않음
+- **필요한 하드웨어는 모델에 따라 다릅니다.** Mac에서는 `setup.sh`가 통합 메모리로 고르고, Linux와 Windows에서는 설치 스크립트가 NVIDIA·AMD GPU 또는 CPU와 RAM을 확인합니다.
+- Qwen 3.5 2B, 8비트, 컨텍스트 16K
+- Qwen 3.5 4B, bf16, 컨텍스트 16K
+- Gemma 4 12B, 4비트(abliterated 빌드)
+- Gemma 4 31B, 4비트(abliterated 빌드)
+- Linux/Windows, NVIDIA 24 GB
+- Linux/Windows, NVIDIA 12 GB
+- **abliterated 모델 안내:** 32~95 GB Mac에서 설치 스크립트가 고르는 것은 내장된 거부 동작을 줄인 abliterated 빌드이며, 각 모델의 라이선스는 그대로 적용됩니다. 표준 빌드를 쓰려면 `MLX_MODEL`을 지정하십시오. 개발자가 M4 Pro에서 밝힌 값은 16 GB에서 최대 약 10.6 GB와 초당 22토큰, 8 GB에서 4.2 GB와 초당 92토큰입니다. Qwen4 35B-A3B는 `bash scripts/download-and-import.sh qwen4`로 추가합니다(4비트, 약 32 GB). 
+- 이 프로젝트가 적합한지는 Claude Code CLI 워크플로를 유지하면서 로컬 모델로 전환하고자 하는지, 그리고 적합한 하드웨어(Apple Silicon Mac 또는 Linux·Windows PC)를 보유하고 있는지에 따라 달라집니다.
+- 쓸 만한 모델을 돌릴 메모리를 갖춘 Apple Silicon Mac 또는 Linux·Windows PC가 있는 경우
+- 모든 운영체제에서 Mac과 같은 경험을 기대하는 경우: `keep going` 훅, 전화 기능, 장애 전환은 Mac 전용이며 Linux와 Windows는 MLX 대신 llama.cpp를 씁니다
+- **[oMLX](https://github.com/jundot/omlx)** — SSD 캐시를 갖춘 범용 Apple Silicon MLX 서버로, Anthropic Messages API와 Claude Code 최적화도 제공합니다. MLX 기반으로는 가장 가까운 대안입니다. [oMLX 리뷰](/ko/power-local-llm/omlx-review)를 참고하십시오.
+- **[Ollama](https://docs.ollama.com/api/anthropic-compatibility)** — Anthropic Messages API 일부를 지원하므로 `ANTHROPIC_BASE_URL=http://localhost:11434`로 Claude Code를 바로 연결할 수 있습니다. 이미 Ollama를 쓴다면 더 간단한 방법입니다.
+- **[claude-code-router](https://github.com/musistudio/claude-code-router)** — Claude Code 요청을 로컬과 클라우드의 여러 제공자와 모델로 나눠 보냅니다.
+- 설정 참고: 컨텍스트 창, 수동 실행, Claude로 복귀
+- 로컬 Claude Code 세션이 쓸 만한지는 대개 다음 항목에서 갈립니다.
+- `bash ~/claude-code-local/scripts/start-mlx-server.sh`로 서버를 시작한 뒤 프로젝트 폴더에서 `ANTHROPIC_BASE_URL=http://localhost:4000 ANTHROPIC_API_KEY=sk-local claude --model claude-sonnet-4-6`를 실행합니다. 모델 이름은 표시용일 뿐이며 서버는 불러온 모델로 응답합니다.
+- 8 GB와 16 GB 구간은 컨텍스트가 16K 토큰으로 제한됩니다. 넘치면 Claude Code가 압축하면서 흐름을 놓칠 수 있으므로 요청을 짧고 구체적으로 하십시오.
+- 설치해도 일반 `claude` 명령은 바뀌지 않습니다. 로컬 변수 없이 실행하면 다시 Anthropic 요금제를 사용합니다.
+- Ollama와 claude-code-local 중 무엇을 쓸까
+- Mac mini M4 Pro에서 한 [개발자 자체 벤치마크](https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/vs-ollama.md)는 코딩 과제 10개의 통과율이 비슷했고, 일반적인 과제가 Qwen 3.5 2B에서 2.8배, 4B에서 1.2배 빨리 끝났다고 밝힙니다. 개발자 수치이며 PromptQuorum은 테스트하지 않았습니다.
+- Anthropic의 [게이트웨이 문서](https://code.claude.com/docs/en/llm-gateway)는 Claude가 아닌 모델로의 연결을 지원하지 않는다고 밝힙니다. 따라서 Claude Code 업데이트에 따라 로컬 구성의 동작이 달라질 수 있습니다.
+- 로컬 기본 URL을 설정해도 다음 네 변수로 끄지 않으면 Claude Code는 Anthropic에 백그라운드 통신을 합니다: `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS`. 프로젝트의 [빠른 시작 문서](https://github.com/nicedreamzapp/claude-code-loca
+- claude-code-local([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local))은 무료 오픈소스 비공식 로컬 서버로, Apple Silicon Mac, Linux, Windows에서 Anthropic의 Claude Code CLI가 Anthropic 클라우드 API 대신 로컬 오픈 모델과 작동하게 합니다.
+- Mac은 Apple Silicon(M1 이상)과 Python 3.12가 필요하며 모델 구간은 8 GB부터입니다. Linux와 Windows에서는 설치 스크립트가 NVIDIA·AMD GPU 또는 CPU에 맞는 llama.cpp 모델을 고릅니다. 메모리가 클수록 큰 모델을 쓸 수 있습니다.
+- 가능하지만 모든 실행기에서 자동으로 되지는 않습니다. 네 변수 `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS`를 설정하고 `lsof -a -i -p "$(pgrep -d, -f claude)"`로 확인하십시오. `keep going`에서 무료 클라우드 모델을 고르면 대화가 OpenRouter로 
+- Mac과 Linux: `curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`. Windows PowerShell: `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`. Mac에서는 저장소를 복제해 `setup.sh`를 읽은 뒤 `bash setup.sh`를 실행할 수도 있습니다.
+- Mac에서는 메모리에 따라 Qwen 3.5 2B 또는 4B, Gemma 4 12B 또는 31B, Qwen 3.8 27B가 선택됩니다. Qwen4 35B-A3B와 Hermes 4 14B 같은 다른 모델은 직접 내려받아 지정할 수 있습니다.
+- 프로젝트 README에 따르면 캘리포니아 Humboldt의 독립 개발자 Matt Macosko입니다. README에는 외부 기여자도 적혀 있습니다.
+- GitHub 저장소는 2026년 3월 26일에 생성되었고 v0.1.0은 2026년 5월 8일에 나왔습니다. 현재 버전은 v1.0.0(2026년 11월 3일)입니다.
+- Claude Code는 로컬에서 실행됩니까? 내 컴퓨터에서 Claude 모델을 돌릴 수 있습니까?
+- Claude Code 프로그램은 내 컴퓨터에서 실행되지만 보통 요청을 Anthropic 클라우드로 보냅니다. Claude 모델은 내려받을 수 없습니다. claude-code-local을 쓰면 Claude Code는 내 컴퓨터의 다른 오픈 모델과 대화합니다.
+- claude-code-local을 Windows나 Linux에서 쓸 수 있습니까?
+- 네, v0.5.0(2026년 10월 29일)부터 가능합니다. MLX 대신 llama.cpp를 사용하며 git, Python 3, Claude Code가 필요합니다.
+- Claude Code를 oMLX나 Ollama와도 쓸 수 있습니까?
+- 네, 두 도구 모두 Claude Code가 연결할 수 있는 Anthropic 형식 엔드포인트를 제공하므로 claude-code-local이 필수는 아닙니다. Anthropic은 게이트웨이를 통해 Claude Code를 Claude가 아닌 모델에 연결하는 것을 지원하지 않는다고 밝힙니다.
+- Claude Code에서 5시간 한도에 도달했다고 하면 어떻게 합니까?
+- 초기화를 기다리거나 추가 사용분을 결제하거나 로컬에서 계속합니다. claude-code-local이 설치되어 있으면 `exit` 후 `keep going`을 입력합니다.
+- v0.1.0부터 v1.0.0까지의 공식 릴리스 기록입니다.
+- https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/quickstart.md
+- 수동 실행, 모델 전환, 통신 변수를 설정하는 실행기에 관한 설명입니다.
+- https://code.claude.com/docs/en/llm-gateway
+- Claude Code 게이트웨이 문서(Anthropic)
+- Claude가 아닌 모델로의 연결을 지원하지 않는다는 Anthropic의 설명입니다.
+- https://docs.ollama.com/api/anthropic-compatibility
+- Anthropic 형식 API에 관한 Ollama 문서입니다.
+- مطوّرون على Mac بشريحة Apple Silicon أو Linux أو Windows يريدون مواصلة استخدام واجهة سطر الأوامر Claude Code مع نموذج مفتوح الأوزان يعمل محليًا بدلًا من واجهة Anthropic السحابية
+- claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) مشروع مجاني ومفتوح المصدر وغير رسمي، يتيح لك مواصلة استخدام أداة سطر الأوامر [Claude Code](https://github.com/anthropics/claude-code) من Anthropic بينما يجيب نموذج مفتوح الأوزان يعمل 
+- claude-code-local خادم مفتوح المصدر غير رسمي يتيح تشغيل واجهة Claude Code مع نماذج مفتوحة محلية على Mac أو Linux أو Windows.
+- **claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) مشروع طرف ثالث مجاني ومفتوح المصدر وغير رسمي: لم تطوّره Anthropic ولا تربطه بها صلة أو تأييد رسمي.** يردّ خادم محلي بصيغة واجهة Anthropic البرمجية، فيمكنك توجيه أداة `claude` الرسمي
+- claude-code-local خادم محلي مجاني ومفتوح المصدر وغير رسمي يتيح لواجهة Claude Code الرسمية من Anthropic العمل مع نموذج مفتوح الأوزان محليًا بدلًا من واجهة Anthropic السحابية. يعمل على Mac بشريحة Apple Silicon (MLX) وعلى Linux وWindows (llama.cpp). لا يشغّل نموذج Claude دون اتصال، وليس من Anthropic ول
+- مجاني ومفتوح المصدر برخصة MIT، ويطوّره المطوّر المستقل Matt Macosko
+- Mac بشريحة Apple Silicon (M1 أو أحدث) مع Python 3.12، أو حاسوب Linux/Windows مع git وPython 3 وClaude Code
+- لا يشغّل Claude: تذهب طلبات Claude Code إلى نموذج مفتوح محلي عبر خادم متوافق مع واجهة Anthropic
+- يُختار النموذج حسب الذاكرة: من Qwen 3.5 2B على Mac بسعة 8 GB إلى Qwen 3.8 27B من 96 GB فأكثر
+- يعرض مستودع GitHub ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) ${st.ar('claude-code-local')} نجمة، وآخر إصدار v1.0.0
+- أمر التثبيت على Mac وLinux: `curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`
+- ملاحظات الإعداد: السياق والتشغيل اليدوي والعودة للسحابة
+- claude-code-local خادم مجاني ومفتوح المصدر وغير رسمي يشغّل واجهة Claude Code من Anthropic مع نموذج مفتوح الأوزان مستضاف محليًا على Mac أو Linux أو Windows بدلًا من نموذج Claude أو واجهة Anthropic السحابية.
+- لا يضع Claude على حاسوبك. يستقبل خادم محلي صغير طلبات Claude Code ويمررها إلى نموذج ذكاء اصطناعي مفتوح آخر يعمل على عتادك، فيستمر أمر claude في العمل دون فاتورة لكل رمز.
+- خادم محلي متوافق مع واجهة Anthropic: MLX على Apple Silicon وllama.cpp على Linux وWindows
+- يحتاج إلى Claude Code (يضيفه المثبّت على Mac إن كان غائبًا)، وإلى Python 3.12 على Mac
+- يختار الإعداد النموذج حسب الذاكرة: Qwen 3.5 2B (Mac بسعة 8 GB) حتى Qwen 3.8 27B (96 GB فأكثر)
+- بعد بلوغ حد الاستخدام: اكتب `exit` ثم `keep going` فتستمر المحادثة نفسها على نموذج محلي أو سحابي مجاني
+- تنبيه للخصوصية: ليست كل أدوات التشغيل توقف اتصالات Claude Code في الخلفية، فراجع ذلك قبل الاعتماد على العمل دون اتصال
+- يعرض مستودع GitHub ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) ${st.ar('claude-code-local')} نجمة، وآخر إصدار v1.0.0 (3 نوفمبر 2026)
+- **claude-code-local خادم محلي، وليس تطبيق محادثة ولا بيئة تطوير.** يقع بين واجهة [Claude Code](https://github.com/anthropics/claude-code) من Anthropic ونموذج مفتوح محلي، ويردّ بصيغة Anthropic Messages API، ويحوّل صيغة استدعاء الأدوات الخاصة بكل نموذج إلى استدعاءات Claude Code. يصفه [ملف README على G
+- الوظيفة الأساسية: خادم متوافق مع واجهة Anthropic (`proxy/server.py`) يصل إليه Claude Code عبر `ANTHROPIC_BASE_URL` و`ANTHROPIC_API_KEY`، ولا يستمع إلا على `127.0.0.1`
+- محرك الاستدلال: [MLX](https://github.com/ml-explore/mlx) على Mac بشريحة Apple Silicon، ونسخة مثبتة الإصدار من [llama.cpp](https://github.com/ggml-org/llama.cpp) على Linux وWindows
+- المطوّر: بحسب ملف README هو Matt Macosko، مطوّر مستقل في Humboldt بولاية كاليفورنيا، ويُذكر هناك مساهمون آخرون
+- يظل Claude Code برنامج Anthropic. يضيفه المثبّت على Mac إن كان غائبًا، وأمر التثبيت الرسمي من Anthropic هو `curl -fsSL https://claude.ai/install.sh | bash`. يستبدل claude-code-local الخادم الذي يتحدث إليه Claude Code، لا العميل نفسه.
+- أُنشئ مستودع GitHub في **26 مارس 2026**. بعد ثلاثة إصدارات حتى أغسطس، صدرت خمسة أخرى في أكتوبر ثم v1.0.0 في نوفمبر 2026.
+- v0.4.0 وv0.4.1 — 15 و25 أكتوبر 2026: إصلاحات المحلل و`keep going` وإصلاح أمني
+- أصلح v0.4.0 حالات كان الخادم يُسقط فيها استدعاءات أدوات أو معاملاتها وأضاف `keep going`. وأغلق v0.4.1 ثغرة عالية الخطورة ([GHSA-xqc9-f3vr-p5pp](https://github.com/nicedreamzapp/claude-code-local/security/advisories/GHSA-xqc9-f3vr-p5pp)) كان اسم مجلد يستطيع عبرها تنفيذ أمر من خلال خطاف حد الاستخدام. 
+- من v0.5.0 إلى v0.7.0 — من 29 إلى 31 أكتوبر 2026: Linux وWindows والإضافات وأجهزة Mac الصغيرة
+- أضاف v0.5.0 دعم Linux وWindows عبر llama.cpp، وv0.6.0 إضافات قابلة للتثبيت (الصوت والمتصفح والهاتف وغيرها)، وv0.7.0 فئات نماذج لأجهزة 8 و16 GB وسكربت فحص باسم `doctor`.
+- v1.0.0 — 3 نوفمبر 2026: أول إصدار 1.0
+- يجمع عمل أكتوبر تحت رقم إصدار واحد يظهر في الخادم وأدوات التثبيت وتقرير doctor.
+- الإصدارات والتواريخ من [صفحة GitHub Releases](https://github.com/nicedreamzapp/claude-code-local/releases). آخر إصدار: v1.0.0 في 3 نوفمبر 2026، وآخر تعديل على الكود أو التوثيق: 10 ديسمبر 2026. يعرض المستودع ${st.ar('claude-code-local')} نجمة (واجهة GitHub البرمجية).
+- **توجيه Claude Code محليًا** — الاستخدام الأساسي: الاستمرار في استخدام أداة `claude` تمامًا كالمعتاد، لكن مع رد يأتي من نموذج يعمل على حاسوبك بدلًا من سحابة Anthropic
+- **`keep going`** — بعد بلوغ حد الاستخدام اكتب `exit` ثم `keep going` فتُستأنف آخر محادثة في المجلد على نموذج محلي أو نموذج مجاني من OpenRouter. على Mac يمكن لخطاف اختياري أن يفعل ذلك تلقائيًا
+- **إضافة المتصفح** — يستطيع النموذج المحلي التحكم في متصفح Brave الحقيقي لديك عبر المشروع المنفصل browser-agent
+- **إضافة الهاتف** — على Mac فقط: إرسال أوامر إلى Claude Code على جهازك من iPhone عبر iMessage
+- **عزل الاتصالات** — تضبط بعض أدوات التشغيل أربعة متغيرات في Claude Code توقف الاتصالات غير الضرورية في الخلفية، وتحقق من الاتصالات بـ `lsof -a -i -p "$(pgrep -d, -f claude)"`
+- إضافات الصوت والمتصفح والهاتف والشاشة البعيدة والتحويل عند الفشل مشاريع منفصلة للمطوّر نفسه. يستطيع المثبّت إضافتها (`--with all` على Mac و`CCL_WITH=all` على Windows)، وبعضها لـ Mac فقط أو لـ Windows فقط.
+- يعلن Claude Code بلوغك حد الاستخدام. اكتب `exit` ثم `keep going` واختر نموذجًا فتستمر المحادثة نفسها. انتبه: النموذج السحابي المجاني يرسل المحادثة إلى OpenRouter، والخيارات المحلية وحدها تبقيها على جهازك.
+- إعداد بيئة برمجة تعمل دون اتصال
+- ثبّت المشروع ثم اضبط بنفسك متغيرات الاتصال الأربعة قبل الجلسة المحلية، لأن أدوات التشغيل الافتراضية لا تضبطها كلها (راجع الأخطاء الشائعة). شغّل النموذج وتأكد بـ `lsof -a -i -p "$(pgrep -d, -f claude)"` من أن الاتصال الوحيد هو `localhost:4000`. يشمل هذا الفحص عملية claude فقط؛ وللعزل الفعلي افصل الشب
+- على Mac يقرأ `setup.sh` الذاكرة ويختار النموذج: جهاز MacBook بسعة 16 GB يحصل على Qwen 3.5 4B بسياق 16K، وجهاز بسعة 96 GB فأكثر على Qwen 3.8 27B. على الأجهزة الصغيرة اطلب خطوة واضحة واحدة كل مرة.
+- **يُثبَّت claude-code-local من المصدر بسكربت.** على Mac يلزم Apple Silicon (M1 أو أحدث) وPython 3.12، وعلى Linux وWindows يلزم git وPython 3 وClaude Code.
+- مثبّت Windows (PowerShell)
+- `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`
+- `curl -fsSL https://claude.ai/install.sh | bash`
+- تنفذ هذه الأوامر ذات السطر الواحد سكربتًا بعيدًا مباشرة. إن أردت قراءته أولًا فانسخ المستودع على Mac وشغّل `bash setup.sh`. يزيل الأمر `bash ~/claude-code-local/uninstall.sh` التثبيت.
+- تعمل النماذج المحلية دون أي تكلفة لكل رمز (token)، باستخدام عتاد حاسوبك وكهربائه
+- **يتوقف العتاد المطلوب على النموذج.** على Mac يختار `setup.sh` حسب الذاكرة الموحدة، وعلى Linux وWindows يفحص المثبّت بطاقة NVIDIA أو AMD، أو المعالج والذاكرة.
+- Qwen 3.5 2B بدقة 8 بت وسياق 16K
+- Qwen 3.5 4B بصيغة bf16 وسياق 16K
+- Gemma 4 12B بدقة 4 بت (نسخة abliterated)
+- Gemma 4 31B بدقة 4 بت (نسخة abliterated)
+- Linux / Windows مع NVIDIA 24 GB
+- Linux / Windows مع NVIDIA 12 GB
+- **ملاحظة عن نماذج abliterated:** لأجهزة Mac من 32 إلى 95 GB يختار سكربت الإعداد نسخًا abliterated، أي أن حالات الرفض المدمجة فيها مخففة، وتظل رخصة كل نموذج سارية. اضبط `MLX_MODEL` لاستخدام نسخة قياسية. بحسب المطوّر على M4 Pro: ذروة تقارب 10.6 GB و22 رمزًا في الثانية مع 16 GB، و4.2 GB و92 رمزًا في ال
+- يعتمد مدى ملاءمة هذا المشروع لك على ما إذا كنت ترغب تحديدًا في الاحتفاظ بسير عمل أداة Claude Code CLI مع استبدال النموذج بنموذج محلي، وما إذا كنت تملك العتاد المناسب (جهاز Mac بشريحة Apple Silicon أو حاسوب Linux أو Windows).
+- لديك Mac بشريحة Apple Silicon أو حاسوب Linux أو Windows بذاكرة تكفي لنموذج تراه مفيدًا
+- إن كنت تنتظر تجربة Mac على كل الأنظمة: خطاف `keep going` وإضافة الهاتف والتحويل عند الفشل لـ Mac فقط، ويستخدم Linux وWindows أداة llama.cpp بدلًا من MLX
+- **[oMLX](https://github.com/jundot/omlx)** — خادم MLX عام لأجهزة Apple Silicon مع تخزين مؤقت على SSD، ويقدم أيضًا Anthropic Messages API وتحسينات لـ Claude Code، وهو أقرب بديل قائم على MLX. راجع [مراجعة oMLX](/ar/power-local-llm/omlx-review).
+- **[Ollama](https://docs.ollama.com/api/anthropic-compatibility)** — يدعم جزءًا من Anthropic Messages API، فيمكن توجيه Claude Code إليه مباشرة بـ `ANTHROPIC_BASE_URL=http://localhost:11434`، وهو الطريق الأبسط إن كنت تستخدم Ollama بالفعل.
+- **[claude-code-router](https://github.com/musistudio/claude-code-router)** — يوزّع طلبات Claude Code على عدة مزودين ونماذج محلية أو سحابية.
+- ملاحظات الإعداد: نافذة السياق والتشغيل اليدوي والعودة إلى Claude
+- تحدد هذه النقاط عادةً ما إذا كانت جلسة Claude Code المحلية صالحة للعمل.
+- شغّل الخادم بـ `bash ~/claude-code-local/scripts/start-mlx-server.sh` ثم نفّذ في مجلد مشروعك `ANTHROPIC_BASE_URL=http://localhost:4000 ANTHROPIC_API_KEY=sk-local claude --model claude-sonnet-4-6`. اسم النموذج مجرد تسمية، فالخادم يرد بالنموذج الذي حمّله.
+- نافذة السياق على أجهزة Mac الصغيرة
+- تحدد فئتا 8 و16 GB السياق عند 16K رمز. المهمة التي تتجاوزه تجعل Claude Code يضغط السياق وقد يفقد التسلسل، فاجعل طلباتك قصيرة ومحددة.
+- العودة إلى Claude السحابي
+- لا يغيّر التثبيت أمر `claude` العادي. عند تشغيله دون المتغيرات المحلية يستخدم اشتراكك لدى Anthropic من جديد.
+- Ollama أم claude-code-local؟
+- يذكر [الاختبار الذي أجراه المطوّر](https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/vs-ollama.md) على Mac mini M4 Pro معدلات نجاح متقاربة في 10 مهام برمجية، وأن المهمة المعتادة انتهت أسرع بـ 2.8 مرة على Qwen 3.5 2B و1.2 مرة على 4B مع claude-code-local. هذه أرقام المطوّر ولم تختبرها 
+- يفيد [توثيق البوابات](https://code.claude.com/docs/en/llm-gateway) من Anthropic بأنها لا تدعم توجيه Claude Code إلى نماذج غير Claude، لذا قد يغيّر تحديث لـ Claude Code سلوك الإعدادات المحلية.
+- يجري Claude Code اتصالات خلفية بـ Anthropic حتى مع عنوان أساسي محلي، ما لم توقفها أربعة متغيرات: `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS`. يذكر [دليل البدء السريع](https://github.
+- claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) خادم محلي مجاني ومفتوح المصدر وغير رسمي يتيح لواجهة Claude Code من Anthropic العمل مع نموذج مفتوح محلي بدلًا من واجهة Anthropic السحابية على Mac بشريحة Apple Silicon وعلى Linux وWindo
+- على Mac يلزم Apple Silicon (M1 أو أحدث) وPython 3.12، وتبدأ الفئات من 8 GB. على Linux وWindows يختار المثبّت نموذج llama.cpp المناسب لبطاقة NVIDIA أو AMD أو للمعالج وحده. ذاكرة أكبر تسمح بنماذج أكبر.
+- يمكنه ذلك، لكن ليس تلقائيًا في كل أدوات التشغيل. اضبط المتغيرات الأربعة `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS` وتحقق بـ `lsof -a -i -p "$(pgrep -d, -f claude)"`. اختيار نموذج سح
+- Mac وLinux: `curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`. Windows PowerShell: `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`. على Mac يمكنك أيضًا نسخ المستودع وقراءة `setup.sh` ثم تشغيل `bash set
+- على Mac يختار الإعداد حسب الذاكرة Qwen 3.5 بحجم 2B أو 4B، أو Gemma 4 بحجم 12B أو 31B، أو Qwen 3.8 27B. يمكن تنزيل نماذج أخرى مثل Qwen4 35B-A3B وHermes 4 14B واختيارها يدويًا.
+- بحسب ملف README للمشروع هو Matt Macosko، مطوّر مستقل في Humboldt بولاية كاليفورنيا. ويذكر الملف أيضًا مساهمين خارجيين.
+- أُنشئ مستودع GitHub في 26 مارس 2026، وصدر v0.1.0 في 8 مايو 2026. الإصدار الحالي v1.0.0 (3 نوفمبر 2026).
+- هل يعمل Claude Code محليًا؟ هل يمكنني تشغيل نموذج Claude على حاسوبي؟
+- يعمل برنامج Claude Code على حاسوبك لكنه يرسل الطلبات عادة إلى سحابة Anthropic. لا يمكن تنزيل نماذج Claude. مع claude-code-local يتحدث Claude Code إلى نموذج مفتوح آخر على جهازك.
+- هل يمكن استخدام claude-code-local على Windows أو Linux؟
+- نعم، منذ v0.5.0 (29 أكتوبر 2026). كلاهما يستخدم llama.cpp بدلًا من MLX، ويلزم git وPython 3 وClaude Code.
+- هل يعمل Claude Code مع oMLX أو Ollama بدلًا من ذلك؟
+- نعم، كلاهما يوفر نقطة وصول بصيغة Anthropic يمكن توجيه Claude Code إليها، لذا فإن claude-code-local ليس ضروريًا. وتقول Anthropic إنها لا تدعم توجيه Claude Code إلى نماذج غير Claude عبر بوابة.
+- ماذا أفعل حين يقول Claude Code إن حد الخمس ساعات قد بُلغ؟
+- انتظر إعادة الضبط أو ادفع مقابل استخدام إضافي أو تابع محليًا: بعد تثبيت claude-code-local اكتب `exit` ثم `keep going`.
+- سجل الإصدارات الرسمي من v0.1.0 إلى v1.0.0.
+- https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/quickstart.md
+- دليل البدء السريع لـ claude-code-local
+- التشغيل اليدوي وتبديل النماذج وأدوات التشغيل التي تضبط متغيرات الاتصال.
+- https://code.claude.com/docs/en/llm-gateway
+- توثيق بوابات Claude Code (Anthropic)
+- تصريح Anthropic بأنها لا تدعم توجيه Claude Code إلى نماذج غير Claude.
+- https://docs.ollama.com/api/anthropic-compatibility
+- Ollama: التوافق مع Anthropic
+- توثيق Ollama لواجهته بصيغة Anthropic.
+- Desenvolvedores com Mac Apple Silicon, Linux ou Windows que querem continuar usando a CLI do Claude Code com um modelo open-weight local em vez da API na nuvem da Anthropic
+- O claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) é um projeto gratuito, open source e não oficial que permite continuar usando a ferramenta de linha de comando [Claude Code](https://github.com/anthropics/claude-code) da Anthropic 
+- claude-code-local: servidor open source não oficial que roda a CLI do Claude Code com modelos abertos locais em um computador com Mac, Linux ou Windows.
+- **O claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) é um projeto de terceiros gratuito, open source e não oficial — não é feito pela Anthropic nem afiliado ou endossado por ela.** Um servidor local responde no formato da API da Ant
+- O claude-code-local é um servidor local gratuito, open source e não oficial que permite à CLI oficial do Claude Code, da Anthropic, trabalhar com um modelo open-weight local em vez da API na nuvem da Anthropic. Roda em Macs Apple Silicon (MLX), Linux e Windows (llama.cpp). Não executa o modelo Claud
+- Gratuito e open source sob licença MIT, criado pelo desenvolvedor independente Matt Macosko
+- Mac com Apple Silicon (M1 ou mais novo) e Python 3.12, ou PC Linux/Windows com git, Python 3 e Claude Code
+- Não roda o Claude: os pedidos do Claude Code vão para um modelo aberto local por um servidor compatível com a API da Anthropic
+- Modelo escolhido pela memória: de Qwen 3.5 2B em um Mac de 8 GB a Qwen 3.8 27B a partir de 96 GB
+- O repositório no GitHub ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) tem ${st.pt('claude-code-local')} estrelas; versão mais recente v1.0.0
+- Instalador para Mac e Linux: `curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`
+- Configuração: contexto, início manual e volta à nuvem
+- O claude-code-local é um servidor gratuito, open source e não oficial que permite usar a CLI do Claude Code da Anthropic com um modelo open-weight hospedado localmente em Mac, Linux ou Windows, em vez do modelo Claude ou da API na nuvem da Anthropic.
+- Ele não coloca o Claude no seu computador. Um pequeno servidor local recebe os pedidos do Claude Code e os repassa a outro modelo de IA aberto rodando no seu próprio hardware, então o comando claude continua funcionando sem cobrança por token.
+- Servidor local compatível com a API da Anthropic: MLX no Apple Silicon, llama.cpp no Linux e no Windows
+- Precisa do Claude Code (o instalador o adiciona no Mac se faltar) e, no Mac, do Python 3.12
+- A instalação escolhe o modelo pela memória: Qwen 3.5 2B (Mac de 8 GB) até Qwen 3.8 27B (96 GB ou mais)
+- Após um limite de uso: digite `exit` e depois `keep going`, e a mesma conversa continua em um modelo local ou gratuito na nuvem
+- Privacidade: nem todo inicializador desliga o tráfego em segundo plano do Claude Code — confira a parte offline antes de confiar
+- O repositório no GitHub ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) tem ${st.pt('claude-code-local')} estrelas; versão mais recente v1.0.0 (3 de novembro de 2026)
+- **O claude-code-local é um servidor local, não um app de chat nem um IDE.** Ele fica entre a CLI [Claude Code](https://github.com/anthropics/claude-code) da Anthropic e um modelo aberto local, responde no formato da API Messages da Anthropic e converte o formato de chamada de ferramentas de cada mod
+- Função principal: um servidor compatível com a API da Anthropic (`proxy/server.py`) que o Claude Code acessa pelas variáveis `ANTHROPIC_BASE_URL` e `ANTHROPIC_API_KEY`; escuta apenas em `127.0.0.1`
+- Motor de inferência: [MLX](https://github.com/ml-explore/mlx) em Macs Apple Silicon; uma versão fixada do [llama.cpp](https://github.com/ggml-org/llama.cpp) no Linux e no Windows
+- Desenvolvedor: Matt Macosko, desenvolvedor independente de Humboldt, Califórnia, segundo o README; outros colaboradores são citados lá
+- O Claude Code continua sendo o programa da Anthropic. O instalador o adiciona no Mac se faltar; o comando de instalação da Anthropic é `curl -fsSL https://claude.ai/install.sh | bash`. O claude-code-local substitui o servidor com o qual o Claude Code conversa, não o cliente.
+- O repositório no GitHub foi criado em **26 de março de 2026**. Depois de três versões até agosto, o projeto lançou mais cinco em outubro e chegou à v1.0.0 em novembro de 2026.
+- v0.4.0 e v0.4.1 — 15 e 25 de outubro de 2026: correções no parser, `keep going` e segurança
+- A v0.4.0 corrigiu casos em que o servidor perdia chamadas de ferramentas ou argumentos e adicionou o `keep going`. A v0.4.1 corrigiu uma falha de gravidade alta ([GHSA-xqc9-f3vr-p5pp](https://github.com/nicedreamzapp/claude-code-local/security/advisories/GHSA-xqc9-f3vr-p5pp)) em que o nome de uma pa
+- v0.5.0 a v0.7.0 — 29 a 31 de outubro de 2026: Linux, Windows, complementos e Macs pequenos
+- A v0.5.0 trouxe Linux e Windows via llama.cpp, a v0.6.0 complementos instaláveis (voz, navegador, telefone e outros) e a v0.7.0 níveis para Macs de 8 e 16 GB, além de um script de verificação `doctor`.
+- v1.0.0 — 3 de novembro de 2026: primeira versão 1.0
+- Reúne o trabalho de outubro sob um único número de versão, exibido pelo servidor, pelos instaladores e pelo relatório doctor.
+- Versões e datas da [página GitHub Releases](https://github.com/nicedreamzapp/claude-code-local/releases). Versão mais recente: v1.0.0, 3 de novembro de 2026; última mudança de código ou documentação: 10 de dezembro de 2026. O repositório tem ${st.pt('claude-code-local')} estrelas (API do GitHub).
+- **Claude Code, redirecionado localmente** — o caso de uso principal: continue usando a CLI `claude` exatamente como de costume, mas com respostas de um modelo rodando no seu próprio computador, em vez da nuvem da Anthropic
+- **`keep going`** — após um limite de uso, digite `exit` e depois `keep going`: a última conversa da pasta continua em um modelo local ou gratuito do OpenRouter. No Mac, um hook opcional faz isso automaticamente
+- **Complemento de navegador** — o modelo local pode controlar o seu navegador Brave real por meio do projeto separado browser-agent
+- **Complemento de telefone** — só Mac: envie comandos ao Claude Code no seu Mac a partir de um iPhone por iMessage
+- **Isolamento de tráfego** — alguns inicializadores definem quatro variáveis do Claude Code que desligam chamadas em segundo plano não essenciais; confira as conexões com `lsof -a -i -p "$(pgrep -d, -f claude)"`
+- Os complementos de voz, navegador, telefone, tela remota e failover são projetos separados do mesmo desenvolvedor. O instalador pode adicioná-los (`--with all` no Mac, `CCL_WITH=all` no Windows); alguns são só para Mac ou só para Windows.
+- O Claude Code avisa que você atingiu o limite de uso. Digite `exit`, depois `keep going`, e escolha um modelo: a mesma conversa continua. Um modelo gratuito na nuvem envia a conversa ao OpenRouter; só as opções locais a mantêm na sua máquina.
+- Montar um ambiente de codificação offline
+- Instale e defina você mesmo as quatro variáveis de tráfego antes da sessão local, porque nem todos os inicializadores padrão as definem (veja Erros comuns). Inicie o modelo e confirme com `lsof -a -i -p "$(pgrep -d, -f claude)"` que a única conexão é `localhost:4000`. Essa verificação cobre apenas o
+- No Mac, o `setup.sh` lê a memória e escolhe o modelo: um MacBook de 16 GB recebe Qwen 3.5 4B com 16K de contexto; um Mac de 96 GB ou mais, Qwen 3.8 27B. Em Macs pequenos, peça um passo claro de cada vez.
+- **O claude-code-local é instalado a partir do código-fonte com um script.** No Mac, precisa de Apple Silicon (M1 ou mais novo) e Python 3.12; no Linux e no Windows, git, Python 3 e Claude Code.
+- Instalador para Windows (PowerShell)
+- `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`
+- `curl -fsSL https://claude.ai/install.sh | bash`
+- Esses comandos de uma linha executam um script remoto diretamente. Para lê-lo antes, clone o repositório e rode `bash setup.sh` no Mac. `bash ~/claude-code-local/uninstall.sh` remove a instalação.
+- Modelos locais rodam sem custo por token, usando o hardware e a energia elétrica do seu próprio computador
+- **O hardware necessário depende do modelo.** No Mac, o `setup.sh` escolhe pela memória unificada; no Linux e no Windows o instalador avalia a GPU NVIDIA ou AMD, ou a CPU e a RAM.
+- Qwen 3.5 2B, 8 bits, contexto de 16K
+- Qwen 3.5 4B, bf16, contexto de 16K
+- Gemma 4 12B, 4 bits (versão abliterada)
+- Gemma 4 31B, 4 bits (versão abliterada)
+- Linux / Windows, NVIDIA 24 GB
+- Linux / Windows, NVIDIA 12 GB
+- **Sobre modelos abliterados:** para Macs de 32 a 95 GB, o script de instalação escolhe versões abliteradas, com as recusas embutidas reduzidas; a licença de cada modelo continua valendo. Defina `MLX_MODEL` para usar uma versão padrão. Dados do desenvolvedor em um M4 Pro: cerca de 10.6 GB de pico e 2
+- Este projeto ser adequado ou não depende de você querer especificamente manter o fluxo de trabalho da CLI do Claude Code enquanto troca por um modelo local, e de você ter um hardware adequado (Mac com Apple Silicon, ou PC com Linux ou Windows).
+- Você tem um Mac Apple Silicon, ou um PC Linux ou Windows, com memória suficiente para um modelo que seja útil para você
+- Você espera a experiência do Mac em todos os sistemas: o hook do `keep going`, o complemento de telefone e o failover são só para Mac, e Linux e Windows usam llama.cpp em vez de MLX
+- **[oMLX](https://github.com/jundot/omlx)** — um servidor MLX geral para Apple Silicon com cache em SSD que também oferece a API Messages da Anthropic e otimizações para o Claude Code; a alternativa MLX mais próxima. Veja a [avaliação do oMLX](/pt/power-local-llm/omlx-review).
+- **[Ollama](https://docs.ollama.com/api/anthropic-compatibility)** — suporta parte da API Messages da Anthropic, então o Claude Code pode apontar direto para ele com `ANTHROPIC_BASE_URL=http://localhost:11434`; o caminho mais simples para quem já usa o Ollama.
+- **[claude-code-router](https://github.com/musistudio/claude-code-router)** — distribui os pedidos do Claude Code entre vários provedores e modelos, locais ou na nuvem.
+- Notas de configuração: contexto, início manual e volta ao Claude
+- Esses pontos costumam decidir se uma sessão local do Claude Code é utilizável.
+- Inicie o servidor com `bash ~/claude-code-local/scripts/start-mlx-server.sh` e, na pasta do projeto, rode `ANTHROPIC_BASE_URL=http://localhost:4000 ANTHROPIC_API_KEY=sk-local claude --model claude-sonnet-4-6`. O nome do modelo é só um rótulo; o servidor responde com o modelo que carregou.
+- Janela de contexto em Macs pequenos
+- Os níveis de 8 e 16 GB limitam o contexto a 16K tokens. Se uma tarefa estourar, o Claude Code compacta e pode perder o fio. Faça pedidos curtos e específicos.
+- Voltar ao Claude na nuvem
+- A instalação não altera o comando `claude`. Iniciado sem as variáveis locais, ele volta a usar o seu plano da Anthropic.
+- Ollama ou claude-code-local?
+- O [benchmark do desenvolvedor](https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/vs-ollama.md) em um Mac mini M4 Pro relata taxas de acerto parecidas em 10 tarefas de código e uma tarefa típica concluída 2.8x mais rápido com o claude-code-local no Qwen 3.5 2B e 1.2x no 4B. São número
+- A [documentação de gateways](https://code.claude.com/docs/en/llm-gateway) da Anthropic diz que não há suporte para direcionar o Claude Code a modelos que não sejam Claude. Uma atualização do Claude Code pode mudar o comportamento de setups locais.
+- O Claude Code faz chamadas em segundo plano à Anthropic mesmo com uma URL base local, a menos que quatro variáveis as desliguem: `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS`. O [guia 
+- O claude-code-local ([github.com/nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local)) é um servidor local gratuito, open source e não oficial que permite à CLI do Claude Code da Anthropic trabalhar com um modelo aberto local em vez da API na nuvem da Anthropic, em Ma
+- No Mac, Apple Silicon (M1 ou mais novo) e Python 3.12; os níveis começam em 8 GB. No Linux e no Windows o instalador escolhe um modelo do llama.cpp para a GPU NVIDIA ou AMD, ou só para a CPU. Mais memória permite modelos maiores.
+- Pode, mas não automaticamente em todos os inicializadores. Defina as quatro variáveis `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`, `DISABLE_AUTOUPDATER`, `CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL`, `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS` e confira com `lsof -a -i -p "$(pgrep -d, -f claude)
+- Mac e Linux: `curl -fsSL https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.sh | bash`. Windows PowerShell: `irm https://raw.githubusercontent.com/nicedreamzapp/claude-code-local/main/install.ps1 | iex`. No Mac você também pode clonar o repositório, ler o `setup.sh` e rod
+- No Mac, a instalação escolhe pela memória Qwen 3.5 2B ou 4B, Gemma 4 12B ou 31B, ou Qwen 3.8 27B. Outros modelos, como Qwen4 35B-A3B e Hermes 4 14B, podem ser baixados e selecionados manualmente.
+- Matt Macosko, desenvolvedor independente de Humboldt, Califórnia, segundo o README do projeto. O README também cita colaboradores externos.
+- O repositório no GitHub foi criado em 26 de março de 2026 e a v0.1.0 veio em 8 de maio de 2026. A versão atual é a v1.0.0 (3 de novembro de 2026).
+- O Claude Code roda localmente? Posso rodar um modelo Claude no meu computador?
+- O programa Claude Code roda no seu computador, mas normalmente envia os pedidos à nuvem da Anthropic. Os modelos Claude não podem ser baixados. Com o claude-code-local, o Claude Code conversa com outro modelo aberto na sua máquina.
+- Posso usar o claude-code-local no Windows ou no Linux?
+- Sim, desde a v0.5.0 (29 de outubro de 2026). Os dois usam llama.cpp em vez de MLX. Você precisa de git, Python 3 e Claude Code.
+- O Claude Code também funciona com oMLX ou Ollama?
+- Sim, ambos oferecem um endpoint no estilo da Anthropic para o qual o Claude Code pode apontar, então o claude-code-local não é obrigatório. A Anthropic declara que não dá suporte a direcionar o Claude Code a modelos que não sejam Claude por um gateway.
+- O que fazer quando o Claude Code diz que o limite de 5 horas foi atingido?
+- Esperar a renovação, pagar uso extra ou continuar localmente: com o claude-code-local instalado, digite `exit` e depois `keep going`.
+- Histórico oficial de versões, da v0.1.0 à v1.0.0.
+- https://github.com/nicedreamzapp/claude-code-local/blob/main/docs/quickstart.md
+- Guia de início do claude-code-local
+- Início manual, troca de modelo e quais inicializadores definem as variáveis de tráfego.
+- https://code.claude.com/docs/en/llm-gateway
+- Documentação de gateways do Claude Code (Anthropic)
+- A Anthropic declara que não dá suporte a direcionar o Claude Code a modelos que não sejam Claude.
+- https://docs.ollama.com/api/anthropic-compatibility
+- Ollama: compatibilidade com a Anthropic
+- Documentação do Ollama sobre sua API no estilo da Anthropic.

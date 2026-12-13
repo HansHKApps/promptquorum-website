@@ -1,0 +1,395 @@
+
+## 2026-12-13 (vs origin/main)
+- Is Prompt Engineering Dead? Both Sides
+- The transfer from paper to practice was fast. Chain-of-Thought prompting (Wei et al., 2022) went from academic paper to widely used practitioner technique within months, partly because it required no tooling — just a change in how you wrote the prompt. Few-shot prompting from the GPT-3 paper (Brown 
+- No, but it changes. Capable models still benefit from a clear task, relevant context and a defined output format, while they need less scaffolding for simple requests. OpenAI\'s guide for its reasoning models advises short, direct prompts and says that asking them to think step by step may not help.
+- No. The discipline has shifted, not disappeared. As models grow more capable, the work moves from syntax tricks and formatting hacks to context design — structuring inputs, managing retrieval, and composing tool outputs. How much demand there is for a separate "Prompt Engineer" job title is debated,
+- Yes — but the focus shifts with each generation. Better models reduce the need for elaborate workarounds (special tokens, repetitive reinforcement, rigid formatting constraints) and increase the payoff for clear intent, structured context, and well-chosen examples. The fundamentals (role, context, f
+- How do you write prompts that work across several AI models?
+- Keep the structure independent of any one model: state the task, the context, the constraints and the output format in plain language. Then run the same prompt on each target model and compare the answers against your own criteria. Small wording changes can alter results, and reasoning models often 
+- What is iterative prompting?
+- Iterative prompting means improving a result in rounds: run a prompt, judge the output against clear criteria, then revise the prompt or ask for a correction. Research has also automated the loop. In Self-Refine (Madaan et al., March 2023), one model critiques and rewrites its own answer, and the au
+- "Context engineering" spreads; Anthropic publishes a guide on it (2025 (Jun–Sep))
+- Attention widened from one instruction to everything the model sees
+- Context design and agent orchestration become central topics (2026)
+- Prompting is one layer in a composed context; system-level thinking matters
+- The discipline did not emerge from a single paper or company. It grew from the overlap between research (few-shot learning, chain-of-thought reasoning, RAG), practitioner communities sharing prompt collections online, and the sudden public availability of powerful models that made good prompting imm
+- Before the term "prompt engineering" existed, researchers were already manipulating model inputs to elicit better outputs — they just did not call it that. Early transformer models such as GPT-2 (2019, OpenAI) completed free input text, while BERT (2018, Google) was mostly adapted by fine-tuning. Th
+- Prompting also became iterative. [Active-Prompt](https://arxiv.org/abs/2302.12246) (Diao et al., February 2023) picks the questions a model is least certain about and has people write reasoning examples for them. [Self-Refine](https://arxiv.org/abs/2303.17651) (Madaan et al., March 2023) lets a mode
+- Researchers also began to catalogue the practice. White et al. published a [prompt pattern catalog](https://arxiv.org/abs/2302.11382) in February 2023, and [The Prompt Report](https://arxiv.org/abs/2406.06608) (Schulhoff et al., June 2024) later described 58 prompting techniques for language models.
+- In September 2025, Anthropic published an [engineering guide to context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents). It describes the practice as an evolution of prompt engineering: curating the whole set of tokens a model sees, not only the wordin
+- Is Prompt Engineering Dead? Both Sides of the Argument
+- **Prompt engineering is not dead, but part of the old job has shrunk.** Hunting for magic wording matters less than it did. Defining the task, supplying context and checking results still matter.
+- **For "dead": software can write the prompt.** [Battle and Gollapudi](https://arxiv.org/abs/2402.10949) (February 2024) found automated prompt optimisation the most effective method in their GSM8K maths tests, and [APE](https://arxiv.org/abs/2211.01910) had shown models writing instructions in 2022.
+- **For "dead": reasoning models need less scaffolding.** OpenAI\'s [reasoning guide](https://developers.openai.com/api/docs/guides/reasoning-best-practices) says to keep prompts simple and that "think step by step" may not help and can sometimes hurt.
+- **Against: wording still changes results.** [Salinas and Morstatter](https://arxiv.org/abs/2401.03729) (January 2024) reported that even a space added at the end of a prompt can change a model\'s answer.
+- **Against: the work moved into context.** Choosing the documents, history and tool output a model sees is now part of the job, as described in the context design section above.
+- "Context engineering" spreads; Anthropic publishes a guide on it
+- Attention widened from one instruction to everything the model sees
+- Context design and agent orchestration become central topics
+- Prompting is one layer in a composed context; system-level thinking matters
+- The RAG and context-design era gave us the understanding that prompts do not exist in isolation — they are composed with retrieved data, system instructions, and tool outputs to form a full context. And the automated-prompting era reminded us that the principles of good prompting are measurable: the
+- The transfer from paper to practice was fast. Chain-of-Thought prompting (Wei et al., 2022) went from academic paper to widely used practitioner technique within months, partly because it required no tooling — just a change in how you wrote the prompt. Few-shot prompting from the GPT-3 paper (Brown 
+- No, but it changes. Capable models still benefit from a clear task, relevant context and a defined output format, while they need less scaffolding for simple requests. OpenAI\'s guide for its reasoning models advises short, direct prompts and says that asking them to think step by step may not help.
+- No. The discipline has shifted, not disappeared. As models grow more capable, the work moves from syntax tricks and formatting hacks to context design — structuring inputs, managing retrieval, and composing tool outputs. How much demand there is for a separate "Prompt Engineer" job title is debated,
+- Yes — but the focus shifts with each generation. Better models reduce the need for elaborate workarounds (special tokens, repetitive reinforcement, rigid formatting constraints) and increase the payoff for clear intent, structured context, and well-chosen examples. The fundamentals (role, context, f
+- How do you write prompts that work across several AI models?
+- Keep the structure independent of any one model: state the task, the context, the constraints and the output format in plain language. Then run the same prompt on each target model and compare the answers against your own criteria. Small wording changes can alter results, and reasoning models often 
+- What is iterative prompting?
+- Iterative prompting means improving a result in rounds: run a prompt, judge the output against clear criteria, then revise the prompt or ask for a correction. Research has also automated the loop. In Self-Refine (Madaan et al., March 2023), one model critiques and rewrites its own answer, and the au
+- Use automation as a tool, not a replacement. Start with a well-structured prompt designed by a human who understands the task. Use tools like DSPy to refine and optimize it. A person still has to decide what the task is and how success is judged.
+- [Schulhoff, S. et al. (2024). "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques." arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — Survey of prompting techniques (June 2024).
+- [White, J. et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — Catalog of reusable prompt patterns (February 2023).
+- [Diao, S. et al. (2023). "Active Prompting with Chain-of-Thought for Large Language Models." arXiv:2302.12246](https://arxiv.org/abs/2302.12246) — Selecting which chain-of-thought examples people should annotate.
+- [Madaan, A. et al. (2023). "Self-Refine: Iterative Refinement with Self-Feedback." arXiv:2303.17651](https://arxiv.org/abs/2303.17651) — Iterative self-feedback and revision of model outputs.
+- [Battle, R. and Gollapudi, T. (2024). "The Unreasonable Effectiveness of Eccentric Automatic Prompts." arXiv:2402.10949](https://arxiv.org/abs/2402.10949) — Automatically optimised prompts compared with hand-tuned ones.
+- [Salinas, A. and Morstatter, F. (2024). "The Butterfly Effect of Altering Prompts." arXiv:2401.03729](https://arxiv.org/abs/2401.03729) — How small prompt changes alter model output.
+- [Anthropic (2025). "Effective context engineering for AI agents"](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) — Engineering guide to context engineering (September 2025).
+- [OpenAI. "Reasoning best practices"](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — Prompting advice for reasoning models.
+- Ist Prompt Engineering tot? Beide Seiten
+- Der Weg von der Forschung in die Praxis war kurz. Chain-of-Thought-Prompting (Wei et al., 2022) entwickelte sich innerhalb von Monaten von einem akademischen Paper zu einer weit verbreiteten Praktikertechnik, teilweise weil es kein Tooling erforderte – nur eine Änderung in der Art, wie man den Promp
+- Nein, aber die Arbeit verändert sich. Leistungsfähige Modelle profitieren weiterhin von einer klaren Aufgabe, passendem Kontext und einem festgelegten Ausgabeformat, brauchen bei einfachen Anfragen aber weniger Gerüst. OpenAI empfiehlt für seine Reasoning-Modelle kurze, direkte Prompts und schreibt,
+- Nein. Die Disziplin hat sich verschoben, nicht aufgelöst. Je leistungsfähiger die Modelle werden, desto mehr verlagert sich die Arbeit von Syntax-Tricks und Formatierungskniffen zum Context Design – Eingaben strukturieren, Retrieval steuern und Tool-Ausgaben zusammenführen. Wie groß die Nachfrage na
+- Ja – aber der Fokus verschiebt sich mit jeder Generation. Bessere Modelle reduzieren den Bedarf an aufwändigen Workarounds und erhöhen den Nutzen klarer Absicht, strukturierten Kontexts und gut gewählter Beispiele. Die Grundlagen – Rolle, Kontext, Format, Einschränkungen – sind bisher über die Model
+- Wie schreibt man Prompts, die mit mehreren KI-Modellen gut funktionieren?
+- Halten Sie den Aufbau unabhängig von einem einzelnen Modell: Aufgabe, Kontext, Einschränkungen und Ausgabeformat in klarer Sprache benennen. Führen Sie dann denselben Prompt mit jedem Zielmodell aus und vergleichen Sie die Antworten anhand eigener Kriterien. Kleine Änderungen der Formulierung können
+- Was ist iteratives Prompting?
+- Iteratives Prompting heißt, ein Ergebnis in Runden zu verbessern: Prompt ausführen, Ausgabe nach klaren Kriterien bewerten, dann den Prompt überarbeiten oder eine Korrektur verlangen. Die Forschung hat die Schleife auch automatisiert. Bei Self-Refine (Madaan et al., März 2023) kritisiert und überarb
+- „Context Engineering“ verbreitet sich; Anthropic veröffentlicht einen Leitfaden (2025 (Juni–Sep.))
+- Der Blick weitete sich von einer Anweisung auf alles, was das Modell sieht
+- Context Design und Agenten-Orchestrierung werden zentrale Themen (2026)
+- Prompting ist eine Schicht in einem komponierten Kontext; Denken auf Systemebene zählt
+- Die Disziplin entstand nicht aus einem einzigen Paper oder Unternehmen. Sie wuchs aus der Überschneidung von Forschung (Few-Shot-Learning, Chain-of-Thought-Reasoning, RAG), Praktikergemeinschaften, die Prompt-Sammlungen online teilten, und der plötzlichen öffentlichen Verfügbarkeit leistungsfähiger 
+- Bevor es den Begriff „Prompt Engineering“ gab, manipulierten Forschende bereits Modelleingaben, um bessere Ausgaben zu erzielen – sie nannten es nur nicht so. Frühe Transformer-Modelle wie GPT-2 (2019, OpenAI) vervollständigten freien Eingabetext, während BERT (2018, Google) meist per Fine-Tuning an
+- Prompting wurde auch iterativ. [Active-Prompt](https://arxiv.org/abs/2302.12246) (Diao et al., Februar 2023) wählt die Fragen aus, bei denen ein Modell am unsichersten ist, und lässt Menschen dafür Beispiele mit Lösungsweg schreiben. Bei [Self-Refine](https://arxiv.org/abs/2303.17651) (Madaan et al.
+- Forschende begannen außerdem, die Praxis zu katalogisieren. White et al. veröffentlichten im Februar 2023 einen [Katalog von Prompt-Mustern](https://arxiv.org/abs/2302.11382), und [The Prompt Report](https://arxiv.org/abs/2406.06608) (Schulhoff et al., Juni 2024) beschrieb später 58 Prompting-Techni
+- Im September 2025 veröffentlichte Anthropic einen [Engineering-Leitfaden zum Context Engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents). Er beschreibt die Praxis als Weiterentwicklung des Prompt Engineerings: Gestaltet wird alles, was das Modell an Tokens
+- Ist Prompt Engineering tot? Die Argumente beider Seiten
+- **Prompt Engineering ist nicht tot, aber ein Teil der früheren Arbeit ist geschrumpft.** Die Suche nach Zauberformeln zählt weniger als früher. Aufgabe festlegen, Kontext liefern und Ergebnisse prüfen bleibt wichtig.
+- **Für „tot“: Software kann den Prompt schreiben.** [Battle und Gollapudi](https://arxiv.org/abs/2402.10949) (Februar 2024) fanden in ihren GSM8K-Mathetests die automatische Prompt-Optimierung am wirksamsten, und [APE](https://arxiv.org/abs/2211.01910) hatte schon 2022 gezeigt, dass Modelle Anweisung
+- **Für „tot“: Reasoning-Modelle brauchen weniger Gerüst.** Der [Reasoning-Leitfaden](https://developers.openai.com/api/docs/guides/reasoning-best-practices) von OpenAI rät zu einfachen Prompts; „think step by step“ helfe womöglich nicht und könne manchmal schaden.
+- **Dagegen: Formulierungen ändern weiterhin Ergebnisse.** [Salinas und Morstatter](https://arxiv.org/abs/2401.03729) (Januar 2024) berichteten, dass schon ein Leerzeichen am Ende eines Prompts die Antwort ändern kann.
+- **Dagegen: Die Arbeit ist in den Kontext gewandert.** Dokumente, Verlauf und Tool-Ausgaben auszuwählen, die das Modell sieht, gehört heute dazu, wie im Abschnitt zum Context Design beschrieben.
+- „Context Engineering“ verbreitet sich; Anthropic veröffentlicht einen Leitfaden
+- Der Blick weitete sich von einer Anweisung auf alles, was das Modell sieht
+- Context Design und Agenten-Orchestrierung werden zentrale Themen
+- Prompting ist eine Schicht in einem komponierten Kontext; Denken auf Systemebene zählt
+- Die RAG- und Kontext-Design-Ära gab uns das Verständnis, dass Prompts nicht isoliert existieren – sie werden mit abgerufenen Daten, Systemanweisungen und Werkzeugausgaben zusammengestellt, um einen vollständigen Kontext zu bilden. Und die automatisierte Prompting-Ära erinnerte uns daran, dass die Pr
+- Der Weg von der Forschung in die Praxis war kurz. Chain-of-Thought-Prompting (Wei et al., 2022) entwickelte sich innerhalb von Monaten von einem akademischen Paper zu einer weit verbreiteten Praktikertechnik, teilweise weil es kein Tooling erforderte – nur eine Änderung in der Art, wie man den Promp
+- Nein, aber die Arbeit verändert sich. Leistungsfähige Modelle profitieren weiterhin von einer klaren Aufgabe, passendem Kontext und einem festgelegten Ausgabeformat, brauchen bei einfachen Anfragen aber weniger Gerüst. OpenAI empfiehlt für seine Reasoning-Modelle kurze, direkte Prompts und schreibt,
+- Nein. Die Disziplin hat sich verschoben, nicht aufgelöst. Je leistungsfähiger die Modelle werden, desto mehr verlagert sich die Arbeit von Syntax-Tricks und Formatierungskniffen zum Context Design – Eingaben strukturieren, Retrieval steuern und Tool-Ausgaben zusammenführen. Wie groß die Nachfrage na
+- Ja – aber der Fokus verschiebt sich mit jeder Generation. Bessere Modelle reduzieren den Bedarf an aufwändigen Workarounds und erhöhen den Nutzen klarer Absicht, strukturierten Kontexts und gut gewählter Beispiele. Die Grundlagen – Rolle, Kontext, Format, Einschränkungen – sind bisher über die Model
+- Wie schreibt man Prompts, die mit mehreren KI-Modellen gut funktionieren?
+- Halten Sie den Aufbau unabhängig von einem einzelnen Modell: Aufgabe, Kontext, Einschränkungen und Ausgabeformat in klarer Sprache benennen. Führen Sie dann denselben Prompt mit jedem Zielmodell aus und vergleichen Sie die Antworten anhand eigener Kriterien. Kleine Änderungen der Formulierung können
+- Was ist iteratives Prompting?
+- Iteratives Prompting heißt, ein Ergebnis in Runden zu verbessern: Prompt ausführen, Ausgabe nach klaren Kriterien bewerten, dann den Prompt überarbeiten oder eine Korrektur verlangen. Die Forschung hat die Schleife auch automatisiert. Bei Self-Refine (Madaan et al., März 2023) kritisiert und überarb
+- Nutzen Sie Automatisierung als Werkzeug, nicht als Ersatz. Beginnen Sie mit einem gut strukturierten Prompt von jemandem, der die Aufgabe versteht, und verfeinern Sie ihn mit Werkzeugen wie DSPy. Was die Aufgabe ist und woran Erfolg gemessen wird, muss weiterhin ein Mensch entscheiden.
+- [Schulhoff, S. et al. (2024). "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques." arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — Übersicht über Prompting-Techniken (Juni 2024).
+- [White, J. et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — Katalog wiederverwendbarer Prompt-Muster (Februar 2023).
+- [Diao, S. et al. (2023). "Active Prompting with Chain-of-Thought for Large Language Models." arXiv:2302.12246](https://arxiv.org/abs/2302.12246) — Auswahl der Chain-of-Thought-Beispiele, die Menschen annotieren sollen.
+- [Madaan, A. et al. (2023). "Self-Refine: Iterative Refinement with Self-Feedback." arXiv:2303.17651](https://arxiv.org/abs/2303.17651) — Iteratives Selbstfeedback und Überarbeiten von Modellausgaben.
+- [Battle, R. und Gollapudi, T. (2024). "The Unreasonable Effectiveness of Eccentric Automatic Prompts." arXiv:2402.10949](https://arxiv.org/abs/2402.10949) — Automatisch optimierte Prompts im Vergleich zu handgeschriebenen.
+- [Salinas, A. und Morstatter, F. (2024). "The Butterfly Effect of Altering Prompts." arXiv:2401.03729](https://arxiv.org/abs/2401.03729) — Wie kleine Prompt-Änderungen die Modellausgabe verändern.
+- [Anthropic (2025). "Effective context engineering for AI agents"](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) — Engineering-Leitfaden zum Context Engineering (September 2025).
+- [OpenAI. "Reasoning best practices"](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — Prompting-Hinweise für Reasoning-Modelle.
+- ¿Ha muerto el prompt engineering?
+- El paso de la investigación a la práctica fue rápido. El prompting Chain-of-Thought (Wei et al., 2022) pasó de artículo académico a técnica de profesionales ampliamente usada en meses, en parte porque no requería herramientas — solo un cambio en cómo se escribía el prompt. El few-shot prompting del 
+- No, pero cambia. Los modelos capaces siguen beneficiándose de una tarea clara, contexto relevante y un formato de salida definido, aunque necesitan menos andamiaje en peticiones sencillas. La guía de OpenAI para sus modelos de razonamiento aconseja prompts breves y directos y señala que pedirles que
+- No. La disciplina se ha desplazado, no ha desaparecido. A medida que los modelos mejoran, el trabajo pasa de los trucos de sintaxis y formato al context design: estructurar entradas, gestionar la recuperación y componer salidas de herramientas. Cuánta demanda hay para un puesto propio de «Prompt Eng
+- Sí — pero el foco cambia con cada generación. Los mejores modelos reducen la necesidad de soluciones elaboradas y aumentan el beneficio de la intención clara, el contexto estructurado y los ejemplos bien elegidos. Los fundamentos — rol, contexto, formato, restricciones — han seguido siendo relevante
+- ¿Cómo escribir prompts que funcionen en varios modelos de IA?
+- Mantén la estructura independiente de un modelo concreto: expresa la tarea, el contexto, las restricciones y el formato de salida en lenguaje claro. Después ejecuta el mismo prompt en cada modelo de destino y compara las respuestas con tus propios criterios. Pequeños cambios de redacción pueden alte
+- ¿Qué es el prompting iterativo?
+- El prompting iterativo consiste en mejorar un resultado por rondas: ejecutas un prompt, evalúas la salida con criterios claros y luego revisas el prompt o pides una corrección. La investigación también ha automatizado el ciclo. En Self-Refine (Madaan et al., marzo de 2023), un modelo critica y reesc
+- Se difunde el «context engineering»; Anthropic publica una guía (2025 (jun.–sep.))
+- La atención pasó de una instrucción a todo lo que ve el modelo
+- El context design y la orquestación de agentes pasan a ser temas centrales (2026)
+- El prompting es una capa de un contexto compuesto; importa pensar a nivel de sistema
+- La disciplina no surgió de un solo artículo o empresa. Creció a partir de la confluencia de la investigación (few-shot learning, chain-of-thought reasoning, RAG), comunidades de profesionales que compartían colecciones de prompts online y la repentina disponibilidad pública de modelos potentes que h
+- Antes de que existiera el término «prompt engineering», los investigadores ya manipulaban las entradas de los modelos para obtener mejores salidas, aunque no lo llamaban así. Los primeros modelos transformer, como GPT-2 (2019, OpenAI), completaban texto libre, mientras que BERT (2018, Google) se ada
+- El prompting también se volvió iterativo. [Active-Prompt](https://arxiv.org/abs/2302.12246) (Diao et al., febrero de 2023) elige las preguntas en las que el modelo tiene más dudas y pide a personas que escriban ejemplos razonados para ellas. [Self-Refine](https://arxiv.org/abs/2303.17651) (Madaan et
+- Los investigadores también empezaron a catalogar la práctica. White et al. publicaron en febrero de 2023 un [catálogo de patrones de prompts](https://arxiv.org/abs/2302.11382), y [The Prompt Report](https://arxiv.org/abs/2406.06608) (Schulhoff et al., junio de 2024) describió después 58 técnicas de 
+- En septiembre de 2025, Anthropic publicó una [guía de ingeniería sobre context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents). Describe la práctica como una evolución del prompt engineering: se cuida todo el conjunto de tokens que ve el modelo, no sol
+- ¿Ha muerto el prompt engineering? Los dos lados del debate
+- **El prompt engineering no ha muerto, pero una parte del antiguo trabajo se ha reducido.** Buscar palabras mágicas importa menos que antes. Definir la tarea, dar contexto y comprobar resultados sigue importando.
+- **A favor de «muerto»: el software puede escribir el prompt.** [Battle y Gollapudi](https://arxiv.org/abs/2402.10949) (febrero de 2024) hallaron que la optimización automática fue el método más eficaz en sus pruebas matemáticas GSM8K, y [APE](https://arxiv.org/abs/2211.01910) ya había mostrado en 20
+- **A favor de «muerto»: los modelos de razonamiento necesitan menos andamiaje.** La [guía de razonamiento](https://developers.openai.com/api/docs/guides/reasoning-best-practices) de OpenAI aconseja prompts sencillos y dice que «think step by step» puede no ayudar y a veces perjudicar.
+- **En contra: la redacción sigue cambiando resultados.** [Salinas y Morstatter](https://arxiv.org/abs/2401.03729) (enero de 2024) informaron de que incluso un espacio al final de un prompt puede cambiar la respuesta.
+- **En contra: el trabajo pasó al contexto.** Elegir los documentos, el historial y las salidas de herramientas que ve el modelo ya forma parte del oficio, como explica la sección sobre context design.
+- Se difunde el «context engineering»; Anthropic publica una guía
+- La atención pasó de una instrucción a todo lo que ve el modelo
+- El context design y la orquestación de agentes pasan a ser temas centrales
+- El prompting es una capa de un contexto compuesto; importa pensar a nivel de sistema
+- La era RAG y context design nos dio la comprensión de que los prompts no existen de forma aislada — se componen con datos recuperados, instrucciones del sistema y outputs de herramientas para formar un contexto completo. Y la era del prompting automatizado nos recordó que el buen prompting se puede 
+- El paso de la investigación a la práctica fue rápido. El prompting Chain-of-Thought (Wei et al., 2022) pasó de artículo académico a técnica de profesionales ampliamente usada en meses, en parte porque no requería herramientas — solo un cambio en cómo se escribía el prompt. El few-shot prompting del 
+- No, pero cambia. Los modelos capaces siguen beneficiándose de una tarea clara, contexto relevante y un formato de salida definido, aunque necesitan menos andamiaje en peticiones sencillas. La guía de OpenAI para sus modelos de razonamiento aconseja prompts breves y directos y señala que pedirles que
+- No. La disciplina se ha desplazado, no ha desaparecido. A medida que los modelos mejoran, el trabajo pasa de los trucos de sintaxis y formato al context design: estructurar entradas, gestionar la recuperación y componer salidas de herramientas. Cuánta demanda hay para un puesto propio de «Prompt Eng
+- Sí — pero el foco cambia con cada generación. Los mejores modelos reducen la necesidad de soluciones elaboradas y aumentan el beneficio de la intención clara, el contexto estructurado y los ejemplos bien elegidos. Los fundamentos — rol, contexto, formato, restricciones — han seguido siendo relevante
+- ¿Cómo escribir prompts que funcionen en varios modelos de IA?
+- Mantén la estructura independiente de un modelo concreto: expresa la tarea, el contexto, las restricciones y el formato de salida en lenguaje claro. Después ejecuta el mismo prompt en cada modelo de destino y compara las respuestas con tus propios criterios. Pequeños cambios de redacción pueden alte
+- ¿Qué es el prompting iterativo?
+- El prompting iterativo consiste en mejorar un resultado por rondas: ejecutas un prompt, evalúas la salida con criterios claros y luego revisas el prompt o pides una corrección. La investigación también ha automatizado el ciclo. En Self-Refine (Madaan et al., marzo de 2023), un modelo critica y reesc
+- Usa la automatización como herramienta, no como reemplazo. Empieza con un prompt bien estructurado por alguien que entienda la tarea y úsalo con herramientas como DSPy para refinarlo. Una persona todavía tiene que decidir cuál es la tarea y cómo se mide el éxito.
+- [Schulhoff, S. et al. (2024). "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques." arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — Revisión de técnicas de prompting (junio de 2024).
+- [White, J. et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — Catálogo de patrones de prompts reutilizables (febrero de 2023).
+- [Diao, S. et al. (2023). "Active Prompting with Chain-of-Thought for Large Language Models." arXiv:2302.12246](https://arxiv.org/abs/2302.12246) — Selección de los ejemplos chain-of-thought que deben anotar las personas.
+- [Madaan, A. et al. (2023). "Self-Refine: Iterative Refinement with Self-Feedback." arXiv:2303.17651](https://arxiv.org/abs/2303.17651) — Autoevaluación iterativa y revisión de salidas del modelo.
+- [Battle, R. y Gollapudi, T. (2024). "The Unreasonable Effectiveness of Eccentric Automatic Prompts." arXiv:2402.10949](https://arxiv.org/abs/2402.10949) — Prompts optimizados automáticamente frente a los escritos a mano.
+- [Salinas, A. y Morstatter, F. (2024). "The Butterfly Effect of Altering Prompts." arXiv:2401.03729](https://arxiv.org/abs/2401.03729) — Cómo pequeños cambios en el prompt alteran la salida.
+- [Anthropic (2025). "Effective context engineering for AI agents"](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) — Guía de ingeniería sobre context engineering (septiembre de 2025).
+- [OpenAI. "Reasoning best practices"](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — Consejos de prompting para modelos de razonamiento.
+- كان الانتقال من البحث إلى الممارسة سريعًا. انتقل برومبت Chain-of-Thought (Wei et al., 2022) من ورقة أكاديمية إلى تقنية يستخدمها الممارسون على نطاق واسع في أشهر.
+- لا، لكنها تتغير. ما زالت النماذج القادرة تستفيد من مهمة واضحة وسياق مناسب وصيغة مخرجات محددة، وإن احتاجت إلى دعامات أقل في الطلبات البسيطة. ينصح دليل OpenAI لنماذج الاستدلال ببرومبتات قصيرة ومباشرة، ويقول إن مطالبتها بالتفكير خطوة بخطوة قد لا تفيد. وفي بيئة الإنتاج يأتي تصميم البرومبت إلى جانب الاست
+- لا. لقد تحوّل التخصص ولم يختفِ. فكلما ازدادت قدرة النماذج انتقل العمل من حيل الصياغة والتنسيق إلى تصميم السياق: بناء المدخلات وإدارة الاسترجاع وتركيب مخرجات الأدوات. حجم الطلب على وظيفة مستقلة باسم «مهندس برومبت» محل نقاش، لكن المهارة الأساسية تُستخدم في أدوار كثيرة تعمل مع الذكاء الاصطناعي: المطوّر
+- نعم — لكن التركيز يتغير مع كل جيل. الأساسيات — الدور والسياق والتنسيق والقيود — ظلت حتى الآن مهمة من جيل إلى جيل من النماذج.
+- كيف تكتب برومبتات تعمل جيدًا مع عدة نماذج ذكاء اصطناعي؟
+- اجعل البنية مستقلة عن أي نموذج بعينه: اذكر المهمة والسياق والقيود وصيغة المخرجات بلغة واضحة. ثم شغّل البرومبت نفسه على كل نموذج مستهدف وقارن الإجابات وفق معاييرك. قد تغيّر التعديلات الصغيرة في الصياغة النتائج، وغالبًا ما تحتاج نماذج الاستدلال إلى تعليمات متدرجة أقل من غيرها.
+- ما المقصود بالبرومبت التكراري؟
+- البرومبت التكراري هو تحسين النتيجة على جولات: تشغّل البرومبت، وتقيّم المخرجات بمعايير واضحة، ثم تعدّل البرومبت أو تطلب تصحيحًا. وقد أتمتت الأبحاث هذه الحلقة أيضًا. ففي Self-Refine (Madaan وآخرون، مارس 2023) ينقد نموذج إجابته ويعيد كتابتها، ويذكر المؤلفون نتائج أفضل من التوليد بمرة واحدة في اختباراته
+- انتشار مصطلح «هندسة السياق» ونشر Anthropic دليلًا عنه (2025 (يونيو–سبتمبر))
+- اتسع الاهتمام من تعليمة واحدة إلى كل ما يراه النموذج
+- تصميم السياق وتنسيق الوكلاء يصبحان موضوعين محوريين (2026)
+- البرومبت طبقة واحدة في سياق مركّب؛ والتفكير على مستوى النظام مهم
+- **تطورت هندسة البرومبت من تلاعب نصي غير رسمي بالتجربة والخطأ حول GPT-3 في 2020 إلى تخصص منظّم مع تقنيات وأطر عمل وأدوات مُسمَّاة وبحلول 2026، صارت هندسة البرومبت تُعامل بصورة متزايدة بوصفها مهارة عامة للعمل مع أنظمة الذكاء الاصطناعي أكثر من كونها حيلة متخصصة.
+- قبل أن يظهر مصطلح «هندسة البرومبت»، كان الباحثون يتلاعبون بمدخلات النماذج للحصول على مخرجات أفضل، لكنهم لم يسمّوا ذلك بهذا الاسم. كانت نماذج المحوّلات المبكرة مثل GPT-2 (2019، OpenAI) تُكمل نصًا حرًا، بينما كان BERT (2018، Google) يُكيَّف غالبًا بالضبط الدقيق. ولم تكن صياغة المدخلات تُعدّ بعدُ مهارة
+- وأصبحت كتابة البرومبت تكرارية ونشطة أيضًا. يختار [Active-Prompt](https://arxiv.org/abs/2302.12246) (Diao وآخرون، فبراير 2023) الأسئلة التي يكون النموذج أقل يقينًا بشأنها ليكتب لها أشخاص أمثلة استدلالية. أما [Self-Refine](https://arxiv.org/abs/2303.17651) (Madaan وآخرون، مارس 2023) فيجعل النموذج ينقد
+- وبدأ الباحثون أيضًا بفهرسة هذه الممارسة. فقد نشر White وآخرون في فبراير 2023 [فهرسًا لأنماط البرومبت](https://arxiv.org/abs/2302.11382)، ثم وصف [The Prompt Report](https://arxiv.org/abs/2406.06608) (Schulhoff وآخرون، يونيو 2024) ‏58 تقنية برومبت لنماذج اللغة.
+- وفي سبتمبر 2025 نشرت Anthropic [دليلًا هندسيًا لهندسة السياق](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents). وهو يصفها بأنها تطوّر لهندسة البرومبت: العناية بكل الرموز التي يراها النموذج، لا بصياغة التعليمة وحدها.
+- هل انتهت هندسة البرومبت؟ حجج الطرفين
+- **لم تنتهِ هندسة البرومبت، لكن جزءًا من العمل القديم تقلّص.** صار البحث عن صيغ سحرية أقل أهمية من قبل. أما تحديد المهمة وتقديم السياق والتحقق من النتائج فما زالت مهمة.
+- **مع «انتهت»: البرنامج يستطيع كتابة البرومبت.** وجد [Battle وGollapudi](https://arxiv.org/abs/2402.10949) (فبراير 2024) أن التحسين الآلي كان أكثر الطرق فاعلية في اختبارات GSM8K الرياضية، وكان [APE](https://arxiv.org/abs/2211.01910) قد أظهر منذ 2022 نماذج تكتب التعليمات.
+- **مع «انتهت»: نماذج الاستدلال تحتاج إلى دعامات أقل.** ينصح [دليل الاستدلال](https://developers.openai.com/api/docs/guides/reasoning-best-practices) من OpenAI ببرومبتات بسيطة، ويقول إن «think step by step» قد لا تفيد وقد تضر أحيانًا.
+- **ضد: الصياغة ما زالت تغيّر النتائج.** أفاد [Salinas وMorstatter](https://arxiv.org/abs/2401.03729) (يناير 2024) بأن مسافة واحدة تُضاف في نهاية البرومبت قد تغيّر إجابة النموذج.
+- **ضد: انتقل العمل إلى السياق.** اختيار المستندات وسجل المحادثة ومخرجات الأدوات التي يراها النموذج صار جزءًا من العمل، كما يشرح قسم تصميم السياق أعلاه.
+- انتشار مصطلح «هندسة السياق» ونشر Anthropic دليلًا عنه
+- اتسع الاهتمام من تعليمة واحدة إلى كل ما يراه النموذج
+- تصميم السياق وتنسيق الوكلاء يصبحان موضوعين محوريين
+- البرومبت طبقة واحدة في سياق مركّب؛ والتفكير على مستوى النظام مهم
+- أعطتنا حقبة RAG وتصميم السياق الفهم القائل بأن البرومبتات لا توجد بمعزل عن غيرها — بل تتركّب مع البيانات المسترجعة وتعليمات النظام ومخرجات الأدوات لتشكيل سياق كامل. وذكّرتنا حقبة البرومبت الآلي بأن جودة البرومبت قابلة للقياس: يمكن اختبار أثر أي تعديل ومقارنته وتحسينه بصورة منهجية.
+- كان الانتقال من البحث إلى الممارسة سريعًا. انتقل برومبت Chain-of-Thought (Wei et al., 2022) من ورقة أكاديمية إلى تقنية يستخدمها الممارسون على نطاق واسع في أشهر.
+- لا، لكنها تتغير. ما زالت النماذج القادرة تستفيد من مهمة واضحة وسياق مناسب وصيغة مخرجات محددة، وإن احتاجت إلى دعامات أقل في الطلبات البسيطة. ينصح دليل OpenAI لنماذج الاستدلال ببرومبتات قصيرة ومباشرة، ويقول إن مطالبتها بالتفكير خطوة بخطوة قد لا تفيد. وفي بيئة الإنتاج يأتي تصميم البرومبت إلى جانب الاست
+- لا. لقد تحوّل التخصص ولم يختفِ. فكلما ازدادت قدرة النماذج انتقل العمل من حيل الصياغة والتنسيق إلى تصميم السياق: بناء المدخلات وإدارة الاسترجاع وتركيب مخرجات الأدوات. حجم الطلب على وظيفة مستقلة باسم «مهندس برومبت» محل نقاش، لكن المهارة الأساسية تُستخدم في أدوار كثيرة تعمل مع الذكاء الاصطناعي: المطوّر
+- نعم — لكن التركيز يتغير مع كل جيل. الأساسيات — الدور والسياق والتنسيق والقيود — ظلت حتى الآن مهمة من جيل إلى جيل من النماذج.
+- كيف تكتب برومبتات تعمل جيدًا مع عدة نماذج ذكاء اصطناعي؟
+- اجعل البنية مستقلة عن أي نموذج بعينه: اذكر المهمة والسياق والقيود وصيغة المخرجات بلغة واضحة. ثم شغّل البرومبت نفسه على كل نموذج مستهدف وقارن الإجابات وفق معاييرك. قد تغيّر التعديلات الصغيرة في الصياغة النتائج، وغالبًا ما تحتاج نماذج الاستدلال إلى تعليمات متدرجة أقل من غيرها.
+- ما المقصود بالبرومبت التكراري؟
+- البرومبت التكراري هو تحسين النتيجة على جولات: تشغّل البرومبت، وتقيّم المخرجات بمعايير واضحة، ثم تعدّل البرومبت أو تطلب تصحيحًا. وقد أتمتت الأبحاث هذه الحلقة أيضًا. ففي Self-Refine (Madaan وآخرون، مارس 2023) ينقد نموذج إجابته ويعيد كتابتها، ويذكر المؤلفون نتائج أفضل من التوليد بمرة واحدة في اختباراته
+- استخدم الأتمتة كأداة لا كبديل. ابدأ ببرومبت جيد البنية يصممه شخص يفهم المهمة، ثم صقله بأدوات مثل DSPy. ويبقى على الإنسان أن يحدد المهمة وكيف يُقاس النجاح.
+- [Schulhoff, S. et al. (2024). "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques." arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — مسح لتقنيات البرومبت (يونيو 2024).
+- [White, J. et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — فهرس أنماط برومبت قابلة لإعادة الاستخدام (فبراير 2023).
+- [Diao, S. et al. (2023). "Active Prompting with Chain-of-Thought for Large Language Models." arXiv:2302.12246](https://arxiv.org/abs/2302.12246) — اختيار أمثلة سلسلة الأفكار التي ينبغي للأشخاص كتابتها.
+- [Madaan, A. et al. (2023). "Self-Refine: Iterative Refinement with Self-Feedback." arXiv:2303.17651](https://arxiv.org/abs/2303.17651) — مراجعة تكرارية للمخرجات بتغذية راجعة ذاتية.
+- [Battle, R. and Gollapudi, T. (2024). "The Unreasonable Effectiveness of Eccentric Automatic Prompts." arXiv:2402.10949](https://arxiv.org/abs/2402.10949) — مقارنة البرومبتات المحسّنة آليًا باليدوية.
+- [Salinas, A. and Morstatter, F. (2024). "The Butterfly Effect of Altering Prompts." arXiv:2401.03729](https://arxiv.org/abs/2401.03729) — أثر التغييرات الصغيرة في البرومبت على المخرجات.
+- [Anthropic (2025). "Effective context engineering for AI agents"](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) — دليل هندسة السياق (سبتمبر 2025).
+- [OpenAI. "Reasoning best practices"](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — إرشادات البرومبت لنماذج الاستدلال.
+- O prompt engineering morreu?
+- A passagem da pesquisa para a prática foi rápida. O prompting Chain-of-Thought (Wei et al., 2022) passou de artigo acadêmico para técnica amplamente usada por profissionais em meses, em parte porque não exigia ferramentas — apenas uma mudança na forma de escrever o prompt. O few-shot prompting do ar
+- Não, mas ele muda. Modelos capazes continuam se beneficiando de uma tarefa clara, contexto relevante e formato de saída definido, embora precisem de menos andaimes em pedidos simples. O guia da OpenAI para seus modelos de raciocínio recomenda prompts curtos e diretos e diz que pedir para pensar pass
+- Não. A disciplina mudou de lugar, não desapareceu. À medida que os modelos ficam mais capazes, o trabalho passa de truques de sintaxe e formatação para o context design: estruturar entradas, gerenciar a recuperação e compor saídas de ferramentas. O tamanho da demanda por um cargo próprio de "Prompt 
+- Sim — mas o foco muda a cada geração. Modelos melhores reduzem a necessidade de soluções elaboradas e aumentam o benefício da intenção clara, do contexto estruturado e dos exemplos bem escolhidos. Os fundamentos — papel, contexto, formato, restrições — continuaram relevantes até aqui de uma geração 
+- Como escrever prompts que funcionem em vários modelos de IA?
+- Mantenha a estrutura independente de um modelo específico: declare a tarefa, o contexto, as restrições e o formato de saída em linguagem clara. Depois rode o mesmo prompt em cada modelo de destino e compare as respostas com seus próprios critérios. Pequenas mudanças de redação podem alterar os resul
+- O que é prompting iterativo?
+- Prompting iterativo é melhorar um resultado em rodadas: você executa um prompt, avalia a saída com critérios claros e depois revisa o prompt ou pede uma correção. A pesquisa também automatizou o ciclo. No Self-Refine (Madaan et al., março de 2023), um modelo critica e reescreve a própria resposta, e
+- O "context engineering" se espalha; a Anthropic publica um guia (2025 (jun.–set.))
+- A atenção passou de uma instrução para tudo o que o modelo vê
+- Context design e orquestração de agentes viram temas centrais (2026)
+- O prompting é uma camada de um contexto composto; pensar em sistema importa
+- A disciplina não surgiu de um único artigo ou empresa. Cresceu a partir da confluência da pesquisa (few-shot learning, chain-of-thought reasoning, RAG), comunidades de profissionais que compartilhavam coleções de prompts online e a repentina disponibilidade pública de modelos poderosos que tornou o 
+- Antes de existir o termo "prompt engineering", pesquisadores já manipulavam as entradas dos modelos para obter saídas melhores, só que sem chamar isso de nada. Os primeiros modelos transformer, como o GPT-2 (2019, OpenAI), completavam texto livre, enquanto o BERT (2018, Google) era adaptado principa
+- O prompting também se tornou iterativo, ou ativo. O [Active-Prompt](https://arxiv.org/abs/2302.12246) (Diao et al., fevereiro de 2023) escolhe as perguntas em que o modelo tem mais dúvida e pede que pessoas escrevam exemplos com raciocínio para elas. O [Self-Refine](https://arxiv.org/abs/2303.17651)
+- Pesquisadores também começaram a catalogar a prática. White et al. publicaram em fevereiro de 2023 um [catálogo de padrões de prompt](https://arxiv.org/abs/2302.11382), e o [The Prompt Report](https://arxiv.org/abs/2406.06608) (Schulhoff et al., junho de 2024) depois descreveu 58 técnicas de prompti
+- Em setembro de 2025, a Anthropic publicou um [guia de engenharia sobre context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents). Ele descreve a prática como uma evolução do prompt engineering: cuidar de todo o conjunto de tokens que o modelo vê, não só 
+- O prompt engineering morreu? Os dois lados do debate
+- **O prompt engineering não morreu, mas parte do trabalho antigo encolheu.** Procurar palavras mágicas importa menos do que antes. Definir a tarefa, fornecer contexto e conferir os resultados continua importando.
+- **A favor de "morreu": o software pode escrever o prompt.** [Battle e Gollapudi](https://arxiv.org/abs/2402.10949) (fevereiro de 2024) viram a otimização automática como o método mais eficaz em seus testes de matemática GSM8K, e o [APE](https://arxiv.org/abs/2211.01910) já mostrava em 2022 modelos e
+- **A favor de "morreu": modelos de raciocínio precisam de menos andaimes.** O [guia de raciocínio](https://developers.openai.com/api/docs/guides/reasoning-best-practices) da OpenAI recomenda prompts simples e diz que "think step by step" pode não ajudar e às vezes atrapalhar.
+- **Contra: a redação ainda muda resultados.** [Salinas e Morstatter](https://arxiv.org/abs/2401.03729) (janeiro de 2024) relataram que até um espaço no fim do prompt pode mudar a resposta do modelo.
+- **Contra: o trabalho foi para o contexto.** Escolher os documentos, o histórico e as saídas de ferramentas que o modelo vê agora faz parte do ofício, como explica a seção sobre context design.
+- O "context engineering" se espalha; a Anthropic publica um guia
+- A atenção passou de uma instrução para tudo o que o modelo vê
+- Context design e orquestração de agentes viram temas centrais
+- O prompting é uma camada de um contexto composto; pensar em sistema importa
+- A era RAG e context design nos deu a compreensão de que os prompts não existem de forma isolada — são compostos com dados recuperados, instruções do sistema e outputs de ferramentas para formar um contexto completo. E a era do prompting automatizado nos lembrou que o bom prompting pode ser medido: o
+- A passagem da pesquisa para a prática foi rápida. O prompting Chain-of-Thought (Wei et al., 2022) passou de artigo acadêmico para técnica amplamente usada por profissionais em meses, em parte porque não exigia ferramentas — apenas uma mudança na forma de escrever o prompt. O few-shot prompting do ar
+- Não, mas ele muda. Modelos capazes continuam se beneficiando de uma tarefa clara, contexto relevante e formato de saída definido, embora precisem de menos andaimes em pedidos simples. O guia da OpenAI para seus modelos de raciocínio recomenda prompts curtos e diretos e diz que pedir para pensar pass
+- Não. A disciplina mudou de lugar, não desapareceu. À medida que os modelos ficam mais capazes, o trabalho passa de truques de sintaxe e formatação para o context design: estruturar entradas, gerenciar a recuperação e compor saídas de ferramentas. O tamanho da demanda por um cargo próprio de "Prompt 
+- Sim — mas o foco muda a cada geração. Modelos melhores reduzem a necessidade de soluções elaboradas e aumentam o benefício da intenção clara, do contexto estruturado e dos exemplos bem escolhidos. Os fundamentos — papel, contexto, formato, restrições — continuaram relevantes até aqui de uma geração 
+- Como escrever prompts que funcionem em vários modelos de IA?
+- Mantenha a estrutura independente de um modelo específico: declare a tarefa, o contexto, as restrições e o formato de saída em linguagem clara. Depois rode o mesmo prompt em cada modelo de destino e compare as respostas com seus próprios critérios. Pequenas mudanças de redação podem alterar os resul
+- O que é prompting iterativo?
+- Prompting iterativo é melhorar um resultado em rodadas: você executa um prompt, avalia a saída com critérios claros e depois revisa o prompt ou pede uma correção. A pesquisa também automatizou o ciclo. No Self-Refine (Madaan et al., março de 2023), um modelo critica e reescreve a própria resposta, e
+- Use a automação como ferramenta, não como substituição. Comece com um prompt bem estruturado, feito por alguém que entende a tarefa, e use ferramentas como o DSPy para refiná-lo. Uma pessoa ainda precisa decidir qual é a tarefa e como o sucesso é avaliado.
+- [Schulhoff, S. et al. (2024). "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques." arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — Levantamento de técnicas de prompting (junho de 2024).
+- [White, J. et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — Catálogo de padrões de prompt reutilizáveis (fevereiro de 2023).
+- [Diao, S. et al. (2023). "Active Prompting with Chain-of-Thought for Large Language Models." arXiv:2302.12246](https://arxiv.org/abs/2302.12246) — Seleção dos exemplos chain-of-thought que pessoas devem anotar.
+- [Madaan, A. et al. (2023). "Self-Refine: Iterative Refinement with Self-Feedback." arXiv:2303.17651](https://arxiv.org/abs/2303.17651) — Autoavaliação iterativa e revisão das saídas do modelo.
+- [Battle, R. e Gollapudi, T. (2024). "The Unreasonable Effectiveness of Eccentric Automatic Prompts." arXiv:2402.10949](https://arxiv.org/abs/2402.10949) — Prompts otimizados automaticamente comparados aos manuais.
+- [Salinas, A. e Morstatter, F. (2024). "The Butterfly Effect of Altering Prompts." arXiv:2401.03729](https://arxiv.org/abs/2401.03729) — Como pequenas mudanças no prompt alteram a saída.
+- [Anthropic (2025). "Effective context engineering for AI agents"](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) — Guia de engenharia sobre context engineering (setembro de 2025).
+- [OpenAI. "Reasoning best practices"](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — Orientações de prompting para modelos de raciocínio.
+- Le prompt engineering est-il mort ?
+- Le passage de la recherche à la pratique a été rapide. Le prompting Chain-of-Thought (Wei et al., 2022) est passé d\'un article académique à une technique de praticien largement utilisée en quelques mois, en partie parce qu\'il ne nécessitait aucun outillage — juste un changement dans la façon d\'éc
+- Non, mais il change. Les modèles capables profitent toujours d\'une tâche claire, d\'un contexte pertinent et d\'un format de sortie défini, tout en demandant moins d\'échafaudage pour les requêtes simples. Le guide d\'OpenAI pour ses modèles de raisonnement conseille des prompts courts et directs e
+- Non. La discipline s\'est déplacée, elle n\'a pas disparu. À mesure que les modèles gagnent en capacité, le travail passe des astuces de syntaxe et de mise en forme au context design : structurer les entrées, gérer la récupération et composer les sorties d\'outils. La demande pour un poste distinct 
+- Oui — mais le focus évolue à chaque génération. Les modèles plus performants réduisent le besoin de contournements élaborés et augmentent la valeur d\'une intention claire, d\'un contexte structuré et d\'exemples bien choisis. Les fondamentaux — rôle, contexte, format, contraintes — sont restés jusq
+- Comment écrire des prompts qui fonctionnent sur plusieurs modèles d\'IA ?
+- Gardez une structure indépendante d\'un modèle précis : énoncez la tâche, le contexte, les contraintes et le format de sortie en langage clair. Exécutez ensuite le même prompt sur chaque modèle visé et comparez les réponses selon vos propres critères. De petits changements de formulation peuvent mod
+- Qu\'est-ce que le prompting itératif ?
+- Le prompting itératif consiste à améliorer un résultat par tours : on exécute un prompt, on juge la sortie selon des critères clairs, puis on révise le prompt ou on demande une correction. La recherche a aussi automatisé la boucle. Dans Self-Refine (Madaan et al., mars 2023), un modèle critique et r
+- Le « context engineering » se répand ; Anthropic publie un guide (2025 (juin–sept.))
+- L\'attention s\'élargit d\'une instruction à tout ce que voit le modèle
+- Le context design et l\'orchestration d\'agents deviennent des sujets centraux (2026)
+- Le prompting n\'est qu\'une couche d\'un contexte composé ; la vision système compte
+- La discipline n\'a pas émergé d\'un seul article ou d\'une seule entreprise. Elle a grandi à partir du chevauchement entre la recherche (apprentissage few-shot, raisonnement par chaîne de pensée, RAG), les communautés de praticiens partageant des collections de prompts en ligne, et la disponibilité 
+- Avant que le terme « prompt engineering » n\'existe, les chercheurs manipulaient déjà les entrées des modèles pour obtenir de meilleures sorties, sans l\'appeler ainsi. Les premiers modèles transformer comme GPT-2 (2019, OpenAI) complétaient un texte libre, tandis que BERT (2018, Google) était surto
+- Le prompting est aussi devenu itératif. [Active-Prompt](https://arxiv.org/abs/2302.12246) (Diao et al., février 2023) choisit les questions sur lesquelles le modèle hésite le plus et fait rédiger pour elles des exemples raisonnés par des personnes. Avec [Self-Refine](https://arxiv.org/abs/2303.17651
+- Des chercheurs ont aussi commencé à recenser la pratique. White et al. ont publié en février 2023 un [catalogue de modèles de prompts](https://arxiv.org/abs/2302.11382), et [The Prompt Report](https://arxiv.org/abs/2406.06608) (Schulhoff et al., juin 2024) a ensuite décrit 58 techniques de prompting
+- En septembre 2025, Anthropic a publié un [guide d\'ingénierie sur le context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents). Il présente la pratique comme une évolution du prompt engineering : on soigne l\'ensemble des tokens que voit le modèle, pas s
+- Le prompt engineering est-il mort ? Les arguments des deux camps
+- **Le prompt engineering n\'est pas mort, mais une partie de l\'ancien travail s\'est réduite.** La chasse aux formules magiques compte moins qu\'avant. Définir la tâche, fournir le contexte et vérifier les résultats compte toujours.
+- **Pour « mort » : un logiciel peut écrire le prompt.** [Battle et Gollapudi](https://arxiv.org/abs/2402.10949) (février 2024) ont trouvé que l\'optimisation automatique était la méthode la plus efficace dans leurs tests mathématiques GSM8K, et [APE](https://arxiv.org/abs/2211.01910) montrait dès 202
+- **Pour « mort » : les modèles de raisonnement demandent moins d\'échafaudage.** Le [guide de raisonnement](https://developers.openai.com/api/docs/guides/reasoning-best-practices) d\'OpenAI conseille des prompts simples et précise que « think step by step » peut ne pas aider, voire nuire.
+- **Contre : la formulation change encore les résultats.** [Salinas et Morstatter](https://arxiv.org/abs/2401.03729) (janvier 2024) ont rapporté qu\'un simple espace ajouté à la fin d\'un prompt peut modifier la réponse.
+- **Contre : le travail s\'est déplacé vers le contexte.** Choisir les documents, l\'historique et les sorties d\'outils que voit le modèle fait désormais partie du métier, comme l\'explique la section sur le context design.
+- Le « context engineering » se répand ; Anthropic publie un guide
+- L\'attention s\'élargit d\'une instruction à tout ce que voit le modèle
+- Le context design et l\'orchestration d\'agents deviennent des sujets centraux
+- Le prompting n\'est qu\'une couche d\'un contexte composé ; la vision système compte
+- L\'ère RAG et de la conception de contexte nous a donné la compréhension que les prompts n\'existent pas en isolation — ils sont composés avec des données récupérées, des instructions système et des sorties d\'outils pour former un contexte complet. Et l\'ère du prompting automatisé nous a rappelé q
+- Le passage de la recherche à la pratique a été rapide. Le prompting Chain-of-Thought (Wei et al., 2022) est passé d\'un article académique à une technique de praticien largement utilisée en quelques mois, en partie parce qu\'il ne nécessitait aucun outillage — juste un changement dans la façon d\'éc
+- Non, mais il change. Les modèles capables profitent toujours d\'une tâche claire, d\'un contexte pertinent et d\'un format de sortie défini, tout en demandant moins d\'échafaudage pour les requêtes simples. Le guide d\'OpenAI pour ses modèles de raisonnement conseille des prompts courts et directs e
+- Non. La discipline s\'est déplacée, elle n\'a pas disparu. À mesure que les modèles gagnent en capacité, le travail passe des astuces de syntaxe et de mise en forme au context design : structurer les entrées, gérer la récupération et composer les sorties d\'outils. La demande pour un poste distinct 
+- Oui — mais le focus évolue à chaque génération. Les modèles plus performants réduisent le besoin de contournements élaborés et augmentent la valeur d\'une intention claire, d\'un contexte structuré et d\'exemples bien choisis. Les fondamentaux — rôle, contexte, format, contraintes — sont restés jusq
+- Comment écrire des prompts qui fonctionnent sur plusieurs modèles d\'IA ?
+- Gardez une structure indépendante d\'un modèle précis : énoncez la tâche, le contexte, les contraintes et le format de sortie en langage clair. Exécutez ensuite le même prompt sur chaque modèle visé et comparez les réponses selon vos propres critères. De petits changements de formulation peuvent mod
+- Qu\'est-ce que le prompting itératif ?
+- Le prompting itératif consiste à améliorer un résultat par tours : on exécute un prompt, on juge la sortie selon des critères clairs, puis on révise le prompt ou on demande une correction. La recherche a aussi automatisé la boucle. Dans Self-Refine (Madaan et al., mars 2023), un modèle critique et r
+- Utilisez l\'automatisation comme un outil, pas comme un remplacement. Partez d\'un prompt bien structuré conçu par quelqu\'un qui comprend la tâche, puis affinez-le avec des outils comme DSPy. Une personne doit toujours décider quelle est la tâche et comment juger la réussite.
+- [Schulhoff, S. et al. (2024). "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques." arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — Panorama des techniques de prompting (juin 2024).
+- [White, J. et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — Catalogue de modèles de prompts réutilisables (février 2023).
+- [Diao, S. et al. (2023). "Active Prompting with Chain-of-Thought for Large Language Models." arXiv:2302.12246](https://arxiv.org/abs/2302.12246) — Choix des exemples chain-of-thought à faire annoter.
+- [Madaan, A. et al. (2023). "Self-Refine: Iterative Refinement with Self-Feedback." arXiv:2303.17651](https://arxiv.org/abs/2303.17651) — Auto-évaluation itérative et révision des sorties.
+- [Battle, R. et Gollapudi, T. (2024). "The Unreasonable Effectiveness of Eccentric Automatic Prompts." arXiv:2402.10949](https://arxiv.org/abs/2402.10949) — Prompts optimisés automatiquement comparés aux prompts manuels.
+- [Salinas, A. et Morstatter, F. (2024). "The Butterfly Effect of Altering Prompts." arXiv:2401.03729](https://arxiv.org/abs/2401.03729) — Effet de petits changements de prompt sur les sorties.
+- [Anthropic (2025). "Effective context engineering for AI agents"](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) — Guide d\'ingénierie sur le context engineering (septembre 2025).
+- [OpenAI. "Reasoning best practices"](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — Conseils de prompting pour les modèles de raisonnement.
+- 研究から実務への移行は速いものでした。思考の連鎖（Chain-of-Thought）プロンプティング（Wei et al.、2022年）は、部分的にはツールを必要としなかったため — プロンプトの書き方を変えるだけ — 、学術論文から数ヶ月以内に広く使われる実践者テクニックになりました。GPT-3論文のフューショットプロンプティング（Brown et al.、2020年）はAPIアクセスを持つ誰もが即座に採用できるものでした。テクニックのアクセスしやすさがその普及を加速しました。
+- いいえ、ただし内容は変わります。高性能なモデルでも、明確なタスク、関連するコンテキスト、決まった出力形式は引き続き役立ちます。一方、簡単な依頼では細かな足場が以前ほど必要ありません。OpenAIは推論モデル向けガイドで短く直接的なプロンプトを勧め、「段階的に考えて」と指示しても効果がない場合があるとしています。本番環境では、プロンプト設計は検索、モデル選択、ファインチューニングと並ぶ要素です。
+- いいえ。分野は形を変えただけで、なくなってはいません。モデルが高性能になるにつれ、仕事は構文のコツや書式のテクニックから、入力の構造化、検索の管理、ツール出力の組み合わせといったコンテキスト設計へ移っています。「プロンプトエンジニア」という独立した職種の需要については議論があります。ただし根底のスキルは、開発者、アナリスト、マーケター、研究者など、AIを使う多くの役割で使われています。タスクの明確な示し方、関連するコンテキスト、指定された出力形式が、モデルの回答の有用性を今も左右します。
+- はい——ただし世代ごとに焦点が変わります。高性能なモデルは複雑な回避策の必要性を減らし、明確な意図、構造化されたコンテキスト、適切なサンプルの価値を高めます。役割、コンテキスト、形式、制約というファンダメンタルズは、これまでのところモデル世代を超えて重要であり続けています。
+- 複数のAIモデルでうまく働くプロンプトはどう書きますか？
+- 特定のモデルに依存しない構成にします。タスク、コンテキスト、制約、出力形式を平易な言葉で示してください。そのうえで同じプロンプトを対象の各モデルで実行し、自分の基準で回答を比べます。わずかな言い回しの違いで結果が変わることがあり、推論モデルは他のモデルほど段階的な指示を必要としないことが多いです。
+- 反復プロンプティングとは、何度かに分けて結果を改善することです。プロンプトを実行し、明確な基準で出力を評価し、プロンプトを直すか修正を依頼します。このループは研究でも自動化されています。Self-Refine（Madaan et al.、2023年3月）では、1つのモデルが自分の回答を批評して書き直し、著者らは実験で1回の生成より良い結果を報告しています。
+- 「コンテキストエンジニアリング」が広まり、Anthropicがガイドを公開（2025年（6〜9月））
+- 関心が1つの指示から、モデルが目にする全体へ広がった
+- コンテキスト設計とエージェントのオーケストレーションが中心的な話題に（2026年）
+- プロンプティングは構成されたコンテキストの一層であり、システム視点が重要
+- この分野は単一の論文や企業から生まれたのではありません。研究（フューショット学習・思考の連鎖推論・RAG）と、プロンプトコレクションをオンラインで共有する実践者コミュニティと、優れたプロンプティングを即座に報われるものにした強力なモデルの突然の一般公開との重なりから成長しました。2026年には、プロンプトエンジニアリングはニッチな小技というより、AIシステムを扱うための一般的なスキルと見なされることが増えています。
+- 「プロンプトエンジニアリング」という言葉が生まれる前から、研究者はより良い出力を得るためにモデルへの入力を工夫していました。ただ、そう呼んでいなかっただけです。GPT-2（2019年、OpenAI）などの初期のトランスフォーマーモデルは自由な入力テキストの続きを生成し、BERT（2018年、Google）は主にファインチューニングで適応されていました。入力の言い回しは、まだ独立したスキルとは考えられていませんでした。
+- プロンプティングは反復的・能動的にもなりました。[Active-Prompt](https://arxiv.org/abs/2302.12246)（Diao et al.、2023年2月）は、モデルの迷いが大きい問題を選び、人がその推論例を書きます。[Self-Refine](https://arxiv.org/abs/2303.17651)（Madaan et al.、2023年3月）では、モデルが自分の回答を批評し、何度かに分けて修正します。
+- 研究者はこの実践の体系化も始めました。White et al.は2023年2月に[プロンプトパターンのカタログ](https://arxiv.org/abs/2302.11382)を公開し、[The Prompt Report](https://arxiv.org/abs/2406.06608)（Schulhoff et al.、2024年6月）はのちに言語モデル向けの58の手法を整理しました。
+- 2025年9月、Anthropicは[コンテキストエンジニアリングの技術ガイド](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)を公開しました。指示の言い回しだけでなく、モデルが目にするトークン全体を整えるもので、プロンプトエンジニアリングの発展形と説明されています。
+- **プロンプトエンジニアリングは終わっていませんが、かつての作業の一部は小さくなりました。** 「魔法の言葉」探しの重要性は下がっています。タスクの定義、コンテキストの提供、結果の確認は今も重要です。
+- **「終わった」側：ソフトウェアがプロンプトを書ける。** [Battle and Gollapudi](https://arxiv.org/abs/2402.10949)（2024年2月）のGSM8K数学テストでは自動最適化が最も有効で、[APE](https://arxiv.org/abs/2211.01910)は2022年にモデルが指示文を書けることを示していました。
+- **「終わった」側：推論モデルは足場が少なくて済む。** OpenAIの[推論モデル向けガイド](https://developers.openai.com/api/docs/guides/reasoning-best-practices)は簡潔なプロンプトを勧め、「think step by step」は効果がないか、逆効果の場合もあるとしています。
+- **反対側：言い回しは今も結果を変える。** [Salinas and Morstatter](https://arxiv.org/abs/2401.03729)（2024年1月）は、プロンプト末尾に空白を1つ加えるだけでも回答が変わり得ると報告しました。
+- **反対側：仕事はコンテキストに移った。** モデルに見せる文書、履歴、ツール出力を選ぶことも、今では仕事の一部です（上のコンテキスト設計の章を参照）。
+- 「コンテキストエンジニアリング」が広まり、Anthropicがガイドを公開
+- 関心が1つの指示から、モデルが目にする全体へ広がった
+- コンテキスト設計とエージェントのオーケストレーションが中心的な話題に
+- プロンプティングは構成されたコンテキストの一層であり、システム視点が重要
+- RAGとコンテキストデザインの時代は、プロンプトが単独で存在するのではなく — 取得されたデータ・システム指示・ツール出力と組み合わされてフルコンテキストを形成する — という理解を与えてくれました。そして自動プロンプティング時代は、優れたプロンプティングの原則が測定可能であることを思い出させてくれました：プロンプト変更の効果は、体系的にテストし、比較し、最適化できます。
+- 研究から実務への移行は速いものでした。思考の連鎖（Chain-of-Thought）プロンプティング（Wei et al.、2022年）は、部分的にはツールを必要としなかったため — プロンプトの書き方を変えるだけ — 、学術論文から数ヶ月以内に広く使われる実践者テクニックになりました。GPT-3論文のフューショットプロンプティング（Brown et al.、2020年）はAPIアクセスを持つ誰もが即座に採用できるものでした。テクニックのアクセスしやすさがその普及を加速しました。
+- いいえ、ただし内容は変わります。高性能なモデルでも、明確なタスク、関連するコンテキスト、決まった出力形式は引き続き役立ちます。一方、簡単な依頼では細かな足場が以前ほど必要ありません。OpenAIは推論モデル向けガイドで短く直接的なプロンプトを勧め、「段階的に考えて」と指示しても効果がない場合があるとしています。本番環境では、プロンプト設計は検索、モデル選択、ファインチューニングと並ぶ要素です。
+- いいえ。分野は形を変えただけで、なくなってはいません。モデルが高性能になるにつれ、仕事は構文のコツや書式のテクニックから、入力の構造化、検索の管理、ツール出力の組み合わせといったコンテキスト設計へ移っています。「プロンプトエンジニア」という独立した職種の需要については議論があります。ただし根底のスキルは、開発者、アナリスト、マーケター、研究者など、AIを使う多くの役割で使われています。タスクの明確な示し方、関連するコンテキスト、指定された出力形式が、モデルの回答の有用性を今も左右します。
+- はい——ただし世代ごとに焦点が変わります。高性能なモデルは複雑な回避策の必要性を減らし、明確な意図、構造化されたコンテキスト、適切なサンプルの価値を高めます。役割、コンテキスト、形式、制約というファンダメンタルズは、これまでのところモデル世代を超えて重要であり続けています。
+- 複数のAIモデルでうまく働くプロンプトはどう書きますか？
+- 特定のモデルに依存しない構成にします。タスク、コンテキスト、制約、出力形式を平易な言葉で示してください。そのうえで同じプロンプトを対象の各モデルで実行し、自分の基準で回答を比べます。わずかな言い回しの違いで結果が変わることがあり、推論モデルは他のモデルほど段階的な指示を必要としないことが多いです。
+- 反復プロンプティングとは、何度かに分けて結果を改善することです。プロンプトを実行し、明確な基準で出力を評価し、プロンプトを直すか修正を依頼します。このループは研究でも自動化されています。Self-Refine（Madaan et al.、2023年3月）では、1つのモデルが自分の回答を批評して書き直し、著者らは実験で1回の生成より良い結果を報告しています。
+- 自動化は代替ではなく道具として使ってください。まず、タスクを理解している人が構造化したプロンプトを作り、DSPyなどのツールで磨き込みます。タスクの内容と成功の判定方法は、引き続き人が決める必要があります。
+- [Schulhoff, S. et al. (2024). "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques." arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — プロンプト手法の調査（2024年6月）。
+- [White, J. et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — 再利用できるプロンプトパターンのカタログ（2023年2月）。
+- [Diao, S. et al. (2023). "Active Prompting with Chain-of-Thought for Large Language Models." arXiv:2302.12246](https://arxiv.org/abs/2302.12246) — 人が注釈すべき思考の連鎖の例を選ぶ方法。
+- [Madaan, A. et al. (2023). "Self-Refine: Iterative Refinement with Self-Feedback." arXiv:2303.17651](https://arxiv.org/abs/2303.17651) — 自己フィードバックによる出力の反復修正。
+- [Battle, R. and Gollapudi, T. (2024). "The Unreasonable Effectiveness of Eccentric Automatic Prompts." arXiv:2402.10949](https://arxiv.org/abs/2402.10949) — 自動最適化したプロンプトと手作業の比較。
+- [Salinas, A. and Morstatter, F. (2024). "The Butterfly Effect of Altering Prompts." arXiv:2401.03729](https://arxiv.org/abs/2401.03729) — 小さなプロンプト変更が出力に与える影響。
+- [Anthropic (2025). "Effective context engineering for AI agents"](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) — コンテキストエンジニアリングの技術ガイド（2025年9月）。
+- [OpenAI. "Reasoning best practices"](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — 推論モデル向けのプロンプト指針。
+- 从研究到实践的传播很快。思维链（Chain-of-Thought）提示（Wei 等人，2022年）在几个月内就从学术论文变成了广泛使用的从业者技术，部分原因是它不需要任何工具——只需改变你写提示词的方式。GPT-3 论文（Brown 等人，2020年）中的少样本提示，任何有 API 访问权限的人都可以立即采用。这些技术的易用性加速了它们的传播。
+- 不会，但工作内容在变。能力更强的模型依然受益于清晰的任务、相关的上下文和明确的输出格式，只是简单请求不再需要那么多辅助结构。OpenAI针对推理模型的指南建议使用简短直接的提示词，并指出要求它们“逐步思考”可能并无帮助。在生产环境中，提示词设计与检索、模型选择和微调同样重要。
+- 没有。这一领域发生了转移，而不是消失。随着模型能力增强，工作重心从语法技巧和格式窍门转向上下文设计，即构造输入、管理检索和组合工具输出。独立的“提示词工程师”岗位有多大需求仍有争议，但这项技能在许多使用AI的岗位中都用得到：开发者、分析师、营销人员、研究者。清晰地表述任务、提供相关上下文和指定输出格式，仍然决定着模型回答的有用程度。
+- 需要——但每一代的重点会有所转变。更好的模型减少了对复杂变通方法的需求，提高了清晰意图、结构化上下文和精选示例的价值。角色、上下文、格式、约束这些基础知识到目前为止在各代模型中都依然重要。
+- 让结构不依赖某一个模型：用平实的语言写明任务、上下文、约束和输出格式。然后在每个目标模型上运行同一提示词，按自己的标准比较回答。措辞的细微变化可能改变结果，推理模型通常也不像其他模型那样需要分步指令。
+- 迭代式提示是分轮改进结果：运行提示词，按明确标准评判输出，然后修改提示词或要求更正。研究上也已将这一循环自动化。在Self-Refine（Madaan等，2023年3月）中，一个模型批评并重写自己的回答，作者报告在其测试中效果优于一次性生成。
+- “上下文工程”一词流行，Anthropic发布相关指南（2025年（6–9月））
+- **提示词工程从2020年前后围绕 GPT-3 的非正式试错式文本操作，发展为到2026年，提示词工程越来越不被看作小众技巧，而被视为使用 AI 系统的一项通用技能。
+- 在“提示词工程”一词出现之前，研究人员就已经在调整模型输入以获得更好的输出，只是没有这样称呼。GPT-2（2019年，OpenAI）等早期Transformer模型对自由输入的文本进行续写，而BERT（2018年，Google）主要通过微调来适配。当时，输入的措辞还没有被当作一项独立的技能。
+- 提示词也走向迭代和主动选择。[Active-Prompt](https://arxiv.org/abs/2302.12246)（Diao等，2023年2月）挑出模型最没有把握的问题，再由人为这些问题编写带推理过程的示例。[Self-Refine](https://arxiv.org/abs/2303.17651)（Madaan等，2023年3月）让模型批评并分多轮修改自己的回答。
+- 研究者还开始系统整理这一实践。White等人于2023年2月发布了[提示模式目录](https://arxiv.org/abs/2302.11382)，[The Prompt Report](https://arxiv.org/abs/2406.06608)（Schulhoff等，2024年6月）随后梳理了58种语言模型提示技术。
+- 2025年9月，Anthropic发布了[上下文工程的工程指南](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)。指南把它描述为提示词工程的演进：要打理的是模型看到的全部词元，而不只是指令的措辞。
+- **提示词工程并没有消亡，但旧有工作中的一部分已经缩小。** 寻找“神奇措辞”不再像以前那么重要。定义任务、提供上下文和核查结果依然重要。
+- **支持“已过时”：软件可以写提示词。** [Battle和Gollapudi](https://arxiv.org/abs/2402.10949)（2024年2月）在GSM8K数学测试中发现自动优化是最有效的方法，[APE](https://arxiv.org/abs/2211.01910)在2022年就展示了模型编写指令。
+- **支持“已过时”：推理模型需要的辅助更少。** OpenAI的[推理模型指南](https://developers.openai.com/api/docs/guides/reasoning-best-practices)建议保持提示简单，并称“think step by step”可能无益，有时反而有害。
+- **反对：措辞仍会改变结果。** [Salinas和Morstatter](https://arxiv.org/abs/2401.03729)（2024年1月）报告称，即使在提示词末尾多加一个空格，也可能改变模型的回答。
+- **反对：工作转移到了上下文。** 选择模型能看到的文档、对话历史和工具输出，如今也是工作的一部分（见上文上下文设计一节）。
+- “上下文工程”一词流行，Anthropic发布相关指南
+- RAG 和上下文设计时代让我们认识到，提示词并不孤立存在——它们与检索到的数据、系统指令和工具输出组合在一起，形成完整的上下文。而自动化提示时代提醒我们，良好提示的原则是可量化的：提示词改动的效果可以系统地测试、比较和优化。
+- 从研究到实践的传播很快。思维链（Chain-of-Thought）提示（Wei 等人，2022年）在几个月内就从学术论文变成了广泛使用的从业者技术，部分原因是它不需要任何工具——只需改变你写提示词的方式。GPT-3 论文（Brown 等人，2020年）中的少样本提示，任何有 API 访问权限的人都可以立即采用。这些技术的易用性加速了它们的传播。
+- 不会，但工作内容在变。能力更强的模型依然受益于清晰的任务、相关的上下文和明确的输出格式，只是简单请求不再需要那么多辅助结构。OpenAI针对推理模型的指南建议使用简短直接的提示词，并指出要求它们“逐步思考”可能并无帮助。在生产环境中，提示词设计与检索、模型选择和微调同样重要。
+- 没有。这一领域发生了转移，而不是消失。随着模型能力增强，工作重心从语法技巧和格式窍门转向上下文设计，即构造输入、管理检索和组合工具输出。独立的“提示词工程师”岗位有多大需求仍有争议，但这项技能在许多使用AI的岗位中都用得到：开发者、分析师、营销人员、研究者。清晰地表述任务、提供相关上下文和指定输出格式，仍然决定着模型回答的有用程度。
+- 需要——但每一代的重点会有所转变。更好的模型减少了对复杂变通方法的需求，提高了清晰意图、结构化上下文和精选示例的价值。角色、上下文、格式、约束这些基础知识到目前为止在各代模型中都依然重要。
+- 让结构不依赖某一个模型：用平实的语言写明任务、上下文、约束和输出格式。然后在每个目标模型上运行同一提示词，按自己的标准比较回答。措辞的细微变化可能改变结果，推理模型通常也不像其他模型那样需要分步指令。
+- 迭代式提示是分轮改进结果：运行提示词，按明确标准评判输出，然后修改提示词或要求更正。研究上也已将这一循环自动化。在Self-Refine（Madaan等，2023年3月）中，一个模型批评并重写自己的回答，作者报告在其测试中效果优于一次性生成。
+- 把自动化当作工具，而非替代品。先由理解任务的人设计结构良好的提示词，再用DSPy等工具来改进。任务是什么、如何判断成功，仍然需要由人来决定。
+- [Schulhoff, S. et al. (2024). "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques." arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — 提示技术综述（2024年6月）。
+- [White, J. et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — 可复用提示模式目录（2023年2月）。
+- [Diao, S. et al. (2023). "Active Prompting with Chain-of-Thought for Large Language Models." arXiv:2302.12246](https://arxiv.org/abs/2302.12246) — 挑选应由人标注的思维链示例。
+- [Madaan, A. et al. (2023). "Self-Refine: Iterative Refinement with Self-Feedback." arXiv:2303.17651](https://arxiv.org/abs/2303.17651) — 通过自我反馈迭代修改模型输出。
+- [Battle, R. and Gollapudi, T. (2024). "The Unreasonable Effectiveness of Eccentric Automatic Prompts." arXiv:2402.10949](https://arxiv.org/abs/2402.10949) — 自动优化提示词与手工调整的比较。
+- [Salinas, A. and Morstatter, F. (2024). "The Butterfly Effect of Altering Prompts." arXiv:2401.03729](https://arxiv.org/abs/2401.03729) — 提示词的细微改动如何影响输出。
+- [Anthropic (2025). "Effective context engineering for AI agents"](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) — 上下文工程指南（2025年9月）。
+- [OpenAI. "Reasoning best practices"](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — 推理模型的提示建议。
+- 연구에서 실무로의 전파는 빨랐습니다. 연쇄 사고 프롬프팅(Wei et al., 2022)은 학술 논문에서 수개월 내에 실무자들이 널리 사용하는 기법으로 자리잡았으며, 이는 도구 없이 프롬프트 작성 방식만 바꾸면 되었기 때문입니다. GPT-3 논문(Brown et al., 2020)의 퓨샷 프롬프팅은 API 접근 권한이 있는 누구나 즉시 적용할 수 있었습니다. 기법의 접근성이 확산을 가속화하였습니다.
+- 아닙니다. 다만 내용이 달라집니다. 유능한 모델도 명확한 작업, 관련 컨텍스트, 정해진 출력 형식의 도움을 계속 받지만, 간단한 요청에는 보조 구조가 덜 필요합니다. OpenAI는 추론 모델 가이드에서 짧고 직접적인 프롬프트를 권하며, 단계별로 생각하라고 요청해도 도움이 되지 않을 수 있다고 설명합니다. 프로덕션에서는 프롬프트 설계가 검색, 모델 선택, 파인튜닝과 나란히 놓입니다.
+- 아닙니다. 이 분야는 사라진 것이 아니라 이동했습니다. 모델이 더 유능해질수록 작업은 문법 요령과 서식 기교에서 입력 구조화, 검색 관리, 도구 출력 구성 같은 컨텍스트 설계로 옮겨갑니다. 별도의 "프롬프트 엔지니어" 직무에 대한 수요가 얼마나 되는지는 논쟁거리입니다. 그러나 밑바탕의 기술은 개발자, 분석가, 마케터, 연구자 등 AI를 쓰는 여러 역할에서 사용됩니다. 작업을 명확히 제시하고, 관련 컨텍스트를 주고, 출력 형식을 지정하는 일은 여전히 모델 답변의 유용성을 좌우합니다.
+- 네, 하지만 초점은 세대마다 변화합니다. 더 좋은 모델은 정교한 우회 방법(특수 토큰, 반복 강화, 엄격한 서식 제약)의 필요성을 줄이고, 명확한 의도, 구조화된 컨텍스트, 잘 선택된 예제의 효과를 높입니다. 역할, 컨텍스트, 형식, 제약이라는 기본 원칙은 지금까지 모델 세대가 바뀌어도 계속 중요했습니다.
+- 여러 AI 모델에서 잘 작동하는 프롬프트는 어떻게 작성합니까?
+- 특정 모델에 의존하지 않는 구조를 유지하십시오. 작업, 컨텍스트, 제약, 출력 형식을 평이한 말로 밝힙니다. 그런 다음 같은 프롬프트를 대상 모델마다 실행하고 직접 정한 기준으로 답변을 비교합니다. 문구의 작은 변화가 결과를 바꿀 수 있으며, 추론 모델은 다른 모델만큼 단계별 지시가 필요하지 않은 경우가 많습니다.
+- 반복적 프롬프팅은 여러 차례에 걸쳐 결과를 개선하는 방법입니다. 프롬프트를 실행하고, 명확한 기준으로 출력을 평가한 뒤, 프롬프트를 고치거나 수정을 요청합니다. 연구에서는 이 순환을 자동화하기도 했습니다. Self-Refine(Madaan 외, 2023년 3월)에서는 하나의 모델이 자신의 답을 비평하고 다시 쓰며, 저자들은 실험에서 한 번에 생성할 때보다 나은 결과를 보고했습니다.
+- "컨텍스트 엔지니어링" 확산, Anthropic이 가이드 발표 (2025 (6–9월))
+- 관심이 하나의 지시에서 모델이 보는 전체로 넓어짐
+- 컨텍스트 설계와 에이전트 오케스트레이션이 핵심 주제로 (2026)
+- 프롬프팅은 구성된 컨텍스트의 한 층이며 시스템 관점이 중요함
+- 이 학문 분야는 단일 논문이나 기업에서 탄생하지 않았습니다. 연구(퓨샷 학습, 연쇄 사고 추론, RAG), 온라인에서 프롬프트 컬렉션을 공유하는 실무자 커뮤니티, 그리고 좋은 프롬프팅을 즉각적으로 보람 있게 만든 강력한 모델의 갑작스러운 공개적 사용 가능성의 교차점에서 성장하였습니다. 2026년에는 프롬프트 엔지니어링이 틈새 요령보다는 AI 시스템을 다루는 일반 기술로 여겨지는 경우가 늘고 있습니다.
+- "프롬프트 엔지니어링"이라는 용어가 생기기 전에도 연구자들은 더 나은 출력을 얻기 위해 모델 입력을 조정하고 있었지만, 그렇게 부르지는 않았습니다. GPT-2(2019년, OpenAI) 같은 초기 트랜스포머 모델은 자유 형식의 입력 텍스트를 이어 썼고, BERT(2018년, Google)는 주로 파인튜닝으로 맞춰 썼습니다. 입력 문구는 아직 독립된 기술로 여겨지지 않았습니다.
+- 프롬프팅은 반복적이고 능동적인 방식으로도 발전했습니다. [Active-Prompt](https://arxiv.org/abs/2302.12246)(Diao 외, 2023년 2월)는 모델이 가장 불확실해하는 질문을 고르고, 사람이 그 질문의 추론 예시를 작성합니다. [Self-Refine](https://arxiv.org/abs/2303.17651)(Madaan 외, 2023년 3월)은 모델이 자신의 답을 비평하고 여러 차례에 걸쳐 고치게 합니다.
+- 연구자들은 이 실무를 체계적으로 정리하기 시작했습니다. White 외는 2023년 2월 [프롬프트 패턴 카탈로그](https://arxiv.org/abs/2302.11382)를 공개했고, [The Prompt Report](https://arxiv.org/abs/2406.06608)(Schulhoff 외, 2024년 6월)는 이후 언어 모델용 프롬프팅 기법 58가지를 정리했습니다.
+- 2025년 9월 Anthropic은 [컨텍스트 엔지니어링 가이드](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)를 발표했습니다. 지시 문구만이 아니라 모델이 보는 토큰 전체를 관리하는 일이며, 프롬프트 엔지니어링이 발전한 형태라고 설명합니다.
+- **프롬프트 엔지니어링은 사라지지 않았지만, 예전 작업의 일부는 줄었습니다.** 마법 같은 문구를 찾는 일은 예전만큼 중요하지 않습니다. 작업 정의, 컨텍스트 제공, 결과 검증은 여전히 중요합니다.
+- **"끝났다"는 쪽: 소프트웨어가 프롬프트를 쓸 수 있습니다.** [Battle and Gollapudi](https://arxiv.org/abs/2402.10949)(2024년 2월)의 GSM8K 수학 테스트에서는 자동 최적화가 가장 효과적이었고, [APE](https://arxiv.org/abs/2211.01910)는 2022년에 모델이 지시문을 쓰는 것을 보였습니다.
+- **"끝났다"는 쪽: 추론 모델은 보조 구조가 덜 필요합니다.** OpenAI의 [추론 모델 가이드](https://developers.openai.com/api/docs/guides/reasoning-best-practices)는 간단한 프롬프트를 권하며 "think step by step"은 도움이 안 되거나 때로 해가 될 수 있다고 합니다.
+- **반대 쪽: 문구는 여전히 결과를 바꿉니다.** [Salinas and Morstatter](https://arxiv.org/abs/2401.03729)(2024년 1월)는 프롬프트 끝에 공백 하나만 추가해도 답이 달라질 수 있다고 보고했습니다.
+- **반대 쪽: 일이 컨텍스트로 옮겨갔습니다.** 모델이 보는 문서, 대화 기록, 도구 출력을 고르는 일도 이제 작업의 일부입니다(위의 컨텍스트 설계 절 참고).
+- "컨텍스트 엔지니어링" 확산, Anthropic이 가이드 발표
+- 관심이 하나의 지시에서 모델이 보는 전체로 넓어짐
+- 컨텍스트 설계와 에이전트 오케스트레이션이 핵심 주제로
+- 프롬프팅은 구성된 컨텍스트의 한 층이며 시스템 관점이 중요함
+- RAG와 컨텍스트 설계 시대는 프롬프트가 고립적으로 존재하지 않는다는 이해를 가져다주었습니다 — 프롬프트는 검색된 데이터, 시스템 지시, 도구 출력과 함께 전체 컨텍스트를 형성하기 위해 구성됩니다. 그리고 자동화 프롬프팅 시대는 좋은 프롬프팅의 원칙이 측정 가능하다는 것을 상기시켜 주었습니다: 프롬프트 변경의 효과는 체계적으로 시험하고 비교하고 최적화할 수 있습니다.
+- 연구에서 실무로의 전파는 빨랐습니다. 연쇄 사고 프롬프팅(Wei et al., 2022)은 학술 논문에서 수개월 내에 실무자들이 널리 사용하는 기법으로 자리잡았으며, 이는 도구 없이 프롬프트 작성 방식만 바꾸면 되었기 때문입니다. GPT-3 논문(Brown et al., 2020)의 퓨샷 프롬프팅은 API 접근 권한이 있는 누구나 즉시 적용할 수 있었습니다. 기법의 접근성이 확산을 가속화하였습니다.
+- 아닙니다. 다만 내용이 달라집니다. 유능한 모델도 명확한 작업, 관련 컨텍스트, 정해진 출력 형식의 도움을 계속 받지만, 간단한 요청에는 보조 구조가 덜 필요합니다. OpenAI는 추론 모델 가이드에서 짧고 직접적인 프롬프트를 권하며, 단계별로 생각하라고 요청해도 도움이 되지 않을 수 있다고 설명합니다. 프로덕션에서는 프롬프트 설계가 검색, 모델 선택, 파인튜닝과 나란히 놓입니다.
+- 아닙니다. 이 분야는 사라진 것이 아니라 이동했습니다. 모델이 더 유능해질수록 작업은 문법 요령과 서식 기교에서 입력 구조화, 검색 관리, 도구 출력 구성 같은 컨텍스트 설계로 옮겨갑니다. 별도의 "프롬프트 엔지니어" 직무에 대한 수요가 얼마나 되는지는 논쟁거리입니다. 그러나 밑바탕의 기술은 개발자, 분석가, 마케터, 연구자 등 AI를 쓰는 여러 역할에서 사용됩니다. 작업을 명확히 제시하고, 관련 컨텍스트를 주고, 출력 형식을 지정하는 일은 여전히 모델 답변의 유용성을 좌우합니다.
+- 네, 하지만 초점은 세대마다 변화합니다. 더 좋은 모델은 정교한 우회 방법(특수 토큰, 반복 강화, 엄격한 서식 제약)의 필요성을 줄이고, 명확한 의도, 구조화된 컨텍스트, 잘 선택된 예제의 효과를 높입니다. 역할, 컨텍스트, 형식, 제약이라는 기본 원칙은 지금까지 모델 세대가 바뀌어도 계속 중요했습니다.
+- 여러 AI 모델에서 잘 작동하는 프롬프트는 어떻게 작성합니까?
+- 특정 모델에 의존하지 않는 구조를 유지하십시오. 작업, 컨텍스트, 제약, 출력 형식을 평이한 말로 밝힙니다. 그런 다음 같은 프롬프트를 대상 모델마다 실행하고 직접 정한 기준으로 답변을 비교합니다. 문구의 작은 변화가 결과를 바꿀 수 있으며, 추론 모델은 다른 모델만큼 단계별 지시가 필요하지 않은 경우가 많습니다.
+- 반복적 프롬프팅은 여러 차례에 걸쳐 결과를 개선하는 방법입니다. 프롬프트를 실행하고, 명확한 기준으로 출력을 평가한 뒤, 프롬프트를 고치거나 수정을 요청합니다. 연구에서는 이 순환을 자동화하기도 했습니다. Self-Refine(Madaan 외, 2023년 3월)에서는 하나의 모델이 자신의 답을 비평하고 다시 쓰며, 저자들은 실험에서 한 번에 생성할 때보다 나은 결과를 보고했습니다.
+- 자동화를 대체재가 아니라 도구로 사용하십시오. 작업을 이해하는 사람이 설계한 잘 구조화된 프롬프트로 시작하고, DSPy 같은 도구로 다듬으십시오. 작업이 무엇이고 성공을 어떻게 판단할지는 여전히 사람이 정해야 합니다.
+- [Schulhoff, S. et al. (2024). "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques." arXiv:2406.06608](https://arxiv.org/abs/2406.06608) — 프롬프팅 기법 조사(2024년 6월).
+- [White, J. et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — 재사용 가능한 프롬프트 패턴 목록(2023년 2월).
+- [Diao, S. et al. (2023). "Active Prompting with Chain-of-Thought for Large Language Models." arXiv:2302.12246](https://arxiv.org/abs/2302.12246) — 사람이 주석을 달 연쇄 사고 예시 선택.
+- [Madaan, A. et al. (2023). "Self-Refine: Iterative Refinement with Self-Feedback." arXiv:2303.17651](https://arxiv.org/abs/2303.17651) — 자체 피드백을 통한 출력의 반복 수정.
+- [Battle, R. and Gollapudi, T. (2024). "The Unreasonable Effectiveness of Eccentric Automatic Prompts." arXiv:2402.10949](https://arxiv.org/abs/2402.10949) — 자동 최적화 프롬프트와 수작업 비교.
+- [Salinas, A. and Morstatter, F. (2024). "The Butterfly Effect of Altering Prompts." arXiv:2401.03729](https://arxiv.org/abs/2401.03729) — 작은 프롬프트 변화가 출력에 주는 영향.
+- [Anthropic (2025). "Effective context engineering for AI agents"](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) — 컨텍스트 엔지니어링 가이드(2025년 9월).
+- [OpenAI. "Reasoning best practices"](https://developers.openai.com/api/docs/guides/reasoning-best-practices) — 추론 모델용 프롬프트 지침.

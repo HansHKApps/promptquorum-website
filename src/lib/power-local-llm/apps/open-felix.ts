@@ -15,9 +15,12 @@ export const app: ToolRecord = {
   worksWith: null,
   engine: 'both',
   license: 'Apache 2.0',
-  price: 'freemium',
-  hardware: { ramGb: null, vramGb: null, cpuOnly: false }, // per openfelix.com: "Runs local on Apple Silicon" using Qwen 3.5 via MLX for on-device inference (escalating to cloud models for complex tasks); no numeric RAM minimum is published, but local mode requires Apple Silicon's GPU via MLX, not a CPU-only path — verified 2026-09-13
+  price: 'free',
+  hardware: { ramGb: null, vramGb: null, cpuOnly: false }, // per openfelix.com: "Runs local on Apple Silicon" using Qwen 3.5 via MLX for on-device inference (escalating to cloud models for complex tasks); the GitHub README lists about 1-6 GB for the local Qwen 3.5 models, no system minimum, but local mode requires Apple Silicon's GPU via MLX, not a CPU-only path — verified 2026-09-13
   stars: null,
+  // Latest commit and only GitHub release (v0.1.0) in fspecii/openfelix, checked 2026-12-13.
+  lastUpstreamUpdate: '2026-03-06',
+  lastUpstreamUpdateSource: 'https://github.com/fspecii/openfelix/releases/tag/v0.1.0',
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['agent'],

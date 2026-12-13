@@ -9,19 +9,19 @@ export const app: ToolRecord = {
   slug: 'hermes-agent',
   name: 'Hermes Agent',
   categories: ['personal-assistants', 'autonomous-agents'],
-  interfaces: ['cli'],
+  interfaces: ['desktop', 'cli'],
   locality: 'hybrid',
-  platforms: ['mac', 'linux'],
+  platforms: ['mac', 'linux', 'win'],
   worksWith: ['Ollama', 'LM Studio', 'vLLM', 'llama.cpp'],
   engine: 'external',
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // CLI agent orchestrator only, no built-in inference — per github.com/NousResearch/hermes-agent README, no fixed process-level RAM/VRAM requirement is documented; entirely dependent on the Ollama/LM Studio/vLLM/llama.cpp backend the user points it at, checked 2026-09-13
-  stars: 259789,
+  stars: 271442,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['agent'],
-  url: 'hermes-agent.org',
+  url: 'hermesagent.com',
   tagline: {
     en: 'Self-improving personal AI agent, persistent memory',
     de: 'Selbstlernender persönlicher KI-Agent mit dauerhaftem Gedächtnis',
@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, memory: true, codeExecution: true, webBrowsing: true, sandbox: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-11-02', // GitHub API (v0.22.6 release 2026-11-02, latest push 2026-11-02), read 2026-11-02
+  lastUpstreamUpdate: '2026-12-13', // GitHub API (v1.0.3 release 2026-12-12, latest push 2026-12-13), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/NousResearch/hermes-agent',
 }

@@ -1,0 +1,386 @@
+
+## 2026-12-13 (vs origin/main)
+- ⚠️ **No update since March 6, 2026: Open Felix has had no release or commit for more than six months and may be unmaintained. Check the project before relying on it.** **Open Felix is a free, open-source AI agent for macOS (Apple Silicon) that runs a local Qwen model on your Mac\'s GPU via MLX by de
+- Messaging: the README lists Telegram, Discord and Slack; the website lists Telegram, WhatsApp and Signal
+- Is Open Felix Still Maintained?
+- Messaging: the README lists Telegram, Discord and Slack; the website lists Telegram, WhatsApp and Signal
+- No update since March 6, 2026. The only release on GitHub is v0.1.0, which the project calls an early-stage functional prototype. Open Felix may be unmaintained, so check the [repository](https://github.com/fspecii/openfelix) before relying on it.
+- This review is based on Open Felix\'s own site ([openfelix.com](https://openfelix.com/)) and its [public GitHub repository](https://github.com/fspecii/openfelix). PromptQuorum has not tested the app. It is macOS-only (Apple Silicon).
+- **Open Felix is a free, open-source AI agent built specifically for macOS on Apple Silicon.** The project states it is licensed under Apache 2.0, and the source code is public on GitHub. By default, it processes requests locally — running a Qwen model on your Mac\'s GPU through MLX, Apple\'s machine
+- **Messaging** — the [README](https://github.com/fspecii/openfelix) lists Telegram, Discord and Slack; the website lists Telegram, WhatsApp and Signal. In the public source code, the WhatsApp tool opens a pre-filled message. PromptQuorum has not tested any of these channels.
+- **OpenClaw skills** — if you already use OpenClaw, the project says Open Felix picks up your installed skills, model settings and API keys. The website puts the number of skills at 50+.
+- Is Open Felix Still Maintained, and How Do You Install It?
+- **The last update was on March 6, 2026: the repository\'s latest commit and its only release, [v0.1.0](https://github.com/fspecii/openfelix/releases/tag/v0.1.0), both carry that date.** The website announces "v1.0 Released", but GitHub lists no v1.0 release, and the website\'s releases link pointed 
+- Install, per the release notes: open `OpenFelix.dmg`, run `Run Me First.command` (sets up Python and mlx-lm), move the app to Applications, grant Accessibility permission
+- Requirements: macOS 13 or later on Apple Silicon; building from source also needs Xcode 15+ and Python 3.12+
+- Model memory per the README: Qwen 3.5 0.8B about 1 GB, 2B (default) about 2 GB, 4B about 3 GB, 9B about 6 GB; the README advises 4B or larger for tool use
+- Two [issues were open](https://github.com/fspecii/openfelix/issues): one user reports an unreliable hotkey, slow replies and failed screen reading; another reports that macOS blocked the app as possible malware
+- PromptQuorum has not tested Open Felix or these user reports
+- Cloud models: the website says complex tasks escalate to Claude, Gemini or GPT automatically; in the public source code, local MLX is the default and cloud providers are picked in the app menu
+- Web search, Wikipedia and weather requests go to online services even when the model runs locally
+- Speech recognition uses Apple\'s recognizer, which the code restricts to on-device processing only where your Mac supports it
+- Remote control: the [public daemon script](https://github.com/fspecii/openfelix/blob/main/scripts/channel-daemon/daemon.py) passes incoming Telegram, Discord and Slack messages to the agent without checking them against a list of allowed senders (read in the source code; PromptQuorum has not tested 
+- **Open Felix runs only on macOS with Apple Silicon (M-series chips) — there is no Windows, Linux, or Intel Mac build.** The project names Apache 2.0, a permissive license that allows commercial use with attribution; see the missing LICENSE file below.
+- macOS 13 or later, Apple Silicon only. Intel Macs, Windows and Linux are not supported.
+- The README and website name Apache 2.0. The [repository](https://github.com/fspecii/openfelix) contains no LICENSE file, so ask the developer before reusing or redistributing the code.
+- The app is free. Cloud providers you connect may charge for API use.
+- You want results or remote commands through a messaging app, after reading the sender-check warning above
+- Open Felix can use skills from OpenClaw, a separate open-source agent project. They are not all bundled with the app, which ships a small set of built-in skills.
+- By default, yes — it runs a Qwen model on-device through MLX, using your Mac\'s own GPU. It is local-by-default, not local-only: you can configure it to escalate specific tasks to cloud models (Claude, Gemini, or GPT-4o) as well. Web search, weather and, on some Macs, speech recognition can still us
+- The README and website name Apache 2.0, a permissive open-source license. The repository has no LICENSE file, so ask the developer before reusing or redistributing the code.
+- The README lists Telegram, Discord and Slack, and the website lists Telegram, WhatsApp and Signal. The public source code also accepts incoming Telegram, Discord and Slack messages as remote commands.
+- OpenClaw is a separate open-source agent project. Open Felix is not the same product: it can read your OpenClaw configuration and use its skills, which the website numbers at 50+.
+- Is Open Felix still maintained?
+- It may not be. The latest commit and the only GitHub release (v0.1.0) are dated March 6, 2026, so there has been no update for more than six months.
+- How do I install Open Felix?
+- Download the DMG from the [v0.1.0 release](https://github.com/fspecii/openfelix/releases/tag/v0.1.0), run `Run Me First.command` to set up Python and mlx-lm, move the app to Applications and grant Accessibility permission. It needs macOS 13 or later on Apple Silicon.
+- What if macOS blocks Open Felix?
+- One user reported in the [GitHub issues](https://github.com/fspecii/openfelix/issues) that macOS warned of possible malware. PromptQuorum has not tested the download. Do not bypass the warning unless you trust the source; building from source is the alternative the repository documents.
+- Is Open Felix the same as OpenClaw?
+- No. Open Felix (also written OpenFelix) is a macOS menu bar app. It can reuse skills and settings from OpenClaw, a separate project.
+- https://github.com/fspecii/openfelix
+- README, source code, license statement and commit history of the project.
+- https://github.com/fspecii/openfelix/releases/tag/v0.1.0
+- Release date, install steps and system requirements of the only published release.
+- https://github.com/fspecii/openfelix/issues
+- User reports on the hotkey, speed, screen reading and the macOS warning.
+- ⚠️ **Seit dem 6. März 2026 kein Update: Open Felix hat seit mehr als sechs Monaten weder ein Release noch einen Commit erhalten und wird möglicherweise nicht mehr gepflegt. Prüfen Sie das Projekt, bevor Sie sich darauf verlassen.** **Open Felix ist ein kostenloser, quelloffener KI-Agent für macOS (A
+- Messaging: Die README nennt Telegram, Discord und Slack, die Website Telegram, WhatsApp und Signal
+- Wird Open Felix noch gepflegt?
+- Messaging: Die README nennt Telegram, Discord und Slack, die Website Telegram, WhatsApp und Signal
+- Seit dem 6. März 2026 kein Update. Das einzige Release auf GitHub ist v0.1.0, das das Projekt als funktionalen Prototyp in einem frühen Stadium bezeichnet. Open Felix wird möglicherweise nicht mehr gepflegt; prüfen Sie das [Repository](https://github.com/fspecii/openfelix), bevor Sie sich darauf ver
+- Diese Review basiert auf der eigenen Website von Open Felix ([openfelix.com](https://openfelix.com/)) und dem [öffentlichen GitHub-Repository](https://github.com/fspecii/openfelix). PromptQuorum hat die App nicht getestet. Sie läuft nur auf macOS (Apple Silicon).
+- **Open Felix ist ein kostenloser, quelloffener KI-Agent, der speziell für macOS auf Apple Silicon entwickelt wurde.** Laut Projekt steht er unter der Apache-2.0-Lizenz, der Quellcode ist auf GitHub öffentlich. Standardmäßig verarbeitet er Anfragen lokal — er führt ein Qwen-Modell auf der GPU Ihres M
+- **Messaging** — die [README](https://github.com/fspecii/openfelix) nennt Telegram, Discord und Slack, die Website Telegram, WhatsApp und Signal. Im öffentlichen Quellcode öffnet das WhatsApp-Werkzeug eine vorausgefüllte Nachricht. PromptQuorum hat keinen dieser Kanäle getestet.
+- **OpenClaw-Skills** — wenn Sie OpenClaw bereits nutzen, übernimmt Open Felix laut Projekt Ihre installierten Skills, Modelleinstellungen und API-Schlüssel. Die Website gibt mehr als 50 Skills an.
+- Wird Open Felix noch gepflegt, und wie installiert man es?
+- **Das letzte Update stammt vom 6. März 2026: Sowohl der neueste Commit als auch das einzige Release, [v0.1.0](https://github.com/fspecii/openfelix/releases/tag/v0.1.0), tragen dieses Datum.** Die Website meldet „v1.0 Released", auf GitHub gibt es jedoch kein v1.0-Release, und der Release-Link der We
+- Installation laut Release-Notizen: `OpenFelix.dmg` öffnen, `Run Me First.command` ausführen (richtet Python und mlx-lm ein), App nach „Programme" ziehen, Bedienungshilfen-Berechtigung erteilen
+- Voraussetzungen: macOS 13 oder neuer auf Apple Silicon; zum Selbstbauen zusätzlich Xcode 15+ und Python 3.12+
+- Modellspeicher laut README: Qwen 3.5 0.8B ca. 1 GB, 2B (Standard) ca. 2 GB, 4B ca. 3 GB, 9B ca. 6 GB; für Werkzeugaufrufe rät die README zu 4B oder größer
+- Zwei [Issues waren offen](https://github.com/fspecii/openfelix/issues): Ein Nutzer berichtet von unzuverlässigem Hotkey, langsamen Antworten und fehlgeschlagener Bildschirm-Erkennung; ein anderer, dass macOS die App als mögliche Schadsoftware blockiert hat
+- PromptQuorum hat weder Open Felix noch diese Nutzerberichte getestet
+- Cloud-Modelle: Laut Website werden komplexe Aufgaben automatisch an Claude, Gemini oder GPT weitergereicht; im öffentlichen Quellcode ist lokales MLX Standard, Cloud-Anbieter werden im App-Menü gewählt
+- Websuche, Wikipedia- und Wetterabfragen gehen auch bei lokalem Modell an Online-Dienste
+- Die Spracherkennung nutzt Apples Recognizer; der Code beschränkt sie nur dort auf das Gerät, wo Ihr Mac das unterstützt
+- Fernsteuerung: Das [öffentliche Daemon-Skript](https://github.com/fspecii/openfelix/blob/main/scripts/channel-daemon/daemon.py) reicht eingehende Telegram-, Discord- und Slack-Nachrichten an den Agenten weiter, ohne sie mit einer Liste erlaubter Absender abzugleichen (aus dem Quellcode gelesen; von 
+- **Open Felix läuft ausschließlich auf macOS mit Apple Silicon (M-Serie) — es gibt keine Windows-, Linux- oder Intel-Mac-Version.** Das Projekt nennt Apache 2.0, eine freizügige Lizenz, die kommerzielle Nutzung mit Namensnennung erlaubt; zur fehlenden LICENSE-Datei siehe unten.
+- macOS 13 oder neuer, nur Apple Silicon. Intel-Macs, Windows und Linux werden nicht unterstützt.
+- README und Website nennen Apache 2.0. Das [Repository](https://github.com/fspecii/openfelix) enthält keine LICENSE-Datei; fragen Sie beim Entwickler nach, bevor Sie den Code wiederverwenden oder weitergeben.
+- Die App ist kostenlos. Angebundene Cloud-Anbieter können die API-Nutzung berechnen.
+- Sie Ergebnisse oder Fernbefehle über eine Messaging-App wünschen und den Hinweis zur fehlenden Absenderprüfung oben gelesen haben
+- Open Felix kann Skills aus OpenClaw nutzen, einem separaten Open-Source-Agentenprojekt. Sie sind nicht alle in der App enthalten; diese bringt nur eine kleine Zahl eigener Skills mit.
+- Standardmäßig ja — es führt ein Qwen-Modell direkt auf dem Gerät über MLX aus und nutzt dafür die GPU Ihres Macs. Es ist lokal-first, nicht ausschließlich lokal: Sie können es so konfigurieren, dass bestimmte Aufgaben zusätzlich an Cloud-Modelle (Claude, Gemini oder GPT-4o) eskaliert werden. Websuch
+- README und Website nennen Apache 2.0, eine freizügige Open-Source-Lizenz. Das Repository enthält keine LICENSE-Datei; fragen Sie beim Entwickler nach, bevor Sie den Code wiederverwenden oder weitergeben.
+- Die README nennt Telegram, Discord und Slack, die Website Telegram, WhatsApp und Signal. Der öffentliche Quellcode nimmt außerdem eingehende Telegram-, Discord- und Slack-Nachrichten als Fernbefehle an.
+- OpenClaw ist ein separates Open-Source-Agentenprojekt. Open Felix ist nicht dasselbe Produkt: Es kann Ihre OpenClaw-Konfiguration lesen und dessen Skills nutzen, laut Website mehr als 50.
+- Wird Open Felix noch gepflegt?
+- Möglicherweise nicht. Der neueste Commit und das einzige GitHub-Release (v0.1.0) stammen vom 6. März 2026; seit mehr als sechs Monaten gab es also kein Update.
+- Wie installiere ich Open Felix?
+- Laden Sie das DMG aus dem [Release v0.1.0](https://github.com/fspecii/openfelix/releases/tag/v0.1.0), führen Sie `Run Me First.command` aus (richtet Python und mlx-lm ein), ziehen Sie die App nach „Programme" und erteilen Sie die Bedienungshilfen-Berechtigung. Nötig ist macOS 13 oder neuer auf Apple
+- Was tun, wenn macOS Open Felix blockiert?
+- Ein Nutzer hat in den [GitHub-Issues](https://github.com/fspecii/openfelix/issues) berichtet, dass macOS vor möglicher Schadsoftware warnte. PromptQuorum hat den Download nicht getestet. Umgehen Sie die Warnung nur, wenn Sie der Quelle vertrauen; das Repository beschreibt als Alternative den Bau aus
+- Ist Open Felix dasselbe wie OpenClaw?
+- Nein. Open Felix (auch OpenFelix geschrieben) ist eine macOS-Menüleisten-App. Sie kann Skills und Einstellungen aus OpenClaw übernehmen, einem separaten Projekt.
+- https://github.com/fspecii/openfelix
+- README, Quellcode, Lizenzangabe und Commit-Historie des Projekts.
+- https://github.com/fspecii/openfelix/releases/tag/v0.1.0
+- Datum, Installationsschritte und Systemvoraussetzungen des einzigen veröffentlichten Releases.
+- https://github.com/fspecii/openfelix/issues
+- Nutzerberichte zu Hotkey, Geschwindigkeit, Bildschirm-Erkennung und macOS-Warnung.
+- ⚠️ **Aucune mise à jour depuis le 6 mars 2026 : Open Felix n\'a reçu ni version ni commit depuis plus de six mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **Open Felix est un agent IA gratuit et open source pour macOS (Apple Silicon) qui exécute par défaut un mod
+- Messagerie : le README cite Telegram, Discord et Slack ; le site cite Telegram, WhatsApp et Signal
+- Open Felix est-il encore maintenu ?
+- Messagerie : le README cite Telegram, Discord et Slack ; le site cite Telegram, WhatsApp et Signal
+- Aucune mise à jour depuis le 6 mars 2026. La seule version sur GitHub est la v0.1.0, que le projet qualifie de prototype fonctionnel à un stade précoce. Open Felix n\'est peut-être plus maintenu ; vérifiez le [dépôt](https://github.com/fspecii/openfelix) avant de vous y fier.
+- Cet avis s\'appuie sur le site d\'Open Felix ([openfelix.com](https://openfelix.com/)) et son [dépôt GitHub public](https://github.com/fspecii/openfelix). PromptQuorum n\'a pas testé l\'application. Elle ne fonctionne que sous macOS (Apple Silicon).
+- **Open Felix est un agent IA gratuit et open source conçu spécifiquement pour macOS sur Apple Silicon.** Le projet indique une licence Apache 2.0 et le code source est public sur GitHub. Par défaut, il traite les requêtes localement — en exécutant un modèle Qwen sur le GPU de votre Mac via MLX, le f
+- **Messagerie** — le [README](https://github.com/fspecii/openfelix) cite Telegram, Discord et Slack ; le site cite Telegram, WhatsApp et Signal. Dans le code source public, l\'outil WhatsApp ouvre un message prérempli. PromptQuorum n\'a testé aucun de ces canaux.
+- **Compétences OpenClaw** — si vous utilisez déjà OpenClaw, le projet indique qu\'Open Felix reprend vos compétences installées, réglages de modèles et clés API. Le site annonce plus de 50 compétences.
+- Open Felix est-il encore maintenu, et comment l\'installer ?
+- **La dernière mise à jour date du 6 mars 2026 : le dernier commit du dépôt et sa seule version, [v0.1.0](https://github.com/fspecii/openfelix/releases/tag/v0.1.0), portent cette date.** Le site annonce « v1.0 Released », mais GitHub ne liste aucune version 1.0, et le lien du site vers les versions m
+- Installation selon les notes de version : ouvrir `OpenFelix.dmg`, lancer `Run Me First.command` (installe Python et mlx-lm), placer l\'app dans Applications, accorder l\'autorisation Accessibilité
+- Prérequis : macOS 13 ou plus récent sur Apple Silicon ; compiler les sources demande aussi Xcode 15+ et Python 3.12+
+- Mémoire des modèles selon le README : Qwen 3.5 0.8B environ 1 Go, 2B (par défaut) environ 2 Go, 4B environ 3 Go, 9B environ 6 Go ; le README conseille 4B ou plus pour les outils
+- Deux [tickets étaient ouverts](https://github.com/fspecii/openfelix/issues) : un utilisateur signale un raccourci peu fiable, des réponses lentes et une lecture d\'écran en échec ; un autre signale que macOS a bloqué l\'app comme logiciel potentiellement malveillant
+- PromptQuorum n\'a testé ni Open Felix ni ces signalements
+- Modèles cloud : selon le site, les tâches complexes passent automatiquement à Claude, Gemini ou GPT ; dans le code public, MLX local est le choix par défaut et le fournisseur cloud se choisit dans le menu
+- La recherche web, Wikipédia et la météo interrogent des services en ligne même avec un modèle local
+- La reconnaissance vocale utilise le moteur d\'Apple, que le code limite au traitement sur l\'appareil uniquement quand votre Mac le permet
+- Commande à distance : le [script démon public](https://github.com/fspecii/openfelix/blob/main/scripts/channel-daemon/daemon.py) transmet à l\'agent les messages Telegram, Discord et Slack reçus sans les comparer à une liste d\'expéditeurs autorisés (lu dans le code source ; non testé par PromptQuoru
+- **Open Felix fonctionne uniquement sur macOS avec Apple Silicon (puces M) — il n\'existe aucune version Windows, Linux ou Mac Intel.** Le projet indique Apache 2.0, une licence permissive qui autorise l\'usage commercial avec attribution ; voir ci-dessous l\'absence de fichier LICENSE.
+- macOS 13 ou plus récent, Apple Silicon uniquement. Les Mac Intel, Windows et Linux ne sont pas pris en charge.
+- Le README et le site indiquent Apache 2.0. Le [dépôt](https://github.com/fspecii/openfelix) ne contient pas de fichier LICENSE : interrogez le développeur avant de réutiliser ou redistribuer le code.
+- L\'application est gratuite. Les fournisseurs cloud connectés peuvent facturer l\'usage de leur API.
+- Vous voulez des résultats ou des commandes à distance via une messagerie, après avoir lu l\'avertissement sur les expéditeurs ci-dessus
+- Open Felix peut utiliser des compétences d\'OpenClaw, un projet d\'agent open source distinct. Elles ne sont pas toutes incluses dans l\'application, qui n\'embarque qu\'un petit nombre de compétences.
+- Par défaut, oui — il exécute un modèle Qwen sur l\'appareil via MLX, en utilisant le GPU de votre Mac. Il est local par défaut, pas exclusivement local : vous pouvez le configurer pour escalader certaines tâches vers des modèles cloud (Claude, Gemini ou GPT-4o). La recherche web, la météo et, sur ce
+- Le README et le site indiquent Apache 2.0, une licence open source permissive. Le dépôt ne contient pas de fichier LICENSE : interrogez le développeur avant de réutiliser ou redistribuer le code.
+- Le README cite Telegram, Discord et Slack, et le site Telegram, WhatsApp et Signal. Le code source public accepte aussi les messages Telegram, Discord et Slack entrants comme commandes à distance.
+- OpenClaw est un projet d\'agent open source distinct. Open Felix n\'est pas le même produit : il peut lire votre configuration OpenClaw et utiliser ses compétences, plus de 50 selon le site.
+- Open Felix est-il encore maintenu ?
+- Peut-être pas. Le dernier commit et la seule version GitHub (v0.1.0) datent du 6 mars 2026 : aucune mise à jour depuis plus de six mois.
+- Comment installer Open Felix ?
+- Téléchargez le DMG de la [version v0.1.0](https://github.com/fspecii/openfelix/releases/tag/v0.1.0), lancez `Run Me First.command` pour installer Python et mlx-lm, placez l\'app dans Applications et accordez l\'autorisation Accessibilité. Il faut macOS 13 ou plus récent sur Apple Silicon.
+- Que faire si macOS bloque Open Felix ?
+- Un utilisateur a signalé dans les [tickets GitHub](https://github.com/fspecii/openfelix/issues) un avertissement de logiciel potentiellement malveillant. PromptQuorum n\'a pas testé le téléchargement. Ne contournez l\'avertissement que si vous faites confiance à la source ; le dépôt documente aussi 
+- Open Felix est-il identique à OpenClaw ?
+- Non. Open Felix (aussi écrit OpenFelix) est une application macOS de barre des menus. Elle peut reprendre les compétences et réglages d\'OpenClaw, un projet distinct.
+- https://github.com/fspecii/openfelix
+- README, code source, mention de licence et historique des commits du projet.
+- https://github.com/fspecii/openfelix/releases/tag/v0.1.0
+- Date, étapes d\'installation et prérequis de la seule version publiée.
+- https://github.com/fspecii/openfelix/issues
+- Signalements d\'utilisateurs sur le raccourci, la vitesse, la lecture d\'écran et l\'avertissement macOS.
+- ⚠️ **Sin actualizaciones desde el 6 de marzo de 2026: Open Felix lleva más de seis meses sin versión ni commit y puede estar sin mantenimiento. Revisa el proyecto antes de depender de él.** **Open Felix es un agente de IA gratuito y de código abierto para macOS (Apple Silicon) que ejecuta por defect
+- Mensajería: el README cita Telegram, Discord y Slack; la web cita Telegram, WhatsApp y Signal
+- ¿Sigue mantenido Open Felix?
+- Mensajería: el README cita Telegram, Discord y Slack; la web cita Telegram, WhatsApp y Signal
+- Sin actualizaciones desde el 6 de marzo de 2026. La única versión en GitHub es la v0.1.0, que el proyecto describe como un prototipo funcional en fase temprana. Open Felix puede estar sin mantenimiento; revisa el [repositorio](https://github.com/fspecii/openfelix) antes de depender de él.
+- Esta reseña se basa en la web de Open Felix ([openfelix.com](https://openfelix.com/)) y en su [repositorio público de GitHub](https://github.com/fspecii/openfelix). PromptQuorum no ha probado la app. Solo funciona en macOS (Apple Silicon).
+- **Open Felix es un agente de IA gratuito y de código abierto construido específicamente para macOS en Apple Silicon.** El proyecto indica licencia Apache 2.0 y el código fuente es público en GitHub. Por defecto procesa las solicitudes localmente — ejecutando un modelo Qwen en la GPU de tu Mac median
+- **Mensajería** — el [README](https://github.com/fspecii/openfelix) cita Telegram, Discord y Slack; la web cita Telegram, WhatsApp y Signal. En el código público, la herramienta de WhatsApp abre un mensaje ya redactado. PromptQuorum no ha probado ninguno de estos canales.
+- **Skills de OpenClaw** — si ya usas OpenClaw, el proyecto indica que Open Felix toma tus skills instaladas, ajustes de modelo y claves API. La web habla de más de 50 skills.
+- ¿Sigue mantenido Open Felix y cómo se instala?
+- **La última actualización es del 6 de marzo de 2026: el último commit del repositorio y su única versión, [v0.1.0](https://github.com/fspecii/openfelix/releases/tag/v0.1.0), tienen esa fecha.** La web anuncia «v1.0 Released», pero GitHub no muestra ninguna versión 1.0 y el enlace de la web a las ver
+- Instalación según las notas de la versión: abrir `OpenFelix.dmg`, ejecutar `Run Me First.command` (instala Python y mlx-lm), mover la app a Aplicaciones y conceder el permiso de Accesibilidad
+- Requisitos: macOS 13 o posterior en Apple Silicon; compilar desde el código requiere además Xcode 15+ y Python 3.12+
+- Memoria de los modelos según el README: Qwen 3.5 0.8B cerca de 1 GB, 2B (predeterminado) cerca de 2 GB, 4B cerca de 3 GB, 9B cerca de 6 GB; el README aconseja 4B o más para usar herramientas
+- Había dos [incidencias abiertas](https://github.com/fspecii/openfelix/issues): un usuario informa de un atajo poco fiable, respuestas lentas y fallos al leer la pantalla; otro, de que macOS bloqueó la app como posible malware
+- PromptQuorum no ha probado Open Felix ni estos informes de usuarios
+- Modelos en la nube: según la web, las tareas complejas pasan solas a Claude, Gemini o GPT; en el código público, MLX local es el predeterminado y el proveedor en la nube se elige en el menú
+- La búsqueda web, Wikipedia y el tiempo consultan servicios en línea aunque el modelo sea local
+- El reconocimiento de voz usa el de Apple, que el código limita al dispositivo solo cuando tu Mac lo admite
+- Control remoto: el [script público del daemon](https://github.com/fspecii/openfelix/blob/main/scripts/channel-daemon/daemon.py) entrega al agente los mensajes entrantes de Telegram, Discord y Slack sin comprobarlos contra una lista de remitentes permitidos (leído en el código fuente; PromptQuorum no
+- **Open Felix funciona solo en macOS con Apple Silicon (chips serie M) — no existe versión para Windows, Linux o Mac Intel.** El proyecto indica Apache 2.0, una licencia permisiva que admite el uso comercial con atribución; consulta abajo la falta del archivo LICENSE.
+- macOS 13 o posterior, solo Apple Silicon. No se admiten Mac Intel, Windows ni Linux.
+- El README y la web indican Apache 2.0. El [repositorio](https://github.com/fspecii/openfelix) no incluye archivo LICENSE; pregunta al desarrollador antes de reutilizar o redistribuir el código.
+- La app es gratuita. Los proveedores en la nube que conectes pueden cobrar el uso de su API.
+- Quieres resultados u órdenes remotas a través de una app de mensajería, tras leer el aviso sobre remitentes de arriba
+- Open Felix puede usar skills de OpenClaw, un proyecto de agente de código abierto aparte. No todas vienen con la app, que solo incluye unas pocas propias.
+- Por defecto, sí — ejecuta un modelo Qwen en el dispositivo vía MLX, usando la GPU de tu propio Mac. Es local por defecto, no exclusivamente local: puedes configurarlo para escalar tareas específicas a modelos en la nube (Claude, Gemini o GPT-4o). La búsqueda web, el tiempo y, en algunos Mac, el reco
+- El README y la web indican Apache 2.0, una licencia de código abierto permisiva. El repositorio no tiene archivo LICENSE; pregunta al desarrollador antes de reutilizar o redistribuir el código.
+- El README cita Telegram, Discord y Slack, y la web cita Telegram, WhatsApp y Signal. El código público también acepta mensajes entrantes de Telegram, Discord y Slack como órdenes remotas.
+- OpenClaw es un proyecto de agente de código abierto aparte. Open Felix no es el mismo producto: puede leer tu configuración de OpenClaw y usar sus skills, más de 50 según la web.
+- ¿Sigue mantenido Open Felix?
+- Puede que no. El último commit y la única versión de GitHub (v0.1.0) son del 6 de marzo de 2026, así que no hay actualizaciones desde hace más de seis meses.
+- ¿Cómo instalo Open Felix?
+- Descarga el DMG de la [versión v0.1.0](https://github.com/fspecii/openfelix/releases/tag/v0.1.0), ejecuta `Run Me First.command` para instalar Python y mlx-lm, mueve la app a Aplicaciones y concede el permiso de Accesibilidad. Necesita macOS 13 o posterior en Apple Silicon.
+- ¿Qué hago si macOS bloquea Open Felix?
+- Un usuario informó en las [incidencias de GitHub](https://github.com/fspecii/openfelix/issues) de un aviso de posible malware. PromptQuorum no ha probado la descarga. No ignores el aviso salvo que confíes en el origen; el repositorio también documenta la compilación desde el código.
+- ¿Open Felix es lo mismo que OpenClaw?
+- No. Open Felix (también escrito OpenFelix) es una app de la barra de menús de macOS. Puede reutilizar skills y ajustes de OpenClaw, un proyecto aparte.
+- https://github.com/fspecii/openfelix
+- README, código fuente, mención de licencia e historial de commits del proyecto.
+- https://github.com/fspecii/openfelix/releases/tag/v0.1.0
+- Fecha, pasos de instalación y requisitos de la única versión publicada.
+- https://github.com/fspecii/openfelix/issues
+- Incidencias de Open Felix
+- Informes de usuarios sobre el atajo, la velocidad, la lectura de pantalla y el aviso de macOS.
+- ⚠️ **Sem atualização desde 6 de março de 2026: o Open Felix está há mais de seis meses sem versão nem commit e pode não ter mais manutenção. Verifique o projeto antes de depender dele.** **Open Felix é um agente de IA gratuito e de código aberto para macOS (Apple Silicon) que executa por padrão um m
+- Mensagens: o README cita Telegram, Discord e Slack; o site cita Telegram, WhatsApp e Signal
+- O Open Felix ainda tem manutenção?
+- Mensagens: o README cita Telegram, Discord e Slack; o site cita Telegram, WhatsApp e Signal
+- Sem atualização desde 6 de março de 2026. A única versão no GitHub é a v0.1.0, que o projeto descreve como um protótipo funcional em estágio inicial. O Open Felix pode não ter mais manutenção; verifique o [repositório](https://github.com/fspecii/openfelix) antes de depender dele.
+- Esta análise se baseia no site do Open Felix ([openfelix.com](https://openfelix.com/)) e no [repositório público no GitHub](https://github.com/fspecii/openfelix). A PromptQuorum não testou o app. Ele funciona apenas no macOS (Apple Silicon).
+- **Open Felix é um agente de IA gratuito e de código aberto construído especificamente para macOS em Apple Silicon.** O projeto informa a licença Apache 2.0, e o código-fonte é público no GitHub. Por padrão, ele processa solicitações localmente — rodando um modelo Qwen na GPU do seu Mac via MLX, o fr
+- **Mensagens** — o [README](https://github.com/fspecii/openfelix) cita Telegram, Discord e Slack; o site cita Telegram, WhatsApp e Signal. No código público, a ferramenta do WhatsApp abre uma mensagem já preenchida. A PromptQuorum não testou nenhum desses canais.
+- **Skills do OpenClaw** — se você já usa o OpenClaw, o projeto diz que o Open Felix aproveita suas skills instaladas, configurações de modelo e chaves de API. O site fala em mais de 50 skills.
+- O Open Felix ainda tem manutenção e como instalar?
+- **A última atualização é de 6 de março de 2026: o commit mais recente do repositório e a única versão, [v0.1.0](https://github.com/fspecii/openfelix/releases/tag/v0.1.0), têm essa data.** O site anuncia "v1.0 Released", mas o GitHub não lista nenhuma versão 1.0, e o link do site para as versões leva
+- Instalação conforme as notas da versão: abrir `OpenFelix.dmg`, executar `Run Me First.command` (instala Python e mlx-lm), mover o app para Aplicativos e conceder a permissão de Acessibilidade
+- Requisitos: macOS 13 ou mais recente em Apple Silicon; compilar o código também exige Xcode 15+ e Python 3.12+
+- Memória dos modelos segundo o README: Qwen 3.5 0.8B cerca de 1 GB, 2B (padrão) cerca de 2 GB, 4B cerca de 3 GB, 9B cerca de 6 GB; o README recomenda 4B ou maior para usar ferramentas
+- Havia duas [issues abertas](https://github.com/fspecii/openfelix/issues): um usuário relata atalho instável, respostas lentas e falha na leitura da tela; outro, que o macOS bloqueou o app como possível malware
+- A PromptQuorum não testou o Open Felix nem esses relatos
+- Modelos na nuvem: segundo o site, tarefas complexas vão automaticamente para Claude, Gemini ou GPT; no código público, o MLX local é o padrão e o provedor na nuvem é escolhido no menu
+- Busca na web, Wikipédia e previsão do tempo consultam serviços online mesmo com o modelo local
+- O reconhecimento de voz usa o da Apple, que o código restringe ao próprio aparelho apenas quando o seu Mac oferece suporte
+- Controle remoto: o [script público do daemon](https://github.com/fspecii/openfelix/blob/main/scripts/channel-daemon/daemon.py) repassa ao agente as mensagens recebidas do Telegram, Discord e Slack sem compará-las a uma lista de remetentes permitidos (lido no código-fonte; a PromptQuorum não testou).
+- **Open Felix roda apenas em macOS com Apple Silicon (chips série M) — não existe versão para Windows, Linux ou Mac Intel.** O projeto informa Apache 2.0, uma licença permissiva que permite uso comercial com atribuição; veja abaixo a falta do arquivo LICENSE.
+- macOS 13 ou mais recente, somente Apple Silicon. Macs Intel, Windows e Linux não são compatíveis.
+- O README e o site indicam Apache 2.0. O [repositório](https://github.com/fspecii/openfelix) não tem arquivo LICENSE; consulte o desenvolvedor antes de reutilizar ou redistribuir o código.
+- O app é gratuito. Os provedores de nuvem conectados podem cobrar pelo uso da API.
+- Você quer receber resultados ou enviar comandos por um app de mensagens, depois de ler o aviso sobre remetentes acima
+- O Open Felix pode usar skills do OpenClaw, um projeto de agente de código aberto separado. Nem todas vêm com o app, que traz apenas algumas próprias.
+- Por padrão, sim — ele executa um modelo Qwen no próprio dispositivo via MLX, usando a GPU do seu Mac. Ele é local por padrão, não exclusivamente local: você pode configurá-lo para escalar tarefas específicas para modelos de nuvem (Claude, Gemini ou GPT-4o). Busca na web, previsão do tempo e, em algu
+- O README e o site indicam Apache 2.0, uma licença de código aberto permissiva. O repositório não tem arquivo LICENSE; consulte o desenvolvedor antes de reutilizar ou redistribuir o código.
+- O README cita Telegram, Discord e Slack, e o site cita Telegram, WhatsApp e Signal. O código público também aceita mensagens do Telegram, Discord e Slack como comandos remotos.
+- O OpenClaw é um projeto de agente de código aberto separado. O Open Felix não é o mesmo produto: ele pode ler sua configuração do OpenClaw e usar as skills dele, mais de 50 segundo o site.
+- O Open Felix ainda tem manutenção?
+- Talvez não. O commit mais recente e a única versão no GitHub (v0.1.0) são de 6 de março de 2026, ou seja, não há atualização há mais de seis meses.
+- Como instalo o Open Felix?
+- Baixe o DMG da [versão v0.1.0](https://github.com/fspecii/openfelix/releases/tag/v0.1.0), execute `Run Me First.command` para instalar Python e mlx-lm, mova o app para Aplicativos e conceda a permissão de Acessibilidade. É preciso macOS 13 ou mais recente em Apple Silicon.
+- O que fazer se o macOS bloquear o Open Felix?
+- Um usuário relatou nas [issues do GitHub](https://github.com/fspecii/openfelix/issues) um alerta de possível malware. A PromptQuorum não testou o download. Só ignore o alerta se confiar na origem; o repositório também documenta a compilação a partir do código.
+- O Open Felix é o mesmo que o OpenClaw?
+- Não. O Open Felix (também escrito OpenFelix) é um app da barra de menus do macOS. Ele pode reaproveitar skills e configurações do OpenClaw, um projeto separado.
+- https://github.com/fspecii/openfelix
+- README, código-fonte, indicação de licença e histórico de commits do projeto.
+- https://github.com/fspecii/openfelix/releases/tag/v0.1.0
+- Data, passos de instalação e requisitos da única versão publicada.
+- https://github.com/fspecii/openfelix/issues
+- Relatos de usuários sobre o atalho, a velocidade, a leitura da tela e o alerta do macOS.
+- ⚠️ **2026年3月6日以降、更新がありません。Open Felixは6か月以上リリースもコミットもなく、保守が止まっている可能性があります。利用する前にプロジェクトの状況を確認してください。** **Open Felixは、Apple Silicon搭載macOS向けの無料・オープンソースAIエージェントで、デフォルトでMacのGPU上のローカルQwenモデルをMLX経由で実行し、設定すればClaude、Gemini、GPT-4oといったクラウドモデルへのエスカレーションも可能です。** グローバルホットキー（⌥Space）による音声・テキスト入力に対応し、画面を認識し、コードを実行し、
+- メッセージ連携：READMEはTelegram・Discord・Slack、公式サイトはTelegram・WhatsApp・Signalを挙げています
+- メッセージ連携：READMEはTelegram・Discord・Slack、公式サイトはTelegram・WhatsApp・Signalを挙げています
+- 2026年3月6日以降、更新がありません。GitHub上の唯一のリリースはv0.1.0で、プロジェクトは初期段階の機能プロトタイプと説明しています。保守が止まっている可能性があるため、利用前に[リポジトリ](https://github.com/fspecii/openfelix)を確認してください。
+- このレビューはOpen Felixの公式サイト（[openfelix.com](https://openfelix.com/)）と[公開GitHubリポジトリ](https://github.com/fspecii/openfelix)に基づきます。PromptQuorumはアプリをテストしていません。対応はmacOS（Apple Silicon）のみです。
+- **Open Felixは、Apple Silicon搭載macOS向けに専用設計された無料・オープンソースAIエージェントです。** プロジェクトはApache 2.0ライセンスとしており、ソースコードはGitHubで公開されています。デフォルトではリクエストをローカルで処理します——Apple SiliconのためのApple製機械学習フレームワークであるMLXを通じて、MacのGPU上でQwenモデルを実行します。
+- **メッセージ連携** — [README](https://github.com/fspecii/openfelix)はTelegram・Discord・Slack、公式サイトはTelegram・WhatsApp・Signalを挙げています。公開ソースコードでは、WhatsAppツールは入力済みのメッセージを開きます。PromptQuorumはいずれの連携もテストしていません。
+- **OpenClawのスキル** — すでにOpenClawを使っている場合、インストール済みのスキル、モデル設定、APIキーをOpen Felixが引き継ぐとプロジェクトは説明しています。公式サイトはスキル数を50以上としています。
+- Open Felixは今も保守されている？インストール方法は？
+- **最後の更新は2026年3月6日です。リポジトリの最新コミットと唯一のリリース[v0.1.0](https://github.com/fspecii/openfelix/releases/tag/v0.1.0)はどちらもこの日付です。** 公式サイトは「v1.0 Released」と掲げていますが、GitHubにv1.0のリリースはなく、サイトのリリースへのリンク先は存在しないページでした。READMEは本アプリを初期段階の機能プロトタイプと説明しています。
+- リリースノートの手順：`OpenFelix.dmg`を開き、`Run Me First.command`を実行（Pythonとmlx-lmを設定）、アプリを「アプリケーション」へ移動し、アクセシビリティ権限を許可
+- 要件：Apple Silicon搭載のmacOS 13以降。ソースからビルドするにはXcode 15+とPython 3.12+も必要
+- READMEのモデル別メモリ：Qwen 3.5 0.8Bは約1GB、2B（既定）は約2GB、4Bは約3GB、9Bは約6GB。ツール利用には4B以上を推奨
+- [未解決のissue](https://github.com/fspecii/openfelix/issues)が2件ありました。ホットキーが不安定で応答が遅く画面認識に失敗するという報告と、macOSがマルウェアの可能性があるとしてブロックしたという報告です
+- PromptQuorumはOpen Felixもこれらのユーザー報告もテストしていません
+- クラウドモデル：公式サイトは複雑なタスクが自動的にClaude・Gemini・GPTへ引き継がれるとしています。公開コードでは既定はローカルのMLXで、クラウド事業者はアプリのメニューで選びます
+- ウェブ検索、Wikipedia、天気の問い合わせは、モデルがローカルでもオンラインサービスに送られます
+- 音声認識はAppleの認識エンジンを使います。コード上、端末内処理に限定されるのはMacが対応している場合のみです
+- 遠隔操作：[公開されているデーモンのスクリプト](https://github.com/fspecii/openfelix/blob/main/scripts/channel-daemon/daemon.py)は、受信したTelegram・Discord・Slackのメッセージを、許可した送信者の一覧と照合せずにエージェントへ渡します（ソースコードを確認した内容で、PromptQuorumはテストしていません）。他人がボットにメッセージを送れる場合は、ボットトークンを登録しないでください
+- **Open Felixは、Apple Silicon（Mシリーズ）搭載macOSでのみ動作します——Windows版、Linux版、Intel Mac版は存在しません。** プロジェクトはApache 2.0（帰属表示を条件に商用利用を認める寛容なライセンス）としています。LICENSEファイルがない点は下記を参照してください。
+- macOS 13以降のApple Siliconのみ。Intel Mac、Windows、Linuxは非対応です。
+- READMEと公式サイトはApache 2.0としています。ただし[リポジトリ](https://github.com/fspecii/openfelix)にLICENSEファイルはないため、コードを再利用・再配布する前に開発者に確認してください。
+- アプリは無料です。接続するクラウド事業者のAPI利用には料金がかかる場合があります。
+- 上の送信者チェックに関する注意を読んだうえで、メッセージアプリで結果を受け取ったり遠隔から指示したりしたい
+- Open Felixは、別のオープンソースエージェントプロジェクトであるOpenClawのスキルを利用できます。すべてがアプリに同梱されているわけではなく、内蔵スキルは少数です。
+- デフォルトではそうです——MLX経由でデバイス上でQwenモデルを実行し、Mac自身のGPUを使用します。ローカルファーストであり、ローカル専用ではありません。設定すれば特定のタスクをクラウドモデル（Claude、Gemini、GPT-4o）にエスカレーションすることもできます。ただし、ウェブ検索や天気、一部のMacでは音声認識がオンラインサービスを使う場合があります。
+- READMEと公式サイトは寛容なオープンソースライセンスであるApache 2.0を挙げています。ただしリポジトリにLICENSEファイルはないため、コードを再利用・再配布する前に開発者に確認してください。
+- READMEはTelegram・Discord・Slack、公式サイトはTelegram・WhatsApp・Signalを挙げています。公開ソースコードは、受信したTelegram・Discord・Slackのメッセージを遠隔指示としても受け付けます。
+- OpenClawは別のオープンソースのエージェントプロジェクトです。Open Felixは同じ製品ではなく、OpenClawの設定を読み込んでそのスキル（公式サイトでは50以上）を利用できます。
+- されていない可能性があります。最新コミットと唯一のGitHubリリース（v0.1.0）は2026年3月6日付で、6か月以上更新がありません。
+- [v0.1.0リリース](https://github.com/fspecii/openfelix/releases/tag/v0.1.0)からDMGをダウンロードし、`Run Me First.command`でPythonとmlx-lmを設定して、アプリを「アプリケーション」へ移動し、アクセシビリティ権限を許可します。Apple Silicon搭載のmacOS 13以降が必要です。
+- macOSがOpen Felixをブロックした場合は？
+- [GitHubのissue](https://github.com/fspecii/openfelix/issues)で、マルウェアの可能性があるという警告が出たと1人のユーザーが報告しています。PromptQuorumはこのダウンロードをテストしていません。配布元を信頼できない限り警告を回避しないでください。リポジトリにはソースからのビルド手順もあります。
+- Open FelixはOpenClawと同じですか？
+- いいえ。Open Felix（OpenFelixとも表記）はmacOSのメニューバーアプリです。別プロジェクトであるOpenClawのスキルと設定を再利用できます。
+- https://github.com/fspecii/openfelix
+- README、ソースコード、ライセンス表記、コミット履歴。
+- https://github.com/fspecii/openfelix/releases/tag/v0.1.0
+- 唯一の公開リリースの日付、インストール手順、動作要件。
+- https://github.com/fspecii/openfelix/issues
+- ホットキー、速度、画面認識、macOSの警告に関するユーザー報告。
+- ⚠️ **自2026年3月6日起没有任何更新：Open Felix已超过六个月没有发布版本或提交代码，可能已停止维护。依赖它之前请先查看项目状态。** **Open Felix是一款为搭载Apple Silicon的macOS打造的免费开源AI代理，默认通过MLX在你Mac的GPU上本地运行Qwen模型，配置后可选升级到Claude、Gemini或GPT-4o等云端模型。** 它支持通过全局快捷键（⌥Space）进行语音或文本输入，能够识别屏幕内容、执行代码、总结YouTube视频，并可安排重复性任务。它以Apache 2.0许可证发布。
+- 消息通道：README列出Telegram、Discord和Slack；官网列出Telegram、WhatsApp和Signal
+- 消息通道：README列出Telegram、Discord和Slack；官网列出Telegram、WhatsApp和Signal
+- 自2026年3月6日起没有更新。GitHub上唯一的版本是v0.1.0，项目称其为早期功能原型。Open Felix可能已停止维护，依赖它之前请查看[代码仓库](https://github.com/fspecii/openfelix)。
+- 本评测基于Open Felix官网（[openfelix.com](https://openfelix.com/)）及其[公开的GitHub仓库](https://github.com/fspecii/openfelix)。PromptQuorum未测试该应用。它仅支持macOS（Apple Silicon）。
+- **Open Felix是一款专为搭载Apple Silicon的macOS打造的免费开源AI代理。** 项目称其采用Apache 2.0许可证，源代码在GitHub上公开。默认情况下，它在本地处理请求——通过MLX（苹果专为Apple Silicon打造的机器学习框架）在你Mac的GPU上运行Qwen模型。
+- **消息通道**——[README](https://github.com/fspecii/openfelix)列出Telegram、Discord和Slack；官网列出Telegram、WhatsApp和Signal。在公开源代码中，WhatsApp工具会打开一条预先填好的消息。PromptQuorum未测试过其中任何通道。
+- **OpenClaw技能**——项目称，如果你已在使用OpenClaw，Open Felix会沿用你已安装的技能、模型设置和API密钥。官网称技能超过50个。
+- **最后一次更新是2026年3月6日：仓库的最新提交和唯一版本[v0.1.0](https://github.com/fspecii/openfelix/releases/tag/v0.1.0)都是这一天。** 官网写着“v1.0 Released”，但GitHub上没有1.0版本，官网的版本链接指向一个不存在的页面。README称该应用是早期功能原型。
+- 按版本说明安装：打开`OpenFelix.dmg`，运行`Run Me First.command`（配置Python和mlx-lm），将应用移到“应用程序”，授予辅助功能权限
+- 要求：搭载Apple Silicon的macOS 13或更高版本；从源代码构建还需要Xcode 15+和Python 3.12+
+- README给出的模型内存：Qwen 3.5 0.8B约1GB，2B（默认）约2GB，4B约3GB，9B约6GB；README建议使用工具时选4B或更大
+- 有两个[未关闭的issue](https://github.com/fspecii/openfelix/issues)：一位用户称快捷键不稳定、回复慢且屏幕识别失败；另一位称macOS以可能含恶意软件为由阻止了该应用
+- PromptQuorum未测试过Open Felix，也未核实这些用户反馈
+- 云端模型：官网称复杂任务会自动转给Claude、Gemini或GPT；在公开代码中，默认是本地MLX，云端服务商需在应用菜单中选择
+- 即使模型在本地运行，网页搜索、维基百科和天气查询仍会发送到在线服务
+- 语音识别使用苹果的识别引擎，代码仅在你的Mac支持时才限定为设备端处理
+- 远程控制：[公开的守护脚本](https://github.com/fspecii/openfelix/blob/main/scripts/channel-daemon/daemon.py)会把收到的Telegram、Discord和Slack消息交给智能体，而不与允许的发送者名单核对（依据源代码阅读，PromptQuorum未实际测试）。如果他人能给机器人发消息，请不要配置机器人令牌
+- **Open Felix仅支持搭载Apple Silicon（M系列芯片）的macOS——没有Windows、Linux或Intel Mac版本。** 项目标明Apache 2.0，这是一种在署名条件下允许商业使用的宽松许可证；关于缺少LICENSE文件，见下文。
+- macOS 13或更高版本，仅限Apple Silicon。不支持Intel Mac、Windows和Linux。
+- README和官网标明Apache 2.0。但[代码仓库](https://github.com/fspecii/openfelix)中没有LICENSE文件，复用或再分发代码前请向开发者确认。
+- 应用免费。所连接的云端服务商可能对API使用收费。
+- 在阅读上面关于发送者校验的提醒后，仍希望通过消息应用接收结果或远程下达指令
+- Open Felix可以使用OpenClaw的技能，OpenClaw是另一个独立的开源智能体项目。这些技能并非全部随应用附带，应用只内置少量技能。
+- 默认情况下是的——它通过MLX在设备端运行Qwen模型，使用你Mac自身的GPU。它是本地优先，而非仅限本地：你也可以将其配置为把特定任务升级到云端模型（Claude、Gemini或GPT-4o）。但网页搜索、天气查询以及部分Mac上的语音识别仍可能使用在线服务。
+- README和官网标明Apache 2.0这一宽松开源许可证。但仓库中没有LICENSE文件，复用或再分发代码前请向开发者确认。
+- README列出Telegram、Discord和Slack，官网列出Telegram、WhatsApp和Signal。公开源代码还会把收到的Telegram、Discord和Slack消息当作远程指令。
+- OpenClaw是另一个独立的开源智能体项目。Open Felix并不是同一个产品：它可以读取你的OpenClaw配置并使用其技能（官网称超过50个）。
+- 可能没有。最新提交和唯一的GitHub版本（v0.1.0）日期均为2026年3月6日，已超过六个月没有更新。
+- 从[v0.1.0版本页](https://github.com/fspecii/openfelix/releases/tag/v0.1.0)下载DMG，运行`Run Me First.command`配置Python和mlx-lm，将应用移到“应用程序”并授予辅助功能权限。需要搭载Apple Silicon的macOS 13或更高版本。
+- 有用户在[GitHub issue](https://github.com/fspecii/openfelix/issues)中反映macOS提示可能含恶意软件。PromptQuorum未测试该下载包。除非你信任来源，否则不要绕过警告；仓库也说明了从源代码构建的方法。
+- Open Felix和OpenClaw是一回事吗？
+- 不是。Open Felix（也写作OpenFelix）是一款macOS菜单栏应用，可以复用OpenClaw这一独立项目的技能和设置。
+- https://github.com/fspecii/openfelix
+- 项目的README、源代码、许可证声明和提交历史。
+- https://github.com/fspecii/openfelix/releases/tag/v0.1.0
+- https://github.com/fspecii/openfelix/issues
+- 用户关于快捷键、速度、屏幕识别和macOS警告的反馈。
+- ⚠️ **لا توجد تحديثات منذ 6 مارس 2026: لم يصدر Open Felix أي إصدار أو تعديل برمجي منذ أكثر من ستة أشهر، وقد يكون متوقف الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **Open Felix وكيل ذكاء اصطناعي مجاني ومفتوح المصدر لنظام macOS (Apple Silicon)، يُشغّل بشكل افتراضي نموذج Qwen محليًا على وحدة معالجة ال
+- المراسلة: يذكر ملف README تطبيقات Telegram وDiscord وSlack، ويذكر الموقع Telegram وWhatsApp وSignal
+- هل لا يزال Open Felix مدعومًا؟
+- المراسلة: يذكر ملف README تطبيقات Telegram وDiscord وSlack، ويذكر الموقع Telegram وWhatsApp وSignal
+- لا توجد تحديثات منذ 6 مارس 2026. الإصدار الوحيد على GitHub هو v0.1.0، ويصفه المشروع بأنه نموذج أولي وظيفي في مرحلة مبكرة. قد يكون Open Felix متوقف الصيانة، فتحقق من [المستودع](https://github.com/fspecii/openfelix) قبل الاعتماد عليه.
+- تستند هذه المراجعة إلى موقع Open Felix ([openfelix.com](https://openfelix.com/)) و[مستودعه المنشور على GitHub](https://github.com/fspecii/openfelix). لم تختبر PromptQuorum التطبيق، وهو يعمل على macOS (Apple Silicon) فقط.
+- **Open Felix وكيل ذكاء اصطناعي مجاني ومفتوح المصدر مبني خصيصًا لنظام macOS على Apple Silicon.** ويذكر المشروع أنه مرخص بموجب Apache 2.0، والشيفرة المصدرية منشورة على GitHub. بشكل افتراضي، يعالج الطلبات محليًا — إذ يُشغّل نموذج Qwen على وحدة معالجة الرسومات في جهاز Mac عبر MLX، إطار عمل تعلّم الآلة م
+- **المراسلة** — يذكر [ملف README](https://github.com/fspecii/openfelix) تطبيقات Telegram وDiscord وSlack، ويذكر الموقع Telegram وWhatsApp وSignal. وفي الشيفرة المنشورة تفتح أداة WhatsApp رسالة معبأة مسبقًا. لم تختبر PromptQuorum أيًا من هذه القنوات.
+- **مهارات OpenClaw** — إذا كنت تستخدم OpenClaw بالفعل، يقول المشروع إن Open Felix يأخذ مهاراتك المثبتة وإعدادات النماذج ومفاتيح API. ويذكر الموقع أن عدد المهارات يزيد على 50.
+- هل لا يزال Open Felix مدعومًا، وكيف تثبّته؟
+- **آخر تحديث بتاريخ 6 مارس 2026: يحمل أحدث تعديل في المستودع والإصدار الوحيد [v0.1.0](https://github.com/fspecii/openfelix/releases/tag/v0.1.0) هذا التاريخ.** يعلن الموقع «v1.0 Released»، لكن GitHub لا يعرض أي إصدار 1.0، وكان رابط الإصدارات في الموقع يقود إلى صفحة غير موجودة. يصف ملف README التطبيق ب
+- التثبيت بحسب ملاحظات الإصدار: افتح `OpenFelix.dmg`، وشغّل `Run Me First.command` (يجهّز Python وmlx-lm)، وانقل التطبيق إلى مجلد التطبيقات، وامنح إذن تسهيلات الاستخدام
+- المتطلبات: macOS 13 أو أحدث على Apple Silicon؛ ويحتاج البناء من المصدر أيضًا إلى Xcode 15+ وPython 3.12+
+- ذاكرة النماذج بحسب README: ‏Qwen 3.5 0.8B نحو 1 جيجابايت، و2B (الافتراضي) نحو 2، و4B نحو 3، و9B نحو 6 جيجابايت؛ ويوصي بـ4B أو أكبر لاستخدام الأدوات
+- كانت هناك [مشكلتان مفتوحتان](https://github.com/fspecii/openfelix/issues): يبلّغ مستخدم عن اختصار غير موثوق وردود بطيئة وفشل قراءة الشاشة، ويبلّغ آخر أن macOS حظر التطبيق بوصفه برنامجًا ضارًا محتملًا
+- لم تختبر PromptQuorum تطبيق Open Felix ولا هذه البلاغات
+- النماذج السحابية: يقول الموقع إن المهام المعقدة تنتقل تلقائيًا إلى Claude أو Gemini أو GPT؛ أما في الشيفرة المنشورة فالافتراضي هو MLX المحلي ويُختار المزوّد السحابي من قائمة التطبيق
+- تذهب طلبات البحث في الويب وويكيبيديا والطقس إلى خدمات على الإنترنت حتى عندما يعمل النموذج محليًا
+- يستخدم التعرف على الكلام محرك Apple، ولا تقصره الشيفرة على المعالجة داخل الجهاز إلا إذا كان جهاز Mac يدعم ذلك
+- التحكم عن بُعد: يمرر [سكربت الخدمة المنشور](https://github.com/fspecii/openfelix/blob/main/scripts/channel-daemon/daemon.py) رسائل Telegram وDiscord وSlack الواردة إلى الوكيل دون مقارنتها بقائمة مرسلين مسموح لهم (بحسب قراءة الشيفرة المصدرية؛ ولم تختبره PromptQuorum). لا تضف رمز بوت إذا كان بإمكان آخ
+- **يعمل Open Felix فقط على macOS مع Apple Silicon (شرائح سلسلة M) — لا يوجد إصدار لـ Windows أو Linux أو أجهزة Mac القائمة على Intel.** يذكر المشروع ترخيص Apache 2.0، وهو ترخيص متساهل يسمح بالاستخدام التجاري مع نسب المصدر؛ انظر أدناه غياب ملف LICENSE.
+- macOS 13 أو أحدث، وعلى Apple Silicon فقط. لا تتوفر نسخ لأجهزة Mac بمعالج Intel أو Windows أو Linux.
+- يذكر ملف README والموقع ترخيص Apache 2.0. لكن [المستودع](https://github.com/fspecii/openfelix) لا يحتوي على ملف LICENSE، فاسأل المطوّر قبل إعادة استخدام الشيفرة أو توزيعها.
+- التطبيق مجاني. وقد يتقاضى مزوّدو السحابة الذين تربطهم رسومًا على استخدام API.
+- كنت تريد تلقي النتائج أو إرسال الأوامر عبر تطبيق مراسلة، بعد قراءة تحذير التحقق من المرسل أعلاه
+- يستطيع Open Felix استخدام مهارات من OpenClaw، وهو مشروع وكيل مفتوح المصدر منفصل. وهي ليست كلها مضمنة في التطبيق الذي لا يأتي إلا بعدد قليل من المهارات.
+- بشكل افتراضي، نعم — يُشغّل نموذج Qwen على الجهاز نفسه عبر MLX، مستخدمًا وحدة معالجة الرسومات الخاصة بجهاز Mac. وهو محلي بشكل افتراضي، وليس محليًا حصريًا: يمكنك إعداده لتصعيد مهام محددة إلى نماذج سحابية أيضًا (Claude أو Gemini أو GPT-4o). ومع ذلك قد يستخدم البحث في الويب والطقس، والتعرف على الكلام في
+- يذكر ملف README والموقع ترخيص Apache 2.0 المتساهل. لكن المستودع لا يحتوي على ملف LICENSE، فاسأل المطوّر قبل إعادة استخدام الشيفرة أو توزيعها.
+- يذكر ملف README تطبيقات Telegram وDiscord وSlack، ويذكر الموقع Telegram وWhatsApp وSignal. كما تقبل الشيفرة المنشورة رسائل Telegram وDiscord وSlack الواردة بوصفها أوامر عن بُعد.
+- OpenClaw مشروع وكيل مفتوح المصدر منفصل، وOpen Felix ليس المنتج نفسه: فهو يستطيع قراءة إعدادات OpenClaw لديك واستخدام مهاراته، التي يزيد عددها على 50 بحسب الموقع.
+- هل لا يزال Open Felix مدعومًا؟
+- ربما لا. أحدث تعديل والإصدار الوحيد على GitHub (v0.1.0) بتاريخ 6 مارس 2026، أي لا تحديث منذ أكثر من ستة أشهر.
+- نزّل ملف DMG من [الإصدار v0.1.0](https://github.com/fspecii/openfelix/releases/tag/v0.1.0)، وشغّل `Run Me First.command` لتجهيز Python وmlx-lm، وانقل التطبيق إلى مجلد التطبيقات وامنح إذن تسهيلات الاستخدام. يلزم macOS 13 أو أحدث على Apple Silicon.
+- ماذا أفعل إذا حظر macOS تطبيق Open Felix؟
+- أبلغ أحد المستخدمين في [مشكلات GitHub](https://github.com/fspecii/openfelix/issues) عن تحذير من برنامج ضار محتمل. لم تختبر PromptQuorum هذا التنزيل. لا تتجاوز التحذير إلا إذا كنت تثق بالمصدر؛ ويوثّق المستودع أيضًا البناء من المصدر.
+- هل Open Felix هو نفسه OpenClaw؟
+- لا. Open Felix (ويُكتب أيضًا OpenFelix) تطبيق لشريط قوائم macOS، ويمكنه إعادة استخدام مهارات وإعدادات OpenClaw، وهو مشروع منفصل.
+- https://github.com/fspecii/openfelix
+- ملف README والشيفرة المصدرية وبيان الترخيص وسجل التعديلات.
+- https://github.com/fspecii/openfelix/releases/tag/v0.1.0
+- تاريخ الإصدار الوحيد المنشور وخطوات تثبيته ومتطلباته.
+- https://github.com/fspecii/openfelix/issues
+- بلاغات المستخدمين عن الاختصار والسرعة وقراءة الشاشة وتحذير macOS.
+- ⚠️ **2026년 3월 6일 이후 업데이트가 없습니다. Open Felix는 6개월 넘게 릴리스도 커밋도 없어 유지 관리가 중단되었을 수 있습니다. 의존하기 전에 프로젝트 상태를 확인하세요.** **Open Felix는 Apple Silicon 기반 macOS용 무료 오픈소스 AI 에이전트로, 기본적으로 MLX를 통해 Mac의 GPU에서 로컬 Qwen 모델을 실행하며, 설정하면 Claude, Gemini, GPT-4o와 같은 클라우드 모델로 확장할 수 있습니다.** 전역 단축키(⌥Space)를 통해 음성 또는 텍스트로 응답하고, 
+- 메시징: README는 Telegram, Discord, Slack을, 웹사이트는 Telegram, WhatsApp, Signal을 안내합니다
+- 메시징: README는 Telegram, Discord, Slack을, 웹사이트는 Telegram, WhatsApp, Signal을 안내합니다
+- 2026년 3월 6일 이후 업데이트가 없습니다. GitHub의 유일한 릴리스는 v0.1.0이며, 프로젝트는 이를 초기 단계의 기능 프로토타입이라고 설명합니다. 유지 관리가 중단되었을 수 있으므로 의존하기 전에 [저장소](https://github.com/fspecii/openfelix)를 확인하세요.
+- 이 리뷰는 Open Felix 웹사이트([openfelix.com](https://openfelix.com/))와 [공개 GitHub 저장소](https://github.com/fspecii/openfelix)를 바탕으로 합니다. PromptQuorum은 앱을 테스트하지 않았습니다. macOS(Apple Silicon) 전용입니다.
+- **Open Felix는 Apple Silicon 기반 macOS를 위해 특별히 제작된 무료 오픈소스 AI 에이전트입니다.** 프로젝트는 Apache 2.0 라이선스라고 밝히며, 소스 코드는 GitHub에 공개되어 있습니다. 기본적으로 요청을 로컬에서 처리합니다 — Apple Silicon용 Apple의 머신러닝 프레임워크인 MLX를 통해 Mac의 GPU에서 Qwen 모델을 실행합니다.
+- **메시징** — [README](https://github.com/fspecii/openfelix)는 Telegram, Discord, Slack을, 웹사이트는 Telegram, WhatsApp, Signal을 안내합니다. 공개 소스 코드에서 WhatsApp 도구는 미리 작성된 메시지를 엽니다. PromptQuorum은 어떤 채널도 테스트하지 않았습니다.
+- **OpenClaw 스킬** — 이미 OpenClaw를 쓰고 있다면 Open Felix가 설치된 스킬, 모델 설정, API 키를 가져온다고 프로젝트는 설명합니다. 웹사이트는 스킬이 50개 이상이라고 안내합니다.
+- Open Felix는 아직 유지 관리되며, 어떻게 설치하나요?
+- **마지막 업데이트는 2026년 3월 6일입니다. 저장소의 최신 커밋과 유일한 릴리스 [v0.1.0](https://github.com/fspecii/openfelix/releases/tag/v0.1.0) 모두 이 날짜입니다.** 웹사이트는 "v1.0 Released"라고 알리지만 GitHub에는 1.0 릴리스가 없으며, 웹사이트의 릴리스 링크는 존재하지 않는 페이지로 연결되었습니다. README는 이 앱을 초기 단계의 기능 프로토타입이라고 설명합니다.
+- 릴리스 노트의 설치 절차: `OpenFelix.dmg`를 열고 `Run Me First.command` 실행(Python과 mlx-lm 설정), 앱을 응용 프로그램으로 옮기고 손쉬운 사용 권한 허용
+- 요구 사항: Apple Silicon의 macOS 13 이상. 소스 빌드에는 Xcode 15+와 Python 3.12+도 필요
+- README 기준 모델 메모리: Qwen 3.5 0.8B 약 1GB, 2B(기본) 약 2GB, 4B 약 3GB, 9B 약 6GB. 도구 사용에는 4B 이상을 권장
+- [열린 이슈](https://github.com/fspecii/openfelix/issues)가 2건 있었습니다. 한 사용자는 단축키 불안정, 느린 응답, 화면 인식 실패를, 다른 사용자는 macOS가 악성 코드 가능성을 이유로 앱을 차단했다고 보고했습니다
+- PromptQuorum은 Open Felix와 이 사용자 보고를 테스트하지 않았습니다
+- 클라우드 모델: 웹사이트는 복잡한 작업이 자동으로 Claude, Gemini, GPT로 넘어간다고 안내합니다. 공개 코드에서는 로컬 MLX가 기본이며 클라우드 제공업체는 앱 메뉴에서 선택합니다
+- 모델이 로컬에서 돌아가도 웹 검색, 위키백과, 날씨 요청은 온라인 서비스로 전송됩니다
+- 음성 인식은 Apple의 인식기를 사용하며, 코드는 Mac이 지원하는 경우에만 기기 내 처리로 제한합니다
+- 원격 제어: [공개된 데몬 스크립트](https://github.com/fspecii/openfelix/blob/main/scripts/channel-daemon/daemon.py)는 수신한 Telegram, Discord, Slack 메시지를 허용된 발신자 목록과 대조하지 않고 에이전트에 전달합니다 (소스 코드를 읽은 내용이며 PromptQuorum은 테스트하지 않았습니다). 다른 사람이 봇에 메시지를 보낼 수 있다면 봇 토큰을 등록하지 마세요
+- **Open Felix는 Apple Silicon(M 시리즈 칩)을 탑재한 macOS에서만 작동합니다 — Windows, Linux, Intel Mac 버전은 없습니다.** 프로젝트는 저작자 표시를 조건으로 상업적 사용을 허용하는 Apache 2.0을 명시합니다. LICENSE 파일이 없는 점은 아래를 참고하세요.
+- macOS 13 이상, Apple Silicon 전용입니다. Intel Mac, Windows, Linux는 지원하지 않습니다.
+- README와 웹사이트는 Apache 2.0이라고 밝힙니다. 다만 [저장소](https://github.com/fspecii/openfelix)에 LICENSE 파일이 없으므로 코드를 재사용하거나 재배포하기 전에 개발자에게 확인하세요.
+- 앱은 무료입니다. 연결한 클라우드 제공업체는 API 사용 요금을 부과할 수 있습니다.
+- 위의 발신자 확인 관련 주의를 읽은 뒤에도 메시징 앱으로 결과를 받거나 원격으로 명령하고 싶은 경우
+- Open Felix는 별도의 오픈소스 에이전트 프로젝트인 OpenClaw의 스킬을 사용할 수 있습니다. 모두 앱에 포함된 것은 아니며 내장 스킬은 몇 가지뿐입니다.
+- 기본적으로는 그렇습니다 — MLX를 통해 기기 자체에서 Qwen 모델을 실행하며, Mac 자체의 GPU를 사용합니다. 로컬 우선이지 로컬 전용은 아닙니다: 특정 작업을 클라우드 모델(Claude, Gemini, GPT-4o)로도 확장하도록 설정할 수 있습니다. 다만 웹 검색, 날씨, 일부 Mac의 음성 인식은 온라인 서비스를 사용할 수 있습니다.
+- README와 웹사이트는 관대한 오픈소스 라이선스인 Apache 2.0을 명시합니다. 다만 저장소에 LICENSE 파일이 없으므로 코드를 재사용하거나 재배포하기 전에 개발자에게 확인하세요.
+- README는 Telegram, Discord, Slack을, 웹사이트는 Telegram, WhatsApp, Signal을 안내합니다. 공개 소스 코드는 수신한 Telegram, Discord, Slack 메시지를 원격 명령으로도 받습니다.
+- OpenClaw는 별도의 오픈소스 에이전트 프로젝트입니다. Open Felix는 같은 제품이 아니며, OpenClaw 설정을 읽고 그 스킬(웹사이트 기준 50개 이상)을 사용할 수 있습니다.
+- 아닐 수 있습니다. 최신 커밋과 유일한 GitHub 릴리스(v0.1.0)는 2026년 3월 6일자이며, 6개월 넘게 업데이트가 없습니다.
+- [v0.1.0 릴리스](https://github.com/fspecii/openfelix/releases/tag/v0.1.0)에서 DMG를 내려받아 `Run Me First.command`로 Python과 mlx-lm을 설정하고, 앱을 응용 프로그램으로 옮긴 뒤 손쉬운 사용 권한을 허용합니다. Apple Silicon의 macOS 13 이상이 필요합니다.
+- macOS가 Open Felix를 차단하면 어떻게 하나요?
+- [GitHub 이슈](https://github.com/fspecii/openfelix/issues)에서 한 사용자가 악성 코드 가능성 경고를 보고했습니다. PromptQuorum은 이 다운로드를 테스트하지 않았습니다. 출처를 신뢰하지 않는다면 경고를 우회하지 마세요. 저장소에는 소스에서 빌드하는 방법도 안내되어 있습니다.
+- Open Felix는 OpenClaw와 같은 것인가요?
+- 아닙니다. Open Felix(OpenFelix로도 표기)는 macOS 메뉴 막대 앱이며, 별도 프로젝트인 OpenClaw의 스킬과 설정을 재사용할 수 있습니다.
+- https://github.com/fspecii/openfelix
+- 프로젝트의 README, 소스 코드, 라이선스 표기, 커밋 기록.
+- https://github.com/fspecii/openfelix/releases/tag/v0.1.0
+- 유일한 공개 릴리스의 날짜, 설치 절차, 시스템 요구 사항.
+- https://github.com/fspecii/openfelix/issues
+- 단축키, 속도, 화면 인식, macOS 경고에 관한 사용자 보고.
