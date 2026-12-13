@@ -25,6 +25,7 @@ const PAGES = [
   { slug: 'fundamentals-of-prompt-optimization', image: 'fundamentals-of-prompt-optimization-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'prompt-building-blocks', image: 'prompt-building-blocks-5-blocks-overview', bullets: (a) => a.sections.tldr.items.slice(0, 5) },
   { slug: 'single-prompt-method', image: 'single-prompt-method-overview', quote: true },
+  { slug: 'best-tools-structured-output', image: 'best-tools-structured-output-overview', quote: true },
 ]
 
 // Short table cells for the building-blocks quick reference (only these four locales use this image).
@@ -92,7 +93,9 @@ async function render(lang, html, name) {
   await sharp(await page.screenshot()).webp({ lossless: true, effort: 6 }).toFile(path.join(ROOT, 'public/images', `${name}.webp`))
 }
 
-for (const spec of PAGES) {
+// Pass article slugs as arguments to re-render only those pages.
+const only = process.argv.slice(2)
+for (const spec of PAGES.filter((p) => !only.length || only.includes(p.slug))) {
   const article = await loadArticle(spec.slug)
   for (const lang of LANGS) {
     const a = article[lang]
@@ -103,7 +106,7 @@ for (const spec of PAGES) {
   }
 }
 
-for (const [lang, [title, sub, cols, rows, note]] of Object.entries(QUICK_REF)) {
+for (const [lang, [title, sub, cols, rows, note]] of Object.entries(only.length ? {} : QUICK_REF)) {
   const table = `<table><thead><tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`
   await render(lang, shell(lang, head(title, sub) + `<main>${table}</main>` + footer(note)), `prompt-building-blocks-quick-reference-hero-${lang}`)
 }

@@ -1,0 +1,618 @@
+
+## 2026-12-13 (vs origin/main)
+- 2026-12-13 — library versions, licences, APIs, model names and documentation URLs checked against official repositories, PyPI and vendor documentation
+- #native-structured-output
+- Desktop app to compare answers from GPT, Claude, and Gemini side by side.
+- Use Instructor for Python API extraction with retries. Use Outlines for schema-constrained decoding on local models. Use Pydantic AI for type-safe multi-turn agents. Use BAML when Python, TypeScript, and Go services must share one schema. Use LangChain if you are already in that ecosystem. Use Marvi
+- **PromptQuorum** (our own product) tests structured output consistency across several models before production deployment
+- **Structured output requires solving three interdependent problems: schema definition, API enforcement, and validation.** Different tools attack these problems differently. Instructor handles all three in Python with retries. Outlines reduces the need for a separate validation step via constrained d
+- Native Structured Output in Provider APIs
+- **OpenAI, Claude, Gemini, and Grok accept a JSON schema directly in the API request, and OpenRouter, Ollama, and vLLM offer their own schema options.** With a single provider, where only the shape of the reply matters, a library may be unnecessary. Libraries still help with validation, retries, and 
+- [OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)
+- text.format json_schema, strict: true
+- Part of JSON Schema; check refusals and cut-off replies
+- [Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- output_config.format, or strict tools
+- No recursive schemas; first use of a schema is slower
+- [Gemini](https://aistudio.google.com/docs/structured-output)
+- response_format with a JSON schema
+- Subset of JSON Schema; length limits are not enforced
+- [Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- text.format json_schema, or tool calls
+- Supported subset of JSON Schema
+- [OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)
+- response_format plus require_parameters
+- Support depends on the endpoint, not only the model
+- [Ollama](https://docs.ollama.com/capabilities/structured-outputs)
+- format field with a JSON schema
+- Local models; Ollama Cloud does not support it
+- [vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- structured_outputs extra body field
+- Backends xgrammar or guidance; guided_json removed
+- **Instructor is a widely used structured output library. It wraps any LLM API — OpenAI GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, Ollama, vLLM — and returns validated Pydantic models instead of raw text.** Instructor retries automatically when validation fails; you still need to handle the cas
+- import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content"
+- Server backends: vLLM, Ollama, and SGLang
+- **Pydantic AI is the agent framework from the team behind Pydantic itself. It combines Pydantic models with first-class support for multi-turn agent conversations, adding full type safety to agent loops while enforcing structured output on each turn.** It is on the 2.x line and intended for producti
+- Documented client setups for Python, TypeScript, Go, Ruby, Rust, and Elixir; other languages through an OpenAPI-based REST API
+- BoundaryML now offers BAML v1, a separate full programming language, in public beta; this section describes the .baml prompt language (v0)
+- **PromptQuorum is our own product, and it is not a structured output library itself, but a desktop app for comparing answers across models.** Send one prompt that asks for your schema to GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, and other models at once, then compare the answers side by side.
+- One prompt goes to several cloud or local models at once
+- Compare field names, types, and values across the answers side by side
+- Consensus analysis flags contradictions and likely hallucinations between answers
+- Bring your own API keys or use a local LLM; prompts sent to cloud providers are processed by them
+- Schema validation itself stays in your code, for example with Instructor or Pydantic
+- Desktop app for macOS, Windows, and Linux, free during the public beta
+- Python, TS, Go, Ruby, Rust + REST
+- Pydantic / TypedDict / JSON Schema
+- **Compare models with PromptQuorum (our own product)** — Run your prompt against GPT, Claude, and Gemini side by side, then validate each answer against your schema.
+- Plain JSON mode (response_format json_object) only guarantees the reply is valid JSON — not that it matches your fields or types. Strict schema modes go further and guarantee the shape, but neither guarantees the values are correct: a well-formed object can still contain an invented price or a hallu
+- Layer validation on top regardless: Instructor, Outlines, Pydantic AI, or BAML. Enforce business rules in Pydantic validators, not in the schema alone. Use PromptQuorum (our own product) to compare answers across models and spot those that break your format.
+- Run your schema on each target model and count validation failures. Loosen constraints until the failure rate is acceptable, and use optional fields where possible. PromptQuorum (our own product) helps you compare the answers side by side.
+- Outlines on llama.cpp behaves differently than Instructor on GPT-6.3 Astra. Schema compliance rates differ per model. Building only for a frontier API model, then deploying to a small local one, causes production failures.
+- Count retries and tokens per model in your own logs and compare latency on your prompts. For budget-conscious workflows, prefer Outlines or BAML (no retry loop). For accuracy on flexible schemas, accept the Instructor retry cost.
+- Structured output constrains LLM responses to a specific schema: a JSON format with defined fields and types. Instead of free text, you get data your code can parse and check against that schema. You still need error handling for refusals, cut-off replies, and wrong values.
+- Instructor is a widely used Python option. It uses Pydantic models to define schemas, automatically handles retries and validation, and supports every major LLM API plus local models via Ollama or vLLM. Pydantic AI is the better fit if you also want type-safe multi-turn agent conversations, and Marv
+- Run the same prompt many times on each model you plan to use and validate every answer with Pydantic or Instructor; count the failures. PromptQuorum (our own product) helps by showing answers from GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, and local models side by side. Test before deploying t
+- Technically, yes — you can prompt the model to return JSON and then parse it yourself. But parsing will fail on the malformed output models still produce, and nothing enforces your field names or types. The six libraries here solve this by validating with retries (Instructor, Marvin), enforcing at d
+- Start with one. Python developers should try Instructor or Pydantic AI. Local model teams should try Outlines. Polyglot teams should try BAML. LangChain users should try with_structured_output(). Use PromptQuorum (our own product) to compare consistency across your models.
+- Which APIs support structured JSON output across different models?
+- OpenAI, Anthropic Claude, Google Gemini, and xAI Grok accept a JSON schema in their own APIs. To reach many models through one endpoint, OpenRouter passes the schema on, but support differs per endpoint, so set require_parameters. LiteLLM-style proxies or a library such as Instructor, LangChain, or 
+- Which API has the fastest JSON mode?
+- PromptQuorum has not tested this, and we know no neutral benchmark that settles it. Speed depends on the model, output length, provider load, and schema size. The first request with a new schema can be slower: OpenAI processes the schema, and Claude compiles a grammar that it then caches. Time your 
+- How do I get structured JSON out of documents or web pages?
+- Use two steps. First turn the file or page into clean text, for example with Docling, an MIT-licensed parser for PDF and office formats. Then extract fields with a schema through Instructor, BAML, or a provider API. Validate the values against the source, because a schema checks shape, not truth. Pr
+- What should I use for structured output in TypeScript?
+- The Vercel AI SDK returns typed objects with generateText and Output.object, using Zod, Valibot, or JSON Schema. Instructor also has a TypeScript version, and BAML generates a TypeScript client from the same .baml file that serves other languages.
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Gemini Structured Output](https://aistudio.google.com/docs/structured-output)
+- [xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- [OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)
+- [vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)
+- [Docling](https://github.com/docling-project/docling)
+- 2026-12-13 — Bibliotheksversionen, Lizenzen, APIs, Modellnamen und Dokumentations-URLs gegen offizielle Repositories, PyPI und Hersteller-Dokumentation geprüft
+- #native-structured-output
+- Desktop-App zum Vergleich der Antworten von GPT, Claude und Gemini nebeneinander.
+- Verwenden Sie Instructor für Python-API-Extraktion mit Retries. Outlines für schemabeschränktes Decoding auf lokalen Modellen. Pydantic AI für typsichere Multi-Turn-Agents. BAML, wenn Python-, TypeScript- und Go-Services ein Schema teilen müssen. LangChain, wenn Sie bereits im Ökosystem sind. Marvin
+- **PromptQuorum** (unser eigenes Produkt) testet Structured Output-Konsistenz über mehrere Modelle vor der Produktionsbereitstellung
+- **Structured Output erfordert die Lösung von drei voneinander abhängigen Problemen: Schema-Definition, API-Durchsetzung und Validierung.** Verschiedene Tools gehen diese Probleme unterschiedlich an. Instructor löst alle drei in Python mit Retries. Outlines verringert den Bedarf an einem separaten Va
+- Natives Structured Output in den APIs der Anbieter
+- **OpenAI, Claude, Gemini und Grok nehmen ein JSON Schema direkt in der API-Anfrage entgegen; OpenRouter, Ollama und vLLM bieten eigene Schema-Optionen.** Wenn Sie nur einen Anbieter nutzen und lediglich die richtige Form brauchen, kommen Sie eventuell ohne Bibliothek aus. Bibliotheken helfen weiterh
+- [OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)
+- text.format json_schema, strict: true
+- Teil von JSON Schema; Ablehnungen und Abbrüche prüfen
+- [Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- output_config.format oder strict tools
+- Keine rekursiven Schemas; erste Nutzung ist langsamer
+- [Gemini](https://aistudio.google.com/docs/structured-output)
+- response_format mit JSON Schema
+- Teilmenge von JSON Schema; Längen nicht erzwungen
+- [Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- text.format json_schema oder Tool-Aufrufe
+- Unterstützte Teilmenge von JSON Schema
+- [OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)
+- response_format plus require_parameters
+- Unterstützung hängt vom Endpunkt ab, nicht nur vom Modell
+- [Ollama](https://docs.ollama.com/capabilities/structured-outputs)
+- Feld format mit JSON Schema
+- Lokale Modelle; Ollama Cloud unterstützt es nicht
+- [vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- Zusatzfeld structured_outputs
+- Backends xgrammar oder guidance; guided_json entfernt
+- **Instructor ist eine weit verbreitete Structured Output-Bibliothek. Sie umhüllt jede LLM-API — OpenAI GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, Ollama, vLLM — und gibt validierte Pydantic-Modelle statt Rohtext zurück.** Instructor wiederholt den Aufruf bei Validierungsfehlern automatisch; de
+- import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content"
+- Server-Backends: vLLM, Ollama und SGLang
+- **Pydantic AI ist das Agent-Framework des Teams hinter Pydantic selbst. Es kombiniert Pydantic-Modelle mit erstklassiger Unterstützung für Multi-Turn-Agent-Gespräche, fügt vollständige Typsicherheit zu Agent-Loops hinzu und erzwingt Structured Output bei jedem Schritt.** Es ist inzwischen auf der 2.
+- Dokumentierte Client-Einrichtung für Python, TypeScript, Go, Ruby, Rust und Elixir; weitere Sprachen über eine REST-API auf OpenAPI-Basis
+- BoundaryML bietet inzwischen BAML v1, eine eigenständige vollständige Programmiersprache, als öffentliche Beta an; dieser Abschnitt beschreibt die .baml-Promptsprache (v0)
+- **PromptQuorum ist unser eigenes Produkt und keine Structured Output-Bibliothek selbst, sondern eine Desktop-App zum Vergleichen von Antworten verschiedener Modelle.** Schicken Sie einen Prompt mit Ihrem Schema gleichzeitig an GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon und weitere Modelle und v
+- Ein Prompt geht gleichzeitig an mehrere Cloud- oder lokale Modelle
+- Feldnamen, Typen und Werte der Antworten nebeneinander vergleichen
+- Die Konsensanalyse markiert Widersprüche und mögliche Halluzinationen zwischen den Antworten
+- Eigene API-Schlüssel oder ein lokales LLM nutzen; an Cloud-Anbieter gesendete Prompts werden dort verarbeitet
+- Die Schema-Validierung bleibt in Ihrem Code, etwa mit Instructor oder Pydantic
+- Desktop-App für macOS, Windows und Linux, während der öffentlichen Beta kostenlos
+- Python, TS, Go, Ruby, Rust + REST
+- Pydantic / TypedDict / JSON Schema
+- Kostenlose öffentliche Beta
+- **Modelle mit PromptQuorum (unser eigenes Produkt) vergleichen** — Den Prompt nebeneinander mit GPT, Claude und Gemini ausführen und jede Antwort gegen Ihr Schema validieren.
+- Der einfache JSON-Modus (response_format json_object) garantiert nur, dass die Antwort gültiges JSON ist — nicht, dass sie Ihren Feldern und Typen entspricht. Strikte Schema-Modi gehen weiter und garantieren die Form, aber keiner garantiert korrekte Werte: Ein wohlgeformtes Objekt kann trotzdem eine
+- Legen Sie in jedem Fall Validierung darüber: Instructor, Outlines, Pydantic AI oder BAML. Fachliche Regeln gehören in Pydantic-Validatoren, nicht allein ins Schema. Mit PromptQuorum (unser eigenes Produkt) lassen sich Antworten über Modelle hinweg vergleichen, um Abweichungen vom Format zu erkennen.
+- Führen Sie Ihr Schema auf jedem Zielmodell aus und zählen Sie die Validierungsfehler. Lockern Sie Einschränkungen, bis die Fehlerquote akzeptabel ist, und nutzen Sie möglichst optionale Felder. PromptQuorum (unser eigenes Produkt) hilft, die Antworten nebeneinander zu vergleichen.
+- Outlines auf llama.cpp verhält sich anders als Instructor auf GPT-6.3 Astra. Schema-Konformitätsraten variieren je nach Modell. Nur für ein Frontier-API-Modell bauen und dann auf ein kleines lokales Modell ausrollen, führt zu Produktionsfehlern.
+- Zählen Sie Retries und Tokens pro Modell in Ihren eigenen Logs und vergleichen Sie die Latenz mit Ihren Prompts. Für budgetbewusste Workflows Outlines oder BAML bevorzugen (keine Retry-Schleife). Für Genauigkeit bei flexiblen Schemas die Retry-Kosten von Instructor akzeptieren.
+- **Datensparsamkeit (DSGVO Art. 5):** Structured Output ermöglicht präzise Datenextraktion — die Ausgabe lässt sich auf die definierten Schema-Felder begrenzen. Das Modell verarbeitet aber weiterhin den gesamten Eingabetext, daher sollten Sie auch die Eingabe minimieren. Dies ist keine Rechtsberatung
+- Structured Output beschränkt LLM-Ausgaben auf ein bestimmtes Schema: ein JSON-Format mit definierten Feldern und Typen. Statt Freitext erhalten Sie Daten, die Ihr Code parsen und gegen das Schema prüfen kann. Fehlerbehandlung für Ablehnungen, abgebrochene Antworten und falsche Werte brauchen Sie wei
+- Instructor ist eine weit verbreitete Python-Option. Es verwendet Pydantic-Modelle zur Schema-Definition, behandelt Wiederholungen und Validierung automatisch und unterstützt alle großen LLM-APIs sowie lokale Modelle via Ollama oder vLLM. Pydantic AI passt besser, wenn Sie zusätzlich typsichere Multi
+- Führen Sie denselben Prompt auf jedem geplanten Modell viele Male aus, validieren Sie jede Antwort mit Pydantic oder Instructor und zählen Sie die Fehler. PromptQuorum (unser eigenes Produkt) hilft dabei, indem es Antworten von GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon und lokalen Modellen neb
+- Technisch ja — Sie können das Modell auffordern, JSON zurückzugeben, und es dann selbst parsen. Aber das Parsen scheitert an den fehlerhaften Ausgaben, die Modelle weiterhin produzieren, und nichts erzwingt Ihre Feldnamen oder Typen. Die sechs Bibliotheken hier lösen dies durch Validierung mit Wiede
+- Beginnen Sie mit einem. Python-Entwickler sollten Instructor oder Pydantic AI ausprobieren. Teams mit lokalen Modellen sollten Outlines versuchen. Polyglotte Teams sollten BAML testen. LangChain-Benutzer sollten with_structured_output() versuchen. Verwenden Sie PromptQuorum (unser eigenes Produkt), 
+- Structured Output kann bei der DSGVO-Umsetzung unterstützen, indem es die ausgegebenen Datenfelder begrenzt. Der gesamte Eingabetext wird dabei weiterhin verarbeitet, deshalb sollte auch die Eingabe minimiert werden. Es ersetzt keine DSGVO-Prüfung (keine Rechtsberatung). Verwenden Sie Instructor ode
+- Welche APIs unterstützen strukturierte JSON-Ausgaben über verschiedene Modelle hinweg?
+- OpenAI, Anthropic Claude, Google Gemini und xAI Grok nehmen ein JSON Schema in ihren eigenen APIs entgegen. Für viele Modelle über einen Endpunkt reicht OpenRouter das Schema weiter, die Unterstützung unterscheidet sich aber je Endpunkt, daher require_parameters setzen. Proxys wie LiteLLM oder Bibli
+- Welche API hat den schnellsten JSON-Modus?
+- PromptQuorum hat das nicht getestet, und uns ist kein neutraler Benchmark bekannt, der die Frage klärt. Die Geschwindigkeit hängt von Modell, Ausgabelänge, Auslastung des Anbieters und Schemagröße ab. Die erste Anfrage mit einem neuen Schema kann langsamer sein: OpenAI verarbeitet das Schema, Claude
+- Wie bekomme ich strukturiertes JSON aus Dokumenten oder Webseiten?
+- Gehen Sie in zwei Schritten vor. Zuerst die Datei oder Seite in sauberen Text umwandeln, etwa mit Docling, einem MIT-lizenzierten Parser für PDF- und Office-Formate. Dann die Felder per Schema mit Instructor, BAML oder einer Anbieter-API extrahieren. Prüfen Sie die Werte gegen die Quelle, denn ein S
+- Was nutze ich für Structured Output in TypeScript?
+- Das Vercel AI SDK liefert typisierte Objekte mit generateText und Output.object, mit Zod, Valibot oder JSON Schema. Instructor hat ebenfalls eine TypeScript-Version, und BAML erzeugt aus derselben .baml-Datei, die auch andere Sprachen bedient, einen TypeScript-Client.
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Gemini Structured Output](https://aistudio.google.com/docs/structured-output)
+- [xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- [OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)
+- [vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)
+- [Docling](https://github.com/docling-project/docling)
+- 2026-12-13 — versiones de bibliotecas, licencias, APIs, nombres de modelos y URLs de documentación comprobados en repositorios oficiales, PyPI y documentación de los proveedores
+- #native-structured-output
+- Aplicación de escritorio para comparar lado a lado las respuestas de GPT, Claude y Gemini.
+- Usa Instructor para extracción Python con reintentos. Usa Outlines para decodificación restringida por esquema en modelos locales. Usa Pydantic AI para agentes multi-turn type-safe. Usa BAML cuando servicios en Python, TypeScript y Go deban compartir un esquema. Usa LangChain si ya estás en ese ecos
+- **PromptQuorum** (nuestro propio producto) testea la consistencia del structured output en varios modelos antes del despliegue en producción
+- **El structured output requiere resolver tres problemas interdependientes: definición de esquema, cumplimiento en la API y validación.** Las distintas herramientas atacan estos problemas de formas diferentes. Instructor gestiona los tres en Python con reintentos. Outlines reduce la necesidad de un p
+- Structured output nativo en las APIs de los proveedores
+- **OpenAI, Claude, Gemini y Grok aceptan un JSON Schema directamente en la petición a la API, y OpenRouter, Ollama y vLLM tienen sus propias opciones de esquema.** Si usas un solo proveedor y solo necesitas la forma correcta, quizá no necesites una biblioteca. Las bibliotecas siguen ayudando con la v
+- [OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)
+- text.format json_schema, strict: true
+- Parte de JSON Schema; revisa rechazos y respuestas cortadas
+- [Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- output_config.format o strict tools
+- Sin esquemas recursivos; el primer uso es más lento
+- [Gemini](https://aistudio.google.com/docs/structured-output)
+- response_format con JSON Schema
+- Subconjunto de JSON Schema; no impone longitudes
+- [Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- text.format json_schema o herramientas
+- Subconjunto admitido de JSON Schema
+- [OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)
+- response_format y require_parameters
+- El soporte depende del endpoint, no solo del modelo
+- [Ollama](https://docs.ollama.com/capabilities/structured-outputs)
+- Campo format con un JSON Schema
+- Modelos locales; Ollama Cloud no lo admite
+- [vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- Campo extra structured_outputs
+- Backends xgrammar o guidance; guided_json eliminado
+- **Instructor es una biblioteca de structured output muy utilizada. Envuelve cualquier API LLM — OpenAI GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, Ollama, vLLM — y devuelve modelos Pydantic validados en lugar de texto sin formato.** Instructor reintenta automáticamente cuando falla la validació
+- import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content"
+- Backends de servidor: vLLM, Ollama y SGLang
+- Configuración de cliente documentada para Python, TypeScript, Go, Ruby, Rust y Elixir; otros lenguajes mediante una API REST basada en OpenAPI
+- BoundaryML ofrece ahora BAML v1, un lenguaje de programación completo y distinto, en beta pública; esta sección describe el lenguaje de prompts .baml (v0)
+- **PromptQuorum es un producto propio y no es una biblioteca de structured output en sí misma, sino una aplicación de escritorio para comparar respuestas entre modelos.** Envía a la vez un prompt con tu esquema a GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon y otros modelos, y compara las respuesta
+- Un prompt llega a varios modelos en la nube o locales a la vez
+- Compara nombres de campo, tipos y valores de las respuestas lado a lado
+- El análisis de consenso marca contradicciones y posibles alucinaciones entre respuestas
+- Usa tus propias claves de API o un LLM local; los proveedores en la nube procesan los prompts que reciben
+- La validación del esquema sigue en tu código, por ejemplo con Instructor o Pydantic
+- App de escritorio para macOS, Windows y Linux, gratis durante la beta pública
+- Python, TS, Go, Ruby, Rust + REST
+- Pydantic / TypedDict / JSON Schema
+- Cualquiera (en el prompt)
+- **Compara modelos con PromptQuorum (nuestro propio producto)** — Ejecuta tu prompt en GPT, Claude y Gemini lado a lado y valida cada respuesta contra tu esquema.
+- El modo JSON simple (response_format json_object) solo garantiza que la respuesta es JSON válido, no que coincida con tus campos y tipos. Los modos de esquema estricto van más allá y garantizan la forma, pero ninguno garantiza que los valores sean correctos: un objeto bien formado puede contener igu
+- Añade validación encima en cualquier caso: Instructor, Outlines, Pydantic AI o BAML. Las reglas de negocio van en validadores Pydantic, no solo en el esquema. Usa PromptQuorum (nuestro propio producto) para comparar respuestas entre modelos y detectar cuáles rompen tu formato.
+- Ejecuta tu esquema en cada modelo objetivo y cuenta los fallos de validación. Relaja las restricciones hasta que la tasa de fallos sea aceptable y usa campos opcionales cuando sea posible. PromptQuorum (nuestro propio producto) ayuda a comparar las respuestas lado a lado.
+- Outlines en llama.cpp se comporta de forma diferente que Instructor en GPT-6.3 Astra. Las tasas de cumplimiento del esquema difieren por modelo. Construir solo para un modelo frontera de API y luego desplegar en uno local pequeño causa fallos en producción.
+- Cuenta reintentos y tokens por modelo en tus propios registros y compara la latencia con tus prompts. Para flujos sensibles al presupuesto, prefiere Outlines o BAML (sin bucle de reintentos). Para precisión en esquemas flexibles, acepta el coste de reintentos de Instructor.
+- El structured output restringe las respuestas del LLM a un esquema concreto: un formato JSON con campos y tipos definidos. En lugar de texto libre obtienes datos que tu código puede parsear y comprobar contra el esquema. Sigues necesitando gestionar rechazos, respuestas cortadas y valores incorrecto
+- Instructor es una opción Python muy utilizada. Usa modelos Pydantic para definir esquemas, gestiona automáticamente reintentos y validación, y soporta todas las APIs LLM principales además de modelos locales vía Ollama o vLLM. Pydantic AI encaja mejor si además quieres conversaciones multi-turn type
+- Ejecuta el mismo prompt muchas veces en cada modelo que pienses usar, valida cada respuesta con Pydantic o Instructor y cuenta los fallos. PromptQuorum (nuestro propio producto) ayuda al mostrar lado a lado las respuestas de GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon y modelos locales. Prueba a
+- Técnicamente sí — puedes hacer que el modelo devuelva JSON y luego parsearlo tú mismo. Pero el parseo fallará con las salidas mal formadas que los modelos siguen produciendo, y nada fuerza tus nombres de campo ni tipos. Las seis bibliotecas de esta página resuelven esto validando con reintentos (Ins
+- Empieza con una. Los desarrolladores Python deberían probar Instructor o Pydantic AI. Los equipos con modelos locales deberían probar Outlines. Los equipos políglotas deberían probar BAML. Los usuarios de LangChain deberían probar with_structured_output(). Usa PromptQuorum (nuestro propio producto) 
+- ¿Qué APIs admiten salida JSON estructurada con distintos modelos?
+- OpenAI, Anthropic Claude, Google Gemini y xAI Grok aceptan un JSON Schema en sus propias APIs. Para llegar a muchos modelos con un solo endpoint, OpenRouter reenvía el esquema, pero el soporte cambia según el endpoint, así que activa require_parameters. Proxies como LiteLLM o bibliotecas como Instru
+- ¿Qué API tiene el modo JSON más rápido?
+- PromptQuorum no lo ha probado y no conocemos un benchmark neutral que lo resuelva. La velocidad depende del modelo, la longitud de salida, la carga del proveedor y el tamaño del esquema. La primera petición con un esquema nuevo puede ser más lenta: OpenAI procesa el esquema y Claude compila una gram
+- ¿Cómo obtengo JSON estructurado de documentos o páginas web?
+- Hazlo en dos pasos. Primero convierte el archivo o la página en texto limpio, por ejemplo con Docling, un parser con licencia MIT para PDF y formatos ofimáticos. Después extrae los campos con un esquema mediante Instructor, BAML o una API de proveedor. Comprueba los valores con la fuente, porque un 
+- ¿Qué uso para structured output en TypeScript?
+- El Vercel AI SDK devuelve objetos tipados con generateText y Output.object, usando Zod, Valibot o JSON Schema. Instructor también tiene versión en TypeScript, y BAML genera un cliente TypeScript desde el mismo archivo .baml que sirve a otros lenguajes.
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Gemini Structured Output](https://aistudio.google.com/docs/structured-output)
+- [xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- [OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)
+- [vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)
+- [Docling](https://github.com/docling-project/docling)
+- 2026-12-13 — versões das bibliotecas, licenças, APIs, nomes de modelos e URLs de documentação conferidos em repositórios oficiais, PyPI e documentação dos fornecedores
+- #native-structured-output
+- Aplicativo de desktop para comparar lado a lado as respostas de GPT, Claude e Gemini.
+- Use Instructor para extração Python com tentativas. Use Outlines para decodificação restrita por esquema em modelos locais. Use Pydantic AI para agentes multi-turn type-safe. Use BAML quando serviços em Python, TypeScript e Go precisarem compartilhar um esquema. Use LangChain se já estiver nesse eco
+- **PromptQuorum** (nosso próprio produto) testa a consistência do structured output em vários modelos antes da implantação em produção
+- **O structured output requer resolver três problemas interdependentes: definição de esquema, conformidade na API e validação.** Diferentes ferramentas atacam esses problemas de formas diferentes. Instructor gerencia os três em Python com tentativas. Outlines reduz a necessidade de uma etapa de valid
+- Structured output nativo nas APIs dos provedores
+- **OpenAI, Claude, Gemini e Grok aceitam um JSON Schema diretamente na requisição da API, e OpenRouter, Ollama e vLLM têm opções próprias de esquema.** Se você usa um só provedor e precisa apenas do formato correto, talvez não precise de biblioteca. As bibliotecas continuam ajudando na validação, nas
+- [OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)
+- text.format json_schema, strict: true
+- Parte do JSON Schema; verifique recusas e cortes
+- [Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- output_config.format ou strict tools
+- Sem esquemas recursivos; o primeiro uso é mais lento
+- [Gemini](https://aistudio.google.com/docs/structured-output)
+- response_format com JSON Schema
+- Subconjunto do JSON Schema; tamanhos não impostos
+- [Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- text.format json_schema ou ferramentas
+- Subconjunto suportado do JSON Schema
+- [OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)
+- response_format e require_parameters
+- O suporte depende do endpoint, não só do modelo
+- [Ollama](https://docs.ollama.com/capabilities/structured-outputs)
+- Campo format com um JSON Schema
+- Modelos locais; o Ollama Cloud não suporta
+- [vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- Campo extra structured_outputs
+- Backends xgrammar ou guidance; guided_json removido
+- **Instructor é uma biblioteca de structured output muito usada. Envolve qualquer API LLM — OpenAI GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, Ollama, vLLM — e retorna modelos Pydantic validados em vez de texto simples.** Instructor refaz a tentativa automaticamente quando a validação falha; voc
+- import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content"
+- Backends de servidor: vLLM, Ollama e SGLang
+- Configuração de cliente documentada para Python, TypeScript, Go, Ruby, Rust e Elixir; outras linguagens por uma API REST baseada em OpenAPI
+- A BoundaryML agora oferece o BAML v1, uma linguagem de programação completa e separada, em beta pública; esta seção descreve a linguagem de prompts .baml (v0)
+- **PromptQuorum é um produto nosso e não é uma biblioteca de structured output em si, mas um aplicativo de desktop para comparar respostas entre modelos.** Envie de uma só vez um prompt com o seu esquema para GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon e outros modelos e compare as respostas lado
+- Um prompt vai para vários modelos na nuvem ou locais ao mesmo tempo
+- Compare nomes de campos, tipos e valores das respostas lado a lado
+- A análise de consenso sinaliza contradições e possíveis alucinações entre as respostas
+- Use suas próprias chaves de API ou um LLM local; os provedores de nuvem processam os prompts que recebem
+- A validação do esquema continua no seu código, por exemplo com Instructor ou Pydantic
+- App de desktop para macOS, Windows e Linux, gratuito durante a beta pública
+- Python, TS, Go, Ruby, Rust + REST
+- Pydantic / TypedDict / JSON Schema
+- **Compare modelos com o PromptQuorum (nosso próprio produto)** — Execute seu prompt no GPT, no Claude e no Gemini lado a lado e valide cada resposta com o seu esquema.
+- O modo JSON simples (response_format json_object) garante apenas que a resposta é JSON válido, não que ela corresponde aos seus campos e tipos. Modos de esquema estrito vão além e garantem o formato, mas nenhum garante que os valores estejam corretos: um objeto bem formado ainda pode conter um preço
+- Adicione validação por cima de qualquer forma: Instructor, Outlines, Pydantic AI ou BAML. Regras de negócio pertencem a validadores Pydantic, não apenas ao esquema. Use o PromptQuorum (nosso próprio produto) para comparar respostas entre modelos e ver quais quebram o seu formato.
+- Execute o seu esquema em cada modelo alvo e conte as falhas de validação. Relaxe as restrições até a taxa de falhas ser aceitável e use campos opcionais quando possível. O PromptQuorum (nosso próprio produto) ajuda a comparar as respostas lado a lado.
+- Outlines no llama.cpp se comporta de forma diferente do Instructor no GPT-6.3 Astra. As taxas de conformidade do esquema diferem por modelo. Construir apenas para um modelo de fronteira via API e depois implantar em um modelo local pequeno causa falhas em produção.
+- Conte tentativas e tokens por modelo nos seus próprios logs e compare a latência com os seus prompts. Para fluxos sensíveis ao orçamento, prefira Outlines ou BAML (sem laço de tentativas). Para precisão em esquemas flexíveis, aceite o custo de tentativas do Instructor.
+- O structured output restringe as respostas do LLM a um esquema específico: um formato JSON com campos e tipos definidos. Em vez de texto livre, você recebe dados que o código pode analisar e conferir com o esquema. Ainda é preciso tratar recusas, respostas cortadas e valores errados.
+- Instructor é uma opção Python muito usada. Usa modelos Pydantic para definir esquemas, gerencia automaticamente tentativas e validação, e suporta todas as principais APIs LLM além de modelos locais via Ollama ou vLLM. Pydantic AI encaixa melhor se você também quiser conversas multi-turn type-safe co
+- Execute o mesmo prompt muitas vezes em cada modelo que pretende usar, valide cada resposta com Pydantic ou Instructor e conte as falhas. O PromptQuorum (nosso próprio produto) ajuda mostrando lado a lado as respostas do GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon e de modelos locais. Teste antes
+- Tecnicamente sim — você pode fazer o modelo retornar JSON e depois analisá-lo você mesmo. Mas o parsing vai falhar nas saídas malformadas que os modelos ainda produzem, e nada força seus nomes de campo ou tipos. As seis bibliotecas desta página resolvem isso validando com tentativas (Instructor, Mar
+- Comece com uma. Desenvolvedores Python devem experimentar Instructor ou Pydantic AI. Times com modelos locais devem experimentar Outlines. Times poliglotas devem experimentar BAML. Usuários do LangChain devem experimentar with_structured_output(). Use PromptQuorum (nosso próprio produto) para compar
+- Quais APIs oferecem saída JSON estruturada com diferentes modelos?
+- OpenAI, Anthropic Claude, Google Gemini e xAI Grok aceitam um JSON Schema nas próprias APIs. Para alcançar muitos modelos por um endpoint, o OpenRouter repassa o esquema, mas o suporte varia por endpoint, então ative require_parameters. Proxies como o LiteLLM ou bibliotecas como Instructor, LangChai
+- Qual API tem o modo JSON mais rápido?
+- O PromptQuorum não testou isso e não conhecemos um benchmark neutro que resolva a questão. A velocidade depende do modelo, do tamanho da saída, da carga do provedor e do tamanho do esquema. A primeira requisição com um esquema novo pode ser mais lenta: a OpenAI processa o esquema e o Claude compila 
+- Como obter JSON estruturado de documentos ou páginas web?
+- Faça em duas etapas. Primeiro converta o arquivo ou a página em texto limpo, por exemplo com o Docling, um parser com licença MIT para PDF e formatos de escritório. Depois extraia os campos com um esquema usando Instructor, BAML ou a API de um provedor. Confira os valores com a fonte, porque um esqu
+- O que usar para structured output em TypeScript?
+- O Vercel AI SDK retorna objetos tipados com generateText e Output.object, usando Zod, Valibot ou JSON Schema. O Instructor também tem versão em TypeScript, e o BAML gera um cliente TypeScript a partir do mesmo arquivo .baml que atende outras linguagens.
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Gemini Structured Output](https://aistudio.google.com/docs/structured-output)
+- [xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- [OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)
+- [vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)
+- [Docling](https://github.com/docling-project/docling)
+- 2026-12-13 — versions des bibliothèques, licences, APIs, noms de modèles et URL de documentation vérifiés dans les dépôts officiels, PyPI et la documentation des fournisseurs
+- #native-structured-output
+- Application de bureau pour comparer côte à côte les réponses de GPT, Claude et Gemini.
+- Utilisez Instructor pour l\'extraction Python avec retries. Outlines pour le décodage contraint par schéma sur les modèles locaux. Pydantic AI pour les agents multi-tours type-safe. BAML quand des services Python, TypeScript et Go doivent partager un schéma. LangChain si vous êtes déjà dans cet écos
+- **PromptQuorum** (notre propre produit) teste la cohérence du Structured Output sur plusieurs modèles avant le déploiement en production
+- **Le Structured Output nécessite de résoudre trois problèmes interdépendants : définition de schéma, application via l\'API et validation.** Différents outils abordent ces problèmes différemment. Instructor gère les trois en Python avec des retries. Outlines réduit le besoin d\'une étape de validati
+- Sortie structurée native dans les API des fournisseurs
+- **OpenAI, Claude, Gemini et Grok acceptent un JSON Schema directement dans la requête API, et OpenRouter, Ollama et vLLM proposent leurs propres options de schéma.** Avec un seul fournisseur et un simple besoin de forme correcte, une bibliothèque n\'est pas forcément nécessaire. Les bibliothèques re
+- [OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)
+- text.format json_schema, strict: true
+- Partie de JSON Schema ; vérifier refus et coupures
+- [Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- output_config.format ou strict tools
+- Pas de schémas récursifs ; premier usage plus lent
+- [Gemini](https://aistudio.google.com/docs/structured-output)
+- response_format avec un JSON Schema
+- Sous-ensemble de JSON Schema ; longueurs non imposées
+- [Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- text.format json_schema ou outils
+- Sous-ensemble pris en charge de JSON Schema
+- [OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)
+- response_format et require_parameters
+- La prise en charge dépend du point d\'accès
+- [Ollama](https://docs.ollama.com/capabilities/structured-outputs)
+- Champ format avec un JSON Schema
+- Modèles locaux ; Ollama Cloud ne le gère pas
+- [vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- Champ supplémentaire structured_outputs
+- Backends xgrammar ou guidance ; guided_json retiré
+- **Instructor est une bibliothèque de Structured Output très utilisée. Elle enveloppe toute API LLM — OpenAI GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, Ollama, vLLM — et retourne des modèles Pydantic validés plutôt que du texte brut.** Instructor réessaie automatiquement en cas d\'échec de vali
+- import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content"
+- Backends serveur : vLLM, Ollama et SGLang
+- Configuration de client documentée pour Python, TypeScript, Go, Ruby, Rust et Elixir ; les autres langages passent par une API REST fondée sur OpenAPI
+- BoundaryML propose désormais BAML v1, un langage de programmation complet et distinct, en bêta publique ; cette section décrit le langage de prompts .baml (v0)
+- **PromptQuorum est notre propre produit et n\'est pas une bibliothèque de Structured Output en soi, mais une application de bureau pour comparer les réponses entre modèles.** Envoyez en une fois un prompt contenant votre schéma à GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon et d\'autres modèles, 
+- Un prompt part vers plusieurs modèles cloud ou locaux à la fois
+- Comparez côte à côte les noms de champs, les types et les valeurs des réponses
+- L\'analyse de consensus signale les contradictions et les hallucinations probables entre les réponses
+- Utilisez vos propres clés API ou un LLM local ; les fournisseurs cloud traitent les prompts qu\'ils reçoivent
+- La validation du schéma reste dans votre code, par exemple avec Instructor ou Pydantic
+- Application de bureau pour macOS, Windows et Linux, gratuite pendant la bêta publique
+- Python, TS, Go, Ruby, Rust + REST
+- Pydantic / TypedDict / JSON Schema
+- **Comparer les modèles avec PromptQuorum (notre propre produit)** — Exécutez votre prompt sur GPT, Claude et Gemini côte à côte, puis validez chaque réponse avec votre schéma.
+- Le mode JSON simple (response_format json_object) garantit seulement que la réponse est du JSON valide, pas qu\'elle respecte vos champs et vos types. Les modes de schéma strict vont plus loin et garantissent la forme, mais aucun ne garantit que les valeurs sont justes : un objet bien formé peut tou
+- Superposez une validation dans tous les cas : Instructor, Outlines, Pydantic AI ou BAML. Les règles métier appartiennent aux validateurs Pydantic, pas au seul schéma. Utilisez PromptQuorum (notre propre produit) pour comparer les réponses entre modèles et repérer ceux qui cassent votre format.
+- Exécutez votre schéma sur chaque modèle visé et comptez les échecs de validation. Assouplissez les contraintes jusqu\'à un taux d\'échec acceptable et utilisez des champs facultatifs si possible. PromptQuorum (notre propre produit) aide à comparer les réponses côte à côte.
+- Outlines sur llama.cpp se comporte différemment qu\'Instructor sur GPT-6.3 Astra. Les taux de conformité varient selon le modèle. Construire seulement pour un modèle d\'API de pointe puis déployer sur un petit modèle local cause des échecs en production.
+- Comptez les retries et les tokens par modèle dans vos propres journaux et comparez la latence sur vos prompts. Pour les workflows sensibles au budget, préférez Outlines ou BAML (pas de boucle de retry). Pour la précision sur des schémas souples, acceptez le coût des retries d\'Instructor.
+- **Minimisation des données (RGPD Art. 5) :** Le Structured Output permet une extraction précise — la sortie peut être limitée aux champs du schéma. Le modèle traite toutefois tout le texte d\'entrée, il faut donc aussi minimiser l\'entrée (ceci ne constitue pas un conseil juridique).
+- La sortie structurée contraint les réponses du LLM à un schéma précis : un format JSON avec des champs et des types définis. Au lieu de texte libre, vous obtenez des données que votre code peut analyser et vérifier avec ce schéma. Il reste nécessaire de gérer les refus, les réponses coupées et les v
+- Instructor est une option Python très utilisée. Il utilise des modèles Pydantic pour définir les schémas, gère automatiquement les retries et la validation, et supporte toutes les grandes APIs LLM ainsi que les modèles locaux via Ollama ou vLLM. Pydantic AI convient mieux si vous voulez aussi des co
+- Exécutez le même prompt de nombreuses fois sur chaque modèle envisagé, validez chaque réponse avec Pydantic ou Instructor et comptez les échecs. PromptQuorum (notre propre produit) aide en affichant côte à côte les réponses de GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon et de modèles locaux. Tes
+- Techniquement oui — vous pouvez demander au modèle de retourner du JSON et l\'analyser vous-même. Mais l\'analyse échouera sur les sorties malformées que les modèles produisent encore, et rien n\'impose vos noms de champs ni vos types. Les six bibliothèques présentées résolvent ceci par validation a
+- Commencez par un. Les développeurs Python devraient essayer Instructor ou Pydantic AI. Les équipes avec modèles locaux devraient essayer Outlines. Les équipes polyglottes devraient essayer BAML. Les utilisateurs de LangChain devraient essayer with_structured_output(). Utilisez PromptQuorum (notre pr
+- Quelles API gèrent la sortie JSON structurée avec différents modèles ?
+- OpenAI, Anthropic Claude, Google Gemini et xAI Grok acceptent un JSON Schema dans leurs propres API. Pour atteindre de nombreux modèles par un seul point d\'accès, OpenRouter transmet le schéma, mais la prise en charge varie selon le point d\'accès : activez require_parameters. Des proxys comme Lite
+- Quelle API a le mode JSON le plus rapide ?
+- PromptQuorum ne l\'a pas testé et nous ne connaissons aucun benchmark neutre qui tranche. La vitesse dépend du modèle, de la longueur de sortie, de la charge du fournisseur et de la taille du schéma. La première requête avec un nouveau schéma peut être plus lente : OpenAI traite le schéma, et Claude
+- Comment obtenir du JSON structuré à partir de documents ou de pages web ?
+- Procédez en deux étapes. Convertissez d\'abord le fichier ou la page en texte propre, par exemple avec Docling, un analyseur sous licence MIT pour les PDF et formats bureautiques. Extrayez ensuite les champs avec un schéma via Instructor, BAML ou l\'API d\'un fournisseur. Vérifiez les valeurs par ra
+- Que choisir pour la sortie structurée en TypeScript ?
+- Le Vercel AI SDK renvoie des objets typés avec generateText et Output.object, via Zod, Valibot ou JSON Schema. Instructor existe aussi en TypeScript, et BAML génère un client TypeScript à partir du même fichier .baml utilisé par d\'autres langages.
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Gemini Structured Output](https://aistudio.google.com/docs/structured-output)
+- [xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- [OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)
+- [vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)
+- [Docling](https://github.com/docling-project/docling)
+- 2026-12-13 — ライブラリのバージョン、ライセンス、API、モデル名、ドキュメントURLを公式リポジトリ、PyPI、各社ドキュメントで確認
+- #native-structured-output
+- GPT、Claude、Geminiの回答を並べて比較するデスクトップアプリ。
+- PythonのAPIにはInstructorをリトライ付きで使用してください。ローカルモデルでのスキーマ制約付きデコードにはOutlinesを。型安全なマルチターンエージェントにはPydantic AIを。Python・TypeScript・Goのサービスが1つのスキーマを共有する場合はBAMLを。LangChainはすでにそのエコシステムにいる場合に。Marvinはextractやclassifyを一行で済ませたい場合に。PromptQuorum（当社の製品）は本番前に複数モデルでStructured Outputの一貫性をテストするために使用してください。
+- **PromptQuorum**（当社の製品） は本番デプロイ前に複数モデルのStructured Output一貫性をテスト
+- **Structured Outputには3つの相互依存する問題の解決が必要です：スキーマ定義、API強制、バリデーション。** 各ツールは異なるアプローチで解決します。InstructorはPythonでリトライを用いて3つすべてを処理。OutlinesはConstrained Decodingで別途のバリデーションステップの必要性を減らす。Pydantic AIはエージェントに型安全性を追加。BAMLはスキーマをコンパイル可能なファイルに移し、不完全な出力を修復。LangChainはProvider APIをラップ。Marvinは開発速度を優先。PromptQuorum（当社の製品）はモデ
+- 各社APIのネイティブStructured Output
+- **OpenAI、Claude、Gemini、GrokはAPIリクエストでJSON Schemaを直接受け付け、OpenRouter、Ollama、vLLMにも独自のスキーマ指定があります。** 1社だけを使い、形式が合えば十分なら、ライブラリが不要な場合もあります。検証、リトライ、プロバイダー切り替えにはライブラリが役立ちます。
+- [OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)
+- text.format の json_schema、strict: true
+- JSON Schemaの一部のみ。拒否や途中終了を確認
+- [Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- output_config.format または strict ツール
+- [Gemini](https://aistudio.google.com/docs/structured-output)
+- JSON Schema付き response_format
+- [Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- text.format の json_schema またはツール
+- [OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)
+- response_format と require_parameters
+- [Ollama](https://docs.ollama.com/capabilities/structured-outputs)
+- ローカルモデル向け。Ollama Cloudは非対応
+- [vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- 追加フィールド structured_outputs
+- バックエンドはxgrammarかguidance。guided_jsonは廃止
+- **InstructorはStructured Outputライブラリとして広く使われています。あらゆるLLM API — OpenAI GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbon、Ollama、vLLM — をラップし、生テキストではなく検証済みPydanticモデルを返します。** Instructorはバリデーション失敗時に自動でリトライしますが、リトライを使い切った場合の処理は別途必要です。
+- import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content"
+- サーバーバックエンド：vLLM、Ollama、SGLang
+- Python・TypeScript・Go・Ruby・Rust・Elixirのクライアント設定がドキュメント化されており、その他の言語はOpenAPIベースのREST API経由
+- BoundaryMLは現在、別の本格的なプログラミング言語であるBAML v1を公開ベータで提供中。このセクションは.bamlプロンプト言語（v0）の説明です
+- **PromptQuorumは当社の製品であり、それ自体はStructured Outputライブラリではなく、モデル間で回答を比較するデスクトップアプリです。** スキーマを指定した1つのプロンプトをGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonなど複数のモデルに同時に送り、回答を並べて比較します。
+- 1つのプロンプトを複数のクラウドまたはローカルモデルに同時送信
+- 自分のAPIキーまたはローカルLLMを利用（クラウドに送ったプロンプトは各社で処理されます）
+- スキーマ検証はInstructorやPydanticなど自分のコードで行います
+- macOS・Windows・Linux向けデスクトップアプリ、公開ベータ中は無料
+- Python, TS, Go, Ruby, Rust + REST
+- Pydantic / TypedDict / JSON Schema
+- **PromptQuorum（当社の製品）でモデルを比較する** — GPT、Claude、Geminiでプロンプトを並べて実行し、各回答を自分のスキーマで検証します。
+- 単純なJSONモード（response_format json_object）は応答が有効なJSONであることしか保証せず、あなたのフィールドや型に一致することは保証しません。厳格なスキーマモードはさらに踏み込んで形を保証しますが、いずれも値の正しさは保証しません。整った形のオブジェクトでも、でっち上げの価格や幻覚した日付を含みうるのです。
+- いずれの場合もバリデーションを重ねてください：Instructor、Outlines、Pydantic AI、またはBAML。業務ルールはスキーマだけでなくPydanticのバリデータに書きます。PromptQuorum（当社の製品）でモデル間の回答を比較し、形式を崩すモデルを見つけてください。
+- 対象の各モデルでスキーマを実行し、検証の失敗数を数えます。失敗率が許容範囲になるまで制約を緩め、可能な場合はオプションフィールドを使います。PromptQuorum（当社の製品）は回答を並べて比較するのに役立ちます。
+- llama.cpp上のOutlinesはGPT-6.3 Astra上のInstructorとは異なる動作をします。スキーマ準拠率はモデルによって異なります。フロンティアのAPIモデルだけで構築してから小さなローカルモデルにデプロイすると、本番障害が発生します。
+- モデルごとのリトライ回数とトークン数を自分のログで数え、自分のプロンプトでレイテンシを比較します。予算重視のワークフローにはOutlinesまたはBAML（リトライループなし）を優先し、柔軟なスキーマで精度を優先するならInstructorのリトライコストを受け入れます。
+- Structured Outputは、LLMの応答を特定のスキーマ（定義されたフィールドと型を持つJSON形式）に制約します。自由記述の代わりに、コードで解析しスキーマと照合できるデータが得られます。拒否、途中で切れた応答、誤った値へのエラー処理は引き続き必要です。
+- Instructorは広く使われているPython選択肢です。Pydanticモデルでスキーマを定義し、リトライとバリデーションを自動的に処理し、主要なLLM APIすべてとOllamaやvLLM経由のローカルモデルをサポートします。型安全なマルチターンエージェント会話も必要ならPydantic AIが適し、extractやclassifyを1行で済ませたいだけならMarvinがコードが最も少なく済みます。
+- 使う予定の各モデルで同じプロンプトを何度も実行し、すべての回答をPydanticやInstructorで検証して失敗数を数えます。PromptQuorum（当社の製品）はGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonやローカルモデルの回答を並べて表示できます。本番投入前にテストしてください。
+- 技術的には可能ですが、モデルが依然として生成する壊れた出力で解析が失敗し、フィールド名や型を強制する仕組みもありません。6つのライブラリはそれぞれ、リトライによるバリデーション（Instructor、Marvin）、デコード時の強制（Outlines）、解析時の修復（BAML）、Provider APIのラップ（LangChain、Pydantic AI）によってこれを解決します。
+- 1つから始めてください。Python開発者はInstructorかPydantic AIを試してください。ローカルモデルチームはOutlinesを試してください。多言語チームはBAMLを試してください。LangChainユーザーはwith_structured_output()を試してください。PromptQuorum（当社の製品）で使うモデル間の一貫性を比較してください。
+- 異なるモデルで構造化JSON出力に対応するAPIはどれですか？
+- OpenAI、Anthropic Claude、Google Gemini、xAI Grokは自社APIでJSON Schemaを受け付けます。1つのエンドポイントで多くのモデルを使うならOpenRouterがスキーマを中継しますが、対応はエンドポイントごとに異なるためrequire_parametersを指定してください。LiteLLMのようなプロキシや、Instructor、LangChain、BAMLなどのライブラリなら、プロバイダーを変えても1つのスキーマを保てます。エージェントのツール呼び出しでは厳格なツール定義が引数を制約します。
+- PromptQuorumはこれをテストしておらず、結論を出せる中立的なベンチマークも把握していません。速度はモデル、出力の長さ、提供元の負荷、スキーマの大きさで変わります。新しいスキーマの初回リクエストは遅くなることがあります。OpenAIはスキーマを処理し、Claudeは文法をコンパイルしてキャッシュします。自分のスキーマとプロンプトで計測してください。
+- 文書やWebページから構造化JSONを取り出すには？
+- 2段階で行います。まずDocling（PDFやオフィス形式に対応するMITライセンスのパーサー）などでファイルやページを整ったテキストに変換し、次にInstructor、BAML、各社APIでスキーマに沿って項目を抽出します。スキーマは形式を確認するだけで正しさは保証しないため、値は元資料と照合してください。PromptQuorumは文書抽出の精度をテストしていません。
+- TypeScriptでStructured Outputを使うには何がよいですか？
+- Vercel AI SDKはgenerateTextとOutput.objectで型付きオブジェクトを返し、Zod、Valibot、JSON Schemaを使えます。InstructorにもTypeScript版があり、BAMLは他言語でも使う同じ.bamlファイルからTypeScriptクライアントを生成します。
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Gemini Structured Output](https://aistudio.google.com/docs/structured-output)
+- [xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- [OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)
+- [vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)
+- [Docling](https://github.com/docling-project/docling)
+- 2026-12-13 — 库版本、许可证、API、模型名称与文档链接已对照官方仓库、PyPI和厂商文档核实
+- #native-structured-output
+- 用于并排比较GPT、Claude和Gemini回答的桌面应用。
+- 使用Instructor进行带重试的Python API提取。使用Outlines在本地模型上进行模式约束解码。使用Pydantic AI构建类型安全的多轮对话Agent。当Python、TypeScript和Go服务必须共用一套模式时使用BAML。已在LangChain生态系统中则使用LangChain。想一行完成extract或classify用Marvin。在生产前使用PromptQuorum（我们自己的产品）测试多个模型的结构化输出一致性。
+- **PromptQuorum**（我们自己的产品） 在生产部署前测试多个模型的结构化输出一致性
+- **结构化输出需要解决三个相互依存的问题：模式定义、API强制和验证。** 不同工具以不同方式解决这些问题。Instructor在Python中用重试处理全部三个。Outlines通过约束解码减少了对单独验证步骤的需求。Pydantic AI为Agent添加类型安全性。BAML把模式移入可编译文件并修复不完美的输出。LangChain封装Provider API。Marvin优先考虑开发速度。PromptQuorum（我们自己的产品）比较不同模型的回答。
+- **OpenAI、Claude、Gemini和Grok可以在API请求中直接接收JSON Schema，OpenRouter、Ollama和vLLM也有各自的模式选项。** 如果只用一家服务商且只需要格式正确，可能不需要任何库。在验证、重试和切换服务商方面，库依然有用。
+- [OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)
+- text.format 的 json_schema，strict: true
+- 仅支持部分JSON Schema；需检查拒答和截断
+- [Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- output_config.format 或 strict 工具
+- [Gemini](https://aistudio.google.com/docs/structured-output)
+- response_format 加 JSON Schema
+- [Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- text.format 的 json_schema 或工具调用
+- [OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)
+- response_format 加 require_parameters
+- [Ollama](https://docs.ollama.com/capabilities/structured-outputs)
+- [vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- 后端为xgrammar或guidance；guided_json已移除
+- **Instructor是一个被广泛使用的结构化输出库。它封装任何LLM API — OpenAI GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbon、Ollama、vLLM — 并返回经验证的Pydantic模型而非原始文本。** Instructor在验证失败时会自动重试；重试次数用尽的情况仍需自行处理。
+- import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content"
+- 官方文档提供Python、TypeScript、Go、Ruby、Rust和Elixir的客户端配置；其他语言通过基于OpenAPI的REST API接入
+- BoundaryML现已公开测试BAML v1，它是一门独立的完整编程语言；本节介绍的是.baml提示词语言（v0）
+- **PromptQuorum是我们自己的产品，本身不是结构化输出库，而是用于跨模型比较回答的桌面应用。** 把一条写明模式的Prompt同时发给GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbon及其他模型，并排比较各自的回答。
+- 使用自己的API密钥或本地LLM；发送到云服务商的Prompt由对方处理
+- 模式验证仍在你的代码中完成，例如使用Instructor或Pydantic
+- 支持macOS、Windows和Linux的桌面应用，公开测试期间免费
+- Python, TS, Go, Ruby, Rust + REST
+- Pydantic / TypedDict / JSON Schema
+- **用PromptQuorum（我们自己的产品）比较模型** — 让GPT、Claude和Gemini并排运行你的Prompt，再用你的模式验证每个回答。
+- 普通JSON模式（response_format json_object）只保证回复是合法JSON，不保证它符合你的字段和类型。严格的模式约束更进一步，能保证形状，但两者都不保证取值正确：一个格式完好的对象里，价格可能是编造的，日期可能是幻觉。
+- 无论如何都要在上面叠加验证：Instructor、Outlines、Pydantic AI或BAML。业务规则应写在Pydantic验证器里，而不是只靠模式。可用PromptQuorum（我们自己的产品）比较各模型的回答，找出不按格式输出的模型。
+- 在每个目标模型上运行你的模式，统计验证失败次数。放宽约束直到失败率可以接受，尽量使用可选字段。PromptQuorum（我们自己的产品）有助于并排比较回答。
+- llama.cpp上的Outlines与GPT-6.3 Astra上的Instructor行为不同。模式合规率因模型而异。只为前沿API模型构建，然后部署到小型本地模型，会导致生产失败。
+- 在自己的日志中按模型统计重试次数和Token，并用自己的Prompt比较延迟。预算敏感的工作流优先使用Outlines或BAML（没有重试循环）；在灵活模式下追求精度时，接受Instructor的重试成本。
+- 结构化输出把LLM的回复限制在特定模式中，即字段和类型都已定义的JSON格式。你得到的不是自由文本，而是代码可以解析并按模式校验的数据。拒答、回复被截断和取值错误仍需要做错误处理。
+- Instructor是一个被广泛使用的Python选项。它使用Pydantic模型定义模式，自动处理重试和验证，支持所有主流LLM API以及通过Ollama或vLLM运行的本地模型。如果还需要类型安全的多轮Agent对话，Pydantic AI更合适；如果只需要一行的extract或classify调用，Marvin代码最少。
+- 在计划使用的每个模型上多次运行同一Prompt，用Pydantic或Instructor验证每个回答并统计失败次数。PromptQuorum（我们自己的产品）可以并排显示GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbon和本地模型的回答。上线前务必测试。
+- 从技术上可以——您可以提示模型返回JSON并自己解析。但模型仍会产出格式错误的内容导致解析失败，而且没有任何机制强制你的字段名和类型。本页的6个库分别通过重试验证（Instructor、Marvin）、解码时强制（Outlines）、解析时修复（BAML）或封装Provider API（LangChain、Pydantic AI）来解决。
+- OpenAI、Anthropic Claude、Google Gemini和xAI Grok都能在自家API中接收JSON Schema。如果想通过一个端点使用多种模型，OpenRouter会转发模式，但各端点支持程度不同，应设置require_parameters。LiteLLM这类代理，或Instructor、LangChain、BAML等库，可以让你在切换服务商时保持同一套模式。对于Agent的工具调用，严格的工具定义会约束参数。
+- PromptQuorum没有做过测试，我们也不知道有能下定论的中立基准。速度取决于模型、输出长度、服务商负载和模式大小。新模式的首次请求可能较慢：OpenAI需要处理模式，Claude需要编译语法并缓存。请用自己的模式和Prompt实测。
+- 分两步。先把文件或网页转成干净文本，例如使用Docling（MIT许可证，支持PDF和办公文档）。再通过Instructor、BAML或服务商API按模式提取字段。模式只检查格式，不保证内容正确，因此要对照原文核验取值。PromptQuorum没有测试过文档提取的准确率。
+- Vercel AI SDK通过generateText和Output.object返回带类型的对象，支持Zod、Valibot或JSON Schema。Instructor也有TypeScript版本，BAML则能从供其他语言共用的同一个.baml文件生成TypeScript客户端。
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Gemini Structured Output](https://aistudio.google.com/docs/structured-output)
+- [xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- [OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)
+- [vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)
+- [Docling](https://github.com/docling-project/docling)
+- 2026-12-13 — تم التحقق من إصدارات المكتبات وتراخيصها وواجهات API وأسماء النماذج وروابط التوثيق من المستودعات الرسمية و PyPI ووثائق المزودين
+- #native-structured-output
+- تطبيق سطح مكتب لمقارنة إجابات GPT و Claude و Gemini جنباً إلى جنب.
+- استخدم Instructor للاستخراج بـ Python مع إعادة المحاولات. استخدم Outlines للتوليد المقيّد بالمخطط في النماذج المحلية. استخدم Pydantic AI للوكلاء متعددة الأدوار الآمنة من حيث الأنواع. استخدم BAML عندما تحتاج خدمات Python و TypeScript و Go إلى مشاركة مخطط واحد. استخدم LangChain إن كنت تعمل بالفعل في ه
+- **PromptQuorum** (منتجنا الخاص) يختبر اتساق structured output عبر عدة نماذج قبل النشر في الإنتاج
+- **يتطلب structured output حل ثلاث مشكلات مترابطة: تعريف المخطط، والامتثال عبر API، والتحقق.** تعالج الأدوات المختلفة هذه المشكلات بطرق مختلفة. يتعامل Instructor مع الثلاثة في Python مع إعادة المحاولات. يقلل Outlines الحاجة إلى خطوة تحقق منفصلة عبر constrained decoding. يضيف Pydantic AI سلامة الأنواع
+- المخرجات المنظمة الأصلية في واجهات المزودين
+- **تقبل OpenAI و Claude و Gemini و Grok مخطط JSON Schema مباشرة في طلب API، وتوفر OpenRouter و Ollama و vLLM خيارات مخطط خاصة بها.** إذا كنت تستخدم مزوداً واحداً ولا تحتاج إلا إلى الشكل الصحيح، فقد لا تحتاج إلى مكتبة. وتبقى المكتبات مفيدة في التحقق وإعادة المحاولة وتبديل المزود.
+- [OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)
+- text.format بنوع json_schema و strict: true
+- جزء من JSON Schema؛ افحص الرفض والردود المقطوعة
+- [Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- output_config.format أو أدوات strict
+- لا مخططات متكررة ذاتياً؛ الاستخدام الأول أبطأ
+- [Gemini](https://aistudio.google.com/docs/structured-output)
+- response_format مع JSON Schema
+- مجموعة جزئية؛ قيود الطول غير مفروضة
+- [Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- text.format بنوع json_schema أو الأدوات
+- مجموعة جزئية مدعومة من JSON Schema
+- [OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)
+- response_format مع require_parameters
+- الدعم يعتمد على نقطة الوصول لا النموذج وحده
+- [Ollama](https://docs.ollama.com/capabilities/structured-outputs)
+- الحقل format مع JSON Schema
+- للنماذج المحلية؛ Ollama Cloud لا يدعمه
+- [vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- الحقل الإضافي structured_outputs
+- الخلفيتان xgrammar أو guidance؛ أزيل guided_json
+- **Instructor مكتبة واسعة الاستخدام لـ structured output. تغلف أي API للـ LLM — OpenAI GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, Ollama, vLLM — وتُعيد نماذج Pydantic محققة بدلاً من نص خام.** يعيد Instructor المحاولة تلقائياً عند فشل التحقق؛ ولا تزال بحاجة إلى معالجة حالة استنفاد المحاولات.
+- import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content"
+- واجهات خادم: vLLM و Ollama و SGLang
+- إعداد العملاء موثق لـ Python و TypeScript و Go و Ruby و Rust و Elixir، وبقية اللغات عبر واجهة REST مبنية على OpenAPI
+- تقدم BoundaryML الآن BAML v1، وهي لغة برمجة كاملة منفصلة، كنسخة تجريبية عامة؛ ويصف هذا القسم لغة prompt بصيغة .baml (الإصدار v0)
+- **PromptQuorum منتج خاص بنا وليست مكتبة structured output بذاتها، بل تطبيق سطح مكتب لمقارنة الإجابات بين النماذج.** أرسل prompt واحدة تذكر مخططك إلى GPT-6.3 Astra و Claude Opus 5.5 و Gemini 4 Carbon ونماذج أخرى دفعة واحدة، ثم قارن الإجابات جنباً إلى جنب.
+- ترسل prompt واحدة إلى عدة نماذج سحابية أو محلية في الوقت نفسه
+- قارن أسماء الحقول والأنواع والقيم في الإجابات جنباً إلى جنب
+- يشير تحليل الإجماع إلى التناقضات والهلوسات المحتملة بين الإجابات
+- استخدم مفاتيح API الخاصة بك أو LLM محلياً؛ ويعالج مزودو السحابة الطلبات المرسلة إليهم
+- يبقى التحقق من المخطط في شيفرتك، مثلاً باستخدام Instructor أو Pydantic
+- تطبيق سطح مكتب لأنظمة macOS و Windows و Linux، مجاني خلال النسخة التجريبية العامة
+- Python, TS, Go, Ruby, Rust + REST
+- Pydantic / TypedDict / JSON Schema
+- **قارن النماذج باستخدام PromptQuorum (منتجنا الخاص)** — شغّل الـ prompt على GPT و Claude و Gemini جنباً إلى جنب، ثم تحقق من كل إجابة وفق مخططك.
+- وضع JSON البسيط (response_format json_object) يضمن فقط أن الرد JSON صالح، لا أنه يطابق حقولك وأنواعك. وأوضاع المخطط الصارمة تذهب أبعد فتضمن الشكل، لكن لا هذا ولا ذاك يضمن صحة القيم: فالكائن سليم البنية قد يحوي سعراً مختلقاً أو تاريخاً مهلوساً.
+- أضف تحققاً فوقه في كل الأحوال: Instructor أو Outlines أو Pydantic AI أو BAML. وضع قواعد العمل في مدققات Pydantic لا في المخطط وحده. استخدم PromptQuorum (منتجنا الخاص) لمقارنة الإجابات بين النماذج ورصد ما يخرق صيغتك.
+- شغّل مخططك على كل نموذج مستهدف وأحصِ حالات فشل التحقق. خفّف القيود حتى يصبح معدل الفشل مقبولاً، واستخدم الحقول الاختيارية حيثما أمكن. يساعدك PromptQuorum (منتجنا الخاص) على مقارنة الإجابات جنباً إلى جنب.
+- Outlines على llama.cpp يتصرف بشكل مختلف عن Instructor على GPT-6.3 Astra. تختلف معدلات الامتثال للمخطط بحسب النموذج. البناء لنموذج API متقدم فقط ثم النشر على نموذج محلي صغير يسبب إخفاقات في الإنتاج.
+- أحصِ مرات إعادة المحاولة والرموز لكل نموذج في سجلاتك وقارن الكمون على طلباتك. لسير العمل الحساس للميزانية فضّل Outlines أو BAML (بلا حلقة إعادة محاولات). وللدقة مع المخططات المرنة اقبل تكلفة إعادة المحاولات في Instructor.
+- تقيّد المخرجات المنظمة ردود LLM بمخطط محدد: صيغة JSON ذات حقول وأنواع معرّفة. بدلاً من النص الحر تحصل على بيانات يمكن لشيفرتك تحليلها ومطابقتها مع المخطط. وتبقى معالجة الأخطاء ضرورية لحالات الرفض والردود المقطوعة والقيم الخاطئة.
+- Instructor خيار واسع الاستخدام في Python. يستخدم نماذج Pydantic لتعريف المخططات، ويتعامل تلقائياً مع إعادة المحاولات والتحقق، ويدعم كل APIs الـ LLM الكبرى إضافة إلى النماذج المحلية عبر Ollama أو vLLM. و Pydantic AI أنسب إن أردت أيضاً محادثات وكلاء متعددة الأدوار آمنة من حيث الأنواع، بينما Marvin هو 
+- شغّل الـ prompt نفسها مرات عديدة على كل نموذج تنوي استخدامه، وتحقق من كل إجابة باستخدام Pydantic أو Instructor، وأحصِ حالات الفشل. يساعد PromptQuorum (منتجنا الخاص) بعرض إجابات GPT-6.3 Astra و Claude Opus 5.5 و Gemini 4 Carbon والنماذج المحلية جنباً إلى جنب. اختبر قبل النشر في الإنتاج.
+- تقنياً نعم — يمكنك جعل النموذج يُعيد JSON ثم تُحلله بنفسك. لكن التحليل سيفشل أمام المخرجات المشوهة التي ما زالت النماذج تنتجها، ولا شيء يفرض أسماء حقولك أو أنواعها. تحل المكتبات الست هذا إما بالتحقق مع إعادة المحاولات (Instructor, Marvin)، أو الإلزام عند وقت فك التشفير (Outlines)، أو إصلاح المخرجات 
+- ابدأ بأداة واحدة. يجب على مطوري Python تجربة Instructor أو Pydantic AI. الفرق التي تعمل بنماذج محلية يجب أن تجرب Outlines. والفرق متعددة اللغات يجب أن تجرب BAML. مستخدمو LangChain يجب أن يجربوا with_structured_output(). استخدم PromptQuorum (منتجنا الخاص) لمقارنة الاتساق بين نماذجك.
+- ما واجهات API التي تدعم مخرجات JSON منظمة عبر نماذج مختلفة؟
+- تقبل OpenAI و Anthropic Claude و Google Gemini و xAI Grok مخطط JSON Schema في واجهاتها الخاصة. للوصول إلى نماذج كثيرة عبر نقطة وصول واحدة يمرر OpenRouter المخطط، لكن الدعم يختلف من نقطة إلى أخرى، لذا فعّل require_parameters. وتتيح وكلاء مثل LiteLLM أو مكتبات مثل Instructor و LangChain و BAML الإبقاء
+- أي واجهة API لديها أسرع وضع JSON؟
+- لم يختبر PromptQuorum ذلك، ولا نعرف قياساً محايداً يحسم المسألة. تعتمد السرعة على النموذج وطول المخرجات وحمل المزود وحجم المخطط. وقد يكون أول طلب بمخطط جديد أبطأ: تعالج OpenAI المخطط، ويترجم Claude قواعد نحوية ثم يخزنها مؤقتاً. قِس مخططك الخاص على طلباتك.
+- كيف أحصل على JSON منظم من المستندات أو صفحات الويب؟
+- على خطوتين. أولاً حوّل الملف أو الصفحة إلى نص نظيف، مثلاً باستخدام Docling، وهو محلل بترخيص MIT لملفات PDF وصيغ المكتب. ثم استخرج الحقول وفق مخطط عبر Instructor أو BAML أو واجهة أحد المزودين. تحقق من القيم مقارنة بالمصدر، لأن المخطط يفحص الشكل لا الصحة. لم يختبر PromptQuorum دقة استخراج المستندات.
+- ماذا أستخدم للمخرجات المنظمة في TypeScript؟
+- يعيد Vercel AI SDK كائنات محددة الأنواع عبر generateText و Output.object باستخدام Zod أو Valibot أو JSON Schema. ولدى Instructor نسخة TypeScript أيضاً، ويولّد BAML عميل TypeScript من ملف .baml نفسه الذي يخدم لغات أخرى.
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Gemini Structured Output](https://aistudio.google.com/docs/structured-output)
+- [xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- [OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)
+- [vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)
+- [Docling](https://github.com/docling-project/docling)
+- 2026-12-13 — 라이브러리 버전, 라이선스, API, 모델명, 문서 URL을 공식 저장소, PyPI, 공급업체 문서에서 확인
+- #native-structured-output
+- GPT, Claude, Gemini의 답변을 나란히 비교하는 데스크톱 앱.
+- 재시도와 함께 Python 추출에는 Instructor를 사용하십시오. 로컬 모델에서 스키마 제약 디코딩에는 Outlines를 사용하십시오. type-safe 멀티 턴 에이전트에는 Pydantic AI를 사용하십시오. Python·TypeScript·Go 서비스가 하나의 스키마를 공유해야 한다면 BAML을 사용하십시오. 이미 해당 생태계에 있다면 LangChain을 사용하십시오. extract와 classify를 한 줄로 끝내려면 Marvin을 사용하십시오. 프로덕션 전 여러 모델에서 structured output 일관성을 테스트
+- **PromptQuorum**(자사 제품) 프로덕션 배포 전 여러 모델에서 structured output 일관성을 테스트합니다
+- **Structured output은 세 가지 상호 연관된 문제를 해결해야 합니다: 스키마 정의, API 준수, 유효성 검사.** 서로 다른 도구는 이러한 문제를 다른 방식으로 공격합니다. Instructor는 재시도와 함께 Python에서 세 가지를 모두 관리합니다. Outlines는 constrained decoding을 통해 별도의 유효성 검사 단계의 필요를 줄입니다. Pydantic AI는 에이전트에 type safety를 추가합니다. BAML은 스키마를 컴파일 가능한 파일로 옮기고 불완전한 출력을 복구합니다. LangCha
+- 공급업체 API의 네이티브 structured output
+- **OpenAI, Claude, Gemini, Grok은 API 요청에서 JSON Schema를 직접 받으며, OpenRouter, Ollama, vLLM도 자체 스키마 옵션을 제공합니다.** 공급업체 한 곳만 쓰고 형식만 맞으면 된다면 라이브러리가 필요 없을 수 있습니다. 검증, 재시도, 공급업체 전환에는 라이브러리가 여전히 유용합니다.
+- [OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)
+- text.format json_schema, strict: true
+- JSON Schema 일부만 지원, 거부와 중단 응답 확인
+- [Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- output_config.format 또는 strict 도구
+- [Gemini](https://aistudio.google.com/docs/structured-output)
+- JSON Schema를 담은 response_format
+- [Grok (xAI)](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- text.format json_schema 또는 도구 호출
+- [OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)
+- response_format과 require_parameters
+- [Ollama](https://docs.ollama.com/capabilities/structured-outputs)
+- JSON Schema를 담은 format 필드
+- 로컬 모델용, Ollama Cloud는 미지원
+- [vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- 백엔드는 xgrammar 또는 guidance, guided_json 삭제
+- **Instructor는 널리 쓰이는 structured output 라이브러리입니다. 모든 LLM API — OpenAI GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon, Ollama, vLLM — 을 래핑하고 일반 텍스트 대신 검증된 Pydantic 모델을 반환합니다.** Instructor는 유효성 검사가 실패하면 자동으로 재시도하지만, 재시도를 모두 소진한 경우의 처리는 직접 해야 합니다.
+- import instructor\nfrom pydantic import BaseModel\n\nclass User(BaseModel):\n    name: str\n    age: int\n\nclient = instructor.from_provider("openai/gpt-6-luna")\nuser = client.chat.completions.create(\n    response_model=User,\n    reasoning_effort="none",\n    messages=[{"role": "user", "content"
+- 서버 백엔드: vLLM, Ollama, SGLang
+- Python, TypeScript, Go, Ruby, Rust, Elixir 클라이언트 설정이 문서화되어 있으며, 그 밖의 언어는 OpenAPI 기반 REST API를 사용합니다
+- BoundaryML은 현재 별도의 완전한 프로그래밍 언어인 BAML v1을 공개 베타로 제공합니다. 이 섹션은 .baml 프롬프트 언어(v0)를 설명합니다
+- **PromptQuorum은 자사 제품이며 그 자체로는 structured output 라이브러리가 아니라 모델 간 답변을 비교하는 데스크톱 앱입니다.** 스키마를 명시한 프롬프트 하나를 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon 등 여러 모델에 동시에 보내고 답변을 나란히 비교합니다.
+- 프롬프트 하나를 여러 클라우드 또는 로컬 모델에 동시에 보냅니다
+- 답변의 필드 이름, 유형, 값을 나란히 비교합니다
+- 합의 분석이 답변 간 모순과 환각 의심 항목을 표시합니다
+- 자체 API 키나 로컬 LLM을 사용합니다. 클라우드에 보낸 프롬프트는 해당 공급업체가 처리합니다
+- 스키마 검증은 Instructor나 Pydantic 같은 코드에서 직접 수행합니다
+- macOS, Windows, Linux용 데스크톱 앱이며 공개 베타 기간에는 무료입니다
+- Python, TS, Go, Ruby, Rust + REST
+- Pydantic / TypedDict / JSON Schema
+- **PromptQuorum(자사 제품)으로 모델 비교** — GPT, Claude, Gemini에서 프롬프트를 나란히 실행한 뒤 각 답변을 스키마로 검증하십시오.
+- 단순 JSON 모드(response_format json_object)는 응답이 유효한 JSON이라는 것만 보장할 뿐, 귀하의 필드와 유형에 맞는다는 보장은 하지 않습니다. 엄격한 스키마 모드는 한 걸음 더 나아가 형태를 보장하지만, 어느 쪽도 값의 정확성은 보장하지 않습니다. 형식이 온전한 객체 안에도 지어낸 가격이나 환각한 날짜가 들어 있을 수 있습니다.
+- 어느 경우든 위에 유효성 검사를 얹으십시오: Instructor, Outlines, Pydantic AI 또는 BAML. 비즈니스 규칙은 스키마만이 아니라 Pydantic 유효성 검사기에 넣으십시오. PromptQuorum(자사 제품)으로 모델 간 답변을 비교해 형식을 어기는 모델을 찾으십시오.
+- 대상 모델마다 스키마를 실행하고 유효성 검사 실패 횟수를 세십시오. 실패율이 수용 가능한 수준이 될 때까지 제약을 완화하고, 가능하면 선택적 필드를 사용하십시오. PromptQuorum(자사 제품)은 답변을 나란히 비교하는 데 도움이 됩니다.
+- llama.cpp의 Outlines는 GPT-6.3 Astra의 Instructor와 다르게 작동합니다. 스키마 준수율은 모델마다 다릅니다. 프런티어 API 모델만을 위해 구축한 다음 작은 로컬 모델로 배포하면 프로덕션 실패가 발생합니다.
+- 자체 로그에서 모델별 재시도 횟수와 토큰을 집계하고 자신의 프롬프트로 지연 시간을 비교하십시오. 예산에 민감한 워크플로에는 Outlines 또는 BAML(재시도 루프 없음)을 우선하고, 유연한 스키마에서 정확도를 우선한다면 Instructor의 재시도 비용을 받아들이십시오.
+- Structured output은 LLM 응답을 특정 스키마, 즉 필드와 유형이 정의된 JSON 형식으로 제한합니다. 자유 텍스트 대신 코드에서 파싱하고 스키마로 검사할 수 있는 데이터를 받습니다. 거부, 잘린 응답, 잘못된 값에 대한 오류 처리는 여전히 필요합니다.
+- Instructor는 널리 쓰이는 Python 옵션입니다. Pydantic 모델을 사용하여 스키마를 정의하고, 자동으로 재시도와 유효성 검사를 처리하며, 주요 LLM API 전부와 Ollama·vLLM을 통한 로컬 모델을 지원합니다. type-safe 멀티 턴 에이전트 대화까지 원한다면 Pydantic AI가 더 잘 맞고, 한 줄짜리 extract나 classify 호출이면 충분하다면 Marvin이 코드가 가장 적게 듭니다.
+- 사용할 각 모델에서 같은 프롬프트를 여러 번 실행하고 모든 답변을 Pydantic이나 Instructor로 검증해 실패 횟수를 세십시오. PromptQuorum(자사 제품)은 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon 및 로컬 모델의 답변을 나란히 보여 줍니다. 프로덕션 배포 전에 테스트하십시오.
+- 기술적으로 예 — 모델이 JSON을 반환하게 한 다음 직접 파싱할 수 있습니다. 하지만 모델이 여전히 만들어내는 잘못된 형식의 출력에서 파싱이 실패하고, 필드 이름이나 유형을 강제하는 장치도 없습니다. 여기의 6개 라이브러리는 재시도와 함께 유효성 검사(Instructor, Marvin), 디코딩 시 강제(Outlines), 파싱 시 복구(BAML) 또는 공급자 API 래핑(LangChain, Pydantic AI)을 통해 이 문제를 해결합니다.
+- 하나로 시작하십시오. Python 개발자는 Instructor 또는 Pydantic AI를 시도해야 합니다. 로컬 모델을 사용하는 팀은 Outlines를 시도해야 합니다. 다국어 팀은 BAML을 시도해야 합니다. LangChain 사용자는 with_structured_output()을 시도해야 합니다. PromptQuorum(자사 제품)을 사용하여 사용하는 모델 간 일관성을 비교하십시오.
+- 여러 모델에서 구조화된 JSON 출력을 지원하는 API는 무엇입니까?
+- OpenAI, Anthropic Claude, Google Gemini, xAI Grok은 자체 API에서 JSON Schema를 받습니다. 하나의 엔드포인트로 여러 모델을 쓰려면 OpenRouter가 스키마를 전달하지만 지원 범위가 엔드포인트마다 다르므로 require_parameters를 설정하십시오. LiteLLM 같은 프록시나 Instructor, LangChain, BAML 같은 라이브러리를 쓰면 공급업체를 바꿔도 스키마를 하나로 유지할 수 있습니다. 에이전트의 도구 호출에서는 엄격한 도구 정의가 인수를 제한합니다.
+- JSON 모드가 가장 빠른 API는 무엇입니까?
+- PromptQuorum은 이를 테스트하지 않았으며, 결론을 내릴 수 있는 중립적인 벤치마크도 알지 못합니다. 속도는 모델, 출력 길이, 공급업체 부하, 스키마 크기에 따라 달라집니다. 새 스키마의 첫 요청은 더 느릴 수 있습니다. OpenAI는 스키마를 처리하고 Claude는 문법을 컴파일해 캐시합니다. 자신의 스키마와 프롬프트로 측정하십시오.
+- 문서나 웹페이지에서 구조화된 JSON을 얻으려면 어떻게 합니까?
+- 두 단계로 진행합니다. 먼저 PDF와 오피스 형식을 지원하는 MIT 라이선스 파서 Docling 등으로 파일이나 페이지를 깨끗한 텍스트로 바꿉니다. 그다음 Instructor, BAML 또는 공급업체 API로 스키마에 따라 필드를 추출합니다. 스키마는 형식만 확인하므로 값은 원문과 대조하십시오. PromptQuorum은 문서 추출 정확도를 테스트하지 않았습니다.
+- TypeScript에서 structured output은 무엇을 사용해야 합니까?
+- Vercel AI SDK는 generateText와 Output.object로 타입이 지정된 객체를 반환하며 Zod, Valibot, JSON Schema를 지원합니다. Instructor에도 TypeScript 버전이 있고, BAML은 다른 언어와 함께 쓰는 같은 .baml 파일에서 TypeScript 클라이언트를 생성합니다.
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Gemini Structured Output](https://aistudio.google.com/docs/structured-output)
+- [xAI Grok Structured Outputs](https://docs.grok.com/developers/model-capabilities/text/structured-outputs)
+- [OpenRouter Structured Outputs](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Ollama Structured Outputs](https://docs.ollama.com/capabilities/structured-outputs)
+- [vLLM Structured Outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data)
+- [Docling](https://github.com/docling-project/docling)
