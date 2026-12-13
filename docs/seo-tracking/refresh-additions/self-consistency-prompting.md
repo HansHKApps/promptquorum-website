@@ -1,0 +1,1555 @@
+
+## 2026-12-13 (vs origin/main)
+- https://www.promptquorum.com
+- **자기 일관성**은 동일한 프롬프트에 대해 5~20개의 답변을 생성한 후 다수결 답변을 선택하며, 시도 간 일치를 신뢰도 신호로 사용합니다.
+- 이 기법은 Wang et al. (2023)이 도입했습니다. 논문은 GSM8K에서 PaLM-540B가 탐욕적 chain-of-thought의 56.5%에서 자기 일관성(40개 샘플링 경로)의 74.4%로 향상되었다고 보고합니다.
+- 다양한 추론 경로를 생성하기 위해 더 높은 temperature(0.7~1.0)를 사용하십시오—낮은 temperature는 동일한 출력을 생성하여 목적을 상실합니다.
+- 최적 용도: 수학, 논리, 다단계 분석, 단일 실행이 관찰 가능하게 불안정한 모든 과제.
+- 트레이드오프: 작업당 5~20배 더 많은 토큰 소비—정확도가 비용보다 중요한 경우에만 사용하십시오.
+- PromptQuorum은 이 개념을 모델 간으로 확장합니다: 하나의 모델을 여러 번 샘플링하는 대신 여러 모델에 분배하고 합의를 비교합니다.
+- 자기 일관성은 샘플링 불안정성을 포착하고, 다중 모델 합의는 모델 특정 편향을 포착합니다. 두 가지를 결합하면 더 많은 실패 유형을 포괄할 수 있습니다.
+- 자기 일관성 프롬프팅은 0이 아닌 temperature에서 같은 질문을 여러 번 실행한 뒤 가장 자주 나온 답을 채택하며, 독립적인 시도 간의 일치를 정확성의 대리 지표로 사용합니다.
+- 같은 질문을 다섯 번 던지고 반복해서 돌아오는 답을 택하는 방식입니다. 모델이 한 번쯤 잘못된 답에 스스로 확신할 수는 있지만, 똑같은 오답을 다섯 번 연속으로 내놓을 가능성은 훨씬 낮습니다.
+- **자기 일관성 프롬프팅은 동일한 프롬프트에 대해 여러 독립적인 답변을 샘플링하고 가장 일관된 결론을 선택하는 것을 의미합니다.** 하나의 chain-of-thought 대신 잠재적으로 다른 여러 chain을 얻습니다.
+- 아이디어는 간단합니다: 모델이 여러 다른 방식으로 추론하고 대부분의 경로가 동일한 답으로 수렴한다면, 그 답은 단일 실행보다 더 신뢰할 수 있습니다. 경로들이 일치하지 않으면, 문제가 모호하거나 어려워 더 면밀한 검토가 필요하다는 것을 알 수 있습니다.
+- 자기 일관성은 Wang et al.(ICLR 2023)이 도입했으며 산술 및 상식 추론 벤치마크에서 정확도 향상을 보고했습니다. 이 기법은 통계의 기본 원리를 활용합니다. 독립적인 여러 추정치의 합의는 단일 추정치보다 신뢰할 수 있습니다.
+- **자기 일관성 프롬프팅이 중요한 이유는 언어 모델이 어려운 추론 과제에서 불안정할 수 있기 때문입니다—샘플링의 작은 변화가 답변을 바꿀 수 있습니다.** 하나 대신 여러 시도를 살펴봄으로써 단일 환각이나 실수의 영향을 줄입니다.
+- 추론의 작은 실수가 결과를 바꾸는 미묘한 트레이드오프가 있는 결정.
+- 단일 패스 정확도가 90% 미만인 모든 도메인 특정 추론(경험칙).
+- 10개의 출력을 수동으로 비교할 필요가 없습니다. 최종 집계 단계를 추가하십시오: 모든 N개의 답변을 새 프롬프트에 붙여넣고 "다음은 동일한 질문에 대한 10개의 답변입니다. 가장 자주 나타나는 답변은 무엇입니까? 합의 답변과 신뢰도 수준을 말씀해 주십시오."라고 묻습니다. 집계는 모델에게 맡길 수 있지만, 중요한 질문에서는 결과를 확인하십시오.
+- Wang et al.(2023)은 자기 일관성(질문당 40개의 샘플링된 추론 경로, 다수결)을 산술 벤치마크에서 탐욕적 chain-of-thought 디코딩과 비교했습니다. 표는 논문이 보고한 PaLM-540B 결과이며, 저희가 재현한 것이 아닙니다.
+- chain-of-thought만으로 가장 약한 곳에서 향상 폭이 크고(GSM8K +17.9, AQuA +12.5포인트), 이미 강한 곳에서는 작습니다(AddSub +1.8). 논문 초록은 StrategyQA +6.4, ARC-challenge +3.9도 보고합니다. 이는 2022년 당시의 모델과 설정이므로 귀하의 과제나 최신 모델의 향상을 예측하지 않습니다. 논문은 자기 일관성이 더 많은 연산을 요구한다고 언급하며, 성능이 빠르게 포화되므로 5개 또는 10개 경로로 시작할 것을 제안합니다.
+- GSM8K에서 논문에 따르면 PaLM-540B는 탐욕적 chain-of-thought의 56.5%에서 자기 일관성의 74.4%로 향상되었으며, 파인튜닝이나 추가 학습 데이터 없이 샘플링과 투표만 사용했습니다. 수치는 논문 보고치이며 저희의 측정이 아닙니다.
+- **실제로 자기 일관성 프롬프팅은 두 단계 패턴을 따릅니다: 다양한 답변을 생성한 후 집계합니다.** 과제 프롬프트는 동일하게 유지하되 모델이 다른 추론 경로를 탐색할 수 있도록 무작위성을 허용합니다.
+- 추론 스타일 프롬프트(종종 chain-of-thought 지침 포함)를 사용하고 temperature를 0.7~1.0으로 설정하여 모델이 다양한 설명을 생성하도록 합니다. Temperature는 무작위성을 제어합니다: 0 = 결정론적(매번 동일한 답변), 1.0 = 최대 다양성.
+- 동일한 프롬프트를 여러 번(예: 5~20회) 실행하고 모든 최종 답변을 수집합니다. 각 실행은 독립적이어야 합니다—다른 temperature 샘플이어야 하며, 캐시된 결과가 아닙니다.
+- 집계: 가장 자주 나타나는 답변을 계산하거나 유사한 답변을 클러스터링합니다. 다수결 답변을 최종 결과로 사용합니다.
+- 선택적으로, 모델에게 불일치를 조정하도록 요청할 수 있습니다: "다음은 동일한 질문에 대한 10개의 답변입니다. 가장 자주 나타나는 것은 무엇입니까? 불일치의 이유가 있습니까?" 이렇게 하면 신뢰도 메타데이터가 추가됩니다.
+- 자기 일관성은 동일한 모델을 여러 번 샘플링합니다. 다중 모델 합의는 다른 모델을 각각 한 번씩 샘플링합니다. 두 방법 모두 동일한 원리를 적용합니다—다양한 추론 경로에 대한 다수결 투표—하지만 서로 다른 실패 모드를 포착합니다.
+- PromptQuorum은 다중 모델 합의를 기본으로 지원합니다—하나의 프롬프트를 여러 모델에 분배하고 비교합니다. 중요한 결정의 경우, 두 가지를 결합하십시오: 주요 모델 내에서 자기 일관성을 실행하고 합의 답변을 두 번째 모델과 비교하십시오.
+- 동일한 프롬프트, 동일한 모델, T=0.7+ 에서 5~20회 실행
+- 체계적인 모델 편향 (모든 샘플에서 동일한 편향)
+- 모든 모델이 동일한 학습 데이터 공백을 공유할 수 있음
+- 비용: N 모델 × M 샘플 = N×M API 호출
+- **자기 일관성 프롬프팅은 틀린 답변의 비용이 높고 과제가 사소하지 않은 추론을 포함할 때 사용해야 합니다.** 더 나은 견고성을 위해 계산과 지연 시간을 트레이드합니다.
+- 비즈니스 또는 기술적 결정을 이끄는 분석 질문.
+- 중간 단계가 중요한 교육 또는 시험 스타일의 추론.
+- 단일 실행이 불안정하다고 이미 관찰된 모든 워크플로.
+- 수학 문제, 논리 퍼즐, 연구 합성, 재무 분석.
+- temperature 0에서의 자기 일관성은 쓸모없습니다—모든 샘플이 동일한 출력을 생성합니다. temperature를 0보다 크게 설정하십시오. 논문은 T=0.5-0.7로 샘플링했으며, 0.7은 일반적인 시작값입니다. temperature 0은 흔한 구현 실수입니다.
+- 자기 일관성을 훼손하는 함정과 이를 피하는 방법은 다음과 같습니다:
+- **temperature 0(결정론적 모드) 사용.** 문제점: 모든 샘플이 동일합니다. 10개의 동일한 답변에 투표하면 아무것도 알 수 없습니다. 해결책: temperature를 0.7~1.0으로 설정하여 다양한 추론 경로를 생성하십시오.
+- **단순한 사실 질문에 자기 일관성 사용.** 문제점: "프랑스의 수도는 어디입니까?"는 매번 "파리"를 생성합니다. 정확도 향상 없이 토큰을 10배 소비했습니다. 해결책: 단일 실행 정확도가 관찰 가능하게 90% 미만인 과제에만 자기 일관성을 예약하십시오(경험칙).
+- **너무 적은 샘플(2~3개) 생성.** 문제점: 동의하지 않는 2개의 샘플로는 타이브레이커가 없습니다. 3개의 경우 2-1 분할은 약한 합의를 제공합니다. 해결책: 최소 5개의 샘플을 사용하십시오. 논문은 이득 대부분이 초기에 나타나므로 5개 또는 10개 경로로 시작할 것을 제안합니다.
+- **최종 답변 대신 전체 응답 텍스트에 투표.** 문제점: 두 응답이 완전히 다른 추론 경로를 통해 동일한 답에 도달할 수 있습니다. 텍스트 비교는 다르다고 하지만 답변 비교는 동의한다고 합니다. 해결책: 최종 답변만 추출하고("Answer: X" 형식 요구) 그것에 투표하십시오.
+- PromptQuorum에서의 자기 일관성 프롬프팅
+- **PromptQuorum은 여러 답변을 쉽게 생성하고 비교할 수 있게 하여 자기 일관성 프롬프팅을 자연스럽게 보완하는 다중 모델 AI 분배 도구입니다.** "하나의 모델에서 여러 실행"과 "하나의 프롬프트에 대한 여러 모델"을 두 겹의 일관성 검사 레이어로 취급할 수 있습니다.
+- PromptQuorum으로 다음을 할 수 있습니다:
+- 추론 중심 프레임워크(예: TRACE 또는 APE)를 재사용하고 모델당 여러 번 실행하여 다양한 chain-of-thought를 수집합니다.
+- 동일한 추론 프롬프트를 여러 모델에 나란히 실행하여 동일한 답으로 수렴하는지 확인합니다.
+- 자기 일관성 워크플로를 템플릿으로 저장하여 팀이 패턴을 처음부터 설계하지 않고도 "여러 번 샘플링한 후 집계"를 반복적으로 적용할 수 있습니다.
+- **복잡한 추론 과제의 경우, 다른 무작위 시드로 동일한 프롬프트에서 여러 출력(5~10개)을 생성하십시오.** 동일한 질문을 5번 묻습니다. 5개의 다른 응답을 얻게 됩니다.
+- **출력을 분석하여 일관된 패턴(\'합의\')을 찾으십시오.** 5개의 응답 중 4개가 동일한 답에 동의하면, 그 동의가 신뢰도 신호입니다. 5개 모두 동의하지 않으면, 과제가 모호하거나 프롬프트를 개선해야 합니다.
+- **연구 및 지식 과제에서 환각 가능성을 알아차리기 위해 자기 일관성을 사용하십시오.** "프랑스의 수도는 어디입니까?"를 물을 때 3개의 응답이 "파리"라고 하고 2개가 "리옹"이라고 하면, 다수 답변(파리)이 유력한 답변입니다. 답변이 서로 다른 여러 도시로 흩어지면 그 질문에 대해 모델을 신뢰할 수 없다고 판단하십시오. 일치는 경고 신호일 뿐 증명이 아닙니다. 모델이 매번 같은 오답을 내놓을 수도 있습니다.
+- **다양한 출력을 장려하기 위해 Temperature(T)를 높게(0.7~1.0) 설정하십시오.** 낮은 temperature(T = 0)는 매번 동일한 결정론적 출력을 생성하여 목적을 상실합니다. 자기 일관성은 합의를 찾기 위해 변형이 필요합니다.
+- **비용이 허용하는 프로덕션 파이프라인에서 자기 일관성을 구현하십시오.** 5~10배 더 많은 생성을 실행하는 것은 비싸지만, 연구 합성처럼 위험도가 높은 분석에서는 합의 신호가 비용을 정당화할 수 있습니다. 의료, 법률, 금융 관련 결정은 여전히 자격을 갖춘 전문가의 검토가 필요하며, 다수결 투표가 이를 대신하지 않습니다.
+- [Chain-of-Thought 프롬프팅](/ko/prompt-engineering/chain-of-thought-prompting) — 자기 일관성이 여러 경로로 확장하는 단일 경로 추론 기법
+- [Tree-of-Thought 및 ReAct](/ko/prompt-engineering/tree-of-thought-and-react) — 자기 일관성과 관련된 분기 추론 접근법
+- [프롬프트 인젝션 및 보안](/ko/prompt-engineering/prompt-injection-and-security) — 다중 샘플 파이프라인 구현 시 보안 고려 사항
+- [Temperature 및 Top-P](/ko/prompt-engineering/temperature-and-top-p-control-ai-creativity) — 자기 일관성을 작동시키는 샘플링 파라미터
+- [프롬프트 체이닝](/ko/prompt-engineering/prompt-chaining) — 각 단계에서 자기 일관성을 적용할 수 있는 다단계 워크플로
+- [AI 환각: 감지 및 방지 방법](/ko/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — 환각 감지 방법으로서의 자기 일관성
+- [Wang et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." ICLR 2023. arXiv:2203.11171](https://arxiv.org/abs/2203.11171) — 추론 경로에 대한 다수결 투표로 자기 일관성을 도입한 기초 논문
+- [Wei et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — 자기 일관성이 기반하는 chain-of-thought 논문
+- [Brown et al. (2020). "Language Models are Few-Shot Learners." NeurIPS 2020. arXiv:2005.14165](https://arxiv.org/abs/2005.14165) — CoT와 자기 일관성 모두를 가능하게 하는 인컨텍스트 학습에 대한 기초 연구
+- 자기 일관성 프롬프팅은 동일한 질문에 대해 여러 독립적인 답변을 생성하고—각각 자체 추론 경로를 가진—가장 자주 나타나는 답변을 선택하는 기법입니다. 하나의 AI 응답을 신뢰하는 대신, 많은 응답의 합의를 신뢰합니다. Wang et al. (2023)이 도입했으며 산술 및 상식 추론 벤치마크에서 정확도 향상을 보고했습니다.
+- 대부분의 과제에서 5~10개의 샘플로 시작하십시오. 원본 논문은 경로를 추가할수록 성능이 빠르게 포화된다고 언급하며 5개 또는 10개로 시작할 것을 제안합니다. 샘플이 하나 늘 때마다 완전한 응답이 하나 더 필요합니다. 5개로 시작하고, 고위험 결정에만 10~20개로 늘리십시오.
+- 의미 있게 작동하지 않습니다. 사실 조회, 단순 분류, 또는 단편 작문의 경우 단일 답변이 거의 항상 충분하며 훨씬 저렴합니다. 경험칙으로(저희의 휴리스틱이며 논문의 수치가 아닙니다), 자기 일관성은 모델의 단일 패스 정확도가 ~90% 미만인 과제—일반적으로 수학, 논리 퍼즐, 다단계 분석, 복잡한 추론—에서 주로 가치를 더합니다.
+- 자기 일관성에는 어떤 temperature를 사용해야 합니까?
+- temperature를 0.7~1.0으로 설정하십시오. 이 기법은 다양한 추론 경로가 필요합니다—temperature가 0(결정론적)이면 모든 샘플이 동일한 출력을 생성하고 투표는 의미가 없습니다. 더 높은 temperature는 다수결 투표를 의미 있게 만드는 변형을 생성합니다.
+- 자기 일관성의 비용이 얼마나 더 많이 드나요?
+- 하나가 아니라 5~20개의 완전한 응답을 생성하므로 작업당 약 5~20배 더 많은 토큰이 필요합니다. $0.01의 비용이 드는 응답의 경우, 10개 샘플의 자기 일관성은 $0.10이 됩니다. 위험도가 높은 분석에서는 정당화될 수 있지만 일상적인 과제에는 낭비입니다. 의료, 법률, 재무 관련 결정은 자격을 갖춘 전문가가 결과를 검토해야 하며, 이 글은 일반 정보일 뿐 전문적인 조언이 아닙니다.
+- 자기 일관성이 "best-of-N" 샘플링과 같습니까?
+- 유사하지만 동일하지 않습니다. Best-of-N은 N개의 응답을 생성하고 가장 좋은 것을 선택합니다(종종 품질 스코어러에 의해). 자기 일관성은 N개의 추론 경로를 생성하고 가장 일반적인 답변—품질이 아닌 결론에 대한 투표—을 선택합니다. 자기 일관성은 품질 스코어러가 필요 없습니다; 동의를 신호로 사용합니다.
+- 자기 일관성을 chain-of-thought 프롬프팅과 함께 사용할 수 있습니까?
+- 예—이것이 원본 논문에서 사용한 조합입니다. N개의 각 샘플은 chain-of-thought 추론을 사용하여 전체 추론 추적과 최종 답변을 생성합니다. 그런 다음 모든 N개의 추적에서 최종 답변에 투표합니다. 추론 경로는 다를 수 있지만 대부분이 동일한 결론에 도달하면 그 결론이 맞을 가능성은 높아지지만 보장되지는 않습니다.
+- PromptQuorum이 자기 일관성과 어떻게 관련됩니까?
+- PromptQuorum은 하나의 모델 내에서 대신 다른 모델에 걸쳐 동일한 합의 원리를 적용합니다. 동일한 모델에 10번 묻는 대신, 5개의 다른 모델에 각각 한 번씩 묻고 답변을 비교합니다. 동의하는 경우 신뢰도가 높습니다. 동의하지 않는 경우 주장을 확인해야 합니다. 이는 단일 모델 자기 일관성이 감지할 수 없는 모델 특정 편향을 포착합니다.
+- 자기 일관성 프롬프팅은 동일한 질문에 대해 여러 독립적인 답변을 생성하고—각각 자체 추론 경로를 가진—가장 자주 나타나는 답변을 선택하는 기법입니다. 하나의 AI 응답을 신뢰하는 대신, 많은 응답의 합의를 신뢰합니다. Wang et al. (2023)이 도입했으며 산술 및 상식 추론 벤치마크에서 정확도 향상을 보고했습니다.
+- 대부분의 과제에서 5~10개의 샘플로 시작하십시오. 원본 논문은 경로를 추가할수록 성능이 빠르게 포화된다고 언급하며 5개 또는 10개로 시작할 것을 제안합니다. 샘플이 하나 늘 때마다 완전한 응답이 하나 더 필요합니다. 5개로 시작하고, 고위험 결정에만 10~20개로 늘리십시오.
+- 의미 있게 작동하지 않습니다. 사실 조회, 단순 분류, 또는 단편 작문의 경우 단일 답변이 거의 항상 충분하며 훨씬 저렴합니다. 경험칙으로(저희의 휴리스틱이며 논문의 수치가 아닙니다), 자기 일관성은 모델의 단일 패스 정확도가 ~90% 미만인 과제—일반적으로 수학, 논리 퍼즐, 다단계 분석, 복잡한 추론—에서 주로 가치를 더합니다.
+- 자기 일관성에는 어떤 temperature를 사용해야 합니까?
+- temperature를 0.7~1.0으로 설정하십시오. 이 기법은 다양한 추론 경로가 필요합니다—temperature가 0(결정론적)이면 모든 샘플이 동일한 출력을 생성하고 투표는 의미가 없습니다. 더 높은 temperature는 다수결 투표를 의미 있게 만드는 변형을 생성합니다.
+- 자기 일관성의 비용이 얼마나 더 많이 드나요?
+- 하나가 아니라 5~20개의 완전한 응답을 생성하므로 작업당 약 5~20배 더 많은 토큰이 필요합니다. $0.01의 비용이 드는 응답의 경우, 10개 샘플의 자기 일관성은 $0.10이 됩니다. 위험도가 높은 분석에서는 정당화될 수 있지만 일상적인 과제에는 낭비입니다. 의료, 법률, 재무 관련 결정은 자격을 갖춘 전문가가 결과를 검토해야 하며, 이 글은 일반 정보일 뿐 전문적인 조언이 아닙니다.
+- 자기 일관성이 "best-of-N" 샘플링과 같습니까?
+- 유사하지만 동일하지 않습니다. Best-of-N은 N개의 응답을 생성하고 가장 좋은 것을 선택합니다(종종 품질 스코어러에 의해). 자기 일관성은 N개의 추론 경로를 생성하고 가장 일반적인 답변—품질이 아닌 결론에 대한 투표—을 선택합니다. 자기 일관성은 품질 스코어러가 필요 없습니다; 동의를 신호로 사용합니다.
+- 자기 일관성을 chain-of-thought 프롬프팅과 함께 사용할 수 있습니까?
+- 예—이것이 원본 논문에서 사용한 조합입니다. N개의 각 샘플은 chain-of-thought 추론을 사용하여 전체 추론 추적과 최종 답변을 생성합니다. 그런 다음 모든 N개의 추적에서 최종 답변에 투표합니다. 추론 경로는 다를 수 있지만 대부분이 동일한 결론에 도달하면 그 결론이 맞을 가능성은 높아지지만 보장되지는 않습니다.
+- PromptQuorum이 자기 일관성과 어떻게 관련됩니까?
+- PromptQuorum은 하나의 모델 내에서 대신 다른 모델에 걸쳐 동일한 합의 원리를 적용합니다. 동일한 모델에 10번 묻는 대신, 5개의 다른 모델에 각각 한 번씩 묻고 답변을 비교합니다. 동의하는 경우 신뢰도가 높습니다. 동의하지 않는 경우 주장을 확인해야 합니다. 이는 단일 모델 자기 일관성이 감지할 수 없는 모델 특정 편향을 포착합니다.
+- 추론이 있는 1회 실행, 더 긴 출력, 보통 과제
+- 투표가 있는 5~20회 실행, 5~20배 비용, 어려운 추론
+- 3~5개 모델, 3~5× 비용, 모델 편향 포착
+- 5개 샘플 × 3개 모델, 15× 비용, 가장 넓은 실패 유형 포괄
+- **자기 일관성은 세 단계입니다. 여러 답변을 샘플링하고, 각 답변에서 최종 답을 추출한 뒤, 표를 셉니다.** 아래 다섯 개의 답변은 설명을 위한 예시이며 모델을 실측한 결과가 아닙니다.
+- 질문: "한 상자에 펜이 12자루 들어갑니다. 펜 60자루에는 상자가 몇 개 필요합니까? 마지막에 답: N 형식으로 쓰십시오." 다섯 샘플 중 네 개가 5, 한 개가 4라고 답하므로 다수결 결과는 5입니다.
+- 투표는 숫자나 객관식 기호처럼 최종 답을 비교할 수 있을 때만 작동합니다. 요약이나 코드 같은 자유 형식 텍스트의 경우 [Universal Self-Consistency](https://arxiv.org/abs/2311.17311)(Chen 외, 2023)는 모델이 가장 일관된 후보를 고르게 합니다. 원 논문에서 단순 다수결은 정규화된 확률 가중 투표와 비슷한 성능을 보였습니다.
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — 모델이 후보 중에서 선택하게 하여 자유 형식 답변으로 아이디어를 확장한 연구
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — 다른 기법인 self-translate 프롬프팅을 제안한 연구
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — 이 모델이 temperature, top_p, top_k 설정을 거부한다고 명시
+- temperature 0.7인데도 출력이 동일한 이유는 무엇입니까?
+- 흔한 원인은 모델이 강하게 확신하는 쉬운 질문, 제한적인 top-p 또는 top-k 설정, 고정된 시드, 캐시된 응답, 모델에 전달되지 않은 temperature 값입니다. 실제로 전송하는 요청을 확인하십시오. Claude Sonnet 5.5처럼 temperature, top_p, top_k를 거부하는 모델도 있습니다. 이 경우 해당 설정을 빼고 여러 번 샘플링한 뒤 답변이 서로 다른지 확인하십시오.
+- 자기 일관성과 self-translate 프롬프팅은 어떻게 다릅니까?
+- 해결하는 문제가 다릅니다. 자기 일관성은 여러 답변을 샘플링해 다수 답변을 택합니다. Etxaniz 외(2023)가 제안한 self-translate 프롬프팅은 다국어 모델이 영어가 아닌 입력을 먼저 스스로 영어로 번역한 뒤 번역문으로 작업합니다. 두 기법은 함께 쓸 수 있지만 self-translate 자체에는 투표가 없습니다.
+- temperature 0.7인데도 출력이 동일한 이유는 무엇입니까?
+- 흔한 원인은 모델이 강하게 확신하는 쉬운 질문, 제한적인 top-p 또는 top-k 설정, 고정된 시드, 캐시된 응답, 모델에 전달되지 않은 temperature 값입니다. 실제로 전송하는 요청을 확인하십시오. Claude Sonnet 5.5처럼 temperature, top_p, top_k를 거부하는 모델도 있습니다. 이 경우 해당 설정을 빼고 여러 번 샘플링한 뒤 답변이 서로 다른지 확인하십시오.
+- 자기 일관성과 self-translate 프롬프팅은 어떻게 다릅니까?
+- 해결하는 문제가 다릅니다. 자기 일관성은 여러 답변을 샘플링해 다수 답변을 택합니다. Etxaniz 외(2023)가 제안한 self-translate 프롬프팅은 다국어 모델이 영어가 아닌 입력을 먼저 스스로 영어로 번역한 뒤 번역문으로 작업합니다. 두 기법은 함께 쓸 수 있지만 self-translate 자체에는 투표가 없습니다.
+- /images/self-consistency-prompting-overview-hero-en.webp
+- Self-Consistency Prompting: Generate Multiple Answers, Pick the One That\'s Right
+- **Self-consistency prompting samples several independent reasoning paths for the same question and selects the answer that appears most often.** Instead of trusting one answer that may be wrong, you ask several times at a higher temperature and let majority voting decide.
+- **Self-consistency prompting asks the model the same question several times at a temperature above zero, then picks the majority answer. In the original paper, 40 samples raised PaLM-540B on GSM8K from 56.5% to 74.4%. Cost: one full response per sample.**
+- Developers building reliable AI reasoning pipelines, analysts making high-stakes decisions with AI, researchers in prompt engineering
+- Self-Consistency Prompting: How Majority Voting Works
+- Self-consistency prompting samples several reasoning paths and picks the majority answer. In the original paper, GSM8K accuracy rose from 56.5% to 74.4%.
+- One AI answer might be wrong. Sample several reasoning paths and pick the majority answer: the original paper reports PaLM-540B rising from 56.5% to 74.4% on GSM8K.
+- Self-consistency: ask the model the same question several times at a temperature above 0, then pick the majority answer. Paper-reported GSM8K: 56.5% to 74.4%.
+- Self-Consistency Prompting
+- **Technique:** Generate 5-20 independent reasoning paths for the same question, then select the most frequent answer via majority voting.
+- **Paper:** Wang et al. (2023), "Self-Consistency Improves Chain of Thought Reasoning in Language Models," ICLR 2023.
+- **Key result (paper-reported):** PaLM-540B on GSM8K rose from 56.5% (greedy chain-of-thought) to 74.4% (self-consistency, 40 sampled paths), a gain of 17.9 points.
+- **Temperature requirement:** Must be above 0 (at temperature 0 the outputs are nearly identical, which defeats the purpose); the paper sampled at T=0.5-0.7.
+- **Sample count:** The paper suggests starting with 5 or 10 paths, since performance saturates quickly.
+- **Cost:** 5-20× more tokens per task; justified only for high-stakes reasoning where accuracy matters more than cost.
+- Self-Consistency Prompting: Generate Multiple Answers, Pick the One That\'s Right
+- Self-consistency prompting improves AI accuracy on math, logic, and analysis by generating multiple reasoning paths and selecting the majority answer. Technique, examples, and cost-benefit analysis.
+- https://www.promptquorum.com/prompt-engineering/self-consistency-prompting
+- self-consistency prompting
+- https://www.linkedin.com/in/hanskuepper/
+- https://www.promptquorum.com
+- https://www.promptquorum.com
+- **Self-consistency** samples 5-20 answers to the same prompt and picks the majority answer, using agreement between attempts as a reliability signal.
+- The technique was introduced by Wang et al. (2023). The paper reports PaLM-540B on GSM8K rising from 56.5% (greedy chain-of-thought) to 74.4% (self-consistency, 40 sampled paths).
+- Use higher temperature (0.7-1.0) to generate diverse reasoning paths — a temperature near 0 produces nearly identical outputs, defeating the purpose.
+- Best for: math, logic, multi-step analysis, and any task where single runs are observably unstable.
+- Trade-off: 5-20× more tokens consumed per task — use only when accuracy matters more than cost.
+- PromptQuorum extends this concept across models: instead of sampling one model multiple times, dispatch to multiple models and compare consensus.
+- Self-consistency catches sampling instability; multi-model consensus catches model-specific biases. Combining both covers more failure modes.
+- What Self-Consistency Prompting Is
+- Self-consistency prompting runs the same question several times at a non-zero temperature and takes the answer that appears most often, using agreement across independent attempts as a proxy for correctness.
+- Ask the same question five times and go with the answer that keeps coming back. A model can talk itself into a wrong answer once; it is much less likely to make the same wrong turn five times in a row.
+- **Self-consistency prompting means sampling several independent answers to the same prompt and selecting the most consistent conclusion.** Rather than one chain of thought, you get multiple, potentially different chains.
+- The idea is simple: if the model reasons in several different ways and most paths converge on the same answer, that answer is more trustworthy than a single run. If the paths disagree, you know the problem is ambiguous or difficult and needs closer review.
+- Self-consistency was introduced by Wang et al. (ICLR 2023) and reported accuracy gains on arithmetic and commonsense reasoning benchmarks. The technique leverages a fundamental principle from statistics: a consensus of many independent estimates is more reliable than a single estimate.
+- Why Self-Consistency Prompting Matters
+- **Self-consistency prompting matters because language models can be unstable on hard reasoning tasks—small changes in sampling can flip the answer.** By looking at a set of attempts instead of one, you reduce the impact of any single hallucination or mistake.
+- Multi-step analytical questions.
+- Decisions with subtle trade-offs where small reasoning slips change the outcome.
+- Any domain-specific reasoning where single-pass accuracy is below 90% (rule of thumb).
+- You don\'t need to manually compare 10 outputs. Add a final aggregation step: paste all N answers into a new prompt and ask "These are 10 answers to the same question. Which answer appears most frequently? State the consensus answer and your confidence level." The model can do the counting for you; 
+- Wang et al. (2023) compared self-consistency (40 sampled reasoning paths per question, majority vote) with greedy chain-of-thought decoding on arithmetic benchmarks. The table shows the paper-reported PaLM-540B results; we did not reproduce them.
+- Gains are largest where chain-of-thought alone is weakest (GSM8K +17.9, AQuA +12.5 points) and small where it is already strong (AddSub +1.8). The abstract also reports +6.4 on StrategyQA and +3.9 on ARC-challenge. These are 2022-era models and settings, so they do not predict gains on your task or 
+- On GSM8K, PaLM-540B rose from 56.5% (greedy chain-of-thought) to 74.4% (self-consistency) in the paper, with no fine-tuning and no extra training data: only sampling and voting. Figures are paper-reported, not our own measurements.
+- How Self-Consistency Prompting Works in Practice
+- **In practice, self-consistency prompting follows a two-phase pattern: generate diverse answers, then aggregate them.** You keep the task prompt the same but allow randomness so the model explores different reasoning paths.
+- Use a reasoning-style prompt (often with chain-of-thought instructions) and set temperature to 0.7-1.0 so the model produces varied explanations. Temperature controls randomness: near 0 = nearly the same answer every time, higher values = more diverse answers.
+- Run the same prompt multiple times (for example 5–20) and collect all final answers. Each run should be independent — different temperature samples, not cached results.
+- Aggregate: count which answer appears most frequently, or cluster similar answers. Use the majority-vote answer as your final result.
+- Optionally, ask the model to reconcile disagreements: "These are 10 answers to the same question. Which appears most frequently? Any reasons for disagreement?" This adds confidence metadata.
+- A Worked Example: Five Samples, One Vote
+- **Self-consistency takes three steps: sample several answers, extract each final answer, and count the votes.** The five answers below are illustrative and not a measured model run.
+- Question: "A box holds 12 pens. How many boxes do you need for 60 pens? End with Answer: N." Four of the five samples say 5 and one says 4, so the majority vote returns 5.
+- The vote only works when final answers can be compared, such as a number or a multiple-choice letter. For open-ended text such as summaries or code, [Universal Self-Consistency](https://arxiv.org/abs/2311.17311) (Chen et al., 2023) asks a model to pick the most consistent candidate instead. In the o
+- Self-Consistency vs Multi-Model Consensus
+- Self-consistency samples the SAME model multiple times. Multi-model consensus samples DIFFERENT models once each. Both apply the same principle — majority voting over diverse reasoning paths — but they catch different failure modes.
+- PromptQuorum enables multi-model consensus natively — dispatch one prompt to multiple models and compare. For critical decisions, combine both: run self-consistency within your primary model AND check the consensus answer against a second model.
+- Self-consistency (single model)
+- Same prompt, same model, 5-20 runs at T=0.7+
+- Sampling instability, random errors
+- Systematic model bias (same bias in every sample)
+- Same prompt, different models, 1 run each
+- Model-specific biases, architectural blind spots
+- All models may share the same training data gap
+- Combined (broadest coverage)
+- Multiple models × multiple samples each
+- Both random errors AND systematic biases
+- Cost: N models × M samples = N×M API calls
+- When to Use Self-Consistency Prompting
+- **You should use self-consistency prompting when the cost of a wrong answer is high and the task involves non-trivial reasoning.** It trades compute and latency for better robustness.
+- Analytical questions driving business or technical decisions.
+- Complex coding tasks where logical mistakes are expensive.
+- Educational or exam-style reasoning where intermediate steps matter.
+- Any workflow where you have already observed that single runs are unstable.
+- Math problems, logic puzzles, research synthesis, financial analysis.
+- Math, logic, step-by-step
+- Hard reasoning, high stakes
+- Up to +17.9 pts on GSM8K (paper)
+- Catching model-specific biases
+- Broadest failure-mode coverage
+- Self-consistency at temperature 0 is useless — the samples come out nearly identical. Set temperature above 0; the paper sampled at T=0.5-0.7, and 0.7 is a common starting point. Temperature 0 is a frequent implementation mistake.
+- Common Mistakes With Self-Consistency Prompting
+- Here are the pitfalls that undermine self-consistency and how to avoid them:
+- **Using temperature 0 (deterministic mode).** Why it hurts: The samples are nearly identical. Voting on 10 near-copies tells you almost nothing. Fix: Set temperature to 0.7-1.0 to generate diverse reasoning paths.
+- **Using self-consistency for simple factual questions.** Why it hurts: "What is the capital of France?" produces "Paris" every time. You spent 10× the tokens for no accuracy gain. Fix: Reserve self-consistency for tasks where single-run accuracy is observably below 90% (rule of thumb).
+- **Generating too few samples (2-3).** Why it hurts: With 2 samples that disagree, you have no tiebreaker. With 3, a 2-1 split gives weak consensus. Fix: Use at least 5 samples; the paper suggests starting with 5 or 10 paths because most of the gain arrives early.
+- **Voting on the full response text instead of the final answer.** Why it hurts: Two responses may reach the same answer via completely different reasoning paths. Text comparison says they\'re different; answer comparison says they agree. Fix: Extract only the final answer (require "Answer: X" format
+- Self-Consistency Prompting in PromptQuorum
+- **PromptQuorum is a multi-model AI dispatch tool that naturally complements self-consistency prompting by letting you generate and compare multiple answers easily.** You can treat "multiple runs from one model" and "multiple models on one prompt" as two layers of consistency checks.
+- With PromptQuorum, you can:
+- Reuse a reasoning-focused framework (such as TRACE or APE) and run it several times per model to collect diverse chains of thought.
+- Run the same reasoning prompt across several models side by side to see whether they converge on the same answer.
+- Save self-consistency workflows as templates, so your team can repeatedly apply "sample multiple times, then aggregate" without designing the pattern from scratch.
+- How to Use Self-Consistency Prompting
+- **For complex reasoning tasks, generate multiple outputs (5–10) from the same prompt with different random seeds.** Ask the model the same question 5 times. You\'ll get 5 different responses.
+- **Analyze the outputs to find consistent patterns (the \'consensus\').** If 4 of 5 responses agree on an answer, that agreement is your confidence signal. If all 5 disagree, the task is ambiguous or the prompt needs refinement.
+- **Use Self-Consistency to flag possible hallucinations in research and knowledge tasks.** If asking \'What is the capital of France?\' and 3 responses say \'Paris\' while 2 say \'Lyon,\' the majority (Paris) is your candidate answer. If the answers scatter across many different cities, treat the mod
+- **Set Temperature (T) higher (0.7–1.0) to encourage diverse outputs.** At T = 0 you get nearly the same output every time, defeating the purpose. Self-Consistency needs variation to find consensus.
+- **Implement self-consistency in production pipelines where cost allows.** Running 5–10× more generations is expensive, but for high-stakes analysis such as research synthesis, the consensus signal can justify the cost. Medical, legal and financial decisions still need review by a qualified professio
+- [Chain-of-Thought Prompting](/prompt-engineering/chain-of-thought-prompting) — the single-path reasoning technique that self-consistency extends to multiple paths
+- [Tree-of-Thought and ReAct](/prompt-engineering/tree-of-thought-and-react) — branching reasoning approaches related to self-consistency
+- [Prompt Injection and Security](/prompt-engineering/prompt-injection-and-security) — security considerations when implementing multi-sample pipelines
+- [Temperature and Top-P](/prompt-engineering/temperature-and-top-p-control-ai-creativity) — the sampling parameters that make self-consistency work
+- [Prompt Chaining](/prompt-engineering/prompt-chaining) — multi-step workflows where self-consistency can be applied at each step
+- [AI Hallucinations: How to Detect and Stop Them](/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — self-consistency as a hallucination detection method
+- [Wang et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." ICLR 2023. arXiv:2203.11171](https://arxiv.org/abs/2203.11171) — the foundational paper introducing self-consistency with majority voting over reasoning paths
+- [Wei et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — the chain-of-thought paper that self-consistency builds upon
+- [Brown et al. (2020). "Language Models are Few-Shot Learners." NeurIPS 2020. arXiv:2005.14165](https://arxiv.org/abs/2005.14165) — foundational work on in-context learning that enables both CoT and self-consistency
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — extends the idea to free-form answers by letting a model select among candidates
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — introduces self-translate prompting, a different technique
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — states that this model rejects temperature, top_p and top_k settings
+- Frequently Asked Questions
+- What is self-consistency prompting?
+- Self-consistency prompting is a technique where you generate multiple independent answers to the same question — each with its own reasoning path — and then select the answer that appears most frequently. Instead of trusting one AI response, you trust the consensus of many. It was introduced by Wang
+- How many samples do I need for self-consistency?
+- For most tasks, start with 5-10 samples. The original paper notes that performance saturates quickly as paths are added and suggests starting with 5 or 10; every extra sample costs a full extra response. Start with 5; increase to 10-20 only for high-stakes decisions.
+- Does self-consistency work on simple tasks?
+- Not meaningfully. For factual lookups, simple classification, or short-form writing, a single answer is almost always sufficient and much cheaper. As a rule of thumb (our heuristic, not a figure from the paper), self-consistency adds value mainly on tasks where the model\'s single-pass accuracy is b
+- What temperature should I use for self-consistency?
+- Set temperature to 0.7-1.0. The technique requires diverse reasoning paths — if temperature is 0 (near-deterministic), the samples come out nearly identical and voting tells you little. Higher temperature creates the variation that makes majority voting informative.
+- How much more does self-consistency cost?
+- Roughly 5-20× more tokens per task, since you generate 5-20 complete responses instead of one. For a response that costs $0.01, self-consistency at 10 samples costs $0.10. This can be justified for high-stakes analysis but is wasteful for routine tasks. For medical, legal or financial decisions, a q
+- Is self-consistency the same as "best-of-N" sampling?
+- Similar but not identical. Best-of-N generates N responses and selects the best one (often by a quality scorer). Self-consistency generates N reasoning paths and selects the most common ANSWER — the voting is on the conclusion, not on quality. Self-consistency doesn\'t need a quality scorer; it uses
+- Can I use self-consistency with chain-of-thought prompting?
+- Yes — this is the combination used in the original paper. Each of your N samples uses chain-of-thought reasoning, producing a full reasoning trace plus a final answer. You then vote on the final answers across all N traces. The reasoning paths may differ, but if most reach the same conclusion, that 
+- How does PromptQuorum relate to self-consistency?
+- PromptQuorum applies the same consensus principle across different models instead of within one model. Instead of asking the same model 10 times, you ask 5 different models once each and compare their answers. Where they agree, confidence is high. Where they disagree, the claim needs verification. T
+- Why do I get identical outputs at temperature 0.7?
+- Common causes are an easy question on which the model is very confident, a restrictive top-p or top-k setting, a fixed seed, a cached response, or a temperature value that never reaches the model. Check the request you actually send. Some current models, for example Claude Sonnet 5.5, reject tempera
+- How is self-consistency different from self-translate prompting?
+- They solve different problems. Self-consistency samples several answers and takes the majority. Self-translate prompting, introduced by Etxaniz et al. (2023), has a multilingual model first translate a non-English input into English itself and then work on the translation. You can combine them, but 
+- What is self-consistency prompting?
+- Self-consistency prompting is a technique where you generate multiple independent answers to the same question — each with its own reasoning path — and then select the answer that appears most frequently. Instead of trusting one AI response, you trust the consensus of many. It was introduced by Wang
+- How many samples do I need for self-consistency?
+- For most tasks, start with 5-10 samples. The original paper notes that performance saturates quickly as paths are added and suggests starting with 5 or 10; every extra sample costs a full extra response. Start with 5; increase to 10-20 only for high-stakes decisions.
+- Does self-consistency work on simple tasks?
+- Not meaningfully. For factual lookups, simple classification, or short-form writing, a single answer is almost always sufficient and much cheaper. As a rule of thumb (our heuristic, not a figure from the paper), self-consistency adds value mainly on tasks where the model\'s single-pass accuracy is b
+- What temperature should I use for self-consistency?
+- Set temperature to 0.7-1.0. The technique requires diverse reasoning paths — if temperature is 0 (near-deterministic), the samples come out nearly identical and voting tells you little. Higher temperature creates the variation that makes majority voting informative.
+- How much more does self-consistency cost?
+- Roughly 5-20× more tokens per task, since you generate 5-20 complete responses instead of one. For a response that costs $0.01, self-consistency at 10 samples costs $0.10. This can be justified for high-stakes analysis but is wasteful for routine tasks. For medical, legal or financial decisions, a q
+- Is self-consistency the same as "best-of-N" sampling?
+- Similar but not identical. Best-of-N generates N responses and selects the best one (often by a quality scorer). Self-consistency generates N reasoning paths and selects the most common ANSWER — the voting is on the conclusion, not on quality. Self-consistency doesn\'t need a quality scorer; it uses
+- Can I use self-consistency with chain-of-thought prompting?
+- Yes — this is the combination used in the original paper. Each of your N samples uses chain-of-thought reasoning, producing a full reasoning trace plus a final answer. You then vote on the final answers across all N traces. The reasoning paths may differ, but if most reach the same conclusion, that 
+- How does PromptQuorum relate to self-consistency?
+- PromptQuorum applies the same consensus principle across different models instead of within one model. Instead of asking the same model 10 times, you ask 5 different models once each and compare their answers. Where they agree, confidence is high. Where they disagree, the claim needs verification. T
+- Why do I get identical outputs at temperature 0.7?
+- Common causes are an easy question on which the model is very confident, a restrictive top-p or top-k setting, a fixed seed, a cached response, or a temperature value that never reaches the model. Check the request you actually send. Some current models, for example Claude Sonnet 5.5, reject tempera
+- How is self-consistency different from self-translate prompting?
+- They solve different problems. Self-consistency samples several answers and takes the majority. Self-translate prompting, introduced by Etxaniz et al. (2023), has a multilingual model first translate a non-English input into English itself and then work on the translation. You can combine them, but 
+- Self-Consistency Prompting vs Other Techniques
+- One run, 1× cost, simple tasks
+- One run with reasoning, longer output, moderate tasks
+- 5-20 runs with voting, 5-20× cost, hard reasoning
+- 3-5 models, 3-5× cost, catch model biases
+- 5 samples × 3 models, 15× cost, broadest failure-mode coverage
+- /images/self-consistency-prompting-overview-hero-de.webp
+- Self-Consistency Prompting: Mehrfache Antworten generieren, Konsens auswählen
+- **Self-Consistency Prompting zieht mehrere unabhängige Lösungswege für dieselbe Frage und wählt die Antwort, die am häufigsten vorkommt.** Statt einer einzelnen Antwort zu vertrauen, die falsch sein kann, fragen Sie mehrfach bei höherer Temperatur und lassen die Mehrheit entscheiden.
+- **Self-Consistency Prompting stellt dem Modell dieselbe Frage mehrfach bei einer Temperatur über null und wählt die Mehrheitsantwort. Im Originalpaper stieg PaLM-540B auf GSM8K mit 40 Samples von 56,5% auf 74,4%. Kosten: eine vollständige Antwort pro Sample.**
+- Entwickler, die zuverlässige KI-Reasoning-Pipelines erstellen, Analysten, die hochriskante Entscheidungen mit KI treffen, Forscher im Prompt Engineering
+- Self-Consistency Prompting: Mehrere Antworten wählen
+- Self-Consistency Prompting zieht mehrere Lösungswege und wählt die Mehrheitsantwort. Im Originalpaper stieg die GSM8K-Genauigkeit von 56,5% auf 74,4%.
+- Eine KI-Antwort kann falsch sein. Mehrere Lösungswege ziehen und die Mehrheitsantwort wählen: Das Originalpaper berichtet für PaLM-540B auf GSM8K einen Anstieg von 56,5% auf 74,4%.
+- Self-Consistency: Stellen Sie dem Modell dieselbe Frage mehrfach bei Temperatur über 0 und wählen Sie die Mehrheitsantwort. Laut Paper GSM8K: 56,5% auf 74,4%.
+- Self-Consistency Prompting
+- **Technik:** Generieren Sie 5–20 unabhängige Lösungswege für die gleiche Frage, dann wählen Sie die häufigste Antwort durch Mehrheitsvoting.
+- **Paper:** Wang et al. (2023), "Self-Consistency Improves Chain of Thought Reasoning in Language Models," ICLR 2023.
+- **Kernergebnis (laut Paper):** PaLM-540B stieg auf GSM8K von 56,5% (Greedy Chain-of-Thought) auf 74,4% (Self-Consistency, 40 Lösungswege)—ein Plus von 17,9 Punkten.
+- **Temperatur-Anforderung:** Muss über 0 liegen (bei Temperatur 0 sind die Outputs nahezu identisch, was den Zweck aufhebt); das Paper sampelte mit T=0,5–0,7.
+- **Sample-Anzahl:** Das Paper empfiehlt, mit 5 oder 10 Lösungswegen zu beginnen, da die Leistung schnell sättigt.
+- **Kosten:** 5–20× mehr Token pro Aufgabe; gerechtfertigt nur bei hochriskanten Reasoning-Aufgaben, wo Genauigkeit wichtiger ist als Kosten.
+- Self-Consistency Prompting: Mehrfache Antworten generieren, Konsens auswählen
+- Self-Consistency Prompting verbessert die KI-Genauigkeit bei Mathematik, Logik und Analyse durch Generierung mehrerer Lösungswege und Auswahl der Mehrheitsantwort.
+- https://www.promptquorum.com/de/prompt-engineering/self-consistency-prompting
+- Self-Consistency Prompting
+- https://www.linkedin.com/in/hanskuepper/
+- https://www.promptquorum.com
+- https://www.promptquorum.com
+- **Self-Consistency** zieht 5–20 Antworten auf dieselbe Aufforderung und wählt die Mehrheitsantwort. Die Übereinstimmung der Versuche dient als Zuverlässigkeitssignal.
+- Die Technik wurde von Wang et al. (2023) eingeführt. Das Paper berichtet, dass PaLM-540B auf GSM8K von 56,5% (Greedy Chain-of-Thought) auf 74,4% (Self-Consistency, 40 Lösungswege) stieg.
+- Verwenden Sie höhere Temperatur (0,7–1,0) um unterschiedliche Lösungswege zu generieren — eine Temperatur nahe 0 erzeugt nahezu identische Outputs, was den Zweck aufhebt.
+- Am besten geeignet für: Mathematik, Logik, mehrstufige Analyse und Aufgaben, bei denen einzelne Durchläufe beobachtbar instabil sind.
+- Trade-off: 5–20× mehr verbrauchte Token pro Aufgabe — verwenden Sie nur, wenn Genauigkeit wichtiger als Kosten ist.
+- PromptQuorum erweitert dieses Konzept auf mehrere Modelle: anstatt ein Modell mehrmals zu samplen, versenden Sie an mehrere Modelle und vergleichen den Konsens.
+- Self-Consistency erfasst Sampling-Instabilität; Multi-Modell-Konsens erfasst modellspezifische Verzerrungen. Beide zusammen decken mehr Fehlerarten ab.
+- Was ist Self-Consistency Prompting?
+- Self-Consistency Prompting stellt dieselbe Frage mehrfach bei einer Temperatur über null und nimmt die am häufigsten auftretende Antwort, wobei Übereinstimmung über unabhängige Versuche als Indikator für Korrektheit dient.
+- Stellen Sie dieselbe Frage fünfmal und nehmen Sie die Antwort, die immer wiederkommt. Ein Modell kann sich einmal in eine falsche Antwort hineinreden — dass es fünfmal hintereinander denselben Fehlschluss zieht, ist deutlich unwahrscheinlicher.
+- **Self-Consistency Prompting bedeutet, mehrere unabhängige Antworten auf die gleiche Aufforderung zu samplen und die konsistenteste Schlussfolgerung auszuwählen.** Anstelle einer Gedankenkette erhalten Sie mehrere, möglicherweise unterschiedliche Ketten.
+- Die Idee ist einfach: Wenn das Modell auf mehrere verschiedene Arten begründet und die meisten Pfade auf die gleiche Antwort hinweisen, ist diese Antwort zuverlässiger als ein einzelner Durchlauf. Wenn sich die Pfade unterscheiden, wissen Sie, dass das Problem mehrdeutig oder schwierig ist und eine 
+- Self-Consistency wurde von Wang et al. (ICLR 2023) eingeführt und erzielte laut Paper Genauigkeitsgewinne bei arithmetischen und Commonsense-Reasoning-Benchmarks. Die Technik nutzt ein Prinzip der Statistik: Der Konsens vieler unabhängiger Schätzungen ist zuverlässiger als eine Einzelschätzung.
+- Warum Self-Consistency Prompting wichtig ist
+- **Self-Consistency Prompting ist wichtig, weil Sprachmodelle bei schwierigen Reasoning-Aufgaben instabil sein können—kleine Änderungen beim Sampling können die Antwort umkehren.** Indem Sie mehrere Versuche statt eines betrachten, reduzieren Sie die Auswirkung jeder einzelnen Halluzination oder jede
+- Mathematik- und Logik-Rätsel.
+- Mehrstufige analytische Fragen.
+- Entscheidungen mit subtilen Trade-offs, bei denen kleine Reasoning-Fehler das Ergebnis ändern.
+- Jede domänenspezifische Reasoning-Aufgabe, bei der die Genauigkeit eines Einzeldurchlaufs unter 90% liegt (Faustregel).
+- Sie müssen 10 Outputs nicht manuell vergleichen. Fügen Sie einen finalen Aggregationsschritt hinzu: Fügen Sie alle N Antworten in einen neuen Prompt ein und fragen Sie: "Dies sind 10 Antworten auf die gleiche Frage. Welche Antwort kommt am häufigsten vor? Geben Sie die Konsensantwort und Ihr Vertrau
+- Wang et al. (2023) verglichen Self-Consistency (40 gesampelte Lösungswege pro Frage, Mehrheitsvoting) mit Greedy-Chain-of-Thought-Decoding auf arithmetischen Benchmarks. Die Tabelle zeigt die im Paper berichteten Ergebnisse für PaLM-540B; wir haben sie nicht nachgemessen.
+- Die Gewinne sind dort am größten, wo Chain-of-Thought allein am schwächsten ist (GSM8K +17,9, AQuA +12,5 Punkte), und klein, wo es schon stark ist (AddSub +1,8). Das Abstract nennt zudem +6,4 bei StrategyQA und +3,9 bei ARC-challenge. Es sind Modelle und Einstellungen von 2022; sie sagen keinen Gewi
+- Auf GSM8K stieg PaLM-540B laut Paper von 56,5% (Greedy Chain-of-Thought) auf 74,4% (Self-Consistency)—ohne Fine-Tuning und ohne zusätzliche Trainingsdaten, nur durch Sampling und Voting. Die Zahlen stammen aus dem Paper, nicht aus eigenen Messungen.
+- Wie Self-Consistency Prompting in der Praxis funktioniert
+- **In der Praxis folgt Self-Consistency Prompting einem zweiphasigen Muster: Generieren Sie unterschiedliche Antworten, dann aggregieren Sie sie.** Sie behalten die Task-Aufforderung gleich, ermöglichen aber Zufall, sodass das Modell verschiedene Lösungswege erkundet.
+- Verwenden Sie einen Reasoning-orientierten Prompt (oft mit Chain-of-Thought-Anweisungen) und setzen Sie die Temperatur auf 0,7–1,0, sodass das Modell unterschiedliche Erklärungen produziert. Temperatur steuert Zufall: nahe 0 = fast jedes Mal dasselbe Ergebnis, höhere Werte = vielfältigere Antworten.
+- Führen Sie die gleiche Aufforderung mehrmals aus (zum Beispiel 5–20 Mal) und sammeln Sie alle finalen Antworten. Jeder Durchlauf sollte unabhängig sein — unterschiedliche Temperatur-Samples, nicht gecachte Ergebnisse.
+- Aggregieren Sie: Zählen Sie, welche Antwort am häufigsten vorkommt, oder clustern Sie ähnliche Antworten. Verwenden Sie die Mehrheitsantwort als Ihr finales Ergebnis.
+- Optional: Bitten Sie das Modell, Meinungsverschiedenheiten abzustimmen: "Dies sind 10 Antworten auf die gleiche Frage. Welche kommt am häufigsten vor? Gibt es Gründe für Meinungsverschiedenheiten?" Dies fügt Vertrauens-Metadaten hinzu.
+- Rechenbeispiel: Fünf Samples, eine Abstimmung
+- **Self-Consistency besteht aus drei Schritten: mehrere Antworten ziehen, aus jeder die Endantwort extrahieren und die Stimmen zählen.** Die fünf Antworten unten dienen der Veranschaulichung und sind kein gemessener Modelllauf.
+- Frage: „In eine Schachtel passen 12 Stifte. Wie viele Schachteln braucht man für 60 Stifte? Schließe mit Antwort: N.“ Vier von fünf Samples sagen 5, eines sagt 4, die Mehrheitsabstimmung liefert also 5.
+- Die Abstimmung funktioniert nur, wenn sich Endantworten vergleichen lassen, etwa eine Zahl oder ein Buchstabe bei Multiple Choice. Für freie Texte wie Zusammenfassungen oder Code lässt [Universal Self-Consistency](https://arxiv.org/abs/2311.17311) (Chen et al., 2023) stattdessen ein Modell den konsi
+- Self-Consistency vs Multi-Modell-Konsens
+- Self-Consistency samplet das GLEICHE Modell mehrmals. Multi-Modell-Konsens samplet VERSCHIEDENE Modelle jeweils einmal. Beide wenden das gleiche Prinzip an — Mehrheitsvoting über unterschiedliche Lösungswege — erfassen aber verschiedene Fehlermuster.
+- PromptQuorum ermöglicht Multi-Modell-Konsens nativ — versenden Sie einen Prompt an mehrere Modelle und vergleichen Sie. Für kritische Entscheidungen kombinieren Sie beide: Führen Sie Self-Consistency in Ihrem Hauptmodell durch UND überprüfen Sie die Konsensantwort gegen ein zweites Modell.
+- Self-Consistency (Einzelmodell)
+- Gleicher Prompt, gleiches Modell, 5–20 Durchläufe bei T=0,7+
+- Sampling-Instabilität, zufällige Fehler
+- Systematische Modellverzerrung (gleiche Verzerrung in jedem Sample)
+- Gleicher Prompt, verschiedene Modelle, 1 Durchlauf je Modell
+- Modellspezifische Verzerrungen, architektur-spezifische Schwachstellen
+- Alle Modelle können die gleiche Trainingsdaten-Lücke teilen
+- Kombiniert (breiteste Abdeckung)
+- Mehrere Modelle × mehrere Samples je Modell
+- Sowohl zufällige Fehler ALS AUCH systematische Verzerrungen
+- Kosten: N Modelle × M Samples = N×M API-Aufrufe
+- Wann Sie Self-Consistency Prompting verwenden sollten
+- **Sie sollten Self-Consistency Prompting verwenden, wenn die Kosten einer falschen Antwort hoch sind und die Aufgabe nicht-triviales Reasoning erfordert.** Es tauscht Rechenzeit und Latenz gegen bessere Robustheit.
+- Analytische Fragen, die geschäftliche oder technische Entscheidungen treiben.
+- Komplexe Programmieraufgaben, bei denen logische Fehler teuer sind.
+- Bildungs- oder Prüfungs-ähnliche Reasoning-Aufgaben, bei denen Zwischenschritte wichtig sind.
+- Beliebiger Workflow, bei dem Sie bereits beobachtet haben, dass Einzeldurchläufe instabil sind.
+- Mathematik-Probleme, Logik-Rätsel, Forschungssynthese, Finanzanalyse.
+- Einfache Aufgaben, geringe Priorität
+- 1 Aufruf, längere Ausgabe
+- Mathematik, Logik, Schritt-für-Schritt
+- Schwieriges Reasoning, hohe Priorität
+- Bis +17,9 Pkt. auf GSM8K (Paper)
+- Erfassen modellspezifischer Verzerrungen
+- Breiteste Abdeckung von Fehlerarten
+- Self-Consistency bei Temperatur 0 ist sinnlos — die Samples fallen nahezu identisch aus. Setzen Sie die Temperatur über 0; die Studie hat mit T=0,5-0,7 gesampelt, und 0,7 ist ein üblicher Startwert. Temperatur 0 ist ein häufiger Implementierungsfehler.
+- Häufige Fehler bei Self-Consistency Prompting
+- Hier sind die Fallstricke, die Self-Consistency untergraben, und wie Sie sie vermeiden:
+- **Verwendung von Temperatur 0 (deterministischer Modus).** Warum es schadet: Die Samples sind nahezu identisch. Ein Voting über 10 fast gleiche Antworten sagt Ihnen kaum etwas. Lösung: Setzen Sie Temperatur auf 0,7–1,0, um unterschiedliche Lösungswege zu generieren.
+- **Verwendung von Self-Consistency für einfache Faktenfragen.** Warum es schadet: "Was ist die Hauptstadt von Frankreich?" erzeugt jedes Mal "Paris". Sie haben 10× die Token für keinen Genauigkeitsgewinn ausgegeben. Lösung: Behalten Sie Self-Consistency für Aufgaben vor, bei denen die Einzeldurchlauf
+- **Generieren von zu wenigen Samples (2–3).** Warum es schadet: Bei 2 Samples, die sich widersprechen, haben Sie keinen Tiebreaker. Bei 3 gibt eine 2-zu-1-Aufteilung schwachen Konsens. Lösung: Verwenden Sie mindestens 5 Samples; das Paper empfiehlt, mit 5 oder 10 Lösungswegen zu beginnen, weil der Gr
+- **Voting über den gesamten Response-Text statt der finalen Antwort.** Warum es schadet: Zwei Responses können die gleiche Antwort über völlig unterschiedliche Lösungswege erreichen. Text-Vergleich sagt, sie sind unterschiedlich; Antwort-Vergleich sagt, sie stimmen überein. Lösung: Extrahieren Sie nu
+- Self-Consistency Prompting in PromptQuorum
+- **PromptQuorum ist ein Multi-Modell-KI-Dispatch-Tool, das Self-Consistency Prompting natürlich ergänzt, indem es mehrere Antworten leicht generieren und vergleichen lässt.** Sie können "mehrere Durchläufe von einem Modell" und "mehrere Modelle in einem Prompt" als zwei Ebenen von Konsistenz-Prüfunge
+- Mit PromptQuorum können Sie:
+- Ein Reasoning-fokussiertes Framework (wie TRACE oder APE) wiederverwenden und mehrmals pro Modell ausführen, um unterschiedliche Gedankenketten zu sammeln.
+- Den gleichen Reasoning-Prompt über mehrere Modelle parallel ausführen, um zu sehen, ob sie auf die gleiche Antwort hinweisen.
+- Self-Consistency-Workflows als Templates speichern, sodass Ihr Team "mehrmals samplen, dann aggregieren" wiederholt anwenden kann, ohne das Muster von Grund auf zu entwerfen.
+- Wie Sie Self-Consistency Prompting verwenden
+- **Für komplexe Reasoning-Aufgaben mehrere Outputs (5–10) vom gleichen Prompt mit unterschiedlichen Zufallssamen generieren.** Stellen Sie dem Modell die gleiche Frage 5 Mal. Sie werden 5 unterschiedliche Antworten erhalten.
+- **Analysieren Sie die Outputs, um konsistente Muster zu finden (den "Konsens").** Wenn 4 von 5 Responses sich auf eine Antwort einigen, ist dieser Konsens Ihr Vertrauenssignal. Wenn alle 5 sich widersprechen, ist die Aufgabe mehrdeutig oder der Prompt muss verfeinert werden.
+- **Verwenden Sie Self-Consistency, um mögliche Halluzinationen in Recherche- und Wissensaufgaben zu erkennen.** Wenn Sie "Was ist die Hauptstadt von Frankreich?" fragen und 3 Responses "Paris" sagen, während 2 "Lyon" sagen, ist die Mehrheit (Paris) Ihre Kandidatenantwort. Streuen die Antworten über v
+- **Setzen Sie Temperatur (T) höher (0,7–1,0), um unterschiedliche Outputs zu fördern.** Bei T = 0 erhalten Sie fast jedes Mal dieselbe Ausgabe, was den Zweck aufhebt. Self-Consistency benötigt Vielfalt, um Konsens zu finden.
+- **Implementieren Sie Self-Consistency in Production-Pipelines, wo die Kosten es erlauben.** 5–10× mehr Generierungen auszuführen ist teuer, aber für hochriskante Analysen wie Forschungssynthese kann das Konsens-Signal die Kosten rechtfertigen. Medizinische, rechtliche und finanzielle Entscheidungen 
+- Weiterführende Ressourcen
+- [Chain-of-Thought Prompting](/de/prompt-engineering/chain-of-thought-prompting) — die Einzelpfad-Reasoning-Technik, die Self-Consistency auf mehrere Pfade erweitert
+- [Tree-of-Thought und ReAct](/de/prompt-engineering/tree-of-thought-and-react) — Branching-Reasoning-Ansätze, die mit Self-Consistency verwandt sind
+- [Prompt Injection und Sicherheit](/de/prompt-engineering/prompt-injection-and-security) — Sicherheitsaspekte beim Implementieren von Multi-Sample-Pipelines
+- [Temperatur und Top-P](/de/prompt-engineering/temperature-and-top-p-control-ai-creativity) — die Sampling-Parameter, die Self-Consistency zum Funktionieren bringen
+- [Prompt Chaining](/de/prompt-engineering/prompt-chaining) — mehrstufige Workflows, bei denen Self-Consistency in jedem Schritt angewendet werden kann
+- [KI-Halluzinationen: Wie man sie erkennt und stoppt](/de/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — Self-Consistency als Halluzinations-Erkennungsmethode
+- [Wang et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." ICLR 2023. arXiv:2203.11171](https://arxiv.org/abs/2203.11171) — das grundlegende Paper, das Self-Consistency mit Mehrheitsvoting über Lösungswege einführt
+- [Wei et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — das Chain-of-Thought-Paper, auf dem Self-Consistency aufbaut
+- [Brown et al. (2020). "Language Models are Few-Shot Learners." NeurIPS 2020. arXiv:2005.14165](https://arxiv.org/abs/2005.14165) — grundlegende Arbeiten zu In-Context-Learning, das sowohl CoT als auch Self-Consistency ermöglicht
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — überträgt die Idee auf freie Antworten, indem ein Modell unter den Kandidaten auswählt
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — führt Self-Translate Prompting ein, eine andere Technik
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — nennt, dass dieses Modell Einstellungen für temperature, top_p und top_k ablehnt
+- Was ist Self-Consistency Prompting?
+- Self-Consistency Prompting ist eine Technik, bei der Sie mehrere unabhängige Antworten auf dieselbe Frage erzeugen — jeweils mit eigenem Lösungsweg — und die am häufigsten vorkommende Antwort auswählen. Statt einer einzelnen KI-Antwort vertrauen Sie dem Konsens vieler. Eingeführt wurde sie von Wang 
+- Wie viele Samples benötige ich für Self-Consistency?
+- Beginnen Sie bei den meisten Aufgaben mit 5–10 Samples. Das Originalpaper stellt fest, dass die Leistung mit zusätzlichen Lösungswegen schnell sättigt, und empfiehlt, mit 5 oder 10 zu beginnen; jedes zusätzliche Sample kostet eine vollständige weitere Antwort. Starten Sie mit 5 und erhöhen Sie nur b
+- Funktioniert Self-Consistency bei einfachen Aufgaben?
+- Nicht sinnvoll. Für Faktenabruf, einfache Klassifikation oder Short-Form-Schreiben ist eine einzelne Antwort fast immer ausreichend und viel billiger. Als Faustregel (unsere Heuristik, kein Wert aus dem Paper) bietet Self-Consistency Mehrwert vor allem bei Aufgaben, bei denen die Genauigkeit des Mod
+- Welche Temperatur sollte ich für Self-Consistency verwenden?
+- Setzen Sie die Temperatur auf 0,7–1,0. Die Technik erfordert unterschiedliche Lösungswege — wenn die Temperatur 0 ist (nahezu deterministisch), fallen die Samples fast identisch aus und die Abstimmung sagt wenig aus. Höhere Temperatur erzeugt die Variation, die Mehrheitsvoting informativ macht.
+- Wie viel mehr kostet Self-Consistency?
+- Etwa 5–20× mehr Token pro Aufgabe, da Sie 5–20 vollständige Antworten statt einer generieren. Für eine Antwort, die 0,01$ kostet, kostet Self-Consistency mit 10 Samples 0,10$. Das kann bei hochriskanten Analysen gerechtfertigt sein, ist aber bei Routineaufgaben Verschwendung. Bei medizinischen, rech
+- Ist Self-Consistency das gleiche wie "Best-of-N" Sampling?
+- Ähnlich, aber nicht identisch. Best-of-N generiert N Antworten und wählt die beste aus (oft durch einen Qualitäts-Scorer). Self-Consistency generiert N Lösungswege und wählt die häufigste ANTWORT — die Abstimmung erfolgt über die Schlussfolgerung, nicht über die Qualität. Self-Consistency benötigt k
+- Kann ich Self-Consistency mit Chain-of-Thought Prompting kombinieren?
+- Ja — dies ist die Kombination aus dem Originalpaper. Jeder Ihrer N Samples verwendet Chain-of-Thought Reasoning und erzeugt eine vollständige Reasoning-Spur plus eine endgültige Antwort. Sie stimmen dann über die endgültigen Antworten über alle N Spuren ab. Die Lösungswege können unterschiedlich sei
+- Wie verhält sich PromptQuorum zu Self-Consistency?
+- PromptQuorum wendet das gleiche Konsensprinzip über verschiedene Modelle hinweg statt innerhalb eines Modells an. Anstatt das gleiche Modell 10 Mal zu fragen, stellen Sie 5 verschiedene Modelle einmal jedes und vergleichen ihre Antworten. Wo sie sich einigen, ist das Vertrauen hoch. Wo sie sich unei
+- Muss ich bei Self-Consistency etwas zur DSGVO beachten?
+- Ja, Ihre DSGVO-Pflichten bleiben bestehen: Self-Consistency ist eine reine Prompting-Technik und ändert weder Ihre Rechtsgrundlage noch Ihre sonstigen Pflichten. Jeder zusätzliche Durchlauf sendet die Eingabedaten erneut an das Modell, die verarbeitete Datenmenge wächst also mit der Zahl der Samples
+- Ist Self-Consistency Prompting für Mittelstand-Unternehmen geeignet?
+- Ja, wenn die Aufgabe es rechtfertigt. Mittelständische Unternehmen können Self-Consistency einsetzen, um KI-gestützte Analysen, Prognosen und Recherche-Synthesen robuster zu machen; die Kosten wachsen linear mit der Zahl der Samples. Mit lokalen Modellen auf eigenen Servern lassen sich Datenschutzan
+- Warum erhalte ich bei Temperatur 0,7 identische Outputs?
+- Häufige Ursachen sind eine leichte Frage, bei der das Modell sehr sicher ist, eine enge top-p- oder top-k-Einstellung, ein fester Seed, eine gecachte Antwort oder ein Temperaturwert, der das Modell gar nicht erreicht. Prüfen Sie die tatsächlich gesendete Anfrage. Einige aktuelle Modelle, zum Beispie
+- Wie unterscheidet sich Self-Consistency von Self-Translate Prompting?
+- Beide lösen unterschiedliche Probleme. Self-Consistency zieht mehrere Antworten und nimmt die Mehrheit. Beim Self-Translate Prompting, eingeführt von Etxaniz et al. (2023), übersetzt ein mehrsprachiges Modell eine nicht-englische Eingabe zuerst selbst ins Englische und bearbeitet dann die Übersetzun
+- Was ist Self-Consistency Prompting?
+- Self-Consistency Prompting ist eine Technik, bei der Sie mehrere unabhängige Antworten auf dieselbe Frage erzeugen — jeweils mit eigenem Lösungsweg — und die am häufigsten vorkommende Antwort auswählen. Statt einer einzelnen KI-Antwort vertrauen Sie dem Konsens vieler. Eingeführt wurde sie von Wang 
+- Wie viele Samples benötige ich für Self-Consistency?
+- Beginnen Sie bei den meisten Aufgaben mit 5–10 Samples. Das Originalpaper stellt fest, dass die Leistung mit zusätzlichen Lösungswegen schnell sättigt, und empfiehlt, mit 5 oder 10 zu beginnen; jedes zusätzliche Sample kostet eine vollständige weitere Antwort. Starten Sie mit 5 und erhöhen Sie nur b
+- Funktioniert Self-Consistency bei einfachen Aufgaben?
+- Nicht sinnvoll. Für Faktenabruf, einfache Klassifikation oder Short-Form-Schreiben ist eine einzelne Antwort fast immer ausreichend und viel billiger. Als Faustregel (unsere Heuristik, kein Wert aus dem Paper) bietet Self-Consistency Mehrwert vor allem bei Aufgaben, bei denen die Genauigkeit des Mod
+- Welche Temperatur sollte ich für Self-Consistency verwenden?
+- Setzen Sie die Temperatur auf 0,7–1,0. Die Technik erfordert unterschiedliche Lösungswege — wenn die Temperatur 0 ist (nahezu deterministisch), fallen die Samples fast identisch aus und die Abstimmung sagt wenig aus. Höhere Temperatur erzeugt die Variation, die Mehrheitsvoting informativ macht.
+- Wie viel mehr kostet Self-Consistency?
+- Etwa 5–20× mehr Token pro Aufgabe, da Sie 5–20 vollständige Antworten statt einer generieren. Für eine Antwort, die 0,01$ kostet, kostet Self-Consistency mit 10 Samples 0,10$. Das kann bei hochriskanten Analysen gerechtfertigt sein, ist aber bei Routineaufgaben Verschwendung. Bei medizinischen, rech
+- Ist Self-Consistency das gleiche wie "Best-of-N" Sampling?
+- Ähnlich, aber nicht identisch. Best-of-N generiert N Antworten und wählt die beste aus (oft durch einen Qualitäts-Scorer). Self-Consistency generiert N Lösungswege und wählt die häufigste ANTWORT — die Abstimmung erfolgt über die Schlussfolgerung, nicht über die Qualität. Self-Consistency benötigt k
+- Kann ich Self-Consistency mit Chain-of-Thought Prompting kombinieren?
+- Ja — dies ist die Kombination aus dem Originalpaper. Jeder Ihrer N Samples verwendet Chain-of-Thought Reasoning und erzeugt eine vollständige Reasoning-Spur plus eine endgültige Antwort. Sie stimmen dann über die endgültigen Antworten über alle N Spuren ab. Die Lösungswege können unterschiedlich sei
+- Wie verhält sich PromptQuorum zu Self-Consistency?
+- PromptQuorum wendet das gleiche Konsensprinzip über verschiedene Modelle hinweg statt innerhalb eines Modells an. Anstatt das gleiche Modell 10 Mal zu fragen, stellen Sie 5 verschiedene Modelle einmal jedes und vergleichen ihre Antworten. Wo sie sich einigen, ist das Vertrauen hoch. Wo sie sich unei
+- Muss ich bei Self-Consistency etwas zur DSGVO beachten?
+- Ja, Ihre DSGVO-Pflichten bleiben bestehen: Self-Consistency ist eine reine Prompting-Technik und ändert weder Ihre Rechtsgrundlage noch Ihre sonstigen Pflichten. Jeder zusätzliche Durchlauf sendet die Eingabedaten erneut an das Modell, die verarbeitete Datenmenge wächst also mit der Zahl der Samples
+- Ist Self-Consistency Prompting für Mittelstand-Unternehmen geeignet?
+- Ja, wenn die Aufgabe es rechtfertigt. Mittelständische Unternehmen können Self-Consistency einsetzen, um KI-gestützte Analysen, Prognosen und Recherche-Synthesen robuster zu machen; die Kosten wachsen linear mit der Zahl der Samples. Mit lokalen Modellen auf eigenen Servern lassen sich Datenschutzan
+- Warum erhalte ich bei Temperatur 0,7 identische Outputs?
+- Häufige Ursachen sind eine leichte Frage, bei der das Modell sehr sicher ist, eine enge top-p- oder top-k-Einstellung, ein fester Seed, eine gecachte Antwort oder ein Temperaturwert, der das Modell gar nicht erreicht. Prüfen Sie die tatsächlich gesendete Anfrage. Einige aktuelle Modelle, zum Beispie
+- Wie unterscheidet sich Self-Consistency von Self-Translate Prompting?
+- Beide lösen unterschiedliche Probleme. Self-Consistency zieht mehrere Antworten und nimmt die Mehrheit. Beim Self-Translate Prompting, eingeführt von Etxaniz et al. (2023), übersetzt ein mehrsprachiges Modell eine nicht-englische Eingabe zuerst selbst ins Englische und bearbeitet dann die Übersetzun
+- Self-Consistency Prompting vs Andere Techniken
+- Ein Durchlauf, 1× Kosten, einfache Aufgaben
+- Ein Durchlauf mit Reasoning, längere Ausgabe, mittlere Aufgaben
+- 5–20 Durchläufe mit Voting, 5–20× Kosten, schwieriges Reasoning
+- 3–5 Modelle, 3–5× Kosten, erfassen modellspezifische Verzerrungen
+- 5 Samples × 3 Modelle, 15× Kosten, breiteste Fehlerarten-Abdeckung
+- /images/self-consistency-prompting-overview-hero-es.webp
+- Self-Consistency Prompting: genera múltiples respuestas y elige la correcta
+- **El self-consistency prompting muestrea varios caminos de razonamiento independientes para la misma pregunta y selecciona la respuesta que aparece con más frecuencia.** En lugar de confiar en una sola respuesta que puede ser incorrecta, preguntas varias veces con una temperatura más alta y dejas qu
+- **El self-consistency prompting hace al modelo la misma pregunta varias veces con una temperatura superior a cero y elige la respuesta mayoritaria. En el artículo original, 40 muestras llevaron a PaLM-540B en GSM8K del 56.5% al 74.4%. Costo: una respuesta completa por muestra.**
+- Desarrolladores que crean pipelines de razonamiento de IA fiables, analistas que toman decisiones críticas con IA, investigadores en prompt engineering
+- Self-Consistency Prompting: varias respuestas, la mejor
+- El self-consistency prompting muestrea caminos de razonamiento y elige la respuesta mayoritaria. En el artículo original, GSM8K sube del 56.5% al 74.4%.
+- Una respuesta de IA puede ser incorrecta. Muestrea varios caminos de razonamiento y elige la mayoritaria: el artículo original informa que PaLM-540B pasó del 56.5% al 74.4% en GSM8K.
+- Self-consistency: haz al modelo la misma pregunta varias veces con temperatura superior a 0 y elige la respuesta mayoritaria. GSM8K según el artículo: 56.5% a 74.4%.
+- Self-Consistency Prompting
+- **Técnica:** Genera 5–20 caminos de razonamiento independientes para la misma pregunta y selecciona la respuesta más frecuente mediante votación mayoritaria.
+- **Artículo:** Wang et al. (2023), "Self-Consistency Improves Chain of Thought Reasoning in Language Models," ICLR 2023.
+- **Resultado clave (según el artículo):** PaLM-540B en GSM8K pasó del 56.5% (chain-of-thought voraz) al 74.4% (self-consistency, 40 caminos muestreados), una mejora de 17.9 puntos.
+- **Requisito de temperatura:** debe ser mayor que 0 (con temperatura 0 las salidas son casi idénticas y se anula el propósito); el artículo muestreó con T=0.5–0.7.
+- **Número de muestras:** el artículo sugiere empezar con 5 o 10 caminos, porque el rendimiento se satura rápido.
+- **Costo:** 5–20× más tokens por tarea; justificado solo para razonamiento de alto riesgo donde la precisión importa más que el costo.
+- Self-Consistency Prompting: genera múltiples respuestas y elige la correcta
+- El self-consistency prompting mejora la precisión de la IA en matemáticas, lógica y análisis generando múltiples caminos de razonamiento y seleccionando la respuesta mayoritaria. Técnica, ejemplos y análisis costo-beneficio.
+- https://www.promptquorum.com/es/prompt-engineering/self-consistency-prompting
+- self-consistency prompting
+- https://www.linkedin.com/in/hanskuepper/
+- https://www.promptquorum.com
+- Modelos de lenguaje grande
+- https://www.promptquorum.com
+- **El self-consistency** muestrea 5–20 respuestas al mismo prompt y elige la respuesta mayoritaria, usando la coincidencia entre intentos como señal de fiabilidad.
+- La técnica fue introducida por Wang et al. (2023). El artículo informa que PaLM-540B en GSM8K pasó del 56.5% (chain-of-thought voraz) al 74.4% (self-consistency, 40 caminos muestreados).
+- Usa temperatura más alta (0.7–1.0) para generar caminos de razonamiento diversos — una temperatura cercana a 0 produce salidas casi idénticas, anulando el propósito.
+- Ideal para: matemáticas, lógica, análisis de múltiples pasos y cualquier tarea donde las ejecuciones únicas sean observablemente inestables.
+- Trade-off: 5–20× más tokens consumidos por tarea — úsalo solo cuando la precisión importe más que el costo.
+- PromptQuorum extiende este concepto entre modelos: en lugar de muestrear un modelo múltiples veces, se despacha a múltiples modelos y se compara el consenso.
+- El self-consistency detecta inestabilidad de muestreo; el consenso multi-modelo detecta sesgos específicos del modelo. Combinar ambos cubre más modos de fallo.
+- Qué es el self-consistency prompting
+- El self-consistency prompting lanza la misma pregunta varias veces con temperatura distinta de cero y se queda con la respuesta más frecuente, usando la coincidencia entre intentos independientes como indicio de acierto.
+- Haz la misma pregunta cinco veces y quédate con la respuesta que se repite. Un modelo puede convencerse a sí mismo de una respuesta equivocada una vez; es mucho menos probable que cometa el mismo error cinco veces seguidas.
+- **El self-consistency prompting significa muestrear varias respuestas independientes al mismo prompt y seleccionar la conclusión más consistente.** En lugar de un solo chain of thought, obtienes múltiples, potencialmente diferentes cadenas.
+- La idea es simple: si el modelo razona de varias maneras diferentes y la mayoría de los caminos convergen en la misma respuesta, esa respuesta es más confiable que una sola ejecución. Si los caminos difieren, sabes que el problema es ambiguo o difícil y necesita revisión más cercana.
+- El self-consistency fue introducido por Wang et al. (ICLR 2023) y obtuvo mejoras de precisión en benchmarks de razonamiento aritmético y de sentido común. La técnica aprovecha un principio básico de la estadística: el consenso de muchas estimaciones independientes es más fiable que una sola.
+- Por qué importa el self-consistency prompting
+- **El self-consistency prompting importa porque los modelos de lenguaje pueden ser inestables en tareas de razonamiento difíciles — pequeños cambios en el muestreo pueden cambiar la respuesta.** Al mirar un conjunto de intentos en lugar de uno, reduces el impacto de cualquier alucinación o error únic
+- Puzzles de matemáticas y lógica.
+- Preguntas analíticas de múltiples pasos.
+- Decisiones con sutiles compromisos donde pequeños deslices de razonamiento cambian el resultado.
+- Cualquier razonamiento específico de dominio donde la precisión de pasada única esté por debajo del 90% (regla general).
+- No necesitas comparar 10 salidas manualmente. Añade un paso final de agregación: pega las N respuestas en un nuevo prompt y pregunta "Estas son 10 respuestas a la misma pregunta. ¿Cuál aparece con más frecuencia? Indica la respuesta de consenso y tu nivel de confianza." El modelo puede hacer el recu
+- Wang et al. (2023) compararon el self-consistency (40 caminos de razonamiento muestreados por pregunta, voto mayoritario) con la decodificación voraz de chain-of-thought en benchmarks aritméticos. La tabla muestra los resultados de PaLM-540B informados en el artículo; no los hemos reproducido.
+- Las mejoras son mayores donde chain-of-thought es más débil (GSM8K +17.9, AQuA +12.5 puntos) y pequeñas donde ya es fuerte (AddSub +1.8). El resumen del artículo también cita +6.4 en StrategyQA y +3.9 en ARC-challenge. Son modelos y configuraciones de 2022, así que no predicen la mejora en tu tarea 
+- En GSM8K, PaLM-540B pasó del 56.5% (chain-of-thought voraz) al 74.4% (self-consistency) según el artículo, sin fine-tuning ni datos de entrenamiento adicionales: solo muestreo y votación. Las cifras provienen del artículo, no de mediciones propias.
+- Cómo funciona el self-consistency prompting en la práctica
+- **En la práctica, el self-consistency prompting sigue un patrón de dos fases: generar respuestas diversas y luego agregarlas.** Mantienes el prompt de tarea igual pero permites aleatoriedad para que el modelo explore diferentes caminos de razonamiento.
+- Usa un prompt de estilo razonamiento (a menudo con instrucciones de chain-of-thought) y establece la temperatura en 0.7–1.0 para que el modelo produzca explicaciones variadas. La temperatura controla la aleatoriedad: cerca de 0 = casi la misma respuesta siempre, valores más altos = respuestas más di
+- Ejecuta el mismo prompt múltiples veces (por ejemplo, 5–20) y recopila todas las respuestas finales. Cada ejecución debe ser independiente — diferentes muestras de temperatura, no resultados en caché.
+- Agrega: cuenta qué respuesta aparece con más frecuencia, o agrupa respuestas similares. Usa la respuesta por voto mayoritario como resultado final.
+- Opcionalmente, pide al modelo que concilie los desacuerdos: "Estas son 10 respuestas a la misma pregunta. ¿Cuál aparece con más frecuencia? ¿Razones para el desacuerdo?" Esto añade metadatos de confianza.
+- Ejemplo resuelto: cinco muestras, un voto
+- **El self-consistency tiene tres pasos: muestrear varias respuestas, extraer la respuesta final de cada una y contar los votos.** Las cinco respuestas siguientes son ilustrativas y no una ejecución medida de un modelo.
+- Pregunta: «En una caja caben 12 bolígrafos. ¿Cuántas cajas necesitas para 60 bolígrafos? Termina con Respuesta: N.» Cuatro de las cinco muestras dicen 5 y una dice 4, así que el voto mayoritario devuelve 5.
+- El voto solo funciona cuando las respuestas finales se pueden comparar, como un número o la letra de una opción múltiple. Para texto abierto, como resúmenes o código, [Universal Self-Consistency](https://arxiv.org/abs/2311.17311) (Chen et al., 2023) pide a un modelo que elija el candidato más consis
+- Self-consistency vs consenso multi-modelo
+- El self-consistency muestrea el MISMO modelo múltiples veces. El consenso multi-modelo muestrea DIFERENTES modelos una vez cada uno. Ambos aplican el mismo principio — votación mayoritaria sobre caminos de razonamiento diversos — pero detectan diferentes modos de fallo.
+- PromptQuorum habilita el consenso multi-modelo de forma nativa — despacha un prompt a múltiples modelos y compara. Para decisiones críticas, combina ambos: ejecuta self-consistency dentro de tu modelo principal Y comprueba la respuesta de consenso con un segundo modelo.
+- Self-consistency (modelo único)
+- Mismo prompt, mismo modelo, 5–20 ejecuciones a T=0.7+
+- Inestabilidad de muestreo, errores aleatorios
+- Sesgo sistemático del modelo (el mismo sesgo en cada muestra)
+- Mismo prompt, diferentes modelos, 1 ejecución cada uno
+- Sesgos específicos del modelo, puntos ciegos arquitectónicos
+- Todos los modelos pueden compartir el mismo vacío de datos de entrenamiento
+- Combinado (mayor cobertura)
+- Múltiples modelos × múltiples muestras cada uno
+- Tanto errores aleatorios COMO sesgos sistemáticos
+- Costo: N modelos × M muestras = N×M llamadas a la API
+- Cuándo usar self-consistency prompting
+- **Debes usar el self-consistency prompting cuando el costo de una respuesta incorrecta es alto y la tarea implica razonamiento no trivial.** Intercambia cómputo y latencia por mayor robustez.
+- Buenos candidatos incluyen:
+- Preguntas analíticas que impulsan decisiones de negocio o técnicas.
+- Tareas complejas de codificación donde los errores lógicos son costosos.
+- Razonamiento educativo o de tipo examen donde los pasos intermedios importan.
+- Cualquier flujo de trabajo donde ya hayas observado que las ejecuciones únicas son inestables.
+- Problemas matemáticos, puzzles lógicos, síntesis de investigación, análisis financiero.
+- Respuesta única (línea base)
+- Tareas simples, bajo riesgo
+- 1 llamada, salida más larga
+- Matemáticas, lógica, paso a paso
+- Línea base en el artículo
+- Razonamiento difícil, alto riesgo
+- Hasta +17.9 pts en GSM8K (artículo)
+- Detectar sesgos específicos del modelo
+- Mayor cobertura de fallos
+- El self-consistency con temperatura 0 no sirve: las muestras salen casi idénticas. Fija la temperatura por encima de 0; el artículo muestreó con T=0.5-0.7, y 0.7 es un punto de partida habitual. La temperatura 0 es un error de implementación frecuente.
+- Errores comunes con el self-consistency prompting
+- Aquí están las trampas que socavan el self-consistency y cómo evitarlas:
+- **Usar temperatura 0 (modo determinista).** Por qué perjudica: las muestras son casi idénticas. Votar entre 10 respuestas casi iguales apenas te dice nada. Solución: establece temperatura en 0.7–1.0 para generar caminos de razonamiento diversos.
+- **Usar self-consistency para preguntas factuales simples.** Por qué perjudica: "¿Cuál es la capital de Francia?" produce "París" cada vez. Gastaste 10× los tokens sin ganancia de precisión. Solución: reserva el self-consistency para tareas donde la precisión de pasada única esté observablemente por 
+- **Generar muy pocas muestras (2–3).** Por qué perjudica: con 2 muestras que difieren, no tienes desempate. Con 3, una división 2–1 da un consenso débil. Solución: usa al menos 5 muestras; el artículo sugiere empezar con 5 o 10 caminos porque la mayor parte de la mejora llega pronto.
+- **Votar sobre el texto de respuesta completo en lugar de la respuesta final.** Por qué perjudica: dos respuestas pueden llegar a la misma respuesta por caminos de razonamiento completamente diferentes. La comparación de texto dice que son diferentes; la comparación de respuestas dice que coinciden. 
+- Self-consistency prompting en PromptQuorum
+- **PromptQuorum es una herramienta de despacho de IA multi-modelo que complementa naturalmente el self-consistency prompting al permitirte generar y comparar múltiples respuestas fácilmente.** Puedes tratar "múltiples ejecuciones de un modelo" y "múltiples modelos en un prompt" como dos capas de veri
+- Con PromptQuorum, puedes:
+- Reutilizar un framework centrado en razonamiento (como TRACE o APE) y ejecutarlo varias veces por modelo para recopilar cadenas de pensamiento diversas.
+- Ejecutar el mismo prompt de razonamiento en varios modelos en paralelo para ver si convergen en la misma respuesta.
+- Guardar flujos de trabajo de self-consistency como plantillas, para que tu equipo pueda aplicar repetidamente "muestrear múltiples veces, luego agregar" sin diseñar el patrón desde cero.
+- Cómo usar el self-consistency prompting
+- **Para tareas de razonamiento complejas, genera múltiples salidas (5–10) del mismo prompt con diferentes semillas aleatorias.** Haz la misma pregunta al modelo 5 veces. Obtendrás 5 respuestas diferentes.
+- **Analiza las salidas para encontrar patrones consistentes (el "consenso").** Si 4 de 5 respuestas coinciden en una respuesta, ese acuerdo es tu señal de confianza. Si las 5 difieren, la tarea es ambigua o el prompt necesita refinamiento.
+- **Usa el self-consistency para señalar posibles alucinaciones en tareas de investigación y conocimiento.** Si preguntas "¿Cuál es la capital de Francia?" y 3 respuestas dicen "París" mientras 2 dicen "Lyon", la mayoría (París) es tu respuesta candidata. Si las respuestas se dispersan entre muchas ci
+- **Establece la temperatura (T) más alta (0.7–1.0) para fomentar salidas diversas.** Con T = 0 obtienes casi la misma salida cada vez, anulando el propósito. El self-consistency necesita variación para encontrar consenso.
+- **Implementa el self-consistency en pipelines de producción donde el costo lo permita.** Ejecutar 5–10× más generaciones es costoso, pero para análisis de alto riesgo como la síntesis de investigación, la señal de consenso puede justificar el costo. Las decisiones médicas, legales y financieras sigu
+- [Chain-of-thought prompting](/es/prompt-engineering/chain-of-thought-prompting) — la técnica de razonamiento de ruta única que el self-consistency extiende a múltiples rutas
+- [Tree-of-thought y ReAct](/es/prompt-engineering/tree-of-thought-and-react) — enfoques de razonamiento ramificado relacionados con el self-consistency
+- [Inyección de prompts y seguridad](/es/prompt-engineering/prompt-injection-and-security) — consideraciones de seguridad al implementar pipelines de múltiples muestras
+- [Temperatura y Top-P](/es/prompt-engineering/temperature-and-top-p-control-ai-creativity) — los parámetros de muestreo que hacen funcionar el self-consistency
+- [Prompt chaining](/es/prompt-engineering/prompt-chaining) — flujos de trabajo de múltiples pasos donde el self-consistency puede aplicarse en cada paso
+- [Alucinaciones de IA: cómo detectarlas y detenerlas](/es/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — el self-consistency como método de detección de alucinaciones
+- [Wang et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." ICLR 2023. arXiv:2203.11171](https://arxiv.org/abs/2203.11171) — el artículo fundamental que introduce el self-consistency con votación mayoritaria sobre caminos de razonamiento
+- [Wei et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — el artículo de chain-of-thought sobre el que se basa el self-consistency
+- [Brown et al. (2020). "Language Models are Few-Shot Learners." NeurIPS 2020. arXiv:2005.14165](https://arxiv.org/abs/2005.14165) — trabajo fundacional sobre aprendizaje en contexto que habilita tanto CoT como self-consistency
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — extiende la idea a respuestas libres dejando que un modelo elija entre candidatos
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — presenta el self-translate prompting, una técnica distinta
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — indica que este modelo rechaza los ajustes temperature, top_p y top_k
+- ¿Qué es el self-consistency prompting?
+- El self-consistency prompting es una técnica en la que generas varias respuestas independientes a la misma pregunta — cada una con su propio camino de razonamiento — y seleccionas la respuesta que aparece con más frecuencia. En lugar de confiar en una sola respuesta de IA, confías en el consenso de 
+- ¿Cuántas muestras necesito para el self-consistency?
+- Para la mayoría de las tareas, empieza con 5–10 muestras. El artículo original señala que el rendimiento se satura rápido al añadir caminos y sugiere empezar con 5 o 10; cada muestra extra cuesta una respuesta completa más. Empieza con 5; sube a 10–20 solo para decisiones de alto riesgo.
+- ¿Funciona el self-consistency en tareas simples?
+- No de forma significativa. Para búsquedas factuales, clasificación simple o escritura de forma corta, una sola respuesta es casi siempre suficiente y mucho más barata. Como regla general (nuestra heurística, no una cifra del artículo), el self-consistency añade valor sobre todo en tareas donde la pr
+- ¿Qué temperatura debo usar para el self-consistency?
+- Establece la temperatura en 0.7–1.0. La técnica requiere caminos de razonamiento diversos — si la temperatura es 0 (casi determinista), las muestras salen casi idénticas y la votación dice poco. Una temperatura más alta crea la variación que hace que la votación mayoritaria sea informativa.
+- ¿Cuánto más cuesta el self-consistency?
+- Aproximadamente 5–20× más tokens por tarea, ya que generas 5–20 respuestas completas en lugar de una. Para una respuesta que cuesta $0.01, el self-consistency a 10 muestras cuesta $0.10. Esto puede justificarse en análisis de alto riesgo, pero es un desperdicio en tareas rutinarias. En decisiones mé
+- ¿Es el self-consistency lo mismo que el muestreo "best-of-N"?
+- Similar pero no idéntico. Best-of-N genera N respuestas y selecciona la mejor (a menudo por un evaluador de calidad). El self-consistency genera N caminos de razonamiento y selecciona la RESPUESTA más común — la votación es sobre la conclusión, no sobre la calidad. El self-consistency no necesita un
+- ¿Puedo usar el self-consistency con chain-of-thought prompting?
+- Sí — esta es la combinación usada en el artículo original. Cada una de tus N muestras usa razonamiento de chain-of-thought, produciendo un rastro de razonamiento completo más una respuesta final. Luego votas sobre las respuestas finales de todos los N rastros. Los caminos de razonamiento pueden dife
+- ¿Cómo se relaciona PromptQuorum con el self-consistency?
+- PromptQuorum aplica el mismo principio de consenso entre diferentes modelos en lugar de dentro de uno. En lugar de preguntarle al mismo modelo 10 veces, le preguntas a 5 modelos diferentes una vez cada uno y comparas sus respuestas. Donde coinciden, la confianza es alta. Donde difieren, la afirmació
+- ¿Por qué obtengo salidas idénticas con temperatura 0.7?
+- Las causas habituales son una pregunta fácil en la que el modelo está muy seguro, un ajuste restrictivo de top-p o top-k, una semilla fija, una respuesta en caché o un valor de temperatura que no llega al modelo. Revisa la petición que envías realmente. Algunos modelos actuales, por ejemplo Claude S
+- ¿En qué se diferencia el self-consistency del self-translate prompting?
+- Resuelven problemas distintos. El self-consistency muestrea varias respuestas y toma la mayoritaria. En el self-translate prompting, presentado por Etxaniz et al. (2023), un modelo multilingüe primero traduce él mismo al inglés una entrada en otro idioma y luego trabaja sobre la traducción. Se puede
+- ¿Qué es el self-consistency prompting?
+- El self-consistency prompting es una técnica en la que generas varias respuestas independientes a la misma pregunta — cada una con su propio camino de razonamiento — y seleccionas la respuesta que aparece con más frecuencia. En lugar de confiar en una sola respuesta de IA, confías en el consenso de 
+- ¿Cuántas muestras necesito para el self-consistency?
+- Para la mayoría de las tareas, empieza con 5–10 muestras. El artículo original señala que el rendimiento se satura rápido al añadir caminos y sugiere empezar con 5 o 10; cada muestra extra cuesta una respuesta completa más. Empieza con 5; sube a 10–20 solo para decisiones de alto riesgo.
+- ¿Funciona el self-consistency en tareas simples?
+- No de forma significativa. Para búsquedas factuales, clasificación simple o escritura de forma corta, una sola respuesta es casi siempre suficiente y mucho más barata. Como regla general (nuestra heurística, no una cifra del artículo), el self-consistency añade valor sobre todo en tareas donde la pr
+- ¿Qué temperatura debo usar para el self-consistency?
+- Establece la temperatura en 0.7–1.0. La técnica requiere caminos de razonamiento diversos — si la temperatura es 0 (casi determinista), las muestras salen casi idénticas y la votación dice poco. Una temperatura más alta crea la variación que hace que la votación mayoritaria sea informativa.
+- ¿Cuánto más cuesta el self-consistency?
+- Aproximadamente 5–20× más tokens por tarea, ya que generas 5–20 respuestas completas en lugar de una. Para una respuesta que cuesta $0.01, el self-consistency a 10 muestras cuesta $0.10. Esto puede justificarse en análisis de alto riesgo, pero es un desperdicio en tareas rutinarias. En decisiones mé
+- ¿Es el self-consistency lo mismo que el muestreo "best-of-N"?
+- Similar pero no idéntico. Best-of-N genera N respuestas y selecciona la mejor (a menudo por un evaluador de calidad). El self-consistency genera N caminos de razonamiento y selecciona la RESPUESTA más común — la votación es sobre la conclusión, no sobre la calidad. El self-consistency no necesita un
+- ¿Puedo usar el self-consistency con chain-of-thought prompting?
+- Sí — esta es la combinación usada en el artículo original. Cada una de tus N muestras usa razonamiento de chain-of-thought, produciendo un rastro de razonamiento completo más una respuesta final. Luego votas sobre las respuestas finales de todos los N rastros. Los caminos de razonamiento pueden dife
+- ¿Cómo se relaciona PromptQuorum con el self-consistency?
+- PromptQuorum aplica el mismo principio de consenso entre diferentes modelos en lugar de dentro de uno. En lugar de preguntarle al mismo modelo 10 veces, le preguntas a 5 modelos diferentes una vez cada uno y comparas sus respuestas. Donde coinciden, la confianza es alta. Donde difieren, la afirmació
+- ¿Por qué obtengo salidas idénticas con temperatura 0.7?
+- Las causas habituales son una pregunta fácil en la que el modelo está muy seguro, un ajuste restrictivo de top-p o top-k, una semilla fija, una respuesta en caché o un valor de temperatura que no llega al modelo. Revisa la petición que envías realmente. Algunos modelos actuales, por ejemplo Claude S
+- ¿En qué se diferencia el self-consistency del self-translate prompting?
+- Resuelven problemas distintos. El self-consistency muestrea varias respuestas y toma la mayoritaria. En el self-translate prompting, presentado por Etxaniz et al. (2023), un modelo multilingüe primero traduce él mismo al inglés una entrada en otro idioma y luego trabaja sobre la traducción. Se puede
+- Self-Consistency Prompting vs otras técnicas
+- Respuesta única (línea base)
+- Una ejecución, 1× costo, tareas simples
+- Una ejecución con razonamiento, salida más larga, tareas moderadas
+- 5–20 ejecuciones con votación, 5–20× de costo, razonamiento difícil
+- 3–5 modelos, 3–5× costo, detectar sesgos del modelo
+- 5 muestras × 3 modelos, 15× costo, mayor cobertura de fallos
+- /images/self-consistency-prompting-overview-hero-ar.webp
+- برومبت الاتساق الذاتي: أنتج استجابات متعددة واختر الصحيحة
+- **يأخذ برومبت الاتساق الذاتي عدة مسارات استدلالية مستقلة للسؤال نفسه ويختار الإجابة التي تظهر في أغلب الأحيان.** بدلاً من الاعتماد على إجابة واحدة قد تكون خاطئة، تطرح السؤال مرات عدة بدرجة حرارة أعلى وتدع التصويت الأغلبي يُقرر.
+- **يطرح برومبت الاتساق الذاتي السؤال نفسه على النموذج عدة مرات بدرجة حرارة أعلى من الصفر، ثم يختار الإجابة الأغلبية. في الورقة الأصلية رفعت 40 عينة دقة PaLM-540B على GSM8K من 56.5٪ إلى 74.4٪. التكلفة: استجابة كاملة لكل عينة.**
+- المطورون الذين يبنون خطوط معالجة استدلال الذكاء الاصطناعي الموثوقة، والمحللون الذين يتخذون قرارات حاسمة بمساعدة الذكاء الاصطناعي، والباحثون في هندسة البرومبت
+- برومبت الاتساق الذاتي: عدة مسارات، أفضل إجابة
+- الاتساق الذاتي يأخذ عدة مسارات استدلالية ويختار الإجابة الأغلبية. في الورقة الأصلية ارتفعت دقة GSM8K من 56.5٪ إلى 74.4٪. كيفية التطبيق والتكلفة.
+- إجابة ذكاء اصطناعي واحدة قد تكون خاطئة. خذ عدة مسارات استدلالية واختر الإجابة الأغلبية: تذكر الورقة الأصلية ارتفاع PaLM-540B على GSM8K من 56.5٪ إلى 74.4٪.
+- الاتساق الذاتي: اطرح على النموذج السؤال نفسه عدة مرات بدرجة حرارة أعلى من 0 واختر الإجابة الأغلبية. GSM8K وفق الورقة: من 56.5٪ إلى 74.4٪.
+- Self-Consistency Prompting
+- **التقنية:** يُولّد 5–20 مساراً استدلالياً مستقلاً للسؤال نفسه ويختار الإجابة الأكثر تواتراً بالتصويت الأغلبي.
+- **الورقة:** Wang et al. (2023)، "Self-Consistency Improves Chain of Thought Reasoning in Language Models"، ICLR 2023.
+- **النتيجة الرئيسية (وفق الورقة):** ارتفعت دقة PaLM-540B على GSM8K من 56.5٪ (سلسلة أفكار بالفك الجشع) إلى 74.4٪ (اتساق ذاتي بـ40 مساراً)، بزيادة 17.9 نقطة.
+- **متطلب درجة الحرارة:** يجب أن تكون أعلى من 0 (عند الصفر تكون المخرجات شبه متطابقة مما يُبطل الغاية)؛ استخدمت الورقة T=0.5–0.7.
+- **عدد العينات:** تقترح الورقة البدء بـ5 أو 10 مسارات لأن الأداء يشبع سريعاً.
+- **التكلفة:** 5–20× رموز أكثر لكل مهمة؛ مبرر فقط للاستدلال عالي المخاطر حيث الدقة أهم من التكلفة.
+- برومبت الاتساق الذاتي: أنتج استجابات متعددة واختر الصحيحة
+- يُحسّن برومبت الاتساق الذاتي دقة الذكاء الاصطناعي في الرياضيات والمنطق والتحليل بتوليد مسارات استدلالية متعددة واختيار الإجابة الأكثرية. التقنية والأمثلة وتحليل التكلفة والعائد.
+- https://www.promptquorum.com/ar/prompt-engineering/self-consistency-prompting
+- https://www.linkedin.com/in/hanskuepper/
+- https://www.promptquorum.com
+- https://www.promptquorum.com
+- **الاتساق الذاتي** يأخذ 5–20 استجابة للبرومبت نفسه ويختار الإجابة الأغلبية، ويستخدم الاتفاق بين المحاولات إشارةً على الموثوقية.
+- قدّم هذه التقنية Wang et al. (2023). تذكر الورقة ارتفاع PaLM-540B على GSM8K من 56.5٪ (سلسلة أفكار بالفك الجشع) إلى 74.4٪ (اتساق ذاتي، 40 مساراً).
+- استخدم درجة حرارة أعلى (0.7–1.0) لتوليد مسارات استدلالية متنوعة — درجة الحرارة القريبة من 0 تُنتج مخرجات شبه متطابقة، مما يُلغي الغرض.
+- مثالي لـ: الرياضيات والمنطق والتحليل متعدد الخطوات وأي مهمة حيث تكون عمليات التشغيل المفردة غير مستقرة بشكل ملحوظ.
+- المقايضة: استهلاك 5–20× رموز أكثر لكل مهمة — استخدمه فقط عندما تكون الدقة أهم من التكلفة.
+- PromptQuorum يُوسّع هذا المفهوم عبر النماذج: بدلاً من أخذ عينات من نموذج واحد مرات عدة، يُرسل إلى نماذج متعددة ويقارن التوافق.
+- الاتساق الذاتي يكشف عدم استقرار أخذ العينات؛ التوافق متعدد النماذج يكشف انحيازات خاصة بالنموذج. الجمع بينهما يغطي أنماط فشل أكثر.
+- ما هو برومبت الاتساق الذاتي
+- يشغّل برومبت الاتساق الذاتي السؤال نفسه عدة مرات بدرجة حرارة أكبر من الصفر ويأخذ الإجابة الأكثر تكراراً، مستخدماً التوافق بين المحاولات المستقلة مؤشراً على الصحة.
+- اطرح السؤال نفسه خمس مرات وخذ الإجابة التي تتكرر. قد يقنع النموذج نفسه بإجابة خاطئة مرة واحدة، لكن تكرار الخطأ ذاته خمس مرات متتالية أقل احتمالاً بكثير.
+- **يعني برومبت الاتساق الذاتي أخذ عينات من عدة استجابات مستقلة للبرومبت نفسه واختيار الاستنتاج الأكثر اتساقاً.** بدلاً من سلسلة أفكار واحدة، تحصل على مسارات متعددة، قد تختلف.
+- الفكرة بسيطة: إذا استدل النموذج بطرق مختلفة متعددة وتقاطعت أغلب المسارات على الإجابة نفسها، فتلك الإجابة أكثر موثوقية من تشغيل واحد. إذا اختلفت المسارات، تعرف أن المشكلة غامضة أو صعبة وتحتاج مراجعة أدق.
+- قدّم Wang et al. (ICLR 2023) الاتساق الذاتي وأبلغوا عن مكاسب دقة في معايير الاستدلال الحسابي واستدلال المنطق السليم. تستفيد التقنية من مبدأ إحصائي أساسي: توافق تقديرات مستقلة كثيرة أوثق من تقدير واحد.
+- لماذا يهم برومبت الاتساق الذاتي
+- **يهم برومبت الاتساق الذاتي لأن نماذج اللغة يمكن أن تكون غير مستقرة في مهام الاستدلال الصعبة — تغييرات طفيفة في أخذ العينات قد تُغيّر الإجابة.** بالنظر إلى مجموعة محاولات بدلاً من محاولة واحدة، تُقلل أثر أي هلوسة أو خطأ مفرد.
+- الأسئلة التحليلية متعددة الخطوات.
+- القرارات ذات المقايضات الدقيقة حيث تُغيّر الانزلاقات الاستدلالية الصغيرة النتيجة.
+- أي استدلال خاص بمجال حيث دقة التشغيل الواحد أقل من 90٪ (قاعدة عامة).
+- لست بحاجة إلى مقارنة 10 مخرجات يدوياً. أضف خطوة تجميع أخيرة: الصق جميع الإجابات الـN في برومبت جديد واسأل: "هذه 10 إجابات عن السؤال نفسه. أي إجابة تظهر أكثر؟ اذكر الإجابة التوافقية ومستوى ثقتك." يمكن للنموذج تولي العدّ عنك؛ تحقق من نتيجته في الأسئلة المهمة.
+- قارن Wang et al. (2023) الاتساق الذاتي (40 مساراً استدلالياً لكل سؤال مع تصويت أغلبي) بفك الترميز الجشع لسلسلة الأفكار على معايير حسابية. يعرض الجدول نتائج PaLM-540B كما وردت في الورقة؛ لم نُعد إنتاجها.
+- المكاسب أكبر حيث تكون سلسلة الأفكار وحدها أضعف (GSM8K +17.9 وAQuA +12.5 نقطة) وصغيرة حيث تكون قوية أصلاً (AddSub +1.8). يذكر ملخص الورقة أيضاً +6.4 على StrategyQA و+3.9 على ARC-challenge. هذه نماذج وإعدادات من 2022، فلا تتنبأ بالمكسب في مهمتك أو في النماذج الحالية. تشير الورقة إلى أن الاتساق الذاتي 
+- على GSM8K ارتفع PaLM-540B وفق الورقة من 56.5٪ (سلسلة أفكار بالفك الجشع) إلى 74.4٪ (اتساق ذاتي) دون ضبط دقيق ودون بيانات تدريب إضافية: مجرد أخذ عينات وتصويت. الأرقام من الورقة وليست قياساتنا.
+- كيف يعمل برومبت الاتساق الذاتي في الممارسة
+- **في الممارسة، يتّبع برومبت الاتساق الذاتي نمطاً من مرحلتين: توليد استجابات متنوعة ثم تجميعها.** تُبقي برومبت المهمة ثابتاً لكنك تسمح بالعشوائية حتى يستكشف النموذج مسارات استدلالية مختلفة.
+- استخدم برومبت بأسلوب الاستدلال (في أغلب الأحيان بتعليمات سلسلة الأفكار) واضبط درجة الحرارة على 0.7–1.0 حتى يُنتج النموذج شروحاً متنوعة. تتحكم درجة الحرارة في العشوائية: قرب 0 = الإجابة نفسها تقريباً كل مرة، والقيم الأعلى = إجابات أكثر تنوعاً.
+- شغّل البرومبت نفسه مرات عديدة (مثلاً 5–20) واجمع جميع الإجابات النهائية. يجب أن يكون كل تشغيل مستقلاً — عينات درجة حرارة مختلفة، لا نتائج مخزنة مؤقتاً.
+- الجمع: عدّ أي إجابة تظهر في أغلب الأحيان، أو جمّع الإجابات المتشابهة. استخدم إجابة التصويت الأغلبي كنتيجة نهائية.
+- اختيارياً، اطلب من النموذج التوفيق بين الخلافات: "هذه 10 إجابات للسؤال نفسه. أيها يظهر أكثر؟ أسباب الخلاف؟" هذا يُضيف بيانات وصفية للثقة.
+- مثال محلول: خمس عينات وتصويت واحد
+- **يتكون الاتساق الذاتي من ثلاث خطوات: أخذ عدة إجابات، واستخراج الإجابة النهائية من كل منها، ثم عدّ الأصوات.** الإجابات الخمس أدناه توضيحية وليست تشغيلاً مقاساً لنموذج.
+- السؤال: «تتسع العلبة لـ12 قلماً. كم علبة تحتاج لـ60 قلماً؟ اختم بعبارة الإجابة: N». أربع عينات من خمس تقول 5 وواحدة تقول 4، فيُرجع تصويت الأغلبية 5.
+- لا يعمل التصويت إلا حين يمكن مقارنة الإجابات النهائية، مثل عدد أو حرف في اختيار من متعدد. أما النصوص المفتوحة كالملخصات أو الشيفرة، فتطلب طريقة [Universal Self-Consistency](https://arxiv.org/abs/2311.17311) (Chen وزملاؤه، 2023) من نموذج أن يختار المرشح الأكثر اتساقاً. وفي الورقة الأصلية أدى تصويت ال
+- الاتساق الذاتي مقابل التوافق متعدد النماذج
+- الاتساق الذاتي يأخذ عينات من النموذج نفسه مرات عديدة. التوافق متعدد النماذج يأخذ عينات من نماذج مختلفة مرة واحدة لكل منها. كلاهما يُطبّق المبدأ نفسه — التصويت الأغلبي على مسارات استدلالية متنوعة — لكنهما يكشفان أنماط فشل مختلفة.
+- PromptQuorum يُتيح التوافق متعدد النماذج بشكل أصلي — يُرسل برومبتاً إلى نماذج متعددة ويقارن. للقرارات الحاسمة، ادمج الاثنين: شغّل الاتساق الذاتي ضمن نموذجك الرئيسي وتحقق من إجابة التوافق مع نموذج ثانٍ.
+- الاتساق الذاتي (نموذج واحد)
+- نفس البرومبت، نفس النموذج، 5–20 تشغيل بدرجة حرارة T=0.7+
+- عدم استقرار أخذ العينات، الأخطاء العشوائية
+- الانحياز المنهجي للنموذج (نفس الانحياز في كل عينة)
+- نفس البرومبت، نماذج مختلفة، تشغيل واحد لكل منها
+- الانحيازات الخاصة بالنموذج، النقاط العمياء المعمارية
+- قد تشترك جميع النماذج في الفجوة نفسها في بيانات التدريب
+- نماذج متعددة × عينات متعددة لكل منها
+- كل من الأخطاء العشوائية والانحيازات المنهجية
+- التكلفة: N نموذج × M عينة = N×M استدعاءات API
+- متى تستخدم برومبت الاتساق الذاتي
+- **يجب استخدام برومبت الاتساق الذاتي عندما تكون تكلفة الإجابة الخاطئة عالية والمهمة تنطوي على استدلال غير تافه.** تُبادل الحساب والكمون بمزيد من المتانة.
+- الأسئلة التحليلية التي تدفع قرارات تجارية أو تقنية.
+- مهام الترميز المعقدة حيث الأخطاء المنطقية مُكلفة.
+- الاستدلال التعليمي أو من نوع الامتحانات حيث تهم الخطوات الوسيطة.
+- أي سير عمل لاحظت فيه بالفعل عدم استقرار عمليات التشغيل المفردة.
+- مسائل الرياضيات والمسائل المنطقية وتركيب البحوث والتحليل المالي.
+- المهام البسيطة، المخاطر المنخفضة
+- الرياضيات والمنطق وخطوة بخطوة
+- الاستدلال الصعب، المخاطر العالية
+- حتى +17.9 نقطة على GSM8K (الورقة)
+- كشف الانحيازات الخاصة بالنموذج
+- الاتساق الذاتي عند درجة حرارة 0 بلا فائدة: تخرج العينات شبه متطابقة. اضبط درجة الحرارة على قيمة أعلى من 0؛ فقد أخذت الورقة البحثية عيناتها عند T=0.5-0.7، و0.7 نقطة بداية شائعة. درجة الحرارة 0 خطأ تنفيذ متكرر.
+- الأخطاء الشائعة في برومبت الاتساق الذاتي
+- فيما يلي المزالق التي تُضعف الاتساق الذاتي وكيفية تجنّبها:
+- **استخدام درجة الحرارة 0 (الوضع الحتمي).** لماذا يُضر: العينات شبه متطابقة. التصويت على 10 إجابات شبه متماثلة لا يكاد يُخبرك بشيء. الحل: اضبط درجة الحرارة على 0.7–1.0 لتوليد مسارات استدلالية متنوعة.
+- **استخدام الاتساق الذاتي للأسئلة الواقعية البسيطة.** لماذا يُضر: "ما عاصمة فرنسا؟" تُنتج "باريس" في كل مرة. أنفقت 10× الرموز دون مكسب دقة. الحل: احتفظ بالاتساق الذاتي للمهام حيث دقة التشغيل الواحد أقل من 90٪ بشكل ملحوظ (قاعدة عامة).
+- **توليد عدد قليل جداً من العينات (2–3).** لماذا يُضر: مع عينتين مختلفتين لا يوجد مُرجِّح. مع 3، انقسام 2–1 يُعطي توافقاً ضعيفاً. الحل: استخدم 5 عينات على الأقل؛ تقترح الورقة البدء بـ5 أو 10 مسارات لأن معظم المكسب يأتي مبكراً.
+- **التصويت على نص الإجابة الكامل بدلاً من الإجابة النهائية.** لماذا يُضر: قد تصل إجابتان إلى الإجابة نفسها عبر مسارات استدلالية مختلفة تماماً. مقارنة النص تقول إنهما مختلفتان؛ مقارنة الإجابة تقول إنهما متطابقتان. الحل: استخرج الإجابة النهائية فقط (يتطلب تنسيق "الإجابة: X") وصوّت عليها.
+- برومبت الاتساق الذاتي في PromptQuorum
+- **PromptQuorum هي أداة إرسال ذكاء اصطناعي متعددة النماذج تُكمّل برومبت الاتساق الذاتي بشكل طبيعي بإتاحة توليد ومقارنة استجابات متعددة بسهولة.** يمكنك التعامل مع "عمليات تشغيل متعددة لنموذج واحد" و"نماذج متعددة على برومبت واحد" كطبقتين من فحوصات الاتساق.
+- إعادة استخدام إطار مُركّز على الاستدلال (مثل TRACE أو APE) وتشغيله عدة مرات لكل نموذج لجمع سلاسل أفكار متنوعة.
+- تشغيل برومبت الاستدلال نفسه على عدة نماذج في آنٍ واحد لمعرفة ما إذا كانت تتقاطع على الإجابة نفسها.
+- حفظ سير عمل الاتساق الذاتي كقوالب، حتى يتمكن فريقك من تطبيق "أخذ عينات متعددة ثم التجميع" مراراً دون تصميم النمط من الصفر.
+- كيفية استخدام برومبت الاتساق الذاتي
+- **للمهام الاستدلالية المعقدة، ولّد مخرجات متعددة (5–10) من البرومبت نفسه ببذور عشوائية مختلفة.** اطرح على النموذج السؤال نفسه 5 مرات. ستحصل على 5 إجابات مختلفة.
+- **حلّل المخرجات لإيجاد الأنماط المتسقة ("التوافق").** إذا اتفقت 4 من 5 إجابات على جواب، فذلك التطابق هو إشارة ثقتك. إذا اختلفت الـ5 جميعها، المهمة غامضة أو البرومبت يحتاج تحسيناً.
+- **استخدم الاتساق الذاتي للتنبيه إلى هلوسة محتملة في مهام البحث والمعرفة.** إذا سألت "ما عاصمة فرنسا؟" و3 إجابات تقول "باريس" بينما 2 تقول "ليون"، الأغلبية (باريس) هي إجابتك المرشحة. إذا تشتتت الإجابات بين مدن كثيرة مختلفة، فاعتبر النموذج غير موثوق في هذا السؤال. الاتفاق إشارة تحذير وليس إثباتاً: قد 
+- **اضبط درجة الحرارة (T) على قيمة أعلى (0.7–1.0) لتشجيع المخرجات المتنوعة.** عند T = 0 تحصل على المخرج نفسه تقريباً في كل مرة، مما يُلغي الغرض. الاتساق الذاتي يحتاج التباين لإيجاد التوافق.
+- **نفّذ الاتساق الذاتي في خطوط معالجة الإنتاج حيث تُتيح التكلفة ذلك.** تشغيل 5–10× توليدات أكثر مُكلف، لكن للتحليلات عالية المخاطر مثل تركيب البحوث، قد تبرر إشارة التوافق التكلفة. تظل القرارات الطبية والقانونية والمالية بحاجة إلى مراجعة متخصص مؤهل؛ والتصويت الأغلبي لا يحل محلها.
+- [برومبت سلسلة الأفكار](/ar/prompt-engineering/chain-of-thought-prompting) — تقنية الاستدلال بمسار واحد التي يُوسّعها الاتساق الذاتي إلى مسارات متعددة
+- [شجرة الأفكار وReAct](/ar/prompt-engineering/tree-of-thought-and-react) — نهج الاستدلال المتشعّب المرتبط بالاتساق الذاتي
+- [حقن البرومبت والأمان](/ar/prompt-engineering/prompt-injection-and-security) — اعتبارات الأمان عند تنفيذ خطوط معالجة متعددة العينات
+- [درجة الحرارة وTop-P](/ar/prompt-engineering/temperature-and-top-p-control-ai-creativity) — معاملات أخذ العينات التي تجعل الاتساق الذاتي يعمل
+- [سلسلة البرومبتات](/ar/prompt-engineering/prompt-chaining) — سير عمل متعدد الخطوات حيث يمكن تطبيق الاتساق الذاتي في كل خطوة
+- [هلوسات الذكاء الاصطناعي: كيفية كشفها وإيقافها](/ar/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — الاتساق الذاتي كطريقة لكشف الهلوسة
+- [Wang et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." ICLR 2023. arXiv:2203.11171](https://arxiv.org/abs/2203.11171) — الورقة الأساسية التي تُقدّم الاتساق الذاتي مع التصويت الأغلبي على مسارات الاستدلال
+- [Wei et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — ورقة سلسلة الأفكار التي يقوم عليها الاتساق الذاتي
+- [Brown et al. (2020). "Language Models are Few-Shot Learners." NeurIPS 2020. arXiv:2005.14165](https://arxiv.org/abs/2005.14165) — العمل التأسيسي في التعلم السياقي الذي يُمكّن كلاً من CoT والاتساق الذاتي
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — توسّع الفكرة إلى الإجابات الحرة بجعل نموذج يختار من بين المرشحين
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — تقدّم برومبت self-translate، وهي تقنية مختلفة
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — يذكر أن هذا النموذج يرفض إعدادات temperature وtop_p وtop_k
+- ما هو برومبت الاتساق الذاتي؟
+- برومبت الاتساق الذاتي تقنية تُولّد فيها عدة إجابات مستقلة للسؤال نفسه — لكل منها مسار استدلالي خاص — ثم تختار الإجابة الأكثر تكراراً. بدلاً من الوثوق بإجابة واحدة، تثق بتوافق إجابات كثيرة. قدّمها Wang et al. (2023) وأبلغوا عن مكاسب دقة في معايير الاستدلال الحسابي واستدلال المنطق السليم.
+- كم عدد العينات الضرورية للاتساق الذاتي؟
+- لمعظم المهام ابدأ بـ5–10 عينات. تلاحظ الورقة الأصلية أن الأداء يشبع سريعاً مع إضافة المسارات وتقترح البدء بـ5 أو 10؛ وكل عينة إضافية تكلّف استجابة كاملة إضافية. ابدأ بـ5 ولا ترفعها إلى 10–20 إلا للقرارات عالية المخاطر.
+- هل يعمل الاتساق الذاتي في المهام البسيطة؟
+- ليس بشكل ملحوظ. للبحث عن الحقائق والتصنيف البسيط والكتابة القصيرة، إجابة واحدة تكفي غالباً وأقل تكلفة بكثير. وكقاعدة عامة (استنتاجنا العملي وليس رقماً من الورقة)، يُضيف الاتساق الذاتي قيمة خاصة في المهام حيث دقة التشغيل الواحد للنموذج أقل من ~90٪ — عادةً الرياضيات والمسائل المنطقية والتحليل متعدد ال
+- أي درجة حرارة يجب استخدامها للاتساق الذاتي؟
+- اضبط درجة الحرارة على 0.7–1.0. تتطلب التقنية مسارات استدلالية متنوعة — إذا كانت درجة الحرارة 0 (شبه حتمية)، تخرج العينات شبه متطابقة ولا يفيد التصويت كثيراً. درجة الحرارة الأعلى تُنشئ التباين الذي يجعل التصويت الأغلبي مفيداً.
+- كم يزيد الاتساق الذاتي في التكلفة؟
+- تقريباً 5–20× رموز أكثر لكل مهمة، لأنك تُولّد 5–20 استجابة كاملة بدلاً من واحدة. بالنسبة لاستجابة تكلف 0.01 دولار، يكلف الاتساق الذاتي بعشر عينات 0.10 دولار. قد يكون مبرراً في التحليلات عالية المخاطر، لكنه إهدار للمهام الروتينية. في القرارات الطبية أو القانونية أو المالية يجب أن يراجع متخصص مؤهل الن
+- هل الاتساق الذاتي مثل أخذ عينات "best-of-N"؟
+- مشابه لكن ليس متطابقاً. Best-of-N يُولّد N إجابة ويختار الأفضل (في أغلب الأحيان بمقيّم جودة). الاتساق الذاتي يُولّد N مسار استدلال ويختار الإجابة الأكثر شيوعاً — التصويت على الاستنتاج لا على الجودة. الاتساق الذاتي لا يحتاج مقيّم جودة؛ يستخدم الاتفاق كإشارة.
+- هل يمكن استخدام الاتساق الذاتي مع برومبت سلسلة الأفكار؟
+- نعم — هذا هو المزيج المستخدم في الورقة الأصلية. كل عينة من N عيناتك تستخدم استدلال سلسلة الأفكار، مُنتِجةً مسار استدلال كامل بالإضافة إلى إجابة نهائية. ثم تصوّت على الإجابات النهائية من جميع مسارات N. قد تختلف مسارات الاستدلال، لكن إذا توصّل أغلبها إلى الاستنتاج نفسه، فذلك الاستنتاج أرجح أن يكون صحي
+- كيف يرتبط PromptQuorum بالاتساق الذاتي؟
+- PromptQuorum يُطبّق مبدأ التوافق نفسه عبر نماذج مختلفة بدلاً من داخل نموذج واحد. بدلاً من سؤال النموذج نفسه 10 مرات، تسأل 5 نماذج مختلفة مرة واحدة لكل منها وتقارن إجاباتها. حيث تتوافق، الثقة عالية. حيث تختلف، الادعاء يحتاج تحقق. هذا يكشف الانحيازات الخاصة بالنموذج التي لا يستطيع الاتساق الذاتي لنموذ
+- لماذا أحصل على مخرجات متطابقة عند درجة حرارة 0.7؟
+- من الأسباب الشائعة: سؤال سهل يكون النموذج واثقاً منه جداً، أو إعداد top-p أو top-k مقيِّد، أو seed ثابت، أو استجابة مخزنة مؤقتاً، أو قيمة حرارة لا تصل إلى النموذج. افحص الطلب الذي ترسله فعلياً. ترفض بعض النماذج الحالية، مثل Claude Sonnet 5.5، إعدادات temperature وtop_p وtop_k: احذف هذه الإعدادات، وك
+- ما الفرق بين الاتساق الذاتي وبرومبت self-translate؟
+- يعالجان مشكلتين مختلفتين. الاتساق الذاتي يأخذ عدة إجابات ويعتمد الأغلبية. أما برومبت self-translate الذي قدمه Etxaniz وزملاؤه (2023) فيجعل نموذجاً متعدد اللغات يترجم بنفسه أولاً المدخل غير الإنجليزي إلى الإنجليزية ثم يعمل على الترجمة. يمكن الجمع بينهما، لكن self-translate وحده لا يتضمن أي تصويت.
+- ما هو برومبت الاتساق الذاتي؟
+- برومبت الاتساق الذاتي تقنية تُولّد فيها عدة إجابات مستقلة للسؤال نفسه — لكل منها مسار استدلالي خاص — ثم تختار الإجابة الأكثر تكراراً. بدلاً من الوثوق بإجابة واحدة، تثق بتوافق إجابات كثيرة. قدّمها Wang et al. (2023) وأبلغوا عن مكاسب دقة في معايير الاستدلال الحسابي واستدلال المنطق السليم.
+- كم عدد العينات الضرورية للاتساق الذاتي؟
+- لمعظم المهام ابدأ بـ5–10 عينات. تلاحظ الورقة الأصلية أن الأداء يشبع سريعاً مع إضافة المسارات وتقترح البدء بـ5 أو 10؛ وكل عينة إضافية تكلّف استجابة كاملة إضافية. ابدأ بـ5 ولا ترفعها إلى 10–20 إلا للقرارات عالية المخاطر.
+- هل يعمل الاتساق الذاتي في المهام البسيطة؟
+- ليس بشكل ملحوظ. للبحث عن الحقائق والتصنيف البسيط والكتابة القصيرة، إجابة واحدة تكفي غالباً وأقل تكلفة بكثير. وكقاعدة عامة (استنتاجنا العملي وليس رقماً من الورقة)، يُضيف الاتساق الذاتي قيمة خاصة في المهام حيث دقة التشغيل الواحد للنموذج أقل من ~90٪ — عادةً الرياضيات والمسائل المنطقية والتحليل متعدد ال
+- أي درجة حرارة يجب استخدامها للاتساق الذاتي؟
+- اضبط درجة الحرارة على 0.7–1.0. تتطلب التقنية مسارات استدلالية متنوعة — إذا كانت درجة الحرارة 0 (شبه حتمية)، تخرج العينات شبه متطابقة ولا يفيد التصويت كثيراً. درجة الحرارة الأعلى تُنشئ التباين الذي يجعل التصويت الأغلبي مفيداً.
+- كم يزيد الاتساق الذاتي في التكلفة؟
+- تقريباً 5–20× رموز أكثر لكل مهمة، لأنك تُولّد 5–20 استجابة كاملة بدلاً من واحدة. بالنسبة لاستجابة تكلف 0.01 دولار، يكلف الاتساق الذاتي بعشر عينات 0.10 دولار. قد يكون مبرراً في التحليلات عالية المخاطر، لكنه إهدار للمهام الروتينية. في القرارات الطبية أو القانونية أو المالية يجب أن يراجع متخصص مؤهل الن
+- هل الاتساق الذاتي مثل أخذ عينات "best-of-N"؟
+- مشابه لكن ليس متطابقاً. Best-of-N يُولّد N إجابة ويختار الأفضل (في أغلب الأحيان بمقيّم جودة). الاتساق الذاتي يُولّد N مسار استدلال ويختار الإجابة الأكثر شيوعاً — التصويت على الاستنتاج لا على الجودة. الاتساق الذاتي لا يحتاج مقيّم جودة؛ يستخدم الاتفاق كإشارة.
+- هل يمكن استخدام الاتساق الذاتي مع برومبت سلسلة الأفكار؟
+- نعم — هذا هو المزيج المستخدم في الورقة الأصلية. كل عينة من N عيناتك تستخدم استدلال سلسلة الأفكار، مُنتِجةً مسار استدلال كامل بالإضافة إلى إجابة نهائية. ثم تصوّت على الإجابات النهائية من جميع مسارات N. قد تختلف مسارات الاستدلال، لكن إذا توصّل أغلبها إلى الاستنتاج نفسه، فذلك الاستنتاج أرجح أن يكون صحي
+- كيف يرتبط PromptQuorum بالاتساق الذاتي؟
+- PromptQuorum يُطبّق مبدأ التوافق نفسه عبر نماذج مختلفة بدلاً من داخل نموذج واحد. بدلاً من سؤال النموذج نفسه 10 مرات، تسأل 5 نماذج مختلفة مرة واحدة لكل منها وتقارن إجاباتها. حيث تتوافق، الثقة عالية. حيث تختلف، الادعاء يحتاج تحقق. هذا يكشف الانحيازات الخاصة بالنموذج التي لا يستطيع الاتساق الذاتي لنموذ
+- لماذا أحصل على مخرجات متطابقة عند درجة حرارة 0.7؟
+- من الأسباب الشائعة: سؤال سهل يكون النموذج واثقاً منه جداً، أو إعداد top-p أو top-k مقيِّد، أو seed ثابت، أو استجابة مخزنة مؤقتاً، أو قيمة حرارة لا تصل إلى النموذج. افحص الطلب الذي ترسله فعلياً. ترفض بعض النماذج الحالية، مثل Claude Sonnet 5.5، إعدادات temperature وtop_p وtop_k: احذف هذه الإعدادات، وك
+- ما الفرق بين الاتساق الذاتي وبرومبت self-translate؟
+- يعالجان مشكلتين مختلفتين. الاتساق الذاتي يأخذ عدة إجابات ويعتمد الأغلبية. أما برومبت self-translate الذي قدمه Etxaniz وزملاؤه (2023) فيجعل نموذجاً متعدد اللغات يترجم بنفسه أولاً المدخل غير الإنجليزي إلى الإنجليزية ثم يعمل على الترجمة. يمكن الجمع بينهما، لكن self-translate وحده لا يتضمن أي تصويت.
+- برومبت الاتساق الذاتي مقابل التقنيات الأخرى
+- تشغيل واحد، تكلفة 1×، المهام البسيطة
+- تشغيل واحد مع استدلال، مخرج أطول، مهام متوسطة
+- 5–20 تشغيلاً مع تصويت، تكلفة 5–20×، استدلال صعب
+- 3–5 نماذج، تكلفة 3–5×، كشف انحيازات النموذج
+- 5 عينات × 3 نماذج، تكلفة 15×، أوسع تغطية لأنماط الفشل
+- /images/self-consistency-prompting-overview-hero-pt.webp
+- Self-Consistency Prompting: Gere Múltiplas Respostas, Escolha a Mais Consistente
+- **O self-consistency prompting amostra vários caminhos de raciocínio independentes para a mesma pergunta e seleciona a resposta que aparece com mais frequência.** Em vez de confiar em uma única resposta, que pode estar errada, você faz a pergunta várias vezes com temperatura mais alta e deixa a vota
+- **O self-consistency prompting faz ao modelo a mesma pergunta várias vezes com temperatura acima de zero e escolhe a resposta majoritária. No artigo original, 40 amostras levaram o PaLM-540B no GSM8K de 56,5% para 74,4%. Custo: uma resposta completa por amostra.**
+- Desenvolvedores criando pipelines de raciocínio de IA confiáveis, analistas tomando decisões críticas com IA, pesquisadores em prompt engineering
+- Self-Consistency Prompting: Escolha a Melhor Resposta
+- O self-consistency prompting amostra vários caminhos de raciocínio e escolhe a resposta majoritária. No artigo original, o GSM8K subiu de 56,5% para 74,4%.
+- Uma resposta de IA pode estar errada. Amostre vários caminhos de raciocínio e escolha a resposta majoritária: o artigo original relata o PaLM-540B de 56,5% para 74,4% no GSM8K.
+- Self-consistency: faça ao modelo a mesma pergunta várias vezes com temperatura acima de 0 e escolha a resposta majoritária. GSM8K segundo o artigo: 56,5% para 74,4%.
+- Self-Consistency Prompting
+- **Técnica:** Gere 5–20 caminhos de raciocínio independentes para a mesma pergunta, depois selecione a resposta mais frequente por votação por maioria.
+- **Artigo:** Wang et al. (2023), "Self-Consistency Improves Chain of Thought Reasoning in Language Models," ICLR 2023.
+- **Resultado principal (segundo o artigo):** o PaLM-540B no GSM8K subiu de 56,5% (chain-of-thought guloso) para 74,4% (self-consistency, 40 caminhos amostrados), um ganho de 17,9 pontos.
+- **Requisito de temperatura:** deve ser maior que 0 (com temperatura 0 as saídas são quase idênticas, o que anula o propósito); o artigo amostrou com T=0,5–0,7.
+- **Número de amostras:** o artigo sugere começar com 5 ou 10 caminhos, porque o desempenho satura rapidamente.
+- **Custo:** 5–20× mais tokens por tarefa; justificado apenas para raciocínio de alto risco onde precisão importa mais que custo.
+- Self-Consistency Prompting: Gere Múltiplas Respostas, Escolha a Mais Consistente
+- O self-consistency prompting melhora a precisão da IA em matemática, lógica e análise gerando múltiplos caminhos de raciocínio e selecionando a resposta majoritária.
+- https://www.promptquorum.com/pt/prompt-engineering/self-consistency-prompting
+- self-consistency prompting
+- https://www.linkedin.com/in/hanskuepper/
+- https://www.promptquorum.com
+- Grandes Modelos de Linguagem
+- https://www.promptquorum.com
+- **Self-consistency** amostra 5–20 respostas ao mesmo prompt e escolhe a resposta majoritária, usando a concordância entre tentativas como sinal de confiabilidade.
+- A técnica foi introduzida por Wang et al. (2023). O artigo relata o PaLM-540B no GSM8K subindo de 56,5% (chain-of-thought guloso) para 74,4% (self-consistency, 40 caminhos amostrados).
+- Use temperatura mais alta (0,7–1,0) para gerar caminhos de raciocínio diversos — uma temperatura próxima de 0 produz saídas quase idênticas, anulando o propósito.
+- Melhor para: matemática, lógica, análise de múltiplos passos e qualquer tarefa onde execuções únicas sejam observavelmente instáveis.
+- Trade-off: 5–20× mais tokens consumidos por tarefa — use apenas quando precisão importa mais que custo.
+- PromptQuorum estende esse conceito entre modelos: em vez de amostrar um modelo várias vezes, despacha para vários modelos e compara o consenso.
+- Self-consistency captura instabilidade de amostragem; consenso multi-modelo captura vieses específicos do modelo. Combinar ambos cobre mais modos de falha.
+- O que é Self-Consistency Prompting
+- O self-consistency prompting executa a mesma pergunta várias vezes com temperatura diferente de zero e fica com a resposta mais frequente, usando a concordância entre tentativas independentes como indício de acerto.
+- Faça a mesma pergunta cinco vezes e fique com a resposta que se repete. Um modelo pode se convencer de uma resposta errada uma vez; é bem menos provável que cometa o mesmo erro cinco vezes seguidas.
+- **Self-consistency prompting significa amostrar várias respostas independentes ao mesmo prompt e selecionar a conclusão mais consistente.** Em vez de um único chain of thought, você obtém múltiplos, potencialmente diferentes caminhos.
+- A ideia é simples: se o modelo raciocina de várias maneiras diferentes e a maioria dos caminhos converge para a mesma resposta, essa resposta é mais confiável do que uma única execução. Se os caminhos divergem, você sabe que o problema é ambíguo ou difícil e precisa de revisão mais detalhada.
+- O self-consistency foi introduzido por Wang et al. (ICLR 2023) e obteve ganhos de precisão em benchmarks de raciocínio aritmético e de senso comum. A técnica aproveita um princípio básico da estatística: o consenso de muitas estimativas independentes é mais confiável do que uma única estimativa.
+- Por que o Self-Consistency Prompting Importa
+- **O self-consistency prompting importa porque modelos de linguagem podem ser instáveis em tarefas de raciocínio difícil — pequenas mudanças na amostragem podem inverter a resposta.** Ao examinar um conjunto de tentativas em vez de uma, você reduz o impacto de qualquer alucinação ou erro isolado.
+- Problemas de matemática e lógica.
+- Questões analíticas de múltiplos passos.
+- Decisões com trade-offs sutis onde pequenos erros de raciocínio mudam o resultado.
+- Qualquer raciocínio específico de domínio onde a precisão de passagem única esteja abaixo de 90% (regra prática).
+- Você não precisa comparar manualmente 10 saídas. Adicione uma etapa de agregação final: cole todas as N respostas em um novo prompt e pergunte "Estas são 10 respostas para a mesma pergunta. Qual resposta aparece com mais frequência? Declare a resposta de consenso e seu nível de confiança." O modelo 
+- Wang et al. (2023) compararam o self-consistency (40 caminhos de raciocínio amostrados por pergunta, votação por maioria) com a decodificação gulosa de chain-of-thought em benchmarks aritméticos. A tabela mostra os resultados do PaLM-540B relatados no artigo; não os reproduzimos.
+- Os ganhos são maiores onde o chain-of-thought sozinho é mais fraco (GSM8K +17,9, AQuA +12,5 pontos) e pequenos onde já é forte (AddSub +1,8). O resumo do artigo também cita +6,4 no StrategyQA e +3,9 no ARC-challenge. São modelos e configurações de 2022, então não preveem o ganho na sua tarefa nem em
+- No GSM8K, o PaLM-540B subiu de 56,5% (chain-of-thought guloso) para 74,4% (self-consistency) segundo o artigo, sem fine-tuning nem dados de treino extras: apenas amostragem e votação. Os números vêm do artigo, não de medições nossas.
+- Como o Self-Consistency Prompting Funciona na Prática
+- **Na prática, o self-consistency prompting segue um padrão de duas fases: gerar respostas diversas e depois agregá-las.** Você mantém o prompt da tarefa igual, mas permite aleatoriedade para que o modelo explore diferentes caminhos de raciocínio.
+- Use um prompt de estilo raciocínio (frequentemente com instruções de chain-of-thought) e defina a temperatura em 0,7–1,0 para que o modelo produza explicações variadas. A temperatura controla a aleatoriedade: perto de 0 = quase sempre a mesma resposta, valores mais altos = respostas mais diversas.
+- Execute o mesmo prompt várias vezes (por exemplo 5–20) e colete todas as respostas finais. Cada execução deve ser independente — amostras de temperatura diferentes, não resultados em cache.
+- Agregue: conte qual resposta aparece com mais frequência, ou agrupe respostas similares. Use a resposta majoritária como resultado final.
+- Opcionalmente, peça ao modelo para reconciliar desacordos: "Estas são 10 respostas para a mesma pergunta. Qual aparece com mais frequência? Razões para desacordo?" Isso adiciona metadados de confiança.
+- Exemplo resolvido: cinco amostras, uma votação
+- **O self-consistency tem três passos: amostrar várias respostas, extrair a resposta final de cada uma e contar os votos.** As cinco respostas abaixo são ilustrativas e não uma execução medida de um modelo.
+- Pergunta: "Em uma caixa cabem 12 canetas. Quantas caixas você precisa para 60 canetas? Termine com Resposta: N." Quatro das cinco amostras dizem 5 e uma diz 4, então a votação por maioria retorna 5.
+- A votação só funciona quando as respostas finais podem ser comparadas, como um número ou a letra de uma múltipla escolha. Para texto aberto, como resumos ou código, a [Universal Self-Consistency](https://arxiv.org/abs/2311.17311) (Chen et al., 2023) pede a um modelo que escolha o candidato mais cons
+- Self-Consistency vs Consenso Multi-Modelo
+- Self-consistency amostra o MESMO modelo várias vezes. Consenso multi-modelo amostra DIFERENTES modelos uma vez cada. Ambos aplicam o mesmo princípio — votação por maioria sobre caminhos de raciocínio diversos — mas capturam diferentes modos de falha.
+- PromptQuorum habilita consenso multi-modelo nativamente — despacha um prompt para vários modelos e compara. Para decisões críticas, combine ambos: execute self-consistency dentro do seu modelo principal E confira a resposta de consenso com um segundo modelo.
+- Self-consistency (modelo único)
+- Mesmo prompt, mesmo modelo, 5–20 execuções em T=0,7+
+- Instabilidade de amostragem, erros aleatórios
+- Viés sistemático do modelo (mesmo viés em cada amostra)
+- Mesmo prompt, modelos diferentes, 1 execução cada
+- Vieses específicos do modelo, pontos cegos arquiteturais
+- Todos os modelos podem compartilhar a mesma lacuna de dados de treinamento
+- Combinado (maior cobertura)
+- Vários modelos × várias amostras cada
+- Tanto erros aleatórios QUANTO vieses sistemáticos
+- Custo: N modelos × M amostras = N×M chamadas de API
+- Quando Usar Self-Consistency Prompting
+- **Você deve usar self-consistency prompting quando o custo de uma resposta errada é alto e a tarefa envolve raciocínio não trivial.** Ele troca computação e latência por maior robustez.
+- Questões analíticas que impulsionam decisões de negócios ou técnicas.
+- Tarefas de codificação complexas onde erros lógicos são custosos.
+- Raciocínio educacional ou de estilo exame onde as etapas intermediárias importam.
+- Qualquer fluxo de trabalho onde você já observou que execuções únicas são instáveis.
+- Problemas de matemática, quebra-cabeças lógicos, síntese de pesquisa, análise financeira.
+- Resposta única (linha de base)
+- Tarefas simples, baixo risco
+- Matemática, lógica, passo a passo
+- Raciocínio difícil, alto risco
+- Até +17,9 pts no GSM8K (artigo)
+- Capturar vieses específicos do modelo
+- Maior cobertura de falhas
+- Self-consistency com temperatura 0 é inútil — as amostras saem quase idênticas. Defina a temperatura acima de 0; o artigo amostrou com T=0,5-0,7, e 0,7 é um ponto de partida comum. Temperatura 0 é um erro de implementação frequente.
+- Erros Comuns com Self-Consistency Prompting
+- Aqui estão as armadilhas que prejudicam o self-consistency e como evitá-las:
+- **Usar temperatura 0 (modo determinístico).** Por que prejudica: as amostras são quase idênticas. Votar entre 10 respostas quase iguais diz muito pouco. Solução: defina temperatura em 0,7–1,0 para gerar caminhos de raciocínio diversos.
+- **Usar self-consistency para perguntas factuais simples.** Por que prejudica: "Qual é a capital da França?" produz "Paris" sempre. Você gastou 10× os tokens sem ganho de precisão. Solução: reserve self-consistency para tarefas onde a precisão de passagem única esteja abaixo de 90% (regra prática).
+- **Gerar poucas amostras (2–3).** Por que prejudica: com 2 amostras que divergem, você não tem desempate. Com 3, uma divisão 2–1 dá um consenso fraco. Solução: use pelo menos 5 amostras; o artigo sugere começar com 5 ou 10 caminhos, pois a maior parte do ganho vem cedo.
+- **Votar no texto completo da resposta em vez da resposta final.** Por que prejudica: duas respostas podem chegar à mesma conclusão por caminhos de raciocínio completamente diferentes. A comparação de texto diz que são diferentes; a comparação de respostas diz que concordam. Solução: extraia apenas a
+- Self-Consistency Prompting no PromptQuorum
+- **PromptQuorum é uma ferramenta de despacho de IA multi-modelo que complementa naturalmente o self-consistency prompting ao permitir que você gere e compare múltiplas respostas facilmente.** Você pode tratar "várias execuções de um modelo" e "vários modelos em um prompt" como duas camadas de verific
+- Com PromptQuorum, você pode:
+- Reutilizar um framework focado em raciocínio (como TRACE ou APE) e executá-lo várias vezes por modelo para coletar cadeias de pensamento diversas.
+- Executar o mesmo prompt de raciocínio em vários modelos em paralelo para ver se convergem para a mesma resposta.
+- Salvar fluxos de trabalho de self-consistency como templates para que sua equipe possa aplicar repetidamente "amostrar várias vezes, depois agregar".
+- Como Usar Self-Consistency Prompting
+- **Para tarefas de raciocínio complexas, gere múltiplas saídas (5–10) do mesmo prompt com diferentes sementes aleatórias.** Faça a mesma pergunta ao modelo 5 vezes. Você obterá 5 respostas diferentes.
+- **Analise as saídas para encontrar padrões consistentes (o "consenso").** Se 4 de 5 respostas concordam em uma resposta, esse acordo é seu sinal de confiança. Se as 5 divergem, a tarefa é ambígua ou o prompt precisa de refinamento.
+- **Use self-consistency para sinalizar possíveis alucinações em tarefas de pesquisa e conhecimento.** Se você perguntar "Qual é a capital da França?" e 3 respostas disserem "Paris" enquanto 2 disserem "Lyon", a maioria (Paris) é a sua resposta candidata. Se as respostas se espalharem por muitas cidad
+- **Defina a temperatura (T) mais alta (0,7–1,0) para incentivar saídas diversas.** Com T = 0 você obtém quase a mesma saída toda vez, anulando o propósito. O self-consistency precisa de variação para encontrar consenso.
+- **Implemente self-consistency em pipelines de produção onde o custo permitir.** Executar 5–10× mais gerações é caro, mas para análises de alto risco, como síntese de pesquisa, o sinal de consenso pode justificar o custo. Decisões médicas, jurídicas e financeiras continuam exigindo a revisão de um pr
+- [Chain-of-Thought Prompting](/pt/prompt-engineering/chain-of-thought-prompting) — a técnica de raciocínio de caminho único que o self-consistency estende a vários caminhos
+- [Tree-of-Thought e ReAct](/pt/prompt-engineering/tree-of-thought-and-react) — abordagens de raciocínio ramificado relacionadas ao self-consistency
+- [Prompt Injection e Segurança](/pt/prompt-engineering/prompt-injection-and-security) — considerações de segurança ao implementar pipelines de várias amostras
+- [Temperatura e Top-P](/pt/prompt-engineering/temperature-and-top-p-control-ai-creativity) — os parâmetros de amostragem que fazem o self-consistency funcionar
+- [Prompt Chaining](/pt/prompt-engineering/prompt-chaining) — fluxos de várias etapas em que o self-consistency pode ser aplicado a cada passo
+- [Alucinações de IA: Como detectar e parar](/pt/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — o self-consistency como método de detecção de alucinações
+- [Wang et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." ICLR 2023. arXiv:2203.11171](https://arxiv.org/abs/2203.11171) — o artigo fundamental que introduz o self-consistency com votação por maioria sobre caminhos de raciocínio
+- [Wei et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — o artigo de chain-of-thought sobre o qual o self-consistency se apoia
+- [Brown et al. (2020). "Language Models are Few-Shot Learners." NeurIPS 2020. arXiv:2005.14165](https://arxiv.org/abs/2005.14165) — trabalho fundamental sobre aprendizado em contexto que viabiliza tanto o CoT quanto o self-consistency
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — estende a ideia a respostas livres deixando um modelo escolher entre os candidatos
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — apresenta o self-translate prompting, uma técnica diferente
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — informa que este modelo rejeita os ajustes temperature, top_p e top_k
+- O que é self-consistency prompting?
+- O self-consistency prompting é uma técnica em que você gera várias respostas independentes para a mesma pergunta — cada uma com seu próprio caminho de raciocínio — e seleciona a resposta que aparece com mais frequência. Em vez de confiar em uma única resposta de IA, você confia no consenso de várias
+- Quantas amostras preciso para self-consistency?
+- Para a maioria das tarefas, comece com 5–10 amostras. O artigo original observa que o desempenho satura rapidamente conforme se adicionam caminhos e sugere começar com 5 ou 10; cada amostra extra custa uma resposta completa a mais. Comece com 5; aumente para 10–20 só em decisões de alto risco.
+- O self-consistency funciona em tarefas simples?
+- Não de forma significativa. Para buscas factuais, classificação simples ou textos curtos, uma única resposta quase sempre é suficiente e muito mais barata. Como regra prática (nossa heurística, não um número do artigo), o self-consistency agrega valor principalmente em tarefas em que a precisão do m
+- Qual temperatura devo usar para self-consistency?
+- Defina a temperatura em 0,7–1,0. A técnica requer caminhos de raciocínio diversos — se a temperatura for 0 (quase determinístico), as amostras saem quase idênticas e a votação diz pouco. Temperatura mais alta cria a variação que torna a votação por maioria informativa.
+- Quanto mais custa o self-consistency?
+- Aproximadamente 5–20× mais tokens por tarefa, já que você gera de 5 a 20 respostas completas em vez de uma. Para uma resposta que custa US$ 0,01, self-consistency com 10 amostras custa US$ 0,10. Isso pode se justificar em análises de alto risco, mas é desperdício em tarefas de rotina. Em decisões mé
+- Self-consistency é o mesmo que amostragem "best-of-N"?
+- Parecido, mas não idêntico. Best-of-N gera N respostas e seleciona a melhor (geralmente por um avaliador de qualidade). Self-consistency gera N caminhos de raciocínio e seleciona a RESPOSTA mais comum — a votação é sobre a conclusão, não sobre a qualidade. Self-consistency não precisa de um avaliado
+- Posso usar self-consistency com chain-of-thought prompting?
+- Sim — esta é a combinação usada no artigo original. Cada uma das suas N amostras usa raciocínio chain-of-thought, produzindo um rastro de raciocínio completo mais uma resposta final. Você então vota nas respostas finais de todos os N rastros. Os caminhos de raciocínio podem diferir, mas se a maioria
+- Como o PromptQuorum se relaciona com self-consistency?
+- PromptQuorum aplica o mesmo princípio de consenso entre diferentes modelos, em vez de dentro de um só. Em vez de perguntar ao mesmo modelo 10 vezes, você pergunta a 5 modelos diferentes uma vez cada e compara as respostas. Onde concordam, a confiança é alta. Onde divergem, a afirmação precisa de ver
+- Por que recebo saídas idênticas com temperatura 0,7?
+- As causas comuns são uma pergunta fácil em que o modelo está muito seguro, um ajuste restritivo de top-p ou top-k, uma seed fixa, uma resposta em cache ou um valor de temperatura que não chega ao modelo. Confira a requisição que você realmente envia. Alguns modelos atuais, por exemplo o Claude Sonne
+- Qual é a diferença entre self-consistency e self-translate prompting?
+- Eles resolvem problemas diferentes. O self-consistency amostra várias respostas e fica com a maioria. No self-translate prompting, apresentado por Etxaniz et al. (2023), um modelo multilíngue primeiro traduz ele mesmo para o inglês uma entrada em outro idioma e depois trabalha sobre a tradução. Dá p
+- O que é self-consistency prompting?
+- O self-consistency prompting é uma técnica em que você gera várias respostas independentes para a mesma pergunta — cada uma com seu próprio caminho de raciocínio — e seleciona a resposta que aparece com mais frequência. Em vez de confiar em uma única resposta de IA, você confia no consenso de várias
+- Quantas amostras preciso para self-consistency?
+- Para a maioria das tarefas, comece com 5–10 amostras. O artigo original observa que o desempenho satura rapidamente conforme se adicionam caminhos e sugere começar com 5 ou 10; cada amostra extra custa uma resposta completa a mais. Comece com 5; aumente para 10–20 só em decisões de alto risco.
+- O self-consistency funciona em tarefas simples?
+- Não de forma significativa. Para buscas factuais, classificação simples ou textos curtos, uma única resposta quase sempre é suficiente e muito mais barata. Como regra prática (nossa heurística, não um número do artigo), o self-consistency agrega valor principalmente em tarefas em que a precisão do m
+- Qual temperatura devo usar para self-consistency?
+- Defina a temperatura em 0,7–1,0. A técnica requer caminhos de raciocínio diversos — se a temperatura for 0 (quase determinístico), as amostras saem quase idênticas e a votação diz pouco. Temperatura mais alta cria a variação que torna a votação por maioria informativa.
+- Quanto mais custa o self-consistency?
+- Aproximadamente 5–20× mais tokens por tarefa, já que você gera de 5 a 20 respostas completas em vez de uma. Para uma resposta que custa US$ 0,01, self-consistency com 10 amostras custa US$ 0,10. Isso pode se justificar em análises de alto risco, mas é desperdício em tarefas de rotina. Em decisões mé
+- Self-consistency é o mesmo que amostragem "best-of-N"?
+- Parecido, mas não idêntico. Best-of-N gera N respostas e seleciona a melhor (geralmente por um avaliador de qualidade). Self-consistency gera N caminhos de raciocínio e seleciona a RESPOSTA mais comum — a votação é sobre a conclusão, não sobre a qualidade. Self-consistency não precisa de um avaliado
+- Posso usar self-consistency com chain-of-thought prompting?
+- Sim — esta é a combinação usada no artigo original. Cada uma das suas N amostras usa raciocínio chain-of-thought, produzindo um rastro de raciocínio completo mais uma resposta final. Você então vota nas respostas finais de todos os N rastros. Os caminhos de raciocínio podem diferir, mas se a maioria
+- Como o PromptQuorum se relaciona com self-consistency?
+- PromptQuorum aplica o mesmo princípio de consenso entre diferentes modelos, em vez de dentro de um só. Em vez de perguntar ao mesmo modelo 10 vezes, você pergunta a 5 modelos diferentes uma vez cada e compara as respostas. Onde concordam, a confiança é alta. Onde divergem, a afirmação precisa de ver
+- Por que recebo saídas idênticas com temperatura 0,7?
+- As causas comuns são uma pergunta fácil em que o modelo está muito seguro, um ajuste restritivo de top-p ou top-k, uma seed fixa, uma resposta em cache ou um valor de temperatura que não chega ao modelo. Confira a requisição que você realmente envia. Alguns modelos atuais, por exemplo o Claude Sonne
+- Qual é a diferença entre self-consistency e self-translate prompting?
+- Eles resolvem problemas diferentes. O self-consistency amostra várias respostas e fica com a maioria. No self-translate prompting, apresentado por Etxaniz et al. (2023), um modelo multilíngue primeiro traduz ele mesmo para o inglês uma entrada em outro idioma e depois trabalha sobre a tradução. Dá p
+- Self-Consistency Prompting vs Outras Técnicas
+- Resposta única (linha de base)
+- Uma execução, 1× custo, tarefas simples
+- Uma execução com raciocínio, saída maior, tarefas moderadas
+- 5–20 execuções com votação, custo 5–20×, raciocínio difícil
+- 3–5 modelos, 3–5× custo, capturar vieses do modelo
+- 5 amostras × 3 modelos, 15× custo, maior cobertura de falhas
+- /images/self-consistency-prompting-overview-hero-fr.webp
+- Self-Consistency Prompting : Plusieurs Réponses, Choisir le Consensus
+- **Le Self-Consistency Prompting échantillonne plusieurs chemins de raisonnement indépendants pour la même question, puis sélectionne la réponse qui revient le plus souvent.** Au lieu de faire confiance à une seule réponse, qui peut être fausse, vous posez la question plusieurs fois à température plu
+- **Le Self-Consistency Prompting pose plusieurs fois la même question au modèle à une température supérieure à zéro, puis retient la réponse majoritaire. Dans l\'article original, 40 échantillons ont fait passer PaLM-540B de 56.5% à 74.4% sur GSM8K. Coût : une réponse complète par échantillon.**
+- Développeurs créant des pipelines IA fiables, analystes prenant des décisions critiques avec l\'IA, chercheurs en ingénierie de prompts
+- Self-Consistency Prompting : générer 5-20 réponses
+- Le Self-Consistency Prompting échantillonne des chemins de raisonnement et retient la réponse majoritaire. Dans l\'article, GSM8K passe de 56.5% à 74.4%.
+- Une réponse IA peut être fausse. Échantillonnez plusieurs chemins de raisonnement et retenez la réponse majoritaire : l\'article original rapporte PaLM-540B de 56.5% à 74.4% sur GSM8K.
+- Self-Consistency : posez au modèle la même question plusieurs fois à température supérieure à 0, retenez la réponse majoritaire. GSM8K selon l\'article : 56.5% à 74.4%.
+- Self-Consistency Prompting
+- **Technique :** Générez 5–20 chemins de raisonnement indépendants pour la même question, puis sélectionnez la réponse la plus fréquente par vote majoritaire.
+- **Article :** Wang et al. (2023), "Self-Consistency Improves Chain of Thought Reasoning in Language Models," ICLR 2023.
+- **Résultat clé (selon l\'article) :** PaLM-540B sur GSM8K est passé de 56.5% (chaîne de pensée gloutonne) à 74.4% (Self-Consistency, 40 chemins échantillonnés), soit +17.9 points.
+- **Exigence de température :** doit être supérieure à 0 (à température 0, les sorties sont quasi identiques, ce qui annule l\'intérêt) ; l\'article a échantillonné avec T=0.5–0.7.
+- **Nombre d\'échantillons :** l\'article suggère de commencer avec 5 ou 10 chemins, car la performance sature vite.
+- **Coût :** 5–20× plus de tokens par tâche ; justifié uniquement pour le raisonnement à enjeux élevés où la précision prime sur le coût.
+- Self-Consistency Prompting : Plusieurs Réponses, Choisir le Consensus
+- Le Self-Consistency Prompting améliore la précision de l\'IA en mathématiques, logique et analyse en générant plusieurs chemins de raisonnement et en sélectionnant la réponse majoritaire.
+- https://www.promptquorum.com/fr/prompt-engineering/self-consistency-prompting
+- Self-Consistency Prompting
+- https://www.linkedin.com/in/hanskuepper/
+- https://www.promptquorum.com
+- Modèles de Langage de Grande Taille
+- https://www.promptquorum.com
+- **Self-Consistency** échantillonne 5–20 réponses au même prompt et retient la réponse majoritaire, l\'accord entre tentatives servant de signal de fiabilité.
+- La technique a été introduite par Wang et al. (2023). L\'article rapporte que PaLM-540B sur GSM8K passe de 56.5% (chaîne de pensée gloutonne) à 74.4% (Self-Consistency, 40 chemins échantillonnés).
+- Utilisez une température plus élevée (0.7–1.0) pour générer des chemins de raisonnement distincts — une température proche de 0 produit des outputs quasi identiques, annulant l\'objectif.
+- Idéal pour : mathématiques, logique, analyse multi-étapes et toute tâche où les passages uniques sont observablement instables.
+- Compromis : 5–20× plus de tokens consommés par tâche — utilisez uniquement quand la précision compte plus que le coût.
+- PromptQuorum étend ce concept à plusieurs modèles : au lieu de sampler un modèle plusieurs fois, envoyez à plusieurs modèles et comparez le consensus.
+- Self-Consistency capture l\'instabilité d\'échantillonnage ; le consensus multi-modèle capture les biais modèle-spécifiques. Combiner les deux couvre davantage de modes de défaillance.
+- Qu\'est-ce que le Self-Consistency Prompting ?
+- Le self-consistency prompting exécute la même question plusieurs fois à une température non nulle et retient la réponse la plus fréquente, l\'accord entre tentatives indépendantes servant d\'indice de justesse.
+- Posez cinq fois la même question et gardez la réponse qui revient. Un modèle peut se persuader d\'une réponse fausse une fois ; qu\'il commette la même erreur cinq fois d\'affilée est bien moins probable.
+- **Le Self-Consistency Prompting signifie sampler plusieurs réponses indépendantes au même prompt et sélectionner la conclusion la plus cohérente.** Au lieu d\'une seule chaîne de pensée, vous obtenez plusieurs chemins potentiellement différents.
+- L\'idée est simple : si le modèle raisonne de plusieurs façons différentes et que la plupart des chemins convergent vers la même réponse, cette réponse est plus fiable qu\'un seul passage. Si les chemins divergent, le problème est ambigu ou difficile et nécessite un examen plus approfondi.
+- Self-Consistency a été introduit par Wang et al. (ICLR 2023) et a obtenu des gains de précision sur des benchmarks de raisonnement arithmétique et de bon sens. La technique repose sur un principe statistique fondamental : le consensus de nombreuses estimations indépendantes est plus fiable qu\'une e
+- Pourquoi le Self-Consistency Prompting est important
+- **Le Self-Consistency Prompting est important car les modèles de langage peuvent être instables sur les tâches de raisonnement difficile—les petites variations d\'échantillonnage peuvent inverser la réponse.** En examinant plusieurs tentatives au lieu d\'une, vous réduisez l\'impact de toute halluci
+- Énigmes mathématiques et logiques.
+- Questions analytiques multi-étapes.
+- Décisions avec compromis subtils où les petites erreurs de raisonnement changent l\'issue.
+- Toute tâche de raisonnement spécifique au domaine où la précision d\'un passage unique est observablement inférieure à 90% (règle générale).
+- Vous n\'avez pas besoin de comparer manuellement 10 outputs. Ajoutez une étape d\'agrégation finale : collez tous les N réponses dans un nouveau prompt et demandez : "Voici 10 réponses à la même question. Quelle réponse apparaît le plus souvent ? Donnez la réponse consensuelle et votre niveau de con
+- Ce que rapporte l\'article
+- Wang et al. (2023) ont comparé Self-Consistency (40 chemins de raisonnement échantillonnés par question, vote majoritaire) au décodage glouton avec chaîne de pensée sur des benchmarks arithmétiques. Le tableau montre les résultats PaLM-540B rapportés dans l\'article ; nous ne les avons pas reproduit
+- Les gains sont les plus élevés là où la chaîne de pensée seule est la plus faible (GSM8K +17.9, AQuA +12.5 points) et faibles là où elle est déjà forte (AddSub +1.8). Le résumé de l\'article cite aussi +6.4 sur StrategyQA et +3.9 sur ARC-challenge. Ce sont des modèles et des réglages de 2022 : ils n
+- Sur GSM8K, PaLM-540B est passé de 56.5% (chaîne de pensée gloutonne) à 74.4% (Self-Consistency) selon l\'article, sans fine-tuning ni données d\'entraînement supplémentaires : seulement de l\'échantillonnage et du vote. Les chiffres viennent de l\'article, pas de nos propres mesures.
+- Comment fonctionne le Self-Consistency Prompting en pratique
+- **En pratique, le Self-Consistency Prompting suit un schéma en deux phases : générer des réponses distinctes, puis les agréger.** Vous conservez le même prompt de tâche, mais permettez la variation aléatoire pour que le modèle explore différents chemins de raisonnement.
+- Utilisez un prompt orienté raisonnement (souvent avec des instructions de chaîne de pensée) et définissez la température à 0.7–1.0 pour que le modèle produise des explications variées. La température contrôle l\'aléatoire : proche de 0 = presque la même réponse à chaque fois, valeurs plus élevées = 
+- Exécutez le même prompt plusieurs fois (par exemple 5–20 fois) et collectez toutes les réponses finales. Chaque passage doit être indépendant — différents échantillons de température, pas de résultats en cache.
+- Agrégez : comptez quelle réponse apparaît le plus fréquemment, ou clusterisez des réponses similaires. Utilisez la réponse majoritaire comme résultat final.
+- Optionnellement, demandez au modèle de réconcilier les désaccords : "Voici 10 réponses à la même question. Laquelle apparaît le plus fréquemment ? Des raisons aux désaccords ?" Cela ajoute des métadonnées de confiance.
+- Exemple détaillé : cinq échantillons, un vote
+- **Le Self-Consistency se déroule en trois étapes : échantillonner plusieurs réponses, extraire la réponse finale de chacune et compter les votes.** Les cinq réponses ci-dessous sont illustratives et ne proviennent pas d’une exécution mesurée d’un modèle.
+- Question : « Une boîte contient 12 stylos. Combien de boîtes faut-il pour 60 stylos ? Terminez par Réponse : N. » Quatre échantillons sur cinq répondent 5 et un répond 4 : le vote majoritaire renvoie donc 5.
+- Le vote ne fonctionne que si les réponses finales sont comparables, par exemple un nombre ou la lettre d’un choix multiple. Pour du texte libre, comme un résumé ou du code, [Universal Self-Consistency](https://arxiv.org/abs/2311.17311) (Chen et al., 2023) demande plutôt à un modèle de choisir le can
+- Self-Consistency vs Consensus Multi-Modèle
+- Self-Consistency échantillonne le MÊME modèle plusieurs fois. Le consensus multi-modèle échantillonne DIFFÉRENTS modèles chacun une fois. Les deux appliquent le même principe — vote majoritaire sur différents chemins de raisonnement — mais ils capturent différents modes de défaillance.
+- PromptQuorum active le consensus multi-modèle nativement — envoyez un prompt à plusieurs modèles et comparez. Pour les décisions critiques, combinez les deux : lancez Self-Consistency dans votre modèle principal ET vérifiez la réponse consensuelle contre un deuxième modèle.
+- Self-Consistency (modèle unique)
+- Même prompt, même modèle, 5–20 passages à T=0.7+
+- Instabilité d\'échantillonnage, erreurs aléatoires
+- Biais systématique du modèle (même biais dans chaque échantillon)
+- Même prompt, modèles différents, 1 passage chacun
+- Biais modèle-spécifiques, angles morts architecturaux
+- Tous les modèles peuvent partager la même lacune dans les données d\'entraînement
+- Combiné (couverture la plus large)
+- Plusieurs modèles × plusieurs échantillons chacun
+- Erreurs aléatoires ET biais systématiques
+- Coût : N modèles × M échantillons = N×M appels API
+- Quand utiliser le Self-Consistency Prompting
+- **Utilisez le Self-Consistency Prompting quand le coût d\'une mauvaise réponse est élevé et que la tâche implique un raisonnement non trivial.** Il échange le temps de calcul et la latence pour une meilleure robustesse.
+- Les bons candidats incluent :
+- Questions analytiques pilotant des décisions commerciales ou techniques.
+- Tâches de programmation complexe où les erreurs logiques sont coûteuses.
+- Raisonnement de style éducatif ou examen où les étapes intermédiaires importent.
+- Tout workflow où vous avez déjà observé que les passages uniques sont instables.
+- Problèmes mathématiques, énigmes logiques, synthèse de recherche, analyse financière.
+- Réponse unique (baseline)
+- Tâches simples, basse priorité
+- 1 appel, sortie plus longue
+- Math, logique, par étapes
+- Référence dans l\'article
+- Raisonnement difficile, haute priorité
+- Jusqu\'à +17.9 pts sur GSM8K (article)
+- Capturer biais modèle-spécifiques
+- Couverture maximale des défaillances
+- Self-Consistency à température 0 est inutile — les échantillons sont quasi identiques. Définissez la température au-dessus de 0 ; l\'article a échantillonné à T=0.5-0.7, et 0.7 est un point de départ courant. La température 0 est une erreur d\'implémentation fréquente.
+- Erreurs courantes avec le Self-Consistency Prompting
+- Voici les pièges qui sapent Self-Consistency et comment les éviter :
+- **Utiliser température 0 (mode déterministe).** Pourquoi ça nuit : Les échantillons sont quasi identiques. Voter sur 10 réponses presque pareilles ne vous apprend presque rien. Solution : Définissez la température à 0.7–1.0 pour générer des chemins de raisonnement distincts.
+- **Utiliser Self-Consistency pour des questions factuelles simples.** Pourquoi ça nuit : "Quelle est la capitale de la France ?" produit "Paris" à chaque fois. Vous avez dépensé 10× les tokens pour aucun gain de précision. Solution : Réservez Self-Consistency aux tâches où la précision d\'un passage 
+- **Générer trop peu d\'échantillons (2–3).** Pourquoi ça nuit : Avec 2 échantillons qui divergent, vous n\'avez pas de départageur. Avec 3, une division 2-1 donne un consensus faible. Solution : Utilisez au moins 5 échantillons ; l\'article suggère de commencer avec 5 ou 10 chemins, car l\'essentiel 
+- **Voter sur le texte complet de la réponse au lieu de la réponse finale.** Pourquoi ça nuit : Deux réponses peuvent atteindre la même réponse via des chemins complètement différents. La comparaison de texte dit qu\'elles sont différentes ; la comparaison de réponse dit qu\'elles concordent. Solution
+- Self-Consistency Prompting dans PromptQuorum
+- **PromptQuorum est un outil de dispatch multi-modèle qui complète naturellement le Self-Consistency Prompting en vous permettant de générer et comparer facilement plusieurs réponses.** Vous pouvez traiter "plusieurs passages d\'un modèle" et "plusieurs modèles sur un prompt" comme deux couches de vé
+- Avec PromptQuorum, vous pouvez :
+- Réutiliser un framework orienté raisonnement (comme TRACE ou APE) et l\'exécuter plusieurs fois par modèle pour collecter des chaînes de pensée distinctes.
+- Exécuter le même prompt de raisonnement sur plusieurs modèles en parallèle pour voir s\'ils convergent vers la même réponse.
+- Enregistrer les workflows Self-Consistency comme templates, permettant à votre équipe d\'appliquer "sampler plusieurs fois, puis agréger" à plusieurs reprises sans concevoir le modèle de zéro.
+- Comment utiliser le Self-Consistency Prompting
+- **Pour les tâches de raisonnement complexe, générez plusieurs outputs (5–10) du même prompt avec différentes graines aléatoires.** Posez au modèle la même question 5 fois. Vous obtiendrez 5 réponses différentes.
+- **Analysez les outputs pour trouver des modèles cohérents (le "consensus").** Si 4 réponses sur 5 concordent sur une réponse, ce consensus est votre signal de confiance. Si les 5 divergent, la tâche est ambiguë ou le prompt a besoin de raffinement.
+- **Utilisez Self-Consistency pour repérer d\'éventuelles hallucinations dans les tâches de recherche et de connaissance.** Si vous demandez "Quelle est la capitale de la France ?" et 3 réponses disent "Paris" tandis que 2 disent "Lyon", la majorité (Paris) est votre réponse candidate. Si les réponses
+- **Définissez Température (T) plus élevée (0.7–1.0) pour encourager des outputs distincts.** Avec T = 0, vous obtenez presque le même output à chaque fois, annulant l\'objectif. Self-Consistency a besoin de variation pour trouver le consensus.
+- **Implémentez Self-Consistency dans les pipelines de production où le coût le permet.** Exécuter 5–10× plus de générations est cher, mais pour les analyses à enjeux élevés comme la synthèse de recherche, le signal de consensus peut justifier le coût. Les décisions médicales, juridiques et financière
+- [Chaîne de Pensée Prompting](/fr/prompt-engineering/chain-of-thought-prompting) — la technique de raisonnement à chemin unique que Self-Consistency étend à plusieurs chemins
+- [Tree-of-Thought et ReAct](/fr/prompt-engineering/tree-of-thought-and-react) — approches de raisonnement par branchement connexes à Self-Consistency
+- [Injection de Prompt et Sécurité](/fr/prompt-engineering/prompt-injection-and-security) — considérations de sécurité lors de l\'implémentation de pipelines multi-échantillons
+- [Température et Top-P](/fr/prompt-engineering/temperature-and-top-p-control-ai-creativity) — les paramètres d\'échantillonnage qui rendent Self-Consistency fonctionnel
+- [Prompt Chaining](/fr/prompt-engineering/prompt-chaining) — workflows multi-étapes où Self-Consistency peut être appliqué à chaque étape
+- [Hallucinations IA : Comment les détecter et les arrêter](/fr/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — Self-Consistency comme méthode de détection des hallucinations
+- [Wang et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." ICLR 2023. arXiv:2203.11171](https://arxiv.org/abs/2203.11171) — le papier fondateur introduisant Self-Consistency avec vote majoritaire sur les chemins de raisonnement
+- [Wei et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — le papier de chaîne de pensée sur lequel Self-Consistency s\'appuie
+- [Brown et al. (2020). "Language Models are Few-Shot Learners." NeurIPS 2020. arXiv:2005.14165](https://arxiv.org/abs/2005.14165) — travaux fondamentaux sur l\'apprentissage in-context qui activent CoT et Self-Consistency
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — étend l’idée aux réponses libres en laissant un modèle choisir parmi les candidats
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — présente le self-translate prompting, une technique différente
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — indique que ce modèle refuse les réglages temperature, top_p et top_k
+- Questions Fréquemment Posées
+- Qu\'est-ce que le Self-Consistency Prompting ?
+- Le Self-Consistency Prompting est une technique où vous générez plusieurs réponses indépendantes à la même question — chacune avec son propre chemin de raisonnement — puis retenez la réponse la plus fréquente. Au lieu de faire confiance à une seule réponse IA, vous vous fiez au consensus de plusieur
+- Combien d\'échantillons ai-je besoin pour Self-Consistency ?
+- Pour la plupart des tâches, commencez avec 5-10 échantillons. L\'article original note que la performance sature vite à mesure que l\'on ajoute des chemins et suggère de commencer avec 5 ou 10 ; chaque échantillon supplémentaire coûte une réponse complète en plus. Commencez avec 5 ; passez à 10-20 u
+- Self-Consistency fonctionne-t-il sur les tâches simples ?
+- Pas vraiment. Pour les recherches factuelles, la classification simple ou la production de texte court, une seule réponse est presque toujours suffisante et beaucoup moins chère. En règle générale (notre heuristique, pas un chiffre de l\'article), Self-Consistency apporte surtout de la valeur sur le
+- Quelle température dois-je utiliser pour Self-Consistency ?
+- Définissez la température à 0.7–1.0. La technique exige des chemins de raisonnement distincts — si la température est 0 (quasi déterministe), les échantillons sont quasi identiques et le vote apprend peu de chose. Une température plus élevée crée la variation qui rend le vote majoritaire informatif.
+- Combien coûte Self-Consistency en plus ?
+- Environ 5–20× plus de tokens par tâche, car vous générez 5–20 réponses complètes au lieu d\'une. Pour une réponse qui coûte $0.01, Self-Consistency à 10 échantillons coûte $0.10. Cela peut se justifier pour des analyses à enjeux élevés, mais c\'est du gaspillage pour les tâches routinières. Pour les
+- Self-Consistency est-elle la même chose que l\'échantillonnage "Best-of-N" ?
+- Similaire mais pas identique. Best-of-N génère N réponses et sélectionne la meilleure (souvent par un évaluateur de qualité). Self-Consistency génère N chemins de raisonnement et sélectionne la RÉPONSE la plus commune — le vote porte sur la conclusion, non sur la qualité. Self-Consistency n\'a pas b
+- Puis-je utiliser Self-Consistency avec le Chain-of-Thought Prompting ?
+- Oui — c\'est la combinaison utilisée dans l\'article original. Chacun de vos N échantillons utilise le raisonnement Chain-of-Thought, produisant une trace de raisonnement complète plus une réponse finale. Vous votez alors sur les réponses finales sur toutes les N traces. Les chemins de raisonnement 
+- Comment PromptQuorum se rapporte-t-il à Self-Consistency ?
+- PromptQuorum applique le même principe de consensus sur différents modèles au lieu d\'au sein d\'un modèle. Au lieu de demander au même modèle 10 fois, vous posez la question à 5 modèles différents une fois chacun et comparez leurs réponses. Là où ils s\'accordent, la confiance est élevée. Là où ils
+- Pourquoi obtient-on des sorties identiques à température 0.7 ?
+- Les causes courantes sont une question facile pour laquelle le modèle est très sûr, un réglage top-p ou top-k restrictif, une graine fixe, une réponse en cache ou une valeur de température qui n’atteint pas le modèle. Vérifiez la requête réellement envoyée. Certains modèles actuels, par exemple Clau
+- Quelle différence entre self-consistency et self-translate prompting ?
+- Ils répondent à des problèmes différents. Le self-consistency échantillonne plusieurs réponses et retient la majoritaire. Avec le self-translate prompting, présenté par Etxaniz et al. (2023), un modèle multilingue traduit d’abord lui-même en anglais une entrée rédigée dans une autre langue, puis tra
+- Qu\'est-ce que le Self-Consistency Prompting ?
+- Le Self-Consistency Prompting est une technique où vous générez plusieurs réponses indépendantes à la même question — chacune avec son propre chemin de raisonnement — puis retenez la réponse la plus fréquente. Au lieu de faire confiance à une seule réponse IA, vous vous fiez au consensus de plusieur
+- Combien d\'échantillons ai-je besoin pour Self-Consistency ?
+- Pour la plupart des tâches, commencez avec 5-10 échantillons. L\'article original note que la performance sature vite à mesure que l\'on ajoute des chemins et suggère de commencer avec 5 ou 10 ; chaque échantillon supplémentaire coûte une réponse complète en plus. Commencez avec 5 ; passez à 10-20 u
+- Self-Consistency fonctionne-t-il sur les tâches simples ?
+- Pas vraiment. Pour les recherches factuelles, la classification simple ou la production de texte court, une seule réponse est presque toujours suffisante et beaucoup moins chère. En règle générale (notre heuristique, pas un chiffre de l\'article), Self-Consistency apporte surtout de la valeur sur le
+- Quelle température dois-je utiliser pour Self-Consistency ?
+- Définissez la température à 0.7–1.0. La technique exige des chemins de raisonnement distincts — si la température est 0 (quasi déterministe), les échantillons sont quasi identiques et le vote apprend peu de chose. Une température plus élevée crée la variation qui rend le vote majoritaire informatif.
+- Combien coûte Self-Consistency en plus ?
+- Environ 5–20× plus de tokens par tâche, car vous générez 5–20 réponses complètes au lieu d\'une. Pour une réponse qui coûte $0.01, Self-Consistency à 10 échantillons coûte $0.10. Cela peut se justifier pour des analyses à enjeux élevés, mais c\'est du gaspillage pour les tâches routinières. Pour les
+- Self-Consistency est-elle la même chose que l\'échantillonnage "Best-of-N" ?
+- Similaire mais pas identique. Best-of-N génère N réponses et sélectionne la meilleure (souvent par un évaluateur de qualité). Self-Consistency génère N chemins de raisonnement et sélectionne la RÉPONSE la plus commune — le vote porte sur la conclusion, non sur la qualité. Self-Consistency n\'a pas b
+- Puis-je utiliser Self-Consistency avec le Chain-of-Thought Prompting ?
+- Oui — c\'est la combinaison utilisée dans l\'article original. Chacun de vos N échantillons utilise le raisonnement Chain-of-Thought, produisant une trace de raisonnement complète plus une réponse finale. Vous votez alors sur les réponses finales sur toutes les N traces. Les chemins de raisonnement 
+- Comment PromptQuorum se rapporte-t-il à Self-Consistency ?
+- PromptQuorum applique le même principe de consensus sur différents modèles au lieu d\'au sein d\'un modèle. Au lieu de demander au même modèle 10 fois, vous posez la question à 5 modèles différents une fois chacun et comparez leurs réponses. Là où ils s\'accordent, la confiance est élevée. Là où ils
+- Pourquoi obtient-on des sorties identiques à température 0.7 ?
+- Les causes courantes sont une question facile pour laquelle le modèle est très sûr, un réglage top-p ou top-k restrictif, une graine fixe, une réponse en cache ou une valeur de température qui n’atteint pas le modèle. Vérifiez la requête réellement envoyée. Certains modèles actuels, par exemple Clau
+- Quelle différence entre self-consistency et self-translate prompting ?
+- Ils répondent à des problèmes différents. Le self-consistency échantillonne plusieurs réponses et retient la majoritaire. Avec le self-translate prompting, présenté par Etxaniz et al. (2023), un modèle multilingue traduit d’abord lui-même en anglais une entrée rédigée dans une autre langue, puis tra
+- Self-Consistency Prompting vs Autres Techniques
+- Réponse unique (baseline)
+- Un passage, coût 1×, tâches simples
+- Une exécution avec raisonnement, sortie plus longue, tâches modérées
+- 5-20 exécutions avec vote, coût 5-20×, raisonnement difficile
+- 3–5 modèles, coût 3–5×, capture biais modèle-spécifiques
+- 5 échantillons × 3 modèles, coût 15×, couverture maximale des défaillances
+- /images/self-consistency-prompting-overview-hero-ja.webp
+- Self-Consistencyプロンプト：複数の答えから正解を選ぶ
+- **Self-Consistencyプロンプトは、同じ質問に対して複数の独立した推論パスをサンプリングし、最も多く出た答えを採用する手法です。** 間違っているかもしれない1つの答えを信頼する代わりに、高めの温度で何度も質問し、多数決で結論を決めます。
+- **Self-Consistencyプロンプトは、温度を0より高くして同じ質問を複数回モデルに投げ、多数派の答えを採用する手法です。原論文では、40サンプルによりPaLM-540BのGSM8K正答率が56.5%から74.4%に上がりました。コスト：サンプルごとに完全な応答1回分です。**
+- 信頼性の高いAI推論パイプラインを構築する開発者、AIで重要な判断を行うアナリスト、プロンプトエンジニアリングの研究者
+- Self-Consistencyプロンプト：多数決の仕組み
+- Self-Consistencyプロンプトは複数の推論パスをサンプリングし、多数派の答えを採用します。原論文ではGSM8Kの正答率が56.5%から74.4%に上がりました。
+- 1つのAI回答は間違っているかもしれません。複数の推論パスをサンプリングして多数派の答えを採用すると、原論文ではPaLM-540BのGSM8K正答率が56.5%から74.4%に上がったと報告されています。
+- Self-Consistency：同じ質問を温度0超で複数回モデルに投げ、多数派の答えを採用。論文報告のGSM8K：56.5%から74.4%。
+- **手法：** 同じ質問に対して5～20の独立した推論パスを生成し、多数決で最も多い答えを採用します。
+- **論文：** Wang et al.（2023）、「Self-Consistency Improves Chain of Thought Reasoning in Language Models」、ICLR 2023。
+- **主な結果（論文報告）：** GSM8KでPaLM-540Bは、貪欲法のChain-of-Thoughtの56.5%から、Self-Consistency（40パスをサンプリング）の74.4%へ、17.9ポイント向上しました。
+- **温度の要件：** 0より大きくする必要があります（温度0では出力がほぼ同一になり意味がありません）。論文ではT=0.5～0.7でサンプリングしています。
+- **サンプル数：** 論文は、性能が早く頭打ちになるため、5または10パスから始めることを提案しています。
+- **コスト：** 1タスクあたりトークン消費は5～20倍。精度がコストより重要な高リスクの推論でのみ正当化されます。
+- Self-Consistencyプロンプト：複数の答えから正解を選ぶ
+- Self-Consistencyプロンプトは、複数の推論パスを生成して多数派の答えを採用する手法です。仕組み、論文の報告値、コストを解説します。
+- https://www.promptquorum.com/ja/prompt-engineering/self-consistency-prompting
+- https://www.linkedin.com/in/hanskuepper/
+- https://www.promptquorum.com
+- https://www.promptquorum.com
+- **Self-Consistency**は、同じプロンプトに対して5～20の答えを生成し、多数決で結論を選びます。試行間の一致を信頼性の目安として使います。
+- この手法はWang et al.（2023）が提案しました。論文は、GSM8KでPaLM-540Bが貪欲法のChain-of-Thoughtの56.5%からSelf-Consistency（40パス）の74.4%に上がったと報告しています。
+- 多様な推論パスを得るため、温度は高め（0.7～1.0）に設定します。温度が0に近いと出力がほぼ同じになり、意味がありません。
+- 向いているタスク：数学、論理、多段階の分析など、1回の実行では結果が不安定なタスク。
+- トレードオフ：1タスクあたりトークン消費が5～20倍になるため、コストより精度が重要な場合に限って使います。
+- PromptQuorumはこの考え方をモデル間に広げます。1つのモデルを複数回サンプリングする代わりに、複数のモデルに送って合意を比較します。
+- Self-Consistencyはサンプリングの不安定さを、マルチモデル合意はモデル固有の偏りを検出します。両方を組み合わせると、より多くの失敗パターンをカバーできます。
+- Self-Consistencyプロンプトは、同じ質問を0より高い温度で複数回実行し、最も多く出た答えを採用する手法で、独立した試行間の一致を正しさの目安として使います。
+- 同じ質問を5回して、何度も返ってくる答えを採用します。モデルは1回なら間違った答えに自分を説得してしまうことがありますが、5回続けて同じ誤りをする可能性ははるかに低くなります。
+- **Self-Consistencyプロンプトとは、同じプロンプトに対して独立した答えを複数サンプリングし、最も一貫した結論を選ぶことです。** 1本の思考の連鎖ではなく、異なる可能性のある複数の連鎖を得ます。
+- 考え方は単純です。モデルが何通りもの方法で推論し、ほとんどのパスが同じ答えに行き着くなら、その答えは1回の実行より信頼できます。パスが割れる場合は、問題が曖昧か難しく、より慎重な確認が必要だとわかります。
+- Self-ConsistencyはWang et al.（ICLR 2023）が提案し、算術および常識推論のベンチマークで精度向上を報告しました。この手法は統計学の基本原理を利用しています。多数の独立した推定の合意は、単一の推定より信頼できます。
+- Self-Consistencyプロンプトが重要な理由
+- **Self-Consistencyプロンプトが重要なのは、言語モデルが難しい推論タスクで不安定になり得るからです。サンプリングのわずかな違いで答えが変わることがあります。** 1回ではなく複数回の試行を見ることで、1つのハルシネーションや間違いの影響を減らせます。
+- 小さな推論ミスで結果が変わる、微妙なトレードオフを伴う判断。
+- 1回の実行の精度が90%を下回る、分野固有の推論（目安）。
+- 10個の出力を手作業で比べる必要はありません。最後に集約ステップを追加します。N個の答えを新しいプロンプトに貼り付け、「これらは同じ質問への10個の答えです。最も多く出た答えはどれですか。合意した答えと確信度を示してください」と尋ねます。集計はモデルに任せられますが、重要な質問では結果を確認してください。
+- Wang et al.（2023）は、Self-Consistency（質問ごとに40の推論パスをサンプリングして多数決）を、算術ベンチマークで貪欲法のChain-of-Thoughtデコードと比較しました。表は論文が報告したPaLM-540Bの結果で、当サイトでは再現していません。
+- 向上幅は、Chain-of-Thought単独で最も弱いところで大きく（GSM8K +17.9、AQuA +12.5ポイント）、すでに強いところでは小さくなります（AddSub +1.8）。論文のアブストラクトは、StrategyQAで+6.4、ARC-challengeで+3.9も報告しています。これらは2022年当時のモデルと設定の結果であり、あなたのタスクや最新モデルでの向上を保証するものではありません。論文は、Self-Consistencyは計算コストが増えると述べ、性能が早く頭打ちになるため5または10パスから始めることを提案しています。
+- GSM8Kで、論文によればPaLM-540Bは貪欲法のChain-of-Thoughtの56.5%からSelf-Consistencyの74.4%に上がりました。ファインチューニングも追加の学習データも不要で、サンプリングと投票だけです。数値は論文の報告値で、当サイトの測定ではありません。
+- Self-Consistencyプロンプトの実践での流れ
+- **実践では、Self-Consistencyプロンプトは2段階で進みます。多様な答えを生成し、それを集約します。** タスクのプロンプトは同じまま、ランダム性を許してモデルに異なる推論パスを探索させます。
+- 推論向けのプロンプト（多くはChain-of-Thoughtの指示付き）を使い、温度を0.7～1.0にして、モデルに多様な説明を出させます。温度はランダム性を制御します。0に近いと毎回ほぼ同じ答えになり、値が高いほど答えは多様になります。
+- 同じプロンプトを複数回（例：5～20回）実行し、最終的な答えをすべて集めます。各実行は独立させます。温度によるサンプリングであり、キャッシュした結果ではありません。
+- 集約：最も多く出た答えを数えるか、似た答えをクラスタリングします。多数決の答えを最終結果にします。
+- 必要に応じて、モデルに食い違いを整理させます。「これらは同じ質問への10個の答えです。最も多いのはどれですか。食い違う理由はありますか」。これで確信度のメタデータが得られます。
+- **Self-Consistencyは3つの手順です。複数の答えをサンプリングし、それぞれの最終回答を抽出して、票を数えます。** 以下の5つの回答は説明用の例で、モデルを実測した結果ではありません。
+- 質問：「1箱にペンが12本入ります。ペン60本には何箱必要ですか。最後に「答え：N」と書いてください。」5つのうち4つが5、1つが4なので、多数決の結果は5になります。
+- 多数決が使えるのは、数値や選択肢の記号のように最終回答を比較できる場合だけです。要約やコードのような自由記述では、[Universal Self-Consistency](https://arxiv.org/abs/2311.17311)（Chenら、2023年）は、最も一貫した候補をモデルに選ばせます。原論文では、単純な多数決は正規化した確率重み付き投票とほぼ同等の性能でした。
+- Self-Consistencyとマルチモデル合意の違い
+- Self-Consistencyは同じモデルを複数回サンプリングします。マルチモデル合意は異なるモデルを1回ずつサンプリングします。どちらも、多様な推論パスに対する多数決という同じ原理を使いますが、検出できる失敗の種類が異なります。
+- PromptQuorumはマルチモデル合意をネイティブに実現します。1つのプロンプトを複数のモデルに送って比較できます。重要な判断では両方を組み合わせます。主要モデルでSelf-Consistencyを実行し、その合意の答えを2つ目のモデルで確認します。
+- 同じプロンプト、同じモデル、T=0.7以上で5～20回
+- コスト：N個のモデル × Mサンプル = N×M回のAPI呼び出し
+- Self-Consistencyプロンプトを使うべき場面
+- **間違った答えのコストが高く、タスクに非自明な推論が含まれる場合に、Self-Consistencyプロンプトを使います。** 計算量とレイテンシを、堅牢性と引き換えにします。
+- 論理ミスのコストが大きい複雑なコーディングタスク。
+- 1回の実行が不安定だとすでに確認しているワークフロー。
+- 温度0のSelf-Consistencyは無意味です。サンプルはほぼ同一の出力になります。温度は0より大きく設定してください。論文ではT=0.5-0.7でサンプリングしており、0.7は一般的な開始値です。温度0は実装ミスとしてよくあります。
+- Self-Consistencyプロンプトのよくある間違い
+- Self-Consistencyを損なう落とし穴と、その回避方法：
+- **温度0（決定的モード）を使う。** 問題点：サンプルがほぼ同一になり、そっくりな10個の答えに投票してもほとんど何もわかりません。対策：温度を0.7～1.0にして多様な推論パスを生成します。
+- **単純な事実の質問にSelf-Consistencyを使う。** 問題点：「フランスの首都は？」は毎回「パリ」になります。精度向上なしにトークンを10倍使うことになります。対策：1回の実行の精度が明らかに90%を下回るタスクに限って使います（目安）。
+- **サンプル数が少なすぎる（2～3）。** 問題点：2サンプルが食い違うと決め手がなく、3サンプルで2対1に割れても合意は弱くなります。対策：5サンプル以上にします。論文は、向上の大部分が早い段階で得られるため、5または10パスから始めることを提案しています。
+- **最終的な答えではなく応答全文で投票する。** 問題点：2つの応答がまったく異なる推論パスで同じ答えに至ることがあります。テキスト比較では違うと判定され、答えの比較では一致します。対策：最終的な答えだけを抽出し（「Answer: X」形式を要求）、それで投票します。
+- PromptQuorumでのSelf-Consistencyプロンプト
+- **PromptQuorumはマルチモデルAIディスパッチツールで、複数の答えを簡単に生成・比較できるため、Self-Consistencyプロンプトを自然に補完します。** 「1つのモデルでの複数回実行」と「1つのプロンプトでの複数モデル」を、2層の一貫性チェックとして扱えます。
+- 推論向けのフレームワーク（TRACEやAPEなど）を再利用し、モデルごとに複数回実行して多様な思考の連鎖を集めます。
+- 同じ推論プロンプトを複数のモデルで並べて実行し、同じ答えに収束するかを確認します。
+- Self-Consistencyのワークフローをテンプレートとして保存し、チームが「複数回サンプリングして集約する」パターンを一から設計せずに繰り返し使えるようにします。
+- Self-Consistencyプロンプトの使い方
+- **複雑な推論タスクでは、同じプロンプトから5～10個の出力を生成します。** 同じ質問を5回します。5つの異なる応答が得られます。
+- **出力を分析して一貫したパターン（「合意」）を見つけます。** 5つのうち4つが同じ答えなら、その一致が確信度のシグナルです。5つともバラバラなら、タスクが曖昧か、プロンプトの改善が必要です。
+- **調査や知識タスクで、ハルシネーションの可能性を見つける手がかりとしてSelf-Consistencyを使います。** 「フランスの首都は？」に対して3つが「パリ」、2つが「リヨン」なら、多数派（パリ）が有力な答えです。答えが多くの異なる都市にばらける場合、その質問ではモデルを信頼できないと考えてください。一致は警告のシグナルであって証明ではありません。モデルが毎回同じ誤答を返すこともあります。
+- **多様な出力を促すため、温度（T）を高め（0.7～1.0）にします。** T=0では毎回ほぼ同じ出力になり、意味がありません。Self-Consistencyは合意を見つけるためにばらつきを必要とします。
+- **コストが許す本番パイプラインでSelf-Consistencyを導入します。** 生成を5～10倍実行するのは高コストですが、リサーチの統合のような高リスクの分析では、合意のシグナルがそのコストを正当化することがあります。医療・法律・金融に関する判断は、引き続き資格を持つ専門家のレビューが必要で、多数決はその代わりにはなりません。
+- [Chain-of-Thoughtプロンプト](/ja/prompt-engineering/chain-of-thought-prompting) — Self-Consistencyが複数パスへ拡張する、単一パスの推論手法
+- [Tree-of-ThoughtとReAct](/ja/prompt-engineering/tree-of-thought-and-react) — Self-Consistencyに関連する分岐型の推論アプローチ
+- [プロンプトインジェクションとセキュリティ](/ja/prompt-engineering/prompt-injection-and-security) — 複数サンプルのパイプラインを実装するときのセキュリティ上の考慮点
+- [TemperatureとTop-P](/ja/prompt-engineering/temperature-and-top-p-control-ai-creativity) — Self-Consistencyを機能させるサンプリングパラメータ
+- [プロンプトチェーン](/ja/prompt-engineering/prompt-chaining) — 各ステップでSelf-Consistencyを適用できる多段階ワークフロー
+- [AIハルシネーション：検出と対策](/ja/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — ハルシネーション検出手法としてのSelf-Consistency
+- [Wang et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." ICLR 2023. arXiv:2203.11171](https://arxiv.org/abs/2203.11171) — 推論パスに対する多数決でSelf-Consistencyを導入した基礎論文
+- [Wei et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — Self-Consistencyの土台となるChain-of-Thought論文
+- [Brown et al. (2020). "Language Models are Few-Shot Learners." NeurIPS 2020. arXiv:2005.14165](https://arxiv.org/abs/2005.14165) — CoTとSelf-Consistencyの両方を可能にするインコンテキスト学習の基礎研究
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — モデルに候補を選ばせることで、自由記述の回答にこの考え方を広げた研究
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — 別の手法であるSelf-Translateプロンプティングを提案した研究
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — このモデルがtemperature、top_p、top_kの指定を受け付けないことを記載
+- Self-Consistencyプロンプトとは何ですか？
+- Self-Consistencyプロンプトは、同じ質問に対して独立した答えを、それぞれ別の推論パスで複数生成し、最も多く出た答えを採用する手法です。1つのAI応答を信頼する代わりに、多数の応答の合意を信頼します。Wang et al.（2023）が提案し、算術および常識推論のベンチマークで精度向上を報告しました。
+- Self-Consistencyには何サンプル必要ですか？
+- ほとんどのタスクでは5～10サンプルから始めてください。原論文は、パスを増やすと性能が早く頭打ちになると述べ、5または10から始めることを提案しています。サンプルを1つ増やすごとに、完全な応答がもう1つ必要になります。まず5で始め、高リスクの判断に限って10～20に増やします。
+- Self-Consistencyは単純なタスクにも有効ですか？
+- 意味のある効果はありません。事実の検索、単純な分類、短い文章作成では、1回の回答でほぼ十分で、はるかに安く済みます。目安として（当サイトの経験則であり、論文の数値ではありません）、Self-Consistencyが価値を持つのは、モデルの1回あたりの精度が約90%を下回るタスク、つまり数学、論理パズル、多段階の分析、複雑な推論です。
+- Self-Consistencyではどの温度を使うべきですか？
+- 温度は0.7～1.0に設定します。この手法には多様な推論パスが必要です。温度が0（ほぼ決定的）だと、サンプルはほぼ同一の出力になり、投票からはほとんど何もわかりません。温度を高くすると、多数決を意味のあるものにするばらつきが生まれます。
+- Self-Consistencyのコストはどれくらい増えますか？
+- 1つではなく5～20個の完全な応答を生成するため、1タスクあたりのトークンはおよそ5～20倍になります。1回あたり0.01ドルの応答なら、10サンプルのSelf-Consistencyは0.10ドルです。リスクの高い分析では正当化できる場合がありますが、日常的なタスクでは無駄になります。医療・法律・財務に関する判断では、資格を持つ専門家が結果をレビューする必要があります。この記事は一般的な情報であり、専門的な助言ではありません。
+- Self-Consistencyは「best-of-N」サンプリングと同じですか？
+- 似ていますが同じではありません。Best-of-NはN個の応答を生成し、（多くは品質スコアラーで）最良のものを選びます。Self-Consistencyは、N個の推論パスを生成し、最も多い答えを選びます。投票の対象は品質ではなく結論です。品質スコアラーは不要で、一致をシグナルとして使います。
+- Self-ConsistencyはChain-of-Thoughtプロンプトと併用できますか？
+- はい。これが原論文で使われている組み合わせです。N個のサンプルそれぞれがChain-of-Thoughtで推論し、完全な推論過程と最終的な答えを出します。そのN個すべての最終的な答えで投票します。推論パスは異なっていても、大半が同じ結論に達すれば、その結論は正しい可能性が高まりますが、保証されるものではありません。
+- PromptQuorumはSelf-Consistencyとどう関係しますか？
+- PromptQuorumは、同じ合意の原理を1つのモデル内ではなく、異なるモデル間に適用します。同じモデルに10回尋ねる代わりに、5つの異なるモデルに1回ずつ尋ねて答えを比較します。一致すれば確信度は高く、食い違えばその主張は検証が必要です。これにより、単一モデルのSelf-Consistencyでは検出できない、モデル固有の偏りを捉えられます。
+- よくある原因は、モデルが強い確信を持つ簡単な質問、制限の強いtop-pやtop-kの設定、固定されたシード、キャッシュされた応答、温度の値がモデルに届いていないことです。実際に送っているリクエストを確認してください。Claude Sonnet 5.5のように、temperature、top_p、top_kを受け付けないモデルもあります。その場合はこれらの指定を外し、繰り返しサンプリングして答えが異なるかを確認します。
+- Self-ConsistencyとSelf-Translateプロンプティングの違いは何ですか？
+- 解決する問題が異なります。Self-Consistencyは複数の答えをサンプリングして多数派を採用します。Self-Translateプロンプティングは、Etxanizら（2023年）が提案した手法で、多言語モデル自身が英語以外の入力をまず英語に翻訳し、その訳文に対して作業します。併用できますが、Self-Translate単体には投票がありません。
+- Self-Consistencyプロンプトとは何ですか？
+- Self-Consistencyプロンプトは、同じ質問に対して独立した答えを、それぞれ別の推論パスで複数生成し、最も多く出た答えを採用する手法です。1つのAI応答を信頼する代わりに、多数の応答の合意を信頼します。Wang et al.（2023）が提案し、算術および常識推論のベンチマークで精度向上を報告しました。
+- Self-Consistencyには何サンプル必要ですか？
+- ほとんどのタスクでは5～10サンプルから始めてください。原論文は、パスを増やすと性能が早く頭打ちになると述べ、5または10から始めることを提案しています。サンプルを1つ増やすごとに、完全な応答がもう1つ必要になります。まず5で始め、高リスクの判断に限って10～20に増やします。
+- Self-Consistencyは単純なタスクにも有効ですか？
+- 意味のある効果はありません。事実の検索、単純な分類、短い文章作成では、1回の回答でほぼ十分で、はるかに安く済みます。目安として（当サイトの経験則であり、論文の数値ではありません）、Self-Consistencyが価値を持つのは、モデルの1回あたりの精度が約90%を下回るタスク、つまり数学、論理パズル、多段階の分析、複雑な推論です。
+- Self-Consistencyではどの温度を使うべきですか？
+- 温度は0.7～1.0に設定します。この手法には多様な推論パスが必要です。温度が0（ほぼ決定的）だと、サンプルはほぼ同一の出力になり、投票からはほとんど何もわかりません。温度を高くすると、多数決を意味のあるものにするばらつきが生まれます。
+- Self-Consistencyのコストはどれくらい増えますか？
+- 1つではなく5～20個の完全な応答を生成するため、1タスクあたりのトークンはおよそ5～20倍になります。1回あたり0.01ドルの応答なら、10サンプルのSelf-Consistencyは0.10ドルです。リスクの高い分析では正当化できる場合がありますが、日常的なタスクでは無駄になります。医療・法律・財務に関する判断では、資格を持つ専門家が結果をレビューする必要があります。この記事は一般的な情報であり、専門的な助言ではありません。
+- Self-Consistencyは「best-of-N」サンプリングと同じですか？
+- 似ていますが同じではありません。Best-of-NはN個の応答を生成し、（多くは品質スコアラーで）最良のものを選びます。Self-Consistencyは、N個の推論パスを生成し、最も多い答えを選びます。投票の対象は品質ではなく結論です。品質スコアラーは不要で、一致をシグナルとして使います。
+- Self-ConsistencyはChain-of-Thoughtプロンプトと併用できますか？
+- はい。これが原論文で使われている組み合わせです。N個のサンプルそれぞれがChain-of-Thoughtで推論し、完全な推論過程と最終的な答えを出します。そのN個すべての最終的な答えで投票します。推論パスは異なっていても、大半が同じ結論に達すれば、その結論は正しい可能性が高まりますが、保証されるものではありません。
+- PromptQuorumはSelf-Consistencyとどう関係しますか？
+- PromptQuorumは、同じ合意の原理を1つのモデル内ではなく、異なるモデル間に適用します。同じモデルに10回尋ねる代わりに、5つの異なるモデルに1回ずつ尋ねて答えを比較します。一致すれば確信度は高く、食い違えばその主張は検証が必要です。これにより、単一モデルのSelf-Consistencyでは検出できない、モデル固有の偏りを捉えられます。
+- よくある原因は、モデルが強い確信を持つ簡単な質問、制限の強いtop-pやtop-kの設定、固定されたシード、キャッシュされた応答、温度の値がモデルに届いていないことです。実際に送っているリクエストを確認してください。Claude Sonnet 5.5のように、temperature、top_p、top_kを受け付けないモデルもあります。その場合はこれらの指定を外し、繰り返しサンプリングして答えが異なるかを確認します。
+- Self-ConsistencyとSelf-Translateプロンプティングの違いは何ですか？
+- 解決する問題が異なります。Self-Consistencyは複数の答えをサンプリングして多数派を採用します。Self-Translateプロンプティングは、Etxanizら（2023年）が提案した手法で、多言語モデル自身が英語以外の入力をまず英語に翻訳し、その訳文に対して作業します。併用できますが、Self-Translate単体には投票がありません。
+- Self-Consistencyプロンプトと他の手法の比較
+- 投票付きの5～20回の実行、5～20×コスト、難しい推論
+- 5サンプル × 3モデル、15×コスト、失敗パターンの最も広いカバー
+- /images/self-consistency-prompting-overview-hero-zh.webp
+- Self-Consistency提示：生成多个答案，选出正确的那个
+- **Self-Consistency提示会针对同一个问题采样多条独立的推理路径，并选出出现次数最多的答案。** 与其相信可能出错的单个答案，不如用较高的温度多问几次，让多数投票来决定。
+- **Self-Consistency提示把同一个问题以高于零的温度多次交给模型，然后选取多数答案。原论文中，40次采样使PaLM-540B在GSM8K上的准确率从56.5%提高到74.4%。代价：每次采样一条完整回答。**
+- 构建可靠AI推理流程的开发者、用AI做高风险决策的分析师、提示工程研究者
+- Self-Consistency提示：多数投票如何选出答案
+- Self-Consistency提示采样多条推理路径并选取多数答案。原论文中GSM8K准确率从56.5%提高到74.4%，本文说明原理、适用场景与成本。
+- 单个AI答案可能出错。采样多条推理路径并选取多数答案：原论文报告PaLM-540B在GSM8K上从56.5%提高到74.4%。
+- Self-Consistency：用高于0的温度把同一问题多次交给模型，选取多数答案。论文报告的GSM8K：56.5%到74.4%。
+- **方法：** 针对同一问题生成5-20条独立推理路径，再用多数投票选出最常出现的答案。
+- **论文：** Wang et al.（2023），“Self-Consistency Improves Chain of Thought Reasoning in Language Models”，ICLR 2023。
+- **关键结果（论文报告）：** PaLM-540B在GSM8K上从贪心Chain-of-Thought的56.5%提高到Self-Consistency（采样40条路径）的74.4%，提升17.9个百分点。
+- **温度要求：** 必须大于0（温度为0时输出几乎相同，失去意义）；论文使用T=0.5-0.7采样。
+- **采样数量：** 论文建议从5条或10条路径开始，因为性能很快趋于饱和。
+- **成本：** 每个任务多消耗5-20倍token；仅在准确率比成本更重要的高风险推理中值得使用。
+- Self-Consistency提示：生成多个答案，选出正确的那个
+- Self-Consistency提示通过生成多条推理路径并选取多数答案来提高推理准确率。本文介绍原理、论文报告的结果和成本。
+- https://www.promptquorum.com/zh/prompt-engineering/self-consistency-prompting
+- https://www.linkedin.com/in/hanskuepper/
+- https://www.promptquorum.com
+- https://www.promptquorum.com
+- **Self-Consistency**对同一提示生成5-20个答案，再用多数投票选出结论，把多次尝试之间的一致性作为可靠性信号。
+- 该方法由Wang et al.（2023）提出。论文报告PaLM-540B在GSM8K上从贪心Chain-of-Thought的56.5%提高到Self-Consistency（采样40条路径）的74.4%。
+- 用较高的温度（0.7-1.0）生成多样的推理路径；温度接近0时输出几乎相同，失去意义。
+- 适用于：数学、逻辑、多步骤分析，以及单次运行明显不稳定的任务。
+- 权衡：每个任务多消耗5-20倍token，只在准确率比成本更重要时使用。
+- PromptQuorum把这一思路扩展到多个模型：不是对一个模型多次采样，而是把提示发给多个模型并比较共识。
+- Self-Consistency可发现采样不稳定，多模型共识可发现模型特有的偏差。两者结合可覆盖更多类型的失效。
+- Self-Consistency提示在非零温度下多次运行同一个问题，并采用出现最多的答案，以多次独立尝试之间的一致性作为正确性的参考。
+- 把同一个问题问五遍，采用反复出现的那个答案。模型一次可能把自己说服到错误答案上，但连续五次犯同样的错要少见得多。
+- **Self-Consistency提示是指对同一提示采样多个独立答案，并选出最一致的结论。** 你得到的不是一条思维链，而是多条可能各不相同的思维链。
+- 思路很简单：如果模型用多种不同方式推理，而大多数路径得出同一个答案，那么这个答案比单次运行更可信。如果各路径意见不一，说明问题含糊或困难，需要更仔细地复核。
+- Self-Consistency由Wang et al.（ICLR 2023）提出，并在算术和常识推理基准上报告了准确率提升。该方法利用了统计学的基本原理：许多独立估计的共识比单个估计更可靠。
+- **Self-Consistency提示之所以重要，是因为语言模型在困难的推理任务上可能不稳定，采样的细微差异就可能让答案翻转。** 观察一组尝试而不是一次，可以降低单次幻觉或错误的影响。
+- 不需要手动比较10个输出。增加一个最终汇总步骤：把N个答案粘贴到新的提示中并问：“这是对同一问题的10个答案。哪个答案出现最多？请给出共识答案和你的置信度。”统计可以交给模型，但重要问题上请核对它的结果。
+- Wang et al.（2023）在算术基准上，把Self-Consistency（每题采样40条推理路径并多数投票）与贪心Chain-of-Thought解码做了比较。表中是论文报告的PaLM-540B结果，我们没有复现。
+- 提升在单靠Chain-of-Thought最弱的地方最大（GSM8K +17.9，AQuA +12.5个百分点），在已经很强的地方较小（AddSub +1.8）。论文摘要还报告了StrategyQA +6.4和ARC-challenge +3.9。这些是2022年的模型和设置，不能预测你的任务或当前模型上的提升。论文指出Self-Consistency需要更多计算，并建议从5条或10条路径开始，因为性能很快趋于饱和。
+- 在GSM8K上，论文报告PaLM-540B从贪心Chain-of-Thought的56.5%提高到Self-Consistency的74.4%，无需微调，也无需额外训练数据，只靠采样和投票。数字来自论文报告，并非我们自己的测量。
+- Self-Consistency提示的实际工作流程
+- **实际操作中，Self-Consistency提示分两个阶段：先生成多样的答案，再汇总。** 任务提示保持不变，但允许随机性，让模型探索不同的推理路径。
+- 使用推理类提示（通常带Chain-of-Thought指令），并把温度设为0.7-1.0，让模型产生不同的解释。温度控制随机性：接近0时每次答案几乎相同，数值越高答案越多样。
+- 多次运行同一提示（例如5-20次），收集所有最终答案。每次运行应相互独立：来自不同的温度采样，而不是缓存的结果。
+- 汇总：统计哪个答案出现最多，或对相似答案聚类。把多数投票得出的答案作为最终结果。
+- 可选：让模型梳理分歧：“这是对同一问题的10个答案。哪个出现最多？分歧的原因是什么？”这会增加置信度元数据。
+- **Self-Consistency分三步：采样多个答案，提取每个最终答案，然后计票。** 下面的五个回答是示意性的例子，并非对模型的实测。
+- 问题：“一盒能装12支笔，60支笔需要几盒？最后写‘答案：N’。”五个样本中四个回答5，一个回答4，因此多数投票得出5。
+- 只有当最终答案可以比较时投票才有效，例如一个数字或选择题的字母。对于摘要或代码等开放式文本，[Universal Self-Consistency](https://arxiv.org/abs/2311.17311)（Chen等，2023）改为让模型挑选最一致的候选。在原论文中，简单多数投票与归一化概率加权投票的表现大致相当。
+- Self-Consistency与多模型共识的区别
+- Self-Consistency对同一个模型多次采样，多模型共识则对不同模型各采样一次。两者应用同一原理：对多样推理路径做多数投票，但能发现的失效类型不同。
+- PromptQuorum原生支持多模型共识：把一个提示发给多个模型并比较。对关键决策，可以两者结合：在主模型上运行Self-Consistency，并用第二个模型核对共识答案。
+- 成本：N个模型 × M次采样 = N×M次API调用
+- **当错误答案的代价很高、任务包含非平凡推理时，应使用Self-Consistency提示。** 它用算力和延迟换取更好的稳健性。
+- 温度为0时Self-Consistency毫无用处：各个样本的输出几乎相同。请把温度设为大于0的值；论文使用T=0.5-0.7进行采样，0.7是常见的起点。温度为0是常见的实现错误。
+- 以下是削弱Self-Consistency的陷阱及避免方法：
+- **使用温度0（确定性模式）。** 危害：各样本几乎相同，对10个几乎一样的答案投票说明不了什么。解决：把温度设为0.7-1.0，以生成多样的推理路径。
+- **对简单事实问题使用Self-Consistency。** 危害：“法国的首都是哪里？”每次都是“巴黎”，你多花了10倍token却没有任何准确率提升。解决：只在单次运行准确率明显低于90%的任务上使用（经验法则）。
+- **采样数太少（2-3个）。** 危害：2个样本不一致时没有决胜依据；3个样本出现2比1时共识也很弱。解决：至少使用5个样本；论文建议从5条或10条路径开始，因为大部分提升出现得较早。
+- **对完整回答文本而不是最终答案投票。** 危害：两个回答可能经由完全不同的推理路径得到同一个答案。文本比较认为它们不同，答案比较则认为一致。解决：只提取最终答案（要求“Answer: X”格式）并对其投票。
+- PromptQuorum中的Self-Consistency提示
+- **PromptQuorum是一个多模型AI分发工具，能轻松生成并比较多个答案，因此自然地补充了Self-Consistency提示。** 你可以把“一个模型多次运行”和“一个提示多个模型”看作两层一致性检查。
+- 复用推理型框架（如TRACE或APE），在每个模型上多次运行，收集多样的思维链。
+- 把同一个推理提示并排发给多个模型，观察它们是否收敛到同一个答案。
+- 把Self-Consistency工作流保存为模板，团队无需从零设计“多次采样再汇总”的模式即可重复使用。
+- **对复杂推理任务，用同一提示生成多个输出（5-10个）。** 把同一个问题问5遍，你会得到5个不同的回答。
+- **分析输出，找出一致的模式（“共识”）。** 如果5个回答中有4个给出同一答案，这种一致性就是你的置信信号。如果5个全不一致，说明任务含糊，或提示需要改进。
+- **在研究和知识类任务中用Self-Consistency发现可能的幻觉。** 问“法国的首都是哪里？”，若3个回答是“巴黎”、2个是“里昂”，多数答案（巴黎）就是候选答案。如果答案分散在许多不同的城市，就应认为模型在这个问题上不可靠。一致只是警示信号，并非证明：模型可能每次都给出同样的错误答案。
+- **把温度（T）设高一些（0.7-1.0）以促进多样输出。** T=0时每次输出几乎相同，失去意义。Self-Consistency需要差异才能找到共识。
+- **在成本允许的生产流程中实施Self-Consistency。** 多运行5-10倍的生成成本很高，但对研究综合这类高风险分析，共识信号可能值得这笔成本。医疗、法律和金融方面的决策仍需合格专业人员复核，多数投票不能替代复核。
+- [Chain-of-Thought提示](/zh/prompt-engineering/chain-of-thought-prompting) — Self-Consistency扩展到多条路径的单路径推理方法
+- [Tree-of-Thought与ReAct](/zh/prompt-engineering/tree-of-thought-and-react) — 与Self-Consistency相关的分支式推理方法
+- [提示注入与安全](/zh/prompt-engineering/prompt-injection-and-security) — 实施多样本流程时的安全考量
+- [Temperature与Top-P](/zh/prompt-engineering/temperature-and-top-p-control-ai-creativity) — 让Self-Consistency发挥作用的采样参数
+- [提示链](/zh/prompt-engineering/prompt-chaining) — 可在每一步应用Self-Consistency的多步骤工作流
+- [AI幻觉：如何检测与阻止](/zh/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — 把Self-Consistency用作幻觉检测方法
+- [Wang et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." ICLR 2023. arXiv:2203.11171](https://arxiv.org/abs/2203.11171) — 提出以多数投票对推理路径进行Self-Consistency的奠基论文
+- [Wei et al. (2022). "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models." NeurIPS 2022. arXiv:2201.11903](https://arxiv.org/abs/2201.11903) — Self-Consistency所依托的Chain-of-Thought论文
+- [Brown et al. (2020). "Language Models are Few-Shot Learners." NeurIPS 2020. arXiv:2005.14165](https://arxiv.org/abs/2005.14165) — 为CoT和Self-Consistency提供基础的上下文学习奠基研究
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — 让模型在候选中做选择，把该思路扩展到自由形式答案
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — 提出self-translate提示，这是另一种技术
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — 说明该模型不接受temperature、top_p和top_k设置
+- Self-Consistency提示是一种方法：针对同一个问题生成多个独立答案，每个答案各有自己的推理路径，然后选出出现最频繁的答案。你不再相信单个AI回答，而是相信多个回答的共识。该方法由Wang et al.（2023）提出，并在算术和常识推理基准上报告了准确率提升。
+- 对大多数任务，从5-10个样本开始。原论文指出，随着路径增加，性能很快趋于饱和，并建议从5条或10条开始；每多一个样本，就多一条完整回答的成本。先用5个；只有高风险决策才增加到10-20个。
+- Self-Consistency对简单任务有效吗？
+- 没有实质帮助。对于事实查询、简单分类或短文写作，单个回答几乎总是足够，而且便宜得多。作为经验法则（我们的经验判断，并非论文数据），只有当模型单次准确率低于约90%时才有较大价值，通常是数学、逻辑谜题、多步骤分析和复杂推理。
+- 把温度设为0.7-1.0。该方法需要多样的推理路径：温度为0（近似确定性）时，各样本输出几乎相同，投票说明不了什么。较高的温度会产生让多数投票有意义的差异。
+- 由于要生成5-20条完整回答而不是一条，每个任务大约多消耗5-20倍token。如果一条回答花费0.01美元，10个样本的Self-Consistency就是0.10美元。这对高风险分析可能是值得的，但对日常任务是浪费。涉及医疗、法律或财务的决策，必须由合格的专业人员复核结果；本文仅为一般性信息，不构成专业建议。
+- Self-Consistency和“best-of-N”采样一样吗？
+- 相似但不相同。Best-of-N生成N条回答，并（通常借助质量评分器）选出最好的一条。Self-Consistency生成N条推理路径，选出最常见的答案：投票针对的是结论，而不是质量。它不需要质量评分器，而是把一致性作为信号。
+- Self-Consistency可以和Chain-of-Thought提示一起用吗？
+- 可以，这是原论文使用的组合。N个样本中的每一个都使用Chain-of-Thought推理，产生完整的推理过程和最终答案。然后对全部N条的最终答案投票。推理路径可能不同，但如果大多数得出同一个结论，这个结论更有可能是正确的，但并不能保证。
+- PromptQuorum与Self-Consistency是什么关系？
+- PromptQuorum把同样的共识原理应用在不同模型之间，而不是一个模型之内。你不必对同一个模型问10次，而是向5个不同的模型各问一次并比较答案。一致时置信度高，不一致时该说法需要核实。这能发现单模型Self-Consistency无法发现的模型特有偏差。
+- 常见原因有：问题简单、模型把握很大；top-p或top-k设置过严；固定了随机种子；返回了缓存结果；或温度值根本没有传给模型。请检查实际发送的请求。部分当前模型（例如Claude Sonnet 5.5）不接受temperature、top_p和top_k：此时应去掉这些设置，多次采样，并确认答案是否有差异。
+- Self-Consistency与self-translate提示有什么区别？
+- 两者解决的问题不同。Self-Consistency采样多个答案并取多数。self-translate提示由Etxaniz等（2023）提出，让多语言模型先自己把非英语输入翻译成英语，再处理译文。两者可以结合，但单独的self-translate不包含投票。
+- Self-Consistency提示是一种方法：针对同一个问题生成多个独立答案，每个答案各有自己的推理路径，然后选出出现最频繁的答案。你不再相信单个AI回答，而是相信多个回答的共识。该方法由Wang et al.（2023）提出，并在算术和常识推理基准上报告了准确率提升。
+- 对大多数任务，从5-10个样本开始。原论文指出，随着路径增加，性能很快趋于饱和，并建议从5条或10条开始；每多一个样本，就多一条完整回答的成本。先用5个；只有高风险决策才增加到10-20个。
+- Self-Consistency对简单任务有效吗？
+- 没有实质帮助。对于事实查询、简单分类或短文写作，单个回答几乎总是足够，而且便宜得多。作为经验法则（我们的经验判断，并非论文数据），只有当模型单次准确率低于约90%时才有较大价值，通常是数学、逻辑谜题、多步骤分析和复杂推理。
+- 把温度设为0.7-1.0。该方法需要多样的推理路径：温度为0（近似确定性）时，各样本输出几乎相同，投票说明不了什么。较高的温度会产生让多数投票有意义的差异。
+- 由于要生成5-20条完整回答而不是一条，每个任务大约多消耗5-20倍token。如果一条回答花费0.01美元，10个样本的Self-Consistency就是0.10美元。这对高风险分析可能是值得的，但对日常任务是浪费。涉及医疗、法律或财务的决策，必须由合格的专业人员复核结果；本文仅为一般性信息，不构成专业建议。
+- Self-Consistency和“best-of-N”采样一样吗？
+- 相似但不相同。Best-of-N生成N条回答，并（通常借助质量评分器）选出最好的一条。Self-Consistency生成N条推理路径，选出最常见的答案：投票针对的是结论，而不是质量。它不需要质量评分器，而是把一致性作为信号。
+- Self-Consistency可以和Chain-of-Thought提示一起用吗？
+- 可以，这是原论文使用的组合。N个样本中的每一个都使用Chain-of-Thought推理，产生完整的推理过程和最终答案。然后对全部N条的最终答案投票。推理路径可能不同，但如果大多数得出同一个结论，这个结论更有可能是正确的，但并不能保证。
+- PromptQuorum与Self-Consistency是什么关系？
+- PromptQuorum把同样的共识原理应用在不同模型之间，而不是一个模型之内。你不必对同一个模型问10次，而是向5个不同的模型各问一次并比较答案。一致时置信度高，不一致时该说法需要核实。这能发现单模型Self-Consistency无法发现的模型特有偏差。
+- 常见原因有：问题简单、模型把握很大；top-p或top-k设置过严；固定了随机种子；返回了缓存结果；或温度值根本没有传给模型。请检查实际发送的请求。部分当前模型（例如Claude Sonnet 5.5）不接受temperature、top_p和top_k：此时应去掉这些设置，多次采样，并确认答案是否有差异。
+- Self-Consistency与self-translate提示有什么区别？
+- 两者解决的问题不同。Self-Consistency采样多个答案并取多数。self-translate提示由Etxaniz等（2023）提出，让多语言模型先自己把非英语输入翻译成英语，再处理译文。两者可以结合，但单独的self-translate不包含投票。
+- Self-Consistency提示与其他方法对比
+- 5个样本 × 3个模型，15×成本，覆盖最多失效类型
+- /images/self-consistency-prompting-overview-hero-ko.webp
+- 자기 일관성 프롬프팅: 여러 답변을 생성하고 올바른 답을 선택하십시오
+- **자기 일관성 프롬프팅은 동일한 질문에 대해 여러 개의 독립적인 추론 경로를 샘플링한 후 가장 자주 등장하는 답변을 선택합니다.** 틀릴 수 있는 단일 답변을 신뢰하는 대신, 더 높은 temperature에서 여러 번 질문하고 다수결로 결론을 도출합니다.
+- **자기 일관성 프롬프팅은 temperature를 0보다 높게 설정해 모델에 동일한 질문을 여러 번 제시한 뒤 다수결 답변을 선택합니다. 원본 논문에서 40개 샘플은 GSM8K에서 PaLM-540B의 정확도를 56.5%에서 74.4%로 높였습니다. 비용: 샘플당 완전한 응답 하나입니다.**
+- 신뢰할 수 있는 AI 추론 파이프라인을 구축하는 개발자, AI로 고위험 결정을 내리는 분석가, 프롬프트 엔지니어링 연구자
+- 자기 일관성 프롬프팅: 다수결로 정답을 고르는 방법
+- 자기 일관성 프롬프팅은 여러 추론 경로를 샘플링해 다수결 답변을 선택합니다. 원본 논문에서 GSM8K 정확도는 56.5%에서 74.4%로 올랐습니다.
+- 단일 AI 답변은 틀릴 수 있습니다. 여러 추론 경로를 샘플링해 다수결 답변을 선택하십시오. 원본 논문은 GSM8K에서 PaLM-540B가 56.5%에서 74.4%로 향상되었다고 보고합니다.
+- 자기 일관성: 모델에 동일한 질문을 temperature 0 초과로 여러 번 제시하고 다수결 답변을 선택합니다. 논문 보고 GSM8K: 56.5%에서 74.4%.
+- **기법:** 동일한 질문에 대해 5~20개의 독립적인 추론 경로를 생성한 후 다수결 투표로 가장 빈번한 답변을 선택합니다.
+- **논문:** Wang et al. (2023), "Self-Consistency Improves Chain of Thought Reasoning in Language Models," ICLR 2023.
+- **주요 결과(논문 보고):** GSM8K에서 PaLM-540B가 탐욕적 chain-of-thought의 56.5%에서 자기 일관성(40개 샘플링 경로)의 74.4%로 17.9포인트 향상되었습니다.
+- **Temperature 요건:** 0보다 높아야 합니다(temperature=0은 동일한 출력을 생성하여 목적을 상실합니다). 논문은 T=0.5~0.7로 샘플링했습니다.
+- **샘플 수:** 논문은 성능이 빠르게 포화되므로 5개 또는 10개 경로로 시작할 것을 제안합니다.
+- **비용:** 작업당 5~20배 더 많은 토큰 소비; 정확도가 비용보다 중요한 고위험 추론 과제에서만 정당화됩니다.
+- 자기 일관성 프롬프팅: 여러 답변을 생성하고 올바른 답을 선택하십시오
+- 자기 일관성 프롬프팅은 여러 추론 경로를 생성하고 다수결 답변을 선택함으로써 수학, 논리, 분석에서 AI 정확도를 향상시킵니다. 기법, 예시, 비용-편익 분석.
+- https://www.promptquorum.com/ko/prompt-engineering/self-consistency-prompting
+- https://www.linkedin.com/in/hanskuepper/
+- https://www.promptquorum.com
+
+## 2026-12-13 (vs origin/main)
+- **Temperature requirement:** Must be above 0 (at temperature 0 the outputs are nearly identical, which defeats the purpose); the paper sampled at T=0.5-0.7.
+- Use higher temperature (0.7-1.0) to generate diverse reasoning paths — a temperature near 0 produces nearly identical outputs, defeating the purpose.
+- Use a reasoning-style prompt (often with chain-of-thought instructions) and set temperature to 0.7-1.0 so the model produces varied explanations. Temperature controls randomness: near 0 = nearly the same answer every time, higher values = more diverse answers.
+- A Worked Example: Five Samples, One Vote
+- **Self-consistency takes three steps: sample several answers, extract each final answer, and count the votes.** The five answers below are illustrative and not a measured model run.
+- Question: "A box holds 12 pens. How many boxes do you need for 60 pens? End with Answer: N." Four of the five samples say 5 and one says 4, so the majority vote returns 5.
+- The vote only works when final answers can be compared, such as a number or a multiple-choice letter. For open-ended text such as summaries or code, [Universal Self-Consistency](https://arxiv.org/abs/2311.17311) (Chen et al., 2023) asks a model to pick the most consistent candidate instead. In the o
+- Self-consistency at temperature 0 is useless — the samples come out nearly identical. Set temperature above 0; the paper sampled at T=0.5-0.7, and 0.7 is a common starting point. Temperature 0 is a frequent implementation mistake.
+- **Using temperature 0 (deterministic mode).** Why it hurts: The samples are nearly identical. Voting on 10 near-copies tells you almost nothing. Fix: Set temperature to 0.7-1.0 to generate diverse reasoning paths.
+- **Set Temperature (T) higher (0.7–1.0) to encourage diverse outputs.** At T = 0 you get nearly the same output every time, defeating the purpose. Self-Consistency needs variation to find consensus.
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — extends the idea to free-form answers by letting a model select among candidates
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — introduces self-translate prompting, a different technique
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — states that this model rejects temperature, top_p and top_k settings
+- Set temperature to 0.7-1.0. The technique requires diverse reasoning paths — if temperature is 0 (near-deterministic), the samples come out nearly identical and voting tells you little. Higher temperature creates the variation that makes majority voting informative.
+- Why do I get identical outputs at temperature 0.7?
+- Common causes are an easy question on which the model is very confident, a restrictive top-p or top-k setting, a fixed seed, a cached response, or a temperature value that never reaches the model. Check the request you actually send. Some current models, for example Claude Sonnet 5.5, reject tempera
+- How is self-consistency different from self-translate prompting?
+- They solve different problems. Self-consistency samples several answers and takes the majority. Self-translate prompting, introduced by Etxaniz et al. (2023), has a multilingual model first translate a non-English input into English itself and then work on the translation. You can combine them, but 
+- Set temperature to 0.7-1.0. The technique requires diverse reasoning paths — if temperature is 0 (near-deterministic), the samples come out nearly identical and voting tells you little. Higher temperature creates the variation that makes majority voting informative.
+- Why do I get identical outputs at temperature 0.7?
+- Common causes are an easy question on which the model is very confident, a restrictive top-p or top-k setting, a fixed seed, a cached response, or a temperature value that never reaches the model. Check the request you actually send. Some current models, for example Claude Sonnet 5.5, reject tempera
+- How is self-consistency different from self-translate prompting?
+- They solve different problems. Self-consistency samples several answers and takes the majority. Self-translate prompting, introduced by Etxaniz et al. (2023), has a multilingual model first translate a non-English input into English itself and then work on the translation. You can combine them, but 
+- **Temperatur-Anforderung:** Muss über 0 liegen (bei Temperatur 0 sind die Outputs nahezu identisch, was den Zweck aufhebt); das Paper sampelte mit T=0,5–0,7.
+- Verwenden Sie höhere Temperatur (0,7–1,0) um unterschiedliche Lösungswege zu generieren — eine Temperatur nahe 0 erzeugt nahezu identische Outputs, was den Zweck aufhebt.
+- Verwenden Sie einen Reasoning-orientierten Prompt (oft mit Chain-of-Thought-Anweisungen) und setzen Sie die Temperatur auf 0,7–1,0, sodass das Modell unterschiedliche Erklärungen produziert. Temperatur steuert Zufall: nahe 0 = fast jedes Mal dasselbe Ergebnis, höhere Werte = vielfältigere Antworten.
+- Rechenbeispiel: Fünf Samples, eine Abstimmung
+- **Self-Consistency besteht aus drei Schritten: mehrere Antworten ziehen, aus jeder die Endantwort extrahieren und die Stimmen zählen.** Die fünf Antworten unten dienen der Veranschaulichung und sind kein gemessener Modelllauf.
+- Frage: „In eine Schachtel passen 12 Stifte. Wie viele Schachteln braucht man für 60 Stifte? Schließe mit Antwort: N.“ Vier von fünf Samples sagen 5, eines sagt 4, die Mehrheitsabstimmung liefert also 5.
+- Die Abstimmung funktioniert nur, wenn sich Endantworten vergleichen lassen, etwa eine Zahl oder ein Buchstabe bei Multiple Choice. Für freie Texte wie Zusammenfassungen oder Code lässt [Universal Self-Consistency](https://arxiv.org/abs/2311.17311) (Chen et al., 2023) stattdessen ein Modell den konsi
+- Self-Consistency bei Temperatur 0 ist sinnlos — die Samples fallen nahezu identisch aus. Setzen Sie die Temperatur über 0; die Studie hat mit T=0,5-0,7 gesampelt, und 0,7 ist ein üblicher Startwert. Temperatur 0 ist ein häufiger Implementierungsfehler.
+- **Verwendung von Temperatur 0 (deterministischer Modus).** Warum es schadet: Die Samples sind nahezu identisch. Ein Voting über 10 fast gleiche Antworten sagt Ihnen kaum etwas. Lösung: Setzen Sie Temperatur auf 0,7–1,0, um unterschiedliche Lösungswege zu generieren.
+- **Setzen Sie Temperatur (T) höher (0,7–1,0), um unterschiedliche Outputs zu fördern.** Bei T = 0 erhalten Sie fast jedes Mal dieselbe Ausgabe, was den Zweck aufhebt. Self-Consistency benötigt Vielfalt, um Konsens zu finden.
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — überträgt die Idee auf freie Antworten, indem ein Modell unter den Kandidaten auswählt
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — führt Self-Translate Prompting ein, eine andere Technik
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — nennt, dass dieses Modell Einstellungen für temperature, top_p und top_k ablehnt
+- Setzen Sie die Temperatur auf 0,7–1,0. Die Technik erfordert unterschiedliche Lösungswege — wenn die Temperatur 0 ist (nahezu deterministisch), fallen die Samples fast identisch aus und die Abstimmung sagt wenig aus. Höhere Temperatur erzeugt die Variation, die Mehrheitsvoting informativ macht.
+- Warum erhalte ich bei Temperatur 0,7 identische Outputs?
+- Häufige Ursachen sind eine leichte Frage, bei der das Modell sehr sicher ist, eine enge top-p- oder top-k-Einstellung, ein fester Seed, eine gecachte Antwort oder ein Temperaturwert, der das Modell gar nicht erreicht. Prüfen Sie die tatsächlich gesendete Anfrage. Einige aktuelle Modelle, zum Beispie
+- Wie unterscheidet sich Self-Consistency von Self-Translate Prompting?
+- Beide lösen unterschiedliche Probleme. Self-Consistency zieht mehrere Antworten und nimmt die Mehrheit. Beim Self-Translate Prompting, eingeführt von Etxaniz et al. (2023), übersetzt ein mehrsprachiges Modell eine nicht-englische Eingabe zuerst selbst ins Englische und bearbeitet dann die Übersetzun
+- Setzen Sie die Temperatur auf 0,7–1,0. Die Technik erfordert unterschiedliche Lösungswege — wenn die Temperatur 0 ist (nahezu deterministisch), fallen die Samples fast identisch aus und die Abstimmung sagt wenig aus. Höhere Temperatur erzeugt die Variation, die Mehrheitsvoting informativ macht.
+- Warum erhalte ich bei Temperatur 0,7 identische Outputs?
+- Häufige Ursachen sind eine leichte Frage, bei der das Modell sehr sicher ist, eine enge top-p- oder top-k-Einstellung, ein fester Seed, eine gecachte Antwort oder ein Temperaturwert, der das Modell gar nicht erreicht. Prüfen Sie die tatsächlich gesendete Anfrage. Einige aktuelle Modelle, zum Beispie
+- Wie unterscheidet sich Self-Consistency von Self-Translate Prompting?
+- Beide lösen unterschiedliche Probleme. Self-Consistency zieht mehrere Antworten und nimmt die Mehrheit. Beim Self-Translate Prompting, eingeführt von Etxaniz et al. (2023), übersetzt ein mehrsprachiges Modell eine nicht-englische Eingabe zuerst selbst ins Englische und bearbeitet dann die Übersetzun
+- **Requisito de temperatura:** debe ser mayor que 0 (con temperatura 0 las salidas son casi idénticas y se anula el propósito); el artículo muestreó con T=0.5–0.7.
+- Usa temperatura más alta (0.7–1.0) para generar caminos de razonamiento diversos — una temperatura cercana a 0 produce salidas casi idénticas, anulando el propósito.
+- Usa un prompt de estilo razonamiento (a menudo con instrucciones de chain-of-thought) y establece la temperatura en 0.7–1.0 para que el modelo produzca explicaciones variadas. La temperatura controla la aleatoriedad: cerca de 0 = casi la misma respuesta siempre, valores más altos = respuestas más di
+- Ejemplo resuelto: cinco muestras, un voto
+- **El self-consistency tiene tres pasos: muestrear varias respuestas, extraer la respuesta final de cada una y contar los votos.** Las cinco respuestas siguientes son ilustrativas y no una ejecución medida de un modelo.
+- Pregunta: «En una caja caben 12 bolígrafos. ¿Cuántas cajas necesitas para 60 bolígrafos? Termina con Respuesta: N.» Cuatro de las cinco muestras dicen 5 y una dice 4, así que el voto mayoritario devuelve 5.
+- El voto solo funciona cuando las respuestas finales se pueden comparar, como un número o la letra de una opción múltiple. Para texto abierto, como resúmenes o código, [Universal Self-Consistency](https://arxiv.org/abs/2311.17311) (Chen et al., 2023) pide a un modelo que elija el candidato más consis
+- El self-consistency con temperatura 0 no sirve: las muestras salen casi idénticas. Fija la temperatura por encima de 0; el artículo muestreó con T=0.5-0.7, y 0.7 es un punto de partida habitual. La temperatura 0 es un error de implementación frecuente.
+- **Usar temperatura 0 (modo determinista).** Por qué perjudica: las muestras son casi idénticas. Votar entre 10 respuestas casi iguales apenas te dice nada. Solución: establece temperatura en 0.7–1.0 para generar caminos de razonamiento diversos.
+- **Establece la temperatura (T) más alta (0.7–1.0) para fomentar salidas diversas.** Con T = 0 obtienes casi la misma salida cada vez, anulando el propósito. El self-consistency necesita variación para encontrar consenso.
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — extiende la idea a respuestas libres dejando que un modelo elija entre candidatos
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — presenta el self-translate prompting, una técnica distinta
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — indica que este modelo rechaza los ajustes temperature, top_p y top_k
+- Establece la temperatura en 0.7–1.0. La técnica requiere caminos de razonamiento diversos — si la temperatura es 0 (casi determinista), las muestras salen casi idénticas y la votación dice poco. Una temperatura más alta crea la variación que hace que la votación mayoritaria sea informativa.
+- ¿Por qué obtengo salidas idénticas con temperatura 0.7?
+- Las causas habituales son una pregunta fácil en la que el modelo está muy seguro, un ajuste restrictivo de top-p o top-k, una semilla fija, una respuesta en caché o un valor de temperatura que no llega al modelo. Revisa la petición que envías realmente. Algunos modelos actuales, por ejemplo Claude S
+- ¿En qué se diferencia el self-consistency del self-translate prompting?
+- Resuelven problemas distintos. El self-consistency muestrea varias respuestas y toma la mayoritaria. En el self-translate prompting, presentado por Etxaniz et al. (2023), un modelo multilingüe primero traduce él mismo al inglés una entrada en otro idioma y luego trabaja sobre la traducción. Se puede
+- Establece la temperatura en 0.7–1.0. La técnica requiere caminos de razonamiento diversos — si la temperatura es 0 (casi determinista), las muestras salen casi idénticas y la votación dice poco. Una temperatura más alta crea la variación que hace que la votación mayoritaria sea informativa.
+- ¿Por qué obtengo salidas idénticas con temperatura 0.7?
+- Las causas habituales son una pregunta fácil en la que el modelo está muy seguro, un ajuste restrictivo de top-p o top-k, una semilla fija, una respuesta en caché o un valor de temperatura que no llega al modelo. Revisa la petición que envías realmente. Algunos modelos actuales, por ejemplo Claude S
+- ¿En qué se diferencia el self-consistency del self-translate prompting?
+- Resuelven problemas distintos. El self-consistency muestrea varias respuestas y toma la mayoritaria. En el self-translate prompting, presentado por Etxaniz et al. (2023), un modelo multilingüe primero traduce él mismo al inglés una entrada en otro idioma y luego trabaja sobre la traducción. Se puede
+- **متطلب درجة الحرارة:** يجب أن تكون أعلى من 0 (عند الصفر تكون المخرجات شبه متطابقة مما يُبطل الغاية)؛ استخدمت الورقة T=0.5–0.7.
+- استخدم درجة حرارة أعلى (0.7–1.0) لتوليد مسارات استدلالية متنوعة — درجة الحرارة القريبة من 0 تُنتج مخرجات شبه متطابقة، مما يُلغي الغرض.
+- استخدم برومبت بأسلوب الاستدلال (في أغلب الأحيان بتعليمات سلسلة الأفكار) واضبط درجة الحرارة على 0.7–1.0 حتى يُنتج النموذج شروحاً متنوعة. تتحكم درجة الحرارة في العشوائية: قرب 0 = الإجابة نفسها تقريباً كل مرة، والقيم الأعلى = إجابات أكثر تنوعاً.
+- مثال محلول: خمس عينات وتصويت واحد
+- **يتكون الاتساق الذاتي من ثلاث خطوات: أخذ عدة إجابات، واستخراج الإجابة النهائية من كل منها، ثم عدّ الأصوات.** الإجابات الخمس أدناه توضيحية وليست تشغيلاً مقاساً لنموذج.
+- السؤال: «تتسع العلبة لـ12 قلماً. كم علبة تحتاج لـ60 قلماً؟ اختم بعبارة الإجابة: N». أربع عينات من خمس تقول 5 وواحدة تقول 4، فيُرجع تصويت الأغلبية 5.
+- لا يعمل التصويت إلا حين يمكن مقارنة الإجابات النهائية، مثل عدد أو حرف في اختيار من متعدد. أما النصوص المفتوحة كالملخصات أو الشيفرة، فتطلب طريقة [Universal Self-Consistency](https://arxiv.org/abs/2311.17311) (Chen وزملاؤه، 2023) من نموذج أن يختار المرشح الأكثر اتساقاً. وفي الورقة الأصلية أدى تصويت ال
+- الاتساق الذاتي عند درجة حرارة 0 بلا فائدة: تخرج العينات شبه متطابقة. اضبط درجة الحرارة على قيمة أعلى من 0؛ فقد أخذت الورقة البحثية عيناتها عند T=0.5-0.7، و0.7 نقطة بداية شائعة. درجة الحرارة 0 خطأ تنفيذ متكرر.
+- **استخدام درجة الحرارة 0 (الوضع الحتمي).** لماذا يُضر: العينات شبه متطابقة. التصويت على 10 إجابات شبه متماثلة لا يكاد يُخبرك بشيء. الحل: اضبط درجة الحرارة على 0.7–1.0 لتوليد مسارات استدلالية متنوعة.
+- **اضبط درجة الحرارة (T) على قيمة أعلى (0.7–1.0) لتشجيع المخرجات المتنوعة.** عند T = 0 تحصل على المخرج نفسه تقريباً في كل مرة، مما يُلغي الغرض. الاتساق الذاتي يحتاج التباين لإيجاد التوافق.
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — توسّع الفكرة إلى الإجابات الحرة بجعل نموذج يختار من بين المرشحين
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — تقدّم برومبت self-translate، وهي تقنية مختلفة
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — يذكر أن هذا النموذج يرفض إعدادات temperature وtop_p وtop_k
+- اضبط درجة الحرارة على 0.7–1.0. تتطلب التقنية مسارات استدلالية متنوعة — إذا كانت درجة الحرارة 0 (شبه حتمية)، تخرج العينات شبه متطابقة ولا يفيد التصويت كثيراً. درجة الحرارة الأعلى تُنشئ التباين الذي يجعل التصويت الأغلبي مفيداً.
+- تقريباً 5–20× رموز أكثر لكل مهمة، لأنك تُولّد 5–20 استجابة كاملة بدلاً من واحدة. بالنسبة لاستجابة تكلف 0.01 دولار، يكلف الاتساق الذاتي بعشر عينات 0.10 دولار. قد يكون مبرراً في التحليلات عالية المخاطر، لكنه إهدار للمهام الروتينية. في القرارات الطبية أو القانونية أو المالية يجب أن يراجع متخصص مؤهل الن
+- لماذا أحصل على مخرجات متطابقة عند درجة حرارة 0.7؟
+- من الأسباب الشائعة: سؤال سهل يكون النموذج واثقاً منه جداً، أو إعداد top-p أو top-k مقيِّد، أو seed ثابت، أو استجابة مخزنة مؤقتاً، أو قيمة حرارة لا تصل إلى النموذج. افحص الطلب الذي ترسله فعلياً. ترفض بعض النماذج الحالية، مثل Claude Sonnet 5.5، إعدادات temperature وtop_p وtop_k: احذف هذه الإعدادات، وك
+- ما الفرق بين الاتساق الذاتي وبرومبت self-translate؟
+- يعالجان مشكلتين مختلفتين. الاتساق الذاتي يأخذ عدة إجابات ويعتمد الأغلبية. أما برومبت self-translate الذي قدمه Etxaniz وزملاؤه (2023) فيجعل نموذجاً متعدد اللغات يترجم بنفسه أولاً المدخل غير الإنجليزي إلى الإنجليزية ثم يعمل على الترجمة. يمكن الجمع بينهما، لكن self-translate وحده لا يتضمن أي تصويت.
+- اضبط درجة الحرارة على 0.7–1.0. تتطلب التقنية مسارات استدلالية متنوعة — إذا كانت درجة الحرارة 0 (شبه حتمية)، تخرج العينات شبه متطابقة ولا يفيد التصويت كثيراً. درجة الحرارة الأعلى تُنشئ التباين الذي يجعل التصويت الأغلبي مفيداً.
+- تقريباً 5–20× رموز أكثر لكل مهمة، لأنك تُولّد 5–20 استجابة كاملة بدلاً من واحدة. بالنسبة لاستجابة تكلف 0.01 دولار، يكلف الاتساق الذاتي بعشر عينات 0.10 دولار. قد يكون مبرراً في التحليلات عالية المخاطر، لكنه إهدار للمهام الروتينية. في القرارات الطبية أو القانونية أو المالية يجب أن يراجع متخصص مؤهل الن
+- لماذا أحصل على مخرجات متطابقة عند درجة حرارة 0.7؟
+- من الأسباب الشائعة: سؤال سهل يكون النموذج واثقاً منه جداً، أو إعداد top-p أو top-k مقيِّد، أو seed ثابت، أو استجابة مخزنة مؤقتاً، أو قيمة حرارة لا تصل إلى النموذج. افحص الطلب الذي ترسله فعلياً. ترفض بعض النماذج الحالية، مثل Claude Sonnet 5.5، إعدادات temperature وtop_p وtop_k: احذف هذه الإعدادات، وك
+- ما الفرق بين الاتساق الذاتي وبرومبت self-translate؟
+- يعالجان مشكلتين مختلفتين. الاتساق الذاتي يأخذ عدة إجابات ويعتمد الأغلبية. أما برومبت self-translate الذي قدمه Etxaniz وزملاؤه (2023) فيجعل نموذجاً متعدد اللغات يترجم بنفسه أولاً المدخل غير الإنجليزي إلى الإنجليزية ثم يعمل على الترجمة. يمكن الجمع بينهما، لكن self-translate وحده لا يتضمن أي تصويت.
+- **Requisito de temperatura:** deve ser maior que 0 (com temperatura 0 as saídas são quase idênticas, o que anula o propósito); o artigo amostrou com T=0,5–0,7.
+- Use temperatura mais alta (0,7–1,0) para gerar caminhos de raciocínio diversos — uma temperatura próxima de 0 produz saídas quase idênticas, anulando o propósito.
+- Use um prompt de estilo raciocínio (frequentemente com instruções de chain-of-thought) e defina a temperatura em 0,7–1,0 para que o modelo produza explicações variadas. A temperatura controla a aleatoriedade: perto de 0 = quase sempre a mesma resposta, valores mais altos = respostas mais diversas.
+- Exemplo resolvido: cinco amostras, uma votação
+- **O self-consistency tem três passos: amostrar várias respostas, extrair a resposta final de cada uma e contar os votos.** As cinco respostas abaixo são ilustrativas e não uma execução medida de um modelo.
+- Pergunta: "Em uma caixa cabem 12 canetas. Quantas caixas você precisa para 60 canetas? Termine com Resposta: N." Quatro das cinco amostras dizem 5 e uma diz 4, então a votação por maioria retorna 5.
+- A votação só funciona quando as respostas finais podem ser comparadas, como um número ou a letra de uma múltipla escolha. Para texto aberto, como resumos ou código, a [Universal Self-Consistency](https://arxiv.org/abs/2311.17311) (Chen et al., 2023) pede a um modelo que escolha o candidato mais cons
+- Self-consistency com temperatura 0 é inútil — as amostras saem quase idênticas. Defina a temperatura acima de 0; o artigo amostrou com T=0,5-0,7, e 0,7 é um ponto de partida comum. Temperatura 0 é um erro de implementação frequente.
+- **Usar temperatura 0 (modo determinístico).** Por que prejudica: as amostras são quase idênticas. Votar entre 10 respostas quase iguais diz muito pouco. Solução: defina temperatura em 0,7–1,0 para gerar caminhos de raciocínio diversos.
+- **Defina a temperatura (T) mais alta (0,7–1,0) para incentivar saídas diversas.** Com T = 0 você obtém quase a mesma saída toda vez, anulando o propósito. O self-consistency precisa de variação para encontrar consenso.
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — estende a ideia a respostas livres deixando um modelo escolher entre os candidatos
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — apresenta o self-translate prompting, uma técnica diferente
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — informa que este modelo rejeita os ajustes temperature, top_p e top_k
+- Defina a temperatura em 0,7–1,0. A técnica requer caminhos de raciocínio diversos — se a temperatura for 0 (quase determinístico), as amostras saem quase idênticas e a votação diz pouco. Temperatura mais alta cria a variação que torna a votação por maioria informativa.
+- Por que recebo saídas idênticas com temperatura 0,7?
+- As causas comuns são uma pergunta fácil em que o modelo está muito seguro, um ajuste restritivo de top-p ou top-k, uma seed fixa, uma resposta em cache ou um valor de temperatura que não chega ao modelo. Confira a requisição que você realmente envia. Alguns modelos atuais, por exemplo o Claude Sonne
+- Qual é a diferença entre self-consistency e self-translate prompting?
+- Eles resolvem problemas diferentes. O self-consistency amostra várias respostas e fica com a maioria. No self-translate prompting, apresentado por Etxaniz et al. (2023), um modelo multilíngue primeiro traduz ele mesmo para o inglês uma entrada em outro idioma e depois trabalha sobre a tradução. Dá p
+- Defina a temperatura em 0,7–1,0. A técnica requer caminhos de raciocínio diversos — se a temperatura for 0 (quase determinístico), as amostras saem quase idênticas e a votação diz pouco. Temperatura mais alta cria a variação que torna a votação por maioria informativa.
+- Por que recebo saídas idênticas com temperatura 0,7?
+- As causas comuns são uma pergunta fácil em que o modelo está muito seguro, um ajuste restritivo de top-p ou top-k, uma seed fixa, uma resposta em cache ou um valor de temperatura que não chega ao modelo. Confira a requisição que você realmente envia. Alguns modelos atuais, por exemplo o Claude Sonne
+- Qual é a diferença entre self-consistency e self-translate prompting?
+- Eles resolvem problemas diferentes. O self-consistency amostra várias respostas e fica com a maioria. No self-translate prompting, apresentado por Etxaniz et al. (2023), um modelo multilíngue primeiro traduz ele mesmo para o inglês uma entrada em outro idioma e depois trabalha sobre a tradução. Dá p
+- **Exigence de température :** doit être supérieure à 0 (à température 0, les sorties sont quasi identiques, ce qui annule l\'intérêt) ; l\'article a échantillonné avec T=0.5–0.7.
+- Utilisez une température plus élevée (0.7–1.0) pour générer des chemins de raisonnement distincts — une température proche de 0 produit des outputs quasi identiques, annulant l\'objectif.
+- Utilisez un prompt orienté raisonnement (souvent avec des instructions de chaîne de pensée) et définissez la température à 0.7–1.0 pour que le modèle produise des explications variées. La température contrôle l\'aléatoire : proche de 0 = presque la même réponse à chaque fois, valeurs plus élevées = 
+- Exemple détaillé : cinq échantillons, un vote
+- **Le Self-Consistency se déroule en trois étapes : échantillonner plusieurs réponses, extraire la réponse finale de chacune et compter les votes.** Les cinq réponses ci-dessous sont illustratives et ne proviennent pas d’une exécution mesurée d’un modèle.
+- Question : « Une boîte contient 12 stylos. Combien de boîtes faut-il pour 60 stylos ? Terminez par Réponse : N. » Quatre échantillons sur cinq répondent 5 et un répond 4 : le vote majoritaire renvoie donc 5.
+- Le vote ne fonctionne que si les réponses finales sont comparables, par exemple un nombre ou la lettre d’un choix multiple. Pour du texte libre, comme un résumé ou du code, [Universal Self-Consistency](https://arxiv.org/abs/2311.17311) (Chen et al., 2023) demande plutôt à un modèle de choisir le can
+- Self-Consistency à température 0 est inutile — les échantillons sont quasi identiques. Définissez la température au-dessus de 0 ; l\'article a échantillonné à T=0.5-0.7, et 0.7 est un point de départ courant. La température 0 est une erreur d\'implémentation fréquente.
+- **Utiliser température 0 (mode déterministe).** Pourquoi ça nuit : Les échantillons sont quasi identiques. Voter sur 10 réponses presque pareilles ne vous apprend presque rien. Solution : Définissez la température à 0.7–1.0 pour générer des chemins de raisonnement distincts.
+- **Définissez Température (T) plus élevée (0.7–1.0) pour encourager des outputs distincts.** Avec T = 0, vous obtenez presque le même output à chaque fois, annulant l\'objectif. Self-Consistency a besoin de variation pour trouver le consensus.
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — étend l’idée aux réponses libres en laissant un modèle choisir parmi les candidats
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — présente le self-translate prompting, une technique différente
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — indique que ce modèle refuse les réglages temperature, top_p et top_k
+- Définissez la température à 0.7–1.0. La technique exige des chemins de raisonnement distincts — si la température est 0 (quasi déterministe), les échantillons sont quasi identiques et le vote apprend peu de chose. Une température plus élevée crée la variation qui rend le vote majoritaire informatif.
+- Pourquoi obtient-on des sorties identiques à température 0.7 ?
+- Les causes courantes sont une question facile pour laquelle le modèle est très sûr, un réglage top-p ou top-k restrictif, une graine fixe, une réponse en cache ou une valeur de température qui n’atteint pas le modèle. Vérifiez la requête réellement envoyée. Certains modèles actuels, par exemple Clau
+- Quelle différence entre self-consistency et self-translate prompting ?
+- Ils répondent à des problèmes différents. Le self-consistency échantillonne plusieurs réponses et retient la majoritaire. Avec le self-translate prompting, présenté par Etxaniz et al. (2023), un modèle multilingue traduit d’abord lui-même en anglais une entrée rédigée dans une autre langue, puis tra
+- Définissez la température à 0.7–1.0. La technique exige des chemins de raisonnement distincts — si la température est 0 (quasi déterministe), les échantillons sont quasi identiques et le vote apprend peu de chose. Une température plus élevée crée la variation qui rend le vote majoritaire informatif.
+- Pourquoi obtient-on des sorties identiques à température 0.7 ?
+- Les causes courantes sont une question facile pour laquelle le modèle est très sûr, un réglage top-p ou top-k restrictif, une graine fixe, une réponse en cache ou une valeur de température qui n’atteint pas le modèle. Vérifiez la requête réellement envoyée. Certains modèles actuels, par exemple Clau
+- Quelle différence entre self-consistency et self-translate prompting ?
+- Ils répondent à des problèmes différents. Le self-consistency échantillonne plusieurs réponses et retient la majoritaire. Avec le self-translate prompting, présenté par Etxaniz et al. (2023), un modèle multilingue traduit d’abord lui-même en anglais une entrée rédigée dans une autre langue, puis tra
+- **温度の要件：** 0より大きくする必要があります（温度0では出力がほぼ同一になり意味がありません）。論文ではT=0.5～0.7でサンプリングしています。
+- 多様な推論パスを得るため、温度は高め（0.7～1.0）に設定します。温度が0に近いと出力がほぼ同じになり、意味がありません。
+- 推論向けのプロンプト（多くはChain-of-Thoughtの指示付き）を使い、温度を0.7～1.0にして、モデルに多様な説明を出させます。温度はランダム性を制御します。0に近いと毎回ほぼ同じ答えになり、値が高いほど答えは多様になります。
+- **Self-Consistencyは3つの手順です。複数の答えをサンプリングし、それぞれの最終回答を抽出して、票を数えます。** 以下の5つの回答は説明用の例で、モデルを実測した結果ではありません。
+- 質問：「1箱にペンが12本入ります。ペン60本には何箱必要ですか。最後に「答え：N」と書いてください。」5つのうち4つが5、1つが4なので、多数決の結果は5になります。
+- 多数決が使えるのは、数値や選択肢の記号のように最終回答を比較できる場合だけです。要約やコードのような自由記述では、[Universal Self-Consistency](https://arxiv.org/abs/2311.17311)（Chenら、2023年）は、最も一貫した候補をモデルに選ばせます。原論文では、単純な多数決は正規化した確率重み付き投票とほぼ同等の性能でした。
+- 温度0のSelf-Consistencyは無意味です。サンプルはほぼ同一の出力になります。温度は0より大きく設定してください。論文ではT=0.5-0.7でサンプリングしており、0.7は一般的な開始値です。温度0は実装ミスとしてよくあります。
+- **温度0（決定的モード）を使う。** 問題点：サンプルがほぼ同一になり、そっくりな10個の答えに投票してもほとんど何もわかりません。対策：温度を0.7～1.0にして多様な推論パスを生成します。
+- **多様な出力を促すため、温度（T）を高め（0.7～1.0）にします。** T=0では毎回ほぼ同じ出力になり、意味がありません。Self-Consistencyは合意を見つけるためにばらつきを必要とします。
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — モデルに候補を選ばせることで、自由記述の回答にこの考え方を広げた研究
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — 別の手法であるSelf-Translateプロンプティングを提案した研究
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — このモデルがtemperature、top_p、top_kの指定を受け付けないことを記載
+- 温度は0.7～1.0に設定します。この手法には多様な推論パスが必要です。温度が0（ほぼ決定的）だと、サンプルはほぼ同一の出力になり、投票からはほとんど何もわかりません。温度を高くすると、多数決を意味のあるものにするばらつきが生まれます。
+- よくある原因は、モデルが強い確信を持つ簡単な質問、制限の強いtop-pやtop-kの設定、固定されたシード、キャッシュされた応答、温度の値がモデルに届いていないことです。実際に送っているリクエストを確認してください。Claude Sonnet 5.5のように、temperature、top_p、top_kを受け付けないモデルもあります。その場合はこれらの指定を外し、繰り返しサンプリングして答えが異なるかを確認します。
+- Self-ConsistencyとSelf-Translateプロンプティングの違いは何ですか？
+- 解決する問題が異なります。Self-Consistencyは複数の答えをサンプリングして多数派を採用します。Self-Translateプロンプティングは、Etxanizら（2023年）が提案した手法で、多言語モデル自身が英語以外の入力をまず英語に翻訳し、その訳文に対して作業します。併用できますが、Self-Translate単体には投票がありません。
+- 温度は0.7～1.0に設定します。この手法には多様な推論パスが必要です。温度が0（ほぼ決定的）だと、サンプルはほぼ同一の出力になり、投票からはほとんど何もわかりません。温度を高くすると、多数決を意味のあるものにするばらつきが生まれます。
+- よくある原因は、モデルが強い確信を持つ簡単な質問、制限の強いtop-pやtop-kの設定、固定されたシード、キャッシュされた応答、温度の値がモデルに届いていないことです。実際に送っているリクエストを確認してください。Claude Sonnet 5.5のように、temperature、top_p、top_kを受け付けないモデルもあります。その場合はこれらの指定を外し、繰り返しサンプリングして答えが異なるかを確認します。
+- Self-ConsistencyとSelf-Translateプロンプティングの違いは何ですか？
+- 解決する問題が異なります。Self-Consistencyは複数の答えをサンプリングして多数派を採用します。Self-Translateプロンプティングは、Etxanizら（2023年）が提案した手法で、多言語モデル自身が英語以外の入力をまず英語に翻訳し、その訳文に対して作業します。併用できますが、Self-Translate単体には投票がありません。
+- **温度要求：** 必须大于0（温度为0时输出几乎相同，失去意义）；论文使用T=0.5-0.7采样。
+- 用较高的温度（0.7-1.0）生成多样的推理路径；温度接近0时输出几乎相同，失去意义。
+- 使用推理类提示（通常带Chain-of-Thought指令），并把温度设为0.7-1.0，让模型产生不同的解释。温度控制随机性：接近0时每次答案几乎相同，数值越高答案越多样。
+- **Self-Consistency分三步：采样多个答案，提取每个最终答案，然后计票。** 下面的五个回答是示意性的例子，并非对模型的实测。
+- 问题：“一盒能装12支笔，60支笔需要几盒？最后写‘答案：N’。”五个样本中四个回答5，一个回答4，因此多数投票得出5。
+- 只有当最终答案可以比较时投票才有效，例如一个数字或选择题的字母。对于摘要或代码等开放式文本，[Universal Self-Consistency](https://arxiv.org/abs/2311.17311)（Chen等，2023）改为让模型挑选最一致的候选。在原论文中，简单多数投票与归一化概率加权投票的表现大致相当。
+- 温度为0时Self-Consistency毫无用处：各个样本的输出几乎相同。请把温度设为大于0的值；论文使用T=0.5-0.7进行采样，0.7是常见的起点。温度为0是常见的实现错误。
+- **使用温度0（确定性模式）。** 危害：各样本几乎相同，对10个几乎一样的答案投票说明不了什么。解决：把温度设为0.7-1.0，以生成多样的推理路径。
+- **把温度（T）设高一些（0.7-1.0）以促进多样输出。** T=0时每次输出几乎相同，失去意义。Self-Consistency需要差异才能找到共识。
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — 让模型在候选中做选择，把该思路扩展到自由形式答案
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — 提出self-translate提示，这是另一种技术
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — 说明该模型不接受temperature、top_p和top_k设置
+- 把温度设为0.7-1.0。该方法需要多样的推理路径：温度为0（近似确定性）时，各样本输出几乎相同，投票说明不了什么。较高的温度会产生让多数投票有意义的差异。
+- 常见原因有：问题简单、模型把握很大；top-p或top-k设置过严；固定了随机种子；返回了缓存结果；或温度值根本没有传给模型。请检查实际发送的请求。部分当前模型（例如Claude Sonnet 5.5）不接受temperature、top_p和top_k：此时应去掉这些设置，多次采样，并确认答案是否有差异。
+- Self-Consistency与self-translate提示有什么区别？
+- 两者解决的问题不同。Self-Consistency采样多个答案并取多数。self-translate提示由Etxaniz等（2023）提出，让多语言模型先自己把非英语输入翻译成英语，再处理译文。两者可以结合，但单独的self-translate不包含投票。
+- 把温度设为0.7-1.0。该方法需要多样的推理路径：温度为0（近似确定性）时，各样本输出几乎相同，投票说明不了什么。较高的温度会产生让多数投票有意义的差异。
+- 常见原因有：问题简单、模型把握很大；top-p或top-k设置过严；固定了随机种子；返回了缓存结果；或温度值根本没有传给模型。请检查实际发送的请求。部分当前模型（例如Claude Sonnet 5.5）不接受temperature、top_p和top_k：此时应去掉这些设置，多次采样，并确认答案是否有差异。
+- Self-Consistency与self-translate提示有什么区别？
+- 两者解决的问题不同。Self-Consistency采样多个答案并取多数。self-translate提示由Etxaniz等（2023）提出，让多语言模型先自己把非英语输入翻译成英语，再处理译文。两者可以结合，但单独的self-translate不包含投票。
+- **Temperature 요건:** 0보다 높아야 합니다(temperature=0에서는 출력이 거의 동일해져 목적을 상실합니다). 논문은 T=0.5~0.7로 샘플링했습니다.
+- 다양한 추론 경로를 생성하기 위해 더 높은 temperature(0.7~1.0)를 사용하십시오—0에 가까운 temperature는 거의 동일한 출력을 생성하여 목적을 상실합니다.
+- 추론 스타일 프롬프트(종종 chain-of-thought 지침 포함)를 사용하고 temperature를 0.7~1.0으로 설정하여 모델이 다양한 설명을 생성하도록 합니다. Temperature는 무작위성을 제어합니다: 0에 가까우면 매번 거의 같은 답변, 값이 높을수록 답변이 다양해집니다.
+- **자기 일관성은 세 단계입니다. 여러 답변을 샘플링하고, 각 답변에서 최종 답을 추출한 뒤, 표를 셉니다.** 아래 다섯 개의 답변은 설명을 위한 예시이며 모델을 실측한 결과가 아닙니다.
+- 질문: "한 상자에 펜이 12자루 들어갑니다. 펜 60자루에는 상자가 몇 개 필요합니까? 마지막에 답: N 형식으로 쓰십시오." 다섯 샘플 중 네 개가 5, 한 개가 4라고 답하므로 다수결 결과는 5입니다.
+- 투표는 숫자나 객관식 기호처럼 최종 답을 비교할 수 있을 때만 작동합니다. 요약이나 코드 같은 자유 형식 텍스트의 경우 [Universal Self-Consistency](https://arxiv.org/abs/2311.17311)(Chen 외, 2023)는 모델이 가장 일관된 후보를 고르게 합니다. 원 논문에서 단순 다수결은 정규화된 확률 가중 투표와 비슷한 성능을 보였습니다.
+- temperature 0에서의 자기 일관성은 쓸모없습니다—샘플들이 거의 동일하게 나옵니다. temperature를 0보다 크게 설정하십시오. 논문은 T=0.5-0.7로 샘플링했으며, 0.7은 일반적인 시작값입니다. temperature 0은 흔한 구현 실수입니다.
+- **temperature 0(결정론적 모드) 사용.** 문제점: 샘플이 거의 동일합니다. 거의 같은 답변 10개에 투표하면 알 수 있는 것이 거의 없습니다. 해결책: temperature를 0.7~1.0으로 설정하여 다양한 추론 경로를 생성하십시오.
+- **다양한 출력을 장려하기 위해 Temperature(T)를 높게(0.7~1.0) 설정하십시오.** T = 0에서는 매번 거의 같은 출력이 나와 목적을 상실합니다. 자기 일관성은 합의를 찾기 위해 변형이 필요합니다.
+- [Chen et al. (2023). "Universal Self-Consistency for Large Language Model Generation." arXiv:2311.17311](https://arxiv.org/abs/2311.17311) — 모델이 후보 중에서 선택하게 하여 자유 형식 답변으로 아이디어를 확장한 연구
+- [Etxaniz et al. (2023). "Do Multilingual Language Models Think Better in English?" arXiv:2308.01223](https://arxiv.org/abs/2308.01223) — 다른 기법인 self-translate 프롬프팅을 제안한 연구
+- [Anthropic: Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — 이 모델이 temperature, top_p, top_k 설정을 거부한다고 명시
+- temperature를 0.7~1.0으로 설정하십시오. 이 기법은 다양한 추론 경로가 필요합니다—temperature가 0(거의 결정론적)이면 샘플이 거의 동일하게 나와 투표로 알 수 있는 것이 거의 없습니다. 더 높은 temperature는 다수결 투표를 의미 있게 만드는 변형을 생성합니다.
+- temperature 0.7인데도 출력이 동일한 이유는 무엇입니까?
+- 흔한 원인은 모델이 강하게 확신하는 쉬운 질문, 제한적인 top-p 또는 top-k 설정, 고정된 시드, 캐시된 응답, 모델에 전달되지 않은 temperature 값입니다. 실제로 전송하는 요청을 확인하십시오. Claude Sonnet 5.5처럼 temperature, top_p, top_k를 거부하는 모델도 있습니다. 이 경우 해당 설정을 빼고 여러 번 샘플링한 뒤 답변이 서로 다른지 확인하십시오.
+- 자기 일관성과 self-translate 프롬프팅은 어떻게 다릅니까?
+- 해결하는 문제가 다릅니다. 자기 일관성은 여러 답변을 샘플링해 다수 답변을 택합니다. Etxaniz 외(2023)가 제안한 self-translate 프롬프팅은 다국어 모델이 영어가 아닌 입력을 먼저 스스로 영어로 번역한 뒤 번역문으로 작업합니다. 두 기법은 함께 쓸 수 있지만 self-translate 자체에는 투표가 없습니다.
+- temperature를 0.7~1.0으로 설정하십시오. 이 기법은 다양한 추론 경로가 필요합니다—temperature가 0(거의 결정론적)이면 샘플이 거의 동일하게 나와 투표로 알 수 있는 것이 거의 없습니다. 더 높은 temperature는 다수결 투표를 의미 있게 만드는 변형을 생성합니다.
+- temperature 0.7인데도 출력이 동일한 이유는 무엇입니까?
+- 흔한 원인은 모델이 강하게 확신하는 쉬운 질문, 제한적인 top-p 또는 top-k 설정, 고정된 시드, 캐시된 응답, 모델에 전달되지 않은 temperature 값입니다. 실제로 전송하는 요청을 확인하십시오. Claude Sonnet 5.5처럼 temperature, top_p, top_k를 거부하는 모델도 있습니다. 이 경우 해당 설정을 빼고 여러 번 샘플링한 뒤 답변이 서로 다른지 확인하십시오.
+- 자기 일관성과 self-translate 프롬프팅은 어떻게 다릅니까?
+- 해결하는 문제가 다릅니다. 자기 일관성은 여러 답변을 샘플링해 다수 답변을 택합니다. Etxaniz 외(2023)가 제안한 self-translate 프롬프팅은 다국어 모델이 영어가 아닌 입력을 먼저 스스로 영어로 번역한 뒤 번역문으로 작업합니다. 두 기법은 함께 쓸 수 있지만 self-translate 자체에는 투표가 없습니다.
