@@ -11,11 +11,11 @@ export const app: ToolRecord = {
   categories: ['general-chat-clients'],
   interfaces: ['desktop'],
   locality: 'hybrid',
-  platforms: ['mac'],
+  platforms: ['mac', 'linux'],
   worksWith: ['Ollama', 'OpenAI API', 'Anthropic API', 'Google Gemini API', 'OpenRouter'],
   engine: 'both',
   license: 'MIT',
-  price: 'freemium',
+  price: 'free',
   hardware: null, // left null — hanoki.app states no minimum macOS/hardware spec; the app is a client only (local via Ollama or cloud APIs), checked website/search 2026-09-13
   stars: null,
   addedDate: '2026-09-04',
@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { ollama: true, customEndpoint: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-09-27', // GitHub release v0.0.34, read 2026-10-16
+  lastUpstreamUpdate: '2026-12-11', // GitHub release v0.0.46, read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/50BytesOfJohn/hanoki/releases',
 }
