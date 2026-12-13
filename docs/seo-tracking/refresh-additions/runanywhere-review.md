@@ -1,0 +1,688 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- Developers who want to add LLM, speech, or voice-agent features with on-device inference to an iOS, Android, Flutter, or web app
+- RunAnywhere ([runanywhere.ai](https://runanywhere.ai), source code at [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)) is a software development kit (SDK) for building AI features — language-model chat, speech-to-text (STT), text-to-speech (TTS), voice 
+- **RunAnywhere is an on-device AI SDK — a library, not a standalone app — that developers add to iOS, Android, macOS, Windows, Flutter, React Native, or web applications to run LLM chat, speech-to-text, text-to-speech, voice activity detection, and vision-language models fully on the user's device.**
+- Shared C++ core that picks an engine per device: llama.cpp, MLX on Apple silicon, QHexRT on Qualcomm Hexagon NPUs
+- ${st.en('runanywhere')} GitHub stars; latest repository activity November 10, 2026
+- Is It Really On-Device? Telemetry and Wally Cloud
+- Hardware Acceleration: MLX, QHexRT, llama.cpp, and WebGPU
+- Instead of a chat app you install yourself, RunAnywhere is a toolkit that app developers plug into their own software so their app can run AI features — chatting with a model, transcribing speech, or reading text aloud — directly on your phone or laptop, with the model running on the device itself. 
+- Runs on a shared native C++ core with several engines: llama.cpp, Apple MLX, ONNX/Sherpa for speech, and QHexRT for Qualcomm Hexagon NPUs
+- Native SDKs for Swift (iOS 17.5+/macOS 14.5+), Kotlin (Android API 24+), Flutter, React Native, web (TypeScript/WASM), Python, and a terminal CLI (`wally`)
+- GitHub repository ([github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)) has ${st.en('runanywhere')} stars; latest repository activity November 10, 2026
+- Developer: RunAnywhere, Inc., which now describes its focus as inference research and sells hosted inference through Wally, alongside the on-device SDKs
+- Sample calls in the project README: `RunAnywhere.llm.chat(...)` in Flutter and `RunAnywhere.generate(...)` in Swift, Kotlin, and web. Signatures differ per language, so copy the example for your platform
+- Developer: RunAnywhere, Inc., listed by [Y Combinator](https://www.ycombinator.com/companies/runanywhere) as a Winter 2026 company founded by Sanchit Monga and Shubham Malhotra
+- Documentation: [docs.runanywhere.ai](https://docs.runanywhere.ai) now opens on the Wally cloud docs; the SDK guides for Swift, Kotlin, React Native, Flutter, web, and Electron are listed under [On-device SDK](https://docs.runanywhere.ai/sdks)
+- Latest upstream update: repository activity dated November 10, 2026; the newest release tags are cpp-desktop kit v0.20.43 (October 28, 2026) and SDK v0.20.38 (October 3, 2026)
+- Add the package `https://github.com/RunanywhereAI/runanywhere-swift` via Swift Package Manager (from 0.20.24), not the monorepo. The docs require iOS 17.5 / macOS 14.5 and Xcode 26.
+- Add the Gradle dependency: `implementation("io.github.sanchitmonga22:runanywhere-sdk:0.20.27")` (plus an engine module such as `runanywhere-llamacpp` for the llama.cpp-based inference backend). Requires Android API 24+.
+- Add to `pubspec.yaml`: `runanywhere: ^0.20.27` (plus `runanywhere_llamacpp: ^0.20.27` for the local inference engine). Package page: [pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere).
+- Install via npm: `npm install @runanywhere/web@0.20.27 @runanywhere/web-llamacpp@0.20.27`. Runs in-browser using WebAssembly, with WebGPU acceleration where the browser supports it.
+- Install via npm: `npm install @runanywhere/core@0.20.27 @runanywhere/llamacpp@0.20.27`, then run `pod install` for iOS. The iOS deployment target is 17.5.
+- The README lists `pip install runanywhere==0.20.27` for Windows, macOS, and Linux. We could not find a `runanywhere` package on PyPI, so check the [Python SDK folder](https://github.com/RunanywhereAI/runanywhere-sdks) before relying on this command.
+- The former `rcli` tool is now [Wally](https://github.com/RunanywhereAI/wally). macOS (Apple silicon) and Linux: `curl -fsSL https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.sh | sh`. Windows: `irm https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.ps1 | iex`.
+- Package versions differ by registry: the [docs](https://docs.runanywhere.ai/sdks) list 0.20.27 for Kotlin, Flutter, React Native, and web, 0.20.24 for Swift, 0.20.31 for Electron, and 0.20.19 for the Flutter, Kotlin, and React Native QHexRT packages. Check your registry and [GitHub releases](https:/
+- Is RunAnywhere Really On-Device? Telemetry and Wally Cloud
+- **Inference with the SDKs runs on the device you choose, but the SDK is not silent on the network.** The [RunAnywhere privacy policy](https://www.runanywhere.ai/legal/privacy) states that the SDK sends usage telemetry to RunAnywhere to measure performance and fix problems.
+- Sent, per the policy: which model and framework ran, device and OS details, SDK version, timings, token and character counts, and success or failure, tied to a random device identifier
+- Not sent, per the policy: the text of your prompts, the model outputs, or your files
+- The policy does not describe a way to switch this telemetry off; ask the company before shipping if you need that, and mention it in your own app privacy notice
+- Models are downloaded over the network the first time they are used
+- Wally is a different product: a hosted, OpenAI-compatible API billed against prepaid credits, where requests leave the device ([runanywhere.ai](https://www.runanywhere.ai))
+- The Wally CLI can also download small open models and run them locally without an account ([local guide](https://docs.runanywhere.ai/try-it-locally))
+- PromptQuorum has not tested RunAnywhere and has not inspected its network traffic; this section summarizes the company documents linked above. This is not legal advice.
+- **Vision-language models (VLM)** — run models that process images and text together, such as photo questions and live camera description
+- **Engine selection** — the core registry picks the highest-priority installed engine that fits the device; call `RunAnywhere.capabilities()` to see what your build can actually run
+- **Tool calling, structured output, RAG, and image generation** — also listed by the README; some are platform or backend gated, and wake-word detection is not implemented
+- Hardware Acceleration: MLX, QHexRT, llama.cpp, and WebGPU
+- The SDK registers several engines and uses the best one that fits the device, per the [GitHub README](https://github.com/RunanywhereAI/runanywhere-sdks). QHexRT is RunAnywhere\'s own NPU runtime; llama.cpp and MLX are open-source projects it builds on.
+- Apple silicon (physical device or Mac)
+- LLM, vision, speech-to-text, text-to-speech, embeddings
+- LLM, VLM, speech-to-text, text-to-speech, embeddings on supported Android devices
+- CPU; Metal on Apple; WebGPU in browsers; CUDA opt-in
+- LLM and vision models in GGUF format
+- RunAnywhere also markets MetalRT, a proprietary GPU engine for Apple silicon, but the SDK backend table lists MLX, not MetalRT. The company reported vision-model decode speed above mlx-vlm on an M4 Max (March 2026) and a 1-bit 27-billion-parameter model on iPhone, Android, and Mac (July 2026). These
+- Desktop (Windows x64 preview per README)
+- wally CLI, via an install script
+- The README calls the Electron package a Windows x64 preview built from source, while the docs list Electron packages at 0.20.31 with prebuilt binaries. Check the current docs for your operating system before relying on it.
+- Wally cloud service (per RunAnywhere\'s blog, October 2026)
+- RunAnywhere announced that Wally, its hosted OpenAI-compatible service, serves ten open models. This is a cloud product, not part of the on-device SDKs.
+- You need an app that sends no data at all to third parties — the SDK sends usage telemetry to RunAnywhere, per its privacy policy
+- **[Llamatik](/power-local-llm/llamatik-review)** — a Kotlin Multiplatform option for adding on-device models to apps; compare it if your codebase is Kotlin-first.
+- **[ExecuTorch](https://docs.pytorch.org/executorch/)** (from PyTorch) and **[Cactus](https://cactuscompute.com)** (mobile-first SDK, per its maker) are other routes to on-device inference; PromptQuorum has not tested them.
+- The SDK is a library, not an end-user application: you add it to your own project. RunAnywhere, Inc. does publish a demo app on the [App Store](https://apps.apple.com/us/app/runanywhere/id6756506307) and [Google Play](https://play.google.com/store/apps/details?id=com.runanywhere.runanywhereai), whic
+- The SDK is not an app; developers build it into their own software. The company also offers a free demo app called RunAnywhere on the [App Store](https://apps.apple.com/us/app/runanywhere/id6756506307) and [Google Play](https://play.google.com/store/apps/details?id=com.runanywhere.runanywhereai).
+- Swift for iOS 17.5+ and macOS 14.5+, Kotlin for Android API 24+, Flutter, React Native, web (TypeScript/WebAssembly), Python, Electron desktop (Windows x64 preview per the README), and a C++ desktop kit used by the Wally CLI.
+- Add `runanywhere: ^0.20.27` (and an engine package such as `runanywhere_llamacpp`) to your `pubspec.yaml`. See [pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere) for the current version.
+- LLM chat, speech-to-text, text-to-speech, voice activity detection, voice agents, vision-language models, embeddings, retrieval-augmented generation, structured output, tool calling, and image generation on some platforms, per the project README.
+- Yes. The SDK uses Apple MLX and llama.cpp on Apple silicon, and QHexRT on Snapdragon Hexagon NPUs (v75/v79/v81). llama.cpp also offers WebGPU in browsers and CUDA as an opt-in build.
+- The repository [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) has ${st.en('runanywhere')} stars.
+- MLC LLM is an open-source ML-compilation framework you compile models with yourself; RunAnywhere is a managed SDK with prebuilt native engines (llama.cpp, MLX, QHexRT) and a consistent API across multiple client languages. See [Competitors and Alternatives](#competitors-and-alternatives) above for a
+- Does RunAnywhere send my data to the cloud?
+- Model inference in the SDKs runs on the device. The SDK does send usage telemetry (model, device, timings, token counts) to RunAnywhere; its [privacy policy](https://www.runanywhere.ai/legal/privacy) says prompt text, outputs, and files are not included. The separate Wally service is cloud-based.
+- How do I license RunAnywhere for an app shipped to millions of devices?
+- The LICENSE file sets eligibility by who you are, funding, and revenue, not by device count. If your organization is above $1 million in funding or revenue, contact RunAnywhere for a commercial license (san@runanywhere.ai, per the LICENSE file). No public price list is published.
+- What are the alternatives to RunAnywhere?
+- MLC LLM, llama.cpp, Llamatik, ExecuTorch, and Cactus are other ways to run models on a device. Choose by platform coverage, model format, and license terms; llama.cpp and MLC LLM use standard open-source licenses.
+- What is Wally, and does it replace the RunAnywhere SDKs?
+- Wally is the company\'s hosted inference service and command-line tool, billed against prepaid credits for cloud models. The on-device SDKs are still published on GitHub; we found no notice that they are discontinued.
+- The official homepage, which now leads with the Wally inference service and also lists the on-device engines and SDKs.
+- https://www.runanywhere.ai/legal/privacy
+- RunAnywhere Privacy Policy
+- What the SDK telemetry includes and excludes.
+- https://www.ycombinator.com/companies/runanywhere
+- RunAnywhere on Y Combinator
+- Company profile, founders, and the Wally launch.
+- https://docs.runanywhere.ai/sdks
+- Package versions and the backend table per platform.
+- https://github.com/RunanywhereAI/wally
+- The command-line tool that replaced rcli.
+- Entwickler, die einer iOS-, Android-, Flutter- oder Web-App On-Device-Funktionen für LLM, Sprache oder Sprachassistenz hinzufügen möchten, bei denen die Modellinferenz auf dem Gerät läuft
+- RunAnywhere ([runanywhere.ai](https://runanywhere.ai), Quellcode unter [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)) ist ein Software Development Kit (SDK) zum Erstellen von KI-Funktionen — Sprachmodell-Chat, Speech-to-Text (STT), Text-to-Speech (TTS
+- **RunAnywhere ist ein On-Device-KI-SDK — eine Bibliothek, keine eigenständige App —, das Entwickler in iOS-, Android-, macOS-, Windows-, Flutter-, React-Native- oder Web-Anwendungen einbinden, um LLM-Chat, Speech-to-Text, Text-to-Speech, Voice Activity Detection und Vision-Language-Modelle vollständ
+- Gemeinsamer C++-Kern wählt je Gerät eine Engine: llama.cpp, MLX auf Apple Silicon, QHexRT auf Qualcomm-Hexagon-NPUs
+- ${st.de('runanywhere')} GitHub-Sterne; letzte Repository-Aktivität 10. November 2026
+- Wirklich On-Device? Telemetrie und Wally-Cloud
+- Hardwarebeschleunigung: MLX, QHexRT, llama.cpp und WebGPU
+- Statt einer Chat-App, die man selbst installiert, ist RunAnywhere ein Werkzeugkasten, den App-Entwickler in ihre eigene Software einbauen, damit ihre App KI-Funktionen — mit einem Modell chatten, Sprache transkribieren oder Text vorlesen — direkt auf Ihrem Smartphone oder Laptop ausführen kann, wobe
+- Läuft auf einem gemeinsamen nativen C++-Kern mit mehreren Engines: llama.cpp, Apple MLX, ONNX/Sherpa für Sprache und QHexRT für Qualcomm-Hexagon-NPUs
+- Native SDKs für Swift (iOS 17.5+/macOS 14.5+), Kotlin (Android API 24+), Flutter, React Native, Web (TypeScript/WASM), Python sowie ein Terminal-CLI (`wally`)
+- Das GitHub-Repository ([github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)) hat ${st.de('runanywhere')} Sterne; letzte Repository-Aktivität 10. November 2026
+- Entwickler: RunAnywhere, Inc., das seinen Schwerpunkt inzwischen als Inferenzforschung beschreibt und neben den On-Device-SDKs gehostete Inferenz über Wally verkauft
+- Beispielaufrufe aus der README des Projekts: `RunAnywhere.llm.chat(...)` in Flutter sowie `RunAnywhere.generate(...)` in Swift, Kotlin und Web. Die Signaturen unterscheiden sich je Sprache, übernehmen Sie daher das Beispiel für Ihre Plattform
+- Entwickler: RunAnywhere, Inc., bei [Y Combinator](https://www.ycombinator.com/companies/runanywhere) als Unternehmen des Winter-2026-Jahrgangs geführt, gegründet von Sanchit Monga und Shubham Malhotra
+- Dokumentation: [docs.runanywhere.ai](https://docs.runanywhere.ai) öffnet inzwischen mit der Wally-Cloud-Dokumentation; die SDK-Anleitungen für Swift, Kotlin, React Native, Flutter, Web und Electron stehen unter [On-device SDK](https://docs.runanywhere.ai/sdks)
+- Letzte Aktualisierung beim Projekt: Repository-Aktivität vom 10. November 2026; die neuesten Release-Tags sind das cpp-desktop-Kit v0.20.43 (28. Oktober 2026) und das SDK v0.20.38 (3. Oktober 2026)
+- Fügen Sie über Swift Package Manager das Paket `https://github.com/RunanywhereAI/runanywhere-swift` (ab 0.20.24) hinzu, nicht das Monorepo. Laut Dokumentation sind iOS 17.5 / macOS 14.5 und Xcode 26 erforderlich.
+- Fügen Sie die Gradle-Abhängigkeit hinzu: `implementation("io.github.sanchitmonga22:runanywhere-sdk:0.20.27")` (plus ein Engine-Modul wie `runanywhere-llamacpp` für das llama.cpp-basierte Inferenz-Backend). Erfordert Android API 24+.
+- In `pubspec.yaml` hinzufügen: `runanywhere: ^0.20.27` (plus `runanywhere_llamacpp: ^0.20.27` für die lokale Inferenz-Engine). Paketseite: [pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere).
+- Installation über npm: `npm install @runanywhere/web@0.20.27 @runanywhere/web-llamacpp@0.20.27`. Läuft im Browser mittels WebAssembly, mit WebGPU-Beschleunigung, sofern der Browser dies unterstützt.
+- Installation über npm: `npm install @runanywhere/core@0.20.27 @runanywhere/llamacpp@0.20.27`, danach für iOS `pod install` ausführen. Das iOS-Deployment-Ziel ist 17.5.
+- Die README nennt `pip install runanywhere==0.20.27` für Windows, macOS und Linux. Ein Paket `runanywhere` konnten wir auf PyPI nicht finden, prüfen Sie daher vor der Nutzung den [Python-SDK-Ordner](https://github.com/RunanywhereAI/runanywhere-sdks).
+- Das frühere Werkzeug `rcli` heißt jetzt [Wally](https://github.com/RunanywhereAI/wally). macOS (Apple Silicon) und Linux: `curl -fsSL https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.sh | sh`. Windows: `irm https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.ps1 | ie
+- Die Paketversionen unterscheiden sich je Registry: Die [Dokumentation](https://docs.runanywhere.ai/sdks) nennt 0.20.27 für Kotlin, Flutter, React Native und Web, 0.20.24 für Swift, 0.20.31 für Electron und 0.20.19 für die QHexRT-Pakete für Flutter, Kotlin und React Native. Prüfen Sie Ihre Registry u
+- Läuft RunAnywhere wirklich On-Device? Telemetrie und Wally-Cloud
+- **Die Inferenz der SDKs läuft auf dem von Ihnen gewählten Gerät, das SDK ist aber nicht netzwerkfrei.** Laut [Datenschutzerklärung von RunAnywhere](https://www.runanywhere.ai/legal/privacy) sendet das SDK Nutzungstelemetrie an RunAnywhere, um Leistung zu messen und Probleme zu beheben.
+- Laut Erklärung übertragen: verwendetes Modell und Framework, Geräte- und Betriebssystemdaten, SDK-Version, Zeitmessungen, Token- und Zeichenzahlen sowie Erfolg oder Fehler, verknüpft mit einer zufälligen Gerätekennung
+- Laut Erklärung nicht übertragen: der Text Ihrer Prompts, die Modellausgaben und Ihre Dateien
+- Die Erklärung beschreibt keine Möglichkeit, diese Telemetrie abzuschalten; klären Sie das vor der Auslieferung mit dem Unternehmen und nennen Sie es in Ihrer eigenen Datenschutzerklärung
+- Modelle werden bei der ersten Nutzung über das Netzwerk heruntergeladen
+- Wally ist ein anderes Produkt: eine gehostete, OpenAI-kompatible API, abgerechnet über Prepaid-Guthaben, bei der Anfragen das Gerät verlassen ([runanywhere.ai](https://www.runanywhere.ai))
+- Die Wally-CLI kann auch kleine offene Modelle herunterladen und ohne Konto lokal ausführen ([Anleitung](https://docs.runanywhere.ai/try-it-locally))
+- PromptQuorum hat RunAnywhere nicht getestet und den Netzwerkverkehr nicht untersucht; dieser Abschnitt fasst die oben verlinkten Unterlagen des Unternehmens zusammen. Dies ist keine Rechtsberatung.
+- **Vision-Language-Modelle (VLM)** — Modelle ausführen, die Bilder und Text gemeinsam verarbeiten, etwa Fragen zu Fotos oder die Beschreibung des Live-Kamerabilds
+- **Engine-Auswahl** — das Register des Kerns wählt die höchstpriorisierte installierte Engine, die zum Gerät passt; `RunAnywhere.capabilities()` zeigt, was Ihr Build tatsächlich ausführen kann
+- **Tool Calling, strukturierte Ausgabe, RAG und Bildgenerierung** — ebenfalls in der README genannt; teils an Plattform oder Backend gebunden, eine Wake-Word-Erkennung ist nicht implementiert
+- Hardwarebeschleunigung: MLX, QHexRT, llama.cpp und WebGPU
+- Das SDK registriert mehrere Engines und nutzt die beste, die zum Gerät passt, laut [GitHub-README](https://github.com/RunanywhereAI/runanywhere-sdks). QHexRT ist die eigene NPU-Laufzeitumgebung von RunAnywhere; llama.cpp und MLX sind Open-Source-Projekte, auf denen das SDK aufbaut.
+- Apple Silicon (echtes Gerät oder Mac)
+- LLM, Vision, Speech-to-Text, Text-to-Speech, Embeddings
+- LLM, VLM, Speech-to-Text, Text-to-Speech, Embeddings auf unterstützten Android-Geräten
+- CPU; Metal auf Apple; WebGPU im Browser; CUDA optional
+- LLM- und Vision-Modelle im GGUF-Format
+- RunAnywhere bewirbt außerdem MetalRT, eine proprietäre GPU-Engine für Apple Silicon, die Backend-Tabelle der SDKs nennt jedoch MLX und nicht MetalRT. Das Unternehmen meldete einen höheren Decode-Durchsatz bei Vision-Modellen als mlx-vlm auf einem M4 Max (März 2026) und ein 1-Bit-Modell mit 27 Millia
+- Desktop (laut README Windows-x64-Vorschau)
+- wally-CLI, über ein Installationsskript
+- Die README bezeichnet das Electron-Paket als Windows-x64-Vorschau, die aus dem Quellcode gebaut wird; die Dokumentation führt dagegen Electron-Pakete mit Version 0.20.31 und vorgebauten Binärdateien. Prüfen Sie die aktuelle Dokumentation für Ihr Betriebssystem, bevor Sie darauf setzen.
+- Cloud-Dienst Wally (laut RunAnywheres Blog, Oktober 2026)
+- RunAnywhere gab bekannt, dass der gehostete, OpenAI-kompatible Dienst Wally zehn offene Modelle bereitstellt. Das ist ein Cloud-Produkt und nicht Teil der On-Device-SDKs.
+- Sie eine App benötigen, die keinerlei Daten an Dritte sendet — das SDK sendet laut Datenschutzerklärung Nutzungstelemetrie an RunAnywhere
+- **[Llamatik](/de/power-local-llm/llamatik-review)** — eine Kotlin-Multiplatform-Option, um On-Device-Modelle in Apps einzubauen; sehenswert bei Kotlin-zentrierter Codebasis.
+- **[ExecuTorch](https://docs.pytorch.org/executorch/)** (aus dem PyTorch-Projekt) und **[Cactus](https://cactuscompute.com)** (laut Anbieter ein auf Mobilgeräte ausgerichtetes SDK) sind weitere Wege zur On-Device-Inferenz; PromptQuorum hat sie nicht getestet.
+- Das SDK ist eine Bibliothek, keine Endnutzer-Anwendung: Sie binden es in Ihr eigenes Projekt ein. RunAnywhere, Inc. veröffentlicht allerdings eine Demo-App im [App Store](https://apps.apple.com/us/app/runanywhere/id6756506307) und bei [Google Play](https://play.google.com/store/apps/details?id=com.r
+- Das SDK ist keine App; Entwickler bauen es in ihre eigene Software ein. Das Unternehmen bietet zusätzlich eine kostenlose Demo-App namens RunAnywhere im [App Store](https://apps.apple.com/us/app/runanywhere/id6756506307) und bei [Google Play](https://play.google.com/store/apps/details?id=com.runanyw
+- Swift für iOS 17.5+ und macOS 14.5+, Kotlin für Android API 24+, Flutter, React Native, Web (TypeScript/WebAssembly), Python, Electron für den Desktop (laut README Windows-x64-Vorschau) sowie ein C++-Desktop-Kit, das die Wally-CLI nutzt.
+- Fügen Sie `runanywhere: ^0.20.27` (und ein Engine-Paket wie `runanywhere_llamacpp`) zu Ihrer `pubspec.yaml` hinzu. Siehe [pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere) für die aktuelle Version.
+- LLM-Chat, Speech-to-Text, Text-to-Speech, Voice Activity Detection, Voice Agents, Vision-Language-Modelle, Embeddings, Retrieval-Augmented Generation, strukturierte Ausgabe, Tool Calling und auf manchen Plattformen Bildgenerierung, laut README des Projekts.
+- Ja. Das SDK nutzt Apple MLX und llama.cpp auf Apple Silicon sowie QHexRT auf Snapdragon-Hexagon-NPUs (v75/v79/v81). llama.cpp bietet zudem WebGPU im Browser und CUDA als optionalen Build.
+- Das Repository [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) hat ${st.de('runanywhere')} Sterne.
+- MLC LLM ist ein Open-Source-ML-Kompilierungsframework, mit dem Sie Modelle selbst kompilieren; RunAnywhere ist ein verwaltetes SDK mit vorgefertigten nativen Engines (llama.cpp, MLX, QHexRT) und einem einheitlichen API-Muster über mehrere Client-Sprachen. Siehe [Konkurrenten und Alternativen](#compe
+- Sendet RunAnywhere meine Daten in die Cloud?
+- Die Modellinferenz der SDKs läuft auf dem Gerät. Das SDK sendet allerdings Nutzungstelemetrie (Modell, Gerät, Zeitmessungen, Token-Zahlen) an RunAnywhere; laut [Datenschutzerklärung](https://www.runanywhere.ai/legal/privacy) sind Prompt-Text, Ausgaben und Dateien nicht enthalten. Der separate Dienst
+- Wie lizenziere ich RunAnywhere für eine App auf Millionen Geräten?
+- Die LICENSE-Datei richtet die Berechtigung danach, wer Sie sind, sowie nach Finanzierung und Umsatz, nicht nach der Geräteanzahl. Liegt Ihre Organisation über 1 Million US-Dollar Finanzierung oder Umsatz, wenden Sie sich für eine kommerzielle Lizenz an RunAnywhere (laut LICENSE-Datei san@runanywhere
+- Welche Alternativen zu RunAnywhere gibt es?
+- MLC LLM, llama.cpp, Llamatik, ExecuTorch und Cactus sind weitere Wege, Modelle auf einem Gerät auszuführen. Entscheiden Sie nach Plattformabdeckung, Modellformat und Lizenzbedingungen; llama.cpp und MLC LLM nutzen übliche Open-Source-Lizenzen.
+- Was ist Wally, und ersetzt es die RunAnywhere-SDKs?
+- Wally ist der gehostete Inferenzdienst samt Kommandozeilenwerkzeug des Unternehmens; Cloud-Modelle werden über Prepaid-Guthaben abgerechnet. Die On-Device-SDKs stehen weiterhin auf GitHub; einen Hinweis auf ihre Einstellung haben wir nicht gefunden.
+- Die offizielle Homepage, die inzwischen den Inferenzdienst Wally voranstellt und auch die On-Device-Engines und SDKs nennt.
+- https://www.runanywhere.ai/legal/privacy
+- Datenschutzerklärung von RunAnywhere
+- Was die SDK-Telemetrie enthält und was nicht.
+- https://www.ycombinator.com/companies/runanywhere
+- RunAnywhere bei Y Combinator
+- Unternehmensprofil, Gründer und Start von Wally.
+- https://docs.runanywhere.ai/sdks
+- Paketversionen und Backend-Tabelle je Plattform.
+- https://github.com/RunanywhereAI/wally
+- Das Kommandozeilenwerkzeug, das rcli ersetzt hat.
+- Développeurs souhaitant ajouter des fonctionnalités de LLM, de reconnaissance vocale ou d\'agent vocal sur l\'appareil à une app iOS, Android, Flutter ou web avec une inférence des modèles sur l\'appareil
+- RunAnywhere ([runanywhere.ai](https://runanywhere.ai), code source sur [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)) est un kit de développement logiciel (SDK) pour créer des fonctionnalités IA — chat par modèle de langage, reconnaissance vocale (STT
+- **RunAnywhere est un SDK IA sur l'appareil — une bibliothèque, pas une app autonome — que les développeurs intègrent à des applications iOS, Android, macOS, Windows, Flutter, React Native ou web pour exécuter du chat par LLM, de la reconnaissance vocale, de la synthèse vocale, de la détection d'acti
+- Cœur C++ commun qui choisit un moteur selon l\'appareil : llama.cpp, MLX sur Apple Silicon, QHexRT sur les NPU Hexagon de Qualcomm
+- ${st.fr('runanywhere')} étoiles GitHub ; dernière activité du dépôt le 10 novembre 2026
+- Vraiment sur l\'appareil ? Télémétrie et cloud Wally
+- Accélération matérielle : MLX, QHexRT, llama.cpp et WebGPU
+- Plutôt qu\'une app de chat que l\'on installe soi-même, RunAnywhere est une boîte à outils que les développeurs d\'apps intègrent à leur propre logiciel pour que leur app puisse exécuter des fonctionnalités IA — discuter avec un modèle, transcrire la parole ou lire du texte à voix haute — directemen
+- Repose sur un cœur C++ natif commun avec plusieurs moteurs : llama.cpp, Apple MLX, ONNX/Sherpa pour la voix et QHexRT pour les NPU Hexagon de Qualcomm
+- SDK natifs pour Swift (iOS 17.5+/macOS 14.5+), Kotlin (Android API 24+), Flutter, React Native, web (TypeScript/WASM), Python, et un CLI en ligne de commande (`wally`)
+- Le dépôt GitHub ([github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)) compte ${st.fr('runanywhere')} étoiles ; dernière activité le 10 novembre 2026
+- Développeur : RunAnywhere, Inc., qui décrit désormais son activité comme de la recherche sur l\'inférence et vend de l\'inférence hébergée via Wally, à côté des SDK embarqués
+- Exemples d\'appels dans le README du projet : `RunAnywhere.llm.chat(...)` en Flutter et `RunAnywhere.generate(...)` en Swift, Kotlin et web. Les signatures diffèrent selon le langage : reprenez l\'exemple de votre plateforme
+- Développeur : RunAnywhere, Inc., référencée par [Y Combinator](https://www.ycombinator.com/companies/runanywhere) comme entreprise de la promotion Winter 2026, fondée par Sanchit Monga et Shubham Malhotra
+- Documentation : [docs.runanywhere.ai](https://docs.runanywhere.ai) s\'ouvre désormais sur la documentation cloud Wally ; les guides des SDK Swift, Kotlin, React Native, Flutter, web et Electron figurent sous [On-device SDK](https://docs.runanywhere.ai/sdks)
+- Dernière mise à jour du projet : activité du dépôt au 10 novembre 2026 ; les derniers tags de version sont le kit cpp-desktop v0.20.43 (28 octobre 2026) et le SDK v0.20.38 (3 octobre 2026)
+- Ajoutez via Swift Package Manager le paquet `https://github.com/RunanywhereAI/runanywhere-swift` (à partir de 0.20.24), et non le monorepo. La documentation exige iOS 17.5 / macOS 14.5 et Xcode 26.
+- Ajoutez la dépendance Gradle : `implementation("io.github.sanchitmonga22:runanywhere-sdk:0.20.27")` (plus un module moteur comme `runanywhere-llamacpp` pour le backend d\'inférence basé sur llama.cpp). Nécessite Android API 24+.
+- Ajoutez à `pubspec.yaml` : `runanywhere: ^0.20.27` (plus `runanywhere_llamacpp: ^0.20.27` pour le moteur d\'inférence local). Fiche du paquet : [pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere).
+- Installation via npm : `npm install @runanywhere/web@0.20.27 @runanywhere/web-llamacpp@0.20.27`. S\'exécute dans le navigateur via WebAssembly, avec accélération WebGPU lorsque le navigateur la prend en charge.
+- Installation via npm : `npm install @runanywhere/core@0.20.27 @runanywhere/llamacpp@0.20.27`, puis `pod install` pour iOS. La cible de déploiement iOS est 17.5.
+- Le README indique `pip install runanywhere==0.20.27` pour Windows, macOS et Linux. Nous n\'avons pas trouvé de paquet `runanywhere` sur PyPI : consultez le [dossier du SDK Python](https://github.com/RunanywhereAI/runanywhere-sdks) avant de vous y fier.
+- L\'ancien outil `rcli` s\'appelle désormais [Wally](https://github.com/RunanywhereAI/wally). macOS (Apple Silicon) et Linux : `curl -fsSL https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.sh | sh`. Windows : `irm https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.ps1
+- Les versions diffèrent selon le registre : la [documentation](https://docs.runanywhere.ai/sdks) indique 0.20.27 pour Kotlin, Flutter, React Native et web, 0.20.24 pour Swift, 0.20.31 pour Electron et 0.20.19 pour les paquets QHexRT Flutter, Kotlin et React Native. Vérifiez votre registre et les [rel
+- RunAnywhere est-il vraiment embarqué ? Télémétrie et cloud Wally
+- **L\'inférence des SDK s\'exécute sur l\'appareil choisi, mais le SDK communique tout de même avec le réseau.** La [politique de confidentialité de RunAnywhere](https://www.runanywhere.ai/legal/privacy) indique que le SDK envoie à RunAnywhere une télémétrie d\'usage pour mesurer les performances et 
+- Envoyé, selon la politique : modèle et framework utilisés, détails de l\'appareil et du système, version du SDK, durées, nombres de tokens et de caractères, réussite ou échec, liés à un identifiant d\'appareil aléatoire
+- Non envoyé, selon la politique : le texte de vos prompts, les réponses du modèle et vos fichiers
+- La politique ne décrit aucun moyen de désactiver cette télémétrie ; interrogez l\'entreprise avant de publier si vous en avez besoin, et mentionnez-la dans votre propre politique de confidentialité
+- Les modèles sont téléchargés par le réseau lors de leur première utilisation
+- Wally est un autre produit : une API hébergée compatible OpenAI, facturée sur des crédits prépayés, où les requêtes quittent l\'appareil ([runanywhere.ai](https://www.runanywhere.ai))
+- La CLI Wally peut aussi télécharger de petits modèles ouverts et les exécuter localement sans compte ([guide](https://docs.runanywhere.ai/try-it-locally))
+- PromptQuorum n\'a pas testé RunAnywhere ni analysé son trafic réseau ; cette section résume les documents de l\'entreprise liés ci-dessus. Ceci ne constitue pas un conseil juridique.
+- **Modèles de vision et de langage (VLM)** — exécuter des modèles qui traitent images et texte ensemble, par exemple des questions sur des photos ou la description du flux caméra
+- **Choix du moteur** — le registre du cœur sélectionne le moteur installé le mieux classé et compatible avec l\'appareil ; `RunAnywhere.capabilities()` indique ce que votre build peut réellement exécuter
+- **Appel d\'outils, sortie structurée, RAG et génération d\'images** — également cités par le README ; certains dépendent de la plateforme ou du backend, et la détection de mot d\'activation n\'est pas implémentée
+- Accélération matérielle : MLX, QHexRT, llama.cpp et WebGPU
+- Le SDK enregistre plusieurs moteurs et utilise le plus adapté à l\'appareil, selon le [README GitHub](https://github.com/RunanywhereAI/runanywhere-sdks). QHexRT est le runtime NPU propre à RunAnywhere ; llama.cpp et MLX sont des projets open source sur lesquels il s\'appuie.
+- Apple Silicon (appareil physique ou Mac)
+- LLM, vision, reconnaissance et synthèse vocales, embeddings
+- LLM, VLM, reconnaissance et synthèse vocales, embeddings sur les appareils Android compatibles
+- CPU ; Metal sur Apple ; WebGPU en navigateur ; CUDA en option
+- Modèles LLM et vision au format GGUF
+- La plupart des plateformes
+- RunAnywhere met aussi en avant MetalRT, un moteur GPU propriétaire pour Apple Silicon, mais le tableau des backends du SDK cite MLX et non MetalRT. L\'entreprise a annoncé un décodage des modèles de vision plus rapide que mlx-vlm sur un M4 Max (mars 2026) et un modèle 1 bit de 27 milliards de paramè
+- Desktop (aperçu Windows x64 selon le README)
+- CLI wally, via un script d\'installation
+- Le README présente le paquet Electron comme un aperçu Windows x64 compilé depuis les sources, tandis que la documentation liste des paquets Electron en 0.20.31 avec binaires précompilés. Vérifiez la documentation actuelle pour votre système avant de vous y fier.
+- Service cloud Wally (selon le blog de RunAnywhere, octobre 2026)
+- RunAnywhere a annoncé que Wally, son service hébergé compatible OpenAI, propose dix modèles ouverts. Il s\'agit d\'un produit cloud, qui ne fait pas partie des SDK embarqués.
+- Il vous faut une application qui n\'envoie aucune donnée à des tiers — le SDK envoie une télémétrie d\'usage à RunAnywhere, selon sa politique de confidentialité
+- **[Llamatik](/fr/power-local-llm/llamatik-review)** — une option Kotlin Multiplatform pour intégrer des modèles embarqués ; à comparer si votre code est centré sur Kotlin.
+- **[ExecuTorch](https://docs.pytorch.org/executorch/)** (projet PyTorch) et **[Cactus](https://cactuscompute.com)** (SDK axé sur le mobile, selon son éditeur) sont d\'autres voies vers l\'inférence embarquée ; PromptQuorum ne les a pas testés.
+- Le SDK est une bibliothèque, pas une application grand public : vous l\'ajoutez à votre propre projet. RunAnywhere, Inc. publie toutefois une application de démonstration sur l\'[App Store](https://apps.apple.com/us/app/runanywhere/id6756506307) et [Google Play](https://play.google.com/store/apps/de
+- Le SDK n\'est pas une application ; les développeurs l\'intègrent à leurs logiciels. L\'entreprise propose aussi une application de démonstration gratuite appelée RunAnywhere sur l\'[App Store](https://apps.apple.com/us/app/runanywhere/id6756506307) et [Google Play](https://play.google.com/store/app
+- Swift pour iOS 17.5+ et macOS 14.5+, Kotlin pour Android API 24+, Flutter, React Native, web (TypeScript/WebAssembly), Python, Electron pour le desktop (aperçu Windows x64 selon le README) et un kit desktop C++ utilisé par la CLI Wally.
+- Ajoutez `runanywhere: ^0.20.27` (et un paquet moteur comme `runanywhere_llamacpp`) à votre `pubspec.yaml`. Voir [pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere) pour la version actuelle.
+- Chat LLM, reconnaissance et synthèse vocales, détection d\'activité vocale, agents vocaux, modèles de vision et de langage, embeddings, génération augmentée par récupération, sortie structurée, appel d\'outils et, sur certaines plateformes, génération d\'images, selon le README du projet.
+- Oui. Le SDK utilise Apple MLX et llama.cpp sur Apple Silicon, et QHexRT sur les NPU Hexagon des Snapdragon (v75/v79/v81). llama.cpp propose aussi WebGPU en navigateur et CUDA en build optionnel.
+- Le dépôt [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) compte ${st.fr('runanywhere')} étoiles.
+- MLC LLM est un framework open source de compilation ML avec lequel vous compilez vous-même les modèles ; RunAnywhere est un SDK géré avec des moteurs natifs prêts à l\'emploi (llama.cpp, MLX, QHexRT) et un modèle d\'API cohérent sur plusieurs langages client. Voir [Concurrents et alternatives](#comp
+- RunAnywhere envoie-t-il mes données dans le cloud ?
+- L\'inférence des SDK s\'exécute sur l\'appareil. Le SDK envoie toutefois à RunAnywhere une télémétrie d\'usage (modèle, appareil, durées, nombres de tokens) ; sa [politique de confidentialité](https://www.runanywhere.ai/legal/privacy) indique que le texte des prompts, les réponses et les fichiers n\
+- Comment obtenir une licence RunAnywhere pour une application diffusée sur des millions d\'appareils ?
+- Le fichier LICENSE fixe l\'éligibilité selon votre statut, vos financements et votre chiffre d\'affaires, pas selon le nombre d\'appareils. Si votre organisation dépasse 1 million de dollars de financement ou de revenus, contactez RunAnywhere pour une licence commerciale (san@runanywhere.ai, selon l
+- Quelles sont les alternatives à RunAnywhere ?
+- MLC LLM, llama.cpp, Llamatik, ExecuTorch et Cactus sont d\'autres moyens d\'exécuter des modèles sur un appareil. Choisissez selon les plateformes couvertes, le format des modèles et la licence ; llama.cpp et MLC LLM utilisent des licences open source courantes.
+- Qu\'est-ce que Wally, et remplace-t-il les SDK RunAnywhere ?
+- Wally est le service d\'inférence hébergé et l\'outil en ligne de commande de l\'entreprise ; les modèles cloud sont facturés sur des crédits prépayés. Les SDK embarqués restent publiés sur GitHub ; nous n\'avons trouvé aucune annonce de leur abandon.
+- La page d\'accueil officielle, qui met désormais en avant le service d\'inférence Wally et cite aussi les moteurs et SDK embarqués.
+- https://www.runanywhere.ai/legal/privacy
+- Politique de confidentialité de RunAnywhere
+- Ce que la télémétrie du SDK inclut et exclut.
+- https://www.ycombinator.com/companies/runanywhere
+- RunAnywhere sur Y Combinator
+- Profil de l\'entreprise, fondateurs et lancement de Wally.
+- https://docs.runanywhere.ai/sdks
+- Vue d\'ensemble du SDK embarqué
+- Versions des paquets et tableau des backends par plateforme.
+- https://github.com/RunanywhereAI/wally
+- L\'outil en ligne de commande qui a remplacé rcli.
+- Desarrolladores que quieren añadir funciones de LLM, voz o agentes de voz en el dispositivo a una app de iOS, Android, Flutter o web con inferencia de los modelos en el propio dispositivo
+- RunAnywhere ([runanywhere.ai](https://runanywhere.ai), código fuente en [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)) es un kit de desarrollo de software (SDK) para crear funciones de IA — chat con modelo de lenguaje, reconocimiento de voz (STT), sín
+- **RunAnywhere es un SDK de IA en el dispositivo — una biblioteca, no una app independiente — que los desarrolladores integran en aplicaciones de iOS, Android, macOS, Windows, Flutter, React Native o web para ejecutar chat con LLM, reconocimiento de voz, síntesis de voz, detección de actividad de voz
+- Núcleo C++ común que elige un motor según el dispositivo: llama.cpp, MLX en Apple Silicon y QHexRT en las NPU Hexagon de Qualcomm
+- ${st.es('runanywhere')} estrellas en GitHub; última actividad del repositorio el 10 de noviembre de 2026
+- ¿De verdad en el dispositivo? Telemetría y nube Wally
+- Aceleración por hardware: MLX, QHexRT, llama.cpp y WebGPU
+- En lugar de una app de chat que instalas tú mismo, RunAnywhere es un kit de herramientas que los desarrolladores de apps integran en su propio software para que su app pueda ejecutar funciones de IA — chatear con un modelo, transcribir voz o leer texto en voz alta — directamente en tu teléfono u ord
+- Funciona sobre un núcleo nativo C++ común con varios motores: llama.cpp, Apple MLX, ONNX/Sherpa para voz y QHexRT para las NPU Hexagon de Qualcomm
+- SDK nativos para Swift (iOS 17.5+/macOS 14.5+), Kotlin (Android API 24+), Flutter, React Native, web (TypeScript/WASM), Python, y una CLI de terminal (`wally`)
+- El repositorio de GitHub ([github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)) tiene ${st.es('runanywhere')} estrellas; última actividad el 10 de noviembre de 2026
+- Desarrollador: RunAnywhere, Inc., que ahora describe su actividad como investigación de inferencia y vende inferencia alojada mediante Wally, además de los SDK para el dispositivo
+- Ejemplos de llamadas en el README del proyecto: `RunAnywhere.llm.chat(...)` en Flutter y `RunAnywhere.generate(...)` en Swift, Kotlin y web. Las firmas cambian según el lenguaje, así que copia el ejemplo de tu plataforma
+- Desarrollador: RunAnywhere, Inc., que [Y Combinator](https://www.ycombinator.com/companies/runanywhere) incluye como empresa de la promoción Winter 2026, fundada por Sanchit Monga y Shubham Malhotra
+- Documentación: [docs.runanywhere.ai](https://docs.runanywhere.ai) ahora se abre con la documentación de la nube Wally; las guías de los SDK de Swift, Kotlin, React Native, Flutter, web y Electron están en [On-device SDK](https://docs.runanywhere.ai/sdks)
+- Última actualización del proyecto: actividad del repositorio del 10 de noviembre de 2026; las etiquetas de versión más recientes son el kit cpp-desktop v0.20.43 (28 de octubre de 2026) y el SDK v0.20.38 (3 de octubre de 2026)
+- Añade con Swift Package Manager el paquete `https://github.com/RunanywhereAI/runanywhere-swift` (desde 0.20.24), no el monorepositorio. La documentación exige iOS 17.5 / macOS 14.5 y Xcode 26.
+- Añade la dependencia de Gradle: `implementation("io.github.sanchitmonga22:runanywhere-sdk:0.20.27")` (más un módulo de motor como `runanywhere-llamacpp` para el backend de inferencia basado en llama.cpp). Requiere Android API 24+.
+- Añade a `pubspec.yaml`: `runanywhere: ^0.20.27` (más `runanywhere_llamacpp: ^0.20.27` para el motor de inferencia local). Página del paquete: [pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere).
+- Instala mediante npm: `npm install @runanywhere/web@0.20.27 @runanywhere/web-llamacpp@0.20.27`. Se ejecuta en el navegador usando WebAssembly, con aceleración WebGPU donde el navegador lo permita.
+- Instala con npm: `npm install @runanywhere/core@0.20.27 @runanywhere/llamacpp@0.20.27` y después ejecuta `pod install` para iOS. El destino de despliegue en iOS es 17.5.
+- El README indica `pip install runanywhere==0.20.27` para Windows, macOS y Linux. No encontramos un paquete `runanywhere` en PyPI, así que revisa la [carpeta del SDK de Python](https://github.com/RunanywhereAI/runanywhere-sdks) antes de confiar en este comando.
+- La antigua herramienta `rcli` ahora es [Wally](https://github.com/RunanywhereAI/wally). macOS (Apple Silicon) y Linux: `curl -fsSL https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.sh | sh`. Windows: `irm https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.ps1 | iex`.
+- Las versiones varían según el registro: la [documentación](https://docs.runanywhere.ai/sdks) indica 0.20.27 para Kotlin, Flutter, React Native y web, 0.20.24 para Swift, 0.20.31 para Electron y 0.20.19 para los paquetes QHexRT de Flutter, Kotlin y React Native. Revisa tu registro y las [releases de 
+- ¿RunAnywhere funciona de verdad en el dispositivo? Telemetría y nube Wally
+- **La inferencia de los SDK se ejecuta en el dispositivo que elijas, pero el SDK sí usa la red.** La [política de privacidad de RunAnywhere](https://www.runanywhere.ai/legal/privacy) indica que el SDK envía telemetría de uso a RunAnywhere para medir el rendimiento y corregir problemas.
+- Se envía, según la política: qué modelo y framework se ejecutaron, datos del dispositivo y del sistema, versión del SDK, tiempos, recuentos de tokens y caracteres y éxito o fallo, vinculados a un identificador aleatorio del dispositivo
+- No se envía, según la política: el texto de tus prompts, las respuestas del modelo ni tus archivos
+- La política no describe cómo desactivar esta telemetría; pregunta a la empresa antes de publicar si lo necesitas y menciónala en tu propio aviso de privacidad
+- Los modelos se descargan por la red la primera vez que se usan
+- Wally es otro producto: una API alojada compatible con OpenAI, facturada con créditos de prepago, en la que las peticiones salen del dispositivo ([runanywhere.ai](https://www.runanywhere.ai))
+- La CLI de Wally también puede descargar modelos abiertos pequeños y ejecutarlos en local sin cuenta ([guía](https://docs.runanywhere.ai/try-it-locally))
+- PromptQuorum no ha probado RunAnywhere ni ha analizado su tráfico de red; esta sección resume los documentos de la empresa enlazados arriba. Esto no es asesoramiento legal.
+- **Modelos de visión y lenguaje (VLM)** — ejecutar modelos que procesan imágenes y texto a la vez, como preguntas sobre fotos o descripción de la cámara en directo
+- **Selección de motor** — el registro del núcleo elige el motor instalado de mayor prioridad que encaje con el dispositivo; `RunAnywhere.capabilities()` muestra lo que tu compilación puede ejecutar de verdad
+- **Llamada a herramientas, salida estructurada, RAG y generación de imágenes** — también figuran en el README; algunas dependen de la plataforma o del backend, y la detección de palabra de activación no está implementada
+- Aceleración por hardware: MLX, QHexRT, llama.cpp y WebGPU
+- El SDK registra varios motores y usa el mejor que encaje con el dispositivo, según el [README de GitHub](https://github.com/RunanywhereAI/runanywhere-sdks). QHexRT es el runtime NPU propio de RunAnywhere; llama.cpp y MLX son proyectos de código abierto en los que se apoya.
+- Apple Silicon (dispositivo físico o Mac)
+- LLM, visión, voz a texto, texto a voz, embeddings
+- LLM, VLM, voz a texto, texto a voz y embeddings en dispositivos Android compatibles
+- CPU; Metal en Apple; WebGPU en navegador; CUDA opcional
+- Modelos LLM y de visión en formato GGUF
+- La mayoría de plataformas
+- RunAnywhere también promociona MetalRT, un motor GPU propietario para Apple Silicon, pero la tabla de backends del SDK menciona MLX, no MetalRT. La empresa informó de una decodificación en modelos de visión más rápida que mlx-vlm en un M4 Max (marzo de 2026) y de un modelo de 1 bit con 27.000 millon
+- Escritorio (vista previa Windows x64 según README)
+- CLI wally, mediante un script de instalación
+- El README describe el paquete Electron como una vista previa para Windows x64 que se compila desde el código, mientras que la documentación lista paquetes Electron 0.20.31 con binarios precompilados. Revisa la documentación actual para tu sistema antes de depender de él.
+- Servicio en la nube Wally (según el blog de RunAnywhere, octubre de 2026)
+- RunAnywhere anunció que Wally, su servicio alojado compatible con OpenAI, ofrece diez modelos abiertos. Es un producto en la nube y no forma parte de los SDK para el dispositivo.
+- Necesitas una app que no envíe ningún dato a terceros — el SDK envía telemetría de uso a RunAnywhere, según su política de privacidad
+- **[Llamatik](/es/power-local-llm/llamatik-review)** — una opción Kotlin Multiplatform para añadir modelos en el dispositivo a tus apps; compárala si tu código es sobre todo Kotlin.
+- **[ExecuTorch](https://docs.pytorch.org/executorch/)** (del proyecto PyTorch) y **[Cactus](https://cactuscompute.com)** (SDK centrado en móviles, según su autor) son otras vías para la inferencia en el dispositivo; PromptQuorum no las ha probado.
+- El SDK es una biblioteca, no una aplicación de usuario final: la añades a tu propio proyecto. RunAnywhere, Inc. sí publica una app de demostración en el [App Store](https://apps.apple.com/us/app/runanywhere/id6756506307) y en [Google Play](https://play.google.com/store/apps/details?id=com.runanywher
+- El SDK no es una app; los desarrolladores lo integran en su propio software. La empresa ofrece además una app de demostración gratuita llamada RunAnywhere en el [App Store](https://apps.apple.com/us/app/runanywhere/id6756506307) y en [Google Play](https://play.google.com/store/apps/details?id=com.ru
+- Swift para iOS 17.5+ y macOS 14.5+, Kotlin para Android API 24+, Flutter, React Native, web (TypeScript/WebAssembly), Python, Electron para escritorio (vista previa Windows x64 según el README) y un kit de escritorio C++ que usa la CLI de Wally.
+- Añade `runanywhere: ^0.20.27` (y un paquete de motor como `runanywhere_llamacpp`) a tu `pubspec.yaml`. Consulta [pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere) para la versión actual.
+- Chat con LLM, voz a texto, texto a voz, detección de actividad de voz, agentes de voz, modelos de visión y lenguaje, embeddings, generación aumentada por recuperación, salida estructurada, llamada a herramientas y, en algunas plataformas, generación de imágenes, según el README del proyecto.
+- Sí. El SDK usa Apple MLX y llama.cpp en Apple Silicon, y QHexRT en las NPU Hexagon de Snapdragon (v75/v79/v81). llama.cpp también ofrece WebGPU en navegadores y CUDA como compilación opcional.
+- El repositorio [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) tiene ${st.es('runanywhere')} estrellas.
+- MLC LLM es un framework de código abierto de compilación de ML con el que compilas tú mismo los modelos; RunAnywhere es un SDK gestionado con motores nativos preconstruidos (llama.cpp, MLX, QHexRT) y un patrón de API consistente en múltiples lenguajes cliente. Consulta [Competidores y alternativas](
+- ¿RunAnywhere envía mis datos a la nube?
+- La inferencia de los SDK se ejecuta en el dispositivo. El SDK sí envía telemetría de uso (modelo, dispositivo, tiempos, recuento de tokens) a RunAnywhere; su [política de privacidad](https://www.runanywhere.ai/legal/privacy) indica que no incluye el texto de los prompts, las respuestas ni los archiv
+- ¿Cómo licencio RunAnywhere para una app en millones de dispositivos?
+- El archivo LICENSE decide quién puede usarlo gratis según el tipo de usuario, la financiación y los ingresos, no según el número de dispositivos. Si tu organización supera 1 millón de dólares en financiación o ingresos, contacta con RunAnywhere para una licencia comercial (san@runanywhere.ai, según 
+- ¿Qué alternativas hay a RunAnywhere?
+- MLC LLM, llama.cpp, Llamatik, ExecuTorch y Cactus son otras formas de ejecutar modelos en un dispositivo. Elige según plataformas, formato de modelo y licencia; llama.cpp y MLC LLM usan licencias de código abierto habituales.
+- ¿Qué es Wally y sustituye a los SDK de RunAnywhere?
+- Wally es el servicio de inferencia alojado y la herramienta de línea de comandos de la empresa; los modelos en la nube se facturan con créditos de prepago. Los SDK para el dispositivo siguen publicados en GitHub; no hemos encontrado ningún aviso de que se abandonen.
+- La página oficial, que ahora destaca el servicio de inferencia Wally y también enumera los motores y SDK para el dispositivo.
+- https://www.runanywhere.ai/legal/privacy
+- Política de privacidad de RunAnywhere
+- Qué incluye y qué excluye la telemetría del SDK.
+- https://www.ycombinator.com/companies/runanywhere
+- RunAnywhere en Y Combinator
+- Perfil de la empresa, fundadores y lanzamiento de Wally.
+- https://docs.runanywhere.ai/sdks
+- Resumen del SDK para el dispositivo
+- Versiones de paquetes y tabla de backends por plataforma.
+- https://github.com/RunanywhereAI/wally
+- La herramienta de línea de comandos que sustituyó a rcli.
+- Desenvolvedores que querem adicionar recursos de LLM, voz ou agentes de voz no dispositivo a um app iOS, Android, Flutter ou web com inferência dos modelos no próprio dispositivo
+- RunAnywhere ([runanywhere.ai](https://runanywhere.ai), código-fonte em [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)) é um kit de desenvolvimento de software (SDK) para criar recursos de IA — chat com modelo de linguagem, reconhecimento de fala (STT),
+- **RunAnywhere é um SDK de IA no dispositivo — uma biblioteca, não um app independente — que desenvolvedores integram a aplicativos iOS, Android, macOS, Windows, Flutter, React Native ou web para executar chat com LLM, reconhecimento de fala, síntese de fala, detecção de atividade de voz e modelos de
+- Núcleo C++ compartilhado que escolhe um engine conforme o dispositivo: llama.cpp, MLX no Apple Silicon e QHexRT nas NPUs Hexagon da Qualcomm
+- ${st.pt('runanywhere')} estrelas no GitHub; última atividade do repositório em 10 de novembro de 2026
+- É mesmo no dispositivo? Telemetria e nuvem Wally
+- Aceleração de hardware: MLX, QHexRT, llama.cpp e WebGPU
+- Em vez de um app de chat que você instala sozinho, o RunAnywhere é um conjunto de ferramentas que desenvolvedores de apps incorporam ao próprio software para que seu app possa executar recursos de IA — conversar com um modelo, transcrever fala ou ler texto em voz alta — diretamente no seu celular ou
+- Roda sobre um núcleo nativo em C++ com várias engines: llama.cpp, Apple MLX, ONNX/Sherpa para voz e QHexRT para as NPUs Hexagon da Qualcomm
+- SDKs nativos para Swift (iOS 17.5+/macOS 14.5+), Kotlin (Android API 24+), Flutter, React Native, web (TypeScript/WASM), Python e uma CLI de terminal (`wally`)
+- O repositório no GitHub ([github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)) tem ${st.pt('runanywhere')} estrelas; última atividade em 10 de novembro de 2026
+- Desenvolvedor: RunAnywhere, Inc., que agora descreve seu foco como pesquisa de inferência e vende inferência hospedada pelo Wally, além dos SDKs para o dispositivo
+- Exemplos de chamadas no README do projeto: `RunAnywhere.llm.chat(...)` no Flutter e `RunAnywhere.generate(...)` em Swift, Kotlin e web. As assinaturas mudam conforme a linguagem, então copie o exemplo da sua plataforma
+- Desenvolvedor: RunAnywhere, Inc., listada pela [Y Combinator](https://www.ycombinator.com/companies/runanywhere) como empresa da turma Winter 2026, fundada por Sanchit Monga e Shubham Malhotra
+- Documentação: o [docs.runanywhere.ai](https://docs.runanywhere.ai) agora abre na documentação de nuvem do Wally; os guias dos SDKs de Swift, Kotlin, React Native, Flutter, web e Electron estão em [On-device SDK](https://docs.runanywhere.ai/sdks)
+- Última atualização do projeto: atividade no repositório em 10 de novembro de 2026; as tags de versão mais recentes são o kit cpp-desktop v0.20.43 (28 de outubro de 2026) e o SDK v0.20.38 (3 de outubro de 2026)
+- Adicione pelo Swift Package Manager o pacote `https://github.com/RunanywhereAI/runanywhere-swift` (a partir de 0.20.24), e não o monorepo. A documentação exige iOS 17.5 / macOS 14.5 e Xcode 26.
+- Adicione a dependência do Gradle: `implementation("io.github.sanchitmonga22:runanywhere-sdk:0.20.27")` (mais um módulo de engine como `runanywhere-llamacpp` para o backend de inferência baseado em llama.cpp). Requer Android API 24+.
+- Adicione ao `pubspec.yaml`: `runanywhere: ^0.20.27` (mais `runanywhere_llamacpp: ^0.20.27` para a engine de inferência local). Página do pacote: [pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere).
+- Instale via npm: `npm install @runanywhere/web@0.20.27 @runanywhere/web-llamacpp@0.20.27`. Roda no navegador usando WebAssembly, com aceleração WebGPU onde o navegador suportar.
+- Instale via npm: `npm install @runanywhere/core@0.20.27 @runanywhere/llamacpp@0.20.27` e depois rode `pod install` no iOS. O alvo de implantação no iOS é 17.5.
+- O README indica `pip install runanywhere==0.20.27` para Windows, macOS e Linux. Não encontramos um pacote `runanywhere` no PyPI, então confira a [pasta do SDK Python](https://github.com/RunanywhereAI/runanywhere-sdks) antes de confiar nesse comando.
+- A antiga ferramenta `rcli` agora é o [Wally](https://github.com/RunanywhereAI/wally). macOS (Apple Silicon) e Linux: `curl -fsSL https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.sh | sh`. Windows: `irm https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.ps1 | iex`.
+- As versões variam conforme o registro: a [documentação](https://docs.runanywhere.ai/sdks) lista 0.20.27 para Kotlin, Flutter, React Native e web, 0.20.24 para Swift, 0.20.31 para Electron e 0.20.19 para os pacotes QHexRT de Flutter, Kotlin e React Native. Confira seu registro e as [releases no GitHu
+- O RunAnywhere roda mesmo no dispositivo? Telemetria e nuvem Wally
+- **A inferência dos SDKs roda no dispositivo que você escolher, mas o SDK usa a rede.** A [política de privacidade do RunAnywhere](https://www.runanywhere.ai/legal/privacy) informa que o SDK envia telemetria de uso ao RunAnywhere para medir desempenho e corrigir problemas.
+- Enviado, segundo a política: modelo e framework executados, dados do aparelho e do sistema, versão do SDK, tempos, contagens de tokens e caracteres e sucesso ou falha, vinculados a um identificador aleatório do aparelho
+- Não enviado, segundo a política: o texto dos seus prompts, as respostas do modelo nem seus arquivos
+- A política não descreve como desativar essa telemetria; se você precisar disso, consulte a empresa antes de publicar e mencione a telemetria no seu próprio aviso de privacidade
+- Os modelos são baixados pela rede no primeiro uso
+- O Wally é outro produto: uma API hospedada compatível com a OpenAI, cobrada com créditos pré-pagos, em que as solicitações saem do dispositivo ([runanywhere.ai](https://www.runanywhere.ai))
+- A CLI do Wally também pode baixar modelos abertos pequenos e rodá-los localmente sem conta ([guia](https://docs.runanywhere.ai/try-it-locally))
+- O PromptQuorum não testou o RunAnywhere nem analisou o tráfego de rede; esta seção resume os documentos da empresa citados acima. Isto não é aconselhamento jurídico.
+- **Modelos de visão e linguagem (VLM)** — executar modelos que processam imagens e texto juntos, como perguntas sobre fotos ou descrição da câmera ao vivo
+- **Escolha de engine** — o registro do núcleo seleciona a engine instalada de maior prioridade compatível com o aparelho; `RunAnywhere.capabilities()` mostra o que o seu build realmente consegue executar
+- **Chamada de ferramentas, saída estruturada, RAG e geração de imagens** — também citados no README; alguns dependem da plataforma ou do backend, e a detecção de palavra de ativação não foi implementada
+- Aceleração de hardware: MLX, QHexRT, llama.cpp e WebGPU
+- O SDK registra várias engines e usa a melhor compatível com o aparelho, segundo o [README no GitHub](https://github.com/RunanywhereAI/runanywhere-sdks). QHexRT é o runtime de NPU do próprio RunAnywhere; llama.cpp e MLX são projetos de código aberto em que ele se apoia.
+- Apple Silicon (aparelho físico ou Mac)
+- LLM, visão, fala para texto, texto para fala, embeddings
+- LLM, VLM, fala para texto, texto para fala e embeddings em aparelhos Android compatíveis
+- CPU; Metal na Apple; WebGPU no navegador; CUDA opcional
+- Modelos LLM e de visão em formato GGUF
+- A maioria das plataformas
+- O RunAnywhere também divulga o MetalRT, uma engine de GPU proprietária para Apple Silicon, mas a tabela de backends do SDK cita MLX, não MetalRT. A empresa relatou decodificação em modelos de visão mais rápida que o mlx-vlm em um M4 Max (março de 2026) e um modelo de 1 bit com 27 bilhões de parâmetr
+- Desktop (prévia Windows x64 segundo o README)
+- CLI wally, por script de instalação
+- O README descreve o pacote Electron como uma prévia para Windows x64 compilada a partir do código, enquanto a documentação lista pacotes Electron 0.20.31 com binários prontos. Confira a documentação atual para o seu sistema antes de depender dele.
+- Serviço de nuvem Wally (segundo o blog do RunAnywhere, outubro de 2026)
+- O RunAnywhere anunciou que o Wally, serviço hospedado compatível com a OpenAI, oferece dez modelos abertos. É um produto de nuvem e não faz parte dos SDKs para o dispositivo.
+- Você precisa de um app que não envie nenhum dado a terceiros — o SDK envia telemetria de uso ao RunAnywhere, segundo a política de privacidade
+- **[Llamatik](/pt/power-local-llm/llamatik-review)** — uma opção Kotlin Multiplatform para colocar modelos no dispositivo em apps; compare se o seu código é centrado em Kotlin.
+- **[ExecuTorch](https://docs.pytorch.org/executorch/)** (do projeto PyTorch) e **[Cactus](https://cactuscompute.com)** (SDK voltado a celulares, segundo o autor) são outros caminhos para inferência no dispositivo; o PromptQuorum não os testou.
+- O SDK é uma biblioteca, não um aplicativo para o usuário final: você o adiciona ao seu próprio projeto. A RunAnywhere, Inc. publica um app de demonstração na [App Store](https://apps.apple.com/us/app/runanywhere/id6756506307) e no [Google Play](https://play.google.com/store/apps/details?id=com.runan
+- O SDK não é um app; desenvolvedores o integram ao próprio software. A empresa também oferece um app de demonstração gratuito chamado RunAnywhere na [App Store](https://apps.apple.com/us/app/runanywhere/id6756506307) e no [Google Play](https://play.google.com/store/apps/details?id=com.runanywhere.run
+- Swift para iOS 17.5+ e macOS 14.5+, Kotlin para Android API 24+, Flutter, React Native, web (TypeScript/WebAssembly), Python, Electron para desktop (prévia Windows x64 segundo o README) e um kit desktop em C++ usado pela CLI do Wally.
+- Adicione `runanywhere: ^0.20.27` (e um pacote de engine como `runanywhere_llamacpp`) ao seu `pubspec.yaml`. Veja [pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere) para a versão atual.
+- Chat com LLM, fala para texto, texto para fala, detecção de atividade de voz, agentes de voz, modelos de visão e linguagem, embeddings, geração aumentada por recuperação, saída estruturada, chamada de ferramentas e, em algumas plataformas, geração de imagens, segundo o README do projeto.
+- Sim. O SDK usa Apple MLX e llama.cpp no Apple Silicon e QHexRT nas NPUs Hexagon dos Snapdragon (v75/v79/v81). O llama.cpp também oferece WebGPU em navegadores e CUDA como build opcional.
+- O repositório [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) tem ${st.pt('runanywhere')} estrelas.
+- MLC LLM é um framework de código aberto de compilação de ML com o qual você mesmo compila os modelos; RunAnywhere é um SDK gerenciado com engines nativas pré-construídas (llama.cpp, MLX, QHexRT) e um padrão de API consistente em várias linguagens cliente. Veja [Concorrentes e alternativas](#competit
+- O RunAnywhere envia meus dados para a nuvem?
+- A inferência dos SDKs roda no dispositivo. O SDK envia telemetria de uso (modelo, aparelho, tempos, contagem de tokens) ao RunAnywhere; a [política de privacidade](https://www.runanywhere.ai/legal/privacy) informa que o texto dos prompts, as respostas e os arquivos não entram. O serviço Wally, à par
+- Como licenciar o RunAnywhere para um app em milhões de aparelhos?
+- O arquivo LICENSE define a elegibilidade pelo tipo de usuário, pelo financiamento e pela receita, não pelo número de aparelhos. Se a sua organização passa de US$ 1 milhão em financiamento ou receita, fale com o RunAnywhere sobre uma licença comercial (san@runanywhere.ai, segundo o arquivo LICENSE). 
+- Quais são as alternativas ao RunAnywhere?
+- MLC LLM, llama.cpp, Llamatik, ExecuTorch e Cactus são outras formas de rodar modelos em um dispositivo. Escolha pelas plataformas atendidas, pelo formato dos modelos e pela licença; llama.cpp e MLC LLM usam licenças de código aberto comuns.
+- O que é o Wally e ele substitui os SDKs do RunAnywhere?
+- O Wally é o serviço de inferência hospedado e a ferramenta de linha de comando da empresa; os modelos na nuvem são cobrados com créditos pré-pagos. Os SDKs para o dispositivo continuam publicados no GitHub; não encontramos aviso de descontinuação.
+- A página oficial, que agora destaca o serviço de inferência Wally e também lista as engines e os SDKs para o dispositivo.
+- https://www.runanywhere.ai/legal/privacy
+- Política de privacidade do RunAnywhere
+- O que a telemetria do SDK inclui e exclui.
+- https://www.ycombinator.com/companies/runanywhere
+- RunAnywhere na Y Combinator
+- Perfil da empresa, fundadores e lançamento do Wally.
+- https://docs.runanywhere.ai/sdks
+- Visão geral do SDK no dispositivo
+- Versões dos pacotes e tabela de backends por plataforma.
+- https://github.com/RunanywhereAI/wally
+- A ferramenta de linha de comando que substituiu o rcli.
+- 端末上でモデル推論を行うLLM・音声・ボイスエージェント機能を、iOS、Android、Flutter、Webアプリに追加したい開発者
+- RunAnywhere（[runanywhere.ai](https://runanywhere.ai)、ソースコードは[github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)）は、言語モデルとのチャット、音声認識（STT）、音声合成（TTS）、発話検出（VAD）、Vision-Languageモデル、埋め込み（embeddings）といったAI機能を、リクエストのたびにクラウドサーバーを呼び出すのではなく、エンドユーザー自身のデバイス上で完全に実行するためのソフ
+- **RunAnywhereは、単体アプリではなくライブラリとして、開発者がiOS、Android、macOS、Windows、Flutter、React Native、Webアプリケーションに組み込み、LLMチャット、音声認識、音声合成、発話検出、Vision-Languageモデルをユーザーのデバイス上で完全に実行するためのオンデバイスAI SDKです。** そのコアランタイムとネイティブSDKは、プロジェクト自身が「Apache 2.0をベースに商用利用に関する追加条項を加えたもの」と説明する独自ライセンス「RunAnywhere License」の下で公開されています。個人、教育機関、非
+- 共有C++コアがデバイスに応じてエンジンを選択：llama.cpp、Apple SiliconではMLX、Qualcomm Hexagon NPUではQHexRT
+- GitHubスター${st.ja('runanywhere')}、リポジトリの最終更新は2026年11月10日
+- 本当にオンデバイス？テレメトリとWallyクラウド
+- ハードウェアアクセラレーション：MLX、QHexRT、llama.cpp、WebGPU
+- 自分でインストールするチャットアプリとは違い、RunAnywhereはアプリ開発者が自社のソフトウェアに組み込むツールキットです。これにより、モデルとのチャット、音声の書き起こし、テキストの読み上げといったAI機能を、モデルを端末上で動かしてスマートフォンやパソコンで直接実行できるようになります。ただしSDKは利用テレメトリをRunAnywhereに送信します（プライバシーポリシーによれば、プロンプト、出力、ファイルは含まれません）。自分でアプリを開発していない場合、RunAnywhereと直接やり取りすることはありません。それを使って作られたアプリの中で出会うことになります。
+- 複数のエンジンを持つ共有ネイティブC++コアで動作：llama.cpp、Apple MLX、音声向けONNX/Sherpa、Qualcomm Hexagon NPU向けQHexRT
+- Swift（iOS 17.5+/macOS 14.5+）、Kotlin（Android API 24+）、Flutter、React Native、Web（TypeScript/WASM）、Python向けのネイティブSDKと、ターミナルCLI（`wally`）を提供
+- GitHubリポジトリ（[github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)）はスター${st.ja('runanywhere')}、最終更新は2026年11月10日
+- 開発元：RunAnywhere, Inc.。現在は推論研究を事業の中心と説明し、オンデバイスSDKに加えてWallyでホスト型推論を販売しています
+- プロジェクトのREADMEにある呼び出し例：Flutterでは`RunAnywhere.llm.chat(...)`、Swift・Kotlin・Webでは`RunAnywhere.generate(...)`。シグネチャは言語ごとに異なるため、使うプラットフォームの例を参照してください
+- 開発元：RunAnywhere, Inc.。[Y Combinator](https://www.ycombinator.com/companies/runanywhere)ではWinter 2026の企業として掲載され、創業者はSanchit Monga氏とShubham Malhotra氏です
+- ドキュメント：[docs.runanywhere.ai](https://docs.runanywhere.ai)のトップは現在Wallyクラウドの文書です。Swift、Kotlin、React Native、Flutter、Web、ElectronのSDKガイドは[On-device SDK](https://docs.runanywhere.ai/sdks)にまとまっています
+- プロジェクトの最終更新：リポジトリの活動は2026年11月10日。最新のリリースタグはcpp-desktopキットv0.20.43（2026年10月28日）とSDK v0.20.38（2026年10月3日）です
+- Swift Package Managerで`https://github.com/RunanywhereAI/runanywhere-swift`（0.20.24以降）を追加します（モノレポではありません）。ドキュメントではiOS 17.5／macOS 14.5とXcode 26が必要です。
+- Gradleの依存関係を追加します：`implementation("io.github.sanchitmonga22:runanywhere-sdk:0.20.27")`（さらにllama.cppベースの推論バックエンド用エンジンモジュール`runanywhere-llamacpp`など）。Android API 24+が必要です。
+- `pubspec.yaml`に追加します：`runanywhere: ^0.20.27`（ローカル推論エンジン用の`runanywhere_llamacpp: ^0.20.27`も追加）。パッケージページ：[pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere)。
+- npm経由でインストールします：`npm install @runanywhere/web@0.20.27 @runanywhere/web-llamacpp@0.20.27`。WebAssemblyを使ってブラウザ内で動作し、ブラウザが対応していればWebGPUアクセラレーションも利用できます。
+- npmでインストール：`npm install @runanywhere/core@0.20.27 @runanywhere/llamacpp@0.20.27`。その後iOSでは`pod install`を実行します。iOSのデプロイメントターゲットは17.5です。
+- READMEはWindows、macOS、Linux向けに`pip install runanywhere==0.20.27`を案内していますが、PyPIで`runanywhere`パッケージは見つかりませんでした。使う前に[Python SDKのフォルダ](https://github.com/RunanywhereAI/runanywhere-sdks)を確認してください。
+- 以前の`rcli`は現在[Wally](https://github.com/RunanywhereAI/wally)です。macOS（Apple Silicon）とLinux：`curl -fsSL https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.sh | sh`。Windows：`irm https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.ps1 | iex`。
+- パッケージのバージョンは配布元ごとに異なります。[ドキュメント](https://docs.runanywhere.ai/sdks)では、Kotlin・Flutter・React Native・Webが0.20.27、Swiftが0.20.24、Electronが0.20.31、Flutter・Kotlin・React Native向けQHexRTパッケージが0.20.19です。固定する前に配布元と[GitHubリリース](https://github.com/RunanywhereAI/runanywhere-sdks/releases)を確認してください。
+- RunAnywhereは本当にオンデバイスか：テレメトリとWallyクラウド
+- **SDKの推論は選んだデバイス上で実行されますが、SDKはネットワーク通信を行います。** [RunAnywhereのプライバシーポリシー](https://www.runanywhere.ai/legal/privacy)によると、SDKは性能測定と不具合修正のために利用テレメトリをRunAnywhereに送信します。
+- ポリシー上の送信内容：実行したモデルとフレームワーク、端末とOSの情報、SDKのバージョン、処理時間、トークン数と文字数、成否。端末に保存されるランダムな識別子にひも付きます
+- ポリシー上送信されないもの：プロンプトの本文、モデルの出力、ファイル
+- ポリシーにはこのテレメトリを無効にする方法の記載がありません。必要な場合は配布前に同社へ確認し、自社アプリのプライバシー表示にも記載してください
+- モデルは初回利用時にネットワーク経由でダウンロードされます
+- Wallyは別製品で、前払いクレジットで課金されるOpenAI互換のホスト型APIです。リクエストは端末の外に送られます（[runanywhere.ai](https://www.runanywhere.ai)）
+- Wally CLIは小型のオープンモデルをダウンロードし、アカウントなしでローカル実行することもできます（[ガイド](https://docs.runanywhere.ai/try-it-locally)）
+- PromptQuorumはRunAnywhereを検証しておらず、通信内容も調査していません。この節は上記の同社資料の要約です。これは法的助言ではありません。
+- **Vision-Languageモデル（VLM）** — 写真への質問やカメラ映像の説明など、画像とテキストを合わせて処理するモデルを実行
+- **エンジンの選択** — コアの登録機構が、端末に適合するインストール済みエンジンのうち優先度が最も高いものを選びます。実際に実行できる機能は`RunAnywhere.capabilities()`で確認できます
+- **ツール呼び出し、構造化出力、RAG、画像生成** — READMEに記載されています。一部はプラットフォームやバックエンドに依存し、ウェイクワード検出は未実装です
+- ハードウェアアクセラレーション：MLX、QHexRT、llama.cpp、WebGPU
+- [GitHubのREADME](https://github.com/RunanywhereAI/runanywhere-sdks)によると、SDKは複数のエンジンを登録し、端末に最も適したものを使います。QHexRTはRunAnywhere独自のNPUランタイムで、llama.cppとMLXは同SDKが利用するオープンソースプロジェクトです。
+- 対応Android端末でのLLM、VLM、音声認識、音声合成、埋め込み
+- CPU、AppleはMetal、ブラウザはWebGPU、CUDAは任意
+- RunAnywhereはApple Silicon向けの独自GPUエンジンMetalRTも訴求していますが、SDKのバックエンド表に載っているのはMetalRTではなくMLXです。同社はM4 Maxで画像モデルのデコードがmlx-vlmを上回ったこと（2026年3月）と、270億パラメータの1ビットモデルをiPhone・Android・Macで動かしたこと（2026年7月）を報告しています。これらは同社の主張で、PromptQuorumは再現していません。
+- デスクトップ（READMEではWindows x64プレビュー）
+- READMEはElectronパッケージをソースからビルドするWindows x64プレビューとしていますが、ドキュメントはビルド済みバイナリ付きの0.20.31パッケージを掲載しています。利用前にお使いのOS向けの最新ドキュメントを確認してください。
+- クラウドサービスWally（RunAnywhereのブログによる、2026年10月）
+- RunAnywhereは、OpenAI互換のホスト型サービスWallyで10種類のオープンモデルを提供すると発表しました。これはクラウド製品で、オンデバイスSDKの一部ではありません。
+- 第三者にいかなるデータも送らないアプリが必要な場合 — プライバシーポリシーによれば、SDKは利用テレメトリをRunAnywhereに送信します
+- **[Llamatik](/ja/power-local-llm/llamatik-review)** — アプリにオンデバイスモデルを組み込むKotlin Multiplatformの選択肢。Kotlin中心の開発なら比較する価値があります。
+- **[ExecuTorch](https://docs.pytorch.org/executorch/)**（PyTorchのプロジェクト）と**[Cactus](https://cactuscompute.com)**（開発元によればモバイル向けSDK）もオンデバイス推論の選択肢です。PromptQuorumは検証していません。
+- SDKは一般利用者向けアプリではなくライブラリで、自分のプロジェクトに組み込んで使います。RunAnywhere, Inc.は[App Store](https://apps.apple.com/us/app/runanywhere/id6756506307)と[Google Play](https://play.google.com/store/apps/details?id=com.runanywhere.runanywhereai)でデモアプリを公開しており、最初の確認には便利ですが、SDKそのものではありません。上の[インストールと利用開始](#install-get-started)
+- SDKはアプリではなく、開発者が自社ソフトウェアに組み込むものです。これとは別に、同社は[App Store](https://apps.apple.com/us/app/runanywhere/id6756506307)と[Google Play](https://play.google.com/store/apps/details?id=com.runanywhere.runanywhereai)で無料のデモアプリ「RunAnywhere」を提供しています。
+- iOS 17.5以降とmacOS 14.5以降のSwift、Android API 24以降のKotlin、Flutter、React Native、Web（TypeScript/WebAssembly）、Python、デスクトップ向けElectron（READMEではWindows x64プレビュー）、Wally CLIが使うC++デスクトップキットです。
+- `pubspec.yaml`に`runanywhere: ^0.20.27`（および`runanywhere_llamacpp`などのエンジンパッケージ）を追加します。最新バージョンは[pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere)を参照してください。
+- プロジェクトのREADMEによると、LLMチャット、音声認識、音声合成、発話検出、音声エージェント、Vision-Languageモデル、埋め込み、検索拡張生成、構造化出力、ツール呼び出し、一部プラットフォームでの画像生成です。
+- はい。Apple SiliconではApple MLXとllama.cpp、SnapdragonのHexagon NPU（v75/v79/v81）ではQHexRTを使います。llama.cppはブラウザでのWebGPUと、任意ビルドのCUDAにも対応します。
+- リポジトリ[github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)のスター数は${st.ja('runanywhere')}です。
+- MLC LLMは、自分でモデルをコンパイルするオープンソースのMLコンパイルフレームワークです。一方RunAnywhereは、あらかじめ構築されたネイティブエンジン（llama.cpp, MLX, QHexRT）と、複数のクライアント言語にまたがる一貫したAPIパターンを持つ管理型SDKです。より詳しい比較は上記の[競合とその他の選択肢](#competitors-and-alternatives)を参照してください。
+- RunAnywhereはデータをクラウドに送信しますか？
+- SDKのモデル推論は端末上で実行されます。ただしSDKは利用テレメトリ（モデル、端末、処理時間、トークン数）をRunAnywhereに送信します。[プライバシーポリシー](https://www.runanywhere.ai/legal/privacy)では、プロンプト本文、出力、ファイルは含まれないとしています。別サービスのWallyはクラウドで動作します。
+- 数百万台に配布するアプリでRunAnywhereを使うにはどんなライセンスが必要ですか？
+- LICENSEファイルは、端末数ではなく、利用者の区分、資金調達額、収益で無料利用の可否を定めています。組織の資金調達か収益が100万ドルを超える場合は、商用ライセンスについて同社（LICENSEファイル記載のsan@runanywhere.ai）に問い合わせてください。公開価格表はありません。
+- 端末上でモデルを動かす手段には、MLC LLM、llama.cpp、Llamatik、ExecuTorch、Cactusもあります。対応プラットフォーム、モデル形式、ライセンス条件で選んでください。llama.cppとMLC LLMは一般的なオープンソースライセンスです。
+- Wallyとは何ですか？RunAnywhere SDKを置き換えるのですか？
+- Wallyは同社のホスト型推論サービス兼コマンドラインツールで、クラウドモデルは前払いクレジットで課金されます。オンデバイスSDKは引き続きGitHubで公開されており、提供終了の告知は見つかりませんでした。
+- 公式ホームページ。現在は推論サービスWallyを前面に出し、オンデバイスのエンジンとSDKも掲載しています。
+- https://www.runanywhere.ai/legal/privacy
+- https://www.ycombinator.com/companies/runanywhere
+- https://docs.runanywhere.ai/sdks
+- パッケージのバージョンとプラットフォーム別バックエンド表。
+- https://github.com/RunanywhereAI/wally
+- 希望在iOS、Android、Flutter或Web应用中添加设备端LLM、语音或语音代理功能（模型推理在设备上运行）的开发者
+- RunAnywhere（[runanywhere.ai](https://runanywhere.ai)，源代码位于[github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)）是一个软件开发工具包（SDK），用于构建AI功能——语言模型聊天、语音转文本（STT）、文本转语音（TTS）、语音活动检测（VAD）、视觉语言模型和嵌入（embeddings）——这些功能完全在终端用户自己的设备上运行，而不是每次请求都调用云端服务器。与本目录中其他章节介绍的聊天应用和桌面工具
+- **RunAnywhere是一款设备端AI SDK——它是一个库，而非独立应用——开发者将其集成到iOS、Android、macOS、Windows、Flutter、React Native或Web应用中，以在用户设备上完全本地运行LLM聊天、语音转文本、文本转语音、语音活动检测和视觉语言模型。** 其核心运行时和原生SDK均在自定义的"RunAnywhere License"下发布，项目方将其描述为"基于Apache 2.0，附加商业使用条款"：对个人、教育机构、非营利组织、政府机构、经OSI批准的开源项目，以及融资额低于100万美元且年收入低于100万美元的组织免费；规模更大的商业组织需要
+- 共享 C++ 核心按设备选择引擎：llama.cpp、Apple Silicon 上的 MLX、高通 Hexagon NPU 上的 QHexRT
+- GitHub 星标 ${st.zh('runanywhere')}；仓库最近活动为2026年11月10日
+- 硬件加速：MLX、QHexRT、llama.cpp 与 WebGPU
+- 与自行安装的聊天应用不同，RunAnywhere是应用开发者集成到自身软件中的工具包，让他们的应用能够直接在你的手机或笔记本电脑上运行AI功能——与模型聊天、转录语音或朗读文本，模型就在设备上运行。不过 SDK 会向 RunAnywhere 发送使用遥测；根据其隐私政策，其中不包含提示词、输出或文件。如果你自己不开发应用，就不会直接接触到RunAnywhere；你只会在使用它构建的应用内部遇到它。
+- 基于共享的原生 C++ 核心，包含多个引擎：llama.cpp、Apple MLX、用于语音的 ONNX/Sherpa，以及面向高通 Hexagon NPU 的 QHexRT
+- 为Swift（iOS 17.5+/macOS 14.5+）、Kotlin（Android API 24+）、Flutter、React Native、Web（TypeScript/WASM）、Python提供原生SDK，并配有终端CLI工具（`wally`）
+- GitHub 仓库（[github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)）有 ${st.zh('runanywhere')} 星标；最近活动为2026年11月10日
+- 开发方：RunAnywhere, Inc.，目前将业务重心描述为推理研究，除端侧 SDK 外还通过 Wally 销售托管推理
+- 项目 README 中的调用示例：Flutter 中为 `RunAnywhere.llm.chat(...)`，Swift、Kotlin 和 Web 中为 `RunAnywhere.generate(...)`。各语言的签名不同，请参照对应平台的示例
+- 开发方：RunAnywhere, Inc.，[Y Combinator](https://www.ycombinator.com/companies/runanywhere) 将其列为 Winter 2026 批次公司，创始人为 Sanchit Monga 和 Shubham Malhotra
+- 文档：[docs.runanywhere.ai](https://docs.runanywhere.ai) 首页现在是 Wally 云服务文档；Swift、Kotlin、React Native、Flutter、Web 和 Electron 的 SDK 指南位于 [On-device SDK](https://docs.runanywhere.ai/sdks)
+- 项目最近更新：仓库活动日期为2026年11月10日；最新发布标签为 cpp-desktop 套件 v0.20.43（2026年10月28日）和 SDK v0.20.38（2026年10月3日）
+- 通过 Swift Package Manager 添加 `https://github.com/RunanywhereAI/runanywhere-swift`（0.20.24 起），而不是单体仓库。文档要求 iOS 17.5 / macOS 14.5 和 Xcode 26。
+- 添加Gradle依赖：`implementation("io.github.sanchitmonga22:runanywhere-sdk:0.20.27")`（另加`runanywhere-llamacpp`等引擎模块，用于基于llama.cpp的推理后端）。需要Android API 24+。
+- 在`pubspec.yaml`中添加：`runanywhere: ^0.20.27`（另加`runanywhere_llamacpp: ^0.20.27`用于本地推理引擎）。包页面：[pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere)。
+- 通过npm安装：`npm install @runanywhere/web@0.20.27 @runanywhere/web-llamacpp@0.20.27`。使用WebAssembly在浏览器内运行，浏览器支持时可启用WebGPU加速。
+- 通过 npm 安装：`npm install @runanywhere/core@0.20.27 @runanywhere/llamacpp@0.20.27`，iOS 端再执行 `pod install`。iOS 部署目标为 17.5。
+- README 给出的 Windows、macOS 和 Linux 安装命令为 `pip install runanywhere==0.20.27`。但我们在 PyPI 上没有找到 `runanywhere` 包，使用前请先查看 [Python SDK 目录](https://github.com/RunanywhereAI/runanywhere-sdks)。
+- 原来的 `rcli` 工具现在是 [Wally](https://github.com/RunanywhereAI/wally)。macOS（Apple Silicon）和 Linux：`curl -fsSL https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.sh | sh`。Windows：`irm https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.ps1 | iex`。
+- 不同包仓库的版本号不一致：[文档](https://docs.runanywhere.ai/sdks) 列出 Kotlin、Flutter、React Native 和 Web 为 0.20.27，Swift 为 0.20.24，Electron 为 0.20.31，Flutter、Kotlin 和 React Native 的 QHexRT 包为 0.20.19。固定版本前请查看对应包仓库和 [GitHub 发布页](https://github.com/RunanywhereAI/runanywhere-sdks/releases)。
+- RunAnywhere 真的完全在设备端吗？遥测与 Wally 云服务
+- **SDK 的推理在你选定的设备上运行，但 SDK 并非完全不联网。** [RunAnywhere 隐私政策](https://www.runanywhere.ai/legal/privacy) 说明，SDK 会向 RunAnywhere 发送使用遥测数据，用于衡量性能和修复问题。
+- 政策说明会发送：运行的模型和框架、设备与操作系统信息、SDK 版本、耗时、token 与字符数量、成功或失败，并关联到设备上保存的随机标识符
+- 政策未说明如何关闭该遥测；如有此需要，请在发布前向该公司确认，并在自己应用的隐私声明中说明
+- Wally 是另一款产品：兼容 OpenAI 的托管 API，从预付额度中扣费，请求会离开设备（[runanywhere.ai](https://www.runanywhere.ai)）
+- Wally CLI 也可以下载小型开放模型，无需账户即可在本地运行（[指南](https://docs.runanywhere.ai/try-it-locally)）
+- PromptQuorum 未测试过 RunAnywhere，也未检查其网络流量；本节是对上述公司文件的概述。本文不构成法律建议。
+- **视觉语言模型（VLM）**——运行可同时处理图像和文本的模型，例如对照片提问或描述实时摄像画面
+- **引擎选择**——核心注册表在已安装且适配设备的引擎中选择优先级最高者；用 `RunAnywhere.capabilities()` 查看当前构建实际能运行什么
+- **工具调用、结构化输出、RAG 和图像生成**——README 中同样列出；部分功能取决于平台或后端，唤醒词检测尚未实现
+- 硬件加速：MLX、QHexRT、llama.cpp 与 WebGPU
+- 据 [GitHub README](https://github.com/RunanywhereAI/runanywhere-sdks)，SDK 注册多个引擎，并使用最适配设备的那一个。QHexRT 是 RunAnywhere 自研的 NPU 运行时；llama.cpp 和 MLX 是其依托的开源项目。
+- 受支持 Android 设备上的 LLM、VLM、语音转文字、文字转语音和嵌入
+- CPU；Apple 上用 Metal；浏览器用 WebGPU；CUDA 可选
+- RunAnywhere 还宣传面向 Apple Silicon 的自研 GPU 引擎 MetalRT，但 SDK 后端表列出的是 MLX 而非 MetalRT。该公司称在 M4 Max 上视觉模型解码速度超过 mlx-vlm（2026年3月），并在 iPhone、Android 和 Mac 上运行了 270 亿参数的 1-bit 模型（2026年7月）。以上为公司自述，PromptQuorum 未复现。
+- 桌面端（README 称为 Windows x64 预览）
+- README 称 Electron 包是需从源码构建的 Windows x64 预览版，而文档列出了带预编译二进制的 0.20.31 版 Electron 包。依赖它之前，请查看适用于你系统的最新文档。
+- Wally 云服务（据 RunAnywhere 博客，2026年10月）
+- RunAnywhere 宣布其兼容 OpenAI 的托管服务 Wally 提供十个开放模型。这是云端产品，不属于端侧 SDK。
+- 你需要完全不向第三方发送任何数据的应用——根据其隐私政策，SDK 会向 RunAnywhere 发送使用遥测
+- **[Llamatik](/zh/power-local-llm/llamatik-review)**——在应用中加入端侧模型的 Kotlin Multiplatform 方案；代码以 Kotlin 为主时值得比较。
+- **[ExecuTorch](https://docs.pytorch.org/executorch/)**（PyTorch 项目）和 **[Cactus](https://cactuscompute.com)**（据其开发方，是面向移动端的 SDK）是另外两条端侧推理路线；PromptQuorum 未测试过。
+- SDK 是代码库而非终端用户应用：需要加入你自己的项目。RunAnywhere, Inc. 在 [App Store](https://apps.apple.com/us/app/runanywhere/id6756506307) 和 [Google Play](https://play.google.com/store/apps/details?id=com.runanywhere.runanywhereai) 上发布了演示应用，适合初步体验，但它并不是 SDK 本身。参见上文[安装与入门](#install-get-started)。
+- SDK 不是应用，由开发者集成到自己的软件中。该公司另外在 [App Store](https://apps.apple.com/us/app/runanywhere/id6756506307) 和 [Google Play](https://play.google.com/store/apps/details?id=com.runanywhere.runanywhereai) 上提供名为 RunAnywhere 的免费演示应用。
+- 面向 iOS 17.5+ 和 macOS 14.5+ 的 Swift、面向 Android API 24+ 的 Kotlin、Flutter、React Native、Web（TypeScript/WebAssembly）、Python、桌面端 Electron（README 称为 Windows x64 预览），以及 Wally CLI 使用的 C++ 桌面套件。
+- 在你的`pubspec.yaml`中添加`runanywhere: ^0.20.27`（以及`runanywhere_llamacpp`等引擎包）。当前版本请查阅[pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere)。
+- 据项目 README：LLM 对话、语音转文字、文字转语音、语音活动检测、语音代理、视觉语言模型、嵌入、检索增强生成、结构化输出、工具调用，以及部分平台上的图像生成。
+- 是的。SDK 在 Apple Silicon 上使用 Apple MLX 和 llama.cpp，在骁龙 Hexagon NPU（v75/v79/v81）上使用 QHexRT。llama.cpp 还支持浏览器中的 WebGPU，以及可选构建的 CUDA。
+- 仓库 [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) 有 ${st.zh('runanywhere')} 星标。
+- MLC LLM是一个开源的机器学习编译框架，需要你自己编译模型；RunAnywhere则是一款托管式SDK，配备预构建的原生引擎（llama.cpp, MLX, QHexRT）以及跨多种客户端语言的一致API模式。更详细的对比请参见上方的[竞品与替代方案](#competitors-and-alternatives)。
+- SDK 的模型推理在设备上进行。但 SDK 会向 RunAnywhere 发送使用遥测（模型、设备、耗时、token 数量）；其[隐私政策](https://www.runanywhere.ai/legal/privacy)称不包含提示词文本、输出和文件。独立的 Wally 服务在云端运行。
+- 应用要分发到数百万台设备，RunAnywhere 如何授权？
+- LICENSE 文件按使用者类型、融资额和营收决定能否免费使用，与设备数量无关。如果你的组织融资或营收超过 100 万美元，请联系 RunAnywhere 获取商业许可（LICENSE 文件中的联系方式为 san@runanywhere.ai）。该公司未公布价目表。
+- MLC LLM、llama.cpp、Llamatik、ExecuTorch 和 Cactus 也能在设备上运行模型。请按支持的平台、模型格式和许可条款选择；llama.cpp 和 MLC LLM 采用常见的开源许可证。
+- Wally 是什么？它会取代 RunAnywhere SDK 吗？
+- Wally 是该公司的托管推理服务和命令行工具，云端模型从预付额度中扣费。端侧 SDK 仍发布在 GitHub 上；我们没有发现停止维护的公告。
+- 官方主页，目前主推推理服务 Wally，同时列出端侧引擎和 SDK。
+- https://www.runanywhere.ai/legal/privacy
+- https://www.ycombinator.com/companies/runanywhere
+- Y Combinator 上的 RunAnywhere
+- https://docs.runanywhere.ai/sdks
+- https://github.com/RunanywhereAI/wally
+- المطورون الذين يريدون إضافة ميزات LLM أو صوت أو وكيل صوتي على الجهاز إلى تطبيق iOS أو Android أو Flutter أو ويب مع تشغيل استدلال النماذج على الجهاز
+- RunAnywhere (الموقع الرسمي [runanywhere.ai](https://runanywhere.ai)، والكود المصدري على [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)) هي حزمة تطوير برمجيات (SDK) لبناء ميزات الذكاء الاصطناعي — الدردشة عبر نموذج لغوي، وتحويل الكلام إلى نص (STT)، وتحوي
+- **RunAnywhere هي حزمة تطوير ذكاء اصطناعي على الجهاز — مكتبة وليست تطبيقًا مستقلاً — يدمجها المطورون في تطبيقات iOS وAndroid وmacOS وWindows وFlutter وReact Native أو الويب لتشغيل الدردشة عبر نموذج لغوي، وتحويل الكلام إلى نص، وتحويل النص إلى كلام، وكشف النشاط الصوتي، ونماذج الرؤية واللغة بالكامل على 
+- نواة C++ مشتركة تختار المحرك حسب الجهاز: llama.cpp، وMLX على Apple Silicon، وQHexRT على وحدات Hexagon NPU من Qualcomm
+- ${st.ar('runanywhere')} نجمة على GitHub؛ آخر نشاط في المستودع 10 نوفمبر 2026
+- هل يعمل فعلاً على الجهاز؟ القياس عن بُعد وسحابة Wally
+- تسريع العتاد: MLX وQHexRT وllama.cpp وWebGPU
+- بدلاً من تطبيق دردشة تُثبّته بنفسك، RunAnywhere عبارة عن مجموعة أدوات يدمجها مطورو التطبيقات في برامجهم الخاصة، بحيث يستطيع تطبيقهم تشغيل ميزات الذكاء الاصطناعي — الدردشة مع نموذج، أو تفريغ الكلام إلى نص، أو قراءة نص بصوت عالٍ — مباشرة على هاتفك أو حاسوبك المحمول، مع تشغيل النموذج على الجهاز نفسه. ل
+- تعمل على نواة C++ أصلية مشتركة بعدة محركات: llama.cpp وApple MLX وONNX/Sherpa للصوت وQHexRT لوحدات Hexagon NPU من Qualcomm
+- حزم SDK أصلية لكل من Swift (لأجهزة iOS 17.5+/macOS 14.5+)، وKotlin (لأجهزة Android API 24+)، وFlutter، وReact Native، والويب (TypeScript/WASM)، وPython، بالإضافة إلى واجهة سطر أوامر (`wally`)
+- مستودع GitHub ‏([github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)) لديه ${st.ar('runanywhere')} نجمة؛ آخر نشاط 10 نوفمبر 2026
+- المطوّر: RunAnywhere, Inc.، التي تصف تركيزها الآن بأنه أبحاث الاستدلال وتبيع الاستدلال المستضاف عبر Wally إلى جانب حزم SDK على الجهاز
+- أمثلة الاستدعاء في ملف README للمشروع: `RunAnywhere.llm.chat(...)` في Flutter و`RunAnywhere.generate(...)` في Swift وKotlin والويب. تختلف التواقيع حسب اللغة، فانسخ مثال منصتك
+- المطوّر: RunAnywhere, Inc.، وتدرجها [Y Combinator](https://www.ycombinator.com/companies/runanywhere) ضمن دفعة شتاء 2026، وأسسها Sanchit Monga وShubham Malhotra
+- التوثيق: يفتح [docs.runanywhere.ai](https://docs.runanywhere.ai) الآن على توثيق سحابة Wally؛ أما أدلة SDK لكل من Swift وKotlin وReact Native وFlutter والويب وElectron فهي ضمن [On-device SDK](https://docs.runanywhere.ai/sdks)
+- آخر تحديث للمشروع: نشاط في المستودع بتاريخ 10 نوفمبر 2026؛ وأحدث وسوم الإصدارات هي حزمة cpp-desktop v0.20.43 ‏(28 أكتوبر 2026) وSDK v0.20.38 ‏(3 أكتوبر 2026)
+- أضف عبر Swift Package Manager الحزمة `https://github.com/RunanywhereAI/runanywhere-swift` (ابتداءً من 0.20.24) لا المستودع الموحّد. يشترط التوثيق iOS 17.5 / macOS 14.5 وXcode 26.
+- أضِف تبعية Gradle: `implementation("io.github.sanchitmonga22:runanywhere-sdk:0.20.27")` (بالإضافة إلى وحدة محرك مثل `runanywhere-llamacpp` لخلفية الاستدلال القائمة على llama.cpp). يتطلب Android API 24+.
+- أضِف إلى ملف `pubspec.yaml`: `runanywhere: ^0.20.27` (بالإضافة إلى `runanywhere_llamacpp: ^0.20.27` لمحرك الاستدلال المحلي). صفحة الحزمة: [pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere).
+- ثبّت عبر npm: `npm install @runanywhere/web@0.20.27 @runanywhere/web-llamacpp@0.20.27`. يعمل داخل المتصفح باستخدام WebAssembly، مع تسريع WebGPU إن كان المتصفح يدعمه.
+- ثبّت عبر npm: `npm install @runanywhere/core@0.20.27 @runanywhere/llamacpp@0.20.27` ثم نفّذ `pod install` على iOS. الحد الأدنى لإصدار iOS هو 17.5.
+- يذكر ملف README الأمر `pip install runanywhere==0.20.27` لأنظمة Windows وmacOS وLinux. لم نعثر على حزمة `runanywhere` في PyPI، فراجع [مجلد حزمة Python](https://github.com/RunanywhereAI/runanywhere-sdks) قبل الاعتماد على هذا الأمر.
+- أداة `rcli` السابقة أصبحت [Wally](https://github.com/RunanywhereAI/wally). على macOS (‏Apple Silicon) وLinux: `curl -fsSL https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.sh | sh`. على Windows: `irm https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.ps1 | iex`.
+- تختلف أرقام الإصدارات حسب مستودع الحزم: يذكر [التوثيق](https://docs.runanywhere.ai/sdks) الإصدار 0.20.27 لكل من Kotlin وFlutter وReact Native والويب، و0.20.24 لـ Swift، و0.20.31 لـ Electron، و0.20.19 لحزم QHexRT الخاصة بـ Flutter وKotlin وReact Native. تحقّق من مستودع الحزم ومن [إصدارات GitHub](http
+- هل يعمل RunAnywhere فعلاً على الجهاز؟ القياس عن بُعد وسحابة Wally
+- **يجري استدلال حزم SDK على الجهاز الذي تختاره، لكن الحزمة تتصل بالشبكة.** تذكر [سياسة خصوصية RunAnywhere](https://www.runanywhere.ai/legal/privacy) أن الحزمة ترسل بيانات قياس الاستخدام إلى RunAnywhere لقياس الأداء وإصلاح المشكلات.
+- ما يُرسل حسب السياسة: النموذج وإطار العمل المستخدمان، وتفاصيل الجهاز ونظام التشغيل، وإصدار SDK، والأزمنة، وأعداد الرموز والأحرف، والنجاح أو الفشل، مرتبطة بمعرّف عشوائي للجهاز
+- ما لا يُرسل حسب السياسة: نص المطالبات ومخرجات النموذج وملفاتك
+- لا تصف السياسة طريقة لإيقاف هذا القياس؛ اسأل الشركة قبل النشر إن كنت تحتاج ذلك، واذكره في إشعار الخصوصية الخاص بتطبيقك
+- تُنزَّل النماذج عبر الشبكة عند أول استخدام
+- Wally منتج مختلف: واجهة برمجية مستضافة متوافقة مع OpenAI تُحاسَب من رصيد مدفوع مسبقاً، وتغادر الطلبات فيها الجهاز ([runanywhere.ai](https://www.runanywhere.ai))
+- يمكن لأداة Wally أيضاً تنزيل نماذج مفتوحة صغيرة وتشغيلها محلياً دون حساب ([الدليل](https://docs.runanywhere.ai/try-it-locally))
+- لم تختبر PromptQuorum حزمة RunAnywhere ولم تفحص حركة الشبكة الخاصة بها؛ يلخّص هذا القسم وثائق الشركة المرتبطة أعلاه. هذا ليس استشارة قانونية.
+- **نماذج الرؤية واللغة (VLM)** — تشغيل نماذج تعالج الصور والنص معاً، مثل الأسئلة حول الصور ووصف الكاميرا المباشرة
+- **اختيار المحرك** — يختار سجلّ النواة المحرك المثبَّت الأعلى أولوية والملائم للجهاز؛ استخدم `RunAnywhere.capabilities()` لمعرفة ما يمكن لنسختك تشغيله فعلاً
+- **استدعاء الأدوات والمخرجات المنظّمة وRAG وتوليد الصور** — مذكورة أيضاً في README؛ بعضها مقيّد بالمنصة أو المحرك، ولم يُنفَّذ كشف كلمة التنبيه
+- تسريع العتاد: MLX وQHexRT وllama.cpp وWebGPU
+- تسجّل الحزمة عدة محركات وتستخدم الأنسب للجهاز، وفق [ملف README على GitHub](https://github.com/RunanywhereAI/runanywhere-sdks). يُعد QHexRT بيئة تشغيل NPU الخاصة بـ RunAnywhere؛ أما llama.cpp وMLX فمشروعان مفتوحا المصدر تعتمد عليهما.
+- Apple Silicon (جهاز فعلي أو Mac)
+- LLM والرؤية وتحويل الكلام إلى نص والنص إلى كلام والتضمينات
+- LLM وVLM وتحويل الكلام إلى نص والعكس والتضمينات على أجهزة Android المدعومة
+- CPU؛ ‏Metal على Apple؛ ‏WebGPU في المتصفح؛ ‏CUDA اختياري
+- نماذج LLM والرؤية بصيغة GGUF
+- تروّج RunAnywhere أيضاً لمحرك MetalRT، وهو محرك GPU خاص بها لأجهزة Apple Silicon، لكن جدول محركات SDK يذكر MLX لا MetalRT. أعلنت الشركة سرعة فك ترميز لنماذج الرؤية تفوق mlx-vlm على M4 Max ‏(مارس 2026) وتشغيل نموذج 1-bit بـ 27 مليار معامل على iPhone وAndroid وMac ‏(يوليو 2026). هذه ادعاءات الشركة ولم
+- سطح المكتب (معاينة Windows x64 حسب README)
+- أداة wally عبر سكربت تثبيت
+- يصف ملف README حزمة Electron بأنها معاينة لنظام Windows x64 تُبنى من المصدر، بينما يدرج التوثيق حزم Electron بالإصدار 0.20.31 مع ملفات ثنائية جاهزة. راجع التوثيق الحالي لنظامك قبل الاعتماد عليها.
+- خدمة Wally السحابية (حسب مدونة RunAnywhere، أكتوبر 2026)
+- أعلنت RunAnywhere أن Wally، خدمتها المستضافة المتوافقة مع OpenAI، تقدّم عشرة نماذج مفتوحة. وهي منتج سحابي وليست جزءاً من حزم SDK على الجهاز.
+- كنت تحتاج تطبيقاً لا يرسل أي بيانات إلى أطراف أخرى — ترسل الحزمة قياس الاستخدام إلى RunAnywhere حسب سياسة خصوصيتها
+- **[Llamatik](/ar/power-local-llm/llamatik-review)** — خيار Kotlin Multiplatform لإضافة نماذج على الجهاز إلى التطبيقات؛ قارنه إن كانت شيفرتك تعتمد على Kotlin.
+- **[ExecuTorch](https://docs.pytorch.org/executorch/)** (من مشروع PyTorch) و**[Cactus](https://cactuscompute.com)** (حزمة موجّهة للهواتف حسب مطوّرها) طريقان آخران للاستدلال على الجهاز؛ لم تختبرهما PromptQuorum.
+- الحزمة مكتبة وليست تطبيقاً للمستخدم النهائي: تضيفها إلى مشروعك. لكن RunAnywhere, Inc. تنشر تطبيقاً تجريبياً على [App Store](https://apps.apple.com/us/app/runanywhere/id6756506307) و[Google Play](https://play.google.com/store/apps/details?id=com.runanywhere.runanywhereai) يفيد لإلقاء نظرة أولى، وهو ل
+- حزمة SDK ليست تطبيقاً؛ يدمجها المطورون في برامجهم. وتقدّم الشركة أيضاً تطبيقاً تجريبياً مجانياً باسم RunAnywhere على [App Store](https://apps.apple.com/us/app/runanywhere/id6756506307) و[Google Play](https://play.google.com/store/apps/details?id=com.runanywhere.runanywhereai).
+- Swift لـ iOS 17.5+ وmacOS 14.5+، وKotlin لـ Android API 24+، وFlutter وReact Native والويب (TypeScript/WebAssembly) وPython، وElectron لسطح المكتب (معاينة Windows x64 حسب README)، وحزمة C++ لسطح المكتب تستخدمها أداة Wally.
+- أضِف `runanywhere: ^0.20.27` (وحزمة محرك مثل `runanywhere_llamacpp`) إلى ملف `pubspec.yaml` الخاص بك. راجع [pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere) لمعرفة الإصدار الحالي.
+- محادثة LLM وتحويل الكلام إلى نص والنص إلى كلام وكشف النشاط الصوتي والوكلاء الصوتيون ونماذج الرؤية واللغة والتضمينات والتوليد المعزّز بالاسترجاع والمخرجات المنظّمة واستدعاء الأدوات وتوليد الصور على بعض المنصات، وفق ملف README للمشروع.
+- نعم. تستخدم الحزمة Apple MLX وllama.cpp على Apple Silicon، وQHexRT على وحدات Hexagon NPU في Snapdragon ‏(v75/v79/v81). كما يوفّر llama.cpp دعم WebGPU في المتصفحات وCUDA كبناء اختياري.
+- المستودع [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) لديه ${st.ar('runanywhere')} نجمة.
+- MLC LLM إطار عمل مفتوح المصدر لتصريف تعلّم الآلة تُصرّف فيه النماذج بنفسك؛ أما RunAnywhere فهو حزمة مُدارة تضم محركات أصلية جاهزة (llama.cpp, MLX, QHexRT) ونمط واجهة برمجة موحّدًا عبر عدة لغات عميل. راجع [المنافسون والبدائل](#competitors-and-alternatives) أعلاه لمقارنة أكثر تفصيلاً.
+- هل يرسل RunAnywhere بياناتي إلى السحابة؟
+- يجري استدلال النماذج في حزم SDK على الجهاز. لكن الحزمة ترسل قياس الاستخدام (النموذج والجهاز والأزمنة وأعداد الرموز) إلى RunAnywhere؛ وتذكر [سياسة الخصوصية](https://www.runanywhere.ai/legal/privacy) أن نص المطالبات والمخرجات والملفات غير مشمولة. أما خدمة Wally المنفصلة فسحابية.
+- كيف أرخّص RunAnywhere لتطبيق يُوزَّع على ملايين الأجهزة؟
+- يحدّد ملف LICENSE الأهلية بحسب نوع المستخدم والتمويل والإيرادات، لا بحسب عدد الأجهزة. إذا تجاوزت مؤسستك مليون دولار تمويلاً أو إيرادات، فتواصل مع RunAnywhere للحصول على ترخيص تجاري (san@runanywhere.ai حسب ملف LICENSE). لا توجد قائمة أسعار منشورة.
+- MLC LLM وllama.cpp وLlamatik وExecuTorch وCactus طرق أخرى لتشغيل النماذج على الجهاز. اختر بحسب المنصات المدعومة وصيغة النماذج وشروط الترخيص؛ ويستخدم llama.cpp وMLC LLM تراخيص مفتوحة المصدر شائعة.
+- ما هو Wally، وهل يحلّ محل حزم RunAnywhere SDK؟
+- Wally هو خدمة الاستدلال المستضافة وأداة سطر الأوامر لدى الشركة، وتُحاسَب النماذج السحابية من رصيد مدفوع مسبقاً. ما تزال حزم SDK على الجهاز منشورة على GitHub، ولم نجد إعلاناً بإيقافها.
+- الصفحة الرسمية التي تتصدّرها الآن خدمة الاستدلال Wally وتذكر أيضاً محركات الجهاز وحزم SDK.
+- https://www.runanywhere.ai/legal/privacy
+- ما يشمله قياس SDK وما يستثنيه.
+- https://www.ycombinator.com/companies/runanywhere
+- RunAnywhere على Y Combinator
+- ملف الشركة ومؤسسوها وإطلاق Wally.
+- https://docs.runanywhere.ai/sdks
+- نظرة عامة على SDK على الجهاز
+- إصدارات الحزم وجدول المحركات لكل منصة.
+- https://github.com/RunanywhereAI/wally
+- أداة سطر الأوامر التي حلّت محل rcli.
+- 모델 추론이 기기에서 실행되는 LLM, 음성, 음성 에이전트 기능을 iOS, Android, Flutter, 웹 앱에 추가하려는 개발자
+- RunAnywhere([runanywhere.ai](https://runanywhere.ai), 소스 코드는 [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks))는 언어 모델 채팅, 음성 인식(STT), 음성 합성(TTS), 음성 활동 감지(VAD), 비전-언어 모델, 임베딩 등의 AI 기능을 요청마다 클라우드 서버를 호출하는 대신 최종 사용자 자신의 기기에서 완전히 실행하기 위한 소프트웨어 개발 키트(SDK)입니다
+- **RunAnywhere는 독립형 앱이 아니라 라이브러리인 온디바이스 AI SDK로, 개발자가 iOS, Android, macOS, Windows, Flutter, React Native, 또는 웹 애플리케이션에 통합하여 LLM 채팅, 음성 인식, 음성 합성, 음성 활동 감지, 비전-언어 모델을 사용자의 기기에서 완전히 실행할 수 있게 합니다.** 핵심 런타임과 네이티브 SDK는 프로젝트 스스로 "Apache 2.0을 기반으로 하되 상업적 이용에 관한 추가 조건을 더한 것"이라고 설명하는 자체 라이선스인 "RunAnywhere Li
+- 공유 C++ 코어가 기기에 맞는 엔진을 선택합니다: llama.cpp, Apple Silicon의 MLX, Qualcomm Hexagon NPU의 QHexRT
+- GitHub 스타 ${st.ko('runanywhere')}, 저장소 최근 활동일 2026년 11월 10일
+- 정말 온디바이스일까? 원격 분석과 Wally 클라우드
+- 하드웨어 가속: MLX, QHexRT, llama.cpp, WebGPU
+- 직접 설치하는 채팅 앱과 달리, RunAnywhere는 앱 개발자가 자신의 소프트웨어에 통합하는 도구 모음입니다. 이를 통해 개발자의 앱은 모델과 대화하거나, 음성을 텍스트로 변환하거나, 텍스트를 소리 내어 읽는 등의 AI 기능을 모델을 사용자의 휴대폰이나 노트북에서 직접 실행할 수 있습니다. 다만 SDK는 사용 원격 분석을 RunAnywhere로 전송하며, 개인정보 처리방침에 따르면 프롬프트, 출력, 파일은 포함되지 않습니다. 직접 앱을 개발하지 않는다면 RunAnywhere와 직접 상호작용하지 않으며, 이를 이용해 만들어진 앱 
+- 여러 엔진을 갖춘 공유 네이티브 C++ 코어에서 동작합니다: llama.cpp, Apple MLX, 음성용 ONNX/Sherpa, Qualcomm Hexagon NPU용 QHexRT
+- Swift(iOS 17.5+/macOS 14.5+), Kotlin(Android API 24+), Flutter, React Native, 웹(TypeScript/WASM), Python용 네이티브 SDK와 터미널 CLI(`wally`) 제공
+- GitHub 저장소([github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks))의 스타는 ${st.ko('runanywhere')}이며 최근 활동일은 2026년 11월 10일입니다
+- 개발사: RunAnywhere, Inc. 현재 추론 연구를 중심 사업으로 설명하며 온디바이스 SDK와 함께 Wally를 통해 호스팅 추론을 판매합니다
+- 프로젝트 README의 호출 예시: Flutter에서는 `RunAnywhere.llm.chat(...)`, Swift·Kotlin·웹에서는 `RunAnywhere.generate(...)`입니다. 언어마다 시그니처가 다르므로 해당 플랫폼의 예시를 사용하십시오
+- 개발사: RunAnywhere, Inc. [Y Combinator](https://www.ycombinator.com/companies/runanywhere)에 Winter 2026 기업으로 등재되어 있으며 창업자는 Sanchit Monga와 Shubham Malhotra입니다
+- 문서: [docs.runanywhere.ai](https://docs.runanywhere.ai) 첫 화면은 현재 Wally 클라우드 문서입니다. Swift, Kotlin, React Native, Flutter, 웹, Electron SDK 안내는 [On-device SDK](https://docs.runanywhere.ai/sdks)에 있습니다
+- 프로젝트 최근 업데이트: 저장소 활동일 2026년 11월 10일. 최신 릴리스 태그는 cpp-desktop 키트 v0.20.43(2026년 10월 28일)과 SDK v0.20.38(2026년 10월 3일)입니다
+- Swift Package Manager로 모노레포가 아닌 `https://github.com/RunanywhereAI/runanywhere-swift` 패키지(0.20.24부터)를 추가합니다. 문서상 iOS 17.5 / macOS 14.5와 Xcode 26이 필요합니다.
+- Gradle 의존성을 추가합니다: `implementation("io.github.sanchitmonga22:runanywhere-sdk:0.20.27")` (llama.cpp 기반 추론 백엔드용 `runanywhere-llamacpp`와 같은 엔진 모듈도 함께 추가). Android API 24+가 필요합니다.
+- `pubspec.yaml`에 `runanywhere: ^0.20.27`을 추가합니다(로컬 추론 엔진용 `runanywhere_llamacpp: ^0.20.27`도 함께 추가). 패키지 페이지: [pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere).
+- npm으로 설치합니다: `npm install @runanywhere/web@0.20.27 @runanywhere/web-llamacpp@0.20.27`. WebAssembly를 사용해 브라우저 내에서 실행되며, 브라우저가 지원하면 WebGPU 가속을 사용합니다.
+- npm으로 설치합니다: `npm install @runanywhere/core@0.20.27 @runanywhere/llamacpp@0.20.27`. 이후 iOS에서 `pod install`을 실행합니다. iOS 배포 대상은 17.5입니다.
+- README는 Windows, macOS, Linux용으로 `pip install runanywhere==0.20.27`을 안내합니다. 그러나 PyPI에서 `runanywhere` 패키지를 찾지 못했으므로, 사용 전에 [Python SDK 폴더](https://github.com/RunanywhereAI/runanywhere-sdks)를 확인하십시오.
+- 이전의 `rcli` 도구는 이제 [Wally](https://github.com/RunanywhereAI/wally)입니다. macOS(Apple Silicon)와 Linux: `curl -fsSL https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.sh | sh`. Windows: `irm https://raw.githubusercontent.com/RunanywhereAI/wally/main/install.ps1 | iex`.
+- 패키지 버전은 저장소마다 다릅니다. [문서](https://docs.runanywhere.ai/sdks) 기준으로 Kotlin, Flutter, React Native, 웹은 0.20.27, Swift는 0.20.24, Electron은 0.20.31, Flutter·Kotlin·React Native용 QHexRT 패키지는 0.20.19입니다. 버전을 고정하기 전에 패키지 저장소와 [GitHub 릴리스](https://github.com/RunanywhereAI/runanywhere-sdks/releases)를 확인하십시오.
+- RunAnywhere는 정말 온디바이스일까? 원격 분석과 Wally 클라우드
+- **SDK의 추론은 선택한 기기에서 실행되지만, SDK가 네트워크를 전혀 쓰지 않는 것은 아닙니다.** [RunAnywhere 개인정보 처리방침](https://www.runanywhere.ai/legal/privacy)에 따르면 SDK는 성능 측정과 문제 해결을 위해 사용 원격 분석 데이터를 RunAnywhere로 전송합니다.
+- 방침상 전송 항목: 실행한 모델과 프레임워크, 기기 및 운영체제 정보, SDK 버전, 처리 시간, 토큰 및 문자 수, 성공 여부. 기기에 저장되는 임의 식별자와 연결됩니다
+- 방침상 전송하지 않는 항목: 프롬프트 본문, 모델 출력, 사용자 파일
+- 방침에는 이 원격 분석을 끄는 방법이 설명되어 있지 않습니다. 필요하다면 배포 전에 회사에 문의하고, 자체 앱의 개인정보 고지에도 명시하십시오
+- 모델은 처음 사용할 때 네트워크로 내려받습니다
+- Wally는 별도의 제품입니다. 선불 크레딧에서 과금되는 OpenAI 호환 호스팅 API이며 요청이 기기 밖으로 나갑니다([runanywhere.ai](https://www.runanywhere.ai))
+- Wally CLI는 소형 공개 모델을 내려받아 계정 없이 로컬에서 실행할 수도 있습니다([안내](https://docs.runanywhere.ai/try-it-locally))
+- PromptQuorum은 RunAnywhere를 테스트하지 않았으며 네트워크 트래픽도 분석하지 않았습니다. 이 절은 위에 연결한 회사 문서를 요약한 것입니다. 이는 법률 자문이 아닙니다.
+- **Vision-Language 모델(VLM)** — 사진에 대한 질문이나 실시간 카메라 설명처럼 이미지와 텍스트를 함께 처리하는 모델 실행
+- **엔진 선택** — 코어 레지스트리가 기기에 맞는 설치된 엔진 중 우선순위가 가장 높은 것을 고릅니다. 실제 실행 가능한 기능은 `RunAnywhere.capabilities()`로 확인합니다
+- **도구 호출, 구조화 출력, RAG, 이미지 생성** — README에 함께 명시되어 있습니다. 일부는 플랫폼이나 백엔드에 따라 제한되며 웨이크워드 감지는 구현되어 있지 않습니다
+- 하드웨어 가속: MLX, QHexRT, llama.cpp, WebGPU
+- [GitHub README](https://github.com/RunanywhereAI/runanywhere-sdks)에 따르면 SDK는 여러 엔진을 등록하고 기기에 가장 적합한 것을 사용합니다. QHexRT는 RunAnywhere의 자체 NPU 런타임이며, llama.cpp와 MLX는 SDK가 기반으로 삼는 오픈소스 프로젝트입니다.
+- Apple Silicon(실기기 또는 Mac)
+- LLM, 비전, 음성 인식, 음성 합성, 임베딩
+- 지원 Android 기기의 LLM, VLM, 음성 인식, 음성 합성, 임베딩
+- CPU, Apple은 Metal, 브라우저는 WebGPU, CUDA는 선택
+- RunAnywhere는 Apple Silicon용 자체 GPU 엔진 MetalRT도 홍보하지만, SDK 백엔드 표에는 MetalRT가 아닌 MLX가 올라 있습니다. 회사는 M4 Max에서 비전 모델 디코딩이 mlx-vlm보다 빨랐다고(2026년 3월), 270억 파라미터 1비트 모델을 iPhone, Android, Mac에서 실행했다고(2026년 7월) 밝혔습니다. 이는 회사의 주장이며 PromptQuorum은 재현하지 않았습니다.
+- 데스크톱(README상 Windows x64 미리보기)
+- README는 Electron 패키지를 소스에서 빌드하는 Windows x64 미리보기로 설명하지만, 문서에는 사전 빌드 바이너리가 포함된 0.20.31 패키지가 올라 있습니다. 사용하기 전에 해당 운영체제의 최신 문서를 확인하십시오.
+- 클라우드 서비스 Wally(RunAnywhere 블로그 기준, 2026년 10월)
+- RunAnywhere는 OpenAI 호환 호스팅 서비스 Wally가 공개 모델 10종을 제공한다고 발표했습니다. 클라우드 제품이며 온디바이스 SDK의 일부가 아닙니다.
+- 어떤 데이터도 제3자에게 보내지 않는 앱이 필요한 경우 — 개인정보 처리방침상 SDK는 사용 원격 분석을 RunAnywhere로 전송합니다
+- **[Llamatik](/ko/power-local-llm/llamatik-review)** — 앱에 온디바이스 모델을 넣는 Kotlin Multiplatform 방식입니다. Kotlin 중심 코드베이스라면 비교해 볼 만합니다.
+- **[ExecuTorch](https://docs.pytorch.org/executorch/)**(PyTorch 프로젝트)와 **[Cactus](https://cactuscompute.com)**(개발사 설명상 모바일 중심 SDK)도 온디바이스 추론 방법입니다. PromptQuorum은 테스트하지 않았습니다.
+- SDK는 최종 사용자용 앱이 아니라 라이브러리이며 직접 만든 프로젝트에 추가해 사용합니다. 다만 RunAnywhere, Inc.는 [App Store](https://apps.apple.com/us/app/runanywhere/id6756506307)와 [Google Play](https://play.google.com/store/apps/details?id=com.runanywhere.runanywhereai)에 데모 앱을 배포합니다. 처음 살펴보기에는 유용하지만 SDK 자체는 아닙니다. 위의 [설치 및 시작하기](#install
+- SDK는 앱이 아니라 개발자가 자신의 소프트웨어에 내장하는 것입니다. 회사는 별도로 [App Store](https://apps.apple.com/us/app/runanywhere/id6756506307)와 [Google Play](https://play.google.com/store/apps/details?id=com.runanywhere.runanywhereai)에서 무료 데모 앱 RunAnywhere를 제공합니다.
+- iOS 17.5+ 및 macOS 14.5+용 Swift, Android API 24+용 Kotlin, Flutter, React Native, 웹(TypeScript/WebAssembly), Python, 데스크톱용 Electron(README상 Windows x64 미리보기), Wally CLI가 사용하는 C++ 데스크톱 키트를 지원합니다.
+- `pubspec.yaml`에 `runanywhere: ^0.20.27`(그리고 `runanywhere_llamacpp`와 같은 엔진 패키지)을 추가합니다. 현재 버전은 [pub.dev/packages/runanywhere](https://pub.dev/packages/runanywhere)를 참고하십시오.
+- 프로젝트 README에 따르면 LLM 채팅, 음성 인식, 음성 합성, 음성 활동 감지, 음성 에이전트, Vision-Language 모델, 임베딩, 검색 증강 생성, 구조화 출력, 도구 호출, 일부 플랫폼의 이미지 생성을 지원합니다.
+- 그렇습니다. Apple Silicon에서는 Apple MLX와 llama.cpp를, Snapdragon Hexagon NPU(v75/v79/v81)에서는 QHexRT를 사용합니다. llama.cpp는 브라우저의 WebGPU와 선택 빌드인 CUDA도 지원합니다.
+- 저장소 [github.com/RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks)의 스타는 ${st.ko('runanywhere')}입니다.
+- MLC LLM은 직접 모델을 컴파일하는 오픈소스 ML 컴파일 프레임워크입니다. 반면 RunAnywhere는 미리 구축된 네이티브 엔진(llama.cpp, MLX, QHexRT)과 여러 클라이언트 언어에 걸친 일관된 API 패턴을 갖춘 관리형 SDK입니다. 더 자세한 비교는 위의 [경쟁 서비스 및 대안](#competitors-and-alternatives)을 참고하십시오.
+- RunAnywhere는 내 데이터를 클라우드로 보냅니까?
+- SDK의 모델 추론은 기기에서 실행됩니다. 다만 SDK는 사용 원격 분석(모델, 기기, 처리 시간, 토큰 수)을 RunAnywhere로 전송합니다. [개인정보 처리방침](https://www.runanywhere.ai/legal/privacy)은 프롬프트 본문, 출력, 파일은 포함되지 않는다고 밝힙니다. 별도 서비스인 Wally는 클라우드에서 동작합니다.
+- 수백만 대 기기에 배포하는 앱에는 RunAnywhere를 어떻게 라이선스합니까?
+- LICENSE 파일은 기기 수가 아니라 사용자 유형, 투자금, 매출로 무료 사용 자격을 정합니다. 조직의 투자금이나 매출이 100만 달러를 넘으면 상용 라이선스를 위해 RunAnywhere에 문의하십시오(LICENSE 파일의 연락처 san@runanywhere.ai). 공개된 가격표는 없습니다.
+- MLC LLM, llama.cpp, Llamatik, ExecuTorch, Cactus도 기기에서 모델을 실행하는 방법입니다. 지원 플랫폼, 모델 형식, 라이선스 조건을 기준으로 선택하십시오. llama.cpp와 MLC LLM은 일반적인 오픈소스 라이선스를 사용합니다.
+- Wally는 무엇이며 RunAnywhere SDK를 대체합니까?
+- Wally는 회사의 호스팅 추론 서비스이자 명령줄 도구이며, 클라우드 모델은 선불 크레딧에서 과금됩니다. 온디바이스 SDK는 계속 GitHub에 공개되어 있으며 중단 공지는 확인되지 않았습니다.
+- 공식 홈페이지. 현재 추론 서비스 Wally를 전면에 내세우며 온디바이스 엔진과 SDK도 소개합니다.
+- https://www.runanywhere.ai/legal/privacy
+- SDK 원격 분석에 포함되는 항목과 제외되는 항목.
+- https://www.ycombinator.com/companies/runanywhere
+- Y Combinator의 RunAnywhere
+- https://docs.runanywhere.ai/sdks
+- https://github.com/RunanywhereAI/wally
