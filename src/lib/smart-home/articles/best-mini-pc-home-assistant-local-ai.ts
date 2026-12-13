@@ -87,7 +87,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Three configurations cover most Home Assistant + local AI setups.** Pick by budget and the model size you want to run.',
         items: [
           '**Best overall — Beelink SER8 (32 GB):** runs Home Assistant, Frigate, and a 7B model on Ollama on one box. The official Beelink store lists a 24 GB / 1 TB configuration at $799; 32 GB configurations are sold by third-party retailers at varying prices — check the current listing.',
-          '**Best budget — Beelink EQ14 or GMKtec G3 Plus (Intel N150):** runs Home Assistant plus a small model (1–3B) for about $330–500.',
+          '**Best budget — Beelink EQ14 or GMKtec G3 Plus (Intel N150):** runs Home Assistant plus a small model (1–3B) for about $330–390.',
           '**Best for local AI — GEEKOM A9 Max (Ryzen AI 9 HX 370):** the strongest iGPU and an NPU for on-device vision; typically $1,299–1,599 depending on configuration and retailer.',
         ],
         affiliateLinks: [
@@ -1296,7 +1296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Tres configuraciones cubren la mayoría de instalaciones de Home Assistant + IA local.** Elige según tu presupuesto y el tamaño de modelo que quieras ejecutar.',
         items: [
           '**Mejor en general — Beelink SER8 (32 GB):** ejecuta Home Assistant, Frigate y un modelo 7B con Ollama en un solo equipo. La tienda oficial de Beelink lista una configuración de 24 GB / 1 TB por US$799; las configuraciones de 32 GB las venden terceros a precios variables — consulta el listado actual.',
-          '**Mejor económico — Beelink EQ14 o GMKtec G3 Plus (Intel N150):** ejecuta Home Assistant más un modelo pequeño (1–3B) por unos US$330–500.',
+          '**Mejor económico — Beelink EQ14 o GMKtec G3 Plus (Intel N150):** ejecuta Home Assistant más un modelo pequeño (1–3B) por unos US$330–390.',
           '**Mejor para IA local — GEEKOM A9 Max (Ryzen AI 9 HX 370):** la iGPU más potente y una NPU para visión en el dispositivo; normalmente US$1.299–1.599 según configuración y vendedor.',
         ],
         affiliateLinks: [
@@ -2929,7 +2929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Três configurações cobrem a maioria das instalações de Home Assistant + IA local.** Escolha pelo orçamento e pelo tamanho de modelo que você quer rodar.',
         items: [
           '**Melhor completo — Beelink SER8 (32 GB):** roda o Home Assistant, o Frigate e um modelo 7B no Ollama em uma só máquina. Preço a confirmar para a configuração de 32 GB / 1 TB — os preços variam bastante por revendedor e por impostos de importação — confira o preço atual.',
-          '**Melhor econômico — Beelink EQ14 ou GMKtec G3 Plus (Intel N150):** roda o Home Assistant mais um modelo pequeno (1–3B) por cerca de US$330–500.',
+          '**Melhor econômico — Beelink EQ14 ou GMKtec G3 Plus (Intel N150):** roda o Home Assistant mais um modelo pequeno (1–3B) por cerca de US$330–390.',
           '**Melhor para IA local — GEEKOM A9 Max (Ryzen AI 9 HX 370):** a iGPU mais forte e uma NPU para visão embarcada; normalmente entre US$1.299 e US$1.599, dependendo da configuração e do revendedor.',
         ],
         affiliateLinks: [
