@@ -262,157 +262,157 @@ const TITLE_TO_SLUG: Record<string, string> = {
 const TOP_20_TERMS: Partial<Record<Language, Array<{ term: string; anchor: string; description: string }>>> = {
   en: [
     { term: 'RAG (Retrieval-Augmented Generation)', anchor: 'term-rag-retrieval-augmented-generation', description: 'Connecting LLMs to external knowledge bases so they answer based on real data, not training memory.' },
-    { term: 'Chain-of-Thought (CoT)', anchor: 'term-chain-of-thought-prompting', description: 'Asking the model to show its reasoning step-by-step before giving the final answer, improving accuracy on complex problems.' },
-    { term: 'AI Agent', anchor: 'term-ai-agent', description: 'An autonomous AI system that plans tasks, calls tools, and iterates until reaching a goal without human intervention.' },
+    { term: 'Chain-of-Thought (CoT)', anchor: 'term-chain-of-thought-cot', description: 'Asking the model to show its reasoning step-by-step before giving the final answer, improving accuracy on complex problems.' },
+    { term: 'AI Agent', anchor: 'term-agent', description: 'An autonomous AI system that plans tasks, calls tools, and iterates until reaching a goal without human intervention.' },
     { term: 'Prompt Injection', anchor: 'term-prompt-injection', description: 'An attack where untrusted user input tricks an LLM into ignoring its original instructions.' },
     { term: 'Few-Shot Prompting', anchor: 'term-few-shot-prompting', description: 'Providing 2–5 examples of the desired behavior in the prompt so the model learns the pattern.' },
     { term: 'Fine-Tuning', anchor: 'term-fine-tuning', description: 'Retraining a model on task-specific data to improve its performance on that exact task.' },
     { term: 'Embeddings', anchor: 'term-embeddings', description: 'Converting text or images into numerical vectors that capture meaning, enabling semantic search and similarity.' },
-    { term: 'Vector Database', anchor: 'term-vector-database', description: 'A specialized database that stores and retrieves embeddings by similarity, enabling fast semantic search at scale.' },
+    { term: 'Vector Database', anchor: 'term-vector-store', description: 'A specialized database that stores and retrieves embeddings by similarity, enabling fast semantic search at scale.' },
     { term: 'Hallucination', anchor: 'term-hallucination', description: 'When an LLM generates confident-sounding but false information, fabricating facts or citations.' },
-    { term: 'Context Window', anchor: 'term-context-window', description: 'The maximum number of tokens an LLM can process in a single request (e.g., GPT-4o: 128k tokens).' },
-    { term: 'Temperature', anchor: 'term-temperature-and-top-p', description: 'A setting controlling randomness: low (0.0) = predictable, high (1.0) = creative/chaotic.' },
+    { term: 'Context Window', anchor: 'term-context-window', description: 'The maximum number of tokens an LLM can process in a single request.' },
+    { term: 'Temperature', anchor: 'term-temperature', description: 'A setting controlling randomness: low (0.0) = predictable, high (1.0) = creative/chaotic.' },
     { term: 'Zero-Shot Prompting', anchor: 'term-zero-shot-prompting', description: 'Asking the model to perform a task without any examples — the baseline approach.' },
-    { term: 'Tool Calling', anchor: 'term-tool-calling', description: 'Enabling an LLM to call external APIs, run code, or trigger actions based on its reasoning.' },
+    { term: 'Tool Calling', anchor: 'term-tool-call', description: 'Enabling an LLM to call external APIs, run code, or trigger actions based on its reasoning.' },
     { term: 'Guardrails', anchor: 'term-guardrails', description: 'Safety systems that filter harmful inputs and outputs, preventing misuse or unwanted behavior.' },
-    { term: 'LLM Evaluation', anchor: 'term-llm-evaluation', description: 'Measuring model quality using benchmarks, human ratings, or automated metrics like BLEU or ROUGE.' },
+    { term: 'LLM Evaluation', anchor: 'term-evals-evaluation-suite', description: 'Measuring model quality using benchmarks, human ratings, or automated metrics like BLEU or ROUGE.' },
     { term: 'Prompt Engineering', anchor: 'term-prompt-engineering', description: 'The art of writing precise instructions to get accurate, useful answers from AI models.' },
-    { term: 'Multi-Agent Systems', anchor: 'term-multi-agent-systems', description: 'Multiple independent AI agents working in parallel or sequence to solve complex problems collaboratively.' },
+    { term: 'Multi-Agent Systems', anchor: 'term-multi-agent-system', description: 'Multiple independent AI agents working in parallel or sequence to solve complex problems collaboratively.' },
     { term: 'Context Engineering', anchor: 'term-context-engineering', description: 'Structuring the context window strategically to prioritize important information and reduce noise.' },
-    { term: 'Latency', anchor: 'term-latency', description: 'The time delay between sending a prompt and receiving the complete response (e.g., 800ms for GPT-4o).' },
-    { term: 'Cost Optimization', anchor: 'term-cost-optimization', description: 'Techniques like model selection, prompt caching, and batch processing to reduce API spending.' },
+    { term: 'Latency', anchor: 'term-monitoring', description: 'The time delay between sending a prompt and receiving the complete response.' },
+    { term: 'Cost Optimization', anchor: 'term-token', description: 'Techniques like model selection, prompt caching, and batch processing to reduce API spending.' },
   ],
   de: [
     { term: 'RAG (Retrieval-Augmented Generation)', anchor: 'term-rag-retrieval-augmented-generation', description: 'LLMs mit externen Wissensdatenbanken verbinden, damit sie basierend auf echten Daten antworten.' },
-    { term: 'Chain-of-Thought (CoT)', anchor: 'term-chain-of-thought-prompting', description: 'Das Modell auffordern, seinen Denkprozess Schritt für Schritt zu zeigen, bevor es die Endantwort gibt.' },
-    { term: 'AI Agent', anchor: 'term-ai-agent', description: 'Ein autonomes KI-System, das Aufgaben plant, Tools aufruft und iteriert, bis es ein Ziel erreicht.' },
+    { term: 'Chain-of-Thought (CoT)', anchor: 'term-chain-of-thought-cot', description: 'Das Modell auffordern, seinen Denkprozess Schritt für Schritt zu zeigen, bevor es die Endantwort gibt.' },
+    { term: 'AI Agent', anchor: 'term-agent', description: 'Ein autonomes KI-System, das Aufgaben plant, Tools aufruft und iteriert, bis es ein Ziel erreicht.' },
     { term: 'Prompt Injection', anchor: 'term-prompt-injection', description: 'Ein Angriff, bei dem nicht vertrauenswürdige Eingaben ein LLM dazu bringen, seine Anweisungen zu ignorieren.' },
     { term: 'Few-Shot Prompting', anchor: 'term-few-shot-prompting', description: 'Bereitstellung von 2–5 Beispielen im Prompt, damit das Modell das Muster lernt.' },
     { term: 'Fine-Tuning', anchor: 'term-fine-tuning', description: 'Umschulung eines Modells auf aufgabenspezifische Daten, um seine Leistung zu verbessern.' },
     { term: 'Embeddings', anchor: 'term-embeddings', description: 'Umwandlung von Text oder Bildern in numerische Vektoren, die Bedeutung erfassen.' },
-    { term: 'Vector Database', anchor: 'term-vector-database', description: 'Eine spezialisierte Datenbank, die Embeddings nach Ähnlichkeit speichert und abruft.' },
+    { term: 'Vector Database', anchor: 'term-vector-store', description: 'Eine spezialisierte Datenbank, die Embeddings nach Ähnlichkeit speichert und abruft.' },
     { term: 'Hallucination', anchor: 'term-hallucination', description: 'Wenn ein LLM selbstbewusst falsche Informationen generiert oder Fakten erfindet.' },
     { term: 'Context Window', anchor: 'term-context-window', description: 'Die maximale Anzahl von Tokens, die ein LLM in einer Anfrage verarbeiten kann.' },
-    { term: 'Temperature', anchor: 'term-temperature-and-top-p', description: 'Eine Einstellung, die Zufälligkeit steuert: niedrig = vorhersehbar, hoch = kreativ.' },
+    { term: 'Temperature', anchor: 'term-temperature', description: 'Eine Einstellung, die Zufälligkeit steuert: niedrig = vorhersehbar, hoch = kreativ.' },
     { term: 'Zero-Shot Prompting', anchor: 'term-zero-shot-prompting', description: 'Aufforderung an das Modell, eine Aufgabe ohne Beispiele zu erfüllen.' },
-    { term: 'Tool Calling', anchor: 'term-tool-calling', description: 'LLM ermöglichen, externe APIs aufzurufen oder Code basierend auf Reasoning auszuführen.' },
+    { term: 'Tool Calling', anchor: 'term-tool-call', description: 'LLM ermöglichen, externe APIs aufzurufen oder Code basierend auf Reasoning auszuführen.' },
     { term: 'Guardrails', anchor: 'term-guardrails', description: 'Sicherheitssysteme, die schädliche Ein- und Ausgaben filtern.' },
-    { term: 'LLM Evaluation', anchor: 'term-llm-evaluation', description: 'Messung der Modellqualität mit Benchmarks oder automatisierten Metriken.' },
+    { term: 'LLM Evaluation', anchor: 'term-evals-evaluation-suite', description: 'Messung der Modellqualität mit Benchmarks oder automatisierten Metriken.' },
     { term: 'Prompt Engineering', anchor: 'term-prompt-engineering', description: 'Die Kunst, präzise Anweisungen zu schreiben, um genaue Antworten von KI-Modellen zu erhalten.' },
-    { term: 'Multi-Agent Systems', anchor: 'term-multi-agent-systems', description: 'Mehrere unabhängige KI-Agenten, die zusammenarbeiten, um komplexe Probleme zu lösen.' },
+    { term: 'Multi-Agent Systems', anchor: 'term-multi-agent-system', description: 'Mehrere unabhängige KI-Agenten, die zusammenarbeiten, um komplexe Probleme zu lösen.' },
     { term: 'Context Engineering', anchor: 'term-context-engineering', description: 'Strategische Strukturierung des Context Windows, um wichtige Informationen zu priorisieren.' },
-    { term: 'Latency', anchor: 'term-latency', description: 'Die Verzögerung zwischen dem Senden eines Prompts und dem Empfang der Antwort.' },
-    { term: 'Cost Optimization', anchor: 'term-cost-optimization', description: 'Techniken wie Modellauswahl und Batch-Verarbeitung zur Reduzierung der API-Kosten.' },
+    { term: 'Latency', anchor: 'term-monitoring', description: 'Die Verzögerung zwischen dem Senden eines Prompts und dem Empfang der Antwort.' },
+    { term: 'Cost Optimization', anchor: 'term-token', description: 'Techniken wie Modellauswahl und Batch-Verarbeitung zur Reduzierung der API-Kosten.' },
   ],
   fr: [
     { term: 'RAG (Retrieval-Augmented Generation)', anchor: 'term-rag-retrieval-augmented-generation', description: 'Connecter les LLMs à des bases de connaissances externes pour répondre basé sur des données réelles.' },
-    { term: 'Chain-of-Thought (CoT)', anchor: 'term-chain-of-thought-prompting', description: 'Demander au modèle de montrer son raisonnement étape par étape avant de donner la réponse finale.' },
-    { term: 'AI Agent', anchor: 'term-ai-agent', description: 'Un système IA autonome qui planifie des tâches, appelle des outils et itère jusqu\'à atteindre un objectif.' },
+    { term: 'Chain-of-Thought (CoT)', anchor: 'term-chain-of-thought-cot', description: 'Demander au modèle de montrer son raisonnement étape par étape avant de donner la réponse finale.' },
+    { term: 'AI Agent', anchor: 'term-agent', description: 'Un système IA autonome qui planifie des tâches, appelle des outils et itère jusqu\'à atteindre un objectif.' },
     { term: 'Prompt Injection', anchor: 'term-prompt-injection', description: 'Une attaque où une entrée non fiable trompe un LLM pour ignorer ses instructions originales.' },
     { term: 'Few-Shot Prompting', anchor: 'term-few-shot-prompting', description: 'Fournir 2–5 exemples du comportement souhaité pour que le modèle apprenne le modèle.' },
     { term: 'Fine-Tuning', anchor: 'term-fine-tuning', description: 'Réentraîner un modèle sur des données spécifiques à la tâche pour améliorer ses performances.' },
     { term: 'Embeddings', anchor: 'term-embeddings', description: 'Conversion de texte ou d\'images en vecteurs numériques qui capturent le sens.' },
-    { term: 'Vector Database', anchor: 'term-vector-database', description: 'Une base de données spécialisée qui stocke et récupère les embeddings par similarité.' },
+    { term: 'Vector Database', anchor: 'term-vector-store', description: 'Une base de données spécialisée qui stocke et récupère les embeddings par similarité.' },
     { term: 'Hallucination', anchor: 'term-hallucination', description: 'Quand un LLM génère des informations fausses mais confiantes, inventant des faits.' },
     { term: 'Context Window', anchor: 'term-context-window', description: 'Le nombre maximum de tokens qu\'un LLM peut traiter dans une seule demande.' },
-    { term: 'Temperature', anchor: 'term-temperature-and-top-p', description: 'Un paramètre contrôlant l\'aléatoire: bas = prévisible, haut = créatif.' },
+    { term: 'Temperature', anchor: 'term-temperature', description: 'Un paramètre contrôlant l\'aléatoire: bas = prévisible, haut = créatif.' },
     { term: 'Zero-Shot Prompting', anchor: 'term-zero-shot-prompting', description: 'Demander au modèle d\'effectuer une tâche sans aucun exemple.' },
-    { term: 'Tool Calling', anchor: 'term-tool-calling', description: 'Permettre à un LLM d\'appeler des APIs externes ou d\'exécuter des actions.' },
+    { term: 'Tool Calling', anchor: 'term-tool-call', description: 'Permettre à un LLM d\'appeler des APIs externes ou d\'exécuter des actions.' },
     { term: 'Guardrails', anchor: 'term-guardrails', description: 'Systèmes de sécurité qui filtrent les entrées et sorties nuisibles.' },
-    { term: 'LLM Evaluation', anchor: 'term-llm-evaluation', description: 'Mesurer la qualité du modèle avec des benchmarks ou des métriques automatisées.' },
+    { term: 'LLM Evaluation', anchor: 'term-evals-evaluation-suite', description: 'Mesurer la qualité du modèle avec des benchmarks ou des métriques automatisées.' },
     { term: 'Prompt Engineering', anchor: 'term-prompt-engineering', description: 'L\'art d\'écrire des instructions précises pour obtenir des réponses exactes des modèles IA.' },
-    { term: 'Multi-Agent Systems', anchor: 'term-multi-agent-systems', description: 'Plusieurs agents IA indépendants travaillant ensemble pour résoudre des problèmes complexes.' },
+    { term: 'Multi-Agent Systems', anchor: 'term-multi-agent-system', description: 'Plusieurs agents IA indépendants travaillant ensemble pour résoudre des problèmes complexes.' },
     { term: 'Context Engineering', anchor: 'term-context-engineering', description: 'Structuration stratégique de la fenêtre de contexte pour prioriser les informations importantes.' },
-    { term: 'Latency', anchor: 'term-latency', description: 'Le délai entre l\'envoi d\'un prompt et la réception de la réponse complète.' },
-    { term: 'Cost Optimization', anchor: 'term-cost-optimization', description: 'Techniques comme la sélection de modèle et le traitement par lots pour réduire les dépenses.' },
+    { term: 'Latency', anchor: 'term-monitoring', description: 'Le délai entre l\'envoi d\'un prompt et la réception de la réponse complète.' },
+    { term: 'Cost Optimization', anchor: 'term-token', description: 'Techniques comme la sélection de modèle et le traitement par lots pour réduire les dépenses.' },
   ],
   ja: [
     { term: 'RAG (Retrieval-Augmented Generation)', anchor: 'term-rag-retrieval-augmented-generation', description: 'LLMを外部ナレッジベースに接続して、実際のデータに基づいて回答させること。' },
-    { term: 'Chain-of-Thought (CoT)', anchor: 'term-chain-of-thought-prompting', description: 'モデルに段階的に推論過程を示させてから最終回答を与えさせること。' },
-    { term: 'AI Agent', anchor: 'term-ai-agent', description: 'タスクを計画し、ツールを呼び出し、目標に達するまで繰り返す自律的なAIシステム。' },
+    { term: 'Chain-of-Thought (CoT)', anchor: 'term-chain-of-thought-cot', description: 'モデルに段階的に推論過程を示させてから最終回答を与えさせること。' },
+    { term: 'AI Agent', anchor: 'term-agent', description: 'タスクを計画し、ツールを呼び出し、目標に達するまで繰り返す自律的なAIシステム。' },
     { term: 'Prompt Injection', anchor: 'term-prompt-injection', description: '信頼できない入力がLLMの元の指示を無視させるよう騙すこと。' },
     { term: 'Few-Shot Prompting', anchor: 'term-few-shot-prompting', description: 'プロンプトに2～5つの例を提供してモデルにパターンを学ばせること。' },
     { term: 'Fine-Tuning', anchor: 'term-fine-tuning', description: '特定のタスク用データでモデルを再訓練してパフォーマンスを向上させること。' },
     { term: 'Embeddings', anchor: 'term-embeddings', description: 'テキストや画像を意味を捉えた数値ベクトルに変換すること。' },
-    { term: 'Vector Database', anchor: 'term-vector-database', description: '埋め込みを類似度で保存・取得する特殊なデータベース。' },
+    { term: 'Vector Database', anchor: 'term-vector-store', description: '埋め込みを類似度で保存・取得する特殊なデータベース。' },
     { term: 'Hallucination', anchor: 'term-hallucination', description: 'LLMが自信を持って誤った情報を生成したり、事実を作り上げること。' },
-    { term: 'Context Window', anchor: 'term-context-window', description: '1つのリクエストで処理できるトークンの最大数（例：GPT-4oは128k）。' },
-    { term: 'Temperature', anchor: 'term-temperature-and-top-p', description: 'ランダム性を制御する設定：低い＝予測可能、高い＝創造的。' },
+    { term: 'Context Window', anchor: 'term-context-window', description: '1つのリクエストで処理できるトークンの最大数。' },
+    { term: 'Temperature', anchor: 'term-temperature', description: 'ランダム性を制御する設定：低い＝予測可能、高い＝創造的。' },
     { term: 'Zero-Shot Prompting', anchor: 'term-zero-shot-prompting', description: '例なしでモデルにタスクを実行させること。' },
-    { term: 'Tool Calling', anchor: 'term-tool-calling', description: 'LLMが外部APIを呼び出したりコードを実行したりできるようにすること。' },
+    { term: 'Tool Calling', anchor: 'term-tool-call', description: 'LLMが外部APIを呼び出したりコードを実行したりできるようにすること。' },
     { term: 'Guardrails', anchor: 'term-guardrails', description: '有害な入出力をフィルタリングするセキュリティシステム。' },
-    { term: 'LLM Evaluation', anchor: 'term-llm-evaluation', description: 'ベンチマークまたは自動メトリクスを使用してモデル品質を測定すること。' },
+    { term: 'LLM Evaluation', anchor: 'term-evals-evaluation-suite', description: 'ベンチマークまたは自動メトリクスを使用してモデル品質を測定すること。' },
     { term: 'Prompt Engineering', anchor: 'term-prompt-engineering', description: 'AIモデルから正確な答えを得るための正確な指示を書く技術。' },
-    { term: 'Multi-Agent Systems', anchor: 'term-multi-agent-systems', description: '複数の独立したAIエージェントが協力して複雑な問題を解く。' },
+    { term: 'Multi-Agent Systems', anchor: 'term-multi-agent-system', description: '複数の独立したAIエージェントが協力して複雑な問題を解く。' },
     { term: 'Context Engineering', anchor: 'term-context-engineering', description: 'コンテキストウィンドウを戦略的に構造化して重要情報を優先させること。' },
-    { term: 'Latency', anchor: 'term-latency', description: 'プロンプト送信から完全な応答受信までの時間遅延。' },
-    { term: 'Cost Optimization', anchor: 'term-cost-optimization', description: 'モデル選択やバッチ処理などのAPI支出削減技術。' },
+    { term: 'Latency', anchor: 'term-monitoring', description: 'プロンプト送信から完全な応答受信までの時間遅延。' },
+    { term: 'Cost Optimization', anchor: 'term-token', description: 'モデル選択やバッチ処理などのAPI支出削減技術。' },
   ],
   zh: [
     { term: 'RAG (Retrieval-Augmented Generation)', anchor: 'term-rag-retrieval-augmented-generation', description: '将LLM连接到外部知识库，使其基于真实数据回答问题。' },
-    { term: 'Chain-of-Thought (CoT)', anchor: 'term-chain-of-thought-prompting', description: '让模型逐步展示推理过程，然后再给出最终答案。' },
-    { term: 'AI Agent', anchor: 'term-ai-agent', description: '自主规划任务、调用工具、不断迭代直到达成目标的AI系统。' },
+    { term: 'Chain-of-Thought (CoT)', anchor: 'term-chain-of-thought-cot', description: '让模型逐步展示推理过程，然后再给出最终答案。' },
+    { term: 'AI Agent', anchor: 'term-agent', description: '自主规划任务、调用工具、不断迭代直到达成目标的AI系统。' },
     { term: 'Prompt Injection', anchor: 'term-prompt-injection', description: '通过不可信的用户输入欺骗LLM忽视其原始指令的攻击。' },
     { term: 'Few-Shot Prompting', anchor: 'term-few-shot-prompting', description: '在提示词中提供2-5个示例，让模型学习模式。' },
     { term: 'Fine-Tuning', anchor: 'term-fine-tuning', description: '用特定任务数据重新训练模型，提高其性能。' },
     { term: 'Embeddings', anchor: 'term-embeddings', description: '将文本或图像转换为捕捉语义的数值向量。' },
-    { term: 'Vector Database', anchor: 'term-vector-database', description: '按相似度存储和检索嵌入的特殊数据库。' },
+    { term: 'Vector Database', anchor: 'term-vector-store', description: '按相似度存储和检索嵌入的特殊数据库。' },
     { term: 'Hallucination', anchor: 'term-hallucination', description: 'LLM生成自信但错误的信息，编造事实。' },
     { term: 'Context Window', anchor: 'term-context-window', description: 'LLM在单个请求中能处理的最大令牌数。' },
-    { term: 'Temperature', anchor: 'term-temperature-and-top-p', description: '控制随机性的设置：低=可预测，高=创意。' },
+    { term: 'Temperature', anchor: 'term-temperature', description: '控制随机性的设置：低=可预测，高=创意。' },
     { term: 'Zero-Shot Prompting', anchor: 'term-zero-shot-prompting', description: '在没有示例的情况下让模型执行任务。' },
-    { term: 'Tool Calling', anchor: 'term-tool-calling', description: '让LLM能够调用外部API或执行操作。' },
+    { term: 'Tool Calling', anchor: 'term-tool-call', description: '让LLM能够调用外部API或执行操作。' },
     { term: 'Guardrails', anchor: 'term-guardrails', description: '过滤有害输入和输出的安全系统。' },
-    { term: 'LLM Evaluation', anchor: 'term-llm-evaluation', description: '使用基准或自动指标衡量模型质量。' },
+    { term: 'LLM Evaluation', anchor: 'term-evals-evaluation-suite', description: '使用基准或自动指标衡量模型质量。' },
     { term: 'Prompt Engineering', anchor: 'term-prompt-engineering', description: '编写精确指令以从AI模型获得准确答案的技术。' },
-    { term: 'Multi-Agent Systems', anchor: 'term-multi-agent-systems', description: '多个独立AI代理协作解决复杂问题。' },
+    { term: 'Multi-Agent Systems', anchor: 'term-multi-agent-system', description: '多个独立AI代理协作解决复杂问题。' },
     { term: 'Context Engineering', anchor: 'term-context-engineering', description: '战略性地构建上下文窗口以优先处理重要信息。' },
-    { term: 'Latency', anchor: 'term-latency', description: '从发送提示词到收到完整响应之间的时间延迟。' },
-    { term: 'Cost Optimization', anchor: 'term-cost-optimization', description: '通过模型选择和批处理等技术降低API成本。' },
+    { term: 'Latency', anchor: 'term-monitoring', description: '从发送提示词到收到完整响应之间的时间延迟。' },
+    { term: 'Cost Optimization', anchor: 'term-token', description: '通过模型选择和批处理等技术降低API成本。' },
   ],
   es: [
     { term: 'RAG (Retrieval-Augmented Generation)', anchor: 'term-rag-retrieval-augmented-generation', description: 'Conectar LLMs a bases de conocimiento externas para responder basándose en datos reales.' },
-    { term: 'Chain-of-Thought (CoT)', anchor: 'term-chain-of-thought-prompting', description: 'Pedir al modelo que muestre su razonamiento paso a paso antes de dar la respuesta final.' },
-    { term: 'AI Agent', anchor: 'term-ai-agent', description: 'Sistema de IA autónomo que planifica tareas, llama herramientas e itera hasta alcanzar un objetivo.' },
+    { term: 'Chain-of-Thought (CoT)', anchor: 'term-chain-of-thought-cot', description: 'Pedir al modelo que muestre su razonamiento paso a paso antes de dar la respuesta final.' },
+    { term: 'AI Agent', anchor: 'term-agent', description: 'Sistema de IA autónomo que planifica tareas, llama herramientas e itera hasta alcanzar un objetivo.' },
     { term: 'Prompt Injection', anchor: 'term-prompt-injection', description: 'Ataque donde una entrada no confiable engaña a un LLM para que ignore sus instrucciones originales.' },
     { term: 'Few-Shot Prompting', anchor: 'term-few-shot-prompting', description: 'Incluir 2–5 ejemplos del comportamiento deseado en el prompt para que el modelo aprenda el patrón.' },
     { term: 'Fine-Tuning', anchor: 'term-fine-tuning', description: 'Reentrenar un modelo con datos específicos de la tarea para mejorar su rendimiento.' },
     { term: 'Embeddings', anchor: 'term-embeddings', description: 'Convertir texto o imágenes en vectores numéricos que capturan el significado semántico.' },
-    { term: 'Vector Database', anchor: 'term-vector-database', description: 'Base de datos especializada que almacena y recupera embeddings por similitud.' },
+    { term: 'Vector Database', anchor: 'term-vector-store', description: 'Base de datos especializada que almacena y recupera embeddings por similitud.' },
     { term: 'Hallucination', anchor: 'term-hallucination', description: 'Cuando un LLM genera información falsa con aparente confianza, inventando hechos o citas.' },
-    { term: 'Context Window', anchor: 'term-context-window', description: 'El número máximo de tokens que un LLM puede procesar en una sola solicitud (ej. GPT-4o: 128k).' },
-    { term: 'Temperature', anchor: 'term-temperature-and-top-p', description: 'Ajuste que controla la aleatoriedad: bajo (0.0) = predecible, alto (1.0) = creativo.' },
+    { term: 'Context Window', anchor: 'term-context-window', description: 'El número máximo de tokens que un LLM puede procesar en una sola solicitud.' },
+    { term: 'Temperature', anchor: 'term-temperature', description: 'Ajuste que controla la aleatoriedad: bajo (0.0) = predecible, alto (1.0) = creativo.' },
     { term: 'Zero-Shot Prompting', anchor: 'term-zero-shot-prompting', description: 'Pedir al modelo que realice una tarea sin ningún ejemplo — el enfoque base.' },
-    { term: 'Tool Calling', anchor: 'term-tool-calling', description: 'Permitir que un LLM llame APIs externas, ejecute código o active acciones.' },
+    { term: 'Tool Calling', anchor: 'term-tool-call', description: 'Permitir que un LLM llame APIs externas, ejecute código o active acciones.' },
     { term: 'Guardrails', anchor: 'term-guardrails', description: 'Sistemas de seguridad que filtran entradas y salidas dañinas para prevenir mal uso.' },
-    { term: 'LLM Evaluation', anchor: 'term-llm-evaluation', description: 'Medir la calidad del modelo usando benchmarks, valoraciones humanas o métricas automáticas.' },
+    { term: 'LLM Evaluation', anchor: 'term-evals-evaluation-suite', description: 'Medir la calidad del modelo usando benchmarks, valoraciones humanas o métricas automáticas.' },
     { term: 'Prompt Engineering', anchor: 'term-prompt-engineering', description: 'El arte de escribir instrucciones precisas para obtener respuestas exactas y útiles de modelos de IA.' },
-    { term: 'Multi-Agent Systems', anchor: 'term-multi-agent-systems', description: 'Múltiples agentes de IA independientes trabajando en paralelo o secuencia para resolver problemas complejos.' },
+    { term: 'Multi-Agent Systems', anchor: 'term-multi-agent-system', description: 'Múltiples agentes de IA independientes trabajando en paralelo o secuencia para resolver problemas complejos.' },
     { term: 'Context Engineering', anchor: 'term-context-engineering', description: 'Estructurar estratégicamente la ventana de contexto para priorizar información importante.' },
-    { term: 'Latency', anchor: 'term-latency', description: 'El tiempo de espera entre enviar un prompt y recibir la respuesta completa.' },
-    { term: 'Cost Optimization', anchor: 'term-cost-optimization', description: 'Técnicas como selección de modelo, caché de prompts y procesamiento por lotes para reducir el gasto.' },
+    { term: 'Latency', anchor: 'term-monitoring', description: 'El tiempo de espera entre enviar un prompt y recibir la respuesta completa.' },
+    { term: 'Cost Optimization', anchor: 'term-token', description: 'Técnicas como selección de modelo, caché de prompts y procesamiento por lotes para reducir el gasto.' },
   ],
   pt: [
     { term: 'RAG (Retrieval-Augmented Generation)', anchor: 'term-rag-retrieval-augmented-generation', description: 'Conectar LLMs a bases de conhecimento externas para que respondam com base em dados reais.' }, // VERIFY
-    { term: 'Chain-of-Thought (CoT)', anchor: 'term-chain-of-thought-prompting', description: 'Pedir ao modelo que mostre seu raciocínio passo a passo antes de dar a resposta final.' }, // VERIFY
-    { term: 'AI Agent', anchor: 'term-ai-agent', description: 'Sistema de IA autônomo que planeja tarefas, chama ferramentas e itera até alcançar um objetivo.' }, // VERIFY
+    { term: 'Chain-of-Thought (CoT)', anchor: 'term-chain-of-thought-cot', description: 'Pedir ao modelo que mostre seu raciocínio passo a passo antes de dar a resposta final.' }, // VERIFY
+    { term: 'AI Agent', anchor: 'term-agent', description: 'Sistema de IA autônomo que planeja tarefas, chama ferramentas e itera até alcançar um objetivo.' }, // VERIFY
     { term: 'Prompt Injection', anchor: 'term-prompt-injection', description: 'Ataque em que uma entrada não confiável engana um LLM para que ignore suas instruções originais.' }, // VERIFY
     { term: 'Few-Shot Prompting', anchor: 'term-few-shot-prompting', description: 'Incluir 2–5 exemplos do comportamento desejado no prompt para que o modelo aprenda o padrão.' }, // VERIFY
     { term: 'Fine-Tuning', anchor: 'term-fine-tuning', description: 'Retreinar um modelo com dados específicos da tarefa para melhorar seu desempenho.' }, // VERIFY
     { term: 'Embeddings', anchor: 'term-embeddings', description: 'Converter texto ou imagens em vetores numéricos que capturam o significado semântico.' }, // VERIFY
-    { term: 'Vector Database', anchor: 'term-vector-database', description: 'Banco de dados especializado que armazena e recupera embeddings por similaridade.' }, // VERIFY
+    { term: 'Vector Database', anchor: 'term-vector-store', description: 'Banco de dados especializado que armazena e recupera embeddings por similaridade.' }, // VERIFY
     { term: 'Hallucination', anchor: 'term-hallucination', description: 'Quando um LLM gera informações falsas com aparente confiança, inventando fatos ou citações.' }, // VERIFY
-    { term: 'Context Window', anchor: 'term-context-window', description: 'O número máximo de tokens que um LLM pode processar em uma única solicitação (ex.: GPT-4o: 128k).' }, // VERIFY
-    { term: 'Temperature', anchor: 'term-temperature-and-top-p', description: 'Ajuste que controla a aleatoriedade: baixo (0.0) = previsível, alto (1.0) = criativo.' }, // VERIFY
+    { term: 'Context Window', anchor: 'term-context-window', description: 'O número máximo de tokens que um LLM pode processar em uma única solicitação.' }, // VERIFY
+    { term: 'Temperature', anchor: 'term-temperature', description: 'Ajuste que controla a aleatoriedade: baixo (0.0) = previsível, alto (1.0) = criativo.' }, // VERIFY
     { term: 'Zero-Shot Prompting', anchor: 'term-zero-shot-prompting', description: 'Pedir ao modelo que realize uma tarefa sem nenhum exemplo — a abordagem base.' }, // VERIFY
-    { term: 'Tool Calling', anchor: 'term-tool-calling', description: 'Permitir que um LLM chame APIs externas, execute código ou acione ações.' }, // VERIFY
+    { term: 'Tool Calling', anchor: 'term-tool-call', description: 'Permitir que um LLM chame APIs externas, execute código ou acione ações.' }, // VERIFY
     { term: 'Guardrails', anchor: 'term-guardrails', description: 'Sistemas de segurança que filtram entradas e saídas nocivas para prevenir uso indevido.' }, // VERIFY
-    { term: 'LLM Evaluation', anchor: 'term-llm-evaluation', description: 'Medir a qualidade do modelo usando benchmarks, avaliações humanas ou métricas automáticas.' }, // VERIFY
+    { term: 'LLM Evaluation', anchor: 'term-evals-evaluation-suite', description: 'Medir a qualidade do modelo usando benchmarks, avaliações humanas ou métricas automáticas.' }, // VERIFY
     { term: 'Prompt Engineering', anchor: 'term-prompt-engineering', description: 'A arte de escrever instruções precisas para obter respostas exatas e úteis de modelos de IA.' }, // VERIFY
-    { term: 'Multi-Agent Systems', anchor: 'term-multi-agent-systems', description: 'Múltiplos agentes de IA independentes trabalhando em paralelo ou em sequência para resolver problemas complexos.' }, // VERIFY
+    { term: 'Multi-Agent Systems', anchor: 'term-multi-agent-system', description: 'Múltiplos agentes de IA independentes trabalhando em paralelo ou em sequência para resolver problemas complexos.' }, // VERIFY
     { term: 'Context Engineering', anchor: 'term-context-engineering', description: 'Estruturar estrategicamente a janela de contexto para priorizar informações importantes.' }, // VERIFY
-    { term: 'Latency', anchor: 'term-latency', description: 'O tempo de espera entre enviar um prompt e receber a resposta completa.' }, // VERIFY
-    { term: 'Cost Optimization', anchor: 'term-cost-optimization', description: 'Técnicas como seleção de modelo, cache de prompts e processamento em lote para reduzir o gasto.' }, // VERIFY
+    { term: 'Latency', anchor: 'term-monitoring', description: 'O tempo de espera entre enviar um prompt e receber a resposta completa.' }, // VERIFY
+    { term: 'Cost Optimization', anchor: 'term-token', description: 'Técnicas como seleção de modelo, cache de prompts e processamento em lote para reduzir o gasto.' }, // VERIFY
   ],
 }
 
@@ -846,14 +846,18 @@ function renderInlineLinksNoBold(text: string, lang: Language = 'en') {
   })
 }
 
-function GlossaryTermCard({ row, lang, pathIds }: { row: { [key: string]: string }; lang: Language; pathIds?: string[] }) {
-  const termId = slugifyTermId(row['Term'] || '')
+function GlossaryTermCard({ row, columns, lang, pathIds }: { row: { [key: string]: string }; columns: string[]; lang: Language; pathIds?: string[] }) {
+  // Column names are localized, so cells are read by column position.
+  const [nameCol = 'Term', defCol = 'What it means', sourceCol = 'Sources & references'] = columns
+  // Some locales keep the English row keys under localized column headers.
+  const name = row[nameCol] ?? row['Term'] ?? ''
+  const termId = slugifyTermId(row['termEn'] || name)
   // No hover:border on this card — it has no link or handler, and the hover response
   // read as "clickable" to readers, producing dead clicks.
   return (
     <div id={termId} className="border border-primary/15 rounded-xl p-5 mb-3 scroll-mt-24">
       {/* Term name */}
-      <h3 className="font-bold text-text-primary text-base mb-2">{row['Term']}</h3>
+      <h3 className="font-bold text-text-primary text-base mb-2">{name}</h3>
 
       {/* Learning path badges */}
       {pathIds && pathIds.length > 0 && (
@@ -873,7 +877,7 @@ function GlossaryTermCard({ row, lang, pathIds }: { row: { [key: string]: string
 
       {/* Answer-first definition */}
       <div className="text-sm text-text-secondary leading-relaxed mb-3">
-        {renderInlineLinks(row['What it means'] ?? '', lang)}
+        {renderInlineLinks(row[defCol] ?? row['What it means'] ?? '', lang)}
       </div>
 
       {/* Example callout box */}
@@ -937,14 +941,14 @@ function GlossaryTermCard({ row, lang, pathIds }: { row: { [key: string]: string
 
       {/* Sources */}
       <p className="text-xs text-text-secondary/50 mt-2 pt-2 border-t border-primary/10">
-        {renderInlineLinks(row['Sources & references'] ?? '', lang)}
+        {renderInlineLinks(row[sourceCol] ?? row['Sources & references'] ?? '', lang)}
       </p>
     </div>
   )
 }
 
-function LearningPathCard({ path }: { path: LearningPath }) {
-  const base = '/prompt-engineering/prompt-engineering-glossary'
+function LearningPathCard({ path, lang, termIds }: { path: LearningPath; lang: Language; termIds: Set<string> }) {
+  const base = `${lang === 'en' ? '' : `/${lang}`}/prompt-engineering/prompt-engineering-glossary`
   return (
     <div className={`border rounded-xl p-5 ${path.color.card} transition-colors`}>
       <div className="flex items-start justify-between gap-3 mb-2">
@@ -975,7 +979,9 @@ function LearningPathCard({ path }: { path: LearningPath }) {
           return (
             <li key={term} className="flex items-center gap-2 text-sm">
               <span className={`flex-shrink-0 w-5 h-5 rounded-full flex items-center justify-center text-xs font-bold text-white ${path.color.dot}`}>{i + 1}</span>
-              <a href={`${base}#${anchor}`} className="text-primary hover:text-primary/80 transition-colors">{term}</a>
+              {termIds.has(anchor)
+                ? <a href={`${base}#${anchor}`} className="text-primary hover:text-primary/80 transition-colors">{term}</a>
+                : <span className="text-text-secondary">{term}</span>}
             </li>
           )
         })}
@@ -1140,7 +1146,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, slug, isGlossary, te
       {isGlossary && section.rows ? (
         <div className="space-y-0 mt-4">
           {section.rows.map((row, i) => (
-            <GlossaryTermCard key={i} row={row} lang={lang} pathIds={termPathMap?.get(row['Term'] ?? '') ?? []} />
+            <GlossaryTermCard key={i} row={row} columns={section.columns ?? []} lang={lang} pathIds={termPathMap?.get(row['termEn'] ?? '') ?? []} />
           ))}
         </div>
       ) : section.itemHeadings && section.rows && section.columns ? (
@@ -1686,7 +1692,7 @@ function PromptEngineeringPostContent({ slug, initialLang, articleData, availabl
                     .reduce((sum, section) => {
                       if (!section.rows) return sum
                       return sum + section.rows.filter(row =>
-                        row['Term']?.toLowerCase?.().includes(query)
+                        (row[section.columns?.[0] ?? 'Term'] ?? row['Term'])?.toLowerCase().includes(query)
                       ).length
                     }, 0)
                   return totalMatches === 0
@@ -1750,14 +1756,15 @@ function PromptEngineeringPostContent({ slug, initialLang, articleData, availabl
           Object.values(article.sections).forEach(section => {
             if (!section.rows) return
             section.rows.forEach(row => {
-              const term = row['Term'] || ''
+              const term = row[section.columns?.[0] ?? 'Term'] || row['Term'] || ''
               const letter = term.charAt(0).toUpperCase()
               if (/[A-Z]/.test(letter) && !alphaIndex[letter]) {
-                alphaIndex[letter] = slugifyTermId(term)
+                alphaIndex[letter] = slugifyTermId(row['termEn'] || term)
               }
             })
           })
           const ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')
+          const termIds = new Set(Object.values(article.sections).flatMap(section => (section.rows ?? []).map(row => slugifyTermId(row['termEn'] ?? ''))))
           return (
             <>
               {/* Learning Paths section */}
@@ -1766,7 +1773,7 @@ function PromptEngineeringPostContent({ slug, initialLang, articleData, availabl
                   <h2 className="text-2xl sm:text-3xl font-bold text-text-primary mb-2">Learning Paths</h2>
                   <p className="text-text-secondary text-sm mb-6">Curated term sequences — follow a path to build expertise in one area.</p>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    {LEARNING_PATHS.map(path => <LearningPathCard key={path.id} path={path} />)}
+                    {LEARNING_PATHS.map(path => <LearningPathCard key={path.id} path={path} lang={lang} termIds={termIds} />)}
                   </div>
                 </section>
               )}
@@ -1785,7 +1792,7 @@ function PromptEngineeringPostContent({ slug, initialLang, articleData, availabl
                         // the reason text did nothing.
                         <li key={rank}>
                           <a
-                            href={lang === 'en' ? `/prompt-engineering/prompt-engineering-glossary#${anchor}` : `/${lang}/prompt-engineering/prompt-engineering-glossary#${anchor}`}
+                            href={!termIds.has(anchor) ? undefined : lang === 'en' ? `/prompt-engineering/prompt-engineering-glossary#${anchor}` : `/${lang}/prompt-engineering/prompt-engineering-glossary#${anchor}`}
                             className="flex gap-4 items-start p-4 border border-border rounded-xl hover:border-primary/30 transition-colors group"
                           >
                             <span className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/10 text-primary font-bold text-sm flex items-center justify-center">{rank}</span>
@@ -1968,7 +1975,7 @@ function PromptEngineeringPostContent({ slug, initialLang, articleData, availabl
             if (slug === 'prompt-engineering-glossary') {
               Object.values(article.sections).forEach(section => {
                 section.rows?.forEach(row => {
-                  if (row['Term']) termPathMap.set(row['Term'], getTermPaths(row['Term']))
+                  if (row['termEn']) termPathMap.set(row['termEn'], getTermPaths(row['termEn']))
                 })
               })
             }
@@ -1996,14 +2003,14 @@ function PromptEngineeringPostContent({ slug, initialLang, articleData, availabl
                 // Apply search filter
                 if (isSearching) {
                   filteredRows = filteredRows.filter(row =>
-                    row['Term']?.toLowerCase?.().includes(query)
+                    (row[section.columns?.[0] ?? 'Term'] ?? row['Term'])?.toLowerCase().includes(query)
                   )
                 }
 
                 // Apply path filter (level / domain)
                 if (hasPathFilters) {
                   filteredRows = filteredRows.filter(row => {
-                    const paths = termPathMap.get(row['Term'] ?? '') ?? []
+                    const paths = termPathMap.get(row['termEn'] ?? '') ?? []
                     return paths.some(p => activePathIds.has(p))
                   })
                 }

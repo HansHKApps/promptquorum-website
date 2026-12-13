@@ -1,0 +1,312 @@
+
+## 2026-12-13 (vs origin/main)
+- Each term has a short practical definition and reference links
+- The FAQ answers common questions, including ReAct, prompt chaining, Chain-of-Thought and Directional Stimulus Prompting, with examples
+- [PromptingGuide LLM](https://www.promptingguide.ai/introduction/basics), [AWS Guide](https://aws.amazon.com/what-is/large-language-model/), [ClipboardAI Glossary](https://www.clipboard-ai.com/blog/ai-glossary)
+- [Maximum number of tokens the model can consider at once](/prompt-engineering/context-windows-explained-why-ai-forgets), including system prompt, conversation history and retrieved documents; input beyond the limit is rejected, cut off or dropped, depending on the application. Limits differ by model
+- [Zendesk Glossary](https://www.zendesk.com/blog/generative-ai-glossary/), [LearnPrompting](https://learnprompting.org/vocabulary/hallucination), [Infomineo Best Practices](https://infomineo.com/artificial-intelligence/prompt-engineering-techniques-examples-best-practices-guide/)
+- [Including a small number of input-output examples in the prompt so the model can infer the desired pattern, format, or style](/prompt-engineering/zero-shot-vs-few-shot) before handling the real query.
+- [PromptingGuide Few-shot](https://www.promptingguide.ai/techniques/fewshot), [LearnPrompting](https://learnprompting.org/docs/basics/few_shot), [Dev.to Patterns](https://dev.to/qvfagundes/prompt-engineering-patterns-from-zero-shot-to-chain-of-thought-reasoning-1noh)
+- [LearnPrompting Roles](https://learnprompting.org/docs/basics/roles), [PromptingGuide Basics](https://www.promptingguide.ai/introduction/basics), [DecodeTheFuture 2026](https://decodethefuture.org/en/prompt-engineering/)
+- [Breaking a complex task into a sequence of smaller prompts where each output feeds the next step](/prompt-engineering/prompt-chaining); improves control, debuggability, and often quality for long workflows.
+- [PromptingGuide ToT](https://www.promptingguide.ai/techniques/tot), [Yao et al. – Tree of Thoughts](https://arxiv.org/abs/2305.10601), [ClipboardAI Glossary](https://www.clipboard-ai.com/blog/ai-glossary)
+- [Decoding parameter (often between 0 and 2) that controls randomness](/prompt-engineering/temperature-and-top-p-control-ai-creativity): low values give stable, factual answers, while higher values produce more diverse and creative outputs.
+- [Architecture where relevant documents are retrieved from a knowledge base and injected into the prompt](/prompt-engineering/rag-explained) so the model answers based on current, grounded data rather than training alone.
+- Model weights are downloadable but may be restricted by license (e.g., Llama 3.1 Community License). Unlike proprietary models where weights are kept private, open-weights models allow organizations to download, inspect, fine-tune, and self-host them, enabling full control and customization.
+- [Meta – LLaMA Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE), [Mistral AI – License](https://mistral.ai/terms), [Wikipedia – Open-weights models](https://en.wikipedia.org/wiki/Large_language_model)
+- Low-Rank Adaptation: instead of updating all weights, LoRA trains a small set of adapter parameters, which lowers memory and compute needs compared with full fine-tuning and makes it practical on consumer GPUs. QLoRA adds 4-bit quantization to reduce VRAM needs further.
+- GPU memory that holds the model during inference and fine-tuning. Weight-only estimate: a 70B-parameter model takes about 140 GB at 16-bit and about 35–40 GB at 4-bit; an 8B model takes about 4–5 GB at 4-bit. Context and runtime overhead come on top.
+- MCP (Model Context Protocol)
+- Open standard for connecting AI applications to external data sources, tools and workflows through a common interface, so one integration can work with many clients.
+- [Model Context Protocol – Introduction](https://modelcontextprotocol.io/introduction)
+- Numerical vectors that represent text or other data so that items with similar meaning lie close together; used for semantic search and RAG.
+- [PromptingGuide – RAG](https://www.promptingguide.ai/techniques/rag), [AWS – Vector databases](https://aws.amazon.com/what-is/vector-databases/)
+- Experiment where two or more prompt variants (or models) are run on the same tasks or live traffic to see which yields higher quality, safety, or business metrics. PromptQuorum sends one prompt to several models so you can compare the answers side by side.
+- [Technique that generates multiple independent reasoning chains (often via CoT) at higher temperature, then selects the most frequent or majority-voted final answer](/prompt-engineering/self-consistency-prompting) to improve reliability on arithmetic, commonsense, or ambiguous tasks. PromptQuorum\'s
+- Technique that adds a short hint for each input, such as keywords, to steer the model toward the desired output. In the [original paper](https://arxiv.org/abs/2302.11520), a small trained policy model writes the hints and the LLM itself is not changed.
+- What does "prompt" mean in AI?
+- A prompt is the input you give an AI model: an instruction, a question, examples or documents. The model generates its answer from it. A clear prompt states the task, the context, the constraints and the output format you want.
+- How does ReAct prompting work?
+- ReAct (Reasoning + Acting) makes the model alternate between a Thought (what to do next), an Action (a tool call such as a search) and an Observation (the tool result) until it can answer. Example: Thought: I need the year the ReAct paper appeared. Action: search[ReAct paper]. Observation: arXiv 221
+- What is prompt chaining? Can you give an example?
+- [Prompt chaining](/prompt-engineering/prompt-chaining) splits a task into several prompts, and each output becomes input for the next. Example: prompt 1 extracts the key complaints from customer emails, prompt 2 groups them by topic, prompt 3 drafts a summary for the team. You can check each step on
+- What is Chain-of-Thought prompting? Can you give an example?
+- Chain-of-Thought (CoT) asks the model to work through intermediate steps before the final answer. Example: "A shop has 23 apples, uses 20 and buys 6. How many apples are left? Think step by step." The model writes 23 − 20 = 3, then 3 + 6 = 9, then answers 9. Longer answers use more tokens.
+- What is Directional Stimulus Prompting?
+- Directional Stimulus Prompting gives the model a hint for the specific input, for example keywords a summary should cover. Example: "Summarize this article. Hint: merger, job cuts, 2027." In the [original paper](https://arxiv.org/abs/2302.11520) a small trained model generates these hints.
+- **Dieses Glossar erklärt über 100 Prompt-Engineering-Begriffe auf Deutsch.** Die kurzen Definitionen decken grundlegende Konzepte (Tokens, Prompts, Chain-of-Thought) ebenso ab wie moderne Patterns (Multi-Agent-Systeme, Graph-RAG, agentic Workflows). Jeder Eintrag enthält praktische Erklärungen für E
+- **Für den deutschsprachigen Raum:** Ergänzend zu den Definitionen finden Sie unten Hinweise zu DSGVO, EU AI Act und zum Einsatz in Unternehmen und Verwaltung. Diese Hinweise sind keine Rechtsberatung.
+- **Bezug zum DACH-Raum:** Hinweise zu DSGVO und EU AI Act, Einsatz in Unternehmen und Verwaltung
+- **Verlinkung zu PromptQuorum-Artikeln** für ausgewählte Glossarbegriffe mit vollständigen Guides
+- **Häufige Fragen** mit Beispielen zu ReAct, Prompt Chaining und Chain-of-Thought
+- Jeder Begriff hat eine kurze, praktische Definition und Links zu Quellen
+- Ausgewählte Glossarbegriffe sind verlinkt zu dedizierten PromptQuorum Prompt-Engineering-Hub-Artikeln für vertieftes Verständnis
+- Die FAQ beantworten häufige Fragen mit Beispielen, etwa zu ReAct, Prompt Chaining, Chain-of-Thought und Directional Stimulus Prompting
+- Hinweise für den DACH-Raum: DSGVO und EU AI Act (keine Rechtsberatung)
+- **DSGVO:** Wer personenbezogene Daten an ein Cloud-LLM sendet, braucht eine Rechtsgrundlage und in der Regel einen Auftragsverarbeitungsvertrag; bei hohem Risiko auch eine Datenschutz-Folgenabschätzung. Lokale Modelle, etwa über Ollama, halten die Verarbeitung auf eigener Hardware.
+- **EU AI Act:** Für Hochrisiko-Systeme nach Anhang III (etwa HR oder Strafjustiz) gelten die zusätzlichen Pflichten ab dem 2. Dezember 2027. Prompt Engineering für diese Bereiche erfordert Dokumentation und Audit-Trails.
+- **Einsatz in Unternehmen:** Typische Aufgaben sind Kundenservice, Code-Unterstützung und interne Automatisierung. Legen Sie dafür eigene Qualitäts- und Freigaberegeln fest.
+- **Öffentlicher Sektor:** Bei Behördenanwendungen sollten Prompts, Modellversionen und Testergebnisse dokumentiert und nachvollziehbar sein.
+- **Wissenschaftliche Arbeit:** Halten Sie Quellen, Modellversionen und Prompts fest, damit Ergebnisse nachvollziehbar bleiben.
+- **Datenschutz first:** Verwenden Sie für sensible Daten (Patientendaten, Finanzinformationen, Kundendaten) nur lokale Modelle (Ollama mit Mistral, LLaMA) oder selbstverwaltete Instanzen. Bei Cloud-Diensten prüfen Sie vorher Rechtsgrundlage, Auftragsverarbeitungsvertrag und, bei hohem Risiko, eine Da
+- **Dokumentation:** Speichern Sie Prompts, Einstellungen und Evaluierungsergebnisse versioniert wie Code. Das erleichtert Prüfungen und Audits, ersetzt aber keine rechtliche Bewertung.
+- **Enterprise-Standards:** Planen Sie Reproduzierbarkeit, Fehleranalyse und Root-Cause-Dokumentation ein. Chain-of-Thought und ReAct-Patterns helfen, Entscheidungspfade transparent zu machen.
+- **Regulatorische Termine:** Die Hochrisiko-Pflichten des EU AI Act für eigenständige Anhang-III-Systeme wurden auf den 2. Dezember 2027 verschoben; Transparenzpflichten wurden nicht verschoben. Beginnen Sie früh mit Dokumentation und Risikobewertung, etwa für Personalauswahl oder Kreditvergabe.
+- Die DSGVO regelt den Umgang mit personenbezogenen Daten. Prüfen Sie: (1) Rechtsgrundlage und Zweck der Verarbeitung. (2) Auftragsverarbeitungsvertrag mit dem Cloud-Anbieter oder Betrieb lokaler Modelle, etwa über Ollama. (3) Datenschutz-Folgenabschätzung bei hohem Risiko. (4) Zugriffe, Löschung und 
+- Das hängt von den Daten und Verträgen ab, nicht vom Modellnamen allein: (1) **Cloud:** Prüfen Sie Auftragsverarbeitungsvertrag, Speicherort und Trainingsnutzung beim jeweiligen Anbieter. (2) **Lokal:** Offene Modelle über Ollama auf eigenen Servern halten die Verarbeitung im Haus. (3) **Hybrid:** Cl
+- Schulen Sie in vier Schritten: (1) Grundlagen wie Chain-of-Thought, Few-Shot, RAG und Evaluierung. (2) Praktische Übungen an echten Aufgaben, mit mehreren Modellen und Fehleranalyse. (3) Dokumentierte Vorlagen, Datenschutzregeln und Prompt-Versionierung. (4) Regelmäßige Reviews, denn Prompts sind ni
+- Der EU AI Act ordnet Anwendungen nach Risiko: (1) **Geringes Risiko:** wenige Pflichten, teils Transparenzpflichten, etwa bei Chatbots. (2) **Hohes Risiko** (etwa Personalauswahl, Kreditvergabe): Risikomanagement, Dokumentation, Tests und menschliche Aufsicht. (3) **Verboten** sind unter anderem Emo
+- Was bedeutet „Prompt“ in der KI?
+- Ein Prompt ist die Eingabe an ein KI-Modell: eine Anweisung, eine Frage, Beispiele oder Dokumente. Daraus erzeugt das Modell seine Antwort. Ein klarer Prompt nennt Aufgabe, Kontext, Einschränkungen und das gewünschte Ausgabeformat.
+- Wie funktioniert ReAct-Prompting?
+- Bei ReAct (Reasoning + Acting) wechselt das Modell zwischen Gedanke (nächster Schritt), Aktion (Werkzeugaufruf, etwa eine Suche) und Beobachtung (Ergebnis), bis es antworten kann. Beispiel: Gedanke: Ich brauche das Jahr der ReAct-Arbeit. Aktion: search[ReAct paper]. Beobachtung: arXiv 2210.03629, 20
+- Was ist Prompt Chaining? Gibt es Beispiele?
+- [Prompt Chaining](/de/prompt-engineering/prompt-chaining) zerlegt eine Aufgabe in mehrere Prompts, wobei jede Ausgabe in den nächsten Schritt eingeht. Beispiel: Prompt 1 zieht die Beschwerden aus Kunden-E-Mails, Prompt 2 gruppiert sie nach Themen, Prompt 3 entwirft eine Zusammenfassung für das Team.
+- Was ist Chain-of-Thought-Prompting, einfach erklärt?
+- Beim Chain-of-Thought-Prompting (CoT) löst das Modell Zwischenschritte, bevor es die Endantwort gibt. Beispiel: „Ein Laden hat 23 Äpfel, verbraucht 20 und kauft 6 dazu. Wie viele bleiben? Denke Schritt für Schritt.“ Das Modell rechnet 23 − 20 = 3, dann 3 + 6 = 9 und antwortet 9. Längere Antworten ko
+- Was ist Directional Stimulus Prompting?
+- Directional Stimulus Prompting gibt dem Modell einen Hinweis passend zur jeweiligen Eingabe, etwa Stichwörter, die eine Zusammenfassung abdecken soll. Beispiel: „Fasse den Artikel zusammen. Hinweis: Fusion, Stellenabbau, 2027.“ In der [Originalarbeit](https://arxiv.org/abs/2302.11520) erzeugt ein kl
+- [PromptingGuide – LLM Grundlagen](https://www.promptingguide.ai/introduction/basics), [AWS – Large Language Models](https://aws.amazon.com/what-is/large-language-model/), [ClipboardAI Glossar](https://www.clipboard-ai.com/blog/ai-glossary)
+- Maximale Anzahl von Tokens, die ein Modell gleichzeitig verarbeiten kann — einschließlich System-Prompt, Gesprächsverlauf, abgerufener Dokumente und Tool-Ausgaben. Die Überschreitung dieser Grenze führt je nach Anwendung zu Fehlern, abgeschnittenen oder ignorierten Inhalten. [Wichtig für RAG-Systeme
+- Selbstbewusstes, aber faktisch falsches oder erfundenes Output eines LLM — das Modell gibt die Antwort mit Sicherheit, obwohl sie nicht stimmt. Ursachen sind fehlender Kontext, mehrdeutige Prompts, oder eine Übergeneralisierung über die Trainingsdaten hinaus. Wirksam reduziert durch Grounding (Fact-
+- [Zendesk Glossar](https://www.zendesk.com/blog/generative-ai-glossary/), [LearnPrompting – Halluzinationen](https://learnprompting.org/vocabulary/hallucination), [Infomineo Best Practices](https://infomineo.com/artificial-intelligence/prompt-engineering-techniques-examples-best-practices-guide/)
+- Verfahren, bei dem Sie ein LLM mit autorisierten, aufgabenspezifischen Daten (Dokumente, Datenbankabfragen, Webseiten, proprietäre Wissensdatenbanken) versorgen. Das Modell antwortet basierend auf diesen echten Quellen statt nur auf Trainingsdaten. Hilft bei der Faktentreue; datenschutzrechtliche Pf
+- Sie geben dem Modell zwei bis fünf Beispielpaare aus Eingabe und gewünschter Ausgabe mit, damit es Muster, Tonalität und Format übernimmt. In der Praxis eine sehr wirksame Maßnahme, wenn die Ausgabe einem festen Schema folgen soll.
+- [PromptingGuide Few-shot](https://www.promptingguide.ai/techniques/fewshot), [LearnPrompting](https://learnprompting.org/docs/basics/few_shot), [Dev.to Patterns](https://dev.to/qvfagundes/prompt-engineering-patterns-from-zero-shot-to-chain-of-thought-reasoning-1noh)
+- [LearnPrompting Roles](https://learnprompting.org/docs/basics/roles), [PromptingGuide Basics](https://www.promptingguide.ai/introduction/basics), [DecodeTheFuture 2026](https://decodethefuture.org/en/prompt-engineering/)
+- [PromptingGuide ToT](https://www.promptingguide.ai/techniques/tot), [Yao et al. – Tree of Thoughts](https://arxiv.org/abs/2305.10601), [ClipboardAI Glossary](https://www.clipboard-ai.com/blog/ai-glossary)
+- Sampling-Parameter, der die Zufälligkeit der Ausgabe steuert. Niedrige Werte (0 bis 0,3) liefern weitgehend gleichbleibende Antworten für Extraktion und Klassifikation, höhere Werte (0,7 bis 1,0) mehr Variation für kreative Aufgaben.
+- Architektur, die vor der Generierung passende Dokumente aus einer externen Wissensbasis abruft und in den Prompt einfügt. So antwortet das Modell auf Basis Ihrer eigenen, aktuellen Daten statt allein aus dem Trainingswissen — ein wirksames Mittel gegen Halluzinationen.
+- Die Modellgewichte stehen zum Download bereit, können aber lizenzrechtlich eingeschränkt sein (etwa durch die Llama 3.1 Community License). Anders als bei proprietären Modellen können Organisationen sie herunterladen, prüfen, feinabstimmen und selbst hosten — mit voller Kontrolle.
+- [Meta – LLaMA Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE), [Mistral AI – License](https://mistral.ai/terms), [Wikipedia – Open-weights models](https://en.wikipedia.org/wiki/Large_language_model)
+- Low-Rank-Adaptation: Statt aller Gewichte trainiert LoRA nur einen kleinen Satz von Adapterparametern. Das senkt den Speicher- und Rechenbedarf gegenüber vollständigem Fine-Tuning und macht es auf Consumer-GPUs praktikabel. QLoRA ergänzt 4-Bit-Quantisierung und senkt den VRAM-Bedarf weiter.
+- Grafikspeicher, der das Modell bei Inferenz und Fine-Tuning hält. Schätzung nur für die Gewichte: Ein 70B-Modell belegt bei 16 Bit etwa 140 GB und bei 4 Bit etwa 35–40 GB; ein 8B-Modell bei 4 Bit etwa 4–5 GB. Kontext und Laufzeit kommen hinzu.
+- MCP (Model Context Protocol)
+- Offener Standard, der KI-Anwendungen über eine einheitliche Schnittstelle mit externen Datenquellen, Werkzeugen und Abläufen verbindet, sodass eine Integration mit vielen Clients funktionieren kann.
+- [Model Context Protocol – Introduction](https://modelcontextprotocol.io/introduction)
+- Zahlenvektoren, die Text oder andere Daten so darstellen, dass Inhalte mit ähnlicher Bedeutung nah beieinanderliegen; Grundlage für semantische Suche und RAG.
+- [PromptingGuide – RAG](https://www.promptingguide.ai/techniques/rag), [AWS – Vector databases](https://aws.amazon.com/what-is/vector-databases/)
+- Technik, die zu jeder Eingabe einen kurzen Hinweis ergänzt, etwa Stichwörter, um das Modell zur gewünschten Ausgabe zu lenken. In der [Originalarbeit](https://arxiv.org/abs/2302.11520) erzeugt ein kleines trainiertes Policy-Modell die Hinweise; das LLM selbst bleibt unverändert.
+- Cada término tiene una definición práctica breve y enlaces de referencia
+- Las preguntas frecuentes explican con ejemplos temas como ReAct, prompt chaining, Chain-of-Thought y Directional Stimulus Prompting
+- [PromptingGuide LLM](https://www.promptingguide.ai/introduction/basics), [AWS Guide](https://aws.amazon.com/what-is/large-language-model/), [ClipboardAI Glossary](https://www.clipboard-ai.com/blog/ai-glossary)
+- [Número máximo de tokens que el modelo puede considerar a la vez](/prompt-engineering/context-windows-explained-why-ai-forgets), incluidos el system prompt, el historial y los documentos recuperados. Según la aplicación, la entrada que supera el límite se rechaza, se corta o se descarta. Los límites
+- [Zendesk Glossary](https://www.zendesk.com/blog/generative-ai-glossary/), [LearnPrompting](https://learnprompting.org/vocabulary/hallucination)
+- [PromptingGuide Few-shot](https://www.promptingguide.ai/techniques/fewshot), [LearnPrompting](https://learnprompting.org/docs/basics/few_shot)
+- [LearnPrompting Roles](https://learnprompting.org/docs/basics/roles), [PromptingGuide Basics](https://www.promptingguide.ai/introduction/basics)
+- [PromptingGuide ToT](https://www.promptingguide.ai/techniques/tot), [Yao et al. – Tree of Thoughts](https://arxiv.org/abs/2305.10601)
+- Low-Rank Adaptation: en lugar de actualizar todos los pesos, LoRA entrena un pequeño conjunto de parámetros adaptadores. Así necesita menos memoria y cómputo que el fine-tuning completo y resulta viable en GPU de consumo. QLoRA añade cuantización de 4 bits para reducir aún más la VRAM.
+- Memoria de la GPU que aloja el modelo durante la inferencia y el fine-tuning. Estimación solo de pesos: un modelo de 70B ocupa unos 140 GB en 16 bits y unos 35–40 GB en 4 bits; uno de 8B, unos 4–5 GB en 4 bits. El contexto y el entorno de ejecución suman aparte.
+- [Meta – LLaMA Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE), [Mistral AI – License](https://mistral.ai/terms)
+- MCP (Model Context Protocol)
+- Estándar abierto para conectar aplicaciones de IA con fuentes de datos, herramientas y flujos externos mediante una interfaz común, de modo que una integración sirva para muchos clientes.
+- [Model Context Protocol – Introduction](https://modelcontextprotocol.io/introduction)
+- Vectores numéricos que representan texto u otros datos de forma que los contenidos con significado parecido quedan cerca; se usan en búsqueda semántica y RAG.
+- [PromptingGuide – RAG](https://www.promptingguide.ai/techniques/rag), [AWS – Vector databases](https://aws.amazon.com/what-is/vector-databases/)
+- Técnica que añade a cada entrada una pista breve, como palabras clave, para orientar al modelo hacia la salida deseada. En el [artículo original](https://arxiv.org/abs/2302.11520), un pequeño modelo entrenado genera las pistas y el LLM no se modifica.
+- ¿Qué significa «prompt» en IA?
+- Un prompt es la entrada que das a un modelo de IA: una instrucción, una pregunta, ejemplos o documentos. A partir de él, el modelo genera su respuesta. Un prompt claro indica la tarea, el contexto, las restricciones y el formato de salida.
+- ¿Cómo funciona el prompting ReAct?
+- Con ReAct (Reasoning + Acting), el modelo alterna Pensamiento (qué hacer), Acción (llamar una herramienta, por ejemplo una búsqueda) y Observación (el resultado) hasta poder responder. Ejemplo: Pensamiento: necesito el año del artículo de ReAct. Acción: search[ReAct paper]. Observación: arXiv 2210.0
+- ¿Qué es el prompt chaining? ¿Hay un ejemplo?
+- El [prompt chaining](/es/prompt-engineering/prompt-chaining) divide una tarea en varios prompts y cada salida alimenta el siguiente. Ejemplo: el primero extrae las quejas de correos de clientes, el segundo las agrupa por tema y el tercero redacta un resumen para el equipo. Puedes revisar cada paso, 
+- ¿Qué es Chain-of-Thought? ¿Hay un ejemplo?
+- Chain-of-Thought (CoT) pide al modelo resolver pasos intermedios antes de la respuesta final. Ejemplo: «Una tienda tiene 23 manzanas, usa 20 y compra 6. ¿Cuántas quedan? Piensa paso a paso». El modelo calcula 23 − 20 = 3, luego 3 + 6 = 9 y responde 9. Las respuestas largas consumen más tokens.
+- ¿Qué es Directional Stimulus Prompting?
+- Directional Stimulus Prompting da al modelo una pista adaptada a cada entrada, como las palabras clave que debe cubrir un resumen. Ejemplo: «Resume este artículo. Pista: fusión, despidos, 2027». En el [artículo original](https://arxiv.org/abs/2302.11520), un pequeño modelo entrenado genera esas pist
+- لكل مصطلح تعريف عملي قصير وروابط مرجعية
+- تشرح الأسئلة الشائعة بأمثلة موضوعات مثل ReAct وتسلسل البرومبت وChain-of-Thought وDirectional Stimulus Prompting
+- [PromptingGuide LLM](https://www.promptingguide.ai/introduction/basics), [AWS Guide](https://aws.amazon.com/what-is/large-language-model/), [ClipboardAI Glossary](https://www.clipboard-ai.com/blog/ai-glossary)
+- [الحد الأقصى لعدد الرموز التي يستطيع النموذج مراعاتها في آن واحد](/prompt-engineering/context-windows-explained-why-ai-forgets)، بما في ذلك تعليمات النظام وسجل المحادثة والمستندات المسترجعة. وبحسب التطبيق، يُرفض ما يتجاوز الحد أو يُقتطع أو يُهمل. تختلف الحدود من نموذج إلى آخر وتصل إلى مليون رمز في ب
+- [Zendesk Glossary](https://www.zendesk.com/blog/generative-ai-glossary/), [LearnPrompting](https://learnprompting.org/vocabulary/hallucination)
+- [PromptingGuide Few-shot](https://www.promptingguide.ai/techniques/fewshot), [LearnPrompting](https://learnprompting.org/docs/basics/few_shot)
+- [LearnPrompting Roles](https://learnprompting.org/docs/basics/roles), [PromptingGuide Basics](https://www.promptingguide.ai/introduction/basics)
+- [PromptingGuide ToT](https://www.promptingguide.ai/techniques/tot), [Yao et al. – Tree of Thoughts](https://arxiv.org/abs/2305.10601)
+- التكيف منخفض الرتبة (LoRA): بدلا من تحديث كل الأوزان، يدرّب LoRA مجموعة صغيرة من معاملات المهايئ، فيحتاج إلى ذاكرة وحوسبة أقل من الضبط الدقيق الكامل ويصبح عمليا على معالجات GPU الاستهلاكية. ويضيف QLoRA تكميما بدقة 4 بت لخفض حاجة VRAM أكثر.
+- ذاكرة GPU التي تحمل النموذج أثناء الاستدلال والضبط الدقيق. تقدير للأوزان فقط: يشغل نموذج 70B نحو 140 GB بدقة 16 بت ونحو 35–40 GB بدقة 4 بت، ويشغل نموذج 8B نحو 4–5 GB بدقة 4 بت. ويُضاف إلى ذلك السياق وبيئة التشغيل.
+- [Meta – LLaMA Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE), [Mistral AI – License](https://mistral.ai/terms)
+- MCP (Model Context Protocol)
+- معيار مفتوح لربط تطبيقات الذكاء الاصطناعي بمصادر البيانات والأدوات وسير العمل الخارجية عبر واجهة موحدة، بحيث يعمل التكامل الواحد مع عملاء متعددين.
+- [Model Context Protocol – Introduction](https://modelcontextprotocol.io/introduction)
+- متجهات رقمية تمثل النصوص أو البيانات بحيث تتقارب المحتويات المتشابهة في المعنى، وتُستخدم في البحث الدلالي وRAG.
+- [PromptingGuide – RAG](https://www.promptingguide.ai/techniques/rag), [AWS – Vector databases](https://aws.amazon.com/what-is/vector-databases/)
+- أسلوب يضيف إلى كل مدخل تلميحا قصيرا، مثل كلمات مفتاحية، لتوجيه النموذج نحو المخرج المطلوب. في [الورقة الأصلية](https://arxiv.org/abs/2302.11520) يولّد نموذج سياسة صغير مدرَّب هذه التلميحات، ولا يتغير الـ LLM نفسه.
+- ما معنى «prompt» في الذكاء الاصطناعي؟
+- البرومبت هو ما تُدخله إلى نموذج الذكاء الاصطناعي: تعليمة أو سؤال أو أمثلة أو مستندات، ومنه يولّد النموذج إجابته. البرومبت الواضح يحدد المهمة والسياق والقيود وصيغة المخرج.
+- في ReAct (Reasoning + Acting) يتناوب النموذج بين «فكرة» (ما الخطوة التالية) و«إجراء» (استدعاء أداة مثل البحث) و«ملاحظة» (نتيجة الأداة) حتى يتمكن من الإجابة. مثال: فكرة: أحتاج سنة ورقة ReAct. إجراء: search[ReAct paper]. ملاحظة: arXiv 2210.03629، عام 2022. الإجابة: 2022. الأسلوب من [ورقة Yao وزملائه](
+- ما هو تسلسل البرومبت؟ هل من مثال؟
+- [تسلسل البرومبت](/ar/prompt-engineering/prompt-chaining) يقسم المهمة إلى عدة برومبتات، ويصبح مخرج كل خطوة مدخلا للتالية. مثال: الأول يستخرج الشكاوى من رسائل العملاء، والثاني يصنفها حسب الموضوع، والثالث يصوغ ملخصا للفريق. يمكنك فحص كل خطوة على حدة، مقابل استدعاءات أكثر للنموذج.
+- ما هو أسلوب Chain-of-Thought؟ هل من مثال؟
+- يطلب Chain-of-Thought (CoT) من النموذج حل خطوات وسيطة قبل الإجابة النهائية. مثال: «لدى متجر 23 تفاحة، استخدم 20 واشترى 6. كم بقي؟ فكّر خطوة بخطوة». يحسب النموذج 23 − 20 = 3 ثم 3 + 6 = 9 ويجيب 9. والإجابات الأطول تستهلك رموزا أكثر.
+- ما هو Directional Stimulus Prompting؟
+- يمنح هذا الأسلوب النموذج تلميحا يناسب كل مدخل، مثل الكلمات التي يجب أن يغطيها الملخص. مثال: «لخّص المقال. تلميح: اندماج، تسريح موظفين، 2027». في [الورقة الأصلية](https://arxiv.org/abs/2302.11520) يولّد نموذج صغير مدرَّب هذه التلميحات.
+- Cada termo tem uma definição prática curta e links de referência
+- As perguntas frequentes explicam com exemplos temas como ReAct, prompt chaining, Chain-of-Thought e Directional Stimulus Prompting
+- [PromptingGuide LLM](https://www.promptingguide.ai/introduction/basics), [AWS Guide](https://aws.amazon.com/what-is/large-language-model/), [ClipboardAI Glossary](https://www.clipboard-ai.com/blog/ai-glossary)
+- [Número máximo de tokens que o modelo pode considerar de uma vez](/prompt-engineering/context-windows-explained-why-ai-forgets), incluindo o system prompt, o histórico e os documentos recuperados. Conforme o aplicativo, a entrada acima do limite é rejeitada, cortada ou descartada. Os limites variam 
+- [Zendesk Glossary](https://www.zendesk.com/blog/generative-ai-glossary/), [LearnPrompting](https://learnprompting.org/vocabulary/hallucination)
+- [PromptingGuide Few-shot](https://www.promptingguide.ai/techniques/fewshot), [LearnPrompting](https://learnprompting.org/docs/basics/few_shot)
+- [LearnPrompting Roles](https://learnprompting.org/docs/basics/roles), [PromptingGuide Basics](https://www.promptingguide.ai/introduction/basics)
+- [PromptingGuide ToT](https://www.promptingguide.ai/techniques/tot), [Yao et al. – Tree of Thoughts](https://arxiv.org/abs/2305.10601)
+- Low-Rank Adaptation: em vez de atualizar todos os pesos, o LoRA treina um pequeno conjunto de parâmetros adaptadores. Isso exige menos memória e processamento do que o fine-tuning completo e o torna viável em GPUs de consumo. O QLoRA acrescenta quantização de 4 bits para reduzir ainda mais a VRAM.
+- Memória da GPU que mantém o modelo durante a inferência e o fine-tuning. Estimativa apenas dos pesos: um modelo de 70B ocupa cerca de 140 GB em 16 bits e cerca de 35–40 GB em 4 bits; um de 8B, cerca de 4–5 GB em 4 bits. Contexto e execução somam à parte.
+- [Meta – LLaMA Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE), [Mistral AI – License](https://mistral.ai/terms)
+- MCP (Model Context Protocol)
+- Padrão aberto para conectar aplicações de IA a fontes de dados, ferramentas e fluxos externos por uma interface comum, para que uma integração funcione com muitos clientes.
+- [Model Context Protocol – Introduction](https://modelcontextprotocol.io/introduction)
+- Vetores numéricos que representam texto ou outros dados de modo que conteúdos com significado parecido ficam próximos; usados em busca semântica e RAG.
+- [PromptingGuide – RAG](https://www.promptingguide.ai/techniques/rag), [AWS – Vector databases](https://aws.amazon.com/what-is/vector-databases/)
+- Técnica que acrescenta a cada entrada uma dica curta, como palavras-chave, para direcionar o modelo à saída desejada. No [artigo original](https://arxiv.org/abs/2302.11520), um pequeno modelo treinado gera as dicas e o LLM não é alterado.
+- O que significa "prompt" em IA?
+- Prompt é a entrada que você dá a um modelo de IA: uma instrução, uma pergunta, exemplos ou documentos. A partir dele o modelo gera a resposta. Um prompt claro informa a tarefa, o contexto, as restrições e o formato de saída.
+- Como funciona o prompting ReAct?
+- No ReAct (Reasoning + Acting), o modelo alterna Pensamento (o que fazer), Ação (chamar uma ferramenta, como uma busca) e Observação (o resultado) até conseguir responder. Exemplo: Pensamento: preciso do ano do artigo do ReAct. Ação: search[ReAct paper]. Observação: arXiv 2210.03629, 2022. Resposta: 
+- O que é prompt chaining? Há um exemplo?
+- O [prompt chaining](/pt/prompt-engineering/prompt-chaining) divide uma tarefa em vários prompts, e cada saída alimenta o seguinte. Exemplo: o primeiro extrai as reclamações de e-mails de clientes, o segundo as agrupa por tema e o terceiro redige um resumo para a equipe. Dá para revisar cada etapa, a
+- O que é Chain-of-Thought? Há um exemplo?
+- Chain-of-Thought (CoT) pede que o modelo resolva etapas intermediárias antes da resposta final. Exemplo: "Uma loja tem 23 maçãs, usa 20 e compra 6. Quantas sobram? Pense passo a passo." O modelo calcula 23 − 20 = 3, depois 3 + 6 = 9 e responde 9. Respostas longas consomem mais tokens.
+- O que é Directional Stimulus Prompting?
+- Directional Stimulus Prompting dá ao modelo uma dica adequada a cada entrada, como as palavras-chave que um resumo deve cobrir. Exemplo: "Resuma este artigo. Dica: fusão, demissões, 2027." No [artigo original](https://arxiv.org/abs/2302.11520), um pequeno modelo treinado gera essas dicas.
+- **Pour les entreprises françaises** : explications adaptées aux contextes réglementaires français (conformité RGPD, AI Act), pour les entreprises et les collectivités
+- Chaque terme a une définition pratique courte et des liens de référence
+- La FAQ explique avec des exemples ReAct, le prompt chaining, le Chain-of-Thought et le Directional Stimulus Prompting
+- [PromptingGuide LLM](https://www.promptingguide.ai/introduction/basics), [AWS Guide](https://aws.amazon.com/what-is/large-language-model/), [ClipboardAI Glossary](https://www.clipboard-ai.com/blog/ai-glossary)
+- [Nombre maximum de tokens que le modèle peut considérer simultanément](/prompt-engineering/context-windows-explained-why-ai-forgets), y compris le prompt système, l\'historique et les documents récupérés. Selon l\'application, ce qui dépasse la limite est refusé, tronqué ou ignoré. La limite varie s
+- [Zendesk Glossary](https://www.zendesk.com/blog/generative-ai-glossary/), [LearnPrompting](https://learnprompting.org/vocabulary/hallucination), [Infomineo Best Practices](https://infomineo.com/artificial-intelligence/prompt-engineering-techniques-examples-best-practices-guide/)
+- [Inclure un petit nombre d\'exemples d\'entrée/sortie dans le prompt afin que le modèle puisse déduire le motif, le format ou le style souhaité avant de traiter la requête réelle](/prompt-engineering/zero-shot-vs-few-shot).
+- [PromptingGuide Few-shot](https://www.promptingguide.ai/techniques/fewshot), [LearnPrompting](https://learnprompting.org/docs/basics/few_shot), [Dev.to Patterns](https://dev.to/qvfagundes/prompt-engineering-patterns-from-zero-shot-to-chain-of-thought-reasoning-1noh)
+- [LearnPrompting Roles](https://learnprompting.org/docs/basics/roles), [PromptingGuide Basics](https://www.promptingguide.ai/introduction/basics), [DecodeTheFuture 2026](https://decodethefuture.org/en/prompt-engineering/)
+- [Diviser une tâche complexe en une séquence de prompts plus petits, où chaque résultat alimente l\'étape suivante](/prompt-engineering/prompt-chaining); améliore le contrôle, la débugabilité et souvent la qualité pour les flux de travail longs.
+- [PromptingGuide ToT](https://www.promptingguide.ai/techniques/tot), [Yao et al. – Tree of Thoughts](https://arxiv.org/abs/2305.10601), [ClipboardAI Glossary](https://www.clipboard-ai.com/blog/ai-glossary)
+- [Paramètre de décodage (souvent entre 0 et 2) qui contrôle le caractère aléatoire](/prompt-engineering/temperature-and-top-p-control-ai-creativity) : les valeurs basses produisent des réponses stables et factuelles, tandis que les valeurs plus élevées génèrent des résultats plus divers et créatifs.
+- [Architecture où les documents pertinents sont récupérés d\'une base de connaissances et injectés dans le prompt](/prompt-engineering/rag-explained) afin que le modèle réponde en fonction de données actuelles et fondées plutôt que de s\'appuyer uniquement sur la formation.
+- [Meta – LLaMA Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE), [Mistral AI – License](https://mistral.ai/terms), [Wikipedia – Open-weights models](https://en.wikipedia.org/wiki/Large_language_model)
+- Low-Rank Adaptation : au lieu de mettre à jour tous les poids, LoRA entraîne un petit ensemble de paramètres adaptateurs. Il demande moins de mémoire et de calcul qu\'un fine-tuning complet et devient praticable sur des GPU grand public. QLoRA ajoute la quantification 4 bits pour réduire encore la V
+- Mémoire du GPU qui héberge le modèle pendant l\'inférence et le fine-tuning. Estimation pour les seuls poids : un modèle de 70B occupe environ 140 Go en 16 bits et environ 35–40 Go en 4 bits ; un modèle de 8B, environ 4–5 Go en 4 bits. Le contexte et l\'exécution s\'ajoutent.
+- MCP (Model Context Protocol)
+- Standard ouvert qui relie les applications d\'IA à des sources de données, des outils et des workflows externes par une interface commune, afin qu\'une intégration fonctionne avec de nombreux clients.
+- [Model Context Protocol – Introduction](https://modelcontextprotocol.io/introduction)
+- Vecteurs numériques qui représentent du texte ou d\'autres données de sorte que les contenus de sens proche soient voisins ; utilisés pour la recherche sémantique et le RAG.
+- [PromptingGuide – RAG](https://www.promptingguide.ai/techniques/rag), [AWS – Vector databases](https://aws.amazon.com/what-is/vector-databases/)
+- Expérience dans laquelle deux ou plusieurs variants de prompt (ou modèles) sont exécutés sur les mêmes tâches ou sur le trafic en direct pour voir lequel donne des métriques de qualité, sécurité ou métier supérieures. PromptQuorum envoie un même prompt à plusieurs modèles pour comparer leurs réponse
+- [Technique qui génère plusieurs chaînes de raisonnement indépendantes (souvent via CoT) à température plus élevée, puis sélectionne la réponse finale la plus fréquente ou par vote majoritaire](/prompt-engineering/self-consistency-prompting), pour améliorer la fiabilité sur les tâches arithmétiques, 
+- Technique qui ajoute à chaque entrée un court indice, par exemple des mots-clés, pour orienter le modèle vers la sortie voulue. Dans l\'[article d\'origine](https://arxiv.org/abs/2302.11520), un petit modèle entraîné génère les indices et le LLM n\'est pas modifié.
+- Comment l\'ingénierie de prompt s\'applique-t-elle au contexte réglementaire français (RGPD, AI Act) ?
+- En France et Europe, l\'ingénierie de prompt doit respecter le RGPD pour la gestion des données personnelles et le cadre AI Act pour les systèmes à risque. Cela signifie : éviter d\'injecter données sensibles sans consentement (RAG sécurisé), documenter les prompts système pour auditabilité, tester 
+- Selon vos exigences, vous pouvez utiliser des modèles Mistral (éditeur français), auto-héberger des modèles à poids ouverts via Ollama ou passer par une API cloud comme Claude. La conformité au RGPD dépend du contrat, du lieu de traitement et de votre usage, pas du seul nom du fournisseur. La struct
+- Que signifie « prompt » en IA ?
+- Un prompt est l\'entrée que vous donnez à un modèle d\'IA : instruction, question, exemples ou documents. Le modèle produit sa réponse à partir de cette entrée. Un prompt clair précise la tâche, le contexte, les contraintes et le format de sortie.
+- Comment fonctionne le prompting ReAct ?
+- Avec ReAct (Reasoning + Acting), le modèle alterne Pensée (que faire), Action (appel d\'outil, par exemple une recherche) et Observation (le résultat) jusqu\'à pouvoir répondre. Exemple : Pensée : il me faut l\'année de l\'article ReAct. Action : search[ReAct paper]. Observation : arXiv 2210.03629, 
+- Qu\'est-ce que le prompt chaining ? Un exemple ?
+- Le [prompt chaining](/fr/prompt-engineering/prompt-chaining) découpe une tâche en plusieurs prompts, chaque sortie alimentant le suivant. Exemple : le premier extrait les réclamations d\'e-mails clients, le deuxième les classe par thème, le troisième rédige une synthèse pour l\'équipe. Chaque étape 
+- Qu\'est-ce que le Chain-of-Thought ? Un exemple ?
+- Le Chain-of-Thought (CoT) demande au modèle de résoudre des étapes intermédiaires avant la réponse finale. Exemple : « Un magasin a 23 pommes, en utilise 20 et en achète 6. Combien en reste-t-il ? Raisonne étape par étape. » Le modèle calcule 23 − 20 = 3, puis 3 + 6 = 9, et répond 9. Les réponses lo
+- Qu\'est-ce que le Directional Stimulus Prompting ?
+- Il donne au modèle un indice adapté à chaque entrée, par exemple les mots-clés qu\'un résumé doit couvrir. Exemple : « Résume cet article. Indice : fusion, suppressions de postes, 2027. » Dans l\'[article d\'origine](https://arxiv.org/abs/2302.11520), un petit modèle entraîné génère ces indices.
+- **このグロッサリーは、プロンプトエンジニアリングの全体像を理解するための100以上の必須用語をカバーしています。** 基礎概念からエージェント・オーケストレーション、評価フレームワークまで。各用語には開発者とAI実践者向けの実践的な定義と、さらに詳しく学ぶための参考リンクを付けました。
+- **業務自動化：** カスタマーサポートの一次回答やドキュメント生成で、Chain-of-ThoughtやRAGを組み合わせる使い方があります。出力は人が確認する運用を組み込みます。
+- **製造・EC：** 技術文書の下書き、仕様書の多言語化、商品説明文の生成などが代表的な用途です。
+- FAQではReAct、プロンプトチェーン、Chain-of-Thought、Directional Stimulus Promptingなどを例付きで解説
+- - **敬語・丁寧語の使い分け：** 出力の形式（顧客向けor社内報告書）を明確に指定することで、トーンの一貫性を高める。企業ブランドに合わせたスタイルを固定
+- [PromptingGuide LLM](https://www.promptingguide.ai/introduction/basics), [AWS Guide](https://aws.amazon.com/what-is/large-language-model/), [ClipboardAI Glossary](https://www.clipboard-ai.com/blog/ai-glossary)
+- [モデルが一度に考慮できるトークンの最大数](/prompt-engineering/context-windows-explained-why-ai-forgets)で、システムプロンプト、会話履歴、検索した文書も含みます。上限を超えた入力は、アプリによって拒否、切り捨て、または除外されます。上限はモデルごとに異なり、一部のクラウドモデルでは100万トークンに達します（[Googleの長いコンテキストの解説](https://ai.google.dev/gemini-api/docs/long-context)）。
+- [Zendesk Glossary](https://www.zendesk.com/blog/generative-ai-glossary/), [LearnPrompting](https://learnprompting.org/vocabulary/hallucination), [Infomineo Best Practices](https://infomineo.com/artificial-intelligence/prompt-engineering-techniques-examples-best-practices-guide/)
+- [少数のインプット-アウトプット例をプロンプトに含めて、モデルが実際のクエリを処理する前に望ましいパターン、形式、スタイルを推論できるようにすること](/prompt-engineering/zero-shot-vs-few-shot)。
+- [PromptingGuide Few-shot](https://www.promptingguide.ai/techniques/fewshot), [LearnPrompting](https://learnprompting.org/docs/basics/few_shot), [Dev.to Patterns](https://dev.to/qvfagundes/prompt-engineering-patterns-from-zero-shot-to-chain-of-thought-reasoning-1noh)
+- [LearnPrompting Roles](https://learnprompting.org/docs/basics/roles), [PromptingGuide Basics](https://www.promptingguide.ai/introduction/basics), [DecodeTheFuture 2026](https://decodethefuture.org/en/prompt-engineering/)
+- [複雑なタスクを小さなプロンプトのシーケンスに分割し、各出力が次のステップに供給されるようにすること](/prompt-engineering/prompt-chaining)。これにより、制御、デバッグ可能性が向上し、長いワークフローの品質向上につながることが多いです。
+- [PromptingGuide ToT](https://www.promptingguide.ai/techniques/tot), [Yao et al. – Tree of Thoughts](https://arxiv.org/abs/2305.10601), [ClipboardAI Glossary](https://www.clipboard-ai.com/blog/ai-glossary)
+- [ランダム性を制御するデコーディングパラメータ（通常は0～2）](/prompt-engineering/temperature-and-top-p-control-ai-creativity)：低い値は安定した事実的な回答を提供し、高い値はより多様でクリエイティブな出力を生成します。
+- [ナレッジベースから関連ドキュメントを取得してプロンプトに挿入するアーキテクチャ](/prompt-engineering/rag-explained)により、モデルはトレーニングだけに頼らず、最新でグラウンディングされたデータに基づいて回答します。
+- モデルウェイトはダウンロード可能ですが、ライセンスによって制限される可能性があります（例：Llama 3.1 Community License）。ウェイトがプライベートに保たれる独占的モデルとは異なり、オープンウェイトモデルは組織がダウンロード、検査、ファインチューニング、および自己ホストすることを可能にし、完全な制御とカスタマイズを実現します。
+- [Meta – LLaMA Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE), [Mistral AI – License](https://mistral.ai/terms), [Wikipedia – Open-weights models](https://en.wikipedia.org/wiki/Large_language_model)
+- Low-Rank Adaptationの略です。全重みを更新せず、少数のアダプターパラメータだけを学習するため、フルファインチューニングより少ないメモリと計算量で済み、一般向けGPUでも扱えます。QLoRAは4ビット量子化を加えて必要なVRAMをさらに減らします。
+- 推論やファインチューニング中にモデルを保持するGPUメモリです。重みのみの目安は、70Bモデルが16ビットで約140 GB、4ビットで約35〜40 GB、8Bモデルが4ビットで約4〜5 GBです。コンテキストと実行時の消費は別に必要です。
+- MCP (Model Context Protocol)
+- AIアプリケーションを外部のデータソース、ツール、ワークフローに共通のインターフェースで接続するオープン標準です。1つの連携を多くのクライアントで使えるようになります。
+- [Model Context Protocol – Introduction](https://modelcontextprotocol.io/introduction)
+- テキストなどのデータを数値ベクトルで表したもので、意味が近い内容ほど近くに配置されます。意味検索やRAGに使われます。
+- [PromptingGuide – RAG](https://www.promptingguide.ai/techniques/rag), [AWS – Vector databases](https://aws.amazon.com/what-is/vector-databases/)
+- [PromptingGuide – Self-Consistency](https://www.promptingguide.ai/techniques/consistency), [Lakera – Prompting guide](https://www.lakera.ai/blog/prompt-engineering-guide)
+- 入力ごとにキーワードなどの短いヒントを加え、望む出力へモデルを誘導する手法です。[原論文](https://arxiv.org/abs/2302.11520)では、学習させた小型のポリシーモデルがヒントを生成し、LLM本体は変更しません。
+- はい、異なることがあります。トークンの区切り方はモデルのトークナイザーごとに違い、同じ内容でも日本語は英語よりトークン数が多くなる場合があります。大量処理の前に、利用するモデルのトークナイザーで実際の文章を数え、コストを見積もってください。
+- プロンプトとはAIモデルに与える入力で、指示、質問、例、文書などを指します。モデルはそれをもとに回答を生成します。良いプロンプトはタスク、背景、制約、出力形式を明確に示します。
+- ReAct（Reasoning + Acting）では、モデルが「思考」（次に何をするか）、「行動」（検索などのツール呼び出し）、「観察」（その結果）を、回答できるまで繰り返します。例：思考：ReAct論文の発表年が必要。行動：search[ReAct paper]。観察：arXiv 2210.03629、2022年。回答：2022年。この手法は[Yaoらの論文](https://arxiv.org/abs/2210.03629)が提案しました。ツールの結果が悪いと推論が崩れることがあります。
+- [プロンプトチェーン](/ja/prompt-engineering/prompt-chaining)はタスクを複数のプロンプトに分け、前の出力を次の入力にする方法です。例：1つ目で顧客メールから不満点を抽出し、2つ目で話題ごとに分類し、3つ目でチーム向けの要約を作ります。段階ごとに確認できますが、モデル呼び出しは増えます。
+- Chain-of-Thoughtプロンプティングとは何ですか？例はありますか？
+- Chain-of-Thought（CoT）は、最終回答の前に途中の手順を考えさせる方法です。例：「店にりんごが23個あり、20個使って6個買いました。残りは何個ですか。順を追って考えてください。」モデルは23−20＝3、3＋6＝9と計算して9と答えます。回答が長くなる分、トークンが増えます。
+- Directional Stimulus Promptingとは何ですか？
+- 入力ごとのヒントをモデルに与える手法です。例：「この記事を要約してください。ヒント：合併、人員削減、2027年」。[原論文](https://arxiv.org/abs/2302.11520)では、学習させた小型モデルがこのヒントを生成します。
+- **互联网与AI平台**：常见用法包括电商推荐说明、客服、内容生成和知识库问答。需要保护数据时，可采用私有化部署加 RAG 的架构。
+- **制造业与工业应用**：典型场景有硬件文档生成、技术支持自动化和研发流程辅助；复杂问题可用 Chain-of-Thought 提示分步分析。
+- **金融与合规场景**：银行和互联网金融业务合规要求高，应重视安全性、可解释性和对齐，可配合私有化部署、护栏（Guardrails）和人工复核（HITL）。
+- 部分核心术语直接链接到PromptQuorum工程中心的深度文章，便于进阶学习
+- 常见问题以示例解释 ReAct、提示链、Chain-of-Thought 和定向刺激提示等
+- - **数据留存要求**：按照网络安全法、数据安全法、个人信息保护法和网络安全等级保护（等保）要求确定部署方案；重要数据出境须按规定评估。可使用国内云服务或本地部署开源模型
+- [PromptingGuide LLM](https://www.promptingguide.ai/introduction/basics), [AWS Guide](https://aws.amazon.com/what-is/large-language-model/), [ClipboardAI Glossary](https://www.clipboard-ai.com/blog/ai-glossary)
+- [模型一次可以考虑的最大令牌数](/prompt-engineering/context-windows-explained-why-ai-forgets)，包括系统提示、对话历史和检索到的文档。超出上限的输入会被拒绝、截断或丢弃，具体取决于应用。上限因模型而异，部分云端模型可达 100 万令牌（[Google 长上下文指南](https://ai.google.dev/gemini-api/docs/long-context)）。
+- [Zendesk Glossary](https://www.zendesk.com/blog/generative-ai-glossary/), [LearnPrompting](https://learnprompting.org/vocabulary/hallucination), [Infomineo Best Practices](https://infomineo.com/artificial-intelligence/prompt-engineering-techniques-examples-best-practices-guide/)
+- [在提示中包含少量输入输出示例](/prompt-engineering/zero-shot-vs-few-shot)，以便模型在处理实际查询之前可以推断所需的模式、格式或风格。
+- [PromptingGuide Few-shot](https://www.promptingguide.ai/techniques/fewshot), [LearnPrompting](https://learnprompting.org/docs/basics/few_shot), [Dev.to Patterns](https://dev.to/qvfagundes/prompt-engineering-patterns-from-zero-shot-to-chain-of-thought-reasoning-1noh)
+- [LearnPrompting Roles](https://learnprompting.org/docs/basics/roles), [PromptingGuide Basics](https://www.promptingguide.ai/introduction/basics), [DecodeTheFuture 2026](https://decodethefuture.org/en/prompt-engineering/)
+- [将复杂任务分解为较小提示的序列](/prompt-engineering/prompt-chaining)，其中每个输出供应给下一步；改进控制、可调试性，通常对长工作流的质量。
+- [PromptingGuide ToT](https://www.promptingguide.ai/techniques/tot), [Yao et al. – Tree of Thoughts](https://arxiv.org/abs/2305.10601), [ClipboardAI Glossary](https://www.clipboard-ai.com/blog/ai-glossary)
+- [解码参数（通常在0和2之间）控制随机性](/prompt-engineering/temperature-and-top-p-control-ai-creativity)：低值给出稳定、事实性的答案，而更高的值产生更多样化和创意的输出。
+- [一种架构，其中相关文档从知识库检索并注入到提示中](/prompt-engineering/rag-explained)，以便模型基于当前接地数据而不仅仅是训练来回答。
+- [Meta – LLaMA Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE), [Mistral AI – License](https://mistral.ai/terms), [Wikipedia – Open-weights models](https://en.wikipedia.org/wiki/Large_language_model)
+- 即低秩适应：不更新全部权重，只训练少量适配器参数，因此所需内存和算力低于全量微调，在消费级 GPU 上也可行。QLoRA 进一步加入 4 位量化，降低显存需求。
+- 推理和微调时存放模型的 GPU 显存。仅按权重估算：700 亿参数（70B）模型在 16 位下约 140 GB，4 位下约 35–40 GB；8B 模型在 4 位下约 4–5 GB。上下文和运行开销另计。
+- MCP (Model Context Protocol)
+- 一种开放标准，通过统一接口把 AI 应用连接到外部数据源、工具和工作流，使一次集成可用于多种客户端。
+- [Model Context Protocol – Introduction](https://modelcontextprotocol.io/introduction)
+- 用数值向量表示文本等数据，含义相近的内容在向量空间中距离更近；用于语义搜索和 RAG。
+- [PromptingGuide – RAG](https://www.promptingguide.ai/techniques/rag), [AWS – Vector databases](https://aws.amazon.com/what-is/vector-databases/)
+- 实验，其中两个或更多提示变体（或模型）在相同任务或实时流量上运行，以查看哪个产生更高的质量、安全性或业务指标。PromptQuorum 可将同一条提示发送给多个模型，便于并排比较回答。
+- [技术，生成多个独立推理链（通常通过CoT）](/prompt-engineering/self-consistency-prompting)，然后选择最常见或多数投票的最终答案，以改进算术、常识或模糊任务上的可靠性。PromptQuorum 的共识分析把类似思路用于多个模型：比较它们的回答。
+- 为每个输入加入简短提示（如关键词），引导模型给出期望的输出。在[原论文](https://arxiv.org/abs/2302.11520)中，提示由一个经过训练的小型策略模型生成，LLM 本身不作改动。
+- 提示工程的优势很明显：(1) **速度快**——无需收集训练数据和等待模型训练，几天就能上线；(2) **成本低**——不需要GPU集群和算力预算，直接用现成模型；(3) **灵活性强**——业务需求变化时，调整提示词即可，无需重新训练；(4) **合规相对简单**——你不改动模型本身，审核负担轻。微调适合需要特定领域深度优化的场景（如医学诊断、法律咨询），但投入大。多数企业可以先用提示工程验证效果和投资回报，再考虑微调。
+- 数据属地化是中国企业选择 LLM 方案的关键因素。(1) **要求严格**（如金融、能源、电信）→在私有云或本地服务器部署开源模型（Qwen、DeepSeek）；(2) **要求中等**→使用国内云服务的 LLM API，并确认数据存储位置；(3) **限制较少**→可评估海外服务，但须先确认服务在当地可合法使用、数据出境合规并签署数据处理条款。建议请法务评估自身的合规等级。
+- 本地部署适合调用量大且持续的场景：(1) **初期投入**——需要购买 GPU 硬件；(2) **长期运营**——没有按次调用的 API 费用，但要承担电费和运维；(3) **与云 API 对比**——是否省钱取决于调用量和硬件利用率，应按实际负载测算；(4) **数据控制**——数据可保留在企业内部；(5) **灵活性**——可以微调模型。缺点是需要专人维护基础设施。
+- 网络安全、数据与生成式 AI 法规对提示工程应用有什么要求？
+- 主要关注几类规定：(1) **网络安全等级保护（等保）与《网络安全法》**——按等级落实安全措施，网络日志留存不少于六个月；(2) **《生成式人工智能服务管理暂行办法》**——面向境内公众提供生成式 AI 服务须履行内容管理等义务；(3) **《个人信息保护法》**——处理个人信息需要合法依据并遵循最小必要原则；(4) **《数据安全法》**——按数据分类分级保护。请以官方文本和法务意见为准，本文不构成法律建议。
+- 幻觉是LLM的重大风险，尤其在金融、医疗、法律等高风险领域。控制幻觉的5个层级：(1) **提示工程**——明确告诉模型"如果不确定，就回答\'我不知道\'"，加入例子引导；(2) **RAG增强**——使用可靠的知识库而不是让模型凭记忆回答，被认为是最有效的方法；(3) **输出验证**——自动检查生成的事实（如人物身份、日期、数字）是否与源数据一致；(4) **人工审查**——高风险场景集成人工审查，特别是涉及财务建议、医疗诊断的情况；(5) **模型选择**——不同模型的幻觉表现不同，请用自己的任务做基准测试后选择。多层防护是应对幻觉的最佳策略。
+- 许多团队先选 LoRA（低秩适应），原因如下：(1) **成本**——只训练少量适配器参数，所需算力和显存通常远低于全量微调；(2) **速度**——训练更快，便于迭代；(3) **保留基础能力**——基础权重不变；(4) **多任务**——可为不同业务训练不同的适配器。所需显存取决于模型大小、量化方式和批次大小。需要大幅改变模型行为时再考虑全量微调。
+- 提示词是您给 AI 模型的输入，可以是指令、问题、示例或文档，模型据此生成回答。清晰的提示词会说明任务、背景、限制和输出格式。
+- ReAct（Reasoning + Acting）让模型交替进行“思考”（下一步做什么）、“行动”（调用搜索等工具）和“观察”（工具结果），直到能够回答。示例：思考：需要 ReAct 论文的年份。行动：search[ReAct paper]。观察：arXiv 2210.03629，2022 年。回答：2022 年。该方法出自 [Yao 等人的论文](https://arxiv.org/abs/2210.03629)。工具结果不佳会带偏推理。
+- [提示链](/zh/prompt-engineering/prompt-chaining)把任务拆成多条提示，前一步的输出作为下一步的输入。示例：第一步从客户邮件中提取投诉点，第二步按主题分类，第三步为团队起草摘要。每一步都可单独检查，但模型调用次数更多。
+- 什么是思维链（Chain-of-Thought）提示？能举个例子吗？
+- 思维链（CoT）要求模型在给出最终答案前先完成中间步骤。示例：“商店有 23 个苹果，用掉 20 个，又买了 6 个，还剩几个？请一步步思考。”模型先算 23−20＝3，再算 3＋6＝9，回答 9。回答越长，消耗的令牌越多。
+- 什么是定向刺激提示（Directional Stimulus Prompting）？
+- 它根据每个输入给模型一条提示，例如摘要应覆盖的关键词。示例：“总结这篇文章。提示：合并、裁员、2027 年。”在[原论文](https://arxiv.org/abs/2302.11520)中，这些提示由训练过的小模型生成。
+- 각 용어에 짧고 실용적인 정의와 참고 링크를 제공합니다
+- FAQ에서 ReAct, 프롬프트 체이닝, Chain-of-Thought, 방향성 자극 프롬프팅 등을 예시와 함께 설명합니다
+- [PromptingGuide LLM](https://www.promptingguide.ai/introduction/basics), [AWS Guide](https://aws.amazon.com/what-is/large-language-model/), [ClipboardAI Glossary](https://www.clipboard-ai.com/blog/ai-glossary)
+- [모델이 한 번에 고려할 수 있는 최대 토큰 수](/ko/prompt-engineering/context-windows-explained-why-ai-forgets)로, 시스템 프롬프트, 대화 기록, 검색된 문서를 모두 포함합니다. 한도를 넘는 입력은 애플리케이션에 따라 거부되거나 잘리거나 제외됩니다. 한도는 모델마다 다르며 일부 클라우드 모델은 100만 토큰에 이릅니다([Google 긴 컨텍스트 가이드](https://ai.google.dev/gemini-api/docs/long-context)).
+- [Zendesk Glossary](https://www.zendesk.com/blog/generative-ai-glossary/), [LearnPrompting](https://learnprompting.org/vocabulary/hallucination), [Infomineo Best Practices](https://infomineo.com/artificial-intelligence/prompt-engineering-techniques-examples-best-practices-guide/)
+- [실제 쿼리를 처리하기 전에 모델이 원하는 패턴, 형식 또는 스타일을 추론할 수 있도록 프롬프트에 소수의 입출력 예시를 포함하는 방식입니다](/ko/prompt-engineering/zero-shot-vs-few-shot).
+- [PromptingGuide Few-shot](https://www.promptingguide.ai/techniques/fewshot), [LearnPrompting](https://learnprompting.org/docs/basics/few_shot), [Dev.to Patterns](https://dev.to/qvfagundes/prompt-engineering-patterns-from-zero-shot-to-chain-of-thought-reasoning-1noh)
+- [LearnPrompting Roles](https://learnprompting.org/docs/basics/roles), [PromptingGuide Basics](https://www.promptingguide.ai/introduction/basics), [DecodeTheFuture 2026](https://decodethefuture.org/en/prompt-engineering/)
+- [복잡한 과제를 각 출력이 다음 단계로 전달되는 일련의 작은 프롬프트로 분해하는 방식입니다](/ko/prompt-engineering/prompt-chaining). 긴 워크플로에서 제어 가능성, 디버깅 용이성, 품질이 향상됩니다.
+- [PromptingGuide ToT](https://www.promptingguide.ai/techniques/tot), [Yao et al. – Tree of Thoughts](https://arxiv.org/abs/2305.10601), [ClipboardAI Glossary](https://www.clipboard-ai.com/blog/ai-glossary)
+- [무작위성을 제어하는 디코딩 매개변수(보통 0에서 2 사이)입니다](/ko/prompt-engineering/temperature-and-top-p-control-ai-creativity). 낮은 값은 안정적이고 사실적인 답변을 제공하고, 높은 값은 더 다양하고 창의적인 출력을 생성합니다.
+- [훈련 데이터만이 아닌 최신의 근거 있는 데이터를 기반으로 답변하도록 지식 기반에서 관련 문서를 검색하여 프롬프트에 삽입하는 아키텍처입니다](/ko/prompt-engineering/rag-explained).
+- 모델 가중치를 다운로드할 수 있지만 라이선스에 의해 제한될 수 있습니다(예: Llama 3.1 Community License). 가중치가 비공개인 독점 모델과 달리, 오픈 웨이트 모델은 조직이 다운로드, 검사, 파인튜닝, 자체 호스팅을 통해 완전한 제어와 맞춤화를 할 수 있습니다.
+- [Meta – LLaMA Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/LICENSE), [Mistral AI – License](https://mistral.ai/terms), [Wikipedia – Open-weights models](https://en.wikipedia.org/wiki/Large_language_model)
+- 저랭크 적응(Low-Rank Adaptation)입니다. 모든 가중치를 갱신하지 않고 소수의 어댑터 매개변수만 훈련하므로 전체 파인튜닝보다 메모리와 연산이 적게 들고 소비자용 GPU에서도 가능합니다. QLoRA는 4비트 양자화를 더해 VRAM 요구량을 더 줄입니다.
+- 추론과 파인튜닝 중 모델을 담는 GPU 메모리입니다. 가중치만의 추정치로, 70B 모델은 16비트에서 약 140 GB, 4비트에서 약 35–40 GB이며 8B 모델은 4비트에서 약 4–5 GB입니다. 컨텍스트와 실행 오버헤드는 별도입니다.
+- MCP (Model Context Protocol)
+- AI 애플리케이션을 외부 데이터 소스, 도구, 워크플로에 공통 인터페이스로 연결하는 개방형 표준으로, 하나의 연동을 여러 클라이언트에서 쓸 수 있게 합니다.
+- [Model Context Protocol – Introduction](https://modelcontextprotocol.io/introduction)
+- 텍스트 등의 데이터를 수치 벡터로 표현해 의미가 비슷한 내용끼리 가깝게 놓이도록 한 것으로, 의미 검색과 RAG에 쓰입니다.
+- [PromptingGuide – RAG](https://www.promptingguide.ai/techniques/rag), [AWS – Vector databases](https://aws.amazon.com/what-is/vector-databases/)
+- 두 가지 이상의 프롬프트 변형(또는 모델)을 동일한 과제나 실제 트래픽에서 실행하여 어느 쪽이 더 높은 품질, 안전성 또는 비즈니스 지표를 산출하는지 확인하는 실험입니다. 하나의 프롬프트를 25개 이상의 모델에 병렬로 전송하고 즉시 승률을 비교할 수 있습니다. PromptQuorum은 하나의 프롬프트를 여러 모델에 보내 답변을 나란히 비교할 수 있게 합니다.
+- [높은 temperature에서 여러 독립적인 추론 체인(종종 CoT를 통해)을 생성한 다음 가장 빈번하거나 다수결로 선택된 최종 답변을 선택하는 기법입니다](/ko/prompt-engineering/self-consistency-prompting). 산술, 상식, 모호한 과제에서 신뢰성을 향상시킵니다. PromptQuorum의 합의 분석은 비슷한 아이디어를 여러 모델에 적용해 각 모델의 답변을 비교합니다.
+- 입력마다 키워드 같은 짧은 힌트를 더해 모델을 원하는 출력으로 유도하는 기법입니다. [원 논문](https://arxiv.org/abs/2302.11520)에서는 훈련된 작은 정책 모델이 힌트를 만들며 LLM 자체는 바꾸지 않습니다.
+- 프롬프트는 AI 모델에 입력하는 내용으로, 지시, 질문, 예시, 문서 등이 해당합니다. 모델은 이를 바탕으로 답변을 생성합니다. 좋은 프롬프트는 작업, 맥락, 제약, 출력 형식을 분명히 밝힙니다.
+- ReAct(Reasoning + Acting)에서는 모델이 답할 수 있을 때까지 \'생각\'(다음에 할 일), \'행동\'(검색 같은 도구 호출), \'관찰\'(도구 결과)을 번갈아 수행합니다. 예: 생각: ReAct 논문의 연도가 필요합니다. 행동: search[ReAct paper]. 관찰: arXiv 2210.03629, 2022년. 답: 2022년. 이 기법은 [Yao 등의 논문](https://arxiv.org/abs/2210.03629)에서 제안되었습니다. 도구 결과가 나쁘면 추론이 흔들릴 수 있습니다.
+- 프롬프트 체이닝이란 무엇이며 예시는 무엇입니까?
+- [프롬프트 체이닝](/ko/prompt-engineering/prompt-chaining)은 작업을 여러 프롬프트로 나누고 앞 단계의 출력을 다음 단계의 입력으로 쓰는 방식입니다. 예: 첫 번째는 고객 이메일에서 불만을 추출하고, 두 번째는 주제별로 분류하며, 세 번째는 팀용 요약을 작성합니다. 단계별로 점검할 수 있지만 모델 호출은 늘어납니다.
+- Chain-of-Thought 프롬프팅이란 무엇이며 예시는 무엇입니까?
+- Chain-of-Thought(CoT)는 최종 답 전에 중간 단계를 풀도록 요청하는 방식입니다. 예: "가게에 사과가 23개 있는데 20개를 쓰고 6개를 샀습니다. 몇 개가 남습니까? 단계별로 생각해 주십시오." 모델은 23 − 20 = 3, 3 + 6 = 9로 계산해 9라고 답합니다. 답이 길어지면 토큰이 더 듭니다.
+- 방향성 자극 프롬프팅(Directional Stimulus Prompting)은 입력에 맞는 힌트를 모델에 주는 기법입니다. 예: "이 기사를 요약해 주십시오. 힌트: 합병, 감원, 2027년." [원 논문](https://arxiv.org/abs/2302.11520)에서는 훈련된 작은 모델이 이런 힌트를 생성합니다.

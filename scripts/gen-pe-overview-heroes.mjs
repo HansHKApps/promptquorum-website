@@ -85,6 +85,7 @@ const PAGES = [
   { slug: 'fundamentals-of-prompt-optimization', image: 'fundamentals-of-prompt-optimization-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'prompt-building-blocks', image: 'prompt-building-blocks-5-blocks-overview', bullets: (a) => a.sections.tldr.items.slice(0, 5) },
   { slug: 'single-prompt-method', image: 'single-prompt-method-overview', quote: true },
+  { slug: 'prompt-engineering-glossary', image: 'prompt-engineering-glossary-overview', quoteLangs: LANGS },
   { slug: 'best-prompt-optimization-tools-teams', image: 'best-prompt-optimization-tools-teams-overview', quote: true },
   { slug: 'best-tools-structured-output', image: 'best-tools-structured-output-overview', quote: true },
   { slug: 'chain-of-thought-prompting', image: 'chain-of-thought-prompting-overview', quote: true },
