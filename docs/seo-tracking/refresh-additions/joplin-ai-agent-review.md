@@ -1,0 +1,724 @@
+
+## 2026-12-13 (vs origin/main)
+- Joplin AI Agent (GitHub repository at [github.com/HugoValim/joplin-ai-plugin](https://github.com/HugoValim/joplin-ai-plugin), plugin ID `com.hugovalim.joplin-ai-agent`) is a community-developed plugin for [Joplin](https://joplinapp.org), the open-source notes app, that adds an AI chat agent with rea
+- Joplin AI Agent review: a community plugin for AI chat in your notes with Ollama or LM Studio. Setup, review safeguards, limits and maintenance status.
+- **Joplin AI Agent is a free, MIT-licensed community plugin for the [Joplin](https://joplinapp.org) notes app** that adds an AI chat agent capable of reading and, with review, writing to your notes, notebooks, and text files. It is built by independent developer [HugoValim](https://github.com/HugoVal
+- Listed in [Joplin\'s plugin catalog](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/): install it in Joplin under Settings → Plugins
+- By default, proposed changes wait for your review; an optional per-chat Bypass permissions toggle applies non-delete changes first (deletions are always reviewed)
+- Undo covers the latest ten runs, up to seven days old; conflicts are detected with note timestamps and file hashes
+- Note retrieval is opt-in: keyword search on Joplin 3.6, with semantic results added on Joplin 3.7+
+- Does Joplin Have a Built-In AI Chat?
+- Joplin AI Agent is a community plugin that adds an AI chat agent, with review before writes by default, to the Joplin notes app, connecting to any OpenAI-compatible endpoint including fully local Ollama and LM Studio servers.
+- It puts an AI chat panel inside Joplin that can read your notes and propose edits, which wait for your approval by default. Point it at a model running on your own computer through Ollama or LM Studio, and your note text goes to that model instead of a cloud provider.
+- By default, proposed changes wait for your review; an optional per-chat Bypass permissions toggle applies non-delete changes first (deletions are always reviewed)
+- Undo covers the latest ten runs, up to seven days old; conflicts are detected with note timestamps and file hashes
+- Note retrieval is opt-in: keyword search on Joplin 3.6, with semantic results added on Joplin 3.7+
+- No update since 13 August 2026. That is the latest activity in the plugin\'s [GitHub repository](https://github.com/HugoValim/joplin-ai-plugin); the latest version in [Joplin\'s plugin catalog](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/), 0.17.1, dates from 4 August 2026. Th
+- **Joplin AI Agent is a community plugin for [Joplin](https://joplinapp.org)**, the open-source, cross-platform notes app, built by independent developer [HugoValim](https://github.com/HugoValim) and distributed as open-source software under the MIT license. Per its own [GitHub repository](https://gi
+- Version 0.17.1 (4 August 2026) in [Joplin\'s plugin catalog](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/); the README in the repository still names 0.7.0
+- The plugin is listed in [Joplin\'s plugin catalog](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/). Its GitHub repository has no published releases, so the catalog is the ready-made download. PromptQuorum has not tested the installation.
+- Joplin AI Agent combines vault-aware chat, tool-based file access, and, by default, a review step before writes, per its own [README](https://github.com/HugoValim/joplin-ai-plugin).
+- **Opt-in note retrieval (RAG)** — keyword search over your notes on Joplin 3.6; on Joplin 3.7 or newer, Joplin\'s semantic search results are merged in
+- **Review before writing, by default** — a proposed edit is shown as a temporary diff document that you apply or discard
+- **Conflict detection** — note timestamps and SHA-256 file hashes catch edits made in the meantime; conflicting items are left untouched
+- **Ask and Agent modes** — Ask mode is read-only; Agent mode can also propose changes
+- All configuration lives under Joplin Settings → "Joplin AI Agent." Because the plugin speaks a generic OpenAI-compatible protocol rather than calling a specific vendor SDK, any local or self-hosted server that exposes that same API shape should work by changing only the base URL. These fields belong
+- **Joplin AI Agent installs as a plugin inside Joplin, not as a standalone application**, so [Joplin](https://joplinapp.org/download/) must be installed first. In the desktop app, open Settings → Plugins, search for "Joplin AI Agent" and install it. The [catalog page](https://joplinapp.org/plugins/pl
+- Joplin plugin catalog (recommended)
+- In Joplin, open Settings → Plugins, search for "Joplin AI Agent", click Install and restart Joplin if asked.
+- Requires Joplin 3.6 or newer, desktop only. There are no release downloads on GitHub; a source build produces a `.jpl` file that you load with "Install from file".
+- **By default, every note or file change Joplin AI Agent proposes is shown for review before it is applied.** You see the change and then apply or discard it. A per-chat setting can switch this off for changes that do not delete anything.
+- **Diff-first writes** — with review on, a proposed change appears as a temporary diff document before it touches the real note
+- **Conflict detection** — the plugin compares a note\'s last-modified time, and a file\'s SHA-256 hash, before applying an edit
+- **Bypass permissions (off by default)** — if you turn it on for a chat, non-delete changes are applied automatically and then offered for Keep or Undo; deletions still need your review
+- **Secret notebooks** — notebooks you mark as secret are excluded from the agent\'s tools and note retrieval
+- You accept a community plugin from a single developer, installed from Joplin\'s plugin settings
+- You want meaning-based (semantic) retrieval on Joplin 3.6 — that needs Joplin 3.7 or newer
+- You need a plugin with recent updates — the repository has had none since 13 August 2026
+- Questions about the note you have open are enough — the chat panel built into Joplin 3.7 covers that without a plugin
+- Does Joplin Have a Built-In AI Chat?
+- **Yes. Joplin 3.7 added its own AI features to the desktop app, marked as Beta and off by default.** You do not need a plugin to chat about the note you are working on.
+- **Turn it on** — Settings → AI → Enable AI features, then pick a chat provider
+- **Chat panel** — works on the open note or your selection only; requested edits go straight into the note and Ctrl/Cmd+Z undoes them ([chat panel documentation](https://joplinapp.org/help/apps/ai_chat_panel))
+- **Providers** — Joplin Cloud AI, Anthropic or any OpenAI-compatible server; for Ollama the base URL is `http://localhost:11434/v1` ([AI chat documentation](https://joplinapp.org/help/apps/ai_chat))
+- **Remote providers** — blocked until you switch on "Allow remote AI providers"; a server on your own computer or private network works without it
+- **Semantic search** — runs on your device after a download of about 140 MB; not available on Intel Macs or mobile ([documentation](https://joplinapp.org/help/apps/ai_semantic_search))
+- **MCP server** — lets an external AI app search, read and, if you allow it, edit your notes
+- If Joplin asks for a base URL under Settings → AI, enter your server\'s address including `/v1`. The plugin reviewed here has its own Base URL field.
+- Inside Joplin, the nearest alternatives are Joplin\'s own AI chat panel and other plugins such as Jarvis. For Obsidian users, PromptQuorum has reviews of two related plugins.
+- **Joplin\'s built-in AI chat** — part of the desktop app since 3.7, limited to the open note or your selection ([documentation](https://joplinapp.org/help/apps/ai_chat_panel))
+- **[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis)** — a Joplin plugin for desktop and mobile with chat, chat over your notes and semantic search; its catalog page lists version 0.14.2 from 5 September 2026. PromptQuorum has not tested it.
+- Mistake 2: Looking for a download on GitHub Releases
+- The repository has no published releases. Install the plugin from Settings → Plugins in Joplin, or build the `.jpl` file from source.
+- Mistake 4: Assuming note retrieval needs Joplin 3.7
+- Keyword retrieval works on Joplin 3.6. Joplin 3.7 or newer adds its semantic search results to it.
+- In the Joplin desktop app, open Settings → Plugins, search for "Joplin AI Agent" and install it. The plugin is listed in Joplin\'s plugin catalog. Its GitHub repository has no release downloads, so the other route is building the .jpl file from source and using "Install from file".
+- Joplin 3.6 or newer for the plugin itself. Its opt-in note retrieval uses keyword search on 3.6; Joplin 3.7 or newer adds semantic search results.
+- Not by default. A proposed change is shown as a temporary diff document that you apply or discard. If you turn on Bypass permissions for a chat, non-delete changes are applied automatically and then offered for Keep or Undo. Deletions always need your review, and notebooks marked secret are excluded
+- Yes. The plugin keeps the latest ten runs, no older than seven days, so a recent agent change can be reverted. Keep your own backup of your notes as well.
+- Does Joplin have a built-in AI chat?
+- Yes. Joplin 3.7 added AI features to the desktop app, marked as Beta and off by default. Its chat panel works on the open note or your selection and writes requested edits straight into the note.
+- What do I enter as the AI base URL in Joplin?
+- The address of your OpenAI-compatible server, including /v1. For Ollama on the same computer that is http://localhost:11434/v1. Joplin\'s own AI is set up under Settings → AI; Joplin AI Agent has its own Base URL field under Settings → Joplin AI Agent.
+- Does Joplin Cloud AI keep my notes on my device?
+- No. Joplin Cloud AI is a hosted service. Joplin\'s post of 21 October 2026 says it sends requests to Mistral AI\'s EU endpoint with Zero Data Retention. To keep the chat local, use a model on your own computer, for example through Ollama or LM Studio.
+- Is Joplin AI Agent still maintained?
+- It is unclear. The last activity in the GitHub repository was on 13 August 2026, and the latest version in Joplin\'s plugin catalog, 0.17.1, dates from 4 August 2026. The repository is not marked as archived.
+- Where do I download Joplin?
+- From the official download page at https://joplinapp.org/download/. Joplin AI Agent is added afterwards inside the desktop app, under Settings → Plugins.
+- The canonical source-code repository, README and license of the plugin.
+- https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/
+- Joplin AI Agent in the Joplin plugin catalog
+- Listed version, minimum Joplin version and last update date of the plugin.
+- https://joplinapp.org/help/apps/ai_chat
+- Joplin documentation: AI chat
+- Providers, base URL and the remote-provider switch of Joplin\'s built-in AI.
+- https://joplinapp.org/help/apps/ai_chat_panel
+- Joplin documentation: AI chat panel
+- What the built-in chat panel reads and changes.
+- https://joplinapp.org/help/apps/ai_semantic_search
+- Joplin documentation: Semantic search
+- On-device indexing, model download size and supported platforms.
+- https://joplinapp.org/news/20261021-joplin-cloud-ai-privacy/
+- Joplin: privacy with Joplin Cloud AI
+- Where Joplin Cloud AI requests are processed.
+- https://github.com/alondmnt/joplin-plugin-jarvis
+- A Joplin AI assistant plugin for desktop and mobile.
+- Joplin AI Agent (GitHub-Repository unter [github.com/HugoValim/joplin-ai-plugin](https://github.com/HugoValim/joplin-ai-plugin), Plugin-ID `com.hugovalim.joplin-ai-agent`) ist ein von der Community entwickeltes Plugin für [Joplin](https://joplinapp.org), die Open-Source-Notiz-App, das einen KI-Chat-
+- Joplin AI Agent Review: Community-Plugin für KI-Chat in Ihren Notizen mit Ollama oder LM Studio. Setup, Prüfschritt, Grenzen und Pflegestand.
+- **Joplin AI Agent ist ein kostenloses, MIT-lizenziertes Community-Plugin für die Notiz-App [Joplin](https://joplinapp.org)**, das einen KI-Chat-Agenten hinzufügt, der Notizen, Notizbücher und Textdateien lesen und — nach Ihrer Prüfung — bearbeiten kann. Es wird vom unabhängigen Entwickler [HugoValim
+- Im [Joplin-Plugin-Katalog](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/) gelistet: Installation in Joplin unter Einstellungen → Plugins
+- Standardmäßig warten Änderungsvorschläge auf Ihre Prüfung; der optionale Schalter „Bypass permissions“ pro Chat wendet Änderungen ohne Löschung vorab an (Löschungen werden immer geprüft)
+- Rückgängig für die letzten zehn Durchläufe, höchstens sieben Tage alt; Konflikte werden über Zeitstempel und Datei-Hashes erkannt
+- Notizsuche nur auf Wunsch: Stichwortsuche unter Joplin 3.6, ab Joplin 3.7 zusätzlich semantische Treffer
+- Hat Joplin eine eingebaute KI?
+- Joplin AI Agent ist ein Community-Plugin, das einen KI-Chat-Agenten mit standardmäßiger Prüfung vor Schreibvorgängen zu Joplin hinzufügt und sich mit jedem OpenAI-kompatiblen Endpunkt verbindet, einschließlich vollständig lokaler Ollama- und LM-Studio-Server.
+- Es bringt ein KI-Chatfenster in Joplin, das Ihre Notizen lesen und Änderungen vorschlagen kann, die standardmäßig erst nach Ihrer Freigabe übernommen werden. Verbinden Sie es über Ollama oder LM Studio mit einem Modell auf Ihrem eigenen Rechner, dann geht der Notiztext an dieses Modell statt an eine
+- Standardmäßig warten Änderungsvorschläge auf Ihre Prüfung; der optionale Schalter „Bypass permissions“ pro Chat wendet Änderungen ohne Löschung vorab an (Löschungen werden immer geprüft)
+- Rückgängig für die letzten zehn Durchläufe, höchstens sieben Tage alt; Konflikte werden über Zeitstempel und Datei-Hashes erkannt
+- Notizsuche nur auf Wunsch: Stichwortsuche unter Joplin 3.6, ab Joplin 3.7 zusätzlich semantische Treffer
+- Seit dem 13. August 2026 kein Update. Das ist die letzte Aktivität im [GitHub-Repository](https://github.com/HugoValim/joplin-ai-plugin) des Plugins; die neueste Version im [Joplin-Plugin-Katalog](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/), 0.17.1, stammt vom 4. August 2026
+- **Joplin AI Agent ist ein Community-Plugin für [Joplin](https://joplinapp.org)**, die Open-Source-Notiz-App für mehrere Plattformen, entwickelt vom unabhängigen Entwickler [HugoValim](https://github.com/HugoValim) und als Open-Source-Software unter der MIT-Lizenz verteilt. Laut eigenem [GitHub-Repos
+- Version 0.17.1 (4. August 2026) im [Joplin-Plugin-Katalog](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/); die README im Repository nennt noch 0.7.0
+- Das Plugin ist im [Joplin-Plugin-Katalog](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/) gelistet. Im GitHub-Repository gibt es keine veröffentlichten Releases, der Katalog ist also der fertige Download. PromptQuorum hat die Installation nicht getestet.
+- Joplin AI Agent kombiniert Vault-bewussten Chat, werkzeugbasierten Dateizugriff und standardmäßig einen Review-Schritt vor Schreibvorgängen, laut eigenem [README](https://github.com/HugoValim/joplin-ai-plugin).
+- **Notizsuche (RAG) auf Wunsch** — Stichwortsuche in Ihren Notizen unter Joplin 3.6; ab Joplin 3.7 fließen zusätzlich die semantischen Suchtreffer von Joplin ein
+- **Standardmäßig Prüfung vor dem Schreiben** — ein Änderungsvorschlag erscheint als temporäres Diff-Dokument, das Sie übernehmen oder verwerfen
+- **Konflikterkennung** — Zeitstempel der Notizen und SHA-256-Hashes der Dateien erkennen zwischenzeitliche Änderungen; betroffene Elemente bleiben unverändert
+- **Modi Ask und Agent** — Ask liest nur; Agent kann auch Änderungen vorschlagen
+- Die gesamte Konfiguration befindet sich unter Joplin-Einstellungen → „Joplin AI Agent". Da das Plugin ein generisches OpenAI-kompatibles Protokoll statt eines herstellerspezifischen SDK verwendet, sollte jeder lokale oder selbst gehostete Server mit derselben API-Form funktionieren, indem nur die Ba
+- **Joplin AI Agent wird als Plugin in Joplin installiert, nicht als eigenständige Anwendung.** [Joplin](https://joplinapp.org/download/) muss also zuerst installiert sein. Öffnen Sie in der Desktop-App Einstellungen → Plugins, suchen Sie nach „Joplin AI Agent“ und installieren Sie es. Die [Katalogsei
+- Joplin-Plugin-Katalog (empfohlen)
+- In Joplin Einstellungen → Plugins öffnen, nach „Joplin AI Agent“ suchen, installieren und bei Aufforderung neu starten.
+- Erfordert Joplin 3.6 oder neuer, nur Desktop. Auf GitHub gibt es keine Release-Downloads; ein Build aus dem Quellcode erzeugt eine `.jpl`-Datei, die Sie über „Aus Datei installieren“ laden.
+- **Standardmäßig wird jede Notiz- oder Dateiänderung, die Joplin AI Agent vorschlägt, vor der Anwendung zur Prüfung angezeigt.** Sie sehen die Änderung und übernehmen oder verwerfen sie. Pro Chat lässt sich das für Änderungen abschalten, die nichts löschen.
+- **Erst Diff, dann Schreiben** — bei aktivierter Prüfung erscheint ein Vorschlag als temporäres Diff-Dokument, bevor er die echte Notiz verändert
+- **Konflikterkennung** — vor dem Anwenden vergleicht das Plugin den Änderungszeitpunkt einer Notiz und den SHA-256-Hash einer Datei
+- **Bypass permissions (standardmäßig aus)** — aktivieren Sie den Schalter für einen Chat, werden Änderungen ohne Löschung automatisch übernommen und danach zum Behalten oder Rückgängigmachen angeboten; Löschungen müssen Sie weiterhin prüfen
+- **Geheime Notizbücher** — als geheim markierte Notizbücher sind von den Werkzeugen und der Notizsuche des Agenten ausgeschlossen
+- Sie akzeptieren ein Community-Plugin eines einzelnen Entwicklers, installiert über die Plugin-Einstellungen von Joplin
+- Sie eine bedeutungsbasierte (semantische) Suche unter Joplin 3.6 wünschen — dafür braucht es Joplin 3.7 oder neuer
+- Sie ein Plugin mit aktuellen Updates brauchen — im Repository gab es seit dem 13. August 2026 keines
+- Ihnen Fragen zur geöffneten Notiz genügen — das deckt das in Joplin 3.7 eingebaute Chatfenster ohne Plugin ab
+- Hat Joplin eine eingebaute KI?
+- **Ja. Joplin 3.7 hat eigene KI-Funktionen in die Desktop-App gebracht, als Beta gekennzeichnet und standardmäßig ausgeschaltet.** Für einen Chat über die aktuelle Notiz brauchen Sie kein Plugin.
+- **Einschalten** — Einstellungen → KI, KI-Funktionen aktivieren und einen Chat-Anbieter wählen
+- **Chatfenster** — arbeitet nur mit der geöffneten Notiz oder Ihrer Auswahl; gewünschte Änderungen landen direkt in der Notiz, Strg/Cmd+Z macht sie rückgängig ([Dokumentation](https://joplinapp.org/help/apps/ai_chat_panel))
+- **Anbieter** — Joplin Cloud AI, Anthropic oder jeder OpenAI-kompatible Server; für Ollama lautet die Basis-URL `http://localhost:11434/v1` ([Dokumentation](https://joplinapp.org/help/apps/ai_chat))
+- **Entfernte Anbieter** — gesperrt, bis Sie „Allow remote AI providers“ einschalten; ein Server auf Ihrem Rechner oder im privaten Netz funktioniert ohne den Schalter
+- **Semantische Suche** — läuft nach einem Download von rund 140 MB auf Ihrem Gerät; nicht auf Intel-Macs und Mobilgeräten ([Dokumentation](https://joplinapp.org/help/apps/ai_semantic_search))
+- **MCP-Server** — eine externe KI-App kann damit Notizen suchen, lesen und, wenn Sie es erlauben, bearbeiten
+- Verlangt Joplin unter Einstellungen → KI eine Basis-URL, tragen Sie die Adresse Ihres Servers einschließlich `/v1` ein. Das hier besprochene Plugin hat ein eigenes Basis-URL-Feld.
+- Innerhalb von Joplin sind das eingebaute KI-Chatfenster und andere Plugins wie Jarvis die nächstliegenden Alternativen. Für Obsidian-Nutzer hat PromptQuorum Reviews zu zwei verwandten Plugins.
+- **Eingebauter KI-Chat von Joplin** — seit 3.7 Teil der Desktop-App, beschränkt auf die geöffnete Notiz oder Ihre Auswahl ([Dokumentation](https://joplinapp.org/help/apps/ai_chat_panel))
+- **[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis)** — ein Joplin-Plugin für Desktop und Mobilgeräte mit Chat, Chat über Ihre Notizen und semantischer Suche; die Katalogseite führt Version 0.14.2 vom 5. September 2026. PromptQuorum hat es nicht getestet.
+- Fehler 2: Einen Download unter GitHub Releases suchen
+- Das Repository hat keine veröffentlichten Releases. Installieren Sie das Plugin in Joplin unter Einstellungen → Plugins oder bauen Sie die `.jpl`-Datei aus dem Quellcode.
+- Fehler 4: Annahme, die Notizsuche brauche Joplin 3.7
+- Die Stichwortsuche funktioniert unter Joplin 3.6. Ab Joplin 3.7 kommen die semantischen Suchtreffer hinzu.
+- Öffnen Sie in der Joplin-Desktop-App Einstellungen → Plugins, suchen Sie nach „Joplin AI Agent“ und installieren Sie es. Das Plugin ist im Joplin-Plugin-Katalog gelistet. Auf GitHub gibt es keine Release-Downloads; der andere Weg ist, die .jpl-Datei selbst zu bauen und über „Aus Datei installieren“ 
+- Joplin 3.6 oder neuer für das Plugin selbst. Die optionale Notizsuche arbeitet unter 3.6 mit Stichwörtern; ab Joplin 3.7 kommen semantische Treffer hinzu.
+- Standardmäßig nicht. Ein Vorschlag erscheint als temporäres Diff-Dokument, das Sie übernehmen oder verwerfen. Mit „Bypass permissions“ für einen Chat werden Änderungen ohne Löschung automatisch angewendet und danach zum Behalten oder Rückgängigmachen angeboten. Löschungen müssen Sie immer prüfen, ge
+- Ja. Das Plugin behält die letzten zehn Durchläufe, höchstens sieben Tage alt, sodass sich eine kürzliche Änderung zurücknehmen lässt. Sichern Sie Ihre Notizen trotzdem selbst.
+- Hat Joplin eine eingebaute KI?
+- Ja. Joplin 3.7 hat KI-Funktionen in die Desktop-App gebracht, als Beta gekennzeichnet und standardmäßig ausgeschaltet. Das Chatfenster arbeitet mit der geöffneten Notiz oder Ihrer Auswahl und schreibt gewünschte Änderungen direkt in die Notiz.
+- Welche Basis-URL trage ich in Joplin für die KI ein?
+- Die Adresse Ihres OpenAI-kompatiblen Servers einschließlich /v1. Für Ollama auf demselben Rechner ist das http://localhost:11434/v1. Die eingebaute KI richten Sie unter Einstellungen → KI ein; Joplin AI Agent hat ein eigenes Feld unter Einstellungen → Joplin AI Agent.
+- Bleiben meine Notizen bei Joplin Cloud AI auf meinem Gerät?
+- Nein. Joplin Cloud AI ist ein gehosteter Dienst. Laut Joplins Beitrag vom 21. Oktober 2026 gehen die Anfragen an den EU-Endpunkt von Mistral AI mit Zero Data Retention. Für einen lokalen Chat nutzen Sie ein Modell auf Ihrem eigenen Rechner, etwa über Ollama oder LM Studio.
+- Wird Joplin AI Agent noch gepflegt?
+- Das ist unklar. Die letzte Aktivität im GitHub-Repository war am 13. August 2026, die neueste Version im Joplin-Plugin-Katalog, 0.17.1, stammt vom 4. August 2026. Als archiviert ist das Repository nicht markiert.
+- Wo lade ich Joplin herunter?
+- Auf der offiziellen Download-Seite https://joplinapp.org/download/. Joplin AI Agent fügen Sie danach in der Desktop-App unter Einstellungen → Plugins hinzu.
+- Das kanonische Quellcode-Repository, README und Lizenz des Plugins.
+- https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/
+- Joplin AI Agent im Joplin-Plugin-Katalog
+- Gelistete Version, Mindestversion von Joplin und Datum der letzten Aktualisierung.
+- https://joplinapp.org/help/apps/ai_chat
+- Joplin-Dokumentation: AI chat (englisch)
+- Anbieter, Basis-URL und Schalter für entfernte Anbieter der eingebauten KI.
+- https://joplinapp.org/help/apps/ai_chat_panel
+- Joplin-Dokumentation: AI chat panel (englisch)
+- Was das eingebaute Chatfenster liest und ändert.
+- https://joplinapp.org/help/apps/ai_semantic_search
+- Joplin-Dokumentation: Semantic search (englisch)
+- Indexierung auf dem Gerät, Größe des Modells und unterstützte Plattformen.
+- https://joplinapp.org/news/20261021-joplin-cloud-ai-privacy/
+- Joplin: Datenschutz bei Joplin Cloud AI (englisch)
+- Wo Anfragen an Joplin Cloud AI verarbeitet werden.
+- https://github.com/alondmnt/joplin-plugin-jarvis
+- Ein KI-Assistenz-Plugin für Joplin auf Desktop und Mobilgeräten.
+- Joplin AI Agent (dépôt GitHub sur [github.com/HugoValim/joplin-ai-plugin](https://github.com/HugoValim/joplin-ai-plugin), identifiant de plugin `com.hugovalim.joplin-ai-agent`) est un plugin développé par la communauté pour [Joplin](https://joplinapp.org), l\'application de notes open source, qui aj
+- Avis sur Joplin AI Agent : plugin communautaire de chat IA dans vos notes avec Ollama ou LM Studio. Installation, relecture, limites et maintenance.
+- **Joplin AI Agent est un plugin communautaire gratuit, sous licence MIT, pour l\'application de notes [Joplin](https://joplinapp.org)** qui ajoute un agent de chat IA capable de lire et, après votre validation, de modifier vos notes, carnets et fichiers texte. Il est développé par [HugoValim](https:
+- Présent dans le [catalogue de plugins Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/) : installation dans Joplin via Paramètres → Plugins
+- Par défaut, les modifications proposées attendent votre relecture ; l\'option « Bypass permissions », par chat, applique d\'abord les changements sans suppression (les suppressions sont toujours relues)
+- Annulation des dix dernières exécutions, datant de sept jours au plus ; les conflits sont détectés par horodatage des notes et empreinte des fichiers
+- Recherche dans les notes sur activation : par mots-clés sous Joplin 3.6, avec des résultats sémantiques en plus à partir de Joplin 3.7
+- Joplin a-t-il un chat IA intégré ?
+- Joplin AI Agent est un plugin communautaire qui ajoute à Joplin un agent de chat IA avec relecture par défaut avant écriture, se connectant à tout point de terminaison compatible OpenAI, y compris des serveurs Ollama et LM Studio entièrement locaux.
+- Il ajoute à Joplin un panneau de chat IA capable de lire vos notes et de proposer des modifications, qui attendent par défaut votre accord. Reliez-le via Ollama ou LM Studio à un modèle sur votre propre ordinateur : le texte des notes va alors à ce modèle et non à un fournisseur cloud.
+- Par défaut, les modifications proposées attendent votre relecture ; l\'option « Bypass permissions », par chat, applique d\'abord les changements sans suppression (les suppressions sont toujours relues)
+- Annulation des dix dernières exécutions, datant de sept jours au plus ; les conflits sont détectés par horodatage des notes et empreinte des fichiers
+- Recherche dans les notes sur activation : par mots-clés sous Joplin 3.6, avec des résultats sémantiques en plus à partir de Joplin 3.7
+- Aucune mise à jour depuis le 13 août 2026. C\'est la dernière activité du [dépôt GitHub](https://github.com/HugoValim/joplin-ai-plugin) du plugin ; la version la plus récente du [catalogue de plugins Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/), 0.17.1, date du 4 août
+- **Joplin AI Agent est un plugin communautaire pour [Joplin](https://joplinapp.org)**, l\'application de notes open source multiplateforme, développé par le développeur indépendant [HugoValim](https://github.com/HugoValim) et distribué en open source sous licence MIT. Selon son propre [dépôt GitHub](
+- Version 0.17.1 (4 août 2026) dans le [catalogue de plugins Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/) ; le README du dépôt indique encore 0.7.0
+- Le plugin figure dans le [catalogue de plugins Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/). Son dépôt GitHub ne publie aucune release : le catalogue est donc le téléchargement prêt à l\'emploi. PromptQuorum n\'a pas testé l\'installation.
+- Joplin AI Agent combine un chat conscient du vault, un accès aux fichiers basé sur des outils, et, par défaut, une étape de relecture avant écriture, selon son propre [README](https://github.com/HugoValim/joplin-ai-plugin).
+- **Recherche dans les notes (RAG) sur activation** — par mots-clés sous Joplin 3.6 ; à partir de Joplin 3.7, les résultats de la recherche sémantique de Joplin s\'y ajoutent
+- **Relecture avant écriture, par défaut** — une modification proposée s\'affiche dans un document de comparaison temporaire que vous appliquez ou rejetez
+- **Détection des conflits** — l\'horodatage des notes et l\'empreinte SHA-256 des fichiers repèrent les changements faits entre-temps ; les éléments en conflit restent intacts
+- **Modes Ask et Agent** — le mode Ask est en lecture seule ; le mode Agent peut aussi proposer des modifications
+- Toute la configuration se trouve sous Joplin Paramètres → « Joplin AI Agent ». Le plugin parlant un protocole générique compatible OpenAI plutôt qu\'un SDK spécifique à un fournisseur, tout serveur local ou auto-hébergé exposant cette même forme d\'API devrait fonctionner en changeant seulement l\'U
+- **Joplin AI Agent s\'installe comme un plugin dans Joplin, pas comme une application séparée** : [Joplin](https://joplinapp.org/download/) doit donc être installé d\'abord. Dans l\'application de bureau, ouvrez Paramètres → Plugins, cherchez « Joplin AI Agent » et installez-le. La [page du catalogue
+- Catalogue de plugins Joplin (conseillé)
+- Dans Joplin, ouvrez Paramètres → Plugins, cherchez « Joplin AI Agent », installez-le et redémarrez si demandé.
+- Nécessite Joplin 3.6 ou supérieur, ordinateur uniquement. GitHub ne propose aucune release ; une compilation depuis les sources produit un fichier `.jpl` à charger avec « Installer depuis un fichier ».
+- **Par défaut, chaque modification de note ou de fichier proposée par Joplin AI Agent vous est montrée avant d\'être appliquée.** Vous l\'appliquez ou la rejetez. Un réglage par chat permet de désactiver cela pour les changements qui ne suppriment rien.
+- **Comparaison avant écriture** — avec la relecture activée, une proposition apparaît dans un document temporaire avant de toucher la vraie note
+- **Détection des conflits** — avant d\'appliquer, le plugin compare la date de modification d\'une note et l\'empreinte SHA-256 d\'un fichier
+- **Bypass permissions (désactivé par défaut)** — si vous l\'activez pour un chat, les changements sans suppression sont appliqués automatiquement puis proposés à conserver ou annuler ; les suppressions restent soumises à votre relecture
+- **Carnets secrets** — les carnets marqués comme secrets sont exclus des outils et de la recherche de l\'agent
+- Vous acceptez un plugin communautaire d\'un développeur unique, installé depuis les réglages de plugins de Joplin
+- Vous voulez une recherche par le sens (sémantique) sous Joplin 3.6 — il faut Joplin 3.7 ou supérieur
+- Vous avez besoin d\'un plugin mis à jour récemment — le dépôt n\'a rien reçu depuis le 13 août 2026
+- Des questions sur la note ouverte vous suffisent — le panneau de chat intégré à Joplin 3.7 le fait sans plugin
+- Joplin a-t-il un chat IA intégré ?
+- **Oui. Joplin 3.7 a ajouté ses propres fonctions IA à l\'application de bureau, en bêta et désactivées par défaut.** Aucun plugin n\'est nécessaire pour discuter de la note en cours.
+- **Activation** — Paramètres → IA, activez les fonctions IA puis choisissez un fournisseur de chat
+- **Panneau de chat** — uniquement sur la note ouverte ou la sélection ; les modifications demandées vont directement dans la note, Ctrl/Cmd+Z les annule ([documentation](https://joplinapp.org/help/apps/ai_chat_panel))
+- **Fournisseurs** — Joplin Cloud AI, Anthropic ou tout serveur compatible OpenAI ; pour Ollama, l\'URL de base est `http://localhost:11434/v1` ([documentation](https://joplinapp.org/help/apps/ai_chat))
+- **Fournisseurs distants** — bloqués tant que vous n\'activez pas « Allow remote AI providers » ; un serveur sur votre ordinateur ou votre réseau privé fonctionne sans cela
+- **Recherche sémantique** — s\'exécute sur votre appareil après un téléchargement d\'environ 140 Mo ; indisponible sur les Mac Intel et sur mobile ([documentation](https://joplinapp.org/help/apps/ai_semantic_search))
+- **Serveur MCP** — permet à une application IA externe de chercher, lire et, si vous l\'autorisez, modifier vos notes
+- Si Joplin demande une URL de base dans Paramètres → IA, saisissez l\'adresse de votre serveur avec `/v1`. Le plugin présenté ici a son propre champ d\'URL de base.
+- Dans Joplin, les alternatives les plus proches sont le panneau de chat IA intégré et d\'autres plugins comme Jarvis. Pour Obsidian, PromptQuorum propose les revues de deux plugins voisins.
+- **Chat IA intégré à Joplin** — présent dans l\'application de bureau depuis la 3.7, limité à la note ouverte ou à votre sélection ([documentation](https://joplinapp.org/help/apps/ai_chat_panel))
+- **[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis)** — un plugin Joplin pour ordinateur et mobile avec chat, chat sur vos notes et recherche sémantique ; sa page de catalogue affiche la version 0.14.2 du 5 septembre 2026. PromptQuorum ne l\'a pas testé.
+- Erreur 2 : chercher un téléchargement dans GitHub Releases
+- Le dépôt ne publie aucune release. Installez le plugin depuis Paramètres → Plugins dans Joplin, ou compilez le fichier `.jpl` depuis les sources.
+- Erreur 4 : croire que la recherche dans les notes exige Joplin 3.7
+- La recherche par mots-clés fonctionne sous Joplin 3.6. À partir de Joplin 3.7, les résultats sémantiques s\'y ajoutent.
+- Dans l\'application de bureau Joplin, ouvrez Paramètres → Plugins, cherchez « Joplin AI Agent » et installez-le. Le plugin figure dans le catalogue Joplin. GitHub ne propose aucune release ; l\'autre voie est de compiler le fichier .jpl et d\'utiliser « Installer depuis un fichier ».
+- Joplin 3.6 ou supérieur pour le plugin lui-même. La recherche optionnelle dans les notes fonctionne par mots-clés sous 3.6 ; à partir de Joplin 3.7, des résultats sémantiques s\'y ajoutent.
+- Pas par défaut. Une proposition s\'affiche dans un document de comparaison que vous appliquez ou rejetez. Avec « Bypass permissions » activé pour un chat, les changements sans suppression sont appliqués automatiquement puis proposés à conserver ou annuler. Les suppressions exigent toujours votre rel
+- Oui. Le plugin conserve les dix dernières exécutions, datant de sept jours au plus, pour annuler un changement récent. Gardez tout de même votre propre sauvegarde.
+- Joplin a-t-il un chat IA intégré ?
+- Oui. Joplin 3.7 a ajouté des fonctions IA à l\'application de bureau, en bêta et désactivées par défaut. Le panneau de chat travaille sur la note ouverte ou votre sélection et écrit directement les modifications demandées.
+- Quelle URL de base saisir pour l\'IA dans Joplin ?
+- L\'adresse de votre serveur compatible OpenAI, avec /v1. Pour Ollama sur la même machine : http://localhost:11434/v1. L\'IA intégrée se règle dans Paramètres → IA ; Joplin AI Agent a son propre champ dans Paramètres → Joplin AI Agent.
+- Avec Joplin Cloud AI, mes notes restent-elles sur mon appareil ?
+- Non. Joplin Cloud AI est un service hébergé. Selon le billet de Joplin du 21 octobre 2026, les requêtes vont au point d\'accès européen de Mistral AI avec Zero Data Retention. Pour un chat local, utilisez un modèle sur votre ordinateur, par exemple via Ollama ou LM Studio.
+- Joplin AI Agent est-il encore maintenu ?
+- Ce n\'est pas clair. La dernière activité du dépôt GitHub date du 13 août 2026 et la dernière version du catalogue Joplin, 0.17.1, du 4 août 2026. Le dépôt n\'est pas marqué comme archivé.
+- Sur la page officielle https://joplinapp.org/download/. Joplin AI Agent s\'ajoute ensuite dans l\'application de bureau, via Paramètres → Plugins.
+- Le dépôt de code source canonique, le README et la licence du plugin.
+- https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/
+- Joplin AI Agent dans le catalogue de plugins Joplin
+- Version affichée, version minimale de Joplin et date de dernière mise à jour.
+- https://joplinapp.org/help/apps/ai_chat
+- Documentation Joplin : AI chat (en anglais)
+- Fournisseurs, URL de base et option des fournisseurs distants de l\'IA intégrée.
+- https://joplinapp.org/help/apps/ai_chat_panel
+- Documentation Joplin : AI chat panel (en anglais)
+- Ce que le panneau intégré lit et modifie.
+- https://joplinapp.org/help/apps/ai_semantic_search
+- Documentation Joplin : Semantic search (en anglais)
+- Indexation sur l\'appareil, taille du modèle et plateformes prises en charge.
+- https://joplinapp.org/news/20261021-joplin-cloud-ai-privacy/
+- Joplin : confidentialité de Joplin Cloud AI (en anglais)
+- Où sont traitées les requêtes de Joplin Cloud AI.
+- https://github.com/alondmnt/joplin-plugin-jarvis
+- Un plugin d\'assistant IA pour Joplin, sur ordinateur et mobile.
+- Joplin AI Agent（GitHubリポジトリ：[github.com/HugoValim/joplin-ai-plugin](https://github.com/HugoValim/joplin-ai-plugin)、プラグインID `com.hugovalim.joplin-ai-agent`）は、オープンソースのノートアプリ[Joplin](https://joplinapp.org)向けにコミュニティが開発したプラグインで、ノート・ノートブック・テキストファイルへの読み書きアクセスを持つAIチャットエージェントを追加します。ベンダー固有のSDKを使わず、任意のOpenAI互換
+- Joplin AI Agentは、OllamaやLM StudioでJoplinノートとAIチャットできるコミュニティプラグインです。導入方法、書き込み前の確認、制限、開発状況を解説します。
+- **Joplin AI Agentは、ノートアプリ[Joplin](https://joplinapp.org)向けの無料・MITライセンスのコミュニティプラグイン**で、ノート・ノートブック・テキストファイルを読み取り、レビュー後に編集できるAIチャットエージェントを追加します。独立開発者の[HugoValim](https://github.com/HugoValim)が開発し、[GitHub](https://github.com/HugoValim/joplin-ai-plugin)を通じてオープンソースとして配布されており、Joplin公式製品ではありません。[Ollama](htt
+- [Joplinプラグインカタログ](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)に掲載。Joplinの設定 → プラグインからインストール
+- 初期設定では変更案はレビュー待ちになる。チャットごとの「Bypass permissions」を有効にすると削除以外の変更が先に適用される（削除は必ずレビュー）
+- 取り消しは直近10回分の実行（7日以内）が対象。競合はノートの更新時刻とファイルのハッシュで検出
+- ノート検索は任意で有効化。Joplin 3.6はキーワード検索、3.7以降は意味検索の結果も追加
+- Joplin AI Agentは、初期設定で書き込み前にレビューするAIチャットエージェントをJoplinに追加するコミュニティプラグインで、完全にローカルなOllamaやLM Studioサーバーを含む任意のOpenAI互換エンドポイントに接続できます。
+- Joplin内にAIチャットパネルを追加し、ノートを読んで編集案を出します。初期設定では、編集案はあなたが承認するまで適用されません。OllamaやLM Studioで自分のPC上のモデルに接続すれば、ノートの本文はクラウド事業者ではなくそのモデルに送られます。
+- 初期設定では変更案はレビュー待ちになる。チャットごとの「Bypass permissions」を有効にすると削除以外の変更が先に適用される（削除は必ずレビュー）
+- 取り消しは直近10回分の実行（7日以内）が対象。競合はノートの更新時刻とファイルのハッシュで検出
+- ノート検索は任意で有効化。Joplin 3.6はキーワード検索、3.7以降は意味検索の結果も追加
+- 2026年8月13日以降、更新がありません。これはプラグインの[GitHubリポジトリ](https://github.com/HugoValim/joplin-ai-plugin)での最新の活動日で、[Joplinプラグインカタログ](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)の最新版0.17.1は2026年8月4日付です。開発が止まっている可能性があるため、利用する前に状況を確認してください。
+- **Joplin AI Agentは、クロスプラットフォームのオープンソースノートアプリ[Joplin](https://joplinapp.org)向けのコミュニティプラグイン**で、独立開発者[HugoValim](https://github.com/HugoValim)がMITライセンスのオープンソースソフトウェアとして開発・配布しています。自身の[GitHubリポジトリ](https://github.com/HugoValim/joplin-ai-plugin)によれば、Joplinプロファイル内のノート・ノートブック・テキストファイルに対して、ツールベースの読み書きアクセスを持つ
+- [Joplinプラグインカタログ](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)の版は0.17.1（2026年8月4日）。リポジトリのREADMEは0.7.0のまま
+- このプラグインは[Joplinプラグインカタログ](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)に掲載されています。GitHubリポジトリには公開リリースがないため、すぐ使える入手先はカタログです。PromptQuorumはインストールを検証していません。
+- 自身の[README](https://github.com/HugoValim/joplin-ai-plugin)によれば、Joplin AI Agentはボールト全体を把握したチャット、ツールベースのファイルアクセス、そして初期設定では書き込み前のレビューステップを組み合わせています。
+- **任意のノート検索（RAG）** — Joplin 3.6ではノートのキーワード検索。3.7以降はJoplinの意味検索の結果も統合
+- **初期設定では書き込み前にレビュー** — 変更案は一時的な差分ドキュメントとして表示され、適用か破棄を選ぶ
+- **競合検出** — ノートの更新時刻とファイルのSHA-256ハッシュで途中の変更を検出し、競合した項目は変更しない
+- **AskモードとAgentモード** — Askは読み取り専用、Agentは変更の提案も可能
+- すべての設定はJoplinの設定 →「Joplin AI Agent」にあります。プラグインはベンダー固有のSDKではなく汎用のOpenAI互換プロトコルを話すため、同じAPI形式を公開しているローカルまたはセルフホストのサーバーであれば、ベースURLを変更するだけで動作するはずです。これらはプラグイン側の項目です。Joplin内蔵のAIは設定 → AIで別に設定します。
+- **Joplin AI Agentは単体アプリではなくJoplinのプラグインです。**先に[Joplin](https://joplinapp.org/download/)をインストールしてください。デスクトップ版の設定 → プラグインで「Joplin AI Agent」を検索してインストールします。[カタログページ](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)の版は0.17.1です。
+- Joplinの設定 → プラグインで「Joplin AI Agent」を検索してインストールし、求められたら再起動する。
+- Joplin 3.6以降が必要で、デスクトップ専用です。GitHubにはダウンロード用のリリースがありません。ソースからビルドした`.jpl`ファイルは「ファイルからインストール」で読み込みます。
+- **初期設定では、Joplin AI Agentが提案するノートやファイルの変更は、適用前にすべてレビュー表示されます。**内容を確認して適用か破棄を選びます。削除を伴わない変更については、チャットごとの設定でこの確認を省けます。
+- **差分を確認してから書き込み** — レビュー有効時、変更案は実際のノートに反映される前に一時的な差分ドキュメントで表示される
+- **競合検出** — 適用前にノートの更新時刻とファイルのSHA-256ハッシュを照合する
+- **Bypass permissions（初期設定はオフ）** — チャットで有効にすると、削除以外の変更は自動適用され、後から保持か取り消しを選ぶ。削除は引き続きレビューが必要
+- **シークレットノートブック** — シークレット指定したノートブックは、エージェントのツールとノート検索の対象外
+- 個人開発者1人のコミュニティプラグインを、Joplinのプラグイン設定から導入することに抵抗がない
+- Joplin 3.6で意味検索を使いたい（3.7以降が必要）
+- 最近も更新されているプラグインが必要（リポジトリは2026年8月13日以降更新なし）
+- 開いているノートについて質問できれば十分（Joplin 3.7内蔵のチャットパネルならプラグイン不要）
+- **はい。Joplin 3.7でデスクトップ版に独自のAI機能が追加されました。ベータ版で、初期設定はオフです。**作業中のノートについて会話するだけならプラグインは不要です。
+- **有効化** — 設定 → AIでAI機能をオンにし、チャットプロバイダーを選ぶ
+- **チャットパネル** — 開いているノートか選択範囲のみが対象。依頼した編集はノートに直接反映され、Ctrl/Cmd+Zで戻せる（[ドキュメント](https://joplinapp.org/help/apps/ai_chat_panel)）
+- **プロバイダー** — Joplin Cloud AI、Anthropic、またはOpenAI互換サーバー。OllamaのベースURLは`http://localhost:11434/v1`（[ドキュメント](https://joplinapp.org/help/apps/ai_chat)）
+- **リモートプロバイダー** — 「Allow remote AI providers」をオンにするまで遮断される。自分のPCや社内ネットワーク上のサーバーはそのまま使える
+- **意味検索** — 約140 MBのダウンロード後は端末内で動作。Intel Macとモバイルは非対応（[ドキュメント](https://joplinapp.org/help/apps/ai_semantic_search)）
+- **MCPサーバー** — 外部のAIアプリがノートを検索・閲覧し、許可すれば編集もできる
+- 設定 → AIでベースURLを求められたら、サーバーのアドレスを`/v1`まで入力してください。本記事のプラグインには専用のベースURL欄があります。
+- Joplin内で近い代替は、内蔵のAIチャットパネルと、Jarvisなどの他のプラグインです。Obsidian向けには、PromptQuorumで関連する2つのプラグインをレビューしています。
+- **Joplin内蔵のAIチャット** — 3.7からデスクトップ版に搭載。対象は開いているノートか選択範囲のみ（[ドキュメント](https://joplinapp.org/help/apps/ai_chat_panel)）
+- **[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis)** — デスクトップとモバイル向けのJoplinプラグイン。チャット、ノートを参照したチャット、意味検索に対応し、カタログの版は0.14.2（2026年9月5日）。PromptQuorumは未検証です。
+- 誤解2：GitHub Releasesでダウンロードを探す
+- このリポジトリには公開リリースがありません。Joplinの設定 → プラグインからインストールするか、ソースから`.jpl`をビルドしてください。
+- 誤解4：ノート検索にはJoplin 3.7が必須だと思う
+- キーワード検索はJoplin 3.6でも動作します。3.7以降では意味検索の結果が加わります。
+- Joplinデスクトップ版の設定 → プラグインで「Joplin AI Agent」を検索してインストールします。このプラグインはJoplinのカタログに掲載されています。GitHubにはリリースがないため、別の方法はソースから.jplをビルドして「ファイルからインストール」を使うことです。
+- プラグイン自体にはJoplin 3.6以上が必要です。任意のノート検索は3.6ではキーワード検索で、Joplin 3.7以上では意味検索の結果が加わります。
+- 初期設定では自動編集しません。変更案は差分ドキュメントで表示され、適用か破棄を選びます。チャットで「Bypass permissions」を有効にすると、削除以外の変更は自動適用され、後から保持か取り消しを選べます。削除は必ずレビューが必要で、シークレットノートブックは対象外です。
+- はい。直近10回分の実行（7日以内）が保持されるため、最近の変更を元に戻せます。あわせて自分でもノートをバックアップしてください。
+- はい。Joplin 3.7でデスクトップ版にAI機能が追加されました。ベータ版で、初期設定はオフです。チャットパネルは開いているノートか選択範囲を対象にし、依頼した編集はノートに直接書き込まれます。
+- JoplinのAI設定のベースURLには何を入力しますか？
+- OpenAI互換サーバーのアドレスを/v1まで入力します。同じPCのOllamaならhttp://localhost:11434/v1です。内蔵AIは設定 → AIで、Joplin AI Agentは設定 → Joplin AI Agentの専用欄で指定します。
+- Joplin Cloud AIではノートは端末内にとどまりますか？
+- いいえ。Joplin Cloud AIはホスト型サービスです。Joplinの2026年10月21日の説明では、リクエストはMistral AIのEUエンドポイントに送られ、Zero Data Retentionが適用されます。ローカルで完結させたい場合は、OllamaやLM Studioなどで自分のPCのモデルを使ってください。
+- Joplin AI Agentは今も開発されていますか？
+- 不明です。GitHubリポジトリの最後の活動は2026年8月13日、カタログの最新版0.17.1は2026年8月4日付です。リポジトリはアーカイブ扱いにはなっていません。
+- 公式ダウンロードページ https://joplinapp.org/download/ から入手します。Joplin AI Agentは、その後デスクトップ版の設定 → プラグインから追加します。
+- プラグインの正規のソースコードリポジトリ、README、ライセンス。
+- https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/
+- Joplinプラグインカタログ：Joplin AI Agent
+- 掲載バージョン、必要なJoplinのバージョン、最終更新日。
+- https://joplinapp.org/help/apps/ai_chat
+- 内蔵AIのプロバイダー、ベースURL、リモートプロバイダーの設定。
+- https://joplinapp.org/help/apps/ai_chat_panel
+- Joplinドキュメント：AI chat panel（英語）
+- https://joplinapp.org/help/apps/ai_semantic_search
+- Joplinドキュメント：Semantic search（英語）
+- 端末内の索引作成、モデルのサイズ、対応プラットフォーム。
+- https://joplinapp.org/news/20261021-joplin-cloud-ai-privacy/
+- Joplin：Joplin Cloud AIのプライバシー（英語）
+- Joplin Cloud AIのリクエストが処理される場所。
+- https://github.com/alondmnt/joplin-plugin-jarvis
+- デスクトップとモバイル向けのJoplin用AIアシスタントプラグイン。
+- Joplin AI Agent（GitHub仓库见[github.com/HugoValim/joplin-ai-plugin](https://github.com/HugoValim/joplin-ai-plugin)，插件ID为`com.hugovalim.joplin-ai-agent`）是为开源笔记应用[Joplin](https://joplinapp.org)开发的社区插件，为其添加了一个可读写笔记、笔记本和文本文件的AI聊天代理。它无需厂商专属SDK，可连接任意OpenAI兼容的HTTP/SSE端点，默认基础URL为`http://localhost:11434/v1`，与[O
+- Joplin AI Agent评测：通过Ollama或LM Studio在Joplin笔记中使用AI聊天的社区插件。介绍安装方法、写入前审核、功能限制，以及项目目前的维护状态和内置AI功能对比。
+- **Joplin AI Agent是面向笔记应用[Joplin](https://joplinapp.org)的免费、MIT许可社区插件**，它添加了一个可以读取、并在您审核后编辑笔记、笔记本和文本文件的AI聊天代理。该插件由独立开发者[HugoValim](https://github.com/HugoValim)开发，通过[GitHub](https://github.com/HugoValim/joplin-ai-plugin)以开源软件形式发布，并非Joplin官方产品。它可通过设置一个基础URL字段连接到任意OpenAI兼容的HTTP/SSE端点——包括[Ollama](https:
+- 已收录于[Joplin插件目录](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)：在Joplin的设置 → 插件中安装
+- 默认情况下，提议的修改等待你审核；可按聊天开启“Bypass permissions”，让非删除类修改先行应用（删除操作始终需要审核）
+- 可撤销最近十次运行（不超过七天）；通过笔记时间戳和文件哈希检测冲突
+- 笔记检索需手动开启：Joplin 3.6上为关键词搜索，3.7及以上会加入语义搜索结果
+- Joplin AI Agent是一款社区插件，为Joplin笔记应用添加了默认写入前需审核的AI聊天代理，可连接任意OpenAI兼容端点，包括完全本地的Ollama和LM Studio服务器。
+- 它在Joplin里增加一个AI聊天面板，可以读取笔记并提出修改建议，默认需经你批准才生效。通过Ollama或LM Studio连接到你自己电脑上的模型后，笔记文本发给该模型，而不是云服务商。
+- 默认情况下，提议的修改等待你审核；可按聊天开启“Bypass permissions”，让非删除类修改先行应用（删除操作始终需要审核）
+- 可撤销最近十次运行（不超过七天）；通过笔记时间戳和文件哈希检测冲突
+- 笔记检索需手动开启：Joplin 3.6上为关键词搜索，3.7及以上会加入语义搜索结果
+- 自2026年8月13日以来没有任何更新。这是该插件[GitHub仓库](https://github.com/HugoValim/joplin-ai-plugin)的最后一次活动；[Joplin插件目录](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)中的最新版本0.17.1发布于2026年8月4日。该项目可能已无人维护，使用前请先确认。
+- **Joplin AI Agent是面向跨平台开源笔记应用[Joplin](https://joplinapp.org)的社区插件**，由独立开发者[HugoValim](https://github.com/HugoValim)开发，并以MIT许可证的开源软件形式发布。根据其自身的[GitHub仓库](https://github.com/HugoValim/joplin-ai-plugin)，它为Joplin配置文件中的笔记、笔记本和文本文件添加了基于工具的读写访问能力的AI代理，提议的修改默认要等待你审核。
+- [Joplin插件目录](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)中的版本为0.17.1（2026年8月4日）；仓库的README仍写着0.7.0
+- 该插件已收录于[Joplin插件目录](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)。其GitHub仓库没有发布任何Release，因此插件目录是现成的下载途径。PromptQuorum未测试安装过程。
+- 根据其自身的[README](https://github.com/HugoValim/joplin-ai-plugin)，Joplin AI Agent结合了理解整个笔记库的聊天功能、基于工具的文件访问以及默认开启的写入前审核步骤。
+- **可选的笔记检索（RAG）** — Joplin 3.6上对笔记做关键词搜索；3.7及以上会合并Joplin的语义搜索结果
+- **默认先审核再写入** — 提议的修改显示为临时差异文档，由你应用或丢弃
+- **冲突检测** — 用笔记时间戳和文件SHA-256哈希发现期间的改动，有冲突的项目保持不变
+- **Ask与Agent模式** — Ask模式只读；Agent模式还能提议修改
+- 所有配置都位于Joplin设置→“Joplin AI Agent”中。由于该插件使用通用的OpenAI兼容协议而非特定厂商SDK，理论上任何暴露相同API形态的本地或自托管服务器，只需更改基础URL即可使用。这些字段属于插件本身。Joplin内置AI另在设置 → AI中配置。
+- **Joplin AI Agent是安装在Joplin里的插件，不是独立应用**，因此需要先安装[Joplin](https://joplinapp.org/download/)。在桌面端打开设置 → 插件，搜索“Joplin AI Agent”并安装。[插件目录页面](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)显示版本为0.17.1。
+- 在Joplin中打开设置 → 插件，搜索“Joplin AI Agent”，安装后按提示重启。
+- 需要Joplin 3.6或更高版本，仅限桌面端。GitHub上没有可下载的Release；从源码构建会生成`.jpl`文件，用“从文件安装”加载。
+- **默认情况下，Joplin AI Agent提议的每一处笔记或文件修改都会先展示给你审核。**你决定应用或丢弃。对于不删除内容的修改，可按聊天关闭这一步。
+- **先看差异再写入** — 开启审核时，修改建议先以临时差异文档呈现，之后才会改动真实笔记
+- **冲突检测** — 应用前比对笔记的最后修改时间和文件的SHA-256哈希
+- **Bypass permissions（默认关闭）** — 在某个聊天中开启后，非删除类修改会自动应用，之后可选择保留或撤销；删除仍需审核
+- **机密笔记本** — 标记为机密的笔记本不参与代理工具和笔记检索
+- 你接受由单一开发者维护、通过Joplin插件设置安装的社区插件
+- 你想在Joplin 3.6上做语义检索（需要3.7或更高版本）
+- 你需要近期仍在更新的插件（该仓库自2026年8月13日起没有更新）
+- 只需就当前打开的笔记提问即可（Joplin 3.7内置聊天面板无需插件就能做到）
+- **有。Joplin 3.7为桌面端加入了自带的AI功能，标记为Beta，默认关闭。**只想就当前笔记对话，不需要安装插件。
+- **开启方法** — 设置 → AI，启用AI功能后选择聊天服务商
+- **聊天面板** — 只处理当前笔记或所选内容；要求的修改直接写入笔记，可用Ctrl/Cmd+Z撤销（[文档](https://joplinapp.org/help/apps/ai_chat_panel)）
+- **服务商** — Joplin Cloud AI、Anthropic或任意OpenAI兼容服务器；Ollama的基础URL是`http://localhost:11434/v1`（[文档](https://joplinapp.org/help/apps/ai_chat)）
+- **远程服务商** — 开启“Allow remote AI providers”之前会被阻止；本机或私有网络中的服务器无需开启
+- **语义搜索** — 下载约140 MB后在本机运行；不支持Intel版Mac和移动端（[文档](https://joplinapp.org/help/apps/ai_semantic_search)）
+- **MCP服务器** — 让外部AI应用搜索、读取笔记，经你允许后还可编辑
+- 如果Joplin在设置 → AI中要求填写基础URL，请输入带`/v1`的服务器地址。本文评测的插件有自己的基础URL字段。
+- 在Joplin内部，最接近的替代是内置AI聊天面板和Jarvis等其他插件。面向Obsidian用户，PromptQuorum评测过两款相关插件。
+- **Joplin内置AI聊天** — 自3.7起内置于桌面端，仅处理当前笔记或所选内容（[文档](https://joplinapp.org/help/apps/ai_chat_panel)）
+- **[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis)** — 支持桌面端和移动端的Joplin插件，提供聊天、基于笔记的聊天和语义搜索；目录页面显示版本0.14.2（2026年9月5日）。PromptQuorum未测试。
+- 该仓库没有发布任何Release。请在Joplin的设置 → 插件中安装，或从源码构建`.jpl`文件。
+- 关键词检索在Joplin 3.6上即可使用。3.7及以上版本会额外加入语义搜索结果。
+- 在Joplin桌面端打开设置 → 插件，搜索“Joplin AI Agent”并安装。该插件已收录于Joplin插件目录。GitHub上没有Release下载，另一种方式是从源码构建.jpl文件并使用“从文件安装”。
+- 插件本身需要Joplin 3.6或更高版本。可选的笔记检索在3.6上使用关键词搜索，3.7及以上会加入语义搜索结果。
+- 默认不会。修改建议以临时差异文档显示，由你应用或丢弃。若在某个聊天中开启“Bypass permissions”，非删除类修改会自动应用，之后可保留或撤销。删除操作始终需要审核，机密笔记本不在范围内。
+- 可以。插件保留最近十次运行（不超过七天），可还原近期改动。仍建议自行备份笔记。
+- 有。Joplin 3.7为桌面端加入了AI功能，标记为Beta，默认关闭。聊天面板处理当前笔记或所选内容，你要求的修改会直接写入笔记。
+- 填写OpenAI兼容服务器的地址，包含/v1。本机运行的Ollama是http://localhost:11434/v1。内置AI在设置 → AI中配置；Joplin AI Agent在设置 → Joplin AI Agent中有单独的字段。
+- 使用Joplin Cloud AI时笔记会留在本机吗？
+- 不会。Joplin Cloud AI是托管服务。Joplin在2026年10月21日的说明中称，请求发送到Mistral AI的欧盟端点，并启用Zero Data Retention。想在本地对话，请通过Ollama或LM Studio使用自己电脑上的模型。
+- 尚不清楚。GitHub仓库最后一次活动是2026年8月13日，插件目录中的最新版本0.17.1发布于2026年8月4日。仓库没有标记为归档。
+- 从官方下载页面 https://joplinapp.org/download/ 获取。安装后，再在桌面端的设置 → 插件中添加Joplin AI Agent。
+- https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/
+- Joplin插件目录中的Joplin AI Agent
+- https://joplinapp.org/help/apps/ai_chat
+- https://joplinapp.org/help/apps/ai_chat_panel
+- Joplin文档：AI chat panel（英文）
+- https://joplinapp.org/help/apps/ai_semantic_search
+- Joplin文档：Semantic search（英文）
+- https://joplinapp.org/news/20261021-joplin-cloud-ai-privacy/
+- Joplin：Joplin Cloud AI的隐私说明（英文）
+- https://github.com/alondmnt/joplin-plugin-jarvis
+- 适用于桌面端和移动端的Joplin AI助手插件。
+- Joplin AI Agent (repositorio en [github.com/HugoValim/joplin-ai-plugin](https://github.com/HugoValim/joplin-ai-plugin), ID de plugin `com.hugovalim.joplin-ai-agent`) es un plugin desarrollado por la comunidad para [Joplin](https://joplinapp.org), la aplicación de notas de código abierto, que añade u
+- Joplin AI Agent: plugin comunitario para chatear con IA en tus notas con Ollama o LM Studio. Instalación, revisión de cambios, límites y mantenimiento.
+- **Joplin AI Agent es un plugin comunitario gratuito, con licencia MIT, para la aplicación de notas [Joplin](https://joplinapp.org)** que añade un agente de chat con IA capaz de leer y, tras su revisión, editar notas, libretas y archivos de texto. Está desarrollado por el desarrollador independiente 
+- Figura en el [catálogo de plugins de Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/): se instala en Joplin desde Ajustes → Plugins
+- Por defecto, los cambios propuestos esperan tu revisión; el interruptor opcional «Bypass permissions» de cada chat aplica primero los cambios que no borran nada (los borrados siempre se revisan)
+- Deshacer cubre las diez últimas ejecuciones, con un máximo de siete días; los conflictos se detectan con la fecha de las notas y el hash de los archivos
+- La búsqueda en notas es opcional: por palabras clave en Joplin 3.6, con resultados semánticos añadidos en Joplin 3.7 o posterior
+- ¿Joplin tiene un chat de IA integrado?
+- Joplin AI Agent es un plugin comunitario que añade a Joplin un agente de chat con IA que por defecto pide revisión antes de escribir, conectándose a cualquier endpoint compatible con OpenAI, incluidos servidores Ollama y LM Studio totalmente locales.
+- Añade a Joplin un panel de chat de IA que puede leer tus notas y proponer cambios, que por defecto esperan tu aprobación. Conéctalo mediante Ollama o LM Studio a un modelo en tu propio ordenador y el texto de las notas irá a ese modelo en lugar de a un proveedor en la nube.
+- Por defecto, los cambios propuestos esperan tu revisión; el interruptor opcional «Bypass permissions» de cada chat aplica primero los cambios que no borran nada (los borrados siempre se revisan)
+- Deshacer cubre las diez últimas ejecuciones, con un máximo de siete días; los conflictos se detectan con la fecha de las notas y el hash de los archivos
+- La búsqueda en notas es opcional: por palabras clave en Joplin 3.6, con resultados semánticos añadidos en Joplin 3.7 o posterior
+- Sin actualizaciones desde el 13 de agosto de 2026. Es la última actividad en el [repositorio de GitHub](https://github.com/HugoValim/joplin-ai-plugin) del plugin; la versión más reciente del [catálogo de plugins de Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/), 0.17.1,
+- **Joplin AI Agent es un plugin comunitario para [Joplin](https://joplinapp.org)**, la aplicación de notas de código abierto multiplataforma, desarrollado por el desarrollador independiente [HugoValim](https://github.com/HugoValim) y distribuido como software de código abierto bajo licencia MIT. Segú
+- Versión 0.17.1 (4 de agosto de 2026) en el [catálogo de plugins de Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/); el README del repositorio aún indica 0.7.0
+- El plugin figura en el [catálogo de plugins de Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/). Su repositorio de GitHub no tiene releases publicadas, así que el catálogo es la descarga lista para usar. PromptQuorum no ha probado la instalación.
+- Joplin AI Agent combina chat consciente de tu bóveda de notas, acceso a archivos basado en herramientas, y, por defecto, un paso de revisión antes de escribir, según su propio [README](https://github.com/HugoValim/joplin-ai-plugin).
+- **Búsqueda en notas (RAG) opcional** — por palabras clave en Joplin 3.6; desde Joplin 3.7 se suman los resultados de la búsqueda semántica de Joplin
+- **Revisión antes de escribir, por defecto** — cada cambio propuesto aparece en un documento de diferencias temporal que aplicas o descartas
+- **Detección de conflictos** — la fecha de las notas y el hash SHA-256 de los archivos detectan cambios intermedios; los elementos en conflicto no se tocan
+- **Modos Ask y Agent** — Ask solo lee; Agent además puede proponer cambios
+- Toda la configuración se encuentra en Joplin Ajustes → "Joplin AI Agent". Como el plugin usa un protocolo genérico compatible con OpenAI en lugar de llamar a un SDK específico de un proveedor, cualquier servidor local o autoalojado que exponga esa misma forma de API debería funcionar cambiando solo 
+- **Joplin AI Agent se instala como plugin dentro de Joplin, no como aplicación aparte**, así que primero necesitas [Joplin](https://joplinapp.org/download/). En la app de escritorio, abre Ajustes → Plugins, busca «Joplin AI Agent» e instálalo. La [página del catálogo](https://joplinapp.org/plugins/pl
+- Catálogo de plugins de Joplin (recomendado)
+- En Joplin, abre Ajustes → Plugins, busca «Joplin AI Agent», instálalo y reinicia si te lo pide.
+- Requiere Joplin 3.6 o posterior, solo escritorio. En GitHub no hay releases para descargar; al compilar el código se genera un archivo `.jpl` que se carga con «Instalar desde archivo».
+- **Por defecto, cada cambio en una nota o archivo que propone Joplin AI Agent se muestra para revisión antes de aplicarse.** Lo aplicas o lo descartas. Un ajuste por chat permite desactivarlo para los cambios que no borran nada.
+- **Primero las diferencias** — con la revisión activada, la propuesta aparece en un documento temporal antes de tocar la nota real
+- **Detección de conflictos** — antes de aplicar, el plugin compara la fecha de modificación de la nota y el hash SHA-256 del archivo
+- **Bypass permissions (desactivado por defecto)** — si lo activas en un chat, los cambios que no borran se aplican automáticamente y luego puedes conservarlos o deshacerlos; los borrados siguen exigiendo tu revisión
+- **Libretas secretas** — las libretas marcadas como secretas quedan fuera de las herramientas y de la búsqueda del agente
+- Aceptas un plugin comunitario de un único desarrollador, instalado desde los ajustes de plugins de Joplin
+- Quieres búsqueda por significado (semántica) en Joplin 3.6: requiere Joplin 3.7 o posterior
+- Necesitas un plugin con actualizaciones recientes: el repositorio no ha tenido ninguna desde el 13 de agosto de 2026
+- Te basta con preguntar sobre la nota abierta: el panel de chat integrado en Joplin 3.7 lo cubre sin plugin
+- ¿Joplin tiene un chat de IA integrado?
+- **Sí. Joplin 3.7 añadió sus propias funciones de IA a la app de escritorio, en beta y desactivadas por defecto.** No necesitas un plugin para chatear sobre la nota en la que trabajas.
+- **Activarlo** — Ajustes → IA, activa las funciones de IA y elige un proveedor de chat
+- **Panel de chat** — solo sobre la nota abierta o la selección; los cambios pedidos van directos a la nota y Ctrl/Cmd+Z los deshace ([documentación](https://joplinapp.org/help/apps/ai_chat_panel))
+- **Proveedores** — Joplin Cloud AI, Anthropic o cualquier servidor compatible con OpenAI; para Ollama la URL base es `http://localhost:11434/v1` ([documentación](https://joplinapp.org/help/apps/ai_chat))
+- **Proveedores remotos** — bloqueados hasta que actives «Allow remote AI providers»; un servidor en tu ordenador o red privada funciona sin ello
+- **Búsqueda semántica** — se ejecuta en tu dispositivo tras descargar unos 140 MB; no disponible en Mac Intel ni en móvil ([documentación](https://joplinapp.org/help/apps/ai_semantic_search))
+- **Servidor MCP** — permite que una app de IA externa busque, lea y, si lo autorizas, edite tus notas
+- Si Joplin pide una URL base en Ajustes → IA, escribe la dirección de tu servidor con `/v1`. El plugin reseñado aquí tiene su propio campo de URL base.
+- Dentro de Joplin, las alternativas más cercanas son el panel de chat de IA integrado y otros plugins como Jarvis. Para Obsidian, PromptQuorum tiene reseñas de dos plugins relacionados.
+- **Chat de IA integrado en Joplin** — en la app de escritorio desde la 3.7, limitado a la nota abierta o a tu selección ([documentación](https://joplinapp.org/help/apps/ai_chat_panel))
+- **[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis)** — un plugin de Joplin para escritorio y móvil con chat, chat sobre tus notas y búsqueda semántica; su ficha del catálogo muestra la versión 0.14.2 del 5 de septiembre de 2026. PromptQuorum no lo ha probado.
+- Error 2: buscar la descarga en GitHub Releases
+- El repositorio no tiene releases publicadas. Instala el plugin desde Ajustes → Plugins en Joplin, o compila el archivo `.jpl` desde el código.
+- Error 4: creer que la búsqueda en notas exige Joplin 3.7
+- La búsqueda por palabras clave funciona en Joplin 3.6. Desde Joplin 3.7 se añaden los resultados semánticos.
+- En la app de escritorio de Joplin, abre Ajustes → Plugins, busca «Joplin AI Agent» e instálalo. El plugin figura en el catálogo de Joplin. GitHub no ofrece releases; la otra vía es compilar el archivo .jpl y usar «Instalar desde archivo».
+- Joplin 3.6 o superior para el plugin en sí. La búsqueda opcional en notas usa palabras clave en 3.6; desde Joplin 3.7 se añaden resultados semánticos.
+- Por defecto no. La propuesta aparece en un documento de diferencias que aplicas o descartas. Si activas «Bypass permissions» en un chat, los cambios que no borran se aplican solos y luego puedes conservarlos o deshacerlos. Los borrados siempre requieren tu revisión y las libretas secretas quedan exc
+- Sí. El plugin guarda las diez últimas ejecuciones, con un máximo de siete días, para revertir un cambio reciente. Aun así, haz tu propia copia de seguridad.
+- ¿Joplin tiene un chat de IA integrado?
+- Sí. Joplin 3.7 añadió funciones de IA a la app de escritorio, en beta y desactivadas por defecto. El panel de chat trabaja con la nota abierta o tu selección y escribe directamente los cambios que pides.
+- ¿Qué URL base pongo para la IA en Joplin?
+- La dirección de tu servidor compatible con OpenAI, incluido /v1. Para Ollama en el mismo ordenador es http://localhost:11434/v1. La IA integrada se configura en Ajustes → IA; Joplin AI Agent tiene su propio campo en Ajustes → Joplin AI Agent.
+- ¿Con Joplin Cloud AI mis notas se quedan en mi dispositivo?
+- No. Joplin Cloud AI es un servicio alojado. Según la publicación de Joplin del 21 de octubre de 2026, las solicitudes van al punto de acceso europeo de Mistral AI con Zero Data Retention. Para un chat local, usa un modelo en tu ordenador, por ejemplo con Ollama o LM Studio.
+- ¿Se sigue manteniendo Joplin AI Agent?
+- No está claro. La última actividad en el repositorio de GitHub fue el 13 de agosto de 2026 y la versión más reciente del catálogo, 0.17.1, es del 4 de agosto de 2026. El repositorio no está marcado como archivado.
+- En la página oficial https://joplinapp.org/download/. Joplin AI Agent se añade después en la app de escritorio, en Ajustes → Plugins.
+- El repositorio de código fuente canónico, README y licencia del plugin.
+- https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/
+- Joplin AI Agent en el catálogo de plugins de Joplin
+- Versión publicada, versión mínima de Joplin y fecha de la última actualización.
+- https://joplinapp.org/help/apps/ai_chat
+- Documentación de Joplin: AI chat (en inglés)
+- Proveedores, URL base e interruptor de proveedores remotos de la IA integrada.
+- https://joplinapp.org/help/apps/ai_chat_panel
+- Documentación de Joplin: AI chat panel (en inglés)
+- Qué lee y modifica el panel integrado.
+- https://joplinapp.org/help/apps/ai_semantic_search
+- Documentación de Joplin: Semantic search (en inglés)
+- Indexación en el dispositivo, tamaño del modelo y plataformas compatibles.
+- https://joplinapp.org/news/20261021-joplin-cloud-ai-privacy/
+- Joplin: privacidad de Joplin Cloud AI (en inglés)
+- Dónde se procesan las solicitudes de Joplin Cloud AI.
+- https://github.com/alondmnt/joplin-plugin-jarvis
+- Un plugin de asistente de IA para Joplin en escritorio y móvil.
+- Joplin AI Agent (repositório no [github.com/HugoValim/joplin-ai-plugin](https://github.com/HugoValim/joplin-ai-plugin), ID de plugin `com.hugovalim.joplin-ai-agent`) é um plugin desenvolvido pela comunidade para o [Joplin](https://joplinapp.org), o aplicativo de anotações de código aberto, que adici
+- Joplin AI Agent: plugin da comunidade para chat com IA nas suas notas com Ollama ou LM Studio. Instalação, revisão, limites e manutenção atual.
+- **Joplin AI Agent é um plugin comunitário gratuito, com licença MIT, para o aplicativo de anotações [Joplin](https://joplinapp.org)** que adiciona um agente de chat com IA capaz de ler e, após sua revisão, editar notas, cadernos e arquivos de texto. É desenvolvido pelo desenvolvedor independente [Hu
+- Está no [catálogo de plugins do Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/): instale no Joplin em Configurações → Plugins
+- Por padrão, as alterações propostas aguardam sua revisão; a opção “Bypass permissions”, por chat, aplica antes as mudanças que não excluem nada (exclusões são sempre revisadas)
+- Desfazer cobre as dez últimas execuções, com no máximo sete dias; conflitos são detectados pela data das notas e pelo hash dos arquivos
+- A busca nas notas é opcional: por palavras-chave no Joplin 3.6, com resultados semânticos somados no Joplin 3.7 ou superior
+- O Joplin tem chat de IA integrado?
+- Joplin AI Agent é um plugin comunitário que adiciona ao Joplin um agente de chat com IA que por padrão pede revisão antes de escrever, conectando-se a qualquer endpoint compatível com OpenAI, incluindo servidores Ollama e LM Studio totalmente locais.
+- Ele coloca no Joplin um painel de chat com IA que pode ler suas notas e propor alterações, que por padrão aguardam sua aprovação. Conecte-o via Ollama ou LM Studio a um modelo no seu próprio computador e o texto das notas vai para esse modelo, não para um provedor na nuvem.
+- Por padrão, as alterações propostas aguardam sua revisão; a opção “Bypass permissions”, por chat, aplica antes as mudanças que não excluem nada (exclusões são sempre revisadas)
+- Desfazer cobre as dez últimas execuções, com no máximo sete dias; conflitos são detectados pela data das notas e pelo hash dos arquivos
+- A busca nas notas é opcional: por palavras-chave no Joplin 3.6, com resultados semânticos somados no Joplin 3.7 ou superior
+- Sem atualização desde 13 de agosto de 2026. Essa é a última atividade no [repositório do GitHub](https://github.com/HugoValim/joplin-ai-plugin) do plugin; a versão mais recente no [catálogo de plugins do Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/), 0.17.1, é de 4 de 
+- **Joplin AI Agent é um plugin comunitário para o [Joplin](https://joplinapp.org)**, o aplicativo de anotações de código aberto multiplataforma, desenvolvido pelo desenvolvedor independente [HugoValim](https://github.com/HugoValim) e distribuído como software de código aberto sob a licença MIT. Segun
+- Versão 0.17.1 (4 de agosto de 2026) no [catálogo de plugins do Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/); o README do repositório ainda cita 0.7.0
+- O plugin está no [catálogo de plugins do Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/). O repositório no GitHub não tem releases publicadas, então o catálogo é o download pronto. O PromptQuorum não testou a instalação.
+- Joplin AI Agent combina chat ciente do cofre de notas, acesso a arquivos baseado em ferramentas, e, por padrão, uma etapa de revisão antes de escrever, segundo seu próprio [README](https://github.com/HugoValim/joplin-ai-plugin).
+- **Busca nas notas (RAG) opcional** — por palavras-chave no Joplin 3.6; a partir do Joplin 3.7 entram também os resultados da busca semântica do Joplin
+- **Revisão antes de escrever, por padrão** — a alteração proposta aparece em um documento de diferenças temporário que você aplica ou descarta
+- **Detecção de conflitos** — a data das notas e o hash SHA-256 dos arquivos identificam mudanças feitas nesse meio-tempo; itens em conflito ficam intactos
+- **Modos Ask e Agent** — Ask apenas lê; Agent também pode propor alterações
+- Toda a configuração fica em Joplin Configurações → "Joplin AI Agent". Como o plugin fala um protocolo genérico compatível com OpenAI em vez de chamar um SDK específico de fornecedor, qualquer servidor local ou autogerenciado que exponha essa mesma forma de API deve funcionar alterando apenas a URL b
+- **O Joplin AI Agent é instalado como plugin dentro do Joplin, não como aplicativo separado**, por isso o [Joplin](https://joplinapp.org/download/) precisa estar instalado. No app de desktop, abra Configurações → Plugins, procure “Joplin AI Agent” e instale. A [página do catálogo](https://joplinapp.o
+- Catálogo de plugins do Joplin (recomendado)
+- No Joplin, abra Configurações → Plugins, procure “Joplin AI Agent”, instale e reinicie se solicitado.
+- Requer Joplin 3.6 ou superior, apenas desktop. Não há releases para baixar no GitHub; compilar o código gera um arquivo `.jpl` carregado com “Instalar de um arquivo”.
+- **Por padrão, toda alteração em nota ou arquivo proposta pelo Joplin AI Agent é mostrada para revisão antes de ser aplicada.** Você aplica ou descarta. Uma opção por chat desliga isso para mudanças que não excluem nada.
+- **Diferenças antes da escrita** — com a revisão ativa, a proposta aparece em um documento temporário antes de tocar a nota real
+- **Detecção de conflitos** — antes de aplicar, o plugin compara a data de modificação da nota e o hash SHA-256 do arquivo
+- **Bypass permissions (desligado por padrão)** — se ativado em um chat, mudanças que não excluem são aplicadas automaticamente e depois oferecidas para manter ou desfazer; exclusões ainda exigem sua revisão
+- **Cadernos secretos** — cadernos marcados como secretos ficam fora das ferramentas e da busca do agente
+- Você aceita um plugin da comunidade feito por um único desenvolvedor, instalado pelas configurações de plugins do Joplin
+- Você quer busca por significado (semântica) no Joplin 3.6: isso exige Joplin 3.7 ou superior
+- Você precisa de um plugin com atualizações recentes: o repositório não teve nenhuma desde 13 de agosto de 2026
+- Perguntas sobre a nota aberta bastam: o painel de chat integrado ao Joplin 3.7 faz isso sem plugin
+- O Joplin tem chat de IA integrado?
+- **Sim. O Joplin 3.7 adicionou recursos próprios de IA ao app de desktop, em beta e desligados por padrão.** Você não precisa de plugin para conversar sobre a nota em que está trabalhando.
+- **Ativação** — Configurações → IA, ative os recursos de IA e escolha um provedor de chat
+- **Painel de chat** — apenas sobre a nota aberta ou a seleção; as alterações pedidas vão direto para a nota e Ctrl/Cmd+Z desfaz ([documentação](https://joplinapp.org/help/apps/ai_chat_panel))
+- **Provedores** — Joplin Cloud AI, Anthropic ou qualquer servidor compatível com OpenAI; para o Ollama a URL base é `http://localhost:11434/v1` ([documentação](https://joplinapp.org/help/apps/ai_chat))
+- **Provedores remotos** — bloqueados até você ativar “Allow remote AI providers”; um servidor no seu computador ou rede privada funciona sem isso
+- **Busca semântica** — roda no seu dispositivo após baixar cerca de 140 MB; indisponível em Macs Intel e no celular ([documentação](https://joplinapp.org/help/apps/ai_semantic_search))
+- **Servidor MCP** — permite que um app de IA externo pesquise, leia e, se você autorizar, edite suas notas
+- Se o Joplin pedir uma URL base em Configurações → IA, informe o endereço do seu servidor com `/v1`. O plugin analisado aqui tem campo próprio de URL base.
+- Dentro do Joplin, as alternativas mais próximas são o painel de chat de IA integrado e outros plugins como o Jarvis. Para Obsidian, o PromptQuorum tem análises de dois plugins relacionados.
+- **Chat de IA integrado do Joplin** — no app de desktop desde a 3.7, limitado à nota aberta ou à sua seleção ([documentação](https://joplinapp.org/help/apps/ai_chat_panel))
+- **[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis)** — um plugin do Joplin para desktop e celular com chat, chat sobre suas notas e busca semântica; a página do catálogo mostra a versão 0.14.2 de 5 de setembro de 2026. O PromptQuorum não o testou.
+- Erro 2: procurar o download no GitHub Releases
+- O repositório não tem releases publicadas. Instale o plugin em Configurações → Plugins no Joplin ou compile o arquivo `.jpl` a partir do código.
+- Erro 4: achar que a busca nas notas exige Joplin 3.7
+- A busca por palavras-chave funciona no Joplin 3.6. A partir do Joplin 3.7 somam-se os resultados semânticos.
+- No app de desktop do Joplin, abra Configurações → Plugins, procure “Joplin AI Agent” e instale. O plugin está no catálogo do Joplin. O GitHub não oferece releases; o outro caminho é compilar o arquivo .jpl e usar “Instalar de um arquivo”.
+- Joplin 3.6 ou superior para o plugin em si. A busca opcional nas notas usa palavras-chave no 3.6; a partir do Joplin 3.7 entram resultados semânticos.
+- Por padrão, não. A proposta aparece em um documento de diferenças que você aplica ou descarta. Com “Bypass permissions” ativo em um chat, mudanças que não excluem são aplicadas sozinhas e depois oferecidas para manter ou desfazer. Exclusões sempre exigem sua revisão e cadernos secretos ficam de fora
+- Sim. O plugin guarda as dez últimas execuções, com no máximo sete dias, para reverter uma mudança recente. Mesmo assim, mantenha seu próprio backup.
+- O Joplin tem chat de IA integrado?
+- Sim. O Joplin 3.7 adicionou recursos de IA ao app de desktop, em beta e desligados por padrão. O painel de chat trabalha com a nota aberta ou a seleção e grava direto na nota as alterações pedidas.
+- Qual URL base informar para a IA no Joplin?
+- O endereço do seu servidor compatível com OpenAI, incluindo /v1. Para o Ollama no mesmo computador é http://localhost:11434/v1. A IA integrada é configurada em Configurações → IA; o Joplin AI Agent tem campo próprio em Configurações → Joplin AI Agent.
+- Com o Joplin Cloud AI minhas notas ficam no meu dispositivo?
+- Não. O Joplin Cloud AI é um serviço hospedado. Segundo a publicação do Joplin de 21 de outubro de 2026, as solicitações vão para o endpoint europeu da Mistral AI com Zero Data Retention. Para um chat local, use um modelo no seu computador, por exemplo com Ollama ou LM Studio.
+- O Joplin AI Agent ainda é mantido?
+- Não está claro. A última atividade no repositório do GitHub foi em 13 de agosto de 2026 e a versão mais recente no catálogo, 0.17.1, é de 4 de agosto de 2026. O repositório não está marcado como arquivado.
+- Na página oficial https://joplinapp.org/download/. O Joplin AI Agent é adicionado depois no app de desktop, em Configurações → Plugins.
+- O repositório de código-fonte canônico, README e licença do plugin.
+- https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/
+- Joplin AI Agent no catálogo de plugins do Joplin
+- Versão listada, versão mínima do Joplin e data da última atualização.
+- https://joplinapp.org/help/apps/ai_chat
+- Documentação do Joplin: AI chat (em inglês)
+- Provedores, URL base e opção de provedores remotos da IA integrada.
+- https://joplinapp.org/help/apps/ai_chat_panel
+- Documentação do Joplin: AI chat panel (em inglês)
+- O que o painel integrado lê e altera.
+- https://joplinapp.org/help/apps/ai_semantic_search
+- Documentação do Joplin: Semantic search (em inglês)
+- Indexação no dispositivo, tamanho do modelo e plataformas compatíveis.
+- https://joplinapp.org/news/20261021-joplin-cloud-ai-privacy/
+- Joplin: privacidade no Joplin Cloud AI (em inglês)
+- Onde as solicitações do Joplin Cloud AI são processadas.
+- https://github.com/alondmnt/joplin-plugin-jarvis
+- Um plugin assistente de IA para Joplin no desktop e no celular.
+- Joplin AI Agent (مستودع GitHub على [github.com/HugoValim/joplin-ai-plugin](https://github.com/HugoValim/joplin-ai-plugin)، معرّف الإضافة `com.hugovalim.joplin-ai-agent`) هي إضافة طوّرها المجتمع لتطبيق الملاحظات مفتوح المصدر [Joplin](https://joplinapp.org)، تضيف وكيل محادثة بالذكاء الاصطناعي مع صلاحي
+- مراجعة Joplin AI Agent: إضافة مجتمعية للمحادثة بالذكاء الاصطناعي داخل ملاحظاتك عبر Ollama أو LM Studio، مع التثبيت والمراجعة والقيود وحالة الصيانة.
+- محادثة الذكاء الاصطناعي في Joplin
+- **Joplin AI Agent إضافة مجانية من المجتمع مرخّصة بموجب MIT لتطبيق الملاحظات [Joplin](https://joplinapp.org)** تضيف وكيل محادثة بالذكاء الاصطناعي قادرًا على قراءة الملاحظات والدفاتر وملفات النصوص، وتعديلها بعد مراجعتك. طوّرها المطوّر المستقل [HugoValim](https://github.com/HugoValim) وتُوزَّع كبرمجية 
+- مدرجة في [دليل إضافات Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/): ثبّتها من الإعدادات ← الإضافات داخل Joplin
+- افتراضيًا تنتظر التعديلات المقترحة مراجعتك؛ ويطبّق الخيار «Bypass permissions» لكل محادثة التغييرات التي لا تحذف شيئًا أولًا (الحذف يُراجَع دائمًا)
+- يشمل التراجع آخر عشر عمليات تشغيل خلال سبعة أيام على الأكثر؛ ويُكتشف التعارض عبر توقيت الملاحظات وبصمة الملفات
+- البحث في الملاحظات اختياري: بالكلمات المفتاحية في Joplin 3.6، وتُضاف نتائج البحث الدلالي ابتداءً من Joplin 3.7
+- هل يوجد في Joplin محادثة ذكاء اصطناعي مدمجة؟
+- Joplin AI Agent إضافة من المجتمع تضيف إلى Joplin وكيل محادثة بالذكاء الاصطناعي يطلب المراجعة قبل الكتابة افتراضيًا، وتتصل بأي نقطة نهاية متوافقة مع OpenAI بما في ذلك خوادم Ollama وLM Studio المحلية بالكامل.
+- تضيف إلى Joplin لوحة محادثة بالذكاء الاصطناعي تقرأ ملاحظاتك وتقترح تعديلات تنتظر موافقتك افتراضيًا. صِلها عبر Ollama أو LM Studio بنموذج على حاسوبك، فيذهب نص الملاحظات إلى ذلك النموذج بدلًا من مزوّد سحابي.
+- افتراضيًا تنتظر التعديلات المقترحة مراجعتك؛ ويطبّق الخيار «Bypass permissions» لكل محادثة التغييرات التي لا تحذف شيئًا أولًا (الحذف يُراجَع دائمًا)
+- يشمل التراجع آخر عشر عمليات تشغيل خلال سبعة أيام على الأكثر؛ ويُكتشف التعارض عبر توقيت الملاحظات وبصمة الملفات
+- البحث في الملاحظات اختياري: بالكلمات المفتاحية في Joplin 3.6، وتُضاف نتائج البحث الدلالي ابتداءً من Joplin 3.7
+- لا يوجد أي تحديث منذ 13 أغسطس 2026. هذا آخر نشاط في [مستودع GitHub](https://github.com/HugoValim/joplin-ai-plugin) الخاص بالإضافة، وأحدث إصدار في [دليل إضافات Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/) هو 0.17.1 بتاريخ 4 أغسطس 2026. قد يكون المشروع قد توقفت صيانته، 
+- **Joplin AI Agent إضافة من المجتمع لتطبيق [Joplin](https://joplinapp.org)**، تطبيق الملاحظات مفتوح المصدر متعدد المنصات، طوّرها المطوّر المستقل [HugoValim](https://github.com/HugoValim) ووزّعها كبرمجية مفتوحة المصدر بموجب ترخيص MIT. وفق [مستودع GitHub](https://github.com/HugoValim/joplin-ai-plugin) 
+- الإصدار 0.17.1 (4 أغسطس 2026) في [دليل إضافات Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)؛ ولا يزال ملف README في المستودع يذكر 0.7.0
+- الإضافة مدرجة في [دليل إضافات Joplin](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/). لا يحتوي مستودعها على GitHub أي إصدارات منشورة، لذا فالدليل هو مصدر التنزيل الجاهز. لم تختبر PromptQuorum عملية التثبيت.
+- تجمع Joplin AI Agent بين محادثة مدركة لخزينة الملاحظات، ووصول إلى الملفات قائم على الأدوات، وخطوة مراجعة قبل الكتابة افتراضيًا، وفق [ملف README](https://github.com/HugoValim/joplin-ai-plugin) الخاص بها.
+- **بحث اختياري في الملاحظات (RAG)** — بالكلمات المفتاحية في Joplin 3.6؛ وابتداءً من 3.7 تُدمج نتائج البحث الدلالي في Joplin
+- **مراجعة قبل الكتابة افتراضيًا** — يظهر التعديل المقترح في مستند فروقات مؤقت تطبّقه أو ترفضه
+- **اكتشاف التعارض** — يرصد توقيت الملاحظات وبصمة SHA-256 للملفات أي تغيير جرى في الأثناء، وتبقى العناصر المتعارضة دون مساس
+- **وضعا Ask وAgent** — وضع Ask للقراءة فقط، ووضع Agent يمكنه أيضًا اقتراح تعديلات
+- يوجد كل الإعداد ضمن إعدادات Joplin ← "Joplin AI Agent". ولأن الإضافة تتحدث بروتوكولًا عامًا متوافقًا مع OpenAI بدلًا من استدعاء حزمة SDK خاصة بمزوّد معيّن، فمن المفترض أن يعمل أي خادم محلي أو مستضاف ذاتيًا يعرض نفس شكل واجهة البرمجة بمجرد تغيير عنوان URL الأساسي فقط. هذه الحقول تخص الإضافة. أما الذك
+- **تُثبَّت Joplin AI Agent إضافةً داخل Joplin وليست تطبيقًا مستقلًا**، لذا ثبّت [Joplin](https://joplinapp.org/download/) أولًا. في تطبيق سطح المكتب افتح الإعدادات ← الإضافات، وابحث عن "Joplin AI Agent" ثم ثبّتها. تعرض [صفحة الدليل](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)
+- دليل إضافات Joplin (موصى به)
+- في Joplin افتح الإعدادات ← الإضافات، وابحث عن "Joplin AI Agent" وثبّتها وأعد التشغيل إن طُلب منك.
+- تتطلب Joplin 3.6 أو أحدث، لسطح المكتب فقط. لا توجد إصدارات للتنزيل على GitHub؛ والبناء من المصدر ينتج ملف `.jpl` يُحمَّل عبر «التثبيت من ملف».
+- **افتراضيًا، يُعرض كل تعديل تقترحه Joplin AI Agent على ملاحظة أو ملف لمراجعتك قبل تطبيقه.** تطبّقه أو ترفضه. ويمكن إيقاف ذلك لكل محادثة للتغييرات التي لا تحذف شيئًا.
+- **الفروقات قبل الكتابة** — عند تفعيل المراجعة يظهر الاقتراح في مستند مؤقت قبل أن يمس الملاحظة الفعلية
+- **اكتشاف التعارض** — قبل التطبيق تقارن الإضافة وقت آخر تعديل للملاحظة وبصمة SHA-256 للملف
+- **Bypass permissions (معطّل افتراضيًا)** — إذا فعّلته لمحادثة، تُطبَّق التغييرات التي لا تحذف تلقائيًا ثم تختار الإبقاء أو التراجع؛ والحذف يظل بحاجة إلى مراجعتك
+- **الدفاتر السرية** — الدفاتر التي تعلّمها سرية تُستبعد من أدوات الوكيل ومن البحث في الملاحظات
+- تقبل إضافة مجتمعية من مطوّر واحد تُثبَّت من إعدادات الإضافات في Joplin
+- تريد بحثًا دلاليًا في Joplin 3.6 — فهو يتطلب 3.7 أو أحدث
+- تحتاج إلى إضافة تُحدَّث حديثًا — لم يحدث أي تحديث في المستودع منذ 13 أغسطس 2026
+- تكفيك الأسئلة عن الملاحظة المفتوحة — لوحة المحادثة المدمجة في Joplin 3.7 تؤدي ذلك دون إضافة
+- هل يوجد في Joplin محادثة ذكاء اصطناعي مدمجة؟
+- **نعم. أضاف Joplin 3.7 ميزاته الخاصة للذكاء الاصطناعي إلى تطبيق سطح المكتب، وهي تجريبية ومعطّلة افتراضيًا.** لا تحتاج إلى إضافة للتحدث عن الملاحظة التي تعمل عليها.
+- **التفعيل** — الإعدادات ← AI، ثم فعّل ميزات الذكاء الاصطناعي واختر مزوّد المحادثة
+- **لوحة المحادثة** — تعمل على الملاحظة المفتوحة أو النص المحدد فقط؛ تُكتب التعديلات المطلوبة مباشرة ويمكن التراجع عنها بـ Ctrl/Cmd+Z ([التوثيق](https://joplinapp.org/help/apps/ai_chat_panel))
+- **المزوّدون** — Joplin Cloud AI أو Anthropic أو أي خادم متوافق مع OpenAI؛ وعنوان Ollama هو `http://localhost:11434/v1` ([التوثيق](https://joplinapp.org/help/apps/ai_chat))
+- **المزوّدون البعيدون** — محظورون حتى تفعّل «Allow remote AI providers»؛ أما الخادم على حاسوبك أو شبكتك الخاصة فيعمل دون ذلك
+- **البحث الدلالي** — يعمل على جهازك بعد تنزيل نحو 140 MB؛ غير متاح على أجهزة Mac بمعالجات Intel ولا على الهاتف ([التوثيق](https://joplinapp.org/help/apps/ai_semantic_search))
+- **خادم MCP** — يتيح لتطبيق ذكاء اصطناعي خارجي البحث في ملاحظاتك وقراءتها، وتعديلها إن سمحت
+- إذا طلب Joplin عنوان Base URL ضمن الإعدادات ← AI، فأدخل عنوان خادمك متضمنًا `/v1`. وللإضافة محل المراجعة حقل Base URL خاص بها.
+- داخل Joplin، أقرب البدائل هي لوحة محادثة الذكاء الاصطناعي المدمجة وإضافات أخرى مثل Jarvis. ولمستخدمي Obsidian لدى PromptQuorum مراجعتان لإضافتين ذواتي صلة.
+- **المحادثة المدمجة في Joplin** — في تطبيق سطح المكتب منذ الإصدار 3.7، وتقتصر على الملاحظة المفتوحة أو النص المحدد ([التوثيق](https://joplinapp.org/help/apps/ai_chat_panel))
+- **[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis)** — إضافة لـ Joplin على سطح المكتب والهاتف تقدم المحادثة والمحادثة حول ملاحظاتك والبحث الدلالي؛ وتعرض صفحة الدليل الإصدار 0.14.2 بتاريخ 5 سبتمبر 2026. لم تختبرها PromptQuorum.
+- الخطأ 2: البحث عن التنزيل في GitHub Releases
+- لا يحتوي المستودع على إصدارات منشورة. ثبّت الإضافة من الإعدادات ← الإضافات في Joplin، أو ابنِ ملف `.jpl` من المصدر.
+- الخطأ 4: الاعتقاد أن البحث في الملاحظات يتطلب Joplin 3.7
+- يعمل البحث بالكلمات المفتاحية في Joplin 3.6. وابتداءً من 3.7 تُضاف إليه نتائج البحث الدلالي.
+- في تطبيق Joplin لسطح المكتب افتح الإعدادات ← الإضافات، وابحث عن "Joplin AI Agent" وثبّتها. الإضافة مدرجة في دليل إضافات Joplin. لا توجد إصدارات على GitHub، والطريقة الأخرى هي بناء ملف .jpl من المصدر واستخدام «التثبيت من ملف».
+- Joplin 3.6 أو أحدث للإضافة نفسها. والبحث الاختياري في الملاحظات يعمل بالكلمات المفتاحية في 3.6، وتُضاف نتائج البحث الدلالي ابتداءً من Joplin 3.7.
+- ليس افتراضيًا. يظهر الاقتراح في مستند فروقات تطبّقه أو ترفضه. وإذا فعّلت «Bypass permissions» لمحادثة، تُطبَّق التغييرات التي لا تحذف تلقائيًا ثم تختار الإبقاء أو التراجع. الحذف يتطلب مراجعتك دائمًا، والدفاتر السرية مستبعدة.
+- نعم. تحتفظ الإضافة بآخر عشر عمليات تشغيل خلال سبعة أيام على الأكثر، فيمكنك استرجاع تغيير حديث. ومع ذلك احتفظ بنسخة احتياطية خاصة بك.
+- هل يوجد في Joplin محادثة ذكاء اصطناعي مدمجة؟
+- نعم. أضاف Joplin 3.7 ميزات ذكاء اصطناعي إلى تطبيق سطح المكتب بوصفها تجريبية ومعطّلة افتراضيًا. تعمل لوحة المحادثة على الملاحظة المفتوحة أو النص المحدد وتكتب التعديلات المطلوبة مباشرة في الملاحظة.
+- ما عنوان Base URL الذي أدخله للذكاء الاصطناعي في Joplin؟
+- عنوان خادمك المتوافق مع OpenAI متضمنًا /v1. بالنسبة إلى Ollama على الجهاز نفسه: http://localhost:11434/v1. يُضبط الذكاء الاصطناعي المدمج من الإعدادات ← AI، ولإضافة Joplin AI Agent حقل خاص بها في الإعدادات ← Joplin AI Agent.
+- هل تبقى ملاحظاتي على جهازي مع Joplin Cloud AI؟
+- لا. Joplin Cloud AI خدمة مستضافة. ووفق منشور Joplin بتاريخ 21 أكتوبر 2026 تُرسل الطلبات إلى نقطة Mistral AI داخل الاتحاد الأوروبي مع Zero Data Retention. للمحادثة المحلية استخدم نموذجًا على حاسوبك، عبر Ollama أو LM Studio مثلًا.
+- هل ما زالت صيانة Joplin AI Agent مستمرة؟
+- ليس واضحًا. آخر نشاط في مستودع GitHub كان في 13 أغسطس 2026، وأحدث إصدار في دليل الإضافات 0.17.1 بتاريخ 4 أغسطس 2026. المستودع غير معلَّم بأنه مؤرشف.
+- من صفحة التنزيل الرسمية https://joplinapp.org/download/. ثم تُضاف Joplin AI Agent داخل تطبيق سطح المكتب من الإعدادات ← الإضافات.
+- المستودع الرسمي للكود المصدري وملف README والترخيص للإضافة.
+- https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/
+- Joplin AI Agent في دليل إضافات Joplin
+- الإصدار المدرج والحد الأدنى لإصدار Joplin وتاريخ آخر تحديث.
+- https://joplinapp.org/help/apps/ai_chat
+- توثيق Joplin: AI chat (بالإنجليزية)
+- مزوّدو الذكاء الاصطناعي المدمج وعنوان Base URL وخيار المزوّدين البعيدين.
+- https://joplinapp.org/help/apps/ai_chat_panel
+- توثيق Joplin: AI chat panel (بالإنجليزية)
+- ما تقرؤه لوحة المحادثة المدمجة وما تعدّله.
+- https://joplinapp.org/help/apps/ai_semantic_search
+- توثيق Joplin: Semantic search (بالإنجليزية)
+- الفهرسة على الجهاز وحجم النموذج والمنصات المدعومة.
+- https://joplinapp.org/news/20261021-joplin-cloud-ai-privacy/
+- Joplin: الخصوصية في Joplin Cloud AI (بالإنجليزية)
+- أين تُعالَج طلبات Joplin Cloud AI.
+- https://github.com/alondmnt/joplin-plugin-jarvis
+- إضافة مساعد ذكاء اصطناعي لـ Joplin على سطح المكتب والهاتف.
+- Joplin AI Agent(GitHub 저장소: [github.com/HugoValim/joplin-ai-plugin](https://github.com/HugoValim/joplin-ai-plugin), 플러그인 ID `com.hugovalim.joplin-ai-agent`)는 오픈소스 노트 앱 [Joplin](https://joplinapp.org)을 위해 커뮤니티가 개발한 플러그인으로, 노트·노트북·텍스트 파일에 읽기/쓰기 권한을 가진 AI 채팅 에이전트를 추가합니다. 벤더 전용 SDK 없이 어떤 OpenAI 호환 HTTP/
+- Joplin AI Agent 리뷰: Ollama나 LM Studio로 Joplin 노트에서 AI 채팅을 하는 커뮤니티 플러그인. 설치 방법, 쓰기 전 검토, 제한 사항, 유지보수 상태.
+- **Joplin AI Agent는 노트 앱 [Joplin](https://joplinapp.org)을 위한 무료, MIT 라이선스 커뮤니티 플러그인**으로, 노트·노트북·텍스트 파일을 읽고, 검토 후 편집할 수 있는 AI 채팅 에이전트를 추가합니다. 독립 개발자 [HugoValim](https://github.com/HugoValim)이 개발했으며, [GitHub](https://github.com/HugoValim/joplin-ai-plugin)을 통해 오픈소스 소프트웨어로 배포됩니다 — Joplin 공식 제품이 아닙니다. 베이스
+- [Joplin 플러그인 카탈로그](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)에 등록됨: Joplin의 설정 → 플러그인에서 설치
+- 기본적으로 변경 제안은 검토를 기다림. 채팅별 "Bypass permissions"를 켜면 삭제가 아닌 변경이 먼저 적용됨(삭제는 항상 검토)
+- 실행 취소는 최근 10회 실행(최대 7일)까지 가능하며, 노트 타임스탬프와 파일 해시로 충돌을 감지
+- 노트 검색은 선택 사항: Joplin 3.6은 키워드 검색, 3.7 이상은 의미 검색 결과도 추가
+- Joplin AI Agent는 기본적으로 쓰기 전 검토를 거치는 AI 채팅 에이전트를 Joplin에 추가하는 커뮤니티 플러그인으로, 완전히 로컬인 Ollama 및 LM Studio 서버를 포함한 모든 OpenAI 호환 엔드포인트에 연결됩니다.
+- Joplin 안에 AI 채팅 패널을 추가해 노트를 읽고 수정안을 제안합니다. 수정안은 기본적으로 승인해야 적용됩니다. Ollama나 LM Studio로 내 컴퓨터의 모델에 연결하면 노트 본문은 클라우드 업체가 아닌 그 모델로 전달됩니다.
+- 기본적으로 변경 제안은 검토를 기다림. 채팅별 "Bypass permissions"를 켜면 삭제가 아닌 변경이 먼저 적용됨(삭제는 항상 검토)
+- 실행 취소는 최근 10회 실행(최대 7일)까지 가능하며, 노트 타임스탬프와 파일 해시로 충돌을 감지
+- 노트 검색은 선택 사항: Joplin 3.6은 키워드 검색, 3.7 이상은 의미 검색 결과도 추가
+- 2026년 8월 13일 이후 업데이트가 없습니다. 이 날짜가 플러그인 [GitHub 저장소](https://github.com/HugoValim/joplin-ai-plugin)의 마지막 활동이며, [Joplin 플러그인 카탈로그](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)의 최신 버전 0.17.1은 2026년 8월 4일자입니다. 유지보수가 중단되었을 수 있으니 의존하기 전에 확인하세요.
+- **Joplin AI Agent는 크로스플랫폼 오픈소스 노트 앱 [Joplin](https://joplinapp.org)을 위한 커뮤니티 플러그인**으로, 독립 개발자 [HugoValim](https://github.com/HugoValim)이 개발하고 MIT 라이선스의 오픈소스 소프트웨어로 배포합니다. 자체 [GitHub 저장소](https://github.com/HugoValim/joplin-ai-plugin)에 따르면, Joplin 프로필 내 노트·노트북·텍스트 파일에 대해 도구 기반 읽기/쓰기 권한을 가진 AI 에이전트를 추
+- [Joplin 플러그인 카탈로그](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)의 버전은 0.17.1(2026년 8월 4일). 저장소의 README에는 아직 0.7.0으로 표기
+- 이 플러그인은 [Joplin 플러그인 카탈로그](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)에 등록되어 있습니다. GitHub 저장소에는 게시된 릴리스가 없으므로 바로 쓸 수 있는 다운로드 경로는 카탈로그입니다. PromptQuorum은 설치를 테스트하지 않았습니다.
+- 자체 [README](https://github.com/HugoValim/joplin-ai-plugin)에 따르면, Joplin AI Agent는 노트 저장소를 인식하는 채팅, 도구 기반 파일 접근, 기본적으로 쓰기 작업 전 검토 단계를 결합합니다.
+- **선택형 노트 검색(RAG)** — Joplin 3.6에서는 노트 키워드 검색, 3.7 이상에서는 Joplin의 의미 검색 결과를 함께 반영
+- **기본적으로 쓰기 전 검토** — 제안된 수정은 임시 diff 문서로 표시되며 적용 또는 폐기를 선택
+- **충돌 감지** — 노트 타임스탬프와 파일 SHA-256 해시로 그사이 변경을 찾고, 충돌 항목은 건드리지 않음
+- **Ask 모드와 Agent 모드** — Ask는 읽기 전용, Agent는 변경 제안도 가능
+- 모든 설정은 Joplin 설정 → "Joplin AI Agent"에 있습니다. 이 플러그인은 벤더별 SDK 대신 범용 OpenAI 호환 프로토콜을 사용하므로, 동일한 API 형태를 제공하는 로컬 또는 자체 호스팅 서버라면 베이스 URL만 변경해도 작동할 것입니다. 이 항목들은 플러그인의 설정입니다. Joplin 내장 AI는 설정 → AI에서 따로 설정합니다.
+- **Joplin AI Agent는 독립 앱이 아니라 Joplin 안에 설치하는 플러그인**이므로 [Joplin](https://joplinapp.org/download/)을 먼저 설치해야 합니다. 데스크톱 앱에서 설정 → 플러그인을 열고 "Joplin AI Agent"를 검색해 설치하세요. [카탈로그 페이지](https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/)의 버전은 0.17.1입니다.
+- Joplin에서 설정 → 플러그인을 열고 "Joplin AI Agent"를 검색해 설치한 뒤, 안내가 나오면 다시 시작합니다.
+- Joplin 3.6 이상이 필요하며 데스크톱 전용입니다. GitHub에는 내려받을 릴리스가 없습니다. 소스에서 빌드하면 `.jpl` 파일이 생성되며 "파일에서 설치"로 불러옵니다.
+- **기본적으로 Joplin AI Agent가 제안하는 모든 노트·파일 변경은 적용 전에 검토 화면에 표시됩니다.** 적용하거나 폐기할 수 있습니다. 삭제가 없는 변경은 채팅별 설정으로 이 단계를 끌 수 있습니다.
+- **diff 확인 후 쓰기** — 검토가 켜져 있으면 제안이 실제 노트에 반영되기 전에 임시 diff 문서로 나타남
+- **충돌 감지** — 적용 전에 노트의 마지막 수정 시각과 파일의 SHA-256 해시를 비교
+- **Bypass permissions(기본값 꺼짐)** — 채팅에서 켜면 삭제가 아닌 변경이 자동 적용된 뒤 유지 또는 실행 취소를 선택. 삭제는 계속 검토 필요
+- **비밀 노트북** — 비밀로 표시한 노트북은 에이전트 도구와 노트 검색에서 제외
+- 개인 개발자 한 명의 커뮤니티 플러그인을 Joplin 플러그인 설정에서 설치해도 괜찮은 경우
+- Joplin 3.6에서 의미 기반 검색을 원하는 경우(3.7 이상 필요)
+- 최근에도 업데이트되는 플러그인이 필요한 경우(저장소는 2026년 8월 13일 이후 업데이트 없음)
+- 열려 있는 노트에 대한 질문이면 충분한 경우(Joplin 3.7 내장 채팅 패널은 플러그인 없이 가능)
+- **네. Joplin 3.7에서 데스크톱 앱에 자체 AI 기능이 추가되었습니다. 베타이며 기본적으로 꺼져 있습니다.** 작업 중인 노트에 대한 대화에는 플러그인이 필요 없습니다.
+- **켜는 방법** — 설정 → AI에서 AI 기능을 켜고 채팅 제공업체를 선택
+- **채팅 패널** — 열린 노트나 선택 영역만 대상. 요청한 수정은 노트에 바로 반영되며 Ctrl/Cmd+Z로 되돌림([문서](https://joplinapp.org/help/apps/ai_chat_panel))
+- **제공업체** — Joplin Cloud AI, Anthropic 또는 OpenAI 호환 서버. Ollama의 기본 URL은 `http://localhost:11434/v1`([문서](https://joplinapp.org/help/apps/ai_chat))
+- **원격 제공업체** — "Allow remote AI providers"를 켜기 전까지 차단. 내 컴퓨터나 사설망의 서버는 그대로 작동
+- **의미 검색** — 약 140 MB를 내려받은 뒤 기기에서 실행. Intel Mac과 모바일은 미지원([문서](https://joplinapp.org/help/apps/ai_semantic_search))
+- **MCP 서버** — 외부 AI 앱이 노트를 검색·읽고, 허용하면 수정도 가능
+- 설정 → AI에서 기본 URL을 요구하면 `/v1`까지 포함한 서버 주소를 입력하세요. 이 리뷰의 플러그인에는 별도의 기본 URL 항목이 있습니다.
+- Joplin 안에서 가장 가까운 대안은 내장 AI 채팅 패널과 Jarvis 같은 다른 플러그인입니다. Obsidian 사용자를 위해서는 PromptQuorum이 관련 플러그인 두 개를 리뷰했습니다.
+- **Joplin 내장 AI 채팅** — 3.7부터 데스크톱 앱에 포함, 열려 있는 노트나 선택 영역만 대상([문서](https://joplinapp.org/help/apps/ai_chat_panel))
+- **[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis)** — 데스크톱과 모바일용 Joplin 플러그인으로 채팅, 노트 기반 채팅, 의미 검색을 제공. 카탈로그 버전은 0.14.2(2026년 9월 5일). PromptQuorum은 테스트하지 않았습니다.
+- 실수 2: GitHub Releases에서 다운로드를 찾는 것
+- 저장소에는 게시된 릴리스가 없습니다. Joplin의 설정 → 플러그인에서 설치하거나 소스에서 `.jpl` 파일을 빌드하세요.
+- 실수 4: 노트 검색에 Joplin 3.7이 필수라고 생각하는 것
+- 키워드 검색은 Joplin 3.6에서도 됩니다. 3.7 이상에서는 의미 검색 결과가 추가됩니다.
+- Joplin 데스크톱 앱에서 설정 → 플러그인을 열고 "Joplin AI Agent"를 검색해 설치합니다. 이 플러그인은 Joplin 카탈로그에 등록되어 있습니다. GitHub에는 릴리스가 없으므로 다른 방법은 소스에서 .jpl 파일을 빌드해 "파일에서 설치"를 쓰는 것입니다.
+- 플러그인 자체에는 Joplin 3.6 이상이 필요합니다. 선택형 노트 검색은 3.6에서 키워드 검색을 사용하고, 3.7 이상에서는 의미 검색 결과가 추가됩니다.
+- 기본적으로는 아닙니다. 제안은 임시 diff 문서로 표시되며 적용하거나 폐기합니다. 채팅에서 "Bypass permissions"를 켜면 삭제가 아닌 변경이 자동 적용되고 이후 유지 또는 실행 취소를 선택합니다. 삭제는 항상 검토해야 하며 비밀 노트북은 제외됩니다.
+- 네. 최근 10회 실행(최대 7일)을 보관하므로 최근 변경을 되돌릴 수 있습니다. 노트는 직접 백업도 해두세요.
+- 네. Joplin 3.7에서 데스크톱 앱에 AI 기능이 추가되었습니다. 베타이며 기본적으로 꺼져 있습니다. 채팅 패널은 열린 노트나 선택 영역을 대상으로 하고, 요청한 수정은 노트에 바로 반영됩니다.
+- Joplin AI의 기본 URL에는 무엇을 입력하나요?
+- OpenAI 호환 서버 주소를 /v1까지 입력합니다. 같은 컴퓨터의 Ollama는 http://localhost:11434/v1입니다. 내장 AI는 설정 → AI에서, Joplin AI Agent는 설정 → Joplin AI Agent의 별도 항목에서 설정합니다.
+- Joplin Cloud AI를 쓰면 노트가 내 기기에 남나요?
+- 아닙니다. Joplin Cloud AI는 호스팅 서비스입니다. Joplin의 2026년 10월 21일 안내에 따르면 요청은 Mistral AI의 EU 엔드포인트로 전송되며 Zero Data Retention이 적용됩니다. 로컬로 대화하려면 Ollama나 LM Studio로 내 컴퓨터의 모델을 사용하세요.
+- Joplin AI Agent는 아직 유지보수되나요?
+- 분명하지 않습니다. GitHub 저장소의 마지막 활동은 2026년 8월 13일이고, 카탈로그의 최신 버전 0.17.1은 2026년 8월 4일자입니다. 저장소가 보관(archived) 처리된 것은 아닙니다.
+- 공식 다운로드 페이지 https://joplinapp.org/download/ 에서 받습니다. Joplin AI Agent는 이후 데스크톱 앱의 설정 → 플러그인에서 추가합니다.
+- 플러그인의 표준 소스 코드 저장소, README, 라이선스.
+- https://joplinapp.org/plugins/plugin/com.hugovalim.joplin-ai-agent/
+- Joplin 플러그인 카탈로그의 Joplin AI Agent
+- 등록 버전, 필요한 Joplin 버전, 마지막 업데이트 날짜.
+- https://joplinapp.org/help/apps/ai_chat
+- 내장 AI의 제공업체, 기본 URL, 원격 제공업체 설정.
+- https://joplinapp.org/help/apps/ai_chat_panel
+- Joplin 문서: AI chat panel(영문)
+- https://joplinapp.org/help/apps/ai_semantic_search
+- Joplin 문서: Semantic search(영문)
+- https://joplinapp.org/news/20261021-joplin-cloud-ai-privacy/
+- Joplin: Joplin Cloud AI의 개인정보 보호(영문)
+- Joplin Cloud AI 요청이 처리되는 위치.
+- https://github.com/alondmnt/joplin-plugin-jarvis
+- 데스크톱과 모바일용 Joplin AI 어시스턴트 플러그인.
