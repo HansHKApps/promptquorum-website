@@ -144,6 +144,7 @@ const BUILD_CHECKS = {
 }
 
 const PAGES = [
+  { slug: 'prompt-engineering-history', image: 'prompt-engineering-history-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'ai-powered-research', image: 'ai-powered-research-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'rag-explained', image: 'rag-explained-overview', quote: true },
   { slug: 'tree-of-thought-react', image: 'tree-of-thought-react-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4).map((t) => t.replaceAll('`', '')) },
