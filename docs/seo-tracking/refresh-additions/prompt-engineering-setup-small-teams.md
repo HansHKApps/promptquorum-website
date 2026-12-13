@@ -1,0 +1,455 @@
+
+## 2026-12-13 (vs origin/main)
+- A 50-case run on GPT-6.2 Sol and Claude Sonnet 5.5 costs about $0.90 at list prices of December 13, 2026 ($2 input and $10 output per 1M tokens each), assuming 2,000 input and 500 output tokens per case
+- GPT-6.2 Sol and Claude Sonnet 5.5 produce meaningfully different outputs on creative, summarisation, and ambiguous instruction tasks — multi-model testing is required to detect divergence before it reaches users
+- Teams of 2–5 can set up the library with Git and VS Code at no cost; model API calls are billed by each provider
+- Pick a Model per Task by Testing Two Side by Side
+- A small team prompt engineering setup needs four things: a shared YAML prompt library in Git, version control with semantic versioning, a 20-case test set with binary pass/fail scoring, and one named owner per prompt. Teams of 2–4 can skip formal review; teams of 5–15 add PR reviews. Run every produ
+- Run every new or changed prompt against at least GPT-6.2 Sol and Claude Sonnet 5.5 before deploying — models produce meaningfully different outputs on ambiguous and creative tasks
+- PromptQuorum (our own product, free beta) sends one prompt to several models and shows the answers side by side; you score pass or fail against your test cases
+- Custom tooling (use existing tools)
+- The table below lists common options for teams of 2–15 people. Start with the first three and add others only when you hit their specific limitations.
+- Send one prompt to several models and compare the answers side by side
+- A short path to a working setup: Git repo, VS Code, and one way to run a prompt on two models, such as PromptQuorum or a small API script. Evaluate more complex tooling once you have 20+ production prompts and understand your actual bottlenecks.
+- Organise the folder by task (for example support, code review, content) rather than by model, because models change more often than tasks do. A short `use_when` line in each file tells teammates when to pick that prompt.
+- Stored in Slack: "Hey, use this: \'Summarise the following text for a product manager: {{text}}\' — it works well with GPT-6.2 Sol"
+- name: summarise-for-pm\nversion: 1.2.0\nowner: hans.kuepper@company.com\nmodel: gpt-6.2-sol\ntemplate: |\n  Summarise the following text for a product manager in 3–5 bullet points.\n  Focus on decisions required, not background context.\n  Text: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: test
+- **Version prompts with semantic version numbers in the YAML file and Git commits for history; test with a 20-case test set scored binary pass/fail before every deploy.** Together these two practices help catch prompt regressions before they reach users.
+- Run your test set against both GPT-6.2 Sol and Claude Sonnet 5.5 before every deploy, and again before you switch to a newer model ID, because pass rates on your tasks can change. See [How To Test Prompts Across Models](/prompt-engineering/how-to-test-prompts-across-models) for the full comparison w
+- Pick a Model per Task by Testing Two Side by Side
+- **Start with GPT-6.2 Sol and Claude Sonnet 5.5 for most tasks: run both and compare pass rates on your own use case before committing to one model.** The right model depends on the task type, not on general leaderboard rankings.
+- [GPT-6.2 Sol from OpenAI](https://developers.openai.com/api/docs/models) and [Claude Sonnet 5.5 from Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview) list at the same base price, $2 input and $10 output per 1M tokens (December 13, 2026). For another long-context option, a
+- GPT-6.2 Sol or Claude Sonnet 5.5
+- Both offer structured outputs; compare pass rates on your own schema
+- Claude Sonnet 5.5 or GPT-6.2 Sol
+- Compare on your own prompts that carry several constraints at once
+- GPT-6.2 Sol or Claude Sonnet 5.5
+- Run both on your codebase and programming language
+- Claude Sonnet 5.5, GPT-6.2 Sol or Gemini 4 Carbon
+- About 1M tokens of context; OpenAI charges more above 272k input tokens
+- Claude Haiku 5.5 or GPT-6 Luna
+- From $0.10 input / $0.50 output per 1M tokens, against $2 / $10
+- PromptQuorum (our own product) sends one prompt to several configured models and shows the responses in one view with a consensus analysis. You bring your own API keys or local models, and you score pass or fail yourself.
+- The owner is told when someone else changes their prompt, for example through a `CODEOWNERS` file that requests their review (availability depends on your GitHub or GitLab plan)
+- A `status:` field (draft, review, production, deprecated) shows which prompts the application may load
+- Teams of 2–3 people with direct daily communication do not need pull request reviews for prompt changes. A Slack message — "Updated summarise-for-pm to v1.3.0, reason: GPT-6.2 Sol changed how it handles bulleted list formatting" — is sufficient governance at that scale.
+- **Day 1: Audit and assign ownership.** List every prompt your team uses. For each, record where it lives, who wrote it, and which model it runs on. Assign one named owner to each prompt. The list often turns up more prompts than the team expected.
+- **Day 5 — Run your test set across at least 2 models.** Use PromptQuorum or your own API calls to run the 20 cases against GPT-6.2 Sol and Claude Sonnet 5.5. Record the pass rate for each model. This baseline is the most important number your team will track — every future prompt change must match o
+- Misses model-specific failures, which surface only when you switch models or move to a newer version
+- Run every production prompt against at least GPT-6.2 Sol and Claude Sonnet 5.5 before deploying. Use PromptQuorum to run both simultaneously in one step.
+- Start with Git + YAML. Add [prompt management platforms](/prompt-engineering/best-prompt-management-platforms) (PromptLayer, PromptHub, Langfuse) only when Git\'s limitations become a real constraint — typically at 10+ people or 50+ production prompts.
+- For teams under 15 people with fewer than 50 production prompts, Git is sufficient. Prompt management platforms such as PromptLayer, PromptHub, and Langfuse add value when you need UI-based editing for non-technical stakeholders, automated evaluation runs in CI, or multi-environment promotion from d
+- Run your test set before you move to a new model ID and whenever a provider announces a retirement. Set a pass rate threshold: if the score drops below your baseline, investigate before deploying.
+- Do not standardize on one model. Run your most critical prompts on both GPT-6.2 Sol and Claude Sonnet 5.5 and choose per task type based on your pass rates. Use Claude Haiku 5.5 or GPT-6 Luna for cost-sensitive high-volume tasks.
+- Use a shared Notion or Google Doc for non-technical stakeholders to draft prompt content, with a developer responsible for structuring it as a YAML file and running tests. PromptQuorum lets product managers and designers compare model answers in an app once API keys or a local model are set up.
+- How do we roll back a prompt change that made results worse?
+- Revert the commit that changed the prompt with `git revert`, run the test set again, and write the reason in the commit message. Because every template change gets its own version number, you can tell which version production is running.
+- Should prompts have a status such as draft or production?
+- Yes, once more than one person edits them. Add a `status` field to each YAML file with draft, review, production or deprecated. The application should load only production prompts, and deprecated ones stay in Git for reference.
+- [How To Test Prompts Across Models](/prompt-engineering/how-to-test-prompts-across-models) — running the same prompt against GPT-6.2 Sol, Claude Sonnet 5.5, and Gemini 4 Carbon to find the best performer per task
+- [Best Prompt Management Platforms (2026)](/prompt-engineering/best-prompt-management-platforms) — when you outgrow Git: PromptLayer, PromptHub, and Langfuse compared for growing teams
+- [GPT vs Claude vs Gemini: Which Model?](/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — model selection by task type, latency, cost, and context window
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing): GPT-6.2 Sol and GPT-6 Luna token rates used in this article
+- [Anthropic API Pricing](https://platform.claude.com/docs/en/about-claude/pricing): Claude Sonnet 5.5 and Claude Haiku 5.5 token rates and context window
+- [Google Gemini API Pricing](https://ai.google.dev/gemini-api/docs/pricing): Gemini model token rates
+- Ein Lauf mit 50 Testfällen auf GPT-6.2 Sol und Claude Sonnet 5.5 kostet bei den Listenpreisen vom 13. Dezember 2026 rund 0,90 $ (je 2 $ Input und 10 $ Output pro 1 Mio. Token), bei angenommenen 2.000 Input- und 500 Output-Token pro Fall
+- GPT-6.2 Sol und Claude Sonnet 5.5 liefern bei kreativen, zusammenfassenden und mehrdeutigen Aufgaben deutlich unterschiedliche Ergebnisse – Multi-Modell-Testing ist erforderlich, um Abweichungen zu erkennen, bevor sie die Nutzer erreichen
+- Teams von 2–5 Personen können die Bibliothek mit Git und VS Code kostenlos aufbauen; API-Aufrufe der Modelle berechnet der jeweilige Anbieter
+- Ein Prompt-Engineering-Setup für kleine Teams benötigt vier Dinge: eine gemeinsame YAML-Prompt-Bibliothek in Git, Versionskontrolle mit semantischer Versionierung, ein 20-Testfälle-Set mit binärer Pass/Fail-Bewertung und einen benannten Owner pro Prompt. Teams von 2–4 können auf formale Reviews verz
+- Führen Sie jeden neuen oder geänderten Prompt mindestens gegen GPT-6.2 Sol und Claude Sonnet 5.5 aus, bevor Sie ihn deployen – die Modelle liefern bei mehrdeutigen und kreativen Aufgaben deutlich unterschiedliche Ergebnisse
+- PromptQuorum (unser eigenes Produkt, kostenlose Beta) sendet einen Prompt an mehrere Modelle und zeigt die Antworten nebeneinander; ob ein Testfall besteht, bewerten Sie selbst
+- Custom-Tooling (vorhandene Tools nutzen)
+- Die nachstehende Tabelle listet gängige Optionen für Teams mit 2–15 Personen auf. Beginnen Sie mit den ersten drei und fügen Sie weitere nur hinzu, wenn Sie auf deren spezifische Grenzen stoßen.
+- Einen Prompt an mehrere Modelle senden und die Antworten nebeneinander vergleichen
+- Ein kurzer Weg zu einem funktionierenden Setup: Git-Repo, VS Code und eine Möglichkeit, einen Prompt auf zwei Modellen auszuführen, etwa PromptQuorum oder ein kleines API-Skript. Prüfen Sie komplexere Werkzeuge erst, wenn Sie 20+ Produktions-Prompts haben und Ihre tatsächlichen Engpässe kennen.
+- Gliedern Sie den Ordner nach Aufgaben (etwa Support, Code-Review, Content) statt nach Modellen, denn Modelle wechseln häufiger als Aufgaben. Eine kurze Zeile `use_when` in jeder Datei sagt dem Team, wann dieser Prompt der richtige ist.
+- In Slack gespeichert: „Nutzt das hier: \'Fasse den folgenden Text für einen Product Manager zusammen: {{text}}\' – funktioniert gut mit GPT-6.2 Sol"
+- name: zusammenfassung-fuer-pm\nversion: 1.2.0\nowner: hans.kuepper@unternehmen.de\nmodel: gpt-6.2-sol\ntemplate: |\n  Fasse den folgenden Text für einen Product Manager in 3–5 Stichpunkten zusammen.\n  Konzentriere dich auf erforderliche Entscheidungen, nicht auf Hintergrundinformationen.\n  Text: {
+- **Versionieren Sie Prompts mit semantischen Versionsnummern in der YAML-Datei und Git-Commits für die Historie; testen Sie vor jedem Deployment mit einem 20-Testfälle-Set und binärer Pass/Fail-Bewertung.** Beide Praktiken zusammen helfen, Prompt-Regressionen abzufangen, bevor sie die Nutzer erreiche
+- Führen Sie Ihr Testset vor jedem Deployment gegen GPT-6.2 Sol und Claude Sonnet 5.5 aus, und erneut, bevor Sie auf eine neuere Modell-ID wechseln, denn die Pass-Raten bei Ihren Aufgaben können sich ändern. Den vollständigen Ablauf beschreibt [Prompts modellübergreifend testen](/de/prompt-engineering
+- **Beginnen Sie für die meisten Aufgaben mit GPT-6.2 Sol und Claude Sonnet 5.5: Führen Sie beide aus und vergleichen Sie die Pass-Raten für Ihren Anwendungsfall, bevor Sie sich festlegen.** Das richtige Modell hängt vom Aufgabentyp ab, nicht von allgemeinen Leaderboards.
+- [GPT-6.2 Sol von OpenAI](https://developers.openai.com/api/docs/models) und [Claude Sonnet 5.5 von Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview) haben denselben Basis-Listenpreis: 2 $ Input und 10 $ Output pro 1 Mio. Token (Stand 13. Dezember 2026). Als weitere Option 
+- GPT-6.2 Sol oder Claude Sonnet 5.5
+- Beide bieten strukturierte Ausgaben; Pass-Raten am eigenen Schema vergleichen
+- Claude Sonnet 5.5 oder GPT-6.2 Sol
+- An eigenen Prompts mit mehreren gleichzeitigen Vorgaben vergleichen
+- GPT-6.2 Sol oder Claude Sonnet 5.5
+- Beide an Ihrer Codebasis und Programmiersprache testen
+- Claude Sonnet 5.5, GPT-6.2 Sol oder Gemini 4 Carbon
+- Rund 1 Mio. Token Kontext; OpenAI berechnet ab 272k Input-Token mehr
+- Claude Haiku 5.5 oder GPT-6 Luna
+- Ab 0,10 $ Input / 0,50 $ Output je 1 Mio. Token statt 2 $ / 10 $
+- PromptQuorum (unser eigenes Produkt) sendet einen Prompt an mehrere konfigurierte Modelle und zeigt die Antworten mit einer Konsensanalyse in einer Ansicht. Sie bringen eigene API-Schlüssel oder lokale Modelle mit und bewerten Pass oder Fail selbst.
+- Der Owner erfährt, wenn jemand anderes seinen Prompt ändert, zum Beispiel über eine `CODEOWNERS`-Datei, die sein Review anfordert (Verfügbarkeit je nach GitHub- oder GitLab-Tarif)
+- Ein Feld `status:` (draft, review, production, deprecated) zeigt, welche Prompts die Anwendung laden darf
+- Teams von 2–3 Personen mit direkter täglicher Kommunikation benötigen keine Pull-Request-Reviews für Prompt-Änderungen. Eine Slack-Nachricht – „summarise-for-pm auf v1.3.0 aktualisiert, Grund: GPT-6.2 Sol hat die Behandlung von Aufzählungslisten geändert" – ist bei dieser Größe ausreichende Governan
+- **Tag 1: Audit und Ownership-Zuweisung.** Listen Sie alle Prompts auf, die Ihr Team verwendet. Erfassen Sie für jeden, wo er liegt, wer ihn geschrieben hat und auf welchem Modell er läuft. Weisen Sie jedem Prompt einen benannten Owner zu. Oft tauchen dabei mehr Prompts auf, als das Team erwartet hat
+- **Tag 5 — Testset über mindestens 2 Modelle ausführen.** Verwenden Sie PromptQuorum oder eigene API-Aufrufe, um die 20 Fälle gegen GPT-6.2 Sol und Claude Sonnet 5.5 auszuführen. Erfassen Sie die Pass-Rate für jedes Modell. Diese Baseline ist die wichtigste Zahl, die Ihr Team verfolgen wird – jede zu
+- Modellspezifische Fehler bleiben unentdeckt und zeigen sich erst beim Modellwechsel oder beim Umstieg auf eine neuere Version
+- Jeden Produktions-Prompt vor dem Deployment mindestens gegen GPT-6.2 Sol und Claude Sonnet 5.5 ausführen. PromptQuorum nutzen, um beide gleichzeitig in einem Schritt auszuführen.
+- Mit Git + YAML beginnen. [Prompt-Management-Plattformen](/de/prompt-engineering/best-prompt-management-platforms) (PromptLayer, PromptHub, Langfuse) erst hinzufügen, wenn die Grenzen von Git zu einer echten Einschränkung werden – typischerweise ab 10+ Personen oder 50+ Produktions-Prompts.
+- **Unternehmen in Deutschland, Österreich und der Schweiz (DACH) müssen beim Einsatz externer LLM-APIs Datenschutz- und Sicherheitsanforderungen berücksichtigen, die über allgemeine Softwareentwicklungspraktiken hinausgehen.** Das in dieser Anleitung beschriebene Setup aus YAML-Bibliothek und Git erf
+- Ein externer API-Anbieter (OpenAI, Anthropic, Google), der in Ihrem Auftrag personenbezogene Daten verarbeitet, ist in der Regel Auftragsverarbeiter. Dann verlangt **DSGVO Art. 28** vor der Übermittlung einen **Auftragsverarbeitungsvertrag (AVV)**. Prüfen Sie die AVV-Bedingungen des jeweiligen Anbie
+- Unternehmen, die nach dem **BSI IT-Grundschutz** arbeiten, sollten Prompts mit hohem Schutzbedarf (etwa Mandanten-, Patienten- oder Finanzdaten) in ihre Schutzbedarfsfeststellung einbeziehen. Eine Option ist, sensible Aufgaben mit offenen Modellen (z. B. von Mistral oder Qwen) lokal über Ollama ausz
+- Für Teams unter 15 Personen mit weniger als 50 Produktions-Prompts ist Git ausreichend. Prompt-Management-Plattformen wie PromptLayer, PromptHub und Langfuse bieten Mehrwert, wenn Sie UI-basiertes Editieren für nicht-technische Stakeholder, automatisierte Evaluation-Läufe im CI oder Multi-Environmen
+- Führen Sie Ihr Testset aus, bevor Sie auf eine neue Modell-ID wechseln und sobald ein Anbieter eine Abschaltung ankündigt. Legen Sie einen Schwellenwert für die Pass-Rate fest: Fällt das Ergebnis unter Ihre Baseline, prüfen Sie das vor dem Deployment.
+- Legen Sie sich nicht auf ein Modell fest. Führen Sie Ihre wichtigsten Prompts auf GPT-6.2 Sol und Claude Sonnet 5.5 aus und wählen Sie je Aufgabentyp nach Ihren Pass-Raten. Für kostensensible Aufgaben mit hohem Volumen nutzen Sie Claude Haiku 5.5 oder GPT-6 Luna.
+- Nicht-technische Beteiligte entwerfen Prompt-Inhalte in einem gemeinsamen Notion- oder Google-Dokument; ein Entwickler überführt sie in YAML und führt die Tests aus. Mit PromptQuorum können Product Manager und Designer Modellantworten in einer App vergleichen, sobald API-Schlüssel oder ein lokales M
+- In der Regel ja: Wenn Sie personenbezogene Daten an externe API-Anbieter (OpenAI, Anthropic, Google) übermitteln und diese sie in Ihrem Auftrag verarbeiten, verlangt DSGVO Art. 28 einen Auftragsverarbeitungsvertrag (AVV). Für Daten, die das Unternehmen nicht verlassen dürfen, kommt der Betrieb lokal
+- Das Setup basiert auf Git und YAML und lässt sich damit in bestehende Entwicklungsprozesse einfügen: Prompt-Dateien werden wie Code behandelt und können unter dieselben Zugriffs- und Versionierungsregeln fallen. Bei strengen Datenschutzanforderungen lässt es sich mit lokal betriebenen offenen Modell
+- Wie machen wir eine Prompt-Änderung rückgängig, die die Ergebnisse verschlechtert hat?
+- Setzen Sie den betreffenden Commit mit `git revert` zurück, führen Sie das Testset erneut aus und halten Sie den Grund in der Commit-Message fest. Weil jede Template-Änderung eine eigene Versionsnummer erhält, ist erkennbar, welche Version in Produktion läuft.
+- Sollten Prompts einen Status wie Entwurf oder Produktion haben?
+- Ja, sobald mehr als eine Person sie bearbeitet. Ergänzen Sie in jeder YAML-Datei ein Feld `status` mit draft, review, production oder deprecated. Die Anwendung lädt nur Produktions-Prompts; veraltete bleiben zum Nachschlagen in Git.
+- [Prompts modellübergreifend testen](/de/prompt-engineering/how-to-test-prompts-across-models) — denselben Prompt gegen GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 4 Carbon ausführen, um den besten Performer pro Aufgabe zu finden
+- [Beste Prompt-Management-Plattformen (2026)](/de/prompt-engineering/best-prompt-management-platforms) — wenn Sie über Git hinauswachsen: PromptLayer, PromptHub und Langfuse für wachsende Teams verglichen
+- [GPT vs. Claude vs. Gemini: Welches Modell?](/de/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — Modellauswahl nach Aufgabentyp, Latenz, Kosten und Kontextfenster
+- [OpenAI API-Preise](https://developers.openai.com/api/docs/pricing): Token-Preise für GPT-6.2 Sol und GPT-6 Luna in diesem Artikel
+- [Anthropic API-Preise](https://platform.claude.com/docs/en/about-claude/pricing): Token-Preise und Kontextfenster von Claude Sonnet 5.5 und Claude Haiku 5.5
+- [Google Gemini API-Preise](https://ai.google.dev/gemini-api/docs/pricing): Token-Preise der Gemini-Modelle
+- Una ejecución de 50 casos en GPT-6.2 Sol y Claude Sonnet 5.5 cuesta unos 0,90 US$ a precios de lista del 13 de diciembre de 2026 (2 US$ de entrada y 10 US$ de salida por 1M de tokens en ambos), suponiendo 2.000 tokens de entrada y 500 de salida por caso
+- GPT-6.2 Sol y Claude Sonnet 5.5 producen salidas significativamente diferentes en tareas creativas, de resumen e instrucciones ambiguas — las pruebas multi-modelo son necesarias para detectar divergencias antes de que lleguen a los usuarios
+- Los equipos de 2–5 personas pueden montar la biblioteca con Git y VS Code sin coste; las llamadas a la API de los modelos las factura cada proveedor
+- Elige el modelo por tarea probando dos en paralelo
+- Una configuración de prompt engineering para equipos pequeños necesita cuatro cosas: una biblioteca de prompts YAML compartida en Git, control de versiones con versionado semántico, un conjunto de 20 casos de prueba con puntuación binaria aprobado/fallido y un propietario nombrado por prompt. Los eq
+- Ejecuta cada prompt nuevo o modificado en al menos GPT-6.2 Sol y Claude Sonnet 5.5 antes de desplegar — los modelos producen salidas significativamente diferentes en tareas ambiguas y creativas
+- PromptQuorum (producto nuestro, beta gratuita) envía un prompt a varios modelos y muestra las respuestas en paralelo; tú puntúas si cada caso de prueba pasa o no
+- Herramientas personalizadas (usa herramientas existentes)
+- La tabla siguiente enumera opciones habituales para equipos de 2–15 personas. Comienza con las tres primeras y añade otras solo cuando alcances sus limitaciones específicas.
+- Enviar un prompt a varios modelos y comparar las respuestas en paralelo
+- Un camino corto hacia una configuración funcional: repositorio Git, VS Code y una forma de ejecutar un prompt en dos modelos, como PromptQuorum o un pequeño script de API. Evalúa herramientas más complejas cuando tengas más de 20 prompts en producción y conozcas tus cuellos de botella.
+- Organiza la carpeta por tarea (por ejemplo soporte, revisión de código, contenido) y no por modelo, porque los modelos cambian más a menudo que las tareas. Una breve línea `use_when` en cada archivo indica al equipo cuándo elegir ese prompt.
+- Almacenado en Slack: "Hola, usa esto: \'Resume el siguiente texto para un product manager: {{text}}\' — funciona bien con GPT-6.2 Sol"
+- name: resume-para-pm\nversion: 1.2.0\nowner: hans.kuepper@empresa.com\nmodel: gpt-6.2-sol\ntemplate: |\n  Resume el siguiente texto para un product manager en 3–5 puntos.\n  Enfócate en las decisiones requeridas, no en el contexto de fondo.\n  Texto: {{text}}\nlast_tested: 2026-04-29\ntest_set_path:
+- **Versiona los prompts con números de versión semántica en el archivo YAML y commits de Git para el historial; pruébalos antes de cada despliegue con un conjunto de 20 casos puntuado como aprobado o fallido.** Estas dos prácticas juntas ayudan a detectar regresiones antes de que lleguen a los usuari
+- Ejecuta tu conjunto de pruebas en GPT-6.2 Sol y Claude Sonnet 5.5 antes de cada despliegue, y de nuevo antes de cambiar a un ID de modelo más reciente, porque las tasas de aprobación en tus tareas pueden variar. Consulta [cómo probar prompts en varios modelos](/es/prompt-engineering/how-to-test-prom
+- Elige el modelo por tarea probando dos en paralelo
+- **Empieza con GPT-6.2 Sol y Claude Sonnet 5.5 para la mayoría de tareas: ejecuta ambos y compara las tasas de aprobación en tu propio caso antes de quedarte con uno.** El modelo adecuado depende del tipo de tarea, no de las clasificaciones generales.
+- [GPT-6.2 Sol de OpenAI](https://developers.openai.com/api/docs/models) y [Claude Sonnet 5.5 de Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview) tienen el mismo precio base de lista: 2 US$ de entrada y 10 US$ de salida por 1M de tokens (13 de diciembre de 2026). Como otra 
+- GPT-6.2 Sol o Claude Sonnet 5.5
+- Ambos ofrecen salidas estructuradas; compara con tu propio esquema
+- Claude Sonnet 5.5 o GPT-6.2 Sol
+- Compara con tus prompts que combinan varias restricciones
+- GPT-6.2 Sol o Claude Sonnet 5.5
+- Ejecuta ambos sobre tu código y tu lenguaje
+- Claude Sonnet 5.5, GPT-6.2 Sol o Gemini 4 Carbon
+- Cerca de 1M de tokens; OpenAI cobra más por encima de 272k de entrada
+- Claude Haiku 5.5 o GPT-6 Luna
+- Desde 0,10 US$ entrada / 0,50 US$ salida por 1M, frente a 2 / 10 US$
+- PromptQuorum (producto nuestro) envía un prompt a varios modelos configurados y muestra las respuestas en una sola vista con un análisis de consenso. Tú aportas tus claves de API o modelos locales y puntúas cada caso.
+- El propietario se entera cuando otra persona cambia su prompt, por ejemplo mediante un archivo `CODEOWNERS` que solicita su revisión (la disponibilidad depende de tu plan de GitHub o GitLab)
+- Un campo `status:` (draft, review, production, deprecated) muestra qué prompts puede cargar la aplicación
+- Los equipos de 2–3 personas con comunicación diaria directa no necesitan revisiones de pull request para cambios de prompts. Un mensaje de Slack — "Actualizado resume-para-pm a v1.3.0, motivo: GPT-6.2 Sol cambió cómo maneja el formato de listas con viñetas" — es una gobernanza suficiente a esa escal
+- **Día 1: auditoría y asignación de propietarios.** Haz una lista de todos los prompts que usa tu equipo. Anota para cada uno dónde está, quién lo escribió y en qué modelo se ejecuta. Asigna un propietario con nombre a cada prompt. La lista suele revelar más prompts de los que el equipo esperaba.
+- **Día 5 — Ejecuta tu conjunto de pruebas en al menos 2 modelos.** Usa PromptQuorum o tus propias llamadas a la API para ejecutar los 20 casos en GPT-6.2 Sol y Claude Sonnet 5.5. Registra la tasa de aprobación para cada modelo. Esta línea base es el número más importante que tu equipo rastreará — cad
+- Se escapan los fallos propios de cada modelo, que solo aparecen al cambiar de modelo o pasar a una versión más reciente
+- Ejecuta cada prompt de producción en al menos GPT-6.2 Sol y Claude Sonnet 5.5 antes de desplegar. Usa PromptQuorum para ejecutar ambos simultáneamente en un solo paso.
+- Empieza con Git + YAML. Añade plataformas de gestión de prompts (PromptLayer, PromptHub, Langfuse) solo cuando las limitaciones de Git se conviertan en una restricción real — típicamente con 10+ personas o 50+ prompts en producción.
+- Para equipos de menos de 15 personas con menos de 50 prompts en producción, Git es suficiente. Las plataformas de gestión de prompts como PromptLayer, PromptHub y Langfuse añaden valor cuando necesitas edición basada en interfaz de usuario para stakeholders no técnicos, ejecuciones de evaluación aut
+- Ejecuta tu conjunto de pruebas antes de pasar a un nuevo ID de modelo y cuando un proveedor anuncie una retirada. Fija un umbral de aprobación: si el resultado cae por debajo de tu línea base, investiga antes de desplegar.
+- No estandarices en un solo modelo. Ejecuta tus prompts más críticos en GPT-6.2 Sol y Claude Sonnet 5.5 y elige por tipo de tarea según tus tasas de aprobación. Para tareas de gran volumen sensibles al coste, usa Claude Haiku 5.5 o GPT-6 Luna.
+- Las personas no técnicas pueden redactar el contenido del prompt en un documento compartido de Notion o Google, y un desarrollador lo convierte en YAML y ejecuta las pruebas. Con PromptQuorum, responsables de producto y diseñadores pueden comparar respuestas en una app una vez configuradas las clave
+- ¿Cómo revertimos un cambio de prompt que empeoró los resultados?
+- Revierte el commit que cambió el prompt con `git revert`, vuelve a ejecutar el conjunto de pruebas y anota el motivo en el mensaje del commit. Como cada cambio de plantilla recibe su propio número de versión, puedes saber qué versión está en producción.
+- ¿Deben tener los prompts un estado como borrador o producción?
+- Sí, en cuanto los edita más de una persona. Añade a cada archivo YAML un campo `status` con draft, review, production o deprecated. La aplicación solo debe cargar prompts de producción; los obsoletos se quedan en Git como referencia.
+- [Cómo probar prompts en múltiples modelos](/es/prompt-engineering/how-to-test-prompts-across-models) — ejecutar el mismo prompt en GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 4 Carbon para encontrar el mejor rendimiento por tarea
+- [Mejores plataformas de gestión de prompts (2026)](/es/prompt-engineering/best-prompt-management-platforms) — cuándo superar Git: PromptLayer, PromptHub y Langfuse comparados para equipos en crecimiento
+- [GPT vs Claude vs Gemini: ¿qué modelo?](/es/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — selección de modelo por tipo de tarea, latencia, coste y ventana de contexto
+- [Precios de la API de OpenAI](https://developers.openai.com/api/docs/pricing): tarifas por token de GPT-6.2 Sol y GPT-6 Luna usadas en este artículo
+- [Precios de la API de Anthropic](https://platform.claude.com/docs/en/about-claude/pricing): tarifas y ventana de contexto de Claude Sonnet 5.5 y Claude Haiku 5.5
+- [Precios de la API de Google Gemini](https://ai.google.dev/gemini-api/docs/pricing): tarifas por token de los modelos Gemini
+- Uma execução de 50 casos no GPT-6.2 Sol e no Claude Sonnet 5.5 custa cerca de US$ 0,90 pelos preços de tabela de 13 de dezembro de 2026 (US$ 2 de entrada e US$ 10 de saída por 1M de tokens em cada um), supondo 2.000 tokens de entrada e 500 de saída por caso
+- GPT-6.2 Sol e Claude Sonnet 5.5 produzem saídas significativamente diferentes em tarefas criativas, de resumo e instruções ambíguas — testes multi-modelo são necessários para detectar divergências antes de chegarem aos usuários
+- Equipes de 2–5 pessoas podem montar a biblioteca com Git e VS Code sem custo; as chamadas de API dos modelos são cobradas por cada provedor
+- Escolha o modelo por tarefa testando dois lado a lado
+- Uma configuração de prompt engineering para equipes pequenas precisa de quatro coisas: uma biblioteca de prompts YAML compartilhada no Git, controle de versões com versionamento semântico, um conjunto de 20 casos de teste com pontuação binária aprovado/reprovado e um proprietário nomeado por prompt.
+- Execute cada prompt novo ou modificado em pelo menos GPT-6.2 Sol e Claude Sonnet 5.5 antes de implantar — os modelos produzem saídas significativamente diferentes em tarefas ambíguas e criativas
+- O PromptQuorum (nosso produto, beta gratuito) envia um prompt a vários modelos e mostra as respostas lado a lado; você avalia se cada caso de teste passa ou falha
+- Ferramentas personalizadas (use ferramentas existentes)
+- A tabela a seguir lista opções comuns para equipes de 2–15 pessoas. Comece com as três primeiras e adicione outras apenas quando atingir suas limitações específicas.
+- Enviar um prompt a vários modelos e comparar as respostas lado a lado
+- Um caminho curto até uma configuração que funciona: repositório Git, VS Code e uma forma de rodar um prompt em dois modelos, como o PromptQuorum ou um pequeno script de API. Avalie ferramentas mais complexas quando tiver mais de 20 prompts em produção e conhecer seus gargalos.
+- Organize a pasta por tarefa (por exemplo suporte, revisão de código, conteúdo) e não por modelo, porque os modelos mudam com mais frequência que as tarefas. Uma linha curta `use_when` em cada arquivo diz à equipe quando escolher aquele prompt.
+- Armazenado no Slack: "Olá, use isso: \'Resuma o seguinte texto para um gerente de produto: {{text}}\' — funciona bem com GPT-6.2 Sol"
+- name: resumo-para-pm\nversion: 1.2.0\nowner: hans.kuepper@empresa.com\nmodel: gpt-6.2-sol\ntemplate: |\n  Resuma o seguinte texto para um gerente de produto em 3–5 pontos.\n  Foque nas decisões necessárias, não no contexto de fundo.\n  Texto: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/r
+- **Versione os prompts com números de versão semântica no arquivo YAML e commits do Git para o histórico; antes de cada deploy, teste com um conjunto de 20 casos avaliado como passa ou falha.** Essas duas práticas juntas ajudam a pegar regressões antes que cheguem aos usuários.
+- Rode seu conjunto de testes no GPT-6.2 Sol e no Claude Sonnet 5.5 antes de cada deploy, e de novo antes de mudar para um ID de modelo mais novo, porque as taxas de aprovação nas suas tarefas podem mudar. Veja [como testar prompts em vários modelos](/pt/prompt-engineering/how-to-test-prompts-across-m
+- Escolha o modelo por tarefa testando dois lado a lado
+- **Comece com o GPT-6.2 Sol e o Claude Sonnet 5.5 na maioria das tarefas: rode os dois e compare as taxas de aprovação no seu caso antes de ficar com um.** O modelo certo depende do tipo de tarefa, não de rankings gerais.
+- O [GPT-6.2 Sol da OpenAI](https://developers.openai.com/api/docs/models) e o [Claude Sonnet 5.5 da Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview) têm o mesmo preço base de tabela: US$ 2 de entrada e US$ 10 de saída por 1M de tokens (13 de dezembro de 2026). Como outra o
+- GPT-6.2 Sol ou Claude Sonnet 5.5
+- Ambos oferecem saídas estruturadas; compare no seu próprio esquema
+- Claude Sonnet 5.5 ou GPT-6.2 Sol
+- Compare com seus prompts que combinam várias restrições
+- GPT-6.2 Sol ou Claude Sonnet 5.5
+- Rode os dois no seu código e na sua linguagem
+- Claude Sonnet 5.5, GPT-6.2 Sol ou Gemini 4 Carbon
+- Cerca de 1M de tokens; a OpenAI cobra mais acima de 272k de entrada
+- Claude Haiku 5.5 ou GPT-6 Luna
+- A partir de US$ 0,10 entrada / 0,50 saída por 1M, contra US$ 2 / 10
+- O PromptQuorum (nosso produto) envia um prompt a vários modelos configurados e mostra as respostas em uma única tela com análise de consenso. Você usa suas chaves de API ou modelos locais e avalia cada caso.
+- O responsável fica sabendo quando outra pessoa altera o prompt dele, por exemplo por meio de um arquivo `CODEOWNERS` que solicita sua revisão (a disponibilidade depende do plano do GitHub ou GitLab)
+- Um campo `status:` (draft, review, production, deprecated) mostra quais prompts a aplicação pode carregar
+- Equipes de 2–3 pessoas com comunicação diária direta não precisam de revisões de pull request para alterações de prompts. Uma mensagem no Slack — "Atualizado resumo-para-pm para v1.3.0, motivo: GPT-6.2 Sol mudou como lida com formato de listas com marcadores" — é governança suficiente nessa escala.
+- **Dia 1: auditoria e definição de responsáveis.** Liste todos os prompts que a equipe usa. Para cada um, registre onde está, quem escreveu e em qual modelo roda. Defina um responsável nomeado para cada prompt. A lista muitas vezes revela mais prompts do que a equipe esperava.
+- **Dia 5 — Execute seu conjunto de testes em pelo menos 2 modelos.** Use o PromptQuorum ou suas próprias chamadas de API para executar os 20 casos no GPT-6.2 Sol e no Claude Sonnet 5.5. Registre a taxa de aprovação para cada modelo. Essa linha de base é o número mais importante que sua equipe rastrea
+- Falhas específicas de cada modelo passam despercebidas e só aparecem quando você troca de modelo ou passa para uma versão mais nova
+- Execute cada prompt de produção em pelo menos GPT-6.2 Sol e Claude Sonnet 5.5 antes de implantar. Use o PromptQuorum para executar ambos simultaneamente em um único passo.
+- Comece com Git + YAML. Adicione plataformas de gerenciamento de prompts (PromptLayer, PromptHub, Langfuse) apenas quando as limitações do Git se tornarem uma restrição real — tipicamente com 10+ pessoas ou 50+ prompts em produção.
+- Para equipes de menos de 15 pessoas com menos de 50 prompts em produção, o Git é suficiente. Plataformas de gerenciamento de prompts como PromptLayer, PromptHub e Langfuse adicionam valor quando você precisa de edição baseada em interface de usuário para stakeholders não técnicos, execuções de avali
+- Rode seu conjunto de testes antes de mudar para um novo ID de modelo e quando um provedor anunciar uma desativação. Defina um limite de aprovação: se o resultado cair abaixo da sua linha de base, investigue antes do deploy.
+- Não padronize em um único modelo. Rode seus prompts mais críticos no GPT-6.2 Sol e no Claude Sonnet 5.5 e escolha por tipo de tarefa com base nas taxas de aprovação. Para tarefas de alto volume sensíveis a custo, use o Claude Haiku 5.5 ou o GPT-6 Luna.
+- Pessoas não técnicas podem rascunhar o conteúdo do prompt em um documento compartilhado no Notion ou Google, e um desenvolvedor o transforma em YAML e roda os testes. Com o PromptQuorum, gerentes de produto e designers podem comparar respostas em um app depois de configuradas as chaves de API ou um 
+- Como reverter uma mudança de prompt que piorou os resultados?
+- Reverta o commit que alterou o prompt com `git revert`, rode o conjunto de testes de novo e registre o motivo na mensagem do commit. Como cada mudança de template recebe seu próprio número de versão, dá para saber qual versão está em produção.
+- Os prompts devem ter um status como rascunho ou produção?
+- Sim, assim que mais de uma pessoa os editar. Adicione a cada arquivo YAML um campo `status` com draft, review, production ou deprecated. A aplicação deve carregar apenas prompts de produção; os descontinuados ficam no Git para consulta.
+- [Como testar prompts em múltiplos modelos](/pt/prompt-engineering/how-to-test-prompts-across-models) — executar o mesmo prompt no GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 4 Carbon para encontrar o melhor desempenho por tarefa
+- [Melhores plataformas de gerenciamento de prompts (2026)](/pt/prompt-engineering/best-prompt-management-platforms) — quando superar o Git: PromptLayer, PromptHub e Langfuse comparados para equipes em crescimento
+- [GPT vs Claude vs Gemini: qual modelo?](/pt/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — seleção de modelo por tipo de tarefa, latência, custo e janela de contexto
+- [Preços da API da OpenAI](https://developers.openai.com/api/docs/pricing): valores por token do GPT-6.2 Sol e do GPT-6 Luna usados neste artigo
+- [Preços da API da Anthropic](https://platform.claude.com/docs/en/about-claude/pricing): valores e janela de contexto do Claude Sonnet 5.5 e do Claude Haiku 5.5
+- [Preços da API do Google Gemini](https://ai.google.dev/gemini-api/docs/pricing): valores por token dos modelos Gemini
+- Une exécution de 50 cas sur GPT-6.2 Sol et Claude Sonnet 5.5 coûte environ 0,90 $ aux tarifs publics du 13 décembre 2026 (2 $ en entrée et 10 $ en sortie par million de tokens pour chacun), en supposant 2 000 tokens en entrée et 500 en sortie par cas
+- GPT-6.2 Sol et Claude Sonnet 5.5 produisent des résultats significativement différents sur les tâches créatives, de synthèse et à instructions ambiguës — les tests multi-modèles sont indispensables
+- Les équipes de 2 à 5 personnes peuvent monter la bibliothèque avec Git et VS Code sans frais ; les appels API des modèles sont facturés par chaque fournisseur
+- Choisissez un modèle par tâche en en testant deux côte à côte
+- Un setup de prompt engineering pour petite équipe repose sur quatre éléments : une bibliothèque YAML en Git, le versioning sémantique, 20 cas de test avec scoring binaire pass/fail, et un owner désigné par prompt. Les équipes de 2–4 n\'ont pas besoin de revue formelle ; celles de 5–15 ajoutent des P
+- Exécutez chaque prompt nouveau ou modifié sur GPT-6.2 Sol et Claude Sonnet 5.5 avant le déploiement — les modèles produisent des résultats sensiblement différents sur les tâches ambiguës
+- PromptQuorum (notre propre produit, bêta gratuite) envoie un prompt à plusieurs modèles et affiche les réponses côte à côte ; c\'est vous qui notez chaque cas de test
+- Outillage custom (utilisez des outils existants)
+- Le tableau ci-dessous présente des options courantes pour les équipes de 2–15 personnes. Commencez par les trois premiers et ajoutez les autres uniquement quand vous atteignez leurs limites spécifiques.
+- Envoyer un prompt à plusieurs modèles et comparer les réponses côte à côte
+- Un chemin court vers un setup qui fonctionne : un dépôt Git, VS Code et un moyen d\'exécuter un prompt sur deux modèles, comme PromptQuorum ou un petit script API. Évaluez des outils plus complexes quand vous avez plus de 20 prompts en production et connaissez vos vrais points de blocage.
+- Organisez le dossier par tâche (support, revue de code, contenu, par exemple) plutôt que par modèle, car les modèles changent plus souvent que les tâches. Une courte ligne `use_when` dans chaque fichier indique à l\'équipe quand choisir ce prompt.
+- Stocké dans Slack : « Utilisez ceci : \'Résumez le texte suivant pour un product manager : {{text}}\' — fonctionne bien avec GPT-6.2 Sol »
+- name: resume-pour-pm\nversion: 1.2.0\nowner: hans.kuepper@entreprise.fr\nmodel: gpt-6.2-sol\ntemplate: |\n  Résumez le texte suivant pour un product manager en 3–5 points.\n  Concentrez-vous sur les décisions requises, pas sur le contexte.\n  Texte : {{text}}\nlast_tested: 2026-04-29\ntest_set_path:
+- **Versionnez les prompts avec des numéros de version sémantique dans le fichier YAML et des commits Git pour l\'historique ; avant chaque déploiement, testez avec un jeu de 20 cas notés réussite ou échec.** Ces deux pratiques réunies aident à détecter les régressions avant qu\'elles n\'atteignent le
+- Exécutez votre jeu de tests sur GPT-6.2 Sol et Claude Sonnet 5.5 avant chaque déploiement, puis de nouveau avant de passer à un ID de modèle plus récent, car les taux de réussite sur vos tâches peuvent changer. Voir [comment tester des prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-tes
+- Choisissez un modèle par tâche en en testant deux côte à côte
+- **Commencez par GPT-6.2 Sol et Claude Sonnet 5.5 pour la plupart des tâches : exécutez les deux et comparez les taux de réussite sur votre cas avant d\'en retenir un.** Le bon modèle dépend du type de tâche, pas des classements généraux.
+- [GPT-6.2 Sol d\'OpenAI](https://developers.openai.com/api/docs/models) et [Claude Sonnet 5.5 d\'Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview) affichent le même tarif de base : 2 $ en entrée et 10 $ en sortie par million de tokens (13 décembre 2026). Comme autre option 
+- GPT-6.2 Sol ou Claude Sonnet 5.5
+- Les deux proposent des sorties structurées ; comparez sur votre schéma
+- Claude Sonnet 5.5 ou GPT-6.2 Sol
+- Comparez sur vos prompts qui cumulent plusieurs contraintes
+- GPT-6.2 Sol ou Claude Sonnet 5.5
+- Testez les deux sur votre code et votre langage
+- Claude Sonnet 5.5, GPT-6.2 Sol ou Gemini 4 Carbon
+- Environ 1M de tokens ; OpenAI facture plus au-delà de 272k en entrée
+- Claude Haiku 5.5 ou GPT-6 Luna
+- Dès 0,10 $ entrée / 0,50 $ sortie par million, contre 2 $ / 10 $
+- PromptQuorum (notre propre produit) envoie un prompt à plusieurs modèles configurés et affiche les réponses dans une seule vue avec une analyse de consensus. Vous apportez vos clés API ou des modèles locaux et vous notez vous-même chaque cas.
+- Le propriétaire est informé quand quelqu\'un d\'autre modifie son prompt, par exemple via un fichier `CODEOWNERS` qui demande sa revue (disponibilité selon votre offre GitHub ou GitLab)
+- Un champ `status:` (draft, review, production, deprecated) indique quels prompts l\'application peut charger
+- Les équipes de 2–3 personnes en communication quotidienne directe n\'ont pas besoin de PR reviews pour les modifications de prompts. Un message Slack — « resume-pour-pm mis à jour en v1.3.0, raison : GPT-6.2 Sol a modifié le formatage des listes à puces » — est une gouvernance suffisante à cette éch
+- **Jour 1 : audit et attribution des propriétaires.** Listez tous les prompts utilisés par l\'équipe. Notez pour chacun où il se trouve, qui l\'a écrit et sur quel modèle il tourne. Attribuez à chaque prompt un propriétaire nommé. La liste révèle souvent plus de prompts que prévu.
+- **Jour 5 — Exécuter le jeu de tests sur au moins 2 modèles.** Utilisez PromptQuorum ou vos propres appels API pour exécuter les 20 cas contre GPT-6.2 Sol et Claude Sonnet 5.5. Notez le taux de réussite par modèle. Cette baseline est le chiffre le plus important que votre équipe suivra.
+- Les échecs propres à un modèle passent inaperçus et n\'apparaissent qu\'au changement de modèle ou au passage à une version plus récente
+- Exécuter chaque prompt de production sur au moins GPT-6.2 Sol et Claude Sonnet 5.5 avant le déploiement. Utiliser PromptQuorum pour lancer les deux simultanément en une étape.
+- Démarrer avec Git + YAML. Ajouter les [plateformes de gestion de prompts](/fr/prompt-engineering/best-prompt-management-platforms) (PromptLayer, PromptHub, Langfuse) uniquement quand les limites de Git deviennent une vraie contrainte — typiquement à 10+ personnes ou 50+ prompts en production.
+- Pour les équipes de moins de 15 personnes avec moins de 50 prompts en production, Git est suffisant. Les plateformes de gestion (PromptLayer, PromptHub, Langfuse) apportent une valeur ajoutée quand vous avez besoin d\'édition UI pour des parties prenantes non techniques, de runs d\'évaluation automa
+- Exécutez votre jeu de tests avant de passer à un nouvel ID de modèle et dès qu\'un fournisseur annonce un retrait. Fixez un seuil de réussite : si le score tombe sous votre référence, analysez avant de déployer.
+- Ne vous standardisez pas sur un seul modèle. Exécutez vos prompts les plus critiques sur GPT-6.2 Sol et Claude Sonnet 5.5 et choisissez par type de tâche selon vos taux de réussite. Pour les tâches à fort volume sensibles au coût, utilisez Claude Haiku 5.5 ou GPT-6 Luna.
+- Les personnes non techniques peuvent rédiger le contenu du prompt dans un document Notion ou Google partagé, puis un développeur le met en YAML et lance les tests. Avec PromptQuorum, chefs de produit et designers peuvent comparer les réponses dans une application une fois les clés API ou un modèle l
+- Comment annuler une modification de prompt qui a dégradé les résultats ?
+- Annulez le commit concerné avec `git revert`, relancez le jeu de tests et notez la raison dans le message de commit. Comme chaque modification de template reçoit son propre numéro de version, vous savez quelle version tourne en production.
+- Les prompts doivent-ils avoir un statut comme brouillon ou production ?
+- Oui, dès que plusieurs personnes les modifient. Ajoutez à chaque fichier YAML un champ `status` avec draft, review, production ou deprecated. L\'application ne charge que les prompts en production ; les prompts obsolètes restent dans Git pour référence.
+- [Tester les prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models) — exécuter le même prompt sur GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 4 Carbon pour trouver le meilleur performer par tâche
+- [Meilleures plateformes de gestion de prompts (2026)](/fr/prompt-engineering/best-prompt-management-platforms) — quand vous dépassez Git : PromptLayer, PromptHub et Langfuse comparés pour les équipes en croissance
+- [GPT vs Claude vs Gemini : quel modèle choisir ?](/fr/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — sélection de modèle par type de tâche, latence, coût et fenêtre de contexte
+- [Tarifs de l\'API OpenAI](https://developers.openai.com/api/docs/pricing) : prix par token de GPT-6.2 Sol et GPT-6 Luna utilisés dans cet article
+- [Tarifs de l\'API Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) : prix et fenêtre de contexte de Claude Sonnet 5.5 et Claude Haiku 5.5
+- [Tarifs de l\'API Google Gemini](https://ai.google.dev/gemini-api/docs/pricing) : prix par token des modèles Gemini
+- GPT-6.2 SolとClaude Sonnet 5.5で50件のテストを実行する費用は、2026年12月13日時点の定価（両モデルとも100万トークンあたり入力2ドル、出力10ドル）で約0.90ドルです（1件あたり入力2,000、出力500トークンと仮定）
+- GPT-6.2 SolとClaude Sonnet 5.5は、クリエイティブ・要約・曖昧な指示のタスクで意味のある違いがある出力を生成します — ユーザーへの影響前に差異を検出するにはマルチモデルテストが必要です
+- 2〜5人のチームはGitとVS Codeで無料でライブラリを構築できます。モデルのAPI利用料は各プロバイダーから請求されます
+- 小規模チームのプロンプトエンジニアリングセットアップには4つの要素が必要です：GitのYAMLライブラリ、セマンティックバージョニング、二値pass/failスコアリングによる20件テストセット、Promptごとの担当オーナー。2〜4人のチームは正式なレビュー不要。5〜15人はPRレビューを追加します。本番Promptは毎回GPT-6.2 SolとClaudeで実行してからデプロイします。全セットアップは1週間で完了します。
+- 新規・変更したPromptはデプロイ前に少なくともGPT-6.2 SolとClaude Sonnet 5.5で実行する — 曖昧なタスクではモデルごとに意味のある違いがあります
+- PromptQuorum（当社製品、無料ベータ版）は1つのPromptを複数のモデルに送り、回答を並べて表示します。テストケースの合否は自分で判定します
+- 以下の表は、2〜15人のチームでよく使われる選択肢をまとめたものです。最初の3つから始め、それらの具体的な限界に達した場合にのみ他を追加してください。
+- 1つのPromptを複数モデルに送り、回答を並べて比較
+- 動くセットアップへの近道は、Gitリポジトリ、VS Code、そしてPromptを2つのモデルで実行する手段（PromptQuorumや小さなAPIスクリプトなど）です。より複雑なツールは、本番Promptが20件以上になり、実際のボトルネックが分かってから検討してください。
+- フォルダはモデル別ではなく、サポート、コードレビュー、コンテンツなどのタスク別に整理します。モデルはタスクより頻繁に変わるためです。各ファイルに短い`use_when`の行を入れると、どのPromptをいつ使うかがチームに伝わります。
+- Slackに保管：「これ使って：\'{{text}}をプロダクトマネージャー向けに要約してください\' — GPT-6.2 Solでうまく動きます」
+- name: pm-muke-yoyaku\nversion: 1.2.0\nowner: hans.kuepper@company.co.jp\nmodel: gpt-6.2-sol\ntemplate: |\n  以下のテキストをプロダクトマネージャー向けに3〜5項目の箇条書きで要約してください。\n  背景ではなく、必要な意思決定に焦点を当ててください。\n  テキスト：{{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/pm-muke-yoyaku.json
+- **YAMLファイルのセマンティックバージョン番号とGitコミットで履歴を管理し、デプロイ前には毎回、合否の2値で採点する20件のテストセットを実行します。** この2つを組み合わせると、Promptの退行がユーザーに届く前に発見しやすくなります。
+- デプロイのたびに、また新しいモデルIDへ切り替える前にも、テストセットをGPT-6.2 SolとClaude Sonnet 5.5の両方で実行してください。自分のタスクでの合格率は変わることがあります。詳しくは[複数モデルでのPromptテスト](/ja/prompt-engineering/how-to-test-prompts-across-models)をご覧ください。
+- **ほとんどのタスクはGPT-6.2 SolとClaude Sonnet 5.5から始めます。両方を実行し、自分のユースケースでの合格率を比べてから決めてください。** 適切なモデルは総合ランキングではなくタスクの種類で決まります。
+- [OpenAIのGPT-6.2 Sol](https://developers.openai.com/api/docs/models)と[AnthropicのClaude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/models/overview)は基本定価が同じで、100万トークンあたり入力2ドル、出力10ドルです（2026年12月13日時点）。長いコンテキストの別の選択肢としてGemini 4 Carbonがあります。大量処理でコストを重視する場合はClaude Haiku 5.5かGPT-6 Lunaを使います
+- GPT-6.2 SolまたはClaude Sonnet 5.5
+- どちらも構造化出力に対応。自社スキーマで合格率を比較
+- Claude Sonnet 5.5またはGPT-6.2 Sol
+- GPT-6.2 SolまたはClaude Sonnet 5.5
+- Claude Sonnet 5.5、GPT-6.2 Sol、Gemini 4 Carbon
+- 約100万トークン。OpenAIは入力27.2万超で料金が上がる
+- Claude Haiku 5.5またはGPT-6 Luna
+- 100万トークンあたり入力0.10ドル・出力0.50ドルから（上位は2/10ドル）
+- PromptQuorum（当社製品）は1つのPromptを設定済みの複数モデルに送り、回答をコンセンサス分析とともに1画面に表示します。APIキーかローカルモデルは自分で用意し、合否も自分で判定します。
+- 他の人がPromptを変更したことがオーナーに伝わるようにします。たとえば`CODEOWNERS`ファイルでレビューを依頼します（利用可否はGitHubやGitLabのプランによります）
+- `status:`フィールド（draft、review、production、deprecated）で、アプリが読み込んでよいPromptを示す
+- 毎日直接コミュニケーションを取っている2〜3人のチームはPrompt変更にPRレビューは必要ありません。Slackメッセージ — 「pm-muke-yoyakuをv1.3.0に更新、理由：GPT-6.2 Solが箇条書きフォーマットの処理を変更」— でもこの規模には十分なガバナンスです。
+- **1日目：棚卸しとオーナーの割り当て。** チームが使うPromptをすべて書き出し、保存場所、作成者、実行モデルを記録します。各Promptに担当者を1人決めます。書き出すと、想定より多くのPromptが見つかることがよくあります。
+- **Day 5 — 少なくとも2つのモデルでテストセットを実行。** PromptQuorumまたは独自のAPIコールを使って20件をGPT-6.2 SolとClaude Sonnet 5.5に対して実行します。各モデルの合格率を記録します。このベースラインがチームが追跡する最も重要な数値です — 今後のPrompt変更はすべてこれを維持または上回る必要があります。
+- モデル固有の失敗を見落とし、モデルを切り替えたり新しいバージョンに移ったりして初めて表面化します
+- デプロイ前に毎回、少なくともGPT-6.2 SolとClaude Sonnet 5.5に対して本番Promptを実行します。PromptQuorumを使って両方を1ステップで同時に実行します。
+- Git + YAMLから始めます。Gitの限界が実際のボトルネックになった場合（通常10人以上または50件以上の本番Promptの時点）にのみ[Prompt管理プラットフォーム](/ja/prompt-engineering/best-prompt-management-platforms)（PromptLayer、PromptHub、Langfuse）を追加します。
+- 本番Promptが50件未満の15人以下のチームにはGitで十分です。PromptLayer、PromptHub、LangfuseなどのPrompt管理プラットフォームは、非技術系ステークホルダー向けのUI編集、CIでの自動評価実行、開発環境からステージング・本番への多環境プロモーションが必要になった時点で価値を発揮します。
+- 新しいモデルIDに移る前と、プロバイダーが提供終了を告知したときにテストセットを実行します。合格率のしきい値を決め、ベースラインを下回ったらデプロイ前に原因を調べてください。
+- 1つのモデルに統一しないでください。重要なPromptをGPT-6.2 SolとClaude Sonnet 5.5の両方で実行し、合格率を見てタスクごとに選びます。大量処理でコストを重視する場合はClaude Haiku 5.5かGPT-6 Lunaを使います。
+- 非技術系のメンバーは共有のNotionやGoogleドキュメントでPromptの内容を下書きし、開発者がYAMLに整えてテストを実行します。APIキーかローカルモデルを設定すれば、PMやデザイナーもPromptQuorumのアプリでモデルの回答を比較できます。
+- 結果が悪くなったPromptの変更はどう戻せばよいですか？
+- そのPromptを変更したコミットを`git revert`で取り消し、テストセットを再実行して、理由をコミットメッセージに残します。テンプレートを変えるたびにバージョン番号が付くので、本番で動いている版が分かります。
+- Promptに下書きや本番などのステータスを付けるべきですか？
+- 複数人が編集するなら付けるべきです。各YAMLファイルにdraft、review、production、deprecatedのいずれかを持つ`status`フィールドを加えます。アプリは本番のPromptだけを読み込み、廃止したものは参照用にGitに残します。
+- [複数モデルでのPromptテスト方法](/ja/prompt-engineering/how-to-test-prompts-across-models) — タスクごとのベストパフォーマーを見つけるためにGPT-6.2 Sol、Claude Sonnet 5.5、Gemini 4 Carbonで同じPromptを実行
+- [ベストPrompt管理プラットフォーム（2026年）](/ja/prompt-engineering/best-prompt-management-platforms) — Gitを超えたとき：成長するチームのためのPromptLayer、PromptHub、Langfuseの比較
+- [GPT vs Claude vs Gemini：どのモデルを選ぶ？](/ja/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — タスクの種類、レイテンシ、コスト、コンテキストウィンドウによるモデル選択
+- [OpenAI API料金](https://developers.openai.com/api/docs/pricing)：本記事で使用したGPT-6.2 SolとGPT-6 Lunaのトークン単価
+- [Anthropic API料金](https://platform.claude.com/docs/en/about-claude/pricing)：Claude Sonnet 5.5とClaude Haiku 5.5の単価とコンテキスト長
+- [Google Gemini API料金](https://ai.google.dev/gemini-api/docs/pricing)：Geminiモデルのトークン単価
+- 在GPT-6.2 Sol和Claude Sonnet 5.5上运行50条测试，按2026年12月13日的标价（两者均为每百万token输入2美元、输出10美元）约需0.90美元（按每条输入2,000、输出500 token估算）
+- GPT-6.2 Sol和Claude Sonnet 5.5在创意写作、摘要和模糊指令任务上产生显著不同的输出——必须通过多模型测试才能在影响用户前发现差异
+- 2–5人团队可以用Git和VS Code免费搭建Prompt库；模型API调用由各服务商计费
+- 小团队需要4个组件：Prompt库、Git版本控制、20条测试集和每个Prompt的指定Owner。使用Git和代码编辑器（模型API调用另行计费），一周内即可完成设置。PromptQuorum（我们自己的产品）将一个Prompt同时发给多个模型并并排显示回答，无需编写对比代码。
+- 生产环境Prompt的任何变更，都应在合并前通过其测试集
+- 每个新Prompt部署前需在GPT-6.2 Sol和Claude Sonnet 5.5上运行——没有测试框架，模型间差异会静默出现
+- PromptQuorum（我们自己的产品，免费测试版）将一个Prompt发给多个模型并并排显示回答；测试用例是否通过由你自己评判
+- 搭建可用设置的简短路径：Git仓库、VS Code，以及一种在两个模型上运行Prompt的方法，例如PromptQuorum或一个小型API脚本。等生产Prompt超过20个、清楚实际瓶颈后，再评估更复杂的工具。
+- **Prompt库的最简形式是Git仓库中的YAML文件，包含4个必填元数据字段。**最小可行字段：name（名称）、version（版本）、model（模型）、template（模板字符串）、owner（负责人）、last_tested（最后测试日期）。按任务（例如客服、代码审查、内容）而不是按模型组织文件夹，因为模型比任务变化得更频繁。在每个文件里写一行简短的`use_when`，团队就知道何时选用该Prompt。
+- name: pm-zhaiyao\nversion: "1.2"\nmodel: gpt-6.2-sol\nowner: li.wei@company.com\ntemplate: |\n  请为产品经理总结以下内容。\n  重点关注决策点和行动项。\n  {{text}}\nlast_tested: "2026-04-15"\ntest_set_path: tests/pm-zhaiyao-tests.yaml
+- **用YAML文件中的语义版本号和Git提交记录历史；每次部署前，用20条按通过/失败二元评分的测试集进行测试。** 两者结合有助于在Prompt退化影响用户之前发现问题。
+- 最小测试集为20条。少于20条会遗漏太多边界用例；超过50条后，大多数小团队Prompt的边际覆盖收益递减。
+- 每次部署前，以及切换到更新的模型ID前，都在GPT-6.2 Sol和Claude Sonnet 5.5上运行测试集，因为你任务上的通过率可能变化。完整流程见[跨模型测试Prompt](/zh/prompt-engineering/how-to-test-prompts-across-models)。
+- **大多数任务先用GPT-6.2 Sol和Claude Sonnet 5.5：两者都运行，比较在你自己场景中的通过率，再决定用哪个。** 合适的模型取决于任务类型，而不是综合排行榜。
+- [OpenAI的GPT-6.2 Sol](https://developers.openai.com/api/docs/models)与[Anthropic的Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/models/overview)基础标价相同：每百万token输入2美元、输出10美元（2026年12月13日）。长上下文还可以考虑Gemini 4 Carbon。对成本敏感的大批量任务可用Claude Haiku 5.5或GPT-6 Luna。另见[如何选择模型](/zh/prompt-engineer
+- GPT-6.2 Sol或Claude Sonnet 5.5
+- Claude Sonnet 5.5或GPT-6.2 Sol
+- GPT-6.2 Sol或Claude Sonnet 5.5
+- Claude Sonnet 5.5、GPT-6.2 Sol或Gemini 4 Carbon
+- 约100万token上下文；OpenAI对超过27.2万的输入加价
+- Claude Haiku 5.5或GPT-6 Luna
+- 每百万token输入0.10美元、输出0.50美元起（对比2/10美元）
+- PromptQuorum（我们自己的产品）将一个Prompt发给多个已配置的模型，在同一视图中显示回答并给出共识分析。API密钥或本地模型由你提供，通过与否由你评判。
+- 当他人修改Prompt时让负责人知情，例如用`CODEOWNERS`文件请求其审查（能否使用取决于GitHub或GitLab套餐）
+- 用`status:`字段（draft、review、production、deprecated）标明应用可以加载哪些Prompt
+- **第1天：盘点并分配负责人。** 列出团队使用的所有Prompt，记录每个的存放位置、作者和运行的模型。为每个Prompt指定一名负责人。盘点后常会发现Prompt比预想的多。
+- **第5天——跨至少2个模型运行测试集。**使用PromptQuorum或自有API调用。记录GPT-6.2 Sol和Claude Sonnet 5.5的通过率。这是基准——未来每次变更都必须达到或超过此基准。
+- 漏掉模型特有的失败，直到切换模型或升级到新版本时才暴露
+- 部署前在GPT-6.2 Sol和Claude Sonnet 5.5上运行每个生产Prompt
+- **中国（数据安全法与个人信息保护法）。**《数据安全法》和《个人信息保护法》（PIPL）对数据和个人信息出境设有条件。关键信息基础设施运营者以及处理量达到规定数量的个人信息处理者须将个人信息存储在境内，向境外提供前可能需要安全评估、认证或订立标准合同。处理中国用户数据的团队应在把Prompt发送到境外API前先做确认；本地部署的模型（例如通义千问Qwen系列）或境内云服务可以让数据不出境。
+- **亚太地区（跨境数据流动）。**亚太经合组织（APEC）跨境隐私规则（CBPR）是一套认证框架，参与经济体包括澳大利亚、加拿大、日本、韩国、菲律宾、新加坡、中国台湾和美国等。在这些市场运营的团队应审查其Prompt是否包含个人数据，并遵守当地法律，例如日本的《个人信息保护法》（APPI）和韩国的《个人信息保护法》（PIPA）。本节不构成法律意见。
+- **企业部署。**中国的银行、医院和律师事务所除上述法律外还受行业监管要求约束（例如金融业由国家金融监督管理总局监管）。对于这些行业，应优先评估本地部署方案，确保Prompt管理系统的访问日志可审计，并向合规或法律顾问确认适用规定。
+- 对于少于50个生产Prompt的15人以下团队，Git已足够。当需要为非技术干系人提供UI编辑、在CI中自动化评估运行，或多环境推广（开发→预发→生产）时，Prompt管理平台（PromptLayer、PromptHub、Langfuse）才能体现价值。
+- 在迁移到新的模型ID前，以及服务商宣布下线时运行测试集。设定通过率阈值：低于基线时，先查明原因再部署。
+- 不要统一到单一模型。把最关键的Prompt在GPT-6.2 Sol和Claude Sonnet 5.5上都运行，按通过率分任务选择。对成本敏感的大批量任务使用Claude Haiku 5.5或GPT-6 Luna。
+- 非技术人员可以在共享的Notion或Google文档中起草Prompt内容，由开发者整理成YAML并运行测试。配置好API密钥或本地模型后，产品经理和设计师可以在PromptQuorum应用中比较模型回答。
+- 用`git revert`撤销修改该Prompt的提交，重新运行测试集，并在提交信息中写明原因。每次模板改动都有自己的版本号，因此能看出生产环境运行的是哪个版本。
+- 只要有多人编辑就需要。在每个YAML文件中添加`status`字段，取值为draft、review、production或deprecated。应用只加载生产状态的Prompt，废弃的保留在Git中备查。
+- [如何跨模型测试Prompt](/zh/prompt-engineering/how-to-test-prompts-across-models) — 在GPT-6.2 Sol、Claude和Gemini上运行相同Prompt以找到最佳表现者
+- [最佳Prompt管理平台（2026）](/zh/prompt-engineering/best-prompt-management-platforms) — 超越Git后的选择：PromptLayer、PromptHub、Langfuse对比
+- [GPT vs Claude vs Gemini：如何选择？](/zh/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — 按任务类型的模型选择指南
+- [OpenAI API定价](https://developers.openai.com/api/docs/pricing)：本文使用的GPT-6.2 Sol和GPT-6 Luna token价格
+- [Anthropic API定价](https://platform.claude.com/docs/en/about-claude/pricing)：Claude Sonnet 5.5和Claude Haiku 5.5的价格与上下文窗口
+- [Google Gemini API定价](https://ai.google.dev/gemini-api/docs/pricing)：Gemini模型token价格
+- تكلّف جولة من 50 حالة على GPT-6.2 Sol وClaude Sonnet 5.5 نحو 0.90 دولار بالأسعار المعلنة في 13 ديسمبر 2026 (2 دولار للإدخال و10 دولارات للإخراج لكل مليون رمز لكل منهما)، بافتراض 2,000 رمز إدخال و500 رمز إخراج لكل حالة
+- ينتج GPT-6.2 Sol وClaude Sonnet 5.5 مخرجات مختلفة بشكل ملحوظ في المهام الإبداعية والتلخيصية والتعليمات الغامضة — الاختبار متعدد النماذج ضروري لاكتشاف التباين قبل وصوله للمستخدمين
+- يمكن للفرق من 2 إلى 5 أشخاص إعداد المكتبة باستخدام Git وVS Code دون تكلفة، أما استدعاءات واجهة برمجة النماذج فيحاسب عليها كل مزود
+- اختر النموذج لكل مهمة باختبار نموذجين جنباً إلى جنب
+- يحتاج إعداد هندسة البرومبت للفرق الصغيرة إلى أربعة عناصر: مكتبة برومبتات YAML مشتركة في Git، وتحكم في الإصدار بإصدار دلالي، ومجموعة من 20 حالة اختبار بتقييم ثنائي (ناجح/فاشل)، ومالك محدد لكل برومبت. يمكن للفرق من 2 إلى 4 أشخاص تخطي المراجعة الرسمية؛ وتضيف الفرق من 5 إلى 15 مراجعات طلب السحب. شغّل كل
+- شغّل كل برومبت جديد أو معدّل على GPT-6.2 Sol وClaude Sonnet 5.5 على الأقل قبل النشر — تنتج النماذج مخرجات مختلفة بشكل ملحوظ في المهام الغامضة والإبداعية
+- يرسل PromptQuorum (منتجنا، نسخة تجريبية مجانية) برومبتاً واحداً إلى عدة نماذج ويعرض الإجابات جنباً إلى جنب، وأنت من يقيّم نجاح كل حالة اختبار
+- أدوات مخصصة (استخدم الأدوات الموجودة)
+- يسرد الجدول التالي خيارات شائعة للفرق من 2 إلى 15 شخصاً. ابدأ بالثلاثة الأولى وأضف غيرها فقط عندما تصل إلى حدودها المحددة.
+- إرسال برومبت واحد إلى عدة نماذج ومقارنة الإجابات جنباً إلى جنب
+- طريق قصير إلى إعداد يعمل: مستودع Git وVS Code ووسيلة لتشغيل البرومبت على نموذجين، مثل PromptQuorum أو نص برمجي صغير عبر واجهة البرمجة. قيّم أدوات أكثر تعقيداً عندما يصبح لديك أكثر من 20 برومبتاً في الإنتاج وتعرف مواضع الاختناق الفعلية.
+- نظّم المجلد حسب المهمة (مثل الدعم ومراجعة الشيفرة والمحتوى) لا حسب النموذج، لأن النماذج تتغير أكثر من المهام. سطر قصير باسم `use_when` في كل ملف يوضح للفريق متى يختار ذلك البرومبت.
+- محفوظ في Slack: "استخدم هذا: \'لخّص النص التالي لمدير المنتج: {{text}}\' — يعمل جيداً مع GPT-6.2 Sol"
+- name: summarize-for-pm\nversion: 1.2.0\nowner: hans.kuepper@company.com\nmodel: gpt-6.2-sol\ntemplate: |\n  لخّص النص التالي لمدير المنتج في 3–5 نقاط.\n  ركّز على القرارات المطلوبة، وليس على السياق الخلفي.\n  النص: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/summarize-for-pm.json
+- **استخدم أرقام الإصدارات الدلالية في ملف YAML مع التزامات Git لحفظ السجل، واختبر قبل كل نشر بمجموعة من 20 حالة تُقيَّم بنجاح أو فشل.** تساعد هاتان الممارستان معاً على اكتشاف تراجع البرومبتات قبل أن يصل إلى المستخدمين.
+- شغّل مجموعة الاختبار على GPT-6.2 Sol وClaude Sonnet 5.5 قبل كل نشر، ومرة أخرى قبل الانتقال إلى معرّف نموذج أحدث، لأن معدلات النجاح في مهامك قد تتغير. راجع [اختبار البرومبتات عبر النماذج](/ar/prompt-engineering/how-to-test-prompts-across-models).
+- اختر النموذج لكل مهمة باختبار نموذجين جنباً إلى جنب
+- **ابدأ بـ GPT-6.2 Sol وClaude Sonnet 5.5 في معظم المهام: شغّل كليهما وقارن معدلات النجاح في حالتك قبل الاكتفاء بأحدهما.** النموذج المناسب يتوقف على نوع المهمة لا على التصنيفات العامة.
+- لدى [GPT-6.2 Sol من OpenAI](https://developers.openai.com/api/docs/models) و[Claude Sonnet 5.5 من Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview) السعر الأساسي المعلن نفسه: 2 دولار للإدخال و10 دولارات للإخراج لكل مليون رمز (13 ديسمبر 2026). وكخيار آخر للسياق الطويل أضف G
+- GPT-6.2 Sol أو Claude Sonnet 5.5
+- كلاهما يدعم المخرجات المهيكلة؛ قارن على مخططك الخاص
+- Claude Sonnet 5.5 أو GPT-6.2 Sol
+- قارن على برومبتاتك التي تجمع عدة قيود
+- GPT-6.2 Sol أو Claude Sonnet 5.5
+- شغّل كليهما على شيفرتك ولغتك البرمجية
+- Claude Sonnet 5.5 أو GPT-6.2 Sol أو Gemini 4 Carbon
+- نحو مليون رمز؛ ترفع OpenAI السعر فوق 272k رمز إدخال
+- Claude Haiku 5.5 أو GPT-6 Luna
+- من 0.10 دولار إدخال و0.50 إخراج لكل مليون، مقابل 2 و10
+- يرسل PromptQuorum (منتجنا) برومبتاً واحداً إلى عدة نماذج مهيأة ويعرض الردود في شاشة واحدة مع تحليل للإجماع. تستخدم مفاتيح API الخاصة بك أو نماذج محلية، وتقيّم النجاح أو الفشل بنفسك.
+- يعلم المالك عندما يغيّر شخص آخر برومبته، مثلاً عبر ملف `CODEOWNERS` يطلب مراجعته (يتوقف توفر ذلك على خطة GitHub أو GitLab)
+- حقل `status:` (draft وreview وproduction وdeprecated) يبيّن البرومبتات التي يجوز للتطبيق تحميلها
+- الفرق من 2 إلى 3 أشخاص مع تواصل يومي مباشر لا تحتاج لمراجعات طلب السحب لتغييرات البرومبتات. رسالة Slack — "تم تحديث summarize-for-pm إلى v1.3.0، السبب: غيّر GPT-6.2 Sol طريقة التعامل مع تنسيق القوائم النقطية" — تعدّ حوكمة كافية بهذا الحجم.
+- **اليوم 1: الجرد وتعيين المالكين.** أدرج كل البرومبتات التي يستخدمها فريقك، وسجّل لكل منها مكانه وكاتبه والنموذج الذي يعمل عليه. عيّن لكل برومبت مالكاً محدداً بالاسم. كثيراً ما يكشف الجرد عن برومبتات أكثر مما توقعه الفريق.
+- **اليوم الخامس — شغّل مجموعة اختبارك على نموذجين على الأقل.** استخدم PromptQuorum أو استدعاءات API الخاصة بك لتشغيل الـ20 حالة على GPT-6.2 Sol وClaude Sonnet 5.5. سجّل معدل النجاح لكل نموذج. هذا الخط الأساسي هو أهم رقم سيتتبعه فريقك — كل تغيير مستقبلي للبرومبت يجب أن يساوي هذه القيمة أو يتجاوزها.
+- تفوتك الأخطاء الخاصة بكل نموذج، فلا تظهر إلا عند تغيير النموذج أو الانتقال إلى إصدار أحدث
+- شغّل كل برومبت إنتاجي على GPT-6.2 Sol وClaude Sonnet 5.5 على الأقل قبل النشر. استخدم PromptQuorum لتشغيل كليهما في آنٍ واحد في خطوة واحدة.
+- ابدأ بـGit + YAML. أضف منصات إدارة البرومبتات (PromptLayer وPromptHub وLangfuse) فقط عندما تصبح قيود Git قيداً حقيقياً — عادةً مع 10+ أشخاص أو 50+ برومبت في الإنتاج.
+- للفرق الأقل من 15 شخصاً مع أقل من 50 برومبت في الإنتاج، Git كافٍ. تضيف منصات إدارة البرومبتات مثل PromptLayer وPromptHub وLangfuse قيمة عندما تحتاج لتحرير قائم على الواجهة لأصحاب المصلحة غير التقنيين، أو تشغيلات تقييم آلية في CI، أو ترقية متعددة البيئات من التطوير إلى التجهيز إلى الإنتاج.
+- شغّل مجموعة الاختبار قبل الانتقال إلى معرّف نموذج جديد وعندما يعلن المزود إيقاف نموذج. حدّد عتبة لمعدل النجاح: إذا انخفضت النتيجة عن خط الأساس فابحث في السبب قبل النشر.
+- لا تعتمد على نموذج واحد. شغّل أهم برومبتاتك على GPT-6.2 Sol وClaude Sonnet 5.5 واختر لكل نوع مهمة حسب معدلات النجاح. وللمهام الكبيرة الحجم الحساسة للتكلفة استخدم Claude Haiku 5.5 أو GPT-6 Luna.
+- يمكن لغير التقنيين صياغة محتوى البرومبت في مستند Notion أو Google مشترك، ثم يحوّله مطور إلى YAML ويشغّل الاختبارات. ويستطيع مديرو المنتجات والمصممون مقارنة إجابات النماذج في تطبيق PromptQuorum بعد إعداد مفاتيح API أو نموذج محلي.
+- كيف نتراجع عن تعديل برومبت جعل النتائج أسوأ؟
+- ألغِ الالتزام الذي غيّر البرومبت باستخدام `git revert`، وأعد تشغيل مجموعة الاختبار، واذكر السبب في رسالة الالتزام. ولأن كل تغيير في القالب يحصل على رقم إصدار خاص، يمكنك معرفة الإصدار العامل في الإنتاج.
+- هل ينبغي أن يكون للبرومبتات حالة مثل مسودة أو إنتاج؟
+- نعم، متى صار أكثر من شخص يعدّلها. أضف إلى كل ملف YAML حقل `status` بقيمة draft أو review أو production أو deprecated. يحمّل التطبيق برومبتات الإنتاج فقط، وتبقى المهملة في Git للرجوع إليها.
+- [كيفية اختبار البرومبتات عبر نماذج متعددة](/ar/prompt-engineering/how-to-test-prompts-across-models) — تشغيل البرومبت ذاته على GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 4 Carbon للعثور على أفضل أداء حسب المهمة
+- [أفضل منصات إدارة البرومبتات (2026)](/ar/prompt-engineering/best-prompt-management-platforms) — متى تتجاوز Git: PromptLayer وPromptHub وLangfuse مقارنةً للفرق في مرحلة النمو
+- [GPT مقابل Claude مقابل Gemini: أي نموذج؟](/ar/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — اختيار النموذج حسب نوع المهمة، والكمون، والتكلفة، ونافذة السياق
+- [أسعار واجهة OpenAI](https://developers.openai.com/api/docs/pricing): أسعار رموز GPT-6.2 Sol وGPT-6 Luna المستخدمة في هذه المقالة
+- [أسعار واجهة Anthropic](https://platform.claude.com/docs/en/about-claude/pricing): أسعار Claude Sonnet 5.5 وClaude Haiku 5.5 ونافذة السياق
+- [أسعار واجهة Google Gemini](https://ai.google.dev/gemini-api/docs/pricing): أسعار رموز نماذج Gemini
+- GPT-6.2 Sol과 Claude Sonnet 5.5에서 테스트 50건을 실행하는 비용은 2026년 12월 13일 정가(두 모델 모두 100만 토큰당 입력 2달러, 출력 10달러) 기준 약 0.90달러입니다(건당 입력 2,000, 출력 500토큰 가정)
+- GPT-6.2 Sol과 Claude Sonnet 5.5은 창의적 작업, 요약, 모호한 지시 작업에서 의미 있게 다른 결과물을 생성합니다. 사용자에게 도달하기 전에 차이를 감지하려면 멀티 모델 테스트가 반드시 필요합니다.
+- 2–5명 팀은 Git과 VS Code로 비용 없이 라이브러리를 만들 수 있으며, 모델 API 호출 요금은 각 제공업체가 청구합니다
+- 소규모 팀 프롬프트 엔지니어링 설정에는 네 가지가 필요합니다: Git에 공유 YAML 프롬프트 라이브러리, 시맨틱 버전 관리를 적용한 버전 관리, 이진 합격/불합격 채점 방식의 20개 케이스 테스트 세트, 프롬프트당 담당자 한 명 지정. 2~4인 팀은 공식 리뷰를 생략할 수 있으며, 5~15인 팀은 PR 리뷰를 추가합니다. 배포 전 모든 프로덕션 프롬프트를 GPT-6.2 Sol과 Claude로 테스트하십시오. 전체 설정은 일주일이면 완료됩니다.
+- 배포 전 모든 신규 또는 변경된 프롬프트를 GPT-6.2 Sol과 Claude Sonnet 5.5으로 테스트하십시오. 모델은 모호한 작업과 창의적 작업에서 의미 있게 다른 결과물을 생성합니다.
+- PromptQuorum(자사 제품, 무료 베타)은 하나의 프롬프트를 여러 모델에 보내 답변을 나란히 보여줍니다. 테스트 케이스의 통과 여부는 직접 판정합니다
+- 아래 표는 2~15인 팀이 흔히 고려하는 도구를 나열합니다. 처음 세 가지로 시작하고, 특정 한계에 부딪혔을 때만 다른 도구를 추가하십시오.
+- 하나의 프롬프트를 여러 모델에 보내 답변을 나란히 비교
+- 작동하는 설정으로 가는 짧은 길은 Git 저장소, VS Code, 그리고 PromptQuorum이나 작은 API 스크립트처럼 두 모델에서 프롬프트를 실행할 수단입니다. 프로덕션 프롬프트가 20개를 넘고 실제 병목을 파악한 뒤에 더 복잡한 도구를 검토하세요.
+- 폴더는 모델이 아니라 작업(예: 고객 지원, 코드 리뷰, 콘텐츠)별로 구성하세요. 모델은 작업보다 자주 바뀝니다. 각 파일에 짧은 `use_when` 줄을 넣으면 팀원이 언제 그 프롬프트를 써야 하는지 알 수 있습니다.
+- Slack에 저장됨: "이거 써봐: \'다음 텍스트를 제품 관리자를 위해 요약해줘: {{text}}\' — GPT-6.2 Sol에서 잘 작동해"
+- name: summarise-for-pm\nversion: 1.2.0\nowner: hans.kuepper@company.com\nmodel: gpt-6.2-sol\ntemplate: |\n  다음 텍스트를 제품 관리자를 위해 3~5개의 불릿 포인트로 요약하십시오.\n  배경 맥락이 아닌 필요한 결정 사항에 집중하십시오.\n  텍스트: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/summarise-for-pm.json
+- **YAML 파일의 시맨틱 버전 번호와 Git 커밋으로 이력을 관리하고, 배포 전마다 통과/실패로 채점하는 20건 테스트 세트를 실행하세요.** 두 가지를 함께 쓰면 프롬프트 품질 저하가 사용자에게 닿기 전에 발견하는 데 도움이 됩니다.
+- 배포 전마다, 그리고 더 새로운 모델 ID로 바꾸기 전에도 GPT-6.2 Sol과 Claude Sonnet 5.5에서 테스트 세트를 실행하세요. 작업별 통과율이 달라질 수 있습니다. 자세한 절차는 [모델 간 프롬프트 테스트](/ko/prompt-engineering/how-to-test-prompts-across-models)를 참고하세요.
+- **대부분의 작업은 GPT-6.2 Sol과 Claude Sonnet 5.5로 시작하세요. 둘 다 실행해 자신의 사용 사례에서 통과율을 비교한 뒤 결정합니다.** 알맞은 모델은 종합 순위가 아니라 작업 유형에 따라 달라집니다.
+- [OpenAI의 GPT-6.2 Sol](https://developers.openai.com/api/docs/models)과 [Anthropic의 Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/models/overview)는 기본 정가가 같습니다. 100만 토큰당 입력 2달러, 출력 10달러입니다(2026년 12월 13일 기준). 긴 컨텍스트용 다른 선택지로 Gemini 4 Carbon을 추가할 수 있습니다. 비용에 민감한 대량 작업에는 Claude Haik
+- GPT-6.2 Sol 또는 Claude Sonnet 5.5
+- 둘 다 구조화 출력 지원; 자체 스키마로 통과율 비교
+- Claude Sonnet 5.5 또는 GPT-6.2 Sol
+- GPT-6.2 Sol 또는 Claude Sonnet 5.5
+- Claude Sonnet 5.5, GPT-6.2 Sol, Gemini 4 Carbon
+- 약 100만 토큰; OpenAI는 입력 27.2만 초과 시 추가 요금
+- Claude Haiku 5.5 또는 GPT-6 Luna
+- 100만 토큰당 입력 0.10·출력 0.50달러부터(상위 2/10달러)
+- PromptQuorum(자사 제품)은 하나의 프롬프트를 설정된 여러 모델에 보내고, 합의 분석과 함께 답변을 한 화면에 보여줍니다. API 키나 로컬 모델은 직접 준비하고 통과 여부도 직접 판정합니다.
+- 다른 사람이 프롬프트를 바꾸면 소유자가 알 수 있게 하세요. 예를 들어 `CODEOWNERS` 파일로 리뷰를 요청합니다(사용 가능 여부는 GitHub 또는 GitLab 요금제에 따라 다릅니다)
+- `status:` 필드(draft, review, production, deprecated)로 애플리케이션이 불러올 수 있는 프롬프트를 표시
+- 일상적으로 직접 소통하는 2~3인 팀은 프롬프트 변경에 풀 리퀘스트 리뷰가 필요하지 않습니다. Slack 메시지 — "summarise-for-pm을 v1.3.0으로 업데이트했습니다. 이유: GPT-6.2 Sol이 불릿 목록 형식 처리 방식을 변경했습니다" — 면 해당 규모에서 충분한 거버넌스입니다.
+- **1일차: 점검 및 소유자 지정.** 팀에서 사용하는 모든 프롬프트를 목록으로 만들고 저장 위치, 작성자, 실행 모델을 기록하세요. 프롬프트마다 담당자 한 명을 지정합니다. 목록을 만들면 예상보다 많은 프롬프트가 나오는 경우가 많습니다.
+- **5일차 — 최소 2개 모델에서 테스트 세트 실행.** PromptQuorum 또는 자체 API 호출을 사용하여 GPT-6.2 Sol과 Claude Sonnet 5.5에서 20개 케이스를 실행하십시오. 각 모델의 합격률을 기록하십시오. 이 기준선이 팀이 추적할 가장 중요한 수치입니다. 향후 모든 프롬프트 변경은 이 기준선과 같거나 더 높은 점수를 받아야 합니다.
+- 모델별 실패를 놓치게 되고, 모델을 바꾸거나 새 버전으로 옮길 때에야 드러납니다
+- 배포 전 모든 프로덕션 프롬프트를 GPT-6.2 Sol과 Claude Sonnet 5.5 모두에서 실행하십시오. PromptQuorum을 사용하여 한 번에 두 모델을 동시에 실행하십시오.
+- Git + YAML로 시작하십시오. Git의 한계가 실제 제약 사항이 될 때만 [프롬프트 관리 플랫폼](/ko/prompt-engineering/best-prompt-management-platforms) (PromptLayer, PromptHub, Langfuse)을 추가하십시오. 일반적으로 10인 이상이거나 50개 이상의 프로덕션 프롬프트가 생겼을 때입니다.
+- 프로덕션 프롬프트가 50개 미만인 15인 이하 팀에는 Git으로 충분합니다. PromptLayer, PromptHub, Langfuse 같은 프롬프트 관리 플랫폼은 비기술 이해관계자를 위한 UI 기반 편집, CI에서 자동 평가 실행, 개발에서 스테이징, 프로덕션으로의 멀티 환경 승격이 필요할 때 가치를 발휘합니다.
+- 새 모델 ID로 옮기기 전과 제공업체가 모델 종료를 공지할 때 테스트 세트를 실행하세요. 통과율 기준을 정하고 기준선 아래로 떨어지면 배포 전에 원인을 확인합니다.
+- 한 모델로 통일하지 마세요. 가장 중요한 프롬프트를 GPT-6.2 Sol과 Claude Sonnet 5.5에서 모두 실행하고 통과율에 따라 작업 유형별로 선택하세요. 비용에 민감한 대량 작업에는 Claude Haiku 5.5나 GPT-6 Luna를 사용합니다.
+- 비기술 구성원은 공유 Notion이나 Google 문서에 프롬프트 초안을 작성하고, 개발자가 YAML로 정리해 테스트를 실행합니다. API 키나 로컬 모델을 설정하면 PM과 디자이너도 PromptQuorum 앱에서 모델 답변을 비교할 수 있습니다.
+- 결과를 나빠지게 한 프롬프트 변경은 어떻게 되돌립니까?
+- 해당 프롬프트를 바꾼 커밋을 `git revert`로 되돌리고 테스트 세트를 다시 실행한 뒤, 커밋 메시지에 이유를 남기세요. 템플릿을 바꿀 때마다 버전 번호가 생기므로 프로덕션에서 어떤 버전이 실행 중인지 알 수 있습니다.
+- 프롬프트에 초안이나 프로덕션 같은 상태를 두어야 합니까?
+- 두 명 이상이 편집한다면 두는 것이 좋습니다. 각 YAML 파일에 draft, review, production, deprecated 중 하나를 갖는 `status` 필드를 추가하세요. 애플리케이션은 프로덕션 프롬프트만 불러오고, 폐기한 것은 참고용으로 Git에 남깁니다.
+- [여러 모델에서 프롬프트 테스트하는 방법](/ko/prompt-engineering/how-to-test-prompts-across-models) — GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 4 Carbon에서 동일한 프롬프트를 실행하여 작업별 최적 모델 찾기
+- [최고의 프롬프트 관리 플랫폼 (2026)](/ko/prompt-engineering/best-prompt-management-platforms) — Git의 한계를 넘어설 때: 성장하는 팀을 위한 PromptLayer, PromptHub, Langfuse 비교
+- [GPT 대 Claude 대 Gemini: 어떤 모델을 선택할까?](/ko/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — 작업 유형, 지연 시간, 비용, 컨텍스트 창별 모델 선택
+- [OpenAI API 요금](https://developers.openai.com/api/docs/pricing): 이 글에서 사용한 GPT-6.2 Sol 및 GPT-6 Luna 토큰 단가
+- [Anthropic API 요금](https://platform.claude.com/docs/en/about-claude/pricing): Claude Sonnet 5.5와 Claude Haiku 5.5 단가 및 컨텍스트 창
+- [Google Gemini API 요금](https://ai.google.dev/gemini-api/docs/pricing): Gemini 모델 토큰 단가
