@@ -1,0 +1,362 @@
+
+## 2026-12-13 (vs origin/main)
+- Hermes Agent is an open-source autonomous personal AI agent from Nous Research under the MIT license (confirmed via the LICENSE file at [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)). It works with dozens of model providers, including Nous Portal, OpenRouter, A
+- Reachable via desktop app, terminal, Telegram, Discord, Slack, WhatsApp, Signal, and more
+- Access points: desktop app, terminal, Telegram, Discord, Slack, WhatsApp, Signal, Email, and more
+- Official site: [hermesagent.com](https://hermesagent.com). No affiliate program exists for Hermes Agent on this site — every link below is a plain, disclosed link.
+- Current stable release at the last update of this review: v1.0.3, released December 12, 2026 ([release notes](https://github.com/NousResearch/hermes-agent/releases)); the repository was last updated on December 13, 2026. The project ships often, so check the release page for the newest version befor
+- Install Hermes Agent: download the Hermes Desktop installer for macOS or Windows from [hermesagent.com](https://hermesagent.com), or run the installer one-liner from the README for Linux, macOS, WSL2, or native Windows. Read the README and LICENSE file too; commands and configuration names change be
+- Install Ollama (or another local server such as vLLM, llama.cpp, or LM Studio) and pull a model that supports tool calling, so the agent has a local model to call. Hermes Agent requires at least 64,000 tokens of context for agent use with tools ([provider documentation](https://hermesagent.com/docs/
+- Only if you run the model yourself. A local model through Ollama has the same hardware dependency as any local LLM: a capable GPU speeds up inference substantially, and CPU-only inference is possible but slower. With a hosted provider the agent process itself needs far less compute. Model-specific V
+- How Much Does Hermes Agent Cost?
+- **Hermes Agent itself is free and MIT-licensed; what you pay for is model usage and the machine it runs on.** With a local model there is no per-token fee, but you provide the hardware and electricity.
+- Local model (Ollama, vLLM)
+- No per-token fee; your own hardware and power
+- Billed by the provider you choose
+- Free $0 (free models), Plus $20, Super $100, Ultra $200 per month
+- Your own PC, or a VPS or serverless backend at provider rates
+- Plan prices are those on the [Nous Portal page](https://portal.nousresearch.com) as of this update, in US dollars; paid plans have usage limits. The README says Hermes Agent can run on a $5 VPS. To avoid surprise API bills, set a spending limit in your model provider account.
+- **Hermes Agent is reachable from a desktop app, a terminal, and chat services including Telegram, Discord, Slack, WhatsApp, Signal, and Email.** The documentation lists more than 20 platforms served by one gateway process; some of them are installed as plugins.
+- Desktop app and web app: both were redesigned with version 1.0
+- Nous Research is the organization behind Hermes Agent, the Hermes model family, and the official Hermes Agent site at [hermesagent.com](https://hermesagent.com). Nous Research is a private AI research company; check its official site for current company information.
+- Later records include CVE-2026-144411 (CVSS 7.2: an allowed chat user could run host shell commands through the messaging gateway; versions 0.20.1 up to but not including 0.21.1) and CVE-2026-130164 (CVSS 7.8: code running inside a Docker or SSH backend could get code execution on the agent machine 
+- Dangerous commands are checked before they run, by default in a "smart" mode that lets an auxiliary model judge the risk; switching approvals off (or using YOLO mode) removes the prompts, and in Docker, Modal, Daytona, and Vercel Sandbox backends these checks are skipped because the container is tre
+- This is disclosed, architecture-level vulnerability risk, not a report of a specific completed breach. No independently verified report of a successful attack via these vectors against a real deployment was found at the time of writing — the point is that these are real, patchable weaknesses in defa
+- [Hermes Agent](https://hermesagent.com)
+- The software is free. Model usage is billed by the provider you choose, or has no per-token fee with a local model on your own hardware. The optional [Nous Portal](https://portal.nousresearch.com) lists a Free plan at $0 (free models only) and paid plans at $20, $100, and $200 per month. Server or V
+- Nous Research, the organization also behind the Hermes model family and the official [hermesagent.com](https://hermesagent.com) site. Nous Research is a private AI research company; check its official site for current company information.
+- Yes. [OpenCVE lists published CVEs](https://app.opencve.io/cve/?product=hermes-agent&vendor=nousresearch) against NousResearch/hermes-agent, including CVE-2026-71963 (CVSS 8.8, remote code execution via a malicious git config file) and CVE-2026-82021 (CVSS 8.3, a supply-chain vulnerability in the bu
+- What can I use Hermes Agent for?
+- The project README names scheduled jobs such as daily reports, nightly backups, and weekly audits, written in natural language and delivered to a messaging platform. It can also search past conversations, delegate work to subagents, and be messaged from Telegram while it works on a remote server. Pr
+- Is Hermes Agent identical to the Hermes 4.3 language model?
+- No. Hermes Agent is the agent software; Hermes 4.3 is a separate language model from Nous Research, published on [Hugging Face](https://huggingface.co/NousResearch/Hermes-4.3-36B) under Apache 2.0. The agent works with many models and does not require a Hermes model.
+- Does Hermes Agent collect telemetry?
+- According to the [project FAQ](https://hermesagent.com/docs/reference/faq), Hermes Agent does not collect telemetry, usage data, or analytics; conversations, memory, and skills are stored in `~/.hermes/`, and model calls go to the provider you configure. PromptQuorum has not verified this independen
+- https://hermesagent.com/docs/reference/faq
+- Hermes Agent documentation: FAQ
+- Cost, offline use with local models, and data handling.
+- https://hermesagent.com/docs/integrations/providers
+- Hermes Agent documentation: model providers
+- Provider setup and the 64,000-token context minimum.
+- https://hermesagent.com/docs/user-guide/security
+- Hermes Agent documentation: security
+- Approval modes, container behaviour, and access control.
+- https://portal.nousresearch.com
+- Optional subscription for models and tools, with current prices.
+- Hermes Agent ist ein Open-Source-Agent für autonome persönliche KI-Aufgaben von Nous Research unter der MIT-Lizenz (bestätigt anhand der LICENSE-Datei unter [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)). Er arbeitet mit Dutzenden Modellanbietern, darunter Nous
+- Erreichbar über Desktop-App, Terminal, Telegram, Discord, Slack, WhatsApp, Signal und mehr
+- Zugriffspunkte: Desktop-App, Terminal, Telegram, Discord, Slack, WhatsApp, Signal, E-Mail und mehr
+- Offizielle Website: [hermesagent.com](https://hermesagent.com). Für Hermes Agent existiert auf dieser Seite kein Affiliate-Programm — jeder Link unten ist ein einfacher, offengelegter Link.
+- Aktuelle stabile Version beim letzten Update dieses Reviews: v1.0.3 vom 12. Dezember 2026 ([Release Notes](https://github.com/NousResearch/hermes-agent/releases)); das Repository wurde zuletzt am 13. Dezember 2026 aktualisiert. Das Projekt veröffentlicht häufig, daher vor der Installation die neuest
+- Hermes Agent installieren: den Hermes-Desktop-Installer für macOS oder Windows von [hermesagent.com](https://hermesagent.com) laden oder den Installationsbefehl aus der README für Linux, macOS, WSL2 oder natives Windows ausführen. README und LICENSE-Datei ebenfalls lesen; Befehle und Konfigurationsn
+- Ollama (oder einen anderen lokalen Server wie vLLM, llama.cpp oder LM Studio) installieren und ein Modell mit Tool-Calling-Unterstützung laden, damit der Agent ein lokales Modell aufrufen kann. Für den Agentenbetrieb mit Tools verlangt Hermes Agent mindestens 64.000 Tokens Kontext ([Anbieter-Dokumen
+- Nur wenn man das Modell selbst betreibt. Ein lokales Modell über Ollama hat dieselbe Hardware-Abhängigkeit wie jedes lokale LLM: Eine leistungsfähige GPU beschleunigt die Inferenz erheblich, reine CPU-Inferenz ist möglich, aber langsamer. Mit einem gehosteten Anbieter braucht der Agent-Prozess selbs
+- **Hermes Agent selbst ist kostenlos und MIT-lizenziert; bezahlt werden die Modellnutzung und die Maschine, auf der er läuft.** Mit einem lokalen Modell fallen keine Tokenkosten an, dafür stellt man Hardware und Strom selbst.
+- Lokales Modell (Ollama, vLLM)
+- Keine Tokenkosten; eigene Hardware und Strom
+- Abrechnung durch den gewählten Anbieter
+- Free 0 $ (Gratismodelle), Plus 20 $, Super 100 $, Ultra 200 $ pro Monat
+- Eigener PC oder VPS bzw. Serverless-Backend zum Anbieterpreis
+- Die Tarifpreise stehen mit Stand dieses Updates auf der [Seite von Nous Portal](https://portal.nousresearch.com), in US-Dollar; bezahlte Tarife haben Nutzungslimits. Laut README läuft Hermes Agent auf einem VPS für 5 $. Gegen überraschende API-Rechnungen ein Ausgabenlimit im Konto des Modellanbieter
+- **Hermes Agent ist über eine Desktop-App, ein Terminal und Messaging-Plattformen wie Telegram, Discord, Slack, WhatsApp, Signal und E-Mail erreichbar.** Die Dokumentation nennt mehr als 20 Plattformen, die ein einziger Gateway-Prozess bedient; einige davon werden als Plugin installiert.
+- Desktop-App und Web-App: beide wurden mit Version 1.0 neu gestaltet
+- Nous Research ist die Organisation hinter Hermes Agent, der Hermes-Modellfamilie und der offiziellen Hermes-Agent-Website unter [hermesagent.com](https://hermesagent.com). Nous Research ist ein privates KI-Forschungsunternehmen; aktuelle Unternehmensangaben stehen auf der offiziellen Website.
+- Zu den späteren Einträgen gehören CVE-2026-144411 (CVSS 7,2: ein zugelassener Chat-Nutzer konnte über das Messaging-Gateway Shell-Befehle auf dem Host ausführen; Versionen 0.20.1 bis vor 0.21.1) und CVE-2026-130164 (CVSS 7,8: Code in einem Docker- oder SSH-Backend konnte über Bot Desktop Code auf de
+- Gefährliche Befehle werden vor der Ausführung geprüft, standardmäßig im Modus „smart“, in dem ein Hilfsmodell das Risiko bewertet; werden Freigaben abgeschaltet (oder der YOLO-Modus genutzt), entfallen die Rückfragen, und in den Backends Docker, Modal, Daytona und Vercel Sandbox werden diese Prüfung
+- Dies ist offengelegtes Risiko auf Architekturebene, kein Bericht über einen konkreten, abgeschlossenen Einbruch. Zum Zeitpunkt der Veröffentlichung wurde kein unabhängig bestätigter Bericht über einen erfolgreichen Angriff über diese Vektoren gegen ein reales Deployment gefunden — der Punkt ist, das
+- [Hermes Agent](https://hermesagent.com)
+- Die Software ist kostenlos. Die Modellnutzung rechnet der gewählte Anbieter ab; mit einem lokalen Modell auf eigener Hardware fallen keine Tokenkosten an. Das optionale [Nous Portal](https://portal.nousresearch.com) nennt einen Free-Tarif für 0 $ (nur Gratismodelle) und bezahlte Tarife für 20 $, 100
+- Nous Research, die Organisation, die auch hinter der Hermes-Modellfamilie und der offiziellen Website [hermesagent.com](https://hermesagent.com) steht. Nous Research ist ein privates KI-Forschungsunternehmen; aktuelle Unternehmensangaben stehen auf der offiziellen Website.
+- Ja. [OpenCVE listet veröffentlichte CVEs](https://app.opencve.io/cve/?product=hermes-agent&vendor=nousresearch) für NousResearch/hermes-agent, darunter CVE-2026-71963 (CVSS 8,8, Remote Code Execution über eine manipulierte git-Konfigurationsdatei) und CVE-2026-82021 (CVSS 8,3, eine Supply-Chain-Schw
+- Wofür kann ich Hermes Agent nutzen?
+- Die README des Projekts nennt geplante Aufgaben wie Tagesberichte, nächtliche Backups und wöchentliche Prüfungen, in natürlicher Sprache formuliert und an eine Messaging-Plattform zugestellt. Außerdem kann er frühere Unterhaltungen durchsuchen, Arbeit an Subagenten delegieren und per Telegram angesc
+- Ist Hermes Agent dasselbe wie das Modell Hermes 4.3?
+- Nein. Hermes Agent ist die Agentensoftware; Hermes 4.3 ist ein separates Sprachmodell von Nous Research, veröffentlicht auf [Hugging Face](https://huggingface.co/NousResearch/Hermes-4.3-36B) unter Apache 2.0. Der Agent arbeitet mit vielen Modellen und benötigt kein Hermes-Modell.
+- Sammelt Hermes Agent Telemetriedaten?
+- Laut der [Projekt-FAQ](https://hermesagent.com/docs/reference/faq) erhebt Hermes Agent keine Telemetrie-, Nutzungs- oder Analysedaten; Unterhaltungen, Gedächtnis und Skills liegen in `~/.hermes/`, und Modellaufrufe gehen an den konfigurierten Anbieter. PromptQuorum hat dies nicht unabhängig geprüft.
+- https://hermesagent.com/docs/reference/faq
+- Hermes-Agent-Dokumentation: FAQ
+- Kosten, Offline-Nutzung mit lokalen Modellen und Umgang mit Daten.
+- https://hermesagent.com/docs/integrations/providers
+- Hermes-Agent-Dokumentation: Modellanbieter
+- Anbieter-Setup und das Minimum von 64.000 Tokens Kontext.
+- https://hermesagent.com/docs/user-guide/security
+- Hermes-Agent-Dokumentation: Sicherheit
+- Freigabemodi, Verhalten in Containern und Zugriffskontrolle.
+- https://portal.nousresearch.com
+- Optionales Abo für Modelle und Tools mit aktuellen Preisen.
+- Hermes Agent est un agent IA personnel autonome open source de Nous Research, sous licence MIT (confirmé via le fichier LICENSE sur [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)). Il fonctionne avec des dizaines de fournisseurs de modèles, dont Nous Portal, Ope
+- Accessible via application de bureau, terminal, Telegram, Discord, Slack, WhatsApp, Signal et d\'autres
+- Ce que coûte Hermes Agent
+- Points d\'accès : application de bureau, terminal, Telegram, Discord, Slack, WhatsApp, Signal, e-mail et d\'autres
+- Site officiel : [hermesagent.com](https://hermesagent.com). Aucun programme d\'affiliation n\'existe pour Hermes Agent sur ce site — chaque lien ci-dessous est un lien simple et déclaré.
+- Version stable actuelle lors de la dernière mise à jour de cet article : v1.0.3, publiée le 12 décembre 2026 ([notes de version](https://github.com/NousResearch/hermes-agent/releases)) ; le dépôt a été mis à jour pour la dernière fois le 13 décembre 2026. Le projet publie souvent : vérifiez la derni
+- Installez Hermes Agent : téléchargez l\'installateur Hermes Desktop pour macOS ou Windows sur [hermesagent.com](https://hermesagent.com), ou lancez la commande d\'installation du README pour Linux, macOS, WSL2 ou Windows natif. Lisez aussi le README et le fichier LICENSE ; les commandes et noms de c
+- Installez Ollama (ou un autre serveur local comme vLLM, llama.cpp ou LM Studio) et téléchargez un modèle compatible avec l\'appel d\'outils, pour que l\'agent dispose d\'un modèle local à appeler. Pour fonctionner comme agent avec des outils, Hermes Agent exige au moins 64 000 tokens de contexte ([d
+- Seulement si vous faites tourner le modèle vous-même. Un modèle local via Ollama présente la même dépendance matérielle que tout LLM local : un GPU performant accélère nettement l\'inférence, l\'inférence CPU seule est possible mais plus lente. Avec un fournisseur hébergé, le processus de l\'agent l
+- Combien coûte Hermes Agent ?
+- **Hermes Agent est gratuit et sous licence MIT ; vous payez l\'usage des modèles et la machine qui l\'exécute.** Avec un modèle local, aucun coût par token, mais vous fournissez le matériel et l\'électricité.
+- Modèle local (Ollama, vLLM)
+- Aucun coût par token ; votre matériel et électricité
+- Facturée par le fournisseur choisi
+- Free 0 $ (modèles gratuits), Plus 20 $, Super 100 $, Ultra 200 $ par mois
+- Votre PC, ou un VPS ou backend serverless au tarif du fournisseur
+- Les tarifs sont ceux de la [page Nous Portal](https://portal.nousresearch.com) lors de cette mise à jour, en dollars américains ; les offres payantes ont des limites d\'usage. Selon le README, Hermes Agent peut tourner sur un VPS à 5 $. Pour éviter les mauvaises surprises, fixez un plafond de dépens
+- **Hermes Agent est accessible depuis une application de bureau, un terminal et des messageries telles que Telegram, Discord, Slack, WhatsApp, Signal et l\'e-mail.** La documentation recense plus de 20 plateformes servies par un seul processus passerelle ; certaines s\'installent comme plugins.
+- Application de bureau et application web : toutes deux repensées avec la version 1.0
+- Nous Research est l\'organisation derrière Hermes Agent, la famille de modèles Hermes et le site officiel de Hermes Agent, [hermesagent.com](https://hermesagent.com). Nous Research est une société privée de recherche en IA ; les informations d\'entreprise à jour figurent sur son site officiel.
+- Les enregistrements plus récents comprennent CVE-2026-144411 (CVSS 7,2 : un utilisateur de chat autorisé pouvait exécuter des commandes shell sur l\'hôte via la passerelle de messagerie ; versions 0.20.1 jusqu\'à 0.21.1 exclue) et CVE-2026-130164 (CVSS 7,8 : du code dans un backend Docker ou SSH pou
+- Les commandes dangereuses sont contrôlées avant exécution, par défaut en mode « smart » où un modèle auxiliaire évalue le risque ; désactiver les approbations (ou utiliser le mode YOLO) supprime les demandes, et dans les backends Docker, Modal, Daytona et Vercel Sandbox ces contrôles sont ignorés ca
+- Il s\'agit d\'un risque de vulnérabilité documenté au niveau de l\'architecture, pas du signalement d\'une intrusion réelle et confirmée. Aucun rapport indépendamment vérifié d\'attaque réussie via ces vecteurs contre un déploiement réel n\'a été trouvé à ce jour — le point est que ce sont des faibl
+- [Hermes Agent](https://hermesagent.com)
+- Le logiciel est gratuit. L\'usage des modèles est facturé par le fournisseur choisi ; avec un modèle local sur votre matériel, aucun coût par token. L\'abonnement facultatif [Nous Portal](https://portal.nousresearch.com) propose une offre Free à 0 $ (modèles gratuits uniquement) et des offres payant
+- Nous Research, l\'organisation également derrière la famille de modèles Hermes et le site officiel [hermesagent.com](https://hermesagent.com). Nous Research est une société privée de recherche en IA ; les informations d\'entreprise à jour figurent sur son site officiel.
+- Oui. [OpenCVE recense des CVE publiées](https://app.opencve.io/cve/?product=hermes-agent&vendor=nousresearch) contre NousResearch/hermes-agent, dont CVE-2026-71963 (CVSS 8,8, exécution de code à distance via un fichier de configuration git malveillant) et CVE-2026-82021 (CVSS 8,3, une vulnérabilité 
+- À quoi peut servir Hermes Agent ?
+- Le README du projet cite des tâches planifiées comme des rapports quotidiens, des sauvegardes nocturnes et des audits hebdomadaires, formulés en langage naturel et envoyés sur une messagerie. Il peut aussi rechercher dans les conversations passées, déléguer à des sous-agents et être contacté par Tel
+- Hermes Agent est-il la même chose que le modèle Hermes 4.3 ?
+- Non. Hermes Agent est le logiciel d\'agent ; Hermes 4.3 est un modèle de langage distinct de Nous Research, publié sur [Hugging Face](https://huggingface.co/NousResearch/Hermes-4.3-36B) sous Apache 2.0. L\'agent fonctionne avec de nombreux modèles et n\'exige pas un modèle Hermes.
+- Hermes Agent collecte-t-il de la télémétrie ?
+- Selon la [FAQ du projet](https://hermesagent.com/docs/reference/faq), Hermes Agent ne collecte ni télémétrie, ni données d\'usage, ni statistiques ; conversations, mémoire et skills sont stockées dans `~/.hermes/`, et les appels de modèle vont au fournisseur configuré. PromptQuorum n\'a pas vérifié 
+- https://hermesagent.com/docs/reference/faq
+- Documentation Hermes Agent : FAQ
+- Coûts, usage hors ligne avec des modèles locaux et traitement des données.
+- https://hermesagent.com/docs/integrations/providers
+- Documentation Hermes Agent : fournisseurs de modèles
+- Configuration des fournisseurs et minimum de 64 000 tokens de contexte.
+- https://hermesagent.com/docs/user-guide/security
+- Documentation Hermes Agent : sécurité
+- Modes d\'approbation, comportement en conteneur et contrôle d\'accès.
+- https://portal.nousresearch.com
+- Abonnement facultatif pour modèles et outils, avec les tarifs en vigueur.
+- Hermes Agent es un agente de IA personal autónomo de código abierto de Nous Research, con licencia MIT (confirmada mediante el archivo LICENSE en [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)). Funciona con decenas de proveedores de modelos, entre ellos Nous Po
+- Accesible por app de escritorio, terminal, Telegram, Discord, Slack, WhatsApp, Signal y más
+- Cuánto cuesta Hermes Agent
+- Puntos de acceso: app de escritorio, terminal, Telegram, Discord, Slack, WhatsApp, Signal, correo y más
+- Sitio oficial: [hermesagent.com](https://hermesagent.com). No existe programa de afiliados para Hermes Agent en este sitio — cada enlace de abajo es un enlace simple y declarado.
+- Versión estable actual en la última actualización de esta reseña: v1.0.3, publicada el 12 de diciembre de 2026 ([notas de versión](https://github.com/NousResearch/hermes-agent/releases)); el repositorio se actualizó por última vez el 13 de diciembre de 2026. El proyecto publica a menudo, así que con
+- Instala Hermes Agent: descarga el instalador de Hermes Desktop para macOS o Windows en [hermesagent.com](https://hermesagent.com), o ejecuta el comando de instalación del README para Linux, macOS, WSL2 o Windows nativo. Lee también el README y el archivo LICENSE; los comandos y nombres de configurac
+- Instala Ollama (u otro servidor local como vLLM, llama.cpp o LM Studio) y descarga un modelo compatible con tool calling, para que el agente tenga un modelo local que invocar. Para actuar como agente con herramientas, Hermes Agent exige al menos 64.000 tokens de contexto ([documentación de proveedor
+- Solo si ejecutas tú mismo el modelo. Un modelo local vía Ollama tiene la misma dependencia de hardware que cualquier LLM local: una GPU capaz acelera considerablemente la inferencia, y la inferencia solo con CPU es posible pero más lenta. Con un proveedor alojado, el propio proceso del agente necesi
+- ¿Cuánto cuesta Hermes Agent?
+- **Hermes Agent es gratuito y tiene licencia MIT; lo que pagas es el uso de modelos y la máquina donde se ejecuta.** Con un modelo local no hay coste por token, pero pones el hardware y la electricidad.
+- Modelo local (Ollama, vLLM)
+- Sin coste por token; tu hardware y electricidad
+- La factura el proveedor que elijas
+- Free 0 $ (modelos gratis), Plus 20 $, Super 100 $, Ultra 200 $ al mes
+- Tu PC, o un VPS o backend serverless a precio del proveedor
+- Los precios son los de la [página de Nous Portal](https://portal.nousresearch.com) en esta actualización, en dólares estadounidenses; los planes de pago tienen límites de uso. Según el README, Hermes Agent puede ejecutarse en un VPS de 5 $. Para evitar sorpresas, fija un límite de gasto en la cuenta
+- **Hermes Agent es accesible desde una app de escritorio, una terminal y plataformas de mensajería como Telegram, Discord, Slack, WhatsApp, Signal y correo electrónico.** La documentación enumera más de 20 plataformas atendidas por un único proceso gateway; algunas se instalan como plugins.
+- App de escritorio y app web: ambas rediseñadas con la versión 1.0
+- Nous Research es la organización detrás de Hermes Agent, la familia de modelos Hermes y el sitio oficial de Hermes Agent, [hermesagent.com](https://hermesagent.com). Nous Research es una empresa privada de investigación en IA; la información actual de la empresa está en su sitio oficial.
+- Entre los registros posteriores están CVE-2026-144411 (CVSS 7,2: un usuario de chat autorizado podía ejecutar comandos de shell en el host a través del gateway de mensajería; versiones 0.20.1 hasta antes de 0.21.1) y CVE-2026-130164 (CVSS 7,8: código dentro de un backend Docker o SSH podía lograr ej
+- Los comandos peligrosos se comprueban antes de ejecutarse, por defecto en modo «smart», donde un modelo auxiliar evalúa el riesgo; desactivar las aprobaciones (o usar el modo YOLO) elimina las preguntas, y en los backends Docker, Modal, Daytona y Vercel Sandbox estas comprobaciones se omiten porque 
+- Se trata de un riesgo de vulnerabilidad documentado a nivel de arquitectura, no del informe de una brecha concreta y confirmada. No se ha encontrado, a la fecha de publicación, ningún informe independientemente verificado de un ataque exitoso mediante estos vectores contra un despliegue real — el pu
+- [Hermes Agent](https://hermesagent.com)
+- El software es gratuito. El uso de modelos lo factura el proveedor que elijas; con un modelo local en tu propio hardware no hay coste por token. El [Nous Portal](https://portal.nousresearch.com) opcional ofrece un plan Free de 0 $ (solo modelos gratuitos) y planes de pago de 20 $, 100 $ y 200 $ al m
+- Nous Research, la organización también responsable de la familia de modelos Hermes y del sitio oficial [hermesagent.com](https://hermesagent.com). Nous Research es una empresa privada de investigación en IA; la información actual de la empresa está en su sitio oficial.
+- Sí. [OpenCVE registra CVE publicadas](https://app.opencve.io/cve/?product=hermes-agent&vendor=nousresearch) contra NousResearch/hermes-agent, incluyendo CVE-2026-71963 (CVSS 8,8, ejecución remota de código mediante un archivo de configuración de git malicioso) y CVE-2026-82021 (CVSS 8,3, una vulnera
+- ¿Para qué puedo usar Hermes Agent?
+- El README del proyecto menciona tareas programadas como informes diarios, copias de seguridad nocturnas y auditorías semanales, escritas en lenguaje natural y enviadas a una plataforma de mensajería. También puede buscar en conversaciones anteriores, delegar trabajo en subagentes y recibir mensajes 
+- ¿Hermes Agent es lo mismo que el modelo Hermes 4.3?
+- No. Hermes Agent es el software del agente; Hermes 4.3 es un modelo de lenguaje distinto de Nous Research, publicado en [Hugging Face](https://huggingface.co/NousResearch/Hermes-4.3-36B) con licencia Apache 2.0. El agente funciona con muchos modelos y no requiere un modelo Hermes.
+- ¿Hermes Agent recopila telemetría?
+- Según las [preguntas frecuentes del proyecto](https://hermesagent.com/docs/reference/faq), Hermes Agent no recopila telemetría, datos de uso ni analíticas; las conversaciones, la memoria y las skills se guardan en `~/.hermes/`, y las llamadas al modelo van al proveedor que configures. PromptQuorum n
+- https://hermesagent.com/docs/reference/faq
+- Documentación de Hermes Agent: preguntas frecuentes
+- Coste, uso sin conexión con modelos locales y tratamiento de datos.
+- https://hermesagent.com/docs/integrations/providers
+- Documentación de Hermes Agent: proveedores de modelos
+- Configuración de proveedores y mínimo de 64.000 tokens de contexto.
+- https://hermesagent.com/docs/user-guide/security
+- Documentación de Hermes Agent: seguridad
+- Modos de aprobación, comportamiento en contenedores y control de acceso.
+- https://portal.nousresearch.com
+- Suscripción opcional para modelos y herramientas, con precios actuales.
+- Hermes Agent é um agente de IA pessoal autônomo de código aberto da Nous Research, sob licença MIT (confirmado pelo arquivo LICENSE em [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)). Ele funciona com dezenas de provedores de modelos, incluindo Nous Portal, Open
+- Acessível por app de desktop, terminal, Telegram, Discord, Slack, WhatsApp, Signal e outros
+- Quanto custa o Hermes Agent
+- Pontos de acesso: app de desktop, terminal, Telegram, Discord, Slack, WhatsApp, Signal, e-mail e outros
+- Site oficial: [hermesagent.com](https://hermesagent.com). Não existe programa de afiliados para o Hermes Agent neste site — cada link abaixo é um link simples e declarado.
+- Versão estável atual na última atualização desta análise: v1.0.3, lançada em 12 de dezembro de 2026 ([notas de versão](https://github.com/NousResearch/hermes-agent/releases)); o repositório foi atualizado pela última vez em 13 de dezembro de 2026. O projeto lança versões com frequência, então confir
+- Instale o Hermes Agent: baixe o instalador do Hermes Desktop para macOS ou Windows em [hermesagent.com](https://hermesagent.com), ou execute o comando de instalação do README para Linux, macOS, WSL2 ou Windows nativo. Leia também o README e o arquivo LICENSE; comandos e nomes de configuração mudam e
+- Instale o Ollama (ou outro servidor local, como vLLM, llama.cpp ou LM Studio) e baixe um modelo com suporte a chamada de ferramentas, para que o agente tenha um modelo local a chamar. Para atuar como agente com ferramentas, o Hermes Agent exige pelo menos 64.000 tokens de contexto ([documentação de 
+- Só se você mesmo rodar o modelo. Um modelo local via Ollama tem a mesma dependência de hardware de qualquer LLM local: uma GPU capaz acelera bastante a inferência, e a inferência só em CPU é possível, mas mais lenta. Com um provedor hospedado, o processo do agente em si exige muito menos poder compu
+- Quanto custa o Hermes Agent?
+- **O Hermes Agent é gratuito e tem licença MIT; o que você paga é o uso de modelos e a máquina onde ele roda.** Com um modelo local não há custo por token, mas o hardware e a energia são seus.
+- Modelo local (Ollama, vLLM)
+- Sem custo por token; seu hardware e energia
+- Cobrada pelo provedor escolhido
+- Free US$ 0 (modelos grátis), Plus US$ 20, Super US$ 100, Ultra US$ 200/mês
+- Seu PC, ou VPS ou backend serverless ao preço do provedor
+- Os preços são os da [página do Nous Portal](https://portal.nousresearch.com) nesta atualização, em dólares americanos; os planos pagos têm limites de uso. Segundo o README, o Hermes Agent roda em um VPS de US$ 5. Para evitar surpresas, defina um limite de gastos na conta do provedor de modelos.
+- **O Hermes Agent é acessível por um app de desktop, por terminal e por plataformas de mensagens como Telegram, Discord, Slack, WhatsApp, Signal e e-mail.** A documentação lista mais de 20 plataformas atendidas por um único processo de gateway; algumas são instaladas como plugins.
+- App de desktop e app web: ambos redesenhados na versão 1.0
+- A Nous Research é a organização por trás do Hermes Agent, da família de modelos Hermes e do site oficial do Hermes Agent, [hermesagent.com](https://hermesagent.com). A Nous Research é uma empresa privada de pesquisa em IA; as informações atuais da empresa estão no site oficial.
+- Registros posteriores incluem CVE-2026-144411 (CVSS 7,2: um usuário de chat autorizado podia executar comandos de shell no host pelo gateway de mensagens; versões 0.20.1 até antes da 0.21.1) e CVE-2026-130164 (CVSS 7,8: código dentro de um backend Docker ou SSH podia obter execução de código na máqu
+- Comandos perigosos são verificados antes da execução, por padrão no modo "smart", em que um modelo auxiliar avalia o risco; desligar as aprovações (ou usar o modo YOLO) remove as perguntas, e nos backends Docker, Modal, Daytona e Vercel Sandbox essas verificações são puladas porque o contêiner é tra
+- Isso é risco de vulnerabilidade documentado no nível de arquitetura, não o relato de uma invasão concreta e confirmada. Nenhum relato independentemente verificado de um ataque bem-sucedido através desses vetores contra um deployment real foi encontrado até o momento — o ponto é que são fraquezas rea
+- [Hermes Agent](https://hermesagent.com)
+- O software é gratuito. O uso de modelos é cobrado pelo provedor escolhido; com um modelo local no seu próprio hardware não há custo por token. O [Nous Portal](https://portal.nousresearch.com), opcional, tem um plano Free de US$ 0 (somente modelos grátis) e planos pagos de US$ 20, US$ 100 e US$ 200 p
+- A Nous Research, organização também responsável pela família de modelos Hermes e pelo site oficial [hermesagent.com](https://hermesagent.com). A Nous Research é uma empresa privada de pesquisa em IA; as informações atuais da empresa estão no site oficial.
+- Sim. [O OpenCVE lista CVEs publicados](https://app.opencve.io/cve/?product=hermes-agent&vendor=nousresearch) contra o NousResearch/hermes-agent, incluindo o CVE-2026-71963 (CVSS 8,8, execução remota de código via um arquivo de configuração git malicioso) e o CVE-2026-82021 (CVSS 8,3, uma vulnerabili
+- Para que posso usar o Hermes Agent?
+- O README do projeto cita tarefas agendadas como relatórios diários, backups noturnos e auditorias semanais, escritas em linguagem natural e entregues em uma plataforma de mensagens. Ele também pode pesquisar conversas anteriores, delegar trabalho a subagentes e receber mensagens pelo Telegram enquan
+- O Hermes Agent é o mesmo que o modelo Hermes 4.3?
+- Não. O Hermes Agent é o software do agente; o Hermes 4.3 é um modelo de linguagem separado da Nous Research, publicado no [Hugging Face](https://huggingface.co/NousResearch/Hermes-4.3-36B) sob Apache 2.0. O agente funciona com muitos modelos e não exige um modelo Hermes.
+- O Hermes Agent coleta telemetria?
+- Segundo o [FAQ do projeto](https://hermesagent.com/docs/reference/faq), o Hermes Agent não coleta telemetria, dados de uso nem análises; conversas, memória e skills ficam em `~/.hermes/`, e as chamadas de modelo vão para o provedor que você configurar. A PromptQuorum não verificou isso de forma inde
+- https://hermesagent.com/docs/reference/faq
+- Documentação do Hermes Agent: FAQ
+- Custos, uso offline com modelos locais e tratamento de dados.
+- https://hermesagent.com/docs/integrations/providers
+- Documentação do Hermes Agent: provedores de modelos
+- Configuração de provedores e o mínimo de 64.000 tokens de contexto.
+- https://hermesagent.com/docs/user-guide/security
+- Documentação do Hermes Agent: segurança
+- Modos de aprovação, comportamento em contêineres e controle de acesso.
+- https://portal.nousresearch.com
+- Assinatura opcional para modelos e ferramentas, com preços atuais.
+- Hermes Agentは、Nous Researchが開発したオープンソースの自律型パーソナルAIエージェントで、MITライセンスで公開されている（[github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)のLICENSEファイルで確認済み）。Nous Portal、OpenRouter、Anthropic、OpenAI、Google Geminiなど数十のモデルプロバイダーのほか、Ollamaなどのカスタムエンドポイント経由のローカルモデルでも動作する。ターミナルのほか、Teleg
+- デスクトップアプリ、ターミナル、Telegram、Discord、Slack、WhatsApp、Signalなどからアクセス可能
+- アクセス手段：デスクトップアプリ、ターミナル、Telegram、Discord、Slack、WhatsApp、Signal、メールなど
+- 公式サイト：[hermesagent.com](https://hermesagent.com)。本サイトにHermes Agentのアフィリエイトプログラムは存在せず、以下のリンクはすべて開示済みの通常リンクである。
+- 本レビュー最終更新時点の最新安定版はv1.0.3（2026年12月12日公開、[リリースノート](https://github.com/NousResearch/hermes-agent/releases)）で、リポジトリの最終更新は2026年12月13日である。更新が頻繁なため、インストール前にリリースページで最新版を確認すること。
+- Hermes Agentをインストールする。macOSまたはWindowsは[hermesagent.com](https://hermesagent.com)からHermes Desktopのインストーラーをダウンロードするか、Linux、macOS、WSL2、ネイティブWindowsはREADMEのインストールコマンドを実行する。READMEとLICENSEファイルも読むこと。コマンドや設定名はリリースごとに変わる。
+- Ollama（またはvLLM、llama.cpp、LM Studioなどの別のローカルサーバー）をインストールし、ツール呼び出しに対応したモデルをプルして、エージェントが呼び出せるローカルモデルを用意する。ツールを使うエージェントとして動かすには、Hermes Agentは最低64,000トークンのコンテキストを必要とする（[プロバイダードキュメント](https://hermesagent.com/docs/integrations/providers)）。ローカルサーバー側のコンテキスト長を引き上げる（Ollamaなら例としてOLLAMA_CONTEXT_LENGTH=64000）。
+- モデルを自分で動かす場合のみ必要です。Ollama経由のローカルモデルには、他のローカルLLMと同じハードウェア依存性があります。高性能なGPUは推論を大幅に高速化し、CPUのみでの推論も可能ですが速度は落ちます。ホスト型プロバイダーを使う場合、エージェントプロセス自体に必要な計算能力ははるかに小さくなります。モデル固有のVRAM目安は選ぶモデルによって異なるため、そのモデルのドキュメントを確認してください。最低64,000トークンのコンテキストウィンドウを見込んでください。同じモデルでの短いチャットより多くのメモリが必要です。
+- Hermes Agentの利用にはいくらかかるのか？
+- **Hermes Agent本体はMITライセンスで無料。費用がかかるのはモデルの利用と、動かすマシンである。** ローカルモデルならトークン課金はないが、ハードウェアと電気は自前になる。
+- Free 0ドル（無料モデル）、Plus 20ドル、Super 100ドル、Ultra 200ドル（月額）
+- 自分のPC、またはVPS・サーバーレス（提供元の料金）
+- 料金は本更新時点の[Nous Portalのページ](https://portal.nousresearch.com)の米ドル表示で、有料プランには利用上限がある。READMEによれば5ドルのVPSでも動作する。想定外のAPI請求を避けるには、モデルプロバイダーのアカウントで支出上限を設定する。
+- **Hermes Agentはデスクトップアプリ、ターミナルのほか、Telegram、Discord、Slack、WhatsApp、Signal、メールなどのメッセージングから利用できる。** ドキュメントは1つのゲートウェイプロセスで扱う20以上のプラットフォームを挙げており、一部はプラグインとして導入する。
+- デスクトップアプリとウェブアプリ：どちらもバージョン1.0で刷新された
+- Nous Researchは、Hermes Agent、Hermesモデルファミリー、そしてHermes Agentの公式サイト[hermesagent.com](https://hermesagent.com)を手がける組織である。Nous Researchは民間のAI研究企業です。最新の企業情報は公式サイトをご確認ください。
+- その後の登録には、CVE-2026-144411（CVSS 7.2：許可されたチャット利用者がメッセージングゲートウェイ経由でホスト上のシェルコマンドを実行できた。0.20.1以上0.21.1未満）とCVE-2026-130164（CVSS 7.8：DockerまたはSSHバックエンド内のコードがBot Desktop経由でエージェント側マシンでコードを実行できた。0.21.6以上0.23.2未満）がある。
+- 危険なコマンドは実行前に確認され、既定の「smart」モードでは補助モデルがリスクを判断する。承認を無効にする（またはYOLOモードを使う）と確認は出なくなり、Docker、Modal、Daytona、Vercel Sandboxの各バックエンドではコンテナが境界とみなされるためこの確認は省略される（[セキュリティドキュメント](https://hermesagent.com/docs/user-guide/security)）。プロジェクトの[セキュリティポリシー](https://github.com/NousResearch/hermes-agent/blob/main/SECURITY
+- これは設計レベルで開示されている脆弱性リスクの説明であり、実際に発生・確認された侵害の報告ではありません。執筆時点で、これらの経路を通じた実際のデプロイへの攻撃が成功したという独立検証済みの報告は見つかっていません。要点は、これらが、当時のデフォルト設定について独立した研究者が報告した現実的かつ修正可能な弱点と、その後公開されたCVEであり、仮説上のものではないということです。機密性の高いタスク・ファイル・認証情報をエージェントに任せる前に、最新版へパッチを当て、上記の設定を確認してください。
+- [Hermes Agent](https://hermesagent.com)
+- ソフトウェアは無料です。モデルの利用は選んだプロバイダーが課金し、自前のハードウェアのローカルモデルならトークン課金はありません。任意の[Nous Portal](https://portal.nousresearch.com)には0ドルのFreeプラン（無料モデルのみ）と、月額20ドル、100ドル、200ドルの有料プランがあります。自分のマシンで動かさない場合は、サーバーやVPSの費用が別途かかります。
+- Nous Researchであり、同社はHermesモデルファミリーや公式サイト[hermesagent.com](https://hermesagent.com)も手がけている。Nous Researchは民間のAI研究企業です。最新の企業情報は公式サイトをご確認ください。
+- はい。[OpenCVEはNousResearch/hermes-agentに対して公開CVE](https://app.opencve.io/cve/?product=hermes-agent&vendor=nousresearch)を掲載しており、その中には悪意あるgit設定ファイルによるリモートコード実行のCVE-2026-71963（CVSS 8.8）と、同梱MCPカタログのサプライチェーン脆弱性であるCVE-2026-82021（CVSS 8.3）が含まれる。独立した研究者による別の監査（2026年4月11日公開、対象はバージョン0.8.0、[Cloud Security Allian
+- プロジェクトのREADMEは、日次レポート、夜間バックアップ、週次監査などの定期ジョブを自然言語で指定し、メッセージングに届ける使い方を挙げています。過去の会話の検索、サブエージェントへの委任、リモートサーバーで作業中にTelegramから指示することも可能です。PromptQuorumはこれらを検証していません。
+- Hermes AgentはHermes 4.3モデルと同じものですか？
+- いいえ。Hermes Agentはエージェントのソフトウェアで、Hermes 4.3はNous Researchの別の言語モデルであり、[Hugging Face](https://huggingface.co/NousResearch/Hermes-4.3-36B)でApache 2.0として公開されています。エージェントは多くのモデルで動作し、Hermesモデルは必須ではありません。
+- Hermes Agentはテレメトリを収集しますか？
+- [プロジェクトのFAQ](https://hermesagent.com/docs/reference/faq)によると、Hermes Agentはテレメトリ、利用データ、解析情報を収集しません。会話、記憶、スキルは`~/.hermes/`に保存され、モデル呼び出しは設定したプロバイダーに送られます。PromptQuorumは独自には検証していません。
+- https://hermesagent.com/docs/reference/faq
+- 料金、ローカルモデルでのオフライン利用、データの扱い。
+- https://hermesagent.com/docs/integrations/providers
+- Hermes Agentドキュメント：モデルプロバイダー
+- プロバイダー設定と最低64,000トークンのコンテキスト。
+- https://hermesagent.com/docs/user-guide/security
+- Hermes Agentドキュメント：セキュリティ
+- https://portal.nousresearch.com
+- Hermes Agent是Nous Research开发的开源自主个人AI代理，采用MIT许可证（已通过[github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)的LICENSE文件确认）。它支持数十家模型提供商，包括Nous Portal、OpenRouter、Anthropic、OpenAI和Google Gemini，也可通过自定义端点（例如Ollama）使用本地模型。它可在终端中运行，也可通过Telegram、Discord、Slack、WhatsApp和Signal等消息平台
+- 可通过桌面应用、终端、Telegram、Discord、Slack、WhatsApp、Signal等访问
+- 访问方式：桌面应用、终端、Telegram、Discord、Slack、WhatsApp、Signal、电子邮件等
+- 官方网站：[hermesagent.com](https://hermesagent.com)。本站没有Hermes Agent的联盟计划——下方每个链接都是普通的、已披露的链接。
+- 本评测最后更新时的最新稳定版为v1.0.3，发布于2026年12月12日（[发布说明](https://github.com/NousResearch/hermes-agent/releases)）；代码仓库最后更新于2026年12月13日。该项目发版频繁，安装前请在发布页面核对最新版本。
+- 安装Hermes Agent：macOS或Windows可从[hermesagent.com](https://hermesagent.com)下载Hermes Desktop安装程序，Linux、macOS、WSL2或原生Windows可运行README中的一行安装命令。同时阅读README和LICENSE文件；命令和配置名称会随版本变化。
+- 安装Ollama（或vLLM、llama.cpp、LM Studio等其他本地服务器），并拉取一个支持工具调用的模型，让代理有一个可调用的本地模型。作为带工具的代理使用时，Hermes Agent要求至少64,000个token的上下文（[模型提供商文档](https://hermesagent.com/docs/integrations/providers)），请调高本地服务器的上下文长度（例如Ollama可设置OLLAMA_CONTEXT_LENGTH=64000）。
+- 只有在你自己运行模型时才需要。通过Ollama运行本地模型与任何本地LLM有相同的硬件依赖：性能强劲的GPU能大幅加速推理，纯CPU推理也可行，但速度较慢。使用托管服务商时，代理进程本身所需的算力要少得多。具体模型的VRAM需求取决于你选择的模型，请查阅该模型自己的文档。请预留至少64,000个token的上下文窗口，它比用同一模型进行简短对话需要更多内存。
+- **Hermes Agent本身免费并采用MIT许可证，需要付费的是模型用量和运行它的机器。** 使用本地模型没有按token计费，但硬件和电费由你承担。
+- Free $0（免费模型）、Plus $20、Super $100、Ultra $200（每月）
+- 自己的电脑，或按服务商价格租用VPS或无服务器后端
+- 套餐价格为本次更新时[Nous Portal页面](https://portal.nousresearch.com)上的美元价格，付费套餐有用量限制。README称Hermes Agent可在5美元的VPS上运行。为避免意外的API账单，请在模型提供商账户中设置支出上限。
+- **Hermes Agent可以通过桌面应用、终端以及Telegram、Discord、Slack、WhatsApp、Signal、电子邮件等消息平台访问。** 官方文档列出了由单一网关进程服务的20多个平台，其中部分以插件形式安装。
+- Nous Research是Hermes Agent、Hermes模型家族以及Hermes Agent官方网站[hermesagent.com](https://hermesagent.com)背后的组织。Nous Research是一家私营AI研究公司；最新公司信息请查阅其官方网站。
+- 后续记录包括CVE-2026-144411（CVSS 7.2：获准的聊天用户可通过消息网关在主机上执行shell命令；影响0.20.1至0.21.1之前的版本）和CVE-2026-130164（CVSS 7.8：Docker或SSH后端中的代码可经由Bot Desktop在代理所在机器上执行代码；影响0.21.6至0.23.2之前的版本）。
+- 危险命令在执行前会接受检查，默认的“smart”模式由辅助模型评估风险；关闭审批（或使用YOLO模式）后不再提示，而在Docker、Modal、Daytona和Vercel Sandbox后端中，这些检查会被跳过，因为容器被视为边界（[安全文档](https://hermesagent.com/docs/user-guide/security)）。项目的[安全策略](https://github.com/NousResearch/hermes-agent/blob/main/SECURITY.md)指出，面对恶意行为的模型，只有操作系统级隔离才算安全边界。
+- 这是架构层面已公开披露的漏洞风险，而非某次具体、已确认入侵事件的报告。截至撰稿时，尚未发现任何经独立验证的报告显示有人通过这些途径成功攻击了真实部署环境——关键在于，这些是独立研究人员报告的当时默认配置中真实存在、可修复的弱点，另有此后公开的CVE，而非假设性的问题。在把敏感任务、文件或凭据交给代理之前，请更新到当前版本，并核查上述配置。
+- [Hermes Agent](https://hermesagent.com)
+- 软件免费。模型用量由所选提供商计费；在自己的硬件上运行本地模型则没有按token费用。可选的[Nous Portal](https://portal.nousresearch.com)提供$0的Free套餐（仅免费模型）以及每月$20、$100和$200的付费套餐。如果不在自己的机器上运行，服务器或VPS费用另计。
+- Nous Research，该组织还打造了Hermes模型家族以及官方网站[hermesagent.com](https://hermesagent.com)。Nous Research是一家私营AI研究公司；最新公司信息请查阅其官方网站。
+- 有。[OpenCVE列出了针对NousResearch/hermes-agent的已公开CVE](https://app.opencve.io/cve/?product=hermes-agent&vendor=nousresearch)，其中包括CVE-2026-71963（CVSS 8.8，通过恶意git配置文件实现远程代码执行）和CVE-2026-82021（CVSS 8.3，内置MCP目录中的供应链漏洞）。另一位独立研究人员的审计（2026年4月11日发布，针对0.8.0版本，[Cloud Security Alliance概述](https://labs.cloudsecurityal
+- 项目README列举了定时任务，例如每日报告、夜间备份和每周审计，用自然语言描述并推送到消息平台。它还可以搜索过往对话、把工作委派给子代理，并在远程服务器上工作时接收Telegram消息。PromptQuorum尚未测试这些流程。
+- Hermes Agent和Hermes 4.3模型是同一个东西吗？
+- 不是。Hermes Agent是代理软件；Hermes 4.3是Nous Research的另一款语言模型，以Apache 2.0许可发布在[Hugging Face](https://huggingface.co/NousResearch/Hermes-4.3-36B)上。该代理支持多种模型，并不要求使用Hermes模型。
+- 根据[项目FAQ](https://hermesagent.com/docs/reference/faq)，Hermes Agent不收集遥测、使用数据或分析信息；对话、记忆和技能保存在`~/.hermes/`中，模型调用发送给你配置的提供商。PromptQuorum未做独立核实。
+- https://hermesagent.com/docs/reference/faq
+- https://hermesagent.com/docs/integrations/providers
+- 提供商配置与至少64,000 token的上下文要求。
+- https://hermesagent.com/docs/user-guide/security
+- https://portal.nousresearch.com
+- Hermes Agent وكيل ذكاء اصطناعي شخصي مستقل مفتوح المصدر من Nous Research بموجب ترخيص MIT (تم التأكد منه عبر ملف LICENSE في [github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)). يعمل مع عشرات مزوّدي النماذج، ومنهم Nous Portal وOpenRouter وAnthropic وOpenAI وGoogle Gemi
+- يمكن الوصول إليه عبر تطبيق سطح المكتب أو الطرفية أو Telegram أو Discord أو Slack أو WhatsApp أو Signal وغيرها
+- نقاط الوصول: تطبيق سطح المكتب، الطرفية، Telegram، Discord، Slack، WhatsApp، Signal، البريد الإلكتروني وغيرها
+- الموقع الرسمي: [hermesagent.com](https://hermesagent.com). لا يوجد برنامج تسويق بالعمولة لـ Hermes Agent على هذا الموقع — كل رابط أدناه هو رابط بسيط ومُصرَّح عنه.
+- أحدث إصدار مستقر عند آخر تحديث لهذه المراجعة: v1.0.3 بتاريخ 12 ديسمبر 2026 ([ملاحظات الإصدار](https://github.com/NousResearch/hermes-agent/releases))، وآخر تحديث للمستودع في 13 ديسمبر 2026. يصدر المشروع تحديثات كثيرة، فتحقّق من صفحة الإصدارات قبل التثبيت.
+- ثبّت Hermes Agent: نزّل مثبّت Hermes Desktop لنظام macOS أو Windows من [hermesagent.com](https://hermesagent.com)، أو شغّل أمر التثبيت الوارد في ملف README لأنظمة Linux وmacOS وWSL2 وWindows الأصلي. واقرأ ملفَي README وLICENSE أيضًا، فالأوامر وأسماء الإعدادات تتغير بين الإصدارات.
+- ثبّت Ollama (أو خادمًا محليًا آخر مثل vLLM أو llama.cpp أو LM Studio) واسحب نموذجًا يدعم استدعاء الأدوات (tool calling) ليتوفر لدى الوكيل نموذج محلي يستدعيه. للعمل كوكيل يستخدم الأدوات، يشترط Hermes Agent سياقًا لا يقل عن 64,000 token ([وثائق المزوّدين](https://hermesagent.com/docs/integrations/prov
+- فقط إذا شغّلت النموذج بنفسك. للنموذج المحلي عبر Ollama نفس الاعتماد على العتاد الذي يخص أي نموذج لغوي محلي: تسرّع وحدة معالجة رسومات قوية الاستدلال بشكل كبير، ويظل الاستدلال بالمعالج المركزي وحده ممكنًا لكنه أبطأ. مع مزوّد مستضاف تحتاج عملية الوكيل نفسها إلى حوسبة أقل بكثير. تعتمد متطلبات ذاكرة الفي
+- كم تبلغ تكلفة Hermes Agent؟
+- **برنامج Hermes Agent مجاني بترخيص MIT، وما تدفعه هو استخدام النماذج والجهاز الذي يعمل عليه.** مع نموذج محلي لا توجد رسوم لكل token، لكنك توفّر العتاد والكهرباء.
+- نموذج محلي (Ollama، vLLM)
+- لا رسوم لكل token؛ عتادك وكهرباؤك
+- يحاسبك المزوّد الذي تختاره
+- Free $0 (نماذج مجانية)، Plus $20، Super $100، Ultra $200 شهريًا
+- حاسوبك، أو VPS أو بيئة serverless بأسعار المزوّد
+- أسعار الخطط كما ترد في [صفحة Nous Portal](https://portal.nousresearch.com) عند هذا التحديث بالدولار الأمريكي، وللخطط المدفوعة حدود استخدام. يذكر ملف README أن Hermes Agent يعمل على VPS بسعر 5 دولارات. ولتجنّب فواتير مفاجئة، ضع حدًّا للإنفاق في حساب مزوّد النماذج.
+- **يمكن الوصول إلى Hermes Agent من تطبيق سطح المكتب ومن الطرفية ومن منصات مراسلة مثل Telegram وDiscord وSlack وWhatsApp وSignal والبريد الإلكتروني.** تذكر الوثائق أكثر من 20 منصة تخدمها عملية بوابة واحدة، ويُثبَّت بعضها بوصفه إضافات.
+- تطبيق سطح المكتب وتطبيق الويب: أُعيد تصميمهما مع الإصدار 1.0
+- Nous Research هي المنظمة القائمة على Hermes Agent وعائلة نماذج Hermes والموقع الرسمي لـ Hermes Agent على [hermesagent.com](https://hermesagent.com). Nous Research شركة خاصة لأبحاث الذكاء الاصطناعي؛ تتوفر معلومات الشركة الحالية على موقعها الرسمي.
+- ومن السجلات اللاحقة CVE-2026-144411 (CVSS 7.2: كان بوسع مستخدم دردشة مصرّح له تنفيذ أوامر shell على الجهاز المضيف عبر بوابة المراسلة؛ الإصدارات من 0.20.1 إلى ما قبل 0.21.1) وCVE-2026-130164 (CVSS 7.8: كان بوسع شيفرة داخل بيئة Docker أو SSH تنفيذ شيفرة على جهاز الوكيل عبر Bot Desktop؛ الإصدارات من 0.
+- تُفحص الأوامر الخطرة قبل تنفيذها، وفي الوضع الافتراضي "smart" يقيّم نموذج مساعد مستوى الخطر؛ وإيقاف الموافقات (أو استخدام وضع YOLO) يلغي طلبات التأكيد، وفي بيئات Docker وModal وDaytona وVercel Sandbox يُتخطّى هذا الفحص لأن الحاوية تُعدّ الحدّ الأمني ([وثائق الأمان](https://hermesagent.com/docs/user-
+- هذه مخاطرة ثغرات موثَّقة على مستوى البنية، لا تقرير عن اختراق فعلي ومؤكد. لم يُعثر حتى وقت كتابة هذا المقال على أي تقرير مُتحقَّق منه بشكل مستقل عن هجوم ناجح عبر هذه المسارات ضد نشر فعلي — الفكرة أن هذه نقاط ضعف حقيقية وقابلة للإصلاح في الإعدادات الافتراضية، أبلغ عنها باحث مستقل في الإعداد الافتراضي
+- [Hermes Agent](https://hermesagent.com)
+- البرنامج مجاني. يحاسبك المزوّد الذي تختاره على استخدام النماذج، ومع نموذج محلي على عتادك لا توجد رسوم لكل token. ويعرض [Nous Portal](https://portal.nousresearch.com) الاختياري خطة Free بسعر $0 (نماذج مجانية فقط) وخططًا مدفوعة بسعر $20 و$100 و$200 شهريًا. وتُضاف تكلفة الخادم أو VPS إن لم تشغّله على ج
+- Nous Research، المنظمة نفسها القائمة على عائلة نماذج Hermes والموقع الرسمي [hermesagent.com](https://hermesagent.com). Nous Research شركة خاصة لأبحاث الذكاء الاصطناعي؛ تتوفر معلومات الشركة الحالية على موقعها الرسمي.
+- نعم. [يسرد OpenCVE ثغرات CVE منشورة](https://app.opencve.io/cve/?product=hermes-agent&vendor=nousresearch) ضد NousResearch/hermes-agent، من بينها CVE-2026-71963 (بدرجة CVSS 8.8، تنفيذ تعليمات برمجية عن بُعد عبر ملف إعداد git ضار) وCVE-2026-82021 (بدرجة CVSS 8.3، ثغرة في سلسلة التوريد داخل كتالوج MCP
+- فيمَ يمكنني استخدام Hermes Agent؟
+- يذكر ملف README للمشروع مهامّ مجدولة مثل التقارير اليومية والنسخ الاحتياطي الليلي والتدقيق الأسبوعي، تُكتب بلغة طبيعية وتُرسل إلى منصة مراسلة. ويمكنه أيضًا البحث في المحادثات السابقة وتفويض العمل إلى وكلاء فرعيين وتلقّي رسائلك عبر Telegram بينما يعمل على خادم بعيد. لم تختبر PromptQuorum هذه الاستخدا
+- هل Hermes Agent هو نفسه نموذج Hermes 4.3؟
+- لا. Hermes Agent هو برنامج الوكيل، أما Hermes 4.3 فنموذج لغوي منفصل من Nous Research منشور على [Hugging Face](https://huggingface.co/NousResearch/Hermes-4.3-36B) بترخيص Apache 2.0. يعمل الوكيل مع نماذج كثيرة ولا يشترط نموذج Hermes.
+- هل يجمع Hermes Agent بيانات تتبّع عن بُعد؟
+- وفقًا [للأسئلة الشائعة للمشروع](https://hermesagent.com/docs/reference/faq) لا يجمع Hermes Agent بيانات تتبّع أو استخدام أو تحليلات؛ وتُحفظ المحادثات والذاكرة والمهارات في `~/.hermes/`، وتذهب طلبات النموذج إلى المزوّد الذي تضبطه. لم تتحقق PromptQuorum من ذلك بشكل مستقل.
+- https://hermesagent.com/docs/reference/faq
+- وثائق Hermes Agent: الأسئلة الشائعة
+- التكلفة والاستخدام دون اتصال مع النماذج المحلية والتعامل مع البيانات.
+- https://hermesagent.com/docs/integrations/providers
+- وثائق Hermes Agent: مزوّدو النماذج
+- إعداد المزوّدين والحدّ الأدنى للسياق البالغ 64,000 token.
+- https://hermesagent.com/docs/user-guide/security
+- وثائق Hermes Agent: الأمان
+- أوضاع الموافقة وسلوك الحاويات والتحكم في الوصول.
+- https://portal.nousresearch.com
+- اشتراك اختياري للنماذج والأدوات مع الأسعار الحالية.
+- Hermes Agent는 Nous Research가 개발한 오픈소스 자율형 개인 AI 에이전트로, MIT 라이선스로 배포된다([github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)의 LICENSE 파일로 확인). Nous Portal, OpenRouter, Anthropic, OpenAI, Google Gemini 등 수십 개 모델 제공업체와 함께 쓰거나, Ollama 같은 사용자 지정 엔드포인트를 통해 로컬 모델과 함께 쓸 수 있다. 
+- 데스크톱 앱, 터미널, Telegram, Discord, Slack, WhatsApp, Signal 등으로 접근 가능
+- 접근 지점: 데스크톱 앱, 터미널, Telegram, Discord, Slack, WhatsApp, Signal, 이메일 등
+- 공식 사이트: [hermesagent.com](https://hermesagent.com). 이 사이트에는 Hermes Agent 제휴 프로그램이 없다 — 아래 모든 링크는 단순히 공개된 링크다.
+- 이 리뷰를 마지막으로 업데이트한 시점의 최신 안정 버전은 v1.0.3(2026년 12월 12일 출시, [릴리스 노트](https://github.com/NousResearch/hermes-agent/releases))이며, 리포지토리의 마지막 업데이트는 2026년 12월 13일입니다. 출시가 잦으므로 설치 전에 릴리스 페이지에서 최신 버전을 확인하십시오.
+- Hermes Agent를 설치합니다. macOS나 Windows는 [hermesagent.com](https://hermesagent.com)에서 Hermes Desktop 설치 프로그램을 내려받고, Linux, macOS, WSL2, 네이티브 Windows는 README의 설치 명령을 실행합니다. README와 LICENSE 파일도 읽으십시오. 명령어와 설정 이름은 릴리스마다 바뀝니다.
+- Ollama(또는 vLLM, llama.cpp, LM Studio 같은 다른 로컬 서버)를 설치하고, 에이전트가 호출할 로컬 모델로 도구 호출(tool calling)을 지원하는 모델을 받는다. 도구를 쓰는 에이전트로 동작하려면 Hermes Agent는 최소 64,000 토큰의 컨텍스트가 필요합니다([모델 제공업체 문서](https://hermesagent.com/docs/integrations/providers)). 로컬 서버의 컨텍스트 길이를 늘리십시오(Ollama의 경우 예: OLLAMA_CONTEXT_LENGTH=64000)
+- 모델을 직접 실행하는 경우에만 필요하다. Ollama를 통한 로컬 모델은 다른 모든 로컬 LLM과 동일한 하드웨어 의존성을 가진다: 성능 좋은 GPU는 추론 속도를 크게 높이며, CPU만으로도 추론은 가능하지만 더 느리다. 호스팅 제공업체를 쓰면 에이전트 프로세스 자체에는 훨씬 적은 컴퓨팅 자원만 필요하다. 모델별 VRAM 요구 사항은 선택한 모델에 따라 다르므로 해당 모델의 문서를 확인할 것. 최소 64,000 토큰의 컨텍스트 창을 고려하십시오. 같은 모델로 짧게 대화할 때보다 메모리가 더 필요합니다.
+- **Hermes Agent 자체는 MIT 라이선스로 무료이며, 비용이 드는 것은 모델 사용량과 실행하는 기기입니다.** 로컬 모델은 토큰당 요금이 없지만 하드웨어와 전기는 직접 부담합니다.
+- Free $0(무료 모델), Plus $20, Super $100, Ultra $200 (월)
+- 본인 PC, 또는 업체 요금의 VPS나 서버리스 백엔드
+- 요금은 이번 업데이트 시점의 [Nous Portal 페이지](https://portal.nousresearch.com)에 표시된 미국 달러 가격이며, 유료 요금제에는 사용 한도가 있습니다. README에 따르면 Hermes Agent는 5달러 VPS에서도 실행됩니다. 예상치 못한 API 청구를 막으려면 모델 제공업체 계정에 지출 한도를 설정하십시오.
+- **Hermes Agent는 데스크톱 앱, 터미널, 그리고 Telegram, Discord, Slack, WhatsApp, Signal, 이메일 같은 메시징 플랫폼에서 사용할 수 있습니다.** 공식 문서는 하나의 게이트웨이 프로세스가 처리하는 20개 이상의 플랫폼을 나열하며, 일부는 플러그인으로 설치합니다.
+- 데스크톱 앱과 웹 앱: 둘 다 버전 1.0에서 새로 설계되었습니다
+- Nous Research는 Hermes Agent, Hermes 모델 패밀리, 그리고 Hermes Agent 공식 사이트 [hermesagent.com](https://hermesagent.com)를 만든 조직이다. Nous Research는 민간 AI 연구 기업입니다. 최신 회사 정보는 공식 웹사이트에서 확인하십시오.
+- 이후 등록된 항목에는 CVE-2026-144411(CVSS 7.2: 허용된 채팅 사용자가 메시징 게이트웨이를 통해 호스트에서 셸 명령을 실행할 수 있었음, 0.20.1 이상 0.21.1 미만)과 CVE-2026-130164(CVSS 7.8: Docker 또는 SSH 백엔드 안의 코드가 Bot Desktop을 통해 에이전트 기기에서 코드를 실행할 수 있었음, 0.21.6 이상 0.23.2 미만)가 있습니다.
+- 위험한 명령은 실행 전에 검사하며, 기본값인 "smart" 모드에서는 보조 모델이 위험도를 판단합니다. 승인을 끄거나 YOLO 모드를 쓰면 확인 요청이 사라지고, Docker, Modal, Daytona, Vercel Sandbox 백엔드에서는 컨테이너를 경계로 간주해 이 검사를 건너뜁니다([보안 문서](https://hermesagent.com/docs/user-guide/security)). 프로젝트의 [보안 정책](https://github.com/NousResearch/hermes-agent/blob/main/SECURITY
+- 이는 아키텍처 수준에서 공개된 취약점 위험에 대한 설명이지, 실제로 발생하고 확인된 침해 사고 보고가 아닙니다. 작성 시점 기준으로 이러한 경로를 통해 실제 배포 환경에 대한 공격이 성공했다는 독립적으로 검증된 보고는 발견되지 않았습니다 — 핵심은 이것이 가설이 아니라, 독립 연구자가 당시 기본 설정에서 보고한 실제 수정 가능한 약점과 이후 공개된 CVE이라는 점입니다. 민감한 작업, 파일, 자격 증명을 에이전트에 맡기기 전에 최신 버전으로 패치하고 위의 설정을 점검하십시오.
+- [Hermes Agent](https://hermesagent.com)
+- 소프트웨어는 무료입니다. 모델 사용량은 선택한 제공업체가 과금하며, 본인 하드웨어의 로컬 모델은 토큰당 요금이 없습니다. 선택 사항인 [Nous Portal](https://portal.nousresearch.com)에는 $0의 Free 요금제(무료 모델 전용)와 월 $20, $100, $200의 유료 요금제가 있습니다. 본인 기기에서 실행하지 않으면 서버나 VPS 비용이 따로 듭니다.
+- Nous Research로, Hermes 모델 패밀리와 공식 사이트 [hermesagent.com](https://hermesagent.com)도 함께 만드는 조직이다. Nous Research는 민간 AI 연구 기업입니다. 최신 회사 정보는 공식 웹사이트에서 확인하십시오.
+- 있습니다. [OpenCVE는 NousResearch/hermes-agent에 대해 공개 CVE를 나열](https://app.opencve.io/cve/?product=hermes-agent&vendor=nousresearch)하고 있으며, 여기에는 악성 git 설정 파일을 통한 원격 코드 실행 취약점인 CVE-2026-71963(CVSS 8.8)과 번들 MCP 카탈로그의 공급망 취약점인 CVE-2026-82021(CVSS 8.3)이 포함됩니다. 독립 연구자의 별도 감사(0.8.0 버전 대상, 2026년 4월 11일 공개, [Clo
+- Hermes Agent는 어디에 쓸 수 있습니까?
+- 프로젝트 README는 일일 보고, 야간 백업, 주간 감사 같은 예약 작업을 자연어로 지정해 메시징 플랫폼으로 받는 방식을 소개합니다. 지난 대화 검색, 하위 에이전트에 작업 위임, 원격 서버에서 작업하는 동안 Telegram으로 메시지 보내기도 가능합니다. PromptQuorum은 이 작업 흐름을 테스트하지 않았습니다.
+- Hermes Agent는 Hermes 4.3 모델과 같은 것입니까?
+- 아닙니다. Hermes Agent는 에이전트 소프트웨어이고, Hermes 4.3은 Nous Research의 별도 언어 모델로 [Hugging Face](https://huggingface.co/NousResearch/Hermes-4.3-36B)에 Apache 2.0 라이선스로 공개되어 있습니다. 에이전트는 여러 모델과 동작하며 Hermes 모델이 필수는 아닙니다.
+- Hermes Agent는 원격 측정 데이터를 수집합니까?
+- [프로젝트 FAQ](https://hermesagent.com/docs/reference/faq)에 따르면 Hermes Agent는 원격 측정, 사용 데이터, 분석 정보를 수집하지 않습니다. 대화, 기억, 스킬은 `~/.hermes/`에 저장되고 모델 호출은 설정한 제공업체로 전달됩니다. PromptQuorum은 이를 독립적으로 검증하지 않았습니다.
+- https://hermesagent.com/docs/reference/faq
+- 비용, 로컬 모델 오프라인 사용, 데이터 처리.
+- https://hermesagent.com/docs/integrations/providers
+- 제공업체 설정과 최소 64,000 토큰 컨텍스트.
+- https://hermesagent.com/docs/user-guide/security
+- https://portal.nousresearch.com
