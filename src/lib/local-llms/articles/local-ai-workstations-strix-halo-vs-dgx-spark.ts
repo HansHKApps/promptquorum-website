@@ -47,14 +47,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework desktop 192gb',
     ],
     leadAnswerBlock:
-      '**Buy AMD Strix Halo for the cheapest 128 GB entry and x86/Windows compatibility; buy the DGX Spark if CUDA, throughput or two-box clustering matter more than price.** An independent vLLM test found the Spark faster in all 18 scenarios at batch size 64, by roughly 2–13× in 16 of them, so the AMD advantage is capacity per dollar, not speed. These machines are a separate class from ordinary Intel Core Ultra mini PCs with 32–64 GB.',
+      '**Buy AMD Strix Halo for a lower-priced 128 GB entry and x86/Windows compatibility; buy the DGX Spark if CUDA, throughput or two-box clustering matter more than price.** An independent vLLM test found the Spark faster in all 18 scenarios at batch size 64, by roughly 2–13× in 16 of them, so the AMD advantage is capacity per dollar, not speed. These machines are a separate class from ordinary Intel Core Ultra mini PCs with 32–64 GB.',
     quickAnswerTop: {
       en: {
         question: 'Which local AI workstation should I buy instead of a DGX Spark?',
         answer:
-          'For the lowest 128 GB price, take an AMD Ryzen AI Max+ 395 machine such as the AMD Ryzen AI Halo, Minisforum MS-S1 MAX or GMKtec EVO-X2. For more than 128 GB, look at the 192 GB Framework Desktop, Ryzen AI Halo or GMKtec EVO-X5 Pro, at roughly the price of a Spark. Choose the Spark itself when CUDA, fine-tuning or linking two boxes decides the purchase.',
+          'For a lower 128 GB price than the Spark, take an AMD Ryzen AI Max+ 395 machine such as the AMD Ryzen AI Halo, Minisforum MS-S1 MAX or GMKtec EVO-X2. For more than 128 GB, look at the 192 GB Framework Desktop, Ryzen AI Halo or GMKtec EVO-X5 Pro, at roughly the price of a Spark. Choose the Spark itself when CUDA, fine-tuning or linking two boxes decides the purchase.',
         bullets: [
-          'Cheapest 128 GB: AMD Ryzen AI Max+ 395 systems (price table below)',
+          'Lower-priced 128 GB: AMD Ryzen AI Max+ 395 systems (price table below)',
           'Most memory: 192 GB on Ryzen AI Max 400 systems (Framework, AMD, GMKtec and others)',
           'Faster in StorageReview\'s serving test: the DGX Spark',
           'Not in this class: ordinary mini PCs with 32–64 GB',
@@ -151,7 +151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'AMD\'s developer platform: Ryzen AI Max+ 395 with 128 GB of LPDDR5x-8000 (256 GB/s), a 2 TB SSD, 10GbE and a choice of Windows 11 Pro or AMD\'s Linux developer image. A 192 GB PRO 495 version has been reported at retail. StorageReview\'s test found it clearly slower than the Spark in vLLM serving, with no high-speed fabric for clustering.',
             pros: [
               'Preconfigured AI software stack and dual-OS support',
-              'Lowest-risk way to get the 395 platform from AMD itself',
+              'The 395 platform directly from AMD',
             ],
             cons: [
               'US availability through Micro Center only, per launch coverage',
@@ -305,7 +305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision',
         title: 'Which One to Buy',
         items: [
-          '**Cheapest way into 128 GB:** an AMD Ryzen AI Max+ 395 machine (Ryzen AI Halo, Minisforum MS-S1 MAX, GMKtec EVO-X2, Corsair). Compare current prices, since they are volatile.',
+          '**Lower-cost way into 128 GB:** an AMD Ryzen AI Max+ 395 machine (Ryzen AI Halo, Minisforum MS-S1 MAX, GMKtec EVO-X2, Corsair). Compare current prices, since they are volatile.',
           '**More than 128 GB:** Framework Desktop 192GB, the 192 GB Ryzen AI Halo, the [GMKtec EVO-X5 Pro](/local-llms/gmktec-evo-x5-pro-local-ai-workstation) or a 192 GB Beelink GTR9 Pro, at a price near a Spark\'s; stock and pre-order status differ.',
           '**Fastest measured serving, CUDA, fine-tuning or two linked boxes:** the DGX Spark, now at a much higher price than at launch.',
           '**Business purchasing and warranty:** HP Z2 Mini G1a.',
@@ -440,14 +440,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework desktop 192gb',
     ],
     leadAnswerBlock:
-      '**Kaufen Sie AMD Strix Halo für den günstigsten Einstieg mit 128 GB und x86-/Windows-Kompatibilität; kaufen Sie die DGX Spark, wenn CUDA, Durchsatz oder das Koppeln zweier Geräte wichtiger sind als der Preis.** Ein unabhängiger vLLM-Test sah die Spark in allen 18 Szenarien bei Batch-Größe 64 vorn, in 16 davon um etwa das 2- bis 13-Fache; der AMD-Vorteil ist also Kapazität pro Dollar, nicht Geschwindigkeit. Diese Geräte bilden eine eigene Klasse neben gewöhnlichen Intel-Core-Ultra-Mini-PCs mit 32–64 GB.',
+      '**Kaufen Sie AMD Strix Halo für einen günstigeren Einstieg mit 128 GB und x86-/Windows-Kompatibilität; kaufen Sie die DGX Spark, wenn CUDA, Durchsatz oder das Koppeln zweier Geräte wichtiger sind als der Preis.** Ein unabhängiger vLLM-Test sah die Spark in allen 18 Szenarien bei Batch-Größe 64 vorn, in 16 davon um etwa das 2- bis 13-Fache; der AMD-Vorteil ist also Kapazität pro Dollar, nicht Geschwindigkeit. Diese Geräte bilden eine eigene Klasse neben gewöhnlichen Intel-Core-Ultra-Mini-PCs mit 32–64 GB.',
     quickAnswerTop: {
       de: {
         question: 'Welche lokale KI-Workstation sollte ich statt einer DGX Spark kaufen?',
         answer:
-          'Für den niedrigsten Preis bei 128 GB nehmen Sie einen Rechner mit AMD Ryzen AI Max+ 395, etwa den AMD Ryzen AI Halo, den Minisforum MS-S1 MAX oder den GMKtec EVO-X2. Für mehr als 128 GB kommen Framework Desktop, Ryzen AI Halo oder GMKtec EVO-X5 Pro mit je 192 GB infrage, etwa zum Preis einer Spark. Wählen Sie die Spark selbst, wenn CUDA, Fine-Tuning oder das Koppeln zweier Geräte die Kaufentscheidung bestimmen.',
+          'Für einen niedrigeren 128-GB-Preis als bei der Spark nehmen Sie einen Rechner mit AMD Ryzen AI Max+ 395, etwa den AMD Ryzen AI Halo, den Minisforum MS-S1 MAX oder den GMKtec EVO-X2. Für mehr als 128 GB kommen Framework Desktop, Ryzen AI Halo oder GMKtec EVO-X5 Pro mit je 192 GB infrage, etwa zum Preis einer Spark. Wählen Sie die Spark selbst, wenn CUDA, Fine-Tuning oder das Koppeln zweier Geräte die Kaufentscheidung bestimmen.',
         bullets: [
-          'Günstigste 128 GB: Systeme mit AMD Ryzen AI Max+ 395 (Preistabelle unten)',
+          'Günstigere 128 GB: Systeme mit AMD Ryzen AI Max+ 395 (Preistabelle unten)',
           'Größter Speicher: 192 GB bei Ryzen-AI-Max-400-Systemen (Framework, AMD, GMKtec u. a.)',
           'Im Serving-Test von StorageReview schneller: die DGX Spark',
           'Nicht in dieser Klasse: gewöhnliche Mini-PCs mit 32–64 GB',
@@ -544,7 +544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Die Entwicklerplattform von AMD: Ryzen AI Max+ 395 mit 128 GB LPDDR5x-8000 (256 GB/s), 2-TB-SSD, 10GbE und wahlweise Windows 11 Pro oder dem Linux-Entwickler-Image von AMD. Eine Version mit 192 GB und PRO 495 wurde im Handel gemeldet. Der Test von StorageReview sah das Gerät beim vLLM-Serving deutlich langsamer als die Spark, ohne schnelle Fabric zum Clustering.',
             pros: [
               'Vorkonfigurierter KI-Software-Stack und Unterstützung für zwei Betriebssysteme',
-              'Risikoärmster Weg zur 395-Plattform direkt von AMD',
+              'Die 395-Plattform direkt von AMD',
             ],
             cons: [
               'Laut Berichten zum Marktstart in den USA nur über Micro Center erhältlich',
@@ -698,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision',
         title: 'Welches Gerät Sie kaufen sollten',
         items: [
-          '**Günstigster Einstieg in 128 GB:** ein Rechner mit AMD Ryzen AI Max+ 395 (Ryzen AI Halo, Minisforum MS-S1 MAX, GMKtec EVO-X2, Corsair). Vergleichen Sie aktuelle Preise, denn sie schwanken stark.',
+          '**Günstigerer Einstieg in 128 GB:** ein Rechner mit AMD Ryzen AI Max+ 395 (Ryzen AI Halo, Minisforum MS-S1 MAX, GMKtec EVO-X2, Corsair). Vergleichen Sie aktuelle Preise, denn sie schwanken stark.',
           '**Mehr als 128 GB:** Framework Desktop 192GB, der Ryzen AI Halo mit 192 GB, der [GMKtec EVO-X5 Pro](/de/local-llms/gmktec-evo-x5-pro-local-ai-workstation) oder ein Beelink GTR9 Pro mit 192 GB, zu einem Preis nahe dem einer Spark; Lager- und Vorbestellstatus unterscheiden sich.',
           '**Schnellstes gemessenes Serving, CUDA, Fine-Tuning oder zwei gekoppelte Geräte:** die DGX Spark, jetzt zu einem deutlich höheren Preis als zum Marktstart.',
           '**Business-Einkauf und Garantie:** HP Z2 Mini G1a.',
@@ -833,14 +833,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework desktop 192 go',
     ],
     leadAnswerBlock:
-      "**Choisissez AMD Strix Halo pour l'entrée de gamme la moins chère en 128 Go et la compatibilité x86/Windows ; choisissez le DGX Spark si CUDA, le débit ou le clustering de deux machines comptent plus que le prix.** Un test vLLM indépendant a donné le Spark plus rapide dans les 18 scénarios avec un lot de 64, d\'environ 2 à 13× dans 16 d'entre eux : l'avantage d'AMD est donc la capacité par dollar, pas la vitesse. Ces machines forment une classe à part, distincte des mini-PC Intel Core Ultra ordinaires de 32 à 64 Go.",
+      "**Choisissez AMD Strix Halo pour une entrée de gamme moins chère en 128 Go et la compatibilité x86/Windows ; choisissez le DGX Spark si CUDA, le débit ou le clustering de deux machines comptent plus que le prix.** Un test vLLM indépendant a donné le Spark plus rapide dans les 18 scénarios avec un lot de 64, d\'environ 2 à 13× dans 16 d'entre eux : l'avantage d'AMD est donc la capacité par dollar, pas la vitesse. Ces machines forment une classe à part, distincte des mini-PC Intel Core Ultra ordinaires de 32 à 64 Go.",
     quickAnswerTop: {
       fr: {
         question: "Quelle station de travail IA locale acheter à la place d'un DGX Spark ?",
         answer:
-          "Pour le prix le plus bas en 128 Go, prenez une machine AMD Ryzen AI Max+ 395 comme l'AMD Ryzen AI Halo, le Minisforum MS-S1 MAX ou le GMKtec EVO-X2. Au-delà de 128 Go, regardez le Framework Desktop, le Ryzen AI Halo ou le GMKtec EVO-X5 Pro en 192 Go, à un prix proche de celui d\'un Spark. Choisissez le Spark lui-même quand CUDA, le fine-tuning ou la liaison de deux machines décide de l'achat.",
+          "Pour un prix en 128 Go plus bas que celui du Spark, prenez une machine AMD Ryzen AI Max+ 395 comme l'AMD Ryzen AI Halo, le Minisforum MS-S1 MAX ou le GMKtec EVO-X2. Au-delà de 128 Go, regardez le Framework Desktop, le Ryzen AI Halo ou le GMKtec EVO-X5 Pro en 192 Go, à un prix proche de celui d\'un Spark. Choisissez le Spark lui-même quand CUDA, le fine-tuning ou la liaison de deux machines décide de l'achat.",
         bullets: [
-          "Le moins cher en 128 Go : systèmes AMD Ryzen AI Max+ 395 (tableau des prix ci-dessous)",
+          "Moins cher en 128 Go : systèmes AMD Ryzen AI Max+ 395 (tableau des prix ci-dessous)",
           "Le plus de mémoire : 192 Go sur les systèmes Ryzen AI Max 400 (Framework, AMD, GMKtec, etc.)",
           "Plus rapide au test de service de StorageReview : le DGX Spark",
           "Hors de cette classe : les mini-PC ordinaires de 32 à 64 Go",
@@ -937,7 +937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               "Plateforme développeur d'AMD : Ryzen AI Max+ 395 avec 128 Go de LPDDR5x-8000 (256 Go/s), un SSD de 2 To, du 10GbE et le choix entre Windows 11 Pro et l'image Linux développeur d'AMD. Une version PRO 495 de 192 Go a été signalée en vente. Le test de StorageReview l'a trouvée nettement plus lente que le Spark en service vLLM, sans réseau haut débit pour le clustering.",
             pros: [
               "Pile logicielle IA préconfigurée et prise en charge de deux systèmes d'exploitation",
-              "Le moyen le moins risqué d'obtenir la plateforme 395 directement auprès d'AMD",
+              "La plateforme 395 directement auprès d'AMD",
             ],
             cons: [
               "Disponibilité aux États-Unis uniquement via Micro Center, selon la couverture du lancement",
@@ -1091,7 +1091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision',
         title: 'Laquelle acheter',
         items: [
-          "**Le moyen le moins cher d'entrer en 128 Go :** une machine AMD Ryzen AI Max+ 395 (Ryzen AI Halo, Minisforum MS-S1 MAX, GMKtec EVO-X2, Corsair). Comparez les prix actuels, car ils sont volatils.",
+          "**Un moyen moins cher d'entrer en 128 Go :** une machine AMD Ryzen AI Max+ 395 (Ryzen AI Halo, Minisforum MS-S1 MAX, GMKtec EVO-X2, Corsair). Comparez les prix actuels, car ils sont volatils.",
           "**Plus de 128 Go :** Framework Desktop 192GB, le Ryzen AI Halo 192 Go, le [GMKtec EVO-X5 Pro](/fr/local-llms/gmktec-evo-x5-pro-local-ai-workstation) ou un Beelink GTR9 Pro 192 Go, à un prix proche de celui d\'un Spark ; stock et précommandes varient.",
           "**Service le plus rapide mesuré, CUDA, fine-tuning ou deux machines liées :** le DGX Spark, désormais à un prix bien supérieur à celui du lancement.",
           "**Achats professionnels et garantie :** HP Z2 Mini G1a.",
@@ -1226,14 +1226,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework desktop 192gb',
     ],
     leadAnswerBlock:
-      '**128GBを最も安く手に入れたい、またはx86/Windows互換性が必要ならAMD Strix Halo、価格よりCUDA、スループット、2台クラスタリングを重視するならDGX Sparkを選んでください。** 独立したvLLMテストでは、バッチサイズ64の18シナリオすべてでSparkが上回り、うち16ケースでは約2〜13倍の差がありました。つまりAMDの強みは速度ではなく、ドルあたりの容量です。これらのマシンは、32〜64GBの一般的なIntel Core Ultra搭載mini PCとは別のクラスです。',
+      '**128GBをより安く手に入れたい、またはx86/Windows互換性が必要ならAMD Strix Halo、価格よりCUDA、スループット、2台クラスタリングを重視するならDGX Sparkを選んでください。** 独立したvLLMテストでは、バッチサイズ64の18シナリオすべてでSparkが上回り、うち16ケースでは約2〜13倍の差がありました。つまりAMDの強みは速度ではなく、ドルあたりの容量です。これらのマシンは、32〜64GBの一般的なIntel Core Ultra搭載mini PCとは別のクラスです。',
     quickAnswerTop: {
       ja: {
         question: 'DGX Sparkの代わりに、どのローカルAIワークステーションを買うべきですか？',
         answer:
-          '128GBを最も安く手に入れたいなら、AMD Ryzen AI Halo、Minisforum MS-S1 MAX、GMKtec EVO-X2などのAMD Ryzen AI Max+ 395搭載機を選んでください。128GBを超えるなら、192GBのFramework Desktop、Ryzen AI Halo、GMKtec EVO-X5 Proが候補で、価格はSparkと同程度です。CUDA、ファインチューニング、2台の接続が購入の決め手なら、Spark自体を選んでください。',
+          '128GBをSparkより安く手に入れたいなら、AMD Ryzen AI Halo、Minisforum MS-S1 MAX、GMKtec EVO-X2などのAMD Ryzen AI Max+ 395搭載機を選んでください。128GBを超えるなら、192GBのFramework Desktop、Ryzen AI Halo、GMKtec EVO-X5 Proが候補で、価格はSparkと同程度です。CUDA、ファインチューニング、2台の接続が購入の決め手なら、Spark自体を選んでください。',
         bullets: [
-          '128GBで最安: AMD Ryzen AI Max+ 395搭載機（下の価格表を参照）',
+          '128GBをより安く: AMD Ryzen AI Max+ 395搭載機（下の価格表を参照）',
           '最大メモリ: Ryzen AI Max 400搭載機で192GB（Framework、AMD、GMKtecなど）',
           'StorageReviewのサービングテストで高速: DGX Spark',
           'このクラスに含まれないもの: 32〜64GBの一般的なmini PC',
@@ -1330,7 +1330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'AMDの開発者向けプラットフォームです。Ryzen AI Max+ 395に128GBのLPDDR5x-8000（256GB/s）、2TB SSD、10GbEを備え、Windows 11 ProまたはAMDのLinux開発者向けイメージから選べます。192GBのPRO 495版が小売店に並んだとの報告もあります。StorageReviewのテストでは、vLLMサービングでSparkに明確に劣り、クラスタリング用の高速ファブリックもありませんでした。',
             pros: [
               'AIソフトウェアスタックが構成済みで、デュアルOSに対応',
-              '395プラットフォームをAMD自身から入手でき、リスクが最も低い',
+              '395プラットフォームをAMD自身から直接入手できる',
             ],
             cons: [
               '発売時の報道によると、米国での販売はMicro Centerのみ',
@@ -1484,7 +1484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision',
         title: 'どれを買うべきか',
         items: [
-          '**128GBに最も安く入る方法:** AMD Ryzen AI Max+ 395搭載機（Ryzen AI Halo、Minisforum MS-S1 MAX、GMKtec EVO-X2、Corsair）。価格は変動しやすいため、最新の価格を比較してください。',
+          '**128GBにより安く入る方法:** AMD Ryzen AI Max+ 395搭載機（Ryzen AI Halo、Minisforum MS-S1 MAX、GMKtec EVO-X2、Corsair）。価格は変動しやすいため、最新の価格を比較してください。',
           '**128GB超:** Framework Desktop 192GB、192GB版Ryzen AI Halo、[GMKtec EVO-X5 Pro](/ja/local-llms/gmktec-evo-x5-pro-local-ai-workstation)、または192GBのBeelink GTR9 Pro。価格はSparkに近く、在庫や予約の状況は機種ごとに異なります。',
           '**最速の実測サービング、CUDA、ファインチューニング、2台の接続:** DGX Spark。ただし価格は発売時よりはるかに高くなっています。',
           '**法人購入と保証:** HP Z2 Mini G1a。',
@@ -1619,14 +1619,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework desktop 192gb',
     ],
     leadAnswerBlock:
-      '**想要最便宜的128 GB入门配置和x86/Windows兼容性，选AMD Strix Halo；如果CUDA、吞吐量或双机互联比价格更重要，选DGX Spark。** 一项独立的vLLM测试显示，Spark在批量64下的全部18个场景中都更快，其中16个场景领先约2–13倍，因此AMD的优势在于每美元的容量，而不是速度。这类机器与配备32–64 GB内存的普通Intel Core Ultra迷你主机不属于同一级别。',
+      '**想要价格更低的128 GB入门配置和x86/Windows兼容性，选AMD Strix Halo；如果CUDA、吞吐量或双机互联比价格更重要，选DGX Spark。** 一项独立的vLLM测试显示，Spark在批量64下的全部18个场景中都更快，其中16个场景领先约2–13倍，因此AMD的优势在于每美元的容量，而不是速度。这类机器与配备32–64 GB内存的普通Intel Core Ultra迷你主机不属于同一级别。',
     quickAnswerTop: {
       zh: {
         question: '不买DGX Spark的话，我该买哪款本地AI工作站？',
         answer:
-          '想要最低的128 GB价格，选AMD Ryzen AI Max+ 395机型，例如AMD Ryzen AI Halo、Minisforum MS-S1 MAX或GMKtec EVO-X2。需要超过128 GB内存时，可看192 GB的Framework Desktop、Ryzen AI Halo或GMKtec EVO-X5 Pro，价格与Spark大致相当。如果CUDA、微调或连接两台机器是购买的决定因素，那就直接选Spark。',
+          '想要比Spark更低的128 GB价格，选AMD Ryzen AI Max+ 395机型，例如AMD Ryzen AI Halo、Minisforum MS-S1 MAX或GMKtec EVO-X2。需要超过128 GB内存时，可看192 GB的Framework Desktop、Ryzen AI Halo或GMKtec EVO-X5 Pro，价格与Spark大致相当。如果CUDA、微调或连接两台机器是购买的决定因素，那就直接选Spark。',
         bullets: [
-          '最便宜的128 GB：AMD Ryzen AI Max+ 395系统（见下方价格表）',
+          '价格更低的128 GB：AMD Ryzen AI Max+ 395系统（见下方价格表）',
           '内存最大：Ryzen AI Max 400系统的192 GB（Framework、AMD、GMKtec等）',
           'StorageReview服务测试中更快：DGX Spark',
           '不属于此类：配备32–64 GB内存的普通迷你主机',
@@ -1723,7 +1723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'AMD的开发者平台：Ryzen AI Max+ 395搭配128 GB LPDDR5x-8000（256 GB/s）、2 TB SSD、10GbE，可选Windows 11 Pro或AMD的Linux开发者镜像。据报道，零售渠道已出现192 GB的PRO 495版本。StorageReview的测试发现，它在vLLM服务中明显慢于Spark，并且没有用于多机互联的高速互联。',
             pros: [
               '预配置的AI软件栈和双系统支持',
-              '直接从AMD获得395平台的风险最低方式',
+              '直接从AMD获得395平台',
             ],
             cons: [
               '据发布报道，美国仅通过Micro Center销售',
@@ -1877,7 +1877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision',
         title: '该买哪一款',
         items: [
-          '**进入128 GB的最便宜方式：** AMD Ryzen AI Max+ 395机器（Ryzen AI Halo、Minisforum MS-S1 MAX、GMKtec EVO-X2、Corsair）。价格波动大，请对比当前价格。',
+          '**进入128 GB的较低价方式：** AMD Ryzen AI Max+ 395机器（Ryzen AI Halo、Minisforum MS-S1 MAX、GMKtec EVO-X2、Corsair）。价格波动大，请对比当前价格。',
           '**超过128 GB：** Framework Desktop 192GB、192 GB版Ryzen AI Halo、[GMKtec EVO-X5 Pro](/zh/local-llms/gmktec-evo-x5-pro-local-ai-workstation)或192 GB的Beelink GTR9 Pro，价格接近Spark；库存与预订状态各不相同。',
           '**实测服务速度最快、需要CUDA、微调或两台机器互联：** DGX Spark，现在的价格比发布时高出许多。',
           '**企业采购与保修：** HP Z2 Mini G1a。',
@@ -2012,14 +2012,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework desktop 192gb',
     ],
     leadAnswerBlock:
-      '**Compra AMD Strix Halo para la entrada más barata a 128 GB y la compatibilidad con x86/Windows; compra la DGX Spark si CUDA, el rendimiento o el clustering de dos cajas importan más que el precio.** Una prueba independiente con vLLM encontró a la Spark más rápida en los 18 escenarios con lote 64, aproximadamente 2–13× en 16 de ellos, así que la ventaja de AMD es capacidad por dólar, no velocidad. Estos equipos son una clase aparte de los mini PC Intel Core Ultra habituales con 32–64 GB.',
+      '**Compra AMD Strix Halo para una entrada más barata a 128 GB y la compatibilidad con x86/Windows; compra la DGX Spark si CUDA, el rendimiento o el clustering de dos cajas importan más que el precio.** Una prueba independiente con vLLM encontró a la Spark más rápida en los 18 escenarios con lote 64, aproximadamente 2–13× en 16 de ellos, así que la ventaja de AMD es capacidad por dólar, no velocidad. Estos equipos son una clase aparte de los mini PC Intel Core Ultra habituales con 32–64 GB.',
     quickAnswerTop: {
       es: {
         question: '¿Qué estación de IA local debería comprar en lugar de una DGX Spark?',
         answer:
-          'Para el precio más bajo a 128 GB, elige un equipo AMD Ryzen AI Max+ 395 como el AMD Ryzen AI Halo, el Minisforum MS-S1 MAX o el GMKtec EVO-X2. Para más de 128 GB, mira el Framework Desktop, el Ryzen AI Halo o el GMKtec EVO-X5 Pro de 192 GB, a un precio parecido al de una Spark. Elige la propia Spark cuando CUDA, el fine-tuning o enlazar dos cajas decidan la compra.',
+          'Para un precio a 128 GB más bajo que el de la Spark, elige un equipo AMD Ryzen AI Max+ 395 como el AMD Ryzen AI Halo, el Minisforum MS-S1 MAX o el GMKtec EVO-X2. Para más de 128 GB, mira el Framework Desktop, el Ryzen AI Halo o el GMKtec EVO-X5 Pro de 192 GB, a un precio parecido al de una Spark. Elige la propia Spark cuando CUDA, el fine-tuning o enlazar dos cajas decidan la compra.',
         bullets: [
-          'Más barato a 128 GB: sistemas AMD Ryzen AI Max+ 395 (tabla de precios abajo)',
+          'Más económico a 128 GB: sistemas AMD Ryzen AI Max+ 395 (tabla de precios abajo)',
           'Más memoria: 192 GB en equipos Ryzen AI Max 400 (Framework, AMD, GMKtec y otros)',
           'Más rápida en la prueba de servicio de StorageReview: la DGX Spark',
           'Fuera de esta clase: mini PC habituales con 32–64 GB',
@@ -2116,7 +2116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'La plataforma para desarrolladores de AMD: Ryzen AI Max+ 395 con 128 GB de LPDDR5x-8000 (256 GB/s), un SSD de 2 TB, 10GbE y la opción de Windows 11 Pro o de la imagen de desarrollo Linux de AMD. Se ha informado de una versión PRO 495 de 192 GB en tiendas. La prueba de StorageReview la encontró claramente más lenta que la Spark en servicio con vLLM, sin una red de alta velocidad para clustering.',
             pros: [
               'Pila de software de IA preconfigurada y compatibilidad con dos sistemas operativos',
-              'La forma de menor riesgo de obtener la plataforma 395 directamente de AMD',
+              'La plataforma 395 directamente de AMD',
             ],
             cons: [
               'Disponibilidad en EE. UU. solo a través de Micro Center, según la cobertura del lanzamiento',
@@ -2270,7 +2270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision',
         title: 'Cuál comprar',
         items: [
-          '**La forma más barata de llegar a 128 GB:** un equipo AMD Ryzen AI Max+ 395 (Ryzen AI Halo, Minisforum MS-S1 MAX, GMKtec EVO-X2, Corsair). Compara los precios actuales, porque son volátiles.',
+          '**Una forma más barata de llegar a 128 GB:** un equipo AMD Ryzen AI Max+ 395 (Ryzen AI Halo, Minisforum MS-S1 MAX, GMKtec EVO-X2, Corsair). Compara los precios actuales, porque son volátiles.',
           '**Más de 128 GB:** Framework Desktop 192GB, el Ryzen AI Halo de 192 GB, el [GMKtec EVO-X5 Pro](/es/local-llms/gmktec-evo-x5-pro-local-ai-workstation) o un Beelink GTR9 Pro de 192 GB, a un precio cercano al de una Spark; el stock y las reservas varían.',
           '**Servicio más rápido medido, CUDA, fine-tuning o dos cajas enlazadas:** la DGX Spark, ahora a un precio mucho más alto que en el lanzamiento.',
           '**Compra empresarial y garantía:** HP Z2 Mini G1a.',
@@ -2405,14 +2405,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework desktop 192gb',
     ],
     leadAnswerBlock:
-      '**Compre AMD Strix Halo para a entrada mais barata em 128 GB e compatibilidade com x86/Windows; compre o DGX Spark se CUDA, throughput ou clustering de duas caixas pesarem mais que o preço.** Um teste independente com vLLM encontrou o Spark mais rápido em todos os 18 cenários em batch 64, por cerca de 2 a 13 vezes em 16 deles, então a vantagem da AMD é capacidade por dólar, não velocidade. Essas máquinas formam uma classe à parte dos mini PCs comuns com Intel Core Ultra e 32 a 64 GB.',
+      '**Compre AMD Strix Halo para uma entrada mais barata em 128 GB e compatibilidade com x86/Windows; compre o DGX Spark se CUDA, throughput ou clustering de duas caixas pesarem mais que o preço.** Um teste independente com vLLM encontrou o Spark mais rápido em todos os 18 cenários em batch 64, por cerca de 2 a 13 vezes em 16 deles, então a vantagem da AMD é capacidade por dólar, não velocidade. Essas máquinas formam uma classe à parte dos mini PCs comuns com Intel Core Ultra e 32 a 64 GB.',
     quickAnswerTop: {
       pt: {
         question: 'Qual workstation de IA local devo comprar em vez de um DGX Spark?',
         answer:
-          'Para o menor preço em 128 GB, escolha uma máquina AMD Ryzen AI Max+ 395, como o AMD Ryzen AI Halo, o Minisforum MS-S1 MAX ou o GMKtec EVO-X2. Para mais de 128 GB, veja o Framework Desktop, o Ryzen AI Halo ou o GMKtec EVO-X5 Pro de 192 GB, a um preço próximo ao de um Spark. Escolha o próprio Spark quando CUDA, fine-tuning ou a ligação de duas caixas decidirem a compra.',
+          'Para um preço em 128 GB menor que o do Spark, escolha uma máquina AMD Ryzen AI Max+ 395, como o AMD Ryzen AI Halo, o Minisforum MS-S1 MAX ou o GMKtec EVO-X2. Para mais de 128 GB, veja o Framework Desktop, o Ryzen AI Halo ou o GMKtec EVO-X5 Pro de 192 GB, a um preço próximo ao de um Spark. Escolha o próprio Spark quando CUDA, fine-tuning ou a ligação de duas caixas decidirem a compra.',
         bullets: [
-          'Mais barato em 128 GB: sistemas AMD Ryzen AI Max+ 395 (tabela de preços abaixo)',
+          'Mais em conta em 128 GB: sistemas AMD Ryzen AI Max+ 395 (tabela de preços abaixo)',
           'Mais memória: 192 GB em sistemas Ryzen AI Max 400 (Framework, AMD, GMKtec e outros)',
           'Mais rápido no teste de serving da StorageReview: o DGX Spark',
           'Fora desta classe: mini PCs comuns com 32 a 64 GB',
@@ -2509,7 +2509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'A plataforma para desenvolvedores da AMD: Ryzen AI Max+ 395 com 128 GB de LPDDR5x-8000 (256 GB/s), SSD de 2 TB, 10GbE e a escolha entre Windows 11 Pro ou a imagem Linux para desenvolvedores da AMD. Uma versão PRO 495 de 192 GB foi reportada no varejo. O teste da StorageReview o encontrou claramente mais lento que o Spark em serving com vLLM, sem malha de alta velocidade para clustering.',
             pros: [
               'Stack de software de IA pré-configurado e suporte a dois sistemas operacionais',
-              'Forma de menor risco de obter a plataforma 395 direto da AMD',
+              'A plataforma 395 direto da AMD',
             ],
             cons: [
               'Disponibilidade nos EUA apenas pela Micro Center, segundo a cobertura do lançamento',
@@ -2663,7 +2663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision',
         title: 'Qual comprar',
         items: [
-          '**Forma mais barata de entrar em 128 GB:** uma máquina AMD Ryzen AI Max+ 395 (Ryzen AI Halo, Minisforum MS-S1 MAX, GMKtec EVO-X2, Corsair). Compare os preços atuais, pois são voláteis.',
+          '**Uma forma mais barata de entrar em 128 GB:** uma máquina AMD Ryzen AI Max+ 395 (Ryzen AI Halo, Minisforum MS-S1 MAX, GMKtec EVO-X2, Corsair). Compare os preços atuais, pois são voláteis.',
           '**Mais de 128 GB:** Framework Desktop 192GB, o Ryzen AI Halo de 192 GB, o [GMKtec EVO-X5 Pro](/pt/local-llms/gmktec-evo-x5-pro-local-ai-workstation) ou um Beelink GTR9 Pro de 192 GB, a um preço próximo ao de um Spark; estoque e pré-encomenda variam.',
           '**Serving medido mais rápido, CUDA, fine-tuning ou duas caixas ligadas:** o DGX Spark, agora a um preço muito mais alto que no lançamento.',
           '**Compras corporativas e garantia:** HP Z2 Mini G1a.',
@@ -2798,14 +2798,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework desktop 192gb',
     ],
     leadAnswerBlock:
-      '**اشترِ AMD Strix Halo لأرخص مدخل بذاكرة 128 GB وللتوافق مع x86/Windows؛ واشترِ DGX Spark إذا كانت CUDA أو الإنتاجية أو ربط جهازين أهم من السعر.** وجد اختبار vLLM مستقل أن Spark أسرع في جميع السيناريوهات الـ18 بحجم دفعة 64، بنحو 2–13 ضعفًا في 16 منها، لذا فميزة AMD هي السعة مقابل كل دولار وليست السرعة. تشكّل هذه الأجهزة فئة مستقلة عن أجهزة Intel Core Ultra المصغرة العادية بذاكرة 32–64 GB.',
+      '**اشترِ AMD Strix Halo لمدخل أقل سعرًا بذاكرة 128 GB وللتوافق مع x86/Windows؛ واشترِ DGX Spark إذا كانت CUDA أو الإنتاجية أو ربط جهازين أهم من السعر.** وجد اختبار vLLM مستقل أن Spark أسرع في جميع السيناريوهات الـ18 بحجم دفعة 64، بنحو 2–13 ضعفًا في 16 منها، لذا فميزة AMD هي السعة مقابل كل دولار وليست السرعة. تشكّل هذه الأجهزة فئة مستقلة عن أجهزة Intel Core Ultra المصغرة العادية بذاكرة 32–64 GB.',
     quickAnswerTop: {
       ar: {
         question: 'أي محطة عمل للذكاء الاصطناعي المحلي أشتري بدلًا من DGX Spark؟',
         answer:
-          'لأقل سعر بذاكرة 128 GB، اختر جهازًا بشريحة AMD Ryzen AI Max+ 395 مثل AMD Ryzen AI Halo أو Minisforum MS-S1 MAX أو GMKtec EVO-X2. وللحصول على أكثر من 128 GB، انظر إلى Framework Desktop أو Ryzen AI Halo أو GMKtec EVO-X5 Pro بذاكرة 192 GB، بسعر يقارب سعر Spark. اختر Spark نفسه عندما تحسم CUDA أو الضبط الدقيق (fine-tuning) أو ربط جهازين قرار الشراء.',
+          'لسعر بذاكرة 128 GB أقل من سعر Spark، اختر جهازًا بشريحة AMD Ryzen AI Max+ 395 مثل AMD Ryzen AI Halo أو Minisforum MS-S1 MAX أو GMKtec EVO-X2. وللحصول على أكثر من 128 GB، انظر إلى Framework Desktop أو Ryzen AI Halo أو GMKtec EVO-X5 Pro بذاكرة 192 GB، بسعر يقارب سعر Spark. اختر Spark نفسه عندما تحسم CUDA أو الضبط الدقيق (fine-tuning) أو ربط جهازين قرار الشراء.',
         bullets: [
-          'الأرخص بذاكرة 128 GB: أنظمة AMD Ryzen AI Max+ 395 (جدول الأسعار أدناه)',
+          'أقل سعرًا بذاكرة 128 GB: أنظمة AMD Ryzen AI Max+ 395 (جدول الأسعار أدناه)',
           'الأكثر ذاكرة: 192 GB في أنظمة Ryzen AI Max 400 (Framework وAMD وGMKtec وغيرها)',
           'الأسرع في اختبار الخدمة من StorageReview: DGX Spark',
           'خارج هذه الفئة: أجهزة الكمبيوتر المصغرة العادية بذاكرة 32–64 GB',
@@ -2902,7 +2902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'منصة المطورين من AMD: شريحة Ryzen AI Max+ 395 مع 128 GB من LPDDR5x-8000 (256 GB/s) وSSD بسعة 2 TB وشبكة 10GbE، مع خيار ويندوز 11 Pro أو صورة المطورين لينكس من AMD. أُفيد بوجود نسخة PRO 495 بذاكرة 192 GB في التجزئة. وجد اختبار StorageReview أنه أبطأ بوضوح من Spark في خدمة vLLM، مع غياب نسيج عالي السرعة للربط.',
             pros: [
               'حزمة برمجيات ذكاء اصطناعي مُعدّة مسبقًا ودعم نظامَي تشغيل',
-              'أقل الطرق مخاطرة للحصول على منصة 395 من AMD نفسها',
+              'منصة 395 من AMD مباشرة',
             ],
             cons: [
               'التوفر في الولايات المتحدة عبر Micro Center فقط، بحسب تغطيات الإطلاق',
@@ -3056,7 +3056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision',
         title: 'أيها تشتري',
         items: [
-          '**أرخص مدخل إلى 128 GB:** جهاز AMD Ryzen AI Max+ 395 (Ryzen AI Halo أو Minisforum MS-S1 MAX أو GMKtec EVO-X2 أو Corsair). قارن الأسعار الحالية لأنها متقلبة.',
+          '**مدخل أقل سعرًا إلى 128 GB:** جهاز AMD Ryzen AI Max+ 395 (Ryzen AI Halo أو Minisforum MS-S1 MAX أو GMKtec EVO-X2 أو Corsair). قارن الأسعار الحالية لأنها متقلبة.',
           '**أكثر من 128 GB:** Framework Desktop 192GB أو Ryzen AI Halo بذاكرة 192 GB أو [GMKtec EVO-X5 Pro](/ar/local-llms/gmktec-evo-x5-pro-local-ai-workstation) أو Beelink GTR9 Pro بذاكرة 192 GB، بسعر يقارب سعر Spark؛ وتختلف حالة المخزون والطلب المسبق.',
           '**أسرع خدمة مقيسة، أو CUDA، أو الضبط الدقيق (fine-tuning)، أو جهازان مرتبطان:** DGX Spark، بسعر أعلى بكثير الآن مما كان عند الإطلاق.',
           '**الشراء المؤسسي والضمان:** HP Z2 Mini G1a.',
@@ -3191,14 +3191,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'framework desktop 192gb',
     ],
     leadAnswerBlock:
-      '**가장 저렴한 128GB 진입과 x86/Windows 호환성이 중요하다면 AMD Strix Halo를, 가격보다 CUDA, 처리량, 2대 클러스터링이 중요하다면 DGX Spark를 구매하십시오.** 독립적인 vLLM 테스트에서 Spark는 배치 64의 18개 시나리오 모두에서 더 빨랐고, 그중 16개에서는 대략 2~13배 앞섰습니다. 따라서 AMD의 강점은 속도가 아니라 달러당 용량입니다. 이 기기들은 32~64GB를 탑재한 일반 Intel Core Ultra 미니 PC와는 별개의 범주입니다.',
+      '**더 저렴한 128GB 진입과 x86/Windows 호환성이 중요하다면 AMD Strix Halo를, 가격보다 CUDA, 처리량, 2대 클러스터링이 중요하다면 DGX Spark를 구매하십시오.** 독립적인 vLLM 테스트에서 Spark는 배치 64의 18개 시나리오 모두에서 더 빨랐고, 그중 16개에서는 대략 2~13배 앞섰습니다. 따라서 AMD의 강점은 속도가 아니라 달러당 용량입니다. 이 기기들은 32~64GB를 탑재한 일반 Intel Core Ultra 미니 PC와는 별개의 범주입니다.',
     quickAnswerTop: {
       ko: {
         question: 'DGX Spark 대신 어떤 로컬 AI 워크스테이션을 구매해야 합니까?',
         answer:
           '128GB를 가장 낮은 가격에 원한다면 AMD Ryzen AI Halo, Minisforum MS-S1 MAX, GMKtec EVO-X2 같은 AMD Ryzen AI Max+ 395 기기를 선택하십시오. 128GB를 넘는 메모리가 필요하다면 192GB Framework Desktop, Ryzen AI Halo, GMKtec EVO-X5 Pro를 살펴보십시오. 가격은 Spark와 비슷합니다. CUDA, 파인튜닝, 2대 연결이 구매를 좌우한다면 Spark 자체를 선택하십시오.',
         bullets: [
-          '가장 저렴한 128GB: AMD Ryzen AI Max+ 395 시스템(아래 가격표 참조)',
+          '더 저렴한 128GB: AMD Ryzen AI Max+ 395 시스템(아래 가격표 참조)',
           '최대 메모리: Ryzen AI Max 400 시스템의 192GB(Framework, AMD, GMKtec 등)',
           'StorageReview 서빙 테스트에서 더 빠름: DGX Spark',
           '이 범주에 해당하지 않음: 32~64GB 일반 미니 PC',
@@ -3295,7 +3295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'AMD의 개발자 플랫폼으로, LPDDR5x-8000(256 GB/s) 128GB를 탑재한 Ryzen AI Max+ 395, 2TB SSD, 10GbE, 그리고 Windows 11 Pro 또는 AMD의 Linux 개발자 이미지 중 선택할 수 있습니다. 192GB PRO 495 버전이 소매점에서 확인되었다는 보도가 있습니다. StorageReview의 테스트에서는 vLLM 서빙에서 Spark보다 확연히 느렸으며, 클러스터링용 고속 패브릭도 없습니다.',
             pros: [
               '사전 구성된 AI 소프트웨어 스택과 듀얼 OS 지원',
-              'AMD에서 직접 395 플랫폼을 얻는 가장 위험 부담이 낮은 방법',
+              'AMD에서 직접 구하는 395 플랫폼',
             ],
             cons: [
               '출시 보도에 따르면 미국 판매처는 Micro Center뿐',
@@ -3449,7 +3449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'decision',
         title: '어떤 기기를 사야 할까',
         items: [
-          '**128GB에 가장 저렴하게 진입하려면:** AMD Ryzen AI Max+ 395 기기(Ryzen AI Halo, Minisforum MS-S1 MAX, GMKtec EVO-X2, Corsair). 가격 변동이 크므로 현재 가격을 비교하십시오.',
+          '**128GB에 더 저렴하게 진입하려면:** AMD Ryzen AI Max+ 395 기기(Ryzen AI Halo, Minisforum MS-S1 MAX, GMKtec EVO-X2, Corsair). 가격 변동이 크므로 현재 가격을 비교하십시오.',
           '**128GB 이상이 필요하다면:** Framework Desktop 192GB, 192GB Ryzen AI Halo, [GMKtec EVO-X5 Pro](/ko/local-llms/gmktec-evo-x5-pro-local-ai-workstation) 또는 192GB Beelink GTR9 Pro. 가격은 Spark에 가깝고 재고와 사전 주문 상태는 다릅니다.',
           '**가장 빠른 실측 서빙, CUDA, 파인튜닝, 2대 연결이 필요하다면:** DGX Spark. 현재 가격은 출시 때보다 훨씬 높습니다.',
           '**비즈니스 구매와 보증:** HP Z2 Mini G1a.',
