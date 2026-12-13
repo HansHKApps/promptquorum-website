@@ -1,0 +1,231 @@
+
+## 2026-12-13 (vs origin/main)
+- Our pick for real-time chat in the 8B class: Qwen 3.5 9B, with Qwen 3.5 4B as the faster one. Ollama sizes compared with Gemma 4 and Llama 3.1 8B.
+- <strong>Qwen 3.5 9B is the best 8B-class local model for real-time chat in this comparison</strong> — it has strong vendor-reported benchmark scores and downloads at 6.6–7.6 GB on Ollama. Qwen 3.5 has no 8B size; the 9B is its closest step. Turn thinking off for chat: it is on by default and delays 
+- Alternatives: Gemma 4 E4B and 12B, Llama 3.1 8B (4.9 GB), Qwen3 8B, Ministral 3 8B and Granite 4.1 8B
+- <strong>Qwen 3.5 9B is the best 8B-class model for real-time chat in this comparison because it pairs strong vendor-reported benchmark scores with a download that fits in roughly 8 GB of memory.</strong> Alibaba\'s model card reports MMLU-Pro 82.5, GPQA Diamond 81.7 and IFEval 91.5 (vendor-reported,
+- Qwen 3.6 and Qwen 3.8 are not in the table: Ollama lists them only at 27B and larger, so Qwen 3.5 remains the newest Qwen generation with a model in this size class.
+- Two further 8B models are in the table. Ministral 3 8B from Mistral (6.0 GB, 256K context, Apache 2.0) accepts text and images. Granite 4.1 8B from IBM (5.3 GB, 128K context, Apache 2.0) is text only and aimed at tool use, retrieval and structured JSON output. PromptQuorum has not tested either mode
+- Which to pick: start with Qwen 3.5 9B for general chat, Qwen 3.5 4B when replies must start quickly on modest hardware, Llama 3.1 8B when you want the smallest 8B download, and Granite 4.1 8B when the chat mainly calls tools. DeepSeek-R1 8B (5.2 GB) is a reasoning model and less suited to instant re
+- Qwen 3.5 9B is the best 8B-class model for local chat in this comparison, run with thinking turned off. Qwen 3.5 has no 8B size, so the 9B is the closest; Qwen3 8B and Llama 3.1 8B are the true 8B alternatives. Ministral 3 8B and Granite 4.1 8B are further options.
+- Llama 3.1 8B vs Qwen 3.5 9B: which is better for chat?
+- Qwen 3.5 9B is our pick for quality: it is newer (February 2026 against July 2024), has a 256K instead of 128K context window, accepts images and is released under Apache 2.0, while Llama 3.1 uses the Llama 3.1 Community License. Llama 3.1 8B is lighter, at 4.9 GB against 6.6–7.6 GB on Ollama. Promp
+- How much memory does an 8B model need?
+- Plan for at least the download size: about 4.9 to 7.6 GB from Llama 3.1 8B up to Qwen 3.5 9B. The context cache and runtime need extra memory, more as the context grows. On an 8 GB GPU the 5–6 GB models leave more headroom, while a 7.6 GB build leaves little. PromptQuorum has not tested these models
+- How do I turn off thinking in Ollama?
+- Start the model with ollama run qwen3.5:9b --think=false, or type /set nothink inside a running chat. If your application calls the Ollama API, set think to false in the request.
+- [Qwen 3.5 — Ollama library](https://ollama.com/library/qwen3.5)
+- [Gemma 4 — Ollama library](https://ollama.com/library/gemma4)
+- [Llama 3.1 — Ollama library](https://ollama.com/library/llama3.1)
+- [Qwen3 — Ollama library](https://ollama.com/library/qwen3)
+- [Ministral 3 — Ollama library](https://ollama.com/library/ministral-3)
+- [Granite 4.1 — Ollama library](https://ollama.com/library/granite4.1)
+- [Molmo 3 — Ollama library](https://ollama.com/library/molmo3)
+- [DeepSeek-R1 8B — Ollama library](https://ollama.com/library/deepseek-r1:8b)
+- [Qwen3.5-9B — model card](https://huggingface.co/Qwen/Qwen3.5-9B)
+- [Gemma 4 12B — model card](https://huggingface.co/google/gemma-4-12B-it)
+- [Llama 3.1 8B — model card](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama: thinking controls](https://ollama.com/blog/thinking)
+- اختيارنا للدردشة الفورية من فئة 8B هو Qwen 3.5 9B، وQwen 3.5 4B الخيار الأسرع. مقارنة أحجام Ollama مع Gemma 4 وLlama 3.1 8B.
+- <strong>نموذج Qwen 3.5 9B هو أفضل نموذج محلي من فئة 8B للدردشة الفورية في هذه المقارنة</strong> — فله درجات اختبارات معيارية مرتفعة معلنة من الشركة، ويبلغ حجم تنزيله 6.6–7.6 GB على Ollama. لا يوجد حجم 8B في Qwen 3.5؛ والحجم 9B هو الأقرب. أوقف وضع thinking في الدردشة: فهو مفعّل افتراضيًا ويؤخر أول رم
+- البدائل: Gemma 4 E4B و12B، وLlama 3.1 8B (4.9 GB)، وQwen3 8B، وMinistral 3 8B، وGranite 4.1 8B
+- <strong>نموذج Qwen 3.5 9B هو أفضل نموذج من فئة 8B للدردشة الفورية في هذه المقارنة لأنه يجمع بين درجات اختبارات معيارية مرتفعة معلنة من الشركة وحجم تنزيل يتسع في نحو 8 GB من الذاكرة.</strong> تذكر بطاقة النموذج من Alibaba النتائج MMLU-Pro 82.5 وGPQA Diamond 81.7 وIFEval 91.5 (أرقام معلنة من الشركة، م
+- لم نُدرج Qwen 3.6 وQwen 3.8 في الجدول: فلا يعرضهما Ollama إلا بحجم 27B وأكبر، لذا يظل Qwen 3.5 أحدث أجيال Qwen التي فيها نموذج من هذه الفئة من الحجم.
+- يضم الجدول نموذجين آخرين بحجم 8B. نموذج Ministral 3 8B من Mistral (‏6.0 GB، سياق 256K، ترخيص Apache 2.0) يقبل النص والصور. ونموذج Granite 4.1 8B من IBM (‏5.3 GB، سياق 128K، ترخيص Apache 2.0) للنص فقط وموجَّه لاستخدام الأدوات والاسترجاع ومخرجات JSON المنظَّمة. لم يختبر PromptQuorum أيًّا منهما، ولا ن
+- أيهما تختار: ابدأ بـ Qwen 3.5 9B للدردشة العامة، وبـ Qwen 3.5 4B إذا كان يجب أن تبدأ الردود بسرعة على عتاد متواضع، وبـ Llama 3.1 8B إذا أردت أصغر تنزيل 8B، وبـ Granite 4.1 8B إذا كانت الدردشة تستدعي الأدوات أساسًا. أما DeepSeek-R1 8B (‏5.2 GB) فهو نموذج استدلال أقل ملاءمة للردود الفورية. ونموذج Molm
+- نموذج Qwen 3.5 9B هو أفضل نموذج من فئة 8B للدردشة المحلية في هذه المقارنة، مع إيقاف thinking. لا يوجد حجم 8B في Qwen 3.5 والحجم 9B هو الأقرب؛ أما Qwen3 8B وLlama 3.1 8B فهما البديلان الحقيقيان بحجم 8B. ومن الخيارات الأخرى Ministral 3 8B وGranite 4.1 8B.
+- Llama 3.1 8B أم Qwen 3.5 9B: أيهما أفضل للدردشة؟
+- من حيث الجودة نختار Qwen 3.5 9B: فهو أحدث (فبراير 2026 مقابل يوليو 2024)، ونافذة سياقه 256K بدل 128K، ويقبل الصور، ومتاح بترخيص Apache 2.0، بينما يستخدم Llama 3.1 ترخيص Llama 3.1 Community License. أما Llama 3.1 8B فهو أخف: 4.9 GB مقابل 6.6–7.6 GB على Ollama. لم يُجرِ PromptQuorum اختبارًا مباشرًا ل
+- كم يحتاج نموذج 8B من الذاكرة؟
+- احسب على الأقل حجم التنزيل: نحو 4.9 إلى 7.6 GB من Llama 3.1 8B حتى Qwen 3.5 9B. تحتاج ذاكرة السياق المؤقتة وبيئة التشغيل إلى ذاكرة إضافية تزيد كلما طال السياق. على بطاقة GPU بسعة 8 GB تترك نماذج 5–6 GB هامشًا أكبر، أما نسخة بحجم 7.6 GB فلا تترك إلا القليل. لم يختبر PromptQuorum هذه النماذج على بطاقا
+- كيف أوقف thinking في Ollama؟
+- شغّل النموذج بالأمر ollama run qwen3.5:9b --think=false، أو اكتب /set nothink داخل دردشة جارية. وإذا كان تطبيقك يستدعي واجهة Ollama البرمجية، فاضبط think على false في الطلب.
+- [Qwen 3.5 — مكتبة Ollama](https://ollama.com/library/qwen3.5)
+- [Gemma 4 — مكتبة Ollama](https://ollama.com/library/gemma4)
+- [Llama 3.1 — مكتبة Ollama](https://ollama.com/library/llama3.1)
+- [Qwen3 — مكتبة Ollama](https://ollama.com/library/qwen3)
+- [Ministral 3 — مكتبة Ollama](https://ollama.com/library/ministral-3)
+- [Granite 4.1 — مكتبة Ollama](https://ollama.com/library/granite4.1)
+- [Molmo 3 — مكتبة Ollama](https://ollama.com/library/molmo3)
+- [DeepSeek-R1 8B — مكتبة Ollama](https://ollama.com/library/deepseek-r1:8b)
+- [Qwen3.5-9B — بطاقة النموذج](https://huggingface.co/Qwen/Qwen3.5-9B)
+- [Gemma 4 12B — بطاقة النموذج](https://huggingface.co/google/gemma-4-12B-it)
+- [Llama 3.1 8B — بطاقة النموذج](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama: التحكم في thinking](https://ollama.com/blog/thinking)
+- Unsere Wahl für Echtzeit-Chat in der 8B-Klasse ist Qwen 3.5 9B, die schnellere Wahl Qwen 3.5 4B. Die Ollama-Größen im Vergleich mit Gemma 4 und Llama 3.1 8B.
+- <strong>Qwen 3.5 9B ist das beste lokale Modell der 8B-Klasse für Echtzeit-Chat in diesem Vergleich</strong> — es hat starke, vom Hersteller veröffentlichte Benchmark-Werte und ist bei Ollama 6,6–7,6 GB groß. Qwen 3.5 hat keine 8B-Größe; die 9B-Variante kommt ihr am nächsten. Schalten Sie für Chat d
+- Alternativen: Gemma 4 E4B und 12B, Llama 3.1 8B (4,9 GB), Qwen3 8B, Ministral 3 8B und Granite 4.1 8B
+- <strong>Qwen 3.5 9B ist das beste Modell der 8B-Klasse für Echtzeit-Chat in diesem Vergleich, weil es starke, vom Hersteller veröffentlichte Benchmark-Werte mit einem Download verbindet, der in etwa 8 GB Speicher passt.</strong> Die Modellkarte von Alibaba nennt MMLU-Pro 82,5, GPQA Diamond 81,7 und 
+- Qwen 3.6 und Qwen 3.8 stehen nicht in der Tabelle: Ollama führt sie nur ab 27B, daher bleibt Qwen 3.5 die neueste Qwen-Generation mit einem Modell in dieser Größenklasse.
+- Zwei weitere 8B-Modelle stehen in der Tabelle. Ministral 3 8B von Mistral (6,0 GB, 256K Kontext, Apache 2.0) verarbeitet Text und Bilder. Granite 4.1 8B von IBM (5,3 GB, 128K Kontext, Apache 2.0) ist ein reines Textmodell, ausgelegt auf Tool-Nutzung, Retrieval und strukturierte JSON-Ausgabe. PromptQ
+- Welches passt: Beginnen Sie mit Qwen 3.5 9B für allgemeinen Chat, mit Qwen 3.5 4B, wenn Antworten auf bescheidener Hardware schnell beginnen sollen, mit Llama 3.1 8B für den kleinsten 8B-Download und mit Granite 4.1 8B, wenn der Chat vor allem Tools aufruft. DeepSeek-R1 8B (5,2 GB) ist ein Reasoning
+- Qwen 3.5 9B ist in diesem Vergleich das beste Modell der 8B-Klasse für lokalen Chat, betrieben mit ausgeschaltetem Thinking. Qwen 3.5 hat keine 8B-Größe, die 9B-Variante kommt ihr am nächsten; Qwen3 8B und Llama 3.1 8B sind die echten 8B-Alternativen. Weitere Optionen sind Ministral 3 8B und Granite
+- Llama 3.1 8B oder Qwen 3.5 9B: Was ist besser für Chat?
+- Für die Qualität ist Qwen 3.5 9B unsere Wahl: Es ist neuer (Februar 2026 gegenüber Juli 2024), hat ein Kontextfenster von 256K statt 128K, verarbeitet Bilder und steht unter Apache 2.0, während Llama 3.1 unter der Llama 3.1 Community License erscheint. Llama 3.1 8B ist leichter, mit 4,9 GB gegenüber
+- Wie viel Speicher braucht ein 8B-Modell?
+- Rechnen Sie mindestens mit der Download-Größe: etwa 4,9 bis 7,6 GB von Llama 3.1 8B bis Qwen 3.5 9B. Kontext-Cache und Laufzeitumgebung brauchen zusätzlichen Speicher, umso mehr, je länger der Kontext ist. Auf einer GPU mit 8 GB lassen die 5–6-GB-Modelle mehr Reserve, ein 7,6-GB-Build dagegen kaum. 
+- Wie schalte ich Thinking in Ollama aus?
+- Starten Sie das Modell mit ollama run qwen3.5:9b --think=false oder geben Sie in einem laufenden Chat /set nothink ein. Ruft Ihre Anwendung die Ollama-API auf, setzen Sie think in der Anfrage auf false.
+- [Qwen 3.5 — Ollama-Bibliothek](https://ollama.com/library/qwen3.5)
+- [Gemma 4 — Ollama-Bibliothek](https://ollama.com/library/gemma4)
+- [Llama 3.1 — Ollama-Bibliothek](https://ollama.com/library/llama3.1)
+- [Qwen3 — Ollama-Bibliothek](https://ollama.com/library/qwen3)
+- [Ministral 3 — Ollama-Bibliothek](https://ollama.com/library/ministral-3)
+- [Granite 4.1 — Ollama-Bibliothek](https://ollama.com/library/granite4.1)
+- [Molmo 3 — Ollama-Bibliothek](https://ollama.com/library/molmo3)
+- [DeepSeek-R1 8B — Ollama-Bibliothek](https://ollama.com/library/deepseek-r1:8b)
+- [Qwen3.5-9B — Modellkarte](https://huggingface.co/Qwen/Qwen3.5-9B)
+- [Gemma 4 12B — Modellkarte](https://huggingface.co/google/gemma-4-12B-it)
+- [Llama 3.1 8B — Modellkarte](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama: Thinking steuern](https://ollama.com/blog/thinking)
+- Nuestra elección de clase 8B para chat en tiempo real: Qwen 3.5 9B; la opción rápida, Qwen 3.5 4B. Tamaños de Ollama frente a Gemma 4 y Llama 3.1 8B.
+- <strong>Qwen 3.5 9B es el mejor modelo local de clase 8B para chat en tiempo real en esta comparación</strong>: tiene buenas puntuaciones de benchmark publicadas por el fabricante y se descarga a 6,6–7,6 GB en Ollama. Qwen 3.5 no tiene un tamaño 8B; el 9B es lo más cercano. Desactive el thinking par
+- Alternativas: Gemma 4 E4B y 12B, Llama 3.1 8B (4,9 GB), Qwen3 8B, Ministral 3 8B y Granite 4.1 8B
+- <strong>Qwen 3.5 9B es el mejor modelo de clase 8B para chat en tiempo real en esta comparación porque combina buenas puntuaciones de benchmark publicadas por el fabricante con una descarga que cabe en unos 8 GB de memoria.</strong> La ficha del modelo de Alibaba indica MMLU-Pro 82,5, GPQA Diamond 8
+- Qwen 3.6 y Qwen 3.8 no están en la tabla: Ollama solo los ofrece desde 27B, por lo que Qwen 3.5 sigue siendo la generación Qwen más reciente con un modelo en esta clase de tamaño.
+- La tabla incluye otros dos modelos de 8B. Ministral 3 8B de Mistral (6,0 GB, contexto de 256K, Apache 2.0) admite texto e imágenes. Granite 4.1 8B de IBM (5,3 GB, contexto de 128K, Apache 2.0) es solo de texto y está orientado al uso de herramientas, la recuperación y la salida JSON estructurada. Pr
+- Cuál elegir: empiece con Qwen 3.5 9B para chat general, Qwen 3.5 4B si las respuestas deben empezar rápido en hardware modesto, Llama 3.1 8B si quiere la descarga 8B más pequeña y Granite 4.1 8B si el chat sobre todo llama a herramientas. DeepSeek-R1 8B (5,2 GB) es un modelo de razonamiento y encaja
+- Qwen 3.5 9B es el mejor modelo de clase 8B para chat local en esta comparación, usado con el thinking desactivado. Qwen 3.5 no tiene tamaño 8B, el 9B es lo más cercano; Qwen3 8B y Llama 3.1 8B son las verdaderas alternativas de 8B. Ministral 3 8B y Granite 4.1 8B son otras opciones.
+- Llama 3.1 8B o Qwen 3.5 9B: ¿cuál es mejor para chat?
+- Por calidad elegimos Qwen 3.5 9B: es más reciente (febrero de 2026 frente a julio de 2024), tiene una ventana de contexto de 256K en lugar de 128K, admite imágenes y se publica bajo Apache 2.0, mientras que Llama 3.1 usa la Llama 3.1 Community License. Llama 3.1 8B es más ligero: 4,9 GB frente a 6,6
+- ¿Cuánta memoria necesita un modelo de 8B?
+- Calcule como mínimo el tamaño de la descarga: entre 4,9 y 7,6 GB desde Llama 3.1 8B hasta Qwen 3.5 9B. La caché de contexto y el entorno de ejecución necesitan memoria adicional, más cuanto mayor es el contexto. En una GPU de 8 GB, los modelos de 5–6 GB dejan más margen, mientras que una versión de 
+- ¿Cómo desactivo el thinking en Ollama?
+- Inicie el modelo con ollama run qwen3.5:9b --think=false o escriba /set nothink dentro de un chat en marcha. Si su aplicación llama a la API de Ollama, ponga think en false en la solicitud.
+- [Qwen 3.5 — Biblioteca de Ollama](https://ollama.com/library/qwen3.5)
+- [Gemma 4 — Biblioteca de Ollama](https://ollama.com/library/gemma4)
+- [Llama 3.1 — Biblioteca de Ollama](https://ollama.com/library/llama3.1)
+- [Qwen3 — Biblioteca de Ollama](https://ollama.com/library/qwen3)
+- [Ministral 3 — Biblioteca de Ollama](https://ollama.com/library/ministral-3)
+- [Granite 4.1 — Biblioteca de Ollama](https://ollama.com/library/granite4.1)
+- [Molmo 3 — Biblioteca de Ollama](https://ollama.com/library/molmo3)
+- [DeepSeek-R1 8B — Biblioteca de Ollama](https://ollama.com/library/deepseek-r1:8b)
+- [Qwen3.5-9B — ficha del modelo](https://huggingface.co/Qwen/Qwen3.5-9B)
+- [Gemma 4 12B — ficha del modelo](https://huggingface.co/google/gemma-4-12B-it)
+- [Llama 3.1 8B — ficha del modelo](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama: control del thinking](https://ollama.com/blog/thinking)
+- Notre choix de classe 8B pour le chat en temps réel : Qwen 3.5 9B, et Qwen 3.5 4B pour la vitesse. Tailles Ollama comparées à Gemma 4 et Llama 3.1 8B.
+- <strong>Qwen 3.5 9B est le meilleur modèle local de classe 8B pour le chat en temps réel dans ce comparatif</strong> — il affiche de bons scores de benchmark publiés par le constructeur et se télécharge à 6,6–7,6 Go sur Ollama. Qwen 3.5 n\'a pas de taille 8B ; le 9B en est le plus proche. Désactivez
+- Alternatives : Gemma 4 E4B et 12B, Llama 3.1 8B (4,9 Go), Qwen3 8B, Ministral 3 8B et Granite 4.1 8B
+- <strong>Qwen 3.5 9B est le meilleur modèle de classe 8B pour le chat en temps réel dans ce comparatif : il associe de bons scores de benchmark publiés par le constructeur à un téléchargement qui tient dans environ 8 Go de mémoire.</strong> La fiche du modèle d\'Alibaba indique MMLU-Pro 82,5, GPQA Di
+- Qwen 3.6 et Qwen 3.8 ne figurent pas dans le tableau : Ollama ne les propose qu\'à partir de 27B, Qwen 3.5 reste donc la génération Qwen la plus récente avec un modèle dans cette classe de taille.
+- Le tableau compte deux autres modèles 8B. Ministral 3 8B de Mistral (6,0 Go, contexte 256K, Apache 2.0) accepte le texte et les images. Granite 4.1 8B d\'IBM (5,3 Go, contexte 128K, Apache 2.0) traite uniquement le texte et vise l\'appel d\'outils, la recherche documentaire et la sortie JSON structu
+- Lequel choisir : commencez par Qwen 3.5 9B pour le chat général, Qwen 3.5 4B si les réponses doivent démarrer vite sur du matériel modeste, Llama 3.1 8B pour le plus petit téléchargement 8B et Granite 4.1 8B si le chat appelle surtout des outils. DeepSeek-R1 8B (5,2 Go) est un modèle de raisonnement
+- Qwen 3.5 9B est le meilleur modèle de classe 8B pour le chat local dans ce comparatif, utilisé avec le thinking désactivé. Qwen 3.5 n\'a pas de taille 8B, le 9B en est le plus proche ; Qwen3 8B et Llama 3.1 8B sont les vraies alternatives 8B. Ministral 3 8B et Granite 4.1 8B sont d\'autres options.
+- Llama 3.1 8B ou Qwen 3.5 9B : lequel est le meilleur pour le chat ?
+- Pour la qualité, nous retenons Qwen 3.5 9B : il est plus récent (février 2026 contre juillet 2024), offre une fenêtre de contexte de 256K au lieu de 128K, accepte les images et est publié sous Apache 2.0, alors que Llama 3.1 relève de la Llama 3.1 Community License. Llama 3.1 8B est plus léger : 4,9
+- De combien de mémoire un modèle 8B a-t-il besoin ?
+- Comptez au moins la taille du téléchargement : environ 4,9 à 7,6 Go, de Llama 3.1 8B à Qwen 3.5 9B. Le cache de contexte et l\'environnement d\'exécution demandent de la mémoire en plus, d\'autant plus que le contexte est long. Sur un GPU de 8 Go, les modèles de 5–6 Go laissent plus de marge, alors 
+- Comment désactiver le thinking dans Ollama ?
+- Lancez le modèle avec ollama run qwen3.5:9b --think=false ou saisissez /set nothink dans une conversation en cours. Si votre application appelle l\'API Ollama, réglez think sur false dans la requête.
+- [Qwen 3.5 — Bibliothèque Ollama](https://ollama.com/library/qwen3.5)
+- [Gemma 4 — Bibliothèque Ollama](https://ollama.com/library/gemma4)
+- [Llama 3.1 — Bibliothèque Ollama](https://ollama.com/library/llama3.1)
+- [Qwen3 — Bibliothèque Ollama](https://ollama.com/library/qwen3)
+- [Ministral 3 — Bibliothèque Ollama](https://ollama.com/library/ministral-3)
+- [Granite 4.1 — Bibliothèque Ollama](https://ollama.com/library/granite4.1)
+- [Molmo 3 — Bibliothèque Ollama](https://ollama.com/library/molmo3)
+- [DeepSeek-R1 8B — Bibliothèque Ollama](https://ollama.com/library/deepseek-r1:8b)
+- [Qwen3.5-9B — fiche du modèle](https://huggingface.co/Qwen/Qwen3.5-9B)
+- [Gemma 4 12B — fiche du modèle](https://huggingface.co/google/gemma-4-12B-it)
+- [Llama 3.1 8B — fiche du modèle](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama : réglages du thinking](https://ollama.com/blog/thinking)
+- 8BクラスのリアルタイムチャットでのおすすめはQwen 3.5 9B、高速重視なら Qwen 3.5 4B。Gemma 4 や Llama 3.1 8B とOllamaのサイズを比較。
+- <strong>Qwen 3.5 9Bは、今回の比較でリアルタイムチャットに最適な8Bクラスのローカルモデルです</strong>。ベンダー公表のベンチマークスコアが高く、Ollamaでのダウンロードサイズは6.6–7.6 GBです。Qwen 3.5に8Bはなく、9Bが最も近いサイズです。チャットではthinkingをオフにしてください。既定で有効なため、最初の表示トークンが遅れます。CPUのみ、またはエントリークラスのGPUの環境には、Qwen 3.5 4B(3.3–4.0 GB)が高速な選択肢です。
+- 代替候補: Gemma 4 E4Bと12B、Llama 3.1 8B（4.9 GB）、Qwen3 8B、Ministral 3 8B、Granite 4.1 8B
+- <strong>今回の比較でQwen 3.5 9Bがリアルタイムチャットに最適な8Bクラスのモデルである理由は、ベンダー公表の高いベンチマークスコアと、約8 GBのメモリに収まるダウンロードサイズを両立しているためです。</strong>Alibabaのモデルカードには、MMLU-Pro 82.5、GPQA Diamond 81.7、IFEval 91.5と記載されています(ベンダー公表値、thinkingモードで測定)。Apache 2.0で公開され、テキストと画像を扱え、256Kトークンのコンテキストウィンドウをサポートします。
+- Qwen 3.6とQwen 3.8は表に含めていません。Ollamaでは27B以上しか掲載されていないため、このサイズ帯にモデルがある最新のQwen世代はQwen 3.5のままです。
+- 表にはほかに2つの8Bモデルを載せています。MistralのMinistral 3 8B（6.0 GB、256Kコンテキスト、Apache 2.0）はテキストと画像を受け付けます。IBMのGranite 4.1 8B（5.3 GB、128Kコンテキスト、Apache 2.0）はテキスト専用で、ツール利用、検索、構造化JSON出力を想定しています。PromptQuorumはどちらもテストしておらず、スコアでQwen 3.5 9Bと順位づけすることはしていません。
+- 選び方: 一般的なチャットにはまずQwen 3.5 9B、控えめなハードウェアで返答を早く始めたいならQwen 3.5 4B、最小の8BダウンロードならLlama 3.1 8B、ツール呼び出しが中心ならGranite 4.1 8Bです。DeepSeek-R1 8B（5.2 GB）は推論モデルで、即時の返答には向きません。Ai2のMolmo 3 8B（7.4 GB、16Kコンテキスト）は画像対応モデルで、Ollamaでは現在Mac専用と案内されています。
+- この比較では、thinkingをオフにしたQwen 3.5 9Bがローカルチャットに最適な8Bクラスのモデルです。Qwen 3.5に8Bはなく9Bが最も近く、本来の8Bの代替はQwen3 8BとLlama 3.1 8Bです。ほかにMinistral 3 8BとGranite 4.1 8Bも選択肢です。
+- Llama 3.1 8BとQwen 3.5 9B、チャットにはどちらがよいですか？
+- 品質ではQwen 3.5 9Bを選びます。新しく（2026年2月公開、Llama 3.1は2024年7月）、コンテキストは128Kではなく256Kで、画像を受け付け、Apache 2.0で公開されています。Llama 3.1はLlama 3.1 Community Licenseです。軽さではLlama 3.1 8Bが上で、Ollamaでは6.6–7.6 GBに対して4.9 GBです。PromptQuorumは両者の速度や品質の直接比較テストを行っていません。
+- 少なくともダウンロードサイズ分を見込んでください。Llama 3.1 8BからQwen 3.5 9Bまでで約4.9〜7.6 GBです。コンテキストキャッシュとランタイムには追加のメモリが必要で、コンテキストが長いほど増えます。8 GBのGPUでは5〜6 GBのモデルのほうが余裕があり、7.6 GBのビルドではほとんど余りません。PromptQuorumは特定のグラフィックカードでこれらのモデルをテストしていません。
+- ollama run qwen3.5:9b --think=false でモデルを起動するか、実行中のチャットで /set nothink と入力します。アプリからOllamaのAPIを呼び出す場合は、リクエストでthinkをfalseに設定します。
+- [Qwen 3.5 — Ollamaライブラリ](https://ollama.com/library/qwen3.5)
+- [Gemma 4 — Ollamaライブラリ](https://ollama.com/library/gemma4)
+- [Llama 3.1 — Ollamaライブラリ](https://ollama.com/library/llama3.1)
+- [Qwen3 — Ollamaライブラリ](https://ollama.com/library/qwen3)
+- [Ministral 3 — Ollamaライブラリ](https://ollama.com/library/ministral-3)
+- [Granite 4.1 — Ollamaライブラリ](https://ollama.com/library/granite4.1)
+- [Molmo 3 — Ollamaライブラリ](https://ollama.com/library/molmo3)
+- [DeepSeek-R1 8B — Ollamaライブラリ](https://ollama.com/library/deepseek-r1:8b)
+- [Qwen3.5-9B — モデルカード](https://huggingface.co/Qwen/Qwen3.5-9B)
+- [Gemma 4 12B — モデルカード](https://huggingface.co/google/gemma-4-12B-it)
+- [Llama 3.1 8B — モデルカード](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama: thinkingの制御](https://ollama.com/blog/thinking)
+- 실시간 채팅용 8B급 추천은 Qwen 3.5 9B이며, 더 빠른 선택은 Qwen 3.5 4B입니다. Gemma 4, Llama 3.1 8B와 Ollama 크기를 비교합니다.
+- <strong>Qwen 3.5 9B는 이번 비교에서 실시간 채팅에 가장 적합한 8B급 로컬 모델입니다</strong> — 벤더가 공개한 벤치마크 점수가 높고, Ollama에서 6.6–7.6 GB로 다운로드됩니다. Qwen 3.5에는 8B 크기가 없으며 9B가 가장 가깝습니다. 채팅에서는 thinking을 끄세요. 기본값이 켜짐이라 첫 번째 표시 토큰이 늦어집니다. CPU만 있거나 보급형 GPU인 환경에는 Qwen 3.5 4B(3.3–4.0 GB)가 더 빠른 선택입니다.
+- 대안: Gemma 4 E4B와 12B, Llama 3.1 8B(4.9 GB), Qwen3 8B, Ministral 3 8B, Granite 4.1 8B
+- <strong>Qwen 3.5 9B는 벤더가 공개한 벤치마크 점수가 높으면서 약 8 GB 메모리에 들어가는 다운로드 크기를 갖추었기 때문에 이번 비교에서 실시간 채팅에 가장 적합한 8B급 모델입니다.</strong> Alibaba의 모델 카드는 MMLU-Pro 82.5, GPQA Diamond 81.7, IFEval 91.5를 제시합니다(벤더 공개 수치, thinking 모드에서 측정). Apache 2.0으로 공개되었고 텍스트와 이미지를 받으며 256K 토큰 컨텍스트 윈도우를 지원합니다.
+- Qwen 3.6과 Qwen 3.8은 표에 포함하지 않았습니다. Ollama에는 27B 이상만 있으므로, 이 크기 구간에 모델이 있는 가장 최신의 Qwen 세대는 여전히 Qwen 3.5입니다.
+- 표에는 8B 모델 두 가지가 더 있습니다. Mistral의 Ministral 3 8B(6.0 GB, 256K 컨텍스트, Apache 2.0)는 텍스트와 이미지를 받습니다. IBM의 Granite 4.1 8B(5.3 GB, 128K 컨텍스트, Apache 2.0)는 텍스트 전용이며 도구 사용, 검색, 구조화된 JSON 출력을 목표로 합니다. PromptQuorum은 두 모델을 테스트하지 않았으며 점수로 Qwen 3.5 9B와 순위를 매기지 않습니다.
+- 선택 방법: 일반 채팅에는 Qwen 3.5 9B부터, 보통 수준의 하드웨어에서 답변이 빨리 시작되어야 하면 Qwen 3.5 4B, 가장 작은 8B 다운로드를 원하면 Llama 3.1 8B, 채팅이 주로 도구를 호출하면 Granite 4.1 8B가 알맞습니다. DeepSeek-R1 8B(5.2 GB)는 추론 모델이어서 즉각적인 답변에는 덜 적합합니다. Ai2의 Molmo 3 8B(7.4 GB, 16K 컨텍스트)는 비전 모델이며 Ollama에는 현재 Mac 전용으로 안내되어 있습니다.
+- 이 비교에서는 thinking을 끈 Qwen 3.5 9B가 로컬 채팅에 가장 적합한 8B급 모델입니다. Qwen 3.5에는 8B 크기가 없고 9B가 가장 가까우며, Qwen3 8B와 Llama 3.1 8B가 진짜 8B 대안입니다. Ministral 3 8B와 Granite 4.1 8B도 선택지입니다.
+- Llama 3.1 8B와 Qwen 3.5 9B 중 채팅에는 무엇이 더 낫습니까?
+- 품질 면에서는 Qwen 3.5 9B를 선택합니다. 더 최신이고(2026년 2월, Llama 3.1은 2024년 7월), 컨텍스트가 128K가 아닌 256K이며, 이미지를 받고, Apache 2.0으로 공개되었습니다. Llama 3.1은 Llama 3.1 Community License를 사용합니다. Llama 3.1 8B는 더 가벼워 Ollama에서 6.6–7.6 GB 대비 4.9 GB입니다. PromptQuorum은 두 모델의 속도나 품질을 직접 비교 테스트하지 않았습니다.
+- 최소한 다운로드 크기만큼은 잡아야 합니다. Llama 3.1 8B부터 Qwen 3.5 9B까지 약 4.9–7.6 GB입니다. 컨텍스트 캐시와 런타임에는 추가 메모리가 필요하며 컨텍스트가 길수록 늘어납니다. 8 GB GPU에서는 5–6 GB 모델이 여유가 더 있고, 7.6 GB 빌드는 여유가 거의 없습니다. PromptQuorum은 특정 그래픽 카드에서 이 모델들을 테스트하지 않았습니다.
+- Ollama에서 thinking을 끄려면 어떻게 합니까?
+- ollama run qwen3.5:9b --think=false 로 모델을 시작하거나, 실행 중인 채팅에서 /set nothink 를 입력합니다. 애플리케이션이 Ollama API를 호출한다면 요청에서 think를 false로 설정합니다.
+- [Qwen 3.5 — Ollama 라이브러리](https://ollama.com/library/qwen3.5)
+- [Gemma 4 — Ollama 라이브러리](https://ollama.com/library/gemma4)
+- [Llama 3.1 — Ollama 라이브러리](https://ollama.com/library/llama3.1)
+- [Qwen3 — Ollama 라이브러리](https://ollama.com/library/qwen3)
+- [Ministral 3 — Ollama 라이브러리](https://ollama.com/library/ministral-3)
+- [Granite 4.1 — Ollama 라이브러리](https://ollama.com/library/granite4.1)
+- [Molmo 3 — Ollama 라이브러리](https://ollama.com/library/molmo3)
+- [DeepSeek-R1 8B — Ollama 라이브러리](https://ollama.com/library/deepseek-r1:8b)
+- [Qwen3.5-9B — 모델 카드](https://huggingface.co/Qwen/Qwen3.5-9B)
+- [Gemma 4 12B — 모델 카드](https://huggingface.co/google/gemma-4-12B-it)
+- [Llama 3.1 8B — 모델 카드](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama: thinking 제어](https://ollama.com/blog/thinking)
+- Nossa escolha da classe 8B para chat em tempo real: Qwen 3.5 9B; a opção rápida, Qwen 3.5 4B. Tamanhos do Ollama versus Gemma 4 e Llama 3.1 8B.
+- <strong>O Qwen 3.5 9B é o melhor modelo local da classe 8B para chat em tempo real nesta comparação</strong> — tem boas pontuações de benchmark publicadas pelo fabricante e baixa a 6,6–7,6 GB no Ollama. O Qwen 3.5 não tem tamanho 8B; o 9B é o mais próximo. Desative o thinking no chat: ele vem ativad
+- Alternativas: Gemma 4 E4B e 12B, Llama 3.1 8B (4,9 GB), Qwen3 8B, Ministral 3 8B e Granite 4.1 8B
+- <strong>O Qwen 3.5 9B é o melhor modelo da classe 8B para chat em tempo real nesta comparação porque une boas pontuações de benchmark publicadas pelo fabricante a um download que cabe em cerca de 8 GB de memória.</strong> O model card da Alibaba informa MMLU-Pro 82,5, GPQA Diamond 81,7 e IFEval 91,5
+- Qwen 3.6 e Qwen 3.8 não estão na tabela: o Ollama só os oferece a partir de 27B, então o Qwen 3.5 continua sendo a geração Qwen mais recente com um modelo nesta classe de tamanho.
+- A tabela inclui outros dois modelos de 8B. O Ministral 3 8B da Mistral (6,0 GB, contexto de 256K, Apache 2.0) aceita texto e imagens. O Granite 4.1 8B da IBM (5,3 GB, contexto de 128K, Apache 2.0) trabalha só com texto e é voltado ao uso de ferramentas, à recuperação e à saída JSON estruturada. O Pr
+- Qual escolher: comece com o Qwen 3.5 9B para chat geral, o Qwen 3.5 4B quando as respostas precisam começar rápido em hardware modesto, o Llama 3.1 8B para o menor download de 8B e o Granite 4.1 8B quando o chat chama principalmente ferramentas. O DeepSeek-R1 8B (5,2 GB) é um modelo de raciocínio e 
+- O Qwen 3.5 9B é o melhor modelo da classe 8B para chat local nesta comparação, usado com o thinking desativado. O Qwen 3.5 não tem tamanho 8B, o 9B é o mais próximo; Qwen3 8B e Llama 3.1 8B são as verdadeiras alternativas de 8B. Ministral 3 8B e Granite 4.1 8B são outras opções.
+- Llama 3.1 8B ou Qwen 3.5 9B: qual é melhor para chat?
+- Em qualidade, nossa escolha é o Qwen 3.5 9B: é mais novo (fevereiro de 2026 contra julho de 2024), tem janela de contexto de 256K em vez de 128K, aceita imagens e é distribuído sob Apache 2.0, enquanto o Llama 3.1 usa a Llama 3.1 Community License. O Llama 3.1 8B é mais leve: 4,9 GB contra 6,6–7,6 G
+- Quanta memória um modelo de 8B precisa?
+- Considere pelo menos o tamanho do download: cerca de 4,9 a 7,6 GB, do Llama 3.1 8B ao Qwen 3.5 9B. O cache de contexto e o ambiente de execução precisam de memória extra, mais quanto maior o contexto. Em uma GPU de 8 GB, os modelos de 5–6 GB deixam mais folga, enquanto uma versão de 7,6 GB deixa pou
+- Como desativo o thinking no Ollama?
+- Inicie o modelo com ollama run qwen3.5:9b --think=false ou digite /set nothink dentro de um chat em andamento. Se o seu aplicativo chama a API do Ollama, defina think como false na requisição.
+- [Qwen 3.5 — Biblioteca do Ollama](https://ollama.com/library/qwen3.5)
+- [Gemma 4 — Biblioteca do Ollama](https://ollama.com/library/gemma4)
+- [Llama 3.1 — Biblioteca do Ollama](https://ollama.com/library/llama3.1)
+- [Qwen3 — Biblioteca do Ollama](https://ollama.com/library/qwen3)
+- [Ministral 3 — Biblioteca do Ollama](https://ollama.com/library/ministral-3)
+- [Granite 4.1 — Biblioteca do Ollama](https://ollama.com/library/granite4.1)
+- [Molmo 3 — Biblioteca do Ollama](https://ollama.com/library/molmo3)
+- [DeepSeek-R1 8B — Biblioteca do Ollama](https://ollama.com/library/deepseek-r1:8b)
+- [Qwen3.5-9B — ficha do modelo](https://huggingface.co/Qwen/Qwen3.5-9B)
+- [Gemma 4 12B — ficha do modelo](https://huggingface.co/google/gemma-4-12B-it)
+- [Llama 3.1 8B — ficha do modelo](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama: controle do thinking](https://ollama.com/blog/thinking)
+- 8B 级实时聊天我们首选 Qwen 3.5 9B，追求速度可选 Qwen 3.5 4B。对比 Ollama 大小，以及 Gemma 4 和 Llama 3.1 8B。
+- <strong>Qwen 3.5 9B 是本次对比中实时聊天的最佳 8B 级本地模型</strong>——它的厂商公布基准分数很高，在 Ollama 上的下载大小为 6.6–7.6 GB。Qwen 3.5 没有 8B 规格，9B 最为接近。聊天时请关闭 thinking：它默认开启，会延迟第一个可见 token。对于仅有 CPU 或入门级 GPU 的机器，Qwen 3.5 4B（3.3–4.0 GB）是更快的选择。
+- 备选：Gemma 4 E4B 和 12B、Llama 3.1 8B（4.9 GB）、Qwen3 8B、Ministral 3 8B 和 Granite 4.1 8B
+- <strong>Qwen 3.5 9B 是本次对比中实时聊天的最佳 8B 级模型，因为它既拥有厂商公布的较高基准分数，下载大小又能装进约 8 GB 内存。</strong>阿里巴巴的模型卡给出 MMLU-Pro 82.5、GPQA Diamond 81.7 和 IFEval 91.5（厂商公布，在 thinking 模式下测得）。该模型以 Apache 2.0 发布，支持文本和图像输入，并支持 256K token 的上下文窗口。
+- 表中未列出 Qwen 3.6 和 Qwen 3.8：Ollama 上它们只有 27B 及以上规格，因此在这一尺寸级别有模型的最新 Qwen 世代仍是 Qwen 3.5。
+- 表中还有另外两个 8B 模型。Mistral 的 Ministral 3 8B（6.0 GB，256K 上下文，Apache 2.0）支持文本和图像。IBM 的 Granite 4.1 8B（5.3 GB，128K 上下文，Apache 2.0）仅支持文本，面向工具调用、检索和结构化 JSON 输出。PromptQuorum 未测试过这两个模型，也不按分数将它们与 Qwen 3.5 9B 排名。
+- 如何选择：一般聊天先用 Qwen 3.5 9B；在普通硬件上需要回复快速开始时用 Qwen 3.5 4B；想要最小的 8B 下载用 Llama 3.1 8B；聊天以调用工具为主时用 Granite 4.1 8B。DeepSeek-R1 8B（5.2 GB）是推理模型，不太适合即时回复。Ai2 的 Molmo 3 8B（7.4 GB，16K 上下文）是视觉模型，Ollama 目前标注仅支持 Mac。
+- 在本次对比中，关闭 thinking 的 Qwen 3.5 9B 是本地聊天的最佳 8B 级模型。Qwen 3.5 没有 8B 规格，9B 最为接近；Qwen3 8B 和 Llama 3.1 8B 是真正的 8B 备选。Ministral 3 8B 和 Granite 4.1 8B 也是可选项。
+- Llama 3.1 8B 和 Qwen 3.5 9B，哪个更适合聊天？
+- 论质量我们选 Qwen 3.5 9B：它更新（2026 年 2 月发布，Llama 3.1 为 2024 年 7 月），上下文窗口为 256K 而非 128K，支持图像，采用 Apache 2.0 许可；Llama 3.1 使用 Llama 3.1 Community License。Llama 3.1 8B 更轻量，在 Ollama 上为 4.9 GB，对比 6.6–7.6 GB。PromptQuorum 未对两者做过直接的速度或质量对比测试。
+- 至少按下载大小预估：从 Llama 3.1 8B 到 Qwen 3.5 9B 约为 4.9–7.6 GB。上下文缓存和运行时还需要额外内存，上下文越长需求越大。在 8 GB 显存的 GPU 上，5–6 GB 的模型余量更大，而 7.6 GB 的版本几乎没有余量。PromptQuorum 未在特定显卡上测试过这些模型。
+- 用 ollama run qwen3.5:9b --think=false 启动模型，或在运行中的对话里输入 /set nothink。如果你的应用调用 Ollama API，请在请求中将 think 设为 false。
+- [Qwen 3.5 — Ollama 模型库](https://ollama.com/library/qwen3.5)
+- [Gemma 4 — Ollama 模型库](https://ollama.com/library/gemma4)
+- [Llama 3.1 — Ollama 模型库](https://ollama.com/library/llama3.1)
+- [Qwen3 — Ollama 模型库](https://ollama.com/library/qwen3)
+- [Ministral 3 — Ollama 模型库](https://ollama.com/library/ministral-3)
+- [Granite 4.1 — Ollama 模型库](https://ollama.com/library/granite4.1)
+- [Molmo 3 — Ollama 模型库](https://ollama.com/library/molmo3)
+- [DeepSeek-R1 8B — Ollama 模型库](https://ollama.com/library/deepseek-r1:8b)
+- [Qwen3.5-9B — 模型卡片](https://huggingface.co/Qwen/Qwen3.5-9B)
+- [Gemma 4 12B — 模型卡片](https://huggingface.co/google/gemma-4-12B-it)
+- [Llama 3.1 8B — 模型卡片](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
+- [Ollama：thinking 控制](https://ollama.com/blog/thinking)
