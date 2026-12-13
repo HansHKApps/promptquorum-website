@@ -35,8 +35,8 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'chapper-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   lastVerifiedDate: null, // TODO: not derivable from source article
-  // chapper.app lists 1.4.0 (no release date published); privacy policy and terms dated 2026-12-13.
-  // Newest dated App Store release seen: 1.3.1, 2026-08-06. Read 2026-12-13.
-  lastUpstreamUpdate: '2026-12-13',
-  lastUpstreamUpdateSource: 'https://prevolut.uk/products/chapper/privacy',
+  // Newest dated app release: 1.3.1, 2026-08-06 (App Store version history, read 2026-12-13).
+  // chapper.app lists 1.4.0 without a release date; a privacy-policy date is not an app update.
+  lastUpstreamUpdate: '2026-08-06',
+  lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/chapper-ai-lm-studio-client/id6760984679',
 }

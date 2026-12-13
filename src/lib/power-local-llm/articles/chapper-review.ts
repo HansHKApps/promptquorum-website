@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama', 'Qwen', 'Gemma', 'Mistral', 'Apple Foundation Models'],
     current_hardware_mentioned: ['iPhone (iOS 17+)', 'iPad (iPadOS 17+)', 'Apple Silicon Mac (M1 or later)', 'Apple Vision Pro'],
     leadAnswerBlock:
-      '**Chapper is a free-to-try iPhone and iPad app by [Prevolut Ltd](https://prevolut.uk/products/chapper/), built mainly as a client for LM Studio, Ollama, llama.cpp server, and OpenAI-compatible endpoints; Chapper Pro costs $9.99 once, and on-device model inference is a separate $4.99 purchase.** The free tier caps you at 20 conversations. The developer\'s site describes version 1.4.0, which adds an agent mode and a Chapper Pro Suite bundle of both purchases. Readers who want to run a model on their phone for free and without a server should compare it with [PocketPal AI](/power-local-llm/pocketpal-ai-review). PromptQuorum has not tested Chapper.',
+      '**Warning: no dated app update since August 6, 2026 (version 1.3.1 on the App Store), so Chapper may be unmaintained. Check before relying on it. The developer lists version 1.4.0 without a release date.** **Chapper is a free-to-try iPhone and iPad app by [Prevolut Ltd](https://prevolut.uk/products/chapper/), built mainly as a client for LM Studio, Ollama, llama.cpp server, and OpenAI-compatible endpoints; Chapper Pro costs $9.99 once, and on-device model inference is a separate $4.99 purchase.** The free tier caps you at 20 conversations. The developer\'s site describes version 1.4.0, which adds an agent mode and a Chapper Pro Suite bundle of both purchases. Readers who want to run a model on their phone for free and without a server should compare it with [PocketPal AI](/power-local-llm/pocketpal-ai-review). PromptQuorum has not tested Chapper.',
     quickAnswerTop: {
       en: {
         question: 'Is Chapper the same as running an AI model fully on your iPhone?',
@@ -99,7 +99,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Features: agent mode (version 1.4.0), MCP tools, a sandboxed "C.A.S.H." shell tool, personas, structured JSON output, chat export as plain text, PDF, web page, Markdown or data files (JSON, CSV, XML), text-to-speech, and a raw API request lab.',
           'Privacy: the developer states that no account is needed and that it collects no data; chats stay on the device or go to the server you configure, and iCloud sync is opt-in.',
           'Ratings are thin: 3.3 out of 5 stars from 11 ratings on the US App Store, too small a sample for strong conclusions.',
-          'Latest update: Prevolut updated its Chapper privacy policy and terms on December 13, 2026, and its site lists version 1.4.0 (release date not published). The App Store listing showed 1.3.1 of August 6, 2026. The first release was March 31, 2026.',
+          'Latest dated app update: version 1.3.1 of August 6, 2026 (App Store). The developer lists version 1.4.0 without a release date. The first release was March 31, 2026.',
         ],
       },
       whatIsChapper: {
@@ -455,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Chapper is a feature-rich option for readers who already run LM Studio or Ollama and want an Apple client for it: MCP tools, agent mode, personas, structured output, and several export formats. The main friction is the price structure. The free tier stops at 20 conversations, Pro costs $9.99, and on-device models cost a separate $4.99, while [PocketPal AI](/power-local-llm/pocketpal-ai-review) is free and [Private LLM](/power-local-llm/private-llm-review) is a flat $4.99. The public track record is short, with a first release in March 2026 and 11 App Store ratings. If you already have a local server, try the free tier first; if you want on-device chat with one purchase or none, start with PocketPal AI or Private LLM.',
+          'Chapper is a feature-rich option for readers who already run LM Studio or Ollama and want an Apple client for it: MCP tools, agent mode, personas, structured output, and several export formats. The main friction is the price structure. The free tier stops at 20 conversations, Pro costs $9.99, and on-device models cost a separate $4.99, while [PocketPal AI](/power-local-llm/pocketpal-ai-review) is free and [Private LLM](/power-local-llm/private-llm-review) is a flat $4.99. The public track record is short, with a first release in March 2026 and 11 App Store ratings. If you already have a local server, try the free tier first; if you want on-device chat with one purchase or none, start with PocketPal AI or Private LLM. No dated app update has appeared since August 6, 2026, so check that the app is still maintained before paying.',
       },
       sources: {
         id: 'sources',
@@ -517,7 +517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama', 'Qwen', 'Gemma', 'Mistral', 'Apple Foundation Models'],
     current_hardware_mentioned: ['iPhone (iOS 17+)', 'iPad (iPadOS 17+)', 'Apple-Silicon-Mac (M1 oder neuer)', 'Apple Vision Pro'],
     leadAnswerBlock:
-      '**Chapper ist eine kostenlos testbare App für iPhone und iPad von [Prevolut Ltd](https://prevolut.uk/products/chapper/), vor allem ein Client für LM Studio, Ollama, llama.cpp-Server und OpenAI-kompatible Endpunkte; Chapper Pro kostet einmalig 10,99 €, die Modellausführung auf dem Gerät ist ein separater Kauf für 5,99 €.** Die kostenlose Stufe endet bei 20 Unterhaltungen. Die Website des Entwicklers beschreibt Version 1.4.0 mit einem Agentenmodus und dem Paket Chapper Pro Suite, das beide Käufe bündelt. Wer ein Modell kostenlos und ohne Server auf dem Smartphone ausführen will, sollte [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen. PromptQuorum hat Chapper nicht getestet.',
+      '**Warnung: Seit dem 6. August 2026 (Version 1.3.1 im App Store) gibt es kein datiertes App-Update, Chapper wird also möglicherweise nicht mehr gepflegt. Prüfen Sie das, bevor Sie sich darauf verlassen. Der Entwickler nennt Version 1.4.0 ohne Erscheinungsdatum.** **Chapper ist eine kostenlos testbare App für iPhone und iPad von [Prevolut Ltd](https://prevolut.uk/products/chapper/), vor allem ein Client für LM Studio, Ollama, llama.cpp-Server und OpenAI-kompatible Endpunkte; Chapper Pro kostet einmalig 10,99 €, die Modellausführung auf dem Gerät ist ein separater Kauf für 5,99 €.** Die kostenlose Stufe endet bei 20 Unterhaltungen. Die Website des Entwicklers beschreibt Version 1.4.0 mit einem Agentenmodus und dem Paket Chapper Pro Suite, das beide Käufe bündelt. Wer ein Modell kostenlos und ohne Server auf dem Smartphone ausführen will, sollte [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen. PromptQuorum hat Chapper nicht getestet.',
     quickAnswerTop: {
       de: {
         question: 'Ist Chapper dasselbe wie ein KI-Modell vollständig auf dem iPhone auszuführen?',
@@ -574,7 +574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Funktionen: Agentenmodus (Version 1.4.0), MCP-Tools, die Sandbox-Shell „C.A.S.H.", Personas, strukturierte JSON-Ausgabe, Export als TXT, PDF, HTML, Markdown, JSON, CSV und XML, Sprachausgabe und ein Labor für rohe API-Anfragen.',
           'Datenschutz: Laut Entwickler ist kein Konto nötig und es werden keine Daten erhoben; Chats bleiben auf dem Gerät oder gehen an den von Ihnen konfigurierten Server, iCloud-Sync ist optional.',
           'Wenige Bewertungen: 3,3 von 5 Sternen bei 11 Bewertungen im US App Store, eine zu kleine Stichprobe für belastbare Schlüsse.',
-          'Letztes Update: Prevolut hat Datenschutzerklärung und Nutzungsbedingungen zu Chapper am 13. Dezember 2026 aktualisiert; die Website nennt Version 1.4.0 (ohne Erscheinungsdatum). Der App-Store-Eintrag zeigte 1.3.1 vom 6. August 2026. Die erste Version erschien am 31. März 2026.',
+          'Letztes datiertes App-Update: Version 1.3.1 vom 6. August 2026 (App Store). Der Entwickler nennt Version 1.4.0 ohne Erscheinungsdatum. Die erste Version erschien am 31. März 2026.',
         ],
       },
       whatIsChapper: {
@@ -930,7 +930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Chapper ist eine funktionsreiche Wahl für Leser, die bereits LM Studio oder Ollama betreiben und einen Apple-Client dafür suchen: MCP-Tools, Agentenmodus, Personas, strukturierte Ausgabe und mehrere Exportformate. Die größte Hürde ist die Preisstruktur. Die kostenlose Stufe endet bei 20 Unterhaltungen, Pro kostet 10,99 € und On-Device-Modelle separat 5,99 €, während [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) kostenlos ist und [Private LLM](/de/power-local-llm/private-llm-review) einmalig 5,99 € kostet. Die öffentliche Historie ist kurz: erste Version im März 2026 und 11 Bewertungen im App Store. Wer schon einen lokalen Server hat, testet zuerst die kostenlose Stufe; wer On-Device-Chat mit höchstens einem Kauf will, beginnt mit PocketPal AI oder Private LLM.',
+          'Chapper ist eine funktionsreiche Wahl für Leser, die bereits LM Studio oder Ollama betreiben und einen Apple-Client dafür suchen: MCP-Tools, Agentenmodus, Personas, strukturierte Ausgabe und mehrere Exportformate. Die größte Hürde ist die Preisstruktur. Die kostenlose Stufe endet bei 20 Unterhaltungen, Pro kostet 10,99 € und On-Device-Modelle separat 5,99 €, während [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) kostenlos ist und [Private LLM](/de/power-local-llm/private-llm-review) einmalig 5,99 € kostet. Die öffentliche Historie ist kurz: erste Version im März 2026 und 11 Bewertungen im App Store. Wer schon einen lokalen Server hat, testet zuerst die kostenlose Stufe; wer On-Device-Chat mit höchstens einem Kauf will, beginnt mit PocketPal AI oder Private LLM. Seit dem 6. August 2026 ist kein datiertes App-Update erschienen; prüfen Sie vor dem Bezahlen, ob die App noch gepflegt wird.',
       },
       sources: {
         id: 'sources',
@@ -992,7 +992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama', 'Qwen', 'Gemma', 'Mistral', 'Apple Foundation Models'],
     current_hardware_mentioned: ['iPhone (iOS 17+)', 'iPad (iPadOS 17+)', 'Mac con Apple Silicon (M1 o posterior)', 'Apple Vision Pro'],
     leadAnswerBlock:
-      '**Chapper es una app para iPhone y iPad que puedes probar gratis, de [Prevolut Ltd](https://prevolut.uk/products/chapper/), pensada sobre todo como cliente de LM Studio, Ollama, servidor llama.cpp y endpoints compatibles con OpenAI; Chapper Pro cuesta 10,99 € una sola vez y la inferencia en el dispositivo es una compra aparte de 5,99 €.** El nivel gratuito se limita a 20 conversaciones. La web del desarrollador describe la versión 1.4.0, con un modo agente y el paquete Chapper Pro Suite que reúne ambas compras. Si quieres ejecutar un modelo en el teléfono gratis y sin servidor, compara con [PocketPal AI](/es/power-local-llm/pocketpal-ai-review). PromptQuorum no ha probado Chapper.',
+      '**Aviso: no hay ninguna actualización fechada de la app desde el 6 de agosto de 2026 (versión 1.3.1 en el App Store), así que Chapper podría estar sin mantenimiento. Compruébalo antes de depender de ella. El desarrollador indica la versión 1.4.0 sin fecha de lanzamiento.** **Chapper es una app para iPhone y iPad que puedes probar gratis, de [Prevolut Ltd](https://prevolut.uk/products/chapper/), pensada sobre todo como cliente de LM Studio, Ollama, servidor llama.cpp y endpoints compatibles con OpenAI; Chapper Pro cuesta 10,99 € una sola vez y la inferencia en el dispositivo es una compra aparte de 5,99 €.** El nivel gratuito se limita a 20 conversaciones. La web del desarrollador describe la versión 1.4.0, con un modo agente y el paquete Chapper Pro Suite que reúne ambas compras. Si quieres ejecutar un modelo en el teléfono gratis y sin servidor, compara con [PocketPal AI](/es/power-local-llm/pocketpal-ai-review). PromptQuorum no ha probado Chapper.',
     quickAnswerTop: {
       es: {
         question: '¿Chapper es lo mismo que ejecutar un modelo de IA totalmente en el iPhone?',
@@ -1049,7 +1049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Funciones: modo agente (versión 1.4.0), herramientas MCP, el shell aislado «C.A.S.H.», personas, salida JSON estructurada, exportación a TXT, PDF, HTML, Markdown, JSON, CSV y XML, texto a voz y un laboratorio de peticiones API.',
           'Privacidad: según el desarrollador no hace falta cuenta y no se recogen datos; los chats se quedan en el dispositivo o van al servidor que configures, y la sincronización con iCloud es opcional.',
           'Pocas valoraciones: 3,3 de 5 estrellas con 11 valoraciones en el App Store de EE. UU., una muestra demasiado pequeña para sacar conclusiones firmes.',
-          'Última actualización: Prevolut actualizó la política de privacidad y los términos de Chapper el 13 de diciembre de 2026, y su web indica la versión 1.4.0 (sin fecha de lanzamiento). El App Store mostraba la 1.3.1 del 6 de agosto de 2026. La primera versión salió el 31 de marzo de 2026.',
+          'Última actualización fechada de la app: versión 1.3.1 del 6 de agosto de 2026 (App Store). El desarrollador indica la versión 1.4.0 sin fecha de lanzamiento. La primera versión salió el 31 de marzo de 2026.',
         ],
       },
       whatIsChapper: {
@@ -1405,7 +1405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Chapper es una opción con muchas funciones para quien ya usa LM Studio u Ollama y quiere un cliente en Apple: herramientas MCP, modo agente, personas, salida estructurada y varios formatos de exportación. El principal obstáculo es la estructura de precios. El nivel gratuito se detiene en 20 conversaciones, Pro cuesta 10,99 € y los modelos en el dispositivo 5,99 € aparte, mientras que [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) es gratis y [Private LLM](/es/power-local-llm/private-llm-review) cuesta 5,99 € una sola vez. El historial público es corto: primera versión en marzo de 2026 y 11 valoraciones. Si ya tienes un servidor local, prueba primero el nivel gratuito; si quieres chat en el dispositivo con una compra como mucho, empieza por PocketPal AI o Private LLM.',
+          'Chapper es una opción con muchas funciones para quien ya usa LM Studio u Ollama y quiere un cliente en Apple: herramientas MCP, modo agente, personas, salida estructurada y varios formatos de exportación. El principal obstáculo es la estructura de precios. El nivel gratuito se detiene en 20 conversaciones, Pro cuesta 10,99 € y los modelos en el dispositivo 5,99 € aparte, mientras que [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) es gratis y [Private LLM](/es/power-local-llm/private-llm-review) cuesta 5,99 € una sola vez. El historial público es corto: primera versión en marzo de 2026 y 11 valoraciones. Si ya tienes un servidor local, prueba primero el nivel gratuito; si quieres chat en el dispositivo con una compra como mucho, empieza por PocketPal AI o Private LLM. No ha aparecido ninguna actualización fechada desde el 6 de agosto de 2026: comprueba que la app siga mantenida antes de pagar.',
       },
       sources: {
         id: 'sources',
@@ -1467,7 +1467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama', 'Qwen', 'Gemma', 'Mistral', 'Apple Foundation Models'],
     current_hardware_mentioned: ['iPhone (iOS 17+)', 'iPad (iPadOS 17+)', 'Mac Apple Silicon (M1 ou ultérieur)', 'Apple Vision Pro'],
     leadAnswerBlock:
-      '**Chapper est une application iPhone et iPad à essayer gratuitement, éditée par [Prevolut Ltd](https://prevolut.uk/products/chapper/) et conçue surtout comme client de LM Studio, Ollama, llama.cpp et des points de terminaison compatibles OpenAI ; Chapper Pro coûte 10,99 € en une fois et l’inférence sur l’appareil est un achat séparé à 5,99 €.** L’offre gratuite s’arrête à 20 conversations. Le site de l’éditeur décrit la version 1.4.0, avec un mode agent et le pack Chapper Pro Suite qui réunit les deux achats. Pour exécuter un modèle sur votre téléphone gratuitement et sans serveur, comparez avec [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review). PromptQuorum n’a pas testé Chapper.',
+      '**Attention : aucune mise à jour datée de l’application depuis le 6 août 2026 (version 1.3.1 sur l’App Store), Chapper n’est donc peut-être plus maintenue. Vérifiez avant de compter dessus. L’éditeur indique la version 1.4.0 sans date de sortie.** **Chapper est une application iPhone et iPad à essayer gratuitement, éditée par [Prevolut Ltd](https://prevolut.uk/products/chapper/) et conçue surtout comme client de LM Studio, Ollama, llama.cpp et des points de terminaison compatibles OpenAI ; Chapper Pro coûte 10,99 € en une fois et l’inférence sur l’appareil est un achat séparé à 5,99 €.** L’offre gratuite s’arrête à 20 conversations. Le site de l’éditeur décrit la version 1.4.0, avec un mode agent et le pack Chapper Pro Suite qui réunit les deux achats. Pour exécuter un modèle sur votre téléphone gratuitement et sans serveur, comparez avec [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review). PromptQuorum n’a pas testé Chapper.',
     quickAnswerTop: {
       fr: {
         question: 'Chapper revient-elle à faire tourner un modèle d\'IA entièrement sur son iPhone ?',
@@ -1524,7 +1524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Fonctions : mode agent (version 1.4.0), outils MCP, shell isolé « C.A.S.H. », personas, sortie JSON structurée, export en TXT, PDF, HTML, Markdown, JSON, CSV et XML, synthèse vocale et laboratoire de requêtes API.',
           'Confidentialité : selon l’éditeur, aucun compte n’est requis et aucune donnée n’est collectée ; les discussions restent sur l’appareil ou vont au serveur que vous configurez, et la synchronisation iCloud est facultative.',
           'Peu de notes : 3,3 sur 5 pour 11 notes sur l’App Store américain, un échantillon trop petit pour en tirer des conclusions fermes.',
-          'Dernière mise à jour : Prevolut a actualisé la politique de confidentialité et les conditions de Chapper le 13 décembre 2026, et son site indique la version 1.4.0 (sans date de sortie). L’App Store affichait la 1.3.1 du 6 août 2026. La première version date du 31 mars 2026.',
+          'Dernière mise à jour datée de l’application : version 1.3.1 du 6 août 2026 (App Store). L’éditeur indique la version 1.4.0 sans date de sortie. La première version date du 31 mars 2026.',
         ],
       },
       whatIsChapper: {
@@ -1880,7 +1880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Chapper est un choix riche en fonctions si vous utilisez déjà LM Studio ou Ollama et voulez un client Apple : outils MCP, mode agent, personas, sortie structurée et plusieurs formats d’export. Le principal frein est la grille tarifaire. L’offre gratuite s’arrête à 20 conversations, Pro coûte 10,99 € et les modèles sur l’appareil 5,99 € en plus, alors que [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) est gratuite et [Private LLM](/fr/power-local-llm/private-llm-review) coûte 5,99 € une fois. Le recul est faible : première version en mars 2026 et 11 notes. Avec un serveur local, essayez d’abord l’offre gratuite ; pour un chat sur l’appareil avec un achat au plus, commencez par PocketPal AI ou Private LLM.',
+          'Chapper est un choix riche en fonctions si vous utilisez déjà LM Studio ou Ollama et voulez un client Apple : outils MCP, mode agent, personas, sortie structurée et plusieurs formats d’export. Le principal frein est la grille tarifaire. L’offre gratuite s’arrête à 20 conversations, Pro coûte 10,99 € et les modèles sur l’appareil 5,99 € en plus, alors que [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) est gratuite et [Private LLM](/fr/power-local-llm/private-llm-review) coûte 5,99 € une fois. Le recul est faible : première version en mars 2026 et 11 notes. Avec un serveur local, essayez d’abord l’offre gratuite ; pour un chat sur l’appareil avec un achat au plus, commencez par PocketPal AI ou Private LLM. Aucune mise à jour datée n’est parue depuis le 6 août 2026 : vérifiez que l’application est toujours maintenue avant de payer.',
       },
       sources: {
         id: 'sources',
@@ -1942,7 +1942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama', 'Qwen', 'Gemma', 'Mistral', 'Apple Foundation Models'],
     current_hardware_mentioned: ['iPhone(iOS 17以降)', 'iPad(iPadOS 17以降)', 'Apple Silicon Mac(M1以降)', 'Apple Vision Pro'],
     leadAnswerBlock:
-      '**Chapperは[Prevolut Ltd](https://prevolut.uk/products/chapper/)の無料で試せるiPhone・iPadアプリで、主にLM Studio、Ollama、llama.cpp、OpenAI互換エンドポイントのクライアントです。Chapper Proは¥1,500の買い切り、端末上の推論は¥800の別購入です。** 無料版は会話20件までです。開発元のサイトはバージョン1.4.0を紹介しており、エージェントモードと、両方の購入をまとめたChapper Pro Suiteが加わっています。サーバーなしで無料でスマートフォン上のモデルを使いたい場合は[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)と比較してください。PromptQuorumはChapperをテストしていません。',
+      '**警告：2026年8月6日（App Storeのバージョン1.3.1）以降、日付のあるアプリ更新がないため、Chapperは保守されていない可能性があります。利用を前提にする前に確認してください。開発元はバージョン1.4.0を公開日なしで記載しています。** **Chapperは[Prevolut Ltd](https://prevolut.uk/products/chapper/)の無料で試せるiPhone・iPadアプリで、主にLM Studio、Ollama、llama.cpp、OpenAI互換エンドポイントのクライアントです。Chapper Proは¥1,500の買い切り、端末上の推論は¥800の別購入です。** 無料版は会話20件までです。開発元のサイトはバージョン1.4.0を紹介しており、エージェントモードと、両方の購入をまとめたChapper Pro Suiteが加わっています。サーバーなしで無料でスマートフォン上のモデルを使いたい場合は[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)と比較してください。PromptQuorumはChapperをテストしていません。',
     quickAnswerTop: {
       ja: {
         question: 'ChapperはiPhone上でAIモデルを完全に実行することと同じですか?',
@@ -1999,7 +1999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '機能：エージェントモード（1.4.0）、MCPツール、サンドボックスシェル「C.A.S.H.」、ペルソナ、構造化JSON出力、TXT・PDF・HTML・Markdown・JSON・CSV・XMLへの書き出し、読み上げ、APIリクエスト検証ラボ。',
           'プライバシー：開発元はアカウント不要でデータを収集しないと説明しています。チャットは端末内か設定したサーバーにのみ送られ、iCloud同期は任意です。',
           '評価は少数です。米国App Storeで11件、5点中3.3で、強い結論を出すには母数が足りません。',
-          '最新の更新：Prevolutは2026年12月13日にChapperのプライバシーポリシーと利用規約を更新し、サイトにはバージョン1.4.0と記載されています（公開日は未公表）。App Storeの掲載は2026年8月6日の1.3.1でした。初版の公開は2026年3月31日です。',
+          '日付のある最新のアプリ更新：2026年8月6日のバージョン1.3.1（App Store）。開発元はバージョン1.4.0を公開日なしで記載しています。初版の公開は2026年3月31日です。',
         ],
       },
       whatIsChapper: {
@@ -2355,7 +2355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-          'Chapperは、すでにLM StudioやOllamaを使いAppleのクライアントが欲しい人には機能豊富な選択肢です。MCPツール、エージェントモード、ペルソナ、構造化出力、複数の書き出し形式があります。大きな難点は料金体系です。無料版は会話20件まで、Proは¥1,500、端末上モデルは別に¥800かかります。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)は無料、[Private LLM](/ja/power-local-llm/private-llm-review)は¥800の買い切りです。公開実績も短く、初版は2026年3月、評価は11件です。ローカルサーバーがあるならまず無料版を試し、購入1回以内で端末上チャットをしたいならPocketPal AIかPrivate LLMから始めてください。',
+          'Chapperは、すでにLM StudioやOllamaを使いAppleのクライアントが欲しい人には機能豊富な選択肢です。MCPツール、エージェントモード、ペルソナ、構造化出力、複数の書き出し形式があります。大きな難点は料金体系です。無料版は会話20件まで、Proは¥1,500、端末上モデルは別に¥800かかります。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)は無料、[Private LLM](/ja/power-local-llm/private-llm-review)は¥800の買い切りです。公開実績も短く、初版は2026年3月、評価は11件です。ローカルサーバーがあるならまず無料版を試し、購入1回以内で端末上チャットをしたいならPocketPal AIかPrivate LLMから始めてください。2026年8月6日以降、日付のあるアプリ更新は出ていないため、支払う前に保守が続いているか確認してください。',
       },
       sources: {
         id: 'sources',
@@ -2417,7 +2417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama', 'Qwen', 'Gemma', 'Mistral', 'Apple Foundation Models'],
     current_hardware_mentioned: ['iPhone (iOS 17+)', 'iPad (iPadOS 17+)', 'Mac com Apple Silicon (M1 ou posterior)', 'Apple Vision Pro'],
     leadAnswerBlock:
-      '**O Chapper é um app para iPhone e iPad que você pode testar de graça, da [Prevolut Ltd](https://prevolut.uk/products/chapper/), feito principalmente como cliente de LM Studio, Ollama, servidor llama.cpp e endpoints compatíveis com OpenAI; o Chapper Pro custa R$ 59,90 uma única vez e a inferência no aparelho é uma compra separada de R$ 29,90.** A camada gratuita para em 20 conversas. O site do desenvolvedor descreve a versão 1.4.0, com um modo agente e o pacote Chapper Pro Suite, que junta as duas compras. Se você quer rodar um modelo no celular de graça e sem servidor, compare com o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review). A PromptQuorum não testou o Chapper.',
+      '**Atenção: não há atualização datada do app desde 6 de agosto de 2026 (versão 1.3.1 na App Store), então o Chapper pode estar sem manutenção. Verifique antes de depender dele. O desenvolvedor lista a versão 1.4.0 sem data de lançamento.** **O Chapper é um app para iPhone e iPad que você pode testar de graça, da [Prevolut Ltd](https://prevolut.uk/products/chapper/), feito principalmente como cliente de LM Studio, Ollama, servidor llama.cpp e endpoints compatíveis com OpenAI; o Chapper Pro custa R$ 59,90 uma única vez e a inferência no aparelho é uma compra separada de R$ 29,90.** A camada gratuita para em 20 conversas. O site do desenvolvedor descreve a versão 1.4.0, com um modo agente e o pacote Chapper Pro Suite, que junta as duas compras. Se você quer rodar um modelo no celular de graça e sem servidor, compare com o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review). A PromptQuorum não testou o Chapper.',
     quickAnswerTop: {
       pt: {
         question: 'O Chapper é o mesmo que executar um modelo de IA totalmente no iPhone?',
@@ -2474,7 +2474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Recursos: modo agente (versão 1.4.0), ferramentas MCP, o shell isolado "C.A.S.H.", personas, saída JSON estruturada, exportação em TXT, PDF, HTML, Markdown, JSON, CSV e XML, leitura em voz alta e um laboratório de requisições de API.',
           'Privacidade: segundo o desenvolvedor, não é preciso conta e nenhum dado é coletado; as conversas ficam no aparelho ou vão para o servidor que você configurar, e a sincronização com o iCloud é opcional.',
           'Poucas avaliações: 3,3 de 5 estrelas com 11 avaliações na App Store dos EUA, amostra pequena demais para conclusões firmes.',
-          'Última atualização: a Prevolut atualizou a política de privacidade e os termos do Chapper em 13 de dezembro de 2026, e o site indica a versão 1.4.0 (sem data de lançamento). A App Store mostrava a 1.3.1, de 6 de agosto de 2026. A primeira versão saiu em 31 de março de 2026.',
+          'Última atualização datada do app: versão 1.3.1, de 6 de agosto de 2026 (App Store). O desenvolvedor lista a versão 1.4.0 sem data de lançamento. A primeira versão saiu em 31 de março de 2026.',
         ],
       },
       whatIsChapper: {
@@ -2830,7 +2830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O Chapper é uma opção cheia de recursos para quem já usa LM Studio ou Ollama e quer um cliente na Apple: ferramentas MCP, modo agente, personas, saída estruturada e vários formatos de exportação. O principal atrito é a estrutura de preços. A camada grátis para em 20 conversas, o Pro custa R$ 59,90 e os modelos no aparelho mais R$ 29,90, enquanto o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) é grátis e o [Private LLM](/pt/power-local-llm/private-llm-review) custa R$ 29,90 uma vez. O histórico público é curto: primeira versão em março de 2026 e 11 avaliações. Se você já tem um servidor local, teste a camada grátis primeiro; se quer chat no aparelho com no máximo uma compra, comece pelo PocketPal AI ou Private LLM.',
+          'O Chapper é uma opção cheia de recursos para quem já usa LM Studio ou Ollama e quer um cliente na Apple: ferramentas MCP, modo agente, personas, saída estruturada e vários formatos de exportação. O principal atrito é a estrutura de preços. A camada grátis para em 20 conversas, o Pro custa R$ 59,90 e os modelos no aparelho mais R$ 29,90, enquanto o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) é grátis e o [Private LLM](/pt/power-local-llm/private-llm-review) custa R$ 29,90 uma vez. O histórico público é curto: primeira versão em março de 2026 e 11 avaliações. Se você já tem um servidor local, teste a camada grátis primeiro; se quer chat no aparelho com no máximo uma compra, comece pelo PocketPal AI ou Private LLM. Não saiu nenhuma atualização datada desde 6 de agosto de 2026: verifique se o app ainda é mantido antes de pagar.',
       },
       sources: {
         id: 'sources',
@@ -2892,7 +2892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama', 'Qwen', 'Gemma', 'Mistral', 'Apple Foundation Models'],
     current_hardware_mentioned: ['آيفون (iOS 17 فأعلى)', 'آيباد (iPadOS 17 فأعلى)', 'جهاز Mac بمعالج Apple Silicon (M1 أو أحدث)', 'Apple Vision Pro'],
     leadAnswerBlock:
-      '**تطبيق Chapper من [Prevolut Ltd](https://prevolut.uk/products/chapper/) لآيفون وآيباد يمكن تجربته مجانًا، وهو في الأساس عميل لـLM Studio وOllama وخادم llama.cpp والنقاط المتوافقة مع OpenAI؛ سعر Chapper Pro هو 9.99 دولارًا لمرة واحدة، والاستدلال على الجهاز شراء منفصل بسعر 4.99 دولارًا.** تقف الفئة المجانية عند 20 محادثة. يصف موقع المطور الإصدار 1.4.0 الذي يضيف وضع الوكيل وحزمة Chapper Pro Suite التي تجمع الشراءين. إن أردت تشغيل نموذج على هاتفك مجانًا ودون خادم فقارنه بـ[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review). لم تختبر PromptQuorum تطبيق Chapper.',
+      '**تحذير: لا يوجد تحديث مؤرَّخ للتطبيق منذ 6 أغسطس 2026 (الإصدار 1.3.1 في App Store)، لذا قد يكون Chapper غير مصان. تحقق من ذلك قبل الاعتماد عليه. يذكر المطور الإصدار 1.4.0 دون تاريخ إصدار.** **تطبيق Chapper من [Prevolut Ltd](https://prevolut.uk/products/chapper/) لآيفون وآيباد يمكن تجربته مجانًا، وهو في الأساس عميل لـLM Studio وOllama وخادم llama.cpp والنقاط المتوافقة مع OpenAI؛ سعر Chapper Pro هو 9.99 دولارًا لمرة واحدة، والاستدلال على الجهاز شراء منفصل بسعر 4.99 دولارًا.** تقف الفئة المجانية عند 20 محادثة. يصف موقع المطور الإصدار 1.4.0 الذي يضيف وضع الوكيل وحزمة Chapper Pro Suite التي تجمع الشراءين. إن أردت تشغيل نموذج على هاتفك مجانًا ودون خادم فقارنه بـ[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review). لم تختبر PromptQuorum تطبيق Chapper.',
     quickAnswerTop: {
       ar: {
         question: 'هل يعني استخدام Chapper تشغيل نموذج ذكاء اصطناعي بالكامل على آيفون؟',
@@ -2949,7 +2949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الميزات: وضع الوكيل (الإصدار 1.4.0)، وأدوات MCP، وبيئة الأوامر المعزولة «C.A.S.H.»، والشخصيات، ومخرجات JSON منظمة، والتصدير إلى TXT وPDF وHTML وMarkdown وJSON وCSV وXML، وتحويل النص إلى كلام، ومختبر لطلبات API.',
           'الخصوصية: يقول المطور إنه لا يلزم حساب ولا تُجمع بيانات؛ تبقى المحادثات على الجهاز أو تذهب إلى الخادم الذي تضبطه، ومزامنة iCloud اختيارية.',
           'التقييمات قليلة: 3.3 من 5 من 11 تقييمًا في App Store الأمريكي، وهي عينة أصغر من أن تسمح باستنتاجات قوية.',
-          'آخر تحديث: حدّثت Prevolut سياسة خصوصية Chapper وشروطه في 13 ديسمبر 2026، ويذكر موقعها الإصدار 1.4.0 (دون تاريخ إصدار). كانت صفحة App Store تعرض 1.3.1 بتاريخ 6 أغسطس 2026. صدر الإصدار الأول في 31 مارس 2026.',
+          'أحدث تحديث مؤرَّخ للتطبيق: الإصدار 1.3.1 بتاريخ 6 أغسطس 2026 (App Store). يذكر المطور الإصدار 1.4.0 دون تاريخ إصدار. صدر الإصدار الأول في 31 مارس 2026.',
         ],
       },
       whatIsChapper: {
@@ -3305,7 +3305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم النهائي',
         content:
-          'Chapper خيار غني بالميزات لمن يستخدم LM Studio أو Ollama ويريد عميلًا على أجهزة Apple: أدوات MCP ووضع الوكيل والشخصيات والمخرجات المنظمة وعدة صيغ تصدير. العقبة الرئيسية هي بنية الأسعار: تقف الفئة المجانية عند 20 محادثة، وPro بسعر 9.99 دولارًا، والنماذج على الجهاز بـ4.99 دولارًا إضافية، بينما [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) مجاني و[Private LLM](/ar/power-local-llm/private-llm-review) بسعر 4.99 دولارًا لمرة واحدة. والسجل العلني قصير: إصدار أول في مارس 2026 و11 تقييمًا. إن كان لديك خادم محلي فجرّب الفئة المجانية أولًا؛ وإن أردت محادثة على الجهاز بشراء واحد على الأكثر فابدأ بـPocketPal AI أو Private LLM.',
+          'Chapper خيار غني بالميزات لمن يستخدم LM Studio أو Ollama ويريد عميلًا على أجهزة Apple: أدوات MCP ووضع الوكيل والشخصيات والمخرجات المنظمة وعدة صيغ تصدير. العقبة الرئيسية هي بنية الأسعار: تقف الفئة المجانية عند 20 محادثة، وPro بسعر 9.99 دولارًا، والنماذج على الجهاز بـ4.99 دولارًا إضافية، بينما [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) مجاني و[Private LLM](/ar/power-local-llm/private-llm-review) بسعر 4.99 دولارًا لمرة واحدة. والسجل العلني قصير: إصدار أول في مارس 2026 و11 تقييمًا. إن كان لديك خادم محلي فجرّب الفئة المجانية أولًا؛ وإن أردت محادثة على الجهاز بشراء واحد على الأكثر فابدأ بـPocketPal AI أو Private LLM. لم يظهر أي تحديث مؤرَّخ للتطبيق منذ 6 أغسطس 2026، لذا تأكد من استمرار صيانته قبل الدفع.',
       },
       sources: {
         id: 'sources',
@@ -3367,7 +3367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama', 'Qwen', 'Gemma', 'Mistral', 'Apple Foundation Models'],
     current_hardware_mentioned: ['iPhone(iOS 17及以上)', 'iPad(iPadOS 17及以上)', 'Apple Silicon Mac(M1或更新)', 'Apple Vision Pro'],
     leadAnswerBlock:
-      '**Chapper是[Prevolut Ltd](https://prevolut.uk/products/chapper/)开发的一款可免费试用的iPhone和iPad应用，主要是LM Studio、Ollama、llama.cpp服务器和OpenAI兼容端点的客户端；Chapper Pro一次性9.99美元，设备端推理需另购，4.99美元。** 免费版限20个对话。开发者网站介绍了1.4.0版本，新增智能体模式，以及捆绑两项购买的Chapper Pro Suite。想在手机上免费、无需服务器运行模型，可对比[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)。PromptQuorum未测试过Chapper。',
+      '**警告：自2026年8月6日（App Store上的1.3.1版本）以来没有标注日期的应用更新，Chapper可能已无人维护。依赖它之前请先确认。开发者列出了1.4.0版本，但未给出发布日期。** **Chapper是[Prevolut Ltd](https://prevolut.uk/products/chapper/)开发的一款可免费试用的iPhone和iPad应用，主要是LM Studio、Ollama、llama.cpp服务器和OpenAI兼容端点的客户端；Chapper Pro一次性9.99美元，设备端推理需另购，4.99美元。** 免费版限20个对话。开发者网站介绍了1.4.0版本，新增智能体模式，以及捆绑两项购买的Chapper Pro Suite。想在手机上免费、无需服务器运行模型，可对比[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)。PromptQuorum未测试过Chapper。',
     quickAnswerTop: {
       zh: {
         question: '使用Chapper是否等同于在iPhone上完全运行AI模型?',
@@ -3424,7 +3424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '功能：智能体模式（1.4.0版）、MCP工具、沙盒Shell“C.A.S.H.”、人设、结构化JSON输出、导出为TXT、PDF、HTML、Markdown、JSON、CSV、XML、语音朗读和API请求调试工具。',
           '隐私：开发者称无需账户、不收集数据；对话留在设备上或发往您配置的服务器，iCloud同步为可选。',
           '评分很少：美国区App Store共11条评分，3.3/5，样本太小，难以下定论。',
-          '最新更新：Prevolut于2026年12月13日更新了Chapper隐私政策和使用条款，网站列出1.4.0版本（未公布发布日期）。App Store页面显示的是2026年8月6日的1.3.1。首个版本于2026年3月31日发布。',
+          '最近一次有日期的应用更新：2026年8月6日的1.3.1版本（App Store）。开发者列出了1.4.0版本，但未给出发布日期。首个版本于2026年3月31日发布。',
         ],
       },
       whatIsChapper: {
@@ -3780,7 +3780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          '对已在用LM Studio或Ollama、想要Apple客户端的读者，Chapper功能丰富：MCP工具、智能体模式、人设、结构化输出和多种导出格式。主要阻力是价格结构：免费版限20个对话，Pro为9.99美元，设备端模型再加4.99美元，而[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)免费，[Private LLM](/zh/power-local-llm/private-llm-review)一次性4.99美元。公开记录也短：2026年3月首发，11条评分。已有本地服务器的读者可先试免费版；想最多购买一次就做设备端聊天的读者，可从PocketPal AI或Private LLM开始。',
+          '对已在用LM Studio或Ollama、想要Apple客户端的读者，Chapper功能丰富：MCP工具、智能体模式、人设、结构化输出和多种导出格式。主要阻力是价格结构：免费版限20个对话，Pro为9.99美元，设备端模型再加4.99美元，而[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)免费，[Private LLM](/zh/power-local-llm/private-llm-review)一次性4.99美元。公开记录也短：2026年3月首发，11条评分。已有本地服务器的读者可先试免费版；想最多购买一次就做设备端聊天的读者，可从PocketPal AI或Private LLM开始。自2026年8月6日以来没有出现标注日期的应用更新，付费前请确认应用仍在维护。',
       },
       sources: {
         id: 'sources',
@@ -3842,7 +3842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Llama', 'Qwen', 'Gemma', 'Mistral', 'Apple Foundation Models'],
     current_hardware_mentioned: ['iPhone(iOS 17 이상)', 'iPad(iPadOS 17 이상)', 'Apple Silicon Mac(M1 이상)', 'Apple Vision Pro'],
     leadAnswerBlock:
-      '**Chapper는 [Prevolut Ltd](https://prevolut.uk/products/chapper/)가 만든 무료 체험이 가능한 iPhone·iPad 앱으로, 주로 LM Studio, Ollama, llama.cpp 서버, OpenAI 호환 엔드포인트의 클라이언트입니다. Chapper Pro는 9.99달러 일회성 구매이며 기기 내 추론은 4.99달러 별도 구매입니다.** 무료 등급은 대화 20개까지입니다. 개발사 웹사이트는 에이전트 모드와 두 구매를 묶은 Chapper Pro Suite가 추가된 1.4.0 버전을 소개합니다. 서버 없이 휴대폰에서 무료로 모델을 실행하려면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)와 비교해 보십시오. PromptQuorum은 Chapper를 테스트하지 않았습니다.',
+      '**경고: 2026년 8월 6일(App Store의 1.3.1 버전) 이후 날짜가 표기된 앱 업데이트가 없으므로 Chapper는 유지보수가 중단되었을 수 있습니다. 의존하기 전에 확인하세요. 개발사는 1.4.0 버전을 출시일 없이 표기하고 있습니다.** **Chapper는 [Prevolut Ltd](https://prevolut.uk/products/chapper/)가 만든 무료 체험이 가능한 iPhone·iPad 앱으로, 주로 LM Studio, Ollama, llama.cpp 서버, OpenAI 호환 엔드포인트의 클라이언트입니다. Chapper Pro는 9.99달러 일회성 구매이며 기기 내 추론은 4.99달러 별도 구매입니다.** 무료 등급은 대화 20개까지입니다. 개발사 웹사이트는 에이전트 모드와 두 구매를 묶은 Chapper Pro Suite가 추가된 1.4.0 버전을 소개합니다. 서버 없이 휴대폰에서 무료로 모델을 실행하려면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)와 비교해 보십시오. PromptQuorum은 Chapper를 테스트하지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Chapper를 사용하는 것이 iPhone에서 AI 모델을 완전히 실행하는 것과 같은가요?',
@@ -3899,7 +3899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '기능: 에이전트 모드(1.4.0), MCP 도구, 샌드박스 셸 "C.A.S.H.", 페르소나, 구조화된 JSON 출력, TXT·PDF·HTML·Markdown·JSON·CSV·XML 내보내기, 음성 읽기, API 요청 실험실.',
           '개인정보: 개발사는 계정이 필요 없고 데이터를 수집하지 않는다고 밝힙니다. 대화는 기기에 남거나 설정한 서버로만 전송되며 iCloud 동기화는 선택 사항입니다.',
           '평점은 적습니다. 미국 App Store 11건, 5점 만점에 3.3으로 확실한 결론을 내리기에는 표본이 작습니다.',
-          '최신 업데이트: Prevolut는 2026년 12월 13일 Chapper 개인정보 처리방침과 약관을 갱신했으며 웹사이트에는 1.4.0 버전이 안내되어 있습니다(출시일 미공개). App Store 페이지에는 2026년 8월 6일의 1.3.1이 표시되었습니다. 첫 버전은 2026년 3월 31일에 나왔습니다.',
+          '날짜가 확인되는 최신 앱 업데이트: 2026년 8월 6일의 1.3.1 버전(App Store). 개발사는 1.4.0 버전을 출시일 없이 표기하고 있습니다. 첫 버전은 2026년 3월 31일에 출시되었습니다.',
         ],
       },
       whatIsChapper: {
@@ -4255,7 +4255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '총평',
         content:
-          'Chapper는 이미 LM Studio나 Ollama를 쓰며 Apple 클라이언트를 원하는 분에게 기능이 많은 선택지입니다. MCP 도구, 에이전트 모드, 페르소나, 구조화 출력, 여러 내보내기 형식을 갖췄습니다. 가장 큰 걸림돌은 가격 구조입니다. 무료 등급은 대화 20개까지이고 Pro는 9.99달러, 기기 내 모델은 4.99달러가 추가되는 반면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)는 무료이고 [Private LLM](/ko/power-local-llm/private-llm-review)은 4.99달러 일회성입니다. 공개 이력도 짧아 첫 버전이 2026년 3월, 평점이 11건입니다. 로컬 서버가 있다면 무료 등급부터 써 보고, 최대 한 번의 구매로 기기 내 채팅을 원한다면 PocketPal AI나 Private LLM부터 시작하십시오.',
+          'Chapper는 이미 LM Studio나 Ollama를 쓰며 Apple 클라이언트를 원하는 분에게 기능이 많은 선택지입니다. MCP 도구, 에이전트 모드, 페르소나, 구조화 출력, 여러 내보내기 형식을 갖췄습니다. 가장 큰 걸림돌은 가격 구조입니다. 무료 등급은 대화 20개까지이고 Pro는 9.99달러, 기기 내 모델은 4.99달러가 추가되는 반면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)는 무료이고 [Private LLM](/ko/power-local-llm/private-llm-review)은 4.99달러 일회성입니다. 공개 이력도 짧아 첫 버전이 2026년 3월, 평점이 11건입니다. 로컬 서버가 있다면 무료 등급부터 써 보고, 최대 한 번의 구매로 기기 내 채팅을 원한다면 PocketPal AI나 Private LLM부터 시작하십시오. 2026년 8월 6일 이후 날짜가 표기된 앱 업데이트가 나오지 않았으므로 결제 전에 유지보수 여부를 확인하세요.',
       },
       sources: {
         id: 'sources',
