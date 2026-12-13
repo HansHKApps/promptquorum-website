@@ -11,32 +11,34 @@ export const app: ToolRecord = {
   categories: ['document-pdf-chat'],
   interfaces: ['web'],
   locality: 'hybrid',
-  platforms: ['web'],
-  worksWith: ['Ollama'],
-  engine: 'external',
-  license: 'Apache 2.0',
-  price: 'freemium',
-  hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // per github.com/QuivrHQ/quivr README: only prerequisite stated is Python 3.10+; no RAM/GPU minimum documented for the self-hosted stack, and hardware depends on the connected LLM backend (Ollama, etc.). Verified 2026-09-13
-  stars: 39500,
+  platforms: ['linux', 'mac', 'selfhosted'],
+  worksWith: [],
+  engine: 'builtin',
+  license: 'MIT',
+  price: 'free',
+  installEffort: 'terminal-setup',
+  installEvidence: 'README and docs, read 2026-12-13: git clone + make dev with Docker Compose, or release Compose bundle with setup.py',
+  hardware: { ramGb: 16, vramGb: null, cpuOnly: true }, // docs.quivr.thevibecompany.co/operate/install: single-machine bundle, start with 16 GiB RAM and four vCPUs; text embeddings run on CPU. Verified 2026-12-13
+  stars: 39692,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['docs'],
-  url: 'github.com/QuivrHQ/quivr',
+  url: 'github.com/The-Vibe-Company/quivr',
   tagline: {
-    en: 'Self-hosted personal knowledge assistant',
-    de: 'Selbst gehosteter persönlicher Wissensassistent',
-    fr: 'Assistant de connaissance personnelle auto-hébergé',
-    ja: 'セルフホスト型個人知識アシスタント',
-    zh: '自托管的个人知识助手',
-    es: 'Asistente de conocimiento personal autoalojado',
-    pt: 'Assistente de conhecimento pessoal auto-hospedado',
-    ar: 'مساعد معرفة شخصي مستضاف ذاتياً',
-    ko: '셀프호스팅 개인 지식 어시스턴트',
+    en: 'Self-hosted search and alerts engine for documents',
+    de: 'Selbst gehostete Engine für Dokumentsuche und Alerts',
+    fr: 'Moteur auto-hébergé de recherche et d\'alertes documentaires',
+    ja: '自前ホスト型の文書検索・アラートエンジン',
+    zh: '自托管的文档搜索与提醒引擎',
+    es: 'Motor autoalojado de búsqueda y alertas de documentos',
+    pt: 'Motor auto-hospedado de busca e alertas de documentos',
+    ar: 'محرك مستضاف ذاتياً للبحث في المستندات والتنبيهات',
+    ko: '자체 호스팅 문서 검색·알림 엔진',
   },
   reviewSlug: 'quivr-self-hosted-knowledge-assistant-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
-  compare: { localLlm: true, multiFormat: true },
+  // Comparison attributes: verified against the project's docs on 2026-12-13 (V2); a missing key = not stated there, never false.
+  compare: { multiFormat: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-12', // GitHub API (latest commit; latest release v2.29.1 2026-12-10), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/The-Vibe-Company/quivr',
 }
