@@ -1,0 +1,283 @@
+
+## 2026-12-13 (vs origin/main)
+- A local model removes the model provider as a recipient of your prompts but does not fix prompt injection, over-scoped credentials, or a missing audit trail
+- agentic-identity-definition
+- A self-hosted model removes the model provider as a recipient of your prompts and keeps data internal — it does not fix prompt injection, over-scoped credentials, or a missing audit trail, which are the larger risks.
+- We know of no dedicated agentic-AI-identity statute yet — this is currently an engineering and architecture problem, not primarily a compliance one, though EU financial-services and critical-infrastructure deployments face real overlapping-regime pressure (see Jurisdiction Notes).
+- agentic-identity-definition
+- What Is Agentic AI Identity Security?
+- **Agentic AI identity security means giving every AI agent its own identity, limiting what that identity may do for each task, and being able to trace each action back to the person who authorized it.** Agentic identity and access management (agentic IAM), also called agentic access management, is t
+- The wording is used in two ways. This guide covers securing the identities of AI agents. Vendors also use "agentic AI for identity security" for the reverse: agents that help an identity team, for example by preparing access reviews or triaging alerts. Those helper agents need the same controls, bec
+- Agentic AI identity security gives each AI agent its own identity, limits its access per task and keeps every action traceable to an authorizing person.
+- Five failure modes are the ones to design against first once an agent gets write access. They compound — an over-scoped credential plus a missing audit trail turns a contained incident into an untraceable one.
+- The typical risk pattern is not one dramatic failure — it is an over-scoped credential, a static key, and no audit trail all present at once, so a single injected instruction has room to turn into an untraceable privileged action.
+- Non-human identities already outnumber human identities by a wide margin in most enterprise environments — this is a widely reported industry pattern across security vendors and practitioner surveys, not a single measured figure this article is citing, and the ratio varies by organization. What is c
+- Six controls do much of the work of reducing agent blast radius. None of them is sufficient alone — they compound the same way the threat model\'s failure modes do.
+- What NIST, OWASP and the MCP Specification Say
+- **[NIST proposed ten design tenets for agent identity](https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems) on October 27, 2026.** Among them: agents have their own identity and lifecycle, delegated scopes only narrow as work passes to sub-agents, access
+- **[OWASP lists identity and privilege abuse as ASI03](https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/)** in its Top 10 for Agentic Applications. Its examples include inherited permissions between agents and an approval that is still used after the user\'s rights
+- **[The MCP authorization specification](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization) is optional for implementations.** Where it is used, a protected MCP server acts as an OAuth 2.1 resource server, clients must send resource indicators, and the server must check tha
+- **Running the agent\'s model on self-hosted infrastructure removes the model provider as a recipient of your prompts and keeps prompts and outputs inside the organization\'s own network — it does not fix the identity and access problem this article is about.** A security-literate reader will discoun
+- We know of no statute dedicated to identity and access for AI agents. In the United States, we know of no federal agentic-AI statute — this is currently an engineering and architecture problem rather than a compliance one in the US context, and the controls in this guide apply regardless of eventual
+- **European Union:** NIS2, DORA (for financial entities) and the AI Act can apply at the same time. The 2026 AI Act amendment (Regulation (EU) 2026/1744) moved the high-risk obligations to December 2, 2027 for stand-alone systems and August 2, 2028 for systems built into products.
+- **China:** the cyberspace regulator, the NDRC and the industry ministry [issued implementation guidelines for AI agents](https://english.www.gov.cn/news/202605/08/content_WS69fde8e2c6d00ca5f9a0ad49.html) in May 2026, alongside existing rules on data, algorithms and AI content labeling.
+- **Japan:** version 1.2 of the voluntary [AI Guidelines for Business](https://www.soumu.go.jp/main_content/001064299.pdf) (March 31, 2026) adds AI agents, including appropriate permissions and human judgment.
+- **South Korea:** the AI Basic Act has been in force since January 22, 2026; personal data handled by agents remains subject to PIPA.
+- **Gulf:** Regulation 10 under the DIFC data protection law covers autonomous and semi-autonomous systems inside that financial centre; Saudi Arabia\'s PDPL applies to personal data an agent processes.
+- No, not by itself. A self-hosted model removes the model provider as a recipient of your prompts and keeps data internal, but it does not fix prompt injection, over-scoped credentials, or a missing audit trail — those are identity and architecture problems that exist identically regardless of where 
+- Can existing IAM tools handle AI agents, or is a separate platform needed?
+- It depends on what your current identity platform can do per agent. Check five things: a separate identity for each agent, short-lived credentials without a stored secret, scopes that narrow on delegation, revocation during a running task, and logs that name the authorizing person. If it cannot do t
+- What is agentic access management and how does it limit privilege escalation?
+- Agentic access management decides what an agent may reach, for which task and for how long. It limits escalation by giving sub-agents less authority than their parent, checking each tool call at runtime instead of only at login, and requiring approval for high-privilege actions. It cannot fully stop
+- How can an AI agent log in to a service without seeing the password?
+- Prefer a delegated token over a password: the agent receives a narrow, short-lived token for one service. Where only a password login exists, let a vault or credential broker fill it in outside the model context, so the secret never appears in prompts, tool results or logs. Treat the resulting sessi
+- Ein lokales Modell nimmt den Modellanbieter als Empfänger Ihrer Prompts aus dem Spiel, behebt aber nicht Prompt Injection, überprivilegierte Zugangsdaten oder einen fehlenden Audit-Trail
+- agentic-identity-definition
+- Ein selbst gehostetes Modell nimmt den Modellanbieter als Empfänger Ihrer Prompts aus dem Spiel und hält Daten intern — es behebt weder Prompt Injection noch überprivilegierte Zugangsdaten noch einen fehlenden Audit-Trail, das sind die größeren Risiken.
+- Wir kennen noch kein eigenes Gesetz für Agentic-AI-Identität — aktuell ist das primär ein Engineering- und Architekturproblem, kein Compliance-Problem, auch wenn EU-Bereitstellungen im Finanzsektor und bei kritischer Infrastruktur durch überlappende Regelwerke unter echtem praktischen Druck stehen (
+- agentic-identity-definition
+- Was ist Identitätssicherheit für agentische KI?
+- **Identitätssicherheit für agentische KI bedeutet: Jeder KI-Agent erhält eine eigene Identität, ihre Rechte werden pro Aufgabe begrenzt, und jede Aktion lässt sich auf die autorisierende Person zurückführen.** Agentic IAM (auch Agentic Access Management) ist die Technik dahinter: Sie registriert Age
+- Der Begriff wird in zwei Richtungen verwendet. Dieser Leitfaden behandelt die Absicherung der Identitäten von KI-Agenten. Anbieter meinen mit „agentischer KI für die Identitätssicherheit“ auch das Umgekehrte: Agenten, die ein Identity-Team unterstützen, etwa bei Zugriffsprüfungen oder der Sichtung v
+- Identitätssicherheit für agentische KI gibt jedem KI-Agenten eine eigene Identität, begrenzt seinen Zugriff pro Aufgabe und hält jede Aktion auf eine autorisierende Person rückführbar.
+- Sobald ein Agent Schreibzugriff erhält, sollten Sie zuerst gegen fünf Fehlermuster absichern. Sie verstärken sich gegenseitig — überprivilegierte Zugangsdaten plus fehlender Audit-Trail machen aus einem eingrenzbaren Vorfall einen nicht mehr nachvollziehbaren.
+- Das typische Risikomuster ist kein einzelner dramatischer Ausfall — es entsteht, weil überprivilegierte Zugangsdaten, ein statischer Schlüssel und ein fehlender Audit-Trail gleichzeitig vorliegen, sodass eine einzelne injizierte Anweisung genug Spielraum hat, um zu einer nicht mehr nachvollziehbaren
+- Non-Human Identities übersteigen die Zahl menschlicher Identitäten in den meisten Unternehmensumgebungen bereits deutlich — ein weit verbreitetes Beobachtungsmuster über Sicherheitsanbieter und Praxisbefragungen hinweg, keine einzelne gemessene Kennzahl, die dieser Artikel zitiert, und das Verhältni
+- Sechs Kontrollen leisten einen großen Teil der Arbeit, um den Agent-Blast-Radius zu verkleinern. Keine davon reicht allein — sie verstärken sich gegenseitig, genau wie die Fehlermuster des Bedrohungsmodells.
+- Was NIST, OWASP und die MCP-Spezifikation sagen
+- **[Das NIST hat am 27. Oktober 2026 zehn Gestaltungsprinzipien für Agenten-Identitäten vorgeschlagen](https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems).** Dazu gehören: eine eigene Identität mit eigenem Lebenszyklus, beim Weiterreichen an Unteragenten
+- **[OWASP führt den Missbrauch von Identitäten und Rechten als ASI03](https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/)** in den Top 10 für agentische Anwendungen. Beispiele sind vererbte Rechte zwischen Agenten und eine Freigabe, die noch genutzt wird, obwohl sic
+- **[Die MCP-Autorisierungsspezifikation](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization) ist für Implementierungen optional.** Wird sie genutzt, arbeitet ein geschützter MCP-Server als OAuth-2.1-Resource-Server, Clients müssen Resource Indicators senden, und der Server m
+- **Das Modell eines Agenten auf selbst gehosteter Infrastruktur zu betreiben, nimmt den Modellanbieter als Empfänger Ihrer Prompts aus dem Spiel und hält Prompts und Ausgaben im eigenen Netzwerk — es löst nicht das Identity- und Access-Problem, um das es in diesem Artikel geht.** Ein sicherheitserfah
+- Für in der EU tätige Unternehmen im Finanzsektor oder bei kritischer Infrastruktur können sich bei einem Agent-Deployment drei Regelwerke gleichzeitig überschneiden. **NIS2** verlangt Vorfallmeldung, Lieferkettensicherheit und — für in den Anwendungsbereich fallende Einrichtungen — persönliche Veran
+- Zum Zeitplan: Die Änderung des AI Act von 2026 (Verordnung (EU) 2026/1744) hat die Hochrisiko-Pflichten auf den 2. Dezember 2027 für eigenständige Systeme und auf den 2. August 2028 für in Produkte eingebaute Systeme verschoben.
+- **USA:** Wir kennen kein Bundesgesetz speziell für KI-Agenten; die NIST-Prinzipien sind freiwillig.
+- **China:** Cyberspace-Behörde, NDRC und Industrieministerium haben im Mai 2026 [Umsetzungsleitlinien für KI-Agenten veröffentlicht](https://english.www.gov.cn/news/202605/08/content_WS69fde8e2c6d00ca5f9a0ad49.html), zusätzlich zu den Regeln für Daten, Algorithmen und die Kennzeichnung von KI-Inhalte
+- **Japan:** Version 1.2 der freiwilligen [KI-Leitlinien für Unternehmen](https://www.soumu.go.jp/main_content/001064299.pdf) (31. März 2026) behandelt neu auch KI-Agenten, einschließlich angemessener Berechtigungen und menschlichen Urteils.
+- **Südkorea:** Das AI Basic Act gilt seit dem 22. Januar 2026; für personenbezogene Daten, die Agenten verarbeiten, gilt weiterhin das Datenschutzgesetz PIPA.
+- **Golfregion:** Regulation 10 zum Datenschutzgesetz des DIFC erfasst autonome und teilautonome Systeme in diesem Finanzzentrum; in Saudi-Arabien gilt das PDPL für personenbezogene Daten, die ein Agent verarbeitet.
+- Nein, nicht allein. Ein selbst gehostetes Modell nimmt den Modellanbieter als Empfänger Ihrer Prompts aus dem Spiel und hält Daten intern, löst aber nicht Prompt Injection, überprivilegierte Zugangsdaten oder einen fehlenden Audit-Trail — das sind Identity- und Architekturprobleme, die unabhängig da
+- Ja, sobald der Agent personenbezogene Daten verarbeitet, ist die DSGVO zu beachten, unter anderem Art. 32 (Sicherheit der Verarbeitung) und, wenn ein Dienstleister die Daten in Ihrem Auftrag verarbeitet, Art. 28. Der IT-Grundschutz des BSI kann als Orientierung für die Maßnahmen dienen. Ein selbst g
+- Ja — gerade weil Mittelstandsunternehmen seltener ein dediziertes IAM-Team haben, das NHI-Provisionierung so streng prüft wie Onboarding von Menschen. Kurzlebige Zugangsdaten und Least Privilege lassen sich unabhängig von der Unternehmensgröße umsetzen; entscheidend ist, mit dem ersten Agenten mit S
+- Reichen vorhandene IAM-Werkzeuge für KI-Agenten, oder braucht es eine eigene Plattform?
+- Das hängt davon ab, was Ihre Identitätsplattform pro Agent kann. Prüfen Sie fünf Punkte: eigene Identität je Agent, kurzlebige Zugangsdaten ohne gespeichertes Geheimnis, bei Delegation enger werdende Rechte, Entzug während einer laufenden Aufgabe und Protokolle mit der autorisierenden Person. Fehlt 
+- Was ist Agentic Access Management und wie begrenzt es Rechteausweitung?
+- Agentic Access Management entscheidet, was ein Agent für welche Aufgabe und wie lange erreichen darf. Es begrenzt Rechteausweitung, indem Unteragenten weniger Befugnis erhalten als ihr Auftraggeber, jeder Tool-Aufruf zur Laufzeit geprüft wird und hoch privilegierte Aktionen eine Freigabe brauchen. D
+- Wie meldet sich ein KI-Agent an, ohne das Passwort zu sehen?
+- Bevorzugen Sie ein delegiertes Token statt eines Passworts: Der Agent erhält ein eng begrenztes, kurzlebiges Token für einen Dienst. Gibt es nur eine Passwortanmeldung, trägt ein Tresor oder Credential Broker die Daten außerhalb des Modellkontexts ein, sodass das Geheimnis nie in Prompts, Tool-Ergeb
+- Un modèle local évite que le fournisseur du modèle reçoive vos prompts mais ne corrige ni l\'injection de prompt, ni des identifiants trop permissifs, ni une piste d\'audit absente
+- agentic-identity-definition
+- Normes et recommandations
+- Un modèle auto-hébergé évite que le fournisseur du modèle reçoive vos prompts et garde les données en interne — il ne corrige ni l\'injection de prompt, ni des identifiants trop permissifs, ni une piste d\'audit absente, qui restent les risques principaux.
+- Nous ne connaissons encore aucun texte dédié à l\'identité de l\'IA agentique — c\'est aujourd\'hui avant tout un problème d\'ingénierie et d\'architecture, pas de conformité, même si les déploiements dans les services financiers et les infrastructures critiques en UE subissent une vraie pression li
+- agentic-identity-definition
+- Qu\'est-ce que la sécurité des identités pour l\'IA agentique ?
+- **La sécurité des identités pour l\'IA agentique consiste à donner à chaque agent sa propre identité, à limiter ses droits pour chaque tâche et à pouvoir rattacher chaque action à la personne qui l\'a autorisée.** L\'IAM agentique (ou gestion des accès agentique) assure ce travail : enregistrer les 
+- L\'expression a deux sens. Ce guide traite la protection des identités des agents IA. Les éditeurs parlent aussi d\'« IA agentique pour la sécurité des identités » à l\'inverse : des agents qui aident l\'équipe identité, par exemple pour les revues d\'accès ou le tri des alertes. Ces agents ont beso
+- La sécurité des identités pour l\'IA agentique donne à chaque agent sa propre identité, limite ses accès par tâche et garde chaque action rattachable à une personne autorisatrice.
+- Dès qu\'un agent obtient un accès en écriture, cinq modes de défaillance sont à traiter en priorité. Ils se combinent — un identifiant trop permissif plus une piste d\'audit absente transforme un incident contenu en un incident intraçable.
+- Le schéma de risque typique n\'est pas une défaillance spectaculaire unique — il résulte d\'un identifiant trop permissif, d\'une clé statique et d\'une piste d\'audit absente réunis en même temps, laissant à une simple instruction injectée assez de marge pour devenir une action privilégiée intraçab
+- Les identités non humaines dépassent déjà largement le nombre d\'identités humaines dans la plupart des environnements d\'entreprise — un constat largement rapporté par les éditeurs de sécurité et les enquêtes de terrain, pas un chiffre précis que cet article cite, et le ratio varie selon les organi
+- Six contrôles font une grande partie du travail pour réduire le rayon d\'impact d\'un agent. Aucun ne suffit isolément — ils se combinent, comme les modes de défaillance du modèle de menace.
+- Ce que disent le NIST, l\'OWASP et la spécification MCP
+- **[Le NIST a proposé dix principes de conception pour l\'identité des agents](https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems) le 27 octobre 2026.** Parmi eux : une identité et un cycle de vie propres à l\'agent, des droits qui ne peuvent que se rédu
+- **[L\'OWASP classe l\'abus d\'identité et de privilèges en ASI03](https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/)** dans son Top 10 des applications agentiques. Exemples : des droits hérités entre agents ou une autorisation encore utilisée alors que les droits 
+- **[La spécification d\'autorisation MCP](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization) est facultative pour les implémentations.** Lorsqu\'elle est utilisée, un serveur MCP protégé agit comme serveur de ressources OAuth 2.1, les clients doivent envoyer des indicateurs
+- **Faire tourner le modèle de l\'agent sur une infrastructure auto-hébergée évite que le fournisseur du modèle reçoive vos prompts et garde les invites et sorties dans le réseau de l\'organisation — cela ne résout pas le problème d\'identité et d\'accès qui est le sujet de cet article.** Un lecteur a
+- Pour une entreprise opérant dans l\'UE dans les services financiers ou les infrastructures critiques, trois régimes peuvent se superposer sur un déploiement d\'agent. **NIS2** impose le signalement d\'incidents, la sécurité de la chaîne d\'approvisionnement et, pour les entités concernées, une respo
+- Calendrier : la modification de l\'AI Act de 2026 (règlement (UE) 2026/1744) a reporté les obligations à haut risque au 2 décembre 2027 pour les systèmes autonomes et au 2 août 2028 pour ceux intégrés à des produits.
+- **États-Unis :** nous ne connaissons pas de loi fédérale propre aux agents IA ; les principes du NIST sont volontaires.
+- **Chine :** le régulateur du cyberespace, la NDRC et le ministère de l\'Industrie ont [publié en mai 2026 des lignes de mise en œuvre sur les agents IA](https://english.www.gov.cn/news/202605/08/content_WS69fde8e2c6d00ca5f9a0ad49.html), en plus des règles sur les données, les algorithmes et le marqu
+- **Japon :** la version 1.2 des [lignes directrices IA pour les entreprises](https://www.soumu.go.jp/main_content/001064299.pdf), non contraignantes (31 mars 2026), traite désormais des agents IA, dont les permissions appropriées et le jugement humain.
+- **Corée du Sud :** l\'AI Basic Act est en vigueur depuis le 22 janvier 2026 ; la loi PIPA continue de s\'appliquer aux données personnelles traitées par des agents.
+- **Golfe :** la Regulation 10 de la loi sur la protection des données du DIFC couvre les systèmes autonomes et semi-autonomes dans ce centre financier ; en Arabie saoudite, la PDPL s\'applique aux données personnelles traitées par un agent.
+- Non, pas à lui seul. Un modèle auto-hébergé évite que le fournisseur du modèle reçoive vos prompts et garde les données en interne, mais ne corrige ni l\'injection de prompt, ni des identifiants trop permissifs, ni une piste d\'audit absente — ce sont des problèmes d\'identité et d\'architecture ide
+- Les outils IAM existants suffisent-ils pour les agents IA, ou faut-il une plateforme dédiée ?
+- Cela dépend de ce que votre plateforme d\'identité sait faire par agent. Vérifiez cinq points : une identité distincte par agent, des identifiants courts sans secret stocké, des droits qui se réduisent à la délégation, une révocation pendant une tâche en cours et des journaux nommant la personne aut
+- Qu\'est-ce que la gestion des accès agentique et comment limite-t-elle l\'élévation de privilèges ?
+- Elle détermine ce qu\'un agent peut atteindre, pour quelle tâche et pendant combien de temps. Elle limite l\'élévation en donnant aux sous-agents moins d\'autorité qu\'à leur parent, en contrôlant chaque appel d\'outil à l\'exécution et en exigeant une validation pour les actions sensibles. Elle n\'
+- Comment un agent IA peut-il se connecter à un service sans voir le mot de passe ?
+- Préférez un jeton délégué à un mot de passe : l\'agent reçoit un jeton étroit et de courte durée pour un seul service. S\'il n\'existe qu\'une connexion par mot de passe, un coffre-fort ou courtier d\'identifiants le saisit hors du contexte du modèle, afin que le secret n\'apparaisse ni dans les pro
+- Un modelo local evita que el proveedor del modelo reciba tus prompts, pero no corrige la inyección de prompts, credenciales con permisos excesivos ni la falta de registro de auditoría
+- agentic-identity-definition
+- Un modelo autoalojado evita que el proveedor del modelo reciba tus prompts y mantiene los datos internos — no corrige la inyección de prompts, credenciales con permisos excesivos ni la falta de registro de auditoría, que son los riesgos mayores.
+- No conocemos aún ninguna ley dedicada a la identidad de la IA agéntica — hoy es principalmente un problema de ingeniería y arquitectura, no de cumplimiento normativo, aunque los despliegues en servicios financieros e infraestructura crítica en la UE enfrentan presión real por la superposición de mar
+- agentic-identity-definition
+- ¿Qué es la seguridad de identidad para la IA agéntica?
+- **La seguridad de identidad para la IA agéntica consiste en dar a cada agente de IA su propia identidad, limitar lo que puede hacer en cada tarea y poder relacionar cada acción con la persona que la autorizó.** La gestión de identidad y acceso agéntica (IAM agéntica) es la maquinaria que lo hace: re
+- La expresión se usa en dos sentidos. Esta guía trata cómo proteger las identidades de los agentes de IA. Los proveedores también llaman «IA agéntica para la seguridad de identidad» a lo contrario: agentes que ayudan al equipo de identidad, por ejemplo preparando revisiones de acceso o clasificando a
+- La seguridad de identidad para la IA agéntica da a cada agente su propia identidad, limita su acceso por tarea y mantiene cada acción atribuible a una persona autorizante.
+- Cuando un agente obtiene acceso de escritura, hay cinco modos de fallo que conviene abordar primero. Se combinan entre sí — una credencial con permisos excesivos más un registro de auditoría ausente convierte un incidente contenido en uno imposible de rastrear.
+- El patrón de riesgo típico no es un único fallo dramático — es una credencial con permisos excesivos, una clave estática y un registro de auditoría ausente presentes al mismo tiempo, dejando margen para que una simple instrucción inyectada se convierta en una acción privilegiada imposible de rastrea
+- Las identidades no humanas ya superan ampliamente el número de identidades humanas en la mayoría de entornos empresariales — un patrón ampliamente reportado entre proveedores de seguridad y encuestas del sector, no una cifra concreta que este artículo esté citando, y la proporción varía según la org
+- Seis controles hacen buena parte del trabajo de reducir el radio de impacto de un agente. Ninguno basta por sí solo — se combinan igual que los modos de fallo del modelo de amenazas.
+- Qué dicen el NIST, OWASP y la especificación MCP
+- **[El NIST propuso diez principios de diseño para la identidad de agentes](https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems) el 27 de octubre de 2026.** Entre ellos: identidad y ciclo de vida propios, permisos que solo pueden reducirse al delegar en s
+- **[OWASP recoge el abuso de identidad y privilegios como ASI03](https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/)** en su Top 10 para aplicaciones agénticas. Sus ejemplos incluyen permisos heredados entre agentes y una aprobación que se sigue usando cuando los de
+- **[La especificación de autorización de MCP](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization) es opcional para las implementaciones.** Cuando se usa, un servidor MCP protegido actúa como servidor de recursos OAuth 2.1, los clientes deben enviar indicadores de recurso y e
+- **Ejecutar el modelo de un agente en infraestructura autoalojada evita que el proveedor del modelo reciba tus prompts y mantiene los prompts y las salidas dentro de la red de la organización — no resuelve el problema de identidad y acceso que es el tema de este artículo.** Un lector con criterio de 
+- Calendario: la modificación de la AI Act de 2026 (Reglamento (UE) 2026/1744) aplazó las obligaciones de alto riesgo al 2 de diciembre de 2027 para sistemas independientes y al 2 de agosto de 2028 para los integrados en productos.
+- **Estados Unidos:** no conocemos ninguna ley federal específica sobre agentes de IA; los principios del NIST son voluntarios.
+- **China:** el regulador del ciberespacio, la NDRC y el ministerio de Industria [publicaron en mayo de 2026 directrices de aplicación sobre agentes de IA](https://english.www.gov.cn/news/202605/08/content_WS69fde8e2c6d00ca5f9a0ad49.html), además de las normas sobre datos, algoritmos y etiquetado de c
+- **Japón:** la versión 1.2 de las [directrices de IA para empresas](https://www.soumu.go.jp/main_content/001064299.pdf), voluntarias (31 de marzo de 2026), incorpora los agentes de IA, incluidos los permisos adecuados y el juicio humano.
+- **Corea del Sur:** la AI Basic Act está en vigor desde el 22 de enero de 2026; la ley PIPA sigue aplicándose a los datos personales que traten los agentes.
+- **Golfo:** la Regulation 10 de la ley de protección de datos del DIFC cubre sistemas autónomos y semiautónomos en ese centro financiero; en Arabia Saudí, la PDPL se aplica a los datos personales que trate un agente.
+- No, no por sí solo. Un modelo autoalojado evita que el proveedor del modelo reciba tus prompts y mantiene los datos internos, pero no corrige la inyección de prompts, credenciales con permisos excesivos ni un registro de auditoría ausente — son problemas de identidad y arquitectura idénticos sin imp
+- ¿Bastan las herramientas IAM actuales para los agentes de IA o hace falta una plataforma aparte?
+- Depende de lo que tu plataforma de identidad permita por agente. Revisa cinco puntos: identidad propia por agente, credenciales de corta duración sin secreto almacenado, permisos que se reducen al delegar, revocación durante una tarea en curso y registros que nombren a quien autorizó. Si no puede, a
+- ¿Qué es la gestión de acceso agéntica y cómo limita la escalada de privilegios?
+- Decide qué puede alcanzar un agente, para qué tarea y durante cuánto tiempo. Limita la escalada dando a los subagentes menos autoridad que a su agente principal, verificando cada llamada a herramientas en ejecución y exigiendo aprobación para acciones de alto privilegio. No impide del todo que un ag
+- ¿Cómo puede un agente de IA iniciar sesión sin ver la contraseña?
+- Mejor un token delegado que una contraseña: el agente recibe un token limitado y de corta duración para un solo servicio. Si solo existe inicio de sesión con contraseña, un gestor de secretos o intermediario de credenciales la introduce fuera del contexto del modelo, de modo que el secreto no aparez
+- Um modelo local evita que o fornecedor do modelo receba seus prompts, mas não corrige injeção de prompt, credenciais com privilégios excessivos ou trilha de auditoria ausente
+- agentic-identity-definition
+- Um modelo hospedado internamente evita que o fornecedor do modelo receba seus prompts e mantém os dados internos — não corrige injeção de prompt, credenciais com privilégios excessivos nem trilha de auditoria ausente, que são os riscos maiores.
+- Ainda não conhecemos nenhuma lei dedicada à identidade da IA agêntica — hoje isso é principalmente um problema de engenharia e arquitetura, não de compliance, embora implantações em serviços financeiros e infraestrutura crítica na UE enfrentem pressão real pela sobreposição de marcos regulatórios (v
+- agentic-identity-definition
+- O que é segurança de identidade para IA agêntica?
+- **Segurança de identidade para IA agêntica é dar a cada agente de IA uma identidade própria, limitar o que ele pode fazer em cada tarefa e conseguir ligar cada ação à pessoa que a autorizou.** O IAM agêntico (ou gestão de acesso agêntica) é a estrutura que faz isso: registra agentes, emite credencia
+- A expressão é usada em dois sentidos. Este guia trata da proteção das identidades dos agentes de IA. Fornecedores também chamam de "IA agêntica para segurança de identidade" o inverso: agentes que ajudam a equipe de identidade, por exemplo preparando revisões de acesso ou triando alertas. Esses agen
+- Segurança de identidade para IA agêntica dá a cada agente identidade própria, limita o acesso por tarefa e mantém cada ação atribuível a uma pessoa autorizadora.
+- Quando um agente ganha acesso de escrita, há cinco modos de falha que vale tratar primeiro. Eles se combinam — uma credencial com privilégios excessivos somada a uma trilha de auditoria ausente transforma um incidente contido em um incidente impossível de rastrear.
+- O padrão típico de risco não é uma única falha dramática — é uma credencial com privilégios excessivos, uma chave estática e uma trilha de auditoria ausente presentes ao mesmo tempo, dando espaço para que uma simples instrução injetada vire uma ação privilegiada impossível de rastrear.
+- Identidades não humanas já superam amplamente o número de identidades humanas na maioria dos ambientes corporativos — um padrão amplamente relatado por fornecedores de segurança e pesquisas do setor, não um número específico que este artigo esteja citando, e a proporção varia por organização. O que 
+- Seis controles fazem boa parte do trabalho de reduzir o raio de impacto de um agente. Nenhum é suficiente sozinho — eles se combinam da mesma forma que os modos de falha do modelo de ameaças.
+- O que dizem o NIST, a OWASP e a especificação MCP
+- **[O NIST propôs dez princípios de projeto para identidade de agentes](https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems) em 27 de outubro de 2026.** Entre eles: identidade e ciclo de vida próprios, permissões que só diminuem ao delegar para subagentes
+- **[A OWASP lista o abuso de identidade e privilégios como ASI03](https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/)** no Top 10 para aplicações agênticas. Os exemplos incluem permissões herdadas entre agentes e uma aprovação ainda usada depois que os direitos do u
+- **[A especificação de autorização do MCP](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization) é opcional nas implementações.** Quando usada, um servidor MCP protegido atua como servidor de recursos OAuth 2.1, os clientes precisam enviar indicadores de recurso e o servidor d
+- **Rodar o modelo de um agente em infraestrutura hospedada internamente evita que o fornecedor do modelo receba seus prompts e mantém prompts e saídas dentro da rede da organização — isso não resolve o problema de identidade e acesso que é o tema deste artigo.** Um leitor com conhecimento de seguranç
+- **Brasil:** quando um agente trata dados pessoais, a LGPD se aplica, incluindo o dever de adotar medidas técnicas e administrativas de segurança (art. 46).
+- Cronograma: a alteração do AI Act de 2026 (Regulamento (UE) 2026/1744) adiou as obrigações de alto risco para 2 de dezembro de 2027 (sistemas autônomos) e 2 de agosto de 2028 (sistemas embutidos em produtos).
+- **Estados Unidos:** não conhecemos lei federal específica sobre agentes de IA; os princípios do NIST são voluntários.
+- **China:** o regulador do ciberespaço, a NDRC e o ministério da Indústria [publicaram em maio de 2026 diretrizes de implementação para agentes de IA](https://english.www.gov.cn/news/202605/08/content_WS69fde8e2c6d00ca5f9a0ad49.html), além das regras sobre dados, algoritmos e rotulagem de conteúdo de
+- **Japão:** a versão 1.2 das [diretrizes de IA para empresas](https://www.soumu.go.jp/main_content/001064299.pdf), voluntárias (31 de março de 2026), passou a tratar de agentes de IA, incluindo permissões adequadas e julgamento humano.
+- **Coreia do Sul:** a AI Basic Act está em vigor desde 22 de janeiro de 2026; a lei PIPA continua valendo para dados pessoais tratados por agentes.
+- **Golfo:** a Regulation 10 da lei de proteção de dados do DIFC abrange sistemas autônomos e semiautônomos nesse centro financeiro; na Arábia Saudita, a PDPL vale para dados pessoais tratados por um agente.
+- Não, não sozinho. Um modelo hospedado internamente evita que o fornecedor do modelo receba seus prompts e mantém os dados internos, mas não corrige injeção de prompt, credenciais com privilégios excessivos nem uma trilha de auditoria ausente — são problemas de identidade e arquitetura idênticos inde
+- As ferramentas de IAM atuais dão conta dos agentes de IA ou é preciso uma plataforma separada?
+- Depende do que sua plataforma de identidade faz por agente. Verifique cinco pontos: identidade própria por agente, credenciais de curta duração sem segredo armazenado, permissões que diminuem na delegação, revogação durante uma tarefa em andamento e logs que nomeiem quem autorizou. Se não fizer isso
+- O que é gestão de acesso agêntica e como ela limita a escalada de privilégios?
+- Ela decide o que um agente pode acessar, para qual tarefa e por quanto tempo. Limita a escalada dando aos subagentes menos autoridade que ao agente principal, verificando cada chamada de ferramenta em tempo de execução e exigindo aprovação para ações de alto privilégio. Não impede totalmente que um 
+- Como um agente de IA pode fazer login sem ver a senha?
+- Prefira um token delegado a uma senha: o agente recebe um token restrito e de curta duração para um único serviço. Se só houver login por senha, um cofre ou intermediário de credenciais preenche a senha fora do contexto do modelo, para que o segredo não apareça em prompts, resultados de ferramentas 
+- 本地模型使模型供应商不再接收你的提示词，但无法解决提示词注入、凭证权限过大或审计留痕缺失的问题
+- agentic-identity-definition
+- 自托管模型使模型供应商不再接收你的提示词并将数据保留在内部——但无法解决提示词注入、凭证权限过大或审计留痕缺失，这些才是更大的风险。
+- 据我们所知，目前尚无专门针对智能体AI身份的法规——这目前主要是工程与架构问题，而非合规问题，不过欧盟金融服务和关键基础设施领域的部署正面临多套法规叠加带来的实际压力（详见各地区法规说明）。
+- agentic-identity-definition
+- **代理式AI身份安全是指：为每个AI智能体分配独立身份，按任务限制其权限，并能把每个操作追溯到授权人。** 代理式身份与访问管理（Agentic IAM，也称代理式访问管理）是实现这一点的机制：登记智能体、签发短期凭证、在运行时裁决每个请求并撤销访问权限。
+- 这一说法有两种用法。本文讨论的是如何保护AI智能体的身份。厂商所说的“用代理式AI做身份安全”则是反过来的含义：由智能体协助身份团队，例如准备权限复核或分拣告警。这类辅助智能体同样需要这些控制措施，因为它们能够触及身份系统本身。
+- 代理式AI身份安全为每个AI智能体分配独立身份，按任务限制访问权限，并让每个操作都能追溯到授权人。
+- 一旦智能体获得写权限，应首先针对以下五种失效模式进行设计。它们会相互叠加——权限过大的凭证加上缺失的审计留痕，会把一起可控的事件变成一起无法追溯的事件。
+- 典型的风险模式并非单一的戏剧性失误——而是权限过大的凭证、静态密钥和缺失的审计留痕同时存在，给了一条被注入的指令足够的空间演变成无法追溯的特权操作。
+- 在大多数企业环境中，非人类身份的数量已大幅超过人类身份——这是安全厂商和从业者调查中广泛报告的一种行业现象，而非本文引用的单一测量数字，具体比例因组织而异。这些报告一致的地方在于趋势方向：多年来，NHI数量的增速已超过人类员工数量，主要由服务账号和自动化驱动，智能体AI进一步推动了这一趋势。
+- 六项控制措施是降低智能体影响半径的重要手段。任何一项单独使用都不足够——它们会像威胁模型中的失效模式一样相互叠加。
+- **[NIST 于2026年10月27日提出了十条智能体身份设计原则](https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems)。** 其中包括：智能体拥有独立身份和生命周期；向子智能体委派时权限只能收窄；按需即时授权并限定目标对象；避免长期有效的不记名令牌；人工审批设计要考虑“同意疲劳”；审计证据独立于智能体记录。NIST 将其定位为 NCCoE 演示项目的起点，而非标准或强制要求。
+- **[OWASP 在代理应用 Top 10 中将身份与权限滥用列为 ASI03](https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/)**。其示例包括智能体之间的权限继承，以及用户权限已变更后仍沿用旧授权。它建议使用限定任务和时限的权限、与用途绑定的令牌，并对高权限或不可逆操作实行人工审批。
+- **[MCP 授权规范](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization)对实现方是可选的。** 采用时，受保护的 MCP 服务器充当 OAuth 2.1 资源服务器，客户端必须发送资源指示符（resource indicators），服务器必须验证令牌确实是发给自己的，且不得转交给其他服务。请核查你的 MCP 服务器中哪些真正实现了它。
+- **在自托管基础设施上运行智能体的模型，使模型供应商不再接收你的提示词，并将提示词和输出保留在组织自身网络内——但这并不能解决本文所讨论的身份与访问问题。** 如果这一区别被模糊处理，具备安全知识的读者会因此对本指南的其余部分打折扣，因此有必要明确说明。
+- 对于面向公众的智能体输出，中国的内容标识管理办法（显式与隐式AI内容标识）以及深度合成、算法备案相关规定均适用。等级保护2.0（MLPS 2.0）规范系统的安全定级要求。此外，如果智能体调用境外API时传输个人信息或重要数据，可能触发数据出境规则。
+- 综合来看：在中国部署智能体架构，出于监管现实需要而非单纯偏好，本地化是更务实的选择——各项规则仍在发展中。
+- **欧盟：** NIS2、DORA（针对金融实体）和 AI Act 可能同时适用。2026年的 AI Act 修订（法规 (EU) 2026/1744）将高风险义务推迟至2027年12月2日（独立系统）和2028年8月2日（嵌入产品的系统）。
+- **美国：** 据我们所知，没有专门针对AI智能体的联邦法律；NIST 的原则为自愿性质。
+- 另外，国家网信办、发展改革委和工业和信息化部于2026年5月[发布了关于智能体的实施意见](https://english.www.gov.cn/news/202605/08/content_WS69fde8e2c6d00ca5f9a0ad49.html)。
+- **日本：** 自愿性的[《AI事业者指南》](https://www.soumu.go.jp/main_content/001064299.pdf) 1.2版（2026年3月31日）新增了AI智能体内容，包括适当的权限设置和人工判断。
+- **韩国：** AI基本法自2026年1月22日起施行；智能体处理的个人信息仍受个人信息保护法（PIPA）约束。
+- **海湾地区：** DIFC 数据保护法下的第10号条例涵盖该金融中心内的自主和半自主系统；沙特的 PDPL 适用于智能体处理的个人数据。
+- 不能，单靠这一点无法解决。自托管模型使模型供应商不再接收你的提示词并将数据保留在内部，但无法解决提示词注入、凭证权限过大或审计留痕缺失——这些是身份与架构层面的问题，无论模型运行在哪里都同样存在。
+- 现有的 IAM 工具能管理AI智能体吗，还是需要单独的平台？
+- 这取决于现有身份平台能否针对每个智能体做到以下五点：独立身份；无需存储密钥的短期凭证；委派时权限收窄；任务执行中可撤销；日志记录授权人。如果做不到，请补充非人类身份或特权访问管理工具。多家身份厂商已推出智能体功能；PromptQuorum 未对其进行测试。
+- 它决定智能体可以访问什么、用于哪项任务、持续多久。限制权限提升的方式是：子智能体的权限小于上级，每次工具调用都在运行时校验，高权限操作需要审批。但它无法完全阻止智能体把单独被允许的调用组合成非预期结果，因此还应审查操作序列。
+- 优先使用委派令牌而非密码：智能体只获得针对单一服务的窄权限短期令牌。如果服务只支持密码登录，应由密钥保管库或凭证代理在模型上下文之外填写，使密钥不出现在提示词、工具返回结果或日志中。把由此建立的会话视同凭证，任务结束即关闭。
+- ローカルモデルはプロンプトがモデル提供事業者に渡らないようにしますが、プロンプトインジェクション、過剰な権限を持つ認証情報、監査証跡の欠如は解決しません
+- agentic-identity-definition
+- 自己ホスト型モデルはプロンプトがモデル提供事業者に渡らないようにし、データを内部に留めますが、プロンプトインジェクション、過剰な権限を持つ認証情報、監査証跡の欠如という、より大きなリスクは解決しません。
+- エージェント型AIのIDを専門に規制する法律は、確認できていません — 現時点では主にエンジニアリングとアーキテクチャの課題であり、コンプライアンスの課題ではありませんが、EUの金融サービスや重要インフラでのエージェント導入は複数規制の重複による実務的な圧力に直面しています（詳細は法域別の注記を参照）。
+- agentic-identity-definition
+- エージェント型AIのアイデンティティセキュリティとは
+- **エージェント型AIのアイデンティティセキュリティとは、AIエージェントごとに固有のIDを与え、タスク単位で権限を絞り、すべての操作を承認者まで追跡できるようにすることです。** それを実現する仕組みがエージェント型IAM（agentic access management）で、エージェントの登録、短期の認証情報の発行、実行時のリクエスト判定、権限の取り消しを担います。
+- この言葉には2つの使い方があります。本記事が扱うのはAIエージェントのIDを守る話です。ベンダーは逆の意味、つまりアクセス棚卸しの準備やアラートの一次対応などでID管理チームを支援するエージェントも指します。こうした支援エージェントもID基盤そのものに到達できるため、同じ統制が必要です。
+- エージェント型AIのアイデンティティセキュリティは、エージェントごとに固有のIDを与え、タスク単位で権限を絞り、全操作を承認者まで追跡可能にします。
+- エージェントが書き込み権限を得たら、まず次の5つの失敗パターンに備える必要があります。これらは組み合わさって悪化します — 過剰な権限を持つ認証情報と監査証跡の欠如が重なると、封じ込め可能だったはずのインシデントが追跡不能なものに変わります。
+- 典型的なリスクは、一度の劇的な失敗ではありません。過剰な権限を持つ認証情報、静的なキー、監査証跡の欠如が同時に存在することで、1つの注入された指示が追跡不能な特権アクションへと発展する余地が生まれるのです。
+- 多くの企業環境で、非人間アイデンティティの数はすでに人間のIDの数を大きく上回っています — これはセキュリティベンダーや実務者調査全体で広く報告されているパターンであり、本記事が引用する単一の測定値ではなく、比率は組織によって異なります。それらの報告に一貫しているのは方向性です。NHIの数は長年にわたり人間の従業員数よりも速く増加しており、主にサービスアカウントと自動化によって牽引されてきましたが、エージェント型AIはこの傾向をさらに強めています。
+- 6つの対策は、エージェントの被害範囲を小さくするうえで大きな役割を果たします。どれか1つだけでは十分ではなく、脅威モデルの失敗パターンと同様に組み合わせて機能します。
+- **[NISTは2026年10月27日、エージェントのID管理に関する10の設計原則を提案しました](https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems)。** 固有のIDとライフサイクル、サブエージェントへの委任では権限が狭まる一方であること、必要時だけの対象限定アクセス、長期有効なベアラートークンの回避、承認疲れを考慮した人間の確認、エージェントから独立した証跡記録などです。NISTはこれをNCCoEの実証の出発点と位置づけており、標準や義務ではあ
+- **[OWASPはエージェント型アプリのTop 10で、IDと権限の悪用をASI03としています](https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/)。** エージェント間の権限継承や、利用者の権限が変わった後も古い承認が使われる例が挙げられています。推奨はタスクと期間を限定した権限、用途に紐づくトークン、高権限・不可逆操作への人間の承認です。
+- **[MCPの認可仕様](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization)は実装上オプションです。** 利用する場合、保護されたMCPサーバーはOAuth 2.1のリソースサーバーとして動作し、クライアントはresource indicatorsを送る必要があります。サーバーはトークンが自分宛てに発行されたことを検証し、他サービスへ転送してはいけません。自社のMCPサーバーが実装しているか確認してください。
+- **エージェントのモデルを自己ホスト型インフラで動かすことは、プロンプトがモデル提供事業者に渡らないようにし、プロンプトと出力を組織自身のネットワーク内に留めます — しかし、本記事のテーマであるID・アクセスの問題は解決しません。** この区別が曖昧なままだと、セキュリティに詳しい読者は本ガイドの残りの部分についても割り引いて評価するため、ここで明確に述べておく価値があります。
+- 日本では、経済産業省・総務省が策定した「AI事業者ガイドライン」（2026年3月31日付でVer1.2に更新）が事業者向けの実務指針として機能していますが、これは義務規定ではなく、罰則や強制力を伴わない任意のガイドラインです。Ver1.2では[AIエージェントも扱われ](https://www.soumu.go.jp/main_content/001064299.pdf)、適切な権限設定や人間の判断の介在が論点に含まれています。
+- 本記事執筆時点で、AIエージェントのID・アクセス管理を専門に規定する法規制は日本にはまだ存在しません。この分野のルールは各国でまだ発展途上です。
+- **EU:** NIS2、DORA（金融機関向け）、AI Actが同時に適用される場合があります。2026年のAI Act改正（規則(EU) 2026/1744）で、高リスク義務は単体システムが2027年12月2日、製品組み込み型が2028年8月2日に延期されました。
+- **米国:** AIエージェントに特化した連邦法は確認していません。NISTの原則は任意です。
+- **中国:** 2026年5月、国家インターネット情報弁公室などが[AIエージェントに関する実施意見を公表しました](https://english.www.gov.cn/news/202605/08/content_WS69fde8e2c6d00ca5f9a0ad49.html)。
+- **韓国:** AI基本法は2026年1月22日から施行されています。エージェントが扱う個人情報には引き続きPIPAが適用されます。
+- **湾岸地域:** DIFCデータ保護法のRegulation 10は、同金融センター内の自律・半自律システムを対象とします。サウジアラビアではPDPLがエージェントの扱う個人データに適用されます。
+- いいえ、それだけでは解決しません。自己ホスト型モデルはプロンプトがモデル提供事業者に渡らないようにしデータを内部に留めますが、プロンプトインジェクション、過剰な権限を持つ認証情報、監査証跡の欠如は解決しません。これらはモデルがどこで動くかに関わらず同じように存在するID・アーキテクチャの問題です。
+- 既存のIAMツールでAIエージェントを管理できますか、専用基盤が必要ですか？
+- 現在のID基盤がエージェント単位で何をできるかによります。確認点は5つです。エージェントごとの固有ID、秘密情報を保存しない短期認証情報、委任時の権限縮小、実行中タスクでの取り消し、承認者を記録するログです。できない場合は非人間ID管理や特権アクセス管理のツールを追加します。複数のID製品ベンダーがエージェント向け機能を販売していますが、PromptQuorumは検証していません。
+- agentic access managementとは何で、権限昇格をどう抑えますか？
+- エージェントがどのタスクで何に、どれだけの期間アクセスできるかを決める仕組みです。サブエージェントの権限を親より小さくし、ツール呼び出しを実行時に都度確認し、高権限の操作に承認を求めることで昇格を抑えます。ただし許可された呼び出しの組み合わせで意図しない結果になることは防ぎきれないため、操作の連なりも確認してください。
+- AIエージェントがパスワードを見ずにサービスへログインするには？
+- パスワードより委任トークンを優先し、1サービスに限定した短期トークンを渡します。パスワードログインしかない場合は、ボールトや認証情報ブローカーがモデルのコンテキスト外で入力し、秘密情報がプロンプト、ツール結果、ログに残らないようにします。できたセッションは認証情報と同等に扱い、タスク終了時に閉じます。
+- النموذج المحلي يمنع وصول تعليماتك إلى مزوّد النموذج لكنه لا يعالج حقن التعليمات، أو بيانات الاعتماد ذات الصلاحيات المفرطة، أو غياب سجل التدقيق
+- agentic-identity-definition
+- النموذج المستضاف ذاتيًا يمنع وصول تعليماتك إلى مزوّد النموذج ويُبقي البيانات داخليًا — لكنه لا يعالج حقن التعليمات، أو بيانات الاعتماد ذات الصلاحيات المفرطة، أو غياب سجل التدقيق، وهي المخاطر الأكبر.
+- agentic-identity-definition
+- ما المقصود بأمن الهوية للذكاء الاصطناعي الوكالي؟
+- **أمن الهوية للذكاء الاصطناعي الوكالي يعني منح كل وكيل هوية خاصة به، وتقييد صلاحياته لكل مهمة، وإمكانية تتبّع كل إجراء إلى الشخص الذي أذن به.** وإدارة الهوية والوصول الوكالية (Agentic IAM أو agentic access management) هي الآلية التي تنفّذ ذلك: تسجّل الوكلاء، وتصدر بيانات اعتماد قصيرة الأجل، وتقرّر ف
+- للتعبير استعمالان. يتناول هذا الدليل حماية هويات وكلاء الذكاء الاصطناعي. ويستعمل المورّدون عبارة «الذكاء الاصطناعي الوكالي لأمن الهوية» بالمعنى المعاكس أيضًا: وكلاء يساعدون فريق الهوية، مثل إعداد مراجعات الوصول أو فرز التنبيهات. وهؤلاء يحتاجون إلى الضوابط نفسها لأنهم قادرون على الوصول إلى نظام الهوي
+- أمن الهوية للذكاء الاصطناعي الوكالي يمنح كل وكيل هوية خاصة، ويقيّد وصوله لكل مهمة، ويبقي كل إجراء قابلًا للنسب إلى شخص مخوّل.
+- بمجرد حصول الوكيل على صلاحية الكتابة، هناك خمسة أنماط فشل ينبغي التصميم لمواجهتها أولًا. وهي تتراكم — فبيانات اعتماد مفرطة الصلاحيات مع سجل تدقيق غائب تحوّل حادثة قابلة للاحتواء إلى حادثة لا يمكن تتبعها.
+- نمط الخطر المعتاد ليس فشلاً واحدًا مثيرًا — بل نتيجة اجتماع بيانات اعتماد مفرطة الصلاحيات، ومفتاح ثابت، وسجل تدقيق غائب في آنٍ واحد، مما يترك مساحة لتعليمة واحدة مُحقَنة كي تتحول إلى إجراء متميز الصلاحية لا يمكن تتبعه.
+- تفوق الهويات غير البشرية بالفعل عدد الهويات البشرية بفارق كبير في معظم بيئات المؤسسات — وهذا نمط مُبلَّغ عنه على نطاق واسع عبر مزوّدي الأمن واستطلاعات الممارسين، وليس رقمًا واحدًا يستشهد به هذا المقال، وتتفاوت النسبة حسب المؤسسة. الثابت في هذه التقارير هو الاتجاه: نما عدد الهويات غير البشرية أسرع من
+- تؤدي ستة ضوابط جزءًا كبيرًا من العمل في تقليص نطاق تأثير الوكيل. لا يكفي أي منها بمفرده — بل تتراكم تمامًا كما تتراكم أنماط الفشل في نموذج التهديد.
+- ماذا تقول NIST وOWASP ومواصفة MCP
+- **[اقترحت NIST عشرة مبادئ تصميم لهوية الوكلاء](https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems) في 27 أكتوبر 2026.** ومنها: هوية ودورة حياة مستقلة للوكيل، وصلاحيات لا تتّسع بل تضيق عند التفويض إلى وكيل فرعي، ووصول عند الحاجة وموجّه إلى جهة محددة، وتج
+- **[تدرج OWASP إساءة استخدام الهوية والصلاحيات تحت ASI03](https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/)** في قائمة Top 10 للتطبيقات الوكالية. ومن أمثلتها الصلاحيات الموروثة بين الوكلاء، وموافقة يستمر استخدامها بعد تغيّر حقوق المستخدم. وتوصي بصلاحيات مقيّدة بال
+- **[مواصفة التفويض في MCP](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization) اختيارية للتطبيقات.** وعند استخدامها يعمل خادم MCP المحمي كخادم موارد OAuth 2.1، ويجب على العملاء إرسال resource indicators، وعلى الخادم التحقق من أن الرمز صدر له وعدم تمريره إلى خدمة أخرى. تحقّق 
+- **تشغيل نموذج الوكيل على بنية تحتية مستضافة ذاتيًا يمنع وصول تعليماتك إلى مزوّد النموذج ويُبقي التعليمات والمخرجات داخل شبكة المؤسسة نفسها — لكنه لا يحل مشكلة الهوية والوصول التي هي موضوع هذا المقال.** سيُقلّل القارئ المُلمّ بالأمن من قيمة بقية هذا الدليل إذا تم التعتيم على هذا الفارق، لذا من المفيد
+- في دولة الإمارات العربية المتحدة، لا نعلم بقانون اتحادي موحّد ينظّم وكلاء الذكاء الاصطناعي في القطاع الخاص، لكن حسب الأطر التنظيمية الخاصة بمناطق حرة معينة — وتحديدًا لائحة حماية البيانات رقم 10 لعام 2023 الصادرة عن مركز دبي المالي العالمي (DIFC) — تتناول صراحةً الأنظمة المستقلة وشبه المستقلة، وتشتر
+- **الاتحاد الأوروبي:** قد تنطبق NIS2 وDORA (للكيانات المالية) وAI Act معًا. وقد أجّل تعديل AI Act لعام 2026 (اللائحة (EU) 2026/1744) التزامات المخاطر العالية إلى 2 ديسمبر 2027 للأنظمة المستقلة وإلى 2 أغسطس 2028 للأنظمة المدمجة في منتجات.
+- **الولايات المتحدة:** لا نعلم بقانون اتحادي خاص بوكلاء الذكاء الاصطناعي، ومبادئ NIST طوعية.
+- **الصين:** أصدرت هيئة الفضاء السيبراني وNDRC ووزارة الصناعة في مايو 2026 [إرشادات تنفيذية لوكلاء الذكاء الاصطناعي](https://english.www.gov.cn/news/202605/08/content_WS69fde8e2c6d00ca5f9a0ad49.html).
+- **اليابان:** يضيف الإصدار 1.2 من [إرشادات الذكاء الاصطناعي للأعمال](https://www.soumu.go.jp/main_content/001064299.pdf) الطوعية (31 مارس 2026) وكلاء الذكاء الاصطناعي، بما في ذلك الصلاحيات المناسبة والحكم البشري.
+- **كوريا الجنوبية:** قانون الذكاء الاصطناعي الأساسي نافذ منذ 22 يناير 2026، ويظل قانون PIPA ساريًا على البيانات الشخصية التي يعالجها الوكلاء.
+- لا، ليس بمفرده. النموذج المستضاف ذاتيًا يمنع وصول تعليماتك إلى مزوّد النموذج ويُبقي البيانات داخليًا، لكنه لا يحل حقن التعليمات، أو بيانات الاعتماد ذات الصلاحيات المفرطة، أو غياب سجل التدقيق — فهذه مشكلات هوية ومعمارية قائمة بالتساوي بغض النظر عن مكان تشغيل النموذج.
+- هل تكفي أدوات IAM الحالية لوكلاء الذكاء الاصطناعي أم تلزم منصة منفصلة؟
+- يعتمد ذلك على ما تستطيعه منصة الهوية لديك لكل وكيل. تحقّق من خمس نقاط: هوية مستقلة لكل وكيل، وبيانات اعتماد قصيرة الأجل دون سر مخزّن، وصلاحيات تضيق عند التفويض، وإلغاء أثناء مهمة جارية، وسجلات تسمّي الشخص المخوّل. وإن لم تستطع، فأضف أداة للهويات غير البشرية أو للوصول المميّز. يبيع عدد من مورّدي الهو
+- ما إدارة الوصول الوكالية وكيف تحدّ من تصعيد الصلاحيات؟
+- تحدّد ما يمكن للوكيل بلوغه، ولأي مهمة، ولكم من الوقت. وتحدّ من التصعيد بمنح الوكلاء الفرعيين صلاحيات أقل من الوكيل الأصلي، وفحص كل استدعاء أداة أثناء التشغيل، واشتراط الموافقة على الإجراءات عالية الصلاحية. لكنها لا تمنع تمامًا أن يجمع الوكيل استدعاءات مسموحة منفردة للوصول إلى نتيجة غير مقصودة، لذا ر
+- كيف يسجّل وكيل الذكاء الاصطناعي الدخول دون رؤية كلمة المرور؟
+- فضّل رمزًا مفوّضًا على كلمة المرور: يتلقى الوكيل رمزًا ضيّقًا قصير الأجل لخدمة واحدة. وإن لم يتوفر سوى الدخول بكلمة مرور، فليدخلها خزّان أسرار أو وسيط اعتماد خارج سياق النموذج، حتى لا يظهر السر في المطالبات أو نتائج الأدوات أو السجلات. وعامل الجلسة الناتجة معاملة بيانات الاعتماد وأنهها بانتهاء المهم
+- 로컬 모델은 모델 제공업체가 프롬프트를 받지 않게 하지만 프롬프트 인젝션, 과도한 권한의 자격 증명, 감사 추적 부재는 해결하지 못합니다
+- agentic-identity-definition
+- 자체 호스팅 모델은 모델 제공업체가 프롬프트를 받지 않게 하고 데이터를 내부에 유지하지만, 프롬프트 인젝션, 과도한 권한의 자격 증명, 감사 추적 부재라는 더 큰 위험은 해결하지 못합니다.
+- 에이전틱 AI 아이덴티티를 전담하는 법률은 아직 확인된 바 없습니다 — 현재로서는 주로 엔지니어링과 아키텍처의 문제이며 규제 준수의 문제가 아니지만, EU 금융 서비스와 핵심 인프라 배포는 여러 규제 체계가 겹치며 발생하는 실질적 압박에 직면해 있습니다(지역별 법적 현황 참조).
+- agentic-identity-definition
+- **에이전틱 AI 아이덴티티 보안은 AI 에이전트마다 고유한 아이덴티티를 부여하고, 작업별로 권한을 제한하며, 모든 작업을 승인자까지 추적할 수 있게 하는 것입니다.** 이를 담당하는 것이 에이전틱 IAM(agentic access management)으로, 에이전트 등록, 단기 자격 증명 발급, 실행 시점의 요청 판단, 접근 회수를 수행합니다.
+- 이 표현은 두 가지로 쓰입니다. 이 글은 AI 에이전트의 아이덴티티를 보호하는 방법을 다룹니다. 벤더는 반대의 의미, 즉 접근 권한 검토 준비나 경보 분류처럼 아이덴티티 팀을 돕는 에이전트도 이렇게 부릅니다. 이런 보조 에이전트는 아이덴티티 시스템 자체에 접근할 수 있으므로 같은 통제가 필요합니다.
+- 에이전틱 AI 아이덴티티 보안은 에이전트마다 고유 아이덴티티를 부여하고, 작업별로 접근을 제한하며, 모든 작업을 승인자까지 추적할 수 있게 합니다.
+- 에이전트가 쓰기 권한을 얻으면 다음 다섯 가지 실패 패턴부터 대비해야 합니다. 이들은 서로 결합됩니다 — 과도한 권한의 자격 증명에 감사 추적 부재가 더해지면 통제 가능했던 사고가 추적 불가능한 사고로 바뀝니다.
+- 전형적인 위험 양상은 한 번의 극적인 실패가 아닙니다 — 과도한 권한의 자격 증명, 고정 키, 감사 추적 부재가 동시에 존재하여, 단 하나의 삽입된 지시가 추적 불가능한 권한 있는 작업으로 발전할 여지를 만들어냅니다.
+- 비인간 아이덴티티는 대부분의 기업 환경에서 이미 인간 아이덴티티 수를 큰 폭으로 초과하고 있습니다 — 이는 보안 벤더와 실무자 조사 전반에서 널리 보고되는 패턴이며, 이 글이 인용하는 단일 측정치가 아니고 비율은 조직마다 다릅니다. 이러한 보고에서 일관된 것은 방향성입니다: NHI 수는 수년간 서비스 계정과 자동화에 의해 주로 견인되며 인간 인력보다 더 빠르게 증가해 왔고, 에이전틱 AI는 이 추세를 더하고 있습니다.
+- 여섯 가지 통제가 에이전트 블라스트 반경을 줄이는 데 큰 역할을 합니다. 어느 것도 단독으로는 충분하지 않습니다 — 위협 모델의 실패 패턴과 마찬가지로 서로 결합됩니다.
+- **[NIST는 2026년 10월 27일 에이전트 아이덴티티에 대한 10가지 설계 원칙을 제안했습니다](https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems).** 에이전트의 고유 아이덴티티와 수명 주기, 하위 에이전트에 위임할수록 좁아지기만 하는 권한, 필요할 때 대상을 한정한 접근, 장기 bearer 토큰 회피, 동의 피로를 고려한 사람의 검토, 에이전트와 독립된 증적 기록 등이 포함됩니다. NIST는 이를 
+- **[OWASP는 에이전틱 애플리케이션 Top 10에서 아이덴티티·권한 남용을 ASI03으로 분류합니다](https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/).** 에이전트 간 권한 상속, 사용자 권한이 바뀐 뒤에도 기존 승인이 쓰이는 사례 등이 예시입니다. 작업과 시간에 한정된 권한, 목적에 결합된 토큰, 고권한·비가역 작업에 대한 사람의 승인을 권고합니다.
+- **[MCP 인가 사양](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization)은 구현 시 선택 사항입니다.** 사용하는 경우 보호된 MCP 서버는 OAuth 2.1 리소스 서버로 동작하고, 클라이언트는 resource indicator를 보내야 합니다. 서버는 토큰이 자신에게 발급되었는지 검증해야 하며 다른 서비스로 전달해서는 안 됩니다. 사용 중인 MCP 서버가 실제로 구현했는지 확인하십시오.
+- **에이전트의 모델을 자체 호스팅 인프라에서 실행하면 모델 제공업체가 프롬프트를 받지 않게 되고 프롬프트와 출력이 조직 자체 네트워크 안에 유지됩니다 — 하지만 이 글의 주제인 아이덴티티 및 접근 문제는 해결되지 않습니다.** 이 구분이 흐려지면 보안에 정통한 독자는 이 가이드의 나머지 부분을 신뢰하지 않을 것이므로, 명확히 밝힐 가치가 있습니다.
+- 한국에서는 2026년 발효된 AI 기본법이 위험 기반 접근 방식을 적용하고 있으며, PIPA(개인정보 보호법) 개정을 통해 AI 관련 데이터 보호를 강화하고 있습니다. MSIT(과학기술정보통신부)가 AI 기본법에 따라 일반적인 AI 시스템 안전과 신뢰성을 관장하고, PIPC(개인정보보호위원회)는 PIPA에 따라 AI 시스템 내 개인정보 처리를 계속 감독하는 이원적 규제 구조가 유지되고 있습니다. 서비스 계정이나 비인간 아이덴티티에 특화된 별도의 규정은 확인된 바 없습니다.
+- 즉, 이 글에서 다루는 자격 증명 범위나 감사 추적처럼 구체적인 기술적 요구 사항으로 이어지는 전용 규정은 아직 마련되어 있지 않습니다. 이 분야의 규칙은 아직 발전 중입니다.
+- **유럽연합:** NIS2, DORA(금융 기관), AI Act가 동시에 적용될 수 있습니다. 2026년 AI Act 개정(규정 (EU) 2026/1744)은 고위험 의무를 독립형 시스템은 2027년 12월 2일, 제품 내장형은 2028년 8월 2일로 연기했습니다.
+- **미국:** AI 에이전트에 특화된 연방 법률은 확인된 바 없으며 NIST 원칙은 자율 사항입니다.
+- **중국:** 2026년 5월 국가인터넷정보판공실 등이 [AI 에이전트 실시 의견을 발표했습니다](https://english.www.gov.cn/news/202605/08/content_WS69fde8e2c6d00ca5f9a0ad49.html).
+- **일본:** 자율 지침인 [AI 사업자 가이드라인](https://www.soumu.go.jp/main_content/001064299.pdf) 1.2판(2026년 3월 31일)에 AI 에이전트가 추가되었으며, 적절한 권한 설정과 사람의 판단이 포함됩니다.
+- **걸프 지역:** DIFC 데이터 보호법의 Regulation 10은 해당 금융 센터 내 자율·반자율 시스템을 다루며, 사우디아라비아에서는 에이전트가 처리하는 개인 데이터에 PDPL이 적용됩니다.
+- 아닙니다, 그것만으로는 해결되지 않습니다. 자체 호스팅 모델은 모델 제공업체가 프롬프트를 받지 않게 하고 데이터를 내부에 유지하지만, 프롬프트 인젝션, 과도한 권한의 자격 증명, 감사 추적 부재는 해결하지 못합니다 — 이는 모델이 어디서 실행되든 동일하게 존재하는 아이덴티티 및 아키텍처 문제입니다.
+- 기존 IAM 도구로 AI 에이전트를 관리할 수 있습니까, 별도 플랫폼이 필요합니까?
+- 현재 아이덴티티 플랫폼이 에이전트 단위로 무엇을 할 수 있는지에 달려 있습니다. 다섯 가지를 확인하십시오. 에이전트별 고유 아이덴티티, 저장된 비밀 없는 단기 자격 증명, 위임 시 좁아지는 권한, 실행 중인 작업의 권한 회수, 승인자를 남기는 로그입니다. 불가능하다면 비인간 아이덴티티 또는 특권 접근 도구를 추가하십시오. 여러 아이덴티티 벤더가 에이전트 기능을 판매하지만 PromptQuorum은 이를 테스트하지 않았습니다.
+- agentic access management란 무엇이며 권한 상승을 어떻게 제한합니까?
+- 에이전트가 어떤 작업을 위해 무엇에 얼마 동안 접근할 수 있는지 결정합니다. 하위 에이전트에 상위보다 적은 권한을 주고, 도구 호출을 실행 시점마다 검사하며, 고권한 작업에 승인을 요구해 상승을 제한합니다. 다만 개별적으로 허용된 호출을 조합해 의도하지 않은 결과를 내는 것은 완전히 막지 못하므로 작업 순서도 검토해야 합니다.
+- AI 에이전트가 비밀번호를 보지 않고 로그인하려면 어떻게 합니까?
+- 비밀번호보다 위임 토큰을 우선하십시오. 에이전트는 한 서비스에 한정된 좁은 범위의 단기 토큰만 받습니다. 비밀번호 로그인만 가능하다면 볼트나 자격 증명 브로커가 모델 컨텍스트 밖에서 입력해 비밀이 프롬프트, 도구 결과, 로그에 남지 않게 합니다. 생성된 세션은 자격 증명처럼 취급하고 작업이 끝나면 종료하십시오.
