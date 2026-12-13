@@ -100948,5 +100948,65 @@
       "t14": "2026-12-27",
       "t28": "2027-01-10"
     }
+  },
+  {
+    "id": "0d4b18f7-c954-4cbc-8487-4cfe60ebb95d",
+    "slug": "/balcony-solar/jackery-balcony-solar",
+    "date": "2026-12-13T15:49:07.713Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "Profile without current SolarVault 3 certification, China-ownership or stock-code answers",
+        "new": "Corrected facts, VDE certificate for SolarVault 3 Pro, FAQs on Chinese ownership and stock code 301327, localized images"
+      }
+    ],
+    "queries": [
+      "jackery stock",
+      "is jackery a chinese company",
+      "is jackery publicly traded",
+      "is jackery a public company"
+    ],
+    "baseline": {
+      "position": 6.39,
+      "impressions": 1175,
+      "clicks": 5,
+      "ctr": 0.00425531914893617,
+      "period": "28 days 2026-11-16..2026-12-13, EN page"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "3ea3d493-1cec-4d3d-8c43-5662424fa1f2",
+    "slug": "/balcony-solar/bluetti-balcony-solar",
+    "date": "2026-12-13T15:49:07.836Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "BLUETTI described as privately held, no current Balco facts",
+        "new": "Hong Kong listing application, Balco 260 and 500 facts and prices, FAQs on Chinese ownership and price, localized images"
+      }
+    ],
+    "queries": [
+      "who owns bluetti",
+      "is bluetti chinese",
+      "is bluetti a chinese company",
+      "who owns bluetti power"
+    ],
+    "baseline": {
+      "position": 6.41,
+      "impressions": 629,
+      "clicks": 4,
+      "ctr": 0.006359300476947536,
+      "period": "28 days 2026-11-16..2026-12-13, EN page"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
   }
 ]
