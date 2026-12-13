@@ -1,0 +1,1346 @@
+
+## 2026-12-13 (vs origin/main)
+- Most storage advice for local AI optimizes for one number — capacity — and misses that two storage jobs are involved. A fast NVMe SSD is where models load from at inference time; a NAS is where the model library lives, stays backed up, and is shared across machines. They are not interchangeable, and
+- NAS for AI 2026: Synology and QNAP NAS units plus Samsung and SanDisk NVMe SSDs compared for local AI models — RAID 6 redundancy, fast model loading, and estimated prices (confirm before buying).
+- NAS for AI 2026: NAS for the model library, NVMe SSD for fast loading — two jobs, not one. Synology, QNAP, Samsung, SanDisk compared with estimated prices (confirm before buying).
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **A sensible setup for local AI models is a fast NVMe SSD for loading models at inference time plus a NAS for the shared, backed-up model library — they do different jobs. A strong choice for the library is a Synology or QNAP 4-bay NAS with RAID 6. For the internal NVMe SSD, compare the Samsung 990 
+- Split the budget by job. For loading models fast at inference time, buy a high-end NVMe SSD — the Samsung 990 Pro or SanDisk 850X. For the model library that several machines share and that needs backup, buy a 4-bay NAS — Synology for the easiest software, QNAP for more hardware per dollar — and run
+- Fast loading: Samsung 990 Pro or SanDisk 850X NVMe SSD, on the inference machine
+- AI NAS: Run Models on the NAS
+- **A classic NAS is not your inference machine.** Small AI NAS boxes can run small models themselves, but a normal NAS holds the library while the SSD on the GPU machine does the loading.
+- **Fast-loading pick: Samsung 990 Pro 4TB (about $700 in the US), with the SanDisk 850X (about $800–850) as the alternative.** A 70B model at Q4 is roughly 35-42 GB, so loading speed is felt on model switches.
+- **Run the NAS in RAID 6.** RAID 6 survives two simultaneous drive failures and is the safer default; with RAID 5, a second failure during a long rebuild loses the array.
+- **Prices rose in 2026.** The memory-chip shortage pushed NAND and SSD prices up, and Micron ended its Crucial consumer line. Treat every price here as an estimate and re-check before buying.
+- **Network speed:** over gigabit Ethernet a 35 GB model takes about 5 minutes to transfer; 2.5 GbE or 10 GbE shortens that, which matters when several people copy large models often.
+- ~$800 for 4 TB (leftover stock)
+- Discontinued line — only at a clear discount
+- Alternative to the Samsung
+- I want a second PCIe 4.0 option to compare on price
+- **Network:** the DS925+ has two 2.5GbE ports and no 10GbE upgrade option; over gigabit a 35 GB model transfers in about 5 minutes, which is fine for the library role.
+- **Price:** roughly $690–890 hardware-only for the DS925+ (US listings); budget separately for drives. Third-party 3.5-inch and 2.5-inch SATA drives work on 2025 models with DSM 7.3; M.2 pools and caches need drives from Synology\'s compatibility list.
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **Price:** roughly $640 hardware-only for the TS-464 with 8 GB RAM (US), drives separate.
+- AI NAS: Can a NAS Run a Local LLM Itself?
+- **Yes, some can, mainly for small models — memory capacity and bandwidth decide how well, not the TOPS figure.** PromptQuorum has not tested any of the boxes below; the details come from vendor specifications and published reviews.
+- **x86 NAS with Docker:** QNAP documents running Ollama and Open WebUI through Container Station. With 8 GB of RAM, plan on small models only and slow replies.
+- **UGREEN NASync iDX6011 Pro:** Core Ultra 7 255H, 64 GB soldered RAM, six SATA bays, two M.2 slots, two 10GbE ports and OCuLink. In Notebookcheck\'s review a local Qwen3 recipe request took about 2.5 minutes, against under 8 seconds with a cloud model.
+- **Minisforum N5 Pro:** Ryzen AI 9 HX PRO 370 with a 50 TOPS NPU, up to 96 GB ECC DDR5, five SATA bays, 10GbE plus 5GbE and OCuLink for an external GPU.
+- **Memory first:** the model and its context must fit in RAM, and token speed is limited by memory bandwidth. Check a published token rate for your model before buying.
+- **Split setup:** a plain NAS for files plus a separate GPU or mini PC for models keeps a GPU or driver problem away from your data and lets you upgrade each half alone.
+- **Storage-only picks:** the Synology DS925+ (4 GB RAM) and QNAP TS-464 (8 GB) above are library boxes first.
+- Fast SSDs for Model Loading: Samsung 990 Pro and SanDisk 850X
+- **A high-end PCIe 4.0 NVMe SSD on the inference machine is what shortens the wait when a model loads from disk into VRAM — the Samsung 990 Pro and SanDisk 850X are the two picks.** This is the other storage job: not the library, but the drive the GPU machine reads weights from on every model switch.
+- **Samsung 990 Pro:** a high-end PCIe 4.0 NVMe SSD and, at 4 TB, currently the cheapest of the three drives compared here in the US. A 70B Q4 model is roughly 35-42 GB, so read speed matters when you switch models.
+- **SanDisk Optimus GX PRO 850X:** the new name of the WD_BLACK SN850X, a comparable high-end PCIe 4.0 NVMe SSD; the alternative to compare when the Samsung is priced higher on the day.
+- **Price:** 4 TB is roughly $700 for the Samsung 990 Pro and $800–850 for the SanDisk 850X in the US (2 TB: about $380–410 for the Samsung, $390–580 for the SanDisk).
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- Check SanDisk 850X price on Amazon
+- **The best internal NVMe SSD for hosting a local AI inference workload is one with sequential read speed at or above 5 GB/s and at least 2 TB capacity — 4 TB if you rotate between multiple large models.** A 70B model at Q4 quantization is roughly 35-42 GB, and loading a model that is not cached read
+- **Samsung 990 Pro 4TB (~$700):** PCIe 4.0 NVMe, sequential reads up to 7,450 MB/s, 5-year warranty with 2,400 TBW endurance rating. The value pick at current US prices.
+- **SanDisk Optimus GX PRO 850X 4TB (~$800–850), formerly WD_BLACK SN850X:** PCIe 4.0 NVMe, sequential reads up to 7,300 MB/s, 5-year warranty. A proven alternative; check the price on the day.
+- **Crucial T705 4TB (~$800, leftover stock):** PCIe 5.0 NVMe, sequential reads up to 14,100 MB/s on the 4 TB model, requires a PCIe 5.0 M.2 slot. Faster on paper, but the Crucial consumer line has ended; Micron says warranty support continues.
+- SSD vs NAS for AI models: use an internal NVMe SSD on the inference machine for fast weight loading at each model switch. Use a NAS as the shared, backed-up model library when multiple machines need the same model files. The SSD is the kitchen counter; the NAS is the pantry. Loading weights from a N
+- Data center drives such as the Micron 9550 are enterprise U.2/E1.S SSDs built for sustained mixed workloads in server racks. They are more than a local AI inference machine needs and require connectors most consumer motherboards lack. A consumer M.2 drive such as the 990 Pro or SanDisk 850X is the s
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- Check SanDisk 850X 4TB price on Amazon
+- The best internal NVMe SSD for a self-hosted local AI inference workload needs sequential read speed at or above 5 GB/s and at least 2-4 TB capacity — at US prices the Samsung 990 Pro 4TB (~$700) is the value pick, the SanDisk 850X 4TB (~$800–850) the alternative, and the discontinued Crucial T705 4
+- **Avoid RAID 5 on large drives.** Rebuilding a large drive can take a day or more, and a second drive failing during that window loses everything. RAID 6 absorbs that second failure.
+- Decision flowchart routing local AI storage buyers through four questions: shared library, Synology versus QNAP, Samsung 990 Pro versus SanDisk 850X, and offsite backup. A solo developer ends at an SSD plus an external drive, while a shared library ends at a RAID 6 NAS with the 3-2-1 backup rule app
+- **3. Which SSD for the inference machine?** Lowest US price among the current PCIe 4.0 picks: Samsung 990 Pro. Same class, when it is discounted below the Samsung: SanDisk 850X.
+- **Where to buy:** Amazon and Newegg carry Synology, QNAP, Samsung, and SanDisk storage. NAS units are usually sold hardware-only — budget the drives separately.
+- **SSD prices moved in 2026:** compare the Samsung 990 Pro and SanDisk 850X on the day, since the cheaper one can shift, and buy a leftover Crucial T705 only if it is clearly cheaper.
+- US prices as of 13 December 2026. They are estimates: the 2026 memory-chip shortage moved SSD prices, so open the current retailer listing before buying.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- Browse SanDisk 850X SSDs on Amazon
+- **Feeding a GPU machine from a NAS share.** Loading weights over the network adds minutes on gigabit for large models. Load from a local SSD and keep the library on the NAS.
+- **Using RAID 5 on large drives.** A rebuild on large drives can take a day or more, and a second failure during that window is fatal. Use RAID 6 for any library you depend on.
+- **Anchoring on one SSD brand.** The 2026 memory shortage moved prices, so compare the Samsung 990 Pro and SanDisk 850X on the day you buy.
+- [SanDisk — Optimus GX PRO 850X product page](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — capacities and specifications of the drive formerly sold as WD_BLACK SN850X.
+- [Synology — DS925+ specifications](https://www.synology.com/en-us/products/DS925+) — bays, 2.5GbE ports, M.2 slots and drive compatibility notes.
+- [Micron — exit from the Crucial consumer business](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — end of consumer shipments in February 2026, warranty support continues.
+- [Notebookcheck — UGREEN iDX6011 Pro review](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — specifications and local model response times.
+- [ServeTheHome — Minisforum N5 Pro review](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — hardware, power draw and software of the N5 Pro.
+- [QNAP — running private LLMs on a NAS](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — vendor guide to Ollama and Open WebUI in Container Station.
+- [MaxMyBuild — Samsung 990 Pro 4TB prices](https://www.maxmybuild.com/storage/nvme-ssds/samsung-990-pro/4tb) — US retailer price listing used for the Samsung figure.
+- [PGrid — SanDisk 850X 4TB prices](https://www.pgrid.app/us/ssds/sandisk-optimus-gx-pro-850x-4000gb-m2-2280) — US retailer price listing used for the SanDisk figure.
+- Yes for small models on some boxes, but it is usually the wrong place for large ones. A classic NAS has a modest CPU and little RAM, and AI NAS models with more memory still trail a GPU machine. For larger models, keep the library on the NAS, copy the model to the inference machine\'s SSD, and run i
+- Of the current PCIe 4.0 drives here, the Samsung 990 Pro (up to 7,450 MB/s) and the SanDisk 850X (up to 7,300 MB/s) are close. The Crucial T705 has a higher rating (up to 14,100 MB/s at 4 TB, PCIe 5.0 slot needed), but its product line has ended. A 70B model at Q4 is roughly 35-42 GB, so read speed 
+- RAID 6 survives two simultaneous drive failures; RAID 5 survives only one. Rebuilding a large drive can take a day or more, and if a second drive fails during that window the whole array is lost. RAID 6 absorbs that second failure, which is why it is the safer default for a model library you cannot 
+- Yes. The 2026 memory-chip shortage pushed NAND and SSD prices above earlier levels, and Micron ended its Crucial consumer line. In the US a 4 TB Samsung 990 Pro is about $700 and a 4 TB SanDisk 850X about $800–850 (13 December 2026). Confirm the price on the retailer listing before buying.
+- Which NAS can run a local LLM on the device itself without a separate GPU server?
+- AI NAS boxes with more memory, such as the UGREEN iDX6011 Pro (64 GB) and the Minisforum N5 Pro (up to 96 GB), are built to run models on the device. x86 NAS units that run Docker can also run small models with Ollama. Expect much slower replies than on a GPU machine. PromptQuorum has not tested the
+- How much does a fast internal SSD for local AI models cost?
+- In the US on 13 December 2026, a 4 TB PCIe 4.0 drive is about $700 (Samsung 990 Pro) to $800–850 (SanDisk 850X), and 2 TB starts around $380. The PCIe 5.0 Crucial T705 4 TB, about $800, is leftover stock because Micron ended the Crucial consumer line.
+- Do I need scale-out NAS for AI workloads?
+- Usually not for a small team. Scale-out NAS is a cluster that adds capacity and throughput by adding nodes, sold by vendors such as Dell (PowerScale), NetApp, Qumulo and VAST Data. It makes sense when many GPU servers read the same datasets or checkpoints at once. For a shared model library, a 4-bay
+- NAS für die Modellbibliothek, NVMe-SSD für schnelles Laden — zwei Aufgaben, nicht eine. Synology, QNAP, Samsung, SanDisk für lokalen KI-Speicher im Vergleich, mit geschätzten Preisen (vor dem Kauf prüfen).
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **Ein sinnvolles Setup für lokale KI-Modelle ist eine schnelle NVMe-SSD zum Laden der Modelle zur Inferenzzeit plus ein NAS für die geteilte, gesicherte Modellbibliothek — sie erfüllen unterschiedliche Aufgaben. Für die Bibliothek eignet sich ein Synology- oder QNAP-NAS mit 4 Einschüben im RAID 6. A
+- Teilen Sie das Budget nach Aufgabe auf. Zum schnellen Laden der Modelle zur Inferenzzeit kaufen Sie eine High-End-NVMe-SSD — die Samsung 990 Pro oder die SanDisk 850X. Für die Modellbibliothek, die mehrere Rechner teilen und die gesichert werden muss, kaufen Sie ein NAS mit 4 Einschüben — Synology f
+- Schnelles Laden: Samsung 990 Pro oder SanDisk 850X NVMe-SSD im Inferenzrechner
+- KI-NAS: Modelle auf dem NAS
+- **Ein klassisches NAS ist nicht Ihr Inferenzrechner.** Kleine KI-NAS-Geräte können kleine Modelle selbst ausführen; ein normales NAS hält die Bibliothek, und die SSD im GPU-Rechner übernimmt das Laden.
+- **Empfehlung für schnelles Laden: Samsung 990 Pro 4TB (ca. 760 €), als Alternative die SanDisk 850X (ca. 620–1.060 €, je nach Händler).** Ein 70B-Modell mit Q4 ist etwa 35-42 GB groß, daher ist die Ladegeschwindigkeit beim Modellwechsel spürbar.
+- **Betreiben Sie das NAS im RAID 6.** RAID 6 übersteht zwei gleichzeitige Laufwerksausfälle und ist der sicherere Standard; bei RAID 5 bedeutet ein zweiter Ausfall während eines langen Wiederaufbaus Datenverlust.
+- **Preise sind 2026 gestiegen.** Die Speicherchip-Knappheit hat die NAND- und SSD-Preise nach oben getrieben, und Micron hat die Crucial-Endkundensparte eingestellt. Betrachten Sie jeden Preis als ungefähren Wert und prüfen Sie ihn vor dem Kauf.
+- **Netzwerkgeschwindigkeit:** über Gigabit-Ethernet dauert die Übertragung eines 35-GB-Modells etwa 5 Minuten; 2,5 oder 10 GbE verkürzen das, was zählt, wenn mehrere Personen oft große Modelle kopieren.
+- ca. 664 € zzgl. Versand, nur Hardware
+- Keine — mit Backup kombinieren
+- Sparte eingestellt — nur mit deutlichem Rabatt
+- Ich will eine zweite PCIe-4.0-Option zum Preisvergleich
+- **Netzwerk:** die DS925+ hat zwei 2,5-GbE-Anschlüsse und keine 10-GbE-Option; über Gigabit dauert ein 35-GB-Modell etwa 5 Minuten, das reicht für die Bibliotheksrolle.
+- **Preis:** rund 773 € nur für die DS925+ ohne Laufwerke (deutscher Preisvergleich). Seit DSM 7.3 laufen Fremdlaufwerke (3,5 und 2,5 Zoll SATA) in den 2025er-Modellen; M.2-Pools und -Caches brauchen Laufwerke von Synologys Kompatibilitätsliste.
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **Preis:** rund 664 € zzgl. Versand für die TS-464 mit 8 GB RAM, nur Hardware, Laufwerke separat.
+- KI-NAS: Kann ein NAS selbst ein lokales LLM ausführen?
+- **Ja, manche können es, vor allem mit kleinen Modellen — über die Leistung entscheiden Speicherkapazität und Speicherbandbreite, nicht die TOPS-Zahl.** PromptQuorum hat keines der folgenden Geräte getestet; die Angaben stammen aus Herstellerdaten und veröffentlichten Tests.
+- **x86-NAS mit Docker:** QNAP beschreibt den Betrieb von Ollama und Open WebUI über die Container Station. Mit 8 GB RAM sind nur kleine Modelle und langsame Antworten realistisch.
+- **UGREEN NASync iDX6011 Pro:** Core Ultra 7 255H, 64 GB verlöteter RAM, sechs SATA-Einschübe, zwei M.2-Steckplätze, zweimal 10 GbE und OCuLink. Im Test von Notebookcheck dauerte eine lokale Qwen3-Rezeptanfrage rund 2,5 Minuten, ein Cloud-Modell unter 8 Sekunden.
+- **Minisforum N5 Pro:** Ryzen AI 9 HX PRO 370 mit 50-TOPS-NPU, bis zu 96 GB ECC-DDR5, fünf SATA-Einschübe, 10 GbE plus 5 GbE und OCuLink für eine externe GPU.
+- **Zuerst der Speicher:** Modell und Kontext müssen in den RAM passen, und die Token-Rate wird durch die Speicherbandbreite begrenzt. Prüfen Sie vor dem Kauf eine veröffentlichte Token-Rate für Ihr Modell.
+- **Getrenntes Setup:** ein einfaches NAS für Dateien plus ein separater GPU-Rechner oder Mini-PC für Modelle hält GPU- und Treiberprobleme von Ihren Daten fern und lässt sich einzeln aufrüsten.
+- **Reine Speicherempfehlungen:** die Synology DS925+ (4 GB RAM) und die QNAP TS-464 (8 GB) sind in erster Linie Bibliotheksgeräte.
+- Schnelle SSDs zum Modellladen: Samsung 990 Pro und SanDisk 850X
+- **Eine High-End-PCIe-4.0-NVMe-SSD im Inferenzrechner ist es, die die Wartezeit verkürzt, wenn ein Modell von der Festplatte in den VRAM geladen wird — die Samsung 990 Pro und die SanDisk 850X sind die beiden Empfehlungen.** Dies ist die andere Speicheraufgabe: nicht die Bibliothek, sondern das Laufw
+- **Samsung 990 Pro:** eine High-End-PCIe-4.0-NVMe-SSD und bei 4 TB aktuell eine der günstigeren Optionen in diesem Vergleich. Ein 70B-Q4-Modell ist etwa 35-42 GB groß, daher zählt die Lesegeschwindigkeit beim Modellwechsel.
+- **SanDisk Optimus GX PRO 850X:** der neue Name der WD_BLACK SN850X, eine vergleichbare High-End-PCIe-4.0-NVMe-SSD; die Alternative, wenn die Samsung am Kauftag teurer ist.
+- **Preis:** 4 TB kosten bei der Samsung 990 Pro rund 760 €, bei der SanDisk 850X je nach Händler rund 620–1.060 €.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- Preis der SanDisk 850X bei Amazon prüfen
+- **Die beste interne NVMe-SSD für ein lokales KI-Inferenz-Workload benötigt sequenzielle Lesegeschwindigkeit von mindestens 5 GB/s und mindestens 2 TB Kapazität — 4 TB, wenn Sie zwischen mehreren großen Modellen wechseln.** Ein 70B-Modell mit Q4-Quantisierung ist etwa 35-42 GB groß, und ein nicht zwi
+- **Samsung 990 Pro 4TB (ca. 760 €):** PCIe 4.0 NVMe, sequenzielle Leserate bis zu 7.450 MB/s, 5 Jahre Garantie mit 2.400 TBW. Die Preis-Leistungs-Wahl zu aktuellen Preisen.
+- **SanDisk Optimus GX PRO 850X 4TB (ca. 620–1.060 €), früher WD_BLACK SN850X:** PCIe 4.0 NVMe, sequenzielle Leserate bis zu 7.300 MB/s, 5 Jahre Garantie. Bewährte Alternative; Preis am Kauftag prüfen.
+- **Crucial T705 4TB (Restbestände):** PCIe 5.0 NVMe, sequenzielle Leserate bis zu 14.100 MB/s beim 4-TB-Modell, erfordert einen PCIe-5.0-M.2-Steckplatz. Auf dem Papier schneller, aber die Endkundensparte ist eingestellt; Micron leistet laut eigener Angabe weiter Garantie.
+- SSD vs. NAS für KI-Modelle: Verwenden Sie eine interne NVMe-SSD im Inferenzrechner für schnelles Laden bei jedem Modellwechsel. Verwenden Sie ein NAS als gemeinsame, gesicherte Modellbibliothek, wenn mehrere Rechner dieselben Dateien brauchen. Die SSD ist die Küchenarbeitsfläche, das NAS die Vorrats
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- Preis der SanDisk 850X 4TB bei Amazon prüfen
+- Die beste interne NVMe-SSD für ein selbst gehostetes lokales KI-Inferenz-Workload braucht mindestens 5 GB/s sequenzielles Lesen und 2-4 TB Kapazität — die Samsung 990 Pro 4TB (ca. 760 €) ist die Preis-Leistungs-Wahl, die SanDisk 850X 4TB (ca. 620–1.060 €) die Alternative, die eingestellte Crucial T7
+- **Vermeiden Sie RAID 5 bei großen Laufwerken.** Der Wiederaufbau eines großen Laufwerks kann einen Tag oder länger dauern, und ein zweiter Ausfall in dieser Zeit bedeutet Totalverlust. RAID 6 fängt ihn ab.
+- Entscheidungsdiagramm, das Käufer lokaler KI-Speicherlösungen durch vier Fragen führt: geteilte Bibliothek, Synology gegen QNAP, Samsung 990 Pro gegen SanDisk 850X und externes Backup. Ein einzelner Entwickler landet bei SSD plus externer Festplatte, eine geteilte Bibliothek bei einem RAID-6-NAS mit
+- **3. Welche SSD für den Inferenzrechner?** Unter den aktuellen PCIe-4.0-Empfehlungen: Samsung 990 Pro. Dieselbe Klasse, wenn sie günstiger als die Samsung angeboten wird: SanDisk 850X.
+- **Wo kaufen:** Amazon und Fachhändler wie Alternate oder Mindfactory führen Synology-, QNAP-, Samsung- und SanDisk-Speicher. NAS-Geräte werden meist ohne Laufwerke verkauft — kalkulieren Sie diese separat ein.
+- **SSD-Preise haben sich 2026 bewegt:** vergleichen Sie Samsung 990 Pro und SanDisk 850X am jeweiligen Tag, und kaufen Sie eine Crucial T705 aus Restbeständen nur, wenn sie deutlich günstiger ist.
+- Preisstand 13. Dezember 2026. Alle Angaben sind ungefähre Werte; öffnen Sie vor dem Kauf die aktuelle Händleranzeige.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- SanDisk 850X SSDs bei Amazon durchsuchen
+- **Einen GPU-Rechner direkt von der NAS-Freigabe füttern.** Gewichte über das Netzwerk zu laden kostet bei großen Modellen über Gigabit Minuten. Laden Sie von einer lokalen SSD und halten Sie die Bibliothek auf dem NAS.
+- **RAID 5 bei großen Laufwerken verwenden.** Der Wiederaufbau kann einen Tag oder länger dauern, und ein zweiter Ausfall in dieser Zeit ist fatal. Nutzen Sie RAID 6 für jede wichtige Bibliothek.
+- **Sich auf eine SSD-Marke festlegen.** Die Speicherknappheit 2026 hat die Preise bewegt, vergleichen Sie Samsung 990 Pro und SanDisk 850X am Kauftag.
+- [SanDisk — Produktseite Optimus GX PRO 850X](https://www.sandisk.com/de-de/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — die früher als WD_BLACK SN850X verkaufte SSD.
+- [Synology — DS925+ Spezifikationen](https://www.synology.com/en-us/products/DS925+) — Einschübe, 2,5-GbE-Anschlüsse, M.2-Steckplätze und Laufwerkskompatibilität.
+- [Micron — Ausstieg aus der Crucial-Endkundensparte](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — Auslieferung endete im Februar 2026, Garantie läuft weiter.
+- [Notebookcheck — Test des UGREEN iDX6011 Pro](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — Daten und Antwortzeiten lokaler Modelle.
+- [ServeTheHome — Test des Minisforum N5 Pro](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — Hardware, Stromverbrauch und Software.
+- [QNAP — private LLMs auf dem NAS](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — Herstelleranleitung zu Ollama und Open WebUI.
+- [geizhals — Synology DS925+](https://geizhals.de/synology-diskstation-ds925-a3476790.html) — verwendeter Preis der DS925+.
+- [geizhals — QNAP TS-464-8G](https://geizhals.de/qnap-turbo-station-ts-464-8g-a2872932.html) — verwendeter Preis der TS-464.
+- Ja, bei manchen Geräten für kleine Modelle, für große ist es meist der falsche Ort. Ein klassisches NAS hat eine schwache CPU und wenig RAM, und auch KI-NAS mit mehr Speicher bleiben hinter einem GPU-Rechner zurück. Halten Sie die Bibliothek auf dem NAS, kopieren Sie das Modell auf die SSD des Infer
+- Unter den aktuellen PCIe-4.0-Laufwerken liegen die Samsung 990 Pro (bis 7.450 MB/s) und die SanDisk 850X (bis 7.300 MB/s) nah beieinander. Die Crucial T705 ist mit bis zu 14.100 MB/s (4 TB, PCIe-5.0-Steckplatz nötig) angegeben, ihre Produktlinie ist aber eingestellt. Ein 70B-Q4-Modell ist etwa 35-42
+- RAID 6 übersteht zwei gleichzeitige Laufwerksausfälle, RAID 5 nur einen. Der Wiederaufbau eines großen Laufwerks kann einen Tag oder länger dauern; fällt in dieser Zeit ein zweites Laufwerk aus, ist der Verbund verloren. Deshalb ist RAID 6 der sicherere Standard für eine Modellbibliothek.
+- Ja. Die Speicherchip-Knappheit von 2026 hat die NAND- und SSD-Preise über das frühere Niveau getrieben, und Micron hat die Crucial-Endkundensparte eingestellt. Eine 4-TB-Samsung-990-Pro kostet rund 760 € (Stand 13. Dezember 2026). Prüfen Sie den Preis in der Händleranzeige vor dem Kauf.
+- Welches NAS kann ein lokales LLM auf dem Gerät selbst ausführen, ohne separaten GPU-Server?
+- KI-NAS mit viel Arbeitsspeicher wie der UGREEN iDX6011 Pro (64 GB) und der Minisforum N5 Pro (bis 96 GB) sind dafür gebaut. Auch x86-NAS mit Docker führen kleine Modelle mit Ollama aus. Die Antworten sind deutlich langsamer als auf einem GPU-Rechner. PromptQuorum hat diese Geräte nicht getestet.
+- Was kostet eine schnelle interne SSD für lokale KI-Modelle?
+- Stand 13. Dezember 2026 kostet eine 4-TB-Samsung 990 Pro (PCIe 4.0) rund 760 €, die SanDisk 850X je nach Händler rund 620–1.060 €. Die PCIe-5.0-Crucial T705 gibt es nur noch als Restbestand, weil Micron die Crucial-Endkundensparte eingestellt hat.
+- Brauche ich ein Scale-out-NAS für KI-Workloads?
+- Für ein kleines Team meist nicht. Scale-out-NAS ist ein Cluster, der mit jedem Knoten Kapazität und Durchsatz gewinnt, etwa von Dell (PowerScale), NetApp, Qumulo oder VAST Data. Er lohnt sich, wenn viele GPU-Server gleichzeitig dieselben Datensätze oder Checkpoints lesen. Für eine geteilte Modellbib
+- La plupart des conseils de stockage pour l\'IA locale optimisent un seul chiffre — la capacité — et passent à côté du fait que deux tâches de stockage sont en jeu. Un SSD NVMe rapide est l\'endroit d\'où les modèles se chargent au moment de l\'inférence ; un NAS est l\'endroit où réside la bibliothè
+- Le NAS pour la bibliothèque de modèles, le SSD NVMe pour un chargement rapide — deux tâches, pas une. Synology, QNAP, Samsung, SanDisk comparés pour le stockage IA local avec des prix estimatifs (à vérifier avant l\'achat).
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **Une configuration sensée pour les modèles IA locaux associe un SSD NVMe rapide, pour charger les modèles lors de l\'inférence, et un NAS pour la bibliothèque partagée et sauvegardée : deux rôles différents. Pour la bibliothèque, un NAS Synology ou QNAP 4 baies en RAID 6 convient bien. Pour le SSD 
+- Répartissez le budget selon le rôle. Pour charger vite les modèles, achetez un SSD NVMe haut de gamme — Samsung 990 Pro ou SanDisk 850X. Pour la bibliothèque partagée et à sauvegarder, achetez un NAS 4 baies — Synology pour le logiciel le plus simple, QNAP pour plus de matériel par euro — en RAID 6.
+- Chargement rapide : SSD NVMe Samsung 990 Pro ou SanDisk 850X sur la machine d\'inférence
+- NAS IA : modèles sur le NAS
+- **Un NAS classique n\'est pas votre machine d\'inférence.** Quelques NAS IA font tourner de petits modèles ; un NAS normal garde la bibliothèque et le SSD de la machine GPU assure le chargement.
+- **Choix pour le chargement rapide : Samsung 990 Pro 4 To (env. 950 €), avec le SanDisk 850X (env. 1 060 €) en alternative.** Un modèle 70B en Q4 pèse environ 35-42 Go : la vitesse de chargement se sent à chaque changement de modèle.
+- **Utilisez le NAS en RAID 6.** Il survit à deux pannes simultanées et constitue le choix le plus sûr ; en RAID 5, une seconde panne pendant une longue reconstruction fait perdre la grappe.
+- **Les prix ont augmenté en 2026.** La pénurie de puces mémoire a fait monter les prix de la NAND et des SSD, et Micron a arrêté sa gamme grand public Crucial. Traitez chaque prix comme une estimation et vérifiez-le avant d\'acheter.
+- **Vitesse réseau :** en Gigabit Ethernet, un modèle de 35 Go se transfère en environ 5 minutes ; le 2,5 ou le 10 GbE réduisent ce temps, utile quand plusieurs personnes copient souvent de gros modèles.
+- env. 890 € (promo LDLC jusqu\'au 31/12), sans disques
+- Chargement rapide des modèles
+- Aucune — à associer à une sauvegarde
+- Gamme arrêtée — seulement avec une vraie remise
+- Je veux une seconde option PCIe 4.0 pour comparer les prix
+- **Réseau :** le DS925+ dispose de deux ports 2,5 GbE et d\'aucune option 10 GbE ; en Gigabit, un modèle de 35 Go prend environ 5 minutes, suffisant pour le rôle de bibliothèque.
+- **Prix :** environ 890 € pour le DS925+ sans disques chez LDLC, en promotion jusqu\'au 31 décembre (hors promotion 1 150 €). Depuis DSM 7.3, les disques tiers 3,5" et SATA 2,5" sont acceptés sur les modèles 2025 ; les pools et caches M.2 exigent des disques de la liste de compatibilité Synology.
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **Prix :** environ 830 € pour le TS-464 avec 8 Go de RAM chez LDLC, disques en sus.
+- NAS IA : un NAS peut-il exécuter un LLM local ?
+- **Oui, certains le peuvent, surtout avec de petits modèles : la capacité et la bande passante mémoire décident, pas le chiffre en TOPS.** PromptQuorum n\'a testé aucun des boîtiers ci-dessous ; les détails viennent des fiches constructeur et de tests publiés.
+- **NAS x86 avec Docker :** QNAP documente l\'exécution d\'Ollama et d\'Open WebUI via Container Station. Avec 8 Go de RAM, comptez sur de petits modèles et des réponses lentes.
+- **UGREEN NASync iDX6011 Pro :** Core Ultra 7 255H, 64 Go de RAM soudée, six baies SATA, deux slots M.2, deux ports 10 GbE et OCuLink. Dans le test de Notebookcheck, une demande de recette à Qwen3 en local a pris environ 2,5 minutes, contre moins de 8 secondes avec un modèle cloud.
+- **Minisforum N5 Pro :** Ryzen AI 9 HX PRO 370 avec NPU de 50 TOPS, jusqu\'à 96 Go de DDR5 ECC, cinq baies SATA, 10 GbE plus 5 GbE et OCuLink pour un GPU externe.
+- **La mémoire d\'abord :** le modèle et son contexte doivent tenir en RAM, et le débit de tokens est limité par la bande passante mémoire. Cherchez un débit publié pour votre modèle avant d\'acheter.
+- **Configuration séparée :** un NAS simple pour les fichiers et une machine GPU ou un mini PC pour les modèles éloignent les problèmes de pilotes de vos données et se mettent à niveau séparément.
+- **Choix de stockage pur :** le Synology DS925+ (4 Go de RAM) et le QNAP TS-464 (8 Go) sont d\'abord des bibliothèques.
+- SSD rapides pour le chargement des modèles : Samsung 990 Pro et SanDisk 850X
+- **Un SSD NVMe PCIe 4.0 haut de gamme sur la machine d\'inférence est ce qui raccourcit l\'attente lorsqu\'un modèle se charge du disque vers la VRAM — le Samsung 990 Pro et le SanDisk 850X sont les deux choix.** C\'est l\'autre tâche de stockage : non pas la bibliothèque, mais le disque dont la mach
+- **Samsung 990 Pro :** un SSD NVMe PCIe 4.0 haut de gamme, moins cher en 4 To que le SanDisk aux prix relevés. Un modèle 70B en Q4 pèse environ 35-42 Go, donc la vitesse de lecture compte à chaque changement.
+- **SanDisk Optimus GX PRO 850X :** le nouveau nom du WD_BLACK SN850X, SSD PCIe 4.0 comparable ; l\'alternative à considérer si le Samsung est plus cher le jour de l\'achat.
+- **Prix :** en 4 To, environ 950 € pour le Samsung 990 Pro et 1 060 € pour le SanDisk 850X.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- Vérifier le prix du SanDisk 850X sur Amazon
+- **Le meilleur SSD NVMe interne pour l\'inférence IA locale lit à au moins 5 Go/s en séquentiel et offre au moins 2 To — 4 To si vous alternez entre plusieurs grands modèles.** Un modèle 70B en Q4 pèse environ 35-42 Go et un modèle non mis en cache est lu entièrement sur le disque. Les disques ci-des
+- **Samsung 990 Pro 4 To (env. 950 €) :** NVMe PCIe 4.0, lecture séquentielle jusqu\'à 7 450 Mo/s, garantie 5 ans, endurance 2 400 TBW. Le meilleur prix des disques en production ici.
+- **SanDisk Optimus GX PRO 850X 4 To (env. 1 060 €), ex-WD_BLACK SN850X :** NVMe PCIe 4.0, lecture séquentielle jusqu\'à 7 300 Mo/s, garantie 5 ans. Alternative éprouvée ; vérifiez le prix du jour.
+- **Crucial T705 4 To (stock restant) :** NVMe PCIe 5.0, lecture séquentielle jusqu\'à 14 100 Mo/s en 4 To, slot M.2 PCIe 5.0 requis. Plus rapide sur le papier, mais la gamme grand public est arrêtée ; Micron indique maintenir la garantie.
+- SSD ou NAS pour les modèles IA : un SSD NVMe interne sur la machine d\'inférence charge vite les poids à chaque changement de modèle. Un NAS sert de bibliothèque partagée et sauvegardée quand plusieurs machines ont besoin des mêmes fichiers. Le SSD est le plan de travail, le NAS le garde-manger. Cha
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- Vérifier le prix du SanDisk 850X 4 To sur Amazon
+- Le meilleur SSD NVMe interne pour une inférence IA locale auto-hébergée lit à au moins 5 Go/s et offre 2 à 4 To — le Samsung 990 Pro 4 To (env. 950 €) est le meilleur prix, le SanDisk 850X 4 To (env. 1 060 €) l\'alternative, et le Crucial T705 arrêté ne vaut que remisé.
+- **Évitez le RAID 5 avec de gros disques.** La reconstruction d\'un gros disque peut prendre un jour ou plus, et une seconde panne pendant ce temps fait tout perdre. Le RAID 6 l\'absorbe.
+- Arbre de décision en quatre questions pour choisir son stockage IA local : bibliothèque partagée, Synology ou QNAP, Samsung 990 Pro ou SanDisk 850X, et sauvegarde hors site. Un développeur seul finit avec un SSD et un disque externe, une bibliothèque partagée avec un NAS RAID 6 et la règle 3-2-1.
+- **3. Quel SSD pour la machine d\'inférence ?** Parmi les PCIe 4.0 actuels : Samsung 990 Pro. Même classe si elle est proposée moins cher que le Samsung : SanDisk 850X.
+- **Où acheter :** Amazon et des revendeurs spécialisés comme LDLC proposent du stockage Synology, QNAP, Samsung et SanDisk. Les NAS sont souvent vendus sans disques : prévoyez-les à part.
+- **Les prix des SSD ont bougé en 2026 :** comparez le Samsung 990 Pro et le SanDisk 850X le jour même, et n\'achetez un Crucial T705 en stock restant que s\'il est nettement moins cher.
+- Prix relevés le 13 décembre 2026. Ce sont des estimations : ouvrez la fiche du revendeur avant d\'acheter.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- Parcourir les SSD SanDisk 850X sur Amazon
+- **Alimenter une machine GPU depuis le partage du NAS.** Charger les poids par le réseau prend des minutes en Gigabit pour les gros modèles. Chargez depuis un SSD local et gardez la bibliothèque sur le NAS.
+- **Utiliser le RAID 5 avec de gros disques.** La reconstruction peut prendre un jour ou plus, et une seconde panne pendant ce temps est fatale. Préférez le RAID 6 pour toute bibliothèque importante.
+- **S\'attacher à une seule marque de SSD.** La pénurie de 2026 a fait bouger les prix : comparez le Samsung 990 Pro et le SanDisk 850X le jour de l\'achat.
+- [SanDisk — page produit Optimus GX PRO 850X](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — le SSD auparavant vendu comme WD_BLACK SN850X.
+- [Synology — caractéristiques du DS925+](https://www.synology.com/en-us/products/DS925+) — baies, ports 2,5 GbE, slots M.2 et compatibilité des disques.
+- [Micron — arrêt de l\'activité grand public Crucial](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — fin des livraisons en février 2026, garantie maintenue.
+- [Notebookcheck — test de l\'UGREEN iDX6011 Pro](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — caractéristiques et temps de réponse des modèles locaux.
+- [ServeTheHome — test du Minisforum N5 Pro](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — matériel, consommation et logiciel.
+- [QNAP — LLM privés sur un NAS](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — guide du constructeur pour Ollama et Open WebUI.
+- [LDLC — Synology DS925+](https://www.ldlc.com/fiche/PB00684121.html) — prix utilisé pour le DS925+.
+- [materiel.net — Samsung 990 Pro 4 To](https://www.materiel.net/produit/202308100012.html) — prix utilisé pour le 990 Pro.
+- Oui pour de petits modèles sur certains boîtiers, mais c\'est rarement le bon endroit pour les grands. Un NAS classique a un processeur modeste et peu de RAM, et même les NAS IA restent derrière une machine GPU. Gardez la bibliothèque sur le NAS, copiez le modèle sur le SSD de la machine d\'inférenc
+- Parmi les PCIe 4.0 actuels, le Samsung 990 Pro (jusqu\'à 7 450 Mo/s) et le SanDisk 850X (jusqu\'à 7 300 Mo/s) sont proches. Le Crucial T705 est donné jusqu\'à 14 100 Mo/s (4 To, slot PCIe 5.0 requis), mais sa gamme est arrêtée. Un modèle 70B en Q4 pèse environ 35-42 Go.
+- Le RAID 6 survit à deux pannes de disques simultanées, le RAID 5 à une seule. La reconstruction d\'un gros disque peut prendre un jour ou plus ; une seconde panne pendant ce temps détruit la grappe. Le RAID 6 est donc le choix le plus sûr pour une bibliothèque de modèles.
+- Oui. La pénurie de puces mémoire de 2026 a fait monter les prix de la NAND et des SSD, et Micron a arrêté Crucial grand public. Un Samsung 990 Pro 4 To coûte environ 950 € (13 décembre 2026). Confirmez le prix sur la fiche du revendeur.
+- Quel NAS peut exécuter un LLM local sur l\'appareil, sans serveur GPU séparé ?
+- Les NAS IA avec beaucoup de mémoire, comme l\'UGREEN iDX6011 Pro (64 Go) et le Minisforum N5 Pro (jusqu\'à 96 Go), sont conçus pour cela. Les NAS x86 avec Docker exécutent aussi de petits modèles avec Ollama. Les réponses sont bien plus lentes que sur une machine GPU. PromptQuorum n\'a pas testé ces
+- Combien coûte un SSD interne rapide pour des modèles IA locaux ?
+- Au 13 décembre 2026, un Samsung 990 Pro 4 To (PCIe 4.0) coûte environ 950 € et un SanDisk 850X 4 To environ 1 060 €. Le Crucial T705 PCIe 5.0 n\'existe plus qu\'en stock restant, Micron ayant arrêté la gamme grand public.
+- Ai-je besoin d\'un NAS scale-out pour des charges IA ?
+- En général non pour une petite équipe. Un NAS scale-out est un cluster qui gagne en capacité et en débit à chaque nœud, proposé par exemple par Dell (PowerScale), NetApp, Qumulo ou VAST Data. Il est utile quand de nombreux serveurs GPU lisent les mêmes jeux de données en même temps. Pour une bibliot
+- ローカルAI向けのストレージに関するアドバイスの多くは、容量という1つの数値だけを最適化しており、2つのストレージの役割が関わっているという点を見落としています。高速なNVMe SSDは、推論時にモデルが読み込まれる場所です。NASは、モデルライブラリが保管され、バックアップされ、複数のマシン間で共有される場所です。この2つは交換可能ではなく、一方が必要なときにもう一方を買ってしまうのが最もよくあるストレージの失敗です。本ガイドでは、ライブラリの役割についてSynologyとQNAPのNAS機器を、読み込みの役割についてSamsungとSanDiskのSSDを、購入を左右する数値（容量、冗長性
+- モデルライブラリにはNAS、高速読み込みにはNVMe SSD — 役割は1つではなく2つ。Synology、QNAP、Samsung、SanDiskをローカルAIストレージ向けに概算価格（購入前に要確認）で比較。
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **ローカルAIモデル向けの無理のない構成は、推論時にモデルを読み込む高速NVMe SSDと、共有してバックアップするモデルライブラリ用のNASです。役割が違います。ライブラリにはRAID 6のSynologyまたはQNAPの4ベイNASが向きます。内蔵SSDはSamsung 990 Pro 4TBとSanDisk Optimus GX PRO 850X 4TB（旧WD_BLACK SN850X）を比較してください。どちらも公称の順次読み取りは5 GB/sを超えます。**
+- 役割ごとに予算を分けます。推論時の読み込みにはSamsung 990 ProかSanDisk 850XなどのハイエンドNVMe SSDを選びます。複数のPCで共有しバックアップが必要なライブラリには4ベイNASを使い、ソフトの簡単さならSynology、価格あたりのハードならQNAPで、RAID 6にします。一人開発ならNASは不要で、SSDと外付けバックアップドライブで足ります。
+- 高速読み込み：推論用PCにSamsung 990 ProまたはSanDisk 850XのNVMe SSD
+- **従来型のNASは推論マシンではありません。** 一部のAI NASは小型モデルを実行できますが、通常のNASはライブラリを保管し、読み込みはGPUマシンのSSDが担います。
+- **読み込み重視のおすすめ：Samsung 990 Pro 4TB（約¥164,000）、次点はSanDisk 850X（約¥190,000）。** Q4の70Bモデルは約35-42 GBあるため、モデル切り替え時に速度差を感じます。
+- **NASはRAID 6で運用してください。** 2台の同時故障に耐える、より安全な選択です。RAID 5では長いリビルド中の2台目の故障でアレイを失います。
+- **2026年は価格が上がりました。** メモリ不足でNANDとSSDが値上がりし、MicronはCrucialの一般向け事業を終了しました。価格は目安とし、購入前に確認してください。
+- **ネットワーク速度：** ギガビットでは35 GBのモデルの転送に約5分かかります。2.5GbEや10GbEで短縮でき、複数人が大きなモデルを頻繁にコピーする場合に効きます。
+- 価格比較用にもう一つPCIe 4.0の候補が欲しい
+- **ネットワーク：** DS925+は2.5GbEポートが2つで、10GbEの増設はできません。ギガビットで35 GBのモデルは約5分で、ライブラリ用途には十分です。
+- **価格：** DS925+は本体のみで約¥156,770（価格.com）。DSM 7.3以降、2025年モデルは他社製の3.5インチと2.5インチSATAドライブに対応しますが、M.2のプールやキャッシュはSynologyの互換性リスト掲載品が必要です。
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **価格：** TS-464（8GB RAM）は本体のみで約¥109,800、ドライブは別途です。
+- AI NAS：NAS単体でローカルLLMは動くのか
+- **一部の機種は、主に小型モデルなら動きます。決め手はTOPSではなくメモリ容量と帯域です。** PromptQuorumは以下の製品をテストしていません。内容はメーカー仕様と公開レビューに基づきます。
+- **Docker対応のx86 NAS：** QNAPはContainer StationでOllamaとOpen WebUIを動かす方法を公開しています。8GB RAMなら小型モデルと遅い応答を想定してください。
+- **UGREEN NASync iDX6011 Pro：** Core Ultra 7 255H、はんだ付けの64GB RAM、SATA 6ベイ、M.2 2基、10GbE 2ポート、OCuLink。Notebookcheckのレビューでは、ローカルのQwen3へのレシピ依頼が約2.5分、クラウドモデルは8秒未満でした。
+- **Minisforum N5 Pro：** 50 TOPSのNPUを持つRyzen AI 9 HX PRO 370、最大96GBのECC DDR5、SATA 5ベイ、10GbEと5GbE、外付けGPU用OCuLink。
+- **まずメモリ：** モデルとコンテキストがRAMに収まる必要があり、トークン速度はメモリ帯域で決まります。購入前に使いたいモデルの公開実測値を確認してください。
+- **分離構成：** ファイル用のシンプルなNASと、モデル用のGPUマシンやミニPCに分けると、ドライバー問題がデータに波及せず、別々に増強できます。
+- **ストレージ用途の候補：** Synology DS925+（4GB RAM）とQNAP TS-464（8GB）は、まずライブラリ用の機器です。
+- モデル読み込み用の高速SSD：Samsung 990 ProとSanDisk 850X
+- **推論マシン上のハイエンドなPCIe 4.0 NVMe SSDこそが、モデルがディスクからVRAMに読み込まれる際の待ち時間を短縮するものです — Samsung 990 ProとSanDisk 850Xが2つの選択肢です。** これはもう一方のストレージの役割です。ライブラリではなく、GPUマシンがモデルを切り替えるたびに重みを読み込むドライブです。
+- **Samsung 990 Pro：** ハイエンドのPCIe 4.0 NVMe SSD。価格調査では4TBでSanDiskより安価です。Q4の70Bモデルは約35-42 GBなので、切り替え時に読み取り速度が効きます。
+- **SanDisk Optimus GX PRO 850X：** 旧WD_BLACK SN850Xの新名称で、同クラスのPCIe 4.0 SSD。当日Samsungが高い場合の代替です。
+- **価格：** 4TBはSamsung 990 Proが約¥164,000、SanDisk 850Xが約¥190,000です。
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- AmazonでSanDisk 850Xの価格を確認
+- **ローカルAI推論向けの内蔵NVMe SSDは、順次読み取り5 GB/s以上、容量2TB以上が目安です。大きなモデルを複数使い分けるなら4TB。** Q4の70Bモデルは約35-42 GBで、キャッシュにないモデルはディスクから全体を読み込みます。以下の製品は公称値で5 GB/sを超えます。なお、Micronは2026年2月でCrucialの一般向け出荷を終えたため、Crucial T705は在庫限りです。
+- **Samsung 990 Pro 4TB（約¥164,000）：** PCIe 4.0 NVMe、順次読み取り最大7,450 MB/s、5年保証、2,400 TBW。価格面でのおすすめです。
+- **SanDisk Optimus GX PRO 850X 4TB（約¥190,000、旧WD_BLACK SN850X）：** PCIe 4.0 NVMe、順次読み取り最大7,300 MB/s、5年保証。実績ある代替で、当日の価格を確認してください。
+- **Crucial T705 4TB（在庫限り）：** PCIe 5.0 NVMe、4TBモデルは最大14,100 MB/s、PCIe 5.0のM.2スロットが必要です。仕様上は高速ですが一般向けは終了しています。保証はMicronが継続するとしています。
+- AIモデルのSSDとNAS：推論マシンの内蔵NVMe SSDはモデル切り替えのたびに重みを高速に読み込みます。複数のPCが同じファイルを使うなら、NASを共有のバックアップ済みライブラリにします。SSDは調理台、NASは食品庫です。NASからネットワーク経由で読み込むこともできますが時間がかかり（ギガビットで35 GBに約5分）、読み込み後のトークン毎秒には影響しません。
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- AmazonでSanDisk 850X 4TBの価格を確認
+- セルフホストのローカルAI推論向け内蔵NVMe SSDは順次読み取り5 GB/s以上、容量2-4TBが目安です。価格面はSamsung 990 Pro 4TB（約¥164,000）、次点はSanDisk 850X 4TB（約¥190,000）、終売のCrucial T705は値引き時のみ検討します。
+- **大容量ドライブでRAID 5は避けてください。** 大容量の再構築は1日以上かかることがあり、その間に2台目が故障すると全データを失います。RAID 6なら耐えられます。
+- ローカルAI向けストレージを4つの質問で選ぶフローチャート：共有ライブラリ、SynologyかQNAPか、Samsung 990 ProかSanDisk 850Xか、オフサイトバックアップ。一人開発はSSDと外付けドライブ、共有ライブラリはRAID 6のNASと3-2-1ルールにたどり着きます。
+- **3. 推論マシンのSSDは？** 現行のPCIe 4.0ではSamsung 990 Pro。Samsungより安く出ていれば同クラスのSanDisk 850X。
+- **購入先：** Amazonや専門店でSynology、QNAP、Samsung、SanDiskの製品を扱っています。NASは多くが本体のみの販売なので、ドライブは別に予算を組みます。
+- **2026年はSSD価格が動きました：** Samsung 990 ProとSanDisk 850Xを当日に比較し、在庫限りのCrucial T705は明らかに安い場合のみ購入します。
+- 価格は2026年12月13日時点の目安です。購入前に販売店の最新表示を確認してください。
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- AmazonでSanDisk 850X SSDを見る
+- **NASの共有フォルダからGPUマシンに直接読み込む。** 大きなモデルはギガビットで数分かかります。ローカルSSDから読み込み、ライブラリはNASに置きます。
+- **大容量ドライブでRAID 5を使う。** リビルドは1日以上かかることがあり、その間の2台目の故障は致命的です。大事なライブラリにはRAID 6を使ってください。
+- **SSDのブランドを一つに決めつける。** 2026年のメモリ不足で価格が動いたので、購入日にSamsung 990 ProとSanDisk 850Xを比較します。
+- [SanDisk — Optimus GX PRO 850X 製品ページ](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — 旧WD_BLACK SN850X。
+- [Synology — DS925+ 仕様](https://www.synology.com/en-us/products/DS925+) — ベイ数、2.5GbE、M.2、ドライブ互換性。
+- [Micron — Crucial一般向け事業からの撤退](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — 出荷は2026年2月まで、保証は継続。
+- [Notebookcheck — UGREEN iDX6011 Pro レビュー](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — 仕様とローカルモデルの応答時間。
+- [ServeTheHome — Minisforum N5 Pro レビュー](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — ハードウェア、消費電力、ソフトウェア。
+- [QNAP — NASでのプライベートLLM](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — OllamaとOpen WebUIのメーカーガイド。
+- [価格.com — Synology DS925+](https://search.kakaku.com/DiskStation%20DS925%2B/) — DS925+の参照価格。
+- [価格.com — Samsung 990 PRO 4TB](https://kakaku.com/item/K0001570058/) — 990 Proの参照価格。
+- 一部の機種なら小型モデルは可能ですが、大きなモデルには通常向きません。従来型NASはCPUが控えめでRAMも少なく、AI NASでもGPUマシンには及びません。ライブラリはNASに置き、推論マシンのSSDにモデルをコピーして実行してください。
+- 現行のPCIe 4.0ではSamsung 990 Pro（最大7,450 MB/s）とSanDisk 850X（最大7,300 MB/s）が僅差です。Crucial T705は最大14,100 MB/s（4TB、PCIe 5.0が必要）ですが終売です。Q4の70Bモデルは約35-42 GBです。
+- RAID 6は2台の同時故障に耐え、RAID 5は1台だけです。大容量の再構築は1日以上かかることがあり、その間の2台目の故障でアレイを失います。失いたくないモデルライブラリにはRAID 6が安全です。
+- はい。2026年のメモリチップ不足でNANDとSSDが値上がりし、MicronはCrucialの一般向けを終了しました。Samsung 990 Pro 4TBは約¥164,000です（2026年12月13日）。購入前に販売店で確認してください。
+- 別のGPUサーバーなしでNAS本体がローカルLLMを実行できる機種は？
+- UGREEN iDX6011 Pro（64GB）やMinisforum N5 Pro（最大96GB）のようなメモリの多いAI NASは本体実行を想定しています。Docker対応のx86 NASでもOllamaで小型モデルは動きます。応答はGPUマシンよりかなり遅くなります。PromptQuorumはこれらをテストしていません。
+- ローカルAIモデル向けの高速内蔵SSDはいくらですか？
+- 2026年12月13日時点で、PCIe 4.0のSamsung 990 Pro 4TBは約¥164,000、SanDisk 850X 4TBは約¥190,000です。PCIe 5.0のCrucial T705は、Micronが一般向けを終了したため在庫限りです。
+- 小規模チームではたいてい不要です。スケールアウトNASは、ノードを増やすと容量と転送性能が増えるクラスターで、Dell（PowerScale）、NetApp、Qumulo、VAST Dataなどが提供しています。多数のGPUサーバーが同じデータを同時に読む場合に向きます。共有モデルライブラリなら4ベイNASとローカルNVMe SSDで足ります。PromptQuorumは法人向けストレージをテストしていません。
+- 大多数针对本地 AI 的存储建议只优化一个数字——容量——却忽视了其中涉及两项存储任务。快速的 NVMe SSD 是推理时模型加载的来源；NAS 则是模型库的所在地，负责保持备份并在多台机器之间共享。两者不可互换，在需要其中一个时却买了另一个，是最常见的存储错误。本指南就左右购买决策的几项数据——容量、冗余、传输速度和价格——比较了承担模型库角色的 Synology 与 QNAP NAS 设备，以及承担加载角色的 Samsung 与 SanDisk SSD。关于价格有一点提醒：2026 年的内存芯片短缺把 SSD 价格推到了远高于以往的水平，因此本文每个价格都请视为大致估算——购买前请确认当前
+- 面向本地 AI 模型比较 Synology 与 QNAP NAS 设备以及 Samsung 与 SanDisk SSD：RAID 6 冗余、快速模型加载、容量和预估价格（购买前请确认）。
+- NAS 用于模型库，NVMe SSD 用于快速加载——两项任务，而非一项。就本地 AI 存储以预估价格（购买前请确认）比较 Synology、QNAP、Samsung、SanDisk。
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **适合本地 AI 模型的合理配置是：一块快速 NVMe SSD 负责推理时加载模型，加一台 NAS 存放共享并备份的模型库，两者分工不同。模型库可选 4 盘位 Synology 或 QNAP NAS 并用 RAID 6。内置 SSD 建议比较 Samsung 990 Pro 4TB 和 SanDisk Optimus GX PRO 850X 4TB（原 WD_BLACK SN850X），两者标称顺序读取均超过 5 GB/s。**
+- 按任务分配预算。推理时要快速加载模型，选高端 NVMe SSD：Samsung 990 Pro 或 SanDisk 850X。多台机器共享且需要备份的模型库，选 4 盘位 NAS：软件最省心选 Synology，同样价钱要更多硬件选 QNAP，并使用 RAID 6。单人开发者可以不买 NAS，用一块 SSD 加一块外置备份盘。
+- 快速加载：在推理机上使用 Samsung 990 Pro 或 SanDisk 850X NVMe SSD
+- **传统 NAS 不是推理机。** 少数 AI NAS 可以自己运行小模型；普通 NAS 存放模型库，加载由 GPU 主机上的 SSD 完成。
+- **快速加载首选 Samsung 990 Pro 4TB（美国约 $700），SanDisk 850X（约 $800–850）为备选。** Q4 的 70B 模型约 35-42 GB，每次切换模型都能感受到加载速度。
+- **以 RAID 6 运行 NAS。** RAID 6 可承受两块硬盘同时故障，是更稳妥的选择；RAID 5 在漫长重建期间再坏一块就会丢失阵列。
+- **2026 年价格上涨。** 存储芯片短缺推高了 NAND 和 SSD 价格，Micron 也终止了 Crucial 消费级产品线。所有价格仅为估计，购买前请复核。
+- **网络速度：** 千兆网传输 35 GB 模型约需 5 分钟；2.5GbE 或 10GbE 更快，多人经常复制大模型时才有明显意义。
+- **网络：** DS925+ 有两个 2.5GbE 网口，不支持升级 10GbE；千兆下传 35 GB 模型约 5 分钟，作模型库足够。
+- **价格：** DS925+ 主机约 $690–890（美国报价），硬盘另算。DSM 7.3 起，2025 款支持第三方 3.5 英寸和 2.5 英寸 SATA 硬盘；M.2 存储池和缓存仍需用 Synology 兼容列表中的盘。
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **价格：** 8 GB 内存的 TS-464 主机约 $640（美国），硬盘另算。
+- AI NAS：NAS 能自己运行本地 LLM 吗？
+- **部分机型可以，主要是小模型；决定效果的是内存容量和带宽，而不是 TOPS 数字。** PromptQuorum 没有测试下列设备，信息来自厂商规格和公开评测。
+- **支持 Docker 的 x86 NAS：** QNAP 文档介绍了用 Container Station 运行 Ollama 和 Open WebUI。8 GB 内存只适合小模型，回复较慢。
+- **UGREEN NASync iDX6011 Pro：** Core Ultra 7 255H、64 GB 板载内存、6 个 SATA 盘位、2 个 M.2、双 10GbE 和 OCuLink。Notebookcheck 评测中，本地 Qwen3 生成菜谱约用 2.5 分钟，云端模型不到 8 秒。
+- **Minisforum N5 Pro：** Ryzen AI 9 HX PRO 370（50 TOPS NPU）、最多 96 GB ECC DDR5、5 个 SATA 盘位、10GbE 加 5GbE，以及用于外接 GPU 的 OCuLink。
+- **先看内存：** 模型和上下文必须装进内存，生成速度受内存带宽限制。购买前查一下所选模型的公开速度数据。
+- **分开部署：** 普通 NAS 存文件，独立 GPU 主机或迷你主机跑模型，驱动问题不会波及数据，两边可单独升级。
+- **纯存储选择：** Synology DS925+（4 GB 内存）和 QNAP TS-464（8 GB）首先是模型库设备。
+- 用于模型加载的快速 SSD：Samsung 990 Pro 和 SanDisk 850X
+- **推理机上的高端 PCIe 4.0 NVMe SSD 才是缩短模型从硬盘加载到显存时等待的关键——Samsung 990 Pro 和 SanDisk 850X 是这两个之选。** 这是另一项存储任务：不是模型库，而是 GPU 机器在每次切换模型时读取权重的那块硬盘。
+- **Samsung 990 Pro：** 高端 PCIe 4.0 NVMe SSD，4 TB 版在本次比较中是美国价格最低的一款。Q4 的 70B 模型约 35-42 GB，切换模型时读取速度很关键。
+- **SanDisk Optimus GX PRO 850X：** WD_BLACK SN850X 的新名称，同级别 PCIe 4.0 NVMe SSD；当天 Samsung 更贵时可以比较。
+- **价格：** 美国 4 TB 版 Samsung 990 Pro 约 $700，SanDisk 850X 约 $800–850（2 TB：Samsung 约 $380–410，SanDisk 约 $390–580）。
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- 在 Amazon 查看 SanDisk 850X 价格
+- **适合本地 AI 推理的内置 NVMe SSD，顺序读取应不低于 5 GB/s，容量至少 2 TB；若在多个大模型间切换则选 4 TB。** Q4 的 70B 模型约 35-42 GB，未缓存的模型要从硬盘完整读取。下列硬盘标称均超过 5 GB/s。注意：Micron 自 2026 年 2 月起不再出货 Crucial 消费级产品，Crucial T705 现在只是余货。
+- **Samsung 990 Pro 4TB（约 $700）：** PCIe 4.0 NVMe，顺序读取最高 7,450 MB/s，5 年质保，2,400 TBW。按当前美国价格是性价比之选。
+- **SanDisk Optimus GX PRO 850X 4TB（约 $800–850，原 WD_BLACK SN850X）：** PCIe 4.0 NVMe，顺序读取最高 7,300 MB/s，5 年质保。成熟的备选，购买当天比价。
+- **Crucial T705 4TB（约 $800，余货）：** PCIe 5.0 NVMe，4 TB 版顺序读取最高 14,100 MB/s，需要 PCIe 5.0 M.2 插槽。参数更高，但消费级产品线已结束；Micron 称继续提供质保。
+- AI 模型用 SSD 还是 NAS：推理机的内置 NVMe SSD 在每次切换模型时快速加载权重；多台机器需要同样的文件时，用 NAS 做共享且备份的模型库。SSD 是操作台，NAS 是储藏室。通过网络从 NAS 加载也可以，但更慢（千兆下 35 GB 约 5 分钟），加载完成后不影响每秒 token 数。
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- 在 Amazon 查看 SanDisk 850X 4TB 价格
+- 自托管本地 AI 推理的内置 NVMe SSD 顺序读取应不低于 5 GB/s、容量 2-4 TB——Samsung 990 Pro 4TB（约 $700）是性价比之选，SanDisk 850X 4TB（约 $800–850）为备选，已停产的 Crucial T705 只有降价时才值得。
+- **大容量硬盘避免用 RAID 5。** 重建大盘可能需要一天或更久，期间第二块盘损坏就会全部丢失。RAID 6 可以承受。
+- 用四个问题选择本地 AI 存储的决策流程图：是否共享模型库、Synology 还是 QNAP、Samsung 990 Pro 还是 SanDisk 850X、是否有异地备份。单人开发者得到 SSD 加外置盘，共享模型库得到 RAID 6 NAS 加 3-2-1 规则。
+- **3. 推理机选哪款 SSD？** 现行 PCIe 4.0 中美国价格较低的是 Samsung 990 Pro；若 SanDisk 850X 降到比它便宜，可选同级的它。
+- **购买渠道：** Amazon 和 Newegg 销售 Synology、QNAP、Samsung 和 SanDisk 存储产品。NAS 通常只卖主机，硬盘要另行预算。
+- **2026 年 SSD 价格有波动：** 当天比较 Samsung 990 Pro 和 SanDisk 850X，余货 Crucial T705 只有明显更便宜时才买。
+- 美国价格，核对日期为 2026 年 12 月 13 日，仅为估计；购买前请打开零售商页面确认。
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- 在 Amazon 浏览 SanDisk 850X SSD
+- **直接用 NAS 共享盘给 GPU 主机加载模型。** 大模型经千兆网加载要多花几分钟。应从本地 SSD 加载，模型库留在 NAS。
+- **在大容量硬盘上使用 RAID 5。** 重建可能需要一天或更久，期间第二次故障是致命的。重要的模型库应使用 RAID 6。
+- **只认一个 SSD 品牌。** 2026 年存储短缺让价格波动，购买当天比较 Samsung 990 Pro 和 SanDisk 850X。
+- [SanDisk — Optimus GX PRO 850X 产品页](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — 原名 WD_BLACK SN850X。
+- [Synology — DS925+ 规格](https://www.synology.com/en-us/products/DS925+) — 盘位、2.5GbE、M.2 插槽与硬盘兼容性。
+- [Micron — 退出 Crucial 消费业务](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — 2026 年 2 月停止出货，质保继续。
+- [Notebookcheck — UGREEN iDX6011 Pro 评测](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — 规格与本地模型响应时间。
+- [ServeTheHome — Minisforum N5 Pro 评测](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — 硬件、功耗和软件。
+- [QNAP — 在 NAS 上运行私有 LLM](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — 厂商关于 Ollama 和 Open WebUI 的指南。
+- [MaxMyBuild — Samsung 990 Pro 4TB 价格](https://www.maxmybuild.com/storage/nvme-ssds/samsung-990-pro/4tb) — Samsung 价格来源。
+- [PGrid — SanDisk 850X 4TB 价格](https://www.pgrid.app/us/ssds/sandisk-optimus-gx-pro-850x-4000gb-m2-2280) — SanDisk 价格来源。
+- 部分机型能跑小模型，但通常不适合大模型。传统 NAS 的 CPU 一般、内存少，即使 AI NAS 也落后于 GPU 主机。模型库放在 NAS，把模型复制到推理机的 SSD 上运行。
+- 在现行 PCIe 4.0 中，Samsung 990 Pro（最高 7,450 MB/s）和 SanDisk 850X（最高 7,300 MB/s）很接近。Crucial T705 标称最高 14,100 MB/s（4 TB，需 PCIe 5.0 插槽），但产品线已结束。Q4 的 70B 模型约 35-42 GB。
+- RAID 6 可承受两块硬盘同时故障，RAID 5 只能承受一块。重建大盘可能需要一天或更久，期间再坏一块整个阵列就丢失。对不能丢的模型库，RAID 6 更稳妥。
+- 是的。2026 年存储芯片短缺推高了 NAND 和 SSD 价格，Micron 也终止了 Crucial 消费级产品线。美国 4 TB Samsung 990 Pro 约 $700，SanDisk 850X 约 $800–850（2026 年 12 月 13 日）。购买前请确认。
+- 哪些 NAS 不需要单独的 GPU 服务器就能在本机运行本地 LLM？
+- 内存较大的 AI NAS，例如 UGREEN iDX6011 Pro（64 GB）和 Minisforum N5 Pro（最多 96 GB），就是为本机运行设计的。支持 Docker 的 x86 NAS 也能用 Ollama 跑小模型。回复速度远慢于 GPU 主机。PromptQuorum 没有测试这些设备。
+- 2026 年 12 月 13 日的美国价格：4 TB Samsung 990 Pro（PCIe 4.0）约 $700，SanDisk 850X 约 $800–850。PCIe 5.0 的 Crucial T705 因 Micron 终止消费级产品线只剩余货。
+- AI 工作负载需要横向扩展（scale-out）NAS 吗？
+- 小团队通常不需要。横向扩展 NAS 是通过增加节点来提升容量和吞吐量的集群，供应商包括 Dell（PowerScale）、NetApp、Qumulo、VAST Data 等。当很多 GPU 服务器同时读取同样的数据集时才有意义。共享模型库用 4 盘位 NAS 加本地 NVMe SSD 就够了。PromptQuorum 没有测试企业级存储。
+- La mayoría de los consejos de almacenamiento para IA local optimizan un único número —la capacidad— y pasan por alto que hay dos tareas de almacenamiento involucradas. Un SSD NVMe rápido es el lugar desde donde se cargan los modelos en el momento de la inferencia; un NAS es donde reside la bibliotec
+- Compara NAS Synology y QNAP más SSD Samsung y SanDisk para modelos de IA local: redundancia RAID 6, carga rápida, capacidad y precios de 2026.
+- NAS para la biblioteca de modelos, SSD NVMe para carga rápida — dos tareas, no una. Synology, QNAP, Samsung, SanDisk comparados para almacenamiento de IA local con precios estimados (confirma antes de comprar).
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **Una configuración sensata para modelos de IA local combina un SSD NVMe rápido para cargar modelos durante la inferencia y un NAS para la biblioteca compartida y con copia de seguridad: son dos tareas distintas. Para la biblioteca funciona bien un NAS Synology o QNAP de 4 bahías en RAID 6. Como SSD
+- Divide el presupuesto según la tarea. Para cargar rápido los modelos, compra un SSD NVMe de gama alta: Samsung 990 Pro o SanDisk 850X. Para la biblioteca que comparten varios equipos y necesita copia, compra un NAS de 4 bahías — Synology por el software más sencillo, QNAP por más hardware por euro —
+- Carga rápida: SSD NVMe Samsung 990 Pro o SanDisk 850X en el equipo de inferencia
+- NAS con IA: modelos en el NAS
+- **Un NAS clásico no es tu equipo de inferencia.** Algunos NAS con IA ejecutan modelos pequeños; un NAS normal guarda la biblioteca y el SSD del equipo con GPU hace la carga.
+- **Elección para carga rápida: Samsung 990 Pro de 4 TB (unos 760 €, precio en Alemania), con el SanDisk 850X (unos 620–1.060 € en Europa) como alternativa.** Un modelo 70B en Q4 ocupa unos 35-42 GB, así que la velocidad de carga se nota al cambiar de modelo.
+- **Usa RAID 6 en el NAS.** Sobrevive a dos fallos simultáneos y es la opción más segura; con RAID 5, un segundo fallo durante una reconstrucción larga pierde el conjunto.
+- **Los precios subieron en 2026.** La escasez de chips de memoria encareció la NAND y los SSD, y Micron cerró su línea de consumo Crucial. Trata cada precio como una estimación y compruébalo antes de comprar.
+- **Velocidad de red:** por Gigabit Ethernet un modelo de 35 GB tarda unos 5 minutos en copiarse; 2,5 o 10 GbE lo acortan, algo útil cuando varias personas copian modelos grandes a menudo.
+- Ninguna — combina con un respaldo
+- Línea descatalogada: solo con buen descuento
+- unos 620–1.060 € los 4 TB
+- Quiero una segunda opción PCIe 4.0 para comparar precios
+- **Red:** el DS925+ tiene dos puertos 2,5 GbE y ninguna opción de 10 GbE; por Gigabit un modelo de 35 GB tarda unos 5 minutos, suficiente para la biblioteca.
+- **Precio:** unos 773 € por el DS925+ sin discos (comparador alemán; en España puede variar). Desde DSM 7.3 los modelos de 2025 admiten discos de terceros SATA de 3,5" y 2,5"; los volúmenes y cachés M.2 requieren unidades de la lista de compatibilidad de Synology.
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **Precio:** unos 772 € por el TS-464 con 8 GB de RAM (LDLC España), discos aparte.
+- NAS con IA: ¿puede un NAS ejecutar un LLM local?
+- **Sí, algunos pueden, sobre todo con modelos pequeños: deciden la capacidad y el ancho de banda de la memoria, no la cifra de TOPS.** PromptQuorum no ha probado ninguno de los equipos siguientes; los datos vienen de fichas del fabricante y pruebas publicadas.
+- **NAS x86 con Docker:** QNAP documenta cómo ejecutar Ollama y Open WebUI con Container Station. Con 8 GB de RAM, cuenta solo con modelos pequeños y respuestas lentas.
+- **UGREEN NASync iDX6011 Pro:** Core Ultra 7 255H, 64 GB de RAM soldada, seis bahías SATA, dos ranuras M.2, dos puertos 10 GbE y OCuLink. En la prueba de Notebookcheck, una petición de receta a Qwen3 en local tardó unos 2,5 minutos, frente a menos de 8 segundos con un modelo en la nube.
+- **Minisforum N5 Pro:** Ryzen AI 9 HX PRO 370 con NPU de 50 TOPS, hasta 96 GB de DDR5 ECC, cinco bahías SATA, 10 GbE más 5 GbE y OCuLink para una GPU externa.
+- **Primero la memoria:** el modelo y su contexto deben caber en la RAM, y la velocidad de tokens depende del ancho de banda. Busca una cifra publicada para tu modelo antes de comprar.
+- **Configuración separada:** un NAS sencillo para archivos y un equipo con GPU o mini PC para modelos aleja los problemas de controladores de tus datos y permite ampliar cada parte.
+- **Solo almacenamiento:** el Synology DS925+ (4 GB de RAM) y el QNAP TS-464 (8 GB) son ante todo bibliotecas.
+- SSD rápidos para carga de modelos: Samsung 990 Pro y SanDisk 850X
+- **Un SSD NVMe PCIe 4.0 de gama alta en la máquina de inferencia es lo que acorta la espera cuando un modelo se carga desde el disco a la VRAM — el Samsung 990 Pro y el SanDisk 850X son las dos opciones.** Esta es la otra tarea de almacenamiento: no la biblioteca, sino el disco desde el que la máquin
+- **Samsung 990 Pro:** SSD NVMe PCIe 4.0 de gama alta y, en 4 TB, una de las opciones más baratas de esta comparativa. Un modelo 70B en Q4 ocupa unos 35-42 GB, así que la lectura cuenta al cambiar de modelo.
+- **SanDisk Optimus GX PRO 850X:** el nuevo nombre del WD_BLACK SN850X, un SSD PCIe 4.0 comparable; la alternativa si el Samsung está más caro ese día.
+- **Precio:** en 4 TB, unos 760 € el Samsung 990 Pro y unos 620–1.060 € el SanDisk 850X según la tienda (referencias europeas).
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- Ver precio del SanDisk 850X en Amazon
+- **El mejor SSD NVMe interno para inferencia de IA local lee al menos 5 GB/s en secuencial y tiene al menos 2 TB — 4 TB si alternas varios modelos grandes.** Un modelo 70B en Q4 ocupa unos 35-42 GB, y un modelo que no está en caché se lee entero del disco. Las unidades de abajo superan los 5 GB/s seg
+- **Samsung 990 Pro 4 TB (unos 760 €):** NVMe PCIe 4.0, lectura secuencial de hasta 7.450 MB/s, 5 años de garantía y 2.400 TBW. La opción calidad-precio.
+- **SanDisk Optimus GX PRO 850X 4 TB (unos 620–1.060 €), antes WD_BLACK SN850X:** NVMe PCIe 4.0, lectura secuencial de hasta 7.300 MB/s, 5 años de garantía. Alternativa probada; mira el precio del día.
+- **Crucial T705 4 TB (stock restante):** NVMe PCIe 5.0, lectura de hasta 14.100 MB/s en 4 TB, requiere ranura M.2 PCIe 5.0. Más rápido sobre el papel, pero la línea de consumo ha terminado; Micron indica que mantiene la garantía.
+- SSD o NAS para modelos de IA: un SSD NVMe interno en el equipo de inferencia carga rápido los pesos en cada cambio. Un NAS es la biblioteca compartida y respaldada cuando varios equipos necesitan los mismos archivos. El SSD es la encimera; el NAS, la despensa. Cargar desde el NAS funciona pero tarda
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- Ver precio del SanDisk 850X 4TB en Amazon
+- El mejor SSD NVMe interno para inferencia de IA local propia lee al menos 5 GB/s y tiene 2-4 TB: el Samsung 990 Pro 4 TB (unos 760 €) es la opción calidad-precio, el SanDisk 850X 4 TB (unos 620–1.060 €) la alternativa, y el descatalogado Crucial T705 solo merece la pena rebajado.
+- **Evita RAID 5 con discos grandes.** Reconstruir un disco grande puede llevar un día o más, y un segundo fallo en ese intervalo lo pierde todo. RAID 6 lo soporta.
+- Diagrama de decisión en cuatro preguntas para elegir almacenamiento de IA local: biblioteca compartida, Synology o QNAP, Samsung 990 Pro o SanDisk 850X y copia externa. Un desarrollador solo acaba con un SSD y un disco externo; una biblioteca compartida, con un NAS RAID 6 y la regla 3-2-1.
+- **3. ¿Qué SSD para el equipo de inferencia?** Entre los PCIe 4.0 actuales: Samsung 990 Pro. Misma clase si está más barata que el Samsung: SanDisk 850X.
+- **Dónde comprar:** Amazon y tiendas especializadas venden almacenamiento Synology, QNAP, Samsung y SanDisk. Los NAS suelen venderse sin discos: presupuéstalos aparte.
+- **Los precios de SSD cambiaron en 2026:** compara el Samsung 990 Pro y el SanDisk 850X el mismo día, y compra un Crucial T705 de stock restante solo si es claramente más barato.
+- Precios consultados el 13 de diciembre de 2026, con referencias de Alemania, Francia y España. Son estimaciones: abre la ficha de tu tienda antes de comprar.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- Ver SSD SanDisk 850X en Amazon
+- **Alimentar un equipo con GPU desde la carpeta del NAS.** Cargar los pesos por red añade minutos por Gigabit con modelos grandes. Carga desde un SSD local y deja la biblioteca en el NAS.
+- **Usar RAID 5 con discos grandes.** La reconstrucción puede llevar un día o más, y un segundo fallo en ese tiempo es fatal. Usa RAID 6 para cualquier biblioteca importante.
+- **Casarse con una sola marca de SSD.** La escasez de 2026 movió los precios: compara el Samsung 990 Pro y el SanDisk 850X el día de la compra.
+- [SanDisk — página del Optimus GX PRO 850X](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — el SSD antes vendido como WD_BLACK SN850X.
+- [Synology — especificaciones del DS925+](https://www.synology.com/en-us/products/DS925+) — bahías, puertos 2,5 GbE, ranuras M.2 y compatibilidad.
+- [Micron — salida del negocio de consumo Crucial](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — fin de envíos en febrero de 2026; la garantía continúa.
+- [Notebookcheck — análisis del UGREEN iDX6011 Pro](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — datos y tiempos de respuesta de modelos locales.
+- [ServeTheHome — análisis del Minisforum N5 Pro](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — hardware, consumo y software.
+- [QNAP — LLM privados en un NAS](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — guía del fabricante para Ollama y Open WebUI.
+- [geizhals — Synology DS925+](https://geizhals.de/synology-diskstation-ds925-a3476790.html) — precio usado para el DS925+.
+- [LDLC España — QNAP TS-464](https://www.ldlc.com/es-es/ficha/PB00553878.html) — precio usado para el TS-464.
+- Sí con modelos pequeños en algunos equipos, pero casi nunca es el lugar para los grandes. Un NAS clásico tiene una CPU modesta y poca RAM, y los NAS con IA siguen por detrás de un equipo con GPU. Guarda la biblioteca en el NAS, copia el modelo al SSD del equipo de inferencia y ejecútalo allí.
+- Entre los PCIe 4.0 actuales, el Samsung 990 Pro (hasta 7.450 MB/s) y el SanDisk 850X (hasta 7.300 MB/s) están muy igualados. El Crucial T705 anuncia hasta 14.100 MB/s (4 TB, requiere PCIe 5.0), pero su línea ha terminado. Un modelo 70B en Q4 ocupa unos 35-42 GB.
+- RAID 6 sobrevive a dos fallos de disco simultáneos; RAID 5 solo a uno. Reconstruir un disco grande puede llevar un día o más, y un segundo fallo en ese tiempo pierde el conjunto. Por eso RAID 6 es la opción más segura para una biblioteca de modelos.
+- Sí. La escasez de chips de memoria de 2026 subió la NAND y los SSD, y Micron cerró Crucial de consumo. Un Samsung 990 Pro de 4 TB cuesta unos 760 € en Alemania (13 de diciembre de 2026). Confirma el precio en tu tienda.
+- ¿Qué NAS puede ejecutar un LLM local en el propio equipo, sin servidor GPU aparte?
+- Los NAS con IA y mucha memoria, como el UGREEN iDX6011 Pro (64 GB) y el Minisforum N5 Pro (hasta 96 GB), están pensados para ello. Los NAS x86 con Docker también ejecutan modelos pequeños con Ollama. Las respuestas son mucho más lentas que en un equipo con GPU. PromptQuorum no ha probado estos equip
+- ¿Cuánto cuesta un SSD interno rápido para modelos de IA local?
+- A 13 de diciembre de 2026, un Samsung 990 Pro de 4 TB (PCIe 4.0) cuesta unos 760 € y un SanDisk 850X de 4 TB unos 620–1.060 € según la tienda europea. El Crucial T705 PCIe 5.0 solo queda en stock restante porque Micron cerró la línea de consumo.
+- ¿Necesito un NAS scale-out para cargas de IA?
+- Para un equipo pequeño, normalmente no. Un NAS scale-out es un clúster que gana capacidad y rendimiento al añadir nodos, de proveedores como Dell (PowerScale), NetApp, Qumulo o VAST Data. Compensa cuando muchos servidores GPU leen a la vez los mismos datos. Para una biblioteca compartida bastan un N
+- A maioria dos conselhos de armazenamento para IA local otimiza um único número —a capacidade— e ignora que há duas tarefas de armazenamento envolvidas. Um SSD NVMe rápido é o lugar de onde os modelos são carregados no momento da inferência; um NAS é onde a biblioteca de modelos reside, se mantém com
+- Compare NAS Synology e QNAP mais SSDs Samsung e SanDisk para modelos de IA local: redundância RAID 6, carregamento rápido, capacidade e preços de 2026.
+- NAS para a biblioteca de modelos, SSD NVMe para carregamento rápido — duas tarefas, não uma. Synology, QNAP, Samsung, SanDisk comparados para armazenamento de IA local com preços estimados (confirme antes de comprar).
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **Uma configuração sensata para modelos de IA local combina um SSD NVMe rápido para carregar os modelos na inferência com um NAS para a biblioteca compartilhada e com backup: são funções diferentes. Para a biblioteca, um NAS Synology ou QNAP de 4 baias em RAID 6 atende bem. Como SSD interno, compare
+- Divida o orçamento por função. Para carregar os modelos rápido, compre um SSD NVMe topo de linha: Samsung 990 Pro ou SanDisk 850X. Para a biblioteca que vários computadores compartilham e que precisa de backup, compre um NAS de 4 baias — Synology pelo software mais fácil, QNAP por mais hardware pelo
+- Carregamento rápido: SSD NVMe Samsung 990 Pro ou SanDisk 850X no computador de inferência
+- NAS com IA: modelos no NAS
+- **Um NAS clássico não é a sua máquina de inferência.** Alguns NAS com IA rodam modelos pequenos; um NAS comum guarda a biblioteca, e o SSD da máquina com GPU faz o carregamento.
+- **Escolha para carregamento rápido: Samsung 990 Pro de 4 TB (cerca de R$ 6.650 na KaBuM!, 30 de outubro de 2026), com o SanDisk 850X como alternativa.** Um modelo 70B em Q4 tem cerca de 35-42 GB, então a velocidade é sentida a cada troca de modelo.
+- **Use o NAS em RAID 6.** Ele sobrevive a duas falhas simultâneas e é a opção mais segura; no RAID 5, uma segunda falha durante uma reconstrução longa perde o conjunto.
+- **Os preços subiram em 2026.** A escassez de chips de memória encareceu NAND e SSDs, e a Micron encerrou a linha de consumo Crucial. Trate cada preço como estimativa e confira antes de comprar.
+- **Velocidade de rede:** por Gigabit Ethernet, um modelo de 35 GB leva cerca de 5 minutos para copiar; 2,5 ou 10 GbE encurtam isso, o que pesa quando várias pessoas copiam modelos grandes com frequência.
+- Carregamento rápido de modelos
+- Nenhuma — combine com um backup
+- Linha encerrada: só com bom desconto
+- ~US$ 800–850 nos EUA (4 TB)
+- Quero uma segunda opção PCIe 4.0 para comparar preços
+- **Rede:** o DS925+ tem duas portas 2,5 GbE e nenhuma opção de 10 GbE; por Gigabit um modelo de 35 GB leva cerca de 5 minutos, suficiente para a biblioteca.
+- **Preço:** aproximadamente R$ 6.500-8.500 só de hardware como estimativa anterior do varejo brasileiro; confirme o valor do DS925+ na loja. Desde o DSM 7.3, os modelos 2025 aceitam discos SATA de terceiros de 3,5" e 2,5"; pools e cache M.2 exigem unidades da lista de compatibilidade da Synology.
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **Preço:** aproximadamente R$ 5.500-7.500 só de hardware como estimativa anterior para o TS-464; discos à parte.
+- NAS com IA: um NAS consegue rodar um LLM local?
+- **Sim, alguns conseguem, principalmente com modelos pequenos: quem decide é a capacidade e a largura de banda da memória, não o número de TOPS.** O PromptQuorum não testou nenhum dos aparelhos abaixo; os dados vêm de fichas dos fabricantes e testes publicados.
+- **NAS x86 com Docker:** a QNAP documenta como rodar Ollama e Open WebUI pelo Container Station. Com 8 GB de RAM, espere só modelos pequenos e respostas lentas.
+- **UGREEN NASync iDX6011 Pro:** Core Ultra 7 255H, 64 GB de RAM soldada, seis baias SATA, dois slots M.2, duas portas 10 GbE e OCuLink. No teste do Notebookcheck, um pedido de receita ao Qwen3 local levou cerca de 2,5 minutos, contra menos de 8 segundos num modelo em nuvem.
+- **Minisforum N5 Pro:** Ryzen AI 9 HX PRO 370 com NPU de 50 TOPS, até 96 GB de DDR5 ECC, cinco baias SATA, 10 GbE mais 5 GbE e OCuLink para GPU externa.
+- **Memória primeiro:** o modelo e o contexto precisam caber na RAM, e a velocidade de tokens depende da banda da memória. Procure um número publicado para o seu modelo antes de comprar.
+- **Configuração separada:** um NAS simples para arquivos e uma máquina com GPU ou mini PC para modelos mantêm problemas de driver longe dos dados e permitem upgrade de cada parte.
+- **Só armazenamento:** o Synology DS925+ (4 GB de RAM) e o QNAP TS-464 (8 GB) são antes de tudo bibliotecas.
+- SSDs rápidos para carregamento de modelos: Samsung 990 Pro e SanDisk 850X
+- **Um SSD NVMe PCIe 4.0 de ponta na máquina de inferência é o que encurta a espera quando um modelo é carregado do disco para a VRAM — o Samsung 990 Pro e o SanDisk 850X são as duas opções.** Esta é a outra tarefa de armazenamento: não a biblioteca, mas o disco do qual a máquina GPU lê os pesos em ca
+- **Samsung 990 Pro:** SSD NVMe PCIe 4.0 topo de linha e uma opção com boa oferta no Brasil. Um modelo 70B em Q4 tem cerca de 35-42 GB, então a leitura conta a cada troca.
+- **SanDisk Optimus GX PRO 850X:** o novo nome do WD_BLACK SN850X, um SSD PCIe 4.0 comparável; a alternativa quando o Samsung estiver mais caro.
+- **Preço:** o Samsung 990 Pro de 4 TB estava a cerca de R$ 6.650 na KaBuM! em 30 de outubro de 2026; nos EUA o SanDisk 850X de 4 TB custa cerca de US$ 800–850, antes de impostos de importação.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- Ver preço do SanDisk 850X na Amazon
+- **O melhor SSD NVMe interno para inferência de IA local lê pelo menos 5 GB/s em sequencial e tem ao menos 2 TB — 4 TB se você alterna vários modelos grandes.** Um modelo 70B em Q4 tem cerca de 35-42 GB, e um modelo fora do cache é lido inteiro do disco. As unidades abaixo são anunciadas acima de 5 G
+- **Samsung 990 Pro 4 TB (~R$ 6.650):** NVMe PCIe 4.0, leitura sequencial de até 7.450 MB/s, 5 anos de garantia e 2.400 TBW. A opção custo-benefício.
+- **SanDisk Optimus GX PRO 850X 4 TB (~US$ 800–850 nos EUA), antigo WD_BLACK SN850X:** NVMe PCIe 4.0, leitura de até 7.300 MB/s, 5 anos de garantia. Alternativa comprovada; compare o preço no dia.
+- **Crucial T705 4 TB (estoque remanescente):** NVMe PCIe 5.0, leitura de até 14.100 MB/s na versão de 4 TB, exige slot M.2 PCIe 5.0. Mais rápido no papel, mas a linha de consumo acabou; a Micron diz manter a garantia.
+- SSD ou NAS para modelos de IA: um SSD NVMe interno na máquina de inferência carrega os pesos rápido a cada troca. Um NAS é a biblioteca compartilhada com backup quando vários computadores precisam dos mesmos arquivos. O SSD é a bancada; o NAS, a despensa. Carregar do NAS pela rede funciona, mas demo
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- Ver preço do SanDisk 850X 4TB na Amazon
+- O melhor SSD NVMe interno para inferência de IA local lê ao menos 5 GB/s e tem 2-4 TB: o Samsung 990 Pro 4 TB (~R$ 6.650) é o custo-benefício, o SanDisk 850X 4 TB a alternativa, e o descontinuado Crucial T705 só vale com desconto.
+- **Evite RAID 5 com discos grandes.** Reconstruir um disco grande pode levar um dia ou mais, e uma segunda falha nesse período perde tudo. O RAID 6 aguenta.
+- Fluxograma de decisão em quatro perguntas para armazenamento de IA local: biblioteca compartilhada, Synology ou QNAP, Samsung 990 Pro ou SanDisk 850X e backup externo. Quem trabalha sozinho termina com SSD e disco externo; uma biblioteca compartilhada, com NAS RAID 6 e a regra 3-2-1.
+- **3. Qual SSD para a máquina de inferência?** Entre os PCIe 4.0 atuais: Samsung 990 Pro. Mesma classe, se estiver mais barata que o Samsung: SanDisk 850X.
+- **Onde comprar:** Amazon e lojas como a KaBuM! vendem armazenamento Synology, QNAP, Samsung e SanDisk. NAS costuma vir sem discos: orce-os à parte.
+- **Os preços de SSD mudaram em 2026:** compare o Samsung 990 Pro e o SanDisk 850X no dia, e compre um Crucial T705 remanescente só se for claramente mais barato.
+- Preços consultados em 13 de dezembro de 2026; o do Samsung é de 30 de outubro de 2026. São estimativas: abra o anúncio da loja antes de comprar.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- Ver SSD SanDisk 850X na Amazon
+- **Alimentar a máquina com GPU direto da pasta do NAS.** Carregar pesos pela rede leva minutos por Gigabit em modelos grandes. Carregue de um SSD local e mantenha a biblioteca no NAS.
+- **Usar RAID 5 com discos grandes.** A reconstrução pode levar um dia ou mais, e uma segunda falha nesse período é fatal. Use RAID 6 em qualquer biblioteca importante.
+- **Se prender a uma marca de SSD.** A escassez de 2026 mexeu nos preços: compare o Samsung 990 Pro e o SanDisk 850X no dia da compra.
+- [SanDisk — página do Optimus GX PRO 850X](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — o SSD antes vendido como WD_BLACK SN850X.
+- [Synology — especificações do DS925+](https://www.synology.com/en-us/products/DS925+) — baias, portas 2,5 GbE, slots M.2 e compatibilidade.
+- [Micron — saída do negócio de consumo Crucial](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — fim dos envios em fevereiro de 2026; a garantia continua.
+- [Notebookcheck — análise do UGREEN iDX6011 Pro](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — dados e tempos de resposta.
+- [ServeTheHome — análise do Minisforum N5 Pro](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — hardware, consumo e software.
+- [QNAP — LLMs privados em um NAS](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — guia do fabricante para Ollama e Open WebUI.
+- [Antihype — preço do Samsung 990 Pro 4 TB no Brasil](https://antihype.com.br/c/hardware/ssd-samsung-990-pro-4tb-preco-brasil/) — preço usado para o 990 Pro.
+- [PGrid — preços do SanDisk 850X 4 TB](https://www.pgrid.app/us/ssds/sandisk-optimus-gx-pro-850x-4000gb-m2-2280) — preço dos EUA usado aqui.
+- Sim para modelos pequenos em alguns aparelhos, mas quase nunca é o lugar dos grandes. Um NAS clássico tem CPU modesta e pouca RAM, e os NAS com IA ainda ficam atrás de uma máquina com GPU. Mantenha a biblioteca no NAS, copie o modelo para o SSD da máquina de inferência e rode lá.
+- Entre os PCIe 4.0 atuais, o Samsung 990 Pro (até 7.450 MB/s) e o SanDisk 850X (até 7.300 MB/s) são próximos. O Crucial T705 anuncia até 14.100 MB/s (4 TB, exige PCIe 5.0), mas a linha acabou. Um modelo 70B em Q4 tem cerca de 35-42 GB.
+- O RAID 6 sobrevive a duas falhas de disco simultâneas; o RAID 5 só a uma. Reconstruir um disco grande pode levar um dia ou mais, e uma segunda falha nesse tempo perde o conjunto. Por isso o RAID 6 é o padrão mais seguro para a biblioteca de modelos.
+- Sim. A escassez de chips de memória de 2026 elevou NAND e SSDs, e a Micron encerrou a Crucial de consumo. O Samsung 990 Pro de 4 TB estava a cerca de R$ 6.650 na KaBuM! (30 de outubro de 2026). Confirme no anúncio da loja.
+- Qual NAS consegue rodar um LLM local no próprio aparelho, sem servidor GPU separado?
+- NAS com IA e bastante memória, como o UGREEN iDX6011 Pro (64 GB) e o Minisforum N5 Pro (até 96 GB), são feitos para isso. NAS x86 com Docker também rodam modelos pequenos com Ollama. As respostas são bem mais lentas que numa máquina com GPU. O PromptQuorum não testou esses aparelhos.
+- Quanto custa um SSD interno rápido para modelos de IA local?
+- O Samsung 990 Pro de 4 TB (PCIe 4.0) estava a cerca de R$ 6.650 na KaBuM! em 30 de outubro de 2026. Nos EUA, o SanDisk 850X de 4 TB custa cerca de US$ 800–850. O Crucial T705 PCIe 5.0 só existe em estoque remanescente, porque a Micron encerrou a linha de consumo.
+- Preciso de um NAS scale-out para cargas de IA?
+- Para uma equipe pequena, em geral não. NAS scale-out é um cluster que ganha capacidade e vazão a cada nó, oferecido por empresas como Dell (PowerScale), NetApp, Qumulo ou VAST Data. Faz sentido quando muitos servidores GPU leem os mesmos dados ao mesmo tempo. Para uma biblioteca compartilhada, um NA
+- تُحسّن معظم نصائح التخزين للذكاء الاصطناعي المحلي رقماً واحداً — السعة — وتتجاهل أن هناك مهمتَي تخزين مختلفتَين. وحدة SSD NVMe سريعة هي المكان الذي تُحمَّل منه النماذج في وقت الاستدلال؛ وNAS هو المكان الذي تقيم فيه مكتبة النماذج، وتُحفظ نسخها الاحتياطية، وتُشارَك بين عدة أجهزة. الاثنان ليسا قابلَين 
+- NAS من Synology وQNAP للمكتبة المشتركة، وSSD NVMe من Samsung وSanDisk للتحميل السريع — مقارنة بالسعة والتكرار والسرعة وأسعار 2026.
+- NAS لمكتبة النماذج، SSD NVMe للتحميل السريع — مهمتان لا مهمة واحدة. Synology وQNAP وSamsung وSanDisk مقارنةً لتخزين الذكاء الاصطناعي المحلي بأسعار تقديرية (تأكد منها قبل الشراء).
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **الإعداد المعقول لنماذج الذكاء الاصطناعي المحلي هو قرص SSD NVMe سريع لتحميل النماذج وقت الاستدلال، مع NAS لمكتبة النماذج المشتركة والمنسوخة احتياطيًا، فلكل منهما وظيفة. للمكتبة يناسب NAS من Synology أو QNAP بـ4 حجرات مع RAID 6. وللقرص الداخلي قارن بين Samsung 990 Pro سعة 4TB وSanDisk Optimus GX PRO
+- قسّم الميزانية حسب الوظيفة. للتحميل السريع وقت الاستدلال اشترِ قرص NVMe من الفئة العليا: Samsung 990 Pro أو SanDisk 850X. ولمكتبة النماذج التي تتشاركها عدة أجهزة وتحتاج نسخًا احتياطيًا اشترِ NAS بـ4 حجرات: Synology لأسهل برمجيات، وQNAP لعتاد أكثر مقابل السعر، وشغّله بـ RAID 6. المطور المنفرد يمكنه ا
+- تحميل سريع: قرص NVMe من Samsung 990 Pro أو SanDisk 850X في جهاز الاستدلال
+- AI NAS: تشغيل النماذج على NAS
+- **جهاز NAS التقليدي ليس آلة الاستدلال لديك.** بعض أجهزة AI NAS تشغّل نماذج صغيرة؛ أما NAS العادي فيحفظ المكتبة، ويتولى قرص SSD في جهاز GPU التحميل.
+- **خيار التحميل السريع: Samsung 990 Pro سعة 4TB (نحو 700 دولار في الولايات المتحدة)، والبديل SanDisk 850X (نحو 800–850 دولارًا).** نموذج 70B بتكميم Q4 يبلغ نحو 35-42 GB، لذا تُلمس سرعة التحميل عند تبديل النماذج.
+- **شغّل NAS على RAID 6.** يتحمل تعطل قرصين معًا وهو الخيار الأكثر أمانًا؛ مع RAID 5 يؤدي عطل ثانٍ أثناء إعادة بناء طويلة إلى فقدان المصفوفة.
+- **ارتفعت الأسعار في 2026.** رفع نقص شرائح الذاكرة أسعار NAND وأقراص SSD، وأنهت Micron خط Crucial الاستهلاكي. اعتبر كل سعر تقديرًا وتحقق منه قبل الشراء.
+- **سرعة الشبكة:** عبر Gigabit Ethernet يستغرق نقل نموذج بحجم 35 GB نحو 5 دقائق؛ وتقلّص 2.5GbE أو 10GbE ذلك، وهو مهم حين ينسخ عدة أشخاص نماذج كبيرة كثيرًا.
+- ~690–890 دولار، العتاد فقط
+- لا — ادمجه مع نسخة احتياطية
+- ~800 دولار لسعة 4 TB (مخزون متبقٍ)
+- أريد خيار PCIe 4.0 ثانيًا لمقارنة السعر
+- **الشبكة:** يحتوي DS925+ على منفذي 2.5GbE دون خيار ترقية إلى 10GbE؛ وعبر Gigabit يستغرق نموذج 35 GB نحو 5 دقائق، وهذا يكفي لدور المكتبة.
+- **السعر:** نحو 690–890 دولارًا لعتاد DS925+ فقط (عروض أمريكية)، والأقراص منفصلة. منذ DSM 7.3 تقبل طرازات 2025 أقراص SATA من جهات أخرى بقياس 3.5 و2.5 بوصة؛ أما مجموعات M.2 وذاكرتها المؤقتة فتتطلب أقراصًا من قائمة توافق Synology.
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **السعر:** نحو 640 دولارًا لعتاد TS-464 بذاكرة 8 GB (في الولايات المتحدة)، والأقراص منفصلة.
+- AI NAS: هل يمكن لجهاز NAS تشغيل LLM محلي بنفسه؟
+- **نعم، بعضها يستطيع، خاصة مع النماذج الصغيرة؛ والحاسم هو سعة الذاكرة وعرض نطاقها لا رقم TOPS.** لم يختبر PromptQuorum أيًا من الأجهزة أدناه، والمعلومات من مواصفات الشركات ومراجعات منشورة.
+- **NAS بمعالج x86 مع Docker:** توثّق QNAP تشغيل Ollama وOpen WebUI عبر Container Station. مع ذاكرة 8 GB توقّع نماذج صغيرة فقط وردودًا بطيئة.
+- **UGREEN NASync iDX6011 Pro:** معالج Core Ultra 7 255H وذاكرة 64 GB ملحومة وست حجرات SATA وفتحتا M.2 ومنفذا 10GbE وOCuLink. في مراجعة Notebookcheck استغرق طلب وصفة من Qwen3 المحلي نحو 2.5 دقيقة مقابل أقل من 8 ثوانٍ لنموذج سحابي.
+- **Minisforum N5 Pro:** معالج Ryzen AI 9 HX PRO 370 مع NPU بقدرة 50 TOPS، وحتى 96 GB من ECC DDR5، وخمس حجرات SATA، و10GbE مع 5GbE، وOCuLink لبطاقة رسومية خارجية.
+- **الذاكرة أولًا:** يجب أن يتسع النموذج وسياقه في الذاكرة، وسرعة الرموز يحدها عرض النطاق. ابحث عن معدل منشور لنموذجك قبل الشراء.
+- **إعداد منفصل:** NAS بسيط للملفات مع جهاز GPU أو حاسوب صغير للنماذج يُبعد مشاكل التعريفات عن بياناتك ويتيح ترقية كل جزء وحده.
+- **خيارات للتخزين فقط:** Synology DS925+ ‏(4 GB) وQNAP TS-464 ‏(8 GB) أجهزة مكتبة أولًا.
+- SSD سريعة لتحميل النماذج: Samsung 990 Pro وSanDisk 850X
+- **SSD NVMe PCIe 4.0 عالي الأداء في جهاز الاستدلال هو ما يُقصّر وقت الانتظار عند تحميل نموذج من القرص إلى VRAM — Samsung 990 Pro وSanDisk 850X هما الخياران.** هذه هي المهمة التخزينية الأخرى: ليس المكتبة، بل القرص الذي يقرأ منه جهاز GPU الأوزان في كل تبديل نموذج.
+- **Samsung 990 Pro:** قرص PCIe 4.0 NVMe من الفئة العليا، وهو بسعة 4TB أرخص الأقراص الثلاثة المقارنة هنا بالأسعار الأمريكية. نموذج 70B بـ Q4 يبلغ 35-42 GB، لذا تهم سرعة القراءة عند التبديل.
+- **SanDisk Optimus GX PRO 850X:** الاسم الجديد لـ WD_BLACK SN850X، وهو قرص PCIe 4.0 مماثل؛ البديل الذي تقارنه إذا كان Samsung أغلى يوم الشراء.
+- **السعر:** بسعة 4TB نحو 700 دولار لـ Samsung 990 Pro و800–850 دولارًا لـ SanDisk 850X في الولايات المتحدة (2TB: نحو 380–410 دولارًا لـ Samsung و390–580 لـ SanDisk).
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- عرض سعر SanDisk 850X على Amazon
+- **أفضل قرص NVMe داخلي لاستدلال الذكاء الاصطناعي المحلي يقرأ تسلسليًا بما لا يقل عن 5 GB/s وسعته 2TB على الأقل — و4TB إن كنت تبدّل بين عدة نماذج كبيرة.** نموذج 70B بـ Q4 يبلغ 35-42 GB، والنموذج غير المخزن مؤقتًا يُقرأ كاملًا من القرص. الأقراص أدناه مصنّفة بأكثر من 5 GB/s. ملاحظة: توقفت Micron عن شحن 
+- **Samsung 990 Pro سعة 4TB (~700 دولار):** ‏PCIe 4.0 NVMe، قراءة تسلسلية حتى 7,450 MB/s، ضمان 5 سنوات و2,400 TBW. خيار القيمة بالأسعار الأمريكية الحالية.
+- **SanDisk Optimus GX PRO 850X سعة 4TB (~800–850 دولارًا)، سابقًا WD_BLACK SN850X:** ‏PCIe 4.0 NVMe، قراءة حتى 7,300 MB/s، ضمان 5 سنوات. بديل مجرّب؛ تحقق من سعر اليوم.
+- **Crucial T705 سعة 4TB (~800 دولار، مخزون متبقٍ):** ‏PCIe 5.0 NVMe، قراءة حتى 14,100 MB/s في طراز 4TB، ويتطلب فتحة M.2 PCIe 5.0. أسرع على الورق لكن الخط الاستهلاكي انتهى؛ وتقول Micron إن دعم الضمان مستمر.
+- SSD أم NAS لنماذج الذكاء الاصطناعي: قرص NVMe الداخلي في جهاز الاستدلال يحمّل الأوزان بسرعة عند كل تبديل. ويكون NAS مكتبةً مشتركة منسوخة احتياطيًا حين تحتاج عدة أجهزة الملفات نفسها. SSD هو سطح العمل وNAS هو المخزن. التحميل من NAS عبر الشبكة ممكن لكنه أبطأ (نحو 5 دقائق لـ35 GB عبر Gigabit)، ولا يغيّر 
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- تحقق من سعر SanDisk 850X 4TB على Amazon
+- يحتاج قرص NVMe الداخلي لاستدلال الذكاء الاصطناعي المحلي إلى 5 GB/s قراءة على الأقل وسعة 2-4 TB — و Samsung 990 Pro سعة 4TB (~700 دولار) هو خيار القيمة، وSanDisk 850X سعة 4TB (~800–850 دولارًا) البديل، أما Crucial T705 المتوقف فلا يستحق إلا بخصم.
+- **تجنب RAID 5 مع الأقراص الكبيرة.** قد تستغرق إعادة بناء قرص كبير يومًا أو أكثر، وتعطل قرص ثانٍ خلالها يعني فقدان كل شيء. يتحمل RAID 6 ذلك.
+- مخطط قرار من أربعة أسئلة لاختيار تخزين الذكاء الاصطناعي المحلي: مكتبة مشتركة، وSynology أم QNAP، وSamsung 990 Pro أم SanDisk 850X، ونسخة خارج الموقع. المطور المنفرد ينتهي إلى SSD وقرص خارجي، والمكتبة المشتركة إلى NAS بـ RAID 6 وقاعدة 3-2-1.
+- **3. أي SSD لجهاز الاستدلال؟** من أقراص PCIe 4.0 الحالية: Samsung 990 Pro. والفئة نفسها إن عُرضت بأقل من Samsung: SanDisk 850X.
+- **أين تشتري:** يبيع Amazon وNewegg تخزين Synology وQNAP وSamsung وSanDisk. تُباع أجهزة NAS عادة دون أقراص، فاحسبها منفصلة.
+- **تغيّرت أسعار SSD في 2026:** قارن Samsung 990 Pro وSanDisk 850X في يوم الشراء، ولا تشترِ Crucial T705 المتبقي إلا إن كان أرخص بوضوح.
+- أسعار أمريكية بتاريخ 13 ديسمبر 2026، وهي تقديرية: افتح صفحة المتجر الحالية قبل الشراء.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- عرض SSD SanDisk 850X على Amazon
+- **تغذية جهاز GPU مباشرة من مشاركة NAS.** تحميل الأوزان عبر الشبكة يضيف دقائق عبر Gigabit مع النماذج الكبيرة. حمّل من SSD محلي وأبقِ المكتبة على NAS.
+- **استخدام RAID 5 مع أقراص كبيرة.** قد تستغرق إعادة البناء يومًا أو أكثر، وعطل ثانٍ خلالها كارثي. استخدم RAID 6 لأي مكتبة مهمة.
+- **التمسك بعلامة SSD واحدة.** غيّر نقص الذاكرة في 2026 الأسعار، فقارن Samsung 990 Pro وSanDisk 850X يوم الشراء.
+- [SanDisk — صفحة Optimus GX PRO 850X](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — القرص الذي كان يُباع باسم WD_BLACK SN850X.
+- [Synology — مواصفات DS925+](https://www.synology.com/en-us/products/DS925+) — الحجرات ومنافذ 2.5GbE وفتحات M.2 وتوافق الأقراص.
+- [Micron — الخروج من نشاط Crucial الاستهلاكي](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — انتهى الشحن في فبراير 2026 ويستمر الضمان.
+- [Notebookcheck — مراجعة UGREEN iDX6011 Pro](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — المواصفات وأزمنة استجابة النماذج المحلية.
+- [ServeTheHome — مراجعة Minisforum N5 Pro](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — العتاد واستهلاك الطاقة والبرمجيات.
+- [QNAP — تشغيل LLM خاص على NAS](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — دليل الشركة لـ Ollama وOpen WebUI.
+- [MaxMyBuild — أسعار Samsung 990 Pro 4TB](https://www.maxmybuild.com/storage/nvme-ssds/samsung-990-pro/4tb) — مصدر سعر Samsung.
+- [PGrid — أسعار SanDisk 850X 4TB](https://www.pgrid.app/us/ssds/sandisk-optimus-gx-pro-850x-4000gb-m2-2280) — مصدر سعر SanDisk.
+- نعم للنماذج الصغيرة على بعض الأجهزة، لكنه غالبًا ليس المكان المناسب للكبيرة. معالج NAS التقليدي متواضع وذاكرته قليلة، وحتى AI NAS يتأخر عن جهاز GPU. أبقِ المكتبة على NAS وانسخ النموذج إلى SSD جهاز الاستدلال وشغّله هناك.
+- من أقراص PCIe 4.0 الحالية يتقارب Samsung 990 Pro (حتى 7,450 MB/s) وSanDisk 850X (حتى 7,300 MB/s). ويُصنَّف Crucial T705 بما يصل إلى 14,100 MB/s (سعة 4TB وتلزمه فتحة PCIe 5.0)، لكن خطه متوقف. نموذج 70B بـ Q4 يبلغ 35-42 GB.
+- يتحمل RAID 6 تعطل قرصين معًا، وRAID 5 قرصًا واحدًا فقط. قد تستغرق إعادة بناء قرص كبير يومًا أو أكثر، وتعطل ثانٍ خلالها يُفقد المصفوفة. لذلك RAID 6 الخيار الأكثر أمانًا لمكتبة لا تحتمل الفقد.
+- نعم. رفع نقص شرائح الذاكرة في 2026 أسعار NAND وأقراص SSD، وأنهت Micron خط Crucial الاستهلاكي. في الولايات المتحدة Samsung 990 Pro سعة 4TB نحو 700 دولار، وSanDisk 850X نحو 800–850 دولارًا (13 ديسمبر 2026). تحقق من السعر قبل الشراء.
+- أي NAS يمكنه تشغيل LLM محلي على الجهاز نفسه دون خادم GPU منفصل؟
+- أجهزة AI NAS ذات الذاكرة الكبيرة مثل UGREEN iDX6011 Pro ‏(64 GB) وMinisforum N5 Pro ‏(حتى 96 GB) مصممة لذلك. كما تشغّل أجهزة x86 الداعمة لـ Docker نماذج صغيرة عبر Ollama. الردود أبطأ كثيرًا من جهاز GPU. لم يختبر PromptQuorum هذه الأجهزة.
+- كم يكلف قرص SSD داخلي سريع لنماذج الذكاء الاصطناعي المحلي؟
+- في الولايات المتحدة بتاريخ 13 ديسمبر 2026: ‏Samsung 990 Pro سعة 4TB ‏(PCIe 4.0) نحو 700 دولار، وSanDisk 850X نحو 800–850 دولارًا. أما Crucial T705 ‏(PCIe 5.0) فمخزون متبقٍ لأن Micron أنهت الخط الاستهلاكي.
+- هل أحتاج إلى NAS قابل للتوسع أفقيًا (scale-out) لأحمال الذكاء الاصطناعي؟
+- في الغالب لا لفريق صغير. هو عنقود يزيد سعته وإنتاجيته بإضافة عقد، وتقدمه شركات مثل Dell ‏(PowerScale) وNetApp وQumulo وVAST Data. يفيد حين تقرأ خوادم GPU كثيرة البيانات نفسها معًا. لمكتبة مشتركة يكفي NAS بـ4 حجرات وأقراص NVMe محلية. لم يختبر PromptQuorum التخزين المؤسسي.
+- 로컬 AI 스토리지 관련 조언의 대부분은 용량이라는 단일 수치에만 집중하며, 실제로는 두 가지 스토리지 작업이 존재한다는 사실을 간과합니다. 빠른 NVMe SSD는 추론 시점에 모델을 로드하는 장치이고, NAS는 모델 라이브러리가 저장되며 백업이 유지되고 여러 머신 간에 공유되는 장치입니다. 이 두 가지는 상호 대체가 불가능하며, 하나가 필요할 때 다른 하나를 구매하는 것이 가장 흔한 스토리지 실수입니다. 이 가이드는 라이브러리 역할을 위한 Synology와 QNAP의 NAS를, 로드 역할을 위한 Samsung과 SanDisk의 S
+- 로컬 AI 모델을 위한 Synology 및 QNAP NAS와 Samsung 및 SanDisk SSD 비교: RAID 6 중복성, 빠른 로드, 용량 및 2026년 가격.
+- 모델 라이브러리용 NAS, 빠른 로드용 NVMe SSD — 하나가 아닌 두 가지 작업. 로컬 AI 스토리지를 위한 Synology, QNAP, Samsung, SanDisk 비교 (예상 가격 기준, 구매 전 확인).
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **로컬 AI 모델에 합리적인 구성은 추론할 때 모델을 불러오는 빠른 NVMe SSD와, 공유하고 백업하는 모델 라이브러리용 NAS를 함께 두는 것입니다. 두 장치의 역할은 다릅니다. 라이브러리에는 RAID 6를 적용한 Synology 또는 QNAP 4베이 NAS가 적합합니다. 내장 SSD는 Samsung 990 Pro 4TB와 SanDisk Optimus GX PRO 850X 4TB(구 WD_BLACK SN850X)를 비교하십시오. 둘 다 공칭 순차 읽기 속도가 5 GB/s를 넘습니다.**
+- 역할에 따라 예산을 나누십시오. 추론 시 모델을 빠르게 불러오려면 Samsung 990 Pro나 SanDisk 850X 같은 고급 NVMe SSD를 구입합니다. 여러 컴퓨터가 공유하고 백업이 필요한 모델 라이브러리에는 4베이 NAS를 쓰며, 쉬운 소프트웨어는 Synology, 가격 대비 하드웨어는 QNAP을 선택해 RAID 6로 운영합니다. 혼자 개발한다면 NAS 없이 SSD와 외장 백업 드라이브로 충분합니다.
+- 빠른 로딩: 추론용 컴퓨터에 Samsung 990 Pro 또는 SanDisk 850X NVMe SSD
+- **일반 NAS는 추론용 컴퓨터가 아닙니다.** 일부 AI NAS는 작은 모델을 직접 실행할 수 있지만, 보통의 NAS는 라이브러리를 보관하고 로딩은 GPU 컴퓨터의 SSD가 맡습니다.
+- **빠른 로딩 추천: Samsung 990 Pro 4TB(미국 약 $700), 대안은 SanDisk 850X(약 $800–850)입니다.** Q4 70B 모델은 약 35-42 GB이므로 모델을 바꿀 때 로딩 속도가 체감됩니다.
+- **NAS는 RAID 6로 운용하십시오.** 드라이브 2개 동시 고장을 견디는 더 안전한 선택이며, RAID 5는 긴 재구축 중 두 번째 고장이 나면 어레이를 잃습니다.
+- **2026년에 가격이 올랐습니다.** 메모리 칩 부족으로 NAND와 SSD 가격이 상승했고 Micron은 Crucial 소비자용 라인을 종료했습니다. 모든 가격은 추정치이니 구입 전에 다시 확인하십시오.
+- **네트워크 속도:** 기가비트 이더넷에서 35 GB 모델 전송은 약 5분 걸립니다. 2.5GbE나 10GbE는 이를 단축하며, 여러 사람이 큰 모델을 자주 복사할 때 의미가 있습니다.
+- 가격 비교용 PCIe 4.0 대안이 하나 더 필요합니다
+- **네트워크:** DS925+는 2.5GbE 포트 2개가 있고 10GbE 업그레이드는 불가합니다. 기가비트로 35 GB 모델은 약 5분이면 되며 라이브러리 용도로 충분합니다.
+- **가격:** DS925+ 본체는 약 $690–890(미국 판매가)이며 드라이브는 별도입니다. DSM 7.3부터 2025년형은 타사 3.5인치·2.5인치 SATA 드라이브를 지원하지만, M.2 풀과 캐시는 Synology 호환성 목록의 제품이 필요합니다.
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **가격:** 8 GB RAM의 TS-464 본체는 약 $640(미국), 드라이브 별도입니다.
+- AI NAS: NAS 자체에서 로컬 LLM을 실행할 수 있을까?
+- **일부는 가능하며 주로 작은 모델에 해당합니다. 성능은 TOPS 수치가 아니라 메모리 용량과 대역폭이 결정합니다.** PromptQuorum은 아래 제품을 테스트하지 않았으며, 내용은 제조사 사양과 공개 리뷰에 근거합니다.
+- **Docker를 지원하는 x86 NAS:** QNAP은 Container Station으로 Ollama와 Open WebUI를 실행하는 방법을 안내합니다. RAM 8 GB라면 작은 모델과 느린 응답을 예상하십시오.
+- **UGREEN NASync iDX6011 Pro:** Core Ultra 7 255H, 납땜된 64 GB RAM, SATA 6베이, M.2 2개, 10GbE 2개, OCuLink. Notebookcheck 리뷰에서 로컬 Qwen3의 레시피 요청은 약 2.5분, 클라우드 모델은 8초 미만이었습니다.
+- **Minisforum N5 Pro:** 50 TOPS NPU를 갖춘 Ryzen AI 9 HX PRO 370, 최대 96 GB ECC DDR5, SATA 5베이, 10GbE와 5GbE, 외장 GPU용 OCuLink.
+- **메모리가 먼저입니다:** 모델과 컨텍스트가 RAM에 들어가야 하고 토큰 속도는 메모리 대역폭이 제한합니다. 구입 전에 원하는 모델의 공개 속도를 확인하십시오.
+- **분리 구성:** 파일용 단순 NAS와 모델용 GPU 컴퓨터나 미니 PC를 나누면 드라이버 문제가 데이터에 번지지 않고 각각 업그레이드할 수 있습니다.
+- **저장 전용 선택:** Synology DS925+(4 GB RAM)와 QNAP TS-464(8 GB)는 우선 라이브러리 장치입니다.
+- 모델 로드를 위한 고속 SSD: Samsung 990 Pro와 SanDisk 850X
+- **추론 머신의 고급 PCIe 4.0 NVMe SSD는 모델이 디스크에서 VRAM으로 로드될 때의 대기 시간을 줄여주며, Samsung 990 Pro와 SanDisk 850X가 두 가지 선택지입니다.** 이것이 다른 스토리지 작업입니다: 라이브러리가 아니라 GPU 머신이 모델 전환 시마다 가중치를 읽는 디스크입니다.
+- **Samsung 990 Pro:** 고급 PCIe 4.0 NVMe SSD이며 4TB 기준 이 비교에서 미국 가격이 가장 낮습니다. Q4 70B 모델은 약 35-42 GB라 모델 전환 때 읽기 속도가 중요합니다.
+- **SanDisk Optimus GX PRO 850X:** WD_BLACK SN850X의 새 이름으로 동급 PCIe 4.0 SSD입니다. 당일 Samsung이 더 비쌀 때 비교할 대안입니다.
+- **가격:** 미국 기준 4TB는 Samsung 990 Pro 약 $700, SanDisk 850X 약 $800–850입니다(2TB: Samsung 약 $380–410, SanDisk 약 $390–580).
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- Amazon에서 SanDisk 850X 가격 보기
+- **로컬 AI 추론용 내장 NVMe SSD는 순차 읽기 5 GB/s 이상, 용량 2TB 이상이 기준이며, 큰 모델을 여러 개 바꿔 쓴다면 4TB를 고릅니다.** Q4 70B 모델은 약 35-42 GB이고 캐시에 없는 모델은 디스크에서 전부 읽습니다. 아래 제품은 공칭 5 GB/s를 넘습니다. 참고로 Micron은 2026년 2월부터 Crucial 소비자 제품 출하를 중단해 Crucial T705는 잔여 재고만 남아 있습니다.
+- **Samsung 990 Pro 4TB(~$700):** PCIe 4.0 NVMe, 순차 읽기 최대 7,450 MB/s, 5년 보증, 2,400 TBW. 현재 미국 가격 기준 가성비 선택입니다.
+- **SanDisk Optimus GX PRO 850X 4TB(~$800–850, 구 WD_BLACK SN850X):** PCIe 4.0 NVMe, 순차 읽기 최대 7,300 MB/s, 5년 보증. 검증된 대안이며 당일 가격을 확인하십시오.
+- **Crucial T705 4TB(~$800, 잔여 재고):** PCIe 5.0 NVMe, 4TB 모델 순차 읽기 최대 14,100 MB/s, PCIe 5.0 M.2 슬롯이 필요합니다. 수치는 더 높지만 소비자 라인이 종료됐으며, Micron은 보증 지원을 계속한다고 밝혔습니다.
+- AI 모델용 SSD와 NAS: 추론 컴퓨터의 내장 NVMe SSD는 모델을 바꿀 때마다 가중치를 빠르게 불러옵니다. 여러 컴퓨터가 같은 파일을 쓴다면 NAS를 백업된 공유 라이브러리로 사용합니다. SSD는 조리대, NAS는 식료품 창고입니다. NAS에서 네트워크로 불러올 수도 있지만 더 오래 걸리며(기가비트에서 35 GB 약 5분), 로딩 후 초당 토큰 수에는 영향이 없습니다.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- Amazon에서 SanDisk 850X 4TB 가격 확인
+- 직접 운영하는 로컬 AI 추론용 내장 NVMe SSD는 순차 읽기 5 GB/s 이상, 용량 2-4TB가 필요합니다. Samsung 990 Pro 4TB(~$700)가 가성비 선택, SanDisk 850X 4TB(~$800–850)가 대안이며, 단종된 Crucial T705는 할인할 때만 고려합니다.
+- **대용량 드라이브에는 RAID 5를 피하십시오.** 대용량 드라이브 재구축은 하루 이상 걸릴 수 있고, 그 사이 두 번째 드라이브가 고장 나면 전부 잃습니다. RAID 6는 이를 견딥니다.
+- 로컬 AI 스토리지를 네 가지 질문으로 고르는 결정 흐름도: 라이브러리 공유 여부, Synology 또는 QNAP, Samsung 990 Pro 또는 SanDisk 850X, 외부 백업. 1인 개발자는 SSD와 외장 드라이브, 공유 라이브러리는 RAID 6 NAS와 3-2-1 규칙에 이릅니다.
+- **3. 추론 컴퓨터의 SSD는?** 현행 PCIe 4.0 중에서는 Samsung 990 Pro, 동급 SanDisk 850X가 Samsung보다 싸게 나오면 그쪽을 고릅니다.
+- **구입처:** Amazon과 Newegg에서 Synology, QNAP, Samsung, SanDisk 제품을 판매합니다. NAS는 보통 본체만 판매하므로 드라이브 예산을 따로 잡으십시오.
+- **2026년 SSD 가격은 변동했습니다:** Samsung 990 Pro와 SanDisk 850X를 당일 비교하고, 잔여 재고 Crucial T705는 확실히 더 쌀 때만 구입하십시오.
+- 2026년 12월 13일 기준 미국 가격이며 추정치입니다. 구입 전에 판매처의 최신 가격을 확인하십시오.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- Amazon에서 SanDisk 850X SSD 보기
+- **NAS 공유 폴더에서 GPU 컴퓨터로 바로 불러오기.** 큰 모델은 기가비트에서 몇 분이 더 걸립니다. 로컬 SSD에서 불러오고 라이브러리는 NAS에 두십시오.
+- **대용량 디스크에 RAID 5 사용.** 재구축이 하루 이상 걸릴 수 있고 그 사이의 두 번째 고장은 치명적입니다. 중요한 라이브러리에는 RAID 6를 사용하십시오.
+- **SSD 브랜드 하나만 고집하기.** 2026년 메모리 부족으로 가격이 움직였으니 구입 당일 Samsung 990 Pro와 SanDisk 850X를 비교하십시오.
+- [SanDisk — Optimus GX PRO 850X 제품 페이지](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — 구 WD_BLACK SN850X.
+- [Synology — DS925+ 사양](https://www.synology.com/en-us/products/DS925+) — 베이, 2.5GbE 포트, M.2 슬롯, 드라이브 호환성.
+- [Micron — Crucial 소비자 사업 철수](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — 2026년 2월 출하 종료, 보증 지속.
+- [Notebookcheck — UGREEN iDX6011 Pro 리뷰](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — 사양과 로컬 모델 응답 시간.
+- [ServeTheHome — Minisforum N5 Pro 리뷰](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — 하드웨어, 전력, 소프트웨어.
+- [QNAP — NAS에서 프라이빗 LLM 실행](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — Ollama와 Open WebUI 제조사 안내.
+- [MaxMyBuild — Samsung 990 Pro 4TB 가격](https://www.maxmybuild.com/storage/nvme-ssds/samsung-990-pro/4tb) — Samsung 가격 출처.
+- [PGrid — SanDisk 850X 4TB 가격](https://www.pgrid.app/us/ssds/sandisk-optimus-gx-pro-850x-4000gb-m2-2280) — SanDisk 가격 출처.
+- 일부 기기는 작은 모델을 실행할 수 있지만 큰 모델에는 대개 적합하지 않습니다. 일반 NAS는 CPU가 약하고 RAM이 적으며, AI NAS도 GPU 컴퓨터에는 못 미칩니다. 라이브러리는 NAS에 두고 추론 컴퓨터의 SSD로 모델을 복사해 실행하십시오.
+- 현행 PCIe 4.0 중 Samsung 990 Pro(최대 7,450 MB/s)와 SanDisk 850X(최대 7,300 MB/s)는 비슷합니다. Crucial T705는 최대 14,100 MB/s(4TB, PCIe 5.0 슬롯 필요)로 표기되지만 라인이 종료됐습니다. Q4 70B 모델은 약 35-42 GB입니다.
+- RAID 6는 드라이브 2개 동시 고장을 견디고 RAID 5는 1개만 견딥니다. 대용량 드라이브 재구축은 하루 이상 걸릴 수 있고 그 사이 두 번째 고장이 나면 어레이를 잃습니다. 잃으면 안 되는 모델 라이브러리에는 RAID 6가 더 안전합니다.
+- 그렇습니다. 2026년 메모리 칩 부족으로 NAND와 SSD 가격이 올랐고 Micron은 Crucial 소비자 라인을 종료했습니다. 미국에서 4TB Samsung 990 Pro는 약 $700, SanDisk 850X는 약 $800–850입니다(2026년 12월 13일). 구입 전에 확인하십시오.
+- 별도 GPU 서버 없이 NAS 자체에서 로컬 LLM을 실행할 수 있는 제품은 무엇입니까?
+- UGREEN iDX6011 Pro(64 GB)와 Minisforum N5 Pro(최대 96 GB)처럼 메모리가 큰 AI NAS는 이를 위해 설계됐습니다. Docker를 지원하는 x86 NAS도 Ollama로 작은 모델을 실행합니다. 응답은 GPU 컴퓨터보다 훨씬 느립니다. PromptQuorum은 이 제품들을 테스트하지 않았습니다.
+- 로컬 AI 모델용 빠른 내장 SSD는 얼마입니까?
+- 2026년 12월 13일 미국 기준으로 PCIe 4.0의 4TB Samsung 990 Pro는 약 $700, SanDisk 850X는 약 $800–850입니다. PCIe 5.0 Crucial T705는 Micron이 소비자 라인을 종료해 잔여 재고만 있습니다.
+- AI 워크로드에 스케일아웃 NAS가 필요합니까?
+- 소규모 팀은 보통 필요 없습니다. 스케일아웃 NAS는 노드를 추가해 용량과 처리량을 늘리는 클러스터이며 Dell(PowerScale), NetApp, Qumulo, VAST Data 등이 제공합니다. 여러 GPU 서버가 같은 데이터를 동시에 읽을 때 유용합니다. 공유 모델 라이브러리에는 4베이 NAS와 로컬 NVMe SSD면 충분합니다. PromptQuorum은 기업용 스토리지를 테스트하지 않았습니다.
+
+## 2026-12-13 (vs origin/main)
+- Most storage advice for local AI optimizes for one number — capacity — and misses that two storage jobs are involved. A fast NVMe SSD is where models load from at inference time; a NAS is where the model library lives, stays backed up, and is shared across machines. They are not interchangeable, and
+- NAS for AI 2026: Synology and QNAP NAS units plus Samsung and SanDisk NVMe SSDs compared for local AI models — RAID 6 redundancy, fast model loading, and estimated prices (confirm before buying).
+- NAS for AI 2026: NAS for the model library, NVMe SSD for fast loading — two jobs, not one. Synology, QNAP, Samsung, SanDisk compared with estimated prices (confirm before buying).
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **A sensible setup for local AI models is a fast NVMe SSD for loading models at inference time plus a NAS for the shared, backed-up model library — they do different jobs. A strong choice for the library is a Synology or QNAP 4-bay NAS with RAID 6. For the internal NVMe SSD, compare the Samsung 990 
+- Split the budget by job. For loading models fast at inference time, buy a high-end NVMe SSD — the Samsung 990 Pro or SanDisk 850X. For the model library that several machines share and that needs backup, buy a 4-bay NAS — Synology for the easiest software, QNAP for more hardware per dollar — and run
+- Fast loading: Samsung 990 Pro or SanDisk 850X NVMe SSD, on the inference machine
+- AI NAS: Run Models on the NAS
+- **A classic NAS is not your inference machine.** Small AI NAS boxes can run small models themselves, but a normal NAS holds the library while the SSD on the GPU machine does the loading.
+- **Fast-loading pick: Samsung 990 Pro 4TB (about $700 in the US), with the SanDisk 850X (about $800–850) as the alternative.** A 70B model at Q4 is roughly 35-42 GB, so loading speed is felt on model switches.
+- **Run the NAS in RAID 6.** RAID 6 survives two simultaneous drive failures and is the safer default; with RAID 5, a second failure during a long rebuild loses the array.
+- **Prices rose in 2026.** The memory-chip shortage pushed NAND and SSD prices up, and Micron ended its Crucial consumer line. Treat every price here as an estimate and re-check before buying.
+- **Network speed:** over gigabit Ethernet a 35 GB model takes about 5 minutes to transfer; 2.5 GbE or 10 GbE shortens that, which matters when several people copy large models often.
+- ~$800 for 4 TB (leftover stock)
+- Discontinued line — only at a clear discount
+- Alternative to the Samsung
+- I want a second PCIe 4.0 option to compare on price
+- **Network:** the DS925+ has two 2.5GbE ports and no 10GbE upgrade option; over gigabit a 35 GB model transfers in about 5 minutes, which is fine for the library role.
+- **Price:** roughly $690–890 hardware-only for the DS925+ (US listings); budget separately for drives. Third-party 3.5-inch and 2.5-inch SATA drives work on 2025 models with DSM 7.3; M.2 pools and caches need drives from Synology\'s compatibility list.
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **Price:** roughly $640 hardware-only for the TS-464 with 8 GB RAM (US), drives separate.
+- AI NAS: Can a NAS Run a Local LLM Itself?
+- **Yes, some can, mainly for small models — memory capacity and bandwidth decide how well, not the TOPS figure.** PromptQuorum has not tested any of the boxes below; the details come from vendor specifications and published reviews.
+- **x86 NAS with Docker:** QNAP documents running Ollama and Open WebUI through Container Station. With 8 GB of RAM, plan on small models only and slow replies.
+- **UGREEN NASync iDX6011 Pro:** Core Ultra 7 255H, 64 GB soldered RAM, six SATA bays, two M.2 slots, two 10GbE ports and OCuLink. In Notebookcheck\'s review a local Qwen3 recipe request took about 2.5 minutes, against under 8 seconds with a cloud model.
+- **Minisforum N5 Pro:** Ryzen AI 9 HX PRO 370 with a 50 TOPS NPU, up to 96 GB ECC DDR5, five SATA bays, 10GbE plus 5GbE and OCuLink for an external GPU.
+- **Memory first:** the model and its context must fit in RAM, and token speed is limited by memory bandwidth. Check a published token rate for your model before buying.
+- **Split setup:** a plain NAS for files plus a separate GPU or mini PC for models keeps a GPU or driver problem away from your data and lets you upgrade each half alone.
+- **Storage-only picks:** the Synology DS925+ (4 GB RAM) and QNAP TS-464 (8 GB) above are library boxes first.
+- Fast SSDs for Model Loading: Samsung 990 Pro and SanDisk 850X
+- **A high-end PCIe 4.0 NVMe SSD on the inference machine is what shortens the wait when a model loads from disk into VRAM — the Samsung 990 Pro and SanDisk 850X are the two picks.** This is the other storage job: not the library, but the drive the GPU machine reads weights from on every model switch.
+- **Samsung 990 Pro:** a high-end PCIe 4.0 NVMe SSD and, at 4 TB, currently the cheapest of the three drives compared here in the US. A 70B Q4 model is roughly 35-42 GB, so read speed matters when you switch models.
+- **SanDisk Optimus GX PRO 850X:** the new name of the WD_BLACK SN850X, a comparable high-end PCIe 4.0 NVMe SSD; the alternative to compare when the Samsung is priced higher on the day.
+- **Price:** 4 TB is roughly $700 for the Samsung 990 Pro and $800–850 for the SanDisk 850X in the US (2 TB: about $380–410 for the Samsung, $390–580 for the SanDisk).
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- Check SanDisk 850X price on Amazon
+- **The best internal NVMe SSD for hosting a local AI inference workload is one with sequential read speed at or above 5 GB/s and at least 2 TB capacity — 4 TB if you rotate between multiple large models.** A 70B model at Q4 quantization is roughly 35-42 GB, and loading a model that is not cached read
+- **Samsung 990 Pro 4TB (~$700):** PCIe 4.0 NVMe, sequential reads up to 7,450 MB/s, 5-year warranty with 2,400 TBW endurance rating. The value pick at current US prices.
+- **SanDisk Optimus GX PRO 850X 4TB (~$800–850), formerly WD_BLACK SN850X:** PCIe 4.0 NVMe, sequential reads up to 7,300 MB/s, 5-year warranty. A proven alternative; check the price on the day.
+- **Crucial T705 4TB (~$800, leftover stock):** PCIe 5.0 NVMe, sequential reads up to 14,100 MB/s on the 4 TB model, requires a PCIe 5.0 M.2 slot. Faster on paper, but the Crucial consumer line has ended; Micron says warranty support continues.
+- SSD vs NAS for AI models: use an internal NVMe SSD on the inference machine for fast weight loading at each model switch. Use a NAS as the shared, backed-up model library when multiple machines need the same model files. The SSD is the kitchen counter; the NAS is the pantry. Loading weights from a N
+- Data center drives such as the Micron 9550 are enterprise U.2/E1.S SSDs built for sustained mixed workloads in server racks. They are more than a local AI inference machine needs and require connectors most consumer motherboards lack. A consumer M.2 drive such as the 990 Pro or SanDisk 850X is the s
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- Check SanDisk 850X 4TB price on Amazon
+- The best internal NVMe SSD for a self-hosted local AI inference workload needs sequential read speed at or above 5 GB/s and at least 2-4 TB capacity — at US prices the Samsung 990 Pro 4TB (~$700) is the value pick, the SanDisk 850X 4TB (~$800–850) the alternative, and the discontinued Crucial T705 4
+- **Avoid RAID 5 on large drives.** Rebuilding a large drive can take a day or more, and a second drive failing during that window loses everything. RAID 6 absorbs that second failure.
+- Decision flowchart routing local AI storage buyers through four questions: shared library, Synology versus QNAP, Samsung 990 Pro versus SanDisk 850X, and offsite backup. A solo developer ends at an SSD plus an external drive, while a shared library ends at a RAID 6 NAS with the 3-2-1 backup rule app
+- **3. Which SSD for the inference machine?** Lowest US price among the current PCIe 4.0 picks: Samsung 990 Pro. Same class, when it is discounted below the Samsung: SanDisk 850X.
+- **Where to buy:** Amazon and Newegg carry Synology, QNAP, Samsung, and SanDisk storage. NAS units are usually sold hardware-only — budget the drives separately.
+- **SSD prices moved in 2026:** compare the Samsung 990 Pro and SanDisk 850X on the day, since the cheaper one can shift, and buy a leftover Crucial T705 only if it is clearly cheaper.
+- US prices, checked 13 December 2026. They are estimates: the 2026 memory-chip shortage moved SSD prices, so open the current retailer listing before buying.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- Browse SanDisk 850X SSDs on Amazon
+- **Feeding a GPU machine from a NAS share.** Loading weights over the network adds minutes on gigabit for large models. Load from a local SSD and keep the library on the NAS.
+- **Using RAID 5 on large drives.** A rebuild on large drives can take a day or more, and a second failure during that window is fatal. Use RAID 6 for any library you depend on.
+- **Anchoring on one SSD brand.** The 2026 memory shortage moved prices, so compare the Samsung 990 Pro and SanDisk 850X on the day you buy.
+- [SanDisk — Optimus GX PRO 850X product page](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — capacities and specifications of the drive formerly sold as WD_BLACK SN850X.
+- [Synology — DS925+ specifications](https://www.synology.com/en-us/products/DS925+) — bays, 2.5GbE ports, M.2 slots and drive compatibility notes.
+- [Micron — exit from the Crucial consumer business](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — end of consumer shipments in February 2026, warranty support continues.
+- [Notebookcheck — UGREEN iDX6011 Pro review](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — specifications and local model response times.
+- [ServeTheHome — Minisforum N5 Pro review](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — hardware, power draw and software of the N5 Pro.
+- [QNAP — running private LLMs on a NAS](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — vendor guide to Ollama and Open WebUI in Container Station.
+- [MaxMyBuild — Samsung 990 Pro 4TB prices](https://www.maxmybuild.com/storage/nvme-ssds/samsung-990-pro/4tb) — US retailer price listing used for the Samsung figure.
+- [PGrid — SanDisk 850X 4TB prices](https://www.pgrid.app/us/ssds/sandisk-optimus-gx-pro-850x-4000gb-m2-2280) — US retailer price listing used for the SanDisk figure.
+- Yes for small models on some boxes, but it is usually the wrong place for large ones. A classic NAS has a modest CPU and little RAM, and AI NAS models with more memory still trail a GPU machine. For larger models, keep the library on the NAS, copy the model to the inference machine\'s SSD, and run i
+- Of the current PCIe 4.0 drives here, the Samsung 990 Pro (up to 7,450 MB/s) and the SanDisk 850X (up to 7,300 MB/s) are close. The Crucial T705 has a higher rating (up to 14,100 MB/s at 4 TB, PCIe 5.0 slot needed), but its product line has ended. A 70B model at Q4 is roughly 35-42 GB, so read speed 
+- RAID 6 survives two simultaneous drive failures; RAID 5 survives only one. Rebuilding a large drive can take a day or more, and if a second drive fails during that window the whole array is lost. RAID 6 absorbs that second failure, which is why it is the safer default for a model library you cannot 
+- Yes. The 2026 memory-chip shortage pushed NAND and SSD prices above earlier levels, and Micron ended its Crucial consumer line. In the US a 4 TB Samsung 990 Pro is about $700 and a 4 TB SanDisk 850X about $800–850 (13 December 2026). Confirm the price on the retailer listing before buying.
+- Which NAS can run a local LLM on the device itself without a separate GPU server?
+- AI NAS boxes with more memory, such as the UGREEN iDX6011 Pro (64 GB) and the Minisforum N5 Pro (up to 96 GB), are built to run models on the device. x86 NAS units that run Docker can also run small models with Ollama. Expect much slower replies than on a GPU machine. PromptQuorum has not tested the
+- How much does a fast internal SSD for local AI models cost?
+- In the US on 13 December 2026, a 4 TB PCIe 4.0 drive is about $700 (Samsung 990 Pro) to $800–850 (SanDisk 850X), and 2 TB starts around $380. The PCIe 5.0 Crucial T705 4 TB, about $800, is leftover stock because Micron ended the Crucial consumer line.
+- Do I need scale-out NAS for AI workloads?
+- Usually not for a small team. Scale-out NAS is a cluster that adds capacity and throughput by adding nodes, sold by vendors such as Dell (PowerScale), NetApp, Qumulo and VAST Data. It makes sense when many GPU servers read the same datasets or checkpoints at once. For a shared model library, a 4-bay
+- Die meisten Speicherempfehlungen für lokale KI optimieren eine einzige Kennzahl — die Kapazität — und übersehen, dass zwei verschiedene Speicheraufgaben im Spiel sind. Eine schnelle NVMe-SSD ist der Ort, von dem Modelle zur Inferenzzeit geladen werden; ein NAS ist der Ort, an dem die Modellbibliothe
+- NAS für lokale KI-Modelle 2026: Speicher für Modell-Bibliotheken, Netzwerkgeschwindigkeit und KI-NAS. Synology und QNAP im Vergleich.
+- NAS für die Modellbibliothek, NVMe-SSD für schnelles Laden — zwei Aufgaben, nicht eine. Synology, QNAP, Samsung, SanDisk für lokalen KI-Speicher im Vergleich, mit geschätzten Preisen (vor dem Kauf prüfen).
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **Ein sinnvolles Setup für lokale KI-Modelle ist eine schnelle NVMe-SSD zum Laden der Modelle zur Inferenzzeit plus ein NAS für die geteilte, gesicherte Modellbibliothek — sie erfüllen unterschiedliche Aufgaben. Für die Bibliothek eignet sich ein Synology- oder QNAP-NAS mit 4 Einschüben im RAID 6. A
+- Teilen Sie das Budget nach Aufgabe auf. Zum schnellen Laden der Modelle zur Inferenzzeit kaufen Sie eine High-End-NVMe-SSD — die Samsung 990 Pro oder die SanDisk 850X. Für die Modellbibliothek, die mehrere Rechner teilen und die gesichert werden muss, kaufen Sie ein NAS mit 4 Einschüben — Synology f
+- Schnelles Laden: Samsung 990 Pro oder SanDisk 850X NVMe-SSD im Inferenzrechner
+- KI-NAS: Modelle auf dem NAS
+- **Ein klassisches NAS ist nicht Ihr Inferenzrechner.** Kleine KI-NAS-Geräte können kleine Modelle selbst ausführen; ein normales NAS hält die Bibliothek, und die SSD im GPU-Rechner übernimmt das Laden.
+- **Empfehlung für schnelles Laden: Samsung 990 Pro 4TB (ca. 760 €), als Alternative die SanDisk 850X (ca. 620–1.060 €, je nach Händler).** Ein 70B-Modell mit Q4 ist etwa 35-42 GB groß, daher ist die Ladegeschwindigkeit beim Modellwechsel spürbar.
+- **Betreiben Sie das NAS im RAID 6.** RAID 6 übersteht zwei gleichzeitige Laufwerksausfälle und ist der sicherere Standard; bei RAID 5 bedeutet ein zweiter Ausfall während eines langen Wiederaufbaus Datenverlust.
+- **Preise sind 2026 gestiegen.** Die Speicherchip-Knappheit hat die NAND- und SSD-Preise nach oben getrieben, und Micron hat die Crucial-Endkundensparte eingestellt. Betrachten Sie jeden Preis als ungefähren Wert und prüfen Sie ihn vor dem Kauf.
+- **Netzwerkgeschwindigkeit:** über Gigabit-Ethernet dauert die Übertragung eines 35-GB-Modells etwa 5 Minuten; 2,5 oder 10 GbE verkürzen das, was zählt, wenn mehrere Personen oft große Modelle kopieren.
+- ca. 664 € zzgl. Versand, nur Hardware
+- Keine — mit Backup kombinieren
+- Sparte eingestellt — nur mit deutlichem Rabatt
+- Ich will eine zweite PCIe-4.0-Option zum Preisvergleich
+- **Netzwerk:** die DS925+ hat zwei 2,5-GbE-Anschlüsse und keine 10-GbE-Option; über Gigabit dauert ein 35-GB-Modell etwa 5 Minuten, das reicht für die Bibliotheksrolle.
+- **Preis:** rund 773 € nur für die DS925+ ohne Laufwerke (deutscher Preisvergleich). Seit DSM 7.3 laufen Fremdlaufwerke (3,5 und 2,5 Zoll SATA) in den 2025er-Modellen; M.2-Pools und -Caches brauchen Laufwerke von Synologys Kompatibilitätsliste.
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **Preis:** rund 664 € zzgl. Versand für die TS-464 mit 8 GB RAM, nur Hardware, Laufwerke separat.
+- KI-NAS: Kann ein NAS selbst ein lokales LLM ausführen?
+- **Ja, manche können es, vor allem mit kleinen Modellen — über die Leistung entscheiden Speicherkapazität und Speicherbandbreite, nicht die TOPS-Zahl.** PromptQuorum hat keines der folgenden Geräte getestet; die Angaben stammen aus Herstellerdaten und veröffentlichten Tests.
+- **x86-NAS mit Docker:** QNAP beschreibt den Betrieb von Ollama und Open WebUI über die Container Station. Mit 8 GB RAM sind nur kleine Modelle und langsame Antworten realistisch.
+- **UGREEN NASync iDX6011 Pro:** Core Ultra 7 255H, 64 GB verlöteter RAM, sechs SATA-Einschübe, zwei M.2-Steckplätze, zweimal 10 GbE und OCuLink. Im Test von Notebookcheck dauerte eine lokale Qwen3-Rezeptanfrage rund 2,5 Minuten, ein Cloud-Modell unter 8 Sekunden.
+- **Minisforum N5 Pro:** Ryzen AI 9 HX PRO 370 mit 50-TOPS-NPU, bis zu 96 GB ECC-DDR5, fünf SATA-Einschübe, 10 GbE plus 5 GbE und OCuLink für eine externe GPU.
+- **Zuerst der Speicher:** Modell und Kontext müssen in den RAM passen, und die Token-Rate wird durch die Speicherbandbreite begrenzt. Prüfen Sie vor dem Kauf eine veröffentlichte Token-Rate für Ihr Modell.
+- **Getrenntes Setup:** ein einfaches NAS für Dateien plus ein separater GPU-Rechner oder Mini-PC für Modelle hält GPU- und Treiberprobleme von Ihren Daten fern und lässt sich einzeln aufrüsten.
+- **Reine Speicherempfehlungen:** die Synology DS925+ (4 GB RAM) und die QNAP TS-464 (8 GB) sind in erster Linie Bibliotheksgeräte.
+- Schnelle SSDs zum Modellladen: Samsung 990 Pro und SanDisk 850X
+- **Eine High-End-PCIe-4.0-NVMe-SSD im Inferenzrechner ist es, die die Wartezeit verkürzt, wenn ein Modell von der Festplatte in den VRAM geladen wird — die Samsung 990 Pro und die SanDisk 850X sind die beiden Empfehlungen.** Dies ist die andere Speicheraufgabe: nicht die Bibliothek, sondern das Laufw
+- **Samsung 990 Pro:** eine High-End-PCIe-4.0-NVMe-SSD und bei 4 TB aktuell eine der günstigeren Optionen in diesem Vergleich. Ein 70B-Q4-Modell ist etwa 35-42 GB groß, daher zählt die Lesegeschwindigkeit beim Modellwechsel.
+- **SanDisk Optimus GX PRO 850X:** der neue Name der WD_BLACK SN850X, eine vergleichbare High-End-PCIe-4.0-NVMe-SSD; die Alternative, wenn die Samsung am Kauftag teurer ist.
+- **Preis:** 4 TB kosten bei der Samsung 990 Pro rund 760 €, bei der SanDisk 850X je nach Händler rund 620–1.060 €.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- Preis der SanDisk 850X bei Amazon prüfen
+- **Die beste interne NVMe-SSD für ein lokales KI-Inferenz-Workload benötigt sequenzielle Lesegeschwindigkeit von mindestens 5 GB/s und mindestens 2 TB Kapazität — 4 TB, wenn Sie zwischen mehreren großen Modellen wechseln.** Ein 70B-Modell mit Q4-Quantisierung ist etwa 35-42 GB groß, und ein nicht zwi
+- **Samsung 990 Pro 4TB (ca. 760 €):** PCIe 4.0 NVMe, sequenzielle Leserate bis zu 7.450 MB/s, 5 Jahre Garantie mit 2.400 TBW. Die Preis-Leistungs-Wahl zu aktuellen Preisen.
+- **SanDisk Optimus GX PRO 850X 4TB (ca. 620–1.060 €), früher WD_BLACK SN850X:** PCIe 4.0 NVMe, sequenzielle Leserate bis zu 7.300 MB/s, 5 Jahre Garantie. Bewährte Alternative; Preis am Kauftag prüfen.
+- **Crucial T705 4TB (Restbestände):** PCIe 5.0 NVMe, sequenzielle Leserate bis zu 14.100 MB/s beim 4-TB-Modell, erfordert einen PCIe-5.0-M.2-Steckplatz. Auf dem Papier schneller, aber die Endkundensparte ist eingestellt; Micron leistet laut eigener Angabe weiter Garantie.
+- SSD vs. NAS für KI-Modelle: Verwenden Sie eine interne NVMe-SSD im Inferenzrechner für schnelles Laden bei jedem Modellwechsel. Verwenden Sie ein NAS als gemeinsame, gesicherte Modellbibliothek, wenn mehrere Rechner dieselben Dateien brauchen. Die SSD ist die Küchenarbeitsfläche, das NAS die Vorrats
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- Preis der SanDisk 850X 4TB bei Amazon prüfen
+- Die beste interne NVMe-SSD für ein selbst gehostetes lokales KI-Inferenz-Workload braucht mindestens 5 GB/s sequenzielles Lesen und 2-4 TB Kapazität — die Samsung 990 Pro 4TB (ca. 760 €) ist die Preis-Leistungs-Wahl, die SanDisk 850X 4TB (ca. 620–1.060 €) die Alternative, die eingestellte Crucial T7
+- **Vermeiden Sie RAID 5 bei großen Laufwerken.** Der Wiederaufbau eines großen Laufwerks kann einen Tag oder länger dauern, und ein zweiter Ausfall in dieser Zeit bedeutet Totalverlust. RAID 6 fängt ihn ab.
+- Entscheidungsdiagramm, das Käufer lokaler KI-Speicherlösungen durch vier Fragen führt: geteilte Bibliothek, Synology gegen QNAP, Samsung 990 Pro gegen SanDisk 850X und externes Backup. Ein einzelner Entwickler landet bei SSD plus externer Festplatte, eine geteilte Bibliothek bei einem RAID-6-NAS mit
+- **3. Welche SSD für den Inferenzrechner?** Unter den aktuellen PCIe-4.0-Empfehlungen: Samsung 990 Pro. Dieselbe Klasse, wenn sie günstiger als die Samsung angeboten wird: SanDisk 850X.
+- **Wo kaufen:** Amazon und Fachhändler wie Alternate oder Mindfactory führen Synology-, QNAP-, Samsung- und SanDisk-Speicher. NAS-Geräte werden meist ohne Laufwerke verkauft — kalkulieren Sie diese separat ein.
+- **SSD-Preise haben sich 2026 bewegt:** vergleichen Sie Samsung 990 Pro und SanDisk 850X am jeweiligen Tag, und kaufen Sie eine Crucial T705 aus Restbeständen nur, wenn sie deutlich günstiger ist.
+- Preisstand 13. Dezember 2026. Alle Angaben sind ungefähre Werte; öffnen Sie vor dem Kauf die aktuelle Händleranzeige.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- SanDisk 850X SSDs bei Amazon durchsuchen
+- **Einen GPU-Rechner direkt von der NAS-Freigabe füttern.** Gewichte über das Netzwerk zu laden kostet bei großen Modellen über Gigabit Minuten. Laden Sie von einer lokalen SSD und halten Sie die Bibliothek auf dem NAS.
+- **RAID 5 bei großen Laufwerken verwenden.** Der Wiederaufbau kann einen Tag oder länger dauern, und ein zweiter Ausfall in dieser Zeit ist fatal. Nutzen Sie RAID 6 für jede wichtige Bibliothek.
+- **Sich auf eine SSD-Marke festlegen.** Die Speicherknappheit 2026 hat die Preise bewegt, vergleichen Sie Samsung 990 Pro und SanDisk 850X am Kauftag.
+- [SanDisk — Produktseite Optimus GX PRO 850X](https://www.sandisk.com/de-de/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — die früher als WD_BLACK SN850X verkaufte SSD.
+- [Synology — DS925+ Spezifikationen](https://www.synology.com/en-us/products/DS925+) — Einschübe, 2,5-GbE-Anschlüsse, M.2-Steckplätze und Laufwerkskompatibilität.
+- [Micron — Ausstieg aus der Crucial-Endkundensparte](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — Auslieferung endete im Februar 2026, Garantie läuft weiter.
+- [Notebookcheck — Test des UGREEN iDX6011 Pro](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — Daten und Antwortzeiten lokaler Modelle.
+- [ServeTheHome — Test des Minisforum N5 Pro](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — Hardware, Stromverbrauch und Software.
+- [QNAP — private LLMs auf dem NAS](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — Herstelleranleitung zu Ollama und Open WebUI.
+- [geizhals — Synology DS925+](https://geizhals.de/synology-diskstation-ds925-a3476790.html) — verwendeter Preis der DS925+.
+- [geizhals — QNAP TS-464-8G](https://geizhals.de/qnap-turbo-station-ts-464-8g-a2872932.html) — verwendeter Preis der TS-464.
+- Ja, bei manchen Geräten für kleine Modelle, für große ist es meist der falsche Ort. Ein klassisches NAS hat eine schwache CPU und wenig RAM, und auch KI-NAS mit mehr Speicher bleiben hinter einem GPU-Rechner zurück. Halten Sie die Bibliothek auf dem NAS, kopieren Sie das Modell auf die SSD des Infer
+- Unter den aktuellen PCIe-4.0-Laufwerken liegen die Samsung 990 Pro (bis 7.450 MB/s) und die SanDisk 850X (bis 7.300 MB/s) nah beieinander. Die Crucial T705 ist mit bis zu 14.100 MB/s (4 TB, PCIe-5.0-Steckplatz nötig) angegeben, ihre Produktlinie ist aber eingestellt. Ein 70B-Q4-Modell ist etwa 35-42
+- RAID 6 übersteht zwei gleichzeitige Laufwerksausfälle, RAID 5 nur einen. Der Wiederaufbau eines großen Laufwerks kann einen Tag oder länger dauern; fällt in dieser Zeit ein zweites Laufwerk aus, ist der Verbund verloren. Deshalb ist RAID 6 der sicherere Standard für eine Modellbibliothek.
+- Ja. Die Speicherchip-Knappheit von 2026 hat die NAND- und SSD-Preise über das frühere Niveau getrieben, und Micron hat die Crucial-Endkundensparte eingestellt. Eine 4-TB-Samsung-990-Pro kostet rund 760 € (Stand 13. Dezember 2026). Prüfen Sie den Preis in der Händleranzeige vor dem Kauf.
+- Welches NAS kann ein lokales LLM auf dem Gerät selbst ausführen, ohne separaten GPU-Server?
+- KI-NAS mit viel Arbeitsspeicher wie der UGREEN iDX6011 Pro (64 GB) und der Minisforum N5 Pro (bis 96 GB) sind dafür gebaut. Auch x86-NAS mit Docker führen kleine Modelle mit Ollama aus. Die Antworten sind deutlich langsamer als auf einem GPU-Rechner. PromptQuorum hat diese Geräte nicht getestet.
+- Was kostet eine schnelle interne SSD für lokale KI-Modelle?
+- Stand 13. Dezember 2026 kostet eine 4-TB-Samsung 990 Pro (PCIe 4.0) rund 760 €, die SanDisk 850X je nach Händler rund 620–1.060 €. Die PCIe-5.0-Crucial T705 gibt es nur noch als Restbestand, weil Micron die Crucial-Endkundensparte eingestellt hat.
+- Brauche ich ein Scale-out-NAS für KI-Workloads?
+- Für ein kleines Team meist nicht. Scale-out-NAS ist ein Cluster, der mit jedem Knoten Kapazität und Durchsatz gewinnt, etwa von Dell (PowerScale), NetApp, Qumulo oder VAST Data. Er lohnt sich, wenn viele GPU-Server gleichzeitig dieselben Datensätze oder Checkpoints lesen. Für eine geteilte Modellbib
+- La plupart des conseils de stockage pour l\'IA locale optimisent un seul chiffre — la capacité — et passent à côté du fait que deux tâches de stockage sont en jeu. Un SSD NVMe rapide est l\'endroit d\'où les modèles se chargent au moment de l\'inférence ; un NAS est l\'endroit où réside la bibliothè
+- Le NAS pour la bibliothèque de modèles, le SSD NVMe pour un chargement rapide — deux tâches, pas une. Synology, QNAP, Samsung, SanDisk comparés pour le stockage IA local avec des prix estimatifs (à vérifier avant l\'achat).
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **Une configuration sensée pour les modèles IA locaux associe un SSD NVMe rapide, pour charger les modèles lors de l\'inférence, et un NAS pour la bibliothèque partagée et sauvegardée : deux rôles différents. Pour la bibliothèque, un NAS Synology ou QNAP 4 baies en RAID 6 convient bien. Pour le SSD 
+- Répartissez le budget selon le rôle. Pour charger vite les modèles, achetez un SSD NVMe haut de gamme — Samsung 990 Pro ou SanDisk 850X. Pour la bibliothèque partagée et à sauvegarder, achetez un NAS 4 baies — Synology pour le logiciel le plus simple, QNAP pour plus de matériel par euro — en RAID 6.
+- Chargement rapide : SSD NVMe Samsung 990 Pro ou SanDisk 850X sur la machine d\'inférence
+- NAS IA : modèles sur le NAS
+- **Un NAS classique n\'est pas votre machine d\'inférence.** Quelques NAS IA font tourner de petits modèles ; un NAS normal garde la bibliothèque et le SSD de la machine GPU assure le chargement.
+- **Choix pour le chargement rapide : Samsung 990 Pro 4 To (env. 950 €), avec le SanDisk 850X (env. 1 060 €) en alternative.** Un modèle 70B en Q4 pèse environ 35-42 Go : la vitesse de chargement se sent à chaque changement de modèle.
+- **Utilisez le NAS en RAID 6.** Il survit à deux pannes simultanées et constitue le choix le plus sûr ; en RAID 5, une seconde panne pendant une longue reconstruction fait perdre la grappe.
+- **Les prix ont augmenté en 2026.** La pénurie de puces mémoire a fait monter les prix de la NAND et des SSD, et Micron a arrêté sa gamme grand public Crucial. Traitez chaque prix comme une estimation et vérifiez-le avant d\'acheter.
+- **Vitesse réseau :** en Gigabit Ethernet, un modèle de 35 Go se transfère en environ 5 minutes ; le 2,5 ou le 10 GbE réduisent ce temps, utile quand plusieurs personnes copient souvent de gros modèles.
+- env. 890 € (promo LDLC jusqu\'au 31/12), sans disques
+- Chargement rapide des modèles
+- Aucune — à associer à une sauvegarde
+- Gamme arrêtée — seulement avec une vraie remise
+- Je veux une seconde option PCIe 4.0 pour comparer les prix
+- **Réseau :** le DS925+ dispose de deux ports 2,5 GbE et d\'aucune option 10 GbE ; en Gigabit, un modèle de 35 Go prend environ 5 minutes, suffisant pour le rôle de bibliothèque.
+- **Prix :** environ 890 € pour le DS925+ sans disques chez LDLC, en promotion jusqu\'au 31 décembre (hors promotion 1 150 €). Depuis DSM 7.3, les disques tiers 3,5" et SATA 2,5" sont acceptés sur les modèles 2025 ; les pools et caches M.2 exigent des disques de la liste de compatibilité Synology.
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **Prix :** environ 830 € pour le TS-464 avec 8 Go de RAM chez LDLC, disques en sus.
+- NAS IA : un NAS peut-il exécuter un LLM local ?
+- **Oui, certains le peuvent, surtout avec de petits modèles : la capacité et la bande passante mémoire décident, pas le chiffre en TOPS.** PromptQuorum n\'a testé aucun des boîtiers ci-dessous ; les détails viennent des fiches constructeur et de tests publiés.
+- **NAS x86 avec Docker :** QNAP documente l\'exécution d\'Ollama et d\'Open WebUI via Container Station. Avec 8 Go de RAM, comptez sur de petits modèles et des réponses lentes.
+- **UGREEN NASync iDX6011 Pro :** Core Ultra 7 255H, 64 Go de RAM soudée, six baies SATA, deux slots M.2, deux ports 10 GbE et OCuLink. Dans le test de Notebookcheck, une demande de recette à Qwen3 en local a pris environ 2,5 minutes, contre moins de 8 secondes avec un modèle cloud.
+- **Minisforum N5 Pro :** Ryzen AI 9 HX PRO 370 avec NPU de 50 TOPS, jusqu\'à 96 Go de DDR5 ECC, cinq baies SATA, 10 GbE plus 5 GbE et OCuLink pour un GPU externe.
+- **La mémoire d\'abord :** le modèle et son contexte doivent tenir en RAM, et le débit de tokens est limité par la bande passante mémoire. Cherchez un débit publié pour votre modèle avant d\'acheter.
+- **Configuration séparée :** un NAS simple pour les fichiers et une machine GPU ou un mini PC pour les modèles éloignent les problèmes de pilotes de vos données et se mettent à niveau séparément.
+- **Choix de stockage pur :** le Synology DS925+ (4 Go de RAM) et le QNAP TS-464 (8 Go) sont d\'abord des bibliothèques.
+- SSD rapides pour le chargement des modèles : Samsung 990 Pro et SanDisk 850X
+- **Un SSD NVMe PCIe 4.0 haut de gamme sur la machine d\'inférence est ce qui raccourcit l\'attente lorsqu\'un modèle se charge du disque vers la VRAM — le Samsung 990 Pro et le SanDisk 850X sont les deux choix.** C\'est l\'autre tâche de stockage : non pas la bibliothèque, mais le disque dont la mach
+- **Samsung 990 Pro :** un SSD NVMe PCIe 4.0 haut de gamme, moins cher en 4 To que le SanDisk aux prix relevés. Un modèle 70B en Q4 pèse environ 35-42 Go, donc la vitesse de lecture compte à chaque changement.
+- **SanDisk Optimus GX PRO 850X :** le nouveau nom du WD_BLACK SN850X, SSD PCIe 4.0 comparable ; l\'alternative à considérer si le Samsung est plus cher le jour de l\'achat.
+- **Prix :** en 4 To, environ 950 € pour le Samsung 990 Pro et 1 060 € pour le SanDisk 850X.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- Vérifier le prix du SanDisk 850X sur Amazon
+- **Le meilleur SSD NVMe interne pour l\'inférence IA locale lit à au moins 5 Go/s en séquentiel et offre au moins 2 To — 4 To si vous alternez entre plusieurs grands modèles.** Un modèle 70B en Q4 pèse environ 35-42 Go et un modèle non mis en cache est lu entièrement sur le disque. Les disques ci-des
+- **Samsung 990 Pro 4 To (env. 950 €) :** NVMe PCIe 4.0, lecture séquentielle jusqu\'à 7 450 Mo/s, garantie 5 ans, endurance 2 400 TBW. Le meilleur prix des disques en production ici.
+- **SanDisk Optimus GX PRO 850X 4 To (env. 1 060 €), ex-WD_BLACK SN850X :** NVMe PCIe 4.0, lecture séquentielle jusqu\'à 7 300 Mo/s, garantie 5 ans. Alternative éprouvée ; vérifiez le prix du jour.
+- **Crucial T705 4 To (stock restant) :** NVMe PCIe 5.0, lecture séquentielle jusqu\'à 14 100 Mo/s en 4 To, slot M.2 PCIe 5.0 requis. Plus rapide sur le papier, mais la gamme grand public est arrêtée ; Micron indique maintenir la garantie.
+- SSD ou NAS pour les modèles IA : un SSD NVMe interne sur la machine d\'inférence charge vite les poids à chaque changement de modèle. Un NAS sert de bibliothèque partagée et sauvegardée quand plusieurs machines ont besoin des mêmes fichiers. Le SSD est le plan de travail, le NAS le garde-manger. Cha
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- Vérifier le prix du SanDisk 850X 4 To sur Amazon
+- Le meilleur SSD NVMe interne pour une inférence IA locale auto-hébergée lit à au moins 5 Go/s et offre 2 à 4 To — le Samsung 990 Pro 4 To (env. 950 €) est le meilleur prix, le SanDisk 850X 4 To (env. 1 060 €) l\'alternative, et le Crucial T705 arrêté ne vaut que remisé.
+- **Évitez le RAID 5 avec de gros disques.** La reconstruction d\'un gros disque peut prendre un jour ou plus, et une seconde panne pendant ce temps fait tout perdre. Le RAID 6 l\'absorbe.
+- Arbre de décision en quatre questions pour choisir son stockage IA local : bibliothèque partagée, Synology ou QNAP, Samsung 990 Pro ou SanDisk 850X, et sauvegarde hors site. Un développeur seul finit avec un SSD et un disque externe, une bibliothèque partagée avec un NAS RAID 6 et la règle 3-2-1.
+- **3. Quel SSD pour la machine d\'inférence ?** Parmi les PCIe 4.0 actuels : Samsung 990 Pro. Même classe si elle est proposée moins cher que le Samsung : SanDisk 850X.
+- **Où acheter :** Amazon et des revendeurs spécialisés comme LDLC proposent du stockage Synology, QNAP, Samsung et SanDisk. Les NAS sont souvent vendus sans disques : prévoyez-les à part.
+- **Les prix des SSD ont bougé en 2026 :** comparez le Samsung 990 Pro et le SanDisk 850X le jour même, et n\'achetez un Crucial T705 en stock restant que s\'il est nettement moins cher.
+- Prix relevés le 13 décembre 2026. Ce sont des estimations : ouvrez la fiche du revendeur avant d\'acheter.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- Parcourir les SSD SanDisk 850X sur Amazon
+- **Alimenter une machine GPU depuis le partage du NAS.** Charger les poids par le réseau prend des minutes en Gigabit pour les gros modèles. Chargez depuis un SSD local et gardez la bibliothèque sur le NAS.
+- **Utiliser le RAID 5 avec de gros disques.** La reconstruction peut prendre un jour ou plus, et une seconde panne pendant ce temps est fatale. Préférez le RAID 6 pour toute bibliothèque importante.
+- **S\'attacher à une seule marque de SSD.** La pénurie de 2026 a fait bouger les prix : comparez le Samsung 990 Pro et le SanDisk 850X le jour de l\'achat.
+- [SanDisk — page produit Optimus GX PRO 850X](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — le SSD auparavant vendu comme WD_BLACK SN850X.
+- [Synology — caractéristiques du DS925+](https://www.synology.com/en-us/products/DS925+) — baies, ports 2,5 GbE, slots M.2 et compatibilité des disques.
+- [Micron — arrêt de l\'activité grand public Crucial](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — fin des livraisons en février 2026, garantie maintenue.
+- [Notebookcheck — test de l\'UGREEN iDX6011 Pro](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — caractéristiques et temps de réponse des modèles locaux.
+- [ServeTheHome — test du Minisforum N5 Pro](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — matériel, consommation et logiciel.
+- [QNAP — LLM privés sur un NAS](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — guide du constructeur pour Ollama et Open WebUI.
+- [LDLC — Synology DS925+](https://www.ldlc.com/fiche/PB00684121.html) — prix utilisé pour le DS925+.
+- [materiel.net — Samsung 990 Pro 4 To](https://www.materiel.net/produit/202308100012.html) — prix utilisé pour le 990 Pro.
+- Oui pour de petits modèles sur certains boîtiers, mais c\'est rarement le bon endroit pour les grands. Un NAS classique a un processeur modeste et peu de RAM, et même les NAS IA restent derrière une machine GPU. Gardez la bibliothèque sur le NAS, copiez le modèle sur le SSD de la machine d\'inférenc
+- Parmi les PCIe 4.0 actuels, le Samsung 990 Pro (jusqu\'à 7 450 Mo/s) et le SanDisk 850X (jusqu\'à 7 300 Mo/s) sont proches. Le Crucial T705 est donné jusqu\'à 14 100 Mo/s (4 To, slot PCIe 5.0 requis), mais sa gamme est arrêtée. Un modèle 70B en Q4 pèse environ 35-42 Go.
+- Le RAID 6 survit à deux pannes de disques simultanées, le RAID 5 à une seule. La reconstruction d\'un gros disque peut prendre un jour ou plus ; une seconde panne pendant ce temps détruit la grappe. Le RAID 6 est donc le choix le plus sûr pour une bibliothèque de modèles.
+- Oui. La pénurie de puces mémoire de 2026 a fait monter les prix de la NAND et des SSD, et Micron a arrêté Crucial grand public. Un Samsung 990 Pro 4 To coûte environ 950 € (13 décembre 2026). Confirmez le prix sur la fiche du revendeur.
+- Quel NAS peut exécuter un LLM local sur l\'appareil, sans serveur GPU séparé ?
+- Les NAS IA avec beaucoup de mémoire, comme l\'UGREEN iDX6011 Pro (64 Go) et le Minisforum N5 Pro (jusqu\'à 96 Go), sont conçus pour cela. Les NAS x86 avec Docker exécutent aussi de petits modèles avec Ollama. Les réponses sont bien plus lentes que sur une machine GPU. PromptQuorum n\'a pas testé ces
+- Combien coûte un SSD interne rapide pour des modèles IA locaux ?
+- Au 13 décembre 2026, un Samsung 990 Pro 4 To (PCIe 4.0) coûte environ 950 € et un SanDisk 850X 4 To environ 1 060 €. Le Crucial T705 PCIe 5.0 n\'existe plus qu\'en stock restant, Micron ayant arrêté la gamme grand public.
+- Ai-je besoin d\'un NAS scale-out pour des charges IA ?
+- En général non pour une petite équipe. Un NAS scale-out est un cluster qui gagne en capacité et en débit à chaque nœud, proposé par exemple par Dell (PowerScale), NetApp, Qumulo ou VAST Data. Il est utile quand de nombreux serveurs GPU lisent les mêmes jeux de données en même temps. Pour une bibliot
+- ローカルAI向けのストレージに関するアドバイスの多くは、容量という1つの数値だけを最適化しており、2つのストレージの役割が関わっているという点を見落としています。高速なNVMe SSDは、推論時にモデルが読み込まれる場所です。NASは、モデルライブラリが保管され、バックアップされ、複数のマシン間で共有される場所です。この2つは交換可能ではなく、一方が必要なときにもう一方を買ってしまうのが最もよくあるストレージの失敗です。本ガイドでは、ライブラリの役割についてSynologyとQNAPのNAS機器を、読み込みの役割についてSamsungとSanDiskのSSDを、購入を左右する数値（容量、冗長性
+- モデルライブラリにはNAS、高速読み込みにはNVMe SSD — 役割は1つではなく2つ。Synology、QNAP、Samsung、SanDiskをローカルAIストレージ向けに概算価格（購入前に要確認）で比較。
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **ローカルAIモデル向けの無理のない構成は、推論時にモデルを読み込む高速NVMe SSDと、共有してバックアップするモデルライブラリ用のNASです。役割が違います。ライブラリにはRAID 6のSynologyまたはQNAPの4ベイNASが向きます。内蔵SSDはSamsung 990 Pro 4TBとSanDisk Optimus GX PRO 850X 4TB（旧WD_BLACK SN850X）を比較してください。どちらも公称の順次読み取りは5 GB/sを超えます。**
+- 役割ごとに予算を分けます。推論時の読み込みにはSamsung 990 ProかSanDisk 850XなどのハイエンドNVMe SSDを選びます。複数のPCで共有しバックアップが必要なライブラリには4ベイNASを使い、ソフトの簡単さならSynology、価格あたりのハードならQNAPで、RAID 6にします。一人開発ならNASは不要で、SSDと外付けバックアップドライブで足ります。
+- 高速読み込み：推論用PCにSamsung 990 ProまたはSanDisk 850XのNVMe SSD
+- **従来型のNASは推論マシンではありません。** 一部のAI NASは小型モデルを実行できますが、通常のNASはライブラリを保管し、読み込みはGPUマシンのSSDが担います。
+- **読み込み重視のおすすめ：Samsung 990 Pro 4TB（約¥164,000）、次点はSanDisk 850X（約¥190,000）。** Q4の70Bモデルは約35-42 GBあるため、モデル切り替え時に速度差を感じます。
+- **NASはRAID 6で運用してください。** 2台の同時故障に耐える、より安全な選択です。RAID 5では長いリビルド中の2台目の故障でアレイを失います。
+- **2026年は価格が上がりました。** メモリ不足でNANDとSSDが値上がりし、MicronはCrucialの一般向け事業を終了しました。価格は目安とし、購入前に確認してください。
+- **ネットワーク速度：** ギガビットでは35 GBのモデルの転送に約5分かかります。2.5GbEや10GbEで短縮でき、複数人が大きなモデルを頻繁にコピーする場合に効きます。
+- 価格比較用にもう一つPCIe 4.0の候補が欲しい
+- **ネットワーク：** DS925+は2.5GbEポートが2つで、10GbEの増設はできません。ギガビットで35 GBのモデルは約5分で、ライブラリ用途には十分です。
+- **価格：** DS925+は本体のみで約¥156,770（価格.com）。DSM 7.3以降、2025年モデルは他社製の3.5インチと2.5インチSATAドライブに対応しますが、M.2のプールやキャッシュはSynologyの互換性リスト掲載品が必要です。
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **価格：** TS-464（8GB RAM）は本体のみで約¥109,800、ドライブは別途です。
+- AI NAS：NAS単体でローカルLLMは動くのか
+- **一部の機種は、主に小型モデルなら動きます。決め手はTOPSではなくメモリ容量と帯域です。** PromptQuorumは以下の製品をテストしていません。内容はメーカー仕様と公開レビューに基づきます。
+- **Docker対応のx86 NAS：** QNAPはContainer StationでOllamaとOpen WebUIを動かす方法を公開しています。8GB RAMなら小型モデルと遅い応答を想定してください。
+- **UGREEN NASync iDX6011 Pro：** Core Ultra 7 255H、はんだ付けの64GB RAM、SATA 6ベイ、M.2 2基、10GbE 2ポート、OCuLink。Notebookcheckのレビューでは、ローカルのQwen3へのレシピ依頼が約2.5分、クラウドモデルは8秒未満でした。
+- **Minisforum N5 Pro：** 50 TOPSのNPUを持つRyzen AI 9 HX PRO 370、最大96GBのECC DDR5、SATA 5ベイ、10GbEと5GbE、外付けGPU用OCuLink。
+- **まずメモリ：** モデルとコンテキストがRAMに収まる必要があり、トークン速度はメモリ帯域で決まります。購入前に使いたいモデルの公開実測値を確認してください。
+- **分離構成：** ファイル用のシンプルなNASと、モデル用のGPUマシンやミニPCに分けると、ドライバー問題がデータに波及せず、別々に増強できます。
+- **ストレージ用途の候補：** Synology DS925+（4GB RAM）とQNAP TS-464（8GB）は、まずライブラリ用の機器です。
+- モデル読み込み用の高速SSD：Samsung 990 ProとSanDisk 850X
+- **推論マシン上のハイエンドなPCIe 4.0 NVMe SSDこそが、モデルがディスクからVRAMに読み込まれる際の待ち時間を短縮するものです — Samsung 990 ProとSanDisk 850Xが2つの選択肢です。** これはもう一方のストレージの役割です。ライブラリではなく、GPUマシンがモデルを切り替えるたびに重みを読み込むドライブです。
+- **Samsung 990 Pro：** ハイエンドのPCIe 4.0 NVMe SSD。価格調査では4TBでSanDiskより安価です。Q4の70Bモデルは約35-42 GBなので、切り替え時に読み取り速度が効きます。
+- **SanDisk Optimus GX PRO 850X：** 旧WD_BLACK SN850Xの新名称で、同クラスのPCIe 4.0 SSD。当日Samsungが高い場合の代替です。
+- **価格：** 4TBはSamsung 990 Proが約¥164,000、SanDisk 850Xが約¥190,000です。
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- AmazonでSanDisk 850Xの価格を確認
+- **ローカルAI推論向けの内蔵NVMe SSDは、順次読み取り5 GB/s以上、容量2TB以上が目安です。大きなモデルを複数使い分けるなら4TB。** Q4の70Bモデルは約35-42 GBで、キャッシュにないモデルはディスクから全体を読み込みます。以下の製品は公称値で5 GB/sを超えます。なお、Micronは2026年2月でCrucialの一般向け出荷を終えたため、Crucial T705は在庫限りです。
+- **Samsung 990 Pro 4TB（約¥164,000）：** PCIe 4.0 NVMe、順次読み取り最大7,450 MB/s、5年保証、2,400 TBW。価格面でのおすすめです。
+- **SanDisk Optimus GX PRO 850X 4TB（約¥190,000、旧WD_BLACK SN850X）：** PCIe 4.0 NVMe、順次読み取り最大7,300 MB/s、5年保証。実績ある代替で、当日の価格を確認してください。
+- **Crucial T705 4TB（在庫限り）：** PCIe 5.0 NVMe、4TBモデルは最大14,100 MB/s、PCIe 5.0のM.2スロットが必要です。仕様上は高速ですが一般向けは終了しています。保証はMicronが継続するとしています。
+- AIモデルのSSDとNAS：推論マシンの内蔵NVMe SSDはモデル切り替えのたびに重みを高速に読み込みます。複数のPCが同じファイルを使うなら、NASを共有のバックアップ済みライブラリにします。SSDは調理台、NASは食品庫です。NASからネットワーク経由で読み込むこともできますが時間がかかり（ギガビットで35 GBに約5分）、読み込み後のトークン毎秒には影響しません。
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- AmazonでSanDisk 850X 4TBの価格を確認
+- セルフホストのローカルAI推論向け内蔵NVMe SSDは順次読み取り5 GB/s以上、容量2-4TBが目安です。価格面はSamsung 990 Pro 4TB（約¥164,000）、次点はSanDisk 850X 4TB（約¥190,000）、終売のCrucial T705は値引き時のみ検討します。
+- **大容量ドライブでRAID 5は避けてください。** 大容量の再構築は1日以上かかることがあり、その間に2台目が故障すると全データを失います。RAID 6なら耐えられます。
+- ローカルAI向けストレージを4つの質問で選ぶフローチャート：共有ライブラリ、SynologyかQNAPか、Samsung 990 ProかSanDisk 850Xか、オフサイトバックアップ。一人開発はSSDと外付けドライブ、共有ライブラリはRAID 6のNASと3-2-1ルールにたどり着きます。
+- **3. 推論マシンのSSDは？** 現行のPCIe 4.0ではSamsung 990 Pro。Samsungより安く出ていれば同クラスのSanDisk 850X。
+- **購入先：** Amazonや専門店でSynology、QNAP、Samsung、SanDiskの製品を扱っています。NASは多くが本体のみの販売なので、ドライブは別に予算を組みます。
+- **2026年はSSD価格が動きました：** Samsung 990 ProとSanDisk 850Xを当日に比較し、在庫限りのCrucial T705は明らかに安い場合のみ購入します。
+- 価格は2026年12月13日時点の目安です。購入前に販売店の最新表示を確認してください。
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- AmazonでSanDisk 850X SSDを見る
+- **NASの共有フォルダからGPUマシンに直接読み込む。** 大きなモデルはギガビットで数分かかります。ローカルSSDから読み込み、ライブラリはNASに置きます。
+- **大容量ドライブでRAID 5を使う。** リビルドは1日以上かかることがあり、その間の2台目の故障は致命的です。大事なライブラリにはRAID 6を使ってください。
+- **SSDのブランドを一つに決めつける。** 2026年のメモリ不足で価格が動いたので、購入日にSamsung 990 ProとSanDisk 850Xを比較します。
+- [SanDisk — Optimus GX PRO 850X 製品ページ](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — 旧WD_BLACK SN850X。
+- [Synology — DS925+ 仕様](https://www.synology.com/en-us/products/DS925+) — ベイ数、2.5GbE、M.2、ドライブ互換性。
+- [Micron — Crucial一般向け事業からの撤退](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — 出荷は2026年2月まで、保証は継続。
+- [Notebookcheck — UGREEN iDX6011 Pro レビュー](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — 仕様とローカルモデルの応答時間。
+- [ServeTheHome — Minisforum N5 Pro レビュー](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — ハードウェア、消費電力、ソフトウェア。
+- [QNAP — NASでのプライベートLLM](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — OllamaとOpen WebUIのメーカーガイド。
+- [価格.com — Synology DS925+](https://search.kakaku.com/DiskStation%20DS925%2B/) — DS925+の参照価格。
+- [価格.com — Samsung 990 PRO 4TB](https://kakaku.com/item/K0001570058/) — 990 Proの参照価格。
+- 一部の機種なら小型モデルは可能ですが、大きなモデルには通常向きません。従来型NASはCPUが控えめでRAMも少なく、AI NASでもGPUマシンには及びません。ライブラリはNASに置き、推論マシンのSSDにモデルをコピーして実行してください。
+- 現行のPCIe 4.0ではSamsung 990 Pro（最大7,450 MB/s）とSanDisk 850X（最大7,300 MB/s）が僅差です。Crucial T705は最大14,100 MB/s（4TB、PCIe 5.0が必要）ですが終売です。Q4の70Bモデルは約35-42 GBです。
+- RAID 6は2台の同時故障に耐え、RAID 5は1台だけです。大容量の再構築は1日以上かかることがあり、その間の2台目の故障でアレイを失います。失いたくないモデルライブラリにはRAID 6が安全です。
+- はい。2026年のメモリチップ不足でNANDとSSDが値上がりし、MicronはCrucialの一般向けを終了しました。Samsung 990 Pro 4TBは約¥164,000です（2026年12月13日）。購入前に販売店で確認してください。
+- 別のGPUサーバーなしでNAS本体がローカルLLMを実行できる機種は？
+- UGREEN iDX6011 Pro（64GB）やMinisforum N5 Pro（最大96GB）のようなメモリの多いAI NASは本体実行を想定しています。Docker対応のx86 NASでもOllamaで小型モデルは動きます。応答はGPUマシンよりかなり遅くなります。PromptQuorumはこれらをテストしていません。
+- ローカルAIモデル向けの高速内蔵SSDはいくらですか？
+- 2026年12月13日時点で、PCIe 4.0のSamsung 990 Pro 4TBは約¥164,000、SanDisk 850X 4TBは約¥190,000です。PCIe 5.0のCrucial T705は、Micronが一般向けを終了したため在庫限りです。
+- 小規模チームではたいてい不要です。スケールアウトNASは、ノードを増やすと容量と転送性能が増えるクラスターで、Dell（PowerScale）、NetApp、Qumulo、VAST Dataなどが提供しています。多数のGPUサーバーが同じデータを同時に読む場合に向きます。共有モデルライブラリなら4ベイNASとローカルNVMe SSDで足ります。PromptQuorumは法人向けストレージをテストしていません。
+- 大多数针对本地 AI 的存储建议只优化一个数字——容量——却忽视了其中涉及两项存储任务。快速的 NVMe SSD 是推理时模型加载的来源；NAS 则是模型库的所在地，负责保持备份并在多台机器之间共享。两者不可互换，在需要其中一个时却买了另一个，是最常见的存储错误。本指南就左右购买决策的几项数据——容量、冗余、传输速度和价格——比较了承担模型库角色的 Synology 与 QNAP NAS 设备，以及承担加载角色的 Samsung 与 SanDisk SSD。关于价格有一点提醒：2026 年的内存芯片短缺把 SSD 价格推到了远高于以往的水平，因此本文每个价格都请视为大致估算——购买前请确认当前
+- 面向本地 AI 模型比较 Synology 与 QNAP NAS 设备以及 Samsung 与 SanDisk SSD：RAID 6 冗余、快速模型加载、容量和预估价格（购买前请确认）。
+- NAS 用于模型库，NVMe SSD 用于快速加载——两项任务，而非一项。就本地 AI 存储以预估价格（购买前请确认）比较 Synology、QNAP、Samsung、SanDisk。
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **适合本地 AI 模型的合理配置是：一块快速 NVMe SSD 负责推理时加载模型，加一台 NAS 存放共享并备份的模型库，两者分工不同。模型库可选 4 盘位 Synology 或 QNAP NAS 并用 RAID 6。内置 SSD 建议比较 Samsung 990 Pro 4TB 和 SanDisk Optimus GX PRO 850X 4TB（原 WD_BLACK SN850X），两者标称顺序读取均超过 5 GB/s。**
+- 按任务分配预算。推理时要快速加载模型，选高端 NVMe SSD：Samsung 990 Pro 或 SanDisk 850X。多台机器共享且需要备份的模型库，选 4 盘位 NAS：软件最省心选 Synology，同样价钱要更多硬件选 QNAP，并使用 RAID 6。单人开发者可以不买 NAS，用一块 SSD 加一块外置备份盘。
+- 快速加载：在推理机上使用 Samsung 990 Pro 或 SanDisk 850X NVMe SSD
+- **传统 NAS 不是推理机。** 少数 AI NAS 可以自己运行小模型；普通 NAS 存放模型库，加载由 GPU 主机上的 SSD 完成。
+- **快速加载首选 Samsung 990 Pro 4TB（美国约 $700），SanDisk 850X（约 $800–850）为备选。** Q4 的 70B 模型约 35-42 GB，每次切换模型都能感受到加载速度。
+- **以 RAID 6 运行 NAS。** RAID 6 可承受两块硬盘同时故障，是更稳妥的选择；RAID 5 在漫长重建期间再坏一块就会丢失阵列。
+- **2026 年价格上涨。** 存储芯片短缺推高了 NAND 和 SSD 价格，Micron 也终止了 Crucial 消费级产品线。所有价格仅为估计，购买前请复核。
+- **网络速度：** 千兆网传输 35 GB 模型约需 5 分钟；2.5GbE 或 10GbE 更快，多人经常复制大模型时才有明显意义。
+- **网络：** DS925+ 有两个 2.5GbE 网口，不支持升级 10GbE；千兆下传 35 GB 模型约 5 分钟，作模型库足够。
+- **价格：** DS925+ 主机约 $690–890（美国报价），硬盘另算。DSM 7.3 起，2025 款支持第三方 3.5 英寸和 2.5 英寸 SATA 硬盘；M.2 存储池和缓存仍需用 Synology 兼容列表中的盘。
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **价格：** 8 GB 内存的 TS-464 主机约 $640（美国），硬盘另算。
+- AI NAS：NAS 能自己运行本地 LLM 吗？
+- **部分机型可以，主要是小模型；决定效果的是内存容量和带宽，而不是 TOPS 数字。** PromptQuorum 没有测试下列设备，信息来自厂商规格和公开评测。
+- **支持 Docker 的 x86 NAS：** QNAP 文档介绍了用 Container Station 运行 Ollama 和 Open WebUI。8 GB 内存只适合小模型，回复较慢。
+- **UGREEN NASync iDX6011 Pro：** Core Ultra 7 255H、64 GB 板载内存、6 个 SATA 盘位、2 个 M.2、双 10GbE 和 OCuLink。Notebookcheck 评测中，本地 Qwen3 生成菜谱约用 2.5 分钟，云端模型不到 8 秒。
+- **Minisforum N5 Pro：** Ryzen AI 9 HX PRO 370（50 TOPS NPU）、最多 96 GB ECC DDR5、5 个 SATA 盘位、10GbE 加 5GbE，以及用于外接 GPU 的 OCuLink。
+- **先看内存：** 模型和上下文必须装进内存，生成速度受内存带宽限制。购买前查一下所选模型的公开速度数据。
+- **分开部署：** 普通 NAS 存文件，独立 GPU 主机或迷你主机跑模型，驱动问题不会波及数据，两边可单独升级。
+- **纯存储选择：** Synology DS925+（4 GB 内存）和 QNAP TS-464（8 GB）首先是模型库设备。
+- 用于模型加载的快速 SSD：Samsung 990 Pro 和 SanDisk 850X
+- **推理机上的高端 PCIe 4.0 NVMe SSD 才是缩短模型从硬盘加载到显存时等待的关键——Samsung 990 Pro 和 SanDisk 850X 是这两个之选。** 这是另一项存储任务：不是模型库，而是 GPU 机器在每次切换模型时读取权重的那块硬盘。
+- **Samsung 990 Pro：** 高端 PCIe 4.0 NVMe SSD，4 TB 版在本次比较中是美国价格最低的一款。Q4 的 70B 模型约 35-42 GB，切换模型时读取速度很关键。
+- **SanDisk Optimus GX PRO 850X：** WD_BLACK SN850X 的新名称，同级别 PCIe 4.0 NVMe SSD；当天 Samsung 更贵时可以比较。
+- **价格：** 美国 4 TB 版 Samsung 990 Pro 约 $700，SanDisk 850X 约 $800–850（2 TB：Samsung 约 $380–410，SanDisk 约 $390–580）。
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- 在 Amazon 查看 SanDisk 850X 价格
+- **适合本地 AI 推理的内置 NVMe SSD，顺序读取应不低于 5 GB/s，容量至少 2 TB；若在多个大模型间切换则选 4 TB。** Q4 的 70B 模型约 35-42 GB，未缓存的模型要从硬盘完整读取。下列硬盘标称均超过 5 GB/s。注意：Micron 自 2026 年 2 月起不再出货 Crucial 消费级产品，Crucial T705 现在只是余货。
+- **Samsung 990 Pro 4TB（约 $700）：** PCIe 4.0 NVMe，顺序读取最高 7,450 MB/s，5 年质保，2,400 TBW。按当前美国价格是性价比之选。
+- **SanDisk Optimus GX PRO 850X 4TB（约 $800–850，原 WD_BLACK SN850X）：** PCIe 4.0 NVMe，顺序读取最高 7,300 MB/s，5 年质保。成熟的备选，购买当天比价。
+- **Crucial T705 4TB（约 $800，余货）：** PCIe 5.0 NVMe，4 TB 版顺序读取最高 14,100 MB/s，需要 PCIe 5.0 M.2 插槽。参数更高，但消费级产品线已结束；Micron 称继续提供质保。
+- AI 模型用 SSD 还是 NAS：推理机的内置 NVMe SSD 在每次切换模型时快速加载权重；多台机器需要同样的文件时，用 NAS 做共享且备份的模型库。SSD 是操作台，NAS 是储藏室。通过网络从 NAS 加载也可以，但更慢（千兆下 35 GB 约 5 分钟），加载完成后不影响每秒 token 数。
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- 在 Amazon 查看 SanDisk 850X 4TB 价格
+- 自托管本地 AI 推理的内置 NVMe SSD 顺序读取应不低于 5 GB/s、容量 2-4 TB——Samsung 990 Pro 4TB（约 $700）是性价比之选，SanDisk 850X 4TB（约 $800–850）为备选，已停产的 Crucial T705 只有降价时才值得。
+- **大容量硬盘避免用 RAID 5。** 重建大盘可能需要一天或更久，期间第二块盘损坏就会全部丢失。RAID 6 可以承受。
+- 用四个问题选择本地 AI 存储的决策流程图：是否共享模型库、Synology 还是 QNAP、Samsung 990 Pro 还是 SanDisk 850X、是否有异地备份。单人开发者得到 SSD 加外置盘，共享模型库得到 RAID 6 NAS 加 3-2-1 规则。
+- **3. 推理机选哪款 SSD？** 现行 PCIe 4.0 中美国价格较低的是 Samsung 990 Pro；若 SanDisk 850X 降到比它便宜，可选同级的它。
+- **购买渠道：** Amazon 和 Newegg 销售 Synology、QNAP、Samsung 和 SanDisk 存储产品。NAS 通常只卖主机，硬盘要另行预算。
+- **2026 年 SSD 价格有波动：** 当天比较 Samsung 990 Pro 和 SanDisk 850X，余货 Crucial T705 只有明显更便宜时才买。
+- 美国价格，核对日期为 2026 年 12 月 13 日，仅为估计；购买前请打开零售商页面确认。
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- 在 Amazon 浏览 SanDisk 850X SSD
+- **直接用 NAS 共享盘给 GPU 主机加载模型。** 大模型经千兆网加载要多花几分钟。应从本地 SSD 加载，模型库留在 NAS。
+- **在大容量硬盘上使用 RAID 5。** 重建可能需要一天或更久，期间第二次故障是致命的。重要的模型库应使用 RAID 6。
+- **只认一个 SSD 品牌。** 2026 年存储短缺让价格波动，购买当天比较 Samsung 990 Pro 和 SanDisk 850X。
+- [SanDisk — Optimus GX PRO 850X 产品页](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — 原名 WD_BLACK SN850X。
+- [Synology — DS925+ 规格](https://www.synology.com/en-us/products/DS925+) — 盘位、2.5GbE、M.2 插槽与硬盘兼容性。
+- [Micron — 退出 Crucial 消费业务](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — 2026 年 2 月停止出货，质保继续。
+- [Notebookcheck — UGREEN iDX6011 Pro 评测](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — 规格与本地模型响应时间。
+- [ServeTheHome — Minisforum N5 Pro 评测](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — 硬件、功耗和软件。
+- [QNAP — 在 NAS 上运行私有 LLM](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — 厂商关于 Ollama 和 Open WebUI 的指南。
+- [MaxMyBuild — Samsung 990 Pro 4TB 价格](https://www.maxmybuild.com/storage/nvme-ssds/samsung-990-pro/4tb) — Samsung 价格来源。
+- [PGrid — SanDisk 850X 4TB 价格](https://www.pgrid.app/us/ssds/sandisk-optimus-gx-pro-850x-4000gb-m2-2280) — SanDisk 价格来源。
+- 部分机型能跑小模型，但通常不适合大模型。传统 NAS 的 CPU 一般、内存少，即使 AI NAS 也落后于 GPU 主机。模型库放在 NAS，把模型复制到推理机的 SSD 上运行。
+- 在现行 PCIe 4.0 中，Samsung 990 Pro（最高 7,450 MB/s）和 SanDisk 850X（最高 7,300 MB/s）很接近。Crucial T705 标称最高 14,100 MB/s（4 TB，需 PCIe 5.0 插槽），但产品线已结束。Q4 的 70B 模型约 35-42 GB。
+- RAID 6 可承受两块硬盘同时故障，RAID 5 只能承受一块。重建大盘可能需要一天或更久，期间再坏一块整个阵列就丢失。对不能丢的模型库，RAID 6 更稳妥。
+- 是的。2026 年存储芯片短缺推高了 NAND 和 SSD 价格，Micron 也终止了 Crucial 消费级产品线。美国 4 TB Samsung 990 Pro 约 $700，SanDisk 850X 约 $800–850（2026 年 12 月 13 日）。购买前请确认。
+- 哪些 NAS 不需要单独的 GPU 服务器就能在本机运行本地 LLM？
+- 内存较大的 AI NAS，例如 UGREEN iDX6011 Pro（64 GB）和 Minisforum N5 Pro（最多 96 GB），就是为本机运行设计的。支持 Docker 的 x86 NAS 也能用 Ollama 跑小模型。回复速度远慢于 GPU 主机。PromptQuorum 没有测试这些设备。
+- 2026 年 12 月 13 日的美国价格：4 TB Samsung 990 Pro（PCIe 4.0）约 $700，SanDisk 850X 约 $800–850。PCIe 5.0 的 Crucial T705 因 Micron 终止消费级产品线只剩余货。
+- AI 工作负载需要横向扩展（scale-out）NAS 吗？
+- 小团队通常不需要。横向扩展 NAS 是通过增加节点来提升容量和吞吐量的集群，供应商包括 Dell（PowerScale）、NetApp、Qumulo、VAST Data 等。当很多 GPU 服务器同时读取同样的数据集时才有意义。共享模型库用 4 盘位 NAS 加本地 NVMe SSD 就够了。PromptQuorum 没有测试企业级存储。
+- La mayoría de los consejos de almacenamiento para IA local optimizan un único número —la capacidad— y pasan por alto que hay dos tareas de almacenamiento involucradas. Un SSD NVMe rápido es el lugar desde donde se cargan los modelos en el momento de la inferencia; un NAS es donde reside la bibliotec
+- Compara NAS Synology y QNAP más SSD Samsung y SanDisk para modelos de IA local: redundancia RAID 6, carga rápida, capacidad y precios de 2026.
+- NAS para la biblioteca de modelos, SSD NVMe para carga rápida — dos tareas, no una. Synology, QNAP, Samsung, SanDisk comparados para almacenamiento de IA local con precios estimados (confirma antes de comprar).
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **Una configuración sensata para modelos de IA local combina un SSD NVMe rápido para cargar modelos durante la inferencia y un NAS para la biblioteca compartida y con copia de seguridad: son dos tareas distintas. Para la biblioteca funciona bien un NAS Synology o QNAP de 4 bahías en RAID 6. Como SSD
+- Divide el presupuesto según la tarea. Para cargar rápido los modelos, compra un SSD NVMe de gama alta: Samsung 990 Pro o SanDisk 850X. Para la biblioteca que comparten varios equipos y necesita copia, compra un NAS de 4 bahías — Synology por el software más sencillo, QNAP por más hardware por euro —
+- Carga rápida: SSD NVMe Samsung 990 Pro o SanDisk 850X en el equipo de inferencia
+- NAS con IA: modelos en el NAS
+- **Un NAS clásico no es tu equipo de inferencia.** Algunos NAS con IA ejecutan modelos pequeños; un NAS normal guarda la biblioteca y el SSD del equipo con GPU hace la carga.
+- **Elección para carga rápida: Samsung 990 Pro de 4 TB (unos 760 €, precio en Alemania), con el SanDisk 850X (unos 620–1.060 € en Europa) como alternativa.** Un modelo 70B en Q4 ocupa unos 35-42 GB, así que la velocidad de carga se nota al cambiar de modelo.
+- **Usa RAID 6 en el NAS.** Sobrevive a dos fallos simultáneos y es la opción más segura; con RAID 5, un segundo fallo durante una reconstrucción larga pierde el conjunto.
+- **Los precios subieron en 2026.** La escasez de chips de memoria encareció la NAND y los SSD, y Micron cerró su línea de consumo Crucial. Trata cada precio como una estimación y compruébalo antes de comprar.
+- **Velocidad de red:** por Gigabit Ethernet un modelo de 35 GB tarda unos 5 minutos en copiarse; 2,5 o 10 GbE lo acortan, algo útil cuando varias personas copian modelos grandes a menudo.
+- Ninguna — combina con un respaldo
+- Línea descatalogada: solo con buen descuento
+- unos 620–1.060 € los 4 TB
+- Quiero una segunda opción PCIe 4.0 para comparar precios
+- **Red:** el DS925+ tiene dos puertos 2,5 GbE y ninguna opción de 10 GbE; por Gigabit un modelo de 35 GB tarda unos 5 minutos, suficiente para la biblioteca.
+- **Precio:** unos 773 € por el DS925+ sin discos (comparador alemán; en España puede variar). Desde DSM 7.3 los modelos de 2025 admiten discos de terceros SATA de 3,5" y 2,5"; los volúmenes y cachés M.2 requieren unidades de la lista de compatibilidad de Synology.
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **Precio:** unos 772 € por el TS-464 con 8 GB de RAM (LDLC España), discos aparte.
+- NAS con IA: ¿puede un NAS ejecutar un LLM local?
+- **Sí, algunos pueden, sobre todo con modelos pequeños: deciden la capacidad y el ancho de banda de la memoria, no la cifra de TOPS.** PromptQuorum no ha probado ninguno de los equipos siguientes; los datos vienen de fichas del fabricante y pruebas publicadas.
+- **NAS x86 con Docker:** QNAP documenta cómo ejecutar Ollama y Open WebUI con Container Station. Con 8 GB de RAM, cuenta solo con modelos pequeños y respuestas lentas.
+- **UGREEN NASync iDX6011 Pro:** Core Ultra 7 255H, 64 GB de RAM soldada, seis bahías SATA, dos ranuras M.2, dos puertos 10 GbE y OCuLink. En la prueba de Notebookcheck, una petición de receta a Qwen3 en local tardó unos 2,5 minutos, frente a menos de 8 segundos con un modelo en la nube.
+- **Minisforum N5 Pro:** Ryzen AI 9 HX PRO 370 con NPU de 50 TOPS, hasta 96 GB de DDR5 ECC, cinco bahías SATA, 10 GbE más 5 GbE y OCuLink para una GPU externa.
+- **Primero la memoria:** el modelo y su contexto deben caber en la RAM, y la velocidad de tokens depende del ancho de banda. Busca una cifra publicada para tu modelo antes de comprar.
+- **Configuración separada:** un NAS sencillo para archivos y un equipo con GPU o mini PC para modelos aleja los problemas de controladores de tus datos y permite ampliar cada parte.
+- **Solo almacenamiento:** el Synology DS925+ (4 GB de RAM) y el QNAP TS-464 (8 GB) son ante todo bibliotecas.
+- SSD rápidos para carga de modelos: Samsung 990 Pro y SanDisk 850X
+- **Un SSD NVMe PCIe 4.0 de gama alta en la máquina de inferencia es lo que acorta la espera cuando un modelo se carga desde el disco a la VRAM — el Samsung 990 Pro y el SanDisk 850X son las dos opciones.** Esta es la otra tarea de almacenamiento: no la biblioteca, sino el disco desde el que la máquin
+- **Samsung 990 Pro:** SSD NVMe PCIe 4.0 de gama alta y, en 4 TB, una de las opciones más baratas de esta comparativa. Un modelo 70B en Q4 ocupa unos 35-42 GB, así que la lectura cuenta al cambiar de modelo.
+- **SanDisk Optimus GX PRO 850X:** el nuevo nombre del WD_BLACK SN850X, un SSD PCIe 4.0 comparable; la alternativa si el Samsung está más caro ese día.
+- **Precio:** en 4 TB, unos 760 € el Samsung 990 Pro y unos 620–1.060 € el SanDisk 850X según la tienda (referencias europeas).
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- Ver precio del SanDisk 850X en Amazon
+- **El mejor SSD NVMe interno para inferencia de IA local lee al menos 5 GB/s en secuencial y tiene al menos 2 TB — 4 TB si alternas varios modelos grandes.** Un modelo 70B en Q4 ocupa unos 35-42 GB, y un modelo que no está en caché se lee entero del disco. Las unidades de abajo superan los 5 GB/s seg
+- **Samsung 990 Pro 4 TB (unos 760 €):** NVMe PCIe 4.0, lectura secuencial de hasta 7.450 MB/s, 5 años de garantía y 2.400 TBW. La opción calidad-precio.
+- **SanDisk Optimus GX PRO 850X 4 TB (unos 620–1.060 €), antes WD_BLACK SN850X:** NVMe PCIe 4.0, lectura secuencial de hasta 7.300 MB/s, 5 años de garantía. Alternativa probada; mira el precio del día.
+- **Crucial T705 4 TB (stock restante):** NVMe PCIe 5.0, lectura de hasta 14.100 MB/s en 4 TB, requiere ranura M.2 PCIe 5.0. Más rápido sobre el papel, pero la línea de consumo ha terminado; Micron indica que mantiene la garantía.
+- SSD o NAS para modelos de IA: un SSD NVMe interno en el equipo de inferencia carga rápido los pesos en cada cambio. Un NAS es la biblioteca compartida y respaldada cuando varios equipos necesitan los mismos archivos. El SSD es la encimera; el NAS, la despensa. Cargar desde el NAS funciona pero tarda
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- Ver precio del SanDisk 850X 4TB en Amazon
+- El mejor SSD NVMe interno para inferencia de IA local propia lee al menos 5 GB/s y tiene 2-4 TB: el Samsung 990 Pro 4 TB (unos 760 €) es la opción calidad-precio, el SanDisk 850X 4 TB (unos 620–1.060 €) la alternativa, y el descatalogado Crucial T705 solo merece la pena rebajado.
+- **Evita RAID 5 con discos grandes.** Reconstruir un disco grande puede llevar un día o más, y un segundo fallo en ese intervalo lo pierde todo. RAID 6 lo soporta.
+- Diagrama de decisión en cuatro preguntas para elegir almacenamiento de IA local: biblioteca compartida, Synology o QNAP, Samsung 990 Pro o SanDisk 850X y copia externa. Un desarrollador solo acaba con un SSD y un disco externo; una biblioteca compartida, con un NAS RAID 6 y la regla 3-2-1.
+- **3. ¿Qué SSD para el equipo de inferencia?** Entre los PCIe 4.0 actuales: Samsung 990 Pro. Misma clase si está más barata que el Samsung: SanDisk 850X.
+- **Dónde comprar:** Amazon y tiendas especializadas venden almacenamiento Synology, QNAP, Samsung y SanDisk. Los NAS suelen venderse sin discos: presupuéstalos aparte.
+- **Los precios de SSD cambiaron en 2026:** compara el Samsung 990 Pro y el SanDisk 850X el mismo día, y compra un Crucial T705 de stock restante solo si es claramente más barato.
+- Precios consultados el 13 de diciembre de 2026, con referencias de Alemania, Francia y España. Son estimaciones: abre la ficha de tu tienda antes de comprar.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- Ver SSD SanDisk 850X en Amazon
+- **Alimentar un equipo con GPU desde la carpeta del NAS.** Cargar los pesos por red añade minutos por Gigabit con modelos grandes. Carga desde un SSD local y deja la biblioteca en el NAS.
+- **Usar RAID 5 con discos grandes.** La reconstrucción puede llevar un día o más, y un segundo fallo en ese tiempo es fatal. Usa RAID 6 para cualquier biblioteca importante.
+- **Casarse con una sola marca de SSD.** La escasez de 2026 movió los precios: compara el Samsung 990 Pro y el SanDisk 850X el día de la compra.
+- [SanDisk — página del Optimus GX PRO 850X](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — el SSD antes vendido como WD_BLACK SN850X.
+- [Synology — especificaciones del DS925+](https://www.synology.com/en-us/products/DS925+) — bahías, puertos 2,5 GbE, ranuras M.2 y compatibilidad.
+- [Micron — salida del negocio de consumo Crucial](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — fin de envíos en febrero de 2026; la garantía continúa.
+- [Notebookcheck — análisis del UGREEN iDX6011 Pro](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — datos y tiempos de respuesta de modelos locales.
+- [ServeTheHome — análisis del Minisforum N5 Pro](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — hardware, consumo y software.
+- [QNAP — LLM privados en un NAS](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — guía del fabricante para Ollama y Open WebUI.
+- [geizhals — Synology DS925+](https://geizhals.de/synology-diskstation-ds925-a3476790.html) — precio usado para el DS925+.
+- [LDLC España — QNAP TS-464](https://www.ldlc.com/es-es/ficha/PB00553878.html) — precio usado para el TS-464.
+- Sí con modelos pequeños en algunos equipos, pero casi nunca es el lugar para los grandes. Un NAS clásico tiene una CPU modesta y poca RAM, y los NAS con IA siguen por detrás de un equipo con GPU. Guarda la biblioteca en el NAS, copia el modelo al SSD del equipo de inferencia y ejecútalo allí.
+- Entre los PCIe 4.0 actuales, el Samsung 990 Pro (hasta 7.450 MB/s) y el SanDisk 850X (hasta 7.300 MB/s) están muy igualados. El Crucial T705 anuncia hasta 14.100 MB/s (4 TB, requiere PCIe 5.0), pero su línea ha terminado. Un modelo 70B en Q4 ocupa unos 35-42 GB.
+- RAID 6 sobrevive a dos fallos de disco simultáneos; RAID 5 solo a uno. Reconstruir un disco grande puede llevar un día o más, y un segundo fallo en ese tiempo pierde el conjunto. Por eso RAID 6 es la opción más segura para una biblioteca de modelos.
+- Sí. La escasez de chips de memoria de 2026 subió la NAND y los SSD, y Micron cerró Crucial de consumo. Un Samsung 990 Pro de 4 TB cuesta unos 760 € en Alemania (13 de diciembre de 2026). Confirma el precio en tu tienda.
+- ¿Qué NAS puede ejecutar un LLM local en el propio equipo, sin servidor GPU aparte?
+- Los NAS con IA y mucha memoria, como el UGREEN iDX6011 Pro (64 GB) y el Minisforum N5 Pro (hasta 96 GB), están pensados para ello. Los NAS x86 con Docker también ejecutan modelos pequeños con Ollama. Las respuestas son mucho más lentas que en un equipo con GPU. PromptQuorum no ha probado estos equip
+- ¿Cuánto cuesta un SSD interno rápido para modelos de IA local?
+- A 13 de diciembre de 2026, un Samsung 990 Pro de 4 TB (PCIe 4.0) cuesta unos 760 € y un SanDisk 850X de 4 TB unos 620–1.060 € según la tienda europea. El Crucial T705 PCIe 5.0 solo queda en stock restante porque Micron cerró la línea de consumo.
+- ¿Necesito un NAS scale-out para cargas de IA?
+- Para un equipo pequeño, normalmente no. Un NAS scale-out es un clúster que gana capacidad y rendimiento al añadir nodos, de proveedores como Dell (PowerScale), NetApp, Qumulo o VAST Data. Compensa cuando muchos servidores GPU leen a la vez los mismos datos. Para una biblioteca compartida bastan un N
+- Comparativa de NAS Synology y QNAP más SSD Samsung y SanDisk para modelos de IA local: redundancia RAID 6, carga rápida de modelos, capacidad y precios estimados (confirma antes de comprar).
+- A maioria dos conselhos de armazenamento para IA local otimiza um único número —a capacidade— e ignora que há duas tarefas de armazenamento envolvidas. Um SSD NVMe rápido é o lugar de onde os modelos são carregados no momento da inferência; um NAS é onde a biblioteca de modelos reside, se mantém com
+- Compare NAS Synology e QNAP mais SSDs Samsung e SanDisk para modelos de IA local: redundância RAID 6, carregamento rápido, capacidade e preços de 2026.
+- NAS para a biblioteca de modelos, SSD NVMe para carregamento rápido — duas tarefas, não uma. Synology, QNAP, Samsung, SanDisk comparados para armazenamento de IA local com preços estimados (confirme antes de comprar).
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **Uma configuração sensata para modelos de IA local combina um SSD NVMe rápido para carregar os modelos na inferência com um NAS para a biblioteca compartilhada e com backup: são funções diferentes. Para a biblioteca, um NAS Synology ou QNAP de 4 baias em RAID 6 atende bem. Como SSD interno, compare
+- Divida o orçamento por função. Para carregar os modelos rápido, compre um SSD NVMe topo de linha: Samsung 990 Pro ou SanDisk 850X. Para a biblioteca que vários computadores compartilham e que precisa de backup, compre um NAS de 4 baias — Synology pelo software mais fácil, QNAP por mais hardware pelo
+- Carregamento rápido: SSD NVMe Samsung 990 Pro ou SanDisk 850X no computador de inferência
+- NAS com IA: modelos no NAS
+- **Um NAS clássico não é a sua máquina de inferência.** Alguns NAS com IA rodam modelos pequenos; um NAS comum guarda a biblioteca, e o SSD da máquina com GPU faz o carregamento.
+- **Escolha para carregamento rápido: Samsung 990 Pro de 4 TB (cerca de R$ 6.650 na KaBuM!, 30 de outubro de 2026), com o SanDisk 850X como alternativa.** Um modelo 70B em Q4 tem cerca de 35-42 GB, então a velocidade é sentida a cada troca de modelo.
+- **Use o NAS em RAID 6.** Ele sobrevive a duas falhas simultâneas e é a opção mais segura; no RAID 5, uma segunda falha durante uma reconstrução longa perde o conjunto.
+- **Os preços subiram em 2026.** A escassez de chips de memória encareceu NAND e SSDs, e a Micron encerrou a linha de consumo Crucial. Trate cada preço como estimativa e confira antes de comprar.
+- **Velocidade de rede:** por Gigabit Ethernet, um modelo de 35 GB leva cerca de 5 minutos para copiar; 2,5 ou 10 GbE encurtam isso, o que pesa quando várias pessoas copiam modelos grandes com frequência.
+- Carregamento rápido de modelos
+- Nenhuma — combine com um backup
+- Linha encerrada: só com bom desconto
+- ~US$ 800–850 nos EUA (4 TB)
+- Quero uma segunda opção PCIe 4.0 para comparar preços
+- **Rede:** o DS925+ tem duas portas 2,5 GbE e nenhuma opção de 10 GbE; por Gigabit um modelo de 35 GB leva cerca de 5 minutos, suficiente para a biblioteca.
+- **Preço:** aproximadamente R$ 6.500-8.500 só de hardware como estimativa anterior do varejo brasileiro; confirme o valor do DS925+ na loja. Desde o DSM 7.3, os modelos 2025 aceitam discos SATA de terceiros de 3,5" e 2,5"; pools e cache M.2 exigem unidades da lista de compatibilidade da Synology.
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **Preço:** aproximadamente R$ 5.500-7.500 só de hardware como estimativa anterior para o TS-464; discos à parte.
+- NAS com IA: um NAS consegue rodar um LLM local?
+- **Sim, alguns conseguem, principalmente com modelos pequenos: quem decide é a capacidade e a largura de banda da memória, não o número de TOPS.** O PromptQuorum não testou nenhum dos aparelhos abaixo; os dados vêm de fichas dos fabricantes e testes publicados.
+- **NAS x86 com Docker:** a QNAP documenta como rodar Ollama e Open WebUI pelo Container Station. Com 8 GB de RAM, espere só modelos pequenos e respostas lentas.
+- **UGREEN NASync iDX6011 Pro:** Core Ultra 7 255H, 64 GB de RAM soldada, seis baias SATA, dois slots M.2, duas portas 10 GbE e OCuLink. No teste do Notebookcheck, um pedido de receita ao Qwen3 local levou cerca de 2,5 minutos, contra menos de 8 segundos num modelo em nuvem.
+- **Minisforum N5 Pro:** Ryzen AI 9 HX PRO 370 com NPU de 50 TOPS, até 96 GB de DDR5 ECC, cinco baias SATA, 10 GbE mais 5 GbE e OCuLink para GPU externa.
+- **Memória primeiro:** o modelo e o contexto precisam caber na RAM, e a velocidade de tokens depende da banda da memória. Procure um número publicado para o seu modelo antes de comprar.
+- **Configuração separada:** um NAS simples para arquivos e uma máquina com GPU ou mini PC para modelos mantêm problemas de driver longe dos dados e permitem upgrade de cada parte.
+- **Só armazenamento:** o Synology DS925+ (4 GB de RAM) e o QNAP TS-464 (8 GB) são antes de tudo bibliotecas.
+- SSDs rápidos para carregamento de modelos: Samsung 990 Pro e SanDisk 850X
+- **Um SSD NVMe PCIe 4.0 de ponta na máquina de inferência é o que encurta a espera quando um modelo é carregado do disco para a VRAM — o Samsung 990 Pro e o SanDisk 850X são as duas opções.** Esta é a outra tarefa de armazenamento: não a biblioteca, mas o disco do qual a máquina GPU lê os pesos em ca
+- **Samsung 990 Pro:** SSD NVMe PCIe 4.0 topo de linha e uma opção com boa oferta no Brasil. Um modelo 70B em Q4 tem cerca de 35-42 GB, então a leitura conta a cada troca.
+- **SanDisk Optimus GX PRO 850X:** o novo nome do WD_BLACK SN850X, um SSD PCIe 4.0 comparável; a alternativa quando o Samsung estiver mais caro.
+- **Preço:** o Samsung 990 Pro de 4 TB estava a cerca de R$ 6.650 na KaBuM! em 30 de outubro de 2026; nos EUA o SanDisk 850X de 4 TB custa cerca de US$ 800–850, antes de impostos de importação.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- Ver preço do SanDisk 850X na Amazon
+- **O melhor SSD NVMe interno para inferência de IA local lê pelo menos 5 GB/s em sequencial e tem ao menos 2 TB — 4 TB se você alterna vários modelos grandes.** Um modelo 70B em Q4 tem cerca de 35-42 GB, e um modelo fora do cache é lido inteiro do disco. As unidades abaixo são anunciadas acima de 5 G
+- **Samsung 990 Pro 4 TB (~R$ 6.650):** NVMe PCIe 4.0, leitura sequencial de até 7.450 MB/s, 5 anos de garantia e 2.400 TBW. A opção custo-benefício.
+- **SanDisk Optimus GX PRO 850X 4 TB (~US$ 800–850 nos EUA), antigo WD_BLACK SN850X:** NVMe PCIe 4.0, leitura de até 7.300 MB/s, 5 anos de garantia. Alternativa comprovada; compare o preço no dia.
+- **Crucial T705 4 TB (estoque remanescente):** NVMe PCIe 5.0, leitura de até 14.100 MB/s na versão de 4 TB, exige slot M.2 PCIe 5.0. Mais rápido no papel, mas a linha de consumo acabou; a Micron diz manter a garantia.
+- SSD ou NAS para modelos de IA: um SSD NVMe interno na máquina de inferência carrega os pesos rápido a cada troca. Um NAS é a biblioteca compartilhada com backup quando vários computadores precisam dos mesmos arquivos. O SSD é a bancada; o NAS, a despensa. Carregar do NAS pela rede funciona, mas demo
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- Ver preço do SanDisk 850X 4TB na Amazon
+- O melhor SSD NVMe interno para inferência de IA local lê ao menos 5 GB/s e tem 2-4 TB: o Samsung 990 Pro 4 TB (~R$ 6.650) é o custo-benefício, o SanDisk 850X 4 TB a alternativa, e o descontinuado Crucial T705 só vale com desconto.
+- **Evite RAID 5 com discos grandes.** Reconstruir um disco grande pode levar um dia ou mais, e uma segunda falha nesse período perde tudo. O RAID 6 aguenta.
+- Fluxograma de decisão em quatro perguntas para armazenamento de IA local: biblioteca compartilhada, Synology ou QNAP, Samsung 990 Pro ou SanDisk 850X e backup externo. Quem trabalha sozinho termina com SSD e disco externo; uma biblioteca compartilhada, com NAS RAID 6 e a regra 3-2-1.
+- **3. Qual SSD para a máquina de inferência?** Entre os PCIe 4.0 atuais: Samsung 990 Pro. Mesma classe, se estiver mais barata que o Samsung: SanDisk 850X.
+- **Onde comprar:** Amazon e lojas como a KaBuM! vendem armazenamento Synology, QNAP, Samsung e SanDisk. NAS costuma vir sem discos: orce-os à parte.
+- **Os preços de SSD mudaram em 2026:** compare o Samsung 990 Pro e o SanDisk 850X no dia, e compre um Crucial T705 remanescente só se for claramente mais barato.
+- Preços consultados em 13 de dezembro de 2026; o do Samsung é de 30 de outubro de 2026. São estimativas: abra o anúncio da loja antes de comprar.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- Ver SSD SanDisk 850X na Amazon
+- **Alimentar a máquina com GPU direto da pasta do NAS.** Carregar pesos pela rede leva minutos por Gigabit em modelos grandes. Carregue de um SSD local e mantenha a biblioteca no NAS.
+- **Usar RAID 5 com discos grandes.** A reconstrução pode levar um dia ou mais, e uma segunda falha nesse período é fatal. Use RAID 6 em qualquer biblioteca importante.
+- **Se prender a uma marca de SSD.** A escassez de 2026 mexeu nos preços: compare o Samsung 990 Pro e o SanDisk 850X no dia da compra.
+- [SanDisk — página do Optimus GX PRO 850X](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — o SSD antes vendido como WD_BLACK SN850X.
+- [Synology — especificações do DS925+](https://www.synology.com/en-us/products/DS925+) — baias, portas 2,5 GbE, slots M.2 e compatibilidade.
+- [Micron — saída do negócio de consumo Crucial](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — fim dos envios em fevereiro de 2026; a garantia continua.
+- [Notebookcheck — análise do UGREEN iDX6011 Pro](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — dados e tempos de resposta.
+- [ServeTheHome — análise do Minisforum N5 Pro](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — hardware, consumo e software.
+- [QNAP — LLMs privados em um NAS](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — guia do fabricante para Ollama e Open WebUI.
+- [Antihype — preço do Samsung 990 Pro 4 TB no Brasil](https://antihype.com.br/c/hardware/ssd-samsung-990-pro-4tb-preco-brasil/) — preço usado para o 990 Pro.
+- [PGrid — preços do SanDisk 850X 4 TB](https://www.pgrid.app/us/ssds/sandisk-optimus-gx-pro-850x-4000gb-m2-2280) — preço dos EUA usado aqui.
+- Sim para modelos pequenos em alguns aparelhos, mas quase nunca é o lugar dos grandes. Um NAS clássico tem CPU modesta e pouca RAM, e os NAS com IA ainda ficam atrás de uma máquina com GPU. Mantenha a biblioteca no NAS, copie o modelo para o SSD da máquina de inferência e rode lá.
+- Entre os PCIe 4.0 atuais, o Samsung 990 Pro (até 7.450 MB/s) e o SanDisk 850X (até 7.300 MB/s) são próximos. O Crucial T705 anuncia até 14.100 MB/s (4 TB, exige PCIe 5.0), mas a linha acabou. Um modelo 70B em Q4 tem cerca de 35-42 GB.
+- O RAID 6 sobrevive a duas falhas de disco simultâneas; o RAID 5 só a uma. Reconstruir um disco grande pode levar um dia ou mais, e uma segunda falha nesse tempo perde o conjunto. Por isso o RAID 6 é o padrão mais seguro para a biblioteca de modelos.
+- Sim. A escassez de chips de memória de 2026 elevou NAND e SSDs, e a Micron encerrou a Crucial de consumo. O Samsung 990 Pro de 4 TB estava a cerca de R$ 6.650 na KaBuM! (30 de outubro de 2026). Confirme no anúncio da loja.
+- Qual NAS consegue rodar um LLM local no próprio aparelho, sem servidor GPU separado?
+- NAS com IA e bastante memória, como o UGREEN iDX6011 Pro (64 GB) e o Minisforum N5 Pro (até 96 GB), são feitos para isso. NAS x86 com Docker também rodam modelos pequenos com Ollama. As respostas são bem mais lentas que numa máquina com GPU. O PromptQuorum não testou esses aparelhos.
+- Quanto custa um SSD interno rápido para modelos de IA local?
+- O Samsung 990 Pro de 4 TB (PCIe 4.0) estava a cerca de R$ 6.650 na KaBuM! em 30 de outubro de 2026. Nos EUA, o SanDisk 850X de 4 TB custa cerca de US$ 800–850. O Crucial T705 PCIe 5.0 só existe em estoque remanescente, porque a Micron encerrou a linha de consumo.
+- Preciso de um NAS scale-out para cargas de IA?
+- Para uma equipe pequena, em geral não. NAS scale-out é um cluster que ganha capacidade e vazão a cada nó, oferecido por empresas como Dell (PowerScale), NetApp, Qumulo ou VAST Data. Faz sentido quando muitos servidores GPU leem os mesmos dados ao mesmo tempo. Para uma biblioteca compartilhada, um NA
+- Comparativo de NAS Synology e QNAP mais SSDs Samsung e SanDisk para modelos de IA local: redundância RAID 6, carregamento rápido de modelos, capacidade e preços estimados (confirme antes de comprar).
+- تُحسّن معظم نصائح التخزين للذكاء الاصطناعي المحلي رقماً واحداً — السعة — وتتجاهل أن هناك مهمتَي تخزين مختلفتَين. وحدة SSD NVMe سريعة هي المكان الذي تُحمَّل منه النماذج في وقت الاستدلال؛ وNAS هو المكان الذي تقيم فيه مكتبة النماذج، وتُحفظ نسخها الاحتياطية، وتُشارَك بين عدة أجهزة. الاثنان ليسا قابلَين 
+- NAS من Synology وQNAP للمكتبة المشتركة، وSSD NVMe من Samsung وSanDisk للتحميل السريع — مقارنة بالسعة والتكرار والسرعة وأسعار 2026.
+- NAS لمكتبة النماذج، SSD NVMe للتحميل السريع — مهمتان لا مهمة واحدة. Synology وQNAP وSamsung وSanDisk مقارنةً لتخزين الذكاء الاصطناعي المحلي بأسعار تقديرية (تأكد منها قبل الشراء).
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **الإعداد المعقول لنماذج الذكاء الاصطناعي المحلي هو قرص SSD NVMe سريع لتحميل النماذج وقت الاستدلال، مع NAS لمكتبة النماذج المشتركة والمنسوخة احتياطيًا، فلكل منهما وظيفة. للمكتبة يناسب NAS من Synology أو QNAP بـ4 حجرات مع RAID 6. وللقرص الداخلي قارن بين Samsung 990 Pro سعة 4TB وSanDisk Optimus GX PRO
+- قسّم الميزانية حسب الوظيفة. للتحميل السريع وقت الاستدلال اشترِ قرص NVMe من الفئة العليا: Samsung 990 Pro أو SanDisk 850X. ولمكتبة النماذج التي تتشاركها عدة أجهزة وتحتاج نسخًا احتياطيًا اشترِ NAS بـ4 حجرات: Synology لأسهل برمجيات، وQNAP لعتاد أكثر مقابل السعر، وشغّله بـ RAID 6. المطور المنفرد يمكنه ا
+- تحميل سريع: قرص NVMe من Samsung 990 Pro أو SanDisk 850X في جهاز الاستدلال
+- AI NAS: تشغيل النماذج على NAS
+- **جهاز NAS التقليدي ليس آلة الاستدلال لديك.** بعض أجهزة AI NAS تشغّل نماذج صغيرة؛ أما NAS العادي فيحفظ المكتبة، ويتولى قرص SSD في جهاز GPU التحميل.
+- **خيار التحميل السريع: Samsung 990 Pro سعة 4TB (نحو 700 دولار في الولايات المتحدة)، والبديل SanDisk 850X (نحو 800–850 دولارًا).** نموذج 70B بتكميم Q4 يبلغ نحو 35-42 GB، لذا تُلمس سرعة التحميل عند تبديل النماذج.
+- **شغّل NAS على RAID 6.** يتحمل تعطل قرصين معًا وهو الخيار الأكثر أمانًا؛ مع RAID 5 يؤدي عطل ثانٍ أثناء إعادة بناء طويلة إلى فقدان المصفوفة.
+- **ارتفعت الأسعار في 2026.** رفع نقص شرائح الذاكرة أسعار NAND وأقراص SSD، وأنهت Micron خط Crucial الاستهلاكي. اعتبر كل سعر تقديرًا وتحقق منه قبل الشراء.
+- **سرعة الشبكة:** عبر Gigabit Ethernet يستغرق نقل نموذج بحجم 35 GB نحو 5 دقائق؛ وتقلّص 2.5GbE أو 10GbE ذلك، وهو مهم حين ينسخ عدة أشخاص نماذج كبيرة كثيرًا.
+- ~690–890 دولار، العتاد فقط
+- لا — ادمجه مع نسخة احتياطية
+- ~800 دولار لسعة 4 TB (مخزون متبقٍ)
+- أريد خيار PCIe 4.0 ثانيًا لمقارنة السعر
+- **الشبكة:** يحتوي DS925+ على منفذي 2.5GbE دون خيار ترقية إلى 10GbE؛ وعبر Gigabit يستغرق نموذج 35 GB نحو 5 دقائق، وهذا يكفي لدور المكتبة.
+- **السعر:** نحو 690–890 دولارًا لعتاد DS925+ فقط (عروض أمريكية)، والأقراص منفصلة. منذ DSM 7.3 تقبل طرازات 2025 أقراص SATA من جهات أخرى بقياس 3.5 و2.5 بوصة؛ أما مجموعات M.2 وذاكرتها المؤقتة فتتطلب أقراصًا من قائمة توافق Synology.
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **السعر:** نحو 640 دولارًا لعتاد TS-464 بذاكرة 8 GB (في الولايات المتحدة)، والأقراص منفصلة.
+- AI NAS: هل يمكن لجهاز NAS تشغيل LLM محلي بنفسه؟
+- **نعم، بعضها يستطيع، خاصة مع النماذج الصغيرة؛ والحاسم هو سعة الذاكرة وعرض نطاقها لا رقم TOPS.** لم يختبر PromptQuorum أيًا من الأجهزة أدناه، والمعلومات من مواصفات الشركات ومراجعات منشورة.
+- **NAS بمعالج x86 مع Docker:** توثّق QNAP تشغيل Ollama وOpen WebUI عبر Container Station. مع ذاكرة 8 GB توقّع نماذج صغيرة فقط وردودًا بطيئة.
+- **UGREEN NASync iDX6011 Pro:** معالج Core Ultra 7 255H وذاكرة 64 GB ملحومة وست حجرات SATA وفتحتا M.2 ومنفذا 10GbE وOCuLink. في مراجعة Notebookcheck استغرق طلب وصفة من Qwen3 المحلي نحو 2.5 دقيقة مقابل أقل من 8 ثوانٍ لنموذج سحابي.
+- **Minisforum N5 Pro:** معالج Ryzen AI 9 HX PRO 370 مع NPU بقدرة 50 TOPS، وحتى 96 GB من ECC DDR5، وخمس حجرات SATA، و10GbE مع 5GbE، وOCuLink لبطاقة رسومية خارجية.
+- **الذاكرة أولًا:** يجب أن يتسع النموذج وسياقه في الذاكرة، وسرعة الرموز يحدها عرض النطاق. ابحث عن معدل منشور لنموذجك قبل الشراء.
+- **إعداد منفصل:** NAS بسيط للملفات مع جهاز GPU أو حاسوب صغير للنماذج يُبعد مشاكل التعريفات عن بياناتك ويتيح ترقية كل جزء وحده.
+- **خيارات للتخزين فقط:** Synology DS925+ ‏(4 GB) وQNAP TS-464 ‏(8 GB) أجهزة مكتبة أولًا.
+- SSD سريعة لتحميل النماذج: Samsung 990 Pro وSanDisk 850X
+- **SSD NVMe PCIe 4.0 عالي الأداء في جهاز الاستدلال هو ما يُقصّر وقت الانتظار عند تحميل نموذج من القرص إلى VRAM — Samsung 990 Pro وSanDisk 850X هما الخياران.** هذه هي المهمة التخزينية الأخرى: ليس المكتبة، بل القرص الذي يقرأ منه جهاز GPU الأوزان في كل تبديل نموذج.
+- **Samsung 990 Pro:** قرص PCIe 4.0 NVMe من الفئة العليا، وهو بسعة 4TB أرخص الأقراص الثلاثة المقارنة هنا بالأسعار الأمريكية. نموذج 70B بـ Q4 يبلغ 35-42 GB، لذا تهم سرعة القراءة عند التبديل.
+- **SanDisk Optimus GX PRO 850X:** الاسم الجديد لـ WD_BLACK SN850X، وهو قرص PCIe 4.0 مماثل؛ البديل الذي تقارنه إذا كان Samsung أغلى يوم الشراء.
+- **السعر:** بسعة 4TB نحو 700 دولار لـ Samsung 990 Pro و800–850 دولارًا لـ SanDisk 850X في الولايات المتحدة (2TB: نحو 380–410 دولارًا لـ Samsung و390–580 لـ SanDisk).
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- عرض سعر SanDisk 850X على Amazon
+- **أفضل قرص NVMe داخلي لاستدلال الذكاء الاصطناعي المحلي يقرأ تسلسليًا بما لا يقل عن 5 GB/s وسعته 2TB على الأقل — و4TB إن كنت تبدّل بين عدة نماذج كبيرة.** نموذج 70B بـ Q4 يبلغ 35-42 GB، والنموذج غير المخزن مؤقتًا يُقرأ كاملًا من القرص. الأقراص أدناه مصنّفة بأكثر من 5 GB/s. ملاحظة: توقفت Micron عن شحن 
+- **Samsung 990 Pro سعة 4TB (~700 دولار):** ‏PCIe 4.0 NVMe، قراءة تسلسلية حتى 7,450 MB/s، ضمان 5 سنوات و2,400 TBW. خيار القيمة بالأسعار الأمريكية الحالية.
+- **SanDisk Optimus GX PRO 850X سعة 4TB (~800–850 دولارًا)، سابقًا WD_BLACK SN850X:** ‏PCIe 4.0 NVMe، قراءة حتى 7,300 MB/s، ضمان 5 سنوات. بديل مجرّب؛ تحقق من سعر اليوم.
+- **Crucial T705 سعة 4TB (~800 دولار، مخزون متبقٍ):** ‏PCIe 5.0 NVMe، قراءة حتى 14,100 MB/s في طراز 4TB، ويتطلب فتحة M.2 PCIe 5.0. أسرع على الورق لكن الخط الاستهلاكي انتهى؛ وتقول Micron إن دعم الضمان مستمر.
+- SSD أم NAS لنماذج الذكاء الاصطناعي: قرص NVMe الداخلي في جهاز الاستدلال يحمّل الأوزان بسرعة عند كل تبديل. ويكون NAS مكتبةً مشتركة منسوخة احتياطيًا حين تحتاج عدة أجهزة الملفات نفسها. SSD هو سطح العمل وNAS هو المخزن. التحميل من NAS عبر الشبكة ممكن لكنه أبطأ (نحو 5 دقائق لـ35 GB عبر Gigabit)، ولا يغيّر 
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- تحقق من سعر SanDisk 850X 4TB على Amazon
+- يحتاج قرص NVMe الداخلي لاستدلال الذكاء الاصطناعي المحلي إلى 5 GB/s قراءة على الأقل وسعة 2-4 TB — و Samsung 990 Pro سعة 4TB (~700 دولار) هو خيار القيمة، وSanDisk 850X سعة 4TB (~800–850 دولارًا) البديل، أما Crucial T705 المتوقف فلا يستحق إلا بخصم.
+- **تجنب RAID 5 مع الأقراص الكبيرة.** قد تستغرق إعادة بناء قرص كبير يومًا أو أكثر، وتعطل قرص ثانٍ خلالها يعني فقدان كل شيء. يتحمل RAID 6 ذلك.
+- مخطط قرار من أربعة أسئلة لاختيار تخزين الذكاء الاصطناعي المحلي: مكتبة مشتركة، وSynology أم QNAP، وSamsung 990 Pro أم SanDisk 850X، ونسخة خارج الموقع. المطور المنفرد ينتهي إلى SSD وقرص خارجي، والمكتبة المشتركة إلى NAS بـ RAID 6 وقاعدة 3-2-1.
+- **3. أي SSD لجهاز الاستدلال؟** من أقراص PCIe 4.0 الحالية: Samsung 990 Pro. والفئة نفسها إن عُرضت بأقل من Samsung: SanDisk 850X.
+- **أين تشتري:** يبيع Amazon وNewegg تخزين Synology وQNAP وSamsung وSanDisk. تُباع أجهزة NAS عادة دون أقراص، فاحسبها منفصلة.
+- **تغيّرت أسعار SSD في 2026:** قارن Samsung 990 Pro وSanDisk 850X في يوم الشراء، ولا تشترِ Crucial T705 المتبقي إلا إن كان أرخص بوضوح.
+- أسعار أمريكية بتاريخ 13 ديسمبر 2026، وهي تقديرية: افتح صفحة المتجر الحالية قبل الشراء.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- عرض SSD SanDisk 850X على Amazon
+- **تغذية جهاز GPU مباشرة من مشاركة NAS.** تحميل الأوزان عبر الشبكة يضيف دقائق عبر Gigabit مع النماذج الكبيرة. حمّل من SSD محلي وأبقِ المكتبة على NAS.
+- **استخدام RAID 5 مع أقراص كبيرة.** قد تستغرق إعادة البناء يومًا أو أكثر، وعطل ثانٍ خلالها كارثي. استخدم RAID 6 لأي مكتبة مهمة.
+- **التمسك بعلامة SSD واحدة.** غيّر نقص الذاكرة في 2026 الأسعار، فقارن Samsung 990 Pro وSanDisk 850X يوم الشراء.
+- [SanDisk — صفحة Optimus GX PRO 850X](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — القرص الذي كان يُباع باسم WD_BLACK SN850X.
+- [Synology — مواصفات DS925+](https://www.synology.com/en-us/products/DS925+) — الحجرات ومنافذ 2.5GbE وفتحات M.2 وتوافق الأقراص.
+- [Micron — الخروج من نشاط Crucial الاستهلاكي](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — انتهى الشحن في فبراير 2026 ويستمر الضمان.
+- [Notebookcheck — مراجعة UGREEN iDX6011 Pro](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — المواصفات وأزمنة استجابة النماذج المحلية.
+- [ServeTheHome — مراجعة Minisforum N5 Pro](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — العتاد واستهلاك الطاقة والبرمجيات.
+- [QNAP — تشغيل LLM خاص على NAS](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — دليل الشركة لـ Ollama وOpen WebUI.
+- [MaxMyBuild — أسعار Samsung 990 Pro 4TB](https://www.maxmybuild.com/storage/nvme-ssds/samsung-990-pro/4tb) — مصدر سعر Samsung.
+- [PGrid — أسعار SanDisk 850X 4TB](https://www.pgrid.app/us/ssds/sandisk-optimus-gx-pro-850x-4000gb-m2-2280) — مصدر سعر SanDisk.
+- نعم للنماذج الصغيرة على بعض الأجهزة، لكنه غالبًا ليس المكان المناسب للكبيرة. معالج NAS التقليدي متواضع وذاكرته قليلة، وحتى AI NAS يتأخر عن جهاز GPU. أبقِ المكتبة على NAS وانسخ النموذج إلى SSD جهاز الاستدلال وشغّله هناك.
+- من أقراص PCIe 4.0 الحالية يتقارب Samsung 990 Pro (حتى 7,450 MB/s) وSanDisk 850X (حتى 7,300 MB/s). ويُصنَّف Crucial T705 بما يصل إلى 14,100 MB/s (سعة 4TB وتلزمه فتحة PCIe 5.0)، لكن خطه متوقف. نموذج 70B بـ Q4 يبلغ 35-42 GB.
+- يتحمل RAID 6 تعطل قرصين معًا، وRAID 5 قرصًا واحدًا فقط. قد تستغرق إعادة بناء قرص كبير يومًا أو أكثر، وتعطل ثانٍ خلالها يُفقد المصفوفة. لذلك RAID 6 الخيار الأكثر أمانًا لمكتبة لا تحتمل الفقد.
+- نعم. رفع نقص شرائح الذاكرة في 2026 أسعار NAND وأقراص SSD، وأنهت Micron خط Crucial الاستهلاكي. في الولايات المتحدة Samsung 990 Pro سعة 4TB نحو 700 دولار، وSanDisk 850X نحو 800–850 دولارًا (13 ديسمبر 2026). تحقق من السعر قبل الشراء.
+- أي NAS يمكنه تشغيل LLM محلي على الجهاز نفسه دون خادم GPU منفصل؟
+- أجهزة AI NAS ذات الذاكرة الكبيرة مثل UGREEN iDX6011 Pro ‏(64 GB) وMinisforum N5 Pro ‏(حتى 96 GB) مصممة لذلك. كما تشغّل أجهزة x86 الداعمة لـ Docker نماذج صغيرة عبر Ollama. الردود أبطأ كثيرًا من جهاز GPU. لم يختبر PromptQuorum هذه الأجهزة.
+- كم يكلف قرص SSD داخلي سريع لنماذج الذكاء الاصطناعي المحلي؟
+- في الولايات المتحدة بتاريخ 13 ديسمبر 2026: ‏Samsung 990 Pro سعة 4TB ‏(PCIe 4.0) نحو 700 دولار، وSanDisk 850X نحو 800–850 دولارًا. أما Crucial T705 ‏(PCIe 5.0) فمخزون متبقٍ لأن Micron أنهت الخط الاستهلاكي.
+- هل أحتاج إلى NAS قابل للتوسع أفقيًا (scale-out) لأحمال الذكاء الاصطناعي؟
+- في الغالب لا لفريق صغير. هو عنقود يزيد سعته وإنتاجيته بإضافة عقد، وتقدمه شركات مثل Dell ‏(PowerScale) وNetApp وQumulo وVAST Data. يفيد حين تقرأ خوادم GPU كثيرة البيانات نفسها معًا. لمكتبة مشتركة يكفي NAS بـ4 حجرات وأقراص NVMe محلية. لم يختبر PromptQuorum التخزين المؤسسي.
+- مقارنة NAS من Synology وQNAP بالإضافة إلى SSD من Samsung وSanDisk لنماذج الذكاء الاصطناعي المحلي: تكرار RAID 6، تحميل سريع للنماذج، السعة والأسعار التقديرية (تأكد منها قبل الشراء).
+- 로컬 AI 스토리지 관련 조언의 대부분은 용량이라는 단일 수치에만 집중하며, 실제로는 두 가지 스토리지 작업이 존재한다는 사실을 간과합니다. 빠른 NVMe SSD는 추론 시점에 모델을 로드하는 장치이고, NAS는 모델 라이브러리가 저장되며 백업이 유지되고 여러 머신 간에 공유되는 장치입니다. 이 두 가지는 상호 대체가 불가능하며, 하나가 필요할 때 다른 하나를 구매하는 것이 가장 흔한 스토리지 실수입니다. 이 가이드는 라이브러리 역할을 위한 Synology와 QNAP의 NAS를, 로드 역할을 위한 Samsung과 SanDisk의 S
+- 로컬 AI 모델을 위한 Synology 및 QNAP NAS와 Samsung 및 SanDisk SSD 비교: RAID 6 중복성, 빠른 로드, 용량 및 2026년 가격.
+- 모델 라이브러리용 NAS, 빠른 로드용 NVMe SSD — 하나가 아닌 두 가지 작업. 로컬 AI 스토리지를 위한 Synology, QNAP, Samsung, SanDisk 비교 (예상 가격 기준, 구매 전 확인).
+- SanDisk Optimus GX PRO 850X NVMe SSD
+- **로컬 AI 모델에 합리적인 구성은 추론할 때 모델을 불러오는 빠른 NVMe SSD와, 공유하고 백업하는 모델 라이브러리용 NAS를 함께 두는 것입니다. 두 장치의 역할은 다릅니다. 라이브러리에는 RAID 6를 적용한 Synology 또는 QNAP 4베이 NAS가 적합합니다. 내장 SSD는 Samsung 990 Pro 4TB와 SanDisk Optimus GX PRO 850X 4TB(구 WD_BLACK SN850X)를 비교하십시오. 둘 다 공칭 순차 읽기 속도가 5 GB/s를 넘습니다.**
+- 역할에 따라 예산을 나누십시오. 추론 시 모델을 빠르게 불러오려면 Samsung 990 Pro나 SanDisk 850X 같은 고급 NVMe SSD를 구입합니다. 여러 컴퓨터가 공유하고 백업이 필요한 모델 라이브러리에는 4베이 NAS를 쓰며, 쉬운 소프트웨어는 Synology, 가격 대비 하드웨어는 QNAP을 선택해 RAID 6로 운영합니다. 혼자 개발한다면 NAS 없이 SSD와 외장 백업 드라이브로 충분합니다.
+- 빠른 로딩: 추론용 컴퓨터에 Samsung 990 Pro 또는 SanDisk 850X NVMe SSD
+- **일반 NAS는 추론용 컴퓨터가 아닙니다.** 일부 AI NAS는 작은 모델을 직접 실행할 수 있지만, 보통의 NAS는 라이브러리를 보관하고 로딩은 GPU 컴퓨터의 SSD가 맡습니다.
+- **빠른 로딩 추천: Samsung 990 Pro 4TB(미국 약 $700), 대안은 SanDisk 850X(약 $800–850)입니다.** Q4 70B 모델은 약 35-42 GB이므로 모델을 바꿀 때 로딩 속도가 체감됩니다.
+- **NAS는 RAID 6로 운용하십시오.** 드라이브 2개 동시 고장을 견디는 더 안전한 선택이며, RAID 5는 긴 재구축 중 두 번째 고장이 나면 어레이를 잃습니다.
+- **2026년에 가격이 올랐습니다.** 메모리 칩 부족으로 NAND와 SSD 가격이 상승했고 Micron은 Crucial 소비자용 라인을 종료했습니다. 모든 가격은 추정치이니 구입 전에 다시 확인하십시오.
+- **네트워크 속도:** 기가비트 이더넷에서 35 GB 모델 전송은 약 5분 걸립니다. 2.5GbE나 10GbE는 이를 단축하며, 여러 사람이 큰 모델을 자주 복사할 때 의미가 있습니다.
+- 가격 비교용 PCIe 4.0 대안이 하나 더 필요합니다
+- **네트워크:** DS925+는 2.5GbE 포트 2개가 있고 10GbE 업그레이드는 불가합니다. 기가비트로 35 GB 모델은 약 5분이면 되며 라이브러리 용도로 충분합니다.
+- **가격:** DS925+ 본체는 약 $690–890(미국 판매가)이며 드라이브는 별도입니다. DSM 7.3부터 2025년형은 타사 3.5인치·2.5인치 SATA 드라이브를 지원하지만, M.2 풀과 캐시는 Synology 호환성 목록의 제품이 필요합니다.
+- https://www.amazon.com/s?k=Synology+DS925+NAS
+- Synology DS925+ 4-Bay NAS
+- **가격:** 8 GB RAM의 TS-464 본체는 약 $640(미국), 드라이브 별도입니다.
+- AI NAS: NAS 자체에서 로컬 LLM을 실행할 수 있을까?
+- **일부는 가능하며 주로 작은 모델에 해당합니다. 성능은 TOPS 수치가 아니라 메모리 용량과 대역폭이 결정합니다.** PromptQuorum은 아래 제품을 테스트하지 않았으며, 내용은 제조사 사양과 공개 리뷰에 근거합니다.
+- **Docker를 지원하는 x86 NAS:** QNAP은 Container Station으로 Ollama와 Open WebUI를 실행하는 방법을 안내합니다. RAM 8 GB라면 작은 모델과 느린 응답을 예상하십시오.
+- **UGREEN NASync iDX6011 Pro:** Core Ultra 7 255H, 납땜된 64 GB RAM, SATA 6베이, M.2 2개, 10GbE 2개, OCuLink. Notebookcheck 리뷰에서 로컬 Qwen3의 레시피 요청은 약 2.5분, 클라우드 모델은 8초 미만이었습니다.
+- **Minisforum N5 Pro:** 50 TOPS NPU를 갖춘 Ryzen AI 9 HX PRO 370, 최대 96 GB ECC DDR5, SATA 5베이, 10GbE와 5GbE, 외장 GPU용 OCuLink.
+- **메모리가 먼저입니다:** 모델과 컨텍스트가 RAM에 들어가야 하고 토큰 속도는 메모리 대역폭이 제한합니다. 구입 전에 원하는 모델의 공개 속도를 확인하십시오.
+- **분리 구성:** 파일용 단순 NAS와 모델용 GPU 컴퓨터나 미니 PC를 나누면 드라이버 문제가 데이터에 번지지 않고 각각 업그레이드할 수 있습니다.
+- **저장 전용 선택:** Synology DS925+(4 GB RAM)와 QNAP TS-464(8 GB)는 우선 라이브러리 장치입니다.
+- 모델 로드를 위한 고속 SSD: Samsung 990 Pro와 SanDisk 850X
+- **추론 머신의 고급 PCIe 4.0 NVMe SSD는 모델이 디스크에서 VRAM으로 로드될 때의 대기 시간을 줄여주며, Samsung 990 Pro와 SanDisk 850X가 두 가지 선택지입니다.** 이것이 다른 스토리지 작업입니다: 라이브러리가 아니라 GPU 머신이 모델 전환 시마다 가중치를 읽는 디스크입니다.
+- **Samsung 990 Pro:** 고급 PCIe 4.0 NVMe SSD이며 4TB 기준 이 비교에서 미국 가격이 가장 낮습니다. Q4 70B 모델은 약 35-42 GB라 모델 전환 때 읽기 속도가 중요합니다.
+- **SanDisk Optimus GX PRO 850X:** WD_BLACK SN850X의 새 이름으로 동급 PCIe 4.0 SSD입니다. 당일 Samsung이 더 비쌀 때 비교할 대안입니다.
+- **가격:** 미국 기준 4TB는 Samsung 990 Pro 약 $700, SanDisk 850X 약 $800–850입니다(2TB: Samsung 약 $380–410, SanDisk 약 $390–580).
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+2TB
+- SanDisk 850X 2TB NVMe SSD
+- Amazon에서 SanDisk 850X 가격 보기
+- **로컬 AI 추론용 내장 NVMe SSD는 순차 읽기 5 GB/s 이상, 용량 2TB 이상이 기준이며, 큰 모델을 여러 개 바꿔 쓴다면 4TB를 고릅니다.** Q4 70B 모델은 약 35-42 GB이고 캐시에 없는 모델은 디스크에서 전부 읽습니다. 아래 제품은 공칭 5 GB/s를 넘습니다. 참고로 Micron은 2026년 2월부터 Crucial 소비자 제품 출하를 중단해 Crucial T705는 잔여 재고만 남아 있습니다.
+- **Samsung 990 Pro 4TB(~$700):** PCIe 4.0 NVMe, 순차 읽기 최대 7,450 MB/s, 5년 보증, 2,400 TBW. 현재 미국 가격 기준 가성비 선택입니다.
+- **SanDisk Optimus GX PRO 850X 4TB(~$800–850, 구 WD_BLACK SN850X):** PCIe 4.0 NVMe, 순차 읽기 최대 7,300 MB/s, 5년 보증. 검증된 대안이며 당일 가격을 확인하십시오.
+- **Crucial T705 4TB(~$800, 잔여 재고):** PCIe 5.0 NVMe, 4TB 모델 순차 읽기 최대 14,100 MB/s, PCIe 5.0 M.2 슬롯이 필요합니다. 수치는 더 높지만 소비자 라인이 종료됐으며, Micron은 보증 지원을 계속한다고 밝혔습니다.
+- AI 모델용 SSD와 NAS: 추론 컴퓨터의 내장 NVMe SSD는 모델을 바꿀 때마다 가중치를 빠르게 불러옵니다. 여러 컴퓨터가 같은 파일을 쓴다면 NAS를 백업된 공유 라이브러리로 사용합니다. SSD는 조리대, NAS는 식료품 창고입니다. NAS에서 네트워크로 불러올 수도 있지만 더 오래 걸리며(기가비트에서 35 GB 약 5분), 로딩 후 초당 토큰 수에는 영향이 없습니다.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+4TB+NVMe
+- SanDisk 850X 4TB NVMe SSD
+- Amazon에서 SanDisk 850X 4TB 가격 확인
+- 직접 운영하는 로컬 AI 추론용 내장 NVMe SSD는 순차 읽기 5 GB/s 이상, 용량 2-4TB가 필요합니다. Samsung 990 Pro 4TB(~$700)가 가성비 선택, SanDisk 850X 4TB(~$800–850)가 대안이며, 단종된 Crucial T705는 할인할 때만 고려합니다.
+- **대용량 드라이브에는 RAID 5를 피하십시오.** 대용량 드라이브 재구축은 하루 이상 걸릴 수 있고, 그 사이 두 번째 드라이브가 고장 나면 전부 잃습니다. RAID 6는 이를 견딥니다.
+- 로컬 AI 스토리지를 네 가지 질문으로 고르는 결정 흐름도: 라이브러리 공유 여부, Synology 또는 QNAP, Samsung 990 Pro 또는 SanDisk 850X, 외부 백업. 1인 개발자는 SSD와 외장 드라이브, 공유 라이브러리는 RAID 6 NAS와 3-2-1 규칙에 이릅니다.
+- **3. 추론 컴퓨터의 SSD는?** 현행 PCIe 4.0 중에서는 Samsung 990 Pro, 동급 SanDisk 850X가 Samsung보다 싸게 나오면 그쪽을 고릅니다.
+- **구입처:** Amazon과 Newegg에서 Synology, QNAP, Samsung, SanDisk 제품을 판매합니다. NAS는 보통 본체만 판매하므로 드라이브 예산을 따로 잡으십시오.
+- **2026년 SSD 가격은 변동했습니다:** Samsung 990 Pro와 SanDisk 850X를 당일 비교하고, 잔여 재고 Crucial T705는 확실히 더 쌀 때만 구입하십시오.
+- 2026년 12월 13일 기준 미국 가격이며 추정치입니다. 구입 전에 판매처의 최신 가격을 확인하십시오.
+- https://www.amazon.com/s?k=SanDisk+Optimus+GX+PRO+850X+NVMe+SSD
+- Amazon에서 SanDisk 850X SSD 보기
+- **NAS 공유 폴더에서 GPU 컴퓨터로 바로 불러오기.** 큰 모델은 기가비트에서 몇 분이 더 걸립니다. 로컬 SSD에서 불러오고 라이브러리는 NAS에 두십시오.
+- **대용량 디스크에 RAID 5 사용.** 재구축이 하루 이상 걸릴 수 있고 그 사이의 두 번째 고장은 치명적입니다. 중요한 라이브러리에는 RAID 6를 사용하십시오.
+- **SSD 브랜드 하나만 고집하기.** 2026년 메모리 부족으로 가격이 움직였으니 구입 당일 Samsung 990 Pro와 SanDisk 850X를 비교하십시오.
+- [SanDisk — Optimus GX PRO 850X 제품 페이지](https://www.sandisk.com/products/ssd/internal-ssd/sandisk-optimus-gx-pro-850x-internal-nvme-ssd) — 구 WD_BLACK SN850X.
+- [Synology — DS925+ 사양](https://www.synology.com/en-us/products/DS925+) — 베이, 2.5GbE 포트, M.2 슬롯, 드라이브 호환성.
+- [Micron — Crucial 소비자 사업 철수](https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx) — 2026년 2월 출하 종료, 보증 지속.
+- [Notebookcheck — UGREEN iDX6011 Pro 리뷰](https://www.notebookcheck.net/Ugreen-iDX6011-Pro-review-NAS-power-with-desktop-hardware-and-AI-features.1253511.0.html) — 사양과 로컬 모델 응답 시간.
+- [ServeTheHome — Minisforum N5 Pro 리뷰](https://www.servethehome.com/minisforum-n5-pro-review-an-awesome-nas-platform/4/) — 하드웨어, 전력, 소프트웨어.
+- [QNAP — NAS에서 프라이빗 LLM 실행](https://www.qnap.com/en/reference/stop-ai-data-leaks%3A-run-private-llms-locally-on-a-nas) — Ollama와 Open WebUI 제조사 안내.
+- [MaxMyBuild — Samsung 990 Pro 4TB 가격](https://www.maxmybuild.com/storage/nvme-ssds/samsung-990-pro/4tb) — Samsung 가격 출처.
+- [PGrid — SanDisk 850X 4TB 가격](https://www.pgrid.app/us/ssds/sandisk-optimus-gx-pro-850x-4000gb-m2-2280) — SanDisk 가격 출처.
+- 일부 기기는 작은 모델을 실행할 수 있지만 큰 모델에는 대개 적합하지 않습니다. 일반 NAS는 CPU가 약하고 RAM이 적으며, AI NAS도 GPU 컴퓨터에는 못 미칩니다. 라이브러리는 NAS에 두고 추론 컴퓨터의 SSD로 모델을 복사해 실행하십시오.
+- 현행 PCIe 4.0 중 Samsung 990 Pro(최대 7,450 MB/s)와 SanDisk 850X(최대 7,300 MB/s)는 비슷합니다. Crucial T705는 최대 14,100 MB/s(4TB, PCIe 5.0 슬롯 필요)로 표기되지만 라인이 종료됐습니다. Q4 70B 모델은 약 35-42 GB입니다.
+- RAID 6는 드라이브 2개 동시 고장을 견디고 RAID 5는 1개만 견딥니다. 대용량 드라이브 재구축은 하루 이상 걸릴 수 있고 그 사이 두 번째 고장이 나면 어레이를 잃습니다. 잃으면 안 되는 모델 라이브러리에는 RAID 6가 더 안전합니다.
+- 그렇습니다. 2026년 메모리 칩 부족으로 NAND와 SSD 가격이 올랐고 Micron은 Crucial 소비자 라인을 종료했습니다. 미국에서 4TB Samsung 990 Pro는 약 $700, SanDisk 850X는 약 $800–850입니다(2026년 12월 13일). 구입 전에 확인하십시오.
+- 별도 GPU 서버 없이 NAS 자체에서 로컬 LLM을 실행할 수 있는 제품은 무엇입니까?
+- UGREEN iDX6011 Pro(64 GB)와 Minisforum N5 Pro(최대 96 GB)처럼 메모리가 큰 AI NAS는 이를 위해 설계됐습니다. Docker를 지원하는 x86 NAS도 Ollama로 작은 모델을 실행합니다. 응답은 GPU 컴퓨터보다 훨씬 느립니다. PromptQuorum은 이 제품들을 테스트하지 않았습니다.
+- 로컬 AI 모델용 빠른 내장 SSD는 얼마입니까?
+- 2026년 12월 13일 미국 기준으로 PCIe 4.0의 4TB Samsung 990 Pro는 약 $700, SanDisk 850X는 약 $800–850입니다. PCIe 5.0 Crucial T705는 Micron이 소비자 라인을 종료해 잔여 재고만 있습니다.
+- AI 워크로드에 스케일아웃 NAS가 필요합니까?
+- 소규모 팀은 보통 필요 없습니다. 스케일아웃 NAS는 노드를 추가해 용량과 처리량을 늘리는 클러스터이며 Dell(PowerScale), NetApp, Qumulo, VAST Data 등이 제공합니다. 여러 GPU 서버가 같은 데이터를 동시에 읽을 때 유용합니다. 공유 모델 라이브러리에는 4베이 NAS와 로컬 NVMe SSD면 충분합니다. PromptQuorum은 기업용 스토리지를 테스트하지 않았습니다.
+- 로컬 AI 모델을 위한 Synology 및 QNAP NAS와 Samsung 및 SanDisk SSD 비교: RAID 6 중복성, 빠른 모델 로드, 용량 및 예상 가격(구매 전 확인).
