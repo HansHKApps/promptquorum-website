@@ -1,0 +1,432 @@
+
+## 2026-12-13 (vs origin/main)
+- The Beelink SER8 (AMD Ryzen 7 8845HS, Radeon 780M, DDR5) is our value pick among mini PCs for a local-AI smart home in 2026 — the 32 GB / 1 TB configuration runs Home Assistant, Frigate, Whisper, and a 7B model on Ollama on one quiet box; the official Beelink store lists the 24 GB / 1 TB configurati
+- **Yes — buy the Beelink SER8 32 GB/1 TB (Ryzen 7 8845HS) if you want Home Assistant, Frigate, and a small local LLM running quietly on one box.** It runs the hub, Frigate, Whisper, and a 7B model on Ollama (official store list price $799 for the 24 GB/1 TB configuration, on 25 October 2026; for 32 G
+- Yes, if your target is Home Assistant plus Frigate plus a 7B–8B local LLM — buy the 32 GB/1 TB configuration (Ryzen 7 8845HS, Radeon 780M). The official Beelink store lists the 24 GB/1 TB configuration at $799 (official store list price, on 25 October 2026); for 32 GB configurations, check the curre
+- Price: official store list price $799 for 24 GB/1 TB (on 25 October 2026); 32 GB and 64 GB configurations — check current listing (varies by retailer and RAM SKU)
+- The Beelink SER8 32 GB/1 TB (Ryzen 7 8845HS) is a mini PC (from $799 official store list price, 24 GB/1 TB) that runs Home Assistant, Frigate, and a 7B local LLM on Ollama on one quiet box, making it our value pick for a local-AI smart home in 2026.
+- Buy the 32 GB/1 TB SER8 (Ryzen 7 8845HS) — it runs Home Assistant, Frigate, Whisper, and a 7B local LLM on one box — official store list price $799 for the 24 GB/1 TB configuration (on 25 October 2026), 32 GB: check current listing
+- **YES — buy the Beelink SER8 32 GB/1 TB (Ryzen 7 8845HS, Radeon 780M) if you want Home Assistant, Frigate, and a small local LLM running quietly on one machine.** Recommended configuration: Ryzen 7 8845HS · 32 GB DDR5 · 1 TB NVMe. Best for: a home-server all-in-one — Home Assistant, Ollama, Whisper,
+- **Specs below come from Beelink\'s listing and were cross-checked against the [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) and [ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs
+- 1× USB4 (40 Gbps), 2× USB-A 10 Gbps, 2× USB-A 2.0, 1× USB-C 10 Gbps, HDMI 2.1, DP 1.4, 3.5 mm
+- $799 official store list price for 24GB/1TB (on 25 October 2026); 32GB: check current listing
+- Measured power and noise (third-party, not by PromptQuorum): [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) recorded 7.3–8.4 W at idle, 68–84 W at the wall under load, and 28.8 dB(A) idle / about 34.6 dB(A) load
+- Our value pick for a capable local-AI box — $799 official store list price (24 GB/1 TB) for a machine that runs a 7B model plus a full smart-home stack
+- Runs at 65 W under load and roughly 7–10 W at idle — inexpensive to leave on 24/7
+- Two USB-A sockets run only at USB 2.0 speed and carry no visible marking, as [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) points out
+- [Minisforum UM890 Pro](/smart-home/minisforum-um890-pro-local-ai-review) — similar Radeon 780M performance, but adds dual 2.5GbE, Wi-Fi 6E, and an OCuLink eGPU port; official list prices are $439.90 barebone and $823.90 with 32 GB/1 TB, shown as sold out on 12 December 2026.
+- [Beelink EQ14](/smart-home/beelink-eq14-local-ai-review) — Intel N150 box for Home Assistant plus a tiny model only ($389 official list price for 16 GB/500 GB, labelled pre-order on 13 December 2026); skip if you want a 7B assistant.
+- [GMKtec G3 Plus](/smart-home/gmktec-g3-plus-local-ai-review) — another N150 option with upgradeable RAM ($329.99 on the official US store for 16 GB/512 GB, regular price $439.99, stock status unclear on 13 December 2026).
+- Beelink official store: direct manufacturer warranty and support; the store lists the 24 GB/1 TB configuration at $799 (on 25 October 2026).
+- RAM upgrade to 64 GB: two DDR5-5600 SO-DIMM modules for the SER8\'s two slots. DDR5 prices have risen sharply — new 2×16 GB (32 GB) kits were listed at roughly $390–565 at US retailers on 13 December 2026, so expect a 64 GB kit to cost considerably more and check the live price first.
+- https://www.amazon.com/s?k=64GB+DDR5+SODIMM+5600+kit
+- 64GB DDR5-5600 SO-DIMM kit
+- **A realistic full build — SER8 plus the bundle above — lands around $1,009–1,074 (USD, using the $799 official store list price for the 24 GB/1 TB SER8, on 25 October 2026), not just the mini PC\'s sticker price.**
+- US: Section 301 tariffs on Chinese electronics still apply. The "IEEPA" tariffs were struck down in February 2026, and the temporary Section 122 surcharge that replaced them expired on 24 July 2026. The duty-free "de minimis" exemption for low-value direct imports has ended.
+- EU (affects DE/FR): since 1 July 2026 a temporary [€3 customs duty per item](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en) applies to direct imports worth up to €150, and the EU has announced a €2 handling fee from 1 
+- Net effect: verify the current price at the retailer before buying — the SER8 figure on this page is the official US store list price on 25 October 2026 and is indicative only.
+- **Before buying, compare the live SER8 price with the GEEKOM A9 Max and Beelink\'s own SER9/SER10 — if a sale brings them close together, the higher-spec machine may be the better buy.** Mini-PC prices move around sales events, so a comparison made last month may no longer hold.
+- SER8 vs SER9: the [SER9 reviewed by Notebookcheck](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html) has a Ryzen AI 9 HX 370 and Radeon 890M, but its 32 GB of LPDDR5X is soldered. The SER8 keeps two replaceable SO-DIMM slots.
+- The official Beelink store lists the 24 GB/1 TB configuration (Ryzen 7 8845HS) at $799 (official store list price, on 25 October 2026; it showed a compare-at price of $959). For 32 GB and 64 GB configurations, check the current listing. Prices vary by retailer and change often — check the live price
+- About 7–10 W in third-party measurements ([ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/), [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)). Under load Noteboo
+- Is the Beelink SER8 with the Ryzen 7 8745HS the same as the 8845HS?
+- No. Both have 8 cores, 16 threads and Radeon 780M graphics, but the 8745HS boosts to 4.9 GHz instead of 5.1 GHz and [has no NPU](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html). Ollama and llama.cpp do not depend on the NPU, so compare the prices — but this review cov
+- What are the downsides of the Beelink SER8?
+- Only one 2.5GbE port, Wi-Fi 6 rather than 6E, two of the four USB-A ports limited to USB 2.0, no OCuLink port for an external GPU, and local-LLM speed limited by shared system memory. For camera-heavy Frigate setups, plan for a separate accelerator.
+- Beelink SER8 vs SER9: which is better for local AI?
+- The SER9 has a newer Ryzen AI 9 HX 370 with Radeon 890M, but the [reviewed SER9](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html) has 32 GB of soldered LPDDR5X. The SER8 lets you replace the RAM. Choose the SER8 if you want to move to 64 
+- Does the Beelink SER8 have OCuLink, and what ports does it have?
+- It has no OCuLink port. [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) lists, at the front, one USB-C (10 Gbps), one USB-A (10 Gbps) and an audio jack; at the rear, USB4 (40 Gbps, with DisplayPort and Power Deli
+- Does the $799 price apply outside the US?
+- No. It is the list price of the official US store for the 24 GB/1 TB configuration on 25 October 2026. Prices, taxes and import charges differ by country, so check the live price at a local or regional retailer.
+- Does running AI on the SER8 keep my data private?
+- Models run on the SER8 itself, so prompts, voice and camera data can be processed on your own machine instead of a cloud provider — as long as you do not enable cloud integrations. This alone does not make a setup legally compliant, especially for cameras. This is not legal advice.
+- [Beelink official SER8 store page — configurations and list price](https://www.bee-link.com/products/beelink-ser8-8845hs)
+- [Notebookcheck — Beelink SER8 review (ports, power, noise)](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)
+- [ServeTheHome — Beelink SER8 review](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)
+- [Notebookcheck — Beelink SER9 review](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)
+- [Notebookcheck — Beelink SER10 Max launch](https://www.notebookcheck.net/SER10-Max-Beelink-releases-new-mini-PC-globally-with-10-Gbps-LAN-and-up-to-64-GB-RAM.1223653.0.html)
+- [Notebookcheck — Ryzen 7 8845HS vs 8745HS](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html)
+- [European Commission — €3 customs duty on low-value parcels](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)
+- The Beelink SER8 (Ryzen 7 8845HS, Radeon 780M) 32 GB/1 TB configuration runs Home Assistant, Frigate, and a 7B local LLM on Ollama at a $799 official store list price for the 24 GB/1 TB configuration (on 25 October 2026). It is our value pick for this specific local-AI workload, though Beelink has s
+- Der Beelink SER8 (AMD Ryzen 7 8845HS, Radeon 780M, DDR5) ist unsere Preis-Leistungs-Wahl unter den Mini-PCs für ein lokales KI-Smart-Home im Jahr 2026 — die Konfiguration mit 32 GB / 1 TB betreibt Home Assistant, Frigate, Whisper und ein 7B-Modell auf Ollama auf einer leisen Box; der offizielle Beel
+- **Ja — kaufen Sie den Beelink SER8 32 GB/1 TB (Ryzen 7 8845HS), wenn Sie Home Assistant, Frigate und ein kleines lokales LLM leise auf einer Box betreiben möchten.** Er betreibt die Zentrale, Frigate, Whisper und ein 7B-Modell auf Ollama (offizieller US-Store-Listenpreis 799 $ für 24 GB/1 TB, Stand 
+- Ja, wenn Ihr Ziel Home Assistant plus Frigate plus ein lokales 7B–8B-LLM ist — kaufen Sie die Konfiguration mit 32 GB/1 TB (Ryzen 7 8845HS, Radeon 780M). Der offizielle Beelink-Store führt die Konfiguration mit 24 GB/1 TB zu 799 $ (offizieller US-Store-Listenpreis, Stand 25.10.2026; Preise in Deutsc
+- Preis: offizieller US-Store-Listenpreis 799 $ für 24 GB/1 TB (Stand 25.10.2026); 32-GB- und 64-GB-Konfigurationen — aktuellen Eintrag prüfen (variiert je Händler und RAM-SKU; Preise in Deutschland weichen ab)
+- Der Beelink SER8 32 GB/1 TB (Ryzen 7 8845HS) ist ein Mini-PC (ab 799 $ offizieller US-Store-Listenpreis, 24 GB/1 TB), der Home Assistant, Frigate und ein lokales 7B-LLM auf Ollama auf einer leisen Box betreibt und damit 2026 unsere Preis-Leistungs-Wahl für ein lokales KI-Smart-Home ist.
+- Kaufen Sie den SER8 mit 32 GB/1 TB (Ryzen 7 8845HS) — er betreibt Home Assistant, Frigate, Whisper und ein lokales 7B-LLM auf einer Box — offizieller US-Store-Listenpreis 799 $ für 24 GB/1 TB (Stand 25.10.2026), 32 GB: aktuellen Eintrag prüfen
+- **JA — kaufen Sie den Beelink SER8 32 GB/1 TB (Ryzen 7 8845HS, Radeon 780M), wenn Sie Home Assistant, Frigate und ein kleines lokales LLM leise auf einer Maschine betreiben möchten.** Empfohlene Konfiguration: Ryzen 7 8845HS · 32 GB DDR5 · 1 TB NVMe. Am besten für: einen All-in-One-Heimserver — Home
+- **Die Spezifikationen unten stammen aus Beelinks Angebot und wurden mit den Tests von [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) und [ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-
+- 1× USB4 (40 Gbps), 2× USB-A 10 Gbps, 2× USB-A 2.0, 1× USB-C 10 Gbps, HDMI 2.1, DP 1.4, 3,5 mm
+- 799 $ für 24GB/1TB (US-Store, Stand 25.10.2026); 32GB: aktuellen Eintrag prüfen
+- Gemessene Leistungsaufnahme und Lautstärke (von Dritten, nicht von PromptQuorum): [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) maß 7,3–8,4 W im Leerlauf, 68–84 W an der Steckdose unter Last sowie 28,8 dB(A) im
+- Unsere Preis-Leistungs-Wahl für eine leistungsfähige lokale KI-Box — 799 $ offizieller US-Store-Listenpreis (24 GB/1 TB) für eine Maschine, die ein 7B-Modell plus einen vollständigen Smart-Home-Stack betreibt
+- Läuft mit 65 W unter Last und etwa 7–10 W im Leerlauf — günstig im 24/7-Dauerbetrieb
+- Zwei der vier USB-A-Anschlüsse sind nur USB 2.0 und nicht sichtbar gekennzeichnet, wie [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) anmerkt
+- [Minisforum UM890 Pro](/de/smart-home/minisforum-um890-pro-local-ai-review) — ähnliche Radeon-780M-Leistung, aber mit dualem 2.5GbE, Wi-Fi 6E und OCuLink-eGPU-Port; offizielle Listenpreise 439,90 $ als Barebone und 823,90 $ mit 32 GB/1 TB, am 12.12.2026 als ausverkauft angezeigt.
+- [Beelink EQ14](/de/smart-home/beelink-eq14-local-ai-review) — Intel-N150-Box nur für Home Assistant plus ein winziges Modell (389 $ offizieller Listenpreis für 16 GB/500 GB, am 13.12.2026 als Vorbestellung gekennzeichnet); überspringen Sie ihn, wenn Sie einen 7B-Assistenten wollen.
+- [GMKtec G3 Plus](/de/smart-home/gmktec-g3-plus-local-ai-review) — eine weitere N150-Option mit aufrüstbarem RAM (329,99 $ im offiziellen US-Store für 16 GB/512 GB, regulär 439,99 $, Lagerbestand am 13.12.2026 unklar).
+- Beelinks offizieller Store: direkte Herstellergarantie und -support; der Store führt die Konfiguration mit 24 GB/1 TB zu 799 $ (Stand 25.10.2026).
+- RAM-Upgrade auf 64 GB: zwei DDR5-5600-SO-DIMM-Module für die beiden Steckplätze des SER8. Die DDR5-Preise sind stark gestiegen — neue 2×16-GB-Kits (32 GB) waren am 13.12.2026 bei US-Händlern für rund 390–565 $ gelistet. Ein 64-GB-Kit dürfte deutlich mehr kosten, prüfen Sie daher zuerst den Live-Prei
+- https://www.amazon.de/-/en/s?k=64GB+DDR5+SODIMM+5600+kit
+- 64GB DDR5-5600 SO-DIMM-Kit
+- **Ein realistischer kompletter Aufbau — SER8 plus das Bundle oben — landet bei rund 799 $ (offizieller US-Store-Listenpreis für den SER8 mit 24 GB/1 TB, Stand 25.10.2026) plus ca. 198–273 € für das Zubehör (Zubehörspannen unverändert), nicht nur beim Listenpreis des Mini-PCs.**
+- Leise, günstiger im Betrieb
+- USA: Die Section-301-Zölle auf chinesische Elektronik gelten weiterhin. Die „IEEPA"-Zölle wurden im Februar 2026 gekippt, und der befristete Section-122-Zuschlag, der sie ersetzte, ist am 24. Juli 2026 ausgelaufen. Die zollfreie „De-minimis"-Ausnahme für geringwertige Direktimporte ist entfallen.
+- EU (betrifft DE/FR): Seit dem 1. Juli 2026 gilt für Direktimporte bis 150 € ein befristeter [Zoll von 3 € pro Artikel](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en); ab dem 1. November 2026 hat die EU zusätzlich eine 
+- Nettoeffekt: Prüfen Sie vor dem Kauf den aktuellen Preis beim Händler — der SER8-Preis auf dieser Seite ist der offizielle US-Store-Listenpreis, Stand 25.10.2026, und nur indikativ.
+- **Vergleichen Sie vor dem Kauf den Live-Preis des SER8 mit dem GEEKOM A9 Max und Beelinks SER9/SER10 — wenn ein Angebot sie nah zusammenbringt, kann die besser ausgestattete Maschine die bessere Wahl sein.** Mini-PC-Preise bewegen sich rund um Sale-Aktionen, ein älterer Vergleich gilt deshalb womögl
+- SER8 vs. SER9: Der [von Notebookcheck getestete SER9](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html) hat einen Ryzen AI 9 HX 370 und eine Radeon 890M, seine 32 GB LPDDR5X sind aber verlötet. Der SER8 behält zwei austauschbare SO-DIMM-St
+- Der offizielle Beelink-Store führt die Konfiguration mit 24 GB/1 TB (Ryzen 7 8845HS) zu 799 $ (offizieller US-Store-Listenpreis, Stand 25.10.2026; dort war ein Vergleichspreis von 959 $ angegeben). Für Konfigurationen mit 32 GB und 64 GB den aktuellen Eintrag prüfen; Preise in Deutschland weichen vo
+- Laut Messungen Dritter etwa 7–10 W ([ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/), [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)). Unter Last maß Notebookc
+- Für Deutschland und die EU wurde auf dieser Seite kein Preis geprüft: Der offizielle US-Store von Beelink führt die Konfiguration mit 24 GB/1 TB zu 799 $ (US-Listenpreis, Stand 25.10.2026), Preise in Deutschland und der EU weichen ab. Seit dem 1. Juli 2026 gilt für Direktimporte in die EU bis 150 € 
+- Sind meine Daten auf dem SER8 privat, und ist er damit DSGVO-konform?
+- Die Modelle laufen auf dem SER8 selbst, sodass Eingaben, Sprache und Kameradaten auf Ihrem eigenen Gerät statt bei einem Cloud-Anbieter verarbeitet werden können — solange Sie keine Cloud-Integrationen aktivieren. Das allein macht einen Aufbau nicht DSGVO-konform, gerade bei Kameras gelten eigene Re
+- Ist der Beelink SER8 mit Ryzen 7 8745HS dasselbe wie der 8845HS?
+- Nein. Beide haben 8 Kerne, 16 Threads und Radeon-780M-Grafik, der 8745HS taktet aber nur bis 4,9 statt 5,1 GHz und [hat keine NPU](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html). Ollama und llama.cpp sind nicht auf die NPU angewiesen, vergleichen Sie also die Preise 
+- Welche Nachteile hat der Beelink SER8?
+- Nur ein 2.5GbE-Port, Wi-Fi 6 statt 6E, zwei der vier USB-A-Anschlüsse nur mit USB 2.0, kein OCuLink-Port für eine externe GPU und eine durch den geteilten Arbeitsspeicher begrenzte LLM-Geschwindigkeit. Für kameralastige Frigate-Setups sollten Sie einen separaten Beschleuniger einplanen.
+- Beelink SER8 oder SER9: Was eignet sich besser für lokale KI?
+- Der SER9 hat den neueren Ryzen AI 9 HX 370 mit Radeon 890M, der [getestete SER9](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html) hat aber 32 GB verlötetes LPDDR5X. Beim SER8 können Sie den RAM tauschen. Nehmen Sie den SER8, wenn Sie spät
+- Hat der Beelink SER8 OCuLink, und welche Anschlüsse bietet er?
+- Er hat keinen OCuLink-Port. [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) nennt vorne USB-C (10 Gbps), USB-A (10 Gbps) und eine Audiobuchse, hinten USB4 (40 Gbps, mit DisplayPort und Power Delivery), einmal USB
+- [Offizielle Beelink-Store-Seite zum SER8 — Konfigurationen und Listenpreis](https://www.bee-link.com/products/beelink-ser8-8845hs)
+- [Notebookcheck — Test Beelink SER8 (Anschlüsse, Verbrauch, Lautstärke)](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)
+- [ServeTheHome — Test Beelink SER8](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)
+- [Notebookcheck — Test Beelink SER9](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)
+- [Notebookcheck — Marktstart Beelink SER10 Max](https://www.notebookcheck.net/SER10-Max-Beelink-releases-new-mini-PC-globally-with-10-Gbps-LAN-and-up-to-64-GB-RAM.1223653.0.html)
+- [Notebookcheck — Ryzen 7 8845HS vs. 8745HS](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html)
+- [Europäische Kommission — 3 € Zoll auf geringwertige Pakete](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)
+- Der Beelink SER8 (Ryzen 7 8845HS, Radeon 780M) betreibt in der Konfiguration mit 32 GB/1 TB Home Assistant, Frigate und ein lokales 7B-LLM auf Ollama zu einem offiziellen US-Store-Listenpreis von 799 $ für die Konfiguration mit 24 GB/1 TB (Stand 25.10.2026). Er ist unsere Preis-Leistungs-Wahl unter 
+- Le Beelink SER8 (AMD Ryzen 7 8845HS, Radeon 780M, DDR5) est notre choix qualité-prix parmi les mini-PC pour une maison connectée à IA locale en 2026 — la configuration 32 Go / 1 To fait tourner Home Assistant, Frigate, Whisper et un modèle 7B sur Ollama sur une seule machine silencieuse ; la boutiqu
+- **Oui — achetez le Beelink SER8 32 Go/1 To (Ryzen 7 8845HS) si vous voulez Home Assistant, Frigate et un petit LLM local tournant silencieusement sur une seule machine.** Il fait tourner le hub, Frigate, Whisper et un modèle 7B sur Ollama (prix catalogue officiel américain 799 $ pour la configuratio
+- Oui, si votre objectif est Home Assistant plus Frigate plus un LLM local 7B–8B — achetez la configuration 32 Go/1 To (Ryzen 7 8845HS, Radeon 780M). La boutique officielle de Beelink affiche la configuration 24 Go/1 To à 799 $ (prix catalogue officiel de la boutique américaine, au 25 octobre 2026 ; l
+- Prix : prix catalogue officiel américain 799 $ pour 24 Go/1 To (au 25 octobre 2026) ; configurations 32 Go et 64 Go — consulter l\'annonce actuelle (varie selon revendeur et référence RAM ; les prix en France diffèrent)
+- Le Beelink SER8 32 Go/1 To (Ryzen 7 8845HS) est un mini-PC (à partir de 799 $, prix catalogue officiel américain, 24 Go/1 To) qui fait tourner Home Assistant, Frigate et un LLM 7B local sur Ollama sur une seule machine silencieuse, ce qui en fait notre choix qualité-prix pour une maison connectée à 
+- Achetez le SER8 32 Go/1 To (Ryzen 7 8845HS) — il fait tourner Home Assistant, Frigate, Whisper et un LLM 7B local sur une machine — prix catalogue officiel américain 799 $ pour 24 Go/1 To (au 25 octobre 2026), 32 Go : consulter l\'annonce actuelle
+- **OUI — achetez le Beelink SER8 32 Go/1 To (Ryzen 7 8845HS, Radeon 780M) si vous voulez Home Assistant, Frigate et un petit LLM local tournant silencieusement sur une seule machine.** Configuration recommandée : Ryzen 7 8845HS · 32 Go DDR5 · 1 To NVMe. Idéal pour : un serveur maison tout-en-un — Hom
+- **Les spécifications ci-dessous proviennent de la fiche Beelink et ont été recoupées avec les tests de [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) et [ServeTheHome](https://www.servethehome.com/beelink-ser8-r
+- 1× USB4 (40 Gbps), 2× USB-A 10 Gbps, 2× USB-A 2.0, 1× USB-C 10 Gbps, HDMI 2.1, DP 1.4, 3.5 mm
+- 799 $ pour 24 Go/1 To (boutique US, au 25 octobre 2026) ; 32 Go : consulter l\'annonce actuelle
+- Consommation et bruit mesurés (par des tiers, pas par PromptQuorum) : [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) a relevé 7,3–8,4 W au repos, 68–84 W à la prise en charge, et 28,8 dB(A) au repos / environ 34
+- Notre choix qualité-prix pour une box d\'IA locale performante — 799 $ de prix catalogue officiel (24 Go/1 To) pour une machine qui fait tourner un modèle 7B et toute la domotique
+- Fonctionne à 65 W en charge et environ 7–10 W au repos — peu coûteux à laisser allumé 24h/24
+- Deux des quatre ports USB-A sont limités à l\'USB 2.0 et rien ne les signale visuellement, comme le note [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)
+- [Minisforum UM890 Pro](/fr/smart-home/minisforum-um890-pro-local-ai-review) — performances Radeon 780M proches, avec en plus deux ports 2,5GbE, le Wi-Fi 6E et un port eGPU OCuLink ; prix catalogue officiels 439,90 $ en barebone et 823,90 $ avec 32 Go/1 To, affiché épuisé le 12 décembre 2026.
+- [Beelink EQ14](/fr/smart-home/beelink-eq14-local-ai-review) — boîtier Intel N150 pour Home Assistant et un tout petit modèle seulement (prix catalogue officiel 389 $ pour 16 Go/500 Go, en précommande le 13 décembre 2026) ; à éviter si vous voulez un assistant 7B.
+- [GMKtec G3 Plus](/fr/smart-home/gmktec-g3-plus-local-ai-review) — autre option N150 à RAM évolutive (329,99 $ sur la boutique officielle américaine pour 16 Go/512 Go, prix normal 439,99 $, stock incertain le 13 décembre 2026).
+- Boutique officielle Beelink : garantie et support constructeur directs ; la boutique affiche la configuration 24 Go/1 To à 799 $ (au 25 octobre 2026).
+- Passage à 64 Go de RAM : deux barrettes SO-DIMM DDR5-5600 pour les deux emplacements du SER8. Les prix de la DDR5 ont fortement augmenté — des kits neufs 2×16 Go (32 Go) étaient affichés autour de 390–565 $ chez des revendeurs américains le 13 décembre 2026. Un kit de 64 Go coûtera nettement plus ch
+- https://www.amazon.fr/s?k=64GB+DDR5+SODIMM+5600+kit
+- 64GB DDR5-5600 SO-DIMM kit
+- **Une installation complète réaliste — SER8 plus le bundle ci-dessus — atteint environ 799 $ (prix catalogue officiel américain du SER8 24 Go/1 To, au 25 octobre 2026) plus env. 198–273 € d\'accessoires (fourchettes d\'accessoires inchangées), pas seulement le prix affiché du mini-PC.**
+- États-Unis : les droits Section 301 sur l\'électronique chinoise s\'appliquent toujours. Les droits « IEEPA » ont été annulés en février 2026, et la surtaxe temporaire Section 122 qui les remplaçait a expiré le 24 juillet 2026. L\'exemption « de minimis » sur les importations directes de faible vale
+- UE (concerne DE/FR) : depuis le 1er juillet 2026, un [droit de douane de 3 € par article](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en) s\'applique temporairement aux importations directes jusqu\'à 150 €, et l\'UE a a
+- Conséquence : vérifiez le prix actuel chez le revendeur avant d’acheter — le prix du SER8 sur cette page est le prix catalogue officiel américain au 25 octobre 2026 et reste indicatif.
+- **Avant d\'acheter, comparez le prix actuel du SER8 avec celui du GEEKOM A9 Max et des SER9/SER10 de Beelink — si une promotion les rapproche, la machine mieux équipée peut être le meilleur achat.** Les prix des mini-PC bougent autour des soldes, une comparaison ancienne peut ne plus être valable.
+- SER8 ou SER9 : le [SER9 testé par Notebookcheck](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html) embarque un Ryzen AI 9 HX 370 et une Radeon 890M, mais ses 32 Go de LPDDR5X sont soudés. Le SER8 conserve deux emplacements SO-DIMM remplaça
+- La boutique officielle de Beelink affiche la configuration 24 Go/1 To (Ryzen 7 8845HS) à 799 $ (prix catalogue officiel de la boutique américaine, au 25 octobre 2026 ; un prix de comparaison de 959 $ y était indiqué). Pour les configurations 32 Go et 64 Go, consultez l'annonce actuelle ; les prix en
+- Environ 7–10 W d\'après des mesures tierces ([ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/), [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)). En charge, Note
+- Le Beelink SER8 avec Ryzen 7 8745HS est-il identique au 8845HS ?
+- Non. Les deux ont 8 cœurs, 16 threads et une Radeon 780M, mais le 8745HS monte à 4,9 GHz au lieu de 5,1 GHz et [n\'a pas de NPU](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html). Ollama et llama.cpp ne dépendent pas du NPU, comparez donc les prix — ce test porte toutef
+- Quels sont les défauts du Beelink SER8 ?
+- Un seul port 2,5GbE, du Wi-Fi 6 et non 6E, deux des quatre ports USB-A limités à l\'USB 2.0, pas de port OCuLink pour un GPU externe et une vitesse des LLM limitée par la mémoire partagée. Pour beaucoup de caméras sous Frigate, prévoyez un accélérateur séparé.
+- Beelink SER8 ou SER9 pour l\'IA locale ?
+- Le SER9 a un Ryzen AI 9 HX 370 plus récent avec Radeon 890M, mais le [SER9 testé](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html) dispose de 32 Go de LPDDR5X soudés. Sur le SER8, la RAM se remplace. Prenez le SER8 pour passer à 64 Go plu
+- Le Beelink SER8 a-t-il un port OCuLink, et quels ports propose-t-il ?
+- Il n\'a pas de port OCuLink. [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) indique à l\'avant un USB-C (10 Gbps), un USB-A (10 Gbps) et une prise audio ; à l\'arrière un USB4 (40 Gbps, avec DisplayPort et Power
+- Le prix de 799 $ vaut-il en France ?
+- Non. C\'est le prix catalogue de la boutique officielle américaine pour la configuration 24 Go/1 To au 25 octobre 2026. Les prix, taxes et frais d\'importation diffèrent : vérifiez le prix actuel chez un revendeur français ou européen.
+- L\'IA sur le SER8 garde-t-elle mes données privées (RGPD) ?
+- Les modèles tournent sur le SER8 lui-même : requêtes, voix et images de caméra peuvent être traitées sur votre machine plutôt que chez un fournisseur cloud, tant que vous n\'activez pas d\'intégrations cloud. Cela ne suffit pas à rendre une installation conforme au RGPD, en particulier pour les camé
+- [Boutique officielle Beelink, page SER8 — configurations et prix catalogue](https://www.bee-link.com/products/beelink-ser8-8845hs)
+- [Notebookcheck — test du Beelink SER8 (ports, consommation, bruit)](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)
+- [ServeTheHome — test du Beelink SER8](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)
+- [Notebookcheck — test du Beelink SER9](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)
+- [Notebookcheck — lancement du Beelink SER10 Max](https://www.notebookcheck.net/SER10-Max-Beelink-releases-new-mini-PC-globally-with-10-Gbps-LAN-and-up-to-64-GB-RAM.1223653.0.html)
+- [Notebookcheck — Ryzen 7 8845HS vs 8745HS](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html)
+- [Commission européenne — droit de 3 € sur les petits colis](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)
+- Le Beelink SER8 (Ryzen 7 8845HS, Radeon 780M), en configuration 32 Go/1 To, fait tourner Home Assistant, Frigate et un LLM 7B local sur Ollama à un prix catalogue officiel américain de 799 $ pour la configuration 24 Go/1 To (au 25 octobre 2026). C'est notre choix qualité-prix parmi les mini-PC IA lo
+- El Beelink SER8 (AMD Ryzen 7 8845HS, Radeon 780M, DDR5) es nuestra elección por relación calidad-precio entre los mini PC para un hogar inteligente con IA local en 2026 — la configuración de 32 GB / 1 TB ejecuta Home Assistant, Frigate, Whisper y un modelo 7B en Ollama en un solo equipo silencioso; 
+- **Sí — compra el Beelink SER8 32 GB/1 TB (Ryzen 7 8845HS) si quieres Home Assistant, Frigate y un LLM local pequeño funcionando en silencio en un solo equipo.** Ejecuta el hub, Frigate, Whisper y un modelo 7B en Ollama (precio de lista oficial en EE. UU. $799 para la configuración de 24 GB/1 TB, a 2
+- Sí, si tu objetivo es Home Assistant más Frigate más un LLM local 7B–8B — compra la configuración de 32 GB/1 TB (Ryzen 7 8845HS, Radeon 780M). La tienda oficial de Beelink lista la configuración de 24 GB/1 TB a $799 (precio de lista oficial de la tienda de EE. UU., a 25 de octubre de 2026; los preci
+- Precio: precio de lista oficial en EE. UU. $799 para 24 GB/1 TB (a 25 de octubre de 2026); configuraciones de 32 GB y 64 GB — consulta el anuncio actual (varía según tienda y modelo de RAM; los precios en tu país pueden variar)
+- El Beelink SER8 32 GB/1 TB (Ryzen 7 8845HS) es un mini PC (desde $799, precio de lista oficial en EE. UU., 24 GB/1 TB) que ejecuta Home Assistant, Frigate y un LLM 7B local en Ollama en un solo equipo silencioso, nuestra elección por calidad-precio para un hogar inteligente con IA local en 2026.
+- Compra el SER8 32 GB/1 TB (Ryzen 7 8845HS) — ejecuta Home Assistant, Frigate, Whisper y un LLM 7B local en un equipo — precio de lista oficial en EE. UU. $799 para 24 GB/1 TB (a 25 de octubre de 2026), 32 GB: consulta el anuncio actual
+- **SÍ — compra el Beelink SER8 32 GB/1 TB (Ryzen 7 8845HS, Radeon 780M) si quieres Home Assistant, Frigate y un LLM local pequeño funcionando en silencio en una sola máquina.** Configuración recomendada: Ryzen 7 8845HS · 32 GB DDR5 · 1 TB NVMe. Mejor para: un servidor doméstico todo en uno — Home Ass
+- **Las especificaciones proceden de la ficha de Beelink y se han contrastado con los análisis de [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) y [ServeTheHome](https://www.servethehome.com/beelink-ser8-review-am
+- 1× USB4 (40 Gbps), 2× USB-A 10 Gbps, 2× USB-A 2.0, 1× USB-C 10 Gbps, HDMI 2.1, DP 1.4, 3.5 mm
+- $799 para 24GB/1TB (tienda de EE. UU., a 25 de octubre de 2026); 32GB: consulta el anuncio actual
+- Consumo y ruido medidos (por terceros, no por PromptQuorum): [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) registró 7,3–8,4 W en reposo, 68–84 W en el enchufe con carga, y 28,8 dB(A) en reposo / unos 34,6 dB(A)
+- Nuestra elección por relación calidad-precio para un equipo de IA local capaz: $799 de precio de lista oficial (24 GB/1 TB) por una máquina que ejecuta un modelo 7B y toda la domótica
+- Funciona a 65 W bajo carga y unos 7–10 W en reposo — barato de dejar encendido 24/7
+- Dos de los cuatro puertos USB-A son solo USB 2.0 y no se distinguen a simple vista, como señala [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)
+- [Minisforum UM890 Pro](/es/smart-home/minisforum-um890-pro-local-ai-review) — rendimiento Radeon 780M similar, pero con dos puertos 2,5GbE, Wi-Fi 6E y un puerto eGPU OCuLink; precios de lista oficiales de $439,90 sin componentes y $823,90 con 32 GB/1 TB, aparecía agotado el 12 de diciembre de 2026.
+- [Beelink EQ14](/es/smart-home/beelink-eq14-local-ai-review) — equipo Intel N150 solo para Home Assistant y un modelo muy pequeño (precio de lista oficial $389 por 16 GB/500 GB, marcado como reserva el 13 de diciembre de 2026); descártalo si quieres un asistente 7B.
+- [GMKtec G3 Plus](/es/smart-home/gmktec-g3-plus-local-ai-review) — otra opción N150 con RAM ampliable ($329,99 en la tienda oficial de EE. UU. por 16 GB/512 GB, precio habitual $439,99, disponibilidad poco clara el 13 de diciembre de 2026).
+- Tienda oficial de Beelink: garantía y soporte directos del fabricante; la tienda lista la configuración de 24 GB/1 TB a $799 (a 25 de octubre de 2026).
+- Ampliación a 64 GB de RAM: dos módulos SO-DIMM DDR5-5600 para las dos ranuras del SER8. La DDR5 se ha encarecido mucho: los kits nuevos de 2×16 GB (32 GB) figuraban a unos $390–565 en tiendas de EE. UU. el 13 de diciembre de 2026. Un kit de 64 GB costará bastante más; consulta antes el precio actual
+- https://www.amazon.com/s?k=64GB+DDR5+SODIMM+5600+kit
+- 64GB DDR5-5600 SO-DIMM kit
+- **Un montaje completo realista — SER8 más el paquete de arriba — se sitúa en torno a $799 (precio de lista oficial en EE. UU. del SER8 de 24 GB/1 TB, a 25 de octubre de 2026) más unos 198–273 € de accesorios (rangos de accesorios sin cambios), no solo el precio de etiqueta del mini PC.**
+- EE. UU.: los aranceles de la Sección 301 sobre la electrónica china siguen vigentes. Los aranceles «IEEPA» fueron anulados en febrero de 2026 y el recargo temporal de la Sección 122 que los sustituyó expiró el 24 de julio de 2026. La exención «de minimis» para importaciones directas de bajo valor ha
+- UE (afecta a DE/FR): desde el 1 de julio de 2026 se aplica un [arancel temporal de 3 € por artículo](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en) a las importaciones directas de hasta 150 €, y la UE ha anunciado una 
+- En resumen: comprueba el precio actual en la tienda antes de comprar; el precio del SER8 de esta página es el de lista oficial de EE. UU. a 25 de octubre de 2026 y es orientativo.
+- **Antes de comprar, compara el precio actual del SER8 con el del GEEKOM A9 Max y los SER9/SER10 de Beelink: si una oferta los acerca, el equipo más completo puede ser la mejor compra.** Los precios de los mini PC cambian con las rebajas, así que una comparación antigua puede haber dejado de valer.
+- SER8 o SER9: el [SER9 analizado por Notebookcheck](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html) lleva un Ryzen AI 9 HX 370 y una Radeon 890M, pero sus 32 GB de LPDDR5X están soldados. El SER8 conserva dos ranuras SO-DIMM reemplazables
+- La tienda oficial de Beelink lista la configuración de 24 GB/1 TB (Ryzen 7 8845HS) a $799 (precio de lista oficial de la tienda de EE. UU., a 25 de octubre de 2026; mostraba un precio de comparación de $959). Para las configuraciones de 32 GB y 64 GB, consulta el anuncio actual; los precios en tu pa
+- Unos 7–10 W según mediciones de terceros ([ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/), [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)). Con carga, Noteboo
+- ¿El Beelink SER8 con Ryzen 7 8745HS es igual que el 8845HS?
+- No. Ambos tienen 8 núcleos, 16 hilos y gráficos Radeon 780M, pero el 8745HS llega a 4,9 GHz en lugar de 5,1 GHz y [no tiene NPU](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html). Ollama y llama.cpp no dependen de la NPU, así que compara precios; este análisis trata la 
+- ¿Qué inconvenientes tiene el Beelink SER8?
+- Un solo puerto 2,5GbE, Wi-Fi 6 y no 6E, dos de los cuatro puertos USB-A limitados a USB 2.0, sin puerto OCuLink para una GPU externa y velocidad de los LLM limitada por la memoria compartida. Si usas muchas cámaras con Frigate, prevé un acelerador aparte.
+- ¿Beelink SER8 o SER9 para IA local?
+- El SER9 tiene un Ryzen AI 9 HX 370 más nuevo con Radeon 890M, pero el [SER9 analizado](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html) lleva 32 GB de LPDDR5X soldados. En el SER8 puedes cambiar la RAM. Elige el SER8 si quieres pasar a 64
+- ¿Tiene el Beelink SER8 OCuLink y qué puertos ofrece?
+- No tiene puerto OCuLink. [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) indica delante un USB-C (10 Gbps), un USB-A (10 Gbps) y una toma de audio; detrás un USB4 (40 Gbps, con DisplayPort y Power Delivery), un U
+- ¿El precio de $799 vale fuera de EE. UU.?
+- No. Es el precio de lista de la tienda oficial de EE. UU. para la configuración de 24 GB/1 TB a 25 de octubre de 2026. Precios, impuestos y gastos de importación cambian según el país: consulta el precio actual en una tienda local.
+- ¿La IA en el SER8 mantiene mis datos privados?
+- Los modelos se ejecutan en el propio SER8, así que las peticiones, la voz y las imágenes de las cámaras pueden procesarse en tu equipo y no en un proveedor en la nube, siempre que no actives integraciones en la nube. Eso por sí solo no garantiza el cumplimiento del RGPD ni de otras leyes, sobre todo
+- [Tienda oficial de Beelink, página del SER8: configuraciones y precio de lista](https://www.bee-link.com/products/beelink-ser8-8845hs)
+- [Notebookcheck: análisis del Beelink SER8 (puertos, consumo, ruido)](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)
+- [ServeTheHome: análisis del Beelink SER8](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)
+- [Notebookcheck: análisis del Beelink SER9](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)
+- [Notebookcheck: lanzamiento del Beelink SER10 Max](https://www.notebookcheck.net/SER10-Max-Beelink-releases-new-mini-PC-globally-with-10-Gbps-LAN-and-up-to-64-GB-RAM.1223653.0.html)
+- [Notebookcheck: Ryzen 7 8845HS frente a 8745HS](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html)
+- [Comisión Europea: arancel de 3 € para paquetes de bajo valor](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)
+- El Beelink SER8 (Ryzen 7 8845HS, Radeon 780M), en configuración de 32 GB/1 TB, ejecuta Home Assistant, Frigate y un LLM 7B local en Ollama con un precio de lista oficial en EE. UU. de $799 para la configuración de 24 GB/1 TB (a 25 de octubre de 2026). Es nuestra elección por calidad-precio entre los
+- Beelink SER8（AMD Ryzen 7 8845HS、Radeon 780M、DDR5）は、2026年のローカルAIスマートホーム向けにコスパ重視で選んだミニPCです。32 GB / 1 TB構成はHome Assistant、Frigate、Whisper、そしてOllama上の7Bモデルを1台の静かな筐体で動かせます。Beelink公式ストアは24 GB / 1 TB構成を定価$799（米国公式ストアの定価、2026年10月25日時点。日本での価格は異なります）で掲載しており、32 GB構成は現在の掲載情報を確認してください。本レビューはBeelinkおよび独立系情報源に対して全
+- **はい — Home Assistant、Frigate、小型ローカルLLMを1台で静かに動かしたいなら、Beelink SER8 32 GB/1 TB（Ryzen 7 8845HS）を購入してください。** ハブ、Frigate、Whisper、Ollama上の7Bモデルを実行でき（米国公式ストアの定価は24 GB/1 TB構成で$799、2026年10月25日時点。32 GBは現在の掲載情報を確認）、ほぼ同じスマートホーム作業をGEEKOM A9 Max（定価$1,299〜1,599）のおよそ2分の1から5分の3の価格でカバーします。最適: HA + Frigate + 7B〜8Bアシス
+- はい、目的がHome Assistant + Frigate + ローカル7B〜8B LLMなら、32 GB/1 TB構成（Ryzen 7 8845HS、Radeon 780M）を購入してください。Beelink公式ストアは24 GB/1 TB構成を定価$799（米国公式ストアの定価、2026年10月25日時点。日本での価格は異なります）で掲載しており、32 GB構成は現在の掲載情報を確認してください。7Bモデルは快適に動き、13B〜14Bは4bitで読み込めますが遅くなります。それ以上は厳しくなります。14Bモデルを「使える」レベルではなく「快適」に動かしたい場合のみ、64 GB/1 TB（
+- 価格: 米国公式ストアの定価は24 GB/1 TBで$799（2026年10月25日時点）、32 GB・64 GB構成は現在の掲載情報を確認（販売店とRAM SKUにより変動、日本での価格は異なります）
+- Beelink SER8 32 GB/1 TB（Ryzen 7 8845HS）は定価$799から（米国公式ストア、24 GB/1 TB）のミニPCで、Home Assistant、Frigate、Ollama上の7BローカルLLMを1台の静かな筐体で動かせ、2026年のローカルAIスマートホーム向けのコスパ重視の選択肢です。
+- 32 GB/1 TBのSER8（Ryzen 7 8845HS）を購入してください — Home Assistant、Frigate、Whisper、ローカル7B LLMを1台で動かせます（米国公式ストアの定価は24 GB/1 TBで$799、2026年10月25日時点。32 GBは現在の掲載情報を確認）
+- **はい — Home Assistant、Frigate、小型ローカルLLMを1台で静かに動かしたいなら、Beelink SER8 32 GB/1 TB（Ryzen 7 8845HS、Radeon 780M）を購入してください。** 推奨構成: Ryzen 7 8845HS・32 GB DDR5・1 TB NVMe。最適: Home Assistant、Ollama、Whisper、Frigateを1台でまとめて動かすオールインワンのホームサーバーで、7Bアシスタントは快適、13B〜14Bは使えるが遅い、という組み合わせです。\n\n現在の価格: ライブ価格を確認してください — RAM/ス
+- **以下のスペックはBeelinkの掲載情報をもとに、[Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)と[ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)のレビューと照合しました。価格は2026年10月25日時点の公式ストア定価
+- 1× USB4（40 Gbps）、2× USB-A 10 Gbps、2× USB-A 2.0、1× USB-C 10 Gbps、HDMI 2.1、DP 1.4、3.5 mm
+- 24GB/1TBで$799（米国ストア、2026年10月25日時点）、32GBは現在の掲載情報を確認
+- 消費電力と騒音の実測値（PromptQuorumではなく第三者の測定）：[Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)はアイドル7.3〜8.4 W、負荷時のコンセント計測68〜84 W、アイドル28.8 dB(A)、負荷時約34.6 dB(A)と報告。[ServeTheHome](https://www.servethehome.com/beelink-ser8-revie
+- ローカルAI機としてコスパ重視で選んだ1台 — 公式定価$799（24 GB/1 TB）で、7Bモデルとスマートホーム一式を動かせます
+- 負荷時65 W、アイドル時約7〜10 Wで動作 — 24時間365日つけっぱなしにしても安価
+- USB-A 4ポートのうち2つはUSB 2.0のみで、見た目で区別できません（[Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)の指摘）
+- [Minisforum UM890 Pro](/ja/smart-home/minisforum-um890-pro-local-ai-review) — Radeon 780Mの性能は近いものの、2.5GbE×2、Wi-Fi 6E、OCuLink eGPUポートを追加。公式定価はベアボーン$439.90、32 GB/1 TB構成$823.90で、2026年12月12日時点では売り切れ表示でした。
+- [Beelink EQ14](/ja/smart-home/beelink-eq14-local-ai-review) — Home Assistantとごく小さいモデル向けのIntel N150機（16 GB/500 GBの公式定価は$389、2026年12月13日時点では予約受付表示）。7Bアシスタントが必要なら対象外です。
+- [GMKtec G3 Plus](/ja/smart-home/gmktec-g3-plus-local-ai-review) — RAMを増設できるもう1つのN150機（米国公式ストアの16 GB/512 GBは$329.99、通常価格$439.99、2026年12月13日時点で在庫状況は不明）。
+- Beelink公式ストア: メーカー直接の保証とサポート。24 GB/1 TB構成を$799で掲載（2026年10月25日時点）。
+- RAMを64 GBへ増設：SER8の2スロットにDDR5-5600 SO-DIMMを2枚使います。DDR5価格は大きく上昇しており、2026年12月13日時点の米国の販売店では新品の2×16 GB（32 GB）キットがおよそ$390〜565でした。64 GBキットはさらに高額になるため、先に最新価格を確認してください。
+- https://www.amazon.co.jp/s?k=64GB+DDR5+SODIMM+5600+kit
+- 64GB DDR5-5600 SO-DIMM kit
+- **現実的なフル構築 — SER8に上記のバンドルを加えると — ミニPC単体の表示価格だけでなく、現在のSER8価格に周辺機器を加えた合計になります（SER8は米国公式ストアの定価$799・24 GB/1 TB、2026年10月25日時点。周辺機器の目安は約3.1万〜4.1万円）。**
+- 米国：中国製電子機器へのSection 301関税は引き続き適用されます。「IEEPA」関税は2026年2月に無効とされ、それに代わった暫定のSection 122追加関税は2026年7月24日に失効しました。少額の直接輸入を対象とした免税措置（de minimis）は終了しています。
+- EU（DE/FRに影響）：2026年7月1日から、150ユーロ以下の直接輸入には暫定の[1品目あたり3ユーロの関税](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)が適用され、EUは2026年11月1日から2ユーロの取扱手数料を予定しています。
+- 結論：購入前に販売店の最新価格を確認してください。本ページのSER8の価格は2026年10月25日時点の米国公式ストア定価であり、目安です。
+- **購入前に、SER8の最新価格をGEEKOM A9 MaxやBeelinkのSER9/SER10と比べてください。セールで価格が近づいた場合は、上位スペックの機種のほうが得なこともあります。** ミニPCの価格はセール前後で動くため、以前の比較はもう当てはまらないかもしれません。
+- SER8とSER9：[NotebookcheckがレビューしたSER9](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)はRyzen AI 9 HX 370とRadeon 890Mを搭載しますが、32 GBのLPDDR5Xはオンボードで交換できません。SER8は交換可能なSO-DIMMスロットを2つ備えます。
+- Beelink公式ストアは24 GB/1 TB構成（Ryzen 7 8845HS）を定価$799で掲載しています（米国公式ストアの定価、2026年10月25日時点。比較用の価格として$959が併記されていました）。32 GBと64 GBの構成は現在の掲載情報を確認してください。日本での価格は米国の定価とは異なります。価格は販売店により異なり頻繁に変動するため、この数字に頼らず購入前に必ずライブ価格を確認してください。
+- 第三者の実測では約7〜10 Wです（[ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)、[Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)）。負荷時はNotebookcheckの計測でコンセント68〜84 W。65 Wはプロセッサ
+- Ryzen 7 8745HS版のSER8は8845HS版と同じですか？
+- 違います。どちらも8コア16スレッドでRadeon 780Mを搭載しますが、8745HSはブーストが5.1 GHzではなく4.9 GHzで、[NPUがありません](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html)。OllamaやllamaはNPUに依存しないので価格差で判断できますが、本レビューの対象は8845HS版です。
+- 2.5GbEが1ポートのみ、Wi-Fiは6Eではなく6、USB-A 4ポートのうち2つがUSB 2.0、外付けGPU用のOCuLinkがない、共有メモリのためローカルLLMの速度に限界がある、という点です。カメラが多いFrigate構成では別途アクセラレーターを用意してください。
+- ローカルAIにはSER8とSER9のどちらがよいですか？
+- SER9は新しいRyzen AI 9 HX 370とRadeon 890Mを搭載しますが、[レビューされたSER9](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)の32 GB LPDDR5Xは交換できません。SER8はRAMを交換できます。後で64 GBにしたいならSER8、32 GBで足りて新しいプロセッサが欲しいならSER9です。PromptQuorumは両機のモデル速度を実測していません。
+- SER8にOCuLinkはありますか？ポート構成は？
+- OCuLinkポートはありません。[Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)によると、前面はUSB-C（10 Gbps）、USB-A（10 Gbps）、音声端子、背面はUSB4（40 Gbps、DisplayPort・Power Delivery対応）、USB-A 10 Gbps×1、USB-A 2.0×2、HDMI 2.1、DisplayPort 1.4、2.5GbE
+- いいえ。2026年10月25日時点の米国公式ストアにおける24 GB/1 TB構成の定価です。価格、税、輸入費用は国によって異なるため、国内の販売店で最新価格を確認してください。
+- SER8でAIを動かすとデータは外部に出ませんか？
+- モデルはSER8本体で動くため、クラウド連携を有効にしなければ、プロンプト、音声、カメラ映像をクラウド事業者ではなく手元の機器で処理できます。ただしそれだけで個人情報保護法などへの適合が保証されるわけではなく、特にカメラには注意が必要です。これは法的助言ではありません。
+- [Beelink公式ストアのSER8ページ — 構成と定価](https://www.bee-link.com/products/beelink-ser8-8845hs)
+- [Notebookcheck — Beelink SER8レビュー（ポート、消費電力、騒音）](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)
+- [ServeTheHome — Beelink SER8レビュー](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)
+- [Notebookcheck — Beelink SER9レビュー](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)
+- [Notebookcheck — Beelink SER10 Max発表](https://www.notebookcheck.net/SER10-Max-Beelink-releases-new-mini-PC-globally-with-10-Gbps-LAN-and-up-to-64-GB-RAM.1223653.0.html)
+- [Notebookcheck — Ryzen 7 8845HSと8745HSの比較](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html)
+- [欧州委員会 — 少額小包への3ユーロ関税](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)
+- Beelink SER8（Ryzen 7 8845HS、Radeon 780M）の32 GB/1 TB構成は、Home Assistant、Frigate、Ollama上の7BローカルLLMを動かせます（24 GB/1 TB構成の米国公式ストア定価は$799、2026年10月25日時点）。この具体的な用途においては、ローカルAI向けミニPCとしてコスパ重視の選択肢ですが、Beelinkはその後より新しいSER9・SER10シリーズを発売しています。
+- Beelink SER8（AMD Ryzen 7 8845HS、Radeon 780M、DDR5）是我们为2026年本地AI智能家居按性价比选出的迷你PC——32 GB / 1 TB配置可在一台安静的机器上运行Home Assistant、Frigate、Whisper以及Ollama上的7B模型，Beelink官方商店将24 GB / 1 TB配置标价为799美元（美国官方商店标价，截至2026年10月25日；各地区价格会有差异），32 GB配置请查看当前listing。本评测对照Beelink官方及独立来源重新核实了每一项规格，把本地LLM速度的预期诚实地表述为估算而非实测基准，并涵盖了自
+- **是的——如果你想在一台安静的机器上运行Home Assistant、Frigate和一个小型本地LLM，请购买Beelink SER8 32 GB/1 TB（Ryzen 7 8845HS）。** 它能运行中枢、Frigate、Whisper以及Ollama上的7B模型（美国官方商店24 GB/1 TB配置标价799美元，截至2026年10月25日；32 GB请查看当前listing）——价格约为GEEKOM A9 Max标价（1,299–1,599美元）的一半到五分之三，却能完成大部分相同的智能家居工作。最适合：HA + Frigate + 7B–8B助手。不适合：32B及以上模型——见下
+- 值得，如果你的目标是Home Assistant加Frigate加本地7B–8B LLM——请购买32 GB/1 TB配置（Ryzen 7 8845HS、Radeon 780M）。Beelink官方商店将24 GB/1 TB配置标价为799美元（美国官方商店标价，截至2026年10月25日；各地区价格会有差异）；32 GB配置请查看当前listing。它能舒适运行7B模型，可以4bit加载13B–14B模型但速度较慢，超过这个范围就会吃紧。只有当你特别希望14B模型运行得舒适而非仅仅可用时，才选择64 GB/1 TB（请查看当前listing）。对于32B以上的模型请完全避开——见下文的GPU
+- 价格：美国官方商店24 GB/1 TB标价799美元（截至2026年10月25日）；32 GB和64 GB配置请查看当前listing（因零售商和内存型号而异；各地区价格会有差异）
+- Beelink SER8 32 GB/1 TB（Ryzen 7 8845HS）是一台起售价799美元（美国官方商店标价，24 GB/1 TB）的迷你PC，能在一台安静的机器上运行Home Assistant、Frigate和Ollama上的7B本地LLM，是我们为2026年本地AI智能家居给出的性价比之选。
+- 购买32 GB/1 TB的SER8（Ryzen 7 8845HS）——它能在一台机器上运行Home Assistant、Frigate、Whisper和本地7B LLM（美国官方商店24 GB/1 TB标价799美元，截至2026年10月25日；32 GB请查看当前listing）
+- **是的——如果你想在一台机器上安静地运行Home Assistant、Frigate和一个小型本地LLM，请购买Beelink SER8 32 GB/1 TB（Ryzen 7 8845HS、Radeon 780M）。** 推荐配置：Ryzen 7 8845HS·32 GB DDR5·1 TB NVMe。最适合：一体化家庭服务器——Home Assistant、Ollama、Whisper和Frigate一起运行，7B助手运行舒适，13B–14B可用但较慢。\n\n当前价格：请查看实时价格——会因内存/存储配置和零售商而异；Beelink官方商店将24 GB/1 TB配置标价为799美元（美国
+- **以下规格来自Beelink的商品页，并与[Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)和[ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)的评测交叉核对；价格为截至2026年10月25日的官方商店标价。** Beelink
+- 1× USB4（40 Gbps）、2× USB-A 10 Gbps、2× USB-A 2.0、1× USB-C 10 Gbps、HDMI 2.1、DP 1.4、3.5 mm
+- 24GB/1TB为799美元（美国商店，截至2026年10月25日）；32GB请查看当前listing
+- 功耗与噪音实测（第三方数据，非PromptQuorum测试）：[Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)测得空闲7.3至8.4 W、负载时插座端68至84 W、空闲28.8 dB(A)、负载约34.6 dB(A)；[ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-884
+- 我们在性价比上推荐的本地AI小主机：官方标价799美元（24 GB/1 TB），可运行7B模型和整套智能家居服务
+- 负载下运行在65 W，待机时约7–10 W——全天候开机成本很低
+- 四个USB-A接口中有两个仅为USB 2.0，外观上无法区分（[Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)指出）
+- [Minisforum UM890 Pro](/zh/smart-home/minisforum-um890-pro-local-ai-review) — Radeon 780M性能相近，但增加双2.5GbE、Wi-Fi 6E和OCuLink外置显卡接口；官方标价准系统439.90美元、32 GB/1 TB版823.90美元，2026年12月12日显示售罄。
+- [Beelink EQ14](/zh/smart-home/beelink-eq14-local-ai-review) — Intel N150小主机，只适合Home Assistant加一个很小的模型（16 GB/500 GB官方标价389美元，2026年12月13日标注为预购）；想要7B助手请略过。
+- [GMKtec G3 Plus](/zh/smart-home/gmktec-g3-plus-local-ai-review) — 另一款内存可升级的N150机型（美国官方商店16 GB/512 GB售价329.99美元，原价439.99美元，2026年12月13日库存状态不明）。
+- Beelink官方商店：厂商直接质保和支持；商店将24 GB/1 TB配置标价为799美元（截至2026年10月25日）。
+- 内存升级到64 GB：为SER8的两个插槽配两根DDR5-5600 SO-DIMM。DDR5价格大幅上涨，2026年12月13日美国零售商的全新2×16 GB（32 GB）套条标价约390至565美元，64 GB套条会贵得多，下单前请先查看实时价格。
+- https://www.amazon.com/s?k=64GB+DDR5+SODIMM+5600+kit
+- **一套现实的完整搭建——SER8加上上方的套装——总价约在1,009–1,074美元（以SER8 24 GB/1 TB的官方商店标价799美元计，截至2026年10月25日），而不仅仅是迷你PC本身的标价。**
+- 美国：针对中国电子产品的301条款关税仍然适用。“IEEPA”关税已于2026年2月被推翻，替代它的122条款临时附加税已于2026年7月24日到期。低价值直邮进口的免税待遇（de minimis）已经取消。
+- 欧盟（影响DE/FR）：自2026年7月1日起，价值不超过150欧元的直邮进口临时征收[每件3欧元关税](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)，欧盟还宣布自2026年11月1日起加收2欧元处理费。
+- 结论：购买前请在零售商处核对最新价格；本页的SER8价格为截至2026年10月25日的美国官方商店标价，仅供参考。
+- **购买前请把SER8的实时价格与GEEKOM A9 Max以及Beelink自家的SER9/SER10作比较；如果促销让价格接近，配置更高的机型可能更划算。** 小主机价格会随促销波动，较早的比较结果可能已经不成立。
+- SER8与SER9：[Notebookcheck评测的SER9](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)采用Ryzen AI 9 HX 370和Radeon 890M，但32 GB LPDDR5X为板载焊接。SER8保留两个可更换的SO-DIMM插槽。
+- Beelink官方商店将24 GB/1 TB配置（Ryzen 7 8845HS）标价为799美元（美国官方商店标价，截至2026年10月25日；页面同时显示959美元的对比价）。32 GB和64 GB配置请查看当前listing；各地区价格与美国标价会有差异。价格因零售商而异，且经常变动——购买前请查看实时价格，不要依赖这一数字。
+- 第三方实测约7至10 W（[ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)、[Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)）。负载时Notebookcheck测得插座端68至84 W；65 W是处理器功耗设定，并非整机功耗。
+- 搭载Ryzen 7 8745HS的SER8和8845HS版一样吗？
+- 不一样。两者都是8核16线程并配Radeon 780M，但8745HS最高4.9 GHz而非5.1 GHz，且[没有NPU](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html)。Ollama和llama.cpp不依赖NPU，可以按价格取舍；本评测针对的是8845HS版。
+- 只有一个2.5GbE网口，Wi-Fi是6而非6E，四个USB-A中有两个仅为USB 2.0，没有连接外置显卡的OCuLink接口，本地大模型速度受共享内存限制。摄像头较多的Frigate方案应另配加速器。
+- SER9采用更新的Ryzen AI 9 HX 370和Radeon 890M，但[评测机型SER9](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)的32 GB LPDDR5X为板载焊接。SER8的内存可以更换。想以后升到64 GB选SER8，32 GB够用且想要新处理器选SER9。PromptQuorum没有实测过两者的模型速度。
+- 没有OCuLink接口。据[Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)，前面为USB-C（10 Gbps）、USB-A（10 Gbps）和音频口；后面为USB4（40 Gbps，支持DisplayPort和供电）、1个USB-A 10 Gbps、2个USB-A 2.0、HDMI 2.1、DisplayPort 1.4、2.5GbE和第二个音频口。
+- 不适用。这是截至2026年10月25日美国官方商店24 GB/1 TB版的标价。各国价格、税费和进口费用不同，请查看当地零售商的实时价格。
+- 模型在SER8本机运行，只要不启用云端集成，提示词、语音和摄像头画面就可以在自己的设备上处理，而不是交给云服务商。但这本身并不代表符合《个人信息保护法》等法规，摄像头场景尤其需要注意。本文不构成法律意见。
+- [Beelink官方商店SER8页面：配置与标价](https://www.bee-link.com/products/beelink-ser8-8845hs)
+- [Notebookcheck：Beelink SER8评测（接口、功耗、噪音）](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)
+- [ServeTheHome：Beelink SER8评测](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)
+- [Notebookcheck：Beelink SER9评测](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)
+- [Notebookcheck：Beelink SER10 Max发布](https://www.notebookcheck.net/SER10-Max-Beelink-releases-new-mini-PC-globally-with-10-Gbps-LAN-and-up-to-64-GB-RAM.1223653.0.html)
+- [Notebookcheck：Ryzen 7 8845HS与8745HS对比](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html)
+- [欧盟委员会：低价值包裹3欧元关税](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)
+- Beelink SER8（Ryzen 7 8845HS、Radeon 780M）的32 GB/1 TB配置能运行Home Assistant、Frigate和Ollama上的7B本地LLM（24 GB/1 TB配置的美国官方商店标价为799美元，截至2026年10月25日）。就这一具体用途而言，它是我们在本地AI迷你PC中的性价比之选，尽管Beelink此后已推出更新的SER9和SER10系列。
+- O Beelink SER8 (AMD Ryzen 7 8845HS, Radeon 780M, DDR5) é nossa escolha de custo-benefício entre os mini PCs para uma casa inteligente com IA local em 2026 — a configuração de 32 GB / 1 TB roda Home Assistant, Frigate, Whisper e um modelo 7B no Ollama em uma única máquina silenciosa; a loja oficial d
+- **Sim — compre o Beelink SER8 32 GB/1 TB (Ryzen 7 8845HS) se você quer Home Assistant, Frigate e um LLM local pequeno rodando silenciosamente em uma única máquina.** Ele roda o hub, o Frigate, o Whisper e um modelo 7B no Ollama (preço de tabela da loja oficial dos EUA: US$ 799 para a configuração de
+- Vale, se o seu objetivo é Home Assistant mais Frigate mais um LLM local 7B–8B — compre a configuração de 32 GB/1 TB (Ryzen 7 8845HS, Radeon 780M). A loja oficial da Beelink lista a configuração de 24 GB/1 TB a US$ 799 (preço de tabela da loja oficial dos EUA, em 25 de outubro de 2026; os preços no B
+- Preço: preço de tabela da loja oficial dos EUA de US$ 799 para 24 GB/1 TB (em 25 de outubro de 2026); configurações de 32 GB e 64 GB — confira o anúncio atual (varia por loja e SKU de RAM; os preços no Brasil podem variar bastante)
+- O Beelink SER8 32 GB/1 TB (Ryzen 7 8845HS) é um mini PC (a partir de US$ 799, preço de tabela da loja oficial dos EUA, 24 GB/1 TB) que roda Home Assistant, Frigate e um LLM 7B local no Ollama em uma única máquina silenciosa, sendo nossa escolha de custo-benefício para uma casa inteligente com IA loc
+- Compre o SER8 de 32 GB/1 TB (Ryzen 7 8845HS) — ele roda Home Assistant, Frigate, Whisper e um LLM 7B local em uma máquina — preço de tabela da loja oficial dos EUA: US$ 799 para 24 GB/1 TB (em 25 de outubro de 2026), 32 GB: confira o anúncio atual
+- **SIM — compre o Beelink SER8 32 GB/1 TB (Ryzen 7 8845HS, Radeon 780M) se você quer Home Assistant, Frigate e um LLM local pequeno rodando silenciosamente em uma única máquina.** Configuração recomendada: Ryzen 7 8845HS · 32 GB DDR5 · 1 TB NVMe. Melhor para: um servidor doméstico tudo em um — Home A
+- **As especificações abaixo vêm da página da Beelink e foram conferidas com as análises da [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) e do [ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-r
+- 1× USB4 (40 Gbps), 2× USB-A 10 Gbps, 2× USB-A 2.0, 1× USB-C 10 Gbps, HDMI 2.1, DP 1.4, 3.5 mm
+- US$ 799 para 24GB/1TB (loja dos EUA, em 25 de outubro de 2026); 32GB: confira o anúncio atual
+- Consumo e ruído medidos (por terceiros, não pelo PromptQuorum): a [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) registrou 7,3–8,4 W em repouso, 68–84 W na tomada sob carga, e 28,8 dB(A) em repouso / cerca de 34
+- Nossa escolha de custo-benefício para uma caixa de IA local competente: US$ 799 de preço de lista oficial (24 GB/1 TB) por uma máquina que roda um modelo 7B e toda a casa inteligente
+- Roda a 65 W sob carga e cerca de 7–10 W em repouso — barato de deixar ligado 24 horas por dia
+- Duas das quatro portas USB-A são apenas USB 2.0 e não dá para diferenciá-las visualmente, como aponta a [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)
+- [Minisforum UM890 Pro](/pt/smart-home/minisforum-um890-pro-local-ai-review) — desempenho Radeon 780M parecido, mas com duas portas 2,5GbE, Wi-Fi 6E e porta eGPU OCuLink; preços de lista oficiais de US$ 439,90 (barebone) e US$ 823,90 com 32 GB/1 TB, aparecia esgotado em 12 de dezembro de 2026.
+- [Beelink EQ14](/pt/smart-home/beelink-eq14-local-ai-review) — caixa Intel N150 só para Home Assistant e um modelo bem pequeno (preço de lista oficial de US$ 389 para 16 GB/500 GB, marcado como pré-venda em 13 de dezembro de 2026); descarte se você quer um assistente 7B.
+- [GMKtec G3 Plus](/pt/smart-home/gmktec-g3-plus-local-ai-review) — outra opção N150 com RAM expansível (US$ 329,99 na loja oficial dos EUA para 16 GB/512 GB, preço normal US$ 439,99, estoque incerto em 13 de dezembro de 2026).
+- Loja oficial da Beelink: garantia e suporte diretos do fabricante; a loja lista a configuração de 24 GB/1 TB a US$ 799 (em 25 de outubro de 2026).
+- Upgrade para 64 GB de RAM: dois módulos SO-DIMM DDR5-5600 nos dois slots do SER8. A DDR5 encareceu muito: kits novos de 2×16 GB (32 GB) apareciam por cerca de US$ 390–565 em lojas dos EUA em 13 de dezembro de 2026. Um kit de 64 GB deve custar bem mais; confira antes o preço atual.
+- https://www.amazon.com.br/s?k=64GB+DDR5+SODIMM+5600+kit
+- 64GB DDR5-5600 SO-DIMM kit
+- **Uma montagem completa realista — SER8 mais o pacote acima — custa bem mais do que apenas o preço de etiqueta do mini PC; o SER8 de 24 GB/1 TB tem preço de tabela de US$ 799 na loja oficial dos EUA (em 25 de outubro de 2026) e os acessórios somam cerca de R$ 1.950–2.700 pelos preços acima; confira 
+- EUA: as tarifas da Seção 301 sobre eletrônicos chineses continuam valendo. As tarifas "IEEPA" foram derrubadas em fevereiro de 2026, e a sobretaxa temporária da Seção 122 que as substituiu expirou em 24 de julho de 2026. A isenção "de minimis" para importações diretas de baixo valor acabou.
+- UE (afeta DE/FR): desde 1º de julho de 2026, um [imposto temporário de € 3 por item](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en) incide sobre importações diretas de até € 150, e a UE anunciou uma taxa de manuseio de
+- Resumo: confira o preço atual na loja antes de comprar; o preço do SER8 nesta página é o de lista oficial dos EUA em 25 de outubro de 2026 e é apenas indicativo.
+- **Antes de comprar, compare o preço atual do SER8 com o do GEEKOM A9 Max e dos SER9/SER10 da Beelink: se uma promoção aproximar os valores, a máquina mais completa pode compensar mais.** Preços de mini PCs mudam em épocas de promoção, então uma comparação antiga pode não valer mais.
+- SER8 ou SER9: o [SER9 avaliado pela Notebookcheck](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html) tem Ryzen AI 9 HX 370 e Radeon 890M, mas os 32 GB de LPDDR5X são soldados. O SER8 mantém dois slots SO-DIMM substituíveis.
+- A loja oficial da Beelink lista a configuração de 24 GB/1 TB (Ryzen 7 8845HS) a US$ 799 (preço de tabela da loja oficial dos EUA, em 25 de outubro de 2026; a página mostrava um preço de comparação de US$ 959). Para as configurações de 32 GB e 64 GB, confira o anúncio atual. Os preços variam por loja
+- Cerca de 7–10 W em medições de terceiros ([ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/), [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)). Sob carga, a Noteb
+- O Beelink SER8 com Ryzen 7 8745HS é igual ao 8845HS?
+- Não. Ambos têm 8 núcleos, 16 threads e Radeon 780M, mas o 8745HS chega a 4,9 GHz em vez de 5,1 GHz e [não tem NPU](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html). Ollama e llama.cpp não dependem da NPU, então compare os preços; esta análise trata da versão 8845HS.
+- Quais são as desvantagens do Beelink SER8?
+- Só uma porta 2,5GbE, Wi-Fi 6 e não 6E, duas das quatro portas USB-A limitadas a USB 2.0, sem porta OCuLink para GPU externa e velocidade dos LLMs limitada pela memória compartilhada. Com muitas câmeras no Frigate, planeje um acelerador à parte.
+- Beelink SER8 ou SER9 para IA local?
+- O SER9 tem o Ryzen AI 9 HX 370, mais novo, com Radeon 890M, mas o [SER9 avaliado](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html) traz 32 GB de LPDDR5X soldados. No SER8 dá para trocar a RAM. Escolha o SER8 se quiser chegar a 64 GB depoi
+- O Beelink SER8 tem OCuLink? Quais portas ele tem?
+- Não tem porta OCuLink. A [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) lista na frente um USB-C (10 Gbps), um USB-A (10 Gbps) e um conector de áudio; atrás, USB4 (40 Gbps, com DisplayPort e Power Delivery), um 
+- Rodar IA no SER8 mantém meus dados privados (LGPD)?
+- Os modelos rodam no próprio SER8, então prompts, voz e imagens das câmeras podem ser processados no seu equipamento, e não em um provedor de nuvem, desde que você não ative integrações na nuvem. Isso por si só não garante conformidade com a LGPD, principalmente com câmeras. Isto não é aconselhamento
+- [Loja oficial da Beelink, página do SER8: configurações e preço de lista](https://www.bee-link.com/products/beelink-ser8-8845hs)
+- [Notebookcheck: análise do Beelink SER8 (portas, consumo, ruído)](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)
+- [ServeTheHome: análise do Beelink SER8](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)
+- [Notebookcheck: análise do Beelink SER9](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)
+- [Notebookcheck: lançamento do Beelink SER10 Max](https://www.notebookcheck.net/SER10-Max-Beelink-releases-new-mini-PC-globally-with-10-Gbps-LAN-and-up-to-64-GB-RAM.1223653.0.html)
+- [Notebookcheck: Ryzen 7 8845HS vs 8745HS](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html)
+- [Comissão Europeia: imposto de € 3 em encomendas de baixo valor](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)
+- O Beelink SER8 (Ryzen 7 8845HS, Radeon 780M), na configuração de 32 GB/1 TB, roda Home Assistant, Frigate e um LLM 7B local no Ollama; a configuração de 24 GB/1 TB tem preço de tabela de US$ 799 na loja oficial dos EUA (em 25 de outubro de 2026). É nossa escolha de custo-benefício entre os mini PCs 
+- يُعد Beelink SER8 (بمعالج AMD Ryzen 7 8845HS، وRadeon 780M، وذاكرة DDR5) خيارنا من حيث القيمة مقابل السعر بين الحواسيب الصغيرة لمنزل ذكي يعمل بالذكاء الاصطناعي المحلي في 2026 — تُشغّل نسخة 32 GB / 1 TB منه Home Assistant وFrigate وWhisper ونموذجًا 7B على Ollama في جهاز واحد هادئ؛ ويُدرج متجر Beelink
+- **نعم — اشترِ Beelink SER8 بسعة 32 GB/1 TB (Ryzen 7 8845HS) إذا كنت تريد تشغيل Home Assistant وFrigate ونموذج LLM محلي صغير بهدوء في جهاز واحد.** يُشغّل المحور وFrigate وWhisper ونموذجًا 7B على Ollama (سعر القائمة الرسمي في الولايات المتحدة $799 لتكوين 24 GB/1 TB، بتاريخ 25 أكتوبر 2026؛ وبالنسبة لـ3
+- نعم، إذا كان هدفك هو Home Assistant مع Frigate مع نموذج LLM محلي بحجم 7B–8B — اشترِ تكوين 32 GB/1 TB (Ryzen 7 8845HS، Radeon 780M). ويُدرج متجر Beelink الرسمي تكوين 24 GB/1 TB بسعر $799 (سعر القائمة الرسمي في متجر الولايات المتحدة، بتاريخ 25 أكتوبر 2026؛ وقد تختلف الأسعار في بلدك)؛ أما تكوينات 32 GB
+- السعر: سعر القائمة الرسمي في الولايات المتحدة $799 لتكوين 24 GB/1 TB (بتاريخ 25 أكتوبر 2026)؛ أما تكوينات 32 GB و64 GB فراجع الإعلان الحالي (يختلف حسب البائع وسعة الذاكرة، وقد تختلف الأسعار في بلدك)
+- Beelink SER8 بسعة 32 GB/1 TB (Ryzen 7 8845HS) حاسوب صغير (يبدأ من $799 سعر القائمة الرسمي في الولايات المتحدة، 24 GB/1 TB) يُشغّل Home Assistant وFrigate ونموذج LLM 7B محلي على Ollama في جهاز واحد هادئ، ما يجعله خيارنا من حيث القيمة لمنزل ذكي بذكاء اصطناعي محلي في 2026.
+- اشترِ SER8 بسعة 32 GB/1 TB (Ryzen 7 8845HS) — يُشغّل Home Assistant وFrigate وWhisper ونموذج LLM 7B محلي في جهاز واحد — سعر القائمة الرسمي في الولايات المتحدة $799 لتكوين 24 GB/1 TB (بتاريخ 25 أكتوبر 2026)، أما 32 GB فراجع الإعلان الحالي
+- **نعم — اشترِ Beelink SER8 بسعة 32 GB/1 TB (Ryzen 7 8845HS، Radeon 780M) إذا كنت تريد تشغيل Home Assistant وFrigate ونموذج LLM محلي صغير بهدوء في جهاز واحد.** التكوين الموصى به: Ryzen 7 8845HS · 32 GB DDR5 · 1 TB NVMe. الأفضل لـ: خادم منزلي متكامل — يجمع بين Home Assistant وOllama وWhisper وFrigate 
+- **المواصفات أدناه من صفحة Beelink وقورنت بمراجعتي [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) و[ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)؛ والسعر هو س
+- 1× USB4 (40 Gbps)، 2× USB-A 10Gbps، 2× USB-A 2.0، 1× USB-C 10Gbps، HDMI 2.1، DP 1.4، 3.5mm
+- $799 لتكوين 24GB/1TB (متجر الولايات المتحدة، بتاريخ 25 أكتوبر 2026)؛ أما 32GB فراجع الإعلان الحالي
+- الطاقة والضجيج المقاسان (من جهات خارجية وليس من PromptQuorum): سجّلت [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) استهلاك 7.3–8.4 W عند الخمول و68–84 W من المقبس تحت الحِمل، و28.8 dB(A) عند الخمول ونحو 34.6 dB
+- خيارنا من حيث القيمة مقابل السعر لجهاز ذكاء اصطناعي محلي قادر: السعر الرسمي $799 (24 GB/1 TB) لجهاز يشغّل نموذج 7B ومنظومة المنزل الذكي كاملة
+- يعمل عند 65 واط تحت الحِمل ونحو 7–10 واط في وضع الخمول — رخيص لتركه يعمل على مدار الساعة
+- منفذان من منافذ USB-A الأربعة يعملان بمعيار USB 2.0 فقط ولا يمكن تمييزهما بالنظر، كما تشير [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)
+- خيار القيمة: HA + نموذج 7B
+- [Minisforum UM890 Pro](/ar/smart-home/minisforum-um890-pro-local-ai-review) — أداء Radeon 780M مشابه، مع منفذي 2.5GbE وWi-Fi 6E ومنفذ OCuLink لبطاقة رسوميات خارجية؛ السعر الرسمي $439.90 دون تجهيزات و$823.90 مع 32 GB/1 TB، وكان معروضاً كنافد بتاريخ 12 ديسمبر 2026.
+- [Beelink EQ14](/ar/smart-home/beelink-eq14-local-ai-review) — جهاز Intel N150 لتشغيل Home Assistant ونموذج صغير جداً فقط (السعر الرسمي $389 لتكوين 16 GB/500 GB، ومُصنَّف كطلب مسبق بتاريخ 13 ديسمبر 2026)؛ تجاوزه إذا أردت مساعداً بحجم 7B.
+- [GMKtec G3 Plus](/ar/smart-home/gmktec-g3-plus-local-ai-review) — خيار N150 آخر بذاكرة قابلة للترقية ($329.99 في المتجر الأمريكي الرسمي لتكوين 16 GB/512 GB، السعر المعتاد $439.99، وحالة المخزون غير واضحة بتاريخ 13 ديسمبر 2026).
+- متجر Beelink الرسمي: ضمان ودعم مباشران من الشركة المصنّعة؛ ويُدرج المتجر تكوين 24 GB/1 TB بسعر $799 (بتاريخ 25 أكتوبر 2026).
+- ترقية الذاكرة إلى 64 GB: وحدتا DDR5-5600 SO-DIMM في منفذي SER8. ارتفعت أسعار DDR5 بشدة، إذ عُرضت أطقم 2×16 GB (32 GB) الجديدة بنحو $390–565 لدى متاجر أمريكية بتاريخ 13 ديسمبر 2026. وسيكلّف طقم 64 GB أكثر بكثير، فتحقق من السعر الحالي أولاً.
+- https://www.amazon.com/s?k=64GB+DDR5+SODIMM+5600+kit
+- 64GB DDR5-5600 SO-DIMM kit
+- **يقترب إعداد كامل واقعي — SER8 مضافًا إليه الحزمة أعلاه — من $1,009–1,074 (باستخدام سعر القائمة الرسمي $799 لجهاز SER8 بسعة 24 GB/1 TB، بتاريخ 25 أكتوبر 2026)، لا سعر ملصق الحاسوب الصغير وحده.**
+- الولايات المتحدة: لا تزال رسوم Section 301 على الإلكترونيات الصينية سارية. أُلغيت رسوم "IEEPA" في فبراير 2026، وانتهى العمل بالرسم المؤقت Section 122 الذي حل محلها في 24 يوليو 2026. كما انتهى إعفاء "de minimis" للواردات المباشرة منخفضة القيمة.
+- الاتحاد الأوروبي (يؤثر على DE/FR): منذ 01.07.2026 يسري [رسم جمركي مؤقت قدره 3 يورو لكل سلعة](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en) على الواردات المباشرة حتى 150 يورو، وأعلن الاتحاد رسم مناولة قدره 2 يورو بدءاً
+- الخلاصة: تحقق من السعر الحالي لدى البائع قبل الشراء؛ فسعر SER8 في هذه الصفحة هو سعر القائمة الرسمي في الولايات المتحدة بتاريخ 25 أكتوبر 2026 وهو إرشادي فقط.
+- **قبل الشراء، قارن السعر الحالي لجهاز SER8 بسعر GEEKOM A9 Max وأجهزة SER9/SER10 من Beelink؛ فإذا قرّبت التخفيضات الأسعار فقد يكون الجهاز الأعلى مواصفات أفضل صفقة.** تتغير أسعار أجهزة mini PC مع مواسم التخفيضات، لذا قد لا تبقى المقارنة القديمة صحيحة.
+- SER8 أم SER9: يأتي [SER9 الذي راجعته Notebookcheck](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html) بمعالج Ryzen AI 9 HX 370 ورسوميات Radeon 890M، لكن ذاكرته 32 GB من LPDDR5X ملحومة. أما SER8 فيحتفظ بمنفذي SO-DIMM قابلين للاستبدال.
+- يُدرج متجر Beelink الرسمي تكوين 24 GB/1 TB (Ryzen 7 8845HS) بسعر $799 (سعر القائمة الرسمي في متجر الولايات المتحدة، بتاريخ 25 أكتوبر 2026؛ وكان يعرض سعر مقارنة قدره $959). أما تكوينات 32 GB و64 GB فراجع الإعلان الحالي؛ وقد تختلف الأسعار في بلدك عن أسعار القائمة الأمريكية. تختلف الأسعار حسب البائع وت
+- ما استهلاك SER8 للطاقة عند الخمول؟
+- نحو 7–10 W بحسب قياسات خارجية ([ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)، [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)). وتحت الحِمل قاست Notebookchec
+- هل SER8 بمعالج Ryzen 7 8745HS هو نفسه إصدار 8845HS؟
+- لا. كلاهما بـ8 أنوية و16 خيطاً ورسوميات Radeon 780M، لكن 8745HS يصل إلى 4.9 GHz بدلاً من 5.1 GHz و[لا يحتوي على NPU](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html). لا يعتمد Ollama وllama.cpp على NPU، فقارن الأسعار، علماً أن هذه المراجعة تخص إصدار 8845HS.
+- منفذ 2.5GbE واحد، وWi-Fi 6 لا 6E، ومنفذان من USB-A بمعيار USB 2.0 فقط، ولا يوجد منفذ OCuLink لبطاقة رسوميات خارجية، وسرعة النماذج المحلية محدودة بالذاكرة المشتركة. ومع كاميرات كثيرة في Frigate خطط لمسرّع منفصل.
+- أيهما أفضل للذكاء الاصطناعي المحلي: SER8 أم SER9؟
+- يأتي SER9 بمعالج أحدث Ryzen AI 9 HX 370 ورسوميات Radeon 890M، لكن [طراز SER9 المُراجَع](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html) ذاكرته 32 GB من LPDDR5X ملحومة. ويمكنك استبدال ذاكرة SER8. اختر SER8 إن أردت 64 GB لاحقاً، وSER9 إن ك
+- هل في SER8 منفذ OCuLink، وما منافذه؟
+- لا يوجد منفذ OCuLink. تذكر [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) في الأمام USB-C (10 Gbps) وUSB-A (10 Gbps) ومنفذ صوت، وفي الخلف USB4 (40 Gbps مع DisplayPort وPower Delivery) وUSB-A واحداً بسرعة 10 Gbps
+- هل سعر $799 ينطبق خارج الولايات المتحدة؟
+- لا. هو سعر القائمة في المتجر الأمريكي الرسمي لتكوين 24 GB/1 TB بتاريخ 25 أكتوبر 2026. تختلف الأسعار والضرائب ورسوم الاستيراد من بلد لآخر، فتحقق من السعر الحالي لدى متجر محلي.
+- هل يبقي تشغيل الذكاء الاصطناعي على SER8 بياناتي خاصة؟
+- تعمل النماذج على الجهاز نفسه، فيمكن معالجة الأوامر والصوت وصور الكاميرات على جهازك بدلاً من مزوّد سحابي، ما دمت لا تفعّل التكاملات السحابية. وهذا وحده لا يجعل الإعداد متوافقاً مع أنظمة حماية البيانات مثل PDPL، خصوصاً مع الكاميرات. هذا ليس استشارة قانونية.
+- [صفحة SER8 في متجر Beelink الرسمي: التكوينات وسعر القائمة](https://www.bee-link.com/products/beelink-ser8-8845hs)
+- [Notebookcheck: مراجعة Beelink SER8 (المنافذ والطاقة والضجيج)](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)
+- [ServeTheHome: مراجعة Beelink SER8](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)
+- [Notebookcheck: مراجعة Beelink SER9](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)
+- [Notebookcheck: إطلاق Beelink SER10 Max](https://www.notebookcheck.net/SER10-Max-Beelink-releases-new-mini-PC-globally-with-10-Gbps-LAN-and-up-to-64-GB-RAM.1223653.0.html)
+- [Notebookcheck: مقارنة Ryzen 7 8845HS و8745HS](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html)
+- [المفوضية الأوروبية: رسم 3 يورو على الطرود منخفضة القيمة](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)
+- يُشغّل تكوين 32 GB/1 TB من Beelink SER8 (Ryzen 7 8845HS، Radeon 780M) تطبيق Home Assistant وFrigate ونموذج LLM 7B محلي على Ollama (سعر القائمة الرسمي في متجر الولايات المتحدة لتكوين 24 GB/1 TB هو $799، بتاريخ 25 أكتوبر 2026). إنه خيارنا من حيث القيمة بين الحواسيب الصغيرة للذكاء الاصطناعي المحلي لهذه
+- Beelink SER8(AMD Ryzen 7 8845HS, Radeon 780M, DDR5)은 2026년 로컬 AI 스마트홈용으로 저희가 가성비를 기준으로 고른 미니 PC입니다. 32 GB / 1 TB 구성은 Home Assistant, Frigate, Whisper, 그리고 Ollama의 7B 모델을 조용한 기기 한 대에서 실행하며, Beelink 공식 스토어는 24 GB / 1 TB 구성을 정가 $799(미국 공식 스토어 정가, 2026년 10월 25일 기준, 국내 가격은 다를 수 있습니다)로 게시하고 있으며, 32 GB 구성은
+- **네 — Home Assistant, Frigate, 소형 로컬 LLM을 조용한 기기 한 대에서 실행하고 싶다면 Beelink SER8 32 GB/1 TB(Ryzen 7 8845HS)를 구매하세요.** 허브, Frigate, Whisper, 그리고 Ollama의 7B 모델을 실행할 수 있으며(미국 공식 스토어 정가는 24 GB/1 TB 구성 기준 $799, 2026년 10월 25일 기준, 32 GB는 현재 판매 페이지 확인), 거의 같은 스마트홈 작업을 GEEKOM A9 Max 정가($1,299~1,599)의 절반에서 5분의 3 
+- 네, 목표가 Home Assistant + Frigate + 로컬 7B~8B LLM이라면 32 GB/1 TB 구성(Ryzen 7 8845HS, Radeon 780M)을 구매하세요. Beelink 공식 스토어는 24 GB/1 TB 구성을 정가 $799(미국 공식 스토어 정가, 2026년 10월 25일 기준, 국내 가격은 다를 수 있습니다)로 게시하고 있으며, 32 GB 구성은 현재 판매 페이지를 확인하세요. 7B 모델은 여유롭게 실행되고, 13B~14B는 4비트로 불러올 수 있지만 느려지며, 그 이상은 빠듯해집니다. 14B 모델을 "
+- 가격: 미국 공식 스토어 정가는 24 GB/1 TB 구성 기준 $799(2026년 10월 25일 기준); 32 GB 및 64 GB 구성은 현재 판매 페이지 확인(판매처와 RAM 사양에 따라 다르며 국내 가격은 다를 수 있음)
+- Beelink SER8 32 GB/1 TB(Ryzen 7 8845HS)는 (미국 공식 스토어 정가 $799부터, 24 GB/1 TB) 미니 PC로, Home Assistant, Frigate, 그리고 Ollama의 7B 로컬 LLM을 조용한 기기 한 대에서 실행할 수 있어 2026년 로컬 AI 스마트홈용으로 저희가 가성비를 기준으로 고른 선택입니다.
+- 32 GB/1 TB SER8(Ryzen 7 8845HS)을 구매하세요 — Home Assistant, Frigate, Whisper, 로컬 7B LLM을 기기 한 대에서 실행할 수 있습니다(미국 공식 스토어 정가는 24 GB/1 TB 기준 $799, 2026년 10월 25일 기준, 32 GB는 현재 판매 페이지 확인)
+- **네 — Home Assistant, Frigate, 소형 로컬 LLM을 조용한 기기 한 대에서 실행하고 싶다면 Beelink SER8 32 GB/1 TB(Ryzen 7 8845HS, Radeon 780M)를 구매하세요.** 추천 구성: Ryzen 7 8845HS · 32 GB DDR5 · 1 TB NVMe. 최적: Home Assistant, Ollama, Whisper, Frigate를 함께 실행하는 올인원 홈 서버로, 7B 어시스턴트는 여유롭고 13B~14B는 사용 가능하지만 느립니다.\n\n현재 가격: 실시간 가격을 확인하
+- **아래 사양은 Beelink 상품 정보를 [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) 및 [ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/) 리뷰와 대조한 것이며, 가격은 2026년 10월 25일 기준 공식 
+- 1× USB4(40 Gbps), 2× USB-A 10 Gbps, 2× USB-A 2.0, 1× USB-C 10 Gbps, HDMI 2.1, DP 1.4, 3.5mm
+- 24GB/1TB 기준 $799(미국 스토어, 2026년 10월 25일 기준); 32GB는 현재 판매 페이지 확인
+- 전력과 소음 실측치(PromptQuorum이 아닌 제3자 측정): [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)는 유휴 7.3–8.4 W, 부하 시 콘센트 기준 68–84 W, 유휴 28.8 dB(A), 부하 약 34.6 dB(A)를 기록했고 [ServeTheHome](https://www.servethehome.com/beelink-se
+- 가성비를 기준으로 한 저희의 로컬 AI 박스 추천 — 공식 정가 $799(24 GB/1 TB)로 7B 모델과 스마트홈 전체를 구동하는 장비
+- 부하 시 65 W, 유휴 시 약 7~10 W로 동작 — 24시간 켜두어도 저렴함
+- USB-A 포트 4개 중 2개는 USB 2.0 전용이며 겉으로 구분할 수 없습니다([Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html) 지적)
+- [Minisforum UM890 Pro](/ko/smart-home/minisforum-um890-pro-local-ai-review) — Radeon 780M 성능은 비슷하지만 2.5GbE 2개, Wi-Fi 6E, OCuLink eGPU 포트가 추가됩니다. 공식 정가는 베어본 $439.90, 32 GB/1 TB $823.90이며 2026년 12월 12일 기준 품절로 표시되었습니다.
+- [Beelink EQ14](/ko/smart-home/beelink-eq14-local-ai-review) — Home Assistant와 아주 작은 모델만 돌리는 Intel N150 장비입니다(16 GB/500 GB 공식 정가 $389, 2026년 12월 13일 기준 예약 주문 표시). 7B 어시스턴트가 필요하면 제외하십시오.
+- [GMKtec G3 Plus](/ko/smart-home/gmktec-g3-plus-local-ai-review) — RAM을 업그레이드할 수 있는 또 다른 N150 장비입니다(미국 공식 스토어 16 GB/512 GB $329.99, 정상가 $439.99, 2026년 12월 13일 기준 재고 상태 불분명).
+- Beelink 공식 스토어: 제조사의 직접 보증과 지원; 24 GB/1 TB 구성을 $799로 게시(2026년 10월 25일 기준).
+- RAM 64 GB 업그레이드: SER8의 슬롯 두 개에 DDR5-5600 SO-DIMM 두 개를 장착합니다. DDR5 가격이 크게 올라 2026년 12월 13일 기준 미국 판매처의 새 2×16 GB(32 GB) 키트는 약 $390–565였습니다. 64 GB 키트는 훨씬 비쌀 수 있으므로 먼저 실시간 가격을 확인하십시오.
+- https://www.amazon.com/s?k=64GB+DDR5+SODIMM+5600+kit
+- 64GB DDR5-5600 SO-DIMM kit
+- **현실적인 전체 구축 — SER8에 위 번들을 더하면 — 미니 PC 자체 가격표뿐 아니라 번들 전체의 현재 가격을 합산해야 합니다(SER8은 미국 공식 스토어 정가 $799, 24 GB/1 TB, 2026년 10월 25일 기준; 액세서리는 약 29만~38만 원; 각 항목의 현재 가격을 확인하세요).**
+- 미국: 중국산 전자제품에 대한 Section 301 관세는 계속 적용됩니다. "IEEPA" 관세는 2026년 2월에 무효 판결을 받았고, 이를 대신한 한시적 Section 122 추가 관세는 2026년 7월 24일에 만료되었습니다. 소액 직수입에 대한 면세(de minimis)는 종료되었습니다.
+- EU(DE/FR에 영향): 2026년 7월 1일부터 150유로 이하 직수입품에는 한시적으로 [품목당 3유로의 관세](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)가 부과되며, EU는 2026년 11월 1일부터 2유로의 처리 수수료를 예고했습니다.
+- 결론: 구매 전에 판매처의 현재 가격을 확인하십시오. 이 페이지의 SER8 가격은 2026년 10월 25일 기준 미국 공식 스토어 정가이며 참고용입니다.
+- **구매 전에 SER8의 실시간 가격을 GEEKOM A9 Max 및 Beelink의 SER9/SER10과 비교하십시오. 할인으로 가격이 가까워지면 사양이 높은 기기가 더 나은 선택일 수 있습니다.** 미니 PC 가격은 할인 행사에 따라 움직이므로 예전 비교는 더 이상 맞지 않을 수 있습니다.
+- SER8와 SER9: [Notebookcheck가 리뷰한 SER9](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)는 Ryzen AI 9 HX 370과 Radeon 890M을 탑재하지만 32 GB LPDDR5X가 온보드 납땜 방식입니다. SER8는 교체 가능한 SO-DIMM 슬롯 두 개를 유지합니다.
+- Beelink 공식 스토어는 24 GB/1 TB 구성(Ryzen 7 8845HS)을 정가 $799로 게시하고 있습니다(미국 공식 스토어 정가, 2026년 10월 25일 기준, 비교 가격 $959가 함께 표시됨). 32 GB 및 64 GB 구성은 현재 판매 페이지를 확인하세요. 국내 가격은 미국 정가와 다를 수 있습니다. 가격은 판매처에 따라 다르며 자주 변동하므로, 이 수치에 의존하기보다 구매 전 실시간 가격을 확인하세요.
+- 제3자 실측 기준 약 7–10 W입니다([ServeTheHome](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/), [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)). 부하 시 Notebookcheck는 콘센트 기준 68–84 W를 측정
+- Ryzen 7 8745HS SER8는 8845HS 모델과 같습니까?
+- 아닙니다. 둘 다 8코어 16스레드에 Radeon 780M을 갖췄지만 8745HS는 부스트가 5.1 GHz가 아닌 4.9 GHz이고 [NPU가 없습니다](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html). Ollama와 llama.cpp는 NPU에 의존하지 않으므로 가격을 비교하십시오. 다만 본 리뷰는 8845HS 모델을 다룹니다.
+- 2.5GbE 포트가 하나뿐이고, Wi-Fi는 6E가 아닌 6이며, USB-A 4개 중 2개가 USB 2.0이고, 외장 GPU용 OCuLink 포트가 없으며, 공유 메모리 때문에 로컬 LLM 속도에 한계가 있습니다. Frigate 카메라가 많다면 별도 가속기를 준비하십시오.
+- 로컬 AI에는 SER8와 SER9 중 무엇이 낫습니까?
+- SER9는 더 새로운 Ryzen AI 9 HX 370과 Radeon 890M을 갖췄지만 [리뷰된 SER9](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)의 32 GB LPDDR5X는 납땜 방식입니다. SER8는 RAM을 교체할 수 있습니다. 나중에 64 GB로 늘리려면 SER8, 32 GB로 충분하고 새 프로세서를 원하면 SER9를 선택하십시오. PromptQuorum은 두 기기의 
+- SER8에 OCuLink가 있습니까? 포트 구성은 어떻습니까?
+- OCuLink 포트는 없습니다. [Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)에 따르면 전면에 USB-C(10 Gbps), USB-A(10 Gbps), 오디오 단자가 있고 후면에 USB4(40 Gbps, DisplayPort 및 Power Delivery 지원), USB-A 10 Gbps 1개, USB-A 2.0 2개, HDMI 2.1, 
+- 아닙니다. 2026년 10월 25일 기준 미국 공식 스토어의 24 GB/1 TB 구성 정가입니다. 가격, 세금, 수입 비용은 국가마다 다르므로 국내 판매처의 실시간 가격을 확인하십시오.
+- SER8에서 AI를 실행하면 데이터가 비공개로 유지됩니까?
+- 모델이 SER8 자체에서 실행되므로 클라우드 연동을 켜지 않으면 프롬프트, 음성, 카메라 영상을 클라우드 업체가 아닌 본인 기기에서 처리할 수 있습니다. 다만 이것만으로 개인정보 보호법 준수가 보장되지는 않으며 특히 카메라는 별도 규정을 확인해야 합니다. 법률 자문이 아닙니다.
+- [Beelink 공식 스토어 SER8 페이지 — 구성 및 정가](https://www.bee-link.com/products/beelink-ser8-8845hs)
+- [Notebookcheck — Beelink SER8 리뷰(포트, 전력, 소음)](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html)
+- [ServeTheHome — Beelink SER8 리뷰](https://www.servethehome.com/beelink-ser8-review-amd-ryzen-7-8845hs-powered-mini-pc/)
+- [Notebookcheck — Beelink SER9 리뷰](https://www.notebookcheck.net/Beelink-SER9-review-AMD-Zen-5-makes-this-mini-PC-faster-than-ever.916939.0.html)
+- [Notebookcheck — Beelink SER10 Max 출시](https://www.notebookcheck.net/SER10-Max-Beelink-releases-new-mini-PC-globally-with-10-Gbps-LAN-and-up-to-64-GB-RAM.1223653.0.html)
+- [Notebookcheck — Ryzen 7 8845HS와 8745HS 비교](https://www.notebookcheck.net/R7-8845HS-vs-R7-8745HS_16399_19649.247596.0.html)
+- [유럽연합 집행위원회 — 소액 소포 3유로 관세](https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en)
+- Beelink SER8(Ryzen 7 8845HS, Radeon 780M)의 32 GB/1 TB 구성은 Home Assistant, Frigate, 그리고 Ollama의 7B 로컬 LLM을 실행합니다(24 GB/1 TB 구성의 미국 공식 스토어 정가는 $799, 2026년 10월 25일 기준). 이 구체적인 용도에서는 로컬 AI 미니 PC 가운데 저희의 가성비 추천이지만, Beelink는 이후 더 새로운 SER9 및 SER10 시리즈를 출시했습니다.
