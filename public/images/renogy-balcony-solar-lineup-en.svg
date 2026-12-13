@@ -1,0 +1,20 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description rdf:about=""><dc:creator>PromptQuorum</dc:creator><dc:rights>© 2026 PromptQuorum. All rights reserved.</dc:rights><dc:source>https://www.promptquorum.com</dc:source></rdf:Description></rdf:RDF></metadata>
+  <rect width="800" height="450" fill="#FFFFFF"/>
+  <text x="400" y="35" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="700" fill="#1C1B1F" text-anchor="middle">Renogy Home Solar by Country</text>
+  <rect x="50" y="110" width="216" height="190" rx="8" fill="#E6F4EA" stroke="#34A853" stroke-width="2"/>
+  <text x="158" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1C1B1F" text-anchor="middle">Germany</text>
+  <text x="158" y="190" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">Balcony sets</text>
+  <text x="158" y="212" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">Renogy x NEP</text>
+  <text x="158" y="234" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">800 W microinverter</text>
+  <rect x="292" y="110" width="216" height="190" rx="8" fill="#E6F4EA" stroke="#34A853" stroke-width="2"/>
+  <text x="400" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1C1B1F" text-anchor="middle">United Kingdom</text>
+  <text x="400" y="190" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">Plug-In Solar 2400</text>
+  <text x="400" y="212" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">2.4 kWh battery</text>
+  <text x="400" y="234" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">Electrician wiring</text>
+  <rect x="534" y="110" width="216" height="190" rx="8" fill="#F7F6F3" stroke="#79747E" stroke-width="1"/>
+  <text x="642" y="150" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1C1B1F" text-anchor="middle">United States</text>
+  <text x="642" y="190" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">800W 12V kit</text>
+  <text x="642" y="212" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">3.6 kWh battery</text>
+  <text x="642" y="234" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">Off-grid, 12 V DC</text>
+  <text x="400" y="425" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#49454F" text-anchor="middle">PromptQuorum has not tested these products.</text>
+<text x="792" y="445" font-family="system-ui,sans-serif" font-size="9" fill="#BBBBBB" text-anchor="end">promptquorum.com</text></svg>
