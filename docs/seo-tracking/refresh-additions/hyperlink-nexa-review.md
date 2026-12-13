@@ -1,0 +1,888 @@
+
+## 2026-12-13 (vs origin/main)
+- Hyperlink ([hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/), archived copy) is a desktop app from Nexa AI that indexed files on your own computer and answered questions about them in plain language, citing the file each answer came from. It can no longer be 
+- Hyperlink by Nexa AI is no longer downloadable from official channels. What the local AI file search app did, its last release and alternatives.
+- Hyperlink (Nexa AI) review: official download channels are gone, last release was 1.1.1 on December 12, 2025. What it did and what to use instead.
+- **Hyperlink ([hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/), archived copy) is Nexa AI\'s closed-source local AI file search app, and it is no longer downloadable from the official channels.** When PromptQuorum looked on December 13, 2026, the product doma
+- Hyperlink is a closed-source desktop app from Nexa AI that answered questions about your local files with citations. Nexa AI stated it was free, but official download channels no longer work and the last listed release is from December 12, 2025.
+- No longer downloadable from the official site or the Microsoft Store, as of December 13, 2026
+- Last release: 1.1.1 on December 12, 2025, so no update for more than six months
+- Indexed PDF, Word, Markdown, text, PowerPoint, PNG and JPEG files on your own computer
+- Answered in natural language with citations back to the source file
+- Stated as free for personal and workspace use, with no signup required (archived site)
+- Alternatives that can be downloaded: SurfSense, AnythingLLM, LM Studio
+- Can You Still Download Hyperlink?
+- Hyperlink was Nexa AI\'s free, closed-source desktop app for asking questions about local files with citations; it can no longer be downloaded from official channels.
+- Think of it as a private search engine for your own documents and images that answered in plain language. The app is not offered for download any more, so for a new setup you need a different tool.
+- Official channels are gone: the product domain no longer resolves and the Microsoft Store catalog lists the product as not available.
+- Last release: version 1.1.1 on December 12, 2025, according to the official changelog.
+- Indexed documents, presentations and images locally and answered with citations to the source file.
+- The archived site listed macOS (Apple Silicon), Windows x64 and Windows on ARM (Snapdragon) downloads.
+- Closed-source (proprietary), with no public source code repository.
+- Nexa AI is now part of Qualcomm; neither company\'s announcement we read mentions Hyperlink.
+- Hyperlink has had no update since December 12, 2025 and can no longer be downloaded from official channels. In our assessment it is likely no longer maintained, so do not rely on it for new work.
+- Hyperlink is closed-source, and PromptQuorum has not tested it. Statements about what the app did come from Nexa AI\'s archived site, privacy policy and changelog and from NVIDIA\'s announcement.
+- **According to Nexa AI, while it was available: Hyperlink is a desktop application that turns the files already on your computer into a searchable, question-answerable knowledge base — without uploading any of them anywhere.** It indexes PDFs, notes, screenshots, and presentation slides, then lets y
+- The product has no public source code repository, so readers cannot rebuild it from source now that the installers are no longer offered. Its terms of service also prohibit reverse engineering.
+- **Hyperlink was developed by Nexa AI, a company that became a Qualcomm company in March 2026.** Before the acquisition, Nexa AI built on-device AI infrastructure including the NexaSDK toolkit and small-model tooling for running AI locally on phones, laptops, and other edge devices.
+- Qualcomm\'s developer blog states that Qualcomm acquired Nexa AI in 2026, and the former Nexa team now builds GenieX, an open-source runtime for Qualcomm devices. The nexa.ai address now redirects to Qualcomm AI Hub.
+- Neither page mentions Hyperlink, and PromptQuorum found no official statement on why the app was withdrawn or whether it will return. The Internet Archive shows the product site still online on March 12, 2026 and returning an error page from March 21, 2026.
+- This is what Nexa AI documented for Hyperlink while it was available. The last release was 1.1.1.
+- **Focused search** — @folder and @document limited a question to the sources you picked.
+- **Hardware acceleration** — NVIDIA reported up to 3x faster indexing and 2x faster model inference on RTX AI PCs, measured on an RTX 5090 with a test dataset.
+- These are workflows Nexa AI itself documented as intended use cases while the app was available, not hypothetical scenarios.
+- Can You Still Download Hyperlink?
+- **No, not from any official channel PromptQuorum checked on December 13, 2026.** The changelog ends at version 1.1.1 of December 12, 2025, and no shutdown notice was found.
+- The domain does not resolve
+- The download server used by the old site refuses access
+- The store catalog reports the product as not available
+- Redirects to Qualcomm AI Hub, which does not mention Hyperlink
+- Avoid installers from mirror or download sites: you cannot check them against an official source. If you already have Hyperlink installed, PromptQuorum has not tested whether it still works or can still download models.
+- **Nexa AI stated that everything in Hyperlink was free for personal and workspace use.** The archived FAQ added that optional Pro or Enterprise features might come later, clearly labelled, and that existing features would stay free. PromptQuorum found no price list for a paid tier.
+- Stated as free in the archived FAQ; the app is no longer offered
+- Closed-source; no public repository
+- The archived site said no signup was required
+- With no public license file, "proprietary" is our classification. The archived terms of service are dated July 25, 2025.
+- **These were Nexa AI\'s published requirements, taken from the archived product site.** They matter only if you still have an installer or a working installation.
+- Windows, NVIDIA RTX 20 or newer
+- Windows, AMD Radeon (comparable)
+- Windows, listed AMD Ryzen AI chips
+- Windows on ARM, Snapdragon X Elite
+- Windows without dedicated GPU
+- The same archived page was inconsistent: its FAQ marked Intel integrated graphics and Snapdragon as fully supported, while the download menu said Intel iGPU support was coming and labelled the Windows ARM build "chat only", with file search coming later.
+- Because the app is no longer offered, the question is mainly what to do now.
+- You already have Hyperlink installed
+- Keep your original files where they are; do not treat the app\'s index as your only copy of anything
+- Expect no fixes or security updates: the last listed release is from December 2025
+- Set up a replacement before you depend on answers from it for important work
+- You are looking for such an app now
+- Choose a tool that is still being released, such as SurfSense or AnythingLLM
+- Prefer open source if you want to keep a buildable copy when a vendor stops
+- Test it on a small folder first and check that the citations point to the right passages
+- These are local options for asking questions about your own files. PromptQuorum has not tested any of them as a drop-in replacement for Hyperlink; see the [Local LLM Software Directory](/directory) for more.
+- **[SurfSense](https://github.com/MODSetter/SurfSense)** — an open-source (Apache-2.0) desktop app with cited answers and a local or remote model of your choice; latest release v2.4.0 on November 24, 2026. See the [SurfSense review](/power-local-llm/surfsense-review).
+- **[Khoj](https://khoj.dev)** — an open-source, self-hostable "AI second brain" with very similar positioning to Hyperlink (search and chat with your own documents and notes), but open-source rather than closed. See the [Khoj review](/power-local-llm/khoj-ai-second-brain-review). Its repository\'s la
+- **[AnythingLLM](https://anythingllm.com)** — an open-source desktop and self-hosted app for chatting with your own documents. See the [AnythingLLM review](/power-local-llm/anythingllm-review).
+- **[LM Studio](https://lmstudio.ai/docs/app/basics/rag)** — a closed-source desktop app for running local models that lets you attach PDF, DOCX and TXT files to a chat; it is not a folder indexer. See the [LM Studio review](/power-local-llm/lm-studio-review).
+- Khoj, PrivateGPT, Quivr, AnythingLLM and SurfSense publish their source code; LM Studio does not. An open repository lets you keep and build a copy even if a project stops.
+- Unlike most tools in this directory, Hyperlink has no public source code repository. It is proprietary software from Nexa AI that was offered at no charge, but it could not be audited, self-built or forked like an MIT or Apache project.
+- The "up to 3x faster indexing" and "up to 2x faster inference" figures come from NVIDIA\'s announcement of November 12, 2025 and a benchmark on an RTX 5090. They were never a guarantee for other hardware or file sets.
+- Mistake 3: Downloading Hyperlink from a third-party site
+- Older listings and articles still describe Hyperlink as a free download. An installer from a mirror cannot be checked against an official release, so do not run it on a machine that holds private files.
+- Nexa AI also built NexaSDK, and the former team now builds GenieX at Qualcomm. Those are developer tools, not the Hyperlink file search app, and their availability says nothing about Hyperlink.
+- Hyperlink is a closed-source desktop app from Nexa AI that indexed local documents and images and answered natural-language questions about them with citations. It is no longer offered for download.
+- Can I still download Hyperlink?
+- Not from the official channels. On December 13, 2026 the domain hyperlink.nexa.ai did not resolve, the installer links refused access and the Microsoft Store catalog reported the product as not available.
+- Nexa AI stated on its site that everything in the app was free for personal and workspace use. That offer can no longer be taken up through official channels.
+- No. Hyperlink is closed-source, proprietary software with no public repository.
+- What were the system requirements?
+- Per the archived site: an Apple Silicon Mac with 16 GB RAM, or Windows with an NVIDIA RTX or comparable AMD GPU with 8 GB of video memory. Windows PCs without a dedicated GPU needed 32 GB RAM.
+- Did Hyperlink upload my files to the cloud?
+- Nexa AI\'s privacy policy said file contents, queries and embeddings stayed on your device, while the app version was sent for update checks and anonymised debug logs could be sent. PromptQuorum has not verified this.
+- Nexa AI built it. Qualcomm acquired Nexa AI in 2026. The Qualcomm and Nexa announcements we read do not say who, if anyone, maintains Hyperlink.
+- Is Hyperlink still maintained?
+- There is no sign of it. The last release in the official changelog is version 1.1.1 of December 12, 2025, and the official site is offline. No shutdown announcement was found.
+- How did you use Hyperlink?
+- You installed the app and connected local folders, which it indexed automatically. Then you asked questions in plain language and could narrow them with @folder or @document.
+- What file types did Hyperlink support?
+- According to the archived FAQ: PDF, Word (.docx), Markdown, plain text, PowerPoint (.pptx) and PNG or JPEG images.
+- How much faster was Hyperlink on an NVIDIA RTX GPU?
+- NVIDIA reported up to 3x faster indexing and 2x faster model inference, with a 1 GB folder going from almost 15 minutes to 4-5 minutes on an RTX 5090. These are vendor figures, not PromptQuorum tests.
+- What is the best alternative to Hyperlink?
+- It depends on your setup. SurfSense and AnythingLLM are open-source desktop apps for chatting with your documents and are still being released. PromptQuorum has not tested either as a Hyperlink replacement.
+- https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/
+- Hyperlink product site (archived March 12, 2026)
+- Features, platforms, system requirements, file types and price statement.
+- https://web.archive.org/web/20260313003751/https://hyperlink.nexa.ai/changelog
+- Hyperlink changelog (archived)
+- Release list ending with 1.1.1 on December 12, 2025.
+- https://web.archive.org/web/20260305075056/https://hyperlink.nexa.ai/privacy-policy
+- Hyperlink privacy policy (archived)
+- What stayed on the device and what was sent.
+- NVIDIA: RTX acceleration for Hyperlink
+- Announcement of November 12, 2025 with the indexing and inference figures.
+- https://www.qualcomm.com/developer/blog/2026/06/geniex-developer-preview
+- Qualcomm developer blog: GenieX developer preview
+- Confirms that Qualcomm acquired Nexa AI in 2026.
+- Community post dated March 21, 2026.
+- Original product listing and maker comments.
+- The old Windows listing address; the store catalog now reports the product as not available.
+- [SurfSense Review](/power-local-llm/surfsense-review) — an open-source desktop app for cited answers over your own documents.
+- Hyperlink ([hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/), Archivkopie) ist eine Desktop-App von Nexa AI, die Dateien auf dem eigenen Computer indizierte und Fragen dazu in natürlicher Sprache mit Angabe der Quelldatei beantwortete. Über keinen von PromptQ
+- Hyperlink von Nexa AI ist über offizielle Kanäle nicht mehr ladbar. Was die lokale KI-Dateisuche konnte, die letzte Version und Alternativen.
+- Hyperlink (Nexa AI) Rezension: Die offiziellen Downloads sind weg, letzte Version war 1.1.1 vom 12. Dezember 2025. Was die App konnte und Alternativen.
+- **Hyperlink ([hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/), Archivkopie) ist die proprietäre lokale KI-Dateisuche von Nexa AI und über die offiziellen Kanäle nicht mehr herunterladbar.** Bei der Prüfung durch PromptQuorum am 13. Dezember 2026 war die Prod
+- Hyperlink ist eine proprietäre Desktop-App von Nexa AI, die Fragen zu lokalen Dateien mit Quellenangaben beantwortete. Nexa AI bezeichnete sie als kostenlos, doch die offiziellen Downloads funktionieren nicht mehr, und die letzte Version stammt vom 12. Dezember 2025.
+- Weder über die offizielle Website noch über den Microsoft Store ladbar, Stand 13. Dezember 2026
+- Letzte Version: 1.1.1 vom 12. Dezember 2025, also seit mehr als sechs Monaten kein Update
+- Indizierte PDF-, Word-, Markdown-, Text-, PowerPoint-, PNG- und JPEG-Dateien lokal
+- Antwortete in natürlicher Sprache mit Verweis auf die Quelldatei
+- Laut archivierter Website kostenlos für private und berufliche Nutzung, ohne Registrierung
+- Herunterladbare Alternativen: SurfSense, AnythingLLM, LM Studio
+- Kann man Hyperlink noch herunterladen?
+- Hyperlink war die kostenlose, proprietäre Desktop-App von Nexa AI für Fragen zu lokalen Dateien mit Quellenangaben; über offizielle Kanäle ist sie nicht mehr erhältlich.
+- Man kann es sich als private Suchmaschine für eigene Dokumente und Bilder vorstellen, die in normaler Sprache antwortete. Die App wird nicht mehr zum Download angeboten; für eine neue Einrichtung braucht man ein anderes Werkzeug.
+- Die offiziellen Kanäle sind weg: Die Produktdomain ist nicht mehr auflösbar, der Microsoft Store führt das Produkt als nicht verfügbar.
+- Letzte Version: 1.1.1 vom 12. Dezember 2025, laut offiziellem Änderungsprotokoll.
+- Indizierte Dokumente, Präsentationen und Bilder lokal und antwortete mit Verweis auf die Quelldatei.
+- Die archivierte Website bot Downloads für macOS (Apple Silicon), Windows x64 und Windows on ARM (Snapdragon).
+- Closed Source (proprietär), ohne öffentliches Quellcode-Repository.
+- Nexa AI gehört inzwischen zu Qualcomm; keine der von uns gelesenen Mitteilungen erwähnt Hyperlink.
+- Hyperlink hat seit dem 12. Dezember 2025 kein Update erhalten und ist über offizielle Kanäle nicht mehr herunterladbar. Nach unserer Einschätzung wird das Projekt wahrscheinlich nicht mehr gepflegt; nicht für neue Arbeit darauf verlassen.
+- Hyperlink ist Closed Source, und PromptQuorum hat die App nicht getestet. Angaben zum Funktionsumfang stammen aus der archivierten Website, der Datenschutzerklärung und dem Änderungsprotokoll von Nexa AI sowie aus der Ankündigung von NVIDIA.
+- **Laut Nexa AI, solange die App verfügbar war: Hyperlink ist eine Desktop-Anwendung, die aus den bereits vorhandenen Dateien auf dem eigenen Computer eine durchsuchbare, befragbare Wissensbasis macht — ohne eine davon irgendwohin hochzuladen.** Die App indiziert PDFs, Notizen, Screenshots und Präsen
+- Es gibt kein öffentliches Quellcode-Repository, sodass sich die App ohne Installer nicht selbst aus dem Quellcode bauen lässt. Die Nutzungsbedingungen verbieten zudem Reverse Engineering.
+- **Hyperlink wurde von Nexa AI entwickelt, einem Unternehmen, das im März 2026 zu einem Qualcomm-Unternehmen wurde.** Vor der Übernahme baute Nexa AI lokale KI-Infrastruktur, darunter das NexaSDK-Toolkit und Tooling für kleine Modelle, um KI lokal auf Smartphones, Laptops und anderen Edge-Geräten lau
+- Der Entwicklerblog von Qualcomm bestätigt, dass Qualcomm Nexa AI 2026 übernommen hat; das frühere Nexa-Team baut jetzt GenieX, eine Open-Source-Laufzeitumgebung für Qualcomm-Geräte. Die Adresse nexa.ai leitet inzwischen auf den Qualcomm AI Hub weiter.
+- Keine der beiden Seiten erwähnt Hyperlink, und PromptQuorum fand keine offizielle Erklärung, warum die App zurückgezogen wurde oder ob sie wiederkommt. Das Internet Archive zeigt die Produktseite am 12. März 2026 noch online und ab dem 21. März 2026 nur noch eine Fehlerseite.
+- Das hat Nexa AI für Hyperlink dokumentiert, solange die App verfügbar war. Die letzte Version war 1.1.1.
+- **Gezielte Suche** — mit @folder und @document ließ sich eine Frage auf ausgewählte Quellen begrenzen.
+- **Hardwarebeschleunigung** — NVIDIA meldete auf RTX-KI-PCs bis zu 3-fach schnellere Indizierung und 2-fach schnellere Inferenz, gemessen auf einer RTX 5090 mit einem Testdatensatz.
+- Das sind Workflows, die Nexa AI selbst als vorgesehene Anwendungsfälle dokumentierte, solange die App verfügbar war, keine hypothetischen Szenarien.
+- Kann man Hyperlink noch herunterladen?
+- **Nein, über keinen offiziellen Kanal, den PromptQuorum am 13. Dezember 2026 geprüft hat.** Das Änderungsprotokoll endet bei Version 1.1.1 vom 12. Dezember 2025, ein Einstellungshinweis wurde nicht gefunden.
+- Die Domain ist nicht auflösbar
+- Der Download-Server der alten Website verweigert den Zugriff
+- Der Store-Katalog meldet das Produkt als nicht verfügbar
+- Leitet auf den Qualcomm AI Hub weiter, der Hyperlink nicht erwähnt
+- Installer von Spiegel- oder Download-Seiten meiden: Sie lassen sich nicht gegen eine offizielle Quelle prüfen. Ob eine bereits installierte Version noch läuft oder Modelle laden kann, hat PromptQuorum nicht getestet.
+- **Nexa AI gab an, dass alles in Hyperlink für private und berufliche Nutzung kostenlos sei.** Die archivierte FAQ ergänzte, später könnten optionale Pro- oder Enterprise-Funktionen kommen, klar gekennzeichnet, und bestehende Funktionen blieben kostenlos. Eine Preisliste fand PromptQuorum nicht.
+- Laut archivierter FAQ kostenlos; die App wird nicht mehr angeboten
+- Closed Source; kein öffentliches Repository
+- Laut archivierter Website keine Registrierung nötig
+- Ohne öffentliche Lizenzdatei ist „proprietär" unsere Einordnung. Die archivierten Nutzungsbedingungen sind auf den 25. Juli 2025 datiert.
+- **Dies waren die von Nexa AI veröffentlichten Anforderungen aus der archivierten Produktseite.** Sie sind nur noch relevant, wenn man einen Installer oder eine laufende Installation besitzt.
+- Windows, NVIDIA RTX 20 oder neuer
+- Windows, vergleichbare AMD Radeon
+- Windows, gelistete AMD-Ryzen-AI-Chips
+- Windows on ARM, Snapdragon X Elite
+- Windows ohne dedizierte GPU
+- Die archivierte Seite widersprach sich: Die FAQ nannte integrierte Intel-Grafik und Snapdragon voll unterstützt, das Download-Menü dagegen führte Intel-iGPU als geplant und den Windows-ARM-Build als „nur Chat", Dateisuche folge später.
+- Da die App nicht mehr angeboten wird, geht es vor allem darum, was man jetzt tut.
+- Hyperlink ist bereits installiert
+- Originaldateien an ihrem Ort behalten; den Index der App nie als einzige Kopie behandeln
+- Keine Fehlerbehebungen oder Sicherheitsupdates erwarten: Die letzte Version stammt vom Dezember 2025
+- Vor wichtiger Arbeit, die auf den Antworten beruht, einen Ersatz einrichten
+- Man sucht jetzt eine solche App
+- Ein Werkzeug wählen, das noch veröffentlicht wird, etwa SurfSense oder AnythingLLM
+- Open Source bevorzugen, wenn man beim Ausstieg eines Anbieters eine baubare Kopie behalten will
+- Erst mit einem kleinen Ordner testen und prüfen, ob die Quellenangaben auf die richtigen Stellen zeigen
+- Dies sind lokale Optionen, um Fragen zu eigenen Dateien zu stellen. PromptQuorum hat keine davon als direkten Ersatz für Hyperlink getestet; mehr im [Local LLM Software Directory](/de/directory).
+- **[SurfSense](https://github.com/MODSetter/SurfSense)** — eine Open-Source-Desktop-App (Apache-2.0) mit belegten Antworten und frei wählbarem lokalem oder entferntem Modell; neueste Version v2.4.0 vom 24. November 2026. Siehe die [SurfSense-Rezension](/de/power-local-llm/surfsense-review).
+- **[Khoj](https://khoj.dev)** — ein Open-Source, selbst hostbares „KI-Zweitgehirn" mit sehr ähnlicher Ausrichtung wie Hyperlink (eigene Dokumente und Notizen durchsuchen und befragen), aber Open Source statt closed. Siehe die [Khoj-Rezension](/de/power-local-llm/khoj-ai-second-brain-review). Der letz
+- **[PrivateGPT](https://github.com/zylon-ai/private-gpt)** — ein Open-Source, selbst gehostetes Tool, um eigene Dokumente vollständig offline zu befragen, eher an Entwickler gerichtet, die mit einem lokalen Server umgehen können, als an eine ausgereifte Endkunden-App. Siehe die [PrivateGPT-Rezension]
+- **[Quivr](https://github.com/QuivrHQ/quivr)** — ein Open-Source, selbst gehostetes „Zweitgehirn" zum Hochladen und Befragen eigener Dateien und Wissensbasis. Siehe die [Quivr-Rezension](/de/power-local-llm/quivr-self-hosted-knowledge-assistant-review).
+- **[AnythingLLM](https://anythingllm.com)** — eine Open-Source-Desktop- und selbst gehostete App zum Chatten mit eigenen Dokumenten. Siehe die [AnythingLLM-Rezension](/de/power-local-llm/anythingllm-review).
+- **[LM Studio](https://lmstudio.ai/docs/app/basics/rag)** — eine proprietäre Desktop-App für lokale Modelle, in deren Chat sich PDF-, DOCX- und TXT-Dateien anhängen lassen; sie indiziert keine Ordner. Siehe die [LM-Studio-Rezension](/de/power-local-llm/lm-studio-review).
+- Khoj, PrivateGPT, Quivr, AnythingLLM und SurfSense veröffentlichen ihren Quellcode, LM Studio nicht. Ein offenes Repository erlaubt es, eine Kopie zu behalten und zu bauen, auch wenn ein Projekt endet.
+- Anders als die meisten Tools in diesem Verzeichnis hat Hyperlink kein öffentliches Quellcode-Repository. Die proprietäre Software von Nexa AI wurde kostenlos angeboten, ließ sich aber nicht wie ein MIT- oder Apache-Projekt prüfen, selbst bauen oder forken.
+- Die Angaben „bis zu 3-fach schnellere Indizierung" und „bis zu 2-fach schnellere Inferenz" stammen aus NVIDIAs Ankündigung vom 12. November 2025 und einem Benchmark auf einer RTX 5090. Eine Garantie für andere Hardware oder Dateibestände waren sie nie.
+- Fehler 3: Hyperlink von einer Drittseite herunterladen
+- Ältere Einträge und Artikel beschreiben Hyperlink noch als kostenlosen Download. Ein Installer von einer Spiegelseite lässt sich nicht gegen eine offizielle Version prüfen; nicht auf einem Rechner mit privaten Dateien ausführen.
+- Nexa AI entwickelte auch NexaSDK, und das frühere Team baut bei Qualcomm jetzt GenieX. Das sind Entwicklerwerkzeuge, nicht die Dateisuche Hyperlink; ihre Verfügbarkeit sagt nichts über Hyperlink aus.
+- Hyperlink ist eine proprietäre Desktop-App von Nexa AI, die lokale Dokumente und Bilder indizierte und Fragen dazu in natürlicher Sprache mit Quellenangaben beantwortete. Sie wird nicht mehr zum Download angeboten.
+- Kann ich Hyperlink noch herunterladen?
+- Nicht über die offiziellen Kanäle. Am 13. Dezember 2026 war die Domain hyperlink.nexa.ai nicht auflösbar, die Installer-Links verweigerten den Zugriff und der Microsoft-Store-Katalog meldete das Produkt als nicht verfügbar.
+- Nexa AI gab auf seiner Website an, dass alles in der App für private und berufliche Nutzung kostenlos sei. Über offizielle Kanäle lässt sich dieses Angebot nicht mehr nutzen.
+- Nein. Hyperlink ist proprietäre Closed-Source-Software ohne öffentliches Repository.
+- Welche Systemanforderungen galten?
+- Laut archivierter Website: ein Mac mit Apple Silicon und 16 GB RAM oder Windows mit NVIDIA-RTX- bzw. vergleichbarer AMD-GPU mit 8 GB Grafikspeicher. Windows-PCs ohne dedizierte GPU brauchten 32 GB RAM.
+- Hat Hyperlink meine Dateien in die Cloud geladen?
+- Laut Datenschutzerklärung von Nexa AI blieben Dateiinhalte, Anfragen und Embeddings auf dem Gerät; die App-Version wurde für Update-Prüfungen übertragen, anonymisierte Debug-Protokolle konnten gesendet werden. PromptQuorum hat das nicht geprüft.
+- Nexa AI hat die App gebaut. Qualcomm hat Nexa AI 2026 übernommen. Die von uns gelesenen Mitteilungen sagen nicht, wer Hyperlink pflegt, falls überhaupt jemand.
+- Wird Hyperlink noch gepflegt?
+- Darauf deutet nichts hin. Die letzte Version im offiziellen Änderungsprotokoll ist 1.1.1 vom 12. Dezember 2025, und die offizielle Seite ist offline. Eine Einstellungsankündigung wurde nicht gefunden.
+- Wie nutzte man Hyperlink?
+- Man installierte die App und verband lokale Ordner, die automatisch indiziert wurden. Dann stellte man Fragen in normaler Sprache und konnte sie mit @folder oder @document eingrenzen.
+- Welche Dateitypen unterstützte Hyperlink?
+- Laut archivierter FAQ: PDF, Word (.docx), Markdown, reine Textdateien, PowerPoint (.pptx) sowie PNG- und JPEG-Bilder.
+- Um wie viel schneller war Hyperlink auf einer NVIDIA-RTX-GPU?
+- NVIDIA meldete bis zu 3-fach schnellere Indizierung und 2-fach schnellere Inferenz; ein 1-GB-Ordner sank auf einer RTX 5090 von knapp 15 auf 4-5 Minuten. Das sind Herstellerangaben, keine PromptQuorum-Tests.
+- Was ist die beste Alternative zu Hyperlink?
+- Das hängt von der eigenen Umgebung ab. SurfSense und AnythingLLM sind Open-Source-Desktop-Apps zum Befragen von Dokumenten und werden weiter veröffentlicht. PromptQuorum hat keine davon als Hyperlink-Ersatz getestet.
+- https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/
+- Hyperlink-Produktseite (Archiv vom 12. März 2026)
+- Funktionen, Plattformen, Systemanforderungen, Dateitypen und Preisangabe.
+- https://web.archive.org/web/20260313003751/https://hyperlink.nexa.ai/changelog
+- Hyperlink-Änderungsprotokoll (Archiv)
+- Versionsliste bis 1.1.1 vom 12. Dezember 2025.
+- https://web.archive.org/web/20260305075056/https://hyperlink.nexa.ai/privacy-policy
+- Hyperlink-Datenschutzerklärung (Archiv)
+- Was auf dem Gerät blieb und was übertragen wurde.
+- NVIDIA: RTX-Beschleunigung für Hyperlink
+- Ankündigung vom 12. November 2025 mit den Zahlen zu Indizierung und Inferenz.
+- https://www.qualcomm.com/developer/blog/2026/06/geniex-developer-preview
+- Qualcomm-Entwicklerblog: GenieX Developer Preview
+- Bestätigt die Übernahme von Nexa AI durch Qualcomm im Jahr 2026.
+- Community-Beitrag vom 21. März 2026.
+- Ursprünglicher Produkteintrag mit Kommentaren der Entwickler.
+- Eintrag im Microsoft Store
+- Die alte Adresse des Windows-Eintrags; der Store-Katalog meldet das Produkt jetzt als nicht verfügbar.
+- [SurfSense-Rezension](/de/power-local-llm/surfsense-review) — eine Open-Source-Desktop-App für belegte Antworten zu eigenen Dokumenten.
+- Hyperlink ([hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/), copie archivée) est une application de bureau de Nexa AI qui indexait les fichiers de votre ordinateur et répondait en langage courant en citant le fichier source. Aucun canal officiel vérifié par 
+- Hyperlink de Nexa AI n\'est plus téléchargeable par les canaux officiels. Ce que faisait cette recherche de fichiers en IA locale, et les alternatives.
+- Avis Hyperlink (Nexa AI) : les téléchargements officiels ont disparu, dernière version 1.1.1 du 12 décembre 2025. Ses fonctions et les alternatives.
+- **Hyperlink ([hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/), copie archivée) est la recherche de fichiers en IA locale, propriétaire, de Nexa AI, et n\'est plus téléchargeable par les canaux officiels.** Lors de la vérification de PromptQuorum le 13 décemb
+- Hyperlink est une application propriétaire de Nexa AI qui répondait aux questions sur vos fichiers locaux avec citations. Nexa AI la disait gratuite, mais les téléchargements officiels ne fonctionnent plus et la dernière version date du 12 décembre 2025.
+- Plus téléchargeable sur le site officiel ni sur le Microsoft Store, au 13 décembre 2026
+- Dernière version : 1.1.1 du 12 décembre 2025, donc aucune mise à jour depuis plus de six mois
+- Indexait les fichiers PDF, Word, Markdown, texte, PowerPoint, PNG et JPEG en local
+- Répondait en langage courant avec renvoi au fichier source
+- Annoncée gratuite pour un usage personnel et professionnel, sans inscription (site archivé)
+- Alternatives téléchargeables : SurfSense, AnythingLLM, LM Studio
+- Peut-on encore télécharger Hyperlink ?
+- Hyperlink était l\'application gratuite et propriétaire de Nexa AI pour interroger ses fichiers locaux avec citations ; elle n\'est plus disponible par les canaux officiels.
+- Imaginez un moteur de recherche privé pour vos documents et images, qui répondait en langage courant. L\'application n\'est plus proposée au téléchargement : pour une nouvelle installation, il faut un autre outil.
+- Les canaux officiels ont disparu : le domaine du produit ne répond plus et le Microsoft Store le déclare indisponible.
+- Dernière version : 1.1.1 du 12 décembre 2025, selon le journal officiel.
+- Indexait documents, présentations et images en local et répondait avec renvoi au fichier source.
+- Le site archivé proposait macOS (Apple Silicon), Windows x64 et Windows on ARM (Snapdragon).
+- Code fermé (propriétaire), sans dépôt de code public.
+- Nexa AI fait désormais partie de Qualcomm ; aucune des annonces que nous avons lues ne mentionne Hyperlink.
+- Hyperlink n\'a reçu aucune mise à jour depuis le 12 décembre 2025 et n\'est plus téléchargeable par les canaux officiels. À notre avis, le projet est probablement abandonné : ne comptez pas dessus pour un nouveau travail.
+- Hyperlink est à code fermé et PromptQuorum ne l\'a pas testé. Les descriptions de ses fonctions viennent du site archivé, de la politique de confidentialité et du journal des versions de Nexa AI, ainsi que de l\'annonce de NVIDIA.
+- **Selon Nexa AI, tant qu\'elle était disponible : Hyperlink est une application de bureau qui transforme les fichiers déjà présents sur votre ordinateur en une base de connaissances consultable et interrogeable — sans en téléverser aucun où que ce soit.** Elle indexe les PDF, notes, captures d\'écra
+- Il n\'existe aucun dépôt de code public : sans programme d\'installation, on ne peut pas la reconstruire à partir des sources. Ses conditions d\'utilisation interdisent en outre la rétro-ingénierie.
+- **Hyperlink a été développée par Nexa AI, une entreprise devenue une entreprise Qualcomm en mars 2026.** Avant ce rachat, Nexa AI construisait une infrastructure IA locale, notamment le kit NexaSDK et des outils pour petits modèles permettant de faire fonctionner l\'IA localement sur téléphones, ord
+- Le blog développeur de Qualcomm confirme que Qualcomm a racheté Nexa AI en 2026 ; l\'ancienne équipe de Nexa développe désormais GenieX, un environnement d\'exécution open source pour les appareils Qualcomm. L\'adresse nexa.ai redirige maintenant vers Qualcomm AI Hub.
+- Aucune des deux pages ne mentionne Hyperlink, et PromptQuorum n\'a trouvé aucune explication officielle sur son retrait ou un éventuel retour. Internet Archive montre le site encore en ligne le 12 mars 2026, puis une page d\'erreur à partir du 21 mars 2026.
+- Voici ce que Nexa AI documentait pour Hyperlink tant que l\'application était disponible. La dernière version était la 1.1.1.
+- **Recherche ciblée** — @folder et @document limitaient une question aux sources choisies.
+- **Accélération matérielle** — NVIDIA annonçait sur les PC RTX AI une indexation jusqu\'à 3 fois plus rapide et une inférence 2 fois plus rapide, mesurées sur une RTX 5090 avec un jeu de test.
+- Ce sont des cas d\'usage que Nexa AI documentait elle-même tant que l\'application était disponible, pas des scénarios hypothétiques.
+- Peut-on encore télécharger Hyperlink ?
+- **Non, par aucun canal officiel vérifié par PromptQuorum le 13 décembre 2026.** Le journal des versions s\'arrête à la 1.1.1 du 12 décembre 2025 et aucun avis d\'arrêt n\'a été trouvé.
+- Le domaine ne répond plus
+- Le serveur de téléchargement de l\'ancien site refuse l\'accès
+- Le catalogue indique le produit comme indisponible
+- Redirige vers Qualcomm AI Hub, qui ne mentionne pas Hyperlink
+- Évitez les programmes d\'installation de sites miroirs : impossible de les comparer à une source officielle. PromptQuorum n\'a pas testé si une version déjà installée fonctionne encore ou peut télécharger des modèles.
+- **Nexa AI indiquait que tout dans Hyperlink était gratuit pour un usage personnel et professionnel.** La FAQ archivée ajoutait que des fonctions Pro ou Enterprise optionnelles pourraient venir, clairement signalées, et que les fonctions existantes resteraient gratuites. PromptQuorum n\'a trouvé aucu
+- Gratuit selon la FAQ archivée ; l\'application n\'est plus proposée
+- Fermé ; aucun dépôt public
+- Aucune inscription requise selon le site archivé
+- En l\'absence de fichier de licence public, « propriétaire » est notre classement. Les conditions d\'utilisation archivées sont datées du 25 juillet 2025.
+- **Voici la configuration publiée par Nexa AI sur le site archivé.** Elle ne compte que si vous possédez encore un programme d\'installation ou une installation fonctionnelle.
+- Windows, NVIDIA RTX 20 ou plus récent
+- Windows, AMD Radeon comparable
+- Windows, puces AMD Ryzen AI listées
+- Windows on ARM, Snapdragon X Elite
+- La page archivée se contredisait : la FAQ disait les graphiques intégrés Intel et Snapdragon pris en charge, alors que le menu annonçait l\'iGPU Intel à venir et la version Windows ARM en « chat seul », la recherche de fichiers venant plus tard.
+- L\'application n\'étant plus proposée, la question est surtout de savoir quoi faire maintenant.
+- Vous avez déjà installé Hyperlink
+- Gardez vos fichiers d\'origine ; ne traitez jamais l\'index de l\'application comme seule copie
+- N\'attendez ni correctifs ni mises à jour de sécurité : la dernière version date de décembre 2025
+- Mettez en place un remplaçant avant de vous fier à ses réponses pour un travail important
+- Vous cherchez une telle application aujourd\'hui
+- Choisissez un outil encore publié, comme SurfSense ou AnythingLLM
+- Préférez l\'open source pour conserver une copie compilable si un éditeur s\'arrête
+- Testez d\'abord sur un petit dossier et vérifiez que les citations renvoient aux bons passages
+- Voici des options locales pour interroger ses fichiers. PromptQuorum n\'en a testé aucune comme remplacement direct de Hyperlink ; voir le [Local LLM Software Directory](/fr/directory).
+- **[SurfSense](https://github.com/MODSetter/SurfSense)** — application de bureau open source (Apache-2.0) avec réponses sourcées et modèle local ou distant au choix ; dernière version v2.4.0 du 24 novembre 2026. Voir l\'[avis SurfSense](/fr/power-local-llm/surfsense-review).
+- **[Khoj](https://khoj.dev)** — un « second cerveau IA » open source et auto-hébergeable, au positionnement très proche de Hyperlink (rechercher et discuter avec ses propres documents et notes), mais open source plutôt que fermé. Voir l\'[avis Khoj](/fr/power-local-llm/khoj-ai-second-brain-review). L
+- **[AnythingLLM](https://anythingllm.com)** — une application de bureau et auto-hébergée open source pour discuter avec ses propres documents. Voir l\'[avis AnythingLLM](/fr/power-local-llm/anythingllm-review).
+- **[LM Studio](https://lmstudio.ai/docs/app/basics/rag)** — application propriétaire pour exécuter des modèles locaux, qui permet de joindre des fichiers PDF, DOCX et TXT à une conversation ; elle n\'indexe pas de dossiers. Voir l\'[avis LM Studio](/fr/power-local-llm/lm-studio-review).
+- Khoj, PrivateGPT, Quivr, AnythingLLM et SurfSense publient leur code source ; pas LM Studio. Un dépôt ouvert permet de conserver et compiler une copie même si un projet s\'arrête.
+- Contrairement à la plupart des outils de ce répertoire, Hyperlink n\'a pas de dépôt public. Ce logiciel propriétaire de Nexa AI était proposé gratuitement, mais on ne pouvait ni l\'auditer, ni le compiler, ni le forker comme un projet MIT ou Apache.
+- Les chiffres « indexation jusqu\'à 3 fois plus rapide » et « inférence jusqu\'à 2 fois plus rapide » viennent de l\'annonce de NVIDIA du 12 novembre 2025 et d\'un test sur RTX 5090. Ils n\'ont jamais garanti le même résultat ailleurs.
+- Erreur 3 : télécharger Hyperlink sur un site tiers
+- D\'anciennes fiches et d\'anciens articles présentent encore Hyperlink comme un téléchargement gratuit. Un installateur venant d\'un miroir ne peut pas être vérifié : ne l\'exécutez pas sur une machine contenant des fichiers privés.
+- Nexa AI a aussi créé NexaSDK, et l\'ancienne équipe développe désormais GenieX chez Qualcomm. Ce sont des outils pour développeurs, pas la recherche de fichiers Hyperlink ; leur disponibilité ne dit rien sur Hyperlink.
+- Hyperlink est une application propriétaire de Nexa AI qui indexait des documents et images locaux et répondait en langage courant avec citations. Elle n\'est plus proposée au téléchargement.
+- Peut-on encore télécharger Hyperlink ?
+- Pas par les canaux officiels. Le 13 décembre 2026, le domaine hyperlink.nexa.ai ne répondait plus, les liens d\'installation refusaient l\'accès et le catalogue du Microsoft Store indiquait le produit comme indisponible.
+- Hyperlink est-il gratuit ?
+- Nexa AI indiquait sur son site que tout dans l\'application était gratuit pour un usage personnel et professionnel. Cette offre n\'est plus accessible par les canaux officiels.
+- Hyperlink est-il open source ?
+- Non. Hyperlink est un logiciel propriétaire à code fermé, sans dépôt public.
+- Quelle était la configuration requise ?
+- Selon le site archivé : un Mac Apple Silicon avec 16 GB de RAM, ou Windows avec GPU NVIDIA RTX ou AMD comparable de 8 GB. Les PC Windows sans GPU dédié demandaient 32 GB de RAM.
+- Hyperlink envoyait-il mes fichiers dans le cloud ?
+- La politique de confidentialité indiquait que contenus, requêtes et embeddings restaient sur l\'appareil ; la version de l\'application était envoyée pour les mises à jour et des journaux de débogage anonymisés pouvaient l\'être. PromptQuorum n\'a pas vérifié ce point.
+- Nexa AI l\'a créé. Qualcomm a racheté Nexa AI en 2026. Les annonces que nous avons lues ne disent pas qui, le cas échéant, maintient Hyperlink.
+- Hyperlink est-il encore maintenu ?
+- Rien ne l\'indique. La dernière version du journal officiel est la 1.1.1 du 12 décembre 2025 et le site officiel est hors ligne. Aucune annonce d\'arrêt n\'a été trouvée.
+- Comment utilisait-on Hyperlink ?
+- On installait l\'application et on reliait des dossiers locaux, indexés automatiquement. On posait ensuite des questions en langage courant, précisées avec @folder ou @document.
+- Quels types de fichiers Hyperlink prenait-il en charge ?
+- Selon la FAQ archivée : PDF, Word (.docx), Markdown, texte brut, PowerPoint (.pptx) et images PNG ou JPEG.
+- Hyperlink était-il beaucoup plus rapide sur un GPU NVIDIA RTX ?
+- NVIDIA annonçait une indexation jusqu\'à 3 fois plus rapide et une inférence 2 fois plus rapide, un dossier de 1 GB passant de près de 15 minutes à 4-5 minutes sur RTX 5090. Ce sont des chiffres du fabricant, pas des tests de PromptQuorum.
+- Quelle est la meilleure alternative à Hyperlink ?
+- Cela dépend de votre installation. SurfSense et AnythingLLM sont des applications open source pour interroger ses documents, toujours publiées. PromptQuorum n\'en a testé aucune comme remplacement de Hyperlink.
+- https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/
+- Site produit Hyperlink (archive du 12 mars 2026)
+- Fonctions, plateformes, configuration, types de fichiers et mention du prix.
+- https://web.archive.org/web/20260313003751/https://hyperlink.nexa.ai/changelog
+- Journal des versions Hyperlink (archive)
+- Liste des versions jusqu\'à la 1.1.1 du 12 décembre 2025.
+- https://web.archive.org/web/20260305075056/https://hyperlink.nexa.ai/privacy-policy
+- Politique de confidentialité Hyperlink (archive)
+- Ce qui restait sur l\'appareil et ce qui était envoyé.
+- Annonce du 12 novembre 2025 avec les chiffres d\'indexation et d\'inférence.
+- https://www.qualcomm.com/developer/blog/2026/06/geniex-developer-preview
+- Blog développeur Qualcomm : préversion de GenieX
+- Confirme le rachat de Nexa AI par Qualcomm en 2026.
+- Message de la communauté daté du 21 mars 2026.
+- Fiche produit d\'origine et commentaires des créateurs.
+- L\'ancienne adresse de la fiche Windows ; le catalogue indique désormais le produit comme indisponible.
+- [Avis SurfSense](/fr/power-local-llm/surfsense-review) — application open source pour des réponses sourcées sur vos documents.
+- Hyperlink（[hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/)、アーカイブ版）は、PC内のファイルをインデックス化し、自然な言葉の質問に参照元ファイルを示して答えるNexa AIのデスクトップアプリです。PromptQuorumが確認した公式経路ではもうダウンロードできず、更新履歴は2025年12月12日のバージョン1.1.1で止まっています。このレビューでは、その状況、機能、ライセンスと価格、必要なハードウェア、ローカルの代替手段を扱います。
+- Nexa AIのHyperlinkは公式の経路ではもうダウンロードできません。このローカルAIファイル検索の機能、最終版、代替アプリを解説します。
+- Hyperlink（Nexa AI）レビュー：公式ダウンロードは利用できず、最終版は2025年12月12日の1.1.1です。機能と代わりの選択肢を解説します。
+- **Hyperlink（[hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/)、アーカイブ版）はNexa AIのクローズドソースのローカルAIファイル検索アプリで、公式の経路からはもうダウンロードできません。** PromptQuorumが2026年12月13日に確認した時点で、製品ドメインは名前解決できず、インストーラーのリンクはアクセスを拒否し、Microsoft Storeのカタログは利用不可と表示していました。公式の更新履歴の最終版は2025年12月12日の1.
+- Hyperlinkは、ローカルファイルへの質問に出典付きで答えるNexa AIのクローズドソースのアプリです。Nexa AIは無料としていましたが、公式ダウンロードはもう機能せず、最終版は2025年12月12日です。
+- 公式サイトとMicrosoft Storeからはダウンロード不可（2026年12月13日時点）
+- 最終版は2025年12月12日の1.1.1で、6か月以上更新がありません
+- PDF、Word、Markdown、テキスト、PowerPoint、PNG、JPEGをPC内でインデックス化
+- アーカイブ版サイトでは個人・業務利用とも無料、登録不要と記載
+- 入手できる代替アプリ：SurfSense、AnythingLLM、LM Studio
+- Hyperlinkはローカルファイルに出典付きで質問できるNexa AIの無料・クローズドソースのアプリでしたが、公式の経路ではもう入手できません。
+- 自分の文書や画像を対象に、普通の言葉で答えてくれる非公開の検索エンジンのようなものでした。現在はダウンロード提供がないため、新しく使うなら別のツールが必要です。
+- 公式経路は消滅しました。製品ドメインは名前解決できず、Microsoft Storeは利用不可としています。
+- 公式の更新履歴によると、最終版は2025年12月12日の1.1.1です。
+- 文書、プレゼン資料、画像をローカルでインデックス化し、参照元を示して回答しました。
+- アーカイブ版サイトにはmacOS（Apple Silicon）、Windows x64、Windows on ARM（Snapdragon）版がありました。
+- クローズドソース（プロプライエタリ）で、公開リポジトリはありません。
+- Nexa AIは現在Qualcommの一部です。確認した発表にはHyperlinkへの言及がありません。
+- Hyperlinkは2025年12月12日以降更新がなく、公式の経路ではダウンロードできません。当サイトでは開発終了の可能性が高いと判断しています。新しい作業では頼らないでください。
+- Hyperlinkはクローズドソースで、PromptQuorumはテストしていません。機能の説明はNexa AIのアーカイブ版サイト、プライバシーポリシー、更新履歴と、NVIDIAの発表に基づきます。
+- **提供当時のNexa AIの説明です。Hyperlinkは、自分のコンピュータにすでにあるファイルを、どこにもアップロードすることなく、検索・質問可能なナレッジベースに変えるデスクトップアプリケーションです。** PDF、メモ、スクリーンショット、プレゼンテーションスライドをインデックス化し、平易な言葉で質問を入力すると、回答の出典となった具体的なファイル(該当する場合は箇所も)を引用した直接的な回答が得られます。
+- 公開リポジトリがないため、インストーラーがなければソースから自分でビルドすることはできません。利用規約はリバースエンジニアリングも禁止しています。
+- **Hyperlinkは、2026年3月にQualcommの傘下企業となった企業Nexa AIが開発したものです。** 買収以前、Nexa AIはNexaSDKツールキットや、スマートフォン・ノートPCなどのエッジデバイスでAIをローカル実行するための小型モデル向けツールを含む、オンデバイスAIインフラを構築していました。
+- Qualcommの開発者ブログは、同社が2026年にNexa AIを買収したことを確認しています。旧Nexaチームは現在、Qualcomm機器向けのオープンソース実行環境GenieXを開発しています。nexa.aiは現在Qualcomm AI Hubに転送されます。
+- どちらのページもHyperlinkに触れておらず、提供終了の理由や再開の予定について公式の説明は見つかりませんでした。Internet Archiveでは、製品サイトは2026年3月12日には公開中で、3月21日以降はエラーページです。
+- 以下は、提供されていた当時にNexa AIが説明していたHyperlinkの機能です。最終版は1.1.1でした。
+- **対象を絞った検索** — @folderや@documentで、質問の対象を選んだ資料に限定できました。
+- **ハードウェアアクセラレーション** — NVIDIAはRTX AI PCでインデックス作成が最大3倍、推論が2倍高速と発表しました（RTX 5090とテストデータで測定）。
+- これらは、提供当時にNexa AI自身が想定用途として文書化していたワークフローであり、仮説的なシナリオではありません。
+- **いいえ。PromptQuorumが2026年12月13日に確認した公式経路では入手できません。** 更新履歴は2025年12月12日の1.1.1で止まっており、終了のお知らせは見つかりませんでした。
+- Qualcomm AI Hubに転送され、Hyperlinkの記載はない
+- ミラーサイトや配布サイトのインストーラーは避けてください。公式の配布物と照合できません。導入済みの環境がまだ動くか、モデルを取得できるかは、PromptQuorumではテストしていません。
+- **Nexa AIは、Hyperlinkのすべてが個人利用・業務利用ともに無料だと説明していました。** アーカイブ版FAQでは、将来ProやEnterpriseの追加機能を明示して提供する可能性があり、既存機能は無料のままとされていました。有料プランの価格表は見つかりませんでした。
+- アーカイブ版FAQでは無料。現在は提供されていない
+- 公開されたライセンスファイルがないため、「プロプライエタリ」は当サイトの分類です。アーカイブ版の利用規約は2025年7月25日付です。
+- **以下はNexa AIがアーカイブ版サイトで公表していた動作要件です。** インストーラーや動作中の環境が手元にある場合にのみ関係します。
+- Windows on ARM（Snapdragon X Elite）
+- アーカイブ版ページには矛盾がありました。FAQではIntel内蔵GPUとSnapdragonを完全対応としていた一方、ダウンロード欄はIntel iGPU対応を予定とし、Windows ARM版は「チャットのみ」でファイル検索は今後としていました。
+- アプリはもう提供されていないため、今どうするかが主な問題です。
+- 元のファイルはそのまま保管し、アプリのインデックスを唯一のコピーにしない
+- 修正やセキュリティ更新は期待しない。最終版は2025年12月のものです
+- 重要な作業で回答に頼る前に、代わりの環境を用意する
+- SurfSenseやAnythingLLMのように、リリースが続いているツールを選ぶ
+- 提供元が終了してもビルドできるコピーを残したいなら、オープンソースを選ぶ
+- まず小さなフォルダで試し、出典が正しい箇所を指すか確認する
+- 自分のファイルに質問できるローカルの選択肢です。PromptQuorumは、いずれもHyperlinkの直接の代替としてはテストしていません。詳しくは[Local LLM Software Directory](/ja/directory)をご覧ください。
+- **[SurfSense](https://github.com/MODSetter/SurfSense)** — 出典付きで回答し、ローカルまたはリモートのモデルを選べるオープンソース（Apache-2.0）のデスクトップアプリ。最新版は2026年11月24日のv2.4.0です。[SurfSenseレビュー](/ja/power-local-llm/surfsense-review)をご覧ください。
+- **[Khoj](https://khoj.dev)** — オープンソースで自前ホスト可能な「AIセカンドブレイン」で、自分の文書やメモを検索・チャットするという点でHyperlinkと非常によく似た位置づけだが、クローズドではなくオープンソースである点が異なる。詳細は[Khojレビュー](/ja/power-local-llm/khoj-ai-second-brain-review)を参照。 リポジトリの最新pushは2026年8月2日で、3か月以上前です。
+- **[AnythingLLM](https://anythingllm.com)** — 自分の文書とチャットできる、オープンソースのデスクトップ・自前ホスト両対応アプリです。詳細は[AnythingLLMレビュー](/ja/power-local-llm/anythingllm-review)を参照。
+- **[LM Studio](https://lmstudio.ai/docs/app/basics/rag)** — ローカルモデルを動かすクローズドソースのアプリで、PDF、DOCX、TXTをチャットに添付できます。フォルダのインデックス化はしません。[LM Studioレビュー](/ja/power-local-llm/lm-studio-review)。
+- Khoj、PrivateGPT、Quivr、AnythingLLM、SurfSenseはソースコードを公開していますが、LM Studioは非公開です。公開リポジトリがあれば、プロジェクトが止まってもコピーを保管しビルドできます。
+- このディレクトリの多くのツールと違い、Hyperlinkには公開リポジトリがありません。Nexa AIのプロプライエタリソフトウェアは無料で提供されていましたが、MITやApacheのプロジェクトのように監査、ビルド、フォークすることはできませんでした。
+- 「インデックス作成が最大3倍」「推論が最大2倍」という数値は、2025年11月12日のNVIDIAの発表とRTX 5090での測定に基づくもので、他の環境での結果を保証するものではありません。
+- 誤り3：第三者サイトからHyperlinkを入手する
+- 古い一覧や記事は、今もHyperlinkを無料ダウンロードと紹介しています。ミラーサイトのインストーラーは公式版と照合できないため、個人ファイルのあるPCで実行しないでください。
+- Nexa AIはNexaSDKも開発し、旧チームは現在QualcommでGenieXを開発しています。これらは開発者向けツールで、ファイル検索アプリのHyperlinkとは別物です。
+- ローカルの文書や画像をインデックス化し、自然な言葉の質問に出典付きで答える、Nexa AIのクローズドソースのアプリです。現在はダウンロード提供がありません。
+- 公式の経路ではできません。2026年12月13日の時点で、hyperlink.nexa.aiは名前解決できず、インストーラーのリンクはアクセス拒否、Microsoft Storeのカタログは利用不可でした。
+- Nexa AIはサイト上で、個人利用・業務利用ともすべて無料と説明していました。ただし公式の経路では、もう入手できません。
+- いいえ。公開リポジトリのないクローズドソースのプロプライエタリソフトウェアです。
+- アーカイブ版サイトによると、16 GBのApple Silicon Mac、または8 GBのNVIDIA RTXか同等のAMD GPUを持つWindowsです。専用GPUのないWindows PCは32 GBのRAMが必要でした。
+- プライバシーポリシーでは、ファイル内容、質問、埋め込みは端末に残り、更新確認のためアプリのバージョンが送られ、匿名化されたデバッグログが送られる場合があるとされていました。PromptQuorumは未検証です。
+- 開発したのはNexa AIで、2026年にQualcommが買収しました。確認した発表には、誰かが保守しているかどうかの記載はありません。
+- その形跡はありません。公式の更新履歴の最終版は2025年12月12日の1.1.1で、公式サイトは停止しています。終了告知は見つかりませんでした。
+- アプリを導入してローカルフォルダを接続すると自動でインデックス化されます。あとは普通の言葉で質問し、@folderや@documentで対象を絞れました。
+- アーカイブ版FAQによると、PDF、Word（.docx）、Markdown、テキスト、PowerPoint（.pptx）、PNGとJPEGの画像です。
+- NVIDIA RTX GPUではどれくらい速かったですか？
+- NVIDIAはインデックス作成が最大3倍、推論が2倍と発表し、RTX 5090で1 GBのフォルダが約15分から4～5分になったとしました。メーカーの数値で、PromptQuorumの測定ではありません。
+- 環境によります。SurfSenseとAnythingLLMは文書に質問できるオープンソースのアプリで、リリースが続いています。PromptQuorumはどちらもHyperlinkの代替としてはテストしていません。
+- https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/
+- Hyperlink製品サイト（2026年3月12日のアーカイブ）
+- 機能、対応環境、動作要件、ファイル形式、価格の記載。
+- https://web.archive.org/web/20260313003751/https://hyperlink.nexa.ai/changelog
+- 2025年12月12日の1.1.1までのリリース一覧。
+- https://web.archive.org/web/20260305075056/https://hyperlink.nexa.ai/privacy-policy
+- Hyperlinkプライバシーポリシー（アーカイブ）
+- インデックス作成と推論の数値を示した2025年11月12日の発表。
+- https://www.qualcomm.com/developer/blog/2026/06/geniex-developer-preview
+- Qualcomm開発者ブログ：GenieXプレビュー
+- Qualcommが2026年にNexa AIを買収したことを確認。
+- 以前のWindows版の掲載先。カタログでは現在利用不可。
+- [SurfSenseレビュー](/ja/power-local-llm/surfsense-review) — 自分の文書に出典付きで答えるオープンソースのデスクトップアプリ。
+- Hyperlink（[hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/)，存档副本）是 Nexa AI 的桌面应用，曾为电脑上的文件建立索引，用自然语言回答问题并注明来源文件。在 PromptQuorum 核查过的官方渠道中已无法下载，更新日志停在2025年12月12日的1.1.1版。本评测介绍这一现状、应用功能、许可与价格、硬件要求以及本地替代方案。
+- Nexa AI 的 Hyperlink 已无法通过官方渠道下载。本文介绍这款本地 AI 文件搜索应用的功能、最后版本和替代品。
+- Hyperlink（Nexa AI）评测：官方下载渠道已失效，最后版本为2025年12月12日的1.1.1。介绍其功能和替代选择。
+- **Hyperlink（[hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/)，存档副本）是 Nexa AI 的闭源本地 AI 文件搜索应用，已无法通过官方渠道下载。** PromptQuorum 于2026年12月13日核查时，产品域名无法解析，安装包链接拒绝访问，Microsoft Store 目录显示该产品不可用。官方更新日志中的最后版本是2025年12月12日的1.1.1。未找到官方停运公告。
+- Hyperlink 是 Nexa AI 的闭源应用，可就本地文件提问并给出引用来源。Nexa AI 称其免费，但官方下载已失效，最后版本发布于2025年12月12日。
+- 官网和 Microsoft Store 均已无法下载（截至2026年12月13日）
+- 最后版本：2025年12月12日的1.1.1，已超过六个月未更新
+- 曾在本机为 PDF、Word、Markdown、文本、PowerPoint、PNG 和 JPEG 文件建立索引
+- 可下载的替代品：SurfSense、AnythingLLM、LM Studio
+- Hyperlink 曾是 Nexa AI 的免费闭源桌面应用，可就本地文件提问并给出引用；现已无法通过官方渠道获取。
+- 它像是一个只搜索自己文档和图片、用日常语言回答的私人搜索引擎。现在已不提供下载，新用户需要选用其他工具。
+- 官方渠道已失效：产品域名无法解析，Microsoft Store 显示产品不可用。
+- 官方更新日志显示，最后版本是2025年12月12日的1.1.1。
+- 曾在本地为文档、演示文稿和图片建立索引，回答时注明来源文件。
+- 存档官网提供 macOS（Apple Silicon）、Windows x64 和 Windows on ARM（Snapdragon）版本。
+- Nexa AI 现已并入高通；我们读到的公告都没有提及 Hyperlink。
+- Hyperlink 自2025年12月12日起没有更新，且无法通过官方渠道下载。我们认为该项目很可能已停止开发，请不要在新工作中依赖它。
+- Hyperlink 为闭源软件，PromptQuorum 未对其进行测试。功能描述来自 Nexa AI 的存档官网、隐私政策、更新日志以及 NVIDIA 的公告。
+- **以下为 Nexa AI 在其仍可获取时的说明：Hyperlink是一款桌面应用,能把你电脑上已有的文件变成一个可搜索、可问答的知识库——而不需要将其中任何一个上传到任何地方。** 它会为PDF、笔记、截图和演示幻灯片建立索引,然后你可以用日常语言输入问题,获得直接的答案,并附带指向具体文件(以及在适用情况下的具体段落)的引用,标明答案的出处。
+- 该产品没有公开代码仓库，没有安装包就无法从源码自行构建。其服务条款还禁止逆向工程。
+- 高通开发者博客确认高通在2026年收购了 Nexa AI；原 Nexa 团队现在开发 GenieX，一个面向高通设备的开源运行环境。nexa.ai 现在会跳转到 Qualcomm AI Hub。
+- 两个页面都未提及 Hyperlink，PromptQuorum 也未找到官方对下架原因或是否恢复的说明。互联网档案馆显示，产品网站在2026年3月12日仍可访问，自3月21日起返回错误页面。
+- 以下是 Hyperlink 仍可获取时 Nexa AI 所描述的功能。最后版本为1.1.1。
+- **限定范围搜索** — 用 @folder 和 @document 可将问题限定在所选资料内。
+- **硬件加速** — NVIDIA 称在 RTX AI PC 上索引速度最高提升3倍、推理速度提升2倍，测试使用 RTX 5090 和测试数据集。
+- 以下是应用仍可获取时 Nexa AI 自己记录为预期用途的工作流程，而非假设场景。
+- **不能，PromptQuorum 于2026年12月13日核查的官方渠道均无法获取。** 更新日志停在2025年12月12日的1.1.1版，未找到停运通知。
+- 跳转到 Qualcomm AI Hub，页面未提及 Hyperlink
+- 请勿使用镜像站或下载站的安装包，它们无法与官方来源核对。已安装的版本是否仍能运行或下载模型，PromptQuorum 未测试过。
+- **Nexa AI 曾表示 Hyperlink 的全部功能对个人和工作使用都免费。** 存档常见问题还称，今后可能推出清楚标明的可选 Pro 或 Enterprise 功能，已有功能保持免费。PromptQuorum 未找到付费价目表。
+- 由于没有公开的许可证文件，“专有”是本站的归类。存档的服务条款日期为2025年7月25日。
+- **以下是 Nexa AI 在存档官网公布的系统要求。** 仅当您仍有安装包或可运行的安装时才有意义。
+- Windows + NVIDIA RTX 20 或更新
+- Windows + 所列 AMD Ryzen AI 芯片
+- Windows on ARM（Snapdragon X Elite）
+- 存档页面前后矛盾：常见问题称 Intel 核显和 Snapdragon 完全支持，下载菜单却称 Intel 核显支持即将推出，并将 Windows ARM 版标为“仅聊天”，文件搜索稍后提供。
+- 保留原始文件，不要把应用索引当作任何内容的唯一副本
+- 不要指望修复或安全更新：最后版本发布于2025年12月
+- 选择仍在发布版本的工具，例如 SurfSense 或 AnythingLLM
+- 如果希望厂商停运后仍能保留可构建的副本，优先选开源
+- 以下是可就自己文件提问的本地选择。PromptQuorum 未将其中任何一款作为 Hyperlink 的直接替代品测试过；更多见 [Local LLM Software Directory](/zh/directory)。
+- **[SurfSense](https://github.com/MODSetter/SurfSense)** — 开源（Apache-2.0）桌面应用，回答带引用，可自选本地或远程模型；最新版本为2026年11月24日的 v2.4.0。见 [SurfSense 评测](/zh/power-local-llm/surfsense-review)。
+- **[Khoj](https://khoj.dev)** — 一款开源、可自行托管的"AI第二大脑",定位与Hyperlink非常相似(搜索并与自己的文档和笔记对话),但它是开源而非闭源。详见[Khoj评测](/zh/power-local-llm/khoj-ai-second-brain-review)。其仓库最近一次推送为2026年8月2日，已超过三个月。
+- **[AnythingLLM](https://anythingllm.com)** — 一款开源的桌面及自托管应用，可与自己的文档对话。详见[AnythingLLM评测](/zh/power-local-llm/anythingllm-review)。
+- **[LM Studio](https://lmstudio.ai/docs/app/basics/rag)** — 运行本地模型的闭源应用，可在聊天中附加 PDF、DOCX 和 TXT 文件；不会为文件夹建索引。见 [LM Studio 评测](/zh/power-local-llm/lm-studio-review)。
+- Khoj、PrivateGPT、Quivr、AnythingLLM 和 SurfSense 公开源代码，LM Studio 不公开。有公开仓库，即使项目停止，也能保留并构建副本。
+- 与本目录中的多数工具不同，Hyperlink 没有公开代码仓库。它是 Nexa AI 的专有软件，曾免费提供，但无法像 MIT 或 Apache 项目那样审计、自行构建或分叉。
+- “索引最高快3倍”“推理最高快2倍”的数字来自 NVIDIA 2025年11月12日的公告和 RTX 5090 上的测试，从不保证其他硬件或文件集合有同样结果。
+- 一些旧条目和文章仍称 Hyperlink 可免费下载。镜像站的安装包无法与官方版本核对，不要在存有私人文件的电脑上运行。
+- Nexa AI 还开发过 NexaSDK，原团队现在在高通开发 GenieX。这些是开发者工具，并非 Hyperlink 文件搜索应用。
+- Hyperlink 是 Nexa AI 的闭源应用，曾为本地文档和图片建立索引，用自然语言回答并给出引用。现已不再提供下载。
+- 官方渠道不能。2026年12月13日，hyperlink.nexa.ai 无法解析，安装包链接拒绝访问，Microsoft Store 目录显示该产品不可用。
+- Nexa AI 曾在官网表示应用的全部功能对个人和工作使用免费。现在已无法通过官方渠道获得。
+- 存档官网称：16 GB 内存的 Apple Silicon Mac，或配备8 GB NVIDIA RTX 或同级 AMD 显卡的 Windows；无独立显卡的 Windows 电脑需要32 GB 内存。
+- Nexa AI 的隐私政策称文件内容、查询和向量保留在设备上；检查更新时会发送应用版本号，匿名调试日志可能被发送。PromptQuorum 未核实。
+- 由 Nexa AI 开发。高通在2026年收购了 Nexa AI。我们读到的公告没有说明是否有人继续维护。
+- 没有迹象。官方更新日志的最后版本是2025年12月12日的1.1.1，官网已下线。未找到停运公告。
+- 安装应用并连接本地文件夹，系统会自动建立索引。之后用日常语言提问，并可用 @folder 或 @document 缩小范围。
+- 据存档常见问题：PDF、Word（.docx）、Markdown、纯文本、PowerPoint（.pptx）以及 PNG、JPEG 图片。
+- NVIDIA 称索引最高快3倍、推理快2倍，RTX 5090 上1 GB 文件夹从近15分钟缩短到4–5分钟。这是厂商数据，并非 PromptQuorum 测试。
+- 取决于您的设备。SurfSense 和 AnythingLLM 是可就文档提问的开源应用，仍在发布版本。PromptQuorum 未将它们作为 Hyperlink 替代品测试。
+- https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/
+- Hyperlink 产品网站（2026年3月12日存档）
+- https://web.archive.org/web/20260313003751/https://hyperlink.nexa.ai/changelog
+- https://web.archive.org/web/20260305075056/https://hyperlink.nexa.ai/privacy-policy
+- NVIDIA：Hyperlink 的 RTX 加速
+- https://www.qualcomm.com/developer/blog/2026/06/geniex-developer-preview
+- “Nexa AI is now a Qualcomm company” — GitHub 讨论
+- Product Hunt 上的 Hyperlink by Nexa AI
+- 原 Windows 版页面地址；商店目录现显示产品不可用。
+- [SurfSense 评测](/zh/power-local-llm/surfsense-review) — 就自己的文档给出带引用回答的开源桌面应用。
+- Hyperlink ([hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/), copia archivada) es una aplicación de escritorio de Nexa AI que indexaba los archivos de tu equipo y respondía en lenguaje natural citando el archivo de origen. Ya no se puede descargar desde ningú
+- Hyperlink de Nexa AI ya no se descarga desde canales oficiales. Qué hacía este buscador de archivos con IA local, su última versión y alternativas.
+- Reseña de Hyperlink (Nexa AI): las descargas oficiales han desaparecido; la última versión fue la 1.1.1 del 12 de diciembre de 2025. Funciones y alternativas.
+- **Hyperlink ([hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/), copia archivada) es el buscador de archivos con IA local y código cerrado de Nexa AI, y ya no se puede descargar desde los canales oficiales.** Cuando PromptQuorum lo revisó el 13 de diciembre de
+- Hyperlink es una aplicación de código cerrado de Nexa AI que respondía preguntas sobre tus archivos locales con citas. Nexa AI la presentaba como gratuita, pero las descargas oficiales ya no funcionan y la última versión es del 12 de diciembre de 2025.
+- Ya no se descarga desde el sitio oficial ni desde Microsoft Store, a 13 de diciembre de 2026
+- Última versión: 1.1.1 del 12 de diciembre de 2025, es decir, sin actualizaciones desde hace más de seis meses
+- Indexaba archivos PDF, Word, Markdown, texto, PowerPoint, PNG y JPEG en tu equipo
+- Respondía en lenguaje natural con referencia al archivo de origen
+- Anunciada como gratuita para uso personal y laboral, sin registro (sitio archivado)
+- Alternativas descargables: SurfSense, AnythingLLM, LM Studio
+- ¿Se puede descargar Hyperlink todavía?
+- Hyperlink era la aplicación gratuita y de código cerrado de Nexa AI para preguntar sobre archivos locales con citas; ya no está disponible en los canales oficiales.
+- Piensa en un buscador privado para tus documentos e imágenes que respondía en lenguaje normal. La aplicación ya no se ofrece para descargar, así que para una instalación nueva necesitas otra herramienta.
+- Los canales oficiales han desaparecido: el dominio del producto no responde y Microsoft Store lo da como no disponible.
+- Última versión: 1.1.1 del 12 de diciembre de 2025, según el registro de cambios oficial.
+- Indexaba documentos, presentaciones e imágenes en local y respondía citando el archivo de origen.
+- El sitio archivado ofrecía descargas para macOS (Apple Silicon), Windows x64 y Windows on ARM (Snapdragon).
+- Código cerrado (propietario), sin repositorio público.
+- Nexa AI forma parte ahora de Qualcomm; ninguno de los anuncios que leímos menciona Hyperlink.
+- Hyperlink no recibe actualizaciones desde el 12 de diciembre de 2025 y ya no se puede descargar desde los canales oficiales. En nuestra opinión, probablemente esté abandonado, así que no dependas de él para trabajo nuevo.
+- Hyperlink es de código cerrado y PromptQuorum no lo ha probado. Lo que se describe sobre sus funciones procede del sitio archivado, la política de privacidad y el registro de cambios de Nexa AI, y del anuncio de NVIDIA.
+- **Según Nexa AI, mientras estuvo disponible: Hyperlink es una aplicación de escritorio que convierte los archivos que ya tienes en tu ordenador en una base de conocimiento consultable y capaz de responder preguntas, sin subir ninguno de ellos a ningún sitio.** Indexa PDF, notas, capturas de pantalla
+- No hay un repositorio público de código, así que sin instalador no puedes compilarlo por tu cuenta. Además, sus condiciones de servicio prohíben la ingeniería inversa.
+- **Hyperlink fue desarrollado por Nexa AI, una empresa que se convirtió en una empresa de Qualcomm en marzo de 2026.** Antes de la adquisición, Nexa AI construía infraestructura de IA en el dispositivo, incluyendo el kit de herramientas NexaSDK y herramientas para modelos pequeños que ejecutan IA loc
+- El blog para desarrolladores de Qualcomm confirma que Qualcomm adquirió Nexa AI en 2026; el antiguo equipo de Nexa desarrolla ahora GenieX, un entorno de ejecución de código abierto para dispositivos Qualcomm. La dirección nexa.ai redirige hoy a Qualcomm AI Hub.
+- Ninguna de las dos páginas menciona Hyperlink, y PromptQuorum no encontró ninguna explicación oficial sobre su retirada o un posible regreso. Internet Archive muestra el sitio aún activo el 12 de marzo de 2026 y una página de error desde el 21 de marzo de 2026.
+- Esto es lo que Nexa AI documentó para Hyperlink mientras estuvo disponible. La última versión fue la 1.1.1.
+- **Búsqueda acotada** — @folder y @document limitaban una pregunta a las fuentes elegidas.
+- **Aceleración por hardware** — NVIDIA anunció en PC RTX AI una indexación hasta 3 veces más rápida y una inferencia 2 veces más rápida, medidas en una RTX 5090 con datos de prueba.
+- Estos son flujos de trabajo que la propia Nexa AI documentó como casos de uso previstos mientras la app estuvo disponible, no escenarios hipotéticos.
+- ¿Se puede descargar Hyperlink todavía?
+- **No, desde ningún canal oficial revisado por PromptQuorum el 13 de diciembre de 2026.** El registro de cambios termina en la versión 1.1.1 del 12 de diciembre de 2025 y no encontramos aviso de cierre.
+- El servidor de descargas del sitio antiguo deniega el acceso
+- El catálogo indica que el producto no está disponible
+- Redirige a Qualcomm AI Hub, que no menciona Hyperlink
+- Evita los instaladores de sitios espejo: no puedes compararlos con una fuente oficial. PromptQuorum no ha probado si una instalación existente sigue funcionando o puede descargar modelos.
+- **Nexa AI afirmaba que todo en Hyperlink era gratuito para uso personal y laboral.** Las preguntas frecuentes archivadas añadían que podrían llegar funciones Pro o Enterprise opcionales, claramente señaladas, y que las existentes seguirían siendo gratis. PromptQuorum no encontró lista de precios.
+- Gratis según las FAQ archivadas; la app ya no se ofrece
+- Cerrado; sin repositorio público
+- El sitio archivado decía que no hacía falta registro
+- Al no haber un archivo de licencia público, «propietario» es nuestra clasificación. Las condiciones de servicio archivadas llevan fecha del 25 de julio de 2025.
+- **Estos eran los requisitos publicados por Nexa AI en el sitio archivado.** Solo importan si todavía tienes un instalador o una instalación que funcione.
+- Windows, NVIDIA RTX 20 o posterior
+- Windows, AMD Radeon comparable
+- Windows, chips AMD Ryzen AI listados
+- Windows on ARM, Snapdragon X Elite
+- La página archivada se contradecía: las FAQ daban Intel integrado y Snapdragon por plenamente compatibles, pero el menú anunciaba la iGPU Intel como futura y la versión Windows ARM como «solo chat», con búsqueda de archivos más adelante.
+- Como la aplicación ya no se ofrece, la cuestión es sobre todo qué hacer ahora.
+- Ya tienes Hyperlink instalado
+- Conserva los archivos originales; no trates el índice de la app como única copia de nada
+- No esperes correcciones ni parches de seguridad: la última versión es de diciembre de 2025
+- Prepara un sustituto antes de depender de sus respuestas para trabajo importante
+- Buscas ahora una aplicación así
+- Elige una herramienta que siga publicando versiones, como SurfSense o AnythingLLM
+- Prefiere código abierto si quieres conservar una copia compilable cuando un proveedor se retire
+- Pruébala primero con una carpeta pequeña y comprueba que las citas apuntan a los pasajes correctos
+- Estas son opciones locales para preguntar sobre tus archivos. PromptQuorum no ha probado ninguna como sustituto directo de Hyperlink; consulta el [Local LLM Software Directory](/es/directory).
+- **[SurfSense](https://github.com/MODSetter/SurfSense)** — aplicación de escritorio de código abierto (Apache-2.0) con respuestas citadas y un modelo local o remoto a tu elección; última versión v2.4.0 del 24 de noviembre de 2026. Ver la [reseña de SurfSense](/es/power-local-llm/surfsense-review).
+- **[Khoj](https://khoj.dev)** — un "segundo cerebro de IA" de código abierto y autoalojable con un posicionamiento muy similar al de Hyperlink (buscar y chatear con tus propios documentos y notas), pero de código abierto en lugar de cerrado. Consulta la [reseña de Khoj](/es/power-local-llm/khoj-ai-se
+- **[AnythingLLM](https://anythingllm.com)** — una app de escritorio y autoalojada de código abierto para chatear con tus propios documentos. Consulta la [reseña de AnythingLLM](/es/power-local-llm/anythingllm-review).
+- **[LM Studio](https://lmstudio.ai/docs/app/basics/rag)** — aplicación de código cerrado para ejecutar modelos locales que permite adjuntar archivos PDF, DOCX y TXT a un chat; no indexa carpetas. Ver la [reseña de LM Studio](/es/power-local-llm/lm-studio-review).
+- Khoj, PrivateGPT, Quivr, AnythingLLM y SurfSense publican su código fuente; LM Studio no. Un repositorio abierto permite conservar y compilar una copia aunque un proyecto se detenga.
+- A diferencia de la mayoría de herramientas de este directorio, Hyperlink no tiene repositorio público. Este software propietario de Nexa AI se ofrecía sin coste, pero no se podía auditar, compilar ni bifurcar como un proyecto MIT o Apache.
+- Las cifras de «indexación hasta 3 veces más rápida» e «inferencia hasta 2 veces más rápida» proceden del anuncio de NVIDIA del 12 de noviembre de 2025 y de una prueba en una RTX 5090. Nunca garantizaron lo mismo en otro hardware.
+- Error 3: descargar Hyperlink de un sitio de terceros
+- Fichas y artículos antiguos aún presentan Hyperlink como descarga gratuita. Un instalador de un sitio espejo no puede verificarse, así que no lo ejecutes en un equipo con archivos privados.
+- Nexa AI también creó NexaSDK, y el antiguo equipo desarrolla ahora GenieX en Qualcomm. Son herramientas para desarrolladores, no el buscador Hyperlink; que estén disponibles no dice nada sobre Hyperlink.
+- Hyperlink es una aplicación de código cerrado de Nexa AI que indexaba documentos e imágenes locales y respondía en lenguaje natural con citas. Ya no se ofrece para descargar.
+- ¿Puedo descargar Hyperlink todavía?
+- No desde los canales oficiales. El 13 de diciembre de 2026 el dominio hyperlink.nexa.ai no respondía, los enlaces del instalador denegaban el acceso y el catálogo de Microsoft Store daba el producto como no disponible.
+- Nexa AI decía en su sitio que todo en la aplicación era gratuito para uso personal y laboral. Esa oferta ya no se puede aprovechar desde los canales oficiales.
+- ¿Hyperlink es de código abierto?
+- No. Hyperlink es software propietario de código cerrado, sin repositorio público.
+- Según el sitio archivado: un Mac con Apple Silicon y 16 GB de RAM, o Windows con GPU NVIDIA RTX o AMD comparable de 8 GB. Los PC Windows sin GPU dedicada necesitaban 32 GB de RAM.
+- ¿Hyperlink subía mis archivos a la nube?
+- La política de privacidad de Nexa AI decía que contenidos, consultas y embeddings se quedaban en el dispositivo; la versión de la app se enviaba al buscar actualizaciones y podían enviarse registros anonimizados. PromptQuorum no lo ha verificado.
+- Lo creó Nexa AI. Qualcomm adquirió Nexa AI en 2026. Los anuncios que leímos no dicen quién mantiene Hyperlink, si es que alguien lo hace.
+- ¿Hyperlink sigue mantenido?
+- No hay señales de ello. La última versión del registro oficial es la 1.1.1 del 12 de diciembre de 2025 y el sitio oficial está fuera de línea. No encontramos anuncio de cierre.
+- ¿Cómo se usaba Hyperlink?
+- Instalabas la app y conectabas carpetas locales, que se indexaban solas. Después preguntabas en lenguaje normal y podías acotar con @folder o @document.
+- ¿Qué tipos de archivo admitía Hyperlink?
+- Según las FAQ archivadas: PDF, Word (.docx), Markdown, texto plano, PowerPoint (.pptx) e imágenes PNG o JPEG.
+- ¿Cuánto más rápido era Hyperlink con una GPU NVIDIA RTX?
+- NVIDIA anunció hasta 3 veces más velocidad de indexación y 2 veces más en inferencia, con una carpeta de 1 GB pasando de casi 15 minutos a 4-5 en una RTX 5090. Son cifras del fabricante, no pruebas de PromptQuorum.
+- ¿Cuál es la mejor alternativa a Hyperlink?
+- Depende de tu equipo. SurfSense y AnythingLLM son aplicaciones de código abierto para preguntar sobre documentos y siguen publicando versiones. PromptQuorum no ha probado ninguna como sustituto de Hyperlink.
+- https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/
+- Sitio de Hyperlink (archivo del 12 de marzo de 2026)
+- Funciones, plataformas, requisitos, tipos de archivo y declaración de precio.
+- https://web.archive.org/web/20260313003751/https://hyperlink.nexa.ai/changelog
+- Registro de cambios de Hyperlink (archivo)
+- Lista de versiones hasta la 1.1.1 del 12 de diciembre de 2025.
+- https://web.archive.org/web/20260305075056/https://hyperlink.nexa.ai/privacy-policy
+- Política de privacidad de Hyperlink (archivo)
+- Qué se quedaba en el dispositivo y qué se enviaba.
+- NVIDIA: aceleración RTX para Hyperlink
+- Anuncio del 12 de noviembre de 2025 con las cifras de indexación e inferencia.
+- https://www.qualcomm.com/developer/blog/2026/06/geniex-developer-preview
+- Blog de Qualcomm para desarrolladores: GenieX
+- Confirma que Qualcomm adquirió Nexa AI en 2026.
+- «Nexa AI is now a Qualcomm company» — debate en GitHub
+- Publicación de la comunidad del 21 de marzo de 2026.
+- Ficha original del producto y comentarios de sus creadores.
+- La antigua dirección de la ficha de Windows; el catálogo indica ahora que el producto no está disponible.
+- [Reseña de SurfSense](/es/power-local-llm/surfsense-review) — aplicación de código abierto para respuestas citadas sobre tus documentos.
+- Hyperlink ([hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/), cópia arquivada) é um aplicativo de desktop da Nexa AI que indexava os arquivos do seu computador e respondia em linguagem natural citando o arquivo de origem. Ele não pode mais ser baixado por nen
+- O Hyperlink, da Nexa AI, não pode mais ser baixado por canais oficiais. O que essa busca de arquivos com IA local fazia, a última versão e alternativas.
+- Análise do Hyperlink (Nexa AI): os downloads oficiais sumiram; a última versão foi a 1.1.1 de 12 de dezembro de 2025. O que fazia e o que usar.
+- **O Hyperlink ([hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/), cópia arquivada) é a busca de arquivos com IA local e código fechado da Nexa AI, e não pode mais ser baixado pelos canais oficiais.** Na verificação da PromptQuorum em 13 de dezembro de 2026, o
+- O Hyperlink é um aplicativo de código fechado da Nexa AI que respondia perguntas sobre seus arquivos locais com citações. A Nexa AI o apresentava como gratuito, mas os downloads oficiais não funcionam mais e a última versão é de 12 de dezembro de 2025.
+- Não pode mais ser baixado no site oficial nem na Microsoft Store, em 13 de dezembro de 2026
+- Última versão: 1.1.1 de 12 de dezembro de 2025, ou seja, sem atualização há mais de seis meses
+- Indexava arquivos PDF, Word, Markdown, texto, PowerPoint, PNG e JPEG no seu computador
+- Respondia em linguagem natural indicando o arquivo de origem
+- Anunciado como gratuito para uso pessoal e de trabalho, sem cadastro (site arquivado)
+- Alternativas para baixar: SurfSense, AnythingLLM, LM Studio
+- Ainda dá para baixar o Hyperlink?
+- O Hyperlink era o app gratuito e de código fechado da Nexa AI para perguntar sobre arquivos locais com citações; ele não está mais disponível nos canais oficiais.
+- Pense em um buscador privado para seus documentos e imagens que respondia em linguagem comum. O app não é mais oferecido para download, então para uma nova instalação você precisa de outra ferramenta.
+- Os canais oficiais sumiram: o domínio do produto não responde e a Microsoft Store informa que ele não está disponível.
+- Última versão: 1.1.1 de 12 de dezembro de 2025, segundo o registro oficial de versões.
+- Indexava documentos, apresentações e imagens localmente e respondia citando o arquivo de origem.
+- O site arquivado oferecia downloads para macOS (Apple Silicon), Windows x64 e Windows on ARM (Snapdragon).
+- Código fechado (proprietário), sem repositório público.
+- A Nexa AI agora faz parte da Qualcomm; nenhum dos anúncios que lemos menciona o Hyperlink.
+- O Hyperlink não recebe atualizações desde 12 de dezembro de 2025 e não pode mais ser baixado pelos canais oficiais. Na nossa avaliação, o projeto provavelmente foi abandonado; não dependa dele para trabalhos novos.
+- O Hyperlink é de código fechado e a PromptQuorum não o testou. O que se descreve sobre suas funções vem do site arquivado, da política de privacidade e do registro de versões da Nexa AI e do anúncio da NVIDIA.
+- **Segundo a Nexa AI, enquanto esteve disponível: Hyperlink é um aplicativo de desktop que transforma os arquivos que já estão no seu computador em uma base de conhecimento pesquisável e capaz de responder perguntas — sem enviar nenhum deles para lugar nenhum.** Ele indexa PDFs, notas, capturas de te
+- Não há repositório público de código, então sem instalador não é possível compilá-lo por conta própria. Os termos de serviço também proíbem engenharia reversa.
+- **O Hyperlink foi desenvolvido pela Nexa AI, uma empresa que se tornou uma empresa da Qualcomm em março de 2026.** Antes da aquisição, a Nexa AI construía infraestrutura de IA no dispositivo, incluindo o kit de ferramentas NexaSDK e ferramentas de modelos pequenos para rodar IA localmente em celular
+- O blog de desenvolvedores da Qualcomm confirma que a Qualcomm adquiriu a Nexa AI em 2026; a antiga equipe da Nexa agora desenvolve o GenieX, um runtime de código aberto para dispositivos Qualcomm. O endereço nexa.ai hoje redireciona para o Qualcomm AI Hub.
+- Nenhuma das duas páginas menciona o Hyperlink, e a PromptQuorum não encontrou explicação oficial sobre a retirada ou um possível retorno. O Internet Archive mostra o site ainda no ar em 12 de março de 2026 e uma página de erro a partir de 21 de março de 2026.
+- Isto é o que a Nexa AI documentou sobre o Hyperlink enquanto ele estava disponível. A última versão foi a 1.1.1.
+- **Busca focada** — @folder e @document limitavam uma pergunta às fontes escolhidas.
+- **Aceleração por hardware** — a NVIDIA informou em PCs RTX AI indexação até 3 vezes mais rápida e inferência 2 vezes mais rápida, medidas em uma RTX 5090 com dados de teste.
+- Estes são fluxos de trabalho que a própria Nexa AI documentou como casos de uso pretendidos enquanto o app esteve disponível, não cenários hipotéticos.
+- Ainda dá para baixar o Hyperlink?
+- **Não, por nenhum canal oficial verificado pela PromptQuorum em 13 de dezembro de 2026.** O registro de versões termina na 1.1.1 de 12 de dezembro de 2025, e não encontramos aviso de encerramento.
+- O servidor de download do site antigo nega acesso
+- O catálogo informa que o produto não está disponível
+- Redireciona para o Qualcomm AI Hub, que não menciona o Hyperlink
+- Evite instaladores de sites espelho: não há como compará-los com uma fonte oficial. A PromptQuorum não testou se uma instalação existente ainda funciona ou consegue baixar modelos.
+- **A Nexa AI afirmava que tudo no Hyperlink era gratuito para uso pessoal e de trabalho.** A FAQ arquivada acrescentava que recursos Pro ou Enterprise opcionais poderiam vir, claramente identificados, e que os existentes continuariam grátis. A PromptQuorum não encontrou tabela de preços.
+- Grátis segundo a FAQ arquivada; o app não é mais oferecido
+- Fechado; sem repositório público
+- O site arquivado dizia que não era preciso cadastro
+- Sem um arquivo de licença público, "proprietário" é a nossa classificação. Os termos de serviço arquivados são datados de 25 de julho de 2025.
+- **Estes eram os requisitos publicados pela Nexa AI no site arquivado.** Eles só importam se você ainda tiver um instalador ou uma instalação funcionando.
+- Windows, NVIDIA RTX 20 ou mais nova
+- Windows, AMD Radeon comparável
+- Windows, chips AMD Ryzen AI listados
+- Windows on ARM, Snapdragon X Elite
+- A página arquivada se contradizia: a FAQ dava Intel integrada e Snapdragon como totalmente suportados, mas o menu anunciava a iGPU Intel como futura e a versão Windows ARM como "somente chat", com busca de arquivos depois.
+- Como o app não é mais oferecido, a questão é principalmente o que fazer agora.
+- Você já tem o Hyperlink instalado
+- Mantenha os arquivos originais; não trate o índice do app como única cópia de nada
+- Não espere correções nem atualizações de segurança: a última versão é de dezembro de 2025
+- Monte um substituto antes de depender das respostas dele em trabalhos importantes
+- Você procura um app assim agora
+- Escolha uma ferramenta que continue lançando versões, como SurfSense ou AnythingLLM
+- Prefira código aberto para manter uma cópia compilável caso um fornecedor pare
+- Teste primeiro com uma pasta pequena e confira se as citações apontam para os trechos certos
+- Estas são opções locais para perguntar sobre seus arquivos. A PromptQuorum não testou nenhuma como substituta direta do Hyperlink; veja o [Local LLM Software Directory](/pt/directory).
+- **[SurfSense](https://github.com/MODSetter/SurfSense)** — app de desktop de código aberto (Apache-2.0) com respostas citadas e um modelo local ou remoto à sua escolha; última versão v2.4.0 de 24 de novembro de 2026. Veja a [análise do SurfSense](/pt/power-local-llm/surfsense-review).
+- **[Khoj](https://khoj.dev)** — um "segundo cérebro de IA" de código aberto e auto-hospedável com posicionamento muito similar ao do Hyperlink (buscar e conversar com seus próprios documentos e notas), mas de código aberto em vez de fechado. Veja a [análise do Khoj](/pt/power-local-llm/khoj-ai-second
+- **[AnythingLLM](https://anythingllm.com)** — um app de desktop e auto-hospedado de código aberto para conversar com seus próprios documentos. Veja a [análise do AnythingLLM](/pt/power-local-llm/anythingllm-review).
+- **[LM Studio](https://lmstudio.ai/docs/app/basics/rag)** — app de código fechado para rodar modelos locais que permite anexar arquivos PDF, DOCX e TXT a um chat; não indexa pastas. Veja a [análise do LM Studio](/pt/power-local-llm/lm-studio-review).
+- Khoj, PrivateGPT, Quivr, AnythingLLM e SurfSense publicam o código-fonte; o LM Studio não. Um repositório aberto permite manter e compilar uma cópia mesmo que um projeto pare.
+- Ao contrário da maioria das ferramentas deste diretório, o Hyperlink não tem repositório público. Esse software proprietário da Nexa AI era oferecido sem custo, mas não podia ser auditado, compilado nem bifurcado como um projeto MIT ou Apache.
+- Os números "indexação até 3 vezes mais rápida" e "inferência até 2 vezes mais rápida" vêm do anúncio da NVIDIA de 12 de novembro de 2025 e de um teste em uma RTX 5090. Nunca garantiram o mesmo em outro hardware.
+- Erro 3: baixar o Hyperlink de um site de terceiros
+- Listagens e artigos antigos ainda apresentam o Hyperlink como download gratuito. Um instalador de site espelho não pode ser verificado, então não o execute em uma máquina com arquivos privados.
+- A Nexa AI também criou o NexaSDK, e a antiga equipe agora desenvolve o GenieX na Qualcomm. São ferramentas para desenvolvedores, não a busca Hyperlink; a disponibilidade delas não diz nada sobre o Hyperlink.
+- O Hyperlink é um app de código fechado da Nexa AI que indexava documentos e imagens locais e respondia em linguagem natural com citações. Ele não é mais oferecido para download.
+- Ainda consigo baixar o Hyperlink?
+- Não pelos canais oficiais. Em 13 de dezembro de 2026, o domínio hyperlink.nexa.ai não respondia, os links do instalador negavam acesso e o catálogo da Microsoft Store informava que o produto não estava disponível.
+- A Nexa AI dizia em seu site que tudo no app era gratuito para uso pessoal e de trabalho. Essa oferta não pode mais ser aproveitada pelos canais oficiais.
+- Não. O Hyperlink é software proprietário de código fechado, sem repositório público.
+- Quais eram os requisitos do sistema?
+- Segundo o site arquivado: um Mac com Apple Silicon e 16 GB de RAM, ou Windows com GPU NVIDIA RTX ou AMD comparável de 8 GB. PCs Windows sem GPU dedicada precisavam de 32 GB de RAM.
+- O Hyperlink enviava meus arquivos para a nuvem?
+- A política de privacidade da Nexa AI dizia que conteúdos, consultas e embeddings ficavam no aparelho; a versão do app era enviada na checagem de atualizações e logs anonimizados podiam ser enviados. A PromptQuorum não verificou isso.
+- A Nexa AI o criou. A Qualcomm adquiriu a Nexa AI em 2026. Os anúncios que lemos não dizem quem mantém o Hyperlink, se é que alguém o faz.
+- O Hyperlink ainda é mantido?
+- Não há sinal disso. A última versão no registro oficial é a 1.1.1 de 12 de dezembro de 2025 e o site oficial está fora do ar. Não encontramos anúncio de encerramento.
+- Como se usava o Hyperlink?
+- Você instalava o app e conectava pastas locais, indexadas automaticamente. Depois perguntava em linguagem comum e podia restringir com @folder ou @document.
+- Quais tipos de arquivo o Hyperlink aceitava?
+- Segundo a FAQ arquivada: PDF, Word (.docx), Markdown, texto simples, PowerPoint (.pptx) e imagens PNG ou JPEG.
+- Quanto mais rápido o Hyperlink era em uma GPU NVIDIA RTX?
+- A NVIDIA informou indexação até 3 vezes mais rápida e inferência 2 vezes mais rápida, com uma pasta de 1 GB caindo de quase 15 minutos para 4-5 em uma RTX 5090. São números do fabricante, não testes da PromptQuorum.
+- Qual é a melhor alternativa ao Hyperlink?
+- Depende do seu equipamento. SurfSense e AnythingLLM são apps de código aberto para perguntar sobre documentos e continuam lançando versões. A PromptQuorum não testou nenhum deles como substituto do Hyperlink.
+- https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/
+- Site do Hyperlink (arquivo de 12 de março de 2026)
+- Funções, plataformas, requisitos, tipos de arquivo e declaração de preço.
+- https://web.archive.org/web/20260313003751/https://hyperlink.nexa.ai/changelog
+- Registro de versões do Hyperlink (arquivo)
+- Lista de versões até a 1.1.1 de 12 de dezembro de 2025.
+- https://web.archive.org/web/20260305075056/https://hyperlink.nexa.ai/privacy-policy
+- Política de privacidade do Hyperlink (arquivo)
+- O que ficava no aparelho e o que era enviado.
+- NVIDIA: aceleração RTX para o Hyperlink
+- Anúncio de 12 de novembro de 2025 com os números de indexação e inferência.
+- https://www.qualcomm.com/developer/blog/2026/06/geniex-developer-preview
+- Blog de desenvolvedores da Qualcomm: prévia do GenieX
+- Confirma que a Qualcomm adquiriu a Nexa AI em 2026.
+- Publicação da comunidade de 21 de março de 2026.
+- Ficha original do produto e comentários dos criadores.
+- O antigo endereço da ficha do Windows; o catálogo agora informa que o produto não está disponível.
+- [Análise do SurfSense](/pt/power-local-llm/surfsense-review) — app de código aberto para respostas citadas sobre seus documentos.
+- Hyperlink ([hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/)، نسخة مؤرشفة) تطبيق سطح مكتب من Nexa AI كان يفهرس ملفات حاسوبك ويجيب عن الأسئلة بلغة طبيعية مع ذكر الملف المصدر. لم يعد تنزيله متاحاً من أي قناة رسمية تحققت منها PromptQuorum، وينتهي سجل التغييرات ع
+- لم يعد بالإمكان تنزيل Hyperlink من Nexa AI عبر القنوات الرسمية. ما كان يقدمه بحث الملفات بالذكاء الاصطناعي المحلي، وآخر إصدار، والبدائل.
+- مراجعة Hyperlink (Nexa AI): اختفت قنوات التنزيل الرسمية، وآخر إصدار هو 1.1.1 بتاريخ 12 ديسمبر 2025. ما كان يفعله وما يمكن استخدامه بدلاً منه.
+- **Hyperlink ([hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/)، نسخة مؤرشفة) هو تطبيق Nexa AI مغلق المصدر للبحث في الملفات بالذكاء الاصطناعي المحلي، ولم يعد تنزيله ممكناً من القنوات الرسمية.** عند تحقق PromptQuorum في 13 ديسمبر 2026، لم يعد نطاق المنتج يعمل، 
+- Hyperlink تطبيق مغلق المصدر من Nexa AI كان يجيب عن أسئلتك حول ملفاتك المحلية مع الاستشهاد بالمصدر. وصفته Nexa AI بأنه مجاني، لكن التنزيلات الرسمية لم تعد تعمل، وآخر إصدار يعود إلى 12 ديسمبر 2025.
+- لم يعد متاحاً من الموقع الرسمي ولا من Microsoft Store حتى 13 ديسمبر 2026
+- آخر إصدار: 1.1.1 بتاريخ 12 ديسمبر 2025، أي بلا تحديث منذ أكثر من ستة أشهر
+- كان يفهرس ملفات PDF وWord وMarkdown والنصوص وPowerPoint وPNG وJPEG على حاسوبك
+- كان يجيب بلغة طبيعية مع الإشارة إلى الملف المصدر
+- ذكر الموقع المؤرشف أنه مجاني للاستخدام الشخصي والعملي دون تسجيل
+- بدائل متاحة للتنزيل: SurfSense وAnythingLLM وLM Studio
+- هل ما زال تنزيل Hyperlink ممكناً؟
+- كان Hyperlink تطبيق Nexa AI المجاني مغلق المصدر لطرح الأسئلة على الملفات المحلية مع الاستشهاد؛ ولم يعد متاحاً عبر القنوات الرسمية.
+- تخيّله محرك بحث خاصاً بمستنداتك وصورك يجيب بلغة عادية. لم يعد التطبيق متاحاً للتنزيل، لذا تحتاج إلى أداة أخرى عند الإعداد من جديد.
+- اختفت القنوات الرسمية: نطاق المنتج لا يعمل، وMicrosoft Store يعرضه كمنتج غير متاح.
+- آخر إصدار: 1.1.1 بتاريخ 12 ديسمبر 2025 وفق سجل التغييرات الرسمي.
+- كان يفهرس المستندات والعروض والصور محلياً ويجيب مع ذكر الملف المصدر.
+- قدّم الموقع المؤرشف تنزيلات لنظام macOS (Apple Silicon) وWindows x64 وWindows on ARM (Snapdragon).
+- مغلق المصدر (احتكاري) دون مستودع شيفرة عام.
+- أصبحت Nexa AI جزءاً من Qualcomm؛ ولا يذكر أي إعلان قرأناه Hyperlink.
+- لم يتلقَّ Hyperlink أي تحديث منذ 12 ديسمبر 2025 ولا يمكن تنزيله من القنوات الرسمية. وفي تقديرنا أنه متوقف على الأرجح، فلا تعتمد عليه في أعمال جديدة.
+- Hyperlink مغلق المصدر، ولم تختبره PromptQuorum. وصف وظائفه مأخوذ من موقع Nexa AI المؤرشف وسياسة الخصوصية وسجل التغييرات، ومن إعلان NVIDIA.
+- **بحسب Nexa AI حين كان متاحاً: Hyperlink تطبيق سطح مكتب يحوّل الملفات الموجودة بالفعل على جهاز الكمبيوتر الخاص بك إلى قاعدة معرفة قابلة للبحث والإجابة عن الأسئلة — دون رفع أي منها إلى أي مكان.** يفهرس ملفات PDF والملاحظات ولقطات الشاشة وشرائح العروض التقديمية، ثم يتيح لك كتابة سؤال بلغة بسيطة والحصو
+- لا يوجد مستودع شيفرة عام، لذا لا يمكن بناؤه من المصدر دون مثبّت. كما تحظر شروط الخدمة الهندسة العكسية.
+- **طوّرت Hyperlink شركة Nexa AI، التي أصبحت شركة تابعة لـQualcomm في مارس 2026.** قبل الاستحواذ، بنت Nexa AI بنية تحتية للذكاء الاصطناعي على الجهاز، بما في ذلك حزمة أدوات NexaSDK وأدوات النماذج الصغيرة لتشغيل الذكاء الاصطناعي محليًا على الهواتف وأجهزة الكمبيوتر المحمولة وغيرها من أجهزة الحافة.
+- تؤكد مدونة مطوري Qualcomm أن Qualcomm استحوذت على Nexa AI في 2026؛ ويطوّر فريق Nexa السابق الآن GenieX، وهو بيئة تشغيل مفتوحة المصدر لأجهزة Qualcomm. ويحوّل العنوان nexa.ai حالياً إلى Qualcomm AI Hub.
+- لا تذكر أي من الصفحتين Hyperlink، ولم تجد PromptQuorum توضيحاً رسمياً لسبب سحبه أو احتمال عودته. يُظهر Internet Archive الموقع متاحاً في 12 مارس 2026، ثم صفحة خطأ منذ 21 مارس 2026.
+- هذا ما وثّقته Nexa AI عن Hyperlink حين كان متاحاً. كان آخر إصدار 1.1.1.
+- **بحث محدد النطاق** — كان @folder و@document يحصران السؤال في المصادر التي تختارها.
+- **تسريع بالعتاد** — أعلنت NVIDIA على حواسيب RTX AI فهرسة أسرع حتى 3 أضعاف واستدلالاً أسرع ضعفين، بقياس على RTX 5090 ببيانات اختبار.
+- هذه سيناريوهات عمل وثّقتها Nexa AI نفسها كحالات استخدام مقصودة حين كان التطبيق متاحاً، وليست سيناريوهات افتراضية.
+- هل ما زال تنزيل Hyperlink ممكناً؟
+- **لا، ليس من أي قناة رسمية تحققت منها PromptQuorum في 13 ديسمبر 2026.** ينتهي سجل التغييرات عند 1.1.1 بتاريخ 12 ديسمبر 2025، ولم نجد إشعاراً بالإيقاف.
+- خادم التنزيل الذي استخدمه الموقع القديم يرفض الوصول
+- يفيد كتالوج المتجر بأن المنتج غير متاح
+- يحوّل إلى Qualcomm AI Hub الذي لا يذكر Hyperlink
+- تجنّب المثبّتات من المواقع البديلة، إذ لا يمكن مطابقتها مع مصدر رسمي. لم تختبر PromptQuorum ما إذا كانت النسخة المثبتة ما زالت تعمل أو تستطيع تنزيل النماذج.
+- **قالت Nexa AI إن كل ما في Hyperlink مجاني للاستخدام الشخصي والعملي.** وأضافت الأسئلة الشائعة المؤرشفة أن ميزات Pro أو Enterprise اختيارية قد تأتي لاحقاً بوسم واضح، وأن الميزات القائمة تبقى مجانية. لم تجد PromptQuorum قائمة أسعار.
+- مجاني وفق الأسئلة المؤرشفة؛ ولم يعد التطبيق متاحاً
+- ذكر الموقع المؤرشف أن التسجيل غير مطلوب
+- لغياب ملف ترخيص عام، فإن «احتكاري» هو تصنيفنا. شروط الخدمة المؤرشفة مؤرخة في 25 يوليو 2025.
+- **هذه متطلبات نشرتها Nexa AI على الموقع المؤرشف.** ولا تهم إلا إذا كان لديك مثبّت أو نسخة تعمل.
+- Windows مع NVIDIA RTX 20 أو أحدث
+- Windows مع AMD Radeon مماثلة
+- Windows مع شرائح AMD Ryzen AI المذكورة
+- Windows on ARM مع Snapdragon X Elite
+- كانت الصفحة المؤرشفة متناقضة: وصفت الأسئلة الشائعة رسوميات Intel المدمجة وSnapdragon بأنها مدعومة بالكامل، بينما أعلنت قائمة التنزيل أن دعم Intel iGPU قادم ووسمت نسخة Windows ARM بأنها «دردشة فقط».
+- بما أن التطبيق لم يعد متاحاً، فالسؤال هو ما العمل الآن.
+- إذا كان Hyperlink مثبتاً لديك
+- احتفظ بملفاتك الأصلية ولا تجعل فهرس التطبيق النسخة الوحيدة لأي شيء
+- لا تنتظر إصلاحات أو تحديثات أمنية: آخر إصدار من ديسمبر 2025
+- جهّز بديلاً قبل الاعتماد على إجاباته في عمل مهم
+- إذا كنت تبحث الآن عن تطبيق مماثل
+- اختر أداة ما زالت تصدر نسخاً، مثل SurfSense أو AnythingLLM
+- فضّل المصدر المفتوح إن أردت نسخة قابلة للبناء عند توقف المورّد
+- جرّبه على مجلد صغير أولاً وتأكد أن الاستشهادات تشير إلى المقاطع الصحيحة
+- هذه خيارات محلية لطرح الأسئلة على ملفاتك. لم تختبر PromptQuorum أياً منها كبديل مباشر لـ Hyperlink؛ راجع [Local LLM Software Directory](/ar/directory).
+- **[SurfSense](https://github.com/MODSetter/SurfSense)** — تطبيق سطح مكتب مفتوح المصدر (Apache-2.0) بإجابات موثقة ونموذج محلي أو بعيد تختاره؛ أحدث إصدار v2.4.0 بتاريخ 24 نوفمبر 2026. راجع [مراجعة SurfSense](/ar/power-local-llm/surfsense-review).
+- **[Khoj](https://khoj.dev)** — "دماغ ثانٍ بالذكاء الاصطناعي" مفتوح المصدر وقابل للاستضافة الذاتية بموقع مشابه جدًا لـHyperlink (البحث والمحادثة مع مستنداتك وملاحظاتك الخاصة)، لكنه مفتوح المصدر بدلًا من مغلق. راجع [مراجعة Khoj](/ar/power-local-llm/khoj-ai-second-brain-review). كان آخر دفع إلى مستودعه
+- **[AnythingLLM](https://anythingllm.com)** — تطبيق سطح مكتب مفتوح المصدر ومستضاف ذاتياً للمحادثة مع مستنداتك الخاصة. راجع [مراجعة AnythingLLM](/ar/power-local-llm/anythingllm-review).
+- **[LM Studio](https://lmstudio.ai/docs/app/basics/rag)** — تطبيق مغلق المصدر لتشغيل النماذج المحلية يتيح إرفاق ملفات PDF وDOCX وTXT بالمحادثة، ولا يفهرس المجلدات. راجع [مراجعة LM Studio](/ar/power-local-llm/lm-studio-review).
+- تنشر Khoj وPrivateGPT وQuivr وAnythingLLM وSurfSense شيفرتها المصدرية، بخلاف LM Studio. المستودع المفتوح يتيح الاحتفاظ بنسخة وبناءها حتى لو توقف المشروع.
+- بخلاف معظم الأدوات في هذا الدليل، لا يملك Hyperlink مستودع شيفرة عاماً. كان برنامج Nexa AI الاحتكاري يُقدَّم مجاناً، لكن لم يكن بالإمكان تدقيقه أو بناؤه أو تفريعه مثل مشاريع MIT أو Apache.
+- أرقام «فهرسة أسرع حتى 3 أضعاف» و«استدلال أسرع حتى ضعفين» من إعلان NVIDIA بتاريخ 12 نوفمبر 2025 ومن اختبار على RTX 5090، ولم تكن يوماً ضماناً لعتاد آخر.
+- الخطأ 3: تنزيل Hyperlink من موقع طرف ثالث
+- ما زالت قوائم ومقالات قديمة تصف Hyperlink بأنه تنزيل مجاني. لا يمكن التحقق من مثبّت من موقع بديل، فلا تشغّله على جهاز يحوي ملفات خاصة.
+- طوّرت Nexa AI أيضاً NexaSDK، ويطوّر الفريق السابق الآن GenieX لدى Qualcomm. هذه أدوات للمطورين وليست تطبيق البحث Hyperlink.
+- تطبيق مغلق المصدر من Nexa AI كان يفهرس المستندات والصور المحلية ويجيب بلغة طبيعية مع الاستشهاد. لم يعد متاحاً للتنزيل.
+- هل ما زال بإمكاني تنزيل Hyperlink؟
+- ليس من القنوات الرسمية. في 13 ديسمبر 2026 لم يعمل النطاق hyperlink.nexa.ai، ورفضت روابط المثبّت الوصول، وأفاد كتالوج Microsoft Store بأن المنتج غير متاح.
+- ذكرت Nexa AI على موقعها أن كل ما في التطبيق مجاني للاستخدام الشخصي والعملي. لم يعد بالإمكان الحصول عليه من القنوات الرسمية.
+- لا. هو برنامج احتكاري مغلق المصدر دون مستودع عام.
+- وفق الموقع المؤرشف: Mac بمعالج Apple Silicon وذاكرة 16 GB، أو Windows مع NVIDIA RTX أو AMD مماثلة بذاكرة 8 GB. وتحتاج حواسيب Windows دون GPU مخصصة إلى 32 GB.
+- هل كان Hyperlink يرفع ملفاتي إلى السحابة؟
+- نصّت سياسة الخصوصية على أن المحتوى والاستعلامات والتضمينات تبقى على الجهاز، مع إرسال رقم إصدار التطبيق لفحص التحديثات وإمكانية إرسال سجلات مجهولة الهوية. لم تتحقق PromptQuorum من ذلك.
+- طوّرته Nexa AI، واستحوذت Qualcomm على Nexa AI في 2026. لا تذكر الإعلانات التي قرأناها من يصونه، إن وجد.
+- هل ما زال Hyperlink يُصان؟
+- لا توجد إشارة إلى ذلك. آخر إصدار في السجل الرسمي 1.1.1 بتاريخ 12 ديسمبر 2025 والموقع الرسمي متوقف. لم نجد إعلان إيقاف.
+- كيف كان يُستخدم Hyperlink؟
+- كنت تثبّت التطبيق وتربط المجلدات المحلية فتُفهرس تلقائياً، ثم تسأل بلغة عادية وتحدد النطاق بـ @folder أو @document.
+- ما أنواع الملفات التي دعمها؟
+- وفق الأسئلة المؤرشفة: PDF وWord (.docx) وMarkdown والنص العادي وPowerPoint (.pptx) وصور PNG وJPEG.
+- كم كان أسرع على بطاقة NVIDIA RTX؟
+- أعلنت NVIDIA فهرسة أسرع حتى 3 أضعاف واستدلالاً أسرع ضعفين، إذ انخفض مجلد بحجم 1 GB من نحو 15 دقيقة إلى 4-5 دقائق على RTX 5090. هذه أرقام المورّد لا اختبارات PromptQuorum.
+- ما أفضل بديل لـ Hyperlink؟
+- يعتمد على جهازك. SurfSense وAnythingLLM تطبيقان مفتوحا المصدر للسؤال عن المستندات وما زالا يصدران نسخاً. لم تختبر PromptQuorum أياً منهما كبديل.
+- https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/
+- موقع Hyperlink (أرشيف 12 مارس 2026)
+- الوظائف والمنصات والمتطلبات وأنواع الملفات وبيان السعر.
+- https://web.archive.org/web/20260313003751/https://hyperlink.nexa.ai/changelog
+- سجل تغييرات Hyperlink (أرشيف)
+- قائمة الإصدارات حتى 1.1.1 بتاريخ 12 ديسمبر 2025.
+- https://web.archive.org/web/20260305075056/https://hyperlink.nexa.ai/privacy-policy
+- سياسة خصوصية Hyperlink (أرشيف)
+- ما يبقى على الجهاز وما يُرسل.
+- NVIDIA: تسريع RTX لتطبيق Hyperlink
+- إعلان 12 نوفمبر 2025 مع أرقام الفهرسة والاستدلال.
+- https://www.qualcomm.com/developer/blog/2026/06/geniex-developer-preview
+- مدونة مطوري Qualcomm: معاينة GenieX
+- تؤكد استحواذ Qualcomm على Nexa AI في 2026.
+- «Nexa AI is now a Qualcomm company» — نقاش GitHub
+- منشور مجتمعي بتاريخ 21 مارس 2026.
+- صفحة المنتج الأصلية وتعليقات المطورين.
+- العنوان القديم لنسخة Windows؛ ويفيد كتالوج المتجر الآن بأن المنتج غير متاح.
+- [مراجعة SurfSense](/ar/power-local-llm/surfsense-review) — تطبيق مفتوح المصدر يقدم إجابات موثقة من مستنداتك.
+- Hyperlink([hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/), 보관본)는 컴퓨터의 파일을 색인하고 자연어 질문에 출처 파일을 밝혀 답하던 Nexa AI의 데스크톱 앱입니다. PromptQuorum이 확인한 공식 경로에서는 더 이상 내려받을 수 없으며, 변경 기록은 2025년 12월 12일의 1.1.1 버전에서 끝납니다. 이 리뷰에서는 현재 상황, 기능, 라이선스와 가격, 하드웨어 요구 사항, 로컬 대안을 다룹니다.
+- Nexa AI의 Hyperlink는 더 이상 공식 경로에서 내려받을 수 없습니다. 이 로컬 AI 파일 검색 앱의 기능, 마지막 버전, 대안을 정리합니다.
+- Hyperlink(Nexa AI) 리뷰: 공식 다운로드 경로가 사라졌으며 마지막 버전은 2025년 12월 12일의 1.1.1입니다. 기능과 대안을 정리합니다.
+- **Hyperlink([hyperlink.nexa.ai](https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/), 보관본)는 Nexa AI의 클로즈드 소스 로컬 AI 파일 검색 앱이며, 공식 경로에서는 더 이상 내려받을 수 없습니다.** PromptQuorum이 2026년 12월 13일에 확인한 결과, 제품 도메인은 접속되지 않았고 설치 파일 링크는 접근을 거부했으며 Microsoft Store 카탈로그는 제품을 사용할 수 없음으로 표시했습니다. 공식 변경 기록
+- Hyperlink는 로컬 파일에 대한 질문에 출처를 밝혀 답하던 Nexa AI의 클로즈드 소스 앱입니다. Nexa AI는 무료라고 밝혔지만 공식 다운로드는 더 이상 작동하지 않으며 마지막 버전은 2025년 12월 12일입니다.
+- 공식 사이트와 Microsoft Store 모두에서 다운로드 불가 - 2026년 12월 13일 기준
+- 마지막 버전은 2025년 12월 12일의 1.1.1로, 6개월 넘게 업데이트가 없습니다
+- PDF, Word, Markdown, 텍스트, PowerPoint, PNG, JPEG 파일을 컴퓨터에서 색인
+- 보관된 사이트에는 개인·업무용 무료, 가입 불필요로 표시
+- 내려받을 수 있는 대안: SurfSense, AnythingLLM, LM Studio
+- Hyperlink를 아직 내려받을 수 있습니까?
+- Hyperlink는 로컬 파일에 출처를 밝혀 답하던 Nexa AI의 무료 클로즈드 소스 앱이었으며, 지금은 공식 경로에서 구할 수 없습니다.
+- 내 문서와 이미지만 대상으로 일상 언어로 답하는 개인용 검색 엔진과 비슷했습니다. 더 이상 다운로드가 제공되지 않으므로 새로 설치하려면 다른 도구가 필요합니다.
+- 공식 경로가 사라졌습니다. 제품 도메인이 접속되지 않으며 Microsoft Store는 사용할 수 없음으로 표시합니다.
+- 공식 변경 기록에 따르면 마지막 버전은 2025년 12월 12일의 1.1.1입니다.
+- 문서, 프레젠테이션, 이미지를 로컬에서 색인하고 출처 파일을 밝혀 답했습니다.
+- 보관된 사이트에는 macOS(Apple Silicon), Windows x64, Windows on ARM(Snapdragon) 다운로드가 있었습니다.
+- 클로즈드 소스(독점) 소프트웨어이며 공개 저장소가 없습니다.
+- Nexa AI는 현재 Qualcomm 소속이며, 확인한 공지 어디에도 Hyperlink 언급이 없습니다.
+- Hyperlink는 2025년 12월 12일 이후 업데이트가 없고 공식 경로에서 내려받을 수 없습니다. 본 사이트는 중단되었을 가능성이 높다고 판단하므로 새 작업에서는 의존하지 마십시오.
+- Hyperlink는 클로즈드 소스이며 PromptQuorum은 테스트하지 않았습니다. 기능 설명은 Nexa AI의 보관된 사이트, 개인정보 처리방침, 변경 기록과 NVIDIA의 발표를 바탕으로 합니다.
+- **제공 당시 Nexa AI의 설명입니다. Hyperlink는 이미 컴퓨터에 있는 파일을 어디에도 업로드하지 않고 검색 및 질문 응답이 가능한 지식 베이스로 바꿔주는 데스크톱 애플리케이션입니다.** PDF, 메모, 스크린샷, 프레젠테이션 슬라이드를 인덱싱한 뒤, 평이한 언어로 질문을 입력하면 답변이 나온 구체적인 파일(해당되는 경우 구절까지)을 인용한 직접적인 답변을 받을 수 있습니다.
+- 공개 저장소가 없어 설치 파일이 없으면 소스에서 직접 빌드할 수 없습니다. 서비스 약관은 리버스 엔지니어링도 금지합니다.
+- **Hyperlink는 2026년 3월 Qualcomm 계열사가 된 Nexa AI가 개발한 앱입니다.** 인수 이전 Nexa AI는 NexaSDK 툴킷과 휴대폰, 노트북, 기타 엣지 기기에서 AI를 로컬로 실행하기 위한 소형 모델 도구를 포함한 온디바이스 AI 인프라를 구축했습니다.
+- Qualcomm 개발자 블로그는 Qualcomm이 2026년에 Nexa AI를 인수했다고 확인합니다. 이전 Nexa 팀은 현재 Qualcomm 기기용 오픈소스 런타임 GenieX를 개발합니다. nexa.ai 주소는 이제 Qualcomm AI Hub로 연결됩니다.
+- 두 페이지 모두 Hyperlink를 언급하지 않으며, PromptQuorum은 중단 이유나 재개 여부에 대한 공식 설명을 찾지 못했습니다. Internet Archive에는 2026년 3월 12일까지 사이트가 열려 있고 3월 21일부터는 오류 페이지가 보입니다.
+- 다음은 제공되던 당시 Nexa AI가 설명한 Hyperlink의 기능입니다. 마지막 버전은 1.1.1이었습니다.
+- **범위 지정 검색** — @folder와 @document로 질문 대상을 선택한 자료로 좁힐 수 있었습니다.
+- **하드웨어 가속** — NVIDIA는 RTX AI PC에서 색인이 최대 3배, 추론이 2배 빠르다고 발표했습니다. RTX 5090과 테스트 데이터로 측정한 값입니다.
+- 이는 가상의 시나리오가 아니라 앱이 제공되던 당시 Nexa AI가 의도된 사용 사례로 문서화한 워크플로입니다.
+- Hyperlink를 아직 내려받을 수 있습니까?
+- **아니요. PromptQuorum이 2026년 12월 13일에 확인한 공식 경로에서는 구할 수 없습니다.** 변경 기록은 2025년 12월 12일의 1.1.1에서 끝나며 종료 공지는 찾지 못했습니다.
+- Qualcomm AI Hub로 연결되며 Hyperlink 언급 없음
+- 미러 사이트의 설치 파일은 피하십시오. 공식 출처와 대조할 수 없습니다. 이미 설치한 버전이 작동하는지, 모델을 내려받을 수 있는지는 PromptQuorum이 테스트하지 않았습니다.
+- **Nexa AI는 Hyperlink의 모든 기능이 개인·업무용으로 무료라고 밝혔습니다.** 보관된 FAQ에는 향후 선택형 Pro·Enterprise 기능이 명확히 표시되어 나올 수 있고 기존 기능은 무료로 유지된다고 되어 있습니다. 유료 가격표는 찾지 못했습니다.
+- 보관된 FAQ상 무료이며 앱은 더 이상 제공되지 않음
+- 공개된 라이선스 파일이 없으므로 "독점"은 본 사이트의 분류입니다. 보관된 서비스 약관 날짜는 2025년 7월 25일입니다.
+- **다음은 Nexa AI가 보관된 사이트에 게시한 요구 사항입니다.** 설치 파일이나 작동하는 설치본이 있는 경우에만 의미가 있습니다.
+- Windows, NVIDIA RTX 20 이상
+- Windows, 명시된 AMD Ryzen AI 칩
+- Windows on ARM, Snapdragon X Elite
+- 보관된 페이지는 서로 어긋납니다. FAQ는 Intel 내장 그래픽과 Snapdragon을 완전 지원으로 표시했지만, 다운로드 메뉴는 Intel iGPU 지원 예정, Windows ARM 버전은 "채팅 전용"으로 안내했습니다.
+- 앱이 더 이상 제공되지 않으므로 지금 무엇을 할지가 핵심입니다.
+- 원본 파일을 그대로 보관하고 앱 색인을 유일한 사본으로 삼지 마십시오
+- 수정이나 보안 업데이트를 기대하지 마십시오. 마지막 버전은 2025년 12월입니다
+- 중요한 업무에서 답변에 의존하기 전에 대체 도구를 준비하십시오
+- SurfSense나 AnythingLLM처럼 계속 릴리스되는 도구를 선택하십시오
+- 공급사가 중단해도 빌드할 사본이 필요하면 오픈소스를 우선하십시오
+- 작은 폴더로 먼저 시험하고 출처가 올바른 구절을 가리키는지 확인하십시오
+- 내 파일에 질문할 수 있는 로컬 선택지입니다. PromptQuorum은 어느 것도 Hyperlink의 직접 대체품으로 테스트하지 않았습니다. 더 보려면 [Local LLM Software Directory](/ko/directory)를 확인하십시오.
+- **[SurfSense](https://github.com/MODSetter/SurfSense)** — 출처를 밝혀 답하고 로컬 또는 원격 모델을 선택할 수 있는 오픈소스(Apache-2.0) 데스크톱 앱입니다. 최신 버전은 2026년 11월 24일의 v2.4.0입니다. [SurfSense 리뷰](/ko/power-local-llm/surfsense-review)를 참고하십시오.
+- **[Khoj](https://khoj.dev)** — Hyperlink와 매우 유사한 포지셔닝(자신의 문서와 메모를 검색하고 채팅)을 가진 오픈 소스이자 자체 호스팅 가능한 "AI 세컨드 브레인"이지만, 비공개가 아닌 오픈 소스입니다. [Khoj 리뷰](/ko/power-local-llm/khoj-ai-second-brain-review)를 참고하세요. 저장소의 마지막 push는 2026년 8월 2일로 3개월이 넘었습니다.
+- **[AnythingLLM](https://anythingllm.com)** — 자신의 문서와 채팅할 수 있는 오픈 소스 데스크톱 및 자체 호스팅 앱입니다. [AnythingLLM 리뷰](/ko/power-local-llm/anythingllm-review)를 참고하세요.
+- **[LM Studio](https://lmstudio.ai/docs/app/basics/rag)** — 로컬 모델을 실행하는 클로즈드 소스 앱으로 PDF, DOCX, TXT 파일을 채팅에 첨부할 수 있으며 폴더 색인은 하지 않습니다. [LM Studio 리뷰](/ko/power-local-llm/lm-studio-review)를 참고하십시오.
+- Khoj, PrivateGPT, Quivr, AnythingLLM, SurfSense는 소스 코드를 공개하지만 LM Studio는 공개하지 않습니다. 공개 저장소가 있으면 프로젝트가 멈춰도 사본을 보관하고 빌드할 수 있습니다.
+- 이 디렉터리의 대부분 도구와 달리 Hyperlink에는 공개 저장소가 없습니다. Nexa AI의 독점 소프트웨어는 무료로 제공되었지만 MIT나 Apache 프로젝트처럼 감사, 직접 빌드, 포크할 수 없었습니다.
+- "색인 최대 3배", "추론 최대 2배"라는 수치는 2025년 11월 12일 NVIDIA 발표와 RTX 5090 측정에서 나온 것이며, 다른 하드웨어에서의 결과를 보장한 적은 없습니다.
+- 실수 3: 제3자 사이트에서 Hyperlink 내려받기
+- 오래된 목록과 글은 아직도 Hyperlink를 무료 다운로드로 소개합니다. 미러 사이트의 설치 파일은 확인할 수 없으므로 개인 파일이 있는 컴퓨터에서 실행하지 마십시오.
+- Nexa AI는 NexaSDK도 만들었고 이전 팀은 현재 Qualcomm에서 GenieX를 개발합니다. 이는 개발자 도구이며 파일 검색 앱 Hyperlink가 아닙니다.
+- 로컬 문서와 이미지를 색인하고 자연어 질문에 출처를 밝혀 답하던 Nexa AI의 클로즈드 소스 앱입니다. 현재는 다운로드가 제공되지 않습니다.
+- Hyperlink를 아직 내려받을 수 있습니까?
+- 공식 경로에서는 불가능합니다. 2026년 12월 13일 hyperlink.nexa.ai는 접속되지 않았고 설치 링크는 접근을 거부했으며 Microsoft Store 카탈로그는 사용할 수 없음으로 표시했습니다.
+- Nexa AI는 사이트에서 개인·업무용으로 모두 무료라고 밝혔습니다. 다만 지금은 공식 경로에서 구할 수 없습니다.
+- 아니요. 공개 저장소가 없는 클로즈드 소스 독점 소프트웨어입니다.
+- 보관된 사이트 기준으로 16 GB RAM의 Apple Silicon Mac, 또는 8 GB NVIDIA RTX나 동급 AMD GPU가 있는 Windows였습니다. 전용 GPU가 없는 Windows PC는 32 GB RAM이 필요했습니다.
+- Hyperlink는 파일을 클라우드로 올렸습니까?
+- 개인정보 처리방침에 따르면 파일 내용, 질문, 임베딩은 기기에 남고, 업데이트 확인용 앱 버전이 전송되며 익명화된 디버그 로그가 전송될 수 있었습니다. PromptQuorum은 확인하지 않았습니다.
+- Nexa AI가 만들었고 Qualcomm이 2026년에 Nexa AI를 인수했습니다. 확인한 공지에는 누가 유지 관리하는지 나오지 않습니다.
+- 그런 흔적이 없습니다. 공식 변경 기록의 마지막 버전은 2025년 12월 12일의 1.1.1이며 공식 사이트는 내려가 있습니다. 종료 공지는 찾지 못했습니다.
+- 앱을 설치하고 로컬 폴더를 연결하면 자동으로 색인되었습니다. 이후 일상 언어로 질문하고 @folder나 @document로 범위를 좁혔습니다.
+- 보관된 FAQ 기준으로 PDF, Word(.docx), Markdown, 일반 텍스트, PowerPoint(.pptx), PNG·JPEG 이미지입니다.
+- NVIDIA RTX GPU에서는 얼마나 빨랐습니까?
+- NVIDIA는 색인 최대 3배, 추론 2배를 발표했으며 RTX 5090에서 1 GB 폴더가 약 15분에서 4~5분으로 줄었다고 했습니다. 제조사 수치이며 PromptQuorum 테스트가 아닙니다.
+- Hyperlink의 가장 좋은 대안은 무엇입니까?
+- 환경에 따라 다릅니다. SurfSense와 AnythingLLM은 문서에 질문할 수 있는 오픈소스 앱이며 계속 릴리스되고 있습니다. PromptQuorum은 대체품으로 테스트하지 않았습니다.
+- https://web.archive.org/web/20260312231323/https://hyperlink.nexa.ai/
+- Hyperlink 제품 사이트(2026년 3월 12일 보관본)
+- 기능, 플랫폼, 요구 사항, 파일 형식, 가격 안내.
+- https://web.archive.org/web/20260313003751/https://hyperlink.nexa.ai/changelog
+- 2025년 12월 12일의 1.1.1까지의 릴리스 목록.
+- https://web.archive.org/web/20260305075056/https://hyperlink.nexa.ai/privacy-policy
+- 색인과 추론 수치를 담은 2025년 11월 12일 발표.
+- https://www.qualcomm.com/developer/blog/2026/06/geniex-developer-preview
+- Qualcomm 개발자 블로그: GenieX 미리보기
+- Qualcomm의 2026년 Nexa AI 인수를 확인.
+- 이전 Windows 버전 주소이며 스토어 카탈로그는 현재 사용할 수 없음으로 표시.
+- [SurfSense 리뷰](/ko/power-local-llm/surfsense-review) — 내 문서에 출처를 밝혀 답하는 오픈소스 데스크톱 앱.
