@@ -1,0 +1,753 @@
+
+## 2026-12-13 (vs origin/main)
+- AI research tools can cut the time spent finding and screening literature, but they add a risk: citations that look real and are not. GPTZero reported 100 confirmed hallucinated citations in papers accepted at NeurIPS 2025. A safer workflow sends each research stage to a suited tool (Elicit for extr
+- No AI guarantees real citations. Compare Elicit, Consensus, scite.ai and citation checkers, see measured hallucination rates and verify every source.
+- Tools That Check AI Citations
+- AI research tools speed up literature work, but no model guarantees real citations. Covers Elicit, Consensus, Perplexity, scite.ai, citation checkers, multi-model cross-checking and research prompts.
+- 138M+ papers. Structured data extraction from PDFs. Free search on the Basic plan.
+- 400M+ papers (vendor figure). Evidence synthesis with Consensus Meter. Free limited tier.
+- 214M+ papers. Paper discovery, citation graphs, TLDR summaries. Fully free.
+- 1.6B+ citations indexed. Supporting/contrasting/mentioning analysis. 7-day trial, then paid.
+- AI research tools can speed up literature work — but they need structured, stage-specific workflows and source checks
+- Hallucination rates depend on task and benchmark: OpenAI reports 33% for o3 and 48% for o4-mini on PersonQA; no model is immune
+- Multi-model cross-checking (GPT-6.3 Astra + Claude Opus 5.5 + Gemini 4 Carbon) surfaces disagreements a single model hides
+- Where a model accepts Temperature (T), use 0.0—0.2 for citation work; several current reasoning models do not accept it
+- GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Carbon list context windows of about 1M tokens in their API docs
+- GPTZero found 100 hallucinated citations in accepted NeurIPS 2025 papers — verification is not optional
+- PersonQA hallucination rates from OpenAI\'s system card: o3 33%, o4-mini 48%
+- 100 hallucinated citations found in papers accepted at NeurIPS 2025 (GPTZero, main-track acceptance rate 24.52%)
+- GPT-6.3 Astra (1.05M tokens), Claude Opus 5.5 and Gemini 4 Carbon (1M each) can take several hundred academic pages at once
+- Where temperature is supported: 0.0–0.1 for citation work, 0.7–0.9 only for brainstorming
+- Elicit ([elicit.com](https://elicit.com)) searches 138M+ academic papers and 545,000 clinical trials and extracts methods, sample sizes and outcomes into tables. Consensus ([consensus.app](https://consensus.app)) states that its index holds 400M+ papers and shows a "Consensus Meter" that summarizes 
+- Basic: free search, limited reports
+- 400M+ papers (vendor figure)
+- Supporting / contrasting / mentioning analysis
+- No: 7-day trial, from $12/month billed yearly
+- **AI systems can fabricate citations and statistics, and some of these errors pass peer review.** GPTZero analyzed 4,841 of the papers accepted by NeurIPS 2025 and reported 100 confirmed hallucinated citations in more than 50 of them.
+- Summarization: lowest rate on Vectara\'s leaderboard
+- Summarization: Claude Opus 5.5 (Vectara)
+- Summarization: Gemini 3.1 Pro (Vectara)
+- Person facts: OpenAI o3 (PersonQA)
+- Person facts: OpenAI o4-mini (PersonQA)
+- **In plain terms:** A hallucination rate applies to one task and one test set. Vectara measures whether a summary adds facts that are not in the source document; PersonQA asks questions about people. Neither tells you how many of your citations are wrong, so check each one.
+- **Multi-model cross-checking — running the same research question through GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Carbon — surfaces disagreements that a single answer hides.**
+- The logic is simple: when models disagree on an author, year, or journal, at least one is wrong and you know where to look. Agreement is only a weak positive signal. Models trained on overlapping data can repeat the same error, so agreed citations still need a database check.
+- PromptQuorum is a multi-model AI dispatch tool that sends one prompt to multiple AI providers simultaneously and returns all responses side-by-side. For research workflows, you can send a citation or factual claim to models from OpenAI, Anthropic, and Google in one dispatch and review where they con
+- **Generate** — Ask one model (e.g., Claude Opus 5.5) to produce a literature summary with citations
+- **Cross-check** — Dispatch the same question to GPT-6.3 Astra and Gemini 4 Carbon via PromptQuorum
+- **Verify agreed citations too** — Confirm each one exists, then use scite.ai to see how later papers cite it
+- Separately trained models often invent different details, so a mismatch in author, journal, volume or year is a useful alarm. A match is not proof: open the paper and confirm that it exists and says what the answer claims.
+- Can Any AI Guarantee Real Citations? Tools That Check References
+- **No. None of the models or tools on this page guarantees that every citation is real and correctly used.** Retrieval from a database lowers the risk, yet a real paper can still be attached to a claim it does not support. A [2026 study on database-connected citation export](https://arxiv.org/abs/260
+- Use a checker after writing, not instead of reading the source. PromptQuorum has not tested the checkers below; the descriptions follow each provider\'s own pages.
+- [GPTZero](https://gptzero.me/hallucination-detector)
+- Flags likely hallucinated citations and suggests sources
+- Flags need human review; strongest in English
+- [Citely](https://citely.ai/)
+- Reference lists against CrossRef, PubMed, arXiv and other databases
+- Paid; $9 trial with 15 credits
+- [Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)
+- DOI metadata and retraction notices
+- Free; does not check whether a paper supports your claim
+- Whether later papers support or contrast a study
+- Google Scholar, PubMed, publisher page
+- That the paper exists and says what is claimed
+- **Bad Prompt:** Open-ended questions without role or citation requirements can produce hallucinated statistics:
+- **Where a model lets you set Temperature (T), use 0.0—0.2 for research tasks that need factual accuracy.** A low T makes output vary less, but it does not stop a model from inventing a citation. Some current models, including [Claude Opus 4.7 and later](https://platform.claude.com/docs/en/models/opu
+- Less variation between runs; still verify
+- At a higher temperature, a single different token can change "Smith 2024" to "Smith 2023" or "Nature" to "Nature Methods". A low setting reduces that variation, but a wrong year can also appear at T = 0.0. Verification is what catches it.
+- ~800 pages (rough estimate)
+- Claude Opus 5.5 (Anthropic)
+- ~800 pages (rough estimate)
+- Gemini 4 Carbon (Google DeepMind)
+- ~800 pages (rough estimate)
+- All three models list about 1 million tokens. As a rough estimate that is around 800 academic pages, or about 50 papers of 15 pages each, before counting your prompt and the answer. Larger reviews need batching or retrieval, and the "lost in the middle" effect can still hurt recall of material burie
+- For corpora of hundreds of papers, use a RAG pipeline — papers are chunked, embedded in a vector database, and retrieved by semantic similarity — instead of pasting everything into the prompt.
+- Even within the stated context window, models use information in the middle of long inputs less reliably, as the ["Lost in the Middle" study (Liu et al., 2023)](https://arxiv.org/abs/2307.03172) showed. Put key material near the start or end and place your question after the documents.
+- In the EU, the AI Act sets duties by risk category, and academic publishing is not itself listed as a high-risk use. Check the AI-disclosure rules of your journal and institution. If research data contains personal data, the GDPR applies; running a model on your own servers, for example a Mistral op
+- Researchers in China often have access to **Qwen** (Alibaba) and **DeepSeek** models, which are also available as open weights for local use. China\'s labelling rules for AI-generated content are addressed mainly to service providers and platforms; check what your institution and publisher require y
+- Researchers in Japan and elsewhere who cannot send data to a cloud service can run a small open-weight model locally with **Ollama**, for example Llama 3.1 8B on a machine with at least 8 GB of RAM. Prompts then go to the model on your own machine; check your institution\'s data rules as well.
+- **Choosing based on benchmark leaderboards (not actual task)** — **Fix:** Choose models by task fit, not leaderboard rank. Test a smaller, cheaper model on your own summaries before paying for a flagship.
+- **Assuming a large context window means quality** — **Fix:** Context size is one dimension, not a quality measure. It matters when the corpus is large; for a small review, accuracy on your task and price matter more.
+- **Using a flagship model for every task** — **Fix:** Route simple classification to a small model and keep the large models for hard reading and writing. Multi-model dispatch via PromptQuorum makes it easy to compare them on one prompt.
+- **Ignoring data residency (EU GDPR, China)** — **Fix:** Check where prompts and uploaded papers are processed before you send unpublished or personal data. Local models through Ollama are one option.
+- **Depending on one provider** — **Fix:** Keep research prompts provider-neutral so you can send the same prompt to several models and switch when one changes.
+- [RAG Explained](/prompt-engineering/rag-explained) — the retrieval architecture powering Elicit, Consensus, and similar research tools
+- **Set a low temperature for citation work where the model allows it.** Use 0.0–0.1 for citations and 0.7–0.9 only for hypothesis brainstorming. A low setting does not replace verification.
+- **Use multi-model cross-checking to find weak citations.** Run the same research question through GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Carbon via PromptQuorum. Any citation where models disagree on author, year, or journal requires manual verification in Google Scholar or PubMed.
+- No single tool fits every research stage. Elicit suits structured literature reviews and data extraction from its 138M+ paper database. Consensus suits quick evidence summaries with its Consensus Meter. Perplexity suits exploratory research across web and academic sources. Using them in sequence, th
+- It depends on task and model. OpenAI reports hallucination rates of 33% for o3 and 48% for o4-mini on its PersonQA test, and Vectara\'s summarization leaderboard starts at 1.8%. In January 2026, GPTZero reported 100 hallucinated citations in accepted NeurIPS 2025 papers, so expert review does not ca
+- It depends on the context window. GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Carbon list about 1M tokens each, roughly 800 academic pages as an estimate. For larger collections, use a RAG (Retrieval-Augmented Generation) pipeline with a vector database.
+- The tools are similar, but rules and availability differ. In the EU, check GDPR and your institution\'s AI-disclosure rules. In China, Qwen and DeepSeek models are common choices. Where data must not leave the institution, a small open-weight model such as Llama 3.1 8B can run locally with Ollama on
+- If the model accepts a temperature setting, use 0.0–0.1 for citation work, 0.1–0.3 for summarization and 0.7–0.9 only for brainstorming. Several current reasoning models reject a custom temperature, and no setting prevents invented citations.
+- Many research tools index titles and abstracts of paywalled papers, but full-text access is mostly limited to open-access papers or publisher agreements. To question a paywalled paper you have access to, upload the PDF; NotebookLM and Elicit support PDF uploads.
+- Is there an AI that never hallucinates citations?
+- No. Tools that retrieve from a paper database invent fewer references than a chatbot answering from memory, but they can still misread a paper or attach it to the wrong claim. Open every cited source, check author, year and DOI, and confirm that the text supports the sentence.
+- [GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — hallucinated citations found in accepted NeurIPS papers
+- [Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — hallucination rates of models when summarizing documents
+- [OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) — PersonQA hallucination results
+- [Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) — how position in long inputs affects what models use
+- [Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) — fetching references straight from a bibliography database
+- KI-Forschungstools können die Zeit für Literatursuche und -sichtung verkürzen, bringen aber ein Risiko mit: Zitate, die echt aussehen und es nicht sind. GPTZero meldete 100 bestätigte halluzinierte Zitate in Papieren, die für NeurIPS 2025 angenommen wurden. Ein sichererer Workflow gibt jede Forschun
+- Keine KI garantiert echte Zitate. Elicit, Consensus, scite.ai und Zitatprüfer im Vergleich, gemessene Halluzinationsraten und wie Sie Quellen prüfen.
+- KI-Forschungstools beschleunigen die Literaturarbeit, doch kein Modell garantiert echte Zitate. Mit Elicit, Consensus, Perplexity, scite.ai, Zitatprüfern, Multi-Modell-Abgleich und Forschungs-Prompts.
+- 138M+ Papiere. Strukturierte Datenextraktion aus PDFs. Freie Suche im Basic-Plan.
+- 400M+ Papiere (Anbieterangabe). Evidenzsynthese mit Consensus Meter. Begrenzt kostenlos.
+- 214M+ Papiere. Paper-Suche, Zitationsgraphen, TLDR-Zusammenfassungen. Vollständig kostenlos.
+- 1,6B+ indexierte Zitate. Analyse stützend/widersprechend/erwähnend. 7 Tage Test, dann kostenpflichtig.
+- KI-Forschungstools können die Literaturarbeit beschleunigen – brauchen aber strukturierte Workflows je Phase und Quellenprüfung
+- Halluzinationsraten hängen von Aufgabe und Benchmark ab: OpenAI nennt für o3 33 % und für o4-mini 48 % auf PersonQA
+- Der Multi-Modell-Abgleich (GPT-6.3 Astra + Claude Opus 5.5 + Gemini 4 Carbon) zeigt Widersprüche, die ein einzelnes Modell verbirgt
+- Wo ein Modell Temperature (T) annimmt, nutzen Sie 0,0–0,2 für Zitatarbeit; mehrere aktuelle Reasoning-Modelle akzeptieren sie nicht
+- GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Carbon nennen in der API-Dokumentation Context Windows von rund 1M Tokens
+- GPTZero fand 100 halluzinierte Zitate in angenommenen NeurIPS-2025-Papieren – Prüfung ist Pflicht
+- PersonQA-Halluzinationsraten laut OpenAI System Card: o3 33 %, o4-mini 48 %
+- 100 halluzinierte Zitate in Papieren, die für NeurIPS 2025 angenommen wurden (GPTZero, Annahmequote Main Track 24,52 %)
+- GPT-6.3 Astra (1,05M Tokens), Claude Opus 5.5 und Gemini 4 Carbon (je 1M) fassen mehrere Hundert Seiten auf einmal
+- Wo Temperature unterstützt wird: 0,0–0,1 für Zitatarbeit, 0,7–0,9 nur zum Brainstorming
+- Elicit ([elicit.com](https://elicit.com)) durchsucht 138M+ akademische Papiere und 545.000 klinische Studien und überträgt Methoden, Stichprobengrößen und Ergebnisse in Tabellen. Consensus ([consensus.app](https://consensus.app)) gibt für seinen Index 400M+ Papiere an und zeigt ein "Consensus Meter"
+- 138M+ Papiere + 545K Studien
+- Basic: Suche frei, Berichte begrenzt
+- 400M+ Papiere (Anbieterangabe)
+- Paper-Suche, Zitationsgraphen, TLDR-Zusammenfassungen
+- Analyse: stützend / widersprechend / erwähnend
+- Nein: 7 Tage Test, ab 12 $/Monat (jährlich)
+- Quellengestützte Q&A zu eigenen Dateien
+- **KI-Systeme können Zitate und Statistiken erfinden, und manche dieser Fehler passieren den Peer Review.** GPTZero prüfte 4.841 der für NeurIPS 2025 angenommenen Papiere und meldete 100 bestätigte halluzinierte Zitate in mehr als 50 davon.
+- Zusammenfassen: niedrigste Rate im Vectara-Leaderboard
+- Zusammenfassen: Claude Opus 5.5 (Vectara)
+- Zusammenfassen: Gemini 3.1 Pro (Vectara)
+- Personenfakten: OpenAI o3 (PersonQA)
+- Personenfakten: OpenAI o4-mini (PersonQA)
+- **Einfach ausgedrückt:** Eine Halluzinationsrate gilt für eine Aufgabe und einen Testsatz. Vectara misst, ob eine Zusammenfassung Fakten hinzufügt, die nicht im Dokument stehen; PersonQA stellt Fragen zu Personen. Keine der Zahlen sagt, wie viele Ihrer Zitate falsch sind – prüfen Sie jedes einzelne.
+- **Der Multi-Modell-Abgleich – dieselbe Forschungsfrage an GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Carbon – zeigt Widersprüche, die eine einzelne Antwort verbirgt.**
+- Die Logik ist einfach: Widersprechen sich die Modelle bei Autor, Jahr oder Journal, liegt mindestens eines falsch, und Sie wissen, wo Sie suchen müssen. Übereinstimmung ist nur ein schwaches positives Signal. Modelle mit überlappenden Trainingsdaten können denselben Fehler wiederholen, daher braucht
+- PromptQuorum ist ein Multi-Modell-KI-Dispatch-Tool, das einen Prompt gleichzeitig an mehrere KI-Anbieter sendet und alle Antworten nebeneinander zurückgibt. In der Forschung können Sie eine Zitat- oder Faktenfrage in einem Schritt an Modelle von OpenAI, Anthropic und Google senden und sehen, wo sie 
+- **Generieren** – Lassen Sie ein Modell (z. B. Claude Opus 5.5) eine Literaturübersicht mit Zitaten erstellen
+- **Abgleichen** – Senden Sie dieselbe Frage über PromptQuorum an GPT-6.3 Astra und Gemini 4 Carbon
+- **Auch übereinstimmende Zitate prüfen** – Prüfen Sie, ob jedes existiert, und sehen Sie dann mit scite.ai, wie spätere Arbeiten es zitieren
+- Getrennt trainierte Modelle erfinden oft unterschiedliche Details; eine Abweichung bei Autor, Journal, Band oder Jahr ist daher ein nützlicher Alarm. Eine Übereinstimmung ist kein Beweis: Öffnen Sie das Papier und prüfen Sie, ob es existiert und das Behauptete aussagt.
+- Garantiert eine KI echte Zitate? Tools zur Referenzprüfung
+- **Nein. Keines der Modelle oder Tools auf dieser Seite garantiert, dass jedes Zitat echt ist und richtig verwendet wird.** Der Abruf aus einer Datenbank senkt das Risiko, doch auch ein echtes Papier kann an einer Aussage hängen, die es nicht stützt. Eine [Studie von 2026 zum datenbankgestützten Zita
+- Nutzen Sie einen Prüfer nach dem Schreiben, nicht anstelle des Lesens. PromptQuorum hat die folgenden Prüftools nicht getestet; die Angaben folgen den Seiten der Anbieter.
+- [GPTZero](https://gptzero.me/hallucination-detector)
+- Markiert wahrscheinlich erfundene Zitate und schlägt Quellen vor
+- Treffer manuell prüfen; am stärksten auf Englisch
+- [Citely](https://citely.ai/)
+- Literaturlisten gegen CrossRef, PubMed, arXiv und weitere Datenbanken
+- Kostenpflichtig; Test 9 $ mit 15 Credits
+- [Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)
+- DOI-Metadaten und Rücknahmehinweise
+- Kostenlos; prüft nicht, ob die Arbeit Ihre Aussage stützt
+- Ob spätere Arbeiten eine Studie stützen oder ihr widersprechen
+- Nach 7 Tagen Test kostenpflichtig
+- Google Scholar, PubMed, Verlagsseite
+- Ob das Papier existiert und das Behauptete sagt
+- **Schlechter Prompt:** Offene Fragen ohne Rolle oder Zitat-Anforderungen können halluzinierte Statistiken erzeugen:
+- **Wo ein Modell Temperature (T) einstellbar macht, nutzen Sie 0,0–0,2 für Forschungsaufgaben mit hohem Genauigkeitsanspruch.** Ein niedriger Wert verringert die Streuung, verhindert aber keine erfundenen Zitate. Einige aktuelle Modelle, darunter [Claude Opus 4.7 und neuer](https://platform.claude.co
+- Weniger Streuung; trotzdem prüfen
+- Bei höherer Temperature kann ein einziges anderes Token aus "Smith 2024" ein "Smith 2023" oder aus "Nature" ein "Nature Methods" machen. Ein niedriger Wert verringert diese Streuung, doch ein falsches Jahr kann auch bei T = 0,0 erscheinen. Erst die Prüfung deckt es auf.
+- ~800 Seiten (grobe Schätzung)
+- Claude Opus 5.5 (Anthropic)
+- ~800 Seiten (grobe Schätzung)
+- Gemini 4 Carbon (Google DeepMind)
+- ~800 Seiten (grobe Schätzung)
+- Alle drei Modelle nennen rund 1 Million Tokens. Grob geschätzt sind das etwa 800 akademische Seiten oder rund 50 Papiere zu je 15 Seiten, ohne Prompt und Antwort. Größere Reviews brauchen Teilschritte oder Retrieval, und der "Lost in the Middle"-Effekt kann Material in der Mitte des Kontexts weiter 
+- Für Korpora mit Hunderten Papieren nutzen Sie eine RAG-Pipeline – die Papiere werden zerlegt, in einer Vektordatenbank eingebettet und nach semantischer Ähnlichkeit abgerufen – statt alles in den Prompt zu kopieren.
+- Auch innerhalb des genannten Context Windows nutzen Modelle Informationen in der Mitte langer Eingaben weniger zuverlässig, wie die [Studie "Lost in the Middle" (Liu et al., 2023)](https://arxiv.org/abs/2307.03172) zeigte. Setzen Sie Wichtiges an den Anfang oder das Ende und Ihre Frage hinter die Do
+- In der EU knüpft der AI Act Pflichten an Risikokategorien; wissenschaftliches Publizieren ist darin nicht als Hochrisiko-Anwendung aufgeführt. Prüfen Sie die KI-Offenlegungsregeln Ihrer Zeitschrift und Institution. Enthalten Forschungsdaten Personenbezug, gilt die DSGVO; ein Modell auf eigenen Serve
+- Forschende in China nutzen häufig Modelle von **Qwen** (Alibaba) und **DeepSeek**, die auch als offene Gewichte für den lokalen Betrieb verfügbar sind. Chinas Kennzeichnungsregeln für KI-generierte Inhalte richten sich vor allem an Diensteanbieter und Plattformen; prüfen Sie, was Institution und Ver
+- Wer Daten nicht an einen Cloud-Dienst senden darf, kann ein kleines Open-Weight-Modell lokal mit **Ollama** betreiben, etwa Llama 3.1 8B auf einem Rechner mit mindestens 8 GB RAM. Prompts gehen dann an das Modell auf dem eigenen Rechner; prüfen Sie zusätzlich die Datenregeln Ihrer Institution.
+- **Auswahl nach Benchmark-Ranglisten statt nach Aufgabe** – **Korrektur:** Wählen Sie Modelle nach Passung zur Aufgabe. Testen Sie ein kleineres, günstigeres Modell an eigenen Zusammenfassungen, bevor Sie für ein Flaggschiff zahlen.
+- **Großes Context Window mit Qualität verwechseln** – **Korrektur:** Die Kontextgröße ist eine Eigenschaft, kein Qualitätsmaß. Sie zählt bei großen Korpora; bei kleinen Reviews sind Genauigkeit und Preis wichtiger.
+- **Für jede Aufgabe das Flaggschiff nutzen** – **Korrektur:** Geben Sie einfache Klassifizierung an ein kleines Modell und reservieren Sie große Modelle für anspruchsvolles Lesen und Schreiben. Der Multi-Modell-Dispatch über PromptQuorum erleichtert den Vergleich.
+- **Datenresidenz ignorieren (DSGVO, China)** – **Korrektur:** Klären Sie vor dem Senden unveröffentlichter oder personenbezogener Daten, wo Prompts und Papiere verarbeitet werden. Lokale Modelle über Ollama sind eine Möglichkeit.
+- **Abhängigkeit von einem Anbieter** – **Korrektur:** Halten Sie Forschungs-Prompts anbieterneutral, damit Sie denselben Prompt an mehrere Modelle senden und bei Änderungen wechseln können.
+- [RAG Explained](/de/prompt-engineering/rag-explained) – die Abruf-Architektur, die Elicit, Consensus und ähnliche Forschungstools antreibt
+- **Stellen Sie für Zitatarbeit eine niedrige Temperature ein, wo das Modell es erlaubt.** Nutzen Sie 0,0–0,1 für Zitate und 0,7–0,9 nur zum Hypothesen-Brainstorming. Das ersetzt keine Prüfung.
+- **Nutzen Sie den Multi-Modell-Abgleich, um schwache Zitate zu finden.** Stellen Sie dieselbe Forschungsfrage über PromptQuorum an GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Carbon. Jedes Zitat, bei dem Autor, Jahr oder Journal abweichen, prüfen Sie manuell in Google Scholar oder PubMed.
+- Kein Tool passt zu jeder Forschungsphase. Elicit eignet sich für strukturierte Literaturreviews und Datenextraktion aus 138M+ Papieren. Consensus eignet sich für schnelle Evidenzüberblicke mit dem Consensus Meter. Perplexity eignet sich zum Erkunden von Web- und Fachquellen. Nacheinander genutzt und
+- Das hängt von Aufgabe und Modell ab. OpenAI nennt im PersonQA-Test Halluzinationsraten von 33 % für o3 und 48 % für o4-mini; das Vectara-Leaderboard für Zusammenfassungen beginnt bei 1,8 %. Im Januar 2026 meldete GPTZero 100 halluzinierte Zitate in angenommenen NeurIPS-2025-Papieren – Fachgutachten 
+- Das hängt vom Context Window ab. GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Carbon nennen je rund 1M Tokens, geschätzt etwa 800 akademische Seiten. Für größere Bestände brauchen Sie eine RAG-Pipeline (Retrieval-Augmented Generation) mit Vektordatenbank.
+- Die Tools sind ähnlich, Regeln und Verfügbarkeit unterscheiden sich. In der EU prüfen Sie DSGVO und die KI-Offenlegungsregeln Ihrer Institution. In China sind Qwen und DeepSeek gängig. Dürfen Daten die Institution nicht verlassen, läuft ein kleines Modell wie Llama 3.1 8B lokal mit Ollama auf mindes
+- Nimmt das Modell eine Temperature an, nutzen Sie 0,0–0,1 für Zitatarbeit, 0,1–0,3 für Zusammenfassungen und 0,7–0,9 nur zum Brainstorming. Mehrere aktuelle Reasoning-Modelle lehnen eine eigene Temperature ab, und kein Wert verhindert erfundene Zitate.
+- Viele Forschungstools indexieren Titel und Abstracts kostenpflichtiger Artikel, der Volltext ist aber meist auf Open Access oder Verlagsabkommen beschränkt. Um Fragen zu einem Artikel zu stellen, auf den Sie Zugriff haben, laden Sie das PDF hoch; NotebookLM und Elicit unterstützen PDF-Uploads.
+- Gibt es eine KI, die nie Zitate halluziniert?
+- Nein. Tools, die aus einer Paper-Datenbank abrufen, erfinden seltener Referenzen als ein Chatbot, der aus dem Gedächtnis antwortet, können eine Arbeit aber falsch lesen oder der falschen Aussage zuordnen. Öffnen Sie jede Quelle, prüfen Sie Autor, Jahr und DOI und ob der Text den Satz stützt.
+- [GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) – halluzinierte Zitate in angenommenen NeurIPS-Papieren
+- [Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) – Halluzinationsraten von Modellen beim Zusammenfassen von Dokumenten
+- [OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) – PersonQA-Ergebnisse zu Halluzinationen
+- [Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) – wie die Position in langen Eingaben die Nutzung beeinflusst
+- [Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) – Referenzen direkt aus einer Bibliografie-Datenbank abrufen
+- Las herramientas de investigación con IA pueden reducir el tiempo de búsqueda y cribado de literatura, pero añaden un riesgo: citas que parecen reales y no lo son. GPTZero informó de 100 citas alucinadas confirmadas en artículos aceptados en NeurIPS 2025. Un flujo más seguro asigna cada fase a una h
+- Ninguna IA garantiza citas reales. Compara Elicit, Consensus, scite.ai y verificadores, consulta tasas de alucinación medidas y revisa cada fuente.
+- Las herramientas de IA aceleran el trabajo bibliográfico, pero ningún modelo garantiza citas reales. Elicit, Consensus, Perplexity, scite.ai, verificadores de citas, contraste entre modelos y prompts.
+- 138M+ artículos. Extracción estructurada de datos de PDF. Búsqueda gratis en el plan Basic.
+- 400M+ artículos (dato del proveedor). Síntesis con Consensus Meter. Gratis limitado.
+- 214M+ artículos. Descubrimiento, grafos de citas, resúmenes TLDR. Totalmente gratis.
+- 1,6B+ citas indexadas. Análisis de apoyo/contraste/mención. 7 días de prueba y luego de pago.
+- Las herramientas de investigación con IA pueden agilizar la revisión bibliográfica, pero exigen flujos por fase y comprobar las fuentes
+- Las tasas de alucinación dependen de la tarea y del benchmark: OpenAI indica 33 % para o3 y 48 % para o4-mini en PersonQA
+- El contraste entre modelos (GPT-6.3 Astra + Claude Opus 5.5 + Gemini 4 Carbon) revela discrepancias que un solo modelo oculta
+- Si el modelo admite Temperatura (T), usa 0,0–0,2 para citas; varios modelos de razonamiento actuales no la admiten
+- GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Carbon indican ventanas de contexto de cerca de 1M tokens en su documentación de API
+- GPTZero halló 100 citas alucinadas en artículos aceptados en NeurIPS 2025: verificar es imprescindible
+- Tasas de alucinación en PersonQA según la system card de OpenAI: o3 33 %, o4-mini 48 %
+- 100 citas alucinadas en artículos aceptados en NeurIPS 2025 (GPTZero; tasa de aceptación de la vía principal 24,52 %)
+- GPT-6.3 Astra (1,05M tokens), Claude Opus 5.5 y Gemini 4 Carbon (1M cada uno) admiten cientos de páginas a la vez
+- Si se admite temperatura: 0,0–0,1 para citas y 0,7–0,9 solo para lluvia de ideas
+- Elicit ([elicit.com](https://elicit.com)) busca en más de 138M de artículos académicos y 545.000 ensayos clínicos y vuelca métodos, tamaños de muestra y resultados en tablas. Consensus ([consensus.app](https://consensus.app)) indica que su índice tiene más de 400M de artículos y muestra un "Consensu
+- 138M+ artículos + 545K ensayos
+- Extracción estructurada de datos de PDF
+- Basic: búsqueda gratis, informes limitados
+- 400M+ artículos (dato del proveedor)
+- Descubrimiento, grafos de citas, resúmenes TLDR
+- Análisis de apoyo / contraste / mención
+- No: 7 días de prueba, desde 12 $/mes (anual)
+- Preguntas y respuestas sobre tus archivos
+- **Los sistemas de IA pueden inventar citas y estadísticas, y algunos de estos errores superan la revisión por pares.** GPTZero analizó 4.841 de los artículos aceptados en NeurIPS 2025 e informó de 100 citas alucinadas confirmadas en más de 50 de ellos.
+- Resumen: tasa más baja del ranking de Vectara
+- Resumen: Claude Opus 5.5 (Vectara)
+- Resumen: Gemini 3.1 Pro (Vectara)
+- Datos de personas: OpenAI o3 (PersonQA)
+- Datos de personas: OpenAI o4-mini (PersonQA)
+- **En términos sencillos:** Una tasa de alucinación vale para una tarea y un conjunto de prueba. Vectara mide si un resumen añade datos que no están en el documento; PersonQA pregunta sobre personas. Ninguna cifra dice cuántas de tus citas son erróneas, así que revisa cada una.
+- **El contraste entre modelos (la misma pregunta a GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Carbon) revela discrepancias que una sola respuesta oculta.**
+- La lógica es sencilla: si los modelos discrepan en autor, año o revista, al menos uno se equivoca y sabes dónde mirar. La coincidencia es solo una señal débil. Modelos entrenados con datos solapados pueden repetir el mismo error, así que las citas coincidentes también se comprueban en una base de da
+- PromptQuorum es una herramienta de envío multimodelo que manda un mismo prompt a varios proveedores de IA a la vez y devuelve las respuestas en paralelo. En investigación puedes enviar una cita o afirmación a modelos de OpenAI, Anthropic y Google de una vez y ver dónde coinciden o difieren.
+- **Genera**: pide a un modelo (p. ej., Claude Opus 5.5) una síntesis bibliográfica con citas
+- **Contrasta**: envía la misma pregunta a GPT-6.3 Astra y Gemini 4 Carbon mediante PromptQuorum
+- **Verifica también las coincidencias**: confirma que cada cita existe y usa scite.ai para ver cómo la citan trabajos posteriores
+- Los modelos entrenados por separado suelen inventar detalles distintos, así que una diferencia en autor, revista, volumen o año es una buena alarma. Una coincidencia no es prueba: abre el artículo y confirma que existe y que dice lo que se afirma.
+- ¿Puede una IA garantizar citas reales? Herramientas que revisan referencias
+- **No. Ninguno de los modelos o herramientas de esta página garantiza que cada cita sea real y esté bien usada.** Recuperar de una base de datos reduce el riesgo, pero un artículo real puede acabar unido a una afirmación que no respalda. Un [estudio de 2026 sobre exportación de citas conectada a base
+- Usa un verificador después de escribir, no en lugar de leer la fuente. PromptQuorum no ha probado los verificadores siguientes; las descripciones se basan en las páginas de cada proveedor.
+- [GPTZero](https://gptzero.me/hallucination-detector)
+- Marca citas probablemente inventadas y sugiere fuentes
+- Requiere revisión humana; rinde mejor en inglés
+- [Citely](https://citely.ai/)
+- Listas de referencias contra CrossRef, PubMed, arXiv y otras bases
+- De pago; prueba de 9 $ con 15 créditos
+- [Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)
+- Metadatos DOI y avisos de retractación
+- Gratis; no comprueba si el artículo respalda tu afirmación
+- Si trabajos posteriores apoyan o contradicen un estudio
+- De pago tras 7 días de prueba
+- Google Scholar, PubMed, web de la editorial
+- Que el artículo existe y dice lo que se afirma
+- **Prompt deficiente:** las preguntas abiertas sin rol ni exigencia de citas pueden producir estadísticas alucinadas:
+- **Si el modelo permite ajustar la Temperatura (T), usa 0,0–0,2 en tareas de investigación que exijan precisión.** Una T baja reduce la variación, pero no impide que el modelo invente una cita. Algunos modelos actuales, como [Claude Opus 4.7 y posteriores](https://platform.claude.com/docs/en/models/o
+- Menos variación; verifica igualmente
+- Con una temperatura alta, un solo token distinto puede convertir "Smith 2024" en "Smith 2023" o "Nature" en "Nature Methods". Un valor bajo reduce esa variación, pero un año erróneo también puede aparecer con T = 0,0. La verificación es lo que lo detecta.
+- ~800 páginas (estimación aproximada)
+- Claude Opus 5.5 (Anthropic)
+- ~800 páginas (estimación aproximada)
+- Gemini 4 Carbon (Google DeepMind)
+- ~800 páginas (estimación aproximada)
+- Los tres modelos indican cerca de 1 millón de tokens. Como estimación aproximada son unas 800 páginas académicas, o unos 50 artículos de 15 páginas, sin contar el prompt ni la respuesta. Las revisiones mayores requieren lotes o recuperación, y el efecto "lost in the middle" puede perjudicar el mater
+- Para corpus de cientos de artículos, usa un pipeline RAG (los artículos se fragmentan, se indexan en una base vectorial y se recuperan por similitud semántica) en lugar de pegarlo todo en el prompt.
+- Incluso dentro de la ventana declarada, los modelos usan peor la información situada en medio de entradas largas, como mostró el [estudio "Lost in the Middle" (Liu et al., 2023)](https://arxiv.org/abs/2307.03172). Coloca lo importante al principio o al final y tu pregunta después de los documentos.
+- En la UE, el AI Act impone obligaciones según la categoría de riesgo, y la publicación académica no figura como uso de alto riesgo. Consulta las normas de declaración de uso de IA de tu revista e institución. Si los datos incluyen información personal, se aplica el RGPD; un modelo en tus propios ser
+- Los investigadores en China suelen usar modelos **Qwen** (Alibaba) y **DeepSeek**, también disponibles con pesos abiertos para uso local. Las normas chinas de etiquetado de contenido generado por IA se dirigen sobre todo a proveedores y plataformas; comprueba qué exigen declarar tu institución y la 
+- Quien no pueda enviar datos a la nube puede ejecutar un modelo pequeño de pesos abiertos con **Ollama**, por ejemplo Llama 3.1 8B en un equipo con al menos 8 GB de RAM. Los prompts van entonces al modelo en tu propio equipo; revisa además las normas de datos de tu institución.
+- **Elegir por los rankings de benchmarks y no por la tarea** — **Corrección:** elige según el ajuste a la tarea. Prueba un modelo pequeño y barato con tus propios resúmenes antes de pagar por el buque insignia.
+- **Creer que una ventana de contexto grande es calidad** — **Corrección:** el tamaño es una dimensión, no una medida de calidad. Importa con corpus grandes; en revisiones pequeñas pesan más la precisión y el precio.
+- **Usar el modelo más grande para todo** — **Corrección:** deja la clasificación simple a un modelo pequeño y reserva los grandes para lectura y redacción difíciles. El envío multimodelo de PromptQuorum facilita compararlos.
+- **Ignorar la residencia de datos (RGPD, China)** — **Corrección:** antes de enviar datos inéditos o personales, comprueba dónde se procesan los prompts y los artículos. Los modelos locales con Ollama son una opción.
+- **Depender de un solo proveedor** — **Corrección:** mantén los prompts neutrales respecto al proveedor para enviarlos a varios modelos y cambiar cuando uno cambie.
+- [RAG Explicado](/es/prompt-engineering/rag-explained) — la arquitectura de recuperación que impulsa Elicit, Consensus y herramientas de investigación similares
+- **Usa una temperatura baja para las citas cuando el modelo lo permita.** 0,0–0,1 para citas y 0,7–0,9 solo para generar hipótesis. No sustituye a la verificación.
+- **Usa el contraste entre modelos para detectar citas dudosas.** Plantea la misma pregunta a GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Carbon mediante PromptQuorum. Toda cita en la que difieran autor, año o revista se comprueba a mano en Google Scholar o PubMed.
+- Ninguna herramienta sirve para todas las fases. Elicit encaja en revisiones estructuradas y extracción de datos sobre más de 138M de artículos. Consensus, en resúmenes rápidos de evidencia con su Consensus Meter. Perplexity, en la exploración de fuentes web y académicas. Usarlas en secuencia y compr
+- Depende de la tarea y del modelo. OpenAI indica tasas de alucinación del 33 % para o3 y del 48 % para o4-mini en PersonQA, y el ranking de resúmenes de Vectara empieza en 1,8 %. En enero de 2026, GPTZero informó de 100 citas alucinadas en artículos aceptados en NeurIPS 2025: la revisión experta no d
+- Depende de la ventana de contexto. GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Carbon indican cerca de 1M tokens cada uno, unas 800 páginas académicas como estimación. Para colecciones mayores, usa un pipeline RAG con base de datos vectorial.
+- Las herramientas son parecidas, pero cambian las normas y la disponibilidad. En la UE revisa el RGPD y las normas de declaración de IA de tu institución. En China son habituales Qwen y DeepSeek. Si los datos no pueden salir de la institución, un modelo como Llama 3.1 8B funciona en local con Ollama 
+- Si el modelo admite temperatura, usa 0,0–0,1 para citas, 0,1–0,3 para resumir y 0,7–0,9 solo para lluvia de ideas. Varios modelos de razonamiento actuales rechazan una temperatura propia, y ningún valor impide las citas inventadas.
+- Muchas herramientas indexan títulos y resúmenes de artículos de pago, pero el texto completo suele limitarse al acceso abierto o a acuerdos con editoriales. Para preguntar sobre un artículo al que tienes acceso, sube el PDF; NotebookLM y Elicit lo admiten.
+- ¿Existe una IA que nunca alucine citas?
+- No. Las herramientas que recuperan de una base de artículos inventan menos referencias que un chatbot que responde de memoria, pero pueden leer mal un trabajo o asociarlo a la afirmación equivocada. Abre cada fuente, comprueba autor, año y DOI, y confirma que el texto respalda la frase.
+- [GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — citas alucinadas halladas en artículos aceptados en NeurIPS
+- [Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) – tasas de alucinación de modelos al resumir documentos
+- [OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) – resultados de alucinación en PersonQA
+- [Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) – cómo influye la posición en entradas largas
+- [Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) – obtener referencias directamente de una base bibliográfica
+- يمكن لأدوات البحث بالذكاء الاصطناعي تقليص وقت البحث في الأدبيات وفرزها، لكنها تضيف خطرًا: اقتباسات تبدو حقيقية وهي ليست كذلك. أبلغت GPTZero عن 100 اقتباس مُهلوَس مؤكد في أوراق قُبلت في NeurIPS 2025. المسار الأكثر أمانًا يسند كل مرحلة إلى أداة مناسبة (Elicit للاستخراج، وConsensus للتوليف، وscite.ai ل
+- لا يضمن أي ذكاء اصطناعي صحة الاقتباسات. قارن Elicit وConsensus وscite.ai وأدوات فحص المراجع، واطّلع على معدلات الهلوسة المقاسة وتحقق من كل مصدر.
+- تُسرّع أدوات البحث بالذكاء الاصطناعي العمل على الأدبيات، لكن لا يضمن أي نموذج صحة الاقتباسات. تشمل المقالة Elicit وConsensus وPerplexity وscite.ai وأدوات فحص المراجع والمقارنة بين النماذج.
+- 138M+ ورقة. استخراج بيانات منظمة من PDF. البحث مجاني في خطة Basic.
+- 400M+ ورقة (رقم المزود). توليف الأدلة عبر Consensus Meter. طبقة مجانية محدودة.
+- 214M+ ورقة. اكتشاف الأوراق ورسوم الاقتباس وملخصات TLDR. مجاني بالكامل.
+- 1.6B+ اقتباس مفهرس. تحليل الدعم/التعارض/الإشارة. تجربة 7 أيام ثم مدفوع.
+- يمكن لأدوات البحث بالذكاء الاصطناعي تسريع مراجعة الأدبيات، لكنها تحتاج مسارًا لكل مرحلة وفحصًا للمصادر
+- معدلات الهلوسة تعتمد على المهمة والمعيار: تذكر OpenAI ‏33% لنموذج o3 و48% لنموذج o4-mini في PersonQA
+- المقارنة بين النماذج (GPT-6.3 Astra + Claude Opus 5.5 + Gemini 4 Carbon) تكشف تعارضات يخفيها النموذج الواحد
+- إذا كان النموذج يقبل درجة الحرارة (T) فاستخدم 0.0–0.2 للاقتباسات؛ بعض نماذج الاستدلال الحالية لا تقبلها
+- تذكر وثائق API لكل من GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Carbon نافذة سياق تقارب مليون رمز
+- وجدت GPTZero ‏100 اقتباس مُهلوَس في أوراق مقبولة في NeurIPS 2025، فالتحقق ضروري
+- معدلات الهلوسة في PersonQA وفق بطاقة نظام OpenAI: ‏o3 ‏33%، وo4-mini ‏48%
+- 100 اقتباس مُهلوَس في أوراق قُبلت في NeurIPS 2025 (GPTZero؛ معدل القبول في المسار الرئيسي 24.52%)
+- يستوعب GPT-6.3 Astra (1.05 مليون رمز) وClaude Opus 5.5 وGemini 4 Carbon (مليون لكل منهما) مئات الصفحات دفعة واحدة
+- حيث تتوفر درجة الحرارة: 0.0–0.1 للاقتباسات، و0.7–0.9 للعصف الذهني فقط
+- يبحث Elicit ‏([elicit.com](https://elicit.com)) في أكثر من 138 مليون ورقة أكاديمية و545 ألف تجربة سريرية، ويستخرج المنهجيات وأحجام العينات والنتائج في جداول. ويذكر Consensus ‏([consensus.app](https://consensus.app)) أن فهرسه يضم أكثر من 400 مليون ورقة، ويعرض "Consensus Meter" الذي يلخص مدى الاتفاق ح
+- استخراج بيانات منظمة من ملفات PDF
+- Basic: بحث مجاني وتقارير محدودة
+- توليف الأدلة عبر Consensus Meter
+- اكتشاف الأوراق ورسوم الاقتباس وملخصات TLDR
+- إجابات موثقة فورية واستكشاف واسع
+- تحليل الدعم / التعارض / الإشارة
+- لا: تجربة 7 أيام، من 12$ شهريًا بالدفع السنوي
+- **قد تختلق أنظمة الذكاء الاصطناعي اقتباسات وإحصاءات، ويمر بعض هذه الأخطاء من مراجعة الأقران.** حلّلت GPTZero ‏4,841 من الأوراق المقبولة في NeurIPS 2025 وأبلغت عن 100 اقتباس مُهلوَس مؤكد في أكثر من 50 ورقة منها.
+- التلخيص: أدنى معدل في ترتيب Vectara
+- التلخيص: Claude Opus 5.5 (Vectara)
+- التلخيص: Gemini 3.1 Pro (Vectara)
+- حقائق عن أشخاص: OpenAI o3 (PersonQA)
+- حقائق عن أشخاص: OpenAI o4-mini (PersonQA)
+- **بعبارات بسيطة:** معدل الهلوسة يخص مهمة واحدة ومجموعة اختبار واحدة. تقيس Vectara ما إذا كان الملخص يضيف معلومات غير موجودة في المستند، ويطرح PersonQA أسئلة عن أشخاص. ولا يخبرك أي منهما بعدد اقتباساتك الخاطئة، فتحقق من كل واحد.
+- **المقارنة بين النماذج (طرح السؤال البحثي نفسه على GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Carbon) تكشف تعارضات تخفيها الإجابة الواحدة.**
+- المنطق بسيط: إذا اختلفت النماذج في المؤلف أو السنة أو المجلة فأحدها على الأقل مخطئ وتعرف أين تبحث. أما الاتفاق فإشارة إيجابية ضعيفة فقط؛ فالنماذج المدربة على بيانات متداخلة قد تكرر الخطأ نفسه، لذا تحتاج الاقتباسات المتفق عليها أيضًا إلى فحص في قاعدة بيانات.
+- PromptQuorum أداة إرسال متعددة النماذج ترسل موجهًا واحدًا إلى عدة مزودين للذكاء الاصطناعي في آن واحد وتعرض الإجابات جنبًا إلى جنب. في البحث يمكنك إرسال اقتباس أو ادعاء إلى نماذج من OpenAI وAnthropic وGoogle دفعة واحدة ومعرفة أين تتفق وأين تختلف.
+- **التوليد** — اطلب من نموذج واحد (مثل Claude Opus 5.5) ملخص أدبيات مع اقتباسات
+- **المقارنة** — أرسل السؤال نفسه إلى GPT-6.3 Astra وGemini 4 Carbon عبر PromptQuorum
+- **تحقق من المتفق عليه أيضًا** — تأكد من وجود كل مرجع ثم انظر في scite.ai كيف تستشهد به الأبحاث اللاحقة
+- النماذج المدربة بشكل منفصل تختلق غالبًا تفاصيل مختلفة، لذا فإن أي اختلاف في المؤلف أو المجلة أو المجلد أو السنة إنذار مفيد. والتطابق ليس دليلًا: افتح الورقة وتأكد أنها موجودة وأنها تقول ما يُنسب إليها.
+- هل يضمن أي ذكاء اصطناعي صحة الاقتباسات؟ أدوات تفحص المراجع
+- **لا. لا يضمن أي من النماذج أو الأدوات في هذه الصفحة أن كل اقتباس حقيقي ومستخدم بشكل صحيح.** الاسترجاع من قاعدة بيانات يقلل الخطر، لكن ورقة حقيقية قد تُربط بادعاء لا تدعمه. وتنطلق [دراسة من 2026 حول تصدير المراجع المتصل بقاعدة بيانات](https://arxiv.org/abs/2602.01686) من أن النماذج اللغوية تختلق الا
+- استخدم أداة الفحص بعد الكتابة لا بدلًا من قراءة المصدر. لم تختبر PromptQuorum الأدوات التالية؛ الأوصاف مأخوذة من صفحات مزوديها.
+- [GPTZero](https://gptzero.me/hallucination-detector)
+- تشير إلى الاقتباسات المرجح اختلاقها وتقترح مصادر
+- تحتاج مراجعة بشرية؛ أداؤها أقوى بالإنجليزية
+- [Citely](https://citely.ai/)
+- قوائم المراجع مقابل CrossRef وPubMed وarXiv وقواعد أخرى
+- مدفوعة؛ تجربة بـ9$ مع 15 رصيدًا
+- [Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)
+- بيانات DOI وإشعارات سحب الأبحاث
+- مجانية؛ لا تتحقق من دعم الورقة لادعائك
+- هل تدعم الأبحاث اللاحقة الدراسة أم تعارضها
+- Google Scholar وPubMed وصفحة الناشر
+- وجود الورقة وما تقوله فعلًا
+- **موجه ضعيف:** الأسئلة المفتوحة دون دور أو اشتراط اقتباس قد تنتج إحصاءات مُهلوَسة:
+- **إذا كان النموذج يسمح بضبط درجة الحرارة (T) فاستخدم 0.0–0.2 للمهام البحثية التي تتطلب دقة.** تقلل القيمة المنخفضة تباين المخرجات لكنها لا تمنع اختلاق اقتباس. وبعض النماذج الحالية، ومنها [Claude Opus 4.7 وما بعده](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide)، تعيد خطأ إذا ضبط
+- تباين أقل بين المحاولات؛ مع بقاء التحقق
+- عند درجة حرارة مرتفعة قد يغير رمز واحد "Smith 2024" إلى "Smith 2023" أو "Nature" إلى "Nature Methods". تقلل القيمة المنخفضة هذا التباين، لكن سنة خاطئة قد تظهر حتى عند T = 0.0، والتحقق هو ما يكشفها.
+- Claude Opus 5.5 (Anthropic)
+- Gemini 4 Carbon (Google DeepMind)
+- تذكر النماذج الثلاثة نحو مليون رمز. وكتقدير تقريبي يعادل ذلك نحو 800 صفحة أكاديمية، أو قرابة 50 ورقة من 15 صفحة، دون احتساب الموجه والإجابة. تحتاج المراجعات الأكبر إلى تقسيم أو استرجاع، وقد يضعف أثر "lost in the middle" استخدام المادة الواقعة وسط السياق. وقد تكون حدود تطبيقات الدردشة أقل من API.
+- للمجموعات التي تضم مئات الأوراق استخدم خط أنابيب RAG (تقسيم الأوراق وفهرستها في قاعدة متجهات واسترجاعها حسب التشابه الدلالي) بدل لصق كل شيء في الموجه.
+- حتى ضمن النافذة المعلنة، تستخدم النماذج المعلومات الواقعة وسط المدخلات الطويلة بموثوقية أقل، كما أظهرت [دراسة "Lost in the Middle" ‏(Liu وآخرون، 2023)](https://arxiv.org/abs/2307.03172). ضع المهم في البداية أو النهاية وسؤالك بعد المستندات.
+- في دول الخليج، إذا تضمنت بيانات البحث بيانات شخصية فتسري قوانين حماية البيانات مثل نظام PDPL السعودي والقانون الإماراتي. تحقق أيضًا من قواعد الإفصاح عن استخدام الذكاء الاصطناعي لدى المجلة والمؤسسة. وفي الاتحاد الأوروبي يحدد AI Act الالتزامات حسب فئة المخاطر، ولا يرد النشر الأكاديمي بوصفه استخدامًا ع
+- كثيرًا ما يستخدم الباحثون في الصين نماذج **Qwen** ‏(Alibaba) و**DeepSeek**، وهي متاحة أيضًا بأوزان مفتوحة للتشغيل المحلي. وتتوجه قواعد الصين لوسم المحتوى المولد بالذكاء الاصطناعي أساسًا إلى مزودي الخدمات والمنصات؛ فتحقق مما تطلب مؤسستك والناشر الإفصاح عنه.
+- إذا تعذر إرسال البيانات إلى خدمة سحابية، يمكن تشغيل نموذج صغير مفتوح الأوزان محليًا عبر **Ollama**، مثل Llama 3.1 8B على جهاز بذاكرة 8 GB على الأقل. تذهب الموجهات حينها إلى النموذج على جهازك؛ وتحقق كذلك من قواعد البيانات في مؤسستك.
+- **الاختيار حسب ترتيب المعايير لا حسب المهمة** — **الإصلاح:** اختر وفق ملاءمة المهمة. جرّب نموذجًا أصغر وأرخص على ملخصاتك قبل الدفع للنموذج الأكبر.
+- **افتراض أن نافذة السياق الكبيرة تعني الجودة** — **الإصلاح:** الحجم بُعد واحد لا مقياس جودة. يهم مع المجموعات الكبيرة، أما المراجعات الصغيرة فالأهم فيها الدقة والسعر.
+- **استخدام أكبر نموذج لكل مهمة** — **الإصلاح:** أسند التصنيف البسيط لنموذج صغير واحتفظ بالكبير للقراءة والكتابة الصعبة. يسهل الإرسال المتعدد في PromptQuorum المقارنة.
+- **تجاهل مكان معالجة البيانات** — **الإصلاح:** قبل إرسال بيانات غير منشورة أو شخصية، تحقق من مكان معالجة الموجهات والأوراق. النماذج المحلية عبر Ollama أحد الخيارات.
+- **الاعتماد على مزود واحد** — **الإصلاح:** اجعل موجهاتك البحثية محايدة تجاه المزود لترسلها إلى عدة نماذج وتبدل عند تغيّر أحدها.
+- [RAG موضَّح](/ar/prompt-engineering/rag-explained) — البنية المعمارية للاسترجاع التي تشغِّل Elicit وConsensus وأدوات بحث مشابهة
+- **اضبط درجة حرارة منخفضة للاقتباسات حين يسمح النموذج.** استخدم 0.0–0.1 للاقتباسات و0.7–0.9 للعصف الذهني للفرضيات فقط. ولا يغني ذلك عن التحقق.
+- **استخدم المقارنة بين النماذج لكشف الاقتباسات الضعيفة.** اطرح السؤال نفسه على GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Carbon عبر PromptQuorum. كل اقتباس يختلف فيه المؤلف أو السنة أو المجلة يُفحص يدويًا في Google Scholar أو PubMed.
+- لا توجد أداة تناسب كل مراحل البحث. يلائم Elicit المراجعات المنظمة واستخراج البيانات من أكثر من 138 مليون ورقة، ويلائم Consensus الملخصات السريعة للأدلة عبر Consensus Meter، ويلائم Perplexity استكشاف مصادر الويب والأكاديميا. استخدامها بالتسلسل ثم فحص المصادر أفضل من الاعتماد على واحدة.
+- يعتمد ذلك على المهمة والنموذج. تذكر OpenAI معدلات هلوسة 33% لنموذج o3 و48% لنموذج o4-mini في PersonQA، ويبدأ ترتيب Vectara للتلخيص من 1.8%. وفي يناير 2026 أبلغت GPTZero عن 100 اقتباس مُهلوَس في أوراق مقبولة في NeurIPS 2025، فالمراجعة المتخصصة لا تلتقط كل الأخطاء.
+- يعتمد على نافذة السياق. يذكر كل من GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Carbon نحو مليون رمز، أي قرابة 800 صفحة أكاديمية تقديرًا. للمجموعات الأكبر استخدم خط أنابيب RAG مع قاعدة بيانات متجهات.
+- الأدوات متشابهة لكن القواعد والتوفر يختلفان. في الخليج راعِ أنظمة حماية البيانات مثل PDPL وقواعد الإفصاح في مؤسستك، وفي الاتحاد الأوروبي GDPR. وفي الصين يشيع Qwen وDeepSeek. وإذا لم يجز خروج البيانات فيمكن تشغيل Llama 3.1 8B محليًا عبر Ollama على ذاكرة 8 GB على الأقل.
+- إذا كان النموذج يقبل درجة حرارة فاستخدم 0.0–0.1 للاقتباسات و0.1–0.3 للتلخيص و0.7–0.9 للعصف الذهني فقط. ترفض بعض نماذج الاستدلال الحالية درجة حرارة مخصصة، ولا تمنع أي قيمة اختلاق الاقتباسات.
+- تفهرس أدوات كثيرة عناوين وملخصات أوراق مدفوعة، لكن النص الكامل يقتصر غالبًا على الوصول المفتوح أو اتفاقيات مع الناشرين. للسؤال عن ورقة يحق لك الوصول إليها ارفع ملف PDF؛ ويدعم NotebookLM وElicit ذلك.
+- هل يوجد ذكاء اصطناعي لا يختلق الاقتباسات أبدًا؟
+- لا. الأدوات التي تسترجع من قاعدة أوراق تختلق مراجع أقل من روبوت دردشة يجيب من ذاكرته، لكنها قد تسيء قراءة ورقة أو تربطها بادعاء خاطئ. افتح كل مصدر وتحقق من المؤلف والسنة وDOI وأن النص يدعم الجملة.
+- [GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — اقتباسات مُهلوَسة في أوراق مقبولة في NeurIPS
+- [Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — معدلات هلوسة النماذج عند تلخيص المستندات
+- [OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) — نتائج الهلوسة في PersonQA
+- [Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) — أثر الموضع داخل المدخلات الطويلة
+- [Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) — جلب المراجع مباشرة من قاعدة ببليوغرافية
+- Ferramentas de pesquisa com IA podem reduzir o tempo de busca e triagem de literatura, mas trazem um risco: citações que parecem reais e não são. A GPTZero relatou 100 citações alucinadas confirmadas em artigos aceitos na NeurIPS 2025. Um fluxo mais seguro leva cada fase a uma ferramenta adequada (E
+- Nenhuma IA garante citações reais. Compare Elicit, Consensus, scite.ai e verificadores, veja taxas de alucinação medidas e confira cada fonte.
+- Ferramentas de IA aceleram o trabalho com literatura, mas nenhum modelo garante citações reais. Elicit, Consensus, Perplexity, scite.ai, verificadores de citações, comparação entre modelos e prompts.
+- 138M+ artigos. Extração estruturada de dados de PDFs. Busca grátis no plano Basic.
+- 400M+ artigos (dado do fornecedor). Síntese com Consensus Meter. Grátis limitado.
+- 214M+ artigos. Descoberta, grafos de citações, resumos TLDR. Totalmente grátis.
+- 1,6B+ citações indexadas. Análise de apoio/contraste/menção. 7 dias de teste, depois pago.
+- Ferramentas de pesquisa com IA podem agilizar a revisão de literatura, mas exigem fluxos por fase e conferência das fontes
+- Taxas de alucinação dependem da tarefa e do benchmark: a OpenAI informa 33% para o o3 e 48% para o o4-mini no PersonQA
+- A comparação entre modelos (GPT-6.3 Astra + Claude Opus 5.5 + Gemini 4 Carbon) revela divergências que um só modelo esconde
+- Se o modelo aceitar Temperatura (T), use 0,0–0,2 para citações; vários modelos de raciocínio atuais não a aceitam
+- GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Carbon informam janelas de contexto de cerca de 1M tokens na documentação da API
+- A GPTZero achou 100 citações alucinadas em artigos aceitos na NeurIPS 2025: verificar é indispensável
+- Taxas de alucinação no PersonQA segundo a system card da OpenAI: o3 33%, o4-mini 48%
+- 100 citações alucinadas em artigos aceitos na NeurIPS 2025 (GPTZero; taxa de aceitação da trilha principal 24,52%)
+- GPT-6.3 Astra (1,05M tokens), Claude Opus 5.5 e Gemini 4 Carbon (1M cada) recebem centenas de páginas de uma vez
+- Onde há temperatura: 0,0–0,1 para citações e 0,7–0,9 só para brainstorming
+- O Elicit ([elicit.com](https://elicit.com)) busca em mais de 138M de artigos acadêmicos e 545.000 ensaios clínicos e leva métodos, tamanhos de amostra e resultados para tabelas. O Consensus ([consensus.app](https://consensus.app)) informa que seu índice tem mais de 400M de artigos e mostra um "Conse
+- 138M+ artigos + 545K ensaios
+- Extração estruturada de dados de PDFs
+- Basic: busca grátis, relatórios limitados
+- 400M+ artigos (dado do fornecedor)
+- Descoberta, grafos de citações, resumos TLDR
+- Análise de apoio / contraste / menção
+- Não: 7 dias de teste, a partir de US$ 12/mês (anual)
+- Perguntas e respostas sobre seus arquivos
+- **Sistemas de IA podem inventar citações e estatísticas, e parte desses erros passa pela revisão por pares.** A GPTZero analisou 4.841 dos artigos aceitos na NeurIPS 2025 e relatou 100 citações alucinadas confirmadas em mais de 50 deles.
+- Resumo: menor taxa do ranking da Vectara
+- Resumo: Claude Opus 5.5 (Vectara)
+- Resumo: Gemini 3.1 Pro (Vectara)
+- Fatos sobre pessoas: OpenAI o3 (PersonQA)
+- Fatos sobre pessoas: OpenAI o4-mini (PersonQA)
+- **Em termos simples:** Uma taxa de alucinação vale para uma tarefa e um conjunto de teste. A Vectara mede se um resumo acrescenta fatos que não estão no documento; o PersonQA pergunta sobre pessoas. Nenhum número diz quantas das suas citações estão erradas, então confira cada uma.
+- **Comparar modelos (a mesma pergunta para GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Carbon) revela divergências que uma única resposta esconde.**
+- A lógica é simples: se os modelos divergem sobre autor, ano ou periódico, ao menos um está errado e você sabe onde olhar. A concordância é apenas um sinal fraco. Modelos treinados com dados sobrepostos podem repetir o mesmo erro, então citações coincidentes também precisam ser conferidas em uma base
+- O PromptQuorum é uma ferramenta de envio multimodelo que manda um mesmo prompt a vários provedores de IA ao mesmo tempo e devolve as respostas lado a lado. Na pesquisa, você envia uma citação ou afirmação a modelos da OpenAI, Anthropic e Google de uma vez e vê onde convergem ou divergem.
+- **Gerar** – Peça a um modelo (ex.: Claude Opus 5.5) uma síntese de literatura com citações
+- **Comparar** – Envie a mesma pergunta ao GPT-6.3 Astra e ao Gemini 4 Carbon pelo PromptQuorum
+- **Verifique também as coincidências** – Confirme que cada citação existe e use o scite.ai para ver como trabalhos posteriores a citam
+- Modelos treinados separadamente costumam inventar detalhes diferentes, então uma divergência de autor, periódico, volume ou ano é um bom alarme. Coincidência não é prova: abra o artigo e confirme que existe e diz o que se afirma.
+- Alguma IA garante citações reais? Ferramentas que conferem referências
+- **Não. Nenhum dos modelos ou ferramentas desta página garante que toda citação seja real e bem usada.** Buscar em uma base de dados reduz o risco, mas um artigo real pode ficar ligado a uma afirmação que ele não sustenta. Um [estudo de 2026 sobre exportação de citações ligada a bases de dados](https
+- Use um verificador depois de escrever, não no lugar de ler a fonte. O PromptQuorum não testou os verificadores abaixo; as descrições seguem as páginas de cada fornecedor.
+- [GPTZero](https://gptzero.me/hallucination-detector)
+- Marca citações provavelmente inventadas e sugere fontes
+- Exige revisão humana; funciona melhor em inglês
+- [Citely](https://citely.ai/)
+- Listas de referências contra CrossRef, PubMed, arXiv e outras bases
+- Pago; teste de US$ 9 com 15 créditos
+- [Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)
+- Metadados DOI e avisos de retratação
+- Grátis; não confere se o artigo sustenta sua afirmação
+- Se trabalhos posteriores apoiam ou contestam um estudo
+- Pago após 7 dias de teste
+- Google Scholar, PubMed, site da editora
+- Que o artigo existe e diz o que se afirma
+- **Prompt ruim:** perguntas abertas sem papel nem exigência de citações podem gerar estatísticas alucinadas:
+- **Quando o modelo permite ajustar a Temperatura (T), use 0,0–0,2 em tarefas de pesquisa que exigem precisão.** Uma T baixa reduz a variação, mas não impede que o modelo invente uma citação. Alguns modelos atuais, como o [Claude Opus 4.7 e posteriores](https://platform.claude.com/docs/en/models/opus-
+- Menos variação; confira mesmo assim
+- Com temperatura alta, um único token diferente pode transformar "Smith 2024" em "Smith 2023" ou "Nature" em "Nature Methods". Um valor baixo reduz essa variação, mas um ano errado também pode surgir com T = 0,0. É a verificação que o pega.
+- ~800 páginas (estimativa aproximada)
+- Claude Opus 5.5 (Anthropic)
+- ~800 páginas (estimativa aproximada)
+- Gemini 4 Carbon (Google DeepMind)
+- ~800 páginas (estimativa aproximada)
+- Os três modelos informam cerca de 1 milhão de tokens. Como estimativa aproximada, são umas 800 páginas acadêmicas, ou cerca de 50 artigos de 15 páginas, sem contar o prompt e a resposta. Revisões maiores precisam de lotes ou recuperação, e o efeito "lost in the middle" pode prejudicar o material no 
+- Para corpus com centenas de artigos, use um pipeline RAG (os artigos são divididos, indexados em um banco vetorial e recuperados por similaridade semântica) em vez de colar tudo no prompt.
+- Mesmo dentro da janela declarada, os modelos usam pior a informação no meio de entradas longas, como mostrou o [estudo "Lost in the Middle" (Liu et al., 2023)](https://arxiv.org/abs/2307.03172). Coloque o essencial no início ou no fim e a pergunta depois dos documentos.
+- No Brasil, se os dados de pesquisa incluem dados pessoais, vale a LGPD, fiscalizada pela ANPD. Na União Europeia, o AI Act define deveres por categoria de risco, e a publicação acadêmica não aparece como uso de alto risco. Consulte as regras de declaração de uso de IA da revista e da instituição. Ro
+- Pesquisadores na China usam com frequência modelos **Qwen** (Alibaba) e **DeepSeek**, também disponíveis com pesos abertos para uso local. As regras chinesas de rotulagem de conteúdo gerado por IA se dirigem principalmente a provedores e plataformas; veja o que sua instituição e a editora exigem dec
+- Quem não pode enviar dados à nuvem pode rodar um modelo pequeno de pesos abertos com o **Ollama**, por exemplo o Llama 3.1 8B em um computador com pelo menos 8 GB de RAM. Os prompts vão para o modelo na sua própria máquina; confira também as regras de dados da instituição.
+- **Escolher por rankings de benchmarks, e não pela tarefa** – **Correção:** escolha pelo ajuste à tarefa. Teste um modelo menor e mais barato nos seus resumos antes de pagar pelo topo de linha.
+- **Achar que janela de contexto grande é qualidade** – **Correção:** o tamanho é uma dimensão, não uma medida de qualidade. Pesa em corpus grandes; em revisões pequenas, precisão e preço importam mais.
+- **Usar o maior modelo para tudo** – **Correção:** deixe a classificação simples para um modelo pequeno e guarde os grandes para leitura e escrita difíceis. O envio multimodelo do PromptQuorum facilita a comparação.
+- **Ignorar a residência de dados (LGPD, GDPR, China)** – **Correção:** antes de enviar dados inéditos ou pessoais, veja onde prompts e artigos são processados. Modelos locais com Ollama são uma opção.
+- **Depender de um só fornecedor** – **Correção:** mantenha os prompts neutros em relação ao fornecedor para enviá-los a vários modelos e trocar quando um mudar.
+- [RAG Explicado](/pt/prompt-engineering/rag-explained) — a arquitetura de recuperação que impulsiona Elicit, Consensus e ferramentas de pesquisa semelhantes
+- **Use temperatura baixa para citações quando o modelo permitir.** 0,0–0,1 para citações e 0,7–0,9 só para brainstorming de hipóteses. Isso não substitui a verificação.
+- **Compare modelos para achar citações frágeis.** Faça a mesma pergunta a GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Carbon pelo PromptQuorum. Toda citação com autor, ano ou periódico divergente deve ser conferida no Google Scholar ou PubMed.
+- Nenhuma ferramenta serve para todas as fases. O Elicit é adequado para revisões estruturadas e extração de dados sobre mais de 138M de artigos. O Consensus, para resumos rápidos de evidências com o Consensus Meter. A Perplexity, para explorar fontes web e acadêmicas. Usá-las em sequência e conferir 
+- Depende da tarefa e do modelo. A OpenAI informa taxas de alucinação de 33% para o o3 e 48% para o o4-mini no PersonQA, e o ranking de resumos da Vectara começa em 1,8%. Em janeiro de 2026, a GPTZero relatou 100 citações alucinadas em artigos aceitos na NeurIPS 2025: a revisão especializada não pega 
+- Depende da janela de contexto. GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Carbon informam cerca de 1M tokens cada, umas 800 páginas acadêmicas como estimativa. Para coleções maiores, use um pipeline RAG com banco de dados vetorial.
+- As ferramentas são parecidas, mas mudam as regras e a disponibilidade. No Brasil, observe a LGPD e as regras de declaração de IA da instituição; na UE, o GDPR. Na China, Qwen e DeepSeek são comuns. Se os dados não podem sair da instituição, um modelo como o Llama 3.1 8B roda localmente com Ollama a 
+- Se o modelo aceita temperatura, use 0,0–0,1 para citações, 0,1–0,3 para resumos e 0,7–0,9 só para brainstorming. Vários modelos de raciocínio atuais rejeitam temperatura personalizada, e nenhum valor impede citações inventadas.
+- Muitas ferramentas indexam títulos e resumos de artigos pagos, mas o texto completo costuma se limitar ao acesso aberto ou a acordos com editoras. Para perguntar sobre um artigo a que você tem acesso, envie o PDF; NotebookLM e Elicit aceitam PDFs.
+- Existe alguma IA que nunca alucina citações?
+- Não. Ferramentas que buscam em uma base de artigos inventam menos referências que um chatbot respondendo de memória, mas podem ler mal um trabalho ou ligá-lo à afirmação errada. Abra cada fonte, confira autor, ano e DOI e veja se o texto sustenta a frase.
+- [GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — citações alucinadas em artigos aceitos na NeurIPS
+- [Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) – taxas de alucinação de modelos ao resumir documentos
+- [OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) – resultados de alucinação no PersonQA
+- [Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) – como a posição em entradas longas afeta o uso
+- [Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) – obter referências direto de uma base bibliográfica
+- Les outils de recherche IA peuvent réduire le temps de recherche et de tri de la littérature, mais ajoutent un risque : des citations qui semblent réelles et ne le sont pas. GPTZero a signalé 100 citations hallucinées confirmées dans des articles acceptés à NeurIPS 2025. Un workflow plus sûr confie 
+- Aucune IA ne garantit des citations réelles. Comparez Elicit, Consensus, scite.ai et les vérificateurs, les taux d\'hallucination et contrôlez les sources.
+- Les outils IA accélèrent le travail bibliographique, mais aucun modèle ne garantit des citations réelles. Elicit, Consensus, Perplexity, scite.ai, vérificateurs, recoupement multi-modèles et prompts.
+- 138M+ articles. Extraction structurée depuis des PDF. Recherche gratuite avec l\'offre Basic.
+- 400M+ articles (chiffre éditeur). Synthèse avec Consensus Meter. Gratuit limité.
+- 214M+ articles. Découverte, graphes de citations, résumés TLDR. Entièrement gratuit.
+- 1,6B+ citations indexées. Analyse appui/contradiction/mention. Essai 7 jours puis payant.
+- Les outils de recherche IA peuvent accélérer la revue de littérature, mais exigent des workflows par étape et la vérification des sources
+- Les taux d\'hallucination dépendent de la tâche et du benchmark : OpenAI indique 33 % pour o3 et 48 % pour o4-mini sur PersonQA
+- Le recoupement multi-modèles (GPT-6.3 Astra + Claude Opus 5.5 + Gemini 4 Carbon) révèle des désaccords qu\'un seul modèle masque
+- Si le modèle accepte la température (T), utilisez 0,0–0,2 pour les citations ; plusieurs modèles de raisonnement actuels la refusent
+- GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon annoncent des fenêtres de contexte d\'environ 1M tokens dans leur documentation API
+- GPTZero a trouvé 100 citations hallucinées dans des articles acceptés à NeurIPS 2025 : vérifier est indispensable
+- Taux d\'hallucination sur PersonQA selon la system card d\'OpenAI : o3 33 %, o4-mini 48 %
+- 100 citations hallucinées dans des articles acceptés à NeurIPS 2025 (GPTZero ; taux d\'acceptation de la piste principale 24,52 %)
+- GPT-6.3 Astra (1,05M tokens), Claude Opus 5.5 et Gemini 4 Carbon (1M chacun) acceptent plusieurs centaines de pages à la fois
+- Quand la température est disponible : 0,0–0,1 pour les citations, 0,7–0,9 seulement pour le brainstorming
+- Elicit ([elicit.com](https://elicit.com)) interroge plus de 138M d\'articles académiques et 545 000 essais cliniques et place méthodes, tailles d\'échantillon et résultats dans des tableaux. Consensus ([consensus.app](https://consensus.app)) annonce un index de plus de 400M d\'articles et affiche un
+- Extraction structurée de données depuis des PDF
+- Basic : recherche gratuite, rapports limités
+- 400M+ articles (chiffre éditeur)
+- Découverte, graphes de citations, résumés TLDR
+- Analyse appui / contradiction / mention
+- Non : essai 7 jours, dès 12 $/mois (annuel)
+- Questions-réponses sur vos fichiers
+- **Les systèmes d\'IA peuvent inventer des citations et des statistiques, et certaines de ces erreurs passent l\'évaluation par les pairs.** GPTZero a analysé 4 841 des articles acceptés à NeurIPS 2025 et signalé 100 citations hallucinées confirmées dans plus de 50 d\'entre eux.
+- Résumé : taux le plus bas du classement Vectara
+- Résumé : Claude Opus 5.5 (Vectara)
+- Résumé : Gemini 3.1 Pro (Vectara)
+- Faits sur des personnes : OpenAI o3 (PersonQA)
+- Faits sur des personnes : OpenAI o4-mini (PersonQA)
+- **En termes simples :** Un taux d\'hallucination vaut pour une tâche et un jeu de test. Vectara mesure si un résumé ajoute des faits absents du document ; PersonQA pose des questions sur des personnes. Aucun chiffre ne dit combien de vos citations sont fausses : contrôlez chacune.
+- **Le recoupement multi-modèles (la même question à GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon) révèle des désaccords qu\'une seule réponse masque.**
+- La logique est simple : si les modèles divergent sur l\'auteur, l\'année ou la revue, au moins un se trompe et vous savez où chercher. La concordance n\'est qu\'un signal faible. Des modèles entraînés sur des données communes peuvent répéter la même erreur : les citations concordantes se vérifient a
+- PromptQuorum est un outil de diffusion multi-modèles qui envoie un même prompt à plusieurs fournisseurs d\'IA à la fois et affiche les réponses côte à côte. En recherche, vous soumettez une citation ou une affirmation à des modèles d\'OpenAI, d\'Anthropic et de Google en une seule fois et voyez où i
+- **Générer** – Demandez à un modèle (p. ex. Claude Opus 5.5) une synthèse bibliographique avec citations
+- **Recouper** – Envoyez la même question à GPT-6.3 Astra et Gemini 4 Carbon via PromptQuorum
+- **Vérifiez aussi les concordances** – Confirmez que chaque citation existe, puis voyez avec scite.ai comment les travaux ultérieurs la citent
+- Des modèles entraînés séparément inventent souvent des détails différents : un écart sur l\'auteur, la revue, le volume ou l\'année est une bonne alerte. Une concordance n\'est pas une preuve : ouvrez l\'article et confirmez qu\'il existe et dit ce qui est affirmé.
+- Une IA peut-elle garantir des citations réelles ? Outils de contrôle
+- **Non. Aucun des modèles ou outils de cette page ne garantit que chaque citation est réelle et bien utilisée.** La recherche dans une base réduit le risque, mais un article réel peut être rattaché à une affirmation qu\'il ne soutient pas. Une [étude de 2026 sur l\'export de citations connecté à une 
+- Utilisez un vérificateur après la rédaction, pas à la place de la lecture de la source. PromptQuorum n\'a pas testé les vérificateurs ci-dessous ; les descriptions reprennent les pages de chaque éditeur.
+- [GPTZero](https://gptzero.me/hallucination-detector)
+- Signale les citations probablement inventées et propose des sources
+- Relecture humaine requise ; meilleur en anglais
+- [Citely](https://citely.ai/)
+- Bibliographies comparées à CrossRef, PubMed, arXiv et d\'autres bases
+- Payant ; essai à 9 $ avec 15 crédits
+- [Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)
+- Métadonnées DOI et avis de rétractation
+- Gratuit ; ne vérifie pas que l\'article soutient votre phrase
+- Si des travaux ultérieurs appuient ou contredisent une étude
+- Payant après 7 jours d\'essai
+- Google Scholar, PubMed, site de l\'éditeur
+- Que l\'article existe et dit ce qui est affirmé
+- **Mauvais prompt :** les questions ouvertes sans rôle ni exigence de citation peuvent produire des statistiques hallucinées :
+- **Quand le modèle permet de régler la température (T), utilisez 0,0–0,2 pour les tâches de recherche exigeant de l\'exactitude.** Une T basse réduit la variation mais n\'empêche pas d\'inventer une citation. Certains modèles actuels, dont [Claude Opus 4.7 et suivants](https://platform.claude.com/doc
+- Moins de variation ; vérifiez quand même
+- À température élevée, un seul token différent peut changer « Smith 2024 » en « Smith 2023 » ou « Nature » en « Nature Methods ». Un réglage bas réduit cette variation, mais une année fausse peut aussi apparaître à T = 0,0. C\'est la vérification qui la détecte.
+- ~800 pages (estimation approximative)
+- Claude Opus 5.5 (Anthropic)
+- ~800 pages (estimation approximative)
+- Gemini 4 Carbon (Google DeepMind)
+- ~800 pages (estimation approximative)
+- Les trois modèles annoncent environ 1 million de tokens. En estimation approximative, cela représente quelque 800 pages académiques, soit environ 50 articles de 15 pages, hors prompt et réponse. Les revues plus vastes demandent un traitement par lots ou une récupération, et l\'effet « lost in the mi
+- Pour des corpus de plusieurs centaines d\'articles, utilisez un pipeline RAG (découpage, indexation dans une base vectorielle, récupération par similarité sémantique) plutôt que de tout coller dans le prompt.
+- Même dans la fenêtre annoncée, les modèles exploitent moins bien l\'information située au milieu d\'entrées longues, comme l\'a montré l\'[étude « Lost in the Middle » (Liu et al., 2023)](https://arxiv.org/abs/2307.03172). Placez l\'essentiel au début ou à la fin et votre question après les document
+- Dans l\'UE, l\'AI Act fixe des obligations par catégorie de risque, et la publication académique n\'y figure pas comme usage à haut risque. Vérifiez les règles de déclaration de l\'IA de votre revue et de votre établissement. Si les données contiennent des données personnelles, le RGPD s\'applique ;
+- Les chercheurs en Chine utilisent souvent les modèles **Qwen** (Alibaba) et **DeepSeek**, aussi disponibles en poids ouverts pour un usage local. Les règles chinoises d\'étiquetage des contenus générés par IA visent surtout les fournisseurs et les plateformes ; vérifiez ce que votre établissement et
+- Si vos données ne peuvent pas partir dans le cloud, un petit modèle à poids ouverts peut tourner en local avec **Ollama**, par exemple Llama 3.1 8B sur une machine d\'au moins 8 Go de RAM. Les prompts vont alors au modèle sur votre machine ; vérifiez aussi les règles de données de votre établissemen
+- **Choisir d\'après les classements de benchmarks et non d\'après la tâche** – **Correction :** choisissez selon l\'adéquation à la tâche. Testez un modèle plus petit et moins cher sur vos résumés avant de payer le modèle phare.
+- **Croire qu\'une grande fenêtre de contexte signifie qualité** – **Correction :** la taille est une dimension, pas une mesure de qualité. Elle compte pour les grands corpus ; pour une petite revue, exactitude et prix priment.
+- **Utiliser le plus gros modèle pour tout** – **Correction :** confiez la classification simple à un petit modèle et réservez les grands aux lectures et rédactions difficiles. La diffusion multi-modèles de PromptQuorum facilite la comparaison.
+- **Ignorer la résidence des données (RGPD, Chine)** – **Correction :** avant d\'envoyer des données inédites ou personnelles, vérifiez où prompts et articles sont traités. Les modèles locaux avec Ollama sont une option.
+- **Dépendre d\'un seul fournisseur** – **Correction :** gardez des prompts indépendants du fournisseur pour les envoyer à plusieurs modèles et changer quand l\'un évolue.
+- [RAG Explained](/fr/prompt-engineering/rag-explained) — l\'architecture de récupération qui alimente Elicit, Consensus et des outils de recherche similaires
+- **Réglez une température basse pour les citations quand le modèle le permet.** 0,0–0,1 pour les citations et 0,7–0,9 seulement pour le brainstorming d\'hypothèses. Cela ne remplace pas la vérification.
+- **Recoupez plusieurs modèles pour repérer les citations fragiles.** Posez la même question à GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon via PromptQuorum. Toute citation dont l\'auteur, l\'année ou la revue diverge se vérifie dans Google Scholar ou PubMed.
+- Aucun outil ne convient à toutes les étapes. Elicit convient aux revues structurées et à l\'extraction de données sur plus de 138M d\'articles. Consensus convient aux synthèses rapides avec son Consensus Meter. Perplexity convient à l\'exploration de sources web et académiques. Les enchaîner puis vé
+- Cela dépend de la tâche et du modèle. OpenAI indique des taux d\'hallucination de 33 % pour o3 et 48 % pour o4-mini sur PersonQA, et le classement de résumé de Vectara commence à 1,8 %. En janvier 2026, GPTZero a signalé 100 citations hallucinées dans des articles acceptés à NeurIPS 2025 : l\'évalua
+- Cela dépend de la fenêtre de contexte. GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon annoncent environ 1M tokens chacun, soit quelque 800 pages académiques en estimation. Au-delà, utilisez un pipeline RAG avec base vectorielle.
+- Les outils sont proches, mais les règles et la disponibilité diffèrent. Dans l\'UE, vérifiez le RGPD et les règles de déclaration de l\'IA de votre établissement. En Chine, Qwen et DeepSeek sont courants. Si les données ne doivent pas sortir, un modèle comme Llama 3.1 8B tourne en local avec Ollama 
+- Si le modèle accepte une température, utilisez 0,0–0,1 pour les citations, 0,1–0,3 pour les résumés et 0,7–0,9 seulement pour le brainstorming. Plusieurs modèles de raisonnement actuels refusent une température personnalisée, et aucune valeur n\'empêche les citations inventées.
+- Beaucoup d\'outils indexent les titres et résumés d\'articles payants, mais le texte intégral se limite surtout à l\'accès ouvert ou aux accords avec des éditeurs. Pour interroger un article auquel vous avez accès, importez le PDF ; NotebookLM et Elicit le permettent.
+- Existe-t-il une IA qui n\'hallucine jamais de citations ?
+- Non. Les outils qui puisent dans une base d\'articles inventent moins de références qu\'un chatbot répondant de mémoire, mais peuvent mal lire un travail ou l\'associer à la mauvaise affirmation. Ouvrez chaque source, vérifiez auteur, année et DOI, et confirmez que le texte soutient la phrase.
+- [GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — citations hallucinées dans des articles acceptés à NeurIPS
+- [Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) – taux d\'hallucination des modèles lors du résumé de documents
+- [OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) – résultats d\'hallucination sur PersonQA
+- [Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) – effet de la position dans les entrées longues
+- [Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) – récupérer les références directement dans une base bibliographique
+- AI研究ツールは文献の検索と選別にかかる時間を短縮できますが、本物に見えて実在しない引用というリスクがあります。GPTZeroは、NeurIPS 2025に採択された論文で100件の架空引用を確認したと報告しました。より安全な進め方は、段階ごとに適したツール（抽出はElicit、統合はConsensus、引用の文脈はscite.ai）を使い、すべての参考文献を原典で確認することです。
+- 本物の引用を保証するAIはありません。Elicit、Consensus、scite.ai、引用チェッカーを比較し、実測の幻想率と出典の確認方法を解説します。
+- AI研究ツールは文献作業を速めますが、本物の引用を保証するモデルはありません。Elicit、Consensus、Perplexity、scite.ai、引用チェッカー、複数モデル照合、研究プロンプトを解説。
+- 138M+論文。PDFから構造化データを抽出。Basicプランは検索無料。
+- 400M+論文（提供元の公表値）。Consensus Meterで証拠を統合。制限付き無料。
+- 214M+論文。論文探索、引用グラフ、TLDR要約。完全無料。
+- 1.6B+件の引用を索引。支持・対立・言及を分析。7日間試用後は有料。
+- AI研究ツールは文献作業を速められますが、段階ごとのワークフローと出典確認が必要です
+- 幻想率はタスクとベンチマークで異なります。OpenAIはPersonQAでo3を33%、o4-miniを48%と報告しています
+- 複数モデルの照合（GPT-6.3 Astra+Claude Opus 5.5+Gemini 4 Carbon）で、単一モデルでは見えない食い違いが分かります
+- 温度(T)を設定できるモデルでは引用作業に0.0–0.2を使用。最新の推論モデルには設定を受け付けないものもあります
+- GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 CarbonはAPI資料で約1Mトークンのコンテキストウィンドウを示しています
+- GPTZeroはNeurIPS 2025採択論文で100件の架空引用を発見。検証は必須です
+- OpenAIのシステムカードにおけるPersonQAの幻想率：o3 33%、o4-mini 48%
+- NeurIPS 2025採択論文で架空引用100件（GPTZero。本会議の採択率24.52%）
+- GPT-6.3 Astra（1.05Mトークン）、Claude Opus 5.5とGemini 4 Carbon（各1M）は数百ページを一度に扱えます
+- 温度に対応する場合：引用作業は0.0–0.1、0.7–0.9はアイデア出しのみ
+- Elicit（[elicit.com](https://elicit.com)）は1億3800万本以上の学術論文と545,000件の臨床試験を検索し、手法・サンプル数・結果を表に抽出します。Consensus（[consensus.app](https://consensus.app)）は索引を4億本以上としており、Yes/No型の問いへの合意度を「Consensus Meter」で示します。Perplexity AIはWebと学術情報から出典付きで回答するため、探索段階に向きます。
+- **AIは引用や統計を捏造することがあり、その一部は査読を通過します。** GPTZeroはNeurIPS 2025の採択論文のうち4,841本を分析し、50本を超える論文で100件の架空引用を確認したと報告しました。
+- 要約：Claude Opus 5.5（Vectara）
+- 要約：Gemini 3.1 Pro（Vectara）
+- 人物の事実：OpenAI o3（PersonQA）
+- 人物の事実：OpenAI o4-mini（PersonQA）
+- **平易な言葉で言うと：** 幻想率は特定のタスクとテストセットに対する値です。Vectaraは要約が原文にない事実を加えるかを測り、PersonQAは人物に関する質問をします。どちらもあなたの引用のうち何件が誤りかは示しません。1件ずつ確認してください。
+- **複数モデルの照合（同じ研究質問をGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonに投げる）で、1つの回答では見えない食い違いが分かります。**
+- 考え方は単純です。著者・年・雑誌名が食い違えば少なくとも1つは誤りで、確認すべき箇所が分かります。一致は弱い肯定材料にすぎません。学習データが重なるモデルは同じ誤りを繰り返すことがあるため、一致した引用もデータベースで確認が必要です。
+- PromptQuorumは、1つのプロンプトを複数のAIプロバイダーに同時送信し、回答を並べて表示するマルチモデルディスパッチツールです。研究では、引用や事実の主張をOpenAI、Anthropic、Googleのモデルに一度に送り、一致点と相違点を確認できます。
+- **生成** — 1つのモデル（例：Claude Opus 5.5）に引用付きの文献要約を作らせる
+- **照合** — PromptQuorumで同じ質問をGPT-6.3 AstraとGemini 4 Carbonに送る
+- **一致した引用も検証** — 実在を確認し、scite.aiで後続研究の引用のされ方を調べる
+- 別々に学習されたモデルは異なる細部を作りがちなので、著者・雑誌・巻・年の不一致は有用な警告になります。一致は証明ではありません。論文を開き、実在と記述内容を確認してください。
+- 本物の引用を保証するAIはある？参考文献チェックツール
+- **ありません。このページで扱うモデルやツールは、どれもすべての引用が実在し正しく使われることを保証しません。** データベース検索はリスクを下げますが、実在の論文が支持していない主張に結び付くことがあります。[データベース接続型の引用出力に関する2026年の研究](https://arxiv.org/abs/2602.01686)は、言語モデルが相当な割合で引用を捏造するという点を出発点にしています。
+- チェッカーは原典を読む代わりではなく、執筆後の確認に使ってください。PromptQuorumは以下のチェッカーをテストしていません。説明は各提供元のページに基づきます。
+- [GPTZero](https://gptzero.me/hallucination-detector)
+- [Citely](https://citely.ai/)
+- 参考文献リストをCrossRef、PubMed、arXiv等と照合
+- [Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)
+- Google Scholar、PubMed、出版社ページ
+- **悪いプロンプト：** 役割や引用条件のない自由な質問は、架空の統計を生むことがあります。
+- **温度(T)を設定できるモデルでは、正確さが必要な研究タスクに0.0–0.2を使います。** 低い温度は出力のばらつきを減らしますが、引用の捏造は防げません。[Claude Opus 4.7以降](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide)など一部の最新モデルは、既定値以外の温度を指定するとエラーを返します。
+- 温度が高いと、トークン1つの違いで「Smith 2024」が「Smith 2023」に、「Nature」が「Nature Methods」に変わることがあります。低い設定はこのばらつきを減らしますが、T = 0.0でも誤った年は出ます。見つけるのは検証です。
+- Claude Opus 5.5 (Anthropic)
+- Gemini 4 Carbon (Google DeepMind)
+- 3モデルはいずれも約100万トークンとしています。概算では学術論文約800ページ、15ページの論文約50本分です（プロンプトと回答は別）。より大きなレビューには分割処理や検索が必要で、長い入力の中ほどが抜け落ちる「lost in the middle」も起こり得ます。チャットアプリの上限はAPIより低い場合があります。
+- 数百本規模のコーパスでは、すべてをプロンプトに貼るのではなく、RAGパイプライン（論文を分割してベクトルデータベースに登録し、意味の近さで取り出す）を使います。
+- 公称のコンテキスト内でも、長い入力の中ほどの情報は利用されにくいことが[「Lost in the Middle」研究（Liu他、2023年）](https://arxiv.org/abs/2307.03172)で示されています。重要な資料は冒頭か末尾に置き、質問は資料の後に書きましょう。
+- 日本では、研究データに個人情報が含まれる場合は個人情報保護法が適用されます。経済産業省などが公表するAI事業者ガイドラインや、所属機関・投稿先のAI利用開示ルールも確認してください。EUではAI Actがリスク区分ごとに義務を定めており、学術出版は高リスク用途として挙げられていません。これは法的助言ではありません。
+- 中国の研究者は**Qwen**（Alibaba）や**DeepSeek**を利用することが多く、オープンウェイト版はローカルでも動かせます。中国のAI生成コンテンツ表示規則は主にサービス事業者やプラットフォーム向けです。所属機関と出版社が求める開示内容を確認してください。
+- データをクラウドに送れない場合は、**Ollama**で小型のオープンウェイトモデルをローカル実行できます。例えばLlama 3.1 8Bは8GB以上のRAMを持つPCで動きます。プロンプトは自分のマシン上のモデルに送られますが、機関のデータ規定も確認してください。
+- **実際のタスクではなくベンチマーク順位で選ぶ** — **修正：** タスクへの適合で選びます。上位モデルに支払う前に、小型で安価なモデルを自分の要約作業で試してください。
+- **大きなコンテキスト＝品質と考える** — **修正：** 長さは一要素で、品質の指標ではありません。大規模コーパスでは重要ですが、小さなレビューでは正確さと料金を優先します。
+- **あらゆる作業に最上位モデルを使う** — **修正：** 単純な分類は小型モデルに任せ、難しい読解や執筆に大型モデルを使います。PromptQuorumの同時送信で比較できます。
+- **データの所在を無視する** — **修正：** 未公開データや個人情報を送る前に、プロンプトや論文がどこで処理されるか確認します。Ollamaによるローカルモデルも選択肢です。
+- **1社だけに依存する** — **修正：** プロンプトを特定の提供元に依存しない形にし、複数モデルに同じ指示を送れるようにします。
+- [RAG説明](/ja/prompt-engineering/rag-explained) — Elicit、Consensusや類似の研究ツールを支える検索アーキテクチャ
+- **モデルが対応していれば、引用作業には低い温度を設定します。** 引用は0.0–0.1、0.7–0.9は仮説のアイデア出しのみ。検証の代わりにはなりません。
+- **複数モデルの照合で怪しい引用を見つけます。** PromptQuorumで同じ研究質問をGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonに送ります。著者・年・雑誌が食い違う引用はGoogle ScholarかPubMedで手動確認します。
+- すべての段階に合うツールはありません。Elicitは1億3800万本以上の論文からの構造化レビューとデータ抽出に、ConsensusはConsensus Meterによる素早い証拠の概観に、PerplexityはWebと学術情報の探索に向きます。順に使い、出典を確認するのが効果的です。
+- タスクとモデルによります。OpenAIはPersonQAでo3の幻想率を33%、o4-miniを48%と報告し、Vectaraの要約ランキングは最低1.8%です。2026年1月、GPTZeroはNeurIPS 2025採択論文で100件の架空引用を報告しました。専門家の査読でも見落とします。
+- コンテキストウィンドウ次第です。GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonは各約1Mトークンで、概算で学術論文約800ページです。それ以上はベクトルデータベースを使うRAGパイプラインが必要です。
+- ツールは似ていますが、規則と利用可否が異なります。日本では個人情報保護法と所属機関のAI開示ルールを、EUではGDPRを確認してください。中国ではQwenやDeepSeekが一般的です。データを外に出せない場合、Llama 3.1 8BをOllamaで8GB以上のRAMのPCに入れて動かせます。
+- 温度を指定できるモデルでは、引用作業は0.0–0.1、要約は0.1–0.3、0.7–0.9はアイデア出しのみ。最新の推論モデルには独自の温度を拒否するものがあり、どの値でも引用の捏造は防げません。
+- 多くの研究ツールは有料論文のタイトルと要旨を索引しますが、全文はオープンアクセスや出版社との提携分に限られがちです。閲覧権のある論文について質問するにはPDFをアップロードします。NotebookLMとElicitが対応しています。
+- ありません。論文データベースを検索するツールは、記憶から答えるチャットボットより架空の文献が少ないものの、論文を読み違えたり別の主張に結び付けたりします。出典を開き、著者・年・DOIと、本文がその一文を裏付けるかを確認してください。
+- [GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — NeurIPS採択論文で見つかった架空引用
+- [Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — 文書要約時のモデル別幻想率
+- [OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) — PersonQAの幻想に関する結果
+- [Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) — 長い入力内の位置がモデルの利用に与える影響
+- [Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) — 書誌データベースから参考文献を直接取得する方法
+- AI研究工具能缩短文献检索和筛选时间，但也带来风险：看似真实、实际不存在的引用。GPTZero报告称，在NeurIPS 2025录用论文中确认了100条虚构引用。更稳妥的做法是按阶段选用合适的工具（Elicit提取数据、Consensus归纳证据、scite.ai查看引用语境），并逐条对照原文核实参考文献。
+- 没有任何AI能保证引用真实。对比Elicit、Consensus、scite.ai和引用核查工具，了解实测幻想率，并学会逐条核实来源。
+- AI研究工具能加快文献工作，但没有模型能保证引用真实。涵盖Elicit、Consensus、Perplexity、scite.ai、引用核查工具、多模型对照与研究提示词。
+- 138M+论文。从PDF提取结构化数据。Basic套餐检索免费。
+- 400M+论文（厂商数据）。用Consensus Meter归纳证据。有限免费。
+- 214M+论文。论文发现、引用图谱、TLDR摘要。完全免费。
+- 索引1.6B+条引用。支持/对比/提及分析。7天试用后收费。
+- AI研究工具能加快文献工作，但需要分阶段的结构化流程和来源核查
+- 幻想率取决于任务和基准：OpenAI报告o3在PersonQA上为33%，o4-mini为48%
+- 多模型对照（GPT-6.3 Astra+Claude Opus 5.5+Gemini 4 Carbon）能暴露单一模型掩盖的分歧
+- 模型支持温度(T)时，引用工作用0.0–0.2；部分新款推理模型不接受该参数
+- GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon在API文档中标明约1M令牌的上下文窗口
+- GPTZero在NeurIPS 2025录用论文中发现100条虚构引用，核查必不可少
+- OpenAI系统卡中的PersonQA幻想率：o3 33%，o4-mini 48%
+- NeurIPS 2025录用论文中发现100条虚构引用（GPTZero；主会录用率24.52%）
+- GPT-6.3 Astra（1.05M令牌）、Claude Opus 5.5和Gemini 4 Carbon（各1M）可一次处理数百页
+- 支持温度时：引用工作0.0–0.1，0.7–0.9仅用于头脑风暴
+- Elicit（[elicit.com](https://elicit.com)）检索1.38亿篇以上学术论文和545,000项临床试验，并把方法、样本量和结果整理成表格。Consensus（[consensus.app](https://consensus.app)）称其索引超过4亿篇论文，并用“Consensus Meter”概括某个是非问题上的共识程度。Perplexity AI根据网页和学术来源给出带引用的回答，适合探索阶段。
+- **AI系统可能编造引用和数据，其中一些错误能通过同行评审。** GPTZero分析了NeurIPS 2025录用论文中的4,841篇，报告在50多篇中确认了100条虚构引用。
+- 摘要任务：Claude Opus 5.5（Vectara）
+- 摘要任务：Gemini 3.1 Pro（Vectara）
+- 人物事实：OpenAI o4-mini（PersonQA）
+- **用简单的话说：** 幻想率只对应特定任务和测试集。Vectara衡量摘要是否加入原文没有的事实，PersonQA考查人物问题。两者都无法说明你的引用中有多少是错的，请逐条核对。
+- **多模型对照（把同一研究问题交给GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon）能发现单个回答掩盖的分歧。**
+- 道理很简单：若模型在作者、年份或期刊上不一致，至少有一个是错的，你也知道该查哪里。一致只是较弱的正面信号。训练数据重叠的模型可能重复同样的错误，因此一致的引用仍需在数据库中核实。
+- PromptQuorum是一款多模型分派工具，可将同一提示词同时发给多家AI服务商，并排显示所有回答。做研究时，可把引用或事实陈述一次发给OpenAI、Anthropic和Google的模型，查看一致与分歧。
+- **生成** — 让一个模型（如Claude Opus 5.5）写带引用的文献综述
+- **对照** — 通过PromptQuorum把同一问题发给GPT-6.3 Astra和Gemini 4 Carbon
+- **一致的引用也要核实** — 先确认文献存在，再用scite.ai查看后续研究如何引用它
+- 分别训练的模型往往编出不同的细节，因此作者、期刊、卷号或年份不一致是有用的警报。一致并不等于证明：打开论文，确认它存在且确实这样写。
+- **没有。本页提到的模型和工具都不能保证每条引用真实且用得正确。** 从数据库检索能降低风险，但真实论文仍可能被套在它并不支持的观点上。一项[2026年关于连接数据库导出引用的研究](https://arxiv.org/abs/2602.01686)的出发点就是：语言模型会以相当高的比例编造引用。
+- 核查工具应在写作后使用，不能代替阅读原文。PromptQuorum未测试下列核查工具，说明依据各提供方的页面。
+- [GPTZero](https://gptzero.me/hallucination-detector)
+- [Citely](https://citely.ai/)
+- 将参考文献列表与CrossRef、PubMed、arXiv等比对
+- [Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)
+- Google Scholar、PubMed、出版社页面
+- **差的提示词：** 没有角色或引用要求的开放式问题可能产生虚构的统计数据：
+- **模型允许设置温度(T)时，对要求准确的研究任务使用0.0–0.2。** 低温度会减少输出波动，但无法阻止模型编造引用。部分新模型（包括[Claude Opus 4.7及更新版本](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide)）在设置非默认温度时会返回错误。
+- 温度较高时，一个不同的令牌就可能把“Smith 2024”变成“Smith 2023”，或把“Nature”变成“Nature Methods”。低温度能减少这种波动，但T = 0.0时也可能出现错误年份，只有核查能发现。
+- Claude Opus 5.5 (Anthropic)
+- Gemini 4 Carbon (Google DeepMind)
+- 三款模型都标明约100万令牌。粗略估算约为800页学术内容，相当于约50篇15页的论文（不含提示词和回答）。更大的综述需要分批处理或检索，且“lost in the middle”效应仍可能削弱对上下文中部内容的利用。聊天应用中的上限可能低于API。
+- 对于数百篇论文的语料库，应使用RAG管道（将论文分块、嵌入向量数据库、按语义相似度检索），而不是全部粘贴进提示词。
+- 即使在标称窗口内，模型对长输入中部信息的利用也较差，[“Lost in the Middle”研究（Liu等，2023）](https://arxiv.org/abs/2307.03172)已证明这一点。把重要材料放在开头或结尾，问题放在文档之后。
+- 在中国，研究数据若涉及个人信息或重要数据，需遵守《个人信息保护法》和《数据安全法》。AI生成内容标识规则主要针对服务提供者和平台；请确认所在机构和出版方要求披露什么。研究者常用**Qwen**（阿里巴巴）和**DeepSeek**，其开放权重版本也可本地运行。以上不构成法律建议。
+- 在欧盟，AI Act按风险类别规定义务，学术出版本身未被列为高风险用途。处理个人数据时适用GDPR。请查看期刊和机构关于AI使用披露的要求。
+- 数据不能发往云端时，可用**Ollama**在本地运行小型开放权重模型，例如在内存不少于8GB的电脑上运行Llama 3.1 8B。提示词发给本机上的模型；同时请核对机构的数据规定。
+- **按基准排行榜而非实际任务选型** — **修复：** 按任务适配度选模型。付费使用旗舰模型前，先用更小更便宜的模型测试你自己的摘要任务。
+- **认为上下文窗口大就代表质量高** — **修复：** 窗口大小只是一个维度。语料很大时才关键；小型综述更应看准确性和价格。
+- **所有任务都用旗舰模型** — **修复：** 简单分类交给小模型，难的阅读和写作用大模型。PromptQuorum的多模型分派便于对比。
+- **忽视数据驻留** — **修复：** 发送未发表数据或个人信息前，确认提示词和论文在哪里处理。用Ollama运行本地模型是一种选择。
+- **只依赖一家服务商** — **修复：** 保持研究提示词与服务商无关，便于发给多个模型，并在某家变化时切换。
+- [RAG说明](/zh/prompt-engineering/rag-explained) — Elicit、Consensus及同类研究工具背后的检索架构
+- **模型支持时，引用工作设低温度。** 引用用0.0–0.1，0.7–0.9仅用于假设头脑风暴。这不能代替核实。
+- **用多模型对照找出可疑引用。** 通过PromptQuorum把同一研究问题发给GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon。作者、年份或期刊不一致的引用须在Google Scholar或PubMed中手动核实。
+- 没有哪个工具适合所有研究阶段。Elicit适合基于1.38亿篇以上论文的结构化综述和数据提取；Consensus适合用Consensus Meter快速了解证据；Perplexity适合探索网页和学术来源。依次使用并核对来源，效果好于只依赖一个。
+- 取决于任务和模型。OpenAI报告o3和o4-mini在PersonQA上的幻想率分别为33%和48%，Vectara摘要榜单最低为1.8%。2026年1月，GPTZero报告在NeurIPS 2025录用论文中发现100条虚构引用，专家评审也会漏掉错误。
+- 取决于上下文窗口。GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon各标明约1M令牌，估算约800页学术内容。更大的文献集需要带向量数据库的RAG管道。
+- 工具相似，但规则和可用性不同。在中国，注意《个人信息保护法》《数据安全法》及机构的AI披露要求，Qwen和DeepSeek较常用；在欧盟注意GDPR。数据不能外传时，可用Ollama在8GB以上内存的电脑上本地运行Llama 3.1 8B。
+- 模型支持温度时：引用工作0.0–0.1，摘要0.1–0.3，0.7–0.9仅用于头脑风暴。部分新款推理模型拒绝自定义温度，任何数值都无法防止虚构引用。
+- 许多研究工具会索引付费论文的标题和摘要，但全文多限于开放获取或与出版社合作的内容。要就你有权访问的论文提问，可上传PDF；NotebookLM和Elicit支持上传。
+- 没有。从论文数据库检索的工具比凭记忆回答的聊天机器人虚构得少，但仍可能误读论文或配错观点。打开每个来源，核对作者、年份和DOI，并确认原文支持该句。
+- [GPTZero，2026. "GPTZero在NeurIPS 2025会议论文中发现100个新幻想"](https://gptzero.me/news/neurips/) — 在NeurIPS录用论文中发现的虚构引用
+- [Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — 各模型摘要文档时的幻想率
+- [OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) — PersonQA幻想结果
+- [Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) — 长输入中的位置如何影响模型利用
+- [Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) — 直接从书目数据库获取参考文献
+- AI 연구 도구는 문헌 검색과 선별 시간을 줄일 수 있지만, 진짜처럼 보이지만 존재하지 않는 인용이라는 위험이 있습니다. GPTZero는 NeurIPS 2025에 채택된 논문에서 환각 인용 100건을 확인했다고 발표했습니다. 더 안전한 방법은 단계마다 알맞은 도구(추출은 Elicit, 종합은 Consensus, 인용 맥락은 scite.ai)를 쓰고 모든 참고문헌을 원문에서 확인하는 것입니다.
+- 어떤 AI도 실제 인용을 보장하지 않습니다. Elicit, Consensus, scite.ai와 인용 검사 도구를 비교하고, 측정된 환각률과 출처 확인법을 알아보십시오.
+- AI 연구 도구는 문헌 작업을 빠르게 하지만 어떤 모델도 실제 인용을 보장하지 않습니다. Elicit, Consensus, Perplexity, scite.ai, 인용 검사 도구, 다중 모델 대조, 연구 프롬프트를 다룹니다.
+- 138M+ 논문. PDF에서 구조화 데이터 추출. Basic 요금제는 검색 무료.
+- 400M+ 논문(업체 수치). Consensus Meter로 증거 종합. 제한적 무료.
+- 214M+ 논문. 논문 탐색, 인용 그래프, TLDR 요약. 완전 무료.
+- 인용 1.6B+건 색인. 지지/대조/언급 분석. 7일 체험 후 유료.
+- AI 연구 도구는 문헌 작업을 빠르게 할 수 있지만, 단계별 워크플로우와 출처 확인이 필요합니다
+- 환각률은 작업과 벤치마크에 따라 다릅니다. OpenAI는 PersonQA에서 o3 33%, o4-mini 48%를 보고했습니다
+- 다중 모델 대조(GPT-6.3 Astra + Claude Opus 5.5 + Gemini 4 Carbon)는 단일 모델이 감추는 불일치를 드러냅니다
+- 모델이 온도(T)를 지원하면 인용 작업에는 0.0~0.2를 사용하십시오. 일부 최신 추론 모델은 온도를 받지 않습니다
+- GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon은 API 문서에 약 1M 토큰 컨텍스트 윈도우를 명시합니다
+- GPTZero는 NeurIPS 2025 채택 논문에서 환각 인용 100건을 발견했습니다. 검증은 필수입니다
+- OpenAI 시스템 카드의 PersonQA 환각률: o3 33%, o4-mini 48%
+- NeurIPS 2025 채택 논문의 환각 인용 100건(GPTZero, 본 트랙 채택률 24.52%)
+- GPT-6.3 Astra(1.05M 토큰), Claude Opus 5.5와 Gemini 4 Carbon(각 1M)은 수백 페이지를 한 번에 처리합니다
+- 온도를 지원하는 경우: 인용 작업 0.0~0.1, 0.7~0.9는 브레인스토밍에만
+- Elicit([elicit.com](https://elicit.com))은 1억 3,800만 편 이상의 학술 논문과 545,000건의 임상시험을 검색해 연구 방법, 표본 크기, 결과를 표로 추출합니다. Consensus([consensus.app](https://consensus.app))는 색인에 4억 편 이상의 논문이 있다고 밝히며, 예/아니오 질문의 합의 정도를 "Consensus Meter"로 보여줍니다. Perplexity AI는 웹과 학술 자료를 바탕으로 인용이 달린 답변을 제공해 탐색 단계에 적합합니다.
+- 없음: 7일 체험, 연 결제 시 월 12달러부터
+- **AI는 인용과 통계를 지어낼 수 있고, 일부 오류는 동료 심사를 통과합니다.** GPTZero는 NeurIPS 2025 채택 논문 중 4,841편을 분석해 50편이 넘는 논문에서 환각 인용 100건을 확인했다고 발표했습니다.
+- 요약: Claude Opus 5.5(Vectara)
+- 요약: Gemini 3.1 Pro(Vectara)
+- 인물 사실: OpenAI o3(PersonQA)
+- 인물 사실: OpenAI o4-mini(PersonQA)
+- **평이한 용어로:** 환각률은 특정 작업과 테스트 세트에 대한 값입니다. Vectara는 요약이 원문에 없는 사실을 덧붙이는지 측정하고, PersonQA는 인물에 관해 묻습니다. 어느 수치도 당신의 인용 중 몇 개가 틀렸는지 알려주지 않으므로 하나씩 확인해야 합니다.
+- **다중 모델 대조(같은 연구 질문을 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon에 보내는 것)는 하나의 답변이 감추는 불일치를 드러냅니다.**
+- 원리는 간단합니다. 저자, 연도, 학술지가 서로 다르면 적어도 하나는 틀렸고 어디를 확인할지 알 수 있습니다. 일치는 약한 긍정 신호일 뿐입니다. 학습 데이터가 겹치는 모델은 같은 오류를 반복할 수 있으므로 일치한 인용도 데이터베이스에서 확인해야 합니다.
+- PromptQuorum은 하나의 프롬프트를 여러 AI 제공업체에 동시에 보내고 답변을 나란히 보여주는 다중 모델 디스패치 도구입니다. 연구에서는 인용이나 사실 주장을 OpenAI, Anthropic, Google 모델에 한 번에 보내 일치점과 차이점을 확인할 수 있습니다.
+- **생성** — 한 모델(예: Claude Opus 5.5)에 인용이 포함된 문헌 요약을 요청하십시오
+- **대조** — PromptQuorum으로 같은 질문을 GPT-6.3 Astra와 Gemini 4 Carbon에 보내십시오
+- **일치한 인용도 검증** — 실제로 존재하는지 확인한 뒤 scite.ai에서 후속 연구가 어떻게 인용하는지 보십시오
+- 따로 학습된 모델은 서로 다른 세부 정보를 지어내는 경우가 많아 저자, 학술지, 권, 연도의 불일치는 유용한 경고입니다. 일치가 증거는 아닙니다. 논문을 열어 존재 여부와 내용을 확인하십시오.
+- 실제 인용을 보장하는 AI가 있을까요? 참고문헌 검사 도구
+- **없습니다. 이 페이지의 모델과 도구 중 어느 것도 모든 인용이 실재하고 올바르게 쓰였다고 보장하지 않습니다.** 데이터베이스 검색은 위험을 낮추지만, 실제 논문이 뒷받침하지 않는 주장에 붙을 수 있습니다. [데이터베이스 연동 인용 내보내기에 관한 2026년 연구](https://arxiv.org/abs/2602.01686)는 언어 모델이 상당한 비율로 인용을 지어낸다는 점에서 출발합니다.
+- 검사 도구는 원문을 읽는 대신이 아니라 작성 후 확인용으로 쓰십시오. PromptQuorum은 아래 검사 도구를 테스트하지 않았으며, 설명은 각 제공업체의 페이지를 따릅니다.
+- [GPTZero](https://gptzero.me/hallucination-detector)
+- 환각 가능성이 있는 인용을 표시하고 출처를 제안
+- [Citely](https://citely.ai/)
+- 참고문헌 목록을 CrossRef, PubMed, arXiv 등과 대조
+- [Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)
+- Google Scholar, PubMed, 출판사 페이지
+- **나쁜 프롬프트:** 역할이나 인용 요건이 없는 개방형 질문은 지어낸 통계를 만들 수 있습니다.
+- **모델에서 온도(T)를 설정할 수 있다면 정확성이 필요한 연구 작업에는 0.0~0.2를 사용하십시오.** 낮은 온도는 출력 편차를 줄이지만 인용 조작을 막지는 못합니다. [Claude Opus 4.7 이후 모델](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide) 등 일부 최신 모델은 기본값이 아닌 온도를 설정하면 오류를 반환합니다.
+- 온도가 높으면 토큰 하나 차이로 "Smith 2024"가 "Smith 2023"이 되거나 "Nature"가 "Nature Methods"가 될 수 있습니다. 낮은 값은 이런 편차를 줄이지만 T = 0.0에서도 잘못된 연도가 나올 수 있으며, 이를 잡는 것은 검증입니다.
+- Claude Opus 5.5 (Anthropic)
+- Gemini 4 Carbon (Google DeepMind)
+- 세 모델 모두 약 100만 토큰을 명시합니다. 대략 학술 논문 800페이지, 15페이지 논문 약 50편에 해당합니다(프롬프트와 답변 제외). 더 큰 문헌 검토에는 분할 처리나 검색이 필요하며, "lost in the middle" 효과로 컨텍스트 중간의 자료는 덜 활용될 수 있습니다. 채팅 앱의 한도는 API보다 낮을 수 있습니다.
+- 논문이 수백 편인 코퍼스라면 모두 프롬프트에 붙여 넣지 말고 RAG 파이프라인(논문을 나눠 벡터 데이터베이스에 임베딩하고 의미 유사도로 검색)을 사용하십시오.
+- 명시된 윈도우 안에서도 모델은 긴 입력의 중간 정보를 덜 안정적으로 활용한다는 점이 ["Lost in the Middle" 연구(Liu 외, 2023)](https://arxiv.org/abs/2307.03172)에서 확인되었습니다. 중요한 자료는 앞이나 끝에 두고 질문은 문서 뒤에 쓰십시오.
+- 한국에서는 연구 데이터에 개인정보가 포함되면 개인정보 보호법이 적용되며 개인정보보호위원회(PIPC)의 안내를 확인해야 합니다. 학술지와 소속 기관의 AI 사용 공개 규정도 확인하십시오. EU에서는 AI Act가 위험 등급별 의무를 정하며, 학술 출판은 고위험 용도로 명시되어 있지 않습니다. 이는 법률 자문이 아닙니다.
+- 중국 연구자들은 **Qwen**(Alibaba)과 **DeepSeek** 모델을 자주 사용하며, 오픈 웨이트 버전은 로컬에서도 실행할 수 있습니다. 중국의 AI 생성 콘텐츠 표시 규정은 주로 서비스 제공자와 플랫폼을 대상으로 하므로, 소속 기관과 출판사가 요구하는 공개 사항을 확인하십시오.
+- 데이터를 클라우드로 보낼 수 없다면 **Ollama**로 소형 오픈 웨이트 모델을 로컬에서 실행할 수 있습니다. 예를 들어 Llama 3.1 8B는 RAM 8GB 이상인 컴퓨터에서 구동됩니다. 프롬프트는 내 컴퓨터의 모델로 전달되며, 기관의 데이터 규정도 확인하십시오.
+- **실제 작업이 아닌 벤치마크 순위로 선택** — **수정:** 작업 적합성으로 고르십시오. 최상위 모델에 비용을 내기 전에 더 작고 저렴한 모델을 자신의 요약 작업으로 시험해 보십시오.
+- **큰 컨텍스트 윈도우가 곧 품질이라고 가정** — **수정:** 크기는 하나의 요소일 뿐 품질 지표가 아닙니다. 대규모 코퍼스에서는 중요하지만 소규모 검토에서는 정확성과 가격이 더 중요합니다.
+- **모든 작업에 최상위 모델 사용** — **수정:** 단순 분류는 소형 모델에 맡기고 어려운 읽기와 쓰기에 대형 모델을 쓰십시오. PromptQuorum의 동시 전송으로 쉽게 비교할 수 있습니다.
+- **데이터 처리 위치 무시** — **수정:** 미공개 데이터나 개인정보를 보내기 전에 프롬프트와 논문이 어디에서 처리되는지 확인하십시오. Ollama 로컬 모델도 선택지입니다.
+- **한 업체에만 의존** — **수정:** 연구 프롬프트를 업체 중립적으로 유지해 여러 모델에 보내고, 하나가 바뀌면 전환하십시오.
+- [RAG 설명](/ko/prompt-engineering/rag-explained) — Elicit, Consensus 및 유사한 연구 도구를 구동하는 검색 아키텍처
+- **모델이 지원하면 인용 작업에는 낮은 온도를 설정하십시오.** 인용은 0.0~0.1, 가설 브레인스토밍에만 0.7~0.9를 사용합니다. 검증을 대신하지는 않습니다.
+- **다중 모델 대조로 취약한 인용을 찾으십시오.** PromptQuorum으로 같은 연구 질문을 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon에 보냅니다. 저자, 연도, 학술지가 다른 인용은 Google Scholar나 PubMed에서 직접 확인하십시오.
+- 모든 연구 단계에 맞는 도구는 없습니다. Elicit은 1억 3,800만 편 이상의 논문을 바탕으로 한 구조화 검토와 데이터 추출에, Consensus는 Consensus Meter를 통한 빠른 증거 개요에, Perplexity는 웹과 학술 자료 탐색에 적합합니다. 순서대로 쓰고 출처를 확인하는 것이 하나에 의존하는 것보다 낫습니다.
+- 작업과 모델에 따라 다릅니다. OpenAI는 PersonQA에서 o3 33%, o4-mini 48%의 환각률을 보고했고, Vectara 요약 리더보드의 최저치는 1.8%입니다. 2026년 1월 GPTZero는 NeurIPS 2025 채택 논문에서 환각 인용 100건을 보고했습니다. 전문가 심사도 모든 오류를 잡지는 못합니다.
+- 컨텍스트 윈도우에 달려 있습니다. GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon은 각각 약 1M 토큰으로, 추정상 학술 논문 약 800페이지입니다. 더 큰 자료에는 벡터 데이터베이스를 쓰는 RAG 파이프라인이 필요합니다.
+- 도구는 비슷하지만 규정과 이용 가능 여부가 다릅니다. 한국에서는 개인정보 보호법과 소속 기관의 AI 공개 규정을, EU에서는 GDPR을 확인하십시오. 중국에서는 Qwen과 DeepSeek가 흔합니다. 데이터를 외부로 보낼 수 없으면 RAM 8GB 이상에서 Ollama로 Llama 3.1 8B를 로컬 실행할 수 있습니다.
+- 모델이 온도를 받으면 인용 작업은 0.0~0.1, 요약은 0.1~0.3, 0.7~0.9는 브레인스토밍에만 사용합니다. 일부 최신 추론 모델은 사용자 지정 온도를 거부하며, 어떤 값도 지어낸 인용을 막지 못합니다.
+- 많은 연구 도구가 유료 논문의 제목과 초록을 색인하지만, 전문 접근은 대체로 오픈 액세스나 출판사 협약 범위에 한정됩니다. 접근 권한이 있는 논문에 대해 질문하려면 PDF를 업로드하십시오. NotebookLM과 Elicit이 지원합니다.
+- 없습니다. 논문 데이터베이스에서 검색하는 도구는 기억으로 답하는 챗봇보다 가짜 참고문헌이 적지만, 논문을 잘못 읽거나 다른 주장에 붙일 수 있습니다. 모든 출처를 열어 저자, 연도, DOI와 본문이 그 문장을 뒷받침하는지 확인하십시오.
+- [GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — NeurIPS 채택 논문에서 발견된 환각 인용
+- [Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — 문서 요약 시 모델별 환각률
+- [OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) — PersonQA 환각 결과
+- [Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) — 긴 입력 내 위치가 모델 활용에 미치는 영향
+- [Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) — 서지 데이터베이스에서 참고문헌을 직접 가져오기
