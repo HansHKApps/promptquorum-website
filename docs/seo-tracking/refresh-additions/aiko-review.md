@@ -1,0 +1,774 @@
+
+## 2026-12-13 (vs origin/main)
+- Aiko review: $24 one-time Whisper transcription app for Mac, iPhone and Vision Pro that runs on the device. Needs OS 26.6 or later. Not hands-on tested.
+- **Aiko is a closed-source transcription app for Mac, iPhone, iPad and visionOS that runs OpenAI\'s Whisper model on the device, so audio is not uploaded for transcription, and it costs $24 once on the App Store.** Its privacy policy says no data is collected. The newest version is 1.11.1, released o
+- Probably, if you own an Apple device that can run version 26.6 and want transcripts of recordings without a subscription or an upload. Check four things first: the system requirement, that large-model transcription on Mac needs Apple silicon with 16 GB of RAM, that it does not transcribe live, and t
+- Aiko is a paid Apple-only app that transcribes recordings on the device with OpenAI Whisper, and the current version needs system version 26.6 or later.
+- Maintenance: version 1.11.1, a bug-fix release, came out on 2 November 2026, after 1.11.0 on 27 June 2026.
+- Size and requirements: about 1.84 GB on iPhone and iPad and 2.87 GB on Mac; system version 26.6 or later, and an A12 Bionic chip or newer on iPhone.
+- Privacy: the policy is very short, names Sindre Sorhus in Norway as responsible, and the code cannot be inspected.
+- Maturity: on sale since March 2023, rated 4.7 from 348 ratings in the US App Store.
+- Aiko 1.11.1 requires macOS, iOS or visionOS 26.6 or later. Check your system version and use the free trial before you pay.
+- The developer states macOS, iOS or visionOS 26.6 or later for the current version, including the trial. No Windows or Android version is listed.
+- Intel Macs run it, very slowly
+- **Export.** Plain or timestamped text, SRT and WebVTT subtitles, JSON and CSV, plus a word-replacement list for names and recurring mistakes.
+- **The developer\'s website says the Mac app uses Whisper large v2 and the iPhone app the medium or small model, depending on available memory.** The developer says Whisper large v3 was worse than v2 in too many cases, so he reverted it; the App Store description still mentions large v3 for macOS. He
+- The FAQ says the large model on Mac needs Apple silicon with at least 16 GB of RAM, and that transcription on an Intel Mac is very slow. The download is about 2.87 GB on Mac and 1.84 GB on iPhone and iPad. The app favours accuracy over speed; a Lifehacker writer reported half an hour of audio in a f
+- **The privacy policy says: "No data or personal information is collected by this app."** It also names Sindre Sorhus, Norway, as responsible. The website adds that transcription runs on the device and audio is not uploaded. The policy is only a few sentences long, shows no date and does not discuss 
+- The code is not open, so these statements cannot be inspected, and PromptQuorum has not examined network traffic. For paragraphs or punctuation, the website suggests Apple Writing Tools, with ChatGPT as an alternative; it notes that text then leaves your device.
+- These are the closest speech-to-text tools in the directory: a feature-richer rival, an iPhone-and-Mac app with speaker labels, and a free open-source desktop app.
+- Speaker labels, more models, optional cloud
+- **Devices below system version 26.6.** The current version and the trial require it.
+- **Intel Mac owners with long recordings.** The developer says transcription is very slow there.
+- Which audio and video formats does Aiko accept?
+- Any format macOS and iOS can play, such as m4a, wav, mp3, mp4 and mov. The developer says ogg files, for example Telegram voice notes, must be converted first.
+- Can Aiko summarize a transcript?
+- Not on its own. The developer suggests a Shortcuts workflow that passes the text to Apple Intelligence, or Writing Tools on a supported device.
+- Why use Aiko instead of the transcription built into iOS and macOS?
+- The developer advises using Apple\'s built-in tool if it covers your needs. Aiko adds about 100 languages, any audio or video file and export to subtitles, JSON and CSV.
+- Which Mac do I need for Aiko?
+- The developer says the large model needs an Apple silicon Mac with at least 16 GB of RAM, and that transcription on Intel Macs is very slow.
+- The caveats are requirements and scope: system version 26.6 or later, 16 GB of RAM on Apple silicon for the large Mac model, closed source with a very short privacy policy, no live transcription, no speaker labels and no editing. Use the trial before you buy.
+- [MacWhisper Review](/power-local-llm/macwhisper-review) — a transcription app with more features.
+- Aiko Rezension: Whisper-Transkription auf dem Gerät für Mac, iPhone und Vision Pro, einmalig 29 €. Benötigt System 26.6 oder neuer; nicht getestet.
+- **Aiko ist eine nicht quelloffene Transkriptions-App für Mac, iPhone, iPad und visionOS, die OpenAIs Whisper-Modell auf dem Gerät ausführt, sodass Audio zur Transkription nicht hochgeladen wird, und im deutschen App Store einmalig 29 € kostet.** Laut Datenschutzerklärung werden keine Daten erhoben. 
+- Wahrscheinlich, wenn Ihr Apple-Gerät Version 26.6 ausführen kann und Sie Transkripte von Aufnahmen ohne Abo und ohne Upload wünschen. Prüfen Sie vorher vier Dinge: die Systemvoraussetzung, dass das große Modell auf dem Mac Apple Silicon mit 16 GB RAM braucht, dass die App nicht live transkribiert un
+- Aiko ist eine kostenpflichtige App nur für Apple-Geräte, die Aufnahmen mit OpenAI Whisper auf dem Gerät transkribiert; die aktuelle Version benötigt Systemversion 26.6 oder neuer.
+- Pflege: Version 1.11.1, eine Fehlerkorrektur, erschien am 2. November 2026, nach 1.11.0 am 27. Juni 2026.
+- Größe und Voraussetzungen: etwa 1,84 GB auf iPhone und iPad, 2,87 GB auf dem Mac; Systemversion 26.6 oder neuer, auf dem iPhone mindestens ein A12-Bionic-Chip.
+- Datenschutz: Die Erklärung ist sehr kurz, nennt Sindre Sorhus in Norwegen als verantwortlich, und der Code lässt sich nicht prüfen.
+- Reife: seit März 2023 im Verkauf, im US-App-Store mit 4,7 aus 348 Bewertungen.
+- Aiko 1.11.1 benötigt macOS, iOS oder visionOS 26.6 oder neuer. Prüfen Sie Ihre Systemversion und nutzen Sie die kostenlose Testphase, bevor Sie zahlen.
+- Der Entwickler nennt für die aktuelle Version, auch in der Testphase, macOS, iOS oder visionOS 26.6 oder neuer. Eine Windows- oder Android-Version ist nicht aufgeführt.
+- Läuft auf Intel-Macs, sehr langsam
+- **Export.** Text mit oder ohne Zeitstempel, SRT- und WebVTT-Untertitel, JSON und CSV sowie eine Wortersetzungsliste für Namen und wiederkehrende Fehler.
+- **Laut Website des Entwicklers nutzt die Mac-App Whisper large v2 und die iPhone-App je nach Speicher das Modell medium oder small.** Er schreibt, Whisper large v3 sei in zu vielen Fällen schlechter als v2 gewesen, daher habe er es zurückgenommen; die App-Store-Beschreibung nennt für macOS noch larg
+- Laut FAQ braucht das große Modell auf dem Mac Apple Silicon mit mindestens 16 GB RAM, und auf Intel-Macs ist die Transkription sehr langsam. Der Download ist etwa 2,87 GB (Mac) und 1,84 GB (iPhone und iPad) groß. Die App bevorzugt Genauigkeit vor Tempo; ein Lifehacker-Autor berichtete von einer halb
+- **Die Datenschutzerklärung sagt: „No data or personal information is collected by this app."** Sie nennt zudem Sindre Sorhus, Norwegen, als verantwortlich. Die Website ergänzt, dass die Transkription auf dem Gerät läuft und Audio nicht hochgeladen wird. Die Erklärung umfasst nur wenige Sätze, zeigt 
+- Der Code ist nicht offen, daher lassen sich diese Aussagen nicht prüfen, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Für Absätze oder Zeichensetzung schlägt die Website Apples Schreibwerkzeuge vor, alternativ ChatGPT; dabei verlässt der Text laut Website Ihr Gerät.
+- Das sind die ähnlichsten Spracherkennungs-Werkzeuge im Verzeichnis: eine funktionsreichere Alternative, eine iPhone-und-Mac-App mit Sprecherzuordnung und eine kostenlose Open-Source-Desktop-App.
+- Sprecherzuordnung, mehr Modelle, Cloud optional
+- **Geräte unter Systemversion 26.6.** Die aktuelle Version und die Testphase setzen sie voraus.
+- **Intel-Mac-Besitzer mit langen Aufnahmen.** Laut Entwickler ist die Transkription dort sehr langsam.
+- Welche Audio- und Videoformate akzeptiert Aiko?
+- Alle Formate, die macOS und iOS abspielen, etwa m4a, wav, mp3, mp4 und mov. Laut Entwickler müssen ogg-Dateien, zum Beispiel Telegram-Sprachnachrichten, vorher umgewandelt werden.
+- Kann Aiko ein Transkript zusammenfassen?
+- Nicht selbst. Der Entwickler schlägt einen Kurzbefehl vor, der den Text an Apple Intelligence übergibt, oder die Schreibwerkzeuge auf unterstützten Geräten.
+- Warum Aiko statt der Transkription in iOS und macOS nutzen?
+- Der Entwickler rät selbst zu Apples Funktion, wenn sie reicht. Aiko bietet zusätzlich rund 100 Sprachen, beliebige Audio- und Videodateien und den Export als Untertitel, JSON und CSV.
+- Welchen Mac brauche ich für Aiko?
+- Laut Entwickler benötigt das große Modell einen Mac mit Apple Silicon und mindestens 16 GB RAM; auf Intel-Macs ist die Transkription sehr langsam.
+- Die Einschränkungen betreffen Voraussetzungen und Umfang: Systemversion 26.6 oder neuer, 16 GB RAM mit Apple Silicon für das große Mac-Modell, nicht quelloffen mit sehr kurzer Datenschutzerklärung, keine Live-Transkription, keine Sprecherzuordnung und keine Bearbeitung. Nutzen Sie die Testphase vor 
+- [MacWhisper Rezension](/de/power-local-llm/macwhisper-review) — eine Transkriptions-App mit mehr Funktionen.
+- Test d\'Aiko : transcription Whisper sur l\'appareil pour Mac et iPhone, 29 € en achat unique. Exige un système 26.6 ou plus récent ; non testée.
+- **Aiko est une application de transcription propriétaire pour Mac, iPhone, iPad et visionOS qui exécute le modèle Whisper d\'OpenAI sur l\'appareil, de sorte que l\'audio n\'est pas envoyé pour être transcrit, et elle coûte 29 € en achat unique sur l\'App Store français.** Sa politique de confidenti
+- Probablement, si votre appareil Apple peut exécuter la version 26.6 et que vous voulez des transcriptions d\'enregistrements sans abonnement ni envoi de fichiers. Vérifiez d\'abord quatre points : la version système requise, le fait que le grand modèle sur Mac exige une puce Apple et 16 Go de RAM, l
+- Aiko est une app payante réservée à Apple qui transcrit des enregistrements sur l\'appareil avec OpenAI Whisper ; la version actuelle exige un système 26.6 ou plus récent.
+- Maintenance : la version 1.11.1, un correctif, date du 2 novembre 2026, après la 1.11.0 du 27 juin 2026.
+- Taille et prérequis : environ 1,84 Go sur iPhone et iPad et 2,87 Go sur Mac ; système 26.6 ou ultérieur, et puce A12 Bionic ou plus récente sur iPhone.
+- Confidentialité : la politique est très courte, désigne Sindre Sorhus, en Norvège, comme responsable, et le code ne peut pas être inspecté.
+- Maturité : en vente depuis mars 2023, notée 4,7 sur 348 évaluations dans l\'App Store américain.
+- Aiko 1.11.1 exige macOS, iOS ou visionOS 26.6 ou ultérieur. Vérifiez votre version système et utilisez l\'essai gratuit avant de payer.
+- Le développeur indique macOS, iOS ou visionOS 26.6 ou ultérieur pour la version actuelle, essai compris. Aucune version Windows ni Android n\'est mentionnée.
+- Tourne sur Mac Intel, très lentement
+- **Export.** Texte avec ou sans horodatage, sous-titres SRT et WebVTT, JSON et CSV, plus une liste de remplacement de mots pour les noms et les erreurs récurrentes.
+- **D\'après le site du développeur, l\'app Mac utilise Whisper large v2 et l\'app iPhone le modèle medium ou small, selon la mémoire disponible.** Il explique que large v3 était moins bon que la v2 dans trop de cas et qu\'il est revenu en arrière ; la description App Store mentionne encore large v3 p
+- La FAQ indique que le grand modèle sur Mac exige une puce Apple avec au moins 16 Go de RAM, et que la transcription est très lente sur un Mac Intel. Le téléchargement pèse environ 2,87 Go sur Mac et 1,84 Go sur iPhone et iPad. L\'app privilégie la précision ; un rédacteur de Lifehacker a signalé une
+- **La politique de confidentialité indique : « No data or personal information is collected by this app. »** Elle désigne aussi Sindre Sorhus, en Norvège, comme responsable. Le site ajoute que la transcription s\'exécute sur l\'appareil et que l\'audio n\'est pas envoyé. La politique ne compte que qu
+- Le code n\'est pas ouvert, ces déclarations ne peuvent donc pas être inspectées, et PromptQuorum n\'a pas examiné le trafic réseau. Pour les paragraphes ou la ponctuation, le site propose les outils d\'écriture d\'Apple, ou ChatGPT, en précisant que le texte quitte alors votre appareil.
+- Ce sont les outils de reconnaissance vocale les plus proches du répertoire : un concurrent plus complet, une app iPhone et Mac avec étiquettes de locuteurs, et une app de bureau open source gratuite.
+- Locuteurs, plus de modèles, cloud en option
+- **Les appareils sous un système antérieur à la version 26.6.** La version actuelle et l\'essai l\'exigent.
+- **Les propriétaires de Mac Intel avec de longs enregistrements.** Selon le développeur, la transcription y est très lente.
+- Quels formats audio et vidéo Aiko accepte-t-elle ?
+- Tout format lu par macOS et iOS, comme m4a, wav, mp3, mp4 et mov. Selon le développeur, les fichiers ogg, par exemple les messages vocaux Telegram, doivent d\'abord être convertis.
+- Aiko peut-elle résumer une transcription ?
+- Pas d\'elle-même. Le développeur propose un raccourci qui transmet le texte à Apple Intelligence, ou les outils d\'écriture sur un appareil compatible.
+- Pourquoi Aiko plutôt que la transcription intégrée à iOS et macOS ?
+- Le développeur conseille l\'outil d\'Apple s\'il vous suffit. Aiko ajoute environ 100 langues, tout fichier audio ou vidéo et l\'export en sous-titres, JSON et CSV.
+- Quel Mac faut-il pour Aiko ?
+- Selon le développeur, le grand modèle exige un Mac à puce Apple avec au moins 16 Go de RAM, et la transcription est très lente sur les Mac Intel.
+- Les réserves concernent les prérequis et le périmètre : système 26.6 ou ultérieur, 16 Go de RAM sur puce Apple pour le grand modèle Mac, code fermé avec une politique de confidentialité très courte, pas de transcription en direct, pas d\'étiquettes de locuteurs et pas d\'édition. Faites l\'essai ava
+- [Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — l'app de transcription plus complète.
+- Aikoのレビュー：Mac・iPhone・Vision Pro向け、端末内で動くWhisper文字起こしアプリ。日本のストアで4,000円の買い切り。OS 26.6以降が必要。実機未検証。
+- **Aikoは、Mac・iPhone・iPad・visionOS向けのクローズドソースの文字起こしアプリで、OpenAIのWhisperモデルを端末内で実行するため、文字起こしのために音声がアップロードされることはありません。日本のApp Storeでは4,000円の買い切りです。** プライバシーポリシーには、データは収集されないと記載されています。最新版は2026年11月2日公開のバージョン1.11.1で、macOS、iOS、visionOSの26.6以降が必要です。このレビューは公式サイト、プライバシーポリシー、App Storeの掲載内容に基づいており、PromptQuorumは実機で
+- お使いのApple製品がバージョン26.6を実行でき、サブスクやアップロードなしで録音を文字起こししたい方には、おそらく向いています。購入前に4点を確認してください。必要なOSバージョン、Macで大型モデルを使うにはAppleシリコンと16GBのRAMが必要なこと、ライブ文字起こしに非対応なこと、話者ラベルがないことです。
+- Aikoは、OpenAIのWhisperで録音を端末内で文字起こしするApple専用の有料アプリで、現行版にはOS 26.6以降が必要です。
+- メンテナンス：不具合修正版のバージョン1.11.1が2026年11月2日に公開されました。その前の1.11.0は2026年6月27日です。
+- サイズと要件：iPhoneとiPadで約1.84GB、Macで約2.87GB。OS 26.6以降で、iPhoneはA12 Bionic以降のチップが必要です。
+- プライバシー：ポリシーはごく短く、ノルウェーのSindre Sorhus氏を責任者としており、コードは検証できません。
+- 成熟度：2023年3月から販売されており、米国App Storeの348件の評価で平均4.7です。
+- Aiko 1.11.1にはmacOS、iOS、visionOSの26.6以降が必要です。お使いのOSバージョンを確認し、支払う前に無料体験版をお試しください。
+- 開発者は、現行版（体験版を含む）にはmacOS、iOS、visionOSの26.6以降が必要としています。WindowsやAndroid版の記載はありません。
+- **書き出し。** テキスト（タイムスタンプ付きも可）、SRT・WebVTT字幕、JSON、CSVに加え、固有名詞やよくある誤りを直す単語置換リストがあります。
+- **開発者のサイトによると、Mac版はWhisper large v2、iPhone版は利用可能なメモリに応じてmediumまたはsmallモデルを使います。** Whisper large v3は多くの場合v2より劣っていたため元に戻したと説明していますが、App Storeの説明文には今もmacOSはlarge v3と書かれています。大型モデルを動かせるiPhoneはないとも述べています。
+- FAQによると、Macの大型モデルには16GB以上のRAMを積んだAppleシリコンが必要で、Intel Macでの文字起こしは非常に遅くなります。ダウンロードサイズはMacで約2.87GB、iPhoneとiPadで約1.84GBです。速度より精度を重視しており、Lifehackerの記者は30分の音声が数分で処理できたと伝えています。PromptQuorumは速度も精度も検証していません。
+- **プライバシーポリシーには「No data or personal information is collected by this app.」とあります。** 責任者としてノルウェーのSindre Sorhus氏の名前も記載されています。サイトでは、文字起こしは端末内で実行され、音声はアップロードされないと説明しています。ポリシーは数文のみで日付がなく、分析、クラッシュレポート、ネットワークアクセスには触れていません。
+- コードは公開されていないため、これらの記述は検証できず、PromptQuorumはネットワーク通信を調べていません。段落分けや句読点の補正には、サイトはAppleの作文ツールを提案し、代わりにChatGPTも使えるが、その場合テキストは端末の外に出ると記しています。
+- ディレクトリ内で最も近い音声認識ツールは、より多機能な競合アプリ、話者ラベル付きのiPhone・Mac向けアプリ、無料のオープンソースのデスクトップアプリです。
+- **OS 26.6未満の端末。** 現行版と体験版はOS 26.6以降を必要とします。
+- **長い録音を扱うIntel Macのユーザー。** 開発者によると、Intel Macでは非常に遅くなります。
+- m4a、wav、mp3、mp4、movなど、macOSとiOSが扱える形式です。開発者によると、Telegramのボイスメッセージなどのogg形式は先に変換が必要です。
+- アプリ単体ではできません。開発者は、テキストをApple Intelligenceに渡すショートカットか、対応端末の作文ツールを案内しています。
+- iOSやmacOS標準の文字起こしではなくAikoを使う理由は？
+- 開発者自身、標準機能で足りるならそれを使うよう勧めています。Aikoは約100言語、任意の音声・動画ファイル、字幕・JSON・CSVでの書き出しに対応します。
+- 開発者によると、大型モデルには16GB以上のRAMを搭載したAppleシリコンのMacが必要で、Intel Macでは文字起こしが非常に遅くなります。
+- 注意点は要件と機能の範囲です。OS 26.6以降が必要で、Macの大型モデルにはAppleシリコンと16GBのRAMが要ります。クローズドソースでプライバシーポリシーはごく短く、ライブ文字起こし・話者ラベル・編集はありません。購入前に体験版をお試しください。
+- [MacWhisperレビュー](/ja/power-local-llm/macwhisper-review) — より多機能な文字起こしアプリ。
+- Aiko评测：适用于Mac、iPhone和Vision Pro的设备端Whisper转录应用，一次性24美元，需要26.6或更高版本系统，未经实测。
+- **Aiko是一款适用于Mac、iPhone、iPad和visionOS的闭源转录应用，在设备上运行OpenAI的Whisper模型，转录时不上传音频，在美国App Store一次性售价24美元。** 其隐私政策称不收集任何数据。最新版本1.11.1发布于2026年11月2日，需要macOS、iOS或visionOS 26.6或更高版本。本评测依据公开官网、隐私政策和App Store页面；PromptQuorum未实际测试该应用。
+- 如果你的Apple设备能运行26.6版本，并且想无需订阅、无需上传地转录录音，那么很可能值得。购买前请先确认四点：系统版本要求；Mac上的大模型需要Apple芯片和16 GB内存；不支持实时转录；不区分说话人。
+- Aiko是一款仅限Apple设备的付费应用，用OpenAI Whisper在设备上转录录音，当前版本需要26.6或更高版本系统。
+- 维护状态：修复错误的1.11.1版本于2026年11月2日发布，上一版1.11.0发布于2026年6月27日。
+- 体积与要求：iPhone和iPad上约1.84 GB，Mac上约2.87 GB；系统版本26.6或更高，iPhone需要A12 Bionic或更新的芯片。
+- 隐私：政策非常简短，写明负责人是位于挪威的Sindre Sorhus，代码无法检查。
+- 成熟度：自2023年3月起销售，美国App Store上348条评分平均4.7。
+- Aiko 1.11.1需要macOS、iOS或visionOS 26.6或更高版本。付费前请确认系统版本，并先使用免费试用。
+- 开发者说明当前版本（含试用版）需要macOS、iOS或visionOS 26.6或更高版本。没有列出Windows或Android版本。
+- **导出。** 支持纯文本或带时间戳的文本、SRT和WebVTT字幕、JSON和CSV，另有用于人名和常见错误的词语替换列表。
+- **开发者官网称，Mac版使用Whisper large v2，iPhone版根据可用内存使用medium或small模型。** 开发者表示large v3在太多情况下比v2差，因此改了回去；但App Store说明中仍写着macOS使用large v3。他还称目前没有iPhone性能强到能运行大模型。
+- 常见问题称，Mac上的大模型需要配备至少16 GB内存的Apple芯片，Intel Mac上的转录非常慢。下载体积在Mac上约2.87 GB，在iPhone和iPad上约1.84 GB。应用优先考虑准确度；一位Lifehacker作者称半小时音频几分钟就处理完了。PromptQuorum未测试速度和准确度。
+- **隐私政策写道：“No data or personal information is collected by this app.”** 政策还写明负责人为挪威的Sindre Sorhus。官网补充说，转录在设备上运行，音频不会上传。该政策只有几句话，未注明日期，也没有谈到数据分析、崩溃报告或网络访问。
+- 代码不开源，因此这些说法无法检查，PromptQuorum也没有检查网络流量。分段或补充标点方面，官网建议使用Apple的写作工具，也可用ChatGPT，但同时说明那样文字会离开你的设备。
+- 目录中最接近的语音转文字工具包括：一款功能更多的竞品、一款带说话人标注的iPhone和Mac应用，以及一款免费的开源桌面应用。
+- **系统版本低于26.6的设备。** 当前版本和试用版都要求26.6。
+- **需要处理长录音的Intel Mac用户。** 开发者称在其上转录非常慢。
+- macOS和iOS支持的格式都可以，例如m4a、wav、mp3、mp4和mov。开发者表示，ogg文件（如Telegram语音消息）需要先转换。
+- 应用本身不能。开发者建议用快捷指令把文字交给Apple Intelligence处理，或在支持的设备上使用写作工具。
+- 为什么不用iOS和macOS自带的转录，而用Aiko？
+- 开发者自己建议：自带功能够用就用自带的。Aiko多出约100种语言、任意音频或视频文件，以及字幕、JSON和CSV导出。
+- 开发者称大模型需要配备至少16 GB内存的Apple芯片Mac，Intel Mac上的转录非常慢。
+- 需要注意的是要求和功能范围：系统版本26.6或更高；Mac大模型需要Apple芯片和16 GB内存；闭源且隐私政策很短；没有实时转录、说话人标注和编辑。购买前请先试用。
+- [MacWhisper评测](/zh/power-local-llm/macwhisper-review) — 功能更多的转录应用。
+- Reseña de Aiko: transcripción Whisper en el dispositivo para Mac, iPhone y Vision Pro, 29 € de pago único. Requiere sistema 26.6 o posterior; no probada.
+- **Aiko es una app de transcripción de código cerrado para Mac, iPhone, iPad y visionOS que ejecuta el modelo Whisper de OpenAI en el dispositivo, de modo que el audio no se sube para transcribirlo, y cuesta 29 € de pago único en la App Store de España.** Su política de privacidad dice que no se reco
+- Probablemente, si tu dispositivo Apple puede ejecutar la versión 26.6 y quieres transcripciones de grabaciones sin suscripción ni subida de archivos. Comprueba antes cuatro cosas: el requisito de sistema, que el modelo grande en el Mac necesita Apple silicon con 16 GB de RAM, que no transcribe en di
+- Aiko es una app de pago solo para Apple que transcribe grabaciones en el dispositivo con OpenAI Whisper, y la versión actual requiere un sistema 26.6 o posterior.
+- Mantenimiento: la versión 1.11.1, de corrección de errores, salió el 2 de noviembre de 2026, tras la 1.11.0 del 27 de junio de 2026.
+- Tamaño y requisitos: unos 1,84 GB en iPhone y iPad y 2,87 GB en Mac; sistema 26.6 o posterior y, en iPhone, un chip A12 Bionic o más reciente.
+- Privacidad: la política es muy breve, nombra como responsable a Sindre Sorhus, en Noruega, y el código no se puede inspeccionar.
+- Madurez: a la venta desde marzo de 2023, con un 4,7 sobre 348 valoraciones en la App Store de EE. UU.
+- Aiko 1.11.1 requiere macOS, iOS o visionOS 26.6 o posterior. Comprueba la versión de tu sistema y usa la prueba gratuita antes de pagar.
+- El desarrollador indica macOS, iOS o visionOS 26.6 o posterior para la versión actual, incluida la prueba. No figura ninguna versión para Windows ni Android.
+- Funciona en Mac Intel, muy lento
+- **Exportación.** Texto con o sin marcas de tiempo, subtítulos SRT y WebVTT, JSON y CSV, además de una lista de sustitución de palabras para nombres y errores repetidos.
+- **Según la web del desarrollador, la app de Mac usa Whisper large v2 y la de iPhone el modelo medium o small, según la memoria disponible.** Explica que large v3 era peor que v2 en demasiados casos y que volvió atrás; la descripción de la App Store aún menciona large v3 para macOS. También afirma qu
+- Las preguntas frecuentes dicen que el modelo grande en el Mac necesita Apple silicon con al menos 16 GB de RAM y que en un Mac Intel la transcripción es muy lenta. La descarga ocupa unos 2,87 GB en Mac y 1,84 GB en iPhone y iPad. La app prioriza la precisión; un redactor de Lifehacker contó media ho
+- **La política de privacidad dice: «No data or personal information is collected by this app».** También nombra como responsable a Sindre Sorhus, de Noruega. La web añade que la transcripción se ejecuta en el dispositivo y que el audio no se sube. La política tiene solo unas pocas frases, no muestra 
+- El código no es abierto, así que estas afirmaciones no se pueden inspeccionar, y PromptQuorum no ha examinado el tráfico de red. Para párrafos o puntuación, la web propone las Herramientas de Escritura de Apple, o ChatGPT, y advierte de que entonces el texto sale de tu dispositivo.
+- Estas son las herramientas de voz a texto más cercanas del directorio: una rival con más funciones, una app para iPhone y Mac con etiquetas de hablante y una app de escritorio gratuita de código abierto.
+- Hablantes, más modelos, nube opcional
+- **Equipos con un sistema anterior a la versión 26.6.** La versión actual y la prueba lo exigen.
+- **Quien tenga un Mac Intel y grabaciones largas.** Según el desarrollador, allí la transcripción es muy lenta.
+- ¿Qué formatos de audio y vídeo admite Aiko?
+- Cualquier formato que reproduzcan macOS e iOS, como m4a, wav, mp3, mp4 y mov. Según el desarrollador, los archivos ogg, como las notas de voz de Telegram, deben convertirse antes.
+- ¿Puede Aiko resumir una transcripción?
+- Por sí sola no. El desarrollador propone un atajo que envía el texto a Apple Intelligence, o las Herramientas de Escritura en un equipo compatible.
+- ¿Por qué usar Aiko en lugar de la transcripción integrada en iOS y macOS?
+- El desarrollador recomienda la función de Apple si te basta. Aiko añade unos 100 idiomas, cualquier archivo de audio o vídeo y exportación a subtítulos, JSON y CSV.
+- ¿Qué Mac necesito para Aiko?
+- Según el desarrollador, el modelo grande necesita un Mac con Apple silicon y al menos 16 GB de RAM, y en los Mac Intel la transcripción es muy lenta.
+- Las advertencias son los requisitos y el alcance: sistema 26.6 o posterior, 16 GB de RAM en Apple silicon para el modelo grande del Mac, código cerrado con una política de privacidad muy breve, sin transcripción en directo, sin etiquetas de hablante y sin edición. Haz la prueba antes de comprar.
+- [Reseña de MacWhisper](/es/power-local-llm/macwhisper-review) — una app de transcripción con más funciones.
+- Análise do Aiko: transcrição Whisper no aparelho para Mac e iPhone, R$ 149,90 em compra única. Exige sistema 26.6 ou mais recente; não testado.
+- **O Aiko é um app de transcrição de código fechado para Mac, iPhone, iPad e visionOS que executa o modelo Whisper da OpenAI no aparelho, de modo que o áudio não é enviado para ser transcrito, e custa R$ 149,90 em compra única na App Store do Brasil.** A política de privacidade diz que nenhum dado é 
+- Provavelmente, se o seu aparelho Apple roda a versão 26.6 e você quer transcrições de gravações sem assinatura nem envio de arquivos. Verifique antes quatro pontos: o requisito de sistema, que o modelo grande no Mac precisa de Apple silicon com 16 GB de RAM, que ele não transcreve ao vivo e que não 
+- O Aiko é um app pago só para Apple que transcreve gravações no aparelho com o OpenAI Whisper, e a versão atual exige sistema 26.6 ou posterior.
+- Manutenção: a versão 1.11.1, de correção de bugs, saiu em 2 de novembro de 2026, depois da 1.11.0 de 27 de junho de 2026.
+- Tamanho e requisitos: cerca de 1,84 GB no iPhone e iPad e 2,87 GB no Mac; sistema 26.6 ou posterior e, no iPhone, chip A12 Bionic ou mais novo.
+- Privacidade: a política é muito curta, indica Sindre Sorhus, na Noruega, como responsável, e o código não pode ser inspecionado.
+- Maturidade: à venda desde março de 2023, com nota 4,7 em 348 avaliações na App Store dos EUA.
+- O Aiko 1.11.1 exige macOS, iOS ou visionOS 26.6 ou posterior. Confira a versão do seu sistema e use o teste grátis antes de pagar.
+- O desenvolvedor informa macOS, iOS ou visionOS 26.6 ou posterior para a versão atual, inclusive no teste. Não há versão listada para Windows ou Android.
+- Roda em Mac Intel, muito lento
+- **Exportação.** Texto com ou sem marcação de tempo, legendas SRT e WebVTT, JSON e CSV, além de uma lista de substituição de palavras para nomes e erros recorrentes.
+- **Segundo o site do desenvolvedor, o app de Mac usa o Whisper large v2 e o de iPhone o modelo medium ou small, conforme a memória disponível.** Ele diz que o large v3 era pior que o v2 em casos demais e que voltou atrás; a descrição na App Store ainda cita o large v3 para macOS. Também afirma que ne
+- As perguntas frequentes dizem que o modelo grande no Mac precisa de Apple silicon com pelo menos 16 GB de RAM e que a transcrição em Mac Intel é muito lenta. O download tem cerca de 2,87 GB no Mac e 1,84 GB no iPhone e iPad. O app prioriza a precisão; um redator do Lifehacker relatou meia hora de áu
+- **A política de privacidade diz: "No data or personal information is collected by this app."** Ela também indica Sindre Sorhus, da Noruega, como responsável. O site acrescenta que a transcrição roda no aparelho e que o áudio não é enviado. A política tem poucas frases, não mostra data e não trata de
+- O código não é aberto, então essas afirmações não podem ser inspecionadas, e o PromptQuorum não examinou o tráfego de rede. Para parágrafos ou pontuação, o site sugere as Ferramentas de Escrita da Apple, ou o ChatGPT, avisando que nesse caso o texto sai do aparelho.
+- Estas são as ferramentas de voz para texto mais próximas do diretório: uma concorrente com mais recursos, um app para iPhone e Mac com identificação de falantes e um app de desktop gratuito e de código aberto.
+- Falantes, mais modelos, nuvem opcional
+- **Aparelhos com sistema anterior à versão 26.6.** A versão atual e o teste o exigem.
+- **Donos de Mac Intel com gravações longas.** Segundo o desenvolvedor, a transcrição ali é muito lenta.
+- Quais formatos de áudio e vídeo o Aiko aceita?
+- Qualquer formato que o macOS e o iOS reproduzam, como m4a, wav, mp3, mp4 e mov. Segundo o desenvolvedor, arquivos ogg, como áudios do Telegram, precisam ser convertidos antes.
+- O Aiko consegue resumir uma transcrição?
+- Sozinho, não. O desenvolvedor sugere um atalho que envia o texto ao Apple Intelligence, ou as Ferramentas de Escrita em um aparelho compatível.
+- Por que usar o Aiko em vez da transcrição nativa do iOS e do macOS?
+- O próprio desenvolvedor recomenda o recurso da Apple se ele bastar. O Aiko acrescenta cerca de 100 idiomas, qualquer arquivo de áudio ou vídeo e exportação em legendas, JSON e CSV.
+- De que Mac preciso para usar o Aiko?
+- Segundo o desenvolvedor, o modelo grande precisa de um Mac com Apple silicon e pelo menos 16 GB de RAM, e em Macs Intel a transcrição é muito lenta.
+- As ressalvas são requisitos e escopo: sistema 26.6 ou posterior, 16 GB de RAM em Apple silicon para o modelo grande no Mac, código fechado com uma política de privacidade muito curta, sem transcrição ao vivo, sem identificação de falantes e sem edição. Use o teste antes de comprar.
+- [Análise do MacWhisper](/pt/power-local-llm/macwhisper-review) — um app de transcrição com mais recursos.
+- مراجعة Aiko: تطبيق Whisper لتحويل الكلام إلى نص على الجهاز لأجهزة Mac وiPhone بسعر 24 دولارًا لمرة واحدة، ويتطلب نظام 26.6 أو أحدث ولم يُختبر عمليًا.
+- **Aiko تطبيق مغلق المصدر لتحويل الكلام إلى نص على أجهزة Mac وiPhone وiPad وvisionOS، ويشغّل نموذج Whisper من OpenAI على الجهاز فلا يُرفع الصوت من أجل التحويل، ويكلّف 24 دولارًا لمرة واحدة في App Store الأمريكي.** وتقول سياسة الخصوصية إنه لا تُجمع أي بيانات. أحدث إصدار هو 1.11.1 الصادر في 2 نوفمبر 20
+- على الأرجح نعم، إذا كان جهاز Apple لديك يشغّل الإصدار 26.6 وتريد نصوصًا للتسجيلات دون اشتراك أو رفع للملفات. تحقق أولًا من أربعة أمور: متطلب النظام، وأن النموذج الكبير على Mac يحتاج إلى Apple silicon وذاكرة 16 GB، وأنه لا يحوّل الكلام مباشرة أثناء التسجيل، ولا يميّز المتحدثين.
+- Aiko تطبيق مدفوع لأجهزة Apple فقط يحوّل التسجيلات إلى نص على الجهاز باستخدام OpenAI Whisper، ويتطلب إصداره الحالي نظام 26.6 أو أحدث.
+- الصيانة: صدر الإصدار 1.11.1 لإصلاح الأخطاء في 2 نوفمبر 2026، بعد الإصدار 1.11.0 في 27 يونيو 2026.
+- الحجم والمتطلبات: نحو 1.84 GB على iPhone وiPad و2.87 GB على Mac؛ نظام بالإصدار 26.6 أو أحدث، وشريحة A12 Bionic أو أحدث على iPhone.
+- الخصوصية: السياسة قصيرة جدًا، وتذكر Sindre Sorhus في النرويج مسؤولًا، ولا يمكن فحص الشيفرة.
+- النضج: يُباع منذ مارس 2023، بتقييم 4.7 من 348 تقييمًا في App Store الأمريكي.
+- يتطلب Aiko 1.11.1 نظام macOS أو iOS أو visionOS بالإصدار 26.6 أو أحدث. تحقق من إصدار نظامك واستخدم التجربة المجانية قبل الدفع.
+- يذكر المطوّر أن النسخة الحالية، بما فيها التجريبية، تتطلب macOS أو iOS أو visionOS بالإصدار 26.6 أو أحدث. ولا تُذكر نسخة لنظام Windows أو Android.
+- يعمل على Mac بمعالج Intel ببطء شديد
+- **التصدير.** نص عادي أو بطوابع زمنية، وترجمات SRT وWebVTT، وJSON وCSV، مع قائمة استبدال كلمات للأسماء والأخطاء المتكررة.
+- **يقول موقع المطوّر إن تطبيق Mac يستخدم Whisper large v2، ويستخدم تطبيق iPhone النموذج medium أو small بحسب الذاكرة المتاحة.** ويقول إن large v3 كان أسوأ من v2 في حالات كثيرة فعاد إلى v2؛ أما وصف App Store فما زال يذكر large v3 لنظام macOS. ويقول أيضًا إنه لا يوجد iPhone قوي بما يكفي للنموذج الكبير.
+- تقول الأسئلة الشائعة إن النموذج الكبير على Mac يحتاج إلى Apple silicon وذاكرة لا تقل عن 16 GB، وإن التحويل على Mac بمعالج Intel بطيء جدًا. حجم التنزيل نحو 2.87 GB على Mac و1.84 GB على iPhone وiPad. ويفضّل التطبيق الدقة على السرعة؛ وذكر كاتب في Lifehacker أنه عالج نصف ساعة من الصوت في دقائق. ولم تختب
+- **تقول سياسة الخصوصية: "No data or personal information is collected by this app."** وتذكر أيضًا أن المسؤول هو Sindre Sorhus من النرويج. ويضيف الموقع أن التحويل يجري على الجهاز ولا يُرفع الصوت. السياسة بضع جمل فقط، ولا تحمل تاريخًا، ولا تتناول التحليلات أو تقارير الأعطال أو الوصول إلى الشبكة.
+- الشيفرة غير مفتوحة، لذا لا يمكن فحص هذه الأقوال، ولم تفحص PromptQuorum حركة الشبكة. ولتقسيم الفقرات أو الترقيم يقترح الموقع أدوات الكتابة من Apple، أو ChatGPT، مع التنبيه إلى أن النص يغادر جهازك عندئذ.
+- هذه أقرب أدوات تحويل الكلام إلى نص في الدليل: منافس أغنى بالميزات، وتطبيق لـ iPhone وMac مع تمييز المتحدثين، وتطبيق مكتبي مجاني مفتوح المصدر.
+- تمييز المتحدثين ونماذج أكثر وسحابة اختيارية
+- **الأجهزة التي يقل إصدار نظامها عن 26.6.** يتطلبه الإصدار الحالي والتجريبي.
+- **أصحاب Mac بمعالج Intel ذوو التسجيلات الطويلة.** يقول المطوّر إن التحويل هناك بطيء جدًا.
+- ما صيغ الصوت والفيديو التي يقبلها Aiko؟
+- أي صيغة يشغّلها macOS وiOS، مثل m4a وwav وmp3 وmp4 وmov. ويقول المطوّر إن ملفات ogg، مثل رسائل Telegram الصوتية، تحتاج إلى تحويل أولًا.
+- هل يستطيع Aiko تلخيص النص؟
+- ليس بمفرده. يقترح المطوّر اختصارًا يمرر النص إلى Apple Intelligence، أو أدوات الكتابة على الأجهزة المدعومة.
+- لماذا Aiko بدلًا من التحويل المدمج في iOS وmacOS؟
+- ينصح المطوّر بأداة Apple المدمجة إن كانت تكفيك. ويضيف Aiko نحو 100 لغة، وأي ملف صوت أو فيديو، والتصدير إلى ترجمات وJSON وCSV.
+- ما جهاز Mac الذي أحتاج إليه لتشغيل Aiko؟
+- يقول المطوّر إن النموذج الكبير يحتاج إلى Mac بشريحة Apple silicon وذاكرة لا تقل عن 16 GB، وإن التحويل على أجهزة Intel بطيء جدًا.
+- التحفظات تخص المتطلبات والنطاق: نظام بالإصدار 26.6 أو أحدث، وذاكرة 16 GB على Apple silicon للنموذج الكبير على Mac، ومصدر مغلق مع سياسة خصوصية قصيرة جدًا، ولا تحويل مباشر ولا تمييز للمتحدثين ولا تحرير. استخدم التجربة قبل الشراء.
+- [مراجعة MacWhisper](/ar/power-local-llm/macwhisper-review) — تطبيق تحويل بميزات أكثر.
+- Aiko 리뷰: Mac·iPhone·Vision Pro용 기기 내 Whisper 전사 앱. 한국 스토어 39,000원 일회성 결제, OS 26.6 이상 필요. 직접 테스트하지 않았습니다.
+- **Aiko는 Mac, iPhone, iPad, visionOS용 비공개 소스 전사 앱으로, OpenAI의 Whisper 모델을 기기에서 실행하므로 전사를 위해 오디오를 업로드하지 않으며, 한국 App Store에서 39,000원에 한 번 결제하면 됩니다.** 개인정보 처리방침에는 데이터를 수집하지 않는다고 적혀 있습니다. 최신 버전 1.11.1은 2026년 11월 2일에 출시되었고 macOS, iOS, visionOS 26.6 이상이 필요합니다. 이 리뷰는 공개 사이트, 개인정보 처리방침, App Store 페이지에 근거하며 Pr
+- 사용하는 Apple 기기가 26.6 버전을 실행할 수 있고 구독이나 업로드 없이 녹음을 전사하고 싶다면 그럴 가능성이 큽니다. 구매 전에 네 가지를 확인하십시오. 필요한 OS 버전, Mac의 큰 모델에는 Apple 실리콘과 16GB RAM이 필요하다는 점, 실시간 전사를 하지 않는다는 점, 화자를 구분하지 않는다는 점입니다.
+- Aiko는 OpenAI Whisper로 녹음을 기기 안에서 전사하는 Apple 전용 유료 앱이며, 현재 버전에는 OS 26.6 이상이 필요합니다.
+- 유지보수: 버그 수정 버전인 1.11.1이 2026년 11월 2일에 나왔고, 그 전 1.11.0은 2026년 6월 27일에 나왔습니다.
+- 용량과 요구 사항: iPhone과 iPad에서 약 1.84GB, Mac에서 약 2.87GB이며, OS 26.6 이상과 iPhone의 경우 A12 Bionic 이상의 칩이 필요합니다.
+- 개인정보 보호: 방침은 매우 짧고 노르웨이의 Sindre Sorhus를 책임자로 명시하며, 코드는 검증할 수 없습니다.
+- 성숙도: 2023년 3월부터 판매되었고 미국 App Store 평점 348개에서 평균 4.7입니다.
+- Aiko 1.11.1에는 macOS, iOS, visionOS 26.6 이상이 필요합니다. 결제하기 전에 OS 버전을 확인하고 무료 체험판을 사용하십시오.
+- 개발자는 체험판을 포함한 현재 버전에 macOS, iOS, visionOS 26.6 이상이 필요하다고 밝힙니다. Windows나 Android 버전은 안내되어 있지 않습니다.
+- **내보내기.** 일반 텍스트나 타임스탬프 텍스트, SRT·WebVTT 자막, JSON, CSV를 지원하며, 이름과 반복 오류를 위한 단어 치환 목록이 있습니다.
+- **개발자 사이트에 따르면 Mac 앱은 Whisper large v2를, iPhone 앱은 사용 가능한 메모리에 따라 medium 또는 small 모델을 사용합니다.** large v3가 너무 많은 경우에서 v2보다 나빠 되돌렸다고 설명하지만, App Store 설명에는 여전히 macOS는 large v3라고 적혀 있습니다. 큰 모델을 실행할 만큼 강력한 iPhone은 없다고도 말합니다.
+- FAQ에 따르면 Mac의 큰 모델에는 RAM 16GB 이상의 Apple 실리콘이 필요하고, Intel Mac에서는 전사가 매우 느립니다. 다운로드 용량은 Mac에서 약 2.87GB, iPhone과 iPad에서 약 1.84GB입니다. 앱은 속도보다 정확도를 우선하며, Lifehacker의 한 필자는 30분 분량을 몇 분 만에 처리했다고 전했습니다. PromptQuorum은 속도와 정확도를 테스트하지 않았습니다.
+- **개인정보 처리방침에는 "No data or personal information is collected by this app."이라고 적혀 있습니다.** 책임자로 노르웨이의 Sindre Sorhus도 명시합니다. 사이트는 전사가 기기에서 실행되며 오디오는 업로드되지 않는다고 덧붙입니다. 방침은 몇 문장뿐이고 날짜가 없으며, 분석, 충돌 보고서, 네트워크 접속은 다루지 않습니다.
+- 코드가 공개되어 있지 않아 이런 진술은 검증할 수 없고, PromptQuorum은 네트워크 트래픽을 조사하지 않았습니다. 문단 나누기나 문장 부호에는 사이트가 Apple의 글쓰기 도구를, 대안으로 ChatGPT를 제안하며, 후자는 텍스트가 기기 밖으로 나간다고 밝힙니다.
+- 디렉터리에서 가장 가까운 음성 인식 도구는 기능이 더 많은 경쟁 앱, 화자 구분이 있는 iPhone·Mac 앱, 무료 오픈 소스 데스크톱 앱입니다.
+- **OS 26.6 미만 기기.** 현재 버전과 체험판에 필요합니다.
+- **긴 녹음을 다루는 Intel Mac 사용자.** 개발자에 따르면 전사가 매우 느립니다.
+- Aiko는 어떤 오디오·동영상 형식을 지원합니까?
+- m4a, wav, mp3, mp4, mov처럼 macOS와 iOS가 재생하는 형식을 지원합니다. 개발자에 따르면 Telegram 음성 메시지 같은 ogg 파일은 먼저 변환해야 합니다.
+- 앱 자체로는 불가능합니다. 개발자는 텍스트를 Apple Intelligence에 넘기는 단축어나 지원 기기의 글쓰기 도구를 안내합니다.
+- iOS와 macOS의 기본 전사 대신 Aiko를 쓰는 이유는 무엇입니까?
+- 개발자도 기본 기능으로 충분하면 그것을 쓰라고 권합니다. Aiko는 약 100개 언어, 모든 오디오·동영상 파일, 자막·JSON·CSV 내보내기를 더합니다.
+- 개발자에 따르면 큰 모델에는 RAM 16GB 이상의 Apple 실리콘 Mac이 필요하며, Intel Mac에서는 전사가 매우 느립니다.
+- 주의할 점은 요구 사항과 기능 범위입니다. OS 26.6 이상이 필요하고, Mac의 큰 모델에는 Apple 실리콘과 16GB RAM이 필요합니다. 비공개 소스이며 개인정보 처리방침이 매우 짧고, 실시간 전사, 화자 구분, 편집이 없습니다. 구매 전에 체험판을 사용하십시오.
+- [MacWhisper 리뷰](/ko/power-local-llm/macwhisper-review) — 기능이 더 많은 전사 앱.
+
+## 2026-12-13 (vs origin/main)
+- Aiko review: $24 one-time Whisper transcription app for Mac, iPhone and Vision Pro that runs on the device. Needs OS 26.6 or later. Not hands-on tested.
+- **Aiko is a closed-source transcription app for Mac, iPhone, iPad and visionOS that runs OpenAI\'s Whisper model on the device, so audio is not uploaded for transcription, and it costs $24 once on the App Store.** Its privacy policy says no data is collected. The newest version is 1.11.1, released o
+- Probably, if you own an Apple device that can run version 26.6 and want transcripts of recordings without a subscription or an upload. Check four things first: the system requirement, that large-model transcription on Mac needs Apple silicon with 16 GB of RAM, that it does not transcribe live, and t
+- Aiko is a paid Apple-only app that transcribes recordings on the device with OpenAI Whisper, and the current version needs system version 26.6 or later.
+- Maintenance: version 1.11.1, a bug-fix release, came out on 2 November 2026, after 1.11.0 on 27 June 2026.
+- Size and requirements: about 1.84 GB on iPhone and iPad and 2.87 GB on Mac; system version 26.6 or later, and an A12 Bionic chip or newer on iPhone.
+- Privacy: the policy is very short, names Sindre Sorhus in Norway as responsible, and the code cannot be inspected.
+- Maturity: on sale since March 2023, rated 4.7 from 348 ratings in the US App Store.
+- Aiko 1.11.1 requires macOS, iOS or visionOS 26.6 or later. Check your system version and use the free trial before you pay.
+- The developer states macOS, iOS or visionOS 26.6 or later for the current version, including the trial. No Windows or Android version is listed.
+- Intel Macs run it, very slowly
+- **Export.** Plain or timestamped text, SRT and WebVTT subtitles, JSON and CSV, plus a word-replacement list for names and recurring mistakes.
+- **The developer\'s website says the Mac app uses Whisper large v2 while on iPhone it runs medium or small, chosen by how much memory is free.** The developer says Whisper large v3 was worse than v2 in too many cases, so he reverted it; the App Store description still mentions large v3 for macOS. He 
+- The FAQ says the large model on Mac needs Apple silicon with at least 16 GB of RAM, and that transcription on an Intel Mac is very slow. The download is about 2.87 GB on Mac and 1.84 GB on iPhone and iPad. The app favours accuracy over speed; a Lifehacker writer reported half an hour of audio in a f
+- **The privacy policy says: "No data or personal information is collected by this app."** It also names Sindre Sorhus, Norway, as responsible. The website adds that transcription runs on the device and audio is not uploaded. The policy is only a few sentences long, shows no date and does not discuss 
+- The code is not open, so these statements cannot be inspected, and PromptQuorum has not examined network traffic. For paragraphs or punctuation, the website suggests Apple Writing Tools, with ChatGPT as an alternative; it notes that text then leaves your device.
+- These are the closest speech-to-text tools in the directory: a feature-richer rival, an iPhone-and-Mac app with speaker labels, and a free open-source desktop app.
+- Speaker labels, more models, optional cloud
+- **Devices below system version 26.6.** The current version and the trial require it.
+- **Intel Mac owners with long recordings.** The developer says transcription is very slow there.
+- Which audio and video formats does Aiko accept?
+- Any format macOS and iOS can play, such as m4a, wav, mp3, mp4 and mov. The developer says ogg files, for example Telegram voice notes, must be converted first.
+- Can Aiko summarize a transcript?
+- Not on its own. The developer suggests a Shortcuts workflow that passes the text to Apple Intelligence, or Writing Tools on a supported device.
+- Why use Aiko instead of the transcription built into iOS and macOS?
+- The developer advises using Apple\'s built-in tool if it covers your needs. Aiko adds about 100 languages, any audio or video file and export to subtitles, JSON and CSV.
+- Which Mac do I need for Aiko?
+- The developer says the large model needs an Apple silicon Mac with at least 16 GB of RAM, and that transcription on Intel Macs is very slow.
+- The caveats are requirements and scope: system version 26.6 or later, 16 GB of RAM on Apple silicon for the large Mac model, closed source with a very short privacy policy, no live transcription, no speaker labels and no editing. Use the trial before you buy.
+- [MacWhisper Review](/power-local-llm/macwhisper-review) — a transcription app with more features.
+- Aiko Rezension: Whisper-Transkription auf dem Gerät für Mac, iPhone und Vision Pro, einmalig 29 €. Benötigt System 26.6 oder neuer; nicht getestet.
+- **Aiko ist eine nicht quelloffene Transkriptions-App für Mac, iPhone, iPad und visionOS, die OpenAIs Whisper-Modell auf dem Gerät ausführt, sodass Audio zur Transkription nicht hochgeladen wird, und im deutschen App Store einmalig 29 € kostet.** Laut Datenschutzerklärung werden keine Daten erhoben. 
+- Wahrscheinlich, wenn Ihr Apple-Gerät Version 26.6 ausführen kann und Sie Transkripte von Aufnahmen ohne Abo und ohne Upload wünschen. Prüfen Sie vorher vier Dinge: die Systemvoraussetzung, dass das große Modell auf dem Mac Apple Silicon mit 16 GB RAM braucht, dass die App nicht live transkribiert un
+- Aiko ist eine kostenpflichtige App nur für Apple-Geräte, die Aufnahmen mit OpenAI Whisper auf dem Gerät transkribiert; die aktuelle Version benötigt Systemversion 26.6 oder neuer.
+- Pflege: Version 1.11.1, eine Fehlerkorrektur, erschien am 2. November 2026, nach 1.11.0 am 27. Juni 2026.
+- Größe und Voraussetzungen: etwa 1,84 GB auf iPhone und iPad, 2,87 GB auf dem Mac; Systemversion 26.6 oder neuer, auf dem iPhone mindestens ein A12-Bionic-Chip.
+- Datenschutz: Die Erklärung ist sehr kurz, nennt Sindre Sorhus in Norwegen als verantwortlich, und der Code lässt sich nicht prüfen.
+- Reife: seit März 2023 im Verkauf, im US-App-Store mit 4,7 aus 348 Bewertungen.
+- Aiko 1.11.1 benötigt macOS, iOS oder visionOS 26.6 oder neuer. Prüfen Sie Ihre Systemversion und nutzen Sie die kostenlose Testphase, bevor Sie zahlen.
+- Der Entwickler nennt für die aktuelle Version, auch in der Testphase, macOS, iOS oder visionOS 26.6 oder neuer. Eine Windows- oder Android-Version ist nicht aufgeführt.
+- Läuft auf Intel-Macs, sehr langsam
+- **Export.** Text mit oder ohne Zeitstempel, SRT- und WebVTT-Untertitel, JSON und CSV sowie eine Wortersetzungsliste für Namen und wiederkehrende Fehler.
+- **Laut Website des Entwicklers nutzt die Mac-App Whisper large v2 und die iPhone-App je nach Speicher das Modell medium oder small.** Er schreibt, Whisper large v3 sei in zu vielen Fällen schlechter als v2 gewesen, daher habe er es zurückgenommen; die App-Store-Beschreibung nennt für macOS noch larg
+- Laut FAQ braucht das große Modell auf dem Mac Apple Silicon mit mindestens 16 GB RAM, und auf Intel-Macs ist die Transkription sehr langsam. Der Download ist etwa 2,87 GB (Mac) und 1,84 GB (iPhone und iPad) groß. Die App bevorzugt Genauigkeit vor Tempo; ein Lifehacker-Autor berichtete von einer halb
+- **Die Datenschutzerklärung sagt: „No data or personal information is collected by this app."** Sie nennt zudem Sindre Sorhus, Norwegen, als verantwortlich. Die Website ergänzt, dass die Transkription auf dem Gerät läuft und Audio nicht hochgeladen wird. Die Erklärung umfasst nur wenige Sätze, zeigt 
+- Der Code ist nicht offen, daher lassen sich diese Aussagen nicht prüfen, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Für Absätze oder Zeichensetzung schlägt die Website Apples Schreibwerkzeuge vor, alternativ ChatGPT; dabei verlässt der Text laut Website Ihr Gerät.
+- Das sind die ähnlichsten Spracherkennungs-Werkzeuge im Verzeichnis: eine funktionsreichere Alternative, eine iPhone-und-Mac-App mit Sprecherzuordnung und eine kostenlose Open-Source-Desktop-App.
+- Sprecherzuordnung, mehr Modelle, Cloud optional
+- **Geräte unter Systemversion 26.6.** Die aktuelle Version und die Testphase setzen sie voraus.
+- **Intel-Mac-Besitzer mit langen Aufnahmen.** Laut Entwickler ist die Transkription dort sehr langsam.
+- Welche Audio- und Videoformate akzeptiert Aiko?
+- Alle Formate, die macOS und iOS abspielen, etwa m4a, wav, mp3, mp4 und mov. Laut Entwickler müssen ogg-Dateien, zum Beispiel Telegram-Sprachnachrichten, vorher umgewandelt werden.
+- Kann Aiko ein Transkript zusammenfassen?
+- Nicht selbst. Der Entwickler schlägt einen Kurzbefehl vor, der den Text an Apple Intelligence übergibt, oder die Schreibwerkzeuge auf unterstützten Geräten.
+- Warum Aiko statt der Transkription in iOS und macOS nutzen?
+- Der Entwickler rät selbst zu Apples Funktion, wenn sie reicht. Aiko bietet zusätzlich rund 100 Sprachen, beliebige Audio- und Videodateien und den Export als Untertitel, JSON und CSV.
+- Welchen Mac brauche ich für Aiko?
+- Laut Entwickler benötigt das große Modell einen Mac mit Apple Silicon und mindestens 16 GB RAM; auf Intel-Macs ist die Transkription sehr langsam.
+- Die Einschränkungen betreffen Voraussetzungen und Umfang: Systemversion 26.6 oder neuer, 16 GB RAM mit Apple Silicon für das große Mac-Modell, nicht quelloffen mit sehr kurzer Datenschutzerklärung, keine Live-Transkription, keine Sprecherzuordnung und keine Bearbeitung. Nutzen Sie die Testphase vor 
+- [MacWhisper Rezension](/de/power-local-llm/macwhisper-review) — eine Transkriptions-App mit mehr Funktionen.
+- Test d\'Aiko : transcription Whisper sur l\'appareil pour Mac et iPhone, 29 € en achat unique. Exige un système 26.6 ou plus récent ; non testée.
+- **Aiko est une application de transcription propriétaire pour Mac, iPhone, iPad et visionOS qui exécute le modèle Whisper d\'OpenAI sur l\'appareil, de sorte que l\'audio n\'est pas envoyé pour être transcrit, et elle coûte 29 € en achat unique sur l\'App Store français.** Sa politique de confidenti
+- Probablement, si votre appareil Apple peut exécuter la version 26.6 et que vous voulez des transcriptions d\'enregistrements sans abonnement ni envoi de fichiers. Vérifiez d\'abord quatre points : la version système requise, le fait que le grand modèle sur Mac exige une puce Apple et 16 Go de RAM, l
+- Aiko est une app payante réservée à Apple qui transcrit des enregistrements sur l\'appareil avec OpenAI Whisper ; la version actuelle exige un système 26.6 ou plus récent.
+- Maintenance : la version 1.11.1, un correctif, date du 2 novembre 2026, après la 1.11.0 du 27 juin 2026.
+- Taille et prérequis : environ 1,84 Go sur iPhone et iPad et 2,87 Go sur Mac ; système 26.6 ou ultérieur, et puce A12 Bionic ou plus récente sur iPhone.
+- Confidentialité : la politique est très courte, désigne Sindre Sorhus, en Norvège, comme responsable, et le code ne peut pas être inspecté.
+- Maturité : en vente depuis mars 2023, notée 4,7 sur 348 évaluations dans l\'App Store américain.
+- Aiko 1.11.1 exige macOS, iOS ou visionOS 26.6 ou ultérieur. Vérifiez votre version système et utilisez l\'essai gratuit avant de payer.
+- Le développeur indique macOS, iOS ou visionOS 26.6 ou ultérieur pour la version actuelle, essai compris. Aucune version Windows ni Android n\'est mentionnée.
+- Tourne sur Mac Intel, très lentement
+- **Export.** Texte avec ou sans horodatage, sous-titres SRT et WebVTT, JSON et CSV, plus une liste de remplacement de mots pour les noms et les erreurs récurrentes.
+- **D\'après le site du développeur, l\'app Mac utilise Whisper large v2 et l\'app iPhone le modèle medium ou small, selon la mémoire disponible.** Il explique que large v3 était moins bon que la v2 dans trop de cas et qu\'il est revenu en arrière ; la description App Store mentionne encore large v3 p
+- La FAQ indique que le grand modèle sur Mac exige une puce Apple avec au moins 16 Go de RAM, et que la transcription est très lente sur un Mac Intel. Le téléchargement pèse environ 2,87 Go sur Mac et 1,84 Go sur iPhone et iPad. L\'app privilégie la précision ; un rédacteur de Lifehacker a signalé une
+- **La politique de confidentialité indique : « No data or personal information is collected by this app. »** Elle désigne aussi Sindre Sorhus, en Norvège, comme responsable. Le site ajoute que la transcription s\'exécute sur l\'appareil et que l\'audio n\'est pas envoyé. La politique ne compte que qu
+- Le code n\'est pas ouvert, ces déclarations ne peuvent donc pas être inspectées, et PromptQuorum n\'a pas examiné le trafic réseau. Pour les paragraphes ou la ponctuation, le site propose les outils d\'écriture d\'Apple, ou ChatGPT, en précisant que le texte quitte alors votre appareil.
+- Ce sont les outils de reconnaissance vocale les plus proches du répertoire : un concurrent plus complet, une app iPhone et Mac avec étiquettes de locuteurs, et une app de bureau open source gratuite.
+- Locuteurs, plus de modèles, cloud en option
+- **Les appareils sous un système antérieur à la version 26.6.** La version actuelle et l\'essai l\'exigent.
+- **Les propriétaires de Mac Intel avec de longs enregistrements.** Selon le développeur, la transcription y est très lente.
+- Quels formats audio et vidéo Aiko accepte-t-elle ?
+- Tout format lu par macOS et iOS, comme m4a, wav, mp3, mp4 et mov. Selon le développeur, les fichiers ogg, par exemple les messages vocaux Telegram, doivent d\'abord être convertis.
+- Aiko peut-elle résumer une transcription ?
+- Pas d\'elle-même. Le développeur propose un raccourci qui transmet le texte à Apple Intelligence, ou les outils d\'écriture sur un appareil compatible.
+- Pourquoi Aiko plutôt que la transcription intégrée à iOS et macOS ?
+- Le développeur conseille l\'outil d\'Apple s\'il vous suffit. Aiko ajoute environ 100 langues, tout fichier audio ou vidéo et l\'export en sous-titres, JSON et CSV.
+- Quel Mac faut-il pour Aiko ?
+- Selon le développeur, le grand modèle exige un Mac à puce Apple avec au moins 16 Go de RAM, et la transcription est très lente sur les Mac Intel.
+- Les réserves concernent les prérequis et le périmètre : système 26.6 ou ultérieur, 16 Go de RAM sur puce Apple pour le grand modèle Mac, code fermé avec une politique de confidentialité très courte, pas de transcription en direct, pas d\'étiquettes de locuteurs et pas d\'édition. Faites l\'essai ava
+- [Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — l'app de transcription plus complète.
+- Aikoのレビュー：Mac・iPhone・Vision Pro向け、端末内で動くWhisper文字起こしアプリ。日本のストアで4,000円の買い切り。OS 26.6以降が必要。実機未検証。
+- **Aikoは、Mac・iPhone・iPad・visionOS向けのクローズドソースの文字起こしアプリで、OpenAIのWhisperモデルを端末内で実行するため、文字起こしのために音声がアップロードされることはありません。日本のApp Storeでは4,000円の買い切りです。** プライバシーポリシーには、データは収集されないと記載されています。最新版は2026年11月2日公開のバージョン1.11.1で、macOS、iOS、visionOSの26.6以降が必要です。このレビューは公式サイト、プライバシーポリシー、App Storeの掲載内容に基づいており、PromptQuorumは実機で
+- お使いのApple製品がバージョン26.6を実行でき、サブスクやアップロードなしで録音を文字起こししたい方には、おそらく向いています。購入前に4点を確認してください。必要なOSバージョン、Macで大型モデルを使うにはAppleシリコンと16GBのRAMが必要なこと、ライブ文字起こしに非対応なこと、話者ラベルがないことです。
+- Aikoは、OpenAIのWhisperで録音を端末内で文字起こしするApple専用の有料アプリで、現行版にはOS 26.6以降が必要です。
+- メンテナンス：不具合修正版のバージョン1.11.1が2026年11月2日に公開されました。その前の1.11.0は2026年6月27日です。
+- サイズと要件：iPhoneとiPadで約1.84GB、Macで約2.87GB。OS 26.6以降で、iPhoneはA12 Bionic以降のチップが必要です。
+- プライバシー：ポリシーはごく短く、ノルウェーのSindre Sorhus氏を責任者としており、コードは検証できません。
+- 成熟度：2023年3月から販売されており、米国App Storeの348件の評価で平均4.7です。
+- Aiko 1.11.1にはmacOS、iOS、visionOSの26.6以降が必要です。お使いのOSバージョンを確認し、支払う前に無料体験版をお試しください。
+- 開発者は、現行版（体験版を含む）にはmacOS、iOS、visionOSの26.6以降が必要としています。WindowsやAndroid版の記載はありません。
+- **書き出し。** テキスト（タイムスタンプ付きも可）、SRT・WebVTT字幕、JSON、CSVに加え、固有名詞やよくある誤りを直す単語置換リストがあります。
+- **開発者のサイトによると、Mac版はWhisper large v2、iPhone版は利用可能なメモリに応じてmediumまたはsmallモデルを使います。** Whisper large v3は多くの場合v2より劣っていたため元に戻したと説明していますが、App Storeの説明文には今もmacOSはlarge v3と書かれています。大型モデルを動かせるiPhoneはないとも述べています。
+- FAQによると、Macの大型モデルには16GB以上のRAMを積んだAppleシリコンが必要で、Intel Macでの文字起こしは非常に遅くなります。ダウンロードサイズはMacで約2.87GB、iPhoneとiPadで約1.84GBです。速度より精度を重視しており、Lifehackerの記者は30分の音声が数分で処理できたと伝えています。PromptQuorumは速度も精度も検証していません。
+- **プライバシーポリシーには「No data or personal information is collected by this app.」とあります。** 責任者としてノルウェーのSindre Sorhus氏の名前も記載されています。サイトでは、文字起こしは端末内で実行され、音声はアップロードされないと説明しています。ポリシーは数文のみで日付がなく、分析、クラッシュレポート、ネットワークアクセスには触れていません。
+- コードは公開されていないため、これらの記述は検証できず、PromptQuorumはネットワーク通信を調べていません。段落分けや句読点の補正には、サイトはAppleの作文ツールを提案し、代わりにChatGPTも使えるが、その場合テキストは端末の外に出ると記しています。
+- ディレクトリ内で最も近い音声認識ツールは、より多機能な競合アプリ、話者ラベル付きのiPhone・Mac向けアプリ、無料のオープンソースのデスクトップアプリです。
+- **OS 26.6未満の端末。** 現行版と体験版はOS 26.6以降を必要とします。
+- **長い録音を扱うIntel Macのユーザー。** 開発者によると、Intel Macでは非常に遅くなります。
+- m4a、wav、mp3、mp4、movなど、macOSとiOSが扱える形式です。開発者によると、Telegramのボイスメッセージなどのogg形式は先に変換が必要です。
+- アプリ単体ではできません。開発者は、テキストをApple Intelligenceに渡すショートカットか、対応端末の作文ツールを案内しています。
+- iOSやmacOS標準の文字起こしではなくAikoを使う理由は？
+- 開発者自身、標準機能で足りるならそれを使うよう勧めています。Aikoは約100言語、任意の音声・動画ファイル、字幕・JSON・CSVでの書き出しに対応します。
+- 開発者によると、大型モデルには16GB以上のRAMを搭載したAppleシリコンのMacが必要で、Intel Macでは文字起こしが非常に遅くなります。
+- 注意点は要件と機能の範囲です。OS 26.6以降が必要で、Macの大型モデルにはAppleシリコンと16GBのRAMが要ります。クローズドソースでプライバシーポリシーはごく短く、ライブ文字起こし・話者ラベル・編集はありません。購入前に体験版をお試しください。
+- [MacWhisperレビュー](/ja/power-local-llm/macwhisper-review) — より多機能な文字起こしアプリ。
+- Aiko评测：适用于Mac、iPhone和Vision Pro的设备端Whisper转录应用，一次性24美元，需要26.6或更高版本系统，未经实测。
+- **Aiko是一款适用于Mac、iPhone、iPad和visionOS的闭源转录应用，在设备上运行OpenAI的Whisper模型，转录时不上传音频，在美国App Store一次性售价24美元。** 其隐私政策称不收集任何数据。最新版本1.11.1发布于2026年11月2日，需要macOS、iOS或visionOS 26.6或更高版本。本评测依据公开官网、隐私政策和App Store页面；PromptQuorum未实际测试该应用。
+- 如果你的Apple设备能运行26.6版本，并且想无需订阅、无需上传地转录录音，那么很可能值得。购买前请先确认四点：系统版本要求；Mac上的大模型需要Apple芯片和16 GB内存；不支持实时转录；不区分说话人。
+- Aiko是一款仅限Apple设备的付费应用，用OpenAI Whisper在设备上转录录音，当前版本需要26.6或更高版本系统。
+- 维护状态：修复错误的1.11.1版本于2026年11月2日发布，上一版1.11.0发布于2026年6月27日。
+- 体积与要求：iPhone和iPad上约1.84 GB，Mac上约2.87 GB；系统版本26.6或更高，iPhone需要A12 Bionic或更新的芯片。
+- 隐私：政策非常简短，写明负责人是位于挪威的Sindre Sorhus，代码无法检查。
+- 成熟度：自2023年3月起销售，美国App Store上348条评分平均4.7。
+- Aiko 1.11.1需要macOS、iOS或visionOS 26.6或更高版本。付费前请确认系统版本，并先使用免费试用。
+- 开发者说明当前版本（含试用版）需要macOS、iOS或visionOS 26.6或更高版本。没有列出Windows或Android版本。
+- **导出。** 支持纯文本或带时间戳的文本、SRT和WebVTT字幕、JSON和CSV，另有用于人名和常见错误的词语替换列表。
+- **开发者官网称，Mac版使用Whisper large v2，iPhone版根据可用内存使用medium或small模型。** 开发者表示large v3在太多情况下比v2差，因此改了回去；但App Store说明中仍写着macOS使用large v3。他还称目前没有iPhone性能强到能运行大模型。
+- 常见问题称，Mac上的大模型需要配备至少16 GB内存的Apple芯片，Intel Mac上的转录非常慢。下载体积在Mac上约2.87 GB，在iPhone和iPad上约1.84 GB。应用优先考虑准确度；一位Lifehacker作者称半小时音频几分钟就处理完了。PromptQuorum未测试速度和准确度。
+- **隐私政策写道：“No data or personal information is collected by this app.”** 政策还写明负责人为挪威的Sindre Sorhus。官网补充说，转录在设备上运行，音频不会上传。该政策只有几句话，未注明日期，也没有谈到数据分析、崩溃报告或网络访问。
+- 代码不开源，因此这些说法无法检查，PromptQuorum也没有检查网络流量。分段或补充标点方面，官网建议使用Apple的写作工具，也可用ChatGPT，但同时说明那样文字会离开你的设备。
+- 目录中最接近的语音转文字工具包括：一款功能更多的竞品、一款带说话人标注的iPhone和Mac应用，以及一款免费的开源桌面应用。
+- **系统版本低于26.6的设备。** 当前版本和试用版都要求26.6。
+- **需要处理长录音的Intel Mac用户。** 开发者称在其上转录非常慢。
+- macOS和iOS支持的格式都可以，例如m4a、wav、mp3、mp4和mov。开发者表示，ogg文件（如Telegram语音消息）需要先转换。
+- 应用本身不能。开发者建议用快捷指令把文字交给Apple Intelligence处理，或在支持的设备上使用写作工具。
+- 为什么不用iOS和macOS自带的转录，而用Aiko？
+- 开发者自己建议：自带功能够用就用自带的。Aiko多出约100种语言、任意音频或视频文件，以及字幕、JSON和CSV导出。
+- 开发者称大模型需要配备至少16 GB内存的Apple芯片Mac，Intel Mac上的转录非常慢。
+- 需要注意的是要求和功能范围：系统版本26.6或更高；Mac大模型需要Apple芯片和16 GB内存；闭源且隐私政策很短；没有实时转录、说话人标注和编辑。购买前请先试用。
+- [MacWhisper评测](/zh/power-local-llm/macwhisper-review) — 功能更多的转录应用。
+- Reseña de Aiko: transcripción Whisper en el dispositivo para Mac, iPhone y Vision Pro, 29 € de pago único. Requiere sistema 26.6 o posterior; no probada.
+- **Aiko es una app de transcripción de código cerrado para Mac, iPhone, iPad y visionOS que ejecuta el modelo Whisper de OpenAI en el dispositivo, de modo que el audio no se sube para transcribirlo, y cuesta 29 € de pago único en la App Store de España.** Su política de privacidad dice que no se reco
+- Probablemente, si tu dispositivo Apple puede ejecutar la versión 26.6 y quieres transcripciones de grabaciones sin suscripción ni subida de archivos. Comprueba antes cuatro cosas: el requisito de sistema, que el modelo grande en el Mac necesita Apple silicon con 16 GB de RAM, que no transcribe en di
+- Aiko es una app de pago solo para Apple que transcribe grabaciones en el dispositivo con OpenAI Whisper, y la versión actual requiere un sistema 26.6 o posterior.
+- Mantenimiento: la versión 1.11.1, de corrección de errores, salió el 2 de noviembre de 2026, tras la 1.11.0 del 27 de junio de 2026.
+- Tamaño y requisitos: unos 1,84 GB en iPhone y iPad y 2,87 GB en Mac; sistema 26.6 o posterior y, en iPhone, un chip A12 Bionic o más reciente.
+- Privacidad: la política es muy breve, nombra como responsable a Sindre Sorhus, en Noruega, y el código no se puede inspeccionar.
+- Madurez: a la venta desde marzo de 2023, con un 4,7 sobre 348 valoraciones en la App Store de EE. UU.
+- Aiko 1.11.1 requiere macOS, iOS o visionOS 26.6 o posterior. Comprueba la versión de tu sistema y usa la prueba gratuita antes de pagar.
+- El desarrollador indica macOS, iOS o visionOS 26.6 o posterior para la versión actual, incluida la prueba. No figura ninguna versión para Windows ni Android.
+- Funciona en Mac Intel, muy lento
+- **Exportación.** Texto con o sin marcas de tiempo, subtítulos SRT y WebVTT, JSON y CSV, además de una lista de sustitución de palabras para nombres y errores repetidos.
+- **Según la web del desarrollador, la app de Mac usa Whisper large v2 y la de iPhone el modelo medium o small, según la memoria disponible.** Explica que large v3 era peor que v2 en demasiados casos y que volvió atrás; la descripción de la App Store aún menciona large v3 para macOS. También afirma qu
+- Las preguntas frecuentes dicen que el modelo grande en el Mac necesita Apple silicon con al menos 16 GB de RAM y que en un Mac Intel la transcripción es muy lenta. La descarga ocupa unos 2,87 GB en Mac y 1,84 GB en iPhone y iPad. La app prioriza la precisión; un redactor de Lifehacker contó media ho
+- **La política de privacidad dice: «No data or personal information is collected by this app».** También nombra como responsable a Sindre Sorhus, de Noruega. La web añade que la transcripción se ejecuta en el dispositivo y que el audio no se sube. La política tiene solo unas pocas frases, no muestra 
+- El código no es abierto, así que estas afirmaciones no se pueden inspeccionar, y PromptQuorum no ha examinado el tráfico de red. Para párrafos o puntuación, la web propone las Herramientas de Escritura de Apple, o ChatGPT, y advierte de que entonces el texto sale de tu dispositivo.
+- Estas son las herramientas de voz a texto más cercanas del directorio: una rival con más funciones, una app para iPhone y Mac con etiquetas de hablante y una app de escritorio gratuita de código abierto.
+- Hablantes, más modelos, nube opcional
+- **Equipos con un sistema anterior a la versión 26.6.** La versión actual y la prueba lo exigen.
+- **Quien tenga un Mac Intel y grabaciones largas.** Según el desarrollador, allí la transcripción es muy lenta.
+- ¿Qué formatos de audio y vídeo admite Aiko?
+- Cualquier formato que reproduzcan macOS e iOS, como m4a, wav, mp3, mp4 y mov. Según el desarrollador, los archivos ogg, como las notas de voz de Telegram, deben convertirse antes.
+- ¿Puede Aiko resumir una transcripción?
+- Por sí sola no. El desarrollador propone un atajo que envía el texto a Apple Intelligence, o las Herramientas de Escritura en un equipo compatible.
+- ¿Por qué usar Aiko en lugar de la transcripción integrada en iOS y macOS?
+- El desarrollador recomienda la función de Apple si te basta. Aiko añade unos 100 idiomas, cualquier archivo de audio o vídeo y exportación a subtítulos, JSON y CSV.
+- ¿Qué Mac necesito para Aiko?
+- Según el desarrollador, el modelo grande necesita un Mac con Apple silicon y al menos 16 GB de RAM, y en los Mac Intel la transcripción es muy lenta.
+- Las advertencias son los requisitos y el alcance: sistema 26.6 o posterior, 16 GB de RAM en Apple silicon para el modelo grande del Mac, código cerrado con una política de privacidad muy breve, sin transcripción en directo, sin etiquetas de hablante y sin edición. Haz la prueba antes de comprar.
+- [Reseña de MacWhisper](/es/power-local-llm/macwhisper-review) — una app de transcripción con más funciones.
+- Análise do Aiko: transcrição Whisper no aparelho para Mac e iPhone, R$ 149,90 em compra única. Exige sistema 26.6 ou mais recente; não testado.
+- **O Aiko é um app de transcrição de código fechado para Mac, iPhone, iPad e visionOS que executa o modelo Whisper da OpenAI no aparelho, de modo que o áudio não é enviado para ser transcrito, e custa R$ 149,90 em compra única na App Store do Brasil.** A política de privacidade diz que nenhum dado é 
+- Provavelmente, se o seu aparelho Apple roda a versão 26.6 e você quer transcrições de gravações sem assinatura nem envio de arquivos. Verifique antes quatro pontos: o requisito de sistema, que o modelo grande no Mac precisa de Apple silicon com 16 GB de RAM, que ele não transcreve ao vivo e que não 
+- O Aiko é um app pago só para Apple que transcreve gravações no aparelho com o OpenAI Whisper, e a versão atual exige sistema 26.6 ou posterior.
+- Manutenção: a versão 1.11.1, de correção de bugs, saiu em 2 de novembro de 2026, depois da 1.11.0 de 27 de junho de 2026.
+- Tamanho e requisitos: cerca de 1,84 GB no iPhone e iPad e 2,87 GB no Mac; sistema 26.6 ou posterior e, no iPhone, chip A12 Bionic ou mais novo.
+- Privacidade: a política é muito curta, indica Sindre Sorhus, na Noruega, como responsável, e o código não pode ser inspecionado.
+- Maturidade: à venda desde março de 2023, com nota 4,7 em 348 avaliações na App Store dos EUA.
+- O Aiko 1.11.1 exige macOS, iOS ou visionOS 26.6 ou posterior. Confira a versão do seu sistema e use o teste grátis antes de pagar.
+- O desenvolvedor informa macOS, iOS ou visionOS 26.6 ou posterior para a versão atual, inclusive no teste. Não há versão listada para Windows ou Android.
+- Roda em Mac Intel, muito lento
+- **Exportação.** Texto com ou sem marcação de tempo, legendas SRT e WebVTT, JSON e CSV, além de uma lista de substituição de palavras para nomes e erros recorrentes.
+- **Segundo o site do desenvolvedor, o app de Mac usa o Whisper large v2 e o de iPhone o modelo medium ou small, conforme a memória disponível.** Ele diz que o large v3 era pior que o v2 em casos demais e que voltou atrás; a descrição na App Store ainda cita o large v3 para macOS. Também afirma que ne
+- As perguntas frequentes dizem que o modelo grande no Mac precisa de Apple silicon com pelo menos 16 GB de RAM e que a transcrição em Mac Intel é muito lenta. O download tem cerca de 2,87 GB no Mac e 1,84 GB no iPhone e iPad. O app prioriza a precisão; um redator do Lifehacker relatou meia hora de áu
+- **A política de privacidade diz: "No data or personal information is collected by this app."** Ela também indica Sindre Sorhus, da Noruega, como responsável. O site acrescenta que a transcrição roda no aparelho e que o áudio não é enviado. A política tem poucas frases, não mostra data e não trata de
+- O código não é aberto, então essas afirmações não podem ser inspecionadas, e o PromptQuorum não examinou o tráfego de rede. Para parágrafos ou pontuação, o site sugere as Ferramentas de Escrita da Apple, ou o ChatGPT, avisando que nesse caso o texto sai do aparelho.
+- Estas são as ferramentas de voz para texto mais próximas do diretório: uma concorrente com mais recursos, um app para iPhone e Mac com identificação de falantes e um app de desktop gratuito e de código aberto.
+- Falantes, mais modelos, nuvem opcional
+- **Aparelhos com sistema anterior à versão 26.6.** A versão atual e o teste o exigem.
+- **Donos de Mac Intel com gravações longas.** Segundo o desenvolvedor, a transcrição ali é muito lenta.
+- Quais formatos de áudio e vídeo o Aiko aceita?
+- Qualquer formato que o macOS e o iOS reproduzam, como m4a, wav, mp3, mp4 e mov. Segundo o desenvolvedor, arquivos ogg, como áudios do Telegram, precisam ser convertidos antes.
+- O Aiko consegue resumir uma transcrição?
+- Sozinho, não. O desenvolvedor sugere um atalho que envia o texto ao Apple Intelligence, ou as Ferramentas de Escrita em um aparelho compatível.
+- Por que usar o Aiko em vez da transcrição nativa do iOS e do macOS?
+- O próprio desenvolvedor recomenda o recurso da Apple se ele bastar. O Aiko acrescenta cerca de 100 idiomas, qualquer arquivo de áudio ou vídeo e exportação em legendas, JSON e CSV.
+- De que Mac preciso para usar o Aiko?
+- Segundo o desenvolvedor, o modelo grande precisa de um Mac com Apple silicon e pelo menos 16 GB de RAM, e em Macs Intel a transcrição é muito lenta.
+- As ressalvas são requisitos e escopo: sistema 26.6 ou posterior, 16 GB de RAM em Apple silicon para o modelo grande no Mac, código fechado com uma política de privacidade muito curta, sem transcrição ao vivo, sem identificação de falantes e sem edição. Use o teste antes de comprar.
+- [Análise do MacWhisper](/pt/power-local-llm/macwhisper-review) — um app de transcrição com mais recursos.
+- مراجعة Aiko: تطبيق Whisper لتحويل الكلام إلى نص على الجهاز لأجهزة Mac وiPhone بسعر 24 دولارًا لمرة واحدة، ويتطلب نظام 26.6 أو أحدث ولم يُختبر عمليًا.
+- **Aiko تطبيق مغلق المصدر لتحويل الكلام إلى نص على أجهزة Mac وiPhone وiPad وvisionOS، ويشغّل نموذج Whisper من OpenAI على الجهاز فلا يُرفع الصوت من أجل التحويل، ويكلّف 24 دولارًا لمرة واحدة في App Store الأمريكي.** وتقول سياسة الخصوصية إنه لا تُجمع أي بيانات. أحدث إصدار هو 1.11.1 الصادر في 2 نوفمبر 20
+- على الأرجح نعم، إذا كان جهاز Apple لديك يشغّل الإصدار 26.6 وتريد نصوصًا للتسجيلات دون اشتراك أو رفع للملفات. تحقق أولًا من أربعة أمور: متطلب النظام، وأن النموذج الكبير على Mac يحتاج إلى Apple silicon وذاكرة 16 GB، وأنه لا يحوّل الكلام مباشرة أثناء التسجيل، ولا يميّز المتحدثين.
+- Aiko تطبيق مدفوع لأجهزة Apple فقط يحوّل التسجيلات إلى نص على الجهاز باستخدام OpenAI Whisper، ويتطلب إصداره الحالي نظام 26.6 أو أحدث.
+- الصيانة: صدر الإصدار 1.11.1 لإصلاح الأخطاء في 2 نوفمبر 2026، بعد الإصدار 1.11.0 في 27 يونيو 2026.
+- الحجم والمتطلبات: نحو 1.84 GB على iPhone وiPad و2.87 GB على Mac؛ نظام بالإصدار 26.6 أو أحدث، وشريحة A12 Bionic أو أحدث على iPhone.
+- الخصوصية: السياسة قصيرة جدًا، وتذكر Sindre Sorhus في النرويج مسؤولًا، ولا يمكن فحص الشيفرة.
+- النضج: يُباع منذ مارس 2023، بتقييم 4.7 من 348 تقييمًا في App Store الأمريكي.
+- يتطلب Aiko 1.11.1 نظام macOS أو iOS أو visionOS بالإصدار 26.6 أو أحدث. تحقق من إصدار نظامك واستخدم التجربة المجانية قبل الدفع.
+- يذكر المطوّر أن النسخة الحالية، بما فيها التجريبية، تتطلب macOS أو iOS أو visionOS بالإصدار 26.6 أو أحدث. ولا تُذكر نسخة لنظام Windows أو Android.
+- يعمل على Mac بمعالج Intel ببطء شديد
+- **التصدير.** نص عادي أو بطوابع زمنية، وترجمات SRT وWebVTT، وJSON وCSV، مع قائمة استبدال كلمات للأسماء والأخطاء المتكررة.
+- **يقول موقع المطوّر إن تطبيق Mac يستخدم Whisper large v2، ويستخدم تطبيق iPhone النموذج medium أو small بحسب الذاكرة المتاحة.** ويقول إن large v3 كان أسوأ من v2 في حالات كثيرة فعاد إلى v2؛ أما وصف App Store فما زال يذكر large v3 لنظام macOS. ويقول أيضًا إنه لا يوجد iPhone قوي بما يكفي للنموذج الكبير.
+- تقول الأسئلة الشائعة إن النموذج الكبير على Mac يحتاج إلى Apple silicon وذاكرة لا تقل عن 16 GB، وإن التحويل على Mac بمعالج Intel بطيء جدًا. حجم التنزيل نحو 2.87 GB على Mac و1.84 GB على iPhone وiPad. ويفضّل التطبيق الدقة على السرعة؛ وذكر كاتب في Lifehacker أنه عالج نصف ساعة من الصوت في دقائق. ولم تختب
+- **تقول سياسة الخصوصية: "No data or personal information is collected by this app."** وتذكر أيضًا أن المسؤول هو Sindre Sorhus من النرويج. ويضيف الموقع أن التحويل يجري على الجهاز ولا يُرفع الصوت. السياسة بضع جمل فقط، ولا تحمل تاريخًا، ولا تتناول التحليلات أو تقارير الأعطال أو الوصول إلى الشبكة.
+- الشيفرة غير مفتوحة، لذا لا يمكن فحص هذه الأقوال، ولم تفحص PromptQuorum حركة الشبكة. ولتقسيم الفقرات أو الترقيم يقترح الموقع أدوات الكتابة من Apple، أو ChatGPT، مع التنبيه إلى أن النص يغادر جهازك عندئذ.
+- هذه أقرب أدوات تحويل الكلام إلى نص في الدليل: منافس أغنى بالميزات، وتطبيق لـ iPhone وMac مع تمييز المتحدثين، وتطبيق مكتبي مجاني مفتوح المصدر.
+- تمييز المتحدثين ونماذج أكثر وسحابة اختيارية
+- **الأجهزة التي يقل إصدار نظامها عن 26.6.** يتطلبه الإصدار الحالي والتجريبي.
+- **أصحاب Mac بمعالج Intel ذوو التسجيلات الطويلة.** يقول المطوّر إن التحويل هناك بطيء جدًا.
+- ما صيغ الصوت والفيديو التي يقبلها Aiko؟
+- أي صيغة يشغّلها macOS وiOS، مثل m4a وwav وmp3 وmp4 وmov. ويقول المطوّر إن ملفات ogg، مثل رسائل Telegram الصوتية، تحتاج إلى تحويل أولًا.
+- هل يستطيع Aiko تلخيص النص؟
+- ليس بمفرده. يقترح المطوّر اختصارًا يمرر النص إلى Apple Intelligence، أو أدوات الكتابة على الأجهزة المدعومة.
+- لماذا Aiko بدلًا من التحويل المدمج في iOS وmacOS؟
+- ينصح المطوّر بأداة Apple المدمجة إن كانت تكفيك. ويضيف Aiko نحو 100 لغة، وأي ملف صوت أو فيديو، والتصدير إلى ترجمات وJSON وCSV.
+- ما جهاز Mac الذي أحتاج إليه لتشغيل Aiko؟
+- يقول المطوّر إن النموذج الكبير يحتاج إلى Mac بشريحة Apple silicon وذاكرة لا تقل عن 16 GB، وإن التحويل على أجهزة Intel بطيء جدًا.
+- التحفظات تخص المتطلبات والنطاق: نظام بالإصدار 26.6 أو أحدث، وذاكرة 16 GB على Apple silicon للنموذج الكبير على Mac، ومصدر مغلق مع سياسة خصوصية قصيرة جدًا، ولا تحويل مباشر ولا تمييز للمتحدثين ولا تحرير. استخدم التجربة قبل الشراء.
+- [مراجعة MacWhisper](/ar/power-local-llm/macwhisper-review) — تطبيق تحويل بميزات أكثر.
+- Aiko 리뷰: Mac·iPhone·Vision Pro용 기기 내 Whisper 전사 앱. 한국 스토어 39,000원 일회성 결제, OS 26.6 이상 필요. 직접 테스트하지 않았습니다.
+- **Aiko는 Mac, iPhone, iPad, visionOS용 비공개 소스 전사 앱으로, OpenAI의 Whisper 모델을 기기에서 실행하므로 전사를 위해 오디오를 업로드하지 않으며, 한국 App Store에서 39,000원에 한 번 결제하면 됩니다.** 개인정보 처리방침에는 데이터를 수집하지 않는다고 적혀 있습니다. 최신 버전 1.11.1은 2026년 11월 2일에 출시되었고 macOS, iOS, visionOS 26.6 이상이 필요합니다. 이 리뷰는 공개 사이트, 개인정보 처리방침, App Store 페이지에 근거하며 Pr
+- 사용하는 Apple 기기가 26.6 버전을 실행할 수 있고 구독이나 업로드 없이 녹음을 전사하고 싶다면 그럴 가능성이 큽니다. 구매 전에 네 가지를 확인하십시오. 필요한 OS 버전, Mac의 큰 모델에는 Apple 실리콘과 16GB RAM이 필요하다는 점, 실시간 전사를 하지 않는다는 점, 화자를 구분하지 않는다는 점입니다.
+- Aiko는 OpenAI Whisper로 녹음을 기기 안에서 전사하는 Apple 전용 유료 앱이며, 현재 버전에는 OS 26.6 이상이 필요합니다.
+- 유지보수: 버그 수정 버전인 1.11.1이 2026년 11월 2일에 나왔고, 그 전 1.11.0은 2026년 6월 27일에 나왔습니다.
+- 용량과 요구 사항: iPhone과 iPad에서 약 1.84GB, Mac에서 약 2.87GB이며, OS 26.6 이상과 iPhone의 경우 A12 Bionic 이상의 칩이 필요합니다.
+- 개인정보 보호: 방침은 매우 짧고 노르웨이의 Sindre Sorhus를 책임자로 명시하며, 코드는 검증할 수 없습니다.
+- 성숙도: 2023년 3월부터 판매되었고 미국 App Store 평점 348개에서 평균 4.7입니다.
+- Aiko 1.11.1에는 macOS, iOS, visionOS 26.6 이상이 필요합니다. 결제하기 전에 OS 버전을 확인하고 무료 체험판을 사용하십시오.
+- 개발자는 체험판을 포함한 현재 버전에 macOS, iOS, visionOS 26.6 이상이 필요하다고 밝힙니다. Windows나 Android 버전은 안내되어 있지 않습니다.
+- **내보내기.** 일반 텍스트나 타임스탬프 텍스트, SRT·WebVTT 자막, JSON, CSV를 지원하며, 이름과 반복 오류를 위한 단어 치환 목록이 있습니다.
+- **개발자 사이트에 따르면 Mac 앱은 Whisper large v2를, iPhone 앱은 사용 가능한 메모리에 따라 medium 또는 small 모델을 사용합니다.** large v3가 너무 많은 경우에서 v2보다 나빠 되돌렸다고 설명하지만, App Store 설명에는 여전히 macOS는 large v3라고 적혀 있습니다. 큰 모델을 실행할 만큼 강력한 iPhone은 없다고도 말합니다.
+- FAQ에 따르면 Mac의 큰 모델에는 RAM 16GB 이상의 Apple 실리콘이 필요하고, Intel Mac에서는 전사가 매우 느립니다. 다운로드 용량은 Mac에서 약 2.87GB, iPhone과 iPad에서 약 1.84GB입니다. 앱은 속도보다 정확도를 우선하며, Lifehacker의 한 필자는 30분 분량을 몇 분 만에 처리했다고 전했습니다. PromptQuorum은 속도와 정확도를 테스트하지 않았습니다.
+- **개인정보 처리방침에는 "No data or personal information is collected by this app."이라고 적혀 있습니다.** 책임자로 노르웨이의 Sindre Sorhus도 명시합니다. 사이트는 전사가 기기에서 실행되며 오디오는 업로드되지 않는다고 덧붙입니다. 방침은 몇 문장뿐이고 날짜가 없으며, 분석, 충돌 보고서, 네트워크 접속은 다루지 않습니다.
+- 코드가 공개되어 있지 않아 이런 진술은 검증할 수 없고, PromptQuorum은 네트워크 트래픽을 조사하지 않았습니다. 문단 나누기나 문장 부호에는 사이트가 Apple의 글쓰기 도구를, 대안으로 ChatGPT를 제안하며, 후자는 텍스트가 기기 밖으로 나간다고 밝힙니다.
+- 디렉터리에서 가장 가까운 음성 인식 도구는 기능이 더 많은 경쟁 앱, 화자 구분이 있는 iPhone·Mac 앱, 무료 오픈 소스 데스크톱 앱입니다.
+- **OS 26.6 미만 기기.** 현재 버전과 체험판에 필요합니다.
+- **긴 녹음을 다루는 Intel Mac 사용자.** 개발자에 따르면 전사가 매우 느립니다.
+- Aiko는 어떤 오디오·동영상 형식을 지원합니까?
+- m4a, wav, mp3, mp4, mov처럼 macOS와 iOS가 재생하는 형식을 지원합니다. 개발자에 따르면 Telegram 음성 메시지 같은 ogg 파일은 먼저 변환해야 합니다.
+- 앱 자체로는 불가능합니다. 개발자는 텍스트를 Apple Intelligence에 넘기는 단축어나 지원 기기의 글쓰기 도구를 안내합니다.
+- iOS와 macOS의 기본 전사 대신 Aiko를 쓰는 이유는 무엇입니까?
+- 개발자도 기본 기능으로 충분하면 그것을 쓰라고 권합니다. Aiko는 약 100개 언어, 모든 오디오·동영상 파일, 자막·JSON·CSV 내보내기를 더합니다.
+- 개발자에 따르면 큰 모델에는 RAM 16GB 이상의 Apple 실리콘 Mac이 필요하며, Intel Mac에서는 전사가 매우 느립니다.
+- 주의할 점은 요구 사항과 기능 범위입니다. OS 26.6 이상이 필요하고, Mac의 큰 모델에는 Apple 실리콘과 16GB RAM이 필요합니다. 비공개 소스이며 개인정보 처리방침이 매우 짧고, 실시간 전사, 화자 구분, 편집이 없습니다. 구매 전에 체험판을 사용하십시오.
+- [MacWhisper 리뷰](/ko/power-local-llm/macwhisper-review) — 기능이 더 많은 전사 앱.
+
+## 2026-12-13 (vs origin/main)
+- Aiko review: $24 one-time Whisper transcription app for Mac, iPhone and Vision Pro that runs on the device. Needs OS 26.6 or later. Not hands-on tested.
+- **Aiko is a closed-source transcription app for Mac, iPhone, iPad and visionOS that runs OpenAI\'s Whisper model on the device, so audio is not uploaded for transcription, and it costs $24 once on the App Store.** Its privacy policy says no data is collected. The newest version is 1.11.1, released o
+- Probably, if you own an Apple device that can run version 26.6 and want transcripts of recordings without a subscription or an upload. Check four things first: the system requirement, that large-model transcription on Mac needs Apple silicon with 16 GB of RAM, that it does not transcribe live, and t
+- Aiko is a paid Apple-only app that transcribes recordings on the device with OpenAI Whisper, and the current version needs system version 26.6 or later.
+- Maintenance: version 1.11.1, a bug-fix release, came out on 2 November 2026, after 1.11.0 on 27 June 2026.
+- Size and requirements: about 1.84 GB on iPhone and iPad and 2.87 GB on Mac; system version 26.6 or later, and an A12 Bionic chip or newer on iPhone.
+- Privacy: the policy is very short, names Sindre Sorhus in Norway as responsible, and the code cannot be inspected.
+- Maturity: on sale since March 2023, rated 4.7 from 348 ratings in the US App Store.
+- Aiko 1.11.1 requires macOS, iOS or visionOS 26.6 or later. Check your system version and use the free trial before you pay.
+- The developer states macOS, iOS or visionOS 26.6 or later for the current version, including the trial. No Windows or Android version is listed.
+- Intel Macs run it, very slowly
+- **Export.** Plain or timestamped text, SRT and WebVTT subtitles, JSON and CSV, plus a word-replacement list for names and recurring mistakes.
+- **The developer\'s website says the Mac app uses Whisper large v2 while on iPhone it runs medium or small, chosen by how much memory is free.** The developer says Whisper large v3 was worse than v2 in too many cases, so he reverted it; the App Store description still mentions large v3 for macOS. He 
+- The FAQ says the large model on Mac needs Apple silicon with at least 16 GB of RAM, and that transcription on an Intel Mac is very slow. The download is about 2.87 GB on Mac and 1.84 GB on iPhone and iPad. The app favours accuracy over speed; a Lifehacker writer reported half an hour of audio in a f
+- **The privacy policy says: "No data or personal information is collected by this app."** It also names Sindre Sorhus, Norway, as responsible. The website adds that transcription runs on the device and audio is not uploaded. The policy is only a few sentences long, shows no date and does not discuss 
+- The code is not open, so these statements cannot be inspected, and PromptQuorum has not examined network traffic. For paragraphs or punctuation, the website suggests Apple Writing Tools, with ChatGPT as an alternative; it notes that text then leaves your device.
+- These are the closest speech-to-text tools in the directory: a feature-richer rival, an iPhone-and-Mac app with speaker labels, and a free open-source desktop app.
+- Speaker labels, more models, optional cloud
+- **Devices below system version 26.6.** The current version and the trial require it.
+- **Intel Mac owners with long recordings.** The developer says transcription is very slow there.
+- Which audio and video formats does Aiko accept?
+- Any format macOS and iOS can play, such as m4a, wav, mp3, mp4 and mov. The developer says ogg files, for example Telegram voice notes, must be converted first.
+- Can Aiko summarize a transcript?
+- Not on its own. The developer suggests a Shortcuts workflow that passes the text to Apple Intelligence, or Writing Tools on a supported device.
+- Why use Aiko instead of the transcription built into iOS and macOS?
+- The developer advises using Apple\'s built-in tool if it covers your needs. Aiko adds about 100 languages, any audio or video file and export to subtitles, JSON and CSV.
+- Which Mac do I need for Aiko?
+- The developer says the large model needs an Apple silicon Mac with at least 16 GB of RAM, and that transcription on Intel Macs is very slow.
+- The caveats are requirements and scope: system version 26.6 or later, 16 GB of RAM on Apple silicon for the large Mac model, closed source with a very short privacy policy, no live transcription, no speaker labels and no editing. Use the trial before you buy.
+- [MacWhisper Review](/power-local-llm/macwhisper-review) — a transcription app with more features.
+- Aiko Rezension: Whisper-Transkription auf dem Gerät für Mac, iPhone und Vision Pro, einmalig 29 €. Benötigt System 26.6 oder neuer; nicht getestet.
+- **Aiko ist eine nicht quelloffene Transkriptions-App für Mac, iPhone, iPad und visionOS, die OpenAIs Whisper-Modell auf dem Gerät ausführt, sodass Audio zur Transkription nicht hochgeladen wird, und im deutschen App Store einmalig 29 € kostet.** Laut Datenschutzerklärung werden keine Daten erhoben. 
+- Wahrscheinlich, wenn Ihr Apple-Gerät Version 26.6 ausführen kann und Sie Transkripte von Aufnahmen ohne Abo und ohne Upload wünschen. Prüfen Sie vorher vier Dinge: die Systemvoraussetzung, dass das große Modell auf dem Mac Apple Silicon mit 16 GB RAM braucht, dass die App nicht live transkribiert un
+- Aiko ist eine kostenpflichtige App nur für Apple-Geräte, die Aufnahmen mit OpenAI Whisper auf dem Gerät transkribiert; die aktuelle Version benötigt Systemversion 26.6 oder neuer.
+- Pflege: Version 1.11.1, eine Fehlerkorrektur, erschien am 2. November 2026, nach 1.11.0 am 27. Juni 2026.
+- Größe und Voraussetzungen: etwa 1,84 GB auf iPhone und iPad, 2,87 GB auf dem Mac; Systemversion 26.6 oder neuer, auf dem iPhone mindestens ein A12-Bionic-Chip.
+- Datenschutz: Die Erklärung ist sehr kurz, nennt Sindre Sorhus in Norwegen als verantwortlich, und der Code lässt sich nicht prüfen.
+- Reife: seit März 2023 im Verkauf, im US-App-Store mit 4,7 aus 348 Bewertungen.
+- Aiko 1.11.1 benötigt macOS, iOS oder visionOS 26.6 oder neuer. Prüfen Sie Ihre Systemversion und nutzen Sie die kostenlose Testphase, bevor Sie zahlen.
+- Der Entwickler nennt für die aktuelle Version, auch in der Testphase, macOS, iOS oder visionOS 26.6 oder neuer. Eine Windows- oder Android-Version ist nicht aufgeführt.
+- Läuft auf Intel-Macs, sehr langsam
+- **Export.** Text mit oder ohne Zeitstempel, SRT- und WebVTT-Untertitel, JSON und CSV sowie eine Wortersetzungsliste für Namen und wiederkehrende Fehler.
+- **Laut Website des Entwicklers nutzt die Mac-App Whisper large v2 und die iPhone-App je nach Speicher das Modell medium oder small.** Er schreibt, Whisper large v3 sei in zu vielen Fällen schlechter als v2 gewesen, daher habe er es zurückgenommen; die App-Store-Beschreibung nennt für macOS noch larg
+- Laut FAQ braucht das große Modell auf dem Mac Apple Silicon mit mindestens 16 GB RAM, und auf Intel-Macs ist die Transkription sehr langsam. Der Download ist etwa 2,87 GB (Mac) und 1,84 GB (iPhone und iPad) groß. Die App bevorzugt Genauigkeit vor Tempo; ein Lifehacker-Autor berichtete von einer halb
+- **Die Datenschutzerklärung sagt: „No data or personal information is collected by this app."** Sie nennt zudem Sindre Sorhus, Norwegen, als verantwortlich. Die Website ergänzt, dass die Transkription auf dem Gerät läuft und Audio nicht hochgeladen wird. Die Erklärung umfasst nur wenige Sätze, zeigt 
+- Der Code ist nicht offen, daher lassen sich diese Aussagen nicht prüfen, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Für Absätze oder Zeichensetzung schlägt die Website Apples Schreibwerkzeuge vor, alternativ ChatGPT; dabei verlässt der Text laut Website Ihr Gerät.
+- Das sind die ähnlichsten Spracherkennungs-Werkzeuge im Verzeichnis: eine funktionsreichere Alternative, eine iPhone-und-Mac-App mit Sprecherzuordnung und eine kostenlose Open-Source-Desktop-App.
+- Sprecherzuordnung, mehr Modelle, Cloud optional
+- **Geräte unter Systemversion 26.6.** Die aktuelle Version und die Testphase setzen sie voraus.
+- **Intel-Mac-Besitzer mit langen Aufnahmen.** Laut Entwickler ist die Transkription dort sehr langsam.
+- Welche Audio- und Videoformate akzeptiert Aiko?
+- Alle Formate, die macOS und iOS abspielen, etwa m4a, wav, mp3, mp4 und mov. Laut Entwickler müssen ogg-Dateien, zum Beispiel Telegram-Sprachnachrichten, vorher umgewandelt werden.
+- Kann Aiko ein Transkript zusammenfassen?
+- Nicht selbst. Der Entwickler schlägt einen Kurzbefehl vor, der den Text an Apple Intelligence übergibt, oder die Schreibwerkzeuge auf unterstützten Geräten.
+- Warum Aiko statt der Transkription in iOS und macOS nutzen?
+- Der Entwickler rät selbst zu Apples Funktion, wenn sie reicht. Aiko bietet zusätzlich rund 100 Sprachen, beliebige Audio- und Videodateien und den Export als Untertitel, JSON und CSV.
+- Welchen Mac brauche ich für Aiko?
+- Laut Entwickler benötigt das große Modell einen Mac mit Apple Silicon und mindestens 16 GB RAM; auf Intel-Macs ist die Transkription sehr langsam.
+- Die Einschränkungen betreffen Voraussetzungen und Umfang: Systemversion 26.6 oder neuer, 16 GB RAM mit Apple Silicon für das große Mac-Modell, nicht quelloffen mit sehr kurzer Datenschutzerklärung, keine Live-Transkription, keine Sprecherzuordnung und keine Bearbeitung. Nutzen Sie die Testphase vor 
+- [MacWhisper Rezension](/de/power-local-llm/macwhisper-review) — eine Transkriptions-App mit mehr Funktionen.
+- Test d\'Aiko : transcription Whisper sur l\'appareil pour Mac et iPhone, 29 € en achat unique. Exige un système 26.6 ou plus récent ; non testée.
+- **Aiko est une application de transcription propriétaire pour Mac, iPhone, iPad et visionOS qui exécute le modèle Whisper d\'OpenAI sur l\'appareil, de sorte que l\'audio n\'est pas envoyé pour être transcrit, et elle coûte 29 € en achat unique sur l\'App Store français.** Sa politique de confidenti
+- Probablement, si votre appareil Apple peut exécuter la version 26.6 et que vous voulez des transcriptions d\'enregistrements sans abonnement ni envoi de fichiers. Vérifiez d\'abord quatre points : la version système requise, le fait que le grand modèle sur Mac exige une puce Apple et 16 Go de RAM, l
+- Aiko est une app payante réservée à Apple qui transcrit des enregistrements sur l\'appareil avec OpenAI Whisper ; la version actuelle exige un système 26.6 ou plus récent.
+- Maintenance : la version 1.11.1, un correctif, date du 2 novembre 2026, après la 1.11.0 du 27 juin 2026.
+- Taille et prérequis : environ 1,84 Go sur iPhone et iPad et 2,87 Go sur Mac ; système 26.6 ou ultérieur, et puce A12 Bionic ou plus récente sur iPhone.
+- Confidentialité : la politique est très courte, désigne Sindre Sorhus, en Norvège, comme responsable, et le code ne peut pas être inspecté.
+- Maturité : en vente depuis mars 2023, notée 4,7 sur 348 évaluations dans l\'App Store américain.
+- Aiko 1.11.1 exige macOS, iOS ou visionOS 26.6 ou ultérieur. Vérifiez votre version système et utilisez l\'essai gratuit avant de payer.
+- Le développeur indique macOS, iOS ou visionOS 26.6 ou ultérieur pour la version actuelle, essai compris. Aucune version Windows ni Android n\'est mentionnée.
+- Tourne sur Mac Intel, très lentement
+- **Export.** Texte avec ou sans horodatage, sous-titres SRT et WebVTT, JSON et CSV, plus une liste de remplacement de mots pour les noms et les erreurs récurrentes.
+- **D\'après le site du développeur, l\'app Mac utilise Whisper large v2 et l\'app iPhone le modèle medium ou small, selon la mémoire disponible.** Il explique que large v3 était moins bon que la v2 dans trop de cas et qu\'il est revenu en arrière ; la description App Store mentionne encore large v3 p
+- La FAQ indique que le grand modèle sur Mac exige une puce Apple avec au moins 16 Go de RAM, et que la transcription est très lente sur un Mac Intel. Le téléchargement pèse environ 2,87 Go sur Mac et 1,84 Go sur iPhone et iPad. L\'app privilégie la précision ; un rédacteur de Lifehacker a signalé une
+- **La politique de confidentialité indique : « No data or personal information is collected by this app. »** Elle désigne aussi Sindre Sorhus, en Norvège, comme responsable. Le site ajoute que la transcription s\'exécute sur l\'appareil et que l\'audio n\'est pas envoyé. La politique ne compte que qu
+- Le code n\'est pas ouvert, ces déclarations ne peuvent donc pas être inspectées, et PromptQuorum n\'a pas examiné le trafic réseau. Pour les paragraphes ou la ponctuation, le site propose les outils d\'écriture d\'Apple, ou ChatGPT, en précisant que le texte quitte alors votre appareil.
+- Ce sont les outils de reconnaissance vocale les plus proches du répertoire : un concurrent plus complet, une app iPhone et Mac avec étiquettes de locuteurs, et une app de bureau open source gratuite.
+- Locuteurs, plus de modèles, cloud en option
+- **Les appareils sous un système antérieur à la version 26.6.** La version actuelle et l\'essai l\'exigent.
+- **Les propriétaires de Mac Intel avec de longs enregistrements.** Selon le développeur, la transcription y est très lente.
+- Quels formats audio et vidéo Aiko accepte-t-elle ?
+- Tout format lu par macOS et iOS, comme m4a, wav, mp3, mp4 et mov. Selon le développeur, les fichiers ogg, par exemple les messages vocaux Telegram, doivent d\'abord être convertis.
+- Aiko peut-elle résumer une transcription ?
+- Pas d\'elle-même. Le développeur propose un raccourci qui transmet le texte à Apple Intelligence, ou les outils d\'écriture sur un appareil compatible.
+- Pourquoi Aiko plutôt que la transcription intégrée à iOS et macOS ?
+- Le développeur conseille l\'outil d\'Apple s\'il vous suffit. Aiko ajoute environ 100 langues, tout fichier audio ou vidéo et l\'export en sous-titres, JSON et CSV.
+- Quel Mac faut-il pour Aiko ?
+- Selon le développeur, le grand modèle exige un Mac à puce Apple avec au moins 16 Go de RAM, et la transcription est très lente sur les Mac Intel.
+- Les réserves concernent les prérequis et le périmètre : système 26.6 ou ultérieur, 16 Go de RAM sur puce Apple pour le grand modèle Mac, code fermé avec une politique de confidentialité très courte, pas de transcription en direct, pas d\'étiquettes de locuteurs et pas d\'édition. Faites l\'essai ava
+- [Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — l'app de transcription plus complète.
+- Aikoのレビュー：Mac・iPhone・Vision Pro向け、端末内で動くWhisper文字起こしアプリ。日本のストアで4,000円の買い切り。OS 26.6以降が必要。実機未検証。
+- **Aikoは、Mac・iPhone・iPad・visionOS向けのクローズドソースの文字起こしアプリで、OpenAIのWhisperモデルを端末内で実行するため、文字起こしのために音声がアップロードされることはありません。日本のApp Storeでは4,000円の買い切りです。** プライバシーポリシーには、データは収集されないと記載されています。最新版は2026年11月2日公開のバージョン1.11.1で、macOS、iOS、visionOSの26.6以降が必要です。このレビューは公式サイト、プライバシーポリシー、App Storeの掲載内容に基づいており、PromptQuorumは実機で
+- お使いのApple製品がバージョン26.6を実行でき、サブスクやアップロードなしで録音を文字起こししたい方には、おそらく向いています。購入前に4点を確認してください。必要なOSバージョン、Macで大型モデルを使うにはAppleシリコンと16GBのRAMが必要なこと、ライブ文字起こしに非対応なこと、話者ラベルがないことです。
+- Aikoは、OpenAIのWhisperで録音を端末内で文字起こしするApple専用の有料アプリで、現行版にはOS 26.6以降が必要です。
+- メンテナンス：不具合修正版のバージョン1.11.1が2026年11月2日に公開されました。その前の1.11.0は2026年6月27日です。
+- サイズと要件：iPhoneとiPadで約1.84GB、Macで約2.87GB。OS 26.6以降で、iPhoneはA12 Bionic以降のチップが必要です。
+- プライバシー：ポリシーはごく短く、ノルウェーのSindre Sorhus氏を責任者としており、コードは検証できません。
+- 成熟度：2023年3月から販売されており、米国App Storeの348件の評価で平均4.7です。
+- Aiko 1.11.1にはmacOS、iOS、visionOSの26.6以降が必要です。お使いのOSバージョンを確認し、支払う前に無料体験版をお試しください。
+- 開発者は、現行版（体験版を含む）にはmacOS、iOS、visionOSの26.6以降が必要としています。WindowsやAndroid版の記載はありません。
+- **書き出し。** テキスト（タイムスタンプ付きも可）、SRT・WebVTT字幕、JSON、CSVに加え、固有名詞やよくある誤りを直す単語置換リストがあります。
+- **開発者のサイトによると、Mac版はWhisper large v2、iPhone版は利用可能なメモリに応じてmediumまたはsmallモデルを使います。** Whisper large v3は多くの場合v2より劣っていたため元に戻したと説明していますが、App Storeの説明文には今もmacOSはlarge v3と書かれています。大型モデルを動かせるiPhoneはないとも述べています。
+- FAQによると、Macの大型モデルには16GB以上のRAMを積んだAppleシリコンが必要で、Intel Macでの文字起こしは非常に遅くなります。ダウンロードサイズはMacで約2.87GB、iPhoneとiPadで約1.84GBです。速度より精度を重視しており、Lifehackerの記者は30分の音声が数分で処理できたと伝えています。PromptQuorumは速度も精度も検証していません。
+- **プライバシーポリシーには「No data or personal information is collected by this app.」とあります。** 責任者としてノルウェーのSindre Sorhus氏の名前も記載されています。サイトでは、文字起こしは端末内で実行され、音声はアップロードされないと説明しています。ポリシーは数文のみで日付がなく、分析、クラッシュレポート、ネットワークアクセスには触れていません。
+- コードは公開されていないため、これらの記述は検証できず、PromptQuorumはネットワーク通信を調べていません。段落分けや句読点の補正には、サイトはAppleの作文ツールを提案し、代わりにChatGPTも使えるが、その場合テキストは端末の外に出ると記しています。
+- ディレクトリ内で最も近い音声認識ツールは、より多機能な競合アプリ、話者ラベル付きのiPhone・Mac向けアプリ、無料のオープンソースのデスクトップアプリです。
+- **OS 26.6未満の端末。** 現行版と体験版はOS 26.6以降を必要とします。
+- **長い録音を扱うIntel Macのユーザー。** 開発者によると、Intel Macでは非常に遅くなります。
+- m4a、wav、mp3、mp4、movなど、macOSとiOSが扱える形式です。開発者によると、Telegramのボイスメッセージなどのogg形式は先に変換が必要です。
+- アプリ単体ではできません。開発者は、テキストをApple Intelligenceに渡すショートカットか、対応端末の作文ツールを案内しています。
+- iOSやmacOS標準の文字起こしではなくAikoを使う理由は？
+- 開発者自身、標準機能で足りるならそれを使うよう勧めています。Aikoは約100言語、任意の音声・動画ファイル、字幕・JSON・CSVでの書き出しに対応します。
+- 開発者によると、大型モデルには16GB以上のRAMを搭載したAppleシリコンのMacが必要で、Intel Macでは文字起こしが非常に遅くなります。
+- 注意点は要件と機能の範囲です。OS 26.6以降が必要で、Macの大型モデルにはAppleシリコンと16GBのRAMが要ります。クローズドソースでプライバシーポリシーはごく短く、ライブ文字起こし・話者ラベル・編集はありません。購入前に体験版をお試しください。
+- [MacWhisperレビュー](/ja/power-local-llm/macwhisper-review) — より多機能な文字起こしアプリ。
+- Aiko评测：适用于Mac、iPhone和Vision Pro的设备端Whisper转录应用，一次性24美元，需要26.6或更高版本系统，未经实测。
+- **Aiko是一款适用于Mac、iPhone、iPad和visionOS的闭源转录应用，在设备上运行OpenAI的Whisper模型，转录时不上传音频，在美国App Store一次性售价24美元。** 其隐私政策称不收集任何数据。最新版本1.11.1发布于2026年11月2日，需要macOS、iOS或visionOS 26.6或更高版本。本评测依据公开官网、隐私政策和App Store页面；PromptQuorum未实际测试该应用。
+- 如果你的Apple设备能运行26.6版本，并且想无需订阅、无需上传地转录录音，那么很可能值得。购买前请先确认四点：系统版本要求；Mac上的大模型需要Apple芯片和16 GB内存；不支持实时转录；不区分说话人。
+- Aiko是一款仅限Apple设备的付费应用，用OpenAI Whisper在设备上转录录音，当前版本需要26.6或更高版本系统。
+- 维护状态：修复错误的1.11.1版本于2026年11月2日发布，上一版1.11.0发布于2026年6月27日。
+- 体积与要求：iPhone和iPad上约1.84 GB，Mac上约2.87 GB；系统版本26.6或更高，iPhone需要A12 Bionic或更新的芯片。
+- 隐私：政策非常简短，写明负责人是位于挪威的Sindre Sorhus，代码无法检查。
+- 成熟度：自2023年3月起销售，美国App Store上348条评分平均4.7。
+- Aiko 1.11.1需要macOS、iOS或visionOS 26.6或更高版本。付费前请确认系统版本，并先使用免费试用。
+- 开发者说明当前版本（含试用版）需要macOS、iOS或visionOS 26.6或更高版本。没有列出Windows或Android版本。
+- **导出。** 支持纯文本或带时间戳的文本、SRT和WebVTT字幕、JSON和CSV，另有用于人名和常见错误的词语替换列表。
+- **开发者官网称，Mac版使用Whisper large v2，iPhone版根据可用内存使用medium或small模型。** 开发者表示large v3在太多情况下比v2差，因此改了回去；但App Store说明中仍写着macOS使用large v3。他还称目前没有iPhone性能强到能运行大模型。
+- 常见问题称，Mac上的大模型需要配备至少16 GB内存的Apple芯片，Intel Mac上的转录非常慢。下载体积在Mac上约2.87 GB，在iPhone和iPad上约1.84 GB。应用优先考虑准确度；一位Lifehacker作者称半小时音频几分钟就处理完了。PromptQuorum未测试速度和准确度。
+- **隐私政策写道：“No data or personal information is collected by this app.”** 政策还写明负责人为挪威的Sindre Sorhus。官网补充说，转录在设备上运行，音频不会上传。该政策只有几句话，未注明日期，也没有谈到数据分析、崩溃报告或网络访问。
+- 代码不开源，因此这些说法无法检查，PromptQuorum也没有检查网络流量。分段或补充标点方面，官网建议使用Apple的写作工具，也可用ChatGPT，但同时说明那样文字会离开你的设备。
+- 目录中最接近的语音转文字工具包括：一款功能更多的竞品、一款带说话人标注的iPhone和Mac应用，以及一款免费的开源桌面应用。
+- **系统版本低于26.6的设备。** 当前版本和试用版都要求26.6。
+- **需要处理长录音的Intel Mac用户。** 开发者称在其上转录非常慢。
+- macOS和iOS支持的格式都可以，例如m4a、wav、mp3、mp4和mov。开发者表示，ogg文件（如Telegram语音消息）需要先转换。
+- 应用本身不能。开发者建议用快捷指令把文字交给Apple Intelligence处理，或在支持的设备上使用写作工具。
+- 为什么不用iOS和macOS自带的转录，而用Aiko？
+- 开发者自己建议：自带功能够用就用自带的。Aiko多出约100种语言、任意音频或视频文件，以及字幕、JSON和CSV导出。
+- 开发者称大模型需要配备至少16 GB内存的Apple芯片Mac，Intel Mac上的转录非常慢。
+- 需要注意的是要求和功能范围：系统版本26.6或更高；Mac大模型需要Apple芯片和16 GB内存；闭源且隐私政策很短；没有实时转录、说话人标注和编辑。购买前请先试用。
+- [MacWhisper评测](/zh/power-local-llm/macwhisper-review) — 功能更多的转录应用。
+- Reseña de Aiko: transcripción Whisper en el dispositivo para Mac, iPhone y Vision Pro, 29 € de pago único. Requiere sistema 26.6 o posterior; no probada.
+- **Aiko es una app de transcripción de código cerrado para Mac, iPhone, iPad y visionOS que ejecuta el modelo Whisper de OpenAI en el dispositivo, de modo que el audio no se sube para transcribirlo, y cuesta 29 € de pago único en la App Store de España.** Su política de privacidad dice que no se reco
+- Probablemente, si tu dispositivo Apple puede ejecutar la versión 26.6 y quieres transcripciones de grabaciones sin suscripción ni subida de archivos. Comprueba antes cuatro cosas: el requisito de sistema, que el modelo grande en el Mac necesita Apple silicon con 16 GB de RAM, que no transcribe en di
+- Aiko es una app de pago solo para Apple que transcribe grabaciones en el dispositivo con OpenAI Whisper, y la versión actual requiere un sistema 26.6 o posterior.
+- Mantenimiento: la versión 1.11.1, de corrección de errores, salió el 2 de noviembre de 2026, tras la 1.11.0 del 27 de junio de 2026.
+- Tamaño y requisitos: unos 1,84 GB en iPhone y iPad y 2,87 GB en Mac; sistema 26.6 o posterior y, en iPhone, un chip A12 Bionic o más reciente.
+- Privacidad: la política es muy breve, nombra como responsable a Sindre Sorhus, en Noruega, y el código no se puede inspeccionar.
+- Madurez: a la venta desde marzo de 2023, con un 4,7 sobre 348 valoraciones en la App Store de EE. UU.
+- Aiko 1.11.1 requiere macOS, iOS o visionOS 26.6 o posterior. Comprueba la versión de tu sistema y usa la prueba gratuita antes de pagar.
+- El desarrollador indica macOS, iOS o visionOS 26.6 o posterior para la versión actual, incluida la prueba. No figura ninguna versión para Windows ni Android.
+- Funciona en Mac Intel, muy lento
+- **Exportación.** Texto con o sin marcas de tiempo, subtítulos SRT y WebVTT, JSON y CSV, además de una lista de sustitución de palabras para nombres y errores repetidos.
+- **Según la web del desarrollador, la app de Mac usa Whisper large v2 y la de iPhone el modelo medium o small, según la memoria disponible.** Explica que large v3 era peor que v2 en demasiados casos y que volvió atrás; la descripción de la App Store aún menciona large v3 para macOS. También afirma qu
+- Las preguntas frecuentes dicen que el modelo grande en el Mac necesita Apple silicon con al menos 16 GB de RAM y que en un Mac Intel la transcripción es muy lenta. La descarga ocupa unos 2,87 GB en Mac y 1,84 GB en iPhone y iPad. La app prioriza la precisión; un redactor de Lifehacker contó media ho
+- **La política de privacidad dice: «No data or personal information is collected by this app».** También nombra como responsable a Sindre Sorhus, de Noruega. La web añade que la transcripción se ejecuta en el dispositivo y que el audio no se sube. La política tiene solo unas pocas frases, no muestra 
+- El código no es abierto, así que estas afirmaciones no se pueden inspeccionar, y PromptQuorum no ha examinado el tráfico de red. Para párrafos o puntuación, la web propone las Herramientas de Escritura de Apple, o ChatGPT, y advierte de que entonces el texto sale de tu dispositivo.
+- Estas son las herramientas de voz a texto más cercanas del directorio: una rival con más funciones, una app para iPhone y Mac con etiquetas de hablante y una app de escritorio gratuita de código abierto.
+- Hablantes, más modelos, nube opcional
+- **Equipos con un sistema anterior a la versión 26.6.** La versión actual y la prueba lo exigen.
+- **Quien tenga un Mac Intel y grabaciones largas.** Según el desarrollador, allí la transcripción es muy lenta.
+- ¿Qué formatos de audio y vídeo admite Aiko?
+- Cualquier formato que reproduzcan macOS e iOS, como m4a, wav, mp3, mp4 y mov. Según el desarrollador, los archivos ogg, como las notas de voz de Telegram, deben convertirse antes.
+- ¿Puede Aiko resumir una transcripción?
+- Por sí sola no. El desarrollador propone un atajo que envía el texto a Apple Intelligence, o las Herramientas de Escritura en un equipo compatible.
+- ¿Por qué usar Aiko en lugar de la transcripción integrada en iOS y macOS?
+- El desarrollador recomienda la función de Apple si te basta. Aiko añade unos 100 idiomas, cualquier archivo de audio o vídeo y exportación a subtítulos, JSON y CSV.
+- ¿Qué Mac necesito para Aiko?
+- Según el desarrollador, el modelo grande necesita un Mac con Apple silicon y al menos 16 GB de RAM, y en los Mac Intel la transcripción es muy lenta.
+- Las advertencias son los requisitos y el alcance: sistema 26.6 o posterior, 16 GB de RAM en Apple silicon para el modelo grande del Mac, código cerrado con una política de privacidad muy breve, sin transcripción en directo, sin etiquetas de hablante y sin edición. Haz la prueba antes de comprar.
+- [Reseña de MacWhisper](/es/power-local-llm/macwhisper-review) — una app de transcripción con más funciones.
+- Análise do Aiko: transcrição Whisper no aparelho para Mac e iPhone, R$ 149,90 em compra única. Exige sistema 26.6 ou mais recente; não testado.
+- **O Aiko é um app de transcrição de código fechado para Mac, iPhone, iPad e visionOS que executa o modelo Whisper da OpenAI no aparelho, de modo que o áudio não é enviado para ser transcrito, e custa R$ 149,90 em compra única na App Store do Brasil.** A política de privacidade diz que nenhum dado é 
+- Provavelmente, se o seu aparelho Apple roda a versão 26.6 e você quer transcrições de gravações sem assinatura nem envio de arquivos. Verifique antes quatro pontos: o requisito de sistema, que o modelo grande no Mac precisa de Apple silicon com 16 GB de RAM, que ele não transcreve ao vivo e que não 
+- O Aiko é um app pago só para Apple que transcreve gravações no aparelho com o OpenAI Whisper, e a versão atual exige sistema 26.6 ou posterior.
+- Manutenção: a versão 1.11.1, de correção de bugs, saiu em 2 de novembro de 2026, depois da 1.11.0 de 27 de junho de 2026.
+- Tamanho e requisitos: cerca de 1,84 GB no iPhone e iPad e 2,87 GB no Mac; sistema 26.6 ou posterior e, no iPhone, chip A12 Bionic ou mais novo.
+- Privacidade: a política é muito curta, indica Sindre Sorhus, na Noruega, como responsável, e o código não pode ser inspecionado.
+- Maturidade: à venda desde março de 2023, com nota 4,7 em 348 avaliações na App Store dos EUA.
+- O Aiko 1.11.1 exige macOS, iOS ou visionOS 26.6 ou posterior. Confira a versão do seu sistema e use o teste grátis antes de pagar.
+- O desenvolvedor informa macOS, iOS ou visionOS 26.6 ou posterior para a versão atual, inclusive no teste. Não há versão listada para Windows ou Android.
+- Roda em Mac Intel, muito lento
+- **Exportação.** Texto com ou sem marcação de tempo, legendas SRT e WebVTT, JSON e CSV, além de uma lista de substituição de palavras para nomes e erros recorrentes.
+- **Segundo o site do desenvolvedor, o app de Mac usa o Whisper large v2 e o de iPhone o modelo medium ou small, conforme a memória disponível.** Ele diz que o large v3 era pior que o v2 em casos demais e que voltou atrás; a descrição na App Store ainda cita o large v3 para macOS. Também afirma que ne
+- As perguntas frequentes dizem que o modelo grande no Mac precisa de Apple silicon com pelo menos 16 GB de RAM e que a transcrição em Mac Intel é muito lenta. O download tem cerca de 2,87 GB no Mac e 1,84 GB no iPhone e iPad. O app prioriza a precisão; um redator do Lifehacker relatou meia hora de áu
+- **A política de privacidade diz: "No data or personal information is collected by this app."** Ela também indica Sindre Sorhus, da Noruega, como responsável. O site acrescenta que a transcrição roda no aparelho e que o áudio não é enviado. A política tem poucas frases, não mostra data e não trata de
+- O código não é aberto, então essas afirmações não podem ser inspecionadas, e o PromptQuorum não examinou o tráfego de rede. Para parágrafos ou pontuação, o site sugere as Ferramentas de Escrita da Apple, ou o ChatGPT, avisando que nesse caso o texto sai do aparelho.
+- Estas são as ferramentas de voz para texto mais próximas do diretório: uma concorrente com mais recursos, um app para iPhone e Mac com identificação de falantes e um app de desktop gratuito e de código aberto.
+- Falantes, mais modelos, nuvem opcional
+- **Aparelhos com sistema anterior à versão 26.6.** A versão atual e o teste o exigem.
+- **Donos de Mac Intel com gravações longas.** Segundo o desenvolvedor, a transcrição ali é muito lenta.
+- Quais formatos de áudio e vídeo o Aiko aceita?
+- Qualquer formato que o macOS e o iOS reproduzam, como m4a, wav, mp3, mp4 e mov. Segundo o desenvolvedor, arquivos ogg, como áudios do Telegram, precisam ser convertidos antes.
+- O Aiko consegue resumir uma transcrição?
+- Sozinho, não. O desenvolvedor sugere um atalho que envia o texto ao Apple Intelligence, ou as Ferramentas de Escrita em um aparelho compatível.
+- Por que usar o Aiko em vez da transcrição nativa do iOS e do macOS?
+- O próprio desenvolvedor recomenda o recurso da Apple se ele bastar. O Aiko acrescenta cerca de 100 idiomas, qualquer arquivo de áudio ou vídeo e exportação em legendas, JSON e CSV.
+- De que Mac preciso para usar o Aiko?
+- Segundo o desenvolvedor, o modelo grande precisa de um Mac com Apple silicon e pelo menos 16 GB de RAM, e em Macs Intel a transcrição é muito lenta.
+- As ressalvas são requisitos e escopo: sistema 26.6 ou posterior, 16 GB de RAM em Apple silicon para o modelo grande no Mac, código fechado com uma política de privacidade muito curta, sem transcrição ao vivo, sem identificação de falantes e sem edição. Use o teste antes de comprar.
+- [Análise do MacWhisper](/pt/power-local-llm/macwhisper-review) — um app de transcrição com mais recursos.
+- مراجعة Aiko: تطبيق Whisper لتحويل الكلام إلى نص على الجهاز لأجهزة Mac وiPhone بسعر 24 دولارًا لمرة واحدة، ويتطلب نظام 26.6 أو أحدث ولم يُختبر عمليًا.
+- **Aiko تطبيق مغلق المصدر لتحويل الكلام إلى نص على أجهزة Mac وiPhone وiPad وvisionOS، ويشغّل نموذج Whisper من OpenAI على الجهاز فلا يُرفع الصوت من أجل التحويل، ويكلّف 24 دولارًا لمرة واحدة في App Store الأمريكي.** وتقول سياسة الخصوصية إنه لا تُجمع أي بيانات. أحدث إصدار هو 1.11.1 الصادر في 2 نوفمبر 20
+- على الأرجح نعم، إذا كان جهاز Apple لديك يشغّل الإصدار 26.6 وتريد نصوصًا للتسجيلات دون اشتراك أو رفع للملفات. تحقق أولًا من أربعة أمور: متطلب النظام، وأن النموذج الكبير على Mac يحتاج إلى Apple silicon وذاكرة 16 GB، وأنه لا يحوّل الكلام مباشرة أثناء التسجيل، ولا يميّز المتحدثين.
+- Aiko تطبيق مدفوع لأجهزة Apple فقط يحوّل التسجيلات إلى نص على الجهاز باستخدام OpenAI Whisper، ويتطلب إصداره الحالي نظام 26.6 أو أحدث.
+- الصيانة: صدر الإصدار 1.11.1 لإصلاح الأخطاء في 2 نوفمبر 2026، بعد الإصدار 1.11.0 في 27 يونيو 2026.
+- الحجم والمتطلبات: نحو 1.84 GB على iPhone وiPad و2.87 GB على Mac؛ نظام بالإصدار 26.6 أو أحدث، وشريحة A12 Bionic أو أحدث على iPhone.
+- الخصوصية: السياسة قصيرة جدًا، وتذكر Sindre Sorhus في النرويج مسؤولًا، ولا يمكن فحص الشيفرة.
+- النضج: يُباع منذ مارس 2023، بتقييم 4.7 من 348 تقييمًا في App Store الأمريكي.
+- يتطلب Aiko 1.11.1 نظام macOS أو iOS أو visionOS بالإصدار 26.6 أو أحدث. تحقق من إصدار نظامك واستخدم التجربة المجانية قبل الدفع.
+- يذكر المطوّر أن النسخة الحالية، بما فيها التجريبية، تتطلب macOS أو iOS أو visionOS بالإصدار 26.6 أو أحدث. ولا تُذكر نسخة لنظام Windows أو Android.
+- يعمل على Mac بمعالج Intel ببطء شديد
+- **التصدير.** نص عادي أو بطوابع زمنية، وترجمات SRT وWebVTT، وJSON وCSV، مع قائمة استبدال كلمات للأسماء والأخطاء المتكررة.
+- **يقول موقع المطوّر إن تطبيق Mac يستخدم Whisper large v2، ويستخدم تطبيق iPhone النموذج medium أو small بحسب الذاكرة المتاحة.** ويقول إن large v3 كان أسوأ من v2 في حالات كثيرة فعاد إلى v2؛ أما وصف App Store فما زال يذكر large v3 لنظام macOS. ويقول أيضًا إنه لا يوجد iPhone قوي بما يكفي للنموذج الكبير.
+- تقول الأسئلة الشائعة إن النموذج الكبير على Mac يحتاج إلى Apple silicon وذاكرة لا تقل عن 16 GB، وإن التحويل على Mac بمعالج Intel بطيء جدًا. حجم التنزيل نحو 2.87 GB على Mac و1.84 GB على iPhone وiPad. ويفضّل التطبيق الدقة على السرعة؛ وذكر كاتب في Lifehacker أنه عالج نصف ساعة من الصوت في دقائق. ولم تختب
+- **تقول سياسة الخصوصية: "No data or personal information is collected by this app."** وتذكر أيضًا أن المسؤول هو Sindre Sorhus من النرويج. ويضيف الموقع أن التحويل يجري على الجهاز ولا يُرفع الصوت. السياسة بضع جمل فقط، ولا تحمل تاريخًا، ولا تتناول التحليلات أو تقارير الأعطال أو الوصول إلى الشبكة.
+- الشيفرة غير مفتوحة، لذا لا يمكن فحص هذه الأقوال، ولم تفحص PromptQuorum حركة الشبكة. ولتقسيم الفقرات أو الترقيم يقترح الموقع أدوات الكتابة من Apple، أو ChatGPT، مع التنبيه إلى أن النص يغادر جهازك عندئذ.
+- هذه أقرب أدوات تحويل الكلام إلى نص في الدليل: منافس أغنى بالميزات، وتطبيق لـ iPhone وMac مع تمييز المتحدثين، وتطبيق مكتبي مجاني مفتوح المصدر.
+- تمييز المتحدثين ونماذج أكثر وسحابة اختيارية
+- **الأجهزة التي يقل إصدار نظامها عن 26.6.** يتطلبه الإصدار الحالي والتجريبي.
+- **أصحاب Mac بمعالج Intel ذوو التسجيلات الطويلة.** يقول المطوّر إن التحويل هناك بطيء جدًا.
+- ما صيغ الصوت والفيديو التي يقبلها Aiko؟
+- أي صيغة يشغّلها macOS وiOS، مثل m4a وwav وmp3 وmp4 وmov. ويقول المطوّر إن ملفات ogg، مثل رسائل Telegram الصوتية، تحتاج إلى تحويل أولًا.
+- هل يستطيع Aiko تلخيص النص؟
+- ليس بمفرده. يقترح المطوّر اختصارًا يمرر النص إلى Apple Intelligence، أو أدوات الكتابة على الأجهزة المدعومة.
+- لماذا Aiko بدلًا من التحويل المدمج في iOS وmacOS؟
+- ينصح المطوّر بأداة Apple المدمجة إن كانت تكفيك. ويضيف Aiko نحو 100 لغة، وأي ملف صوت أو فيديو، والتصدير إلى ترجمات وJSON وCSV.
+- ما جهاز Mac الذي أحتاج إليه لتشغيل Aiko؟
+- يقول المطوّر إن النموذج الكبير يحتاج إلى Mac بشريحة Apple silicon وذاكرة لا تقل عن 16 GB، وإن التحويل على أجهزة Intel بطيء جدًا.
+- التحفظات تخص المتطلبات والنطاق: نظام بالإصدار 26.6 أو أحدث، وذاكرة 16 GB على Apple silicon للنموذج الكبير على Mac، ومصدر مغلق مع سياسة خصوصية قصيرة جدًا، ولا تحويل مباشر ولا تمييز للمتحدثين ولا تحرير. استخدم التجربة قبل الشراء.
+- [مراجعة MacWhisper](/ar/power-local-llm/macwhisper-review) — تطبيق تحويل بميزات أكثر.
+- Aiko 리뷰: Mac·iPhone·Vision Pro용 기기 내 Whisper 전사 앱. 한국 스토어 39,000원 일회성 결제, OS 26.6 이상 필요. 직접 테스트하지 않았습니다.
+- **Aiko는 Mac, iPhone, iPad, visionOS용 비공개 소스 전사 앱으로, OpenAI의 Whisper 모델을 기기에서 실행하므로 전사를 위해 오디오를 업로드하지 않으며, 한국 App Store에서 39,000원에 한 번 결제하면 됩니다.** 개인정보 처리방침에는 데이터를 수집하지 않는다고 적혀 있습니다. 최신 버전 1.11.1은 2026년 11월 2일에 출시되었고 macOS, iOS, visionOS 26.6 이상이 필요합니다. 이 리뷰는 공개 사이트, 개인정보 처리방침, App Store 페이지에 근거하며 Pr
+- 사용하는 Apple 기기가 26.6 버전을 실행할 수 있고 구독이나 업로드 없이 녹음을 전사하고 싶다면 그럴 가능성이 큽니다. 구매 전에 네 가지를 확인하십시오. 필요한 OS 버전, Mac의 큰 모델에는 Apple 실리콘과 16GB RAM이 필요하다는 점, 실시간 전사를 하지 않는다는 점, 화자를 구분하지 않는다는 점입니다.
+- Aiko는 OpenAI Whisper로 녹음을 기기 안에서 전사하는 Apple 전용 유료 앱이며, 현재 버전에는 OS 26.6 이상이 필요합니다.
+- 유지보수: 버그 수정 버전인 1.11.1이 2026년 11월 2일에 나왔고, 그 전 1.11.0은 2026년 6월 27일에 나왔습니다.
+- 용량과 요구 사항: iPhone과 iPad에서 약 1.84GB, Mac에서 약 2.87GB이며, OS 26.6 이상과 iPhone의 경우 A12 Bionic 이상의 칩이 필요합니다.
+- 개인정보 보호: 방침은 매우 짧고 노르웨이의 Sindre Sorhus를 책임자로 명시하며, 코드는 검증할 수 없습니다.
+- 성숙도: 2023년 3월부터 판매되었고 미국 App Store 평점 348개에서 평균 4.7입니다.
+- Aiko 1.11.1에는 macOS, iOS, visionOS 26.6 이상이 필요합니다. 결제하기 전에 OS 버전을 확인하고 무료 체험판을 사용하십시오.
+- 개발자는 체험판을 포함한 현재 버전에 macOS, iOS, visionOS 26.6 이상이 필요하다고 밝힙니다. Windows나 Android 버전은 안내되어 있지 않습니다.
+- **내보내기.** 일반 텍스트나 타임스탬프 텍스트, SRT·WebVTT 자막, JSON, CSV를 지원하며, 이름과 반복 오류를 위한 단어 치환 목록이 있습니다.
+- **개발자 사이트에 따르면 Mac 앱은 Whisper large v2를, iPhone 앱은 사용 가능한 메모리에 따라 medium 또는 small 모델을 사용합니다.** large v3가 너무 많은 경우에서 v2보다 나빠 되돌렸다고 설명하지만, App Store 설명에는 여전히 macOS는 large v3라고 적혀 있습니다. 큰 모델을 실행할 만큼 강력한 iPhone은 없다고도 말합니다.
+- FAQ에 따르면 Mac의 큰 모델에는 RAM 16GB 이상의 Apple 실리콘이 필요하고, Intel Mac에서는 전사가 매우 느립니다. 다운로드 용량은 Mac에서 약 2.87GB, iPhone과 iPad에서 약 1.84GB입니다. 앱은 속도보다 정확도를 우선하며, Lifehacker의 한 필자는 30분 분량을 몇 분 만에 처리했다고 전했습니다. PromptQuorum은 속도와 정확도를 테스트하지 않았습니다.
+- **개인정보 처리방침에는 "No data or personal information is collected by this app."이라고 적혀 있습니다.** 책임자로 노르웨이의 Sindre Sorhus도 명시합니다. 사이트는 전사가 기기에서 실행되며 오디오는 업로드되지 않는다고 덧붙입니다. 방침은 몇 문장뿐이고 날짜가 없으며, 분석, 충돌 보고서, 네트워크 접속은 다루지 않습니다.
+- 코드가 공개되어 있지 않아 이런 진술은 검증할 수 없고, PromptQuorum은 네트워크 트래픽을 조사하지 않았습니다. 문단 나누기나 문장 부호에는 사이트가 Apple의 글쓰기 도구를, 대안으로 ChatGPT를 제안하며, 후자는 텍스트가 기기 밖으로 나간다고 밝힙니다.
+- 디렉터리에서 가장 가까운 음성 인식 도구는 기능이 더 많은 경쟁 앱, 화자 구분이 있는 iPhone·Mac 앱, 무료 오픈 소스 데스크톱 앱입니다.
+- **OS 26.6 미만 기기.** 현재 버전과 체험판에 필요합니다.
+- **긴 녹음을 다루는 Intel Mac 사용자.** 개발자에 따르면 전사가 매우 느립니다.
+- Aiko는 어떤 오디오·동영상 형식을 지원합니까?
+- m4a, wav, mp3, mp4, mov처럼 macOS와 iOS가 재생하는 형식을 지원합니다. 개발자에 따르면 Telegram 음성 메시지 같은 ogg 파일은 먼저 변환해야 합니다.
+- 앱 자체로는 불가능합니다. 개발자는 텍스트를 Apple Intelligence에 넘기는 단축어나 지원 기기의 글쓰기 도구를 안내합니다.
+- iOS와 macOS의 기본 전사 대신 Aiko를 쓰는 이유는 무엇입니까?
+- 개발자도 기본 기능으로 충분하면 그것을 쓰라고 권합니다. Aiko는 약 100개 언어, 모든 오디오·동영상 파일, 자막·JSON·CSV 내보내기를 더합니다.
+- 개발자에 따르면 큰 모델에는 RAM 16GB 이상의 Apple 실리콘 Mac이 필요하며, Intel Mac에서는 전사가 매우 느립니다.
+- 주의할 점은 요구 사항과 기능 범위입니다. OS 26.6 이상이 필요하고, Mac의 큰 모델에는 Apple 실리콘과 16GB RAM이 필요합니다. 비공개 소스이며 개인정보 처리방침이 매우 짧고, 실시간 전사, 화자 구분, 편집이 없습니다. 구매 전에 체험판을 사용하십시오.
+- [MacWhisper 리뷰](/ko/power-local-llm/macwhisper-review) — 기능이 더 많은 전사 앱.

@@ -1,12 +1,9 @@
 // Local AI App Directory — Aiko (layer: stt, Voice, Speech & Multimodal)
-// Added 2026-10-30. Facts verified 2026-10-30 against sindresorhus.com/aiko (features, FAQ, trial, older versions, "No data collected"),
-// sindresorhus.com/aiko/privacy-policy (two sentences, no date) and the App Store listing id1672085276 via the iTunes lookup API:
-// v1.11.0, currentVersionReleaseDate 2026-06-27 ("The app now requires iOS 26."), first release 2023-03-03, minimum OS 26.0, 1.83 GB,
-// seller Sindre Sorhus, 4.68 average from 329 ratings, universal listing (iPhone, iPad, Mac).
-// Per-storefront price (App Store lookup, checked 2026-10-30): US $24.00, DE/FR/ES 29,00 EUR, JP JPY 4,000, KR KRW 39,000, BR R$ 149,90.
-// Stale: 125 days since 2026-06-27 on 2026-10-30, so the 3-month warning is ON (quiet tier, below the 180-day dead tier).
+// Added 2026-10-30. Re-verified 2026-12-13 against sindresorhus.com/aiko (+ aiko.md), its privacy policy (names Sindre Sorhus, Norway)
+// and the App Store listing id1672085276 (iTunes lookup API): v1.11.1, released 2026-11-02, minimum OS 26.6, 1.84 GB on iOS / 2.87 GB on Mac,
+// seller Sindre Sorhus, 4.69 from 348 US ratings. Price: US $24.00, DE/FR/ES 29,00 EUR, JP JPY 4,000, KR KRW 39,000, BR R$ 149,90.
+// Stale warning OFF (41 days on 2026-12-13).
 // Source-code repo and licence: none found; the page links no repository (the credits name OpenAI Whisper and whisper.cpp).
-// Not stated by the maker: a minimum macOS version for the current build (older free builds exist for macOS 13-15).
 
 import type { ToolRecord } from './types'
 
@@ -32,7 +29,7 @@ export const app: ToolRecord = {
     web: 'https://sindresorhus.com/aiko',
   },
   installEffort: 'installer',
-  installEvidence: 'App Store listing id1672085276 checked 2026-10-30: standard App Store install on iPhone, iPad and Mac, no terminal step; v1.11.0 released 2026-06-27, 1.83 GB, minimum OS 26.0; free 14-day TestFlight trial at sindresorhus.com/aiko',
+  installEvidence: 'App Store listing id1672085276 checked 2026-12-13: standard App Store install on iPhone, iPad and Mac, no terminal step; v1.11.1 released 2026-11-02, 1.84 GB, minimum OS 26.6; free 14-day TestFlight trial at sindresorhus.com/aiko',
   tagline: {
     en: 'On-device Whisper transcription for Mac, iPhone and Vision Pro with a one-time price, 100 languages and Shortcuts support',
     de: 'Whisper-Transkription auf dem Gerät für Mac, iPhone und Vision Pro mit Einmalpreis, 100 Sprachen und Kurzbefehle-Unterstützung',
@@ -44,16 +41,16 @@ export const app: ToolRecord = {
     ar: 'تحويل الكلام إلى نص بنموذج Whisper على الجهاز لأجهزة Mac وiPhone وVision Pro، بسعر لمرة واحدة و100 لغة ودعم الاختصارات',
     ko: 'Mac, iPhone, Vision Pro에서 기기 내 Whisper로 전사하는 앱. 일회성 결제, 100개 언어, 단축어 지원',
   },
-  // Comparison attributes: each value taken from sindresorhus.com/aiko and the App Store description on 2026-10-30 ("does not do live transcription", "no speaker detection", 100 languages); a missing key = not stated, never false.
+  // Comparison attributes: each value taken from sindresorhus.com/aiko and the App Store description on 2026-12-13 ("does not do live transcription", "no speaker detection", 100 languages); a missing key = not stated, never false.
   compare: { languages: 100, realtime: false, speakerLabels: false },
   reviewSlug: 'aiko-review', // dedicated PromptQuorum review
   pqReview: {
-    date: '2026-10-30',
-    version: '1.11.0',
+    date: '2026-12-13',
+    version: '1.11.1',
     versionSourceUrl: 'https://apps.apple.com/us/app/id1672085276',
   },
-  verdict: 'Best for Apple users who want accurate, private Whisper transcription of recordings for a one-time $24 and can try it free for 14 days first; limited by no live transcription, no speaker labels, no in-app editing, an iOS 26 minimum and no update since 27 June 2026.',
-  lastVerifiedDate: '2026-10-30',
-  lastUpstreamUpdate: '2026-06-27', // App Store currentVersionReleaseDate of v1.11.0, read 2026-10-30
+  verdict: 'Best for Apple users who want accurate, private Whisper transcription of recordings for a one-time $24 and can try it free for 14 days first; limited by no live transcription, no speaker labels, no in-app editing, a system version 26.6 minimum.',
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-11-02', // App Store currentVersionReleaseDate of v1.11.1, read 2026-12-13
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/id1672085276',
 }
