@@ -1,0 +1,220 @@
+
+## 2026-12-13 (vs origin/main)
+- CO-STAR stands for Context, Objective, Style, Tone, Audience, Response. The C is Context. Credited to GovTech Singapore; Template and example inside.
+- The C in CO-STAR stands for Context. The six letters are Context, Objective, Style, Tone, Audience and Response.
+- <strong>CO-STAR is a six-part prompt structure: Context, Objective, Style, Tone, Audience, Response format. It is used to structure complex LLM prompts because it asks the writer to specify each dimension that affects output quality.</strong>
+- CO-STAR is credited to the Data Science and AI team at GovTech Singapore, the Singapore government technology agency, and appears in its Prompt Engineering Playbook (<a href="https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/" class="text-primary hover:underline" 
+- CO-STAR is a six-part prompt structure: Context, Objective, Style, Tone, Audience and Response.
+- You tell the model the situation, the task, the writing style, the mood, the reader and the shape of the answer.
+- CO-STAR Prompt Template and Example
+- Copy the block below and fill each field. The labelled headers keep background apart from the task. The example is the project-delay email.
+- # CONTEXT #\nThe Q2 project is 3 weeks behind because of vendor delays.\n\n# OBJECTIVE #\nInform the team and reassure them.\n\n# STYLE #\nProfessional business writing.\n\n# TONE #\nEmpathetic, focused on solutions.\n\n# AUDIENCE #\n12 engineers with mixed seniority.\n\n# RESPONSE #\nAn email of ab
+- You do not need all six every time. The [GovTech playbook](https://www.developer.tech.gov.sg/products/collections/data-science-and-artificial-intelligence/playbooks/prompt-engineering-playbook-beta-v3.pdf) says to mix and match to fit the goal.
+- Start short and refine in follow-up messages if the first answer misses.
+- CO-STAR makes the request clearer. It does not make facts correct, so check names, numbers and claims.
+- Local models: a [2025 arXiv preprint](https://arxiv.org/abs/2510.12637v1) reports less consistent CO-STAR results on small locally run models for tasks with constrained answers. PromptQuorum has not tested this.
+- CO-STAR is not the right tool for every task. It adds the most value for document creation, customer-facing communications, formal reports, and any output where voice, format, and audience consistency matter. A CO-STAR prompt takes a few more sentences of setup, which can save correction rounds.
+- What does CO-STAR stand for, and what is the S?
+- CO-STAR stands for Context, Objective, Style, Tone, Audience and Response. The S is Style: the writing approach, such as formal, technical or the manner of a given profession. A CO-STAR prompt is simply a prompt that states these six things.
+- CO-STAR focuses on output characteristics: style, tone, audience and format. RISEN (Role, Instructions, Steps, End goal, Narrowing) puts the weight on process and limits. TRACE, often expanded as Task, Request, Action, Context, Example, adds an example of the wanted result. Expansions vary between s
+- No study we know of ranks the six parts. A practical starting point is the Objective: a vague objective tends to produce a vague response, however carefully Style, Tone and Audience are set. The GovTech playbook advises being as specific as you can about the task.
+- CO-STAR is a general way of writing instructions, not a feature of one model, so you can use it with any chat model that accepts plain-language prompts. How closely a model follows the six fields differs from model to model, so check the output.
+- Why use CO-STAR for an internal audit or other professional task?
+- It makes you write down the audit context, the exact deliverable, the register, the readers and the report format before the model answers. That gives more consistent drafts that are easier to review. It does not verify facts or replace professional judgement, and confidential data should only go to
+- Do you need all six CO-STAR parts in every prompt?
+- No. The GovTech playbook says to mix and match depending on the objective. Context and Objective give the model its background and task; add Style, Tone, Audience and Response when the result depends on them.
+- [Full CO-STAR prompt engineering guide](/prompt-engineering/co-star-framework)
+- [Which LLM is best right now?](/prompt-bites/best-llm-right-now)
+- CO-STAR steht für Context, Objective, Style, Tone, Audience, Response. Das C steht für Context. GovTech Singapur zugeschrieben; Mit Vorlage und Beispiel.
+- Das C in CO-STAR steht für Context. Die sechs Buchstaben bedeuten Context, Objective, Style, Tone, Audience und Response.
+- <strong>CO-STAR ist eine sechskomponentige Prompt-Struktur, die die wichtigsten Variablen abdeckt, die ein Sprachmodell braucht, um zielgerichtete, konsistente Ausgaben zu erzeugen: die Hintergrundsituation, die Aufgabe, den gewünschten Schreibstil, den emotionalen Ton, den beabsichtigten Leser und 
+- CO-STAR wird dem Data-Science-und-KI-Team von GovTech Singapur, der Technologiebehörde der Regierung Singapurs, zugeschrieben und steht in dessen Prompt Engineering Playbook (<a href="https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/" class="text-primary hover:un
+- CO-STAR ist eine sechsteilige Prompt-Struktur aus Context, Objective, Style, Tone, Audience und Response.
+- Sie sagen dem Modell, wie die Lage ist, was es tun soll, in welchem Stil und Ton, für wen und in welcher Form.
+- CO-STAR-Vorlage mit Beispiel
+- Kopieren Sie den Block und füllen Sie jedes Feld aus. Die beschrifteten Überschriften trennen den Hintergrund von der Aufgabe. Das Beispiel ist die E-Mail zur Projektverzögerung.
+- # CONTEXT #\nDas Q2-Projekt liegt wegen Lieferantenverzögerungen 3 Wochen zurück.\n\n# OBJECTIVE #\nDas Team informieren und beruhigen.\n\n# STYLE #\nSachliche Geschäftssprache.\n\n# TONE #\nEmpathisch, lösungsorientiert.\n\n# AUDIENCE #\n12 Entwickler mit unterschiedlicher Erfahrung.\n\n# RESPONSE 
+- Sie brauchen nicht jedes Mal alle sechs Felder. Das [GovTech-Playbook](https://www.developer.tech.gov.sg/products/collections/data-science-and-artificial-intelligence/playbooks/prompt-engineering-playbook-beta-v3.pdf) rät, sie je nach Ziel zu kombinieren.
+- Beginnen Sie knapp und verfeinern Sie in Folgenachrichten, falls die erste Antwort danebenliegt.
+- CO-STAR macht die Anfrage klarer, aber Fakten nicht richtig. Prüfen Sie Namen, Zahlen und Aussagen.
+- Lokale Modelle: Ein [arXiv-Preprint von 2025](https://arxiv.org/abs/2510.12637v1) berichtet bei kleinen, lokal betriebenen Modellen über weniger konsistente CO-STAR-Ergebnisse bei Aufgaben mit eng vorgegebenen Antworten. PromptQuorum hat das nicht getestet.
+- CO-STAR ist nicht das richtige Werkzeug für jede Aufgabe. Es bietet den größten Mehrwert bei der Dokumenterstellung, kundengerichteten Kommunikation, formellen Berichten und jeder Ausgabe, bei der Konsistenz von Stimme, Format und Leserschaft wichtig ist. Ein CO-STAR-Prompt braucht einige Sätze mehr
+- Ein Beispiel. <strong>VORHER:</strong> „Schreib eine E-Mail an das Team zur Projektverzögerung." <strong>NACHHER:</strong> „Context: Das Q2-Projekt liegt wegen Lieferantenverzögerungen 3 Wochen zurück. Objective: Team informieren und beruhigen. Style: Professionell. Tone: Empathisch, lösungsorientie
+- Wofür steht CO-STAR und was bedeutet das S?
+- CO-STAR steht für Context, Objective, Style, Tone, Audience und Response. Das S ist Style: die Schreibweise, etwa formell, technisch oder im Stil eines Berufsbilds. Ein CO-STAR-Prompt ist ein Prompt, der diese sechs Angaben macht.
+- CO-STAR konzentriert sich auf Ausgabemerkmale: Stil, Ton, Leserschaft und Format. RISEN (Role, Instructions, Steps, End goal, Narrowing) betont Ablauf und Grenzen. TRACE, häufig als Task, Request, Action, Context, Example aufgelöst, ergänzt ein Beispiel für das gewünschte Ergebnis. Die Auflösungen v
+- Uns ist keine Studie bekannt, die die sechs Teile gewichtet. Ein praktischer Einstieg ist das Objective: Ein vages Ziel führt meist zu einer vagen Antwort, wie sorgfältig Style, Tone und Audience auch gesetzt sind. Das GovTech-Playbook rät, die Aufgabe so konkret wie möglich zu formulieren.
+- CO-STAR ist eine allgemeine Art, Anweisungen zu schreiben, und kein Merkmal eines bestimmten Modells. Sie können es daher mit jedem Chatmodell nutzen, das Prompts in natürlicher Sprache annimmt. Wie genau ein Modell die sechs Felder befolgt, ist unterschiedlich; prüfen Sie also die Ausgabe.
+- Lassen Sie CO-STAR weg für: einzeilige Faktenabfragen, Code-Generierung mit festem Ausgabeformat, schnelle Datenextraktion und Aufgaben, bei denen das Ausgabeformat aus der Anfrage offensichtlich ist. Welches Modell passt, zeigt unser <a href="/de/prompt-bites/best-llm-right-now" class="text-primary
+- Warum CO-STAR für eine interne Revision oder andere Fachaufgaben nutzen?
+- Sie halten Prüfungskontext, genaues Ergebnis, Sprachebene, Leserschaft und Berichtsformat fest, bevor das Modell antwortet. So werden Entwürfe gleichmäßiger und leichter prüfbar. Fakten werden dadurch nicht verifiziert, das fachliche Urteil bleibt nötig, und vertrauliche Daten gehören nur in freigeg
+- Braucht jeder Prompt alle sechs CO-STAR-Teile?
+- Nein. Das GovTech-Playbook rät, je nach Ziel zu kombinieren. Context und Objective liefern Hintergrund und Aufgabe; Style, Tone, Audience und Response ergänzen Sie, wenn das Ergebnis davon abhängt.
+- [Ausführlicher CO-STAR-Leitfaden](/de/prompt-engineering/co-star-framework)
+- [Welches LLM ist derzeit am besten?](/de/prompt-bites/best-llm-right-now)
+- CO-STAR signifie Context, Objective, Style, Tone, Audience, Response. Le C désigne Context. Attribué à GovTech Singapour ; Modèle et exemple inclus.
+- Le C de CO-STAR signifie Context. Les six lettres désignent Context, Objective, Style, Tone, Audience et Response.
+- <strong>CO-STAR est une structure de prompt à six composants qui couvre les principales variables dont un modèle de langage a besoin pour produire une sortie ciblée et cohérente : la situation de fond, la tâche, le style d\'écriture souhaité, le ton émotionnel, le lecteur visé et le format de sortie
+- CO-STAR est attribué à l’équipe Data Science et IA de GovTech Singapour, l’agence technologique du gouvernement singapourien, et figure dans son Prompt Engineering Playbook (<a href="https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/" class="text-primary hover:und
+- CO-STAR est une structure de prompt en six parties : Context, Objective, Style, Tone, Audience et Response.
+- Vous indiquez au modèle la situation, la tâche, le style, le ton, le lecteur et la forme de la réponse.
+- Modèle de prompt CO-STAR avec exemple
+- Copiez le bloc et remplissez chaque champ. Les titres séparent le contexte de la tâche. L’exemple reprend l’e-mail sur le retard du projet.
+- # CONTEXT #\nLe projet du T2 a 3 semaines de retard à cause d’un fournisseur.\n\n# OBJECTIVE #\nInformer l’équipe et la rassurer.\n\n# STYLE #\nÉcriture professionnelle.\n\n# TONE #\nEmpathique, tourné vers les solutions.\n\n# AUDIENCE #\n12 ingénieurs d’expériences variées.\n\n# RESPONSE #\nUn e-ma
+- Les six champs ne sont pas toujours nécessaires. Le [playbook de GovTech](https://www.developer.tech.gov.sg/products/collections/data-science-and-artificial-intelligence/playbooks/prompt-engineering-playbook-beta-v3.pdf) conseille de les combiner selon l’objectif.
+- Commencez court, puis affinez par des messages de suivi si la réponse est à côté.
+- CO-STAR rend la demande plus claire, mais ne rend pas les faits exacts : vérifiez noms, chiffres et affirmations.
+- Modèles locaux : une [prépublication arXiv de 2025](https://arxiv.org/abs/2510.12637v1) signale des résultats CO-STAR moins réguliers avec de petits modèles exécutés en local pour des réponses contraintes. PromptQuorum ne l’a pas testé.
+- CO-STAR n\'est pas l\'outil adapté à toutes les tâches. Il apporte le plus de valeur pour la création de documents, les communications client, les rapports formels et toute sortie nécessitant une cohérence de voix, de format et d\'audience. Un prompt CO-STAR demande quelques phrases de mise en place
+- Un exemple. <strong>AVANT :</strong> « Écris un e-mail à l’équipe sur le retard du projet. » <strong>APRÈS :</strong> « Context: le projet du T2 a 3 semaines de retard à cause d’un fournisseur. Objective: informer l’équipe et la rassurer. Style: professionnel. Tone: empathique, tourné vers les solut
+- Que signifie CO-STAR, et à quoi correspond le S ?
+- CO-STAR signifie Context, Objective, Style, Tone, Audience et Response. Le S désigne Style : la manière d’écrire, par exemple formelle, technique ou propre à un métier. Un prompt CO-STAR est un prompt qui précise ces six points.
+- CO-STAR se concentre sur les caractéristiques de la sortie : style, ton, audience et format. RISEN (Role, Instructions, Steps, End goal, Narrowing) met l’accent sur le processus et les limites. TRACE, souvent développé en Task, Request, Action, Context, Example, ajoute un exemple du résultat voulu. 
+- Nous ne connaissons aucune étude qui classe les six éléments. Un bon point de départ est l’Objective : un objectif vague donne en général une réponse vague, même si Style, Tone et Audience sont soignés. Le playbook de GovTech conseille de décrire la tâche aussi précisément que possible.
+- CO-STAR est une manière générale de rédiger des instructions, pas une fonction propre à un modèle. Il s’utilise avec tout modèle de chat acceptant des prompts en langage naturel. Le respect des six champs varie d’un modèle à l’autre : vérifiez la sortie.
+- Ignorez CO-STAR pour : les requêtes factuelles en une ligne, la génération de code avec un format de sortie fixe, l\'extraction rapide de données et toute tâche où le format de sortie est évident à partir de la demande. Pour choisir le modèle, voyez notre <a href="/fr/prompt-bites/best-llm-right-now
+- Pourquoi utiliser CO-STAR pour un audit interne ou une autre tâche professionnelle ?
+- Il oblige à écrire le contexte de l’audit, le livrable exact, le registre, les lecteurs et le format du rapport avant la réponse. Les brouillons sont plus réguliers et plus faciles à relire. Il ne vérifie pas les faits et ne remplace pas le jugement professionnel ; les données confidentielles ne doi
+- Faut-il les six éléments CO-STAR dans chaque prompt ?
+- Non. Le playbook de GovTech conseille de les combiner selon l’objectif. Context et Objective donnent le contexte et la tâche ; ajoutez Style, Tone, Audience et Response quand le résultat en dépend.
+- [Guide complet du framework CO-STAR](/fr/prompt-engineering/co-star-framework)
+- [Quel est le meilleur LLM actuellement ?](/fr/prompt-bites/best-llm-right-now)
+- CO-STARはContext、Objective、Style、Tone、Audience、Responseの略。CはContext。GovTechシンガポール発とされ、テンプレートと例も掲載。
+- CO-STARのCはContext（背景）です。6文字はContext、Objective、Style、Tone、Audience、Responseを表します。
+- <strong>CO-STARは、言語モデルが目的に合った一貫した出力を生み出すために必要な主な変数をカバーする6コンポーネントのプロンプト構造です：背景状況、タスク、望ましい文体、感情的な調子、意図した読者、必要な出力形式。</strong> これらを埋めることで、モデルが推測に頼る部分が減ります。
+- CO-STARは、シンガポール政府のテクノロジー機関GovTech Singaporeのデータサイエンス・AIチームによるものとされ、同機関のPrompt Engineering Playbookにも掲載されています（<a href="https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">GovTechの概要</a>、
+- CO-STARはContext、Objective、Style、Tone、Audience、Responseの6項目でプロンプトを組み立てる型です。
+- 状況、やること、文体、調子、読み手、回答の形をモデルに伝えます。
+- 下のブロックをコピーして各項目を埋めます。見出しで背景とタスクを分けます。例はプロジェクト遅延のメールです。
+- # CONTEXT #\n第2四半期のプロジェクトがベンダーの遅れで3週間遅延しています。\n\n# OBJECTIVE #\nチームに状況を伝え、安心してもらう。\n\n# STYLE #\nビジネス文書の文体。\n\n# TONE #\n共感的で解決志向。\n\n# AUDIENCE #\n経験の異なるエンジニア12名。\n\n# RESPONSE #\n件名付きの150語程度のメール。
+- 毎回6項目すべてが必要なわけではありません。[GovTechのPlaybook](https://www.developer.tech.gov.sg/products/collections/data-science-and-artificial-intelligence/playbooks/prompt-engineering-playbook-beta-v3.pdf)は、目的に応じて組み合わせるよう勧めています。
+- 最初は短く書き、回答がずれていれば追加のメッセージで調整します。
+- CO-STARは依頼を明確にしますが、事実の正しさは保証しません。名前、数値、主張は確認してください。
+- ローカルモデルの場合：[2025年のarXivプレプリント](https://arxiv.org/abs/2510.12637v1)は、ローカルで動かす小型モデルでは、回答の形が限定されるタスクでCO-STARの結果が安定しにくいと報告しています。PromptQuorumは検証していません。
+- CO-STARはすべてのタスクに適したツールではありません。文書作成、顧客向けコミュニケーション、正式なレポート、声やフォーマットや読者の一貫性が重要な出力に最も価値をもたらします。CO-STARプロンプトは準備の文がいくつか増えますが、その分、修正の往復を減らせる場合があります。
+- 具体例です。<strong>変更前：</strong>「プロジェクトの遅延についてチームにメールを書いてください。」<strong>変更後：</strong>「Context：第2四半期のプロジェクトはベンダーの遅れで3週間遅延。Objective：チームに共有し安心させる。Style：ビジネス文書。Tone：共感的で解決志向。Audience：経験の異なるエンジニア12名。Response：件名付きの150語のメール。」CO-STAR版は、最初の下書きに必要な条件をモデルに多く渡せます。
+- CO-STARはContext、Objective、Style、Tone、Audience、Responseの頭文字です。SはStyle（文体）で、フォーマル、技術的、特定の職業らしい書き方などを指定します。CO-STARプロンプトとは、この6点を明記したプロンプトのことです。
+- CO-STARは文体、調子、読者、形式といった出力の特性に重点を置きます。RISEN（Role、Instructions、Steps、End goal、Narrowing）は手順と制約を重視します。TRACEはTask、Request、Action、Context、Exampleと展開されることが多く、望む結果の例を加えます。展開の仕方は情報源によって異なります。CO-STARはStyleとToneを別々の項目にしていますが、上記の形のRISENとTRACEは分けていません。
+- 6要素の重要度を順位づけした研究は、把握している限りありません。実用的な出発点はObjectiveです。目標が曖昧だと、Style、Tone、Audienceを丁寧に指定しても回答は曖昧になりがちです。GovTechのPlaybookは、タスクをできるだけ具体的に書くよう勧めています。
+- CO-STARは指示の書き方の一般的な型で、特定のモデルの機能ではありません。自然言語のプロンプトを受け付けるチャットモデルで使えます。6項目にどこまで忠実かはモデルによって異なるため、出力は確認してください。
+- 内部監査などの業務でCO-STARを使うのはなぜですか？
+- 監査の背景、求める成果物、文体、読み手、報告形式を、回答の前に書き出すことになるためです。下書きの形がそろい、確認しやすくなります。事実の検証や専門的な判断の代わりにはならず、機密情報は組織が認めたツールにだけ入力してください。
+- いいえ。GovTechのPlaybookは、目的に応じて組み合わせるよう勧めています。ContextとObjectiveで背景とタスクを示し、結果が左右される場合にStyle、Tone、Audience、Responseを加えます。
+- [CO-STARの詳しい解説ガイド](/ja/prompt-engineering/co-star-framework)
+- [今おすすめのLLMは？](/ja/prompt-bites/best-llm-right-now)
+- CO-STAR significa Context, Objective, Style, Tone, Audience, Response. O C é Context. Atribuído à GovTech Singapura; Com modelo e exemplo.
+- O C em CO-STAR significa Context. As seis letras são Context, Objective, Style, Tone, Audience e Response.
+- <strong>CO-STAR é uma estrutura de prompt de 6 partes: Context, Objective, Style, Tone, Audience, Response format. Serve para estruturar prompts complexos de LLM porque obriga o escritor a especificar cada dimensão que afeta a qualidade do output.</strong>
+- O CO-STAR é atribuído à equipe de Ciência de Dados e IA da GovTech Singapura, a agência de tecnologia do governo singapuriano, e consta em seu Prompt Engineering Playbook (<a href="https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/" class="text-primary hover:under
+- CO-STAR é uma estrutura de prompt em seis partes: Context, Objective, Style, Tone, Audience e Response.
+- Você diz ao modelo a situação, a tarefa, o estilo, o tom, o leitor e o formato da resposta.
+- Modelo de prompt CO-STAR com exemplo
+- Copie o bloco e preencha cada campo. Os títulos separam o contexto da tarefa. O exemplo é o e-mail sobre o atraso do projeto.
+- # CONTEXT #\nO projeto do segundo trimestre está 3 semanas atrasado por causa de um fornecedor.\n\n# OBJECTIVE #\nInformar a equipe e tranquilizá-la.\n\n# STYLE #\nEscrita profissional.\n\n# TONE #\nEmpático, focado em soluções.\n\n# AUDIENCE #\n12 engenheiros com experiências variadas.\n\n# RESPONS
+- Nem sempre os seis campos são necessários. O [playbook da GovTech](https://www.developer.tech.gov.sg/products/collections/data-science-and-artificial-intelligence/playbooks/prompt-engineering-playbook-beta-v3.pdf) orienta combiná-los conforme o objetivo.
+- Comece curto e ajuste em mensagens seguintes se a resposta errar o alvo.
+- O CO-STAR deixa o pedido mais claro, mas não torna os fatos corretos: confira nomes, números e afirmações.
+- Modelos locais: um [preprint do arXiv de 2025](https://arxiv.org/abs/2510.12637v1) relata resultados menos consistentes com CO-STAR em modelos pequenos executados localmente quando a resposta é muito restrita. A PromptQuorum não testou isso.
+- CO-STAR não é a ferramenta certa para cada tarefa. Adiciona mais valor para criação de documentos, comunicações com clientes, relatórios formais e qualquer output onde voz, formato e consistência de audiência importam. Um prompt CO-STAR exige algumas frases a mais de preparação, o que pode poupar ro
+- O que significa CO-STAR e o que é o S?
+- CO-STAR significa Context, Objective, Style, Tone, Audience e Response. O S é Style: o jeito de escrever, por exemplo formal, técnico ou típico de uma profissão. Um prompt CO-STAR é um prompt que informa esses seis pontos.
+- O CO-STAR foca nas características da saída: estilo, tom, audiência e formato. RISEN (Role, Instructions, Steps, End goal, Narrowing) dá peso ao processo e aos limites. TRACE, muitas vezes expandido como Task, Request, Action, Context, Example, acrescenta um exemplo do resultado desejado. As expansõ
+- Não conhecemos nenhum estudo que classifique as seis partes por importância. Um ponto de partida prático é o Objective: um objetivo vago costuma gerar uma resposta vaga, por mais que Style, Tone e Audience sejam cuidados. O playbook da GovTech recomenda descrever a tarefa da forma mais específica po
+- O CO-STAR é uma forma geral de escrever instruções, não um recurso de um modelo específico, e serve com qualquer modelo de chat que aceite prompts em linguagem natural. O quanto cada modelo segue os seis campos varia, então confira a saída.
+- Por que usar CO-STAR em auditoria interna ou outra tarefa profissional?
+- Ele faz você registrar o contexto da auditoria, a entrega exata, o registro, os leitores e o formato do relatório antes da resposta. Os rascunhos ficam mais uniformes e fáceis de revisar. Ele não verifica fatos nem substitui o julgamento profissional, e dados confidenciais só devem ir para ferrament
+- Todo prompt precisa das seis partes do CO-STAR?
+- Não. O playbook da GovTech orienta combiná-las conforme o objetivo. Context e Objective trazem o contexto e a tarefa; acrescente Style, Tone, Audience e Response quando o resultado depender deles.
+- [Guia completo do framework CO-STAR](/pt/prompt-engineering/co-star-framework)
+- [Qual é o melhor LLM agora?](/pt/prompt-bites/best-llm-right-now)
+- CO-STAR significa Context, Objective, Style, Tone, Audience, Response. La C es Context. Atribuido a GovTech Singapur; Con plantilla y ejemplo.
+- La C de CO-STAR significa Context. Las seis letras son Context, Objective, Style, Tone, Audience y Response.
+- <strong>CO-STAR es una estructura de prompt de 6 partes: Context, Objective, Style, Tone, Audience, Response format. Sirve para estructurar prompts complejos de LLM porque obliga al escritor a especificar cada dimensión que afecta la calidad del output.</strong>
+- CO-STAR se atribuye al equipo de Ciencia de Datos e IA de GovTech Singapur, la agencia tecnológica del gobierno singapurense, y aparece en su Prompt Engineering Playbook (<a href="https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/" class="text-primary hover:underl
+- CO-STAR es una estructura de prompt de seis partes: Context, Objective, Style, Tone, Audience y Response.
+- Le dices al modelo la situación, la tarea, el estilo, el tono, el lector y la forma de la respuesta.
+- Plantilla de prompt CO-STAR con ejemplo
+- Copia el bloque y completa cada campo. Los encabezados separan el contexto de la tarea. El ejemplo es el correo sobre el retraso del proyecto.
+- # CONTEXT #\nEl proyecto del segundo trimestre lleva 3 semanas de retraso por un proveedor.\n\n# OBJECTIVE #\nInformar al equipo y tranquilizarlo.\n\n# STYLE #\nRedacción profesional.\n\n# TONE #\nEmpático, centrado en soluciones.\n\n# AUDIENCE #\n12 ingenieros con distinta experiencia.\n\n# RESPONS
+- No siempre necesitas los seis campos. El [playbook de GovTech](https://www.developer.tech.gov.sg/products/collections/data-science-and-artificial-intelligence/playbooks/prompt-engineering-playbook-beta-v3.pdf) aconseja combinarlos según el objetivo.
+- Empieza con algo breve y ajusta con mensajes de seguimiento si la respuesta falla.
+- CO-STAR aclara la petición, pero no vuelve ciertos los datos: revisa nombres, cifras y afirmaciones.
+- Modelos locales: un [preprint de arXiv de 2025](https://arxiv.org/abs/2510.12637v1) informa de resultados de CO-STAR menos consistentes en modelos pequeños ejecutados en local cuando la respuesta está muy acotada. PromptQuorum no lo ha probado.
+- CO-STAR no es la herramienta correcta para cada tarea. Añade más valor para creación de documentos, comunicaciones al cliente, reportes formales, y cualquier output donde voz, formato y consistencia de audiencia importan. Un prompt CO-STAR requiere algunas frases más de preparación, lo que puede aho
+- ¿Qué significa CO-STAR y qué es la S?
+- CO-STAR significa Context, Objective, Style, Tone, Audience y Response. La S es Style: la forma de escribir, por ejemplo formal, técnica o propia de una profesión. Un prompt CO-STAR es un prompt que indica esas seis cosas.
+- CO-STAR se centra en las características de la salida: estilo, tono, audiencia y formato. RISEN (Role, Instructions, Steps, End goal, Narrowing) da peso al proceso y a los límites. TRACE, que suele desarrollarse como Task, Request, Action, Context, Example, añade un ejemplo del resultado deseado. Lo
+- No conocemos ningún estudio que ordene las seis partes por importancia. Un punto de partida práctico es el Objective: un objetivo vago suele dar una respuesta vaga, por mucho que se cuiden Style, Tone y Audience. El playbook de GovTech aconseja describir la tarea con la mayor precisión posible.
+- CO-STAR es una forma general de redactar instrucciones, no una función de un modelo concreto, así que sirve con cualquier modelo de chat que acepte prompts en lenguaje natural. El grado en que sigue los seis campos varía según el modelo: revisa la salida.
+- ¿Por qué usar CO-STAR en una auditoría interna u otra tarea profesional?
+- Obliga a escribir el contexto de la auditoría, el entregable exacto, el registro, los lectores y el formato del informe antes de que el modelo responda. Los borradores salen más uniformes y fáciles de revisar. No verifica los datos ni sustituye el criterio profesional, y la información confidencial 
+- ¿Hacen falta las seis partes de CO-STAR en cada prompt?
+- No. El playbook de GovTech aconseja combinarlas según el objetivo. Context y Objective aportan el contexto y la tarea; añade Style, Tone, Audience y Response cuando el resultado dependa de ellos.
+- [Guía completa del framework CO-STAR](/es/prompt-engineering/co-star-framework)
+- [¿Cuál es el mejor LLM ahora?](/es/prompt-bites/best-llm-right-now)
+- CO-STAR 即 Context、Objective、Style、Tone、Audience、Response。C 代表 Context。相传出自新加坡 GovTech，附模板和示例。
+- CO-STAR 中的 C 代表 Context（背景）。六个字母依次是 Context、Objective、Style、Tone、Audience、Response。
+- <strong>CO-STAR 是一个六组件提示结构，涵盖了语言模型产生有针对性、一致输出所需的主要变量：背景情况、任务、期望的写作风格、情感基调、目标读者和所需的输出格式。</strong> 填写这些组件可以减少模型的猜测。
+- CO-STAR 被认为出自新加坡政府科技机构 GovTech Singapore 的数据科学与人工智能团队，并收录于其 Prompt Engineering Playbook（<a href="https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">GovTech 介绍</a>、<a href="https://www.
+- CO-STAR 是由 Context、Objective、Style、Tone、Audience、Response 组成的六部分提示结构。
+- 告诉模型现在的情况、要做什么、用什么风格和语气、给谁看、以什么形式回答。
+- 复制下面的模块并填写每个字段。带标签的标题把背景和任务分开。示例是项目延期邮件。
+- # CONTEXT #\n第二季度项目因供应商延误落后 3 周。\n\n# OBJECTIVE #\n告知团队情况并让大家安心。\n\n# STYLE #\n专业的商务写作。\n\n# TONE #\n体谅、以解决方案为重。\n\n# AUDIENCE #\n12 名资历不一的工程师。\n\n# RESPONSE #\n带主题行、约 150 词的邮件。
+- 并非每次都需要六项。[GovTech 的 Playbook](https://www.developer.tech.gov.sg/products/collections/data-science-and-artificial-intelligence/playbooks/prompt-engineering-playbook-beta-v3.pdf) 建议按目标自由组合。
+- CO-STAR 让请求更清楚，但不能保证事实正确，请核对名称、数字和说法。
+- 本地模型：一篇 [2025 年的 arXiv 预印本](https://arxiv.org/abs/2510.12637v1) 称，在本地运行的小模型上，对答案格式受限的任务，CO-STAR 的结果不够稳定。PromptQuorum 未测试过这一点。
+- CO-STAR 并非适合所有任务的工具。它对文档创建、面向客户的沟通、正式报告以及需要语气、格式和受众一致性的输出最有价值。CO-STAR 提示需要多写几句背景设置，但可能减少反复修改。
+- 看一个例子。<strong>修改前：</strong>“给团队写一封关于项目延期的邮件。”<strong>修改后：</strong>“Context：第二季度项目因供应商延误落后 3 周。Objective：告知团队并让大家安心。Style：专业。Tone：体谅、以解决方案为重。Audience：12 名资历不一的工程师。Response：带主题行的 150 词邮件。”CO-STAR 版本为初稿提供了多得多的约束条件。
+- CO-STAR 代表 Context、Objective、Style、Tone、Audience、Response。S 是 Style（写作风格），例如正式、技术性或某一职业的表达方式。CO-STAR 提示就是写明这六点的提示。
+- CO-STAR 侧重输出特征：风格、基调、受众和格式。RISEN（Role、Instructions、Steps、End goal、Narrowing）强调流程和限制。TRACE 常展开为 Task、Request、Action、Context、Example，加入了期望结果的示例。不同来源的展开方式有差异。CO-STAR 把 Style 和 Tone 分为两个字段，而上述形式的 RISEN 和 TRACE 没有。
+- 据我们所知，没有研究对这六个部分进行排序。比较实用的起点是 Objective：目标含糊时，即使 Style、Tone 和 Audience 设定得很细，回答往往仍然含糊。GovTech 的 Playbook 建议尽可能具体地描述任务。
+- CO-STAR 是一种通用的指令写法，不是某个模型的专属功能，任何接受自然语言提示的聊天模型都可以使用。不同模型对六个字段的遵循程度不同，请检查输出。
+- 为什么在内部审计等专业任务中使用 CO-STAR？
+- 它要求在模型回答前写清审计背景、具体交付物、语域、读者和报告格式，草稿因此更一致、更便于复核。它不会核实事实，也不能代替专业判断；机密数据只应输入单位批准的工具。
+- 不需要。GovTech 的 Playbook 建议按目标组合使用。Context 和 Objective 提供背景与任务；当结果取决于风格、语气、读者或格式时，再加入另外四项。
+- [CO-STAR 提示工程完整指南](/zh/prompt-engineering/co-star-framework)
+- [目前最好的 LLM 是哪个？](/zh/prompt-bites/best-llm-right-now)
+- ⁨CO-STAR⁩ تعني ⁨Context⁩ و⁨Objective⁩ و⁨Style⁩ و⁨Tone⁩ و⁨Audience⁩ و⁨Response⁩. الحرف ⁨C⁩ هو ⁨Context⁩. يُنسب إلى ⁨GovTech⁩ سنغافورة مع قالب ومثال.
+- الحرف ⁨C⁩ في ⁨CO-STAR⁩ يعني ⁨Context⁩ أي السياق. والحروف الستة هي ⁨Context⁩ و⁨Objective⁩ و⁨Style⁩ و⁨Tone⁩ و⁨Audience⁩ و⁨Response⁩.
+- يُنسب ⁨CO-STAR⁩ إلى فريق علوم البيانات والذكاء الاصطناعي في ⁨GovTech Singapore⁩، الوكالة التقنية للحكومة السنغافورية، ويرد في دليلها ⁨Prompt Engineering Playbook⁩ (<a href="https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/" class="text-primary hover:underline" ta
+- ⁨CO-STAR⁩ بنية أوامر من ستة أجزاء: ⁨Context⁩ و⁨Objective⁩ و⁨Style⁩ و⁨Tone⁩ و⁨Audience⁩ و⁨Response⁩.
+- تخبر النموذج بالموقف والمهمة وأسلوب الكتابة والنبرة والقارئ وشكل الإجابة.
+- قالب أمر ⁨CO-STAR⁩ مع مثال
+- انسخ الكتلة أدناه واملأ كل حقل. تفصل العناوين بين الخلفية والمهمة. المثال هو رسالة تأخر المشروع.
+- # CONTEXT #\nمشروع الربع الثاني متأخر 3 أسابيع بسبب تأخر أحد الموردين.\n\n# OBJECTIVE #\nإبلاغ الفريق وطمأنته.\n\n# STYLE #\nكتابة مهنية.\n\n# TONE #\nمتعاطفة وتركّز على الحلول.\n\n# AUDIENCE #\n12 مهندسًا بخبرات متفاوتة.\n\n# RESPONSE #\nرسالة بريد من نحو 150 كلمة مع سطر موضوع.
+- لا تحتاج إلى الحقول الستة في كل مرة. ينصح [دليل GovTech](https://www.developer.tech.gov.sg/products/collections/data-science-and-artificial-intelligence/playbooks/prompt-engineering-playbook-beta-v3.pdf) بدمجها حسب الهدف.
+- ابدأ بصيغة قصيرة ثم حسّنها برسائل متابعة إذا أخطأت الإجابة الهدف.
+- يجعل ⁨CO-STAR⁩ الطلب أوضح لكنه لا يضمن صحة المعلومات، فتحقق من الأسماء والأرقام والادعاءات.
+- النماذج المحلية: تشير [مسودة بحثية على arXiv من عام 2025](https://arxiv.org/abs/2510.12637v1) إلى أن نتائج ⁨CO-STAR⁩ أقل اتساقًا في النماذج الصغيرة المشغّلة محليًا عندما تكون الإجابة مقيّدة. لم تختبر ⁨PromptQuorum⁩ ذلك.
+- CO-STAR ليس الأداة المناسبة لكل مهمة. يُضيف أكبر قيمة لإنشاء الوثائق والتواصل مع العملاء والتقارير الرسمية وأي مخرجات تتطلب تناسقًا في الصوت والتنسيق والجمهور. يتطلب أمر CO-STAR بضع جمل إضافية للإعداد، وقد يوفر ذلك جولات من التصحيح.
+- ماذا يعني ⁨CO-STAR⁩ وما هو الحرف ⁨S⁩؟
+- يعني ⁨CO-STAR⁩ الكلمات ⁨Context⁩ و⁨Objective⁩ و⁨Style⁩ و⁨Tone⁩ و⁨Audience⁩ و⁨Response⁩. الحرف ⁨S⁩ هو ⁨Style⁩: طريقة الكتابة، مثل الرسمية أو التقنية أو أسلوب مهنة معينة. وأمر ⁨CO-STAR⁩ هو أمر يذكر هذه النقاط الست.
+- يركّز ⁨CO-STAR⁩ على خصائص المخرجات: الأسلوب والنبرة والجمهور والتنسيق. أما ⁨RISEN⁩ (⁨Role⁩ و⁨Instructions⁩ و⁨Steps⁩ و⁨End goal⁩ و⁨Narrowing⁩) فيركّز على خطوات العمل والحدود. ويُفكّ ⁨TRACE⁩ غالبًا إلى ⁨Task⁩ و⁨Request⁩ و⁨Action⁩ و⁨Context⁩ و⁨Example⁩، ويضيف مثالًا على النتيجة المطلوبة. تختلف صيغ فك ا
+- لا نعرف دراسة ترتّب الأجزاء الستة حسب الأهمية. نقطة البداية العملية هي ⁨Objective⁩: الهدف الغامض يؤدي غالبًا إلى إجابة غامضة مهما ضُبطت ⁨Style⁩ و⁨Tone⁩ و⁨Audience⁩ بعناية. ويوصي دليل ⁨GovTech⁩ بوصف المهمة بأكبر قدر ممكن من التحديد.
+- ⁨CO-STAR⁩ أسلوب عام لكتابة التعليمات وليس ميزة في نموذج بعينه، لذا يمكن استخدامه مع أي نموذج محادثة يقبل الأوامر باللغة الطبيعية. يختلف مدى التزام النماذج بالحقول الستة، فراجع المخرجات.
+- لماذا يُستخدم ⁨CO-STAR⁩ في التدقيق الداخلي أو المهام المهنية الأخرى؟
+- لأنه يجعلك تدوّن سياق التدقيق والمخرج المطلوب ومستوى اللغة والقراء وصيغة التقرير قبل أن يجيب النموذج، فتصبح المسودات أكثر اتساقًا وأسهل مراجعة. لكنه لا يتحقق من الحقائق ولا يغني عن الحكم المهني، ويجب ألا تُدخل البيانات السرية إلا في أدوات معتمدة.
+- هل يحتاج كل أمر إلى أجزاء ⁨CO-STAR⁩ الستة؟
+- لا. ينصح دليل ⁨GovTech⁩ بدمجها حسب الهدف. يقدّم ⁨Context⁩ و⁨Objective⁩ الخلفية والمهمة، وتُضاف ⁨Style⁩ و⁨Tone⁩ و⁨Audience⁩ و⁨Response⁩ عندما تتوقف النتيجة عليها.
+- [الدليل الكامل لإطار CO-STAR](/ar/prompt-engineering/co-star-framework)
+- [ما أفضل نموذج LLM الآن؟](/ar/prompt-bites/best-llm-right-now)
+- CO-STAR는 Context, Objective, Style, Tone, Audience, Response의 약자입니다. C는 Context입니다. GovTech 싱가포르에서 유래한 것으로 알려지며 템플릿과 예시를 제공합니다.
+- CO-STAR의 C는 Context(맥락)입니다. 여섯 글자는 Context, Objective, Style, Tone, Audience, Response를 뜻합니다.
+- <strong>CO-STAR는 6개 구성 요소 프롬프트 구조입니다: Context, Objective, Style, Tone, Audience, Response format. 언어 모델이 목표 지향적이고 일관된 출력을 생성하는 데 필요한 주요 변수를 다루므로 복잡한 LLM 프롬프트를 구조화하는 데 쓰입니다.</strong>
+- CO-STAR는 싱가포르 정부 기술 기관 GovTech Singapore의 데이터 사이언스·AI 팀에서 나온 것으로 알려져 있으며, 해당 기관의 Prompt Engineering Playbook에도 수록되어 있습니다(<a href="https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/" class="text-primary hover:underline" target="_blank" rel="noopener noreferrer">Gov
+- 아래 블록을 복사해 각 항목을 채우십시오. 제목을 붙이면 배경과 작업이 구분됩니다. 예시는 프로젝트 지연 이메일입니다.
+- # CONTEXT #\n2분기 프로젝트가 협력업체 지연으로 3주 늦어졌습니다.\n\n# OBJECTIVE #\n팀에 상황을 알리고 안심시키기.\n\n# STYLE #\n전문적인 업무 문체.\n\n# TONE #\n공감적이고 해결 중심.\n\n# AUDIENCE #\n경력이 다양한 엔지니어 12명.\n\n# RESPONSE #\n제목이 있는 150단어 안팎의 이메일.
+- 매번 여섯 항목이 모두 필요한 것은 아닙니다. [GovTech Playbook](https://www.developer.tech.gov.sg/products/collections/data-science-and-artificial-intelligence/playbooks/prompt-engineering-playbook-beta-v3.pdf)은 목적에 맞게 조합하라고 안내합니다.
+- 짧게 시작하고, 답이 빗나가면 후속 메시지로 다듬으십시오.
+- CO-STAR는 요청을 분명하게 해 주지만 사실을 보장하지는 않습니다. 이름, 수치, 주장을 확인하십시오.
+- 로컬 모델: [2025년 arXiv 사전 공개 논문](https://arxiv.org/abs/2510.12637v1)은 로컬에서 실행하는 소형 모델이 답 형식이 제한된 작업에서 CO-STAR 결과가 덜 일관적이라고 보고했습니다. PromptQuorum은 이를 시험하지 않았습니다.
+- CO-STAR는 모든 작업에 적합한 도구가 아닙니다. 문서 작성, 고객 대상 커뮤니케이션, 공식 보고서, 그리고 어조, 형식, 독자 일관성이 중요한 출력에 가장 큰 가치를 발휘합니다. CO-STAR 프롬프트는 설정 문장이 몇 개 더 필요하지만 그만큼 수정 횟수를 줄일 수 있습니다.
+- CO-STAR 뜻은 무엇이며 S는 무엇입니까?
+- CO-STAR는 Context, Objective, Style, Tone, Audience, Response의 머리글자입니다. S는 Style(문체)로, 격식체, 기술적 문체, 특정 직업의 글쓰기 방식 등을 지정합니다. CO-STAR 프롬프트는 이 여섯 가지를 밝힌 프롬프트입니다.
+- CO-STAR는 문체, 어조, 독자, 형식 같은 출력 특성에 초점을 둡니다. RISEN(Role, Instructions, Steps, End goal, Narrowing)은 절차와 제한을 중시합니다. TRACE는 흔히 Task, Request, Action, Context, Example로 풀이되며 원하는 결과의 예시를 더합니다. 풀이 방식은 출처마다 다릅니다. CO-STAR는 Style과 Tone을 별도 항목으로 두지만, 위 형태의 RISEN과 TRACE는 그렇지 않습니다.
+- 여섯 요소의 중요도를 순위로 매긴 연구는 알려진 바가 없습니다. 실용적인 출발점은 Objective입니다. 목표가 모호하면 Style, Tone, Audience를 꼼꼼히 정해도 답이 모호해지기 쉽습니다. GovTech Playbook은 작업을 최대한 구체적으로 쓰라고 권합니다.
+- CO-STAR는 지시문을 작성하는 일반적인 방식이며 특정 모델의 기능이 아닙니다. 자연어 프롬프트를 받는 채팅 모델이라면 사용할 수 있습니다. 여섯 항목을 따르는 정도는 모델마다 다르므로 결과를 확인하십시오.
+- 내부 감사 같은 전문 업무에 CO-STAR를 쓰는 이유는 무엇입니까?
+- 모델이 답하기 전에 감사 배경, 필요한 산출물, 문체, 독자, 보고서 형식을 적게 되기 때문입니다. 초안이 더 일정해지고 검토하기 쉬워집니다. 사실을 검증하거나 전문가의 판단을 대신하지는 않으며, 기밀 데이터는 조직이 승인한 도구에만 입력해야 합니다.
+- 모든 프롬프트에 CO-STAR 여섯 요소가 다 필요합니까?
+- 아니요. GovTech Playbook은 목적에 따라 조합하라고 안내합니다. Context와 Objective로 배경과 작업을 주고, 결과가 달라질 때 Style, Tone, Audience, Response를 더하십시오.
