@@ -1,0 +1,326 @@
+
+## 2026-12-13 (vs origin/main)
+- One-Liner Card takes under 2 minutes and prevents a common documentation failure
+- PromptHub keeps prompt versions and logs parameter changes, which covers much of the Version Block
+- A Copyable Prompt Documentation Template
+- PromptHub offers built-in version history and review; Git works for engineering teams with good commit discipline
+- Silent regression is often the costliest failure. A team modifies a production prompt to fix one issue, inadvertently breaks another, and has no baseline to compare against. Without version history and a test suite header, diagnosing the regression requires manual comparison and guesswork.
+- Purpose: record design decisions that aren\'t obvious from the prompt text. Fields: decision made, alternatives considered, reason this option was chosen, date. Use when: a non-obvious design choice is made (e.g., why a specific effort level or temperature was set, why a particular constraint was ad
+- Purpose: record the model parameters used in production. Fields: model (e.g., GPT-6.2 Sol, Claude Sonnet 5.5), reasoning effort, temperature and top_p where the model accepts them, max tokens, stop sequences, system prompt version, user prompt version. Use when: a prompt is deployed to production. S
+- A Copyable Prompt Documentation Template
+- **One Markdown file per prompt can hold all six templates.** Keep it next to the prompt, fill the header first and add the other blocks when they apply.
+- Besides the six blocks, record the input variables, the expected output format, one named owner and what triggers a review, for example a model change. If your model rejects sampling settings, leave them out: [Claude Sonnet 5.5 returns an error](https://platform.claude.com/docs/en/models/sonnet-5-5/
+- PromptHub: prompt management with version history and merge requests for team review. USD list prices on 13 December 2026, monthly billing: Free $0 (public prompts only), Pro $12 per month (one user), Team $20 per user per month (adds evaluations and CI pipelines). Yearly billing: $9 and $15.
+- Notion: works for teams managing prompts as documents rather than code. Easy to set up. It keeps page version history but has no prompt-specific testing — treat as a documentation layer, not a source of truth.
+- Braintrust: runs evaluations with datasets and scorers and supports prompt versioning. Keep the Test Suite Header next to the evaluation results there.
+- PromptQuorum: [prompt optimization platform](/features) for sending documented prompts to 25+ AI models at once. Use it to check whether a documented prompt holds up across models before committing a version. Free public beta.
+- Documentation stored in a separate system (Notion, Confluence, Google Docs) from the prompt tends to go stale. Documentation that lives with the prompt is far easier to keep current.
+- The minimum is a one-liner card: prompt purpose (one sentence), target model, date created, and author. This takes 2 minutes to write and prevents a common documentation failure — prompts whose purpose is unknown 6 months later.
+- Store prompt documentation in the same location as the prompt itself. Git works for prompts stored as code files. PromptHub provides structured storage with version history and merge requests for review. Notion works for teams managing prompts as documents; it keeps page history but is not built for
+- Three lines: what changed (one sentence), why (the problem the change solves), and what test confirmed it worked. Teams that skip the "why" tend to revert to the previous pattern after the author leaves.
+- What is a prompt documentation template?
+- A fixed set of fields you fill in for each prompt: purpose, target model, author, date, input variables, expected output, test criteria and change history. It documents a prompt; it is not the prompt itself.
+- Yes. PromptHub keeps version history and logs changes to prompts, parameters and models when you open a merge request. Keep the fields it does not have, such as the change rationale, in your own template or the merge request discussion.
+- Can I use these templates for prompts that generate code documentation?
+- Yes. A prompt that writes docstrings or README text is documented like any other: record the input (file or function), the required output format, a few golden input and output pairs, and known failure modes such as describing behaviour the code does not have.
+- https://docs.braintrust.dev/
+- Notion Help: Version history
+- https://www.notion.com/help/duplicate-delete-and-restore-content
+- https://www.prompthub.us/pricing
+- PromptHub: Prompt Versioning
+- https://www.prompthub.us/features/prompt-versioning
+- Anthropic: Claude Sonnet 5.5 migration guide
+- https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide
+- https://developers.openai.com/api/docs/models
+- Einzeiler-Karte dauert unter 2 Minuten und verhindert einen häufigen Dokumentationsfehler
+- PromptHub speichert Versionen und protokolliert Parameteränderungen, was viele Felder des Versionsblocks abdeckt
+- Vorlage zur Prompt-Dokumentation zum Kopieren
+- PromptHub bringt Versionsverlauf und Prüfung mit; Git passt für Entwicklerteams mit guter Commit-Disziplin
+- Stille Regression ist oft die teuerste Fehlerart. Ein Team ändert einen Produktions-Prompt, um ein Problem zu beheben, beschädigt dabei unbeabsichtigt ein anderes und hat keine Ausgangsbasis für den Vergleich.
+- Dokumentieren Sie jeden Prompt, der mehr als einmal verwendet, in gemeinsamer Infrastruktur gespeichert oder in der Produktion eingesetzt wird. Einmalige Versuchs-Prompts in einer einzigen Sitzung brauchen das nicht.
+- Zweck: minimaler Nachweis für jeden wiederverwendeten Prompt. Felder: Prompt-Name, Zweck (1 Satz), Zielmodell, Erstellungsdatum, Autor. Einsatz: wenn ein Prompt erstmals gespeichert wird. Ablage: ein gemeinsames Werkzeug (Notion, Git, PromptHub).
+- Zweck: Prompt-Verlauf verfolgen. Felder: Versionsnummer, Änderungsdatum, Autor, Was geändert wurde (1 Satz), Grund für die Änderung (1 Satz), Testergebnis-Zusammenfassung. Einsatz: wenn ein Prompt geändert wird. Ablage: Git-Commit-Nachricht oder Versionseintrag in PromptHub.
+- Zweck: Abnahmekriterien vor dem Schreiben von Tests definieren. Felder: Testziel, Erfolgskriterien, Golden-Examples (2–3 Ein-/Ausgabe-Paare), bekannte Fehlermuster. Einsatz: wenn ein Prompt in die Testsuite aufgenommen wird. Ablage: neben der Testdatei in Git oder im Braintrust-Projekt.
+- Zweck: Designentscheidungen aufzeichnen, die nicht offensichtlich sind. Felder: getroffene Entscheidung, betrachtete Alternativen, Begründung, Datum. Einsatz: bei einer nicht offensichtlichen Entscheidung (etwa zur Reasoning-Stufe oder Temperatur). Ablage: Dokument, auf das der Versionsblock verweis
+- Zweck: erklären, warum ein Prompt geändert wurde. Felder: Problembeschreibung, vorgenommene Änderung, erwartete Verbesserung, gemessenes Ergebnis. Einsatz: wenn ein Prompt nach einem Fehler oder einer Regression geändert wird. Ablage: Git-Commit-Text oder Änderungsnotiz in PromptHub.
+- Zweck: Modellparameter in der Produktion aufzeichnen. Felder: Modell (z. B. GPT-6.2 Sol, Claude Sonnet 5.5), Reasoning-Stufe, Temperatur und Top-P, sofern das Modell sie annimmt, Max-Tokens, Stop-Sequenzen, System-Prompt-Version, User-Prompt-Version. Einsatz: beim Produktivsetzen. Ablage: Deployment
+- Vorlage zur Prompt-Dokumentation zum Kopieren
+- **Eine Markdown-Datei pro Prompt kann alle sechs Vorlagen aufnehmen.** Legen Sie sie neben den Prompt, füllen Sie zuerst den Kopf aus und ergänzen Sie die übrigen Blöcke bei Bedarf.
+- Halten Sie zusätzlich die Eingabevariablen, das erwartete Ausgabeformat, eine verantwortliche Person und den Auslöser für eine Überprüfung fest, etwa einen Modellwechsel. Lehnt Ihr Modell Sampling-Einstellungen ab, lassen Sie sie weg: [Claude Sonnet 5.5 gibt bei temperature, top_p und top_k einen Fe
+- PromptHub: Prompt-Management mit Versionsverlauf und Merge-Requests für die Prüfung im Team. Listenpreise in US-Dollar am 13. Dezember 2026 bei monatlicher Abrechnung: Free 0 $ (nur öffentliche Prompts), Pro 12 $ pro Monat (ein Nutzer), Team 20 $ pro Nutzer und Monat (zusätzlich Evaluierungen und CI
+- Notion: für Teams, die Prompts als Dokumente verwalten. Einfach einzurichten. Es gibt einen Seitenverlauf, aber keine auf Prompts zugeschnittenen Tests.
+- Braintrust: führt Evaluierungen mit Datensätzen und Scorern aus und unterstützt Prompt-Versionierung. Dort kann der Testsuite-Header neben den Ergebnissen liegen.
+- PromptQuorum: [Plattform zur Prompt-Optimierung](/de/features), die dokumentierte Prompts gleichzeitig an mehr als 25 KI-Modelle sendet. So prüfen Sie vor dem Festschreiben einer Version, ob der Prompt modellübergreifend funktioniert. Kostenlose öffentliche Beta.
+- Dokumentation in einem separaten System (Notion, Confluence, Google Docs) wird meist schnell veraltet. Dokumentation beim Prompt lässt sich viel leichter aktuell halten.
+- Das Minimum ist eine Einzeiler-Karte: Prompt-Zweck (ein Satz), Zielmodell, Erstellungsdatum, Autor. Dauert 2 Minuten und verhindert einen häufigen Dokumentationsfehler.
+- Ja. PromptHub führt einen Versionsverlauf und protokolliert bei einem Merge-Request Änderungen an Prompt, Parametern und Modell. Felder, die dort fehlen, etwa die Änderungsbegründung, halten Sie in Ihrer Vorlage oder in der Diskussion zum Merge-Request fest.
+- Was ist eine Vorlage für die Prompt-Dokumentation?
+- Ein fester Satz von Feldern, die Sie für jeden Prompt ausfüllen: Zweck, Zielmodell, Autor, Datum, Eingabevariablen, erwartete Ausgabe, Testkriterien und Änderungsverlauf. Sie dokumentiert einen Prompt und ist nicht der Prompt selbst.
+- Eignen sich die Vorlagen auch für Prompts, die Code-Dokumentation erzeugen?
+- Ja. Ein Prompt, der Docstrings oder README-Texte schreibt, wird wie jeder andere dokumentiert: Eingabe (Datei oder Funktion), geforderte Ausgabeform, einige Golden-Examples und bekannte Fehlermuster, etwa beschriebenes Verhalten, das der Code nicht hat.
+- Versionskontrolle für Prompts
+- /de/prompt-engineering/prompt-version-control-workflows
+- Prompt-Governance in der Produktion
+- /de/prompt-engineering/prompt-governance-in-production
+- Prompt-Bibliotheken für Teams verwalten
+- /de/prompt-engineering/prompt-library-management-for-teams
+- Eine Prompt-Bibliothek aufbauen
+- /de/prompt-engineering/build-a-prompt-library
+- Prompt-Review-Workflow für Teams
+- /de/prompt-engineering/prompt-review-workflow-for-teams
+- https://docs.braintrust.dev/
+- Notion Help: Version history
+- https://www.notion.com/help/duplicate-delete-and-restore-content
+- https://www.prompthub.us/pricing
+- PromptHub: Prompt Versioning
+- https://www.prompthub.us/features/prompt-versioning
+- Anthropic: Claude Sonnet 5.5 migration guide
+- https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide
+- https://developers.openai.com/api/docs/models
+- La Tarjeta One-Liner tarda menos de 2 minutos y previene un fallo de documentación frecuente
+- PromptHub guarda versiones y registra cambios de parámetros, lo que cubre buena parte del Bloque de Versión
+- Plantilla de documentación de prompts para copiar
+- PromptHub incluye historial de versiones y revisión; Git funciona para equipos de ingeniería con buena disciplina de commits
+- La regresión silenciosa suele ser el fallo más costoso. Un equipo modifica un prompt de producción para solucionar un problema, inadvertidamente rompe otro, y no tiene un baseline con el que comparar. Sin historial de versiones y un encabezado de suite de pruebas, diagnosticar la regresión requiere 
+- Propósito: registrar decisiones de diseño que no son obvias en el texto del prompt. Campos: decisión tomada, alternativas consideradas, razón por la que se eligió esta opción, fecha. Úsalo cuando: se toma una decisión de diseño no obvia (por ejemplo, por qué se fijó un nivel de razonamiento o una te
+- Propósito: registrar los parámetros del modelo utilizados en producción. Campos: modelo (por ejemplo, GPT-6.2 Sol, Claude Sonnet 5.5), nivel de razonamiento, temperatura y top_p si el modelo los admite, max tokens, stop sequences, versión del system prompt, versión del user prompt. Úsalo cuando: se 
+- Plantilla de documentación de prompts para copiar
+- **Un archivo Markdown por prompt puede reunir las seis plantillas.** Guárdalo junto al prompt, rellena primero la cabecera y añade los demás bloques cuando correspondan.
+- Anota además las variables de entrada, el formato de salida esperado, una persona responsable y qué activa una revisión, por ejemplo un cambio de modelo. Si tu modelo rechaza los ajustes de muestreo, omítelos: [Claude Sonnet 5.5 devuelve un error](https://platform.claude.com/docs/en/models/sonnet-5-
+- PromptHub: gestión de prompts con historial de versiones y merge requests para la revisión en equipo. Precios de lista en dólares el 13 de diciembre de 2026, facturación mensual: Free $0 (solo prompts públicos), Pro $12 al mes (un usuario), Team $20 por usuario al mes (añade evaluaciones y pipelines
+- Notion: funciona para equipos que gestionan prompts como documentos en lugar de código. Fácil de configurar. Guarda el historial de páginas, pero no incluye pruebas específicas para prompts — trátalo como capa de documentación, no como fuente de verdad.
+- Braintrust: ejecuta evaluaciones con datasets y scorers y admite versionado de prompts. Allí el Encabezado de Suite de Pruebas puede quedar junto a los resultados.
+- PromptQuorum: [plataforma de optimización de prompts](/es/features) para enviar prompts documentados a más de 25 modelos de IA a la vez. Úsala para comprobar si un prompt documentado se sostiene entre modelos antes de confirmar una versión. Beta pública gratuita.
+- La documentación almacenada en un sistema separado (Notion, Confluence, Google Docs) del prompt suele quedar obsoleta. La que vive con el prompt es mucho más fácil de mantener al día.
+- El mínimo es una tarjeta one-liner: propósito del prompt (una oración), modelo objetivo, fecha de creación y autor. Esto tarda 2 minutos en escribirse y previene un fallo de documentación frecuente — prompts cuyo propósito es desconocido 6 meses después.
+- Almacena la documentación de prompts en la misma ubicación que el prompt. Git funciona para prompts almacenados como archivos de código. PromptHub proporciona almacenamiento estructurado con historial de versiones y merge requests para la revisión. Notion funciona para equipos que gestionan prompts 
+- Tres líneas: qué cambió (una oración), por qué (el problema que resuelve el cambio) y qué prueba confirmó que funcionó. Los equipos que omiten el "por qué" suelen volver al patrón anterior cuando el autor se va.
+- Sí. PromptHub guarda el historial de versiones y, al abrir una merge request, registra los cambios en prompts, parámetros y modelos. Los campos que no tenga, como la justificación del cambio, anótalos en tu plantilla o en la discusión de la merge request.
+- ¿Qué es una plantilla de documentación de prompts?
+- Un conjunto fijo de campos que se rellena para cada prompt: propósito, modelo objetivo, autor, fecha, variables de entrada, salida esperada, criterios de prueba e historial de cambios. No es lo mismo que una plantilla de prompts: documenta el prompt, no lo sustituye.
+- ¿Sirven estas plantillas para prompts que generan documentación de código?
+- Sí. Un prompt que escribe docstrings o un README se documenta como cualquier otro: la entrada (archivo o función), el formato de salida exigido, algunos ejemplos golden y los modos de fallo conocidos, como describir un comportamiento que el código no tiene.
+- https://docs.braintrust.dev/
+- Notion Help: Version history
+- https://www.notion.com/help/duplicate-delete-and-restore-content
+- https://www.prompthub.us/pricing
+- PromptHub: Prompt Versioning
+- https://www.prompthub.us/features/prompt-versioning
+- Anthropic: Claude Sonnet 5.5 migration guide
+- https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide
+- https://developers.openai.com/api/docs/models
+- تستغرق بطاقة السطر الواحد أقل من دقيقتين وتمنع أحد إخفاقات التوثيق الشائعة
+- يحفظ PromptHub الإصدارات ويسجل تغييرات المعاملات، وهو ما يغطي جزءاً كبيراً من كتلة الإصدار
+- قالب توثيق أوامر جاهز للنسخ
+- يوفر PromptHub سجل إصدارات ومراجعة مدمجين؛ يعمل Git لفرق الهندسة ذات الانضباط الجيد في الالتزامات
+- غالباً ما يكون التراجع الصامت هو الإخفاق الأكثر تكلفة. يعدّل فريق ما أمراً إنتاجياً لحل مشكلة، فيكسر عن غير قصد مشكلة أخرى، ولا يملك خطاً أساسياً للمقارنة. بدون سجل إصدارات ورأس مجموعة اختبار، يتطلب تشخيص التراجع مقارنة يدوية وتخمينات.
+- الغرض: تسجيل قرارات التصميم غير الواضحة في نص الأمر. الحقول: القرار المتخذ، البدائل المدروسة، سبب اختيار هذا الخيار، التاريخ. متى تستخدمه: عند اتخاذ قرار تصميم غير واضح (مثلاً، لماذا تم تعيين مستوى جهد أو درجة حرارة معينة). التخزين: مستند مرتبط من كتلة الإصدار.
+- الغرض: تسجيل معاملات النموذج المستخدمة في الإنتاج. الحقول: النموذج (مثلاً GPT-6.2 Sol، Claude Sonnet 5.5)، مستوى جهد الاستدلال، درجة الحرارة وtop_p إن كان النموذج يقبلهما، الحد الأقصى للرموز، تسلسلات الإيقاف، إصدار أمر النظام، إصدار أمر المستخدم. متى تستخدمه: عند نشر أمر في الإنتاج. التخزين: ملف تهي
+- قالب توثيق أوامر جاهز للنسخ
+- **يمكن لملف Markdown واحد لكل أمر أن يضم القوالب الستة.** احفظه بجانب الأمر، واملأ الترويسة أولاً ثم أضف الكتل الأخرى عند الحاجة.
+- سجّل أيضاً متغيرات الإدخال، وصيغة المخرجات المتوقعة، ومسؤولاً واحداً محدداً، وما يستدعي المراجعة مثل تغيير النموذج. وإذا كان نموذجك يرفض إعدادات أخذ العينات فاحذفها: [يعيد Claude Sonnet 5.5 خطأً](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) عند إرسال temperature أو top_p أو
+- PromptHub: إدارة الأوامر مع سجل الإصدارات وطلبات الدمج لمراجعة الفريق. أسعار القائمة بالدولار الأمريكي بتاريخ 13 ديسمبر 2026 مع الفوترة الشهرية: Free مقابل 0 دولار (أوامر عامة فقط)، وPro مقابل 12 دولاراً شهرياً (مستخدم واحد)، وTeam مقابل 20 دولاراً لكل مستخدم شهرياً (يضيف التقييمات وخطوط CI). ومع ال
+- Notion: يعمل للفرق التي تدير الأوامر كوثائق بدلاً من الكود. سهل الإعداد. يحتفظ بسجل إصدارات الصفحات لكنه لا يوفر اختباراً خاصاً بالأوامر — تعامل معه كطبقة توثيق، لا كمصدر حقيقة.
+- Braintrust: يشغّل التقييمات باستخدام مجموعات البيانات ومقاييس التقييم ويدعم إصدارات الأوامر. يمكن حفظ رأس مجموعة الاختبار هناك بجانب النتائج.
+- PromptQuorum: [منصة تحسين الأوامر](/ar/features) لإرسال الأوامر الموثقة إلى أكثر من 25 نموذج ذكاء اصطناعي في آنٍ واحد. استخدمها للتحقق من صمود الأمر الموثق عبر النماذج قبل تثبيت الإصدار. نسخة تجريبية عامة مجانية.
+- التوثيق المخزَّن في نظام منفصل (Notion، Confluence، Google Docs) عن الأمر غالباً ما يصبح قديماً. أما ما يعيش مع الأمر فتحديثه أسهل بكثير.
+- الحد الأدنى هو بطاقة سطر واحد: غرض الأمر (جملة واحدة)، النموذج المستهدف، تاريخ الإنشاء، والمؤلف. تستغرق دقيقتين للكتابة وتمنع أحد إخفاقات التوثيق الشائعة — الأوامر التي يكون غرضها مجهولاً بعد 6 أشهر.
+- خزّن توثيق الأوامر في الموقع ذاته الذي يوجد فيه الأمر. يعمل Git للأوامر المخزنة كملفات كود. يوفر PromptHub تخزيناً منظماً مع سجل الإصدارات وطلبات الدمج للمراجعة. يعمل Notion للفرق التي تدير الأوامر كوثائق، ويحتفظ بسجل الصفحات لكنه غير مصمم لإدارة إصدارات الأوامر.
+- نعم. يحفظ PromptHub سجل الإصدارات ويسجل تغييرات الأوامر والمعاملات والنماذج عند فتح طلب دمج. أما الحقول غير المتوفرة فيه، مثل مبرر التغيير، فاحتفظ بها في قالبك أو في نقاش طلب الدمج.
+- ما هو قالب توثيق الأوامر؟
+- مجموعة ثابتة من الحقول تملؤها لكل أمر: الغرض، النموذج المستهدف، المؤلف، التاريخ، متغيرات الإدخال، المخرجات المتوقعة، معايير الاختبار وسجل التغييرات. القالب يوثق الأمر وليس هو الأمر نفسه.
+- هل تصلح هذه القوالب للأوامر التي تولّد توثيق الشيفرة؟
+- نعم. الأمر الذي يكتب docstrings أو ملف README يوثَّق مثل غيره: الإدخال (ملف أو دالة)، صيغة المخرجات المطلوبة، بعض الأمثلة الذهبية، وأوضاع الفشل المعروفة مثل وصف سلوك لا وجود له في الشيفرة.
+- https://docs.braintrust.dev/
+- Notion Help: Version history
+- https://www.notion.com/help/duplicate-delete-and-restore-content
+- https://www.prompthub.us/pricing
+- PromptHub: Prompt Versioning
+- https://www.prompthub.us/features/prompt-versioning
+- Anthropic: Claude Sonnet 5.5 migration guide
+- https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide
+- https://developers.openai.com/api/docs/models
+- O Cartão One-Liner leva menos de 2 minutos e previne uma falha de documentação comum
+- O PromptHub guarda versões e registra mudanças de parâmetros, o que cobre boa parte do Bloco de Versão
+- Modelo de documentação de prompts para copiar
+- O PromptHub traz histórico de versões e revisão; o Git funciona para equipes de engenharia com boa disciplina de commits
+- A regressão silenciosa costuma ser a falha mais custosa. Uma equipe modifica um prompt de produção para resolver um problema, inadvertidamente quebra outro, e não tem uma linha de base para comparar. Sem histórico de versões e um cabeçalho de suite de testes, diagnosticar a regressão requer comparaç
+- Propósito: registrar decisões de design que não são óbvias no texto do prompt. Campos: decisão tomada, alternativas consideradas, razão pela qual esta opção foi escolhida, data. Use quando: uma decisão de design não óbvia é tomada (por exemplo, por que um nível de raciocínio ou uma temperatura foi d
+- Propósito: registrar os parâmetros do modelo usados em produção. Campos: modelo (por exemplo, GPT-6.2 Sol, Claude Sonnet 5.5), nível de raciocínio, temperatura e top_p quando o modelo aceitar, max tokens, stop sequences, versão do system prompt, versão do user prompt. Use quando: um prompt é implant
+- Modelo de documentação de prompts para copiar
+- **Um arquivo Markdown por prompt pode reunir os seis modelos.** Guarde-o junto ao prompt, preencha primeiro o cabeçalho e acrescente os outros blocos quando se aplicarem.
+- Registre também as variáveis de entrada, o formato de saída esperado, uma pessoa responsável e o que dispara uma revisão, por exemplo uma troca de modelo. Se o seu modelo rejeita ajustes de amostragem, omita-os: [o Claude Sonnet 5.5 retorna erro](https://platform.claude.com/docs/en/models/sonnet-5-5
+- PromptHub: gerenciamento de prompts com histórico de versões e merge requests para revisão em equipe. Preços de tabela em dólares em 13 de dezembro de 2026, cobrança mensal: Free US$ 0 (somente prompts públicos), Pro US$ 12 por mês (um usuário), Team US$ 20 por usuário por mês (inclui avaliações e p
+- Notion: funciona para equipes que gerenciam prompts como documentos em vez de código. Fácil de configurar. Guarda o histórico de páginas, mas não traz testes específicos para prompts — trate-o como camada de documentação, não como fonte da verdade.
+- Braintrust: executa avaliações com datasets e scorers e oferece versionamento de prompts. Lá o Cabeçalho de Suite de Testes pode ficar junto aos resultados.
+- PromptQuorum: [plataforma de otimização de prompts](/pt/features) para enviar prompts documentados a mais de 25 modelos de IA ao mesmo tempo. Use-a para verificar se um prompt documentado se sustenta entre modelos antes de confirmar uma versão. Beta pública gratuita.
+- A documentação armazenada em um sistema separado (Notion, Confluence, Google Docs) do prompt costuma ficar desatualizada. A que vive com o prompt é muito mais fácil de manter em dia.
+- O mínimo é um cartão one-liner: propósito do prompt (uma frase), modelo alvo, data de criação e autor. Isso leva 2 minutos para escrever e previne uma falha de documentação comum — prompts cujo propósito é desconhecido 6 meses depois.
+- Armazene a documentação de prompts na mesma localização que o prompt. O Git funciona para prompts armazenados como arquivos de código. O PromptHub fornece armazenamento estruturado com histórico de versões e merge requests para revisão. O Notion funciona para equipes que gerenciam prompts como docum
+- Três linhas: o que mudou (uma frase), por que (o problema que a mudança resolve) e que teste confirmou que funcionou. As equipes que omitem o "por que" tendem a voltar ao padrão anterior quando o autor sai.
+- Sim. O PromptHub mantém o histórico de versões e, ao abrir uma merge request, registra as mudanças em prompts, parâmetros e modelos. Campos que ele não tenha, como a justificativa da mudança, registre no seu modelo ou na discussão da merge request.
+- O que é um modelo de documentação de prompts?
+- Um conjunto fixo de campos preenchido para cada prompt: propósito, modelo alvo, autor, data, variáveis de entrada, saída esperada, critérios de teste e histórico de mudanças. Ele documenta o prompt; não é o próprio prompt.
+- Esses modelos servem para prompts que geram documentação de código?
+- Sim. Um prompt que escreve docstrings ou um README é documentado como qualquer outro: a entrada (arquivo ou função), o formato de saída exigido, alguns exemplos golden e os modos de falha conhecidos, como descrever um comportamento que o código não tem.
+- https://docs.braintrust.dev/
+- Notion Help: Version history
+- https://www.notion.com/help/duplicate-delete-and-restore-content
+- https://www.prompthub.us/pricing
+- PromptHub: Prompt Versioning
+- https://www.prompthub.us/features/prompt-versioning
+- Anthropic: Claude Sonnet 5.5 migration guide
+- https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide
+- https://developers.openai.com/api/docs/models
+- **La documentation des prompts est la trace structurée de ce que fait un prompt, pourquoi il a été écrit ainsi et quels tests il doit passer.** Sans elle, les prompts ne peuvent être ni révisés, ni annulés, ni reproduits.
+- La fiche one-liner prend moins de 2 minutes et prévient un échec de documentation courant
+- PromptHub conserve les versions et journalise les changements de paramètres, ce qui couvre une bonne partie du bloc de version
+- Un modèle de documentation de prompt à copier
+- PromptHub intègre historique des versions et relecture ; Git convient aux équipes techniques rigoureuses sur les commits
+- La régression silencieuse est souvent l\'échec le plus coûteux. Une équipe modifie un prompt de production, casse inadvertamment autre chose, et n\'a pas de référence pour comparer.
+- Documentez chaque prompt utilisé plus d\'une fois, stocké dans une infrastructure partagée ou déployé en production. Les prompts exploratoires à usage unique peuvent s\'en passer.
+- Objectif : enregistrement minimum pour tout prompt réutilisé. Champs : nom du prompt, objectif (1 phrase), modèle cible, date de création, auteur. À utiliser : au premier enregistrement d\'un prompt. Stockage : un outil partagé (Notion, Git, PromptHub).
+- Objectif : suivre l\'historique du prompt. Champs : numéro de version, date de modification, auteur, ce qui a changé (1 phrase), raison du changement (1 phrase), résumé des résultats de test. À utiliser : quand un prompt est modifié. Stockage : message de commit Git ou entrée de version PromptHub.
+- Objectif : définir les critères d\'acceptation avant d\'écrire les tests. Champs : objectif du test, critères de réussite, exemples golden (2–3 paires entrée/sortie), modes d\'échec connus. À utiliser : quand un prompt entre dans la suite de tests. Stockage : à côté du fichier de test dans Git ou da
+- Objectif : enregistrer les décisions de conception non évidentes. Champs : décision prise, alternatives considérées, raison du choix, date. À utiliser : pour un choix non évident (niveau de raisonnement ou température, par exemple). Stockage : document lié depuis le bloc de version.
+- Objectif : expliquer pourquoi un prompt a été modifié. Champs : énoncé du problème, changement effectué, amélioration attendue, résultat mesuré. À utiliser : quand un prompt est modifié après un échec ou une régression. Stockage : corps du commit Git ou note de changement PromptHub.
+- Objectif : enregistrer les paramètres du modèle en production. Champs : modèle (par ex. GPT-6.2 Sol, Claude Sonnet 5.5), niveau de raisonnement, température et top_p si le modèle les accepte, max tokens, séquences d\'arrêt, version du system prompt, version du user prompt. À utiliser : lors de la mi
+- Un modèle de documentation de prompt à copier
+- **Un fichier Markdown par prompt peut réunir les six modèles.** Placez-le à côté du prompt, remplissez d\'abord l\'en-tête puis ajoutez les autres blocs au besoin.
+- Notez aussi les variables d\'entrée, le format de sortie attendu, une personne responsable et ce qui déclenche une relecture, par exemple un changement de modèle. Si votre modèle refuse les réglages d\'échantillonnage, retirez-les : [Claude Sonnet 5.5 renvoie une erreur](https://platform.claude.com/
+- PromptHub : gestion des prompts avec historique des versions et merge requests pour la relecture en équipe. Tarifs publics en dollars au 13 décembre 2026, facturation mensuelle : Free 0 $ (prompts publics uniquement), Pro 12 $ par mois (un utilisateur), Team 20 $ par utilisateur et par mois (avec év
+- Notion : pour les équipes gérant les prompts comme des documents. Facile à configurer ; historique des pages, mais pas de tests propres aux prompts.
+- Braintrust : exécute des évaluations avec jeux de données et scorers et gère le versionnage des prompts. L\'en-tête de suite de tests peut y accompagner les résultats.
+- PromptQuorum : [plateforme d\'optimisation de prompts](/fr/features) qui envoie des prompts documentés à plus de 25 modèles d\'IA à la fois. Elle permet de vérifier qu\'un prompt tient d\'un modèle à l\'autre avant de valider une version. Bêta publique gratuite.
+- La documentation stockée dans un système séparé (Notion, Confluence, Google Docs) du prompt devient souvent obsolète. Celle qui vit avec le prompt est bien plus facile à tenir à jour.
+- Oui. PromptHub conserve l\'historique des versions et, à l\'ouverture d\'une merge request, journalise les changements de prompts, paramètres et modèles. Les champs absents, comme la justification du changement, se notent dans votre modèle ou dans la discussion de la merge request.
+- Quel niveau de détail pour une justification de changement ?
+- Trois lignes : ce qui a changé, pourquoi (le problème résolu) et quel test a confirmé le résultat. Sans le « pourquoi », une équipe revient souvent à l\'ancien modèle après le départ de l\'auteur.
+- Qu\'est-ce qu\'un modèle de documentation de prompt ?
+- Un ensemble fixe de champs à remplir pour chaque prompt : objectif, modèle cible, auteur, date, variables d\'entrée, sortie attendue, critères de test et historique des changements. Il documente le prompt, il n\'est pas le prompt.
+- Ces modèles conviennent-ils aux prompts qui génèrent de la documentation de code ?
+- Oui. Un prompt qui rédige des docstrings ou un README se documente comme les autres : l\'entrée (fichier ou fonction), le format de sortie exigé, quelques exemples golden et les modes d\'échec connus, comme la description d\'un comportement absent du code.
+- Contrôle de version des prompts
+- /fr/prompt-engineering/prompt-version-control-workflows
+- Gouvernance des prompts en production
+- /fr/prompt-engineering/prompt-governance-in-production
+- Gérer une bibliothèque de prompts en équipe
+- /fr/prompt-engineering/prompt-library-management-for-teams
+- Créer une bibliothèque de prompts
+- /fr/prompt-engineering/build-a-prompt-library
+- Processus de relecture des prompts en équipe
+- /fr/prompt-engineering/prompt-review-workflow-for-teams
+- https://docs.braintrust.dev/
+- Notion Help: Version history
+- https://www.notion.com/help/duplicate-delete-and-restore-content
+- https://www.prompthub.us/pricing
+- PromptHub: Prompt Versioning
+- https://www.prompthub.us/features/prompt-versioning
+- Anthropic: Claude Sonnet 5.5 migration guide
+- https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide
+- https://developers.openai.com/api/docs/models
+- ワンライナーカードは2分以内でよくある文書化の失敗を防ぐ
+- PromptHubはバージョンを保存しパラメータ変更を記録するため、バージョンブロックの多くをカバー
+- PromptHubはバージョン履歴とレビュー機能を内蔵。Gitはコミット規律のあるエンジニアリングチーム向き
+- 静かな回帰は、最もコストがかかる失敗になりがちです。チームが本番Promptを修正して一つの問題を解決し、意図せず別の問題を引き起こし、比較する基準点がありません。
+- 複数回使用する、共有インフラに保存する、または本番にデプロイするすべてのPromptを文書化します。1回のセッションだけの試行Promptは不要です。
+- 目的：再利用されるPromptの最小限の記録。フィールド：Prompt名、目的（1文）、対象モデル、作成日、作成者。使う場面：Promptを初めて保存するとき。保存先：共有ツール（Notion、Git、PromptHub）。
+- 目的：変更されるPromptの履歴を追跡。フィールド：バージョン番号、変更日、作成者、変更内容（1文）、変更理由（1文）、テスト結果サマリー。使う場面：Promptを変更するとき。保存先：Gitのコミットメッセージ、またはPromptHubのバージョン項目。
+- 目的：テスト作成前に受入基準を定義。フィールド：テスト目標、合格基準、ゴールデンサンプル（2〜3の入出力ペア）、既知の失敗モード。使う場面：Promptをテストスイートに入れるとき。保存先：GitまたはBraintrustプロジェクトのテストファイルの隣。
+- 目的：Promptテキストから明らかでない設計決定を記録。フィールド：決定事項、検討した代替案、この選択の理由、日付。使う場面：自明でない設計判断をしたとき（推論エフォートやtemperatureの設定など）。保存先：バージョンブロックからリンクした文書。
+- 目的：Promptが変更された理由を説明。フィールド：問題の説明、変更内容、期待される改善点、測定された結果。使う場面：失敗や回帰への対応で変更したとき。保存先：Gitのコミット本文、またはPromptHubの変更メモ。
+- 目的：本番で使用するモデルパラメータを記録。フィールド：モデル（例：GPT-6.2 Sol、Claude Sonnet 5.5）、推論エフォート、モデルが受け付ける場合はtemperatureとtop_p、max_tokens、stop_sequences、システムPromptバージョン、ユーザーPromptバージョン。使う場面：本番にデプロイするとき。保存先：デプロイ設定ファイル（バージョンブロックから参照）。
+- **PromptごとのMarkdownファイル1つに、6つのテンプレートをまとめられます。** Promptの隣に置き、まず冒頭部分を記入して、他のブロックは必要になったら追加します。
+- あわせて入力変数、期待する出力形式、担当者1名、見直しのきっかけ（モデル変更など）も記録します。モデルがサンプリング設定を受け付けない場合は省きます。[Claude Sonnet 5.5はtemperature、top_p、top_kを送るとエラーを返します](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide)。
+- PromptHub：バージョン履歴と、チームレビュー用のマージリクエストを備えたPrompt管理。2026年12月13日時点の米ドル定価（月払い）：Free 0ドル（公開Promptのみ）、Pro 月12ドル（1ユーザー）、Team 1ユーザーあたり月20ドル（評価とCIパイプラインを追加）。年払いでは9ドルと15ドルです。
+- Notion：Promptをドキュメントとして管理するチームに適しています。ページの変更履歴はありますが、Prompt向けのテスト機能はありません。
+- Braintrust：データセットとスコアラーで評価を実行し、Promptのバージョン管理にも対応。テストスイートヘッダーを評価結果の隣に置けます。
+- PromptQuorum：文書化したPromptを25以上のAIモデルへ同時に送る[Prompt最適化プラットフォーム](/ja/features)。バージョンを確定する前に、モデルをまたいで通用するか確認できます。無料の公開ベータ版です。
+- Promptとは別のシステム（Notion、Confluence、Google Docs）に保存された文書化は陳腐化しがちです。Promptと一緒にある文書のほうが、はるかに最新に保ちやすくなります。
+- ワンライナーカード：目的（1文）、対象モデル、作成日、作成者。2分で書け、よくある失敗を防ぎます。
+- はい。PromptHubはバージョン履歴を保持し、マージリクエストを開くとPrompt、パラメータ、モデルの変更を記録します。変更理由などPromptHubにない項目は、自分のテンプレートやマージリクエストの議論に残してください。
+- 3行で十分です。何を変えたか、なぜか（解決する問題）、どのテストで効果を確認したか。「なぜ」を省くと、作成者の離脱後に以前の形へ戻りがちです。
+- Promptごとに記入する固定の項目一式です。目的、対象モデル、作成者、日付、入力変数、期待する出力、テスト基準、変更履歴を含みます。Promptを記録するもので、Promptそのものではありません。
+- コードの文書を生成するPromptにも使えますか？
+- 使えます。docstringやREADMEを書くPromptも同じように記録します。入力（ファイルや関数）、求める出力形式、ゴールデンサンプル数件、そしてコードにない挙動を説明するといった既知の失敗モードです。
+- /ja/prompt-engineering/prompt-version-control-workflows
+- /ja/prompt-engineering/prompt-governance-in-production
+- /ja/prompt-engineering/prompt-library-management-for-teams
+- /ja/prompt-engineering/build-a-prompt-library
+- /ja/prompt-engineering/prompt-review-workflow-for-teams
+- https://docs.braintrust.dev/
+- Notion Help: Version history
+- https://www.notion.com/help/duplicate-delete-and-restore-content
+- https://www.prompthub.us/pricing
+- PromptHub: Prompt Versioning
+- https://www.prompthub.us/features/prompt-versioning
+- Anthropic: Claude Sonnet 5.5 migration guide
+- https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide
+- https://developers.openai.com/api/docs/models
+- PromptHub保存版本并记录参数变更，可覆盖版本块的大部分内容
+- PromptHub内置版本历史和评审；Git适合提交习惯良好的工程团队
+- 静默回归往往是代价最高的失败。团队修改生产Prompt以修复一个问题，无意中破坏了另一个，却没有基准进行对比。
+- 为每个使用超过一次、存储在共享基础设施中或部署到生产环境的Prompt建立文档。只在单次会话中试用的一次性Prompt可以省略。
+- 目的：为任何复用Prompt提供最基础的记录。字段：Prompt名称、用途（1句话）、目标模型、创建日期、作者。使用时机：首次保存Prompt时。存放：任意共享工具（Notion、Git、PromptHub）。
+- 目的：跟踪随时间变化的Prompt历史。字段：版本号、修改日期、作者、变更内容（1句话）、变更原因（1句话）、测试结果摘要。使用时机：修改Prompt时。存放：Git提交信息或PromptHub版本条目。
+- 目的：在编写测试前定义验收标准。字段：测试目标、通过标准、黄金样例（2至3个输入/输出对）、已知失败模式。使用时机：Prompt进入测试套件时。存放：Git中测试文件旁或Braintrust项目中。
+- 目的：记录从Prompt文本中不明显的设计决策。字段：已做出的决策、考虑过的替代方案、选择此方案的原因、日期。使用时机：做出不明显的设计选择时（如推理强度或temperature的设定）。存放：版本块链接的文档。
+- 目的：说明Prompt被修改的原因。字段：问题陈述、所做变更、预期改进、实测结果。使用时机：因故障或回归而修改时。存放：Git提交正文或PromptHub变更说明。
+- 目的：记录生产环境中使用的模型参数。字段：模型（如GPT-6.2 Sol、Claude Sonnet 5.5）、推理强度、模型接受时的temperature和top_p、max_tokens、stop_sequences、system prompt版本、user prompt版本。使用时机：部署到生产环境时。存放：部署配置文件，由版本块引用。
+- **每个Prompt一个Markdown文件，即可容纳全部6个模板。** 放在Prompt旁边，先填写文件头，其他区块在适用时再补充。
+- 另外记录输入变量、预期输出格式、一位明确的负责人，以及触发复查的条件（如更换模型）。如果模型不接受采样参数，就不要填写：[Claude Sonnet 5.5收到temperature、top_p和top_k会返回错误](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide)。
+- PromptHub：带版本历史和团队评审用合并请求的Prompt管理工具。2026年12月13日的美元标价（按月付费）：Free $0（仅公开Prompt），Pro 每月$12（单用户），Team 每用户每月$20（增加评估和CI流水线）。按年付费时为$9和$15。
+- Notion：适合将Prompt作为文档管理的团队。有页面版本历史，但没有针对Prompt的测试功能。
+- Braintrust：使用数据集和评分器运行评估，并支持Prompt版本管理。可以把测试套件头放在评估结果旁边。
+- PromptQuorum：可将已文档化的Prompt同时发送给25个以上AI模型的[Prompt优化平台](/zh/features)。在提交版本前用它检查Prompt能否跨模型适用。免费公开测试版。
+- 存储在单独系统（Notion、Confluence、Google Docs）中的文档往往很快过时。与Prompt放在一起的文档更容易保持最新。
+- 可以。PromptHub保存版本历史，并在发起合并请求时记录Prompt、参数和模型的变更。它没有的字段（如变更理由），请写在自己的模板或合并请求的讨论中。
+- 为每个Prompt填写的一组固定字段：用途、目标模型、作者、日期、输入变量、预期输出、测试标准和变更历史。它用来记录Prompt，本身并不是Prompt。
+- 可以。生成docstring或README的文档生成提示词与其他Prompt一样记录：输入（文件或函数）、要求的输出格式、几组黄金样例，以及已知失败模式，例如描述了代码并不具备的行为。
+- /zh/prompt-engineering/prompt-version-control-workflows
+- /zh/prompt-engineering/prompt-governance-in-production
+- /zh/prompt-engineering/prompt-library-management-for-teams
+- /zh/prompt-engineering/build-a-prompt-library
+- /zh/prompt-engineering/prompt-review-workflow-for-teams
+- https://docs.braintrust.dev/
+- Notion Help: Version history
+- https://www.notion.com/help/duplicate-delete-and-restore-content
+- https://www.prompthub.us/pricing
+- PromptHub: Prompt Versioning
+- https://www.prompthub.us/features/prompt-versioning
+- Anthropic: Claude Sonnet 5.5 migration guide
+- https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide
+- https://developers.openai.com/api/docs/models
+- One-Liner Card는 2분 이내에 작성 가능하며 흔한 문서화 실패를 예방합니다
+- PromptHub는 버전을 저장하고 파라미터 변경을 기록하므로 Version Block의 상당 부분을 다룹니다
+- https://www.promptquorum.com/ko/prompt-engineering/prompt-documentation-templates
+- PromptHub는 버전 이력과 검토 기능을 제공합니다; Git은 좋은 커밋 규율을 갖춘 엔지니어링 팀에 적합합니다
+- 목적: 프롬프트 텍스트에서 명확하지 않은 설계 결정을 기록합니다. 필드: 내린 결정, 고려한 대안, 이 옵션을 선택한 이유, 날짜. 사용 시기: 비명확한 설계 선택이 이루어질 때(예: 특정 effort 수준이나 temperature가 설정된 이유, 특정 제약이 추가된 이유). 저장: Version Block에서 링크된 문서.
+- 목적: 프로덕션에서 사용된 모델 파라미터를 기록합니다. 필드: 모델(예: GPT-6.2 Sol, Claude Sonnet 5.5), 추론 강도(effort), 모델이 허용하는 경우 temperature와 top_p, max tokens, stop sequences, 시스템 프롬프트 버전, 사용자 프롬프트 버전. 사용 시기: 프롬프트가 프로덕션에 배포될 때. 저장: 배포 구성 파일, Version Block에서 참조.
+- **프롬프트당 Markdown 파일 하나에 6가지 템플릿을 모두 담을 수 있습니다.** 프롬프트 옆에 두고 헤더부터 채운 뒤, 나머지 블록은 해당될 때 추가하세요.
+- 입력 변수, 기대 출력 형식, 담당자 1명, 검토를 시작하는 조건(모델 변경 등)도 함께 기록하세요. 모델이 샘플링 설정을 받지 않으면 빼야 합니다. [Claude Sonnet 5.5는 temperature, top_p, top_k에 오류를 반환합니다](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide).
+- PromptHub: 버전 이력과 팀 검토용 머지 요청을 제공하는 프롬프트 관리 도구입니다. 2026년 12월 13일 기준 미국 달러 정가(월 결제): Free $0(공개 프롬프트만), Pro 월 $12(1명), Team 사용자당 월 $20(평가와 CI 파이프라인 추가). 연 결제 시 $9와 $15입니다.
+- Notion: 코드가 아닌 문서로 프롬프트를 관리하는 팀에 적합합니다. 설정하기 쉽습니다. 페이지 버전 기록은 있지만 프롬프트 전용 테스트는 없습니다 — 진실의 원천이 아닌 문서화 레이어로 취급하세요.
+- Braintrust: 데이터셋과 채점기로 평가를 실행하며 프롬프트 버전 관리를 지원합니다. Test Suite Header를 평가 결과 옆에 둘 수 있습니다.
+- PromptQuorum: 문서화한 프롬프트를 25개 이상의 AI 모델에 동시에 보내는 [프롬프트 최적화 플랫폼](/ko/features)입니다. 버전을 확정하기 전에 여러 모델에서 통하는지 확인하세요. 무료 공개 베타입니다.
+- 프롬프트와 별도 시스템(Notion, Confluence, Google Docs)에 저장된 문서화는 쉽게 구식이 됩니다. 프롬프트와 함께 있는 문서가 최신 상태를 유지하기 훨씬 쉽습니다.
+- 최소한은 One-Liner Card입니다: 프롬프트 목적(한 문장), 대상 모델, 생성 날짜, 작성자. 작성하는 데 2분이 걸리며 흔한 문서화 실패 — 6개월 후 목적을 알 수 없는 프롬프트 — 를 예방합니다.
+- 프롬프트 자체와 동일한 위치에 프롬프트 문서화를 저장하세요. Git은 코드 파일로 저장된 프롬프트에 적합합니다. PromptHub는 버전 이력과 검토용 머지 요청을 갖춘 구조화된 저장소를 제공합니다. Notion은 문서로 프롬프트를 관리하는 팀에 적합합니다. 페이지 기록은 남지만 프롬프트 버전 관리용 도구는 아닙니다.
+- 프롬프트마다 채우는 고정 필드 묶음입니다. 목적, 대상 모델, 작성자, 날짜, 입력 변수, 기대 출력, 테스트 기준, 변경 이력을 담습니다. 프롬프트를 기록하는 양식이며 프롬프트 자체는 아닙니다.
+- 예. PromptHub는 버전 이력을 보관하고, 머지 요청을 열면 프롬프트, 파라미터, 모델 변경을 기록합니다. 변경 이유처럼 없는 필드는 자체 템플릿이나 머지 요청 토론에 남기세요.
+- 코드 문서를 생성하는 프롬프트에도 이 템플릿을 쓸 수 있습니까?
+- 예. docstring이나 README를 작성하는 프롬프트도 똑같이 기록합니다. 입력(파일 또는 함수), 요구하는 출력 형식, 골든 예제 몇 개, 그리고 코드에 없는 동작을 설명하는 것 같은 알려진 실패 모드를 적습니다.
+- /ko/prompt-engineering/prompt-version-control-workflows
+- /ko/prompt-engineering/prompt-governance-in-production
+- /ko/prompt-engineering/prompt-library-management-for-teams
+- /ko/prompt-engineering/build-a-prompt-library
+- /ko/prompt-engineering/prompt-review-workflow-for-teams
+- https://docs.braintrust.dev/
+- Notion Help: Version history
+- https://www.notion.com/help/duplicate-delete-and-restore-content
+- https://www.prompthub.us/pricing
+- PromptHub: Prompt Versioning
+- https://www.prompthub.us/features/prompt-versioning
+- Anthropic: Claude Sonnet 5.5 migration guide
+- https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide
+- https://developers.openai.com/api/docs/models
