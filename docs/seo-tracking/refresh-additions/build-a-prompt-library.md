@@ -1,0 +1,524 @@
+
+## 2026-12-13 (vs origin/main)
+- Monthly review to find unused and drifting prompts and mark them Deprecated
+- 10 approved prompts is a practical first milestone for a shared library
+- #reusable-templates-by-team
+- A prompt designed as a reusable template — with clear placeholders and an expected output format — takes a little longer to write once and saves the next person from starting over.
+- With a shared library, people adapt a tested template instead of prompting from scratch. Track how long common tasks take before and after, so you can show the effect with your own numbers.
+- **Every prompt should capture enough context that another person can reproduce your results reliably, even months later.**
+- The most commonly skipped field is "Example input and output." One realistic example per entry helps new colleagues see exactly what "good" looks like before adapting the template.
+- reusable-templates-by-team
+- What Do Reusable Prompt Templates Look Like for Different Teams?
+- **A reusable team template keeps the rules of the job fixed and leaves a few named slots for what changes each time.** The outlines below are starting points, not tested results. Put them where people already type, so reuse takes less effort than rewriting.
+- Brand voice, audience rules, banned claims, output format
+- <TOPIC>, <CHANNEL>, <SOURCE_NOTES>
+- Review checklist, house style, "flag it, do not decide" rule
+- <DOCUMENT_TYPE>, <CLAUSE_TEXT>, <JURISDICTION>
+- Palette with hex codes, lighting, camera angle, background rule
+- <SUBJECT>, <FORMAT>, <ASPECT_RATIO>
+- Style, polygon budget, export format, constraints
+- <OBJECT>, <MATERIAL>, <SCALE>
+- Tone, escalation rule, data that must not be pasted
+- <CASE_SUMMARY>, <POLICY_EXCERPT>, <LANGUAGE>
+- Sensitive output needs a human
+- Legal, HR and finance drafts need review by a qualified person before anyone relies on them. A template standardises the request, not the correctness of the answer.
+- How Should You Name, Tag, and Document Prompts for Cross-Team Reuse?
+- **Use one naming pattern, a short fixed tag list, and the same few notes on every entry, so people outside your team can find a prompt and trust it.**
+- Name: task, output, and version, for example `meeting-notes-action-list-v1.2`. Avoid names like "best prompt".
+- Tags: agree on a small list, such as task, team, language, and data sensitivity. Add new tags deliberately, not ad hoc.
+- Document: purpose in one line, inputs, an example, tested models, date last tested, owner, and a change note.
+- Localized libraries: keep one record per language under a shared ID, and log test results per language instead of pooling them.
+- AI-assisted tagging: let a model suggest tags from your fixed list only, and have the owner confirm them.
+- When evaluating options, use the same criteria you would for [selecting between any AI tools](/prompt-engineering/open-source-vs-proprietary-llms): accessibility, governance, and fit for your team\'s workflow.
+- Dedicated prompt management tools such as PromptHub: often add shared access, versioning, and APIs. Check which access controls your plan includes.
+- Notion offers EU data residency on its Enterprise plan and Airtable on Enterprise Scale, and some data can still be stored elsewhere. Check this before putting sensitive data subject to GDPR into a cloud tool.
+- Prompt management platforms (e.g. PromptHub)
+- Teams needing shared access and versioning
+- ✓ Usually tags and metadata
+- ✓ Varies by product and plan
+- As your organization grows, your prompt library matures through predictable stages. Level 2 is a sensible first target; Level 3–4 only makes sense when prompt volume and team size justify the overhead.
+- Dedicated platform (PromptHub)
+- Where Does PromptQuorum Fit in a Prompt Library?
+- PromptQuorum is a browser-based tool that sends one prompt to several AI models so you can compare the answers; your API keys stay in your browser. Use it to test a library prompt before you mark it Approved, then record in the entry which model handled it best. Keep the library itself, with owners,
+- EU / GDPR: If templates include or reference personal data, the storage tool must meet GDPR requirements. Notion offers EU data residency on its Enterprise plan and Airtable on Enterprise Scale; some data can still be stored outside the region.
+- US vendor reviews: If customers require vendor assurance, ask each provider for its current SOC 2 Type II report. It is an audit report, not a certification, and its scope differs by vendor and plan.
+- Regulated industries (healthcare, finance, legal): prompts that include patient identifiers or financial records should stay in infrastructure your compliance team has approved, such as a Git-based or self-hosted store.
+- Can a prompt library contain personal data?
+- Keep real personal data out of stored prompts and use placeholders such as <CUSTOMER_NAME>. If entries or example outputs still contain personal data, data protection law such as the GDPR applies to the storage tool, so check the vendor contract and settings with your privacy contact.
+- Can we run sensitive library prompts with a local model?
+- Yes. A library entry is plain text, so the same template can run with a local model, for example through Ollama or LM Studio. Test it again on that model, and remember that where the library itself is stored is a separate decision.
+- What tool lets a whole team reuse a prompt that worked well?
+- Any shared, searchable store with edit history works: a Git repository, a Notion or Airtable table, or a prompt management platform such as PromptHub. Choose by where your team already works, then add an owner and a version to each prompt.
+- PromptQuorum: How It Works
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Notion Help: Data residency
+- https://www.notion.com/help/data-residency
+- Airtable Support: Data residency
+- https://support.airtable.com/articles/3345708696-data-residency-at-airtable
+- Eine Prompt-Bibliothek ist eine teamweite Sammlung getesteter Anweisungen mit Metadaten, die Ihrem Team hilft, Prompts zu standardisieren, zu teilen und zu verbessern. Richtig aufgebaut, verkürzt sie die Vorbereitung, erleichtert das Onboarding und verhindert, dass bewährte Prompts in persönlichen N
+- Eine Prompt-Bibliothek ist eine strukturierte, durchsuchbare Sammlung von Prompts mit Metadaten — nicht nur eine Liste. Sie spart Vorbereitungszeit und erleichtert das Onboarding. Dieses Framework zeigt die 6 Schritte, um eine Bibliothek zu starten, die Ihr Team tatsächlich nutzt.
+- Eine Prompt-Bibliothek erspart es, jeden Prompt neu zu erfinden.
+- reusable-templates-by-team
+- Die Bibliothek lebt irgendwo — in einem Git-Repo, einer Notion-Datenbank, Airtable, einer Google Sheet oder einer Prompt-Management-Plattform wie PromptHub. Das Wichtigste: Sie ist durchsuchbar, versioniert und mit Team-Zugriff geteilt.
+- Zeit sparen: Neue Prompts entstehen oft durch Ausprobieren. Eine Bibliothek liefert einen getesteten Startpunkt.
+- A/B-Testing ermöglichen: Versionen (v1.0 vs. v1.1) vergleichen und sehen, welche besser funktioniert.
+- Modellvergleiche vereinfachen: Testen Sie denselben Prompt auf mehreren Modellen und halten Sie fest, welches am besten passt.
+- **Titel**: kurz und beschreibend („Meeting Summary v1.1“, nicht „My Best Prompt“)
+- **Ziel**: ein Satz, was der Prompt leisten soll und für wen
+- **Prompt-Body**: der eigentliche Text mit Platzhaltern (<MEETING_TRANSCRIPT>, <TONE>)
+- **Eingaben**: welche Werte sich ändern (<LANGUAGE>, <CUSTOMER_TYPE>, <FORMAT>)
+- **Modellhinweis**: getestete Modelle und bekannte Einschränkungen
+- **Ausgabeformat**: JSON, Markdown, Fließtext oder Liste
+- **Tags**: Kategorien für die Suche („sales“, „support“, „legal“)
+- **Besitzer und Version**: wer pflegt ihn, plus v1.0, v1.1 mit Change Note
+- Zusätzlich ein **Status**: Draft, Approved, Deprecated
+- Fangen Sie mit den 8 Feldern aus Titel, Ziel, Prompt-Body, Eingaben, Modellhinweis, Ausgabeformat, Tags und Besitzer/Version an. Später können Sie hinzufügen:
+- **Kostennotizen**: selbst gemessene Kosten pro Aufruf, mit Modell und Datum
+- Nutzen Sie die 8 Felder (Titel, Ziel, Body mit Platzhaltern, Eingaben, Modellhinweis, Ausgabeformat, Tags, Besitzer/Version) und ergänzen Sie den Status. Alle Prompts sollten die gleiche Struktur haben.
+- Eine Google Sheet reicht für 1–20 Prompts. Erst wechseln Sie zu Notion, Airtable oder einer Prompt-Management-Plattform, wenn Sie 30+ Prompts haben oder wenn Sie API-Zugriff brauchen.
+- reusable-templates-by-team
+- Wie sehen wiederverwendbare Prompt-Vorlagen für verschiedene Teams aus?
+- **Eine wiederverwendbare Team-Vorlage hält die Regeln der Aufgabe fest und lässt wenige benannte Platzhalter für das, was sich jedes Mal ändert.** Die folgenden Gerüste sind Ausgangspunkte, keine getesteten Ergebnisse. Legen Sie sie dort ab, wo Ihr Team ohnehin tippt, damit Wiederverwenden weniger A
+- Markenton, Zielgruppenregeln, verbotene Aussagen, Ausgabeformat
+- <TOPIC>, <CHANNEL>, <SOURCE_NOTES>
+- Prüfliste, Hausstil, Regel „markieren, nicht entscheiden“
+- <DOCUMENT_TYPE>, <CLAUSE_TEXT>, <JURISDICTION>
+- Farbpalette mit Hex-Codes, Licht, Blickwinkel, Hintergrundregel
+- <SUBJECT>, <FORMAT>, <ASPECT_RATIO>
+- Stil, Polygonbudget, Exportformat, Einschränkungen
+- <OBJECT>, <MATERIAL>, <SCALE>
+- Tonfall, Eskalationsregel, Daten, die nicht hineingehören
+- <CASE_SUMMARY>, <POLICY_EXCERPT>, <LANGUAGE>
+- Sensible Ergebnisse brauchen einen Menschen
+- Entwürfe aus Recht, HR und Finanzen muss eine qualifizierte Person prüfen, bevor sich jemand darauf verlässt. Die Vorlage vereinheitlicht die Anfrage, nicht die Richtigkeit der Antwort.
+- Wie benennt, taggt und dokumentiert man Prompts für die teamübergreifende Nutzung?
+- **Ein Namensmuster, eine kurze feste Tag-Liste und dieselben wenigen Angaben in jedem Eintrag helfen auch Personen außerhalb des Teams, einen Prompt zu finden und ihm zu vertrauen.**
+- Name: Aufgabe, Ergebnis und Version, zum Beispiel `meeting-notes-action-list-v1.2`. Namen wie „bester Prompt“ vermeiden.
+- Tags: eine kleine Liste vereinbaren, etwa Aufgabe, Team, Sprache und Datensensibilität. Neue Tags bewusst ergänzen, nicht spontan.
+- Dokumentation: Zweck in einer Zeile, Eingaben, Beispiel, getestete Modelle, Datum des letzten Tests, Besitzer, Change Note.
+- Mehrsprachige Bibliotheken: je Sprache ein Eintrag unter gemeinsamer ID, Testergebnisse pro Sprache festhalten statt zusammenzuwerfen.
+- KI-gestütztes Taggen: Ein Modell darf nur Tags aus Ihrer festen Liste vorschlagen, der Besitzer bestätigt sie.
+- **Notion oder Airtable** — passt zu Teams von 5–20. Durchsuchbar, grafische Oberfläche, einfache Zusammenarbeit. Prüfen Sie, welche Rechte und API-Grenzen Ihr Tarif hat.
+- **Prompt-Management-Plattform (z. B. PromptHub)** — passt, wenn Sie gemeinsamen Zugriff, Versionierung und API-Zugriff brauchen.
+- Git-Repo reicht für die erste Woche. Erst wenn Ihr Team >5 ist oder wenn Sie häufig suchbar zugreifen müssen, wechseln Sie zu Notion, Airtable oder einer Prompt-Management-Plattform.
+- ✅ Richtig: Sales → Email Draft (v1.0 Claude, v1.0 GPT) → Customer Objection Handling (v1.1 Claude)
+- Wenn Sie nach Aufgabe organisieren: "Email Draft" hat Varianten (Claude v1.0, GPT v1.0) als klare Einträge. Leicht zu vergleichen, leicht zu aktualisieren.
+- Plattform (z. B. PromptHub)
+- Teams mit Bedarf an Zugriff und Versionen
+- Je nach Produkt und Tarif
+- Reifegrade einer Prompt-Bibliothek
+- Prompt-Bibliotheken entwickeln sich meist in Stufen. Ein sinnvolles erstes Ziel ist Stufe 2; die Stufen 3 und 4 lohnen sich erst, wenn Prompt-Menge und Teamgröße den Aufwand rechtfertigen. Die Zahlen sind Richtwerte.
+- Keine — Prompts in privaten Chats
+- Geteiltes Dokument, keine Prüfung
+- Google Doc / Notion-Seite
+- Status Draft/Approved, Besitzer benannt
+- Notion/Airtable mit Feldern
+- Versionierung, monatliche Reviews, Testfälle
+- Git-Repo oder eigenes Tool
+- Freigabeprozesse, Analysen, Rollback
+- Eigene Plattform (z. B. PromptHub)
+- Wo passt PromptQuorum zu einer Prompt-Bibliothek?
+- PromptQuorum ist ein browserbasiertes Tool, das einen Prompt an mehrere KI-Modelle sendet, damit Sie die Antworten vergleichen können; Ihre API-Schlüssel bleiben im Browser. Testen Sie damit einen Bibliotheks-Prompt, bevor Sie ihn als Approved markieren, und notieren Sie im Eintrag, welches Modell i
+- Wenn Ihr System immer "Latest" nutzt und jemand ändert einen Prompt, können Production-Systeme ausfallen. Nutzen Sie immer explizite Versionen (v1.0, v1.1, v2.0).
+- Die wichtigsten Punkte nach Region:
+- **EU / DSGVO**: Enthalten oder referenzieren Vorlagen personenbezogene Daten, muss das Speichertool die DSGVO erfüllen. EU-Datenresidenz gibt es bei Notion im Enterprise-Tarif und bei Airtable in Enterprise Scale; einzelne Daten können dennoch außerhalb liegen. Für Auftragsverarbeiter ist ein Vertra
+- **Anbieterprüfung (US SOC 2)**: Verlangen Kunden Nachweise, fordern Sie beim Anbieter den aktuellen SOC-2-Type-II-Bericht an. Er ist ein Prüfbericht, kein Zertifikat, und sein Umfang hängt von Anbieter und Tarif ab.
+- **Regulierte Branchen (Gesundheit, Finanzen, Recht)**: Prompts mit Patienten-IDs oder Aktenzeichen gehören in eine Infrastruktur, die Ihre Compliance freigegeben hat, etwa Git-basiert oder selbst gehostet.
+- Fangen Sie klein an: 1–2 Wochen, um 5–10 echte Prompts aus dem Alltag zu sammeln, sie in eine Vorlage zu bringen und in ein gemeinsames System zu laden. Danach wächst die Bibliothek über Monate.
+- Mindestens monatlich. Markieren Sie selten genutzte Prompts als Deprecated, befördern Sie verbesserte Versionen zu Approved und prüfen Sie Prompts, die ständig ad hoc geändert werden.
+- Taggen Sie jeden Prompt mit den getesteten Modellen. Funktioniert er auf einem neuen Modell nicht, legen Sie eine Variante an, zum Beispiel „Meeting Summary – Modell A“ und „Meeting Summary – Modell B“, und vergleichen Sie die Ausgaben, bevor Sie sie auf Approved setzen.
+- Wenn Prompts oder Beispielausgaben personenbezogene Daten enthalten, gilt die DSGVO auch für das Speichertool. Speichern Sie keine echten Daten im Prompt, nutzen Sie Platzhalter wie <CUSTOMER_NAME> und klären Sie den Auftragsverarbeitungsvertrag (Art. 28) und die Einstellungen mit Ihrem Datenschutz.
+- PromptQuorum ist ein Werkzeug, um Prompts an mehreren Modellen zu vergleichen, keine Teambibliothek mit Freigaben. Ein mittelständisches Unternehmen kann die Bibliothek in Git oder einer Tabelle führen und sensible Prompts mit einem lokalen Modell ausführen. Compliance-Anforderungen prüfen Sie für I
+- Mit welchem Tool kann ein ganzes Team einen gut funktionierenden Prompt wiederverwenden?
+- Jeder gemeinsame, durchsuchbare Speicher mit Änderungsverlauf eignet sich: ein Git-Repo, eine Notion- oder Airtable-Tabelle oder eine Prompt-Management-Plattform wie PromptHub. Wählen Sie dort, wo Ihr Team ohnehin arbeitet, und geben Sie jedem Prompt Besitzer und Version.
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Notion Hilfe: Datenresidenz
+- https://www.notion.com/help/data-residency
+- Airtable Support: Datenresidenz
+- https://support.airtable.com/articles/3345708696-data-residency-at-airtable
+- Revisión mensual para detectar prompts sin uso o desviados y marcarlos como Obsoletos
+- 10 prompts aprobados son un primer hito práctico para una biblioteca compartida
+- #reusable-templates-by-team
+- **Cada prompt debe capturar suficiente contexto para que otra persona pueda reproducir tus resultados de forma fiable, incluso meses después.**
+- reusable-templates-by-team
+- ¿Cómo son las plantillas de prompts reutilizables para distintos equipos?
+- **Una plantilla de equipo reutilizable mantiene fijas las reglas del trabajo y deja unos pocos huecos con nombre para lo que cambia cada vez.** Los esquemas siguientes son puntos de partida, no resultados probados. Ponlos donde la gente ya escribe, para que reutilizar cueste menos que reescribir.
+- Voz de marca, reglas de audiencia, afirmaciones prohibidas, formato
+- <TOPIC>, <CHANNEL>, <SOURCE_NOTES>
+- Lista de revisión, estilo interno, regla «señala, no decidas»
+- <DOCUMENT_TYPE>, <CLAUSE_TEXT>, <JURISDICTION>
+- Paleta con códigos hex, iluminación, ángulo de cámara, fondo
+- <SUBJECT>, <FORMAT>, <ASPECT_RATIO>
+- Estilo, presupuesto de polígonos, formato de exportación, límites
+- <OBJECT>, <MATERIAL>, <SCALE>
+- RR. HH., finanzas, soporte
+- Tono, regla de escalado, datos que no se deben pegar
+- <CASE_SUMMARY>, <POLICY_EXCERPT>, <LANGUAGE>
+- Lo sensible necesita a una persona
+- Los borradores legales, de RR. HH. y de finanzas deben revisarlos una persona cualificada antes de confiar en ellos. La plantilla estandariza la petición, no la exactitud de la respuesta.
+- ¿Cómo nombrar, etiquetar y documentar prompts para reutilizarlos entre equipos?
+- **Usa un único patrón de nombres, una lista corta y fija de etiquetas y las mismas pocas notas en cada entrada, para que personas de otros equipos encuentren un prompt y confíen en él.**
+- Nombre: tarea, resultado y versión, por ejemplo `meeting-notes-action-list-v1.2`. Evita nombres como «mejor prompt».
+- Etiquetas: acordad una lista pequeña, como tarea, equipo, idioma y sensibilidad de los datos. Añadid etiquetas nuevas con criterio.
+- Documentación: propósito en una línea, entradas, ejemplo, modelos probados, fecha de la última prueba, propietario y nota de cambio.
+- Bibliotecas en varios idiomas: un registro por idioma bajo un ID común, y resultados de prueba anotados por idioma, sin mezclarlos.
+- Etiquetado con IA: deja que un modelo proponga etiquetas solo de tu lista fija y que el propietario las confirme.
+- Plataformas de gestión de prompts (ej. PromptHub)
+- Equipos que necesitan acceso compartido y versiones
+- ✓ Normalmente etiquetas y metadatos
+- ✓ Varía según producto y plan
+- A medida que tu organización crece, tu biblioteca de prompts madura a través de etapas predecibles. Un primer objetivo razonable es el Nivel 2.
+- Plataforma dedicada (PromptHub)
+- ¿Dónde encaja PromptQuorum en una biblioteca de prompts?
+- PromptQuorum es una herramienta en el navegador que envía un mismo prompt a varios modelos de IA para comparar las respuestas; tus claves API permanecen en el navegador. Úsalo para probar un prompt de la biblioteca antes de marcarlo como Aprobado y anota en la entrada qué modelo lo resolvió mejor. L
+- UE / RGPD: si las plantillas incluyen o mencionan datos personales, la herramienta de almacenamiento debe cumplir el RGPD. Notion ofrece residencia de datos en la UE en el plan Enterprise y Airtable en Enterprise Scale; parte de los datos puede seguir fuera de la región.
+- Revisiones de proveedores en EE. UU.: si tus clientes exigen garantías, pide a cada proveedor su informe SOC 2 Tipo II vigente. Es un informe de auditoría, no una certificación, y su alcance varía según proveedor y plan.
+- ¿Puede una biblioteca de prompts contener datos personales?
+- No guardes datos personales reales y usa marcadores como <CUSTOMER_NAME>. Si aun así las entradas o los ejemplos de salida contienen datos personales, la normativa de protección de datos (como el RGPD) se aplica a la herramienta de almacenamiento; revisa contrato y ajustes con tu responsable de priv
+- ¿Podemos ejecutar prompts sensibles con un modelo local?
+- Sí. Una entrada es texto, así que la misma plantilla puede ejecutarse con un modelo local, por ejemplo con Ollama o LM Studio. Vuelve a probarla con ese modelo; dónde se guarda la biblioteca es una decisión aparte.
+- ¿Qué herramienta permite a todo un equipo reutilizar un prompt que funcionó?
+- Sirve cualquier almacén compartido, con búsqueda e historial: un repositorio Git, una tabla de Notion o Airtable, o una plataforma de gestión de prompts como PromptHub. Elige según dónde trabaja ya tu equipo y añade propietario y versión a cada prompt.
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Ayuda de Notion: residencia de datos
+- https://www.notion.com/help/data-residency
+- Soporte de Airtable: residencia de datos
+- https://support.airtable.com/articles/3345708696-data-residency-at-airtable
+- ⁨8⁩ حقول بيانات لكل ⁨prompt⁩ وحوكمة مسودة→معتمدة ومراجعة شهرية. قالب جاهز وأمثلة للتسمية والوسوم ومقارنة خيارات التخزين ودليل بناء للفريق.
+- مراجعة شهرية لرصد التعليمات غير المستخدمة أو المنحرفة ووسمها متقادمة
+- 10 تعليمات معتمدة محطة أولى عملية لمكتبة مشتركة
+- #reusable-templates-by-team
+- **يجب أن تلتقط كل تعليمة سياقًا كافيًا حتى يتمكن شخص آخر من إعادة إنتاج نتائجك بشكل موثوق، حتى بعد أشهر.**
+- reusable-templates-by-team
+- كيف تبدو قوالب التعليمات القابلة لإعادة الاستخدام لفرق مختلفة؟
+- **قالب الفريق القابل لإعادة الاستخدام يثبّت قواعد المهمة ويترك خانات قليلة مسمّاة لما يتغير في كل مرة.** الهياكل التالية نقاط بداية وليست نتائج مختبرة. ضعها حيث يكتب الناس أصلًا حتى تكون إعادة الاستخدام أسهل من إعادة الكتابة.
+- نبرة العلامة، قواعد الجمهور، الادعاءات الممنوعة، تنسيق المخرجات
+- <TOPIC> و<CHANNEL> و<SOURCE_NOTES>
+- قائمة المراجعة، أسلوب المؤسسة، قاعدة «أشِر ولا تقرّر»
+- <DOCUMENT_TYPE> و<CLAUSE_TEXT> و<JURISDICTION>
+- لوحة ألوان برموز hex، الإضاءة، زاوية الكاميرا، قاعدة الخلفية
+- <SUBJECT> و<FORMAT> و<ASPECT_RATIO>
+- الأسلوب، حد المضلعات، صيغة التصدير، القيود
+- <OBJECT> و<MATERIAL> و<SCALE>
+- الموارد البشرية والمالية والدعم
+- النبرة، قاعدة التصعيد، البيانات التي يُمنع لصقها
+- <CASE_SUMMARY> و<POLICY_EXCERPT> و<LANGUAGE>
+- المخرجات الحساسة تحتاج إلى إنسان
+- يجب أن يراجع شخص مؤهل المسودات القانونية ومسودات الموارد البشرية والمالية قبل الاعتماد عليها. القالب يوحّد الطلب لا صحة الإجابة.
+- كيف تسمّي التعليمات وتضع لها وسومًا وتوثّقها لإعادة استخدامها بين الفرق؟
+- **استخدم نمط تسمية واحدًا وقائمة وسوم قصيرة ثابتة والملاحظات القليلة نفسها في كل إدخال، ليتمكن من هم خارج فريقك من العثور على التعليمة والثقة بها.**
+- الاسم: المهمة ثم المخرج ثم الإصدار، مثل `meeting-notes-action-list-v1.2`. تجنّب أسماء مثل «أفضل تعليمة».
+- الوسوم: اتفقوا على قائمة صغيرة، مثل المهمة والفريق واللغة وحساسية البيانات، وأضيفوا الوسوم الجديدة عن قصد.
+- التوثيق: الغرض في سطر، المدخلات، مثال، النماذج المختبرة، تاريخ آخر اختبار، المالك، وملاحظة التغيير.
+- المكتبات متعددة اللغات: سجل لكل لغة تحت معرّف مشترك، مع تدوين نتائج الاختبار لكل لغة دون دمجها.
+- الوسم بمساعدة الذكاء الاصطناعي: اسمح للنموذج باقتراح وسوم من قائمتك الثابتة فقط، ثم يؤكدها المالك.
+- منصات إدارة التعليمات (مثل PromptHub)
+- الفرق التي تحتاج وصولًا مشتركًا وإصدارات
+- ✓ وسوم ومعادن بيانات عادةً
+- ✓ يختلف حسب المنتج والباقة
+- مع نمو مؤسستك تمر مكتبة التعليمات بمراحل متوقعة. المستوى 2 هدف أول معقول، أما المستويان 3 و4 فلا يلزمان إلا حين يبرر عدد التعليمات وحجم الفريق الجهد.
+- أين يقع PromptQuorum ضمن مكتبة التعليمات؟
+- PromptQuorum أداة تعمل في المتصفح ترسل التعليمة نفسها إلى عدة نماذج ذكاء اصطناعي لتقارن الإجابات، وتبقى مفاتيح API في متصفحك. استخدمها لاختبار تعليمة من المكتبة قبل وسمها معتمدة، ثم دوّن في الإدخال أي نموذج تعامل معها أفضل. أما المكتبة نفسها بمالكيها وأدوارها وموافقاتها فاحفظها في مستودعك أو جدولك أ
+- الاتحاد الأوروبي / GDPR: إذا تضمنت القوالب بيانات شخصية أو أشارت إليها، فيجب أن تلتزم أداة التخزين بمتطلبات GDPR. تتيح Notion إقامة البيانات في الاتحاد الأوروبي في باقة Enterprise، وAirtable في Enterprise Scale، وقد تُخزَّن بعض البيانات خارج المنطقة.
+- مراجعة الموردين في الولايات المتحدة: إذا طلب عملاؤك ضمانات من الموردين، فاطلب من كل مورد تقرير SOC 2 Type II الحالي. إنه تقرير تدقيق وليس شهادة، ويختلف نطاقه حسب المورد والباقة.
+- هل يمكن أن تحتوي مكتبة التعليمات على بيانات شخصية؟
+- لا تخزّن بيانات شخصية حقيقية واستخدم خانات مثل <CUSTOMER_NAME>. وإذا احتوت الإدخالات أو أمثلة المخرجات على بيانات شخصية رغم ذلك، فإن قوانين حماية البيانات مثل GDPR تنطبق على أداة التخزين، فراجع العقد والإعدادات مع مسؤول الخصوصية.
+- هل يمكن تشغيل التعليمات الحساسة على نموذج محلي؟
+- نعم. الإدخال نص عادي، لذا يمكن تشغيل القالب نفسه على نموذج محلي، مثلًا عبر Ollama أو LM Studio. اختبره من جديد على ذلك النموذج، أما مكان تخزين المكتبة نفسها فقرار منفصل.
+- ما الأداة التي تتيح للفريق كله إعادة استخدام تعليمة نجحت؟
+- يصلح أي مخزن مشترك قابل للبحث مع سجل تعديلات: مستودع Git، أو جدول في Notion أو Airtable، أو منصة لإدارة التعليمات مثل PromptHub. اختر حيث يعمل فريقك أصلًا، ثم أضف مالكًا وإصدارًا لكل تعليمة.
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- مساعدة Notion: إقامة البيانات
+- https://www.notion.com/help/data-residency
+- دعم Airtable: إقامة البيانات
+- https://support.airtable.com/articles/3345708696-data-residency-at-airtable
+- Revisão mensal para achar prompts sem uso ou desatualizados e marcá-los como Obsoletos
+- 10 prompts aprovados são um primeiro marco prático para uma biblioteca compartilhada
+- #reusable-templates-by-team
+- **Cada prompt deve capturar contexto suficiente para que outra pessoa possa reproduzir seus resultados de forma confiável, mesmo meses depois.**
+- reusable-templates-by-team
+- Como são os modelos de prompt reutilizáveis para equipes diferentes?
+- **Um modelo de equipe reutilizável mantém fixas as regras da tarefa e deixa poucos campos nomeados para o que muda a cada vez.** Os esboços abaixo são pontos de partida, não resultados testados. Coloque-os onde as pessoas já digitam, para que reutilizar dê menos trabalho que reescrever.
+- Voz da marca, regras de público, alegações proibidas, formato
+- <TOPIC>, <CHANNEL>, <SOURCE_NOTES>
+- Checklist de revisão, estilo da casa, regra "sinalize, não decida"
+- <DOCUMENT_TYPE>, <CLAUSE_TEXT>, <JURISDICTION>
+- Paleta com códigos hex, iluminação, ângulo de câmera, fundo
+- <SUBJECT>, <FORMAT>, <ASPECT_RATIO>
+- Estilo, limite de polígonos, formato de exportação, restrições
+- <OBJECT>, <MATERIAL>, <SCALE>
+- Tom, regra de escalonamento, dados que não se deve colar
+- <CASE_SUMMARY>, <POLICY_EXCERPT>, <LANGUAGE>
+- Conteúdo sensível precisa de uma pessoa
+- Rascunhos jurídicos, de RH e de finanças precisam ser revisados por uma pessoa qualificada antes de alguém confiar neles. O modelo padroniza o pedido, não a exatidão da resposta.
+- Como nomear, etiquetar e documentar prompts para reutilização entre equipes?
+- **Use um único padrão de nomes, uma lista curta e fixa de tags e as mesmas poucas anotações em cada entrada, para que pessoas de outras equipes encontrem um prompt e confiem nele.**
+- Nome: tarefa, resultado e versão, por exemplo `meeting-notes-action-list-v1.2`. Evite nomes como "melhor prompt".
+- Tags: combinem uma lista pequena, como tarefa, equipe, idioma e sensibilidade dos dados. Crie tags novas de propósito, não no improviso.
+- Documentação: objetivo em uma linha, entradas, exemplo, modelos testados, data do último teste, responsável e nota de alteração.
+- Bibliotecas multilíngues: um registro por idioma sob um ID comum, com resultados de teste anotados por idioma, sem misturar.
+- Tags com IA: deixe um modelo sugerir apenas tags da sua lista fixa e peça a confirmação do responsável.
+- Plataformas de gestão de prompts (ex: PromptHub)
+- Equipes que precisam de acesso compartilhado e versões
+- ✓ Geralmente tags e metadados
+- ✓ Varia por produto e plano
+- À medida que sua organização cresce, sua biblioteca de prompts amadurece por estágios previsíveis. Uma primeira meta razoável é o Nível 2.
+- Plataforma dedicada (PromptHub)
+- Onde o PromptQuorum entra em uma biblioteca de prompts?
+- O PromptQuorum é uma ferramenta no navegador que envia um mesmo prompt a vários modelos de IA para você comparar as respostas; suas chaves de API ficam no navegador. Use-o para testar um prompt da biblioteca antes de marcá-lo como Aprovado e registre na entrada qual modelo lidou melhor com ele. Mant
+- Brasil / LGPD: se os modelos incluem ou citam dados pessoais, a ferramenta de armazenamento precisa atender à LGPD. Verifique onde os dados ficam: a residência na UE, por exemplo, exige o plano Enterprise no Notion e o Enterprise Scale no Airtable.
+- Avaliação de fornecedores nos EUA: se clientes exigirem garantias, peça a cada fornecedor o relatório SOC 2 Tipo II atual. É um relatório de auditoria, não uma certificação, e o escopo varia por fornecedor e plano.
+- Uma biblioteca de prompts pode conter dados pessoais?
+- Não armazene dados pessoais reais; use marcadores como <CUSTOMER_NAME>. Se ainda assim as entradas ou os exemplos de saída tiverem dados pessoais, a lei de proteção de dados (como a LGPD) vale para a ferramenta de armazenamento; revise contrato e configurações com o responsável por privacidade.
+- Podemos rodar prompts sensíveis com um modelo local?
+- Sim. Uma entrada é texto, então o mesmo modelo de prompt pode rodar em um modelo local, por exemplo com Ollama ou LM Studio. Teste de novo nesse modelo; onde a biblioteca fica armazenada é outra decisão.
+- Que ferramenta permite a uma equipe inteira reutilizar um prompt que funcionou?
+- Serve qualquer repositório compartilhado, pesquisável e com histórico: um repositório Git, uma tabela no Notion ou Airtable, ou uma plataforma de gestão de prompts como o PromptHub. Escolha onde a equipe já trabalha e adicione responsável e versão a cada prompt.
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Ajuda do Notion: residência de dados
+- https://www.notion.com/help/data-residency
+- Suporte do Airtable: residência de dados
+- https://support.airtable.com/articles/3345708696-data-residency-at-airtable
+- Une bibliothèque de prompts est une collection d\'instructions testées avec métadonnées que votre équipe partage et améliore ensemble. Bien construite, elle raccourcit la préparation, facilite l\'intégration et évite que les bons prompts se perdent dans des notes personnelles. Ce cadre en 6 étapes m
+- Une bibliothèque de prompts est une collection structurée et consultable de prompts avec métadonnées — pas juste une liste. Elle fait gagner du temps de préparation et facilite l\'intégration. Ce cadre montre les 6 étapes pour lancer une bibliothèque que votre équipe utilise vraiment.
+- Une bibliothèque de prompts évite de réinventer chaque prompt.
+- reusable-templates-by-team
+- La bibliothèque vit quelque part — dans un repo Git, une base de données Notion, Airtable, une Google Sheet ou une plateforme de gestion de prompts comme PromptHub. L\'important : elle est consultable, versionnée et partagée avec l\'accès de l\'équipe.
+- Gagnez du temps : un nouveau prompt demande souvent des essais. Une bibliothèque offre un point de départ testé.
+- Simplifiez les comparaisons : testez le même prompt sur plusieurs modèles et notez lequel convient le mieux.
+- **Titre** : court et descriptif (« Meeting Summary v1.1 », pas « My Best Prompt »)
+- **Objectif** : une phrase sur ce que le prompt doit produire et pour qui
+- **Contenu** : le texte réel avec des champs (<MEETING_TRANSCRIPT>, <TONE>)
+- **Entrées** : les valeurs qui changent (<LANGUAGE>, <CUSTOMER_TYPE>, <FORMAT>)
+- **Modèle conseillé** : modèles testés et limites connues
+- **Format de sortie** : JSON, Markdown, texte ou liste
+- **Étiquettes** : catégories de recherche (« sales », « support », « legal »)
+- **Propriétaire et version** : qui le maintient, puis v1.0, v1.1 avec note de changement
+- En plus, un **statut** : Brouillon, Approuvé, Déprécié
+- Commencez avec les 8 champs : titre, objectif, contenu, entrées, modèle conseillé, format de sortie, étiquettes et propriétaire/version. Vous pourrez ajouter plus tard :
+- **Notes de coût** : coût par appel mesuré par vos soins, avec le modèle et la date
+- Utilisez les 8 champs (titre, objectif, contenu avec placeholders, entrées, modèle conseillé, format de sortie, étiquettes, propriétaire/version) et ajoutez le statut. Tous les prompts doivent avoir la même structure.
+- Une Google Sheet suffit pour 1–20 prompts. Passez à Notion, Airtable ou une plateforme de gestion quand vous avez 30+ prompts ou quand vous avez besoin d\'accès API.
+- reusable-templates-by-team
+- À quoi ressemblent des modèles de prompts réutilisables selon les équipes ?
+- **Un modèle d’équipe réutilisable fige les règles de la tâche et laisse quelques champs nommés pour ce qui change à chaque fois.** Les trames ci-dessous sont des points de départ, pas des résultats testés. Placez-les là où l’équipe écrit déjà, pour que réutiliser coûte moins que réécrire.
+- Ton de marque, règles d’audience, affirmations interdites, format
+- <TOPIC>, <CHANNEL>, <SOURCE_NOTES>
+- Liste de relecture, style maison, règle « signaler, ne pas trancher »
+- <DOCUMENT_TYPE>, <CLAUSE_TEXT>, <JURISDICTION>
+- Palette avec codes hex, lumière, angle de vue, règle de fond
+- <SUBJECT>, <FORMAT>, <ASPECT_RATIO>
+- Style, budget de polygones, format d’export, contraintes
+- <OBJECT>, <MATERIAL>, <SCALE>
+- Ton, règle d’escalade, données à ne pas coller
+- <CASE_SUMMARY>, <POLICY_EXCERPT>, <LANGUAGE>
+- Le sensible exige une relecture humaine
+- Les brouillons juridiques, RH et financiers doivent être relus par une personne qualifiée avant qu’on s’y fie. Le modèle standardise la demande, pas l’exactitude de la réponse.
+- Comment nommer, étiqueter et documenter les prompts pour les réutiliser entre équipes ?
+- **Un seul modèle de nom, une courte liste fixe d’étiquettes et les mêmes quelques notes sur chaque fiche permettent à d’autres équipes de trouver un prompt et de s’y fier.**
+- Nom : tâche, résultat et version, par exemple `meeting-notes-action-list-v1.2`. Évitez des noms comme « meilleur prompt ».
+- Étiquettes : convenez d’une petite liste, par exemple tâche, équipe, langue et sensibilité des données. Ajoutez-en avec méthode.
+- Documentation : objectif en une ligne, entrées, exemple, modèles testés, date du dernier test, propriétaire et note de changement.
+- Bibliothèques multilingues : une fiche par langue sous un identifiant commun, résultats de test notés par langue et non mélangés.
+- Étiquetage assisté par IA : le modèle propose uniquement des étiquettes de votre liste, le propriétaire les valide.
+- **Notion ou Airtable** — adapté aux équipes de 5–20. Recherche, interface graphique, collaboration simple. Vérifiez les droits et les limites d\'API de votre offre.
+- **Plateforme de gestion de prompts (p. ex. PromptHub)** — utile pour l\'accès partagé, les versions et l\'accès par API.
+- Git suffit la première semaine. Passez à Notion, Airtable ou une plateforme de gestion quand votre équipe >5 ou quand vous avez besoin de consultabilité fréquente.
+- ✅ Correct : Ventes → Brouillon d\'email (v1.0 Claude, v1.0 GPT) → Gestion d\'objections (v1.1 Claude)
+- Si vous organisez par tâche : « Brouillon d\'email » a des variantes (Claude v1.0, GPT v1.0) comme des entrées claires. Facile à comparer, facile à mettre à jour.
+- Plateforme (p. ex. PromptHub)
+- Équipes : accès partagé et versions
+- Souvent étiquettes et métadonnées
+- Selon le produit et l\'offre
+- Niveaux de maturité d’une bibliothèque de prompts
+- Une bibliothèque de prompts évolue généralement par étapes. Le niveau 2 est un premier objectif raisonnable ; les niveaux 3 et 4 ne valent la peine que si le volume de prompts et la taille de l’équipe le justifient. Les chiffres sont indicatifs.
+- Niveau 0 : au fil de l’eau
+- Aucune — prompts dans des chats privés
+- Document partagé, sans relecture
+- Statut Brouillon/Approuvé, propriétaire désigné
+- Notion/Airtable avec champs
+- Versions, revues mensuelles, cas de test
+- Circuits d’approbation, analyses, retour arrière
+- Plateforme dédiée (p. ex. PromptHub)
+- Quelle place pour PromptQuorum dans une bibliothèque de prompts ?
+- PromptQuorum est un outil dans le navigateur qui envoie un même prompt à plusieurs modèles d’IA pour comparer les réponses ; vos clés API restent dans le navigateur. Utilisez-le pour tester un prompt avant de le passer en Approuvé, puis notez dans la fiche le modèle qui l’a le mieux traité. La bibli
+- Si votre système utilise toujours « Latest » et que quelqu\'un change un prompt, des systèmes de production peuvent casser. Utilisez toujours des versions explicites (v1.0, v1.1, v2.0).
+- Les principaux points par région :
+- **UE / RGPD** : si les modèles contiennent ou citent des données personnelles, l\'outil de stockage doit respecter le RGPD. La résidence des données dans l\'UE existe chez Notion avec l\'offre Enterprise et chez Airtable avec Enterprise Scale ; certaines données peuvent rester hors de la région. La 
+- **Évaluation des fournisseurs (US SOC 2)** : si vos clients exigent des garanties, demandez à chaque fournisseur son rapport SOC 2 Type II à jour. C\'est un rapport d\'audit, pas une certification, et son périmètre varie selon le fournisseur et l\'offre.
+- **Secteurs réglementés (santé, finance, droit)** : les prompts contenant des identifiants de patients ou des numéros de dossier doivent rester dans une infrastructure validée par votre conformité, par exemple un dépôt Git ou un hébergement interne.
+- Commencez petit : 1 à 2 semaines pour recueillir 5 à 10 vrais prompts du quotidien, les mettre au même format et les déposer dans un espace partagé. La bibliothèque grandit ensuite au fil des mois.
+- Au moins une fois par mois. Marquez les prompts peu utilisés comme Dépréciés, passez les versions améliorées en Approuvé et surveillez les prompts modifiés sans cesse à la main.
+- Étiquetez chaque prompt avec les modèles testés. S’il échoue sur un nouveau modèle, créez une variante, par exemple « Résumé de réunion – Modèle A » et « Résumé de réunion – Modèle B », et comparez les résultats avant de l’approuver.
+- Une bibliothèque de prompts peut-elle contenir des données personnelles ?
+- N’enregistrez pas de vraies données personnelles : utilisez des champs comme <CUSTOMER_NAME>. Si des fiches ou des exemples de sortie en contiennent malgré tout, le RGPD s’applique à l’outil de stockage ; vérifiez contrat et paramètres avec votre référent protection des données.
+- Peut-on exécuter des prompts sensibles avec un modèle local ?
+- Oui. Une fiche est du texte : le même modèle de prompt peut être exécuté avec un modèle local, par exemple via Ollama ou LM Studio. Testez-le de nouveau sur ce modèle ; le lieu de stockage de la bibliothèque reste une décision distincte.
+- Quel outil permet à toute une équipe de réutiliser un prompt qui a bien marché ?
+- Tout espace partagé, consultable et avec historique convient : un dépôt Git, une table Notion ou Airtable, ou une plateforme de gestion de prompts comme PromptHub. Choisissez là où l’équipe travaille déjà, puis ajoutez un propriétaire et une version à chaque prompt.
+- PromptQuorum : fonctionnalités
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Aide Notion : résidence des données
+- https://www.notion.com/help/data-residency
+- Support Airtable : résidence des données
+- https://support.airtable.com/articles/3345708696-data-residency-at-airtable
+- プロンプトライブラリは、テストされたプロンプトをメタデータとともに保存し、チームで共有・改善するための構造化された集約です。適切に構築すれば、プロンプトセットアップの時間を短縮し、新しいチームメンバーのオンボーディングを加速させ、価値あるプロンプトが散逸するのを防ぎます。本フレームワークは、チームが実際に使用するプロンプトライブラリを構築するための6ステップガイドです。
+- プロンプトライブラリは、単なるプロンプトのリストではなく、メタデータを含む構造化された検索可能な集約です。チームが適切に構築すれば、プロンプトの準備時間を短縮でき、新しいメンバーのオンボーディングが早くなります。本ガイドは、チームが実際に活用するプロンプトライブラリを立ち上げるための6ステップを解説しています。
+- プロンプトライブラリがあれば、毎回プロンプトを作り直さずに済みます。
+- reusable-templates-by-team
+- ライブラリはどこかに存在します — Git リポジトリ、Notion、Airtable、Google Sheet、または PromptHub のような管理プラットフォーム。重要：検索可能、バージョン管理可能、チームアクセス可能であること。
+- 時間節約：新しいプロンプトは試行錯誤が必要です。ライブラリがあればテスト済みの出発点が手に入ります。
+- モデル比較：同じプロンプトを複数のモデルで試し、どれが合うかを記録します。
+- **タイトル**：短く内容がわかる名前（「My Best Prompt」ではなく「Meeting Summary v1.1」）
+- **本体**：プレースホルダー付きの実際の文面（<MEETING_TRANSCRIPT>、<TONE>）
+- **入力**：毎回変わる値（<LANGUAGE>、<CUSTOMER_TYPE>、<FORMAT>）
+- **出力形式**：JSON、Markdown、文章、箇条書きなど
+- **タグ**：検索用の分類（「sales」「support」「legal」）
+- **所有者とバージョン**：管理者と、変更メモ付きのv1.0、v1.1
+- 加えて **ステータス**：下書き、承認済み、廃止予定
+- まずは8項目（タイトル、目的、本体、入力、推奨モデル、出力形式、タグ、所有者・バージョン）から始め、後で次を追加できます：
+- **コスト注記**：自分で計測した1回あたりの費用（モデルと日付を併記）
+- 8項目（タイトル、目的、プレースホルダー付き本体、入力、推奨モデル、出力形式、タグ、所有者・バージョン）を使い、ステータスを追加します。全プロンプト同じ構造。
+- Google Sheet は1～20プロンプト向けで十分。30+ プロンプトやAPI アクセスが必要になったら Notion、Airtable、または管理プラットフォーム へ。
+- reusable-templates-by-team
+- チームごとの再利用可能なプロンプトテンプレートはどんな形ですか？
+- **再利用できるテンプレートは、仕事のルールを固定し、毎回変わる部分だけを名前付きの入力欄にします。** 以下は出発点となる骨組みで、検証済みの結果ではありません。普段入力する場所に置くと、書き直すより再利用する方が楽になります。
+- <TOPIC>、<CHANNEL>、<SOURCE_NOTES>
+- 確認項目、社内の文体、「指摘のみで判断しない」ルール
+- <DOCUMENT_TYPE>、<CLAUSE_TEXT>、<JURISDICTION>
+- 16進コード付き配色、照明、カメラ角度、背景ルール
+- <SUBJECT>、<FORMAT>、<ASPECT_RATIO>
+- <OBJECT>、<MATERIAL>、<SCALE>
+- 口調、エスカレーション条件、貼り付けてはいけないデータ
+- <CASE_SUMMARY>、<POLICY_EXCERPT>、<LANGUAGE>
+- 法務・人事・経理の下書きは、利用する前に有資格者や担当者の確認が必要です。テンプレートが揃えるのは依頼内容で、回答の正しさではありません。
+- チーム間で再利用するには、プロンプトをどう命名・タグ付け・記録すればよいですか？
+- **命名規則を一つに決め、短い固定タグ一覧と毎回同じ数項目の記録をそろえると、他チームの人もプロンプトを見つけて安心して使えます。**
+- 名前：作業・出力・バージョン。例：`meeting-notes-action-list-v1.2`。「最強プロンプト」のような名前は避けます。
+- タグ：作業、チーム、言語、データの機密度など小さな一覧を決め、新しいタグは意図して追加します。
+- 記録：目的（1行）、入力、例、テスト済みモデル、最終テスト日、所有者、変更メモ。
+- 多言語ライブラリ：共通IDの下に言語ごとの記録を持ち、テスト結果は言語別に残して混ぜません。
+- AIによるタグ付け：モデルには固定一覧から提案させるだけにし、所有者が確認します。
+- **Notion または Airtable** — 5～20人のチーム向き。検索でき、画面で操作でき、共同作業が簡単。利用プランの権限とAPI制限を確認してください。
+- **プロンプト管理プラットフォーム（例：PromptHub）** — 共有アクセス、バージョン管理、API利用が必要な場合に適します。
+- Git で十分（最初の週）。チーム >5 または頻繁な検索が必要になったら Notion、Airtable、または管理プラットフォーム へアップグレード。
+- ✅ 正解：営業 → メールドラフト (v1.0 Claude、v1.0 GPT) → 異議処理 (v1.1 Claude)
+- タスク別なら：「メールドラフト」にバリエーション（Claude v1.0、GPT v1.0）が明確なエントリ。比較・更新が簡単。
+- プロンプトライブラリはたいてい段階的に育ちます。最初の現実的な目標はレベル2で、レベル3と4はプロンプト数とチーム規模が見合う場合にだけ必要です。数値は目安です。
+- プロンプトライブラリの中でPromptQuorumが役立つ場面は？
+- PromptQuorumはブラウザー上で動くツールで、一つのプロンプトを複数のAIモデルに送り、回答を比較できます。APIキーはブラウザー内に保存されます。ライブラリのプロンプトを承認済みにする前のテストに使い、最も良かったモデルをエントリに記録してください。所有者、権限、承認を含むライブラリ本体は、リポジトリ、表、またはプロンプト管理基盤で管理します。
+- システムが常に「最新」を使ってて誰かが変更したら、本番環境が壊れるおそれがある。常に明示バージョン（v1.0、v1.1、v2.0）を使用。
+- **日本**：経済産業省と総務省の「AI事業者ガイドライン」を参照し、個人情報保護法に沿って保存場所とアクセス権を決めてください。クラウドツールのデータ保存地域はプランごとに確認が必要です。
+- **米国の委託先確認（SOC 2）**：顧客が保証を求める場合は、各社に最新のSOC 2 Type II報告書を依頼してください。これは認証ではなく監査報告書で、対象範囲は事業者とプランで異なります。
+- **規制業界（医療、金融、法務）**：患者IDや財務記録の識別子を含むプロンプトは、コンプライアンス部門が承認した環境（Gitやセルフホストなど）に置いてください。
+- 小さく始めます。1～2週間で日常業務の実際のプロンプトを5～10個集め、同じ形式に整えて共有の場所に登録します。その後、数か月かけて増やします。
+- 少なくとも月1回です。使われないプロンプトは廃止予定にし、改善版は承認済みに昇格させ、その場しのぎで何度も書き換えられているものを見直します。
+- テスト済みモデルをタグに記録します。新しいモデルで失敗する場合は「会議要約 – モデルA」「会議要約 – モデルB」のように別版を作り、出力を比べてから承認します。
+- 経済産業省と総務省の「AI事業者ガイドライン」を参照し、個人情報を含む可能性がある場合は個人情報保護法に沿った扱いを社内の担当者と確認してください。ツールを選ぶだけで準拠になるわけではありません。
+- ローカルモデル（OllamaやLM Studioなど）なら、機密プロンプトを社内の端末やサーバーで実行できます。ライブラリの保存場所は別途決めてください。PromptQuorumは回答の比較用ツールで、承認機能を備えたチームライブラリではありません。
+- うまくいったプロンプトをチーム全員が再利用するには、どのツールが必要ですか？
+- 検索でき、変更履歴が残る共有の保存先であれば十分です。Gitリポジトリ、NotionやAirtableの表、PromptHubのようなプロンプト管理プラットフォームなどがあります。チームが普段使う場所を選び、各プロンプトに所有者とバージョンを付けてください。
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- https://www.notion.com/help/data-residency
+- https://support.airtable.com/articles/3345708696-data-residency-at-airtable
+- 提示词库是一个包含元数据的、经过测试的指令集合，您的团队可以共享和改进。构建得当，它成为团队的第二大脑：减少设置时间、加速新员工入职、防止优质提示词丢失。本指南提供了6步框架，帮助您构建团队真正会使用的提示词库。
+- reusable-templates-by-team
+- 库可以存储在任何地方——Git仓库、Notion、Airtable、Google Sheet或 PromptHub 等管理平台。关键：它是可搜索的、有版本管理的、团队可访问的。
+- 节省时间：新提示词往往需要反复试错。提示词库提供经过测试的起点。
+- 简化模型对比：在多个模型上测试同一提示词，记录哪个最合适。
+- **标题**：简短且说明内容（用“Meeting Summary v1.1”，不要用“My Best Prompt”）
+- **正文**：带占位符的实际提示词（<MEETING_TRANSCRIPT>、<TONE>）
+- **输入**：每次变化的值（<LANGUAGE>、<CUSTOMER_TYPE>、<FORMAT>）
+- **输出格式**：JSON、Markdown、纯文本或列表
+- **标签**：用于搜索的分类（“sales”“support”“legal”）
+- **所有者与版本**：谁维护，以及带更改说明的 v1.0、v1.1
+- 先从 8 个字段开始（标题、目标、正文、输入、推荐模型、输出格式、标签、所有者/版本），之后可以补充：
+- **成本说明**：自己实测的单次调用成本，并注明模型和日期
+- 使用 8 个字段（标题、目标、带占位符的正文、输入、推荐模型、输出格式、标签、所有者/版本），并加上状态。所有提示词应有相同结构。
+- Google Sheet适用于1-20个提示词。当您有30+个或需要API访问时，升级到Notion、Airtable 或管理平台。
+- reusable-templates-by-team
+- **可复用的团队模板会固定任务规则，只为每次变化的内容保留少量命名占位符。** 下面的框架只是起点，并非经过测试的结果。把它们放在大家本来就输入内容的地方，让复用比重写更省力。
+- <TOPIC>、<CHANNEL>、<SOURCE_NOTES>
+- <DOCUMENT_TYPE>、<CLAUSE_TEXT>、<JURISDICTION>
+- <SUBJECT>、<FORMAT>、<ASPECT_RATIO>
+- <OBJECT>、<MATERIAL>、<SCALE>
+- <CASE_SUMMARY>、<POLICY_EXCERPT>、<LANGUAGE>
+- 法务、人事和财务草稿在被采用前，需由具备资质的人员审阅。模板统一的是提问方式，而不是答案的正确性。
+- 如何为提示词命名、打标签和编写说明，方便跨团队复用？
+- **统一一种命名格式、一份简短固定的标签清单，并让每个条目记录同样几项信息，团队以外的人也能找到并放心使用提示词。**
+- 名称：任务、输出和版本，例如 `meeting-notes-action-list-v1.2`。避免“最佳提示词”之类的名字。
+- 标签：约定一份小清单，例如任务、团队、语言和数据敏感度。新增标签应经过确认，不随手添加。
+- 说明：一句话用途、输入、示例、已测试模型、最近测试日期、所有者和更改说明。
+- 多语言库：同一 ID 下每种语言单独建一条记录，测试结果按语言分别记录，不要合并。
+- AI 辅助打标签：只让模型从固定清单中建议标签，再由所有者确认。
+- **Notion 或 Airtable**——适合 5–20 人团队。可搜索、有图形界面、协作方便。请确认所用套餐的权限和 API 限制。
+- **提示词管理平台（如 PromptHub）**——适合需要共享访问、版本管理和 API 访问的团队。
+- Git第一周足够。当团队>5或需要频繁搜索时，升级到Notion、Airtable 或管理平台。
+- ✅ 正确：销售→邮件草稿(v1.0 Claude、v1.0 GPT)→异议处理(v1.1 Claude)
+- 按任务：「邮件草稿」有变体（Claude v1.0、GPT v1.0）作为清晰条目。易于比较、易于更新。
+- 提示词库通常分阶段发展。第 2 级是合理的首个目标；只有当提示词数量和团队规模足以支撑投入时，才需要第 3、4 级。数字仅供参考。
+- PromptQuorum 在提示词库中起什么作用？
+- PromptQuorum 是一款在浏览器中运行的工具，可把同一提示词发送给多个 AI 模型，方便对比回答；API 密钥保存在你的浏览器中。把库中提示词标记为已批准之前，可用它测试，并在条目中记录哪个模型处理得最好。带所有者、角色和审批的库本身，请放在代码仓库、表格或提示词管理平台中。
+- 如果系统总是用「最新」且有人改提示词，生产系统可能出错。始终用明确版本(v1.0、v1.1、v2.0)。
+- **中国**：《数据安全法》《个人信息保护法》可能适用于包含敏感数据或个人信息的提示词；是否必须境内存储取决于数据类别和处理者身份，请向法务确认。敏感内容可用本地模型（如 LM Studio、Ollama）处理。
+- **美国供应商审查（SOC 2）**：客户要求保证时，向各供应商索取最新的 SOC 2 Type II 报告。它是审计报告而非认证，范围因供应商和套餐而异。
+- **跨境数据**：提示词模板若含个人信息，向境外传输前应按《个人信息保护法》评估并完成所需手续。
+- 从小处开始：用 1–2 周从日常工作中收集 5–10 个真实提示词，整理成统一模板并放到共享系统中，之后再用几个月逐步扩充。
+- 至少每月一次。把少用的提示词标记为已弃用，将改进版本升级为已批准，并检查那些总被临时改写的提示词。
+- 在元数据中标记已测试模型。若在新模型上失败，建立变体（如「总结-模型A」和「总结-模型B」），对比输出后再批准。
+- 提示词或示例中含个人信息或重要数据时，相关法律同样适用于存储工具。请用占位符代替真实数据，并向法务确认存储与出境要求。选用某个工具本身并不等于合规。
+- 用本地模型（LM Studio、Ollama 等）可在自有设备上运行敏感提示词；库存放在哪里需另行决定。PromptQuorum 用于对比多个模型的回答，并不是带审批功能的团队提示词库。
+- 任何可搜索、带修改记录的共享存储都可以：Git 仓库、Notion 或 Airtable 表格，或 PromptHub 之类的提示词管理平台。优先选团队本来就在用的地方，并为每个提示词注明所有者和版本。
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- https://www.notion.com/help/data-residency
+- https://support.airtable.com/articles/3345708696-data-residency-at-airtable
+- 사용되지 않거나 변질된 프롬프트를 찾아 폐기됨으로 표시하는 월별 검토
+- 승인된 프롬프트 10개가 공유 라이브러리의 현실적인 첫 목표
+- #reusable-templates-by-team
+- **각 프롬프트는 몇 달 후에도 다른 사람이 결과를 안정적으로 재현할 수 있을 만큼 충분한 컨텍스트를 캡처해야 합니다.**
+- reusable-templates-by-team
+- 팀마다 재사용 가능한 프롬프트 템플릿은 어떤 모습입니까?
+- **재사용 가능한 팀 템플릿은 업무 규칙은 고정하고, 매번 달라지는 부분만 이름 있는 입력 칸으로 둡니다.** 아래 틀은 출발점이며 검증된 결과가 아닙니다. 사람들이 이미 입력하는 곳에 두어야 새로 쓰는 것보다 재사용이 쉬워집니다.
+- 브랜드 어조, 대상 독자 규칙, 금지 표현, 출력 형식
+- <TOPIC>, <CHANNEL>, <SOURCE_NOTES>
+- 검토 체크리스트, 사내 문체, "표시만 하고 판단하지 않기" 규칙
+- <DOCUMENT_TYPE>, <CLAUSE_TEXT>, <JURISDICTION>
+- 16진수 색상 코드 팔레트, 조명, 카메라 각도, 배경 규칙
+- <SUBJECT>, <FORMAT>, <ASPECT_RATIO>
+- 스타일, 폴리곤 한도, 내보내기 형식, 제약 조건
+- <OBJECT>, <MATERIAL>, <SCALE>
+- 어조, 상위 보고 규칙, 붙여 넣으면 안 되는 데이터
+- <CASE_SUMMARY>, <POLICY_EXCERPT>, <LANGUAGE>
+- 법무, 인사, 재무 초안은 사용하기 전에 자격 있는 담당자가 검토해야 합니다. 템플릿은 요청 방식을 표준화할 뿐 답의 정확성을 보장하지 않습니다.
+- 팀 간 재사용을 위해 프롬프트의 이름, 태그, 문서를 어떻게 정해야 합니까?
+- **이름 규칙 하나, 짧게 고정한 태그 목록, 모든 항목에 똑같이 적는 몇 가지 기록을 두면 다른 팀도 프롬프트를 찾고 믿을 수 있습니다.**
+- 이름: 작업, 결과물, 버전 순. 예: `meeting-notes-action-list-v1.2`. "최고의 프롬프트" 같은 이름은 피합니다.
+- 태그: 작업, 팀, 언어, 데이터 민감도처럼 작은 목록을 정하고, 새 태그는 합의해서 추가합니다.
+- 문서: 한 줄 목적, 입력값, 예시, 테스트한 모델, 마지막 테스트 날짜, 담당자, 변경 메모.
+- 다국어 라이브러리: 공통 ID 아래 언어별 기록을 두고, 테스트 결과는 합치지 말고 언어별로 남깁니다.
+- AI 태그 지원: 모델은 고정 목록 안에서만 태그를 제안하고, 담당자가 확인합니다.
+- 프롬프트 관리 플랫폼(예: PromptHub)
+- 조직이 성장하면서 프롬프트 라이브러리는 단계적으로 성숙합니다. 레벨 2가 합리적인 첫 목표이며, 레벨 3~4는 프롬프트 수와 팀 규모가 뒷받침할 때만 필요합니다.
+- PromptQuorum은 프롬프트 라이브러리에서 어떤 역할을 합니까?
+- PromptQuorum은 브라우저에서 실행되는 도구로, 하나의 프롬프트를 여러 AI 모델에 보내 답변을 비교할 수 있으며 API 키는 브라우저에 보관됩니다. 라이브러리 프롬프트를 승인됨으로 표시하기 전에 테스트하고, 어떤 모델이 가장 잘 처리했는지 항목에 기록하십시오. 담당자, 역할, 승인을 포함한 라이브러리 자체는 저장소, 표 또는 프롬프트 관리 플랫폼에서 관리하십시오.
+- EU / GDPR: 템플릿에 개인 데이터가 포함되거나 참조되면 저장 도구는 GDPR 요건을 충족해야 합니다. EU 데이터 상주는 Notion은 Enterprise 요금제, Airtable은 Enterprise Scale에서 제공하며, 일부 데이터는 해당 지역 밖에 저장될 수 있습니다.
+- 미국 공급업체 검토: 고객이 공급업체 보증을 요구하면 각 업체에 최신 SOC 2 Type II 보고서를 요청하십시오. 이는 인증이 아닌 감사 보고서이며 범위는 업체와 요금제마다 다릅니다.
+- 프롬프트 라이브러리에 개인정보를 담아도 됩니까?
+- 실제 개인정보는 저장하지 말고 <CUSTOMER_NAME> 같은 플레이스홀더를 사용하십시오. 항목이나 출력 예시에 개인정보가 남아 있다면 개인정보 보호법 등 관련 법이 저장 도구에도 적용되므로, 개인정보 담당자와 계약 및 설정을 확인하십시오.
+- 민감한 프롬프트를 로컬 모델로 실행할 수 있습니까?
+- 가능합니다. 항목은 일반 텍스트이므로 같은 템플릿을 Ollama나 LM Studio 같은 도구의 로컬 모델에서 실행할 수 있습니다. 해당 모델에서 다시 테스트하고, 라이브러리를 어디에 저장할지는 별도로 정하십시오.
+- 잘 작동한 프롬프트를 팀 전체가 재사용하려면 어떤 도구가 필요합니까?
+- 검색과 수정 기록이 되는 공유 저장소면 됩니다. Git 저장소, Notion이나 Airtable 표, PromptHub 같은 프롬프트 관리 플랫폼 등이 있습니다. 팀이 이미 일하는 곳을 고른 뒤 각 프롬프트에 담당자와 버전을 붙이십시오.
+- [PromptQuorum: 기능](/ko/pq-apps#features)
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- https://www.notion.com/help/data-residency
+- https://support.airtable.com/articles/3345708696-data-residency-at-airtable
