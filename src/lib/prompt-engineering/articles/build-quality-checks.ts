@@ -21,9 +21,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: 'AI Code Quality Checks: Catch Hallucinations in CI/CD',
       metaDescription: 'Add AI-aware quality gates to your CI/CD pipeline: dependency existence checks, API reality validation, slopsquatting detection, and multi-model cross-review. Step-by-step framework.',
       ogTitle: '3 Ways AI-Generated Code Breaks Your CI/CD — And How to Fix Them',
-      ogDescription: 'AI-generated code compiles cleanly but invents packages that don\'t exist and calls APIs that were never built. Traditional lint and tests miss this entirely. Here is how to build gates that catch it.',
-      twitterTitle: 'Your CI/CD Can\'t Catch AI Hallucinations. Here\'s What to Add',
-      twitterDescription: 'AI code hallucinates packages, APIs, and logic. Your CI/CD doesn\'t catch it. Add these 5 gates. Framework + checklist inside.',
+      ogDescription: 'AI-generated code can look fine yet import packages that don\'t exist or call APIs that were never built. Traditional lint and tests can miss this. Here is how to build gates that catch more of it.',
+      twitterTitle: 'Will Your CI/CD Catch AI Hallucinations? What to Add',
+      twitterDescription: 'AI code can hallucinate packages, APIs, and logic, and your CI/CD may not catch it. Add these gates. Framework + checklist inside.',
       intro: '**AI-generated code can fail in ways that traditional quality gates miss: Veracode\'s 2025 test of over 100 models found security flaws in 45% of generated code samples, and a USENIX Security 2025 study found that 19.7% of the packages recommended by the models it tested did not exist.** To keep these hallucinations out of production, build quality checks must evolve from generic "tests + coverage" gates into AI-aware pipelines that detect unreal APIs, fake dependencies, and confident-but-wrong logic before merge.',
       publishDate: '2026-03-24',
       dateModified: '2026-12-13',
@@ -140,7 +140,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           callouts: [
             { type: 'key-point', label: 'Quick Facts', text: '≥80% coverage threshold recommended for AI-generated lines. 5-stage gate architecture: pre-commit → PR review → CI → security → runtime monitoring. Zero new high/critical findings required on changed files.' },
-            { type: 'warning', label: 'Slopsquatting Risk', text: 'When an AI model invents a package name, attackers can register that name with malicious code. Once your team runs npm install or pip install on it, the package executes arbitrary code in your build environment. See also: [Prompt Injection and Security](/prompt-engineering/prompt-injection-and-security).' },
+            { type: 'warning', label: 'Slopsquatting Risk', text: 'When an AI model invents a package name, attackers can register that name with malicious code. Once your team runs npm install or pip install on it, the package can execute arbitrary code in your build environment. See also: [Prompt Injection and Security](/prompt-engineering/prompt-injection-and-security).' },
           ],
         },
 
@@ -267,7 +267,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
         hallucinationHandlingConclusion: {
           content: [
-            'By treating hallucinations as an expected class of defect, you can design tests and gates that reliably catch them.',
+            'By treating hallucinations as an expected class of defect, you can design tests and gates that catch more of them.',
           ],
         },
 
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'Is a hallucinated API the same as a runtime error?', a: 'A hallucinated API is a method, parameter, or configuration option that a model invents and that does not exist in your SDK or service. In dynamically typed code it can look correct, pass lint, and fail only when that line runs. The runtime error is the symptom; hallucination detection aims to catch the cause earlier in the pipeline.' },
             { q: 'Can I use AI tools to review AI-generated code?', a: 'Yes. Multi-model cross-checking is an effective pattern: one model generates code, a different model reviews it. Areas where the reviewer model expresses uncertainty or disagrees with the generator can be flagged for human attention. This works best on risk-critical paths like authentication, payment processing, or infrastructure configuration.' },
             { q: 'How do I introduce AI-aware quality checks without slowing my team down?', a: 'Start all new rules in warning mode to gather data before blocking merges. Explain failure reasons clearly in error messages with links to documentation. Allow documented overrides so teams can proceed on unusual but valid cases while leaving an audit trail. Track false-positive rates per gate and adjust thresholds where friction exceeds value.' },
-            { q: 'What is slopsquatting and why is it dangerous for AI-assisted development?', a: 'Slopsquatting occurs when an AI model invents a plausible-sounding package name that does not actually exist in any registry. If an attacker later registers that name with malicious code, any developer who installs it via npm install or pip install executes the attacker\'s payload. The risk is highest in AI-assisted development because developers often install suggested packages without individually verifying them against official registries.' },
+            { q: 'What is slopsquatting and why is it dangerous for AI-assisted development?', a: 'Slopsquatting occurs when an AI model invents a plausible-sounding package name that does not actually exist in any registry. If an attacker later registers that name with malicious code, any developer who installs it via npm install or pip install can execute the attacker\'s payload. The risk is highest in AI-assisted development because developers often install suggested packages without individually verifying them against official registries.' },
             { q: 'How do AI code review tools handle false positives and hallucinations?', a: 'Common approaches are giving the reviewer more repository context, confirming findings with tests or static analysis before they block a merge, and collecting developer feedback on wrong comments. Tools differ, so measure on your own pull requests: label a sample of comments as correct or wrong, and keep AI comments advisory until the error rate is acceptable.' },
             { q: 'How do I set up quality gates in CI/CD to block bad AI-generated code before merge?', a: 'Run tests, SAST, and a dependency check on every pull request, mark these jobs as required status checks on the protected branch, and require human approval for authentication, payment, and infrastructure changes. Then prove the gate works: open a test pull request with a deliberately fake package name and confirm that the merge is blocked. If your product calls a language model, also run a fixed evaluation set in CI with thresholds you define.' },
             { q: 'Which data protection rules apply to AI-generated code?', a: 'The rules apply to the personal data your software processes, whoever or whatever wrote the code. Under GDPR Article 25 (data protection by design), build in appropriate safeguards and review and test AI-generated code that touches personal data as you would any other code. Also check what code and data your coding assistant sends to its provider. This is general information, not legal advice.' },
@@ -460,9 +460,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: 'KI-Code-Qualitätsprüfung: Halluzinationen in CI/CD erkennen',
       metaDescription: 'KI-Code absichern: Abhängigkeitsprüfung, API-Validierung, Slopsquatting-Erkennung und Multi-Modell-Review in der CI/CD-Pipeline. Schritt für Schritt.',
       ogTitle: '3 Wege, wie KI-generierter Code Ihre CI/CD-Pipeline bricht – und wie Sie es beheben',
-      ogDescription: 'KI-generierter Code kompiliert sauber, erfindet aber Pakete und APIs, die nicht existieren. Herkömmliche Tests erkennen das nicht. So bauen Sie Gates, die diese Fehler vor dem Merge abfangen.',
-      twitterTitle: 'Ihre CI/CD erkennt keine KI-Halluzinationen. Das sollten Sie hinzufügen',
-      twitterDescription: 'KI-Code halluziniert Pakete, APIs und Logik. Ihre CI/CD fängt das nicht ab. 5 Gates, die das ändern. Framework + Checkliste.',
+      ogDescription: 'KI-generierter Code kann sauber aussehen und trotzdem nicht existierende Pakete oder APIs verwenden. Herkömmliche Tests übersehen das unter Umständen. So bauen Sie Gates, die mehr davon abfangen.',
+      twitterTitle: 'Erkennt Ihre CI/CD KI-Halluzinationen? Das sollten Sie ergänzen',
+      twitterDescription: 'KI-Code kann Pakete, APIs und Logik halluzinieren, und Ihre CI/CD bemerkt es womöglich nicht. Diese Gates helfen. Framework + Checkliste.',
       intro: '**KI-generierter Code kann auf Arten versagen, die herkömmliche Qualitätsgates übersehen: Veracodes Test von 2025 mit über 100 Modellen fand in 45 % der generierten Codebeispiele Sicherheitslücken, und laut einer Studie auf der USENIX Security 2025 existierten 19,7 % der von den getesteten Modellen empfohlenen Pakete nicht.** Um diese Halluzinationen aus der Produktion fernzuhalten, müssen Build-Quality-Checks von generischen „Tests + Coverage"-Gates zu KI-bewussten Pipelines weiterentwickelt werden, die unwirkliche APIs, gefälschte Abhängigkeiten und zuversichtlich-aber-falschen Code vor dem Merge erkennen.',
       publishDate: '2026-03-24',
       dateModified: '2026-12-13',
@@ -559,7 +559,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           callouts: [
             { type: 'key-point', label: 'Quick Facts', text: '≥80 % Coverage-Schwellenwert empfohlen für KI-generierte Zeilen. 5-stufige Gate-Architektur: Pre-Commit → PR-Review → CI → Sicherheit → Laufzeit-Monitoring. Null neue hohe oder kritische Findings auf geänderten Dateien erforderlich.' },
-            { type: 'warning', label: 'Slopsquatting-Risiko', text: 'Wenn ein KI-Modell einen Paketnamen erfindet, können Angreifer diesen Namen mit schädlichem Code registrieren. Sobald Ihr Team npm install oder pip install darauf ausführt, wird beliebiger Code in Ihrer Build-Umgebung ausgeführt. Siehe auch: [Prompt Injection und Sicherheit](/de/prompt-engineering/prompt-injection-and-security).' },
+            { type: 'warning', label: 'Slopsquatting-Risiko', text: 'Wenn ein KI-Modell einen Paketnamen erfindet, können Angreifer diesen Namen mit schädlichem Code registrieren. Sobald Ihr Team npm install oder pip install darauf ausführt, kann beliebiger Code in Ihrer Build-Umgebung ausgeführt werden. Siehe auch: [Prompt Injection und Sicherheit](/de/prompt-engineering/prompt-injection-and-security).' },
           ],
         },
         definitionConclusion: {
@@ -677,7 +677,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         hallucinationHandlingConclusion: {
           content: [
-            'Indem Sie Halluzinationen als erwartete Fehlerklasse behandeln, können Sie Tests und Gates entwickeln, die sie zuverlässig abfangen.',
+            'Indem Sie Halluzinationen als erwartete Fehlerklasse behandeln, können Sie Tests und Gates entwickeln, die mehr davon abfangen.',
           ],
         },
         developerFriendly: {
@@ -814,7 +814,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'Ist eine halluzinierte API dasselbe wie ein Laufzeitfehler?', a: 'Eine halluzinierte API ist eine Methode, ein Parameter oder eine Konfigurationsoption, die ein Modell erfindet und die es in Ihrem SDK oder Service nicht gibt. In dynamisch typisiertem Code kann sie korrekt aussehen, das Linting bestehen und erst beim Ausführen dieser Zeile scheitern. Der Laufzeitfehler ist das Symptom; die Halluzinationserkennung soll die Ursache früher in der Pipeline finden.' },
             { q: 'Kann ich KI-Tools nutzen, um KI-generierten Code zu überprüfen?', a: 'Ja. Multi-Modell-Kreuzprüfung ist ein effektives Muster: Ein Modell generiert Code, ein anderes überprüft ihn. Stellen, an denen das prüfende Modell Unsicherheit zeigt oder dem generierenden widerspricht, können für menschliche Aufmerksamkeit markiert werden. Dies funktioniert am besten auf risikokritischen Pfaden wie Authentifizierung, Zahlungsverarbeitung oder Infrastrukturkonfiguration.' },
             { q: 'Wie führe ich KI-bewusste Qualitätsprüfungen ein, ohne mein Team zu verlangsamen?', a: 'Starten Sie alle neuen Regeln im Warnungsmodus, um Daten zu sammeln, bevor Merges blockiert werden. Erklären Sie Fehlergründe klar in Fehlermeldungen mit Links zur Dokumentation. Erlauben Sie dokumentierte Ausnahmen, damit Teams bei ungewöhnlichen, aber gültigen Fällen fortfahren können, während ein Audit-Trail erhalten bleibt. Verfolgen Sie False-Positive-Raten pro Gate und passen Sie Schwellenwerte an, wo die Reibung den Nutzen übersteigt.' },
-            { q: 'Was ist Slopsquatting und warum ist es gefährlich für KI-gestützte Entwicklung?', a: 'Slopsquatting tritt auf, wenn ein KI-Modell einen plausibel klingenden Paketnamen erfindet, der in keiner Registry existiert. Wenn ein Angreifer diesen Namen später mit schädlichem Code registriert, führt jeder Entwickler, der ihn via npm install oder pip install installiert, den Payload des Angreifers aus. Das Risiko ist bei KI-gestützter Entwicklung besonders hoch, da Entwickler vorgeschlagene Pakete oft nicht einzeln gegen offizielle Registries prüfen.' },
+            { q: 'Was ist Slopsquatting und warum ist es gefährlich für KI-gestützte Entwicklung?', a: 'Slopsquatting tritt auf, wenn ein KI-Modell einen plausibel klingenden Paketnamen erfindet, der in keiner Registry existiert. Wenn ein Angreifer diesen Namen später mit schädlichem Code registriert, führt jeder Entwickler, der ihn via npm install oder pip install installiert, möglicherweise den Payload des Angreifers aus. Das Risiko ist bei KI-gestützter Entwicklung besonders hoch, da Entwickler vorgeschlagene Pakete oft nicht einzeln gegen offizielle Registries prüfen.' },
             { q: 'Wie gehen KI-Code-Review-Tools mit False Positives und Halluzinationen um?', a: 'Übliche Ansätze sind mehr Repository-Kontext für den Reviewer, das Bestätigen von Befunden durch Tests oder statische Analyse, bevor sie einen Merge blockieren, und Entwicklerfeedback zu falschen Kommentaren. Die Tools unterscheiden sich, messen Sie deshalb an Ihren eigenen Pull Requests: Markieren Sie eine Stichprobe der Kommentare als richtig oder falsch und lassen Sie KI-Kommentare beratend, bis die Fehlerquote akzeptabel ist.' },
             { q: 'Wie richte ich Quality Gates in CI/CD ein, die schlechten KI-Code vor dem Merge blockieren?', a: 'Führen Sie bei jedem Pull Request Tests, SAST und eine Abhängigkeitsprüfung aus, machen Sie diese Jobs im geschützten Branch zu erforderlichen Status-Checks und verlangen Sie menschliche Freigabe für Änderungen an Authentifizierung, Zahlungen und Infrastruktur. Belegen Sie dann die Wirkung: Öffnen Sie einen Test-Pull-Request mit einem absichtlich erfundenen Paketnamen und prüfen Sie, dass der Merge blockiert wird. Ruft Ihr Produkt ein Sprachmodell auf, führen Sie zusätzlich ein festes Evaluationsset mit selbst festgelegten Schwellenwerten in der CI aus.' },
             { q: 'Welche DSGVO-Anforderungen gelten für die Verwendung von KI-Code-Generierung?', a: 'Die Regeln knüpfen an die personenbezogenen Daten an, die Ihre Software verarbeitet, unabhängig davon, wer den Code geschrieben hat. Nach DSGVO Artikel 25 (Datenschutz durch Technikgestaltung) sind geeignete Schutzmaßnahmen einzuplanen; prüfen und testen Sie KI-generierten Code mit Personenbezug wie jeden anderen Code. Klären Sie außerdem, welche Codeteile und Daten Ihr Coding-Assistent an den Anbieter sendet. Dies ist eine allgemeine Information, keine Rechtsberatung.' },
@@ -858,9 +858,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: 'Calidad de código IA: detectar alucinaciones en CI/CD',
       metaDescription: 'Añade controles de calidad con IA a tu pipeline CI/CD: validación de dependencias, verificación de APIs, detección de slopsquatting y revisión multimodelo.',
       ogTitle: '3 formas en que el código generado por IA rompe tu CI/CD — y cómo solucionarlo',
-      ogDescription: 'El código generado por IA compila correctamente pero inventa paquetes que no existen y llama APIs que nunca se construyeron. Los tests y lint tradicionales no detectan esto. Aquí aprenderás a construir gates que lo atrapen.',
-      twitterTitle: 'Tu CI/CD no puede detectar alucinaciones de IA. Aquí está lo que añadir',
-      twitterDescription: 'El código IA alucina paquetes, APIs y lógica. Tu CI/CD no lo atrapa. Añade estos 5 gates. Framework + checklist.',
+      ogDescription: 'El código generado por IA puede parecer correcto e inventar paquetes o APIs que no existen. Los tests y el lint tradicionales pueden pasarlo por alto. Aquí aprenderás a construir gates que detecten más casos.',
+      twitterTitle: '¿Detecta tu CI/CD las alucinaciones de IA? Qué añadir',
+      twitterDescription: 'El código IA puede alucinar paquetes, APIs y lógica, y tu CI/CD quizá no lo detecte. Añade estos gates. Framework + checklist.',
       intro: '**El código generado por IA puede fallar de formas que los gates de calidad tradicionales no detectan: la prueba de Veracode de 2025 con más de 100 modelos halló fallos de seguridad en el 45 % de las muestras de código generado, y un estudio presentado en USENIX Security 2025 halló que el 19,7 % de los paquetes recomendados por los modelos probados no existían.** Para mantener estas alucinaciones fuera de producción, los controles de calidad de build deben evolucionar de gates genéricos de "tests + cobertura" a pipelines conscientes de IA que detecten APIs irreales, dependencias falsas y lógica que es confiada pero incorrecta antes del merge.',
       publishDate: '2026-03-24',
       dateModified: '2026-12-13',
@@ -1074,7 +1074,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         hallucinationHandlingConclusion: {
           content: [
-            'Al tratar las alucinaciones como una clase esperada de defecto, puedes diseñar tests y gates que las detecten de forma fiable.',
+            'Al tratar las alucinaciones como una clase esperada de defecto, puedes diseñar tests y gates que detecten más de ellas.',
           ],
         },
         developerFriendly: {
@@ -1232,9 +1232,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: 'جودة كود الذكاء الاصطناعي: كشف الهلوسة في ⁨CI/CD⁩',
       metaDescription: 'أضف بوابات جودة بالذكاء الاصطناعي إلى خط أنابيب ⁨CI/CD⁩: التحقق من التبعيات وتحقق من ⁨APIs⁩ وكشف ⁨slopsquatting⁩ ومراجعة متعددة النماذج.',
       ogTitle: '3 طرق يكسر فيها الكود المولَّد بالذكاء الاصطناعي CI/CD — وكيفية إصلاحه',
-      ogDescription: 'الكود المولَّد بالذكاء الاصطناعي يُصرَّف بشكل صحيح لكنه يخترع حزمًا غير موجودة ويستدعي APIs لم تُبنَ قط. الاختبارات والتحليل الثابت التقليديان لا يكتشفان هذا. تعلَّم كيفية بناء بوابات تكتشفه.',
-      twitterTitle: 'CI/CD لا يكتشف هلوسة الذكاء الاصطناعي. إليك ما تضيفه',
-      twitterDescription: 'الكود المولَّد بالذكاء الاصطناعي يُهلوِس حزمًا و⁨APIs⁩ ومنطقًا. ⁨CI/CD⁩ لا يلتقطه. أضف هذه البوابات الخمس. إطار عمل + قائمة تحقق.',
+      ogDescription: 'قد يبدو الكود المولَّد بالذكاء الاصطناعي سليمًا وهو يستخدم حزمًا أو APIs غير موجودة. قد لا تكتشف الاختبارات التقليدية ذلك. تعلَّم كيفية بناء بوابات تكتشف المزيد منه.',
+      twitterTitle: 'هل يكتشف CI/CD هلوسة الذكاء الاصطناعي؟ إليك ما تضيفه',
+      twitterDescription: 'قد يُهلوِس الكود المولَّد بالذكاء الاصطناعي حزمًا وAPIs ومنطقًا، وقد لا يلتقطه CI/CD. أضف هذه البوابات. إطار عمل + قائمة تحقق.',
       intro: '**قد يفشل الكود المولَّد بالذكاء الاصطناعي بطرق لا تكشفها بوابات الجودة التقليدية: وجد اختبار Veracode لعام 2025 على أكثر من 100 نموذج ثغرات أمنية في 45% من عينات الكود المولَّدة، ووجدت دراسة قُدِّمت في USENIX Security 2025 أن 19.7% من الحزم التي أوصت بها النماذج المختبَرة غير موجودة.** لإبقاء هذه الهلوسة خارج الإنتاج، يجب أن تتطور بوابات جودة البناء من بوابات "اختبارات + تغطية" العامة إلى خطوط أنابيب واعية بالذكاء الاصطناعي تكتشف APIs غير واقعية وتبعيات مزيفة ومنطقًا واثقًا لكنه خاطئ قبل الدمج.',
       publishDate: '2026-03-24',
       dateModified: '2026-12-13',
@@ -1448,7 +1448,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         hallucinationHandlingConclusion: {
           content: [
-            'بمعاملة الهلوسات كفئة متوقعة من العيوب، يمكنك تصميم اختبارات وبوابات تكتشفها بشكل موثوق.',
+            'بمعاملة الهلوسات كفئة متوقعة من العيوب، يمكنك تصميم اختبارات وبوابات تكتشف المزيد منها.',
           ],
         },
         developerFriendly: {
@@ -1606,9 +1606,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: 'Qualidade de código IA: detectar alucinações no CI/CD',
       metaDescription: 'Adicione gates de qualidade com IA ao seu pipeline CI/CD: validação de dependências, verificação de APIs, detecção de slopsquatting e revisão multi-modelo.',
       ogTitle: '3 formas como o código gerado por IA quebra seu CI/CD — e como corrigir',
-      ogDescription: 'O código gerado por IA compila corretamente mas inventa pacotes que não existem e chama APIs que nunca foram construídas. Testes e lint tradicionais não detectam isso. Aprenda a construir gates que peguem esses erros.',
-      twitterTitle: 'Seu CI/CD não detecta alucinações de IA. Veja o que adicionar',
-      twitterDescription: 'Código IA alucina pacotes, APIs e lógica. Seu CI/CD não pega. Adicione estes 5 gates. Framework + checklist.',
+      ogDescription: 'O código gerado por IA pode parecer correto e usar pacotes ou APIs que não existem. Testes e lint tradicionais podem deixar isso passar. Aprenda a construir gates que peguem mais desses erros.',
+      twitterTitle: 'Seu CI/CD detecta alucinações de IA? Veja o que adicionar',
+      twitterDescription: 'Código de IA pode alucinar pacotes, APIs e lógica, e seu CI/CD talvez não perceba. Adicione estes gates. Framework + checklist.',
       intro: '**O código gerado por IA pode falhar de formas que os gates de qualidade tradicionais não percebem: o teste de 2025 da Veracode com mais de 100 modelos encontrou falhas de segurança em 45% das amostras de código geradas, e um estudo apresentado na USENIX Security 2025 constatou que 19,7% dos pacotes recomendados pelos modelos testados não existiam.** Para manter essas alucinações fora da produção, as verificações de qualidade de build devem evoluir de gates genéricos de "testes + cobertura" para pipelines conscientes de IA que detectem APIs irreais, dependências falsas e lógica confiante mas incorreta antes do merge.',
       publishDate: '2026-03-24',
       dateModified: '2026-12-13',
@@ -1704,7 +1704,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           callouts: [
             { type: 'key-point', label: 'Dados rápidos', text: '≥80% de cobertura recomendado para linhas geradas por IA. Arquitetura de gate de 5 estágios: pré-commit → revisão de PR → CI → segurança → monitoramento em tempo de execução. Zero novos achados altos/críticos exigidos em arquivos alterados.' },
-            { type: 'warning', label: 'Risco de slopsquatting', text: 'Quando um modelo de IA inventa um nome de pacote, atacantes podem registrar esse nome com código malicioso. Uma vez que sua equipe execute npm install ou pip install nele, o pacote executa código arbitrário em seu ambiente de build.' },
+            { type: 'warning', label: 'Risco de slopsquatting', text: 'Quando um modelo de IA inventa um nome de pacote, atacantes podem registrar esse nome com código malicioso. Uma vez que sua equipe execute npm install ou pip install nele, o pacote pode executar código arbitrário em seu ambiente de build.' },
           ],
         },
         definitionConclusion: {
@@ -1822,7 +1822,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         hallucinationHandlingConclusion: {
           content: [
-            'Ao tratar alucinações como uma classe esperada de defeito, você pode projetar testes e gates que as detectem de forma confiável.',
+            'Ao tratar alucinações como uma classe esperada de defeito, você pode projetar testes e gates que detectem mais delas.',
           ],
         },
         developerFriendly: {
@@ -1982,9 +1982,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: 'Qualité du Code IA : Détecter les Hallucinations en CI/CD',
       metaDescription: 'Ajoutez des contrôles qualité IA à votre pipeline CI/CD : validation des dépendances, vérification des API, détection du slopsquatting et revue multi-modèle. Guide pas-à-pas.',
       ogTitle: '3 façons dont le code IA casse votre CI/CD — et comment y remédier',
-      ogDescription: 'Le code généré par IA compile parfaitement mais invente des paquets inexistants et appelle des API fictives. Les tests classiques ne détectent rien. Voici comment construire des gates qui les interceptent.',
-      twitterTitle: 'Votre CI/CD ne détecte pas les hallucinations IA. Voici quoi ajouter',
-      twitterDescription: 'Le code IA hallucine des paquets, des API et de la logique. Votre CI/CD ne le voit pas. 5 gates pour tout intercepter. Guide + checklist.',
+      ogDescription: 'Le code généré par IA peut sembler correct tout en utilisant des paquets ou des API inexistants. Les tests classiques peuvent le manquer. Voici comment construire des gates qui en interceptent davantage.',
+      twitterTitle: 'Votre CI/CD détecte-t-il les hallucinations IA ? Quoi ajouter',
+      twitterDescription: 'Le code IA peut halluciner des paquets, des API et de la logique, sans que votre CI/CD le voie. Ajoutez ces gates. Guide + checklist.',
       intro: '**Le code généré par IA peut échouer d’une façon que les gates qualité classiques ne voient pas : le test 2025 de Veracode sur plus de 100 modèles a trouvé des failles de sécurité dans 45 % des échantillons de code générés, et une étude présentée à USENIX Security 2025 a montré que 19,7 % des packages recommandés par les modèles testés n’existaient pas.** Pour maintenir ces hallucinations hors de la production, les checks qualité doivent évoluer en pipelines adaptés à l\'IA, capables de détecter API irréelles, dépendances fictives et logique erronée avant le merge.',
       publishDate: '2026-03-24',
       dateModified: '2026-12-13',
@@ -2081,7 +2081,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           callouts: [
             { type: 'key-point', label: 'Faits clés', text: 'Seuil de couverture ≥80 % recommandé pour les lignes générées par IA. Architecture en 5 étapes : pre-commit → révision PR → CI → sécurité → monitoring en production. Zéro nouveau finding critique exigé sur les fichiers modifiés.' },
-            { type: 'warning', label: 'Risque de slopsquatting', text: 'Quand un modèle IA invente un nom de package, des attaquants peuvent enregistrer ce nom avec du code malveillant. Dès que votre équipe exécute npm install ou pip install dessus, le code s\'exécute dans votre environnement de build. Voir aussi : [Injection de prompts et sécurité](/fr/prompt-engineering/prompt-injection-and-security).' },
+            { type: 'warning', label: 'Risque de slopsquatting', text: 'Quand un modèle IA invente un nom de package, des attaquants peuvent enregistrer ce nom avec du code malveillant. Dès que votre équipe exécute npm install ou pip install dessus, le code peut s\'exécuter dans votre environnement de build. Voir aussi : [Injection de prompts et sécurité](/fr/prompt-engineering/prompt-injection-and-security).' },
           ],
         },
         definitionConclusion: {
@@ -2190,7 +2190,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         hallucinationHandlingConclusion: {
-          content: ['En traitant les hallucinations comme une classe de défauts attendue, vous pouvez concevoir des tests et des gates qui les détectent de façon fiable.'],
+          content: ['En traitant les hallucinations comme une classe de défauts attendue, vous pouvez concevoir des tests et des gates qui en détectent davantage.'],
         },
         developerFriendly: {
           id: 'developer-friendly',
@@ -2341,9 +2341,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: 'AIコード品質チェック：CI/CDでハルシネーションを検出',
       metaDescription: 'CI/CDパイプラインにAI対応品質ゲートを追加：依存関係の存在確認、APIリアリティチェック、スロップスクワッティング検出、マルチモデルクロスレビュー。ステップバイステップガイド。',
       ogTitle: 'AI生成コードがCI/CDを壊す3つの原因と対処法',
-      ogDescription: 'AI生成コードは正常にコンパイルされるが、存在しないパッケージやAPIを捏造する。従来のlintやテストでは検出できない。マージ前にこれらを捕捉するゲートの構築方法を解説。',
-      twitterTitle: 'あなたのCI/CDはAIハルシネーションを検出できません。追加すべきもの',
-      twitterDescription: 'AIコードがパッケージ・API・ロジックを幻覚。CI/CDでは検出不可。5層ゲートで対策。フレームワーク付き。',
+      ogDescription: 'AI生成コードは一見正しくても、存在しないパッケージやAPIを使うことがある。従来のlintやテストでは見逃される場合がある。より多くを捕捉するゲートの構築方法を解説。',
+      twitterTitle: 'あなたのCI/CDはAIハルシネーションを検出できますか',
+      twitterDescription: 'AIコードはパッケージ・API・ロジックを幻覚することがあり、CI/CDが見逃す場合も。追加すべきゲートとチェックリスト。',
       intro: '**AI生成コードは、従来の品質ゲートでは見落とされる形で失敗することがあります。Veracodeが2025年に100を超えるモデルを対象に行ったテストでは、生成コードサンプルの45%にセキュリティ上の欠陥が見つかり、USENIX Security 2025の研究では、テストしたモデルが推奨したパッケージの19.7%が実在しませんでした。** このようなハルシネーションを本番環境から排除するには、ビルド品質チェックを汎用的な「テスト+カバレッジ」ゲートから、存在しないAPI・偽の依存関係・自信たっぷりだが間違ったロジックをマージ前に検出するAI対応パイプラインへと進化させる必要があります。',
       publishDate: '2026-03-24',
       dateModified: '2026-12-13',
@@ -2461,7 +2461,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           callouts: [
             { type: 'key-point', label: 'クイックファクト', text: 'AI生成行には≥80%のカバレッジしきい値を推奨。5段階ゲートアーキテクチャ：プリコミット → PRレビュー → CI → セキュリティ → ランタイム監視。変更ファイルに新規の高/重大な問題ゼロを要求。' },
-            { type: 'warning', label: 'スロップスクワッティングリスク', text: 'AIモデルが存在しないパッケージ名を発明した場合、攻撃者はその名前を悪意のあるコードで登録できます。チームがnpm installまたはpip installを実行すると、パッケージはビルド環境で任意のコードを実行します。参照：[プロンプトインジェクションとセキュリティ](/ja/prompt-engineering/prompt-injection-and-security)。' },
+            { type: 'warning', label: 'スロップスクワッティングリスク', text: 'AIモデルが存在しないパッケージ名を発明した場合、攻撃者はその名前を悪意のあるコードで登録できます。チームがnpm installまたはpip installを実行すると、パッケージがビルド環境で任意のコードを実行する可能性があります。参照：[プロンプトインジェクションとセキュリティ](/ja/prompt-engineering/prompt-injection-and-security)。' },
           ],
         },
 
@@ -2588,7 +2588,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
         hallucinationHandlingConclusion: {
           content: [
-            'ハルシネーションを予期される欠陥クラスとして扱うことで、それらを確実に検出するテストとゲートを設計できます。',
+            'ハルシネーションを予期される欠陥クラスとして扱うことで、それらをより多く検出するテストとゲートを設計できます。',
           ],
         },
 
@@ -2779,9 +2779,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: 'AI代码质量检查：在CI/CD中检测幻觉与虚假依赖',
       metaDescription: '为CI/CD管道添加AI感知质量门：依赖存在性验证、API真实性检查、Slopsquatting检测和多模型交叉审查。分步框架指南。',
       ogTitle: 'AI生成代码以3种方式破坏CI/CD——以及修复方法',
-      ogDescription: 'AI生成的代码编译通过，却发明了不存在的包和从未构建的API。传统lint和测试完全无法发现。以下是如何构建在合并前拦截这些问题的质量门。',
-      twitterTitle: '您的CI/CD无法捕获AI幻觉。应该添加这些检查',
-      twitterDescription: 'AI代码幻觉：虚假包、虚假API、隐蔽逻辑错误。你的CI/CD抓不到。5层质量门框架+检查清单。',
+      ogDescription: 'AI生成的代码可能看起来正确，却使用了不存在的包和API。传统lint和测试可能漏掉这些问题。本文介绍如何构建能拦截更多问题的质量门。',
+      twitterTitle: '您的CI/CD能发现AI幻觉吗？应添加哪些检查',
+      twitterDescription: 'AI代码可能出现虚假包、虚假API和逻辑错误，CI/CD未必能发现。添加这些质量门。框架+检查清单。',
       intro: '**AI生成代码可能以传统质量门控发现不了的方式出错：Veracode在2025年对100多个模型的测试中，45%的生成代码样本存在安全缺陷；USENIX Security 2025的一项研究发现，受测模型推荐的软件包中有19.7%根本不存在。** 要将这些幻觉拒之于生产环境之外，构建质量检查必须从通用的"测试+覆盖率"门控演进为AI感知流水线，在合并前检测不存在的API、伪造依赖项以及看似正确实则有误的逻辑。',
       publishDate: '2026-03-24',
       dateModified: '2026-12-13',
@@ -2899,7 +2899,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           callouts: [
             { type: 'key-point', label: '快速事实', text: 'AI生成行推荐≥80%覆盖率阈值。5阶段门控架构：预提交 → PR审查 → CI → 安全 → 运行时监控。要求更改文件上零新增高危/严重问题。' },
-            { type: 'warning', label: '投机注册风险', text: '当AI模型发明了一个不存在的包名时，攻击者可以用恶意代码注册该名称。一旦团队运行npm install或pip install，该包就会在构建环境中执行任意代码。另请参阅：[提示注入与安全](/zh/prompt-engineering/prompt-injection-and-security)。' },
+            { type: 'warning', label: '投机注册风险', text: '当AI模型发明了一个不存在的包名时，攻击者可以用恶意代码注册该名称。一旦团队运行npm install或pip install，该包就可能在构建环境中执行任意代码。另请参阅：[提示注入与安全](/zh/prompt-engineering/prompt-injection-and-security)。' },
           ],
         },
 
@@ -3026,7 +3026,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
         hallucinationHandlingConclusion: {
           content: [
-            '通过将幻觉视为预期的缺陷类别，您可以设计能可靠捕获它们的测试和门控。',
+            '通过将幻觉视为预期的缺陷类别，您可以设计能捕获更多此类问题的测试和门控。',
           ],
         },
 
@@ -3216,9 +3216,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       seoTitle: 'AI 코드 품질 검사: CI/CD에서 환각 잡기',
       metaDescription: 'CI/CD 파이프라인에 AI 인식 품질 게이트 추가하기: 의존성 존재 확인, API 현실 검증, slopsquatting 감지, 다중 모델 교차 검토. 단계별 프레임워크.',
       ogTitle: 'AI 생성 코드가 CI/CD를 망가뜨리는 3가지 방법 — 해결책',
-      ogDescription: 'AI 생성 코드는 컴파일은 잘 되지만 존재하지 않는 패키지를 만들어내고 구축된 적 없는 API를 호출합니다. 전통적인 린트와 테스트는 이를 전혀 감지하지 못합니다. 이를 잡아내는 게이트 구축 방법을 알아보십시오.',
-      twitterTitle: 'CI/CD는 AI 환각을 잡지 못합니다. 추가해야 할 것들',
-      twitterDescription: 'AI 코드는 패키지, API, 로직에서 환각을 일으킵니다. CI/CD는 이를 잡지 못합니다. 이 5개 게이트를 추가하십시오. 프레임워크 + 체크리스트 포함.',
+      ogDescription: 'AI 생성 코드는 정상처럼 보여도 존재하지 않는 패키지나 API를 사용할 수 있습니다. 기존 린트와 테스트가 놓칠 수 있습니다. 더 많이 잡아내는 게이트 구축 방법을 알아보십시오.',
+      twitterTitle: 'CI/CD가 AI 환각을 잡습니까? 추가해야 할 것들',
+      twitterDescription: 'AI 코드는 패키지, API, 로직에서 환각을 일으킬 수 있고 CI/CD가 놓칠 수 있습니다. 이 게이트를 추가하십시오. 프레임워크 + 체크리스트 포함.',
       intro: '**AI 생성 코드는 기존 품질 게이트가 놓치는 방식으로 실패할 수 있습니다. Veracode가 2025년에 100개가 넘는 모델을 시험한 결과 생성 코드 샘플의 45%에서 보안 결함이 발견되었고, USENIX Security 2025 연구에서는 시험한 모델이 추천한 패키지의 19.7%가 존재하지 않았습니다.** 이러한 환각이 프로덕션에 들어가지 않도록 하려면, 빌드 품질 검사가 일반적인 "테스트 + 커버리지" 게이트에서 비현실적인 API, 가짜 의존성, 자신 있지만 틀린 로직을 병합 전에 감지하는 AI 인식 파이프라인으로 발전해야 합니다.',
       publishDate: '2026-03-24',
       dateModified: '2026-12-13',
@@ -3432,7 +3432,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         hallucinationHandlingConclusion: {
           content: [
-            '환각을 예상되는 결함 클래스로 취급함으로써 안정적으로 감지하는 테스트와 게이트를 설계할 수 있습니다.',
+            '환각을 예상되는 결함 클래스로 취급함으로써 더 많이 감지하는 테스트와 게이트를 설계할 수 있습니다.',
           ],
         },
         developerFriendly: {
