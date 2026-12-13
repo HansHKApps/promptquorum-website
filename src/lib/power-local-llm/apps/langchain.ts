@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // pure orchestration library (langchain.com); no local inference or fixed hardware floor of its own — entirely dependent on the backend (Ollama, llama.cpp, vLLM, LM Studio) the developer wires it to, checked 2026-09-13
-  stars: 148881, // github.com/langchain-ai/langchain, GitHub API 2026-11-02
+  stars: 150726, // github.com/langchain-ai/langchain, GitHub API 2026-11-02
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['agent', 'build'],

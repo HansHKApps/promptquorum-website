@@ -1,0 +1,440 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- LangGraph is a low-level, graph-based framework for building stateful AI agents — modeling an agent as nodes and edges on a graph instead of a linear chain, with explicit state, checkpointing, and human-in-the-loop interrupts built in. Built by LangChain Inc., the same venture-backed company behind 
+- Announced by LangChain Inc. in January 2024 as a module built on top of LangChain; today it installs as its own package
+- GitHub: langchain-ai/langgraph, over ${starsFor('en')('langgraph', 'bare')} stars
+- Built by LangChain Inc. and announced in January 2024 as a module built on top of LangChain; today it is its own installable package
+- Over ${starsFor('en')('langgraph', 'bare')} GitHub stars on the core langchain-ai/langgraph repository
+- LangGraph 1.0 reached general availability in October 2025 alongside LangChain 1.0, with a shared commitment to no breaking changes until 2.0; the latest core release at the time of this update, langgraph 1.3.3, was published on ${formatDisplayDate('2026-12-12', 'en')}
+- LangGraph is a library you write code against, not a downloadable app — there is no GUI to install for the open-source framework itself (the separate visual tool LangSmith Studio, formerly LangGraph Studio, is optional). This review covers the open-source LangGraph library and its paid production-de
+- **LangChain Inc. built LangGraph on top of LangChain for agents that need cycles and more control than a fixed loop offers, and it has since become its own installable package.** Early LangChain agent abstractions (the pre-2024 \"agent executor\" pattern) ran as a fixed loop with limited control ove
+- LangChain Inc. announced LangGraph on January 17, 2024; the repository's first commits date from August 2023. The library installs as its own Python package and does not need the `langchain` package, although it depends on `langchain-core`. LangChain Inc. then built a hosted deployment product aroun
+- First commits in the repository
+- Work starts in the langchain-ai/langgraph repository on GitHub
+- LangGraph is announced as a module built on top of LangChain and published on PyPI
+- LangSmith Studio (formerly LangGraph Studio): an optional free visual interface for inspecting a running agent; it needs a LangSmith account and API key
+- Self-hosting your own agents: you can run compiled LangGraph graphs on your own servers with your own checkpointer (for example Postgres) at zero cost to LangChain Inc. — no license fee for self-managed production use. LangChain\'s Agent Server (the `langgraph-api` package) is separate: it is under 
+- LangSmith Developer tier: $0 a month for a single user, with 5,000 base traces included monthly and usage billing beyond that. No managed Agent Server hosting
+- LangSmith Plus tier: $39 per seat each month with no seat limit, 10,000 base traces included monthly, and one small serverless Agent Server at no extra charge
+- LangSmith Enterprise: custom pricing; adds the choice to self-host or run hybrid, single sign-on of your own and a support SLA
+- Additional Agent Servers are billed in LangChain Standard Units (1 LSU = $1): runtime compute 0.0675 LSU per vCPU-hour and memory 0.009 LSU per GiB-hour; database compute 0.177 LSU per vCPU-hour and memory 0.025 LSU per GiB-hour
+- Prices from [LangChain\'s official pricing page](https://www.langchain.com/pricing), December 2026, in USD. SaaS tiers and metering rates can change at short notice, so check the live page before budgeting.
+- Install the package: `pip install -U langgraph` (Python) or `npm install @langchain/langgraph` (JavaScript/TypeScript). Current releases require Python 3.11 or newer.
+- No. LangGraph ships as its own package and can be installed and used without the core `langchain` package, though many teams use LangChain\'s `create_agent` abstraction (which itself runs on LangGraph) as a higher-level starting point. It does pull in `langchain-core` as a dependency.
+- You need a conversation-pattern multi-agent framework (agents talking to each other in a chat loop) rather than a directed graph — [AutoGen](/power-local-llm/autogen-review) specializes in that pattern (Microsoft has archived AutoGen and points new users to Microsoft Agent Framework)
+- A project whose primary need is multi-agent conversation patterns (agents debating or reviewing each other's output in a chat loop) rather than an explicit control-flow graph — [AutoGen](/power-local-llm/autogen-review) is built around that pattern (Microsoft has archived AutoGen and points new user
+- Existing AutoGen projects
+- [Microsoft Agent Framework](/power-local-llm/microsoft-agent-framework-review)
+- Successor to AutoGen and Semantic Kernel
+- LangGraph is a distinct, lower-level library for graph-based agent orchestration, built by the same company as LangChain but installable and usable entirely on its own. LangChain\'s `create_agent` abstraction runs on top of LangGraph, but a LangGraph application does not have to import the core `lan
+- LangGraph was built by LangChain Inc., the venture-backed company behind LangChain, co-founded by Harrison Chase. The company announced it in January 2024 as a module built on top of LangChain.
+- On LangSmith, the Plus plan ($39 per seat per month) includes one small serverless Agent Server. Additional servers are metered in LSUs ($1 each) by vCPU-hour and GiB-hour for runtime and database. Model API fees are billed by your model provider. Enterprise pricing is custom.
+- Yes. Because LangGraph is MIT-licensed, you can compile a graph, choose your own checkpointer (such as a self-managed Postgres database), and run it behind your own API server or infrastructure at no licensing cost — managed deployment through LangSmith is an optional convenience, not a requirement.
+- The core langchain-ai/langgraph repository has passed ${starsFor('en')('langgraph', 'bare')} GitHub stars, fewer than the core LangChain repository (over ${starsFor('en')('langchain', 'bare')}), reflecting that LangGraph is a more specialized, lower-level library rather than a general-purpose framew
+- When was LangGraph released?
+- LangChain Inc. announced LangGraph on January 17, 2024, and version 1.0 followed in October 2025. The latest core release at the time of this update is 1.3.3, published on ${formatDisplayDate('2026-12-12', 'en')}. There is no 2.0 release yet.
+- Is LangGraph open source, and can I use it commercially?
+- Yes. The langgraph library is MIT-licensed, which permits commercial use. The separate Agent Server package, langgraph-api, is under the Elastic License 2.0, which is a source-available license with restrictions, not an OSI open-source license. Check the license of every component you deploy.
+- Is LangGraph Studio free?
+- LangChain describes Studio, now called LangSmith Studio, as a free visual interface for developing and testing agents on your own machine. It needs a free LangSmith account and API key. You start the local server with `langgraph dev`; setting `LANGSMITH_TRACING=false` keeps traces from being sent to
+- How can I limit the cost of a LangGraph agent?
+- The library itself costs nothing, so the main costs are model calls and hosting. Set `recursion_limit` in the run config to cap the number of steps (the default is very high, about 10,000), turn tracing off where you do not need it, and use serverless Agent Servers, which scale to zero when idle, fo
+- https://www.langchain.com/blog/langgraph
+- LangChain Inc., January 17, 2024: the original announcement of the library.
+- https://docs.langchain.com/oss/python/langgraph/studio
+- LangSmith Studio documentation
+- Official setup guide for the local visual interface, including account and tracing settings.
+- https://docs.langchain.com/langsmith/deploy-standalone-server
+- Self-host standalone servers
+- Official requirements for self-hosting the Agent Server, including PostgreSQL, Redis and a license key.
+- https://pypi.org/project/langgraph-api/
+- Package page listing the Elastic License 2.0 for the Agent Server.
+- [AutoGen Review: Multi-Agent Conversation Framework](/power-local-llm/autogen-review) — Microsoft\'s conversation-pattern framework, now archived in favor of Microsoft Agent Framework.
+- LangGraph ist ein tiefer liegendes, graphbasiertes Framework zum Bau zustandsbehafteter KI-Agenten — ein Agent wird als Knoten und Kanten in einem Graphen modelliert statt als lineare Kette, mit explizitem Zustand, Checkpointing und eingebauten Human-in-the-Loop-Unterbrechungen. Entwickelt von LangC
+- Im Januar 2024 von LangChain Inc. als auf LangChain aufbauendes Modul angekündigt; heute als eigenes Paket installierbar
+- GitHub: langchain-ai/langgraph, über ${starsFor('de')('langgraph', 'bare')} Sterne
+- Entwickelt von LangChain Inc. und im Januar 2024 als auf LangChain aufbauendes Modul angekündigt; heute ein eigenständiges, installierbares Paket
+- Über ${starsFor('de')('langgraph', 'bare')} GitHub-Sterne im Kern-Repository langchain-ai/langgraph
+- LangGraph 1.0 erreichte im Oktober 2025 zusammen mit LangChain 1.0 die allgemeine Verfügbarkeit, mit gemeinsamer Zusage keiner Breaking Changes bis 2.0; die neueste Kern-Version zum Stand dieser Aktualisierung, langgraph 1.3.3, erschien am ${formatDisplayDate('2026-12-12', 'de')}
+- LangGraph ist eine Bibliothek, gegen die man Code schreibt, keine herunterladbare App — für das Open-Source-Framework selbst gibt es keine GUI zum Installieren (das separate visuelle Tool LangSmith Studio, früher LangGraph Studio, ist optional). Diese Bewertung behandelt die Open-Source-LangGraph-Bi
+- **LangChain Inc. baute LangGraph auf LangChain auf, für Agenten, die Zyklen und mehr Kontrolle brauchen, als eine feste Schleife bietet; inzwischen ist es ein eigenständiges, installierbares Paket.** Frühe LangChain-Agenten-Abstraktionen (das „Agent-Executor\"-Muster vor 2024) liefen als feste Schle
+- LangChain Inc. kündigte LangGraph am 17. Januar 2024 an; die ersten Commits im Repository stammen vom August 2023. Die Bibliothek wird als eigenes Python-Paket installiert und benötigt das Paket `langchain` nicht, hängt aber von `langchain-core` ab. LangChain Inc. baute anschließend ein gehostetes D
+- Erste Commits im Repository
+- Die Arbeit im GitHub-Repository langchain-ai/langgraph beginnt
+- LangGraph wird als auf LangChain aufbauendes Modul angekündigt und auf PyPI veröffentlicht
+- LangSmith Studio (früher LangGraph Studio): eine optionale, kostenlose Oberfläche zum Inspizieren eines laufenden Agenten; benötigt ein LangSmith-Konto und einen API-Schlüssel
+- Eigene Agenten selbst hosten: kompilierte LangGraph-Graphen können auf eigenen Servern mit eigenem Checkpointer (z. B. Postgres) zu null Kosten für LangChain Inc. betrieben werden — keine Lizenzgebühr für selbst verwalteten Produktionsbetrieb. LangChains Agent Server (Paket `langgraph-api`) ist davo
+- LangSmith Developer: 0 $ pro Sitz und Monat, ein Sitz, bis zu 5.000 Basis-Traces pro Monat, danach nutzungsabhängig. Kein verwaltetes Agent-Server-Hosting
+- LangSmith Plus: 39 $ pro Sitz und Monat, unbegrenzte Sitze, bis zu 10.000 Basis-Traces pro Monat, inklusive eines kleinen Serverless Agent Servers ohne Aufpreis
+- LangSmith Enterprise: individuelle Preise, mit Self-Hosted- und Hybrid-Deployment, eigenem SSO und Support-SLA
+- Weitere Agent Server werden in LangChain Standard Units abgerechnet (1 LSU = 1 $): Laufzeit 0,0675 LSU pro vCPU-Stunde und 0,009 LSU pro GiB-Stunde Speicher; Datenbank 0,177 LSU pro vCPU-Stunde und 0,025 LSU pro GiB-Stunde
+- Preise laut [offizieller LangChain-Preisseite](https://www.langchain.com/pricing), Stand Dezember 2026, in USD. SaaS-Stufen und Abrechnungssätze können sich kurzfristig ändern, daher vor der Budgetierung die Live-Seite prüfen.
+- Paket installieren: `pip install -U langgraph` (Python) oder `npm install @langchain/langgraph` (JavaScript/TypeScript). Aktuelle Versionen setzen Python 3.11 oder neuer voraus.
+- Nein. LangGraph erscheint als eigenes Paket und kann ohne das Kernpaket `langchain` installiert und genutzt werden, auch wenn viele Teams LangChains `create_agent`-Abstraktion (die selbst auf LangGraph läuft) als höherwertigen Einstiegspunkt verwenden. Als Abhängigkeit wird allerdings `langchain-cor
+- Man ein Konversationsmuster-Multi-Agenten-Framework braucht (Agenten, die in einer Chat-Schleife miteinander sprechen) statt eines gerichteten Graphen — [AutoGen](/de/power-local-llm/autogen-review) ist auf dieses Muster spezialisiert (Microsoft hat AutoGen archiviert und verweist neue Nutzer auf da
+- Ein Projekt, dessen Hauptbedarf Multi-Agenten-Konversationsmuster sind (Agenten, die in einer Chat-Schleife die Ausgabe des jeweils anderen diskutieren oder überprüfen) statt eines expliziten Kontrollfluss-Graphen — [AutoGen](/de/power-local-llm/autogen-review) ist um dieses Muster herum gebaut (Mic
+- Bestehende AutoGen-Projekte
+- [Microsoft Agent Framework](/de/power-local-llm/microsoft-agent-framework-review)
+- Agenten + Workflow-Graphen
+- Nachfolger von AutoGen und Semantic Kernel
+- LangGraph ist eine eigenständige, tiefer liegende Bibliothek für graphbasierte Agenten-Orchestrierung, entwickelt vom selben Unternehmen wie LangChain, aber vollständig eigenständig installier- und nutzbar. LangChains `create_agent`-Abstraktion läuft auf LangGraph, doch eine LangGraph-Anwendung muss
+- LangGraph wurde von LangChain Inc. entwickelt, dem venture-finanzierten Unternehmen hinter LangChain, mitgegründet von Harrison Chase. Das Unternehmen kündigte es im Januar 2024 als auf LangChain aufbauendes Modul an.
+- Bei LangSmith enthält der Plus-Plan (39 $ pro Sitz und Monat) einen kleinen Serverless Agent Server. Weitere Server werden in LSUs (je 1 $) nach vCPU-Stunde und GiB-Stunde für Laufzeit und Datenbank abgerechnet. Kosten für die Modell-API stellt der Modellanbieter in Rechnung. Enterprise-Preise sind 
+- Ja. Da LangGraph unter der MIT-Lizenz steht, kann man einen Graphen kompilieren, einen eigenen Checkpointer wählen (etwa eine selbst verwaltete Postgres-Datenbank) und ihn hinter einem eigenen API-Server oder einer eigenen Infrastruktur ohne Lizenzkosten betreiben — verwaltetes Deployment über LangS
+- Das Kern-Repository langchain-ai/langgraph hat mehr als ${starsFor('de')('langgraph', 'bare')} GitHub-Sterne, weniger als das Kern-Repository von LangChain (über ${starsFor('de')('langchain', 'bare')}). LangGraph ist eine spezialisiertere, tiefer liegende Bibliothek statt eines allgemeinen Framework
+- Wann wurde LangGraph veröffentlicht?
+- LangChain Inc. kündigte LangGraph am 17. Januar 2024 an, Version 1.0 folgte im Oktober 2025. Die neueste Kern-Version zum Stand dieser Aktualisierung ist 1.3.3 vom ${formatDisplayDate('2026-12-12', 'de')}. Eine Version 2.0 gibt es noch nicht.
+- Ist LangGraph Open Source und darf man es kommerziell nutzen?
+- Ja. Die Bibliothek langgraph steht unter der MIT-Lizenz, die kommerzielle Nutzung erlaubt. Das separate Agent-Server-Paket langgraph-api steht unter der Elastic License 2.0, einer Source-available-Lizenz mit Einschränkungen und keiner OSI-Open-Source-Lizenz. Prüfen Sie die Lizenz jeder Komponente, d
+- Ist LangGraph Studio kostenlos?
+- LangChain beschreibt Studio, heute LangSmith Studio, als kostenlose visuelle Oberfläche zum Entwickeln und Testen von Agenten auf dem eigenen Rechner. Nötig sind ein kostenloses LangSmith-Konto und ein API-Schlüssel. Den lokalen Server startet `langgraph dev`; mit `LANGSMITH_TRACING=false` werden ke
+- Wie begrenzt man die Kosten eines LangGraph-Agenten?
+- Die Bibliothek selbst kostet nichts, die Hauptkosten sind Modellaufrufe und Hosting. Setzen Sie `recursion_limit` in der Laufkonfiguration, um die Schrittzahl zu begrenzen (der Standardwert ist mit etwa 10.000 sehr hoch), schalten Sie Tracing ab, wo es nicht nötig ist, und nutzen Sie für Hintergrund
+- https://www.langchain.com/blog/langgraph
+- Ankündigung von LangGraph
+- LangChain Inc., 17. Januar 2024: die ursprüngliche Vorstellung der Bibliothek.
+- https://docs.langchain.com/oss/python/langgraph/studio
+- Dokumentation zu LangSmith Studio
+- Offizielle Einrichtungsanleitung für die lokale Oberfläche, einschließlich Konto- und Tracing-Einstellungen.
+- https://docs.langchain.com/langsmith/deploy-standalone-server
+- Standalone-Server selbst hosten
+- Offizielle Voraussetzungen für das Self-Hosting des Agent Servers, darunter PostgreSQL, Redis und ein Lizenzschlüssel.
+- https://pypi.org/project/langgraph-api/
+- Paketseite mit der Angabe Elastic License 2.0 für den Agent Server.
+- [AutoGen-Rezension: Multi-Agenten-Konversations-Framework](/de/power-local-llm/autogen-review) — das konversationsbasierte Framework von Microsoft, inzwischen zugunsten des Microsoft Agent Framework archiviert.
+- LangGraph est un framework de plus bas niveau, basé sur des graphes, pour construire des agents IA à état persistant — un agent y est modélisé comme des nœuds et des arêtes sur un graphe plutôt que comme une chaîne linéaire, avec un état explicite, des points de contrôle (checkpointing) et des inter
+- Annoncé par LangChain Inc. en janvier 2024 comme un module construit sur LangChain ; il s\'installe aujourd\'hui comme paquet à part
+- GitHub : langchain-ai/langgraph, plus de ${starsFor('fr')('langgraph', 'bare')} étoiles
+- Développé par LangChain Inc. et annoncé en janvier 2024 comme un module construit sur LangChain ; c\'est aujourd\'hui un paquet installable à part
+- Plus de ${starsFor('fr')('langgraph', 'bare')} étoiles GitHub sur le dépôt principal langchain-ai/langgraph
+- LangGraph 1.0 est devenu disponible en version générale en octobre 2025 aux côtés de LangChain 1.0, avec un engagement commun de ne plus casser la compatibilité avant la 2.0 ; la dernière version du cœur au moment de cette mise à jour, langgraph 1.3.3, a été publiée le ${formatDisplayDate('2026-12-1
+- LangGraph est une bibliothèque contre laquelle on écrit du code, pas une application à télécharger — il n'y a pas d'interface graphique à installer pour le framework open source lui-même (l\'outil visuel séparé LangSmith Studio, anciennement LangGraph Studio, est optionnel). Cet avis couvre ensemble
+- **LangChain Inc. a construit LangGraph au-dessus de LangChain pour les agents qui ont besoin de cycles et de plus de contrôle qu'une boucle fixe ; c'est depuis devenu un paquet installable à part entière.** Les premières abstractions d'agents de LangChain (le modèle « agent executor » d'avant 2024) 
+- LangChain Inc. a annoncé LangGraph le 17 janvier 2024 ; les premiers commits du dépôt datent d'août 2023. La bibliothèque s'installe comme un paquet Python distinct et n'exige pas le paquet `langchain`, mais elle dépend de `langchain-core`. LangChain Inc. a ensuite construit un produit de déploiemen
+- Premiers commits du dépôt
+- Le travail commence dans le dépôt GitHub langchain-ai/langgraph
+- LangGraph est annoncé comme un module construit sur LangChain et publié sur PyPI
+- LangSmith Studio (anciennement LangGraph Studio) : une interface visuelle gratuite et optionnelle pour inspecter un agent en cours d\'exécution ; elle exige un compte LangSmith et une clé API
+- Auto-héberger ses propres agents : on peut exécuter des graphes LangGraph compilés sur ses propres serveurs avec son propre checkpointer (par exemple Postgres) sans aucun coût pour LangChain Inc. — pas de frais de licence pour une utilisation en production auto-gérée. L'Agent Server de LangChain (pa
+- LangSmith Developer : 0 $ par siège et par mois, un siège, jusqu\'à 5 000 traces de base par mois, puis à l\'usage. Pas d\'hébergement géré d\'Agent Server
+- LangSmith Plus : 39 $ par siège et par mois, sièges illimités, jusqu\'à 10 000 traces de base par mois, avec un petit Agent Server serverless inclus sans supplément
+- LangSmith Enterprise : tarif sur mesure, avec déploiement auto-hébergé ou hybride, SSO personnalisé et SLA de support
+- Les Agent Servers supplémentaires sont facturés en LangChain Standard Units (1 LSU = 1 $) : exécution 0,0675 LSU par vCPU-heure et 0,009 LSU par Gio-heure de mémoire ; base de données 0,177 LSU par vCPU-heure et 0,025 LSU par Gio-heure
+- Prix relevés sur la [page tarifaire officielle de LangChain](https://www.langchain.com/pricing), décembre 2026, en USD. Les offres et les taux à l\'usage peuvent changer rapidement : vérifiez la page avant de budgéter.
+- Installer le paquet : `pip install -U langgraph` (Python) ou `npm install @langchain/langgraph` (JavaScript/TypeScript). Les versions actuelles exigent Python 3.11 ou plus récent.
+- Non. LangGraph est publié comme son propre paquet et peut être installé et utilisé sans le paquet principal `langchain`, même si de nombreuses équipes utilisent l'abstraction `create_agent` de LangChain (qui tourne elle-même sur LangGraph) comme point de départ de plus haut niveau. Elle installe tou
+- Vous avez besoin d'un framework multi-agents basé sur un modèle conversationnel (des agents qui se parlent dans une boucle de discussion) plutôt que d'un graphe orienté — [AutoGen](/fr/power-local-llm/autogen-review) est spécialisé dans ce modèle (Microsoft a archivé AutoGen et oriente les nouveaux 
+- Un projet dont le besoin principal est un modèle de conversation multi-agents (des agents qui débattent ou revoient mutuellement leurs résultats dans une boucle de discussion) plutôt qu'un graphe de contrôle de flux explicite — [AutoGen](/fr/power-local-llm/autogen-review) est construit autour de ce
+- Projets AutoGen existants
+- [Microsoft Agent Framework](/fr/power-local-llm/microsoft-agent-framework-review)
+- Agents + graphes de workflow
+- Successeur d\'AutoGen et de Semantic Kernel
+- LangGraph est une bibliothèque distincte, de plus bas niveau, pour l'orchestration d'agents basée sur des graphes, développée par la même société que LangChain mais entièrement installable et utilisable seule. L'abstraction `create_agent` de LangChain tourne sur LangGraph, mais une application LangG
+- Qui a développé LangGraph ?
+- LangGraph a été développé par LangChain Inc., la société financée par du capital-risque derrière LangChain, cofondée par Harrison Chase. Elle l\'a annoncé en janvier 2024 comme un module construit sur LangChain.
+- Sur LangSmith, l\'offre Plus (39 $ par siège et par mois) inclut un petit Agent Server serverless. Les serveurs supplémentaires sont facturés en LSU (1 $ chacune) par vCPU-heure et Gio-heure, pour l\'exécution et la base de données. Les appels au modèle sont facturés par le fournisseur du modèle. L\
+- Oui. Comme LangGraph est sous licence MIT, vous pouvez compiler un graphe, choisir votre propre checkpointer (par exemple une base de données Postgres auto-gérée) et le faire fonctionner derrière votre propre serveur API ou infrastructure sans coût de licence — le déploiement géré via LangSmith est 
+- Le dépôt principal langchain-ai/langgraph dépasse ${starsFor('fr')('langgraph', 'bare')} étoiles GitHub, moins que le dépôt principal de LangChain (plus de ${starsFor('fr')('langchain', 'bare')}) : LangGraph est une bibliothèque plus spécialisée et de plus bas niveau qu'un framework généraliste.
+- Quand LangGraph est-il sorti ?
+- LangChain Inc. a annoncé LangGraph le 17 janvier 2024 et la version 1.0 a suivi en octobre 2025. La dernière version du cœur au moment de cette mise à jour est la 1.3.3, publiée le ${formatDisplayDate('2026-12-12', 'fr')}. Il n'y a pas encore de version 2.0.
+- LangGraph est-il open source et utilisable commercialement ?
+- Oui. La bibliothèque langgraph est sous licence MIT, qui autorise l\'usage commercial. Le paquet séparé de l\'Agent Server, langgraph-api, est sous Elastic License 2.0, une licence « source-available » avec des restrictions, et non une licence open source au sens de l\'OSI. Vérifiez la licence de ch
+- LangGraph Studio est-il gratuit ?
+- LangChain présente Studio, désormais LangSmith Studio, comme une interface visuelle gratuite pour développer et tester des agents sur votre machine. Il faut un compte LangSmith gratuit et une clé API. Le serveur local se lance avec `langgraph dev` ; avec `LANGSMITH_TRACING=false`, aucune trace n\'es
+- Comment limiter le coût d\'un agent LangGraph ?
+- La bibliothèque ne coûte rien : les principaux postes sont les appels au modèle et l\'hébergement. Définissez `recursion_limit` dans la configuration d\'exécution pour plafonner le nombre d\'étapes (la valeur par défaut est très élevée, environ 10 000), coupez le traçage lorsqu\'il est inutile et ut
+- https://www.langchain.com/blog/langgraph
+- LangChain Inc., 17 janvier 2024 : la présentation d\'origine de la bibliothèque.
+- https://docs.langchain.com/oss/python/langgraph/studio
+- Documentation de LangSmith Studio
+- Guide officiel de l\'interface locale, avec les réglages de compte et de traçage.
+- https://docs.langchain.com/langsmith/deploy-standalone-server
+- Auto-héberger un serveur autonome
+- Prérequis officiels pour auto-héberger l\'Agent Server, dont PostgreSQL, Redis et une clé de licence.
+- https://pypi.org/project/langgraph-api/
+- Page du paquet indiquant l\'Elastic License 2.0 pour l\'Agent Server.
+- [Avis AutoGen : Framework de conversation multi-agents](/fr/power-local-llm/autogen-review) — le framework conversationnel de Microsoft, désormais archivé au profit de Microsoft Agent Framework.
+- LangGraphは、ステートフルなAIエージェントを構築するための、グラフベースの低レベルなフレームワークです。エージェントを直線的なチェーンではなく、グラフ上のノードとエッジとしてモデル化し、明示的な状態管理、チェックポイント、そして組み込みのヒューマン・イン・ザ・ループによる中断機能を備えています。LangChainの背後にいるのと同じベンチャー出資企業LangChain Inc.が開発し、2024年1月にLangChainの上に構築されたモジュールとして発表され、現在は独自のインストール可能なパッケージとなり、独自の本番デプロイ製品も持っています。オープンソースのライブラリ自体はMIT
+- 2024年1月にLangChain Inc.がLangChain上のモジュールとして発表。現在は独立したパッケージとしてインストール可能
+- GitHub：langchain-ai/langgraph、スター${starsFor('ja')('langgraph', 'bare')}以上
+- LangChain Inc.が開発し、2024年1月にLangChain上のモジュールとして発表。現在は独立したインストール可能パッケージ
+- コアリポジトリlangchain-ai/langgraphのGitHubスターは${starsFor('ja')('langgraph', 'bare')}以上
+- LangGraph 1.0はLangChain 1.0とともに2025年10月に一般提供（GA）に到達し、2.0までブレーキングチェンジを行わないという共同のコミットメントが示された。本更新時点のコア最新版langgraph 1.3.3は${formatDisplayDate('2026-12-12', 'ja')}に公開
+- LangGraphはコードを書いて利用するライブラリであり、ダウンロードするアプリではない。オープンソースフレームワーク自体にインストールすべきGUIは存在しない（別ツールの視覚的デバッグツールLangSmith Studio、旧LangGraph Studioはオプション）。本レビューでは、LangChain Inc.が一体の連携スタックとして開発・販売しているオープンソースのLangGraphライブラリと有料の本番デプロイオプションの両方を扱う。
+- **LangChain Inc.は、固定ループ以上の制御やサイクルを必要とするエージェント向けにLangChain上でLangGraphを構築し、現在は独立したインストール可能パッケージとなっている。** 初期のLangChainエージェント抽象化（2024年より前の「エージェント・エグゼキューター」パターン）は、中間ステップに対する制御が限定された固定ループとして動作していたため、リトライの追加、人間の判断のための一時停止、クラッシュ後のクリーンな復旧が難しかった。LangGraphは、GoogleのPregelやApache Beamの計算ステップ間で状態が移動する仕組みからアイデアを借り
+- LangChain Inc.は2024年1月17日にLangGraphを発表した。リポジトリの最初のコミットは2023年8月である。ライブラリは独自のPythonパッケージとしてインストールでき、`langchain`パッケージは不要だが、`langchain-core`には依存する。LangChain Inc.はその後、それを中心にホスト型デプロイ製品を構築した。2024年半ばにLangGraph Cloudというベータ版が登場し、2025年5月にLangGraph Platformという名称で一般提供（GA）に到達した。2025年10月、LangChain 1.0とLangGraph 1.
+- GitHubのlangchain-ai/langgraphリポジトリで開発が始まる
+- LangGraphがLangChain上のモジュールとして発表され、PyPIで公開される
+- LangSmith Studio（旧LangGraph Studio）：実行中のエージェントを確認できる任意の無料ビジュアルUI。LangSmithのアカウントとAPIキーが必要
+- 自分のエージェントをセルフホストする：コンパイル済みのLangGraphグラフを自前のチェックポインタ（例：Postgres）とともに自分のサーバーで、LangChain Inc.への費用ゼロで実行可能 — 自主管理の本番利用にライセンス料はかからない。LangChainのAgent Server（`langgraph-api`パッケージ）は別扱いで、Elastic License 2.0であり、セルフホストにはLangSmithのライセンスキーが必要
+- LangSmith Developer：1席あたり月額0ドル、1席、基本トレース月5,000件まで、超過分は従量課金。マネージドのAgent Serverホスティングはなし
+- LangSmith Plus：1席あたり月額39ドル、席数無制限、基本トレース月10,000件まで、小型のサーバーレスAgent Server 1台が追加料金なしで付属
+- LangSmith Enterprise：個別見積もり。セルフホスト／ハイブリッドデプロイ、カスタムSSO、サポートSLAに対応
+- 追加のAgent ServerはLangChain Standard Unit（1 LSU = 1ドル）で課金：ランタイムはvCPU時間あたり0.0675 LSU、メモリGiB時間あたり0.009 LSU。データベースはvCPU時間あたり0.177 LSU、GiB時間あたり0.025 LSU
+- 料金は[LangChain公式料金ページ](https://www.langchain.com/pricing)の2026年12月時点の情報で、米ドル建てです。SaaSのプランや従量料金は短期間で変わることがあるため、予算策定前に最新ページを確認してください。
+- パッケージをインストールする：`pip install -U langgraph`（Python）または`npm install @langchain/langgraph`（JavaScript/TypeScript）。現行リリースはPython 3.11以降が必要。
+- いいえ。LangGraphは独自パッケージとして提供されており、コアパッケージ`langchain`なしでインストール・利用できます。ただし多くのチームは、LangGraph上で動作するLangChainの`create_agent`抽象化をより高レベルな出発点として利用しています。ただし依存関係として`langchain-core`はインストールされます。
+- 有向グラフではなく、会話パターン型のマルチエージェントフレームワーク（チャットループでエージェント同士が対話する）が必要な場合 — [AutoGen](/ja/power-local-llm/autogen-review)はこのパターンに特化している（MicrosoftはAutoGenをアーカイブ化し、新規ユーザーにはMicrosoft Agent Frameworkを案内している）
+- 明示的な制御フローグラフではなく、マルチエージェントの会話パターン（エージェント同士がチャットループで互いの出力を議論・レビューする）が主な要件であるプロジェクト — [AutoGen](/ja/power-local-llm/autogen-review)はこのパターンを中心に構築されている（MicrosoftはAutoGenをアーカイブ化し、新規ユーザーにはMicrosoft Agent Frameworkを案内している）
+- [Microsoft Agent Framework](/ja/power-local-llm/microsoft-agent-framework-review)
+- AutoGenとSemantic Kernelの後継
+- LangGraphは、LangChainと同じ企業が開発した、グラフベースのエージェント・オーケストレーション向けの独立した低レベルライブラリであり、完全に単独でインストール・利用できます。LangChainの`create_agent`抽象化はLangGraph上で動作しますが、LangGraphアプリケーションはコアパッケージ`langchain`をインポートする必要はありません。
+- LangGraphは、LangChainを手がけるベンチャー出資企業LangChain Inc.（共同創業者はHarrison Chase）が開発しました。同社は2024年1月に、LangChain上に構築されたモジュールとして発表しました。
+- LangGraphエージェントを本番でホスティングする費用はいくらですか。
+- LangSmithではPlusプラン（1席あたり月額39ドル）に小型のサーバーレスAgent Serverが1台含まれます。追加サーバーはランタイムとデータベースのvCPU時間・GiB時間に応じてLSU（1単位1ドル）で課金されます。モデルAPIの料金はモデル提供元から別途請求されます。Enterpriseは個別見積もりです。
+- はい。LangGraphはMITライセンスであるため、グラフをコンパイルし、自分のチェックポインタ（自主管理のPostgresデータベースなど）を選択し、自前のAPIサーバーやインフラの背後でライセンス費用なしに実行できます — LangSmithによるマネージドデプロイはオプションの利便性であり、必須ではありません。これはライブラリと自作サーバーの場合です。LangChain製のAgent ServerはElastic License 2.0で、セルフホストにはLangSmithのライセンスキーが必要です。
+- コアリポジトリlangchain-ai/langgraphのスターは${starsFor('ja')('langgraph', 'bare')}以上で、コアのLangChainリポジトリ（${starsFor('ja')('langchain', 'bare')}以上）より少なめです。LangGraphが汎用フレームワークではなく、より専門的で低レベルなライブラリであることを反映しています。
+- LangChain Inc.は2024年1月17日にLangGraphを発表し、2025年10月にバージョン1.0が公開されました。本更新時点のコア最新版は${formatDisplayDate('2026-12-12', 'ja')}公開の1.3.3です。2.0はまだリリースされていません。
+- LangGraphはオープンソースですか。商用利用できますか。
+- はい。langgraphライブラリはMITライセンスで、商用利用が可能です。別パッケージのAgent Server（langgraph-api）はElastic License 2.0で、これは制限付きのソース公開ライセンスであり、OSI定義のオープンソースライセンスではありません。デプロイする各コンポーネントのライセンスを確認してください。
+- LangGraph Studio（GUI）は無料ですか。
+- LangChainは、現在LangSmith Studioと呼ばれるStudioを、手元のマシンでエージェントを開発・テストするための無料ビジュアルUIとして案内しています。無料のLangSmithアカウントとAPIキーが必要です。ローカルサーバーは`langgraph dev`で起動し、`LANGSMITH_TRACING=false`を設定するとトレースはLangSmithに送信されません。
+- LangGraphエージェントの費用を抑えるには？
+- ライブラリ自体は無料なので、主な費用はモデル呼び出しとホスティングです。実行設定の`recursion_limit`でステップ数に上限を設け（既定値は約10,000と大きめ）、不要な場合はトレースをオフにし、バックグラウンド処理にはアイドル時にゼロまで縮小するサーバーレスAgent Serverを使います。
+- https://www.langchain.com/blog/langgraph
+- LangChain Inc.、2024年1月17日：ライブラリの最初の発表。
+- https://docs.langchain.com/oss/python/langgraph/studio
+- ローカルのビジュアルUIの公式セットアップ手順。アカウントとトレース設定を含む。
+- https://docs.langchain.com/langsmith/deploy-standalone-server
+- Agent Serverをセルフホストするための公式要件（PostgreSQL、Redis、ライセンスキーなど）。
+- https://pypi.org/project/langgraph-api/
+- Agent ServerがElastic License 2.0であることを記載したパッケージページ。
+- [AutoGenレビュー：マルチエージェント会話フレームワーク](/ja/power-local-llm/autogen-review) — Microsoftの会話パターン型フレームワーク。現在はアーカイブ化され、後継はMicrosoft Agent Framework。
+- LangGraph 是一个用于构建有状态 AI 智能体的底层图结构框架——它将智能体建模为图上的节点和边，而不是线性链条，并内置了显式状态管理、检查点（checkpointing）和人工介入（human-in-the-loop）中断机制。它由 LangChain 背后同一家风险投资支持的公司 LangChain Inc. 开发，于 2024 年 1 月作为构建在 LangChain 之上的模块发布，如今已是独立的可安装包，并拥有自己的生产部署产品，而开源库本身仍在 MIT 许可证下保持免费。
+- LangChain Inc. 于 2024 年 1 月将其作为构建在 LangChain 之上的模块发布；如今可作为独立包安装
+- GitHub：langchain-ai/langgraph，超过 ${starsFor('zh')('langgraph', 'bare')} 星标
+- 由 LangChain Inc. 打造，2024 年 1 月作为构建在 LangChain 之上的模块发布；如今是独立的可安装包
+- 核心仓库 langchain-ai/langgraph 已获得超过 ${starsFor('zh')('langgraph', 'bare')} 个 GitHub 星标
+- LangGraph 1.0 于 2025 年 10 月与 LangChain 1.0 一同正式发布（GA），双方共同承诺在 2.0 之前不会引入破坏性变更；本次更新时最新的核心版本 langgraph 1.3.3 发布于 ${formatDisplayDate('2026-12-12', 'zh')}
+- LangGraph 是一个需要编写代码调用的库，而不是可下载的应用程序——开源框架本身没有需要安装的图形界面（独立的可视化调试工具 LangSmith Studio，原 LangGraph Studio，为可选项）。本评测将开源 LangGraph 库及其付费生产部署选项一并覆盖，因为 LangChain Inc. 将两者作为一套相连的产品栈来构建和销售。
+- **LangChain Inc. 在 LangChain 之上构建了 LangGraph，面向需要循环、且需要比固定循环更多控制的智能体；如今它已是独立的可安装包。** 早期的 LangChain 智能体抽象（2024 年之前的"agent executor"模式）以固定循环运行，对中间步骤的控制有限，因此难以加入重试、暂停等待人工决策，或在崩溃后干净地恢复。LangGraph 借鉴了 Google Pregel 和 Apache Beam 中关于状态如何在计算步骤间流转的思路，将智能体显式建模为一个图，从而解决了这一问题。
+- LangChain Inc. 于 2024 年 1 月 17 日发布 LangGraph；代码仓库最早的提交可追溯到 2023 年 8 月。该库作为独立的 Python 包安装，不需要 `langchain` 包，但依赖 `langchain-core`。此后 LangChain Inc. 围绕它打造了一款托管部署产品：2024 年年中推出了名为 LangGraph Cloud 的测试版，于 2025 年 5 月以 LangGraph Platform 的名义正式发布（GA）。2025 年 10 月，伴随着 LangChain 1.0 和 LangGraph 1.0 的正式发布，该托管产品被并
+- GitHub 仓库 langchain-ai/langgraph 开始开发
+- LangGraph 作为构建在 LangChain 之上的模块发布，并上架 PyPI
+- LangSmith Studio（原 LangGraph Studio）：可选的免费可视化界面，用于查看运行中的智能体；需要 LangSmith 账户和 API 密钥
+- 自托管自己的智能体：可以在自己的服务器上使用自己的检查点器（例如 Postgres）运行已编译的 LangGraph 图，对 LangChain Inc. 而言零成本——自主管理的生产使用没有许可费。LangChain 的 Agent Server（`langgraph-api` 包）则另当别论：它采用 Elastic License 2.0，自托管需要 LangSmith 许可证密钥
+- LangSmith Developer：每席位每月 $0，1 个席位，每月最多 5,000 条基础追踪，超出按量付费。不含托管 Agent Server
+- LangSmith Plus：每席位每月 $39，席位不限，每月最多 10,000 条基础追踪，含一个小型无服务器 Agent Server，不另收费
+- LangSmith Enterprise：定制报价，提供自托管与混合部署、自定义 SSO 和支持 SLA
+- 额外的 Agent Server 按 LangChain Standard Units 计费（1 LSU = $1）：运行时每 vCPU 小时 0.0675 LSU、内存每 GiB 小时 0.009 LSU；数据库每 vCPU 小时 0.177 LSU、内存每 GiB 小时 0.025 LSU
+- 价格来自 [LangChain 官方定价页面](https://www.langchain.com/pricing)，2026 年 12 月，以美元计。SaaS 档位和计费费率可能随时调整，制定预算前请查看最新页面。
+- 安装软件包：`pip install -U langgraph`（Python）或 `npm install @langchain/langgraph`（JavaScript/TypeScript）。当前版本要求 Python 3.11 或更高。
+- 不需要。LangGraph 作为独立软件包发布，可以在不安装核心 `langchain` 包的情况下安装和使用，不过许多团队会将 LangChain 的 `create_agent` 抽象（其本身运行于 LangGraph 之上）作为更高层次的入门起点。不过它会把 `langchain-core` 作为依赖一并安装。
+- 你需要的是一种对话模式的多智能体框架（智能体在聊天循环中互相对话），而不是有向图——[AutoGen](/zh/power-local-llm/autogen-review) 专注于这种模式（微软已将 AutoGen 归档，并建议新用户使用 Microsoft Agent Framework）
+- 项目的主要需求是多智能体对话模式（智能体在聊天循环中相互辩论或评审彼此的输出），而不是显式的控制流图——[AutoGen](/zh/power-local-llm/autogen-review) 正是围绕这种模式构建的（微软已将 AutoGen 归档，并建议新用户使用 Microsoft Agent Framework）
+- [Microsoft Agent Framework](/zh/power-local-llm/microsoft-agent-framework-review)
+- AutoGen 与 Semantic Kernel 的继任者
+- LangGraph 是一个独立的、更底层的图结构智能体编排库，由与 LangChain 相同的公司开发，但可以完全独立安装和使用。LangChain 的 `create_agent` 抽象运行在 LangGraph 之上，但 LangGraph 应用并不需要导入核心 `langchain` 包。
+- LangGraph 由 LangChain 背后的风投支持公司 LangChain Inc.（联合创始人为 Harrison Chase）开发。该公司于 2024 年 1 月将其作为构建在 LangChain 之上的模块发布。
+- 在生产环境托管 LangGraph 智能体要花多少钱？
+- 在 LangSmith 上，Plus 套餐（每席位每月 $39）含一个小型无服务器 Agent Server。额外的服务器按运行时和数据库的 vCPU 小时与 GiB 小时，以 LSU（每个 $1）计费。模型 API 费用由模型提供商另行收取。Enterprise 为定制报价。
+- 可以。由于 LangGraph 采用 MIT 许可证，你可以编译一个图，选择自己的检查点器（例如自行管理的 Postgres 数据库），并在自己的 API 服务器或基础设施背后运行，无需支付任何许可费用——通过 LangSmith 进行托管部署只是一种可选的便利方式，并非必需。这适用于开源库和你自己编写的服务器；LangChain 自家的 Agent Server 采用 Elastic License 2.0，自托管时需要 LangSmith 许可证密钥。
+- 核心仓库 langchain-ai/langgraph 的 GitHub 星标超过 ${starsFor('zh')('langgraph', 'bare')} 个，少于 LangChain 核心仓库（超过 ${starsFor('zh')('langchain', 'bare')} 个），这反映出 LangGraph 是更专业、更底层的库，而非通用框架。
+- LangChain Inc. 于 2024 年 1 月 17 日发布 LangGraph，1.0 版本于 2025 年 10 月发布。本次更新时最新的核心版本是 ${formatDisplayDate('2026-12-12', 'zh')} 发布的 1.3.3。目前还没有 2.0 版本。
+- 可以。langgraph 库采用 MIT 许可证，允许商业使用。独立的 Agent Server 包 langgraph-api 采用 Elastic License 2.0，这是一种带限制的源码可见许可证，并非 OSI 认定的开源许可证。请逐一核对所部署组件的许可证。
+- LangChain 称 Studio（现名 LangSmith Studio）是用于在本机开发和测试智能体的免费可视化界面。需要免费的 LangSmith 账户和 API 密钥。用 `langgraph dev` 启动本地服务器；设置 `LANGSMITH_TRACING=false` 后，追踪数据不会发送到 LangSmith。
+- 库本身不收费，主要成本是模型调用和托管。在运行配置中设置 `recursion_limit` 限制步数（默认值很高，约 10,000），不需要时关闭追踪，后台任务使用空闲时缩容到零的无服务器 Agent Server。
+- https://www.langchain.com/blog/langgraph
+- LangChain Inc.，2024 年 1 月 17 日：该库最初的发布说明。
+- https://docs.langchain.com/oss/python/langgraph/studio
+- https://docs.langchain.com/langsmith/deploy-standalone-server
+- 自托管 Agent Server 的官方要求，包括 PostgreSQL、Redis 和许可证密钥。
+- https://pypi.org/project/langgraph-api/
+- 标明 Agent Server 采用 Elastic License 2.0 的软件包页面。
+- [AutoGen 评测：多智能体对话框架](/zh/power-local-llm/autogen-review) — 微软的对话模式框架，现已归档，由 Microsoft Agent Framework 接替。
+- LangGraph es un framework de bajo nivel, basado en grafos, para construir agentes de IA con estado — modela un agente como nodos y aristas en un grafo en lugar de una cadena lineal, con estado explícito, checkpointing e interrupciones human-in-the-loop integradas. Desarrollado por LangChain Inc., la
+- Anunciado por LangChain Inc. en enero de 2024 como un módulo construido sobre LangChain; hoy se instala como paquete propio
+- GitHub: langchain-ai/langgraph, más de ${starsFor('es')('langgraph', 'bare')} estrellas
+- Desarrollado por LangChain Inc. y anunciado en enero de 2024 como un módulo construido sobre LangChain; hoy es un paquete instalable propio
+- Más de ${starsFor('es')('langgraph', 'bare')} estrellas en GitHub en el repositorio principal langchain-ai/langgraph
+- LangGraph 1.0 alcanzó disponibilidad general en octubre de 2025 junto con LangChain 1.0, con el compromiso conjunto de no introducir cambios incompatibles hasta la 2.0; la última versión del núcleo al hacer esta actualización, langgraph 1.3.3, se publicó el ${formatDisplayDate('2026-12-12', 'es')}
+- LangGraph es una biblioteca contra la que se escribe código, no una aplicación descargable — no hay una interfaz gráfica que instalar para el framework de código abierto en sí (la herramienta visual independiente LangSmith Studio, antes LangGraph Studio, es opcional). Esta reseña cubre juntas la bib
+- **LangChain Inc. construyó LangGraph sobre LangChain para agentes que necesitan ciclos y más control del que ofrece un bucle fijo, y desde entonces es un paquete instalable propio.** Las primeras abstracciones de agentes de LangChain (el patrón \"agent executor\" anterior a 2024) funcionaban como un
+- LangChain Inc. anunció LangGraph el 17 de enero de 2024; los primeros commits del repositorio son de agosto de 2023. La biblioteca se instala como paquete de Python propio y no necesita el paquete `langchain`, aunque depende de `langchain-core`. LangChain Inc. luego construyó un producto de desplieg
+- Primeros commits del repositorio
+- Empieza el trabajo en el repositorio langchain-ai/langgraph de GitHub
+- LangGraph se anuncia como un módulo construido sobre LangChain y se publica en PyPI
+- LangSmith Studio (antes LangGraph Studio): interfaz visual gratuita y opcional para inspeccionar un agente en ejecución; requiere una cuenta de LangSmith y una clave API
+- Autohospedar tus propios agentes: puedes ejecutar grafos LangGraph compilados en tus propios servidores con tu propio checkpointer (por ejemplo Postgres) sin coste alguno para LangChain Inc. — sin cuota de licencia para uso en producción autogestionado. El Agent Server de LangChain (paquete `langgra
+- LangSmith Developer: 0 $ por usuario y mes, un usuario, hasta 5.000 trazas base al mes y después pago por uso. Sin alojamiento gestionado de Agent Server
+- LangSmith Plus: 39 $ por usuario y mes, usuarios ilimitados, hasta 10.000 trazas base al mes, con un Agent Server serverless pequeño incluido sin coste
+- LangSmith Enterprise: precio a medida, con despliegue autohospedado e híbrido, SSO personalizado y SLA de soporte
+- Los Agent Servers adicionales se facturan en LangChain Standard Units (1 LSU = 1 $): ejecución 0,0675 LSU por vCPU-hora y 0,009 LSU por GiB-hora de memoria; base de datos 0,177 LSU por vCPU-hora y 0,025 LSU por GiB-hora
+- Precios de la [página oficial de precios de LangChain](https://www.langchain.com/pricing), diciembre de 2026, en USD. Los planes y las tarifas por uso pueden cambiar con poco aviso: consulta la página antes de presupuestar.
+- Instala el paquete: `pip install -U langgraph` (Python) o `npm install @langchain/langgraph` (JavaScript/TypeScript). Las versiones actuales requieren Python 3.11 o posterior.
+- No. LangGraph se publica como su propio paquete y puede instalarse y usarse sin el paquete principal `langchain`, aunque muchos equipos usan la abstracción `create_agent` de LangChain (que a su vez corre sobre LangGraph) como punto de partida de más alto nivel. Eso sí, instala `langchain-core` como 
+- Necesitas un framework multiagente de patrón conversacional (agentes hablando entre sí en un bucle de chat) en lugar de un grafo dirigido — [AutoGen](/es/power-local-llm/autogen-review) se especializa en ese patrón (Microsoft ha archivado AutoGen y dirige a los nuevos usuarios a Microsoft Agent Fram
+- Un proyecto cuya necesidad principal son patrones de conversación multiagente (agentes debatiendo o revisando la salida del otro en un bucle de chat) en lugar de un grafo de flujo de control explícito — [AutoGen](/es/power-local-llm/autogen-review) está construido en torno a ese patrón (Microsoft ha
+- Proyectos AutoGen existentes
+- [Microsoft Agent Framework](/es/power-local-llm/microsoft-agent-framework-review)
+- Agentes + grafos de flujo
+- Sucesor de AutoGen y Semantic Kernel
+- LangGraph es una biblioteca distinta y de más bajo nivel para la orquestación de agentes basada en grafos, desarrollada por la misma empresa que LangChain, pero instalable y utilizable por completo de forma independiente. La abstracción `create_agent` de LangChain corre sobre LangGraph, pero una apl
+- LangGraph lo creó LangChain Inc., la empresa respaldada por capital de riesgo detrás de LangChain, cofundada por Harrison Chase. La compañía lo anunció en enero de 2024 como un módulo construido sobre LangChain.
+- En LangSmith, el plan Plus (39 $ por usuario y mes) incluye un Agent Server serverless pequeño. Los servidores adicionales se facturan en LSU (1 $ cada una) por vCPU-hora y GiB-hora de ejecución y base de datos. Las llamadas al modelo las cobra el proveedor del modelo. Enterprise tiene precio a medi
+- Sí. Como LangGraph tiene licencia MIT, puedes compilar un grafo, elegir tu propio checkpointer (como una base de datos Postgres autogestionada) y ejecutarlo detrás de tu propio servidor API o infraestructura sin coste de licencia — el despliegue gestionado a través de LangSmith es una comodidad opci
+- El repositorio principal langchain-ai/langgraph supera las ${starsFor('es')('langgraph', 'bare')} estrellas en GitHub, menos que el repositorio principal de LangChain (más de ${starsFor('es')('langchain', 'bare')}), porque LangGraph es una biblioteca más especializada y de más bajo nivel que un fram
+- LangChain Inc. anunció LangGraph el 17 de enero de 2024 y la versión 1.0 llegó en octubre de 2025. La última versión del núcleo al hacer esta actualización es la 1.3.3, publicada el ${formatDisplayDate('2026-12-12', 'es')}. Todavía no hay una versión 2.0.
+- ¿LangGraph es de código abierto y permite uso comercial?
+- Sí. La biblioteca langgraph tiene licencia MIT, que permite el uso comercial. El paquete aparte del Agent Server, langgraph-api, está bajo la Elastic License 2.0, una licencia de código disponible con restricciones, no una licencia de código abierto según la OSI. Revisa la licencia de cada component
+- ¿LangGraph Studio es gratis?
+- LangChain describe Studio, ahora LangSmith Studio, como una interfaz visual gratuita para desarrollar y probar agentes en tu propio equipo. Requiere una cuenta gratuita de LangSmith y una clave API. El servidor local se inicia con `langgraph dev`; con `LANGSMITH_TRACING=false` no se envían trazas a 
+- ¿Cómo limitar el coste de un agente LangGraph?
+- La biblioteca no cuesta nada: los gastos principales son las llamadas al modelo y el alojamiento. Define `recursion_limit` en la configuración de ejecución para limitar los pasos (el valor por defecto es muy alto, unos 10.000), desactiva el trazado cuando no lo necesites y usa para tareas en segundo
+- https://www.langchain.com/blog/langgraph
+- LangChain Inc., 17 de enero de 2024: la presentación original de la biblioteca.
+- https://docs.langchain.com/oss/python/langgraph/studio
+- Documentación de LangSmith Studio
+- Guía oficial de la interfaz visual local, con los ajustes de cuenta y trazado.
+- https://docs.langchain.com/langsmith/deploy-standalone-server
+- Autohospedar un servidor independiente
+- Requisitos oficiales para autohospedar el Agent Server, incluidos PostgreSQL, Redis y una clave de licencia.
+- https://pypi.org/project/langgraph-api/
+- Página del paquete que indica la Elastic License 2.0 del Agent Server.
+- [Reseña de AutoGen: Framework de conversación multiagente](/es/power-local-llm/autogen-review) — el framework conversacional de Microsoft, ahora archivado en favor de Microsoft Agent Framework.
+- O LangGraph é um framework de nível mais baixo, baseado em grafos, para construir agentes de IA com estado — ele modela um agente como nós e arestas em um grafo em vez de uma cadeia linear, com estado explícito, checkpointing e interrupções human-in-the-loop integradas. Desenvolvido pela LangChain I
+- Anunciado pela LangChain Inc. em janeiro de 2024 como um módulo construído sobre o LangChain; hoje é instalado como pacote próprio
+- GitHub: langchain-ai/langgraph, mais de ${starsFor('pt')('langgraph', 'bare')} estrelas
+- Desenvolvido pela LangChain Inc. e anunciado em janeiro de 2024 como um módulo construído sobre o LangChain; hoje é um pacote instalável próprio
+- Mais de ${starsFor('pt')('langgraph', 'bare')} estrelas no GitHub no repositório principal langchain-ai/langgraph
+- O LangGraph 1.0 alcançou disponibilidade geral em outubro de 2025 junto com o LangChain 1.0, com o compromisso conjunto de não introduzir mudanças que quebrem compatibilidade até a versão 2.0; a versão mais recente do núcleo nesta atualização, langgraph 1.3.3, foi publicada em ${formatDisplayDate('2
+- O LangGraph é uma biblioteca contra a qual se escreve código, não um aplicativo para baixar — não há interface gráfica para instalar no framework de código aberto em si (a ferramenta visual separada LangSmith Studio, antes LangGraph Studio, é opcional). Esta análise cobre juntas a biblioteca de códi
+- **A LangChain Inc. construiu o LangGraph sobre o LangChain para agentes que precisam de ciclos e de mais controle do que um loop fixo oferece, e hoje ele é um pacote instalável próprio.** As primeiras abstrações de agentes do LangChain (o padrão \"agent executor\" anterior a 2024) funcionavam como u
+- A LangChain Inc. anunciou o LangGraph em 17 de janeiro de 2024; os primeiros commits do repositório são de agosto de 2023. A biblioteca é instalada como um pacote Python próprio e não precisa do pacote `langchain`, mas depende do `langchain-core`. A LangChain Inc. então construiu um produto de impla
+- Primeiros commits do repositório
+- Começa o trabalho no repositório langchain-ai/langgraph no GitHub
+- O LangGraph é anunciado como módulo construído sobre o LangChain e publicado no PyPI
+- LangSmith Studio (antes LangGraph Studio): interface visual gratuita e opcional para inspecionar um agente em execução; exige uma conta LangSmith e uma chave de API
+- Hospedar você mesmo seus próprios agentes: você pode executar grafos LangGraph compilados em seus próprios servidores com seu próprio checkpointer (por exemplo, Postgres) sem custo algum para a LangChain Inc. — sem taxa de licença para uso em produção autogerenciado. O Agent Server da LangChain (pac
+- LangSmith Developer: US$ 0 por usuário por mês, um usuário, até 5.000 traces base por mês e depois pago por uso. Sem hospedagem gerenciada de Agent Server
+- LangSmith Plus: US$ 39 por usuário por mês, usuários ilimitados, até 10.000 traces base por mês, com um Agent Server serverless pequeno incluído sem custo
+- LangSmith Enterprise: preço personalizado, com implantação autogerenciada e híbrida, SSO personalizado e SLA de suporte
+- Agent Servers adicionais são cobrados em LangChain Standard Units (1 LSU = US$ 1): execução 0,0675 LSU por vCPU-hora e 0,009 LSU por GiB-hora de memória; banco de dados 0,177 LSU por vCPU-hora e 0,025 LSU por GiB-hora
+- Preços da [página oficial de preços da LangChain](https://www.langchain.com/pricing), dezembro de 2026, em USD. Planos e taxas de uso podem mudar com pouco aviso: confira a página antes de orçar.
+- Instale o pacote: `pip install -U langgraph` (Python) ou `npm install @langchain/langgraph` (JavaScript/TypeScript). As versões atuais exigem Python 3.11 ou superior.
+- Não. O LangGraph é lançado como seu próprio pacote e pode ser instalado e usado sem o pacote principal `langchain`, embora muitas equipes usem a abstração `create_agent` do LangChain (que, por sua vez, roda sobre o LangGraph) como ponto de partida de nível mais alto. Ele instala, porém, o `langchain
+- Você precisa de um framework multiagente de padrão conversacional (agentes conversando entre si em um loop de chat) em vez de um grafo direcionado — o [AutoGen](/pt/power-local-llm/autogen-review) é especializado nesse padrão (a Microsoft arquivou o AutoGen e direciona novos usuários ao Microsoft Ag
+- Um projeto cuja necessidade principal são padrões de conversa multiagente (agentes debatendo ou revisando a saída um do outro em um loop de chat) em vez de um grafo de fluxo de controle explícito — o [AutoGen](/pt/power-local-llm/autogen-review) é construído em torno desse padrão (a Microsoft arquiv
+- Projetos AutoGen existentes
+- [Microsoft Agent Framework](/pt/power-local-llm/microsoft-agent-framework-review)
+- Agentes + grafos de fluxo
+- Sucessor do AutoGen e do Semantic Kernel
+- O LangGraph é uma biblioteca distinta, de nível mais baixo, para orquestração de agentes baseada em grafos, desenvolvida pela mesma empresa que o LangChain, mas totalmente instalável e utilizável de forma independente. A abstração `create_agent` do LangChain roda sobre o LangGraph, mas uma aplicação
+- O LangGraph foi criado pela LangChain Inc., a empresa financiada por capital de risco por trás do LangChain, cofundada por Harrison Chase. A empresa o anunciou em janeiro de 2024 como um módulo construído sobre o LangChain.
+- No LangSmith, o plano Plus (US$ 39 por usuário por mês) inclui um Agent Server serverless pequeno. Servidores adicionais são cobrados em LSUs (US$ 1 cada) por vCPU-hora e GiB-hora de execução e banco de dados. As chamadas ao modelo são cobradas pelo provedor do modelo. O Enterprise tem preço persona
+- Sim. Como o LangGraph tem licença MIT, você pode compilar um grafo, escolher seu próprio checkpointer (como um banco de dados Postgres autogerenciado) e executá-lo atrás do seu próprio servidor de API ou infraestrutura sem custo de licença — a implantação gerenciada via LangSmith é uma conveniência 
+- O repositório principal langchain-ai/langgraph passa de ${starsFor('pt')('langgraph', 'bare')} estrelas no GitHub, menos que o repositório principal do LangChain (mais de ${starsFor('pt')('langchain', 'bare')}), porque o LangGraph é uma biblioteca mais especializada e de nível mais baixo do que um f
+- Quando o LangGraph foi lançado?
+- A LangChain Inc. anunciou o LangGraph em 17 de janeiro de 2024, e a versão 1.0 saiu em outubro de 2025. A versão mais recente do núcleo nesta atualização é a 1.3.3, publicada em ${formatDisplayDate('2026-12-12', 'pt')}. Ainda não existe a versão 2.0.
+- O LangGraph é open source e permite uso comercial?
+- Sim. A biblioteca langgraph tem licença MIT, que permite uso comercial. O pacote separado do Agent Server, langgraph-api, está sob a Elastic License 2.0, uma licença de código disponível com restrições, e não uma licença open source segundo a OSI. Verifique a licença de cada componente que você impl
+- O LangGraph Studio é gratuito?
+- A LangChain descreve o Studio, hoje LangSmith Studio, como uma interface visual gratuita para desenvolver e testar agentes na sua máquina. É preciso uma conta gratuita do LangSmith e uma chave de API. O servidor local é iniciado com `langgraph dev`; com `LANGSMITH_TRACING=false`, nenhum trace é envi
+- Como limitar o custo de um agente LangGraph?
+- A biblioteca não custa nada: os principais gastos são chamadas ao modelo e hospedagem. Defina `recursion_limit` na configuração de execução para limitar os passos (o padrão é muito alto, cerca de 10.000), desligue o rastreamento quando não precisar e use em tarefas de segundo plano Agent Servers ser
+- https://www.langchain.com/blog/langgraph
+- LangChain Inc., 17 de janeiro de 2024: a apresentação original da biblioteca.
+- https://docs.langchain.com/oss/python/langgraph/studio
+- Documentação do LangSmith Studio
+- Guia oficial da interface visual local, com configurações de conta e rastreamento.
+- https://docs.langchain.com/langsmith/deploy-standalone-server
+- Hospedar um servidor standalone
+- Requisitos oficiais para hospedar o Agent Server, incluindo PostgreSQL, Redis e uma chave de licença.
+- https://pypi.org/project/langgraph-api/
+- Página do pacote que informa a Elastic License 2.0 do Agent Server.
+- [Análise do AutoGen: Framework de conversa multiagente](/pt/power-local-llm/autogen-review) — o framework conversacional da Microsoft, hoje arquivado em favor do Microsoft Agent Framework.
+- LangGraph هو إطار عمل منخفض المستوى قائم على الرسوم البيانية (graph-based) لبناء وكلاء ذكاء اصطناعي ذوي حالة — يُمثِّل الوكيل كعُقَد (nodes) وحواف (edges) في رسم بياني بدلاً من سلسلة خطية، مع إدارة صريحة للحالة، ونقاط تفتيش (checkpointing)، وآليات مقاطعة human-in-the-loop مدمجة. طوّرته LangChain Inc
+- أعلنت عنه LangChain Inc. في يناير 2024 كوحدة مبنية فوق LangChain، ويُثبَّت اليوم كحزمة مستقلة
+- GitHub: langchain-ai/langgraph، أكثر من ${starsFor('ar')('langgraph', 'bare')} نجمة
+- طوّرته LangChain Inc. وأعلنت عنه في يناير 2024 كوحدة مبنية فوق LangChain، وهو اليوم حزمة مستقلة قابلة للتثبيت
+- أكثر من ${starsFor('ar')('langgraph', 'bare')} نجمة على GitHub في المستودع الأساسي langchain-ai/langgraph
+- وصل LangGraph 1.0 إلى التوافر العام في أكتوبر 2025 جنبًا إلى جنب مع LangChain 1.0، مع التزام مشترك بعدم إجراء تغييرات كاسرة حتى الإصدار 2.0؛ وأحدث إصدار أساسي وقت هذا التحديث، langgraph 1.3.3، نُشر في ${formatDisplayDate('2026-12-12', 'ar')}
+- LangGraph مكتبة يُكتب الكود ضدها، وليست تطبيقًا يُنزَّل — لا توجد واجهة رسومية لتثبيتها لإطار العمل مفتوح المصدر نفسه (أداة التصحيح المرئية المنفصلة LangSmith Studio، سابقًا LangGraph Studio، اختيارية). تغطي هذه المراجعة مكتبة LangGraph مفتوحة المصدر وخيار نشر الإنتاج المدفوع معًا، لأن LangChain Inc
+- **بنت LangChain Inc. مشروع LangGraph فوق LangChain للوكلاء الذين يحتاجون إلى دورات وتحكم أكبر مما توفره حلقة ثابتة، وأصبح منذ ذلك الحين حزمة مستقلة قابلة للتثبيت.** كانت تجريدات وكلاء LangChain المبكرة (نمط "agent executor" قبل 2024) تعمل كحلقة ثابتة بتحكم محدود في الخطوات الوسيطة، مما جعل من الصعب 
+- أعلنت LangChain Inc. عن LangGraph في 17 يناير 2024، وتعود أولى عمليات الإيداع في المستودع إلى أغسطس 2023. تُثبَّت المكتبة كحزمة Python مستقلة ولا تحتاج إلى حزمة `langchain`، لكنها تعتمد على `langchain-core`. بنت LangChain Inc. بعد ذلك منتج نشر مُستضاف حوله: نسخة تجريبية باسم LangGraph Cloud في منتصف
+- أولى الإيداعات في المستودع
+- يبدأ العمل في مستودع langchain-ai/langgraph على GitHub
+- يُعلن عن LangGraph كوحدة مبنية فوق LangChain ويُنشر على PyPI
+- LangSmith Studio (سابقًا LangGraph Studio): واجهة مرئية مجانية واختيارية لفحص وكيل قيد التشغيل، وتتطلب حساب LangSmith ومفتاح API
+- استضافة وكلائك ذاتيًا: يمكنك تشغيل رسوم LangGraph البيانية المُجمَّعة على خوادمك الخاصة مع checkpointer خاص بك (مثل Postgres) دون أي تكلفة على LangChain Inc. — لا رسوم ترخيص للاستخدام الإنتاجي المُدار ذاتيًا. أما Agent Server من LangChain (حزمة `langgraph-api`) فأمر منفصل: يخضع لترخيص Elastic Licens
+- خطة LangSmith Developer: 0 دولار للمقعد شهريًا، مقعد واحد، حتى 5,000 تتبّع أساسي شهريًا ثم الدفع حسب الاستخدام. دون استضافة مُدارة لـ Agent Server
+- خطة LangSmith Plus: 39 دولارًا للمقعد شهريًا، مقاعد غير محدودة، حتى 10,000 تتبّع أساسي شهريًا، مع Agent Server صغير serverless مشمول دون رسوم
+- LangSmith Enterprise: تسعير مخصص، مع النشر ذاتي الاستضافة والهجين، وSSO مخصص، واتفاقية مستوى دعم
+- تُحتسب خوادم Agent Server الإضافية بوحدات LangChain Standard Units (1 LSU = دولار واحد): التشغيل 0.0675 LSU لكل vCPU-ساعة و0.009 LSU لكل GiB-ساعة من الذاكرة؛ وقاعدة البيانات 0.177 LSU لكل vCPU-ساعة و0.025 LSU لكل GiB-ساعة
+- الأسعار من [صفحة تسعير LangChain الرسمية](https://www.langchain.com/pricing)، ديسمبر 2026، بالدولار الأمريكي. قد تتغير الخطط ومعدلات الاستخدام دون إشعار طويل، لذا راجع الصفحة قبل وضع الميزانية.
+- ثبّت الحزمة: `pip install -U langgraph` (Python) أو `npm install @langchain/langgraph` (JavaScript/TypeScript). تتطلب الإصدارات الحالية Python 3.11 أو أحدث.
+- لا. يصدر LangGraph كحزمة مستقلة خاصة به ويمكن تثبيته واستخدامه دون الحزمة الأساسية `langchain`، رغم أن العديد من الفرق تستخدم تجريد `create_agent` من LangChain (الذي يعمل بدوره على LangGraph) كنقطة انطلاق أعلى مستوى. لكنه يثبّت `langchain-core` كاعتمادية.
+- تحتاج إلى إطار عمل متعدد الوكلاء بنمط محادثة (وكلاء يتحدثون مع بعضهم في حلقة دردشة) بدلاً من رسم بياني موجّه — [AutoGen](/ar/power-local-llm/autogen-review) متخصص في هذا النمط (أرشفت Microsoft مشروع AutoGen وتوجّه المستخدمين الجدد إلى Microsoft Agent Framework)
+- مشروع تكون حاجته الأساسية أنماط محادثة متعددة الوكلاء (وكلاء يتناقشون أو يراجعون مخرجات بعضهم في حلقة دردشة) بدلاً من رسم بياني صريح للتحكم في التدفق — [AutoGen](/ar/power-local-llm/autogen-review) مبني حول هذا النمط (أرشفت Microsoft مشروع AutoGen وتوجّه المستخدمين الجدد إلى Microsoft Agent Framewor
+- [Microsoft Agent Framework](/ar/power-local-llm/microsoft-agent-framework-review)
+- خليفة AutoGen وSemantic Kernel
+- LangGraph مكتبة مستقلة وأدنى مستوى لتنسيق الوكلاء القائم على الرسوم البيانية، طوّرتها نفس الشركة التي طوّرت LangChain، لكن يمكن تثبيتها واستخدامها بشكل مستقل تمامًا. يعمل تجريد `create_agent` من LangChain على LangGraph، لكن تطبيق LangGraph ليس مضطرًا إلى استيراد الحزمة الأساسية `langchain`.
+- طوّرته LangChain Inc.، الشركة المدعومة برأس المال الجريء التي تقف خلف LangChain والتي شارك في تأسيسها Harrison Chase. وقد أعلنت عنه الشركة في يناير 2024 كوحدة مبنية فوق LangChain.
+- كم تكلفة استضافة وكيل LangGraph في الإنتاج؟
+- في LangSmith تشمل خطة Plus (39 دولارًا للمقعد شهريًا) خادم Agent Server صغيرًا من نوع serverless. وتُحتسب الخوادم الإضافية بوحدات LSU (دولار واحد لكل وحدة) حسب vCPU-ساعة وGiB-ساعة للتشغيل وقاعدة البيانات. أما رسوم النموذج فيفرضها مزوّد النموذج. وتسعير Enterprise مخصص.
+- نعم. بما أن LangGraph مرخّص بموجب MIT، يمكنك تجميع رسم بياني، واختيار checkpointer خاص بك (مثل قاعدة بيانات Postgres مُدارة ذاتيًا)، وتشغيله خلف خادم API أو بنية تحتية خاصة بك دون تكلفة ترخيص — النشر المُدار عبر LangSmith هو راحة اختيارية، وليس شرطًا. ينطبق ذلك على المكتبة وعلى خادم تكتبه بنفسك؛ أما
+- تجاوز المستودع الأساسي langchain-ai/langgraph ${starsFor('ar')('langgraph', 'bare')} نجمة على GitHub، وهو أقل من مستودع LangChain الأساسي (أكثر من ${starsFor('ar')('langchain', 'bare')})، لأن LangGraph مكتبة أكثر تخصصًا وأدنى مستوى من إطار عمل عام الغرض.
+- أعلنت LangChain Inc. عن LangGraph في 17 يناير 2024، وصدر الإصدار 1.0 في أكتوبر 2025. وأحدث إصدار أساسي وقت هذا التحديث هو 1.3.3 المنشور في ${formatDisplayDate('2026-12-12', 'ar')}. ولا يوجد إصدار 2.0 بعد.
+- هل LangGraph مفتوح المصدر ويمكن استخدامه تجاريًا؟
+- نعم. مكتبة langgraph مرخصة بترخيص MIT الذي يسمح بالاستخدام التجاري. أما حزمة Agent Server المنفصلة langgraph-api فتخضع لترخيص Elastic License 2.0، وهو ترخيص يتيح الاطلاع على المصدر مع قيود، وليس ترخيصًا مفتوح المصدر وفق OSI. تحقق من ترخيص كل مكوّن تنشره.
+- هل LangGraph Studio مجاني؟
+- تصف LangChain أداة Studio، المسماة اليوم LangSmith Studio، بأنها واجهة مرئية مجانية لتطوير الوكلاء واختبارهم على جهازك. تحتاج إلى حساب LangSmith مجاني ومفتاح API. يبدأ الخادم المحلي بالأمر `langgraph dev`، وبضبط `LANGSMITH_TRACING=false` لا تُرسل التتبعات إلى LangSmith.
+- كيف تحدّ من تكلفة وكيل LangGraph؟
+- المكتبة نفسها بلا تكلفة، وأبرز التكاليف استدعاءات النموذج والاستضافة. اضبط `recursion_limit` في إعدادات التشغيل لتحديد سقف للخطوات (القيمة الافتراضية مرتفعة جدًا، نحو 10,000)، وأوقف التتبع حين لا تحتاج إليه، واستخدم للمهام الخلفية خوادم serverless التي تنخفض إلى الصفر عند الخمول.
+- https://www.langchain.com/blog/langgraph
+- LangChain Inc.، 17 يناير 2024: الإعلان الأصلي عن المكتبة.
+- https://docs.langchain.com/oss/python/langgraph/studio
+- دليل الإعداد الرسمي للواجهة المرئية المحلية، بما فيه إعدادات الحساب والتتبع.
+- https://docs.langchain.com/langsmith/deploy-standalone-server
+- استضافة خادم مستقل ذاتيًا
+- المتطلبات الرسمية لاستضافة Agent Server ذاتيًا، ومنها PostgreSQL وRedis ومفتاح ترخيص.
+- https://pypi.org/project/langgraph-api/
+- صفحة الحزمة التي تذكر ترخيص Elastic License 2.0 لخادم Agent Server.
+- [مراجعة AutoGen: إطار عمل محادثة متعدد الوكلاء](/ar/power-local-llm/autogen-review) — إطار Microsoft القائم على المحادثة، وهو الآن مؤرشف لصالح Microsoft Agent Framework.
+- LangGraph는 상태를 가진 AI 에이전트를 구축하기 위한 저수준 그래프 기반 프레임워크입니다. 에이전트를 선형적인 체인이 아니라 그래프상의 노드와 엣지로 모델링하며, 명시적인 상태 관리, 체크포인팅, 그리고 내장된 human-in-the-loop 중단 기능을 제공합니다. LangChain의 배후에 있는 것과 동일한 벤처 투자 기반 기업 LangChain Inc.가 개발했으며, 2024년 1월 LangChain 위에 구축한 모듈로 발표되었으며, 현재는 독립적으로 설치하는 패키지이자 자체 프로덕션 배포 제품을 갖추고 있습니다. 오
+- LangChain Inc.가 2024년 1월 LangChain 위에 구축한 모듈로 발표했으며, 현재는 독립 패키지로 설치합니다
+- GitHub: langchain-ai/langgraph, ${starsFor('ko')('langgraph', 'bare')}개 이상의 스타
+- LangChain Inc.가 개발해 2024년 1월 LangChain 위에 구축한 모듈로 발표했으며, 현재는 독립 설치 패키지입니다
+- 핵심 저장소 langchain-ai/langgraph는 ${starsFor('ko')('langgraph', 'bare')}개 이상의 GitHub 스타 보유
+- LangGraph 1.0은 2025년 10월 LangChain 1.0과 함께 정식 출시(GA)에 도달했으며, 2.0까지 호환성 파괴 변경을 하지 않겠다는 공동 약속이 있었음; 이번 업데이트 시점의 최신 핵심 버전 langgraph 1.3.3은 ${formatDisplayDate('2026-12-12', 'ko')}에 공개됨
+- LangGraph는 코드를 작성해 호출하는 라이브러리이지 다운로드하는 앱이 아닙니다 — 오픈소스 프레임워크 자체를 위한 설치용 GUI는 없습니다(별도의 시각적 디버깅 도구인 LangSmith Studio, 이전 LangGraph Studio는 선택 사항입니다). 이 리뷰는 LangChain Inc.가 하나로 연결된 스택으로 개발하고 판매하기 때문에 오픈소스 LangGraph 라이브러리와 유료 프로덕션 배포 옵션을 함께 다룹니다.
+- **LangChain Inc.는 순환과 고정 루프 이상의 제어가 필요한 에이전트를 위해 LangChain 위에 LangGraph를 구축했으며, 현재는 독립적으로 설치하는 패키지입니다.** 초기 LangChain 에이전트 추상화(2024년 이전의 "agent executor" 패턴)는 중간 단계에 대한 제어가 제한된 고정 루프로 작동했기 때문에 재시도를 추가하거나, 사람의 결정을 위해 일시 중지하거나, 충돌 후 깔끔하게 복구하기가 어려웠습니다. LangGraph는 Google의 Pregel과 Apache Beam에서 계산 단계 사이에
+- LangChain Inc.는 2024년 1월 17일 LangGraph를 발표했으며, 저장소의 첫 커밋은 2023년 8월입니다. 이 라이브러리는 독립 Python 패키지로 설치되고 `langchain` 패키지는 필요 없지만 `langchain-core`에는 의존합니다. 이후 LangChain Inc.는 이를 중심으로 호스팅형 배포 제품을 구축했습니다. 2024년 중반에는 LangGraph Cloud라는 베타 버전이 출시되었고, 2025년 5월에는 LangGraph Platform이라는 이름으로 정식 출시(GA)에 도달했습니다. 202
+- GitHub의 langchain-ai/langgraph 저장소에서 개발 시작
+- LangGraph가 LangChain 위에 구축한 모듈로 발표되고 PyPI에 게시됨
+- LangSmith Studio(이전 LangGraph Studio): 실행 중인 에이전트를 살펴보는 선택형 무료 시각 인터페이스이며, LangSmith 계정과 API 키가 필요함
+- 자신의 에이전트를 직접 호스팅: 컴파일된 LangGraph 그래프를 자신의 체크포인터(예: Postgres)와 함께 자체 서버에서 LangChain Inc.에 아무런 비용 없이 실행 가능 — 자체 관리 프로덕션 사용에 라이선스 비용 없음. LangChain의 Agent Server(`langgraph-api` 패키지)는 별개로, Elastic License 2.0이 적용되며 자체 호스팅에는 LangSmith 라이선스 키가 필요함
+- LangSmith Developer: 좌석당 월 $0, 좌석 1개, 기본 트레이스 월 5,000건까지, 이후 사용량 과금. 관리형 Agent Server 호스팅 없음
+- LangSmith Plus: 좌석당 월 $39, 좌석 무제한, 기본 트레이스 월 10,000건까지, 소형 서버리스 Agent Server 1개가 추가 비용 없이 포함
+- LangSmith Enterprise: 맞춤 가격, 자체 호스팅·하이브리드 배포, 맞춤 SSO, 지원 SLA 제공
+- 추가 Agent Server는 LangChain Standard Units로 과금(1 LSU = $1): 런타임 vCPU-시간당 0.0675 LSU, 메모리 GiB-시간당 0.009 LSU; 데이터베이스 vCPU-시간당 0.177 LSU, GiB-시간당 0.025 LSU
+- 가격은 [LangChain 공식 가격 페이지](https://www.langchain.com/pricing)의 2026년 12월 기준이며 미국 달러입니다. SaaS 요금제와 사용 요율은 짧은 예고로 바뀔 수 있으므로 예산을 세우기 전에 최신 페이지를 확인하십시오.
+- 패키지 설치: `pip install -U langgraph`(Python) 또는 `npm install @langchain/langgraph`(JavaScript/TypeScript). 현재 릴리스는 Python 3.11 이상이 필요합니다.
+- 아니요. LangGraph는 자체 패키지로 출시되며 핵심 패키지 `langchain` 없이도 설치하고 사용할 수 있습니다. 다만 많은 팀이 LangGraph 위에서 동작하는 LangChain의 `create_agent` 추상화를 더 상위 수준의 시작점으로 사용합니다. 다만 의존성으로 `langchain-core`가 함께 설치됩니다.
+- 방향성 그래프 대신 대화 패턴의 멀티 에이전트 프레임워크(채팅 루프에서 서로 대화하는 에이전트)가 필요한 경우 — [AutoGen](/ko/power-local-llm/autogen-review)이 이 패턴에 특화됨 (Microsoft는 AutoGen을 보관 처리했으며 신규 사용자에게 Microsoft Agent Framework를 안내함)
+- 명시적인 제어 흐름 그래프가 아니라 멀티 에이전트 대화 패턴(채팅 루프에서 서로의 결과물을 논의하거나 검토하는 에이전트)이 주된 요구 사항인 프로젝트 — [AutoGen](/ko/power-local-llm/autogen-review)이 이 패턴을 중심으로 구축됨 (Microsoft는 AutoGen을 보관 처리했으며 신규 사용자에게 Microsoft Agent Framework를 안내함)
+- [Microsoft Agent Framework](/ko/power-local-llm/microsoft-agent-framework-review)
+- AutoGen과 Semantic Kernel의 후속
+- LangGraph는 LangChain과 같은 회사가 개발한, 그래프 기반 에이전트 오케스트레이션을 위한 별개의 저수준 라이브러리이지만 완전히 독립적으로 설치하고 사용할 수 있습니다. LangChain의 `create_agent` 추상화는 LangGraph 위에서 동작하지만, LangGraph 애플리케이션이 핵심 패키지 `langchain`을 반드시 임포트해야 하는 것은 아닙니다.
+- LangGraph는 LangChain의 배후에 있는 벤처 투자 기업 LangChain Inc.(공동 창업자 Harrison Chase)가 개발했습니다. 이 회사는 2024년 1월 LangChain 위에 구축한 모듈로 발표했습니다.
+- LangGraph 에이전트를 프로덕션에서 호스팅하는 비용은 얼마입니까?
+- LangSmith의 Plus 요금제(좌석당 월 $39)에는 소형 서버리스 Agent Server 1개가 포함됩니다. 추가 서버는 런타임과 데이터베이스의 vCPU-시간 및 GiB-시간 기준으로 LSU(개당 $1) 단위로 과금됩니다. 모델 API 요금은 모델 제공업체가 별도로 청구합니다. Enterprise는 맞춤 가격입니다.
+- 예. LangGraph는 MIT 라이선스이므로 그래프를 컴파일하고 자체 체크포인터(예: 직접 관리하는 Postgres 데이터베이스)를 선택해 자체 API 서버나 인프라 뒤에서 라이선스 비용 없이 실행할 수 있습니다 — LangSmith를 통한 관리형 배포는 선택적 편의 기능일 뿐 필수 요건이 아닙니다. 이는 라이브러리와 직접 작성한 서버에 해당합니다. LangChain의 자체 Agent Server는 Elastic License 2.0이 적용되며 자체 호스팅 시 LangSmith 라이선스 키가 필요합니다.
+- LangGraph의 GitHub 스타 수는 얼마나 됩니까?
+- 핵심 저장소 langchain-ai/langgraph의 GitHub 스타는 ${starsFor('ko')('langgraph', 'bare')}개 이상으로, LangChain 핵심 저장소(${starsFor('ko')('langchain', 'bare')}개 이상)보다 적습니다. LangGraph가 범용 프레임워크보다 전문화된 저수준 라이브러리이기 때문입니다.
+- LangChain Inc.는 2024년 1월 17일 LangGraph를 발표했고, 1.0 버전은 2025년 10월에 나왔습니다. 이번 업데이트 시점의 최신 핵심 버전은 ${formatDisplayDate('2026-12-12', 'ko')}에 공개된 1.3.3입니다. 2.0 버전은 아직 없습니다.
+- LangGraph는 오픈소스이며 상업적으로 사용할 수 있습니까?
+- 예. langgraph 라이브러리는 상업적 사용을 허용하는 MIT 라이선스입니다. 별도의 Agent Server 패키지인 langgraph-api에는 Elastic License 2.0이 적용되는데, 이는 제한이 있는 소스 공개 라이선스이며 OSI 기준의 오픈소스 라이선스가 아닙니다. 배포하는 구성 요소마다 라이선스를 확인하십시오.
+- LangChain은 현재 LangSmith Studio로 불리는 Studio를 자신의 컴퓨터에서 에이전트를 개발하고 테스트하는 무료 시각 인터페이스로 소개합니다. 무료 LangSmith 계정과 API 키가 필요합니다. `langgraph dev`로 로컬 서버를 시작하며, `LANGSMITH_TRACING=false`를 설정하면 트레이스가 LangSmith로 전송되지 않습니다.
+- LangGraph 에이전트의 비용은 어떻게 제한합니까?
+- 라이브러리 자체는 무료이므로 주요 비용은 모델 호출과 호스팅입니다. 실행 설정의 `recursion_limit`로 단계 수를 제한하고(기본값은 약 10,000으로 매우 높습니다), 필요 없는 곳에서는 트레이싱을 끄며, 백그라운드 작업에는 유휴 시 0으로 축소되는 서버리스 Agent Server를 사용하십시오.
+- https://www.langchain.com/blog/langgraph
+- LangChain Inc., 2024년 1월 17일: 라이브러리의 최초 발표.
+- https://docs.langchain.com/oss/python/langgraph/studio
+- 로컬 시각 인터페이스의 공식 설정 안내(계정 및 트레이싱 설정 포함).
+- https://docs.langchain.com/langsmith/deploy-standalone-server
+- PostgreSQL, Redis, 라이선스 키 등 Agent Server 자체 호스팅의 공식 요건.
+- https://pypi.org/project/langgraph-api/
+- Agent Server의 Elastic License 2.0을 명시한 패키지 페이지.
+- [AutoGen 리뷰: 멀티 에이전트 대화 프레임워크](/ko/power-local-llm/autogen-review) — Microsoft의 대화 패턴 프레임워크로, 현재는 보관 처리되고 Microsoft Agent Framework가 후속입니다.
