@@ -1,0 +1,371 @@
+
+## 2026-12-13 (vs origin/main)
+- Renogy sells plug-in balcony solar in some countries and off-grid kits in others. Its German store lists balcony power plant sets built around an 800 W NEP microinverter, and its UK store sells the Plug-In Solar 2400 battery system. For the US we found no grid-tie Renogy kit: the home offer there is
+- **Renogy is a privately held solar hardware company founded in 2010 in the United States by Dr. Yi Li and headquartered in Ontario, California; whether it sells a plug-in balcony kit depends on the country.** Its German store lists sets with an 800 W NEP microinverter, and its UK store sells the Plu
+- In Germany, Renogy\'s online store lists balcony power plant sets sold as Renogy x NEP, with an 800 W NEP microinverter. PromptQuorum has not tested them.
+- In the UK, Renogy sells the Plug-In Solar 2400, a 2.4 kWh battery system that Renogy states meets G98 and is registered with the ENA.
+- In the US we found no grid-tie Renogy kit; the 800W 12V Complete Solar Panel Kit with 3.6kWh Battery ($2,299.99, August 2026) delivers 12 V DC through a charge controller.
+- We found no Renogy product named as UL 3700 compliant, and we did not see a VDE-AR-N 4105 certificate for the German sets.
+- Renogy was founded in 2010 in the United States by Dr. Yi Li, a physicist who started the company at a Louisiana State University incubator park. The company name is commonly described as a contraction of "Renewable Innovative Energy." Renogy is privately held and headquartered in Ontario, Californi
+- Renogy is a privately held US solar hardware company founded in 2010, mainly known for off-grid and RV components, that also lists plug-in solar products in Germany and the UK.
+- Renogy mostly makes panels, batteries and controllers for RVs and cabins. In Germany and the UK it also offers products for home plug-in solar; in the US we found none.
+- Renogy\'s founding year (2010) and founder (Dr. Yi Li) are reported by several sources, but we did not confirm launch dates for individual product lines on a primary source. The company grew from selling a limited range of panels on Amazon and eBay into a broad off-grid and RV catalog, and third-par
+- Renogy Kits: Plug-In in Europe, Off-Grid in the US
+- The US 800W kit delivers DC through a charge controller; the German sets use an NEP microinverter that delivers AC.
+- Renogy\'s lineup differs by market. The German store lists balcony power plant sets as Renogy x NEP, combining solar modules, mounts and an 800 W NEP microinverter; one listing we found is an open-box set with 810 W of panels. The UK store sells the Plug-In Solar 2400, a 2.4 kWh LiFePO4 battery syst
+- Plug-in products are listed in Renogy\'s German and UK stores; for the US we found off-grid kits only.
+- Renogy sells through its own country stores and retailers such as Amazon and eBay. The plug-in products we found are in the German and UK stores. In Great Britain, a UK guide reports that battery systems such as the Plug-In Solar 2400 must be hardwired by an electrician, so do not treat it as a plug
+- Renogy sells panels, batteries and controllers itself; the German balcony sets use a microinverter from NEP.
+- The balcony solar supply chain splits into three layers: panel makers, microinverter and battery makers, and kit sellers that combine both into a consumer product. Renogy sells its own panels, charge controllers and batteries, and in Germany it packages panels with an NEP microinverter, which puts i
+- No UL 3700 claim found for Renogy; we did not see a VDE-AR-N 4105 certificate for the German sets.
+- We found no Renogy product named as UL 3700 compliant or certified; UL 3700 is the US standard for plug-in solar. For the German sets, VDE-AR-N 4105 is the grid-connection rule that matters, and we did not see a certificate for the NEP inverter in Renogy\'s listings, so ask the seller for it before 
+- Grid-connection, registration and certification rules differ by country and utility. This profile is not legal or electrical advice.
+- In some countries. Renogy\'s German store lists balcony power plant sets with an 800 W NEP microinverter, and its UK store sells the Plug-In Solar 2400 battery system. For the US we found no grid-tie Renogy kit, only off-grid panels, controllers and batteries.
+- What is Renogy\'s closest US product to a plug-in balcony solar kit?
+- The 800W 12V Complete Solar Panel Kit with 3.6kWh Battery ($2,299.99 in August 2026): an 800 W panel array charging a 3.6 kWh battery bank. It has no grid-tie microinverter, so it does not replace a plug-in kit such as the EcoFlow STREAM Ultra.
+- We found no Renogy product named as UL 3700 compliant or certified. The US off-grid kits do not feed the grid. For products sold in Germany or the UK, the relevant rules are VDE-AR-N 4105 and G98, not UL 3700.
+- EcoFlow and Anker SOLIX design their own microinverter and battery hardware and sell finished kits. Renogy sells its own panels, controllers and batteries; its German balcony sets use a microinverter from NEP.
+- Does Renogy sell a Balkonkraftwerk in Germany?
+- Yes. Renogy\'s German store lists sets sold as Renogy x NEP with an 800 W microinverter, including an open-box set with 810 W of panels. Check stock, scope of delivery and the VDE-AR-N 4105 certificate with the seller. PromptQuorum has not tested them.
+- Can I plug the Renogy Plug-In Solar 2400 into a UK socket myself?
+- Do not assume so. A UK guide reports that battery systems like this must be hardwired by an electrician, even though Renogy states G98 compliance and ENA registration. Plug-in solar rules for Great Britain are covered in our UK guide.
+- [Germany balcony power plant rules](/balcony-solar/balkonkraftwerk-germany-rules) — limits and registration
+- [UK plug-in solar rules](/balcony-solar/plug-in-balcony-solar-uk-rules) — what is allowed in Great Britain
+- [US balcony solar laws by state](/balcony-solar/balcony-solar-legal-us-states) — where plug-in solar is legal
+- [EcoFlow balcony solar profile](/balcony-solar/ecoflow-balcony-solar) — a maker with its own plug-in hardware
+- [Renogy Germany: Renogy x NEP balcony set listing](https://de.renogy.com/ovp-geoffnet-neu-renogy-x-nep-balkonkraftwerk-810w-monocristalline-solarmodul-mit-800w-mikrowechselrichter-und-halterung/) — open-box set with 800 W microinverter
+- [Renogy UK: Plug-In Solar 2400](https://uk.renogy.com/products/renogy-plug-in-solar-2400) — product page
+- [Renogy US: 800W 12V kit with 3.6kWh battery](https://www.renogy.com/products/800w-12v-complete-solar-panel-kit-with-3-6kwh-battery) — product page
+- [SolarGridCheck: plug-in solar panels UK](https://solargridcheck.co.uk/plug-in-solar-panels-uk) — UK rules and hardwiring of battery systems
+- [Renogy: where is Renogy headquartered](https://www.renogy.com/pages/where-is-renogy-headquartered) — company FAQ
+- [CB Insights: Renogy](https://www.cbinsights.com/company/renogy/alternatives-competitors) — third-party company database
+- Renogy verkauft Balkonkraftwerke in einigen Ländern und in anderen nur Inselanlagen. Der deutsche Shop führt Sets mit einem 800-W-Mikrowechselrichter von NEP, der britische Shop das Batteriesystem Plug-In Solar 2400. Für die USA haben wir kein netzgekoppeltes Renogy-Set gefunden: Dort besteht das An
+- **Renogy ist ein 2010 in den USA von Dr. Yi Li gegründetes Solarhardware-Unternehmen in Privatbesitz mit Sitz in Ontario, Kalifornien; ob es ein steckerfertiges Balkonkraftwerk verkauft, hängt vom Land ab.** Der deutsche Shop führt Sets mit 800-W-Mikrowechselrichter von NEP, der britische Shop das B
+- In Deutschland führt der Online-Shop von Renogy Balkonkraftwerk-Sets unter dem Namen Renogy x NEP mit 800-W-Mikrowechselrichter von NEP. PromptQuorum hat sie nicht getestet.
+- In Großbritannien verkauft Renogy das Plug-In Solar 2400, ein Batteriesystem mit 2,4 kWh, das laut Renogy G98 erfüllt und beim ENA registriert ist.
+- In den USA haben wir kein netzgekoppeltes Renogy-Set gefunden; das 800-W-12-V-Komplettset mit 3,6-kWh-Batterie (2.299,99 $, August 2026) liefert 12 V Gleichstrom über einen Laderegler.
+- Wir haben kein Renogy-Produkt gefunden, das als UL-3700-konform bezeichnet wird, und kein VDE-AR-N-4105-Zertifikat für die deutschen Sets gesehen.
+- Renogy wurde 2010 in den USA von Dr. Yi Li gegründet, einem Physiker, der das Unternehmen in einem Gründerzentrum der Louisiana State University startete. Der Firmenname wird häufig als Kurzform von „Renewable Innovative Energy" beschrieben. Renogy ist in Privatbesitz und hat seinen Sitz in Ontario,
+- Renogy ist ein 2010 gegründetes US-Solarhardware-Unternehmen in Privatbesitz, bekannt vor allem für Insel- und Wohnmobil-Komponenten, das in Deutschland und Großbritannien auch Stecker-Solar-Produkte führt.
+- Renogy baut vor allem Module, Batterien und Regler für Wohnmobile und Hütten. In Deutschland und Großbritannien gibt es auch Produkte für die eigene Steckdosen-Solaranlage; in den USA haben wir keine gefunden.
+- Gründungsjahr (2010) und Gründer (Dr. Yi Li) werden von mehreren Quellen genannt, Markteinführungsdaten einzelner Produktlinien haben wir aber nicht anhand einer Primärquelle bestätigt. Das Unternehmen wuchs vom Panel-Verkauf über Amazon und eBay zu einem breiten Insel- und Wohnmobil-Sortiment; Date
+- Renogy-Sets: Stecker in Europa, Insel in den USA
+- Das US-800-W-Set liefert Gleichstrom über einen Laderegler; die deutschen Sets nutzen einen NEP-Mikrowechselrichter mit Wechselstrom.
+- Das Angebot von Renogy unterscheidet sich je nach Markt. Der deutsche Shop führt Balkonkraftwerk-Sets als Renogy x NEP mit Solarmodulen, Halterungen und 800-W-Mikrowechselrichter von NEP; ein gefundenes Angebot ist ein Set mit geöffneter Originalverpackung und 810 W Modulleistung. Der britische Shop
+- Stecker-Solar-Produkte stehen in den deutschen und britischen Shops; für die USA haben wir nur Insel-Sets gefunden.
+- Renogy verkauft über eigene Länder-Shops und Händler wie Amazon und eBay. Die gefundenen Stecker-Solar-Produkte stehen im deutschen und britischen Shop. In Großbritannien müssen Batteriesysteme wie das Plug-In Solar 2400 laut einem britischen Ratgeber von einer Elektrofachkraft fest angeschlossen we
+- Renogy verkauft Module, Batterien und Regler selbst; die deutschen Balkon-Sets nutzen einen Mikrowechselrichter von NEP.
+- Die Lieferkette für Balkonkraftwerke hat drei Ebenen: Modulhersteller, Mikrowechselrichter- und Batteriehersteller sowie Set-Anbieter, die beides zu einem Verbraucherprodukt verbinden. Renogy verkauft eigene Module, Laderegler und Batterien und bündelt in Deutschland Module mit einem NEP-Mikrowechse
+- Kein UL-3700-Hinweis für Renogy; ein VDE-AR-N-4105-Zertifikat für die deutschen Sets haben wir nicht gesehen.
+- Wir haben kein Renogy-Produkt gefunden, das als UL-3700-konform oder -zertifiziert bezeichnet wird; UL 3700 ist die US-Norm für Stecker-Solar. Für die deutschen Sets zählt die Netzanschlussregel VDE-AR-N 4105, und ein Zertifikat für den NEP-Wechselrichter haben wir in den Renogy-Angeboten nicht gese
+- Regeln zu Netzanschluss, Anmeldung und Zertifizierung unterscheiden sich je nach Land und Netzbetreiber. Dieses Profil ist keine Rechts- oder Elektroberatung.
+- In einigen Ländern. Der deutsche Shop führt Sets mit 800-W-Mikrowechselrichter von NEP, der britische Shop das Batteriesystem Plug-In Solar 2400. Für die USA haben wir kein netzgekoppeltes Set gefunden, nur netzunabhängige Module, Regler und Batterien.
+- Welches US-Produkt von Renogy kommt einem steckerfertigen Balkonkraftwerk am nächsten?
+- Das 800-W-12-V-Komplettset mit 3,6-kWh-Batterie (2.299,99 $ im August 2026): 800 W Module laden eine Batteriebank mit 3,6 kWh. Ein netzgekoppelter Mikrowechselrichter fehlt, es ersetzt also kein Stecker-Set wie das EcoFlow STREAM Ultra.
+- Wir haben kein Renogy-Produkt gefunden, das als UL-3700-konform oder -zertifiziert bezeichnet wird. Die US-Insel-Sets speisen nicht ins Netz ein. Für Produkte in Deutschland oder Großbritannien sind VDE-AR-N 4105 und G98 maßgeblich, nicht UL 3700.
+- Wie unterscheidet sich Renogys Position in der Lieferkette von EcoFlow oder Anker SOLIX?
+- EcoFlow und Anker SOLIX entwickeln eigene Mikrowechselrichter- und Batteriehardware und verkaufen fertige Sets. Renogy verkauft eigene Module, Regler und Batterien; die deutschen Balkon-Sets nutzen einen Mikrowechselrichter von NEP.
+- Gibt es ein Balkonkraftwerk von Renogy in Deutschland?
+- Ja. Der deutsche Renogy-Shop führt Sets unter dem Namen Renogy x NEP mit 800-W-Mikrowechselrichter, darunter ein Set mit geöffneter Originalverpackung und 810 W Modulleistung. Prüfen Sie Verfügbarkeit, Lieferumfang und VDE-AR-N-4105-Zertifikat beim Anbieter. PromptQuorum hat die Sets nicht getestet.
+- Kann ich das Renogy Plug-In Solar 2400 in Großbritannien selbst einstecken?
+- Davon sollten Sie nicht ausgehen. Ein britischer Ratgeber berichtet, dass solche Batteriesysteme von einer Elektrofachkraft fest angeschlossen werden müssen, auch wenn Renogy G98-Konformität und ENA-Registrierung angibt. Die Regeln für Großbritannien erklärt unser UK-Ratgeber.
+- [Balkonkraftwerk-Regeln in Deutschland](/de/balcony-solar/balkonkraftwerk-germany-rules) — Grenzwerte und Anmeldung
+- [Stecker-Solar-Regeln in Großbritannien](/de/balcony-solar/plug-in-balcony-solar-uk-rules) — was dort erlaubt ist
+- [US-Gesetze zu Balkonsolar nach Bundesstaat](/de/balcony-solar/balcony-solar-legal-us-states) — wo Stecker-Solar legal ist
+- [EcoFlow-Profil](/de/balcony-solar/ecoflow-balcony-solar) — Hersteller mit eigener Stecker-Solar-Hardware
+- [Renogy Deutschland: Angebot Renogy x NEP Balkon-Set](https://de.renogy.com/ovp-geoffnet-neu-renogy-x-nep-balkonkraftwerk-810w-monocristalline-solarmodul-mit-800w-mikrowechselrichter-und-halterung/) — Set mit geöffneter Verpackung und 800-W-Mikrowechselrichter
+- [Renogy UK: Plug-In Solar 2400](https://uk.renogy.com/products/renogy-plug-in-solar-2400) — Produktseite
+- [Renogy US: 800-W-12-V-Set mit 3,6-kWh-Batterie](https://www.renogy.com/products/800w-12v-complete-solar-panel-kit-with-3-6kwh-battery) — Produktseite
+- [SolarGridCheck: Stecker-Solar im Vereinigten Königreich](https://solargridcheck.co.uk/plug-in-solar-panels-uk) — britische Regeln und Festanschluss von Batteriesystemen
+- [Renogy: Firmensitz](https://www.renogy.com/pages/where-is-renogy-headquartered) — Unternehmens-FAQ
+- [CB Insights: Renogy](https://www.cbinsights.com/company/renogy/alternatives-competitors) — Unternehmensdatenbank eines Drittanbieters
+- Renogy vend des kits solaires de balcon dans certains pays et des kits hors réseau dans d\'autres. Sa boutique allemande propose des kits avec un micro-onduleur NEP de 800 W, sa boutique britannique le système à batterie Plug-In Solar 2400. Pour les États-Unis, nous n\'avons trouvé aucun kit Renogy 
+- **Renogy est une entreprise privée de matériel solaire fondée en 2010 aux États-Unis par le Dr Yi Li, basée à Ontario en Californie ; la vente d\'un kit de balcon prêt à brancher dépend du pays.** La boutique allemande propose des kits avec micro-onduleur NEP de 800 W, la boutique britannique le sys
+- En Allemagne, la boutique en ligne de Renogy propose des kits de balcon sous le nom Renogy x NEP, avec un micro-onduleur NEP de 800 W. PromptQuorum ne les a pas testés.
+- Au Royaume-Uni, Renogy vend le Plug-In Solar 2400, un système à batterie de 2,4 kWh qui, selon Renogy, respecte G98 et est enregistré auprès de l\'ENA.
+- Aux États-Unis, nous n\'avons trouvé aucun kit Renogy raccordé au réseau ; le kit 800 W 12 V avec batterie de 3,6 kWh (2 299,99 $, août 2026) fournit du 12 V continu via un régulateur de charge.
+- Nous n\'avons trouvé aucun produit Renogy présenté comme conforme à UL 3700, ni vu de certificat VDE-AR-N 4105 pour les kits allemands.
+- Renogy a été fondée en 2010 aux États-Unis par le Dr Yi Li, un physicien qui a lancé l\'entreprise dans un incubateur de la Louisiana State University. Le nom est souvent décrit comme une contraction de « Renewable Innovative Energy ». Renogy est une société privée basée à Ontario, en Californie ; d
+- Renogy est une entreprise américaine privée de matériel solaire fondée en 2010, surtout connue pour ses composants hors réseau, qui propose aussi des produits à brancher en Allemagne et au Royaume-Uni.
+- Renogy fabrique surtout des panneaux, batteries et régulateurs pour camping-cars et cabanes. En Allemagne et au Royaume-Uni, elle propose aussi des produits pour le solaire domestique à brancher ; aux États-Unis, nous n\'en avons pas trouvé.
+- L\'année de fondation (2010) et le fondateur (Dr Yi Li) sont rapportés par plusieurs sources, mais nous n\'avons pas confirmé les dates de lancement des gammes sur une source primaire. L\'entreprise est passée de la vente de quelques panneaux sur Amazon et eBay à un large catalogue hors réseau ; des
+- Kits Renogy : prise en Europe, hors réseau
+- Le kit américain de 800 W délivre du courant continu via un régulateur ; les kits allemands utilisent un micro-onduleur NEP en alternatif.
+- L\'offre de Renogy varie selon le marché. La boutique allemande propose des kits de balcon Renogy x NEP associant modules, fixations et micro-onduleur NEP de 800 W ; une annonce trouvée concerne un kit à emballage ouvert avec 810 W de panneaux. La boutique britannique vend le Plug-In Solar 2400, un 
+- Ce que Renogy vend, et où
+- Les produits à brancher figurent dans les boutiques allemande et britannique ; pour les États-Unis, seuls des kits hors réseau.
+- Renogy vend via ses boutiques nationales et des détaillants comme Amazon et eBay. Les produits à brancher trouvés sont sur les boutiques allemande et britannique. En Grande-Bretagne, un guide britannique indique que les systèmes à batterie comme le Plug-In Solar 2400 doivent être câblés par un élect
+- Renogy vend elle-même panneaux, batteries et régulateurs ; les kits allemands utilisent un micro-onduleur NEP.
+- La chaîne du solaire de balcon compte trois niveaux : fabricants de panneaux, fabricants de micro-onduleurs et de batteries, et vendeurs de kits qui les réunissent en un produit grand public. Renogy vend ses propres panneaux, régulateurs et batteries, et regroupe en Allemagne des panneaux avec un mi
+- Aucune mention UL 3700 pour Renogy ; aucun certificat VDE-AR-N 4105 vu pour les kits allemands.
+- Nous n\'avons trouvé aucun produit Renogy présenté comme conforme ou certifié UL 3700, la norme américaine du solaire à brancher. Pour les kits allemands, la règle de raccordement qui compte est VDE-AR-N 4105 et nous n\'avons pas vu de certificat pour l\'onduleur NEP dans les annonces Renogy : deman
+- Les règles de raccordement, de déclaration et de certification varient selon le pays et le gestionnaire de réseau. Ce profil ne constitue pas un conseil juridique ou électrique.
+- Dans certains pays. La boutique allemande propose des kits avec micro-onduleur NEP de 800 W, la boutique britannique le Plug-In Solar 2400. Pour les États-Unis, nous n\'avons trouvé aucun kit raccordé au réseau, seulement des panneaux, régulateurs et batteries hors réseau.
+- Quel produit américain de Renogy se rapproche le plus d\'un kit de balcon à brancher ?
+- Le kit 800 W 12 V avec batterie de 3,6 kWh (2 299,99 $ en août 2026) : 800 W de panneaux chargent une batterie de 3,6 kWh. Sans micro-onduleur réseau, il ne remplace pas un kit à brancher comme l\'EcoFlow STREAM Ultra.
+- Le matériel Renogy est-il certifié UL 3700 ?
+- Nous n\'avons trouvé aucun produit Renogy présenté comme conforme ou certifié UL 3700. Les kits américains hors réseau n\'injectent pas sur le réseau. Pour les produits vendus en Allemagne ou au Royaume-Uni, les règles pertinentes sont VDE-AR-N 4105 et G98, pas UL 3700.
+- Comment Renogy se situe-t-elle face à EcoFlow ou Anker SOLIX dans la chaîne ?
+- EcoFlow et Anker SOLIX conçoivent leurs propres micro-onduleurs et batteries et vendent des kits finis. Renogy vend ses panneaux, régulateurs et batteries ; ses kits de balcon allemands utilisent un micro-onduleur NEP.
+- Renogy vend-elle un kit de balcon en Allemagne ?
+- Oui. La boutique allemande propose des kits Renogy x NEP avec micro-onduleur de 800 W, dont un kit à emballage ouvert avec 810 W de panneaux. Vérifiez le stock, le contenu et le certificat VDE-AR-N 4105 auprès du vendeur. PromptQuorum ne les a pas testés.
+- Puis-je brancher moi-même le Renogy Plug-In Solar 2400 sur une prise britannique ?
+- Ne le supposez pas. Un guide britannique indique que ces systèmes à batterie doivent être câblés par un électricien, même si Renogy annonce la conformité G98 et l\'enregistrement ENA. Les règles britanniques sont détaillées dans notre guide Royaume-Uni.
+- [Règles des kits de balcon en Allemagne](/fr/balcony-solar/balkonkraftwerk-germany-rules) — limites et déclaration
+- [Règles du solaire à brancher au Royaume-Uni](/fr/balcony-solar/plug-in-balcony-solar-uk-rules) — ce qui est autorisé
+- [Lois américaines par État](/fr/balcony-solar/balcony-solar-legal-us-states) — où le solaire à brancher est légal
+- [Profil EcoFlow](/fr/balcony-solar/ecoflow-balcony-solar) — un fabricant avec son propre matériel à brancher
+- [Renogy Allemagne : annonce du kit Renogy x NEP](https://de.renogy.com/ovp-geoffnet-neu-renogy-x-nep-balkonkraftwerk-810w-monocristalline-solarmodul-mit-800w-mikrowechselrichter-und-halterung/) — kit à emballage ouvert avec micro-onduleur de 800 W
+- [Renogy UK : Plug-In Solar 2400](https://uk.renogy.com/products/renogy-plug-in-solar-2400) — page produit
+- [Renogy US : kit 800 W 12 V avec batterie de 3,6 kWh](https://www.renogy.com/products/800w-12v-complete-solar-panel-kit-with-3-6kwh-battery) — page produit
+- [SolarGridCheck : solaire à brancher au Royaume-Uni](https://solargridcheck.co.uk/plug-in-solar-panels-uk) — règles britanniques et câblage des batteries
+- [Renogy : siège de l\'entreprise](https://www.renogy.com/pages/where-is-renogy-headquartered) — FAQ de l\'entreprise
+- [CB Insights : Renogy](https://www.cbinsights.com/company/renogy/alternatives-competitors) — base de données d\'entreprises tierce
+- Renogyは一部の国ではプラグイン型のベランダ太陽光製品を、他の国ではオフグリッドキットを販売しています。ドイツの公式ストアにはNEP製800Wマイクロインバーターを使うキットが、英国のストアには蓄電システムPlug-In Solar 2400が掲載されています。米国では系統連系型のRenogyキットは確認できず、家庭向けはオフグリッドのパネル、充電コントローラー、蓄電池です。非上場の同社は2010年に物理学者Yi Li博士が創業しました。
+- **Renogyは2010年にYi Li博士が米国で創業した非上場の太陽光ハードウェア企業で、本社はカリフォルニア州オンタリオにあります。プラグイン型ベランダキットの販売有無は国によって異なります。** ドイツのストアにはNEP製800Wマイクロインバーター付きキット、英国のストアには蓄電システムPlug-In Solar 2400があります。米国では系統連系型キットは確認できず、最も近いのはオフグリッドの800W・12Vキット(3.6kWhバッテリー付き、2026年8月時点の米国公式ストアで2,299.99ドル)です。
+- ドイツでは、Renogyの公式ストアにRenogy x NEP名のベランダ用キット(NEP製800Wマイクロインバーター付き)が掲載されています。PromptQuorumは試していません。
+- 英国ではPlug-In Solar 2400(2.4kWhの蓄電システム)を販売しており、Renogyによると G98に準拠しENAに登録されています。
+- 米国では系統連系型のRenogyキットは確認できません。800W・12Vキット(3.6kWhバッテリー付き、2,299.99ドル、2026年8月)は充電コントローラー経由で12V直流を出力します。
+- UL 3700準拠と示されたRenogy製品は見つからず、ドイツ向けキットのVDE-AR-N 4105証明書も確認していません。
+- Renogyは2010年、物理学者のYi Li博士がルイジアナ州立大学のインキュベーター施設で米国にて創業しました。社名は「Renewable Innovative Energy」の略とされることが一般的です。非上場で、本社はカリフォルニア州オンタリオです。資金調達データベースには2022年のシリーズEが記録され、ユニコーン評価に達したと報じられていますが、Renogyの発表では確認していません。製品はパネル、充電コントローラー、蓄電池、インバーターが中心で、主にRV、オフグリッド、DIY向けです。ドイツと英国にはプラグイン製品もあります。
+- Renogyは2010年創業の米国の非上場太陽光ハードウェア企業で、主にオフグリッド向け部品で知られ、ドイツと英国ではプラグイン製品も掲載しています。
+- Renogyは主にRVや小屋向けのパネル、蓄電池、コントローラーを作っています。ドイツと英国では家庭のプラグイン太陽光向け製品もありますが、米国では確認できませんでした。
+- 創業年(2010年)と創業者(Yi Li博士)は複数の情報源で報じられていますが、製品ラインごとの発売日は一次情報で確認していません。同社はAmazonやeBayでの少数パネル販売から、幅広いオフグリッド製品群へと成長し、データベースには2022年のシリーズEが記録されています。欧州ではその後プラグイン製品が加わりました。ドイツのストアのNEPマイクロインバーター付きキットと、英国のストアの蓄電システムPlug-In Solar 2400です。
+- Renogyキット:欧州はプラグイン、米国はオフグリッド
+- 米国の800Wキットは充電コントローラー経由の直流出力、ドイツ向けキットはNEP製マイクロインバーターで交流を出力します。
+- Renogyの製品は市場ごとに異なります。ドイツのストアはモジュール、架台、NEP製800Wマイクロインバーターを組み合わせたRenogy x NEPのベランダキットを掲載しており、確認できた掲載の一つは開封品の810Wパネルセットです。英国のストアは2.4kWhのLiFePO4蓄電システムPlug-In Solar 2400を販売し、Renogyによると12kWhまで拡張できます。米国の800W・12Vキット(3.6kWhバッテリー付き、2026年8月時点で2,299.99ドル、販売店の価格は異なります)はコントローラー経由で蓄電池を充電し、系統連系マイクロインバーターは含みません。Prom
+- プラグイン製品はドイツと英国のストアに掲載されています。米国で確認できたのはオフグリッドキットのみです。
+- Renogyは国別ストアとAmazonやeBayなどの小売で販売しています。確認できたプラグイン製品はドイツと英国のストアにあります。英国の解説サイトによると、Plug-In Solar 2400のような蓄電システムは電気工事士による固定配線が必要で、自分で差し込むキットではありません。米国のオフグリッドキットは系統に接続しません。比較として、EcoFlowは[州別の一覧](/ja/balcony-solar/ecoflow-balcony-solar)でSTREAMのプラグイン設置先にユタ州とメリーランド州を挙げています。オフグリッドキットを別のインバーターで家庭の系統につなぐ場合は、先に地
+- Renogyはパネル、蓄電池、コントローラーを自社販売し、ドイツ向けキットはNEP製マイクロインバーターを使います。
+- ベランダ太陽光の供給網は、パネルメーカー、マイクロインバーター・蓄電池メーカー、両者を消費者向け製品にまとめるキット販売者の3層に分かれます。Renogyは自社のパネル、コントローラー、蓄電池を販売し、ドイツではNEPのマイクロインバーターとパネルを組み合わせるため、パネル層とキット層に位置します。Renogy自社設計の系統連系マイクロインバーターは確認していません。他の市場でRenogyパネルをAPsystems EZ1などの他社製インバーターと組み合わせるのはDIYであり、Renogyの製品ではありません。
+- RenogyのUL 3700の記載はなく、ドイツ向けキットのVDE-AR-N 4105証明書も確認していません。
+- UL 3700(米国のプラグイン太陽光規格)に準拠または認証と示されたRenogy製品は見つかりませんでした。ドイツ向けキットで重要なのは系統連系規則VDE-AR-N 4105で、Renogyの掲載ページではNEPインバーターの証明書を確認していません。購入前に販売者へ求めてください。英国の蓄電池についてはRenogyがG98準拠とENA登録を示していますが、登録簿は確認していません。
+- 系統接続、登録、認証の規則は国や電力会社で異なります。このプロフィールは法律や電気工事の助言ではありません。
+- RenogyはEcoFlowやAnker SOLIXのようなベランダ太陽光キットを販売していますか?
+- 一部の国では販売しています。ドイツのストアにはNEP製800Wマイクロインバーター付きキット、英国のストアにはPlug-In Solar 2400があります。米国では系統連系型キットは確認できず、オフグリッドのパネル、コントローラー、蓄電池のみです。
+- 米国でプラグイン型ベランダキットに最も近いRenogy製品は何ですか?
+- 800W・12Vキット(3.6kWhバッテリー付き、2026年8月時点で2,299.99ドル)です。800Wのパネルで3.6kWhの蓄電池を充電します。系統連系インバーターがないため、EcoFlow STREAM Ultraのようなプラグインキットの代わりにはなりません。
+- Renogyの機器はUL 3700認証を受けていますか?
+- UL 3700準拠または認証と示されたRenogy製品は見つかりませんでした。米国のオフグリッドキットは系統に逆潮流しません。ドイツや英国向け製品で関係する規則はUL 3700ではなくVDE-AR-N 4105とG98です。
+- 供給網でのRenogyの位置はEcoFlowやAnker SOLIXとどう違いますか?
+- EcoFlowとAnker SOLIXはマイクロインバーターと蓄電池を自社設計し、完成キットを販売します。Renogyは自社のパネル、コントローラー、蓄電池を販売し、ドイツ向けベランダキットはNEP製インバーターを使います。
+- Renogyはドイツでベランダ太陽光キットを販売していますか?
+- はい。ドイツのストアにはRenogy x NEPの800Wマイクロインバーター付きキットがあり、810Wパネルの開封品セットも掲載されています。在庫、同梱内容、VDE-AR-N 4105証明書は販売者に確認してください。PromptQuorumは試していません。
+- Renogy Plug-In Solar 2400は英国のコンセントに自分で差し込めますか?
+- そう考えないでください。英国の解説サイトは、この種の蓄電システムは電気工事士による固定配線が必要だとしています。RenogyはG98準拠とENA登録を示しています。英国の規則は当サイトの英国ガイドをご覧ください。
+- [ドイツのベランダ太陽光の規則](/ja/balcony-solar/balkonkraftwerk-germany-rules) — 出力上限と登録
+- [英国のプラグイン太陽光の規則](/ja/balcony-solar/plug-in-balcony-solar-uk-rules) — 認められる内容
+- [米国の州別の法律](/ja/balcony-solar/balcony-solar-legal-us-states) — プラグイン太陽光が合法な州
+- [EcoFlowのプロフィール](/ja/balcony-solar/ecoflow-balcony-solar) — 自社プラグイン機器を持つメーカー
+- [Renogyドイツ:Renogy x NEPキットの掲載](https://de.renogy.com/ovp-geoffnet-neu-renogy-x-nep-balkonkraftwerk-810w-monocristalline-solarmodul-mit-800w-mikrowechselrichter-und-halterung/) — 800Wマイクロインバーター付き開封品セット
+- [Renogy UK:Plug-In Solar 2400](https://uk.renogy.com/products/renogy-plug-in-solar-2400) — 製品ページ
+- [Renogy US:800W・12Vキット(3.6kWhバッテリー付き)](https://www.renogy.com/products/800w-12v-complete-solar-panel-kit-with-3-6kwh-battery) — 製品ページ
+- [SolarGridCheck:英国のプラグイン太陽光](https://solargridcheck.co.uk/plug-in-solar-panels-uk) — 英国の規則と蓄電システムの固定配線
+- [Renogy:本社所在地](https://www.renogy.com/pages/where-is-renogy-headquartered) — 企業FAQ
+- [CB Insights:Renogy](https://www.cbinsights.com/company/renogy/alternatives-competitors) — 第三者の企業データベース
+- Renogy在部分国家销售插电式阳台光伏产品，在另一些国家销售离网套件。其德国官网列有使用NEP 800W微型逆变器的套件，英国官网销售储能系统Plug-In Solar 2400。在美国我们未发现Renogy的并网套件：当地家用产品为离网组件、充电控制器和电池。该私营公司由物理学家Yi Li博士于2010年创立。
+- **Renogy是一家私营光伏硬件公司，2010年由Yi Li博士在美国创立，总部位于加利福尼亚州安大略市；是否销售插电式阳台套件取决于国家。** 德国官网列有配NEP 800W微型逆变器的套件，英国官网销售储能系统Plug-In Solar 2400。在美国我们未发现并网套件：最接近的是离网800W 12V套件(含3.6kWh电池，2026年8月美国官网售价2,299.99美元)。
+- 在德国，Renogy官网以Renogy x NEP名称列出阳台套件，配NEP 800W微型逆变器。PromptQuorum未测试过。
+- 在英国，Renogy销售Plug-In Solar 2400，一套2.4kWh储能系统；Renogy称其符合G98并已在ENA登记。
+- 在美国我们未发现Renogy并网套件；800W 12V套件(含3.6kWh电池，2,299.99美元，2026年8月)经充电控制器输出12V直流电。
+- 我们未发现标明符合UL 3700的Renogy产品，也未看到德国套件的VDE-AR-N 4105证书。
+- Renogy由物理学家Yi Li博士于2010年在美国创立，公司起步于路易斯安那州立大学的孵化园区。公司名称通常被解释为“Renewable Innovative Energy”的缩写。Renogy为私营企业，总部在加利福尼亚州安大略市；融资数据库记录了2022年的E轮融资，据称使其达到独角兽估值，但我们未用Renogy的声明核实。产品涵盖组件、控制器、电池和逆变器，主要面向房车、离网和DIY用户，德国和英国另有插电产品。
+- Renogy是2010年创立的美国私营光伏硬件公司，主要以离网部件闻名，在德国和英国也列有插电式产品。
+- Renogy主要生产房车和小屋用的组件、电池和控制器。德国和英国还有家用插电光伏产品；在美国我们未找到。
+- 多个来源报道了创立年份(2010年)和创始人(Yi Li博士)，但我们未在一手来源确认各产品线的发布日期。公司从在Amazon和eBay销售少量组件发展为丰富的离网产品线，数据库记录了2022年E轮融资。此后欧洲增加了插电产品：德国官网的NEP微型逆变器阳台套件和英国官网的储能系统Plug-In Solar 2400。
+- 美国800W套件经控制器输出直流电；德国套件使用NEP微型逆变器输出交流电。
+- Renogy的产品因市场而异。德国官网列有Renogy x NEP阳台套件，包含组件、支架和NEP 800W微型逆变器；我们找到的一条是开封的810W组件套装。英国官网销售2.4kWh磷酸铁锂储能系统Plug-In Solar 2400，Renogy称可扩展至12kWh。在美国，800W 12V套件(含3.6kWh电池，2026年8月售价2,299.99美元，各经销商价格不同)经控制器为电池组充电，不含并网微型逆变器。PromptQuorum未测试过这些产品。
+- Renogy通过各国官网及Amazon、eBay等零售商销售。我们找到的插电产品在德国和英国官网。一份英国指南称，Plug-In Solar 2400这类储能系统须由电工固定接线，并非自行插电的套件。美国的离网套件不并网；作为对比，EcoFlow在其[各州清单](/zh/balcony-solar/ecoflow-balcony-solar)中将犹他州和马里兰州列为STREAM即插即用安装地区。若要通过另购逆变器把离网套件接入家庭电网，请先查当地规定。
+- Renogy自行销售组件、电池和控制器；德国阳台套件使用NEP微型逆变器。
+- 阳台光伏供应链分三层：组件厂商、微型逆变器和电池厂商，以及把两者组合成消费品的套件销售商。Renogy销售自有组件、控制器和电池，并在德国把组件与NEP微型逆变器打包，因此处于组件层和套件层。我们未发现Renogy自研的并网微型逆变器。在其他市场，把Renogy组件与APsystems EZ1等第三方逆变器搭配属于DIY做法，并非Renogy的套装。
+- 未见Renogy的UL 3700说法；未看到德国套件的VDE-AR-N 4105证书。
+- 我们未发现标明符合或通过UL 3700(美国插电光伏标准)认证的Renogy产品。德国套件适用的并网规则是VDE-AR-N 4105，Renogy的商品页上我们未看到NEP逆变器证书，购买前请向卖家索取。英国电池方面，Renogy声明符合G98并在ENA登记；我们未核对登记记录。
+- 并网、登记和认证规则因国家和电网公司而异。本简介不构成法律或电气建议。
+- Renogy像EcoFlow或Anker SOLIX那样销售阳台光伏套件吗?
+- 部分国家有。德国官网列有配NEP 800W微型逆变器的套件，英国官网销售Plug-In Solar 2400。美国我们未发现并网套件，只有离网组件、控制器和电池。
+- 在美国，哪款Renogy产品最接近插电式阳台套件?
+- 800W 12V套件(含3.6kWh电池，2026年8月售价2,299.99美元)：800W组件为3.6kWh电池组充电。它没有并网微型逆变器，不能替代EcoFlow STREAM Ultra这类插电套件。
+- 我们未发现标明符合或通过UL 3700认证的Renogy产品。美国离网套件不向电网送电。德国或英国销售的产品适用VDE-AR-N 4105和G98，而非UL 3700。
+- 在供应链中，Renogy与EcoFlow或Anker SOLIX相比如何?
+- EcoFlow和Anker SOLIX自研微型逆变器和电池并销售整套产品。Renogy销售自有组件、控制器和电池；德国阳台套件使用NEP微型逆变器。
+- 是的。德国官网列有Renogy x NEP套件，配800W微型逆变器，其中一款为开封的810W组件套装。请向卖家确认库存、配件清单和VDE-AR-N 4105证书。PromptQuorum未测试过。
+- Renogy Plug-In Solar 2400能自己插到英国插座上吗?
+- 不要这样假设。英国指南称此类储能系统须由电工固定接线，尽管Renogy声明符合G98并在ENA登记。英国规则见我们的英国指南。
+- [德国阳台光伏规定](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 限值与登记
+- [英国插电光伏规定](/zh/balcony-solar/plug-in-balcony-solar-uk-rules) — 允许的范围
+- [美国各州法律](/zh/balcony-solar/balcony-solar-legal-us-states) — 哪些州允许插电光伏
+- [EcoFlow公司简介](/zh/balcony-solar/ecoflow-balcony-solar) — 拥有自研插电硬件的厂商
+- [Renogy德国：Renogy x NEP套件商品页](https://de.renogy.com/ovp-geoffnet-neu-renogy-x-nep-balkonkraftwerk-810w-monocristalline-solarmodul-mit-800w-mikrowechselrichter-und-halterung/) — 配800W微型逆变器的开封套装
+- [Renogy UK：Plug-In Solar 2400](https://uk.renogy.com/products/renogy-plug-in-solar-2400) — 产品页
+- [Renogy US：800W 12V套件(含3.6kWh电池)](https://www.renogy.com/products/800w-12v-complete-solar-panel-kit-with-3-6kwh-battery) — 产品页
+- [SolarGridCheck：英国插电光伏](https://solargridcheck.co.uk/plug-in-solar-panels-uk) — 英国规则与储能系统固定接线
+- [Renogy：公司总部](https://www.renogy.com/pages/where-is-renogy-headquartered) — 公司常见问题
+- [CB Insights：Renogy](https://www.cbinsights.com/company/renogy/alternatives-competitors) — 第三方企业数据库
+- Renogy vende energía solar de balcón enchufable en algunos países y kits aislados en otros. Su tienda alemana ofrece kits con un microinversor NEP de 800 W y su tienda británica el sistema de batería Plug-In Solar 2400. Para Estados Unidos no encontramos ningún kit de Renogy conectado a red: la ofer
+- **Renogy es una empresa privada de hardware solar fundada en 2010 en Estados Unidos por el Dr. Yi Li, con sede en Ontario, California; que venda un kit de balcón enchufable depende del país.** Su tienda alemana ofrece kits con microinversor NEP de 800 W y la británica el sistema de batería Plug-In S
+- En Alemania, la tienda online de Renogy ofrece kits de balcón con el nombre Renogy x NEP, con microinversor NEP de 800 W. PromptQuorum no los ha probado.
+- En el Reino Unido, Renogy vende el Plug-In Solar 2400, un sistema de batería de 2,4 kWh que, según Renogy, cumple G98 y está registrado en la ENA.
+- En Estados Unidos no encontramos ningún kit de Renogy conectado a red; el kit de 800 W y 12 V con batería de 3,6 kWh ($2,299.99, agosto de 2026) entrega 12 V de corriente continua mediante un controlador de carga.
+- No encontramos ningún producto de Renogy presentado como conforme con UL 3700 ni vimos un certificado VDE-AR-N 4105 de los kits alemanes.
+- Renogy fue fundada en 2010 en Estados Unidos por el Dr. Yi Li, un físico que inició la empresa en una incubadora de la Louisiana State University. El nombre suele describirse como una contracción de "Renewable Innovative Energy". Renogy es privada y tiene su sede en Ontario, California; las bases de
+- Renogy es una empresa privada estadounidense de hardware solar fundada en 2010, conocida sobre todo por componentes aislados, que también ofrece productos enchufables en Alemania y el Reino Unido.
+- Renogy fabrica sobre todo paneles, baterías y controladores para autocaravanas y cabañas. En Alemania y el Reino Unido también ofrece productos para solar enchufable en casa; en Estados Unidos no encontramos ninguno.
+- Varias fuentes recogen el año de fundación (2010) y el fundador (Dr. Yi Li), pero no confirmamos en una fuente primaria las fechas de lanzamiento de cada línea. La empresa pasó de vender unos pocos paneles en Amazon y eBay a un amplio catálogo aislado; las bases de datos registran una ronda Serie E 
+- Kits Renogy: enchufables o aislados
+- El kit estadounidense de 800 W entrega corriente continua mediante un controlador; los kits alemanes usan un microinversor NEP de corriente alterna.
+- La oferta de Renogy cambia según el mercado. La tienda alemana ofrece kits de balcón Renogy x NEP con módulos, soportes y microinversor NEP de 800 W; un anuncio que encontramos es un kit con embalaje abierto y 810 W en paneles. La tienda británica vende el Plug-In Solar 2400, un sistema de batería L
+- $2,299.99 (agosto de 2026)
+- Los productos enchufables están en las tiendas alemana y británica; para Estados Unidos solo encontramos kits aislados.
+- Renogy vende en sus tiendas por país y en minoristas como Amazon y eBay. Los productos enchufables que encontramos están en las tiendas alemana y británica. En Gran Bretaña, una guía británica indica que los sistemas de batería como el Plug-In Solar 2400 deben cablearse con un electricista, así que 
+- Renogy vende sus propios paneles, baterías y controladores; los kits alemanes usan un microinversor de NEP.
+- La cadena del solar de balcón tiene tres niveles: fabricantes de paneles, fabricantes de microinversores y baterías, y vendedores de kits que unen ambos en un producto de consumo. Renogy vende sus propios paneles, controladores y baterías, y en Alemania agrupa paneles con un microinversor NEP, lo qu
+- Sin mención de UL 3700 para Renogy; no vimos certificado VDE-AR-N 4105 de los kits alemanes.
+- No encontramos ningún producto de Renogy presentado como conforme o certificado UL 3700, la norma estadounidense para solar enchufable. Para los kits alemanes importa la norma de conexión VDE-AR-N 4105 y no vimos certificado del inversor NEP en los anuncios de Renogy: pídalo al vendedor antes de com
+- Las normas de conexión, registro y certificación varían según el país y la compañía eléctrica. Este perfil no es asesoramiento legal ni eléctrico.
+- En algunos países. Su tienda alemana ofrece kits con microinversor NEP de 800 W y la británica el Plug-In Solar 2400. Para Estados Unidos no encontramos ningún kit conectado a red, solo paneles, controladores y baterías aislados.
+- ¿Qué producto de Renogy en EE. UU. se acerca más a un kit de balcón enchufable?
+- El kit de 800 W y 12 V con batería de 3,6 kWh ($2,299.99 en agosto de 2026): 800 W de paneles cargan un banco de 3,6 kWh. No lleva microinversor de red, así que no sustituye a un kit enchufable como el EcoFlow STREAM Ultra.
+- No encontramos ningún producto de Renogy presentado como conforme o certificado UL 3700. Los kits aislados de EE. UU. no vierten a la red. En Alemania o el Reino Unido las normas relevantes son VDE-AR-N 4105 y G98, no UL 3700.
+- ¿Cómo se sitúa Renogy en la cadena frente a EcoFlow o Anker SOLIX?
+- EcoFlow y Anker SOLIX diseñan sus propios microinversores y baterías y venden kits completos. Renogy vende sus paneles, controladores y baterías; sus kits de balcón alemanes usan un microinversor de NEP.
+- ¿Vende Renogy un kit de balcón en Alemania?
+- Sí. La tienda alemana ofrece kits Renogy x NEP con microinversor de 800 W, incluido uno de embalaje abierto con 810 W en paneles. Compruebe existencias, contenido y certificado VDE-AR-N 4105 con el vendedor. PromptQuorum no los ha probado.
+- ¿Puedo enchufar yo mismo el Renogy Plug-In Solar 2400 en una toma británica?
+- No lo dé por hecho. Una guía británica indica que estos sistemas de batería deben cablearse con un electricista, aunque Renogy declare cumplimiento G98 y registro en la ENA. Las normas británicas están en nuestra guía del Reino Unido.
+- [Normas de kits de balcón en Alemania](/es/balcony-solar/balkonkraftwerk-germany-rules) — límites y registro
+- [Normas de solar enchufable en el Reino Unido](/es/balcony-solar/plug-in-balcony-solar-uk-rules) — qué está permitido
+- [Leyes de EE. UU. por estado](/es/balcony-solar/balcony-solar-legal-us-states) — dónde es legal el solar enchufable
+- [Perfil de EcoFlow](/es/balcony-solar/ecoflow-balcony-solar) — un fabricante con hardware enchufable propio
+- [Renogy Alemania: anuncio del kit Renogy x NEP](https://de.renogy.com/ovp-geoffnet-neu-renogy-x-nep-balkonkraftwerk-810w-monocristalline-solarmodul-mit-800w-mikrowechselrichter-und-halterung/) — kit con embalaje abierto y microinversor de 800 W
+- [Renogy UK: Plug-In Solar 2400](https://uk.renogy.com/products/renogy-plug-in-solar-2400) — página del producto
+- [Renogy EE. UU.: kit de 800 W y 12 V con batería de 3,6 kWh](https://www.renogy.com/products/800w-12v-complete-solar-panel-kit-with-3-6kwh-battery) — página del producto
+- [SolarGridCheck: solar enchufable en el Reino Unido](https://solargridcheck.co.uk/plug-in-solar-panels-uk) — normas británicas y cableado de baterías
+- [Renogy: sede de la empresa](https://www.renogy.com/pages/where-is-renogy-headquartered) — preguntas frecuentes de la empresa
+- [CB Insights: Renogy](https://www.cbinsights.com/company/renogy/alternatives-competitors) — base de datos de empresas de terceros
+- A Renogy vende energia solar de sacada plug-in em alguns países e kits off-grid em outros. A loja alemã oferece kits com um microinversor NEP de 800 W e a loja britânica o sistema de bateria Plug-In Solar 2400. Para os Estados Unidos não encontramos nenhum kit Renogy conectado à rede: a oferta domés
+- **A Renogy é uma empresa de capital fechado de hardware solar, fundada em 2010 nos Estados Unidos pelo Dr. Yi Li e sediada em Ontario, Califórnia; a venda de um kit de sacada plug-in depende do país.** A loja alemã oferece kits com microinversor NEP de 800 W e a britânica o sistema de bateria Plug-I
+- Na Alemanha, a loja online da Renogy oferece kits de sacada com o nome Renogy x NEP, com microinversor NEP de 800 W. A PromptQuorum não os testou.
+- No Reino Unido, a Renogy vende o Plug-In Solar 2400, um sistema de bateria de 2,4 kWh que, segundo a Renogy, atende à G98 e está registrado na ENA.
+- Nos Estados Unidos não encontramos kit Renogy conectado à rede; o kit de 800 W 12 V com bateria de 3,6 kWh ($2,299.99, agosto de 2026) fornece 12 V em corrente contínua por um controlador de carga.
+- Não encontramos produto Renogy apresentado como conforme à UL 3700, nem vimos certificado VDE-AR-N 4105 dos kits alemães.
+- A Renogy foi fundada em 2010 nos Estados Unidos pelo Dr. Yi Li, um físico que começou a empresa em uma incubadora da Louisiana State University. O nome costuma ser descrito como contração de "Renewable Innovative Energy". A Renogy é de capital fechado e sediada em Ontario, Califórnia; bases de finan
+- A Renogy é uma empresa americana de capital fechado de hardware solar, fundada em 2010, conhecida sobretudo por componentes off-grid, que também oferece produtos plug-in na Alemanha e no Reino Unido.
+- A Renogy fabrica principalmente painéis, baterias e controladores para motorhomes e cabanas. Na Alemanha e no Reino Unido também oferece produtos para energia solar plug-in em casa; nos Estados Unidos não encontramos nenhum.
+- Várias fontes relatam o ano de fundação (2010) e o fundador (Dr. Yi Li), mas não confirmamos em fonte primária as datas de lançamento de cada linha. A empresa passou de vender poucos painéis na Amazon e no eBay a um amplo catálogo off-grid; bases de dados registram uma rodada Série E em 2022. Na Eur
+- Kits Renogy: plug-in ou off-grid
+- O kit americano de 800 W entrega corrente contínua por um controlador; os kits alemães usam um microinversor NEP de corrente alternada.
+- A oferta da Renogy muda conforme o mercado. A loja alemã oferece kits de sacada Renogy x NEP com módulos, suportes e microinversor NEP de 800 W; um anúncio que encontramos é um kit com embalagem aberta e 810 W em painéis. A loja britânica vende o Plug-In Solar 2400, um sistema de bateria LiFePO4 de 
+- $2,299.99 (agosto de 2026)
+- O que a Renogy vende e onde
+- Produtos plug-in aparecem nas lojas alemã e britânica; para os Estados Unidos achamos apenas kits off-grid.
+- A Renogy vende pelas lojas de cada país e por varejistas como Amazon e eBay. Os produtos plug-in que encontramos estão nas lojas alemã e britânica. Na Grã-Bretanha, um guia britânico informa que sistemas de bateria como o Plug-In Solar 2400 precisam ser instalados com fiação fixa por um eletricista,
+- A Renogy vende os próprios painéis, baterias e controladores; os kits alemães usam um microinversor da NEP.
+- A cadeia da energia solar de sacada tem três camadas: fabricantes de painéis, fabricantes de microinversores e baterias e vendedores de kits que unem os dois em um produto de consumo. A Renogy vende os próprios painéis, controladores e baterias e, na Alemanha, combina painéis com um microinversor NE
+- Nenhuma menção à UL 3700 para a Renogy; não vimos certificado VDE-AR-N 4105 dos kits alemães.
+- Não encontramos produto Renogy apresentado como conforme ou certificado pela UL 3700, a norma americana para solar plug-in. Nos kits alemães, a regra de conexão que importa é a VDE-AR-N 4105, e não vimos certificado do inversor NEP nos anúncios da Renogy: peça ao vendedor antes de comprar. Para a ba
+- Regras de conexão, cadastro e certificação variam conforme o país e a distribuidora. Este perfil não é aconselhamento jurídico nem elétrico.
+- A Renogy vende um kit solar de sacada como o da EcoFlow ou da Anker SOLIX?
+- Em alguns países. A loja alemã oferece kits com microinversor NEP de 800 W e a britânica o Plug-In Solar 2400. Para os Estados Unidos não encontramos kit conectado à rede, apenas painéis, controladores e baterias off-grid.
+- Qual produto da Renogy nos EUA mais se aproxima de um kit de sacada plug-in?
+- O kit de 800 W 12 V com bateria de 3,6 kWh ($2,299.99 em agosto de 2026): 800 W em painéis carregam um banco de 3,6 kWh. Sem microinversor de rede, não substitui um kit plug-in como o EcoFlow STREAM Ultra.
+- Não encontramos produto Renogy apresentado como conforme ou certificado pela UL 3700. Os kits off-grid dos EUA não injetam na rede. Na Alemanha ou no Reino Unido, as regras relevantes são VDE-AR-N 4105 e G98, não a UL 3700.
+- Como a Renogy se posiciona na cadeia frente à EcoFlow ou à Anker SOLIX?
+- EcoFlow e Anker SOLIX projetam os próprios microinversores e baterias e vendem kits prontos. A Renogy vende seus painéis, controladores e baterias; os kits de sacada alemães usam um microinversor da NEP.
+- A Renogy vende um kit de sacada na Alemanha?
+- Sim. A loja alemã oferece kits Renogy x NEP com microinversor de 800 W, incluindo um de embalagem aberta com 810 W em painéis. Confirme estoque, itens inclusos e certificado VDE-AR-N 4105 com o vendedor. A PromptQuorum não os testou.
+- Posso ligar eu mesmo o Renogy Plug-In Solar 2400 em uma tomada britânica?
+- Não presuma isso. Um guia britânico informa que esses sistemas de bateria precisam de fiação fixa feita por eletricista, mesmo com a Renogy declarando conformidade G98 e registro na ENA. As regras britânicas estão no nosso guia do Reino Unido.
+- [Regras de kits de sacada na Alemanha](/pt/balcony-solar/balkonkraftwerk-germany-rules) — limites e cadastro
+- [Regras de solar plug-in no Reino Unido](/pt/balcony-solar/plug-in-balcony-solar-uk-rules) — o que é permitido
+- [Leis dos EUA por estado](/pt/balcony-solar/balcony-solar-legal-us-states) — onde a solar plug-in é legal
+- [Perfil da EcoFlow](/pt/balcony-solar/ecoflow-balcony-solar) — fabricante com hardware plug-in próprio
+- [Renogy Alemanha: anúncio do kit Renogy x NEP](https://de.renogy.com/ovp-geoffnet-neu-renogy-x-nep-balkonkraftwerk-810w-monocristalline-solarmodul-mit-800w-mikrowechselrichter-und-halterung/) — kit com embalagem aberta e microinversor de 800 W
+- [Renogy UK: Plug-In Solar 2400](https://uk.renogy.com/products/renogy-plug-in-solar-2400) — página do produto
+- [Renogy EUA: kit de 800 W 12 V com bateria de 3,6 kWh](https://www.renogy.com/products/800w-12v-complete-solar-panel-kit-with-3-6kwh-battery) — página do produto
+- [SolarGridCheck: solar plug-in no Reino Unido](https://solargridcheck.co.uk/plug-in-solar-panels-uk) — regras britânicas e fiação de baterias
+- [Renogy: sede da empresa](https://www.renogy.com/pages/where-is-renogy-headquartered) — perguntas frequentes da empresa
+- [CB Insights: Renogy](https://www.cbinsights.com/company/renogy/alternatives-competitors) — base de dados de empresas de terceiros
+- تبيع Renogy منتجات الطاقة الشمسية للشرفات القابلة للتوصيل في بعض الدول، وأنظمة خارج الشبكة في دول أخرى. يعرض متجرها الألماني أطقماً بمحوّل NEP دقيق بقدرة 800 واط، ويبيع متجرها البريطاني نظام البطارية Plug-In Solar 2400. ولم نجد في الولايات المتحدة أي طقم من Renogy متصل بالشبكة: العرض المنزلي هناك أل
+- **Renogy شركة خاصة لمعدات الطاقة الشمسية أسسها Dr. Yi Li في الولايات المتحدة عام 2010، ومقرها أونتاريو في كاليفورنيا؛ وبيعها طقم شرفة قابلاً للتوصيل يختلف حسب الدولة.** يعرض المتجر الألماني أطقماً بمحوّل NEP دقيق بقدرة 800 واط، ويبيع البريطاني نظام البطارية Plug-In Solar 2400. ولم نجد في الولايات ال
+- في ألمانيا يعرض متجر Renogy أطقم شرفة باسم Renogy x NEP بمحوّل NEP دقيق بقدرة 800 واط. لم تختبرها PromptQuorum.
+- في المملكة المتحدة تبيع Renogy نظام Plug-In Solar 2400، وهو نظام بطارية بسعة 2.4 كيلوواط ساعة تقول Renogy إنه يستوفي G98 ومسجل لدى ENA.
+- لم نجد في الولايات المتحدة طقماً من Renogy متصلاً بالشبكة؛ طقم 800 واط و12 فولت مع بطارية 3.6 كيلوواط ساعة (2,299.99 دولاراً، أغسطس 2026) يعطي تياراً مستمراً 12 فولت عبر منظم شحن.
+- لم نجد منتجاً من Renogy موصوفاً بأنه متوافق مع UL 3700، ولم نر شهادة VDE-AR-N 4105 للأطقم الألمانية.
+- أسس Dr. Yi Li، وهو فيزيائي، شركة Renogy عام 2010 في الولايات المتحدة، وبدأها في حاضنة أعمال تابعة لجامعة ولاية لويزيانا. ويوصف الاسم عادة بأنه اختصار لعبارة "Renewable Innovative Energy". الشركة خاصة ومقرها أونتاريو في كاليفورنيا؛ وتسجل قواعد بيانات التمويل جولة Series E عام 2022 قيل إنها أوصلتها إل
+- Renogy شركة أمريكية خاصة لمعدات الطاقة الشمسية تأسست عام 2010، تُعرف أساساً بمكونات خارج الشبكة، وتعرض أيضاً منتجات قابلة للتوصيل في ألمانيا والمملكة المتحدة.
+- تصنع Renogy أساساً ألواحاً وبطاريات ومنظمات لعربات السفر والأكواخ. وفي ألمانيا وبريطانيا تقدم أيضاً منتجات للطاقة الشمسية المنزلية القابلة للتوصيل؛ ولم نجد مثلها في الولايات المتحدة.
+- تذكر عدة مصادر سنة التأسيس (2010) والمؤسس (Dr. Yi Li)، لكننا لم نؤكد من مصدر أولي تواريخ إطلاق خطوط المنتجات. نمت الشركة من بيع عدد محدود من الألواح على Amazon وeBay إلى كتالوج واسع خارج الشبكة، وتسجل قواعد البيانات جولة Series E عام 2022. ثم جاءت في أوروبا منتجات قابلة للتوصيل: أطقم شرفة بمحولات NE
+- أطقم Renogy: توصيل أو خارج الشبكة
+- الطقم الأمريكي 800 واط يعطي تياراً مستمراً عبر منظم شحن؛ والأطقم الألمانية تستخدم محوّل NEP يعطي تياراً متردداً.
+- تختلف منتجات Renogy حسب السوق. يعرض المتجر الألماني أطقم شرفة Renogy x NEP تضم ألواحاً وحوامل ومحوّل NEP دقيقاً بقدرة 800 واط؛ وأحد العروض التي وجدناها طقم بعبوة مفتوحة بألواح 810 واط. ويبيع المتجر البريطاني نظام Plug-In Solar 2400 ببطارية LiFePO4 سعة 2.4 كيلوواط ساعة، وتقول Renogy إنه قابل للتوسيع 
+- 2,299.99 دولاراً (أغسطس 2026)
+- المنتجات القابلة للتوصيل في المتجرين الألماني والبريطاني؛ وفي الولايات المتحدة لم نجد سوى أطقم خارج الشبكة.
+- تبيع Renogy عبر متاجرها في كل دولة وعبر تجار مثل Amazon وeBay. المنتجات القابلة للتوصيل التي وجدناها في المتجرين الألماني والبريطاني. وفي بريطانيا يذكر دليل بريطاني أن أنظمة البطاريات مثل Plug-In Solar 2400 يجب أن يوصلها كهربائي بأسلاك ثابتة، فليست طقماً توصله بنفسك. أما أطقم الولايات المتحدة خارج ا
+- تبيع Renogy ألواحها وبطارياتها ومنظماتها بنفسها؛ وتستخدم الأطقم الألمانية محوّلاً دقيقاً من NEP.
+- تنقسم سلسلة توريد الطاقة الشمسية للشرفات إلى ثلاث طبقات: صانعو الألواح، وصانعو المحولات الدقيقة والبطاريات، وبائعو الأطقم الذين يجمعونهما في منتج للمستهلك. تبيع Renogy ألواحها ومنظماتها وبطارياتها، وتجمع في ألمانيا الألواح مع محوّل NEP، فتقع في طبقتي الألواح والأطقم. ولم نجد محوّلاً دقيقاً للشبكة من
+- لا ذكر لـ UL 3700 لدى Renogy؛ ولم نر شهادة VDE-AR-N 4105 للأطقم الألمانية.
+- لم نجد منتجاً من Renogy موصوفاً بأنه متوافق أو معتمد وفق UL 3700، المعيار الأمريكي للطاقة الشمسية القابلة للتوصيل. وللأطقم الألمانية قاعدة الربط المهمة هي VDE-AR-N 4105، ولم نر في عروض Renogy شهادة لمحوّل NEP: اطلبها من البائع قبل الشراء. وللبطارية البريطانية تعلن Renogy التوافق مع G98 والتسجيل لدى 
+- تختلف قواعد الربط بالشبكة والتسجيل والشهادات حسب الدولة وشركة الكهرباء. هذا الملف ليس استشارة قانونية أو كهربائية.
+- هل تبيع Renogy طقماً شمسياً للشرفة مثل EcoFlow أو Anker SOLIX؟
+- في بعض الدول. يعرض المتجر الألماني أطقماً بمحوّل NEP بقدرة 800 واط، ويبيع البريطاني Plug-In Solar 2400. ولم نجد في الولايات المتحدة طقماً متصلاً بالشبكة، بل ألواحاً ومنظمات وبطاريات خارج الشبكة.
+- ما أقرب منتج من Renogy في الولايات المتحدة إلى طقم شرفة قابل للتوصيل؟
+- طقم 800 واط و12 فولت مع بطارية 3.6 كيلوواط ساعة (2,299.99 دولاراً في أغسطس 2026): ألواح 800 واط تشحن بطارية 3.6 كيلوواط ساعة. ليس فيه محوّل للشبكة، فلا يغني عن طقم قابل للتوصيل مثل EcoFlow STREAM Ultra.
+- هل معدات Renogy معتمدة وفق UL 3700؟
+- لم نجد منتجاً من Renogy موصوفاً بأنه متوافق أو معتمد وفق UL 3700. أطقم الولايات المتحدة خارج الشبكة لا تغذي الشبكة. وفي ألمانيا أو بريطانيا القواعد المعنية هي VDE-AR-N 4105 وG98 لا UL 3700.
+- كيف يقارن موقع Renogy في سلسلة التوريد بـ EcoFlow أو Anker SOLIX؟
+- تصمم EcoFlow وAnker SOLIX محولاتها الدقيقة وبطارياتها وتبيع أطقماً كاملة. تبيع Renogy ألواحها ومنظماتها وبطارياتها؛ وتستخدم أطقم الشرفة الألمانية محوّلاً من NEP.
+- هل تبيع Renogy طقم شرفة في ألمانيا؟
+- نعم. يعرض المتجر الألماني أطقم Renogy x NEP بمحوّل دقيق 800 واط، منها طقم بعبوة مفتوحة بألواح 810 واط. تحقق من التوفر والمحتويات وشهادة VDE-AR-N 4105 مع البائع. لم تختبرها PromptQuorum.
+- هل يمكنني توصيل Renogy Plug-In Solar 2400 بمقبس بريطاني بنفسي؟
+- لا تفترض ذلك. يذكر دليل بريطاني أن أنظمة البطاريات هذه يجب أن يوصلها كهربائي بأسلاك ثابتة، رغم إعلان Renogy التوافق مع G98 والتسجيل لدى ENA. قواعد بريطانيا مشروحة في دليلنا للمملكة المتحدة.
+- [قواعد طاقة الشرفات في ألمانيا](/ar/balcony-solar/balkonkraftwerk-germany-rules) — الحدود والتسجيل
+- [قواعد الطاقة القابلة للتوصيل في بريطانيا](/ar/balcony-solar/plug-in-balcony-solar-uk-rules) — ما المسموح
+- [قوانين الولايات الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states) — أين الطاقة القابلة للتوصيل قانونية
+- [ملف EcoFlow](/ar/balcony-solar/ecoflow-balcony-solar) — صانع له معدات قابلة للتوصيل خاصة به
+- [Renogy ألمانيا: عرض طقم Renogy x NEP](https://de.renogy.com/ovp-geoffnet-neu-renogy-x-nep-balkonkraftwerk-810w-monocristalline-solarmodul-mit-800w-mikrowechselrichter-und-halterung/) — طقم بعبوة مفتوحة بمحوّل دقيق 800 واط
+- [Renogy UK: Plug-In Solar 2400](https://uk.renogy.com/products/renogy-plug-in-solar-2400) — صفحة المنتج
+- [Renogy US: طقم 800 واط و12 فولت مع بطارية 3.6 كيلوواط ساعة](https://www.renogy.com/products/800w-12v-complete-solar-panel-kit-with-3-6kwh-battery) — صفحة المنتج
+- [SolarGridCheck: الطاقة القابلة للتوصيل في بريطانيا](https://solargridcheck.co.uk/plug-in-solar-panels-uk) — قواعد بريطانيا والتوصيل الثابت للبطاريات
+- [Renogy: مقر الشركة](https://www.renogy.com/pages/where-is-renogy-headquartered) — الأسئلة الشائعة للشركة
+- [CB Insights: Renogy](https://www.cbinsights.com/company/renogy/alternatives-competitors) — قاعدة بيانات شركات من طرف ثالث
+- Renogy는 일부 국가에서는 플러그인형 발코니 태양광 제품을, 다른 국가에서는 오프그리드 키트를 판매합니다. 독일 공식몰에는 NEP 800W 마이크로인버터를 사용하는 키트가, 영국 공식몰에는 배터리 시스템 Plug-In Solar 2400이 올라와 있습니다. 미국에서는 계통 연계형 Renogy 키트를 찾지 못했으며, 가정용 제품은 오프그리드 패널, 충전 컨트롤러, 배터리입니다. 이 비상장 기업은 2010년 물리학자 Yi Li 박사가 설립했습니다.
+- **Renogy는 2010년 Yi Li 박사가 미국에서 설립한 비상장 태양광 하드웨어 기업으로 본사는 캘리포니아주 온타리오에 있으며, 플러그인 발코니 키트 판매 여부는 국가마다 다릅니다.** 독일몰에는 NEP 800W 마이크로인버터 키트가, 영국몰에는 배터리 시스템 Plug-In Solar 2400이 있습니다. 미국에서는 계통 연계 키트를 찾지 못했으며, 가장 가까운 제품은 오프그리드 800W 12V 키트(3.6kWh 배터리 포함, 2026년 8월 미국 공식몰 2,299.99달러)입니다.
+- 독일에서는 Renogy 공식몰이 Renogy x NEP 이름의 발코니 키트(NEP 800W 마이크로인버터 포함)를 게시합니다. PromptQuorum은 테스트하지 않았습니다.
+- 영국에서는 2.4kWh 배터리 시스템 Plug-In Solar 2400을 판매하며, Renogy는 G98을 충족하고 ENA에 등록되었다고 밝힙니다.
+- 미국에서는 계통 연계형 Renogy 키트를 찾지 못했습니다. 800W 12V 키트(3.6kWh 배터리 포함, 2,299.99달러, 2026년 8월)는 충전 컨트롤러를 거쳐 12V 직류를 공급합니다.
+- UL 3700 적합이라고 명시된 Renogy 제품을 찾지 못했고, 독일 키트의 VDE-AR-N 4105 인증서도 확인하지 못했습니다.
+- Renogy는 2010년 물리학자 Yi Li 박사가 루이지애나 주립대학교 인큐베이터 단지에서 미국에 설립했습니다. 회사명은 흔히 "Renewable Innovative Energy"의 축약형으로 설명됩니다. 비상장 기업이며 본사는 캘리포니아주 온타리오에 있습니다. 투자 데이터베이스에는 2022년 시리즈E가 기록되어 있고 유니콘 평가에 도달했다고 알려졌으나 Renogy 발표로 확인하지는 않았습니다. 제품은 주로 RV, 오프그리드, DIY용 패널, 컨트롤러, 배터리, 인버터이며 독일과 영국에는 플러그인 제품도 있습니다.
+- Renogy는 2010년 설립된 미국의 비상장 태양광 하드웨어 기업으로, 주로 오프그리드 부품으로 알려져 있으며 독일과 영국에서는 플러그인 제품도 게시합니다.
+- Renogy는 주로 RV와 오두막용 패널, 배터리, 컨트롤러를 만듭니다. 독일과 영국에는 가정용 플러그인 태양광 제품도 있지만 미국에서는 찾지 못했습니다.
+- 설립 연도(2010년)와 창업자(Yi Li 박사)는 여러 자료가 전하지만 제품 라인별 출시일은 1차 자료로 확인하지 않았습니다. 회사는 Amazon과 eBay의 소수 패널 판매에서 폭넓은 오프그리드 카탈로그로 성장했고 데이터베이스에는 2022년 시리즈E가 기록되어 있습니다. 이후 유럽에 플러그인 제품이 추가되었습니다. 독일몰의 NEP 마이크로인버터 발코니 키트와 영국몰의 배터리 시스템 Plug-In Solar 2400입니다.
+- Renogy 키트: 유럽은 플러그인, 미국은 오프그리드
+- 미국 800W 키트는 컨트롤러를 거친 직류를, 독일 키트는 NEP 마이크로인버터의 교류를 공급합니다.
+- Renogy 제품은 시장마다 다릅니다. 독일몰은 모듈, 거치대, NEP 800W 마이크로인버터를 묶은 Renogy x NEP 발코니 키트를 게시하며, 확인한 게시물 하나는 개봉품 810W 패널 세트입니다. 영국몰은 2.4kWh LiFePO4 배터리 시스템 Plug-In Solar 2400을 판매하고, Renogy에 따르면 12kWh까지 확장됩니다. 미국의 800W 12V 키트(3.6kWh 배터리 포함, 2026년 8월 2,299.99달러, 판매처별 가격 상이)는 컨트롤러로 배터리를 충전하며 계통 연계 마이크로인버터가 없습니다. Pr
+- 플러그인 제품은 독일과 영국 공식몰에 있고, 미국에서는 오프그리드 키트만 확인했습니다.
+- Renogy는 국가별 공식몰과 Amazon, eBay 같은 소매점을 통해 판매합니다. 확인한 플러그인 제품은 독일과 영국몰에 있습니다. 영국의 한 안내 사이트는 Plug-In Solar 2400 같은 배터리 시스템은 전기 기술자가 고정 배선해야 한다고 설명하므로 직접 꽂는 키트가 아닙니다. 미국의 오프그리드 키트는 계통에 연결되지 않습니다. 비교하면 EcoFlow는 [주별 목록](/ko/balcony-solar/ecoflow-balcony-solar)에서 STREAM 플러그 앤 플레이 설치 지역으로 유타와 메릴랜드를 제시합니다. 별
+- Renogy는 패널, 배터리, 컨트롤러를 직접 판매하며 독일 발코니 키트는 NEP 마이크로인버터를 사용합니다.
+- 발코니 태양광 공급망은 패널 제조사, 마이크로인버터·배터리 제조사, 둘을 소비자 제품으로 묶는 키트 판매사의 세 단계입니다. Renogy는 자체 패널, 컨트롤러, 배터리를 판매하고 독일에서는 패널을 NEP 마이크로인버터와 묶으므로 패널과 키트 단계에 있습니다. Renogy가 직접 설계한 계통 연계 마이크로인버터는 찾지 못했습니다. 다른 시장에서 Renogy 패널을 APsystems EZ1 같은 타사 인버터와 조합하는 것은 DIY 방식이며 Renogy 패키지가 아닙니다.
+- Renogy의 UL 3700 표기는 없으며 독일 키트의 VDE-AR-N 4105 인증서는 확인하지 못했습니다.
+- UL 3700(미국 플러그인 태양광 표준) 적합 또는 인증이라고 명시된 Renogy 제품을 찾지 못했습니다. 독일 키트에는 계통 연계 규정 VDE-AR-N 4105가 중요한데 Renogy 게시물에서 NEP 인버터 인증서를 확인하지 못했으므로 구매 전 판매자에게 요청하십시오. 영국 배터리에 대해 Renogy는 G98 적합과 ENA 등록을 밝히지만 등록부는 확인하지 않았습니다.
+- 계통 연결, 등록, 인증 규정은 국가와 전력회사에 따라 다릅니다. 이 프로필은 법률 또는 전기 자문이 아닙니다.
+- 일부 국가에서 판매합니다. 독일몰에는 NEP 800W 마이크로인버터 키트가, 영국몰에는 Plug-In Solar 2400이 있습니다. 미국에서는 계통 연계 키트를 찾지 못했고 오프그리드 패널, 컨트롤러, 배터리만 있습니다.
+- 미국에서 플러그인 발코니 키트에 가장 가까운 Renogy 제품은 무엇인가요?
+- 800W 12V 키트(3.6kWh 배터리 포함, 2026년 8월 2,299.99달러)입니다. 800W 패널이 3.6kWh 배터리를 충전합니다. 계통 연계 마이크로인버터가 없어 EcoFlow STREAM Ultra 같은 플러그인 키트를 대신하지 못합니다.
+- Renogy 하드웨어는 UL 3700 인증을 받았나요?
+- UL 3700 적합 또는 인증이라고 명시된 Renogy 제품을 찾지 못했습니다. 미국 오프그리드 키트는 계통에 전력을 보내지 않습니다. 독일이나 영국 제품에는 UL 3700이 아니라 VDE-AR-N 4105와 G98이 해당합니다.
+- 공급망에서 Renogy의 위치는 EcoFlow나 Anker SOLIX와 어떻게 다른가요?
+- EcoFlow와 Anker SOLIX는 마이크로인버터와 배터리를 자체 설계해 완제품 키트를 판매합니다. Renogy는 자체 패널, 컨트롤러, 배터리를 판매하며 독일 발코니 키트는 NEP 인버터를 사용합니다.
+- Renogy는 독일에서 발코니 태양광 키트를 판매하나요?
+- 네. 독일 공식몰에는 800W 마이크로인버터가 포함된 Renogy x NEP 키트가 있으며 810W 패널 개봉품 세트도 있습니다. 재고, 구성품, VDE-AR-N 4105 인증서를 판매자에게 확인하십시오. PromptQuorum은 테스트하지 않았습니다.
+- Renogy Plug-In Solar 2400을 영국 콘센트에 직접 꽂을 수 있나요?
+- 그렇게 가정하지 마십시오. 영국 안내 사이트는 이런 배터리 시스템은 전기 기술자의 고정 배선이 필요하다고 설명합니다. Renogy는 G98 적합과 ENA 등록을 밝힙니다. 영국 규정은 저희 영국 가이드를 참고하십시오.
+- [독일 발코니 태양광 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 출력 제한과 등록
+- [영국 플러그인 태양광 규정](/ko/balcony-solar/plug-in-balcony-solar-uk-rules) — 허용 범위
+- [미국 주별 법률](/ko/balcony-solar/balcony-solar-legal-us-states) — 플러그인 태양광이 합법인 곳
+- [EcoFlow 기업 프로필](/ko/balcony-solar/ecoflow-balcony-solar) — 자체 플러그인 하드웨어를 가진 제조사
+- [Renogy 독일: Renogy x NEP 키트 게시물](https://de.renogy.com/ovp-geoffnet-neu-renogy-x-nep-balkonkraftwerk-810w-monocristalline-solarmodul-mit-800w-mikrowechselrichter-und-halterung/) — 800W 마이크로인버터 개봉품 세트
+- [Renogy UK: Plug-In Solar 2400](https://uk.renogy.com/products/renogy-plug-in-solar-2400) — 제품 페이지
+- [Renogy US: 800W 12V 키트(3.6kWh 배터리 포함)](https://www.renogy.com/products/800w-12v-complete-solar-panel-kit-with-3-6kwh-battery) — 제품 페이지
+- [SolarGridCheck: 영국 플러그인 태양광](https://solargridcheck.co.uk/plug-in-solar-panels-uk) — 영국 규정과 배터리 고정 배선
+- [Renogy: 본사 위치](https://www.renogy.com/pages/where-is-renogy-headquartered) — 회사 FAQ
+- [CB Insights: Renogy](https://www.cbinsights.com/company/renogy/alternatives-competitors) — 제3자 기업 데이터베이스
