@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'Apache 2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // Python RAG/search framework, no inference engine of its own — hardware floor is entirely the connected model backend's, no fixed minimum at haystack.deepset.ai docs, checked 2026-09-13
-  stars: 26415,
+  stars: 27215,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['build', 'docs'],
@@ -34,13 +34,13 @@ export const app: ToolRecord = {
     ko: 'deepset의 검색 및 RAG 프레임워크',
   },
   reviewSlug: 'haystack-deepset-rag-framework-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  pqReview: { date: '2026-09-25', version: '3.2.0', versionSourceUrl: 'https://github.com/deepset-ai/haystack/releases/tag/v3.2.0' },
+  pqReview: { date: '2026-12-13', version: '3.6.0', versionSourceUrl: 'https://github.com/deepset-ai/haystack/releases/tag/v3.6.0' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-25; a missing key = not stated there, never false.
   // visualBuilder false for the OSS framework itself — the drag-and-drop builder is deepset Studio, a separate deepset product, not the haystack repo.
   // multiVector confirmed via the Document Store integrations (Elasticsearch, OpenSearch, Qdrant, Weaviate, Milvus, Chroma, LanceDB, Pinecone, pgvector, MongoDB, Neo4j, ...): https://docs.haystack.deepset.ai/docs/choosing-a-document-store
   // apiServer confirmed via Hayhooks, deepset-ai's own tool for deploying Haystack pipelines as local REST APIs: https://github.com/deepset-ai/hayhooks
   compare: { visualBuilder: false, localLlm: true, agents: true, multiVector: true, dockerDeploy: true, apiServer: true },
-  lastVerifiedDate: '2026-09-25',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-12-11', // GitHub API (latest release or push, whichever is newer), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/deepset-ai/haystack',
 }
