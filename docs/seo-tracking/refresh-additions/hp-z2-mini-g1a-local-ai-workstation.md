@@ -1,0 +1,519 @@
+
+## 2026-12-13 (vs origin/main)
+- The HP Z2 Mini G1a is a roughly 3-litre workstation with an AMD Ryzen AI Max+ PRO 395 and up to 128 GB of soldered LPDDR5X memory, of which HP says up to 96 GB can be assigned to the GPU. It is HP\'s workstation-line machine on the Strix Halo platform, using the PRO variant of the Ryzen AI Max+ 395 
+- HP Z2 Mini G1a for local AI: specs, 128 GB listings from $5,144 to $6,652, independent LLM results and the G3a successor.
+- **The HP Z2 Mini G1a is a compact Ryzen AI Max+ PRO 395 workstation with up to 128 GB of unified memory, aimed at buyers who want HP\'s workstation line.** Its decisive caveat is price: Staples and Quill listed 128 GB models at $5,144 to $6,652 on December 13, 2026.
+- It can load 100B-class models: on GPT-OSS 120B in LM Studio, StorageReview reported roughly 40 tokens per second and HotHardware roughly 24. Both tested the Ryzen AI Max+ PRO 395, the PRO variant of the chip used in other Strix Halo machines, so the case for this model is HP\'s workstation line and 
+- About 24 to 40 tok/s on GPT-OSS 120B (two reviews)
+- Staples and Quill: $5,144 to $6,652 (128 GB, December 13, 2026)
+- HP Z2 Mini G3a: The Announced Successor
+- Evidence: on GPT-OSS 120B, StorageReview measured about 40 tokens per second and HotHardware about 24.
+- Price: Staples and Quill listed 128 GB models at $5,144 to $6,652 on December 13, 2026; see the price table.
+- Limits: memory is not upgradable, and Notebookcheck measured up to 70 dB(A) in performance mode.
+- Up to 128 GB LPDDR5X, soldered, not upgradeable (8000 or 8533 MT/s, see note)
+- Two M.2 2280 PCIe Gen4 slots; configurations up to 4 TB listed
+- Windows 11 Pro / Home, Ubuntu 24.04 and 26.04 LTS certified, WSL2
+- Sources: an HP product specification page, Bechtle, StorageReview, HotHardware, Notebookcheck and Serious Insights (linked below). Memory speed differs: the Bechtle listing gives 8000 MT/s for 128 GB, while reviews give LPDDR5X-8533. Check the HP specification sheet for your exact SKU.
+- **On December 13, 2026, Staples and Quill listed 128 GB models between $5,143.86 and $6,652.19 in the US, and Bechtle in Austria listed the 2 TB model at €6,297.60 including VAT.** The other lines are older figures, kept with their dates. Open the seller page before buying.
+- Out of stock for delivery; 1-year warranty
+- Orderable online; 1-year warranty
+- Lowest offer in the price comparison
+- 3-year on-site warranty; stock date not stated
+- Prices are as published by each source and are not converted; US prices exclude sales tax. Warranty terms differ by SKU and seller: the Staples listings show 1 year, the Bechtle listing shows 3 years on site.
+- **Two reviews we found publish local LLM numbers for this machine, and they disagree on the large model.** StorageReview (2025-08-08) ran GPT-OSS 120B, a 63.39 GB GGUF fully offloaded to the GPU in LM Studio, at roughly 40 tokens per second. [HotHardware](https://hothardware.com/reviews/hp-z2-mini-g
+- On Ollama, StorageReview measured Gemma 3 at 112.18 tokens per second (1.5B), 36.86 (7B), 18.90 (14B), 9.38 (32B) and 4.24 (70B). GPU power stayed just below 100 W, and CPU and GPU temperatures stayed between 51 and 54 °C. StorageReview gave the machine its Editor\'s Choice award.
+- Noise depends on the BIOS performance mode. On a 64 GB unit, [Notebookcheck](https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html) measured up to 70 dB(A) under gaming load and about 47 dB(A) in Quiet mode, w
+- **Suits 100B-class model users:** reviewers ran GPT-OSS 120B at about 24 to 40 tokens per second on this hardware.
+- **Skip if you need more than 128 GB:** memory is soldered; choose a 192 GB system, or wait for the Z2 Mini G3a described below.
+- [Framework Desktop](/local-llms/framework-desktop-local-ai-workstation): offers a 192 GB configuration in limited batches; the G1a stops at 128 GB.
+- Apple Mac Studio: Serious Insights sees it as the better fit for macOS and MLX workflows, and the G1a for Windows-based local AI.
+- HP Z2 Mini G3a: The Announced Successor
+- **HP announced the Z2 Mini G3a on December 9, 2026, with up to 192 GB of memory, of which up to 160 GB can be assigned to graphics.** It moves to the Ryzen AI Max PRO 400 series; [HP\'s page](https://www.hp.com/us-en/workstations/z2-mini-a.html) says the 128 GB and 192 GB versions run at up to 8000 
+- [Ubergizmo](https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/) reports availability on HP.com from February 2027. We found no announced price and no independent test, so the G1a is the model you can compare and buy today.
+- How much does the HP Z2 Mini G1a cost?
+- On December 13, 2026, Staples and Quill listed 128 GB models at $5,143.86 (1 TB, Staples) to $6,652.19 (2 TB, Staples). In Europe, billiger.de showed the 2 TB model from €5,315.96 and Bechtle Austria at €6,297.60 including VAT.
+- How fast does the HP Z2 Mini G1a run local LLMs?
+- On GPT-OSS 120B in LM Studio, StorageReview measured about 40 tokens per second and HotHardware about 24. StorageReview measured 4.24 tokens per second on Gemma 3 70B in Ollama. PromptQuorum has not tested the machine.
+- Is there a newer model than the Z2 Mini G1a?
+- Yes. HP announced the Z2 Mini G3a on December 9, 2026, with up to 192 GB of memory. It is expected on HP.com from February 2027, and we found no announced price.
+- https://www.hp.com/ie-en/products/workstations/product-details/product-specifications/2103118686
+- HP: Z2 Mini G1a product specifications
+- Port list, 300 W PSU and M.2 slots, shown for a 32 GB SKU.
+- https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c09133726
+- HP QuickSpecs: Z2 Mini G1a
+- HP\'s technical overview document for all configurations.
+- HP: Z2 Mini G3a product page
+- Specifications of the announced successor.
+- https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/
+- Ubergizmo: HP Z2 Mini G3a announcement
+- Announcement date and expected availability.
+- https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html
+- Notebookcheck: HP Z2 Mini G1a Review
+- Noise, power draw and Quiet mode measurements on a 64 GB unit.
+- https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464
+- Staples: HP Z2 Mini G1a 128 GB / 2 TB listing
+- Retail price and warranty.
+- https://www.quill.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/cbs/55523015.html
+- Quill: HP Z2 Mini G1a 128 GB / 2 TB listing
+- https://www.bechtle.com/at/shop/hp-z2-mini-g1a-raim-plus-pro-128-gb-2-tb--4923104--p
+- Bechtle Austria: HP Z2 Mini G1a 128 GB / 2 TB
+- Euro price including VAT, memory speed, warranty.
+- https://www.billiger.de/baseproducts/113322-hp-z2-mini-g1a
+- billiger.de: HP Z2 Mini G1a price comparison
+- Der HP Z2 Mini G1a ist eine Workstation mit rund 3 Litern Volumen, einem AMD Ryzen AI Max+ PRO 395 und bis zu 128 GB aufgelötetem LPDDR5X-Speicher, von dem laut HP bis zu 96 GB der GPU zugewiesen werden können. Er ist das Gerät der HP-Workstation-Reihe auf der Strix-Halo-Plattform, nutzt die PRO-Var
+- HP Z2 Mini G1a für lokale KI: Specs, 128-GB-Angebote von 5.144 $ bis 6.652 $, unabhängige LLM-Ergebnisse und der Nachfolger G3a.
+- **Der HP Z2 Mini G1a ist eine kompakte Workstation mit Ryzen AI Max+ PRO 395 und bis zu 128 GB Unified Memory für Käufer, die die Workstation-Reihe von HP wollen.** Der entscheidende Vorbehalt ist der Preis: Staples und Quill listeten Modelle mit 128 GB am 13. Dezember 2026 für 5.144 $ bis 6.652 $.
+- Er kann Modelle der 100B-Klasse laden: Mit GPT-OSS 120B in LM Studio meldete StorageReview rund 40 Token pro Sekunde, HotHardware rund 24. Beide testeten den Ryzen AI Max+ PRO 395, die PRO-Variante des Chips, der auch in anderen Strix-Halo-Geräten steckt. Für dieses Modell sprechen daher die Worksta
+- Etwa 24 bis 40 Tok/s mit GPT-OSS 120B (zwei Tests)
+- Staples und Quill: 5.144 $ bis 6.652 $ (128 GB, 13. Dezember 2026)
+- HP Z2 Mini G3a: der angekündigte Nachfolger
+- Belege: Mit GPT-OSS 120B maß StorageReview etwa 40 Token pro Sekunde, HotHardware etwa 24.
+- Preis: Am 13. Dezember 2026 kosteten 128-GB-Modelle laut Staples und Quill 5.144 $ bis 6.652 $; siehe Preistabelle.
+- Grenzen: Der Speicher ist nicht erweiterbar, und Notebookcheck maß im Performance-Modus bis zu 70 dB(A).
+- Bis 128 GB LPDDR5X, aufgelötet, nicht erweiterbar (8000 oder 8533 MT/s, s. Hinweis)
+- Zwei M.2-2280-Steckplätze mit PCIe Gen4; gelistete Konfigurationen bis 4 TB
+- Windows 11 Pro / Home, Ubuntu 24.04 und 26.04 LTS zertifiziert, WSL2
+- Quellen: eine HP-Spezifikationsseite, Bechtle, StorageReview, HotHardware, Notebookcheck und Serious Insights (unten verlinkt). Beim Speichertempo weichen sie ab: Das Bechtle-Angebot nennt für 128 GB 8000 MT/s, Tests nennen LPDDR5X-8533. Prüfen Sie das HP-Datenblatt für Ihre genaue SKU.
+- **Am 13. Dezember 2026 listeten Staples und Quill in den USA Modelle mit 128 GB zwischen 5.143,86 $ und 6.652,19 $, Bechtle in Österreich das 2-TB-Modell für 6.297,60 € inklusive MwSt.** Die übrigen Zeilen sind ältere Angaben mit ihrem Datum. Öffnen Sie vor dem Kauf die Anbieterseite.
+- Nicht zur Lieferung vorrätig; 1 Jahr Garantie
+- Online bestellbar; 1 Jahr Garantie
+- Lieferschätzung angezeigt
+- 128 GB / 2 TB, Deutschland
+- Günstigstes Angebot im Preisvergleich
+- 128 GB / 2 TB, Österreich
+- 3 Jahre Vor-Ort-Garantie; kein Liefertermin
+- Die Preise sind so angegeben, wie jede Quelle sie veröffentlicht, und nicht umgerechnet; US-Preise ohne Umsatzsteuer. Die Garantie unterscheidet sich je nach SKU und Anbieter: Staples nennt 1 Jahr, Bechtle 3 Jahre vor Ort.
+- **Zwei von uns gefundene Tests veröffentlichen Werte zu lokalen LLMs für dieses Gerät, und beim großen Modell weichen sie voneinander ab.** StorageReview (08.08.2025) führte GPT-OSS 120B, eine GGUF-Datei mit 63,39 GB, vollständig auf die GPU ausgelagert in LM Studio, mit etwa 40 Token pro Sekunde au
+- Unter Ollama maß StorageReview für Gemma 3 112,18 Token pro Sekunde (1,5B), 36,86 (7B), 18,90 (14B), 9,38 (32B) und 4,24 (70B). Die GPU-Leistung blieb knapp unter 100 W, CPU- und GPU-Temperaturen lagen zwischen 51 und 54 °C. StorageReview vergab den Editor\'s-Choice-Award.
+- Die Lautstärke hängt vom Leistungsmodus im BIOS ab. An einem 64-GB-Gerät maß [Notebookcheck](https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html) unter Spielelast bis zu 70 dB(A) und im Quiet-Modus, den die 
+- Einen unabhängigen Vergleich des Z2 Mini G1a mit dem DGX Spark haben wir nicht gefunden. Der einzige uns bekannte Direktvergleich betrifft den AMD Ryzen AI Halo, beschrieben auf unserer [Kategorieseite](/de/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- **Passt für Nutzer von Modellen der 100B-Klasse:** Tester führten GPT-OSS 120B auf dieser Hardware mit etwa 24 bis 40 Token pro Sekunde aus.
+- **Nichts, wenn Sie mehr als 128 GB brauchen:** Der Speicher ist aufgelötet; wählen Sie ein 192-GB-System oder warten Sie auf den unten beschriebenen Z2 Mini G3a.
+- [Framework Desktop](/de/local-llms/framework-desktop-local-ai-workstation): bietet eine 192-GB-Konfiguration in begrenzten Chargen; beim G1a ist bei 128 GB Schluss.
+- Apple Mac Studio: Serious Insights hält ihn für macOS- und MLX-Workflows für passender, den G1a für lokale KI unter Windows.
+- HP Z2 Mini G3a: der angekündigte Nachfolger
+- **HP hat den Z2 Mini G3a am 9. Dezember 2026 angekündigt, mit bis zu 192 GB Speicher, von dem bis zu 160 GB der Grafik zugewiesen werden können.** Er wechselt zur Serie Ryzen AI Max PRO 400; laut [HP-Seite](https://www.hp.com/us-en/workstations/z2-mini-a.html) laufen die Versionen mit 128 und 192 GB
+- [Ubergizmo](https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/) berichtet von Verfügbarkeit auf HP.com ab Februar 2027. Einen angekündigten Preis und einen unabhängigen Test haben wir nicht gefunden; vergleichen und kaufen lässt sich derzeit der G1a.
+- Wie viel kostet der HP Z2 Mini G1a?
+- Am 13. Dezember 2026 listeten Staples und Quill Modelle mit 128 GB für 5.143,86 $ (1 TB, Staples) bis 6.652,19 $ (2 TB, Staples). In Europa zeigte billiger.de das 2-TB-Modell ab 5.315,96 €, Bechtle Österreich 6.297,60 € inklusive MwSt.
+- Wie schnell führt der HP Z2 Mini G1a lokale LLMs aus?
+- Mit GPT-OSS 120B in LM Studio maß StorageReview etwa 40 Token pro Sekunde, HotHardware etwa 24. Mit Gemma 3 70B in Ollama maß StorageReview 4,24 Token pro Sekunde. PromptQuorum hat das Gerät nicht getestet.
+- Gibt es ein neueres Modell als den Z2 Mini G1a?
+- Ja. HP hat am 9. Dezember 2026 den Z2 Mini G3a mit bis zu 192 GB Speicher angekündigt. Er wird ab Februar 2027 auf HP.com erwartet; einen Preis haben wir nicht gefunden.
+- https://www.hp.com/ie-en/products/workstations/product-details/product-specifications/2103118686
+- HP: Produktspezifikationen Z2 Mini G1a
+- Anschlüsse, 300-W-Netzteil und M.2-Steckplätze, gezeigt für eine 32-GB-SKU.
+- https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c09133726
+- HP QuickSpecs: Z2 Mini G1a
+- Technische Übersicht von HP zu allen Konfigurationen.
+- HP: Produktseite Z2 Mini G3a
+- Spezifikationen des angekündigten Nachfolgers.
+- https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/
+- Ubergizmo: Ankündigung HP Z2 Mini G3a
+- Ankündigungsdatum und erwartete Verfügbarkeit.
+- https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html
+- Notebookcheck: Test HP Z2 Mini G1a
+- Messungen zu Lautstärke, Verbrauch und Quiet-Modus an einem 64-GB-Gerät.
+- https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464
+- Staples: HP Z2 Mini G1a 128 GB / 2 TB
+- Händlerpreis und Garantie.
+- https://www.quill.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/cbs/55523015.html
+- Quill: HP Z2 Mini G1a 128 GB / 2 TB
+- https://www.bechtle.com/at/shop/hp-z2-mini-g1a-raim-plus-pro-128-gb-2-tb--4923104--p
+- Bechtle Österreich: HP Z2 Mini G1a 128 GB / 2 TB
+- Europreis inklusive MwSt., Speichertempo, Garantie.
+- https://www.billiger.de/baseproducts/113322-hp-z2-mini-g1a
+- billiger.de: Preisvergleich HP Z2 Mini G1a
+- Deutscher Preisvergleich.
+- Staples: HP Z2 Mini G1a 128 GB / 1 TB
+- Le HP Z2 Mini G1a est une station de travail d\'environ 3 litres équipée d\'un AMD Ryzen AI Max+ PRO 395 et jusqu\'à 128 Go de LPDDR5X soudée, dont jusqu\'à 96 Go attribuables au GPU selon HP. C\'est le modèle de la gamme stations de travail de HP sur la plateforme Strix Halo, avec la variante PRO d
+- HP Z2 Mini G1a pour l\'IA locale : spécifications, offres 128 Go de $5,144 à $6,652, résultats LLM indépendants et successeur G3a.
+- **Le HP Z2 Mini G1a est une station de travail compacte à Ryzen AI Max+ PRO 395 avec jusqu\'à 128 Go de mémoire unifiée, destinée à ceux qui veulent la gamme professionnelle de HP.** Sa limite principale est le prix : le 13 décembre 2026, Staples et Quill affichaient les modèles 128 Go de $5,144 à $
+- Il peut charger des modèles de classe 100B : avec GPT-OSS 120B dans LM Studio, StorageReview a relevé environ 40 tokens par seconde et HotHardware environ 24. Les deux ont testé le Ryzen AI Max+ PRO 395, variante PRO de la puce d\'autres machines Strix Halo : l\'intérêt de ce modèle tient à la gamme
+- Environ 24 à 40 tok/s sur GPT-OSS 120B (deux tests)
+- Staples et Quill : $5,144 à $6,652 (128 Go, 13 décembre 2026)
+- HP Z2 Mini G3a : le successeur annoncé
+- Preuves : sur GPT-OSS 120B, StorageReview a mesuré environ 40 tokens par seconde et HotHardware environ 24.
+- Prix : le 13 décembre 2026, les modèles 128 Go étaient affichés de $5,144 à $6,652 chez Staples et Quill ; voir le tableau.
+- Limites : mémoire non évolutive, et Notebookcheck a mesuré jusqu\'à 70 dB(A) en mode performance.
+- Jusqu\'à 128 Go de LPDDR5X, soudée, non évolutive (8000 ou 8533 MT/s, voir note)
+- Deux emplacements M.2 2280 PCIe Gen4 ; configurations listées jusqu\'à 4 To
+- Windows 11 Pro / Home, Ubuntu 24.04 et 26.04 LTS certifiés, WSL2
+- Sources : une fiche HP, Bechtle, StorageReview, HotHardware, Notebookcheck et Serious Insights (liens ci-dessous). La vitesse mémoire diffère : l\'annonce Bechtle indique 8000 MT/s pour 128 Go, les tests mentionnent de la LPDDR5X-8533. Consultez la fiche technique HP de votre référence exacte.
+- **Le 13 décembre 2026, Staples et Quill affichaient aux États-Unis des modèles 128 Go entre $5,143.86 et $6,652.19, et Bechtle en Autriche le modèle 2 To à 6 297,60 € TTC.** Les autres lignes sont des chiffres plus anciens, avec leur date. Ouvrez la page du vendeur avant d\'acheter.
+- Livraison en rupture de stock ; garantie 1 an
+- Commandable en ligne ; garantie 1 an
+- Délai de livraison affiché
+- Offre la moins chère du comparateur
+- Garantie 3 ans sur site ; date de stock non indiquée
+- Les prix sont ceux publiés par chaque source, sans conversion ; les prix américains s\'entendent hors taxes. La garantie varie selon la référence et le vendeur : Staples indique 1 an, Bechtle 3 ans sur site.
+- **Deux tests que nous avons trouvés publient des chiffres de LLM locaux pour cette machine, et ils divergent sur le grand modèle.** StorageReview (08/08/2025) a exécuté GPT-OSS 120B, un GGUF de 63.39 Go entièrement déchargé sur le GPU dans LM Studio, à environ 40 tokens par seconde. [HotHardware](ht
+- Sous Ollama, StorageReview a mesuré Gemma 3 à 112.18 tokens par seconde (1.5B), 36.86 (7B), 18.90 (14B), 9.38 (32B) et 4.24 (70B). Le GPU est resté juste sous 100 W, CPU et GPU entre 51 et 54 °C. StorageReview a décerné sa distinction Editor\'s Choice.
+- Le bruit dépend du mode de performance réglé dans le BIOS. Sur un exemplaire 64 Go, [Notebookcheck](https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html) a mesuré jusqu\'à 70 dB(A) en jeu et environ 47 dB(A) 
+- Nous n\'avons trouvé aucune comparaison indépendante entre le Z2 Mini G1a et le DGX Spark. Le seul face-à-face connu concerne l\'AMD Ryzen AI Halo, décrit sur notre [page catégorie](/fr/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- **Convient aux modèles de classe 100B :** les testeurs ont exécuté GPT-OSS 120B à environ 24 à 40 tokens par seconde sur ce matériel.
+- **À écarter au-delà de 128 Go :** la mémoire est soudée ; prenez un système 192 Go ou attendez le Z2 Mini G3a décrit ci-dessous.
+- [Framework Desktop](/fr/local-llms/framework-desktop-local-ai-workstation) : propose une configuration 192 Go par lots limités ; le G1a s\'arrête à 128 Go.
+- Apple Mac Studio : Serious Insights le juge plus adapté aux flux macOS et MLX, et le G1a à l\'IA locale sous Windows.
+- HP Z2 Mini G3a : le successeur annoncé
+- **HP a annoncé le Z2 Mini G3a le 9 décembre 2026, avec jusqu\'à 192 Go de mémoire, dont jusqu\'à 160 Go attribuables à la partie graphique.** Il passe à la série Ryzen AI Max PRO 400 ; selon la [page HP](https://www.hp.com/us-en/workstations/z2-mini-a.html), les versions 128 et 192 Go vont jusqu\'à 
+- [Ubergizmo](https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/) annonce une disponibilité sur HP.com à partir de février 2027. Nous n\'avons trouvé ni prix annoncé ni test indépendant : le modèle que l\'on peut comparer et acheter aujourd\'hui est le G1a.
+- Combien coûte le HP Z2 Mini G1a ?
+- Le 13 décembre 2026, Staples et Quill affichaient les modèles 128 Go de $5,143.86 (1 To, Staples) à $6,652.19 (2 To, Staples). En Europe, billiger.de affichait le modèle 2 To dès 5 315,96 € et Bechtle Autriche 6 297,60 € TTC.
+- Quelle est la vitesse du HP Z2 Mini G1a sur des LLM locaux ?
+- Sur GPT-OSS 120B dans LM Studio, StorageReview a mesuré environ 40 tokens par seconde et HotHardware environ 24. Sur Gemma 3 70B dans Ollama, StorageReview a mesuré 4.24 tokens par seconde. PromptQuorum n\'a pas testé la machine.
+- Existe-t-il un modèle plus récent que le Z2 Mini G1a ?
+- Oui. HP a annoncé le Z2 Mini G3a le 9 décembre 2026, avec jusqu\'à 192 Go de mémoire. Il est attendu sur HP.com à partir de février 2027 ; nous n\'avons trouvé aucun prix annoncé.
+- https://www.hp.com/ie-en/products/workstations/product-details/product-specifications/2103118686
+- HP : spécifications du Z2 Mini G1a
+- Ports, alimentation 300 W et emplacements M.2, pour une référence 32 Go.
+- https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c09133726
+- HP QuickSpecs : Z2 Mini G1a
+- Document technique de HP couvrant les configurations.
+- HP : page produit du Z2 Mini G3a
+- Spécifications du successeur annoncé.
+- https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/
+- Ubergizmo : annonce du HP Z2 Mini G3a
+- Date d\'annonce et disponibilité attendue.
+- https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html
+- Notebookcheck : test du HP Z2 Mini G1a
+- Mesures de bruit, de consommation et du mode Quiet sur un modèle 64 Go.
+- https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464
+- Staples : HP Z2 Mini G1a 128 Go / 2 To
+- Prix revendeur et garantie.
+- https://www.quill.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/cbs/55523015.html
+- Quill : HP Z2 Mini G1a 128 Go / 2 To
+- https://www.bechtle.com/at/shop/hp-z2-mini-g1a-raim-plus-pro-128-gb-2-tb--4923104--p
+- Bechtle Autriche : HP Z2 Mini G1a 128 Go / 2 To
+- Prix TTC en euros, vitesse mémoire, garantie.
+- https://www.billiger.de/baseproducts/113322-hp-z2-mini-g1a
+- billiger.de : comparateur HP Z2 Mini G1a
+- Comparateur de prix allemand.
+- HP Z2 Mini G1aは、AMD Ryzen AI Max+ PRO 395と最大128GBのはんだ付けLPDDR5Xメモリを備えた約3Lのワークステーションです。HPによると、そのうち最大96GBをGPUに割り当てられます。Strix HaloプラットフォームのHPワークステーションラインの機種で、Ryzen AI Max+ 395のPRO版を使い、Flex I/O拡張スロットを備えます。このページはHPの仕様、販売店の掲載、第三者の報告に基づいており、PromptQuorumはこの製品をテストしていません。HPは2026年12月9日に後継機Z2 Mini G3aを発表しました。価格は
+- ローカルAI向けHP Z2 Mini G1a：仕様、128GBモデル$5,144〜$6,652の掲載価格、独立したLLM結果、後継機G3a。
+- **HP Z2 Mini G1aは、最大128GBのユニファイドメモリを備えたコンパクトなRyzen AI Max+ PRO 395搭載ワークステーションで、HPのワークステーションラインを求める購入者向けです。** 最大の注意点は価格です。2026年12月13日時点で、米国のStaplesとQuillは128GBモデルを$5,144〜$6,652で掲載していました。
+- 100B級のモデルを読み込めます。LM StudioのGPT-OSS 120Bで、StorageReviewは毎秒約40トークン、HotHardwareは約24トークンを報告しています。どちらもRyzen AI Max+ PRO 395（他のStrix Halo機のチップのPRO版）を測定したもので、この機種を選ぶ理由はHPのワークステーションラインと接続端子の選択肢であり、速度の優位性を示せるわけではありません。
+- GPT-OSS 120Bで毎秒約24〜40トークン（2件のレビュー）
+- StaplesとQuill：$5,144〜$6,652（128GB、2026年12月13日）
+- 根拠：GPT-OSS 120Bで、StorageReviewは毎秒約40トークン、HotHardwareは約24トークンを測定しました。
+- 価格：2026年12月13日時点のStaplesとQuillの128GBモデルの掲載価格は$5,144〜$6,652です。価格表を参照してください。
+- 制限：メモリは増設できず、Notebookcheckはパフォーマンスモードで最大70 dB(A)を測定しています。
+- 最大128GB LPDDR5X、はんだ付け、増設不可（8000または8533 MT/s、注を参照）
+- M.2 2280 PCIe Gen4スロット2基。掲載構成は最大4TB
+- Windows 11 Pro / Home、Ubuntu 24.04と26.04 LTS認定、WSL2
+- 情報源：HPの仕様ページ、Bechtle、StorageReview、HotHardware、Notebookcheck、Serious Insights（下にリンク）。メモリ速度は異なり、Bechtleの掲載は128GBで8000 MT/s、レビューはLPDDR5X-8533としています。お使いのSKUはHPの仕様書で確認してください。
+- **2026年12月13日時点で、米国のStaplesとQuillは128GBモデルを$5,143.86〜$6,652.19で、オーストリアのBechtleは2TBモデルを€6,297.60（付加価値税込み）で掲載していました。** その他の行は日付つきの過去の値です。購入前に販売店のページを確認してください。
+- 価格は各情報源が公表したままで換算していません。米国価格に売上税は含まれません。保証はSKUと販売店で異なり、Staplesの掲載は1年、Bechtleは3年間のオンサイトです。
+- **このマシンのローカルLLM数値を公開しているレビューを2件確認しましたが、大型モデルの値は一致していません。** StorageReview（2025-08-08）は、63.39GBのGGUFであるGPT-OSS 120BをLM Studioで全層GPUにオフロードし、毎秒約40トークンで動かしました。[HotHardware](https://hothardware.com/reviews/hp-z2-mini-g1a-workstation-review)（2025-09-24）は同じモデルで毎秒約24トークンと報告し、メモリとソフトウェアの制約で131,072トークンのコンテキスト全
+- Ollamaでは、StorageReviewがGemma 3を毎秒112.18トークン（1.5B）、36.86（7B）、18.90（14B）、9.38（32B）、4.24（70B）と測定しました。GPU消費電力は100W弱、CPUとGPUの温度は51〜54°Cでした。StorageReviewはEditor\'s Choice賞を与えています。
+- 騒音はBIOSのパフォーマンスモードで変わります。[Notebookcheck](https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html)は64GB機でゲーム負荷時に最大70 dB(A)、推奨するQuietモードで約47 dB(A)を測定し、消費電力は最大245Wでした。HotHardwareは大きなファン騒音を欠点に挙げ、HPの定価を「jaw-dropping」
+- Z2 Mini G1aとDGX Sparkを比較した独立した情報は見つかりませんでした。確認できた直接比較はAMD Ryzen AI Haloのもので、[カテゴリページ](/ja/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)で説明しています。
+- **100B級モデルを使う人に向く：** レビューではこのハードウェアでGPT-OSS 120Bが毎秒約24〜40トークンで動きました。
+- **128GB超が必要なら見送り：** メモリははんだ付けです。192GBのシステムを選ぶか、下で紹介するZ2 Mini G3aを待ってください。
+- [Framework Desktop](/ja/local-llms/framework-desktop-local-ai-workstation)：192GB構成を数量限定のロットで販売。G1aは128GBまでです。
+- Apple Mac Studio：Serious InsightsはmacOSやMLXの作業に向くとし、G1aはWindowsでのローカルAIに向くとしています。
+- **HPは2026年12月9日にZ2 Mini G3aを発表しました。メモリは最大192GBで、そのうち最大160GBをグラフィックスに割り当てられます。** Ryzen AI Max PRO 400シリーズに移行し、[HPのページ](https://www.hp.com/us-en/workstations/z2-mini-a.html)によると128GBと192GBの構成は最大8000 MT/s、192GBは一部の構成に限られます。
+- [Ubergizmo](https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/)は、HP.comで2027年2月から入手できる見込みと報じています。発表された価格も独立したテストも見つかっていないため、今比較して購入できるのはG1aです。
+- HP Z2 Mini G1aの価格はいくらですか？
+- 2026年12月13日時点で、米国のStaplesとQuillは128GBモデルを$5,143.86（1TB、Staples）から$6,652.19（2TB、Staples）で掲載していました。欧州ではbilliger.deが2TBモデルを€5,315.96から、オーストリアのBechtleが€6,297.60（税込）で掲載していました。
+- HP Z2 Mini G1aはローカルLLMをどのくらいの速度で動かせますか？
+- LM StudioのGPT-OSS 120Bで、StorageReviewは毎秒約40トークン、HotHardwareは約24トークンを測定しました。OllamaのGemma 3 70BではStorageReviewが毎秒4.24トークンを測定しています。PromptQuorumはこの製品をテストしていません。
+- Z2 Mini G1aより新しいモデルはありますか？
+- はい。HPは2026年12月9日に最大192GBメモリのZ2 Mini G3aを発表しました。HP.comでは2027年2月から入手できる見込みで、発表された価格は見つかっていません。
+- https://www.hp.com/ie-en/products/workstations/product-details/product-specifications/2103118686
+- ポート、300W電源、M.2スロット（32GBのSKUの掲載）。
+- https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c09133726
+- HP QuickSpecs：Z2 Mini G1a
+- https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/
+- Ubergizmo：HP Z2 Mini G3aの発表
+- https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html
+- Notebookcheck：HP Z2 Mini G1aレビュー
+- 64GB機の騒音、消費電力、Quietモードの測定。
+- https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464
+- Staples：HP Z2 Mini G1a 128GB / 2TB
+- https://www.quill.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/cbs/55523015.html
+- Quill：HP Z2 Mini G1a 128GB / 2TB
+- https://www.bechtle.com/at/shop/hp-z2-mini-g1a-raim-plus-pro-128-gb-2-tb--4923104--p
+- Bechtleオーストリア：HP Z2 Mini G1a 128GB / 2TB
+- https://www.billiger.de/baseproducts/113322-hp-z2-mini-g1a
+- billiger.de：HP Z2 Mini G1aの価格比較
+- HP Z2 Mini G1a是一款约3升的工作站，采用AMD Ryzen AI Max+ PRO 395，最高配备128 GB焊接式LPDDR5X内存，HP称其中最多96 GB可分配给GPU。它是HP工作站产品线中基于Strix Halo平台的机型，使用Ryzen AI Max+ 395的PRO版本，并提供Flex I/O扩展插槽。本页依据HP规格、零售商列表和第三方报告；PromptQuorum未测试过这台机器。HP已于2026年12月9日发布后继机型Z2 Mini G3a。各卖家价格不同，下方每个价格都注明了来源。
+- 面向本地AI的HP Z2 Mini G1a：规格、128 GB机型$5,144至$6,652的报价、独立大模型测试结果与后继机型G3a。
+- **HP Z2 Mini G1a是一款紧凑的Ryzen AI Max+ PRO 395工作站，最高128 GB统一内存，面向想要HP工作站产品线的买家。** 它最关键的问题是价格：2026年12月13日，Staples和Quill对128 GB机型的标价为$5,144至$6,652。
+- 它可以加载百B级模型：在LM Studio中运行GPT-OSS 120B时，StorageReview报告约每秒40个token，HotHardware约24个。两者测试的都是Ryzen AI Max+ PRO 395，即其他Strix Halo机器所用芯片的PRO版本，因此选择本机的理由是HP的工作站产品线和接口选项，而不是我们能证明的速度优势。
+- GPT-OSS 120B约每秒24至40个token（两篇评测）
+- Staples和Quill：$5,144至$6,652（128 GB，2026年12月13日）
+- 依据：在GPT-OSS 120B上，StorageReview测得约每秒40个token，HotHardware约24个。
+- 价格：2026年12月13日，Staples和Quill对128 GB机型的标价为$5,144至$6,652；详见价格表。
+- 局限：内存无法升级，Notebookcheck在性能模式下测得最高70 dB(A)。
+- 最高128 GB LPDDR5X，焊接式，不可升级（8000或8533 MT/s，见注）
+- 两个M.2 2280 PCIe Gen4插槽；所列配置最高4 TB
+- Windows 11 Pro / Home、通过Ubuntu 24.04和26.04 LTS认证、WSL2
+- 来源：HP规格页面、Bechtle、StorageReview、HotHardware、Notebookcheck和Serious Insights（链接见下方）。内存速度说法不一：Bechtle列表称128 GB版本为8000 MT/s，评测称LPDDR5X-8533。请查阅HP针对你所选SKU的规格表。
+- **2026年12月13日，美国的Staples和Quill对128 GB机型的标价在$5,143.86至$6,652.19之间，奥地利的Bechtle对2 TB机型标价€6,297.60（含增值税）。** 其余各行是带日期的较早数据。购买前请打开卖家页面。
+- 价格按各来源公布的原值列出，未经换算；美国价格不含销售税。保修因SKU和卖家而异：Staples列表为1年，Bechtle列表为3年上门。
+- **我们找到两篇公布了本机本地大模型数据的评测，它们在大模型上的结果不一致。** StorageReview（2025-08-08）在LM Studio中将63.39 GB的GGUF版GPT-OSS 120B完全卸载到GPU运行，约每秒40个token。[HotHardware](https://hothardware.com/reviews/hp-z2-mini-g1a-workstation-review)（2025-09-24）报告同一模型约每秒24个token，并指出内存和软件限制使其无法用满131,072 token的上下文。
+- 在Ollama上，StorageReview测得Gemma 3的速度为每秒112.18个token（1.5B）、36.86（7B）、18.90（14B）、9.38（32B）和4.24（70B）。GPU功耗略低于100 W，CPU和GPU温度在51至54 °C之间。StorageReview授予该机器编辑之选奖。
+- 噪音取决于BIOS中的性能模式。[Notebookcheck](https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html)在一台64 GB机器上测得游戏负载下最高70 dB(A)，在其推荐的Quiet模式下约47 dB(A)，功耗峰值245 W。HotHardware将明显的风扇噪音列为缺点，并称HP标价“jaw-dropping”，同时指出实际售价约为其一半。Se
+- 我们未找到Z2 Mini G1a与DGX Spark的独立对比。已知唯一的直接对比针对AMD Ryzen AI Halo，见我们的[分类页面](/zh/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)。
+- **适合百B级模型用户：** 评测者在这台硬件上以约每秒24至40个token运行了GPT-OSS 120B。
+- **需要超过128 GB则跳过：** 内存是焊接式的，请选择192 GB系统，或等待下文介绍的Z2 Mini G3a。
+- [Framework Desktop](/zh/local-llms/framework-desktop-local-ai-workstation)：以限量批次提供192 GB配置；G1a最高为128 GB。
+- Apple Mac Studio：Serious Insights认为它更适合macOS和MLX工作流，而G1a更适合Windows上的本地AI。
+- **HP于2026年12月9日发布Z2 Mini G3a，内存最高192 GB，其中最多160 GB可分配给图形处理。** 它改用Ryzen AI Max PRO 400系列；[HP页面](https://www.hp.com/us-en/workstations/z2-mini-a.html)称128 GB和192 GB版本最高8000 MT/s，且192 GB仅限部分配置。
+- [Ubergizmo](https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/)报道称预计2027年2月起在HP.com上市。我们未找到已公布的价格和独立测试，因此目前可以比较和购买的仍是G1a。
+- 2026年12月13日，Staples和Quill对128 GB机型的标价从$5,143.86（1 TB，Staples）到$6,652.19（2 TB，Staples）。在欧洲，billiger.de显示2 TB机型€5,315.96起，奥地利Bechtle为€6,297.60（含税）。
+- HP Z2 Mini G1a运行本地大模型有多快？
+- 在LM Studio中运行GPT-OSS 120B，StorageReview测得约每秒40个token，HotHardware约24个。在Ollama中运行Gemma 3 70B，StorageReview测得每秒4.24个token。PromptQuorum未测试过这台机器。
+- 有。HP于2026年12月9日发布了最高192 GB内存的Z2 Mini G3a，预计2027年2月起在HP.com上市，我们未找到已公布的价格。
+- https://www.hp.com/ie-en/products/workstations/product-details/product-specifications/2103118686
+- 接口、300 W电源和M.2插槽（以32 GB SKU列出）。
+- https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c09133726
+- HP QuickSpecs：Z2 Mini G1a
+- https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/
+- Ubergizmo：HP Z2 Mini G3a发布报道
+- https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html
+- Notebookcheck：HP Z2 Mini G1a评测
+- https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464
+- Staples：HP Z2 Mini G1a 128 GB / 2 TB
+- https://www.quill.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/cbs/55523015.html
+- Quill：HP Z2 Mini G1a 128 GB / 2 TB
+- https://www.bechtle.com/at/shop/hp-z2-mini-g1a-raim-plus-pro-128-gb-2-tb--4923104--p
+- Bechtle奥地利：HP Z2 Mini G1a 128 GB / 2 TB
+- https://www.billiger.de/baseproducts/113322-hp-z2-mini-g1a
+- billiger.de：HP Z2 Mini G1a比价
+- La HP Z2 Mini G1a es una estación de trabajo de unos 3 litros con un AMD Ryzen AI Max+ PRO 395 y hasta 128 GB de memoria LPDDR5X soldada, de los que, según HP, hasta 96 GB pueden asignarse a la GPU. Es el equipo de la línea de estaciones de trabajo de HP sobre la plataforma Strix Halo, usa la varian
+- HP Z2 Mini G1a para IA local: especificaciones, ofertas de 128 GB de $5,144 a $6,652, resultados de LLM independientes y el sucesor G3a.
+- **La HP Z2 Mini G1a es una estación de trabajo compacta con Ryzen AI Max+ PRO 395 y hasta 128 GB de memoria unificada, pensada para quienes quieren la línea de estaciones de trabajo de HP.** Su gran pega es el precio: el 13 de diciembre de 2026, Staples y Quill anunciaban los modelos de 128 GB entre
+- Puede cargar modelos de clase 100B: con GPT-OSS 120B en LM Studio, StorageReview informó unos 40 tokens por segundo y HotHardware unos 24. Ambos probaron el Ryzen AI Max+ PRO 395, la variante PRO del chip de otros equipos Strix Halo, así que el argumento de este modelo es la línea de HP y sus puerto
+- Unos 24 a 40 tok/s en GPT-OSS 120B (dos reseñas)
+- Staples y Quill: $5,144 a $6,652 (128 GB, 13 de diciembre de 2026)
+- HP Z2 Mini G3a: el sucesor anunciado
+- Datos: con GPT-OSS 120B, StorageReview midió unos 40 tokens por segundo y HotHardware unos 24.
+- Precio: el 13 de diciembre de 2026, los modelos de 128 GB se anunciaban en Staples y Quill entre $5,144 y $6,652; mira la tabla.
+- Límites: la memoria no se amplía y Notebookcheck midió hasta 70 dB(A) en modo de rendimiento.
+- Hasta 128 GB LPDDR5X, soldada, no ampliable (8000 u 8533 MT/s, ver nota)
+- Dos ranuras M.2 2280 PCIe Gen4; configuraciones anunciadas de hasta 4 TB
+- Windows 11 Pro / Home, Ubuntu 24.04 y 26.04 LTS certificados, WSL2
+- Fuentes: una ficha de HP, Bechtle, StorageReview, HotHardware, Notebookcheck y Serious Insights (enlazadas abajo). La velocidad de memoria difiere: Bechtle indica 8000 MT/s para 128 GB y las reseñas, LPDDR5X-8533. Consulta la hoja de especificaciones de HP para tu SKU exacto.
+- **El 13 de diciembre de 2026, Staples y Quill anunciaban en EE. UU. modelos de 128 GB entre $5,143.86 y $6,652.19, y Bechtle en Austria el modelo de 2 TB por €6,297.60 con IVA.** Las demás filas son datos anteriores con su fecha. Abre la página del vendedor antes de comprar.
+- Sin stock para envío; 1 año de garantía
+- Se puede pedir en línea; 1 año de garantía
+- Muestra fecha estimada de entrega
+- Oferta más baja del comparador
+- 3 años de garantía in situ; sin fecha de stock
+- Los precios son los publicados por cada fuente, sin conversión; los de EE. UU. no incluyen impuestos de venta. La garantía varía según el SKU y el vendedor: Staples indica 1 año y Bechtle 3 años in situ.
+- **Encontramos dos reseñas que publican cifras de LLM locales para esta máquina y no coinciden en el modelo grande.** StorageReview (08/08/2025) ejecutó GPT-OSS 120B, un GGUF de 63.39 GB descargado por completo en la GPU en LM Studio, a unos 40 tokens por segundo. [HotHardware](https://hothardware.co
+- En Ollama, StorageReview midió Gemma 3 a 112.18 tokens por segundo (1.5B), 36.86 (7B), 18.90 (14B), 9.38 (32B) y 4.24 (70B). La GPU se quedó justo por debajo de 100 W y las temperaturas de CPU y GPU entre 51 y 54 °C. StorageReview le dio su premio Editor\'s Choice.
+- El ruido depende del modo de rendimiento de la BIOS. En una unidad de 64 GB, [Notebookcheck](https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html) midió hasta 70 dB(A) jugando y unos 47 dB(A) en modo Quiet, q
+- No encontramos ninguna comparación independiente de la Z2 Mini G1a con la DGX Spark. El único cara a cara que conocemos es el del AMD Ryzen AI Halo, descrito en nuestra [página de categoría](/es/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- **Conviene a quienes usan modelos de clase 100B:** los analistas ejecutaron GPT-OSS 120B a unos 24 a 40 tokens por segundo en este hardware.
+- **Descártala si necesitas más de 128 GB:** la memoria está soldada; elige un sistema de 192 GB o espera a la Z2 Mini G3a que se describe abajo.
+- [Framework Desktop](/es/local-llms/framework-desktop-local-ai-workstation): ofrece una configuración de 192 GB en lotes limitados; la G1a llega a 128 GB.
+- Apple Mac Studio: Serious Insights lo ve más adecuado para flujos con macOS y MLX, y la G1a para IA local en Windows.
+- HP Z2 Mini G3a: el sucesor anunciado
+- **HP anunció la Z2 Mini G3a el 9 de diciembre de 2026, con hasta 192 GB de memoria, de los que hasta 160 GB pueden asignarse a gráficos.** Pasa a la serie Ryzen AI Max PRO 400; según la [página de HP](https://www.hp.com/us-en/workstations/z2-mini-a.html), las versiones de 128 y 192 GB llegan a 8000 
+- [Ubergizmo](https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/) informa de disponibilidad en HP.com a partir de febrero de 2027. No encontramos precio anunciado ni pruebas independientes, así que hoy lo que puedes comparar y comprar es la G1a.
+- ¿Cuánto cuesta la HP Z2 Mini G1a?
+- El 13 de diciembre de 2026, Staples y Quill anunciaban modelos de 128 GB desde $5,143.86 (1 TB, Staples) hasta $6,652.19 (2 TB, Staples). En Europa, billiger.de mostraba el modelo de 2 TB desde €5,315.96 y Bechtle Austria €6,297.60 con IVA.
+- ¿Qué velocidad tiene la HP Z2 Mini G1a con LLM locales?
+- Con GPT-OSS 120B en LM Studio, StorageReview midió unos 40 tokens por segundo y HotHardware unos 24. Con Gemma 3 70B en Ollama, StorageReview midió 4.24 tokens por segundo. PromptQuorum no ha probado la máquina.
+- ¿Hay un modelo más nuevo que la Z2 Mini G1a?
+- Sí. HP anunció el 9 de diciembre de 2026 la Z2 Mini G3a, con hasta 192 GB de memoria. Se espera en HP.com desde febrero de 2027 y no encontramos precio anunciado.
+- https://www.hp.com/ie-en/products/workstations/product-details/product-specifications/2103118686
+- HP: especificaciones de la Z2 Mini G1a
+- Puertos, fuente de 300 W y ranuras M.2, para un SKU de 32 GB.
+- https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c09133726
+- HP QuickSpecs: Z2 Mini G1a
+- Documento técnico de HP con las configuraciones.
+- HP: página de la Z2 Mini G3a
+- Especificaciones del sucesor anunciado.
+- https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/
+- Ubergizmo: anuncio de la HP Z2 Mini G3a
+- Fecha del anuncio y disponibilidad prevista.
+- https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html
+- Notebookcheck: reseña de la HP Z2 Mini G1a
+- Mediciones de ruido, consumo y modo Quiet en una unidad de 64 GB.
+- https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464
+- Staples: HP Z2 Mini G1a 128 GB / 2 TB
+- Precio de tienda y garantía.
+- https://www.quill.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/cbs/55523015.html
+- Quill: HP Z2 Mini G1a 128 GB / 2 TB
+- https://www.bechtle.com/at/shop/hp-z2-mini-g1a-raim-plus-pro-128-gb-2-tb--4923104--p
+- Bechtle Austria: HP Z2 Mini G1a 128 GB / 2 TB
+- Precio en euros con IVA, velocidad de memoria, garantía.
+- https://www.billiger.de/baseproducts/113322-hp-z2-mini-g1a
+- billiger.de: comparador HP Z2 Mini G1a
+- Comparador de precios alemán.
+- O HP Z2 Mini G1a é uma workstation de cerca de 3 litros com um AMD Ryzen AI Max+ PRO 395 e até 128 GB de memória LPDDR5X soldada, dos quais, segundo a HP, até 96 GB podem ser atribuídos à GPU. É a máquina da linha de workstations da HP na plataforma Strix Halo, usa a variante PRO do Ryzen AI Max+ 39
+- HP Z2 Mini G1a para IA local: especificações, ofertas de 128 GB de $5,144 a $6,652, resultados independentes de LLM e o sucessor G3a.
+- **O HP Z2 Mini G1a é uma workstation compacta com Ryzen AI Max+ PRO 395 e até 128 GB de memória unificada, voltada a compradores que querem a linha de workstations da HP.** A ressalva decisiva é o preço: em 13 de dezembro de 2026, a Staples e a Quill anunciavam os modelos de 128 GB por $5,144 a $6,6
+- Ele carrega modelos da classe de 100B: com o GPT-OSS 120B no LM Studio, a StorageReview relatou cerca de 40 tokens por segundo e a HotHardware cerca de 24. Ambas testaram o Ryzen AI Max+ PRO 395, a variante PRO do chip de outras máquinas Strix Halo, então o argumento deste modelo é a linha da HP e a
+- Cerca de 24 a 40 tok/s no GPT-OSS 120B (duas análises)
+- Staples e Quill: $5,144 a $6,652 (128 GB, 13 de dezembro de 2026)
+- HP Z2 Mini G3a: o sucessor anunciado
+- Evidências: no GPT-OSS 120B, a StorageReview mediu cerca de 40 tokens por segundo e a HotHardware cerca de 24.
+- Preço: em 13 de dezembro de 2026, os modelos de 128 GB eram anunciados na Staples e na Quill por $5,144 a $6,652; veja a tabela.
+- Limites: a memória não é atualizável, e a Notebookcheck mediu até 70 dB(A) no modo de desempenho.
+- Até 128 GB de LPDDR5X, soldada, não atualizável (8000 ou 8533 MT/s, ver nota)
+- Dois slots M.2 2280 PCIe Gen4; configurações anunciadas de até 4 TB
+- Windows 11 Pro / Home, Ubuntu 24.04 e 26.04 LTS certificados, WSL2
+- Fontes: uma ficha da HP, Bechtle, StorageReview, HotHardware, Notebookcheck e Serious Insights (links abaixo). A velocidade da memória diverge: a Bechtle indica 8000 MT/s para 128 GB, e as análises, LPDDR5X-8533. Consulte a ficha técnica da HP para o seu SKU exato.
+- **Em 13 de dezembro de 2026, Staples e Quill anunciavam nos EUA modelos de 128 GB entre $5,143.86 e $6,652.19, e a Bechtle na Áustria o modelo de 2 TB por €6,297.60 com IVA.** As demais linhas são dados mais antigos, com data. Abra a página do vendedor antes de comprar. Os preços no Brasil podem var
+- Sem estoque para entrega; garantia de 1 ano
+- Pode ser pedido on-line; garantia de 1 ano
+- Mostra previsão de entrega
+- Oferta mais baixa no comparador
+- Garantia de 3 anos no local; sem data de estoque
+- Os preços são os publicados por cada fonte, sem conversão; os dos EUA não incluem impostos sobre venda. A garantia varia por SKU e vendedor: a Staples informa 1 ano, e a Bechtle, 3 anos no local.
+- **Duas análises que encontramos publicam números de LLM local para esta máquina, e elas divergem no modelo grande.** A StorageReview (08/08/2025) rodou o GPT-OSS 120B, um GGUF de 63.39 GB totalmente descarregado na GPU no LM Studio, a cerca de 40 tokens por segundo. A [HotHardware](https://hothardwa
+- No Ollama, a StorageReview mediu o Gemma 3 a 112.18 tokens por segundo (1.5B), 36.86 (7B), 18.90 (14B), 9.38 (32B) e 4.24 (70B). A GPU ficou pouco abaixo de 100 W, e as temperaturas de CPU e GPU entre 51 e 54 °C. A StorageReview concedeu o prêmio Editor\'s Choice.
+- O ruído depende do modo de desempenho definido no BIOS. Em uma unidade de 64 GB, a [Notebookcheck](https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html) mediu até 70 dB(A) em jogo e cerca de 47 dB(A) no modo 
+- Não encontramos comparação independente do Z2 Mini G1a com o DGX Spark. O único confronto direto que conhecemos é o do AMD Ryzen AI Halo, descrito na nossa [página de categoria](/pt/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- **Serve para quem usa modelos da classe de 100B:** os analistas rodaram o GPT-OSS 120B a cerca de 24 a 40 tokens por segundo neste hardware.
+- **Evite se você precisa de mais de 128 GB:** a memória é soldada; escolha um sistema de 192 GB ou espere o Z2 Mini G3a descrito abaixo.
+- [Framework Desktop](/pt/local-llms/framework-desktop-local-ai-workstation): oferece configuração de 192 GB em lotes limitados; o G1a vai até 128 GB.
+- Apple Mac Studio: a Serious Insights o considera mais adequado a fluxos em macOS e MLX, e o G1a a IA local no Windows.
+- HP Z2 Mini G3a: o sucessor anunciado
+- **A HP anunciou o Z2 Mini G3a em 9 de dezembro de 2026, com até 192 GB de memória, dos quais até 160 GB podem ser atribuídos aos gráficos.** Ele passa para a série Ryzen AI Max PRO 400; segundo a [página da HP](https://www.hp.com/us-en/workstations/z2-mini-a.html), as versões de 128 e 192 GB chegam 
+- A [Ubergizmo](https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/) informa disponibilidade no HP.com a partir de fevereiro de 2027. Não encontramos preço anunciado nem teste independente, então o que dá para comparar e comprar hoje é o G1a.
+- Quanto custa o HP Z2 Mini G1a?
+- Em 13 de dezembro de 2026, a Staples e a Quill anunciavam modelos de 128 GB de $5,143.86 (1 TB, Staples) a $6,652.19 (2 TB, Staples). Na Europa, o billiger.de mostrava o modelo de 2 TB a partir de €5,315.96, e a Bechtle Áustria, €6,297.60 com IVA.
+- Qual é a velocidade do HP Z2 Mini G1a com LLMs locais?
+- No GPT-OSS 120B no LM Studio, a StorageReview mediu cerca de 40 tokens por segundo e a HotHardware cerca de 24. No Gemma 3 70B no Ollama, a StorageReview mediu 4.24 tokens por segundo. A PromptQuorum não testou a máquina.
+- Existe um modelo mais novo que o Z2 Mini G1a?
+- Sim. A HP anunciou em 9 de dezembro de 2026 o Z2 Mini G3a, com até 192 GB de memória. Ele é esperado no HP.com a partir de fevereiro de 2027, e não encontramos preço anunciado.
+- https://www.hp.com/ie-en/products/workstations/product-details/product-specifications/2103118686
+- HP: especificações do Z2 Mini G1a
+- Portas, fonte de 300 W e slots M.2, para um SKU de 32 GB.
+- https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c09133726
+- HP QuickSpecs: Z2 Mini G1a
+- Documento técnico da HP com as configurações.
+- HP: página do Z2 Mini G3a
+- Especificações do sucessor anunciado.
+- https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/
+- Ubergizmo: anúncio do HP Z2 Mini G3a
+- Data do anúncio e disponibilidade prevista.
+- https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html
+- Notebookcheck: análise do HP Z2 Mini G1a
+- Medições de ruído, consumo e modo Quiet em unidade de 64 GB.
+- https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464
+- Staples: HP Z2 Mini G1a 128 GB / 2 TB
+- Preço de loja e garantia.
+- https://www.quill.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/cbs/55523015.html
+- Quill: HP Z2 Mini G1a 128 GB / 2 TB
+- https://www.bechtle.com/at/shop/hp-z2-mini-g1a-raim-plus-pro-128-gb-2-tb--4923104--p
+- Bechtle Áustria: HP Z2 Mini G1a 128 GB / 2 TB
+- Preço em euros com IVA, velocidade da memória, garantia.
+- https://www.billiger.de/baseproducts/113322-hp-z2-mini-g1a
+- billiger.de: comparador HP Z2 Mini G1a
+- Comparador de preços alemão.
+- جهاز HP Z2 Mini G1a محطة عمل بحجم نحو 3 لترات بمعالج AMD Ryzen AI Max+ PRO 395 وذاكرة LPDDR5X ملحومة تصل إلى 128 GB، تقول HP إنه يمكن تخصيص ما يصل إلى 96 GB منها لرقاقة الرسومات. وهو جهاز خط محطات العمل من HP على منصة Strix Halo، ويستخدم نسخة PRO من Ryzen AI Max+ 395 ويوفر فتحات توسعة Flex I/O. تعتم
+- HP Z2 Mini G1a للذكاء الاصطناعي المحلي: المواصفات، وعروض 128 GB من $5,144 إلى $6,652، ونتائج LLM مستقلة، والخليفة G3a.
+- **جهاز HP Z2 Mini G1a محطة عمل مدمجة بمعالج Ryzen AI Max+ PRO 395 وذاكرة موحدة تصل إلى 128 GB، موجهة للمشترين الذين يريدون خط محطات العمل من HP.** أبرز تحفظ عليه هو السعر: في 13 ديسمبر 2026 عرض Staples وQuill طرازات 128 GB بين $5,144 و$6,652.
+- يمكنه تحميل نماذج من فئة 100B: على GPT-OSS 120B في LM Studio أفادت StorageReview بنحو 40 token في الثانية وHotHardware بنحو 24. اختبر كلاهما Ryzen AI Max+ PRO 395، وهو نسخة PRO من الرقاقة المستخدمة في أجهزة Strix Halo الأخرى، لذا فمبرر هذا الطراز هو خط HP وخيارات المنافذ، لا ميزة سرعة يمكننا إثباتها
+- نحو 24 إلى 40 token في الثانية على GPT-OSS 120B (مراجعتان)
+- Staples وQuill: من $5,144 إلى $6,652 (128 GB، 13 ديسمبر 2026)
+- HP Z2 Mini G3a: الخليفة المُعلن
+- الأدلة: على GPT-OSS 120B قاست StorageReview نحو 40 token في الثانية وHotHardware نحو 24.
+- السعر: في 13 ديسمبر 2026 عرض Staples وQuill طرازات 128 GB بين $5,144 و$6,652؛ راجع جدول الأسعار.
+- القيود: الذاكرة غير قابلة للترقية، وقاست Notebookcheck حتى 70 dB(A) في وضع الأداء.
+- حتى 128 GB من LPDDR5X، ملحومة، غير قابلة للترقية (8000 أو 8533 MT/s، انظر الملاحظة)
+- فتحتا M.2 2280 بواجهة PCIe Gen4؛ الإعدادات المعروضة حتى 4 TB
+- Windows 11 Pro / Home، ومعتمد لـ Ubuntu 24.04 و26.04 LTS، وWSL2
+- المصادر: صفحة مواصفات من HP وBechtle وStorageReview وHotHardware وNotebookcheck وSerious Insights (روابطها أدناه). تختلف سرعة الذاكرة: تذكر قائمة Bechtle ‏8000 MT/s لسعة 128 GB، بينما تذكر المراجعات LPDDR5X-8533. راجع ورقة مواصفات HP لطرازك الدقيق.
+- **في 13 ديسمبر 2026 عرض Staples وQuill في الولايات المتحدة طرازات 128 GB بين $5,143.86 و$6,652.19، وعرض Bechtle في النمسا طراز 2 TB بسعر €6,297.60 شاملًا ضريبة القيمة المضافة.** بقية الأسطر أرقام أقدم مع تواريخها. افتح صفحة البائع قبل الشراء.
+- غير متوفر للتوصيل؛ ضمان سنة واحدة
+- يمكن طلبه عبر الإنترنت؛ ضمان سنة واحدة
+- أقل عرض في موقع مقارنة الأسعار
+- ضمان 3 سنوات في الموقع؛ دون موعد توفر
+- الأسعار كما نشرها كل مصدر دون تحويل، ولا تشمل الأسعار الأمريكية ضريبة المبيعات. يختلف الضمان بحسب SKU والبائع: تذكر قوائم Staples سنة واحدة، وتذكر Bechtle ثلاث سنوات في الموقع.
+- **وجدنا مراجعتين تنشران أرقام LLM محلية لهذا الجهاز، وهما تختلفان في النموذج الكبير.** شغّلت StorageReview (2025-08-08) نموذج GPT-OSS 120B، وهو ملف GGUF بحجم 63.39 GB حُمّل بالكامل على رقاقة الرسومات في LM Studio، بنحو 40 token في الثانية. وأفادت [HotHardware](https://hothardware.com/reviews/hp-z2-m
+- على Ollama قاست StorageReview نموذج Gemma 3 بسرعة 112.18 token في الثانية (1.5B) و36.86 (7B) و18.90 (14B) و9.38 (32B) و4.24 (70B). بقيت طاقة رقاقة الرسومات أقل بقليل من 100 W، وحرارة المعالج والرسومات بين 51 و54 °C. ومنحت StorageReview الجهاز جائزة Editor\'s Choice.
+- يعتمد الضجيج على وضع الأداء في BIOS. على وحدة بسعة 64 GB قاست [Notebookcheck](https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html) حتى 70 dB(A) تحت حمل الألعاب ونحو 47 dB(A) في وضع Quiet الذي توصي به، وبلغ ا
+- لم نجد مقارنة مستقلة بين Z2 Mini G1a وDGX Spark. المقارنة المباشرة الوحيدة التي نعرفها تخص AMD Ryzen AI Halo، وهي موصوفة في [صفحة الفئة](/ar/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark).
+- **يناسب مستخدمي نماذج فئة 100B:** شغّل المراجعون GPT-OSS 120B بنحو 24 إلى 40 token في الثانية على هذا العتاد.
+- **تجنّبه إذا احتجت أكثر من 128 GB:** الذاكرة ملحومة؛ اختر نظامًا بذاكرة 192 GB أو انتظر Z2 Mini G3a الموصوف أدناه.
+- [Framework Desktop](/ar/local-llms/framework-desktop-local-ai-workstation): يقدم إعداد 192 GB على دفعات محدودة، بينما يتوقف G1a عند 128 GB.
+- Apple Mac Studio: ترى Serious Insights أنه أنسب لسير العمل على macOS وMLX، وأن G1a أنسب للذكاء الاصطناعي المحلي على Windows.
+- HP Z2 Mini G3a: الخليفة المُعلن
+- **أعلنت HP عن Z2 Mini G3a في 9 ديسمبر 2026 بذاكرة تصل إلى 192 GB، يمكن تخصيص ما يصل إلى 160 GB منها للرسومات.** ينتقل إلى سلسلة Ryzen AI Max PRO 400، وتذكر [صفحة HP](https://www.hp.com/us-en/workstations/z2-mini-a.html) أن نسختي 128 و192 GB تعملان حتى 8000 MT/s وأن سعة 192 GB تقتصر على إعدادات محددة
+- يذكر موقع [Ubergizmo](https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/) أنه سيتوفر على HP.com ابتداءً من فبراير 2027. لم نجد سعرًا معلنًا ولا اختبارًا مستقلًا، لذا فالطراز الذي يمكن مقارنته وشراؤه حاليًا هو G1a.
+- في 13 ديسمبر 2026 عرض Staples وQuill طرازات 128 GB من $5,143.86 (1 TB، Staples) إلى $6,652.19 (2 TB، Staples). وفي أوروبا عرض billiger.de طراز 2 TB ابتداءً من €5,315.96، وعرضه Bechtle النمسا بسعر €6,297.60 شامل الضريبة.
+- ما سرعة HP Z2 Mini G1a في تشغيل نماذج LLM المحلية؟
+- على GPT-OSS 120B في LM Studio قاست StorageReview نحو 40 token في الثانية وHotHardware نحو 24. وعلى Gemma 3 70B في Ollama قاست StorageReview ‏4.24 token في الثانية. لم تختبر PromptQuorum هذا الجهاز.
+- هل هناك طراز أحدث من Z2 Mini G1a؟
+- نعم. أعلنت HP في 9 ديسمبر 2026 عن Z2 Mini G3a بذاكرة تصل إلى 192 GB، ويُتوقع توفره على HP.com من فبراير 2027، ولم نجد سعرًا معلنًا.
+- https://www.hp.com/ie-en/products/workstations/product-details/product-specifications/2103118686
+- المنافذ ومزود الطاقة 300 W وفتحات M.2، لطراز SKU بسعة 32 GB.
+- https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c09133726
+- HP QuickSpecs: Z2 Mini G1a
+- الوثيقة التقنية من HP لمختلف الإعدادات.
+- HP: صفحة منتج Z2 Mini G3a
+- https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/
+- Ubergizmo: إعلان HP Z2 Mini G3a
+- تاريخ الإعلان والتوفر المتوقع.
+- https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html
+- Notebookcheck: مراجعة HP Z2 Mini G1a
+- قياسات الضجيج والطاقة ووضع Quiet على وحدة بسعة 64 GB.
+- https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464
+- Staples: HP Z2 Mini G1a 128 GB / 2 TB
+- https://www.quill.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/cbs/55523015.html
+- Quill: HP Z2 Mini G1a 128 GB / 2 TB
+- https://www.bechtle.com/at/shop/hp-z2-mini-g1a-raim-plus-pro-128-gb-2-tb--4923104--p
+- Bechtle النمسا: HP Z2 Mini G1a 128 GB / 2 TB
+- السعر باليورو شامل الضريبة وسرعة الذاكرة والضمان.
+- https://www.billiger.de/baseproducts/113322-hp-z2-mini-g1a
+- billiger.de: مقارنة أسعار HP Z2 Mini G1a
+- موقع ألماني لمقارنة الأسعار.
+- HP Z2 Mini G1a는 AMD Ryzen AI Max+ PRO 395와 최대 128GB의 납땜형 LPDDR5X 메모리를 갖춘 약 3 L 크기의 워크스테이션입니다. HP에 따르면 이 중 최대 96GB를 GPU에 할당할 수 있습니다. Strix Halo 플랫폼 기반의 HP 워크스테이션 라인 제품으로, Ryzen AI Max+ 395의 PRO 버전을 사용하며 Flex I/O 확장 슬롯을 제공합니다. 이 페이지는 HP 사양, 판매처 목록, 제3자 보고를 바탕으로 하며 PromptQuorum은 이 기기를 테스트하지 않았습니다. HP는 
+- 로컬 AI용 HP Z2 Mini G1a: 사양, 128GB 모델 $5,144~$6,652 판매가, 독립 LLM 결과와 후속 모델 G3a.
+- **HP Z2 Mini G1a는 최대 128GB의 통합 메모리를 갖춘 소형 Ryzen AI Max+ PRO 395 워크스테이션으로, HP의 워크스테이션 라인을 원하는 구매자를 위한 제품입니다.** 결정적인 단서는 가격입니다. 2026년 12월 13일 Staples와 Quill은 128GB 모델을 $5,144~$6,652에 게시했습니다.
+- 100B급 모델을 불러올 수 있습니다. LM Studio에서 GPT-OSS 120B를 실행했을 때 StorageReview는 초당 약 40토큰, HotHardware는 약 24토큰을 보고했습니다. 두 곳 모두 다른 Strix Halo 기기에 쓰이는 칩의 PRO 버전인 Ryzen AI Max+ PRO 395를 측정했으므로, 이 모델을 고를 이유는 HP 워크스테이션 라인과 포트 구성이며 저희가 입증할 수 있는 속도 우위는 아닙니다.
+- GPT-OSS 120B에서 초당 약 24~40토큰(리뷰 2건)
+- Staples·Quill 게시가: $5,144~$6,652(128GB, 2026년 12월 13일)
+- HP Z2 Mini G3a: 발표된 후속 모델
+- 근거: GPT-OSS 120B에서 StorageReview는 초당 약 40토큰, HotHardware는 약 24토큰을 측정했습니다.
+- 가격: 2026년 12월 13일 기준 Staples와 Quill의 128GB 모델 게시가는 $5,144~$6,652입니다. 가격표를 참고하십시오.
+- 한계: 메모리는 업그레이드할 수 없고, Notebookcheck는 성능 모드에서 최대 70 dB(A)를 측정했습니다.
+- 최대 128GB LPDDR5X, 납땜형, 업그레이드 불가(8000 또는 8533 MT/s, 주석 참조)
+- M.2 2280 PCIe Gen4 슬롯 2개, 게시된 구성은 최대 4TB
+- Windows 11 Pro / Home, Ubuntu 24.04 및 26.04 LTS 인증, WSL2
+- 출처: HP 사양 페이지, Bechtle, StorageReview, HotHardware, Notebookcheck, Serious Insights(아래 링크). 메모리 속도는 서로 다릅니다. Bechtle 목록은 128GB에 8000 MT/s를, 리뷰는 LPDDR5X-8533을 안내합니다. 구매할 SKU의 정확한 사양은 HP 사양서에서 확인하십시오.
+- **2026년 12월 13일 미국의 Staples와 Quill은 128GB 모델을 $5,143.86~$6,652.19에, 오스트리아의 Bechtle은 2TB 모델을 부가세 포함 €6,297.60에 게시했습니다.** 나머지 행은 날짜가 표시된 이전 수치입니다. 구매 전에 판매처 페이지를 확인하십시오.
+- 가격은 각 출처가 게시한 값 그대로이며 환산하지 않았습니다. 미국 가격에는 판매세가 포함되지 않습니다. 보증은 SKU와 판매처마다 다릅니다. Staples 목록은 1년, Bechtle 목록은 3년 현장 보증입니다.
+- **이 기기의 로컬 LLM 수치를 공개한 리뷰를 두 건 찾았으며, 대형 모델에서 결과가 서로 다릅니다.** StorageReview(2025-08-08)는 63.39GB GGUF인 GPT-OSS 120B를 LM Studio에서 GPU로 완전히 오프로드해 초당 약 40토큰으로 실행했습니다. [HotHardware](https://hothardware.com/reviews/hp-z2-mini-g1a-workstation-review)(2025-09-24)는 같은 모델에서 초당 약 24토큰을 보고했으며, 메모리와 소프트웨어 한계로 131
+- Ollama에서 StorageReview는 Gemma 3를 초당 112.18토큰(1.5B), 36.86(7B), 18.90(14B), 9.38(32B), 4.24(70B)로 측정했습니다. GPU 전력은 100 W 바로 아래였고 CPU와 GPU 온도는 51~54 °C였습니다. StorageReview는 이 기기에 Editor\'s Choice 상을 주었습니다.
+- 소음은 BIOS의 성능 모드에 따라 달라집니다. [Notebookcheck](https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html)는 64GB 제품에서 게임 부하 시 최대 70 dB(A), 권장하는 Quiet 모드에서 약 47 dB(A)를 측정했고 소비 전력은 최대 245 W였습니다. HotHardware는 큰 팬 소음을 단점으로
+- Z2 Mini G1a와 DGX Spark를 비교한 독립 자료는 찾지 못했습니다. 저희가 아는 유일한 직접 비교는 AMD Ryzen AI Halo에 관한 것이며 [카테고리 페이지](/ko/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)에서 설명합니다.
+- **100B급 모델 사용자에게 적합:** 리뷰어들은 이 하드웨어에서 GPT-OSS 120B를 초당 약 24~40토큰으로 실행했습니다.
+- **128GB를 넘는 메모리가 필요하다면 피하십시오:** 메모리가 납땜되어 있으므로 192GB 시스템을 고르거나 아래의 Z2 Mini G3a를 기다리십시오.
+- [Framework Desktop](/ko/local-llms/framework-desktop-local-ai-workstation): 192GB 구성을 한정 물량으로 판매합니다. G1a는 128GB까지입니다.
+- Apple Mac Studio: Serious Insights는 macOS와 MLX 작업에는 Mac Studio가, Windows 기반 로컬 AI에는 G1a가 더 맞는다고 봅니다.
+- HP Z2 Mini G3a: 발표된 후속 모델
+- **HP는 2026년 12월 9일 Z2 Mini G3a를 발표했습니다. 메모리는 최대 192GB이며 그중 최대 160GB를 그래픽에 할당할 수 있습니다.** Ryzen AI Max PRO 400 시리즈로 바뀌며, [HP 페이지](https://www.hp.com/us-en/workstations/z2-mini-a.html)에 따르면 128GB와 192GB 구성은 최대 8000 MT/s이고 192GB는 일부 구성에만 제공됩니다.
+- [Ubergizmo](https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/)는 2027년 2월부터 HP.com에서 판매될 예정이라고 전합니다. 발표된 가격과 독립 테스트는 찾지 못했으므로 지금 비교하고 살 수 있는 모델은 G1a입니다.
+- HP Z2 Mini G1a의 가격은 얼마입니까?
+- 2026년 12월 13일 Staples와 Quill은 128GB 모델을 $5,143.86(1TB, Staples)에서 $6,652.19(2TB, Staples)에 게시했습니다. 유럽에서는 billiger.de가 2TB 모델을 €5,315.96부터, 오스트리아 Bechtle이 부가세 포함 €6,297.60에 게시했습니다.
+- HP Z2 Mini G1a는 로컬 LLM을 얼마나 빠르게 실행합니까?
+- LM Studio의 GPT-OSS 120B에서 StorageReview는 초당 약 40토큰, HotHardware는 약 24토큰을 측정했습니다. Ollama의 Gemma 3 70B에서는 StorageReview가 초당 4.24토큰을 측정했습니다. PromptQuorum은 이 기기를 테스트하지 않았습니다.
+- Z2 Mini G1a보다 새로운 모델이 있습니까?
+- 있습니다. HP는 2026년 12월 9일 최대 192GB 메모리의 Z2 Mini G3a를 발표했습니다. 2027년 2월부터 HP.com에서 판매될 예정이며 발표된 가격은 찾지 못했습니다.
+- https://www.hp.com/ie-en/products/workstations/product-details/product-specifications/2103118686
+- 포트, 300 W 전원, M.2 슬롯(32GB SKU 기준).
+- https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c09133726
+- HP QuickSpecs: Z2 Mini G1a
+- https://www.ubergizmo.com/2026/12/hp-ai-workstations-zbook-ultra-g3a-14-z2-mini-g3a/
+- Ubergizmo: HP Z2 Mini G3a 발표
+- https://www.notebookcheck.net/HP-Z2-Mini-G1a-with-AMD-Strix-Halo-review-Compact-workstation-with-Ryzen-AI-Max-and-Radeon-RX-8060S.1069652.0.html
+- Notebookcheck: HP Z2 Mini G1a 리뷰
+- 64GB 제품의 소음, 전력, Quiet 모드 측정.
+- https://www.staples.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/product_IM1YS5464
+- Staples: HP Z2 Mini G1a 128GB / 2TB
+- https://www.quill.com/hp-z2-mini-g1a-desktop-computer-ryzen-ai-max-pro-395-128gb-ram-2tb-ssd-windows-11-pro-mouse-keyboard-included/cbs/55523015.html
+- Quill: HP Z2 Mini G1a 128GB / 2TB
+- https://www.bechtle.com/at/shop/hp-z2-mini-g1a-raim-plus-pro-128-gb-2-tb--4923104--p
+- Bechtle 오스트리아: HP Z2 Mini G1a 128GB / 2TB
+- 부가세 포함 유로 가격, 메모리 속도, 보증.
+- https://www.billiger.de/baseproducts/113322-hp-z2-mini-g1a
+- billiger.de: HP Z2 Mini G1a 가격 비교
