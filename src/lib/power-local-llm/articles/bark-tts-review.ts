@@ -3,6 +3,7 @@
 // Companion to: local-tts-voice-cloning-piper-coqui-xtts.ts (licensing deep dive),
 // elevenlabs-vs-local-tts-piper-xtts.ts (cloud vs. local TTS comparison), and xtts-v2-review.ts (the voice-cloning alternative)
 
+import { authorPerson } from '@/lib/author'
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
@@ -10,8 +11,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/bark-tts-review-hero-en.webp',
@@ -46,7 +47,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'What is Bark and is it still maintained?',
         answer:
-          'Bark is worth using if you want expressive, non-speech-aware audio generation — realistic multilingual speech plus laughter, sighs, gasps, and simple music, all from text prompts, under a fully permissive MIT license that has allowed commercial use since May 1, 2023. It supports 13 languages, ships with 100+ speaker presets, and installs with `pip install git+https://github.com/suno-ai/bark.git` (its own README warns against `pip install bark`, which installs an unrelated package). It does not support custom voice cloning: Suno\'s own documentation states it "does not currently support custom voice cloning." Its maintenance status is a real concern: the public GitHub repository has no commits since April 5, 2024, and while GitHub does not show it as archived, Suno, the company, has since become primarily known for its AI music-generation product, not for Bark. If you need voice cloning, choose XTTS v2 instead (non-commercial license); if you need a fast, permissively licensed engine with active maintenance, choose Piper.',
+          'Bark is worth using if you want expressive, non-speech-aware audio generation — realistic multilingual speech plus laughter, sighs, gasps, and simple music, all from text prompts, under a fully permissive MIT license that has allowed commercial use since May 1, 2023. It supports 13 languages, ships with 100+ speaker presets, and installs with `pip install git+https://github.com/suno-ai/bark.git` (its own README warns against `pip install bark`, which installs an unrelated package). It does not support custom voice cloning: Suno\'s own documentation states it "does not currently support custom voice cloning." Its maintenance status is a real concern: the public GitHub repository has no commits since April 5, 2024, and while GitHub does not show it as archived, Suno, the company, has since become primarily known for its AI music-generation product, not for Bark. If you need voice cloning, choose XTTS v2 instead (non-commercial license); if you need a fast engine with active maintenance, choose Piper (GPL-3.0-or-later, a copyleft license).',
         bullets: [
           'Generates realistic multilingual speech plus non-speech sounds (laughter, sighs, gasps, simple music) from text alone, per its official README.',
           'License: MIT — made fully commercial-use-eligible on May 1, 2023.',
@@ -55,7 +56,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Output is limited to roughly 13-14 seconds per generation, by architecture design, not a bug.',
           'Full model needs about 12 GB VRAM; a small-model flag reduces that to about 8 GB.',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -108,10 +109,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Multilingual speech.** Bark supports 13 languages, per its official README: English, German, Spanish, French, Hindi, Italian, Japanese, Korean, Polish, Portuguese, Russian, Turkish, and simplified Chinese.',
-          '**Non-speech sound generation.** Bark can generate `[laughter]`, `[laughs]`, `[sighs]`, `[gasps]`, and `[clears throat]` as inline text cues, plus simple `[music]`, documented directly in its own README — this is the feature that sets it apart from every other local TTS engine covered on PromptQuorum.',
+          '**Non-speech sound generation.** Bark can generate `[laughter]`, `[laughs]`, `[sighs]`, `[gasps]`, and `[clears throat]` as inline text cues, plus simple `[music]`, documented directly in its own README — this is the feature that sets it apart from the alternatives in the table below.',
           '**100+ speaker presets.** Bark ships with over 100 built-in speaker presets across its supported languages, selectable via a `history_prompt` argument (for example `v2/en_speaker_6`) rather than a reference audio clip.',
           '**No custom voice cloning.** Suno\'s own documentation states plainly that Bark "does not currently support custom voice cloning" — it can match the tone, pitch, emotion, and prosody of a given preset, but it cannot clone an arbitrary person\'s voice from a reference recording the way [XTTS v2](/power-local-llm/xtts-v2-review) does.',
           '**Non-deterministic output.** Bark\'s own README describes it as taking "creative liberties in its generations, resulting in higher-variance model outputs than traditional text-to-speech approaches" — running the same prompt twice can produce noticeably different results.',
+          '**More sound cues.** The README also lists `♪` for song lyrics, `—` or `...` for hesitations, CAPITALIZATION to emphasize a word, and `[MAN]` or `[WOMAN]` to bias the speaker. It calls this a list of known cues, not a guarantee.',
+          '**Language handling.** Bark detects the language from the input text. The README says English quality is best for now, and a preset from another language usually gives an accent, such as English with a German accent.',
         ],
         note: 'Bark is a research-grade generative audio model, not a drop-in production TTS replacement — its own documentation is candid about the variance and limitations described above.',
       },
@@ -145,21 +148,36 @@ audio_array = generate_audio(
 # Reduce GPU memory use on smaller cards
 import os
 os.environ["SUNO_OFFLOAD_CPU"] = "True"
-os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
+os.environ["SUNO_USE_SMALL_MODELS"] = "True"
+
+# Command line
+python -m bark --text "Hello, my name is Suno." --output_filename "example.wav"
+
+# Alternative: Hugging Face Transformers (4.31.0 or later)
+from transformers import AutoProcessor, BarkModel
+
+processor = AutoProcessor.from_pretrained("suno/bark-small")
+model = BarkModel.from_pretrained("suno/bark-small")
+inputs = processor("Hello [laughs]", voice_preset="v2/en_speaker_6")
+audio_array = model.generate(**inputs).cpu().numpy().squeeze()
+sample_rate = model.generation_config.sample_rate`,
         codeLanguage: 'python',
         note: 'The `SUNO_OFFLOAD_CPU` and `SUNO_USE_SMALL_MODELS` environment variables and the `pip install bark` warning are documented directly in Bark\'s own [README](https://github.com/suno-ai/bark) — set them before calling `preload_models()`.',
         items: [
           '**Keep prompts to roughly 13-14 seconds of spoken text.** Bark\'s own README explains this is an architecture limit, not a bug: "Bark is a GPT-style model, and its architecture/context window is optimized to output generations with roughly this length." Longer narration needs to be split into chunks and stitched together.',
           '**Expect variance between runs.** Because output is non-deterministic, generate a few takes of any line you need to sound a specific way and pick the best one, rather than assuming the first take is representative.',
+          '**Loading errors on newer PyTorch.** Bark\'s loader calls `torch.load` without setting `weights_only`, and PyTorch 2.6 changed that default. [Open issues](https://github.com/suno-ai/bark/issues/626) report that model loading fails there. The Transformers route or an older PyTorch version are options; PromptQuorum has not tested either.',
+          '**Long text.** The repository ships a [long-form generation notebook](https://github.com/suno-ai/bark/blob/main/notebooks/long_form_generation.ipynb) that splits a script into sentences and joins the audio. In Transformers, [available since version 4.31.0](https://huggingface.co/docs/transformers/model_doc/bark), `enable_cpu_offload()` lowers GPU memory use (CUDA and Accelerate needed).',
         ],
       },
       licenseCost: {
         id: 'license-cost',
         title: 'License and Maintenance Status',
         content: [
-          '**Bark is licensed under the MIT License.** Its README states plainly: "Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!" — dated May 1, 2023. Unlike [XTTS v2](/power-local-llm/xtts-v2-review) (non-commercial CPML) or F5-TTS (CC-BY-NC-4.0), there is no commercial restriction on Bark\'s model weights or outputs. This is a factual summary of the license\'s general shape, not legal advice — read the MIT License text yourself before commercial deployment.',
-          '**Maintenance is the real open question, not the license.** The public [suno-ai/bark](https://github.com/suno-ai/bark) repository\'s commit history shows no commits since April 5, 2024, as of this review\'s publication. GitHub does not display the repository as archived, and issues continue to be opened by the community, but PromptQuorum found no evidence of maintainer activity, releases, or fixes in that window. Suno, the company, has since become primarily known for its AI music-generation product rather than for Bark, and PromptQuorum could not confirm whether Suno currently assigns any engineering resources to the Bark repository.',
+          '**Bark is licensed under the MIT License.** Its README states plainly: "Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!" — dated May 1, 2023. Unlike [XTTS v2](/power-local-llm/xtts-v2-review) (non-commercial CPML) or F5-TTS (CC-BY-NC-4.0), the MIT License itself sets no commercial restriction on Bark. This is a factual summary of the license\'s general shape, not legal advice — read the MIT License text yourself before commercial deployment.',
+          '**Maintenance is the real open question, not the license.** The public [suno-ai/bark](https://github.com/suno-ai/bark) repository\'s commit history shows no commits since April 5, 2024. GitHub does not display the repository as archived, and issues continue to be opened by the community, but PromptQuorum found no evidence of maintainer activity, releases, or fixes in that window. Suno, the company, has since become primarily known for its AI music-generation product rather than for Bark, and PromptQuorum could not confirm whether Suno currently assigns any engineering resources to the Bark repository.',
           '**Treat "actively maintained" as unconfirmed.** If you depend on Bark for a production use case, budget for the possibility that no further updates, security patches, or bug fixes will arrive, and evaluate actively maintained alternatives like [Coqui TTS](/power-local-llm/coqui-tts-review) (via the community-maintained idiap/coqui-ai-TTS fork) or [Piper](/power-local-llm/piper-tts-review) if ongoing maintenance matters for your use case.',
+          '**Two dates and one caveat.** The last commit on the main branch is dated April 5, 2024; GitHub records the last push to the repository on August 19, 2024. The [Hugging Face model card](https://huggingface.co/suno/bark) also says the model is meant for research purposes only, while the GitHub README states it is available for commercial use. Check both before you ship a product.',
         ],
         faqs: [
           {
@@ -200,12 +218,12 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           },
           {
             'Tool': '[StyleTTS 2](https://github.com/yl4579/StyleTTS2)',
-            'Best fit': 'Highest natural-sounding English narration quality (no voice cloning)',
+            'Best fit': 'Research model for natural English narration (no packaged voice cloning)',
             'License': 'MIT',
           },
           {
             'Tool': '[Piper](/power-local-llm/piper-tts-review)',
-            'Best fit': 'Fastest CPU-only synthesis, actively maintained, real-time on a Raspberry Pi',
+            'Best fit': 'Fast CPU-only synthesis, actively maintained, real-time on a Raspberry Pi',
             'License': 'GPL-3.0-or-later',
           },
           {
@@ -247,23 +265,50 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
             q: 'How much GPU memory does Bark need?',
             a: 'The full model needs approximately 12 GB of VRAM, per its own README. Setting the `SUNO_USE_SMALL_MODELS=True` environment variable loads smaller models that fit into approximately 8 GB, and `SUNO_OFFLOAD_CPU=True` offloads models to CPU between generations to reduce memory use further.',
           },
+          {
+            q: 'Is Bark a speech-to-text tool?',
+            a: 'No. Bark turns text into audio; it does not transcribe recordings. For speech-to-text, see [Whisper.cpp](/power-local-llm/whisper-cpp-review) or [Faster Whisper](/power-local-llm/faster-whisper-review).',
+          },
+          {
+            q: 'Is there a Bark 3.0, and what does "v2" mean?',
+            a: 'The repository lists no releases or tags, and PromptQuorum found no Bark 3.0. The "v2" in names such as `v2/en_speaker_6` refers to a set of speaker presets. Suno\'s text-to-music models are a separate product, as the notice at the top of the README says.',
+          },
+          {
+            q: 'How large is the Bark download, and does it run on a CPU?',
+            a: 'With the original package, the three main checkpoints are about 13 GB for the full model and about 4.7 GB for the small one, based on the file sizes on [Hugging Face](https://huggingface.co/suno/bark/tree/main). Bark runs on CPU and GPU, but the README warns that CPU inference can be much slower. With CPU offload and small models, it says cards down to about 2 GB can work.',
+          },
+          {
+            q: 'Which languages does Bark support?',
+            a: '13: English, German, Spanish, French, Hindi, Italian, Japanese, Korean, Polish, Portuguese, Russian, Turkish and simplified Chinese. Arabic, Ukrainian and Norwegian are not in the README list.',
+          },
+          {
+            q: 'Can other tools add voice cloning to Bark?',
+            a: 'The community [coqui-ai-TTS fork documentation](https://coqui-tts.readthedocs.io/en/latest/models/bark.html) describes cloning with Bark from a reference recording, using a third-party method that Suno does not support. PromptQuorum has not tested it. Only clone a voice with the speaker\'s consent.',
+          },
+          {
+            q: 'Can I run Bark without Python?',
+            a: '[bark.cpp](https://github.com/PABannier/bark.cpp) is a community C/C++ implementation with 4, 5 and 8-bit quantization and Metal and CUDA backends, under the MIT License. GitHub shows its last push in November 2024, so check its state before relying on it.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Bark remains the most distinctive local text-to-audio model covered on PromptQuorum: nothing else in this comparison set generates laughter, sighs, and simple music from inline text cues under a fully permissive MIT license. For expressive, non-speech-aware audio in personal projects, prototypes, or commercial products where the license needs to be unambiguous, Bark is a genuinely capable and low-risk choice on the licensing side. The two decisions that actually matter for most readers are its lack of custom voice cloning and its uncertain maintenance status: the public GitHub repository has had no commits since April 5, 2024, and Suno\'s public focus has shifted to AI music generation. If you need to clone a specific person\'s voice, use [XTTS v2](/power-local-llm/xtts-v2-review) instead (non-commercial license). If you need active maintenance and a fast, permissively licensed engine for production, consider [Piper](/power-local-llm/piper-tts-review) or the community-maintained [Coqui TTS toolkit](/power-local-llm/coqui-tts-review). For a managed commercial alternative, see the [ElevenLabs comparison](/power-local-llm/elevenlabs-vs-local-tts-piper-xtts).',
+          'Bark stands out for one thing: it generates laughter, sighs, and simple music from inline text cues under a fully permissive MIT license. For expressive, non-speech-aware audio in personal projects, prototypes, or commercial products where the license needs to be unambiguous, Bark is a capable option with a permissive license; note the research-only wording on its model card. The two decisions that actually matter for most readers are its lack of custom voice cloning and its uncertain maintenance status: the public GitHub repository has had no commits since April 5, 2024, and Suno\'s public focus has shifted to AI music generation. If you need to clone a specific person\'s voice, use [XTTS v2](/power-local-llm/xtts-v2-review) instead (non-commercial license). If you need a fast, actively maintained engine for production, consider [Piper](/power-local-llm/piper-tts-review) or the community-maintained [Coqui TTS toolkit](/power-local-llm/coqui-tts-review). For a managed commercial alternative, see the [ElevenLabs comparison](/power-local-llm/elevenlabs-vs-local-tts-piper-xtts).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
           '[Bark on GitHub](https://github.com/suno-ai/bark) — the official README: languages, speaker presets, non-speech sound tags, license, and installation instructions.',
-          '[Bark commit history](https://github.com/suno-ai/bark/commits/main) — the public record of maintenance activity, showing no commits since April 5, 2024 as of this review\'s publication.',
+          '[Bark commit history](https://github.com/suno-ai/bark/commits/main) — the public record of maintenance activity, showing no commits since April 5, 2024.',
           '[Bark on Hugging Face](https://huggingface.co/suno/bark) — the model card, mirroring the GitHub README\'s feature and license description.',
           '[XTTS v2 Review](/power-local-llm/xtts-v2-review) — PromptQuorum\'s dedicated review of the voice-cloning alternative Bark does not provide.',
           '[Local TTS & Voice Cloning Licenses](/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — full licensing comparison across local TTS engines.',
+          '[Bark in Hugging Face Transformers](https://huggingface.co/docs/transformers/model_doc/bark) — usage, voice presets and memory optimizations.',
+          '[coqui-ai-TTS: Bark](https://coqui-tts.readthedocs.io/en/latest/models/bark.html) — how the community fork runs Bark, including reference-audio cloning.',
+          '[bark.cpp](https://github.com/PABannier/bark.cpp) — community C/C++ implementation of Bark.',
         ],
       },
       relatedReading: {
@@ -274,7 +319,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '[Coqui TTS Review](/power-local-llm/coqui-tts-review) — a community-maintained toolkit and an actively developed alternative to a dormant project.',
           '[Local TTS & Voice Cloning Licenses: Piper, XTTS v2, F5-TTS and Coqui](/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — the licensing deep dive across all major local TTS engines.',
           '[ElevenLabs vs Piper vs XTTS v2](/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — the cloud-vs-local comparison for readers deciding whether to self-host.',
-          '[Piper TTS Review](/power-local-llm/piper-tts-review) — the fast, permissively licensed, actively maintained, CPU-only local TTS alternative.',
+          '[Piper TTS Review](/power-local-llm/piper-tts-review) — the fast, actively maintained, CPU-only local TTS alternative under GPL-3.0-or-later.',
         ],
       },
     },
@@ -287,8 +332,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       url: 'https://www.promptquorum.com/power-local-llm/bark-tts-review',
       inLanguage: 'en',
       datePublished: '2026-09-06',
-      dateModified: '2026-09-06',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -314,8 +359,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/bark-tts-review-hero-de.webp',
@@ -350,7 +395,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       en: {
         question: 'Was ist Bark und wird es noch gepflegt?',
         answer:
-          'Bark lohnt sich, wenn Sie ausdrucksstarke, nicht-sprachbewusste Audio-Generierung wollen — realistische mehrsprachige Sprache plus Lachen, Seufzen, Keuchen und einfache Musik, allein aus Textvorgaben, unter einer vollständig freizügigen MIT-Lizenz, die seit dem 1. Mai 2023 kommerzielle Nutzung erlaubt. Es unterstützt 13 Sprachen, wird mit über 100 Sprecher-Presets ausgeliefert und wird installiert mit `pip install git+https://github.com/suno-ai/bark.git` (das eigene README warnt vor `pip install bark`, das ein anderes, nicht zugehöriges Paket installiert). Es unterstützt kein individuelles Voice-Cloning: Sunos eigene Dokumentation besagt, es „unterstützt derzeit kein individuelles Voice-Cloning". Sein Pflegestatus ist ein echtes Problem: Das öffentliche GitHub-Repository zeigt seit dem 5. April 2024 keine Commits, und obwohl GitHub es nicht als archiviert anzeigt, ist Suno, das Unternehmen, inzwischen vor allem für sein KI-Musikgenerierungsprodukt bekannt, nicht für Bark. Wenn Sie Voice-Cloning benötigen, wählen Sie stattdessen XTTS v2 (nicht-kommerzielle Lizenz); wenn Sie eine schnelle, freizügig lizenzierte Engine mit aktiver Pflege benötigen, wählen Sie Piper.',
+          'Bark lohnt sich, wenn Sie ausdrucksstarke Audio-Generierung mit nicht-sprachlichen Lauten wollen — realistische mehrsprachige Sprache plus Lachen, Seufzen, Keuchen und einfache Musik, allein aus Textvorgaben, unter einer vollständig freizügigen MIT-Lizenz, die seit dem 1. Mai 2023 kommerzielle Nutzung erlaubt. Es unterstützt 13 Sprachen, wird mit über 100 Sprecher-Presets ausgeliefert und wird installiert mit `pip install git+https://github.com/suno-ai/bark.git` (das eigene README warnt vor `pip install bark`, das ein anderes, nicht zugehöriges Paket installiert). Es unterstützt kein individuelles Voice-Cloning: Sunos eigene Dokumentation besagt, es „unterstützt derzeit kein individuelles Voice-Cloning". Sein Pflegestatus ist ein echtes Problem: Das öffentliche GitHub-Repository zeigt seit dem 5. April 2024 keine Commits, und obwohl GitHub es nicht als archiviert anzeigt, ist Suno, das Unternehmen, inzwischen vor allem für sein KI-Musikgenerierungsprodukt bekannt, nicht für Bark. Wenn Sie Voice-Cloning benötigen, wählen Sie stattdessen XTTS v2 (nicht-kommerzielle Lizenz); wenn Sie eine schnelle Engine mit aktiver Pflege benötigen, wählen Sie Piper (GPL-3.0-or-later, eine Copyleft-Lizenz).',
         bullets: [
           'Erzeugt realistische mehrsprachige Sprache plus nicht-sprachliche Laute (Lachen, Seufzen, Keuchen, einfache Musik) allein aus Text, laut offiziellem README.',
           'Lizenz: MIT — seit dem 1. Mai 2023 vollständig kommerziell nutzbar.',
@@ -359,7 +404,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           'Ausgabe ist architekturbedingt auf etwa 13-14 Sekunden pro Generierung begrenzt.',
           'Das vollständige Modell benötigt etwa 12 GB VRAM; ein Small-Model-Flag reduziert dies auf etwa 8 GB.',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -412,10 +457,12 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
         ],
         items: [
           '**Mehrsprachige Sprache.** Bark unterstützt laut offiziellem README 13 Sprachen: Englisch, Deutsch, Spanisch, Französisch, Hindi, Italienisch, Japanisch, Koreanisch, Polnisch, Portugiesisch, Russisch, Türkisch und vereinfachtes Chinesisch.',
-          '**Erzeugung nicht-sprachlicher Laute.** Bark kann `[laughter]`, `[laughs]`, `[sighs]`, `[gasps]` und `[clears throat]` als eingebettete Text-Hinweise erzeugen, dazu einfaches `[music]`, direkt im eigenen README dokumentiert — dieses Merkmal hebt es von jeder anderen bei PromptQuorum behandelten lokalen TTS-Engine ab.',
+          '**Erzeugung nicht-sprachlicher Laute.** Bark kann `[laughter]`, `[laughs]`, `[sighs]`, `[gasps]` und `[clears throat]` als eingebettete Text-Hinweise erzeugen, dazu einfaches `[music]`, direkt im eigenen README dokumentiert — dieses Merkmal hebt es von den Alternativen in der Tabelle unten ab.',
           '**Über 100 Sprecher-Presets.** Bark wird mit über 100 integrierten Sprecher-Presets über die unterstützten Sprachen hinweg ausgeliefert, auswählbar über ein `history_prompt`-Argument (zum Beispiel `v2/en_speaker_6`) statt über einen Referenz-Audioclip.',
           '**Kein individuelles Voice-Cloning.** Sunos eigene Dokumentation besagt unmissverständlich, dass Bark „derzeit kein individuelles Voice-Cloning unterstützt" — es kann Ton, Tonhöhe, Emotion und Prosodie eines gegebenen Presets nachbilden, aber es kann nicht die Stimme einer beliebigen Person aus einer Referenzaufnahme klonen, wie es [XTTS v2](/de/power-local-llm/xtts-v2-review) tut.',
           '**Nicht-deterministische Ausgabe.** Bark beschreibt sich im eigenen README selbst als nehme sich „kreative Freiheiten bei seinen Generierungen, was zu Modellausgaben mit höherer Varianz führt als bei herkömmlichen Text-zu-Sprache-Ansätzen" — dieselbe Eingabe zweimal auszuführen kann merklich unterschiedliche Ergebnisse liefern.',
+          '**Weitere Klang-Hinweise.** Das README nennt außerdem `♪` für Liedtexte, `—` oder `...` für Zögern, GROSSSCHREIBUNG zur Betonung eines Wortes sowie `[MAN]` oder `[WOMAN]`, um die Stimme in eine Richtung zu lenken. Es bezeichnet dies als Liste bekannter Hinweise, nicht als Garantie.',
+          '**Umgang mit Sprachen.** Bark erkennt die Sprache aus dem Eingabetext. Laut README ist die englische Qualität derzeit am besten, und ein Preset einer anderen Sprache erzeugt meist einen Akzent, etwa Englisch mit deutschem Akzent.',
         ],
         note: 'Bark ist ein generatives Audio-Modell auf Forschungsniveau, kein direkter Ersatz für produktive TTS — die eigene Dokumentation ist offen über die oben beschriebene Varianz und die Grenzen.',
       },
@@ -449,21 +496,36 @@ audio_array = generate_audio(
 # GPU-Speicherverbrauch auf kleineren Karten reduzieren
 import os
 os.environ["SUNO_OFFLOAD_CPU"] = "True"
-os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
+os.environ["SUNO_USE_SMALL_MODELS"] = "True"
+
+# Kommandozeile
+python -m bark --text "Hello, my name is Suno." --output_filename "example.wav"
+
+# Alternative: Hugging Face Transformers (ab 4.31.0)
+from transformers import AutoProcessor, BarkModel
+
+processor = AutoProcessor.from_pretrained("suno/bark-small")
+model = BarkModel.from_pretrained("suno/bark-small")
+inputs = processor("Hello [laughs]", voice_preset="v2/en_speaker_6")
+audio_array = model.generate(**inputs).cpu().numpy().squeeze()
+sample_rate = model.generation_config.sample_rate`,
         codeLanguage: 'python',
         note: 'Die Umgebungsvariablen `SUNO_OFFLOAD_CPU` und `SUNO_USE_SMALL_MODELS` sowie die Warnung vor `pip install bark` sind direkt in Barks eigenem [README](https://github.com/suno-ai/bark) dokumentiert — setzen Sie sie vor dem Aufruf von `preload_models()`.',
         items: [
           '**Halten Sie Prompts auf etwa 13-14 Sekunden gesprochenen Text.** Barks eigenes README erklärt, dass dies eine Architekturgrenze und kein Fehler ist: „Bark ist ein GPT-artiges Modell, und seine Architektur/sein Kontextfenster ist darauf optimiert, Generierungen mit ungefähr dieser Länge auszugeben." Längere Erzähltexte müssen in Abschnitte aufgeteilt und anschließend zusammengefügt werden.',
           '**Rechnen Sie mit Varianz zwischen den Läufen.** Da die Ausgabe nicht-deterministisch ist, generieren Sie für jede Zeile, die spezifisch klingen soll, mehrere Durchläufe und wählen Sie den besten aus, statt anzunehmen, dass der erste Durchlauf repräsentativ ist.',
+          '**Ladefehler mit neuerem PyTorch.** Barks Ladefunktion ruft `torch.load` auf, ohne `weights_only` zu setzen, und PyTorch 2.6 hat diesen Standardwert geändert. [Offene Issues](https://github.com/suno-ai/bark/issues/626) berichten, dass das Laden der Modelle dort scheitert. Der Weg über Transformers oder eine ältere PyTorch-Version sind Optionen; PromptQuorum hat keine davon getestet.',
+          '**Lange Texte.** Das Repository enthält ein [Notebook zur Langform-Generierung](https://github.com/suno-ai/bark/blob/main/notebooks/long_form_generation.ipynb), das ein Skript in Sätze teilt und das Audio zusammenfügt. In Transformers, [verfügbar ab Version 4.31.0](https://huggingface.co/docs/transformers/model_doc/bark), senkt `enable_cpu_offload()` den GPU-Speicherbedarf (CUDA und Accelerate nötig).',
         ],
       },
       licenseCost: {
         id: 'license-cost',
         title: 'Lizenz und Pflegestatus',
         content: [
-          '**Bark steht unter der MIT-Lizenz.** Das README besagt unmissverständlich: „Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!" — datiert auf den 1. Mai 2023. Anders als [XTTS v2](/de/power-local-llm/xtts-v2-review) (nicht-kommerzielle CPML) oder F5-TTS (CC-BY-NC-4.0) gibt es keine kommerzielle Einschränkung für Barks Modellgewichte oder Ausgaben. Dies ist eine faktische Zusammenfassung der allgemeinen Form der Lizenz, keine Rechtsberatung — lesen Sie den MIT-Lizenztext selbst, bevor Sie kommerziell einsetzen.',
-          '**Die Pflege ist die eigentliche offene Frage, nicht die Lizenz.** Die Commit-Historie des öffentlichen [suno-ai/bark](https://github.com/suno-ai/bark)-Repositorys zeigt zum Zeitpunkt der Veröffentlichung dieser Rezension seit dem 5. April 2024 keine Commits mehr. GitHub zeigt das Repository nicht als archiviert an, und die Community eröffnet weiterhin Issues, doch PromptQuorum fand keine Belege für Maintainer-Aktivität, Releases oder Fixes in diesem Zeitraum. Suno, das Unternehmen, ist inzwischen vor allem für sein KI-Musikgenerierungsprodukt bekannt, nicht für Bark, und PromptQuorum konnte nicht bestätigen, ob Suno derzeit überhaupt Entwicklungsressourcen für das Bark-Repository bereitstellt.',
+          '**Bark steht unter der MIT-Lizenz.** Das README besagt unmissverständlich: „Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!" — datiert auf den 1. Mai 2023. Anders als [XTTS v2](/de/power-local-llm/xtts-v2-review) (nicht-kommerzielle CPML) oder F5-TTS (CC-BY-NC-4.0) enthält die MIT-Lizenz selbst keine kommerzielle Einschränkung für Bark. Dies ist eine faktische Zusammenfassung der allgemeinen Form der Lizenz, keine Rechtsberatung — lesen Sie den MIT-Lizenztext selbst, bevor Sie kommerziell einsetzen.',
+          '**Die Pflege ist die eigentliche offene Frage, nicht die Lizenz.** Die Commit-Historie des öffentlichen [suno-ai/bark](https://github.com/suno-ai/bark)-Repositorys zeigt seit dem 5. April 2024 keine Commits mehr. GitHub zeigt das Repository nicht als archiviert an, und die Community eröffnet weiterhin Issues, doch PromptQuorum fand keine Belege für Maintainer-Aktivität, Releases oder Fixes in diesem Zeitraum. Suno, das Unternehmen, ist inzwischen vor allem für sein KI-Musikgenerierungsprodukt bekannt, nicht für Bark, und PromptQuorum konnte nicht bestätigen, ob Suno derzeit überhaupt Entwicklungsressourcen für das Bark-Repository bereitstellt.',
           '**Behandeln Sie „aktiv gepflegt" als unbestätigt.** Wenn Sie für einen Produktiveinsatz auf Bark angewiesen sind, kalkulieren Sie die Möglichkeit ein, dass keine weiteren Updates, Sicherheitspatches oder Fehlerbehebungen mehr erscheinen, und prüfen Sie aktiv gepflegte Alternativen wie [Coqui TTS](/de/power-local-llm/coqui-tts-review) (über den community-gepflegten Fork idiap/coqui-ai-TTS) oder [Piper](/de/power-local-llm/piper-tts-review), wenn laufende Pflege für Ihren Anwendungsfall wichtig ist.',
+          '**Zwei Daten und ein Vorbehalt.** Der letzte Commit im Hauptzweig stammt vom 5. April 2024; GitHub verzeichnet den letzten Push ins Repository am 19. August 2024. Die [Modellkarte auf Hugging Face](https://huggingface.co/suno/bark) sagt zudem, das Modell sei nur für Forschungszwecke gedacht, während das GitHub-README die kommerzielle Nutzung erlaubt. Prüfen Sie beides, bevor Sie ein Produkt ausliefern.',
         ],
         faqs: [
           {
@@ -504,12 +566,12 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           },
           {
             'Tool': '[StyleTTS 2](https://github.com/yl4579/StyleTTS2)',
-            'Am besten für': 'Höchste natürlich klingende englische Narrationsqualität (kein Voice-Cloning)',
+            'Am besten für': 'Forschungsmodell für natürliche englische Narration (kein fertiges Voice-Cloning)',
             'Lizenz': 'MIT',
           },
           {
             'Tool': '[Piper](/de/power-local-llm/piper-tts-review)',
-            'Am besten für': 'Schnellste reine CPU-Synthese, aktiv gepflegt, Echtzeit auf einem Raspberry Pi',
+            'Am besten für': 'Schnelle reine CPU-Synthese, aktiv gepflegt, Echtzeit auf einem Raspberry Pi',
             'Lizenz': 'GPL-3.0-or-later',
           },
           {
@@ -551,23 +613,50 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
             q: 'Wie viel GPU-Speicher benötigt Bark?',
             a: 'Das vollständige Modell benötigt laut eigenem README etwa 12 GB VRAM. Das Setzen der Umgebungsvariable `SUNO_USE_SMALL_MODELS=True` lädt kleinere Modelle, die in etwa 8 GB passen, und `SUNO_OFFLOAD_CPU=True` lagert Modelle zwischen Generierungen auf die CPU aus, um den Speicherverbrauch weiter zu reduzieren.',
           },
+          {
+            q: 'Ist Bark ein Speech-to-Text-Tool?',
+            a: 'Nein. Bark wandelt Text in Audio um; es transkribiert keine Aufnahmen. Für Speech-to-Text siehe [Whisper.cpp](/de/power-local-llm/whisper-cpp-review) oder [Faster Whisper](/de/power-local-llm/faster-whisper-review).',
+          },
+          {
+            q: 'Gibt es Bark 3.0, und was bedeutet „v2"?',
+            a: 'Das Repository führt keine Releases oder Tags, und PromptQuorum hat kein Bark 3.0 gefunden. Das „v2" in Namen wie `v2/en_speaker_6` bezeichnet einen Satz von Sprecher-Presets. Sunos Text-zu-Musik-Modelle sind ein eigenes Produkt, wie der Hinweis am Anfang des README sagt.',
+          },
+          {
+            q: 'Wie groß ist der Bark-Download, und läuft es auf der CPU?',
+            a: 'Beim Originalpaket sind die drei Haupt-Checkpoints für das volle Modell etwa 13 GB groß und für das kleine etwa 4,7 GB, berechnet aus den Dateigrößen auf [Hugging Face](https://huggingface.co/suno/bark/tree/main). Bark läuft auf CPU und GPU, doch das README warnt, dass die CPU deutlich langsamer sein kann. Mit CPU-Offload und kleinen Modellen sollen laut README Karten ab etwa 2 GB funktionieren.',
+          },
+          {
+            q: 'Welche Sprachen unterstützt Bark?',
+            a: '13: Englisch, Deutsch, Spanisch, Französisch, Hindi, Italienisch, Japanisch, Koreanisch, Polnisch, Portugiesisch, Russisch, Türkisch und vereinfachtes Chinesisch. Arabisch, Ukrainisch und Norwegisch stehen nicht in der Liste des README.',
+          },
+          {
+            q: 'Können andere Tools Bark um Voice-Cloning ergänzen?',
+            a: 'Die [Dokumentation des Community-Forks coqui-ai-TTS](https://coqui-tts.readthedocs.io/en/latest/models/bark.html) beschreibt das Klonen mit Bark aus einer Referenzaufnahme, mit einer Drittanbieter-Methode, die Suno nicht unterstützt. PromptQuorum hat sie nicht getestet. Klonen Sie eine Stimme nur mit Einwilligung der betreffenden Person.',
+          },
+          {
+            q: 'Kann ich Bark ohne Python ausführen?',
+            a: '[bark.cpp](https://github.com/PABannier/bark.cpp) ist eine C/C++-Implementierung aus der Community mit 4-, 5- und 8-Bit-Quantisierung sowie Metal- und CUDA-Backends unter MIT-Lizenz. GitHub zeigt den letzten Push im November 2024, prüfen Sie daher den Stand, bevor Sie sich darauf verlassen.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Bark bleibt das markanteste lokale Text-zu-Audio-Modell, das bei PromptQuorum behandelt wird: Nichts anderes in diesem Vergleichsfeld erzeugt Lachen, Seufzen und einfache Musik aus eingebetteten Text-Hinweisen unter einer vollständig freizügigen MIT-Lizenz. Für ausdrucksstarkes, nicht-sprachbewusstes Audio in privaten Projekten, Prototypen oder kommerziellen Produkten, bei denen die Lizenz eindeutig sein muss, ist Bark auf der Lizenzseite eine wirklich leistungsfähige und risikoarme Wahl. Die beiden Entscheidungen, die für die meisten Leser tatsächlich zählen, sind das fehlende individuelle Voice-Cloning und der unsichere Pflegestatus: Das öffentliche GitHub-Repository zeigt seit dem 5. April 2024 keine Commits mehr, und Sunos öffentlicher Fokus hat sich zur KI-Musikgenerierung verlagert. Wenn Sie die Stimme einer bestimmten Person klonen müssen, verwenden Sie stattdessen [XTTS v2](/de/power-local-llm/xtts-v2-review) (nicht-kommerzielle Lizenz). Wenn Sie aktive Pflege und eine schnelle, freizügig lizenzierte Engine für den Produktiveinsatz benötigen, ziehen Sie [Piper](/de/power-local-llm/piper-tts-review) oder das community-gepflegte [Coqui-TTS-Toolkit](/de/power-local-llm/coqui-tts-review) in Betracht. Für eine verwaltete kommerzielle Alternative siehe den [ElevenLabs-Vergleich](/de/power-local-llm/elevenlabs-vs-local-tts-piper-xtts).',
+          'Bark sticht in einem Punkt hervor: Es erzeugt Lachen, Seufzen und einfache Musik aus eingebetteten Text-Hinweisen unter einer vollständig freizügigen MIT-Lizenz. Für ausdrucksstarkes Audio mit nicht-sprachlichen Lauten in privaten Projekten, Prototypen oder kommerziellen Produkten, bei denen die Lizenz eindeutig sein muss, ist Bark eine leistungsfähige Option mit freizügiger Lizenz; beachten Sie den Forschungsvorbehalt auf der Modellkarte. Die beiden Entscheidungen, die für die meisten Leser tatsächlich zählen, sind das fehlende individuelle Voice-Cloning und der unsichere Pflegestatus: Das öffentliche GitHub-Repository zeigt seit dem 5. April 2024 keine Commits mehr, und Sunos öffentlicher Fokus hat sich zur KI-Musikgenerierung verlagert. Wenn Sie die Stimme einer bestimmten Person klonen müssen, verwenden Sie stattdessen [XTTS v2](/de/power-local-llm/xtts-v2-review) (nicht-kommerzielle Lizenz). Wenn Sie eine schnelle, aktiv gepflegte Engine für den Produktiveinsatz benötigen, ziehen Sie [Piper](/de/power-local-llm/piper-tts-review) oder das community-gepflegte [Coqui-TTS-Toolkit](/de/power-local-llm/coqui-tts-review) in Betracht. Für eine verwaltete kommerzielle Alternative siehe den [ElevenLabs-Vergleich](/de/power-local-llm/elevenlabs-vs-local-tts-piper-xtts).',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
           '[Bark auf GitHub](https://github.com/suno-ai/bark) — das offizielle README: Sprachen, Sprecher-Presets, nicht-sprachliche Sound-Tags, Lizenz und Installationsanweisungen.',
-          '[Bark-Commit-Historie](https://github.com/suno-ai/bark/commits/main) — der öffentliche Nachweis der Pflegeaktivität, der zum Zeitpunkt der Veröffentlichung dieser Rezension seit dem 5. April 2024 keine Commits mehr zeigt.',
+          '[Bark-Commit-Historie](https://github.com/suno-ai/bark/commits/main) — der öffentliche Nachweis der Pflegeaktivität, der seit dem 5. April 2024 keine Commits mehr zeigt.',
           '[Bark auf Hugging Face](https://huggingface.co/suno/bark) — die Modellkarte, die die Funktions- und Lizenzbeschreibung des GitHub-READMEs widerspiegelt.',
           '[XTTS-v2-Rezension](/de/power-local-llm/xtts-v2-review) — PromptQuorums dedizierte Rezension der Voice-Cloning-Alternative, die Bark nicht bietet.',
           '[Lokale TTS- & Voice-Cloning-Lizenzen](/de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — vollständiger Lizenzvergleich über lokale TTS-Engines hinweg.',
+          '[Bark in Hugging Face Transformers](https://huggingface.co/docs/transformers/model_doc/bark) — Nutzung, Sprecher-Presets und Speicheroptimierungen.',
+          '[coqui-ai-TTS: Bark](https://coqui-tts.readthedocs.io/en/latest/models/bark.html) — wie der Community-Fork Bark ausführt, einschließlich Cloning aus Referenzaudio.',
+          '[bark.cpp](https://github.com/PABannier/bark.cpp) — C/C++-Implementierung von Bark aus der Community.',
         ],
       },
       relatedReading: {
@@ -578,7 +667,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '[Coqui-TTS-Rezension](/de/power-local-llm/coqui-tts-review) — ein community-gepflegtes Toolkit und eine aktiv entwickelte Alternative zu einem inaktiven Projekt.',
           '[Lokale TTS- und Voice-Cloning-Lizenzen: Piper, XTTS v2, F5-TTS und Coqui](/de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — der Lizenz-Deep-Dive über alle wichtigen lokalen TTS-Engines.',
           '[ElevenLabs vs Piper vs XTTS v2](/de/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — der Cloud-vs-lokal-Vergleich für Leser, die zwischen Self-Hosting entscheiden.',
-          '[Piper-TTS-Rezension](/de/power-local-llm/piper-tts-review) — die schnelle, freizügig lizenzierte, aktiv gepflegte, reine-CPU-lokale-TTS-Alternative.',
+          '[Piper-TTS-Rezension](/de/power-local-llm/piper-tts-review) — die schnelle, aktiv gepflegte, rein CPU-basierte lokale TTS-Alternative unter GPL-3.0-or-later.',
         ],
       },
     },
@@ -591,8 +680,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       url: 'https://www.promptquorum.com/power-local-llm/bark-tts-review',
       inLanguage: 'de',
       datePublished: '2026-09-06',
-      dateModified: '2026-09-06',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -618,8 +707,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/bark-tts-review-hero-fr.webp',
@@ -654,7 +743,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       en: {
         question: 'Qu\'est-ce que Bark et est-il encore maintenu ?',
         answer:
-          'Bark vaut la peine si vous voulez une génération audio expressive et sensible aux sons non verbaux — une parole multilingue réaliste plus rire, soupirs, halètements et musique simple, le tout à partir d\'invites textuelles, sous une licence MIT pleinement permissive qui autorise l\'usage commercial depuis le 1er mai 2023. Il prend en charge 13 langues, est livré avec plus de 100 préréglages de voix, et s\'installe avec `pip install git+https://github.com/suno-ai/bark.git` (son propre README met en garde contre `pip install bark`, qui installe un paquet sans rapport). Il ne prend pas en charge le clonage vocal personnalisé : la documentation de Suno indique clairement qu\'il « ne prend actuellement pas en charge le clonage vocal personnalisé ». Son statut de maintenance est une véritable préoccupation : le dépôt GitHub public n\'a reçu aucun commit depuis le 5 avril 2024, et bien que GitHub ne l\'affiche pas comme archivé, Suno, l\'entreprise, est depuis surtout connue pour son produit de génération musicale par IA, pas pour Bark. Si vous avez besoin de clonage vocal, choisissez plutôt XTTS v2 (licence non commerciale) ; si vous avez besoin d\'un moteur rapide, sous licence permissive et activement maintenu, choisissez Piper.',
+          'Bark vaut la peine si vous voulez une génération audio expressive et sensible aux sons non verbaux — une parole multilingue réaliste plus rire, soupirs, halètements et musique simple, le tout à partir d\'invites textuelles, sous une licence MIT pleinement permissive qui autorise l\'usage commercial depuis le 1er mai 2023. Il prend en charge 13 langues, est livré avec plus de 100 préréglages de voix, et s\'installe avec `pip install git+https://github.com/suno-ai/bark.git` (son propre README met en garde contre `pip install bark`, qui installe un paquet sans rapport). Il ne prend pas en charge le clonage vocal personnalisé : la documentation de Suno indique clairement qu\'il « ne prend actuellement pas en charge le clonage vocal personnalisé ». Son statut de maintenance est une véritable préoccupation : le dépôt GitHub public n\'a reçu aucun commit depuis le 5 avril 2024, et bien que GitHub ne l\'affiche pas comme archivé, Suno, l\'entreprise, est depuis surtout connue pour son produit de génération musicale par IA, pas pour Bark. Si vous avez besoin de clonage vocal, choisissez plutôt XTTS v2 (licence non commerciale) ; si vous avez besoin d\'un moteur rapide et activement maintenu, choisissez Piper (GPL-3.0-or-later, licence copyleft).',
         bullets: [
           'Génère une parole multilingue réaliste plus des sons non verbaux (rire, soupirs, halètements, musique simple) à partir de texte seul, selon son README officiel.',
           'Licence : MIT — pleinement utilisable commercialement depuis le 1er mai 2023.',
@@ -663,7 +752,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           'La sortie est limitée à environ 13-14 secondes par génération, par conception architecturale, pas un bug.',
           'Le modèle complet nécessite environ 12 Go de VRAM ; un indicateur de petit modèle réduit cela à environ 8 Go.',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -720,6 +809,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '**Plus de 100 préréglages de voix.** Bark est livré avec plus de 100 préréglages de voix intégrés dans ses langues prises en charge, sélectionnables via un argument `history_prompt` (par exemple `v2/en_speaker_6`) plutôt qu\'un clip audio de référence.',
           '**Pas de clonage vocal personnalisé.** La documentation de Suno indique clairement que Bark « ne prend actuellement pas en charge le clonage vocal personnalisé » — il peut reproduire le ton, la hauteur, l\'émotion et la prosodie d\'un préréglage donné, mais il ne peut pas cloner la voix d\'une personne arbitraire à partir d\'un enregistrement de référence comme le fait [XTTS v2](/fr/power-local-llm/xtts-v2-review).',
           '**Sortie non déterministe.** Le propre README de Bark le décrit comme prenant « des libertés créatives dans ses générations, ce qui se traduit par des sorties de modèle à variance plus élevée que les approches de synthèse vocale traditionnelles » — exécuter deux fois la même invite peut produire des résultats sensiblement différents.',
+          '**Autres indications sonores.** Le README cite aussi `♪` pour les paroles de chanson, `—` ou `...` pour les hésitations, les MAJUSCULES pour accentuer un mot, et `[MAN]` ou `[WOMAN]` pour orienter la voix. Il parle d\'une liste d\'indications connues, sans garantie.',
+          '**Gestion des langues.** Bark détecte la langue à partir du texte. Selon le README, la qualité est pour l\'instant la meilleure en anglais, et un préréglage d\'une autre langue produit généralement un accent, par exemple un anglais à l\'accent allemand.',
         ],
         note: 'Bark est un modèle audio génératif de niveau recherche, pas un remplacement direct pour un TTS de production — sa propre documentation est franche sur la variance et les limites décrites ci-dessus.',
       },
@@ -753,21 +844,36 @@ audio_array = generate_audio(
 # Réduire l'utilisation de la mémoire GPU sur des cartes plus petites
 import os
 os.environ["SUNO_OFFLOAD_CPU"] = "True"
-os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
+os.environ["SUNO_USE_SMALL_MODELS"] = "True"
+
+# Ligne de commande
+python -m bark --text "Hello, my name is Suno." --output_filename "example.wav"
+
+# Alternative : Hugging Face Transformers (4.31.0 ou plus)
+from transformers import AutoProcessor, BarkModel
+
+processor = AutoProcessor.from_pretrained("suno/bark-small")
+model = BarkModel.from_pretrained("suno/bark-small")
+inputs = processor("Hello [laughs]", voice_preset="v2/en_speaker_6")
+audio_array = model.generate(**inputs).cpu().numpy().squeeze()
+sample_rate = model.generation_config.sample_rate`,
         codeLanguage: 'python',
         note: 'Les variables d\'environnement `SUNO_OFFLOAD_CPU` et `SUNO_USE_SMALL_MODELS`, ainsi que l\'avertissement sur `pip install bark`, sont documentées directement dans le [README](https://github.com/suno-ai/bark) de Bark — définissez-les avant d\'appeler `preload_models()`.',
         items: [
           '**Limitez les invites à environ 13-14 secondes de texte parlé.** Le propre README de Bark explique qu\'il s\'agit d\'une limite architecturale, pas d\'un bug : « Bark est un modèle de style GPT, et son architecture/fenêtre de contexte est optimisée pour produire des générations d\'environ cette longueur. » Un contenu narratif plus long doit être découpé en segments puis assemblé.',
           '**Attendez-vous à de la variance entre les exécutions.** La sortie étant non déterministe, générez plusieurs prises de toute réplique devant sonner d\'une manière précise et choisissez la meilleure, plutôt que de supposer que la première prise est représentative.',
+          '**Erreurs de chargement avec un PyTorch récent.** Le chargeur de Bark appelle `torch.load` sans définir `weights_only`, or PyTorch 2.6 a changé cette valeur par défaut. Des [tickets ouverts](https://github.com/suno-ai/bark/issues/626) signalent que le chargement des modèles échoue alors. La voie Transformers ou une version antérieure de PyTorch sont des options ; PromptQuorum n\'a testé ni l\'une ni l\'autre.',
+          '**Textes longs.** Le dépôt fournit un [notebook de génération longue](https://github.com/suno-ai/bark/blob/main/notebooks/long_form_generation.ipynb) qui découpe un script en phrases et assemble l\'audio. Dans Transformers, [disponible depuis la version 4.31.0](https://huggingface.co/docs/transformers/model_doc/bark), `enable_cpu_offload()` réduit la mémoire GPU utilisée (CUDA et Accelerate requis).',
         ],
       },
       licenseCost: {
         id: 'license-cost',
         title: 'Licence et statut de maintenance',
         content: [
-          '**Bark est distribué sous licence MIT.** Son README l\'indique clairement : « Bark is now licensed under the MIT License, meaning it\'s now available for commercial use! » — daté du 1er mai 2023. Contrairement à [XTTS v2](/fr/power-local-llm/xtts-v2-review) (CPML non commerciale) ou F5-TTS (CC-BY-NC-4.0), il n\'y a aucune restriction commerciale sur les poids ou les sorties du modèle Bark. Ceci est un résumé factuel de la forme générale de la licence, pas un conseil juridique — lisez vous-même le texte de la licence MIT avant tout déploiement commercial.',
-          '**La maintenance est la vraie question ouverte, pas la licence.** L\'historique des commits du dépôt public [suno-ai/bark](https://github.com/suno-ai/bark) ne montre aucun commit depuis le 5 avril 2024, à la date de publication de cet avis. GitHub n\'affiche pas le dépôt comme archivé, et la communauté continue d\'ouvrir des tickets, mais PromptQuorum n\'a trouvé aucune preuve d\'activité de mainteneur, de sorties ou de corrections durant cette période. Suno, l\'entreprise, est depuis surtout connue pour son produit de génération musicale par IA plutôt que pour Bark, et PromptQuorum n\'a pas pu confirmer si Suno alloue actuellement des ressources d\'ingénierie au dépôt Bark.',
+          '**Bark est distribué sous licence MIT.** Son README l\'indique clairement : « Bark is now licensed under the MIT License, meaning it\'s now available for commercial use! » — daté du 1er mai 2023. Contrairement à [XTTS v2](/fr/power-local-llm/xtts-v2-review) (CPML non commerciale) ou F5-TTS (CC-BY-NC-4.0), la licence MIT elle-même n\'impose aucune restriction commerciale à Bark. Ceci est un résumé factuel de la forme générale de la licence, pas un conseil juridique — lisez vous-même le texte de la licence MIT avant tout déploiement commercial.',
+          '**La maintenance est la vraie question ouverte, pas la licence.** L\'historique des commits du dépôt public [suno-ai/bark](https://github.com/suno-ai/bark) ne montre aucun commit depuis le 5 avril 2024. GitHub n\'affiche pas le dépôt comme archivé, et la communauté continue d\'ouvrir des tickets, mais PromptQuorum n\'a trouvé aucune preuve d\'activité de mainteneur, de sorties ou de corrections durant cette période. Suno, l\'entreprise, est depuis surtout connue pour son produit de génération musicale par IA plutôt que pour Bark, et PromptQuorum n\'a pas pu confirmer si Suno alloue actuellement des ressources d\'ingénierie au dépôt Bark.',
           '**Considérez la « maintenance active » comme non confirmée.** Si vous dépendez de Bark pour un usage en production, prévoyez la possibilité qu\'aucune mise à jour, correctif de sécurité ou correction de bug supplémentaire n\'arrive, et évaluez des alternatives activement maintenues comme [Coqui TTS](/fr/power-local-llm/coqui-tts-review) (via le fork communautaire idiap/coqui-ai-TTS) ou [Piper](/fr/power-local-llm/piper-tts-review) si une maintenance continue importe pour votre cas d\'usage.',
+          '**Deux dates et une réserve.** Le dernier commit de la branche principale date du 5 avril 2024 ; GitHub enregistre le dernier push sur le dépôt le 19 août 2024. La [fiche du modèle sur Hugging Face](https://huggingface.co/suno/bark) indique aussi que le modèle est destiné uniquement à la recherche, alors que le README GitHub annonce un usage commercial possible. Vérifiez les deux avant de livrer un produit.',
         ],
         faqs: [
           {
@@ -808,12 +914,12 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           },
           {
             'Outil': '[StyleTTS 2](https://github.com/yl4579/StyleTTS2)',
-            'Idéal pour': 'Meilleure qualité de narration anglaise au son naturel (pas de clonage vocal)',
+            'Idéal pour': 'Modèle de recherche pour une narration anglaise naturelle (sans clonage vocal clé en main)',
             'Licence': 'MIT',
           },
           {
             'Outil': '[Piper](/fr/power-local-llm/piper-tts-review)',
-            'Idéal pour': 'Synthèse CPU uniquement la plus rapide, activement maintenu, temps réel sur un Raspberry Pi',
+            'Idéal pour': 'Synthèse rapide sur CPU seul, activement maintenu, temps réel sur un Raspberry Pi',
             'Licence': 'GPL-3.0-or-later',
           },
           {
@@ -855,23 +961,50 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
             q: 'De combien de mémoire GPU Bark a-t-il besoin ?',
             a: 'Le modèle complet nécessite environ 12 Go de VRAM, selon son propre README. Définir la variable d\'environnement `SUNO_USE_SMALL_MODELS=True` charge des modèles plus petits qui tiennent dans environ 8 Go, et `SUNO_OFFLOAD_CPU=True` décharge les modèles vers le CPU entre les générations pour réduire davantage l\'utilisation de la mémoire.',
           },
+          {
+            q: 'Bark fait-il de la transcription (speech-to-text) ?',
+            a: 'Non. Bark transforme du texte en audio ; il ne transcrit pas d\'enregistrements. Pour la transcription, voyez [Whisper.cpp](/fr/power-local-llm/whisper-cpp-review) ou [Faster Whisper](/fr/power-local-llm/faster-whisper-review).',
+          },
+          {
+            q: 'Existe-t-il un Bark 3.0, et que signifie « v2 » ?',
+            a: 'Le dépôt ne liste ni release ni tag, et PromptQuorum n\'a trouvé aucun Bark 3.0. Le « v2 » de noms comme `v2/en_speaker_6` désigne une série de préréglages de voix. Les modèles texte-vers-musique de Suno sont un produit distinct, comme l\'indique l\'avis en tête du README.',
+          },
+          {
+            q: 'Quelle est la taille du téléchargement de Bark, et fonctionne-t-il sur CPU ?',
+            a: 'Avec le paquet d\'origine, les trois checkpoints principaux pèsent environ 13 Go pour le modèle complet et environ 4,7 Go pour le petit, d\'après la taille des fichiers sur [Hugging Face](https://huggingface.co/suno/bark/tree/main). Bark tourne sur CPU et GPU, mais le README prévient que le CPU peut être bien plus lent. Avec le déchargement vers le CPU et les petits modèles, des cartes dès environ 2 Go peuvent convenir, selon lui.',
+          },
+          {
+            q: 'Quelles langues Bark prend-il en charge ?',
+            a: '13 : anglais, allemand, espagnol, français, hindi, italien, japonais, coréen, polonais, portugais, russe, turc et chinois simplifié. L\'arabe, l\'ukrainien et le norvégien ne figurent pas dans la liste du README.',
+          },
+          {
+            q: 'D\'autres outils peuvent-ils ajouter le clonage vocal à Bark ?',
+            a: 'La [documentation du fork communautaire coqui-ai-TTS](https://coqui-tts.readthedocs.io/en/latest/models/bark.html) décrit un clonage avec Bark à partir d\'un enregistrement de référence, par une méthode tierce que Suno ne prend pas en charge. PromptQuorum ne l\'a pas testée. Ne clonez une voix qu\'avec l\'accord de la personne.',
+          },
+          {
+            q: 'Peut-on exécuter Bark sans Python ?',
+            a: '[bark.cpp](https://github.com/PABannier/bark.cpp) est une implémentation communautaire en C/C++ avec quantification 4, 5 et 8 bits et backends Metal et CUDA, sous licence MIT. GitHub indique un dernier push en novembre 2024 : vérifiez son état avant de vous y fier.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Bark reste le modèle texte-vers-audio local le plus distinctif couvert par PromptQuorum : rien d\'autre dans cet ensemble de comparaison ne génère du rire, des soupirs et de la musique simple à partir d\'indications textuelles intégrées sous une licence MIT pleinement permissive. Pour de l\'audio expressif et sensible aux sons non verbaux dans des projets personnels, des prototypes, ou des produits commerciaux où la licence doit être sans ambiguïté, Bark est un choix véritablement capable et à faible risque sur le plan de la licence. Les deux décisions qui comptent réellement pour la plupart des lecteurs sont l\'absence de clonage vocal personnalisé et son statut de maintenance incertain : le dépôt GitHub public n\'a reçu aucun commit depuis le 5 avril 2024, et le focus public de Suno s\'est déplacé vers la génération musicale par IA. Si vous devez cloner la voix d\'une personne précise, utilisez plutôt [XTTS v2](/fr/power-local-llm/xtts-v2-review) (licence non commerciale). Si vous avez besoin d\'une maintenance active et d\'un moteur rapide sous licence permissive pour la production, envisagez [Piper](/fr/power-local-llm/piper-tts-review) ou le [kit Coqui TTS](/fr/power-local-llm/coqui-tts-review) maintenu par la communauté. Pour une alternative commerciale gérée, voir la [comparaison avec ElevenLabs](/fr/power-local-llm/elevenlabs-vs-local-tts-piper-xtts).',
+          'Bark se distingue sur un point : il génère du rire, des soupirs et de la musique simple à partir d\'indications textuelles intégrées, sous une licence MIT pleinement permissive. Pour de l\'audio expressif et sensible aux sons non verbaux dans des projets personnels, des prototypes, ou des produits commerciaux où la licence doit être sans ambiguïté, Bark est une option capable sous licence permissive ; notez la mention « recherche uniquement » de sa fiche modèle. Les deux décisions qui comptent réellement pour la plupart des lecteurs sont l\'absence de clonage vocal personnalisé et son statut de maintenance incertain : le dépôt GitHub public n\'a reçu aucun commit depuis le 5 avril 2024, et le focus public de Suno s\'est déplacé vers la génération musicale par IA. Si vous devez cloner la voix d\'une personne précise, utilisez plutôt [XTTS v2](/fr/power-local-llm/xtts-v2-review) (licence non commerciale). Si vous avez besoin d\'un moteur rapide et activement maintenu pour la production, envisagez [Piper](/fr/power-local-llm/piper-tts-review) ou le [kit Coqui TTS](/fr/power-local-llm/coqui-tts-review) maintenu par la communauté. Pour une alternative commerciale gérée, voir la [comparaison avec ElevenLabs](/fr/power-local-llm/elevenlabs-vs-local-tts-piper-xtts).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
           '[Bark sur GitHub](https://github.com/suno-ai/bark) — le README officiel : langues, préréglages de voix, balises de sons non verbaux, licence et instructions d\'installation.',
-          '[Historique des commits de Bark](https://github.com/suno-ai/bark/commits/main) — le registre public de l\'activité de maintenance, ne montrant aucun commit depuis le 5 avril 2024 à la date de publication de cet avis.',
+          '[Historique des commits de Bark](https://github.com/suno-ai/bark/commits/main) — le registre public de l\'activité de maintenance, ne montrant aucun commit depuis le 5 avril 2024.',
           '[Bark sur Hugging Face](https://huggingface.co/suno/bark) — la fiche du modèle, reflétant la description des fonctionnalités et de la licence du README GitHub.',
           '[Avis XTTS v2](/fr/power-local-llm/xtts-v2-review) — l\'avis dédié de PromptQuorum sur l\'alternative de clonage vocal que Bark ne fournit pas.',
           '[Licences TTS local & clonage vocal](/fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — comparaison complète des licences entre moteurs TTS locaux.',
+          '[Bark dans Hugging Face Transformers](https://huggingface.co/docs/transformers/model_doc/bark) — utilisation, préréglages de voix et optimisations mémoire.',
+          '[coqui-ai-TTS : Bark](https://coqui-tts.readthedocs.io/en/latest/models/bark.html) — comment le fork communautaire exécute Bark, y compris le clonage à partir d\'un audio de référence.',
+          '[bark.cpp](https://github.com/PABannier/bark.cpp) — implémentation communautaire de Bark en C/C++.',
         ],
       },
       relatedReading: {
@@ -882,7 +1015,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '[Avis Coqui TTS](/fr/power-local-llm/coqui-tts-review) — un kit maintenu par la communauté et une alternative activement développée à un projet inactif.',
           '[Licences TTS local & clonage vocal : Piper, XTTS v2, F5-TTS et Coqui](/fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — l\'analyse approfondie des licences sur tous les principaux moteurs TTS locaux.',
           '[ElevenLabs vs Piper vs XTTS v2](/fr/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — la comparaison cloud contre local pour les lecteurs qui décident de s\'auto-héberger.',
-          '[Avis Piper TTS](/fr/power-local-llm/piper-tts-review) — l\'alternative TTS locale rapide, sous licence permissive et activement maintenue, CPU uniquement.',
+          '[Avis Piper TTS](/fr/power-local-llm/piper-tts-review) — l\'alternative TTS locale rapide et activement maintenue, sur CPU uniquement, sous GPL-3.0-or-later.',
         ],
       },
     },
@@ -895,8 +1028,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       url: 'https://www.promptquorum.com/power-local-llm/bark-tts-review',
       inLanguage: 'fr',
       datePublished: '2026-09-06',
-      dateModified: '2026-09-06',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -922,8 +1055,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/bark-tts-review-hero-es.webp',
@@ -958,7 +1091,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       en: {
         question: '¿Qué es Bark y sigue manteniéndose?',
         answer:
-          'Bark vale la pena si buscas generación de audio expresiva y consciente de sonidos no verbales — habla multilingüe realista más risas, suspiros, jadeos y música simple, todo a partir de indicaciones de texto, bajo una licencia MIT totalmente permisiva que permite el uso comercial desde el 1 de mayo de 2023. Admite 13 idiomas, incluye más de 100 perfiles de voz predefinidos, y se instala con `pip install git+https://github.com/suno-ai/bark.git` (su propio README advierte contra `pip install bark`, que instala un paquete sin relación). No admite clonación de voz personalizada: la propia documentación de Suno indica que "actualmente no admite la clonación de voz personalizada". Su estado de mantenimiento es una preocupación real: el repositorio público de GitHub no tiene commits desde el 5 de abril de 2024, y aunque GitHub no lo muestra como archivado, Suno, la empresa, se ha vuelto conocida principalmente por su producto de generación musical con IA, no por Bark. Si necesitas clonación de voz, elige XTTS v2 (licencia no comercial); si necesitas un motor rápido, con licencia permisiva y mantenimiento activo, elige Piper.',
+          'Bark vale la pena si buscas generación de audio expresiva y consciente de sonidos no verbales — habla multilingüe realista más risas, suspiros, jadeos y música simple, todo a partir de indicaciones de texto, bajo una licencia MIT totalmente permisiva que permite el uso comercial desde el 1 de mayo de 2023. Admite 13 idiomas, incluye más de 100 perfiles de voz predefinidos, y se instala con `pip install git+https://github.com/suno-ai/bark.git` (su propio README advierte contra `pip install bark`, que instala un paquete sin relación). No admite clonación de voz personalizada: la propia documentación de Suno indica que "actualmente no admite la clonación de voz personalizada". Su estado de mantenimiento es una preocupación real: el repositorio público de GitHub no tiene commits desde el 5 de abril de 2024, y aunque GitHub no lo muestra como archivado, Suno, la empresa, se ha vuelto conocida principalmente por su producto de generación musical con IA, no por Bark. Si necesitas clonación de voz, elige XTTS v2 (licencia no comercial); si necesitas un motor rápido con mantenimiento activo, elige Piper (GPL-3.0-or-later, una licencia copyleft).',
         bullets: [
           'Genera habla multilingüe realista además de sonidos no verbales (risas, suspiros, jadeos, música simple) solo a partir de texto, según su README oficial.',
           'Licencia: MIT — apta para uso comercial completo desde el 1 de mayo de 2023.',
@@ -967,7 +1100,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           'La salida está limitada a aproximadamente 13-14 segundos por generación, por diseño de la arquitectura, no un error.',
           'El modelo completo necesita unos 12 GB de VRAM; un indicador de modelo pequeño reduce eso a unos 8 GB.',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1024,6 +1157,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '**Más de 100 perfiles de voz predefinidos.** Bark incluye más de 100 perfiles de voz integrados en sus idiomas compatibles, seleccionables mediante un argumento `history_prompt` (por ejemplo `v2/en_speaker_6`) en lugar de un clip de audio de referencia.',
           '**Sin clonación de voz personalizada.** La propia documentación de Suno indica claramente que Bark "actualmente no admite la clonación de voz personalizada" — puede igualar el tono, el matiz, la emoción y la prosodia de un perfil dado, pero no puede clonar la voz de una persona arbitraria a partir de una grabación de referencia como sí hace [XTTS v2](/es/power-local-llm/xtts-v2-review).',
           '**Salida no determinista.** El propio README de Bark lo describe como que toma "libertades creativas en sus generaciones, lo que da como resultado salidas de modelo de mayor varianza que los enfoques de texto a voz tradicionales" — ejecutar la misma indicación dos veces puede producir resultados notablemente diferentes.',
+          '**Más indicaciones de sonido.** El README también enumera `♪` para letras de canciones, `—` o `...` para titubeos, MAYÚSCULAS para enfatizar una palabra y `[MAN]` o `[WOMAN]` para orientar la voz. Lo presenta como una lista de indicaciones conocidas, no como garantía.',
+          '**Manejo de idiomas.** Bark detecta el idioma a partir del texto. Según el README, la calidad en inglés es por ahora la mejor, y un perfil de otro idioma suele producir acento, por ejemplo inglés con acento alemán.',
         ],
         note: 'Bark es un modelo de audio generativo de nivel investigación, no un reemplazo directo para un TTS de producción — su propia documentación es franca sobre la varianza y las limitaciones descritas arriba.',
       },
@@ -1057,21 +1192,36 @@ audio_array = generate_audio(
 # Reducir el uso de memoria de GPU en tarjetas más pequeñas
 import os
 os.environ["SUNO_OFFLOAD_CPU"] = "True"
-os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
+os.environ["SUNO_USE_SMALL_MODELS"] = "True"
+
+# Línea de comandos
+python -m bark --text "Hello, my name is Suno." --output_filename "example.wav"
+
+# Alternativa: Hugging Face Transformers (4.31.0 o posterior)
+from transformers import AutoProcessor, BarkModel
+
+processor = AutoProcessor.from_pretrained("suno/bark-small")
+model = BarkModel.from_pretrained("suno/bark-small")
+inputs = processor("Hello [laughs]", voice_preset="v2/en_speaker_6")
+audio_array = model.generate(**inputs).cpu().numpy().squeeze()
+sample_rate = model.generation_config.sample_rate`,
         codeLanguage: 'python',
         note: 'Las variables de entorno `SUNO_OFFLOAD_CPU` y `SUNO_USE_SMALL_MODELS`, así como la advertencia sobre `pip install bark`, están documentadas directamente en el [README](https://github.com/suno-ai/bark) de Bark — configúralas antes de llamar a `preload_models()`.',
         items: [
           '**Mantén las indicaciones en unos 13-14 segundos de texto hablado.** El propio README de Bark explica que esto es un límite de arquitectura, no un error: "Bark es un modelo de estilo GPT, y su arquitectura/ventana de contexto está optimizada para producir generaciones de aproximadamente esta duración." El contenido narrativo más largo debe dividirse en segmentos y luego unirse.',
           '**Espera variación entre ejecuciones.** Como la salida es no determinista, genera varias tomas de cualquier frase que necesites que suene de una manera específica y elige la mejor, en lugar de asumir que la primera toma es representativa.',
+          '**Errores de carga con PyTorch reciente.** El cargador de Bark llama a `torch.load` sin fijar `weights_only`, y PyTorch 2.6 cambió ese valor por defecto. Hay [incidencias abiertas](https://github.com/suno-ai/bark/issues/626) que indican que ahí falla la carga de los modelos. La vía de Transformers o una versión anterior de PyTorch son opciones; PromptQuorum no ha probado ninguna.',
+          '**Textos largos.** El repositorio incluye un [cuaderno de generación larga](https://github.com/suno-ai/bark/blob/main/notebooks/long_form_generation.ipynb) que divide un guion en frases y une el audio. En Transformers, [disponible desde la versión 4.31.0](https://huggingface.co/docs/transformers/model_doc/bark), `enable_cpu_offload()` reduce el uso de memoria de la GPU (requiere CUDA y Accelerate).',
         ],
       },
       licenseCost: {
         id: 'license-cost',
         title: 'Licencia y estado de mantenimiento',
         content: [
-          '**Bark está licenciado bajo la Licencia MIT.** Su README lo indica claramente: "Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!" — con fecha del 1 de mayo de 2023. A diferencia de [XTTS v2](/es/power-local-llm/xtts-v2-review) (CPML no comercial) o F5-TTS (CC-BY-NC-4.0), no hay ninguna restricción comercial sobre los pesos del modelo de Bark ni sus salidas. Esto es un resumen factual de la forma general de la licencia, no asesoría legal — lee tú mismo el texto de la Licencia MIT antes de cualquier despliegue comercial.',
-          '**El mantenimiento es la verdadera pregunta abierta, no la licencia.** El historial de commits del repositorio público [suno-ai/bark](https://github.com/suno-ai/bark) no muestra commits desde el 5 de abril de 2024, a la fecha de publicación de este análisis. GitHub no muestra el repositorio como archivado, y la comunidad sigue abriendo incidencias, pero PromptQuorum no encontró evidencia de actividad de mantenedores, lanzamientos o correcciones en ese período. Suno, la empresa, se ha vuelto conocida principalmente por su producto de generación musical con IA en lugar de por Bark, y PromptQuorum no pudo confirmar si Suno actualmente asigna algún recurso de ingeniería al repositorio de Bark.',
+          '**Bark está licenciado bajo la Licencia MIT.** Su README lo indica claramente: "Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!" — con fecha del 1 de mayo de 2023. A diferencia de [XTTS v2](/es/power-local-llm/xtts-v2-review) (CPML no comercial) o F5-TTS (CC-BY-NC-4.0), la propia Licencia MIT no impone restricciones comerciales a Bark. Esto es un resumen factual de la forma general de la licencia, no asesoría legal — lee tú mismo el texto de la Licencia MIT antes de cualquier despliegue comercial.',
+          '**El mantenimiento es la verdadera pregunta abierta, no la licencia.** El historial de commits del repositorio público [suno-ai/bark](https://github.com/suno-ai/bark) no muestra commits desde el 5 de abril de 2024. GitHub no muestra el repositorio como archivado, y la comunidad sigue abriendo incidencias, pero PromptQuorum no encontró evidencia de actividad de mantenedores, lanzamientos o correcciones en ese período. Suno, la empresa, se ha vuelto conocida principalmente por su producto de generación musical con IA en lugar de por Bark, y PromptQuorum no pudo confirmar si Suno actualmente asigna algún recurso de ingeniería al repositorio de Bark.',
           '**Trata el "mantenimiento activo" como no confirmado.** Si dependes de Bark para un caso de uso en producción, prevé la posibilidad de que no lleguen más actualizaciones, parches de seguridad o correcciones de errores, y evalúa alternativas activamente mantenidas como [Coqui TTS](/es/power-local-llm/coqui-tts-review) (mediante el fork mantenido por la comunidad idiap/coqui-ai-TTS) o [Piper](/es/power-local-llm/piper-tts-review) si el mantenimiento continuo importa para tu caso de uso.',
+          '**Dos fechas y una salvedad.** El último commit de la rama principal es del 5 de abril de 2024; GitHub registra el último push al repositorio el 19 de agosto de 2024. La [ficha del modelo en Hugging Face](https://huggingface.co/suno/bark) dice además que el modelo es solo para investigación, mientras que el README de GitHub indica que admite uso comercial. Revisa ambos antes de lanzar un producto.',
         ],
         faqs: [
           {
@@ -1112,12 +1262,12 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           },
           {
             'Herramienta': '[StyleTTS 2](https://github.com/yl4579/StyleTTS2)',
-            'Mejor para': 'Máxima calidad de narración en inglés con sonido natural (sin clonación de voz)',
+            'Mejor para': 'Modelo de investigación para narración natural en inglés (sin clonación de voz integrada)',
             'Licencia': 'MIT',
           },
           {
             'Herramienta': '[Piper](/es/power-local-llm/piper-tts-review)',
-            'Mejor para': 'Síntesis solo con CPU más rápida, mantenimiento activo, tiempo real en una Raspberry Pi',
+            'Mejor para': 'Síntesis rápida solo con CPU, mantenimiento activo, tiempo real en una Raspberry Pi',
             'Licencia': 'GPL-3.0-or-later',
           },
           {
@@ -1159,23 +1309,50 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
             q: '¿Cuánta memoria de GPU necesita Bark?',
             a: 'El modelo completo necesita aproximadamente 12 GB de VRAM, según su propio README. Configurar la variable de entorno `SUNO_USE_SMALL_MODELS=True` carga modelos más pequeños que caben en aproximadamente 8 GB, y `SUNO_OFFLOAD_CPU=True` descarga los modelos a la CPU entre generaciones para reducir aún más el uso de memoria.',
           },
+          {
+            q: '¿Bark sirve para pasar voz a texto?',
+            a: 'No. Bark convierte texto en audio; no transcribe grabaciones. Para transcripción, consulta [Whisper.cpp](/es/power-local-llm/whisper-cpp-review) o [Faster Whisper](/es/power-local-llm/faster-whisper-review).',
+          },
+          {
+            q: '¿Existe Bark 3.0 y qué significa "v2"?',
+            a: 'El repositorio no muestra releases ni etiquetas, y PromptQuorum no encontró ningún Bark 3.0. El "v2" de nombres como `v2/en_speaker_6` se refiere a un conjunto de perfiles de voz. Los modelos de texto a música de Suno son un producto aparte, como indica el aviso al inicio del README.',
+          },
+          {
+            q: '¿Cuánto pesa la descarga de Bark y funciona en CPU?',
+            a: 'Con el paquete original, los tres checkpoints principales suman unos 13 GB en el modelo completo y unos 4,7 GB en el pequeño, según el tamaño de los archivos en [Hugging Face](https://huggingface.co/suno/bark/tree/main). Bark funciona en CPU y GPU, pero el README advierte de que en CPU puede ser mucho más lento. Con descarga a CPU y modelos pequeños, según él pueden servir tarjetas desde unos 2 GB.',
+          },
+          {
+            q: '¿Qué idiomas admite Bark?',
+            a: '13: inglés, alemán, español, francés, hindi, italiano, japonés, coreano, polaco, portugués, ruso, turco y chino simplificado. El árabe, el ucraniano y el noruego no figuran en la lista del README.',
+          },
+          {
+            q: '¿Pueden otras herramientas añadir clonación de voz a Bark?',
+            a: 'La [documentación del fork comunitario coqui-ai-TTS](https://coqui-tts.readthedocs.io/en/latest/models/bark.html) describe la clonación con Bark a partir de una grabación de referencia, con un método de terceros que Suno no admite. PromptQuorum no lo ha probado. Clona una voz solo con el consentimiento de la persona.',
+          },
+          {
+            q: '¿Se puede ejecutar Bark sin Python?',
+            a: '[bark.cpp](https://github.com/PABannier/bark.cpp) es una implementación comunitaria en C/C++ con cuantización de 4, 5 y 8 bits y backends Metal y CUDA, bajo licencia MIT. GitHub muestra su último push en noviembre de 2024, así que revisa su estado antes de depender de ella.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Bark sigue siendo el modelo local de texto a audio más distintivo cubierto por PromptQuorum: nada más en este conjunto de comparación genera risas, suspiros y música simple a partir de indicaciones de texto integradas bajo una licencia MIT totalmente permisiva. Para audio expresivo y consciente de sonidos no verbales en proyectos personales, prototipos o productos comerciales donde la licencia debe ser inequívoca, Bark es una opción genuinamente capaz y de bajo riesgo en el aspecto de licencia. Las dos decisiones que realmente importan para la mayoría de los lectores son su falta de clonación de voz personalizada y su estado de mantenimiento incierto: el repositorio público de GitHub no ha tenido commits desde el 5 de abril de 2024, y el enfoque público de Suno se ha desplazado hacia la generación musical con IA. Si necesitas clonar la voz de una persona específica, usa [XTTS v2](/es/power-local-llm/xtts-v2-review) en su lugar (licencia no comercial). Si necesitas mantenimiento activo y un motor rápido con licencia permisiva para producción, considera [Piper](/es/power-local-llm/piper-tts-review) o el [kit de herramientas Coqui TTS](/es/power-local-llm/coqui-tts-review) mantenido por la comunidad. Para una alternativa comercial gestionada, consulta la [comparación con ElevenLabs](/es/power-local-llm/elevenlabs-vs-local-tts-piper-xtts).',
+          'Bark destaca en un punto: genera risas, suspiros y música simple a partir de indicaciones de texto integradas, bajo una licencia MIT totalmente permisiva. Para audio expresivo y consciente de sonidos no verbales en proyectos personales, prototipos o productos comerciales donde la licencia debe ser inequívoca, Bark es una opción capaz con licencia permisiva; ten en cuenta la mención de solo investigación en su ficha de modelo. Las dos decisiones que realmente importan para la mayoría de los lectores son su falta de clonación de voz personalizada y su estado de mantenimiento incierto: el repositorio público de GitHub no ha tenido commits desde el 5 de abril de 2024, y el enfoque público de Suno se ha desplazado hacia la generación musical con IA. Si necesitas clonar la voz de una persona específica, usa [XTTS v2](/es/power-local-llm/xtts-v2-review) en su lugar (licencia no comercial). Si necesitas un motor rápido y con mantenimiento activo para producción, considera [Piper](/es/power-local-llm/piper-tts-review) o el [kit de herramientas Coqui TTS](/es/power-local-llm/coqui-tts-review) mantenido por la comunidad. Para una alternativa comercial gestionada, consulta la [comparación con ElevenLabs](/es/power-local-llm/elevenlabs-vs-local-tts-piper-xtts).',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
           '[Bark en GitHub](https://github.com/suno-ai/bark) — el README oficial: idiomas, perfiles de voz, etiquetas de sonidos no verbales, licencia e instrucciones de instalación.',
-          '[Historial de commits de Bark](https://github.com/suno-ai/bark/commits/main) — el registro público de actividad de mantenimiento, que no muestra commits desde el 5 de abril de 2024 a la fecha de publicación de este análisis.',
+          '[Historial de commits de Bark](https://github.com/suno-ai/bark/commits/main) — el registro público de actividad de mantenimiento, que no muestra commits desde el 5 de abril de 2024.',
           '[Bark en Hugging Face](https://huggingface.co/suno/bark) — la ficha del modelo, que refleja la descripción de características y licencia del README de GitHub.',
           '[Análisis de XTTS v2](/es/power-local-llm/xtts-v2-review) — el análisis dedicado de PromptQuorum sobre la alternativa de clonación de voz que Bark no proporciona.',
           '[Licencias de TTS local y clonación de voz](/es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — comparación completa de licencias entre motores TTS locales.',
+          '[Bark en Hugging Face Transformers](https://huggingface.co/docs/transformers/model_doc/bark) — uso, perfiles de voz y optimizaciones de memoria.',
+          '[coqui-ai-TTS: Bark](https://coqui-tts.readthedocs.io/en/latest/models/bark.html) — cómo ejecuta Bark el fork comunitario, incluida la clonación con audio de referencia.',
+          '[bark.cpp](https://github.com/PABannier/bark.cpp) — implementación comunitaria de Bark en C/C++.',
         ],
       },
       relatedReading: {
@@ -1186,7 +1363,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '[Análisis de Coqui TTS](/es/power-local-llm/coqui-tts-review) — un kit mantenido por la comunidad y una alternativa activamente desarrollada a un proyecto inactivo.',
           '[Licencias de TTS local y clonación de voz: Piper, XTTS v2, F5-TTS y Coqui](/es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — el análisis a fondo de licencias entre los principales motores TTS locales.',
           '[ElevenLabs vs Piper vs XTTS v2](/es/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — la comparación entre la nube y lo local para lectores que deciden si autoalojar.',
-          '[Análisis de Piper TTS](/es/power-local-llm/piper-tts-review) — la alternativa de TTS local rápida, con licencia permisiva, con mantenimiento activo, y solo CPU.',
+          '[Análisis de Piper TTS](/es/power-local-llm/piper-tts-review) — la alternativa de TTS local rápida, con mantenimiento activo y solo CPU, bajo GPL-3.0-or-later.',
         ],
       },
     },
@@ -1199,8 +1376,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       url: 'https://www.promptquorum.com/power-local-llm/bark-tts-review',
       inLanguage: 'es',
       datePublished: '2026-09-06',
-      dateModified: '2026-09-06',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -1226,8 +1403,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/bark-tts-review-hero-ja.webp',
@@ -1262,7 +1439,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       en: {
         question: 'Barkとは何か、今も維持されているか?',
         answer:
-          '表現力豊かで非音声にも対応した音声生成が欲しいならBarkは価値があります。リアルな多言語音声に加え、笑い声、あえぎ声、簡単な音楽をすべてテキストプロンプトだけから生成でき、2023年5月1日以降商用利用が認められている完全に寛容なMITライセンスの下にあります。13言語に対応し、100種類以上の話者プリセットを同梱しており、`pip install git+https://github.com/suno-ai/bark.git` でインストールします(公式READMEは無関係なパッケージがインストールされる `pip install bark` に対して警告しています)。カスタムボイスクローニングには対応していません。Suno自身のドキュメントには「現時点でカスタムボイスクローニングには対応していない」と明記されています。メンテナンス状況は本当に懸念すべき点です。公開されているGitHubリポジトリは2024年4月5日以降コミットがなく、GitHub上でアーカイブ済みとは表示されていないものの、企業であるSunoは現在、Barkよりもむしろ音楽生成AI製品で広く知られるようになっています。ボイスクローニングが必要ならXTTS v2(非商用ライセンス)を選び、高速で寛容なライセンスかつ活発にメンテナンスされているエンジンが必要ならPiperを選んでください。',
+          '表現力豊かで非音声にも対応した音声生成が欲しいならBarkは価値があります。リアルな多言語音声に加え、笑い声、あえぎ声、簡単な音楽をすべてテキストプロンプトだけから生成でき、2023年5月1日以降商用利用が認められている完全に寛容なMITライセンスの下にあります。13言語に対応し、100種類以上の話者プリセットを同梱しており、`pip install git+https://github.com/suno-ai/bark.git` でインストールします(公式READMEは無関係なパッケージがインストールされる `pip install bark` に対して警告しています)。カスタムボイスクローニングには対応していません。Suno自身のドキュメントには「現時点でカスタムボイスクローニングには対応していない」と明記されています。メンテナンス状況は本当に懸念すべき点です。公開されているGitHubリポジトリは2024年4月5日以降コミットがなく、GitHub上でアーカイブ済みとは表示されていないものの、企業であるSunoは現在、Barkよりもむしろ音楽生成AI製品で広く知られるようになっています。ボイスクローニングが必要ならXTTS v2(非商用ライセンス)を選び、高速で活発にメンテナンスされているエンジンが必要ならPiper(コピーレフトのGPL-3.0-or-later)を選んでください。',
         bullets: [
           '公式READMEによれば、テキストだけからリアルな多言語音声に加え非音声サウンド(笑い声、ため息、あえぎ声、簡単な音楽)を生成できる。',
           'ライセンス:MIT — 2023年5月1日以降完全な商用利用が可能。',
@@ -1271,7 +1448,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '出力はアーキテクチャ上の設計により1回の生成あたり約13〜14秒に制限されている(バグではない)。',
           'フルモデルは約12GBのVRAMが必要。小型モデルフラグで約8GBまで削減できる。',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1328,6 +1505,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '**100種類以上の話者プリセット。** Barkは対応言語にまたがって100種類以上の組み込み話者プリセットを同梱しており、参照音声クリップではなく `history_prompt` 引数(例:`v2/en_speaker_6`)で選択できる。',
           '**カスタムボイスクローニング非対応。** Suno自身のドキュメントは、Barkが「現時点でカスタムボイスクローニングには対応していない」と明確に述べている — 指定されたプリセットのトーン、ピッチ、感情、韻律を再現することはできるが、[XTTS v2](/ja/power-local-llm/xtts-v2-review)のように参照録音から任意の人物の声をクローンすることはできない。',
           '**非決定的な出力。** Bark自身のREADMEは、「その生成において創造的な自由を取ることがあり、従来のテキスト読み上げ手法よりも高い分散のモデル出力をもたらす」と説明している — 同じプロンプトを2回実行すると、明らかに異なる結果が生成されることがある。',
+          '**その他の音声の合図。** READMEには、歌詞を示す `♪`、言いよどみを示す `—` や `...`、単語を強調する大文字表記、声の性別を寄せる `[MAN]` と `[WOMAN]` も挙げられています。これは確認済みの合図の一覧であり、結果を保証するものではありません。',
+          '**言語の扱い。** Barkは入力テキストから言語を自動判定します。READMEによると現時点では英語の品質が最も高く、別の言語のプリセットを使うと、ドイツ語訛りの英語のように訛りが出るのが一般的です。',
         ],
         note: 'Barkは研究レベルの生成音声モデルであり、本番用TTSのそのままの代替品ではありません — 自身のドキュメントも上記の分散や限界について率直に述べています。',
       },
@@ -1361,21 +1540,36 @@ audio_array = generate_audio(
 # 小型のGPUでメモリ使用量を削減
 import os
 os.environ["SUNO_OFFLOAD_CPU"] = "True"
-os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
+os.environ["SUNO_USE_SMALL_MODELS"] = "True"
+
+# コマンドライン
+python -m bark --text "Hello, my name is Suno." --output_filename "example.wav"
+
+# 別の方法: Hugging Face Transformers(4.31.0以降)
+from transformers import AutoProcessor, BarkModel
+
+processor = AutoProcessor.from_pretrained("suno/bark-small")
+model = BarkModel.from_pretrained("suno/bark-small")
+inputs = processor("Hello [laughs]", voice_preset="v2/en_speaker_6")
+audio_array = model.generate(**inputs).cpu().numpy().squeeze()
+sample_rate = model.generation_config.sample_rate`,
         codeLanguage: 'python',
         note: '`SUNO_OFFLOAD_CPU` と `SUNO_USE_SMALL_MODELS` の環境変数、および `pip install bark` に関する警告は、Bark自身の[README](https://github.com/suno-ai/bark)に直接文書化されています — `preload_models()` を呼び出す前に設定してください。',
         items: [
           '**プロンプトは約13〜14秒の音声テキストに収めること。** Bark自身のREADMEは、これがバグではなくアーキテクチャ上の制限であると説明している:「Barkは GPT 風のモデルであり、そのアーキテクチャ/コンテキストウィンドウはおおよそこの長さの生成を出力するように最適化されている」。より長いナレーションはチャンクに分割し、後でつなぎ合わせる必要がある。',
           '**実行ごとにばらつきがあることを想定する。** 出力が非決定的であるため、特定の響きにしたいセリフはいくつかテイクを生成し、最初のテイクが代表的だと想定するのではなく、その中から最良のものを選ぶこと。',
+          '**新しいPyTorchでの読み込みエラー。** Barkの読み込み処理は `weights_only` を指定せずに `torch.load` を呼びますが、PyTorch 2.6でこの既定値が変わりました。[未解決のissue](https://github.com/suno-ai/bark/issues/626)では、この環境でモデルの読み込みに失敗すると報告されています。Transformers経由や古いPyTorchの利用が選択肢ですが、PromptQuorumはどちらもテストしていません。',
+          '**長い文章。** リポジトリには、台本を文に分割して音声をつなぐ[長文生成ノートブック](https://github.com/suno-ai/bark/blob/main/notebooks/long_form_generation.ipynb)があります。Transformers([バージョン4.31.0以降](https://huggingface.co/docs/transformers/model_doc/bark))では、`enable_cpu_offload()` でGPUメモリ使用量を抑えられます(CUDAとAccelerateが必要)。',
         ],
       },
       licenseCost: {
         id: 'license-cost',
         title: 'ライセンスとメンテナンス状況',
         content: [
-          '**Barkは MITライセンスの下でライセンスされています。** そのREADMEには明確に「Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!」(2023年5月1日付)と記載されています。[XTTS v2](/ja/power-local-llm/xtts-v2-review)(非商用のCPML)やF5-TTS(CC-BY-NC-4.0)とは異なり、Barkのモデルの重みや出力に商用制限はありません。この段落はライセンスの大まかな形を説明する事実の要約であり、法的助言ではありません — 商用展開の前に自分でMITライセンスの本文を読んでください。',
-          '**本当の未解決の問題はメンテナンスであり、ライセンスではありません。** 公開されている[suno-ai/bark](https://github.com/suno-ai/bark)リポジトリのコミット履歴は、本レビューの公開時点で2024年4月5日以降のコミットを示していません。GitHubはこのリポジトリをアーカイブ済みとは表示しておらず、コミュニティによる課題(issue)の作成は今も続いていますが、PromptQuorumはこの期間にメンテナーの活動、リリース、修正の証拠を見つけられませんでした。企業であるSunoは現在、Barkよりもむしろ音楽生成AI製品で広く知られるようになっており、PromptQuorumはSunoが現在Barkリポジトリに何らかのエンジニアリングリソースを割いているかどうかを確認できませんでした。',
+          '**Barkは MITライセンスの下でライセンスされています。** そのREADMEには明確に「Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!」(2023年5月1日付)と記載されています。[XTTS v2](/ja/power-local-llm/xtts-v2-review)(非商用のCPML)やF5-TTS(CC-BY-NC-4.0)とは異なり、MITライセンス自体はBarkに商用制限を課していません。この段落はライセンスの大まかな形を説明する事実の要約であり、法的助言ではありません — 商用展開の前に自分でMITライセンスの本文を読んでください。',
+          '**本当の未解決の問題はメンテナンスであり、ライセンスではありません。** 公開されている[suno-ai/bark](https://github.com/suno-ai/bark)リポジトリのコミット履歴は、2024年4月5日以降のコミットを示していません。GitHubはこのリポジトリをアーカイブ済みとは表示しておらず、コミュニティによる課題(issue)の作成は今も続いていますが、PromptQuorumはこの期間にメンテナーの活動、リリース、修正の証拠を見つけられませんでした。企業であるSunoは現在、Barkよりもむしろ音楽生成AI製品で広く知られるようになっており、PromptQuorumはSunoが現在Barkリポジトリに何らかのエンジニアリングリソースを割いているかどうかを確認できませんでした。',
           '**「活発にメンテナンスされている」は未確認として扱ってください。** 本番用途でBarkに依存する場合は、今後アップデート、セキュリティパッチ、バグ修正が一切来ない可能性を見込み、そのユースケースに継続的なメンテナンスが重要であれば、[Coqui TTS](/ja/power-local-llm/coqui-tts-review)(コミュニティ維持のidiap/coqui-ai-TTSフォーク経由)や[Piper](/ja/power-local-llm/piper-tts-review)のような活発にメンテナンスされている代替案を検討してください。',
+          '**2つの日付と注意点。** メインブランチの最後のコミットは2024年4月5日で、GitHubが記録するリポジトリへの最後のプッシュは2024年8月19日です。また[Hugging Faceのモデルカード](https://huggingface.co/suno/bark)はこのモデルを研究目的のみと記載していますが、GitHubのREADMEは商用利用が可能と述べています。製品を出荷する前に両方を確認してください。',
         ],
         faqs: [
           {
@@ -1416,12 +1610,12 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           },
           {
             'ツール': '[StyleTTS 2](https://github.com/yl4579/StyleTTS2)',
-            '最適な用途': '最高水準の自然な英語ナレーション品質(ボイスクローニングなし)',
+            '最適な用途': '自然な英語ナレーション向けの研究モデル(ボイスクローニング機能の同梱なし)',
             'ライセンス': 'MIT',
           },
           {
             'ツール': '[Piper](/ja/power-local-llm/piper-tts-review)',
-            '最適な用途': '最速のCPUのみ合成、活発なメンテナンス、Raspberry Piでのリアルタイム利用',
+            '最適な用途': '高速なCPUのみの合成、活発なメンテナンス、Raspberry Piでのリアルタイム利用',
             'ライセンス': 'GPL-3.0-or-later',
           },
           {
@@ -1463,23 +1657,50 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
             q: 'Barkにはどれくらいのグラフィックメモリが必要ですか?',
             a: '公式READMEによれば、フルモデルには約12GBのVRAMが必要です。環境変数 `SUNO_USE_SMALL_MODELS=True` を設定すると約8GBに収まる小型モデルがロードされ、`SUNO_OFFLOAD_CPU=True` は生成間でモデルをCPUにオフロードして、メモリ使用量をさらに削減します。',
           },
+          {
+            q: 'Barkは音声認識(speech-to-text)に使えますか?',
+            a: 'いいえ。Barkはテキストを音声に変換するもので、録音の文字起こしはできません。文字起こしには[Whisper.cpp](/ja/power-local-llm/whisper-cpp-review)や[Faster Whisper](/ja/power-local-llm/faster-whisper-review)を参照してください。',
+          },
+          {
+            q: 'Bark 3.0はありますか?「v2」とは何ですか?',
+            a: 'リポジトリにはリリースもタグもなく、PromptQuorumはBark 3.0を確認できませんでした。`v2/en_speaker_6` などの「v2」は話者プリセットの一群を指します。READMEの冒頭にあるとおり、Sunoの音楽生成モデルは別の製品です。',
+          },
+          {
+            q: 'Barkのダウンロードサイズは?CPUで動きますか?',
+            a: '元のパッケージでは、主要な3つのチェックポイントは[Hugging Face](https://huggingface.co/suno/bark/tree/main)のファイルサイズで、フルモデルが約13 GB、小型モデルが約4.7 GBです。CPUでもGPUでも動きますが、READMEはCPUでは大幅に遅くなる可能性があると注意しています。CPUオフロードと小型モデルを使えば、約2 GBのGPUでも動作できるとされています。',
+          },
+          {
+            q: 'Barkはどの言語に対応していますか?',
+            a: '13言語です。英語、ドイツ語、スペイン語、フランス語、ヒンディー語、イタリア語、日本語、韓国語、ポーランド語、ポルトガル語、ロシア語、トルコ語、簡体字中国語。アラビア語、ウクライナ語、ノルウェー語はREADMEの一覧にありません。',
+          },
+          {
+            q: '他のツールでBarkにボイスクローニングを追加できますか?',
+            a: 'コミュニティ版の[coqui-ai-TTSのドキュメント](https://coqui-tts.readthedocs.io/en/latest/models/bark.html)は、参照音声からBarkで声を複製する方法を説明しています。これはSunoがサポートしていない第三者の手法で、PromptQuorumはテストしていません。声の複製は本人の同意がある場合に限ってください。',
+          },
+          {
+            q: 'PythonなしでBarkを実行できますか?',
+            a: '[bark.cpp](https://github.com/PABannier/bark.cpp)は、4・5・8ビット量子化とMetal・CUDAバックエンドを備えたMITライセンスのコミュニティ製C/C++実装です。GitHub上の最後のプッシュは2024年11月なので、利用前に状況を確認してください。',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '結論',
         content:
-          'Barkは、PromptQuorumが扱う中で今も最も特徴的なローカルテキスト音声生成モデルであり続けています。この比較対象の中で、埋め込みテキストの合図から笑い声、ため息、簡単な音楽を、完全に寛容なMITライセンスの下で生成できるものは他にありません。ライセンスが明確である必要がある個人プロジェクト、プロトタイプ、商用製品における表現力豊かで非音声にも対応した音声については、Barkはライセンス面で真に実力があり低リスクな選択肢です。ほとんどの読者にとって実際に重要な2つの判断材料は、カスタムボイスクローニングがないことと、不確かなメンテナンス状況です。公開GitHubリポジトリは2024年4月5日以降コミットがなく、Sunoの公開上の注力先は音楽生成AIへ移っています。特定の人物の声をクローンする必要がある場合は、代わりに[XTTS v2](/ja/power-local-llm/xtts-v2-review)(非商用ライセンス)を使用してください。本番用途で活発なメンテナンスと高速かつ寛容なライセンスのエンジンが必要な場合は、[Piper](/ja/power-local-llm/piper-tts-review)やコミュニティ維持の[Coqui TTSツールキット](/ja/power-local-llm/coqui-tts-review)を検討してください。マネージドな商用の代替案については、[ElevenLabsとの比較](/ja/power-local-llm/elevenlabs-vs-local-tts-piper-xtts)を参照してください。',
+          'Barkの際立った点は、埋め込みテキストの合図から笑い声、ため息、簡単な音楽を、完全に寛容なMITライセンスの下で生成できることです。ライセンスが明確である必要がある個人プロジェクト、プロトタイプ、商用製品における表現力豊かで非音声にも対応した音声については、Barkは寛容なライセンスを持つ有力な選択肢です。ただし、モデルカードの研究目的限定という記載に注意してください。ほとんどの読者にとって実際に重要な2つの判断材料は、カスタムボイスクローニングがないことと、不確かなメンテナンス状況です。公開GitHubリポジトリは2024年4月5日以降コミットがなく、Sunoの公開上の注力先は音楽生成AIへ移っています。特定の人物の声をクローンする必要がある場合は、代わりに[XTTS v2](/ja/power-local-llm/xtts-v2-review)(非商用ライセンス)を使用してください。本番用途で活発なメンテナンスと高速なエンジンが必要な場合は、[Piper](/ja/power-local-llm/piper-tts-review)やコミュニティ維持の[Coqui TTSツールキット](/ja/power-local-llm/coqui-tts-review)を検討してください。マネージドな商用の代替案については、[ElevenLabsとの比較](/ja/power-local-llm/elevenlabs-vs-local-tts-piper-xtts)を参照してください。',
       },
       sources: {
         id: 'sources',
         title: '出典',
         items: [
           '[GitHub上のBark](https://github.com/suno-ai/bark) — 公式README:言語、話者プリセット、非音声サウンドタグ、ライセンス、インストール手順。',
-          '[Barkのコミット履歴](https://github.com/suno-ai/bark/commits/main) — メンテナンス活動の公開記録。本レビューの公開時点で2024年4月5日以降のコミットを示していない。',
+          '[Barkのコミット履歴](https://github.com/suno-ai/bark/commits/main) — メンテナンス活動の公開記録。2024年4月5日以降のコミットを示していない。',
           '[Hugging Face上のBark](https://huggingface.co/suno/bark) — GitHub READMEの機能とライセンスの説明を反映したモデルカード。',
           '[XTTS v2レビュー](/ja/power-local-llm/xtts-v2-review) — Barkが提供しないボイスクローニングの代替案についてのPromptQuorumの専用レビュー。',
           '[ローカルTTSとボイスクローニングのライセンス](/ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — ローカルTTSエンジン全体のライセンス完全比較。',
+          '[Hugging Face TransformersのBark](https://huggingface.co/docs/transformers/model_doc/bark) — 使い方、話者プリセット、メモリ最適化。',
+          '[coqui-ai-TTS: Bark](https://coqui-tts.readthedocs.io/en/latest/models/bark.html) — コミュニティ版でのBarkの実行方法(参照音声からの複製を含む)。',
+          '[bark.cpp](https://github.com/PABannier/bark.cpp) — BarkのコミュニティによるC/C++実装。',
         ],
       },
       relatedReading: {
@@ -1490,7 +1711,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '[Coqui TTSレビュー](/ja/power-local-llm/coqui-tts-review) — コミュニティ維持のツールキットであり、活動していないプロジェクトの活発に開発されている代替案。',
           '[ローカルTTSとボイスクローニングのライセンス:Piper、XTTS v2、F5-TTS、Coqui](/ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — 主要なローカルTTSエンジン全体のライセンス詳細解説。',
           '[ElevenLabs vs Piper vs XTTS v2](/ja/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — セルフホストするかどうかを検討する読者向けの、クラウドとローカルの比較。',
-          '[Piper TTSレビュー](/ja/power-local-llm/piper-tts-review) — 高速で寛容なライセンスの、活発にメンテナンスされている、CPUのみのローカルTTS代替案。',
+          '[Piper TTSレビュー](/ja/power-local-llm/piper-tts-review) — 高速で活発にメンテナンスされている、CPUのみのローカルTTS代替案(GPL-3.0-or-later)。',
         ],
       },
     },
@@ -1503,8 +1724,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       url: 'https://www.promptquorum.com/power-local-llm/bark-tts-review',
       inLanguage: 'ja',
       datePublished: '2026-09-06',
-      dateModified: '2026-09-06',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -1530,8 +1751,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/bark-tts-review-hero-pt.webp',
@@ -1566,7 +1787,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       en: {
         question: 'O que é o Bark e ele ainda é mantido?',
         answer:
-          'O Bark vale a pena se você quer geração de áudio expressiva e ciente de sons não verbais — fala multilíngue realista mais risadas, suspiros, arquejos e música simples, tudo a partir de prompts de texto, sob uma licença MIT totalmente permissiva que permite uso comercial desde 1º de maio de 2023. Ele suporta 13 idiomas, vem com mais de 100 predefinições de locutor, e se instala com `pip install git+https://github.com/suno-ai/bark.git` (o próprio README alerta contra `pip install bark`, que instala um pacote sem relação). Ele não suporta clonagem de voz personalizada: a própria documentação da Suno afirma que "atualmente não suporta clonagem de voz personalizada". Seu status de manutenção é uma preocupação real: o repositório público do GitHub não tem commits desde 5 de abril de 2024, e embora o GitHub não o mostre como arquivado, a Suno, a empresa, passou a ser conhecida principalmente por seu produto de geração musical por IA, não pelo Bark. Se você precisa de clonagem de voz, escolha o XTTS v2 (licença não comercial); se precisa de um motor rápido, com licença permissiva e manutenção ativa, escolha o Piper.',
+          'O Bark vale a pena se você quer geração de áudio expressiva e ciente de sons não verbais — fala multilíngue realista mais risadas, suspiros, arquejos e música simples, tudo a partir de prompts de texto, sob uma licença MIT totalmente permissiva que permite uso comercial desde 1º de maio de 2023. Ele suporta 13 idiomas, vem com mais de 100 predefinições de locutor, e se instala com `pip install git+https://github.com/suno-ai/bark.git` (o próprio README alerta contra `pip install bark`, que instala um pacote sem relação). Ele não suporta clonagem de voz personalizada: a própria documentação da Suno afirma que "atualmente não suporta clonagem de voz personalizada". Seu status de manutenção é uma preocupação real: o repositório público do GitHub não tem commits desde 5 de abril de 2024, e embora o GitHub não o mostre como arquivado, a Suno, a empresa, passou a ser conhecida principalmente por seu produto de geração musical por IA, não pelo Bark. Se você precisa de clonagem de voz, escolha o XTTS v2 (licença não comercial); se precisa de um motor rápido com manutenção ativa, escolha o Piper (GPL-3.0-or-later, uma licença copyleft).',
         bullets: [
           'Gera fala multilíngue realista além de sons não verbais (risadas, suspiros, arquejos, música simples) apenas a partir de texto, segundo seu README oficial.',
           'Licença: MIT — totalmente apto para uso comercial desde 1º de maio de 2023.',
@@ -1575,7 +1796,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           'A saída é limitada a aproximadamente 13-14 segundos por geração, por design de arquitetura, não um bug.',
           'O modelo completo precisa de cerca de 12 GB de VRAM; uma flag de modelo pequeno reduz isso para cerca de 8 GB.',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1632,6 +1853,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '**Mais de 100 predefinições de locutor.** O Bark vem com mais de 100 predefinições de locutor integradas em seus idiomas suportados, selecionáveis por meio de um argumento `history_prompt` (por exemplo, `v2/en_speaker_6`) em vez de um clipe de áudio de referência.',
           '**Sem clonagem de voz personalizada.** A própria documentação da Suno afirma claramente que o Bark "atualmente não suporta clonagem de voz personalizada" — ele pode reproduzir o tom, a altura, a emoção e a prosódia de uma predefinição específica, mas não pode clonar a voz de uma pessoa arbitrária a partir de uma gravação de referência como faz o [XTTS v2](/pt/power-local-llm/xtts-v2-review).',
           '**Saída não determinística.** O próprio README do Bark o descreve como tomando "liberdades criativas em suas gerações, resultando em saídas de modelo de maior variância do que abordagens tradicionais de texto para fala" — executar o mesmo prompt duas vezes pode produzir resultados notavelmente diferentes.',
+          '**Mais indicações sonoras.** O README também lista `♪` para letras de música, `—` ou `...` para hesitações, MAIÚSCULAS para enfatizar uma palavra e `[MAN]` ou `[WOMAN]` para direcionar a voz. Ele apresenta isso como uma lista de indicações conhecidas, não como garantia.',
+          '**Tratamento de idiomas.** O Bark detecta o idioma a partir do texto. Segundo o README, a qualidade em inglês é a melhor por enquanto, e uma predefinição de outro idioma costuma gerar sotaque, por exemplo inglês com sotaque alemão.',
         ],
         note: 'O Bark é um modelo de áudio generativo de nível de pesquisa, não um substituto direto para TTS de produção — sua própria documentação é franca sobre a variância e as limitações descritas acima.',
       },
@@ -1665,21 +1888,36 @@ audio_array = generate_audio(
 # Reduzir o uso de memória da GPU em placas menores
 import os
 os.environ["SUNO_OFFLOAD_CPU"] = "True"
-os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
+os.environ["SUNO_USE_SMALL_MODELS"] = "True"
+
+# Linha de comando
+python -m bark --text "Hello, my name is Suno." --output_filename "example.wav"
+
+# Alternativa: Hugging Face Transformers (4.31.0 ou superior)
+from transformers import AutoProcessor, BarkModel
+
+processor = AutoProcessor.from_pretrained("suno/bark-small")
+model = BarkModel.from_pretrained("suno/bark-small")
+inputs = processor("Hello [laughs]", voice_preset="v2/en_speaker_6")
+audio_array = model.generate(**inputs).cpu().numpy().squeeze()
+sample_rate = model.generation_config.sample_rate`,
         codeLanguage: 'python',
         note: 'As variáveis de ambiente `SUNO_OFFLOAD_CPU` e `SUNO_USE_SMALL_MODELS`, assim como o aviso sobre `pip install bark`, estão documentadas diretamente no [README](https://github.com/suno-ai/bark) do Bark — defina-as antes de chamar `preload_models()`.',
         items: [
           '**Mantenha os prompts em cerca de 13-14 segundos de texto falado.** O próprio README do Bark explica que isso é um limite de arquitetura, não um bug: "O Bark é um modelo de estilo GPT, e sua arquitetura/janela de contexto é otimizada para produzir gerações com aproximadamente esse comprimento." Narrações mais longas precisam ser divididas em partes e depois unidas.',
           '**Espere variação entre execuções.** Como a saída é não determinística, gere algumas tomadas de qualquer fala que precise soar de uma forma específica e escolha a melhor, em vez de supor que a primeira tomada é representativa.',
+          '**Erros de carregamento com PyTorch mais novo.** O carregador do Bark chama `torch.load` sem definir `weights_only`, e o PyTorch 2.6 mudou esse padrão. Há [issues abertas](https://github.com/suno-ai/bark/issues/626) relatando que o carregamento dos modelos falha nesse caso. O caminho via Transformers ou uma versão anterior do PyTorch são opções; a PromptQuorum não testou nenhuma.',
+          '**Textos longos.** O repositório traz um [notebook de geração longa](https://github.com/suno-ai/bark/blob/main/notebooks/long_form_generation.ipynb) que divide um roteiro em frases e junta o áudio. No Transformers, [disponível desde a versão 4.31.0](https://huggingface.co/docs/transformers/model_doc/bark), `enable_cpu_offload()` reduz o uso de memória da GPU (exige CUDA e Accelerate).',
         ],
       },
       licenseCost: {
         id: 'license-cost',
         title: 'Licença e status de manutenção',
         content: [
-          '**O Bark é licenciado sob a Licença MIT.** Seu README afirma claramente: "Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!" — datado de 1º de maio de 2023. Diferente do [XTTS v2](/pt/power-local-llm/xtts-v2-review) (CPML não comercial) ou do F5-TTS (CC-BY-NC-4.0), não há restrição comercial sobre os pesos do modelo Bark ou suas saídas. Este é um resumo factual da forma geral da licença, não aconselhamento jurídico — leia você mesmo o texto da Licença MIT antes de qualquer implantação comercial.',
-          '**A manutenção é a verdadeira questão em aberto, não a licença.** O histórico de commits do repositório público [suno-ai/bark](https://github.com/suno-ai/bark) não mostra commits desde 5 de abril de 2024, na data de publicação desta análise. O GitHub não exibe o repositório como arquivado, e a comunidade continua abrindo issues, mas a PromptQuorum não encontrou evidências de atividade de mantenedores, lançamentos ou correções nesse período. A Suno, a empresa, passou a ser conhecida principalmente por seu produto de geração musical por IA em vez de pelo Bark, e a PromptQuorum não conseguiu confirmar se a Suno atualmente destina algum recurso de engenharia ao repositório do Bark.',
+          '**O Bark é licenciado sob a Licença MIT.** Seu README afirma claramente: "Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!" — datado de 1º de maio de 2023. Diferente do [XTTS v2](/pt/power-local-llm/xtts-v2-review) (CPML não comercial) ou do F5-TTS (CC-BY-NC-4.0), a própria Licença MIT não impõe restrição comercial ao Bark. Este é um resumo factual da forma geral da licença, não aconselhamento jurídico — leia você mesmo o texto da Licença MIT antes de qualquer implantação comercial.',
+          '**A manutenção é a verdadeira questão em aberto, não a licença.** O histórico de commits do repositório público [suno-ai/bark](https://github.com/suno-ai/bark) não mostra commits desde 5 de abril de 2024. O GitHub não exibe o repositório como arquivado, e a comunidade continua abrindo issues, mas a PromptQuorum não encontrou evidências de atividade de mantenedores, lançamentos ou correções nesse período. A Suno, a empresa, passou a ser conhecida principalmente por seu produto de geração musical por IA em vez de pelo Bark, e a PromptQuorum não conseguiu confirmar se a Suno atualmente destina algum recurso de engenharia ao repositório do Bark.',
           '**Trate "ativamente mantido" como não confirmado.** Se você depende do Bark para um caso de uso em produção, planeje para a possibilidade de que nenhuma atualização, patch de segurança ou correção de bug adicional chegue, e avalie alternativas ativamente mantidas como o [Coqui TTS](/pt/power-local-llm/coqui-tts-review) (via o fork mantido pela comunidade idiap/coqui-ai-TTS) ou o [Piper](/pt/power-local-llm/piper-tts-review) se a manutenção contínua importar para o seu caso de uso.',
+          '**Duas datas e uma ressalva.** O último commit na branch principal é de 5 de abril de 2024; o GitHub registra o último push no repositório em 19 de agosto de 2024. O [cartão do modelo no Hugging Face](https://huggingface.co/suno/bark) também diz que o modelo é apenas para pesquisa, enquanto o README no GitHub informa que o uso comercial é permitido. Confira os dois antes de lançar um produto.',
         ],
         faqs: [
           {
@@ -1720,12 +1958,12 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           },
           {
             'Ferramenta': '[StyleTTS 2](https://github.com/yl4579/StyleTTS2)',
-            'Melhor uso': 'Máxima qualidade de narração em inglês com som natural (sem clonagem de voz)',
+            'Melhor uso': 'Modelo de pesquisa para narração natural em inglês (sem clonagem de voz pronta)',
             'Licença': 'MIT',
           },
           {
             'Ferramenta': '[Piper](/pt/power-local-llm/piper-tts-review)',
-            'Melhor uso': 'Síntese apenas em CPU mais rápida, manutenção ativa, tempo real em um Raspberry Pi',
+            'Melhor uso': 'Síntese rápida apenas em CPU, manutenção ativa, tempo real em um Raspberry Pi',
             'Licença': 'GPL-3.0-or-later',
           },
           {
@@ -1767,23 +2005,50 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
             q: 'Quanta memória de GPU o Bark precisa?',
             a: 'O modelo completo precisa de aproximadamente 12 GB de VRAM, segundo seu próprio README. Definir a variável de ambiente `SUNO_USE_SMALL_MODELS=True` carrega modelos menores que cabem em aproximadamente 8 GB, e `SUNO_OFFLOAD_CPU=True` transfere os modelos para a CPU entre gerações para reduzir ainda mais o uso de memória.',
           },
+          {
+            q: 'O Bark faz transcrição de fala para texto?',
+            a: 'Não. O Bark transforma texto em áudio; ele não transcreve gravações. Para transcrição, veja o [Whisper.cpp](/pt/power-local-llm/whisper-cpp-review) ou o [Faster Whisper](/pt/power-local-llm/faster-whisper-review).',
+          },
+          {
+            q: 'Existe um Bark 3.0 e o que significa "v2"?',
+            a: 'O repositório não lista releases nem tags, e a PromptQuorum não encontrou nenhum Bark 3.0. O "v2" em nomes como `v2/en_speaker_6` se refere a um conjunto de predefinições de locutor. Os modelos de texto para música da Suno são um produto separado, como diz o aviso no topo do README.',
+          },
+          {
+            q: 'Qual é o tamanho do download do Bark e ele roda em CPU?',
+            a: 'No pacote original, os três checkpoints principais somam cerca de 13 GB no modelo completo e cerca de 4,7 GB no pequeno, pelo tamanho dos arquivos no [Hugging Face](https://huggingface.co/suno/bark/tree/main). O Bark roda em CPU e GPU, mas o README avisa que na CPU pode ser bem mais lento. Com offload para CPU e modelos pequenos, segundo ele, placas a partir de cerca de 2 GB podem funcionar.',
+          },
+          {
+            q: 'Quais idiomas o Bark suporta?',
+            a: '13: inglês, alemão, espanhol, francês, híndi, italiano, japonês, coreano, polonês, português, russo, turco e chinês simplificado. Árabe, ucraniano e norueguês não estão na lista do README.',
+          },
+          {
+            q: 'Outras ferramentas podem adicionar clonagem de voz ao Bark?',
+            a: 'A [documentação do fork comunitário coqui-ai-TTS](https://coqui-tts.readthedocs.io/en/latest/models/bark.html) descreve a clonagem com o Bark a partir de uma gravação de referência, com um método de terceiros que a Suno não suporta. A PromptQuorum não o testou. Clone uma voz somente com o consentimento da pessoa.',
+          },
+          {
+            q: 'Dá para rodar o Bark sem Python?',
+            a: 'O [bark.cpp](https://github.com/PABannier/bark.cpp) é uma implementação comunitária em C/C++ com quantização de 4, 5 e 8 bits e backends Metal e CUDA, sob licença MIT. O GitHub mostra o último push em novembro de 2024, então confira o estado antes de depender dele.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O Bark continua sendo o modelo local de texto para áudio mais distinto coberto pela PromptQuorum: nada mais neste conjunto de comparação gera risadas, suspiros e música simples a partir de indicações de texto embutidas sob uma licença MIT totalmente permissiva. Para áudio expressivo e ciente de sons não verbais em projetos pessoais, protótipos ou produtos comerciais em que a licença precisa ser inequívoca, o Bark é uma escolha genuinamente capaz e de baixo risco no aspecto de licenciamento. As duas decisões que realmente importam para a maioria dos leitores são a falta de clonagem de voz personalizada e seu status de manutenção incerto: o repositório público do GitHub não tem commits desde 5 de abril de 2024, e o foco público da Suno mudou para a geração musical por IA. Se você precisa clonar a voz de uma pessoa específica, use o [XTTS v2](/pt/power-local-llm/xtts-v2-review) em vez disso (licença não comercial). Se você precisa de manutenção ativa e um motor rápido com licença permissiva para produção, considere o [Piper](/pt/power-local-llm/piper-tts-review) ou o [kit de ferramentas Coqui TTS](/pt/power-local-llm/coqui-tts-review) mantido pela comunidade. Para uma alternativa comercial gerenciada, veja a [comparação com o ElevenLabs](/pt/power-local-llm/elevenlabs-vs-local-tts-piper-xtts).',
+          'O Bark se destaca em um ponto: gera risadas, suspiros e música simples a partir de indicações de texto embutidas, sob uma licença MIT totalmente permissiva. Para áudio expressivo e ciente de sons não verbais em projetos pessoais, protótipos ou produtos comerciais em que a licença precisa ser inequívoca, o Bark é uma opção capaz com licença permissiva; observe a ressalva de uso só para pesquisa no cartão do modelo. As duas decisões que realmente importam para a maioria dos leitores são a falta de clonagem de voz personalizada e seu status de manutenção incerto: o repositório público do GitHub não tem commits desde 5 de abril de 2024, e o foco público da Suno mudou para a geração musical por IA. Se você precisa clonar a voz de uma pessoa específica, use o [XTTS v2](/pt/power-local-llm/xtts-v2-review) em vez disso (licença não comercial). Se você precisa de um motor rápido e com manutenção ativa para produção, considere o [Piper](/pt/power-local-llm/piper-tts-review) ou o [kit de ferramentas Coqui TTS](/pt/power-local-llm/coqui-tts-review) mantido pela comunidade. Para uma alternativa comercial gerenciada, veja a [comparação com o ElevenLabs](/pt/power-local-llm/elevenlabs-vs-local-tts-piper-xtts).',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
           '[Bark no GitHub](https://github.com/suno-ai/bark) — o README oficial: idiomas, predefinições de locutor, tags de sons não verbais, licença e instruções de instalação.',
-          '[Histórico de commits do Bark](https://github.com/suno-ai/bark/commits/main) — o registro público de atividade de manutenção, não mostrando commits desde 5 de abril de 2024 na data de publicação desta análise.',
+          '[Histórico de commits do Bark](https://github.com/suno-ai/bark/commits/main) — o registro público de atividade de manutenção, não mostrando commits desde 5 de abril de 2024.',
           '[Bark no Hugging Face](https://huggingface.co/suno/bark) — a ficha do modelo, refletindo a descrição de recursos e licença do README do GitHub.',
           '[Análise do XTTS v2](/pt/power-local-llm/xtts-v2-review) — a análise dedicada da PromptQuorum sobre a alternativa de clonagem de voz que o Bark não oferece.',
           '[Licenças de TTS local e clonagem de voz](/pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — comparação completa de licenças entre motores de TTS locais.',
+          '[Bark no Hugging Face Transformers](https://huggingface.co/docs/transformers/model_doc/bark) — uso, predefinições de locutor e otimizações de memória.',
+          '[coqui-ai-TTS: Bark](https://coqui-tts.readthedocs.io/en/latest/models/bark.html) — como o fork comunitário roda o Bark, incluindo clonagem com áudio de referência.',
+          '[bark.cpp](https://github.com/PABannier/bark.cpp) — implementação comunitária do Bark em C/C++.',
         ],
       },
       relatedReading: {
@@ -1794,7 +2059,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '[Análise do Coqui TTS](/pt/power-local-llm/coqui-tts-review) — um kit mantido pela comunidade e uma alternativa ativamente desenvolvida a um projeto inativo.',
           '[Licenças de TTS local e clonagem de voz: Piper, XTTS v2, F5-TTS e Coqui](/pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — a análise aprofundada de licenças entre os principais motores de TTS locais.',
           '[ElevenLabs vs Piper vs XTTS v2](/pt/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — a comparação entre nuvem e local para leitores decidindo se devem auto-hospedar.',
-          '[Análise do Piper TTS](/pt/power-local-llm/piper-tts-review) — a alternativa de TTS local rápida, com licença permissiva, com manutenção ativa, e apenas CPU.',
+          '[Análise do Piper TTS](/pt/power-local-llm/piper-tts-review) — a alternativa de TTS local rápida, com manutenção ativa e apenas CPU, sob GPL-3.0-or-later.',
         ],
       },
     },
@@ -1807,8 +2072,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       url: 'https://www.promptquorum.com/power-local-llm/bark-tts-review',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-06',
-      dateModified: '2026-09-06',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -1834,8 +2099,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/bark-tts-review-hero-ar.webp',
@@ -1870,7 +2135,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       en: {
         question: 'ما هو Bark وهل لا يزال قيد الصيانة؟',
         answer:
-          'يستحق Bark الاستخدام إذا كنت تريد توليد صوت تعبيري وواعٍ للأصوات غير الكلامية — كلام واقعي متعدد اللغات إضافة إلى الضحك واللهاث والموسيقى البسيطة، كل ذلك من مطالبات نصية، بموجب رخصة MIT متساهلة بالكامل تسمح بالاستخدام التجاري منذ 1 مايو 2023. يدعم 13 لغة، ويأتي مع أكثر من 100 إعداد مسبق للمتحدث، ويُثبَّت باستخدام `pip install git+https://github.com/suno-ai/bark.git` (يحذّر ملفه التعريفي (README) الخاص من `pip install bark`، الذي يثبّت حزمة غير ذات صلة). لا يدعم استنساخ صوت مخصص: تنص وثائق Suno نفسها على أنه "لا يدعم حاليًا استنساخ الصوت المخصص". حالة صيانته مصدر قلق حقيقي: لا يحتوي مستودع GitHub العام على أي التزامات منذ 5 أبريل 2024، وعلى الرغم من أن GitHub لا يعرضه كأرشيف، أصبحت شركة Suno معروفة بشكل أساسي بمنتجها لتوليد الموسيقى بالذكاء الاصطناعي، وليس بـ Bark. إذا كنت بحاجة إلى استنساخ صوتي، اختر XTTS v2 بدلاً منه (رخصة غير تجارية)؛ وإذا كنت بحاجة إلى محرك سريع برخصة متساهلة وصيانة نشطة، اختر Piper.',
+          'يستحق Bark الاستخدام إذا كنت تريد توليد صوت تعبيري وواعٍ للأصوات غير الكلامية — كلام واقعي متعدد اللغات إضافة إلى الضحك واللهاث والموسيقى البسيطة، كل ذلك من مطالبات نصية، بموجب رخصة MIT متساهلة بالكامل تسمح بالاستخدام التجاري منذ 1 مايو 2023. يدعم 13 لغة، ويأتي مع أكثر من 100 إعداد مسبق للمتحدث، ويُثبَّت باستخدام `pip install git+https://github.com/suno-ai/bark.git` (يحذّر ملفه التعريفي (README) الخاص من `pip install bark`، الذي يثبّت حزمة غير ذات صلة). لا يدعم استنساخ صوت مخصص: تنص وثائق Suno نفسها على أنه "لا يدعم حاليًا استنساخ الصوت المخصص". حالة صيانته مصدر قلق حقيقي: لا يحتوي مستودع GitHub العام على أي التزامات منذ 5 أبريل 2024، وعلى الرغم من أن GitHub لا يعرضه كأرشيف، أصبحت شركة Suno معروفة بشكل أساسي بمنتجها لتوليد الموسيقى بالذكاء الاصطناعي، وليس بـ Bark. إذا كنت بحاجة إلى استنساخ صوتي، اختر XTTS v2 بدلاً منه (رخصة غير تجارية)؛ وإذا كنت بحاجة إلى محرك سريع بصيانة نشطة، اختر Piper (رخصة GPL-3.0-or-later ذات الحقوق المتروكة).',
         bullets: [
           'ينتج كلامًا واقعيًا متعدد اللغات إضافة إلى أصوات غير كلامية (ضحك، تنهد، لهاث، موسيقى بسيطة) من النص فقط، وفقًا لملفه التعريفي الرسمي.',
           'الرخصة: MIT — متاحة بالكامل للاستخدام التجاري منذ 1 مايو 2023.',
@@ -1879,7 +2144,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           'المخرجات محدودة بنحو 13-14 ثانية لكل توليد، بحكم تصميم البنية، وليس خطأً برمجيًا.',
           'يحتاج النموذج الكامل إلى نحو 12 جيجابايت من ذاكرة GPU؛ يقلل خيار النموذج الصغير ذلك إلى نحو 8 جيجابايت.',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1936,6 +2201,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '**أكثر من 100 إعداد مسبق للمتحدث.** يأتي Bark مع أكثر من 100 إعداد مسبق مدمج للمتحدث عبر لغاته المدعومة، يمكن اختيارها عبر وسيطة `history_prompt` (على سبيل المثال `v2/en_speaker_6`) بدلاً من مقطع صوتي مرجعي.',
           '**لا استنساخ صوتي مخصص.** تنص وثائق Suno نفسها بوضوح على أن Bark "لا يدعم حاليًا استنساخ الصوت المخصص" — يمكنه مطابقة نبرة وحدة الصوت والعاطفة والتنغيم لإعداد مسبق معيّن، لكنه لا يستطيع استنساخ صوت شخص عشوائي من تسجيل مرجعي كما يفعل [XTTS v2](/ar/power-local-llm/xtts-v2-review).',
           '**مخرجات غير حتمية.** يصف ملف Bark التعريفي نفسه أنه يتخذ "حريات إبداعية في توليداته، مما يؤدي إلى مخرجات نموذج ذات تباين أعلى من أساليب تحويل النص إلى كلام التقليدية" — قد يؤدي تشغيل نفس المطالبة مرتين إلى نتائج مختلفة بشكل ملحوظ.',
+          '**إشارات صوتية أخرى.** يذكر ملف README أيضاً `♪` لكلمات الأغاني، و`—` أو `...` للتردد، والأحرف الكبيرة لإبراز كلمة، و`[MAN]` أو `[WOMAN]` لتوجيه صوت المتحدث. وهي قائمة إشارات معروفة وليست ضماناً للنتيجة.',
+          '**التعامل مع اللغات.** يتعرّف Bark على اللغة من النص المُدخل. ووفق ملف README فإن جودة الإنجليزية هي الأفضل حالياً، واستخدام إعداد صوتي من لغة أخرى يعطي عادةً لكنة، مثل إنجليزية بلكنة ألمانية.',
         ],
         note: 'Bark هو نموذج صوتي توليدي بمستوى بحثي، وليس بديلاً جاهزًا لأنظمة TTS الإنتاجية — وثائقه نفسها صريحة بشأن التباين والحدود الموضحة أعلاه.',
       },
@@ -1969,21 +2236,36 @@ audio_array = generate_audio(
 # تقليل استخدام ذاكرة GPU على البطاقات الأصغر
 import os
 os.environ["SUNO_OFFLOAD_CPU"] = "True"
-os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
+os.environ["SUNO_USE_SMALL_MODELS"] = "True"
+
+# سطر الأوامر
+python -m bark --text "Hello, my name is Suno." --output_filename "example.wav"
+
+# بديل: Hugging Face Transformers (الإصدار 4.31.0 أو أحدث)
+from transformers import AutoProcessor, BarkModel
+
+processor = AutoProcessor.from_pretrained("suno/bark-small")
+model = BarkModel.from_pretrained("suno/bark-small")
+inputs = processor("Hello [laughs]", voice_preset="v2/en_speaker_6")
+audio_array = model.generate(**inputs).cpu().numpy().squeeze()
+sample_rate = model.generation_config.sample_rate`,
         codeLanguage: 'python',
         note: 'متغيرات البيئة `SUNO_OFFLOAD_CPU` و`SUNO_USE_SMALL_MODELS`، وكذلك التحذير بشأن `pip install bark`، موثّقة مباشرة في [ملف README](https://github.com/suno-ai/bark) الخاص بـ Bark — عيّنها قبل استدعاء `preload_models()`.',
         items: [
           '**اجعل المطالبات في حدود 13-14 ثانية من النص المنطوق.** يوضّح ملف Bark التعريفي نفسه أن هذا حد بنيوي وليس خطأً برمجيًا: "Bark نموذج بأسلوب GPT، وبنيته/نافذة سياقه مُحسَّنة لإخراج توليدات بهذا الطول تقريبًا." يجب تقسيم السرد الأطول إلى أجزاء ثم دمجها معًا.',
           '**توقّع تباينًا بين عمليات التشغيل.** نظرًا لأن المخرجات غير حتمية، ولِّد عدة محاولات لأي جملة تحتاج إلى أن تبدو بطريقة معيّنة واختر الأفضل، بدلاً من افتراض أن المحاولة الأولى تمثيلية.',
+          '**أخطاء التحميل مع PyTorch الأحدث.** يستدعي محمّل Bark الدالة `torch.load` دون ضبط `weights_only`، وقد غيّر PyTorch 2.6 هذه القيمة الافتراضية. وتفيد [مشكلات مفتوحة](https://github.com/suno-ai/bark/issues/626) بأن تحميل النماذج يفشل حينها. من الخيارات استخدام Transformers أو إصدار أقدم من PyTorch؛ ولم تختبر PromptQuorum أياً منهما.',
+          '**النصوص الطويلة.** يتضمن المستودع [دفتر توليد طويل](https://github.com/suno-ai/bark/blob/main/notebooks/long_form_generation.ipynb) يقسم النص إلى جمل ويصل المقاطع الصوتية. وفي Transformers ([منذ الإصدار 4.31.0](https://huggingface.co/docs/transformers/model_doc/bark)) تقلل `enable_cpu_offload()` استهلاك ذاكرة GPU (يلزم CUDA وAccelerate).',
         ],
       },
       licenseCost: {
         id: 'license-cost',
         title: 'الرخصة وحالة الصيانة',
         content: [
-          '**Bark مرخّص بموجب رخصة MIT.** ينص ملفه التعريفي بوضوح: "Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!" — بتاريخ 1 مايو 2023. على عكس [XTTS v2](/ar/power-local-llm/xtts-v2-review) (رخصة CPML غير التجارية) أو F5-TTS (رخصة CC-BY-NC-4.0)، لا يوجد قيد تجاري على أوزان نموذج Bark أو مخرجاته. هذه فقرة تشرح الشكل العام للرخصة، وليست استشارة قانونية — اقرأ نص رخصة MIT بنفسك قبل أي نشر تجاري.',
-          '**الصيانة هي السؤال المفتوح الحقيقي، وليست الرخصة.** لا يُظهر سجل الالتزامات لمستودع [suno-ai/bark](https://github.com/suno-ai/bark) العام أي التزامات منذ 5 أبريل 2024، حتى تاريخ نشر هذه المراجعة. لا يعرض GitHub المستودع كأرشيف، ولا يزال المجتمع يفتح مشكلات (issues)، لكن PromptQuorum لم تجد دليلاً على نشاط القائمين على الصيانة أو إصدارات أو إصلاحات خلال تلك الفترة. أصبحت Suno، الشركة، معروفة بشكل أساسي بمنتجها لتوليد الموسيقى بالذكاء الاصطناعي بدلاً من Bark، ولم تتمكن PromptQuorum من التأكد مما إذا كانت Suno تخصص حاليًا أي موارد هندسية لمستودع Bark.',
+          '**Bark مرخّص بموجب رخصة MIT.** ينص ملفه التعريفي بوضوح: "Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!" — بتاريخ 1 مايو 2023. على عكس [XTTS v2](/ar/power-local-llm/xtts-v2-review) (رخصة CPML غير التجارية) أو F5-TTS (رخصة CC-BY-NC-4.0)، لا تفرض رخصة MIT نفسها أي قيد تجاري على Bark. هذه فقرة تشرح الشكل العام للرخصة، وليست استشارة قانونية — اقرأ نص رخصة MIT بنفسك قبل أي نشر تجاري.',
+          '**الصيانة هي السؤال المفتوح الحقيقي، وليست الرخصة.** لا يُظهر سجل الالتزامات لمستودع [suno-ai/bark](https://github.com/suno-ai/bark) العام أي التزامات منذ 5 أبريل 2024،. لا يعرض GitHub المستودع كأرشيف، ولا يزال المجتمع يفتح مشكلات (issues)، لكن PromptQuorum لم تجد دليلاً على نشاط القائمين على الصيانة أو إصدارات أو إصلاحات خلال تلك الفترة. أصبحت Suno، الشركة، معروفة بشكل أساسي بمنتجها لتوليد الموسيقى بالذكاء الاصطناعي بدلاً من Bark، ولم تتمكن PromptQuorum من التأكد مما إذا كانت Suno تخصص حاليًا أي موارد هندسية لمستودع Bark.',
           '**تعامل مع "الصيانة النشطة" على أنها غير مؤكدة.** إذا كنت تعتمد على Bark في حالة استخدام إنتاجية، ضع في اعتبارك احتمال عدم وصول أي تحديثات أو تصحيحات أمنية أو إصلاحات أخطاء إضافية، وقيّم بدائل مُصانة بنشاط مثل [Coqui TTS](/ar/power-local-llm/coqui-tts-review) (عبر فرع idiap/coqui-ai-TTS الذي يصونه المجتمع) أو [Piper](/ar/power-local-llm/piper-tts-review) إذا كانت الصيانة المستمرة مهمة لحالة استخدامك.',
+          '**تاريخان وتنبيه.** آخر التزام في الفرع الرئيسي بتاريخ 5 أبريل 2024، ويسجّل GitHub آخر دفع إلى المستودع في 19 أغسطس 2024. كما تذكر [بطاقة النموذج على Hugging Face](https://huggingface.co/suno/bark) أن النموذج مخصص لأغراض البحث فقط، بينما يقول ملف README على GitHub إنه متاح للاستخدام التجاري. راجع الاثنين قبل إطلاق أي منتج.',
         ],
         faqs: [
           {
@@ -2024,12 +2306,12 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           },
           {
             'الأداة': '[StyleTTS 2](https://github.com/yl4579/StyleTTS2)',
-            'الأنسب لـ': 'أعلى جودة سرد إنجليزي طبيعي (دون استنساخ صوتي)',
+            'الأنسب لـ': 'نموذج بحثي لسرد إنجليزي طبيعي (دون استنساخ صوتي جاهز)',
             'الرخصة': 'MIT',
           },
           {
             'الأداة': '[Piper](/ar/power-local-llm/piper-tts-review)',
-            'الأنسب لـ': 'أسرع توليد على المعالج المركزي فقط، صيانة نشطة، وقت فعلي على Raspberry Pi',
+            'الأنسب لـ': 'توليد سريع على المعالج المركزي فقط، صيانة نشطة، وقت فعلي على Raspberry Pi',
             'الرخصة': 'GPL-3.0-or-later',
           },
           {
@@ -2071,23 +2353,50 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
             q: 'كم من ذاكرة GPU يحتاجها Bark؟',
             a: 'يحتاج النموذج الكامل إلى نحو 12 جيجابايت من ذاكرة GPU، وفقًا لملفه التعريفي الخاص. يؤدي تعيين متغيّر البيئة `SUNO_USE_SMALL_MODELS=True` إلى تحميل نماذج أصغر تناسب نحو 8 جيجابايت، ويقوم `SUNO_OFFLOAD_CPU=True` بنقل النماذج إلى المعالج المركزي بين عمليات التوليد لتقليل استخدام الذاكرة أكثر.',
           },
+          {
+            q: 'هل يحوّل Bark الكلام إلى نص؟',
+            a: 'لا. يحوّل Bark النص إلى صوت ولا يفرّغ التسجيلات. لتحويل الكلام إلى نص راجع [Whisper.cpp](/ar/power-local-llm/whisper-cpp-review) أو [Faster Whisper](/ar/power-local-llm/faster-whisper-review).',
+          },
+          {
+            q: 'هل يوجد Bark 3.0، وما معنى "v2"؟',
+            a: 'لا يعرض المستودع أي إصدارات أو وسوم، ولم تجد PromptQuorum أي Bark 3.0. تشير "v2" في أسماء مثل `v2/en_speaker_6` إلى مجموعة من إعدادات المتحدث المسبقة. ونماذج Suno لتوليد الموسيقى منتج منفصل، كما يوضح التنبيه أعلى ملف README.',
+          },
+          {
+            q: 'ما حجم تنزيل Bark، وهل يعمل على المعالج المركزي؟',
+            a: 'مع الحزمة الأصلية يبلغ حجم نقاط التحقق الرئيسية الثلاث نحو 13 GB للنموذج الكامل ونحو 4.7 GB للصغير، بحسب أحجام الملفات على [Hugging Face](https://huggingface.co/suno/bark/tree/main). يعمل Bark على CPU وGPU، لكن ملف README ينبه إلى أن CPU قد يكون أبطأ بكثير. ويقول إن البطاقات من نحو 2 GB قد تعمل مع تفريغ الحمل إلى CPU والنماذج الصغيرة.',
+          },
+          {
+            q: 'ما اللغات التي يدعمها Bark؟',
+            a: '13 لغة: الإنجليزية والألمانية والإسبانية والفرنسية والهندية والإيطالية واليابانية والكورية والبولندية والبرتغالية والروسية والتركية والصينية المبسطة. العربية والأوكرانية والنرويجية ليست ضمن قائمة README.',
+          },
+          {
+            q: 'هل يمكن لأدوات أخرى إضافة الاستنساخ الصوتي إلى Bark؟',
+            a: 'تصف [وثائق الفرع المجتمعي coqui-ai-TTS](https://coqui-tts.readthedocs.io/en/latest/models/bark.html) الاستنساخ باستخدام Bark من تسجيل مرجعي، بطريقة من طرف ثالث لا تدعمها Suno. ولم تختبرها PromptQuorum. لا تستنسخ صوت أحد إلا بموافقته.',
+          },
+          {
+            q: 'هل يمكن تشغيل Bark دون Python؟',
+            a: '[bark.cpp](https://github.com/PABannier/bark.cpp) تنفيذ مجتمعي بلغة C/C++ يدعم التكميم 4 و5 و8 بت وواجهتي Metal وCUDA برخصة MIT. يُظهر GitHub آخر دفع له في نوفمبر 2024، لذا تحقق من حالته قبل الاعتماد عليه.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'الحكم النهائي',
         content:
-          'يظل Bark أكثر نموذج محلي لتحويل النص إلى صوت تميّزًا ضمن ما تتناوله PromptQuorum: لا شيء آخر في مجموعة المقارنة هذه يولّد الضحك والتنهد والموسيقى البسيطة من إشارات نصية مضمّنة بموجب رخصة MIT متساهلة بالكامل. بالنسبة للصوت التعبيري والواعي بالأصوات غير الكلامية في المشاريع الشخصية أو النماذج الأولية أو المنتجات التجارية حيث يجب أن تكون الرخصة واضحة، يُعد Bark خيارًا قادرًا حقًا ومنخفض المخاطر من ناحية الترخيص. القراران اللذان يهمان معظم القراء فعليًا هما عدم وجود استنساخ صوتي مخصص وحالة الصيانة غير المؤكدة: لا يحتوي مستودع GitHub العام على أي التزامات منذ 5 أبريل 2024، وقد انتقل تركيز Suno العلني إلى توليد الموسيقى بالذكاء الاصطناعي. إذا كنت بحاجة إلى استنساخ صوت شخص معيّن، استخدم [XTTS v2](/ar/power-local-llm/xtts-v2-review) بدلاً من ذلك (رخصة غير تجارية). إذا كنت بحاجة إلى صيانة نشطة ومحرك سريع برخصة متساهلة للإنتاج، ففكّر في [Piper](/ar/power-local-llm/piper-tts-review) أو [أدوات Coqui TTS](/ar/power-local-llm/coqui-tts-review) التي يصونها المجتمع. للاطلاع على بديل تجاري مُدار، راجع [مقارنة ElevenLabs](/ar/power-local-llm/elevenlabs-vs-local-tts-piper-xtts).',
+          'يتميز Bark بأمر واحد: أنه يولّد الضحك والتنهد والموسيقى البسيطة من إشارات نصية مضمّنة بموجب رخصة MIT متساهلة بالكامل. بالنسبة للصوت التعبيري والواعي بالأصوات غير الكلامية في المشاريع الشخصية أو النماذج الأولية أو المنتجات التجارية حيث يجب أن تكون الرخصة واضحة، يُعد Bark خيارًا قادرًا برخصة متساهلة؛ لكن انتبه إلى عبارة «لأغراض البحث فقط» في بطاقة النموذج. القراران اللذان يهمان معظم القراء فعليًا هما عدم وجود استنساخ صوتي مخصص وحالة الصيانة غير المؤكدة: لا يحتوي مستودع GitHub العام على أي التزامات منذ 5 أبريل 2024، وقد انتقل تركيز Suno العلني إلى توليد الموسيقى بالذكاء الاصطناعي. إذا كنت بحاجة إلى استنساخ صوت شخص معيّن، استخدم [XTTS v2](/ar/power-local-llm/xtts-v2-review) بدلاً من ذلك (رخصة غير تجارية). إذا كنت بحاجة إلى صيانة نشطة ومحرك سريع للإنتاج، ففكّر في [Piper](/ar/power-local-llm/piper-tts-review) أو [أدوات Coqui TTS](/ar/power-local-llm/coqui-tts-review) التي يصونها المجتمع. للاطلاع على بديل تجاري مُدار، راجع [مقارنة ElevenLabs](/ar/power-local-llm/elevenlabs-vs-local-tts-piper-xtts).',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
           '[Bark على GitHub](https://github.com/suno-ai/bark) — الملف التعريفي الرسمي: اللغات، إعدادات المتحدث المسبقة، وسوم الأصوات غير الكلامية، الرخصة، وتعليمات التثبيت.',
-          '[سجل التزامات Bark](https://github.com/suno-ai/bark/commits/main) — السجل العام لنشاط الصيانة، والذي لا يُظهر أي التزامات منذ 5 أبريل 2024 حتى تاريخ نشر هذه المراجعة.',
+          '[سجل التزامات Bark](https://github.com/suno-ai/bark/commits/main) — السجل العام لنشاط الصيانة، والذي لا يُظهر أي التزامات منذ 5 أبريل 2024.',
           '[Bark على Hugging Face](https://huggingface.co/suno/bark) — بطاقة النموذج، التي تعكس وصف الميزات والرخصة الواردين في ملف GitHub التعريفي.',
           '[مراجعة XTTS v2](/ar/power-local-llm/xtts-v2-review) — مراجعة PromptQuorum المخصصة لبديل الاستنساخ الصوتي الذي لا يوفره Bark.',
           '[رخص TTS المحلي والاستنساخ الصوتي](/ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — مقارنة كاملة للرخص بين محركات TTS المحلية.',
+          '[Bark في Hugging Face Transformers](https://huggingface.co/docs/transformers/model_doc/bark) — الاستخدام وإعدادات المتحدث وتحسينات الذاكرة.',
+          '[coqui-ai-TTS: Bark](https://coqui-tts.readthedocs.io/en/latest/models/bark.html) — كيف يشغّل الفرع المجتمعي Bark، بما في ذلك الاستنساخ من صوت مرجعي.',
+          '[bark.cpp](https://github.com/PABannier/bark.cpp) — تنفيذ مجتمعي لـ Bark بلغة C/C++.',
         ],
       },
       relatedReading: {
@@ -2098,7 +2407,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '[مراجعة Coqui TTS](/ar/power-local-llm/coqui-tts-review) — أدوات يصونها المجتمع وبديل يُطوَّر بنشاط لمشروع خامل.',
           '[رخص TTS المحلي والاستنساخ الصوتي: Piper وXTTS v2 وF5-TTS وCoqui](/ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — التحليل المعمّق للرخص بين محركات TTS المحلية الرئيسية.',
           '[ElevenLabs مقابل Piper مقابل XTTS v2](/ar/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — مقارنة السحابة مقابل المحلي للقراء الذين يقررون ما إذا كانوا سيستضيفون ذاتيًا.',
-          '[مراجعة Piper TTS](/ar/power-local-llm/piper-tts-review) — بديل TTS محلي سريع، برخصة متساهلة، بصيانة نشطة، ويعمل على المعالج المركزي فقط.',
+          '[مراجعة Piper TTS](/ar/power-local-llm/piper-tts-review) — بديل TTS محلي سريع، بصيانة نشطة، ويعمل على المعالج المركزي فقط، برخصة GPL-3.0-or-later.',
         ],
       },
     },
@@ -2111,8 +2420,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       url: 'https://www.promptquorum.com/power-local-llm/bark-tts-review',
       inLanguage: 'ar',
       datePublished: '2026-09-06',
-      dateModified: '2026-09-06',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -2138,8 +2447,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/bark-tts-review-hero-zh.webp',
@@ -2174,7 +2483,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       en: {
         question: 'Bark 是什么?它还在维护吗?',
         answer:
-          '如果你想要富有表现力、能感知非语音声音的音频生成——仅凭文本提示即可生成逼真的多语言语音,以及笑声、喘息和简单音乐,并且基于一个自 2023 年 5 月 1 日起就允许商业使用的完全宽松的 MIT 许可证,那么 Bark 值得一用。它支持 13 种语言,内置超过 100 种说话人预设,安装命令为 `pip install git+https://github.com/suno-ai/bark.git`(其官方 README 警告不要使用 `pip install bark`,那会安装一个不相关的软件包)。它不支持自定义声音克隆:Suno 自己的文档明确指出它"目前不支持自定义声音克隆"。其维护状态是一个真正需要关注的问题:公开的 GitHub 仓库自 2024 年 4 月 5 日以来没有任何提交,尽管 GitHub 并未将其显示为已归档,但 Suno 公司如今主要以其 AI 音乐生成产品闻名,而非 Bark。如果你需要声音克隆,请改用 XTTS v2(非商业许可证);如果你需要一个快速、许可宽松且积极维护的引擎,请选择 Piper。',
+          '如果你想要富有表现力、能感知非语音声音的音频生成——仅凭文本提示即可生成逼真的多语言语音,以及笑声、喘息和简单音乐,并且基于一个自 2023 年 5 月 1 日起就允许商业使用的完全宽松的 MIT 许可证,那么 Bark 值得一用。它支持 13 种语言,内置超过 100 种说话人预设,安装命令为 `pip install git+https://github.com/suno-ai/bark.git`(其官方 README 警告不要使用 `pip install bark`,那会安装一个不相关的软件包)。它不支持自定义声音克隆:Suno 自己的文档明确指出它"目前不支持自定义声音克隆"。其维护状态是一个真正需要关注的问题:公开的 GitHub 仓库自 2024 年 4 月 5 日以来没有任何提交,尽管 GitHub 并未将其显示为已归档,但 Suno 公司如今主要以其 AI 音乐生成产品闻名,而非 Bark。如果你需要声音克隆,请改用 XTTS v2(非商业许可证);如果你需要一个快速且积极维护的引擎,请选择 Piper(GPL-3.0-or-later,属于 copyleft 许可证)。',
         bullets: [
           '根据其官方 README,仅凭文本即可生成逼真的多语言语音以及非语音声音(笑声、叹息、喘息、简单音乐)。',
           '许可证:MIT——自 2023 年 5 月 1 日起完全可用于商业用途。',
@@ -2183,7 +2492,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '出于架构设计原因,输出被限制在每次生成约 13-14 秒,而非缺陷。',
           '完整模型需要约 12 GB 显存;一个小模型标志可将其降至约 8 GB。',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2240,6 +2549,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '**超过 100 种说话人预设。** Bark 内置超过 100 种跨支持语言的说话人预设,可通过 `history_prompt` 参数(例如 `v2/en_speaker_6`)选择,而不是通过参考音频片段。',
           '**不支持自定义声音克隆。** Suno 自己的文档明确指出 Bark "目前不支持自定义声音克隆"——它可以匹配给定预设的音调、音高、情感和韵律,但无法像 [XTTS v2](/zh/power-local-llm/xtts-v2-review) 那样从参考录音中克隆任意人物的声音。',
           '**输出不确定。** Bark 自己的 README 将其描述为在生成中"采取一定的创造性自由,导致模型输出的方差高于传统文本转语音方法"——两次运行相同的提示可能会产生明显不同的结果。',
+          '**更多声音提示。** README 还列出了表示歌词的 `♪`、表示迟疑的 `—` 或 `...`、用大写强调单词,以及用于引导说话人性别的 `[MAN]` 和 `[WOMAN]`。这只是已知提示的列表,并不保证效果。',
+          '**语言处理。** Bark 会根据输入文本自动识别语言。README 称目前英语质量最好,使用另一种语言的预设通常会带口音,例如带德语口音的英语。',
         ],
         note: 'Bark 是一个研究级别的生成式音频模型,而非可直接替代生产环境 TTS 的方案——其自身文档也坦诚地说明了上述方差和局限性。',
       },
@@ -2273,21 +2584,36 @@ audio_array = generate_audio(
 # 在较小显卡上减少 GPU 内存占用
 import os
 os.environ["SUNO_OFFLOAD_CPU"] = "True"
-os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
+os.environ["SUNO_USE_SMALL_MODELS"] = "True"
+
+# 命令行
+python -m bark --text "Hello, my name is Suno." --output_filename "example.wav"
+
+# 替代方式:Hugging Face Transformers(4.31.0 或更高)
+from transformers import AutoProcessor, BarkModel
+
+processor = AutoProcessor.from_pretrained("suno/bark-small")
+model = BarkModel.from_pretrained("suno/bark-small")
+inputs = processor("Hello [laughs]", voice_preset="v2/en_speaker_6")
+audio_array = model.generate(**inputs).cpu().numpy().squeeze()
+sample_rate = model.generation_config.sample_rate`,
         codeLanguage: 'python',
         note: '`SUNO_OFFLOAD_CPU` 和 `SUNO_USE_SMALL_MODELS` 环境变量,以及关于 `pip install bark` 的警告,都直接记录在 Bark 官方的 [README](https://github.com/suno-ai/bark) 中——请在调用 `preload_models()` 之前设置它们。',
         items: [
           '**将提示控制在约 13-14 秒的口语文本以内。** Bark 自己的 README 解释说这是架构限制,而非缺陷:"Bark 是一个 GPT 风格的模型,其架构/上下文窗口经过优化,以输出大约这个长度的生成结果。" 更长的旁白内容需要拆分成多个片段,然后再拼接起来。',
           '**预期不同运行之间存在差异。** 由于输出是不确定的,对于任何需要以特定方式呈现的台词,请生成几次并从中挑选最佳版本,而不是假设第一次生成就具有代表性。',
+          '**较新 PyTorch 上的加载错误。** Bark 的加载器调用 `torch.load` 时没有设置 `weights_only`,而 PyTorch 2.6 改变了该默认值。[未关闭的 issue](https://github.com/suno-ai/bark/issues/626) 报告模型在此环境下加载失败。可以考虑改用 Transformers 或较旧的 PyTorch 版本;PromptQuorum 两者均未测试。',
+          '**长文本。** 仓库提供了[长文本生成笔记本](https://github.com/suno-ai/bark/blob/main/notebooks/long_form_generation.ipynb),可把脚本分句并拼接音频。在 Transformers([4.31.0 版起支持](https://huggingface.co/docs/transformers/model_doc/bark))中,`enable_cpu_offload()` 可降低 GPU 显存占用(需要 CUDA 和 Accelerate)。',
         ],
       },
       licenseCost: {
         id: 'license-cost',
         title: '许可证与维护状态',
         content: [
-          '**Bark 采用 MIT 许可证授权。** 其 README 明确指出:"Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!"——日期为 2023 年 5 月 1 日。与 [XTTS v2](/zh/power-local-llm/xtts-v2-review)(非商业性质的 CPML)或 F5-TTS(CC-BY-NC-4.0)不同,Bark 的模型权重或输出没有任何商业限制。这只是对许可证大致框架的事实性总结,不是法律建议——在任何商业部署之前,请自行阅读 MIT 许可证文本。',
-          '**维护才是真正悬而未决的问题,而不是许可证。** 截至本评测发布时,公开的 [suno-ai/bark](https://github.com/suno-ai/bark) 仓库的提交历史显示自 2024 年 4 月 5 日以来没有任何提交。GitHub 并未将该仓库显示为已归档,社区仍在继续提交问题(issue),但 PromptQuorum 未发现该期间有维护者活动、版本发布或修复的证据。Suno 公司如今主要以其 AI 音乐生成产品闻名,而非 Bark,PromptQuorum 无法确认 Suno 目前是否仍为 Bark 仓库分配任何工程资源。',
+          '**Bark 采用 MIT 许可证授权。** 其 README 明确指出:"Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!"——日期为 2023 年 5 月 1 日。与 [XTTS v2](/zh/power-local-llm/xtts-v2-review)(非商业性质的 CPML)或 F5-TTS(CC-BY-NC-4.0)不同,MIT 许可证本身对 Bark 没有商业限制。这只是对许可证大致框架的事实性总结,不是法律建议——在任何商业部署之前,请自行阅读 MIT 许可证文本。',
+          '**维护才是真正悬而未决的问题,而不是许可证。** 公开的 [suno-ai/bark](https://github.com/suno-ai/bark) 仓库的提交历史显示自 2024 年 4 月 5 日以来没有任何提交。GitHub 并未将该仓库显示为已归档,社区仍在继续提交问题(issue),但 PromptQuorum 未发现该期间有维护者活动、版本发布或修复的证据。Suno 公司如今主要以其 AI 音乐生成产品闻名,而非 Bark,PromptQuorum 无法确认 Suno 目前是否仍为 Bark 仓库分配任何工程资源。',
           '**将"积极维护"视为未经证实。** 如果你依赖 Bark 用于生产场景,请为可能不再有任何更新、安全补丁或错误修复的情况做好准备,并在持续维护对你的用例很重要时,评估积极维护的替代方案,例如 [Coqui TTS](/zh/power-local-llm/coqui-tts-review)(通过社区维护的 idiap/coqui-ai-TTS 分支)或 [Piper](/zh/power-local-llm/piper-tts-review)。',
+          '**两个日期和一点注意。** 主分支最后一次提交是 2024 年 4 月 5 日;GitHub 记录该仓库最后一次推送是 2024 年 8 月 19 日。另外,[Hugging Face 模型卡](https://huggingface.co/suno/bark)称该模型仅供研究使用,而 GitHub README 称可商用。发布产品前请两处都核对。',
         ],
         faqs: [
           {
@@ -2328,12 +2654,12 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           },
           {
             '工具': '[StyleTTS 2](https://github.com/yl4579/StyleTTS2)',
-            '最适合场景': '最高水准的自然英语朗读质量(不支持声音克隆)',
+            '最适合场景': '面向自然英语朗读的研究模型(不自带声音克隆)',
             '许可证': 'MIT',
           },
           {
             '工具': '[Piper](/zh/power-local-llm/piper-tts-review)',
-            '最适合场景': '仅CPU下最快的合成速度,积极维护,可在树莓派上实时运行',
+            '最适合场景': '仅CPU即可快速合成,积极维护,可在树莓派上实时运行',
             '许可证': 'GPL-3.0-or-later',
           },
           {
@@ -2375,23 +2701,50 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
             q: 'Bark 需要多少 GPU 显存?',
             a: '根据其官方 README,完整模型需要约 12 GB 显存。设置环境变量 `SUNO_USE_SMALL_MODELS=True` 会加载能容纳在约 8 GB 内的较小模型,而 `SUNO_OFFLOAD_CPU=True` 会在两次生成之间将模型卸载到 CPU,以进一步降低内存占用。',
           },
+          {
+            q: 'Bark 能做语音转文字吗?',
+            a: '不能。Bark 把文字转成音频,不能转写录音。语音转文字请参见 [Whisper.cpp](/zh/power-local-llm/whisper-cpp-review) 或 [Faster Whisper](/zh/power-local-llm/faster-whisper-review)。',
+          },
+          {
+            q: '有 Bark 3.0 吗?"v2" 是什么意思?',
+            a: '该仓库没有任何发布版本或标签,PromptQuorum 未发现 Bark 3.0。`v2/en_speaker_6` 这类名称中的 "v2" 指一组说话人预设。正如 README 顶部说明所述,Suno 的文字生成音乐模型是另一款产品。',
+          },
+          {
+            q: 'Bark 下载有多大?能在 CPU 上运行吗?',
+            a: '使用原版软件包时,按 [Hugging Face](https://huggingface.co/suno/bark/tree/main) 上的文件大小,三个主要检查点完整版约 13 GB,小模型约 4.7 GB。Bark 可在 CPU 和 GPU 上运行,但 README 提醒 CPU 可能慢很多。据其说明,配合 CPU 卸载和小模型,约 2 GB 显存的显卡也可运行。',
+          },
+          {
+            q: 'Bark 支持哪些语言?',
+            a: '共 13 种:英语、德语、西班牙语、法语、印地语、意大利语、日语、韩语、波兰语、葡萄牙语、俄语、土耳其语和简体中文。阿拉伯语、乌克兰语和挪威语不在 README 列表中。',
+          },
+          {
+            q: '其他工具能给 Bark 增加声音克隆吗?',
+            a: '社区分支 [coqui-ai-TTS 的文档](https://coqui-tts.readthedocs.io/en/latest/models/bark.html)描述了用参考录音让 Bark 克隆声音的方法,这是 Suno 不支持的第三方做法,PromptQuorum 未测试。仅在本人同意的情况下克隆其声音。',
+          },
+          {
+            q: '不用 Python 能运行 Bark 吗?',
+            a: '[bark.cpp](https://github.com/PABannier/bark.cpp) 是社区的 C/C++ 实现,支持 4、5、8 位量化以及 Metal 和 CUDA 后端,采用 MIT 许可证。GitHub 显示其最后一次推送在 2024 年 11 月,依赖前请先确认现状。',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '结论',
         content:
-          'Bark 仍然是 PromptQuorum 所涵盖的本地文本转音频模型中最独具特色的一个:在这一比较组中,没有其他模型能够在完全宽松的 MIT 许可证下,从内嵌文本提示生成笑声、叹息和简单音乐。对于需要许可证清晰无歧义的个人项目、原型或商业产品而言,Bark 在授权方面确实是一个能力出众且低风险的选择。对大多数读者来说真正重要的两个决定因素是:它缺乏自定义声音克隆功能,以及其不确定的维护状态——公开的 GitHub 仓库自 2024 年 4 月 5 日以来没有任何提交,而 Suno 的公开重心已转向 AI 音乐生成。如果你需要克隆特定人物的声音,请改用 [XTTS v2](/zh/power-local-llm/xtts-v2-review)(非商业许可证)。如果你在生产环境中需要积极的维护以及一个许可宽松的快速引擎,可以考虑 [Piper](/zh/power-local-llm/piper-tts-review) 或社区维护的 [Coqui TTS 工具包](/zh/power-local-llm/coqui-tts-review)。如需托管的商业替代方案,请参见[与 ElevenLabs 的比较](/zh/power-local-llm/elevenlabs-vs-local-tts-piper-xtts)。',
+          'Bark 的突出之处在于:能在完全宽松的 MIT 许可证下,从内嵌文本提示生成笑声、叹息和简单音乐。对于需要许可证清晰无歧义的个人项目、原型或商业产品而言,Bark 是一个许可宽松、能力不错的选择;但请注意其模型卡上的"仅供研究"表述。对大多数读者来说真正重要的两个决定因素是:它缺乏自定义声音克隆功能,以及其不确定的维护状态——公开的 GitHub 仓库自 2024 年 4 月 5 日以来没有任何提交,而 Suno 的公开重心已转向 AI 音乐生成。如果你需要克隆特定人物的声音,请改用 [XTTS v2](/zh/power-local-llm/xtts-v2-review)(非商业许可证)。如果你在生产环境中需要积极的维护以及一个快速引擎,可以考虑 [Piper](/zh/power-local-llm/piper-tts-review) 或社区维护的 [Coqui TTS 工具包](/zh/power-local-llm/coqui-tts-review)。如需托管的商业替代方案,请参见[与 ElevenLabs 的比较](/zh/power-local-llm/elevenlabs-vs-local-tts-piper-xtts)。',
       },
       sources: {
         id: 'sources',
         title: '来源',
         items: [
           '[GitHub 上的 Bark](https://github.com/suno-ai/bark)——官方 README:语言、说话人预设、非语音声音标签、许可证和安装说明。',
-          '[Bark 提交历史](https://github.com/suno-ai/bark/commits/main)——维护活动的公开记录,截至本评测发布时,显示自 2024 年 4 月 5 日以来没有任何提交。',
+          '[Bark 提交历史](https://github.com/suno-ai/bark/commits/main)——维护活动的公开记录,显示自 2024 年 4 月 5 日以来没有任何提交。',
           '[Hugging Face 上的 Bark](https://huggingface.co/suno/bark)——模型卡,反映了 GitHub README 中的功能和许可证说明。',
           '[XTTS v2 评测](/zh/power-local-llm/xtts-v2-review)——PromptQuorum 对 Bark 未提供的声音克隆替代方案的专门评测。',
           '[本地 TTS 与声音克隆许可证](/zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts)——本地 TTS 引擎间的完整许可证比较。',
+          '[Hugging Face Transformers 中的 Bark](https://huggingface.co/docs/transformers/model_doc/bark)——用法、说话人预设和显存优化。',
+          '[coqui-ai-TTS:Bark](https://coqui-tts.readthedocs.io/en/latest/models/bark.html)——社区分支如何运行 Bark,包括参考音频克隆。',
+          '[bark.cpp](https://github.com/PABannier/bark.cpp)——Bark 的社区 C/C++ 实现。',
         ],
       },
       relatedReading: {
@@ -2402,7 +2755,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '[Coqui TTS 评测](/zh/power-local-llm/coqui-tts-review)——一个社区维护的工具包,也是一个停滞项目的积极开发替代方案。',
           '[本地 TTS 与声音克隆许可证:Piper、XTTS v2、F5-TTS 和 Coqui](/zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts)——主要本地 TTS 引擎间的许可证深度解析。',
           '[ElevenLabs 对比 Piper 对比 XTTS v2](/zh/power-local-llm/elevenlabs-vs-local-tts-piper-xtts)——为决定是否自托管的读者提供的云端与本地对比。',
-          '[Piper TTS 评测](/zh/power-local-llm/piper-tts-review)——快速、许可宽松、积极维护、仅需 CPU 的本地 TTS 替代方案。',
+          '[Piper TTS 评测](/zh/power-local-llm/piper-tts-review)——快速、积极维护、仅需 CPU 的本地 TTS 替代方案(GPL-3.0-or-later)。',
         ],
       },
     },
@@ -2415,8 +2768,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       url: 'https://www.promptquorum.com/power-local-llm/bark-tts-review',
       inLanguage: 'zh',
       datePublished: '2026-09-06',
-      dateModified: '2026-09-06',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
@@ -2442,8 +2795,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/bark-tts-review-hero-ko.webp',
@@ -2478,7 +2831,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       en: {
         question: 'Bark란 무엇이며 여전히 유지 관리되고 있나요?',
         answer:
-          '표현력 있고 비언어적 소리를 인식하는 오디오 생성을 원한다면 Bark는 사용할 가치가 있습니다. 텍스트 프롬프트만으로 사실적인 다국어 음성과 웃음, 헐떡임, 간단한 음악을 생성할 수 있으며, 2023년 5월 1일부터 상업적 사용을 허용하는 완전히 관대한 MIT 라이선스 하에 있습니다. 13개 언어를 지원하고 100개 이상의 화자 프리셋을 제공하며, `pip install git+https://github.com/suno-ai/bark.git`로 설치합니다(공식 README는 관련 없는 패키지를 설치하는 `pip install bark`에 대해 경고합니다). 맞춤형 음성 클로닝은 지원하지 않습니다. Suno 자체 문서에는 "현재 맞춤형 음성 클로닝을 지원하지 않는다"고 명시되어 있습니다. 유지 관리 상태는 실제로 우려되는 부분입니다. 공개된 GitHub 저장소는 2024년 4월 5일 이후 커밋이 없으며, GitHub에서 아카이브된 것으로 표시되지는 않지만, 회사인 Suno는 이제 Bark보다는 AI 음악 생성 제품으로 더 널리 알려져 있습니다. 음성 클로닝이 필요하다면 대신 XTTS v2(비상업용 라이선스)를 선택하고, 빠르고 관대한 라이선스에 활발히 유지 관리되는 엔진이 필요하다면 Piper를 선택하세요.',
+          '표현력 있고 비언어적 소리를 인식하는 오디오 생성을 원한다면 Bark는 사용할 가치가 있습니다. 텍스트 프롬프트만으로 사실적인 다국어 음성과 웃음, 헐떡임, 간단한 음악을 생성할 수 있으며, 2023년 5월 1일부터 상업적 사용을 허용하는 완전히 관대한 MIT 라이선스 하에 있습니다. 13개 언어를 지원하고 100개 이상의 화자 프리셋을 제공하며, `pip install git+https://github.com/suno-ai/bark.git`로 설치합니다(공식 README는 관련 없는 패키지를 설치하는 `pip install bark`에 대해 경고합니다). 맞춤형 음성 클로닝은 지원하지 않습니다. Suno 자체 문서에는 "현재 맞춤형 음성 클로닝을 지원하지 않는다"고 명시되어 있습니다. 유지 관리 상태는 실제로 우려되는 부분입니다. 공개된 GitHub 저장소는 2024년 4월 5일 이후 커밋이 없으며, GitHub에서 아카이브된 것으로 표시되지는 않지만, 회사인 Suno는 이제 Bark보다는 AI 음악 생성 제품으로 더 널리 알려져 있습니다. 음성 클로닝이 필요하다면 대신 XTTS v2(비상업용 라이선스)를 선택하고, 빠르고 활발히 유지 관리되는 엔진이 필요하다면 Piper(카피레프트 라이선스인 GPL-3.0-or-later)를 선택하세요.',
         bullets: [
           '공식 README에 따르면 텍스트만으로 사실적인 다국어 음성과 비언어적 소리(웃음, 한숨, 헐떡임, 간단한 음악)를 생성한다.',
           '라이선스: MIT — 2023년 5월 1일부터 완전한 상업적 사용이 가능하다.',
@@ -2487,7 +2840,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '아키텍처 설계상 출력은 버그가 아니라 한 번의 생성당 약 13~14초로 제한된다.',
           '전체 모델은 약 12GB의 VRAM이 필요하며, 소형 모델 플래그를 사용하면 약 8GB로 줄어든다.',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2545,6 +2898,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '**100개 이상의 화자 프리셋.** Bark는 지원 언어 전반에 걸쳐 100개 이상의 내장 화자 프리셋을 제공하며, 참조 오디오 클립이 아니라 `history_prompt` 인수(예: `v2/en_speaker_6`)를 통해 선택할 수 있다.',
           '**맞춤형 음성 클로닝 없음.** Suno 자체 문서는 Bark가 "현재 맞춤형 음성 클로닝을 지원하지 않는다"고 명확히 밝히고 있다 — 주어진 프리셋의 톤, 음높이, 감정, 운율을 맞출 수는 있지만, [XTTS v2](/ko/power-local-llm/xtts-v2-review)처럼 참조 녹음으로부터 임의의 인물 목소리를 복제할 수는 없다.',
           '**비결정적 출력.** Bark 자체 README는 이를 "생성에서 창의적인 자유를 취하며, 이는 전통적인 텍스트 음성 변환 접근 방식보다 더 높은 분산의 모델 출력을 낳는다"고 설명한다 — 동일한 프롬프트를 두 번 실행해도 눈에 띄게 다른 결과가 나올 수 있다.',
+          '**그 밖의 소리 신호.** README에는 노래 가사를 나타내는 `♪`, 머뭇거림을 나타내는 `—` 또는 `...`, 단어를 강조하는 대문자 표기, 화자 성별을 유도하는 `[MAN]`과 `[WOMAN]`도 나와 있습니다. 확인된 신호 목록일 뿐 결과를 보장하지는 않습니다.',
+          '**언어 처리.** Bark는 입력 텍스트에서 언어를 자동으로 인식합니다. README에 따르면 현재는 영어 품질이 가장 좋고, 다른 언어의 프리셋을 쓰면 독일어 억양의 영어처럼 억양이 섞이는 경우가 많습니다.',
         ],
         note: 'Bark는 연구 수준의 생성형 오디오 모델이지, 프로덕션 TTS를 그대로 대체할 수 있는 제품이 아닙니다 — 자체 문서 또한 위에서 설명한 분산과 한계에 대해 솔직하게 밝히고 있습니다.',
       },
@@ -2578,21 +2933,36 @@ audio_array = generate_audio(
 # 작은 GPU에서 메모리 사용량 줄이기
 import os
 os.environ["SUNO_OFFLOAD_CPU"] = "True"
-os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
+os.environ["SUNO_USE_SMALL_MODELS"] = "True"
+
+# 명령줄
+python -m bark --text "Hello, my name is Suno." --output_filename "example.wav"
+
+# 다른 방법: Hugging Face Transformers(4.31.0 이상)
+from transformers import AutoProcessor, BarkModel
+
+processor = AutoProcessor.from_pretrained("suno/bark-small")
+model = BarkModel.from_pretrained("suno/bark-small")
+inputs = processor("Hello [laughs]", voice_preset="v2/en_speaker_6")
+audio_array = model.generate(**inputs).cpu().numpy().squeeze()
+sample_rate = model.generation_config.sample_rate`,
         codeLanguage: 'python',
         note: '`SUNO_OFFLOAD_CPU`와 `SUNO_USE_SMALL_MODELS` 환경 변수, 그리고 `pip install bark`에 대한 경고는 Bark 자체의 [README](https://github.com/suno-ai/bark)에 직접 문서화되어 있습니다 — `preload_models()`를 호출하기 전에 설정하세요.',
         items: [
           '**프롬프트는 약 13~14초의 음성 텍스트로 유지하세요.** Bark 자체 README는 이것이 버그가 아니라 아키텍처 제한이라고 설명합니다: "Bark는 GPT 스타일 모델이며, 그 아키텍처/컨텍스트 윈도우는 대략 이 정도 길이의 생성물을 출력하도록 최적화되어 있다." 더 긴 내레이션은 여러 조각으로 나눈 다음 이어 붙여야 합니다.',
           '**실행마다 편차가 있을 것으로 예상하세요.** 출력이 비결정적이므로, 특정한 방식으로 들리기를 원하는 대사는 몇 번 생성해 본 뒤 그중 가장 나은 것을 고르세요. 첫 번째 결과가 대표적일 것이라고 가정하지 마세요.',
+          '**최신 PyTorch의 로딩 오류.** Bark의 로더는 `weights_only`를 지정하지 않고 `torch.load`를 호출하는데, PyTorch 2.6에서 이 기본값이 바뀌었습니다. [열려 있는 이슈](https://github.com/suno-ai/bark/issues/626)에는 이 환경에서 모델 로딩이 실패한다는 보고가 있습니다. Transformers를 쓰거나 이전 PyTorch 버전을 쓰는 방법이 있으며, PromptQuorum은 둘 다 테스트하지 않았습니다.',
+          '**긴 텍스트.** 저장소에는 대본을 문장으로 나누고 오디오를 이어 붙이는 [장문 생성 노트북](https://github.com/suno-ai/bark/blob/main/notebooks/long_form_generation.ipynb)이 있습니다. Transformers([4.31.0 버전부터 지원](https://huggingface.co/docs/transformers/model_doc/bark))에서는 `enable_cpu_offload()`로 GPU 메모리 사용량을 줄일 수 있습니다(CUDA와 Accelerate 필요).',
         ],
       },
       licenseCost: {
         id: 'license-cost',
         title: '라이선스와 유지 관리 상태',
         content: [
-          '**Bark는 MIT 라이선스 하에 라이선스되어 있습니다.** README에는 "Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!"라고 명확히 명시되어 있으며, 날짜는 2023년 5월 1일입니다. [XTTS v2](/ko/power-local-llm/xtts-v2-review)(비상업용 CPML)나 F5-TTS(CC-BY-NC-4.0)와 달리, Bark의 모델 가중치나 출력물에는 상업적 제한이 없습니다. 이는 라이선스의 대략적인 형태를 설명한 사실적 요약일 뿐, 법률 자문이 아닙니다 — 상업적 배포 전에 직접 MIT 라이선스 전문을 읽으세요.',
-          '**실제로 미결 상태인 문제는 라이선스가 아니라 유지 관리입니다.** 이 리뷰의 발행 시점 기준으로, 공개된 [suno-ai/bark](https://github.com/suno-ai/bark) 저장소의 커밋 기록은 2024년 4월 5일 이후 커밋이 없음을 보여줍니다. GitHub는 이 저장소를 아카이브된 것으로 표시하지 않으며, 커뮤니티는 계속해서 이슈를 열고 있지만, PromptQuorum은 그 기간 동안 관리자 활동, 릴리스, 또는 수정의 증거를 찾지 못했습니다. 회사인 Suno는 이제 Bark보다는 AI 음악 생성 제품으로 더 널리 알려져 있으며, PromptQuorum은 Suno가 현재 Bark 저장소에 어떤 엔지니어링 자원이라도 할당하고 있는지 확인할 수 없었습니다.',
+          '**Bark는 MIT 라이선스 하에 라이선스되어 있습니다.** README에는 "Bark is now licensed under the MIT License, meaning it\'s now available for commercial use!"라고 명확히 명시되어 있으며, 날짜는 2023년 5월 1일입니다. [XTTS v2](/ko/power-local-llm/xtts-v2-review)(비상업용 CPML)나 F5-TTS(CC-BY-NC-4.0)와 달리, MIT 라이선스 자체는 Bark에 상업적 제한을 두지 않습니다. 이는 라이선스의 대략적인 형태를 설명한 사실적 요약일 뿐, 법률 자문이 아닙니다 — 상업적 배포 전에 직접 MIT 라이선스 전문을 읽으세요.',
+          '**실제로 미결 상태인 문제는 라이선스가 아니라 유지 관리입니다.** 공개된 [suno-ai/bark](https://github.com/suno-ai/bark) 저장소의 커밋 기록은 2024년 4월 5일 이후 커밋이 없음을 보여줍니다. GitHub는 이 저장소를 아카이브된 것으로 표시하지 않으며, 커뮤니티는 계속해서 이슈를 열고 있지만, PromptQuorum은 그 기간 동안 관리자 활동, 릴리스, 또는 수정의 증거를 찾지 못했습니다. 회사인 Suno는 이제 Bark보다는 AI 음악 생성 제품으로 더 널리 알려져 있으며, PromptQuorum은 Suno가 현재 Bark 저장소에 어떤 엔지니어링 자원이라도 할당하고 있는지 확인할 수 없었습니다.',
           '**"적극적으로 유지 관리됨"을 미확인 상태로 취급하세요.** 프로덕션 사용 사례에서 Bark에 의존한다면, 더 이상의 업데이트, 보안 패치, 버그 수정이 오지 않을 가능성을 염두에 두고, 지속적인 유지 관리가 사용 사례에 중요하다면 [Coqui TTS](/ko/power-local-llm/coqui-tts-review)(커뮤니티가 유지 관리하는 idiap/coqui-ai-TTS 포크 경유)나 [Piper](/ko/power-local-llm/piper-tts-review) 같은 활발히 유지 관리되는 대안을 검토하세요.',
+          '**두 가지 날짜와 주의점.** 메인 브랜치의 마지막 커밋은 2024년 4월 5일이며, GitHub에 기록된 저장소의 마지막 푸시는 2024년 8월 19일입니다. 또한 [Hugging Face 모델 카드](https://huggingface.co/suno/bark)는 이 모델이 연구 목적 전용이라고 적고 있지만, GitHub README는 상업적 이용이 가능하다고 말합니다. 제품을 출시하기 전에 둘 다 확인하세요.',
         ],
         faqs: [
           {
@@ -2633,12 +3003,12 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           },
           {
             '도구': '[StyleTTS 2](https://github.com/yl4579/StyleTTS2)',
-            '최적 용도': '가장 자연스러운 영어 내레이션 품질(음성 클로닝 없음)',
+            '최적 용도': '자연스러운 영어 내레이션용 연구 모델(음성 클로닝 기본 제공 없음)',
             '라이선스': 'MIT',
           },
           {
             '도구': '[Piper](/ko/power-local-llm/piper-tts-review)',
-            '최적 용도': '가장 빠른 CPU 전용 합성, 활발한 유지 관리, Raspberry Pi에서 실시간 실행',
+            '최적 용도': '빠른 CPU 전용 합성, 활발한 유지 관리, Raspberry Pi에서 실시간 실행',
             '라이선스': 'GPL-3.0-or-later',
           },
           {
@@ -2680,23 +3050,50 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
             q: 'Bark는 얼마나 많은 GPU 메모리가 필요한가요?',
             a: '공식 README에 따르면 전체 모델은 약 12GB의 VRAM이 필요합니다. 환경 변수 `SUNO_USE_SMALL_MODELS=True`를 설정하면 약 8GB에 들어가는 더 작은 모델이 로드되며, `SUNO_OFFLOAD_CPU=True`는 생성 사이에 모델을 CPU로 오프로드하여 메모리 사용량을 더 줄입니다.',
           },
+          {
+            q: 'Bark로 음성을 텍스트로 변환할 수 있나요?',
+            a: '아니요. Bark는 텍스트를 오디오로 바꾸며 녹음을 받아쓰지는 않습니다. 음성 인식은 [Whisper.cpp](/ko/power-local-llm/whisper-cpp-review)나 [Faster Whisper](/ko/power-local-llm/faster-whisper-review)를 참고하세요.',
+          },
+          {
+            q: 'Bark 3.0이 있나요? "v2"는 무엇인가요?',
+            a: '저장소에는 릴리스나 태그가 없으며, PromptQuorum은 Bark 3.0을 확인하지 못했습니다. `v2/en_speaker_6` 같은 이름의 "v2"는 화자 프리셋 묶음을 뜻합니다. README 상단 안내처럼 Suno의 텍스트-음악 모델은 별도의 제품입니다.',
+          },
+          {
+            q: 'Bark 다운로드 용량은 얼마이며 CPU에서 실행되나요?',
+            a: '원본 패키지의 주요 체크포인트 세 개는 [Hugging Face](https://huggingface.co/suno/bark/tree/main) 파일 크기 기준으로 전체 모델이 약 13 GB, 소형 모델이 약 4.7 GB입니다. CPU와 GPU에서 모두 실행되지만, README는 CPU에서는 훨씬 느릴 수 있다고 안내합니다. CPU 오프로드와 소형 모델을 쓰면 약 2 GB 그래픽카드에서도 동작할 수 있다고 합니다.',
+          },
+          {
+            q: 'Bark는 어떤 언어를 지원하나요?',
+            a: '13개입니다. 영어, 독일어, 스페인어, 프랑스어, 힌디어, 이탈리아어, 일본어, 한국어, 폴란드어, 포르투갈어, 러시아어, 튀르키예어, 중국어 간체. 아랍어, 우크라이나어, 노르웨이어는 README 목록에 없습니다.',
+          },
+          {
+            q: '다른 도구로 Bark에 음성 클로닝을 추가할 수 있나요?',
+            a: '커뮤니티 포크인 [coqui-ai-TTS 문서](https://coqui-tts.readthedocs.io/en/latest/models/bark.html)는 참조 녹음으로 Bark 음성을 복제하는 방법을 설명합니다. Suno가 지원하지 않는 서드파티 방식이며 PromptQuorum은 테스트하지 않았습니다. 본인의 동의가 있을 때만 목소리를 복제하세요.',
+          },
+          {
+            q: 'Python 없이 Bark를 실행할 수 있나요?',
+            a: '[bark.cpp](https://github.com/PABannier/bark.cpp)는 4·5·8비트 양자화와 Metal 및 CUDA 백엔드를 갖춘 MIT 라이선스의 커뮤니티 C/C++ 구현입니다. GitHub상 마지막 푸시가 2024년 11월이므로 사용 전에 상태를 확인하세요.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '결론',
         content:
-          'Bark는 PromptQuorum이 다루는 로컬 텍스트-오디오 모델 중 여전히 가장 독특한 모델로 남아 있습니다. 이 비교 대상들 중 완전히 관대한 MIT 라이선스 하에서 인라인 텍스트 신호로부터 웃음, 한숨, 간단한 음악을 생성하는 다른 모델은 없습니다. 라이선스가 명확해야 하는 개인 프로젝트, 프로토타입, 또는 상업용 제품에서 표현력 있고 비언어적 소리를 인식하는 오디오가 필요하다면, Bark는 라이선스 측면에서 진정으로 뛰어나고 위험이 낮은 선택입니다. 대부분의 독자에게 실제로 중요한 두 가지 결정 요소는 맞춤형 음성 클로닝이 없다는 점과 불확실한 유지 관리 상태입니다. 공개 GitHub 저장소는 2024년 4월 5일 이후 커밋이 없으며, Suno의 공개적 초점은 AI 음악 생성으로 옮겨갔습니다. 특정 인물의 목소리를 복제해야 한다면 대신 [XTTS v2](/ko/power-local-llm/xtts-v2-review)(비상업용 라이선스)를 사용하세요. 프로덕션을 위해 활발한 유지 관리와 빠르고 관대한 라이선스의 엔진이 필요하다면 [Piper](/ko/power-local-llm/piper-tts-review)나 커뮤니티가 유지 관리하는 [Coqui TTS 툴킷](/ko/power-local-llm/coqui-tts-review)을 고려하세요. 관리형 상업용 대안으로는 [ElevenLabs 비교](/ko/power-local-llm/elevenlabs-vs-local-tts-piper-xtts)를 참고하세요.',
+          'Bark의 두드러진 점은 완전히 관대한 MIT 라이선스 하에서 인라인 텍스트 신호로부터 웃음, 한숨, 간단한 음악을 생성한다는 것입니다. 라이선스가 명확해야 하는 개인 프로젝트, 프로토타입, 또는 상업용 제품에서 표현력 있고 비언어적 소리를 인식하는 오디오가 필요하다면, Bark는 관대한 라이선스를 갖춘 유력한 선택지입니다. 다만 모델 카드의 연구 목적 전용 문구에 유의하세요. 대부분의 독자에게 실제로 중요한 두 가지 결정 요소는 맞춤형 음성 클로닝이 없다는 점과 불확실한 유지 관리 상태입니다. 공개 GitHub 저장소는 2024년 4월 5일 이후 커밋이 없으며, Suno의 공개적 초점은 AI 음악 생성으로 옮겨갔습니다. 특정 인물의 목소리를 복제해야 한다면 대신 [XTTS v2](/ko/power-local-llm/xtts-v2-review)(비상업용 라이선스)를 사용하세요. 프로덕션을 위해 활발한 유지 관리와 빠른 엔진이 필요하다면 [Piper](/ko/power-local-llm/piper-tts-review)나 커뮤니티가 유지 관리하는 [Coqui TTS 툴킷](/ko/power-local-llm/coqui-tts-review)을 고려하세요. 관리형 상업용 대안으로는 [ElevenLabs 비교](/ko/power-local-llm/elevenlabs-vs-local-tts-piper-xtts)를 참고하세요.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
           '[GitHub의 Bark](https://github.com/suno-ai/bark) — 공식 README: 언어, 화자 프리셋, 비언어적 소리 태그, 라이선스, 설치 지침.',
-          '[Bark 커밋 기록](https://github.com/suno-ai/bark/commits/main) — 유지 관리 활동의 공개 기록으로, 이 리뷰의 발행 시점 기준 2024년 4월 5일 이후 커밋을 보여주지 않는다.',
+          '[Bark 커밋 기록](https://github.com/suno-ai/bark/commits/main) — 유지 관리 활동의 공개 기록으로, 2024년 4월 5일 이후 커밋을 보여주지 않는다.',
           '[Hugging Face의 Bark](https://huggingface.co/suno/bark) — GitHub README의 기능 및 라이선스 설명을 반영한 모델 카드.',
           '[XTTS v2 리뷰](/ko/power-local-llm/xtts-v2-review) — Bark가 제공하지 않는 음성 클로닝 대안에 대한 PromptQuorum의 전용 리뷰.',
           '[로컬 TTS 및 음성 클로닝 라이선스](/ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — 로컬 TTS 엔진 전반의 완전한 라이선스 비교.',
+          '[Hugging Face Transformers의 Bark](https://huggingface.co/docs/transformers/model_doc/bark) — 사용법, 화자 프리셋, 메모리 최적화.',
+          '[coqui-ai-TTS: Bark](https://coqui-tts.readthedocs.io/en/latest/models/bark.html) — 커뮤니티 포크에서 Bark를 실행하는 방법(참조 오디오 클로닝 포함).',
+          '[bark.cpp](https://github.com/PABannier/bark.cpp) — 커뮤니티의 Bark C/C++ 구현.',
         ],
       },
       relatedReading: {
@@ -2707,7 +3104,7 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
           '[Coqui TTS 리뷰](/ko/power-local-llm/coqui-tts-review) — 커뮤니티가 유지 관리하는 툴킷이자, 비활성 상태 프로젝트에 대한 적극적으로 개발되는 대안.',
           '[로컬 TTS 및 음성 클로닝 라이선스: Piper, XTTS v2, F5-TTS, Coqui](/ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — 주요 로컬 TTS 엔진 전반의 라이선스 심층 분석.',
           '[ElevenLabs 대 Piper 대 XTTS v2](/ko/power-local-llm/elevenlabs-vs-local-tts-piper-xtts) — 자체 호스팅 여부를 결정하려는 독자를 위한 클라우드 대 로컬 비교.',
-          '[Piper TTS 리뷰](/ko/power-local-llm/piper-tts-review) — 빠르고, 관대한 라이선스의, 활발히 유지 관리되는, CPU 전용 로컬 TTS 대안.',
+          '[Piper TTS 리뷰](/ko/power-local-llm/piper-tts-review) — 빠르고 활발히 유지 관리되는 CPU 전용 로컬 TTS 대안(GPL-3.0-or-later).',
         ],
       },
     },
@@ -2720,8 +3117,8 @@ os.environ["SUNO_USE_SMALL_MODELS"] = "True"`,
       url: 'https://www.promptquorum.com/power-local-llm/bark-tts-review',
       inLanguage: 'ko',
       datePublished: '2026-09-06',
-      dateModified: '2026-09-06',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
       proficiencyLevel: 'Intermediate',
