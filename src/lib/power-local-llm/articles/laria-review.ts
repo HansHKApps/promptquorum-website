@@ -3,11 +3,15 @@
 // Companion to: layla-review, tokforge-review, pocketpal-ai-review, private-mind-review, best-local-llm-apps-android-2026
 // Sources: Google Play listing com.mick.genai.laria (read 2026-10-26, incl. storefront prices via hl/gl), the developer's product page
 // mick-software.com/main/laria.html, its privacy notice and studio site — all read 2026-10-26. No hands-on use: the review says so.
+// Refreshed 2026-12-13 (same sources re-read): Play update 2026-11-12, 3.1 from 96 reviews, US $3.99, DE 2.99 EUR, FR 2.49 EUR,
+// ES 1.99 EUR, JP 490 JPY, BR R$ 10.99, KR 1,200 KRW; privacy notice now describes optional telemetry thumbnails ("Laria 2026g").
+// The dates and prices in the lines above are the 2026-10-26 reading.
 // The Play web page shows no version number => no pqReview on the tile and no version in the text. Last upstream update
 // 2026-10-23 (3 days old) => no stale warning. Request came from the site owner, not from the developer: no maker comment exists.
 // Storefront prices in the getIt table: US $4.99, DE 4.49 EUR, FR/ES 2.90 EUR, JP 790 JPY, BR R$ 10.99, KR 1,200 KRW (ZH/AR: USD).
 // geo-translation applied from docs/geo-translation.md (readTime/tldr titles, /{lang} link prefixes, rekeyed table rows, no schema outside EN).
 
+import { authorPerson } from '@/lib/author'
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
@@ -16,14 +20,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/laria-review-hero-en.webp',
     title: 'Laria Review: Paid Android AI Assistant With Local Models',
     seoTitle: 'Laria Review: Android AI Assistant With Local Models',
     intro:
-      'Laria is a paid Android AI assistant from MiCK Software, an independent studio in France. According to its Google Play listing and the developer\'s website, it runs downloadable models on the phone and can also connect to cloud providers and private servers. This review reflects those sources, checked on 26 October 2026; PromptQuorum did not test the app.',
+      'Laria is a paid Android AI assistant from MiCK Software, an independent studio in France. According to its Google Play listing and the developer\'s website, it runs downloadable models on the phone and can also connect to cloud providers and private servers. This review is based on those sources and the developer\'s privacy notice; PromptQuorum has not tested the app.',
     metaDescription:
       'Laria review: paid, closed-source Android AI assistant with downloadable local models, optional cloud providers, image tools and AI identities.',
     twitterDescription:
@@ -51,13 +55,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Is Laria really offline?',
         answer:
-          'According to the listing and the developer\'s privacy notice, chats with a downloaded local model run on the phone and collect no data. Cloud providers, web search and some image services need a connection, and none of this was tested.',
+          'According to the listing and the developer\'s privacy notice, downloaded local models run on the phone. Cloud providers, web search and some image services need a connection. The notice also describes optional telemetry thumbnails of some images, which can be switched off. None of this was tested.',
         bullets: [
           'A paid install on [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria).',
           'Local model families named in the listing: Gemma, Granite, Mistral, Phi, Qwen, DeepSeek and SmolLM.',
           'Home-screen widgets and reminders for news or weather summaries.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -92,14 +96,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Developer: MiCK Software, an independent studio in France that also publishes Picagen, HarmonyX and other Android apps.',
-          'Reach: Google Play shows 1K+ downloads and a 2.9 average from 89 reviews, so the track record is small and mixed.',
+          'Reach: Google Play shows 1K+ downloads and a 3.1 average from 96 reviews, so the track record is small and mixed.',
           'Platform: Android through Google Play only; no iPhone, desktop or web build was found.',
           'Content: Google Play rates it Teen, and the developer\'s model page shows companion-style sample replies, some of them sexually explicit.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the Google Play listing, the developer\'s product page and its privacy notice, checked on 26 October 2026. PromptQuorum did not run, test or benchmark the app.',
+            text: 'This review is based on the Google Play listing, the developer\'s product page and its privacy notice. PromptQuorum did not run, test or benchmark the app.',
           },
         ],
       },
@@ -121,7 +125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Platform': 'Android',
-            'Where to get it': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (paid install; $4.99 on the US store, other stores price it differently)',
+            'Where to get it': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (paid install; $3.99 on the US store on December 13, 2026; other stores differ)',
           },
           {
             'Platform': 'Website',
@@ -132,7 +136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Where to get it': '[MiCK Software privacy notice](https://mick-software.com/main/privacy-notice.html) (covers all of the studio\'s Android apps)',
           },
         ],
-        note: 'Last updated on Google Play: 23 October 2026 (release note: "UX improvements & bug fixes"). Neither the web listing nor the developer\'s page shows a version number, so none is stated here.',
+        note: 'Last updated on Google Play: November 12, 2026 (release note: "Improved stability"). The Play listing shows no version number, so none is stated for the current build.',
       },
       features: {
         id: 'key-features',
@@ -143,7 +147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Local models.** Downloadable models for on-device chat; the app recommends models for your hardware. The developer\'s page also names LFM models and shows LiteRT, ONNX and GGUF builds.',
           '**Model overview.** The developer\'s page scores each local model on speed, reasoning, warmth and stability from its own benchmark runs; these are the developer\'s ratings, not PromptQuorum\'s.',
-          '**Online providers and endpoints.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, Ollama-compatible endpoints and OpenAI-compatible private servers; the developer\'s page adds LM Studio, vLLM, LocalAI and llama.cpp server.',
+          '**Online providers and endpoints.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, Ollama-compatible endpoints and OpenAI-compatible private servers; the developer\'s page adds LM Studio, vLLM, LocalAI, llama.cpp server, Home Assistant and OpenClaw.',
           '**AI identities.** Several assistants, each with its own name, avatar, system prompt, model or provider, voice and greeting.',
           '**Images.** Image generation with offline image models, private image servers or online services, with controls for size, steps, quality, count and strength; compatible multimodal models can discuss attached images.',
           '**Daily use.** Identity widgets on the Android home screen, reminders for news, weather summaries or personal instructions, and voice playback with optional ambient sound.',
@@ -154,8 +158,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacy and Network Use',
         content: [
-          '**According to the developer\'s privacy notice, no data is collected when you use a local model.** When online services are used, MiCK Software says it does not collect personal data, but the third-party providers may process it under their own policies.',
-          'The Google Play Data safety section says "No data collected", also states that data is not encrypted and cannot be deleted, and lists Location among the data types that may be shared with third parties; the listing does not explain how these statements fit together.',
+          '**According to the developer\'s privacy notice, local models run on your device, and an online feature sends its provider the data it needs, such as a prompt or an image.** The notice also says that Laria 2026g sends optional, low-resolution telemetry thumbnails of custom avatars, custom backgrounds and images opened or saved in FX to MiCK Software; you can disable this under About → Limited telemetry. With permission, the app uses approximate location while closed for weather reminders set to Current location and sends the coordinates to Open-Meteo.',
+          'The Google Play Data safety section says "No data collected", states that data is not encrypted and cannot be deleted, and lists Location among the data types that may be shared with third parties. The listing does not explain how "No data collected" fits with the thumbnail upload in the privacy notice.',
         ],
         callouts: [
           {
@@ -183,12 +187,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'What We Could Not Verify',
         items: [
-          '**Hands-on performance.** Speed, battery use and answer quality were not assessed. Some August 2026 Google Play reviews report freezes or crashes on certain phones, and the developer replied with settings to try; these are user reports, not tested here.',
+          '**Hands-on performance.** Speed, battery use and answer quality were not assessed. Some August and October 2026 Google Play reviews report freezes, crashes or very slow replies on certain phones, and the developer replied with settings to try; these are user reports, not tested here.',
           '**Offline use.** Download sizes, which models run on which phones and whether the app works in airplane mode are untested.',
           '**Hardware needs.** No RAM or storage requirement is stated.',
           '**License and source code.** No public repository was found, so the app is treated as closed source.',
           '**Purchases and ads.** The listing page shows a paid install and no in-app-purchase or ads label; the app itself was not opened.',
-          '**Version.** No version number is published on the sources read.',
+          '**Version.** The Play listing shows no version number. The privacy notice mentions "Laria 2026g" without saying whether it is the current build.',
           '**Developer\'s scores.** The model ratings on the developer\'s page were not independently checked.',
         ],
       },
@@ -200,9 +204,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': '[Layla](/power-local-llm/layla-review)',
-            'Platforms': 'Android',
+            'Platforms': 'Android, iOS',
             'Price / license': 'Freemium / closed source',
-            'Key difference': 'Android-first local LLM app',
+            'Key difference': 'Local AI app with characters and image generation',
           },
           {
             'App': '[TokForge](/power-local-llm/tokforge-review)',
@@ -239,7 +243,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is the project still active?',
-            a: 'Google Play shows an update on 23 October 2026, and the developer\'s site lists Laria among its projects in progress.',
+            a: 'Google Play shows an update on November 12, 2026, and the developer\'s site lists Laria among its projects in progress.',
+          },
+          {
+            q: 'Does Laria work offline?',
+            a: 'The listing says downloaded local models allow private on-device chat. Cloud providers, web search and some image services need an internet connection. PromptQuorum has not tested Laria in airplane mode.',
+          },
+          {
+            q: 'Is Laria free?',
+            a: 'No. Google Play sells it as a paid install, $3.99 on the US store on December 13, 2026; the listing shows no in-app purchase or ads label.',
+          },
+          {
+            q: 'Does Laria send any data when you use it?',
+            a: 'According to the developer\'s privacy notice, local models run on your phone. Online features send their provider what they need, and Laria 2026g sends optional low-resolution thumbnails of custom avatars, custom backgrounds and images opened or saved in FX to MiCK Software. You can switch that off under About → Limited telemetry.',
+          },
+          {
+            q: 'What can you try if Laria is slow or crashes?',
+            a: 'In replies to Google Play reviews, the developer suggested turning CPU acceleration off for some local models, such as Gemma 3 1B, and offered help by email. PromptQuorum has not tested these settings.',
           },
         ],
       },
@@ -247,23 +267,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Laria is a paid Android assistant that combines downloadable on-device models with optional cloud providers, and it was updated on 23 October 2026. Against that stand a low user rating, crash reports on some phones, no public source code and a Teen rating with the note "Discretion Advised", next to sexually explicit companion-style samples on the developer\'s page. It suits readers who want to test local models alongside cloud providers; those who want an open-source or free option should compare [PocketPal AI](/power-local-llm/pocketpal-ai-review) or [Private Mind](/power-local-llm/private-mind-review).',
+          'Laria is a paid Android assistant that combines downloadable on-device models with optional cloud providers, and it was updated on November 12, 2026. Against that stand a middling user rating (3.1 from 96 reviews), reports of crashes or slow replies on some phones, no public source code, optional image-thumbnail telemetry to switch off if you do not want it, and a Teen rating with the note "Discretion Advised" next to sexually explicit companion-style samples on the developer\'s page. It suits readers who want to try local models alongside cloud providers; those who want an open-source or free option should compare [PocketPal AI](/power-local-llm/pocketpal-ai-review) or [Private Mind](/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[LARIA on Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — description, update date, downloads, ratings, content rating and Data safety section, checked 26 October 2026.',
-          '[Laria product page](https://mick-software.com/main/laria.html) — the developer\'s feature overview, endpoint list and model overview, checked 26 October 2026.',
-          '[MiCK Software privacy notice](https://mick-software.com/main/privacy-notice.html) — data handling for local and online use, checked 26 October 2026.',
-          '[MiCK Software](https://mick-software.com/main/) — the studio\'s site with its app list and project status, checked 26 October 2026.',
+          '[LARIA on Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — description, update date, downloads, ratings, content rating and Data safety section.',
+          '[Laria product page](https://mick-software.com/main/laria.html) — the developer\'s feature overview, endpoint list and model overview.',
+          '[MiCK Software privacy notice](https://mick-software.com/main/privacy-notice.html) — data handling for local and online use.',
+          '[MiCK Software](https://mick-software.com/main/) — the studio\'s site with its app list and project status.',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Layla Review](/power-local-llm/layla-review) — an Android-first local LLM app.',
+          '[Layla Review](/power-local-llm/layla-review) — a local AI app for Android and iOS.',
           '[TokForge Review](/power-local-llm/tokforge-review) — an offline Android chat app with roleplay characters and image generation.',
           '[PocketPal AI Review](/power-local-llm/pocketpal-ai-review) — a free, open-source on-device chat client for iOS and Android.',
           '[Private Mind Review](/power-local-llm/private-mind-review) — a free, MIT-licensed offline chat app for iPhone and Android.',
@@ -280,8 +300,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/laria-review',
       inLanguage: 'en',
       datePublished: '2026-10-26',
-      dateModified: '2026-10-26',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
       proficiencyLevel: 'Beginner',
@@ -307,14 +327,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/laria-review-hero-de.webp',
     title: 'Laria-Rezension: Bezahlter Android-KI-Assistent mit lokalen Modellen',
     seoTitle: 'Laria-Rezension: Android-KI-Assistent mit lokalen Modellen',
     intro:
-      'Laria ist ein kostenpflichtiger KI-Assistent für Android von MiCK Software, einem unabhängigen Studio in Frankreich. Laut Google-Play-Eintrag und Website des Entwicklers führt die App herunterladbare Modelle auf dem Telefon aus und kann sich zusätzlich mit Cloud-Anbietern und privaten Servern verbinden. Diese Rezension gibt diese Quellen wieder, geprüft am 26. Oktober 2026; PromptQuorum hat die App nicht getestet.',
+      'Laria ist ein kostenpflichtiger KI-Assistent für Android von MiCK Software, einem unabhängigen Studio in Frankreich. Laut Google-Play-Eintrag und Website des Entwicklers führt die App herunterladbare Modelle auf dem Telefon aus und kann sich zusätzlich mit Cloud-Anbietern und privaten Servern verbinden. Diese Rezension stützt sich auf diese Quellen und die Datenschutzerklärung des Entwicklers; PromptQuorum hat die App nicht getestet.',
     metaDescription:
       'Laria-Rezension: kostenpflichtiger, nicht quelloffener Android-KI-Assistent mit lokalen Modellen, optionalen Cloud-Anbietern und Bildwerkzeugen.',
     twitterDescription:
@@ -342,13 +362,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Läuft Laria wirklich offline?',
         answer:
-          'Laut Eintrag und Datenschutzerklärung des Entwicklers laufen Chats mit einem heruntergeladenen lokalen Modell auf dem Telefon und erheben keine Daten. Cloud-Anbieter, Websuche und manche Bilddienste brauchen eine Verbindung; nichts davon wurde getestet.',
+          'Laut Eintrag und Datenschutzerklärung des Entwicklers laufen heruntergeladene lokale Modelle auf dem Telefon. Cloud-Anbieter, Websuche und manche Bilddienste brauchen eine Verbindung. Die Erklärung beschreibt zudem optionale Telemetrie-Vorschaubilder mancher Bilder, die sich abschalten lässt. Nichts davon wurde getestet.',
         bullets: [
           'Kostenpflichtige Installation bei [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria).',
           'Im Eintrag genannte lokale Modellfamilien: Gemma, Granite, Mistral, Phi, Qwen, DeepSeek und SmolLM.',
           'Widgets für den Startbildschirm und Erinnerungen für Nachrichten- oder Wetterzusammenfassungen.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -383,14 +403,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Entwickler: MiCK Software, ein unabhängiges Studio in Frankreich, das auch Picagen, HarmonyX und weitere Android-Apps veröffentlicht.',
-          'Reichweite: Google Play zeigt 1K+ Downloads und einen Durchschnitt von 2,9 bei 89 Bewertungen; die Erfolgsbilanz ist also klein und gemischt.',
+          'Reichweite: Google Play zeigt 1K+ Downloads und einen Durchschnitt von 3,1 bei 96 Bewertungen; die Erfolgsbilanz ist also klein und gemischt.',
           'Plattform: nur Android über Google Play; ein Build für iPhone, Desktop oder Web wurde nicht gefunden.',
           'Inhalte: Google Play stuft die App als „Teen“ ein, und die Modellseite des Entwicklers zeigt Beispielantworten im Companion-Stil, einige davon sexuell explizit.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension stützt sich auf den Google-Play-Eintrag, die Produktseite des Entwicklers und seine Datenschutzerklärung, geprüft am 26. Oktober 2026. PromptQuorum hat die App weder ausgeführt noch getestet oder einem Benchmark unterzogen.',
+            text: 'Diese Rezension stützt sich auf den Google-Play-Eintrag, die Produktseite des Entwicklers und seine Datenschutzerklärung. PromptQuorum hat die App weder ausgeführt noch getestet oder einem Benchmark unterzogen.',
           },
         ],
       },
@@ -412,7 +432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Plattform': 'Android',
-            'Bezugsquelle': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (kostenpflichtige Installation; 4,49 € im deutschen Store, andere Stores nennen andere Preise)',
+            'Bezugsquelle': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (kostenpflichtige Installation; 2,99 € im deutschen Store am 13. Dezember 2026)',
           },
           {
             'Plattform': 'Website',
@@ -423,7 +443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Bezugsquelle': '[Datenschutzerklärung von MiCK Software](https://mick-software.com/main/privacy-notice.html) (gilt für alle Android-Apps des Studios)',
           },
         ],
-        note: 'Zuletzt bei Google Play aktualisiert: 23. Oktober 2026 (Hinweis zur Version: „UX improvements & bug fixes“). Weder der Web-Eintrag noch die Seite des Entwicklers nennt eine Versionsnummer, daher wird hier keine angegeben.',
+        note: 'Zuletzt bei Google Play aktualisiert: 12. November 2026 (Hinweis zur Version: „Improved stability“). Der Play-Eintrag zeigt keine Versionsnummer, daher wird für den aktuellen Stand keine angegeben.',
       },
       features: {
         id: 'key-features',
@@ -434,7 +454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Lokale Modelle.** Herunterladbare Modelle für Chat auf dem Gerät; die App empfiehlt Modelle passend zu Ihrer Hardware. Die Seite des Entwicklers nennt zusätzlich LFM-Modelle und zeigt Builds in den Formaten LiteRT, ONNX und GGUF.',
           '**Modellübersicht.** Die Seite des Entwicklers bewertet jedes lokale Modell nach Tempo, Schlussfolgern, Wärme und Stabilität anhand eigener Benchmark-Läufe; das sind die Bewertungen des Entwicklers, nicht die von PromptQuorum.',
-          '**Online-Anbieter und Endpunkte.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, Ollama-kompatible Endpunkte und OpenAI-kompatible private Server; die Seite des Entwicklers ergänzt LM Studio, vLLM, LocalAI und den llama.cpp-Server.',
+          '**Online-Anbieter und Endpunkte.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, Ollama-kompatible Endpunkte und OpenAI-kompatible private Server; die Seite des Entwicklers ergänzt LM Studio, vLLM, LocalAI, den llama.cpp-Server, Home Assistant und OpenClaw.',
           '**KI-Identitäten.** Mehrere Assistenten, jeweils mit eigenem Namen, Avatar, Systemprompt, Modell oder Anbieter, eigener Stimme und Begrüßung.',
           '**Bilder.** Bildgenerierung mit Offline-Bildmodellen, privaten Bildservern oder Online-Diensten, mit Einstellungen für Größe, Schritte, Qualität, Anzahl und Stärke; kompatible multimodale Modelle können angehängte Bilder besprechen.',
           '**Alltag.** Identitäts-Widgets auf dem Android-Startbildschirm, Erinnerungen für Nachrichten, Wetterzusammenfassungen oder persönliche Anweisungen sowie Sprachausgabe mit optionaler Hintergrundkulisse.',
@@ -445,8 +465,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Datenschutz und Netzwerknutzung',
         content: [
-          '**Laut Datenschutzerklärung des Entwicklers werden bei Nutzung eines lokalen Modells keine Daten erhoben.** Bei Online-Diensten erhebt MiCK Software nach eigener Aussage keine personenbezogenen Daten, doch die Drittanbieter können sie nach ihren eigenen Richtlinien verarbeiten.',
-          'Der Abschnitt „Datensicherheit“ bei Google Play nennt „Keine Daten erhoben“, gibt zugleich an, dass Daten nicht verschlüsselt werden und nicht gelöscht werden können, und führt Standort unter den Datentypen auf, die an Dritte weitergegeben werden können; der Eintrag erklärt nicht, wie diese Angaben zusammenpassen.',
+          '**Laut Datenschutzerklärung des Entwicklers laufen lokale Modelle auf Ihrem Gerät, und eine Online-Funktion übermittelt ihrem Anbieter die nötigen Daten, etwa eine Eingabe oder ein Bild.** Laut Erklärung sendet Laria 2026g außerdem optionale, niedrig aufgelöste Telemetrie-Vorschaubilder eigener Avatare, eigener Hintergründe und in FX geöffneter oder gespeicherter Bilder an MiCK Software; abschalten lässt sich das unter About → Limited telemetry. Mit Ihrer Erlaubnis nutzt die App im geschlossenen Zustand den ungefähren Standort für Wettererinnerungen mit „aktuellem Standort“ und sendet die Koordinaten an Open-Meteo.',
+          'Der Abschnitt „Datensicherheit“ bei Google Play nennt „Keine Daten erhoben“, gibt an, dass Daten nicht verschlüsselt werden und nicht gelöscht werden können, und führt Standort unter den Datentypen auf, die an Dritte weitergegeben werden können. Der Eintrag erklärt nicht, wie „Keine Daten erhoben“ zum Vorschaubild-Upload aus der Datenschutzerklärung passt.',
         ],
         callouts: [
           {
@@ -474,12 +494,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Was wir nicht überprüfen konnten',
         items: [
-          '**Praxisleistung.** Tempo, Akkuverbrauch und Antwortqualität wurden nicht bewertet. Einige Google-Play-Rezensionen vom August 2026 berichten von Hängern oder Abstürzen auf bestimmten Telefonen, und der Entwickler antwortete mit Einstellungen zum Ausprobieren; das sind Nutzerberichte, hier nicht getestet.',
+          '**Praxisleistung.** Tempo, Akkuverbrauch und Antwortqualität wurden nicht bewertet. Einige Google-Play-Rezensionen vom August und Oktober 2026 berichten von Hängern, Abstürzen oder sehr langsamen Antworten auf bestimmten Telefonen, und der Entwickler antwortete mit Einstellungen zum Ausprobieren; das sind Nutzerberichte, hier nicht getestet.',
           '**Offline-Nutzung.** Downloadgrößen, welche Modelle auf welchen Telefonen laufen und ob die App im Flugmodus funktioniert, sind ungetestet.',
           '**Hardwarebedarf.** Eine RAM- oder Speicheranforderung wird nicht genannt.',
           '**Lizenz und Quellcode.** Es wurde kein öffentliches Repository gefunden, daher gilt die App als nicht quelloffen.',
           '**Käufe und Werbung.** Die Eintragsseite zeigt eine kostenpflichtige Installation und kein Label für In-App-Käufe oder Werbung; die App selbst wurde nicht geöffnet.',
-          '**Version.** In den gelesenen Quellen wird keine Versionsnummer veröffentlicht.',
+          '**Version.** Der Play-Eintrag zeigt keine Versionsnummer. Die Datenschutzerklärung nennt „Laria 2026g“, ohne zu sagen, ob das der aktuelle Stand ist.',
           '**Bewertungen des Entwicklers.** Die Modellbewertungen auf der Seite des Entwicklers wurden nicht unabhängig geprüft.',
         ],
       },
@@ -491,9 +511,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': '[Layla](/de/power-local-llm/layla-review)',
-            'Plattformen': 'Android',
+            'Plattformen': 'Android, iOS',
             'Preis / Lizenz': 'Freemium / nicht quelloffen',
-            'Wesentlicher Unterschied': 'Android-zentrierte App für lokale LLMs',
+            'Wesentlicher Unterschied': 'Lokale KI-App mit Charakteren und Bildgenerierung',
           },
           {
             'App': '[TokForge](/de/power-local-llm/tokforge-review)',
@@ -530,7 +550,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wird das Projekt noch weiterentwickelt?',
-            a: 'Google Play zeigt ein Update vom 23. Oktober 2026, und die Website des Entwicklers führt Laria unter den laufenden Projekten.',
+            a: 'Google Play zeigt ein Update vom 12. November 2026, und die Website des Entwicklers führt Laria unter den laufenden Projekten.',
+          },
+          {
+            q: 'Funktioniert Laria offline?',
+            a: 'Laut Eintrag ermöglichen heruntergeladene lokale Modelle privaten Chat auf dem Gerät. Cloud-Anbieter, Websuche und manche Bilddienste brauchen eine Internetverbindung. PromptQuorum hat Laria nicht im Flugmodus getestet.',
+          },
+          {
+            q: 'Ist Laria kostenlos?',
+            a: 'Nein. Google Play verkauft die App als kostenpflichtige Installation, 2,99 € im deutschen Store am 13. Dezember 2026; der Eintrag zeigt kein Label für In-App-Käufe oder Werbung.',
+          },
+          {
+            q: 'Sendet Laria bei der Nutzung Daten?',
+            a: 'Laut Datenschutzerklärung des Entwicklers laufen lokale Modelle auf Ihrem Telefon. Online-Funktionen senden ihrem Anbieter, was sie benötigen, und Laria 2026g sendet optionale, niedrig aufgelöste Vorschaubilder eigener Avatare, eigener Hintergründe und in FX geöffneter oder gespeicherter Bilder an MiCK Software. Abschalten können Sie das unter About → Limited telemetry.',
+          },
+          {
+            q: 'Was tun, wenn Laria langsam ist oder abstürzt?',
+            a: 'In Antworten auf Google-Play-Rezensionen riet der Entwickler, bei manchen lokalen Modellen wie Gemma 3 1B die CPU-Beschleunigung auszuschalten, und bot Hilfe per E-Mail an. PromptQuorum hat diese Einstellungen nicht getestet.',
           },
         ],
       },
@@ -538,23 +574,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Laria ist ein kostenpflichtiger Android-Assistent, der herunterladbare On-Device-Modelle mit optionalen Cloud-Anbietern verbindet und am 23. Oktober 2026 aktualisiert wurde. Dem stehen eine niedrige Nutzerbewertung, Absturzberichte auf einigen Telefonen, fehlender öffentlicher Quellcode und eine „Teen“-Einstufung mit dem Hinweis „Discretion Advised“, daneben sexuell explizite Companion-Beispiele auf der Seite des Entwicklers. Die App eignet sich für Leser, die lokale Modelle neben Cloud-Anbietern ausprobieren wollen; wer eine quelloffene oder kostenlose Option sucht, sollte [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) oder [Private Mind](/de/power-local-llm/private-mind-review) vergleichen.',
+          'Laria ist ein kostenpflichtiger Android-Assistent, der herunterladbare On-Device-Modelle mit optionalen Cloud-Anbietern verbindet und am 12. November 2026 aktualisiert wurde. Dem stehen eine mittelmäßige Nutzerbewertung (3,1 bei 96 Bewertungen), Berichte über Abstürze oder langsame Antworten auf einigen Telefonen, fehlender öffentlicher Quellcode, eine optionale Bild-Telemetrie, die Sie bei Bedarf abschalten sollten, und eine „Teen“-Einstufung mit dem Hinweis „Discretion Advised“ neben sexuell expliziten Companion-Beispielen auf der Seite des Entwicklers gegenüber. Die App eignet sich für Leser, die lokale Modelle neben Cloud-Anbietern ausprobieren wollen; wer eine quelloffene oder kostenlose Option sucht, sollte [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) oder [Private Mind](/de/power-local-llm/private-mind-review) vergleichen.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[LARIA bei Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — Beschreibung, Aktualisierungsdatum, Downloads, Bewertungen, Altersfreigabe und Abschnitt „Datensicherheit“, geprüft am 26. Oktober 2026.',
-          '[Laria-Produktseite](https://mick-software.com/main/laria.html) — Funktionsübersicht, Endpunktliste und Modellübersicht des Entwicklers, geprüft am 26. Oktober 2026.',
-          '[Datenschutzerklärung von MiCK Software](https://mick-software.com/main/privacy-notice.html) — Datenverarbeitung bei lokaler und Online-Nutzung, geprüft am 26. Oktober 2026.',
-          '[MiCK Software](https://mick-software.com/main/) — Website des Studios mit App-Liste und Projektstatus, geprüft am 26. Oktober 2026.',
+          '[LARIA bei Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — Beschreibung, Aktualisierungsdatum, Downloads, Bewertungen, Altersfreigabe und Abschnitt „Datensicherheit“.',
+          '[Laria-Produktseite](https://mick-software.com/main/laria.html) — Funktionsübersicht, Endpunktliste und Modellübersicht des Entwicklers.',
+          '[Datenschutzerklärung von MiCK Software](https://mick-software.com/main/privacy-notice.html) — Datenverarbeitung bei lokaler und Online-Nutzung.',
+          '[MiCK Software](https://mick-software.com/main/) — Website des Studios mit App-Liste und Projektstatus.',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Layla-Rezension](/de/power-local-llm/layla-review) — eine Android-zentrierte App für lokale LLMs.',
+          '[Layla-Rezension](/de/power-local-llm/layla-review) — eine lokale KI-App für Android und iOS.',
           '[TokForge-Rezension](/de/power-local-llm/tokforge-review) — eine Offline-Chat-App für Android mit Rollenspiel-Charakteren und Bildgenerierung.',
           '[PocketPal-AI-Rezension](/de/power-local-llm/pocketpal-ai-review) — ein kostenloser, quelloffener On-Device-Chat-Client für iOS und Android.',
           '[Private-Mind-Rezension](/de/power-local-llm/private-mind-review) — eine kostenlose, MIT-lizenzierte Offline-Chat-App für iPhone und Android.',
@@ -567,14 +603,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/laria-review-hero-es.webp',
     title: 'Reseña de Laria: asistente de IA de pago para Android con modelos locales',
     seoTitle: 'Reseña de Laria: asistente de IA con modelos locales',
     intro:
-      'Laria es un asistente de IA de pago para Android de MiCK Software, un estudio independiente en Francia. Según su ficha de Google Play y el sitio del desarrollador, ejecuta modelos descargables en el teléfono y también puede conectarse a proveedores en la nube y a servidores privados. Esta reseña refleja esas fuentes, consultadas el 26 de octubre de 2026; PromptQuorum no probó la app.',
+      'Laria es un asistente de IA de pago para Android de MiCK Software, un estudio independiente de Francia. Según su ficha de Google Play y el sitio del desarrollador, ejecuta modelos descargables en el teléfono y también puede conectarse a proveedores en la nube y servidores privados. Esta reseña se basa en esas fuentes y en el aviso de privacidad del desarrollador; PromptQuorum no ha probado la app.',
     metaDescription:
       'Reseña de Laria: asistente de IA Android de pago y código cerrado, con modelos locales descargables, proveedores en la nube opcionales e imagen.',
     twitterDescription:
@@ -602,13 +638,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Funciona Laria realmente sin conexión?',
         answer:
-          'Según la ficha y el aviso de privacidad del desarrollador, los chats con un modelo local descargado se ejecutan en el teléfono y no recopilan datos. Los proveedores en la nube, la búsqueda web y algunos servicios de imagen necesitan conexión; nada de esto se probó.',
+          'Según la ficha y el aviso de privacidad del desarrollador, los modelos locales descargados se ejecutan en el teléfono. Los proveedores en la nube, la búsqueda web y algunos servicios de imagen necesitan conexión. El aviso describe además miniaturas de telemetría opcionales de algunas imágenes, que se pueden desactivar. Nada de esto se ha probado.',
         bullets: [
           'Instalación de pago en [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria).',
           'Familias de modelos locales citadas en la ficha: Gemma, Granite, Mistral, Phi, Qwen, DeepSeek y SmolLM.',
           'Widgets para la pantalla de inicio y recordatorios de resúmenes de noticias o del tiempo.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -643,14 +679,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Desarrollador: MiCK Software, un estudio independiente en Francia que también publica Picagen, HarmonyX y otras apps de Android.',
-          'Alcance: Google Play muestra más de 1000 descargas y una media de 2.9 con 89 reseñas, así que su trayectoria es pequeña y desigual.',
+          'Alcance: Google Play muestra más de 1000 descargas y una media de 3,1 con 96 reseñas, así que su trayectoria es pequeña y desigual.',
           'Plataforma: solo Android a través de Google Play; no se encontró ninguna versión para iPhone, escritorio o web.',
           'Contenido: Google Play la clasifica como «Teen», y la página de modelos del desarrollador muestra respuestas de ejemplo de estilo acompañante, algunas sexualmente explícitas.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en la ficha de Google Play, la página de producto del desarrollador y su aviso de privacidad, consultados el 26 de octubre de 2026. PromptQuorum no ejecutó, probó ni midió la app.',
+            text: 'Esta reseña se basa en la ficha de Google Play, la página de producto del desarrollador y su aviso de privacidad. PromptQuorum no ha ejecutado, probado ni medido la app.',
           },
         ],
       },
@@ -672,7 +708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Plataforma': 'Android',
-            'Dónde obtenerla': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (instalación de pago; 2,90 € en la tienda de España, otras tiendas muestran otros precios)',
+            'Dónde obtenerla': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (instalación de pago; 1,99 € en la tienda de España el 13 de diciembre de 2026; en otras varía)',
           },
           {
             'Plataforma': 'Sitio web',
@@ -683,7 +719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde obtenerla': '[Aviso de privacidad de MiCK Software](https://mick-software.com/main/privacy-notice.html) (cubre todas las apps de Android del estudio)',
           },
         ],
-        note: 'Última actualización en Google Play: 23 de octubre de 2026 (nota de versión: «UX improvements & bug fixes»). Ni la ficha web ni la página del desarrollador muestran un número de versión, así que aquí no se indica ninguno.',
+        note: 'Última actualización en Google Play: 12 de noviembre de 2026 (nota de la versión: «Improved stability»). La ficha de Play no muestra número de versión, así que no se indica ninguno para la versión actual.',
       },
       features: {
         id: 'key-features',
@@ -694,7 +730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modelos locales.** Modelos descargables para chatear en el dispositivo; la app recomienda modelos según tu hardware. La página del desarrollador también nombra modelos LFM y muestra compilaciones en formatos LiteRT, ONNX y GGUF.',
           '**Vista general de modelos.** La página del desarrollador puntúa cada modelo local en velocidad, razonamiento, calidez y estabilidad a partir de sus propias pruebas; son valoraciones del desarrollador, no de PromptQuorum.',
-          '**Proveedores en línea y endpoints.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, endpoints compatibles con Ollama y servidores privados compatibles con OpenAI; la página del desarrollador añade LM Studio, vLLM, LocalAI y el servidor de llama.cpp.',
+          '**Proveedores y endpoints en línea.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, endpoints compatibles con Ollama y servidores privados compatibles con OpenAI; la página del desarrollador añade LM Studio, vLLM, LocalAI, el servidor llama.cpp, Home Assistant y OpenClaw.',
           '**Identidades de IA.** Varios asistentes, cada uno con su nombre, avatar, prompt de sistema, modelo o proveedor, voz y saludo.',
           '**Imágenes.** Generación de imágenes con modelos sin conexión, servidores de imagen privados o servicios en línea, con ajustes de tamaño, pasos, calidad, cantidad e intensidad; los modelos multimodales compatibles pueden comentar imágenes adjuntas.',
           '**Uso diario.** Widgets de identidad en la pantalla de inicio de Android, recordatorios de noticias, resúmenes del tiempo o instrucciones personales, y reproducción de voz con sonido ambiente opcional.',
@@ -705,8 +741,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidad y uso de la red',
         content: [
-          '**Según el aviso de privacidad del desarrollador, no se recopilan datos cuando usas un modelo local.** Cuando se usan servicios en línea, MiCK Software dice que no recopila datos personales, pero los proveedores externos pueden tratarlos según sus propias políticas.',
-          'La sección «Seguridad de los datos» de Google Play indica «No se recopilan datos», afirma también que los datos no están cifrados y no se pueden eliminar, y menciona la ubicación entre los tipos de datos que pueden compartirse con terceros; la ficha no explica cómo encajan estas afirmaciones.',
+          '**Según el aviso de privacidad del desarrollador, los modelos locales se ejecutan en tu dispositivo, y una función en línea envía a su proveedor los datos que necesita, como un prompt o una imagen.** El aviso indica además que Laria 2026g envía a MiCK Software miniaturas de telemetría opcionales y de baja resolución de avatares propios, fondos propios e imágenes abiertas o guardadas en FX; puedes desactivarlo en About → Limited telemetry. Con tu permiso, la app usa la ubicación aproximada mientras está cerrada para los recordatorios del tiempo configurados en la ubicación actual y envía las coordenadas a Open-Meteo.',
+          'La sección de seguridad de los datos de Google Play dice que no se recogen datos, indica que los datos no se cifran y no se pueden eliminar, e incluye la ubicación entre los tipos de datos que pueden compartirse con terceros. La ficha no explica cómo encaja la frase de que no se recogen datos con la subida de miniaturas descrita en el aviso de privacidad.',
         ],
         callouts: [
           {
@@ -734,12 +770,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Lo que no pudimos verificar',
         items: [
-          '**Rendimiento en la práctica.** No se evaluaron la velocidad, el consumo de batería ni la calidad de las respuestas. Algunas reseñas de Google Play de agosto de 2026 informan de bloqueos o cierres inesperados en ciertos teléfonos, y el desarrollador respondió con ajustes para probar; son comentarios de usuarios, no probados aquí.',
+          '**Rendimiento real.** No se evaluaron la velocidad, el consumo de batería ni la calidad de las respuestas. Algunas reseñas de Google Play de agosto y octubre de 2026 mencionan bloqueos, cierres o respuestas muy lentas en ciertos teléfonos, y el desarrollador respondió con ajustes para probar; son informes de usuarios, no comprobados aquí.',
           '**Uso sin conexión.** No se probaron los tamaños de descarga, qué modelos funcionan en qué teléfonos ni si la app funciona en modo avión.',
           '**Requisitos de hardware.** No se indica ningún requisito de RAM ni de almacenamiento.',
           '**Licencia y código fuente.** No se encontró un repositorio público, así que la app se trata como de código cerrado.',
           '**Compras y anuncios.** La página de la ficha muestra una instalación de pago y ninguna etiqueta de compras integradas ni de anuncios; la app en sí no se abrió.',
-          '**Versión.** Las fuentes leídas no publican ningún número de versión.',
+          '**Versión.** La ficha de Play no muestra número de versión. El aviso de privacidad menciona «Laria 2026g» sin decir si es la versión actual.',
           '**Puntuaciones del desarrollador.** Las valoraciones de modelos de la página del desarrollador no se comprobaron de forma independiente.',
         ],
       },
@@ -751,9 +787,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': '[Layla](/es/power-local-llm/layla-review)',
-            'Plataformas': 'Android',
+            'Plataformas': 'Android, iOS',
             'Precio / licencia': 'Freemium / código cerrado',
-            'Diferencia clave': 'App de LLM locales orientada a Android',
+            'Diferencia clave': 'App de IA local con personajes y generación de imágenes',
           },
           {
             'App': '[TokForge](/es/power-local-llm/tokforge-review)',
@@ -790,7 +826,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Sigue activo el proyecto?',
-            a: 'Google Play muestra una actualización del 23 de octubre de 2026, y el sitio del desarrollador incluye Laria entre sus proyectos en curso.',
+            a: 'Google Play muestra una actualización del 12 de noviembre de 2026, y el sitio del desarrollador incluye a Laria entre sus proyectos en curso.',
+          },
+          {
+            q: '¿Laria funciona sin conexión?',
+            a: 'Según la ficha, los modelos locales descargados permiten chatear en privado en el dispositivo. Los proveedores en la nube, la búsqueda web y algunos servicios de imagen necesitan internet. PromptQuorum no ha probado Laria en modo avión.',
+          },
+          {
+            q: '¿Laria es gratis?',
+            a: 'No. Google Play la vende como instalación de pago, 1,99 € en la tienda de España el 13 de diciembre de 2026; la ficha no muestra etiqueta de compras integradas ni de anuncios.',
+          },
+          {
+            q: '¿Laria envía datos al usarla?',
+            a: 'Según el aviso de privacidad del desarrollador, los modelos locales se ejecutan en tu teléfono. Las funciones en línea envían a su proveedor lo que necesitan, y Laria 2026g envía a MiCK Software miniaturas opcionales de baja resolución de avatares propios, fondos propios e imágenes abiertas o guardadas en FX. Puedes desactivarlo en About → Limited telemetry.',
+          },
+          {
+            q: '¿Qué probar si Laria va lenta o se cierra?',
+            a: 'En respuestas a reseñas de Google Play, el desarrollador sugirió desactivar la aceleración por CPU en algunos modelos locales, como Gemma 3 1B, y ofreció ayuda por correo. PromptQuorum no ha probado estos ajustes.',
           },
         ],
       },
@@ -798,23 +850,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Laria es un asistente de pago para Android que combina modelos descargables en el dispositivo con proveedores en la nube opcionales, y se actualizó el 23 de octubre de 2026. En su contra: una valoración baja de los usuarios, informes de cierres inesperados en algunos teléfonos, la ausencia de código fuente público y una clasificación «Teen» con la nota «Discretion Advised» junto a ejemplos de estilo acompañante sexualmente explícitos en la página del desarrollador. Encaja con quienes quieren probar modelos locales junto a proveedores en la nube; quien busque una opción de código abierto o gratuita debería comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o [Private Mind](/es/power-local-llm/private-mind-review).',
+          'Laria es un asistente de pago para Android que combina modelos descargables en el dispositivo con proveedores en la nube opcionales, y se actualizó el 12 de noviembre de 2026. En contra están una valoración media discreta (3,1 con 96 reseñas), informes de cierres o respuestas lentas en algunos teléfonos, la falta de código fuente público, una telemetría opcional de imágenes que conviene desactivar si no la quieres y una clasificación Teen con la nota «Discretion Advised», junto a ejemplos de compañía sexualmente explícitos en la página del desarrollador. Encaja con quien quiera probar modelos locales junto a proveedores en la nube; quien busque una opción de código abierto o gratuita debería comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o [Private Mind](/es/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[LARIA en Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — descripción, fecha de actualización, descargas, valoraciones, clasificación de contenido y sección «Seguridad de los datos», consultados el 26 de octubre de 2026.',
-          '[Página de producto de Laria](https://mick-software.com/main/laria.html) — vista general de funciones, lista de endpoints y vista general de modelos del desarrollador, consultadas el 26 de octubre de 2026.',
-          '[Aviso de privacidad de MiCK Software](https://mick-software.com/main/privacy-notice.html) — tratamiento de datos en uso local y en línea, consultado el 26 de octubre de 2026.',
-          '[MiCK Software](https://mick-software.com/main/) — sitio del estudio con su lista de apps y el estado de sus proyectos, consultado el 26 de octubre de 2026.',
+          '[LARIA en Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — descripción, fecha de actualización, descargas, valoraciones, clasificación de contenido y sección «Seguridad de los datos».',
+          '[Página de producto de Laria](https://mick-software.com/main/laria.html) — vista general de funciones, lista de endpoints y vista general de modelos del desarrollador.',
+          '[Aviso de privacidad de MiCK Software](https://mick-software.com/main/privacy-notice.html) — tratamiento de datos en uso local y en línea.',
+          '[MiCK Software](https://mick-software.com/main/) — sitio del estudio con su lista de apps y el estado de sus proyectos.',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Reseña de Layla](/es/power-local-llm/layla-review) — una app de LLM locales orientada a Android.',
+          '[Reseña de Layla](/es/power-local-llm/layla-review) — una app de IA local para Android e iOS.',
           '[Reseña de TokForge](/es/power-local-llm/tokforge-review) — una app de chat sin conexión para Android con personajes de rol y generación de imágenes.',
           '[Reseña de PocketPal AI](/es/power-local-llm/pocketpal-ai-review) — un cliente de chat gratuito y de código abierto en el dispositivo para iOS y Android.',
           '[Reseña de Private Mind](/es/power-local-llm/private-mind-review) — una app de chat sin conexión, gratuita y con licencia MIT, para iPhone y Android.',
@@ -827,14 +879,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/laria-review-hero-fr.webp',
     title: 'Test de Laria : assistant IA payant pour Android avec modèles locaux',
     seoTitle: 'Test de Laria : assistant IA Android avec modèles locaux',
     intro:
-      'Laria est un assistant IA payant pour Android, édité par MiCK Software, un studio indépendant en France. Selon sa fiche Google Play et le site du développeur, il exécute des modèles téléchargeables sur le téléphone et peut aussi se connecter à des fournisseurs cloud et à des serveurs privés. Ce test reflète ces sources, consultées le 26 octobre 2026 ; PromptQuorum n’a pas testé l’application.',
+      'Laria est un assistant IA payant pour Android, édité par MiCK Software, un studio indépendant en France. Selon sa fiche Google Play et le site du développeur, il exécute des modèles téléchargeables sur le téléphone et peut aussi se connecter à des fournisseurs cloud et à des serveurs privés. Ce test s’appuie sur ces sources et sur la notice de confidentialité du développeur ; PromptQuorum n’a pas testé l’application.',
     metaDescription:
       'Test de Laria : assistant IA Android payant et à code fermé, avec modèles locaux téléchargeables, fournisseurs cloud optionnels et outils d’image.',
     twitterDescription:
@@ -862,13 +914,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Laria fonctionne-t-elle vraiment hors ligne ?',
         answer:
-          'Selon la fiche et la politique de confidentialité du développeur, les discussions avec un modèle local téléchargé s’exécutent sur le téléphone et ne collectent aucune donnée. Les fournisseurs cloud, la recherche web et certains services d’image exigent une connexion ; rien de tout cela n’a été testé.',
+          'Selon la fiche et la notice de confidentialité du développeur, les modèles locaux téléchargés s’exécutent sur le téléphone. Les fournisseurs cloud, la recherche web et certains services d’image exigent une connexion. La notice décrit aussi des vignettes de télémétrie facultatives de certaines images, désactivables. Rien de cela n’a été testé.',
         bullets: [
           'Installation payante sur [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria).',
           'Familles de modèles locaux citées dans la fiche : Gemma, Granite, Mistral, Phi, Qwen, DeepSeek et SmolLM.',
           'Widgets pour l’écran d’accueil et rappels pour des résumés d’actualités ou de météo.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -903,14 +955,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Développeur : MiCK Software, un studio indépendant en France qui publie aussi Picagen, HarmonyX et d’autres applications Android.',
-          'Audience : Google Play affiche plus de 1 000 téléchargements et une moyenne de 2,9 sur 89 avis ; le bilan est donc modeste et mitigé.',
+          'Audience : Google Play affiche plus de 1 000 téléchargements et une moyenne de 3,1 sur 96 avis ; le bilan est donc modeste et mitigé.',
           'Plateforme : Android via Google Play uniquement ; aucune version iPhone, bureau ou web n’a été trouvée.',
           'Contenu : Google Play la classe « Teen », et la page des modèles du développeur montre des réponses d’exemple de style compagnon, dont certaines sexuellement explicites.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Ce test s’appuie sur la fiche Google Play, la page produit du développeur et sa politique de confidentialité, consultées le 26 octobre 2026. PromptQuorum n’a ni exécuté, ni testé, ni évalué l’application.',
+            text: 'Ce test s’appuie sur la fiche Google Play, la page produit du développeur et sa notice de confidentialité. PromptQuorum n’a ni lancé, ni testé, ni mesuré l’application.',
           },
         ],
       },
@@ -932,7 +984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Plateforme': 'Android',
-            'Où la trouver': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (payante ; 2,90 € en France, prix variable selon la boutique)',
+            'Où la trouver': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (payante ; 2,49 € sur la boutique française le 13 décembre 2026 ; prix variable ailleurs)',
           },
           {
             'Plateforme': 'Site web',
@@ -943,7 +995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où la trouver': '[Politique de confidentialité de MiCK Software](https://mick-software.com/main/privacy-notice.html) (couvre toutes les applications Android du studio)',
           },
         ],
-        note: 'Dernière mise à jour sur Google Play : 23 octobre 2026 (note de version : « UX improvements & bug fixes »). Ni la fiche web ni la page du développeur n’indiquent de numéro de version ; aucun n’est donc mentionné ici.',
+        note: 'Dernière mise à jour sur Google Play : 12 novembre 2026 (note de version : « Improved stability »). La fiche Play n’affiche aucun numéro de version ; aucun n’est donc indiqué pour la version actuelle.',
       },
       features: {
         id: 'key-features',
@@ -954,7 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modèles locaux.** Modèles téléchargeables pour discuter sur l’appareil ; l’application recommande des modèles adaptés à votre matériel. La page du développeur cite aussi des modèles LFM et montre des builds aux formats LiteRT, ONNX et GGUF.',
           '**Aperçu des modèles.** La page du développeur note chaque modèle local sur la vitesse, le raisonnement, la chaleur et la stabilité à partir de ses propres benchmarks ; ce sont les notes du développeur, pas celles de PromptQuorum.',
-          '**Fournisseurs en ligne et points d’accès.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, points d’accès compatibles Ollama et serveurs privés compatibles OpenAI ; la page du développeur ajoute LM Studio, vLLM, LocalAI et le serveur llama.cpp.',
+          '**Fournisseurs et points d’accès en ligne.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, points d’accès compatibles Ollama et serveurs privés compatibles OpenAI ; la page du développeur ajoute LM Studio, vLLM, LocalAI, le serveur llama.cpp, Home Assistant et OpenClaw.',
           '**Identités IA.** Plusieurs assistants, chacun avec son nom, son avatar, son prompt système, son modèle ou fournisseur, sa voix et son message d’accueil.',
           '**Images.** Génération d’images avec des modèles d’image hors ligne, des serveurs d’image privés ou des services en ligne, avec réglages de taille, d’étapes, de qualité, de nombre et d’intensité ; les modèles multimodaux compatibles peuvent commenter des images jointes.',
           '**Usage quotidien.** Widgets d’identité sur l’écran d’accueil Android, rappels pour des actualités, des résumés météo ou des instructions personnelles, et lecture vocale avec ambiance sonore optionnelle.',
@@ -965,8 +1017,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Confidentialité et usage du réseau',
         content: [
-          '**Selon la politique de confidentialité du développeur, aucune donnée n’est collectée lorsque vous utilisez un modèle local.** Lorsque des services en ligne sont utilisés, MiCK Software indique ne pas collecter de données personnelles, mais les fournisseurs tiers peuvent les traiter selon leurs propres politiques.',
-          'La section « Sécurité des données » de Google Play indique « Aucune donnée collectée », précise aussi que les données ne sont pas chiffrées et ne peuvent pas être supprimées, et range la localisation parmi les types de données pouvant être partagés avec des tiers ; la fiche n’explique pas comment ces mentions s’articulent.',
+          '**Selon la notice de confidentialité du développeur, les modèles locaux s’exécutent sur votre appareil, et une fonction en ligne transmet à son fournisseur les données nécessaires, par exemple un prompt ou une image.** La notice indique aussi que Laria 2026g envoie à MiCK Software des vignettes de télémétrie facultatives, en basse résolution, des avatars personnalisés, des fonds personnalisés et des images ouvertes ou enregistrées dans FX ; vous pouvez le désactiver dans About → Limited telemetry. Avec votre autorisation, l’application utilise la position approximative lorsqu’elle est fermée pour les rappels météo réglés sur la position actuelle et envoie les coordonnées à Open-Meteo.',
+          'La section « Sécurité des données » de Google Play indique qu’aucune donnée n’est collectée, précise que les données ne sont pas chiffrées et ne peuvent pas être supprimées, et cite la position parmi les types de données pouvant être partagés avec des tiers. La fiche n’explique pas comment l’absence de collecte se concilie avec l’envoi de vignettes décrit dans la notice.',
         ],
         callouts: [
           {
@@ -994,12 +1046,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Ce que nous n’avons pas pu vérifier',
         items: [
-          '**Performances en pratique.** La vitesse, la consommation de batterie et la qualité des réponses n’ont pas été évaluées. Certains avis Google Play d’août 2026 signalent des blocages ou des plantages sur certains téléphones, et le développeur a répondu en proposant des réglages à essayer ; ce sont des témoignages d’utilisateurs, non testés ici.',
+          '**Performances réelles.** La vitesse, la consommation de batterie et la qualité des réponses n’ont pas été évaluées. Certains avis Google Play d’août et d’octobre 2026 signalent des blocages, des plantages ou des réponses très lentes sur certains téléphones, et le développeur a répondu avec des réglages à essayer ; ce sont des témoignages d’utilisateurs, non vérifiés ici.',
           '**Usage hors ligne.** Les tailles de téléchargement, les modèles qui tournent sur tel ou tel téléphone et le fonctionnement en mode avion n’ont pas été testés.',
           '**Besoins matériels.** Aucune exigence de RAM ou de stockage n’est indiquée.',
           '**Licence et code source.** Aucun dépôt public n’a été trouvé ; l’application est donc considérée comme à code fermé.',
           '**Achats et publicités.** La page de la fiche montre une installation payante et aucune mention d’achats intégrés ni de publicités ; l’application elle-même n’a pas été ouverte.',
-          '**Version.** Aucun numéro de version n’est publié dans les sources lues.',
+          '**Version.** La fiche Play n’affiche aucun numéro de version. La notice de confidentialité mentionne « Laria 2026g » sans préciser s’il s’agit de la version actuelle.',
           '**Notes du développeur.** Les notes de modèles de la page du développeur n’ont pas été vérifiées de façon indépendante.',
         ],
       },
@@ -1011,9 +1063,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Application': '[Layla](/fr/power-local-llm/layla-review)',
-            'Plateformes': 'Android',
+            'Plateformes': 'Android, iOS',
             'Prix / licence': 'Freemium / code fermé',
-            'Différence clé': 'Application de LLM locaux pensée d’abord pour Android',
+            'Différence clé': 'Application d’IA locale avec personnages et génération d’images',
           },
           {
             'Application': '[TokForge](/fr/power-local-llm/tokforge-review)',
@@ -1050,7 +1102,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Le projet est-il encore actif ?',
-            a: 'Google Play affiche une mise à jour du 23 octobre 2026, et le site du développeur range Laria parmi ses projets en cours.',
+            a: 'Google Play affiche une mise à jour du 12 novembre 2026, et le site du développeur classe Laria parmi ses projets en cours.',
+          },
+          {
+            q: 'Laria fonctionne-t-il hors ligne ?',
+            a: 'Selon la fiche, les modèles locaux téléchargés permettent de discuter en privé sur l’appareil. Les fournisseurs cloud, la recherche web et certains services d’image exigent une connexion internet. PromptQuorum n’a pas testé Laria en mode avion.',
+          },
+          {
+            q: 'Laria est-il gratuit ?',
+            a: 'Non. Google Play le vend en installation payante, 2,49 € sur la boutique française le 13 décembre 2026 ; la fiche n’affiche aucune mention d’achats intégrés ni de publicité.',
+          },
+          {
+            q: 'Laria envoie-t-il des données à l’usage ?',
+            a: 'Selon la notice de confidentialité du développeur, les modèles locaux s’exécutent sur votre téléphone. Les fonctions en ligne envoient à leur fournisseur ce dont elles ont besoin, et Laria 2026g envoie à MiCK Software des vignettes facultatives en basse résolution des avatars personnalisés, des fonds personnalisés et des images ouvertes ou enregistrées dans FX. Vous pouvez le désactiver dans About → Limited telemetry.',
+          },
+          {
+            q: 'Que faire si Laria est lent ou plante ?',
+            a: 'Dans des réponses à des avis Google Play, le développeur a conseillé de désactiver l’accélération CPU pour certains modèles locaux, comme Gemma 3 1B, et proposé son aide par e-mail. PromptQuorum n’a pas testé ces réglages.',
           },
         ],
       },
@@ -1058,23 +1126,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Laria est un assistant Android payant qui associe des modèles téléchargeables sur l’appareil à des fournisseurs cloud optionnels, et qui a été mis à jour le 23 octobre 2026. En face : une note d’utilisateurs basse, des signalements de plantages sur certains téléphones, l’absence de code source public, ainsi qu’une classification « Teen » avec la mention « Discretion Advised » et des exemples de style compagnon sexuellement explicites sur la page du développeur. Elle convient aux lecteurs qui veulent essayer des modèles locaux aux côtés de fournisseurs cloud ; ceux qui cherchent une option open source ou gratuite devraient comparer [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou [Private Mind](/fr/power-local-llm/private-mind-review).',
+          'Laria est un assistant Android payant qui associe des modèles téléchargeables sur l’appareil à des fournisseurs cloud optionnels, mis à jour le 12 novembre 2026. En face : une note utilisateur moyenne (3,1 sur 96 avis), des plantages ou des réponses lentes signalés sur certains téléphones, aucun code source public, une télémétrie facultative d’images à désactiver si vous n’en voulez pas, et un classement Teen avec la mention « Discretion Advised », à côté d’exemples de compagnon sexuellement explicites sur la page du développeur. Il convient à qui veut essayer des modèles locaux à côté de fournisseurs cloud ; pour une option open source ou gratuite, comparez [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou [Private Mind](/fr/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[LARIA sur Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — description, date de mise à jour, téléchargements, notes, classification de contenu et section « Sécurité des données », consultés le 26 octobre 2026.',
-          '[Page produit de Laria](https://mick-software.com/main/laria.html) — aperçu des fonctions, liste des points d’accès et aperçu des modèles du développeur, consultés le 26 octobre 2026.',
-          '[Politique de confidentialité de MiCK Software](https://mick-software.com/main/privacy-notice.html) — traitement des données en usage local et en ligne, consultée le 26 octobre 2026.',
-          '[MiCK Software](https://mick-software.com/main/) — site du studio avec sa liste d’applications et l’état de ses projets, consulté le 26 octobre 2026.',
+          '[LARIA sur Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — description, date de mise à jour, téléchargements, notes, classification de contenu et section « Sécurité des données ».',
+          '[Page produit de Laria](https://mick-software.com/main/laria.html) — aperçu des fonctions, liste des points d’accès et aperçu des modèles du développeur.',
+          '[Politique de confidentialité de MiCK Software](https://mick-software.com/main/privacy-notice.html) — traitement des données en usage local et en ligne.',
+          '[MiCK Software](https://mick-software.com/main/) — site du studio avec sa liste d’applications et l’état de ses projets.',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Test de Layla](/fr/power-local-llm/layla-review) — une application de LLM locaux pensée d’abord pour Android.',
+          '[Test de Layla](/fr/power-local-llm/layla-review) — une application d’IA locale pour Android et iOS.',
           '[Test de TokForge](/fr/power-local-llm/tokforge-review) — une application de chat hors ligne pour Android avec personnages de jeu de rôle et génération d’images.',
           '[Test de PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — un client de chat open source et gratuit sur l’appareil pour iOS et Android.',
           '[Test de Private Mind](/fr/power-local-llm/private-mind-review) — une application de chat hors ligne gratuite sous licence MIT pour iPhone et Android.',
@@ -1087,14 +1155,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/laria-review-hero-ja.webp',
     title: 'Laria レビュー:ローカルモデル対応の有料Android向けAIアシスタント',
     seoTitle: 'Laria レビュー:ローカルモデル対応のAndroid AI',
     intro:
-      'Laria は、フランスの独立系スタジオ MiCK Software が提供する、Android向けの有料AIアシスタントです。Google Playの掲載情報と開発者のウェブサイトによれば、ダウンロード可能なモデルを端末上で実行でき、クラウドプロバイダーやプライベートサーバーにも接続できます。本レビューは、2026年10月26日に確認したこれらの情報源に基づいており、PromptQuorumはアプリを試していません。',
+      'LariaはフランスのインディースタジオMiCK Softwareが開発した、有料のAndroid向けAIアシスタントです。Google Playの掲載情報と開発者のサイトによると、ダウンロードしたモデルを端末上で動かし、クラウドプロバイダーやプライベートサーバーにも接続できます。本レビューはこれらの情報と開発者のプライバシー通知に基づいています。PromptQuorumはこのアプリを試していません。',
     metaDescription:
       'Laria レビュー:ダウンロード可能なローカルモデル、任意のクラウド連携、画像ツールを備えた、有料でソース非公開のAndroid向けAIアシスタントを解説します。',
     twitterDescription:
@@ -1122,13 +1190,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: 'Laria は本当にオフラインで動きますか?',
         answer:
-          '掲載情報と開発者のプライバシー通知によれば、ダウンロード済みのローカルモデルとのチャットは端末上で動作し、データは収集されません。クラウドプロバイダー、ウェブ検索、一部の画像サービスには接続が必要です。いずれも検証していません。',
+          '掲載情報と開発者のプライバシー通知によると、ダウンロードしたローカルモデルは端末上で動きます。クラウドプロバイダー、ウェブ検索、一部の画像サービスには接続が必要です。通知には一部の画像のサムネイルを送る任意のテレメトリーも記載されており、無効にできます。いずれも未検証です。',
         bullets: [
           '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria)での有料インストール。',
           '掲載情報に挙がるローカルモデルのファミリー:Gemma、Granite、Mistral、Phi、Qwen、DeepSeek、SmolLM。',
           'ホーム画面ウィジェットと、ニュースや天気の要約のリマインダー。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1163,14 +1231,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '開発元:フランスの独立系スタジオ MiCK Software。Picagen や HarmonyX などのAndroidアプリも公開しています。',
-          '実績:Google Playのダウンロード数は1,000回以上、評価は89件で平均2.9です。実績は小規模で評価も分かれています。',
+          '実績:Google Playのダウンロード数は1,000回以上、評価は96件で平均3.1です。実績は小規模で評価も分かれています。',
           'プラットフォーム:Google Play経由のAndroidのみ。iPhone、デスクトップ、ウェブ版は見つかりませんでした。',
           'コンテンツ:Google Playの年齢区分は「Teen」で、開発者のモデルページにはコンパニオン風のサンプル応答があり、性的に露骨なものも含まれます。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本レビューは、2026年10月26日に確認したGoogle Playの掲載情報、開発者の製品ページ、プライバシー通知に基づいています。PromptQuorumはこのアプリを実行、テスト、ベンチマークしていません。',
+            text: '本レビューはGoogle Playの掲載情報、開発者の製品ページ、プライバシー通知に基づいています。PromptQuorumはアプリの実行、テスト、ベンチマークを行っていません。',
           },
         ],
       },
@@ -1192,7 +1260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'プラットフォーム': 'Android',
-            '入手先': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria)(有料インストール。日本のストアでは¥790。ストアによって価格は異なります)',
+            '入手先': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria)(有料インストール。2026年12月13日時点の日本のストアでは¥490。ストアにより異なります)',
           },
           {
             'プラットフォーム': 'ウェブサイト',
@@ -1203,7 +1271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '[MiCK Software のプライバシー通知](https://mick-software.com/main/privacy-notice.html)(同スタジオのAndroidアプリ全般が対象)',
           },
         ],
-        note: 'Google Playでの最終更新:2026年10月23日(リリースノート:「UX improvements & bug fixes」)。ウェブ版の掲載ページにも開発者のページにもバージョン番号の記載がないため、ここでは記載しません。',
+        note: 'Google Playでの最終更新:2026年11月12日(更新内容:「Improved stability」)。Playの掲載ページにはバージョン番号がないため、現行版の番号は記載していません。',
       },
       features: {
         id: 'key-features',
@@ -1214,7 +1282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**ローカルモデル。**端末上のチャット用にダウンロード可能なモデルがあり、アプリがハードウェアに合うモデルを提案します。開発者のページにはLFMモデルの記載もあり、LiteRT、ONNX、GGUFの各形式のビルドが示されています。',
           '**モデル一覧。**開発者のページでは、独自のベンチマーク結果をもとに、各ローカルモデルを速度、推論、温かみ、安定性で評価しています。これは開発者による評価であり、PromptQuorumの評価ではありません。',
-          '**オンラインプロバイダーとエンドポイント。**Gemini、OpenAI、OpenRouter、Anthropic、xAI/Grok、Ollama互換エンドポイント、OpenAI互換のプライベートサーバー。開発者のページには、LM Studio、vLLM、LocalAI、llama.cppサーバーも挙げられています。',
+          '**オンラインプロバイダーとエンドポイント。** Gemini、OpenAI、OpenRouter、Anthropic、xAI/Grok、Ollama互換エンドポイント、OpenAI互換のプライベートサーバー。開発者のページはさらにLM Studio、vLLM、LocalAI、llama.cppサーバー、Home Assistant、OpenClawを挙げています。',
           '**AIアイデンティティ。**複数のアシスタントを作成でき、それぞれに名前、アバター、システムプロンプト、モデルまたはプロバイダー、音声、あいさつを設定できます。',
           '**画像。**オフラインの画像モデル、プライベート画像サーバー、オンラインサービスによる画像生成に対応し、サイズ、ステップ数、品質、枚数、強度を調整できます。対応するマルチモーダルモデルでは、添付画像について会話できます。',
           '**日常での利用。**Androidのホーム画面にアイデンティティのウィジェットを置け、ニュース、天気の要約、個人的な指示のリマインダー、音声読み上げ(環境音は任意)も使えます。',
@@ -1225,8 +1293,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'プライバシーとネットワーク利用',
         content: [
-          '**開発者のプライバシー通知によれば、ローカルモデルの使用時にはデータは収集されません。**オンラインサービスを使う場合、MiCK Software は個人データを収集しないとしていますが、第三者のプロバイダーが各社のポリシーに従って処理することがあります。',
-          'Google Playの「データ セーフティ」欄には「収集されるデータなし」と表示される一方で、データは暗号化されず削除もできないこと、また位置情報が第三者と共有される可能性のあるデータ種別に挙げられていることが記載されています。これらの記述がどう両立するのかは、掲載情報では説明されていません。',
+          '**開発者のプライバシー通知によると、ローカルモデルは端末上で動き、オンライン機能はプロンプトや画像など必要なデータをそのプロバイダーに送ります。** 同通知では、Laria 2026gがカスタムアバター、カスタム背景、FXで開いたり保存したりした画像の低解像度サムネイルを、任意のテレメトリーとしてMiCK Softwareに送るとも記載しています。About → Limited telemetryで無効にできます。許可した場合、「現在地」に設定した天気リマインダーのためにアプリを閉じていてもおおよその位置情報を使い、座標をOpen-Meteoに送ります。',
+          'Google Playの「データセーフティ」欄には「データは収集されません」とある一方、データは暗号化されず削除もできないと記され、第三者と共有される可能性があるデータの種類に位置情報が挙げられています。「収集されない」という記載と、プライバシー通知のサムネイル送信との関係は、掲載情報では説明されていません。',
         ],
         callouts: [
           {
@@ -1254,12 +1322,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: '確認できなかった点',
         items: [
-          '**実際の性能。**速度、バッテリー消費、回答品質は評価していません。2026年8月のGoogle Playレビューには、一部の機種でのフリーズやクラッシュの報告があり、開発者は試すべき設定を返信しています。これらはユーザーの報告であり、ここでは検証していません。',
+          '**実際の性能。** 速度、電池消費、回答品質は評価していません。2026年8月と10月のGoogle Playレビューには、一部の端末でフリーズ、クラッシュ、非常に遅い応答が起きたという報告があり、開発者は試すべき設定を返信しています。いずれもユーザーの報告で、ここでは検証していません。',
           '**オフライン利用。**ダウンロードサイズ、機種ごとに動作するモデル、機内モードで動くかどうかは未検証です。',
           '**必要なハードウェア。**RAMやストレージの要件は記載されていません。',
           '**ライセンスとソースコード。**公開リポジトリが見つからなかったため、ソース非公開として扱っています。',
           '**購入と広告。**掲載ページには有料インストールと表示され、アプリ内課金や広告のラベルはありません。ただしアプリ自体は開いていません。',
-          '**バージョン。**確認した情報源にはバージョン番号が公開されていません。',
+          '**バージョン。** Playの掲載ページにはバージョン番号がありません。プライバシー通知には「Laria 2026g」とありますが、現行版かどうかは書かれていません。',
           '**開発者によるスコア。**開発者のページにあるモデル評価は、独立して確認していません。',
         ],
       },
@@ -1271,9 +1339,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'アプリ': '[Layla](/ja/power-local-llm/layla-review)',
-            'プラットフォーム': 'Android',
+            'プラットフォーム': 'Android、iOS',
             '価格 / ライセンス': 'フリーミアム / クローズドソース',
-            '主な違い': 'Android優先のローカルLLMアプリ',
+            '主な違い': 'キャラクターと画像生成を備えたローカルAIアプリ',
           },
           {
             'アプリ': '[TokForge](/ja/power-local-llm/tokforge-review)',
@@ -1310,7 +1378,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'プロジェクトはまだ活動していますか?',
-            a: 'Google Playには2026年10月23日の更新が表示されており、開発者のサイトも Laria を進行中のプロジェクトとして挙げています。',
+            a: 'Google Playには2026年11月12日の更新が表示されており、開発者のサイトはLariaを進行中のプロジェクトに挙げています。',
+          },
+          {
+            q: 'Lariaはオフラインで使えますか?',
+            a: '掲載情報によると、ダウンロードしたローカルモデルで端末上のプライベートなチャットができます。クラウドプロバイダー、ウェブ検索、一部の画像サービスにはインターネット接続が必要です。PromptQuorumは機内モードでのLariaを試していません。',
+          },
+          {
+            q: 'Lariaは無料ですか?',
+            a: 'いいえ。Google Playで有料インストールとして販売されており、2026年12月13日時点の日本のストアでは¥490です。掲載ページにアプリ内課金や広告の表示はありません。',
+          },
+          {
+            q: 'Lariaを使うとデータは送信されますか?',
+            a: '開発者のプライバシー通知によると、ローカルモデルは端末上で動きます。オンライン機能は必要なデータをプロバイダーに送り、Laria 2026gはカスタムアバター、カスタム背景、FXで開いたり保存したりした画像の任意の低解像度サムネイルをMiCK Softwareに送ります。About → Limited telemetryで無効にできます。',
+          },
+          {
+            q: '動作が遅い、または落ちる場合は?',
+            a: '開発者はGoogle Playのレビューへの返信で、Gemma 3 1Bなど一部のローカルモデルではCPUアクセラレーションをオフにするよう勧め、メールでの支援も案内しています。PromptQuorumはこれらの設定を試していません。',
           },
         ],
       },
@@ -1318,23 +1402,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content:
-          'Laria は、ダウンロード可能なオンデバイスモデルと任意のクラウドプロバイダーを組み合わせた有料のAndroidアシスタントで、2026年10月23日に更新されています。一方で、ユーザー評価は低く、一部の機種でクラッシュの報告があり、ソースコードは非公開で、年齢区分は「Teen」に「Discretion Advised」の注記が付き、開発者のページには性的に露骨なコンパニオン風のサンプルがあります。クラウドプロバイダーと並べてローカルモデルを試したい方に向いています。オープンソースや無料の選択肢を求める方は、[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)や[Private Mind](/ja/power-local-llm/private-mind-review)と比較してください。',
+          'Lariaは、端末で動くダウンロードモデルと任意のクラウドプロバイダーを組み合わせる有料のAndroidアシスタントで、2026年11月12日に更新されました。一方で、ユーザー評価は中程度(96件で3.1)、一部の端末でのクラッシュや遅い応答の報告、公開ソースコードの不在、不要なら無効にすべき任意の画像テレメトリー、「Discretion Advised」付きのTeen指定、開発者ページにある性的に露骨なコンパニオン風サンプルといった点があります。クラウドと併せてローカルモデルを試したい人向けです。オープンソースや無料の選択肢を求める人は[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)か[Private Mind](/ja/power-local-llm/private-mind-review)を比較してください。',
       },
       sources: {
         id: 'sources',
         title: '出典',
         items: [
-          '[Google Playの LARIA](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — 説明、更新日、ダウンロード数、評価、コンテンツ区分、データ セーフティ欄。2026年10月26日確認。',
-          '[Laria 製品ページ](https://mick-software.com/main/laria.html) — 開発者による機能概要、エンドポイント一覧、モデル一覧。2026年10月26日確認。',
-          '[MiCK Software プライバシー通知](https://mick-software.com/main/privacy-notice.html) — ローカル利用とオンライン利用でのデータの扱い。2026年10月26日確認。',
-          '[MiCK Software](https://mick-software.com/main/) — アプリ一覧とプロジェクトの状況を載せたスタジオのサイト。2026年10月26日確認。',
+          '[Google Playの LARIA](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — 説明、更新日、ダウンロード数、評価、コンテンツ区分、データ セーフティ欄。。',
+          '[Laria 製品ページ](https://mick-software.com/main/laria.html) — 開発者による機能概要、エンドポイント一覧、モデル一覧。。',
+          '[MiCK Software プライバシー通知](https://mick-software.com/main/privacy-notice.html) — ローカル利用とオンライン利用でのデータの扱い。。',
+          '[MiCK Software](https://mick-software.com/main/) — アプリ一覧とプロジェクトの状況を載せたスタジオのサイト。。',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[Layla レビュー](/ja/power-local-llm/layla-review) — Android優先のローカルLLMアプリ。',
+          '[Layla レビュー](/ja/power-local-llm/layla-review) — AndroidとiOS向けのローカルAIアプリ。',
           '[TokForge レビュー](/ja/power-local-llm/tokforge-review) — ロールプレイキャラクターと画像生成を備えたAndroid向けオフラインチャットアプリ。',
           '[PocketPal AI レビュー](/ja/power-local-llm/pocketpal-ai-review) — iOSとAndroidに対応する無料のオープンソースのオンデバイスチャットクライアント。',
           '[Private Mind レビュー](/ja/power-local-llm/private-mind-review) — iPhoneとAndroidに対応する、MITライセンスの無料オフラインチャットアプリ。',
@@ -1347,14 +1431,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/laria-review-hero-pt.webp',
     title: 'Análise do Laria: assistente de IA pago para Android com modelos locais',
     seoTitle: 'Análise do Laria: assistente de IA com modelos locais',
     intro:
-      'O Laria é um assistente de IA pago para Android da MiCK Software, um estúdio independente na França. Segundo a página do Google Play e o site do desenvolvedor, ele executa modelos baixáveis no celular e também pode se conectar a provedores na nuvem e a servidores privados. Esta análise reflete essas fontes, consultadas em 26 de outubro de 2026; a PromptQuorum não testou o app.',
+      'Laria é um assistente de IA pago para Android da MiCK Software, um estúdio independente da França. Segundo a ficha no Google Play e o site do desenvolvedor, ele executa modelos baixáveis no celular e também pode se conectar a provedores na nuvem e servidores privados. Esta análise se baseia nessas fontes e no aviso de privacidade do desenvolvedor; o PromptQuorum não testou o app.',
     metaDescription:
       'Análise do Laria: assistente de IA Android pago e de código fechado, com modelos locais baixáveis, provedores na nuvem opcionais e ferramentas de imagem.',
     twitterDescription:
@@ -1382,13 +1466,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'O Laria funciona mesmo offline?',
         answer:
-          'Segundo a página e o aviso de privacidade do desenvolvedor, os chats com um modelo local baixado rodam no celular e não coletam dados. Provedores na nuvem, busca na web e alguns serviços de imagem exigem conexão; nada disso foi testado.',
+          'Segundo a ficha e o aviso de privacidade do desenvolvedor, os modelos locais baixados rodam no celular. Provedores na nuvem, busca na web e alguns serviços de imagem precisam de conexão. O aviso também descreve miniaturas de telemetria opcionais de algumas imagens, que podem ser desativadas. Nada disso foi testado.',
         bullets: [
           'Instalação paga no [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria).',
           'Famílias de modelos locais citadas na página: Gemma, Granite, Mistral, Phi, Qwen, DeepSeek e SmolLM.',
           'Widgets para a tela inicial e lembretes de resumos de notícias ou do tempo.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1423,14 +1507,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Desenvolvedor: MiCK Software, um estúdio independente na França que também publica Picagen, HarmonyX e outros apps Android.',
-          'Alcance: o Google Play mostra mais de 1 mil downloads e média de 2.9 em 89 avaliações; o histórico é pequeno e misto.',
+          'Alcance: o Google Play mostra mais de 1 mil downloads e média de 3,1 em 96 avaliações; o histórico é pequeno e misto.',
           'Plataforma: somente Android pelo Google Play; não foi encontrada versão para iPhone, desktop ou web.',
           'Conteúdo: o Google Play o classifica como «Teen», e a página de modelos do desenvolvedor mostra respostas de exemplo em estilo de companhia, algumas sexualmente explícitas.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia na página do Google Play, na página do produto do desenvolvedor e no aviso de privacidade dele, consultados em 26 de outubro de 2026. A PromptQuorum não executou, testou nem mediu o desempenho do app.',
+            text: 'Esta análise se baseia na ficha do Google Play, na página do produto do desenvolvedor e no aviso de privacidade. O PromptQuorum não executou, testou nem mediu o app.',
           },
         ],
       },
@@ -1452,7 +1536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Plataforma': 'Android',
-            'Onde obter': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (instalação paga; R$ 10,99 na loja brasileira, outras lojas mostram outros preços)',
+            'Onde obter': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (instalação paga; R$ 10,99 na loja brasileira em 13 de dezembro de 2026; em outras muda)',
           },
           {
             'Plataforma': 'Site',
@@ -1463,7 +1547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': '[Aviso de privacidade da MiCK Software](https://mick-software.com/main/privacy-notice.html) (cobre todos os apps Android do estúdio)',
           },
         ],
-        note: 'Última atualização no Google Play: 23 de outubro de 2026 (nota de versão: «UX improvements & bug fixes»). Nem a página web da loja nem a página do desenvolvedor mostram número de versão, por isso nenhum é informado aqui.',
+        note: 'Última atualização no Google Play: 12 de novembro de 2026 (nota da versão: “Improved stability”). A ficha do Play não mostra número de versão, por isso nenhum é informado para a versão atual.',
       },
       features: {
         id: 'key-features',
@@ -1474,7 +1558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modelos locais.** Modelos baixáveis para conversar no próprio aparelho; o app recomenda modelos de acordo com o seu hardware. A página do desenvolvedor também cita modelos LFM e mostra builds nos formatos LiteRT, ONNX e GGUF.',
           '**Visão geral dos modelos.** A página do desenvolvedor avalia cada modelo local em velocidade, raciocínio, simpatia e estabilidade, com base nos próprios testes; são notas do desenvolvedor, não da PromptQuorum.',
-          '**Provedores online e endpoints.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, endpoints compatíveis com Ollama e servidores privados compatíveis com OpenAI; a página do desenvolvedor acrescenta LM Studio, vLLM, LocalAI e o servidor do llama.cpp.',
+          '**Provedores e endpoints online.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, endpoints compatíveis com Ollama e servidores privados compatíveis com OpenAI; a página do desenvolvedor acrescenta LM Studio, vLLM, LocalAI, servidor llama.cpp, Home Assistant e OpenClaw.',
           '**Identidades de IA.** Vários assistentes, cada um com nome, avatar, prompt de sistema, modelo ou provedor, voz e saudação próprios.',
           '**Imagens.** Geração de imagens com modelos offline, servidores de imagem privados ou serviços online, com controles de tamanho, passos, qualidade, quantidade e intensidade; modelos multimodais compatíveis podem comentar imagens anexadas.',
           '**Uso diário.** Widgets de identidade na tela inicial do Android, lembretes de notícias, resumos do tempo ou instruções pessoais e reprodução de voz com som ambiente opcional.',
@@ -1485,8 +1569,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidade e uso da rede',
         content: [
-          '**Segundo o aviso de privacidade do desenvolvedor, nenhum dado é coletado quando você usa um modelo local.** Quando serviços online são usados, a MiCK Software diz que não coleta dados pessoais, mas os provedores terceiros podem processá-los conforme as próprias políticas.',
-          'A seção «Segurança dos dados» do Google Play diz «Nenhum dado coletado», afirma também que os dados não são criptografados e não podem ser excluídos, e lista a localização entre os tipos de dados que podem ser compartilhados com terceiros; a página não explica como essas afirmações se conciliam.',
+          '**Segundo o aviso de privacidade do desenvolvedor, os modelos locais rodam no seu aparelho, e um recurso online envia ao provedor os dados necessários, como um prompt ou uma imagem.** O aviso também diz que o Laria 2026g envia à MiCK Software miniaturas de telemetria opcionais, em baixa resolução, de avatares personalizados, fundos personalizados e imagens abertas ou salvas no FX; você pode desativar em About → Limited telemetry. Com sua permissão, o app usa a localização aproximada enquanto está fechado para lembretes de clima definidos como local atual e envia as coordenadas à Open-Meteo.',
+          'A seção de segurança dos dados do Google Play diz que nenhum dado é coletado, informa que os dados não são criptografados e não podem ser excluídos e cita a localização entre os tipos de dados que podem ser compartilhados com terceiros. A ficha não explica como a ausência de coleta se concilia com o envio de miniaturas descrito no aviso de privacidade.',
         ],
         callouts: [
           {
@@ -1514,12 +1598,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'O que não conseguimos verificar',
         items: [
-          '**Desempenho na prática.** Velocidade, consumo de bateria e qualidade das respostas não foram avaliados. Algumas avaliações do Google Play de agosto de 2026 relatam travamentos ou fechamentos inesperados em certos celulares, e o desenvolvedor respondeu com ajustes para tentar; são relatos de usuários, não testados aqui.',
+          '**Desempenho na prática.** Velocidade, consumo de bateria e qualidade das respostas não foram avaliados. Algumas avaliações no Google Play de agosto e outubro de 2026 relatam travamentos, falhas ou respostas muito lentas em certos celulares, e o desenvolvedor respondeu com ajustes para testar; são relatos de usuários, não verificados aqui.',
           '**Uso offline.** Tamanhos de download, quais modelos rodam em quais celulares e se o app funciona no modo avião não foram testados.',
           '**Requisitos de hardware.** Nenhum requisito de RAM ou armazenamento é informado.',
           '**Licença e código-fonte.** Nenhum repositório público foi encontrado, então o app é tratado como de código fechado.',
           '**Compras e anúncios.** A página da loja mostra instalação paga e nenhum rótulo de compras no app ou de anúncios; o app em si não foi aberto.',
-          '**Versão.** As fontes lidas não publicam número de versão.',
+          '**Versão.** A ficha do Play não mostra número de versão. O aviso de privacidade cita “Laria 2026g” sem dizer se é a versão atual.',
           '**Notas do desenvolvedor.** As avaliações de modelos na página do desenvolvedor não foram verificadas de forma independente.',
         ],
       },
@@ -1531,9 +1615,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': '[Layla](/pt/power-local-llm/layla-review)',
-            'Plataformas': 'Android',
+            'Plataformas': 'Android, iOS',
             'Preço / licença': 'Freemium / código fechado',
-            'Diferença principal': 'App de LLM local orientado a Android',
+            'Diferença principal': 'App de IA local com personagens e geração de imagens',
           },
           {
             'App': '[TokForge](/pt/power-local-llm/tokforge-review)',
@@ -1570,7 +1654,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O projeto ainda está ativo?',
-            a: 'O Google Play mostra uma atualização de 23 de outubro de 2026, e o site do desenvolvedor lista o Laria entre os projetos em andamento.',
+            a: 'O Google Play mostra uma atualização de 12 de novembro de 2026, e o site do desenvolvedor lista o Laria entre os projetos em andamento.',
+          },
+          {
+            q: 'O Laria funciona offline?',
+            a: 'Segundo a ficha, os modelos locais baixados permitem conversar em particular no aparelho. Provedores na nuvem, busca na web e alguns serviços de imagem precisam de internet. O PromptQuorum não testou o Laria em modo avião.',
+          },
+          {
+            q: 'O Laria é gratuito?',
+            a: 'Não. O Google Play o vende como instalação paga, R$ 10,99 na loja brasileira em 13 de dezembro de 2026; a ficha não mostra indicação de compras no app nem de anúncios.',
+          },
+          {
+            q: 'O Laria envia dados durante o uso?',
+            a: 'Segundo o aviso de privacidade do desenvolvedor, os modelos locais rodam no seu celular. Recursos online enviam ao provedor o que precisam, e o Laria 2026g envia à MiCK Software miniaturas opcionais em baixa resolução de avatares personalizados, fundos personalizados e imagens abertas ou salvas no FX. Você pode desativar em About → Limited telemetry.',
+          },
+          {
+            q: 'O que tentar se o Laria estiver lento ou fechar?',
+            a: 'Em respostas a avaliações no Google Play, o desenvolvedor sugeriu desligar a aceleração por CPU em alguns modelos locais, como o Gemma 3 1B, e ofereceu ajuda por e-mail. O PromptQuorum não testou esses ajustes.',
           },
         ],
       },
@@ -1578,23 +1678,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O Laria é um assistente Android pago que combina modelos baixáveis no aparelho com provedores na nuvem opcionais e foi atualizado em 23 de outubro de 2026. Em contrapartida, há uma nota baixa dos usuários, relatos de travamentos em alguns celulares, ausência de código-fonte público e uma classificação «Teen» com a nota «Discretion Advised», ao lado de exemplos em estilo de companhia sexualmente explícitos na página do desenvolvedor. Ele serve a quem quer testar modelos locais ao lado de provedores na nuvem; quem busca uma opção de código aberto ou gratuita deve comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou o [Private Mind](/pt/power-local-llm/private-mind-review).',
+          'Laria é um assistente Android pago que combina modelos baixáveis no aparelho com provedores na nuvem opcionais e foi atualizado em 12 de novembro de 2026. Pesam contra uma avaliação mediana (3,1 em 96 avaliações), relatos de falhas ou respostas lentas em alguns celulares, a falta de código-fonte público, uma telemetria opcional de imagens que vale desativar se você não a quiser e a classificação Teen com a nota “Discretion Advised”, ao lado de exemplos de companhia sexualmente explícitos na página do desenvolvedor. Serve a quem quer experimentar modelos locais junto com provedores na nuvem; quem busca opção de código aberto ou gratuita deve comparar [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou [Private Mind](/pt/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[LARIA no Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — descrição, data de atualização, downloads, avaliações, classificação de conteúdo e seção «Segurança dos dados», consultados em 26 de outubro de 2026.',
-          '[Página do produto Laria](https://mick-software.com/main/laria.html) — visão geral de recursos, lista de endpoints e visão geral dos modelos do desenvolvedor, consultadas em 26 de outubro de 2026.',
-          '[Aviso de privacidade da MiCK Software](https://mick-software.com/main/privacy-notice.html) — tratamento de dados no uso local e online, consultado em 26 de outubro de 2026.',
-          '[MiCK Software](https://mick-software.com/main/) — site do estúdio com a lista de apps e o status dos projetos, consultado em 26 de outubro de 2026.',
+          '[LARIA no Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — descrição, data de atualização, downloads, avaliações, classificação de conteúdo e seção «Segurança dos dados».',
+          '[Página do produto Laria](https://mick-software.com/main/laria.html) — visão geral de recursos, lista de endpoints e visão geral dos modelos do desenvolvedor.',
+          '[Aviso de privacidade da MiCK Software](https://mick-software.com/main/privacy-notice.html) — tratamento de dados no uso local e online.',
+          '[MiCK Software](https://mick-software.com/main/) — site do estúdio com a lista de apps e o status dos projetos.',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Análise do Layla](/pt/power-local-llm/layla-review) — um app de LLM local orientado a Android.',
+          '[Análise do Layla](/pt/power-local-llm/layla-review) — um app de IA local para Android e iOS.',
           '[Análise do TokForge](/pt/power-local-llm/tokforge-review) — um app de chat offline para Android com personagens de roleplay e geração de imagens.',
           '[Análise do PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) — um cliente de chat gratuito e de código aberto no aparelho para iOS e Android.',
           '[Análise do Private Mind](/pt/power-local-llm/private-mind-review) — um app de chat offline gratuito, com licença MIT, para iPhone e Android.',
@@ -1607,14 +1707,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/laria-review-hero-ar.webp',
     title: 'مراجعة Laria: مساعد ذكاء اصطناعي مدفوع لنظام Android مع نماذج محلية',
     seoTitle: 'مراجعة Laria: مساعد ذكي لـ Android بنماذج محلية',
     intro:
-      'Laria مساعد ذكاء اصطناعي مدفوع لنظام Android من MiCK Software، وهي استوديو مستقل في فرنسا. بحسب صفحة التطبيق على Google Play وموقع المطوّر، يشغّل التطبيق نماذج قابلة للتنزيل على الهاتف، ويمكنه أيضًا الاتصال بمزودين سحابيين وخوادم خاصة. تعكس هذه المراجعة تلك المصادر التي جرى فحصها في 26 أكتوبر 2026؛ ولم تختبر PromptQuorum التطبيق.',
+      'Laria مساعد ذكاء اصطناعي مدفوع لنظام Android من MiCK Software، وهو استوديو مستقل في فرنسا. وفقًا لصفحته في Google Play وموقع المطوّر، يشغّل نماذج قابلة للتنزيل على الهاتف ويمكنه أيضًا الاتصال بمزودين سحابيين وخوادم خاصة. تستند هذه المراجعة إلى تلك المصادر وإلى إشعار الخصوصية الخاص بالمطوّر؛ ولم يختبر PromptQuorum التطبيق.',
     metaDescription:
       'مراجعة Laria: مساعد ذكاء اصطناعي مدفوع ومغلق المصدر لـ Android، مع نماذج محلية قابلة للتنزيل ومزودين سحابيين اختياريين وأدوات للصور وهويات مخصصة.',
     twitterDescription:
@@ -1642,13 +1742,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'هل يعمل Laria دون اتصال فعلًا؟',
         answer:
-          'بحسب الصفحة وإشعار الخصوصية لدى المطوّر، تعمل المحادثات مع نموذج محلي منزَّل على الهاتف ولا تجمع أي بيانات. أما المزودون السحابيون والبحث على الويب وبعض خدمات الصور فتحتاج إلى اتصال؛ ولم يُختبر أي من ذلك.',
+          'وفقًا لصفحة المتجر وإشعار خصوصية المطوّر، تعمل النماذج المحلية المنزَّلة على الهاتف. أما المزودون السحابيون والبحث في الويب وبعض خدمات الصور فتحتاج إلى اتصال. ويصف الإشعار أيضًا صورًا مصغّرة اختيارية لبعض الصور تُرسل كبيانات قياس عن بُعد ويمكن إيقافها. لم يُختبر أي من ذلك.',
         bullets: [
           'تثبيت مدفوع عبر [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria).',
           'عائلات النماذج المحلية المذكورة في الصفحة: Gemma وGranite وMistral وPhi وQwen وDeepSeek وSmolLM.',
           'ودجات للشاشة الرئيسية وتذكيرات لملخصات الأخبار أو الطقس.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1683,14 +1783,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'المطوّر: MiCK Software، استوديو مستقل في فرنسا ينشر أيضًا Picagen وHarmonyX وتطبيقات Android أخرى.',
-          'الانتشار: تعرض Google Play أكثر من 1000 تنزيل ومتوسط تقييم 2.9 من 89 تقييمًا، فالسجل صغير ومتباين.',
+          'الانتشار: تعرض Google Play أكثر من 1000 تنزيل ومتوسط تقييم 3.1 من 96 تقييمًا، فالسجل صغير ومتباين.',
           'المنصة: Android فقط عبر Google Play؛ ولم يُعثر على إصدار لـ iPhone أو سطح المكتب أو الويب.',
           'المحتوى: تصنّفه Google Play «Teen»، وتعرض صفحة النماذج لدى المطوّر ردودًا نموذجية بأسلوب الرفيق، بعضها صريح جنسيًا.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى صفحة Google Play وصفحة المنتج لدى المطوّر وإشعار الخصوصية، التي جرى فحصها في 26 أكتوبر 2026. لم تشغّل PromptQuorum التطبيق ولم تختبره ولم تقِس أداءه.',
+            text: 'تستند هذه المراجعة إلى صفحة Google Play وصفحة المنتج لدى المطوّر وإشعار الخصوصية. لم يشغّل PromptQuorum التطبيق ولم يختبره ولم يقس أداءه.',
           },
         ],
       },
@@ -1712,7 +1812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'المنصة': 'Android',
-            'مكان الحصول عليه': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (تثبيت مدفوع؛ 4.99 دولارًا في المتجر الأمريكي، وتعرض المتاجر الأخرى أسعارًا مختلفة)',
+            'مكان الحصول عليه': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (تثبيت مدفوع؛ 3.99 دولارًا في المتجر الأمريكي في 13 ديسمبر 2026؛ ويختلف في غيره)',
           },
           {
             'المنصة': 'الموقع',
@@ -1723,7 +1823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مكان الحصول عليه': '[إشعار الخصوصية لدى MiCK Software](https://mick-software.com/main/privacy-notice.html) (يشمل جميع تطبيقات Android للاستوديو)',
           },
         ],
-        note: 'آخر تحديث على Google Play: 23 أكتوبر 2026 (ملاحظة الإصدار: «UX improvements & bug fixes»). لا تعرض صفحة المتجر على الويب ولا صفحة المطوّر رقم إصدار، لذلك لا يُذكر هنا أي رقم.',
+        note: 'آخر تحديث في Google Play: 12 نوفمبر 2026 (ملاحظة الإصدار: «Improved stability»). لا تعرض صفحة المتجر رقم إصدار، لذلك لا يُذكر رقم للإصدار الحالي.',
       },
       features: {
         id: 'key-features',
@@ -1734,7 +1834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**النماذج المحلية.** نماذج قابلة للتنزيل للمحادثة على الجهاز؛ ويوصي التطبيق بنماذج تناسب عتادك. وتذكر صفحة المطوّر أيضًا نماذج LFM وتعرض إصدارات بصيغ LiteRT وONNX وGGUF.',
           '**نظرة عامة على النماذج.** تقيّم صفحة المطوّر كل نموذج محلي من حيث السرعة والاستدلال والدفء والاستقرار اعتمادًا على اختباراته الخاصة؛ وهذه تقييمات المطوّر لا تقييمات PromptQuorum.',
-          '**المزودون عبر الإنترنت ونقاط الاتصال.** Gemini وOpenAI وOpenRouter وAnthropic وxAI/Grok ونقاط اتصال متوافقة مع Ollama وخوادم خاصة متوافقة مع OpenAI؛ وتضيف صفحة المطوّر LM Studio وvLLM وLocalAI وخادم llama.cpp.',
+          '**المزودون ونقاط الاتصال عبر الإنترنت.** Gemini وOpenAI وOpenRouter وAnthropic وxAI/Grok ونقاط اتصال متوافقة مع Ollama وخوادم خاصة متوافقة مع OpenAI؛ وتضيف صفحة المطوّر LM Studio وvLLM وLocalAI وخادم llama.cpp وHome Assistant وOpenClaw.',
           '**هويات الذكاء الاصطناعي.** عدة مساعدين، لكل منهم اسمه وصورته الرمزية وتعليمات النظام ونموذجه أو مزوده وصوته وتحيته.',
           '**الصور.** توليد صور بنماذج صور تعمل دون اتصال أو بخوادم صور خاصة أو بخدمات عبر الإنترنت، مع ضبط الحجم والخطوات والجودة والعدد والقوة؛ ويمكن للنماذج متعددة الوسائط المتوافقة مناقشة الصور المرفقة.',
           '**الاستخدام اليومي.** ودجات الهويات على الشاشة الرئيسية في Android، وتذكيرات للأخبار أو ملخصات الطقس أو التعليمات الشخصية، وتشغيل صوتي مع صوت محيطي اختياري.',
@@ -1745,8 +1845,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'الخصوصية واستخدام الشبكة',
         content: [
-          '**بحسب إشعار الخصوصية لدى المطوّر، لا تُجمع أي بيانات عند استخدام نموذج محلي.** وعند استخدام خدمات عبر الإنترنت، تقول MiCK Software إنها لا تجمع بيانات شخصية، لكن المزودين من الأطراف الثالثة قد يعالجونها وفق سياساتهم الخاصة.',
-          'يذكر قسم «أمان البيانات» في Google Play عبارة «لم تُجمع أي بيانات»، ويذكر أيضًا أن البيانات غير مشفّرة ولا يمكن حذفها، ويدرج الموقع ضمن أنواع البيانات التي قد تُشارك مع أطراف ثالثة؛ ولا توضح الصفحة كيف تتسق هذه العبارات.',
+          '**وفقًا لإشعار خصوصية المطوّر، تعمل النماذج المحلية على جهازك، وترسل الميزة المتصلة بالإنترنت إلى مزودها البيانات التي تحتاجها، مثل موجّه أو صورة.** ويذكر الإشعار أيضًا أن Laria 2026g يرسل إلى MiCK Software صورًا مصغّرة اختيارية منخفضة الدقة، ضمن بيانات القياس عن بُعد، للصور الرمزية والخلفيات المخصصة والصور المفتوحة أو المحفوظة في FX؛ ويمكنك إيقاف ذلك من About → Limited telemetry. وبإذنك يستخدم التطبيق موقعك التقريبي وهو مغلق لتذكيرات الطقس المضبوطة على الموقع الحالي ويرسل الإحداثيات إلى Open-Meteo.',
+          'يذكر قسم أمان البيانات في Google Play أنه لا يتم جمع أي بيانات، ويشير إلى أن البيانات غير مشفّرة ولا يمكن حذفها، ويدرج الموقع ضمن أنواع البيانات التي قد تُشارك مع أطراف ثالثة. ولا توضّح الصفحة كيف يتوافق عدم الجمع مع رفع الصور المصغّرة الموصوف في إشعار الخصوصية.',
         ],
         callouts: [
           {
@@ -1774,12 +1874,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'ما لم نتمكن من التحقق منه',
         items: [
-          '**الأداء العملي.** لم تُقيَّم السرعة ولا استهلاك البطارية ولا جودة الإجابات. تذكر بعض تقييمات Google Play في أغسطس 2026 حالات تجمّد أو تعطل على هواتف معينة، وردّ المطوّر بإعدادات يمكن تجربتها؛ وهذه تقارير مستخدمين لم تُختبر هنا.',
+          '**الأداء العملي.** لم تُقيَّم السرعة ولا استهلاك البطارية ولا جودة الإجابات. تذكر بعض مراجعات Google Play من أغسطس وأكتوبر 2026 حالات تجمّد أو انهيار أو بطء شديد في الرد على بعض الهواتف، وقد ردّ المطوّر بإعدادات للتجربة؛ وهي تقارير مستخدمين لم تُختبر هنا.',
           '**الاستخدام دون اتصال.** لم تُختبر أحجام التنزيل ولا أي النماذج تعمل على أي الهواتف ولا عمل التطبيق في وضع الطيران.',
           '**متطلبات العتاد.** لا يُذكر أي متطلب للذاكرة أو التخزين.',
           '**الترخيص والشيفرة المصدرية.** لم يُعثر على مستودع عام، لذا يُعامل التطبيق على أنه مغلق المصدر.',
           '**المشتريات والإعلانات.** تعرض صفحة المتجر تثبيتًا مدفوعًا ولا تعرض وسمًا للمشتريات داخل التطبيق أو للإعلانات؛ ولم يُفتح التطبيق نفسه.',
-          '**الإصدار.** لا تنشر المصادر التي قُرئت أي رقم إصدار.',
+          '**الإصدار.** لا تعرض صفحة المتجر رقم إصدار. ويذكر إشعار الخصوصية «Laria 2026g» دون بيان ما إذا كان الإصدار الحالي.',
           '**درجات المطوّر.** لم يُتحقق بشكل مستقل من تقييمات النماذج في صفحة المطوّر.',
         ],
       },
@@ -1791,9 +1891,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'التطبيق': '[Layla](/ar/power-local-llm/layla-review)',
-            'المنصات': 'Android',
+            'المنصات': 'Android، iOS',
             'السعر / الترخيص': 'مجاني جزئيًا / مغلق المصدر',
-            'الفرق الرئيسي': 'تطبيق نماذج لغوية محلية موجَّه لـ Android أولًا',
+            'الفرق الرئيسي': 'تطبيق ذكاء اصطناعي محلي بشخصيات وتوليد صور',
           },
           {
             'التطبيق': '[TokForge](/ar/power-local-llm/tokforge-review)',
@@ -1830,7 +1930,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل المشروع ما زال نشطًا؟',
-            a: 'تعرض Google Play تحديثًا في 23 أكتوبر 2026، ويدرج موقع المطوّر Laria ضمن مشاريعه الجارية.',
+            a: 'تعرض Google Play تحديثًا بتاريخ 12 نوفمبر 2026، ويدرج موقع المطوّر Laria ضمن مشاريعه الجارية.',
+          },
+          {
+            q: 'هل يعمل Laria دون اتصال؟',
+            a: 'وفقًا لصفحة المتجر، تتيح النماذج المحلية المنزَّلة محادثة خاصة على الجهاز. أما المزودون السحابيون والبحث في الويب وبعض خدمات الصور فتحتاج إلى الإنترنت. لم يختبر PromptQuorum التطبيق في وضع الطيران.',
+          },
+          {
+            q: 'هل Laria مجاني؟',
+            a: 'لا. تبيعه Google Play كتثبيت مدفوع بسعر 3.99 دولارًا في المتجر الأمريكي في 13 ديسمبر 2026؛ ولا تعرض الصفحة أي إشارة إلى مشتريات داخل التطبيق أو إعلانات.',
+          },
+          {
+            q: 'هل يرسل Laria بيانات أثناء الاستخدام؟',
+            a: 'وفقًا لإشعار خصوصية المطوّر، تعمل النماذج المحلية على هاتفك. ترسل الميزات المتصلة إلى مزودها ما تحتاجه، ويرسل Laria 2026g إلى MiCK Software صورًا مصغّرة اختيارية منخفضة الدقة للصور الرمزية والخلفيات المخصصة والصور المفتوحة أو المحفوظة في FX. ويمكنك إيقاف ذلك من About → Limited telemetry.',
+          },
+          {
+            q: 'ماذا تجرّب إذا كان Laria بطيئًا أو ينهار؟',
+            a: 'اقترح المطوّر في ردوده على مراجعات Google Play إيقاف تسريع المعالج (CPU) لبعض النماذج المحلية مثل Gemma 3 1B، وعرض المساعدة عبر البريد الإلكتروني. لم يختبر PromptQuorum هذه الإعدادات.',
           },
         ],
       },
@@ -1838,23 +1954,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'Laria مساعد مدفوع لنظام Android يجمع نماذج قابلة للتنزيل على الجهاز مع مزودين سحابيين اختياريين، وقد حُدّث في 23 أكتوبر 2026. في المقابل هناك تقييم منخفض من المستخدمين، وتقارير عن تعطل على بعض الهواتف، وغياب الشيفرة المصدرية العامة، وتصنيف «Teen» مع ملاحظة «Discretion Advised»، إلى جانب ردود نموذجية صريحة جنسيًا بأسلوب الرفيق في صفحة المطوّر. يناسب القراء الذين يريدون تجربة نماذج محلية إلى جانب مزودين سحابيين؛ ومن يريد خيارًا مفتوح المصدر أو مجانيًا فعليه مقارنة [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Private Mind](/ar/power-local-llm/private-mind-review).',
+          'Laria مساعد مدفوع لنظام Android يجمع بين نماذج قابلة للتنزيل على الجهاز ومزودين سحابيين اختياريين، وقد حُدّث في 12 نوفمبر 2026. في المقابل: تقييم متوسط من المستخدمين (3.1 من 96 تقييمًا)، وتقارير عن انهيارات أو بطء في بعض الهواتف، وغياب الشيفرة المصدرية العامة، وقياس اختياري عن بُعد للصور يحسن إيقافه إن لم ترغب فيه، وتصنيف Teen مع ملاحظة «Discretion Advised»، إلى جانب عيّنات رفقة ذات محتوى جنسي صريح في صفحة المطوّر. يناسب من يريد تجربة النماذج المحلية إلى جانب المزودين السحابيين؛ ومن يريد خيارًا مفتوح المصدر أو مجانيًا فليقارن [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Private Mind](/ar/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[LARIA على Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — الوصف وتاريخ التحديث وعدد التنزيلات والتقييمات وتصنيف المحتوى وقسم «أمان البيانات»، جرى فحصها في 26 أكتوبر 2026.',
-          '[صفحة منتج Laria](https://mick-software.com/main/laria.html) — نظرة المطوّر العامة على الميزات وقائمة نقاط الاتصال ونظرته العامة على النماذج، جرى فحصها في 26 أكتوبر 2026.',
-          '[إشعار الخصوصية لدى MiCK Software](https://mick-software.com/main/privacy-notice.html) — معالجة البيانات في الاستخدام المحلي والاستخدام عبر الإنترنت، جرى فحصه في 26 أكتوبر 2026.',
-          '[MiCK Software](https://mick-software.com/main/) — موقع الاستوديو مع قائمة تطبيقاته وحالة مشاريعه، جرى فحصه في 26 أكتوبر 2026.',
+          '[LARIA على Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — الوصف وتاريخ التحديث وعدد التنزيلات والتقييمات وتصنيف المحتوى وقسم «أمان البيانات».',
+          '[صفحة منتج Laria](https://mick-software.com/main/laria.html) — نظرة المطوّر العامة على الميزات وقائمة نقاط الاتصال ونظرته العامة على النماذج.',
+          '[إشعار الخصوصية لدى MiCK Software](https://mick-software.com/main/privacy-notice.html) — معالجة البيانات في الاستخدام المحلي والاستخدام عبر الإنترنت.',
+          '[MiCK Software](https://mick-software.com/main/) — موقع الاستوديو مع قائمة تطبيقاته وحالة مشاريعه.',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[مراجعة Layla](/ar/power-local-llm/layla-review) — تطبيق نماذج لغوية محلية موجَّه لـ Android أولًا.',
+          '[مراجعة Layla](/ar/power-local-llm/layla-review) — تطبيق ذكاء اصطناعي محلي لنظامي Android وiOS.',
           '[مراجعة TokForge](/ar/power-local-llm/tokforge-review) — تطبيق دردشة دون اتصال لنظام Android مع شخصيات لعب أدوار وتوليد صور.',
           '[مراجعة PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) — عميل دردشة مجاني ومفتوح المصدر على الجهاز لنظامي iOS وAndroid.',
           '[مراجعة Private Mind](/ar/power-local-llm/private-mind-review) — تطبيق دردشة مجاني دون اتصال بترخيص MIT لـ iPhone وAndroid.',
@@ -1867,14 +1983,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/laria-review-hero-zh.webp',
     title: 'Laria 评测:支持本地模型的付费 Android AI 助手',
     seoTitle: 'Laria 评测:支持本地模型的 Android AI 助手',
     intro:
-      'Laria 是法国独立工作室 MiCK Software 推出的付费 Android AI 助手。据其 Google Play 页面和开发者网站介绍,它可在手机上运行可下载的模型,也能连接云端服务商和私有服务器。本评测基于 2026 年 10 月 26 日查阅的这些来源,PromptQuorum 未测试该应用。',
+      'Laria 是法国独立工作室 MiCK Software 推出的一款付费 Android AI 助手。根据其 Google Play 页面和开发者网站,它可在手机上运行可下载的模型,也能连接云端服务商和私有服务器。本评测依据这些来源以及开发者的隐私声明;PromptQuorum 未测试该应用。',
     metaDescription:
       'Laria 评测:付费、闭源的 Android AI 助手,支持可下载的本地模型、可选云端服务商和图像工具,AI 身份可自定义,并说明哪些信息未经核实。',
     twitterDescription:
@@ -1902,13 +2018,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: 'Laria 真的能离线使用吗?',
         answer:
-          '据商店页面和开发者的隐私声明,使用已下载本地模型的聊天在手机上运行,不收集数据。云端服务商、网页搜索和部分图像服务需要联网;以上均未经测试。',
+          '根据商店页面和开发者的隐私声明,下载的本地模型在手机上运行。云端服务商、网页搜索和部分图像服务需要联网。声明还提到一项可关闭的可选遥测,会发送部分图片的缩略图。以上均未经测试。',
         bullets: [
           '在 [Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) 付费安装。',
           '页面列出的本地模型系列:Gemma、Granite、Mistral、Phi、Qwen、DeepSeek 和 SmolLM。',
           '主屏幕小组件,以及新闻或天气摘要提醒。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1943,14 +2059,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '开发者:MiCK Software,法国独立工作室,还发布 Picagen、HarmonyX 等 Android 应用。',
-          '用户规模:Google Play 显示下载量 1000+,89 条评价平均 2.9 分,口碑规模较小且评价不一。',
+          '用户规模:Google Play 显示下载量 1000+,96 条评价平均 3.1 分,口碑规模较小且评价不一。',
           '平台:仅限通过 Google Play 安装的 Android;未发现 iPhone、桌面或网页版本。',
           '内容:Google Play 评级为 Teen,开发者的模型页面展示了陪伴风格的示例回复,其中部分含露骨的性内容。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本评测基于 2026 年 10 月 26 日查阅的 Google Play 页面、开发者产品页面及其隐私声明。PromptQuorum 未运行、测试或对该应用做基准测试。',
+            text: '本评测依据 Google Play 页面、开发者的产品页和隐私声明。PromptQuorum 未运行、测试或跑分该应用。',
           },
         ],
       },
@@ -1972,7 +2088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '平台': 'Android',
-            '获取方式': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria)(付费安装;美国商店 $4.99,其他商店定价不同)',
+            '获取方式': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria)(付费安装;2026年12月13日美国商店 $3.99,其他商店定价不同)',
           },
           {
             '平台': '网站',
@@ -1983,7 +2099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取方式': '[MiCK Software 隐私声明](https://mick-software.com/main/privacy-notice.html)(涵盖该工作室的所有 Android 应用)',
           },
         ],
-        note: 'Google Play 上的最近更新:2026 年 10 月 23 日(更新说明:“UX improvements & bug fixes”)。网页版商店页面和开发者页面均未显示版本号,因此此处不列版本号。',
+        note: 'Google Play 最近更新:2026年11月12日(更新说明:“Improved stability”)。Play 页面未显示版本号,因此不标注当前版本号。',
       },
       features: {
         id: 'key-features',
@@ -1994,7 +2110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**本地模型。**可下载的模型用于设备端聊天;应用会按你的硬件推荐模型。开发者页面还提到 LFM 模型,并展示了 LiteRT、ONNX 和 GGUF 格式的构建。',
           '**模型概览。**开发者页面根据其自己的基准测试,从速度、推理、亲和力和稳定性给每个本地模型打分;这些是开发者的评分,不是 PromptQuorum 的。',
-          '**在线服务商与端点。**Gemini、OpenAI、OpenRouter、Anthropic、xAI/Grok、兼容 Ollama 的端点和兼容 OpenAI 的私有服务器;开发者页面另列出 LM Studio、vLLM、LocalAI 和 llama.cpp 服务器。',
+          '**在线服务商与接口。** Gemini、OpenAI、OpenRouter、Anthropic、xAI/Grok、兼容 Ollama 的接口和兼容 OpenAI 的私有服务器;开发者页面还列出 LM Studio、vLLM、LocalAI、llama.cpp 服务器、Home Assistant 和 OpenClaw。',
           '**AI 身份。**可创建多个助手,每个都有自己的名称、头像、系统提示词、模型或服务商、声音和问候语。',
           '**图像。**可使用离线图像模型、私有图像服务器或在线服务生成图像,可调整尺寸、步数、质量、数量和强度;兼容的多模态模型可以讨论附带的图片。',
           '**日常使用。**Android 主屏幕上的身份小组件,新闻、天气摘要或个人指令提醒,以及可选环境音的语音播放。',
@@ -2005,8 +2121,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '隐私与网络使用',
         content: [
-          '**据开发者的隐私声明,使用本地模型时不收集任何数据。**使用在线服务时,MiCK Software 称不收集个人数据,但第三方服务商可能按其自身政策处理数据。',
-          'Google Play 的“数据安全”部分写明“未收集任何数据”,同时说明数据未加密且无法删除,并将位置信息列为可能与第三方共享的数据类型;页面没有解释这些说法如何相互吻合。',
+          '**根据开发者的隐私声明,本地模型在你的设备上运行,在线功能会把所需数据(例如提示词或图片)发送给其服务商。** 声明还称,Laria 2026g 会把自定义头像、自定义背景以及在 FX 中打开或保存的图片的低分辨率缩略图,作为可选遥测发送给 MiCK Software;可在 About → Limited telemetry 中关闭。经你授权,对于设为“当前位置”的天气提醒,应用关闭时也会使用大致位置,并把坐标发送给 Open-Meteo。',
+          'Google Play 的“数据安全”部分写着“未收集任何数据”,同时注明数据未加密且无法删除,并把位置列为可能与第三方共享的数据类型。页面没有说明“未收集数据”与隐私声明中的缩略图上传如何对应。',
         ],
         callouts: [
           {
@@ -2034,12 +2150,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: '我们无法核实的内容',
         items: [
-          '**实际性能。**速度、耗电和回答质量均未评估。2026 年 8 月的一些 Google Play 评价反映个别手机卡死或崩溃,开发者回复了可尝试的设置;这些是用户反馈,未在此测试。',
+          '**实际性能。** 速度、耗电和回答质量均未评估。2026年8月和10月的部分 Google Play 评论称某些手机出现卡死、崩溃或回复极慢,开发者回复了可尝试的设置;这些是用户反馈,本文未验证。',
           '**离线使用。**下载大小、哪些模型能在哪些手机上运行,以及应用能否在飞行模式下工作,均未测试。',
           '**硬件需求。**未说明任何内存或存储要求。',
           '**许可证与源代码。**未找到公开仓库,因此按闭源处理。',
           '**购买与广告。**商店页面显示为付费安装,没有应用内购买或广告标签;未打开应用本身。',
-          '**版本。**所查阅的来源均未公布版本号。',
+          '**版本。** Play 页面未显示版本号。隐私声明提到“Laria 2026g”,但未说明它是否为当前版本。',
           '**开发者评分。**开发者页面上的模型评分未经独立核实。',
         ],
       },
@@ -2051,9 +2167,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '应用': '[Layla](/zh/power-local-llm/layla-review)',
-            '平台': 'Android',
+            '平台': 'Android、iOS',
             '价格 / 许可证': '免费增值 / 闭源',
-            '主要区别': '以 Android 为先的本地 LLM 应用',
+            '主要区别': '带角色和图像生成功能的本地 AI 应用',
           },
           {
             '应用': '[TokForge](/zh/power-local-llm/tokforge-review)',
@@ -2090,7 +2206,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '这个项目还在活跃吗?',
-            a: 'Google Play 显示最近一次更新在 2026 年 10 月 23 日,开发者网站也把 Laria 列在进行中的项目里。',
+            a: 'Google Play 显示 2026年11月12日有一次更新,开发者网站将 Laria 列为进行中的项目。',
+          },
+          {
+            q: 'Laria 可以离线使用吗?',
+            a: '商店页面称,下载的本地模型可在设备上进行私密对话。云端服务商、网页搜索和部分图像服务需要联网。PromptQuorum 未在飞行模式下测试过 Laria。',
+          },
+          {
+            q: 'Laria 是免费的吗?',
+            a: '不是。Google Play 以付费安装方式出售,2026年12月13日美国商店为 $3.99;页面未标注应用内购买或广告。',
+          },
+          {
+            q: '使用 Laria 时会发送数据吗?',
+            a: '根据开发者的隐私声明,本地模型在你的手机上运行。在线功能会向服务商发送所需数据,Laria 2026g 还会把自定义头像、自定义背景以及在 FX 中打开或保存的图片的可选低分辨率缩略图发送给 MiCK Software。可在 About → Limited telemetry 中关闭。',
+          },
+          {
+            q: 'Laria 运行慢或崩溃时可以尝试什么?',
+            a: '开发者在 Google Play 评论回复中建议对部分本地模型(如 Gemma 3 1B)关闭 CPU 加速,并提供邮件支持。PromptQuorum 未测试这些设置。',
           },
         ],
       },
@@ -2098,23 +2230,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'Laria 是一款付费 Android 助手,将可下载的设备端模型与可选云端服务商结合,并在 2026 年 10 月 23 日有过更新。不利的一面是:用户评分偏低,个别手机有崩溃报告,没有公开源代码,年龄分级为 Teen 并带有“Discretion Advised”提示,开发者页面还有含露骨性内容的陪伴风格示例。它适合想在云端服务商之外试用本地模型的读者;想要开源或免费方案的读者应比较 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Private Mind](/zh/power-local-llm/private-mind-review)。',
+          'Laria 是一款付费 Android 助手,将设备端可下载模型与可选云端服务商结合,最近于 2026年11月12日更新。不利因素包括:用户评分中等(96 条评价 3.1 分)、部分手机有崩溃或回复缓慢的反馈、没有公开源代码、一项不需要时应关闭的可选图片遥测,以及带“Discretion Advised”说明的 Teen 分级,开发者页面上还有露骨的陪伴类示例。它适合想在云端服务之外试用本地模型的读者;想要开源或免费方案的读者可比较 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Private Mind](/zh/power-local-llm/private-mind-review)。',
       },
       sources: {
         id: 'sources',
         title: '来源',
         items: [
-          '[Google Play 上的 LARIA](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — 描述、更新日期、下载量、评分、内容分级和“数据安全”部分,2026 年 10 月 26 日查阅。',
-          '[Laria 产品页面](https://mick-software.com/main/laria.html) — 开发者的功能概览、端点列表和模型概览,2026 年 10 月 26 日查阅。',
-          '[MiCK Software 隐私声明](https://mick-software.com/main/privacy-notice.html) — 本地使用与在线使用时的数据处理,2026 年 10 月 26 日查阅。',
-          '[MiCK Software](https://mick-software.com/main/) — 含应用列表和项目状态的工作室网站,2026 年 10 月 26 日查阅。',
+          '[Google Play 上的 LARIA](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — 描述、更新日期、下载量、评分、内容分级和“数据安全”部分。',
+          '[Laria 产品页面](https://mick-software.com/main/laria.html) — 开发者的功能概览、端点列表和模型概览。',
+          '[MiCK Software 隐私声明](https://mick-software.com/main/privacy-notice.html) — 本地使用与在线使用时的数据处理。',
+          '[MiCK Software](https://mick-software.com/main/) — 含应用列表和项目状态的工作室网站。',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: '延伸阅读',
         items: [
-          '[Layla 评测](/zh/power-local-llm/layla-review) — 以 Android 为先的本地 LLM 应用。',
+          '[Layla 评测](/zh/power-local-llm/layla-review) — 适用于 Android 和 iOS 的本地 AI 应用。',
           '[TokForge 评测](/zh/power-local-llm/tokforge-review) — 支持角色扮演和图像生成的 Android 离线聊天应用。',
           '[PocketPal AI 评测](/zh/power-local-llm/pocketpal-ai-review) — 适用于 iOS 和 Android 的免费开源设备端聊天客户端。',
           '[Private Mind 评测](/zh/power-local-llm/private-mind-review) — 适用于 iPhone 和 Android 的免费 MIT 许可离线聊天应用。',
@@ -2127,14 +2259,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/laria-review-hero-ko.webp',
     title: 'Laria 리뷰: 로컬 모델을 쓰는 유료 Android AI 어시스턴트',
     seoTitle: 'Laria 리뷰: 로컬 모델 지원 Android AI 어시스턴트',
     intro:
-      'Laria는 프랑스의 독립 스튜디오 MiCK Software가 만든 유료 Android AI 어시스턴트입니다. Google Play 목록과 개발자 웹사이트에 따르면, 다운로드한 모델을 휴대폰에서 실행하며 클라우드 제공업체와 비공개 서버에도 연결할 수 있습니다. 이 리뷰는 2026년 10월 26일에 확인한 해당 출처를 바탕으로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다.',
+      'Laria는 프랑스의 독립 스튜디오 MiCK Software가 만든 유료 Android AI 어시스턴트입니다. Google Play 등록 정보와 개발자 웹사이트에 따르면 다운로드한 모델을 휴대전화에서 실행하며 클라우드 제공업체와 비공개 서버에도 연결할 수 있습니다. 이 리뷰는 해당 자료와 개발자의 개인정보 안내를 바탕으로 하며, PromptQuorum은 앱을 테스트하지 않았습니다.',
     metaDescription:
       'Laria 리뷰: 다운로드형 로컬 모델, 선택형 클라우드 제공업체, 이미지 도구를 갖춘 유료 비공개 소스 Android AI 어시스턴트를 다룹니다.',
     twitterDescription:
@@ -2162,13 +2294,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: 'Laria는 정말 오프라인으로 작동하나요?',
         answer:
-          '목록과 개발자의 개인정보 처리 안내에 따르면, 다운로드한 로컬 모델과의 대화는 휴대폰에서 실행되며 데이터를 수집하지 않습니다. 클라우드 제공업체, 웹 검색, 일부 이미지 서비스에는 연결이 필요하며, 이 중 어느 것도 테스트하지 않았습니다.',
+          '등록 정보와 개발자의 개인정보 안내에 따르면 다운로드한 로컬 모델은 휴대전화에서 실행됩니다. 클라우드 제공업체, 웹 검색, 일부 이미지 서비스는 연결이 필요합니다. 안내에는 일부 이미지의 축소판을 보내는 선택형 원격 측정도 설명되어 있으며 끌 수 있습니다. 모두 테스트하지 않았습니다.',
         bullets: [
           '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria)에서 유료로 설치합니다.',
           '목록에 언급된 로컬 모델 계열: Gemma, Granite, Mistral, Phi, Qwen, DeepSeek, SmolLM.',
           '홈 화면 위젯, 뉴스나 날씨 요약 알림.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2203,14 +2335,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '개발자: 프랑스의 독립 스튜디오 MiCK Software로, Picagen, HarmonyX 등 다른 Android 앱도 출시했습니다.',
-          '이용 규모: Google Play에는 다운로드 1,000회 이상, 리뷰 89개에 평균 2.9점으로 표시되어 실적이 작고 평가가 엇갈립니다.',
+          '이용 규모: Google Play에는 다운로드 1,000회 이상, 리뷰 96개에 평균 3.1점으로 표시되어 실적이 작고 평가가 엇갈립니다.',
           '플랫폼: Google Play를 통한 Android만 지원하며 iPhone, 데스크톱, 웹 버전은 찾지 못했습니다.',
           '콘텐츠: Google Play 등급은 Teen이며, 개발자의 모델 페이지에는 동반자 스타일의 예시 답변이 있고 그중 일부는 성적으로 노골적입니다.',
         ],
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 2026년 10월 26일에 확인한 Google Play 목록, 개발자의 제품 페이지와 개인정보 처리 안내를 바탕으로 합니다. PromptQuorum은 이 앱을 실행하거나 테스트하거나 벤치마크하지 않았습니다.',
+            text: '이 리뷰는 Google Play 등록 정보, 개발자의 제품 페이지와 개인정보 안내를 바탕으로 합니다. PromptQuorum은 앱을 실행, 테스트, 벤치마크하지 않았습니다.',
           },
         ],
       },
@@ -2232,7 +2364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '플랫폼': 'Android',
-            '받는 곳': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (유료 설치, 한국 스토어 ₩1,200이며 다른 스토어는 가격이 다릅니다)',
+            '받는 곳': '[Google Play](https://play.google.com/store/apps/details?id=com.mick.genai.laria) (유료 설치, 2026년 12월 13일 한국 스토어 ₩1,200이며 다른 스토어는 다릅니다)',
           },
           {
             '플랫폼': '웹사이트',
@@ -2243,7 +2375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '받는 곳': '[MiCK Software 개인정보 처리 안내](https://mick-software.com/main/privacy-notice.html) (스튜디오의 모든 Android 앱에 적용)',
           },
         ],
-        note: 'Google Play 마지막 업데이트: 2026년 10월 23일(릴리스 노트: "UX improvements & bug fixes"). 웹 목록과 개발자 페이지 어디에도 버전 번호가 없어 여기에는 적지 않습니다.',
+        note: 'Google Play 최근 업데이트: 2026년 11월 12일(업데이트 내용: “Improved stability”). Play 등록 정보에 버전 번호가 없어 현재 버전 번호는 적지 않습니다.',
       },
       features: {
         id: 'key-features',
@@ -2254,7 +2386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**로컬 모델.** 기기에서 대화할 수 있는 다운로드형 모델이 있으며, 앱이 하드웨어에 맞는 모델을 추천합니다. 개발자 페이지에는 LFM 모델도 언급되고 LiteRT, ONNX, GGUF 형식의 빌드가 나와 있습니다.',
           '**모델 개요.** 개발자 페이지는 자체 벤치마크 실행을 바탕으로 각 로컬 모델을 속도, 추론, 친근함, 안정성으로 평가합니다. 이는 개발자의 평가이며 PromptQuorum의 평가가 아닙니다.',
-          '**온라인 제공업체와 엔드포인트.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, Ollama 호환 엔드포인트, OpenAI 호환 비공개 서버가 있으며, 개발자 페이지에는 LM Studio, vLLM, LocalAI, llama.cpp 서버도 나옵니다.',
+          '**온라인 제공업체와 엔드포인트.** Gemini, OpenAI, OpenRouter, Anthropic, xAI/Grok, Ollama 호환 엔드포인트, OpenAI 호환 비공개 서버를 지원하며, 개발자 페이지는 LM Studio, vLLM, LocalAI, llama.cpp 서버, Home Assistant, OpenClaw도 언급합니다.',
           '**AI 아이덴티티.** 어시스턴트를 여러 개 만들 수 있고, 각각 이름, 아바타, 시스템 프롬프트, 모델 또는 제공업체, 음성, 인사말을 따로 설정합니다.',
           '**이미지.** 오프라인 이미지 모델, 비공개 이미지 서버, 온라인 서비스로 이미지를 생성할 수 있으며 크기, 단계 수, 품질, 장수, 강도를 조절합니다. 호환되는 멀티모달 모델은 첨부한 이미지에 대해 이야기할 수 있습니다.',
           '**일상 사용.** Android 홈 화면의 아이덴티티 위젯, 뉴스·날씨 요약·개인 지침 알림, 선택형 배경음이 있는 음성 재생.',
@@ -2265,8 +2397,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '개인정보와 네트워크 사용',
         content: [
-          '**개발자의 개인정보 처리 안내에 따르면 로컬 모델을 쓸 때는 데이터를 수집하지 않습니다.** 온라인 서비스를 쓰는 경우 MiCK Software는 개인 데이터를 수집하지 않는다고 하지만, 제3자 제공업체가 각자의 정책에 따라 처리할 수 있습니다.',
-          'Google Play의 "데이터 보안" 항목에는 "수집된 데이터 없음"이라고 되어 있으면서, 데이터가 암호화되지 않고 삭제할 수도 없다는 점과 위치 정보가 제3자와 공유될 수 있는 데이터 유형으로 나열되어 있습니다. 목록은 이 내용들이 어떻게 맞물리는지 설명하지 않습니다.',
+          '**개발자의 개인정보 안내에 따르면 로컬 모델은 기기에서 실행되고, 온라인 기능은 프롬프트나 이미지처럼 필요한 데이터를 해당 제공업체에 보냅니다.** 안내에는 Laria 2026g가 맞춤 아바타, 맞춤 배경, FX에서 열거나 저장한 이미지의 저해상도 축소판을 선택형 원격 측정으로 MiCK Software에 보낸다고도 적혀 있으며, About → Limited telemetry에서 끌 수 있습니다. 허용하면 현재 위치로 설정한 날씨 알림을 위해 앱이 닫혀 있어도 대략적인 위치를 사용하고 좌표를 Open-Meteo에 보냅니다.',
+          'Google Play의 데이터 보안 항목에는 수집된 데이터가 없다고 표시되는 한편, 데이터가 암호화되지 않고 삭제할 수 없다고 적혀 있으며 제3자와 공유될 수 있는 데이터 유형에 위치가 포함되어 있습니다. 수집하지 않는다는 표시와 개인정보 안내의 축소판 전송이 어떻게 맞는지는 등록 정보에 설명되어 있지 않습니다.',
         ],
         callouts: [
           {
@@ -2294,12 +2426,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: '확인하지 못한 사항',
         items: [
-          '**실제 성능.** 속도, 배터리 사용량, 답변 품질은 평가하지 않았습니다. 2026년 8월의 일부 Google Play 리뷰는 특정 휴대폰에서 멈춤이나 충돌이 있다고 하며, 개발자는 시도해 볼 설정을 답했습니다. 이는 사용자 보고이며 여기서는 테스트하지 않았습니다.',
+          '**실제 성능.** 속도, 배터리 소모, 답변 품질은 평가하지 않았습니다. 2026년 8월과 10월의 일부 Google Play 리뷰는 특정 휴대전화에서 멈춤, 강제 종료, 매우 느린 응답을 보고했고 개발자는 시도해 볼 설정을 답했습니다. 사용자 보고이며 여기서 검증하지 않았습니다.',
           '**오프라인 사용.** 다운로드 크기, 어떤 모델이 어떤 휴대폰에서 실행되는지, 비행기 모드에서 작동하는지는 테스트하지 않았습니다.',
           '**하드웨어 요건.** RAM이나 저장 공간 요건은 명시되어 있지 않습니다.',
           '**라이선스와 소스 코드.** 공개 저장소를 찾지 못해 비공개 소스로 취급합니다.',
           '**구매와 광고.** 목록 페이지에는 유료 설치로 표시되고 인앱 구매나 광고 라벨은 없습니다. 앱 자체는 열어 보지 않았습니다.',
-          '**버전.** 확인한 출처에는 버전 번호가 공개되어 있지 않습니다.',
+          '**버전.** Play 등록 정보에는 버전 번호가 없습니다. 개인정보 안내에 “Laria 2026g”가 언급되지만 현재 버전인지는 밝히지 않았습니다.',
           '**개발자의 점수.** 개발자 페이지의 모델 평가는 독립적으로 확인하지 않았습니다.',
         ],
       },
@@ -2311,9 +2443,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '앱': '[Layla](/ko/power-local-llm/layla-review)',
-            '플랫폼': 'Android',
+            '플랫폼': 'Android, iOS',
             '가격 / 라이선스': '부분 유료화 / 비공개 소스',
-            '핵심 차이': 'Android 중심의 로컬 LLM 앱',
+            '핵심 차이': '캐릭터와 이미지 생성을 갖춘 로컬 AI 앱',
           },
           {
             '앱': '[TokForge](/ko/power-local-llm/tokforge-review)',
@@ -2350,7 +2482,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '프로젝트는 아직 활발한가요?',
-            a: 'Google Play에는 2026년 10월 23일 업데이트가 표시되며, 개발자 사이트도 Laria를 진행 중인 프로젝트로 나열합니다.',
+            a: 'Google Play에는 2026년 11월 12일 업데이트가 표시되며, 개발자 사이트는 Laria를 진행 중인 프로젝트로 소개합니다.',
+          },
+          {
+            q: 'Laria는 오프라인에서 작동합니까?',
+            a: '등록 정보에 따르면 다운로드한 로컬 모델로 기기에서 비공개 대화를 할 수 있습니다. 클라우드 제공업체, 웹 검색, 일부 이미지 서비스는 인터넷 연결이 필요합니다. PromptQuorum은 비행기 모드에서 Laria를 테스트하지 않았습니다.',
+          },
+          {
+            q: 'Laria는 무료입니까?',
+            a: '아닙니다. Google Play에서 유료 설치로 판매하며 2026년 12월 13일 한국 스토어 가격은 ₩1,200입니다. 등록 정보에 인앱 구매나 광고 표시는 없습니다.',
+          },
+          {
+            q: 'Laria를 사용하면 데이터가 전송됩니까?',
+            a: '개발자의 개인정보 안내에 따르면 로컬 모델은 휴대전화에서 실행됩니다. 온라인 기능은 필요한 데이터를 제공업체에 보내며, Laria 2026g는 맞춤 아바타, 맞춤 배경, FX에서 열거나 저장한 이미지의 선택형 저해상도 축소판을 MiCK Software에 보냅니다. About → Limited telemetry에서 끌 수 있습니다.',
+          },
+          {
+            q: 'Laria가 느리거나 강제 종료되면 무엇을 시도할 수 있습니까?',
+            a: '개발자는 Google Play 리뷰 답변에서 Gemma 3 1B 같은 일부 로컬 모델의 CPU 가속을 끄라고 제안했고 이메일 지원도 안내했습니다. PromptQuorum은 이 설정을 테스트하지 않았습니다.',
           },
         ],
       },
@@ -2358,23 +2506,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'Laria는 다운로드형 온디바이스 모델과 선택형 클라우드 제공업체를 결합한 유료 Android 어시스턴트이며 2026년 10월 23일에 업데이트되었습니다. 반면 사용자 평점이 낮고, 일부 휴대폰에서 충돌 보고가 있으며, 공개 소스 코드가 없고, 연령 등급은 Teen에 "Discretion Advised" 표시가 붙으며 개발자 페이지에는 성적으로 노골적인 동반자 스타일 예시가 있습니다. 클라우드 제공업체와 함께 로컬 모델을 시험해 보려는 독자에게 적합하며, 오픈소스나 무료 선택지를 원한다면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)나 [Private Mind](/ko/power-local-llm/private-mind-review)를 비교해 보세요.',
+          'Laria는 기기에서 실행하는 다운로드 모델과 선택형 클라우드 제공업체를 결합한 유료 Android 어시스턴트이며 2026년 11월 12일에 업데이트되었습니다. 반면 사용자 평점이 보통 수준이고(리뷰 96개, 3.1점), 일부 휴대전화의 강제 종료나 느린 응답 보고가 있으며, 공개 소스 코드가 없고, 원하지 않으면 꺼야 하는 선택형 이미지 원격 측정이 있습니다. 또한 “Discretion Advised” 표시가 붙은 Teen 등급이며 개발자 페이지에는 성적으로 노골적인 동반자형 예시가 있습니다. 클라우드와 함께 로컬 모델을 써 보려는 분께 맞습니다. 오픈소스나 무료 선택지를 원하면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review) 또는 [Private Mind](/ko/power-local-llm/private-mind-review)를 비교하세요.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[Google Play의 LARIA](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — 설명, 업데이트 날짜, 다운로드 수, 평점, 콘텐츠 등급, 데이터 보안 항목. 2026년 10월 26일 확인.',
-          '[Laria 제품 페이지](https://mick-software.com/main/laria.html) — 개발자의 기능 개요, 엔드포인트 목록, 모델 개요. 2026년 10월 26일 확인.',
-          '[MiCK Software 개인정보 처리 안내](https://mick-software.com/main/privacy-notice.html) — 로컬 사용과 온라인 사용 시의 데이터 처리. 2026년 10월 26일 확인.',
-          '[MiCK Software](https://mick-software.com/main/) — 앱 목록과 프로젝트 현황이 있는 스튜디오 사이트. 2026년 10월 26일 확인.',
+          '[Google Play의 LARIA](https://play.google.com/store/apps/details?id=com.mick.genai.laria) — 설명, 업데이트 날짜, 다운로드 수, 평점, 콘텐츠 등급, 데이터 보안 항목..',
+          '[Laria 제품 페이지](https://mick-software.com/main/laria.html) — 개발자의 기능 개요, 엔드포인트 목록, 모델 개요..',
+          '[MiCK Software 개인정보 처리 안내](https://mick-software.com/main/privacy-notice.html) — 로컬 사용과 온라인 사용 시의 데이터 처리..',
+          '[MiCK Software](https://mick-software.com/main/) — 앱 목록과 프로젝트 현황이 있는 스튜디오 사이트..',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[Layla 리뷰](/ko/power-local-llm/layla-review) — Android 중심의 로컬 LLM 앱.',
+          '[Layla 리뷰](/ko/power-local-llm/layla-review) — Android와 iOS용 로컬 AI 앱입니다.',
           '[TokForge 리뷰](/ko/power-local-llm/tokforge-review) — 롤플레이 캐릭터와 이미지 생성을 갖춘 Android 오프라인 채팅 앱.',
           '[PocketPal AI 리뷰](/ko/power-local-llm/pocketpal-ai-review) — iOS와 Android용 무료 오픈소스 온디바이스 채팅 클라이언트.',
           '[Private Mind 리뷰](/ko/power-local-llm/private-mind-review) — iPhone과 Android용 무료 MIT 라이선스 오프라인 채팅 앱.',
