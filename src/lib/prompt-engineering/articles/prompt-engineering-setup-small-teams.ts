@@ -7,7 +7,9 @@ import type { PEArticle } from "@/lib/prompt-engineering/types";
 export const article: Partial<Record<Language, PEArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-10-29',
+    next_refresh_due: '2027-06-13',
+    current_models_mentioned: ['GPT-6.2 Sol', 'GPT-6 Luna', 'Claude Sonnet 5.5', 'Claude Haiku 5.5', 'Gemini 4 Carbon'],
+    last_full_refresh: '2026-12-13',
     theme: 'Workflows',
     designSkin: 'hub',
     heroImage: '/images/prompt-engineering-setup-small-teams-overview-hero-en.webp',
@@ -19,17 +21,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
     intro: '**Small teams that manage prompts in Slack threads, personal notebooks, and copy-paste chains face the same three problems: duplicated work, undocumented regressions, and no way to compare which model performs best on their tasks.** A structured prompt engineering setup solves all three with a shared library, versioning, and a test harness. This guide shows you how to build it in one week.',
     leadAnswerBlock: '**A prompt engineering setup for small teams needs four things: a shared prompt library, version control, a test harness, and clear ownership rules.** Teams of 2–15 can be fully operational in one week using free tools and a multi-model testing platform.',
     publishDate: '2026-04-29',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '8 min read',
     educationalLevel: 'Intermediate',
     audience: 'Small development teams (2–15 people) building products with LLM APIs',
     primaryTerm: 'prompt engineering setup for small teams',
     aboutTopics: ['Prompt Library Management', 'Team Prompt Workflow', 'Multi-Model Prompt Testing'],
     quickFacts: [
-      'A 50-case test run across GPT-5.6 and Claude 4.6 Sonnet costs under $2 at April 2026 API rates ($5/1M input tokens for GPT-5.6; $3/1M for Claude 4.6 Sonnet)',
+      'A 50-case run on GPT-6.2 Sol and Claude Sonnet 5.5 costs about $0.90 at list prices of December 13, 2026 ($2 input and $10 output per 1M tokens each), assuming 2,000 input and 500 output tokens per case',
       'Git handles prompt version history with zero additional tooling — a flat YAML or JSON file in a shared repo is sufficient for teams under 15 people',
-      'GPT-5.6 and Claude Sonnet 5 produce meaningfully different outputs on creative, summarisation, and ambiguous instruction tasks — multi-model testing is required to detect divergence before it reaches users',
-      'Teams of 2–5 can implement the full setup in this guide using only free tools: Git, VS Code, and a shared API key',
+      'GPT-6.2 Sol and Claude Sonnet 5.5 produce meaningfully different outputs on creative, summarisation, and ambiguous instruction tasks — multi-model testing is required to detect divergence before it reaches users',
+      'Teams of 2–5 can set up the library with Git and VS Code at no cost; model API calls are billed by each provider',
     ],
     toc: [
       { label: 'Key Takeaways',                                      anchor: '#key-takeaways' },
@@ -38,7 +40,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: 'Small Teams Need 3 Core Tools: Git, VS Code, and PromptQuorum',  anchor: '#tool-stack' },
       { label: 'Start a Shared Prompt Library With YAML Files in Git', anchor: '#shared-library' },
       { label: 'Version Prompts Semantically and Test Across 2 Models', anchor: '#versioning-testing' },
-      { label: 'Choose GPT-5.6 for Structured Output, Claude Sonnet 5 for Nuance', anchor: '#model-selection' },
+      { label: 'Pick a Model per Task by Testing Two Side by Side', anchor: '#model-selection' },
       { label: 'Assign One Named Owner to Every Prompt',             anchor: '#governance' },
       { label: 'Set Up Prompt Engineering in One Week: 6-Step Plan', anchor: '#how-to-start' },
       { label: '5 Common Prompt Engineering Mistakes Small Teams Make', anchor: '#common-mistakes' },
@@ -54,7 +56,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author:    { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified:  '2026-07-13',
+      dateModified:  '2026-12-13',
       url: 'https://www.promptquorum.com/prompt-engineering/prompt-engineering-setup-small-teams',
       inLanguage:       'en',
       proficiencyLevel: 'Intermediate',
@@ -69,7 +71,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     sections: {
       tldrCallout: {
         callouts: [
-          { type: 'tldr', label: 'TL;DR', text: 'A small team prompt engineering setup needs four things: a shared YAML prompt library in Git, version control with semantic versioning, a 20-case test set with binary pass/fail scoring, and one named owner per prompt. Teams of 2–4 can skip formal review; teams of 5–15 add PR reviews. Run every production prompt against GPT-5.6 and Claude before deploying. Full setup takes one week.' },
+          { type: 'tldr', label: 'TL;DR', text: 'A small team prompt engineering setup needs four things: a shared YAML prompt library in Git, version control with semantic versioning, a 20-case test set with binary pass/fail scoring, and one named owner per prompt. Teams of 2–4 can skip formal review; teams of 5–15 add PR reviews. Run every production prompt against GPT-6.2 Sol and Claude before deploying. Full setup takes one week.' },
         ],
       },
       tldr: {
@@ -80,10 +82,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Small teams need 4 components: a shared prompt library, Git version control, a 20-case test set, and one designated owner per prompt',
           'Teams of 2–4 people: a flat YAML file in Git is sufficient — no formal review step needed',
           'Teams of 5–15 people: add a pull request review step before merging changes to prompts used in production',
-          'Run every new or changed prompt against at least GPT-5.6 and Claude Sonnet 5 before deploying — models produce meaningfully different outputs on ambiguous and creative tasks',
+          'Run every new or changed prompt against at least GPT-6.2 Sol and Claude Sonnet 5.5 before deploying — models produce meaningfully different outputs on ambiguous and creative tasks',
           'The minimum viable test set is 20 cases: 10 happy path, 5 edge cases, 5 adversarial inputs',
           'Designate one named owner per prompt — without clear ownership, regressions go unfixed because everyone assumes someone else will handle it',
-          'PromptQuorum dispatches one prompt to multiple models simultaneously and shows pass rates side-by-side, eliminating the need to write per-model API comparison code',
+          'PromptQuorum (our own product, free beta) sends one prompt to several models and shows the answers side by side; you score pass or fail against your test cases',
         ],
       },
       whatIs: {
@@ -118,7 +120,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { 'Team size': '1–2 people', 'Recommended setup': 'Shared YAML in Git, one owner per prompt, no review step', 'Skip for now': 'Test harness (add when you deploy to users)' },
           { 'Team size': '3–5 people', 'Recommended setup': 'Library + Git + 20-case test set for top prompts', 'Skip for now': 'Formal PR reviews (Slack approval is enough)' },
           { 'Team size': '6–10 people', 'Recommended setup': 'Full setup: library + versioning + CI test run on merge', 'Skip for now': 'External prompt management tool (Git is enough at this size)' },
-          { 'Team size': '11–15 people', 'Recommended setup': 'Full setup + PR review policy + one prompt owner per product area', 'Skip for now': 'Custom tooling (use PromptQuorum instead)' },
+          { 'Team size': '11–15 people', 'Recommended setup': 'Full setup + PR review policy + one prompt owner per product area', 'Skip for now': 'Custom tooling (use existing tools)' },
         ],
         tableFormat: true,
         callouts: [
@@ -130,13 +132,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Small Teams Need 3 Core Tools: Git, VS Code, and PromptQuorum',
         content: [
           '**Most small teams need only three tools: a code editor for writing prompts, Git for version control, and a multi-model testing platform for comparing outputs.** Everything else is optional until a specific constraint makes it necessary.',
-          'The table below lists the tools most commonly used by teams of 2–15 people. Start with the first three and add others only when you hit their specific limitations.',
+          'The table below lists common options for teams of 2–15 people. Start with the first three and add others only when you hit their specific limitations.',
         ],
         columns: ['Tool', 'Purpose', 'Cost', 'Best for'],
         rows: [
           { 'Tool': 'Git + GitHub/GitLab', 'Purpose': 'Version control for prompts and change history', 'Cost': 'Free', 'Best for': 'All team sizes' },
           { 'Tool': 'VS Code or Cursor', 'Purpose': 'Writing, editing, and previewing prompt YAML files', 'Cost': 'Free', 'Best for': 'All team sizes' },
-          { 'Tool': 'PromptQuorum', 'Purpose': 'Dispatch one prompt to GPT-5.6, Claude, and Gemini simultaneously; compare pass rates side-by-side', 'Cost': 'Free tier available', 'Best for': 'Teams testing prompts across models' },
+          { 'Tool': 'PromptQuorum', 'Purpose': 'Send one prompt to several models and compare the answers side by side', 'Cost': 'Free beta', 'Best for': 'Teams testing prompts across models' },
           { 'Tool': 'Langfuse or Phoenix', 'Purpose': 'Production prompt monitoring and observability', 'Cost': 'Free tier available', 'Best for': 'Teams with deployed prompts serving real users' },
           { 'Tool': 'Notion or Linear', 'Purpose': 'Lightweight prompt change tracking for non-technical stakeholders', 'Cost': 'Free tier available', 'Best for': 'Teams where non-developers also manage prompts' },
         ],
@@ -148,7 +150,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Use Notion as a secondary interface only for non-technical team members who cannot use YAML files — keep the canonical version in Git',
         ],
         callouts: [
-          { type: 'pro-tip', label: 'Fastest start', text: 'The fastest path to a functional setup: Git repo + VS Code + PromptQuorum. All three are free and can be installed in under 30 minutes. Evaluate more complex tooling once you have 20+ production prompts and understand your actual bottlenecks.' },
+          { type: 'pro-tip', label: 'Fastest start', text: 'A short path to a working setup: Git repo, VS Code, and one way to run a prompt on two models, such as PromptQuorum or a small API script. Evaluate more complex tooling once you have 20+ production prompts and understand your actual bottlenecks.' },
         ],
       },
       sharedLibrary: {
@@ -157,11 +159,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**A shared prompt library is a folder of YAML files in a Git repository, where each file represents one prompt with its metadata, template string, and test set path.** This format is readable by both developers and non-technical teammates, requires no additional tooling, and provides full version history for free.',
           'The minimum viable prompt record needs six fields: `name` (unique identifier), `version` (semantic, e.g. `1.2.0`), `owner` (GitHub username or email), `model` (target model), `template` (the prompt string with `{{variable}}` placeholders), and `last_tested` (ISO date). Add a `test_set_path` field once you have a test set for the prompt.',
+          'Organise the folder by task (for example support, code review, content) rather than by model, because models change more often than tasks do. A short `use_when` line in each file tells teammates when to pick that prompt.',
         ],
         promptExamples: [
           {
-            bad: 'Stored in Slack: "Hey, use this: \'Summarise the following text for a product manager: {{text}}\' — it works well with GPT-5.6"',
-            good: 'name: summarise-for-pm\nversion: 1.2.0\nowner: hans.kuepper@company.com\nmodel: gpt-4o\ntemplate: |\n  Summarise the following text for a product manager in 3–5 bullet points.\n  Focus on decisions required, not background context.\n  Text: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/summarise-for-pm.json',
+            bad: 'Stored in Slack: "Hey, use this: \'Summarise the following text for a product manager: {{text}}\' — it works well with GPT-6.2 Sol"',
+            good: 'name: summarise-for-pm\nversion: 1.2.0\nowner: hans.kuepper@company.com\nmodel: gpt-6.2-sol\ntemplate: |\n  Summarise the following text for a product manager in 3–5 bullet points.\n  Focus on decisions required, not background context.\n  Text: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/summarise-for-pm.json',
             badLabel: 'Scattered (Slack message)',
             goodLabel: 'Library entry (prompts/summarise-for-pm.yaml)',
           },
@@ -174,33 +177,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'versioning-testing',
         title: 'Version Prompts Semantically and Test Across 2 Models',
         content: [
-          '**Version prompts with semantic version numbers in the YAML file and Git commits for history; test with a 20-case test set scored binary pass/fail before every deploy.** These two practices together catch the majority of prompt regressions before they reach users.',
+          '**Version prompts with semantic version numbers in the YAML file and Git commits for history; test with a 20-case test set scored binary pass/fail before every deploy.** Together these two practices help catch prompt regressions before they reach users.',
           'Semantic versioning (`1.0.0 → 1.1.0 → 2.0.0`) makes the impact of changes immediately readable: a minor bump means a wording tweak; a major bump means the output format or task intent changed. Record the reason in the Git commit message alongside the file change.',
           'The minimum viable test set is 20 cases. For each case, define the input and a single binary criterion — "pass" means the output satisfies the criterion, "fail" means it does not. Track pass rate as your prompt quality metric over time.',
         ],
         callouts: [
           { type: 'key-point', label: 'Minimum test set size', text: '20 cases is the floor — fewer misses too many edge cases. Beyond 50 cases, marginal coverage gains diminish for most small-team production prompts. Start at 20 and expand only when you identify specific failure categories you need to cover.' },
-          { type: 'pro-tip', label: 'Multi-model baseline', text: 'Run your test set against both GPT-5.6 and Claude Sonnet 5 before every deploy. Models update without warning — a version bump can silently change pass rates on your specific tasks. See [How To Test Prompts Across Models](/prompt-engineering/how-to-test-prompts-across-models) for the full comparison workflow.' },
+          { type: 'pro-tip', label: 'Multi-model baseline', text: 'Run your test set against both GPT-6.2 Sol and Claude Sonnet 5.5 before every deploy, and again before you switch to a newer model ID, because pass rates on your tasks can change. See [How To Test Prompts Across Models](/prompt-engineering/how-to-test-prompts-across-models) for the full comparison workflow.' },
         ],
       },
       modelSelection: {
         id: 'model-selection',
-        title: 'Choose GPT-5.6 for Structured Output, Claude Sonnet 5 for Nuance',
+        title: 'Pick a Model per Task by Testing Two Side by Side',
         content: [
-          '**Start with GPT-5.6 and Claude Sonnet 5 for most tasks — run both and compare pass rates on your specific use case before committing to one model.** The right model depends on task type, not general leaderboard rankings.',
-          '[GPT-5.6 from OpenAI](https://platform.openai.com/playground) and [Claude 4.6 Sonnet from Anthropic](https://docs.anthropic.com/) are the two most widely used frontier models for production prompt engineering [as of April 2026](/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model). For documents exceeding 100k tokens, add Gemini 3.1 Pro. For cost-sensitive high-volume tasks, use Claude 4.5 Haiku or GPT-5.6 Luna.',
+          '**Start with GPT-6.2 Sol and Claude Sonnet 5.5 for most tasks: run both and compare pass rates on your own use case before committing to one model.** The right model depends on the task type, not on general leaderboard rankings.',
+          '[GPT-6.2 Sol from OpenAI](https://developers.openai.com/api/docs/models) and [Claude Sonnet 5.5 from Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview) list at the same base price, $2 input and $10 output per 1M tokens (December 13, 2026). For another long-context option, add Gemini 4 Carbon. For high-volume, cost-sensitive tasks, use Claude Haiku 5.5 or GPT-6 Luna. See [which model to pick](/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model).',
         ],
         columns: ['Task type', 'Recommended model', 'Why'],
         rows: [
-          { 'Task type': 'Structured output (JSON, classification)', 'Recommended model': 'GPT-5.6', 'Why': 'Reliable JSON mode, consistent instruction-following on constrained output formats' },
-          { 'Task type': 'Long-form writing, nuanced instructions', 'Recommended model': 'Claude Sonnet 5', 'Why': 'Handles multi-constraint instructions with fewer literal interpretation errors' },
-          { 'Task type': 'Code generation and review', 'Recommended model': 'GPT-5.6 or Claude Sonnet 5', 'Why': 'Both perform well — run both and compare on your specific codebase and language' },
-          { 'Task type': 'Documents over 100k tokens', 'Recommended model': 'Gemini 3.1 Pro', 'Why': '1M-token context window; GPT-5.6 and Claude Sonnet 5 both cap at 200k tokens' },
-          { 'Task type': 'High-volume cost-sensitive tasks', 'Recommended model': 'Claude 4.5 Haiku or GPT-5.6 Luna', 'Why': 'Both are 10–20× cheaper than flagship models with acceptable quality for many production tasks' },
+          { 'Task type': 'Structured output (JSON, classification)', 'Recommended model': 'GPT-6.2 Sol or Claude Sonnet 5.5', 'Why': 'Both offer structured outputs; compare pass rates on your own schema' },
+          { 'Task type': 'Long-form writing, nuanced instructions', 'Recommended model': 'Claude Sonnet 5.5 or GPT-6.2 Sol', 'Why': 'Compare on your own prompts that carry several constraints at once' },
+          { 'Task type': 'Code generation and review', 'Recommended model': 'GPT-6.2 Sol or Claude Sonnet 5.5', 'Why': 'Run both on your codebase and programming language' },
+          { 'Task type': 'Documents over 100k tokens', 'Recommended model': 'Claude Sonnet 5.5, GPT-6.2 Sol or Gemini 4 Carbon', 'Why': 'About 1M tokens of context; OpenAI charges more above 272k input tokens' },
+          { 'Task type': 'High-volume cost-sensitive tasks', 'Recommended model': 'Claude Haiku 5.5 or GPT-6 Luna', 'Why': 'From $0.10 input / $0.50 output per 1M tokens, against $2 / $10' },
         ],
         tableFormat: true,
         callouts: [
-          { type: 'key-point', label: 'PromptQuorum for model comparison', text: 'PromptQuorum dispatches one prompt to all configured models simultaneously and returns all responses in one view with pass rate tracking — the fastest way for a small team to determine which model performs best on a specific task without writing per-model API comparison code.' },
+          { type: 'key-point', label: 'PromptQuorum for model comparison', text: 'PromptQuorum (our own product) sends one prompt to several configured models and shows the responses in one view with a consensus analysis. You bring your own API keys or local models, and you score pass or fail yourself.' },
         ],
       },
       governance: {
@@ -212,13 +215,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Every prompt YAML file includes a named `owner:` field (GitHub username or email address)',
-          'The owner receives a notification (GitHub/GitLab) when anyone else modifies their prompt',
+          'The owner is told when someone else changes their prompt, for example through a `CODEOWNERS` file that requests their review (availability depends on your GitHub or GitLab plan)',
           'Any change to the `template:` string must increment the version number, even minor wording changes',
           'Production prompts must pass their test set before the change is merged to main',
           'The owner is responsible for keeping the test set current when the prompt scope or success criteria change',
+          'A `status:` field (draft, review, production, deprecated) shows which prompts the application may load',
         ],
         callouts: [
-          { type: 'warning', label: 'When NOT to add formal review', text: 'Teams of 2–3 people with direct daily communication do not need pull request reviews for prompt changes. A Slack message — "Updated summarise-for-pm to v1.3.0, reason: GPT-5.6 changed how it handles bulleted list formatting" — is sufficient governance at that scale.' },
+          { type: 'warning', label: 'When NOT to add formal review', text: 'Teams of 2–3 people with direct daily communication do not need pull request reviews for prompt changes. A Slack message — "Updated summarise-for-pm to v1.3.0, reason: GPT-6.2 Sol changed how it handles bulleted list formatting" — is sufficient governance at that scale.' },
         ],
       },
       howToStart: {
@@ -226,11 +230,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Set Up Prompt Engineering in One Week: 6-Step Plan',
         content: '**The fastest path from prompt chaos to a functional team setup is six steps over five working days.** Each step has one concrete deliverable — no partial progress, no "we will finish it next sprint."',
         numberedItems: [
-          '**Day 1 — Audit and assign ownership.** List every prompt your team uses. For each, record: where it lives, who wrote it, which model it runs on. Assign one named owner to each prompt. This takes 1–2 hours and immediately exposes prompt sprawl — most teams discover they have 30–50% more prompts than they thought.',
+          '**Day 1: Audit and assign ownership.** List every prompt your team uses. For each, record where it lives, who wrote it, and which model it runs on. Assign one named owner to each prompt. The list often turns up more prompts than the team expected.',
           '**Day 2 — Create a shared prompt repository.** Create a `/prompts` folder in your existing code repository, or a dedicated new Git repo. Add a `README.md` with the required metadata fields: name, version, owner, model, template, last_tested.',
           '**Day 3 — Move your 3 most critical prompts into YAML files.** Write them with the full metadata template. Commit to the shared repo with a message like `feat(prompts): migrate summarise-for-pm to library v1.0.0`. These 3 files are your library foundation.',
           '**Day 4 — Build a 20-case test set for your most important prompt.** Ten happy-path inputs, five edge cases (unusual formatting, long inputs, missing required fields), five adversarial inputs (inputs that attempt to override prompt instructions). Define a binary pass/fail criterion for each. See [How To Evaluate Prompt Quality](/prompt-engineering/how-to-evaluate-prompt-quality) for the scoring framework.',
-          '**Day 5 — Run your test set across at least 2 models.** Use PromptQuorum or your own API calls to run the 20 cases against GPT-5.6 and Claude Sonnet 5. Record the pass rate for each model. This baseline is the most important number your team will track — every future prompt change must match or beat it.',
+          '**Day 5 — Run your test set across at least 2 models.** Use PromptQuorum or your own API calls to run the 20 cases against GPT-6.2 Sol and Claude Sonnet 5.5. Record the pass rate for each model. This baseline is the most important number your team will track — every future prompt change must match or beat it.',
           '**Week 2+ — Extend the library and add review.** Move your next 5 critical prompts to YAML files. If your team is 5 or more people, add PR reviews on the `/prompts` folder. Run the full test set in CI on every merge to main. See [Build a Prompt Library](/prompt-engineering/build-a-prompt-library) for scaling guidance beyond 20 prompts.',
         ],
         callouts: [
@@ -254,8 +258,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: 'Testing only against the model that produced the original prompt',
-            problem: 'Misses model-specific failures and breaks silently when you switch models or when the original model updates its weights',
-            fix: 'Run every production prompt against at least GPT-5.6 and Claude Sonnet 5 before deploying. Use PromptQuorum to run both simultaneously in one step.',
+            problem: 'Misses model-specific failures, which surface only when you switch models or move to a newer version',
+            fix: 'Run every production prompt against at least GPT-6.2 Sol and Claude Sonnet 5.5 before deploying. Use PromptQuorum to run both simultaneously in one step.',
           },
           {
             mistake: 'Treating versioning as optional until something breaks',
@@ -265,7 +269,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             mistake: 'Adding enterprise-grade tooling to a team of 3',
             problem: 'Overhead exceeds benefit — teams spend more time maintaining the tool stack than building features that use prompts',
-            fix: 'Start with Git + YAML. Add [prompt management platforms](/prompt-engineering/best-prompt-management-platforms) (Braintrust, PromptHub, Vellum) only when Git\'s limitations become a real constraint — typically at 10+ people or 50+ production prompts.',
+            fix: 'Start with Git + YAML. Add [prompt management platforms](/prompt-engineering/best-prompt-management-platforms) (PromptLayer, PromptHub, Langfuse) only when Git\'s limitations become a real constraint — typically at 10+ people or 50+ production prompts.',
           },
         ],
       },
@@ -284,15 +288,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Should a small team use a prompt management platform or just Git?',
-            a: 'For teams under 15 people with fewer than 50 production prompts, Git is sufficient. Prompt management platforms such as Braintrust, PromptHub, and Vellum add value when you need UI-based editing for non-technical stakeholders, automated evaluation runs in CI, or multi-environment promotion from dev to staging to production.',
+            a: 'For teams under 15 people with fewer than 50 production prompts, Git is sufficient. Prompt management platforms such as PromptLayer, PromptHub, and Langfuse add value when you need UI-based editing for non-technical stakeholders, automated evaluation runs in CI, or multi-environment promotion from dev to staging to production.',
           },
           {
             q: 'How do we prevent prompts from breaking when models update?',
-            a: 'Run your test set when you receive a model update notification from OpenAI or Anthropic. A 20-case test set takes under 60 seconds to run against both GPT-5.6 and Claude Sonnet 5 with PromptQuorum or a simple API script. Set a pass rate threshold — if the score drops below your baseline, investigate before deploying.',
+            a: 'Run your test set before you move to a new model ID and whenever a provider announces a retirement. Set a pass rate threshold: if the score drops below your baseline, investigate before deploying.',
           },
           {
             q: 'Which AI model should a small team standardize on?',
-            a: 'Do not standardize on one model. Run your most critical prompts on both GPT-5.6 and Claude Sonnet 5 and choose per task type. GPT-5.6 is more reliable for structured output such as JSON and classification. Claude Sonnet 5 handles nuanced multi-constraint instructions with fewer literal errors. Use Claude 4.5 Haiku or GPT-5.6 Luna for cost-sensitive high-volume tasks.',
+            a: 'Do not standardize on one model. Run your most critical prompts on both GPT-6.2 Sol and Claude Sonnet 5.5 and choose per task type based on your pass rates. Use Claude Haiku 5.5 or GPT-6 Luna for cost-sensitive high-volume tasks.',
           },
           {
             q: 'How many prompts do we need before a shared library is worth building?',
@@ -304,7 +308,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'How do we handle prompt engineering for non-technical team members?',
-            a: 'Use a shared Notion or Google Doc for non-technical stakeholders to draft prompt content, with a developer responsible for structuring it as a YAML file and running tests. PromptQuorum provides a no-code interface for running and comparing prompts without direct API access, making it usable by product managers and designers.',
+            a: 'Use a shared Notion or Google Doc for non-technical stakeholders to draft prompt content, with a developer responsible for structuring it as a YAML file and running tests. PromptQuorum lets product managers and designers compare model answers in an app once API keys or a local model are set up.',
+          },
+          {
+            q: 'How do we roll back a prompt change that made results worse?',
+            a: 'Revert the commit that changed the prompt with `git revert`, run the test set again, and write the reason in the commit message. Because every template change gets its own version number, you can tell which version production is running.',
+          },
+          {
+            q: 'Should prompts have a status such as draft or production?',
+            a: 'Yes, once more than one person edits them. Add a `status` field to each YAML file with draft, review, production or deprecated. The application should load only production prompts, and deprecated ones stay in Git for reference.',
           },
         ],
       },
@@ -314,9 +326,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           '[Build a Prompt Library for Your Team](/prompt-engineering/build-a-prompt-library) — metadata structure, folder organisation, and scaling governance beyond 50 prompts',
           '[How To Evaluate Prompt Quality: Metrics, Tests & Checklist](/prompt-engineering/how-to-evaluate-prompt-quality) — 20-case test set construction, binary pass/fail scoring, and LLM-as-judge rubrics',
-          '[How To Test Prompts Across Models](/prompt-engineering/how-to-test-prompts-across-models) — running the same prompt against GPT-5.6, Claude Sonnet 5, and Gemini 3.1 Pro to find the best performer per task',
-          '[Best Prompt Management Platforms (2026)](/prompt-engineering/best-prompt-management-platforms) — when you outgrow Git: Braintrust, PromptHub, and Vellum compared for growing teams',
-          '[GPT-5.6 vs Claude vs Gemini: Which Model?](/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — model selection by task type, latency, cost, and context window',
+          '[How To Test Prompts Across Models](/prompt-engineering/how-to-test-prompts-across-models) — running the same prompt against GPT-6.2 Sol, Claude Sonnet 5.5, and Gemini 4 Carbon to find the best performer per task',
+          '[Best Prompt Management Platforms (2026)](/prompt-engineering/best-prompt-management-platforms) — when you outgrow Git: PromptLayer, PromptHub, and Langfuse compared for growing teams',
+          '[GPT vs Claude vs Gemini: Which Model?](/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — model selection by task type, latency, cost, and context window',
           '[Best Prompt Engineering IDEs (2026)](/prompt-engineering/best-prompt-engineering-ides) — configuring VS Code and Cursor for YAML prompt file editing with syntax highlighting and team-shared snippets',
         ],
       },
@@ -324,9 +336,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[OpenAI API Pricing](https://openai.com/api/pricing) — GPT-5.6 and GPT-5.6 mini input/output token rates used for cost estimates in this article',
-          '[Anthropic API Pricing](https://www.anthropic.com/pricing) — Claude 4.6 Sonnet and Claude 4.5 Haiku token rates',
-          '[Google Gemini API Pricing](https://ai.google.dev/pricing) — Gemini 3.1 Pro context window and token rates',
+          '[OpenAI API Pricing](https://developers.openai.com/api/docs/pricing): GPT-6.2 Sol and GPT-6 Luna token rates used in this article',
+          '[Anthropic API Pricing](https://platform.claude.com/docs/en/about-claude/pricing): Claude Sonnet 5.5 and Claude Haiku 5.5 token rates and context window',
+          '[Google Gemini API Pricing](https://ai.google.dev/gemini-api/docs/pricing): Gemini model token rates',
           '[GitHub: InnerSource Fundamentals](https://resources.github.com/innersource/fundamentals/) — Principles of shared code ownership and governance applicable to shared prompt libraries',
           '[NIST AI Risk Management Framework (AI RMF)](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — Governance principles for AI systems in organisations of all sizes',
         ],
@@ -335,7 +347,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
   },
   de: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-10-29',
+    next_refresh_due: '2027-06-13',
     theme: 'Workflows',
     designSkin: 'hub',
     heroImage: '/images/prompt-engineering-setup-small-teams-overview-hero-de.webp',
@@ -347,17 +359,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
     intro: '**Kleine Teams, die Prompts in Slack-Threads, persönlichen Notizen und Copy-Paste-Ketten verwalten, stehen vor denselben drei Problemen: Duplikate, undokumentierte Regressionen und keine Möglichkeit zu vergleichen, welches Modell für ihre Aufgaben die beste Leistung erbringt.** Ein strukturiertes Prompt-Engineering-Setup löst alle drei Probleme mit einer gemeinsamen Bibliothek, Versionierung und einer Test-Umgebung. Diese Anleitung zeigt Ihnen, wie Sie das Setup in einer Woche aufbauen.',
     leadAnswerBlock: '**Ein Prompt-Engineering-Setup für kleine Teams benötigt vier Komponenten: eine gemeinsame Prompt-Bibliothek, Versionskontrolle, eine Test-Umgebung und klare Ownership-Regeln.** Teams von 2–15 Personen können innerhalb einer Woche vollständig einsatzbereit sein – mit kostenlosen Tools und einer Multi-Modell-Testing-Plattform.',
     publishDate: '2026-04-29',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '8 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'Kleine Entwicklungsteams (2–15 Personen), die Produkte mit LLM-APIs entwickeln',
     primaryTerm: 'Prompt-Engineering-Setup für kleine Teams',
     aboutTopics: ['Prompt-Bibliotheksverwaltung', 'Team-Prompt-Workflow', 'Multi-Modell-Prompt-Testing'],
     quickFacts: [
-      'Ein 50-Testfälle-Lauf über GPT-5.6 und Claude 4.6 Sonnet kostet bei den API-Preisen vom April 2026 unter 2 $ ($5/1M Input-Token für GPT-5.6; $3/1M für Claude 4.6 Sonnet)',
+      'Ein Lauf mit 50 Testfällen auf GPT-6.2 Sol und Claude Sonnet 5.5 kostet bei den Listenpreisen vom 13. Dezember 2026 rund 0,90 $ (je 2 $ Input und 10 $ Output pro 1 Mio. Token), bei angenommenen 2.000 Input- und 500 Output-Token pro Fall',
       'Git verwaltet den Prompt-Versionsverlauf ohne zusätzliche Werkzeuge – eine flache YAML- oder JSON-Datei in einem gemeinsamen Repo ist für Teams unter 15 Personen ausreichend',
-      'GPT-5.6 und Claude Sonnet 5 liefern bei kreativen, zusammenfassenden und mehrdeutigen Aufgaben deutlich unterschiedliche Ergebnisse – Multi-Modell-Testing ist erforderlich, um Abweichungen zu erkennen, bevor sie die Nutzer erreichen',
-      'Teams von 2–5 Personen können das vollständige Setup dieser Anleitung mit nur kostenlosen Tools umsetzen: Git, VS Code und einem gemeinsamen API-Key',
+      'GPT-6.2 Sol und Claude Sonnet 5.5 liefern bei kreativen, zusammenfassenden und mehrdeutigen Aufgaben deutlich unterschiedliche Ergebnisse – Multi-Modell-Testing ist erforderlich, um Abweichungen zu erkennen, bevor sie die Nutzer erreichen',
+      'Teams von 2–5 Personen können die Bibliothek mit Git und VS Code kostenlos aufbauen; API-Aufrufe der Modelle berechnet der jeweilige Anbieter',
     ],
     toc: [
       { label: 'Was ein Prompt-Engineering-Setup umfasst',            anchor: '#what-is-prompt-setup' },
@@ -382,7 +394,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author:    { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified:  '2026-07-13',
+      dateModified:  '2026-12-13',
       url: 'https://www.promptquorum.com/de/prompt-engineering/prompt-engineering-setup-small-teams',
       inLanguage:       'de',
       proficiencyLevel: 'Intermediate',
@@ -397,7 +409,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     sections: {
       tldrCallout: {
         callouts: [
-          { type: 'tldr', label: 'Kurzfassung', text: 'Ein Prompt-Engineering-Setup für kleine Teams benötigt vier Dinge: eine gemeinsame YAML-Prompt-Bibliothek in Git, Versionskontrolle mit semantischer Versionierung, ein 20-Testfälle-Set mit binärer Pass/Fail-Bewertung und einen benannten Owner pro Prompt. Teams von 2–4 können auf formale Reviews verzichten; Teams von 5–15 fügen PR-Reviews hinzu. Führen Sie jeden Produktions-Prompt vor dem Deployment gegen GPT-5.6 und Claude aus. Das vollständige Setup dauert eine Woche.' },
+          { type: 'tldr', label: 'Kurzfassung', text: 'Ein Prompt-Engineering-Setup für kleine Teams benötigt vier Dinge: eine gemeinsame YAML-Prompt-Bibliothek in Git, Versionskontrolle mit semantischer Versionierung, ein 20-Testfälle-Set mit binärer Pass/Fail-Bewertung und einen benannten Owner pro Prompt. Teams von 2–4 können auf formale Reviews verzichten; Teams von 5–15 fügen PR-Reviews hinzu. Führen Sie jeden Produktions-Prompt vor dem Deployment gegen GPT-6.2 Sol und Claude aus. Das vollständige Setup dauert eine Woche.' },
         ],
       },
       tldr: {
@@ -408,10 +420,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Kleine Teams benötigen 4 Komponenten: eine gemeinsame Prompt-Bibliothek, Git-Versionskontrolle, ein 20-Testfälle-Set und einen designierten Owner pro Prompt',
           'Teams von 2–4 Personen: eine flache YAML-Datei in Git ist ausreichend – kein formaler Review-Schritt erforderlich',
           'Teams von 5–15 Personen: Pull-Request-Review vor dem Mergen von Änderungen an Prompts, die in der Produktion verwendet werden',
-          'Führen Sie jeden neuen oder geänderten Prompt mindestens gegen GPT-5.6 und Claude Sonnet 5 aus, bevor Sie ihn deployen – die Modelle liefern bei mehrdeutigen und kreativen Aufgaben deutlich unterschiedliche Ergebnisse',
+          'Führen Sie jeden neuen oder geänderten Prompt mindestens gegen GPT-6.2 Sol und Claude Sonnet 5.5 aus, bevor Sie ihn deployen – die Modelle liefern bei mehrdeutigen und kreativen Aufgaben deutlich unterschiedliche Ergebnisse',
           'Das Minimum Viable Testset umfasst 20 Fälle: 10 Happy-Path, 5 Edge Cases, 5 adversarielle Inputs',
           'Weisen Sie jedem Prompt einen benannten Owner zu – ohne klare Verantwortlichkeit bleiben Regressionen unbehoben, weil jeder davon ausgeht, dass sich jemand anderes darum kümmert',
-          'PromptQuorum sendet einen Prompt gleichzeitig an mehrere Modelle und zeigt Pass-Raten nebeneinander an – ohne eigenen API-Vergleichscode',
+          'PromptQuorum (unser eigenes Produkt, kostenlose Beta) sendet einen Prompt an mehrere Modelle und zeigt die Antworten nebeneinander; ob ein Testfall besteht, bewerten Sie selbst',
         ],
       },
       whatIs: {
@@ -446,7 +458,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { 'Teamgröße': '1–2 Personen', 'Empfohlenes Setup': 'Gemeinsames YAML in Git, ein Owner pro Prompt, kein Review-Schritt', 'Vorerst überspringen': 'Test-Umgebung (hinzufügen, wenn Sie für Nutzer deployen)' },
           { 'Teamgröße': '3–5 Personen', 'Empfohlenes Setup': 'Bibliothek + Git + 20-Testfälle-Set für Top-Prompts', 'Vorerst überspringen': 'Formale PR-Reviews (Slack-Genehmigung reicht aus)' },
           { 'Teamgröße': '6–10 Personen', 'Empfohlenes Setup': 'Vollständiges Setup: Bibliothek + Versionierung + CI-Testlauf beim Merge', 'Vorerst überspringen': 'Externes Prompt-Management-Tool (Git reicht in dieser Größe)' },
-          { 'Teamgröße': '11–15 Personen', 'Empfohlenes Setup': 'Vollständiges Setup + PR-Review-Richtlinie + ein Prompt-Owner pro Produktbereich', 'Vorerst überspringen': 'Custom-Tooling (PromptQuorum verwenden)' },
+          { 'Teamgröße': '11–15 Personen', 'Empfohlenes Setup': 'Vollständiges Setup + PR-Review-Richtlinie + ein Prompt-Owner pro Produktbereich', 'Vorerst überspringen': 'Custom-Tooling (vorhandene Tools nutzen)' },
         ],
         tableFormat: true,
         callouts: [
@@ -458,13 +470,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Tool-Stack für kleines Team Prompt-Engineering',
         content: [
           '**Die meisten kleinen Teams benötigen nur drei Tools: einen Code-Editor zum Schreiben von Prompts, Git für die Versionskontrolle und eine Multi-Modell-Testing-Plattform zum Vergleichen von Ausgaben.** Alles andere ist optional, bis eine spezifische Einschränkung es notwendig macht.',
-          'Die nachstehende Tabelle listet die am häufigsten von Teams mit 2–15 Personen verwendeten Tools auf. Beginnen Sie mit den ersten drei und fügen Sie weitere nur hinzu, wenn Sie auf deren spezifische Grenzen stoßen.',
+          'Die nachstehende Tabelle listet gängige Optionen für Teams mit 2–15 Personen auf. Beginnen Sie mit den ersten drei und fügen Sie weitere nur hinzu, wenn Sie auf deren spezifische Grenzen stoßen.',
         ],
         columns: ['Tool', 'Zweck', 'Kosten', 'Geeignet für'],
         rows: [
           { 'Tool': 'Git + GitHub/GitLab', 'Zweck': 'Versionskontrolle für Prompts und Änderungshistorie', 'Kosten': 'Kostenlos', 'Geeignet für': 'Alle Teamgrößen' },
           { 'Tool': 'VS Code oder Cursor', 'Zweck': 'Schreiben, Bearbeiten und Vorschau von Prompt-YAML-Dateien', 'Kosten': 'Kostenlos', 'Geeignet für': 'Alle Teamgrößen' },
-          { 'Tool': 'PromptQuorum', 'Zweck': 'Einen Prompt gleichzeitig an GPT-5.6, Claude und Gemini senden; Pass-Raten nebeneinander vergleichen', 'Kosten': 'Kostenloser Tarif verfügbar', 'Geeignet für': 'Teams, die Prompts modellübergreifend testen' },
+          { 'Tool': 'PromptQuorum', 'Zweck': 'Einen Prompt an mehrere Modelle senden und die Antworten nebeneinander vergleichen', 'Kosten': 'Kostenlose Beta', 'Geeignet für': 'Teams, die Prompts modellübergreifend testen' },
           { 'Tool': 'Langfuse oder Phoenix', 'Zweck': 'Produktions-Prompt-Monitoring und Observability', 'Kosten': 'Kostenloser Tarif verfügbar', 'Geeignet für': 'Teams mit deployten Prompts für echte Nutzer' },
           { 'Tool': 'Notion oder Linear', 'Zweck': 'Leichtgewichtiges Prompt-Change-Tracking für nicht-technische Stakeholder', 'Kosten': 'Kostenloser Tarif verfügbar', 'Geeignet für': 'Teams, in denen auch Nicht-Entwickler Prompts verwalten' },
         ],
@@ -476,7 +488,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Verwenden Sie Notion nur als Sekundärschnittstelle für nicht-technische Teammitglieder, die keine YAML-Dateien verwenden können – die kanonische Version bleibt in Git',
         ],
         callouts: [
-          { type: 'pro-tip', label: 'Schnellster Start', text: 'Der schnellste Weg zu einem funktionalen Setup: Git-Repo + VS Code + PromptQuorum. Alle drei sind kostenlos und in unter 30 Minuten einsatzbereit. Evaluieren Sie komplexere Tooling-Lösungen erst, wenn Sie 20+ Produktions-Prompts haben und Ihre tatsächlichen Engpässe kennen.' },
+          { type: 'pro-tip', label: 'Schnellster Start', text: 'Ein kurzer Weg zu einem funktionierenden Setup: Git-Repo, VS Code und eine Möglichkeit, einen Prompt auf zwei Modellen auszuführen, etwa PromptQuorum oder ein kleines API-Skript. Prüfen Sie komplexere Werkzeuge erst, wenn Sie 20+ Produktions-Prompts haben und Ihre tatsächlichen Engpässe kennen.' },
         ],
       },
       sharedLibrary: {
@@ -485,11 +497,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Eine gemeinsame Prompt-Bibliothek ist ein Ordner mit YAML-Dateien in einem Git-Repository, wobei jede Datei einen Prompt mit seinen Metadaten, dem Template-String und dem Testset-Pfad repräsentiert.** Dieses Format ist sowohl für Entwickler als auch für nicht-technische Teammitglieder lesbar, erfordert keine zusätzlichen Tools und bietet kostenlose vollständige Versionshistorie.',
           'Der minimale Prompt-Eintrag benötigt sechs Felder: `name` (eindeutige ID), `version` (semantisch, z. B. `1.2.0`), `owner` (GitHub-Username oder E-Mail), `model` (Zielmodell), `template` (der Prompt-String mit `{{Variable}}`-Platzhaltern) und `last_tested` (ISO-Datum). Fügen Sie ein `test_set_path`-Feld hinzu, sobald Sie ein Testset für den Prompt haben.',
+          'Gliedern Sie den Ordner nach Aufgaben (etwa Support, Code-Review, Content) statt nach Modellen, denn Modelle wechseln häufiger als Aufgaben. Eine kurze Zeile `use_when` in jeder Datei sagt dem Team, wann dieser Prompt der richtige ist.',
         ],
         promptExamples: [
           {
-            bad: 'In Slack gespeichert: „Nutzt das hier: \'Fasse den folgenden Text für einen Product Manager zusammen: {{text}}\' – funktioniert gut mit GPT-5.6"',
-            good: 'name: zusammenfassung-fuer-pm\nversion: 1.2.0\nowner: hans.kuepper@unternehmen.de\nmodel: gpt-4o\ntemplate: |\n  Fasse den folgenden Text für einen Product Manager in 3–5 Stichpunkten zusammen.\n  Konzentriere dich auf erforderliche Entscheidungen, nicht auf Hintergrundinformationen.\n  Text: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/zusammenfassung-fuer-pm.json',
+            bad: 'In Slack gespeichert: „Nutzt das hier: \'Fasse den folgenden Text für einen Product Manager zusammen: {{text}}\' – funktioniert gut mit GPT-6.2 Sol"',
+            good: 'name: zusammenfassung-fuer-pm\nversion: 1.2.0\nowner: hans.kuepper@unternehmen.de\nmodel: gpt-6.2-sol\ntemplate: |\n  Fasse den folgenden Text für einen Product Manager in 3–5 Stichpunkten zusammen.\n  Konzentriere dich auf erforderliche Entscheidungen, nicht auf Hintergrundinformationen.\n  Text: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/zusammenfassung-fuer-pm.json',
             badLabel: 'Unstrukturiert (Slack-Nachricht)',
             goodLabel: 'Bibliothekseintrag (prompts/zusammenfassung-fuer-pm.yaml)',
           },
@@ -502,33 +515,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'versioning-testing',
         title: 'Versionierung und Testing von Prompts',
         content: [
-          '**Versionieren Sie Prompts mit semantischen Versionsnummern in der YAML-Datei und Git-Commits für die Historie; testen Sie mit einem 20-Testfälle-Set mit binärer Pass/Fail-Bewertung vor jedem Deployment.** Diese beiden Praktiken zusammen fangen die Mehrheit der Prompt-Regressionen ab, bevor sie die Nutzer erreichen.',
+          '**Versionieren Sie Prompts mit semantischen Versionsnummern in der YAML-Datei und Git-Commits für die Historie; testen Sie vor jedem Deployment mit einem 20-Testfälle-Set und binärer Pass/Fail-Bewertung.** Beide Praktiken zusammen helfen, Prompt-Regressionen abzufangen, bevor sie die Nutzer erreichen.',
           'Semantische Versionierung (`1.0.0 → 1.1.0 → 2.0.0`) macht die Auswirkung von Änderungen sofort lesbar: ein Minor-Bump bedeutet eine Formulierungsanpassung; ein Major-Bump bedeutet, dass das Ausgabeformat oder die Aufgabenintention sich geändert hat. Erfassen Sie den Grund im Git-Commit-Message neben der Dateiänderung.',
           'Das minimale Testset umfasst 20 Fälle. Definieren Sie für jeden Fall den Input und ein einzelnes binäres Kriterium – „Pass" bedeutet, dass die Ausgabe das Kriterium erfüllt, „Fail" bedeutet, dass sie es nicht tut. Verfolgen Sie die Pass-Rate als Ihre Prompt-Qualitätskennzahl über die Zeit.',
         ],
         callouts: [
           { type: 'key-point', label: 'Minimale Testset-Größe', text: '20 Fälle sind die Untergrenze – weniger verfehlt zu viele Edge Cases. Über 50 Fälle hinaus nehmen die marginalen Abdeckungsgewinne für die meisten kleinen Team-Produktions-Prompts ab. Starten Sie mit 20 und erweitern Sie nur, wenn Sie spezifische Fehlerkategorien identifizieren, die Sie abdecken müssen.' },
-          { type: 'pro-tip', label: 'Multi-Modell-Baseline', text: 'Führen Sie Ihr Testset vor jedem Deployment gegen GPT-5.6 und Claude Sonnet 5 aus. Modelle werden ohne Vorwarnung aktualisiert – ein Version-Bump kann Pass-Raten bei Ihren spezifischen Aufgaben still verändern. Lesen Sie [Prompts modellübergreifend testen](/de/prompt-engineering/how-to-test-prompts-across-models) für den vollständigen Vergleichs-Workflow.' },
+          { type: 'pro-tip', label: 'Multi-Modell-Baseline', text: 'Führen Sie Ihr Testset vor jedem Deployment gegen GPT-6.2 Sol und Claude Sonnet 5.5 aus, und erneut, bevor Sie auf eine neuere Modell-ID wechseln, denn die Pass-Raten bei Ihren Aufgaben können sich ändern. Den vollständigen Ablauf beschreibt [Prompts modellübergreifend testen](/de/prompt-engineering/how-to-test-prompts-across-models).' },
         ],
       },
       modelSelection: {
         id: 'model-selection',
         title: 'Auswahl von KI-Modellen für Ihre Prompts',
         content: [
-          '**Beginnen Sie für die meisten Aufgaben mit GPT-5.6 und Claude Sonnet 5 – führen Sie beide aus und vergleichen Sie Pass-Raten für Ihren spezifischen Anwendungsfall, bevor Sie sich auf ein Modell festlegen.** Das richtige Modell hängt vom Aufgabentyp ab, nicht von allgemeinen Leaderboard-Rankings.',
-          'GPT-5.6 (OpenAI) und Claude 4.6 Sonnet (Anthropic) sind die zwei am weitesten verbreiteten Frontier-Modelle für Produktions-Prompt-Engineering [Stand April 2026](/de/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model). Für Dokumente über 100k Token: Gemini 3.1 Pro hinzufügen. Für kostenempfindliche Hochvolumen-Aufgaben: Claude 4.5 Haiku oder GPT-5.6 Luna verwenden.',
+          '**Beginnen Sie für die meisten Aufgaben mit GPT-6.2 Sol und Claude Sonnet 5.5: Führen Sie beide aus und vergleichen Sie die Pass-Raten für Ihren Anwendungsfall, bevor Sie sich festlegen.** Das richtige Modell hängt vom Aufgabentyp ab, nicht von allgemeinen Leaderboards.',
+          '[GPT-6.2 Sol von OpenAI](https://developers.openai.com/api/docs/models) und [Claude Sonnet 5.5 von Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview) haben denselben Basis-Listenpreis: 2 $ Input und 10 $ Output pro 1 Mio. Token (Stand 13. Dezember 2026). Als weitere Option für langen Kontext nehmen Sie Gemini 4 Carbon hinzu. Für kostensensible Aufgaben mit hohem Volumen eignen sich Claude Haiku 5.5 oder GPT-6 Luna. Siehe [welches Modell passt](/de/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model).',
         ],
         columns: ['Aufgabentyp', 'Empfohlenes Modell', 'Begründung'],
         rows: [
-          { 'Aufgabentyp': 'Strukturierte Ausgabe (JSON, Klassifikation)', 'Empfohlenes Modell': 'GPT-5.6', 'Begründung': 'Zuverlässiger JSON-Modus, konsistente Befolgung von Anweisungen für eingeschränkte Ausgabeformate' },
-          { 'Aufgabentyp': 'Langtextgenerierung, nuancierte Anweisungen', 'Empfohlenes Modell': 'Claude Sonnet 5', 'Begründung': 'Verarbeitet Mehrfachbedingungen mit weniger wörtlichen Auslegungsfehlern' },
-          { 'Aufgabentyp': 'Code-Generierung und Review', 'Empfohlenes Modell': 'GPT-5.6 oder Claude Sonnet 5', 'Begründung': 'Beide leistungsstark – führen Sie beide aus und vergleichen Sie für Ihre spezifische Codebasis und Sprache' },
-          { 'Aufgabentyp': 'Dokumente über 100k Token', 'Empfohlenes Modell': 'Gemini 3.1 Pro', 'Begründung': '1M-Token-Kontextfenster; GPT-5.6 und Claude Sonnet 5 sind beide auf 200k Token begrenzt' },
-          { 'Aufgabentyp': 'Hochvolumen kostenempfindliche Aufgaben', 'Empfohlenes Modell': 'Claude 4.5 Haiku oder GPT-5.6 Luna', 'Begründung': 'Beide sind 10–20× günstiger als Flagship-Modelle bei akzeptabler Qualität für viele Produktionsaufgaben' },
+          { 'Aufgabentyp': 'Strukturierte Ausgabe (JSON, Klassifikation)', 'Empfohlenes Modell': 'GPT-6.2 Sol oder Claude Sonnet 5.5', 'Begründung': 'Beide bieten strukturierte Ausgaben; Pass-Raten am eigenen Schema vergleichen' },
+          { 'Aufgabentyp': 'Langtextgenerierung, nuancierte Anweisungen', 'Empfohlenes Modell': 'Claude Sonnet 5.5 oder GPT-6.2 Sol', 'Begründung': 'An eigenen Prompts mit mehreren gleichzeitigen Vorgaben vergleichen' },
+          { 'Aufgabentyp': 'Code-Generierung und Review', 'Empfohlenes Modell': 'GPT-6.2 Sol oder Claude Sonnet 5.5', 'Begründung': 'Beide an Ihrer Codebasis und Programmiersprache testen' },
+          { 'Aufgabentyp': 'Dokumente über 100k Token', 'Empfohlenes Modell': 'Claude Sonnet 5.5, GPT-6.2 Sol oder Gemini 4 Carbon', 'Begründung': 'Rund 1 Mio. Token Kontext; OpenAI berechnet ab 272k Input-Token mehr' },
+          { 'Aufgabentyp': 'Hochvolumen kostenempfindliche Aufgaben', 'Empfohlenes Modell': 'Claude Haiku 5.5 oder GPT-6 Luna', 'Begründung': 'Ab 0,10 $ Input / 0,50 $ Output je 1 Mio. Token statt 2 $ / 10 $' },
         ],
         tableFormat: true,
         callouts: [
-          { type: 'key-point', label: 'PromptQuorum für Modellvergleich', text: 'PromptQuorum sendet einen Prompt gleichzeitig an alle konfigurierten Modelle und gibt alle Antworten in einer Ansicht mit Pass-Rate-Tracking zurück – der schnellste Weg für ein kleines Team, herauszufinden, welches Modell bei einer bestimmten Aufgabe am besten abschneidet, ohne eigenen API-Vergleichscode pro Modell zu schreiben.' },
+          { type: 'key-point', label: 'PromptQuorum für Modellvergleich', text: 'PromptQuorum (unser eigenes Produkt) sendet einen Prompt an mehrere konfigurierte Modelle und zeigt die Antworten mit einer Konsensanalyse in einer Ansicht. Sie bringen eigene API-Schlüssel oder lokale Modelle mit und bewerten Pass oder Fail selbst.' },
         ],
       },
       governance: {
@@ -540,13 +553,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Jede Prompt-YAML-Datei enthält ein benanntes `owner:`-Feld (GitHub-Username oder E-Mail-Adresse)',
-          'Der Owner erhält eine Benachrichtigung (GitHub/GitLab), wenn jemand anderes seinen Prompt ändert',
+          'Der Owner erfährt, wenn jemand anderes seinen Prompt ändert, zum Beispiel über eine `CODEOWNERS`-Datei, die sein Review anfordert (Verfügbarkeit je nach GitHub- oder GitLab-Tarif)',
           'Jede Änderung am `template:`-String muss die Versionsnummer erhöhen, auch bei kleinen Formulierungsänderungen',
           'Produktions-Prompts müssen ihr Testset bestehen, bevor die Änderung in main gemergt wird',
           'Der Owner ist dafür verantwortlich, das Testset aktuell zu halten, wenn sich Scope oder Erfolgskriterien des Prompts ändern',
+          'Ein Feld `status:` (draft, review, production, deprecated) zeigt, welche Prompts die Anwendung laden darf',
         ],
         callouts: [
-          { type: 'warning', label: 'Wann Sie KEINEN formalen Review brauchen', text: 'Teams von 2–3 Personen mit direkter täglicher Kommunikation benötigen keine Pull-Request-Reviews für Prompt-Änderungen. Eine Slack-Nachricht – „summarise-for-pm auf v1.3.0 aktualisiert, Grund: GPT-5.6 hat die Behandlung von Aufzählungslisten geändert" – ist bei dieser Größe ausreichende Governance.' },
+          { type: 'warning', label: 'Wann Sie KEINEN formalen Review brauchen', text: 'Teams von 2–3 Personen mit direkter täglicher Kommunikation benötigen keine Pull-Request-Reviews für Prompt-Änderungen. Eine Slack-Nachricht – „summarise-for-pm auf v1.3.0 aktualisiert, Grund: GPT-6.2 Sol hat die Behandlung von Aufzählungslisten geändert" – ist bei dieser Größe ausreichende Governance.' },
         ],
       },
       howToStart: {
@@ -554,11 +568,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Einwöchiger Setup-Plan',
         content: '**Der schnellste Weg vom Prompt-Chaos zu einem funktionalen Team-Setup sind sechs Schritte über fünf Arbeitstage.** Jeder Schritt hat ein konkretes Ergebnis – kein Teilerfolg, kein „wir beenden das im nächsten Sprint".',
         numberedItems: [
-          '**Tag 1 — Audit und Ownership-Zuweisung.** Listen Sie alle Prompts auf, die Ihr Team verwendet. Erfassen Sie für jeden: wo er gespeichert ist, wer ihn geschrieben hat, auf welchem Modell er läuft. Weisen Sie jedem Prompt einen benannten Owner zu. Das dauert 1–2 Stunden und deckt sofort Prompt-Wildwuchs auf – die meisten Teams entdecken 30–50 % mehr Prompts als gedacht.',
+          '**Tag 1: Audit und Ownership-Zuweisung.** Listen Sie alle Prompts auf, die Ihr Team verwendet. Erfassen Sie für jeden, wo er liegt, wer ihn geschrieben hat und auf welchem Modell er läuft. Weisen Sie jedem Prompt einen benannten Owner zu. Oft tauchen dabei mehr Prompts auf, als das Team erwartet hat.',
           '**Tag 2 — Gemeinsames Prompt-Repository erstellen.** Erstellen Sie einen `/prompts`-Ordner in Ihrem bestehenden Code-Repository oder einem neuen dedizierten Git-Repo. Fügen Sie eine `README.md` mit den erforderlichen Metadatenfeldern hinzu: Name, Version, Owner, Modell, Template, last_tested.',
           '**Tag 3 — Die 3 wichtigsten Prompts in YAML-Dateien migrieren.** Schreiben Sie sie mit dem vollständigen Metadaten-Template. Committen Sie ins gemeinsame Repo mit einer Nachricht wie `feat(prompts): migrate zusammenfassung-fuer-pm zur Bibliothek v1.0.0`. Diese 3 Dateien sind das Fundament Ihrer Bibliothek.',
           '**Tag 4 — Ein 20-Testfälle-Set für Ihren wichtigsten Prompt erstellen.** Zehn Happy-Path-Inputs, fünf Edge Cases (ungewöhnliche Formatierung, lange Inputs, fehlende Pflichtfelder), fünf adversarielle Inputs (Inputs, die Prompt-Anweisungen zu überschreiben versuchen). Definieren Sie ein binäres Pass/Fail-Kriterium für jeden Fall. Lesen Sie [Prompt-Qualität evaluieren](/de/prompt-engineering/how-to-evaluate-prompt-quality) für das Bewertungs-Framework.',
-          '**Tag 5 — Testset über mindestens 2 Modelle ausführen.** Verwenden Sie PromptQuorum oder eigene API-Aufrufe, um die 20 Fälle gegen GPT-5.6 und Claude Sonnet 5 auszuführen. Erfassen Sie die Pass-Rate für jedes Modell. Diese Baseline ist die wichtigste Zahl, die Ihr Team verfolgen wird – jede zukünftige Prompt-Änderung muss sie erreichen oder übertreffen.',
+          '**Tag 5 — Testset über mindestens 2 Modelle ausführen.** Verwenden Sie PromptQuorum oder eigene API-Aufrufe, um die 20 Fälle gegen GPT-6.2 Sol und Claude Sonnet 5.5 auszuführen. Erfassen Sie die Pass-Rate für jedes Modell. Diese Baseline ist die wichtigste Zahl, die Ihr Team verfolgen wird – jede zukünftige Prompt-Änderung muss sie erreichen oder übertreffen.',
           '**Woche 2+ — Bibliothek erweitern und Review hinzufügen.** Migrieren Sie Ihre nächsten 5 kritischen Prompts in YAML-Dateien. Wenn Ihr Team 5 oder mehr Personen hat, fügen Sie PR-Reviews für den `/prompts`-Ordner hinzu. Führen Sie das vollständige Testset im CI bei jedem Merge in main aus. Lesen Sie [Prompt-Bibliothek aufbauen](/de/prompt-engineering/build-a-prompt-library) für Skalierungs-Guidance über 20 Prompts hinaus.',
         ],
         callouts: [
@@ -582,8 +596,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: 'Nur gegen das Modell testen, das den ursprünglichen Prompt produziert hat',
-            problem: 'Verpasst modellspezifische Fehler und bricht still, wenn das Modell gewechselt wird oder das ursprüngliche Modell seine Gewichte aktualisiert',
-            fix: 'Jeden Produktions-Prompt vor dem Deployment mindestens gegen GPT-5.6 und Claude Sonnet 5 ausführen. PromptQuorum nutzen, um beide gleichzeitig in einem Schritt auszuführen.',
+            problem: 'Modellspezifische Fehler bleiben unentdeckt und zeigen sich erst beim Modellwechsel oder beim Umstieg auf eine neuere Version',
+            fix: 'Jeden Produktions-Prompt vor dem Deployment mindestens gegen GPT-6.2 Sol und Claude Sonnet 5.5 ausführen. PromptQuorum nutzen, um beide gleichzeitig in einem Schritt auszuführen.',
           },
           {
             mistake: 'Versionierung als optional behandeln, bis etwas bricht',
@@ -593,7 +607,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             mistake: 'Enterprise-Grade-Tooling für ein 3-Personen-Team einführen',
             problem: 'Overhead übersteigt den Nutzen – Teams verbringen mehr Zeit damit, den Tool-Stack zu warten, als Features zu entwickeln, die Prompts verwenden',
-            fix: 'Mit Git + YAML beginnen. [Prompt-Management-Plattformen](/de/prompt-engineering/best-prompt-management-platforms) (Braintrust, PromptHub, Vellum) erst hinzufügen, wenn die Grenzen von Git zu einer echten Einschränkung werden – typischerweise ab 10+ Personen oder 50+ Produktions-Prompts.',
+            fix: 'Mit Git + YAML beginnen. [Prompt-Management-Plattformen](/de/prompt-engineering/best-prompt-management-platforms) (PromptLayer, PromptHub, Langfuse) erst hinzufügen, wenn die Grenzen von Git zu einer echten Einschränkung werden – typischerweise ab 10+ Personen oder 50+ Produktions-Prompts.',
           },
         ],
       },
@@ -601,9 +615,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'dach-kontext',
         title: 'Im DACH-Kontext: DSGVO und BSI-Anforderungen',
         content: [
-          '**Unternehmen in Deutschland, Österreich und der Schweiz (DACH) müssen beim Einsatz externer LLM-APIs Datenschutz- und Sicherheitsanforderungen berücksichtigen, die über allgemeine Softwareentwicklungspraktiken hinausgehen.** Das in dieser Anleitung beschriebene YAML-Bibliothek- und Git-Setup ist kompatibel mit diesen Anforderungen – erfordert jedoch einige spezifische Ergänzungen.',
-          'Nach **DSGVO Art. 28** gilt jeder externe API-Anbieter (OpenAI, Anthropic, Google), dem personenbezogene Daten übermittelt werden, als Auftragsverarbeiter. Sie sind verpflichtet, vor der Übermittlung einen **Auftragsverarbeitungsvertrag (AVV)** abzuschließen. OpenAI und Anthropic bieten standardisierte AVV-Formulare an, die über ihre Entwicklerportale zugänglich sind. Verarbeiten Sie keine personenbezogenen Daten über API-Prompts, ohne den AVV abgeschlossen zu haben.',
-          'Das **BSI-Grundschutz-Kompendium** (insbesondere Baustein CON.11 – Datenschutz und SYS.1.1 – Allgemeiner Server) empfiehlt für Daten mit hohem Schutzbedarf – etwa Mandantendaten bei Rechtsanwälten, Patientendaten im Gesundheitswesen oder Finanzdaten – lokal betriebene Modelle als bevorzugte Option. In der Praxis bedeutet das: Für sensible Aufgaben lokale Modelle wie Llama 3.3 oder Mistral über Ollama einsetzen und nur für Aufgaben ohne Personenbezug externe API-Modelle verwenden. Die Prompt-YAML-Dateien können ein optionales `data_classification:`-Feld enthalten (`public`, `internal`, `confidential`), um klar zu kennzeichnen, welche Prompts mit externen Modellen kompatibel sind.',
+          '**Unternehmen in Deutschland, Österreich und der Schweiz (DACH) müssen beim Einsatz externer LLM-APIs Datenschutz- und Sicherheitsanforderungen berücksichtigen, die über allgemeine Softwareentwicklungspraktiken hinausgehen.** Das in dieser Anleitung beschriebene Setup aus YAML-Bibliothek und Git erfüllt diese Anforderungen nicht von selbst; dafür sind einige Ergänzungen und eine Prüfung im Einzelfall nötig.',
+          'Ein externer API-Anbieter (OpenAI, Anthropic, Google), der in Ihrem Auftrag personenbezogene Daten verarbeitet, ist in der Regel Auftragsverarbeiter. Dann verlangt **DSGVO Art. 28** vor der Übermittlung einen **Auftragsverarbeitungsvertrag (AVV)**. Prüfen Sie die AVV-Bedingungen des jeweiligen Anbieters und übermitteln Sie keine personenbezogenen Daten in Prompts, solange diese Grundlage fehlt.',
+          'Unternehmen, die nach dem **BSI IT-Grundschutz** arbeiten, sollten Prompts mit hohem Schutzbedarf (etwa Mandanten-, Patienten- oder Finanzdaten) in ihre Schutzbedarfsfeststellung einbeziehen. Eine Option ist, sensible Aufgaben mit offenen Modellen (z. B. von Mistral oder Qwen) lokal über Ollama auszuführen und externe APIs nur für Aufgaben ohne Personenbezug zu nutzen. Ein optionales Feld `data_classification:` (`public`, `internal`, `confidential`) in der Prompt-YAML-Datei kennzeichnet, welche Prompts an externe Modelle gehen dürfen. Dies ist keine Rechtsberatung.',
         ],
       },
       faqSection: {
@@ -621,15 +635,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Sollte ein kleines Team eine Prompt-Management-Plattform oder nur Git verwenden?',
-            a: 'Für Teams unter 15 Personen mit weniger als 50 Produktions-Prompts ist Git ausreichend. Prompt-Management-Plattformen wie Braintrust, PromptHub und Vellum bieten Mehrwert, wenn Sie UI-basiertes Editieren für nicht-technische Stakeholder, automatisierte Evaluation-Läufe im CI oder Multi-Environment-Promotion von Dev über Staging bis Produktion benötigen.',
+            a: 'Für Teams unter 15 Personen mit weniger als 50 Produktions-Prompts ist Git ausreichend. Prompt-Management-Plattformen wie PromptLayer, PromptHub und Langfuse bieten Mehrwert, wenn Sie UI-basiertes Editieren für nicht-technische Stakeholder, automatisierte Evaluation-Läufe im CI oder Multi-Environment-Promotion von Dev über Staging bis Produktion benötigen.',
           },
           {
             q: 'Wie verhindern wir, dass Prompts bei Modell-Updates brechen?',
-            a: 'Führen Sie Ihr Testset aus, wenn Sie eine Modell-Update-Benachrichtigung von OpenAI oder Anthropic erhalten. Ein 20-Testfälle-Set läuft in unter 60 Sekunden gegen GPT-5.6 und Claude Sonnet 5 mit PromptQuorum oder einem einfachen API-Skript. Legen Sie einen Pass-Rate-Schwellenwert fest – fällt das Ergebnis unter Ihre Baseline, untersuchen Sie dies vor dem Deployment.',
+            a: 'Führen Sie Ihr Testset aus, bevor Sie auf eine neue Modell-ID wechseln und sobald ein Anbieter eine Abschaltung ankündigt. Legen Sie einen Schwellenwert für die Pass-Rate fest: Fällt das Ergebnis unter Ihre Baseline, prüfen Sie das vor dem Deployment.',
           },
           {
             q: 'Auf welches KI-Modell sollte sich ein kleines Team standardisieren?',
-            a: 'Standardisieren Sie sich nicht auf ein Modell. Führen Sie Ihre wichtigsten Prompts auf GPT-5.6 und Claude Sonnet 5 aus und wählen Sie nach Aufgabentyp. GPT-5.6 ist zuverlässiger für strukturierte Ausgaben wie JSON und Klassifikation. Claude Sonnet 5 verarbeitet nuancierte Mehrfachbedingungen mit weniger wörtlichen Auslegungsfehlern. Verwenden Sie Claude 4.5 Haiku oder GPT-5.6 Luna für kostenempfindliche Hochvolumen-Aufgaben.',
+            a: 'Legen Sie sich nicht auf ein Modell fest. Führen Sie Ihre wichtigsten Prompts auf GPT-6.2 Sol und Claude Sonnet 5.5 aus und wählen Sie je Aufgabentyp nach Ihren Pass-Raten. Für kostensensible Aufgaben mit hohem Volumen nutzen Sie Claude Haiku 5.5 oder GPT-6 Luna.',
           },
           {
             q: 'Wie viele Prompts brauchen wir, bevor sich eine gemeinsame Bibliothek lohnt?',
@@ -641,15 +655,23 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Wie handhaben wir Prompt-Engineering für nicht-technische Teammitglieder?',
-            a: 'Nutzen Sie ein gemeinsames Notion- oder Google-Dokument für nicht-technische Stakeholder, um Prompt-Inhalte zu entwerfen. Ein Entwickler ist dann verantwortlich für die Strukturierung als YAML-Datei und das Ausführen der Tests. PromptQuorum bietet eine No-Code-Oberfläche zum Ausführen und Vergleichen von Prompts ohne direkten API-Zugang – nutzbar für Product Manager und Designer.',
+            a: 'Nicht-technische Beteiligte entwerfen Prompt-Inhalte in einem gemeinsamen Notion- oder Google-Dokument; ein Entwickler überführt sie in YAML und führt die Tests aus. Mit PromptQuorum können Product Manager und Designer Modellantworten in einer App vergleichen, sobald API-Schlüssel oder ein lokales Modell eingerichtet sind.',
           },
           {
             q: 'Müssen wir bei der Verwendung von KI-Sprachmodellen die DSGVO beachten?',
-            a: 'Ja. Wenn Sie personenbezogene Daten an externe API-Anbieter (OpenAI, Anthropic) übermitteln, sind Sie nach DSGVO Art. 28 verpflichtet, einen Auftragsverarbeitungsvertrag (AVV) abzuschließen. OpenAI und Anthropic bieten beide standardmäßige AVV-Vereinbarungen an. Für Daten, die nicht das Unternehmen verlassen dürfen, empfehlen BSI-Grundschutz-Kataloge den Einsatz lokal betriebener Modelle.',
+            a: 'In der Regel ja: Wenn Sie personenbezogene Daten an externe API-Anbieter (OpenAI, Anthropic, Google) übermitteln und diese sie in Ihrem Auftrag verarbeiten, verlangt DSGVO Art. 28 einen Auftragsverarbeitungsvertrag (AVV). Für Daten, die das Unternehmen nicht verlassen dürfen, kommt der Betrieb lokaler Modelle in Betracht. Klären Sie den Einzelfall mit Ihrer Datenschutzberatung.',
           },
           {
             q: 'Ist dieses Prompt-Engineering-Setup für den deutschen Mittelstand geeignet?',
-            a: 'Ja. Das Setup basiert auf Git und YAML – beide sind in DACH-Unternehmen etablierte Werkzeuge. Mittelständische Unternehmen mit bestehenden BSI-Grundschutz-Zertifizierungen können das Setup direkt integrieren: Prompt-YAML-Dateien werden wie Code behandelt und fallen unter dieselben Zugriffs- und Versionierungsrichtlinien. Für Unternehmen mit strengen Datenschutzanforderungen empfiehlt sich die Kombination mit lokalen Modellen (Llama 3.3, Mistral) für sensible Verarbeitungsaufgaben.',
+            a: 'Das Setup basiert auf Git und YAML und lässt sich damit in bestehende Entwicklungsprozesse einfügen: Prompt-Dateien werden wie Code behandelt und können unter dieselben Zugriffs- und Versionierungsregeln fallen. Bei strengen Datenschutzanforderungen lässt es sich mit lokal betriebenen offenen Modellen (etwa von Mistral oder Qwen) für sensible Aufgaben kombinieren.',
+          },
+          {
+            q: 'Wie machen wir eine Prompt-Änderung rückgängig, die die Ergebnisse verschlechtert hat?',
+            a: 'Setzen Sie den betreffenden Commit mit `git revert` zurück, führen Sie das Testset erneut aus und halten Sie den Grund in der Commit-Message fest. Weil jede Template-Änderung eine eigene Versionsnummer erhält, ist erkennbar, welche Version in Produktion läuft.',
+          },
+          {
+            q: 'Sollten Prompts einen Status wie Entwurf oder Produktion haben?',
+            a: 'Ja, sobald mehr als eine Person sie bearbeitet. Ergänzen Sie in jeder YAML-Datei ein Feld `status` mit draft, review, production oder deprecated. Die Anwendung lädt nur Produktions-Prompts; veraltete bleiben zum Nachschlagen in Git.',
           },
         ],
       },
@@ -659,9 +681,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           '[Prompt-Bibliothek für Ihr Team aufbauen](/de/prompt-engineering/build-a-prompt-library) — Metadatenstruktur, Ordnerorganisation und Skalierungs-Governance über 50 Prompts hinaus',
           '[Prompt-Qualität evaluieren: Metriken, Tests & Checkliste](/de/prompt-engineering/how-to-evaluate-prompt-quality) — Aufbau eines 20-Testfälle-Sets, binäre Pass/Fail-Bewertung und LLM-as-Judge-Rubrics',
-          '[Prompts modellübergreifend testen](/de/prompt-engineering/how-to-test-prompts-across-models) — denselben Prompt gegen GPT-5.6, Claude Sonnet 5 und Gemini 3.1 Pro ausführen, um den besten Performer pro Aufgabe zu finden',
-          '[Beste Prompt-Management-Plattformen (2026)](/de/prompt-engineering/best-prompt-management-platforms) — wenn Sie über Git hinauswachsen: Braintrust, PromptHub und Vellum für wachsende Teams verglichen',
-          '[GPT-5.6 vs. Claude vs. Gemini: Welches Modell?](/de/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — Modellauswahl nach Aufgabentyp, Latenz, Kosten und Kontextfenster',
+          '[Prompts modellübergreifend testen](/de/prompt-engineering/how-to-test-prompts-across-models) — denselben Prompt gegen GPT-6.2 Sol, Claude Sonnet 5.5 und Gemini 4 Carbon ausführen, um den besten Performer pro Aufgabe zu finden',
+          '[Beste Prompt-Management-Plattformen (2026)](/de/prompt-engineering/best-prompt-management-platforms) — wenn Sie über Git hinauswachsen: PromptLayer, PromptHub und Langfuse für wachsende Teams verglichen',
+          '[GPT vs. Claude vs. Gemini: Welches Modell?](/de/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — Modellauswahl nach Aufgabentyp, Latenz, Kosten und Kontextfenster',
           '[Beste Prompt-Engineering-IDEs (2026)](/de/prompt-engineering/best-prompt-engineering-ides) — VS Code und Cursor für die YAML-Prompt-Dateibearbeitung mit Syntax-Highlighting und team-geteilten Snippets konfigurieren',
         ],
       },
@@ -669,9 +691,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[OpenAI API-Preise](https://openai.com/api/pricing) — GPT-5.6 und GPT-5.6 mini Input/Output-Token-Raten für Kostenschätzungen in diesem Artikel',
-          '[Anthropic API-Preise](https://www.anthropic.com/pricing) — Claude 4.6 Sonnet und Claude 4.5 Haiku Token-Raten',
-          '[Google Gemini API-Preise](https://ai.google.dev/pricing) — Gemini 3.1 Pro Kontextfenster und Token-Raten',
+          '[OpenAI API-Preise](https://developers.openai.com/api/docs/pricing): Token-Preise für GPT-6.2 Sol und GPT-6 Luna in diesem Artikel',
+          '[Anthropic API-Preise](https://platform.claude.com/docs/en/about-claude/pricing): Token-Preise und Kontextfenster von Claude Sonnet 5.5 und Claude Haiku 5.5',
+          '[Google Gemini API-Preise](https://ai.google.dev/gemini-api/docs/pricing): Token-Preise der Gemini-Modelle',
           '[GitHub: InnerSource Fundamentals](https://resources.github.com/innersource/fundamentals/) — Prinzipien gemeinsamer Code-Ownership und Governance, anwendbar auf gemeinsame Prompt-Bibliotheken',
           '[NIST AI Risk Management Framework (AI RMF)](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — Governance-Prinzipien für KI-Systeme in Organisationen aller Größen',
         ],
@@ -681,7 +703,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
   es: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-10-29',
+    next_refresh_due: '2027-06-13',
     theme: 'Workflows',
     designSkin: 'hub',
     heroImage: '/images/prompt-engineering-setup-small-teams-overview-hero-es.webp',
@@ -693,17 +715,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
     intro: '**Los equipos pequeños que gestionan prompts en hilos de Slack, blocs de notas personales y cadenas de copiar y pegar se enfrentan a los mismos tres problemas: trabajo duplicado, regresiones no documentadas y ninguna forma de comparar qué modelo rinde mejor en sus tareas.** Una configuración estructurada de prompt engineering resuelve los tres con una biblioteca compartida, versionado y un arnés de prueba. Esta guía muestra cómo construirlo en una semana.',
     leadAnswerBlock: '**Una configuración de prompt engineering para equipos pequeños necesita cuatro cosas: una biblioteca de prompts compartida, control de versiones, un arnés de prueba y reglas claras de propiedad.** Los equipos de 2–15 pueden estar completamente operativos en una semana usando herramientas gratuitas y una plataforma de pruebas multi-modelo.',
     publishDate: '2026-04-29',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '8 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Equipos de desarrollo pequeños (2–15 personas) que construyen productos con APIs LLM',
     primaryTerm: 'configuración de prompt engineering para equipos pequeños',
     aboutTopics: ['Gestión de biblioteca de prompts', 'Flujo de trabajo de prompts de equipo', 'Pruebas de prompts multi-modelo'],
     quickFacts: [
-      'Una ejecución de 50 casos de prueba en GPT-5.6 y Claude 4.6 Sonnet cuesta menos de $2 a los precios de API de abril de 2026 ($5/1M tokens de entrada para GPT-5.6; $3/1M para Claude 4.6 Sonnet)',
+      'Una ejecución de 50 casos en GPT-6.2 Sol y Claude Sonnet 5.5 cuesta unos 0,90 US$ a precios de lista del 13 de diciembre de 2026 (2 US$ de entrada y 10 US$ de salida por 1M de tokens en ambos), suponiendo 2.000 tokens de entrada y 500 de salida por caso',
       'Git maneja el historial de versiones de prompts sin herramientas adicionales — un archivo YAML o JSON plano en un repositorio compartido es suficiente para equipos de menos de 15 personas',
-      'GPT-5.6 y Claude Sonnet 5 producen salidas significativamente diferentes en tareas creativas, de resumen e instrucciones ambiguas — las pruebas multi-modelo son necesarias para detectar divergencias antes de que lleguen a los usuarios',
-      'Los equipos de 2–5 pueden implementar la configuración completa de esta guía usando solo herramientas gratuitas: Git, VS Code y una clave API compartida',
+      'GPT-6.2 Sol y Claude Sonnet 5.5 producen salidas significativamente diferentes en tareas creativas, de resumen e instrucciones ambiguas — las pruebas multi-modelo son necesarias para detectar divergencias antes de que lleguen a los usuarios',
+      'Los equipos de 2–5 personas pueden montar la biblioteca con Git y VS Code sin coste; las llamadas a la API de los modelos las factura cada proveedor',
     ],
     toc: [
       { label: 'Puntos clave',                                          anchor: '#key-takeaways' },
@@ -712,7 +734,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: 'Los equipos pequeños necesitan 3 herramientas principales: Git, VS Code y PromptQuorum', anchor: '#tool-stack' },
       { label: 'Inicia una biblioteca de prompts compartida con archivos YAML en Git', anchor: '#shared-library' },
       { label: 'Versiona los prompts semánticamente y prueba en 2 modelos', anchor: '#versioning-testing' },
-      { label: 'Elige GPT-5.6 para salida estructurada, Claude Sonnet 5 para matices', anchor: '#model-selection' },
+      { label: 'Elige el modelo por tarea probando dos en paralelo', anchor: '#model-selection' },
       { label: 'Asigna un propietario nombrado a cada prompt',           anchor: '#governance' },
       { label: 'Configura el prompt engineering en una semana: plan de 6 pasos', anchor: '#how-to-start' },
       { label: '5 errores comunes de prompt engineering en equipos pequeños', anchor: '#common-mistakes' },
@@ -728,7 +750,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author:    { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified:  '2026-07-13',
+      dateModified:  '2026-12-13',
       url: 'https://www.promptquorum.com/es/prompt-engineering/prompt-engineering-setup-small-teams',
       inLanguage:       'es',
       proficiencyLevel: 'Intermediate',
@@ -743,7 +765,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     sections: {
       tldrCallout: {
         callouts: [
-          { type: 'tldr', label: 'TL;DR', text: 'Una configuración de prompt engineering para equipos pequeños necesita cuatro cosas: una biblioteca de prompts YAML compartida en Git, control de versiones con versionado semántico, un conjunto de 20 casos de prueba con puntuación binaria aprobado/fallido y un propietario nombrado por prompt. Los equipos de 2–4 pueden omitir la revisión formal; los equipos de 5–15 añaden revisiones PR. Ejecuta cada prompt de producción en GPT-5.6 y Claude antes de desplegar. La configuración completa tarda una semana.' },
+          { type: 'tldr', label: 'TL;DR', text: 'Una configuración de prompt engineering para equipos pequeños necesita cuatro cosas: una biblioteca de prompts YAML compartida en Git, control de versiones con versionado semántico, un conjunto de 20 casos de prueba con puntuación binaria aprobado/fallido y un propietario nombrado por prompt. Los equipos de 2–4 pueden omitir la revisión formal; los equipos de 5–15 añaden revisiones PR. Ejecuta cada prompt de producción en GPT-6.2 Sol y Claude antes de desplegar. La configuración completa tarda una semana.' },
         ],
       },
       tldr: {
@@ -754,10 +776,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Los equipos pequeños necesitan 4 componentes: una biblioteca de prompts compartida, control de versiones Git, un conjunto de 20 casos de prueba y un propietario designado por prompt',
           'Equipos de 2–4 personas: un archivo YAML plano en Git es suficiente — no se necesita paso de revisión formal',
           'Equipos de 5–15 personas: añade un paso de revisión por pull request antes de hacer merge de cambios a prompts usados en producción',
-          'Ejecuta cada prompt nuevo o modificado en al menos GPT-5.6 y Claude Sonnet 5 antes de desplegar — los modelos producen salidas significativamente diferentes en tareas ambiguas y creativas',
+          'Ejecuta cada prompt nuevo o modificado en al menos GPT-6.2 Sol y Claude Sonnet 5.5 antes de desplegar — los modelos producen salidas significativamente diferentes en tareas ambiguas y creativas',
           'El conjunto de pruebas mínimo viable es de 20 casos: 10 de ruta feliz, 5 casos límite, 5 entradas adversariales',
           'Designa un propietario nombrado por prompt — sin propiedad clara, las regresiones quedan sin corregir porque todos asumen que alguien más se encargará',
-          'PromptQuorum despacha un prompt a múltiples modelos simultáneamente y muestra las tasas de aprobación en paralelo, eliminando la necesidad de escribir código de comparación de API por modelo',
+          'PromptQuorum (producto nuestro, beta gratuita) envía un prompt a varios modelos y muestra las respuestas en paralelo; tú puntúas si cada caso de prueba pasa o no',
         ],
       },
       whatIs: {
@@ -792,7 +814,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { 'Tamaño del equipo': '1–2 personas', 'Configuración recomendada': 'YAML compartido en Git, un propietario por prompt, sin paso de revisión', 'Omitir por ahora': 'Arnés de prueba (añadir cuando despliegues para usuarios)' },
           { 'Tamaño del equipo': '3–5 personas', 'Configuración recomendada': 'Biblioteca + Git + conjunto de 20 casos de prueba para los prompts principales', 'Omitir por ahora': 'Revisiones PR formales (la aprobación por Slack es suficiente)' },
           { 'Tamaño del equipo': '6–10 personas', 'Configuración recomendada': 'Configuración completa: biblioteca + versionado + ejecución de prueba CI al hacer merge', 'Omitir por ahora': 'Herramienta externa de gestión de prompts (Git es suficiente en este tamaño)' },
-          { 'Tamaño del equipo': '11–15 personas', 'Configuración recomendada': 'Configuración completa + política de revisión PR + un propietario de prompt por área de producto', 'Omitir por ahora': 'Herramientas personalizadas (usa PromptQuorum en su lugar)' },
+          { 'Tamaño del equipo': '11–15 personas', 'Configuración recomendada': 'Configuración completa + política de revisión PR + un propietario de prompt por área de producto', 'Omitir por ahora': 'Herramientas personalizadas (usa herramientas existentes)' },
         ],
         tableFormat: true,
         callouts: [
@@ -804,13 +826,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Los equipos pequeños necesitan 3 herramientas principales: Git, VS Code y PromptQuorum',
         content: [
           '**La mayoría de los equipos pequeños solo necesitan tres herramientas: un editor de código para escribir prompts, Git para el control de versiones y una plataforma de pruebas multi-modelo para comparar salidas.** Todo lo demás es opcional hasta que una restricción específica lo haga necesario.',
-          'La tabla siguiente enumera las herramientas más utilizadas por equipos de 2–15 personas. Comienza con las tres primeras y añade otras solo cuando alcances sus limitaciones específicas.',
+          'La tabla siguiente enumera opciones habituales para equipos de 2–15 personas. Comienza con las tres primeras y añade otras solo cuando alcances sus limitaciones específicas.',
         ],
         columns: ['Herramienta', 'Propósito', 'Coste', 'Ideal para'],
         rows: [
           { 'Herramienta': 'Git + GitHub/GitLab', 'Propósito': 'Control de versiones para prompts e historial de cambios', 'Coste': 'Gratuito', 'Ideal para': 'Todos los tamaños de equipo' },
           { 'Herramienta': 'VS Code o Cursor', 'Propósito': 'Escribir, editar y previsualizar archivos YAML de prompts', 'Coste': 'Gratuito', 'Ideal para': 'Todos los tamaños de equipo' },
-          { 'Herramienta': 'PromptQuorum', 'Propósito': 'Despachar un prompt a GPT-5.6, Claude y Gemini simultáneamente; comparar tasas de aprobación en paralelo', 'Coste': 'Nivel gratuito disponible', 'Ideal para': 'Equipos que prueban prompts en múltiples modelos' },
+          { 'Herramienta': 'PromptQuorum', 'Propósito': 'Enviar un prompt a varios modelos y comparar las respuestas en paralelo', 'Coste': 'Beta gratuita', 'Ideal para': 'Equipos que prueban prompts en múltiples modelos' },
           { 'Herramienta': 'Langfuse o Phoenix', 'Propósito': 'Monitoreo y observabilidad de prompts en producción', 'Coste': 'Nivel gratuito disponible', 'Ideal para': 'Equipos con prompts en producción atendiendo usuarios reales' },
           { 'Herramienta': 'Notion o Linear', 'Propósito': 'Seguimiento ligero de cambios de prompts para stakeholders no técnicos', 'Coste': 'Nivel gratuito disponible', 'Ideal para': 'Equipos donde no desarrolladores también gestionan prompts' },
         ],
@@ -822,7 +844,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Usa Notion como interfaz secundaria solo para miembros no técnicos que no pueden usar archivos YAML — mantén la versión canónica en Git',
         ],
         callouts: [
-          { type: 'pro-tip', label: 'Inicio más rápido', text: 'El camino más rápido a una configuración funcional: repositorio Git + VS Code + PromptQuorum. Los tres son gratuitos y pueden instalarse en menos de 30 minutos. Evalúa herramientas más complejas una vez que tengas 20+ prompts en producción y entiendas tus cuellos de botella reales.' },
+          { type: 'pro-tip', label: 'Inicio más rápido', text: 'Un camino corto hacia una configuración funcional: repositorio Git, VS Code y una forma de ejecutar un prompt en dos modelos, como PromptQuorum o un pequeño script de API. Evalúa herramientas más complejas cuando tengas más de 20 prompts en producción y conozcas tus cuellos de botella.' },
         ],
       },
       sharedLibrary: {
@@ -831,11 +853,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Una biblioteca de prompts compartida es una carpeta de archivos YAML en un repositorio Git, donde cada archivo representa un prompt con sus metadatos, cadena de plantilla y ruta del conjunto de pruebas.** Este formato es legible tanto por desarrolladores como por compañeros no técnicos, no requiere herramientas adicionales y proporciona historial completo de versiones de forma gratuita.',
           'El registro mínimo viable de un prompt necesita seis campos: `name` (identificador único), `version` (semántico, p. ej. `1.2.0`), `owner` (nombre de usuario de GitHub o email), `model` (modelo objetivo), `template` (la cadena del prompt con marcadores de posición `{{variable}}`) y `last_tested` (fecha ISO). Añade un campo `test_set_path` una vez que tengas un conjunto de pruebas para el prompt.',
+          'Organiza la carpeta por tarea (por ejemplo soporte, revisión de código, contenido) y no por modelo, porque los modelos cambian más a menudo que las tareas. Una breve línea `use_when` en cada archivo indica al equipo cuándo elegir ese prompt.',
         ],
         promptExamples: [
           {
-            bad: 'Almacenado en Slack: "Hola, usa esto: \'Resume el siguiente texto para un product manager: {{text}}\' — funciona bien con GPT-5.6"',
-            good: 'name: resume-para-pm\nversion: 1.2.0\nowner: hans.kuepper@empresa.com\nmodel: gpt-4o\ntemplate: |\n  Resume el siguiente texto para un product manager en 3–5 puntos.\n  Enfócate en las decisiones requeridas, no en el contexto de fondo.\n  Texto: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/resume-para-pm.json',
+            bad: 'Almacenado en Slack: "Hola, usa esto: \'Resume el siguiente texto para un product manager: {{text}}\' — funciona bien con GPT-6.2 Sol"',
+            good: 'name: resume-para-pm\nversion: 1.2.0\nowner: hans.kuepper@empresa.com\nmodel: gpt-6.2-sol\ntemplate: |\n  Resume el siguiente texto para un product manager en 3–5 puntos.\n  Enfócate en las decisiones requeridas, no en el contexto de fondo.\n  Texto: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/resume-para-pm.json',
             badLabel: 'Disperso (mensaje de Slack)',
             goodLabel: 'Entrada de biblioteca (prompts/resume-para-pm.yaml)',
           },
@@ -848,33 +871,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'versioning-testing',
         title: 'Versiona los prompts semánticamente y prueba en 2 modelos',
         content: [
-          '**Versiona los prompts con números de versión semánticos en el archivo YAML y commits de Git para el historial; prueba con un conjunto de 20 casos puntuado con aprobado/fallido binario antes de cada despliegue.** Estas dos prácticas juntas detectan la mayoría de las regresiones de prompts antes de que lleguen a los usuarios.',
+          '**Versiona los prompts con números de versión semántica en el archivo YAML y commits de Git para el historial; pruébalos antes de cada despliegue con un conjunto de 20 casos puntuado como aprobado o fallido.** Estas dos prácticas juntas ayudan a detectar regresiones antes de que lleguen a los usuarios.',
           'El versionado semántico (`1.0.0 → 1.1.0 → 2.0.0`) hace que el impacto de los cambios sea inmediatamente legible: un bump menor significa un ajuste de redacción; un bump mayor significa que el formato de salida o la intención de la tarea cambió. Registra el motivo en el mensaje del commit de Git.',
           'El conjunto de pruebas mínimo viable es de 20 casos. Para cada caso, define la entrada y un único criterio binario — "aprobado" significa que la salida satisface el criterio, "fallido" significa que no. Rastrea la tasa de aprobación como tu métrica de calidad del prompt a lo largo del tiempo.',
         ],
         callouts: [
           { type: 'key-point', label: 'Tamaño mínimo del conjunto de pruebas', text: '20 casos es el piso — menos casos cubren demasiado pocos casos límite. Más allá de 50 casos, las ganancias marginales de cobertura disminuyen para la mayoría de los prompts de producción de equipos pequeños. Empieza en 20 y expande solo cuando identifiques categorías específicas de fallo que necesitas cubrir.' },
-          { type: 'pro-tip', label: 'Línea base multi-modelo', text: 'Ejecuta tu conjunto de pruebas en GPT-5.6 y Claude Sonnet 5 antes de cada despliegue. Los modelos se actualizan sin previo aviso — un bump de versión puede cambiar silenciosamente las tasas de aprobación en tus tareas específicas.' },
+          { type: 'pro-tip', label: 'Línea base multi-modelo', text: 'Ejecuta tu conjunto de pruebas en GPT-6.2 Sol y Claude Sonnet 5.5 antes de cada despliegue, y de nuevo antes de cambiar a un ID de modelo más reciente, porque las tasas de aprobación en tus tareas pueden variar. Consulta [cómo probar prompts en varios modelos](/es/prompt-engineering/how-to-test-prompts-across-models).' },
         ],
       },
       modelSelection: {
         id: 'model-selection',
-        title: 'Elige GPT-5.6 para salida estructurada, Claude Sonnet 5 para matices',
+        title: 'Elige el modelo por tarea probando dos en paralelo',
         content: [
-          '**Empieza con GPT-5.6 y Claude Sonnet 5 para la mayoría de las tareas — ejecuta ambos y compara las tasas de aprobación en tu caso de uso específico antes de comprometerte con un modelo.** El modelo correcto depende del tipo de tarea, no de los rankings generales de clasificación.',
-          'GPT-5.6 de OpenAI y Claude 4.6 Sonnet de Anthropic son los dos modelos frontier más utilizados para el prompt engineering de producción a abril de 2026. Para documentos que superan los 100k tokens, añade Gemini 3.1 Pro. Para tareas de alto volumen sensibles al coste, usa Claude 4.5 Haiku o GPT-5.6 Luna.',
+          '**Empieza con GPT-6.2 Sol y Claude Sonnet 5.5 para la mayoría de tareas: ejecuta ambos y compara las tasas de aprobación en tu propio caso antes de quedarte con uno.** El modelo adecuado depende del tipo de tarea, no de las clasificaciones generales.',
+          '[GPT-6.2 Sol de OpenAI](https://developers.openai.com/api/docs/models) y [Claude Sonnet 5.5 de Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview) tienen el mismo precio base de lista: 2 US$ de entrada y 10 US$ de salida por 1M de tokens (13 de diciembre de 2026). Como otra opción de contexto largo, añade Gemini 4 Carbon. Para tareas de gran volumen sensibles al coste, usa Claude Haiku 5.5 o GPT-6 Luna. Consulta [qué modelo elegir](/es/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model).',
         ],
         columns: ['Tipo de tarea', 'Modelo recomendado', 'Por qué'],
         rows: [
-          { 'Tipo de tarea': 'Salida estructurada (JSON, clasificación)', 'Modelo recomendado': 'GPT-5.6', 'Por qué': 'Modo JSON fiable, seguimiento de instrucciones consistente en formatos de salida restringidos' },
-          { 'Tipo de tarea': 'Escritura de forma larga, instrucciones con matices', 'Modelo recomendado': 'Claude Sonnet 5', 'Por qué': 'Maneja instrucciones de múltiples restricciones con menos errores de interpretación literal' },
-          { 'Tipo de tarea': 'Generación y revisión de código', 'Modelo recomendado': 'GPT-5.6 o Claude Sonnet 5', 'Por qué': 'Ambos rinden bien — ejecuta ambos y compara en tu código base y lenguaje específicos' },
-          { 'Tipo de tarea': 'Documentos de más de 100k tokens', 'Modelo recomendado': 'Gemini 3.1 Pro', 'Por qué': 'Ventana de contexto de 1M tokens; GPT-5.6 y Claude Sonnet 5 tienen un límite de 200k tokens' },
-          { 'Tipo de tarea': 'Tareas de alto volumen sensibles al coste', 'Modelo recomendado': 'Claude 4.5 Haiku o GPT-5.6 Luna', 'Por qué': 'Ambos son 10–20× más baratos que los modelos flagship con calidad aceptable para muchas tareas de producción' },
+          { 'Tipo de tarea': 'Salida estructurada (JSON, clasificación)', 'Modelo recomendado': 'GPT-6.2 Sol o Claude Sonnet 5.5', 'Por qué': 'Ambos ofrecen salidas estructuradas; compara con tu propio esquema' },
+          { 'Tipo de tarea': 'Escritura de forma larga, instrucciones con matices', 'Modelo recomendado': 'Claude Sonnet 5.5 o GPT-6.2 Sol', 'Por qué': 'Compara con tus prompts que combinan varias restricciones' },
+          { 'Tipo de tarea': 'Generación y revisión de código', 'Modelo recomendado': 'GPT-6.2 Sol o Claude Sonnet 5.5', 'Por qué': 'Ejecuta ambos sobre tu código y tu lenguaje' },
+          { 'Tipo de tarea': 'Documentos de más de 100k tokens', 'Modelo recomendado': 'Claude Sonnet 5.5, GPT-6.2 Sol o Gemini 4 Carbon', 'Por qué': 'Cerca de 1M de tokens; OpenAI cobra más por encima de 272k de entrada' },
+          { 'Tipo de tarea': 'Tareas de alto volumen sensibles al coste', 'Modelo recomendado': 'Claude Haiku 5.5 o GPT-6 Luna', 'Por qué': 'Desde 0,10 US$ entrada / 0,50 US$ salida por 1M, frente a 2 / 10 US$' },
         ],
         tableFormat: true,
         callouts: [
-          { type: 'key-point', label: 'PromptQuorum para comparación de modelos', text: 'PromptQuorum despacha un prompt a todos los modelos configurados simultáneamente y devuelve todas las respuestas en una vista con seguimiento de tasa de aprobación — la forma más rápida para un equipo pequeño de determinar qué modelo rinde mejor en una tarea específica sin escribir código de comparación de API por modelo.' },
+          { type: 'key-point', label: 'PromptQuorum para comparación de modelos', text: 'PromptQuorum (producto nuestro) envía un prompt a varios modelos configurados y muestra las respuestas en una sola vista con un análisis de consenso. Tú aportas tus claves de API o modelos locales y puntúas cada caso.' },
         ],
       },
       governance: {
@@ -886,13 +909,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Cada archivo YAML de prompt incluye un campo `owner:` nombrado (nombre de usuario de GitHub o dirección de email)',
-          'El propietario recibe una notificación (GitHub/GitLab) cuando cualquier otra persona modifica su prompt',
+          'El propietario se entera cuando otra persona cambia su prompt, por ejemplo mediante un archivo `CODEOWNERS` que solicita su revisión (la disponibilidad depende de tu plan de GitHub o GitLab)',
           'Cualquier cambio en la cadena `template:` debe incrementar el número de versión, incluso los cambios menores de redacción',
           'Los prompts de producción deben pasar su conjunto de pruebas antes de que el cambio se haga merge en main',
           'El propietario es responsable de mantener el conjunto de pruebas actualizado cuando el alcance del prompt o los criterios de éxito cambien',
+          'Un campo `status:` (draft, review, production, deprecated) muestra qué prompts puede cargar la aplicación',
         ],
         callouts: [
-          { type: 'warning', label: 'Cuándo NO añadir revisión formal', text: 'Los equipos de 2–3 personas con comunicación diaria directa no necesitan revisiones de pull request para cambios de prompts. Un mensaje de Slack — "Actualizado resume-para-pm a v1.3.0, motivo: GPT-5.6 cambió cómo maneja el formato de listas con viñetas" — es una gobernanza suficiente a esa escala.' },
+          { type: 'warning', label: 'Cuándo NO añadir revisión formal', text: 'Los equipos de 2–3 personas con comunicación diaria directa no necesitan revisiones de pull request para cambios de prompts. Un mensaje de Slack — "Actualizado resume-para-pm a v1.3.0, motivo: GPT-6.2 Sol cambió cómo maneja el formato de listas con viñetas" — es una gobernanza suficiente a esa escala.' },
         ],
       },
       howToStart: {
@@ -900,11 +924,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Configura el prompt engineering en una semana: plan de 6 pasos',
         content: '**El camino más rápido del caos de prompts a una configuración de equipo funcional son seis pasos en cinco días laborables.** Cada paso tiene un entregable concreto — sin progreso parcial, sin "lo terminaremos en el próximo sprint".',
         numberedItems: [
-          '**Día 1 — Auditoría y asignación de propiedad.** Lista todos los prompts que usa tu equipo. Para cada uno, registra: dónde vive, quién lo escribió, en qué modelo se ejecuta. Asigna un propietario nombrado a cada prompt. Esto tarda 1–2 horas y expone inmediatamente la proliferación de prompts — la mayoría de los equipos descubren que tienen un 30–50% más de prompts de los que pensaban.',
+          '**Día 1: auditoría y asignación de propietarios.** Haz una lista de todos los prompts que usa tu equipo. Anota para cada uno dónde está, quién lo escribió y en qué modelo se ejecuta. Asigna un propietario con nombre a cada prompt. La lista suele revelar más prompts de los que el equipo esperaba.',
           '**Día 2 — Crea un repositorio de prompts compartido.** Crea una carpeta `/prompts` en tu repositorio de código existente, o un nuevo repositorio Git dedicado. Añade un `README.md` con los campos de metadatos requeridos: nombre, versión, propietario, modelo, plantilla, last_tested.',
           '**Día 3 — Mueve tus 3 prompts más críticos a archivos YAML.** Escríbelos con la plantilla completa de metadatos. Confirma en el repositorio compartido con un mensaje como `feat(prompts): migrate resume-para-pm to library v1.0.0`. Estos 3 archivos son la base de tu biblioteca.',
           '**Día 4 — Construye un conjunto de 20 casos de prueba para tu prompt más importante.** Diez entradas de ruta feliz, cinco casos límite (formato inusual, entradas largas, campos requeridos faltantes), cinco entradas adversariales (entradas que intentan anular las instrucciones del prompt). Define un criterio binario aprobado/fallido para cada uno.',
-          '**Día 5 — Ejecuta tu conjunto de pruebas en al menos 2 modelos.** Usa PromptQuorum o tus propias llamadas a la API para ejecutar los 20 casos en GPT-5.6 y Claude Sonnet 5. Registra la tasa de aprobación para cada modelo. Esta línea base es el número más importante que tu equipo rastreará — cada cambio futuro de prompt debe igualar o superar este valor.',
+          '**Día 5 — Ejecuta tu conjunto de pruebas en al menos 2 modelos.** Usa PromptQuorum o tus propias llamadas a la API para ejecutar los 20 casos en GPT-6.2 Sol y Claude Sonnet 5.5. Registra la tasa de aprobación para cada modelo. Esta línea base es el número más importante que tu equipo rastreará — cada cambio futuro de prompt debe igualar o superar este valor.',
           '**Semana 2+ — Extiende la biblioteca y añade revisión.** Mueve tus próximos 5 prompts críticos a archivos YAML. Si tu equipo tiene 5 o más personas, añade revisiones PR en la carpeta `/prompts`. Ejecuta el conjunto de pruebas completo en CI en cada merge a main.',
         ],
         callouts: [
@@ -928,8 +952,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: 'Probar solo en el modelo que produjo el prompt original',
-            problem: 'Pasa por alto los fallos específicos del modelo y falla silenciosamente cuando cambias de modelo o cuando el modelo original actualiza sus pesos',
-            fix: 'Ejecuta cada prompt de producción en al menos GPT-5.6 y Claude Sonnet 5 antes de desplegar. Usa PromptQuorum para ejecutar ambos simultáneamente en un solo paso.',
+            problem: 'Se escapan los fallos propios de cada modelo, que solo aparecen al cambiar de modelo o pasar a una versión más reciente',
+            fix: 'Ejecuta cada prompt de producción en al menos GPT-6.2 Sol y Claude Sonnet 5.5 antes de desplegar. Usa PromptQuorum para ejecutar ambos simultáneamente en un solo paso.',
           },
           {
             mistake: 'Tratar el versionado como opcional hasta que algo falla',
@@ -939,7 +963,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             mistake: 'Añadir herramientas de nivel empresarial a un equipo de 3',
             problem: 'La sobrecarga supera el beneficio — los equipos pasan más tiempo manteniendo la pila de herramientas que construyendo funciones que usan prompts',
-            fix: 'Empieza con Git + YAML. Añade plataformas de gestión de prompts (Braintrust, PromptHub, Vellum) solo cuando las limitaciones de Git se conviertan en una restricción real — típicamente con 10+ personas o 50+ prompts en producción.',
+            fix: 'Empieza con Git + YAML. Añade plataformas de gestión de prompts (PromptLayer, PromptHub, Langfuse) solo cuando las limitaciones de Git se conviertan en una restricción real — típicamente con 10+ personas o 50+ prompts en producción.',
           },
         ],
       },
@@ -958,15 +982,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '¿Debe un equipo pequeño usar una plataforma de gestión de prompts o solo Git?',
-            a: 'Para equipos de menos de 15 personas con menos de 50 prompts en producción, Git es suficiente. Las plataformas de gestión de prompts como Braintrust, PromptHub y Vellum añaden valor cuando necesitas edición basada en interfaz de usuario para stakeholders no técnicos, ejecuciones de evaluación automatizadas en CI, o promoción multi-entorno de dev a staging a producción.',
+            a: 'Para equipos de menos de 15 personas con menos de 50 prompts en producción, Git es suficiente. Las plataformas de gestión de prompts como PromptLayer, PromptHub y Langfuse añaden valor cuando necesitas edición basada en interfaz de usuario para stakeholders no técnicos, ejecuciones de evaluación automatizadas en CI, o promoción multi-entorno de dev a staging a producción.',
           },
           {
             q: '¿Cómo evitamos que los prompts fallen cuando los modelos se actualizan?',
-            a: 'Ejecuta tu conjunto de pruebas cuando recibas una notificación de actualización de modelo de OpenAI o Anthropic. Un conjunto de 20 casos tarda menos de 60 segundos en ejecutarse en GPT-5.6 y Claude Sonnet 5 con PromptQuorum o un script de API simple. Establece un umbral de tasa de aprobación — si la puntuación cae por debajo de tu línea base, investiga antes de desplegar.',
+            a: 'Ejecuta tu conjunto de pruebas antes de pasar a un nuevo ID de modelo y cuando un proveedor anuncie una retirada. Fija un umbral de aprobación: si el resultado cae por debajo de tu línea base, investiga antes de desplegar.',
           },
           {
             q: '¿En qué modelo de IA debe estandarizarse un equipo pequeño?',
-            a: 'No te estandarices en un solo modelo. Ejecuta tus prompts más críticos en GPT-5.6 y Claude Sonnet 5 y elige por tipo de tarea. GPT-5.6 es más fiable para salida estructurada como JSON y clasificación. Claude Sonnet 5 maneja instrucciones con matices y múltiples restricciones con menos errores literales. Usa Claude 4.5 Haiku o GPT-5.6 Luna para tareas de alto volumen sensibles al coste.',
+            a: 'No estandarices en un solo modelo. Ejecuta tus prompts más críticos en GPT-6.2 Sol y Claude Sonnet 5.5 y elige por tipo de tarea según tus tasas de aprobación. Para tareas de gran volumen sensibles al coste, usa Claude Haiku 5.5 o GPT-6 Luna.',
           },
           {
             q: '¿Cuántos prompts necesitamos antes de que valga la pena construir una biblioteca compartida?',
@@ -978,7 +1002,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '¿Cómo manejamos el prompt engineering para miembros no técnicos del equipo?',
-            a: 'Usa un Notion o Google Doc compartido para que los stakeholders no técnicos redacten el contenido del prompt, con un desarrollador responsable de estructurarlo como un archivo YAML y ejecutar las pruebas. PromptQuorum proporciona una interfaz sin código para ejecutar y comparar prompts sin acceso directo a la API, lo que lo hace utilizable por product managers y diseñadores.',
+            a: 'Las personas no técnicas pueden redactar el contenido del prompt en un documento compartido de Notion o Google, y un desarrollador lo convierte en YAML y ejecuta las pruebas. Con PromptQuorum, responsables de producto y diseñadores pueden comparar respuestas en una app una vez configuradas las claves de API o un modelo local.',
+          },
+          {
+            q: '¿Cómo revertimos un cambio de prompt que empeoró los resultados?',
+            a: 'Revierte el commit que cambió el prompt con `git revert`, vuelve a ejecutar el conjunto de pruebas y anota el motivo en el mensaje del commit. Como cada cambio de plantilla recibe su propio número de versión, puedes saber qué versión está en producción.',
+          },
+          {
+            q: '¿Deben tener los prompts un estado como borrador o producción?',
+            a: 'Sí, en cuanto los edita más de una persona. Añade a cada archivo YAML un campo `status` con draft, review, production o deprecated. La aplicación solo debe cargar prompts de producción; los obsoletos se quedan en Git como referencia.',
           },
         ],
       },
@@ -988,9 +1020,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           '[Construye una biblioteca de prompts para tu equipo](/es/prompt-engineering/build-a-prompt-library) — estructura de metadatos, organización de carpetas y gobernanza de escalado más allá de 50 prompts',
           '[Cómo evaluar la calidad de los prompts: métricas, pruebas y checklist](/es/prompt-engineering/how-to-evaluate-prompt-quality) — construcción de conjunto de pruebas de 20 casos, puntuación binaria aprobado/fallido y rúbricas LLM-as-judge',
-          '[Cómo probar prompts en múltiples modelos](/es/prompt-engineering/how-to-test-prompts-across-models) — ejecutar el mismo prompt en GPT-5.6, Claude Sonnet 5 y Gemini 3.1 Pro para encontrar el mejor rendimiento por tarea',
-          '[Mejores plataformas de gestión de prompts (2026)](/es/prompt-engineering/best-prompt-management-platforms) — cuándo superar Git: Braintrust, PromptHub y Vellum comparados para equipos en crecimiento',
-          '[GPT-5.6 vs Claude vs Gemini: ¿qué modelo?](/es/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — selección de modelo por tipo de tarea, latencia, coste y ventana de contexto',
+          '[Cómo probar prompts en múltiples modelos](/es/prompt-engineering/how-to-test-prompts-across-models) — ejecutar el mismo prompt en GPT-6.2 Sol, Claude Sonnet 5.5 y Gemini 4 Carbon para encontrar el mejor rendimiento por tarea',
+          '[Mejores plataformas de gestión de prompts (2026)](/es/prompt-engineering/best-prompt-management-platforms) — cuándo superar Git: PromptLayer, PromptHub y Langfuse comparados para equipos en crecimiento',
+          '[GPT vs Claude vs Gemini: ¿qué modelo?](/es/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — selección de modelo por tipo de tarea, latencia, coste y ventana de contexto',
           '[Mejores IDEs de prompt engineering (2026)](/es/prompt-engineering/best-prompt-engineering-ides) — configuración de VS Code y Cursor para edición de archivos YAML de prompts con resaltado de sintaxis y snippets compartidos del equipo',
         ],
       },
@@ -998,9 +1030,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[OpenAI API Pricing](https://openai.com/api/pricing) — Tarifas de tokens de entrada/salida de GPT-5.6 y GPT-5.6 mini usadas para estimaciones de coste en este artículo',
-          '[Anthropic API Pricing](https://www.anthropic.com/pricing) — Tarifas de tokens de Claude 4.6 Sonnet y Claude 4.5 Haiku',
-          '[Google Gemini API Pricing](https://ai.google.dev/pricing) — Ventana de contexto y tarifas de tokens de Gemini 3.1 Pro',
+          '[Precios de la API de OpenAI](https://developers.openai.com/api/docs/pricing): tarifas por token de GPT-6.2 Sol y GPT-6 Luna usadas en este artículo',
+          '[Precios de la API de Anthropic](https://platform.claude.com/docs/en/about-claude/pricing): tarifas y ventana de contexto de Claude Sonnet 5.5 y Claude Haiku 5.5',
+          '[Precios de la API de Google Gemini](https://ai.google.dev/gemini-api/docs/pricing): tarifas por token de los modelos Gemini',
           '[GitHub: InnerSource Fundamentals](https://resources.github.com/innersource/fundamentals/) — Principios de propiedad de código compartida y gobernanza aplicables a bibliotecas de prompts compartidas',
           '[NIST AI Risk Management Framework (AI RMF)](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — Principios de gobernanza para sistemas de IA en organizaciones de todos los tamaños',
         ],
@@ -1026,10 +1058,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
     primaryTerm: 'configuração de prompt engineering para equipes pequenas',
     aboutTopics: ['Gerenciamento de biblioteca de prompts', 'Fluxo de trabalho de prompts de equipe', 'Testes de prompts multi-modelo'],
     quickFacts: [
-      'Uma execução de 50 casos de teste no GPT-5.6 e Claude 4.6 Sonnet custa menos de US$ 2 nos preços de API de abril de 2026 (US$ 5/1M tokens de entrada para GPT-5.6; US$ 3/1M para Claude 4.6 Sonnet)',
+      'Uma execução de 50 casos no GPT-6.2 Sol e no Claude Sonnet 5.5 custa cerca de US$ 0,90 pelos preços de tabela de 13 de dezembro de 2026 (US$ 2 de entrada e US$ 10 de saída por 1M de tokens em cada um), supondo 2.000 tokens de entrada e 500 de saída por caso',
       'O Git gerencia o histórico de versões de prompts sem ferramentas adicionais — um arquivo YAML ou JSON simples em um repositório compartilhado é suficiente para equipes de menos de 15 pessoas',
-      'GPT-5.6 e Claude Sonnet 5 produzem saídas significativamente diferentes em tarefas criativas, de resumo e instruções ambíguas — testes multi-modelo são necessários para detectar divergências antes de chegarem aos usuários',
-      'Equipes de 2–5 pessoas podem implementar a configuração completa deste guia usando apenas ferramentas gratuitas: Git, VS Code e uma chave API compartilhada',
+      'GPT-6.2 Sol e Claude Sonnet 5.5 produzem saídas significativamente diferentes em tarefas criativas, de resumo e instruções ambíguas — testes multi-modelo são necessários para detectar divergências antes de chegarem aos usuários',
+      'Equipes de 2–5 pessoas podem montar a biblioteca com Git e VS Code sem custo; as chamadas de API dos modelos são cobradas por cada provedor',
     ],
     toc: [
       { label: 'Pontos-chave',                                          anchor: '#key-takeaways' },
@@ -1038,7 +1070,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: 'Equipes pequenas precisam de 3 ferramentas principais: Git, VS Code e PromptQuorum', anchor: '#tool-stack' },
       { label: 'Inicie uma biblioteca de prompts compartilhada com arquivos YAML no Git', anchor: '#shared-library' },
       { label: 'Versione os prompts semanticamente e teste em 2 modelos', anchor: '#versioning-testing' },
-      { label: 'Escolha GPT-5.6 para saída estruturada, Claude Sonnet 5 para nuances', anchor: '#model-selection' },
+      { label: 'Escolha o modelo por tarefa testando dois lado a lado', anchor: '#model-selection' },
       { label: 'Atribua um proprietário nomeado a cada prompt',           anchor: '#governance' },
       { label: 'Configure o prompt engineering em uma semana: plano de 6 passos', anchor: '#how-to-start' },
       { label: '5 erros comuns de prompt engineering em equipes pequenas', anchor: '#common-mistakes' },
@@ -1068,7 +1100,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     sections: {
       tldrCallout: {
         callouts: [
-          { type: 'tldr', label: 'TL;DR', text: 'Uma configuração de prompt engineering para equipes pequenas precisa de quatro coisas: uma biblioteca de prompts YAML compartilhada no Git, controle de versões com versionamento semântico, um conjunto de 20 casos de teste com pontuação binária aprovado/reprovado e um proprietário nomeado por prompt. Equipes de 2–4 pessoas podem pular a revisão formal; equipes de 5–15 adicionam revisões de PR. Execute cada prompt de produção no GPT-5.6 e no Claude antes de implantar. A configuração completa leva uma semana.' },
+          { type: 'tldr', label: 'TL;DR', text: 'Uma configuração de prompt engineering para equipes pequenas precisa de quatro coisas: uma biblioteca de prompts YAML compartilhada no Git, controle de versões com versionamento semântico, um conjunto de 20 casos de teste com pontuação binária aprovado/reprovado e um proprietário nomeado por prompt. Equipes de 2–4 pessoas podem pular a revisão formal; equipes de 5–15 adicionam revisões de PR. Execute cada prompt de produção no GPT-6.2 Sol e no Claude antes de implantar. A configuração completa leva uma semana.' },
         ],
       },
       tldr: {
@@ -1079,10 +1111,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Equipes pequenas precisam de 4 componentes: uma biblioteca de prompts compartilhada, controle de versões Git, um conjunto de 20 casos de teste e um proprietário designado por prompt',
           'Equipes de 2–4 pessoas: um arquivo YAML simples no Git é suficiente — não é necessário um passo de revisão formal',
           'Equipes de 5–15 pessoas: adicione um passo de revisão por pull request antes de fazer merge de alterações em prompts usados em produção',
-          'Execute cada prompt novo ou modificado em pelo menos GPT-5.6 e Claude Sonnet 5 antes de implantar — os modelos produzem saídas significativamente diferentes em tarefas ambíguas e criativas',
+          'Execute cada prompt novo ou modificado em pelo menos GPT-6.2 Sol e Claude Sonnet 5.5 antes de implantar — os modelos produzem saídas significativamente diferentes em tarefas ambíguas e criativas',
           'O conjunto de testes mínimo viável tem 20 casos: 10 de caminho feliz, 5 casos extremos, 5 entradas adversariais',
           'Designe um proprietário nomeado por prompt — sem propriedade clara, as regressões ficam sem correção porque todos assumem que outro alguém cuidará disso',
-          'O PromptQuorum despacha um prompt para múltiplos modelos simultaneamente e exibe as taxas de aprovação em paralelo, eliminando a necessidade de escrever código de comparação de API por modelo',
+          'O PromptQuorum (nosso produto, beta gratuito) envia um prompt a vários modelos e mostra as respostas lado a lado; você avalia se cada caso de teste passa ou falha',
         ],
       },
       whatIs: {
@@ -1117,7 +1149,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { 'Tamanho da equipe': '1–2 pessoas', 'Configuração recomendada': 'YAML compartilhado no Git, um proprietário por prompt, sem passo de revisão', 'Pular por enquanto': 'Harness de testes (adicionar quando implantar para usuários)' },
           { 'Tamanho da equipe': '3–5 pessoas', 'Configuração recomendada': 'Biblioteca + Git + conjunto de 20 casos de teste para os principais prompts', 'Pular por enquanto': 'Revisões de PR formais (aprovação pelo Slack é suficiente)' },
           { 'Tamanho da equipe': '6–10 pessoas', 'Configuração recomendada': 'Configuração completa: biblioteca + versionamento + execução de teste CI ao fazer merge', 'Pular por enquanto': 'Ferramenta externa de gerenciamento de prompts (Git é suficiente neste tamanho)' },
-          { 'Tamanho da equipe': '11–15 pessoas', 'Configuração recomendada': 'Configuração completa + política de revisão de PR + um proprietário de prompt por área de produto', 'Pular por enquanto': 'Ferramentas personalizadas (use o PromptQuorum em vez disso)' },
+          { 'Tamanho da equipe': '11–15 pessoas', 'Configuração recomendada': 'Configuração completa + política de revisão de PR + um proprietário de prompt por área de produto', 'Pular por enquanto': 'Ferramentas personalizadas (use ferramentas existentes)' },
         ],
         tableFormat: true,
         callouts: [
@@ -1129,13 +1161,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Equipes pequenas precisam de 3 ferramentas principais: Git, VS Code e PromptQuorum',
         content: [
           '**A maioria das equipes pequenas precisa apenas de três ferramentas: um editor de código para escrever prompts, Git para controle de versões e uma plataforma de testes multi-modelo para comparar saídas.** Todo o resto é opcional até que uma restrição específica o torne necessário.',
-          'A tabela a seguir lista as ferramentas mais usadas por equipes de 2–15 pessoas. Comece com as três primeiras e adicione outras apenas quando atingir suas limitações específicas.',
+          'A tabela a seguir lista opções comuns para equipes de 2–15 pessoas. Comece com as três primeiras e adicione outras apenas quando atingir suas limitações específicas.',
         ],
         columns: ['Ferramenta', 'Propósito', 'Custo', 'Ideal para'],
         rows: [
           { 'Ferramenta': 'Git + GitHub/GitLab', 'Propósito': 'Controle de versões para prompts e histórico de alterações', 'Custo': 'Gratuito', 'Ideal para': 'Todos os tamanhos de equipe' },
           { 'Ferramenta': 'VS Code ou Cursor', 'Propósito': 'Escrever, editar e visualizar arquivos YAML de prompts', 'Custo': 'Gratuito', 'Ideal para': 'Todos os tamanhos de equipe' },
-          { 'Ferramenta': 'PromptQuorum', 'Propósito': 'Despachar um prompt para GPT-5.6, Claude e Gemini simultaneamente; comparar taxas de aprovação em paralelo', 'Custo': 'Nível gratuito disponível', 'Ideal para': 'Equipes que testam prompts em múltiplos modelos' },
+          { 'Ferramenta': 'PromptQuorum', 'Propósito': 'Enviar um prompt a vários modelos e comparar as respostas lado a lado', 'Custo': 'Beta gratuito', 'Ideal para': 'Equipes que testam prompts em múltiplos modelos' },
           { 'Ferramenta': 'Langfuse ou Phoenix', 'Propósito': 'Monitoramento e observabilidade de prompts em produção', 'Custo': 'Nível gratuito disponível', 'Ideal para': 'Equipes com prompts em produção atendendo usuários reais' },
           { 'Ferramenta': 'Notion ou Linear', 'Propósito': 'Rastreamento leve de alterações de prompts para stakeholders não técnicos', 'Custo': 'Nível gratuito disponível', 'Ideal para': 'Equipes onde não-desenvolvedores também gerenciam prompts' },
         ],
@@ -1147,7 +1179,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Use o Notion como interface secundária apenas para membros não técnicos que não conseguem usar arquivos YAML — mantenha a versão canônica no Git',
         ],
         callouts: [
-          { type: 'pro-tip', label: 'Início mais rápido', text: 'O caminho mais rápido para uma configuração funcional: repositório Git + VS Code + PromptQuorum. Os três são gratuitos e podem ser instalados em menos de 30 minutos. Avalie ferramentas mais complexas depois de ter 20+ prompts em produção e entender seus gargalos reais.' },
+          { type: 'pro-tip', label: 'Início mais rápido', text: 'Um caminho curto até uma configuração que funciona: repositório Git, VS Code e uma forma de rodar um prompt em dois modelos, como o PromptQuorum ou um pequeno script de API. Avalie ferramentas mais complexas quando tiver mais de 20 prompts em produção e conhecer seus gargalos.' },
         ],
       },
       sharedLibrary: {
@@ -1156,11 +1188,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Uma biblioteca de prompts compartilhada é uma pasta de arquivos YAML em um repositório Git, onde cada arquivo representa um prompt com seus metadados, string de template e caminho do conjunto de testes.** Este formato é legível por desenvolvedores e colegas não técnicos, não requer ferramentas adicionais e fornece histórico completo de versões gratuitamente.',
           'O registro mínimo viável de um prompt precisa de seis campos: `name` (identificador único), `version` (semântico, ex.: `1.2.0`), `owner` (nome de usuário do GitHub ou email), `model` (modelo alvo), `template` (a string do prompt com marcadores `{{variável}}`) e `last_tested` (data ISO). Adicione um campo `test_set_path` assim que tiver um conjunto de testes para o prompt.',
+          'Organize a pasta por tarefa (por exemplo suporte, revisão de código, conteúdo) e não por modelo, porque os modelos mudam com mais frequência que as tarefas. Uma linha curta `use_when` em cada arquivo diz à equipe quando escolher aquele prompt.',
         ],
         promptExamples: [
           {
-            bad: 'Armazenado no Slack: "Olá, use isso: \'Resuma o seguinte texto para um gerente de produto: {{text}}\' — funciona bem com GPT-5.6"',
-            good: 'name: resumo-para-pm\nversion: 1.2.0\nowner: hans.kuepper@empresa.com\nmodel: gpt-4o\ntemplate: |\n  Resuma o seguinte texto para um gerente de produto em 3–5 pontos.\n  Foque nas decisões necessárias, não no contexto de fundo.\n  Texto: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/resumo-para-pm.json',
+            bad: 'Armazenado no Slack: "Olá, use isso: \'Resuma o seguinte texto para um gerente de produto: {{text}}\' — funciona bem com GPT-6.2 Sol"',
+            good: 'name: resumo-para-pm\nversion: 1.2.0\nowner: hans.kuepper@empresa.com\nmodel: gpt-6.2-sol\ntemplate: |\n  Resuma o seguinte texto para um gerente de produto em 3–5 pontos.\n  Foque nas decisões necessárias, não no contexto de fundo.\n  Texto: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/resumo-para-pm.json',
             badLabel: 'Disperso (mensagem do Slack)',
             goodLabel: 'Entrada de biblioteca (prompts/resumo-para-pm.yaml)',
           },
@@ -1173,34 +1206,34 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'versioning-testing',
         title: 'Versione os prompts semanticamente e teste em 2 modelos',
         content: [
-          '**Versione os prompts com números de versão semânticos no arquivo YAML e commits do Git para o histórico; teste com um conjunto de 20 casos pontuado com aprovado/reprovado binário antes de cada implantação.** Essas duas práticas juntas detectam a maioria das regressões de prompts antes de chegarem aos usuários.',
+          '**Versione os prompts com números de versão semântica no arquivo YAML e commits do Git para o histórico; antes de cada deploy, teste com um conjunto de 20 casos avaliado como passa ou falha.** Essas duas práticas juntas ajudam a pegar regressões antes que cheguem aos usuários.',
           'O versionamento semântico (`1.0.0 → 1.1.0 → 2.0.0`) torna o impacto das alterações imediatamente legível: um bump menor significa um ajuste de redação; um bump maior significa que o formato de saída ou a intenção da tarefa mudou. Registre o motivo na mensagem de commit do Git.',
           'O conjunto de testes mínimo viável tem 20 casos. Para cada caso, defina a entrada e um único critério binário — "aprovado" significa que a saída satisfaz o critério, "reprovado" significa que não satisfaz. Rastreie a taxa de aprovação como sua métrica de qualidade do prompt ao longo do tempo.',
         ],
         callouts: [
           { type: 'key-point', label: 'Tamanho mínimo do conjunto de testes', text: '20 casos é o mínimo — menos casos cobrem poucos casos extremos. Além de 50 casos, os ganhos marginais de cobertura diminuem para a maioria dos prompts de produção de equipes pequenas. Comece em 20 e expanda apenas quando identificar categorias específicas de falha que precisa cobrir.' },
-          { type: 'pro-tip', label: 'Linha de base multi-modelo', text: 'Execute seu conjunto de testes no GPT-5.6 e no Claude Sonnet 5 antes de cada implantação. Os modelos são atualizados sem aviso — um bump de versão pode alterar silenciosamente as taxas de aprovação em suas tarefas específicas.' },
+          { type: 'pro-tip', label: 'Linha de base multi-modelo', text: 'Rode seu conjunto de testes no GPT-6.2 Sol e no Claude Sonnet 5.5 antes de cada deploy, e de novo antes de mudar para um ID de modelo mais novo, porque as taxas de aprovação nas suas tarefas podem mudar. Veja [como testar prompts em vários modelos](/pt/prompt-engineering/how-to-test-prompts-across-models).' },
         ],
       },
       modelSelection: {
         itemHeadings: true,
         id: 'model-selection',
-        title: 'Escolha GPT-5.6 para saída estruturada, Claude Sonnet 5 para nuances',
+        title: 'Escolha o modelo por tarefa testando dois lado a lado',
         content: [
-          '**Comece com GPT-5.6 e Claude Sonnet 5 para a maioria das tarefas — execute ambos e compare as taxas de aprovação em seu caso de uso específico antes de se comprometer com um modelo.** O modelo correto depende do tipo de tarefa, não dos rankings gerais de classificação.',
-          'GPT-5.6 da OpenAI e Claude 4.6 Sonnet da Anthropic são os dois modelos frontier mais usados para prompt engineering de produção em abril de 2026. Para documentos que excedem 100k tokens, adicione Gemini 3.1 Pro. Para tarefas de alto volume sensíveis ao custo, use Claude 4.5 Haiku ou GPT-5.6 Luna.',
+          '**Comece com o GPT-6.2 Sol e o Claude Sonnet 5.5 na maioria das tarefas: rode os dois e compare as taxas de aprovação no seu caso antes de ficar com um.** O modelo certo depende do tipo de tarefa, não de rankings gerais.',
+          'O [GPT-6.2 Sol da OpenAI](https://developers.openai.com/api/docs/models) e o [Claude Sonnet 5.5 da Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview) têm o mesmo preço base de tabela: US$ 2 de entrada e US$ 10 de saída por 1M de tokens (13 de dezembro de 2026). Como outra opção de contexto longo, inclua o Gemini 4 Carbon. Para tarefas de alto volume sensíveis a custo, use o Claude Haiku 5.5 ou o GPT-6 Luna. Veja [qual modelo escolher](/pt/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model).',
         ],
         columns: ['Tipo de tarefa', 'Modelo recomendado', 'Por quê'],
         rows: [
-          { 'Tipo de tarefa': 'Saída estruturada (JSON, classificação)', 'Modelo recomendado': 'GPT-5.6', 'Por quê': 'Modo JSON confiável, seguimento de instruções consistente em formatos de saída restritos' },
-          { 'Tipo de tarefa': 'Escrita de forma longa, instruções com nuances', 'Modelo recomendado': 'Claude Sonnet 5', 'Por quê': 'Lida com instruções de múltiplas restrições com menos erros de interpretação literal' },
-          { 'Tipo de tarefa': 'Geração e revisão de código', 'Modelo recomendado': 'GPT-5.6 ou Claude Sonnet 5', 'Por quê': 'Ambos têm bom desempenho — execute os dois e compare em seu código base e linguagem específicos' },
-          { 'Tipo de tarefa': 'Documentos com mais de 100k tokens', 'Modelo recomendado': 'Gemini 3.1 Pro', 'Por quê': 'Janela de contexto de 1M tokens; GPT-5.6 e Claude Sonnet 5 têm limite de 200k tokens' },
-          { 'Tipo de tarefa': 'Tarefas de alto volume sensíveis ao custo', 'Modelo recomendado': 'Claude 4.5 Haiku ou GPT-5.6 Luna', 'Por quê': 'Ambos são 10–20× mais econômicos que os modelos flagship com qualidade aceitável para muitas tarefas de produção' },
+          { 'Tipo de tarefa': 'Saída estruturada (JSON, classificação)', 'Modelo recomendado': 'GPT-6.2 Sol ou Claude Sonnet 5.5', 'Por quê': 'Ambos oferecem saídas estruturadas; compare no seu próprio esquema' },
+          { 'Tipo de tarefa': 'Escrita de forma longa, instruções com nuances', 'Modelo recomendado': 'Claude Sonnet 5.5 ou GPT-6.2 Sol', 'Por quê': 'Compare com seus prompts que combinam várias restrições' },
+          { 'Tipo de tarefa': 'Geração e revisão de código', 'Modelo recomendado': 'GPT-6.2 Sol ou Claude Sonnet 5.5', 'Por quê': 'Rode os dois no seu código e na sua linguagem' },
+          { 'Tipo de tarefa': 'Documentos com mais de 100k tokens', 'Modelo recomendado': 'Claude Sonnet 5.5, GPT-6.2 Sol ou Gemini 4 Carbon', 'Por quê': 'Cerca de 1M de tokens; a OpenAI cobra mais acima de 272k de entrada' },
+          { 'Tipo de tarefa': 'Tarefas de alto volume sensíveis ao custo', 'Modelo recomendado': 'Claude Haiku 5.5 ou GPT-6 Luna', 'Por quê': 'A partir de US$ 0,10 entrada / 0,50 saída por 1M, contra US$ 2 / 10' },
         ],
         tableFormat: true,
         callouts: [
-          { type: 'key-point', label: 'PromptQuorum para comparação de modelos', text: 'O PromptQuorum despacha um prompt para todos os modelos configurados simultaneamente e retorna todas as respostas em uma visualização com rastreamento de taxa de aprovação — a forma mais rápida para uma equipe pequena determinar qual modelo tem melhor desempenho em uma tarefa específica sem escrever código de comparação de API por modelo.' },
+          { type: 'key-point', label: 'PromptQuorum para comparação de modelos', text: 'O PromptQuorum (nosso produto) envia um prompt a vários modelos configurados e mostra as respostas em uma única tela com análise de consenso. Você usa suas chaves de API ou modelos locais e avalia cada caso.' },
         ],
       },
       governance: {
@@ -1212,13 +1245,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Cada arquivo YAML de prompt inclui um campo `owner:` nomeado (nome de usuário do GitHub ou endereço de email)',
-          'O proprietário recebe uma notificação (GitHub/GitLab) quando qualquer outra pessoa modifica seu prompt',
+          'O responsável fica sabendo quando outra pessoa altera o prompt dele, por exemplo por meio de um arquivo `CODEOWNERS` que solicita sua revisão (a disponibilidade depende do plano do GitHub ou GitLab)',
           'Qualquer alteração na string `template:` deve incrementar o número de versão, mesmo alterações menores de redação',
           'Prompts de produção devem passar em seu conjunto de testes antes que a alteração seja feita merge em main',
           'O proprietário é responsável por manter o conjunto de testes atualizado quando o escopo do prompt ou os critérios de sucesso mudarem',
+          'Um campo `status:` (draft, review, production, deprecated) mostra quais prompts a aplicação pode carregar',
         ],
         callouts: [
-          { type: 'warning', label: 'Quando NÃO adicionar revisão formal', text: 'Equipes de 2–3 pessoas com comunicação diária direta não precisam de revisões de pull request para alterações de prompts. Uma mensagem no Slack — "Atualizado resumo-para-pm para v1.3.0, motivo: GPT-5.6 mudou como lida com formato de listas com marcadores" — é governança suficiente nessa escala.' },
+          { type: 'warning', label: 'Quando NÃO adicionar revisão formal', text: 'Equipes de 2–3 pessoas com comunicação diária direta não precisam de revisões de pull request para alterações de prompts. Uma mensagem no Slack — "Atualizado resumo-para-pm para v1.3.0, motivo: GPT-6.2 Sol mudou como lida com formato de listas com marcadores" — é governança suficiente nessa escala.' },
         ],
       },
       howToStart: {
@@ -1226,11 +1260,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Configure o prompt engineering em uma semana: plano de 6 passos',
         content: '**O caminho mais rápido do caos de prompts para uma configuração de equipe funcional são seis passos em cinco dias úteis.** Cada passo tem um entregável concreto — sem progresso parcial, sem "terminaremos no próximo sprint".',
         numberedItems: [
-          '**Dia 1 — Auditoria e atribuição de propriedade.** Liste todos os prompts que sua equipe usa. Para cada um, registre: onde fica, quem o escreveu, em qual modelo executa. Atribua um proprietário nomeado a cada prompt. Isso leva 1–2 horas e expõe imediatamente a proliferação de prompts — a maioria das equipes descobre que tem 30–50% mais prompts do que pensava.',
+          '**Dia 1: auditoria e definição de responsáveis.** Liste todos os prompts que a equipe usa. Para cada um, registre onde está, quem escreveu e em qual modelo roda. Defina um responsável nomeado para cada prompt. A lista muitas vezes revela mais prompts do que a equipe esperava.',
           '**Dia 2 — Crie um repositório de prompts compartilhado.** Crie uma pasta `/prompts` em seu repositório de código existente, ou um novo repositório Git dedicado. Adicione um `README.md` com os campos de metadados necessários: nome, versão, proprietário, modelo, template, last_tested.',
           '**Dia 3 — Mova seus 3 prompts mais críticos para arquivos YAML.** Escreva-os com o template completo de metadados. Faça commit no repositório compartilhado com uma mensagem como `feat(prompts): migrate resumo-para-pm to library v1.0.0`. Esses 3 arquivos são a base de sua biblioteca.',
           '**Dia 4 — Construa um conjunto de 20 casos de teste para seu prompt mais importante.** Dez entradas de caminho feliz, cinco casos extremos (formato incomum, entradas longas, campos obrigatórios faltando), cinco entradas adversariais (entradas que tentam substituir as instruções do prompt). Defina um critério binário aprovado/reprovado para cada um.',
-          '**Dia 5 — Execute seu conjunto de testes em pelo menos 2 modelos.** Use o PromptQuorum ou suas próprias chamadas de API para executar os 20 casos no GPT-5.6 e no Claude Sonnet 5. Registre a taxa de aprovação para cada modelo. Essa linha de base é o número mais importante que sua equipe rastreará — cada futura alteração de prompt deve igualar ou superar esse valor.',
+          '**Dia 5 — Execute seu conjunto de testes em pelo menos 2 modelos.** Use o PromptQuorum ou suas próprias chamadas de API para executar os 20 casos no GPT-6.2 Sol e no Claude Sonnet 5.5. Registre a taxa de aprovação para cada modelo. Essa linha de base é o número mais importante que sua equipe rastreará — cada futura alteração de prompt deve igualar ou superar esse valor.',
           '**Semana 2+ — Estenda a biblioteca e adicione revisão.** Mova seus próximos 5 prompts críticos para arquivos YAML. Se sua equipe tem 5 ou mais pessoas, adicione revisões de PR na pasta `/prompts`. Execute o conjunto completo de testes em CI a cada merge em main.',
         ],
         callouts: [
@@ -1254,8 +1288,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: 'Testar apenas no modelo que produziu o prompt original',
-            problem: 'Ignora falhas específicas do modelo e falha silenciosamente quando você muda de modelo ou quando o modelo original atualiza seus pesos',
-            fix: 'Execute cada prompt de produção em pelo menos GPT-5.6 e Claude Sonnet 5 antes de implantar. Use o PromptQuorum para executar ambos simultaneamente em um único passo.',
+            problem: 'Falhas específicas de cada modelo passam despercebidas e só aparecem quando você troca de modelo ou passa para uma versão mais nova',
+            fix: 'Execute cada prompt de produção em pelo menos GPT-6.2 Sol e Claude Sonnet 5.5 antes de implantar. Use o PromptQuorum para executar ambos simultaneamente em um único passo.',
           },
           {
             mistake: 'Tratar o versionamento como opcional até que algo falhe',
@@ -1265,7 +1299,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             mistake: 'Adicionar ferramentas de nível empresarial a uma equipe de 3',
             problem: 'A sobrecarga supera o benefício — as equipes passam mais tempo mantendo a pilha de ferramentas do que construindo funcionalidades que usam prompts',
-            fix: 'Comece com Git + YAML. Adicione plataformas de gerenciamento de prompts (Braintrust, PromptHub, Vellum) apenas quando as limitações do Git se tornarem uma restrição real — tipicamente com 10+ pessoas ou 50+ prompts em produção.',
+            fix: 'Comece com Git + YAML. Adicione plataformas de gerenciamento de prompts (PromptLayer, PromptHub, Langfuse) apenas quando as limitações do Git se tornarem uma restrição real — tipicamente com 10+ pessoas ou 50+ prompts em produção.',
           },
         ],
       },
@@ -1284,15 +1318,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Uma equipe pequena deve usar uma plataforma de gerenciamento de prompts ou apenas Git?',
-            a: 'Para equipes de menos de 15 pessoas com menos de 50 prompts em produção, o Git é suficiente. Plataformas de gerenciamento de prompts como Braintrust, PromptHub e Vellum adicionam valor quando você precisa de edição baseada em interface de usuário para stakeholders não técnicos, execuções de avaliação automatizadas em CI, ou promoção multi-ambiente de dev para staging para produção.',
+            a: 'Para equipes de menos de 15 pessoas com menos de 50 prompts em produção, o Git é suficiente. Plataformas de gerenciamento de prompts como PromptLayer, PromptHub e Langfuse adicionam valor quando você precisa de edição baseada em interface de usuário para stakeholders não técnicos, execuções de avaliação automatizadas em CI, ou promoção multi-ambiente de dev para staging para produção.',
           },
           {
             q: 'Como evitamos que os prompts falhem quando os modelos são atualizados?',
-            a: 'Execute seu conjunto de testes quando receber uma notificação de atualização de modelo da OpenAI ou Anthropic. Um conjunto de 20 casos leva menos de 60 segundos para executar no GPT-5.6 e no Claude Sonnet 5 com o PromptQuorum ou um script de API simples. Estabeleça um limiar de taxa de aprovação — se a pontuação cair abaixo de sua linha de base, investigue antes de implantar.',
+            a: 'Rode seu conjunto de testes antes de mudar para um novo ID de modelo e quando um provedor anunciar uma desativação. Defina um limite de aprovação: se o resultado cair abaixo da sua linha de base, investigue antes do deploy.',
           },
           {
             q: 'Em qual modelo de IA uma equipe pequena deve se padronizar?',
-            a: 'Não se padronize em um único modelo. Execute seus prompts mais críticos no GPT-5.6 e no Claude Sonnet 5 e escolha por tipo de tarefa. GPT-5.6 é mais confiável para saída estruturada como JSON e classificação. Claude Sonnet 5 lida com instruções com nuances e múltiplas restrições com menos erros literais. Use Claude 4.5 Haiku ou GPT-5.6 Luna para tarefas de alto volume sensíveis ao custo.',
+            a: 'Não padronize em um único modelo. Rode seus prompts mais críticos no GPT-6.2 Sol e no Claude Sonnet 5.5 e escolha por tipo de tarefa com base nas taxas de aprovação. Para tarefas de alto volume sensíveis a custo, use o Claude Haiku 5.5 ou o GPT-6 Luna.',
           },
           {
             q: 'Quantos prompts precisamos antes de valer a pena construir uma biblioteca compartilhada?',
@@ -1304,7 +1338,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Como gerenciamos o prompt engineering para membros não técnicos da equipe?',
-            a: 'Use um Notion ou Google Doc compartilhado para que stakeholders não técnicos rascunhem o conteúdo do prompt, com um desenvolvedor responsável por estruturá-lo como um arquivo YAML e executar os testes. O PromptQuorum fornece uma interface sem código para executar e comparar prompts sem acesso direto à API, tornando-o utilizável por gerentes de produto e designers.',
+            a: 'Pessoas não técnicas podem rascunhar o conteúdo do prompt em um documento compartilhado no Notion ou Google, e um desenvolvedor o transforma em YAML e roda os testes. Com o PromptQuorum, gerentes de produto e designers podem comparar respostas em um app depois de configuradas as chaves de API ou um modelo local.',
+          },
+          {
+            q: 'Como reverter uma mudança de prompt que piorou os resultados?',
+            a: 'Reverta o commit que alterou o prompt com `git revert`, rode o conjunto de testes de novo e registre o motivo na mensagem do commit. Como cada mudança de template recebe seu próprio número de versão, dá para saber qual versão está em produção.',
+          },
+          {
+            q: 'Os prompts devem ter um status como rascunho ou produção?',
+            a: 'Sim, assim que mais de uma pessoa os editar. Adicione a cada arquivo YAML um campo `status` com draft, review, production ou deprecated. A aplicação deve carregar apenas prompts de produção; os descontinuados ficam no Git para consulta.',
           },
         ],
       },
@@ -1314,9 +1356,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           '[Construa uma biblioteca de prompts para sua equipe](/pt/prompt-engineering/build-a-prompt-library) — estrutura de metadados, organização de pastas e governança de escalada além de 50 prompts',
           '[Como avaliar a qualidade dos prompts: métricas, testes e checklist](/pt/prompt-engineering/how-to-evaluate-prompt-quality) — construção de conjunto de testes de 20 casos, pontuação binária aprovado/reprovado e rubricas LLM-as-judge',
-          '[Como testar prompts em múltiplos modelos](/pt/prompt-engineering/how-to-test-prompts-across-models) — executar o mesmo prompt no GPT-5.6, Claude Sonnet 5 e Gemini 3.1 Pro para encontrar o melhor desempenho por tarefa',
-          '[Melhores plataformas de gerenciamento de prompts (2026)](/pt/prompt-engineering/best-prompt-management-platforms) — quando superar o Git: Braintrust, PromptHub e Vellum comparados para equipes em crescimento',
-          '[GPT-5.6 vs Claude vs Gemini: qual modelo?](/pt/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — seleção de modelo por tipo de tarefa, latência, custo e janela de contexto',
+          '[Como testar prompts em múltiplos modelos](/pt/prompt-engineering/how-to-test-prompts-across-models) — executar o mesmo prompt no GPT-6.2 Sol, Claude Sonnet 5.5 e Gemini 4 Carbon para encontrar o melhor desempenho por tarefa',
+          '[Melhores plataformas de gerenciamento de prompts (2026)](/pt/prompt-engineering/best-prompt-management-platforms) — quando superar o Git: PromptLayer, PromptHub e Langfuse comparados para equipes em crescimento',
+          '[GPT vs Claude vs Gemini: qual modelo?](/pt/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — seleção de modelo por tipo de tarefa, latência, custo e janela de contexto',
           '[Melhores IDEs de prompt engineering (2026)](/pt/prompt-engineering/best-prompt-engineering-ides) — configuração de VS Code e Cursor para edição de arquivos YAML de prompts com realce de sintaxe e snippets compartilhados da equipe',
         ],
       },
@@ -1324,9 +1366,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[OpenAI API Pricing](https://openai.com/api/pricing) — Tarifas de tokens de entrada/saída do GPT-5.6 e GPT-5.6 mini usadas para estimativas de custo neste artigo',
-          '[Anthropic API Pricing](https://www.anthropic.com/pricing) — Tarifas de tokens do Claude 4.6 Sonnet e Claude 4.5 Haiku',
-          '[Google Gemini API Pricing](https://ai.google.dev/pricing) — Janela de contexto e tarifas de tokens do Gemini 3.1 Pro',
+          '[Preços da API da OpenAI](https://developers.openai.com/api/docs/pricing): valores por token do GPT-6.2 Sol e do GPT-6 Luna usados neste artigo',
+          '[Preços da API da Anthropic](https://platform.claude.com/docs/en/about-claude/pricing): valores e janela de contexto do Claude Sonnet 5.5 e do Claude Haiku 5.5',
+          '[Preços da API do Google Gemini](https://ai.google.dev/gemini-api/docs/pricing): valores por token dos modelos Gemini',
           '[GitHub: InnerSource Fundamentals](https://resources.github.com/innersource/fundamentals/) — Princípios de propriedade de código compartilhada e governança aplicáveis a bibliotecas de prompts compartilhadas',
           '[NIST AI Risk Management Framework (AI RMF)](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — Princípios de governança para sistemas de IA em organizações de todos os tamanhos',
         ],
@@ -1336,7 +1378,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
   fr: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-10-29',
+    next_refresh_due: '2027-06-13',
     theme: 'Workflows',
     designSkin: 'hub',
     heroImage: '/images/prompt-engineering-setup-small-teams-overview-hero-fr.webp',
@@ -1348,17 +1390,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
     intro: '**Les petites équipes qui gèrent leurs prompts dans des fils Slack, des notes personnelles et des chaînes de copier-coller se heurtent aux mêmes trois problèmes : travail en double, régressions non documentées et impossibilité de comparer les performances des modèles.** Un setup structuré résout les trois en combinant une bibliothèque partagée, un versioning et un environnement de test. Ce guide vous montre comment le mettre en place en une semaine.',
     leadAnswerBlock: '**Un setup de prompt engineering pour petite équipe requiert quatre éléments : une bibliothèque de prompts partagée, un contrôle de version, un environnement de test et des règles de propriété claires.** Les équipes de 2 à 15 personnes peuvent être opérationnelles en une semaine avec des outils gratuits.',
     publishDate: '2026-04-29',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '8 min de lecture',
     educationalLevel: 'Intermediate',
     audience: 'Petites équipes de développement (2–15 personnes) développant des produits avec les API LLM',
     primaryTerm: 'prompt engineering setup for small teams',
     aboutTopics: ['Gestion de bibliothèque de prompts', 'Workflow de prompts en équipe', 'Tests de prompts multi-modèles'],
     quickFacts: [
-      'Un test de 50 cas sur GPT-5.6 et Claude 4.6 Sonnet coûte moins de 2 $ aux tarifs API d\'avril 2026 ($5/1M tokens en entrée pour GPT-5.6 ; $3/1M pour Claude 4.6 Sonnet)',
+      'Une exécution de 50 cas sur GPT-6.2 Sol et Claude Sonnet 5.5 coûte environ 0,90 $ aux tarifs publics du 13 décembre 2026 (2 $ en entrée et 10 $ en sortie par million de tokens pour chacun), en supposant 2 000 tokens en entrée et 500 en sortie par cas',
       'Git gère l\'historique des versions de prompts sans outil supplémentaire — un fichier YAML dans un dépôt partagé suffit pour les équipes de moins de 15 personnes',
-      'GPT-5.6 et Claude Sonnet 5 produisent des résultats significativement différents sur les tâches créatives, de synthèse et à instructions ambiguës — les tests multi-modèles sont indispensables',
-      'Les équipes de 2–5 personnes peuvent implémenter le setup complet avec uniquement des outils gratuits : Git, VS Code et une clé API partagée',
+      'GPT-6.2 Sol et Claude Sonnet 5.5 produisent des résultats significativement différents sur les tâches créatives, de synthèse et à instructions ambiguës — les tests multi-modèles sont indispensables',
+      'Les équipes de 2 à 5 personnes peuvent monter la bibliothèque avec Git et VS Code sans frais ; les appels API des modèles sont facturés par chaque fournisseur',
     ],
     toc: [
       { label: 'Ce qu\'inclut un setup de prompt engineering',         anchor: '#what-is-prompt-setup' },
@@ -1366,7 +1408,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: 'Stack d\'outils pour le prompt engineering',           anchor: '#tool-stack' },
       { label: 'Construire une bibliothèque de prompts partagée',      anchor: '#shared-library' },
       { label: 'Versioning et tests des prompts',                      anchor: '#versioning-testing' },
-      { label: 'Choisir les modèles IA pour vos prompts',              anchor: '#model-selection' },
+      { label: 'Choisissez un modèle par tâche en en testant deux côte à côte',              anchor: '#model-selection' },
       { label: 'Règles de propriété et de révision',                   anchor: '#governance' },
       { label: 'Plan de setup en une semaine',                         anchor: '#how-to-start' },
       { label: 'Erreurs courantes en prompt engineering',              anchor: '#common-mistakes' },
@@ -1382,7 +1424,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author:    { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified:  '2026-07-13',
+      dateModified:  '2026-12-13',
       url: 'https://www.promptquorum.com/fr/prompt-engineering/prompt-engineering-setup-small-teams',
       inLanguage:       'fr',
       proficiencyLevel: 'Intermediate',
@@ -1397,7 +1439,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     sections: {
       tldrCallout: {
         callouts: [
-          { type: 'tldr', label: 'En bref', text: 'Un setup de prompt engineering pour petite équipe repose sur quatre éléments : une bibliothèque YAML en Git, le versioning sémantique, 20 cas de test avec scoring binaire pass/fail, et un owner désigné par prompt. Les équipes de 2–4 n\'ont pas besoin de revue formelle ; celles de 5–15 ajoutent des PR reviews. Exécutez chaque prompt de production sur GPT-5.6 et Claude avant le déploiement. Le setup complet prend une semaine.' },
+          { type: 'tldr', label: 'En bref', text: 'Un setup de prompt engineering pour petite équipe repose sur quatre éléments : une bibliothèque YAML en Git, le versioning sémantique, 20 cas de test avec scoring binaire pass/fail, et un owner désigné par prompt. Les équipes de 2–4 n\'ont pas besoin de revue formelle ; celles de 5–15 ajoutent des PR reviews. Exécutez chaque prompt de production sur GPT-6.2 Sol et Claude avant le déploiement. Le setup complet prend une semaine.' },
         ],
       },
       tldr: {
@@ -1408,10 +1450,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Les petites équipes ont besoin de 4 composants : une bibliothèque de prompts partagée, Git pour le versioning, un jeu de 20 tests et un owner désigné par prompt',
           'Équipes de 2–4 personnes : un fichier YAML dans Git suffit — pas de revue formelle nécessaire',
           'Équipes de 5–15 personnes : ajoutez une PR review avant de merger toute modification de prompt utilisé en production',
-          'Exécutez chaque prompt nouveau ou modifié sur GPT-5.6 et Claude Sonnet 5 avant le déploiement — les modèles produisent des résultats sensiblement différents sur les tâches ambiguës',
+          'Exécutez chaque prompt nouveau ou modifié sur GPT-6.2 Sol et Claude Sonnet 5.5 avant le déploiement — les modèles produisent des résultats sensiblement différents sur les tâches ambiguës',
           'Le jeu de tests minimum viable est de 20 cas : 10 nominaux, 5 cas limites, 5 inputs adversariaux',
           'Désignez un owner par prompt — sans responsabilité claire, les régressions ne sont jamais corrigées',
-          'PromptQuorum envoie un prompt à plusieurs modèles simultanément et affiche les taux de réussite côte à côte',
+          'PromptQuorum (notre propre produit, bêta gratuite) envoie un prompt à plusieurs modèles et affiche les réponses côte à côte ; c\'est vous qui notez chaque cas de test',
         ],
       },
       whatIs: {
@@ -1446,7 +1488,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { 'Taille d\'équipe': '1–2 personnes', 'Setup recommandé': 'YAML partagé dans Git, un owner par prompt, pas de revue', 'À reporter': 'Environnement de test (à ajouter quand vous déployez pour des utilisateurs)' },
           { 'Taille d\'équipe': '3–5 personnes', 'Setup recommandé': 'Bibliothèque + Git + 20 tests pour les prompts principaux', 'À reporter': 'PR reviews formelles (validation Slack suffit)' },
           { 'Taille d\'équipe': '6–10 personnes', 'Setup recommandé': 'Setup complet : bibliothèque + versioning + test CI au merge', 'À reporter': 'Outil externe de gestion (Git suffit à cette taille)' },
-          { 'Taille d\'équipe': '11–15 personnes', 'Setup recommandé': 'Setup complet + politique de PR review + un owner par zone produit', 'À reporter': 'Outillage custom (utilisez PromptQuorum)' },
+          { 'Taille d\'équipe': '11–15 personnes', 'Setup recommandé': 'Setup complet + politique de PR review + un owner par zone produit', 'À reporter': 'Outillage custom (utilisez des outils existants)' },
         ],
         tableFormat: true,
         callouts: [
@@ -1458,13 +1500,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Stack d\'outils pour le prompt engineering',
         content: [
           '**La plupart des petites équipes n\'ont besoin que de trois outils : un éditeur de code pour rédiger les prompts, Git pour le versioning et une plateforme de tests multi-modèles.** Tout le reste est optionnel jusqu\'à ce qu\'une contrainte spécifique le rende nécessaire.',
-          'Le tableau ci-dessous liste les outils les plus utilisés par les équipes de 2–15 personnes. Commencez par les trois premiers et ajoutez les autres uniquement quand vous atteignez leurs limites spécifiques.',
+          'Le tableau ci-dessous présente des options courantes pour les équipes de 2–15 personnes. Commencez par les trois premiers et ajoutez les autres uniquement quand vous atteignez leurs limites spécifiques.',
         ],
         columns: ['Outil', 'Usage', 'Coût', 'Idéal pour'],
         rows: [
           { 'Outil': 'Git + GitHub/GitLab', 'Usage': 'Versioning des prompts et historique des modifications', 'Coût': 'Gratuit', 'Idéal pour': 'Toutes les tailles d\'équipe' },
           { 'Outil': 'VS Code ou Cursor', 'Usage': 'Rédaction, édition et prévisualisation des fichiers YAML', 'Coût': 'Gratuit', 'Idéal pour': 'Toutes les tailles d\'équipe' },
-          { 'Outil': 'PromptQuorum', 'Usage': 'Envoyer un prompt à GPT-5.6, Claude et Gemini simultanément ; comparer les taux de réussite', 'Coût': 'Offre gratuite disponible', 'Idéal pour': 'Équipes testant des prompts sur plusieurs modèles' },
+          { 'Outil': 'PromptQuorum', 'Usage': 'Envoyer un prompt à plusieurs modèles et comparer les réponses côte à côte', 'Coût': 'Bêta gratuite', 'Idéal pour': 'Équipes testant des prompts sur plusieurs modèles' },
           { 'Outil': 'Langfuse ou Phoenix', 'Usage': 'Monitoring et observabilité des prompts en production', 'Coût': 'Offre gratuite disponible', 'Idéal pour': 'Équipes avec des prompts en production pour de vrais utilisateurs' },
           { 'Outil': 'Notion ou Linear', 'Usage': 'Suivi léger des modifications pour les parties prenantes non techniques', 'Coût': 'Offre gratuite disponible', 'Idéal pour': 'Équipes où des non-développeurs gèrent aussi des prompts' },
         ],
@@ -1476,7 +1518,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Utilisez Notion uniquement comme interface secondaire pour les membres non techniques — la version canonique reste dans Git',
         ],
         callouts: [
-          { type: 'pro-tip', label: 'Démarrage le plus rapide', text: 'Le chemin le plus rapide vers un setup fonctionnel : dépôt Git + VS Code + PromptQuorum. Les trois sont gratuits et installables en moins de 30 minutes. Évaluez des outils plus complexes quand vous avez 20+ prompts en production et que vous connaissez vos vrais goulots d\'étranglement.' },
+          { type: 'pro-tip', label: 'Démarrage le plus rapide', text: 'Un chemin court vers un setup qui fonctionne : un dépôt Git, VS Code et un moyen d\'exécuter un prompt sur deux modèles, comme PromptQuorum ou un petit script API. Évaluez des outils plus complexes quand vous avez plus de 20 prompts en production et connaissez vos vrais points de blocage.' },
         ],
       },
       sharedLibrary: {
@@ -1485,11 +1527,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Une bibliothèque de prompts partagée est un dossier de fichiers YAML dans un dépôt Git, où chaque fichier représente un prompt avec ses métadonnées, son template et le chemin vers son jeu de tests.** Ce format est lisible par les développeurs comme par les membres non techniques, ne nécessite aucun outil supplémentaire et fournit gratuitement un historique de versions complet.',
           'La fiche minimale d\'un prompt requiert six champs : `name` (identifiant unique), `version` (sémantique, ex. `1.2.0`), `owner` (nom GitHub ou email), `model` (modèle cible), `template` (la chaîne du prompt avec des espaces réservés `{{variable}}`) et `last_tested` (date ISO). Ajoutez un champ `test_set_path` dès que vous disposez d\'un jeu de tests.',
+          'Organisez le dossier par tâche (support, revue de code, contenu, par exemple) plutôt que par modèle, car les modèles changent plus souvent que les tâches. Une courte ligne `use_when` dans chaque fichier indique à l\'équipe quand choisir ce prompt.',
         ],
         promptExamples: [
           {
-            bad: 'Stocké dans Slack : « Utilisez ceci : \'Résumez le texte suivant pour un product manager : {{text}}\' — fonctionne bien avec GPT-5.6 »',
-            good: 'name: resume-pour-pm\nversion: 1.2.0\nowner: hans.kuepper@entreprise.fr\nmodel: gpt-4o\ntemplate: |\n  Résumez le texte suivant pour un product manager en 3–5 points.\n  Concentrez-vous sur les décisions requises, pas sur le contexte.\n  Texte : {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/resume-pour-pm.json',
+            bad: 'Stocké dans Slack : « Utilisez ceci : \'Résumez le texte suivant pour un product manager : {{text}}\' — fonctionne bien avec GPT-6.2 Sol »',
+            good: 'name: resume-pour-pm\nversion: 1.2.0\nowner: hans.kuepper@entreprise.fr\nmodel: gpt-6.2-sol\ntemplate: |\n  Résumez le texte suivant pour un product manager en 3–5 points.\n  Concentrez-vous sur les décisions requises, pas sur le contexte.\n  Texte : {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/resume-pour-pm.json',
             badLabel: 'Dispersé (message Slack)',
             goodLabel: 'Entrée de bibliothèque (prompts/resume-pour-pm.yaml)',
           },
@@ -1502,33 +1545,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'versioning-testing',
         title: 'Versioning et tests des prompts',
         content: [
-          '**Versionnez les prompts avec des numéros de version sémantiques dans le fichier YAML et des commits Git pour l\'historique ; testez avec un jeu de 20 cas scorés en binaire pass/fail avant chaque déploiement.** Ces deux pratiques combinées interceptent la majorité des régressions avant qu\'elles n\'atteignent les utilisateurs.',
+          '**Versionnez les prompts avec des numéros de version sémantique dans le fichier YAML et des commits Git pour l\'historique ; avant chaque déploiement, testez avec un jeu de 20 cas notés réussite ou échec.** Ces deux pratiques réunies aident à détecter les régressions avant qu\'elles n\'atteignent les utilisateurs.',
           'Le versioning sémantique (`1.0.0 → 1.1.0 → 2.0.0`) rend l\'impact des modifications immédiatement lisible : un bump mineur signifie un ajustement de formulation ; un bump majeur signifie que le format de sortie ou l\'intention de la tâche a changé. Notez la raison dans le message du commit Git.',
           'Le jeu de tests minimal est de 20 cas. Pour chaque cas, définissez l\'input et un critère binaire unique — « pass » signifie que la sortie satisfait le critère, « fail » qu\'elle ne le satisfait pas. Suivez le taux de réussite comme indicateur de qualité des prompts dans le temps.',
         ],
         callouts: [
           { type: 'key-point', label: 'Taille minimale du jeu de tests', text: '20 cas est le plancher — en dessous, trop de cas limites sont manqués. Au-delà de 50 cas, les gains marginaux de couverture diminuent pour la plupart des prompts de petites équipes. Démarrez à 20 et étendez uniquement quand vous identifiez des catégories de défaillances spécifiques à couvrir.' },
-          { type: 'pro-tip', label: 'Baseline multi-modèles', text: 'Exécutez votre jeu de tests contre GPT-5.6 et Claude Sonnet 5 avant chaque déploiement. Les modèles se mettent à jour sans préavis — un bump de version peut silencieusement changer les taux de réussite sur vos tâches spécifiques. Voir [Tester les prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models) pour le workflow complet.' },
+          { type: 'pro-tip', label: 'Baseline multi-modèles', text: 'Exécutez votre jeu de tests sur GPT-6.2 Sol et Claude Sonnet 5.5 avant chaque déploiement, puis de nouveau avant de passer à un ID de modèle plus récent, car les taux de réussite sur vos tâches peuvent changer. Voir [comment tester des prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models).' },
         ],
       },
       modelSelection: {
         id: 'model-selection',
-        title: 'Choisir les modèles IA pour vos prompts',
+        title: 'Choisissez un modèle par tâche en en testant deux côte à côte',
         content: [
-          '**Commencez avec GPT-5.6 et Claude Sonnet 5 pour la plupart des tâches — exécutez les deux et comparez les taux de réussite sur votre cas d\'usage avant de vous engager sur un modèle.** Le bon modèle dépend du type de tâche, pas des classements généraux.',
-          'GPT-5.6 (OpenAI) et Claude 4.6 Sonnet (Anthropic) sont les deux modèles frontier les plus utilisés pour le prompt engineering en production [en avril 2026](/fr/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model). Pour les documents dépassant 100k tokens, ajoutez Gemini 3.1 Pro. Pour les tâches en volume à faible coût, utilisez Claude 4.5 Haiku ou GPT-5.6 Luna.',
+          '**Commencez par GPT-6.2 Sol et Claude Sonnet 5.5 pour la plupart des tâches : exécutez les deux et comparez les taux de réussite sur votre cas avant d\'en retenir un.** Le bon modèle dépend du type de tâche, pas des classements généraux.',
+          '[GPT-6.2 Sol d\'OpenAI](https://developers.openai.com/api/docs/models) et [Claude Sonnet 5.5 d\'Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview) affichent le même tarif de base : 2 $ en entrée et 10 $ en sortie par million de tokens (13 décembre 2026). Comme autre option à long contexte, ajoutez Gemini 4 Carbon. Pour les tâches à fort volume sensibles au coût, utilisez Claude Haiku 5.5 ou GPT-6 Luna. Voir [quel modèle choisir](/fr/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model).',
         ],
         columns: ['Type de tâche', 'Modèle recommandé', 'Pourquoi'],
         rows: [
-          { 'Type de tâche': 'Sortie structurée (JSON, classification)', 'Modèle recommandé': 'GPT-5.6', 'Pourquoi': 'Mode JSON fiable, suivi cohérent des instructions pour les formats de sortie contraints' },
-          { 'Type de tâche': 'Rédaction longue, instructions nuancées', 'Modèle recommandé': 'Claude Sonnet 5', 'Pourquoi': 'Gère les instructions multi-contraintes avec moins d\'erreurs d\'interprétation littérale' },
-          { 'Type de tâche': 'Génération et revue de code', 'Modèle recommandé': 'GPT-5.6 ou Claude Sonnet 5', 'Pourquoi': 'Les deux sont performants — exécutez les deux et comparez sur votre codebase' },
-          { 'Type de tâche': 'Documents de plus de 100k tokens', 'Modèle recommandé': 'Gemini 3.1 Pro', 'Pourquoi': 'Fenêtre de contexte de 1M tokens ; GPT-5.6 et Claude Sonnet 5 sont limités à 200k tokens' },
-          { 'Type de tâche': 'Tâches en volume à faible coût', 'Modèle recommandé': 'Claude 4.5 Haiku ou GPT-5.6 Luna', 'Pourquoi': 'Les deux sont 10–20× moins chers que les modèles phares avec une qualité acceptable' },
+          { 'Type de tâche': 'Sortie structurée (JSON, classification)', 'Modèle recommandé': 'GPT-6.2 Sol ou Claude Sonnet 5.5', 'Pourquoi': 'Les deux proposent des sorties structurées ; comparez sur votre schéma' },
+          { 'Type de tâche': 'Rédaction longue, instructions nuancées', 'Modèle recommandé': 'Claude Sonnet 5.5 ou GPT-6.2 Sol', 'Pourquoi': 'Comparez sur vos prompts qui cumulent plusieurs contraintes' },
+          { 'Type de tâche': 'Génération et revue de code', 'Modèle recommandé': 'GPT-6.2 Sol ou Claude Sonnet 5.5', 'Pourquoi': 'Testez les deux sur votre code et votre langage' },
+          { 'Type de tâche': 'Documents de plus de 100k tokens', 'Modèle recommandé': 'Claude Sonnet 5.5, GPT-6.2 Sol ou Gemini 4 Carbon', 'Pourquoi': 'Environ 1M de tokens ; OpenAI facture plus au-delà de 272k en entrée' },
+          { 'Type de tâche': 'Tâches en volume à faible coût', 'Modèle recommandé': 'Claude Haiku 5.5 ou GPT-6 Luna', 'Pourquoi': 'Dès 0,10 $ entrée / 0,50 $ sortie par million, contre 2 $ / 10 $' },
         ],
         tableFormat: true,
         callouts: [
-          { type: 'key-point', label: 'PromptQuorum pour la comparaison de modèles', text: 'PromptQuorum envoie un prompt à tous les modèles configurés simultanément et retourne toutes les réponses en une vue avec suivi du taux de réussite — le moyen le plus rapide pour une petite équipe de déterminer quel modèle performe le mieux sans écrire du code d\'appel API par modèle.' },
+          { type: 'key-point', label: 'PromptQuorum pour la comparaison de modèles', text: 'PromptQuorum (notre propre produit) envoie un prompt à plusieurs modèles configurés et affiche les réponses dans une seule vue avec une analyse de consensus. Vous apportez vos clés API ou des modèles locaux et vous notez vous-même chaque cas.' },
         ],
       },
       governance: {
@@ -1541,13 +1584,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Chaque fichier YAML de prompt contient un champ `owner:` nommé (nom GitHub ou adresse email)',
-          'L\'owner reçoit une notification (GitHub/GitLab) quand quelqu\'un d\'autre modifie son prompt',
+          'Le propriétaire est informé quand quelqu\'un d\'autre modifie son prompt, par exemple via un fichier `CODEOWNERS` qui demande sa revue (disponibilité selon votre offre GitHub ou GitLab)',
           'Toute modification de la chaîne `template:` doit incrémenter le numéro de version, même pour de petits ajustements',
           'Les prompts en production doivent passer leur jeu de tests avant que la modification soit mergée dans main',
           'L\'owner est responsable de maintenir le jeu de tests à jour quand le périmètre ou les critères de succès du prompt évoluent',
+          'Un champ `status:` (draft, review, production, deprecated) indique quels prompts l\'application peut charger',
         ],
         callouts: [
-          { type: 'warning', label: 'Quand ne PAS ajouter de revue formelle', text: 'Les équipes de 2–3 personnes en communication quotidienne directe n\'ont pas besoin de PR reviews pour les modifications de prompts. Un message Slack — « resume-pour-pm mis à jour en v1.3.0, raison : GPT-5.6 a modifié le formatage des listes à puces » — est une gouvernance suffisante à cette échelle.' },
+          { type: 'warning', label: 'Quand ne PAS ajouter de revue formelle', text: 'Les équipes de 2–3 personnes en communication quotidienne directe n\'ont pas besoin de PR reviews pour les modifications de prompts. Un message Slack — « resume-pour-pm mis à jour en v1.3.0, raison : GPT-6.2 Sol a modifié le formatage des listes à puces » — est une gouvernance suffisante à cette échelle.' },
         ],
       },
       howToStart: {
@@ -1555,11 +1599,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Plan de setup en une semaine',
         content: '**Le chemin le plus rapide du chaos des prompts à un setup d\'équipe fonctionnel est de six étapes sur cinq jours ouvrés.** Chaque étape a un livrable concret — pas de progrès partiel, pas de « on finira au prochain sprint ».',
         numberedItems: [
-          '**Jour 1 — Audit et attribution de propriété.** Listez tous les prompts utilisés par votre équipe. Pour chacun, notez : où il est stocké, qui l\'a créé, sur quel modèle il s\'exécute. Attribuez un owner nommé. Cette étape prend 1–2 heures et révèle immédiatement la prolifération des prompts — la plupart des équipes découvrent 30–50 % de prompts de plus qu\'elles ne pensaient.',
+          '**Jour 1 : audit et attribution des propriétaires.** Listez tous les prompts utilisés par l\'équipe. Notez pour chacun où il se trouve, qui l\'a écrit et sur quel modèle il tourne. Attribuez à chaque prompt un propriétaire nommé. La liste révèle souvent plus de prompts que prévu.',
           '**Jour 2 — Créer un dépôt de prompts partagé.** Créez un dossier `/prompts` dans votre dépôt de code existant ou un nouveau dépôt Git dédié. Ajoutez un `README.md` avec les champs requis : nom, version, owner, modèle, template, last_tested.',
           '**Jour 3 — Migrer vos 3 prompts les plus critiques en fichiers YAML.** Rédigez-les avec le template complet. Commitez dans le dépôt partagé avec un message comme `feat(prompts): migrer resume-pour-pm vers la bibliothèque v1.0.0`. Ces 3 fichiers constituent le socle de votre bibliothèque.',
           '**Jour 4 — Créer un jeu de 20 tests pour votre prompt le plus important.** Dix inputs nominaux, cinq cas limites (formatage inhabituel, inputs longs, champs manquants), cinq inputs adversariaux. Définissez un critère pass/fail binaire pour chaque cas. Voir [Évaluer la qualité des prompts](/fr/prompt-engineering/how-to-evaluate-prompt-quality) pour le cadre de scoring.',
-          '**Jour 5 — Exécuter le jeu de tests sur au moins 2 modèles.** Utilisez PromptQuorum ou vos propres appels API pour exécuter les 20 cas contre GPT-5.6 et Claude Sonnet 5. Notez le taux de réussite par modèle. Cette baseline est le chiffre le plus important que votre équipe suivra.',
+          '**Jour 5 — Exécuter le jeu de tests sur au moins 2 modèles.** Utilisez PromptQuorum ou vos propres appels API pour exécuter les 20 cas contre GPT-6.2 Sol et Claude Sonnet 5.5. Notez le taux de réussite par modèle. Cette baseline est le chiffre le plus important que votre équipe suivra.',
           '**Semaine 2+ — Étendre la bibliothèque et ajouter des revues.** Migrez vos 5 prochains prompts critiques en fichiers YAML. Pour les équipes de 5 personnes ou plus, ajoutez des PR reviews sur le dossier `/prompts`. Exécutez le jeu de tests complet en CI à chaque merge dans main. Voir [Construire une bibliothèque de prompts](/fr/prompt-engineering/build-a-prompt-library) pour la montée en charge au-delà de 20 prompts.',
         ],
         callouts: [
@@ -1583,8 +1627,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: 'Tester uniquement contre le modèle qui a produit le prompt original',
-            problem: 'Rate les défaillances spécifiques aux modèles et se casse silencieusement lors d\'un changement de modèle ou d\'une mise à jour',
-            fix: 'Exécuter chaque prompt de production sur au moins GPT-5.6 et Claude Sonnet 5 avant le déploiement. Utiliser PromptQuorum pour lancer les deux simultanément en une étape.',
+            problem: 'Les échecs propres à un modèle passent inaperçus et n\'apparaissent qu\'au changement de modèle ou au passage à une version plus récente',
+            fix: 'Exécuter chaque prompt de production sur au moins GPT-6.2 Sol et Claude Sonnet 5.5 avant le déploiement. Utiliser PromptQuorum pour lancer les deux simultanément en une étape.',
           },
           {
             mistake: 'Traiter le versioning comme optionnel jusqu\'à ce que quelque chose casse',
@@ -1594,7 +1638,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             mistake: 'Ajouter un outillage enterprise-grade à une équipe de 3 personnes',
             problem: 'La surcharge dépasse le bénéfice — les équipes passent plus de temps à maintenir la stack qu\'à construire',
-            fix: 'Démarrer avec Git + YAML. Ajouter les [plateformes de gestion de prompts](/fr/prompt-engineering/best-prompt-management-platforms) (Braintrust, PromptHub, Vellum) uniquement quand les limites de Git deviennent une vraie contrainte — typiquement à 10+ personnes ou 50+ prompts en production.',
+            fix: 'Démarrer avec Git + YAML. Ajouter les [plateformes de gestion de prompts](/fr/prompt-engineering/best-prompt-management-platforms) (PromptLayer, PromptHub, Langfuse) uniquement quand les limites de Git deviennent une vraie contrainte — typiquement à 10+ personnes ou 50+ prompts en production.',
           },
         ],
       },
@@ -1613,15 +1657,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Faut-il une plateforme de gestion de prompts ou Git suffit-il ?',
-            a: 'Pour les équipes de moins de 15 personnes avec moins de 50 prompts en production, Git est suffisant. Les plateformes de gestion (Braintrust, PromptHub, Vellum) apportent une valeur ajoutée quand vous avez besoin d\'édition UI pour des parties prenantes non techniques, de runs d\'évaluation automatisés en CI, ou de promotion multi-environnements du dev à la production.',
+            a: 'Pour les équipes de moins de 15 personnes avec moins de 50 prompts en production, Git est suffisant. Les plateformes de gestion (PromptLayer, PromptHub, Langfuse) apportent une valeur ajoutée quand vous avez besoin d\'édition UI pour des parties prenantes non techniques, de runs d\'évaluation automatisés en CI, ou de promotion multi-environnements du dev à la production.',
           },
           {
             q: 'Comment éviter que les prompts se cassent lors des mises à jour de modèles ?',
-            a: 'Exécutez votre jeu de tests dès réception d\'une notification de mise à jour d\'OpenAI ou d\'Anthropic. 20 cas de test s\'exécutent en moins de 60 secondes contre GPT-5.6 et Claude Sonnet 5 avec PromptQuorum. Définissez un seuil de taux de réussite — si le score tombe sous votre baseline, investigez avant de déployer.',
+            a: 'Exécutez votre jeu de tests avant de passer à un nouvel ID de modèle et dès qu\'un fournisseur annonce un retrait. Fixez un seuil de réussite : si le score tombe sous votre référence, analysez avant de déployer.',
           },
           {
             q: 'Sur quel modèle IA une petite équipe devrait-elle se standardiser ?',
-            a: 'Ne vous standardisez pas sur un seul modèle. Exécutez vos prompts les plus critiques sur GPT-5.6 et Claude Sonnet 5 et choisissez selon le type de tâche. GPT-5.6 est plus fiable pour les sorties structurées comme JSON et la classification. Claude Sonnet 5 gère les instructions multi-contraintes avec moins d\'erreurs d\'interprétation littérale. Utilisez Claude 4.5 Haiku ou GPT-5.6 Luna pour les tâches en volume à faible coût.',
+            a: 'Ne vous standardisez pas sur un seul modèle. Exécutez vos prompts les plus critiques sur GPT-6.2 Sol et Claude Sonnet 5.5 et choisissez par type de tâche selon vos taux de réussite. Pour les tâches à fort volume sensibles au coût, utilisez Claude Haiku 5.5 ou GPT-6 Luna.',
           },
           {
             q: 'Combien de prompts faut-il avant qu\'une bibliothèque partagée soit rentable ?',
@@ -1633,7 +1677,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Comment gérer le prompt engineering pour les membres non techniques de l\'équipe ?',
-            a: 'Utilisez un document Notion ou Google Doc partagé pour que les parties prenantes non techniques rédigent le contenu des prompts, un développeur étant responsable de la structuration en YAML et de l\'exécution des tests. PromptQuorum offre une interface no-code pour exécuter et comparer des prompts sans accès direct à l\'API.',
+            a: 'Les personnes non techniques peuvent rédiger le contenu du prompt dans un document Notion ou Google partagé, puis un développeur le met en YAML et lance les tests. Avec PromptQuorum, chefs de produit et designers peuvent comparer les réponses dans une application une fois les clés API ou un modèle local configurés.',
+          },
+          {
+            q: 'Comment annuler une modification de prompt qui a dégradé les résultats ?',
+            a: 'Annulez le commit concerné avec `git revert`, relancez le jeu de tests et notez la raison dans le message de commit. Comme chaque modification de template reçoit son propre numéro de version, vous savez quelle version tourne en production.',
+          },
+          {
+            q: 'Les prompts doivent-ils avoir un statut comme brouillon ou production ?',
+            a: 'Oui, dès que plusieurs personnes les modifient. Ajoutez à chaque fichier YAML un champ `status` avec draft, review, production ou deprecated. L\'application ne charge que les prompts en production ; les prompts obsolètes restent dans Git pour référence.',
           },
         ],
       },
@@ -1643,9 +1695,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           '[Construire une bibliothèque de prompts pour votre équipe](/fr/prompt-engineering/build-a-prompt-library) — structure des métadonnées, organisation des dossiers et gouvernance au-delà de 50 prompts',
           '[Évaluer la qualité des prompts : métriques, tests et checklist](/fr/prompt-engineering/how-to-evaluate-prompt-quality) — construction d\'un jeu de 20 tests, scoring binaire pass/fail et rubriques LLM-as-judge',
-          '[Tester les prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models) — exécuter le même prompt sur GPT-5.6, Claude Sonnet 5 et Gemini 3.1 Pro pour trouver le meilleur performer par tâche',
-          '[Meilleures plateformes de gestion de prompts (2026)](/fr/prompt-engineering/best-prompt-management-platforms) — quand vous dépassez Git : Braintrust, PromptHub et Vellum comparés pour les équipes en croissance',
-          '[GPT-5.6 vs Claude vs Gemini : quel modèle choisir ?](/fr/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — sélection de modèle par type de tâche, latence, coût et fenêtre de contexte',
+          '[Tester les prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models) — exécuter le même prompt sur GPT-6.2 Sol, Claude Sonnet 5.5 et Gemini 4 Carbon pour trouver le meilleur performer par tâche',
+          '[Meilleures plateformes de gestion de prompts (2026)](/fr/prompt-engineering/best-prompt-management-platforms) — quand vous dépassez Git : PromptLayer, PromptHub et Langfuse comparés pour les équipes en croissance',
+          '[GPT vs Claude vs Gemini : quel modèle choisir ?](/fr/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — sélection de modèle par type de tâche, latence, coût et fenêtre de contexte',
           '[Meilleurs IDE pour le prompt engineering (2026)](/fr/prompt-engineering/best-prompt-engineering-ides) — configurer VS Code et Cursor pour l\'édition de fichiers YAML avec coloration syntaxique et snippets partagés',
         ],
       },
@@ -1653,9 +1705,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Tarifs API OpenAI (avril 2026)](https://openai.com/api/pricing) — taux d\'entrée/sortie de tokens GPT-5.6 et GPT-5.6 mini utilisés pour les estimations de coûts dans cet article',
-          '[Tarifs API Anthropic (avril 2026)](https://www.anthropic.com/pricing) — taux de tokens Claude 4.6 Sonnet et Claude 4.5 Haiku',
-          '[Tarifs API Google Gemini (avril 2026)](https://ai.google.dev/pricing) — fenêtre de contexte et taux de tokens Gemini 3.1 Pro',
+          '[Tarifs de l\'API OpenAI](https://developers.openai.com/api/docs/pricing) : prix par token de GPT-6.2 Sol et GPT-6 Luna utilisés dans cet article',
+          '[Tarifs de l\'API Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) : prix et fenêtre de contexte de Claude Sonnet 5.5 et Claude Haiku 5.5',
+          '[Tarifs de l\'API Google Gemini](https://ai.google.dev/gemini-api/docs/pricing) : prix par token des modèles Gemini',
           '[GitHub : InnerSource Fundamentals](https://resources.github.com/innersource/fundamentals/) — principes de propriété partagée du code et de gouvernance applicables aux bibliothèques de prompts',
           '[NIST AI Risk Management Framework (AI RMF)](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — principes de gouvernance pour les systèmes IA dans les organisations de toutes tailles',
         ],
@@ -1664,7 +1716,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
   },
   ja: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-10-29',
+    next_refresh_due: '2027-06-13',
     theme: 'ワークフロー',
     designSkin: 'hub',
     heroImage: '/images/prompt-engineering-setup-small-teams-overview-hero-ja.webp',
@@ -1676,17 +1728,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
     intro: '**SlackスレッドやメモアプリのコピーペーストでPromptを管理している小規模チームは、同じ3つの問題に直面しています：重複作業、未記録のリグレッション、そしてどのモデルが最適かを比較できない問題です。** 構造化されたプロンプトエンジニアリングセットアップは、共有ライブラリ・バージョン管理・テスト環境の3つでこれらを解決します。このガイドでは、1週間で構築する方法を説明します。',
     leadAnswerBlock: '**小規模チーム向けプロンプトエンジニアリングセットアップに必要なものは4つです：共有プロンプトライブラリ、バージョン管理、テスト環境、明確なオーナーシップルール。** 2〜15人のチームは無料ツールとマルチモデルテストプラットフォームを使って1週間で運用開始できます。',
     publishDate: '2026-04-29',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '8分で読める',
     educationalLevel: 'Intermediate',
     audience: 'LLM APIを使ってプロダクトを開発する小規模開発チーム（2〜15人）',
     primaryTerm: 'prompt engineering setup for small teams',
     aboutTopics: ['プロンプトライブラリ管理', 'チームプロンプトワークフロー', 'マルチモデルプロンプトテスト'],
     quickFacts: [
-      'GPT-5.6とClaude 4.6 Sonnetで50件のテスト実行にかかるコストは、2026年4月のAPIレートで2ドル未満です（GPT-5.6：入力100万トークンあたり5ドル、Claude 4.6 Sonnet：3ドル）',
+      'GPT-6.2 SolとClaude Sonnet 5.5で50件のテストを実行する費用は、2026年12月13日時点の定価（両モデルとも100万トークンあたり入力2ドル、出力10ドル）で約0.90ドルです（1件あたり入力2,000、出力500トークンと仮定）',
       'GitはPromptのバージョン履歴を追加ツールなしで管理できます — 15人以下のチームには共有リポジトリのフラットなYAMLファイルで十分です',
-      'GPT-5.6とClaude Sonnet 5は、クリエイティブ・要約・曖昧な指示のタスクで意味のある違いがある出力を生成します — ユーザーへの影響前に差異を検出するにはマルチモデルテストが必要です',
-      '2〜5人のチームは無料ツールのみ（Git、VS Code、共有APIキー）でこのガイドの全セットアップを実装できます',
+      'GPT-6.2 SolとClaude Sonnet 5.5は、クリエイティブ・要約・曖昧な指示のタスクで意味のある違いがある出力を生成します — ユーザーへの影響前に差異を検出するにはマルチモデルテストが必要です',
+      '2〜5人のチームはGitとVS Codeで無料でライブラリを構築できます。モデルのAPI利用料は各プロバイダーから請求されます',
     ],
     toc: [
       { label: 'プロンプトエンジニアリングセットアップに含まれるもの',  anchor: '#what-is-prompt-setup' },
@@ -1694,7 +1746,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: '小規模チームのツールスタック',                     anchor: '#tool-stack' },
       { label: '共有プロンプトライブラリの構築',                    anchor: '#shared-library' },
       { label: 'プロンプトのバージョン管理とテスト',                 anchor: '#versioning-testing' },
-      { label: 'プロンプトに使うAIモデルの選び方',                   anchor: '#model-selection' },
+      { label: '2つのモデルを並べてテストし、タスクごとに選ぶ',                   anchor: '#model-selection' },
       { label: '所有権とレビュールール',                           anchor: '#governance' },
       { label: '1週間でのセットアップ計画',                        anchor: '#how-to-start' },
       { label: 'プロンプトエンジニアリングのよくある失敗',            anchor: '#common-mistakes' },
@@ -1710,7 +1762,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author:    { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified:  '2026-07-13',
+      dateModified:  '2026-12-13',
       url: 'https://www.promptquorum.com/ja/prompt-engineering/prompt-engineering-setup-small-teams',
       inLanguage:       'ja',
       proficiencyLevel: 'Intermediate',
@@ -1725,7 +1777,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     sections: {
       tldrCallout: {
         callouts: [
-          { type: 'tldr', label: 'まとめ', text: '小規模チームのプロンプトエンジニアリングセットアップには4つの要素が必要です：GitのYAMLライブラリ、セマンティックバージョニング、二値pass/failスコアリングによる20件テストセット、Promptごとの担当オーナー。2〜4人のチームは正式なレビュー不要。5〜15人はPRレビューを追加します。本番Promptは毎回GPT-5.6とClaudeで実行してからデプロイします。全セットアップは1週間で完了します。' },
+          { type: 'tldr', label: 'まとめ', text: '小規模チームのプロンプトエンジニアリングセットアップには4つの要素が必要です：GitのYAMLライブラリ、セマンティックバージョニング、二値pass/failスコアリングによる20件テストセット、Promptごとの担当オーナー。2〜4人のチームは正式なレビュー不要。5〜15人はPRレビューを追加します。本番Promptは毎回GPT-6.2 SolとClaudeで実行してからデプロイします。全セットアップは1週間で完了します。' },
         ],
       },
       tldr: {
@@ -1736,10 +1788,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '小規模チームには4つのコンポーネントが必要です：共有Promptライブラリ、Gitバージョン管理、20件テストセット、Promptごとの担当オーナー',
           '2〜4人のチーム：GitのフラットなYAMLファイルで十分 — 正式なレビューステップは不要',
           '5〜15人のチーム：本番で使用しているPromptへの変更をマージする前にPRレビューを追加する',
-          '新規・変更したPromptはデプロイ前に少なくともGPT-5.6とClaude Sonnet 5で実行する — 曖昧なタスクではモデルごとに意味のある違いがあります',
+          '新規・変更したPromptはデプロイ前に少なくともGPT-6.2 SolとClaude Sonnet 5.5で実行する — 曖昧なタスクではモデルごとに意味のある違いがあります',
           '最低限のテストセットは20件：Happy Pathが10件、Edge Caseが5件、Adversarial Inputが5件',
           'Promptごとに担当オーナーを指定する — 明確な責任がなければリグレッションは誰かが対応すると思い込んで放置されます',
-          'PromptQuorumは1つのPromptを複数のモデルに同時送信し、合格率を並べて表示します',
+          'PromptQuorum（当社製品、無料ベータ版）は1つのPromptを複数のモデルに送り、回答を並べて表示します。テストケースの合否は自分で判定します',
         ],
       },
       whatIs: {
@@ -1774,7 +1826,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { 'チーム規模': '1〜2人', '推奨セットアップ': 'GitのYAML共有、Promptごとに1人のオーナー、レビューステップなし', '後回しでよいもの': 'テスト環境（ユーザーにデプロイするタイミングで追加）' },
           { 'チーム規模': '3〜5人', '推奨セットアップ': 'ライブラリ + Git + 主要Promptの20件テストセット', '後回しでよいもの': '正式なPRレビュー（Slackでの承認で十分）' },
           { 'チーム規模': '6〜10人', '推奨セットアップ': '完全セットアップ：ライブラリ + バージョン管理 + マージ時のCIテスト実行', '後回しでよいもの': '外部Prompt管理ツール（この規模ではGitで十分）' },
-          { 'チーム規模': '11〜15人', '推奨セットアップ': '完全セットアップ + PRレビューポリシー + 製品エリアごとのPromptオーナー', '後回しでよいもの': 'カスタムツール（PromptQuorumを使用）' },
+          { 'チーム規模': '11〜15人', '推奨セットアップ': '完全セットアップ + PRレビューポリシー + 製品エリアごとのPromptオーナー', '後回しでよいもの': 'カスタムツール（既存ツールを使用）' },
         ],
         tableFormat: true,
         callouts: [
@@ -1786,13 +1838,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '小規模チームのツールスタック',
         content: [
           '**ほとんどの小規模チームに必要なツールは3つだけです：Promptを書くコードエディタ、バージョン管理のためのGit、出力を比較するためのマルチモデルテストプラットフォーム。** その他はすべて、特定の制約が必要にするまでオプションです。',
-          '以下の表は、2〜15人のチームで最もよく使われるツールをまとめたものです。最初の3つから始め、それらの具体的な限界に達した場合にのみ他を追加してください。',
+          '以下の表は、2〜15人のチームでよく使われる選択肢をまとめたものです。最初の3つから始め、それらの具体的な限界に達した場合にのみ他を追加してください。',
         ],
         columns: ['ツール', '用途', 'コスト', '最適なケース'],
         rows: [
           { 'ツール': 'Git + GitHub/GitLab', '用途': 'Promptのバージョン管理と変更履歴', 'コスト': '無料', '最適なケース': 'すべてのチーム規模' },
           { 'ツール': 'VS CodeまたはCursor', '用途': 'Prompt YAMLファイルの作成・編集・プレビュー', 'コスト': '無料', '最適なケース': 'すべてのチーム規模' },
-          { 'ツール': 'PromptQuorum', '用途': '1つのPromptをGPT-5.6、Claude、Geminiに同時送信して合格率を並べて比較', 'コスト': '無料プランあり', '最適なケース': '複数モデルでPromptをテストするチーム' },
+          { 'ツール': 'PromptQuorum', '用途': '1つのPromptを複数モデルに送り、回答を並べて比較', 'コスト': '無料ベータ版', '最適なケース': '複数モデルでPromptをテストするチーム' },
           { 'ツール': 'LangfuseまたはPhoenix', '用途': '本番Promptの監視とオブザーバビリティ', 'コスト': '無料プランあり', '最適なケース': '実際のユーザーに本番Promptをサービス提供しているチーム' },
           { 'ツール': 'NotionまたはLinear', '用途': '非技術系ステークホルダー向けの軽量Prompt変更追跡', 'コスト': '無料プランあり', '最適なケース': '非開発者もPromptを管理するチーム' },
         ],
@@ -1804,7 +1856,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'NotionはYAMLファイルを使えない非技術系チームメンバーのためのセカンダリインターフェースとしてのみ使用 — 正式バージョンはGitに保管',
         ],
         callouts: [
-          { type: 'pro-tip', label: '最速のスタート', text: '機能的なセットアップへの最短経路：Git + VS Code + PromptQuorum。3つすべて無料で30分以内にインストールできます。実際のボトルネックを把握した上で、20件以上の本番Promptができてから複雑なツールを評価してください。' },
+          { type: 'pro-tip', label: '最速のスタート', text: '動くセットアップへの近道は、Gitリポジトリ、VS Code、そしてPromptを2つのモデルで実行する手段（PromptQuorumや小さなAPIスクリプトなど）です。より複雑なツールは、本番Promptが20件以上になり、実際のボトルネックが分かってから検討してください。' },
         ],
       },
       sharedLibrary: {
@@ -1813,11 +1865,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**共有Promptライブラリとは、GitリポジトリのYAMLファイルのフォルダで、各ファイルがPromptをメタデータ・テンプレート文字列・テストセットパスとともに表現したものです。** このフォーマットは開発者と非技術系チームメンバーの両方が読め、追加ツールが不要で、バージョン履歴が無料で完全に得られます。',
           '最小限のPromptレコードには6つのフィールドが必要です：`name`（一意の識別子）、`version`（セマンティック、例：`1.2.0`）、`owner`（GitHubユーザー名またはメール）、`model`（対象モデル）、`template`（`{{変数}}`プレースホルダー付きのPrompt文字列）、`last_tested`（ISO日付）。テストセットができたら`test_set_path`フィールドを追加します。',
+          'フォルダはモデル別ではなく、サポート、コードレビュー、コンテンツなどのタスク別に整理します。モデルはタスクより頻繁に変わるためです。各ファイルに短い`use_when`の行を入れると、どのPromptをいつ使うかがチームに伝わります。',
         ],
         promptExamples: [
           {
-            bad: 'Slackに保管：「これ使って：\'{{text}}をプロダクトマネージャー向けに要約してください\' — GPT-5.6でうまく動きます」',
-            good: 'name: pm-muke-yoyaku\nversion: 1.2.0\nowner: hans.kuepper@company.co.jp\nmodel: gpt-4o\ntemplate: |\n  以下のテキストをプロダクトマネージャー向けに3〜5項目の箇条書きで要約してください。\n  背景ではなく、必要な意思決定に焦点を当ててください。\n  テキスト：{{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/pm-muke-yoyaku.json',
+            bad: 'Slackに保管：「これ使って：\'{{text}}をプロダクトマネージャー向けに要約してください\' — GPT-6.2 Solでうまく動きます」',
+            good: 'name: pm-muke-yoyaku\nversion: 1.2.0\nowner: hans.kuepper@company.co.jp\nmodel: gpt-6.2-sol\ntemplate: |\n  以下のテキストをプロダクトマネージャー向けに3〜5項目の箇条書きで要約してください。\n  背景ではなく、必要な意思決定に焦点を当ててください。\n  テキスト：{{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/pm-muke-yoyaku.json',
             badLabel: '分散（Slackメッセージ）',
             goodLabel: 'ライブラリエントリ（prompts/pm-muke-yoyaku.yaml）',
           },
@@ -1830,33 +1883,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'versioning-testing',
         title: 'プロンプトのバージョン管理とテスト',
         content: [
-          '**YAMLファイルのセマンティックバージョン番号とGitコミットで履歴を管理し、毎デプロイ前に二値pass/failスコアリングによる20件テストセットでテストします。** この2つの実践を組み合わせることで、ユーザーに届く前にPromptリグレッションの大部分を検出できます。',
+          '**YAMLファイルのセマンティックバージョン番号とGitコミットで履歴を管理し、デプロイ前には毎回、合否の2値で採点する20件のテストセットを実行します。** この2つを組み合わせると、Promptの退行がユーザーに届く前に発見しやすくなります。',
           'セマンティックバージョニング（`1.0.0 → 1.1.0 → 2.0.0`）により変更の影響が即座にわかります：マイナーバンプは文言の調整、メジャーバンプは出力フォーマットまたはタスクの意図が変わったことを意味します。ファイル変更とともにGitコミットメッセージに理由を記録します。',
           '最小限のテストセットは20件です。各ケースについて、入力と1つの二値基準を定義します — 「pass」は出力が基準を満たすこと、「fail」は満たさないことを意味します。経時的なPrompt品質指標として合格率を追跡します。',
         ],
         callouts: [
           { type: 'key-point', label: 'テストセットの最小サイズ', text: '20件が最低ラインです — それより少ないとEdge Caseが多く見落とされます。50件を超えると、ほとんどの小規模チームの本番Promptではカバレッジの限界効果が逓減します。20件から始めて、カバーすべき特定の失敗カテゴリを特定した場合にのみ拡張します。' },
-          { type: 'pro-tip', label: 'マルチモデルベースライン', text: 'デプロイ前に毎回GPT-5.6とClaude Sonnet 5に対してテストセットを実行します。モデルは予告なくアップデートされます — バージョンバンプにより特定のタスクでの合格率がサイレントに変わることがあります。完全な比較ワークフローについては[複数モデルでのPromptテスト方法](/ja/prompt-engineering/how-to-test-prompts-across-models)を参照してください。' },
+          { type: 'pro-tip', label: 'マルチモデルベースライン', text: 'デプロイのたびに、また新しいモデルIDへ切り替える前にも、テストセットをGPT-6.2 SolとClaude Sonnet 5.5の両方で実行してください。自分のタスクでの合格率は変わることがあります。詳しくは[複数モデルでのPromptテスト](/ja/prompt-engineering/how-to-test-prompts-across-models)をご覧ください。' },
         ],
       },
       modelSelection: {
         id: 'model-selection',
-        title: 'プロンプトに使うAIモデルの選び方',
+        title: '2つのモデルを並べてテストし、タスクごとに選ぶ',
         content: [
-          '**ほとんどのタスクはGPT-5.6とClaude Sonnet 5から始めてください — 1つのモデルに絞る前に、両方を実行して特定のユースケースでの合格率を比較します。** 適切なモデルはタスクの種類に依存します。一般的なリーダーボードランキングではありません。',
-          'GPT-5.6（OpenAI）とClaude 4.6 Sonnet（Anthropic）は、[2026年4月時点で](/ja/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)本番プロンプトエンジニアリングで最も広く使われている2つのフロンティアモデルです。100kトークンを超えるドキュメントにはGemini 3.1 Proを追加します。コスト重視の大量処理タスクにはClaude 4.5 HaikuまたはGPT-5.6 Lunaを使用します。',
+          '**ほとんどのタスクはGPT-6.2 SolとClaude Sonnet 5.5から始めます。両方を実行し、自分のユースケースでの合格率を比べてから決めてください。** 適切なモデルは総合ランキングではなくタスクの種類で決まります。',
+          '[OpenAIのGPT-6.2 Sol](https://developers.openai.com/api/docs/models)と[AnthropicのClaude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/models/overview)は基本定価が同じで、100万トークンあたり入力2ドル、出力10ドルです（2026年12月13日時点）。長いコンテキストの別の選択肢としてGemini 4 Carbonがあります。大量処理でコストを重視する場合はClaude Haiku 5.5かGPT-6 Lunaを使います。[モデルの選び方](/ja/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)も参照してください。',
         ],
         columns: ['タスクの種類', '推奨モデル', '理由'],
         rows: [
-          { 'タスクの種類': '構造化出力（JSON、分類）', '推奨モデル': 'GPT-5.6', '理由': '信頼性の高いJSONモード、制約された出力フォーマットへの一貫した指示遵守' },
-          { 'タスクの種類': '長文生成、ニュアンスのある指示', '推奨モデル': 'Claude Sonnet 5', '理由': '文字通りの解釈エラーが少なく複数制約の指示を処理' },
-          { 'タスクの種類': 'コード生成とレビュー', '推奨モデル': 'GPT-5.6またはClaude Sonnet 5', '理由': '両方とも高性能 — 特定のコードベースと言語で両方を実行して比較' },
-          { 'タスクの種類': '100kトークン超えのドキュメント', '推奨モデル': 'Gemini 3.1 Pro', '理由': '100万トークンのコンテキストウィンドウ；GPT-5.6とClaude Sonnet 5は両方とも200kトークンが上限' },
-          { 'タスクの種類': 'コスト重視の大量タスク', '推奨モデル': 'Claude 4.5 HaikuまたはGPT-5.6 Luna', '理由': '多くの本番タスクで十分な品質で、フラッグシップモデルより10〜20倍安い' },
+          { 'タスクの種類': '構造化出力（JSON、分類）', '推奨モデル': 'GPT-6.2 SolまたはClaude Sonnet 5.5', '理由': 'どちらも構造化出力に対応。自社スキーマで合格率を比較' },
+          { 'タスクの種類': '長文生成、ニュアンスのある指示', '推奨モデル': 'Claude Sonnet 5.5またはGPT-6.2 Sol', '理由': '複数の制約を含む自分のPromptで比較' },
+          { 'タスクの種類': 'コード生成とレビュー', '推奨モデル': 'GPT-6.2 SolまたはClaude Sonnet 5.5', '理由': '自社のコードと言語で両方を実行' },
+          { 'タスクの種類': '100kトークン超えのドキュメント', '推奨モデル': 'Claude Sonnet 5.5、GPT-6.2 Sol、Gemini 4 Carbon', '理由': '約100万トークン。OpenAIは入力27.2万超で料金が上がる' },
+          { 'タスクの種類': 'コスト重視の大量タスク', '推奨モデル': 'Claude Haiku 5.5またはGPT-6 Luna', '理由': '100万トークンあたり入力0.10ドル・出力0.50ドルから（上位は2/10ドル）' },
         ],
         tableFormat: true,
         callouts: [
-          { type: 'key-point', label: 'PromptQuorumでモデル比較', text: 'PromptQuorumは設定されたすべてのモデルに1つのPromptを同時送信し、合格率追跡付きで1つのビューにすべての回答を返します — モデルごとのAPIコードを書かずに特定のタスクに最適なモデルを決定する最短経路です。' },
+          { type: 'key-point', label: 'PromptQuorumでモデル比較', text: 'PromptQuorum（当社製品）は1つのPromptを設定済みの複数モデルに送り、回答をコンセンサス分析とともに1画面に表示します。APIキーかローカルモデルは自分で用意し、合否も自分で判定します。' },
         ],
       },
       governance: {
@@ -1869,13 +1922,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Prompt YAMLファイルごとに担当`owner:`フィールド（GitHubユーザー名またはメールアドレス）を記載',
-          '他の誰かがPromptを変更したとき、オーナーに通知（GitHub/GitLab）が届く',
+          '他の人がPromptを変更したことがオーナーに伝わるようにします。たとえば`CODEOWNERS`ファイルでレビューを依頼します（利用可否はGitHubやGitLabのプランによります）',
           '`template:`文字列への変更は、軽微な文言変更であってもバージョン番号を更新する必要がある',
           '本番Promptは変更をmainにマージする前にテストセットにパスする必要がある',
           'PromptのスコープやSuccess Criteriaが変わった場合、オーナーがテストセットを最新の状態に保つ責任を持つ',
+          '`status:`フィールド（draft、review、production、deprecated）で、アプリが読み込んでよいPromptを示す',
         ],
         callouts: [
-          { type: 'warning', label: '正式なレビューが不要な場合', text: '毎日直接コミュニケーションを取っている2〜3人のチームはPrompt変更にPRレビューは必要ありません。Slackメッセージ — 「pm-muke-yoyakuをv1.3.0に更新、理由：GPT-5.6が箇条書きフォーマットの処理を変更」— でもこの規模には十分なガバナンスです。' },
+          { type: 'warning', label: '正式なレビューが不要な場合', text: '毎日直接コミュニケーションを取っている2〜3人のチームはPrompt変更にPRレビューは必要ありません。Slackメッセージ — 「pm-muke-yoyakuをv1.3.0に更新、理由：GPT-6.2 Solが箇条書きフォーマットの処理を変更」— でもこの規模には十分なガバナンスです。' },
         ],
       },
       howToStart: {
@@ -1883,11 +1937,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '1週間でのセットアップ計画',
         content: '**Promptの混乱から機能的なチームセットアップへの最短経路は、5営業日で6ステップです。** 各ステップに具体的な成果物があります — 部分的な進捗や「次のスプリントで完了する」は許しません。',
         numberedItems: [
-          '**Day 1 — 棚卸しとオーナーシップの割り当て。** チームが使用するすべてのPromptをリストアップします。それぞれについて：保存場所、作成者、使用モデルを記録します。各Promptに担当オーナーを割り当てます。1〜2時間でPromptの乱立がすぐに明らかになります — ほとんどのチームが想定より30〜50%多くのPromptを発見します。',
+          '**1日目：棚卸しとオーナーの割り当て。** チームが使うPromptをすべて書き出し、保存場所、作成者、実行モデルを記録します。各Promptに担当者を1人決めます。書き出すと、想定より多くのPromptが見つかることがよくあります。',
           '**Day 2 — 共有Promptリポジトリの作成。** 既存のコードリポジトリに`/prompts`フォルダを作るか、新しい専用Gitリポジトリを作成します。必須フィールド（name、version、owner、model、template、last_tested）を含む`README.md`を追加します。',
           '**Day 3 — 最重要Promptを3つYAMLファイルに移行。** 完全なメタデータテンプレートで記述します。`feat(prompts): pm-muke-yoyakuをライブラリv1.0.0に移行`のようなメッセージとともに共有リポジトリにコミットします。この3ファイルがライブラリの基盤です。',
           '**Day 4 — 最重要Promptの20件テストセット作成。** Happy Pathが10件、Edge Caseが5件（特殊フォーマット、長い入力、必須フィールドの欠落）、Adversarial Inputが5件（Promptの指示を上書きしようとする入力）。各ケースのpass/fail二値基準を定義します。スコアリングフレームワークについては[Prompt品質の評価方法](/ja/prompt-engineering/how-to-evaluate-prompt-quality)を参照してください。',
-          '**Day 5 — 少なくとも2つのモデルでテストセットを実行。** PromptQuorumまたは独自のAPIコールを使って20件をGPT-5.6とClaude Sonnet 5に対して実行します。各モデルの合格率を記録します。このベースラインがチームが追跡する最も重要な数値です — 今後のPrompt変更はすべてこれを維持または上回る必要があります。',
+          '**Day 5 — 少なくとも2つのモデルでテストセットを実行。** PromptQuorumまたは独自のAPIコールを使って20件をGPT-6.2 SolとClaude Sonnet 5.5に対して実行します。各モデルの合格率を記録します。このベースラインがチームが追跡する最も重要な数値です — 今後のPrompt変更はすべてこれを維持または上回る必要があります。',
           '**Week 2以降 — ライブラリを拡張してレビューを追加。** 次の重要Prompt5つをYAMLファイルに移行します。チームが5人以上の場合は`/prompts`フォルダへのPRレビューを追加します。mainへのマージのたびにCIで全テストセットを実行します。20件以上へのスケールアップについては[Promptライブラリの構築](/ja/prompt-engineering/build-a-prompt-library)を参照してください。',
         ],
         callouts: [
@@ -1911,8 +1965,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: '元のPromptを作成したモデルでのみテストする',
-            problem: 'モデル固有の失敗を見落とし、モデルを切り替えたとき、または元のモデルがウェイトを更新したときサイレントに壊れる',
-            fix: 'デプロイ前に毎回、少なくともGPT-5.6とClaude Sonnet 5に対して本番Promptを実行します。PromptQuorumを使って両方を1ステップで同時に実行します。',
+            problem: 'モデル固有の失敗を見落とし、モデルを切り替えたり新しいバージョンに移ったりして初めて表面化します',
+            fix: 'デプロイ前に毎回、少なくともGPT-6.2 SolとClaude Sonnet 5.5に対して本番Promptを実行します。PromptQuorumを使って両方を1ステップで同時に実行します。',
           },
           {
             mistake: '何かが壊れるまでバージョン管理をオプション扱いにする',
@@ -1922,7 +1976,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             mistake: '3人チームにエンタープライズ向けツールを追加する',
             problem: 'オーバーヘッドがメリットを上回る — Promptを使う機能の構築よりツールスタックの維持に時間を費やす',
-            fix: 'Git + YAMLから始めます。Gitの限界が実際のボトルネックになった場合（通常10人以上または50件以上の本番Promptの時点）にのみ[Prompt管理プラットフォーム](/ja/prompt-engineering/best-prompt-management-platforms)（Braintrust、PromptHub、Vellum）を追加します。',
+            fix: 'Git + YAMLから始めます。Gitの限界が実際のボトルネックになった場合（通常10人以上または50件以上の本番Promptの時点）にのみ[Prompt管理プラットフォーム](/ja/prompt-engineering/best-prompt-management-platforms)（PromptLayer、PromptHub、Langfuse）を追加します。',
           },
         ],
       },
@@ -1941,15 +1995,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Prompt管理プラットフォームを使うべきですか、それともGitだけで十分ですか？',
-            a: '本番Promptが50件未満の15人以下のチームにはGitで十分です。Braintrust、PromptHub、VellumなどのPrompt管理プラットフォームは、非技術系ステークホルダー向けのUI編集、CIでの自動評価実行、開発環境からステージング・本番への多環境プロモーションが必要になった時点で価値を発揮します。',
+            a: '本番Promptが50件未満の15人以下のチームにはGitで十分です。PromptLayer、PromptHub、LangfuseなどのPrompt管理プラットフォームは、非技術系ステークホルダー向けのUI編集、CIでの自動評価実行、開発環境からステージング・本番への多環境プロモーションが必要になった時点で価値を発揮します。',
           },
           {
             q: 'モデルのアップデート時にPromptが壊れないようにするにはどうすればよいですか？',
-            a: 'OpenAIやAnthropicからモデルアップデートの通知を受け取ったら、テストセットを実行します。20件のテストセットはPromptQuorumまたは簡単なAPIスクリプトでGPT-5.6とClaude Sonnet 5の両方に対して60秒以内に実行できます。合格率の閾値を設定し、ベースラインを下回った場合はデプロイ前に調査してください。',
+            a: '新しいモデルIDに移る前と、プロバイダーが提供終了を告知したときにテストセットを実行します。合格率のしきい値を決め、ベースラインを下回ったらデプロイ前に原因を調べてください。',
           },
           {
             q: '小規模チームはどのAIモデルに統一すべきですか？',
-            a: '1つのモデルに統一しないでください。最も重要なPromptをGPT-5.6とClaude Sonnet 5の両方で実行し、タスクの種類ごとに選択してください。GPT-5.6はJSONや分類などの構造化された出力に信頼性が高いです。Claude Sonnet 5は複数制約の指示を文字通りの解釈エラーが少なく処理します。コスト重視の大量処理タスクにはClaude 4.5 HaikuまたはGPT-5.6 Lunaを使用してください。',
+            a: '1つのモデルに統一しないでください。重要なPromptをGPT-6.2 SolとClaude Sonnet 5.5の両方で実行し、合格率を見てタスクごとに選びます。大量処理でコストを重視する場合はClaude Haiku 5.5かGPT-6 Lunaを使います。',
           },
           {
             q: '共有ライブラリを構築する価値があるのは何件からですか？',
@@ -1961,7 +2015,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '非技術系チームメンバーのためのPromptエンジニアリングをどのように管理しますか？',
-            a: '非技術系ステークホルダーがPromptの内容をドラフトするための共有NotionまたはGoogle Docを使用し、開発者がYAMLファイルとして構造化してテストを実行する責任を持ちます。PromptQuorumはAPIアクセスなしでPromptを実行・比較できるノーコードインターフェースを提供しており、プロダクトマネージャーやデザイナーも使用できます。',
+            a: '非技術系のメンバーは共有のNotionやGoogleドキュメントでPromptの内容を下書きし、開発者がYAMLに整えてテストを実行します。APIキーかローカルモデルを設定すれば、PMやデザイナーもPromptQuorumのアプリでモデルの回答を比較できます。',
+          },
+          {
+            q: '結果が悪くなったPromptの変更はどう戻せばよいですか？',
+            a: 'そのPromptを変更したコミットを`git revert`で取り消し、テストセットを再実行して、理由をコミットメッセージに残します。テンプレートを変えるたびにバージョン番号が付くので、本番で動いている版が分かります。',
+          },
+          {
+            q: 'Promptに下書きや本番などのステータスを付けるべきですか？',
+            a: '複数人が編集するなら付けるべきです。各YAMLファイルにdraft、review、production、deprecatedのいずれかを持つ`status`フィールドを加えます。アプリは本番のPromptだけを読み込み、廃止したものは参照用にGitに残します。',
           },
         ],
       },
@@ -1971,9 +2033,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           '[チームのためのPromptライブラリの構築](/ja/prompt-engineering/build-a-prompt-library) — メタデータ構造、フォルダ構成、50件以上へのガバナンスのスケール',
           '[Prompt品質の評価方法：メトリクス、テスト、チェックリスト](/ja/prompt-engineering/how-to-evaluate-prompt-quality) — 20件テストセットの構築、二値pass/failスコアリング、LLM-as-Judgeルーブリック',
-          '[複数モデルでのPromptテスト方法](/ja/prompt-engineering/how-to-test-prompts-across-models) — タスクごとのベストパフォーマーを見つけるためにGPT-5.6、Claude Sonnet 5、Gemini 3.1 Proで同じPromptを実行',
-          '[ベストPrompt管理プラットフォーム（2026年）](/ja/prompt-engineering/best-prompt-management-platforms) — Gitを超えたとき：成長するチームのためのBraintrust、PromptHub、Vellumの比較',
-          '[GPT-5.6 vs Claude vs Gemini：どのモデルを選ぶ？](/ja/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — タスクの種類、レイテンシ、コスト、コンテキストウィンドウによるモデル選択',
+          '[複数モデルでのPromptテスト方法](/ja/prompt-engineering/how-to-test-prompts-across-models) — タスクごとのベストパフォーマーを見つけるためにGPT-6.2 Sol、Claude Sonnet 5.5、Gemini 4 Carbonで同じPromptを実行',
+          '[ベストPrompt管理プラットフォーム（2026年）](/ja/prompt-engineering/best-prompt-management-platforms) — Gitを超えたとき：成長するチームのためのPromptLayer、PromptHub、Langfuseの比較',
+          '[GPT vs Claude vs Gemini：どのモデルを選ぶ？](/ja/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — タスクの種類、レイテンシ、コスト、コンテキストウィンドウによるモデル選択',
           '[ベストPromptエンジニアリングIDE（2026年）](/ja/prompt-engineering/best-prompt-engineering-ides) — シンタックスハイライトとチーム共有スニペット付きYAML Promptファイル編集のためのVS CodeとCursorの設定',
         ],
       },
@@ -1981,9 +2043,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: '参考資料',
         items: [
-          '[OpenAI APIの料金（2026年4月）](https://openai.com/api/pricing) — この記事のコスト試算に使用したGPT-5.6およびGPT-5.6 miniの入出力トークンレート',
-          '[Anthropic APIの料金（2026年4月）](https://www.anthropic.com/pricing) — Claude 4.6 SonnetおよびClaude 4.5 Haikuのトークンレート',
-          '[Google Gemini APIの料金（2026年4月）](https://ai.google.dev/pricing) — Gemini 3.1 Proのコンテキストウィンドウとトークンレート',
+          '[OpenAI API料金](https://developers.openai.com/api/docs/pricing)：本記事で使用したGPT-6.2 SolとGPT-6 Lunaのトークン単価',
+          '[Anthropic API料金](https://platform.claude.com/docs/en/about-claude/pricing)：Claude Sonnet 5.5とClaude Haiku 5.5の単価とコンテキスト長',
+          '[Google Gemini API料金](https://ai.google.dev/gemini-api/docs/pricing)：Geminiモデルのトークン単価',
           '[GitHub: InnerSource Fundamentals](https://resources.github.com/innersource/fundamentals/) — 共有Promptライブラリに適用できるコードの共有所有権とガバナンスの原則',
           '[NIST AI Risk Management Framework (AI RMF)](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — あらゆる規模の組織におけるAIシステムのガバナンス原則',
         ],
@@ -1992,7 +2054,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
   },
   zh: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-10-29',
+    next_refresh_due: '2027-06-13',
     theme: '工作流',
     designSkin: 'hub',
     heroImage: '/images/prompt-engineering-setup-small-teams-overview-hero-zh.webp',
@@ -2004,17 +2066,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
     intro: '**大多数小团队将Prompt存储在Slack消息、个人笔记本和复制粘贴链中，面临三个相同问题：工作重复、回归无记录、无法比较哪个模型在其任务上表现最佳。**结构化Prompt工程设置通过共享库、版本控制和测试框架解决所有三个问题。本指南展示如何在一周内完成搭建。',
     leadAnswerBlock: '**小团队Prompt工程设置需要四个要素：共享Prompt库、版本控制、测试框架和明确的Ownership规则。**2–15人团队使用免费工具和多模型测试平台，可在一周内完全投入运营。',
     publishDate: '2026-04-29',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '阅读约8分钟',
     educationalLevel: 'Intermediate',
     audience: '使用LLM API构建产品的小型开发团队（2–15人）',
     primaryTerm: '小团队Prompt工程设置',
     aboutTopics: ['Prompt库管理', '团队Prompt工作流', '多模型Prompt测试'],
     quickFacts: [
-      'GPT-5.6和Claude 4.6 Sonnet在2026年4月API定价下，50条测试集跨模型运行成本低于$2（GPT-5.6输入$5/百万token；Claude 4.6 Sonnet输入$3/百万token）',
+      '在GPT-6.2 Sol和Claude Sonnet 5.5上运行50条测试，按2026年12月13日的标价（两者均为每百万token输入2美元、输出10美元）约需0.90美元（按每条输入2,000、输出500 token估算）',
       'Git无需额外工具即可处理Prompt版本历史——共享仓库中的YAML或JSON文件对15人以下团队已足够',
-      'GPT-5.6和Claude Sonnet 5在创意写作、摘要和模糊指令任务上产生显著不同的输出——必须通过多模型测试才能在影响用户前发现差异',
-      '2–5人团队只需免费工具即可完成本指南的全部设置：Git、VS Code和共享API密钥',
+      'GPT-6.2 Sol和Claude Sonnet 5.5在创意写作、摘要和模糊指令任务上产生显著不同的输出——必须通过多模型测试才能在影响用户前发现差异',
+      '2–5人团队可以用Git和VS Code免费搭建Prompt库；模型API调用由各服务商计费',
     ],
     toc: [
       { label: '核心要点',                              anchor: '#key-takeaways' },
@@ -2023,7 +2085,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: '小团队所需工具栈',                       anchor: '#tool-stack' },
       { label: '如何构建共享Prompt库',                   anchor: '#shared-library' },
       { label: '如何对Prompt进行版本控制和测试',          anchor: '#versioning-testing' },
-      { label: '小团队如何选择AI模型',                   anchor: '#model-selection' },
+      { label: '并排测试两个模型，按任务选择',                   anchor: '#model-selection' },
       { label: 'Ownership和审查规则',                    anchor: '#governance' },
       { label: '一周内完成Prompt工程设置',               anchor: '#how-to-start' },
       { label: '最常见的错误',                           anchor: '#common-mistakes' },
@@ -2039,7 +2101,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified: '2026-08-31',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/zh/prompt-engineering/prompt-engineering-setup-small-teams',
       inLanguage: 'zh',
       proficiencyLevel: 'Intermediate',
@@ -2054,7 +2116,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     sections: {
       tldrCallout: {
         callouts: [
-          { type: 'tldr', label: '概要', text: '小团队需要4个组件：Prompt库、Git版本控制、20条测试集和每个Prompt的指定Owner。使用Git和免费API工具，一周内即可完成设置。PromptQuorum将一个Prompt同时分发至多个模型并并排显示通过率，无需编写对比代码。' },
+          { type: 'tldr', label: '概要', text: '小团队需要4个组件：Prompt库、Git版本控制、20条测试集和每个Prompt的指定Owner。使用Git和代码编辑器（模型API调用另行计费），一周内即可完成设置。PromptQuorum（我们自己的产品）将一个Prompt同时发给多个模型并并排显示回答，无需编写对比代码。' },
         ],
       },
       tldr: {
@@ -2063,11 +2125,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         items: [
           '小团队需要4个组件：共享Prompt库、Git版本控制、20条测试集和每个Prompt一名指定Owner',
+          '生产环境Prompt的任何变更，都应在合并前通过其测试集',
           '5人以下团队：Git中的YAML文件已足够；5–15人团队：添加PR审查步骤',
-          '每个新Prompt部署前需在GPT-5.6和Claude Sonnet 5上运行——没有测试框架，模型间差异会静默出现',
+          '每个新Prompt部署前需在GPT-6.2 Sol和Claude Sonnet 5.5上运行——没有测试框架，模型间差异会静默出现',
           '最小测试集为20条：10条正常路径、5条边界用例、5条对抗性输入',
           '每个Prompt指定一名Owner——没有Ownership，Prompt会在无人负责损坏时持续累积',
-          'PromptQuorum将一个Prompt分发至多个模型并并排显示通过率——是无需编写测试代码即可比较模型行为的最快方式',
+          'PromptQuorum（我们自己的产品，免费测试版）将一个Prompt发给多个模型并并排显示回答；测试用例是否通过由你自己评判',
         ],
       },
       whatIs: {
@@ -2098,7 +2161,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '团队规模': '1–2人', '推荐设置': 'Git中的共享YAML，无需审查步骤', '暂时跳过': '测试框架（直到部署给用户之前）' },
           { '团队规模': '3–5人', '推荐设置': '库 + Git + 20条测试集', '暂时跳过': '正式PR审查（使用异步Slack审批）' },
           { '团队规模': '6–10人', '推荐设置': '完整设置：库 + 版本控制 + CI测试运行', '暂时跳过': '外部Prompt管理工具（超过10人前）' },
-          { '团队规模': '11–15人', '推荐设置': '完整设置 + PR审查政策 + 每个产品领域专属Prompt Owner', '暂时跳过': '自定义工具（使用PromptQuorum）' },
+          { '团队规模': '11–15人', '推荐设置': '完整设置 + PR审查政策 + 每个产品领域专属Prompt Owner', '暂时跳过': '自定义工具（使用现有工具）' },
         ],
         tableFormat: true,
         callouts: [
@@ -2113,7 +2176,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         rows: [
           { '工具': 'Git + GitHub/GitLab', '用途': 'Prompt版本控制', '费用': '免费', '最适合': '所有团队规模' },
           { '工具': 'VS Code或Cursor', '用途': '编写和编辑Prompt', '费用': '免费', '最适合': '所有团队规模' },
-          { '工具': 'PromptQuorum', '用途': '多模型测试：将一个Prompt同时分发至GPT-5.6、Claude、Gemini', '费用': '免费套餐', '最适合': '跨模型测试Prompt的团队' },
+          { '工具': 'PromptQuorum', '用途': '将一个Prompt发给多个模型，并排比较回答', '费用': '免费测试版', '最适合': '跨模型测试Prompt的团队' },
           { '工具': 'LangFuse或Phoenix', '用途': '可观测性：生产Prompt监控', '费用': '免费套餐', '最适合': '生产环境中有Prompt的团队' },
           { '工具': 'Notion或Linear', '用途': 'Prompt变更追踪（Git的轻量替代方案）', '费用': '免费套餐', '最适合': '非技术团队' },
         ],
@@ -2123,17 +2186,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '如果需要跨模型比较Prompt，使用PromptQuorum——它无需编写对比代码',
           '在生产中有真实用户使用Prompt之前，跳过可观测性工具',
         ],
+        callouts: [
+          { type: 'pro-tip', label: '最快起步', text: '搭建可用设置的简短路径：Git仓库、VS Code，以及一种在两个模型上运行Prompt的方法，例如PromptQuorum或一个小型API脚本。等生产Prompt超过20个、清楚实际瓶颈后，再评估更复杂的工具。' },
+        ],
       },
       sharedLibrary: {
         id: 'shared-library',
         title: '如何构建共享Prompt库',
-        content: '**Prompt库的最简形式是Git仓库中的YAML文件，包含4个必填元数据字段。**最小可行字段：name（名称）、version（版本）、model（模型）、template（模板字符串）、owner（负责人）、last_tested（最后测试日期）。',
+        content: '**Prompt库的最简形式是Git仓库中的YAML文件，包含4个必填元数据字段。**最小可行字段：name（名称）、version（版本）、model（模型）、template（模板字符串）、owner（负责人）、last_tested（最后测试日期）。按任务（例如客服、代码审查、内容）而不是按模型组织文件夹，因为模型比任务变化得更频繁。在每个文件里写一行简短的`use_when`，团队就知道何时选用该Prompt。',
         promptExamples: [
           {
             badLabel: '零散存储（Slack私信）',
             goodLabel: '库条目（prompts/pm-zhaiyao.yaml）',
             bad: '用这个："请为产品经理总结以下内容：{{text}}"',
-            good: 'name: pm-zhaiyao\nversion: "1.2"\nmodel: gpt-4o\nowner: li.wei@company.com\ntemplate: |\n  请为产品经理总结以下内容。\n  重点关注决策点和行动项。\n  {{text}}\nlast_tested: "2026-04-15"\ntest_set_path: tests/pm-zhaiyao-tests.yaml',
+            good: 'name: pm-zhaiyao\nversion: "1.2"\nmodel: gpt-6.2-sol\nowner: li.wei@company.com\ntemplate: |\n  请为产品经理总结以下内容。\n  重点关注决策点和行动项。\n  {{text}}\nlast_tested: "2026-04-15"\ntest_set_path: tests/pm-zhaiyao-tests.yaml',
           },
         ],
         callouts: [
@@ -2143,32 +2209,35 @@ export const article: Partial<Record<Language, PEArticle>> = {
       versioningTesting: {
         id: 'versioning-testing',
         title: '如何对Prompt进行版本控制和测试',
-        content: '**每次Prompt变更提交一个Git commit，每个生产Prompt维护一个测试集。**',
+        content: '**用YAML文件中的语义版本号和Git提交记录历史；每次部署前，用20条按通过/失败二元评分的测试集进行测试。** 两者结合有助于在Prompt退化影响用户之前发现问题。',
         items: [
           '版本控制方法：文件名中的语义化版本（summarise-pm-v1.2.yaml）+ Git日志作为历史记录',
           '测试方法：20条测试集（10条正常路径、5条边界用例、5条对抗性输入），二元通过/失败评分',
         ],
         callouts: [
-          { type: 'key-point', label: '关键点', text: '最小测试集为20条。少于20条会遗漏太多边界用例；超过100条对大多数小团队Prompt来说是过度的。' },
-          { type: 'pro-tip', label: '实用技巧', text: '每次部署前在GPT-5.6和Claude Sonnet 5上运行测试集。模型会无预警更新——版本升级可能会悄然改变通过率。' },
+          { type: 'key-point', label: '关键点', text: '最小测试集为20条。少于20条会遗漏太多边界用例；超过50条后，大多数小团队Prompt的边际覆盖收益递减。' },
+          { type: 'pro-tip', label: '实用技巧', text: '每次部署前，以及切换到更新的模型ID前，都在GPT-6.2 Sol和Claude Sonnet 5.5上运行测试集，因为你任务上的通过率可能变化。完整流程见[跨模型测试Prompt](/zh/prompt-engineering/how-to-test-prompts-across-models)。' },
         ],
       },
       modelSelection: {
         id: 'model-selection',
-        title: '小团队如何选择AI模型',
+        title: '并排测试两个模型，按任务选择',
         content: [
-          '**大多数任务从GPT-5.6与Claude Sonnet 5对比开始；长上下文或编码任务扩展至Gemini 3.1 Pro。**',
-          'PromptQuorum将一个Prompt同时分发至所有配置的模型，并并排显示通过率——无需为每个模型编写API调用。',
+          '**大多数任务先用GPT-6.2 Sol和Claude Sonnet 5.5：两者都运行，比较在你自己场景中的通过率，再决定用哪个。** 合适的模型取决于任务类型，而不是综合排行榜。',
+          '[OpenAI的GPT-6.2 Sol](https://developers.openai.com/api/docs/models)与[Anthropic的Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/models/overview)基础标价相同：每百万token输入2美元、输出10美元（2026年12月13日）。长上下文还可以考虑Gemini 4 Carbon。对成本敏感的大批量任务可用Claude Haiku 5.5或GPT-6 Luna。另见[如何选择模型](/zh/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)。',
         ],
         columns: ['任务类型', '推荐模型', '原因'],
         rows: [
-          { '任务类型': '结构化输出（JSON、分类）', '推荐模型': 'GPT-5.6', '原因': '可靠的JSON模式，稳定的指令遵循' },
-          { '任务类型': '长篇写作、细微指令', '推荐模型': 'Claude Sonnet 5', '原因': '处理复杂指令时字面错误更少' },
-          { '任务类型': '代码生成和调试', '推荐模型': 'Claude Sonnet 5或GPT-5.6', '原因': '两者都很强；同时运行并比较' },
-          { '任务类型': '长上下文（100k+ tokens）', '推荐模型': 'Gemini 3.1 Pro', '原因': '100万token上下文；GPT-5.6和Claude均上限200k' },
-          { '任务类型': '成本敏感的大批量任务', '推荐模型': 'Claude 4.5 Haiku或GPT-5.6 Luna', '原因': '比旗舰模型便宜约10–20倍' },
+          { '任务类型': '结构化输出（JSON、分类）', '推荐模型': 'GPT-6.2 Sol或Claude Sonnet 5.5', '原因': '两者都支持结构化输出；用你自己的结构比较通过率' },
+          { '任务类型': '长篇写作、细微指令', '推荐模型': 'Claude Sonnet 5.5或GPT-6.2 Sol', '原因': '用包含多项约束的自有Prompt进行比较' },
+          { '任务类型': '代码生成和调试', '推荐模型': 'GPT-6.2 Sol或Claude Sonnet 5.5', '原因': '在你的代码库和编程语言上两者都运行' },
+          { '任务类型': '长上下文（100k+ tokens）', '推荐模型': 'Claude Sonnet 5.5、GPT-6.2 Sol或Gemini 4 Carbon', '原因': '约100万token上下文；OpenAI对超过27.2万的输入加价' },
+          { '任务类型': '成本敏感的大批量任务', '推荐模型': 'Claude Haiku 5.5或GPT-6 Luna', '原因': '每百万token输入0.10美元、输出0.50美元起（对比2/10美元）' },
         ],
         tableFormat: true,
+        callouts: [
+          { type: 'key-point', label: '用PromptQuorum比较模型', text: 'PromptQuorum（我们自己的产品）将一个Prompt发给多个已配置的模型，在同一视图中显示回答并给出共识分析。API密钥或本地模型由你提供，通过与否由你评判。' },
+        ],
       },
       governance: {
         id: 'governance',
@@ -2178,9 +2247,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '5人以下团队规则：每个Prompt一名Owner，无需正式审查，变更记录在Git提交信息中',
           '5–15人团队规则：每个产品领域一名Owner，生产Prompt变更合并前需PR审查，合并前测试集必须通过',
           '每个Prompt文件在YAML头部有一个命名的owner:字段',
-          'Owner在其Prompt被其他人更改时会收到通知（通过GitHub/GitLab通知）',
+          '当他人修改Prompt时让负责人知情，例如用`CODEOWNERS`文件请求其审查（能否使用取决于GitHub或GitLab套餐）',
           '任何修改Prompt模板字符串的变更都必须更新版本号',
           '生产Prompt必须通过其测试集才能合并变更',
+          '用`status:`字段（draft、review、production、deprecated）标明应用可以加载哪些Prompt',
         ],
         callouts: [
           { type: 'warning', label: '注意', text: '避免"所有人共同负责"。当没有人为损坏的Prompt承担责任时，它就会一直保持损坏状态。' },
@@ -2191,11 +2261,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '一周内完成Prompt工程设置',
         content: '每天一项可操作的任务。',
         numberedItems: [
-          '**第1天——审计并分配Ownership。**列出团队使用的所有Prompt。对每个Prompt记录：存储位置、编写者、运行模型。分配一名Owner。耗时1–2小时，能立即暴露Prompt蔓延问题。',
+          '**第1天：盘点并分配负责人。** 列出团队使用的所有Prompt，记录每个的存放位置、作者和运行的模型。为每个Prompt指定一名负责人。盘点后常会发现Prompt比预想的多。',
           '**第2天——创建共享Prompt仓库。**在现有代码仓库中创建/prompts文件夹（或新建专用仓库）。添加包含4字段模板的README.md：name（名称）、version（版本）、owner（负责人）、model（模型）。',
           '**第3天——将3个最关键的Prompt迁移至YAML文件。**使用元数据模板编写。提交至共享仓库。这3个文件就是库的基础。',
           '**第4天——为最重要的Prompt构建20条测试集。**10条正常路径输入、5条边界用例、5条对抗性输入。为每条定义二元通过/失败标准。参见[如何评估Prompt质量](/zh/prompt-engineering/how-to-evaluate-prompt-quality)了解评分框架。',
-          '**第5天——跨至少2个模型运行测试集。**使用PromptQuorum或自有API调用。记录GPT-5.6和Claude Sonnet 5的通过率。这是基准——未来每次变更都必须达到或超过此基准。',
+          '**第5天——跨至少2个模型运行测试集。**使用PromptQuorum或自有API调用。记录GPT-6.2 Sol和Claude Sonnet 5.5的通过率。这是基准——未来每次变更都必须达到或超过此基准。',
           '**第2周起——添加审查并重复。**扩展至下5个关键Prompt。如团队≥5人，添加PR审查步骤。每次合并到main时在CI中运行完整测试集。',
         ],
         callouts: [
@@ -2218,8 +2288,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: '仅用生成原始Prompt的模型进行测试',
-            problem: '遗漏模型特定的失败；切换模型或模型更新时静默损坏',
-            fix: '部署前在GPT-5.6和Claude Sonnet 5上运行每个生产Prompt',
+            problem: '漏掉模型特有的失败，直到切换模型或升级到新版本时才暴露',
+            fix: '部署前在GPT-6.2 Sol和Claude Sonnet 5.5上运行每个生产Prompt',
           },
           {
             mistake: '将Prompt版本控制视为可选项，直到出现问题',
@@ -2237,9 +2307,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'zh-data-context',
         title: '中国及亚太地区的合规要求',
         content: [
-          '**中国（数据安全法）。**2021年中国《数据安全法》（DSL）和《个人信息保护法》（PIPL）对境外数据传输施加严格限制。处理中国用户数据的企业必须将数据留存在境内，并在使用第三方AI API前进行安全评估。对于金融、医疗和法律行业，通义千问（Qwen3）等国内模型通常比GPT-5.6或Claude更符合合规要求，因为它们可本地部署或通过阿里云API访问，数据不出境。',
-          '**亚太地区（跨境数据流动）。**亚太经合组织（APEC）跨境隐私规则（CBPR）框架影响着澳大利亚、加拿大、日本、韩国、菲律宾、新加坡、中国台湾和美国。在这些市场运营的团队应审查其Prompt是否处理受CBPR约束的个人数据。日本《个人信息保护法》（PIPA）和韩国《个人信息保护法》（PIPA）均对AI辅助处理个人数据有具体要求。',
-          '**企业部署。**中国银行、医院和律师事务所面临特定的AI使用监管要求。银行业受银保监会（CBIRC）AI治理指南约束；医疗AI须遵循国家卫生健康委（NHC）指导方针；法律行业须遵守司法部关于AI辅助法律服务的规定。对于这些行业，优先考虑本地部署选项，并确保Prompt管理系统的访问日志可审计。',
+          '**中国（数据安全法与个人信息保护法）。**《数据安全法》和《个人信息保护法》（PIPL）对数据和个人信息出境设有条件。关键信息基础设施运营者以及处理量达到规定数量的个人信息处理者须将个人信息存储在境内，向境外提供前可能需要安全评估、认证或订立标准合同。处理中国用户数据的团队应在把Prompt发送到境外API前先做确认；本地部署的模型（例如通义千问Qwen系列）或境内云服务可以让数据不出境。',
+          '**亚太地区（跨境数据流动）。**亚太经合组织（APEC）跨境隐私规则（CBPR）是一套认证框架，参与经济体包括澳大利亚、加拿大、日本、韩国、菲律宾、新加坡、中国台湾和美国等。在这些市场运营的团队应审查其Prompt是否包含个人数据，并遵守当地法律，例如日本的《个人信息保护法》（APPI）和韩国的《个人信息保护法》（PIPA）。本节不构成法律意见。',
+          '**企业部署。**中国的银行、医院和律师事务所除上述法律外还受行业监管要求约束（例如金融业由国家金融监督管理总局监管）。对于这些行业，应优先评估本地部署方案，确保Prompt管理系统的访问日志可审计，并向合规或法律顾问确认适用规定。',
         ],
       },
       faqSection: {
@@ -2256,15 +2326,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '应该使用Prompt管理平台还是Git？',
-            a: '对于少于50个生产Prompt的15人以下团队，Git已足够。当需要为非技术干系人提供UI编辑、在CI中自动化评估运行，或多环境推广（开发→预发→生产）时，Prompt管理平台（Braintrust、PromptHub、Vellum）才能体现价值。',
+            a: '对于少于50个生产Prompt的15人以下团队，Git已足够。当需要为非技术干系人提供UI编辑、在CI中自动化评估运行，或多环境推广（开发→预发→生产）时，Prompt管理平台（PromptLayer、PromptHub、Langfuse）才能体现价值。',
           },
           {
             q: '模型更新时如何防止Prompt损坏？',
-            a: '每次收到模型更新通知时运行测试集。订阅OpenAI和Anthropic的模型更新日志。使用PromptQuorum或简单API脚本，20条测试集在GPT-5.6和Claude Sonnet 5上运行不到60秒。',
+            a: '在迁移到新的模型ID前，以及服务商宣布下线时运行测试集。设定通过率阈值：低于基线时，先查明原因再部署。',
           },
           {
             q: '小团队应该统一使用哪个模型？',
-            a: '不要统一使用一个模型——在GPT-5.6和Claude Sonnet 5上运行最关键的Prompt，按任务选择。GPT-5.6在结构化输出（JSON、分类）上更可靠。Claude Sonnet 5处理细微指令时字面错误更少。对成本敏感的大批量任务使用Claude 4.5 Haiku或GPT-5.6 Luna。',
+            a: '不要统一到单一模型。把最关键的Prompt在GPT-6.2 Sol和Claude Sonnet 5.5上都运行，按通过率分任务选择。对成本敏感的大批量任务使用Claude Haiku 5.5或GPT-6 Luna。',
           },
           {
             q: '团队共享库中有多少Prompt时应添加审查流程？',
@@ -2276,7 +2346,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '如何处理非技术团队成员的Prompt工程需求？',
-            a: '使用共享Notion或Google文档供非技术干系人起草Prompt内容，由开发者负责将其结构化为YAML并运行测试。PromptQuorum提供无代码界面，无需API访问即可运行和比较Prompt。',
+            a: '非技术人员可以在共享的Notion或Google文档中起草Prompt内容，由开发者整理成YAML并运行测试。配置好API密钥或本地模型后，产品经理和设计师可以在PromptQuorum应用中比较模型回答。',
+          },
+          {
+            q: 'Prompt修改后效果变差，如何回滚？',
+            a: '用`git revert`撤销修改该Prompt的提交，重新运行测试集，并在提交信息中写明原因。每次模板改动都有自己的版本号，因此能看出生产环境运行的是哪个版本。',
+          },
+          {
+            q: 'Prompt需要设置草稿或生产等状态吗？',
+            a: '只要有多人编辑就需要。在每个YAML文件中添加`status`字段，取值为draft、review、production或deprecated。应用只加载生产状态的Prompt，废弃的保留在Git中备查。',
           },
         ],
       },
@@ -2286,18 +2364,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           '[如何为团队构建Prompt库](/zh/prompt-engineering/build-a-prompt-library) — 深入介绍元数据结构、治理和超过50个Prompt后的扩展',
           '[如何评估Prompt质量：指标、测试和清单](/zh/prompt-engineering/how-to-evaluate-prompt-quality) — 20条测试集构建、通过/失败评分、LLM-as-judge评分标准',
-          '[如何跨模型测试Prompt](/zh/prompt-engineering/how-to-test-prompts-across-models) — 在GPT-5.6、Claude和Gemini上运行相同Prompt以找到最佳表现者',
-          '[最佳Prompt管理平台（2026）](/zh/prompt-engineering/best-prompt-management-platforms) — 超越Git后的选择：Braintrust、PromptHub、Vellum对比',
-          '[GPT-5.6 vs Claude vs Gemini：如何选择？](/zh/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — 按任务类型的模型选择指南',
+          '[如何跨模型测试Prompt](/zh/prompt-engineering/how-to-test-prompts-across-models) — 在GPT-6.2 Sol、Claude和Gemini上运行相同Prompt以找到最佳表现者',
+          '[最佳Prompt管理平台（2026）](/zh/prompt-engineering/best-prompt-management-platforms) — 超越Git后的选择：PromptLayer、PromptHub、Langfuse对比',
+          '[GPT vs Claude vs Gemini：如何选择？](/zh/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — 按任务类型的模型选择指南',
         ],
       },
       sources: {
         id: 'sources',
         title: '参考来源',
         items: [
-          '[OpenAI API定价（2026年4月）](https://openai.com/api/pricing) — GPT-5.6、GPT-5.6 mini输入/输出token费率',
-          '[Anthropic API定价（2026年4月）](https://www.anthropic.com/pricing) — Claude 4.6 Sonnet、Claude 4.5 Haiku token费率',
-          '[Google Gemini API定价（2026年4月）](https://ai.google.dev/pricing) — Gemini 3.1 Pro和Flash token费率',
+          '[OpenAI API定价](https://developers.openai.com/api/docs/pricing)：本文使用的GPT-6.2 Sol和GPT-6 Luna token价格',
+          '[Anthropic API定价](https://platform.claude.com/docs/en/about-claude/pricing)：Claude Sonnet 5.5和Claude Haiku 5.5的价格与上下文窗口',
+          '[Google Gemini API定价](https://ai.google.dev/gemini-api/docs/pricing)：Gemini模型token价格',
           '[中华人民共和国数据安全法（2021年）](https://www.moj.gov.cn) — 数据分类、跨境传输和安全评估要求',
           '[APEC跨境隐私规则（CBPR）框架](https://www.apec.org/groups/committee-on-trade-and-investment/digital-economy-steering-group/cross-border-privacy-rules-system) — 亚太地区数据传输合规框架',
         ],
@@ -2307,7 +2385,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
   ar: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-10-29',
+    next_refresh_due: '2027-06-13',
     theme: 'Workflows',
     designSkin: 'hub',
     heroImage: '/images/prompt-engineering-setup-small-teams-overview-hero-ar.webp',
@@ -2319,17 +2397,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
     intro: '**الفرق الصغيرة التي تدير البرومبتات عبر خيوط Slack ودفاتر الملاحظات الشخصية وسلاسل النسخ واللصق تواجه المشكلات الثلاث ذاتها: العمل المكرر، والانحدارات غير الموثقة، وعدم وجود طريقة لمقارنة أداء النماذج على مهامها.** يحل الإعداد المنظم لهندسة البرومبت هذه المشكلات الثلاث بمكتبة مشتركة وإصدار وحزمة اختبار. يوضح هذا الدليل كيفية بنائه في أسبوع.',
     leadAnswerBlock: '**يحتاج إعداد هندسة البرومبت للفرق الصغيرة إلى أربعة عناصر: مكتبة برومبتات مشتركة، وتحكم في الإصدار، وحزمة اختبار، وقواعد ملكية واضحة.** يمكن للفرق من 2 إلى 15 شخصاً أن تكون جاهزة تماماً للعمل في أسبوع واحد باستخدام أدوات مجانية ومنصة اختبار متعددة النماذج.',
     publishDate: '2026-04-29',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '8 دقائق للقراءة',
     educationalLevel: 'Intermediate',
     audience: 'فرق التطوير الصغيرة (2–15 شخصاً) التي تبني منتجات باستخدام واجهات LLM',
     primaryTerm: 'إعداد هندسة البرومبت للفرق الصغيرة',
     aboutTopics: ['إدارة مكتبة البرومبتات', 'سير عمل البرومبتات للفريق', 'اختبار البرومبتات متعدد النماذج'],
     quickFacts: [
-      'تكلف تشغيل 50 حالة اختبار على GPT-5.6 وClaude 4.6 Sonnet أقل من 2 دولار وفق أسعار API في أبريل 2026 (5 دولارات لكل مليون رمز مدخل لـGPT-5.6؛ 3 دولارات لكل مليون لـClaude 4.6 Sonnet)',
+      'تكلّف جولة من 50 حالة على GPT-6.2 Sol وClaude Sonnet 5.5 نحو 0.90 دولار بالأسعار المعلنة في 13 ديسمبر 2026 (2 دولار للإدخال و10 دولارات للإخراج لكل مليون رمز لكل منهما)، بافتراض 2,000 رمز إدخال و500 رمز إخراج لكل حالة',
       'يتولى Git تاريخ إصدارات البرومبتات دون أي أدوات إضافية — ملف YAML أو JSON مسطح في مستودع مشترك كافٍ للفرق الأقل من 15 شخصاً',
-      'ينتج GPT-5.6 وClaude Sonnet 5 مخرجات مختلفة بشكل ملحوظ في المهام الإبداعية والتلخيصية والتعليمات الغامضة — الاختبار متعدد النماذج ضروري لاكتشاف التباين قبل وصوله للمستخدمين',
-      'يمكن للفرق من 2 إلى 5 أشخاص تطبيق الإعداد الكامل في هذا الدليل باستخدام أدوات مجانية فقط: Git وVS Code ومفتاح API مشترك',
+      'ينتج GPT-6.2 Sol وClaude Sonnet 5.5 مخرجات مختلفة بشكل ملحوظ في المهام الإبداعية والتلخيصية والتعليمات الغامضة — الاختبار متعدد النماذج ضروري لاكتشاف التباين قبل وصوله للمستخدمين',
+      'يمكن للفرق من 2 إلى 5 أشخاص إعداد المكتبة باستخدام Git وVS Code دون تكلفة، أما استدعاءات واجهة برمجة النماذج فيحاسب عليها كل مزود',
     ],
     toc: [
       { label: 'النقاط الرئيسية',                                                              anchor: '#key-takeaways' },
@@ -2338,7 +2416,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: 'الفرق الصغيرة تحتاج 3 أدوات رئيسية: Git وVS Code وPromptQuorum',              anchor: '#tool-stack' },
       { label: 'ابدأ مكتبة برومبتات مشتركة بملفات YAML في Git',                               anchor: '#shared-library' },
       { label: 'قم بإصدار البرومبتات بشكل دلالي واختبرها على نموذجين',                         anchor: '#versioning-testing' },
-      { label: 'اختر GPT-5.6 للمخرجات المنظمة وClaude Sonnet 5 للتفاصيل الدقيقة',           anchor: '#model-selection' },
+      { label: 'اختر النموذج لكل مهمة باختبار نموذجين جنباً إلى جنب',           anchor: '#model-selection' },
       { label: 'عيّن مالكاً محدداً لكل برومبت',                                               anchor: '#governance' },
       { label: 'إعداد هندسة البرومبت في أسبوع: خطة من 6 خطوات',                              anchor: '#how-to-start' },
       { label: '5 أخطاء شائعة في هندسة البرومبت للفرق الصغيرة',                              anchor: '#common-mistakes' },
@@ -2354,7 +2432,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author:    { '@type': 'Organization', 'name': 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified:  '2026-07-13',
+      dateModified:  '2026-12-13',
       url: 'https://www.promptquorum.com/ar/prompt-engineering/prompt-engineering-setup-small-teams',
       inLanguage:       'ar',
       proficiencyLevel: 'Intermediate',
@@ -2369,7 +2447,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     sections: {
       tldrCallout: {
         callouts: [
-          { type: 'tldr', label: 'TL;DR', text: 'يحتاج إعداد هندسة البرومبت للفرق الصغيرة إلى أربعة عناصر: مكتبة برومبتات YAML مشتركة في Git، وتحكم في الإصدار بإصدار دلالي، ومجموعة من 20 حالة اختبار بتقييم ثنائي (ناجح/فاشل)، ومالك محدد لكل برومبت. يمكن للفرق من 2 إلى 4 أشخاص تخطي المراجعة الرسمية؛ وتضيف الفرق من 5 إلى 15 مراجعات طلب السحب. شغّل كل برومبت إنتاجي على GPT-5.6 وClaude قبل النشر. يستغرق الإعداد الكامل أسبوعاً.' },
+          { type: 'tldr', label: 'TL;DR', text: 'يحتاج إعداد هندسة البرومبت للفرق الصغيرة إلى أربعة عناصر: مكتبة برومبتات YAML مشتركة في Git، وتحكم في الإصدار بإصدار دلالي، ومجموعة من 20 حالة اختبار بتقييم ثنائي (ناجح/فاشل)، ومالك محدد لكل برومبت. يمكن للفرق من 2 إلى 4 أشخاص تخطي المراجعة الرسمية؛ وتضيف الفرق من 5 إلى 15 مراجعات طلب السحب. شغّل كل برومبت إنتاجي على GPT-6.2 Sol وClaude قبل النشر. يستغرق الإعداد الكامل أسبوعاً.' },
         ],
       },
       tldr: {
@@ -2380,10 +2458,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'تحتاج الفرق الصغيرة إلى 4 مكونات: مكتبة برومبتات مشتركة، وتحكم في إصدار Git، ومجموعة من 20 حالة اختبار، ومالك محدد لكل برومبت',
           'الفرق من 2 إلى 4 أشخاص: ملف YAML مسطح في Git كافٍ — لا حاجة لخطوة مراجعة رسمية',
           'الفرق من 5 إلى 15 شخصاً: أضف خطوة مراجعة طلب السحب قبل دمج تغييرات البرومبتات المستخدمة في الإنتاج',
-          'شغّل كل برومبت جديد أو معدّل على GPT-5.6 وClaude Sonnet 5 على الأقل قبل النشر — تنتج النماذج مخرجات مختلفة بشكل ملحوظ في المهام الغامضة والإبداعية',
+          'شغّل كل برومبت جديد أو معدّل على GPT-6.2 Sol وClaude Sonnet 5.5 على الأقل قبل النشر — تنتج النماذج مخرجات مختلفة بشكل ملحوظ في المهام الغامضة والإبداعية',
           'مجموعة الاختبار الأدنى الصالحة هي 20 حالة: 10 مسارات سعيدة، و5 حالات حدية، و5 مدخلات عدائية',
           'عيّن مالكاً محدداً لكل برومبت — بدون ملكية واضحة، تبقى الانحدارات دون إصلاح لأن الجميع يفترض أن شخصاً آخر سيتولى الأمر',
-          'يرسل PromptQuorum برومبتاً إلى نماذج متعددة في آنٍ واحد ويعرض معدلات النجاح بالتوازي، مما يلغي الحاجة لكتابة كود مقارنة API لكل نموذج',
+          'يرسل PromptQuorum (منتجنا، نسخة تجريبية مجانية) برومبتاً واحداً إلى عدة نماذج ويعرض الإجابات جنباً إلى جنب، وأنت من يقيّم نجاح كل حالة اختبار',
         ],
       },
       whatIs: {
@@ -2418,7 +2496,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { 'حجم الفريق': '1–2 شخص', 'الإعداد الموصى به': 'YAML مشترك في Git، مالك واحد لكل برومبت، بلا خطوة مراجعة', 'تخطَّ الآن': 'حزمة الاختبار (أضفها عند النشر للمستخدمين)' },
           { 'حجم الفريق': '3–5 أشخاص', 'الإعداد الموصى به': 'مكتبة + Git + مجموعة من 20 حالة اختبار للبرومبتات الرئيسية', 'تخطَّ الآن': 'مراجعات طلب السحب الرسمية (الموافقة عبر Slack كافية)' },
           { 'حجم الفريق': '6–10 أشخاص', 'الإعداد الموصى به': 'الإعداد الكامل: مكتبة + إصدار + تشغيل الاختبار في CI عند الدمج', 'تخطَّ الآن': 'أداة خارجية لإدارة البرومبتات (Git كافٍ في هذا الحجم)' },
-          { 'حجم الفريق': '11–15 شخصاً', 'الإعداد الموصى به': 'الإعداد الكامل + سياسة مراجعة PR + مالك برومبت لكل منطقة منتج', 'تخطَّ الآن': 'أدوات مخصصة (استخدم PromptQuorum بدلاً منها)' },
+          { 'حجم الفريق': '11–15 شخصاً', 'الإعداد الموصى به': 'الإعداد الكامل + سياسة مراجعة PR + مالك برومبت لكل منطقة منتج', 'تخطَّ الآن': 'أدوات مخصصة (استخدم الأدوات الموجودة)' },
         ],
         tableFormat: true,
         callouts: [
@@ -2430,13 +2508,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'الفرق الصغيرة تحتاج 3 أدوات رئيسية: Git وVS Code وPromptQuorum',
         content: [
           '**تحتاج معظم الفرق الصغيرة فقط إلى ثلاث أدوات: محرر كود لكتابة البرومبتات، وGit للتحكم في الإصدار، ومنصة اختبار متعددة النماذج لمقارنة المخرجات.** كل ما عدا ذلك اختياري حتى تجعله قيود محددة ضرورياً.',
-          'يسرد الجدول التالي الأدوات الأكثر استخداماً من قبل الفرق من 2 إلى 15 شخصاً. ابدأ بالثلاثة الأولى وأضف غيرها فقط عندما تصل إلى حدودها المحددة.',
+          'يسرد الجدول التالي خيارات شائعة للفرق من 2 إلى 15 شخصاً. ابدأ بالثلاثة الأولى وأضف غيرها فقط عندما تصل إلى حدودها المحددة.',
         ],
         columns: ['الأداة', 'الغرض', 'التكلفة', 'الأنسب لـ'],
         rows: [
           { 'الأداة': 'Git + GitHub/GitLab', 'الغرض': 'التحكم في إصدار البرومبتات وتاريخ التغييرات', 'التكلفة': 'مجاني', 'الأنسب لـ': 'جميع أحجام الفرق' },
           { 'الأداة': 'VS Code أو Cursor', 'الغرض': 'كتابة وتحرير ومعاينة ملفات YAML للبرومبتات', 'التكلفة': 'مجاني', 'الأنسب لـ': 'جميع أحجام الفرق' },
-          { 'الأداة': 'PromptQuorum', 'الغرض': 'إرسال برومبت إلى GPT-5.6 وClaude وGemini في آنٍ واحد؛ مقارنة معدلات النجاح بالتوازي', 'التكلفة': 'مستوى مجاني متاح', 'الأنسب لـ': 'الفرق التي تختبر البرومبتات على نماذج متعددة' },
+          { 'الأداة': 'PromptQuorum', 'الغرض': 'إرسال برومبت واحد إلى عدة نماذج ومقارنة الإجابات جنباً إلى جنب', 'التكلفة': 'نسخة تجريبية مجانية', 'الأنسب لـ': 'الفرق التي تختبر البرومبتات على نماذج متعددة' },
           { 'الأداة': 'Langfuse أو Phoenix', 'الغرض': 'مراقبة وإمكانية ملاحظة البرومبتات في الإنتاج', 'التكلفة': 'مستوى مجاني متاح', 'الأنسب لـ': 'الفرق التي لديها برومبتات في الإنتاج تخدم مستخدمين حقيقيين' },
           { 'الأداة': 'Notion أو Linear', 'الغرض': 'تتبع خفيف لتغييرات البرومبتات لأصحاب المصلحة غير التقنيين', 'التكلفة': 'مستوى مجاني متاح', 'الأنسب لـ': 'الفرق التي يدير فيها غير التقنيين البرومبتات أيضاً' },
         ],
@@ -2448,7 +2526,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'استخدم Notion كواجهة ثانوية فقط للأعضاء غير التقنيين الذين لا يستطيعون استخدام ملفات YAML — احتفظ بالنسخة الرسمية في Git',
         ],
         callouts: [
-          { type: 'pro-tip', label: 'البداية الأسرع', text: 'أسرع طريق لإعداد يعمل: مستودع Git + VS Code + PromptQuorum. الثلاثة مجانية ويمكن تثبيتها في أقل من 30 دقيقة. قيّم الأدوات الأكثر تعقيداً بمجرد امتلاكك 20+ برومبت في الإنتاج وفهمت اختناقاتك الفعلية.' },
+          { type: 'pro-tip', label: 'البداية الأسرع', text: 'طريق قصير إلى إعداد يعمل: مستودع Git وVS Code ووسيلة لتشغيل البرومبت على نموذجين، مثل PromptQuorum أو نص برمجي صغير عبر واجهة البرمجة. قيّم أدوات أكثر تعقيداً عندما يصبح لديك أكثر من 20 برومبتاً في الإنتاج وتعرف مواضع الاختناق الفعلية.' },
         ],
       },
       sharedLibrary: {
@@ -2457,11 +2535,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**مكتبة البرومبتات المشتركة هي مجلد من ملفات YAML في مستودع Git، حيث يمثل كل ملف برومبتاً مع بياناته الوصفية وسلسلة القالب ومسار مجموعة الاختبار.** هذا التنسيق قابل للقراءة من قبل المطورين والزملاء غير التقنيين على حدٍّ سواء، ولا يتطلب أدوات إضافية، ويوفر تاريخاً كاملاً للإصدارات مجاناً.',
           'يحتاج سجل البرومبت الأدنى الصالح إلى ستة حقول: `name` (معرّف فريد)، و`version` (دلالي، مثل `1.2.0`)، و`owner` (اسم مستخدم GitHub أو البريد الإلكتروني)، و`model` (النموذج المستهدف)، و`template` (سلسلة البرومبت مع العناصر النائبة `{{variable}}`)، و`last_tested` (تاريخ ISO). أضف حقل `test_set_path` بمجرد امتلاكك مجموعة اختبار للبرومبت.',
+          'نظّم المجلد حسب المهمة (مثل الدعم ومراجعة الشيفرة والمحتوى) لا حسب النموذج، لأن النماذج تتغير أكثر من المهام. سطر قصير باسم `use_when` في كل ملف يوضح للفريق متى يختار ذلك البرومبت.',
         ],
         promptExamples: [
           {
-            bad: 'محفوظ في Slack: "استخدم هذا: \'لخّص النص التالي لمدير المنتج: {{text}}\' — يعمل جيداً مع GPT-5.6"',
-            good: 'name: summarize-for-pm\nversion: 1.2.0\nowner: hans.kuepper@company.com\nmodel: gpt-4o\ntemplate: |\n  لخّص النص التالي لمدير المنتج في 3–5 نقاط.\n  ركّز على القرارات المطلوبة، وليس على السياق الخلفي.\n  النص: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/summarize-for-pm.json',
+            bad: 'محفوظ في Slack: "استخدم هذا: \'لخّص النص التالي لمدير المنتج: {{text}}\' — يعمل جيداً مع GPT-6.2 Sol"',
+            good: 'name: summarize-for-pm\nversion: 1.2.0\nowner: hans.kuepper@company.com\nmodel: gpt-6.2-sol\ntemplate: |\n  لخّص النص التالي لمدير المنتج في 3–5 نقاط.\n  ركّز على القرارات المطلوبة، وليس على السياق الخلفي.\n  النص: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/summarize-for-pm.json',
             badLabel: 'مبعثر (رسالة Slack)',
             goodLabel: 'إدخال مكتبة (prompts/summarize-for-pm.yaml)',
           },
@@ -2474,33 +2553,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'versioning-testing',
         title: 'قم بإصدار البرومبتات بشكل دلالي واختبرها على نموذجين',
         content: [
-          '**قم بإصدار البرومبتات بأرقام إصدار دلالية في ملف YAML وcommits في Git للتاريخ؛ اختبر بمجموعة من 20 حالة بتقييم ثنائي ناجح/فاشل قبل كل نشر.** هاتان الممارستان معاً تكتشفان معظم انحدارات البرومبتات قبل وصولها للمستخدمين.',
+          '**استخدم أرقام الإصدارات الدلالية في ملف YAML مع التزامات Git لحفظ السجل، واختبر قبل كل نشر بمجموعة من 20 حالة تُقيَّم بنجاح أو فشل.** تساعد هاتان الممارستان معاً على اكتشاف تراجع البرومبتات قبل أن يصل إلى المستخدمين.',
           'الإصدار الدلالي (`1.0.0 → 1.1.0 → 2.0.0`) يجعل تأثير التغييرات مقروءاً فوراً: ترقية طفيفة تعني تعديل صياغة؛ ترقية رئيسية تعني تغيير تنسيق المخرجات أو نية المهمة. سجّل السبب في رسالة commit في Git.',
           'مجموعة الاختبار الأدنى الصالحة هي 20 حالة. لكل حالة، حدد المدخل ومعياراً ثنائياً واحداً — "ناجح" يعني أن المخرج يحقق المعيار، و"فاشل" يعني عدم تحقيقه. تتبع معدل النجاح كمقياس جودة البرومبت بمرور الوقت.',
         ],
         callouts: [
           { type: 'key-point', label: 'الحجم الأدنى لمجموعة الاختبار', text: '20 حالة هي الحد الأدنى — أقل من ذلك يغطي عدداً قليلاً جداً من الحالات الحدية. فوق 50 حالة، تتناقص المكاسب الهامشية في التغطية لمعظم برومبتات الإنتاج للفرق الصغيرة. ابدأ بـ20 ووسّع فقط عندما تحدد فئات إخفاق محددة تحتاج لتغطيتها.' },
-          { type: 'pro-tip', label: 'خط أساس متعدد النماذج', text: 'شغّل مجموعة اختبارك على GPT-5.6 وClaude Sonnet 5 قبل كل نشر. تتحدث النماذج دون إشعار مسبق — قد يغير ترقية إصدار معدلات النجاح بصمت على مهامك المحددة.' },
+          { type: 'pro-tip', label: 'خط أساس متعدد النماذج', text: 'شغّل مجموعة الاختبار على GPT-6.2 Sol وClaude Sonnet 5.5 قبل كل نشر، ومرة أخرى قبل الانتقال إلى معرّف نموذج أحدث، لأن معدلات النجاح في مهامك قد تتغير. راجع [اختبار البرومبتات عبر النماذج](/ar/prompt-engineering/how-to-test-prompts-across-models).' },
         ],
       },
       modelSelection: {
         id: 'model-selection',
-        title: 'اختر GPT-5.6 للمخرجات المنظمة وClaude Sonnet 5 للتفاصيل الدقيقة',
+        title: 'اختر النموذج لكل مهمة باختبار نموذجين جنباً إلى جنب',
         content: [
-          '**ابدأ بـGPT-5.6 وClaude Sonnet 5 لمعظم المهام — شغّل كليهما وقارن معدلات النجاح في حالة استخدامك المحددة قبل الالتزام بنموذج.** النموذج الصحيح يعتمد على نوع المهمة، وليس على التصنيفات العامة.',
-          'GPT-5.6 من OpenAI وClaude 4.6 Sonnet من Anthropic هما النموذجان الأكثر استخداماً لهندسة البرومبت الإنتاجية اعتباراً من أبريل 2026. للوثائق التي تتجاوز 100k رمز، أضف Gemini 3.1 Pro. للمهام عالية الحجم الحساسة للتكلفة، استخدم Claude 4.5 Haiku أو GPT-5.6 Luna.',
+          '**ابدأ بـ GPT-6.2 Sol وClaude Sonnet 5.5 في معظم المهام: شغّل كليهما وقارن معدلات النجاح في حالتك قبل الاكتفاء بأحدهما.** النموذج المناسب يتوقف على نوع المهمة لا على التصنيفات العامة.',
+          'لدى [GPT-6.2 Sol من OpenAI](https://developers.openai.com/api/docs/models) و[Claude Sonnet 5.5 من Anthropic](https://platform.claude.com/docs/en/about-claude/models/overview) السعر الأساسي المعلن نفسه: 2 دولار للإدخال و10 دولارات للإخراج لكل مليون رمز (13 ديسمبر 2026). وكخيار آخر للسياق الطويل أضف Gemini 4 Carbon. وللمهام الكبيرة الحجم الحساسة للتكلفة استخدم Claude Haiku 5.5 أو GPT-6 Luna. راجع [أي نموذج تختار](/ar/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model).',
         ],
         columns: ['نوع المهمة', 'النموذج الموصى به', 'السبب'],
         rows: [
-          { 'نوع المهمة': 'المخرجات المنظمة (JSON، التصنيف)', 'النموذج الموصى به': 'GPT-5.6', 'السبب': 'وضع JSON موثوق، اتباع تعليمات متسق في تنسيقات المخرجات المقيدة' },
-          { 'نوع المهمة': 'الكتابة الطويلة، التعليمات الدقيقة', 'النموذج الموصى به': 'Claude Sonnet 5', 'السبب': 'يتعامل مع تعليمات متعددة القيود بأخطاء تفسير حرفي أقل' },
-          { 'نوع المهمة': 'توليد الكود ومراجعته', 'النموذج الموصى به': 'GPT-5.6 أو Claude Sonnet 5', 'السبب': 'كلاهما يؤدي جيداً — شغّل كليهما وقارن على قاعدة الكود واللغة المحددة لديك' },
-          { 'نوع المهمة': 'وثائق أكثر من 100k رمز', 'النموذج الموصى به': 'Gemini 3.1 Pro', 'السبب': 'نافذة سياق 1M رمز؛ GPT-5.6 وClaude Sonnet 5 لهما حد 200k رمز' },
-          { 'نوع المهمة': 'مهام عالية الحجم حساسة للتكلفة', 'النموذج الموصى به': 'Claude 4.5 Haiku أو GPT-5.6 Luna', 'السبب': 'كلاهما أرخص بـ10–20 مرة من النماذج الرائدة بجودة مقبولة للعديد من مهام الإنتاج' },
+          { 'نوع المهمة': 'المخرجات المنظمة (JSON، التصنيف)', 'النموذج الموصى به': 'GPT-6.2 Sol أو Claude Sonnet 5.5', 'السبب': 'كلاهما يدعم المخرجات المهيكلة؛ قارن على مخططك الخاص' },
+          { 'نوع المهمة': 'الكتابة الطويلة، التعليمات الدقيقة', 'النموذج الموصى به': 'Claude Sonnet 5.5 أو GPT-6.2 Sol', 'السبب': 'قارن على برومبتاتك التي تجمع عدة قيود' },
+          { 'نوع المهمة': 'توليد الكود ومراجعته', 'النموذج الموصى به': 'GPT-6.2 Sol أو Claude Sonnet 5.5', 'السبب': 'شغّل كليهما على شيفرتك ولغتك البرمجية' },
+          { 'نوع المهمة': 'وثائق أكثر من 100k رمز', 'النموذج الموصى به': 'Claude Sonnet 5.5 أو GPT-6.2 Sol أو Gemini 4 Carbon', 'السبب': 'نحو مليون رمز؛ ترفع OpenAI السعر فوق 272k رمز إدخال' },
+          { 'نوع المهمة': 'مهام عالية الحجم حساسة للتكلفة', 'النموذج الموصى به': 'Claude Haiku 5.5 أو GPT-6 Luna', 'السبب': 'من 0.10 دولار إدخال و0.50 إخراج لكل مليون، مقابل 2 و10' },
         ],
         tableFormat: true,
         callouts: [
-          { type: 'key-point', label: 'PromptQuorum لمقارنة النماذج', text: 'يرسل PromptQuorum برومبتاً إلى جميع النماذج المهيأة في آنٍ واحد ويعيد جميع الاستجابات في عرض مع تتبع معدل النجاح — الطريقة الأسرع لفريق صغير لتحديد أي نموذج يؤدي أفضل على مهمة محددة دون كتابة كود مقارنة API لكل نموذج.' },
+          { type: 'key-point', label: 'PromptQuorum لمقارنة النماذج', text: 'يرسل PromptQuorum (منتجنا) برومبتاً واحداً إلى عدة نماذج مهيأة ويعرض الردود في شاشة واحدة مع تحليل للإجماع. تستخدم مفاتيح API الخاصة بك أو نماذج محلية، وتقيّم النجاح أو الفشل بنفسك.' },
         ],
       },
       governance: {
@@ -2512,13 +2591,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'يتضمن كل ملف YAML للبرومبت حقل `owner:` محدداً (اسم مستخدم GitHub أو عنوان بريد إلكتروني)',
-          'يتلقى المالك إشعاراً (GitHub/GitLab) عندما يعدّل شخص آخر برومبته',
+          'يعلم المالك عندما يغيّر شخص آخر برومبته، مثلاً عبر ملف `CODEOWNERS` يطلب مراجعته (يتوقف توفر ذلك على خطة GitHub أو GitLab)',
           'أي تغيير في سلسلة `template:` يجب أن يزيد رقم الإصدار، حتى تعديلات الصياغة الطفيفة',
           'يجب أن تجتاز برومبتات الإنتاج مجموعة اختبارها قبل دمج التغيير في main',
           'المالك مسؤول عن الحفاظ على مجموعة الاختبار محدّثة عند تغيير نطاق البرومبت أو معايير النجاح',
+          'حقل `status:` (draft وreview وproduction وdeprecated) يبيّن البرومبتات التي يجوز للتطبيق تحميلها',
         ],
         callouts: [
-          { type: 'warning', label: 'متى لا تضيف مراجعة رسمية', text: 'الفرق من 2 إلى 3 أشخاص مع تواصل يومي مباشر لا تحتاج لمراجعات طلب السحب لتغييرات البرومبتات. رسالة Slack — "تم تحديث summarize-for-pm إلى v1.3.0، السبب: غيّر GPT-5.6 طريقة التعامل مع تنسيق القوائم النقطية" — تعدّ حوكمة كافية بهذا الحجم.' },
+          { type: 'warning', label: 'متى لا تضيف مراجعة رسمية', text: 'الفرق من 2 إلى 3 أشخاص مع تواصل يومي مباشر لا تحتاج لمراجعات طلب السحب لتغييرات البرومبتات. رسالة Slack — "تم تحديث summarize-for-pm إلى v1.3.0، السبب: غيّر GPT-6.2 Sol طريقة التعامل مع تنسيق القوائم النقطية" — تعدّ حوكمة كافية بهذا الحجم.' },
         ],
       },
       howToStart: {
@@ -2526,11 +2606,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'إعداد هندسة البرومبت في أسبوع: خطة من 6 خطوات',
         content: '**أسرع طريق من فوضى البرومبتات إلى إعداد فريق يعمل هو ست خطوات في خمسة أيام عمل.** لكل خطوة مخرج ملموس — لا تقدم جزئي، ولا "سننهيه في السبرينت القادم".',
         numberedItems: [
-          '**اليوم الأول — التدقيق وتعيين الملكية.** أدرج جميع البرومبتات التي يستخدمها فريقك. لكل منها، سجّل: أين يوجد، ومن كتبه، وعلى أي نموذج يعمل. عيّن مالكاً محدداً لكل برومبت. يستغرق ذلك 1–2 ساعة ويكشف فوراً عن تكاثر البرومبتات — تكتشف معظم الفرق أن لديها 30–50% من البرومبتات أكثر مما كانت تظن.',
+          '**اليوم 1: الجرد وتعيين المالكين.** أدرج كل البرومبتات التي يستخدمها فريقك، وسجّل لكل منها مكانه وكاتبه والنموذج الذي يعمل عليه. عيّن لكل برومبت مالكاً محدداً بالاسم. كثيراً ما يكشف الجرد عن برومبتات أكثر مما توقعه الفريق.',
           '**اليوم الثاني — أنشئ مستودع برومبتات مشتركاً.** أنشئ مجلد `/prompts` في مستودع الكود الحالي لديك، أو مستودع Git مخصصاً جديداً. أضف `README.md` مع حقول البيانات الوصفية المطلوبة: الاسم، الإصدار، المالك، النموذج، القالب، last_tested.',
           '**اليوم الثالث — انقل أكثر 3 برومبتات حرجة لديك إلى ملفات YAML.** اكتبها بقالب البيانات الوصفية الكامل. احفظ في المستودع المشترك برسالة مثل `feat(prompts): migrate summarize-for-pm to library v1.0.0`. هذه الملفات الثلاثة هي أساس مكتبتك.',
           '**اليوم الرابع — ابنِ مجموعة من 20 حالة اختبار لأهم برومبت لديك.** عشر مدخلات للمسار السعيد، وخمس حالات حدية (تنسيق غير معتاد، مدخلات طويلة، حقول مطلوبة مفقودة)، وخمس مدخلات عدائية (مدخلات تحاول تجاوز تعليمات البرومبت). حدد معياراً ثنائياً ناجح/فاشل لكل منها.',
-          '**اليوم الخامس — شغّل مجموعة اختبارك على نموذجين على الأقل.** استخدم PromptQuorum أو استدعاءات API الخاصة بك لتشغيل الـ20 حالة على GPT-5.6 وClaude Sonnet 5. سجّل معدل النجاح لكل نموذج. هذا الخط الأساسي هو أهم رقم سيتتبعه فريقك — كل تغيير مستقبلي للبرومبت يجب أن يساوي هذه القيمة أو يتجاوزها.',
+          '**اليوم الخامس — شغّل مجموعة اختبارك على نموذجين على الأقل.** استخدم PromptQuorum أو استدعاءات API الخاصة بك لتشغيل الـ20 حالة على GPT-6.2 Sol وClaude Sonnet 5.5. سجّل معدل النجاح لكل نموذج. هذا الخط الأساسي هو أهم رقم سيتتبعه فريقك — كل تغيير مستقبلي للبرومبت يجب أن يساوي هذه القيمة أو يتجاوزها.',
           '**الأسبوع الثاني وما بعده — وسّع المكتبة وأضف المراجعة.** انقل أكثر 5 برومبتات حرجة التالية إلى ملفات YAML. إذا كان فريقك 5 أشخاص أو أكثر، أضف مراجعات PR على مجلد `/prompts`. شغّل مجموعة الاختبار الكاملة في CI عند كل دمج إلى main.',
         ],
         callouts: [
@@ -2554,8 +2634,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: 'الاختبار فقط على النموذج الذي أنشأ البرومبت الأصلي',
-            problem: 'يفوّت الإخفاقات الخاصة بالنموذج ويفشل بصمت عند التبديل بين النماذج أو عند تحديث النموذج الأصلي لأوزانه',
-            fix: 'شغّل كل برومبت إنتاجي على GPT-5.6 وClaude Sonnet 5 على الأقل قبل النشر. استخدم PromptQuorum لتشغيل كليهما في آنٍ واحد في خطوة واحدة.',
+            problem: 'تفوتك الأخطاء الخاصة بكل نموذج، فلا تظهر إلا عند تغيير النموذج أو الانتقال إلى إصدار أحدث',
+            fix: 'شغّل كل برومبت إنتاجي على GPT-6.2 Sol وClaude Sonnet 5.5 على الأقل قبل النشر. استخدم PromptQuorum لتشغيل كليهما في آنٍ واحد في خطوة واحدة.',
           },
           {
             mistake: 'التعامل مع الإصدار كخيار اختياري حتى يحدث خطأ',
@@ -2565,7 +2645,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             mistake: 'إضافة أدوات على مستوى المؤسسات لفريق من 3 أشخاص',
             problem: 'العبء يتجاوز الفائدة — تمضي الفرق وقتاً أطول في صيانة مجموعة الأدوات من وقتها في بناء الميزات التي تستخدم البرومبتات',
-            fix: 'ابدأ بـGit + YAML. أضف منصات إدارة البرومبتات (Braintrust وPromptHub وVellum) فقط عندما تصبح قيود Git قيداً حقيقياً — عادةً مع 10+ أشخاص أو 50+ برومبت في الإنتاج.',
+            fix: 'ابدأ بـGit + YAML. أضف منصات إدارة البرومبتات (PromptLayer وPromptHub وLangfuse) فقط عندما تصبح قيود Git قيداً حقيقياً — عادةً مع 10+ أشخاص أو 50+ برومبت في الإنتاج.',
           },
         ],
       },
@@ -2584,15 +2664,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'هل يجب أن يستخدم الفريق الصغير منصة إدارة برومبتات أم Git فقط؟',
-            a: 'للفرق الأقل من 15 شخصاً مع أقل من 50 برومبت في الإنتاج، Git كافٍ. تضيف منصات إدارة البرومبتات مثل Braintrust وPromptHub وVellum قيمة عندما تحتاج لتحرير قائم على الواجهة لأصحاب المصلحة غير التقنيين، أو تشغيلات تقييم آلية في CI، أو ترقية متعددة البيئات من التطوير إلى التجهيز إلى الإنتاج.',
+            a: 'للفرق الأقل من 15 شخصاً مع أقل من 50 برومبت في الإنتاج، Git كافٍ. تضيف منصات إدارة البرومبتات مثل PromptLayer وPromptHub وLangfuse قيمة عندما تحتاج لتحرير قائم على الواجهة لأصحاب المصلحة غير التقنيين، أو تشغيلات تقييم آلية في CI، أو ترقية متعددة البيئات من التطوير إلى التجهيز إلى الإنتاج.',
           },
           {
             q: 'كيف نمنع فشل البرومبتات عند تحديث النماذج؟',
-            a: 'شغّل مجموعة اختبارك عند تلقي إشعار تحديث نموذج من OpenAI أو Anthropic. مجموعة من 20 حالة تستغرق أقل من 60 ثانية للتشغيل على GPT-5.6 وClaude Sonnet 5 مع PromptQuorum أو سكريبت API بسيط. حدد عتبة معدل نجاح — إذا انخفض الرقم عن خطك الأساسي، فحقق الأمر قبل النشر.',
+            a: 'شغّل مجموعة الاختبار قبل الانتقال إلى معرّف نموذج جديد وعندما يعلن المزود إيقاف نموذج. حدّد عتبة لمعدل النجاح: إذا انخفضت النتيجة عن خط الأساس فابحث في السبب قبل النشر.',
           },
           {
             q: 'على أي نموذج ذكاء اصطناعي يجب أن يعتمد الفريق الصغير؟',
-            a: 'لا تعتمد على نموذج واحد. شغّل برومبتاتك الأكثر أهمية على GPT-5.6 وClaude Sonnet 5 واختر حسب نوع المهمة. GPT-5.6 أكثر موثوقية للمخرجات المنظمة مثل JSON والتصنيف. يتعامل Claude Sonnet 5 مع التعليمات الدقيقة ومتعددة القيود بأخطاء حرفية أقل. استخدم Claude 4.5 Haiku أو GPT-5.6 Luna للمهام عالية الحجم الحساسة للتكلفة.',
+            a: 'لا تعتمد على نموذج واحد. شغّل أهم برومبتاتك على GPT-6.2 Sol وClaude Sonnet 5.5 واختر لكل نوع مهمة حسب معدلات النجاح. وللمهام الكبيرة الحجم الحساسة للتكلفة استخدم Claude Haiku 5.5 أو GPT-6 Luna.',
           },
           {
             q: 'كم عدد البرومبتات التي نحتاجها قبل أن يستحق بناء مكتبة مشتركة؟',
@@ -2604,7 +2684,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'كيف نتعامل مع هندسة البرومبت للأعضاء غير التقنيين في الفريق؟',
-            a: 'استخدم Notion أو Google Doc مشتركاً ليقوم أصحاب المصلحة غير التقنيين بصياغة محتوى البرومبت، مع مطور مسؤول عن هيكلته كملف YAML وتشغيل الاختبارات. يوفر PromptQuorum واجهة بلا كود لتشغيل البرومبتات ومقارنتها دون وصول مباشر لـAPI، مما يجعله قابلاً للاستخدام من قبل مديري المنتجات والمصممين.',
+            a: 'يمكن لغير التقنيين صياغة محتوى البرومبت في مستند Notion أو Google مشترك، ثم يحوّله مطور إلى YAML ويشغّل الاختبارات. ويستطيع مديرو المنتجات والمصممون مقارنة إجابات النماذج في تطبيق PromptQuorum بعد إعداد مفاتيح API أو نموذج محلي.',
+          },
+          {
+            q: 'كيف نتراجع عن تعديل برومبت جعل النتائج أسوأ؟',
+            a: 'ألغِ الالتزام الذي غيّر البرومبت باستخدام `git revert`، وأعد تشغيل مجموعة الاختبار، واذكر السبب في رسالة الالتزام. ولأن كل تغيير في القالب يحصل على رقم إصدار خاص، يمكنك معرفة الإصدار العامل في الإنتاج.',
+          },
+          {
+            q: 'هل ينبغي أن يكون للبرومبتات حالة مثل مسودة أو إنتاج؟',
+            a: 'نعم، متى صار أكثر من شخص يعدّلها. أضف إلى كل ملف YAML حقل `status` بقيمة draft أو review أو production أو deprecated. يحمّل التطبيق برومبتات الإنتاج فقط، وتبقى المهملة في Git للرجوع إليها.',
           },
         ],
       },
@@ -2614,9 +2702,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           '[بناء مكتبة برومبتات لفريقك](/ar/prompt-engineering/build-a-prompt-library) — هيكل البيانات الوصفية، وتنظيم المجلدات، وحوكمة التوسع إلى أكثر من 50 برومبتاً',
           '[كيفية تقييم جودة البرومبتات: المقاييس والاختبارات والقوائم المرجعية](/ar/prompt-engineering/how-to-evaluate-prompt-quality) — بناء مجموعة اختبار من 20 حالة، والتقييم الثنائي ناجح/فاشل، وركيزة LLM-as-judge',
-          '[كيفية اختبار البرومبتات عبر نماذج متعددة](/ar/prompt-engineering/how-to-test-prompts-across-models) — تشغيل البرومبت ذاته على GPT-5.6 وClaude Sonnet 5 وGemini 3.1 Pro للعثور على أفضل أداء حسب المهمة',
-          '[أفضل منصات إدارة البرومبتات (2026)](/ar/prompt-engineering/best-prompt-management-platforms) — متى تتجاوز Git: Braintrust وPromptHub وVellum مقارنةً للفرق في مرحلة النمو',
-          '[GPT-5.6 مقابل Claude مقابل Gemini: أي نموذج؟](/ar/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — اختيار النموذج حسب نوع المهمة، والكمون، والتكلفة، ونافذة السياق',
+          '[كيفية اختبار البرومبتات عبر نماذج متعددة](/ar/prompt-engineering/how-to-test-prompts-across-models) — تشغيل البرومبت ذاته على GPT-6.2 Sol وClaude Sonnet 5.5 وGemini 4 Carbon للعثور على أفضل أداء حسب المهمة',
+          '[أفضل منصات إدارة البرومبتات (2026)](/ar/prompt-engineering/best-prompt-management-platforms) — متى تتجاوز Git: PromptLayer وPromptHub وLangfuse مقارنةً للفرق في مرحلة النمو',
+          '[GPT مقابل Claude مقابل Gemini: أي نموذج؟](/ar/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — اختيار النموذج حسب نوع المهمة، والكمون، والتكلفة، ونافذة السياق',
           '[أفضل بيئات تطوير هندسة البرومبت (2026)](/ar/prompt-engineering/best-prompt-engineering-ides) — إعداد VS Code وCursor لتحرير ملفات YAML للبرومبتات مع تمييز الصياغة ومقتطفات الفريق المشتركة',
         ],
       },
@@ -2624,9 +2712,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[أسعار OpenAI API (أبريل 2026)](https://openai.com/api/pricing) — أسعار رموز الإدخال/الإخراج لـGPT-5.6 وGPT-5.6 mini المستخدمة في تقديرات التكلفة في هذا المقال',
-          '[أسعار Anthropic API (أبريل 2026)](https://www.anthropic.com/pricing) — أسعار رموز Claude 4.6 Sonnet وClaude 4.5 Haiku',
-          '[أسعار Google Gemini API (أبريل 2026)](https://ai.google.dev/pricing) — نافذة السياق وأسعار رموز Gemini 3.1 Pro',
+          '[أسعار واجهة OpenAI](https://developers.openai.com/api/docs/pricing): أسعار رموز GPT-6.2 Sol وGPT-6 Luna المستخدمة في هذه المقالة',
+          '[أسعار واجهة Anthropic](https://platform.claude.com/docs/en/about-claude/pricing): أسعار Claude Sonnet 5.5 وClaude Haiku 5.5 ونافذة السياق',
+          '[أسعار واجهة Google Gemini](https://ai.google.dev/gemini-api/docs/pricing): أسعار رموز نماذج Gemini',
           '[GitHub: InnerSource Fundamentals](https://resources.github.com/innersource/fundamentals/) — مبادئ ملكية الكود المشترك والحوكمة المطبقة على مكتبات البرومبتات المشتركة',
           '[إطار إدارة مخاطر الذكاء الاصطناعي NIST (AI RMF)](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — مبادئ الحوكمة لأنظمة الذكاء الاصطناعي في المؤسسات بجميع الأحجام',
         ],
@@ -2635,7 +2723,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
   },
   ko: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2026-10-29',
+    next_refresh_due: '2027-06-13',
     theme: '워크플로우',
     designSkin: 'hub',
     heroImage: '/images/prompt-engineering-setup-small-teams-overview-hero-ko.webp',
@@ -2647,17 +2735,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
     intro: '**Slack 스레드, 개인 노트, 복사-붙여넣기 방식으로 프롬프트를 관리하는 소규모 팀은 공통적으로 세 가지 문제에 직면합니다: 중복 작업, 문서화되지 않은 회귀, 어떤 모델이 자신의 작업에 가장 적합한지 비교할 방법의 부재.** 체계적인 프롬프트 엔지니어링 설정은 공유 라이브러리, 버전 관리, 테스트 하네스를 통해 세 가지 문제를 모두 해결합니다. 이 가이드는 일주일 안에 이를 구축하는 방법을 안내합니다.',
     leadAnswerBlock: '**소규모 팀을 위한 프롬프트 엔지니어링 설정에는 네 가지가 필요합니다: 공유 프롬프트 라이브러리, 버전 관리, 테스트 하네스, 명확한 담당자 규칙.** 2~15인 팀은 무료 도구와 멀티 모델 테스트 플랫폼을 활용하여 일주일 안에 완전한 운영 체계를 갖출 수 있습니다.',
     publishDate: '2026-04-29',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '8분 분량',
     educationalLevel: 'Intermediate',
     audience: 'LLM API를 활용하여 제품을 개발하는 소규모 개발 팀 (2~15인)',
     primaryTerm: '소규모 팀을 위한 프롬프트 엔지니어링 설정',
     aboutTopics: ['프롬프트 라이브러리 관리', '팀 프롬프트 워크플로우', '멀티 모델 프롬프트 테스트'],
     quickFacts: [
-      'GPT-5.6와 Claude 4.6 Sonnet을 대상으로 한 50개 케이스 테스트 실행 비용은 2026년 4월 API 요금 기준 2달러 미만입니다 (GPT-5.6: 입력 토큰 100만 개당 5달러, Claude 4.6 Sonnet: 100만 개당 3달러)',
+      'GPT-6.2 Sol과 Claude Sonnet 5.5에서 테스트 50건을 실행하는 비용은 2026년 12월 13일 정가(두 모델 모두 100만 토큰당 입력 2달러, 출력 10달러) 기준 약 0.90달러입니다(건당 입력 2,000, 출력 500토큰 가정)',
       'Git은 추가 도구 없이도 프롬프트 버전 기록을 완벽하게 관리합니다. 공유 저장소의 단일 YAML 또는 JSON 파일만으로도 15인 이하 팀에 충분합니다.',
-      'GPT-5.6와 Claude Sonnet 5은 창의적 작업, 요약, 모호한 지시 작업에서 의미 있게 다른 결과물을 생성합니다. 사용자에게 도달하기 전에 차이를 감지하려면 멀티 모델 테스트가 반드시 필요합니다.',
-      '2~5인 팀은 Git, VS Code, 공유 API 키 등 무료 도구만으로 이 가이드의 전체 설정을 구현할 수 있습니다.',
+      'GPT-6.2 Sol과 Claude Sonnet 5.5은 창의적 작업, 요약, 모호한 지시 작업에서 의미 있게 다른 결과물을 생성합니다. 사용자에게 도달하기 전에 차이를 감지하려면 멀티 모델 테스트가 반드시 필요합니다.',
+      '2–5명 팀은 Git과 VS Code로 비용 없이 라이브러리를 만들 수 있으며, 모델 API 호출 요금은 각 제공업체가 청구합니다',
     ],
     toc: [
       { label: '핵심 요약',                                      anchor: '#key-takeaways' },
@@ -2666,7 +2754,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       { label: '소규모 팀에 필요한 3가지 핵심 도구: Git, VS Code, PromptQuorum',  anchor: '#tool-stack' },
       { label: 'Git의 YAML 파일로 공유 프롬프트 라이브러리 시작하기', anchor: '#shared-library' },
       { label: '프롬프트 시맨틱 버전 관리와 2개 모델 테스트', anchor: '#versioning-testing' },
-      { label: '구조화된 출력에는 GPT-5.6, 뉘앙스 처리에는 Claude Sonnet 5 선택', anchor: '#model-selection' },
+      { label: '두 모델을 나란히 테스트해 작업별로 선택하기', anchor: '#model-selection' },
       { label: '모든 프롬프트에 담당자 한 명 지정',             anchor: '#governance' },
       { label: '일주일 안에 프롬프트 엔지니어링 설정하기: 6단계 플랜', anchor: '#how-to-start' },
       { label: '소규모 팀이 흔히 저지르는 프롬프트 엔지니어링 실수 5가지', anchor: '#common-mistakes' },
@@ -2682,7 +2770,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       author:    { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-04-29',
-      dateModified:  '2026-07-13',
+      dateModified:  '2026-12-13',
       url: 'https://www.promptquorum.com/prompt-engineering/prompt-engineering-setup-small-teams',
       inLanguage:       'ko',
       proficiencyLevel: 'Intermediate',
@@ -2697,7 +2785,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     sections: {
       tldrCallout: {
         callouts: [
-          { type: 'tldr', label: 'TL;DR', text: '소규모 팀 프롬프트 엔지니어링 설정에는 네 가지가 필요합니다: Git에 공유 YAML 프롬프트 라이브러리, 시맨틱 버전 관리를 적용한 버전 관리, 이진 합격/불합격 채점 방식의 20개 케이스 테스트 세트, 프롬프트당 담당자 한 명 지정. 2~4인 팀은 공식 리뷰를 생략할 수 있으며, 5~15인 팀은 PR 리뷰를 추가합니다. 배포 전 모든 프로덕션 프롬프트를 GPT-5.6와 Claude로 테스트하십시오. 전체 설정은 일주일이면 완료됩니다.' },
+          { type: 'tldr', label: 'TL;DR', text: '소규모 팀 프롬프트 엔지니어링 설정에는 네 가지가 필요합니다: Git에 공유 YAML 프롬프트 라이브러리, 시맨틱 버전 관리를 적용한 버전 관리, 이진 합격/불합격 채점 방식의 20개 케이스 테스트 세트, 프롬프트당 담당자 한 명 지정. 2~4인 팀은 공식 리뷰를 생략할 수 있으며, 5~15인 팀은 PR 리뷰를 추가합니다. 배포 전 모든 프로덕션 프롬프트를 GPT-6.2 Sol과 Claude로 테스트하십시오. 전체 설정은 일주일이면 완료됩니다.' },
         ],
       },
       tldr: {
@@ -2708,10 +2796,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '소규모 팀에는 4가지 구성 요소가 필요합니다: 공유 프롬프트 라이브러리, Git 버전 관리, 20개 케이스 테스트 세트, 프롬프트당 담당자 한 명 지정',
           '2~4인 팀: Git의 단일 YAML 파일로 충분합니다. 공식 리뷰 단계는 필요하지 않습니다.',
           '5~15인 팀: 프로덕션에 사용되는 프롬프트 변경 사항을 병합하기 전에 풀 리퀘스트 리뷰 단계를 추가하십시오.',
-          '배포 전 모든 신규 또는 변경된 프롬프트를 GPT-5.6와 Claude Sonnet 5으로 테스트하십시오. 모델은 모호한 작업과 창의적 작업에서 의미 있게 다른 결과물을 생성합니다.',
+          '배포 전 모든 신규 또는 변경된 프롬프트를 GPT-6.2 Sol과 Claude Sonnet 5.5으로 테스트하십시오. 모델은 모호한 작업과 창의적 작업에서 의미 있게 다른 결과물을 생성합니다.',
           '최소 테스트 세트는 20개 케이스입니다: 정상 경로 10개, 엣지 케이스 5개, 적대적 입력 5개',
           '프롬프트당 담당자 한 명을 지정하십시오. 명확한 담당자가 없으면 모두가 다른 사람이 처리할 것이라고 가정하기 때문에 회귀가 방치됩니다.',
-          'PromptQuorum은 하나의 프롬프트를 여러 모델에 동시에 전송하고 합격률을 나란히 표시하여 모델별 API 비교 코드를 작성할 필요를 없애줍니다.',
+          'PromptQuorum(자사 제품, 무료 베타)은 하나의 프롬프트를 여러 모델에 보내 답변을 나란히 보여줍니다. 테스트 케이스의 통과 여부는 직접 판정합니다',
         ],
       },
       whatIs: {
@@ -2746,7 +2834,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '팀 규모': '1~2인', '권장 설정': 'Git에 공유 YAML, 프롬프트당 담당자 한 명, 리뷰 단계 없음', '지금 당장 건너뛰어도 되는 것': '테스트 하네스 (사용자에게 배포할 때 추가)' },
           { '팀 규모': '3~5인', '권장 설정': '라이브러리 + Git + 주요 프롬프트를 위한 20개 케이스 테스트 세트', '지금 당장 건너뛰어도 되는 것': '공식 PR 리뷰 (Slack 승인으로 충분)' },
           { '팀 규모': '6~10인', '권장 설정': '전체 설정: 라이브러리 + 버전 관리 + 병합 시 CI 테스트 실행', '지금 당장 건너뛰어도 되는 것': '외부 프롬프트 관리 도구 (이 규모에서는 Git으로 충분)' },
-          { '팀 규모': '11~15인', '권장 설정': '전체 설정 + PR 리뷰 정책 + 제품 영역별 프롬프트 담당자 한 명', '지금 당장 건너뛰어도 되는 것': '커스텀 툴링 (대신 PromptQuorum 사용)' },
+          { '팀 규모': '11~15인', '권장 설정': '전체 설정 + PR 리뷰 정책 + 제품 영역별 프롬프트 담당자 한 명', '지금 당장 건너뛰어도 되는 것': '커스텀 툴링 (기존 도구 사용)' },
         ],
         tableFormat: true,
         callouts: [
@@ -2758,13 +2846,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '소규모 팀에 필요한 3가지 핵심 도구: Git, VS Code, PromptQuorum',
         content: [
           '**대부분의 소규모 팀에는 세 가지 도구만 필요합니다: 프롬프트 작성을 위한 코드 편집기, 버전 관리를 위한 Git, 결과물 비교를 위한 멀티 모델 테스트 플랫폼.** 그 외 모든 것은 특정 제약 사항이 생길 때까지 선택 사항입니다.',
-          '아래 표는 2~15인 팀이 가장 많이 사용하는 도구를 나열합니다. 처음 세 가지로 시작하고, 특정 한계에 부딪혔을 때만 다른 도구를 추가하십시오.',
+          '아래 표는 2~15인 팀이 흔히 고려하는 도구를 나열합니다. 처음 세 가지로 시작하고, 특정 한계에 부딪혔을 때만 다른 도구를 추가하십시오.',
         ],
         columns: ['도구', '목적', '비용', '최적 대상'],
         rows: [
           { '도구': 'Git + GitHub/GitLab', '목적': '프롬프트 및 변경 기록에 대한 버전 관리', '비용': '무료', '최적 대상': '모든 팀 규모' },
           { '도구': 'VS Code 또는 Cursor', '목적': '프롬프트 YAML 파일 작성, 편집, 미리 보기', '비용': '무료', '최적 대상': '모든 팀 규모' },
-          { '도구': 'PromptQuorum', '목적': '하나의 프롬프트를 GPT-5.6, Claude, Gemini에 동시 전송하고 합격률 나란히 비교', '비용': '무료 티어 제공', '최적 대상': '여러 모델에서 프롬프트를 테스트하는 팀' },
+          { '도구': 'PromptQuorum', '목적': '하나의 프롬프트를 여러 모델에 보내 답변을 나란히 비교', '비용': '무료 베타', '최적 대상': '여러 모델에서 프롬프트를 테스트하는 팀' },
           { '도구': 'Langfuse 또는 Phoenix', '목적': '프로덕션 프롬프트 모니터링 및 옵저버빌리티', '비용': '무료 티어 제공', '최적 대상': '실제 사용자에게 서비스되는 배포된 프롬프트가 있는 팀' },
           { '도구': 'Notion 또는 Linear', '목적': '비기술 이해관계자를 위한 경량 프롬프트 변경 추적', '비용': '무료 티어 제공', '최적 대상': '비개발자도 프롬프트를 관리하는 팀' },
         ],
@@ -2776,7 +2864,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'YAML 파일을 사용할 수 없는 비기술 팀원을 위한 보조 인터페이스로만 Notion을 사용하십시오. 공식 버전은 Git에 유지하십시오.',
         ],
         callouts: [
-          { type: 'pro-tip', label: '가장 빠른 시작 방법', text: '기능적인 설정으로 가는 가장 빠른 길: Git 저장소 + VS Code + PromptQuorum. 세 가지 모두 무료이며 30분 이내에 설치할 수 있습니다. 20개 이상의 프로덕션 프롬프트가 생기고 실제 병목을 파악한 후에 더 복잡한 툴링을 평가하십시오.' },
+          { type: 'pro-tip', label: '가장 빠른 시작 방법', text: '작동하는 설정으로 가는 짧은 길은 Git 저장소, VS Code, 그리고 PromptQuorum이나 작은 API 스크립트처럼 두 모델에서 프롬프트를 실행할 수단입니다. 프로덕션 프롬프트가 20개를 넘고 실제 병목을 파악한 뒤에 더 복잡한 도구를 검토하세요.' },
         ],
       },
       sharedLibrary: {
@@ -2785,11 +2873,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**공유 프롬프트 라이브러리는 Git 저장소의 YAML 파일 폴더로, 각 파일이 메타데이터, 템플릿 문자열, 테스트 세트 경로를 포함하는 하나의 프롬프트를 나타냅니다.** 이 형식은 개발자와 비기술 팀원 모두가 읽을 수 있으며, 추가 툴링이 필요 없고, 무료로 전체 버전 기록을 제공합니다.',
           '최소 실행 가능한 프롬프트 레코드에는 여섯 가지 필드가 필요합니다: `name` (고유 식별자), `version` (시맨틱, 예: `1.2.0`), `owner` (GitHub 사용자명 또는 이메일), `model` (대상 모델), `template` (`{{variable}}` 플레이스홀더가 있는 프롬프트 문자열), `last_tested` (ISO 날짜). 프롬프트에 대한 테스트 세트가 생기면 `test_set_path` 필드를 추가하십시오.',
+          '폴더는 모델이 아니라 작업(예: 고객 지원, 코드 리뷰, 콘텐츠)별로 구성하세요. 모델은 작업보다 자주 바뀝니다. 각 파일에 짧은 `use_when` 줄을 넣으면 팀원이 언제 그 프롬프트를 써야 하는지 알 수 있습니다.',
         ],
         promptExamples: [
           {
-            bad: 'Slack에 저장됨: "이거 써봐: \'다음 텍스트를 제품 관리자를 위해 요약해줘: {{text}}\' — GPT-5.6에서 잘 작동해"',
-            good: 'name: summarise-for-pm\nversion: 1.2.0\nowner: hans.kuepper@company.com\nmodel: gpt-4o\ntemplate: |\n  다음 텍스트를 제품 관리자를 위해 3~5개의 불릿 포인트로 요약하십시오.\n  배경 맥락이 아닌 필요한 결정 사항에 집중하십시오.\n  텍스트: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/summarise-for-pm.json',
+            bad: 'Slack에 저장됨: "이거 써봐: \'다음 텍스트를 제품 관리자를 위해 요약해줘: {{text}}\' — GPT-6.2 Sol에서 잘 작동해"',
+            good: 'name: summarise-for-pm\nversion: 1.2.0\nowner: hans.kuepper@company.com\nmodel: gpt-6.2-sol\ntemplate: |\n  다음 텍스트를 제품 관리자를 위해 3~5개의 불릿 포인트로 요약하십시오.\n  배경 맥락이 아닌 필요한 결정 사항에 집중하십시오.\n  텍스트: {{text}}\nlast_tested: 2026-04-29\ntest_set_path: tests/summarise-for-pm.json',
             badLabel: '분산됨 (Slack 메시지)',
             goodLabel: '라이브러리 항목 (prompts/summarise-for-pm.yaml)',
           },
@@ -2802,33 +2891,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'versioning-testing',
         title: '프롬프트 시맨틱 버전 관리와 2개 모델 테스트',
         content: [
-          '**YAML 파일에 시맨틱 버전 번호를 사용하고 Git 커밋으로 기록을 관리하여 프롬프트를 버전 관리하십시오. 배포 전마다 이진 합격/불합격 채점 방식의 20개 케이스 테스트 세트로 테스트하십시오.** 이 두 가지 관행을 함께 적용하면 대부분의 프롬프트 회귀를 사용자에게 도달하기 전에 잡을 수 있습니다.',
+          '**YAML 파일의 시맨틱 버전 번호와 Git 커밋으로 이력을 관리하고, 배포 전마다 통과/실패로 채점하는 20건 테스트 세트를 실행하세요.** 두 가지를 함께 쓰면 프롬프트 품질 저하가 사용자에게 닿기 전에 발견하는 데 도움이 됩니다.',
           '시맨틱 버전 관리 (`1.0.0 → 1.1.0 → 2.0.0`)는 변경의 영향을 즉시 파악할 수 있게 합니다: 마이너 버전 증가는 표현 수정을, 메이저 버전 증가는 출력 형식이나 작업 의도 변경을 의미합니다. Git 커밋 메시지에 파일 변경과 함께 변경 이유를 기록하십시오.',
           '최소 실행 가능한 테스트 세트는 20개 케이스입니다. 각 케이스에 대해 입력과 단일 이진 기준을 정의하십시오. "합격"은 결과물이 기준을 충족함을, "불합격"은 그렇지 않음을 의미합니다. 합격률을 시간 경과에 따른 프롬프트 품질 지표로 추적하십시오.',
         ],
         callouts: [
           { type: 'key-point', label: '최소 테스트 세트 크기', text: '20개는 최소치입니다. 그보다 적으면 너무 많은 엣지 케이스를 놓칩니다. 50개를 초과하면 대부분의 소규모 팀 프로덕션 프롬프트에서 추가적인 커버리지 이점이 감소합니다. 20개로 시작하고, 커버해야 할 특정 실패 카테고리를 파악한 경우에만 확장하십시오.' },
-          { type: 'pro-tip', label: '멀티 모델 기준선', text: '배포 전마다 GPT-5.6와 Claude Sonnet 5에서 테스트 세트를 실행하십시오. 모델은 예고 없이 업데이트됩니다. 버전 변경이 특정 작업의 합격률을 조용히 변경할 수 있습니다. 전체 비교 워크플로우는 [여러 모델에서 프롬프트 테스트하는 방법](/ko/prompt-engineering/how-to-test-prompts-across-models)을 참조하십시오.' },
+          { type: 'pro-tip', label: '멀티 모델 기준선', text: '배포 전마다, 그리고 더 새로운 모델 ID로 바꾸기 전에도 GPT-6.2 Sol과 Claude Sonnet 5.5에서 테스트 세트를 실행하세요. 작업별 통과율이 달라질 수 있습니다. 자세한 절차는 [모델 간 프롬프트 테스트](/ko/prompt-engineering/how-to-test-prompts-across-models)를 참고하세요.' },
         ],
       },
       modelSelection: {
         id: 'model-selection',
-        title: '구조화된 출력에는 GPT-5.6, 뉘앙스 처리에는 Claude Sonnet 5 선택',
+        title: '두 모델을 나란히 테스트해 작업별로 선택하기',
         content: [
-          '**대부분의 작업에는 GPT-5.6와 Claude Sonnet 5으로 시작하십시오. 하나의 모델을 확정하기 전에 두 모델을 실행하고 특정 사용 사례의 합격률을 비교하십시오.** 올바른 모델은 일반적인 리더보드 순위가 아닌 작업 유형에 달려 있습니다.',
-          '[OpenAI의 GPT-5.6](https://platform.openai.com/playground)와 [Anthropic의 Claude 4.6 Sonnet](https://docs.anthropic.com/)은 [2026년 4월 기준](/ko/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) 프로덕션 프롬프트 엔지니어링에서 가장 널리 사용되는 두 개의 프론티어 모델입니다. 100k 토큰을 초과하는 문서의 경우 Gemini 3.1 Pro를 추가하십시오. 비용에 민감한 대용량 작업에는 Claude 4.5 Haiku 또는 GPT-5.6 Luna를 사용하십시오.',
+          '**대부분의 작업은 GPT-6.2 Sol과 Claude Sonnet 5.5로 시작하세요. 둘 다 실행해 자신의 사용 사례에서 통과율을 비교한 뒤 결정합니다.** 알맞은 모델은 종합 순위가 아니라 작업 유형에 따라 달라집니다.',
+          '[OpenAI의 GPT-6.2 Sol](https://developers.openai.com/api/docs/models)과 [Anthropic의 Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/models/overview)는 기본 정가가 같습니다. 100만 토큰당 입력 2달러, 출력 10달러입니다(2026년 12월 13일 기준). 긴 컨텍스트용 다른 선택지로 Gemini 4 Carbon을 추가할 수 있습니다. 비용에 민감한 대량 작업에는 Claude Haiku 5.5나 GPT-6 Luna를 사용하세요. [모델 선택 가이드](/ko/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)도 참고하세요.',
         ],
         columns: ['작업 유형', '권장 모델', '이유'],
         rows: [
-          { '작업 유형': '구조화된 출력 (JSON, 분류)', '권장 모델': 'GPT-5.6', '이유': '안정적인 JSON 모드, 제한된 출력 형식에서 일관된 지시 수행' },
-          { '작업 유형': '장문 작성, 섬세한 지시 처리', '권장 모델': 'Claude Sonnet 5', '이유': '리터럴 해석 오류를 줄이면서 다중 조건 지시를 처리' },
-          { '작업 유형': '코드 생성 및 리뷰', '권장 모델': 'GPT-5.6 또는 Claude Sonnet 5', '이유': '두 모델 모두 우수합니다. 특정 코드베이스와 언어로 두 모델을 실행하고 비교하십시오.' },
-          { '작업 유형': '100k 토큰 초과 문서', '권장 모델': 'Gemini 3.1 Pro', '이유': '100만 토큰 컨텍스트 창 제공. GPT-5.6와 Claude Sonnet 5은 모두 200k 토큰에서 제한됩니다.' },
-          { '작업 유형': '비용에 민감한 대용량 작업', '권장 모델': 'Claude 4.5 Haiku 또는 GPT-5.6 Luna', '이유': '플래그십 모델보다 10~20배 저렴하면서도 많은 프로덕션 작업에서 허용 가능한 품질 제공' },
+          { '작업 유형': '구조화된 출력 (JSON, 분류)', '권장 모델': 'GPT-6.2 Sol 또는 Claude Sonnet 5.5', '이유': '둘 다 구조화 출력 지원; 자체 스키마로 통과율 비교' },
+          { '작업 유형': '장문 작성, 섬세한 지시 처리', '권장 모델': 'Claude Sonnet 5.5 또는 GPT-6.2 Sol', '이유': '여러 제약이 있는 자체 프롬프트로 비교' },
+          { '작업 유형': '코드 생성 및 리뷰', '권장 모델': 'GPT-6.2 Sol 또는 Claude Sonnet 5.5', '이유': '자신의 코드베이스와 언어로 둘 다 실행' },
+          { '작업 유형': '100k 토큰 초과 문서', '권장 모델': 'Claude Sonnet 5.5, GPT-6.2 Sol, Gemini 4 Carbon', '이유': '약 100만 토큰; OpenAI는 입력 27.2만 초과 시 추가 요금' },
+          { '작업 유형': '비용에 민감한 대용량 작업', '권장 모델': 'Claude Haiku 5.5 또는 GPT-6 Luna', '이유': '100만 토큰당 입력 0.10·출력 0.50달러부터(상위 2/10달러)' },
         ],
         tableFormat: true,
         callouts: [
-          { type: 'key-point', label: '모델 비교를 위한 PromptQuorum', text: 'PromptQuorum은 하나의 프롬프트를 설정된 모든 모델에 동시에 전송하고, 합격률 추적과 함께 모든 응답을 하나의 화면에 반환합니다. 소규모 팀이 모델별 API 비교 코드를 작성하지 않고도 특정 작업에서 어떤 모델이 가장 잘 수행되는지 결정하는 가장 빠른 방법입니다.' },
+          { type: 'key-point', label: '모델 비교를 위한 PromptQuorum', text: 'PromptQuorum(자사 제품)은 하나의 프롬프트를 설정된 여러 모델에 보내고, 합의 분석과 함께 답변을 한 화면에 보여줍니다. API 키나 로컬 모델은 직접 준비하고 통과 여부도 직접 판정합니다.' },
         ],
       },
       governance: {
@@ -2840,13 +2929,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           '모든 프롬프트 YAML 파일에 담당자 `owner:` 필드 (GitHub 사용자명 또는 이메일 주소)를 포함합니다.',
-          '다른 사람이 프롬프트를 수정하면 담당자가 알림을 받습니다 (GitHub/GitLab).',
+          '다른 사람이 프롬프트를 바꾸면 소유자가 알 수 있게 하세요. 예를 들어 `CODEOWNERS` 파일로 리뷰를 요청합니다(사용 가능 여부는 GitHub 또는 GitLab 요금제에 따라 다릅니다)',
           '사소한 표현 변경이라도 `template:` 문자열의 모든 변경은 버전 번호를 증가시켜야 합니다.',
           '프로덕션 프롬프트는 변경 사항을 main에 병합하기 전에 테스트 세트를 통과해야 합니다.',
           '프롬프트 범위나 성공 기준이 변경되면 담당자는 테스트 세트를 최신 상태로 유지할 책임이 있습니다.',
+          '`status:` 필드(draft, review, production, deprecated)로 애플리케이션이 불러올 수 있는 프롬프트를 표시',
         ],
         callouts: [
-          { type: 'warning', label: '공식 리뷰를 추가하지 말아야 할 때', text: '일상적으로 직접 소통하는 2~3인 팀은 프롬프트 변경에 풀 리퀘스트 리뷰가 필요하지 않습니다. Slack 메시지 — "summarise-for-pm을 v1.3.0으로 업데이트했습니다. 이유: GPT-5.6가 불릿 목록 형식 처리 방식을 변경했습니다" — 면 해당 규모에서 충분한 거버넌스입니다.' },
+          { type: 'warning', label: '공식 리뷰를 추가하지 말아야 할 때', text: '일상적으로 직접 소통하는 2~3인 팀은 프롬프트 변경에 풀 리퀘스트 리뷰가 필요하지 않습니다. Slack 메시지 — "summarise-for-pm을 v1.3.0으로 업데이트했습니다. 이유: GPT-6.2 Sol이 불릿 목록 형식 처리 방식을 변경했습니다" — 면 해당 규모에서 충분한 거버넌스입니다.' },
         ],
       },
       howToStart: {
@@ -2854,11 +2944,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '일주일 안에 프롬프트 엔지니어링 설정하기: 6단계 플랜',
         content: '**프롬프트 혼란에서 기능적인 팀 설정으로 가는 가장 빠른 길은 5영업일에 걸친 6단계입니다.** 각 단계에는 하나의 구체적인 산출물이 있습니다. 부분적인 진행이나 "다음 스프린트에 완성하자"는 없습니다.',
         numberedItems: [
-          '**1일차 — 점검 및 담당자 배정.** 팀이 사용하는 모든 프롬프트를 나열하십시오. 각 프롬프트에 대해 다음을 기록하십시오: 어디에 있는지, 누가 작성했는지, 어떤 모델에서 실행되는지. 각 프롬프트에 담당자 한 명을 배정하십시오. 이 작업은 1~2시간이 걸리며, 즉시 프롬프트 확산을 드러냅니다. 대부분의 팀은 생각보다 30~50% 더 많은 프롬프트가 있다는 것을 발견합니다.',
+          '**1일차: 점검 및 소유자 지정.** 팀에서 사용하는 모든 프롬프트를 목록으로 만들고 저장 위치, 작성자, 실행 모델을 기록하세요. 프롬프트마다 담당자 한 명을 지정합니다. 목록을 만들면 예상보다 많은 프롬프트가 나오는 경우가 많습니다.',
           '**2일차 — 공유 프롬프트 저장소 생성.** 기존 코드 저장소에 `/prompts` 폴더를 만들거나 새로운 전용 Git 저장소를 만드십시오. 필수 메타데이터 필드가 포함된 `README.md`를 추가하십시오: name, version, owner, model, template, last_tested.',
           '**3일차 — 가장 중요한 프롬프트 3개를 YAML 파일로 이전.** 전체 메타데이터 템플릿으로 작성하십시오. `feat(prompts): migrate summarise-for-pm to library v1.0.0`과 같은 메시지로 공유 저장소에 커밋하십시오. 이 3개 파일이 라이브러리의 기반입니다.',
           '**4일차 — 가장 중요한 프롬프트에 대한 20개 케이스 테스트 세트 구축.** 정상 경로 입력 10개, 엣지 케이스 5개 (비정상적인 형식, 긴 입력, 필수 필드 누락), 적대적 입력 5개 (프롬프트 지시를 무시하려는 입력). 각 케이스에 대한 이진 합격/불합격 기준을 정의하십시오. 채점 프레임워크는 [프롬프트 품질 평가 방법](/ko/prompt-engineering/how-to-evaluate-prompt-quality)을 참조하십시오.',
-          '**5일차 — 최소 2개 모델에서 테스트 세트 실행.** PromptQuorum 또는 자체 API 호출을 사용하여 GPT-5.6와 Claude Sonnet 5에서 20개 케이스를 실행하십시오. 각 모델의 합격률을 기록하십시오. 이 기준선이 팀이 추적할 가장 중요한 수치입니다. 향후 모든 프롬프트 변경은 이 기준선과 같거나 더 높은 점수를 받아야 합니다.',
+          '**5일차 — 최소 2개 모델에서 테스트 세트 실행.** PromptQuorum 또는 자체 API 호출을 사용하여 GPT-6.2 Sol과 Claude Sonnet 5.5에서 20개 케이스를 실행하십시오. 각 모델의 합격률을 기록하십시오. 이 기준선이 팀이 추적할 가장 중요한 수치입니다. 향후 모든 프롬프트 변경은 이 기준선과 같거나 더 높은 점수를 받아야 합니다.',
           '**2주차 이후 — 라이브러리 확장 및 리뷰 추가.** 다음 중요한 프롬프트 5개를 YAML 파일로 이전하십시오. 팀이 5인 이상이라면 `/prompts` 폴더에 PR 리뷰를 추가하십시오. main에 병합할 때마다 CI에서 전체 테스트 세트를 실행하십시오. 20개 이상의 프롬프트로 확장하는 가이드는 [프롬프트 라이브러리 구축하기](/ko/prompt-engineering/build-a-prompt-library)를 참조하십시오.',
         ],
         callouts: [
@@ -2882,8 +2972,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             mistake: '원본 프롬프트를 생성한 모델에서만 테스트',
-            problem: '모델 특정 실패를 놓치고, 모델을 전환하거나 원본 모델이 가중치를 업데이트할 때 조용히 실패합니다.',
-            fix: '배포 전 모든 프로덕션 프롬프트를 GPT-5.6와 Claude Sonnet 5 모두에서 실행하십시오. PromptQuorum을 사용하여 한 번에 두 모델을 동시에 실행하십시오.',
+            problem: '모델별 실패를 놓치게 되고, 모델을 바꾸거나 새 버전으로 옮길 때에야 드러납니다',
+            fix: '배포 전 모든 프로덕션 프롬프트를 GPT-6.2 Sol과 Claude Sonnet 5.5 모두에서 실행하십시오. PromptQuorum을 사용하여 한 번에 두 모델을 동시에 실행하십시오.',
           },
           {
             mistake: '문제가 발생할 때까지 버전 관리를 선택 사항으로 취급',
@@ -2893,7 +2983,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             mistake: '3인 팀에 엔터프라이즈급 툴링 추가',
             problem: '오버헤드가 이점을 초과합니다. 팀이 프롬프트를 사용하는 기능 개발보다 도구 스택 유지에 더 많은 시간을 씁니다.',
-            fix: 'Git + YAML로 시작하십시오. Git의 한계가 실제 제약 사항이 될 때만 [프롬프트 관리 플랫폼](/ko/prompt-engineering/best-prompt-management-platforms) (Braintrust, PromptHub, Vellum)을 추가하십시오. 일반적으로 10인 이상이거나 50개 이상의 프로덕션 프롬프트가 생겼을 때입니다.',
+            fix: 'Git + YAML로 시작하십시오. Git의 한계가 실제 제약 사항이 될 때만 [프롬프트 관리 플랫폼](/ko/prompt-engineering/best-prompt-management-platforms) (PromptLayer, PromptHub, Langfuse)을 추가하십시오. 일반적으로 10인 이상이거나 50개 이상의 프로덕션 프롬프트가 생겼을 때입니다.',
           },
         ],
       },
@@ -2912,15 +3002,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '소규모 팀은 프롬프트 관리 플랫폼을 사용해야 합니까, 아니면 Git만으로 충분합니까?',
-            a: '프로덕션 프롬프트가 50개 미만인 15인 이하 팀에는 Git으로 충분합니다. Braintrust, PromptHub, Vellum 같은 프롬프트 관리 플랫폼은 비기술 이해관계자를 위한 UI 기반 편집, CI에서 자동 평가 실행, 개발에서 스테이징, 프로덕션으로의 멀티 환경 승격이 필요할 때 가치를 발휘합니다.',
+            a: '프로덕션 프롬프트가 50개 미만인 15인 이하 팀에는 Git으로 충분합니다. PromptLayer, PromptHub, Langfuse 같은 프롬프트 관리 플랫폼은 비기술 이해관계자를 위한 UI 기반 편집, CI에서 자동 평가 실행, 개발에서 스테이징, 프로덕션으로의 멀티 환경 승격이 필요할 때 가치를 발휘합니다.',
           },
           {
             q: '모델이 업데이트될 때 프롬프트가 깨지는 것을 어떻게 방지합니까?',
-            a: 'OpenAI 또는 Anthropic으로부터 모델 업데이트 알림을 받으면 테스트 세트를 실행하십시오. 20개 케이스 테스트 세트는 PromptQuorum이나 간단한 API 스크립트로 GPT-5.6와 Claude Sonnet 5 모두에서 60초 미만으로 실행할 수 있습니다. 합격률 기준치를 설정하십시오. 점수가 기준선 아래로 떨어지면 배포 전에 조사하십시오.',
+            a: '새 모델 ID로 옮기기 전과 제공업체가 모델 종료를 공지할 때 테스트 세트를 실행하세요. 통과율 기준을 정하고 기준선 아래로 떨어지면 배포 전에 원인을 확인합니다.',
           },
           {
             q: '소규모 팀은 어떤 AI 모델을 표준으로 채택해야 합니까?',
-            a: '하나의 모델로 표준화하지 마십시오. 가장 중요한 프롬프트를 GPT-5.6와 Claude Sonnet 5 모두에서 실행하고 작업 유형별로 선택하십시오. GPT-5.6는 JSON, 분류 같은 구조화된 출력에 더 안정적입니다. Claude Sonnet 5은 리터럴 오류를 줄이면서 섬세한 다중 조건 지시를 처리합니다. 비용에 민감한 대용량 작업에는 Claude 4.5 Haiku 또는 GPT-5.6 Luna를 사용하십시오.',
+            a: '한 모델로 통일하지 마세요. 가장 중요한 프롬프트를 GPT-6.2 Sol과 Claude Sonnet 5.5에서 모두 실행하고 통과율에 따라 작업 유형별로 선택하세요. 비용에 민감한 대량 작업에는 Claude Haiku 5.5나 GPT-6 Luna를 사용합니다.',
           },
           {
             q: '공유 라이브러리 구축이 가치 있으려면 프롬프트가 몇 개 필요합니까?',
@@ -2932,7 +3022,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '비기술 팀원의 프롬프트 엔지니어링은 어떻게 처리합니까?',
-            a: '비기술 이해관계자가 프롬프트 내용을 초안 작성할 수 있도록 공유 Notion 또는 Google Docs를 사용하고, 개발자가 이를 YAML 파일로 구조화하고 테스트를 실행하도록 하십시오. PromptQuorum은 직접 API 액세스 없이 프롬프트를 실행하고 비교할 수 있는 노코드 인터페이스를 제공하여 제품 관리자와 디자이너도 사용할 수 있습니다.',
+            a: '비기술 구성원은 공유 Notion이나 Google 문서에 프롬프트 초안을 작성하고, 개발자가 YAML로 정리해 테스트를 실행합니다. API 키나 로컬 모델을 설정하면 PM과 디자이너도 PromptQuorum 앱에서 모델 답변을 비교할 수 있습니다.',
+          },
+          {
+            q: '결과를 나빠지게 한 프롬프트 변경은 어떻게 되돌립니까?',
+            a: '해당 프롬프트를 바꾼 커밋을 `git revert`로 되돌리고 테스트 세트를 다시 실행한 뒤, 커밋 메시지에 이유를 남기세요. 템플릿을 바꿀 때마다 버전 번호가 생기므로 프로덕션에서 어떤 버전이 실행 중인지 알 수 있습니다.',
+          },
+          {
+            q: '프롬프트에 초안이나 프로덕션 같은 상태를 두어야 합니까?',
+            a: '두 명 이상이 편집한다면 두는 것이 좋습니다. 각 YAML 파일에 draft, review, production, deprecated 중 하나를 갖는 `status` 필드를 추가하세요. 애플리케이션은 프로덕션 프롬프트만 불러오고, 폐기한 것은 참고용으로 Git에 남깁니다.',
           },
         ],
       },
@@ -2942,9 +3040,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           '[팀을 위한 프롬프트 라이브러리 구축하기](/ko/prompt-engineering/build-a-prompt-library) — 메타데이터 구조, 폴더 구성, 50개 이상의 프롬프트로 거버넌스 확장',
           '[프롬프트 품질 평가 방법: 지표, 테스트 및 체크리스트](/ko/prompt-engineering/how-to-evaluate-prompt-quality) — 20개 케이스 테스트 세트 구성, 이진 합격/불합격 채점, LLM-as-judge 루브릭',
-          '[여러 모델에서 프롬프트 테스트하는 방법](/ko/prompt-engineering/how-to-test-prompts-across-models) — GPT-5.6, Claude Sonnet 5, Gemini 3.1 Pro에서 동일한 프롬프트를 실행하여 작업별 최적 모델 찾기',
-          '[최고의 프롬프트 관리 플랫폼 (2026)](/ko/prompt-engineering/best-prompt-management-platforms) — Git의 한계를 넘어설 때: 성장하는 팀을 위한 Braintrust, PromptHub, Vellum 비교',
-          '[GPT-5.6 대 Claude 대 Gemini: 어떤 모델을 선택할까?](/ko/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — 작업 유형, 지연 시간, 비용, 컨텍스트 창별 모델 선택',
+          '[여러 모델에서 프롬프트 테스트하는 방법](/ko/prompt-engineering/how-to-test-prompts-across-models) — GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 4 Carbon에서 동일한 프롬프트를 실행하여 작업별 최적 모델 찾기',
+          '[최고의 프롬프트 관리 플랫폼 (2026)](/ko/prompt-engineering/best-prompt-management-platforms) — Git의 한계를 넘어설 때: 성장하는 팀을 위한 PromptLayer, PromptHub, Langfuse 비교',
+          '[GPT 대 Claude 대 Gemini: 어떤 모델을 선택할까?](/ko/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — 작업 유형, 지연 시간, 비용, 컨텍스트 창별 모델 선택',
           '[최고의 프롬프트 엔지니어링 IDE (2026)](/ko/prompt-engineering/best-prompt-engineering-ides) — 문법 강조와 팀 공유 스니펫을 활용한 YAML 프롬프트 파일 편집을 위한 VS Code 및 Cursor 설정',
         ],
       },
@@ -2952,9 +3050,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[OpenAI API 요금 (2026년 4월)](https://openai.com/api/pricing) — 이 문서의 비용 추정에 사용된 GPT-5.6 및 GPT-5.6 mini 입력/출력 토큰 요금',
-          '[Anthropic API 요금 (2026년 4월)](https://www.anthropic.com/pricing) — Claude 4.6 Sonnet 및 Claude 4.5 Haiku 토큰 요금',
-          '[Google Gemini API 요금 (2026년 4월)](https://ai.google.dev/pricing) — Gemini 3.1 Pro 컨텍스트 창 및 토큰 요금',
+          '[OpenAI API 요금](https://developers.openai.com/api/docs/pricing): 이 글에서 사용한 GPT-6.2 Sol 및 GPT-6 Luna 토큰 단가',
+          '[Anthropic API 요금](https://platform.claude.com/docs/en/about-claude/pricing): Claude Sonnet 5.5와 Claude Haiku 5.5 단가 및 컨텍스트 창',
+          '[Google Gemini API 요금](https://ai.google.dev/gemini-api/docs/pricing): Gemini 모델 토큰 단가',
           '[GitHub: InnerSource 기초](https://resources.github.com/innersource/fundamentals/) — 공유 프롬프트 라이브러리에 적용 가능한 공유 코드 소유권 및 거버넌스 원칙',
           '[NIST AI 위험 관리 프레임워크 (AI RMF)](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — 모든 규모의 조직에서 AI 시스템을 위한 거버넌스 원칙',
         ],
