@@ -403,6 +403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'This section is general information, not legal advice. Check your lawful basis, processor agreements and transfer rules with your data protection officer or a qualified lawyer.' }],
         title: 'Agent frameworks in the EU, Japan and China',
         content: [
           'An agent framework decides where your prompts, tool outputs and intermediate reasoning go. That makes the hosted-versus-self-hosted question a compliance question in three major markets, not just an operations preference.',
@@ -1015,6 +1016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Dieser Abschnitt ist allgemeine Information und keine Rechtsberatung. Klären Sie Rechtsgrundlage, Auftragsverarbeitung und Übermittlungen mit Ihrem Datenschutzbeauftragten oder Ihrer Rechtsberatung.' }],
         title: 'Agenten-Frameworks in der EU, in Japan und in China',
         content: [
           'Ein Agenten-Framework entscheidet, wohin Ihre Prompts, Werkzeugausgaben und Zwischenschritte gehen. Damit wird die Frage nach gehostet oder selbst betrieben in drei wichtigen Märkten zur Compliance-Frage und nicht nur zur Betriebspräferenz.',
@@ -1076,8 +1078,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Ist n8n Open Source?', a: 'Nicht im Sinne der OSI. n8n nutzt die Sustainable Use License, die den Quelltext einsehbar und die Community Edition kostenlos selbst hostbar macht, aber den Weiterverkauf von n8n selbst einschränkt. LangGraph, CrewAI und Microsoft Agent Framework sind alle MIT-lizenziert und kennen diese Einschränkung nicht. Lesen Sie den Lizenztext, bevor Sie ein kommerzielles Produkt auf n8n aufbauen.' },
             { q: 'Hat eines davon ein Affiliate-Programm?', a: 'Nur n8n. Es zahlt 30 % der Nettoerlöse auf n8n-Cloud-Empfehlungen über 12 Monate, monatlich per PayPal ab einem Guthaben von 100 Euro, und bezahlte Werbung ist nach den Programmbedingungen ausdrücklich untersagt. Es gilt nur für Cloud-Abonnements, nicht für die kostenlose selbst gehostete Community Edition. Für LangChain, CrewAI und Microsoft haben wir kein öffentliches Programm gefunden. PromptQuorum ist bei keinem angemeldet.' },
             { q: 'Brauche ich Kubernetes, um diese selbst zu hosten?', a: 'Nein. LangGraph, CrewAI und Microsoft Agent Framework laufen als gewöhnliche Anwendungsprozesse und werden so ausgerollt, wie Sie ohnehin Dienste ausrollen. n8ns Community Edition läuft für kleine Lasten als einzelner Docker-Container; skalierte Aufbauten brauchen mehr Infrastruktur, was Teil dessen ist, was die kostenpflichtigen Stufen vorgefertigt liefern.' },
-            { q: 'Ist der Einsatz dieser Frameworks DSGVO-konform möglich?', a: 'Ja, aber der Ablauf umfasst mehr als bei einem einzelnen Prompt. Ein Agentenlauf zieht über Werkzeugaufrufe CRM-Datensätze, Tickets und Dokumente herein, und dieser gesamte Verlauf ist Verarbeitung. Für gehostete Ebenen wie LangSmith oder n8n Cloud brauchen Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Grundlage für die Übermittlung. Da alle vier Frameworks selbst gehostet werden können, ist der einfachste Weg zur Rechtskonformität, Orchestrierung und Tracing im eigenen Perimeter zu belassen.' },
-            { q: 'Welches Framework passt zu einem Mittelständler ohne großes Entwicklerteam?', a: 'In den meisten Fällen n8n, weil Fachabteilungen die Workflows selbst pflegen können und der KI-Agent nur ein Knoten neben ERP-, E-Mail- und Datenbankanbindungen ist. Prüfen Sie vorher aber die Sustainable Use License, falls Sie daraus ein Produkt für Kunden machen wollen — für den internen Einsatz ist sie unproblematisch. Wenn Sie ohnehin C# und Azure einsetzen, ist Microsoft Agent Framework die bessere Grundlage. Zu LangGraph sollten Sie erst greifen, wenn ein Prozess wirklich prüfbar und fortsetzbar sein muss, etwa bei Freigaben mit Geldfolgen.' },
+            { q: 'Ist der Einsatz dieser Frameworks DSGVO-konform möglich?', a: 'Ja, aber der Ablauf umfasst mehr als bei einem einzelnen Prompt. Ein Agentenlauf zieht über Werkzeugaufrufe CRM-Datensätze, Tickets und Dokumente herein, und dieser gesamte Verlauf ist Verarbeitung. Für gehostete Ebenen wie LangSmith oder n8n Cloud brauchen Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Grundlage für die Übermittlung. Da alle vier Frameworks selbst gehostet werden können, vermeidet es zusätzliche Übermittlungen an Dritte, wenn Orchestrierung, Tracing und Modelle im eigenen Perimeter laufen. Damit allein ist noch keine Rechtskonformität erreicht; dies ist keine Rechtsberatung.' },
+            { q: 'Welches Framework passt zu einem Mittelständler ohne großes Entwicklerteam?', a: 'In den meisten Fällen n8n, weil Fachabteilungen die Workflows selbst pflegen können und der KI-Agent nur ein Knoten neben ERP-, E-Mail- und Datenbankanbindungen ist. Prüfen Sie vorher aber die Sustainable Use License, falls Sie daraus ein Produkt für Kunden machen wollen — für interne Geschäftszwecke erlaubt sie die Nutzung grundsätzlich, maßgeblich ist aber der Lizenztext in Ihrem Einzelfall. Wenn Sie ohnehin C# und Azure einsetzen, ist Microsoft Agent Framework die bessere Grundlage. Zu LangGraph sollten Sie erst greifen, wenn ein Prozess wirklich prüfbar und fortsetzbar sein muss, etwa bei Freigaben mit Geldfolgen.' },
             { q: 'Haben KI-Agenten-Frameworks Affiliate-Programme?', a: 'Nur n8n zahlt 30 % der Nettoerlöse auf Cloud-Empfehlungen über 12 Monate per PayPal ab 100 Euro, wobei bezahlte Werbung untersagt ist. Für LangChain, CrewAI und Microsoft wurde kein öffentliches Programm gefunden.' },
           ],
       },
@@ -1218,7 +1220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Ist der Einsatz dieser Frameworks DSGVO-konform möglich?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ja, aber der Ablauf umfasst mehr als bei einem einzelnen Prompt. Ein Agentenlauf zieht über Werkzeugaufrufe CRM-Datensätze, Tickets und Dokumente herein, und dieser gesamte Verlauf ist Verarbeitung. Für gehostete Ebenen wie LangSmith oder n8n Cloud brauchen Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Grundlage für die Übermittlung. Da alle vier Frameworks selbst gehostet werden können, ist der einfachste Weg zur Rechtskonformität, Orchestrierung und Tracing im eigenen Perimeter zu belassen.',
+              'text': 'Ja, aber der Ablauf umfasst mehr als bei einem einzelnen Prompt. Ein Agentenlauf zieht über Werkzeugaufrufe CRM-Datensätze, Tickets und Dokumente herein, und dieser gesamte Verlauf ist Verarbeitung. Für gehostete Ebenen wie LangSmith oder n8n Cloud brauchen Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Grundlage für die Übermittlung. Da alle vier Frameworks selbst gehostet werden können, vermeidet es zusätzliche Übermittlungen an Dritte, wenn Orchestrierung, Tracing und Modelle im eigenen Perimeter laufen. Damit allein ist noch keine Rechtskonformität erreicht; dies ist keine Rechtsberatung.',
             },
           },
           {
@@ -1226,7 +1228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Welches Framework passt zu einem Mittelständler ohne großes Entwicklerteam?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'In den meisten Fällen n8n, weil Fachabteilungen die Workflows selbst pflegen können und der KI-Agent nur ein Knoten neben ERP-, E-Mail- und Datenbankanbindungen ist. Prüfen Sie vorher aber die Sustainable Use License, falls Sie daraus ein Produkt für Kunden machen wollen — für den internen Einsatz ist sie unproblematisch. Wenn Sie ohnehin C# und Azure einsetzen, ist Microsoft Agent Framework die bessere Grundlage. Zu LangGraph sollten Sie erst greifen, wenn ein Prozess wirklich prüfbar und fortsetzbar sein muss, etwa bei Freigaben mit Geldfolgen.',
+              'text': 'In den meisten Fällen n8n, weil Fachabteilungen die Workflows selbst pflegen können und der KI-Agent nur ein Knoten neben ERP-, E-Mail- und Datenbankanbindungen ist. Prüfen Sie vorher aber die Sustainable Use License, falls Sie daraus ein Produkt für Kunden machen wollen — für interne Geschäftszwecke erlaubt sie die Nutzung grundsätzlich, maßgeblich ist aber der Lizenztext in Ihrem Einzelfall. Wenn Sie ohnehin C# und Azure einsetzen, ist Microsoft Agent Framework die bessere Grundlage. Zu LangGraph sollten Sie erst greifen, wenn ein Prozess wirklich prüfbar und fortsetzbar sein muss, etwa bei Freigaben mit Geldfolgen.',
             },
           },
           {
@@ -1654,6 +1656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Esta sección es información general, no asesoramiento jurídico. Revise la base jurídica, los contratos de encargado y las reglas de transferencia con su delegado de protección de datos o un abogado cualificado.' }],
         title: 'Frameworks de agentes en la UE, Japón y China',
         content: [
           'Un framework de agentes decide adónde van sus prompts, las salidas de las herramientas y el razonamiento intermedio. Eso convierte la pregunta entre alojado y autoalojado en una cuestión de cumplimiento en tres mercados importantes, no en una simple preferencia operativa.',
@@ -2275,6 +2278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Cette section fournit des informations générales et ne constitue pas un conseil juridique. Vérifiez la base légale, les contrats de sous-traitance et les règles de transfert avec votre délégué à la protection des données ou un juriste qualifié.' }],
         title: 'Les frameworks d\'agents dans l\'UE, au Japon et en Chine',
         content: [
           'Un framework d\'agents decide ou partent vos invites, les sorties d\'outils et le raisonnement intermediaire. La question de l\'heberge contre l\'auto-heberge devient donc une question de conformite sur trois marches majeurs, et non une simple preference d\'exploitation.',
@@ -2824,6 +2828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Esta seção traz informações gerais e não constitui aconselhamento jurídico. Confirme a base legal, os contratos de operador e as regras de transferência com seu encarregado de proteção de dados ou um advogado qualificado.' }],
         title: 'Frameworks de agentes na UE, no Japao e na China',
         content: [
           'Um framework de agentes decide para onde vao seus prompts, as saidas das ferramentas e o raciocinio intermediario. Isso transforma a questao entre hospedado e auto-hospedado numa questao de conformidade em tres mercados importantes, e nao numa simples preferencia operacional.',
@@ -3436,6 +3441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'このセクションは一般的な情報であり、法的助言ではありません。処理の法的根拠、処理者契約、移転に関するルールは、データ保護責任者または専門の弁護士にご確認ください。' }],
         title: 'EU・日本・中国におけるエージェント基盤',
         content: [
           'エージェント基盤は、プロンプト、ツールの出力、途中の推論がどこへ行くかを決めます。そのためホスト型か自社運用かという問いは、主要3市場では運用上の好みではなくコンプライアンスの問題になります。',
@@ -4048,6 +4054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: '本节仅为一般性信息，不构成法律建议。请就处理的合法性基础、处理者协议和数据传输规则咨询你的数据保护官或专业律师。' }],
         title: '欧盟、日本与中国的智能体框架',
         content: [
           '智能体框架决定了你的提示词、工具输出与中间推理会去往何处。因此在三个主要市场，托管还是自托管是合规问题，而不只是运维偏好。',
@@ -4597,6 +4604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'هذا القسم معلومات عامة وليس استشارة قانونية. تحقّق من الأساس القانوني للمعالجة واتفاقيات المعالجين وقواعد نقل البيانات مع مسؤول حماية البيانات لديك أو محامٍ مؤهل.' }],
         title: 'أطر الوكلاء في الاتحاد الأوروبي واليابان والصين',
         content: [
           'يحدد إطار الوكلاء إلى أين تذهب موجّهاتك ومخرجات أدواتك واستدلالك الوسيط. وهذا يجعل سؤال الاستضافة لدى مزوّد أم لديك سؤالَ امتثال في ثلاث أسواق كبرى، لا مجرد تفضيل تشغيلي.',
@@ -5137,6 +5145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: '이 섹션은 일반적인 정보이며 법률 자문이 아닙니다. 처리의 법적 근거, 처리자 계약, 이전 규정은 데이터 보호 책임자나 자격을 갖춘 변호사와 확인하세요.' }],
         title: 'EU·일본·중국에서의 에이전트 프레임워크',
         content: [
           '에이전트 프레임워크는 프롬프트와 도구 출력, 중간 추론이 어디로 가는지를 결정합니다. 그래서 호스팅형이냐 자체 호스팅이냐는 주요 세 시장에서 운영 취향이 아니라 컴플라이언스 문제가 됩니다.',

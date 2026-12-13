@@ -298,6 +298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'This section is general information, not legal advice. Check your lawful basis, processor agreements and transfer rules with your data protection officer or a qualified lawyer.' }],
         title: 'Evaluation tooling in the EU, Japan and China',
         content: [
           'Eval datasets are usually built from production traffic, which makes them some of the most sensitive data in an LLM stack. That turns the hosted-versus-local choice into a compliance question in three major markets.',
@@ -801,6 +802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Dieser Abschnitt ist allgemeine Information und keine Rechtsberatung. Klären Sie Rechtsgrundlage, Auftragsverarbeitung und Übermittlungen mit Ihrem Datenschutzbeauftragten oder Ihrer Rechtsberatung.' }],
         title: 'Evaluationswerkzeuge in der EU, in Japan und in China',
         content: [
           'Evaluationsdatensätze entstehen meist aus Produktionsverkehr und gehören damit zu den sensibelsten Daten im LLM-Stack. Das macht die Wahl zwischen gehostet und lokal in drei wichtigen Märkten zur Compliance-Frage.',
@@ -862,7 +864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Welches kann ich selbst betreiben?', a: 'Promptfoo standardmäßig, da es CLI und Bibliothek ist und dort läuft, wo Sie es starten. Braintrust bietet On-Premises- oder gehostete Bereitstellung in seinem Enterprise-Tarif. Weave bietet eine Single-Tenant-Enterprise-Option mit kundenverwalteten Schlüsseln, was eine dedizierte Instanz und kein echter Eigenbetrieb ist; klären Sie die Details, wenn Sie eine strikte On-Premises-Anforderung haben.' },
             { q: 'Haben diese Anbieter Affiliate-Programme?', a: 'Wir haben bei Braintrust, Weights & Biases und Promptfoo kein öffentliches Affiliate- oder Empfehlungsprogramm für Publisher gefunden. Weights & Biases betreibt ein Partnerprogramm, dessen öffentliche Seite jedoch Wiederverkaufs- und Integrationspartnerschaften für Beratungshäuser beschreibt und keine Vergütung pro Empfehlung. Beachten Sie außerdem, dass usebraintrust.com ein separater Talentmarktplatz ist und nichts mit braintrust.dev zu tun hat. PromptQuorum verdient an dieser Seite nichts.' },
             { q: 'Was ist der Unterschied zwischen Evaluation und Monitoring?', a: 'Evaluation lässt vor dem Release einen festen Datensatz laufen und sagt Ihnen, ob eine Änderung die Qualität verbessert oder verschlechtert hat. Monitoring beobachtet den Live-Verkehr nach dem Release und sagt Ihnen, was das System gerade tut. Diese Seite behandelt das Erste. Beides ergänzt sich, und viele Teams tun beides, doch Werkzeuge und Fragestellung unterscheiden sich.' },
-            { q: 'Ist DSGVO-konforme Evaluation mit einer US-Plattform möglich?', a: 'Möglich ja, aber aufwendiger als lokale Auswertung. Evaluationsdatensätze stammen meist aus Produktionsprotokollen und enthalten damit echte Nutzereingaben, weshalb Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Übermittlungsgrundlage nach den Artikeln 44 bis 49 brauchen. Erschwerend kommt hinzu, dass ein Evaluationsdatensatz dauerhaft aufbewahrt wird, um Vergleiche über die Zeit zu erlauben, und damit länger existiert als ein einzelner Prompt. Für sensible Datensätze ist lokal ausgeführtes Promptfoo der deutlich einfachere Weg zur Rechtskonformität.' },
+            { q: 'Ist DSGVO-konforme Evaluation mit einer US-Plattform möglich?', a: 'Möglich ja, aber aufwendiger als lokale Auswertung. Evaluationsdatensätze stammen meist aus Produktionsprotokollen und enthalten damit echte Nutzereingaben, weshalb Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Übermittlungsgrundlage nach den Artikeln 44 bis 49 brauchen. Erschwerend kommt hinzu, dass ein Evaluationsdatensatz dauerhaft aufbewahrt wird, um Vergleiche über die Zeit zu erlauben, und damit länger existiert als ein einzelner Prompt. Für sensible Datensätze kann lokal ausgeführtes Promptfoo mit lokal laufenden Modellen die Übermittlungsfrage vermeiden. Die übrigen DSGVO-Pflichten bleiben bestehen; dies ist keine Rechtsberatung.' },
             { q: 'Welches Werkzeug passt zu einem Mittelständler ohne eigenes ML-Team?', a: 'In den meisten Fällen Promptfoo auf der bestehenden CI, weil es kostenlos ist, keine Vertragsprüfung auslöst und die Testdaten das Haus nicht verlassen — was die datenschutzrechtliche Bewertung erheblich verkürzt. Braintrusts kostenlose Stufe lohnt sich zusätzlich, wenn Fachabteilungen die Ergebnisse ansehen sollen, da unbegrenzt viele Nutzende enthalten sind. Weave Pro ist mit 60 $ zwar günstig, für einen Mittelständler mit mehr als 50 Mitarbeitenden aber schlicht nicht verfügbar; kalkulieren Sie dann Enterprise oder lassen Sie es.' },
           ],
       },
@@ -1000,7 +1002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Ist DSGVO-konforme Evaluation mit einer US-Plattform möglich?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Möglich ja, aber aufwendiger als lokale Auswertung. Evaluationsdatensätze stammen meist aus Produktionsprotokollen und enthalten damit echte Nutzereingaben, weshalb Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Übermittlungsgrundlage nach den Artikeln 44 bis 49 brauchen. Erschwerend kommt hinzu, dass ein Evaluationsdatensatz dauerhaft aufbewahrt wird, um Vergleiche über die Zeit zu erlauben, und damit länger existiert als ein einzelner Prompt. Für sensible Datensätze ist lokal ausgeführtes Promptfoo der deutlich einfachere Weg zur Rechtskonformität.',
+              'text': 'Möglich ja, aber aufwendiger als lokale Auswertung. Evaluationsdatensätze stammen meist aus Produktionsprotokollen und enthalten damit echte Nutzereingaben, weshalb Sie einen Auftragsverarbeitungsvertrag nach Artikel 28 und eine tragfähige Übermittlungsgrundlage nach den Artikeln 44 bis 49 brauchen. Erschwerend kommt hinzu, dass ein Evaluationsdatensatz dauerhaft aufbewahrt wird, um Vergleiche über die Zeit zu erlauben, und damit länger existiert als ein einzelner Prompt. Für sensible Datensätze kann lokal ausgeführtes Promptfoo mit lokal laufenden Modellen die Übermittlungsfrage vermeiden. Die übrigen DSGVO-Pflichten bleiben bestehen; dies ist keine Rechtsberatung.',
             },
           },
           {
@@ -1322,6 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Esta sección es información general, no asesoramiento jurídico. Revise la base jurídica, los contratos de encargado y las reglas de transferencia con su delegado de protección de datos o un abogado cualificado.' }],
         title: 'Herramientas de evaluación en la UE, Japón y China',
         content: [
           'Los conjuntos de datos de evaluación suelen construirse a partir del tráfico de producción, lo que los convierte en algunos de los datos más sensibles de una pila de LLM. Eso transforma la elección entre alojado y local en una cuestión de cumplimiento en tres mercados importantes.',
@@ -1834,6 +1837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Cette section fournit des informations générales et ne constitue pas un conseil juridique. Vérifiez la base légale, les contrats de sous-traitance et les règles de transfert avec votre délégué à la protection des données ou un juriste qualifié.' }],
         title: 'Les outils d\'evaluation dans l\'UE, au Japon et en Chine',
         content: [
           'Les jeux de donnees d\'evaluation sont generalement construits a partir du trafic de production, ce qui en fait certaines des donnees les plus sensibles d\'une pile LLM. Le choix entre heberge et local devient donc une question de conformite sur trois marches majeurs.',
@@ -2346,6 +2350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'Esta seção traz informações gerais e não constitui aconselhamento jurídico. Confirme a base legal, os contratos de operador e as regras de transferência com seu encarregado de proteção de dados ou um advogado qualificado.' }],
         title: 'Ferramentas de avaliacao na UE, no Japao e na China',
         content: [
           'Conjuntos de dados de avaliacao costumam ser construidos a partir do trafego de producao, o que os torna alguns dos dados mais sensiveis de uma pilha de LLM. Isso transforma a escolha entre hospedado e local numa questao de conformidade em tres mercados importantes.',
@@ -2858,6 +2863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'このセクションは一般的な情報であり、法的助言ではありません。処理の法的根拠、処理者契約、移転に関するルールは、データ保護責任者または専門の弁護士にご確認ください。' }],
         title: 'EU・日本・中国における評価ツール',
         content: [
           '評価データセットはたいてい本番のトラフィックから作られるため、LLM基盤の中でもとりわけ機微なデータになります。そのため、ホスト型かローカルかという選択は主要3市場でコンプライアンスの問題になります。',
@@ -3361,6 +3367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: '本节仅为一般性信息，不构成法律建议。请就处理的合法性基础、处理者协议和数据传输规则咨询你的数据保护官或专业律师。' }],
         title: '欧盟、日本与中国的评估工具',
         content: [
           '评估数据集通常由生产流量构建而成，因而属于大模型技术栈中最敏感的数据之一。这使得托管与本地之间的选择，在三个主要市场都成为合规问题。',
@@ -3873,6 +3880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: 'هذا القسم معلومات عامة وليس استشارة قانونية. تحقّق من الأساس القانوني للمعالجة واتفاقيات المعالجين وقواعد نقل البيانات مع مسؤول حماية البيانات لديك أو محامٍ مؤهل.' }],
         title: 'أدوات التقييم في الاتحاد الأوروبي واليابان والصين',
         content: [
           'تُبنى مجموعات بيانات التقييم عادةً من حركة الإنتاج، ما يجعلها من أكثر البيانات حساسية في منظومة النماذج اللغوية. وهذا يحوّل الاختيار بين المستضاف والمحلي إلى مسألة امتثال في ثلاث أسواق كبرى.',
@@ -4385,6 +4393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       regionalContext: {
         id: 'regional-context',
+        callouts: [{ type: 'info', text: '이 섹션은 일반적인 정보이며 법률 자문이 아닙니다. 처리의 법적 근거, 처리자 계약, 이전 규정은 데이터 보호 책임자나 자격을 갖춘 변호사와 확인하세요.' }],
         title: 'EU·일본·중국에서의 평가 도구',
         content: [
           '평가 데이터셋은 대개 프로덕션 트래픽으로 만들어지므로, LLM 스택에서 가장 민감한 데이터에 속합니다. 그래서 호스팅형이냐 로컬이냐의 선택이 세 주요 시장에서 컴플라이언스 문제가 됩니다.',
