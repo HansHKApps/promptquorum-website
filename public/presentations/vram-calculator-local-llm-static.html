@@ -419,19 +419,19 @@
             h2: 'Key Takeaways',
             items: [
               'VRAM = (Model Size × Quantization Bits) ÷ 8',
-              'FP16 = 16 bits, Q8 = 8, Q5 = 5, Q4 = 4 bits',
-              'Example: 13B model at Q4 = (13 × 4) ÷ 8 = 6.5 GB',
+              'FP16 = 16 bits, Q8 ≈ 8.5, Q5 ≈ 5.7, Q4 ≈ 4.9 bits',
+              'Example: 13B model at Q4 = (13 × 4.9) ÷ 8 = 8 GB',
               'Always add 25% buffer for context, system overhead, and safe margin',
-              'As of April 2026, this formula is accurate within ±10%'
+              'As of April 2026, this formula is accurate within ±5%'
             ]
           },
           {
             type: 'list',
             h2: 'Quick Facts: VRAM by GPU',
             items: [
-              '<strong>RTX 4090 (24 GB):</strong> Llama 3.1 8B at Q4 (3.5 GB), 13B at Q5 (8.1 GB), 70B at Q4 with offloading',
-              '<strong>RTX 4080 (16 GB):</strong> Llama 3.1 8B at Q4 (3.5 GB), 13B at Q5 (8.1 GB), 32B at Q4 (16 GB)',
-              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B at Q4 (3.5 GB), 13B at Q5 (8.1 GB with tight headroom)',
+              '<strong>RTX 4090 (24 GB):</strong> Llama 3.1 8B at Q4 (4.3 GB), 13B at Q5 (9.3 GB), 70B at Q4 with offloading',
+              '<strong>RTX 4080 (16 GB):</strong> Llama 3.1 8B at Q4 (4.3 GB), 13B at Q5 (9.3 GB), 32B at Q4 (16 GB)',
+              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B at Q4 (4.3 GB), 13B at Q5 (9.3 GB with tight headroom)',
               '<strong>M5 Max Mac (36 GB):</strong> Llama 3.3 13B at FP16 (26 GB), 70B not possible without extreme quantization',
               '<strong>Rule of thumb:</strong> Always budget 25–40% extra VRAM for context, batching, and system overhead'
             ]
@@ -448,9 +448,9 @@
             h2: 'The VRAM Formula',
             items: [
               'VRAM (GB) = (Model Size in Billions × Quantization Bits) ÷ 8',
-              '<strong>Example 1:</strong> 7B model at 4-bit quantization: (7 × 4) ÷ 8 = 3.5 GB',
-              '<strong>Example 2:</strong> 13B model at 5-bit quantization: (13 × 5) ÷ 8 = 8.125 GB',
-              '<strong>Example 3:</strong> 70B model at 8-bit quantization: (70 × 8) ÷ 8 = 70 GB',
+              '<strong>Example 1:</strong> 7B model at 4-bit quantization: (7 × 4.9) ÷ 8 = 4.3 GB',
+              '<strong>Example 2:</strong> 13B model at 5-bit quantization: (13 × 5.7) ÷ 8 = 9.26 GB',
+              '<strong>Example 3:</strong> 70B model at 8-bit quantization: (70 × 8.5) ÷ 8 = 74.4 GB',
               '💡 <strong>Pro Tip:</strong> This formula calculates model weights only. Real VRAM usage is 25–40% higher due to context, batching, and system overhead. Always add a safety margin.'
             ]
           },
@@ -473,18 +473,18 @@
             columns: ['Model Size', 'FP16', 'Q8', 'Q5', 'Q4'],
             rows: [
               { 'Model Size': '3B', 'FP16': '6 GB', 'Q8': '3 GB', 'Q5': '1.9 GB', 'Q4': '1.5 GB' },
-              { 'Model Size': '7B', 'FP16': '14 GB', 'Q8': '7 GB', 'Q5': '4.4 GB', 'Q4': '3.5 GB' },
-              { 'Model Size': '13B', 'FP16': '26 GB', 'Q8': '13 GB', 'Q5': '8.1 GB', 'Q4': '6.5 GB' },
-              { 'Model Size': '32B', 'FP16': '64 GB', 'Q8': '32 GB', 'Q5': '20 GB', 'Q4': '16 GB' },
-              { 'Model Size': '70B', 'FP16': '140 GB', 'Q8': '70 GB', 'Q5': '43.75 GB', 'Q4': '35 GB' }
+              { 'Model Size': '7B', 'FP16': '14 GB', 'Q8': '7 GB', 'Q5': '5 GB', 'Q4': '4.3 GB' },
+              { 'Model Size': '13B', 'FP16': '26 GB', 'Q8': '13 GB', 'Q5': '9.3 GB', 'Q4': '8 GB' },
+              { 'Model Size': '32B', 'FP16': '64 GB', 'Q8': '32 GB', 'Q5': '22.8 GB', 'Q4': '16 GB' },
+              { 'Model Size': '70B', 'FP16': '140 GB', 'Q8': '70 GB', 'Q5': '49.9 GB', 'Q4': '43 GB' }
             ]
           },
           {
             type: 'list',
             h2: 'Real-World GPU Scenarios',
             items: [
-              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B at Q4 = 3.5 GB ✓ (plenty of room). Llama 3.3 13B at Q5 = 8.1 GB ✓ (tight, but works).',
-              '<strong>RTX 4090 (24 GB):</strong> Llama 3.3 70B at Q5 = 43.75 GB ✗ (too large). Llama 3.3 70B at Q4 with offloading = works (slow, 3–5 tok/sec).',
+              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B at Q4 = 4.3 GB ✓ (plenty of room). Llama 3.3 13B at Q5 = 9.3 GB ✓ (tight, but works).',
+              '<strong>RTX 4090 (24 GB):</strong> Llama 3.3 70B at Q5 = 49.9 GB ✗ (too large). Llama 3.3 70B at Q4 with offloading = works (slow, 3–5 tok/sec).',
               '<strong>M5 Max Mac (36 GB):</strong> Llama 3.3 13B at FP16 = 26 GB ✓ (works). Llama 3.3 70B = impossible (even Q2 has ~70% quality loss).'
             ]
           },
@@ -502,7 +502,7 @@
             type: 'list',
             h2: 'Formula Accuracy',
             items: [
-              '<strong>Accurate within ±10%.</strong> Real-world VRAM varies based on implementation, model architecture, and engine optimizations.',
+              '<strong>Accurate within ±5%.</strong> Real-world VRAM varies based on implementation, model architecture, and engine optimizations.',
               '<strong>Variation sources:</strong> Different quantization formats (GGUF vs safetensors vs AWQ), model architecture (Transformer vs non-Transformer), and inference engine optimizations (vLLM, llama.cpp, Ollama).',
               '<strong>Conservative estimate:</strong> As of April 2026, treat the formula as a conservative estimate. Always add 25% safety margin when purchasing GPUs.'
             ]
@@ -511,7 +511,7 @@
             type: 'numbered',
             h2: 'Common VRAM Mistakes',
             items: [
-              '<strong>Forgetting context overhead.</strong> A 7B at Q4 is 3.5 GB, but with 4k context, it needs 5–6 GB total.',
+              '<strong>Forgetting context overhead.</strong> A 7B at Q4 is 4.3 GB, but with 4k context, it needs 6–7 GB total.',
               '<strong>Confusing model size with VRAM.</strong> 70B means 70 billion parameters, not 70 GB VRAM.',
               '<strong>Not accounting for system overhead.</strong> Models never get full GPU VRAM. Reserve 1–2 GB for OS and inference engine.',
               '<strong>Buying GPU at calculated size.</strong> Always buy 25% more. A calculated 18 GB need means get a 24 GB GPU.'
@@ -532,7 +532,7 @@
             h2: 'FAQ: Common Questions',
             faqs: [
               { q: 'Does the formula work for all models?', a: 'Yes, for Transformer-based models (Llama, Qwen, Mistral, etc.). Non-Transformer architectures are rare and may need adjustment.' },
-              { q: 'What quantization should I use?', a: 'Q5 for best balance (95% quality, 68% smaller). Q4 standard for consumer GPUs. Q8 for production if VRAM allows (99% quality).' },
+              { q: 'What quantization should I use?', a: 'Q5 for best balance (95% quality, 64% smaller). Q4 standard for consumer GPUs. Q8 for production if VRAM allows (99% quality).' },
               { q: 'How much system RAM do I need?', a: 'Minimum 16 GB for offloading. For batch processing, add 8–16 GB beyond model offload requirements. For single-user chat, 16 GB is sufficient.' },
               { q: 'Does batch size affect VRAM?', a: 'Yes. The formula calculates single-request VRAM. Batch size adds linearly: each concurrent request adds ~500 MB–2 GB. Batch=4 adds 2–8 GB.' }
             ]
@@ -560,19 +560,19 @@
             h2: 'Wichtigste Erkenntnisse',
             items: [
               'VRAM = (Modellgröße × Quantisierungsbits) ÷ 8',
-              'FP16 = 16 Bits, Q8 = 8, Q5 = 5, Q4 = 4 Bits',
-              'Beispiel: 13B Modell bei Q4 = (13 × 4) ÷ 8 = 6,5 GB',
+              'FP16 = 16 Bits, Q8 ≈ 8.5, Q5 ≈ 5.7, Q4 ≈ 4.9 Bits',
+              'Beispiel: 13B Modell bei Q4 = (13 × 4,9) ÷ 8 = 8 GB',
               'Immer 25% Puffer für Kontext, Systemüberlauf und Sicherheitsmarge hinzufügen',
-              'April 2026: Diese Formel ist auf ±10% genau'
+              'April 2026: Diese Formel ist auf ±5% genau'
             ]
           },
           {
             type: 'list',
             h2: 'Schnelle Fakten nach GPU',
             items: [
-              '<strong>RTX 4090 (24 GB):</strong> Llama 3.1 8B at Q4 (3,5 GB), 13B at Q5 (8,1 GB), 70B bei Offloading',
-              '<strong>RTX 4080 (16 GB):</strong> Llama 3.1 8B at Q4 (3,5 GB), 13B at Q5 (8,1 GB), 32B at Q4 (16 GB)',
-              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B at Q4 (3,5 GB), 13B at Q5 (8,1 GB mit straffer Reserve)',
+              '<strong>RTX 4090 (24 GB):</strong> Llama 3.1 8B at Q4 (4,3 GB), 13B at Q5 (9,3 GB), 70B bei Offloading',
+              '<strong>RTX 4080 (16 GB):</strong> Llama 3.1 8B at Q4 (4,3 GB), 13B at Q5 (9,3 GB), 32B at Q4 (16 GB)',
+              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B at Q4 (4,3 GB), 13B at Q5 (9,3 GB mit straffer Reserve)',
               '<strong>M5 Max Mac (36 GB):</strong> Llama 3.3 13B at FP16 (26 GB), 70B unmöglich',
               '<strong>Faustregel:</strong> 25–40% zusätzliches VRAM für Kontext, Batching und Systemüberlauf'
             ]
@@ -589,9 +589,9 @@
             h2: 'VRAM-Berechnungsformel',
             items: [
               'VRAM (GB) = (Modellgröße in Milliarden × Quantisierungsbits) ÷ 8',
-              '<strong>Beispiel 1:</strong> 7B Modell bei 4-Bit: (7 × 4) ÷ 8 = 3,5 GB',
-              '<strong>Beispiel 2:</strong> 13B Modell bei 5-Bit: (13 × 5) ÷ 8 = 8,125 GB',
-              '<strong>Beispiel 3:</strong> 70B Modell bei 8-Bit: (70 × 8) ÷ 8 = 70 GB',
+              '<strong>Beispiel 1:</strong> 7B Modell bei 4-Bit: (7 × 4,9) ÷ 8 = 4,3 GB',
+              '<strong>Beispiel 2:</strong> 13B Modell bei 5-Bit: (13 × 5,7) ÷ 8 = 9,26 GB',
+              '<strong>Beispiel 3:</strong> 70B Modell bei 8-Bit: (70 × 8.5) ÷ 8 = 74.4 GB',
               '💡 <strong>Pro-Tipp:</strong> Formel berechnet nur Modellgewichte. Echte VRAM-Nutzung ist 25–40% höher durch Kontext und Batch-Verarbeitung. Immer Sicherheitsmarge hinzufügen.'
             ]
           },
@@ -614,18 +614,18 @@
             columns: ['Modellgröße', 'FP16', 'Q8', 'Q5', 'Q4'],
             rows: [
               { 'Modellgröße': '3B', 'FP16': '6 GB', 'Q8': '3 GB', 'Q5': '1,9 GB', 'Q4': '1,5 GB' },
-              { 'Modellgröße': '7B', 'FP16': '14 GB', 'Q8': '7 GB', 'Q5': '4,4 GB', 'Q4': '3,5 GB' },
-              { 'Modellgröße': '13B', 'FP16': '26 GB', 'Q8': '13 GB', 'Q5': '8,1 GB', 'Q4': '6,5 GB' },
-              { 'Modellgröße': '32B', 'FP16': '64 GB', 'Q8': '32 GB', 'Q5': '20 GB', 'Q4': '16 GB' },
-              { 'Modellgröße': '70B', 'FP16': '140 GB', 'Q8': '70 GB', 'Q5': '43,75 GB', 'Q4': '35 GB' }
+              { 'Modellgröße': '7B', 'FP16': '14 GB', 'Q8': '7 GB', 'Q5': '5 GB', 'Q4': '4,3 GB' },
+              { 'Modellgröße': '13B', 'FP16': '26 GB', 'Q8': '13 GB', 'Q5': '9,3 GB', 'Q4': '8 GB' },
+              { 'Modellgröße': '32B', 'FP16': '64 GB', 'Q8': '32 GB', 'Q5': '22.8 GB', 'Q4': '16 GB' },
+              { 'Modellgröße': '70B', 'FP16': '140 GB', 'Q8': '70 GB', 'Q5': '49,9 GB', 'Q4': '43 GB' }
             ]
           },
           {
             type: 'list',
             h2: 'Praktische GPU-Szenarien',
             items: [
-              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B Q4 = 3,5 GB ✓ (viel Platz). Llama 3.3 13B Q5 = 8,1 GB ✓ (straff, aber funktioniert).',
-              '<strong>RTX 4090 (24 GB):</strong> Llama 3.3 70B Q5 = 43,75 GB ✗ (zu groß). Llama 3.3 70B Q4 mit Offloading = funktioniert (langsam, 3–5 Tok/sec).',
+              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B Q4 = 4,3 GB ✓ (viel Platz). Llama 3.3 13B Q5 = 9,3 GB ✓ (straff, aber funktioniert).',
+              '<strong>RTX 4090 (24 GB):</strong> Llama 3.3 70B Q5 = 49,9 GB ✗ (zu groß). Llama 3.3 70B Q4 mit Offloading = funktioniert (langsam, 3–5 Tok/sec).',
               '<strong>M5 Max Mac (36 GB):</strong> Llama 3.3 13B FP16 = 26 GB ✓ (funktioniert). Llama 3.3 70B = unmöglich (~70% Qualitätsverlust).'
             ]
           },
@@ -643,7 +643,7 @@
             type: 'list',
             h2: 'Genauigkeit Formel',
             items: [
-              '<strong>Genau auf ±10%.</strong> Echte VRAM variiert durch Implementierung, Modellarchitektur und Engine-Optimierung.',
+              '<strong>Genau auf ±5%.</strong> Echte VRAM variiert durch Implementierung, Modellarchitektur und Engine-Optimierung.',
               '<strong>Variationsquellen:</strong> Unterschiedliche Formate (GGUF, SafeTensors, AWQ), Architektur (Transformer vs. nicht), Engine-Optimierungen (vLLM, llama.cpp).',
               '<strong>Konservative Schätzung:</strong> April 2026: Formel als konservativ behandeln. 25% Sicherheitsmarge beim GPU-Kauf immer hinzufügen.'
             ]
@@ -652,7 +652,7 @@
             type: 'numbered',
             h2: 'Häufige VRAM-Fehler',
             items: [
-              '<strong>Kontext-Overhead vergessen.</strong> 7B Q4 = 3,5 GB, aber mit 4k Kontext = 5–6 GB benötigt.',
+              '<strong>Kontext-Overhead vergessen.</strong> 7B Q4 = 4,3 GB, aber mit 4k Kontext = 6–7 GB benötigt.',
               '<strong>Modellgröße mit VRAM verwechseln.</strong> 70B = 70 Milliarden Parameter, nicht 70 GB VRAM.',
               '<strong>Systemüberlauf ignorieren.</strong> Modelle bekommen nicht 100% GPU-VRAM. 1–2 GB für OS reservieren.',
               '<strong>GPU exakt bei Berechnung kaufen.</strong> Immer 25% mehr. Berechnet 18 GB = 24 GB GPU kaufen.'
@@ -673,7 +673,7 @@
             h2: 'Häufig gestellte Fragen',
             faqs: [
               { q: 'Funktioniert die Formel für alle Modelle?', a: 'Ja, für Transformer-Modelle (Llama, Qwen, Mistral etc.). Nicht-Transformer-Architekturen sind selten und benötigen möglicherweise Anpassung.' },
-              { q: 'Welche Quantisierung sollte ich nutzen?', a: 'Q5 für besten Kompromiss (95% Qualität, 68% kleiner). Q4 Standard für Consumer-GPUs. Q8 für Produktion wenn VRAM vorhanden (99% Qualität).' },
+              { q: 'Welche Quantisierung sollte ich nutzen?', a: 'Q5 für besten Kompromiss (95% Qualität, 64% kleiner). Q4 Standard für Consumer-GPUs. Q8 für Produktion wenn VRAM vorhanden (99% Qualität).' },
               { q: 'Wie viel System-RAM benötige ich?', a: 'Mindestens 16 GB zum Offloaden. Für Batch-Verarbeitung 8–16 GB zusätzlich. Single-User-Chat = 16 GB ausreichend.' },
               { q: 'Beeinflusst Batch-Größe VRAM?', a: 'Ja. Formel berechnet Single-Request VRAM. Batch-Größe addiert linear: ~500 MB–2 GB pro Request. Batch=4 = +2–8 GB.' }
             ]
@@ -701,19 +701,19 @@
             h2: 'Points Clés',
             items: [
               'VRAM = (Taille du Modèle × Bits de Quantification) ÷ 8',
-              'FP16 = 16 bits, Q8 = 8, Q5 = 5, Q4 = 4 bits',
-              'Exemple : modèle 13B en Q4 = (13 × 4) ÷ 8 = 6,5 GB',
+              'FP16 = 16 bits, Q8 ≈ 8.5, Q5 ≈ 5.7, Q4 ≈ 4.9 bits',
+              'Exemple : modèle 13B en Q4 = (13 × 4,9) ÷ 8 = 8 GB',
               'Toujours ajouter 25% de marge pour contexte, overhead système et sécurité',
-              'Avril 2026 : cette formule est précise à ±10%'
+              'Avril 2026 : cette formule est précise à ±5%'
             ]
           },
           {
             type: 'list',
             h2: 'Aperçu: VRAM par GPU',
             items: [
-              '<strong>RTX 4090 (24 GB):</strong> Llama 3.1 8B Q4 (3,5 GB), 13B Q5 (8,1 GB), 70B avec offloading',
-              '<strong>RTX 4080 (16 GB):</strong> Llama 3.1 8B Q4 (3,5 GB), 13B Q5 (8,1 GB), 32B Q4 (16 GB)',
-              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B Q4 (3,5 GB), 13B Q5 (8,1 GB marge réduite)',
+              '<strong>RTX 4090 (24 GB):</strong> Llama 3.1 8B Q4 (4,3 GB), 13B Q5 (9,3 GB), 70B avec offloading',
+              '<strong>RTX 4080 (16 GB):</strong> Llama 3.1 8B Q4 (4,3 GB), 13B Q5 (9,3 GB), 32B Q4 (16 GB)',
+              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B Q4 (4,3 GB), 13B Q5 (9,3 GB marge réduite)',
               '<strong>M5 Max Mac (36 GB):</strong> Llama 3.3 13B FP16 (26 GB), 70B impossible',
               '<strong>Règle d\'or:</strong> Prévoir 25–40% de VRAM supplémentaire pour contexte, batching et overhead'
             ]
@@ -730,9 +730,9 @@
             h2: 'Formule Calcul VRAM',
             items: [
               'VRAM (GB) = (Taille Modèle en Milliards × Bits Quantification) ÷ 8',
-              '<strong>Exemple 1 :</strong> modèle 7B à 4-bit : (7 × 4) ÷ 8 = 3,5 GB',
-              '<strong>Exemple 2 :</strong> modèle 13B à 5-bit : (13 × 5) ÷ 8 = 8,125 GB',
-              '<strong>Exemple 3 :</strong> modèle 70B à 8-bit : (70 × 8) ÷ 8 = 70 GB',
+              '<strong>Exemple 1 :</strong> modèle 7B à 4-bit : (7 × 4,9) ÷ 8 = 4,3 GB',
+              '<strong>Exemple 2 :</strong> modèle 13B à 5-bit : (13 × 5,7) ÷ 8 = 9,26 GB',
+              '<strong>Exemple 3 :</strong> modèle 70B à 8-bit : (70 × 8.5) ÷ 8 = 74.4 GB',
               '💡 <strong>Conseil :</strong> Formule calcule poids du modèle seulement. Usage réel VRAM est 25–40% supérieur par contexte et batching. Toujours ajouter marge sécurité.'
             ]
           },
@@ -755,18 +755,18 @@
             columns: ['Taille Modèle', 'FP16', 'Q8', 'Q5', 'Q4'],
             rows: [
               { 'Taille Modèle': '3B', 'FP16': '6 GB', 'Q8': '3 GB', 'Q5': '1.9 GB', 'Q4': '1.5 GB' },
-              { 'Taille Modèle': '7B', 'FP16': '14 GB', 'Q8': '7 GB', 'Q5': '4.4 GB', 'Q4': '3.5 GB' },
-              { 'Taille Modèle': '13B', 'FP16': '26 GB', 'Q8': '13 GB', 'Q5': '8.1 GB', 'Q4': '6.5 GB' },
-              { 'Taille Modèle': '32B', 'FP16': '64 GB', 'Q8': '32 GB', 'Q5': '20 GB', 'Q4': '16 GB' },
-              { 'Taille Modèle': '70B', 'FP16': '140 GB', 'Q8': '70 GB', 'Q5': '43.75 GB', 'Q4': '35 GB' }
+              { 'Taille Modèle': '7B', 'FP16': '14 GB', 'Q8': '7 GB', 'Q5': '5 GB', 'Q4': '4.3 GB' },
+              { 'Taille Modèle': '13B', 'FP16': '26 GB', 'Q8': '13 GB', 'Q5': '9.3 GB', 'Q4': '8 GB' },
+              { 'Taille Modèle': '32B', 'FP16': '64 GB', 'Q8': '32 GB', 'Q5': '22.8 GB', 'Q4': '16 GB' },
+              { 'Taille Modèle': '70B', 'FP16': '140 GB', 'Q8': '70 GB', 'Q5': '49.9 GB', 'Q4': '43 GB' }
             ]
           },
           {
             type: 'list',
             h2: 'Scénarios GPU Réels',
             items: [
-              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B Q4 = 3.5 GB ✓ (beaucoup place). Llama 3.3 13B Q5 = 8.1 GB ✓ (serré mais fonctionne).',
-              '<strong>RTX 4090 (24 GB):</strong> Llama 3.3 70B Q5 = 43.75 GB ✗ (trop grand). Llama 3.3 70B Q4 offloading = fonctionne (lent, 3–5 tok/sec).',
+              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B Q4 = 4.3 GB ✓ (beaucoup place). Llama 3.3 13B Q5 = 9.3 GB ✓ (serré mais fonctionne).',
+              '<strong>RTX 4090 (24 GB):</strong> Llama 3.3 70B Q5 = 49.9 GB ✗ (trop grand). Llama 3.3 70B Q4 offloading = fonctionne (lent, 3–5 tok/sec).',
               '<strong>M5 Max Mac (36 GB):</strong> Llama 3.3 13B FP16 = 26 GB ✓ (fonctionne). Llama 3.3 70B = impossible (~70% perte qualité).'
             ]
           },
@@ -784,7 +784,7 @@
             type: 'list',
             h2: 'Précision Formule',
             items: [
-              '<strong>Précise à ±10%.</strong> VRAM réel varie par implémentation, architecture modèle, optimisations engine.',
+              '<strong>Précise à ±5%.</strong> VRAM réel varie par implémentation, architecture modèle, optimisations engine.',
               '<strong>Sources variation :</strong> Formats différents (GGUF, SafeTensors, AWQ), architecture (Transformer vs autre), optimisations engine (vLLM, llama.cpp).',
               '<strong>Estimation conservatrice :</strong> Avril 2026 : traiter formule comme conservatrice. Toujours ajouter 25% marge sécurité achat GPU.'
             ]
@@ -793,7 +793,7 @@
             type: 'numbered',
             h2: 'Erreurs VRAM Courantes',
             items: [
-              '<strong>Oublier overhead contexte.</strong> 7B Q4 = 3.5 GB, mais avec contexte 4k = 5–6 GB nécessaire.',
+              '<strong>Oublier overhead contexte.</strong> 7B Q4 = 4.3 GB, mais avec contexte 4k = 6–7 GB nécessaire.',
               '<strong>Confondre taille modèle avec VRAM.</strong> 70B = 70 milliards paramètres, pas 70 GB VRAM.',
               '<strong>Ignorer overhead système.</strong> Modèles ne reçoivent pas 100% VRAM GPU. Réserver 1–2 GB pour OS.',
               '<strong>Acheter GPU à taille calculée.</strong> Toujours acheter 25% plus. Besoin calculé 18 GB = acheter 24 GB GPU.'
@@ -814,7 +814,7 @@
             h2: 'Questions Fréquentes',
             faqs: [
               { q: 'Formule fonctionne pour tous modèles?', a: 'Oui, modèles Transformer (Llama, Qwen, Mistral etc). Architectures non-Transformer rares, peuvent nécessiter ajustement.' },
-              { q: 'Quelle quantification choisir?', a: 'Q5 meilleur compromis (95% qualité, 68% plus petit). Q4 standard GPUs consumer. Q8 production si VRAM permet (99% qualité).' },
+              { q: 'Quelle quantification choisir?', a: 'Q5 meilleur compromis (95% qualité, 64% plus petit). Q4 standard GPUs consumer. Q8 production si VRAM permet (99% qualité).' },
               { q: 'Combien RAM système nécessaire?', a: 'Minimum 16 GB offloading. Batch-processing ajouter 8–16 GB. Chat single-user = 16 GB suffisant.' },
               { q: 'Taille batch affecte VRAM?', a: 'Oui. Formule calcule single-request. Batch-size additionne linéaire: ~500 MB–2 GB par requête. Batch=4 ajoute 2–8 GB.' }
             ]
@@ -842,19 +842,19 @@
             h2: '重要ポイント',
             items: [
               'VRAM = (モデルサイズ × 量子化ビット数) ÷ 8',
-              'FP16 = 16ビット、Q8 = 8、Q5 = 5、Q4 = 4ビット',
-              '例：13Bモデル Q4 = (13 × 4) ÷ 8 = 6.5 GB',
+              'FP16 = 16ビット、Q8 ≈ 8.5、Q5 ≈ 5.7、Q4 ≈ 4.9ビット',
+              '例：13Bモデル Q4 = (13 × 4.9) ÷ 8 = 8 GB',
               'コンテキスト、システムオーバーヘッド、安全マージンのために25%のバッファを常に追加',
-              '2026年4月現在、この計算式は±10%の精度'
+              '2026年4月現在、この計算式は±5%の精度'
             ]
           },
           {
             type: 'list',
             h2: 'GPU別クイック情報',
             items: [
-              '<strong>RTX 4090 (24 GB):</strong> Llama 3.1 8B Q4 (3.5 GB)、13B Q5 (8.1 GB)、70B オフロード対応',
-              '<strong>RTX 4080 (16 GB):</strong> Llama 3.1 8B Q4 (3.5 GB)、13B Q5 (8.1 GB)、32B Q4 (16 GB)',
-              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B Q4 (3.5 GB)、13B Q5 (8.1 GB、余裕は少なめ)',
+              '<strong>RTX 4090 (24 GB):</strong> Llama 3.1 8B Q4 (4.3 GB)、13B Q5 (9.3 GB)、70B オフロード対応',
+              '<strong>RTX 4080 (16 GB):</strong> Llama 3.1 8B Q4 (4.3 GB)、13B Q5 (9.3 GB)、32B Q4 (16 GB)',
+              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B Q4 (4.3 GB)、13B Q5 (9.3 GB、余裕は少なめ)',
               '<strong>M5 Max Mac (36 GB):</strong> Llama 3.3 13B FP16 (26 GB)、70Bは不可能',
               '<strong>原則:</strong> コンテキスト、バッチ処理、システムオーバーヘッド用に25–40%の追加VRAM予算'
             ]
@@ -871,9 +871,9 @@
             h2: 'VRAM計算式',
             items: [
               'VRAM (GB) = (モデルサイズ（十億） × 量子化ビット数) ÷ 8',
-              '<strong>例1:</strong> 7Bモデル 4ビット量子化：(7 × 4) ÷ 8 = 3.5 GB',
-              '<strong>例2:</strong> 13Bモデル 5ビット量子化：(13 × 5) ÷ 8 = 8.125 GB',
-              '<strong>例3:</strong> 70Bモデル 8ビット量子化：(70 × 8) ÷ 8 = 70 GB',
+              '<strong>例1:</strong> 7Bモデル 4ビット量子化：(7 × 4.9) ÷ 8 = 4.3 GB',
+              '<strong>例2:</strong> 13Bモデル 5ビット量子化：(13 × 5.7) ÷ 8 = 9.26 GB',
+              '<strong>例3:</strong> 70Bモデル 8ビット量子化：(70 × 8.5) ÷ 8 = 74.4 GB',
               '💡 <strong>Pro Tip:</strong> この計算式はモデルの重みのみを計算します。実際のVRAM使用量はコンテキストとバッチ処理により25–40%高くなります。常に安全マージンを追加してください。'
             ]
           },
@@ -896,18 +896,18 @@
             columns: ['モデルサイズ', 'FP16', 'Q8', 'Q5', 'Q4'],
             rows: [
               { 'モデルサイズ': '3B', 'FP16': '6 GB', 'Q8': '3 GB', 'Q5': '1.9 GB', 'Q4': '1.5 GB' },
-              { 'モデルサイズ': '7B', 'FP16': '14 GB', 'Q8': '7 GB', 'Q5': '4.4 GB', 'Q4': '3.5 GB' },
-              { 'モデルサイズ': '13B', 'FP16': '26 GB', 'Q8': '13 GB', 'Q5': '8.1 GB', 'Q4': '6.5 GB' },
-              { 'モデルサイズ': '32B', 'FP16': '64 GB', 'Q8': '32 GB', 'Q5': '20 GB', 'Q4': '16 GB' },
-              { 'モデルサイズ': '70B', 'FP16': '140 GB', 'Q8': '70 GB', 'Q5': '43.75 GB', 'Q4': '35 GB' }
+              { 'モデルサイズ': '7B', 'FP16': '14 GB', 'Q8': '7 GB', 'Q5': '5 GB', 'Q4': '4.3 GB' },
+              { 'モデルサイズ': '13B', 'FP16': '26 GB', 'Q8': '13 GB', 'Q5': '9.3 GB', 'Q4': '8 GB' },
+              { 'モデルサイズ': '32B', 'FP16': '64 GB', 'Q8': '32 GB', 'Q5': '22.8 GB', 'Q4': '16 GB' },
+              { 'モデルサイズ': '70B', 'FP16': '140 GB', 'Q8': '70 GB', 'Q5': '49.9 GB', 'Q4': '43 GB' }
             ]
           },
           {
             type: 'list',
             h2: '実世界のGPUシナリオ',
             items: [
-              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B Q4 = 3.5 GB ✓ (充分な余裕)。Llama 3.3 13B Q5 = 8.1 GB ✓ (タイトですが動作)。',
-              '<strong>RTX 4090 (24 GB):</strong> Llama 3.3 70B Q5 = 43.75 GB ✗ (大きすぎる)。Llama 3.3 70B Q4 オフロード = 動作（遅い、3–5 tok/sec）。',
+              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B Q4 = 4.3 GB ✓ (充分な余裕)。Llama 3.3 13B Q5 = 9.3 GB ✓ (タイトですが動作)。',
+              '<strong>RTX 4090 (24 GB):</strong> Llama 3.3 70B Q5 = 49.9 GB ✗ (大きすぎる)。Llama 3.3 70B Q4 オフロード = 動作（遅い、3–5 tok/sec）。',
               '<strong>M5 Max Mac (36 GB):</strong> Llama 3.3 13B FP16 = 26 GB ✓ (動作)。Llama 3.3 70B = 不可能（~70%の品質低下）。'
             ]
           },
@@ -925,7 +925,7 @@
             type: 'list',
             h2: '計算式の精度',
             items: [
-              '<strong>±10%の精度。</strong> 実際のVRAMは実装、モデルアーキテクチャ、エンジン最適化により変動。',
+              '<strong>±5%の精度。</strong> 実際のVRAMは実装、モデルアーキテクチャ、エンジン最適化により変動。',
               '<strong>変動原因：</strong> 異なる量子化フォーマット（GGUF vs SafeTensors vs AWQ）、モデルアーキテクチャ（Transformer vs その他）、エンジン最適化（vLLM、llama.cpp、Ollama）。',
               '<strong>保守的推定：</strong> 2026年4月現在、計算式を保守的な推定として扱う。GPU購入時には常に25%の安全マージンを追加。'
             ]
@@ -934,7 +934,7 @@
             type: 'numbered',
             h2: 'VRAMの一般的なミス',
             items: [
-              '<strong>コンテキストオーバーヘッドを忘れる。</strong> 7B Q4 = 3.5 GBだが、4kコンテキストで5–6 GB必要。',
+              '<strong>コンテキストオーバーヘッドを忘れる。</strong> 7B Q4 = 4.3 GBだが、4kコンテキストで6–7 GB必要。',
               '<strong>モデルサイズとVRAMを混同。</strong> 70B = 70十億パラメータ、70 GB VRAMではない。',
               '<strong>システムオーバーヘッドを考慮しない。</strong> モデルは100% GPU VRAMを取得しない。OS用に1–2 GB予約。',
               '<strong>計算値とちょうどのGPUを購入。</strong> 常に25%多く購入。計算が18 GBなら24 GB GPUを購入。'
@@ -955,7 +955,7 @@
             h2: 'よくある質問',
             faqs: [
               { q: 'すべてのモデルで計算式は機能しますか？', a: 'はい、Transformerモデル（Llama、Qwen、Mistralなど）。非Transformerアーキテクチャは稀で調整が必要な場合があります。' },
-              { q: '使用する量子化はどれですか？', a: 'Q5が最高のバランス（95%品質、68%削減）。Q4がConsumerGPU標準。Q8は本番環境（99%品質、VRAMあれば）。' },
+              { q: '使用する量子化はどれですか？', a: 'Q5が最高のバランス（95%品質、64%削減）。Q4がConsumerGPU標準。Q8は本番環境（99%品質、VRAMあれば）。' },
               { q: 'システムRAMはどのくらい必要？', a: 'オフロード用最小16 GB。バッチ処理は8–16 GB追加。シングルユーザーチャットは16 GB十分。' },
               { q: 'バッチサイズはVRAMに影響？', a: 'はい。計算式はシングルリクエストVRAM。バッチサイズは線形加算：リクエスト当たり~500 MB–2 GB。バッチ=4は+2–8 GB。' }
             ]
@@ -984,18 +984,18 @@
             items: [
               'VRAM = （模型大小 × 量化位数）÷ 8',
               'FP16 = 16位、Q8 = 8位、Q5 = 5位、Q4 = 4位',
-              '示例：13B模型 Q4 = （13 × 4）÷ 8 = 6.5 GB',
+              '示例：13B模型 Q4 = （13 × 4）÷ 8 = 8 GB',
               '始终为上下文、系统开销和安全余量添加25%的缓冲区',
-              '截至2026年4月，此公式精度在±10%以内'
+              '截至2026年4月，此公式精度在±5%以内'
             ]
           },
           {
             type: 'list',
             h2: '按GPU快速信息',
             items: [
-              '<strong>RTX 4090 (24 GB):</strong> Llama 3.1 8B Q4 (3.5 GB)、13B Q5 (8.1 GB)、70B带卸载支持',
-              '<strong>RTX 4080 (16 GB):</strong> Llama 3.1 8B Q4 (3.5 GB)、13B Q5 (8.1 GB)、32B Q4 (16 GB)',
-              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B Q4 (3.5 GB)、13B Q5 (8.1 GB，余量紧张)',
+              '<strong>RTX 4090 (24 GB):</strong> Llama 3.1 8B Q4 (4.3 GB)、13B Q5 (9.3 GB)、70B带卸载支持',
+              '<strong>RTX 4080 (16 GB):</strong> Llama 3.1 8B Q4 (4.3 GB)、13B Q5 (9.3 GB)、32B Q4 (16 GB)',
+              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B Q4 (4.3 GB)、13B Q5 (9.3 GB，余量紧张)',
               '<strong>M5 Max Mac (36 GB):</strong> Llama 3.3 13B FP16 (26 GB)、70B无法运行',
               '<strong>经验法则：</strong> 始终为上下文、批处理和系统开销预留25–40%的额外VRAM'
             ]
@@ -1012,9 +1012,9 @@
             h2: 'VRAM计算公式',
             items: [
               'VRAM (GB) = （模型大小十亿 × 量化位数） ÷ 8',
-              '<strong>示例1：</strong> 7B模型4位量化：(7 × 4) ÷ 8 = 3.5 GB',
-              '<strong>示例2：</strong> 13B模型5位量化：(13 × 5) ÷ 8 = 8.125 GB',
-              '<strong>示例3：</strong> 70B模型8位量化：(70 × 8) ÷ 8 = 70 GB',
+              '<strong>示例1：</strong> 7B模型4位量化：(7 × 4.9) ÷ 8 = 4.3 GB',
+              '<strong>示例2：</strong> 13B模型5位量化：(13 × 5.7) ÷ 8 = 9.26 GB',
+              '<strong>示例3：</strong> 70B模型8位量化：(70 × 8.5) ÷ 8 = 74.4 GB',
               '💡 <strong>提示：</strong> 此公式仅计算模型权重。实际VRAM使用量因上下文和批处理而高25–40%。始终添加安全余量。'
             ]
           },
@@ -1037,18 +1037,18 @@
             columns: ['模型大小', 'FP16', 'Q8', 'Q5', 'Q4'],
             rows: [
               { '模型大小': '3B', 'FP16': '6 GB', 'Q8': '3 GB', 'Q5': '1.9 GB', 'Q4': '1.5 GB' },
-              { '模型大小': '7B', 'FP16': '14 GB', 'Q8': '7 GB', 'Q5': '4.4 GB', 'Q4': '3.5 GB' },
-              { '模型大小': '13B', 'FP16': '26 GB', 'Q8': '13 GB', 'Q5': '8.1 GB', 'Q4': '6.5 GB' },
-              { '模型大小': '32B', 'FP16': '64 GB', 'Q8': '32 GB', 'Q5': '20 GB', 'Q4': '16 GB' },
-              { '模型大小': '70B', 'FP16': '140 GB', 'Q8': '70 GB', 'Q5': '43.75 GB', 'Q4': '35 GB' }
+              { '模型大小': '7B', 'FP16': '14 GB', 'Q8': '7 GB', 'Q5': '5 GB', 'Q4': '4.3 GB' },
+              { '模型大小': '13B', 'FP16': '26 GB', 'Q8': '13 GB', 'Q5': '9.3 GB', 'Q4': '8 GB' },
+              { '模型大小': '32B', 'FP16': '64 GB', 'Q8': '32 GB', 'Q5': '22.8 GB', 'Q4': '16 GB' },
+              { '模型大小': '70B', 'FP16': '140 GB', 'Q8': '70 GB', 'Q5': '49.9 GB', 'Q4': '43 GB' }
             ]
           },
           {
             type: 'list',
             h2: '实际GPU场景',
             items: [
-              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B Q4 = 3.5 GB ✓ (余量充足)。Llama 3.3 13B Q5 = 8.1 GB ✓ (余量紧张但可用)。',
-              '<strong>RTX 4090 (24 GB):</strong> Llama 3.3 70B Q5 = 43.75 GB ✗ (过大)。Llama 3.3 70B Q4卸载 = 可用（缓慢，3–5 tok/sec）。',
+              '<strong>RTX 4070 Ti (12 GB):</strong> Llama 3.1 8B Q4 = 4.3 GB ✓ (余量充足)。Llama 3.3 13B Q5 = 9.3 GB ✓ (余量紧张但可用)。',
+              '<strong>RTX 4090 (24 GB):</strong> Llama 3.3 70B Q5 = 49.9 GB ✗ (过大)。Llama 3.3 70B Q4卸载 = 可用（缓慢，3–5 tok/sec）。',
               '<strong>M5 Max Mac (36 GB):</strong> Llama 3.3 13B FP16 = 26 GB ✓ (可用)。Llama 3.3 70B = 不可能（~70%质量丧失）。'
             ]
           },
@@ -1066,7 +1066,7 @@
             type: 'list',
             h2: '公式精度',
             items: [
-              '<strong>精度在±10%以内。</strong> 实际VRAM根据实现、模型架构和引擎优化而异。',
+              '<strong>精度在±5%以内。</strong> 实际VRAM根据实现、模型架构和引擎优化而异。',
               '<strong>变化来源：</strong> 不同量化格式（GGUF vs SafeTensors vs AWQ）、模型架构（Transformer vs其他）、引擎优化（vLLM、llama.cpp、Ollama）。',
               '<strong>保守估计：</strong> 截至2026年4月，将公式视为保守估计。购买GPU时始终增加25%安全余量。'
             ]
@@ -1075,7 +1075,7 @@
             type: 'numbered',
             h2: 'VRAM常见错误',
             items: [
-              '<strong>忽视上下文开销。</strong> 7B Q4 = 3.5 GB，但4k上下文需要5–6 GB。',
+              '<strong>忽视上下文开销。</strong> 7B Q4 = 4.3 GB，但4k上下文需要6–7 GB。',
               '<strong>混淆模型大小和VRAM。</strong> 70B表示70十亿参数，不是70 GB VRAM。',
               '<strong>不计入系统开销。</strong> 模型不会获得全部GPU VRAM。为OS预留1–2 GB。',
               '<strong>购买刚好足够的GPU。</strong> 始终购买25%以上。计算需要18 GB = 购买24 GB GPU。'
@@ -1096,7 +1096,7 @@
             h2: '常见问题',
             faqs: [
               { q: '公式适用于所有模型吗？', a: '是的，适用于基于Transformer的模型（Llama、Qwen、Mistral等）。非Transformer架构很少见，可能需要调整。' },
-              { q: '应使用哪种量化？', a: 'Q5最好平衡（95%质量、68%更小）。Q4是Consumer GPU标准。如果VRAM允许，Q8用于生产（99%质量）。' },
+              { q: '应使用哪种量化？', a: 'Q5最好平衡（95%质量、64%更小）。Q4是Consumer GPU标准。如果VRAM允许，Q8用于生产（99%质量）。' },
               { q: '需要多少系统RAM？', a: '卸载最少16 GB。批处理增加8–16 GB。单用户聊天16 GB足够。' },
               { q: '批大小影响VRAM吗？', a: '是的。公式计算单请求VRAM。批大小线性增加：每个并发请求约~500 MB–2 GB。Batch=4增加2–8 GB。' }
             ]

@@ -11,8 +11,13 @@ export const MODEL_SIZES: Record<string, number> = {
   '24B': 24, '27B': 27, '30B': 30, '32B': 32, '70B': 70, '109B': 109, '120B': 120, '405B': 405,
 }
 
+/**
+ * Effective bits per weight of GGUF files, not the number in the quant name.
+ * Calibrated 2026-12-13 against bartowski GGUF file sizes (Hugging Face), 3B-70B:
+ * Q2_K 3.0-3.2, Q3_K_M 3.9-4.0, Q4_K_M 4.8-4.9, Q5_K_M 5.7, Q6_K 6.6, Q8_0 8.5.
+ */
 export const QUANT_BITS: Record<string, number> = {
-  FP16: 16, Q8: 8, Q6: 6, Q5: 5, Q4: 4, Q3: 3, Q2: 2,
+  FP16: 16, Q8: 8.5, Q6: 6.6, Q5: 5.7, Q4: 4.9, Q3: 3.9, Q2: 3.1,
 }
 
 export const CONTEXT_OVERHEAD: Record<string, number> = {

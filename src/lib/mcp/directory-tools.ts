@@ -305,7 +305,7 @@ export function estimateVramTool(args: EstimateVramArgs) {
     fit,
     basis: 'estimate',
     caveats: [
-      'Rule-of-thumb estimate, not a measurement: weights = params × bits / 8, plus a context allowance, batch allowance and 1 GB system overhead, then a 25% safety margin.',
+      'Rule-of-thumb estimate, not a measurement: weights = params × effective GGUF bits per weight / 8, plus a context allowance, batch allowance and 1 GB system overhead, then a 25% safety margin.',
       'Mixture-of-experts models still need all weights resident. On a Mac, macOS needs at least 8 GB of the unified memory: subtract 8 GB from the total before comparing (pass os: "mac" with availableGb and this is done for you).',
       'Memory fit says nothing about speed; throughput depends on memory bandwidth and the runtime.',
     ],
