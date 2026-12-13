@@ -1,0 +1,830 @@
+
+## 2026-12-13 (vs origin/main)
+- Structured output means getting a language model to reply in a fixed shape, usually JSON that matches a schema, so software can read it without manual cleanup. OpenAI (Structured Outputs), Anthropic Claude (output_config.format) and Google Gemini (response_format with a schema) can constrain replies
+- Structured output vs JSON mode vs function calling: compare support by API and runtime, see examples, and design schemas for APIs and data pipelines.
+- Structured Output Support by API and Runtime
+- Schema Rules That Break Requests
+- **Improves reliability**: A schema gives parsers fixed field names and types, which reduces manual cleanup.
+- **Enables automation**: Extracted fields such as priority, category and urgency can drive conditional logic.
+- **API-ready**: Validated output can go into databases, CRMs and business systems without reformatting.
+- **JSON mode is not schema enforcement**: JSON mode targets parseable JSON; schema-constrained output also matches your fields.
+- **Best for deterministic tasks**: APIs, automation and data pipelines. Use plain text for creative or open-ended work.
+- **Still validate**: Truncated replies and refusals can break the format, and a valid structure can hold wrong values.
+- **Test per provider**: Supported schema keywords differ between APIs and local runtimes.
+- **JSON mode is a stricter variant of structured output where the model is told, or configured, to return valid JSON only.** It targets syntax, not your field names or types; for that you need schema-constrained output, often called Structured Outputs.
+- **Four methods exist for getting structured output from LLMs, and they guarantee different things:**
+- **Schema-constrained output**: The API or runtime restricts the reply to your JSON schema. Best for: production extraction and pipelines.
+- **JSON mode**: The model returns valid JSON, but field names and types are not checked. Best for: simple or loosely typed data.
+- **Function calling**: The model picks a function and supplies arguments as JSON. Best for: tool use and agent workflows. Needs function schemas.
+- **Schema prompting**: Instructions plus examples only. Best for: custom formats and models without a schema setting. Nothing enforces it.
+- If you still see formatting issues, you can add a simple instruction like "If you are unsure, leave the field as an empty string instead of guessing." Structured output works best when combined with [RAG (Retrieval-Augmented Generation)](/prompt-engineering/rag-explained) for fact-checking extracted
+- Structured Output Support by API and Runtime
+- **Most major APIs and local runtimes accept a JSON schema, but they use different request fields and enforce different parts of it.** The entries come from vendor documentation; PromptQuorum has not benchmarked compliance rates.
+- text.format / response_format: json_schema
+- All keys required; additionalProperties false
+- output_config.format: json_schema
+- response_format: mime_type + schema
+- Supports a subset of JSON Schema
+- JSON mode / custom structured outputs
+- For JSON mode, also ask for JSON in the prompt
+- response_format: json_object, json_schema, grammar
+- Cut-off replies can be invalid JSON
+- response_format: json_schema
+- First request with a new schema is slower
+- response_format / text.format: json_schema
+- Support varies per endpoint
+- format: "json" / JSON schema
+- Ollama Cloud: no structured outputs
+- response_format / structured_outputs
+- Old guided_* fields were removed
+- json_schema / response_format
+- Schema is not added to the prompt
+- response_format: json_schema
+- Needs the local server running
+- Schema Rules That Break Requests
+- **A schema that one API accepts can be rejected or partly ignored by another, so check these rules before you ship.**
+- **OpenAI strict mode**: List every property in `required`, set `additionalProperties: false`, and make optional fields nullable. The root must be an object.
+- **Claude**: Recursive schemas are not supported, and raw requests do not enforce keywords such as `minimum` or `maxLength`.
+- **Gemini**: Keywords such as `minLength`, `maxLength` and `uniqueItems` are ignored, and very complex schemas return a 400 error.
+- **Truncation and refusals**: Check the stop or finish reason before parsing; a reply cut off at the token limit can be invalid JSON.
+- **Values**: A schema fixes the shape, not the truth. A field can be correctly typed and still wrong.
+- **llama.cpp**: The schema is not added to the prompt, so describe the fields in your instructions too.
+- **Structured output helps in regulated industries because consistent fields are easier to log and review. It does not make a system compliant by itself.** Questions differ by region:
+- **EU (GDPR, AI Act)**: A schema can flag which fields contain personal data, which helps with records, deletion requests and a data protection impact assessment.
+- **Japan (METI AI Guidelines, APPI)**: A documented schema helps you describe what data is extracted and why.
+- **China (CAC rules, Data Security Law)**: Labelled fields can support internal data classification. Check the current rules with a qualified adviser.
+- **Missing examples**: A schema description alone leaves room for interpretation. Show 1–3 examples of valid output, especially without schema enforcement.
+- **Use structured output when code depends on the reply.** Choose schema enforcement for strict fields, JSON mode when any valid JSON is enough, and plain text for creative or open-ended work.
+- **✓ Use a schema or JSON mode**: Automation pipelines, API integration, data extraction, classification and production systems that validate replies.
+- **APIs and Integrations**: Plug LLM output into databases, CRMs and dashboards. A fixed structure reduces parsing errors and manual cleanup. Example: extract customer data from emails and write it to a CRM after validation.
+- **Automation and Workflows**: Trigger actions from output fields such as priority, urgency or category. A schema makes those fields predictable for conditional logic. Example: route support tickets by urgency level.
+- **Use schema-constrained output where your API or runtime offers it (for example OpenAI, Claude, Gemini, Ollama, vLLM or llama.cpp).** JSON mode alone does not check your fields. Example: extract product info with the keys name, price, description, rating.
+- Structured output is the broader idea of returning data in a fixed format (lists, tables, key-value pairs or JSON). JSON mode asks for valid JSON only. Schema-constrained output goes further and holds the reply to your field names and types.
+- No, and support differs in kind. OpenAI, Anthropic Claude and Google Gemini offer schema-constrained output on supported models. For other models, check the vendor documentation, or use a local runtime that constrains output, or prompt for the format and validate it.
+- Use prompt engineering: (1) Explicitly state "output only valid JSON", (2) Provide a detailed schema and examples, (3) Add a penalty instruction like "Do not include any text outside the JSON". Validate the result, because nothing enforces the format.
+- Parse it, and if it fails, check whether the reply was cut off or refused. Then retry with a higher token limit or a clearer prompt, or send the item to manual review.
+- JSON mode itself is neutral. Structured output can help you record which data was extracted and logged, but it does not make processing compliant.
+- Test with varied inputs: edge cases, ambiguous data and real examples. Check valid JSON, correct schema, data types and the values themselves. Set your own pass threshold before going to production.
+- The first request with a new schema can be slower. Anthropic caches the compiled grammar for 24 hours from last use, and Perplexity states a typical first-token delay of 10 to 30 seconds. PromptQuorum has not benchmarked this.
+- Is a JSON prompt better than a normal text prompt?
+- Not for every task. A schema helps when a program reads the reply: extraction, classification, routing. For explanations, drafting or brainstorming, plain text is usually the better fit. Writing the prompt itself in JSON does not enforce the output format.
+- Which inference providers support structured outputs for open-source models?
+- Fireworks AI accepts JSON mode, JSON schema and grammar constraints. OpenRouter supports JSON schema on selected endpoints only. Perplexity\'s Agent API accepts a JSON schema in response_format. For local AI, Ollama, vLLM, llama.cpp and LM Studio accept a schema.
+- How do I stop an LLM from making up values when data is missing?
+- Allow null for that field and say in the prompt: return null if the text does not state the value. Then check important values against the source, because a reply that matches the schema can still be invented.
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Claude structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Gemini structured output](https://aistudio.google.com/docs/structured-output)
+- [Mistral structured output](https://docs.mistral.ai/capabilities/structured_output)
+- [Fireworks structured output](https://docs.fireworks.ai/structured-responses/structured-response-formatting)
+- [Perplexity Agent API output control](https://docs.perplexity.ai/docs/agent-api/output-control)
+- [OpenRouter structured outputs](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Ollama structured outputs](https://docs.ollama.com/capabilities/structured-outputs)
+- [vLLM structured outputs](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [llama.cpp grammars](https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md)
+- [LM Studio structured output](https://lmstudio.ai/docs/developer/openai-compat/structured-output)
+- [JSON Schema specification](https://json-schema.org/specification)
+- Strukturierte Ausgabe bedeutet, dass ein Sprachmodell in einer festen Form antwortet, meist als JSON nach einem Schema, damit Software die Antwort ohne manuelle Nacharbeit lesen kann. OpenAI (Structured Outputs), Anthropic Claude (output_config.format) und Google Gemini (response_format mit Schema) 
+- Wann strukturierte Ausgabe, JSON-Modus oder Function Calling sinnvoll ist: Unterstützung nach API und Laufzeit, Beispiele und Schema-Design für Pipelines.
+- Strukturierte Ausgabe nach API und Laufzeit
+- Schema-Regeln, an denen Anfragen scheitern
+- **Mehr Zuverlässigkeit**: Ein Schema liefert Parsern feste Feldnamen und Typen und spart manuelle Nacharbeit.
+- **Automatisierung**: Extrahierte Felder wie Priorität, Kategorie und Dringlichkeit können Abläufe steuern.
+- **API-tauglich**: Validierte Ausgaben lassen sich ohne Umformatieren in Datenbanken, CRMs und Fachsysteme übernehmen.
+- **JSON-Modus erzwingt kein Schema**: Er zielt auf parsebares JSON; schemagebundene Ausgabe hält auch Ihre Felder ein.
+- **Für deterministische Aufgaben**: APIs, Automatisierung und Datenpipelines. Für Kreatives genügt Freitext.
+- **Trotzdem validieren**: Abgeschnittene Antworten und Ablehnungen können das Format brechen, und gültige Struktur kann falsche Werte enthalten.
+- **Je Anbieter testen**: Die unterstützten Schema-Schlüsselwörter unterscheiden sich zwischen APIs und lokalen Laufzeiten.
+- **Der JSON-Modus ist eine strengere Variante der strukturierten Ausgabe: Das Modell soll nur gültiges JSON liefern.** Er zielt auf die Syntax, nicht auf Ihre Feldnamen oder Typen; dafür braucht es schemagebundene Ausgabe, oft Structured Outputs genannt.
+- **Es gibt vier Methoden für strukturierte Ausgabe, und sie garantieren Unterschiedliches:**
+- **Schemagebundene Ausgabe**: API oder Laufzeit beschränkt die Antwort auf Ihr JSON-Schema. Geeignet für: Extraktion und Pipelines im Produktivbetrieb.
+- **JSON-Modus**: Das Modell liefert gültiges JSON, Feldnamen und Typen werden aber nicht geprüft. Geeignet für: einfache Daten.
+- **Function Calling**: Das Modell wählt eine Funktion und liefert Argumente als JSON. Geeignet für: Werkzeugnutzung und Agenten. Braucht Funktionsschemata.
+- **Schema-Prompting**: Nur Anweisungen und Beispiele. Geeignet für: eigene Formate und Modelle ohne Schema-Einstellung. Nichts erzwingt das Format.
+- Wenn weiterhin Formatierungsprobleme auftreten, kann die einfache Anweisung "Im Zweifel das Feld als leeren String belassen statt zu raten" hinzugefügt werden. Strukturierte Ausgabe funktioniert am besten in Kombination mit [RAG (Retrieval-Augmented Generation)](/de/prompt-engineering/rag-explained)
+- Strukturierte Ausgabe nach API und Laufzeit
+- **Die meisten großen APIs und lokalen Laufzeiten nehmen ein JSON-Schema an, nutzen aber unterschiedliche Felder und setzen unterschiedliche Teile durch.** Die Angaben stammen aus den Herstellerdokumentationen; PromptQuorum hat keine Trefferquoten gemessen.
+- text.format / response_format: json_schema
+- Alle Schlüssel required; additionalProperties false
+- output_config.format: json_schema
+- response_format: mime_type + schema
+- Unterstützt einen Teil von JSON Schema
+- JSON mode / custom structured outputs
+- Im JSON-Modus JSON auch im Prompt verlangen
+- response_format: json_object, json_schema, grammar
+- Abgeschnittene Antworten können ungültig sein
+- response_format: json_schema
+- Erste Anfrage mit neuem Schema ist langsamer
+- response_format / text.format: json_schema
+- Unterstützung je Endpunkt verschieden
+- format: "json" / JSON schema
+- Ollama Cloud: keine strukturierte Ausgabe
+- response_format / structured_outputs
+- Alte guided_*-Felder wurden entfernt
+- json_schema / response_format
+- Schema wird nicht in den Prompt eingefügt
+- response_format: json_schema
+- Lokaler Server muss laufen
+- Schema-Regeln, an denen Anfragen scheitern
+- **Ein Schema, das eine API akzeptiert, kann eine andere ablehnen oder teilweise ignorieren. Prüfen Sie diese Regeln vor dem Livegang.**
+- **OpenAI Strict Mode**: Alle Eigenschaften in `required` aufführen, `additionalProperties: false` setzen und optionale Felder als nullable definieren. Die Wurzel muss ein Objekt sein.
+- **Claude**: Rekursive Schemas werden nicht unterstützt; reine API-Anfragen setzen Schlüsselwörter wie `minimum` oder `maxLength` nicht durch.
+- **Gemini**: Schlüsselwörter wie `minLength`, `maxLength` und `uniqueItems` werden ignoriert; sehr komplexe Schemas ergeben einen 400-Fehler.
+- **Abbruch und Ablehnung**: Vor dem Parsen den Stop- bzw. Finish-Grund prüfen; am Token-Limit abgeschnittenes JSON kann ungültig sein.
+- **Werte**: Ein Schema legt die Form fest, nicht die Wahrheit. Ein Feld kann den richtigen Typ haben und trotzdem falsch sein.
+- **llama.cpp**: Das Schema wird nicht in den Prompt eingefügt; beschreiben Sie die Felder auch in der Anweisung.
+- **Strukturierte Ausgabe hilft in regulierten Branchen, weil einheitliche Felder leichter zu protokollieren und zu prüfen sind. Allein macht sie ein System nicht rechtskonform.** Die Fragen unterscheiden sich je Region:
+- **EU (DSGVO, KI-Verordnung)**: Ein Schema kann Felder mit personenbezogenen Daten kennzeichnen; das hilft bei Verzeichnissen, Löschanfragen und einer Datenschutz-Folgenabschätzung.
+- **Japan (METI-KI-Leitlinien, APPI)**: Ein dokumentiertes Schema hilft zu beschreiben, welche Daten wozu extrahiert werden.
+- **China (CAC-Regeln, Datensicherheitsgesetz)**: Gekennzeichnete Felder können die interne Datenklassifizierung stützen. Aktuelle Regeln mit fachkundiger Beratung prüfen.
+- **Fehlende Beispiele**: Eine Schema-Beschreibung allein lässt Spielraum. Zeigen Sie 1–3 gültige Beispielausgaben, besonders ohne Schema-Durchsetzung.
+- **Nutzen Sie strukturierte Ausgabe, wenn Code von der Antwort abhängt.** Schema-Durchsetzung für strikte Felder, JSON-Modus, wenn beliebiges gültiges JSON genügt, und Freitext für Kreatives.
+- **✓ Schema oder JSON-Modus verwenden**: Automatisierungs-Pipelines, API-Integration, Datenextraktion, Klassifizierung und Produktionssysteme, die Antworten validieren.
+- **APIs und Integrationen**: LLM-Ausgaben in Datenbanken, CRMs und Dashboards einspeisen. Eine feste Struktur verringert Parsing-Fehler und manuelle Nacharbeit.
+- **Automatisierung und Workflows**: Aktionen anhand von Feldern wie Priorität, Dringlichkeit oder Kategorie auslösen. Ein Schema macht diese Felder für bedingte Logik vorhersehbar.
+- **Nutzen Sie schemagebundene Ausgabe, wo Ihre API oder Laufzeit sie anbietet (etwa OpenAI, Claude, Gemini, Ollama, vLLM oder llama.cpp).** Der JSON-Modus allein prüft Ihre Felder nicht. Beispiel: Produktdaten mit den Schlüsseln name, price, description, rating extrahieren.
+- Strukturierte Ausgabe ist der Oberbegriff für Daten in festem Format (Listen, Tabellen, Schlüssel-Wert-Paare oder JSON). Der JSON-Modus verlangt nur gültiges JSON. Schemagebundene Ausgabe geht weiter und bindet die Antwort an Ihre Feldnamen und Typen.
+- Nein, und die Art der Unterstützung unterscheidet sich. OpenAI, Anthropic Claude und Google Gemini bieten schemagebundene Ausgabe für unterstützte Modelle. Bei anderen Modellen prüfen Sie die Dokumentation, nutzen eine lokale Laufzeit mit Ausgabebeschränkung oder prompten das Format und validieren e
+- Prompt Engineering nutzen: (1) "Ausgabe nur valides JSON" explizit angeben, (2) detailliertes Schema und Beispiele bereitstellen, (3) Anweisung "Keinen Text außerhalb des JSON einfügen" hinzufügen. Validieren Sie das Ergebnis, denn nichts erzwingt das Format.
+- Parsen, und bei Fehlern prüfen, ob die Antwort abgeschnitten oder abgelehnt wurde. Dann mit höherem Token-Limit oder klarerem Prompt wiederholen oder den Fall manuell prüfen.
+- Der JSON-Modus selbst ist neutral. Strukturierte Ausgabe kann dokumentieren helfen, welche Daten extrahiert und protokolliert wurden, macht die Verarbeitung aber nicht rechtskonform.
+- Testen Sie mit unterschiedlichen Eingaben: Grenzfälle, mehrdeutige Daten und echte Beispiele. Prüfen Sie gültiges JSON, Schema, Datentypen und die Werte selbst. Legen Sie vor dem Produktivbetrieb eine eigene Mindestquote fest.
+- Die erste Anfrage mit einem neuen Schema kann langsamer sein. Anthropic speichert die kompilierte Grammatik 24 Stunden ab der letzten Nutzung, und Perplexity nennt typischerweise 10 bis 30 Sekunden bis zum ersten Token. PromptQuorum hat das nicht gemessen.
+- Ist ein JSON-Prompt besser als ein normaler Textprompt?
+- Nicht für jede Aufgabe. Ein Schema hilft, wenn ein Programm die Antwort liest: Extraktion, Klassifizierung, Weiterleitung. Für Erklärungen, Entwürfe oder Brainstorming passt Freitext meist besser. Den Prompt selbst als JSON zu schreiben, erzwingt kein Ausgabeformat.
+- Welche Inferenz-Anbieter bieten strukturierte Ausgabe für Open-Source-Modelle?
+- Fireworks AI akzeptiert JSON-Modus, JSON-Schema und Grammatiken. OpenRouter unterstützt JSON-Schema nur bei ausgewählten Endpunkten. Die Agent API von Perplexity nimmt ein JSON-Schema in response_format an. Für lokale KI akzeptieren Ollama, vLLM, llama.cpp und LM Studio ein Schema.
+- Wie verhindere ich, dass ein LLM fehlende Werte erfindet?
+- Erlauben Sie null für das Feld und schreiben Sie in den Prompt: Gib null zurück, wenn der Text den Wert nicht nennt. Prüfen Sie wichtige Werte gegen die Quelle, denn auch eine schemakonforme Antwort kann erfunden sein.
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Strukturierte Ausgabe in Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Strukturierte Ausgabe in Gemini](https://aistudio.google.com/docs/structured-output)
+- [Strukturierte Ausgabe bei Mistral](https://docs.mistral.ai/capabilities/structured_output)
+- [Strukturierte Ausgabe bei Fireworks](https://docs.fireworks.ai/structured-responses/structured-response-formatting)
+- [Perplexity Agent API: Ausgabesteuerung](https://docs.perplexity.ai/docs/agent-api/output-control)
+- [Structured Outputs bei OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Structured Outputs in Ollama](https://docs.ollama.com/capabilities/structured-outputs)
+- [Structured Outputs in vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [Grammatiken in llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md)
+- [Structured Output in LM Studio](https://lmstudio.ai/docs/developer/openai-compat/structured-output)
+- [JSON-Schema-Spezifikation](https://json-schema.org/specification)
+- La salida estructurada consiste en que un modelo de lenguaje responda con una forma fija, normalmente JSON que cumple un esquema, para que el software la lea sin limpieza manual. OpenAI (Structured Outputs), Anthropic Claude (output_config.format) y Google Gemini (response_format con esquema) pueden
+- Cuándo usar salida estructurada, modo JSON o llamada a funciones: compara el soporte por API y entorno, ve ejemplos y diseña esquemas para APIs.
+- Soporte de salida estructurada por API y entorno
+- Reglas de esquema que rompen peticiones
+- **Mejora la fiabilidad**: un esquema da a los analizadores nombres y tipos de campo fijos y reduce la limpieza manual.
+- **Permite automatizar**: campos como prioridad, categoría o urgencia pueden activar lógica condicional.
+- **Lista para APIs**: la salida validada entra en bases de datos, CRMs y sistemas de negocio sin reformatear.
+- **El modo JSON no impone un esquema**: busca JSON analizable; la salida restringida por esquema también respeta tus campos.
+- **Ideal para tareas deterministas**: APIs, automatización y pipelines. Para trabajo creativo usa texto libre.
+- **Valida siempre**: las respuestas cortadas o las negativas pueden romper el formato, y una estructura válida puede tener valores erróneos.
+- **Prueba cada proveedor**: las palabras clave de esquema admitidas cambian entre APIs y entornos locales.
+- **El modo JSON es una variante más estricta de la salida estructurada: se pide al modelo que devuelva solo JSON válido.** Se centra en la sintaxis, no en tus nombres ni tipos de campo; para eso necesitas salida restringida por esquema, a menudo llamada Structured Outputs.
+- **Hay cuatro métodos para obtener salida estructurada de un LLM y cada uno garantiza cosas distintas:**
+- **Salida restringida por esquema**: la API o el entorno limita la respuesta a tu JSON Schema. Ideal para: extracción y pipelines en producción.
+- **Modo JSON**: el modelo devuelve JSON válido, pero no se comprueban nombres ni tipos de campo. Ideal para: datos sencillos.
+- **Llamada a funciones**: el modelo elige una función y entrega los argumentos en JSON. Ideal para: herramientas y agentes. Requiere esquemas de función.
+- **Prompting con esquema**: solo instrucciones y ejemplos. Ideal para: formatos propios y modelos sin ajuste de esquema. Nada lo impone.
+- Soporte de salida estructurada por API y entorno
+- **Las principales APIs y entornos locales admiten un JSON Schema, pero usan campos distintos e imponen partes distintas.** Los datos proceden de la documentación de cada proveedor; PromptQuorum no ha medido tasas de cumplimiento.
+- text.format / response_format: json_schema
+- Todas las claves required; additionalProperties false
+- output_config.format: json_schema
+- response_format: mime_type + schema
+- Admite un subconjunto de JSON Schema
+- JSON mode / custom structured outputs
+- En modo JSON, pide también JSON en el prompt
+- response_format: json_object, json_schema, grammar
+- Respuestas cortadas pueden ser JSON inválido
+- response_format: json_schema
+- La primera petición con un esquema nuevo tarda más
+- response_format / text.format: json_schema
+- El soporte varía según el endpoint
+- format: "json" / JSON schema
+- Ollama Cloud: sin salida estructurada
+- response_format / structured_outputs
+- Se eliminaron los campos guided_*
+- json_schema / response_format
+- El esquema no se añade al prompt
+- response_format: json_schema
+- Requiere el servidor local activo
+- Reglas de esquema que rompen peticiones
+- **Un esquema que una API acepta puede ser rechazado o ignorado en parte por otra. Revisa estas reglas antes de publicar.**
+- **Modo estricto de OpenAI**: incluye todas las propiedades en `required`, usa `additionalProperties: false` y haz anulables los campos opcionales. La raíz debe ser un objeto.
+- **Claude**: no admite esquemas recursivos, y las peticiones directas no imponen palabras clave como `minimum` o `maxLength`.
+- **Gemini**: se ignoran palabras clave como `minLength`, `maxLength` y `uniqueItems`; los esquemas muy complejos devuelven un error 400.
+- **Cortes y negativas**: revisa el motivo de parada antes de analizar; un JSON cortado por el límite de tokens puede ser inválido.
+- **Valores**: un esquema fija la forma, no la verdad. Un campo puede tener el tipo correcto y estar mal.
+- **llama.cpp**: el esquema no se añade al prompt, así que describe también los campos en las instrucciones.
+- **La salida estructurada ayuda en sectores regulados porque los campos uniformes son más fáciles de registrar y revisar. Por sí sola no hace que un sistema cumpla la ley.** Las cuestiones cambian según la región:
+- **UE (RGPD, Reglamento de IA)**: un esquema puede marcar qué campos contienen datos personales, lo que ayuda con registros, solicitudes de supresión y evaluaciones de impacto.
+- **Japón (Directrices de IA del METI, APPI)**: un esquema documentado ayuda a describir qué datos se extraen y para qué.
+- **China (normas de la CAC, Ley de Seguridad de Datos)**: los campos etiquetados pueden apoyar la clasificación interna. Consulta las normas vigentes con un especialista.
+- **Falta de ejemplos**: describir el esquema sin ejemplos deja margen de interpretación. Muestra de 1 a 3 salidas válidas, sobre todo sin imposición de esquema.
+- **Usa salida estructurada cuando el código dependa de la respuesta.** Imposición de esquema para campos estrictos, modo JSON cuando baste cualquier JSON válido y texto libre para lo creativo.
+- **✓ Usa un esquema o el modo JSON**: pipelines de automatización, integración de APIs, extracción de datos, clasificación y sistemas en producción que validan las respuestas.
+- **APIs e integraciones**: conecta la salida del LLM a bases de datos, CRMs y paneles. Una estructura fija reduce los errores de análisis y la limpieza manual.
+- **Automatización y flujos de trabajo**: activa acciones según campos como prioridad, urgencia o categoría. Un esquema hace predecibles esos campos para la lógica condicional.
+- **Usa salida restringida por esquema donde tu API o entorno la ofrezca (por ejemplo OpenAI, Claude, Gemini, Ollama, vLLM o llama.cpp).** El modo JSON por sí solo no comprueba tus campos. Ejemplo: extraer datos de producto con las claves name, price, description, rating.
+- La salida estructurada es la idea general de devolver datos en un formato fijo (listas, tablas, pares clave-valor o JSON). El modo JSON pide solo JSON válido. La salida restringida por esquema va más allá y ajusta la respuesta a tus nombres y tipos de campo.
+- No, y el tipo de soporte varía. OpenAI, Anthropic Claude y Google Gemini ofrecen salida restringida por esquema en los modelos compatibles. Para otros modelos, consulta la documentación, usa un entorno local que restrinja la salida o pide el formato en el prompt y valídalo.
+- Usa prompt engineering: (1) declara explícitamente "devuelve solo JSON válido", (2) proporciona un esquema detallado y ejemplos, (3) añade una instrucción como "No incluyas ningún texto fuera del JSON". Valida el resultado, porque nada impone el formato.
+- Analízalo y, si falla, comprueba si la respuesta se cortó o fue rechazada. Reintenta con un límite de tokens mayor o un prompt más claro, o envía el caso a revisión manual.
+- Sí. Divide las tareas complejas en pasos: primero extrae los campos clave, luego valida, luego opcionalmente transforma en sistemas posteriores. Dividir documentos grandes y procesarlos por separado suele mejorar la fiabilidad.
+- El modo JSON en sí es neutro. La salida estructurada puede ayudar a registrar qué datos se extrajeron y guardaron, pero no hace que el tratamiento cumpla la ley.
+- Prueba con entradas variadas: casos límite, datos ambiguos y ejemplos reales. Comprueba JSON válido, esquema, tipos y los propios valores. Fija tu propio umbral antes de pasar a producción.
+- La primera petición con un esquema nuevo puede tardar más. Anthropic guarda la gramática compilada 24 horas desde el último uso y Perplexity indica un retraso típico de 10 a 30 segundos hasta el primer token. PromptQuorum no lo ha medido.
+- ¿Un prompt en JSON es mejor que un prompt de texto normal?
+- No para todo. Un esquema ayuda cuando un programa lee la respuesta: extracción, clasificación, enrutamiento. Para explicar, redactar o generar ideas suele ir mejor el texto normal. Escribir el prompt en JSON no impone el formato de salida.
+- ¿Qué proveedores de inferencia admiten salida estructurada con modelos de código abierto?
+- Fireworks AI admite modo JSON, JSON Schema y gramáticas. OpenRouter admite JSON Schema solo en algunos endpoints. La Agent API de Perplexity acepta un JSON Schema en response_format. Para IA local, Ollama, vLLM, llama.cpp y LM Studio aceptan un esquema.
+- ¿Cómo evito que un LLM invente valores cuando faltan datos?
+- Permite null en ese campo y escribe en el prompt: devuelve null si el texto no indica el valor. Comprueba los valores importantes con la fuente, porque una respuesta que cumple el esquema puede ser inventada.
+- [Structured Outputs de OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Salida estructurada en Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Salida estructurada en Gemini](https://aistudio.google.com/docs/structured-output)
+- [Salida estructurada en Mistral](https://docs.mistral.ai/capabilities/structured_output)
+- [Salida estructurada en Fireworks](https://docs.fireworks.ai/structured-responses/structured-response-formatting)
+- [Control de salida de la Agent API de Perplexity](https://docs.perplexity.ai/docs/agent-api/output-control)
+- [Structured Outputs en OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Salida estructurada en Ollama](https://docs.ollama.com/capabilities/structured-outputs)
+- [Salida estructurada en vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [Gramáticas en llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md)
+- [Salida estructurada en LM Studio](https://lmstudio.ai/docs/developer/openai-compat/structured-output)
+- [Especificación JSON Schema](https://json-schema.org/specification)
+- المخرجات المهيكلة تعني أن يجيب النموذج اللغوي بشكل ثابت، غالبًا JSON يطابق مخططًا، حتى تقرأه البرامج دون تنظيف يدوي. يمكن لكل من OpenAI ‏(Structured Outputs) وAnthropic Claude ‏(output_config.format) وGoogle Gemini ‏(response_format مع مخطط) تقييد الرد بمخطط. أما وضع JSON وحده فيطلب JSON صالحًا فقط،
+- متى تستخدم المخرجات المهيكلة أو وضع JSON أو استدعاء الوظائف: قارن الدعم حسب الواجهة وبيئة التشغيل مع أمثلة وتصميم المخططات.
+- دعم المخرجات المهيكلة حسب الواجهة وبيئة التشغيل
+- قواعد المخطط التي تفشل الطلبات
+- **موثوقية أعلى**: يمنح المخطط أسماء حقول وأنواعًا ثابتة ويقلل التنظيف اليدوي.
+- **أتمتة**: يمكن لحقول مثل الأولوية والفئة والاستعجال أن تقود منطقًا شرطيًا.
+- **جاهزية للتكامل**: تنتقل المخرجات المتحقق منها إلى قواعد البيانات وأنظمة CRM دون إعادة تنسيق.
+- **وضع JSON لا يفرض مخططًا**: هدفه JSON قابل للتحليل، أما المخرجات المقيدة بمخطط فتلتزم بحقولك أيضًا.
+- **مناسبة للمهام الحتمية**: الواجهات البرمجية والأتمتة وخطوط البيانات. للعمل الإبداعي استخدم النص الحر.
+- **تحقق دائمًا**: الردود المقطوعة أو الرفض قد تكسر التنسيق، وقد تحمل البنية الصحيحة قيمًا خاطئة.
+- **اختبر كل مزود**: تختلف كلمات المخطط المدعومة بين الواجهات وبيئات التشغيل المحلية.
+- **وضع JSON صيغة أكثر صرامة من المخرجات المهيكلة: يُطلب من النموذج أو يُضبط لإرجاع JSON صالح فقط.** وهو يعالج الصياغة لا أسماء الحقول أو أنواعها؛ لذلك تحتاج إلى مخرجات مقيدة بمخطط، وتسمى غالبًا Structured Outputs.
+- **توجد أربع طرق للحصول على مخرجات مهيكلة من النماذج، وكل منها يضمن شيئًا مختلفًا:**
+- **مخرجات مقيدة بمخطط**: تقيد الواجهة أو بيئة التشغيل الرد بمخطط JSON Schema الخاص بك. مناسبة للاستخراج وخطوط الإنتاج.
+- **وضع JSON**: يعيد النموذج JSON صالحًا دون فحص أسماء الحقول أو أنواعها. مناسب للبيانات البسيطة.
+- **استدعاء الوظائف**: يختار النموذج وظيفة ويمرر الوسائط بصيغة JSON. مناسب للأدوات والوكلاء، ويتطلب مخططات للوظائف.
+- **برومبت المخطط**: تعليمات وأمثلة فقط. مناسب للصيغ الخاصة والنماذج بلا إعداد للمخطط، ولا شيء يفرض الالتزام.
+- دعم المخرجات المهيكلة حسب الواجهة وبيئة التشغيل
+- **تقبل معظم الواجهات الرئيسية وبيئات التشغيل المحلية مخطط JSON Schema، لكنها تستخدم حقول طلب مختلفة وتفرض أجزاء مختلفة.** المعلومات من وثائق المزودين، ولم تقس PromptQuorum معدلات الالتزام.
+- text.format / response_format: json_schema
+- كل المفاتيح في required و additionalProperties false
+- output_config.format: json_schema
+- response_format: mime_type + schema
+- تدعم جزءًا من JSON Schema
+- JSON mode / custom structured outputs
+- في وضع JSON اطلب JSON في البرومبت أيضًا
+- response_format: json_object, json_schema, grammar
+- قد يكون الرد المقطوع JSON غير صالح
+- response_format: json_schema
+- response_format / text.format: json_schema
+- يختلف الدعم حسب نقطة النهاية
+- format: "json" / JSON schema
+- Ollama Cloud لا يدعم المخرجات المهيكلة
+- response_format / structured_outputs
+- أزيلت حقول guided_* القديمة
+- json_schema / response_format
+- لا يضاف المخطط إلى البرومبت
+- response_format: json_schema
+- يتطلب تشغيل الخادم المحلي
+- قواعد المخطط التي تفشل الطلبات
+- **المخطط الذي تقبله واجهة قد ترفضه أخرى أو تتجاهل جزءًا منه، فتحقق من هذه القواعد قبل الإطلاق.**
+- **الوضع الصارم في OpenAI**: أدرج كل الخصائص في `required` واضبط `additionalProperties: false` واجعل الحقول الاختيارية تقبل null. يجب أن يكون الجذر كائنًا.
+- **Claude**: المخططات التكرارية غير مدعومة، والطلبات المباشرة لا تفرض كلمات مثل `minimum` أو `maxLength`.
+- **Gemini**: تُتجاهل كلمات مثل `minLength` و`maxLength` و`uniqueItems`، وتعيد المخططات شديدة التعقيد خطأ 400.
+- **القطع والرفض**: افحص سبب التوقف قبل التحليل؛ فقد يكون JSON المقطوع عند حد الرموز غير صالح.
+- **القيم**: المخطط يحدد الشكل لا الصحة. قد يكون نوع الحقل صحيحًا وقيمته خاطئة.
+- **llama.cpp**: لا يضاف المخطط إلى البرومبت، فصف الحقول في التعليمات أيضًا.
+- **تفيد المخرجات المهيكلة في القطاعات المنظمة لأن الحقول الموحدة أسهل في التسجيل والمراجعة، لكنها لا تجعل النظام ممتثلًا بذاتها.** تختلف المسائل حسب المنطقة:
+- **الاتحاد الأوروبي (GDPR وقانون الذكاء الاصطناعي)**: يمكن للمخطط تمييز حقول البيانات الشخصية، ما يساعد في السجلات وطلبات الحذف وتقييم الأثر.
+- **اليابان (إرشادات METI وقانون APPI)**: يساعد المخطط الموثق على وصف البيانات المستخرجة وغرضها.
+- **الصين (قواعد CAC وقانون أمن البيانات)**: قد تدعم الحقول الموسومة التصنيف الداخلي للبيانات. تحقق من القواعد الحالية مع مختص.
+- **غياب الأمثلة**: وصف المخطط وحده يترك مجالًا للتأويل. اعرض من مثال إلى ثلاثة أمثلة صحيحة، خاصة دون فرض للمخطط.
+- **استخدم المخرجات المهيكلة عندما يعتمد الكود على الرد.** افرض المخطط للحقول الصارمة، واستخدم وضع JSON حين يكفي أي JSON صالح، والنص الحر للعمل الإبداعي.
+- **✓ استخدم مخططًا أو وضع JSON**: خطوط الأتمتة وتكامل الواجهات واستخراج البيانات والتصنيف وأنظمة الإنتاج التي تتحقق من الردود.
+- **الواجهات والتكامل**: مرر مخرجات النموذج إلى قواعد البيانات وأنظمة CRM ولوحات المعلومات. تقلل البنية الثابتة أخطاء التحليل والتنظيف اليدوي.
+- **الأتمتة وسير العمل**: أطلق الإجراءات حسب حقول مثل الأولوية أو الاستعجال أو الفئة. يجعل المخطط هذه الحقول قابلة للتوقع في المنطق الشرطي.
+- **استخدم المخرجات المقيدة بمخطط حيث توفرها الواجهة أو بيئة التشغيل (مثل OpenAI وClaude وGemini وOllama وvLLM وllama.cpp).** وضع JSON وحده لا يفحص حقولك. مثال: استخرج بيانات منتج بالمفاتيح name وprice وdescription وrating.
+- المخرجات المهيكلة مفهوم عام لإرجاع البيانات بتنسيق ثابت (قوائم أو جداول أو أزواج مفتاح وقيمة أو JSON). وضع JSON يطلب JSON صالحًا فقط. أما المخرجات المقيدة بمخطط فتلزم الرد بأسماء حقولك وأنواعها.
+- لا، ونوع الدعم يختلف. توفر OpenAI وAnthropic Claude وGoogle Gemini مخرجات مقيدة بمخطط في النماذج المدعومة. للنماذج الأخرى راجع الوثائق، أو استخدم بيئة محلية تقيد المخرجات، أو اطلب التنسيق في البرومبت ثم تحقق منه.
+- استخدم هندسة البرومبت: (1) صرّح صراحةً بـ"أعد JSON صالحاً فقط"، (2) وفّر مخططاً مفصلاً وأمثلة، (3) أضف تعليمة "لا تُدرج أي نص خارج JSON". تحقق من النتيجة، فلا شيء يفرض التنسيق.
+- حلل الرد، وعند الفشل تحقق مما إذا قُطع أو رُفض. ثم أعد المحاولة بحد رموز أعلى أو برومبت أوضح، أو أحله للمراجعة اليدوية.
+- نعم. قسّم المهام المعقدة إلى خطوات: استخرج الحقول الرئيسية أولاً، ثم تحقق، ثم حوّل اختيارياً في الأنظمة اللاحقة. تقسيم المستندات الكبيرة ومعالجتها بشكل منفصل عادةً يُحسّن الموثوقية.
+- وضع JSON نفسه محايد. قد تساعد المخرجات المهيكلة على توثيق البيانات المستخرجة والمسجلة، لكنها لا تجعل المعالجة ممتثلة للقانون.
+- اختبر مدخلات متنوعة: حالات حدية وبيانات غامضة وأمثلة حقيقية. تحقق من صلاحية JSON والمخطط والأنواع والقيم نفسها، وحدد معيار النجاح الخاص بك قبل الإنتاج.
+- قد يكون أول طلب بمخطط جديد أبطأ. تحتفظ Anthropic بالقواعد المترجمة مدة 24 ساعة من آخر استخدام، وتذكر Perplexity تأخرًا معتادًا من 10 إلى 30 ثانية حتى أول رمز. لم تقس PromptQuorum ذلك.
+- هل برومبت JSON أفضل من البرومبت النصي العادي؟
+- ليس لكل مهمة. يفيد المخطط عندما يقرأ برنامج الرد، كالاستخراج والتصنيف والتوجيه. أما الشرح وكتابة المسودات وتوليد الأفكار فيناسبها النص العادي غالبًا. وكتابة البرومبت بصيغة JSON لا تفرض تنسيق المخرجات.
+- ما مزودو الاستدلال الذين يدعمون المخرجات المهيكلة للنماذج مفتوحة المصدر؟
+- تقبل Fireworks AI وضع JSON ومخطط JSON Schema والقواعد النحوية. يدعم OpenRouter المخطط في نقاط نهاية محددة فقط. تقبل Agent API من Perplexity مخططًا في response_format. وفي الذكاء الاصطناعي المحلي تقبل Ollama وvLLM وllama.cpp وLM Studio مخططًا.
+- كيف أمنع النموذج من اختلاق القيم عند غياب البيانات؟
+- اسمح بقيمة null لذلك الحقل واكتب في البرومبت: أعد null إذا لم يذكر النص القيمة. ثم قارن القيم المهمة بالمصدر، لأن الرد المطابق للمخطط قد يكون مختلقًا.
+- [المخرجات المهيكلة في OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [المخرجات المهيكلة في Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [المخرجات المهيكلة في Gemini](https://aistudio.google.com/docs/structured-output)
+- [المخرجات المهيكلة في Mistral](https://docs.mistral.ai/capabilities/structured_output)
+- [المخرجات المهيكلة في Fireworks](https://docs.fireworks.ai/structured-responses/structured-response-formatting)
+- [التحكم بالمخرجات في Agent API من Perplexity](https://docs.perplexity.ai/docs/agent-api/output-control)
+- [المخرجات المهيكلة في OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [المخرجات المهيكلة في Ollama](https://docs.ollama.com/capabilities/structured-outputs)
+- [المخرجات المهيكلة في vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [القواعد النحوية في llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md)
+- [المخرجات المهيكلة في LM Studio](https://lmstudio.ai/docs/developer/openai-compat/structured-output)
+- [مواصفة JSON Schema](https://json-schema.org/specification)
+- Saída estruturada é fazer um modelo de linguagem responder em um formato fixo, normalmente JSON que segue um schema, para o software ler sem limpeza manual. OpenAI (Structured Outputs), Anthropic Claude (output_config.format) e Google Gemini (response_format com schema) podem restringir a resposta a
+- Quando usar saída estruturada, modo JSON ou chamadas de função: compare o suporte por API e ambiente, veja exemplos e projete schemas para APIs.
+- Suporte a saída estruturada por API e ambiente
+- Regras de schema que quebram requisições
+- **Melhora a confiabilidade**: um schema dá aos parsers nomes e tipos de campo fixos e reduz a limpeza manual.
+- **Habilita automação**: campos como prioridade, categoria e urgência podem acionar lógica condicional.
+- **Pronto para API**: a saída validada entra em bancos de dados, CRMs e sistemas de negócio sem reformatação.
+- **Modo JSON não impõe schema**: ele busca JSON analisável; a saída restrita por schema também respeita seus campos.
+- **Ideal para tarefas determinísticas**: APIs, automação e pipelines. Para criação, use texto livre.
+- **Valide sempre**: respostas cortadas ou recusas podem quebrar o formato, e uma estrutura válida pode ter valores errados.
+- **Teste cada fornecedor**: as palavras-chave de schema aceitas variam entre APIs e ambientes locais.
+- **O modo JSON é uma variante mais estrita de saída estruturada: o modelo é orientado a retornar apenas JSON válido.** Ele trata da sintaxe, não dos seus nomes e tipos de campo; para isso você precisa de saída restrita por schema, muitas vezes chamada de Structured Outputs.
+- **Há quatro métodos para obter saída estruturada de LLMs, e cada um garante coisas diferentes:**
+- **Saída restrita por schema**: a API ou o ambiente limita a resposta ao seu JSON Schema. Ideal para: extração e pipelines em produção.
+- **Modo JSON**: o modelo retorna JSON válido, mas nomes e tipos de campo não são conferidos. Ideal para: dados simples.
+- **Chamadas de função**: o modelo escolhe uma função e fornece argumentos em JSON. Ideal para: ferramentas e agentes. Exige schemas de função.
+- **Prompting com schema**: apenas instruções e exemplos. Ideal para: formatos próprios e modelos sem ajuste de schema. Nada impõe o formato.
+- **Para obter saídas estruturadas confiáveis, você precisa ser explícito e rigoroso em seus prompts.** Para a LGPD, campos bem definidos ajudam a rastrear os dados extraídos e transformados.
+- Para estruturas aninhadas, monte-as passo a passo e teste com entradas reais.
+- Use frameworks focados em especificação como [SPECS](/pt/prompt-engineering/specs-framework) com [restrições](/pt/prompt-engineering/constrained-prompting) de formato.
+- Suporte a saída estruturada por API e ambiente
+- **As principais APIs e ambientes locais aceitam um JSON Schema, mas usam campos diferentes e impõem partes diferentes.** As informações vêm da documentação de cada fornecedor; a PromptQuorum não mediu taxas de conformidade.
+- text.format / response_format: json_schema
+- Todas as chaves em required; additionalProperties false
+- output_config.format: json_schema
+- response_format: mime_type + schema
+- Aceita um subconjunto do JSON Schema
+- JSON mode / custom structured outputs
+- No modo JSON, peça JSON também no prompt
+- response_format: json_object, json_schema, grammar
+- Respostas cortadas podem ser JSON inválido
+- response_format: json_schema
+- A primeira requisição com schema novo é mais lenta
+- response_format / text.format: json_schema
+- Suporte varia por endpoint
+- format: "json" / JSON schema
+- Ollama Cloud: sem saída estruturada
+- response_format / structured_outputs
+- Campos guided_* foram removidos
+- json_schema / response_format
+- O schema não é adicionado ao prompt
+- response_format: json_schema
+- Exige o servidor local ativo
+- Regras de schema que quebram requisições
+- **Um schema aceito por uma API pode ser rejeitado ou ignorado em parte por outra. Confira estas regras antes de publicar.**
+- **Modo estrito da OpenAI**: liste todas as propriedades em `required`, use `additionalProperties: false` e torne anuláveis os campos opcionais. A raiz deve ser um objeto.
+- **Claude**: não há suporte a schemas recursivos, e requisições diretas não impõem palavras-chave como `minimum` ou `maxLength`.
+- **Gemini**: palavras-chave como `minLength`, `maxLength` e `uniqueItems` são ignoradas; schemas muito complexos retornam erro 400.
+- **Cortes e recusas**: confira o motivo de parada antes do parsing; um JSON cortado no limite de tokens pode ser inválido.
+- **Valores**: o schema define a forma, não a verdade. Um campo pode ter o tipo certo e estar errado.
+- **llama.cpp**: o schema não é adicionado ao prompt, então descreva os campos também nas instruções.
+- **A saída estruturada ajuda em setores regulados porque campos uniformes são mais fáceis de registrar e revisar. Sozinha, ela não torna um sistema conforme.** As questões variam por região:
+- **União Europeia (GDPR, AI Act)**: um schema pode marcar quais campos têm dados pessoais, o que ajuda em registros, pedidos de exclusão e avaliações de impacto.
+- **Japão (Diretrizes de IA do METI, APPI)**: um schema documentado ajuda a descrever quais dados são extraídos e por quê.
+- **China (regras da CAC, Lei de Segurança de Dados)**: campos rotulados podem apoiar a classificação interna. Confira as regras vigentes com um especialista.
+- **Brasil (LGPD, ANPD)**: marcar no schema os campos com dados pessoais ajuda no mapeamento de dados, no RIPD e no atendimento aos titulares.
+- **Falta de exemplos**: só descrever o schema deixa margem de interpretação. Mostre de 1 a 3 saídas válidas, principalmente sem imposição de schema.
+- **Use saída estruturada quando o código depender da resposta.** Imponha schema para campos estritos, use o modo JSON quando qualquer JSON válido bastar e texto livre para criação.
+- **✓ Use schema ou modo JSON**: pipelines de automação, integração com APIs, extração de dados, classificação e sistemas em produção que validam as respostas.
+- **APIs e integrações**: envie a saída do LLM para bancos de dados, CRMs e dashboards. Uma estrutura fixa reduz erros de parsing e limpeza manual.
+- **Automação e workflows**: dispare ações com base em campos como prioridade, urgência ou categoria. Um schema torna esses campos previsíveis para a lógica condicional.
+- **Use saída restrita por schema quando sua API ou ambiente oferecer (por exemplo OpenAI, Claude, Gemini, Ollama, vLLM ou llama.cpp).** O modo JSON sozinho não confere seus campos. Exemplo: extrair dados de produto com as chaves name, price, description, rating.
+- **Inclua um exemplo de boa saída no prompt.** Um exemplo costuma ser mais claro que uma descrição abstrata do schema.
+- **Para estruturas aninhadas, explicite a hierarquia.** Mostre um exemplo JSON completo, incluindo os arrays aninhados.
+- **Sempre valide a saída.** Mesmo com schema, confira os campos e os valores antes de processar os dados.
+- [Prompts Restritos](/pt/prompt-engineering/constrained-prompting) — impor formatos de saída e orçamentos de tokens.
+- [Framework SPECS](/pt/prompt-engineering/specs-framework) — prompts focados em especificação.
+- [RAG explicado](/pt/prompt-engineering/rag-explained) — combine extração estruturada com busca de dados.
+- [Chain of Thought](/pt/prompt-engineering/chain-of-thought-prompting) — raciocine passo a passo antes da saída estruturada.
+- [Modelos de prompts](/pt/prompt-engineering/prompt-documentation-templates) — padrões reutilizáveis.
+- [Zero-shot vs few-shot](/pt/prompt-engineering/zero-shot-vs-few-shot) — quando exemplos melhoram a conformidade JSON.
+- Qual é a diferença entre saída estruturada e modo JSON?
+- Saída estruturada é a ideia geral de retornar dados em formato fixo (listas, tabelas, pares chave-valor ou JSON). O modo JSON pede apenas JSON válido. A saída restrita por schema vai além e prende a resposta aos seus nomes e tipos de campo.
+- Todos os LLMs suportam modo JSON?
+- Não, e o tipo de suporte varia. OpenAI, Anthropic Claude e Google Gemini oferecem saída restrita por schema nos modelos compatíveis. Para outros modelos, consulte a documentação, use um ambiente local que restrinja a saída ou peça o formato no prompt e valide.
+- Como exigir apenas JSON sem modo JSON nativo?
+- Escreva no prompt que a saída deve ser somente JSON válido, forneça o schema e exemplos e proíba qualquer texto fora do JSON. Depois valide, pois nada garante o formato.
+- O que acontece se o modelo retornar JSON inválido?
+- Faça o parsing e, se falhar, veja se a resposta foi cortada ou recusada. Tente novamente com limite de tokens maior ou prompt mais claro, ou envie o caso para revisão manual.
+- Posso usar saída estruturada em documentos complexos?
+- Sim. Divida a tarefa em etapas: extraia os campos principais, valide e depois transforme. Processar documentos grandes em partes costuma melhorar a confiabilidade.
+- Como lidar com dados ausentes ou ambíguos?
+- Defina o comportamento no schema: string vazia, null ou um marcador como "unknown". Instrua: se o valor for ambíguo ou ausente, use null em vez de adivinhar.
+- O modo JSON é afetado pela LGPD ou pelo GDPR?
+- O modo JSON em si é neutro. A saída estruturada pode ajudar a registrar quais dados foram extraídos e guardados, mas não torna o tratamento conforme.
+- Como testar prompts em modo JSON?
+- Teste entradas variadas: casos-limite, dados ambíguos e exemplos reais. Confira JSON válido, schema, tipos e os próprios valores. Defina sua própria meta antes de ir para produção.
+- Posso reutilizar schemas em modelos diferentes?
+- Sim, com cuidado. Defina o schema uma vez e teste em cada modelo; modelos menores ou antigos podem exigir ajustes no prompt. Documente as diferenças.
+- Qual é o custo de desempenho do modo JSON?
+- A primeira requisição com um schema novo pode ser mais lenta. A Anthropic mantém a gramática compilada por 24 horas desde o último uso, e a Perplexity informa atraso típico de 10 a 30 segundos até o primeiro token. A PromptQuorum não mediu isso.
+- Um prompt em JSON é melhor que um prompt de texto comum?
+- Não para tudo. Um schema ajuda quando um programa lê a resposta: extração, classificação, roteamento. Para explicar, redigir ou ter ideias, o texto comum costuma ser melhor. Escrever o prompt em JSON não impõe o formato de saída.
+- Quais provedores de inferência suportam saída estruturada com modelos de código aberto?
+- A Fireworks AI aceita modo JSON, JSON Schema e gramáticas. O OpenRouter aceita JSON Schema apenas em alguns endpoints. A Agent API da Perplexity aceita um JSON Schema em response_format. Para IA local, Ollama, vLLM, llama.cpp e LM Studio aceitam um schema.
+- Como evitar que um LLM invente valores quando faltam dados?
+- Permita null no campo e escreva no prompt: retorne null se o texto não informar o valor. Confira valores importantes na fonte, pois uma resposta que segue o schema ainda pode ser inventada.
+- [Structured Outputs da OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Saída estruturada no Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Saída estruturada no Gemini](https://aistudio.google.com/docs/structured-output)
+- [Saída estruturada na Mistral](https://docs.mistral.ai/capabilities/structured_output)
+- [Saída estruturada na Fireworks](https://docs.fireworks.ai/structured-responses/structured-response-formatting)
+- [Controle de saída da Agent API da Perplexity](https://docs.perplexity.ai/docs/agent-api/output-control)
+- [Structured Outputs no OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Saída estruturada no Ollama](https://docs.ollama.com/capabilities/structured-outputs)
+- [Saída estruturada no vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [Gramáticas no llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md)
+- [Saída estruturada no LM Studio](https://lmstudio.ai/docs/developer/openai-compat/structured-output)
+- [Especificação JSON Schema](https://json-schema.org/specification)
+- Sortie structurée dans les LLM : mode JSON, exemples et utilisation
+- La sortie structurée consiste à faire répondre un modèle de langage dans une forme fixe, généralement un JSON conforme à un schéma, afin qu\'un logiciel le lise sans nettoyage manuel. OpenAI (Structured Outputs), Anthropic Claude (output_config.format) et Google Gemini (response_format avec schéma) 
+- Sortie structurée et mode JSON dans les LLM : utilisation, exemples et comparaison
+- Sortie structurée, mode JSON ou appel de fonction : comparez la prise en charge par API et moteur, avec des exemples et la conception de schémas.
+- Qu\'est-ce que la sortie structurée
+- Pourquoi la sortie structurée et le mode JSON comptent
+- Mode JSON, appel de fonction ou prompt avec schéma
+- Exemple : texte libre ou JSON structuré
+- Bonnes pratiques pour la sortie structurée et le mode JSON
+- Prise en charge de la sortie structurée par API et moteur
+- Règles de schéma qui font échouer les requêtes
+- Quand utiliser le mode JSON ou une alternative
+- Quand utiliser la sortie structurée ?
+- **La sortie structurée est une méthode qui amène un modèle de langage à renvoyer des données dans un format prédéfini (comme JSON), pour une analyse fiable, l\'automatisation et l\'intégration logicielle.** Contrairement au texte libre, elle fixe des noms de champs, des types de données et des schém
+- Voici un exemple simple de sortie structurée au format JSON :
+- **Points clés sur la sortie structurée :**
+- **Fiabilité accrue** : un schéma fournit aux analyseurs des noms et des types de champs fixes et réduit le nettoyage manuel.
+- **Automatisation** : des champs comme la priorité, la catégorie ou l\'urgence peuvent piloter une logique conditionnelle.
+- **Prête pour les API** : la sortie validée alimente bases de données, CRM et applications métier sans reformatage.
+- **Le mode JSON n\'impose pas de schéma** : il vise un JSON analysable ; la sortie contrainte par schéma respecte aussi vos champs.
+- **Adaptée aux tâches déterministes** : API, automatisation, pipelines. Pour la création, préférez le texte libre.
+- **Validez toujours** : une réponse tronquée ou un refus peuvent casser le format, et une structure valide peut contenir de fausses valeurs.
+- **Testez chaque fournisseur** : les mots-clés de schéma pris en charge diffèrent selon les API et les moteurs locaux.
+- Qu\'est-ce que la sortie structurée
+- La sortie structurée consiste à exiger du modèle un schéma fixe — une liste, un tableau ou un JSON avec des champs nommés et typés — pour que les outils en aval analysent le résultat sans nettoyage manuel.
+- Le texte libre est agréable à lire pour une personne et pénible à exploiter pour un programme. Un schéma transforme la réponse en quelque chose qu\'une base de données accepte directement, au lieu d\'un texte à découper à chaque fois.
+- **La sortie structurée consiste à demander au modèle de suivre un schéma fixe (liste, tableau ou JSON) pour que les outils en aval analysent les résultats de façon fiable.** Au lieu d\'un paragraphe libre, vous définissez des champs, des types et des valeurs autorisées.
+- La sortie structurée peut prendre plusieurs formes :
+- Listes à puces avec un nombre fixe d\'éléments.
+- Tableaux Markdown avec des colonnes précises.
+- Paires clé-valeur pour les attributs simples.
+- Objets ou tableaux JSON complets avec des clés prédéfinies.
+- L\'objectif est toujours le même : transformer une description floue (« quelques notes sur la réunion ») en une forme prévisible (« titre, date, participants, décisions, risques »).
+- **Le mode JSON est une variante plus stricte de la sortie structurée : le modèle reçoit l\'instruction, ou le réglage, de ne renvoyer que du JSON valide.** Il porte sur la syntaxe, pas sur vos noms ni vos types de champs ; pour cela, il faut une sortie contrainte par schéma, souvent appelée Structur
+- Un schéma JSON typique peut ressembler à ceci :
+- Vous reprenez ce schéma dans votre prompt, puis demandez au modèle de le remplir. Certaines plateformes proposent aussi des réglages ou des API qui imposent une réponse uniquement en JSON, ce qui limite les commentaires superflus.
+- Pourquoi la sortie structurée et le mode JSON comptent
+- **La sortie structurée et le mode JSON comptent parce qu\'ils permettent d\'intégrer les modèles de langage comme composants de systèmes plus larges, et pas seulement comme assistants de conversation.** Avec une sortie prévisible, vous pouvez :
+- Alimenter directement des bases de données, des CRM ou des outils d\'analyse.
+- Déclencher des automatisations selon des champs comme `priority`, `status` ou `confidence`.
+- Construire des interfaces qui affichent les résultats en cartes, tableaux ou tableaux de bord sans mise en forme manuelle.
+- Elles facilitent aussi le débogage des prompts. Si la structure est cassée, vous savez que le problème vient du prompt ou du schéma, et non d\'une vague question de « qualité ».
+- Mode JSON, appel de fonction ou prompt avec schéma
+- **Quatre méthodes permettent d\'obtenir une sortie structurée d\'un LLM, et elles ne garantissent pas la même chose :**
+- **Sortie contrainte par schéma** : l\'API ou le moteur limite la réponse à votre JSON Schema. Pour : l\'extraction et les pipelines en production.
+- **Mode JSON** : le modèle renvoie un JSON valide, sans contrôle des noms ni des types de champs. Pour : les données simples.
+- **Appel de fonction** : le modèle choisit une fonction et fournit les arguments en JSON. Pour : les outils et agents. Nécessite des schémas de fonction.
+- **Prompt avec schéma** : instructions et exemples seulement. Pour : des formats sur mesure et les modèles sans réglage de schéma. Rien ne l\'impose.
+- Exemple : texte libre ou JSON structuré
+- **La différence apparaît clairement en comparant un prompt en texte libre et un prompt JSON structuré pour la même tâche.** Ici, nous classons et résumons un e-mail client.
+- « Lis cet e-mail client et résume ce qu\'il veut. »
+- « Tu es un assistant du support client. Lis l\'e-mail ci-dessous et extrais les informations clés dans un objet JSON. Exigences : produis uniquement du JSON valide, avec clés et chaînes entre guillemets doubles. N\'ajoute aucun texte hors du JSON. Si une valeur manque, utilise une chaîne vide. Schém
+- La « bonne » version définit le schéma, les valeurs autorisées et l\'exigence du JSON seul, ce qui rend la sortie simple à analyser et à réutiliser.
+- Bonnes pratiques pour la sortie structurée et le mode JSON
+- **Pour obtenir des sorties fiables, vos prompts doivent être explicites, cohérents et stricts.** Quelques pratiques aident beaucoup :
+- Montrez le schéma exact attendu, avec les valeurs autorisées des énumérations.
+- Indiquez clairement que rien d\'autre que le JSON (ou la structure) ne doit être renvoyé.
+- Utilisez des noms de clés courts et sans ambiguïté (par exemple `issue_type`, `urgency`, `summary`).
+- Ajoutez des exemples de sorties valides quand la tâche est complexe ou sensible.
+- Pour les structures imbriquées, construisez-les étape par étape et testez avec des entrées réelles.
+- Utilisez des cadres axés sur la spécification comme [SPECS](/fr/prompt-engineering/specs-framework) ou RTF avec des [contraintes](/fr/prompt-engineering/constrained-prompting) de format pour inscrire le schéma dans le prompt.
+- Si des problèmes de format persistent, ajoutez une consigne simple : « En cas de doute, laisse le champ vide plutôt que de deviner. » La sortie structurée fonctionne bien avec le [RAG (génération augmentée par récupération)](/fr/prompt-engineering/rag-explained) pour vérifier les données extraites. 
+- Prise en charge de la sortie structurée par API et moteur
+- **La plupart des grandes API et des moteurs locaux acceptent un JSON Schema, mais avec des champs différents et des contrôles différents.** Les informations viennent de la documentation des fournisseurs ; PromptQuorum n\'a pas mesuré de taux de conformité.
+- text.format / response_format: json_schema
+- Toutes les clés required ; additionalProperties false
+- output_config.format: json_schema
+- response_format: mime_type + schema
+- Prend en charge un sous-ensemble de JSON Schema
+- JSON mode / custom structured outputs
+- En mode JSON, demandez aussi du JSON dans le prompt
+- response_format: json_object, json_schema, grammar
+- Une réponse tronquée peut être un JSON invalide
+- response_format: json_schema
+- La 1re requête avec un nouveau schéma est plus lente
+- response_format / text.format: json_schema
+- Prise en charge variable selon le point d\'accès
+- format: "json" / JSON schema
+- Ollama Cloud : pas de sortie structurée
+- response_format / structured_outputs
+- Les anciens champs guided_* ont été retirés
+- json_schema / response_format
+- Le schéma n\'est pas ajouté au prompt
+- response_format: json_schema
+- Le serveur local doit être lancé
+- Règles de schéma qui font échouer les requêtes
+- **Un schéma accepté par une API peut être refusé ou en partie ignoré par une autre. Vérifiez ces règles avant la mise en production.**
+- **Mode strict d\'OpenAI** : listez toutes les propriétés dans `required`, mettez `additionalProperties: false` et rendez nullables les champs facultatifs. La racine doit être un objet.
+- **Claude** : les schémas récursifs ne sont pas pris en charge, et les requêtes directes n\'imposent pas `minimum` ou `maxLength`.
+- **Gemini** : `minLength`, `maxLength` ou `uniqueItems` sont ignorés, et les schémas très complexes renvoient une erreur 400.
+- **Troncature et refus** : vérifiez la raison d\'arrêt avant l\'analyse ; un JSON coupé à la limite de tokens peut être invalide.
+- **Valeurs** : un schéma fixe la forme, pas la vérité. Un champ bien typé peut être faux.
+- **llama.cpp** : le schéma n\'est pas ajouté au prompt ; décrivez aussi les champs dans vos instructions.
+- **La sortie structurée aide les secteurs réglementés, car des champs homogènes sont plus faciles à journaliser et à contrôler. Elle ne rend pas à elle seule un système conforme.** Les questions varient selon la région :
+- **UE (RGPD, AI Act)** : un schéma peut signaler les champs contenant des données personnelles, ce qui aide au registre, aux demandes d\'effacement et à l\'analyse d\'impact. La CNIL publie des recommandations sur l\'IA à consulter.
+- **Japon (lignes directrices IA du METI, APPI)** : un schéma documenté aide à décrire les données extraites et leur finalité.
+- **Chine (règles de la CAC, loi sur la sécurité des données)** : des champs étiquetés peuvent appuyer le classement interne. Vérifiez les règles en vigueur avec un spécialiste.
+- **Évitez ces erreurs courantes avec la sortie structurée et le mode JSON :**
+- **Schémas ambigus** : demander d\'« extraire les points clés » sans schéma donne des résultats incohérents. Précisez noms, types et contraintes des champs.
+- **Manque d\'exemples** : la seule description du schéma laisse place à l\'interprétation. Montrez 1 à 3 sorties valides, surtout sans schéma imposé.
+- **Pas de validation** : supposer que le modèle renvoie toujours un JSON valide provoque des erreurs en production. Validez et gérez les échecs.
+- **Cas limites ignorés** : les champs absents, ambigus ou hors plage doivent avoir un comportement de repli (null, chaîne vide ou valeur par défaut).
+- **Tests sur des entrées faciles uniquement** : les données réelles sont désordonnées. Testez e-mails incomplets, caractères spéciaux, langues mélangées et textes très longs.
+- Quand utiliser le mode JSON ou une alternative
+- **Utilisez la sortie structurée quand le code dépend de la réponse.** Schéma imposé pour des champs stricts, mode JSON quand tout JSON valide suffit, texte libre pour la création.
+- **✓ Utilisez un schéma ou le mode JSON** : pipelines d\'automatisation, intégration d\'API, extraction, classification et systèmes en production qui valident les réponses.
+- **✗ Évitez le mode JSON** : écriture créative, raisonnement ouvert, brainstorming, dissertations, génération de code, questions philosophiques, récits.
+- **Alternative : l\'appel de fonction** quand il faut intégrer des outils et des workflows agentiques.
+- **Alternative : le prompt avec schéma** quand vous avez besoin de souplesse, travaillez avec des modèles open source ou n\'exigez pas de garantie côté API.
+- Quand utiliser la sortie structurée ?
+- **La sortie structurée est utile dans trois grands cas, quand il vous faut des résultats lisibles par une machine :**
+- **API et intégrations** : injectez la sortie du LLM dans des bases de données, CRM ou tableaux de bord. Une structure fixe réduit les erreurs d\'analyse et le nettoyage manuel.
+- **Automatisation et workflows** : déclenchez des actions selon des champs comme la priorité ou la catégorie. Un schéma rend ces champs prévisibles pour la logique conditionnelle.
+- **Pipelines de données** : traitez des documents, e-mails ou journaux en lot. Exemple : extraire les métadonnées de 10 000 articles dans une base consultable.
+- **Utilisez la sortie contrainte par schéma quand votre API ou votre moteur la propose (par exemple OpenAI, Claude, Gemini, Ollama, vLLM ou llama.cpp).** Le mode JSON seul ne vérifie pas vos champs. Exemple : extraire des fiches produit avec les clés name, price, description, rating.
+- **Définissez explicitement votre schéma JSON, avec noms de champs, types et contraintes.** Exemple : { "name": string, "price": number (≥ 0), "in_stock": boolean, "tags": array of strings }.
+- **Fournissez un exemple de la structure JSON exacte attendue.** Exemple : { "issue": "memory leak", "severity": "critical", "suggested_fix": "...", "code_snippet": "..." }. Un exemple est souvent plus parlant qu\'une description.
+- **Pour les structures imbriquées (objets dans des tableaux), explicitez la hiérarchie.** Fournissez un exemple JSON complet ; voir ci-dessous.
+- **Validez la sortie JSON avant de l\'utiliser en aval.** Vérifiez (1) la syntaxe, (2) les champs obligatoires, (3) les types de données, et gérez les erreurs d\'analyse.
+- **Voici un exemple JSON complet avec des tableaux imbriqués, montrant la hiérarchie attendue :**
+- [Constrained Prompting](/fr/prompt-engineering/constrained-prompting) — imposer des formats de sortie et des budgets de tokens.
+- [Cadre SPECS](/fr/prompt-engineering/specs-framework) — des prompts axés sur la spécification.
+- [Le RAG expliqué](/fr/prompt-engineering/rag-explained) — combiner extraction structurée et recherche de données.
+- [Chain of Thought](/fr/prompt-engineering/chain-of-thought-prompting) — raisonner étape par étape avant la sortie structurée.
+- [Modèles de prompts](/fr/prompt-engineering/prompt-documentation-templates) — des patrons réutilisables.
+- [Zero-shot ou few-shot](/fr/prompt-engineering/zero-shot-vs-few-shot) — quand les exemples améliorent la conformité JSON.
+- **Approfondissez avec ces sujets de prompt engineering :**
+- Quelle est la différence entre la sortie structurée et le mode JSON ?
+- La sortie structurée désigne le fait de renvoyer des données dans un format fixe (listes, tableaux, paires clé-valeur ou JSON). Le mode JSON demande seulement un JSON valide. La sortie contrainte par schéma va plus loin et impose vos noms et types de champs.
+- Tous les LLM prennent-ils en charge le mode JSON ?
+- Non, et le type de prise en charge varie. OpenAI, Anthropic Claude et Google Gemini proposent une sortie contrainte par schéma sur les modèles compatibles. Pour les autres, consultez la documentation, utilisez un moteur local qui contraint la sortie ou demandez le format dans le prompt puis validez.
+- Comment imposer une réponse JSON uniquement sans mode JSON natif ?
+- Demandez explicitement un JSON valide uniquement, fournissez un schéma détaillé et des exemples, et interdisez tout texte hors du JSON. Validez ensuite, car rien ne garantit le format.
+- Que se passe-t-il si le modèle renvoie un JSON invalide ?
+- Analysez la réponse et, en cas d\'échec, vérifiez si elle a été tronquée ou refusée. Relancez avec une limite de tokens plus haute ou un prompt plus clair, ou envoyez le cas en revue manuelle.
+- Puis-je utiliser la sortie structurée pour des documents complexes ?
+- Oui. Découpez la tâche : extrayez d\'abord les champs clés, validez, puis transformez. Traiter les longs documents par morceaux améliore souvent la fiabilité.
+- Comment gérer des données manquantes ou ambiguës ?
+- Définissez le repli dans le schéma : chaîne vide, null ou un marqueur comme « unknown ». Ajoutez la consigne : en cas d\'ambiguïté ou d\'absence, renvoie null au lieu de deviner.
+- Le mode JSON est-il concerné par la conformité (RGPD, CCPA) ?
+- Le mode JSON est neutre en lui-même. La sortie structurée peut aider à tracer les données extraites et journalisées, mais elle ne rend pas le traitement conforme.
+- Comment tester des prompts en mode JSON ?
+- Testez des entrées variées : cas limites, données ambiguës et exemples réels. Vérifiez la validité du JSON, le schéma, les types et les valeurs. Fixez votre propre seuil avant la production.
+- Puis-je réutiliser un schéma avec différents modèles ?
+- Oui, avec prudence. Définissez le schéma une fois et testez-le sur chaque modèle ; les modèles anciens ou petits peuvent demander des ajustements. Documentez les différences.
+- Quel est le coût en performance du mode JSON ?
+- La première requête avec un nouveau schéma peut être plus lente. Anthropic met la grammaire compilée en cache pendant 24 heures après la dernière utilisation, et Perplexity annonce en général 10 à 30 secondes avant le premier token. PromptQuorum ne l\'a pas mesuré.
+- Un prompt en JSON est-il meilleur qu\'un prompt en texte normal ?
+- Pas pour toutes les tâches. Un schéma aide quand un programme lit la réponse : extraction, classification, routage. Pour expliquer, rédiger ou chercher des idées, le texte normal convient souvent mieux. Écrire le prompt en JSON n\'impose pas le format de sortie.
+- Quels fournisseurs d\'inférence prennent en charge la sortie structurée avec des modèles open source ?
+- Fireworks AI accepte le mode JSON, JSON Schema et des grammaires. OpenRouter ne prend en charge JSON Schema que sur certains points d\'accès. L\'Agent API de Perplexity accepte un JSON Schema dans response_format. Pour l\'IA locale, Ollama, vLLM, llama.cpp et LM Studio acceptent un schéma.
+- Comment empêcher un LLM d\'inventer des valeurs quand des données manquent ?
+- Autorisez null pour le champ et écrivez dans le prompt : renvoie null si le texte n\'indique pas la valeur. Vérifiez les valeurs importantes à la source, car une réponse conforme au schéma peut être inventée.
+- [Structured Outputs d\'OpenAI](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Sorties structurées de Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Sortie structurée de Gemini](https://aistudio.google.com/docs/structured-output)
+- [Sortie structurée de Mistral](https://docs.mistral.ai/capabilities/structured_output)
+- [Sortie structurée de Fireworks](https://docs.fireworks.ai/structured-responses/structured-response-formatting)
+- [Contrôle de sortie de l\'Agent API de Perplexity](https://docs.perplexity.ai/docs/agent-api/output-control)
+- [Structured Outputs d\'OpenRouter](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Sorties structurées d\'Ollama](https://docs.ollama.com/capabilities/structured-outputs)
+- [Sorties structurées de vLLM](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [Grammaires de llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md)
+- [Sortie structurée de LM Studio](https://lmstudio.ai/docs/developer/openai-compat/structured-output)
+- [Spécification JSON Schema](https://json-schema.org/specification)
+- 構造化出力とは、言語モデルに決まった形、多くはスキーマに沿ったJSONで回答させ、手作業の整形なしにソフトウェアが読めるようにすることです。OpenAI（Structured Outputs）、Anthropic Claude（output_config.format）、Google Gemini（スキーマ付きのresponse_format）は回答をスキーマに制約できます。JSONモード単体は有効なJSONを求めるだけなので、スキーマ設計とコード側の検証は引き続き重要です。
+- 構造化出力・JSONモード・関数呼び出しの使い分け。APIと実行環境ごとの対応状況、例、スキーマ設計を解説します。
+- **信頼性の向上**：スキーマによりフィールド名と型が固定され、手作業の整形が減ります。
+- **自動化**：優先度、カテゴリ、緊急度などの抽出フィールドで条件分岐できます。
+- **API連携**：検証済みの出力は整形し直さずにデータベースやCRMに渡せます。
+- **JSONモードはスキーマ強制ではありません**：パース可能なJSONを目指すもので、フィールドまで守らせるにはスキーマ制約出力が必要です。
+- **決定的なタスク向き**：API、自動化、データパイプライン。創作には自由文が適します。
+- **必ず検証**：途中で切れた回答や拒否で形式が崩れることがあり、構造が正しくても値が誤る場合があります。
+- **提供元ごとにテスト**：対応するスキーマのキーワードはAPIやローカル環境で異なります。
+- **JSONモードは構造化出力のより厳密な形で、モデルに有効なJSONだけを返すよう指示または設定します。** 対象は構文であり、フィールド名や型ではありません。それには、Structured Outputsと呼ばれることの多いスキーマ制約出力が必要です。
+- **LLMから構造化出力を得る方法は4つあり、保証する内容が異なります。**
+- **スキーマ制約出力**：APIや実行環境が回答をJSON Schemaに制限します。向いている用途：本番の抽出やパイプライン。
+- **JSONモード**：有効なJSONを返しますが、フィールド名や型は確認されません。向いている用途：単純なデータ。
+- **関数呼び出し**：モデルが関数を選び、引数をJSONで渡します。向いている用途：ツール利用やエージェント。関数スキーマが必要です。
+- **スキーマプロンプティング**：指示と例だけの方法です。独自形式やスキーマ設定のないモデル向けで、形式は強制されません。
+- **信頼性の高い構造化出力を取得するには、プロンプトで明示的、一貫性があり、厳密である必要があります。** 抽出データを社外インフラに出せない場合、同じ JSON モードのパターンはオンプレミスのベクトルストアでもそのまま機能します。デプロイテンプレートは、[業務データのためのローカル RAG](/ja/power-local-llm/local-rag-for-private-business-data)を参照してください。
+- それでも書式の問題が残る場合は、「確信が持てないときは推測せず、フィールドを空文字列のままにしてください」といった簡単な指示を追加できます。構造化出力は、抽出したデータのファクトチェックのために[RAG（検索拡張生成）](/ja/prompt-engineering/rag-explained)と組み合わせると最も効果的です。抽出したデータをプライベートなインフラ内に留める必要がある場合、同じJSONモードのパターンをオンプレミスのベクトルストアに接続できます。デプロイテンプレートについては[業務データ向けのローカルRAG](/ja/power-local-llm/local-rag-for-
+- **主要なAPIとローカル実行環境の多くはJSON Schemaを受け付けますが、指定するフィールドと強制する範囲が異なります。** 内容は各社の公式ドキュメントに基づきます。PromptQuorumは準拠率を測定していません。
+- text.format / response_format: json_schema
+- 全キーをrequired、additionalPropertiesはfalse
+- output_config.format: json_schema
+- response_format: mime_type + schema
+- JSON mode / custom structured outputs
+- response_format: json_object, json_schema, grammar
+- response_format: json_schema
+- response_format / text.format: json_schema
+- format: "json" / JSON schema
+- response_format / structured_outputs
+- json_schema / response_format
+- response_format: json_schema
+- **あるAPIで通るスキーマが、別のAPIでは拒否されたり一部無視されたりします。公開前に次の点を確認してください。**
+- **OpenAIのstrictモード**：すべてのプロパティを`required`に入れ、`additionalProperties: false`を指定し、任意項目はnull許容にします。ルートはオブジェクトです。
+- **Claude**：再帰スキーマは非対応で、生のAPIリクエストでは`minimum`や`maxLength`などは強制されません。
+- **Gemini**：`minLength`、`maxLength`、`uniqueItems`などは無視され、複雑すぎるスキーマは400エラーになります。
+- **打ち切りと拒否**：パース前に終了理由を確認してください。トークン上限で切れたJSONは無効になり得ます。
+- **値**：スキーマが決めるのは形であり、正しさではありません。型が合っていても誤りはあります。
+- **llama.cpp**：スキーマはプロンプトに追加されないため、指示文にもフィールドを書いてください。
+- **構造化出力は項目が揃うため記録や確認がしやすく、規制業種で役立ちます。ただし、それだけで法令に適合するわけではありません。** 論点は地域で異なります。
+- **日本（METIのAIガイドライン、個人情報保護法）**：文書化したスキーマは、何のためにどのデータを抽出するかの説明に役立ちます。
+- **EU（GDPR、AI法）**：個人データを含む項目をスキーマで示せば、記録、削除請求、影響評価の助けになります。
+- **中国（CAC規則、データ安全法）**：ラベル付きの項目は社内のデータ分類に役立ちます。最新の規則は専門家に確認してください。
+- **例の不足**：スキーマの説明だけでは解釈の余地が残ります。特にスキーマ強制がない場合は、正しい出力例を1〜3件示してください。
+- **コードが回答に依存する場合は構造化出力を使います。** 厳密なフィールドにはスキーマ強制、有効なJSONで足りる場合はJSONモード、創作には自由文を選びます。
+- **✓ スキーマまたはJSONモードを使う**：自動化パイプライン、API連携、データ抽出、分類、回答を検証する本番システム。
+- **APIと連携**：LLMの出力をデータベース、CRM、ダッシュボードへ渡します。固定した構造はパースエラーと手作業を減らします。
+- **自動化とワークフロー**：優先度、緊急度、カテゴリなどのフィールドで処理を起動します。スキーマがあれば条件分岐で扱う項目が予測しやすくなります。
+- **APIや実行環境が対応していれば、スキーマ制約出力を使います（例：OpenAI、Claude、Gemini、Ollama、vLLM、llama.cpp）。** JSONモードだけではフィールドは確認されません。例：name、price、description、ratingのキーで商品情報を抽出します。
+- 構造化出力は、リスト、表、キーと値の組、JSONなど決まった形式でデータを返す考え方全般です。JSONモードは有効なJSONだけを求めます。スキーマ制約出力はさらに、フィールド名と型まで守らせます。
+- いいえ。対応の種類もさまざまです。OpenAI、Anthropic Claude、Google Geminiは対応モデルでスキーマ制約出力を提供しています。その他のモデルはドキュメントを確認し、出力を制約できるローカル環境を使うか、プロンプトで形式を指示して検証してください。
+- プロンプトで「有効なJSONのみを出力」と明記し、詳しいスキーマと例を示し、JSON以外の文章を含めないよう指示します。形式は強制されないため、結果は必ず検証してください。
+- パースに失敗したら、回答が途中で切れたか拒否されたかを確認します。トークン上限を上げるかプロンプトを明確にして再試行するか、手動確認に回します。
+- はい。タスクを分割し、まず主要な項目を抽出して検証し、必要に応じて下流システム向けに変換します。大きな文書は分割して処理すると安定しやすくなります。
+- スキーマで代替の動作を定義します（空文字列、null、「unknown」などの目印）。「値が曖昧または欠けている場合は推測せずnullを使う」と指示してください。
+- JSONモード自体は中立です。構造化出力は抽出・記録したデータの把握に役立ちますが、処理が法令に適合することを保証しません。
+- 境界的なケース、曖昧なデータ、実例など多様な入力で試します。JSONの有効性、スキーマ、型、値そのものを確認し、本番前に合格基準を自分で決めてください。
+- はい、ただし注意が必要です。スキーマを一度定義して各モデルでテストします。古いモデルや小さいモデルではプロンプトの調整が必要な場合があります。違いは記録してください。
+- 新しいスキーマを使う初回リクエストは遅くなる場合があります。Anthropicはコンパイルした文法を最後の利用から24時間キャッシュし、Perplexityは最初のトークンまで通常10〜30秒の遅延があるとしています。PromptQuorumは測定していません。
+- JSONプロンプトは通常のテキストプロンプトより優れていますか？
+- どんな作業でもとは限りません。抽出、分類、振り分けのようにプログラムが回答を読む場合はスキーマが役立ちます。説明、下書き、アイデア出しは通常の文章の方が向いています。プロンプトをJSONで書いても出力形式は強制されません。
+- オープンソースモデルで構造化出力に対応する推論サービスはどれですか？
+- Fireworks AIはJSONモード、JSON Schema、文法制約に対応します。OpenRouterは一部のエンドポイントでのみJSON Schemaに対応します。PerplexityのAgent APIはresponse_formatでJSON Schemaを受け付けます。ローカルAIではOllama、vLLM、llama.cpp、LM Studioがスキーマに対応します。
+- データがないときにLLMが値を作り出すのを防ぐには？
+- その項目でnullを許可し、本文に値がなければnullを返すようプロンプトに書きます。スキーマに合う回答でも作り話の可能性があるため、重要な値は原文と照合してください。
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Claudeの構造化出力](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Geminiの構造化出力](https://aistudio.google.com/docs/structured-output)
+- [Mistralの構造化出力](https://docs.mistral.ai/capabilities/structured_output)
+- [Fireworksの構造化出力](https://docs.fireworks.ai/structured-responses/structured-response-formatting)
+- [Perplexity Agent APIの出力制御](https://docs.perplexity.ai/docs/agent-api/output-control)
+- [OpenRouterの構造化出力](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Ollamaの構造化出力](https://docs.ollama.com/capabilities/structured-outputs)
+- [vLLMの構造化出力](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [llama.cppの文法制約](https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md)
+- [LM Studioの構造化出力](https://lmstudio.ai/docs/developer/openai-compat/structured-output)
+- [JSON Schema仕様](https://json-schema.org/specification)
+- 구조화된 출력은 언어 모델이 정해진 형태, 보통 스키마를 따르는 JSON으로 답해 소프트웨어가 수작업 정리 없이 읽게 하는 것입니다. OpenAI(Structured Outputs), Anthropic Claude(output_config.format), Google Gemini(스키마를 지정한 response_format)는 답변을 스키마에 맞게 제한할 수 있습니다. JSON 모드만으로는 유효한 JSON을 요청할 뿐이므로 스키마 설계와 코드 검증은 여전히 중요합니다.
+- 구조화된 출력, JSON 모드, 함수 호출은 언제 쓸까? API와 런타임별 지원, 예시, 스키마 설계를 정리했습니다.
+- **신뢰성 향상**: 스키마가 필드 이름과 타입을 고정해 수작업 정리를 줄입니다.
+- **자동화**: 우선순위, 범주, 긴급도 같은 추출 필드로 조건 분기를 할 수 있습니다.
+- **API 연동**: 검증된 출력은 재가공 없이 데이터베이스, CRM, 업무 시스템에 전달됩니다.
+- **JSON 모드는 스키마 강제가 아닙니다**: 파싱 가능한 JSON이 목표이며, 필드까지 지키려면 스키마 제약 출력이 필요합니다.
+- **결정적 작업에 적합**: API, 자동화, 데이터 파이프라인. 창작에는 일반 텍스트가 낫습니다.
+- **항상 검증**: 잘린 답변이나 거절은 형식을 깨뜨릴 수 있고, 구조가 맞아도 값이 틀릴 수 있습니다.
+- **제공업체별 테스트**: 지원하는 스키마 키워드는 API와 로컬 런타임마다 다릅니다.
+- **JSON 모드는 모델이 유효한 JSON만 반환하도록 지시하거나 설정하는, 더 엄격한 구조화된 출력입니다.** 대상은 문법이며 필드 이름이나 타입이 아닙니다. 이를 위해서는 흔히 Structured Outputs라고 부르는 스키마 제약 출력이 필요합니다.
+- **LLM에서 구조화된 출력을 얻는 방법은 네 가지이며, 보장하는 범위가 다릅니다.**
+- **스키마 제약 출력**: API나 런타임이 답변을 JSON Schema로 제한합니다. 적합한 용도: 운영 환경의 추출과 파이프라인.
+- **JSON 모드**: 유효한 JSON을 반환하지만 필드 이름과 타입은 확인하지 않습니다. 적합한 용도: 단순한 데이터.
+- **함수 호출**: 모델이 함수를 고르고 인수를 JSON으로 전달합니다. 적합한 용도: 도구 사용과 에이전트. 함수 스키마가 필요합니다.
+- **스키마 프롬프팅**: 지시와 예시만 사용합니다. 맞춤 형식이나 스키마 설정이 없는 모델에 적합하며 강제력은 없습니다.
+- **주요 API와 로컬 런타임 대부분은 JSON Schema를 받지만, 요청 필드와 강제 범위가 서로 다릅니다.** 내용은 각 업체 문서를 기준으로 하며, PromptQuorum은 준수율을 측정하지 않았습니다.
+- text.format / response_format: json_schema
+- 모든 키 required, additionalProperties false
+- output_config.format: json_schema
+- response_format: mime_type + schema
+- JSON mode / custom structured outputs
+- response_format: json_object, json_schema, grammar
+- response_format: json_schema
+- response_format / text.format: json_schema
+- format: "json" / JSON schema
+- Ollama Cloud는 구조화된 출력 미지원
+- response_format / structured_outputs
+- json_schema / response_format
+- response_format: json_schema
+- **한 API에서 통과하는 스키마가 다른 API에서는 거부되거나 일부 무시될 수 있으므로 배포 전에 확인하십시오.**
+- **OpenAI strict 모드**: 모든 속성을 `required`에 넣고 `additionalProperties: false`를 지정하며 선택 필드는 null 허용으로 정의합니다. 루트는 객체여야 합니다.
+- **Claude**: 재귀 스키마를 지원하지 않으며, 직접 API 요청에서는 `minimum`, `maxLength` 같은 키워드를 강제하지 않습니다.
+- **Gemini**: `minLength`, `maxLength`, `uniqueItems` 같은 키워드는 무시되고, 지나치게 복잡한 스키마는 400 오류를 반환합니다.
+- **잘림과 거절**: 파싱 전에 종료 이유를 확인하십시오. 토큰 한도에서 잘린 JSON은 유효하지 않을 수 있습니다.
+- **값**: 스키마는 형태를 정할 뿐 정확성을 보장하지 않습니다. 타입이 맞아도 틀릴 수 있습니다.
+- **llama.cpp**: 스키마가 프롬프트에 추가되지 않으므로 지시문에도 필드를 설명하십시오.
+- **구조화된 출력은 필드가 일정해 기록과 검토가 쉬워 규제 산업에 도움이 됩니다. 다만 그것만으로 시스템이 법을 준수하게 되지는 않습니다.** 지역별 쟁점은 다음과 같습니다.
+- **EU(GDPR, AI Act)**: 스키마에서 개인정보 필드를 표시하면 처리 기록, 삭제 요청, 영향 평가에 도움이 됩니다.
+- **일본(METI AI 가이드라인, APPI)**: 문서화된 스키마는 어떤 데이터를 왜 추출하는지 설명하는 데 도움이 됩니다.
+- **중국(CAC 규정, 데이터보안법)**: 라벨이 있는 필드는 내부 데이터 분류를 지원할 수 있습니다. 최신 규정은 전문가에게 확인하십시오.
+- **예시 부족**: 스키마 설명만으로는 해석의 여지가 남습니다. 특히 스키마 강제가 없다면 올바른 출력 예시를 1~3개 보여 주십시오.
+- **코드가 답변에 의존할 때 구조화된 출력을 사용하십시오.** 엄격한 필드에는 스키마 강제를, 유효한 JSON이면 충분할 때는 JSON 모드를, 창작에는 일반 텍스트를 선택합니다.
+- **✓ 스키마 또는 JSON 모드 사용**: 자동화 파이프라인, API 연동, 데이터 추출, 분류, 답변을 검증하는 운영 시스템.
+- **API 및 통합**: LLM 출력을 데이터베이스, CRM, 대시보드로 전달합니다. 고정된 구조는 파싱 오류와 수작업 정리를 줄입니다.
+- **자동화 및 워크플로**: 우선순위, 긴급도, 범주 같은 필드로 작업을 실행합니다. 스키마가 있으면 조건 분기에서 필드를 예측하기 쉽습니다.
+- **API나 런타임이 지원하면 스키마 제약 출력을 사용하십시오(예: OpenAI, Claude, Gemini, Ollama, vLLM, llama.cpp).** JSON 모드만으로는 필드가 확인되지 않습니다. 예: name, price, description, rating 키로 제품 정보를 추출합니다.
+- 구조화된 출력은 목록, 표, 키-값 쌍, JSON처럼 정해진 형식으로 데이터를 반환하는 넓은 개념입니다. JSON 모드는 유효한 JSON만 요청합니다. 스키마 제약 출력은 한 걸음 더 나아가 필드 이름과 타입까지 맞춥니다.
+- 아닙니다. 지원 방식도 다릅니다. OpenAI, Anthropic Claude, Google Gemini는 지원 모델에서 스키마 제약 출력을 제공합니다. 다른 모델은 문서를 확인하거나, 출력을 제한하는 로컬 런타임을 쓰거나, 프롬프트로 형식을 요청한 뒤 검증하십시오.
+- 프롬프트 엔지니어링을 사용하십시오: (1) "유효한 JSON만 출력"을 명시적으로 선언, (2) 상세한 스키마와 예시 제공, (3) "JSON 외부에 텍스트를 포함하지 마십시오"와 같은 지시사항 추가. 아무것도 형식을 강제하지 않으므로 결과를 검증하십시오.
+- 파싱하고 실패하면 답변이 잘렸거나 거절되었는지 확인합니다. 토큰 한도를 높이거나 프롬프트를 명확히 해 다시 시도하고, 아니면 수동 검토로 넘기십시오.
+- 예. 복잡한 작업을 단계로 나누십시오: 먼저 핵심 필드를 추출한 다음 검증하고 선택적으로 다운스트림 시스템으로 변환하십시오. 대용량 문서를 청크로 나누고 별도로 처리하면 신뢰성이 향상되는 경우가 많습니다.
+- JSON 모드 자체는 중립적입니다. 구조화된 출력은 어떤 데이터를 추출하고 기록했는지 파악하는 데 도움이 되지만, 처리의 법 준수를 보장하지는 않습니다.
+- 경계 사례, 모호한 데이터, 실제 예시 등 다양한 입력으로 테스트하십시오. 유효한 JSON, 스키마, 타입, 값 자체를 확인하고 운영 전에 합격 기준을 직접 정하십시오.
+- 새 스키마를 쓰는 첫 요청은 더 느릴 수 있습니다. Anthropic은 컴파일한 문법을 마지막 사용 후 24시간 캐시하고, Perplexity는 첫 토큰까지 보통 10~30초 지연된다고 안내합니다. PromptQuorum은 측정하지 않았습니다.
+- JSON 프롬프트가 일반 텍스트 프롬프트보다 낫습니까?
+- 모든 작업에서 그렇지는 않습니다. 추출, 분류, 라우팅처럼 프로그램이 답변을 읽을 때는 스키마가 유용합니다. 설명, 초안 작성, 아이디어 구상에는 보통 일반 텍스트가 낫습니다. 프롬프트를 JSON으로 작성해도 출력 형식이 강제되지는 않습니다.
+- 오픈 소스 모델의 구조화된 출력을 지원하는 추론 서비스는 무엇입니까?
+- Fireworks AI는 JSON 모드, JSON Schema, 문법 제약을 지원합니다. OpenRouter는 일부 엔드포인트에서만 JSON Schema를 지원합니다. Perplexity Agent API는 response_format으로 JSON Schema를 받습니다. 로컬 AI에서는 Ollama, vLLM, llama.cpp, LM Studio가 스키마를 받습니다.
+- 데이터가 없을 때 LLM이 값을 지어내지 않게 하려면 어떻게 합니까?
+- 해당 필드에 null을 허용하고, 본문에 값이 없으면 null을 반환하라고 프롬프트에 적으십시오. 스키마에 맞는 답변도 지어낸 것일 수 있으므로 중요한 값은 원문과 대조하십시오.
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Claude 구조화된 출력](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Gemini 구조화된 출력](https://aistudio.google.com/docs/structured-output)
+- [Mistral 구조화된 출력](https://docs.mistral.ai/capabilities/structured_output)
+- [Fireworks 구조화된 출력](https://docs.fireworks.ai/structured-responses/structured-response-formatting)
+- [Perplexity Agent API 출력 제어](https://docs.perplexity.ai/docs/agent-api/output-control)
+- [OpenRouter 구조화된 출력](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Ollama 구조화된 출력](https://docs.ollama.com/capabilities/structured-outputs)
+- [vLLM 구조화된 출력](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [llama.cpp 문법 제약](https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md)
+- [LM Studio 구조화된 출력](https://lmstudio.ai/docs/developer/openai-compat/structured-output)
+- [JSON Schema 사양](https://json-schema.org/specification)
+- 结构化输出是让语言模型按固定格式回答（通常是符合模式的JSON），软件无需手工清理即可读取。OpenAI（Structured Outputs）、Anthropic Claude（output_config.format）和Google Gemini（带模式的response_format）都能按模式约束回答。单独的JSON模式只要求有效JSON，因此模式设计和代码端校验仍然重要。
+- 结构化输出、JSON模式与函数调用如何选择：按API和运行环境比较支持情况，附示例与模式设计要点。
+- **提高可靠性**：模式固定了字段名和类型，减少手工清理。
+- **支持自动化**：优先级、类别、紧急程度等字段可驱动条件逻辑。
+- **便于对接API**：通过校验的输出可直接写入数据库、CRM和业务系统。
+- **JSON模式不等于模式约束**：它只追求可解析的JSON；要保证字段需使用模式约束输出。
+- **适合确定性任务**：API、自动化和数据管道。创作类工作用自由文本。
+- **务必校验**：回答被截断或拒答会破坏格式，结构正确的内容也可能值错误。
+- **逐个供应商测试**：支持的模式关键字在各API和本地环境中不同。
+- **JSON模式是结构化输出的更严格形式：指示或配置模型只返回有效JSON。** 它针对语法，而不是你的字段名或类型；后者需要模式约束输出，常称为Structured Outputs。
+- **从LLM获得结构化输出有四种方法，各自保证的内容不同：**
+- **模式约束输出**：API或运行环境把回答限制在你的JSON Schema内。适合：生产环境的提取和管道。
+- **JSON模式**：返回有效JSON，但不检查字段名和类型。适合：简单数据。
+- **函数调用**：模型选择函数并以JSON给出参数。适合：工具调用和智能体。需要函数模式。
+- **模式提示**：只靠指令和示例。适合：自定义格式和没有模式设置的模型。格式没有强制保证。
+- **要获得可靠的结构化输出，您在提示词中需要明确、一致和严格。** 当抽取的数据不能离开自有基础设施时，同样的 JSON 模式做法也可以直接对接本地向量存储——要查看部署模板，请参阅[面向企业数据的本地 RAG](/zh/power-local-llm/local-rag-for-private-business-data)。
+- 如果仍然出现格式问题，可以加一条简单的指令，例如"如果不确定，请把该字段留为空字符串，不要猜测。"结构化输出与[RAG（检索增强生成）](/zh/prompt-engineering/rag-explained)结合使用效果最好，可用于核查抽取出的数据。当抽取的数据必须留在自有基础设施内时，同样的JSON模式可以直接对接本地部署的向量存储——部署模板请参阅[面向企业数据的本地RAG](/zh/power-local-llm/local-rag-for-private-business-data)。
+- **主要API和本地运行环境大多接受JSON Schema，但请求字段和强制范围各不相同。** 内容来自各厂商文档；PromptQuorum未测试合规率。
+- text.format / response_format: json_schema
+- 所有键须required；additionalProperties为false
+- output_config.format: json_schema
+- response_format: mime_type + schema
+- JSON mode / custom structured outputs
+- response_format: json_object, json_schema, grammar
+- response_format: json_schema
+- response_format / text.format: json_schema
+- format: "json" / JSON schema
+- response_format / structured_outputs
+- json_schema / response_format
+- response_format: json_schema
+- **一个API接受的模式，在另一个API上可能被拒绝或部分忽略，上线前请核对以下规则。**
+- **OpenAI严格模式**：所有属性列入`required`，设置`additionalProperties: false`，可选字段设为可空。根节点必须是对象。
+- **Claude**：不支持递归模式，直接请求不会强制`minimum`或`maxLength`等关键字。
+- **Gemini**：`minLength`、`maxLength`、`uniqueItems`等关键字会被忽略，过于复杂的模式返回400错误。
+- **截断与拒答**：解析前检查停止原因；在token上限处截断的JSON可能无效。
+- **数值**：模式只保证形状，不保证正确。类型对的字段仍可能错误。
+- **llama.cpp**：模式不会加入提示词，指令中也要说明字段。
+- **结构化输出字段统一，便于记录和审查，在受监管行业很有帮助，但它本身并不能让系统合规。** 各地区关注点不同：
+- **中国（网信办规定、数据安全法）**：带标签的字段可辅助内部数据分类分级。现行规定请向专业人士确认。
+- **欧盟（GDPR、AI法案）**：可在模式中标记含个人数据的字段，有助于处理记录、删除请求和影响评估。
+- **日本（METI AI指南、APPI）**：有文档的模式有助于说明提取了哪些数据及用途。
+- **缺少示例**：只描述模式仍有理解空间。请给出1–3个有效输出示例，尤其在没有模式强制时。
+- **当代码依赖模型回答时，请使用结构化输出。** 字段要求严格时强制模式，任意有效JSON即可时用JSON模式，创作类工作用自由文本。
+- **✓ 使用模式或JSON模式**：自动化管道、API集成、数据提取、分类，以及会校验回答的生产系统。
+- **API与集成**：把LLM输出接入数据库、CRM和仪表板。固定结构可减少解析错误和人工清洗。
+- **自动化与工作流**：根据优先级、紧急程度或类别等字段触发操作。模式让条件逻辑所用字段更可预期。
+- **如果API或运行环境支持，请使用模式约束输出（如OpenAI、Claude、Gemini、Ollama、vLLM或llama.cpp）。** 仅用JSON模式不会检查字段。示例：按name、price、description、rating键提取产品信息。
+- 结构化输出泛指按固定格式返回数据（列表、表格、键值对或JSON）。JSON模式只要求有效JSON。模式约束输出更进一步，让回答符合你的字段名和类型。
+- 不是，支持方式也不同。OpenAI、Anthropic Claude和Google Gemini在支持的模型上提供模式约束输出。其他模型请查阅文档，使用能约束输出的本地环境，或在提示词中要求格式并校验。
+- 在提示词中明确要求只输出有效JSON，给出详细的模式和示例，并禁止JSON之外的任何文字。由于格式没有强制保证，仍需校验结果。
+- 先解析；失败时检查回答是否被截断或拒答。然后提高token上限或改清提示词后重试，或转人工复核。
+- 可以。把任务分步：先提取关键字段，再校验，需要时再转换给下游系统。大文档分块处理往往更可靠。
+- 在模式中定义后备行为：空字符串、null或“unknown”之类的标记。并加上指令：值模糊或缺失时使用null，不要猜测。
+- JSON模式本身是中性的。结构化输出有助于记录提取和保存了哪些数据，但并不意味着处理行为合规。
+- 用多样输入测试：边界情况、模糊数据和真实样例。检查JSON是否有效、模式、类型和数值本身，并在上线前设定自己的通过标准。
+- 可以，但要谨慎。模式定义一次后在各模型上测试；较旧或较小的模型可能需要调整提示词。记录模型间的差异。
+- 使用新模式的首次请求可能较慢。Anthropic将编译后的语法从最后一次使用起缓存24小时，Perplexity称首个token通常延迟10到30秒。PromptQuorum未做测试。
+- 并非所有任务都如此。当程序需要读取回答时（提取、分类、分流），模式很有用。解释、起草或头脑风暴通常用普通文本更合适。把提示词写成JSON并不会强制输出格式。
+- Fireworks AI支持JSON模式、JSON Schema和语法约束。OpenRouter只在部分端点支持JSON Schema。Perplexity的Agent API在response_format中接受JSON Schema。本地AI方面，Ollama、vLLM、llama.cpp和LM Studio都接受模式。
+- 允许该字段为null，并在提示词中写明：文本未给出该值时返回null。重要数值要与原文核对，因为符合模式的回答仍可能是编造的。
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- [Claude结构化输出](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- [Gemini结构化输出](https://aistudio.google.com/docs/structured-output)
+- [Mistral结构化输出](https://docs.mistral.ai/capabilities/structured_output)
+- [Fireworks结构化输出](https://docs.fireworks.ai/structured-responses/structured-response-formatting)
+- [Perplexity Agent API输出控制](https://docs.perplexity.ai/docs/agent-api/output-control)
+- [OpenRouter结构化输出](https://openrouter.ai/docs/guides/features/structured-outputs)
+- [Ollama结构化输出](https://docs.ollama.com/capabilities/structured-outputs)
+- [vLLM结构化输出](https://docs.vllm.ai/en/latest/features/structured_outputs.html)
+- [llama.cpp语法约束](https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md)
+- [LM Studio结构化输出](https://lmstudio.ai/docs/developer/openai-compat/structured-output)
+- [JSON Schema规范](https://json-schema.org/specification)
