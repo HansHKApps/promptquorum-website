@@ -1,0 +1,1013 @@
+
+## 2026-12-13 (vs origin/main)
+- **To write better code with AI in 2026: use a structured prompt (role, objective, constraints, output format, edge cases), name the security requirements, pick a model by testing it on your own tasks, and run every output through tests and a security scanner before deployment.**\n\nAI can speed up a
+- Structured prompts for better AI code, plus secure prompt patterns, refactoring templates and a 2026 look at Claude, GPT-6.3 Astra and Gemini.
+- 2026-12-13 against Anthropic, OpenAI, Google and Veracode publications
+- Debugging and Refactoring Prompt Templates
+- #debugging-and-refactoring-prompts
+- Which AI Coding Tool Fits Your Codebase?
+- #which-ai-coding-tool-fits-your-codebase
+- Prompt Patterns for More Secure Code
+- #prompt-patterns-for-more-secure-code
+- Structured prompts for AI code generation, model selection, secure prompt patterns, debugging and refactoring templates, and review workflows.
+- AI coding, prompt engineering, code generation, Claude, GPT-6.3 Astra, Gemini 4, security vulnerabilities, temperature, context window
+- There is no single best model for every codebase. Claude Opus 5.5, GPT-6.3 Astra and Gemini 4 Carbon are current high-end models from Anthropic, OpenAI and Google. For code that must stay on your machine, Qwen3 8B via Ollama runs with 8 GB of RAM. Test on your own tasks before choosing.
+- No. Veracode\'s Fall 2026 update reports that about 38% of tasks without security guidance produced a detectable vulnerability across 18 models. Review all AI-generated code, run tests and scan it (for example Bandit for Python, eslint-plugin-security for JavaScript) before production.
+- It depends on the task. In a controlled experiment, developers with GitHub Copilot built an HTTP server 55.8% faster. In METR\'s 2025 study, 16 experienced open-source developers took 19% longer with AI on their own repositories. METR wrote in 2026 that developers are likely faster now, but its newe
+- No. Support is usually strongest for widely used languages such as Python and JavaScript. For projects with Japanese or Chinese comments and identifiers, token counts differ between models, so test candidates such as Qwen3.8 or DeepSeek-V4 on your own files.
+- Often none: current Claude models reject non-default values, OpenAI says to remove temperature for GPT-6.3 Astra, and Gemini 4 ignores it. On models that accept it, such as many local models, use 0.1–0.2 for production code and 0.7–0.9 for brainstorming.
+- Hallucinated dependencies are package or library names that a model recommends but that do not exist. In a study of 16 models, 19.7% of recommended packages were hallucinated. Attackers can register such a name with malicious code (slopsquatting). Verify every suggested package in the official regis
+- Yes. With a model such as Qwen3 8B running in Ollama on a machine with 8 GB of RAM, inference happens on your own hardware. Check that your editor plugin is not also sending code or telemetry elsewhere. Expect weaker results than cloud flagship models on complex tasks.
+- There is no independent, like-for-like bug rate for the two. Both accept project rules and can use context from your codebase. Compare them on a few real tickets from your own repository, and review and scan the output either way.
+- What prompt patterns make AI-generated code more secure?
+- State the security requirements in the prompt, name the weakness classes to avoid (for example CWE-89 SQL injection), and follow up by having the model check its output and repair any weaknesses. A 2025 study found a security-focused prompt prefix cut vulnerabilities by up to 56% on GPT-4o models. S
+- How do I refactor code with AI without breaking it?
+- Have tests that pass before you start. Give the model the file plus its callers, say which behaviour and public interfaces must not change, and ask for one small refactoring at a time. Run the tests after each step and read the diff before you merge.
+- Is there a size limit for Continue.dev rules in the system prompt?
+- Continue combines the files in `.continue/rules` into the system message for Agent, Chat and Edit, not for autocomplete or apply. Its rules documentation states no size limit. Rules still use up the model\'s context window, so keep them short.
+- Rules files, codebase context and typical use for five AI coding assistants
+- Rules in .github/copilot-instructions.md. Assistant inside common IDEs and on GitHub.
+- Rules in .cursor/rules. Editor that indexes your project.
+- Rules in CLAUDE.md. Agent that reads and edits files across a repository.
+- Reads AGENTS.md and saved knowledge. Agent that takes on tickets and opens pull requests.
+- Rules in QWEN.md. Open-source terminal agent that can use local models.
+- The slide deck below covers: 5 structured prompt elements (role, objective, constraints, output format, edge cases), model selection (Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon), Chain-of-Thought prompting for debugging, why temperature no longer works on several current models, and security ri
+- AI helps most on well-scoped tasks: give it role, objective, constraints, output format and edge cases, then verify the result
+- Claude Opus 5.5 (Anthropic), GPT-6.3 Astra (OpenAI) and Gemini 4 Carbon (Google) are current high-end choices; test them on your own code before you standardise on one
+- Chain-of-Thought (CoT) prompting — "reason step by step before producing code" — makes the model\'s logic inspectable and helps you spot logic errors
+- Review every output: about 38% of tasks without security guidance produced a detectable vulnerability in Veracode\'s Fall 2026 test
+- Several current models reject or ignore temperature; where a model still accepts it, keep it low (0.1–0.2) for code
+- Qwen3 8B via Ollama runs on your own machine with 8 GB of RAM, so prompts are not sent to a cloud provider
+- **The output of any AI coding session is only as good as the instruction you give — a vague prompt produces vague code, a structured prompt gives the model far more to work with.** Large Language Models (LLMs) — the class of neural networks behind GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Carbon 
+- Anthropic positions Claude Opus 5.5 for long-running agentic coding, OpenAI lists GPT-6.3 Astra as its flagship for complex reasoning and coding, and Google describes Gemini 4 Carbon as its strongest reasoning model. Vendor descriptions are not a ranking for your codebase, and PromptQuorum has not b
+- Anthropic positions it for agentic coding
+- Good at following a trace across several files
+- OpenAI flagship for complex reasoning
+- Test on your own CJK text and code
+- Runs on your own hardware; 8 GB RAM
+- **Structured prompts — those that define role, objective, constraints and output format before asking for code — leave the model less to guess.** Every assumption the model makes on your behalf is a potential error. Specify the programming language, target runtime, edge cases, performance constraint
+- **[Chain-of-Thought (CoT) prompting](/prompt-engineering/chain-of-thought-prompting) — asking the model to reason step-by-step before producing a final answer — helps you spot logic errors by making the model\'s logic inspectable.** CoT prompting is a technique that asks an LLM to generate intermedi
+- debugging-and-refactoring-prompts
+- Debugging and Refactoring Prompt Templates
+- **For debugging and refactoring, give the model the evidence and the limits, not only the code.** Copy these templates and fill in the brackets:
+- **Debug:** "This [language] function should [expected behaviour] but [actual behaviour] with input [example]. Error message: [paste]. Trace the execution step by step, name the cause, then propose the smallest fix."
+- **Refactor:** "Refactor [file] to [goal, for example split this function]. Do not change behaviour or public interfaces. Change one thing at a time and explain each change."
+- **Test first:** "Before changing anything, write tests that describe the current behaviour of [function], including empty and invalid input."
+- which-ai-coding-tool-fits-your-codebase
+- Which AI Coding Tool Fits Your Codebase?
+- **A hallucination in AI coding is output that looks plausible but references functions, libraries or APIs that do not exist.** No independent, like-for-like hallucination rate exists for these tools, so compare them by where their persistent rules live and how they get context from your code.
+- `.github/copilot-instructions.md`
+- Open files and repository index
+- Work inside your current IDE
+- Teams wanting an AI-native editor
+- Reads and searches files on demand
+- `AGENTS.md`, saved knowledge
+- Works in its own environment
+- Ticket-to-pull-request tasks
+- Reads files from the terminal
+- Open source, local model setups
+- **Code that works is not the same as code that is secure.** Veracode\'s 2025 report found that models picked an insecure implementation in 45% of cases where a secure option existed. Its [Fall 2026 update](https://www.veracode.com/blog/fall-2026-genai-code-security/) on 18 models reports an average 
+- **Hallucinated dependencies** — Models recommend packages that do not exist. A study of 16 models and 576,000 code samples ([Spracklen et al.](https://arxiv.org/abs/2406.10279)) found that 19.7% of recommended packages were hallucinated: at least 5.2% for commercial and 21.7% for open-source models.
+- prompt-patterns-for-more-secure-code
+- Prompt Patterns for More Secure Code
+- **Ask for security explicitly: a model that is not told about a requirement may not apply it.** In a [2025 benchmark](https://arxiv.org/abs/2502.06039), a security-focused prompt prefix reduced vulnerabilities by up to 56% on GPT-4o and GPT-4o-mini. Results for other models may differ.
+- **Security prefix:** "You write secure code. Validate all input, use parameterised queries, keep secrets out of the source and do not log personal data."
+- **Name the weakness:** "Avoid CWE-89 (SQL injection) and CWE-79 (cross-site scripting). Show where each is prevented."
+- **Self-review loop:** "Review your code for security flaws, list them, then return a fixed version." This is the idea behind [recursive criticism and improvement](https://arxiv.org/abs/2407.07064).
+- **Check packages:** "Use only these dependencies: [list]. If you need another one, ask first and say why."
+- **Running the same prompt through several models makes differences visible, so you know where to check before accepting a dependency or an implementation.**
+- [PromptQuorum](/) sends one prompt to several AI providers at once and shows the responses side by side. Where Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon disagree on a package or an approach, investigate before committing. Agreement is not proof: check package names in the registry and test the
+- **[Temperature (T)](/prompt-engineering/temperature-and-top-p-control-ai-creativity) controls how random the output is, but several current models no longer let you set it.** Current Claude models reject non-default values, OpenAI says to remove it for GPT-6.3 Astra, and Gemini 4 ignores custom valu
+- Where a model still accepts it, for example many local models in Ollama, use 0.1–0.2 for production code and 0.7–0.9 only to brainstorm different approaches. A low temperature does not make code correct.
+- **The context window is the maximum number of tokens (input plus output) a model can process in one request.** A larger window lets the model see more of your codebase, which helps multi-file refactoring. Local models usually run with a much smaller window:
+- Room for large multi-file tasks
+- Room for large multi-file tasks
+- Room for large multi-file tasks
+- **European teams often look at Mistral AI (France) when data residency matters.** Mistral publishes open-weight models that can be self-hosted. Self-hosting keeps source code on your infrastructure, but GDPR and EU AI Act duties still depend on what you process and how you use the system.
+- Teams in China commonly use open-weight models such as Qwen3.8 (Alibaba) and DeepSeek-V4, including for on-premises setups. China\'s Interim Measures for Generative AI (2023) govern services offered to the public there; check whether they apply to your product.
+- Teams in Japan that must keep code in-house can run a local model, for example Qwen3 8B via Ollama with 8 GB of RAM, so prompts stay on their own machines.
+- **Treating AI output as ready to deploy:** AI generates plausible-looking code, not verified code. Every output needs developer review, tests and a security scan before deployment.
+- **Assuming every model has a temperature setting:** Several current models reject or ignore it. Where it works, keep it at 0.1–0.2 for code; elsewhere, constrain the output in the prompt.
+- **Accepting hallucinated package names:** Before running pip install or npm install on an AI-suggested package, check that it exists on PyPI or npm, who publishes it and how old it is. A new package with few downloads is a warning sign.
+- [AI Code Review: Tools, Prompts and Verification Workflows](/prompt-engineering/ai-code-review) — systematic review workflows for AI-generated code
+- **Constrain the output.** Ask for one solution in an exact format. Set Temperature (T) to 0.1–0.2 only on models that still accept it.
+- **Run tests, a security scanner and a cross-check.** Never deploy AI-generated code without: (1) tests, (2) a security scanner (Bandit for Python, eslint-plugin-security for JavaScript), and (3) a second opinion, for example several models side by side in PromptQuorum, to spot doubtful dependencies.
+- There is no single best model for every codebase. Claude Opus 5.5, GPT-6.3 Astra and Gemini 4 Carbon are current high-end models from Anthropic, OpenAI and Google. For code that must stay on your machine, Qwen3 8B via Ollama runs with 8 GB of RAM. Test on your own tasks before choosing.
+- No. Veracode\'s Fall 2026 update reports that about 38% of tasks without security guidance produced a detectable vulnerability across 18 models. Review all AI-generated code, run tests and scan it (for example Bandit for Python, eslint-plugin-security for JavaScript) before production.
+- It depends on the task. In a controlled experiment, developers with GitHub Copilot built an HTTP server 55.8% faster. In METR\'s 2025 study, 16 experienced open-source developers took 19% longer with AI on their own repositories. METR wrote in 2026 that developers are likely faster now, but its newe
+- No. Support is usually strongest for widely used languages such as Python and JavaScript. For projects with Japanese or Chinese comments and identifiers, token counts differ between models, so test candidates such as Qwen3.8 or DeepSeek-V4 on your own files.
+- Often none: current Claude models reject non-default values, OpenAI says to remove temperature for GPT-6.3 Astra, and Gemini 4 ignores it. On models that accept it, such as many local models, use 0.1–0.2 for production code and 0.7–0.9 for brainstorming.
+- Hallucinated dependencies are package or library names that a model recommends but that do not exist. In a study of 16 models, 19.7% of recommended packages were hallucinated. Attackers can register such a name with malicious code (slopsquatting). Verify every suggested package in the official regis
+- Yes. With a model such as Qwen3 8B running in Ollama on a machine with 8 GB of RAM, inference happens on your own hardware. Check that your editor plugin is not also sending code or telemetry elsewhere. Expect weaker results than cloud flagship models on complex tasks.
+- There is no independent, like-for-like bug rate for the two. Both accept project rules and can use context from your codebase. Compare them on a few real tickets from your own repository, and review and scan the output either way.
+- What prompt patterns make AI-generated code more secure?
+- State the security requirements in the prompt, name the weakness classes to avoid (for example CWE-89 SQL injection), and follow up by having the model check its output and repair any weaknesses. A 2025 study found a security-focused prompt prefix cut vulnerabilities by up to 56% on GPT-4o models. S
+- How do I refactor code with AI without breaking it?
+- Have tests that pass before you start. Give the model the file plus its callers, say which behaviour and public interfaces must not change, and ask for one small refactoring at a time. Run the tests after each step and read the diff before you merge.
+- Is there a size limit for Continue.dev rules in the system prompt?
+- Continue combines the files in `.continue/rules` into the system message for Agent, Chat and Edit, not for autocomplete or apply. Its rules documentation states no size limit. Rules still use up the model\'s context window, so keep them short.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"](https://arxiv.org/abs/2201.11903) — foundational paper on step-by-step reasoning
+- [Veracode, 2026. "GenAI Code Security, Fall 2026"](https://www.veracode.com/blog/fall-2026-genai-code-security/) — security pass rates for 18 models
+- [Veracode, 2025. "AI Code Security Report" (Security Magazine)](https://www.securitymagazine.com/articles/101801-ai-introduces-security-vulnerabilities-within-code-in-45-of-cases) — the 45% insecure-choice finding
+- [Spracklen et al. "We Have a Package for You!" (USENIX Security 2025)](https://arxiv.org/abs/2406.10279) — package hallucination rates across 16 models
+- [Peng et al., 2023. "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot"](https://arxiv.org/abs/2302.06590) — 55.8% faster on one programming task
+- [METR, 2025. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) — 19% slowdown for experienced developers
+- [METR, 2026. Developer productivity experiment update](https://metr.org/blog/2026-02-24-uplift-update/) — why newer productivity figures are uncertain
+- ["Benchmarking Prompt Engineering Techniques for Secure Code Generation" (FORGE 2025)](https://arxiv.org/abs/2502.06039) — effect of security-focused prompts
+- ["Prompting Techniques for Secure Code Generation: A Systematic Investigation"](https://arxiv.org/abs/2407.07064) — recursive criticism and improvement for secure code
+- [Continue docs: Rules](https://docs.continue.dev/customize/deep-dives/rules) — how rules enter the system message
+- **Um 2026 besseren Code mit KI zu schreiben: Nutzen Sie einen strukturierten Prompt (Rolle, Ziel, Constraints, Output-Format, Edge Cases), nennen Sie die Sicherheitsanforderungen, wählen Sie das Modell nach Tests an Ihren eigenen Aufgaben und prüfen Sie jeden Output vor dem Deployment mit Tests und 
+- Strukturierte Prompts für besseren KI-Code, sichere Prompt-Muster, Refactoring-Vorlagen und Claude, GPT-6.3 Astra und Gemini im Blick (2026).
+- 2026-12-13 gegen Veröffentlichungen von Anthropic, OpenAI, Google und Veracode
+- Prompt-Vorlagen für Debugging und Refactoring
+- #debugging-and-refactoring-prompts
+- Welches KI-Programmier-Tool passt zu Ihrer Codebasis?
+- #which-ai-coding-tool-fits-your-codebase
+- Prompt-Muster für sichereren Code
+- #prompt-patterns-for-more-secure-code
+- Strukturierte Prompts für KI-Code, Modellwahl, sichere Prompt-Muster, Vorlagen für Debugging und Refactoring sowie Prüfabläufe.
+- KI-Programmierung, Prompt Engineering, Code-Generierung, Claude, GPT-6.3 Astra, Gemini 4, Sicherheitslücken, Temperature, Context Window
+- Es gibt kein bestes Modell für jede Codebasis. Claude Opus 5.5, GPT-6.3 Astra und Gemini 4 Carbon sind aktuelle leistungsstarke Modelle von Anthropic, OpenAI und Google. Für Code, der auf dem eigenen Rechner bleiben muss, läuft Qwen3 8B über Ollama mit 8 GB RAM. Testen Sie an eigenen Aufgaben, bevor
+- Nein. Veracodes Update vom Herbst 2026 berichtet, dass über 18 Modelle rund 38 % der Aufgaben ohne Sicherheitsvorgaben eine erkennbare Schwachstelle enthielten. Prüfen Sie jeden KI-Code, führen Sie Tests aus und scannen Sie ihn (etwa Bandit für Python, eslint-plugin-security für JavaScript) vor dem 
+- Das hängt von der Aufgabe ab. In einem kontrollierten Experiment bauten Entwickler mit GitHub Copilot einen HTTP-Server 55,8 % schneller. In der METR-Studie 2025 brauchten 16 erfahrene Open-Source-Entwickler mit KI auf ihren eigenen Repositorys 19 % länger. METR schrieb 2026, Entwickler seien heute 
+- Nein. Am stärksten ist die Unterstützung meist bei weit verbreiteten Sprachen wie Python und JavaScript. Bei Projekten mit japanischen oder chinesischen Kommentaren und Bezeichnern unterscheiden sich die Token-Zahlen je Modell. Testen Sie Kandidaten wie Qwen3.8 oder DeepSeek-V4 an eigenen Dateien.
+- Oft keine: Aktuelle Claude-Modelle lehnen abweichende Werte ab, OpenAI rät, Temperature bei GPT-6.3 Astra wegzulassen, und Gemini 4 ignoriert sie. Bei Modellen, die den Wert annehmen, etwa vielen lokalen, nutzen Sie 0,1–0,2 für Production-Code und 0,7–0,9 zum Brainstorming.
+- Halluzinierte Dependencies sind Paket- oder Bibliotheksnamen, die ein Modell empfiehlt, die es aber nicht gibt. In einer Studie mit 16 Modellen waren 19,7 % der empfohlenen Pakete halluziniert. Angreifer können solche Namen mit Schadcode registrieren (Slopsquatting). Prüfen Sie jedes vorgeschlagene 
+- Ja. Mit einem Modell wie Qwen3 8B in Ollama auf einem Rechner mit 8 GB RAM läuft die Inferenz auf Ihrer eigenen Hardware. Prüfen Sie, ob Ihr Editor-Plugin nicht zusätzlich Code oder Telemetrie anderswohin sendet. Bei komplexen Aufgaben sind die Ergebnisse schwächer als bei Cloud-Spitzenmodellen.
+- Eine unabhängige, vergleichbare Fehlerrate für beide gibt es nicht. Beide akzeptieren Projektregeln und können Kontext aus Ihrer Codebasis nutzen. Vergleichen Sie sie an einigen echten Tickets aus Ihrem Repository und prüfen und scannen Sie den Output in jedem Fall.
+- Darf ich DSGVO-relevanten Quellcode an Cloud-KI-Modelle wie GPT-6.3 Astra senden?
+- Wenn der Code personenbezogene Daten enthält, ist das eine Verarbeitung nach DSGVO. Sie brauchen eine Rechtsgrundlage, mit dem Anbieter in der Regel einen Auftragsverarbeitungsvertrag (Art. 28) und bei Übermittlungen in Drittländer eine passende Grundlage. Entfernen Sie Echtdaten und Secrets aus dem
+- Der EU AI Act zertifiziert keine Coding-Assistenten. Ob ein System als hochriskant gilt, hängt vom Einsatzzweck ab (siehe Anhang III), nicht vom Editor oder Modell, mit dem der Code entstand. Wer KI-Code in regulierten Produkten einsetzt, sollte Review, Tests und Herkunft dokumentieren und die Einor
+- Welche Prompt-Muster machen KI-generierten Code sicherer?
+- Nennen Sie die Sicherheitsanforderungen im Prompt, benennen Sie die zu vermeidenden Schwachstellenklassen (etwa CWE-89 SQL-Injection) und lassen Sie das Modell dann den eigenen Code prüfen und korrigieren. Eine Studie von 2025 fand, dass ein sicherheitsorientierter Prompt-Vorspann die Schwachstellen
+- Wie refaktoriere ich Code mit KI, ohne ihn zu zerstören?
+- Sorgen Sie vorher für Tests, die bestehen. Geben Sie dem Modell die Datei samt Aufrufern, sagen Sie, welches Verhalten und welche öffentlichen Schnittstellen gleich bleiben müssen, und verlangen Sie jeweils nur eine kleine Änderung. Führen Sie nach jedem Schritt die Tests aus und lesen Sie den Diff 
+- Gibt es eine Größengrenze für Continue.dev-Regeln im System-Prompt?
+- Continue fügt die Dateien aus `.continue/rules` für Agent, Chat und Edit in die Systemnachricht ein, nicht für Autocomplete oder Apply. Die Regel-Dokumentation nennt keine Größengrenze. Regeln belegen aber das Context Window des Modells, halten Sie sie also kurz.
+- Regeldateien, Codebase-Kontext und typischer Einsatz von fünf KI-Programmier-Assistenten
+- Regeln in .github/copilot-instructions.md. Assistent in gängigen IDEs und auf GitHub.
+- Regeln in .cursor/rules. Editor, der Ihr Projekt indexiert.
+- Regeln in CLAUDE.md. Agent, der Dateien im ganzen Repository liest und ändert.
+- Liest AGENTS.md und gespeichertes Wissen. Agent, der Tickets übernimmt und Pull Requests öffnet.
+- Regeln in QWEN.md. Open-Source-Terminal-Agent, der lokale Modelle nutzen kann.
+- Die Präsentation behandelt: 5 Prompt-Elemente (Rolle, Ziel, Constraints, Ausgabeformat, Grenzfälle), die Modellwahl (Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon), Chain-of-Thought beim Debugging, warum Temperature bei mehreren aktuellen Modellen nicht mehr wirkt, und Sicherheitsrisiken in KI-Cod
+- KI hilft am meisten bei klar umrissenen Aufgaben: Geben Sie Rolle, Ziel, Constraints, Output-Format und Edge Cases vor und prüfen Sie das Ergebnis
+- Claude Opus 5.5 (Anthropic), GPT-6.3 Astra (OpenAI) und Gemini 4 Carbon (Google) sind aktuelle leistungsstarke Modelle; testen Sie sie an eigenem Code, bevor Sie sich festlegen
+- Chain-of-Thought (CoT) Prompting — "schritt für schritt argumentieren, bevor du Code erzeugst" — macht die Logik des Modells inspektierbar und hilft, Logikfehler zu finden
+- Prüfen Sie jeden Output: Im Veracode-Test vom Herbst 2026 führten rund 38 % der Aufgaben ohne Sicherheitsvorgaben zu einer erkennbaren Schwachstelle
+- Mehrere aktuelle Modelle lehnen Temperature ab oder ignorieren sie; wo ein Modell den Wert noch annimmt, halten Sie ihn für Code niedrig (0,1–0,2)
+- Qwen3 8B läuft über Ollama mit 8 GB RAM auf Ihrem eigenen Rechner, Prompts gehen also nicht an einen Cloud-Anbieter
+- **Strukturierte Prompts sind die Grundlage** — Sie teilen dem Modell Ihre Absicht klar mit. Ohne Constraints, Output-Format und Edge-Case-Vorgaben muss das Modell raten.
+- **Lokale Modelle für sensible Codebasen prüfen** — Enthält Ihr Code personenbezogene Daten, klären Sie vor der Nutzung von Cloud-APIs Rechtsgrundlage und Auftragsverarbeitung. Ein lokales Modell über Ollama vermeidet diese Übermittlung; die DSGVO gilt trotzdem.
+- **Security-Scan und Cross-Check gehören zur Basis** — Im Veracode-Test vom Herbst 2026 enthielten rund 38 % der Aufgaben ohne Sicherheitsvorgaben eine Schwachstelle. Tests, ein Scanner wie Bandit oder eslint-plugin-security und menschliches Review sind das Minimum.
+- **Der Output jeder KI-Programmier-Session ist nur so gut wie die Anweisung, die du gibst — ein vager Prompt erzeugt vagen Code, ein strukturierter Prompt gibt dem Modell deutlich mehr Anhaltspunkte.** Large Language Models (LLMs) — die Klasse neuronaler Netzwerke hinter GPT-6.3 Astra, Claude Opus 5.
+- Anthropic positioniert Claude Opus 5.5 für lang laufendes agentisches Coding, OpenAI führt GPT-6.3 Astra als Flaggschiff für komplexes Reasoning und Coding, und Google beschreibt Gemini 4 Carbon als sein stärkstes Reasoning-Modell. Herstellerangaben sind keine Rangliste für Ihre Codebasis, und Promp
+- Von Anthropic für agentisches Coding gedacht
+- Gut beim Verfolgen eines Fehlers über mehrere Dateien
+- OpenAI-Flaggschiff für komplexes Reasoning
+- Context Window von 1M Tokens
+- An eigenem CJK-Text und Code testen
+- Läuft auf eigener Hardware; 8 GB RAM
+- **Strukturierte Prompts — die Rolle, Ziel, Constraints und Output-Format vor der Code-Anfrage festlegen — lassen dem Modell weniger zu raten.** Jede Annahme, die das Modell in Ihrem Namen trifft, ist ein möglicher Fehler. Nennen Sie Programmiersprache, Ziel-Laufzeit, Edge Cases, Performance-Vorgaben
+- **[Chain-of-Thought (CoT) Prompting](/de/prompt-engineering/chain-of-thought-prompting) — das Modell auffordernd, vor der Produktion einer endgültigen Antwort schritt für schritt zu argumentieren — hilft, Logikfehler zu finden, durch Inspektierbarkeit der Modell-Logik.** CoT Prompting ist eine Techn
+- debugging-and-refactoring-prompts
+- Prompt-Vorlagen für Debugging und Refactoring
+- **Geben Sie dem Modell beim Debugging und Refactoring die Belege und die Grenzen, nicht nur den Code.** Kopieren Sie diese Vorlagen und füllen Sie die Klammern:
+- **Debugging:** „Diese [Sprache]-Funktion soll [erwartetes Verhalten], macht aber bei Eingabe [Beispiel] [tatsächliches Verhalten]. Fehlermeldung: [einfügen]. Verfolge die Ausführung Schritt für Schritt, nenne die Ursache und schlage dann die kleinste Korrektur vor."
+- **Refactoring:** „Refaktoriere [Datei] mit dem Ziel [z. B. Funktion aufteilen]. Ändere weder Verhalten noch öffentliche Schnittstellen. Ändere jeweils nur eine Sache und erkläre jede Änderung."
+- **Test zuerst:** „Schreibe vor jeder Änderung Tests, die das heutige Verhalten von [Funktion] beschreiben, auch für leere und ungültige Eingaben."
+- which-ai-coding-tool-fits-your-codebase
+- Welches KI-Programmier-Tool passt zu Ihrer Codebasis?
+- **Eine Halluzination beim KI-Programmieren ist Output, der plausibel aussieht, aber auf Funktionen, Bibliotheken oder APIs verweist, die es nicht gibt.** Eine unabhängige, vergleichbare Halluzinationsrate für diese Tools gibt es nicht. Vergleichen Sie deshalb, wo ihre dauerhaften Regeln liegen und w
+- `.github/copilot-instructions.md`
+- Offene Dateien und Repository-Index
+- Arbeit in der vorhandenen IDE
+- Teams mit KI-nativem Editor
+- Liest und durchsucht Dateien bei Bedarf
+- Backend, Refactoring mehrerer Dateien
+- `AGENTS.md`, gespeichertes Wissen
+- Arbeitet in eigener Umgebung
+- Aufgaben vom Ticket bis zum Pull Request
+- Liest Dateien aus dem Terminal
+- Open Source, lokale Modell-Setups
+- **Code, der läuft, ist noch kein sicherer Code.** Laut Veracode-Bericht 2025 wählten Modelle in 45 % der Fälle die unsichere Umsetzung, obwohl eine sichere möglich war. Das [Update vom Herbst 2026](https://www.veracode.com/blog/fall-2026-genai-code-security/) zu 18 Modellen nennt eine durchschnittli
+- **Halluzinierte Dependencies** — Modelle empfehlen Pakete, die nicht existieren. Eine Studie mit 16 Modellen und 576.000 Code-Beispielen ([Spracklen et al.](https://arxiv.org/abs/2406.10279)) fand 19,7 % der empfohlenen Pakete halluziniert: mindestens 5,2 % bei kommerziellen und 21,7 % bei Open-Sour
+- prompt-patterns-for-more-secure-code
+- Prompt-Muster für sichereren Code
+- **Verlangen Sie Sicherheit ausdrücklich: Eine Anforderung, die das Modell nicht kennt, setzt es womöglich nicht um.** In einem [Benchmark von 2025](https://arxiv.org/abs/2502.06039) senkte ein sicherheitsorientierter Prompt-Vorspann die Schwachstellen bei GPT-4o und GPT-4o-mini um bis zu 56 %. Bei a
+- **Sicherheits-Vorspann:** „Du schreibst sicheren Code. Validiere alle Eingaben, nutze parametrisierte Abfragen, halte Secrets aus dem Quellcode und protokolliere keine personenbezogenen Daten."
+- **Schwachstelle benennen:** „Vermeide CWE-89 (SQL-Injection) und CWE-79 (Cross-Site Scripting). Zeige, wo beides verhindert wird."
+- **Selbstprüfung:** „Prüfe deinen Code auf Sicherheitsfehler, liste sie auf und gib dann eine korrigierte Version zurück." Das ist die Idee hinter [Recursive Criticism and Improvement](https://arxiv.org/abs/2407.07064).
+- **Pakete prüfen:** „Nutze nur diese Dependencies: [Liste]. Wenn du eine weitere brauchst, frage zuerst und begründe es."
+- **Derselbe Prompt an mehrere Modelle macht Unterschiede sichtbar. So wissen Sie, wo Sie prüfen müssen, bevor Sie eine Dependency oder Umsetzung übernehmen.**
+- [PromptQuorum](/de) sendet einen Prompt gleichzeitig an mehrere KI-Anbieter und zeigt die Antworten nebeneinander. Wo Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon bei einem Paket oder Ansatz uneins sind, prüfen Sie vor dem Commit. Übereinstimmung ist kein Beweis: Prüfen Sie Paketnamen im Register
+- **[Temperature (T)](/de/prompt-engineering/temperature-and-top-p-control-ai-creativity) steuert die Zufälligkeit des Outputs, doch bei mehreren aktuellen Modellen lässt sie sich nicht mehr einstellen.** Aktuelle Claude-Modelle lehnen abweichende Werte ab, OpenAI rät, sie bei GPT-6.3 Astra wegzulasse
+- Wo ein Modell den Wert noch annimmt, etwa viele lokale Modelle in Ollama, nutzen Sie 0,1–0,2 für Production-Code und 0,7–0,9 nur zum Brainstorming verschiedener Ansätze. Eine niedrige Temperature macht Code nicht korrekt.
+- **Das Context Window ist die maximale Zahl an Tokens (Input plus Output), die ein Modell in einer Anfrage verarbeiten kann.** Ein größeres Fenster zeigt dem Modell mehr von Ihrer Codebasis, was beim Refactoring mehrerer Dateien hilft. Lokale Modelle laufen meist mit deutlich kleinerem Fenster:
+- Platz für große Aufgaben über mehrere Dateien
+- Platz für große Aufgaben über mehrere Dateien
+- Platz für große Aufgaben über mehrere Dateien
+- **Europäische Teams schauen sich oft Mistral AI (Frankreich) an, wenn Datenresidenz zählt.** Mistral veröffentlicht Open-Weight-Modelle, die sich selbst hosten lassen. Self-Hosting hält den Quellcode auf Ihrer Infrastruktur, doch Pflichten aus DSGVO und EU AI Act hängen weiter davon ab, was Sie vera
+- Teams in China nutzen häufig Open-Weight-Modelle wie Qwen3.8 (Alibaba) und DeepSeek-V4, auch on-premise. Chinas Interim Measures for Generative AI (2023) regeln dort öffentlich angebotene Dienste; prüfen Sie, ob sie für Ihr Produkt gelten.
+- Teams in Japan, die Code intern halten müssen, können ein lokales Modell betreiben, etwa Qwen3 8B über Ollama mit 8 GB RAM, sodass Prompts auf den eigenen Rechnern bleiben.
+- **KI-Output als deploy-fertig behandeln** — KI erzeugt plausibel aussehenden, nicht verifizierten Code. Jeder Output braucht Entwickler-Review, Tests und einen Security-Scan vor dem Deployment.
+- **Annehmen, jedes Modell habe eine Temperature-Einstellung** — Mehrere aktuelle Modelle lehnen sie ab oder ignorieren sie. Wo sie wirkt, halten Sie sie für Code bei 0,1–0,2; sonst grenzen Sie den Output im Prompt ein.
+- **Halluzinierte Paketnamen akzeptieren** — Prüfen Sie vor pip install oder npm install, ob ein von der KI empfohlenes Paket auf PyPI oder npm existiert, wer es veröffentlicht und wie alt es ist. Ein neues Paket mit wenigen Downloads ist ein Warnzeichen.
+- [KI Code Review: Tools, Prompts und Prüfabläufe](/de/prompt-engineering/ai-code-review) — systematische Review-Workflows für KI-generierten Code
+- **Grenzen Sie den Output ein.** Fordern Sie eine Lösung in einem genauen Format an. Setzen Sie Temperature (T) nur bei Modellen auf 0,1–0,2, die den Wert noch annehmen.
+- **Tests, Security-Scanner und Cross-Check ausführen.** Deployen Sie KI-Code nie ohne: (1) Tests, (2) einen Security-Scanner (Bandit für Python, eslint-plugin-security für JavaScript) und (3) eine zweite Meinung, etwa mehrere Modelle nebeneinander in PromptQuorum, um zweifelhafte Dependencies zu erke
+- Es gibt kein bestes Modell für jede Codebasis. Claude Opus 5.5, GPT-6.3 Astra und Gemini 4 Carbon sind aktuelle leistungsstarke Modelle von Anthropic, OpenAI und Google. Für Code, der auf dem eigenen Rechner bleiben muss, läuft Qwen3 8B über Ollama mit 8 GB RAM. Testen Sie an eigenen Aufgaben, bevor
+- Nein. Veracodes Update vom Herbst 2026 berichtet, dass über 18 Modelle rund 38 % der Aufgaben ohne Sicherheitsvorgaben eine erkennbare Schwachstelle enthielten. Prüfen Sie jeden KI-Code, führen Sie Tests aus und scannen Sie ihn (etwa Bandit für Python, eslint-plugin-security für JavaScript) vor dem 
+- Das hängt von der Aufgabe ab. In einem kontrollierten Experiment bauten Entwickler mit GitHub Copilot einen HTTP-Server 55,8 % schneller. In der METR-Studie 2025 brauchten 16 erfahrene Open-Source-Entwickler mit KI auf ihren eigenen Repositorys 19 % länger. METR schrieb 2026, Entwickler seien heute 
+- Nein. Am stärksten ist die Unterstützung meist bei weit verbreiteten Sprachen wie Python und JavaScript. Bei Projekten mit japanischen oder chinesischen Kommentaren und Bezeichnern unterscheiden sich die Token-Zahlen je Modell. Testen Sie Kandidaten wie Qwen3.8 oder DeepSeek-V4 an eigenen Dateien.
+- Oft keine: Aktuelle Claude-Modelle lehnen abweichende Werte ab, OpenAI rät, Temperature bei GPT-6.3 Astra wegzulassen, und Gemini 4 ignoriert sie. Bei Modellen, die den Wert annehmen, etwa vielen lokalen, nutzen Sie 0,1–0,2 für Production-Code und 0,7–0,9 zum Brainstorming.
+- Halluzinierte Dependencies sind Paket- oder Bibliotheksnamen, die ein Modell empfiehlt, die es aber nicht gibt. In einer Studie mit 16 Modellen waren 19,7 % der empfohlenen Pakete halluziniert. Angreifer können solche Namen mit Schadcode registrieren (Slopsquatting). Prüfen Sie jedes vorgeschlagene 
+- Ja. Mit einem Modell wie Qwen3 8B in Ollama auf einem Rechner mit 8 GB RAM läuft die Inferenz auf Ihrer eigenen Hardware. Prüfen Sie, ob Ihr Editor-Plugin nicht zusätzlich Code oder Telemetrie anderswohin sendet. Bei komplexen Aufgaben sind die Ergebnisse schwächer als bei Cloud-Spitzenmodellen.
+- Eine unabhängige, vergleichbare Fehlerrate für beide gibt es nicht. Beide akzeptieren Projektregeln und können Kontext aus Ihrer Codebasis nutzen. Vergleichen Sie sie an einigen echten Tickets aus Ihrem Repository und prüfen und scannen Sie den Output in jedem Fall.
+- Darf ich DSGVO-relevanten Quellcode an Cloud-KI-Modelle wie GPT-6.3 Astra senden?
+- Wenn der Code personenbezogene Daten enthält, ist das eine Verarbeitung nach DSGVO. Sie brauchen eine Rechtsgrundlage, mit dem Anbieter in der Regel einen Auftragsverarbeitungsvertrag (Art. 28) und bei Übermittlungen in Drittländer eine passende Grundlage. Entfernen Sie Echtdaten und Secrets aus dem
+- Der EU AI Act zertifiziert keine Coding-Assistenten. Ob ein System als hochriskant gilt, hängt vom Einsatzzweck ab (siehe Anhang III), nicht vom Editor oder Modell, mit dem der Code entstand. Wer KI-Code in regulierten Produkten einsetzt, sollte Review, Tests und Herkunft dokumentieren und die Einor
+- Welche Prompt-Muster machen KI-generierten Code sicherer?
+- Nennen Sie die Sicherheitsanforderungen im Prompt, benennen Sie die zu vermeidenden Schwachstellenklassen (etwa CWE-89 SQL-Injection) und lassen Sie das Modell dann den eigenen Code prüfen und korrigieren. Eine Studie von 2025 fand, dass ein sicherheitsorientierter Prompt-Vorspann die Schwachstellen
+- Wie refaktoriere ich Code mit KI, ohne ihn zu zerstören?
+- Sorgen Sie vorher für Tests, die bestehen. Geben Sie dem Modell die Datei samt Aufrufern, sagen Sie, welches Verhalten und welche öffentlichen Schnittstellen gleich bleiben müssen, und verlangen Sie jeweils nur eine kleine Änderung. Führen Sie nach jedem Schritt die Tests aus und lesen Sie den Diff 
+- Gibt es eine Größengrenze für Continue.dev-Regeln im System-Prompt?
+- Continue fügt die Dateien aus `.continue/rules` für Agent, Chat und Edit in die Systemnachricht ein, nicht für Autocomplete oder Apply. Die Regel-Dokumentation nennt keine Größengrenze. Regeln belegen aber das Context Window des Modells, halten Sie sie also kurz.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"](https://arxiv.org/abs/2201.11903) — Grundlagenarbeit zum schrittweisen Reasoning
+- [Veracode, 2026. "GenAI Code Security, Fall 2026"](https://www.veracode.com/blog/fall-2026-genai-code-security/) — Sicherheits-Bestehensquoten von 18 Modellen
+- [Veracode, 2025. "AI Code Security Report" (Security Magazine)](https://www.securitymagazine.com/articles/101801-ai-introduces-security-vulnerabilities-within-code-in-45-of-cases) — Befund zu 45 % unsicheren Entscheidungen
+- [Spracklen et al. "We Have a Package for You!" (USENIX Security 2025)](https://arxiv.org/abs/2406.10279) — Raten halluzinierter Pakete bei 16 Modellen
+- [Peng et al., 2023. "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot"](https://arxiv.org/abs/2302.06590) — 55,8 % schneller bei einer Programmieraufgabe
+- [METR, 2025. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) — 19 % Verlangsamung bei erfahrenen Entwicklern
+- [METR, 2026. Developer productivity experiment update](https://metr.org/blog/2026-02-24-uplift-update/) — warum neuere Produktivitätszahlen unsicher sind
+- ["Benchmarking Prompt Engineering Techniques for Secure Code Generation" (FORGE 2025)](https://arxiv.org/abs/2502.06039) — Wirkung sicherheitsorientierter Prompts
+- ["Prompting Techniques for Secure Code Generation: A Systematic Investigation"](https://arxiv.org/abs/2407.07064) — rekursive Selbstkritik für sicheren Code
+- [Continue docs: Rules](https://docs.continue.dev/customize/deep-dives/rules) — wie Regeln in die Systemnachricht gelangen
+- **Para escribir mejor código con IA en 2026: usa un prompt estructurado (rol, objetivo, restricciones, formato de salida, casos límite), nombra los requisitos de seguridad, elige el modelo probándolo con tus propias tareas y pasa cada resultado por pruebas y un escáner de seguridad antes de desplega
+- Prompts estructurados para mejor código con IA, patrones seguros, plantillas de refactorización y Claude, GPT-6.3 Astra y Gemini en 2026.
+- 2026-12-13 con publicaciones de Anthropic, OpenAI, Google y Veracode
+- Plantillas de prompt para depurar y refactorizar
+- #debugging-and-refactoring-prompts
+- ¿Qué herramienta de IA encaja con tu base de código?
+- #which-ai-coding-tool-fits-your-codebase
+- Patrones de prompt para un código más seguro
+- #prompt-patterns-for-more-secure-code
+- Prompts estructurados para generar código con IA, elección de modelo, patrones seguros, plantillas de depuración y refactorización y revisión.
+- programación con IA, prompt engineering, generación de código, Claude, GPT-6.3 Astra, Gemini 4, vulnerabilidades de seguridad, temperatura, ventana de contexto
+- No hay un único mejor modelo para todo código. Claude Opus 5.5, GPT-6.3 Astra y Gemini 4 Carbon son modelos actuales de gama alta de Anthropic, OpenAI y Google. Para código que no debe salir de tu equipo, Qwen3 8B funciona con Ollama y 8 GB de RAM. Pruébalos con tus tareas antes de elegir.
+- No. La actualización de Veracode de otoño de 2026 indica que, en 18 modelos, cerca del 38 % de las tareas sin indicaciones de seguridad produjo una vulnerabilidad detectable. Revisa todo el código generado, ejecuta pruebas y escanéalo (por ejemplo, Bandit para Python, eslint-plugin-security para Jav
+- Depende de la tarea. En un experimento controlado, los desarrolladores con GitHub Copilot crearon un servidor HTTP un 55,8 % más rápido. En el estudio de METR de 2025, 16 desarrolladores expertos de código abierto tardaron un 19 % más con IA en sus propios repositorios. METR escribió en 2026 que pro
+- A menudo ninguna: los modelos Claude actuales rechazan valores distintos del predeterminado, OpenAI indica quitar la temperatura en GPT-6.3 Astra y Gemini 4 la ignora. En modelos que la admiten, como muchos locales, usa 0,1–0,2 para producción y 0,7–0,9 para explorar ideas.
+- Las dependencias alucinadas son nombres de paquetes o bibliotecas que el modelo recomienda y que no existen. En un estudio de 16 modelos, el 19,7 % de los paquetes recomendados era inventado. Un atacante puede registrar ese nombre con código malicioso (slopsquatting). Verifica cada paquete en el reg
+- Sí. Con un modelo como Qwen3 8B en Ollama y un equipo con 8 GB de RAM, la inferencia ocurre en tu hardware. Comprueba que el complemento del editor no envíe además código o telemetría. En tareas complejas rinde menos que los modelos punteros en la nube.
+- No hay una tasa de errores independiente y comparable entre ambos. Los dos admiten reglas de proyecto y pueden usar contexto de tu código. Compáralos con varios tickets reales de tu repositorio y revisa y escanea la salida en cualquier caso.
+- Si el código contiene datos personales, enviarlo es un tratamiento sujeto al RGPD: necesitas base legal, normalmente un contrato de encargo con el proveedor (art. 28) y una base válida para transferencias fuera de la UE; en España aplica además la LOPD-GDD. Quita datos reales y secretos o usa un mod
+- ¿Qué patrones de prompt hacen más seguro el código generado por IA?
+- Indica los requisitos de seguridad en el prompt, nombra las debilidades a evitar (por ejemplo, CWE-89, inyección SQL) y pide después al modelo que revise su código y lo corrija. Un estudio de 2025 halló que un prefijo centrado en la seguridad redujo las vulnerabilidades hasta un 56 % en modelos GPT-
+- ¿Cómo refactorizo código con IA sin romperlo?
+- Ten antes pruebas que pasen. Da al modelo el archivo y sus llamadas, indica qué comportamiento e interfaces públicas no deben cambiar y pide un cambio pequeño cada vez. Ejecuta las pruebas tras cada paso y lee el diff antes de integrarlo.
+- ¿Hay un límite de tamaño para las reglas de Continue.dev en el prompt de sistema?
+- Continue combina los archivos de `.continue/rules` en el mensaje de sistema para Agent, Chat y Edit, no para autocompletado ni Apply. Su documentación de reglas no indica un límite de tamaño. Las reglas ocupan ventana de contexto, así que manténlas breves.
+- ¿La ayuda de la IA funciona igual en todos los lenguajes de programación?
+- No. El soporte suele ser mejor en lenguajes muy usados como Python y JavaScript. En proyectos con comentarios e identificadores en japonés o chino, el número de tokens varía entre modelos; prueba candidatos como Qwen3.8 o DeepSeek-V4 con tus archivos.
+- Archivos de reglas, contexto del código y uso habitual de cinco asistentes de programación con IA
+- Reglas en .github/copilot-instructions.md. Asistente en IDE habituales y en GitHub.
+- Reglas en .cursor/rules. Editor que indexa tu proyecto.
+- Reglas en CLAUDE.md. Agente que lee y edita archivos de todo el repositorio.
+- Lee AGENTS.md y conocimiento guardado. Agente que asume tickets y abre pull requests.
+- Reglas en QWEN.md. Agente de terminal de código abierto que puede usar modelos locales.
+- La presentación cubre: 5 elementos de un prompt (rol, objetivo, restricciones, formato de salida, casos límite), elección de modelo (Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon), Chain-of-Thought para depurar, por qué la temperatura ya no funciona en varios modelos actuales y riesgos de segurida
+- La IA ayuda más en tareas bien acotadas: dale rol, objetivo, restricciones, formato de salida y casos límite, y verifica el resultado
+- Claude Opus 5.5 (Anthropic), GPT-6.3 Astra (OpenAI) y Gemini 4 Carbon (Google) son modelos actuales de gama alta; pruébalos con tu código antes de decidirte
+- El prompting Chain-of-Thought (CoT) — "razona paso a paso antes de generar código" — hace la lógica del modelo inspeccionable y ayuda a detectar errores de lógica
+- Revisa cada resultado: en la prueba de Veracode de otoño de 2026, cerca del 38 % de las tareas sin indicaciones de seguridad produjo una vulnerabilidad detectable
+- Varios modelos actuales rechazan o ignoran la temperatura; si un modelo aún la admite, mantenla baja (0,1–0,2) para código
+- Qwen3 8B funciona con Ollama en tu propio equipo con 8 GB de RAM, así que los prompts no se envían a un proveedor en la nube
+- **Los prompts estructurados son la base**: comunican con claridad tu intención al modelo. Sin restricciones, formato de salida ni casos límite, el modelo tiene que adivinar.
+- **Valora modelos locales para código sensible**: si tu código contiene datos personales, aclara la base legal y el encargo de tratamiento antes de usar API en la nube. Un modelo local en Ollama evita ese envío, pero el RGPD sigue aplicándose.
+- **El análisis de seguridad y la verificación cruzada son la base**: en la prueba de Veracode de otoño de 2026, cerca del 38 % de las tareas sin indicaciones de seguridad tenía una vulnerabilidad.
+- **La salida de cualquier sesión de programación con IA es tan buena como la instrucción que das — un prompt vago produce código vago, un prompt estructurado da al modelo mucho más con qué trabajar.** Los LLMs no "entienden" tu proyecto; predicen el siguiente token más probable basándose en patrones 
+- Anthropic orienta Claude Opus 5.5 a la programación agéntica de larga duración, OpenAI presenta GPT-6.3 Astra como su modelo principal para razonamiento complejo y código, y Google describe Gemini 4 Carbon como su modelo de razonamiento más potente. Lo que dicen los proveedores no es una clasificaci
+- Anthropic lo orienta a la programación agéntica
+- Bueno siguiendo un error por varios archivos
+- Modelo principal de OpenAI para razonar
+- Ventana de contexto de 1M de tokens
+- Pruébalo con tu texto y código CJK
+- Funciona en tu hardware; 8 GB de RAM
+- **Los prompts estructurados, que definen rol, objetivo, restricciones y formato de salida antes de pedir código, dejan menos margen para adivinar.** Cada suposición que el modelo hace por ti es un posible error. Especifica el lenguaje, el entorno de ejecución, los casos límite, las exigencias de ren
+- **El prompting CoT — pidiendo al modelo que razone paso a paso antes de producir una respuesta final — ayuda a detectar errores de lógica mediante la inspeccionabilidad de la lógica del modelo.** Para la depuración, esto significa que el modelo rastrea la ruta del error explícitamente, lo que te per
+- debugging-and-refactoring-prompts
+- Plantillas de prompt para depurar y refactorizar
+- **Al depurar o refactorizar, da al modelo las pruebas del problema y los límites, no solo el código.** Copia estas plantillas y completa los corchetes:
+- **Depurar:** "Esta función en [lenguaje] debería [comportamiento esperado], pero con la entrada [ejemplo] hace [comportamiento real]. Mensaje de error: [pegar]. Sigue la ejecución paso a paso, di la causa y propón la corrección mínima."
+- **Refactorizar:** "Refactoriza [archivo] para [objetivo, p. ej. dividir esta función]. No cambies el comportamiento ni las interfaces públicas. Cambia una cosa cada vez y explícala."
+- **Primero las pruebas:** "Antes de cambiar nada, escribe pruebas que describan el comportamiento actual de [función], incluidas entradas vacías y no válidas."
+- which-ai-coding-tool-fits-your-codebase
+- ¿Qué herramienta de IA encaja con tu base de código?
+- **Una alucinación al programar con IA es una salida que parece plausible pero cita funciones, bibliotecas o API que no existen.** No hay una tasa de alucinación independiente y comparable para estas herramientas; compáralas por dónde guardan sus reglas y cómo obtienen contexto de tu código.
+- `.github/copilot-instructions.md`
+- Archivos abiertos e índice del repositorio
+- Trabajar en tu IDE actual
+- Equipos que quieren un editor con IA
+- Lee y busca archivos cuando los necesita
+- Backend, refactorizar varios archivos
+- `AGENTS.md`, conocimiento guardado
+- Trabaja en su propio entorno
+- Tareas del ticket al pull request
+- Lee archivos desde la terminal
+- Código abierto, modelos locales
+- **Que el código funcione no significa que sea seguro.** El informe de Veracode de 2025 observó que los modelos eligieron la implementación insegura en el 45 % de los casos en que había una segura. Su [actualización de otoño de 2026](https://www.veracode.com/blog/fall-2026-genai-code-security/) sobre
+- **Dependencias alucinadas** — Los modelos recomiendan paquetes que no existen. Un estudio de 16 modelos y 576.000 muestras de código ([Spracklen et al.](https://arxiv.org/abs/2406.10279)) halló que el 19,7 % de los paquetes recomendados era inventado: al menos el 5,2 % en modelos comerciales y el 21
+- prompt-patterns-for-more-secure-code
+- Patrones de prompt para un código más seguro
+- **Pide seguridad de forma explícita: el modelo puede no aplicar un requisito que no le has dado.** En un [benchmark de 2025](https://arxiv.org/abs/2502.06039), un prefijo centrado en la seguridad redujo las vulnerabilidades hasta un 56 % en GPT-4o y GPT-4o-mini. En otros modelos el resultado puede v
+- **Prefijo de seguridad:** "Escribes código seguro. Valida toda entrada, usa consultas parametrizadas, deja los secretos fuera del código y no registres datos personales."
+- **Nombra la debilidad:** "Evita CWE-89 (inyección SQL) y CWE-79 (cross-site scripting). Muestra dónde se previene cada una."
+- **Autorrevisión:** "Revisa tu código en busca de fallos de seguridad, enuméralos y devuelve una versión corregida." Es la idea de la [crítica y mejora recursiva](https://arxiv.org/abs/2407.07064).
+- **Controla los paquetes:** "Usa solo estas dependencias: [lista]. Si necesitas otra, pregunta antes y explica por qué."
+- **Enviar el mismo prompt a varios modelos deja ver las diferencias, y así sabes dónde revisar antes de aceptar una dependencia o una implementación.**
+- PromptQuorum envía un prompt a varios proveedores de IA a la vez y muestra las respuestas en paralelo. Si Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon no coinciden en un paquete o un enfoque, investiga antes de integrarlo. Coincidir no es una prueba: comprueba los paquetes en el registro y prueba
+- **La [temperatura (T)](/es/prompt-engineering/temperature-and-top-p-control-ai-creativity) controla la aleatoriedad de la salida, pero varios modelos actuales ya no permiten ajustarla.** Los modelos Claude actuales rechazan valores distintos del predeterminado, OpenAI indica quitarla en GPT-6.3 Astr
+- Donde el modelo aún la admite, como muchos modelos locales en Ollama, usa 0,1–0,2 para código de producción y 0,7–0,9 solo para explorar enfoques. Una temperatura baja no hace que el código sea correcto.
+- **La ventana de contexto es el máximo de tokens (entrada más salida) que un modelo procesa en una petición.** Una ventana mayor le deja ver más de tu código, lo que ayuda a refactorizar varios archivos. Los modelos locales suelen usar una ventana mucho menor:
+- Espacio para tareas grandes de varios archivos
+- Espacio para tareas grandes de varios archivos
+- Espacio para tareas grandes de varios archivos
+- **Los equipos europeos suelen considerar Mistral AI (Francia) cuando importa la residencia de datos.** Mistral publica modelos de pesos abiertos que se pueden alojar en infraestructura propia. Así el código se queda en tus servidores, pero las obligaciones del RGPD y de la Ley de IA de la UE siguen 
+- **España y Latinoamérica:** en España se aplica la LOPD-GDD cuando el código trata datos personales. En Latinoamérica conviene revisar la normativa local (LGPD en Brasil, Ley 1581 en Colombia, LFPDPPP en México) antes de enviar código con datos de usuarios a API en la nube.
+- Las empresas chinas usan modelos de pesos abiertos como Qwen3.8 (Alibaba) y DeepSeek-V4, también en instalaciones propias. Las Medidas Provisionales chinas sobre IA generativa (2023) regulan los servicios ofrecidos al público; comprueba si afectan a tu producto.
+- **Tratar la salida de la IA como lista para desplegar:** la IA genera código verosímil, no verificado. Cada resultado necesita revisión, pruebas y un análisis de seguridad antes del despliegue.
+- **Suponer que todos los modelos tienen temperatura:** varios modelos actuales la rechazan o la ignoran. Donde funciona, mantenla en 0,1–0,2 para código; en los demás, acota la salida en el prompt.
+- **Aceptar nombres de paquetes alucinados:** antes de ejecutar pip install o npm install con un paquete sugerido, comprueba que existe en PyPI o npm, quién lo publica y su antigüedad. Un paquete nuevo con pocas descargas es una señal de alarma.
+- **Acota la salida.** Pide una sola solución en un formato exacto. Fija la temperatura (T) en 0,1–0,2 solo en modelos que aún la admitan.
+- **Ejecuta pruebas, un escáner de seguridad y una verificación cruzada.** No despliegues código de IA sin: (1) pruebas, (2) un escáner (Bandit para Python, eslint-plugin-security para JavaScript) y (3) una segunda opinión, por ejemplo varios modelos en paralelo en PromptQuorum, para detectar dependen
+- No hay un único mejor modelo para todo código. Claude Opus 5.5, GPT-6.3 Astra y Gemini 4 Carbon son modelos actuales de gama alta de Anthropic, OpenAI y Google. Para código que no debe salir de tu equipo, Qwen3 8B funciona con Ollama y 8 GB de RAM. Pruébalos con tus tareas antes de elegir.
+- No. La actualización de Veracode de otoño de 2026 indica que, en 18 modelos, cerca del 38 % de las tareas sin indicaciones de seguridad produjo una vulnerabilidad detectable. Revisa todo el código generado, ejecuta pruebas y escanéalo (por ejemplo, Bandit para Python, eslint-plugin-security para Jav
+- Depende de la tarea. En un experimento controlado, los desarrolladores con GitHub Copilot crearon un servidor HTTP un 55,8 % más rápido. En el estudio de METR de 2025, 16 desarrolladores expertos de código abierto tardaron un 19 % más con IA en sus propios repositorios. METR escribió en 2026 que pro
+- A menudo ninguna: los modelos Claude actuales rechazan valores distintos del predeterminado, OpenAI indica quitar la temperatura en GPT-6.3 Astra y Gemini 4 la ignora. En modelos que la admiten, como muchos locales, usa 0,1–0,2 para producción y 0,7–0,9 para explorar ideas.
+- Las dependencias alucinadas son nombres de paquetes o bibliotecas que el modelo recomienda y que no existen. En un estudio de 16 modelos, el 19,7 % de los paquetes recomendados era inventado. Un atacante puede registrar ese nombre con código malicioso (slopsquatting). Verifica cada paquete en el reg
+- Sí. Con un modelo como Qwen3 8B en Ollama y un equipo con 8 GB de RAM, la inferencia ocurre en tu hardware. Comprueba que el complemento del editor no envíe además código o telemetría. En tareas complejas rinde menos que los modelos punteros en la nube.
+- No hay una tasa de errores independiente y comparable entre ambos. Los dos admiten reglas de proyecto y pueden usar contexto de tu código. Compáralos con varios tickets reales de tu repositorio y revisa y escanea la salida en cualquier caso.
+- Si el código contiene datos personales, enviarlo es un tratamiento sujeto al RGPD: necesitas base legal, normalmente un contrato de encargo con el proveedor (art. 28) y una base válida para transferencias fuera de la UE; en España aplica además la LOPD-GDD. Quita datos reales y secretos o usa un mod
+- ¿Qué patrones de prompt hacen más seguro el código generado por IA?
+- Indica los requisitos de seguridad en el prompt, nombra las debilidades a evitar (por ejemplo, CWE-89, inyección SQL) y pide después al modelo que revise su código y lo corrija. Un estudio de 2025 halló que un prefijo centrado en la seguridad redujo las vulnerabilidades hasta un 56 % en modelos GPT-
+- ¿Cómo refactorizo código con IA sin romperlo?
+- Ten antes pruebas que pasen. Da al modelo el archivo y sus llamadas, indica qué comportamiento e interfaces públicas no deben cambiar y pide un cambio pequeño cada vez. Ejecuta las pruebas tras cada paso y lee el diff antes de integrarlo.
+- ¿Hay un límite de tamaño para las reglas de Continue.dev en el prompt de sistema?
+- Continue combina los archivos de `.continue/rules` en el mensaje de sistema para Agent, Chat y Edit, no para autocompletado ni Apply. Su documentación de reglas no indica un límite de tamaño. Las reglas ocupan ventana de contexto, así que manténlas breves.
+- ¿La ayuda de la IA funciona igual en todos los lenguajes de programación?
+- No. El soporte suele ser mejor en lenguajes muy usados como Python y JavaScript. En proyectos con comentarios e identificadores en japonés o chino, el número de tokens varía entre modelos; prueba candidatos como Qwen3.8 o DeepSeek-V4 con tus archivos.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"](https://arxiv.org/abs/2201.11903) — trabajo fundacional sobre razonamiento paso a paso
+- [Veracode, 2026. "GenAI Code Security, Fall 2026"](https://www.veracode.com/blog/fall-2026-genai-code-security/) — tasas de superación de seguridad de 18 modelos
+- [Veracode, 2025. "AI Code Security Report" (Security Magazine)](https://www.securitymagazine.com/articles/101801-ai-introduces-security-vulnerabilities-within-code-in-45-of-cases) — el hallazgo del 45 % de elecciones inseguras
+- [Spracklen et al. "We Have a Package for You!" (USENIX Security 2025)](https://arxiv.org/abs/2406.10279) — tasas de paquetes alucinados en 16 modelos
+- [Peng et al., 2023. "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot"](https://arxiv.org/abs/2302.06590) — 55,8 % más rápido en una tarea de programación
+- [METR, 2025. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) — 19 % más lento en desarrolladores expertos
+- [METR, 2026. Developer productivity experiment update](https://metr.org/blog/2026-02-24-uplift-update/) — por qué las cifras recientes son inciertas
+- ["Benchmarking Prompt Engineering Techniques for Secure Code Generation" (FORGE 2025)](https://arxiv.org/abs/2502.06039) — efecto de los prompts centrados en seguridad
+- ["Prompting Techniques for Secure Code Generation: A Systematic Investigation"](https://arxiv.org/abs/2407.07064) — autocrítica recursiva para código seguro
+- [Continue docs: Rules](https://docs.continue.dev/customize/deep-dives/rules) — cómo entran las reglas en el mensaje de sistema
+- **لكتابة كود أفضل بالذكاء الاصطناعي في 2026: استخدم طلباً منظماً (الدور، الهدف، القيود، تنسيق المخرجات، الحالات الحدية)، واذكر متطلبات الأمان، واختر النموذج بعد تجربته على مهامك، ومرّر كل مخرج على اختبارات وماسح أمني قبل النشر.**\n\nقد يسرّع الذكاء الاصطناعي مهمة محددة النطاق: في تجربة مضبوطة مع Git
+- كتابة كود أفضل بالذكاء الاصطناعي: طلبات منظمة وأنماط آمنة وقوالب إعادة الهيكلة ونماذج Claude وGPT-6.3 Astra وGemini في 2026.
+- 2026-12-13 اعتماداً على منشورات Anthropic وOpenAI وGoogle وVeracode
+- قوالب طلبات لتصحيح الأخطاء وإعادة هيكلة الكود
+- #debugging-and-refactoring-prompts
+- أي أداة برمجة بالذكاء الاصطناعي تناسب قاعدة كودك؟
+- #which-ai-coding-tool-fits-your-codebase
+- أنماط طلب لكود أكثر أماناً
+- #prompt-patterns-for-more-secure-code
+- طلبات منظمة لتوليد الكود، واختيار النموذج، وأنماط آمنة، وقوالب تصحيح الأخطاء وإعادة الهيكلة، وخطوات المراجعة.
+- البرمجة بالذكاء الاصطناعي، هندسة الطلبات، توليد الكود، Claude، GPT-6.3 Astra، Gemini 4، ثغرات أمنية، درجة الحرارة، نافذة السياق
+- لا يوجد نموذج واحد هو الأفضل لكل قاعدة كود. Claude Opus 5.5 وGPT-6.3 Astra وGemini 4 Carbon من النماذج القوية حالياً لدى Anthropic وOpenAI وGoogle. للكود الذي يجب أن يبقى على جهازك يعمل Qwen3 8B عبر Ollama بذاكرة 8 GB. اختبرها على مهامك قبل الاختيار.
+- لا. يذكر تحديث Veracode لخريف 2026 أن نحو 38% من المهام بلا توجيه أمني أنتجت ثغرة قابلة للكشف عبر 18 نموذجاً. راجع كل كود مولّد وشغّل الاختبارات وافحصه (مثل Bandit لـ Python وeslint-plugin-security لـ JavaScript) قبل الإنتاج.
+- يعتمد على المهمة. في تجربة مضبوطة أنجز المطورون مع GitHub Copilot خادم HTTP أسرع بنسبة 55.8%. وفي دراسة METR لعام 2025 استغرق 16 مطوراً خبيراً وقتاً أطول بنسبة 19% مع الذكاء الاصطناعي على مستودعاتهم. وكتبت METR في 2026 أنهم على الأرجح أسرع الآن، لكن بياناتها الجديدة لا تكفي لتحديد المقدار.
+- غالباً لا شيء: ترفض نماذج Claude الحالية القيم غير الافتراضية، وتنصح OpenAI بحذف الحرارة مع GPT-6.3 Astra، ويتجاهلها Gemini 4. في النماذج التي تقبلها، ككثير من المحلية، استخدم 0.1–0.2 للإنتاج و0.7–0.9 للعصف الذهني.
+- التبعيات المُهلوَسة أسماء حزم أو مكتبات يوصي بها النموذج وهي غير موجودة. في دراسة على 16 نموذجاً كانت 19.7% من الحزم الموصى بها مختلقة. ويمكن للمهاجم تسجيل الاسم بكود خبيث (slopsquatting). تحقق من كل حزمة في السجل الرسمي قبل تثبيتها.
+- نعم. مع نموذج مثل Qwen3 8B في Ollama على جهاز بذاكرة 8 GB يجري الاستدلال على عتادك. تأكد أيضاً أن إضافة المحرر لا ترسل كوداً أو بيانات استخدام إلى جهة أخرى. النتائج في المهام المعقدة أضعف من النماذج السحابية الرائدة.
+- لا يوجد معدل أخطاء مستقل وقابل للمقارنة بينهما. كلاهما يقبل قواعد المشروع ويستطيع استخدام سياق كودك. قارنهما على مهام حقيقية من مستودعك، وراجع المخرجات وافحصها في كل الأحوال.
+- إذا احتوى الكود على بيانات شخصية فإرساله معالجة تخضع لـ GDPR: تحتاج أساساً قانونياً، وعادةً عقد معالجة مع المزود (المادة 28)، وأساساً صالحاً لأي نقل خارج الاتحاد الأوروبي. وفي السوق العربية تحقق من قوانين حماية البيانات المحلية. أزل البيانات الحقيقية والأسرار أو استخدم نموذجاً محلياً. هذه ليست استشا
+- ما أنماط الطلب التي تجعل الكود المولّد أكثر أماناً؟
+- اذكر متطلبات الأمان في الطلب، وسمِّ فئات الضعف المطلوب تجنبها (مثل CWE-89 حقن SQL)، ثم اطلب من النموذج مراجعة كوده وإصلاحه. وجدت دراسة في 2025 أن مقدمة طلب تركز على الأمان خفضت الثغرات حتى 56% في نماذج GPT-4o. ومع ذلك افحص الكود.
+- كيف أعيد هيكلة الكود بالذكاء الاصطناعي دون إفساده؟
+- جهّز أولاً اختبارات ناجحة. أعطِ النموذج الملف ومن يستدعيه، وحدد السلوك والواجهات العامة التي يجب ألا تتغير، واطلب تغييراً صغيراً في كل مرة. شغّل الاختبارات بعد كل خطوة واقرأ الفروقات قبل الدمج.
+- هل هناك حد لحجم قواعد Continue.dev في طلب النظام؟
+- يدمج Continue ملفات `.continue/rules` في رسالة النظام لأوضاع Agent وChat وEdit، لا للإكمال التلقائي ولا Apply. ولا تذكر وثائق القواعد حداً للحجم. لكن القواعد تشغل نافذة السياق فاجعلها قصيرة.
+- هل تعمل مساعدة البرمجة بالذكاء الاصطناعي بالطريقة نفسها في كل لغات البرمجة؟
+- لا. الدعم يكون عادةً أقوى للغات واسعة الانتشار مثل Python وJavaScript. وفي المشاريع ذات التعليقات والأسماء باليابانية أو الصينية يختلف عدد الرموز بين النماذج، فاختبر مرشحين مثل Qwen3.8 أو DeepSeek-V4 على ملفاتك.
+- ملفات القواعد وسياق الكود والاستخدام المعتاد لخمسة مساعدين برمجيين بالذكاء الاصطناعي
+- القواعد في .github/copilot-instructions.md. مساعد داخل بيئات التطوير الشائعة وعلى GitHub.
+- القواعد في .cursor/rules. محرر يفهرس مشروعك.
+- القواعد في CLAUDE.md. وكيل يقرأ الملفات ويعدلها في المستودع كله.
+- يقرأ AGENTS.md والمعرفة المحفوظة. وكيل يتولى المهام ويفتح طلبات الدمج.
+- القواعد في QWEN.md. وكيل طرفية مفتوح المصدر يمكنه استخدام نماذج محلية.
+- تغطي الشرائح: 5 عناصر للطلب (الدور والهدف والقيود وتنسيق المخرجات والحالات الحدية)، واختيار النموذج (Claude Opus 5.5 وGPT-6.3 Astra وGemini 4 Carbon)، وChain-of-Thought لتصحيح الأخطاء، ولماذا لم تعد درجة الحرارة تعمل في عدة نماذج حالية، ومخاطر أمان كود الذكاء الاصطناعي. يمكنك تنزيل ملف PDF كبطاقة مر
+- يفيد الذكاء الاصطناعي أكثر في المهام المحددة: أعطه الدور والهدف والقيود وتنسيق المخرجات والحالات الحدية ثم تحقق من النتيجة
+- Claude Opus 5.5 (Anthropic) وGPT-6.3 Astra (OpenAI) وGemini 4 Carbon (Google) من النماذج القوية حالياً؛ جرّبها على كودك قبل اعتماد أحدها
+- استدعاء Chain-of-Thought (CoT) — "استدلّ خطوة بخطوة قبل توليد الكود" — يجعل منطق النموذج قابلًا للفحص ويساعد على اكتشاف أخطاء المنطق
+- راجع كل مخرج: في اختبار Veracode لخريف 2026 أنتج نحو 38% من المهام بلا توجيه أمني ثغرة قابلة للكشف
+- ترفض عدة نماذج حالية درجة الحرارة أو تتجاهلها؛ وإذا كان النموذج يقبلها فأبقها منخفضة (0.1–0.2) للكود
+- يعمل Qwen3 8B عبر Ollama على جهازك بذاكرة 8 GB، فلا تُرسل الطلبات إلى مزود سحابي
+- **الطلبات المنظمة هي الأساس**: توصل نيتك إلى النموذج بوضوح. دون قيود وتنسيق مخرجات وحالات حدية يضطر النموذج إلى التخمين.
+- **فكّر في النماذج المحلية للكود الحساس**: إذا احتوى كودك على بيانات شخصية فحدد الأساس القانوني وعقد المعالجة قبل استخدام واجهات سحابية. يتجنب النموذج المحلي عبر Ollama هذا الإرسال، لكن GDPR يظل سارياً.
+- **الفحص الأمني والتحقق المتقاطع أساسيان**: في اختبار Veracode لخريف 2026 وُجدت ثغرة في نحو 38% من المهام بلا توجيه أمني.
+- **مخرجات أي جلسة برمجة بالذكاء الاصطناعي بجودة التعليمة التي تعطيها — طلب مبهم يُنتج كودًا مبهمًا، أما الطلب المنظم فيمنح النموذج معطيات أكثر بكثير.** نماذج LLM لا "تفهم" مشروعك؛ بل تتنبأ بالرمز التالي الأكثر احتمالًا بناءً على أنماط مُتعلَّمة من مليارات السطور البرمجية.
+- تقدّم Anthropic نموذج Claude Opus 5.5 للبرمجة الوكيلية طويلة المدى، وتصف OpenAI نموذج GPT-6.3 Astra بأنه نموذجها الرئيسي للاستدلال المعقد والبرمجة، وتصف Google نموذج Gemini 4 Carbon بأنه أقوى نماذجها استدلالاً. أوصاف الشركات ليست ترتيباً يخص كودك، ولم يختبر PromptQuorum هذه النماذج مقارنةً ببعضها. ا
+- تقدمه Anthropic للبرمجة الوكيلية
+- جيد في تتبع خطأ عبر عدة ملفات
+- نموذج OpenAI الرئيسي للاستدلال
+- اختبره على نصك وكودك بلغات CJK
+- يعمل على جهازك بذاكرة 8 GB
+- **الطلبات المنظمة التي تحدد الدور والهدف والقيود وتنسيق المخرجات قبل طلب الكود تقلل مساحة التخمين.** كل افتراض يضعه النموذج نيابةً عنك خطأ محتمل. حدد لغة البرمجة وبيئة التشغيل والحالات الحدية ومتطلبات الأداء وتنسيق المخرجات.
+- **استدعاء CoT — طلب من النموذج الاستدلال خطوة بخطوة قبل إنتاج إجابة نهائية — يساعد على اكتشاف أخطاء المنطق من خلال إمكانية فحص منطق النموذج.** للتصحيح، هذا يعني أن النموذج يتتبع مسار الخطأ صراحةً، مما يتيح لك تحديد بالضبط أين ينهار المنطق.
+- debugging-and-refactoring-prompts
+- قوالب طلبات لتصحيح الأخطاء وإعادة هيكلة الكود
+- **عند تصحيح الأخطاء أو إعادة الهيكلة أعطِ النموذج الأدلة والحدود لا الكود وحده.** انسخ هذه القوالب واملأ الأقواس:
+- **تصحيح خطأ:** "يفترض أن دالة [اللغة] هذه [السلوك المتوقع] لكنها مع المدخل [مثال] [السلوك الفعلي]. رسالة الخطأ: [الصقها]. تتبّع التنفيذ خطوة بخطوة، وحدد السبب، ثم اقترح أصغر إصلاح."
+- **إعادة الهيكلة:** "أعد هيكلة [الملف] بهدف [مثلاً تقسيم هذه الدالة]. لا تغيّر السلوك ولا الواجهات العامة. غيّر شيئاً واحداً في كل مرة واشرحه."
+- **الاختبار أولاً:** "قبل أي تغيير اكتب اختبارات تصف السلوك الحالي للدالة [الاسم]، بما فيها المدخلات الفارغة وغير الصالحة."
+- which-ai-coding-tool-fits-your-codebase
+- أي أداة برمجة بالذكاء الاصطناعي تناسب قاعدة كودك؟
+- **الهلوسة في البرمجة بالذكاء الاصطناعي هي مخرجات تبدو معقولة لكنها تشير إلى دوال أو مكتبات أو واجهات غير موجودة.** لا يوجد معدل هلوسة مستقل وقابل للمقارنة لهذه الأدوات، لذا قارن بينها من حيث مكان القواعد الدائمة وكيف تحصل على السياق من كودك.
+- `.github/copilot-instructions.md`
+- الملفات المفتوحة وفهرس المستودع
+- فرق تريد محرراً قائماً على الذكاء
+- يقرأ الملفات ويبحث فيها عند الحاجة
+- الخلفية وإعادة هيكلة عدة ملفات
+- `AGENTS.md` ومعرفة محفوظة
+- المصدر المفتوح والنماذج المحلية
+- **الكود الذي يعمل ليس بالضرورة آمناً.** وجد تقرير Veracode لعام 2025 أن النماذج اختارت التنفيذ غير الآمن في 45% من الحالات التي توفر فيها خيار آمن. ويذكر [تحديث خريف 2026](https://www.veracode.com/blog/fall-2026-genai-code-security/) على 18 نموذجاً أن متوسط اجتياز الأمان 62%، أي أن نحو 38% من المهام
+- **التبعيات المُهلوَسة** — توصي النماذج بحزم غير موجودة. وجدت دراسة على 16 نموذجاً و576,000 عينة كود ([Spracklen et al.](https://arxiv.org/abs/2406.10279)) أن 19.7% من الحزم الموصى بها مختلقة: 5.2% على الأقل في النماذج التجارية و21.7% في مفتوحة المصدر. ويمكن للمهاجم تسجيل الاسم بكود خبيث (slopsquatti
+- prompt-patterns-for-more-secure-code
+- أنماط طلب لكود أكثر أماناً
+- **اطلب الأمان صراحةً: قد لا يطبق النموذج متطلباً لم تذكره.** في [اختبار معياري لعام 2025](https://arxiv.org/abs/2502.06039) خفضت مقدمة طلب تركز على الأمان الثغرات حتى 56% في GPT-4o وGPT-4o-mini. قد تختلف النتائج مع نماذج أخرى.
+- **مقدمة أمنية:** "أنت تكتب كوداً آمناً. تحقق من كل المدخلات، واستخدم استعلامات ذات معاملات، وأبقِ الأسرار خارج الكود، ولا تسجل بيانات شخصية."
+- **سمِّ نقطة الضعف:** "تجنب CWE-89 (حقن SQL) وCWE-79 (البرمجة عبر المواقع)، وبيّن أين تمنع كلاً منهما."
+- **مراجعة ذاتية:** "راجع كودك بحثاً عن ثغرات أمنية واذكرها ثم أعد نسخة مصححة." هذه فكرة [النقد والتحسين المتكرر](https://arxiv.org/abs/2407.07064).
+- **ضبط الحزم:** "استخدم هذه التبعيات فقط: [القائمة]. إن احتجت غيرها فاسأل أولاً ووضح السبب."
+- **إرسال الطلب نفسه إلى عدة نماذج يُظهر الاختلافات، فتعرف أين تتحقق قبل قبول تبعية أو تنفيذ.**
+- ترسل PromptQuorum طلباً واحداً إلى عدة مزودين في آنٍ واحد وتعرض الإجابات جنباً إلى جنب. حيث تختلف Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon على حزمة أو أسلوب، تحقق قبل الدمج. الاتفاق ليس دليلاً: تأكد من أسماء الحزم في السجل واختبر الكود.
+- **[درجة الحرارة (T)](/ar/prompt-engineering/temperature-and-top-p-control-ai-creativity) تتحكم في عشوائية المخرجات، لكن عدة نماذج حالية لم تعد تسمح بضبطها.** ترفض نماذج Claude الحالية القيم غير الافتراضية، وتنصح OpenAI بحذفها مع GPT-6.3 Astra، ويتجاهل Gemini 4 القيم المخصصة. وجّه هذه النماذج بالطلب:
+- حيث لا يزال النموذج يقبلها، مثل كثير من النماذج المحلية في Ollama، استخدم 0.1–0.2 لكود الإنتاج و0.7–0.9 لاستكشاف الأفكار فقط. درجة الحرارة المنخفضة لا تجعل الكود صحيحاً.
+- **نافذة السياق هي أقصى عدد من الرموز (المدخلات والمخرجات) يعالجه النموذج في طلب واحد.** النافذة الأكبر تتيح للنموذج رؤية مزيد من كودك، وهذا يفيد في إعادة هيكلة عدة ملفات. تعمل النماذج المحلية عادةً بنافذة أصغر بكثير:
+- تتسع لمهام كبيرة متعددة الملفات
+- تتسع لمهام كبيرة متعددة الملفات
+- تتسع لمهام كبيرة متعددة الملفات
+- **تنظر الفرق الأوروبية غالباً في Mistral AI (فرنسا) عندما تهم إقامة البيانات.** تنشر Mistral نماذج مفتوحة الأوزان يمكن استضافتها ذاتياً. يبقى الكود على بنيتك، لكن التزامات GDPR وقانون الذكاء الاصطناعي الأوروبي تظل رهناً بما تعالجه وكيف تستخدم النظام.
+- **إسبانيا وأمريكا اللاتينية:** ينطبق LOPD-GDD في إسبانيا عندما يعالج الكود بيانات شخصية. وفي أمريكا اللاتينية راجع اللوائح المحلية (LGPD في البرازيل، والقانون 1581 في كولومبيا، وLFPDPPP في المكسيك) قبل إرسال كود يحوي بيانات مستخدمين إلى واجهات سحابية.
+- تستخدم فرق في الصين نماذج مفتوحة الأوزان مثل Qwen3.8 (Alibaba) وDeepSeek-V4، ومنها النشر المحلي. وتنظم الإجراءات المؤقتة الصينية للذكاء الاصطناعي التوليدي (2023) الخدمات المقدمة للجمهور، فتحقق من انطباقها على منتجك.
+- **اعتبار مخرجات الذكاء الاصطناعي جاهزة للنشر:** ينتج كوداً معقول المظهر لا كوداً مُتحققاً منه. كل مخرج يحتاج مراجعة واختبارات وفحصاً أمنياً قبل النشر.
+- **افتراض أن لكل نموذج إعداد حرارة:** ترفضها عدة نماذج حالية أو تتجاهلها. حيث تعمل أبقها بين 0.1 و0.2 للكود، وإلا فقيّد المخرجات في الطلب.
+- **قبول أسماء حزم مُهلوَسة:** قبل تنفيذ pip install أو npm install تأكد أن الحزمة المقترحة موجودة في PyPI أو npm ومن ناشرها وتاريخها. الحزمة الحديثة قليلة التنزيلات علامة تحذير.
+- **قيّد المخرجات.** اطلب حلاً واحداً بتنسيق محدد. اضبط درجة الحرارة على 0.1–0.2 فقط في النماذج التي لا تزال تقبلها.
+- **شغّل الاختبارات وماسحاً أمنياً وتحققاً متقاطعاً.** لا تنشر كود الذكاء الاصطناعي دون: (1) اختبارات، (2) ماسح أمني (Bandit لـ Python وeslint-plugin-security لـ JavaScript)، (3) رأي ثانٍ، مثل عرض عدة نماذج جنباً إلى جنب في PromptQuorum لكشف التبعيات المشكوك فيها.
+- لا يوجد نموذج واحد هو الأفضل لكل قاعدة كود. Claude Opus 5.5 وGPT-6.3 Astra وGemini 4 Carbon من النماذج القوية حالياً لدى Anthropic وOpenAI وGoogle. للكود الذي يجب أن يبقى على جهازك يعمل Qwen3 8B عبر Ollama بذاكرة 8 GB. اختبرها على مهامك قبل الاختيار.
+- لا. يذكر تحديث Veracode لخريف 2026 أن نحو 38% من المهام بلا توجيه أمني أنتجت ثغرة قابلة للكشف عبر 18 نموذجاً. راجع كل كود مولّد وشغّل الاختبارات وافحصه (مثل Bandit لـ Python وeslint-plugin-security لـ JavaScript) قبل الإنتاج.
+- يعتمد على المهمة. في تجربة مضبوطة أنجز المطورون مع GitHub Copilot خادم HTTP أسرع بنسبة 55.8%. وفي دراسة METR لعام 2025 استغرق 16 مطوراً خبيراً وقتاً أطول بنسبة 19% مع الذكاء الاصطناعي على مستودعاتهم. وكتبت METR في 2026 أنهم على الأرجح أسرع الآن، لكن بياناتها الجديدة لا تكفي لتحديد المقدار.
+- غالباً لا شيء: ترفض نماذج Claude الحالية القيم غير الافتراضية، وتنصح OpenAI بحذف الحرارة مع GPT-6.3 Astra، ويتجاهلها Gemini 4. في النماذج التي تقبلها، ككثير من المحلية، استخدم 0.1–0.2 للإنتاج و0.7–0.9 للعصف الذهني.
+- التبعيات المُهلوَسة أسماء حزم أو مكتبات يوصي بها النموذج وهي غير موجودة. في دراسة على 16 نموذجاً كانت 19.7% من الحزم الموصى بها مختلقة. ويمكن للمهاجم تسجيل الاسم بكود خبيث (slopsquatting). تحقق من كل حزمة في السجل الرسمي قبل تثبيتها.
+- نعم. مع نموذج مثل Qwen3 8B في Ollama على جهاز بذاكرة 8 GB يجري الاستدلال على عتادك. تأكد أيضاً أن إضافة المحرر لا ترسل كوداً أو بيانات استخدام إلى جهة أخرى. النتائج في المهام المعقدة أضعف من النماذج السحابية الرائدة.
+- لا يوجد معدل أخطاء مستقل وقابل للمقارنة بينهما. كلاهما يقبل قواعد المشروع ويستطيع استخدام سياق كودك. قارنهما على مهام حقيقية من مستودعك، وراجع المخرجات وافحصها في كل الأحوال.
+- إذا احتوى الكود على بيانات شخصية فإرساله معالجة تخضع لـ GDPR: تحتاج أساساً قانونياً، وعادةً عقد معالجة مع المزود (المادة 28)، وأساساً صالحاً لأي نقل خارج الاتحاد الأوروبي. وفي السوق العربية تحقق من قوانين حماية البيانات المحلية. أزل البيانات الحقيقية والأسرار أو استخدم نموذجاً محلياً. هذه ليست استشا
+- ما أنماط الطلب التي تجعل الكود المولّد أكثر أماناً؟
+- اذكر متطلبات الأمان في الطلب، وسمِّ فئات الضعف المطلوب تجنبها (مثل CWE-89 حقن SQL)، ثم اطلب من النموذج مراجعة كوده وإصلاحه. وجدت دراسة في 2025 أن مقدمة طلب تركز على الأمان خفضت الثغرات حتى 56% في نماذج GPT-4o. ومع ذلك افحص الكود.
+- كيف أعيد هيكلة الكود بالذكاء الاصطناعي دون إفساده؟
+- جهّز أولاً اختبارات ناجحة. أعطِ النموذج الملف ومن يستدعيه، وحدد السلوك والواجهات العامة التي يجب ألا تتغير، واطلب تغييراً صغيراً في كل مرة. شغّل الاختبارات بعد كل خطوة واقرأ الفروقات قبل الدمج.
+- هل هناك حد لحجم قواعد Continue.dev في طلب النظام؟
+- يدمج Continue ملفات `.continue/rules` في رسالة النظام لأوضاع Agent وChat وEdit، لا للإكمال التلقائي ولا Apply. ولا تذكر وثائق القواعد حداً للحجم. لكن القواعد تشغل نافذة السياق فاجعلها قصيرة.
+- هل تعمل مساعدة البرمجة بالذكاء الاصطناعي بالطريقة نفسها في كل لغات البرمجة؟
+- لا. الدعم يكون عادةً أقوى للغات واسعة الانتشار مثل Python وJavaScript. وفي المشاريع ذات التعليقات والأسماء باليابانية أو الصينية يختلف عدد الرموز بين النماذج، فاختبر مرشحين مثل Qwen3.8 أو DeepSeek-V4 على ملفاتك.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"](https://arxiv.org/abs/2201.11903) — البحث المؤسس للاستدلال خطوة بخطوة
+- [Veracode, 2026. "GenAI Code Security, Fall 2026"](https://www.veracode.com/blog/fall-2026-genai-code-security/) — معدلات اجتياز الأمان لـ 18 نموذجاً
+- [Veracode, 2025. "AI Code Security Report" (Security Magazine)](https://www.securitymagazine.com/articles/101801-ai-introduces-security-vulnerabilities-within-code-in-45-of-cases) — نتيجة 45% من الاختيارات غير الآمنة
+- [Spracklen et al. "We Have a Package for You!" (USENIX Security 2025)](https://arxiv.org/abs/2406.10279) — معدلات الحزم المُهلوَسة في 16 نموذجاً
+- [Peng et al., 2023. "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot"](https://arxiv.org/abs/2302.06590) — أسرع بنسبة 55.8% في مهمة برمجية
+- [METR, 2025. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) — تباطؤ 19% لدى مطورين خبراء
+- [METR, 2026. Developer productivity experiment update](https://metr.org/blog/2026-02-24-uplift-update/) — لماذا الأرقام الأحدث غير مؤكدة
+- ["Benchmarking Prompt Engineering Techniques for Secure Code Generation" (FORGE 2025)](https://arxiv.org/abs/2502.06039) — أثر الطلبات المركزة على الأمان
+- ["Prompting Techniques for Secure Code Generation: A Systematic Investigation"](https://arxiv.org/abs/2407.07064) — النقد الذاتي المتكرر لكود آمن
+- [Continue docs: Rules](https://docs.continue.dev/customize/deep-dives/rules) — كيف تدخل القواعد رسالة النظام
+- **Para escrever um código melhor com IA em 2026: use um prompt estruturado (papel, objetivo, restrições, formato de saída, casos extremos), nomeie os requisitos de segurança, escolha o modelo testando-o nas suas próprias tarefas e passe cada saída por testes e um scanner de segurança antes da implan
+- 2026-12-13 com publicações da Anthropic, OpenAI, Google e Veracode
+- Prompts estruturados para código melhor com IA, padrões seguros, modelos de refatoração e Claude, GPT-6.3 Astra e Gemini em 2026.
+- Arquivos de regras, contexto do código e uso típico de cinco assistentes de programação com IA
+- Regras em .github/copilot-instructions.md. Assistente em IDEs comuns e no GitHub.
+- Regras em .cursor/rules. Editor que indexa seu projeto.
+- Regras em CLAUDE.md. Agente que lê e edita arquivos em todo o repositório.
+- Lê AGENTS.md e conhecimento salvo. Agente que assume tickets e abre pull requests.
+- Regras em QWEN.md. Agente de terminal de código aberto que pode usar modelos locais.
+- Modelos de prompt para depurar e refatorar
+- #debugging-and-refactoring-prompts
+- Qual ferramenta de IA combina com sua base de código?
+- #which-ai-coding-tool-fits-your-codebase
+- Padrões de prompt para um código mais seguro
+- #prompt-patterns-for-more-secure-code
+- Prompts estruturados para gerar código com IA, escolha de modelo, padrões seguros, modelos de depuração e refatoração e revisão.
+- codificação com IA, prompt engineering, geração de código, Claude, GPT-6.3 Astra, Gemini 4, vulnerabilidades de segurança, temperatura, janela de contexto
+- Não há um melhor modelo único para todo código. Claude Opus 5.5, GPT-6.3 Astra e Gemini 4 Carbon são modelos atuais de ponta da Anthropic, OpenAI e Google. Para código que precisa ficar na sua máquina, o Qwen3 8B roda via Ollama com 8 GB de RAM. Teste nas suas tarefas antes de escolher.
+- Não. A atualização da Veracode do outono de 2026 informa que, em 18 modelos, cerca de 38% das tarefas sem orientação de segurança geraram uma vulnerabilidade detectável. Revise todo código gerado, rode testes e analise-o (por exemplo, Bandit para Python, eslint-plugin-security para JavaScript) antes
+- Muitas vezes nenhuma: os modelos Claude atuais rejeitam valores diferentes do padrão, a OpenAI orienta remover a temperatura no GPT-6.3 Astra e o Gemini 4 a ignora. Em modelos que a aceitam, como muitos locais, use 0,1–0,2 para produção e 0,7–0,9 para brainstorming.
+- Dependências alucinadas são nomes de pacotes ou bibliotecas que o modelo recomenda, mas que não existem. Em um estudo com 16 modelos, 19,7% dos pacotes recomendados eram inventados. Um atacante pode registrar o nome com código malicioso (slopsquatting). Verifique cada pacote no registro oficial ante
+- Sim. Com um modelo como o Qwen3 8B no Ollama em uma máquina de 8 GB de RAM, a inferência acontece no seu hardware. Confira se o plugin do editor não envia também código ou telemetria. Em tarefas complexas, o resultado fica abaixo dos principais modelos na nuvem.
+- Depende da tarefa. Em um experimento controlado, desenvolvedores com GitHub Copilot criaram um servidor HTTP 55,8% mais rápido. No estudo da METR de 2025, 16 desenvolvedores experientes de código aberto levaram 19% mais tempo com IA nos próprios repositórios. A METR escreveu em 2026 que provavelment
+- Não. O suporte costuma ser melhor em linguagens muito usadas como Python e JavaScript. Em projetos com comentários e identificadores em japonês ou chinês, a contagem de tokens varia entre modelos; teste candidatos como Qwen3.8 ou DeepSeek-V4 nos seus arquivos.
+- Não há uma taxa de bugs independente e comparável entre os dois. Ambos aceitam regras de projeto e podem usar o contexto do seu código. Compare-os em alguns tickets reais do seu repositório e, em qualquer caso, revise e analise a saída.
+- Se o código contém dados pessoais, o envio é um tratamento sujeito à LGPD. É preciso ter base legal, um contrato adequado com o provedor e, para transferência internacional, cumprir o Capítulo V e as regras da ANPD. Remova dados reais e segredos do código ou use um modelo local via Ollama. Isto não 
+- Quais padrões de prompt deixam o código gerado por IA mais seguro?
+- Informe os requisitos de segurança no prompt, nomeie as fraquezas a evitar (por exemplo, CWE-89, injeção de SQL) e depois peça ao modelo que revise o próprio código e o corrija. Um estudo de 2025 mostrou que um prefixo focado em segurança reduziu vulnerabilidades em até 56% em modelos GPT-4o. Ainda 
+- Como refatorar código com IA sem quebrá-lo?
+- Tenha antes testes que passem. Dê ao modelo o arquivo e quem o chama, diga qual comportamento e quais interfaces públicas não podem mudar e peça uma alteração pequena por vez. Rode os testes após cada passo e leia o diff antes do merge.
+- Existe limite de tamanho para regras do Continue.dev no prompt de sistema?
+- O Continue combina os arquivos de `.continue/rules` na mensagem de sistema para Agent, Chat e Edit, não para autocomplete nem Apply. A documentação de regras não informa limite de tamanho. As regras ocupam a janela de contexto, então mantenha-as curtas.
+- A apresentação cobre: 5 elementos de um prompt (papel, objetivo, restrições, formato de saída, casos extremos), escolha de modelo (Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon), Chain-of-Thought para depuração, por que a temperatura deixou de funcionar em vários modelos atuais e riscos de seguran
+- A IA ajuda mais em tarefas bem delimitadas: informe papel, objetivo, restrições, formato de saída e casos extremos, e verifique o resultado
+- Claude Opus 5.5 (Anthropic), GPT-6.3 Astra (OpenAI) e Gemini 4 Carbon (Google) são modelos atuais de ponta; teste-os no seu código antes de padronizar um
+- Prompting Chain-of-Thought (CoT) — "raciocine passo a passo antes de gerar código" — torna a lógica do modelo inspecionável e ajuda a encontrar erros de lógica
+- Revise cada saída: no teste da Veracode do outono de 2026, cerca de 38% das tarefas sem orientação de segurança geraram uma vulnerabilidade detectável
+- Vários modelos atuais rejeitam ou ignoram a temperatura; se um modelo ainda a aceita, mantenha-a baixa (0,1–0,2) para código
+- O Qwen3 8B roda via Ollama na sua máquina com 8 GB de RAM, então os prompts não são enviados a um provedor de nuvem
+- **A saída de qualquer sessão de codificação com IA é tão boa quanto a instrução que você dá — um prompt vago produz código vago, um prompt estruturado dá ao modelo muito mais com o que trabalhar.** LLMs não "entendem" seu projeto; eles preveem o próximo token mais provável com base em padrões aprend
+- A Anthropic posiciona o Claude Opus 5.5 para programação agêntica de longa duração, a OpenAI apresenta o GPT-6.3 Astra como seu modelo principal para raciocínio complexo e código, e o Google descreve o Gemini 4 Carbon como seu modelo de raciocínio mais forte. Descrições de fornecedores não são um ra
+- A Anthropic o posiciona para programação agêntica
+- Bom para rastrear um erro por vários arquivos
+- Modelo principal da OpenAI para raciocínio
+- Janela de contexto de 1M de tokens
+- Teste com seu texto e código CJK
+- Roda no seu hardware; 8 GB de RAM
+- **Prompts estruturados, que definem papel, objetivo, restrições e formato de saída antes de pedir código, deixam menos espaço para adivinhação.** Cada suposição que o modelo faz por você é um erro possível. Informe a linguagem, o ambiente de execução, os casos extremos, as exigências de desempenho e
+- **O prompting CoT — pedindo ao modelo que raciocine passo a passo antes de produzir uma resposta final — ajuda a encontrar erros de lógica por meio da inspecionabilidade da lógica do modelo.** Para depuração, isso significa que o modelo rastreia o caminho do erro explicitamente, permitindo que você 
+- debugging-and-refactoring-prompts
+- Modelos de prompt para depurar e refatorar
+- **Para depurar ou refatorar, dê ao modelo as evidências e os limites, não só o código.** Copie estes modelos e preencha os colchetes:
+- **Depurar:** "Esta função em [linguagem] deveria [comportamento esperado], mas com a entrada [exemplo] ela [comportamento real]. Mensagem de erro: [colar]. Rastreie a execução passo a passo, diga a causa e proponha a menor correção."
+- **Refatorar:** "Refatore [arquivo] para [objetivo, por exemplo dividir esta função]. Não altere o comportamento nem as interfaces públicas. Mude uma coisa por vez e explique cada mudança."
+- **Testes primeiro:** "Antes de mudar qualquer coisa, escreva testes que descrevam o comportamento atual de [função], incluindo entradas vazias e inválidas."
+- which-ai-coding-tool-fits-your-codebase
+- Qual ferramenta de IA combina com sua base de código?
+- **Uma alucinação na programação com IA é uma saída plausível que cita funções, bibliotecas ou APIs inexistentes.** Não há uma taxa de alucinação independente e comparável para essas ferramentas; compare-as pelo local das regras e por como obtêm contexto do seu código.
+- `.github/copilot-instructions.md`
+- Arquivos abertos e índice do repositório
+- Equipes que querem um editor com IA
+- Lê e busca arquivos quando precisa
+- Backend, refatoração de vários arquivos
+- `AGENTS.md`, conhecimento salvo
+- Trabalha em ambiente próprio
+- Do ticket ao pull request
+- Lê arquivos pelo terminal
+- Código aberto, modelos locais
+- **Código que funciona não é o mesmo que código seguro.** O relatório da Veracode de 2025 mostrou que os modelos escolheram a implementação insegura em 45% dos casos em que havia uma segura. A [atualização do outono de 2026](https://www.veracode.com/blog/fall-2026-genai-code-security/), com 18 modelo
+- **Dependências alucinadas** — Os modelos recomendam pacotes que não existem. Um estudo com 16 modelos e 576.000 amostras de código ([Spracklen et al.](https://arxiv.org/abs/2406.10279)) constatou que 19,7% dos pacotes recomendados eram inventados: pelo menos 5,2% nos modelos comerciais e 21,7% nos d
+- prompt-patterns-for-more-secure-code
+- Padrões de prompt para um código mais seguro
+- **Peça segurança de forma explícita: o modelo pode não aplicar um requisito que não recebeu.** Em um [benchmark de 2025](https://arxiv.org/abs/2502.06039), um prefixo focado em segurança reduziu vulnerabilidades em até 56% no GPT-4o e no GPT-4o-mini. Em outros modelos o resultado pode ser diferente.
+- **Prefixo de segurança:** "Você escreve código seguro. Valide toda entrada, use consultas parametrizadas, mantenha segredos fora do código e não registre dados pessoais."
+- **Nomeie a fraqueza:** "Evite CWE-89 (injeção de SQL) e CWE-79 (cross-site scripting). Mostre onde cada uma é impedida."
+- **Autorrevisão:** "Procure falhas de segurança no seu código, liste-as e devolva uma versão corrigida." É a ideia da [crítica e melhoria recursiva](https://arxiv.org/abs/2407.07064).
+- **Controle de pacotes:** "Use apenas estas dependências: [lista]. Se precisar de outra, pergunte antes e explique o motivo."
+- **Enviar o mesmo prompt a vários modelos mostra as diferenças, e você sabe onde conferir antes de aceitar uma dependência ou implementação.**
+- O PromptQuorum envia um prompt a vários provedores de IA ao mesmo tempo e mostra as respostas lado a lado. Onde Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon discordarem sobre um pacote ou abordagem, investigue antes do commit. Concordância não é prova: confira os pacotes no registro e teste o cód
+- **A [temperatura (T)](/pt/prompt-engineering/temperature-and-top-p-control-ai-creativity) controla a aleatoriedade da saída, mas vários modelos atuais já não permitem ajustá-la.** Os modelos Claude atuais rejeitam valores diferentes do padrão, a OpenAI orienta removê-la no GPT-6.3 Astra e o Gemini 4
+- Onde o modelo ainda a aceita, como muitos modelos locais no Ollama, use 0,1–0,2 para código de produção e 0,7–0,9 apenas para explorar abordagens. Temperatura baixa não torna o código correto.
+- **A janela de contexto é o máximo de tokens (entrada mais saída) que um modelo processa em uma requisição.** Uma janela maior mostra mais do seu código, o que ajuda a refatorar vários arquivos. Modelos locais costumam rodar com uma janela bem menor:
+- Espaço para tarefas grandes com vários arquivos
+- Espaço para tarefas grandes com vários arquivos
+- Espaço para tarefas grandes com vários arquivos
+- **Equipes brasileiras que tratam dados pessoais no código-fonte precisam avaliar a inferência local antes de enviar trechos a serviços de nuvem no exterior.** A LGPD (Lei 13.709/2018) exige medidas de proteção no tratamento de dados pessoais, e a transferência internacional segue o Capítulo V e as r
+- Equipes europeias costumam considerar a Mistral AI (França) quando a residência de dados importa. A Mistral publica modelos de pesos abertos que podem ser auto-hospedados; as obrigações do GDPR e do AI Act da UE continuam dependendo do uso.
+- Empresas chinesas usam modelos de pesos abertos como Qwen3.8 (Alibaba) e DeepSeek-V4, também em instalações próprias. Já equipes japonesas que precisam manter o código interno podem rodar um modelo local via Ollama.
+- **Tratar a saída da IA como pronta para implantar:** a IA gera código plausível, não verificado. Toda saída precisa de revisão, testes e análise de segurança antes da implantação.
+- **Supor que todo modelo tem temperatura:** vários modelos atuais a rejeitam ou ignoram. Onde funciona, mantenha 0,1–0,2 para código; nos demais, delimite a saída no prompt.
+- **Aceitar nomes de pacotes alucinados:** antes de rodar pip install ou npm install, confirme que o pacote sugerido existe no PyPI ou npm, quem o publica e há quanto tempo. Pacote novo com poucos downloads é sinal de alerta.
+- **Delimite a saída.** Peça uma única solução em formato exato. Defina a temperatura (T) em 0,1–0,2 apenas em modelos que ainda a aceitam.
+- **Rode testes, um scanner de segurança e uma checagem cruzada.** Nunca implante código de IA sem: (1) testes, (2) um scanner (Bandit para Python, eslint-plugin-security para JavaScript) e (3) uma segunda opinião, por exemplo vários modelos lado a lado no PromptQuorum, para detectar dependências duvi
+- Não há um melhor modelo único para todo código. Claude Opus 5.5, GPT-6.3 Astra e Gemini 4 Carbon são modelos atuais de ponta da Anthropic, OpenAI e Google. Para código que precisa ficar na sua máquina, o Qwen3 8B roda via Ollama com 8 GB de RAM. Teste nas suas tarefas antes de escolher.
+- Não. A atualização da Veracode do outono de 2026 informa que, em 18 modelos, cerca de 38% das tarefas sem orientação de segurança geraram uma vulnerabilidade detectável. Revise todo código gerado, rode testes e analise-o (por exemplo, Bandit para Python, eslint-plugin-security para JavaScript) antes
+- Muitas vezes nenhuma: os modelos Claude atuais rejeitam valores diferentes do padrão, a OpenAI orienta remover a temperatura no GPT-6.3 Astra e o Gemini 4 a ignora. Em modelos que a aceitam, como muitos locais, use 0,1–0,2 para produção e 0,7–0,9 para brainstorming.
+- Dependências alucinadas são nomes de pacotes ou bibliotecas que o modelo recomenda, mas que não existem. Em um estudo com 16 modelos, 19,7% dos pacotes recomendados eram inventados. Um atacante pode registrar o nome com código malicioso (slopsquatting). Verifique cada pacote no registro oficial ante
+- Sim. Com um modelo como o Qwen3 8B no Ollama em uma máquina de 8 GB de RAM, a inferência acontece no seu hardware. Confira se o plugin do editor não envia também código ou telemetria. Em tarefas complexas, o resultado fica abaixo dos principais modelos na nuvem.
+- Depende da tarefa. Em um experimento controlado, desenvolvedores com GitHub Copilot criaram um servidor HTTP 55,8% mais rápido. No estudo da METR de 2025, 16 desenvolvedores experientes de código aberto levaram 19% mais tempo com IA nos próprios repositórios. A METR escreveu em 2026 que provavelment
+- Não. O suporte costuma ser melhor em linguagens muito usadas como Python e JavaScript. Em projetos com comentários e identificadores em japonês ou chinês, a contagem de tokens varia entre modelos; teste candidatos como Qwen3.8 ou DeepSeek-V4 nos seus arquivos.
+- Não há uma taxa de bugs independente e comparável entre os dois. Ambos aceitam regras de projeto e podem usar o contexto do seu código. Compare-os em alguns tickets reais do seu repositório e, em qualquer caso, revise e analise a saída.
+- Se o código contém dados pessoais, o envio é um tratamento sujeito à LGPD. É preciso ter base legal, um contrato adequado com o provedor e, para transferência internacional, cumprir o Capítulo V e as regras da ANPD. Remova dados reais e segredos do código ou use um modelo local via Ollama. Isto não 
+- Quais padrões de prompt deixam o código gerado por IA mais seguro?
+- Informe os requisitos de segurança no prompt, nomeie as fraquezas a evitar (por exemplo, CWE-89, injeção de SQL) e depois peça ao modelo que revise o próprio código e o corrija. Um estudo de 2025 mostrou que um prefixo focado em segurança reduziu vulnerabilidades em até 56% em modelos GPT-4o. Ainda 
+- Como refatorar código com IA sem quebrá-lo?
+- Tenha antes testes que passem. Dê ao modelo o arquivo e quem o chama, diga qual comportamento e quais interfaces públicas não podem mudar e peça uma alteração pequena por vez. Rode os testes após cada passo e leia o diff antes do merge.
+- Existe limite de tamanho para regras do Continue.dev no prompt de sistema?
+- O Continue combina os arquivos de `.continue/rules` na mensagem de sistema para Agent, Chat e Edit, não para autocomplete nem Apply. A documentação de regras não informa limite de tamanho. As regras ocupam a janela de contexto, então mantenha-as curtas.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"](https://arxiv.org/abs/2201.11903) — artigo fundador sobre raciocínio passo a passo
+- [Veracode, 2026. "GenAI Code Security, Fall 2026"](https://www.veracode.com/blog/fall-2026-genai-code-security/) — taxas de aprovação em segurança de 18 modelos
+- [Veracode, 2025. "AI Code Security Report" (Security Magazine)](https://www.securitymagazine.com/articles/101801-ai-introduces-security-vulnerabilities-within-code-in-45-of-cases) — o achado de 45% de escolhas inseguras
+- [Spracklen et al. "We Have a Package for You!" (USENIX Security 2025)](https://arxiv.org/abs/2406.10279) — taxas de pacotes alucinados em 16 modelos
+- [Peng et al., 2023. "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot"](https://arxiv.org/abs/2302.06590) — 55,8% mais rápido em uma tarefa de programação
+- [METR, 2025. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) — 19% mais lento em desenvolvedores experientes
+- [METR, 2026. Developer productivity experiment update](https://metr.org/blog/2026-02-24-uplift-update/) — por que os números recentes são incertos
+- ["Benchmarking Prompt Engineering Techniques for Secure Code Generation" (FORGE 2025)](https://arxiv.org/abs/2502.06039) — efeito de prompts focados em segurança
+- ["Prompting Techniques for Secure Code Generation: A Systematic Investigation"](https://arxiv.org/abs/2407.07064) — autocrítica recursiva para código seguro
+- [Continue docs: Rules](https://docs.continue.dev/customize/deep-dives/rules) — como as regras entram na mensagem de sistema
+- **Pour écrire un meilleur code avec l\'IA en 2026 : utilisez un prompt structuré (rôle, objectif, contraintes, format de sortie, cas limites), nommez les exigences de sécurité, choisissez le modèle après essai sur vos propres tâches et passez chaque résultat par des tests et un scanner de sécurité a
+- Prompts structurés pour un meilleur code IA, motifs sécurisés, modèles de refactorisation et Claude, GPT-6.3 Astra, Gemini en 2026.
+- 2026-12-13 à partir des publications d\'Anthropic, OpenAI, Google et Veracode
+- Modèles de prompt pour déboguer et refactoriser
+- #debugging-and-refactoring-prompts
+- Quel outil de codage IA convient à votre base de code ?
+- #which-ai-coding-tool-fits-your-codebase
+- Motifs de prompt pour un code plus sûr
+- #prompt-patterns-for-more-secure-code
+- Prompts structurés pour le code généré par IA, choix du modèle, motifs sécurisés, modèles de débogage et de refactorisation et relecture.
+- Codage IA, ingénierie des prompts, génération de code, Claude, GPT-6.3 Astra, Gemini 4, vulnérabilités de sécurité, température, fenêtre de contexte
+- Aucun modèle n\'est le meilleur pour tous les codes. Claude Opus 5.5, GPT-6.3 Astra et Gemini 4 Carbon sont des modèles haut de gamme actuels d\'Anthropic, OpenAI et Google. Pour un code qui doit rester sur votre machine, Qwen3 8B fonctionne via Ollama avec 8 Go de RAM. Testez sur vos propres tâches
+- Non. La mise à jour Veracode de l\'automne 2026 indique que, sur 18 modèles, environ 38 % des tâches sans consigne de sécurité produisaient une vulnérabilité détectable. Relisez tout code généré, lancez les tests et analysez-le (par exemple Bandit pour Python, eslint-plugin-security pour JavaScript)
+- Cela dépend de la tâche. Dans une expérience contrôlée, les développeurs équipés de GitHub Copilot ont créé un serveur HTTP 55,8 % plus vite. Dans l\'étude METR de 2025, 16 développeurs open source expérimentés ont mis 19 % de temps en plus avec l\'IA sur leurs propres dépôts. METR a écrit en 2026 q
+- Non. La prise en charge est généralement meilleure pour les langages très répandus comme Python et JavaScript. Pour les projets avec commentaires ou identifiants en japonais ou en chinois, le nombre de tokens varie selon le modèle : testez par exemple Qwen3.8 ou DeepSeek-V4 sur vos fichiers.
+- Souvent aucune : les modèles Claude actuels refusent les valeurs non par défaut, OpenAI demande de retirer la température pour GPT-6.3 Astra et Gemini 4 l\'ignore. Sur les modèles qui l\'acceptent, comme beaucoup de modèles locaux, utilisez 0,1–0,2 pour la production et 0,7–0,9 pour le brainstorming
+- Les dépendances hallucinées sont des noms de paquets ou de bibliothèques recommandés par le modèle mais inexistants. Dans une étude sur 16 modèles, 19,7 % des paquets recommandés étaient inventés. Un attaquant peut enregistrer ce nom avec du code malveillant (slopsquatting). Vérifiez chaque paquet d
+- Oui. Avec un modèle comme Qwen3 8B dans Ollama sur une machine de 8 Go de RAM, l\'inférence se fait sur votre matériel. Vérifiez que l\'extension de votre éditeur n\'envoie pas aussi du code ou de la télémétrie ailleurs. Sur les tâches complexes, les résultats restent inférieurs à ceux des modèles c
+- Il n\'existe pas de taux de bugs indépendant et comparable entre les deux. Tous deux acceptent des règles de projet et peuvent exploiter le contexte de votre code. Comparez-les sur quelques tickets réels de votre dépôt, et relisez et analysez la sortie dans tous les cas.
+- Le RGPD s\'applique si le code envoyé contient des données personnelles. Il faut alors une base légale, en principe un contrat de sous-traitance avec le fournisseur (article 28) et, pour un transfert hors UE, un fondement adapté. Retirez les données réelles et les secrets du code, ou utilisez un mod
+- Que vérifier côté CNIL avec les outils de codage IA ?
+- La CNIL applique le RGPD. Si des données personnelles figurent dans le code ou les prompts, documentez le traitement, vérifiez le contrat de sous-traitance et les transferts, et limitez les données envoyées. Des mesures utiles : anonymiser, retirer les secrets, ou utiliser un modèle local. Consultez
+- Quels motifs de prompt rendent le code généré par IA plus sûr ?
+- Indiquez les exigences de sécurité dans le prompt, nommez les faiblesses à éviter (par exemple CWE-89, injection SQL), puis demandez au modèle de relire son code et de le corriger. Une étude de 2025 a montré qu\'un préfixe axé sur la sécurité réduisait les vulnérabilités jusqu\'à 56 % sur des modèle
+- Comment refactoriser du code avec l\'IA sans le casser ?
+- Disposez d\'abord de tests qui passent. Donnez au modèle le fichier et ses appelants, précisez les comportements et interfaces publiques à conserver et demandez un petit changement à la fois. Relancez les tests après chaque étape et lisez le diff avant de fusionner.
+- Les règles Continue.dev ont-elles une taille limite dans le prompt système ?
+- Continue combine les fichiers de `.continue/rules` dans le message système pour Agent, Chat et Edit, pas pour l\'autocomplétion ni Apply. La documentation des règles n\'indique aucune limite de taille. Les règles occupent toutefois la fenêtre de contexte : gardez-les courtes.
+- Fichiers de règles, contexte du code et usage courant de cinq assistants de programmation IA
+- Règles dans .github/copilot-instructions.md. Assistant dans les IDE courants et sur GitHub.
+- Règles dans .cursor/rules. Éditeur qui indexe votre projet.
+- Règles dans CLAUDE.md. Agent qui lit et modifie des fichiers dans tout le dépôt.
+- Lit AGENTS.md et les connaissances enregistrées. Agent qui prend des tickets et ouvre des pull requests.
+- Règles dans QWEN.md. Agent de terminal open source pouvant utiliser des modèles locaux.
+- La présentation couvre : 5 éléments d\'un prompt (rôle, objectif, contraintes, format de sortie, cas limites), le choix du modèle (Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon), le Chain-of-Thought pour déboguer, pourquoi la température ne fonctionne plus sur plusieurs modèles actuels et les risq
+- L\'IA aide surtout sur des tâches bien délimitées : donnez rôle, objectif, contraintes, format de sortie et cas limites, puis vérifiez le résultat
+- Claude Opus 5.5 (Anthropic), GPT-6.3 Astra (OpenAI) et Gemini 4 Carbon (Google) sont des modèles haut de gamme actuels ; essayez-les sur votre code avant d\'en faire un standard
+- Le Chain-of-Thought (CoT) prompting — « raisonner étape par étape avant de produire du code » — rend la logique du modèle inspectable et aide à repérer les erreurs de logique
+- Relisez chaque sortie : dans le test Veracode de l\'automne 2026, environ 38 % des tâches sans consigne de sécurité produisaient une vulnérabilité détectable
+- Plusieurs modèles actuels refusent ou ignorent la température ; si un modèle l\'accepte encore, gardez-la basse (0,1–0,2) pour le code
+- Qwen3 8B fonctionne via Ollama sur votre machine avec 8 Go de RAM : les prompts ne sont donc pas envoyés à un fournisseur cloud
+- **La sortie de toute session de codage IA est aussi bonne que l\'instruction que vous donnez — un prompt vague produit du code vague, un prompt structuré donne au modèle bien plus d\'éléments pour travailler.** Les modèles de langage de grande taille (LLM) — la classe de réseaux de neurones derrière
+- Anthropic destine Claude Opus 5.5 au codage agentique de longue durée, OpenAI présente GPT-6.3 Astra comme son modèle phare pour le raisonnement complexe et le code, et Google décrit Gemini 4 Carbon comme son modèle de raisonnement le plus puissant. Ces descriptions ne constituent pas un classement 
+- Anthropic le destine au codage agentique
+- Bon pour suivre une erreur sur plusieurs fichiers
+- Modèle phare d\'OpenAI pour raisonner
+- Fenêtre de contexte de 1M de tokens
+- À tester sur votre texte et code CJK
+- Tourne sur votre matériel ; 8 Go de RAM
+- **Les prompts structurés, qui fixent rôle, objectif, contraintes et format de sortie avant de demander du code, laissent moins de place aux suppositions.** Chaque hypothèse du modèle à votre place est une erreur possible. Précisez le langage, l\'environnement cible, les cas limites, les contraintes 
+- **[Le Chain-of-Thought (CoT) prompting](/fr/prompt-engineering/chain-of-thought-prompting) — demander au modèle de raisonner étape par étape avant de produire une réponse finale — aide à repérer les erreurs de logique en rendant la logique du modèle inspectable.** Le CoT prompting est une technique 
+- debugging-and-refactoring-prompts
+- Modèles de prompt pour déboguer et refactoriser
+- **Pour déboguer ou refactoriser, donnez au modèle les indices et les limites, pas seulement le code.** Copiez ces modèles et complétez les crochets :
+- **Débogage :** « Cette fonction [langage] devrait [comportement attendu], mais avec l\'entrée [exemple] elle [comportement réel]. Message d\'erreur : [coller]. Suis l\'exécution étape par étape, nomme la cause, puis propose la plus petite correction. »
+- **Refactorisation :** « Refactorise [fichier] afin de [objectif, p. ex. découper cette fonction]. Ne change ni le comportement ni les interfaces publiques. Modifie une seule chose à la fois et explique-la. »
+- **Tests d\'abord :** « Avant toute modification, écris des tests décrivant le comportement actuel de [fonction], y compris les entrées vides et invalides. »
+- which-ai-coding-tool-fits-your-codebase
+- Quel outil de codage IA convient à votre base de code ?
+- **Une hallucination en codage IA est une sortie plausible qui cite des fonctions, des bibliothèques ou des API inexistantes.** Il n\'existe pas de taux d\'hallucination indépendant et comparable pour ces outils : comparez-les selon l\'emplacement de leurs règles et la façon dont ils obtiennent le co
+- `.github/copilot-instructions.md`
+- Fichiers ouverts et index du dépôt
+- Rester dans votre IDE actuel
+- Équipes voulant un éditeur IA natif
+- Lit et cherche les fichiers au besoin
+- `AGENTS.md`, connaissances
+- Travaille dans son propre environnement
+- Du ticket à la pull request
+- Lit les fichiers depuis le terminal
+- Open source, modèles locaux
+- **Un code qui fonctionne n\'est pas forcément un code sûr.** Selon le rapport Veracode 2025, les modèles ont choisi une implémentation non sécurisée dans 45 % des cas où une option sûre existait. Sa [mise à jour de l\'automne 2026](https://www.veracode.com/blog/fall-2026-genai-code-security/) sur 18
+- **Dépendances hallucinées** — Les modèles recommandent des paquets qui n\'existent pas. Une étude sur 16 modèles et 576 000 extraits de code ([Spracklen et al.](https://arxiv.org/abs/2406.10279)) a constaté que 19,7 % des paquets recommandés étaient inventés : au moins 5,2 % pour les modèles commerc
+- prompt-patterns-for-more-secure-code
+- Motifs de prompt pour un code plus sûr
+- **Demandez la sécurité explicitement : le modèle peut ne pas appliquer une exigence qu\'il ne connaît pas.** Dans un [benchmark de 2025](https://arxiv.org/abs/2502.06039), un préfixe axé sur la sécurité a réduit les vulnérabilités jusqu\'à 56 % sur GPT-4o et GPT-4o-mini. Le résultat peut différer av
+- **Préfixe de sécurité :** « Tu écris du code sûr. Valide toutes les entrées, utilise des requêtes paramétrées, garde les secrets hors du code et ne journalise pas de données personnelles. »
+- **Nommez la faiblesse :** « Évite CWE-89 (injection SQL) et CWE-79 (cross-site scripting). Montre où chacune est empêchée. »
+- **Auto-relecture :** « Cherche les failles de sécurité dans ton code, liste-les, puis renvoie une version corrigée. » C\'est l\'idée de la [critique et amélioration récursives](https://arxiv.org/abs/2407.07064).
+- **Contrôle des paquets :** « N\'utilise que ces dépendances : [liste]. S\'il t\'en faut une autre, demande d\'abord et explique pourquoi. »
+- **Envoyer le même prompt à plusieurs modèles fait apparaître les différences : vous savez où vérifier avant d\'accepter une dépendance ou une implémentation.**
+- [PromptQuorum](/fr) envoie un prompt à plusieurs fournisseurs d\'IA à la fois et affiche les réponses côte à côte. Si Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon divergent sur un paquet ou une approche, vérifiez avant de valider. Un accord n\'est pas une preuve : contrôlez les noms de paquets da
+- **La [température (T)](/fr/prompt-engineering/temperature-and-top-p-control-ai-creativity) règle le caractère aléatoire de la sortie, mais plusieurs modèles actuels ne permettent plus de la modifier.** Les modèles Claude actuels refusent les valeurs non par défaut, OpenAI demande de la retirer pour 
+- Lorsque le modèle l\'accepte encore, comme beaucoup de modèles locaux dans Ollama, utilisez 0,1–0,2 pour le code de production et 0,7–0,9 seulement pour explorer des approches. Une température basse ne rend pas le code correct.
+- **La fenêtre de contexte est le nombre maximal de tokens (entrée et sortie) qu\'un modèle traite en une requête.** Une fenêtre plus grande montre davantage de votre code au modèle, ce qui aide à refactoriser plusieurs fichiers. Les modèles locaux tournent généralement avec une fenêtre bien plus peti
+- De la place pour de grandes tâches multi-fichiers
+- De la place pour de grandes tâches multi-fichiers
+- De la place pour de grandes tâches multi-fichiers
+- **Les équipes européennes s\'intéressent souvent à Mistral AI (France) quand la résidence des données compte.** Mistral publie des modèles à poids ouverts que l\'on peut héberger soi-même. Le code reste alors sur votre infrastructure, mais les obligations du RGPD et du règlement européen sur l\'IA d
+- En Chine, les modèles à poids ouverts comme Qwen3.8 (Alibaba) et DeepSeek-V4 sont courants, y compris en installation locale. Les mesures provisoires chinoises sur l\'IA générative (2023) régissent les services proposés au public ; vérifiez si elles concernent votre produit.
+- Au Japon, les équipes qui doivent garder leur code en interne peuvent exécuter un modèle local, par exemple Qwen3 8B via Ollama avec 8 Go de RAM, pour que les prompts restent sur leurs machines.
+- **Traiter la sortie de l\'IA comme prête à déployer :** l\'IA produit un code plausible, pas un code vérifié. Chaque sortie exige une relecture, des tests et une analyse de sécurité avant déploiement.
+- **Croire que tous les modèles ont une température :** plusieurs modèles actuels la refusent ou l\'ignorent. Là où elle agit, gardez 0,1–0,2 pour le code ; ailleurs, cadrez la sortie dans le prompt.
+- **Accepter des noms de paquets hallucinés :** avant pip install ou npm install, vérifiez que le paquet proposé existe sur PyPI ou npm, qui le publie et depuis quand. Un paquet récent et peu téléchargé est un signal d\'alerte.
+- [Revue de code IA : outils, prompts et vérification](/fr/prompt-engineering/ai-code-review) — workflows d\'examen systématiques pour le code généré par l\'IA
+- **Cadrez la sortie.** Demandez une seule solution dans un format précis. Ne réglez la température (T) sur 0,1–0,2 que sur les modèles qui l\'acceptent encore.
+- **Lancez les tests, un scanner de sécurité et une vérification croisée.** Ne déployez jamais de code IA sans : (1) des tests, (2) un scanner (Bandit pour Python, eslint-plugin-security pour JavaScript) et (3) un second avis, par exemple plusieurs modèles côte à côte dans PromptQuorum, pour repérer l
+- Aucun modèle n\'est le meilleur pour tous les codes. Claude Opus 5.5, GPT-6.3 Astra et Gemini 4 Carbon sont des modèles haut de gamme actuels d\'Anthropic, OpenAI et Google. Pour un code qui doit rester sur votre machine, Qwen3 8B fonctionne via Ollama avec 8 Go de RAM. Testez sur vos propres tâches
+- Non. La mise à jour Veracode de l\'automne 2026 indique que, sur 18 modèles, environ 38 % des tâches sans consigne de sécurité produisaient une vulnérabilité détectable. Relisez tout code généré, lancez les tests et analysez-le (par exemple Bandit pour Python, eslint-plugin-security pour JavaScript)
+- Cela dépend de la tâche. Dans une expérience contrôlée, les développeurs équipés de GitHub Copilot ont créé un serveur HTTP 55,8 % plus vite. Dans l\'étude METR de 2025, 16 développeurs open source expérimentés ont mis 19 % de temps en plus avec l\'IA sur leurs propres dépôts. METR a écrit en 2026 q
+- Non. La prise en charge est généralement meilleure pour les langages très répandus comme Python et JavaScript. Pour les projets avec commentaires ou identifiants en japonais ou en chinois, le nombre de tokens varie selon le modèle : testez par exemple Qwen3.8 ou DeepSeek-V4 sur vos fichiers.
+- Souvent aucune : les modèles Claude actuels refusent les valeurs non par défaut, OpenAI demande de retirer la température pour GPT-6.3 Astra et Gemini 4 l\'ignore. Sur les modèles qui l\'acceptent, comme beaucoup de modèles locaux, utilisez 0,1–0,2 pour la production et 0,7–0,9 pour le brainstorming
+- Les dépendances hallucinées sont des noms de paquets ou de bibliothèques recommandés par le modèle mais inexistants. Dans une étude sur 16 modèles, 19,7 % des paquets recommandés étaient inventés. Un attaquant peut enregistrer ce nom avec du code malveillant (slopsquatting). Vérifiez chaque paquet d
+- Oui. Avec un modèle comme Qwen3 8B dans Ollama sur une machine de 8 Go de RAM, l\'inférence se fait sur votre matériel. Vérifiez que l\'extension de votre éditeur n\'envoie pas aussi du code ou de la télémétrie ailleurs. Sur les tâches complexes, les résultats restent inférieurs à ceux des modèles c
+- Il n\'existe pas de taux de bugs indépendant et comparable entre les deux. Tous deux acceptent des règles de projet et peuvent exploiter le contexte de votre code. Comparez-les sur quelques tickets réels de votre dépôt, et relisez et analysez la sortie dans tous les cas.
+- Le RGPD s\'applique si le code envoyé contient des données personnelles. Il faut alors une base légale, en principe un contrat de sous-traitance avec le fournisseur (article 28) et, pour un transfert hors UE, un fondement adapté. Retirez les données réelles et les secrets du code, ou utilisez un mod
+- Que vérifier côté CNIL avec les outils de codage IA ?
+- La CNIL applique le RGPD. Si des données personnelles figurent dans le code ou les prompts, documentez le traitement, vérifiez le contrat de sous-traitance et les transferts, et limitez les données envoyées. Des mesures utiles : anonymiser, retirer les secrets, ou utiliser un modèle local. Consultez
+- Quels motifs de prompt rendent le code généré par IA plus sûr ?
+- Indiquez les exigences de sécurité dans le prompt, nommez les faiblesses à éviter (par exemple CWE-89, injection SQL), puis demandez au modèle de relire son code et de le corriger. Une étude de 2025 a montré qu\'un préfixe axé sur la sécurité réduisait les vulnérabilités jusqu\'à 56 % sur des modèle
+- Comment refactoriser du code avec l\'IA sans le casser ?
+- Disposez d\'abord de tests qui passent. Donnez au modèle le fichier et ses appelants, précisez les comportements et interfaces publiques à conserver et demandez un petit changement à la fois. Relancez les tests après chaque étape et lisez le diff avant de fusionner.
+- Les règles Continue.dev ont-elles une taille limite dans le prompt système ?
+- Continue combine les fichiers de `.continue/rules` dans le message système pour Agent, Chat et Edit, pas pour l\'autocomplétion ni Apply. La documentation des règles n\'indique aucune limite de taille. Les règles occupent toutefois la fenêtre de contexte : gardez-les courtes.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"](https://arxiv.org/abs/2201.11903) — article fondateur sur le raisonnement étape par étape
+- [Veracode, 2026. "GenAI Code Security, Fall 2026"](https://www.veracode.com/blog/fall-2026-genai-code-security/) — taux de réussite en sécurité de 18 modèles
+- [Veracode, 2025. "AI Code Security Report" (Security Magazine)](https://www.securitymagazine.com/articles/101801-ai-introduces-security-vulnerabilities-within-code-in-45-of-cases) — le constat de 45 % de choix non sécurisés
+- [Spracklen et al. "We Have a Package for You!" (USENIX Security 2025)](https://arxiv.org/abs/2406.10279) — taux de paquets hallucinés sur 16 modèles
+- [Peng et al., 2023. "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot"](https://arxiv.org/abs/2302.06590) — 55,8 % plus vite sur une tâche de programmation
+- [METR, 2025. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) — 19 % plus lent chez des développeurs expérimentés
+- [METR, 2026. Developer productivity experiment update](https://metr.org/blog/2026-02-24-uplift-update/) — pourquoi les chiffres récents sont incertains
+- ["Benchmarking Prompt Engineering Techniques for Secure Code Generation" (FORGE 2025)](https://arxiv.org/abs/2502.06039) — effet des prompts axés sur la sécurité
+- ["Prompting Techniques for Secure Code Generation: A Systematic Investigation"](https://arxiv.org/abs/2407.07064) — autocritique récursive pour un code sûr
+- [Continue docs: Rules](https://docs.continue.dev/customize/deep-dives/rules) — comment les règles entrent dans le message système
+- **2026年にAIでより良いコードを書くには、構造化プロンプト（役割・目的・制約・出力形式・エッジケース）を使い、セキュリティ要件を明記し、自分のタスクで試してモデルを選び、デプロイ前にすべての出力をテストとセキュリティスキャナーで確認します。**\n\n範囲が明確なタスクはAIで速くなることがあります。GitHub Copilotを使った対照実験では、開発者がHTTPサーバーを55.8%速く作成しました。一方、経験豊富な開発者が自分の大規模コードベースで作業すると遅くなる場合もあります（METRの2025年の調査では19%長くかかりました）。現在の代表的な高性能モデルはClaude Opu
+- AIで良いコードを書くための構造化プロンプト、安全なプロンプトの型、リファクタリング例と2026年の主要モデルを解説。
+- 2026-12-13 Anthropic、OpenAI、Google、Veracodeの公開情報で確認
+- #debugging-and-refactoring-prompts
+- あなたのコードベースに合うAIコーディングツールは？
+- #which-ai-coding-tool-fits-your-codebase
+- #prompt-patterns-for-more-secure-code
+- AIコード生成の構造化プロンプト、モデル選び、安全なプロンプトの型、デバッグとリファクタリングの雛形、レビュー手順。
+- AIコーディング, プロンプトエンジニアリング, コード生成, Claude, GPT-6.3 Astra, Gemini 4, セキュリティ脆弱性, Temperature, コンテキストウィンドウ
+- すべてのコードに最適な唯一のモデルはありません。Claude Opus 5.5、GPT-6.3 Astra、Gemini 4 CarbonがAnthropic、OpenAI、Googleの現在の代表的な高性能モデルです。コードを手元に置く必要があるなら、Qwen3 8BがOllamaと8GB RAMで動きます。選ぶ前に自分のタスクで試してください。
+- いいえ。Veracodeの2026年秋の更新では、18モデルでセキュリティ指示のないタスクの約38%に検出可能な脆弱性がありました。本番投入前にすべてのAIコードをレビューし、テストを実行し、スキャン（PythonはBandit、JavaScriptはeslint-plugin-securityなど）してください。
+- タスクによります。対照実験では、GitHub Copilotを使った開発者がHTTPサーバーを55.8%速く作りました。METRの2025年の調査では、経験豊富なOSS開発者16人が自分のリポジトリでAIを使うと19%長くかかりました。METRは2026年に、現在は速くなっている可能性が高いが、新しいデータではその幅を確定できないと述べています。
+- いいえ。PythonやJavaScriptのような広く使われる言語ほど対応が手厚い傾向があります。日本語や中国語のコメントや識別子を含むプロジェクトではモデルごとにトークン数が異なるため、Qwen3.8やDeepSeek-V4などを自分のファイルで試してください。
+- 多くの場合は不要です。現行のClaudeは既定以外の値を拒否し、OpenAIはGPT-6.3 Astraで指定を外すよう案内し、Gemini 4は無視します。指定できるモデル（多くのローカルモデルなど）では、本番コードは0.1～0.2、ブレーンストーミングは0.7～0.9にします。
+- ハルシネーション依存関係とは、モデルが勧めるのに実在しないパッケージやライブラリ名です。16モデルの研究では推奨パッケージの19.7%が架空でした。攻撃者はその名前を悪意あるコードで登録できます（スロップスクワッティング）。インストール前に公式レジストリで確認してください。
+- はい。8GB RAMのマシンでQwen3 8BなどをOllamaで動かせば、推論は自分のハードウェアで行われます。エディタのプラグインが別途コードや利用状況を送信していないかも確認してください。複雑なタスクではクラウドの主力モデルより結果が劣ります。
+- 両者を同じ条件で比べた独立した不具合率はありません。どちらもプロジェクトルールに対応し、コードベースの文脈を利用できます。自分のリポジトリの実際のチケットいくつかで比較し、いずれの場合も出力をレビューしてスキャンしてください。
+- コードに個人情報や機密が含まれるかを確認し、社内ルールとAI事業者ガイドライン（経済産業省・総務省）に沿って利用範囲を決めます。外に出せないコードはOllamaなどでローカル実行し、エディタ拡張の送信設定も確認してください。これは法的助言ではありません。
+- プロンプトにセキュリティ要件を書き、避ける弱点の分類（例: CWE-89 SQLインジェクション）を指定し、その後モデル自身にコードを点検して修正させます。2025年の研究では、セキュリティ重視の前置き文でGPT-4o系モデルの脆弱性が最大56%減りました。それでもスキャンは必要です。
+- 先に合格するテストを用意します。対象ファイルと呼び出し元を渡し、変えてはいけない動作と公開インターフェースを伝え、小さな変更を1つずつ依頼します。各段階でテストを実行し、マージ前に差分を読んでください。
+- Continue.devのルールにはシステムプロンプトのサイズ上限がありますか？
+- Continueは`.continue/rules`のファイルをAgent、Chat、Editのシステムメッセージにまとめます（自動補完とApplyには適用されません）。ルールの公式ドキュメントにサイズ上限の記載はありません。ただしコンテキストウィンドウを消費するので短く保ってください。
+- 5つのAIコーディング支援ツールのルールファイル、コード文脈、主な用途
+- ルールは.github/copilot-instructions.md。主要IDEとGitHubで使う支援ツール。
+- ルールは.cursor/rules。プロジェクトをインデックス化するエディタ。
+- ルールはCLAUDE.md。リポジトリ全体のファイルを読み書きするエージェント。
+- AGENTS.mdと保存した知識を参照。チケットを引き受けプルリクエストを作るエージェント。
+- ルールはQWEN.md。ローカルモデルも使えるオープンソースの端末エージェント。
+- スライドの内容: プロンプトの5要素（役割・目的・制約・出力形式・エッジケース）、モデル選び（Claude Opus 5.5、GPT-6.3 Astra、Gemini 4 Carbon）、デバッグのChain-of-Thought、現行の複数モデルでTemperatureが使えない理由、AIコードのセキュリティリスク。PDFは参照カードとしてダウンロードできます。
+- AIは範囲が明確なタスクで最も役立ちます。役割・目的・制約・出力形式・エッジケースを伝え、結果を検証してください
+- Claude Opus 5.5（Anthropic）、GPT-6.3 Astra（OpenAI）、Gemini 4 Carbon（Google）が現在の代表的な高性能モデルです。標準を決める前に自分のコードで試してください
+- Chain-of-Thought プロンプティングはモデルのロジックを検査可能にし、論理の誤りを見つけやすくします
+- 出力はすべてレビューします。Veracodeの2026年秋のテストでは、セキュリティ指示のないタスクの約38%に検出可能な脆弱性がありました
+- 現行の複数のモデルはTemperatureを拒否または無視します。まだ指定できるモデルでは、コード用に低め（0.1～0.2）にします
+- Qwen3 8BはOllama経由で8GB RAMの自分のマシンで動くため、プロンプトをクラウド事業者に送りません
+- コードを外部に出せない開発：Ollama経由でローカルモデルを実行し、社内のAI利用ルールと関係するガイドライン（経済産業省・総務省のAI事業者ガイドラインなど）を確認してください。
+- **AI コーディングセッションの出力は、提供する指示と同等です。曖昧なプロンプトは曖昧なコード、構造化されたプロンプトはモデルにはるかに多くの手がかりを与えます。** 大規模言語モデル（LLM）はプロジェクトを「理解」しません。代わりに、数十億行のコードから学んだパターンに基づいて、次の最も可能性の高いトークンを予測します。
+- AnthropicはClaude Opus 5.5を長時間のエージェント型コーディング向けとし、OpenAIはGPT-6.3 Astraを複雑な推論とコーディングの主力モデル、GoogleはGemini 4 Carbonを同社最強の推論モデルと説明しています。これは各社の説明であり、あなたのコードでの順位ではありません。PromptQuorumはこれらのモデルを直接比較テストしていません。表は出発点です。
+- Anthropicがエージェント型コーディング向けと説明
+- **役割・目的・制約・出力形式を先に示す構造化プロンプトは、モデルが推測する余地を減らします。** モデルがあなたに代わって置く仮定は、すべて誤りの元になり得ます。言語、実行環境、エッジケース、性能要件、期待する出力形式を明示してください。
+- **[Chain-of-Thought（CoT）プロンプティング](/ja/prompt-engineering/chain-of-thought-prompting) - 最終的な答えを生成する前にステップバイステップで推論するようモデルに要求する - 論理の誤りを見つけやすくしますし、モデルのロジックを検査可能にします。** CoT プロンプティングは、出力を生成する前に中間推論ステップを生成するよう LLM に要求するテクニックです。デバッグの場合、これはモデルがエラーパスを明示的にトレースすることを意味し、正確に特定できます。
+- debugging-and-refactoring-prompts
+- **デバッグやリファクタリングでは、コードだけでなく手がかりと制限もモデルに渡します。** 次の雛形の括弧を埋めて使ってください。
+- **デバッグ：**「この[言語]関数は[期待する動作]のはずが、入力[例]で[実際の動作]になる。エラーメッセージ：[貼り付け]。実行を一歩ずつ追い、原因を示してから最小の修正を提案して」
+- **リファクタリング：**「[ファイル]を[目的、例：関数の分割]のために改修して。動作と公開インターフェースは変えない。一度に1つだけ変更し、理由を説明して」
+- **テストを先に：**「変更する前に、[関数]の現在の動作を表すテストを、空や不正な入力も含めて書いて」
+- which-ai-coding-tool-fits-your-codebase
+- あなたのコードベースに合うAIコーディングツールは？
+- **AIコーディングのハルシネーションとは、もっともらしく見えるのに存在しない関数・ライブラリ・APIを参照する出力です。** これらのツールを同じ条件で比べた独立したハルシネーション率はありません。常時ルールの置き場所と、コードから文脈を得る方法で比べてください。
+- `.github/copilot-instructions.md`
+- **動くコードと安全なコードは別です。** Veracodeの2025年の報告では、安全な選択肢があっても45%の場合にモデルが安全でない実装を選びました。18モデルを対象とした[2026年秋の更新](https://www.veracode.com/blog/fall-2026-genai-code-security/)では平均セキュリティ合格率が62%で、指示のないタスクの約38%に検出可能な[脆弱性](/ja/prompt-engineering/prompt-injection-and-security)が残りました。
+- **ハルシネーション依存関係** — モデルは存在しないパッケージを勧めることがあります。16モデル・57.6万件のコードを調べた研究（[Spracklen et al.](https://arxiv.org/abs/2406.10279)）では、推奨パッケージの19.7%が架空で、商用モデルで少なくとも5.2%、オープンソースで21.7%でした。攻撃者はその名前を悪意あるコードで登録できます（スロップスクワッティング）。
+- prompt-patterns-for-more-secure-code
+- **セキュリティは明示して依頼します。伝えていない要件は反映されない可能性があります。** [2025年のベンチマーク](https://arxiv.org/abs/2502.06039)では、セキュリティ重視の前置き文がGPT-4oとGPT-4o-miniの脆弱性を最大56%減らしました。他のモデルでは結果が異なる場合があります。
+- **セキュリティの前置き：**「安全なコードを書く。入力はすべて検証し、パラメータ化クエリを使い、秘密情報をソースに置かず、個人情報をログに残さない」
+- **弱点を名指しする：**「CWE-89（SQLインジェクション）とCWE-79（クロスサイトスクリプティング）を避け、それぞれ防いでいる箇所を示して」
+- **自己レビュー：**「自分のコードのセキュリティ上の欠陥を列挙し、修正版を返して」。これは[再帰的な批判と改善](https://arxiv.org/abs/2407.07064)の考え方です。
+- **パッケージの確認：**「使える依存関係は[一覧]のみ。他が必要なら先に理由を添えて質問して」
+- **同じプロンプトを複数のモデルに送ると違いが見え、依存関係や実装を採用する前に確認すべき箇所が分かります。**
+- [PromptQuorum](/ja)は1つのプロンプトを複数のAI事業者に同時に送り、回答を並べて表示します。Claude Opus 5.5、GPT-6.3 Astra、Gemini 4 Carbonがパッケージや手法で食い違う場合は、コミット前に調べてください。一致は証明ではありません。パッケージ名は公式レジストリで確認し、コードはテストしてください。
+- **[Temperature（T）](/ja/prompt-engineering/temperature-and-top-p-control-ai-creativity)は出力のランダム性を調整する値ですが、現行の複数のモデルでは設定できません。** 現行のClaudeは既定以外の値を拒否し、OpenAIはGPT-6.3 Astraでは指定を外すよう案内し、Gemini 4は独自の値を無視します。こうしたモデルはプロンプトで制御し、正確な出力形式で解を1つ求めてください。
+- まだ指定できるモデル（Ollamaの多くのローカルモデルなど）では、本番コードに0.1～0.2、別案の検討にのみ0.7～0.9を使います。低いTemperatureでもコードが正しくなるわけではありません。
+- **コンテキストウィンドウは、モデルが1回のリクエストで処理できる最大トークン数（入力と出力の合計）です。** 大きいほど多くのコードを参照でき、複数ファイルの改修に役立ちます。ローカルモデルは通常ずっと小さいウィンドウで動きます。
+- **データの所在が重要な欧州のチームは、Mistral AI（フランス）を検討することがよくあります。** Mistralは自社ホスト可能なオープンウェイトモデルを公開しています。コードは自社基盤に残りますが、GDPRやEU AI法上の義務は、扱うデータとシステムの使い方によって決まります。
+- コードを社内に保つ必要がある日本のチームは、例えばOllamaと8GB RAMでQwen3 8Bをローカル実行し、プロンプトを自社のマシンに留められます。
+- 中国ではQwen3.8（Alibaba）やDeepSeek-V4などのオープンウェイトモデルがよく使われ、オンプレミスでも利用されます。中国の生成AI暫定弁法（2023年）は国内で公衆向けに提供するサービスが対象なので、自社製品に当てはまるか確認してください。
+- **AI の出力をそのまま本番投入する：** AIが生成するのはもっともらしいコードで、検証済みではありません。デプロイ前にレビュー、テスト、セキュリティスキャンが必要です。
+- **どのモデルにもTemperatureがあると思い込む：** 現行の複数のモデルは拒否または無視します。効くモデルではコード用に0.1～0.2、それ以外はプロンプトで出力を絞ります。
+- **架空のパッケージ名を受け入れる：** pip installやnpm installの前に、提案されたパッケージがPyPIやnpmに実在するか、公開者と公開時期を確認してください。新しくダウンロードの少ないものは要注意です。
+- **階層的なチームで AI 出力の確認責任を曖昧にする：** 誰がレビューと承認をするかを決めておいてください。
+- [AI コードレビュー：ツール、プロンプト、検証ワークフロー](/ja/prompt-engineering/ai-code-review) - 体系的なレビューワークフロー
+- **出力を絞り込みます。** 正確な形式で解を1つ求めます。Temperature（T）を0.1～0.2にするのは、まだ指定できるモデルだけです。
+- **テスト、セキュリティスキャナー、クロスチェックを実行します。** AIコードは必ず（1）テスト、（2）スキャナー（PythonはBandit、JavaScriptはeslint-plugin-security）、（3）別の意見（例えばPromptQuorumで複数モデルを並べて怪しい依存関係を確認）を通してからデプロイします。
+- すべてのコードに最適な唯一のモデルはありません。Claude Opus 5.5、GPT-6.3 Astra、Gemini 4 CarbonがAnthropic、OpenAI、Googleの現在の代表的な高性能モデルです。コードを手元に置く必要があるなら、Qwen3 8BがOllamaと8GB RAMで動きます。選ぶ前に自分のタスクで試してください。
+- いいえ。Veracodeの2026年秋の更新では、18モデルでセキュリティ指示のないタスクの約38%に検出可能な脆弱性がありました。本番投入前にすべてのAIコードをレビューし、テストを実行し、スキャン（PythonはBandit、JavaScriptはeslint-plugin-securityなど）してください。
+- タスクによります。対照実験では、GitHub Copilotを使った開発者がHTTPサーバーを55.8%速く作りました。METRの2025年の調査では、経験豊富なOSS開発者16人が自分のリポジトリでAIを使うと19%長くかかりました。METRは2026年に、現在は速くなっている可能性が高いが、新しいデータではその幅を確定できないと述べています。
+- いいえ。PythonやJavaScriptのような広く使われる言語ほど対応が手厚い傾向があります。日本語や中国語のコメントや識別子を含むプロジェクトではモデルごとにトークン数が異なるため、Qwen3.8やDeepSeek-V4などを自分のファイルで試してください。
+- 多くの場合は不要です。現行のClaudeは既定以外の値を拒否し、OpenAIはGPT-6.3 Astraで指定を外すよう案内し、Gemini 4は無視します。指定できるモデル（多くのローカルモデルなど）では、本番コードは0.1～0.2、ブレーンストーミングは0.7～0.9にします。
+- ハルシネーション依存関係とは、モデルが勧めるのに実在しないパッケージやライブラリ名です。16モデルの研究では推奨パッケージの19.7%が架空でした。攻撃者はその名前を悪意あるコードで登録できます（スロップスクワッティング）。インストール前に公式レジストリで確認してください。
+- はい。8GB RAMのマシンでQwen3 8BなどをOllamaで動かせば、推論は自分のハードウェアで行われます。エディタのプラグインが別途コードや利用状況を送信していないかも確認してください。複雑なタスクではクラウドの主力モデルより結果が劣ります。
+- 両者を同じ条件で比べた独立した不具合率はありません。どちらもプロジェクトルールに対応し、コードベースの文脈を利用できます。自分のリポジトリの実際のチケットいくつかで比較し、いずれの場合も出力をレビューしてスキャンしてください。
+- コードに個人情報や機密が含まれるかを確認し、社内ルールとAI事業者ガイドライン（経済産業省・総務省）に沿って利用範囲を決めます。外に出せないコードはOllamaなどでローカル実行し、エディタ拡張の送信設定も確認してください。これは法的助言ではありません。
+- プロンプトにセキュリティ要件を書き、避ける弱点の分類（例: CWE-89 SQLインジェクション）を指定し、その後モデル自身にコードを点検して修正させます。2025年の研究では、セキュリティ重視の前置き文でGPT-4o系モデルの脆弱性が最大56%減りました。それでもスキャンは必要です。
+- 先に合格するテストを用意します。対象ファイルと呼び出し元を渡し、変えてはいけない動作と公開インターフェースを伝え、小さな変更を1つずつ依頼します。各段階でテストを実行し、マージ前に差分を読んでください。
+- Continue.devのルールにはシステムプロンプトのサイズ上限がありますか？
+- Continueは`.continue/rules`のファイルをAgent、Chat、Editのシステムメッセージにまとめます（自動補完とApplyには適用されません）。ルールの公式ドキュメントにサイズ上限の記載はありません。ただしコンテキストウィンドウを消費するので短く保ってください。
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"](https://arxiv.org/abs/2201.11903) — 段階的推論の基礎論文
+- [Veracode, 2026. "GenAI Code Security, Fall 2026"](https://www.veracode.com/blog/fall-2026-genai-code-security/) — 18モデルのセキュリティ合格率
+- [Veracode, 2025. "AI Code Security Report" (Security Magazine)](https://www.securitymagazine.com/articles/101801-ai-introduces-security-vulnerabilities-within-code-in-45-of-cases) — 安全でない選択が45%という結果
+- [Spracklen et al. "We Have a Package for You!" (USENIX Security 2025)](https://arxiv.org/abs/2406.10279) — 16モデルの架空パッケージ率
+- [Peng et al., 2023. "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot"](https://arxiv.org/abs/2302.06590) — プログラミング課題で55.8%高速化
+- [METR, 2025. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) — 経験豊富な開発者で19%の遅延
+- [METR, 2026. Developer productivity experiment update](https://metr.org/blog/2026-02-24-uplift-update/) — 新しい生産性の数値が不確かな理由
+- ["Benchmarking Prompt Engineering Techniques for Secure Code Generation" (FORGE 2025)](https://arxiv.org/abs/2502.06039) — セキュリティ重視プロンプトの効果
+- ["Prompting Techniques for Secure Code Generation: A Systematic Investigation"](https://arxiv.org/abs/2407.07064) — 安全なコードのための再帰的自己批判
+- [Continue docs: Rules](https://docs.continue.dev/customize/deep-dives/rules) — ルールがシステムメッセージに入る仕組み
+- **要在2026年用AI写出更好的代码：使用结构化提示词（角色、目标、约束、输出格式、边界情况），写明安全要求，用自己的任务测试后再选模型，部署前让每份输出通过测试和安全扫描。**\n\nAI可以加快范围清晰的任务：在一项GitHub Copilot对照实验中，开发者搭建HTTP服务器快了55.8%。它也可能拖慢经验丰富的开发者在自己大型代码库上的工作（METR 2025年研究中耗时多19%）。当前的高性能模型包括Claude Opus 5.5、GPT-6.3 Astra和Gemini 4 Carbon，Qwen3 8B可通过Ollama在8 GB内存的自有硬件上运行。\n\n安全仍需审查：在
+- 用结构化提示词写出更好的AI代码：安全提示词模式、重构模板，以及2026年的Claude、GPT-6.3 Astra与Gemini。
+- 2026-12-13 依据 Anthropic、OpenAI、Google 和 Veracode 的公开资料
+- #debugging-and-refactoring-prompts
+- #which-ai-coding-tool-fits-your-codebase
+- #prompt-patterns-for-more-secure-code
+- AI代码生成的结构化提示词、模型选择、安全提示词模式、调试与重构模板及审查流程。
+- AI编码，提示工程，代码生成，Claude，GPT-6.3 Astra，Gemini 4，安全漏洞，温度，上下文窗口
+- 没有适合所有代码库的唯一最佳模型。Claude Opus 5.5、GPT-6.3 Astra和Gemini 4 Carbon分别是Anthropic、OpenAI和Google当前的高性能模型。若代码必须留在本机，Qwen3 8B可通过Ollama在8 GB内存上运行。选择前请用自己的任务测试。
+- 不能。Veracode 2026年秋季更新显示，18个模型中未给安全指引的任务约38%产生了可检测的漏洞。上线前请审查所有AI代码、运行测试并扫描（如Python用Bandit，JavaScript用eslint-plugin-security）。
+- 取决于任务。对照实验中，使用GitHub Copilot的开发者搭建HTTP服务器快了55.8%。METR 2025年研究中，16名经验丰富的开源开发者在自己的仓库里使用AI后多花了19%的时间。METR在2026年表示现在很可能更快了，但新数据不足以说明快多少。
+- 不一样。对Python、JavaScript等常用语言的支持通常更好。含中文或日文注释和标识符的项目，不同模型的token数量不同，请用自己的文件测试Qwen3.8或DeepSeek-V4等模型。
+- 很多时候不用设：现行Claude模型拒绝非默认值，OpenAI建议对GPT-6.3 Astra去掉温度参数，Gemini 4会忽略它。在支持的模型上（如许多本地模型），生产代码用0.1–0.2，头脑风暴用0.7–0.9。
+- 幻觉依赖是指模型推荐但实际不存在的包或库名称。一项对16个模型的研究发现，推荐的包中19.7%是虚构的。攻击者可用这些名称注册恶意代码（slopsquatting）。安装前请在官方仓库核实。
+- 可以。在8 GB内存的机器上用Ollama运行Qwen3 8B等模型，推理在自己的硬件上完成。还需确认编辑器插件没有另行发送代码或遥测数据。复杂任务上的效果弱于云端旗舰模型。
+- 两者没有独立且可比的缺陷率。两者都支持项目规则并能利用代码库上下文。请用仓库中的几个真实工单对比，无论选哪个都要审查和扫描输出。
+- 在中国开发中，使用Qwen3.8或DeepSeek-V4有什么特别考虑？
+- 团队常用Qwen3.8和DeepSeek-V4，并可本地部署。选择前请用自己的中文代码测试；确认《生成式人工智能服务管理暂行办法》等规定是否适用于你的产品，并核对数据能否发往云端API。本内容不构成法律意见。
+- 在提示词中写明安全要求，指明要避免的弱点类别（如CWE-89 SQL注入），再让模型自查并修复。2025年的一项研究发现，强调安全的提示词前缀使GPT-4o系列模型的漏洞最多减少56%。仍需扫描。
+- 先准备能通过的测试。把文件及其调用方交给模型，说明哪些行为和公开接口不能改，每次只要一个小改动。每步后运行测试，合并前阅读差异。
+- Continue.dev规则在系统提示词中有大小限制吗？
+- Continue将`.continue/rules`中的文件合并进Agent、Chat和Edit的系统消息，不用于自动补全和Apply。其规则文档未说明大小上限。规则会占用上下文窗口，请保持简短。
+- 规则在.github/copilot-instructions.md。常见IDE和GitHub中的助手。
+- 规则在.cursor/rules。会为项目建立索引的编辑器。
+- 规则在CLAUDE.md。可读取和修改整个仓库文件的代理。
+- 读取AGENTS.md和已保存知识。接手工单并发起合并请求的代理。
+- 规则在QWEN.md。可使用本地模型的开源终端代理。
+- 幻灯片内容：提示词的5个要素（角色、目标、约束、输出格式、边界情况）、模型选择（Claude Opus 5.5、GPT-6.3 Astra、Gemini 4 Carbon）、用Chain-of-Thought调试、为何多个现行模型不再支持温度参数，以及AI代码的安全风险。可下载PDF作为参考卡。
+- AI在范围清晰的任务上帮助最大：给出角色、目标、约束、输出格式和边界情况，并验证结果
+- Claude Opus 5.5（Anthropic）、GPT-6.3 Astra（OpenAI）和Gemini 4 Carbon（Google）是当前高性能模型；定为标准前先用自己的代码测试
+- 思路链（CoT）提示词 — "在生成代码前逐步推理" — 使模型的逻辑可检查，有助于发现逻辑错误
+- 审查每份输出：在Veracode 2026年秋季测试中，未给安全指引的任务约38%产生了可检测的漏洞
+- 多个现行模型拒绝或忽略温度参数；仍支持的模型写代码时应设低值（0.1–0.2）
+- Qwen3 8B可通过Ollama在8 GB内存的本机运行，提示词无需发送给云服务商
+- **任何AI编码会话的输出质量只取决于你给出的指令 — 模糊的提示词会产生模糊的代码，结构化的提示词则能给模型提供多得多的依据。** 大语言模型（LLM） — GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon等神经网络类别 — 不"理解"你的项目；它们根据从数十亿行代码学习到的模式预测下一个最可能的token。
+- Anthropic将Claude Opus 5.5定位于长时间运行的代理式编程，OpenAI称GPT-6.3 Astra是面向复杂推理和编程的旗舰模型，Google称Gemini 4 Carbon是其最强的推理模型。厂商描述并不是针对你代码库的排名，PromptQuorum也未对这些模型做过直接对比测试。下表仅作起点。
+- **先说明角色、目标、约束和输出格式的结构化提示词，能减少模型猜测的空间。** 模型替你做的每个假设都可能出错。请明确编程语言、运行环境、边界情况、性能要求和期望的输出格式。
+- **[思路链（CoT）提示词](/zh/prompt-engineering/chain-of-thought-prompting) — 要求模型在生成最终答案前逐步推理 — 通过使模型的逻辑可检查来有助于发现逻辑错误。** CoT提示词是一种要求LLM在生成输出前生成中间推理步骤的技术。对于调试，这意味着模型明确追踪错误路径，让你能识别逻辑确切破裂的地方。
+- debugging-and-refactoring-prompts
+- **调试和重构时，除了代码，还要给模型线索和限制。** 复制以下模板并填写方括号：
+- **调试：**“这个[语言]函数本应[预期行为]，但输入[示例]时却[实际行为]。错误信息：[粘贴]。逐步追踪执行过程，指出原因，再给出最小修复。”
+- **重构：**“重构[文件]以[目标，如拆分该函数]。不改变行为和公开接口。每次只改一处并说明理由。”
+- **测试先行：**“在修改之前，先为[函数]的当前行为编写测试，包括空输入和非法输入。”
+- which-ai-coding-tool-fits-your-codebase
+- **AI编程中的幻觉，是指看似合理却引用了并不存在的函数、库或API的输出。** 这些工具没有独立且可比的幻觉率数据，应按长期规则存放在哪里、如何从代码中获取上下文来比较。
+- `.github/copilot-instructions.md`
+- **能运行的代码不等于安全的代码。** Veracode 2025年报告发现，在存在安全选项时，模型仍有45%的情况选择了不安全的实现。其[2026年秋季更新](https://www.veracode.com/blog/fall-2026-genai-code-security/)覆盖18个模型，平均安全通过率为62%，即未给安全指引的任务约38%仍有可检测的[安全缺陷](/zh/prompt-engineering/prompt-injection-and-security)。
+- **幻觉依赖** — 模型会推荐不存在的软件包。一项涵盖16个模型、57.6万份代码样本的研究（[Spracklen等](https://arxiv.org/abs/2406.10279)）发现，推荐的包中19.7%是虚构的：商业模型至少5.2%，开源模型21.7%。攻击者可用这些名称注册恶意代码（slopsquatting）。
+- prompt-patterns-for-more-secure-code
+- **安全要求要明说：没有告诉模型的要求，它未必会落实。** 在一项[2025年基准测试](https://arxiv.org/abs/2502.06039)中，强调安全的提示词前缀使GPT-4o和GPT-4o-mini的漏洞最多减少56%。其他模型的结果可能不同。
+- **安全前缀：**“你编写安全的代码。校验所有输入，使用参数化查询，密钥不写进源码，不记录个人数据。”
+- **指明弱点：**“避免CWE-89（SQL注入）和CWE-79（跨站脚本），并指出各自在何处被防住。”
+- **自我审查：**“检查你的代码有哪些安全缺陷，列出后返回修复版本。”这就是[递归批评与改进](https://arxiv.org/abs/2407.07064)的思路。
+- **依赖限制：**“只能使用这些依赖：[列表]。如需其他依赖，先提问并说明理由。”
+- **把同一提示词发给多个模型能暴露差异，让你知道在接受某个依赖或实现之前该核查哪里。**
+- [PromptQuorum](/zh)将一个提示词同时发送给多家AI提供商并并排显示回答。当Claude Opus 5.5、GPT-6.3 Astra和Gemini 4 Carbon在某个包或方案上不一致时，提交前要先查清。一致并不等于证明：仍要在官方仓库核对包名并测试代码。
+- **[温度（T）](/zh/prompt-engineering/temperature-and-top-p-control-ai-creativity)控制输出的随机性，但多个现行模型已无法设置。** 现行Claude模型拒绝非默认值，OpenAI建议对GPT-6.3 Astra去掉该参数，Gemini 4会忽略自定义值。这类模型要靠提示词控制：按精确格式只要一个方案。
+- 仍支持该参数的模型（如Ollama中的许多本地模型），生产代码用0.1–0.2，仅在探索不同思路时用0.7–0.9。低温度并不保证代码正确。
+- **上下文窗口是模型单次请求可处理的最大token数（输入加输出）。** 窗口越大，模型看到的代码越多，有助于多文件重构。本地模型通常使用小得多的窗口：
+- **重视数据驻留的欧洲团队常考虑Mistral AI（法国）。** Mistral发布可自行部署的开放权重模型。代码可留在自有基础设施上，但GDPR和欧盟AI法案的义务仍取决于处理内容和系统用途。
+- 中国团队常用Qwen3.8（阿里巴巴）和DeepSeek-V4等开放权重模型，也用于本地部署。《生成式人工智能服务管理暂行办法》（2023年）针对向境内公众提供的服务，请确认是否适用于你的产品。
+- 需要把代码留在内部的日本团队可以运行本地模型，例如用Ollama和8 GB内存运行Qwen3 8B，让提示词留在自己的机器上。
+- **把AI输出当作可直接部署：**AI生成的是看似合理的代码，而非经过验证的代码。部署前都需要开发者审查、测试和安全扫描。
+- **以为每个模型都有温度设置：**多个现行模型拒绝或忽略它。生效时写代码设为0.1–0.2；否则在提示词中限定输出。
+- **接受虚构的包名：**执行pip install或npm install前，确认AI推荐的包在PyPI或npm上确实存在，并查看发布者和发布时间。新近发布且下载量很少是危险信号。
+- [AI代码审查：工具、提示词和验证工作流](/zh/prompt-engineering/ai-code-review) — AI生成代码的系统审查工作流
+- **限定输出。**按精确格式只要一个方案。仅对仍支持的模型把温度（T）设为0.1–0.2。
+- **运行测试、安全扫描和交叉检查。**部署AI代码前必须有：(1)测试，(2)安全扫描器（Python用Bandit，JavaScript用eslint-plugin-security），(3)第二意见，例如在PromptQuorum中并排比较多个模型以发现可疑依赖。
+- 没有适合所有代码库的唯一最佳模型。Claude Opus 5.5、GPT-6.3 Astra和Gemini 4 Carbon分别是Anthropic、OpenAI和Google当前的高性能模型。若代码必须留在本机，Qwen3 8B可通过Ollama在8 GB内存上运行。选择前请用自己的任务测试。
+- 不能。Veracode 2026年秋季更新显示，18个模型中未给安全指引的任务约38%产生了可检测的漏洞。上线前请审查所有AI代码、运行测试并扫描（如Python用Bandit，JavaScript用eslint-plugin-security）。
+- 取决于任务。对照实验中，使用GitHub Copilot的开发者搭建HTTP服务器快了55.8%。METR 2025年研究中，16名经验丰富的开源开发者在自己的仓库里使用AI后多花了19%的时间。METR在2026年表示现在很可能更快了，但新数据不足以说明快多少。
+- 不一样。对Python、JavaScript等常用语言的支持通常更好。含中文或日文注释和标识符的项目，不同模型的token数量不同，请用自己的文件测试Qwen3.8或DeepSeek-V4等模型。
+- 很多时候不用设：现行Claude模型拒绝非默认值，OpenAI建议对GPT-6.3 Astra去掉温度参数，Gemini 4会忽略它。在支持的模型上（如许多本地模型），生产代码用0.1–0.2，头脑风暴用0.7–0.9。
+- 幻觉依赖是指模型推荐但实际不存在的包或库名称。一项对16个模型的研究发现，推荐的包中19.7%是虚构的。攻击者可用这些名称注册恶意代码（slopsquatting）。安装前请在官方仓库核实。
+- 可以。在8 GB内存的机器上用Ollama运行Qwen3 8B等模型，推理在自己的硬件上完成。还需确认编辑器插件没有另行发送代码或遥测数据。复杂任务上的效果弱于云端旗舰模型。
+- 两者没有独立且可比的缺陷率。两者都支持项目规则并能利用代码库上下文。请用仓库中的几个真实工单对比，无论选哪个都要审查和扫描输出。
+- 在中国开发中，使用Qwen3.8或DeepSeek-V4有什么特别考虑？
+- 团队常用Qwen3.8和DeepSeek-V4，并可本地部署。选择前请用自己的中文代码测试；确认《生成式人工智能服务管理暂行办法》等规定是否适用于你的产品，并核对数据能否发往云端API。本内容不构成法律意见。
+- 在提示词中写明安全要求，指明要避免的弱点类别（如CWE-89 SQL注入），再让模型自查并修复。2025年的一项研究发现，强调安全的提示词前缀使GPT-4o系列模型的漏洞最多减少56%。仍需扫描。
+- 先准备能通过的测试。把文件及其调用方交给模型，说明哪些行为和公开接口不能改，每次只要一个小改动。每步后运行测试，合并前阅读差异。
+- Continue.dev规则在系统提示词中有大小限制吗？
+- Continue将`.continue/rules`中的文件合并进Agent、Chat和Edit的系统消息，不用于自动补全和Apply。其规则文档未说明大小上限。规则会占用上下文窗口，请保持简短。
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"](https://arxiv.org/abs/2201.11903) — 分步推理的奠基论文
+- [Veracode, 2026. "GenAI Code Security, Fall 2026"](https://www.veracode.com/blog/fall-2026-genai-code-security/) — 18个模型的安全通过率
+- [Veracode, 2025. "AI Code Security Report" (Security Magazine)](https://www.securitymagazine.com/articles/101801-ai-introduces-security-vulnerabilities-within-code-in-45-of-cases) — 45%不安全选择的发现
+- [Spracklen et al. "We Have a Package for You!" (USENIX Security 2025)](https://arxiv.org/abs/2406.10279) — 16个模型的虚构包比例
+- [Peng et al., 2023. "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot"](https://arxiv.org/abs/2302.06590) — 某编程任务快55.8%
+- [METR, 2025. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) — 经验丰富开发者慢19%
+- [METR, 2026. Developer productivity experiment update](https://metr.org/blog/2026-02-24-uplift-update/) — 为何新的效率数据不确定
+- ["Benchmarking Prompt Engineering Techniques for Secure Code Generation" (FORGE 2025)](https://arxiv.org/abs/2502.06039) — 强调安全的提示词效果
+- ["Prompting Techniques for Secure Code Generation: A Systematic Investigation"](https://arxiv.org/abs/2407.07064) — 用递归自我批评写安全代码
+- [Continue docs: Rules](https://docs.continue.dev/customize/deep-dives/rules) — 规则如何进入系统消息
+- **2026년에 AI로 더 나은 코드를 작성하려면 구조화된 프롬프트(역할, 목표, 제약, 출력 형식, 엣지 케이스)를 사용하고, 보안 요구사항을 명시하며, 자신의 작업으로 시험해 모델을 고르고, 배포 전에 모든 출력을 테스트와 보안 스캐너로 확인해야 합니다.**\n\n범위가 분명한 작업은 AI로 빨라질 수 있습니다. GitHub Copilot 통제 실험에서 개발자들은 HTTP 서버를 55.8% 더 빨리 만들었습니다. 반면 숙련 개발자가 자신의 대형 코드베이스에서 작업할 때는 느려질 수도 있습니다(METR 2025년 연구에서 19% 
+- 구조화된 프롬프트로 더 나은 AI 코드 작성: 안전한 프롬프트 패턴, 리팩토링 템플릿, 2026년 Claude·GPT-6.3 Astra·Gemini.
+- 2026-12-13 Anthropic, OpenAI, Google, Veracode 공개 자료로 확인
+- #debugging-and-refactoring-prompts
+- 어떤 AI 코딩 도구가 내 코드베이스에 맞습니까?
+- #which-ai-coding-tool-fits-your-codebase
+- #prompt-patterns-for-more-secure-code
+- AI 코드 생성을 위한 구조화된 프롬프트, 모델 선택, 안전한 프롬프트 패턴, 디버깅·리팩토링 템플릿과 검토 절차.
+- AI 코딩, 프롬프트 엔지니어링, 코드 생성, Claude, GPT-6.3 Astra, Gemini 4, 보안 취약점, temperature, context window
+- 모든 코드베이스에 가장 좋은 단일 모델은 없습니다. Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon은 Anthropic, OpenAI, Google의 현재의 대표적인 고성능 모델입니다. 코드가 내 컴퓨터를 벗어나면 안 된다면 Qwen3 8B가 Ollama와 8GB RAM으로 실행됩니다. 고르기 전에 자신의 작업으로 시험하십시오.
+- 아닙니다. Veracode 2026년 가을 업데이트에 따르면 18개 모델에서 보안 지침 없는 작업의 약 38%에 탐지 가능한 취약점이 생겼습니다. 프로덕션 전에 모든 AI 코드를 검토하고 테스트를 실행한 뒤 스캔하십시오(Python은 Bandit, JavaScript는 eslint-plugin-security 등).
+- 작업에 따라 다릅니다. 통제 실험에서 GitHub Copilot을 쓴 개발자들은 HTTP 서버를 55.8% 더 빨리 만들었습니다. METR 2025년 연구에서는 숙련 오픈소스 개발자 16명이 자신의 저장소에서 AI를 쓸 때 19% 더 오래 걸렸습니다. METR은 2026년에 지금은 더 빨라졌을 가능성이 높지만 새 데이터로는 얼마나인지 말하기 어렵다고 밝혔습니다.
+- 아닙니다. Python, JavaScript처럼 널리 쓰이는 언어일수록 지원이 대체로 좋습니다. 일본어나 중국어 주석·식별자가 있는 프로젝트는 모델마다 토큰 수가 다르므로 Qwen3.8이나 DeepSeek-V4 같은 후보를 자신의 파일로 시험하십시오.
+- 대개 설정할 필요가 없습니다. 최신 Claude 모델은 기본값이 아닌 값을 거부하고, OpenAI는 GPT-6.3 Astra에서 빼라고 안내하며, Gemini 4는 무시합니다. 지원하는 모델(많은 로컬 모델 등)에서는 프로덕션 코드에 0.1–0.2, 브레인스토밍에 0.7–0.9를 쓰십시오.
+- 환각 의존성은 모델이 추천하지만 실제로 존재하지 않는 패키지나 라이브러리 이름입니다. 16개 모델 연구에서 추천 패키지의 19.7%가 가짜였습니다. 공격자는 그 이름에 악성 코드를 등록할 수 있습니다(slopsquatting). 설치 전에 공식 레지스트리에서 확인하십시오.
+- 예. 8GB RAM 컴퓨터에서 Qwen3 8B 같은 모델을 Ollama로 실행하면 추론이 자체 하드웨어에서 이루어집니다. 편집기 플러그인이 코드나 원격 측정 데이터를 따로 보내지 않는지도 확인하십시오. 복잡한 작업에서는 클라우드 주력 모델보다 결과가 약합니다.
+- 두 도구를 같은 조건으로 비교한 독립적인 버그율은 없습니다. 둘 다 프로젝트 규칙을 지원하고 코드베이스 컨텍스트를 쓸 수 있습니다. 저장소의 실제 티켓 몇 개로 비교하고, 어느 쪽이든 출력을 검토하고 스캔하십시오.
+- AI 생성 코드를 더 안전하게 만드는 프롬프트 패턴은 무엇입니까?
+- 프롬프트에 보안 요구사항을 적고, 피해야 할 약점 유형(예: CWE-89 SQL 인젝션)을 지정한 뒤, 모델이 자기 코드를 검토해 고치게 하십시오. 2025년 연구에서는 보안 중심 프롬프트 접두어가 GPT-4o 계열의 취약점을 최대 56% 줄였습니다. 그래도 스캔하십시오.
+- AI로 코드를 망가뜨리지 않고 리팩토링하려면 어떻게 합니까?
+- 먼저 통과하는 테스트를 준비하십시오. 파일과 호출부를 함께 주고, 바뀌면 안 되는 동작과 공개 인터페이스를 알린 뒤 작은 변경 하나씩 요청하십시오. 단계마다 테스트를 실행하고 병합 전에 diff를 읽으십시오.
+- Continue.dev 규칙은 시스템 프롬프트 크기 제한이 있습니까?
+- Continue는 `.continue/rules`의 파일을 Agent, Chat, Edit의 시스템 메시지에 합치며 자동완성과 Apply에는 적용하지 않습니다. 규칙 문서에는 크기 제한이 명시되어 있지 않습니다. 다만 규칙은 컨텍스트 창을 차지하므로 짧게 유지하십시오.
+- AI 코딩 도우미 5종의 규칙 파일, 코드 컨텍스트, 주요 용도
+- 규칙은 .github/copilot-instructions.md. 주요 IDE와 GitHub에서 쓰는 도우미.
+- 규칙은 .cursor/rules. 프로젝트를 색인하는 편집기.
+- 규칙은 CLAUDE.md. 저장소 전체 파일을 읽고 수정하는 에이전트.
+- AGENTS.md와 저장된 지식을 읽음. 티켓을 맡아 풀 리퀘스트를 여는 에이전트.
+- 규칙은 QWEN.md. 로컬 모델을 쓸 수 있는 오픈소스 터미널 에이전트.
+- 슬라이드 내용: 프롬프트의 5가지 요소(역할, 목표, 제약, 출력 형식, 엣지 케이스), 모델 선택(Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon), 디버깅을 위한 Chain-of-Thought, 여러 최신 모델에서 Temperature가 더는 통하지 않는 이유, AI 코드의 보안 위험. PDF를 참고 카드로 내려받을 수 있습니다.
+- AI는 범위가 분명한 작업에서 가장 도움이 됩니다. 역할, 목표, 제약, 출력 형식, 엣지 케이스를 주고 결과를 검증하십시오
+- Claude Opus 5.5(Anthropic), GPT-6.3 Astra(OpenAI), Gemini 4 Carbon(Google)이 현재의 대표적인 고성능 모델입니다. 표준으로 정하기 전에 자신의 코드로 시험하십시오
+- Chain-of-Thought (CoT) 프롬프팅 — "코드를 생성하기 전에 단계별로 추론하십시오" — 모델의 논리를 검사 가능하게 만들고 논리 오류를 찾는 데 도움이 됩니다
+- 모든 출력을 검토하십시오. Veracode 2026년 가을 테스트에서 보안 지침 없는 작업의 약 38%에 탐지 가능한 취약점이 생겼습니다
+- 여러 최신 모델은 Temperature를 거부하거나 무시합니다. 아직 지원하는 모델에서는 코드용으로 낮게(0.1–0.2) 설정하십시오
+- Qwen3 8B는 Ollama로 8GB RAM 자체 컴퓨터에서 실행되므로 프롬프트를 클라우드 업체에 보내지 않습니다
+- **AI 코딩 세션의 출력은 제공하는 지시만큼만 좋습니다 — 모호한 프롬프트는 모호한 코드를 생성하고, 구조화된 프롬프트는 모델에 훨씬 많은 단서를 줍니다.** 대형 언어 모델(LLM) — GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon를 뒷받침하는 신경망 계열 — 은 사용자의 프로젝트를 "이해"하지 않습니다. 수십억 줄의 코드에서 학습한 패턴을 기반으로 다음으로 가장 가능성 있는 토큰을 예측합니다.
+- Anthropic은 Claude Opus 5.5를 장시간 에이전트 코딩용으로, OpenAI는 GPT-6.3 Astra를 복잡한 추론과 코딩의 주력 모델로, Google은 Gemini 4 Carbon을 가장 강력한 추론 모델로 소개합니다. 공급사의 설명은 귀하의 코드베이스에 대한 순위가 아니며, PromptQuorum은 이 모델들을 직접 비교 시험하지 않았습니다. 표는 출발점입니다.
+- **코드를 요청하기 전에 역할, 목표, 제약, 출력 형식을 정하는 구조화된 프롬프트는 모델이 추측할 여지를 줄입니다.** 모델이 대신 내리는 모든 가정은 잠재적 오류입니다. 언어, 실행 환경, 엣지 케이스, 성능 요건, 원하는 출력 형식을 명시하십시오.
+- **[Chain-of-Thought (CoT) 프롬프팅](/ko/prompt-engineering/chain-of-thought-prompting) — 최종 답변을 생성하기 전에 모델이 단계별로 추론하도록 요청하는 것 — 은 모델의 논리를 검사 가능하게 만들어 논리 오류를 찾는 데 도움이 됩니다.** CoT 프롬프팅은 LLM이 출력을 생성하기 전에 중간 추론 단계를 생성하도록 요청하는 기법입니다. 디버깅의 경우, 이는 모델이 오류 경로를 명시적으로 추적하여 논리가 어디서 무너지는지 정확히 파악할 수 있음을 의미합니다.
+- debugging-and-refactoring-prompts
+- **디버깅과 리팩토링에서는 코드뿐 아니라 단서와 한계도 함께 주십시오.** 아래 템플릿의 대괄호를 채워 쓰십시오.
+- **디버깅:** "이 [언어] 함수는 [기대 동작]해야 하는데 입력 [예시]에서 [실제 동작]합니다. 오류 메시지: [붙여넣기]. 실행을 단계별로 추적해 원인을 말한 뒤 가장 작은 수정안을 제시해 주세요."
+- **리팩토링:** "[파일]을 [목표, 예: 함수 분리]하도록 리팩토링해 주세요. 동작과 공개 인터페이스는 바꾸지 말고 한 번에 하나씩 바꾸며 이유를 설명해 주세요."
+- **테스트 먼저:** "바꾸기 전에 [함수]의 현재 동작을 설명하는 테스트를 빈 입력과 잘못된 입력까지 포함해 작성해 주세요."
+- which-ai-coding-tool-fits-your-codebase
+- 어떤 AI 코딩 도구가 내 코드베이스에 맞습니까?
+- **AI 코딩의 환각은 그럴듯해 보이지만 존재하지 않는 함수, 라이브러리, API를 참조하는 출력입니다.** 이 도구들을 같은 조건으로 비교한 독립적인 환각률은 없으므로, 영구 규칙이 어디에 있고 코드에서 컨텍스트를 어떻게 얻는지로 비교하십시오.
+- `.github/copilot-instructions.md`
+- **동작하는 코드가 곧 안전한 코드는 아닙니다.** Veracode 2025년 보고서에서 모델은 안전한 선택지가 있는 경우의 45%에서 안전하지 않은 구현을 골랐습니다. 18개 모델을 다룬 [2026년 가을 업데이트](https://www.veracode.com/blog/fall-2026-genai-code-security/)의 평균 보안 통과율은 62%로, 보안 지침 없는 작업의 약 38%에는 여전히 탐지 가능한 [보안 결함](/ko/prompt-engineering/prompt-injection-and-security)이 있었습
+- **환각 의존성** — 모델은 존재하지 않는 패키지를 추천합니다. 16개 모델과 코드 샘플 576,000개를 분석한 연구([Spracklen et al.](https://arxiv.org/abs/2406.10279))에서 추천 패키지의 19.7%가 가짜였습니다. 상용 모델은 최소 5.2%, 오픈소스 모델은 21.7%였습니다. 공격자는 그 이름에 악성 코드를 등록할 수 있습니다(slopsquatting).
+- prompt-patterns-for-more-secure-code
+- **보안은 명시적으로 요청하십시오. 알려 주지 않은 요구사항은 반영되지 않을 수 있습니다.** [2025년 벤치마크](https://arxiv.org/abs/2502.06039)에서 보안 중심 프롬프트 접두어는 GPT-4o와 GPT-4o-mini의 취약점을 최대 56% 줄였습니다. 다른 모델에서는 결과가 다를 수 있습니다.
+- **보안 접두어:** "안전한 코드를 작성합니다. 모든 입력을 검증하고, 매개변수화 쿼리를 쓰고, 비밀 값은 소스에 두지 않고, 개인정보를 로그에 남기지 않습니다."
+- **약점 지정:** "CWE-89(SQL 인젝션)와 CWE-79(크로스 사이트 스크립팅)를 피하고 각각을 어디서 막는지 보여 주세요."
+- **자기 검토:** "코드의 보안 결함을 찾아 나열한 뒤 수정본을 주세요." [재귀적 비판과 개선](https://arxiv.org/abs/2407.07064)의 발상입니다.
+- **패키지 제한:** "이 의존성만 사용하세요: [목록]. 다른 것이 필요하면 먼저 묻고 이유를 설명하세요."
+- **같은 프롬프트를 여러 모델에 보내면 차이가 드러나, 의존성이나 구현을 받아들이기 전에 확인할 지점을 알 수 있습니다.**
+- [PromptQuorum](/ko)은 하나의 프롬프트를 여러 AI 공급자에게 동시에 보내고 응답을 나란히 보여 줍니다. Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon이 패키지나 접근 방식에서 엇갈리면 커밋 전에 조사하십시오. 일치한다고 증명된 것은 아니므로 레지스트리에서 패키지 이름을 확인하고 코드를 테스트하십시오.
+- **[Temperature (T)](/ko/prompt-engineering/temperature-and-top-p-control-ai-creativity)는 출력의 무작위성을 조절하지만, 여러 최신 모델에서는 설정할 수 없습니다.** 최신 Claude 모델은 기본값이 아닌 값을 거부하고, OpenAI는 GPT-6.3 Astra에서 이 값을 빼라고 안내하며, Gemini 4는 사용자 값을 무시합니다. 이런 모델은 프롬프트로 제어하십시오. 정확한 출력 형식으로 해법 하나를 요청하십시오.
+- Ollama의 많은 로컬 모델처럼 아직 지원하는 모델에서는 프로덕션 코드에 0.1–0.2, 여러 접근을 탐색할 때만 0.7–0.9를 쓰십시오. Temperature가 낮다고 코드가 정확해지는 것은 아닙니다.
+- **컨텍스트 창은 모델이 한 번의 요청에서 처리할 수 있는 최대 토큰 수(입력과 출력 합계)입니다.** 창이 클수록 코드베이스를 더 많이 볼 수 있어 다중 파일 리팩토링에 유리합니다. 로컬 모델은 보통 훨씬 작은 창으로 실행됩니다.
+- **데이터 거주지가 중요한 유럽 팀은 Mistral AI(프랑스)를 자주 검토합니다.** Mistral은 직접 호스팅할 수 있는 오픈 웨이트 모델을 공개합니다. 코드는 자체 인프라에 남지만 GDPR과 EU AI Act 의무는 처리하는 데이터와 시스템 용도에 따라 달라집니다.
+- 중국 팀은 Qwen3.8(Alibaba)과 DeepSeek-V4 같은 오픈 웨이트 모델을 온프레미스로도 흔히 씁니다. 중국의 생성형 AI 서비스 임시 관리 방법(2023)은 대중에게 제공하는 서비스를 규율하므로 제품에 적용되는지 확인하십시오.
+- 코드를 내부에 두어야 하는 일본 팀은 예를 들어 Ollama와 8GB RAM으로 Qwen3 8B를 로컬 실행해 프롬프트를 자체 장비에 둘 수 있습니다.
+- **AI 출력을 바로 배포 가능하다고 여기기:** AI는 그럴듯한 코드를 만들 뿐 검증된 코드를 만들지 않습니다. 배포 전에 개발자 검토, 테스트, 보안 스캔이 필요합니다.
+- **모든 모델에 Temperature 설정이 있다고 가정하기:** 여러 최신 모델은 거부하거나 무시합니다. 적용되는 모델에서는 코드에 0.1–0.2를 쓰고, 그 외에는 프롬프트로 출력을 제한하십시오.
+- **가짜 패키지 이름 받아들이기:** pip install이나 npm install 전에 AI가 제안한 패키지가 PyPI나 npm에 실제로 있는지, 게시자와 게시 시점을 확인하십시오. 새로 올라오고 다운로드가 적은 패키지는 경고 신호입니다.
+- [AI 코드 리뷰: 도구, 프롬프트, 검증 워크플로우](/ko/prompt-engineering/ai-code-review) — AI 생성 코드에 대한 체계적인 리뷰 워크플로우
+- **출력을 제한하십시오.** 정확한 형식으로 해법 하나를 요청하십시오. Temperature (T) 0.1–0.2 설정은 아직 지원하는 모델에서만 하십시오.
+- **테스트, 보안 스캐너, 교차 확인을 실행하십시오.** AI 코드는 (1) 테스트, (2) 스캐너(Python은 Bandit, JavaScript는 eslint-plugin-security), (3) 두 번째 의견(예: PromptQuorum에서 여러 모델을 나란히 비교해 의심스러운 의존성 확인) 없이 배포하지 마십시오.
+- 모든 코드베이스에 가장 좋은 단일 모델은 없습니다. Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon은 Anthropic, OpenAI, Google의 현재의 대표적인 고성능 모델입니다. 코드가 내 컴퓨터를 벗어나면 안 된다면 Qwen3 8B가 Ollama와 8GB RAM으로 실행됩니다. 고르기 전에 자신의 작업으로 시험하십시오.
+- 아닙니다. Veracode 2026년 가을 업데이트에 따르면 18개 모델에서 보안 지침 없는 작업의 약 38%에 탐지 가능한 취약점이 생겼습니다. 프로덕션 전에 모든 AI 코드를 검토하고 테스트를 실행한 뒤 스캔하십시오(Python은 Bandit, JavaScript는 eslint-plugin-security 등).
+- 작업에 따라 다릅니다. 통제 실험에서 GitHub Copilot을 쓴 개발자들은 HTTP 서버를 55.8% 더 빨리 만들었습니다. METR 2025년 연구에서는 숙련 오픈소스 개발자 16명이 자신의 저장소에서 AI를 쓸 때 19% 더 오래 걸렸습니다. METR은 2026년에 지금은 더 빨라졌을 가능성이 높지만 새 데이터로는 얼마나인지 말하기 어렵다고 밝혔습니다.
+- 아닙니다. Python, JavaScript처럼 널리 쓰이는 언어일수록 지원이 대체로 좋습니다. 일본어나 중국어 주석·식별자가 있는 프로젝트는 모델마다 토큰 수가 다르므로 Qwen3.8이나 DeepSeek-V4 같은 후보를 자신의 파일로 시험하십시오.
+- 대개 설정할 필요가 없습니다. 최신 Claude 모델은 기본값이 아닌 값을 거부하고, OpenAI는 GPT-6.3 Astra에서 빼라고 안내하며, Gemini 4는 무시합니다. 지원하는 모델(많은 로컬 모델 등)에서는 프로덕션 코드에 0.1–0.2, 브레인스토밍에 0.7–0.9를 쓰십시오.
+- 환각 의존성은 모델이 추천하지만 실제로 존재하지 않는 패키지나 라이브러리 이름입니다. 16개 모델 연구에서 추천 패키지의 19.7%가 가짜였습니다. 공격자는 그 이름에 악성 코드를 등록할 수 있습니다(slopsquatting). 설치 전에 공식 레지스트리에서 확인하십시오.
+- 예. 8GB RAM 컴퓨터에서 Qwen3 8B 같은 모델을 Ollama로 실행하면 추론이 자체 하드웨어에서 이루어집니다. 편집기 플러그인이 코드나 원격 측정 데이터를 따로 보내지 않는지도 확인하십시오. 복잡한 작업에서는 클라우드 주력 모델보다 결과가 약합니다.
+- 두 도구를 같은 조건으로 비교한 독립적인 버그율은 없습니다. 둘 다 프로젝트 규칙을 지원하고 코드베이스 컨텍스트를 쓸 수 있습니다. 저장소의 실제 티켓 몇 개로 비교하고, 어느 쪽이든 출력을 검토하고 스캔하십시오.
+- AI 생성 코드를 더 안전하게 만드는 프롬프트 패턴은 무엇입니까?
+- 프롬프트에 보안 요구사항을 적고, 피해야 할 약점 유형(예: CWE-89 SQL 인젝션)을 지정한 뒤, 모델이 자기 코드를 검토해 고치게 하십시오. 2025년 연구에서는 보안 중심 프롬프트 접두어가 GPT-4o 계열의 취약점을 최대 56% 줄였습니다. 그래도 스캔하십시오.
+- AI로 코드를 망가뜨리지 않고 리팩토링하려면 어떻게 합니까?
+- 먼저 통과하는 테스트를 준비하십시오. 파일과 호출부를 함께 주고, 바뀌면 안 되는 동작과 공개 인터페이스를 알린 뒤 작은 변경 하나씩 요청하십시오. 단계마다 테스트를 실행하고 병합 전에 diff를 읽으십시오.
+- Continue.dev 규칙은 시스템 프롬프트 크기 제한이 있습니까?
+- Continue는 `.continue/rules`의 파일을 Agent, Chat, Edit의 시스템 메시지에 합치며 자동완성과 Apply에는 적용하지 않습니다. 규칙 문서에는 크기 제한이 명시되어 있지 않습니다. 다만 규칙은 컨텍스트 창을 차지하므로 짧게 유지하십시오.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"](https://arxiv.org/abs/2201.11903) — 단계별 추론의 기초 논문
+- [Veracode, 2026. "GenAI Code Security, Fall 2026"](https://www.veracode.com/blog/fall-2026-genai-code-security/) — 18개 모델의 보안 통과율
+- [Veracode, 2025. "AI Code Security Report" (Security Magazine)](https://www.securitymagazine.com/articles/101801-ai-introduces-security-vulnerabilities-within-code-in-45-of-cases) — 45%의 불안전 선택 결과
+- [Spracklen et al. "We Have a Package for You!" (USENIX Security 2025)](https://arxiv.org/abs/2406.10279) — 16개 모델의 가짜 패키지 비율
+- [Peng et al., 2023. "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot"](https://arxiv.org/abs/2302.06590) — 프로그래밍 과제에서 55.8% 단축
+- [METR, 2025. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) — 숙련 개발자 19% 지연
+- [METR, 2026. Developer productivity experiment update](https://metr.org/blog/2026-02-24-uplift-update/) — 최신 생산성 수치가 불확실한 이유
+- ["Benchmarking Prompt Engineering Techniques for Secure Code Generation" (FORGE 2025)](https://arxiv.org/abs/2502.06039) — 보안 중심 프롬프트의 효과
+- ["Prompting Techniques for Secure Code Generation: A Systematic Investigation"](https://arxiv.org/abs/2407.07064) — 안전한 코드를 위한 재귀적 자기 비판
+- [Continue docs: Rules](https://docs.continue.dev/customize/deep-dives/rules) — 규칙이 시스템 메시지에 들어가는 방식
+- 2026년 AI로 더 나은 코드를 작성하려면: 역할, 목표, 제약, 출력 형식, 엣지 케이스를 담은 구조화된 프롬프트를 쓰고, 보안 요구사항을 명시하며, 자신의 작업으로 시험해 모델을 고르고, 배포 전에 테스트와 보안 스캔을 실행하십시오.
