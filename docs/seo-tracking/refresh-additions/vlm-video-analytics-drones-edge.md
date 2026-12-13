@@ -1,0 +1,348 @@
+
+## 2026-12-13 (vs origin/main)
+- NVIDIA Jetson Orin Nano 2
+- Why video AI moves on-device: bandwidth economics beat privacy as the reason. Hailo-10H, Ambarella CV7, Jetson Thor, and VOXL 2 compared for cameras and drones.
+- **Cameras and drones move inference on-device because bandwidth and link limits — not privacy — make streaming raw video impractical.** Over a long retention window, a continuous 4K security stream can cost more to transport and store than the accelerator that processes it on the camera. A drone at 
+- Bandwidth and link limits force it, not privacy: moving and storing a continuous 4K security stream can cost more than an in-camera accelerator, and a drone at range has an intermittent, sometimes-contested radio link that a cloud dependency cannot tolerate. Camera-side chips like Hailo-10H are rate
+- Ambarella CV7: 8K edge AI vision SoC announced at CES 2026
+- NVIDIA Jetson Thor: up to 32 cameras via virtual channels (6 over MIPI CSI-2 lanes)
+- Estimate Your Bandwidth and Storage
+- Bandwidth and link limits, not privacy, are why camera and drone inference moves on-device: moving and storing a continuous 4K stream can cost more than the chip that processes it locally.
+- Camera silicon: Hailo-10H and Hailo-15 target sub-5W in-camera GenAI; Ambarella\'s CV7 (announced at CES 2026) is an 8K edge AI vision SoC with multi-sensor perception.
+- Edge appliances (NVIDIA Jetson Orin/Thor) aggregate many camera feeds on-premise; a Jetson Thor T5000 module supports up to 32 cameras using virtual channels.
+- A common design is hybrid: a lightweight fixed-class detector runs continuously; the VLM only processes triggered clips, not every frame.
+- **Bandwidth and physical link limits are the primary reason camera and drone inference moves on-device — the economic argument arrives before the privacy argument does.** A 4K camera streaming continuously at 15–30 fps generates a sustained bitrate that, multiplied across a multi-camera site and a 3
+- **Three architectures handle camera video AI today, and a deployment can combine them.** The right choice depends on camera count per site, retention requirements, and how much per-unit cost the hardware budget can absorb.
+- **On-premise edge appliance** aggregates many camera feeds into one box running NVIDIA Jetson Orin or Jetson Thor. Use this when a site has more cameras than it makes sense to instrument individually — [NVIDIA lists](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/) up 
+- A common design is hybrid: fixed-class detection runs continuously in-camera or on the edge appliance, cloud storage holds an archive for retroactive search, and VLM inference runs only against clips a lower-cost detector already flagged.
+- **Power over Ethernet sets the ceiling for many cameras.** An IEEE 802.3af port supplies up to 15.4 W and an 802.3at port up to 30 W at the switch, less at the camera end of the cable, and that budget also has to run the sensor, image processor, video encoder, and network stack. Add the accelerator’
+- **Video analytics is moving from fixed-class object detection toward open-vocabulary VLM search.** A fixed-class detector answers "is there a person, vehicle, or one of roughly 80 pre-trained COCO categories in this frame?" An open-vocabulary VLM answers a described query — "find the clip where some
+- For appliance builds, NVIDIA publishes a [Video Search and Summarization blueprint](https://build.nvidia.com/nvidia/video-search-and-summarization/blueprintcard) in which a VLM verifies alerts raised by upstream computer vision, or processes camera segments at set intervals. The [documentation](http
+- **Enter your camera count, resolution, frame rate, and retention window below to estimate continuous bandwidth and storage volume.** Use this before choosing between in-camera, edge-appliance, or cloud architectures — the number that comes out usually settles the argument on its own.
+- A fanless camera housing usually leaves only a few watts for the accelerator; a drone payload is capped by weight and flight-time trade-offs, not power draw alone — size the silicon to the enclosure, not the other way around.
+- **ModalAI\'s VOXL 2, built around the Qualcomm QRB5165, is a reference platform for compute-on-airframe design.** It is PX4-compatible, supports GPS-denied visual-inertial odometry (VIO) for navigation when satellite positioning is unavailable or jammed, and packages autopilot, compute, and navigati
+- **Four commercial categories where onboard or edge vision is used: infrastructure and utility inspection, precision agriculture, survey and mapping, and public safety.**
+- Thor: up to 32 cameras via VCs
+- NVIDIA Jetson Orin Nano 2
+- Entry-level robots and drones
+- Hailo M.2 accelerator modules: add a Hailo-10H (2.5 W typical, module rated up to 8.25 W) to an existing camera or embedded compute board over an M.2 slot, without redesigning the main board
+- **Three capabilities remain cloud-tier or research-stage as of 2026, and this guide does not expect camera- or drone-class accelerators to close that gap soon.**
+- **US rules limit which drone hardware can be used with federal money, so check eligibility before you specify a platform.** Since December 22, 2025, [FAR 52.240-1](https://www.acquisition.gov/far/52.240-1) bars federal contractors from operating drones made by covered foreign entities during contrac
+- The Blue UAS list of vetted drone platforms and components is now run by the Defense Contract Management Agency, which took over from the Defense Innovation Unit ([DroneXL report](https://dronexl.co/2026/12/03/pentagon-blue-list-component-vetting-assessors-dcma/)). Separately, the FCC added foreign-
+- Bandwidth and link limits, not privacy, are the primary reason. Moving and storing a continuous 4K camera stream over its retention window can cost more than the accelerator that processes it locally, and a drone at operational range has an intermittent, sometimes contested radio link that a cloud d
+- ModalAI\'s VOXL 2, built around the Qualcomm QRB5165, is a reference platform. It is PX4-compatible, supports GPS-denied visual-inertial odometry for navigation, and packages autopilot, compute, and navigation sensors into a module of roughly 16 grams.
+- It depends on frame rate, scene complexity, and codec — use the [bandwidth calculator](#bandwidth-calculator) on this page to estimate continuous bandwidth and storage volume for your specific camera count, resolution, frame rate, and retention window rather than relying on a single rule-of-thumb nu
+- Should I choose Hailo-10H or Ambarella\'s CV7 for a new camera design?
+- They target overlapping but distinct positions: Hailo-10H is an AI accelerator and Hailo-15 a camera vision processor, both aimed at low-power on-device GenAI, while Ambarella\'s CV7 (announced at CES 2026) is positioned as an 8K edge AI vision SoC with multi-sensor perception. The right choice depe
+- For US federal contracts and federally funded purchases, largely yes: since December 22, 2025, FAR 52.240-1 bars operating or buying drones from covered foreign entities, which include Chinese makers on the federal list, unless an exemption applies. That clause does not bind purely private operators
+- It depends on camera count per site. A handful of cameras can each run in-camera inference independently (Hailo-10H/15-class chips). A site with many cameras usually benefits from an on-premise edge appliance (NVIDIA Jetson Orin or Thor) that aggregates feeds centrally — a Jetson Thor T5000 module s
+- A camera VLM is a vision-language model that runs on or next to a camera and answers plain-language questions about what it sees, such as whether someone is lying on the floor. On edge silicon it typically evaluates selected frames or flagged clips rather than every frame. Hailo, for example, names 
+- How do onboard drone and camera compute modules compare on power?
+- Published figures are not measured the same way, so read them as envelopes: Hailo-10H 2.5 W typical, Hailo-15H under 5 W, Jetson Orin modules 7–75 W depending on module and power mode, Jetson Thor 40–130 W. NVIDIA’s Jetson Orin Nano 2, announced in August 2026 and due in the first half of 2027, adds
+- Does on-device video analytics keep working without an internet connection?
+- Detection and alerting that run on the camera or a local appliance can keep working when the wide-area link is down; anything that depends on a cloud service, such as cross-site search, cannot. Local processing also keeps raw video on site, but it does not by itself make a system lawful or secure: r
+- NVIDIA Jetson Orin Nano 2
+- Warum Video-KI aufs Gerät wandert: Bandbreiten-Ökonomie schlägt Datenschutz als Grund. Hailo-10H, Ambarella CV7, Jetson Thor und VOXL 2 im Vergleich für Kameras und Drohnen.
+- **Kameras und Drohnen verlagern Inferenz auf das Gerät, weil Bandbreiten- und Verbindungsgrenzen — nicht Datenschutz — das Streamen von Rohvideo unpraktisch machen.** Über ein langes Aufbewahrungsfenster kann ein durchgehender 4K-Sicherheitsstream an Transport und Speicher mehr kosten als der Beschl
+- Bandbreiten- und Verbindungsgrenzen erzwingen es, nicht der Datenschutz: Transport und Speicherung eines durchgehenden 4K-Sicherheitsstreams können mehr kosten als ein In-Kamera-Beschleuniger, und eine Drohne in Reichweite hat eine unterbrochene, mitunter gestörte Funkverbindung, die eine Cloud-Abhä
+- Ambarella CV7: 8K Edge-AI-Vision-SoC, vorgestellt auf der CES 2026
+- NVIDIA Jetson Thor: bis zu 32 Kameras über virtuelle Kanäle (6 über MIPI-CSI-2-Lanes)
+- Bandbreite und Speicher schätzen
+- Bandbreiten- und Verbindungsgrenzen, nicht Datenschutz, sind der Grund, warum Kamera- und Drohnen-Inferenz aufs Gerät wandert: Transport und Speicherung eines durchgehenden 4K-Streams können mehr kosten als der Chip, der ihn lokal verarbeitet.
+- Kamera-Silizium: Hailo-10H und Hailo-15 zielen auf In-Kamera-GenAI unter 5 W; Ambarellas CV7 (vorgestellt auf der CES 2026) ist ein 8K Edge-AI-Vision-SoC mit Multisensor-Wahrnehmung.
+- Edge-Appliances (NVIDIA Jetson Orin/Thor) bündeln viele Kamerafeeds vor Ort; ein Jetson-Thor-Modul T5000 unterstützt bis zu 32 Kameras über virtuelle Kanäle.
+- Ein gängiges Design ist hybrid: ein leichter klassenbasierter Detektor läuft durchgehend; das VLM verarbeitet nur ausgelöste Clips, nicht jedes Bild.
+- **Bandbreiten- und physische Verbindungsgrenzen sind der Hauptgrund, warum Kamera- und Drohnen-Inferenz aufs Gerät wandert — das ökonomische Argument kommt vor dem Datenschutzargument.** Eine 4K-Kamera, die durchgehend mit 15–30 fps streamt, erzeugt eine dauerhafte Bitrate, die über mehrere Kameras 
+- **Drei Architekturen bedienen heute Kamera-Video-KI, und ein Einsatz kann sie kombinieren.** Die richtige Wahl hängt von der Kameraanzahl pro Standort, den Aufbewahrungsanforderungen und davon ab, wie viel Stückkosten das Hardwarebudget verkraftet.
+- **Die Edge-Appliance vor Ort** bündelt viele Kamerafeeds in einem Gerät mit NVIDIA Jetson Orin oder Jetson Thor. Nutzen Sie dies, wenn ein Standort mehr Kameras hat, als sich einzeln sinnvoll ausstatten lassen. [NVIDIA nennt](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-t
+- Ein gängiges Design ist hybrid: Klassenbasierte Erkennung läuft durchgehend in der Kamera oder auf der Edge-Appliance, Cloud-Speicher hält ein Archiv für retrospektive Suche vor, und VLM-Inferenz läuft nur gegen Clips, die ein günstigerer Detektor bereits markiert hat.
+- **Power over Ethernet setzt vielen Kameras die Obergrenze.** Ein Port nach IEEE 802.3af liefert am Switch bis zu 15,4 W, ein Port nach 802.3at bis zu 30 W, am Kameraende des Kabels weniger. Aus diesem Budget müssen auch Sensor, Bildprozessor, Video-Encoder und Netzwerk-Stack versorgt werden. Addiere
+- **Videoanalyse verschiebt sich von klassenbasierter Objekterkennung zu offener VLM-Suche.** Ein klassenbasierter Detektor beantwortet: „Ist in diesem Bild eine Person, ein Fahrzeug oder eine der rund 80 vortrainierten COCO-Kategorien zu sehen?" Ein VLM mit offenem Vokabular beantwortet eine beschrie
+- Für Appliance-Aufbauten veröffentlicht NVIDIA einen [Blueprint für Videosuche und -zusammenfassung](https://build.nvidia.com/nvidia/video-search-and-summarization/blueprintcard), in dem ein VLM Alarme einer vorgeschalteten Bildverarbeitung prüft oder Kamerasegmente in festen Intervallen verarbeitet.
+- **Geben Sie unten Ihre Kameraanzahl, Auflösung, Bildrate und Aufbewahrungsdauer ein, um durchgehende Bandbreite und Speichervolumen zu schätzen.** Nutzen Sie dies, bevor Sie sich zwischen In-Kamera-, Edge-Appliance- oder Cloud-Architektur entscheiden — die Zahl, die dabei herauskommt, entscheidet di
+- Ein lüfterloses Kameragehäuse lässt dem Beschleuniger meist nur wenige Watt; eine Drohnennutzlast ist durch Gewicht und Flugzeit-Kompromisse begrenzt, nicht allein durch Leistungsaufnahme — dimensionieren Sie das Silizium für das Gehäuse, nicht umgekehrt.
+- **ModalAIs VOXL 2, aufgebaut um den Qualcomm QRB5165, ist eine Referenzplattform für Rechenleistung auf der Fluggerät-Plattform.** Sie ist PX4-kompatibel, unterstützt GPS-freie visuell-inertiale Odometrie (VIO) zur Navigation, wenn Satellitenpositionierung nicht verfügbar oder gestört ist, und verei
+- **Vier kommerzielle Kategorien, in denen Bildverarbeitung an Bord oder am Edge eingesetzt wird: Infrastruktur- und Versorgungsinspektion, Präzisionslandwirtschaft, Vermessung und Kartierung sowie öffentliche Sicherheit.**
+- Thor: bis 32 Kameras über VCs
+- NVIDIA Jetson Orin Nano 2
+- Einstieg: Roboter und Drohnen
+- Erwartet 1. Halbjahr 2027
+- Hailo-M.2-Beschleunigermodule: Fügen einer bestehenden Kamera oder Embedded-Rechenplatine über einen M.2-Steckplatz einen Hailo-10H hinzu (typisch 2,5 W, Modul bis 8,25 W spezifiziert), ohne die Hauptplatine der Kamera neu zu entwerfen
+- **Drei Fähigkeiten bleiben Stand 2026 Cloud-Klasse oder Forschungsstadium, und dieser Leitfaden erwartet nicht, dass Kamera- oder Drohnen-Beschleuniger diese Lücke bald schließen.**
+- **In der EU bestimmen die EASA-Drohnenkategorien — Offen, Speziell, Zulassungspflichtig — welche Autonomiestufe pro Einsatz zulässig ist, und CE-Kennzeichnung sowie die Funkanlagenrichtlinie (RED) gelten für die Hardware.** Für ein Kamera- oder Drohnenprojekt in Deutschland oder der EU ist die Einsa
+- Bandbreiten- und Verbindungsgrenzen, nicht Datenschutz, sind der Hauptgrund. Transport und Speicherung eines durchgehenden 4K-Kamerastreams können über das Aufbewahrungsfenster mehr kosten als der Beschleuniger, der ihn lokal verarbeitet, und eine Drohne in Einsatzreichweite hat eine unterbrochene, 
+- ModalAIs VOXL 2, aufgebaut um den Qualcomm QRB5165, ist eine Referenzplattform. Sie ist PX4-kompatibel, unterstützt GPS-freie visuell-inertiale Odometrie zur Navigation und vereint Autopilot, Recheneinheit und Navigationssensoren in einem Modul von rund 16 Gramm.
+- Das hängt von Bildrate, Szenenkomplexität und Codec ab — nutzen Sie den [Bandbreitenrechner](#bandwidth-calculator) auf dieser Seite, um durchgehende Bandbreite und Speichervolumen für Ihre konkrete Kameraanzahl, Auflösung, Bildrate und Aufbewahrungsdauer zu schätzen, statt sich auf eine einzelne Fa
+- Sollte ich Hailo-10H oder Ambarellas CV7 für ein neues Kameradesign wählen?
+- Beide zielen auf überlappende, aber unterschiedliche Positionen: Hailo-10H ist ein KI-Beschleuniger und Hailo-15 ein Kamera-Vision-Prozessor, beide für stromsparende GenAI auf dem Gerät, während Ambarellas CV7 (vorgestellt auf der CES 2026) als 8K Edge-AI-Vision-SoC mit Multisensor-Wahrnehmung posit
+- Das hängt von der Kameraanzahl pro Standort ab. Eine Handvoll Kameras kann jeweils eigenständig In-Kamera-Inferenz ausführen (Chips der Hailo-10H/15-Klasse). Ein Standort mit vielen Kameras profitiert meist von einer Edge-Appliance vor Ort (NVIDIA Jetson Orin oder Thor), die Feeds zentral bündelt — 
+- Was ist eine Kamera mit VLM?
+- Ein Kamera-VLM ist ein Vision-Language-Modell, das in oder neben einer Kamera läuft und Fragen in Alltagssprache zum Bild beantwortet, etwa ob jemand am Boden liegt. Auf Edge-Chips wertet es typischerweise ausgewählte Bilder oder markierte Clips aus, nicht jedes Bild. Hailo nennt zum Beispiel Qwen2.
+- Wie unterscheiden sich Recheneinheiten für Drohnen und Kameras beim Stromverbrauch?
+- Die veröffentlichten Werte werden nicht einheitlich gemessen, lesen Sie sie daher als Rahmen: Hailo-10H typisch 2,5 W, Hailo-15H unter 5 W, Jetson-Orin-Module je nach Modul und Leistungsmodus 7–75 W, Jetson Thor 40–130 W. Der im August 2026 angekündigte Jetson Orin Nano 2, erwartet im ersten Halbjah
+- Funktioniert Videoanalyse auf dem Gerät auch ohne Internetverbindung?
+- Erkennung und Alarmierung, die in der Kamera oder auf einer lokalen Appliance laufen, können weiterarbeiten, wenn die Weitverkehrsverbindung ausfällt; alles, was von einem Cloud-Dienst abhängt, etwa standortübergreifende Suche, nicht. Die lokale Verarbeitung hält Rohvideo zwar vor Ort, macht ein Sys
+- NVIDIA Jetson Orin Nano 2
+- Pourquoi l'IA vidéo passe en local : l'économie de la bande passante prime sur la confidentialité. Hailo-10H, Ambarella CV7, Jetson Thor et VOXL 2 comparés pour caméras et drones.
+- **Caméras et drones déplacent l'inférence en local car les limites de bande passante et de liaison — pas la confidentialité — rendent le streaming vidéo brut impraticable.** Sur une longue durée de rétention, un flux de sécurité 4K continu peut coûter plus cher en transport et stockage que l'accélér
+- Les limites de bande passante et de liaison l'imposent, pas la confidentialité : transporter et stocker un flux de sécurité 4K continu peut coûter plus cher qu'un accélérateur embarqué dans la caméra, et un drone en portée a une liaison radio intermittente, parfois contestée, qu'une dépendance au cl
+- Ambarella CV7 : SoC de vision IA embarquée 8K annoncé au CES 2026
+- NVIDIA Jetson Thor : jusqu\'à 32 caméras via canaux virtuels (6 sur les lignes MIPI CSI-2)
+- Estimer votre bande passante et votre stockage
+- Les limites de bande passante et de liaison, pas la confidentialité, expliquent pourquoi l'inférence caméra et drone passe en local : transporter et stocker un flux 4K continu peut coûter plus cher que la puce qui le traite localement.
+- Silicium caméra : Hailo-10H et Hailo-15 visent le GenAI embarqué sous 5 W ; le CV7 d'Ambarella (annoncé au CES 2026) est un SoC de vision IA 8K avec perception multi-capteurs.
+- Les appliances de périphérie (NVIDIA Jetson Orin/Thor) agrègent de nombreux flux caméra sur site ; un module Jetson Thor T5000 prend en charge jusqu'à 32 caméras via des canaux virtuels.
+- Une conception courante est hybride : un détecteur léger à classes fixes tourne en continu ; le VLM ne traite que les clips déclenchés, pas chaque image.
+- **Les limites de bande passante et de liaison physique sont la principale raison pour laquelle l'inférence caméra et drone passe en local — l'argument économique arrive avant l'argument de confidentialité.** Une caméra 4K en streaming continu à 15–30 im/s génère un débit soutenu qui, multiplié sur p
+- **Trois architectures gèrent aujourd'hui l'IA vidéo des caméras, et un déploiement peut les combiner.** Le bon choix dépend du nombre de caméras par site, des exigences de rétention et de la marge que le budget matériel peut absorber par unité.
+- **L'appliance de périphérie sur site** agrège de nombreux flux caméra dans un boîtier exécutant NVIDIA Jetson Orin ou Jetson Thor. À utiliser quand un site compte plus de caméras qu'il n'est raisonnable d'équiper individuellement. [NVIDIA indique](https://www.nvidia.com/en-us/autonomous-machines/emb
+- Une conception courante est hybride : la détection à classes fixes tourne en continu en caméra ou sur l'appliance de périphérie, le stockage cloud conserve une archive pour la recherche rétroactive, et l'inférence VLM ne s'exécute que sur les clips qu'un détecteur moins coûteux a déjà signalés.
+- **Le Power over Ethernet fixe le plafond de nombreuses caméras.** Un port IEEE 802.3af fournit jusqu\'à 15,4 W au niveau du switch et un port 802.3at jusqu\'à 30 W, moins à l\'extrémité caméra du câble. Ce budget doit aussi alimenter le capteur, le processeur d\'image, l\'encodeur vidéo et la pile r
+- **L'analyse vidéo passe de la détection d'objets à classes fixes à la recherche VLM à vocabulaire ouvert.** Un détecteur à classes fixes répond à « cette image contient-elle une personne, un véhicule, ou l'une des quelque 80 catégories COCO préentraînées ? ». Un VLM à vocabulaire ouvert répond à une
+- Pour les appliances, NVIDIA publie un [blueprint de recherche et de résumé vidéo](https://build.nvidia.com/nvidia/video-search-and-summarization/blueprintcard) dans lequel un VLM vérifie les alertes d\'une vision par ordinateur en amont, ou traite des segments de caméra à intervalles fixes. La [docu
+- **Saisissez ci-dessous votre nombre de caméras, la résolution, la fréquence d'images et la fenêtre de rétention pour estimer la bande passante continue et le volume de stockage.** À utiliser avant de choisir entre une architecture en caméra, en appliance de périphérie ou en cloud — le chiffre obtenu
+- Un boîtier caméra sans ventilateur ne laisse en général que quelques watts à l'accélérateur ; une charge utile de drone est plafonnée par le poids et les compromis d'autonomie de vol, pas seulement par la consommation — dimensionnez le silicium pour le boîtier, pas l'inverse.
+- **Le VOXL 2 de ModalAI, construit autour du Qualcomm QRB5165, est une plateforme de référence pour la conception de calcul embarqué sur cellule.** Il est compatible PX4, prend en charge l'odométrie visuo-inertielle (VIO) sans GPS pour naviguer quand le positionnement satellite est indisponible ou br
+- **Quatre catégories commerciales où la vision embarquée ou en périphérie est utilisée : inspection d'infrastructures et de réseaux, agriculture de précision, relevé et cartographie, et sécurité publique.**
+- NVIDIA Jetson Orin Nano 2
+- Robots et drones d’entrée
+- Attendu 1er semestre 2027
+- Modules accélérateurs Hailo M.2 : ajoutent un Hailo-10H (2,5 W typiques, module spécifié jusqu'à 8,25 W) à une caméra ou une carte de calcul embarquée existante via un connecteur M.2, sans refondre la carte principale de la caméra
+- **Trois capacités restent, en 2026, du ressort du cloud ou de la recherche, et ce guide ne s'attend pas à ce que les accélérateurs de classe caméra ou drone comblent bientôt cet écart.**
+- **Dans l'UE, les catégories de drones de l'EASA — Ouverte, Spécifique, Certifiée — déterminent le niveau d'autonomie autorisé par opération, et le marquage CE ainsi que la directive RED (Radio Equipment Directive) s'appliquent au matériel.** Pour un projet caméra ou drone en France ou dans l'UE, la 
+- Les limites de bande passante et de liaison, pas la confidentialité, en sont la principale raison. Transporter et stocker un flux caméra 4K continu sur sa fenêtre de rétention peut coûter plus cher que l'accélérateur qui le traite localement, et un drone en portée opérationnelle a une liaison radio 
+- Le VOXL 2 de ModalAI, construit autour du Qualcomm QRB5165, est une plateforme de référence. Il est compatible PX4, prend en charge l'odométrie visuo-inertielle sans GPS pour la navigation, et regroupe autopilote, calcul et capteurs de navigation dans un module d'environ 16 grammes.
+- Cela dépend de la fréquence d'images, de la complexité de la scène et du codec — utilisez le [calculateur de bande passante](#bandwidth-calculator) de cette page pour estimer la bande passante continue et le volume de stockage pour votre nombre de caméras, résolution, fréquence d'images et fenêtre d
+- Faut-il choisir Hailo-10H ou le CV7 d'Ambarella pour un nouveau design de caméra ?
+- Ils visent des positions qui se recoupent mais restent distinctes : Hailo-10H est un accélérateur IA et Hailo-15 un processeur de vision pour caméra, tous deux destinés au GenAI embarqué à faible consommation, tandis que le CV7 d'Ambarella (annoncé au CES 2026) est positionné comme un SoC de vision 
+- Cela dépend du nombre de caméras par site. Une poignée de caméras peut chacune exécuter l'inférence en caméra de façon indépendante (puces de classe Hailo-10H/15). Un site avec de nombreuses caméras bénéficie généralement d'une appliance de périphérie sur site (NVIDIA Jetson Orin ou Thor) qui agrège
+- Qu\'est-ce qu\'une caméra VLM ?
+- Une caméra VLM associe une caméra à un modèle vision-langage qui tourne dans la caméra ou à côté et répond en langage courant à des questions sur l\'image, par exemple si quelqu\'un est allongé au sol. Sur les puces embarquées, il évalue en général des images choisies ou des clips signalés, pas chaq
+- Comment les modules de calcul pour drones et caméras se comparent-ils en consommation ?
+- Les chiffres publiés ne sont pas mesurés de la même façon, lisez-les comme des enveloppes : Hailo-10H 2,5 W typiques, Hailo-15H sous 5 W, modules Jetson Orin de 7 à 75 W selon le module et le mode, Jetson Thor de 40 à 130 W. Le Jetson Orin Nano 2, annoncé en août 2026 et attendu au premier semestre 
+- L\'analyse vidéo embarquée fonctionne-t-elle sans connexion internet ?
+- La détection et les alertes exécutées dans la caméra ou sur une appliance locale peuvent continuer quand la liaison étendue est coupée ; ce qui dépend d\'un service cloud, comme la recherche multi-sites, ne le peut pas. Le traitement local garde aussi la vidéo brute sur site, mais ne rend pas à lui 
+- NVIDIA Jetson Orin Nano 2
+- Por qué la IA de vídeo se mueve al dispositivo: la economía del ancho de banda gana a la privacidad. Hailo-10H, Ambarella CV7, Jetson Thor y VOXL 2 comparados para cámaras y drones.
+- **Cámaras y drones mueven la inferencia al dispositivo porque los límites de ancho de banda y de enlace — no la privacidad — hacen impracticable transmitir vídeo en bruto.** Con una ventana de retención larga, un flujo de seguridad 4K continuo puede costar más en transporte y almacenamiento que el a
+- Los límites de ancho de banda y de enlace lo obligan, no la privacidad: transportar y almacenar un flujo de seguridad 4K continuo puede costar más que un acelerador integrado en la cámara, y un dron en rango tiene un enlace de radio intermitente, a veces disputado, que una dependencia de la nube no 
+- Ambarella CV7: SoC de visión IA edge de 8K anunciado en CES 2026
+- NVIDIA Jetson Thor: hasta 32 cámaras con canales virtuales (6 por líneas MIPI CSI-2)
+- Estime su ancho de banda y almacenamiento
+- Los límites de ancho de banda y de enlace, no la privacidad, explican por qué la inferencia de cámaras y drones se mueve al dispositivo: transportar y almacenar un flujo 4K continuo puede costar más que el chip que lo procesa localmente.
+- Silicio de cámara: Hailo-10H y Hailo-15 apuntan a GenAI en cámara por debajo de 5 W; el CV7 de Ambarella (anunciado en CES 2026) es un SoC de visión IA edge de 8K con percepción multisensor.
+- Los appliances de borde (NVIDIA Jetson Orin/Thor) agregan muchas cámaras en un mismo sitio; un módulo Jetson Thor T5000 admite hasta 32 cámaras mediante canales virtuales.
+- Un diseño habitual es híbrido: un detector ligero por clases fijas corre de forma continua; el VLM solo procesa clips activados, no cada fotograma.
+- **Los límites de ancho de banda y de enlace físico son la razón principal por la que la inferencia de cámaras y drones se mueve al dispositivo — el argumento económico llega antes que el argumento de privacidad.** Una cámara 4K en streaming continuo a 15–30 fps genera una tasa de bits sostenida que,
+- **Hoy existen tres arquitecturas para la IA de vídeo de cámaras, y un despliegue puede combinarlas.** La elección correcta depende del número de cámaras por sitio, los requisitos de retención y cuánto coste por unidad puede absorber el presupuesto de hardware.
+- **El appliance de borde en las instalaciones** agrega muchas cámaras en un solo equipo con NVIDIA Jetson Orin o Jetson Thor. Úselo cuando un sitio tenga más cámaras de las que tiene sentido instrumentar individualmente. [NVIDIA indica](https://www.nvidia.com/en-us/autonomous-machines/embedded-system
+- Un diseño habitual es híbrido: la detección por clases fijas corre de forma continua en cámara o en el appliance de borde, el almacenamiento en la nube conserva un archivo para búsqueda retroactiva, y la inferencia VLM solo se ejecuta contra clips que un detector más económico ya ha marcado.
+- **Power over Ethernet marca el techo de muchas cámaras.** Un puerto IEEE 802.3af suministra hasta 15.4 W en el switch y un puerto 802.3at hasta 30 W, menos en el extremo de la cámara, y con ese presupuesto también deben funcionar el sensor, el procesador de imagen, el codificador de vídeo y la pila 
+- **El análisis de vídeo pasa de la detección de objetos por clases fijas a la búsqueda VLM de vocabulario abierto.** Un detector por clases fijas responde "¿hay una persona, un vehículo, o una de las aproximadamente 80 categorías COCO preentrenadas en este fotograma?". Un VLM de vocabulario abierto r
+- Para montajes con appliance, NVIDIA publica un [blueprint de búsqueda y resumen de vídeo](https://build.nvidia.com/nvidia/video-search-and-summarization/blueprintcard) en el que un VLM verifica las alertas de una visión artificial previa o procesa segmentos de cámara a intervalos fijos. La [document
+- **Introduzca abajo su número de cámaras, resolución, tasa de fotogramas y ventana de retención para estimar el ancho de banda continuo y el volumen de almacenamiento.** Úselo antes de elegir entre arquitectura en cámara, appliance de borde o nube — la cifra resultante suele zanjar el debate por sí s
+- Un recinto de cámara sin ventilador suele dejar solo unos pocos vatios para el acelerador; una carga útil de dron está limitada por el peso y los compromisos de autonomía de vuelo, no solo por el consumo — dimensione el silicio para el recinto, no al revés.
+- **El VOXL 2 de ModalAI, construido alrededor del Qualcomm QRB5165, es una plataforma de referencia para el diseño de cómputo a bordo de la aeronave.** Es compatible con PX4, admite odometría visual-inercial (VIO) sin GPS para navegar cuando el posicionamiento satelital no está disponible o está inte
+- **Cuatro categorías comerciales en las que se usa visión a bordo o en el borde: inspección de infraestructura y servicios públicos, agricultura de precisión, levantamiento y cartografía, y seguridad pública.**
+- NVIDIA Jetson Orin Nano 2
+- Robots y drones de entrada
+- Previsto 1er semestre 2027
+- Módulos aceleradores Hailo M.2: añaden un Hailo-10H (2.5 W típicos, módulo especificado hasta 8.25 W) a una cámara o placa de cómputo embebido existente mediante un slot M.2, sin rediseñar la placa principal de la cámara
+- **Tres capacidades siguen siendo de nivel nube o etapa de investigación en 2026, y esta guía no espera que los aceleradores de clase cámara o dron cierren pronto esa brecha.**
+- **En la UE, las categorías de drones de la EASA — Abierta, Específica, Certificada — determinan el nivel de autonomía permitido por operación, y el marcado CE junto con la Directiva de Equipos Radioeléctricos (RED) se aplican al hardware.** Para un proyecto de cámara o dron en España o la UE, la cat
+- Los límites de ancho de banda y de enlace, no la privacidad, son la razón principal. Transportar y almacenar un flujo de cámara 4K continuo durante su ventana de retención puede costar más que el acelerador que lo procesa localmente, y un dron en rango operativo tiene un enlace de radio intermitente
+- El VOXL 2 de ModalAI, construido alrededor del Qualcomm QRB5165, es una plataforma de referencia. Es compatible con PX4, admite odometría visual-inercial sin GPS para navegación, y empaqueta piloto automático, cómputo y sensores de navegación en un módulo de unos 16 gramos.
+- Depende de la tasa de fotogramas, la complejidad de la escena y el códec — use la [calculadora de ancho de banda](#bandwidth-calculator) de esta página para estimar el ancho de banda continuo y el volumen de almacenamiento para su número de cámaras, resolución, tasa de fotogramas y ventana de retenc
+- ¿Debería elegir Hailo-10H o el CV7 de Ambarella para un nuevo diseño de cámara?
+- Apuntan a posiciones que se solapan pero son distintas: Hailo-10H es un acelerador de IA y Hailo-15 un procesador de visión para cámaras, ambos orientados a GenAI de bajo consumo en el dispositivo, mientras que el CV7 de Ambarella (anunciado en CES 2026) se posiciona como un SoC de visión IA de 8K c
+- Depende del número de cámaras por sitio. Un puñado de cámaras puede ejecutar cada una la inferencia en cámara de forma independiente (chips de clase Hailo-10H/15). Un sitio con muchas cámaras suele beneficiarse de un appliance de borde en las instalaciones (NVIDIA Jetson Orin o Thor) que agrega los 
+- ¿Qué es una cámara con VLM?
+- Es una cámara combinada con un modelo de visión y lenguaje que se ejecuta en ella o junto a ella y responde en lenguaje corriente a preguntas sobre la imagen, por ejemplo si alguien está tumbado en el suelo. En el silicio de borde suele evaluar fotogramas seleccionados o clips marcados, no cada foto
+- ¿Cómo se comparan en consumo los módulos de cómputo para drones y cámaras?
+- Las cifras publicadas no se miden igual, así que léelas como márgenes: Hailo-10H 2.5 W típicos, Hailo-15H menos de 5 W, módulos Jetson Orin de 7 a 75 W según módulo y modo, Jetson Thor de 40 a 130 W. El Jetson Orin Nano 2, anunciado en agosto de 2026 y previsto para el primer semestre de 2027, añade
+- ¿Funciona la analítica de vídeo en el dispositivo sin conexión a internet?
+- La detección y las alertas que se ejecutan en la cámara o en un appliance local pueden seguir funcionando si cae el enlace externo; lo que depende de un servicio en la nube, como la búsqueda entre sedes, no. El procesamiento local además mantiene el vídeo en bruto en las instalaciones, pero no hace 
+- NVIDIA Jetson Orin Nano 2
+- Por que a IA de vídeo migra para o dispositivo: a economia da largura de banda vence a privacidade como motivo. Hailo-10H, Ambarella CV7, Jetson Thor e VOXL 2 comparados para câmeras e drones.
+- **Câmeras e drones movem a inferência para o dispositivo porque limites de largura de banda e de enlace — não privacidade — tornam impraticável transmitir vídeo bruto continuamente.** Com uma janela de retenção longa, um fluxo de segurança 4K contínuo pode custar mais em transporte e armazenamento d
+- Limites de largura de banda e de enlace obrigam a isso, não a privacidade: transportar e armazenar um fluxo de segurança 4K contínuo pode custar mais do que um acelerador embarcado na câmera, e um drone em alcance tem um enlace de rádio intermitente, às vezes contestado, que uma dependência de nuvem
+- Ambarella CV7: SoC de visão IA de borda em 8K anunciado na CES 2026
+- NVIDIA Jetson Thor: até 32 câmeras com canais virtuais (6 pelas vias MIPI CSI-2)
+- Estime sua banda e armazenamento
+- Limites de largura de banda e de enlace, não privacidade, explicam por que a inferência de câmeras e drones migra para o dispositivo: transportar e armazenar um fluxo 4K contínuo pode custar mais do que o chip que o processa localmente.
+- Silício de câmera: Hailo-10H e Hailo-15 miram GenAI embarcado abaixo de 5 W; o CV7 da Ambarella (anunciado na CES 2026) é um SoC de visão IA de borda em 8K com percepção multissensor.
+- Appliances de borda (NVIDIA Jetson Orin/Thor) agregam muitas câmeras no local; um módulo Jetson Thor T5000 suporta até 32 câmeras por canais virtuais.
+- Um desenho comum é híbrido: um detector leve por classes fixas roda continuamente; o VLM só processa clipes acionados, não cada quadro.
+- **Limites de largura de banda e de enlace físico são o motivo principal pelo qual a inferência de câmeras e drones migra para o dispositivo — o argumento econômico chega antes do argumento de privacidade.** Uma câmera 4K em streaming contínuo a 15–30 fps gera uma taxa de bits sustentada que, multipl
+- **Três arquiteturas atendem a IA de vídeo de câmeras hoje, e uma implantação pode combiná-las.** A escolha certa depende do número de câmeras por local, dos requisitos de retenção e de quanto custo por unidade o orçamento de hardware consegue absorver.
+- **O appliance de borda local** agrega muitas câmeras em um único equipamento rodando NVIDIA Jetson Orin ou Jetson Thor. Use isso quando um local tiver mais câmeras do que faz sentido instrumentar individualmente. [A NVIDIA informa](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/je
+- Um desenho comum é híbrido: a detecção por classes fixas roda continuamente na câmera ou no appliance de borda, o armazenamento em nuvem mantém um arquivo para busca retroativa, e a inferência VLM só roda contra clipes que um detector mais barato já sinalizou.
+- **O Power over Ethernet define o teto de muitas câmeras.** Uma porta IEEE 802.3af fornece até 15.4 W no switch e uma porta 802.3at até 30 W, menos na ponta da câmera, e esse orçamento também precisa alimentar o sensor, o processador de imagem, o codificador de vídeo e a pilha de rede. Some o consumo
+- **A análise de vídeo está migrando da detecção de objetos por classes fixas para a busca VLM de vocabulário aberto.** Um detector por classes fixas responde "há uma pessoa, um veículo, ou uma das cerca de 80 categorias COCO pré-treinadas nesta imagem?". Um VLM de vocabulário aberto responde a uma co
+- Para montagens com appliance, a NVIDIA publica um [blueprint de busca e resumo de vídeo](https://build.nvidia.com/nvidia/video-search-and-summarization/blueprintcard) no qual um VLM verifica alertas de uma visão computacional anterior ou processa segmentos de câmera em intervalos fixos. A [documenta
+- **Informe abaixo seu número de câmeras, resolução, taxa de quadros e janela de retenção para estimar banda contínua e volume de armazenamento.** Use isso antes de escolher entre arquitetura em câmera, appliance de borda ou nuvem — o número resultante geralmente encerra a discussão sozinho.
+- Um invólucro de câmera sem ventilador costuma deixar só alguns watts para o acelerador; uma carga útil de drone é limitada por peso e trocas de autonomia de voo, não apenas por consumo — dimensione o silício para o invólucro, não o contrário.
+- **O VOXL 2 da ModalAI, construído em torno do Qualcomm QRB5165, é uma plataforma de referência para projeto de computação embarcada na aeronave.** É compatível com PX4, suporta odometria visual-inercial (VIO) sem GPS para navegação quando o posicionamento por satélite está indisponível ou sofre inte
+- **Quatro categorias comerciais em que se usa visão embarcada ou na borda: inspeção de infraestrutura e utilidades, agricultura de precisão, levantamento e mapeamento, e segurança pública.**
+- NVIDIA Jetson Orin Nano 2
+- Robôs e drones de entrada
+- Previsto 1º semestre 2027
+- Módulos aceleradores Hailo M.2: adicionam um Hailo-10H (2.5 W típicos, módulo especificado em até 8.25 W) a uma câmera ou placa de computação embarcada existente via slot M.2, sem redesenhar a placa principal da câmera
+- **Três capacidades continuam de nível nuvem ou estágio de pesquisa em 2026, e este guia não espera que aceleradores de classe câmera ou drone fechem essa lacuna tão cedo.**
+- **No Brasil, a ANAC regula aeronaves não tripuladas pelo RBAC nº 100, publicado em 2026 no lugar do RBAC-E nº 94, que classifica as operações pelo risco em três categorias: Aberta, Específica e Certificada ([Agência Gov](https://agenciagov.ebc.com.br/noticias/202608/novas-regras-para-drones-reforcam
+- Limites de largura de banda e de enlace, não privacidade, são o motivo principal. Transportar e armazenar um fluxo de câmera 4K contínuo ao longo da janela de retenção pode custar mais do que o acelerador que o processa localmente, e um drone em alcance operacional tem um enlace de rádio intermitent
+- O VOXL 2 da ModalAI, construído em torno do Qualcomm QRB5165, é uma plataforma de referência. É compatível com PX4, suporta odometria visual-inercial sem GPS para navegação, e reúne piloto automático, computação e sensores de navegação em um módulo de cerca de 16 gramas.
+- Depende da taxa de quadros, da complexidade da cena e do codec — use a [calculadora de banda](#bandwidth-calculator) desta página para estimar a banda contínua e o volume de armazenamento para seu número de câmeras, resolução, taxa de quadros e janela de retenção específicos, em vez de confiar em um
+- Devo escolher o Hailo-10H ou o CV7 da Ambarella para um novo design de câmera?
+- Eles miram posições que se sobrepõem mas são distintas: o Hailo-10H é um acelerador de IA e o Hailo-15 um processador de visão para câmeras, ambos voltados a GenAI de baixo consumo no dispositivo, enquanto o CV7 da Ambarella (anunciado na CES 2026) é posicionado como um SoC de visão IA de 8K com per
+- Depende do risco da operação: o RBAC nº 100 da ANAC usa as categorias Aberta (menor risco: entre outras condições, até 25 kg, linha de visada ou com observador e até 120 metros de altura), Específica (cenário padrão ou autorização operacional após avaliação de risco) e Certificada (maior risco). Ins
+- Depende do número de câmeras por local. Um punhado de câmeras pode rodar a inferência em câmera de forma independente (chips classe Hailo-10H/15). Um local com muitas câmeras costuma se beneficiar de um appliance de borda local (NVIDIA Jetson Orin ou Thor) que agrega os fluxos de forma centralizada 
+- O que é uma câmera com VLM?
+- É uma câmera combinada com um modelo de visão e linguagem que roda nela ou ao lado dela e responde em linguagem comum a perguntas sobre a imagem, por exemplo se alguém está caído no chão. No silício de borda ele normalmente avalia quadros selecionados ou clipes sinalizados, não cada quadro. A Hailo 
+- Como se comparam em consumo os módulos de computação para drones e câmeras?
+- Os números publicados não são medidos da mesma forma, então leia-os como faixas: Hailo-10H 2.5 W típicos, Hailo-15H abaixo de 5 W, módulos Jetson Orin de 7 a 75 W conforme o módulo e o modo, Jetson Thor de 40 a 130 W. O Jetson Orin Nano 2, anunciado em agosto de 2026 e previsto para o primeiro semes
+- A análise de vídeo no dispositivo funciona sem conexão com a internet?
+- Detecção e alertas que rodam na câmera ou em um appliance local podem continuar quando o enlace externo cai; o que depende de um serviço em nuvem, como busca entre unidades, não. O processamento local também mantém o vídeo bruto no local, mas não torna por si só um sistema legal ou seguro: regras de
+- NVIDIA Jetson Orin Nano 2
+- 映像AIがオンデバイスに移る理由：プライバシーより帯域幅の経済性。Hailo-10H、Ambarella CV7、Jetson Thor、VOXL 2をカメラ・ドローン向けに比較。
+- **カメラとドローンが推論をオンデバイスに移すのは、プライバシーではなく帯域幅と通信リンクの制約が生の映像ストリーミングを非現実的にするためです。** 保存期間が長い場合、連続的な4Kセキュリティストリームの転送・保存コストは、カメラ内で処理するアクセラレーターの費用を上回ることがあります。運用距離にあるドローンは断続的で低帯域、時に妨害を受ける可能性のある無線リンクに直面するため、機体上での演算だけが見たものに対応する唯一の手段です。両者は同じ変化を裏付けています——固定クラスの物体検出から、記述されたイベントを固定クラスのリストと照合するのではなく検索するオープンボキャブラリーVLM検索へ
+- プライバシーではなく帯域幅と通信リンクの制約がその理由です。連続的な4Kセキュリティストリームの転送・保存コストはカメラ内蔵アクセラレーターの費用を上回ることがあり、運用距離にあるドローンはクラウド依存を許容できない断続的で時に妨害を受ける無線リンクを持っています。Hailo-10Hのようなカメラ側チップは標準2.5Wとされ、ModalAIのVOXL 2（Qualcomm QRB5165）のようなドローンはオートパイロット、ナビゲーション、推論を約16gのモジュールに統合しています。
+- Ambarella CV7：CES 2026で発表された8Kエッジ AIビジョンSoC
+- NVIDIA Jetson Thor：仮想チャネルで最大32台（MIPI CSI-2レーンでは6台）
+- プライバシーではなく帯域幅と通信リンクの制約が、カメラ・ドローンの推論をオンデバイスに移す理由です。連続的な4Kストリームの転送・保存コストは、ローカルで処理するチップの費用を上回ることがあります。
+- カメラ用シリコン：Hailo-10HとHailo-15は5W未満のカメラ内蔵GenAIを狙い、Ambarella CV7（CES 2026で発表）はマルチセンサー認識を備えた8KエッジAIビジョンSoCです。
+- エッジアプライアンス（NVIDIA Jetson Orin/Thor）は多数のカメラフィードを現地で集約します。Jetson Thor T5000モジュールは仮想チャネルで最大32台のカメラに対応します。
+- 一般的な構成はハイブリッドです。軽量な固定クラス検出器が常時稼働し、VLMはトリガーされたクリップのみを処理し、すべてのフレームは処理しません。
+- **帯域幅と物理的な通信リンクの制約が、カメラ・ドローンの推論をオンデバイスに移す主な理由です——経済的な議論がプライバシーの議論より先に来ます。** 15〜30fpsで連続ストリーミングする4Kカメラは持続的なビットレートを生成し、複数カメラを持つ拠点と30日間の保存期間にわたって、カメラ内蔵またはエッジアプライアンスアクセラレーターの一回限りのコストを超える転送・保存コストが積み上がることがあります。このページ下部の計算機で、ご自身のカメラ台数と保存期間についてこの計算を実行できます。
+- **現在、カメラ映像AIには3つのアーキテクチャがあり、導入ではこれらを組み合わせることもできます。** 適切な選択は、拠点あたりのカメラ台数、保存要件、ハードウェア予算がユニット単価をどれだけ吸収できるかによって決まります。
+- **現地のエッジアプライアンス**はNVIDIA Jetson OrinまたはJetson Thorを実行する1台の機器に多数のカメラフィードを集約します。1拠点のカメラ台数が個別に装備するには多すぎる場合に使用します。[NVIDIAは](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/)T5000モジュールについて、16本のMIPI CSI-2レーンで最大6台、仮想チャネルで最大32台、電力範囲40〜130Wと公表しています。
+- 一般的な構成はハイブリッドです。固定クラス検出はカメラ内蔵またはエッジアプライアンスで常時稼働し、クラウドストレージが遡及検索用のアーカイブを保持し、VLM推論はより低コストな検出器がすでにフラグを立てたクリップに対してのみ実行されます。
+- **多くのカメラでは、Power over Ethernetが上限を決めます。** IEEE 802.3afのポートはスイッチ側で最大15.4W、802.3atは最大30Wを供給し、ケーブルのカメラ側ではこれより少なくなります。この範囲でセンサー、画像プロセッサー、映像エンコーダー、ネットワークも動かす必要があります。収まると考える前に、アクセラレーターの消費電力をカメラの他の部分に足して確認してください。
+- **映像解析は固定クラスの物体検出からオープンボキャブラリーVLM検索へと移行しています。** 固定クラス検出器は「この画像に人物、車両、あるいは約80の事前学習済みCOCOカテゴリのいずれかがあるか？」に答えます。オープンボキャブラリーVLMは「積み降ろし場付近に誰かがバッグを置いていったクリップを見つけて」といった記述されたクエリに、固定クラス検出器が一度もカテゴリとして認識するよう訓練されていない映像に対して答えます。
+- アプライアンス構成向けに、NVIDIAは[映像の検索・要約ブループリント](https://build.nvidia.com/nvidia/video-search-and-summarization/blueprintcard)を公開しています。前段の画像認識が出したアラートをVLMで検証するか、カメラ映像を一定間隔で区切って処理します。対応ハードウェアは[ドキュメント](https://docs.nvidia.com/vss/latest/)に記載され、リリースやワークフローで異なります。PromptQuorumはこれをテストしていません。
+- **以下にカメラ台数、解像度、フレームレート、保存期間を入力すると、継続的な帯域幅と保存容量を見積もれます。** カメラ内蔵・エッジアプライアンス・クラウドのアーキテクチャを選ぶ前にご利用ください——得られた数字が議論をそのまま決着させることが多いです。
+- ファンレスのカメラ筐体では、アクセラレーターに使える電力は通常わずか数Wです。ドローンのペイロードは電力消費だけでなく重量と飛行時間のトレードオフによって制限されます——シリコンではなく筐体に合わせて設計してください。
+- **Qualcomm QRB5165を中核に構築されたModalAIのVOXL 2は、機体上演算設計のリファレンスプラットフォームの一つです。** PX4に対応し、衛星測位が利用できない、または妨害されている場合のナビゲーションのためにGPSフリー視覚慣性オドメトリ（VIO）をサポートし、オートパイロット、演算、ナビゲーションセンサーを約16グラムのオートパイロットクラスのモジュールにまとめています——ペイロードとバッテリーが同じ重量予算を奪い合うのに十分小さく、別電源とではありません。
+- **機上・エッジの画像認識が使われる商用分野は次の4つです：インフラ・公益設備点検、精密農業、測量・マッピング、そして公共安全です。**
+- NVIDIA Jetson Orin Nano 2
+- Hailo M.2アクセラレーターモジュール：M.2スロット経由で既存のカメラや組み込み演算ボードにHailo-10H（標準2.5W、モジュール仕様は最大8.25W）を追加し、カメラのメインボードを再設計する必要がない
+- **3つの能力は2026年時点でクラウドレベルまたは研究段階にとどまっており、カメラ・ドローンクラスのアクセラレーターが近くこの差を埋めるとは、本ガイドは見込んでいません。**
+- **日本では、国土交通省（MLIT）の航空局が無人航空機情報基盤システム（DIPS）を通じてドローンの登録・飛行カテゴリを管理しており、経済産業省（METI）はAIガバナンスに関する指針を通じて企業のAI導入に関する文脈を提供しています。** 日本でカメラ・ドローンプロジェクトを行う場合、DIPSへの機体登録とリスクに応じた飛行カテゴリの区分は形式的な手続きではありません——それによって、追加の許可なく運用できる自律機能（自動検知・対応ロジックなど）が決まります。システムインテグレーターは、ハードウェアと自律機能を仕様化する前に、想定する飛行カテゴリと必要な許可・承認をMLITの枠組みで確認す
+- プライバシーではなく帯域幅と通信リンクの制約が主な理由です。連続的な4Kカメラストリームの保存期間全体の転送・保存コストは、ローカルで処理するアクセラレーターの費用を上回ることがあり、運用距離にあるドローンはクラウド依存を許容できない断続的で時に妨害を受ける無線リンクを持っています。
+- Qualcomm QRB5165をベースとしたModalAIのVOXL 2はリファレンスプラットフォームの一つです。PX4に対応し、GPSフリー視覚慣性オドメトリによるナビゲーションをサポートし、オートパイロット、演算、ナビゲーションセンサーを約16グラムのモジュールにまとめています。
+- フレームレート、シーンの複雑さ、コーデックによって異なります——単一の目安の数字に頼るのではなく、このページの[帯域幅計算機](#bandwidth-calculator)を使って、ご自身の具体的なカメラ台数、解像度、フレームレート、保存期間について継続的な帯域幅と保存容量を見積もってください。
+- 新しいカメラ設計にはHailo-10HとAmbarella CV7のどちらを選ぶべきですか？
+- 両者は重なりつつも異なる位置を狙っています。Hailo-10HはAIアクセラレーター、Hailo-15はカメラ用ビジョンプロセッサーで、いずれも低消費電力のオンデバイスGenAIを狙っています。一方、Ambarella CV7（CES 2026で発表）はマルチセンサー認識を備えた8KエッジAIビジョンSoCとして位置づけられています。適切な選択は、目標解像度、電力予算、同じチップ内でのマルチセンサー融合が必要かどうかによって決まります。
+- 拠点あたりのカメラ台数によります。少数のカメラであれば、それぞれが独立してカメラ内蔵推論を実行できます（Hailo-10H/15クラスのチップ）。カメラ台数の多い拠点は通常、フィードを中央で集約する現地のエッジアプライアンス（NVIDIA Jetson OrinまたはThor）の恩恵を受けます——Jetson Thor T5000モジュールは仮想チャネルで最大32台のカメラに対応します。
+- カメラVLMは、カメラ内または隣接する機器で動く視覚言語モデルで、「床に人が倒れていないか」といった日常の言葉の質問に映像から答えます。エッジ向けチップでは通常、すべてのフレームではなく、選んだフレームやフラグが付いたクリップを評価します。例えばHailoは[Hailo-15Hビジョンプロセッサーのページ](https://hailo.ai/products/ai-vision-processors/hailo-15h-ai-vision-processor/)でQwen2.5-VL-3Bを挙げています。
+- ドローンやカメラ向け演算モジュールの消費電力はどう違いますか？
+- 公表値は測定条件がそろっていないため、目安の枠として読んでください。Hailo-10Hは標準2.5W、Hailo-15Hは5W未満、Jetson Orinモジュールはモジュールと電力モードにより7〜75W、Jetson Thorは40〜130Wです。2026年8月に発表され2027年上半期に提供予定のJetson Orin Nano 2には15Wモードがあります。VOXL 2の平均消費電力の公表値は本ガイドでは把握していないため、実際のセンサー構成で測定してください。
+- オンデバイスの映像解析はインターネットなしでも動きますか？
+- カメラやローカルのアプライアンスで動く検出とアラートは、外部回線が切れても継続できます。拠点横断検索などクラウドに依存する機能は使えません。ローカル処理は生の映像を拠点内にとどめますが、それだけでシステムが適法・安全になるわけではなく、保存期間、アクセス制御、個人情報保護のルールは引き続き適用されます。
+- NVIDIA Jetson Orin Nano 2
+- 视频AI为何迁移到设备端：带宽经济学胜过隐私。对比Hailo-10H、Ambarella CV7、Jetson Thor与VOXL 2在摄像头和无人机上的应用。
+- **摄像头和无人机把推理搬到设备端，是因为带宽和链路限制——而非隐私——使得传输原始视频不切实际。** 如果保留期较长，一路持续的4K安防视频流的传输和存储成本可能超过在摄像头本地处理它的加速器成本。处于作业距离的无人机面对的是间歇、低带宽、有时还受干扰的无线链路，机载算力是它对所见做出反应的唯一方式。这两种情况都指向同一个转变：从固定类别的目标检测，转向能够找到被描述事件、而非比对固定类别列表的开放词汇VLM搜索。
+- 是带宽和链路限制迫使如此，而非隐私：传输和存储一路持续的4K安防视频流，成本可能高于摄像头内置加速器；处于作业距离的无人机拥有间歇、有时受干扰的无线链路，无法承受对云端的依赖。像Hailo-10H这样的摄像头端芯片标称典型功耗为2.5W；像ModalAI VOXL 2（基于Qualcomm QRB5165）这样的无人机平台，把自驾仪、导航和推理集成在约16克的模块中。
+- Ambarella CV7：CES 2026发布的8K边缘AI视觉SoC
+- NVIDIA Jetson Thor：通过虚拟通道最多32路摄像头（MIPI CSI-2通道直连6路）
+- 带宽和链路限制，而非隐私，是摄像头与无人机推理迁移到设备端的原因：传输和存储一路持续的4K视频流，成本可能高于在本地处理它的芯片。
+- 摄像头芯片：Hailo-10H与Hailo-15瞄准低于5W的摄像头内置生成式AI；Ambarella CV7（CES 2026发布）是具备多传感器感知能力的8K边缘AI视觉SoC。
+- 边缘一体机（NVIDIA Jetson Orin/Thor）在本地聚合大量摄像头视频流；Jetson Thor T5000模块通过虚拟通道最多支持32路摄像头。
+- 常见的设计是混合式的：一个轻量的固定类别检测器持续运行；VLM只处理被触发的片段，而非每一帧。
+- **带宽和物理链路限制，是摄像头与无人机推理迁移到设备端的主要原因——经济账先于隐私论证出现。** 一台以15–30 fps持续推流的4K摄像头会产生持续的码率，在一个多摄像头站点和30天保留期内累积起来，其传输和存储成本可能超过摄像头内置或边缘一体机加速器的一次性成本。本页下方的计算器可以让你针对自己的摄像头数量和保留期做这项测算。
+- **目前有三种架构处理摄像头视频AI，实际部署可以将它们组合使用。** 正确的选择取决于每个站点的摄像头数量、保留要求，以及硬件预算能承受多少单机成本。
+- **本地边缘一体机**把大量摄像头视频流聚合到一台运行NVIDIA Jetson Orin或Jetson Thor的设备中。当一个站点的摄像头数量多到不适合逐一配置时，适合采用这种方式。[NVIDIA公布](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/)的T5000模块参数为：16条MIPI CSI-2通道最多接6路摄像头，使用虚拟通道最多32路，功耗范围40–130W。
+- 常见的设计是混合式的：固定类别检测在摄像头或边缘一体机上持续运行，云端存储保留一份用于回溯搜索的档案，而VLM推理只针对成本更低的检测器已经标记的片段运行。
+- **对很多摄像头来说，以太网供电（PoE）决定了功耗上限。** IEEE 802.3af端口在交换机侧最多提供15.4W，802.3at端口最多30W，到达摄像头端还会更少，而这一预算还要供给传感器、图像处理器、视频编码器和网络部分。在认定装得下之前，先把加速器功耗与摄像头其余部分相加。
+- **视频分析正从固定类别的目标检测转向开放词汇VLM搜索。** 固定类别检测器回答的是"这一帧里有没有人、车辆，或者约80个预训练COCO类别中的某一个？"开放词汇VLM回答的是一个被描述的查询——"找到有人在装卸区附近放下一个包的片段"——针对的是固定类别检测器从未被训练识别为某个类别的画面。
+- 对于一体机方案，NVIDIA发布了[视频搜索与摘要蓝图](https://build.nvidia.com/nvidia/video-search-and-summarization/blueprintcard)，由VLM复核上游计算机视觉发出的告警，或按固定间隔处理摄像头视频片段。支持的硬件见[官方文档](https://docs.nvidia.com/vss/latest/)，会因版本和工作流而异。PromptQuorum未对其进行测试。
+- **在下方输入摄像头数量、分辨率、帧率和保留期，即可估算持续带宽和存储容量。** 请在摄像头内置、边缘一体机或云端架构之间做选择之前使用它——得到的数字通常能自行决定这场争论的结果。
+- 无风扇的摄像头外壳通常只能给加速器留出几瓦功耗；无人机载荷的限制来自重量和续航之间的取舍，而不仅仅是功耗——应该为外壳选择合适的芯片，而不是反过来。
+- **基于Qualcomm QRB5165构建的ModalAI VOXL 2，是机身算力设计的参考平台之一。** 它兼容PX4，在卫星定位不可用或受干扰时支持无GPS视觉惯性里程计（VIO）导航，并把自驾仪、算力和导航传感器打包进一个约16克的自驾仪级模块——小到足以与载荷和电池争夺同一份重量预算，而不是与一个独立电源争夺空间。
+- **机载或边缘视觉常见的四个商用类别：基础设施与公用事业巡检、精准农业、测绘、以及公共安全。**
+- NVIDIA Jetson Orin Nano 2
+- Hailo M.2加速器模块：通过M.2插槽为现有摄像头或嵌入式计算板增加Hailo-10H（典型功耗2.5W，模块标称最高8.25W），无需重新设计摄像头的主板
+- **截至2026年，有三项能力仍停留在云端级别或研究阶段，本指南不认为摄像头或无人机级加速器能很快补上这一差距。**
+- **在中国大陆开展摄像头或无人机项目，应按中国现行的民用航空、数据安全和个人信息保护规定单独核实要求。** 系统集成商应直接向主管部门确认最新规定，而不是套用欧盟EASA或美国联邦采购等境外框架。本文不构成法律意见。
+- 带宽和链路限制，而非隐私，是主要原因。一路持续的4K摄像头视频流在保留期内的传输和存储成本，可能高于在本地处理它的加速器成本；处于作业距离的无人机拥有间歇、有时受干扰的无线链路，无法承受对云端的依赖。
+- 基于Qualcomm QRB5165构建的ModalAI VOXL 2，是一个参考平台。它兼容PX4，支持无GPS视觉惯性里程计导航，并把自驾仪、算力和导航传感器打包进一个约16克的模块中。
+- 这取决于帧率、场景复杂度和编解码器——请使用本页的[带宽计算器](#bandwidth-calculator)，针对你具体的摄像头数量、分辨率、帧率和保留期估算持续带宽和存储容量，而不是依赖一个笼统的经验数字。
+- 新的摄像头设计应该选择Hailo-10H还是Ambarella CV7？
+- 两者瞄准的定位有所重叠但并不相同：Hailo-10H是AI加速器，Hailo-15是摄像头视觉处理器，二者都面向低功耗的设备端生成式AI，而Ambarella CV7（CES 2026发布）被定位为具备多传感器感知能力的8K边缘AI视觉SoC。正确的选择取决于目标分辨率、功耗预算，以及是否需要在同一颗芯片中完成多传感器融合。
+- 这取决于每个站点的摄像头数量。少量摄像头可以各自独立运行摄像头内置推理（Hailo-10H/15级别的芯片）。摄像头数量多的站点通常受益于一台集中聚合视频流的本地边缘一体机（NVIDIA Jetson Orin或Thor）——Jetson Thor T5000模块通过虚拟通道最多支持32路摄像头。
+- 摄像头VLM是在摄像头内部或旁边设备上运行的视觉语言模型，能用日常语言回答关于画面的问题，例如是否有人倒在地上。在边缘芯片上，它通常只评估挑选出的帧或被标记的片段，而不是每一帧。例如Hailo在其[Hailo-15H视觉处理器页面](https://hailo.ai/products/ai-vision-processors/hailo-15h-ai-vision-processor/)上列出了Qwen2.5-VL-3B。
+- 各家公布数值的测量条件不同，应视为功耗范围：Hailo-10H典型2.5W，Hailo-15H低于5W，Jetson Orin模块视型号和功耗模式为7–75W，Jetson Thor为40–130W。2026年8月发布、预计2027年上半年上市的Jetson Orin Nano 2提供15W模式。本指南没有VOXL 2公开的平均功耗数据，请用自己的传感器配置实测。
+- 在摄像头或本地一体机上运行的检测和告警，在外部链路中断时仍可继续；依赖云服务的功能（如跨站点搜索）则无法使用。本地处理也让原始视频留在现场，但这本身并不能让系统合法或安全：保存期限、访问控制和个人信息保护规定依然适用。
+- NVIDIA Jetson Orin Nano 2
+- لماذا ينتقل ذكاء الفيديو إلى الجهاز: اقتصاديات عرض النطاق الترددي تتفوق على الخصوصية كسبب. مقارنة Hailo-10H وAmbarella CV7 وJetson Thor وVOXL 2 للكاميرات والطائرات المسيّرة.
+- **تنقل الكاميرات والطائرات المسيّرة الاستدلال إلى الجهاز لأن قيود عرض النطاق الترددي والوصلة — لا الخصوصية — تجعل بث الفيديو الخام أمرًا غير عملي.** عند طول فترة الاحتفاظ، قد تفوق تكلفة نقل وتخزين بث أمني 4K مستمر تكلفة المسرّع (accelerator) الذي يعالجه مباشرة داخل الكاميرا. أما الطائرة المسيّرة على
+- قيود عرض النطاق الترددي والوصلة هي ما يفرض ذلك، لا الخصوصية: نقل وتخزين بث كاميرا أمنية 4K مستمر قد يكلّف أكثر من مسرّع مدمج في الكاميرا، وطائرة مسيّرة على مدى تشغيلي تملك وصلة راديوية متقطعة وأحيانًا معرّضة للتشويش لا يمكن أن تتحمل الاعتماد على السحابة. شرائح جانب الكاميرا مثل Hailo-10H مصنّفة عند 
+- Ambarella CV7: شريحة رؤية بالذكاء الاصطناعي على الحافة بدقة 8K أُعلن عنها في CES 2026
+- NVIDIA Jetson Thor: حتى 32 كاميرا عبر قنوات افتراضية (6 عبر مسارات MIPI CSI-2)
+- قدّر عرض النطاق والتخزين لديك
+- قيود عرض النطاق الترددي والوصلة، لا الخصوصية، هي سبب انتقال استدلال الكاميرات والطائرات المسيّرة إلى الجهاز: نقل وتخزين بث 4K مستمر قد يكلّف أكثر من الشريحة التي تعالجه محليًا.
+- شرائح الكاميرا: تستهدف Hailo-10H وHailo-15 GenAI مدمجًا في الكاميرا بأقل من 5 واط؛ وشريحة Ambarella CV7 (أُعلن عنها في CES 2026) شريحة رؤية بالذكاء الاصطناعي على الحافة بدقة 8K مع إدراك متعدد المستشعرات.
+- الأجهزة الطرفية (NVIDIA Jetson Orin/Thor) تجمّع تدفقات كاميرات كثيرة محليًا؛ تدعم وحدة Jetson Thor T5000 حتى 32 كاميرا عبر القنوات الافتراضية.
+- التصميم الشائع هجين: يعمل كاشف خفيف بفئات ثابتة باستمرار؛ ولا يعالج VLM سوى المقاطع المُفعَّلة، لا كل إطار.
+- **قيود عرض النطاق الترددي والوصلة الفيزيائية هي السبب الرئيسي في انتقال استدلال الكاميرات والطائرات المسيّرة إلى الجهاز — الحجة الاقتصادية تسبق حجة الخصوصية.** تولّد كاميرا 4K تبث باستمرار بمعدل 15–30 إطارًا في الثانية معدل بيانات مستمرًا يتراكم، عبر عدة كاميرات في موقع واحد ونافذة احتفاظ مدتها 30 ي
+- **ثلاث معماريات تتعامل اليوم مع ذكاء فيديو الكاميرات، ويمكن لأي عملية نشر أن تجمع بينها.** يعتمد الاختيار الصحيح على عدد الكاميرات لكل موقع، ومتطلبات الاحتفاظ، ومقدار التكلفة لكل وحدة التي تستطيع ميزانية العتاد استيعابها.
+- **الجهاز الطرفي المحلي** يجمّع تدفقات كاميرات كثيرة في جهاز واحد يعمل بـ NVIDIA Jetson Orin أو Jetson Thor. استخدم هذا حين يضم موقع كاميرات أكثر مما يُعقل تجهيزه فرديًا. [تذكر NVIDIA](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/) لوحدة T5000 حتى 6 كاميرات عبر 16 مسا
+- التصميم الشائع هجين: يعمل الكشف بفئات ثابتة باستمرار داخل الكاميرا أو على الجهاز الطرفي، ويحتفظ التخزين السحابي بأرشيف للبحث الرجعي، ولا يعمل استدلال VLM إلا على المقاطع التي سبق أن رصدها كاشف أقل تكلفة.
+- **في كثير من الكاميرات يحدد Power over Ethernet الحد الأقصى للطاقة.** يوفر منفذ IEEE 802.3af حتى 15.4 واط عند المحوّل، ومنفذ 802.3at حتى 30 واط، وأقل من ذلك عند طرف الكاميرا، وعلى هذه الميزانية أن تشغّل أيضًا المستشعر ومعالج الصورة ومرمّز الفيديو والشبكة. أضف استهلاك المسرّع إلى بقية الكاميرا قبل أن
+- **ينتقل تحليل الفيديو من كشف الأجسام بفئات ثابتة إلى بحث VLM بمفردات مفتوحة.** يجيب الكاشف بفئات ثابتة عن سؤال "هل يوجد شخص أو مركبة أو إحدى نحو 80 فئة COCO مدرَّبة مسبقًا في هذا الإطار؟" أما VLM بمفردات مفتوحة فيجيب عن استعلام موصوف — "ابحث عن المقطع الذي ترك فيه شخص حقيبة قرب رصيف التحميل" — على ل
+- لبناء الأجهزة الطرفية، تنشر NVIDIA [مخططًا للبحث في الفيديو وتلخيصه](https://build.nvidia.com/nvidia/video-search-and-summarization/blueprintcard) يتحقق فيه VLM من تنبيهات رؤية حاسوبية سابقة، أو يعالج مقاطع الكاميرا على فترات محددة. تسرد [الوثائق](https://docs.nvidia.com/vss/latest/) العتاد المدعوم،
+- **أدخل أدناه عدد الكاميرات والدقة ومعدل الإطارات ونافذة الاحتفاظ لتقدير عرض النطاق المستمر وحجم التخزين.** استخدم هذا قبل الاختيار بين معمارية داخل الكاميرا أو جهاز طرفي أو سحابة — الرقم الناتج يحسم النقاش عادةً بمفرده.
+- لا يترك غلاف كاميرا بلا مروحة للمسرّع عادةً سوى بضعة واطات؛ وتُقيَّد حمولة الطائرة المسيّرة بالوزن ومقايضات مدة الطيران، لا بالاستهلاك وحده — صمّم الشريحة وفق الغلاف، لا العكس.
+- **يُعد VOXL 2 من ModalAI، المبني حول Qualcomm QRB5165، إحدى المنصات المرجعية لتصميم الحوسبة على متن الهيكل.** إنه متوافق مع PX4، ويدعم الملاحة البصرية-القصورية (VIO) بلا GPS للتنقل عندما يكون تحديد الموقع بالأقمار الصناعية غير متاح أو مشوَّشًا، ويجمع الطيار الآلي والحوسبة ومستشعرات الملاحة في وحدة م
+- **أربع فئات تجارية تُستخدم فيها الرؤية على المتن أو على الحافة: تفتيش البنية التحتية والمرافق، والزراعة الدقيقة، والمسح ورسم الخرائط، والأمن العام.**
+- NVIDIA Jetson Orin Nano 2
+- وحدات مسرّع Hailo M.2: تضيف Hailo-10H (نحو 2.5 واط عادةً، والوحدة مصنّفة حتى 8.25 واط) إلى كاميرا أو لوحة حوسبة مدمجة موجودة عبر منفذ M.2، دون إعادة تصميم اللوحة الرئيسية للكاميرا
+- **ثلاث قدرات لا تزال، حتى عام 2026، على مستوى السحابة أو في مرحلة البحث، ولا يتوقع هذا الدليل أن تسد مسرّعات فئة الكاميرات أو الطائرات المسيّرة هذه الفجوة قريبًا.**
+- **تختلف قواعد تشغيل الطائرات المسيّرة التجارية بشكل كبير بين دول الخليج، إذ تطلب سلطات الطيران المدني المحلية — مثل هيئة الطيران المدني في الإمارات (GCAA) — التسجيل والتصاريح للعمليات التجارية، مع اختلاف تفاصيل القواعد بشكل ملحوظ من دولة إلى أخرى.** يجب على مهندس تكامل الأنظمة الذي يبيع في هذه الأسو
+- قيود عرض النطاق الترددي والوصلة، لا الخصوصية، هي السبب الرئيسي. نقل وتخزين بث كاميرا 4K مستمر على مدى فترة الاحتفاظ قد يكلّف أكثر من المسرّع الذي يعالجه محليًا، وطائرة مسيّرة على مدى تشغيلي تملك وصلة راديوية متقطعة وأحيانًا معرّضة للتشويش لا يمكن أن تتحمل الاعتماد على السحابة.
+- يُعد VOXL 2 من ModalAI، المبني حول Qualcomm QRB5165، منصة مرجعية. إنه متوافق مع PX4، ويدعم الملاحة البصرية-القصورية بلا GPS للتنقل، ويجمع الطيار الآلي والحوسبة ومستشعرات الملاحة في وحدة تزن نحو 16 غرامًا.
+- يعتمد ذلك على معدل الإطارات وتعقيد المشهد والترميز — استخدم [آلة حساب عرض النطاق](#bandwidth-calculator) في هذه الصفحة لتقدير عرض النطاق المستمر وحجم التخزين لعدد الكاميرات والدقة ومعدل الإطارات ونافذة الاحتفاظ الخاصة بك، بدلًا من الاعتماد على رقم تقريبي واحد.
+- هل يجب اختيار Hailo-10H أم Ambarella CV7 لتصميم كاميرا جديد؟
+- تستهدف الشريحتان موقعين متداخلين لكنهما متمايزان: Hailo-10H مسرّع ذكاء اصطناعي وHailo-15 معالج رؤية للكاميرات، وكلاهما موجّه إلى GenAI منخفض الطاقة على الجهاز، بينما تُموضَع Ambarella CV7 (أُعلن عنها في CES 2026) كشريحة رؤية ذكاء اصطناعي على الحافة بدقة 8K مع إدراك متعدد المستشعرات. يعتمد الاختيار ا
+- يعتمد ذلك على عدد الكاميرات لكل موقع. يمكن لعدد قليل من الكاميرات أن تشغّل كل منها الاستدلال داخل الكاميرا باستقلالية (شرائح من فئة Hailo-10H/15). أما الموقع ذو الكاميرات الكثيرة فعادةً ما يستفيد من جهاز طرفي محلي (NVIDIA Jetson Orin أو Thor) يجمّع التدفقات مركزيًا — تدعم وحدة Jetson Thor T5000 حتى 
+- هي كاميرا مقترنة بنموذج رؤية ولغة يعمل داخلها أو بجوارها ويجيب بلغة عادية عن أسئلة حول ما تراه، مثل ما إذا كان شخص ملقى على الأرض. على شرائح الحافة يقيّم النموذج عادةً إطارات مختارة أو مقاطع مرصودة لا كل إطار. تذكر Hailo مثلًا Qwen2.5-VL-3B في [صفحة معالج الرؤية Hailo-15H](https://hailo.ai/products/
+- كيف تقارن وحدات الحوسبة للطائرات المسيّرة والكاميرات من حيث استهلاك الطاقة؟
+- الأرقام المنشورة لا تُقاس بالطريقة نفسها، فاقرأها كنطاقات: Hailo-10H نحو 2.5 واط عادةً، وHailo-15H أقل من 5 واط، ووحدات Jetson Orin من 7 إلى 75 واط حسب الوحدة ووضع الطاقة، وJetson Thor من 40 إلى 130 واط. ويضيف Jetson Orin Nano 2، المعلن في أغسطس 2026 والمتوقع في النصف الأول من 2027، وضع 15 واط. لا ي
+- هل يعمل تحليل الفيديو على الجهاز دون اتصال بالإنترنت؟
+- يمكن للكشف والتنبيه اللذين يعملان في الكاميرا أو على جهاز محلي أن يستمرا عند انقطاع الوصلة الخارجية، أما ما يعتمد على خدمة سحابية، مثل البحث عبر المواقع، فلا. كما تبقي المعالجة المحلية الفيديو الخام في الموقع، لكنها لا تجعل النظام قانونيًا أو آمنًا بمفردها: قواعد الاحتفاظ والتحكم في الوصول وحماية ال
+- NVIDIA Jetson Orin Nano 2
+- 영상 AI가 온디바이스로 이동하는 이유: 프라이버시보다 대역폭 경제학이 앞섭니다. Hailo-10H, Ambarella CV7, Jetson Thor, VOXL 2를 카메라와 드론 관점에서 비교합니다.
+- **카메라와 드론이 추론을 온디바이스로 옮기는 이유는 프라이버시가 아니라 대역폭과 통신 링크의 한계 때문에 원본 영상을 스트리밍하는 것이 비현실적이기 때문입니다.** 보존 기간이 길면 지속적인 4K 보안 영상 스트림의 전송·저장 비용이 카메라에서 직접 처리하는 가속기 비용을 넘을 수 있습니다. 운용 거리에 있는 드론은 간헐적이고 저대역폭이며 때로는 방해를 받는 무선 링크에 직면하므로, 기체 탑재 연산만이 보고 있는 것에 대응할 수 있는 유일한 방법입니다. 두 경우 모두 같은 전환을 뒷받침합니다. 즉, 고정 클래스 목록과 대조하는 대
+- 프라이버시가 아니라 대역폭과 통신 링크의 한계가 그 이유입니다. 지속적인 4K 보안 스트림의 전송·저장 비용은 카메라 내장 가속기보다 더 높아질 수 있고, 운용 거리에 있는 드론은 클라우드 의존을 견딜 수 없는 간헐적이고 때로는 방해받는 무선 링크를 가지고 있습니다. Hailo-10H 같은 카메라 측 칩은 일반 사용 기준 2.5W로 명시되어 있으며, ModalAI VOXL 2(Qualcomm QRB5165 기반) 같은 드론은 자율비행, 항법, 추론을 약 16g 모듈에 통합합니다.
+- Ambarella CV7: CES 2026에서 출시된 8K 엣지 AI 비전 SoC
+- NVIDIA Jetson Thor: 가상 채널로 최대 32대(MIPI CSI-2 레인 직결 6대)
+- 프라이버시가 아니라 대역폭과 통신 링크의 한계가 카메라·드론 추론을 온디바이스로 옮기는 이유입니다. 지속적인 4K 스트림의 전송·저장 비용은 로컬에서 처리하는 칩보다 더 들 수 있습니다.
+- 카메라용 실리콘: Hailo-10H와 Hailo-15는 5W 미만의 카메라 내장 GenAI를 겨냥하며, Ambarella CV7(CES 2026 발표)은 멀티센서 인식을 갖춘 8K 엣지 AI 비전 SoC입니다.
+- 엣지 어플라이언스(NVIDIA Jetson Orin/Thor)는 현장에서 다수의 카메라 피드를 취합합니다. Jetson Thor T5000 모듈은 가상 채널로 최대 32대의 카메라를 지원합니다.
+- 일반적인 설계는 하이브리드입니다. 경량 고정 클래스 탐지기가 지속적으로 실행되고, VLM은 트리거된 클립만 처리하며 모든 프레임을 처리하지 않습니다.
+- **대역폭과 물리적 통신 링크의 한계가 카메라·드론 추론이 온디바이스로 이동하는 주된 이유이며, 경제적 논거가 프라이버시 논거보다 먼저 등장합니다.** 15~30fps로 지속 스트리밍하는 4K 카메라는 지속적인 비트레이트를 생성하며, 이는 다수의 카메라가 있는 현장과 30일의 보존 기간에 걸쳐 카메라 내장 또는 엣지 어플라이언스 가속기의 일회성 비용을 넘는 전송·저장 비용을 누적시킬 수 있습니다. 이 페이지 하단의 계산기를 사용하면 본인의 카메라 대수와 보존 기간에 대해 이 계산을 직접 해볼 수 있습니다.
+- **오늘날 카메라 영상 AI를 처리하는 아키텍처는 세 가지이며, 하나의 배치에서 이들을 결합할 수도 있습니다.** 올바른 선택은 현장당 카메라 대수, 보존 요구 사항, 하드웨어 예산이 대당 비용을 얼마나 흡수할 수 있는지에 달려 있습니다.
+- **현장 엣지 어플라이언스**는 NVIDIA Jetson Orin 또는 Jetson Thor를 실행하는 한 대의 장비에 다수의 카메라 피드를 취합합니다. 현장의 카메라 대수가 개별적으로 장비를 갖추기에 무리일 만큼 많을 때 이 방식을 사용하십시오. [NVIDIA는](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/) T5000 모듈에 대해 16개 MIPI CSI-2 레인으로 최대 6대, 가상 채널로 최대 32대, 전력 범위 40~130W를 명
+- 일반적인 설계는 하이브리드입니다. 고정 클래스 탐지는 카메라 내장 또는 엣지 어플라이언스에서 지속적으로 실행되고, 클라우드 저장소는 소급 검색을 위한 아카이브를 보유하며, VLM 추론은 더 저렴한 탐지기가 이미 표시한 클립에 대해서만 실행됩니다.
+- **많은 카메라에서는 Power over Ethernet이 전력 상한을 정합니다.** IEEE 802.3af 포트는 스위치 쪽에서 최대 15.4W, 802.3at 포트는 최대 30W를 공급하며 카메라 쪽에서는 이보다 적습니다. 이 예산으로 센서, 이미지 프로세서, 영상 인코더, 네트워크까지 구동해야 합니다. 들어간다고 가정하기 전에 가속기 소비 전력을 카메라의 나머지 부분에 더해 확인하십시오.
+- **영상 분석은 고정 클래스 객체 탐지에서 개방 어휘 VLM 검색으로 이동하고 있으며.** 고정 클래스 탐지기는 "이 프레임에 사람, 차량, 또는 약 80개의 사전 학습된 COCO 카테고리 중 하나가 있는가?"에 답합니다. 개방 어휘 VLM은 "누군가 하역장 근처에 가방을 두고 간 클립을 찾아줘"처럼 서술된 질의에 대해, 고정 클래스 탐지기가 카테고리로 인식하도록 학습된 적이 전혀 없는 영상을 대상으로 답합니다.
+- 어플라이언스 구성을 위해 NVIDIA는 [영상 검색·요약 블루프린트](https://build.nvidia.com/nvidia/video-search-and-summarization/blueprintcard)를 공개하고 있습니다. 앞단 컴퓨터 비전이 낸 경보를 VLM이 검증하거나, 카메라 영상을 일정 간격으로 나눠 처리합니다. 지원 하드웨어는 [문서](https://docs.nvidia.com/vss/latest/)에 나와 있으며 릴리스와 워크플로에 따라 다릅니다. PromptQuorum은 이를 테스트하지 않았습니다.
+- **아래에 카메라 대수, 해상도, 프레임 속도, 보존 기간을 입력하면 지속적인 대역폭과 저장 용량을 산정할 수 있습니다.** 카메라 내장, 엣지 어플라이언스, 클라우드 아키텍처 중 하나를 선택하기 전에 이용하십시오. 산출된 숫자가 대개 그 논쟁을 스스로 해결해 줍니다.
+- 팬이 없는 카메라 인클로저에서는 가속기에 쓸 수 있는 전력이 보통 몇 W에 불과합니다. 드론 페이로드는 소비 전력만이 아니라 무게와 비행 시간의 절충으로 제한됩니다. 실리콘을 인클로저에 맞춰 설계하십시오, 그 반대가 아닙니다.
+- **Qualcomm QRB5165를 중심으로 구축된 ModalAI의 VOXL 2는 기체 탑재 연산 설계의 기준 플랫폼 중 하나입니다.** PX4와 호환되며, 위성 측위가 불가능하거나 교란될 때 항법을 위한 GPS 없는 시각-관성 오도메트리(VIO)를 지원하고, 자율비행, 연산, 항법 센서를 약 16g의 자율비행 등급 모듈에 담고 있습니다. 이는 별도의 전원 공급 장치가 아니라 페이로드 및 배터리와 동일한 무게 예산을 두고 경쟁할 만큼 작습니다.
+- **기체 탑재 또는 엣지 비전이 쓰이는 네 가지 상업 분야입니다: 인프라·공공설비 점검, 정밀 농업, 측량 및 지도 제작, 공공 안전입니다.**
+- NVIDIA Jetson Orin Nano 2
+- Hailo M.2 가속기 모듈: M.2 슬롯을 통해 기존 카메라나 임베디드 연산 보드에 Hailo-10H(일반 2.5W, 모듈 사양 최대 8.25W)를 추가하며, 카메라의 메인보드를 재설계할 필요가 없음
+- **세 가지 역량은 2026년 기준으로 여전히 클라우드급이거나 연구 단계에 머물러 있으며, 이 가이드는 카메라·드론급 가속기가 곧 이 격차를 메울 것으로 보지 않습니다.**
+- **한국에서는 국토교통부(MOLIT)가 무인비행장치 신고·등록과 위험도에 따른 비행 등급 및 조종자 자격 체계를 관리합니다.** 한국에서 카메라·드론 프로젝트를 진행할 때 MOLIT에 대한 기체 신고와 비행 등급 구분은 단순한 형식 절차가 아닙니다. 이는 추가 승인 없이 운용할 수 있는 자율 기능(예: 자동 탐지·대응 로직)을 결정합니다. 시스템 통합 담당자는 하드웨어와 자율 기능을 사양화하기 전에 예상되는 비행 등급과 필요한 승인·조종자 자격을 MOLIT 기준으로 먼저 확인해야 합니다. 이 글은 법률 자문이 아닙니다.
+- 프라이버시가 아니라 대역폭과 통신 링크의 한계가 주된 이유입니다. 지속적인 4K 카메라 스트림의 보존 기간 전체 전송·저장 비용은 로컬에서 처리하는 가속기보다 더 들 수 있고, 운용 거리에 있는 드론은 클라우드 의존을 견딜 수 없는 간헐적이고 때로는 방해받는 무선 링크를 가지고 있습니다.
+- Qualcomm QRB5165를 중심으로 구축된 ModalAI의 VOXL 2는 기준 플랫폼 중 하나입니다. PX4와 호환되며, 항법을 위한 GPS 없는 시각-관성 오도메트리를 지원하고, 자율비행, 연산, 항법 센서를 약 16g 모듈에 담고 있습니다.
+- 프레임 속도, 장면 복잡도, 코덱에 따라 달라집니다. 하나의 대략적인 수치에 의존하기보다는 이 페이지의 [대역폭 계산기](#bandwidth-calculator)를 사용해 본인의 카메라 대수, 해상도, 프레임 속도, 보존 기간에 대해 지속적인 대역폭과 저장 용량을 산정하십시오.
+- 새 카메라 설계에는 Hailo-10H와 Ambarella CV7 중 무엇을 선택해야 하나요?
+- 둘은 겹치지만 서로 다른 지점을 겨냥합니다. Hailo-10H는 AI 가속기, Hailo-15는 카메라용 비전 프로세서로 둘 다 저전력 온디바이스 GenAI를 겨냥하는 반면, Ambarella CV7(CES 2026 발표)은 멀티센서 인식을 갖춘 8K 엣지 AI 비전 SoC로 포지셔닝되어 있습니다. 올바른 선택은 목표 해상도, 전력 예산, 동일 칩 내 멀티센서 융합이 필요한지 여부에 달려 있습니다.
+- 현장당 카메라 대수에 따라 다릅니다. 소수의 카메라라면 각각 독립적으로 카메라 내장 추론을 실행할 수 있습니다(Hailo-10H/15급 칩). 카메라가 많은 현장은 대개 피드를 중앙에서 취합하는 현장 엣지 어플라이언스(NVIDIA Jetson Orin 또는 Thor)의 혜택을 봅니다. Jetson Thor T5000 모듈은 가상 채널로 최대 32대의 카메라를 지원합니다.
+- 카메라 VLM은 카메라 안이나 옆 장비에서 실행되는 비전-언어 모델로, 누군가 바닥에 쓰러져 있는지처럼 일상 언어로 묻는 질문에 화면을 보고 답합니다. 엣지 칩에서는 보통 모든 프레임이 아니라 선택한 프레임이나 표시된 클립을 평가합니다. 예를 들어 Hailo는 [Hailo-15H 비전 프로세서 페이지](https://hailo.ai/products/ai-vision-processors/hailo-15h-ai-vision-processor/)에 Qwen2.5-VL-3B를 명시합니다.
+- 드론과 카메라용 연산 모듈의 전력 소비는 어떻게 다릅니까?
+- 공개 수치는 측정 조건이 같지 않으므로 범위로 읽어야 합니다. Hailo-10H는 일반 2.5W, Hailo-15H는 5W 미만, Jetson Orin 모듈은 모듈과 전력 모드에 따라 7~75W, Jetson Thor는 40~130W입니다. 2026년 8월 발표되어 2027년 상반기에 출시 예정인 Jetson Orin Nano 2에는 15W 모드가 있습니다. 이 가이드는 VOXL 2의 공개된 평균 소비 전력을 확보하지 못했으므로 실제 센서 구성으로 측정하십시오.
+- 온디바이스 영상 분석은 인터넷 연결 없이도 작동합니까?
+- 카메라나 로컬 어플라이언스에서 실행되는 탐지와 경보는 외부 회선이 끊겨도 계속될 수 있지만, 현장 간 검색처럼 클라우드 서비스에 의존하는 기능은 쓸 수 없습니다. 로컬 처리는 원본 영상을 현장에 남기지만 그것만으로 시스템이 합법적이거나 안전해지는 것은 아닙니다. 보존 기간, 접근 통제, 개인정보 보호 규정은 그대로 적용됩니다.
