@@ -1,0 +1,177 @@
+
+## 2026-12-13 (vs origin/main)
+- **A smart home is a collection of internet- or hub-connected devices — lights, thermostats, locks, cameras, sensors — that you can monitor, automate, and control from an app or by voice.** A key 2026 decision is cloud versus local control, because it shapes your privacy and reliability.
+- How Does a Smart Home Work?
+- **A smart home works by linking devices to a controller that receives a trigger and sends a command.** The controller can be a manufacturer app in the cloud, a voice assistant, or a hub in your home.
+- **Device:** a sensor reports something (motion, temperature, an open door) or an actuator does something (a bulb, plug, lock, or thermostat).
+- **Connection:** devices communicate over Wi-Fi, Zigbee, Z-Wave, or Thread.
+- **Controller:** an app, speaker, or hub knows which devices you have and passes commands to them.
+- **Automation:** a rule joins a trigger to an action, for example "if motion is detected after sunset, turn on the hall light".
+- **The four major ecosystems are Amazon Alexa, Google Home, Apple Home, and Home Assistant — they differ most on privacy and local control.** Home Assistant is built around local control; Alexa and Google are cloud-first.
+- **Home Assistant:** open-source and local-first, with privacy as a stated goal — compared in [ecosystems compared](/smart-home/smart-home-ecosystems-compared).
+- Benefits and Drawbacks of a Smart Home
+- **A smart home mainly adds convenience and remote control, in exchange for setup effort, cost, and new privacy and security questions.** How the trade-off turns out depends on the devices you choose and where they are controlled from.
+- **Benefit, convenience:** routines handle repeated tasks such as switching lights or changing the temperature.
+- **Benefit, energy:** schedules and presence detection can cut wasted heating and lighting; the savings depend on your home and habits.
+- **Benefit, awareness and accessibility:** you get alerts about open doors or water leaks, and voice control can help people with limited mobility.
+- **Drawback, cost and effort:** devices, a hub, and setup time add up.
+- **Drawback, compatibility:** not every device works with every ecosystem.
+- **Drawback, privacy and dependency:** cloud devices send data to vendor servers and can lose features when the internet or the service is unavailable.
+- What is a smart home device?
+- A smart home device is a product that connects to a network so you can control it remotely or have it act automatically. Common examples are smart bulbs, plugs, thermostats, locks, cameras, speakers, and motion or door sensors.
+- What is a smart home system?
+- A smart home system is the devices plus the software that coordinates them: an app, a voice assistant, or a hub with automation rules. The terms smart house and home automation usually describe the same idea.
+- **المنزل الذكي مجموعة من الأجهزة المتصلة عبر الإنترنت أو محور — مصابيح وموازنات حرارة وأقفال وكاميرات وحساسات — يمكنك مراقبتها وتشغيلها تلقائيًا والتحكم بها من تطبيق أو بالصوت.** من القرارات الأساسية في 2026 الاختيار بين السحابة والتحكم المحلي، لأنه يؤثر في خصوصيتك وموثوقية نظامك.
+- **يعمل المنزل الذكي بربط الأجهزة بوحدة تحكم تستقبل محفّزًا ثم ترسل أمرًا.** قد تكون وحدة التحكم تطبيق الشركة المصنّعة في السحابة، أو مساعدًا صوتيًا، أو محورًا في منزلك.
+- **الجهاز:** يبلّغ الحساس عن حدث (حركة أو حرارة أو باب مفتوح)، أو ينفّذ جهاز آخر فعلًا (مصباح أو قابس أو قفل أو موازن حرارة).
+- **الاتصال:** تتواصل الأجهزة عبر Wi-Fi أو Zigbee أو Z-Wave أو Thread.
+- **وحدة التحكم:** يعرف التطبيق أو السماعة أو المحور أجهزتك وينقل الأوامر إليها.
+- **الأتمتة:** تربط القاعدة بين محفّز وإجراء، مثل "إذا رُصدت حركة بعد الغروب فأضئ مصباح الممر".
+- **المنظومات الأربع الكبرى هي Amazon Alexa وGoogle Home وApple Home وHome Assistant — وتتمايز أكثر ما تتمايز في الخصوصية والتحكم المحلي.** Home Assistant مصمَّم حول التحكم المحلي؛ Alexa وGoogle سحابيان أولًا.
+- **Home Assistant:** مفتوح المصدر، محلي أولًا، والخصوصية هدف معلن له — مقارن في [مقارنة المنظومات](/ar/smart-home/smart-home-ecosystems-compared).
+- مزايا المنزل الذكي وعيوبه
+- **يوفر المنزل الذكي أساسًا الراحة والتحكم عن بُعد، مقابل جهد في الإعداد وتكلفة وأسئلة جديدة حول الخصوصية والأمان.** وتتوقف الموازنة على الأجهزة التي تختارها والمكان الذي تُدار منه.
+- **ميزة، الراحة:** تتولى الروتينات المهام المتكررة مثل تشغيل الأضواء أو ضبط الحرارة.
+- **ميزة، الطاقة:** قد تقلل الجداول ورصد الوجود التدفئة والإضاءة غير الضرورية، ويتوقف التوفير على منزلك وعاداتك.
+- **ميزة، التنبيهات وسهولة الوصول:** تصلك تنبيهات بالأبواب المفتوحة أو تسرب المياه، وقد يساعد التحكم الصوتي محدودي الحركة.
+- **عيب، التكلفة والجهد:** تتراكم تكلفة الأجهزة والمحور ووقت الإعداد.
+- **عيب، التوافق:** لا يعمل كل جهاز مع كل منظومة.
+- **عيب، الخصوصية والاعتماد:** ترسل الأجهزة السحابية البيانات إلى خوادم المورد وقد تفقد ميزات عند تعذر الإنترنت أو الخدمة.
+- منتج يتصل بشبكة فيمكنك التحكم به عن بُعد أو يعمل تلقائيًا. من الأمثلة الشائعة المصابيح والقوابس وموازنات الحرارة والأقفال والكاميرات والسماعات وحساسات الحركة وفتح الأبواب.
+- هو الأجهزة مع البرمجيات التي تنسّقها: تطبيق أو مساعد صوتي أو محور فيه قواعد أتمتة. ويشير مصطلحا البيت الذكي وأتمتة المنزل عادةً إلى الفكرة نفسها.
+- **Ein Smart Home ist eine Sammlung über Internet oder Hub vernetzter Geräte – Lampen, Thermostate, Schlösser, Kameras, Sensoren –, die Sie per App oder Stimme überwachen, automatisieren und steuern können.** Eine zentrale Entscheidung 2026 ist Cloud gegen lokale Steuerung, denn sie prägt Ihren Daten
+- Wie funktioniert ein Smart Home?
+- **Ein Smart Home funktioniert, indem Geräte mit einer Steuerzentrale verbunden sind, die auf einen Auslöser hin einen Befehl sendet.** Diese Zentrale kann eine Hersteller-App in der Cloud, ein Sprachassistent oder ein Hub bei Ihnen zu Hause sein.
+- **Gerät:** Ein Sensor meldet etwas (Bewegung, Temperatur, offene Tür) oder ein Aktor führt etwas aus (Lampe, Steckdose, Schloss oder Thermostat).
+- **Verbindung:** Die Geräte kommunizieren über WLAN, Zigbee, Z-Wave oder Thread.
+- **Steuerzentrale:** Eine App, ein Lautsprecher oder ein Hub kennt Ihre Geräte und gibt Befehle an sie weiter.
+- **Automatisierung:** Eine Regel verknüpft Auslöser und Aktion, zum Beispiel „Bei Bewegung nach Sonnenuntergang das Flurlicht einschalten“.
+- **Die vier großen Ökosysteme sind Amazon Alexa, Google Home, Apple Home und Home Assistant – sie unterscheiden sich am stärksten bei Datenschutz und lokaler Steuerung.** Home Assistant ist auf lokale Steuerung ausgelegt; Alexa und Google sind Cloud-zuerst.
+- **Home Assistant:** Open Source und lokal-zuerst, mit Datenschutz als erklärtem Ziel – verglichen in [Ökosysteme im Vergleich](/de/smart-home/smart-home-ecosystems-compared).
+- Vor- und Nachteile eines Smart Home
+- **Ein Smart Home bringt vor allem Komfort und Fernsteuerung, verlangt dafür aber Einrichtungsaufwand, Geld und wirft neue Fragen zu Datenschutz und Sicherheit auf.** Wie die Abwägung ausfällt, hängt von den gewählten Geräten und vom Ort der Steuerung ab.
+- **Vorteil, Komfort:** Routinen übernehmen wiederkehrende Aufgaben wie Licht schalten oder die Temperatur ändern.
+- **Vorteil, Energie:** Zeitpläne und Anwesenheitserkennung können unnötiges Heizen und Beleuchten verringern; die Einsparung hängt von Wohnung und Gewohnheiten ab.
+- **Vorteil, Überblick und Barrierefreiheit:** Sie erhalten Hinweise zu offenen Türen oder Wasserlecks, und Sprachsteuerung kann Menschen mit eingeschränkter Mobilität helfen.
+- **Nachteil, Kosten und Aufwand:** Geräte, Hub und Einrichtungszeit summieren sich.
+- **Nachteil, Kompatibilität:** Nicht jedes Gerät funktioniert mit jedem Ökosystem.
+- **Nachteil, Datenschutz und Abhängigkeit:** Cloud-Geräte senden Daten an Hersteller-Server und können Funktionen verlieren, wenn Internet oder Dienst ausfallen.
+- Was ist ein Smart-Home-Gerät?
+- Ein Smart-Home-Gerät ist ein Produkt, das sich mit einem Netzwerk verbindet, sodass Sie es aus der Ferne steuern oder automatisch handeln lassen können. Typische Beispiele sind smarte Leuchtmittel, Steckdosen, Thermostate, Schlösser, Kameras, Lautsprecher sowie Bewegungs- und Türsensoren.
+- Was ist ein Smart-Home-System?
+- Ein Smart-Home-System besteht aus den Geräten und der Software, die sie koordiniert: eine App, ein Sprachassistent oder ein Hub mit Automatisierungsregeln. Die Begriffe intelligentes Zuhause und Heimautomatisierung meinen in der Regel dasselbe.
+- **Un smart home es un conjunto de dispositivos conectados por internet o por hub —luces, termostatos, cerraduras, cámaras, sensores— que puedes monitorear, automatizar y controlar desde una app o por voz.** Una decisión clave en 2026 es nube frente a control local, porque influye en tu privacidad y 
+- Ventajas e inconvenientes
+- ¿Cómo funciona un smart home?
+- **Un smart home funciona conectando dispositivos a un controlador que recibe un disparador y envía una orden.** Ese controlador puede ser la app en la nube de un fabricante, un asistente de voz o un hub en tu casa.
+- **Dispositivo:** un sensor informa de algo (movimiento, temperatura, puerta abierta) o un actuador hace algo (bombilla, enchufe, cerradura o termostato).
+- **Conexión:** los dispositivos se comunican por Wi-Fi, Zigbee, Z-Wave o Thread.
+- **Controlador:** una app, un altavoz o un hub sabe qué dispositivos tienes y les transmite las órdenes.
+- **Automatización:** una regla une un disparador con una acción, por ejemplo «si hay movimiento después del atardecer, enciende la luz del pasillo».
+- **Los cuatro grandes ecosistemas son Amazon Alexa, Google Home, Apple Home y Home Assistant: se diferencian sobre todo en privacidad y control local.** Home Assistant está diseñado en torno al control local; Alexa y Google son nube-primero.
+- **Home Assistant:** de código abierto, local-primero, con la privacidad como objetivo declarado: comparado en [ecosistemas comparados](/es/smart-home/smart-home-ecosystems-compared).
+- Ventajas e inconvenientes de un smart home
+- **Un smart home aporta sobre todo comodidad y control remoto, a cambio de esfuerzo de instalación, coste y nuevas preguntas de privacidad y seguridad.** El resultado depende de los dispositivos que elijas y desde dónde se controlen.
+- **Ventaja, comodidad:** las rutinas resuelven tareas repetidas como encender luces o ajustar la temperatura.
+- **Ventaja, energía:** los horarios y la detección de presencia pueden reducir calefacción e iluminación innecesarias; el ahorro depende de tu casa y tus hábitos.
+- **Ventaja, avisos y accesibilidad:** recibes alertas de puertas abiertas o fugas de agua, y el control por voz puede ayudar a personas con movilidad reducida.
+- **Inconveniente, coste y esfuerzo:** los dispositivos, el hub y el tiempo de configuración suman.
+- **Inconveniente, compatibilidad:** no todos los dispositivos funcionan con todos los ecosistemas.
+- **Inconveniente, privacidad y dependencia:** los dispositivos en la nube envían datos a servidores del fabricante y pueden perder funciones si falta internet o el servicio.
+- ¿Qué es un dispositivo de smart home?
+- Es un producto conectado a una red que puedes controlar a distancia o que actúa automáticamente. Ejemplos comunes son bombillas, enchufes, termostatos, cerraduras, cámaras, altavoces y sensores de movimiento o de apertura.
+- ¿Qué es un sistema smart home?
+- Es el conjunto de dispositivos y el software que los coordina: una app, un asistente de voz o un hub con reglas de automatización. Los términos casa inteligente y domótica suelen describir la misma idea.
+- **스마트홈은 인터넷 또는 허브로 연결된 기기의 집합입니다. 조명, 온도 조절기, 잠금장치, 카메라, 센서를 앱이나 음성으로 모니터링·자동화·제어할 수 있습니다.** 2026년의 핵심 선택 중 하나는 클라우드 대 로컬 제어이며, 이는 개인정보와 신뢰성에 영향을 줍니다.
+- **스마트홈은 기기를 컨트롤러에 연결하고, 컨트롤러가 트리거를 받으면 명령을 보내는 방식으로 작동합니다.** 컨트롤러는 제조사의 클라우드 앱, 음성 비서 또는 집 안의 허브일 수 있습니다.
+- **기기:** 센서가 상황(움직임, 온도, 열린 문)을 알리고, 전구·플러그·잠금장치·온도 조절기가 동작합니다.
+- **연결:** 기기는 Wi-Fi, Zigbee, Z-Wave 또는 Thread로 통신합니다.
+- **컨트롤러:** 앱, 스피커 또는 허브가 보유한 기기를 파악하고 명령을 전달합니다.
+- **자동화:** 규칙이 트리거와 동작을 연결합니다. 예를 들어 "일몰 후 움직임이 감지되면 복도 조명을 켠다"와 같습니다.
+- **4대 주요 생태계는 Amazon Alexa, Google Home, Apple Home, Home Assistant입니다. 개인정보와 로컬 제어에서 가장 크게 차이가 납니다.** Home Assistant는 로컬 제어를 중심으로 설계되었으며, Alexa와 Google은 클라우드 우선입니다.
+- **Home Assistant:** 오픈 소스, 로컬 우선이며 개인정보 보호를 목표로 내세웁니다 — [생태계 비교](/ko/smart-home/smart-home-ecosystems-compared)에서 비교됩니다.
+- **스마트홈은 주로 편리함과 원격 제어를 제공하지만, 설정 노력과 비용, 개인정보 및 보안 문제가 따릅니다.** 어느 쪽이 더 큰지는 선택한 기기와 제어 위치에 따라 달라집니다.
+- **장점(편리함):** 조명 켜기나 온도 조절 같은 반복 작업을 루틴이 처리합니다.
+- **장점(에너지):** 일정과 재실 감지로 불필요한 난방과 조명을 줄일 수 있으며, 절감 정도는 주거 환경과 습관에 따라 다릅니다.
+- **장점(알림과 접근성):** 열린 문이나 누수를 알려 주고, 음성 제어는 거동이 불편한 사람에게 도움이 됩니다.
+- **단점(비용과 노력):** 기기, 허브, 설정 시간이 쌓입니다.
+- **단점(호환성):** 모든 기기가 모든 생태계에서 작동하는 것은 아닙니다.
+- **단점(개인정보와 의존성):** 클라우드 기기는 제조사 서버로 데이터를 보내며, 인터넷이나 서비스를 쓸 수 없으면 기능을 잃을 수 있습니다.
+- 네트워크에 연결되어 원격으로 제어하거나 자동으로 동작하는 제품입니다. 스마트 전구, 플러그, 온도 조절기, 잠금장치, 카메라, 스피커, 움직임 센서와 문 열림 센서가 대표적입니다.
+- 기기와 이를 조율하는 소프트웨어(앱, 음성 비서, 자동화 규칙을 갖춘 허브)를 함께 이르는 말입니다. 스마트 하우스와 홈 오토메이션도 대체로 같은 개념입니다.
+- **Une maison connectée est un ensemble d\'appareils reliés par internet ou par hub — lumières, thermostats, serrures, caméras, capteurs — que vous pouvez surveiller, automatiser et commander depuis une application ou à la voix.** Un choix clé en 2026 est cloud contre contrôle local, car il influence
+- Comment fonctionne une maison connectée ?
+- **Une maison connectée relie des appareils à un contrôleur qui reçoit un déclencheur et envoie une commande.** Ce contrôleur peut être une application du fabricant dans le cloud, un assistant vocal ou un hub chez vous.
+- **Appareil :** un capteur signale un événement (mouvement, température, porte ouverte) ou un actionneur agit (ampoule, prise, serrure, thermostat).
+- **Connexion :** les appareils communiquent en Wi-Fi, Zigbee, Z-Wave ou Thread.
+- **Contrôleur :** une application, une enceinte ou un hub connaît vos appareils et leur transmet les commandes.
+- **Automatisation :** une règle associe un déclencheur à une action, par exemple « en cas de mouvement après le coucher du soleil, allumer le couloir ».
+- **Les quatre grands écosystèmes sont Amazon Alexa, Google Home, Apple Home et Home Assistant — ils diffèrent surtout par la confidentialité et le contrôle local.** Home Assistant est conçu autour du contrôle local ; Alexa et Google sont cloud d\'abord.
+- **Home Assistant :** open source et local d\'abord, la confidentialité étant un objectif affiché — comparé dans [écosystèmes comparés](/fr/smart-home/smart-home-ecosystems-compared).
+- Avantages et limites d\'une maison connectée
+- **Une maison connectée apporte surtout du confort et le contrôle à distance, en échange d\'un effort d\'installation, d\'un coût et de nouvelles questions de confidentialité et de sécurité.** Le bilan dépend des appareils choisis et de l\'endroit d\'où ils sont pilotés.
+- **Avantage, confort :** des routines gèrent les tâches répétitives comme l\'éclairage ou la température.
+- **Avantage, énergie :** la programmation et la détection de présence peuvent limiter le chauffage et l\'éclairage inutiles ; le gain dépend du logement et des habitudes.
+- **Avantage, vigilance et accessibilité :** vous recevez des alertes de porte ouverte ou de fuite d\'eau, et la commande vocale peut aider les personnes à mobilité réduite.
+- **Limite, coût et effort :** les appareils, le hub et le temps de configuration s\'additionnent.
+- **Limite, compatibilité :** tous les appareils ne fonctionnent pas avec tous les écosystèmes.
+- **Limite, confidentialité et dépendance :** les appareils cloud envoient des données aux serveurs du fabricant et peuvent perdre des fonctions si internet ou le service est indisponible.
+- Qu\'est-ce qu\'un appareil de maison connectée ?
+- C\'est un produit relié à un réseau, que vous pouvez commander à distance ou qui agit automatiquement. Exemples courants : ampoules, prises, thermostats, serrures, caméras, enceintes et capteurs de mouvement ou d\'ouverture.
+- Qu\'est-ce qu\'un système de maison connectée ?
+- C\'est l\'ensemble des appareils et du logiciel qui les coordonne : application, assistant vocal ou hub avec des règles d\'automatisation. Les expressions smart home et domotique désignent généralement la même idée.
+- **スマートホームとは、インターネットまたはハブで接続された機器——照明、サーモスタット、ロック、カメラ、センサー——の集まりで、アプリや音声で監視・自動化・制御できます。** 2026年の重要な選択の一つがクラウド対ローカル制御です。これはプライバシーと信頼性に影響します。
+- **スマートホームは、機器をコントローラーにつなぎ、きっかけに応じて命令を送ることで動きます。** コントローラーは、メーカーのクラウドアプリ、音声アシスタント、または自宅のハブです。
+- **機器：** センサーが状況（動き、温度、ドアの開閉）を知らせ、電球・プラグ・ロック・サーモスタットなどが動作します。
+- **接続：** 機器は Wi-Fi、Zigbee、Z-Wave、Thread で通信します。
+- **コントローラー：** アプリ、スピーカー、ハブが機器を把握し、命令を伝えます。
+- **自動化：** ルールがきっかけと動作を結びます。例：「日没後に動きを検知したら廊下の照明をつける」。
+- **主要4エコシステムは Amazon Alexa、Google Home、Apple Home、Home Assistant で、最も大きく異なるのはプライバシーとローカル制御です。** Home Assistant はローカル制御を中心に設計され、Alexa と Google はクラウド優先です。
+- **Home Assistant：** オープンソース、ローカル優先で、プライバシー重視を掲げています——[エコシステム比較](/ja/smart-home/smart-home-ecosystems-compared)で比較。
+- **スマートホームは主に利便性と遠隔操作をもたらす一方、設定の手間、費用、プライバシーとセキュリティの課題が伴います。** どちらが勝るかは、選ぶ機器と制御する場所によって変わります。
+- **メリット（利便性）：** 照明の操作や温度調整などの繰り返し作業を自動化できます。
+- **メリット（省エネ）：** スケジュールや在室検知で無駄な暖房や照明を減らせる場合があります。効果は住まいと生活習慣によります。
+- **メリット（見守りとアクセシビリティ）：** ドアの開けっ放しや水漏れを通知でき、音声操作は移動が難しい人の助けになります。
+- **デメリット（費用と手間）：** 機器、ハブ、設定時間の負担が積み重なります。
+- **デメリット（互換性）：** すべての機器がすべてのエコシステムで使えるわけではありません。
+- **デメリット（プライバシーと依存）：** クラウド機器はメーカーのサーバーにデータを送り、ネットやサービスが使えないと機能を失うことがあります。
+- ネットワークにつながり、遠隔操作や自動動作ができる製品です。代表例は、スマート電球、プラグ、サーモスタット、ロック、カメラ、スピーカー、人感センサーや開閉センサーです。
+- 機器と、それらをまとめるソフトウェア（アプリ、音声アシスタント、自動化ルールを持つハブ）の全体を指します。「スマートハウス」や「ホームオートメーション」もおおむね同じ考え方です。
+- **Uma casa inteligente é um conjunto de dispositivos conectados por internet ou hub — luzes, termostatos, fechaduras, câmeras, sensores — que você pode monitorar, automatizar e controlar por aplicativo ou voz.** Uma decisão central em 2026 é nuvem versus controle local, porque ela influencia sua pri
+- Como funciona uma casa inteligente?
+- **Uma casa inteligente funciona ligando dispositivos a um controlador que recebe um gatilho e envia um comando.** Esse controlador pode ser o app em nuvem de um fabricante, um assistente de voz ou um hub na sua casa.
+- **Dispositivo:** um sensor informa algo (movimento, temperatura, porta aberta) ou um atuador faz algo (lâmpada, tomada, fechadura ou termostato).
+- **Conexão:** os dispositivos se comunicam por Wi-Fi, Zigbee, Z-Wave ou Thread.
+- **Controlador:** um app, uma caixa de som ou um hub sabe quais dispositivos você tem e repassa os comandos.
+- **Automação:** uma regra une um gatilho a uma ação, por exemplo "se houver movimento depois do pôr do sol, acenda a luz do corredor".
+- **Os quatro grandes ecossistemas são Amazon Alexa, Google Home, Apple Home e Home Assistant — eles diferem mais em privacidade e controle local.** O Home Assistant é construído em torno do controle local; Alexa e Google são nuvem em primeiro lugar.
+- **Home Assistant:** de código aberto, local em primeiro lugar, com a privacidade como objetivo declarado — comparado em [ecossistemas comparados](/pt/smart-home/smart-home-ecosystems-compared).
+- Vantagens e desvantagens de uma casa inteligente
+- **Uma casa inteligente traz principalmente comodidade e controle remoto, em troca de trabalho de instalação, custo e novas questões de privacidade e segurança.** O resultado depende dos dispositivos escolhidos e de onde eles são controlados.
+- **Vantagem, comodidade:** rotinas cuidam de tarefas repetidas, como acender luzes ou ajustar a temperatura.
+- **Vantagem, energia:** horários e detecção de presença podem reduzir aquecimento e iluminação desnecessários; a economia depende da casa e dos hábitos.
+- **Vantagem, alertas e acessibilidade:** você recebe avisos de portas abertas ou vazamentos, e o controle por voz pode ajudar pessoas com mobilidade reduzida.
+- **Desvantagem, custo e esforço:** dispositivos, hub e tempo de configuração somam.
+- **Desvantagem, compatibilidade:** nem todo dispositivo funciona com todo ecossistema.
+- **Desvantagem, privacidade e dependência:** dispositivos na nuvem enviam dados a servidores do fabricante e podem perder funções se a internet ou o serviço ficarem indisponíveis.
+- O que é um dispositivo de casa inteligente?
+- É um produto conectado a uma rede que você controla à distância ou que age automaticamente. Exemplos comuns são lâmpadas, tomadas, termostatos, fechaduras, câmeras, caixas de som e sensores de movimento ou de abertura.
+- O que é um sistema de casa inteligente?
+- É o conjunto de dispositivos e o software que os coordena: um app, um assistente de voz ou um hub com regras de automação. Os termos smart home e automação residencial costumam descrever a mesma ideia.
+- **智能家居是一组通过互联网或中枢联网的设备——灯具、温控器、门锁、摄像头、传感器——你可以通过应用或语音来监控、自动化和控制它们。** 2026年的一个关键选择是云端还是本地控制，它会影响你的隐私与可靠性。
+- **智能家居的工作方式是：设备连接到控制端，控制端接收触发条件后发出指令。** 控制端可以是厂商的云端应用、语音助手或家中的中枢。
+- **设备：** 传感器上报情况（移动、温度、门开着），执行设备完成动作（灯泡、插座、门锁或温控器）。
+- **连接：** 设备通过 Wi-Fi、Zigbee、Z-Wave 或 Thread 通信。
+- **控制端：** 应用、音箱或中枢记录你的设备并向它们传达指令。
+- **自动化：** 规则把触发条件和动作连起来，例如“日落后检测到移动就打开走廊灯”。
+- **四大生态系统是 Amazon Alexa、Google Home、Apple Home 和 Home Assistant——它们最大的差异在于隐私和本地控制。** Home Assistant 以本地控制为核心；Alexa 和 Google 以云端为先。
+- **Home Assistant：** 开源、本地为先，并把隐私作为明确目标——在[生态系统对比](/zh/smart-home/smart-home-ecosystems-compared)中比较。
+- **智能家居主要带来便利和远程控制，代价是设置精力、费用以及新的隐私与安全问题。** 利弊如何取决于你选择的设备以及从哪里控制它们。
+- **优点（便利）：** 自动处理开灯、调温等重复事务。
+- **优点（节能）：** 定时和人员感应可以减少不必要的供暖与照明，节省多少取决于住房和习惯。
+- **优点（提醒与无障碍）：** 可收到门未关或漏水提醒，语音控制能帮助行动不便的人。
+- **缺点（费用与精力）：** 设备、中枢和配置时间加起来并不少。
+- **缺点（兼容性）：** 并非所有设备都支持所有生态系统。
+- **缺点（隐私与依赖）：** 云端设备会把数据发送到厂商服务器，网络或服务不可用时可能失去功能。
+- 指能连接网络、可远程控制或自动运行的产品。常见的有智能灯泡、插座、温控器、门锁、摄像头、音箱，以及人体移动和门窗传感器。
+- 指设备加上协调它们的软件：应用、语音助手，或带自动化规则的中枢。“智能住宅”和“家居自动化”通常指同一概念。

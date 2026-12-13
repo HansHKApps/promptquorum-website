@@ -1,13 +1,15 @@
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorPerson } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Smart Home Foundations',
+    designSkin: 'hub',
     heroImage: '/images/what-is-a-smart-home-overview-hero-en.webp',
     title: 'What Is a Smart Home? A 2026 Beginner\'s Guide',
     seoTitle: 'What Is a Smart Home? Complete 2026 Beginner\'s Guide',
@@ -17,7 +19,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'A smart home is connected devices you control by app or voice. The 2026 beginner\'s guide: categories, hubs, the cloud-vs-local choice, and major ecosystems.',
     twitterDescription:
       'What is a smart home? Connected devices you automate and control by app or voice. The 2026 beginner\'s guide to categories, hubs, and cloud vs local.',
-    readTime: '8 min read',
+    readTime: '9 min read',
     educationalLevel: 'Beginner',
     audience: 'Newcomers planning their first smart home',
     primaryTerm: 'smart home',
@@ -29,7 +31,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'cloud vs local smart home',
     ],
     leadAnswerBlock:
-      '**A smart home is a collection of internet- or hub-connected devices — lights, thermostats, locks, cameras, sensors — that you can monitor, automate, and control from an app or by voice.** The biggest 2026 decision is cloud versus local control, because it determines your privacy and reliability.',
+      '**A smart home is a collection of internet- or hub-connected devices — lights, thermostats, locks, cameras, sensors — that you can monitor, automate, and control from an app or by voice.** A key 2026 decision is cloud versus local control, because it shapes your privacy and reliability.',
     quickAnswerTop: {
       en: {
         question: 'What is a smart home?',
@@ -42,16 +44,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cloud vs local control is the key 2026 choice',
           'Major ecosystems: Alexa, Google Home, Apple Home, Home Assistant',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
       { label: 'The Core Idea', anchor: 'core-idea' },
       { label: 'The Device Categories', anchor: 'categories' },
+      { label: 'How It Works', anchor: 'how-it-works' },
       { label: 'Hubs and How Devices Talk', anchor: 'hubs' },
       { label: 'Cloud vs Local', anchor: 'cloud-vs-local' },
       { label: 'The Major Ecosystems', anchor: 'ecosystems' },
+      { label: 'Benefits and Drawbacks', anchor: 'pros-cons' },
       { label: 'Where to Go Next', anchor: 'next' },
       { label: 'FAQ', anchor: 'faq' },
     ],
@@ -82,6 +86,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Monitor:** see device state (is the door locked, is it warm) from anywhere.',
           '**Automate:** set rules ("turn the porch light on at sunset") so devices act without you.',
           '**Control:** use an app or a voice assistant to operate devices directly.',
+        ],
+      },
+      howItWorks: {
+        id: 'how-it-works',
+        title: 'How Does a Smart Home Work?',
+        content:
+          '**A smart home works by linking devices to a controller that receives a trigger and sends a command.** The controller can be a manufacturer app in the cloud, a voice assistant, or a hub in your home.',
+        items: [
+          '**Device:** a sensor reports something (motion, temperature, an open door) or an actuator does something (a bulb, plug, lock, or thermostat).',
+          '**Connection:** devices communicate over Wi-Fi, Zigbee, Z-Wave, or Thread.',
+          '**Controller:** an app, speaker, or hub knows which devices you have and passes commands to them.',
+          '**Automation:** a rule joins a trigger to an action, for example "if motion is detected after sunset, turn on the hall light".',
         ],
       },
       categories: {
@@ -124,12 +140,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ecosystems',
         title: 'The Major Ecosystems',
         content:
-          '**The four major ecosystems are Amazon Alexa, Google Home, Apple Home, and Home Assistant — they differ most on privacy and local control.** Home Assistant is the local/private champion; Alexa and Google are cloud-first.',
+          '**The four major ecosystems are Amazon Alexa, Google Home, Apple Home, and Home Assistant — they differ most on privacy and local control.** Home Assistant is built around local control; Alexa and Google are cloud-first.',
         items: [
           '**Amazon Alexa:** wide device support, cloud-first, voice-led.',
           '**Google Home:** broad support and strong voice, cloud-first.',
           '**Apple Home:** more privacy-focused, with some local control via a home hub.',
-          '**Home Assistant:** open-source, local-first, the most private — compared in [ecosystems compared](/smart-home/smart-home-ecosystems-compared).',
+          '**Home Assistant:** open-source and local-first, with privacy as a stated goal — compared in [ecosystems compared](/smart-home/smart-home-ecosystems-compared).',
+        ],
+      },
+      prosCons: {
+        id: 'pros-cons',
+        title: 'Benefits and Drawbacks of a Smart Home',
+        content:
+          '**A smart home mainly adds convenience and remote control, in exchange for setup effort, cost, and new privacy and security questions.** How the trade-off turns out depends on the devices you choose and where they are controlled from.',
+        items: [
+          '**Benefit, convenience:** routines handle repeated tasks such as switching lights or changing the temperature.',
+          '**Benefit, energy:** schedules and presence detection can cut wasted heating and lighting; the savings depend on your home and habits.',
+          '**Benefit, awareness and accessibility:** you get alerts about open doors or water leaks, and voice control can help people with limited mobility.',
+          '**Drawback, cost and effort:** devices, a hub, and setup time add up.',
+          '**Drawback, compatibility:** not every device works with every ecosystem.',
+          '**Drawback, privacy and dependency:** cloud devices send data to vendor servers and can lose features when the internet or the service is unavailable.',
         ],
       },
       next: {
@@ -153,6 +183,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'What is Matter, and do I need it for a smart home?', a: 'Matter is a shared connectivity standard — backed by Amazon, Google, Apple, Samsung, and other manufacturers through the Connectivity Standards Alliance — that lets certified devices work across more than one ecosystem instead of locking you into a single app. You do not need Matter to build a smart home; Zigbee, Z-Wave, and Wi-Fi devices still work fine on their own. Choosing Matter-certified devices where available simply reduces the risk of being stuck if you switch ecosystems later.' },
           { q: 'Can I mix devices from different smart home ecosystems?', a: 'Yes, within limits. Matter-certified devices can join more than one ecosystem — a Matter lock, for example, can work with both Apple Home and Google Home. Devices without Matter support are usually tied to their own manufacturer app or protocol, so mixing brands works best when you check for Matter support first or choose a hub, like Home Assistant, that is built to bridge multiple protocols.' },
           { q: 'Does a smart home still work if the internet goes down?', a: 'It depends on whether control is local or cloud-based. Locally controlled devices — using Zigbee, Z-Wave, Thread, or a local hub like Home Assistant — keep running automations without internet. Cloud-controlled devices lose remote access and voice control during an outage, though many keep basic manual operation (a light switch still works even when the app does not).' },
+          { q: 'What is a smart home device?', a: 'A smart home device is a product that connects to a network so you can control it remotely or have it act automatically. Common examples are smart bulbs, plugs, thermostats, locks, cameras, speakers, and motion or door sensors.' },
+          { q: 'What is a smart home system?', a: 'A smart home system is the devices plus the software that coordinates them: an app, a voice assistant, or a hub with automation rules. The terms smart house and home automation usually describe the same idea.' },
         ],
       },
       relatedReading: {
@@ -173,36 +205,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'A smart home is connected devices you control by app or voice. The 2026 beginner\'s guide: categories, hubs, the cloud-vs-local choice, and major ecosystems.',
       url: 'https://www.promptquorum.com/smart-home/what-is-a-smart-home',
       inLanguage: 'en',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'Smart home' }, { '@type': 'Thing', name: 'Home automation' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'en',
-      mainEntity: [
-        { '@type': 'Question', name: 'Do I need a hub for a smart home?', acceptedAnswer: { '@type': 'Answer', text: 'Not always. Wi-Fi and cloud ecosystems can work without one, but a hub is needed for local protocols like Zigbee and Z-Wave and for running automations locally.' } },
-        { '@type': 'Question', name: 'Is a smart home secure?', acceptedAnswer: { '@type': 'Answer', text: 'It can be, depending on devices and setup. Cloud devices expose data to vendor servers; local setups keep data at home. Use strong passwords, update firmware, and prefer local-capable devices for cameras.' } },
-        { '@type': 'Question', name: 'Cloud or local — which is better for beginners?', acceptedAnswer: { '@type': 'Answer', text: 'Cloud is easier to start; local takes more effort but offers privacy and offline reliability. If privacy matters, starting local-first avoids a harder migration later.' } },
-        { '@type': 'Question', name: 'What is the cheapest way to start a smart home?', acceptedAnswer: { '@type': 'Answer', text: 'Begin with one room and a few inexpensive local-capable devices plus a hub, then expand gradually.' } },
-        { '@type': 'Question', name: 'What is Matter, and do I need it for a smart home?', acceptedAnswer: { '@type': 'Answer', text: 'Matter is a shared connectivity standard backed by Amazon, Google, Apple, Samsung, and others that lets certified devices work across more than one ecosystem. It is not required — Zigbee, Z-Wave, and Wi-Fi devices still work fine on their own.' } },
-        { '@type': 'Question', name: 'Can I mix devices from different smart home ecosystems?', acceptedAnswer: { '@type': 'Answer', text: 'Yes, within limits. Matter-certified devices can join more than one ecosystem. Devices without Matter support are usually tied to their own manufacturer app or protocol, or a bridging hub like Home Assistant.' } },
-        { '@type': 'Question', name: 'Does a smart home still work if the internet goes down?', acceptedAnswer: { '@type': 'Answer', text: 'Locally controlled devices (Zigbee, Z-Wave, Thread, or a local hub like Home Assistant) keep running automations without internet. Cloud-controlled devices lose remote access and voice control during an outage.' } },
-      ],
     },
   },
 
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Smart Home Foundations',
+    designSkin: 'hub',
     heroImage: '/images/what-is-a-smart-home-overview-hero-ar.webp',
     title: 'ما هو المنزل الذكي؟ دليل المبتدئين لعام ⁨2026⁩',
     seoTitle: 'ما هو المنزل الذكي؟ الدليل الشامل للمبتدئين ⁨2026⁩',
@@ -212,7 +231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '5 فئات من الأجهزة، 4 منظومات رئيسية، وقرار واحد محوري: السحابة أم المحلي. دليل المبتدئين الشامل لبناء المنزل الذكي في 2026.',
     twitterDescription:
       'ما هو المنزل الذكي؟ أجهزة متصلة تُشغّلها تلقائيًا وتتحكم بها عبر تطبيق أو صوت. دليل المبتدئين 2026 للفئات والمحاور والسحابة مقابل المحلي.',
-    readTime: '8 دقائق للقراءة',
+    readTime: '9 دقائق للقراءة',
     educationalLevel: 'Beginner',
     audience: 'المبتدئون الذين يخططون لمنزلهم الذكي الأول',
     primaryTerm: 'smart home',
@@ -224,7 +243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'السحابة مقابل المحلي في المنزل الذكي',
     ],
     leadAnswerBlock:
-      '**المنزل الذكي مجموعة من الأجهزة المتصلة عبر الإنترنت أو محور — مصابيح وموازنات حرارة وأقفال وكاميرات وحساسات — يمكنك مراقبتها وتشغيلها تلقائيًا والتحكم بها من تطبيق أو بالصوت.** أهم قرار في 2026 هو السحابة مقابل التحكم المحلي، لأنه يحدد خصوصيتك وموثوقيتك.',
+      '**المنزل الذكي مجموعة من الأجهزة المتصلة عبر الإنترنت أو محور — مصابيح وموازنات حرارة وأقفال وكاميرات وحساسات — يمكنك مراقبتها وتشغيلها تلقائيًا والتحكم بها من تطبيق أو بالصوت.** من القرارات الأساسية في 2026 الاختيار بين السحابة والتحكم المحلي، لأنه يؤثر في خصوصيتك وموثوقية نظامك.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو المنزل الذكي؟',
@@ -237,16 +256,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'السحابة مقابل التحكم المحلي هو الاختيار الرئيسي في 2026',
           'المنظومات الرئيسية: Alexa وGoogle Home وApple Home وHome Assistant',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'ملخص سريع', anchor: 'tldr' },
       { label: 'الفكرة الأساسية', anchor: 'core-idea' },
       { label: 'فئات الأجهزة', anchor: 'categories' },
+      { label: 'طريقة العمل', anchor: 'how-it-works' },
       { label: 'المحاور وطريقة تواصل الأجهزة', anchor: 'hubs' },
       { label: 'السحابة مقابل المحلي', anchor: 'cloud-vs-local' },
       { label: 'المنظومات الرئيسية', anchor: 'ecosystems' },
+      { label: 'المزايا والعيوب', anchor: 'pros-cons' },
       { label: 'ما تفعله لاحقًا', anchor: 'next' },
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
     ],
@@ -277,6 +298,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**المراقبة:** رؤية حالة الجهاز (هل الباب مقفل، هل الجو دافئ) من أي مكان.',
           '**الأتمتة:** وضع قواعد ("أضئ ضوء الشرفة عند الغروب") لتتصرف الأجهزة دونك.',
           '**التحكم:** استخدام تطبيق أو مساعد صوتي لتشغيل الأجهزة مباشرة.',
+        ],
+      },
+      howItWorks: {
+        id: 'how-it-works',
+        title: 'كيف يعمل المنزل الذكي؟',
+        content:
+          '**يعمل المنزل الذكي بربط الأجهزة بوحدة تحكم تستقبل محفّزًا ثم ترسل أمرًا.** قد تكون وحدة التحكم تطبيق الشركة المصنّعة في السحابة، أو مساعدًا صوتيًا، أو محورًا في منزلك.',
+        items: [
+          '**الجهاز:** يبلّغ الحساس عن حدث (حركة أو حرارة أو باب مفتوح)، أو ينفّذ جهاز آخر فعلًا (مصباح أو قابس أو قفل أو موازن حرارة).',
+          '**الاتصال:** تتواصل الأجهزة عبر Wi-Fi أو Zigbee أو Z-Wave أو Thread.',
+          '**وحدة التحكم:** يعرف التطبيق أو السماعة أو المحور أجهزتك وينقل الأوامر إليها.',
+          '**الأتمتة:** تربط القاعدة بين محفّز وإجراء، مثل "إذا رُصدت حركة بعد الغروب فأضئ مصباح الممر".',
         ],
       },
       categories: {
@@ -319,12 +352,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ecosystems',
         title: 'المنظومات الرئيسية',
         content:
-          '**المنظومات الأربع الكبرى هي Amazon Alexa وGoogle Home وApple Home وHome Assistant — وتتمايز أكثر ما تتمايز في الخصوصية والتحكم المحلي.** Home Assistant هو بطل الخصوصية والمحلي؛ Alexa وGoogle سحابيان أولًا.',
+          '**المنظومات الأربع الكبرى هي Amazon Alexa وGoogle Home وApple Home وHome Assistant — وتتمايز أكثر ما تتمايز في الخصوصية والتحكم المحلي.** Home Assistant مصمَّم حول التحكم المحلي؛ Alexa وGoogle سحابيان أولًا.',
         items: [
           '**Amazon Alexa:** دعم واسع للأجهزة، سحابي أولًا، يقوده الصوت.',
           '**Google Home:** دعم واسع وصوت قوي، سحابي أولًا.',
           '**Apple Home:** أكثر تركيزًا على الخصوصية مع بعض التحكم المحلي عبر محور المنزل.',
-          '**Home Assistant:** مفتوح المصدر، محلي أولًا، الأكثر خصوصية — مقارن في [مقارنة المنظومات](/ar/smart-home/smart-home-ecosystems-compared).',
+          '**Home Assistant:** مفتوح المصدر، محلي أولًا، والخصوصية هدف معلن له — مقارن في [مقارنة المنظومات](/ar/smart-home/smart-home-ecosystems-compared).',
+        ],
+      },
+      prosCons: {
+        id: 'pros-cons',
+        title: 'مزايا المنزل الذكي وعيوبه',
+        content:
+          '**يوفر المنزل الذكي أساسًا الراحة والتحكم عن بُعد، مقابل جهد في الإعداد وتكلفة وأسئلة جديدة حول الخصوصية والأمان.** وتتوقف الموازنة على الأجهزة التي تختارها والمكان الذي تُدار منه.',
+        items: [
+          '**ميزة، الراحة:** تتولى الروتينات المهام المتكررة مثل تشغيل الأضواء أو ضبط الحرارة.',
+          '**ميزة، الطاقة:** قد تقلل الجداول ورصد الوجود التدفئة والإضاءة غير الضرورية، ويتوقف التوفير على منزلك وعاداتك.',
+          '**ميزة، التنبيهات وسهولة الوصول:** تصلك تنبيهات بالأبواب المفتوحة أو تسرب المياه، وقد يساعد التحكم الصوتي محدودي الحركة.',
+          '**عيب، التكلفة والجهد:** تتراكم تكلفة الأجهزة والمحور ووقت الإعداد.',
+          '**عيب، التوافق:** لا يعمل كل جهاز مع كل منظومة.',
+          '**عيب، الخصوصية والاعتماد:** ترسل الأجهزة السحابية البيانات إلى خوادم المورد وقد تفقد ميزات عند تعذر الإنترنت أو الخدمة.',
         ],
       },
       next: {
@@ -348,6 +395,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ما هو Matter، وهل أحتاجه للمنزل الذكي؟', a: 'Matter معيار اتصال مشترك — تدعمه Amazon وGoogle وApple وSamsung وشركات أخرى عبر Connectivity Standards Alliance — يتيح للأجهزة المعتمدة العمل مع أكثر من منظومة بدلًا من حصرك في تطبيق واحد. لست بحاجة إلى Matter لبناء منزل ذكي؛ أجهزة Zigbee وZ-Wave وWi-Fi تعمل جيدًا بمفردها. اختيار أجهزة معتمدة من Matter عند توفرها يقلّل فقط من خطر التقيّد إذا غيّرت المنظومة لاحقًا.' },
           { q: 'هل يمكنني مزج أجهزة من منظومات منزل ذكي مختلفة؟', a: 'نعم، ضمن حدود. الأجهزة المعتمدة من Matter يمكنها الانضمام إلى أكثر من منظومة — فقفل Matter مثلًا يعمل مع Apple Home وGoogle Home معًا. الأجهزة غير المدعومة بـMatter تبقى عادة مرتبطة بتطبيق أو بروتوكول الشركة المصنّعة، لذا يعمل مزج العلامات التجارية بشكل أفضل إذا تحققت أولًا من دعم Matter أو اخترت محورًا مثل Home Assistant مصمَّمًا لربط بروتوكولات متعددة.' },
           { q: 'هل يستمر المنزل الذكي بالعمل إذا انقطع الإنترنت؟', a: 'يعتمد ذلك على ما إذا كان التحكم محليًا أم سحابيًا. الأجهزة التي تُتحكَّم بها محليًا — عبر Zigbee أوZ-Wave أوThread أو محور محلي مثل Home Assistant — تواصل تشغيل الأتمتات بدون إنترنت. الأجهزة السحابية تفقد الوصول عن بُعد والتحكم الصوتي أثناء الانقطاع، لكن كثيرًا منها يحتفظ بالتشغيل اليدوي الأساسي (مفتاح الإضاءة يعمل حتى لو تعطّل التطبيق).' },
+          { q: 'ما هو جهاز المنزل الذكي؟', a: 'منتج يتصل بشبكة فيمكنك التحكم به عن بُعد أو يعمل تلقائيًا. من الأمثلة الشائعة المصابيح والقوابس وموازنات الحرارة والأقفال والكاميرات والسماعات وحساسات الحركة وفتح الأبواب.' },
+          { q: 'ما هو نظام المنزل الذكي؟', a: 'هو الأجهزة مع البرمجيات التي تنسّقها: تطبيق أو مساعد صوتي أو محور فيه قواعد أتمتة. ويشير مصطلحا البيت الذكي وأتمتة المنزل عادةً إلى الفكرة نفسها.' },
         ],
       },
       relatedReading: {
@@ -368,36 +417,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'المنزل الذكي هو أجهزة متصلة تتحكم بها عبر تطبيق أو صوت. دليل المبتدئين 2026: الفئات والمحاور واختيار السحابة مقابل المحلي والمنظومات الرئيسية.',
       url: 'https://www.promptquorum.com/ar/smart-home/what-is-a-smart-home',
       inLanguage: 'ar',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'المنزل الذكي' }, { '@type': 'Thing', name: 'أتمتة المنزل' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'ar',
-      mainEntity: [
-        { '@type': 'Question', name: 'هل أحتاج محورًا للمنزل الذكي؟', acceptedAnswer: { '@type': 'Answer', text: 'ليس دائمًا. أجهزة Wi-Fi والمنظومات السحابية تعمل بدون محور مخصص، لكنه ضروري للبروتوكولات المحلية مثل Zigbee وZ-Wave وللأتمتة المحلية.' } },
-        { '@type': 'Question', name: 'هل المنزل الذكي آمن؟', acceptedAnswer: { '@type': 'Answer', text: 'يمكن أن يكون كذلك بحسب الأجهزة والإعداد. الأجهزة السحابية تُعرّض البيانات لخوادم المورد؛ الإعدادات المحلية تُبقي البيانات في المنزل.' } },
-        { '@type': 'Question', name: 'السحابة أم المحلي — أيهما أفضل للمبتدئين؟', acceptedAnswer: { '@type': 'Answer', text: 'السحابة أسهل للبدء؛ المحلي يتطلب جهدًا أكثر لكنه يوفر الخصوصية والموثوقية. إذا كانت الخصوصية تهمك فابدأ محليًا لتتجنب انتقالًا أصعب لاحقًا.' } },
-        { '@type': 'Question', name: 'ما أرخص طريقة لبدء منزل ذكي؟', acceptedAnswer: { '@type': 'Answer', text: 'ابدأ بغرفة واحدة وبضعة أجهزة قادرة محليًا وبسعر معقول إضافةً إلى محور، ثم وسّع تدريجيًا.' } },
-        { '@type': 'Question', name: 'ما هو Matter، وهل أحتاجه للمنزل الذكي؟', acceptedAnswer: { '@type': 'Answer', text: 'Matter معيار اتصال مشترك تدعمه Amazon وGoogle وApple وSamsung يتيح للأجهزة المعتمدة العمل مع أكثر من منظومة. ليس إلزاميًا؛ أجهزة Zigbee وZ-Wave وWi-Fi تعمل جيدًا بمفردها.' } },
-        { '@type': 'Question', name: 'هل يمكنني مزج أجهزة من منظومات منزل ذكي مختلفة؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم، ضمن حدود. الأجهزة المعتمدة من Matter تنضم لأكثر من منظومة. الأجهزة غير المدعومة تبقى مرتبطة بتطبيق الشركة المصنّعة أو بمحور جسر مثل Home Assistant.' } },
-        { '@type': 'Question', name: 'هل يستمر المنزل الذكي بالعمل إذا انقطع الإنترنت؟', acceptedAnswer: { '@type': 'Answer', text: 'الأجهزة التي تُتحكَّم بها محليًا (Zigbee أوZ-Wave أوThread أو محور محلي مثل Home Assistant) تواصل تشغيل الأتمتات بدون إنترنت. الأجهزة السحابية تفقد الوصول عن بُعد والتحكم الصوتي أثناء الانقطاع.' } },
-      ],
     },
   },
 
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Smart Home Foundations',
+    designSkin: 'hub',
     heroImage: '/images/what-is-a-smart-home-overview-hero-de.webp',
     title: 'Was ist ein Smart Home? Ein Einsteiger-Leitfaden für 2026',
     seoTitle: 'Was ist ein Smart Home? Einsteiger-Leitfaden 2026',
@@ -407,7 +443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Ein Smart Home sind vernetzte Geräte, die Sie per App oder Stimme steuern. Der Einsteiger-Leitfaden 2026: Kategorien, Hubs, Cloud gegen lokal und Ökosysteme.',
     twitterDescription:
       'Was ist ein Smart Home? Vernetzte Geräte, die Sie per App oder Stimme automatisieren und steuern. Der Einsteiger-Leitfaden 2026 zu Kategorien, Hubs und Cloud gegen lokal.',
-    readTime: '8 Min. Lesezeit',
+    readTime: '9 Min. Lesezeit',
     educationalLevel: 'Beginner',
     audience: 'Einsteiger, die ihr erstes Smart Home planen',
     primaryTerm: 'smart home',
@@ -419,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'cloud gegen lokal smart home',
     ],
     leadAnswerBlock:
-      '**Ein Smart Home ist eine Sammlung über Internet oder Hub vernetzter Geräte – Lampen, Thermostate, Schlösser, Kameras, Sensoren –, die Sie per App oder Stimme überwachen, automatisieren und steuern können.** Die wichtigste Entscheidung 2026 ist Cloud gegen lokale Steuerung, denn sie bestimmt Ihren Datenschutz und Ihre Zuverlässigkeit.',
+      '**Ein Smart Home ist eine Sammlung über Internet oder Hub vernetzter Geräte – Lampen, Thermostate, Schlösser, Kameras, Sensoren –, die Sie per App oder Stimme überwachen, automatisieren und steuern können.** Eine zentrale Entscheidung 2026 ist Cloud gegen lokale Steuerung, denn sie prägt Ihren Datenschutz und Ihre Zuverlässigkeit.',
     quickAnswerTop: {
       de: {
         question: 'Was ist ein Smart Home?',
@@ -432,16 +468,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cloud gegen lokale Steuerung ist die zentrale Entscheidung 2026',
           'Große Ökosysteme: Alexa, Google Home, Apple Home, Home Assistant',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Kurzfassung', anchor: 'tldr' },
       { label: 'Die Grundidee', anchor: 'core-idea' },
       { label: 'Die Gerätekategorien', anchor: 'categories' },
+      { label: 'So funktioniert es', anchor: 'how-it-works' },
       { label: 'Hubs und wie Geräte sprechen', anchor: 'hubs' },
       { label: 'Cloud gegen lokal', anchor: 'cloud-vs-local' },
       { label: 'Die großen Ökosysteme', anchor: 'ecosystems' },
+      { label: 'Vor- und Nachteile', anchor: 'pros-cons' },
       { label: 'Wohin als Nächstes', anchor: 'next' },
       { label: 'FAQ', anchor: 'faq' },
     ],
@@ -472,6 +510,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Überwachen:** den Gerätezustand (ist die Tür verriegelt, ist es warm) von überall sehen.',
           '**Automatisieren:** Regeln festlegen („Schalte das Außenlicht bei Sonnenuntergang ein"), damit Geräte ohne Sie handeln.',
           '**Steuern:** eine App oder einen Sprachassistenten nutzen, um Geräte direkt zu bedienen.',
+        ],
+      },
+      howItWorks: {
+        id: 'how-it-works',
+        title: 'Wie funktioniert ein Smart Home?',
+        content:
+          '**Ein Smart Home funktioniert, indem Geräte mit einer Steuerzentrale verbunden sind, die auf einen Auslöser hin einen Befehl sendet.** Diese Zentrale kann eine Hersteller-App in der Cloud, ein Sprachassistent oder ein Hub bei Ihnen zu Hause sein.',
+        items: [
+          '**Gerät:** Ein Sensor meldet etwas (Bewegung, Temperatur, offene Tür) oder ein Aktor führt etwas aus (Lampe, Steckdose, Schloss oder Thermostat).',
+          '**Verbindung:** Die Geräte kommunizieren über WLAN, Zigbee, Z-Wave oder Thread.',
+          '**Steuerzentrale:** Eine App, ein Lautsprecher oder ein Hub kennt Ihre Geräte und gibt Befehle an sie weiter.',
+          '**Automatisierung:** Eine Regel verknüpft Auslöser und Aktion, zum Beispiel „Bei Bewegung nach Sonnenuntergang das Flurlicht einschalten“.',
         ],
       },
       categories: {
@@ -514,12 +564,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ecosystems',
         title: 'Die großen Ökosysteme',
         content:
-          '**Die vier großen Ökosysteme sind Amazon Alexa, Google Home, Apple Home und Home Assistant – sie unterscheiden sich am stärksten bei Datenschutz und lokaler Steuerung.** Home Assistant ist der lokale/private Champion; Alexa und Google sind Cloud-zuerst.',
+          '**Die vier großen Ökosysteme sind Amazon Alexa, Google Home, Apple Home und Home Assistant – sie unterscheiden sich am stärksten bei Datenschutz und lokaler Steuerung.** Home Assistant ist auf lokale Steuerung ausgelegt; Alexa und Google sind Cloud-zuerst.',
         items: [
           '**Amazon Alexa:** breite Geräteunterstützung, Cloud-zuerst, sprachgeführt.',
           '**Google Home:** breite Unterstützung und starke Sprachsteuerung, Cloud-zuerst.',
           '**Apple Home:** stärker datenschutzorientiert, mit etwas lokaler Steuerung über einen Home-Hub.',
-          '**Home Assistant:** Open Source, lokal-zuerst, am privatesten – verglichen in [Ökosysteme im Vergleich](/de/smart-home/smart-home-ecosystems-compared).',
+          '**Home Assistant:** Open Source und lokal-zuerst, mit Datenschutz als erklärtem Ziel – verglichen in [Ökosysteme im Vergleich](/de/smart-home/smart-home-ecosystems-compared).',
+        ],
+      },
+      prosCons: {
+        id: 'pros-cons',
+        title: 'Vor- und Nachteile eines Smart Home',
+        content:
+          '**Ein Smart Home bringt vor allem Komfort und Fernsteuerung, verlangt dafür aber Einrichtungsaufwand, Geld und wirft neue Fragen zu Datenschutz und Sicherheit auf.** Wie die Abwägung ausfällt, hängt von den gewählten Geräten und vom Ort der Steuerung ab.',
+        items: [
+          '**Vorteil, Komfort:** Routinen übernehmen wiederkehrende Aufgaben wie Licht schalten oder die Temperatur ändern.',
+          '**Vorteil, Energie:** Zeitpläne und Anwesenheitserkennung können unnötiges Heizen und Beleuchten verringern; die Einsparung hängt von Wohnung und Gewohnheiten ab.',
+          '**Vorteil, Überblick und Barrierefreiheit:** Sie erhalten Hinweise zu offenen Türen oder Wasserlecks, und Sprachsteuerung kann Menschen mit eingeschränkter Mobilität helfen.',
+          '**Nachteil, Kosten und Aufwand:** Geräte, Hub und Einrichtungszeit summieren sich.',
+          '**Nachteil, Kompatibilität:** Nicht jedes Gerät funktioniert mit jedem Ökosystem.',
+          '**Nachteil, Datenschutz und Abhängigkeit:** Cloud-Geräte senden Daten an Hersteller-Server und können Funktionen verlieren, wenn Internet oder Dienst ausfallen.',
         ],
       },
       next: {
@@ -543,6 +607,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Was ist Matter, und brauche ich es für ein Smart Home?', a: 'Matter ist ein gemeinsamer Konnektivitätsstandard – unterstützt von Amazon, Google, Apple, Samsung und weiteren Herstellern über die Connectivity Standards Alliance –, der zertifizierten Geräten erlaubt, mit mehr als einem Ökosystem zu funktionieren, statt Sie an eine einzige App zu binden. Sie brauchen Matter nicht, um ein Smart Home aufzubauen; Zigbee-, Z-Wave- und WLAN-Geräte funktionieren weiterhin gut für sich allein. Matter-zertifizierte Geräte zu wählen, wo verfügbar, verringert lediglich das Risiko, bei einem späteren Ökosystemwechsel festzustecken.' },
           { q: 'Kann ich Geräte aus verschiedenen Smart-Home-Ökosystemen mischen?', a: 'Ja, mit Einschränkungen. Matter-zertifizierte Geräte können mehr als einem Ökosystem beitreten – ein Matter-Schloss etwa kann sowohl mit Apple Home als auch mit Google Home funktionieren. Geräte ohne Matter-Unterstützung sind meist an die App oder das Protokoll des jeweiligen Herstellers gebunden. Das Mischen von Marken funktioniert daher am besten, wenn Sie zuerst auf Matter-Unterstützung prüfen oder einen Hub wie Home Assistant wählen, der mehrere Protokolle verbindet.' },
           { q: 'Funktioniert ein Smart Home noch, wenn das Internet ausfällt?', a: 'Das hängt davon ab, ob die Steuerung lokal oder cloudbasiert ist. Lokal gesteuerte Geräte – über Zigbee, Z-Wave, Thread oder einen lokalen Hub wie Home Assistant – führen Automatisierungen auch ohne Internet weiter aus. Cloudgesteuerte Geräte verlieren Fernzugriff und Sprachsteuerung bei einem Ausfall, viele behalten aber die einfache manuelle Bedienung (ein Lichtschalter funktioniert weiterhin, auch wenn die App das nicht tut).' },
+          { q: 'Was ist ein Smart-Home-Gerät?', a: 'Ein Smart-Home-Gerät ist ein Produkt, das sich mit einem Netzwerk verbindet, sodass Sie es aus der Ferne steuern oder automatisch handeln lassen können. Typische Beispiele sind smarte Leuchtmittel, Steckdosen, Thermostate, Schlösser, Kameras, Lautsprecher sowie Bewegungs- und Türsensoren.' },
+          { q: 'Was ist ein Smart-Home-System?', a: 'Ein Smart-Home-System besteht aus den Geräten und der Software, die sie koordiniert: eine App, ein Sprachassistent oder ein Hub mit Automatisierungsregeln. Die Begriffe intelligentes Zuhause und Heimautomatisierung meinen in der Regel dasselbe.' },
         ],
       },
       relatedReading: {
@@ -563,36 +629,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'Ein Smart Home sind vernetzte Geräte, die Sie per App oder Stimme steuern. Der Einsteiger-Leitfaden 2026: Kategorien, Hubs, Cloud gegen lokal und Ökosysteme.',
       url: 'https://www.promptquorum.com/de/smart-home/what-is-a-smart-home',
       inLanguage: 'de',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'Smart Home' }, { '@type': 'Thing', name: 'Heimautomatisierung' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'de',
-      mainEntity: [
-        { '@type': 'Question', name: 'Brauche ich einen Hub für ein Smart Home?', acceptedAnswer: { '@type': 'Answer', text: 'Nicht immer. WLAN- und Cloud-Ökosysteme funktionieren ohne, aber ein Hub ist für lokale Protokolle wie Zigbee und Z-Wave und für lokal ausgeführte Automatisierungen nötig.' } },
-        { '@type': 'Question', name: 'Ist ein Smart Home sicher?', acceptedAnswer: { '@type': 'Answer', text: 'Es kann sicher sein, je nach Geräten und Einrichtung. Cloud-Geräte legen Daten auf Hersteller-Servern offen; lokale Lösungen halten Daten zu Hause. Nutzen Sie starke Passwörter, aktualisieren Sie die Firmware und bevorzugen Sie für Kameras lokal-fähige Geräte.' } },
-        { '@type': 'Question', name: 'Cloud oder lokal – was ist für Einsteiger besser?', acceptedAnswer: { '@type': 'Answer', text: 'Cloud ist einfacher zu starten; lokal erfordert mehr Aufwand, bietet aber Datenschutz und Offline-Zuverlässigkeit. Wenn Datenschutz zählt, vermeidet ein Local-First-Start eine spätere Migration.' } },
-        { '@type': 'Question', name: 'Was ist der günstigste Weg, ein Smart Home zu starten?', acceptedAnswer: { '@type': 'Answer', text: 'Beginnen Sie mit einem Raum und ein paar günstigen lokal-fähigen Geräten plus einem Hub, dann schrittweise erweitern.' } },
-        { '@type': 'Question', name: 'Was ist Matter, und brauche ich es für ein Smart Home?', acceptedAnswer: { '@type': 'Answer', text: 'Matter ist ein gemeinsamer Konnektivitätsstandard von Amazon, Google, Apple, Samsung und weiteren Herstellern, der zertifizierten Geräten erlaubt, mit mehr als einem Ökosystem zu funktionieren. Er ist nicht zwingend nötig; Zigbee-, Z-Wave- und WLAN-Geräte funktionieren auch allein.' } },
-        { '@type': 'Question', name: 'Kann ich Geräte aus verschiedenen Smart-Home-Ökosystemen mischen?', acceptedAnswer: { '@type': 'Answer', text: 'Ja, mit Einschränkungen. Matter-zertifizierte Geräte können mehreren Ökosystemen beitreten. Geräte ohne Matter sind meist an die App des Herstellers oder einen Brücken-Hub wie Home Assistant gebunden.' } },
-        { '@type': 'Question', name: 'Funktioniert ein Smart Home noch, wenn das Internet ausfällt?', acceptedAnswer: { '@type': 'Answer', text: 'Lokal gesteuerte Geräte (Zigbee, Z-Wave, Thread oder ein lokaler Hub wie Home Assistant) führen Automatisierungen auch ohne Internet aus. Cloudgesteuerte Geräte verlieren Fernzugriff und Sprachsteuerung bei einem Ausfall.' } },
-      ],
     },
   },
 
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Smart Home Foundations',
+    designSkin: 'hub',
     heroImage: '/images/what-is-a-smart-home-overview-hero-es.webp',
     title: '¿Qué Es un Smart Home? Guía para Principiantes 2026',
     seoTitle: '¿Qué Es un Smart Home? Guía para Principiantes 2026',
@@ -602,7 +655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Un smart home son dispositivos conectados que controlas por app o voz. Guía 2026: categorías, hubs, la elección nube-vs-local y los grandes ecosistemas.',
     twitterDescription:
       '¿Qué es un smart home? Dispositivos conectados que automatizas y controlas por app o por voz. La guía para principiantes 2026 sobre categorías, hubs y nube vs local.',
-    readTime: '8 min de lectura',
+    readTime: '9 min de lectura',
     educationalLevel: 'Beginner',
     audience: 'Recién llegados que planifican su primer smart home',
     primaryTerm: 'smart home',
@@ -614,7 +667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'nube vs local smart home',
     ],
     leadAnswerBlock:
-      '**Un smart home es un conjunto de dispositivos conectados por internet o por hub —luces, termostatos, cerraduras, cámaras, sensores— que puedes monitorear, automatizar y controlar desde una app o por voz.** La mayor decisión en 2026 es nube frente a control local, porque determina tu privacidad y tu fiabilidad.',
+      '**Un smart home es un conjunto de dispositivos conectados por internet o por hub —luces, termostatos, cerraduras, cámaras, sensores— que puedes monitorear, automatizar y controlar desde una app o por voz.** Una decisión clave en 2026 es nube frente a control local, porque influye en tu privacidad y tu fiabilidad.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es un smart home?',
@@ -627,16 +680,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nube frente a control local es la decisión clave en 2026',
           'Grandes ecosistemas: Alexa, Google Home, Apple Home, Home Assistant',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Resumen', anchor: 'tldr' },
       { label: 'La idea central', anchor: 'core-idea' },
       { label: 'Las categorías de dispositivos', anchor: 'categories' },
+      { label: 'Cómo funciona', anchor: 'how-it-works' },
       { label: 'Los hubs y cómo hablan los dispositivos', anchor: 'hubs' },
       { label: 'Nube frente a local', anchor: 'cloud-vs-local' },
       { label: 'Los grandes ecosistemas', anchor: 'ecosystems' },
+      { label: 'Ventajas e inconvenientes', anchor: 'pros-cons' },
       { label: 'A dónde ir después', anchor: 'next' },
       { label: 'Preguntas frecuentes', anchor: 'faq' },
     ],
@@ -667,6 +722,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Monitorear:** ver el estado del dispositivo (si la puerta está cerrada, si hace calor) desde cualquier sitio.',
           '**Automatizar:** definir reglas ("enciende la luz del porche al atardecer") para que los dispositivos actúen sin ti.',
           '**Controlar:** usar una app o un asistente de voz para operar los dispositivos directamente.',
+        ],
+      },
+      howItWorks: {
+        id: 'how-it-works',
+        title: '¿Cómo funciona un smart home?',
+        content:
+          '**Un smart home funciona conectando dispositivos a un controlador que recibe un disparador y envía una orden.** Ese controlador puede ser la app en la nube de un fabricante, un asistente de voz o un hub en tu casa.',
+        items: [
+          '**Dispositivo:** un sensor informa de algo (movimiento, temperatura, puerta abierta) o un actuador hace algo (bombilla, enchufe, cerradura o termostato).',
+          '**Conexión:** los dispositivos se comunican por Wi-Fi, Zigbee, Z-Wave o Thread.',
+          '**Controlador:** una app, un altavoz o un hub sabe qué dispositivos tienes y les transmite las órdenes.',
+          '**Automatización:** una regla une un disparador con una acción, por ejemplo «si hay movimiento después del atardecer, enciende la luz del pasillo».',
         ],
       },
       categories: {
@@ -709,12 +776,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ecosystems',
         title: 'Los grandes ecosistemas',
         content:
-          '**Los cuatro grandes ecosistemas son Amazon Alexa, Google Home, Apple Home y Home Assistant: se diferencian sobre todo en privacidad y control local.** Home Assistant es el campeón local/privado; Alexa y Google son nube-primero.',
+          '**Los cuatro grandes ecosistemas son Amazon Alexa, Google Home, Apple Home y Home Assistant: se diferencian sobre todo en privacidad y control local.** Home Assistant está diseñado en torno al control local; Alexa y Google son nube-primero.',
         items: [
           '**Amazon Alexa:** amplia compatibilidad de dispositivos, nube-primero, guiado por voz.',
           '**Google Home:** amplia compatibilidad y voz potente, nube-primero.',
           '**Apple Home:** más orientado a la privacidad, con algo de control local mediante un home hub.',
-          '**Home Assistant:** de código abierto, local-primero, el más privado: comparado en [ecosistemas comparados](/es/smart-home/smart-home-ecosystems-compared).',
+          '**Home Assistant:** de código abierto, local-primero, con la privacidad como objetivo declarado: comparado en [ecosistemas comparados](/es/smart-home/smart-home-ecosystems-compared).',
+        ],
+      },
+      prosCons: {
+        id: 'pros-cons',
+        title: 'Ventajas e inconvenientes de un smart home',
+        content:
+          '**Un smart home aporta sobre todo comodidad y control remoto, a cambio de esfuerzo de instalación, coste y nuevas preguntas de privacidad y seguridad.** El resultado depende de los dispositivos que elijas y desde dónde se controlen.',
+        items: [
+          '**Ventaja, comodidad:** las rutinas resuelven tareas repetidas como encender luces o ajustar la temperatura.',
+          '**Ventaja, energía:** los horarios y la detección de presencia pueden reducir calefacción e iluminación innecesarias; el ahorro depende de tu casa y tus hábitos.',
+          '**Ventaja, avisos y accesibilidad:** recibes alertas de puertas abiertas o fugas de agua, y el control por voz puede ayudar a personas con movilidad reducida.',
+          '**Inconveniente, coste y esfuerzo:** los dispositivos, el hub y el tiempo de configuración suman.',
+          '**Inconveniente, compatibilidad:** no todos los dispositivos funcionan con todos los ecosistemas.',
+          '**Inconveniente, privacidad y dependencia:** los dispositivos en la nube envían datos a servidores del fabricante y pueden perder funciones si falta internet o el servicio.',
         ],
       },
       next: {
@@ -738,6 +819,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Qué es Matter y lo necesito para un smart home?', a: 'Matter es un estándar de conectividad compartido —respaldado por Amazon, Google, Apple, Samsung y otros fabricantes a través de la Connectivity Standards Alliance— que permite que los dispositivos certificados funcionen en más de un ecosistema en lugar de dejarte atado a una sola app. No necesitas Matter para montar un smart home; los dispositivos Zigbee, Z-Wave y Wi-Fi siguen funcionando bien por sí solos. Elegir dispositivos certificados con Matter cuando estén disponibles simplemente reduce el riesgo de quedar atrapado si cambias de ecosistema más adelante.' },
           { q: '¿Puedo mezclar dispositivos de distintos ecosistemas de smart home?', a: 'Sí, con límites. Los dispositivos certificados con Matter pueden unirse a más de un ecosistema —una cerradura Matter, por ejemplo, puede funcionar tanto con Apple Home como con Google Home—. Los dispositivos sin Matter suelen quedar atados a la app o el protocolo de su propio fabricante, así que mezclar marcas funciona mejor si primero revisas el soporte de Matter o eliges un hub, como Home Assistant, diseñado para unir varios protocolos.' },
           { q: '¿Un smart home sigue funcionando si se cae internet?', a: 'Depende de si el control es local o basado en la nube. Los dispositivos con control local —mediante Zigbee, Z-Wave, Thread o un hub local como Home Assistant— siguen ejecutando automatizaciones sin internet. Los dispositivos controlados por la nube pierden el acceso remoto y el control por voz durante un corte, aunque muchos conservan el funcionamiento manual básico (un interruptor de luz sigue funcionando aunque la app no lo haga).' },
+          { q: '¿Qué es un dispositivo de smart home?', a: 'Es un producto conectado a una red que puedes controlar a distancia o que actúa automáticamente. Ejemplos comunes son bombillas, enchufes, termostatos, cerraduras, cámaras, altavoces y sensores de movimiento o de apertura.' },
+          { q: '¿Qué es un sistema smart home?', a: 'Es el conjunto de dispositivos y el software que los coordina: una app, un asistente de voz o un hub con reglas de automatización. Los términos casa inteligente y domótica suelen describir la misma idea.' },
         ],
       },
       relatedReading: {
@@ -758,36 +841,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'Un smart home son dispositivos conectados que controlas por app o voz. Guía 2026: categorías, hubs, la elección nube-vs-local y los grandes ecosistemas.',
       url: 'https://www.promptquorum.com/es/smart-home/what-is-a-smart-home',
       inLanguage: 'es',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'Smart home' }, { '@type': 'Thing', name: 'Domótica' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'es',
-      mainEntity: [
-        { '@type': 'Question', name: '¿Necesito un hub para un smart home?', acceptedAnswer: { '@type': 'Answer', text: 'No siempre. Los dispositivos Wi-Fi y los ecosistemas en la nube funcionan sin uno, pero hace falta un hub para protocolos locales como Zigbee y Z-Wave y para ejecutar automatizaciones localmente.' } },
-        { '@type': 'Question', name: '¿Es seguro un smart home?', acceptedAnswer: { '@type': 'Answer', text: 'Puede serlo, según los dispositivos y la configuración. Los dispositivos en la nube exponen datos en servidores del fabricante; las configuraciones locales mantienen los datos en casa. Usa contraseñas fuertes, actualiza el firmware y prefiere dispositivos locales para cámaras.' } },
-        { '@type': 'Question', name: '¿Nube o local para principiantes?', acceptedAnswer: { '@type': 'Answer', text: 'La nube es más fácil de empezar; lo local requiere más esfuerzo pero ofrece privacidad y fiabilidad sin conexión. Si te importa la privacidad, empezar local-first evita una migración más difícil después.' } },
-        { '@type': 'Question', name: '¿Cuál es la forma más barata de empezar un smart home?', acceptedAnswer: { '@type': 'Answer', text: 'Empieza con una habitación y unos pocos dispositivos económicos con capacidad local más un hub, y amplía poco a poco.' } },
-        { '@type': 'Question', name: '¿Qué es Matter y lo necesito para un smart home?', acceptedAnswer: { '@type': 'Answer', text: 'Matter es un estándar de conectividad compartido, respaldado por Amazon, Google, Apple y Samsung, que permite que los dispositivos certificados funcionen en más de un ecosistema. No es obligatorio; los dispositivos Zigbee, Z-Wave y Wi-Fi funcionan bien por sí solos.' } },
-        { '@type': 'Question', name: '¿Puedo mezclar dispositivos de distintos ecosistemas de smart home?', acceptedAnswer: { '@type': 'Answer', text: 'Sí, con límites. Los dispositivos certificados con Matter pueden unirse a más de un ecosistema. Los dispositivos sin Matter suelen quedar atados a la app del fabricante o a un hub puente como Home Assistant.' } },
-        { '@type': 'Question', name: '¿Un smart home sigue funcionando si se cae internet?', acceptedAnswer: { '@type': 'Answer', text: 'Los dispositivos con control local (Zigbee, Z-Wave, Thread o un hub local como Home Assistant) siguen ejecutando automatizaciones sin internet. Los dispositivos controlados por la nube pierden el acceso remoto y el control por voz durante un corte.' } },
-      ],
     },
   },
 
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Smart Home Foundations',
+    designSkin: 'hub',
     heroImage: '/images/what-is-a-smart-home-overview-hero-ko.webp',
     title: '스마트홈이란? 카테고리부터 허브까지, 2026 입문자 가이드',
     seoTitle: '스마트홈이란? 카테고리·허브·클라우드 대 로컬까지 2026 완전 가이드',
@@ -797,7 +867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '스마트홈은 앱이나 음성으로 제어하는 연결된 기기입니다. 2026 입문자 가이드: 카테고리, 허브, 클라우드 대 로컬 선택, 주요 생태계.',
     twitterDescription:
       '스마트홈이란? 앱이나 음성으로 자동화하고 제어하는 연결된 기기입니다. 카테고리, 허브, 클라우드 대 로컬에 관한 2026 입문자 가이드.',
-    readTime: '8분 분량',
+    readTime: '9분 분량',
     educationalLevel: 'Beginner',
     audience: '첫 번째 스마트홈을 계획하는 입문자',
     primaryTerm: 'smart home',
@@ -809,7 +879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '클라우드 대 로컬 스마트홈',
     ],
     leadAnswerBlock:
-      '**스마트홈은 인터넷 또는 허브로 연결된 기기의 집합입니다. 조명, 온도 조절기, 잠금장치, 카메라, 센서를 앱이나 음성으로 모니터링·자동화·제어할 수 있습니다.** 2026년 가장 중요한 선택은 클라우드 대 로컬 제어이며 이는 개인정보와 신뢰성을 결정합니다.',
+      '**스마트홈은 인터넷 또는 허브로 연결된 기기의 집합입니다. 조명, 온도 조절기, 잠금장치, 카메라, 센서를 앱이나 음성으로 모니터링·자동화·제어할 수 있습니다.** 2026년의 핵심 선택 중 하나는 클라우드 대 로컬 제어이며, 이는 개인정보와 신뢰성에 영향을 줍니다.',
     quickAnswerTop: {
       ko: {
         question: '스마트홈이란 무엇입니까?',
@@ -822,16 +892,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '클라우드 대 로컬 제어가 2026년 핵심 선택입니다',
           '주요 생태계: Alexa, Google Home, Apple Home, Home Assistant',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: '요약', anchor: 'tldr' },
       { label: '핵심 개념', anchor: 'core-idea' },
       { label: '기기 카테고리', anchor: 'categories' },
+      { label: '작동 방식', anchor: 'how-it-works' },
       { label: '허브와 기기 통신 방식', anchor: 'hubs' },
       { label: '클라우드 대 로컬', anchor: 'cloud-vs-local' },
       { label: '주요 생태계', anchor: 'ecosystems' },
+      { label: '장점과 단점', anchor: 'pros-cons' },
       { label: '다음 단계', anchor: 'next' },
       { label: '자주 묻는 질문', anchor: 'faq' },
     ],
@@ -862,6 +934,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**모니터링:** 어디서든 기기 상태(문이 잠겼는지, 온도가 어떤지)를 확인합니다.',
           '**자동화:** 규칙을 설정합니다("일몰 시 현관 조명 켜기"). 기기가 알아서 작동합니다.',
           '**제어:** 앱이나 음성 어시스턴트를 사용하여 기기를 직접 조작합니다.',
+        ],
+      },
+      howItWorks: {
+        id: 'how-it-works',
+        title: '스마트홈은 어떻게 작동합니까?',
+        content:
+          '**스마트홈은 기기를 컨트롤러에 연결하고, 컨트롤러가 트리거를 받으면 명령을 보내는 방식으로 작동합니다.** 컨트롤러는 제조사의 클라우드 앱, 음성 비서 또는 집 안의 허브일 수 있습니다.',
+        items: [
+          '**기기:** 센서가 상황(움직임, 온도, 열린 문)을 알리고, 전구·플러그·잠금장치·온도 조절기가 동작합니다.',
+          '**연결:** 기기는 Wi-Fi, Zigbee, Z-Wave 또는 Thread로 통신합니다.',
+          '**컨트롤러:** 앱, 스피커 또는 허브가 보유한 기기를 파악하고 명령을 전달합니다.',
+          '**자동화:** 규칙이 트리거와 동작을 연결합니다. 예를 들어 "일몰 후 움직임이 감지되면 복도 조명을 켠다"와 같습니다.',
         ],
       },
       categories: {
@@ -904,12 +988,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ecosystems',
         title: '주요 생태계',
         content:
-          '**4대 주요 생태계는 Amazon Alexa, Google Home, Apple Home, Home Assistant입니다. 개인정보와 로컬 제어에서 가장 크게 차이가 납니다.** Home Assistant는 로컬/프라이빗의 챔피언이며, Alexa와 Google은 클라우드 우선입니다.',
+          '**4대 주요 생태계는 Amazon Alexa, Google Home, Apple Home, Home Assistant입니다. 개인정보와 로컬 제어에서 가장 크게 차이가 납니다.** Home Assistant는 로컬 제어를 중심으로 설계되었으며, Alexa와 Google은 클라우드 우선입니다.',
         items: [
           '**Amazon Alexa:** 넓은 기기 지원, 클라우드 우선, 음성 중심.',
           '**Google Home:** 넓은 지원과 강력한 음성, 클라우드 우선.',
           '**Apple Home:** 개인정보에 더 중점, 홈 허브를 통한 일부 로컬 제어.',
-          '**Home Assistant:** 오픈 소스, 로컬 우선, 가장 프라이빗 — [생태계 비교](/ko/smart-home/smart-home-ecosystems-compared)에서 비교됩니다.',
+          '**Home Assistant:** 오픈 소스, 로컬 우선이며 개인정보 보호를 목표로 내세웁니다 — [생태계 비교](/ko/smart-home/smart-home-ecosystems-compared)에서 비교됩니다.',
+        ],
+      },
+      prosCons: {
+        id: 'pros-cons',
+        title: '스마트홈의 장점과 단점',
+        content:
+          '**스마트홈은 주로 편리함과 원격 제어를 제공하지만, 설정 노력과 비용, 개인정보 및 보안 문제가 따릅니다.** 어느 쪽이 더 큰지는 선택한 기기와 제어 위치에 따라 달라집니다.',
+        items: [
+          '**장점(편리함):** 조명 켜기나 온도 조절 같은 반복 작업을 루틴이 처리합니다.',
+          '**장점(에너지):** 일정과 재실 감지로 불필요한 난방과 조명을 줄일 수 있으며, 절감 정도는 주거 환경과 습관에 따라 다릅니다.',
+          '**장점(알림과 접근성):** 열린 문이나 누수를 알려 주고, 음성 제어는 거동이 불편한 사람에게 도움이 됩니다.',
+          '**단점(비용과 노력):** 기기, 허브, 설정 시간이 쌓입니다.',
+          '**단점(호환성):** 모든 기기가 모든 생태계에서 작동하는 것은 아닙니다.',
+          '**단점(개인정보와 의존성):** 클라우드 기기는 제조사 서버로 데이터를 보내며, 인터넷이나 서비스를 쓸 수 없으면 기능을 잃을 수 있습니다.',
         ],
       },
       next: {
@@ -933,6 +1031,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Matter란 무엇이며, 스마트홈에 꼭 필요합니까?', a: 'Matter는 Amazon, Google, Apple, Samsung 등 여러 제조사가 Connectivity Standards Alliance를 통해 지원하는 공통 연결 표준으로, 인증된 기기가 하나의 앱에 묶이지 않고 여러 생태계에서 작동하도록 합니다. 스마트홈을 구축하는 데 Matter가 반드시 필요한 것은 아닙니다. Zigbee, Z-Wave, Wi-Fi 기기는 단독으로도 잘 작동합니다. 가능하다면 Matter 인증 기기를 선택하면 나중에 생태계를 바꿀 때 발이 묶일 위험을 줄일 수 있습니다.' },
           { q: '서로 다른 스마트홈 생태계의 기기를 혼합해서 사용할 수 있습니까?', a: '어느 정도는 가능합니다. Matter 인증 기기는 여러 생태계에 동시에 연결될 수 있습니다. 예를 들어 Matter 인증 잠금장치는 Apple Home과 Google Home 모두에서 작동합니다. Matter를 지원하지 않는 기기는 대개 자사 앱이나 프로토콜에 묶여 있으므로, 먼저 Matter 지원 여부를 확인하거나 Home Assistant처럼 여러 프로토콜을 연결하도록 설계된 허브를 선택하는 것이 브랜드를 혼합하는 데 가장 효과적입니다.' },
           { q: '인터넷이 끊겨도 스마트홈이 계속 작동합니까?', a: '제어 방식이 로컬인지 클라우드 기반인지에 따라 다릅니다. Zigbee, Z-Wave, Thread, 또는 Home Assistant 같은 로컬 허브로 로컬 제어되는 기기는 인터넷 없이도 자동화를 계속 실행합니다. 클라우드로 제어되는 기기는 장애 발생 시 원격 접속과 음성 제어를 잃지만, 많은 기기가 기본적인 수동 조작은 유지합니다(앱이 작동하지 않아도 조명 스위치는 작동합니다).' },
+          { q: '스마트홈 기기란 무엇입니까?', a: '네트워크에 연결되어 원격으로 제어하거나 자동으로 동작하는 제품입니다. 스마트 전구, 플러그, 온도 조절기, 잠금장치, 카메라, 스피커, 움직임 센서와 문 열림 센서가 대표적입니다.' },
+          { q: '스마트홈 시스템이란 무엇입니까?', a: '기기와 이를 조율하는 소프트웨어(앱, 음성 비서, 자동화 규칙을 갖춘 허브)를 함께 이르는 말입니다. 스마트 하우스와 홈 오토메이션도 대체로 같은 개념입니다.' },
         ],
       },
       relatedReading: {
@@ -953,36 +1053,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: '스마트홈은 앱이나 음성으로 제어하는 연결된 기기입니다. 2026 입문자 가이드: 카테고리, 허브, 클라우드 대 로컬 선택, 주요 생태계.',
       url: 'https://www.promptquorum.com/ko/smart-home/what-is-a-smart-home',
       inLanguage: 'ko',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: '스마트홈' }, { '@type': 'Thing', name: '홈 자동화' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'ko',
-      mainEntity: [
-        { '@type': 'Question', name: '스마트홈에 허브가 필요합니까?', acceptedAnswer: { '@type': 'Answer', text: '항상 필요한 것은 아닙니다. Wi-Fi와 클라우드 생태계는 허브 없이 작동할 수 있지만 Zigbee, Z-Wave 같은 로컬 프로토콜과 로컬 자동화에는 허브가 필요합니다.' } },
-        { '@type': 'Question', name: '스마트홈은 안전합니까?', acceptedAnswer: { '@type': 'Answer', text: '기기와 설정에 따라 안전할 수 있습니다. 클라우드 기기는 데이터를 제조사 서버에 노출하고 로컬 설정은 집 안에 유지합니다. 강력한 비밀번호를 사용하고 펌웨어를 업데이트하며 카메라에는 로컬 가능 기기를 사용하십시오.' } },
-        { '@type': 'Question', name: '입문자에게는 클라우드와 로컬 중 어느 것이 좋습니까?', acceptedAnswer: { '@type': 'Answer', text: '클라우드가 시작하기 쉽고, 로컬은 더 많은 노력이 필요하지만 개인정보와 오프라인 신뢰성을 제공합니다. 개인정보가 중요하면 로컬 우선으로 시작하십시오.' } },
-        { '@type': 'Question', name: '스마트홈을 시작하는 가장 저렴한 방법은 무엇입니까?', acceptedAnswer: { '@type': 'Answer', text: '방 하나와 몇 가지 저렴한 로컬 가능 기기 그리고 허브로 시작한 후 점진적으로 확장하십시오.' } },
-        { '@type': 'Question', name: 'Matter란 무엇이며, 스마트홈에 꼭 필요합니까?', acceptedAnswer: { '@type': 'Answer', text: 'Matter는 Amazon, Google, Apple, Samsung이 지원하는 공통 연결 표준으로, 인증된 기기가 여러 생태계에서 작동하도록 합니다. 필수는 아니며 Zigbee, Z-Wave, Wi-Fi 기기도 단독으로 잘 작동합니다.' } },
-        { '@type': 'Question', name: '서로 다른 스마트홈 생태계의 기기를 혼합해서 사용할 수 있습니까?', acceptedAnswer: { '@type': 'Answer', text: '어느 정도는 가능합니다. Matter 인증 기기는 여러 생태계에 연결될 수 있습니다. 미지원 기기는 대개 제조사 앱이나 Home Assistant 같은 브리지 허브에 묶입니다.' } },
-        { '@type': 'Question', name: '인터넷이 끊겨도 스마트홈이 계속 작동합니까?', acceptedAnswer: { '@type': 'Answer', text: 'Zigbee, Z-Wave, Thread, 또는 Home Assistant 같은 로컬 허브로 제어되는 기기는 인터넷 없이도 자동화를 계속 실행합니다. 클라우드 제어 기기는 장애 시 원격 접속과 음성 제어를 잃습니다.' } },
-      ],
     },
   },
 
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Smart Home Foundations',
+    designSkin: 'hub',
     heroImage: '/images/what-is-a-smart-home-overview-hero-fr.webp',
     title: 'Qu\'est-ce qu\'une Maison Connectée ? Guide Débutant 2026',
     seoTitle: 'Qu\'est-ce qu\'une Maison Connectée ? Guide Débutant 2026',
@@ -992,7 +1079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Une maison connectée, ce sont des appareils reliés commandés par app ou à la voix. Guide 2026 : catégories, hubs, cloud contre local et écosystèmes.',
     twitterDescription:
       'Qu\'est-ce qu\'une maison connectée ? Des appareils reliés que vous automatisez et commandez par application ou à la voix. Le guide débutant 2026 : catégories, hubs, cloud vs local.',
-    readTime: '8 min de lecture',
+    readTime: '9 min de lecture',
     educationalLevel: 'Beginner',
     audience: 'Novices préparant leur première maison connectée',
     primaryTerm: 'smart home',
@@ -1004,7 +1091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'cloud contre local maison connectée',
     ],
     leadAnswerBlock:
-      '**Une maison connectée est un ensemble d\'appareils reliés par internet ou par hub — lumières, thermostats, serrures, caméras, capteurs — que vous pouvez surveiller, automatiser et commander depuis une application ou à la voix.** Le plus grand choix en 2026 est cloud contre contrôle local, car il détermine votre confidentialité et votre fiabilité.',
+      '**Une maison connectée est un ensemble d\'appareils reliés par internet ou par hub — lumières, thermostats, serrures, caméras, capteurs — que vous pouvez surveiller, automatiser et commander depuis une application ou à la voix.** Un choix clé en 2026 est cloud contre contrôle local, car il influence votre confidentialité et votre fiabilité.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce qu\'une maison connectée ?',
@@ -1017,16 +1104,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cloud contre contrôle local est le choix clé en 2026',
           'Grands écosystèmes : Alexa, Google Home, Apple Home, Home Assistant',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'En bref', anchor: 'tldr' },
       { label: 'L\'idée de base', anchor: 'core-idea' },
       { label: 'Les catégories d\'appareils', anchor: 'categories' },
+      { label: 'Fonctionnement', anchor: 'how-it-works' },
       { label: 'Les hubs et comment les appareils dialoguent', anchor: 'hubs' },
       { label: 'Cloud contre local', anchor: 'cloud-vs-local' },
       { label: 'Les grands écosystèmes', anchor: 'ecosystems' },
+      { label: 'Avantages et limites', anchor: 'pros-cons' },
       { label: 'Où aller ensuite', anchor: 'next' },
       { label: 'FAQ', anchor: 'faq' },
     ],
@@ -1057,6 +1146,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Surveiller :** voir l\'état d\'un appareil (la porte est-elle verrouillée, fait-il chaud) de n\'importe où.',
           '**Automatiser :** définir des règles (« allume la lumière du porche au coucher du soleil ») pour que les appareils agissent sans vous.',
           '**Commander :** utiliser une application ou un assistant vocal pour piloter les appareils directement.',
+        ],
+      },
+      howItWorks: {
+        id: 'how-it-works',
+        title: 'Comment fonctionne une maison connectée ?',
+        content:
+          '**Une maison connectée relie des appareils à un contrôleur qui reçoit un déclencheur et envoie une commande.** Ce contrôleur peut être une application du fabricant dans le cloud, un assistant vocal ou un hub chez vous.',
+        items: [
+          '**Appareil :** un capteur signale un événement (mouvement, température, porte ouverte) ou un actionneur agit (ampoule, prise, serrure, thermostat).',
+          '**Connexion :** les appareils communiquent en Wi-Fi, Zigbee, Z-Wave ou Thread.',
+          '**Contrôleur :** une application, une enceinte ou un hub connaît vos appareils et leur transmet les commandes.',
+          '**Automatisation :** une règle associe un déclencheur à une action, par exemple « en cas de mouvement après le coucher du soleil, allumer le couloir ».',
         ],
       },
       categories: {
@@ -1099,12 +1200,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ecosystems',
         title: 'Les grands écosystèmes',
         content:
-          '**Les quatre grands écosystèmes sont Amazon Alexa, Google Home, Apple Home et Home Assistant — ils diffèrent surtout par la confidentialité et le contrôle local.** Home Assistant est le champion local/privé ; Alexa et Google sont cloud d\'abord.',
+          '**Les quatre grands écosystèmes sont Amazon Alexa, Google Home, Apple Home et Home Assistant — ils diffèrent surtout par la confidentialité et le contrôle local.** Home Assistant est conçu autour du contrôle local ; Alexa et Google sont cloud d\'abord.',
         items: [
           '**Amazon Alexa :** large prise en charge des appareils, cloud d\'abord, piloté par la voix.',
           '**Google Home :** large prise en charge et voix puissante, cloud d\'abord.',
           '**Apple Home :** plus axé sur la confidentialité, avec un peu de contrôle local via un home hub.',
-          '**Home Assistant :** open source, local d\'abord, le plus privé — comparé dans [écosystèmes comparés](/fr/smart-home/smart-home-ecosystems-compared).',
+          '**Home Assistant :** open source et local d\'abord, la confidentialité étant un objectif affiché — comparé dans [écosystèmes comparés](/fr/smart-home/smart-home-ecosystems-compared).',
+        ],
+      },
+      prosCons: {
+        id: 'pros-cons',
+        title: 'Avantages et limites d\'une maison connectée',
+        content:
+          '**Une maison connectée apporte surtout du confort et le contrôle à distance, en échange d\'un effort d\'installation, d\'un coût et de nouvelles questions de confidentialité et de sécurité.** Le bilan dépend des appareils choisis et de l\'endroit d\'où ils sont pilotés.',
+        items: [
+          '**Avantage, confort :** des routines gèrent les tâches répétitives comme l\'éclairage ou la température.',
+          '**Avantage, énergie :** la programmation et la détection de présence peuvent limiter le chauffage et l\'éclairage inutiles ; le gain dépend du logement et des habitudes.',
+          '**Avantage, vigilance et accessibilité :** vous recevez des alertes de porte ouverte ou de fuite d\'eau, et la commande vocale peut aider les personnes à mobilité réduite.',
+          '**Limite, coût et effort :** les appareils, le hub et le temps de configuration s\'additionnent.',
+          '**Limite, compatibilité :** tous les appareils ne fonctionnent pas avec tous les écosystèmes.',
+          '**Limite, confidentialité et dépendance :** les appareils cloud envoient des données aux serveurs du fabricant et peuvent perdre des fonctions si internet ou le service est indisponible.',
         ],
       },
       next: {
@@ -1128,6 +1243,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Qu\'est-ce que Matter, et en ai-je besoin pour une maison connectée ?', a: 'Matter est une norme de connectivité commune — soutenue par Amazon, Google, Apple, Samsung et d\'autres fabricants via la Connectivity Standards Alliance — qui permet aux appareils certifiés de fonctionner avec plusieurs écosystèmes au lieu de vous enfermer dans une seule application. Matter n\'est pas indispensable : les appareils Zigbee, Z-Wave et Wi-Fi fonctionnent très bien seuls. Choisir des appareils certifiés Matter quand c\'est possible réduit simplement le risque d\'être bloqué si vous changez d\'écosystème plus tard.' },
           { q: 'Puis-je mélanger des appareils de différents écosystèmes de maison connectée ?', a: 'Oui, dans une certaine mesure. Les appareils certifiés Matter peuvent rejoindre plusieurs écosystèmes — une serrure Matter, par exemple, fonctionne avec Apple Home et Google Home. Les appareils sans Matter restent liés à l\'application ou au protocole de leur fabricant. Mélanger les marques fonctionne donc mieux si vous vérifiez d\'abord la compatibilité Matter ou choisissez un hub, comme Home Assistant, conçu pour relier plusieurs protocoles.' },
           { q: 'Une maison connectée fonctionne-t-elle encore sans internet ?', a: 'Cela dépend si le contrôle est local ou basé sur le cloud. Les appareils en contrôle local — via Zigbee, Z-Wave, Thread ou un hub local comme Home Assistant — continuent d\'exécuter les automatisations sans internet. Les appareils contrôlés par le cloud perdent l\'accès à distance et la commande vocale lors d\'une coupure, mais beaucoup conservent un fonctionnement manuel de base (un interrupteur fonctionne encore, même si l\'application non).' },
+          { q: 'Qu\'est-ce qu\'un appareil de maison connectée ?', a: 'C\'est un produit relié à un réseau, que vous pouvez commander à distance ou qui agit automatiquement. Exemples courants : ampoules, prises, thermostats, serrures, caméras, enceintes et capteurs de mouvement ou d\'ouverture.' },
+          { q: 'Qu\'est-ce qu\'un système de maison connectée ?', a: 'C\'est l\'ensemble des appareils et du logiciel qui les coordonne : application, assistant vocal ou hub avec des règles d\'automatisation. Les expressions smart home et domotique désignent généralement la même idée.' },
         ],
       },
       relatedReading: {
@@ -1148,36 +1265,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'Une maison connectée, ce sont des appareils reliés commandés par app ou à la voix. Guide 2026 : catégories, hubs, cloud contre local et écosystèmes.',
       url: 'https://www.promptquorum.com/fr/smart-home/what-is-a-smart-home',
       inLanguage: 'fr',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'Maison connectée' }, { '@type': 'Thing', name: 'Domotique' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'fr',
-      mainEntity: [
-        { '@type': 'Question', name: 'Ai-je besoin d\'un hub pour une maison connectée ?', acceptedAnswer: { '@type': 'Answer', text: 'Pas toujours. Les appareils Wi-Fi et les écosystèmes cloud fonctionnent sans, mais un hub est nécessaire pour les protocoles locaux comme Zigbee et Z-Wave et pour exécuter les automatisations localement.' } },
-        { '@type': 'Question', name: 'Une maison connectée est-elle sûre ?', acceptedAnswer: { '@type': 'Answer', text: 'Elle peut l\'être, selon les appareils et la configuration. Les appareils cloud exposent des données sur les serveurs du fabricant ; les configurations locales gardent les données à la maison. Utilisez des mots de passe forts, mettez à jour le firmware et privilégiez les appareils locaux pour les caméras.' } },
-        { '@type': 'Question', name: 'Cloud ou local pour les débutants ?', acceptedAnswer: { '@type': 'Answer', text: 'Le cloud est plus facile à démarrer ; le local demande plus d\'effort mais offre confidentialité et fiabilité hors ligne. Si la confidentialité compte, démarrer en local-first évite une migration plus difficile.' } },
-        { '@type': 'Question', name: 'Quelle est la façon la moins chère de démarrer une maison connectée ?', acceptedAnswer: { '@type': 'Answer', text: 'Commencez par une pièce et quelques appareils à capacité locale peu coûteux plus un hub, puis étendez progressivement.' } },
-        { '@type': 'Question', name: 'Qu\'est-ce que Matter, et en ai-je besoin pour une maison connectée ?', acceptedAnswer: { '@type': 'Answer', text: 'Matter est une norme de connectivité commune soutenue par Amazon, Google, Apple et Samsung, qui permet aux appareils certifiés de fonctionner avec plusieurs écosystèmes. Elle n\'est pas indispensable ; les appareils Zigbee, Z-Wave et Wi-Fi fonctionnent bien seuls.' } },
-        { '@type': 'Question', name: 'Puis-je mélanger des appareils de différents écosystèmes de maison connectée ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui, dans une certaine mesure. Les appareils certifiés Matter peuvent rejoindre plusieurs écosystèmes. Les appareils sans Matter restent liés à l\'application du fabricant ou à un hub pont comme Home Assistant.' } },
-        { '@type': 'Question', name: 'Une maison connectée fonctionne-t-elle encore sans internet ?', acceptedAnswer: { '@type': 'Answer', text: 'Les appareils en contrôle local (Zigbee, Z-Wave, Thread ou un hub local comme Home Assistant) continuent d\'exécuter les automatisations sans internet. Les appareils cloud perdent l\'accès à distance et la commande vocale lors d\'une coupure.' } },
-      ],
     },
   },
 
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Smart Home Foundations',
+    designSkin: 'hub',
     heroImage: '/images/what-is-a-smart-home-overview-hero-ja.webp',
     title: 'スマートホームとは？2026年版 初心者ガイド',
     seoTitle: 'スマートホームとは？アプリ・音声制御から始める2026年版初心者ガイド',
@@ -1187,7 +1291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'スマートホームとはアプリや音声で操作できる接続機器の集まりです。2026年版ガイドでは照明から防犯まで5カテゴリー、ハブの仕組み、クラウド対ローカル制御の違い、主要4エコシステムをわかりやすく解説します。',
     twitterDescription:
       'スマートホームとは？アプリや音声で自動化・制御する接続機器。2026年版初心者ガイドでカテゴリー、ハブ、クラウド対ローカルを解説。',
-    readTime: '8分で読める',
+    readTime: '9分で読める',
     educationalLevel: 'Beginner',
     audience: '初めてのスマートホームを計画する初心者',
     primaryTerm: 'smart home',
@@ -1199,7 +1303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'クラウド対ローカル スマートホーム',
     ],
     leadAnswerBlock:
-      '**スマートホームとは、インターネットまたはハブで接続された機器——照明、サーモスタット、ロック、カメラ、センサー——の集まりで、アプリや音声で監視・自動化・制御できます。** 2026年の最大の選択はクラウド対ローカル制御です。これがプライバシーと信頼性を左右します。',
+      '**スマートホームとは、インターネットまたはハブで接続された機器——照明、サーモスタット、ロック、カメラ、センサー——の集まりで、アプリや音声で監視・自動化・制御できます。** 2026年の重要な選択の一つがクラウド対ローカル制御です。これはプライバシーと信頼性に影響します。',
     quickAnswerTop: {
       ja: {
         question: 'スマートホームとは何ですか？',
@@ -1212,16 +1316,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'クラウド対ローカル制御が2026年の鍵となる選択',
           '主要エコシステム：Alexa、Google Home、Apple Home、Home Assistant',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: '要点まとめ', anchor: 'tldr' },
       { label: '基本の考え方', anchor: 'core-idea' },
       { label: '機器のカテゴリー', anchor: 'categories' },
+      { label: '仕組み', anchor: 'how-it-works' },
       { label: 'ハブと機器の通信', anchor: 'hubs' },
       { label: 'クラウド対ローカル', anchor: 'cloud-vs-local' },
       { label: '主要なエコシステム', anchor: 'ecosystems' },
+      { label: 'メリットとデメリット', anchor: 'pros-cons' },
       { label: '次の一歩', anchor: 'next' },
       { label: 'よくある質問', anchor: 'faq' },
     ],
@@ -1252,6 +1358,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**監視：** 機器の状態（ドアは施錠されているか、暖かいか）をどこからでも確認する。',
           '**自動化：** ルールを設定し（「日没にポーチの照明をつける」）、機器をあなたなしで動かす。',
           '**制御：** アプリや音声アシスタントで機器を直接操作する。',
+        ],
+      },
+      howItWorks: {
+        id: 'how-it-works',
+        title: 'スマートホームはどのように動くのですか？',
+        content:
+          '**スマートホームは、機器をコントローラーにつなぎ、きっかけに応じて命令を送ることで動きます。** コントローラーは、メーカーのクラウドアプリ、音声アシスタント、または自宅のハブです。',
+        items: [
+          '**機器：** センサーが状況（動き、温度、ドアの開閉）を知らせ、電球・プラグ・ロック・サーモスタットなどが動作します。',
+          '**接続：** 機器は Wi-Fi、Zigbee、Z-Wave、Thread で通信します。',
+          '**コントローラー：** アプリ、スピーカー、ハブが機器を把握し、命令を伝えます。',
+          '**自動化：** ルールがきっかけと動作を結びます。例：「日没後に動きを検知したら廊下の照明をつける」。',
         ],
       },
       categories: {
@@ -1294,12 +1412,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ecosystems',
         title: '主要なエコシステム',
         content:
-          '**主要4エコシステムは Amazon Alexa、Google Home、Apple Home、Home Assistant で、最も大きく異なるのはプライバシーとローカル制御です。** Home Assistant はローカル/私的の王者；Alexa と Google はクラウド優先です。',
+          '**主要4エコシステムは Amazon Alexa、Google Home、Apple Home、Home Assistant で、最も大きく異なるのはプライバシーとローカル制御です。** Home Assistant はローカル制御を中心に設計され、Alexa と Google はクラウド優先です。',
         items: [
           '**Amazon Alexa：** 最も広い機器対応、クラウド優先、音声主導。',
           '**Google Home：** 広い対応と強力な音声、クラウド優先。',
           '**Apple Home：** よりプライバシー重視で、ホームハブ経由のローカル制御もあり。',
-          '**Home Assistant：** オープンソース、ローカル優先、最も私的——[エコシステム比較](/ja/smart-home/smart-home-ecosystems-compared)で比較。',
+          '**Home Assistant：** オープンソース、ローカル優先で、プライバシー重視を掲げています——[エコシステム比較](/ja/smart-home/smart-home-ecosystems-compared)で比較。',
+        ],
+      },
+      prosCons: {
+        id: 'pros-cons',
+        title: 'スマートホームのメリットとデメリット',
+        content:
+          '**スマートホームは主に利便性と遠隔操作をもたらす一方、設定の手間、費用、プライバシーとセキュリティの課題が伴います。** どちらが勝るかは、選ぶ機器と制御する場所によって変わります。',
+        items: [
+          '**メリット（利便性）：** 照明の操作や温度調整などの繰り返し作業を自動化できます。',
+          '**メリット（省エネ）：** スケジュールや在室検知で無駄な暖房や照明を減らせる場合があります。効果は住まいと生活習慣によります。',
+          '**メリット（見守りとアクセシビリティ）：** ドアの開けっ放しや水漏れを通知でき、音声操作は移動が難しい人の助けになります。',
+          '**デメリット（費用と手間）：** 機器、ハブ、設定時間の負担が積み重なります。',
+          '**デメリット（互換性）：** すべての機器がすべてのエコシステムで使えるわけではありません。',
+          '**デメリット（プライバシーと依存）：** クラウド機器はメーカーのサーバーにデータを送り、ネットやサービスが使えないと機能を失うことがあります。',
         ],
       },
       next: {
@@ -1323,6 +1455,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Matterとは何ですか？スマートホームに必要ですか？', a: 'Matterは、Amazon、Google、Apple、Samsungなどのメーカーが Connectivity Standards Alliance を通じて支持する共通の接続規格で、対応機器を1つのアプリに縛られず複数のエコシステムで使えるようにします。スマートホームを作るのにMatterは必須ではありません。Zigbee、Z-Wave、Wi-Fi機器は単独でも問題なく動作します。可能であればMatter対応機器を選ぶと、後でエコシステムを変える際に行き詰まるリスクを減らせます。' },
           { q: '異なるスマートホームエコシステムの機器を混在させられますか？', a: 'ある程度は可能です。Matter対応機器は複数のエコシステムに参加できます。たとえばMatter対応スマートロックはApple HomeとGoogle Homeの両方で動作します。Matter非対応機器は通常、自社のアプリやプロトコルに縛られます。そのため、まずMatter対応かどうかを確認するか、Home Assistantのような複数プロトコルを橋渡しするハブを選ぶと、ブランドの混在がうまくいきます。' },
           { q: 'インターネットが止まってもスマートホームは動きますか？', a: '制御がローカルかクラウドかによります。Zigbee、Z-Wave、Thread、またはHome Assistantのようなローカルハブでローカル制御される機器は、インターネットなしでも自動化を実行し続けます。クラウド制御の機器は障害時にリモートアクセスと音声制御を失いますが、多くは基本的な手動操作を維持します（アプリが使えなくても照明のスイッチは動きます）。' },
+          { q: 'スマートホーム機器とは何ですか？', a: 'ネットワークにつながり、遠隔操作や自動動作ができる製品です。代表例は、スマート電球、プラグ、サーモスタット、ロック、カメラ、スピーカー、人感センサーや開閉センサーです。' },
+          { q: 'スマートホームシステムとは何ですか？', a: '機器と、それらをまとめるソフトウェア（アプリ、音声アシスタント、自動化ルールを持つハブ）の全体を指します。「スマートハウス」や「ホームオートメーション」もおおむね同じ考え方です。' },
         ],
       },
       relatedReading: {
@@ -1343,36 +1477,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'スマートホームとはアプリや音声で操作できる接続機器の集まりです。2026年版ガイドでは照明から防犯まで5カテゴリー、ハブの仕組み、クラウド対ローカル制御の違い、主要4エコシステムをわかりやすく解説します。',
       url: 'https://www.promptquorum.com/ja/smart-home/what-is-a-smart-home',
       inLanguage: 'ja',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'スマートホーム' }, { '@type': 'Thing', name: 'ホームオートメーション' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'ja',
-      mainEntity: [
-        { '@type': 'Question', name: 'スマートホームにハブは必要ですか？', acceptedAnswer: { '@type': 'Answer', text: '常にではありません。Wi-Fi 機器やクラウドエコシステムは専用ハブなしで動きますが、Zigbee や Z-Wave のローカルプロトコルやローカル自動化にはハブが必要です。' } },
-        { '@type': 'Question', name: 'スマートホームは安全ですか？', acceptedAnswer: { '@type': 'Answer', text: '安全にできますが、機器と設定次第です。クラウド機器はメーカーのサーバーにデータをさらし、ローカル構成はデータを家に保ちます。強いパスワードとファームウェア更新、カメラはローカル対応機器を優先してください。' } },
-        { '@type': 'Question', name: '初心者はクラウドとローカルのどちらが良いですか？', acceptedAnswer: { '@type': 'Answer', text: 'クラウドは始めやすく、ローカルは手間が増えますがプライバシーとオフラインの信頼性をもたらします。プライバシーが重要ならローカルファーストで始めると後の移行を避けられます。' } },
-        { '@type': 'Question', name: 'スマートホームを最も安く始める方法は？', acceptedAnswer: { '@type': 'Answer', text: '一部屋と安価なローカル対応機器にハブを加えて始め、少しずつ拡張しましょう。' } },
-        { '@type': 'Question', name: 'Matterとは何ですか？スマートホームに必要ですか？', acceptedAnswer: { '@type': 'Answer', text: 'MatterはAmazon、Google、Apple、Samsungなどが支持する共通の接続規格で、対応機器を複数のエコシステムで使えるようにします。必須ではなく、Zigbee、Z-Wave、Wi-Fi機器も単独で問題なく動作します。' } },
-        { '@type': 'Question', name: '異なるスマートホームエコシステムの機器を混在させられますか？', acceptedAnswer: { '@type': 'Answer', text: 'ある程度は可能です。Matter対応機器は複数のエコシステムに参加できます。非対応機器はメーカー独自のアプリや、Home Assistantのような橋渡し用ハブに縛られます。' } },
-        { '@type': 'Question', name: 'インターネットが止まってもスマートホームは動きますか？', acceptedAnswer: { '@type': 'Answer', text: 'Zigbee、Z-Wave、Thread、Home Assistantのようなローカルハブで制御される機器は、インターネットなしでも自動化を実行し続けます。クラウド制御の機器は障害時にリモートアクセスと音声制御を失います。' } },
-      ],
     },
   },
 
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Smart Home Foundations',
+    designSkin: 'hub',
     heroImage: '/images/what-is-a-smart-home-overview-hero-pt.webp',
     title: 'O Que É uma Casa Inteligente? Guia para Iniciantes 2026',
     seoTitle: 'O Que É uma Casa Inteligente? Guia Iniciantes 2026',
@@ -1382,7 +1503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Uma casa inteligente são dispositivos conectados que você controla por aplicativo ou voz. Guia 2026: categorias, hubs, a decisão nuvem-vs-local e ecossistemas.',
     twitterDescription:
       'O que é uma casa inteligente? Dispositivos conectados que você automatiza e controla por aplicativo ou voz. O guia para iniciantes 2026: categorias, hubs e nuvem vs local.',
-    readTime: '8 min de leitura',
+    readTime: '9 min de leitura',
     educationalLevel: 'Beginner',
     audience: 'Iniciantes planejando sua primeira casa inteligente',
     primaryTerm: 'smart home',
@@ -1394,7 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'nuvem vs local casa inteligente',
     ],
     leadAnswerBlock:
-      '**Uma casa inteligente é um conjunto de dispositivos conectados por internet ou hub — luzes, termostatos, fechaduras, câmeras, sensores — que você pode monitorar, automatizar e controlar por aplicativo ou voz.** A maior decisão em 2026 é nuvem versus controle local, porque ela determina sua privacidade e sua confiabilidade.',
+      '**Uma casa inteligente é um conjunto de dispositivos conectados por internet ou hub — luzes, termostatos, fechaduras, câmeras, sensores — que você pode monitorar, automatizar e controlar por aplicativo ou voz.** Uma decisão central em 2026 é nuvem versus controle local, porque ela influencia sua privacidade e sua confiabilidade.',
     quickAnswerTop: {
       pt: {
         question: 'O que é uma casa inteligente?',
@@ -1407,16 +1528,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nuvem versus controle local é a decisão-chave em 2026',
           'Grandes ecossistemas: Alexa, Google Home, Apple Home, Home Assistant',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Resumo', anchor: 'tldr' },
       { label: 'A ideia central', anchor: 'core-idea' },
       { label: 'As categorias de dispositivos', anchor: 'categories' },
+      { label: 'Como funciona', anchor: 'how-it-works' },
       { label: 'Os hubs e como os dispositivos se comunicam', anchor: 'hubs' },
       { label: 'Nuvem versus local', anchor: 'cloud-vs-local' },
       { label: 'Os grandes ecossistemas', anchor: 'ecosystems' },
+      { label: 'Vantagens e desvantagens', anchor: 'pros-cons' },
       { label: 'Para onde ir depois', anchor: 'next' },
       { label: 'Perguntas frequentes', anchor: 'faq' },
     ],
@@ -1447,6 +1570,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Monitorar:** ver o estado do dispositivo (a porta está trancada, está quente) de qualquer lugar.',
           '**Automatizar:** definir regras ("acenda a luz da varanda ao pôr do sol") para que os dispositivos ajam sem você.',
           '**Controlar:** usar um aplicativo ou um assistente de voz para operar os dispositivos diretamente.',
+        ],
+      },
+      howItWorks: {
+        id: 'how-it-works',
+        title: 'Como funciona uma casa inteligente?',
+        content:
+          '**Uma casa inteligente funciona ligando dispositivos a um controlador que recebe um gatilho e envia um comando.** Esse controlador pode ser o app em nuvem de um fabricante, um assistente de voz ou um hub na sua casa.',
+        items: [
+          '**Dispositivo:** um sensor informa algo (movimento, temperatura, porta aberta) ou um atuador faz algo (lâmpada, tomada, fechadura ou termostato).',
+          '**Conexão:** os dispositivos se comunicam por Wi-Fi, Zigbee, Z-Wave ou Thread.',
+          '**Controlador:** um app, uma caixa de som ou um hub sabe quais dispositivos você tem e repassa os comandos.',
+          '**Automação:** uma regra une um gatilho a uma ação, por exemplo "se houver movimento depois do pôr do sol, acenda a luz do corredor".',
         ],
       },
       categories: {
@@ -1489,12 +1624,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ecosystems',
         title: 'Os grandes ecossistemas',
         content:
-          '**Os quatro grandes ecossistemas são Amazon Alexa, Google Home, Apple Home e Home Assistant — eles diferem mais em privacidade e controle local.** O Home Assistant é o campeão local/privado; Alexa e Google são nuvem em primeiro lugar.',
+          '**Os quatro grandes ecossistemas são Amazon Alexa, Google Home, Apple Home e Home Assistant — eles diferem mais em privacidade e controle local.** O Home Assistant é construído em torno do controle local; Alexa e Google são nuvem em primeiro lugar.',
         items: [
           '**Amazon Alexa:** o mais amplo suporte a dispositivos, nuvem em primeiro lugar, guiado por voz.',
           '**Google Home:** amplo suporte e voz forte, nuvem em primeiro lugar.',
           '**Apple Home:** mais voltado à privacidade, com algum controle local via um home hub.',
-          '**Home Assistant:** de código aberto, local em primeiro lugar, o mais privado — comparado em [ecossistemas comparados](/pt/smart-home/smart-home-ecosystems-compared).',
+          '**Home Assistant:** de código aberto, local em primeiro lugar, com a privacidade como objetivo declarado — comparado em [ecossistemas comparados](/pt/smart-home/smart-home-ecosystems-compared).',
+        ],
+      },
+      prosCons: {
+        id: 'pros-cons',
+        title: 'Vantagens e desvantagens de uma casa inteligente',
+        content:
+          '**Uma casa inteligente traz principalmente comodidade e controle remoto, em troca de trabalho de instalação, custo e novas questões de privacidade e segurança.** O resultado depende dos dispositivos escolhidos e de onde eles são controlados.',
+        items: [
+          '**Vantagem, comodidade:** rotinas cuidam de tarefas repetidas, como acender luzes ou ajustar a temperatura.',
+          '**Vantagem, energia:** horários e detecção de presença podem reduzir aquecimento e iluminação desnecessários; a economia depende da casa e dos hábitos.',
+          '**Vantagem, alertas e acessibilidade:** você recebe avisos de portas abertas ou vazamentos, e o controle por voz pode ajudar pessoas com mobilidade reduzida.',
+          '**Desvantagem, custo e esforço:** dispositivos, hub e tempo de configuração somam.',
+          '**Desvantagem, compatibilidade:** nem todo dispositivo funciona com todo ecossistema.',
+          '**Desvantagem, privacidade e dependência:** dispositivos na nuvem enviam dados a servidores do fabricante e podem perder funções se a internet ou o serviço ficarem indisponíveis.',
         ],
       },
       next: {
@@ -1518,6 +1667,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O que é o Matter, e eu preciso dele para uma casa inteligente?', a: 'O Matter é um padrão de conectividade compartilhado — apoiado pela Amazon, Google, Apple, Samsung e outros fabricantes por meio da Connectivity Standards Alliance — que permite que dispositivos certificados funcionem em mais de um ecossistema, em vez de prender você a um único aplicativo. Você não precisa do Matter para montar uma casa inteligente; dispositivos Zigbee, Z-Wave e Wi-Fi continuam funcionando bem sozinhos. Escolher dispositivos certificados pelo Matter quando disponíveis apenas reduz o risco de ficar preso caso você troque de ecossistema depois.' },
           { q: 'Posso misturar dispositivos de ecossistemas de casa inteligente diferentes?', a: 'Sim, com limites. Dispositivos certificados pelo Matter podem entrar em mais de um ecossistema — uma fechadura Matter, por exemplo, funciona tanto com o Apple Home quanto com o Google Home. Dispositivos sem suporte a Matter costumam ficar presos ao aplicativo ou protocolo do próprio fabricante, então misturar marcas funciona melhor quando você verifica o suporte a Matter primeiro ou escolhe um hub, como o Home Assistant, feito para conectar vários protocolos.' },
           { q: 'Uma casa inteligente ainda funciona se a internet cair?', a: 'Depende se o controle é local ou baseado em nuvem. Dispositivos com controle local — usando Zigbee, Z-Wave, Thread ou um hub local como o Home Assistant — continuam executando automações sem internet. Dispositivos controlados pela nuvem perdem o acesso remoto e o controle por voz durante uma queda, mas muitos mantêm a operação manual básica (um interruptor de luz continua funcionando mesmo quando o aplicativo não funciona).' },
+          { q: 'O que é um dispositivo de casa inteligente?', a: 'É um produto conectado a uma rede que você controla à distância ou que age automaticamente. Exemplos comuns são lâmpadas, tomadas, termostatos, fechaduras, câmeras, caixas de som e sensores de movimento ou de abertura.' },
+          { q: 'O que é um sistema de casa inteligente?', a: 'É o conjunto de dispositivos e o software que os coordena: um app, um assistente de voz ou um hub com regras de automação. Os termos smart home e automação residencial costumam descrever a mesma ideia.' },
         ],
       },
       relatedReading: {
@@ -1538,36 +1689,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'Uma casa inteligente são dispositivos conectados que você controla por aplicativo ou voz. Guia 2026: categorias, hubs, a decisão nuvem-vs-local e ecossistemas.',
       url: 'https://www.promptquorum.com/pt/smart-home/what-is-a-smart-home',
       inLanguage: 'pt-BR',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: 'Casa inteligente' }, { '@type': 'Thing', name: 'Automação residencial' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'pt-BR',
-      mainEntity: [
-        { '@type': 'Question', name: 'Preciso de um hub para uma casa inteligente?', acceptedAnswer: { '@type': 'Answer', text: 'Nem sempre. Dispositivos Wi-Fi e ecossistemas na nuvem funcionam sem um, mas um hub é necessário para protocolos locais como Zigbee e Z-Wave e para executar automações localmente.' } },
-        { '@type': 'Question', name: 'Uma casa inteligente é segura?', acceptedAnswer: { '@type': 'Answer', text: 'Pode ser, conforme os dispositivos e a configuração. Dispositivos na nuvem expõem dados em servidores do fabricante; configurações locais mantêm os dados em casa. Use senhas fortes, atualize o firmware e prefira dispositivos locais para câmeras.' } },
-        { '@type': 'Question', name: 'Nuvem ou local para iniciantes?', acceptedAnswer: { '@type': 'Answer', text: 'A nuvem é mais fácil de começar; o local exige mais esforço mas oferece privacidade e confiabilidade offline. Se a privacidade importa, começar local-first evita uma migração mais difícil.' } },
-        { '@type': 'Question', name: 'Qual a forma mais barata de começar uma casa inteligente?', acceptedAnswer: { '@type': 'Answer', text: 'Comece com um cômodo e alguns dispositivos baratos com capacidade local mais um hub, e expanda aos poucos.' } },
-        { '@type': 'Question', name: 'O que é o Matter, e eu preciso dele para uma casa inteligente?', acceptedAnswer: { '@type': 'Answer', text: 'O Matter é um padrão de conectividade compartilhado, apoiado por Amazon, Google, Apple e Samsung, que permite que dispositivos certificados funcionem em mais de um ecossistema. Não é obrigatório; dispositivos Zigbee, Z-Wave e Wi-Fi também funcionam bem sozinhos.' } },
-        { '@type': 'Question', name: 'Posso misturar dispositivos de ecossistemas de casa inteligente diferentes?', acceptedAnswer: { '@type': 'Answer', text: 'Sim, com limites. Dispositivos certificados pelo Matter podem entrar em mais de um ecossistema. Dispositivos sem Matter costumam ficar presos ao app do fabricante ou a um hub-ponte como o Home Assistant.' } },
-        { '@type': 'Question', name: 'Uma casa inteligente ainda funciona se a internet cair?', acceptedAnswer: { '@type': 'Answer', text: 'Dispositivos com controle local (Zigbee, Z-Wave, Thread ou um hub local como o Home Assistant) continuam executando automações sem internet. Dispositivos controlados pela nuvem perdem o acesso remoto e o controle por voz durante uma queda.' } },
-      ],
     },
   },
 
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-09-02',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     theme: 'Smart Home Foundations',
+    designSkin: 'hub',
     heroImage: '/images/what-is-a-smart-home-overview-hero-zh.webp',
     title: '什么是智能家居？设备类别与中枢入门 2026新手指南',
     seoTitle: '什么是智能家居？应用与语音控制、生态系统与云端本地对比 2026新手指南',
@@ -1577,7 +1715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '智能家居是指通过应用或语音控制的联网设备集合，涵盖照明、温控、安防等五大类别。本篇2026新手指南详细解析中枢作用、云端对本地控制的关键区别以及四大主流生态系统。',
     twitterDescription:
       '什么是智能家居？你用应用或语音自动化与控制的联网设备。2026新手指南讲解类别、中枢与云端对本地。',
-    readTime: '阅读约8分钟',
+    readTime: '阅读约9分钟',
     educationalLevel: 'Beginner',
     audience: '规划第一套智能家居的新手',
     primaryTerm: 'smart home',
@@ -1589,7 +1727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '云端对本地 智能家居',
     ],
     leadAnswerBlock:
-      '**智能家居是一组通过互联网或中枢联网的设备——灯具、温控器、门锁、摄像头、传感器——你可以通过应用或语音来监控、自动化和控制它们。** 2026年最大的抉择是云端对本地控制，因为它决定了你的隐私与可靠性。',
+      '**智能家居是一组通过互联网或中枢联网的设备——灯具、温控器、门锁、摄像头、传感器——你可以通过应用或语音来监控、自动化和控制它们。** 2026年的一个关键选择是云端还是本地控制，它会影响你的隐私与可靠性。',
     quickAnswerTop: {
       zh: {
         question: '什么是智能家居？',
@@ -1602,16 +1740,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '云端对本地控制是2026年的关键抉择',
           '主要生态：Alexa、Google Home、Apple Home、Home Assistant',
         ],
-        updatedDate: '2026-06',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: '要点速览', anchor: 'tldr' },
       { label: '核心理念', anchor: 'core-idea' },
       { label: '设备类别', anchor: 'categories' },
+      { label: '工作原理', anchor: 'how-it-works' },
       { label: '中枢与设备如何通信', anchor: 'hubs' },
       { label: '云端对本地', anchor: 'cloud-vs-local' },
       { label: '主要生态系统', anchor: 'ecosystems' },
+      { label: '优点与缺点', anchor: 'pros-cons' },
       { label: '下一步去哪里', anchor: 'next' },
       { label: '常见问题', anchor: 'faq' },
     ],
@@ -1642,6 +1782,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**监控：** 随处查看设备状态（门是否锁好、是否温暖）。',
           '**自动化：** 设定规则（“日落时打开门廊灯”），让设备无需你便自行动作。',
           '**控制：** 用应用或语音助手直接操作设备。',
+        ],
+      },
+      howItWorks: {
+        id: 'how-it-works',
+        title: '智能家居是如何工作的？',
+        content:
+          '**智能家居的工作方式是：设备连接到控制端，控制端接收触发条件后发出指令。** 控制端可以是厂商的云端应用、语音助手或家中的中枢。',
+        items: [
+          '**设备：** 传感器上报情况（移动、温度、门开着），执行设备完成动作（灯泡、插座、门锁或温控器）。',
+          '**连接：** 设备通过 Wi-Fi、Zigbee、Z-Wave 或 Thread 通信。',
+          '**控制端：** 应用、音箱或中枢记录你的设备并向它们传达指令。',
+          '**自动化：** 规则把触发条件和动作连起来，例如“日落后检测到移动就打开走廊灯”。',
         ],
       },
       categories: {
@@ -1684,12 +1836,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ecosystems',
         title: '主要生态系统',
         content:
-          '**四大生态系统是 Amazon Alexa、Google Home、Apple Home 和 Home Assistant——它们最大的差异在于隐私和本地控制。** Home Assistant 是本地/私密的冠军；Alexa 和 Google 以云端为先。',
+          '**四大生态系统是 Amazon Alexa、Google Home、Apple Home 和 Home Assistant——它们最大的差异在于隐私和本地控制。** Home Assistant 以本地控制为核心；Alexa 和 Google 以云端为先。',
         items: [
           '**Amazon Alexa：** 设备支持最广，云端为先，语音主导。',
           '**Google Home：** 支持广泛、语音强大，云端为先。',
           '**Apple Home：** 更注重隐私，借助 home hub 提供一些本地控制。',
-          '**Home Assistant：** 开源、本地为先、最为私密——在[生态系统对比](/zh/smart-home/smart-home-ecosystems-compared)中比较。',
+          '**Home Assistant：** 开源、本地为先，并把隐私作为明确目标——在[生态系统对比](/zh/smart-home/smart-home-ecosystems-compared)中比较。',
+        ],
+      },
+      prosCons: {
+        id: 'pros-cons',
+        title: '智能家居的优点与缺点',
+        content:
+          '**智能家居主要带来便利和远程控制，代价是设置精力、费用以及新的隐私与安全问题。** 利弊如何取决于你选择的设备以及从哪里控制它们。',
+        items: [
+          '**优点（便利）：** 自动处理开灯、调温等重复事务。',
+          '**优点（节能）：** 定时和人员感应可以减少不必要的供暖与照明，节省多少取决于住房和习惯。',
+          '**优点（提醒与无障碍）：** 可收到门未关或漏水提醒，语音控制能帮助行动不便的人。',
+          '**缺点（费用与精力）：** 设备、中枢和配置时间加起来并不少。',
+          '**缺点（兼容性）：** 并非所有设备都支持所有生态系统。',
+          '**缺点（隐私与依赖）：** 云端设备会把数据发送到厂商服务器，网络或服务不可用时可能失去功能。',
         ],
       },
       next: {
@@ -1713,6 +1879,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Matter是什么？智能家居需要它吗？', a: 'Matter是一个共享的连接标准——由Amazon、Google、Apple、Samsung等厂商通过Connectivity Standards Alliance共同支持——让通过认证的设备可以在多个生态系统中使用，而不是被锁定在单一应用里。搭建智能家居并不需要Matter；Zigbee、Z-Wave和Wi-Fi设备单独使用也完全正常。在可选情况下选择通过Matter认证的设备，只是能降低日后更换生态系统时被卡住的风险。' },
           { q: '可以混用不同智能家居生态系统的设备吗？', a: '可以，但有限度。通过Matter认证的设备可以加入多个生态系统——例如一把Matter门锁可以同时兼容Apple Home和Google Home。不支持Matter的设备通常被锁定在自家厂商的应用或协议中，因此混用品牌时，最好先确认是否支持Matter，或选择像Home Assistant这样专为桥接多种协议设计的中枢。' },
           { q: '断网后智能家居还能用吗？', a: '这取决于控制方式是本地还是云端。使用Zigbee、Z-Wave、Thread或Home Assistant等本地中枢进行本地控制的设备，即使没有网络也能继续执行自动化。云端控制的设备在断网期间会失去远程访问和语音控制，但很多设备仍保留基本的手动操作（即使应用无法使用，灯的开关仍然能用）。' },
+          { q: '什么是智能家居设备？', a: '指能连接网络、可远程控制或自动运行的产品。常见的有智能灯泡、插座、温控器、门锁、摄像头、音箱，以及人体移动和门窗传感器。' },
+          { q: '什么是智能家居系统？', a: '指设备加上协调它们的软件：应用、语音助手，或带自动化规则的中枢。“智能住宅”和“家居自动化”通常指同一概念。' },
         ],
       },
       relatedReading: {
@@ -1733,27 +1901,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: '智能家居是指通过应用或语音控制的联网设备集合，涵盖照明、温控、安防等五大类别。本篇2026新手指南详细解析中枢作用、云端对本地控制的关键区别以及四大主流生态系统。',
       url: 'https://www.promptquorum.com/zh/smart-home/what-is-a-smart-home',
       inLanguage: 'zh',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-09-02',
+      dateModified: '2026-12-13',
       about: [{ '@type': 'Thing', name: '智能家居' }, { '@type': 'Thing', name: '家庭自动化' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'zh',
-      mainEntity: [
-        { '@type': 'Question', name: '智能家居需要中枢吗？', acceptedAnswer: { '@type': 'Answer', text: '不总是。Wi-Fi 设备和云端生态无需专用中枢即可工作，但 Zigbee、Z-Wave 等本地协议以及本地自动化需要中枢。' } },
-        { '@type': 'Question', name: '智能家居安全吗？', acceptedAnswer: { '@type': 'Answer', text: '可以安全，取决于设备和配置。云端设备把数据暴露在厂商服务器上；本地配置把数据留在家中。请使用强密码、更新固件，并为摄像头优先选择支持本地的设备。' } },
-        { '@type': 'Question', name: '新手该选云端还是本地？', acceptedAnswer: { '@type': 'Answer', text: '云端更易上手；本地需要更多投入但提供隐私和离线可靠性。如果看重隐私，从本地优先起步能避免日后更困难的迁移。' } },
-        { '@type': 'Question', name: '开始智能家居最便宜的方式是什么？', acceptedAnswer: { '@type': 'Answer', text: '从一个房间和几件便宜的支持本地的设备加一个中枢开始，逐步扩展。' } },
-        { '@type': 'Question', name: 'Matter是什么？智能家居需要它吗？', acceptedAnswer: { '@type': 'Answer', text: 'Matter是一个共享连接标准，由Amazon、Google、Apple、Samsung等厂商支持，让认证设备可在多个生态系统中使用。它并非必需；Zigbee、Z-Wave和Wi-Fi设备单独使用也正常。' } },
-        { '@type': 'Question', name: '可以混用不同智能家居生态系统的设备吗？', acceptedAnswer: { '@type': 'Answer', text: '可以，但有限度。通过Matter认证的设备可加入多个生态系统。不支持Matter的设备通常被锁定在厂商自有应用或Home Assistant这样的桥接中枢中。' } },
-        { '@type': 'Question', name: '断网后智能家居还能用吗？', acceptedAnswer: { '@type': 'Answer', text: '使用Zigbee、Z-Wave、Thread或Home Assistant等本地中枢控制的设备，断网后仍可继续执行自动化。云端控制的设备在断网期间会失去远程访问和语音控制。' } },
-      ],
     },
   },
 }
