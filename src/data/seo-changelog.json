@@ -98302,5 +98302,2651 @@
       "t14": "2026-12-27",
       "t28": "2027-01-10"
     }
+  },
+  {
+    "id": "579ea28b-a949-43f8-859b-d50d06ecb10f",
+    "slug": "power-local-llm/h2ogpt-review",
+    "date": "2026-12-13T15:16:40.503Z",
+    "fields": [
+      {
+        "field": "content+faq",
+        "old": "no last-update date, 10 FAQs, 50+ backends claim",
+        "new": "stale warning with last update date, telemetry FAQ, verified backends and licences, competitor-gap features"
+      }
+    ],
+    "queries": [
+      "h2ogpt",
+      "h2o gpt",
+      "h2ogpte"
+    ],
+    "baseline": {
+      "position": 8.55,
+      "impressions": 558,
+      "clicks": 1,
+      "ctr": 0.0017921146953405018,
+      "period": "90d 2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "bfd68528-2162-44da-9ede-091431e6faf9",
+    "slug": "es/balcony-solar/allpowers-balcony-solar",
+    "date": "2026-12-13T15:16:40.636Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "no balcony product, founding year disputed",
+        "new": "where from, balcony storage BS PRO, warranty FAQ, sources"
+      }
+    ],
+    "queries": [
+      "allpawer",
+      "hk allpowers tech limited",
+      "de donde es la empresa",
+      "allpowers industrial international limited"
+    ],
+    "baseline": {
+      "position": 7.98,
+      "impressions": 46,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "dc7aefe5-8b7f-4603-84f4-eb8c1744d5e3",
+    "slug": "ja/balcony-solar/allpowers-balcony-solar",
+    "date": "2026-12-13T15:16:40.758Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "Where is ALLPOWERS based (unconfirmed)",
+        "new": "which country FAQ answered from Japanese site, BS PRO storage, warranty"
+      }
+    ],
+    "queries": [
+      "allpowers どこの国"
+    ],
+    "baseline": {
+      "position": 8.9,
+      "impressions": 29,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "e35ff678-dde5-44ba-8633-4071c117e624",
+    "slug": "pt/balcony-solar/allpowers-balcony-solar",
+    "date": "2026-12-13T15:16:40.881Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "no balcony product",
+        "new": "where from, balcony storage BS PRO, warranty FAQ, sources"
+      }
+    ],
+    "queries": [
+      "allpowers"
+    ],
+    "baseline": {
+      "position": 5.33,
+      "impressions": 18,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "c7f4e982-677e-40b3-be6f-34ae28c64ee9",
+    "slug": "/power-local-llm/open-felix-review",
+    "date": "2026-12-13T15:16:41.015Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs",
+        "new": "14 FAQs incl. maintenance, install, macOS block, OpenClaw"
+      }
+    ],
+    "reason": "full refresh: stale warning, release status, FAQ 10 to 14",
+    "queries": [
+      "openfelix",
+      "felix openclaw",
+      "felix mac"
+    ],
+    "baseline": {
+      "position": 12.3,
+      "impressions": 42,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "8610a4ed-8708-4183-a488-976d6fd0e6a6",
+    "slug": "/fr/power-local-llm/open-felix-review",
+    "date": "2026-12-13T15:16:41.138Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs",
+        "new": "14 FAQs incl. maintenance, install, macOS block, OpenClaw"
+      }
+    ],
+    "reason": "full refresh: stale warning, release status, FAQ 10 to 14",
+    "queries": [
+      "felix ia",
+      "open felix",
+      "openfelix",
+      "felix ai agent"
+    ],
+    "baseline": {
+      "position": 5,
+      "impressions": 20,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "bbedc56e-7a93-4c1e-9f83-69f8c94d5239",
+    "slug": "prompt-engineering/prompts-for-reliable-structured-data",
+    "date": "2026-12-13T15:16:41.270Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "JSON mode enforces JSON syntax, not field completeness. Schema embedding, output examples, and field instructions raise reliability to 95%+ without API changes.",
+        "new": "JSON mode checks syntax, not your fields. Use schema-constrained output where available, then a schema, one example and field rules in the prompt."
+      }
+    ],
+    "queries": [
+      "how to write prompts that return strict json with schema validation",
+      "chatgpt prompts for model schema",
+      "unstructured data to json prompt"
+    ],
+    "baseline": {
+      "position": 8.05,
+      "impressions": 170,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "423b27d2-519f-4939-8d1d-50f76fd402aa",
+    "slug": "prompt-engineering/prompt-engineering-setup-small-teams",
+    "date": "2026-12-13T15:16:41.403Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "8 FAQs, GPT-5.6 and Claude Sonnet 5 era",
+        "new": "10 FAQs incl. rollback and prompt status; current models and prices"
+      }
+    ],
+    "queries": [
+      "how to build a prompt library for your team",
+      "best prompt management software for small teams",
+      "dedicated prompt"
+    ],
+    "baseline": {
+      "position": 8.87,
+      "impressions": 61,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "76dce1f8-e149-4109-be1f-8b09e3daf608",
+    "slug": "power-local-llm/ai-on-device-review",
+    "date": "2026-12-13T15:16:41.535Z",
+    "fields": [
+      {
+        "field": "content+faq",
+        "old": "9 FAQs; app described as bundling its own model",
+        "new": "12 FAQs incl. Mac offline question; app uses Apple's on-device model; stale warning"
+      }
+    ],
+    "queries": [
+      "can mac use apple intelligence offline?",
+      "does apple intelligence on mac work offline?",
+      "1.00.01"
+    ],
+    "baseline": {
+      "position": 6.9,
+      "impressions": 35,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "ee5a3a29-7026-4576-8eca-d05362683ea1",
+    "slug": "es/balcony-solar/renogy-balcony-solar",
+    "date": "2026-12-13T15:16:41.670Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "9 FAQs; page said Renogy sells no grid-tie balcony kit",
+        "new": "11 FAQs; Germany and UK plug-in products added, US off-grid; images added"
+      }
+    ],
+    "queries": [
+      "renogy balcony solar"
+    ],
+    "baseline": {
+      "position": 9.4,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "9428198b-d921-434d-8bf2-2dc5703741e5",
+    "slug": "power-local-llm/ekorbia-review",
+    "date": "2026-12-13T15:16:41.804Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Ekorbia is a free, MIT-licensed Rust/Tauri chat app for local AI on macOS, Windows, and Linux. Verified 2026 features, downloads, and macOS-only bundled engine.",
+        "new": "Ekorbia is a free, MIT-licensed local AI app for Apple Silicon Macs with a bundled engine. Version 0.9.0 features, requirements and the end of Windows builds."
+      }
+    ],
+    "queries": [
+      "open webui desktop application installer .exe .dmg",
+      "lockedin ai desktop app download"
+    ],
+    "baseline": {
+      "position": 6.61,
+      "impressions": 107,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-15..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "2f6ee95c-8857-4f8f-9fe0-90d3af9999e6",
+    "slug": "/ja/power-local-llm/local-llm-screenwriting-and-novel-drafting",
+    "date": "2026-12-13T15:16:41.938Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "FAQ without model-choice, next-chapter prompt and LM Studio answers; outdated model names",
+        "new": "Added FAQs on writing models, next-chapter prompt and LM Studio; current models; 16 FAQs per locale"
+      }
+    ],
+    "reason": "full page refresh 2026-12-13",
+    "queries": [
+      "ローカルllm 小説",
+      "ローカルllm 小説 モデル",
+      "ローカルllm 小説 おすすめ",
+      "ローカルllm 小説 プロンプト",
+      "lm studio 使い方 小説"
+    ],
+    "baseline": {
+      "position": 4.89,
+      "impressions": 2462,
+      "clicks": 234,
+      "ctr": 0.0950446791226645,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "f55f6747-571b-4163-821a-ff7e8be0d9ca",
+    "slug": "/power-local-llm/local-llm-screenwriting-and-novel-drafting",
+    "date": "2026-12-13T15:16:42.059Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "FAQ without model-choice, next-chapter prompt and LM Studio answers; outdated model names",
+        "new": "Added FAQs on writing models, next-chapter prompt and LM Studio; current models; 16 FAQs per locale"
+      }
+    ],
+    "reason": "full page refresh 2026-12-13",
+    "queries": [
+      "local llms for writing",
+      "local llm for writing"
+    ],
+    "baseline": {
+      "position": 10.26,
+      "impressions": 1732,
+      "clicks": 24,
+      "ctr": 0.013856812933025405,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "b3df2c73-3d4d-43f1-994b-adfac7155cc7",
+    "slug": "/zh/power-local-llm/local-llm-screenwriting-and-novel-drafting",
+    "date": "2026-12-13T15:16:42.182Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "FAQ without model-choice, next-chapter prompt and LM Studio answers; outdated model names",
+        "new": "Added FAQs on writing models, next-chapter prompt and LM Studio; current models; 16 FAQs per locale"
+      }
+    ],
+    "reason": "full page refresh 2026-12-13",
+    "queries": [
+      "clarkesworld",
+      "小说剧本"
+    ],
+    "baseline": {
+      "position": 8.45,
+      "impressions": 405,
+      "clicks": 31,
+      "ctr": 0.07654320987654321,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d6f6d625-ec47-46e1-89f6-751ed9adaabe",
+    "slug": "/ko/power-local-llm/local-llm-screenwriting-and-novel-drafting",
+    "date": "2026-12-13T15:16:42.306Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "FAQ without model-choice, next-chapter prompt and LM Studio answers; outdated model names",
+        "new": "Added FAQs on writing models, next-chapter prompt and LM Studio; current models; 16 FAQs per locale"
+      }
+    ],
+    "reason": "full page refresh 2026-12-13",
+    "queries": [
+      "로컬 llm 소설"
+    ],
+    "baseline": {
+      "position": 6.21,
+      "impressions": 209,
+      "clicks": 11,
+      "ctr": 0.05263157894736842,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "39f6a19b-5671-409a-93cc-d8642f356c5d",
+    "slug": "/power-local-llm/best-nas-storage-local-ai-models-2026",
+    "date": "2026-12-13T15:16:42.441Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "July 2026 prices, WD Black SN850X, T705 as value pick, no AI NAS section",
+        "new": "13 Dec 2026 prices, SanDisk 850X, Samsung 990 Pro as value pick, AI NAS section and 3 new FAQs"
+      }
+    ],
+    "reason": "Full refresh: verified prices and products, AI NAS section, new FAQs",
+    "queries": [
+      "what nas storage is best for ai workloads",
+      "nas for ai",
+      "best ai nas",
+      "local ai nas",
+      "nas with ai"
+    ],
+    "baseline": {
+      "position": 4.87,
+      "impressions": 5303,
+      "clicks": 60,
+      "ctr": 0.011314350367716388,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "c537dc9f-7bb7-4bfa-8663-70ac4cf47b0b",
+    "slug": "/de/power-local-llm/best-nas-storage-local-ai-models-2026",
+    "date": "2026-12-13T15:16:42.564Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "NAS für lokale KI-Modelle 2026: Speicher für Modell-Bibliotheken, Netzwerkgeschwindigkeit und GPU-fähige NAS. Synology, QNAP und DIY im Vergleich.",
+        "new": "NAS für lokale KI-Modelle 2026: Speicher für Modell-Bibliotheken, Netzwerkgeschwindigkeit und KI-NAS. Synology und QNAP im Vergleich."
+      }
+    ],
+    "reason": "DE meta description claimed a DIY comparison the page does not contain",
+    "queries": [
+      "ki nas",
+      "nas mit ki"
+    ],
+    "baseline": {
+      "position": 5.48,
+      "impressions": 860,
+      "clicks": 23,
+      "ctr": 0.026744186046511628,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "8892fb60-4237-441c-af83-4c33a0955841",
+    "slug": "/local-llms/best-laptops-local-llm",
+    "date": "2026-12-13T15:16:42.697Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "MacBook Pro M5 Pro ($2,199, 24 GB) runs Qwen3 14B at 45–60 tok/s, completely silent — best quiet laptop for local LLMs in 2026. Windows: RTX 5080 (~$2,799, ~70 tok/s) or budget RTX 5070 (~$1,899). Full benchmark comparison.",
+        "new": "MacBook Pro M5 Pro ($2,499, 24 GB) runs Qwen3 14B at 45–60 tok/s and stays quiet. Windows: RTX 5080 (~$2,990, ~70 tok/s) or budget RTX 5070 (~$1,600)."
+      }
+    ],
+    "queries": [
+      "best laptop for local ai",
+      "llm laptop",
+      "best laptop to run ai models locally"
+    ],
+    "baseline": {
+      "position": 6.87,
+      "impressions": 8411,
+      "clicks": 79,
+      "ctr": 0.009392462251813102,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "50de7c1e-5336-43a6-9b92-094826122874",
+    "slug": "/fr/local-llms/best-laptops-local-llm",
+    "date": "2026-12-13T15:16:42.819Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "MacBook Pro M5 Pro ($2,199, 24GB), totalement silencieux — meilleur ordinateur portable silencieux pour LLM locaux en 2026. Windows: RTX 5080 (~$2,799) ou le moins cher RTX 5070 (~$1,899). Benchmarks complets.",
+        "new": "MacBook Pro M5 Pro (2 499 $, 24 Go) exécute Qwen3 14B à 45–60 tok/s et reste discret. Windows : RTX 5080 (~2 990 $) ou RTX 5070 (~1 600 $)."
+      }
+    ],
+    "queries": [
+      "pc pour llm local",
+      "meilleur ordinateur portable pour ml et ai"
+    ],
+    "baseline": {
+      "position": 5.81,
+      "impressions": 413,
+      "clicks": 9,
+      "ctr": 0.021791767554479417,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "91202f08-541d-4024-bcf9-f00ddf4b1a5f",
+    "slug": "/ja/local-llms/best-laptops-local-llm",
+    "date": "2026-12-13T15:16:42.943Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "MacBook Pro M5 Pro($2,199、24GB)、完全静音 ― 2026年ローカルLLM向け静音ベストノート。Windows: RTX 5080(～$2,799)または最安RTX 5070(～$1,899)。ベンチマーク完全版。",
+        "new": "MacBook Pro M5 Pro($2,499、24 GB)はQwen3 14Bを45～60 tok/sで静かに実行。Windows: RTX 5080(～$2,990)か最安RTX 5070(～$1,600)。"
+      }
+    ],
+    "queries": [
+      "ローカルllm ノートpc おすすめ",
+      "ローカルllm pc おすすめ"
+    ],
+    "baseline": {
+      "position": 7.63,
+      "impressions": 187,
+      "clicks": 3,
+      "ctr": 0.016042780748663103,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "f8767ee8-0a19-41ee-9898-e88497dd1fb5",
+    "slug": "/de/local-llms/best-laptops-local-llm",
+    "date": "2026-12-13T15:16:43.066Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "MacBook Pro M5 Pro ($2,199, 24GB), völlig lautlos — bester leiser Laptop für lokale LLMs 2026. Windows: RTX 5080 (~$2,799) oder günstiger RTX 5070 (~$1,899). Vollständiger Benchmark-Vergleich.",
+        "new": "MacBook Pro M5 Pro (2.499 $, 24 GB) führt Qwen3 14B mit 45–60 Tok/s leise aus. Windows: RTX 5080 (~2.990 $) oder günstiger RTX 5070 (~1.600 $)."
+      }
+    ],
+    "queries": [
+      "m5 max vs rtx 5080"
+    ],
+    "baseline": {
+      "position": 5.76,
+      "impressions": 145,
+      "clicks": 1,
+      "ctr": 0.006896551724137931,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "57083d4d-1d85-444d-bab5-e3741ab152c0",
+    "slug": "/es/local-llms/best-laptops-local-llm",
+    "date": "2026-12-13T15:16:43.189Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "MacBook Pro M5 Pro ($2,199, 24GB), completamente silenciosa — la mejor laptop silenciosa para LLMs locales en 2026. Windows: RTX 5080 (~$2,799, ~70 tok/s) o económica RTX 5070 (~$1,899). Benchmarks completos.",
+        "new": "MacBook Pro M5 Pro ($2,499, 24 GB) ejecuta Qwen3 14B a 45–60 tok/s y es silenciosa. Windows: RTX 5080 (~$2,990) o la económica RTX 5070 (~$1,600)."
+      }
+    ],
+    "queries": [
+      "macbook lm"
+    ],
+    "baseline": {
+      "position": 7.41,
+      "impressions": 319,
+      "clicks": 1,
+      "ctr": 0.003134796238244514,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "5730f0f3-c254-4cd3-98e7-20e02010fd18",
+    "slug": "/ko/local-llms/best-laptops-local-llm",
+    "date": "2026-12-13T15:16:43.312Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "MacBook Pro M5 Pro ($2,199, 24GB), 완전 무소음 — 2026년 로컬 LLM 최고의 무소음 노트북. Windows: RTX 5080 (~$2,799) 또는 가장 저렴한 RTX 5070 (~$1,899). 전체 벤치마크.",
+        "new": "MacBook M5 Pro ($2,499, 24 GB): Qwen3 14B 45~60 tok/s, 저소음. Windows: RTX 5080 (~$2,990), RTX 5070 (~$1,600)."
+      }
+    ],
+    "queries": [
+      "llm 처리에 가장 적합한 macbook pro는 무엇인가요?"
+    ],
+    "baseline": {
+      "position": 6.99,
+      "impressions": 126,
+      "clicks": 1,
+      "ctr": 0.007936507936507936,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "82f14f76-d9a6-438a-b9fc-c7ed1143d539",
+    "slug": "/pt/local-llms/best-laptops-local-llm",
+    "date": "2026-12-13T15:16:43.433Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "MacBook Pro M5 Pro (US$ 2.199, 24GB), totalmente silencioso — melhor notebook silencioso para LLMs locais em 2026. Windows: RTX 5080 (~US$ 2.799) ou o mais barato RTX 5070 (~US$ 1.899). Benchmarks completos.",
+        "new": "MacBook Pro M5 Pro ($2,499, 24 GB) roda Qwen3 14B a 45–60 tok/s e é silencioso. Windows: RTX 5080 (~$2,990) ou a econômica RTX 5070 (~$1,600)."
+      }
+    ],
+    "queries": [
+      "notebook para ia local",
+      "notebook para rodar ia local"
+    ],
+    "baseline": {
+      "position": 7.64,
+      "impressions": 220,
+      "clicks": 1,
+      "ctr": 0.004545454545454545,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d3687579-cc73-438d-906a-3ddea75b0d0a",
+    "slug": "/smart-home/geekom-a9-max-local-ai-review",
+    "date": "2026-12-13T15:16:43.565Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs, prices and NPU claims as of the previous version",
+        "new": "13 FAQs, prices dated 2026-12-13, added HX470 vs HX370, noise and power, eGPU"
+      }
+    ],
+    "reason": "Full refresh: prices, NPU and power facts, competitor gaps, FAQs",
+    "queries": [
+      "geekom a9 max",
+      "a9 server",
+      "geekom a9 max specs",
+      "geekom a9 max review"
+    ],
+    "baseline": {
+      "position": 7.04,
+      "impressions": 2327,
+      "clicks": 27,
+      "ctr": 0.011602922217447357,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "af26b7d0-05c3-46c4-8f5f-21143c107ec7",
+    "slug": "/de/smart-home/geekom-a9-max-local-ai-review",
+    "date": "2026-12-13T15:16:43.692Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "12 FAQs, prices and NPU claims as of the previous version",
+        "new": "15 FAQs, prices dated 2026-12-13, added HX470 vs HX370, noise and power, eGPU"
+      }
+    ],
+    "reason": "Full refresh: prices, NPU and power facts, competitor gaps, FAQs",
+    "queries": [
+      "geekom a9 max"
+    ],
+    "baseline": {
+      "position": 5.6,
+      "impressions": 89,
+      "clicks": 1,
+      "ctr": 0.011235955056179775,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "9da85220-dc7f-4985-aeec-f537ff21b9fc",
+    "slug": "/fr/smart-home/geekom-a9-max-local-ai-review",
+    "date": "2026-12-13T15:16:43.821Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs, prices and NPU claims as of the previous version",
+        "new": "13 FAQs, prices dated 2026-12-13, added HX470 vs HX370, noise and power, eGPU"
+      }
+    ],
+    "reason": "Full refresh: prices, NPU and power facts, competitor gaps, FAQs",
+    "queries": [
+      "geekom a9 max",
+      "geekom a9 max 2026",
+      "geekom a9 max avis"
+    ],
+    "baseline": {
+      "position": 6.36,
+      "impressions": 843,
+      "clicks": 16,
+      "ctr": 0.018979833926453145,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "1d249736-9f12-47bb-9c8b-f529cc0094ae",
+    "slug": "/es/smart-home/geekom-a9-max-local-ai-review",
+    "date": "2026-12-13T15:16:43.947Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs, prices and NPU claims as of the previous version",
+        "new": "13 FAQs, prices dated 2026-12-13, added HX470 vs HX370, noise and power, eGPU"
+      }
+    ],
+    "reason": "Full refresh: prices, NPU and power facts, competitor gaps, FAQs",
+    "queries": [
+      "geekom a9 max 2026",
+      "geekom a9 max",
+      "geekom a9 max precio"
+    ],
+    "baseline": {
+      "position": 7.58,
+      "impressions": 414,
+      "clicks": 8,
+      "ctr": 0.01932367149758454,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "dee7dce6-32bf-4d49-b6a7-9fac4b943213",
+    "slug": "/ja/smart-home/geekom-a9-max-local-ai-review",
+    "date": "2026-12-13T15:16:44.073Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs, prices and NPU claims as of the previous version",
+        "new": "13 FAQs, prices dated 2026-12-13, added HX470 vs HX370, noise and power, eGPU"
+      }
+    ],
+    "reason": "Full refresh: prices, NPU and power facts, competitor gaps, FAQs",
+    "queries": [
+      "geekom ai pc a9 max レビュー",
+      "ryzen ai 9 hx 470 llm"
+    ],
+    "baseline": {
+      "position": 7.53,
+      "impressions": 160,
+      "clicks": 6,
+      "ctr": 0.0375,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "eb0e10b5-91e3-4222-9531-cc132aed5809",
+    "slug": "/zh/smart-home/geekom-a9-max-local-ai-review",
+    "date": "2026-12-13T15:16:44.195Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs, prices and NPU claims as of the previous version",
+        "new": "13 FAQs, prices dated 2026-12-13, added HX470 vs HX370, noise and power, eGPU"
+      }
+    ],
+    "reason": "Full refresh: prices, NPU and power facts, competitor gaps, FAQs",
+    "queries": [
+      "geekom a9 max"
+    ],
+    "baseline": {
+      "position": 6.11,
+      "impressions": 65,
+      "clicks": 3,
+      "ctr": 0.046153846153846156,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "f1295040-98d2-46c6-9b1c-be7281bbe691",
+    "slug": "/ko/smart-home/geekom-a9-max-local-ai-review",
+    "date": "2026-12-13T15:16:44.318Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs, prices and NPU claims as of the previous version",
+        "new": "13 FAQs, prices dated 2026-12-13, added HX470 vs HX370, noise and power, eGPU"
+      }
+    ],
+    "reason": "Full refresh: prices, NPU and power facts, competitor gaps, FAQs",
+    "queries": [
+      "geekom a9 max",
+      "a9 max"
+    ],
+    "baseline": {
+      "position": 5.35,
+      "impressions": 89,
+      "clicks": 3,
+      "ctr": 0.033707865168539325,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "9de74634-7d34-4661-963c-507b16ea094b",
+    "slug": "/pt/smart-home/geekom-a9-max-local-ai-review",
+    "date": "2026-12-13T15:16:44.442Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "10 FAQs, prices and NPU claims as of the previous version",
+        "new": "13 FAQs, prices dated 2026-12-13, added HX470 vs HX370, noise and power, eGPU"
+      }
+    ],
+    "reason": "Full refresh: prices, NPU and power facts, competitor gaps, FAQs",
+    "baseline": {
+      "position": 25,
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "450a16a4-d780-4ac7-b45b-eaa1caa7e2f2",
+    "slug": "prompt-bites/best-local-llm-document-summarization",
+    "date": "2026-12-13T15:16:44.575Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs, no how-to section",
+        "new": "10 FAQs (transcript model, runtime, own documents) plus how-to section; hero images fixed"
+      }
+    ],
+    "queries": [
+      "best local llm for summarization",
+      "which ollama model for transcript summary",
+      "best llm for summarization"
+    ],
+    "baseline": {
+      "position": 8.6,
+      "impressions": 2142,
+      "clicks": 23,
+      "ctr": 0.010737628384687208,
+      "period": "2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "38474bc1-a977-4e71-8c41-f6303da56cc4",
+    "slug": "de/prompt-bites/best-local-llm-document-summarization",
+    "date": "2026-12-13T15:16:44.699Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs, no how-to section",
+        "new": "10 FAQs plus section LLM-Textzusammenfassung"
+      }
+    ],
+    "queries": [
+      "llm eigene dokumente",
+      "llm-textzusammenfassung"
+    ],
+    "baseline": {
+      "position": 7.23,
+      "impressions": 396,
+      "clicks": 6,
+      "ctr": 0.015151515151515152,
+      "period": "2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "209fada7-02f7-4d58-9241-341384b83223",
+    "slug": "es/prompt-bites/best-local-llm-document-summarization",
+    "date": "2026-12-13T15:16:44.822Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs, no how-to section",
+        "new": "10 FAQs plus section Como hacer un resumen de texto con un LLM local"
+      }
+    ],
+    "queries": [
+      "resumen de texto llm"
+    ],
+    "baseline": {
+      "position": 11.17,
+      "impressions": 266,
+      "clicks": 6,
+      "ctr": 0.022556390977443608,
+      "period": "2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "aa5e68e2-4a0b-4de5-b29c-a35fa0c89c31",
+    "slug": "fr/prompt-bites/best-local-llm-document-summarization",
+    "date": "2026-12-13T15:16:44.946Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs, no how-to section",
+        "new": "10 FAQs plus section Resume de texte avec un LLM local"
+      }
+    ],
+    "queries": [
+      "résumé de texte llm"
+    ],
+    "baseline": {
+      "position": 5.8,
+      "impressions": 203,
+      "clicks": 12,
+      "ctr": 0.059113300492610835,
+      "period": "2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "0a3a1471-10bb-4336-8cf6-61a5af7434c0",
+    "slug": "ja/prompt-bites/best-local-llm-document-summarization",
+    "date": "2026-12-13T15:16:45.074Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs, no how-to section",
+        "new": "10 FAQs plus LLM text summarization how-to section"
+      }
+    ],
+    "queries": [
+      "llmテキスト要約"
+    ],
+    "baseline": {
+      "position": 8.89,
+      "impressions": 167,
+      "clicks": 8,
+      "ctr": 0.04790419161676647,
+      "period": "2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "e4290cdd-bebe-4af4-8b2a-5e09fcd95a87",
+    "slug": "ko/prompt-bites/best-local-llm-document-summarization",
+    "date": "2026-12-13T15:16:45.195Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs, no how-to section",
+        "new": "10 FAQs plus LLM text summarization how-to section"
+      }
+    ],
+    "queries": [
+      "llm 텍스트 요약"
+    ],
+    "baseline": {
+      "position": 9.78,
+      "impressions": 98,
+      "clicks": 4,
+      "ctr": 0.04081632653061224,
+      "period": "2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "6d506255-677b-4c8e-852d-1606e64256ad",
+    "slug": "ar/prompt-bites/best-local-llm-document-summarization",
+    "date": "2026-12-13T15:16:45.319Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "7 FAQs, no how-to section",
+        "new": "10 FAQs plus text summarization how-to section"
+      }
+    ],
+    "queries": [
+      "تلخيص نص llm"
+    ],
+    "baseline": {
+      "position": 13.71,
+      "impressions": 41,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "c40927f0-3b1f-429c-a544-c78c77eb0f0a",
+    "slug": "/smart-home/beelink-ser8-local-ai-review",
+    "date": "2026-12-13T15:16:45.454Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "previous FAQ set",
+        "new": "17 FAQs incl. 8745HS, downsides, SER8 vs SER9, OCuLink/ports, price outside US, privacy"
+      }
+    ],
+    "reason": "Full refresh: facts, ports, prices, trade note, new FAQs, sources",
+    "queries": [
+      "beelink ser8",
+      "beelink ser8 64gb",
+      "beelink ser8 specs",
+      "beelink ser8 price",
+      "beelink ser8 dimensions"
+    ],
+    "baseline": {
+      "position": 6.55,
+      "impressions": 6339,
+      "clicks": 34,
+      "ctr": 0.00536362202240101,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "8b596c2f-ceb7-489a-988e-47ab06afa1de",
+    "slug": "/de/smart-home/beelink-ser8-local-ai-review",
+    "date": "2026-12-13T15:16:45.578Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "previous FAQ set",
+        "new": "17 FAQs incl. 8745HS, downsides, SER8 vs SER9, OCuLink/ports, price outside US, privacy"
+      }
+    ],
+    "reason": "Full refresh: facts, ports, prices, trade note, new FAQs, sources",
+    "queries": [
+      "beelink ser8",
+      "beelink ser8 32gb",
+      "beelink ser8 32gb 1tb",
+      "beelink ser8 kaufen"
+    ],
+    "baseline": {
+      "position": 6.42,
+      "impressions": 1009,
+      "clicks": 10,
+      "ctr": 0.009910802775024777,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "c4a964ad-7cb8-4e2a-8ddb-5ada0a68d714",
+    "slug": "/ko/smart-home/beelink-ser8-local-ai-review",
+    "date": "2026-12-13T15:16:45.702Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "previous FAQ set",
+        "new": "17 FAQs incl. 8745HS, downsides, SER8 vs SER9, OCuLink/ports, price outside US, privacy"
+      }
+    ],
+    "reason": "Full refresh: facts, ports, prices, trade note, new FAQs, sources",
+    "queries": [
+      "beelink ser8",
+      "ser8",
+      "beelink ser8 후기",
+      "비링크 ser8",
+      "beelink ser8 단점"
+    ],
+    "baseline": {
+      "position": 6.19,
+      "impressions": 793,
+      "clicks": 5,
+      "ctr": 0.006305170239596469,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "f6804854-9925-433e-9d79-180a969ed9be",
+    "slug": "/fr/smart-home/beelink-ser8-local-ai-review",
+    "date": "2026-12-13T15:16:45.826Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "previous FAQ set",
+        "new": "17 FAQs incl. 8745HS, downsides, SER8 vs SER9, OCuLink/ports, price outside US, privacy"
+      }
+    ],
+    "reason": "Full refresh: facts, ports, prices, trade note, new FAQs, sources",
+    "queries": [
+      "beelink ser8"
+    ],
+    "baseline": {
+      "position": 7.49,
+      "impressions": 348,
+      "clicks": 3,
+      "ctr": 0.008620689655172414,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "4f807ad9-0811-4cd8-8cc3-9b696ebfe14f",
+    "slug": "/es/smart-home/beelink-ser8-local-ai-review",
+    "date": "2026-12-13T15:16:45.949Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "previous FAQ set",
+        "new": "17 FAQs incl. 8745HS, downsides, SER8 vs SER9, OCuLink/ports, price outside US, privacy"
+      }
+    ],
+    "reason": "Full refresh: facts, ports, prices, trade note, new FAQs, sources",
+    "queries": [
+      "ser8",
+      "beelink ser8 32gb"
+    ],
+    "baseline": {
+      "position": 7.52,
+      "impressions": 159,
+      "clicks": 3,
+      "ctr": 0.018867924528301886,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d4a10b9b-564e-4a95-bc98-9ec6abf6ad00",
+    "slug": "/ja/smart-home/beelink-ser8-local-ai-review",
+    "date": "2026-12-13T15:16:46.072Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "previous FAQ set",
+        "new": "17 FAQs incl. 8745HS, downsides, SER8 vs SER9, OCuLink/ports, price outside US, privacy"
+      }
+    ],
+    "reason": "Full refresh: facts, ports, prices, trade note, new FAQs, sources",
+    "queries": [
+      "beelink ser8 レビュー",
+      "beelink ser8"
+    ],
+    "baseline": {
+      "position": 6.37,
+      "impressions": 128,
+      "clicks": 3,
+      "ctr": 0.0234375,
+      "period": "28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "ea371b3e-b888-4b80-b47a-43010c094e70",
+    "slug": "/power-local-llm/claude-code-local-review",
+    "date": "2026-12-13T15:16:46.205Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "claude-code-local is an unofficial, open-source MLX server that lets the Claude Code CLI run against local open-weight models on Apple Silicon, not Anthropic's Claude.",
+        "new": "claude-code-local is an unofficial, open-source server that lets the Claude Code CLI run on local open-weight models on Mac, Linux or Windows."
+      },
+      {
+        "field": "faqs",
+        "old": "Mac-only v0.3.0 FAQ set",
+        "new": "Updated answers plus FAQs on running locally, Windows/Linux, oMLX/Ollama and the usage limit"
+      }
+    ],
+    "reason": "Full refresh for v1.0.0: Linux and Windows, new model tiers, setup section, new FAQs",
+    "queries": [
+      "claude local",
+      "claude code local",
+      "claude code omlx",
+      "claude code with omlx",
+      "claude code local mlx",
+      "does claude code run locally"
+    ],
+    "baseline": {
+      "position": 9.95,
+      "impressions": 954,
+      "clicks": 9,
+      "ctr": 0.009433962264150943,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "0703ddb7-e665-4374-a7d0-3434e8683be9",
+    "slug": "/de/power-local-llm/claude-code-local-review",
+    "date": "2026-12-13T15:16:46.328Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "claude-code-local ist ein inoffizieller, quelloffener MLX-Server, mit dem die Claude-Code-CLI gegen lokale offene Modelle auf Apple Silicon läuft — nicht gegen Anthropics Claude.",
+        "new": "claude-code-local: inoffizieller Open-Source-Server, mit dem die Claude-Code-CLI auf Mac, Linux oder Windows mit lokalen offenen Modellen läuft."
+      },
+      {
+        "field": "faqs",
+        "old": "Mac-only v0.3.0 FAQ set",
+        "new": "Updated answers plus FAQs on running locally, Windows/Linux, oMLX/Ollama and the usage limit"
+      }
+    ],
+    "reason": "Full refresh for v1.0.0: Linux and Windows, new model tiers, setup section, new FAQs",
+    "queries": [
+      "claude code lokal betreiben",
+      "claude code local",
+      "claude code erfahrungsbericht",
+      "claude code offline",
+      "claude code lokal installieren"
+    ],
+    "baseline": {
+      "position": 8.54,
+      "impressions": 1683,
+      "clicks": 15,
+      "ctr": 0.008912655971479501,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "2e5a2c45-972a-47d8-aae9-e36eeeb837b7",
+    "slug": "/fr/power-local-llm/claude-code-local-review",
+    "date": "2026-12-13T15:16:46.450Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "claude-code-local est un serveur MLX open source non officiel qui permet à la CLI Claude Code de fonctionner avec des modèles ouverts locaux sur Apple Silicon, pas avec le Claude d'Anthropic.",
+        "new": "claude-code-local : serveur open source non officiel qui fait fonctionner la CLI Claude Code avec des modèles ouverts locaux sur Mac, Linux ou Windows."
+      },
+      {
+        "field": "faqs",
+        "old": "Mac-only v0.3.0 FAQ set",
+        "new": "Updated answers plus FAQs on running locally, Windows/Linux, oMLX/Ollama and the usage limit"
+      }
+    ],
+    "reason": "Full refresh for v1.0.0: Linux and Windows, new model tiers, setup section, new FAQs",
+    "queries": [
+      "claude en local",
+      "claude code local",
+      "claude local"
+    ],
+    "baseline": {
+      "position": 7.72,
+      "impressions": 105,
+      "clicks": 3,
+      "ctr": 0.02857142857142857,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "6b901474-a95a-49c1-8246-09ad61fd8c9a",
+    "slug": "/ja/power-local-llm/claude-code-local-review",
+    "date": "2026-12-13T15:16:46.574Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "claude-code-localは、Claude Code CLIをApple Silicon上のローカルなオープンウェイトモデルに対して動かせる非公式・オープンソースのMLXサーバーです。Anthropic製のClaudeではありません。",
+        "new": "claude-code-localは非公式のオープンソースサーバーです。Mac、Linux、Windowsで、Claude Code CLIをローカルのオープンモデルで動かせます。"
+      },
+      {
+        "field": "faqs",
+        "old": "Mac-only v0.3.0 FAQ set",
+        "new": "Updated answers plus FAQs on running locally, Windows/Linux, oMLX/Ollama and the usage limit"
+      }
+    ],
+    "reason": "Full refresh for v1.0.0: Linux and Windows, new model tiers, setup section, new FAQs",
+    "queries": [
+      "claude local",
+      "claude code ローカルllm"
+    ],
+    "baseline": {
+      "position": 9.1,
+      "impressions": 133,
+      "clicks": 1,
+      "ctr": 0.007518796992481203,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "8fff33ab-6626-417d-a90d-65d7902954e0",
+    "slug": "/zh/power-local-llm/claude-code-local-review",
+    "date": "2026-12-13T15:16:46.699Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "claude-code-local 是一个非官方的开源 MLX 服务器，让 Claude Code CLI 可以在 Apple Silicon 上运行本地开源权重模型，而非 Anthropic 的 Claude 模型。",
+        "new": "claude-code-local是非官方开源服务器，让Claude Code CLI在Mac、Linux或Windows上用本地开放权重模型运行，而不是调用Anthropic的云端Claude。"
+      },
+      {
+        "field": "faqs",
+        "old": "Mac-only v0.3.0 FAQ set",
+        "new": "Updated answers plus FAQs on running locally, Windows/Linux, oMLX/Ollama and the usage limit"
+      }
+    ],
+    "reason": "Full refresh for v1.0.0: Linux and Windows, new model tiers, setup section, new FAQs",
+    "queries": [
+      "claude code 本地模型",
+      "claude本地"
+    ],
+    "baseline": {
+      "position": 7.79,
+      "impressions": 170,
+      "clicks": 3,
+      "ctr": 0.01764705882352941,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "a601c112-44c6-42fb-b634-b7698fca2c6f",
+    "slug": "/es/power-local-llm/claude-code-local-review",
+    "date": "2026-12-13T15:16:46.823Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "claude-code-local es un servidor MLX no oficial y de código abierto que permite que la CLI de Claude Code funcione con modelos locales de peso abierto en Apple Silicon, no con el Claude real de Anthropic.",
+        "new": "claude-code-local: servidor no oficial y de código abierto para usar la CLI de Claude Code en local con modelos abiertos en Mac, Linux o Windows."
+      },
+      {
+        "field": "faqs",
+        "old": "Mac-only v0.3.0 FAQ set",
+        "new": "Updated answers plus FAQs on running locally, Windows/Linux, oMLX/Ollama and the usage limit"
+      }
+    ],
+    "reason": "Full refresh for v1.0.0: Linux and Windows, new model tiers, setup section, new FAQs",
+    "queries": [
+      "claude local",
+      "claude en local",
+      "claude code local",
+      "claude code en local"
+    ],
+    "baseline": {
+      "position": 8.07,
+      "impressions": 678,
+      "clicks": 3,
+      "ctr": 0.004424778761061947,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "39c93fca-bd15-4f3e-a0e4-982475dfa4cb",
+    "slug": "/pt/power-local-llm/claude-code-local-review",
+    "date": "2026-12-13T15:16:46.948Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "O claude-code-local é um servidor MLX não oficial e open source que permite rodar a CLI do Claude Code contra modelos open-weight locais no Apple Silicon, não o Claude da Anthropic.",
+        "new": "claude-code-local: servidor open source não oficial que roda a CLI do Claude Code com modelos abertos locais em um computador com Mac, Linux ou Windows."
+      },
+      {
+        "field": "faqs",
+        "old": "Mac-only v0.3.0 FAQ set",
+        "new": "Updated answers plus FAQs on running locally, Windows/Linux, oMLX/Ollama and the usage limit"
+      }
+    ],
+    "reason": "Full refresh for v1.0.0: Linux and Windows, new model tiers, setup section, new FAQs",
+    "queries": [
+      "claude local",
+      "claude code local",
+      "local claude code"
+    ],
+    "baseline": {
+      "position": 9.67,
+      "impressions": 325,
+      "clicks": 1,
+      "ctr": 0.003076923076923077,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "1b1508eb-57b7-4960-94e0-578a2d3a2764",
+    "slug": "/ar/power-local-llm/claude-code-local-review",
+    "date": "2026-12-13T15:16:47.070Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "claude-code-local خادم MLX غير رسمي ومفتوح المصدر يتيح لأداة Claude Code CLI العمل مع نماذج مفتوحة الأوزان محليًا على Apple Silicon، وليس نموذج Claude الفعلي من Anthropic.",
+        "new": "claude-code-local خادم مفتوح المصدر غير رسمي يتيح تشغيل واجهة Claude Code مع نماذج مفتوحة محلية على Mac أو Linux أو Windows."
+      },
+      {
+        "field": "faqs",
+        "old": "Mac-only v0.3.0 FAQ set",
+        "new": "Updated answers plus FAQs on running locally, Windows/Linux, oMLX/Ollama and the usage limit"
+      }
+    ],
+    "reason": "Full refresh for v1.0.0: Linux and Windows, new model tiers, setup section, new FAQs",
+    "baseline": {
+      "position": 5,
+      "impressions": 16,
+      "clicks": 1,
+      "ctr": 0.0625,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "c103dea1-2b24-4ac3-b4fb-94168144a7c2",
+    "slug": "/ko/power-local-llm/claude-code-local-review",
+    "date": "2026-12-13T15:16:47.194Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "claude-code-local은 Claude Code CLI가 Anthropic의 Claude가 아닌 Apple Silicon 기반 로컬 오픈 웨이트 모델과 연동되도록 해주는 비공식 오픈소스 MLX 서버입니다.",
+        "new": "claude-code-local은 비공식 오픈소스 서버로, Claude Code CLI를 Mac, Linux, Windows에서 로컬 오픈 모델로 실행하게 해 줍니다."
+      },
+      {
+        "field": "faqs",
+        "old": "Mac-only v0.3.0 FAQ set",
+        "new": "Updated answers plus FAQs on running locally, Windows/Linux, oMLX/Ollama and the usage limit"
+      }
+    ],
+    "reason": "Full refresh for v1.0.0: Linux and Windows, new model tiers, setup section, new FAQs",
+    "queries": [
+      "claude code local",
+      "claude-code-local"
+    ],
+    "baseline": {
+      "position": 6.57,
+      "impressions": 154,
+      "clicks": 7,
+      "ctr": 0.045454545454545456,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "4486c7c9-5726-418c-ad95-daed6069cf22",
+    "slug": "/power-local-llm/hermes-agent-review",
+    "date": "2026-12-13T15:16:47.329Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "no cost section; no use-case, model or telemetry FAQ",
+        "new": "cost section and table; 3 new FAQs; updated cost and CVE answers"
+      }
+    ],
+    "reason": "full refresh: cost section, new FAQs, version and CVE update",
+    "queries": [
+      "hermes agent review",
+      "is hermes agent free and safe",
+      "hermes agent license",
+      "hermes agent ai self-hosted"
+    ],
+    "baseline": {
+      "position": 15.72,
+      "impressions": 820,
+      "clicks": 1,
+      "ctr": 0.0012195121951219512,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "01c6022f-adb3-4806-a56d-e46fe873f279",
+    "slug": "/de/power-local-llm/hermes-agent-review",
+    "date": "2026-12-13T15:16:47.454Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "no cost section; no use-case, model or telemetry FAQ",
+        "new": "cost section and table; 3 new FAQs; updated cost and CVE answers"
+      }
+    ],
+    "reason": "full refresh: cost section, new FAQs, version and CVE update",
+    "queries": [
+      "hermes agent kosten",
+      "hermes agent",
+      "hermes ki",
+      "hermes agent erfahrungen"
+    ],
+    "baseline": {
+      "position": 8.39,
+      "impressions": 1559,
+      "clicks": 20,
+      "ctr": 0.012828736369467608,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "51096d18-526d-49bb-a559-399e6598e3e3",
+    "slug": "/fr/power-local-llm/hermes-agent-review",
+    "date": "2026-12-13T15:16:47.580Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "no cost section; no use-case, model or telemetry FAQ",
+        "new": "cost section and table; 3 new FAQs; updated cost and CVE answers"
+      }
+    ],
+    "reason": "full refresh: cost section, new FAQs, version and CVE update",
+    "queries": [
+      "prix de hermes agent",
+      "hermes agent avis",
+      "hermes agent prix",
+      "sécurité hermes agent"
+    ],
+    "baseline": {
+      "position": 13.41,
+      "impressions": 537,
+      "clicks": 8,
+      "ctr": 0.0148975791433892,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "cc0f354b-c0cc-4f98-a375-d0ad706a46fb",
+    "slug": "/es/power-local-llm/hermes-agent-review",
+    "date": "2026-12-13T15:16:47.702Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "no cost section; no use-case, model or telemetry FAQ",
+        "new": "cost section and table; 3 new FAQs; updated cost and CVE answers"
+      }
+    ],
+    "reason": "full refresh: cost section, new FAQs, version and CVE update",
+    "queries": [
+      "cuánto cuesta hermes agent",
+      "seguridad de hermes agent",
+      "casos de uso de hermes agent"
+    ],
+    "baseline": {
+      "position": 16.7,
+      "impressions": 381,
+      "clicks": 1,
+      "ctr": 0.0026246719160104987,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "e8b9cc25-1953-434f-9bbe-be040db461e7",
+    "slug": "/zh/power-local-llm/hermes-agent-review",
+    "date": "2026-12-13T15:16:47.827Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "no cost section; no use-case, model or telemetry FAQ",
+        "new": "cost section and table; 3 new FAQs; updated cost and CVE answers"
+      }
+    ],
+    "reason": "full refresh: cost section, new FAQs, version and CVE update",
+    "queries": [
+      "hermes agent评价",
+      "hermes agent价格"
+    ],
+    "baseline": {
+      "position": 11.12,
+      "impressions": 101,
+      "clicks": 1,
+      "ctr": 0.009900990099009901,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "ac36091f-7b1c-4ca4-9e55-cb44aed19108",
+    "slug": "/ar/power-local-llm/hermes-agent-review",
+    "date": "2026-12-13T15:16:47.952Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "no cost section; no use-case, model or telemetry FAQ",
+        "new": "cost section and table; 3 new FAQs; updated cost and CVE answers"
+      }
+    ],
+    "reason": "full refresh: cost section, new FAQs, version and CVE update",
+    "queries": [
+      "ما هو hermes agent",
+      "hermes agent شرح"
+    ],
+    "baseline": {
+      "position": 5.66,
+      "impressions": 41,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "64f3e482-e752-45fb-bb76-39fafe86ad7d",
+    "slug": "/ko/power-local-llm/hermes-agent-review",
+    "date": "2026-12-13T15:16:48.080Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "no cost section; no use-case, model or telemetry FAQ",
+        "new": "cost section and table; 3 new FAQs; updated cost and CVE answers"
+      }
+    ],
+    "reason": "full refresh: cost section, new FAQs, version and CVE update",
+    "queries": [
+      "hermes agent 후기",
+      "hermes agent license"
+    ],
+    "baseline": {
+      "position": 8.11,
+      "impressions": 72,
+      "clicks": 2,
+      "ctr": 0.027777777777777776,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "ee993ffd-2abe-46ff-8fc5-bbfb4e5fb370",
+    "slug": "/prompt-engineering/best-prompt-engineering-ides",
+    "date": "2026-12-13T15:16:48.218Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Cursor plans start at $8/month; LM Studio is $0 after hardware. Six prompt engineering IDEs, each optimized for a different use case. Here's which one fits yours.",
+        "new": "Grok Build (formerly Cursor) paid plans start at $8/month; LM Studio is free to use. Six prompt engineering IDEs compared by use case. Which fits you?"
+      },
+      {
+        "field": "faqs",
+        "old": "8 FAQs (DE 10)",
+        "new": "10 FAQs (DE 12): playground vs versioned prompt IDE, free prompt IDE"
+      }
+    ],
+    "reason": "Full refresh: Cursor renamed to Grok Build, models and prices updated, two FAQs added, 9 locales",
+    "queries": [
+      "prompt ide",
+      "what is the best prompt engineering platform",
+      "best user-friendly platforms for prompt engineering",
+      "prompt engineering ide"
+    ],
+    "baseline": {
+      "position": 11.67,
+      "impressions": 668,
+      "clicks": 7,
+      "ctr": 0.010479041916167664,
+      "period": "EN 28d 2026-11-16 to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "2428e75a-0d74-4204-b7f4-ed8c07312263",
+    "slug": "/power-local-llm/laria-review",
+    "date": "2026-12-13T15:16:48.355Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "3 FAQs, listing data of 2026-10-26",
+        "new": "7 FAQs (offline, price, data sent, slowness), updated privacy, price and rating facts"
+      }
+    ],
+    "queries": [
+      "laria",
+      "laria local ai assistant",
+      "laria ai"
+    ],
+    "baseline": {
+      "position": 7.47,
+      "impressions": 615,
+      "clicks": 25,
+      "ctr": 0.04065040650406504,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "b4bd409e-0bde-4a1c-bff2-d3e0e31948da",
+    "slug": "/de/power-local-llm/laria-review",
+    "date": "2026-12-13T15:16:48.477Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "3 FAQs, listing data of 2026-10-26",
+        "new": "7 FAQs (offline, price, data sent, slowness), updated privacy, price and rating facts"
+      }
+    ],
+    "queries": [
+      "laria"
+    ],
+    "baseline": {
+      "position": 7.3,
+      "impressions": 171,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "0acab1b3-4e22-4d0e-ad79-27e5482fb0a6",
+    "slug": "/es/power-local-llm/laria-review",
+    "date": "2026-12-13T15:16:48.602Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "3 FAQs, listing data of 2026-10-26",
+        "new": "7 FAQs (offline, price, data sent, slowness), updated privacy, price and rating facts"
+      }
+    ],
+    "queries": [
+      "laria"
+    ],
+    "baseline": {
+      "position": 5.89,
+      "impressions": 83,
+      "clicks": 2,
+      "ctr": 0.024096385542168676,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d5d75dd3-4ef5-4b3e-ba4d-a350833df9f5",
+    "slug": "/fr/power-local-llm/laria-review",
+    "date": "2026-12-13T15:16:48.723Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "3 FAQs, listing data of 2026-10-26",
+        "new": "7 FAQs (offline, price, data sent, slowness), updated privacy, price and rating facts"
+      }
+    ],
+    "queries": [
+      "laria"
+    ],
+    "baseline": {
+      "position": 6.4,
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "04b0d4ed-1c45-425c-a27d-afe9b0091db9",
+    "slug": "/ja/power-local-llm/laria-review",
+    "date": "2026-12-13T15:16:48.848Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "3 FAQs, listing data of 2026-10-26",
+        "new": "7 FAQs (offline, price, data sent, slowness), updated privacy, price and rating facts"
+      }
+    ],
+    "queries": [
+      "laria",
+      "laria ai"
+    ],
+    "baseline": {
+      "position": 3.59,
+      "impressions": 29,
+      "clicks": 4,
+      "ctr": 0.13793103448275862,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "c751d412-0248-4b69-8d0c-0b6e164693a0",
+    "slug": "/zh/power-local-llm/laria-review",
+    "date": "2026-12-13T15:16:48.971Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "3 FAQs, listing data of 2026-10-26",
+        "new": "7 FAQs (offline, price, data sent, slowness), updated privacy, price and rating facts"
+      }
+    ],
+    "queries": [
+      "laria"
+    ],
+    "baseline": {
+      "position": 2,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "635f7955-c9a8-4f0d-9823-c032c081e3c8",
+    "slug": "/pt/power-local-llm/laria-review",
+    "date": "2026-12-13T15:16:49.093Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "3 FAQs, listing data of 2026-10-26",
+        "new": "7 FAQs (offline, price, data sent, slowness), updated privacy, price and rating facts"
+      }
+    ],
+    "queries": [
+      "laria",
+      "laria ai"
+    ],
+    "baseline": {
+      "position": 7.48,
+      "impressions": 33,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "ea9efbd5-b742-480a-93cd-380bb80ad51f",
+    "slug": "/ar/power-local-llm/laria-review",
+    "date": "2026-12-13T15:16:49.217Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "3 FAQs, listing data of 2026-10-26",
+        "new": "7 FAQs (offline, price, data sent, slowness), updated privacy, price and rating facts"
+      }
+    ],
+    "queries": [
+      "laria"
+    ],
+    "baseline": {
+      "position": 9.6,
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "fea0adb6-70ee-4e53-bba3-e97f7a1e2dd8",
+    "slug": "/ko/power-local-llm/laria-review",
+    "date": "2026-12-13T15:16:49.341Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "3 FAQs, listing data of 2026-10-26",
+        "new": "7 FAQs (offline, price, data sent, slowness), updated privacy, price and rating facts"
+      }
+    ],
+    "queries": [
+      "laria"
+    ],
+    "baseline": {
+      "position": 4.75,
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "448c58aa-9296-4db0-b581-c185568e2403",
+    "slug": "/power-local-llm/openmontage-review",
+    "date": "2026-12-13T15:16:49.476Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "5 FAQs; repo, Studio and budget facts from 2026-10-17",
+        "new": "11 FAQs (free, install, GPU, budget limits, commercial use, EU); facts refreshed 2026-12-13"
+      }
+    ],
+    "queries": [
+      "openmontage claude code",
+      "is openmontage free",
+      "is open montage free",
+      "install open montage",
+      "open montage"
+    ],
+    "baseline": {
+      "position": 8.87,
+      "impressions": 956,
+      "clicks": 4,
+      "ctr": 0.0041841004184100415,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "3e013dcf-297a-46b4-8170-52d68a7d231e",
+    "slug": "/de/power-local-llm/openmontage-review",
+    "date": "2026-12-13T15:16:49.603Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "5 FAQs; repo, Studio and budget facts from 2026-10-17",
+        "new": "11 FAQs (free, install, GPU, budget limits, commercial use, EU); facts refreshed 2026-12-13"
+      }
+    ],
+    "queries": [
+      "openmontage",
+      "open montage"
+    ],
+    "baseline": {
+      "position": 8.8,
+      "impressions": 144,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "545e75eb-f9ae-4131-98dd-63e70bb8d958",
+    "slug": "/fr/power-local-llm/openmontage-review",
+    "date": "2026-12-13T15:16:49.727Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "5 FAQs; repo, Studio and budget facts from 2026-10-17",
+        "new": "11 FAQs (free, install, GPU, budget limits, commercial use, EU); facts refreshed 2026-12-13"
+      }
+    ],
+    "queries": [
+      "openmontage",
+      "open montage",
+      "openmontage claude"
+    ],
+    "baseline": {
+      "position": 8.24,
+      "impressions": 668,
+      "clicks": 4,
+      "ctr": 0.005988023952095809,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "323e59bc-e1d3-46a5-838d-fdd249cff20d",
+    "slug": "/es/power-local-llm/openmontage-review",
+    "date": "2026-12-13T15:16:49.848Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "5 FAQs; repo, Studio and budget facts from 2026-10-17",
+        "new": "11 FAQs (free, install, GPU, budget limits, commercial use, EU); facts refreshed 2026-12-13"
+      }
+    ],
+    "queries": [
+      "openmontage",
+      "open montage",
+      "openmontaje"
+    ],
+    "baseline": {
+      "position": 8.27,
+      "impressions": 608,
+      "clicks": 4,
+      "ctr": 0.006578947368421052,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d874a5fe-08f4-4834-9aba-cf71034df32b",
+    "slug": "/pt/power-local-llm/openmontage-review",
+    "date": "2026-12-13T15:16:49.970Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "5 FAQs; repo, Studio and budget facts from 2026-10-17",
+        "new": "11 FAQs (free, install, GPU, budget limits, commercial use, EU); facts refreshed 2026-12-13"
+      }
+    ],
+    "queries": [
+      "open montage",
+      "openmontage video"
+    ],
+    "baseline": {
+      "position": 12.9,
+      "impressions": 29,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "00328d0b-ac57-41ae-b1e0-3ffa1dc2b752",
+    "slug": "/ja/power-local-llm/openmontage-review",
+    "date": "2026-12-13T15:16:50.092Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "5 FAQs; repo, Studio and budget facts from 2026-10-17",
+        "new": "11 FAQs (free, install, GPU, budget limits, commercial use, EU); facts refreshed 2026-12-13"
+      }
+    ],
+    "queries": [
+      "openmontage",
+      "openmontage studio"
+    ],
+    "baseline": {
+      "position": 8.55,
+      "impressions": 84,
+      "clicks": 1,
+      "ctr": 0.011904761904761904,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "79017a52-160a-4791-9c6d-78b052371c4a",
+    "slug": "/zh/power-local-llm/openmontage-review",
+    "date": "2026-12-13T15:16:50.216Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "5 FAQs; repo, Studio and budget facts from 2026-10-17",
+        "new": "11 FAQs (free, install, GPU, budget limits, commercial use, EU); facts refreshed 2026-12-13"
+      }
+    ],
+    "queries": [
+      "openmontage是什么"
+    ],
+    "baseline": {
+      "position": 7.93,
+      "impressions": 110,
+      "clicks": 2,
+      "ctr": 0.01818181818181818,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "5c1190c6-e520-4ce2-9931-87b0c3864e71",
+    "slug": "/ar/power-local-llm/openmontage-review",
+    "date": "2026-12-13T15:16:50.338Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "5 FAQs; repo, Studio and budget facts from 2026-10-17",
+        "new": "11 FAQs (free, install, GPU, budget limits, commercial use, EU); facts refreshed 2026-12-13"
+      }
+    ],
+    "queries": [
+      "openmontage",
+      "اوبن مونتاج",
+      "متطلبات التشغيل"
+    ],
+    "baseline": {
+      "position": 6.32,
+      "impressions": 125,
+      "clicks": 5,
+      "ctr": 0.04,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "ac385013-9f5f-4c4b-b3d8-d981ea133ce1",
+    "slug": "/ko/power-local-llm/openmontage-review",
+    "date": "2026-12-13T15:16:50.463Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "5 FAQs; repo, Studio and budget facts from 2026-10-17",
+        "new": "11 FAQs (free, install, GPU, budget limits, commercial use, EU); facts refreshed 2026-12-13"
+      }
+    ],
+    "queries": [
+      "openmontage",
+      "오픈몽타주",
+      "오픈몬테이지"
+    ],
+    "baseline": {
+      "position": 6.95,
+      "impressions": 344,
+      "clicks": 9,
+      "ctr": 0.02616279069767442,
+      "period": "2026-11-16..2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "b0f06873-1390-4b1f-abe5-97242784d611",
+    "slug": "/prompt-engineering/how-prompt-engineering-evolved",
+    "date": "2026-12-13T15:16:50.598Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "12 FAQs plus is-it-dead section"
+      }
+    ],
+    "reason": "Full refresh: added is-it-dead section, two FAQs, iterative prompting and context engineering content, new timeline row",
+    "queries": [
+      "the end of prompt engineering",
+      "when did prompt engineering start",
+      "is prompt engineering dead",
+      "evolution of prompt engineering"
+    ],
+    "baseline": {
+      "position": 7.78,
+      "impressions": 198,
+      "clicks": 1,
+      "ctr": 0.005050505050505051,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "d26d2b69-ebe0-4938-96f2-e947dfa515c2",
+    "slug": "/de/prompt-engineering/how-prompt-engineering-evolved",
+    "date": "2026-12-13T15:16:50.723Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "12 FAQs plus is-it-dead section"
+      }
+    ],
+    "reason": "Full refresh: added is-it-dead section, two FAQs, iterative prompting and context engineering content, new timeline row",
+    "queries": [
+      "prompt engineering",
+      "prompt engineer",
+      "ist prompt engineering ein neuer skill?"
+    ],
+    "baseline": {
+      "position": 22.07,
+      "impressions": 80,
+      "clicks": 2,
+      "ctr": 0.025,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "32e325c8-0feb-4baf-a52c-bf0caf299eaf",
+    "slug": "/fr/prompt-engineering/how-prompt-engineering-evolved",
+    "date": "2026-12-13T15:16:50.845Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "12 FAQs plus is-it-dead section"
+      }
+    ],
+    "reason": "Full refresh: added is-it-dead section, two FAQs, iterative prompting and context engineering content, new timeline row",
+    "queries": [
+      "ingénierie de prompt",
+      "prompt engineering"
+    ],
+    "baseline": {
+      "position": 4.49,
+      "impressions": 140,
+      "clicks": 2,
+      "ctr": 0.014285714285714285,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "29e53339-7f18-446c-bcd9-34ef467d8d01",
+    "slug": "/es/prompt-engineering/how-prompt-engineering-evolved",
+    "date": "2026-12-13T15:16:50.969Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "12 FAQs plus is-it-dead section"
+      }
+    ],
+    "reason": "Full refresh: added is-it-dead section, two FAQs, iterative prompting and context engineering content, new timeline row",
+    "queries": [
+      "prompt engg"
+    ],
+    "baseline": {
+      "position": 5.05,
+      "impressions": 247,
+      "clicks": 5,
+      "ctr": 0.020242914979757085,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "345ec1ce-8a52-403b-9ca1-0510f35d3d3b",
+    "slug": "/pt/prompt-engineering/how-prompt-engineering-evolved",
+    "date": "2026-12-13T15:16:51.093Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "12 FAQs plus is-it-dead section"
+      }
+    ],
+    "reason": "Full refresh: added is-it-dead section, two FAQs, iterative prompting and context engineering content, new timeline row",
+    "queries": [
+      "prompt engineering",
+      "prompting ativo",
+      "o que é engenharia de prompt para profissionais"
+    ],
+    "baseline": {
+      "position": 6.77,
+      "impressions": 763,
+      "clicks": 2,
+      "ctr": 0.002621231979030144,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "20813931-50db-40d4-a89c-723af80f02c4",
+    "slug": "/ja/prompt-engineering/how-prompt-engineering-evolved",
+    "date": "2026-12-13T15:16:51.216Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "12 FAQs plus is-it-dead section"
+      }
+    ],
+    "reason": "Full refresh: added is-it-dead section, two FAQs, iterative prompting and context engineering content, new timeline row",
+    "queries": [
+      "プロンプトエンジニアリング 終わり",
+      "プロンプトエンジニアリング 古い",
+      "プロンプトエンジニアリング オワコン"
+    ],
+    "baseline": {
+      "position": 6.36,
+      "impressions": 303,
+      "clicks": 5,
+      "ctr": 0.0165016501650165,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "797cff39-1a0c-4e9f-9743-aa0cb0c98baa",
+    "slug": "/zh/prompt-engineering/how-prompt-engineering-evolved",
+    "date": "2026-12-13T15:16:51.336Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "12 FAQs plus is-it-dead section"
+      }
+    ],
+    "reason": "Full refresh: added is-it-dead section, two FAQs, iterative prompting and context engineering content, new timeline row",
+    "baseline": {
+      "position": 6.48,
+      "impressions": 134,
+      "clicks": 5,
+      "ctr": 0.03731343283582089,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "db642d7c-ab8b-415e-b483-9650fd64cb3e",
+    "slug": "/ar/prompt-engineering/how-prompt-engineering-evolved",
+    "date": "2026-12-13T15:16:51.458Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "12 FAQs plus is-it-dead section"
+      }
+    ],
+    "reason": "Full refresh: added is-it-dead section, two FAQs, iterative prompting and context engineering content, new timeline row",
+    "queries": [
+      "هندسة البرومبت"
+    ],
+    "baseline": {
+      "position": 5.18,
+      "impressions": 28,
+      "clicks": 2,
+      "ctr": 0.07142857142857142,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "3d5cf48a-83f1-496c-a446-073d9e2d87bc",
+    "slug": "/ko/prompt-engineering/how-prompt-engineering-evolved",
+    "date": "2026-12-13T15:16:51.580Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "10 FAQs",
+        "new": "12 FAQs plus is-it-dead section"
+      }
+    ],
+    "reason": "Full refresh: added is-it-dead section, two FAQs, iterative prompting and context engineering content, new timeline row",
+    "queries": [
+      "반복적 프롬프트 기술"
+    ],
+    "baseline": {
+      "position": 7.86,
+      "impressions": 146,
+      "clicks": 5,
+      "ctr": 0.03424657534246575,
+      "period": "28d to 2026-12-13"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "64b79999-295c-4909-86b7-bf7e1004fc9d",
+    "slug": "uncensored-local-llm-creative-writing-ethics",
+    "date": "2026-12-13T15:16:51.714Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "R1 licence not shown; Hermes 3 guardrail claim; wrong model names in pictures and deck; no newer abliterated bases or system prompt example",
+        "new": "licence and model names corrected; pictures and deck fixed; Qwen3.8/Gemma 4 abliterated note; adult fiction system prompt example; text-only note"
+      }
+    ],
+    "queries": [
+      "uncensored llm",
+      "nsfw llm",
+      "best uncensored llm",
+      "best nsfw llm",
+      "nsfw llm system prompt"
+    ],
+    "baseline": {
+      "position": 5.9,
+      "impressions": 136049,
+      "clicks": 8604,
+      "ctr": 0.0632419201905196,
+      "period": "2026-11-16..2026-12-13 (EN)"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
   }
 ]
