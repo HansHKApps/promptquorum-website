@@ -1,0 +1,1843 @@
+
+## 2026-12-13 (vs origin/main)
+- At WWDC 2026 (8 June, Tim Cook's final WWDC keynote as CEO), Apple rebuilt Apple Intelligence on models developed with Google, running both on your device and on Private Cloud Compute. Siri AI followed in beta on 14 September 2026. For anyone running local LLMs, the question is what runs on your dev
+- Apple Intelligence runs on-device models and Private Cloud Compute, partly on Google Cloud. How it compares with running your own local LLM.
+- AFM 3 Core Advanced devices
+- **Apple Intelligence is a hybrid, not one local LLM: small Apple models run on your device, and larger ones run on Private Cloud Compute, including on NVIDIA GPUs in Google Cloud. A self-hosted local LLM gives you open weights, your choice of model and fully offline use.**
+- Only partly. Apple Intelligence runs some requests on your device (AFM 3 Core or AFM 3 Core Advanced) and sends others to Private Cloud Compute, on Apple silicon servers or, for the most demanding tasks, on NVIDIA GPUs in Google Cloud. That is not the same as running your own open-weight model.
+- On device: AFM 3 Core (3B) or AFM 3 Core Advanced (20B total, 1–4B active per request)
+- Private Cloud Compute on Apple silicon: AFM 3 Cloud and the image model
+- Private Cloud Compute on Google Cloud: AFM 3 Cloud Pro, on NVIDIA GPUs
+- Siri AI is in beta in six languages; not on iPhone or iPad in the EU
+- Apple has not published a tokens-per-second figure for its on-device models
+- Google Helped Build the Models
+- Devices, Languages and Benchmarks
+- Try Apple's Model in Terminal
+- **Apple Intelligence is a hybrid**: models on your device, plus Private Cloud Compute on Apple silicon and, for AFM 3 Cloud Pro, on NVIDIA GPUs in Google Cloud.
+- **Apple's models were built with Google**, including the on-device ones. A request handled on device is still processed on your own chip.
+- **AFM 3 Core Advanced has 20B parameters** and activates 1–4B per request. It needs newer hardware, on Mac and iPad at least 12 GB of memory.
+- **A self-hosted local LLM gives control Apple does not**: open weights, your choice of model and quantization, and fully offline use.
+- **Siri AI is in beta** in English, French, Japanese, Korean, Portuguese and Spanish. It is not on iPhone or iPad in the EU and does not work in mainland China.
+- **EU/GDPR**: on-device processing avoids a transfer for that request, but it does not make a workload compliant by itself.
+- WWDC 2026 opened on 8 June. Apple announced a new Apple Intelligence architecture and Siri AI, with a dedicated Siri app that syncs conversation history through iCloud. Siri AI began rolling out in beta, in English, on 14 September 2026 with iOS 27, iPadOS 27, macOS 27, watchOS 27 and visionOS 27. F
+- The models behind it are Apple's third-generation Apple Foundation Models: five models that Apple describes as custom-built in collaboration with Google. On 13 October, Apple also announced HomeView, a smart home hub with a 7-inch display, sold from 13 November from $299 (US price) and not sold in t
+- At WWDC 2026, Apple announced a hybrid Apple Intelligence: on-device AFM models plus Private Cloud Compute, which extends to NVIDIA GPUs in Google Cloud for the largest model, AFM 3 Cloud Pro.
+- Apple Intelligence is Apple's set of AI features. Some requests are processed by a model on your iPhone, iPad or Mac. Others go to Apple's Private Cloud Compute, and the most demanding ones can run on Google Cloud servers that Apple has set up as part of Private Cloud Compute.
+- Apple Intelligence uses three places to run a model. Apple has not published the rules that decide which one handles a given request.
+- Your Apple chip (AFM 3 Core / Core Advanced)
+- Everyday text tasks, dictation, personal data index
+- No, processed on your device
+- Server requests (AFM 3 Cloud, image model)
+- No, runs on Apple silicon
+- NVIDIA GPUs in Google Cloud
+- AFM 3 Cloud Pro: agentic tool use, complex reasoning
+- Yes, Google Cloud hardware
+- Apple Intelligence runs models on your device, on Private Cloud Compute with Apple silicon, and for AFM 3 Cloud Pro on Private Cloud Compute with NVIDIA GPUs in Google Cloud.
+- Google Helped Build the Models, but Gemini Is Not What Runs
+- Apple says its third-generation models were custom-built in collaboration with Google, and Apple's security team writes that the technologies behind Google's Gemini models were used to build them, from on-device to cloud. The models you get are Apple Foundation Models. For privacy, the deciding poin
+- AFM 3 Cloud Pro runs on NVIDIA GPUs in Google Cloud. Apple treats this as an extension of Private Cloud Compute: it says it keeps control of the software, that user data is never stored or shared, including with Apple, and that the software images are published for researchers to inspect.
+- Google and Apple announced the multi-year collaboration on 12 January 2026. Apple has not published the size of AFM 3 Cloud Pro.
+- Google helped build Apple's Foundation Models, but on-device requests are processed on your device, and the Google Cloud tier runs as part of Apple's Private Cloud Compute.
+- Apple's on-device model and a self-hosted open-weight model both run on local hardware, but they differ in size, control and openness:
+- 20B total; 1–4B active per request
+- Your choice, as memory allows
+- Part of the OS; you cannot swap it
+- Any model, quantization or tool
+- On-device yes; server features no
+- Fully offline with a local model
+- Server requests leave for PCC
+- Prompts stay on your machine
+- Closed weights; Apple platforms
+- Open weights; many can be fine-tuned
+- Ship with Apple OS updates
+- AFM 3 Core Advanced has 20B parameters, 1–4B active per request, with closed weights. Self-hosted local LLMs such as Qwen, Llama or Gemma have open weights and give you full control.
+- Does your data stay on your device? It depends on where the request is processed, and Apple does not show this for every request.
+- Dictation, searching your own files
+- Siri AI question or long summary
+- Creating an image in Image Playground
+- Complex reasoning or agent tasks
+- Self-hosted model via Ollama
+- Do not put medical notes, legal documents or confidential business data into a feature unless you know where it is processed. With a local model on your own hardware you can check this yourself, for example by running it with the network turned off.
+- Devices, Languages and Benchmarks for Apple's Models
+- AFM 3 Core Advanced, the larger on-device model, runs on iPhone Duo, iPhone 18 Pro and Pro Max, iPhone Air, iPhone 17 Pro and Pro Max, iPad with M4 or later and Mac with M3 or later (both with at least 12 GB of memory) and Apple Vision Pro with M5. Other Apple Intelligence devices include iPhone 15 
+- Siri AI needs the device and Siri language set to English, French, Japanese, Korean, Portuguese or Spanish. German is supported by Apple Intelligence but not yet by Siri AI. In the EU, Siri AI is available on Mac and Vision Pro but not on iPhone, iPad or Apple Watch. It does not work with a mainland
+- Benchmarks: Apple reports its own human evaluations, not speed. Testers preferred AFM 3 Core on 45.6% of general text prompts against 23.3% for the 2025 model, and dictation with Core Advanced on 44.7% against 17.6% for the previous system. Apple has not published a tokens-per-second figure, and Pro
+- Try Apple's On-Device Model in Terminal With fm
+- macOS 27 comes with a command line tool called fm. On a Mac with Apple Intelligence turned on, fm chat starts a conversation and fm respond answers a single prompt. By default it uses the on-device model; adding --model pcc sends the prompt to Private Cloud Compute instead, so leave that option out 
+- This is a quick way to compare Apple's model with a local model in Ollama on your own prompts.
+- For developers, the main change is access. The Foundation Models framework lets apps call Apple's on-device model, and App Intents schemas let Siri AI find an app's content and run its actions. Developers in the App Store Small Business Program with fewer than 2 million first-time downloads can use 
+- This is functionally parallel to GEO (Generative Engine Optimization). Instead of structuring content for AI search crawlers, you structure the actions and content your app exposes to the system model.
+- For businesses under GDPR: on-device processing keeps that request on the device. Requests handled by Private Cloud Compute leave it, Apple does not state for each request which location serves it, and Google Cloud is involved for Cloud Pro. Ask your legal team whether your use needs a DPIA and a tr
+- Apple has made on-device AI part of everyday devices, which supports the case for local processing. Apple Intelligence is still a closed-weight hybrid: a step toward local AI, not a replacement for running your own models.
+- If privacy is your main reason, note the limits: server requests leave your device, one server tier runs on Google Cloud hardware, and you control neither the weights, the routing nor the update schedule.
+- With a self-hosted local LLM such as Qwen, Llama or Gemma, you can check yourself that prompts and answers stay on your own hardware. Apple's on-device model narrows the gap for everyday tasks, but you still have to trust Apple.
+- For EU users: Siri AI is not on iPhone or iPad for now. If you need an assistant there that works offline, a local model app is an option to look at.
+- [Local Smart Home Complete Guide](/smart-home/local-smart-home-complete-guide) — smart-home hubs and local AI
+- Only partly. Some requests run locally on your device with AFM 3 Core or AFM 3 Core Advanced. Others run on Private Cloud Compute, on Apple silicon or, for AFM 3 Cloud Pro, on NVIDIA GPUs in Google Cloud. A local LLM that you host yourself processes every prompt on your own machine.
+- Not Gemini itself. Apple says its Foundation Models, including the on-device ones, were built in collaboration with Google using the technologies behind Gemini. What runs on your iPhone is an Apple model, and requests it handles are processed on the phone.
+- Requests served by AFM 3 Cloud Pro are processed on NVIDIA GPUs in Google Cloud, as part of Apple's Private Cloud Compute. Apple says user data there is never stored or shared, including with Apple. On-device requests do not leave your device.
+- There are two. AFM 3 Core is a 3-billion-parameter dense model. AFM 3 Core Advanced has 20 billion parameters in total and activates 1 to 4 billion per request, loading the rest from flash storage only when needed.
+- Yes. Ollama is free and runs open-weight models such as Qwen, Llama or Gemma on your own computer; on Apple silicon it can use Apple's MLX framework. You choose the model, can use it offline and can inspect the weights. See [What Are Local LLMs?](/local-llms/what-are-local-llms) to get started.
+- That depends on your use, and no tool is compliant by itself. On-device requests stay on the device. Server requests go to Private Cloud Compute, partly on Google Cloud. Businesses handling personal data should check which features they use and whether a DPIA is needed.
+- Does Siri work offline after iOS 27?
+- Partly. Apple says the Spotlight index and App Toolbox that Siri AI uses work entirely on device, while server-based features need a connection. Apple does not publish a full list of which requests work offline.
+- What happened to Apple's HomePad smart home hub?
+- Apple announced it on 13 October 2026 as HomeView. It runs HomeView software with Siri AI in beta (English at launch) and has been sold since 13 November from $299 (US price) in the US, UK, Canada, Australia, New Zealand, India and Singapore. It is not sold in the EU.
+- Which LLM does Apple Intelligence use?
+- Apple's own third-generation Apple Foundation Models: AFM 3 Core and AFM 3 Core Advanced on device, AFM 3 Cloud, AFM 3 Cloud Pro and an image model on Private Cloud Compute. They were built in collaboration with Google.
+- Which devices run AFM 3 Core Advanced?
+- iPhone Duo, iPhone 18 Pro and Pro Max, iPhone Air, iPhone 17 Pro and Pro Max, iPad with M4 or later and Mac with M3 or later with at least 12 GB of memory, and Apple Vision Pro with M5. Apple has published quality evaluations for it, but no tokens-per-second benchmark.
+- Can I run a local LLM on iOS 27?
+- Yes, in two ways. Apps can use Apple's on-device model through the Foundation Models framework, and third-party apps can run open-weight models on the iPhone itself. See [Mobile Local LLMs](/local-llms/mobile-local-llms).
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- Auf der WWDC 2026 (8. Juni, Tim Cooks letzte WWDC-Keynote als CEO) hat Apple Apple Intelligence auf Modellen neu aufgebaut, die mit Google entwickelt wurden und sowohl auf Ihrem Gerät als auch in Private Cloud Compute laufen. Siri AI folgte am 14. September 2026 als Beta. Wer lokale LLMs betreibt, w
+- Apple Intelligence nutzt Modelle auf dem Gerät und Private Cloud Compute, teils in der Google Cloud. Der Vergleich mit Ihrem eigenen lokalen LLM.
+- Apple Intelligence lokales LLM
+- **Apple Intelligence ist ein Hybrid und kein einzelnes lokales LLM: Kleine Apple-Modelle laufen auf Ihrem Gerät, größere in Private Cloud Compute, auch auf NVIDIA-GPUs in der Google Cloud. Ein selbst gehostetes lokales LLM bietet offene Gewichte, freie Modellwahl und vollständige Offline-Nutzung.**
+- Nur teilweise. Apple Intelligence bearbeitet manche Anfragen auf Ihrem Gerät (AFM 3 Core oder AFM 3 Core Advanced) und schickt andere an Private Cloud Compute, auf Server mit Apple Silicon oder bei den anspruchsvollsten Aufgaben auf NVIDIA-GPUs in der Google Cloud. Das ist nicht dasselbe wie ein eig
+- Auf dem Gerät: AFM 3 Core (3B) oder AFM 3 Core Advanced (20B insgesamt, 1–4B aktiv je Anfrage)
+- Private Cloud Compute auf Apple Silicon: AFM 3 Cloud und das Bildmodell
+- Private Cloud Compute in der Google Cloud: AFM 3 Cloud Pro auf NVIDIA-GPUs
+- Siri AI ist als Beta in sechs Sprachen verfügbar; in der EU nicht auf iPhone oder iPad
+- Apple hat für die Gerätemodelle keinen Wert für Tokens pro Sekunde veröffentlicht
+- Google half beim Bau der Modelle
+- Geräte, Sprachen und Benchmarks
+- Apples Modell im Terminal testen
+- **Apple Intelligence ist ein Hybrid**: Modelle auf Ihrem Gerät, dazu Private Cloud Compute auf Apple Silicon und für AFM 3 Cloud Pro auf NVIDIA-GPUs in der Google Cloud.
+- **Apples Modelle entstanden mit Google**, auch die auf dem Gerät. Eine lokal bearbeitete Anfrage wird trotzdem auf Ihrem eigenen Chip verarbeitet.
+- **AFM 3 Core Advanced hat 20B Parameter** und aktiviert 1–4B je Anfrage. Es braucht neuere Hardware, auf Mac und iPad mindestens 12 GB Arbeitsspeicher.
+- **Ein selbst gehostetes lokales LLM bietet Kontrolle, die Apple nicht bietet**: offene Gewichte, freie Wahl von Modell und Quantisierung, vollständige Offline-Nutzung.
+- **Siri AI ist eine Beta** auf Englisch, Französisch, Japanisch, Koreanisch, Portugiesisch und Spanisch. In der EU fehlt sie auf iPhone und iPad, in Festlandchina funktioniert sie nicht.
+- **EU/DSGVO**: Verarbeitung auf dem Gerät vermeidet für diese Anfrage eine Übermittlung, macht eine Anwendung aber nicht von selbst konform.
+- Die WWDC 2026 begann am 8. Juni. Apple kündigte eine neue Architektur für Apple Intelligence und Siri AI an, mit einer eigenen Siri-App, die den Gesprächsverlauf über iCloud synchronisiert. Siri AI startete am 14. September 2026 als Beta auf Englisch mit iOS 27, iPadOS 27, macOS 27, watchOS 27 und v
+- Dahinter steht die dritte Generation der Apple Foundation Models: fünf Modelle, die laut Apple eigens in Zusammenarbeit mit Google entwickelt wurden. Am 13. Oktober stellte Apple außerdem HomeView vor, eine Smart-Home-Zentrale mit 7-Zoll-Display, seit dem 13. November ab 299 US-Dollar (US-Preis) erh
+- Auf der WWDC 2026 kündigte Apple ein hybrides Apple Intelligence an: AFM-Modelle auf dem Gerät plus Private Cloud Compute, das für das größte Modell AFM 3 Cloud Pro auf NVIDIA-GPUs in der Google Cloud erweitert wurde.
+- Apple Intelligence sind Apples KI-Funktionen. Manche Anfragen verarbeitet ein Modell auf Ihrem iPhone, iPad oder Mac. Andere gehen an Apples Private Cloud Compute, und die anspruchsvollsten können auf Google-Cloud-Servern laufen, die Apple als Teil von Private Cloud Compute eingerichtet hat.
+- Apple Intelligence führt Modelle an drei Orten aus. Nach welchen Regeln eine Anfrage zugeteilt wird, hat Apple nicht veröffentlicht.
+- Ihr Apple-Chip (AFM 3 Core / Core Advanced)
+- Alltägliche Textaufgaben, Diktat, Index persönlicher Daten
+- Nein, auf Ihrem Gerät verarbeitet
+- Serveranfragen (AFM 3 Cloud, Bildmodell)
+- Nein, läuft auf Apple Silicon
+- NVIDIA-GPUs in der Google Cloud
+- AFM 3 Cloud Pro: Agenten-Werkzeuge, komplexes Schlussfolgern
+- Ja, Hardware der Google Cloud
+- Apple Intelligence führt Modelle auf Ihrem Gerät aus, in Private Cloud Compute mit Apple Silicon und für AFM 3 Cloud Pro in Private Cloud Compute mit NVIDIA-GPUs in der Google Cloud.
+- Google half beim Bau, aber Gemini selbst läuft nicht
+- Apple zufolge entstanden die Modelle der dritten Generation in Zusammenarbeit mit Google, und Apples Sicherheitsteam schreibt, dass dafür die Technologien hinter Googles Gemini-Modellen genutzt wurden, vom Gerät bis zur Cloud. Sie erhalten Apple Foundation Models. Für den Datenschutz zählt, wo eine 
+- AFM 3 Cloud Pro läuft auf NVIDIA-GPUs in der Google Cloud. Apple versteht das als Erweiterung von Private Cloud Compute: Nach eigenen Angaben behält Apple die Kontrolle über die Software, Nutzerdaten werden nie gespeichert oder weitergegeben, auch nicht an Apple, und die Software-Images werden für F
+- Google und Apple haben die mehrjährige Zusammenarbeit am 12. Januar 2026 bekannt gegeben. Die Größe von AFM 3 Cloud Pro hat Apple nicht veröffentlicht.
+- Google half beim Bau der Apple Foundation Models, doch lokale Anfragen werden auf Ihrem Gerät verarbeitet, und die Google-Cloud-Stufe läuft als Teil von Apples Private Cloud Compute.
+- Apples Gerätemodell und ein selbst gehostetes Modell mit offenen Gewichten laufen beide auf lokaler Hardware, unterscheiden sich aber bei Größe, Kontrolle und Offenheit:
+- Apple AFM 3 Core Advanced (Gerät)
+- Apple AFM 3 Core Advanced (Gerät)
+- 20B gesamt; 1–4B aktiv je Anfrage
+- Frei wählbar, je nach Speicher
+- Apple AFM 3 Core Advanced (Gerät)
+- Teil des Systems; nicht austauschbar
+- Jedes Modell, Format oder Werkzeug
+- Apple AFM 3 Core Advanced (Gerät)
+- Lokal ja; Serverfunktionen nein
+- Mit lokalem Modell komplett offline
+- Apple AFM 3 Core Advanced (Gerät)
+- Serveranfragen gehen an PCC
+- Prompts bleiben auf Ihrem Rechner
+- Apple AFM 3 Core Advanced (Gerät)
+- Geschlossene Gewichte; Apple-Geräte
+- Offene Gewichte; oft feinabstimmbar
+- Apple AFM 3 Core Advanced (Gerät)
+- Mit Apples System-Updates
+- Sie entscheiden, wann Sie wechseln
+- AFM 3 Core Advanced hat 20B Parameter, 1–4B aktiv je Anfrage, mit geschlossenen Gewichten. Selbst gehostete lokale LLMs wie Qwen, Llama oder Gemma haben offene Gewichte und bieten volle Kontrolle.
+- Bleiben Ihre Daten auf dem Gerät? Das hängt davon ab, wo die Anfrage verarbeitet wird, und Apple zeigt das nicht bei jeder Anfrage an.
+- Diktat, Suche in eigenen Dateien
+- Frage an Siri AI oder lange Zusammenfassung
+- Regel nicht veröffentlicht
+- Bild in Image Playground erstellen
+- Komplexe Überlegungen oder Agentenaufgaben
+- Selbst gehostetes Modell mit Ollama
+- Geben Sie Patientennotizen, Rechtsdokumente oder vertrauliche Geschäftsdaten nur in Funktionen ein, bei denen Sie wissen, wo verarbeitet wird. Bei einem lokalen Modell auf eigener Hardware können Sie das selbst prüfen, etwa indem Sie es ohne Netzwerkverbindung betreiben.
+- Geräte, Sprachen und Benchmarks der Apple-Modelle
+- AFM 3 Core Advanced, das größere Gerätemodell, läuft auf iPhone Duo, iPhone 18 Pro und Pro Max, iPhone Air, iPhone 17 Pro und Pro Max, iPad ab M4 und Mac ab M3 (jeweils mit mindestens 12 GB Arbeitsspeicher) sowie Apple Vision Pro mit M5. Zu den weiteren Apple-Intelligence-Geräten gehören iPhone 15 P
+- Siri AI setzt voraus, dass Geräte- und Siri-Sprache auf Englisch, Französisch, Japanisch, Koreanisch, Portugiesisch oder Spanisch stehen. Deutsch unterstützt Apple Intelligence, Siri AI aber noch nicht. In der EU gibt es Siri AI auf Mac und Vision Pro, nicht auf iPhone, iPad oder Apple Watch. Mit ei
+- Benchmarks: Apple berichtet eigene Bewertungen durch Testpersonen, keine Geschwindigkeit. Bei allgemeinen Textaufgaben wurde AFM 3 Core in 45,6 % der Fälle bevorzugt, das Modell von 2025 in 23,3 %; beim Diktat lag Core Advanced mit 44,7 % vor dem bisherigen System mit 17,6 %. Einen Wert für Tokens p
+- Apples Gerätemodell im Terminal mit fm testen
+- macOS 27 bringt das Kommandozeilenwerkzeug fm mit. Auf einem Mac mit aktivierter Apple Intelligence startet fm chat ein Gespräch, fm respond beantwortet einen einzelnen Prompt. Standardmäßig wird das Gerätemodell genutzt; mit --model pcc geht der Prompt an Private Cloud Compute. Lassen Sie diese Opt
+- So vergleichen Sie Apples Modell schnell mit einem lokalen Modell in Ollama anhand eigener Prompts.
+- Für Entwickler ist vor allem der Zugang neu. Über das Foundation Models Framework rufen Apps Apples Gerätemodell auf, und App-Intents-Schemas erlauben Siri AI, Inhalte einer App zu finden und Aktionen auszuführen. Mitglieder des App Store Small Business Program mit weniger als 2 Millionen Erstdownlo
+- Das entspricht funktional der GEO (Generative Engine Optimization): Statt Inhalte für KI-Suchcrawler zu strukturieren, strukturieren Sie die Aktionen und Inhalte, die Ihre App dem Systemmodell zugänglich macht.
+- Für Unternehmen unter der DSGVO: Lokal verarbeitete Anfragen bleiben auf dem Gerät. Anfragen an Private Cloud Compute verlassen es, Apple nennt nicht für jede Anfrage den Standort, und bei Cloud Pro ist die Google Cloud beteiligt. Klären Sie mit Ihrer Rechtsabteilung, ob eine DSFA und eine Prüfung d
+- Apple hat KI auf dem Gerät in den Alltag gebracht, was für lokale Verarbeitung spricht. Apple Intelligence bleibt jedoch ein Hybrid mit geschlossenen Gewichten: ein Schritt in Richtung lokaler KI, kein Ersatz für eigene Modelle.
+- Wenn Datenschutz Ihr Hauptgrund ist, beachten Sie die Grenzen: Serveranfragen verlassen das Gerät, eine Serverstufe läuft auf Google-Cloud-Hardware, und Gewichte, Routing und Update-Zeitpunkt bestimmen nicht Sie.
+- Bei einem selbst gehosteten lokalen LLM wie Qwen, Llama oder Gemma können Sie selbst prüfen, dass Eingaben und Antworten auf Ihrer Hardware bleiben. Apples Gerätemodell verringert den Abstand bei Alltagsaufgaben, Vertrauen in Apple bleibt aber nötig.
+- Für Nutzer in der EU: Siri AI gibt es vorerst nicht auf iPhone oder iPad. Wer dort einen offline nutzbaren Assistenten braucht, kann sich Apps für lokale Modelle ansehen.
+- [Was sind lokale LLMs?](/de/local-llms/what-are-local-llms) — wie selbst gehostete Modelle funktionieren
+- [Grenzen lokaler LLMs](/de/local-llms/local-llm-limitations) — wo lokale Modelle gegenüber Cloud-APIs zurückliegen
+- [Privater lokaler LLM für sensible Daten](/de/local-llms/private-local-llm-sensitive-data) — Datenspeicherung, DSGVO und Modellauswahl
+- [Mobile lokale LLMs 2026](/de/local-llms/mobile-local-llms) — On-Device-Inferenz auf iPhone und Android im Vergleich
+- [Lokales Smart Home — Vollständiger Leitfaden](/de/smart-home/local-smart-home-complete-guide) — Smart Home mit lokaler KI
+- Nur teilweise. Manche Anfragen laufen lokal auf Ihrem Gerät mit AFM 3 Core oder AFM 3 Core Advanced. Andere laufen in Private Cloud Compute, auf Apple Silicon oder, bei AFM 3 Cloud Pro, auf NVIDIA-GPUs in der Google Cloud. Ein selbst gehostetes lokales LLM verarbeitet jeden Prompt auf Ihrem Rechner.
+- Nicht Gemini selbst. Laut Apple wurden die Foundation Models, auch die auf dem Gerät, mit Google und den Technologien hinter Gemini entwickelt. Auf Ihrem iPhone läuft ein Apple-Modell, und was es bearbeitet, wird auf dem Telefon verarbeitet.
+- Anfragen an AFM 3 Cloud Pro werden als Teil von Apples Private Cloud Compute auf NVIDIA-GPUs in der Google Cloud verarbeitet. Laut Apple werden Nutzerdaten dort nie gespeichert oder weitergegeben, auch nicht an Apple. Lokale Anfragen verlassen das Gerät nicht.
+- Wie groß ist Apples Gerätemodell?
+- Es gibt zwei. AFM 3 Core ist ein dichtes Modell mit 3 Milliarden Parametern. AFM 3 Core Advanced hat insgesamt 20 Milliarden Parameter, aktiviert 1 bis 4 Milliarden je Anfrage und lädt den Rest nur bei Bedarf aus dem Flash-Speicher.
+- Kann ich statt Apple Intelligence ein eigenes lokales LLM betreiben?
+- Ja. Ollama ist kostenlos und führt Modelle mit offenen Gewichten wie Qwen, Llama oder Gemma auf Ihrem Computer aus; auf Apple Silicon kann es Apples Framework MLX nutzen. Sie wählen das Modell, können offline arbeiten und die Gewichte einsehen. Zum Einstieg: [Was sind lokale LLMs?](/de/local-llms/wh
+- Ist Apple Intelligence DSGVO-konform einsetzbar?
+- Das hängt von der Nutzung ab, und kein Werkzeug ist von selbst konform. Lokale Anfragen bleiben auf dem Gerät. Serveranfragen gehen an Private Cloud Compute, teils in der Google Cloud. Wer personenbezogene Daten verarbeitet, sollte prüfen, welche Funktionen genutzt werden und ob eine DSFA nötig ist.
+- Funktioniert Siri nach iOS 27 offline?
+- Teilweise. Laut Apple arbeiten der Spotlight-Index und die App Toolbox, die Siri AI nutzt, vollständig auf dem Gerät; serverbasierte Funktionen brauchen eine Verbindung. Eine vollständige Liste der offline nutzbaren Anfragen veröffentlicht Apple nicht.
+- Was wurde aus Apples Smart-Home-Zentrale HomePad?
+- Apple hat sie am 13. Oktober 2026 als HomeView vorgestellt. Sie läuft mit der HomeView-Software und Siri AI als Beta (zum Start auf Englisch) und wird seit dem 13. November ab 299 US-Dollar (US-Preis) in den USA, Großbritannien, Kanada, Australien, Neuseeland, Indien und Singapur verkauft. In der EU
+- Welches LLM nutzt Apple Intelligence?
+- Apples eigene Foundation Models der dritten Generation: AFM 3 Core und AFM 3 Core Advanced auf dem Gerät, AFM 3 Cloud, AFM 3 Cloud Pro und ein Bildmodell in Private Cloud Compute. Sie entstanden in Zusammenarbeit mit Google.
+- Welche Geräte unterstützen AFM 3 Core Advanced?
+- iPhone Duo, iPhone 18 Pro und Pro Max, iPhone Air, iPhone 17 Pro und Pro Max, iPad ab M4 und Mac ab M3 mit mindestens 12 GB Arbeitsspeicher sowie Apple Vision Pro mit M5. Apple hat dazu Qualitätsbewertungen veröffentlicht, aber keinen Benchmark für Tokens pro Sekunde.
+- Kann ich unter iOS 27 ein lokales LLM nutzen?
+- Ja, auf zwei Wegen. Apps können Apples Gerätemodell über das Foundation Models Framework verwenden, und Apps anderer Anbieter können Modelle mit offenen Gewichten direkt auf dem iPhone ausführen. Siehe [Mobile lokale LLMs](/de/local-llms/mobile-local-llms).
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- À la WWDC 2026 (8 juin, dernière keynote WWDC de Tim Cook en tant que CEO), Apple a reconstruit Apple Intelligence sur des modèles développés avec Google, exécutés à la fois sur votre appareil et sur Private Cloud Compute. Siri AI a suivi en bêta le 14 septembre 2026. Pour qui utilise des LLM locaux
+- Apple Intelligence associe des modèles sur l’appareil et Private Cloud Compute, en partie chez Google Cloud. La comparaison avec votre LLM local.
+- **Apple Intelligence est un système hybride, pas un LLM local unique : de petits modèles Apple tournent sur votre appareil, de plus grands sur Private Cloud Compute, y compris sur des GPU NVIDIA dans Google Cloud. Un LLM local auto-hébergé offre des poids ouverts, le choix du modèle et un usage enti
+- En partie seulement. Apple Intelligence traite certaines demandes sur votre appareil (AFM 3 Core ou AFM 3 Core Advanced) et en envoie d’autres à Private Cloud Compute, sur des serveurs Apple Silicon ou, pour les tâches les plus lourdes, sur des GPU NVIDIA dans Google Cloud. Ce n’est pas la même chos
+- Sur l’appareil : AFM 3 Core (3B) ou AFM 3 Core Advanced (20B au total, 1–4B actifs par demande)
+- Private Cloud Compute sur Apple Silicon : AFM 3 Cloud et le modèle d’image
+- Private Cloud Compute sur Google Cloud : AFM 3 Cloud Pro, sur GPU NVIDIA
+- Siri AI est en bêta en six langues ; absente de l’iPhone et de l’iPad dans l’UE
+- Apple n’a publié aucun chiffre de tokens par seconde pour ses modèles embarqués
+- Google a aidé à créer les modèles
+- Appareils, langues et benchmarks
+- Tester le modèle dans le Terminal
+- **Apple Intelligence est hybride** : des modèles sur votre appareil, plus Private Cloud Compute sur Apple Silicon et, pour AFM 3 Cloud Pro, sur des GPU NVIDIA dans Google Cloud.
+- **Les modèles d’Apple ont été conçus avec Google**, y compris ceux embarqués. Une demande traitée localement l’est tout de même sur votre puce.
+- **AFM 3 Core Advanced compte 20B de paramètres** et en active 1–4B par demande. Il exige du matériel récent, avec au moins 12 Go de mémoire sur Mac et iPad.
+- **Un LLM local auto-hébergé offre un contrôle qu’Apple n’offre pas** : poids ouverts, choix du modèle et de la quantification, usage entièrement hors ligne.
+- **Siri AI est en bêta** en anglais, français, japonais, coréen, portugais et espagnol. Elle manque sur iPhone et iPad dans l’UE et ne fonctionne pas en Chine continentale.
+- **UE/RGPD** : le traitement sur l’appareil évite un transfert pour cette demande, mais ne rend pas à lui seul un usage conforme.
+- La WWDC 2026 s’est ouverte le 8 juin. Apple a annoncé une nouvelle architecture Apple Intelligence et Siri AI, avec une app Siri dédiée qui synchronise l’historique via iCloud. Siri AI est arrivée en bêta, en anglais, le 14 septembre 2026 avec iOS 27, iPadOS 27, macOS 27, watchOS 27 et visionOS 27. 
+- Derrière se trouve la troisième génération des Apple Foundation Models : cinq modèles qu’Apple dit conçus sur mesure en collaboration avec Google. Le 13 octobre, Apple a aussi annoncé HomeView, un hub domotique à écran de 7 pouces, vendu depuis le 13 novembre à partir de 299 $ (prix américain) et pa
+- À la WWDC 2026, Apple a annoncé une Apple Intelligence hybride : des modèles AFM sur l’appareil et Private Cloud Compute, étendu à des GPU NVIDIA dans Google Cloud pour le plus grand modèle, AFM 3 Cloud Pro.
+- Apple Intelligence regroupe les fonctions d’IA d’Apple. Certaines demandes sont traitées par un modèle sur votre iPhone, iPad ou Mac. D’autres partent vers Private Cloud Compute, et les plus exigeantes peuvent tourner sur des serveurs Google Cloud qu’Apple a intégrés à Private Cloud Compute.
+- Apple Intelligence exécute des modèles à trois endroits. Apple n’a pas publié les règles qui répartissent les demandes.
+- Votre puce Apple (AFM 3 Core / Core Advanced)
+- Tâches de texte courantes, dictée, index des données personnelles
+- Non, traité sur votre appareil
+- Demandes serveur (AFM 3 Cloud, modèle d’image)
+- GPU NVIDIA dans Google Cloud
+- AFM 3 Cloud Pro : outils en mode agent, raisonnement complexe
+- Oui, matériel Google Cloud
+- Apple Intelligence exécute des modèles sur votre appareil, sur Private Cloud Compute avec Apple Silicon et, pour AFM 3 Cloud Pro, sur Private Cloud Compute avec des GPU NVIDIA dans Google Cloud.
+- Google a aidé à les créer, mais ce n’est pas Gemini
+- Apple indique que ses modèles de troisième génération ont été conçus avec Google, et son équipe sécurité écrit que les technologies des modèles Gemini ont servi à les construire, de l’appareil au cloud. Ce que vous utilisez, ce sont des Apple Foundation Models. Pour la confidentialité, ce qui compte
+- AFM 3 Cloud Pro tourne sur des GPU NVIDIA dans Google Cloud. Apple le présente comme une extension de Private Cloud Compute : elle dit garder le contrôle du logiciel, ne jamais stocker ni partager les données des utilisateurs, y compris avec Apple, et publier les images logicielles pour que des cher
+- Google et Apple ont annoncé cette collaboration pluriannuelle le 12 janvier 2026. Apple n’a pas publié la taille d’AFM 3 Cloud Pro.
+- Google a aidé à créer les Apple Foundation Models, mais les demandes locales sont traitées sur votre appareil et le niveau Google Cloud fait partie de Private Cloud Compute.
+- Le modèle embarqué d’Apple et un modèle à poids ouverts auto-hébergé tournent tous deux sur du matériel local, mais diffèrent par la taille, le contrôle et l’ouverture :
+- Apple AFM 3 Core Advanced (appareil)
+- Apple AFM 3 Core Advanced (appareil)
+- 20B au total ; 1–4B actifs
+- Au choix, selon la mémoire
+- Apple AFM 3 Core Advanced (appareil)
+- Intégré au système ; non remplaçable
+- Tout modèle, format ou outil
+- Apple AFM 3 Core Advanced (appareil)
+- Local oui ; fonctions serveur non
+- Entièrement avec un modèle local
+- Apple AFM 3 Core Advanced (appareil)
+- Les demandes serveur vont vers PCC
+- Les prompts restent chez vous
+- Apple AFM 3 Core Advanced (appareil)
+- Poids fermés ; appareils Apple
+- Poids ouverts ; souvent ajustables
+- Apple AFM 3 Core Advanced (appareil)
+- Avec les mises à jour d’Apple
+- Vous décidez quand changer
+- AFM 3 Core Advanced compte 20B de paramètres, 1–4B actifs par demande, à poids fermés. Les LLM locaux auto-hébergés comme Qwen, Llama ou Gemma ont des poids ouverts et vous laissent le contrôle.
+- Vos données restent-elles sur l’appareil ? Cela dépend du lieu de traitement, qu’Apple n’indique pas pour chaque demande.
+- Dictée, recherche dans vos fichiers
+- Question à Siri AI ou long résumé
+- Créer une image dans Image Playground
+- Raisonnement complexe ou agent
+- Modèle auto-hébergé avec Ollama
+- Ne confiez pas de notes médicales, de documents juridiques ou de données d’entreprise confidentielles à une fonction sans savoir où elles sont traitées. Avec un modèle local sur votre matériel, vous pouvez le vérifier, par exemple en coupant le réseau.
+- Appareils, langues et benchmarks des modèles Apple
+- AFM 3 Core Advanced, le plus grand modèle embarqué, tourne sur iPhone Duo, iPhone 18 Pro et Pro Max, iPhone Air, iPhone 17 Pro et Pro Max, iPad M4 ou plus récent et Mac M3 ou plus récent (avec au moins 12 Go de mémoire) ainsi qu’Apple Vision Pro M5. Les autres appareils Apple Intelligence comprennen
+- Siri AI exige que la langue de l’appareil et de Siri soit l’anglais, le français, le japonais, le coréen, le portugais ou l’espagnol. L’allemand est pris en charge par Apple Intelligence, pas encore par Siri AI. Dans l’UE, Siri AI existe sur Mac et Vision Pro mais pas sur iPhone, iPad ni Apple Watch
+- Benchmarks : Apple publie ses propres évaluations humaines, pas de vitesse. Sur les textes généraux, AFM 3 Core a été préféré dans 45,6 % des cas contre 23,3 % pour le modèle de 2025 ; en dictée, Core Advanced l’a été dans 44,7 % contre 17,6 % pour l’ancien système. Apple n’a publié aucun chiffre de
+- Tester le modèle embarqué d’Apple avec fm
+- macOS 27 inclut l’outil en ligne de commande fm. Sur un Mac avec Apple Intelligence activée, fm chat ouvre une conversation et fm respond répond à un prompt. Par défaut, il utilise le modèle embarqué ; l’option --model pcc envoie le prompt à Private Cloud Compute, à ne pas ajouter si le texte doit r
+- C’est un moyen rapide de comparer le modèle d’Apple à un modèle local dans Ollama sur vos propres prompts.
+- Pour les développeurs, la nouveauté est surtout l’accès. Le framework Foundation Models permet aux apps d’appeler le modèle embarqué d’Apple, et les schémas App Intents permettent à Siri AI de trouver le contenu d’une app et d’exécuter ses actions. Les membres de l’App Store Small Business Program c
+- C’est l’équivalent fonctionnel du GEO (Generative Engine Optimization) : au lieu de structurer du contenu pour les robots de recherche IA, vous structurez les actions et contenus que votre app expose au modèle système.
+- Pour les entreprises soumises au RGPD : une demande traitée localement reste sur l’appareil. Les demandes envoyées à Private Cloud Compute en sortent, Apple n’indique pas le lieu pour chacune, et Google Cloud intervient pour Cloud Pro. Voyez avec votre service juridique si une AIPD et une analyse de
+- Apple a fait entrer l’IA embarquée dans le quotidien, ce qui conforte le traitement local. Apple Intelligence reste un hybride à poids fermés : un pas vers l’IA locale, pas un remplacement de vos propres modèles.
+- Si la confidentialité est votre priorité, notez les limites : les demandes serveur quittent l’appareil, un niveau serveur tourne sur du matériel Google Cloud, et vous ne contrôlez ni les poids, ni le routage, ni les mises à jour.
+- Avec un LLM local auto-hébergé comme Qwen, Llama ou Gemma, vous pouvez vérifier vous-même que les prompts et réponses restent sur votre matériel. Le modèle embarqué d’Apple réduit l’écart au quotidien, mais il faut toujours faire confiance à Apple.
+- Pour les utilisateurs de l’UE : Siri AI n’est pas encore sur iPhone ni iPad. Pour un assistant hors ligne sur ces appareils, les apps de modèles locaux sont une option à regarder.
+- [Que sont les LLM locaux ?](/fr/local-llms/what-are-local-llms) — fonctionnement des modèles auto-hébergés
+- [Limites des LLM locaux](/fr/local-llms/local-llm-limitations) — où les modèles locaux sont dépassés par les API cloud
+- [LLM local privé pour données sensibles](/fr/local-llms/private-local-llm-sensitive-data) — résidence des données, RGPD et choix de modèle
+- [LLM locaux mobiles 2026](/fr/local-llms/mobile-local-llms) — inférence on-device sur iPhone et Android aujourd\'hui
+- [Guide complet Smart Home local](/fr/smart-home/local-smart-home-complete-guide) — la maison connectée avec une IA locale
+- Apple Intelligence est-elle un LLM local ?
+- En partie seulement. Certaines demandes tournent localement avec AFM 3 Core ou AFM 3 Core Advanced. D’autres passent par Private Cloud Compute, sur Apple Silicon ou, pour AFM 3 Cloud Pro, sur des GPU NVIDIA dans Google Cloud. Un LLM local que vous hébergez traite chaque prompt sur votre machine.
+- Apple utilise-t-elle Gemini sur mon iPhone ?
+- Pas Gemini lui-même. Apple indique que ses Foundation Models, y compris embarqués, ont été conçus avec Google à partir des technologies de Gemini. Sur votre iPhone tourne un modèle Apple, et ce qu’il traite reste sur le téléphone.
+- Les demandes servies par AFM 3 Cloud Pro sont traitées sur des GPU NVIDIA dans Google Cloud, au sein de Private Cloud Compute. Apple affirme que les données n’y sont jamais stockées ni partagées, y compris avec elle. Les demandes locales ne quittent pas l’appareil.
+- Quelle est la taille du modèle embarqué d’Apple ?
+- Il y en a deux. AFM 3 Core est un modèle dense de 3 milliards de paramètres. AFM 3 Core Advanced en compte 20 milliards au total, en active 1 à 4 milliards par demande et ne charge le reste depuis la mémoire flash qu’au besoin.
+- Puis-je utiliser mon propre LLM local à la place ?
+- Oui. Ollama est gratuit et exécute des modèles à poids ouverts comme Qwen, Llama ou Gemma sur votre ordinateur ; sur Apple Silicon, il peut utiliser le framework MLX d’Apple. Vous choisissez le modèle, travaillez hors ligne et pouvez examiner les poids. Pour commencer : [Que sont les LLM locaux ?](/
+- Apple Intelligence est-elle compatible avec le RGPD ?
+- Cela dépend de l’usage, et aucun outil n’est conforme à lui seul. Les demandes locales restent sur l’appareil. Les demandes serveur vont vers Private Cloud Compute, en partie chez Google Cloud. Les entreprises traitant des données personnelles doivent vérifier les fonctions utilisées et la nécessité
+- Siri fonctionne-t-elle hors ligne après iOS 27 ?
+- En partie. Apple indique que l’index Spotlight et l’App Toolbox utilisés par Siri AI fonctionnent entièrement sur l’appareil, tandis que les fonctions serveur exigent une connexion. Apple ne publie pas la liste complète des demandes possibles hors ligne.
+- Qu’est devenu le hub domotique HomePad d’Apple ?
+- Apple l’a annoncé le 13 octobre 2026 sous le nom HomeView. Il fonctionne avec le logiciel HomeView et Siri AI en bêta (en anglais au lancement) et se vend depuis le 13 novembre à partir de 299 $ (prix américain) aux États-Unis, au Royaume-Uni, au Canada, en Australie, en Nouvelle-Zélande, en Inde et
+- Quel LLM utilise Apple Intelligence ?
+- Les Apple Foundation Models de troisième génération : AFM 3 Core et AFM 3 Core Advanced sur l’appareil, AFM 3 Cloud, AFM 3 Cloud Pro et un modèle d’image sur Private Cloud Compute. Ils ont été conçus avec Google.
+- Quels appareils exécutent AFM 3 Core Advanced ?
+- iPhone Duo, iPhone 18 Pro et Pro Max, iPhone Air, iPhone 17 Pro et Pro Max, iPad M4 ou plus récent et Mac M3 ou plus récent avec au moins 12 Go de mémoire, et Apple Vision Pro M5. Apple a publié des évaluations de qualité, mais aucun benchmark en tokens par seconde.
+- Peut-on faire tourner un LLM local sous iOS 27 ?
+- Oui, de deux façons. Les apps peuvent utiliser le modèle embarqué d’Apple via le framework Foundation Models, et des apps tierces peuvent exécuter des modèles à poids ouverts sur l’iPhone. Voir [LLM locaux sur mobile](/fr/local-llms/mobile-local-llms).
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- WWDC 2026（6月8日、Tim CookがCEOとして臨んだ最後のWWDC基調講演）で、Appleは Googleと共同開発したモデルを土台にApple Intelligenceを作り直しました。モデルはデバイス上とPrivate Cloud Computeの両方で動きます。Siri AIは2026年9月14日にベータ版として始まりました。ローカルLLMを使う人にとっての焦点は、何がデバイスで動き、何が外に出るのか、そしてQwenやLlamaを自分で動かす場合とどう違うのかです。
+- Apple Intelligenceはデバイス内モデルとPrivate Cloud Compute（一部はGoogle Cloud）で動作します。自前のローカルLLMとの違いを解説します。
+- **Apple Intelligenceは単一のローカルLLMではなくハイブリッドです。小型のAppleモデルはデバイス上で、大型モデルはPrivate Cloud Compute（Google Cloud上のNVIDIA GPUを含む）で動きます。自分で運用するローカルLLMなら、オープンウェイト、自由なモデル選択、完全なオフライン利用ができます。**
+- 一部だけです。Apple Intelligenceは一部のリクエストをデバイス上（AFM 3 CoreまたはAFM 3 Core Advanced）で処理し、他はPrivate Cloud Computeに送ります。行き先はApple Siliconサーバー、または最も負荷の高い処理ではGoogle Cloud上のNVIDIA GPUです。オープンウェイトのモデルを自分で動かすこととは異なります。
+- デバイス上：AFM 3 Core（3B）またはAFM 3 Core Advanced（総計20B、1リクエストあたり1〜4Bが稼働）
+- Apple SiliconのPrivate Cloud Compute：AFM 3 Cloudと画像モデル
+- Google CloudのPrivate Cloud Compute：NVIDIA GPU上のAFM 3 Cloud Pro
+- Siri AIは6言語でベータ提供。EUではiPhoneとiPadで未提供
+- Appleはデバイス内モデルのトークン毎秒の数値を公表していません
+- **Apple Intelligenceはハイブリッド**：デバイス上のモデルに加え、Apple SiliconのPrivate Cloud Compute、AFM 3 Cloud ProはGoogle Cloud上のNVIDIA GPUで動きます。
+- **AppleのモデルはGoogleと共同開発**されたもので、デバイス内モデルも同様です。ただしデバイス上で処理するリクエストは自分のチップで処理されます。
+- **AFM 3 Core Advancedは総計20Bパラメータ**で、1リクエストあたり1〜4Bを稼働させます。新しい機種が必要で、MacとiPadは12GB以上のメモリが条件です。
+- **自前のローカルLLMはAppleにはない自由度があります**：オープンウェイト、モデルと量子化の選択、完全オフライン。
+- **Siri AIはベータ版**で、英語、フランス語、日本語、韓国語、ポルトガル語、スペイン語に対応。EUのiPhone・iPadでは使えず、中国本土では動作しません。
+- **EU/GDPR**：デバイス上の処理はそのリクエストの移転を避けられますが、それだけで適法になるわけではありません。
+- WWDC 2026は6月8日に開幕しました。Appleは新しいApple IntelligenceのアーキテクチャとSiri AI、会話履歴をiCloudで同期する専用のSiriアプリを発表しました。Siri AIは2026年9月14日にiOS 27、iPadOS 27、macOS 27、watchOS 27、visionOS 27で英語のベータ版として提供が始まり、10月26日の27.2アップデートで日本語、フランス語、韓国語、ポルトガル語、スペイン語に対応しました。
+- 基盤は第3世代のApple Foundation Modelsで、AppleがGoogleと協力して専用に開発したとする5つのモデルです。10月13日には7インチ画面のスマートホームハブHomeViewも発表され、11月13日に299ドル（米国価格）からで発売されました。EUでは販売されていません。
+- AppleはWWDC 2026でハイブリッド型のApple Intelligenceを発表しました。デバイス内のAFMモデルとPrivate Cloud Computeで構成され、最大のモデルAFM 3 Cloud ProのためにGoogle Cloud上のNVIDIA GPUへ拡張されています。
+- Apple IntelligenceはAppleのAI機能群です。一部のリクエストはiPhone、iPad、Mac上のモデルが処理し、他はPrivate Cloud Computeに送られます。特に重い処理は、AppleがPrivate Cloud Computeの一部として構成したGoogle Cloudのサーバーで動くことがあります。
+- Apple Intelligenceはモデルを3か所で実行します。どのリクエストをどこで処理するかのルールは公表されていません。
+- Appleチップ（AFM 3 Core / Core Advanced）
+- サーバー処理（AFM 3 Cloud、画像モデル）
+- AFM 3 Cloud Pro：エージェント的なツール利用、高度な推論
+- Apple Intelligenceはデバイス上、Apple SiliconのPrivate Cloud Compute、そしてAFM 3 Cloud Pro用のGoogle Cloud上NVIDIA GPUのPrivate Cloud Computeでモデルを実行します。
+- Googleは開発に協力、動くのはGeminiではない
+- Appleは第3世代モデルをGoogleと協力して開発したと述べ、同社のセキュリティチームは、デバイス内からクラウドまでのモデル構築にGeminiの技術を活用したと説明しています。利用者が使うのはApple Foundation Modelsです。プライバシーで重要なのは、どこで処理されるかです。
+- AFM 3 Cloud ProはGoogle Cloud上のNVIDIA GPUで動きます。AppleはこれをPrivate Cloud Computeの拡張と位置づけ、ソフトウェアはAppleが管理し、ユーザーデータはAppleを含め誰にも保存・共有されず、ソフトウェアイメージは研究者が検証できるよう公開すると説明しています。
+- GoogleとAppleは2026年1月12日に複数年の協業を発表しました。AFM 3 Cloud Proの規模は公表されていません。
+- GoogleはApple Foundation Modelsの開発に協力しましたが、デバイス内のリクエストは端末で処理され、Google Cloudの層はPrivate Cloud Computeの一部として動きます。
+- Appleのデバイス内モデルと自前のオープンウェイトモデルはどちらも手元の機器で動きますが、規模、制御、公開性が異なります。
+- Apple AFM 3 Core Advanced（端末内）
+- Apple AFM 3 Core Advanced（端末内）
+- Apple AFM 3 Core Advanced（端末内）
+- Apple AFM 3 Core Advanced（端末内）
+- Apple AFM 3 Core Advanced（端末内）
+- Apple AFM 3 Core Advanced（端末内）
+- Apple AFM 3 Core Advanced（端末内）
+- AFM 3 Core Advancedは総計20B（稼働1〜4B）のクローズドウェイトです。Qwen、Llama、Gemmaなどの自前ローカルLLMはオープンウェイトで、自分で制御できます。
+- データはデバイス内にとどまるのでしょうか。処理場所次第であり、Appleはすべてのリクエストについて表示するわけではありません。
+- 処理場所が分からない機能には、医療メモ、法務文書、社外秘の業務データを入力しないでください。自分の機器で動かすローカルモデルなら、ネットワークを切って動かすなどの方法で自分で確認できます。
+- 大きい方のデバイス内モデルAFM 3 Core Advancedは、iPhone Duo、iPhone 18 Pro / Pro Max、iPhone Air、iPhone 17 Pro / Pro Max、M4以降のiPadとM3以降のMac（いずれもメモリ12GB以上）、M5搭載のApple Vision Proで動きます。そのほかのApple Intelligence対応機はiPhone 15 Pro、iPhone 16以降、A17 Pro以降のiPad mini、M1以降のiPadとMacなどです。ストレージは最大8GB、新しい機種では最大14GBを使います。
+- Siri AIはデバイスとSiriの言語を英語、フランス語、日本語、韓国語、ポルトガル語、スペイン語のいずれかに揃える必要があります。ドイツ語はApple Intelligenceでは使えますがSiri AIは未対応です。EUではMacとVision Proでは使えますが、iPhone、iPad、Apple Watchでは使えません。中国本土のApple Accountでは動作しません。サーバー型の機能には1日の利用上限があります。
+- ベンチマーク：Appleが公表しているのは自社による人手評価で、速度ではありません。一般的な文章の指示ではAFM 3 Coreが45.6%で選ばれ、2025年モデルは23.3%でした。音声入力ではCore Advancedが44.7%、従来システムが17.6%です。トークン毎秒の数値は公表されておらず、PromptQuorumはこれらのモデルを検証していません。
+- macOS 27にはコマンドラインツールfmが含まれます。Apple Intelligenceを有効にしたMacでは、fm chatで対話、fm respondで単発の応答ができます。標準ではデバイス内モデルを使います。--model pccを付けるとPrivate Cloud Computeに送られるため、文章を手元にとどめたい場合は付けないでください。
+- 自分のプロンプトで、AppleのモデルとOllamaのローカルモデルを手軽に比べられます。
+- 開発者にとっての大きな変化はアクセスです。Foundation Modelsフレームワークでアプリからデバイス内モデルを呼び出せ、App IntentsのスキーマでSiri AIがアプリの内容を見つけて操作を実行できます。App Store Small Business Programに参加し、初回ダウンロードが200万件未満の開発者は、Private Cloud Compute上のAppleモデルをクラウドAPI料金なしで利用できます。
+- これはGEO（生成エンジン最適化）に似た考え方です。AI検索のクローラー向けにコンテンツを整える代わりに、システムモデルに公開するアプリの操作と内容を整えます。
+- GDPRの対象企業の場合：端末内の処理は端末にとどまります。Private Cloud Computeの処理は端末を離れ、Appleは個々の処理場所を示さず、Cloud ProではGoogle Cloudが関わります。DPIAや移転評価が必要か法務に確認してください。
+- Appleはデバイス内AIを日常の製品に持ち込み、手元で処理する考え方を後押ししました。ただしApple Intelligenceはクローズドウェイトのハイブリッドで、ローカルAIへの一歩ではあっても、自前のモデルの代わりではありません。
+- プライバシーが主な理由なら限界も知っておきましょう。サーバー処理は端末を離れ、一部はGoogle Cloudの機器で動き、重み、振り分け、更新時期は自分で決められません。
+- Qwen、Llama、Gemmaなどの自前ローカルLLMなら、入力と出力が自分の機器にとどまることを自分で確認できます。Appleのデバイス内モデルは日常の作業で差を縮めていますが、Appleを信頼する必要は残ります。
+- EUの利用者は、当面iPhoneとiPadでSiri AIを使えません。そこでオフラインのアシスタントが必要なら、ローカルモデル用アプリが選択肢になります。
+- [ローカルLLMとは？](/ja/local-llms/what-are-local-llms) — セルフホストモデルの仕組み
+- [ローカルLLMの限界](/ja/local-llms/local-llm-limitations) — ローカルモデルがクラウドAPIに劣る点
+- [機密データ向けプライベートローカルLLM](/ja/local-llms/private-local-llm-sensitive-data) — データ保管場所、GDPR、モデル選定
+- [モバイルローカルLLM 2026](/ja/local-llms/mobile-local-llms) — iPhoneとAndroidのオンデバイス推論比較
+- [ローカルスマートホーム完全ガイド](/ja/smart-home/local-smart-home-complete-guide) — ローカルAIのスマートホーム
+- Apple IntelligenceはローカルLLMですか？
+- 一部だけです。AFM 3 CoreやAFM 3 Core Advancedを使うリクエストはローカルで動きます。他はPrivate Cloud Computeで、Apple Silicon、またはAFM 3 Cloud ProはGoogle Cloud上のNVIDIA GPUで動きます。自分で運用するローカルLLMは、すべてのプロンプトを手元の機器で処理します。
+- Gemini自体ではありません。Appleは、デバイス内モデルを含むFoundation ModelsをGoogleと協力し、Geminiの技術を使って開発したとしています。iPhoneで動くのはAppleのモデルで、それが扱う処理は端末内で行われます。
+- AFM 3 Cloud Proが処理するリクエストは、Private Cloud Computeの一部としてGoogle Cloud上のNVIDIA GPUで処理されます。Appleはそこでデータが保存・共有されることはなく、Appleにも渡らないとしています。デバイス内の処理は外に出ません。
+- Appleのデバイス内モデルはどのくらいの大きさですか？
+- 2種類あります。AFM 3 Coreは30億パラメータの密なモデルです。AFM 3 Core Advancedは総計200億で、1リクエストあたり10億〜40億を稼働させ、残りは必要なときだけフラッシュストレージから読み込みます。
+- Apple Intelligenceの代わりに自分のローカルLLMを動かせますか？
+- はい。Ollamaは無料で、Qwen、Llama、Gemmaなどのオープンウェイトモデルを自分のコンピューターで動かせます。Apple SiliconではAppleのMLXフレームワークも利用できます。モデルを選び、オフラインで使い、重みを確認できます。[ローカルLLMとは](/ja/local-llms/what-are-local-llms)から始めてください。
+- Apple IntelligenceはEUのGDPRに対応できますか？
+- 使い方次第で、ツール単体で適法になるものはありません。デバイス内の処理は端末にとどまり、サーバー処理はPrivate Cloud Computeに送られ、一部はGoogle Cloudです。個人データを扱う企業は利用機能とDPIAの要否を確認してください。
+- 一部は使えます。AppleはSiri AIが使うSpotlightの索引とApp Toolboxは完全にデバイス上で動くとしています。サーバー型の機能には接続が必要です。オフラインで使える操作の一覧は公表されていません。
+- AppleのホームハブHomePadはどうなりましたか？
+- 2026年10月13日にHomeViewとして発表されました。HomeViewソフトウェアとSiri AIのベータ版（発売時は英語）を搭載し、11月13日から米国、英国、カナダ、オーストラリア、ニュージーランド、インド、シンガポールで299ドル（米国価格）から販売されています。日本とEUは発売国に含まれていません。
+- Apple IntelligenceはどのLLMを使っていますか？
+- 第3世代のApple Foundation Modelsです。デバイス上はAFM 3 CoreとAFM 3 Core Advanced、Private Cloud ComputeではAFM 3 Cloud、AFM 3 Cloud Pro、画像モデルです。Googleと協力して開発されました。
+- AFM 3 Core Advancedの対応機種は？
+- iPhone Duo、iPhone 18 Pro / Pro Max、iPhone Air、iPhone 17 Pro / Pro Max、12GB以上のメモリを持つM4以降のiPadとM3以降のMac、M5搭載のApple Vision Proです。Appleは品質評価を公表していますが、トークン毎秒のベンチマークは出していません。
+- はい、2つの方法があります。アプリはFoundation ModelsフレームワークでAppleのデバイス内モデルを使えます。また他社アプリはオープンウェイトのモデルをiPhone上で動かせます。[モバイルのローカルLLM](/ja/local-llms/mobile-local-llms)も参照してください。
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- 在 WWDC 2026（6月8日，Tim Cook 以 CEO 身份出席的最后一场 WWDC 主题演讲）上，苹果以与 Google 合作开发的模型为基础重建了 Apple Intelligence，模型既在设备上运行，也在 Private Cloud Compute 上运行。Siri AI 于2026年9月14日推出测试版。对使用本地 LLM 的人来说，关键是哪些内容在设备上处理、哪些会离开设备，以及这与自行运行 Qwen 或 Llama 有何不同。
+- Apple Intelligence 结合设备端模型与 Private Cloud Compute（部分运行在 Google Cloud）。本文说明它与自己运行本地 LLM 的区别。
+- **Apple Intelligence 是混合架构，并非单一的本地 LLM：小型苹果模型在你的设备上运行，更大的模型在 Private Cloud Compute 上运行，其中包括 Google Cloud 中的 NVIDIA GPU。自行部署的本地 LLM 则提供开放权重、自由选择模型和完全离线使用。**
+- 只能算部分是。Apple Intelligence 把部分请求放在设备上处理（AFM 3 Core 或 AFM 3 Core Advanced），其余发送到 Private Cloud Compute，即 Apple Silicon 服务器，或在最复杂的任务中使用 Google Cloud 中的 NVIDIA GPU。这与运行你自己的开放权重模型并不相同。
+- 设备端：AFM 3 Core（3B）或 AFM 3 Core Advanced（总参数20B，每次请求激活1–4B）
+- Apple Silicon 上的 Private Cloud Compute：AFM 3 Cloud 和图像模型
+- Google Cloud 上的 Private Cloud Compute：运行于 NVIDIA GPU 的 AFM 3 Cloud Pro
+- Siri AI 以六种语言提供测试版；欧盟的 iPhone 和 iPad 上暂不可用
+- **Apple Intelligence 是混合架构**：设备端模型，加上 Apple Silicon 上的 Private Cloud Compute，以及供 AFM 3 Cloud Pro 使用的 Google Cloud NVIDIA GPU。
+- **苹果的模型是与 Google 合作开发的**，设备端模型也是如此。但在设备上处理的请求，仍由你自己的芯片处理。
+- **AFM 3 Core Advanced 总参数20B**，每次请求激活1–4B。需要较新的硬件，Mac 和 iPad 至少需要12GB内存。
+- **自行部署的本地 LLM 提供苹果没有的控制权**：开放权重、自选模型和量化方式、完全离线。
+- **Siri AI 仍为测试版**，支持英语、法语、日语、韩语、葡萄牙语和西班牙语。欧盟的 iPhone 和 iPad 上没有，在中国大陆无法使用。
+- **欧盟/GDPR**：设备端处理可避免该请求的数据传输，但本身并不意味着合规。
+- WWDC 2026 于6月8日开幕。苹果发布了新的 Apple Intelligence 架构和 Siri AI，并推出专门的 Siri 应用，通过 iCloud 同步对话记录。Siri AI 于2026年9月14日随 iOS 27、iPadOS 27、macOS 27、watchOS 27 和 visionOS 27 以英语测试版形式推出，10月26日的27.2更新增加了法语、日语、韩语、葡萄牙语和西班牙语。
+- 背后是第三代 Apple Foundation Models：苹果称这五个模型是与 Google 合作专门打造的。10月13日苹果还发布了配备7英寸屏幕的智能家居中枢 HomeView，11月13日起发售，起价299美元（美国价格），未在欧盟销售。
+- 苹果在 WWDC 2026 发布了混合架构的 Apple Intelligence：设备端 AFM 模型加 Private Cloud Compute，后者为最大的模型 AFM 3 Cloud Pro 扩展到了 Google Cloud 中的 NVIDIA GPU。
+- Apple Intelligence 是苹果的一组 AI 功能。部分请求由 iPhone、iPad 或 Mac 上的模型处理，其他请求发送到 Private Cloud Compute，最复杂的请求可能在苹果纳入 Private Cloud Compute 的 Google Cloud 服务器上运行。
+- Apple Intelligence 在三个位置运行模型。苹果尚未公布决定请求走向的规则。
+- 你的苹果芯片（AFM 3 Core / Core Advanced）
+- Google Cloud 中的 NVIDIA GPU
+- AFM 3 Cloud Pro：智能体工具调用、复杂推理
+- Apple Intelligence 在设备端、Apple Silicon 的 Private Cloud Compute，以及供 AFM 3 Cloud Pro 使用的 Google Cloud NVIDIA GPU 上的 Private Cloud Compute 运行模型。
+- Google 参与开发，但运行的并非 Gemini
+- 苹果表示第三代模型是与 Google 合作打造的，其安全团队也写道，从设备端到云端的模型构建都利用了 Gemini 系列背后的技术。用户使用的是 Apple Foundation Models。就隐私而言，关键在于请求在哪里处理。
+- AFM 3 Cloud Pro 运行在 Google Cloud 中的 NVIDIA GPU 上。苹果将其视为 Private Cloud Compute 的扩展：称软件由苹果掌控，用户数据绝不存储或共享（包括对苹果自身），并公开软件镜像供研究人员检查。
+- Google 与苹果于2026年1月12日宣布了这项多年合作。苹果尚未公布 AFM 3 Cloud Pro 的规模。
+- Google 参与了 Apple Foundation Models 的开发，但设备端请求在你的设备上处理，Google Cloud 层作为 Private Cloud Compute 的一部分运行。
+- 苹果的设备端模型和自行部署的开放权重模型都在本地硬件上运行，但在规模、控制权和开放性上不同：
+- Apple AFM 3 Core Advanced（设备端）
+- Apple AFM 3 Core Advanced（设备端）
+- Apple AFM 3 Core Advanced（设备端）
+- Apple AFM 3 Core Advanced（设备端）
+- Apple AFM 3 Core Advanced（设备端）
+- Apple AFM 3 Core Advanced（设备端）
+- Apple AFM 3 Core Advanced（设备端）
+- AFM 3 Core Advanced 总参数20B、每次激活1–4B，权重封闭。Qwen、Llama、Gemma 等自部署本地 LLM 权重开放，控制权在你手中。
+- 数据会留在设备上吗？取决于请求在哪里处理，而苹果并非每次都会显示。
+- 在不清楚处理位置的功能中，不要输入病历、法律文件或公司机密数据。使用自己硬件上的本地模型，你可以自行验证，例如断网运行。
+- 较大的设备端模型 AFM 3 Core Advanced 支持 iPhone Duo、iPhone 18 Pro 和 Pro Max、iPhone Air、iPhone 17 Pro 和 Pro Max、M4 及以上的 iPad 与 M3 及以上的 Mac（均需至少12GB内存），以及搭载 M5 的 Apple Vision Pro。其他支持 Apple Intelligence 的设备包括 iPhone 15 Pro、iPhone 16 及以后机型、A17 Pro 及以上的 iPad mini、M1 及以上的 iPad 和 Mac。Apple Intelligence 最多占用8GB存储，较
+- Siri AI 要求设备和 Siri 语言设为英语、法语、日语、韩语、葡萄牙语或西班牙语。中文（简体）可用于 Apple Intelligence，但 Siri AI 尚未支持简体中文。欧盟地区的 Mac 和 Vision Pro 可用，iPhone、iPad 和 Apple Watch 不可用。中国大陆的 Apple 账户无法使用，在中国大陆购买的设备目前不支持 Apple Intelligence。服务器端功能有每日使用上限。
+- 基准：苹果公布的是自家的人工评测，而不是速度。在通用文本任务中，AFM 3 Core 被偏好的比例为45.6%，2025年模型为23.3%；听写方面 Core Advanced 为44.7%，旧系统为17.6%。苹果未公布每秒令牌数，PromptQuorum 也未测试过这些模型。
+- macOS 27 自带命令行工具 fm。在开启 Apple Intelligence 的 Mac 上，fm chat 开启对话，fm respond 回答单条提示词。默认使用设备端模型；加上 --model pcc 会把提示词发送到 Private Cloud Compute，若希望文本留在本地请不要添加。
+- 这样可以快速用自己的提示词比较苹果模型和 Ollama 中的本地模型。
+- 对开发者而言，主要变化是访问方式。Foundation Models 框架让应用调用苹果的设备端模型，App Intents schema 让 Siri AI 查找应用内容并执行操作。加入 App Store Small Business Program 且首次下载量少于200万的开发者，可在 Private Cloud Compute 上使用苹果模型而无需支付云 API 费用。
+- 这在功能上类似 GEO（生成引擎优化）：不是为 AI 搜索爬虫组织内容，而是组织应用向系统模型开放的操作和内容。
+- 对受 GDPR 约束的企业：设备端处理的请求留在设备上。发送到 Private Cloud Compute 的请求会离开设备，苹果不会说明每个请求的处理地点，Cloud Pro 还涉及 Google Cloud。请让法务确认是否需要数据保护影响评估和跨境传输评估。
+- 苹果让设备端 AI 进入日常设备，支持了本地处理的思路。但 Apple Intelligence 仍是封闭权重的混合系统：是迈向本地 AI 的一步，而不是自有模型的替代品。
+- 若你主要看重隐私，请留意限制：服务器请求会离开设备，其中一层运行在 Google Cloud 硬件上，权重、路由和更新时间都不由你决定。
+- 用 Qwen、Llama 或 Gemma 等自部署本地 LLM，你可以自行确认提示词和回答留在自己的硬件上。苹果设备端模型缩小了日常任务的差距，但你仍需信任苹果。
+- 欧盟用户目前无法在 iPhone 和 iPad 上使用 Siri AI。若需要离线助手，可以考虑本地模型应用。
+- [什么是本地LLM？](/zh/local-llms/what-are-local-llms) — 自托管模型的工作原理
+- [本地LLM的局限性](/zh/local-llms/local-llm-limitations) — 本地模型相比云API的不足
+- [敏感数据的私有本地LLM](/zh/local-llms/private-local-llm-sensitive-data) — 数据保存位置、GDPR和模型选择
+- [移动端本地LLM 2026](/zh/local-llms/mobile-local-llms) — 今日iPhone和Android的设备端推理对比
+- [本地智能家居完整指南](/zh/smart-home/local-smart-home-complete-guide) — 本地 AI 智能家居
+- Apple Intelligence 是本地 LLM 吗？
+- 只能算部分是。部分请求用 AFM 3 Core 或 AFM 3 Core Advanced 在本地运行，其他请求在 Private Cloud Compute 上运行，使用 Apple Silicon，AFM 3 Cloud Pro 则使用 Google Cloud 中的 NVIDIA GPU。自行部署的本地 LLM 在自己的机器上处理每条提示词。
+- 苹果在我的 iPhone 上用 Gemini 吗？
+- 运行的不是 Gemini 本身。苹果表示其 Foundation Models（包括设备端模型）是与 Google 合作、利用 Gemini 背后的技术开发的。iPhone 上运行的是苹果模型，它处理的请求在手机上完成。
+- 由 AFM 3 Cloud Pro 处理的请求，作为 Private Cloud Compute 的一部分在 Google Cloud 的 NVIDIA GPU 上处理。苹果称那里的用户数据绝不存储或共享，包括对苹果自身。设备端请求不会离开设备。
+- 有两个。AFM 3 Core 是30亿参数的稠密模型。AFM 3 Core Advanced 总参数200亿，每次请求激活10亿到40亿，其余仅在需要时从闪存载入。
+- 可以用自己的本地 LLM 代替 Apple Intelligence 吗？
+- 可以。Ollama 免费，能在你的电脑上运行 Qwen、Llama、Gemma 等开放权重模型；在 Apple Silicon 上可使用苹果的 MLX 框架。你可以自选模型、离线使用并检查权重。入门请看[什么是本地 LLM](/zh/local-llms/what-are-local-llms)。
+- Apple Intelligence 能满足欧盟 GDPR 吗？
+- 取决于具体用法，没有任何工具本身即可保证合规。设备端请求留在设备上；服务器请求发送到 Private Cloud Compute，部分在 Google Cloud。处理个人数据的企业应核查所用功能以及是否需要影响评估。
+- 部分可以。苹果称 Siri AI 使用的 Spotlight 索引和 App Toolbox 完全在设备上工作，服务器端功能需要联网。苹果没有公布离线可用操作的完整清单。
+- 苹果于2026年10月13日以 HomeView 之名发布。它运行 HomeView 软件并提供 Siri AI 测试版（首发为英语），11月13日起在美国、英国、加拿大、澳大利亚、新西兰、印度和新加坡发售，起价299美元（美国价格）。中国大陆和欧盟不在发售范围内。
+- Apple Intelligence 使用哪个 LLM？
+- 苹果第三代 Apple Foundation Models：设备端为 AFM 3 Core 和 AFM 3 Core Advanced，Private Cloud Compute 上为 AFM 3 Cloud、AFM 3 Cloud Pro 和一个图像模型。它们是与 Google 合作开发的。
+- 哪些设备能运行 AFM 3 Core Advanced？
+- iPhone Duo、iPhone 18 Pro 和 Pro Max、iPhone Air、iPhone 17 Pro 和 Pro Max，至少12GB内存的 M4 及以上 iPad 与 M3 及以上 Mac，以及搭载 M5 的 Apple Vision Pro。苹果公布了质量评测，但没有每秒令牌数基准。
+- 可以，有两种方式。应用可通过 Foundation Models 框架使用苹果设备端模型，第三方应用也能在 iPhone 上直接运行开放权重模型。参见[移动端本地 LLM](/zh/local-llms/mobile-local-llms)。
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- En la WWDC 2026 (8 de junio, la última keynote WWDC de Tim Cook como CEO), Apple reconstruyó Apple Intelligence sobre modelos desarrollados con Google que se ejecutan en tu dispositivo y en Private Cloud Compute. Siri AI llegó en beta el 14 de septiembre de 2026. Si usas LLMs locales, la pregunta es
+- Apple Intelligence combina modelos en el dispositivo y Private Cloud Compute, en parte en Google Cloud. Compárala con tu propio LLM local.
+- **Apple Intelligence es un sistema híbrido, no un único LLM local: pequeños modelos de Apple se ejecutan en tu dispositivo y otros mayores en Private Cloud Compute, también en GPU NVIDIA en Google Cloud. Un LLM local autoalojado te da pesos abiertos, libre elección de modelo y uso totalmente sin con
+- Solo en parte. Apple Intelligence resuelve algunas peticiones en tu dispositivo (AFM 3 Core o AFM 3 Core Advanced) y envía otras a Private Cloud Compute, a servidores con Apple Silicon o, en las tareas más exigentes, a GPU NVIDIA en Google Cloud. No es lo mismo que ejecutar tu propio modelo de pesos
+- En el dispositivo: AFM 3 Core (3B) o AFM 3 Core Advanced (20B en total, 1–4B activos por petición)
+- Private Cloud Compute en Apple Silicon: AFM 3 Cloud y el modelo de imagen
+- Private Cloud Compute en Google Cloud: AFM 3 Cloud Pro, en GPU NVIDIA
+- Siri AI está en beta en seis idiomas; no está en iPhone ni iPad en la UE
+- Apple no ha publicado cifras de tokens por segundo para sus modelos locales
+- Google ayudó a crear los modelos
+- Dispositivos, idiomas y benchmarks
+- Prueba el modelo en Terminal
+- **Apple Intelligence es híbrida**: modelos en tu dispositivo, más Private Cloud Compute en Apple Silicon y, para AFM 3 Cloud Pro, en GPU NVIDIA en Google Cloud.
+- **Los modelos de Apple se crearon con Google**, incluidos los locales. Una petición resuelta en el dispositivo se procesa igualmente en tu propio chip.
+- **AFM 3 Core Advanced tiene 20B de parámetros** y activa 1–4B por petición. Requiere hardware reciente, con al menos 12 GB de memoria en Mac y iPad.
+- **Un LLM local autoalojado da un control que Apple no da**: pesos abiertos, elección de modelo y cuantización y uso totalmente sin conexión.
+- **Siri AI está en beta** en inglés, francés, japonés, coreano, portugués y español. No está en iPhone ni iPad en la UE y no funciona en China continental.
+- **UE/RGPD**: procesar en el dispositivo evita una transferencia en esa petición, pero no hace que un uso cumpla por sí solo.
+- La WWDC 2026 comenzó el 8 de junio. Apple anunció una nueva arquitectura de Apple Intelligence y Siri AI, con una app de Siri que sincroniza el historial mediante iCloud. Siri AI empezó a desplegarse en beta, en inglés, el 14 de septiembre de 2026 con iOS 27, iPadOS 27, macOS 27, watchOS 27 y vision
+- Detrás está la tercera generación de los Apple Foundation Models: cinco modelos que, según Apple, se han desarrollado a medida en colaboración con Google. El 13 de octubre Apple anunció además HomeView, un centro domótico con pantalla de 7 pulgadas, a la venta desde el 13 de noviembre desde 299 $ (p
+- En la WWDC 2026, Apple anunció una Apple Intelligence híbrida: modelos AFM en el dispositivo y Private Cloud Compute, ampliado a GPU NVIDIA en Google Cloud para el modelo mayor, AFM 3 Cloud Pro.
+- Apple Intelligence son las funciones de IA de Apple. Algunas peticiones las procesa un modelo en tu iPhone, iPad o Mac. Otras van a Private Cloud Compute, y las más exigentes pueden ejecutarse en servidores de Google Cloud que Apple ha incorporado a Private Cloud Compute.
+- Apple Intelligence ejecuta modelos en tres lugares. Apple no ha publicado las reglas que deciden cuál atiende cada petición.
+- Tu chip de Apple (AFM 3 Core / Core Advanced)
+- Tareas de texto habituales, dictado, índice de datos personales
+- No, se procesa en tu dispositivo
+- Servidores con Apple Silicon
+- Peticiones de servidor (AFM 3 Cloud, modelo de imagen)
+- GPU NVIDIA en Google Cloud
+- AFM 3 Cloud Pro: agentes con herramientas, razonamiento complejo
+- Sí, hardware de Google Cloud
+- Apple Intelligence ejecuta modelos en tu dispositivo, en Private Cloud Compute con Apple Silicon y, para AFM 3 Cloud Pro, en Private Cloud Compute con GPU NVIDIA en Google Cloud.
+- Google ayudó a crearlos, pero no se ejecuta Gemini
+- Apple afirma que sus modelos de tercera generación se desarrollaron con Google, y su equipo de seguridad escribe que se usaron las tecnologías de los modelos Gemini para crearlos, desde el dispositivo hasta la nube. Lo que usas son Apple Foundation Models. Para la privacidad, lo decisivo es dónde se
+- AFM 3 Cloud Pro se ejecuta en GPU NVIDIA en Google Cloud. Apple lo trata como una extensión de Private Cloud Compute: dice mantener el control del software, no almacenar ni compartir nunca los datos de usuario, tampoco con Apple, y publicar las imágenes de software para que investigadores las revise
+- Google y Apple anunciaron la colaboración plurianual el 12 de enero de 2026. Apple no ha publicado el tamaño de AFM 3 Cloud Pro.
+- Google ayudó a crear los Apple Foundation Models, pero las peticiones locales se procesan en tu dispositivo y el nivel en Google Cloud forma parte de Private Cloud Compute.
+- El modelo local de Apple y un modelo de pesos abiertos autoalojado se ejecutan en hardware local, pero difieren en tamaño, control y apertura:
+- Apple AFM 3 Core Advanced (local)
+- Apple AFM 3 Core Advanced (local)
+- 20B en total; 1–4B activos
+- El que quieras, según la memoria
+- Apple AFM 3 Core Advanced (local)
+- Parte del sistema; no se cambia
+- Cualquier modelo o herramienta
+- Apple AFM 3 Core Advanced (local)
+- Local sí; funciones de servidor no
+- Totalmente con un modelo local
+- Apple AFM 3 Core Advanced (local)
+- Las de servidor salen hacia PCC
+- Los prompts se quedan en tu equipo
+- Apple AFM 3 Core Advanced (local)
+- Pesos cerrados; equipos Apple
+- Pesos abiertos; muchos ajustables
+- Apple AFM 3 Core Advanced (local)
+- Con las actualizaciones de Apple
+- Tú decides cuándo cambiar
+- AFM 3 Core Advanced tiene 20B de parámetros, 1–4B activos por petición, con pesos cerrados. Los LLM locales autoalojados como Qwen, Llama o Gemma tienen pesos abiertos y te dan el control.
+- ¿Se quedan tus datos en el dispositivo? Depende de dónde se procese la petición, y Apple no lo muestra en todos los casos.
+- Dictado, búsqueda en tus archivos
+- Pregunta a Siri AI o resumen largo
+- Crear una imagen en Image Playground
+- Razonamiento complejo o agentes
+- Modelo autoalojado con Ollama
+- No introduzcas notas médicas, documentos legales ni datos confidenciales de empresa en una función si no sabes dónde se procesan. Con un modelo local en tu hardware puedes comprobarlo tú, por ejemplo ejecutándolo sin red.
+- Dispositivos, idiomas y benchmarks de los modelos
+- AFM 3 Core Advanced, el modelo local mayor, funciona en iPhone Duo, iPhone 18 Pro y Pro Max, iPhone Air, iPhone 17 Pro y Pro Max, iPad con M4 o posterior y Mac con M3 o posterior (ambos con al menos 12 GB de memoria) y Apple Vision Pro con M5. Otros dispositivos con Apple Intelligence incluyen iPhon
+- Siri AI exige que el idioma del dispositivo y de Siri sea inglés, francés, japonés, coreano, portugués o español. Apple Intelligence admite alemán, pero Siri AI todavía no. En la UE, Siri AI está en Mac y Vision Pro, no en iPhone, iPad ni Apple Watch. No funciona con una cuenta de Apple de China con
+- Benchmarks: Apple publica sus propias evaluaciones humanas, no velocidad. En textos generales, AFM 3 Core fue preferido en el 45,6 % de los casos frente al 23,3 % del modelo de 2025; en dictado, Core Advanced en el 44,7 % frente al 17,6 % del sistema anterior. Apple no ha publicado tokens por segund
+- Prueba el modelo local de Apple con fm
+- macOS 27 incluye la herramienta de línea de comandos fm. En un Mac con Apple Intelligence activada, fm chat abre una conversación y fm respond contesta un solo prompt. Por defecto usa el modelo local; con --model pcc el prompt va a Private Cloud Compute, así que no añadas esa opción si el texto debe
+- Es una forma rápida de comparar el modelo de Apple con un modelo local en Ollama usando tus propios prompts.
+- Para los desarrolladores, lo nuevo es sobre todo el acceso. El framework Foundation Models permite a las apps llamar al modelo local de Apple, y los esquemas de App Intents permiten a Siri AI encontrar el contenido de una app y ejecutar sus acciones. Quienes estén en el App Store Small Business Prog
+- Es el equivalente funcional del GEO (Generative Engine Optimization): en lugar de estructurar contenido para los rastreadores de búsqueda con IA, estructuras las acciones y el contenido que tu app expone al modelo del sistema.
+- Para empresas sujetas al RGPD: lo que se procesa en el dispositivo se queda en él. Lo que va a Private Cloud Compute sale, Apple no indica la ubicación de cada petición y Google Cloud interviene con Cloud Pro. Consulta con tu equipo legal si necesitas una EIPD y una evaluación de transferencias.
+- Apple ha llevado la IA en el dispositivo a la vida diaria, lo que respalda el procesamiento local. Apple Intelligence sigue siendo un híbrido de pesos cerrados: un paso hacia la IA local, no un sustituto de tus propios modelos.
+- Si la privacidad es tu motivo principal, ten presentes los límites: las peticiones de servidor salen del dispositivo, un nivel usa hardware de Google Cloud y no controlas los pesos, el enrutamiento ni las actualizaciones.
+- Con un LLM local autoalojado como Qwen, Llama o Gemma puedes comprobar tú que prompts y respuestas se quedan en tu hardware. El modelo local de Apple reduce la distancia en tareas diarias, pero sigue haciendo falta confiar en Apple.
+- Para usuarios de la UE: Siri AI no está por ahora en iPhone ni iPad. Si necesitas un asistente sin conexión allí, las apps de modelos locales son una opción a valorar.
+- [¿Qué son los LLM locales?](/es/local-llms/what-are-local-llms) — cómo funcionan los modelos auto-alojados
+- [Limitaciones de los LLM locales](/es/local-llms/local-llm-limitations) — dónde los modelos locales quedan por detrás de las APIs cloud
+- [LLM local privado para datos sensibles](/es/local-llms/private-local-llm-sensitive-data) — residencia de datos, RGPD y selección de modelo
+- [LLM locales móviles 2026](/es/local-llms/mobile-local-llms) — inferencia on-device en iPhone y Android hoy
+- [Guía completa de Smart Home local](/es/smart-home/local-smart-home-complete-guide) — hogar inteligente con IA local
+- ¿Es Apple Intelligence un LLM local?
+- Solo en parte. Algunas peticiones se ejecutan en local con AFM 3 Core o AFM 3 Core Advanced. Otras van a Private Cloud Compute, en Apple Silicon o, con AFM 3 Cloud Pro, en GPU NVIDIA en Google Cloud. Un LLM local que alojas tú procesa cada prompt en tu equipo.
+- ¿Usa Apple Gemini en mi iPhone?
+- No Gemini como tal. Apple dice que sus Foundation Models, incluidos los locales, se crearon con Google usando las tecnologías de Gemini. En tu iPhone se ejecuta un modelo de Apple, y lo que resuelve se procesa en el teléfono.
+- ¿Se envían mis datos a Google?
+- Las peticiones atendidas por AFM 3 Cloud Pro se procesan en GPU NVIDIA en Google Cloud, como parte de Private Cloud Compute. Apple afirma que allí nunca se almacenan ni se comparten datos, tampoco con Apple. Las peticiones locales no salen del dispositivo.
+- ¿Qué tamaño tiene el modelo local de Apple?
+- Hay dos. AFM 3 Core es un modelo denso de 3.000 millones de parámetros. AFM 3 Core Advanced tiene 20.000 millones en total, activa de 1.000 a 4.000 millones por petición y carga el resto desde la memoria flash solo cuando hace falta.
+- ¿Puedo usar mi propio LLM local en lugar de Apple Intelligence?
+- Sí. Ollama es gratuito y ejecuta modelos de pesos abiertos como Qwen, Llama o Gemma en tu ordenador; en Apple Silicon puede usar el framework MLX de Apple. Eliges el modelo, trabajas sin conexión y puedes inspeccionar los pesos. Para empezar: [¿Qué son los LLM locales?](/es/local-llms/what-are-local
+- ¿Cumple Apple Intelligence con el RGPD?
+- Depende del uso, y ninguna herramienta cumple por sí sola. Las peticiones locales se quedan en el dispositivo. Las de servidor van a Private Cloud Compute, en parte en Google Cloud. Las empresas que traten datos personales deben revisar qué funciones usan y si necesitan una EIPD.
+- ¿Funciona Siri sin conexión tras iOS 27?
+- En parte. Apple dice que el índice de Spotlight y App Toolbox que usa Siri AI funcionan por completo en el dispositivo; las funciones de servidor necesitan conexión. Apple no publica una lista completa de lo que funciona sin conexión.
+- ¿Qué pasó con el centro domótico HomePad de Apple?
+- Apple lo anunció el 13 de octubre de 2026 como HomeView. Usa el software HomeView con Siri AI en beta (en inglés al lanzamiento) y se vende desde el 13 de noviembre desde 299 $ (precio en EE. UU.) en EE. UU., Reino Unido, Canadá, Australia, Nueva Zelanda, India y Singapur. No se vende en la UE.
+- ¿Qué LLM usa Apple Intelligence?
+- Los Apple Foundation Models de tercera generación: AFM 3 Core y AFM 3 Core Advanced en el dispositivo, AFM 3 Cloud, AFM 3 Cloud Pro y un modelo de imagen en Private Cloud Compute. Se crearon en colaboración con Google.
+- ¿Qué dispositivos ejecutan AFM 3 Core Advanced?
+- iPhone Duo, iPhone 18 Pro y Pro Max, iPhone Air, iPhone 17 Pro y Pro Max, iPad con M4 o posterior y Mac con M3 o posterior con al menos 12 GB de memoria, y Apple Vision Pro con M5. Apple ha publicado evaluaciones de calidad, pero ningún benchmark de tokens por segundo.
+- ¿Puedo ejecutar un LLM local en iOS 27?
+- Sí, de dos formas. Las apps pueden usar el modelo local de Apple mediante el framework Foundation Models, y apps de terceros pueden ejecutar modelos de pesos abiertos en el propio iPhone. Consulta [LLMs locales en el móvil](/es/local-llms/mobile-local-llms).
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- Na WWDC 2026 (8 de junho, a última keynote da WWDC com Tim Cook como CEO), a Apple reconstruiu a Apple Intelligence sobre modelos desenvolvidos com o Google, que rodam no seu aparelho e no Private Cloud Compute. A Siri AI chegou em beta em 14 de setembro de 2026. Para quem usa LLMs locais, a questão
+- A Apple Intelligence combina modelos no aparelho e Private Cloud Compute, em parte no Google Cloud. Veja a comparação com um LLM local.
+- **A Apple Intelligence é híbrida, não um único LLM local: modelos pequenos da Apple rodam no seu aparelho e os maiores no Private Cloud Compute, inclusive em GPUs NVIDIA no Google Cloud. Um LLM local hospedado por você oferece pesos abertos, escolha do modelo e uso totalmente offline.**
+- Só em parte. A Apple Intelligence atende alguns pedidos no aparelho (AFM 3 Core ou AFM 3 Core Advanced) e envia outros ao Private Cloud Compute, em servidores com Apple Silicon ou, nas tarefas mais pesadas, em GPUs NVIDIA no Google Cloud. Não é o mesmo que rodar o seu próprio modelo de pesos abertos
+- No aparelho: AFM 3 Core (3B) ou AFM 3 Core Advanced (20B no total, 1–4B ativos por pedido)
+- Private Cloud Compute em Apple Silicon: AFM 3 Cloud e o modelo de imagem
+- Private Cloud Compute no Google Cloud: AFM 3 Cloud Pro, em GPUs NVIDIA
+- A Siri AI está em beta em seis idiomas; não está no iPhone nem no iPad na UE
+- A Apple não publicou números de tokens por segundo dos modelos locais
+- O Google ajudou a criar os modelos
+- Aparelhos, idiomas e benchmarks
+- Teste o modelo no Terminal
+- **A Apple Intelligence é híbrida**: modelos no seu aparelho, mais Private Cloud Compute em Apple Silicon e, no AFM 3 Cloud Pro, em GPUs NVIDIA no Google Cloud.
+- **Os modelos da Apple foram criados com o Google**, inclusive os locais. Um pedido resolvido no aparelho continua sendo processado no seu chip.
+- **O AFM 3 Core Advanced tem 20B de parâmetros** e ativa 1–4B por pedido. Exige hardware recente, com pelo menos 12 GB de memória em Mac e iPad.
+- **Um LLM local dá um controle que a Apple não dá**: pesos abertos, escolha de modelo e quantização e uso totalmente offline.
+- **A Siri AI está em beta** em inglês, francês, japonês, coreano, português e espanhol. Não está no iPhone nem no iPad na UE e não funciona na China continental.
+- **Privacidade (LGPD/GDPR)**: processar no aparelho evita a transferência naquele pedido, mas não garante conformidade por si só.
+- A WWDC 2026 começou em 8 de junho. A Apple anunciou uma nova arquitetura da Apple Intelligence e a Siri AI, com um app da Siri que sincroniza o histórico pelo iCloud. A Siri AI começou a ser liberada em beta, em inglês, em 14 de setembro de 2026 com iOS 27, iPadOS 27, macOS 27, watchOS 27 e visionOS
+- Por trás está a terceira geração dos Apple Foundation Models: cinco modelos que, segundo a Apple, foram feitos sob medida em colaboração com o Google. Em 13 de outubro, a Apple também anunciou o HomeView, uma central de casa inteligente com tela de 7 polegadas, à venda desde 13 de novembro a partir 
+- Na WWDC 2026, a Apple anunciou uma Apple Intelligence híbrida: modelos AFM no aparelho e Private Cloud Compute, ampliado para GPUs NVIDIA no Google Cloud no modelo maior, AFM 3 Cloud Pro.
+- Apple Intelligence são os recursos de IA da Apple. Alguns pedidos são processados por um modelo no iPhone, iPad ou Mac. Outros vão para o Private Cloud Compute, e os mais exigentes podem rodar em servidores do Google Cloud que a Apple incorporou ao Private Cloud Compute.
+- A Apple Intelligence roda modelos em três lugares. A Apple não publicou as regras que decidem qual atende cada pedido.
+- Seu chip Apple (AFM 3 Core / Core Advanced)
+- Tarefas comuns de texto, ditado, índice de dados pessoais
+- Não, processado no aparelho
+- Servidores com Apple Silicon
+- Pedidos de servidor (AFM 3 Cloud, modelo de imagem)
+- Não, roda em Apple Silicon
+- GPUs NVIDIA no Google Cloud
+- AFM 3 Cloud Pro: agentes com ferramentas, raciocínio complexo
+- Sim, hardware do Google Cloud
+- A Apple Intelligence roda modelos no aparelho, no Private Cloud Compute com Apple Silicon e, no AFM 3 Cloud Pro, no Private Cloud Compute com GPUs NVIDIA no Google Cloud.
+- O Google ajudou a criar, mas não é o Gemini que roda
+- A Apple diz que seus modelos de terceira geração foram criados com o Google, e a equipe de segurança da empresa escreve que as tecnologias dos modelos Gemini foram usadas para construí-los, do aparelho à nuvem. O que você usa são Apple Foundation Models. Para a privacidade, o decisivo é onde o pedid
+- O AFM 3 Cloud Pro roda em GPUs NVIDIA no Google Cloud. A Apple trata isso como extensão do Private Cloud Compute: afirma manter o controle do software, nunca armazenar nem compartilhar dados de usuários, nem com a própria Apple, e publicar as imagens de software para inspeção por pesquisadores.
+- Google e Apple anunciaram a colaboração de vários anos em 12 de janeiro de 2026. A Apple não publicou o tamanho do AFM 3 Cloud Pro.
+- O Google ajudou a criar os Apple Foundation Models, mas os pedidos locais são processados no aparelho e o nível no Google Cloud faz parte do Private Cloud Compute.
+- O modelo local da Apple e um modelo de pesos abertos hospedado por você rodam em hardware local, mas diferem em tamanho, controle e abertura:
+- Apple AFM 3 Core Advanced (local)
+- Apple AFM 3 Core Advanced (local)
+- 20B no total; 1–4B ativos
+- À sua escolha, conforme a memória
+- Apple AFM 3 Core Advanced (local)
+- Parte do sistema; não se troca
+- Qualquer modelo ou ferramenta
+- Apple AFM 3 Core Advanced (local)
+- Local sim; recursos de servidor não
+- Totalmente com um modelo local
+- Apple AFM 3 Core Advanced (local)
+- Pedidos de servidor saem para o PCC
+- Os prompts ficam na sua máquina
+- Apple AFM 3 Core Advanced (local)
+- Pesos fechados; aparelhos Apple
+- Pesos abertos; muitos ajustáveis
+- Apple AFM 3 Core Advanced (local)
+- Com as atualizações da Apple
+- Você decide quando trocar
+- O AFM 3 Core Advanced tem 20B de parâmetros, 1–4B ativos por pedido, com pesos fechados. LLMs locais como Qwen, Llama ou Gemma têm pesos abertos e dão controle total.
+- Seus dados ficam no aparelho? Depende de onde o pedido é processado, e a Apple não mostra isso em todos os casos.
+- Ditado, busca nos seus arquivos
+- Pergunta à Siri AI ou resumo longo
+- Criar imagem no Image Playground
+- Raciocínio complexo ou agentes
+- Modelo próprio com Ollama
+- Não coloque anotações médicas, documentos jurídicos ou dados confidenciais da empresa em um recurso sem saber onde são processados. Com um modelo local no seu hardware, você mesmo pode verificar, por exemplo rodando sem rede.
+- Aparelhos, idiomas e benchmarks dos modelos
+- O AFM 3 Core Advanced, o maior modelo local, funciona no iPhone Duo, iPhone 18 Pro e Pro Max, iPhone Air, iPhone 17 Pro e Pro Max, iPad com M4 ou posterior e Mac com M3 ou posterior (ambos com pelo menos 12 GB de memória) e Apple Vision Pro com M5. Outros aparelhos com Apple Intelligence incluem iPh
+- A Siri AI exige que o idioma do aparelho e da Siri seja inglês, francês, japonês, coreano, português ou espanhol. A Apple Intelligence aceita alemão, mas a Siri AI ainda não. Na UE, a Siri AI está no Mac e no Vision Pro, não no iPhone, iPad ou Apple Watch. Não funciona com uma conta Apple da China c
+- Benchmarks: a Apple divulga avaliações humanas próprias, não velocidade. Em textos gerais, o AFM 3 Core foi preferido em 45,6% dos casos contra 23,3% do modelo de 2025; no ditado, o Core Advanced em 44,7% contra 17,6% do sistema anterior. A Apple não publicou tokens por segundo, e o PromptQuorum não
+- Teste o modelo local da Apple com fm
+- O macOS 27 traz a ferramenta de linha de comando fm. Em um Mac com Apple Intelligence ativada, fm chat abre uma conversa e fm respond responde a um único prompt. Por padrão ele usa o modelo local; com --model pcc o prompt vai para o Private Cloud Compute, então não use essa opção se o texto deve fic
+- É um jeito rápido de comparar o modelo da Apple com um modelo local no Ollama usando os seus próprios prompts.
+- Para desenvolvedores, a novidade principal é o acesso. O framework Foundation Models permite que apps chamem o modelo local da Apple, e os esquemas de App Intents permitem que a Siri AI encontre o conteúdo de um app e execute suas ações. Participantes do App Store Small Business Program com menos de
+- É o equivalente funcional do GEO (Generative Engine Optimization): em vez de estruturar conteúdo para os rastreadores de busca com IA, você estrutura as ações e o conteúdo que seu app expõe ao modelo do sistema.
+- Para empresas sujeitas à LGPD ou ao GDPR: o que é processado no aparelho fica nele. O que vai para o Private Cloud Compute sai, a Apple não informa o local de cada pedido e o Google Cloud participa no Cloud Pro. Pergunte ao jurídico se é preciso um relatório de impacto e uma avaliação de transferênc
+- A Apple levou a IA no aparelho para o dia a dia, o que reforça o processamento local. A Apple Intelligence continua sendo um híbrido de pesos fechados: um passo rumo à IA local, não um substituto para os seus modelos.
+- Se privacidade é o motivo principal, note os limites: pedidos de servidor saem do aparelho, um nível usa hardware do Google Cloud e você não controla pesos, roteamento nem atualizações.
+- Com um LLM local como Qwen, Llama ou Gemma, você mesmo verifica que prompts e respostas ficam no seu hardware. O modelo local da Apple reduz a distância nas tarefas diárias, mas ainda é preciso confiar na Apple.
+- Para quem está na UE: a Siri AI por enquanto não está no iPhone nem no iPad. Se precisar de um assistente offline nesses aparelhos, apps de modelos locais são uma opção.
+- [O que são LLMs locais?](/pt/local-llms/what-are-local-llms) — como funcionam os modelos auto-hospedados
+- [Limitações dos LLMs locais](/pt/local-llms/local-llm-limitations) — onde os modelos locais ficam atrás das APIs de nuvem
+- [LLM local privado para dados sensíveis](/pt/local-llms/private-local-llm-sensitive-data) — residência de dados, LGPD e seleção de modelo
+- [LLMs locais mobile 2026](/pt/local-llms/mobile-local-llms) — inferência no dispositivo no iPhone e Android hoje
+- [Guia completo de Smart Home local](/pt/smart-home/local-smart-home-complete-guide) — casa inteligente com IA local
+- A Apple Intelligence é um LLM local?
+- Só em parte. Alguns pedidos rodam localmente com AFM 3 Core ou AFM 3 Core Advanced. Outros vão ao Private Cloud Compute, em Apple Silicon ou, no AFM 3 Cloud Pro, em GPUs NVIDIA no Google Cloud. Um LLM local que você hospeda processa cada prompt na sua máquina.
+- Não o Gemini em si. A Apple diz que seus Foundation Models, inclusive os locais, foram criados com o Google usando as tecnologias do Gemini. No iPhone roda um modelo da Apple, e o que ele resolve é processado no telefone.
+- Pedidos atendidos pelo AFM 3 Cloud Pro são processados em GPUs NVIDIA no Google Cloud, como parte do Private Cloud Compute. A Apple afirma que os dados ali nunca são armazenados nem compartilhados, nem com ela. Pedidos locais não saem do aparelho.
+- Qual é o tamanho do modelo local da Apple?
+- São dois. O AFM 3 Core é um modelo denso de 3 bilhões de parâmetros. O AFM 3 Core Advanced tem 20 bilhões no total, ativa de 1 a 4 bilhões por pedido e carrega o restante da memória flash só quando necessário.
+- Posso rodar meu próprio LLM local no lugar?
+- Sim. O Ollama é gratuito e roda modelos de pesos abertos como Qwen, Llama ou Gemma no seu computador; em Apple Silicon pode usar o framework MLX da Apple. Você escolhe o modelo, trabalha offline e pode inspecionar os pesos. Para começar: [O que são LLMs locais?](/pt/local-llms/what-are-local-llms).
+- A Apple Intelligence atende à LGPD ou ao GDPR?
+- Depende do uso, e nenhuma ferramenta está em conformidade por si só. Pedidos locais ficam no aparelho. Pedidos de servidor vão ao Private Cloud Compute, em parte no Google Cloud. Empresas que tratam dados pessoais devem verificar os recursos usados e se precisam de um relatório de impacto.
+- A Siri funciona offline depois do iOS 27?
+- Em parte. A Apple diz que o índice do Spotlight e o App Toolbox usados pela Siri AI funcionam totalmente no aparelho; recursos de servidor precisam de conexão. A Apple não publica a lista completa do que funciona offline.
+- O que aconteceu com a central HomePad da Apple?
+- A Apple a anunciou em 13 de outubro de 2026 como HomeView. Ela usa o software HomeView com Siri AI em beta (em inglês no lançamento) e é vendida desde 13 de novembro a partir de US$ 299 (preço nos EUA) nos EUA, Reino Unido, Canadá, Austrália, Nova Zelândia, Índia e Singapura. Não é vendida na UE.
+- Qual LLM a Apple Intelligence usa?
+- Os Apple Foundation Models de terceira geração: AFM 3 Core e AFM 3 Core Advanced no aparelho, AFM 3 Cloud, AFM 3 Cloud Pro e um modelo de imagem no Private Cloud Compute. Foram criados em colaboração com o Google.
+- Quais aparelhos rodam o AFM 3 Core Advanced?
+- iPhone Duo, iPhone 18 Pro e Pro Max, iPhone Air, iPhone 17 Pro e Pro Max, iPad com M4 ou posterior e Mac com M3 ou posterior com pelo menos 12 GB de memória, e Apple Vision Pro com M5. A Apple publicou avaliações de qualidade, mas nenhum benchmark de tokens por segundo.
+- Posso rodar um LLM local no iOS 27?
+- Sim, de duas formas. Apps podem usar o modelo local da Apple pelo framework Foundation Models, e apps de terceiros podem rodar modelos de pesos abertos no próprio iPhone. Veja [LLMs locais no celular](/pt/local-llms/mobile-local-llms).
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- في مؤتمر WWDC 2026 (8 يونيو، آخر كلمة رئيسية لتيم كوك في WWDC بصفته الرئيس التنفيذي) أعادت Apple بناء Apple Intelligence على نماذج طُوّرت بالتعاون مع Google، تعمل على جهازك وعلى Private Cloud Compute. ثم وصل Siri AI بنسخة تجريبية في 14 سبتمبر 2026. والسؤال لمن يشغّل نماذج LLM محلية: ما الذي يعمل على
+- تعمل Apple Intelligence بنماذج على الجهاز وعبر Private Cloud Compute، وبعضها على Google Cloud. إليك المقارنة مع تشغيل LLM محلي خاص بك.
+- **Apple Intelligence نظام هجين وليست نموذج LLM محليًا واحدًا: تعمل نماذج Apple الصغيرة على جهازك، والأكبر على Private Cloud Compute، بما في ذلك معالجات NVIDIA في Google Cloud. أما نموذج LLM المحلي الذي تستضيفه بنفسك فيمنحك أوزانًا مفتوحة وحرية اختيار النموذج واستخدامًا دون اتصال تمامًا.**
+- جزئيًا فقط. تعالج Apple Intelligence بعض الطلبات على جهازك (AFM 3 Core أو AFM 3 Core Advanced) وترسل غيرها إلى Private Cloud Compute، على خوادم Apple Silicon أو، في أكثر المهام تطلبًا، على معالجات NVIDIA في Google Cloud. وهذا يختلف عن تشغيل نموذجك الخاص ذي الأوزان المفتوحة.
+- على الجهاز: AFM 3 Core (3B) أو AFM 3 Core Advanced (20B إجمالًا، 1–4B نشطة لكل طلب)
+- Private Cloud Compute على Apple Silicon: ‏AFM 3 Cloud ونموذج الصور
+- Private Cloud Compute على Google Cloud: ‏AFM 3 Cloud Pro على معالجات NVIDIA
+- Siri AI نسخة تجريبية بست لغات، وغير متاح على iPhone وiPad في الاتحاد الأوروبي
+- لم تنشر Apple رقمًا للرموز في الثانية لنماذجها على الجهاز
+- ساعدت Google في بناء النماذج
+- الأجهزة واللغات والمعايير
+- جرّب نموذج Apple في الطرفية
+- **Apple Intelligence نظام هجين**: نماذج على جهازك، إضافة إلى Private Cloud Compute على Apple Silicon، ولنموذج AFM 3 Cloud Pro على معالجات NVIDIA في Google Cloud.
+- **بُنيت نماذج Apple بالتعاون مع Google**، ومنها نماذج الجهاز. لكن الطلب المعالَج على الجهاز يظل يُعالَج على شريحتك.
+- **يضم AFM 3 Core Advanced ‏20B معامل** وينشّط 1–4B لكل طلب. ويتطلب عتادًا حديثًا، مع 12 GB من الذاكرة على الأقل في Mac وiPad.
+- **نموذج LLM المحلي يمنحك تحكمًا لا تمنحه Apple**: أوزان مفتوحة، واختيار النموذج ودرجة التكميم، واستخدام دون اتصال.
+- **Siri AI نسخة تجريبية** بالإنجليزية والفرنسية واليابانية والكورية والبرتغالية والإسبانية. وهو غير متاح على iPhone وiPad في الاتحاد الأوروبي ولا يعمل في البر الرئيسي للصين.
+- **الخصوصية (PDPL/GDPR)**: المعالجة على الجهاز تتجنب نقل ذلك الطلب، لكنها لا تجعل الاستخدام ممتثلًا من تلقاء نفسها.
+- انطلق مؤتمر WWDC 2026 في 8 يونيو. أعلنت Apple بنية جديدة لـ Apple Intelligence و Siri AI مع تطبيق Siri مخصص يزامن سجل المحادثات عبر iCloud. بدأ طرح Siri AI بنسخة تجريبية بالإنجليزية في 14 سبتمبر 2026 مع iOS 27 وiPadOS 27 وmacOS 27 وwatchOS 27 وvisionOS 27، ثم أُضيفت الفرنسية واليابانية والكورية والب
+- يقوم ذلك على الجيل الثالث من Apple Foundation Models: خمسة نماذج تقول Apple إنها صُممت خصيصًا بالتعاون مع Google. وفي 13 أكتوبر أعلنت Apple أيضًا HomeView، وهو مركز للمنزل الذكي بشاشة 7 بوصات، يُباع منذ 13 نوفمبر بسعر يبدأ من 299 دولارًا (السعر في الولايات المتحدة) ولا يُباع في الاتحاد الأوروبي.
+- أعلنت Apple في WWDC 2026 عن Apple Intelligence بنظام هجين: نماذج AFM على الجهاز، وPrivate Cloud Compute الممتد إلى معالجات NVIDIA في Google Cloud لأكبر النماذج AFM 3 Cloud Pro.
+- Apple Intelligence هي ميزات الذكاء الاصطناعي من Apple. يعالج بعض الطلبات نموذج على iPhone أو iPad أو Mac، ويذهب غيرها إلى Private Cloud Compute، وقد تعمل أكثرها تطلبًا على خوادم Google Cloud التي جعلتها Apple جزءًا من Private Cloud Compute.
+- تشغّل Apple Intelligence النماذج في ثلاثة أماكن. ولم تنشر Apple القواعد التي تحدد أين يُعالَج كل طلب.
+- شريحة Apple لديك (AFM 3 Core / Core Advanced)
+- مهام نصية يومية، إملاء، فهرس البيانات الشخصية
+- طلبات الخادم (AFM 3 Cloud ونموذج الصور)
+- لا، تعمل على Apple Silicon
+- معالجات NVIDIA في Google Cloud
+- AFM 3 Cloud Pro: أدوات الوكلاء والاستدلال المعقد
+- تشغّل Apple Intelligence النماذج على جهازك، وعلى Private Cloud Compute بشرائح Apple Silicon، ولنموذج AFM 3 Cloud Pro على معالجات NVIDIA في Google Cloud.
+- ساعدت Google في البناء لكن ما يعمل ليس Gemini
+- تقول Apple إن نماذج الجيل الثالث صُممت بالتعاون مع Google، ويذكر فريق الأمن لديها أن تقنيات نماذج Gemini استُخدمت في بنائها من الجهاز إلى السحابة. ما تستخدمه هو Apple Foundation Models. والحاسم للخصوصية هو مكان معالجة الطلب.
+- يعمل AFM 3 Cloud Pro على معالجات NVIDIA في Google Cloud. وتعدّه Apple امتدادًا لـ Private Cloud Compute: إذ تقول إنها تحتفظ بالتحكم في البرمجيات، وإن بيانات المستخدم لا تُخزَّن ولا تُشارَك أبدًا، حتى مع Apple، وإنها تنشر صور البرمجيات ليفحصها الباحثون.
+- أعلنت Google وApple هذا التعاون الممتد لسنوات في 12 يناير 2026. ولم تنشر Apple حجم AFM 3 Cloud Pro.
+- ساعدت Google في بناء Apple Foundation Models، لكن طلبات الجهاز تُعالَج على جهازك، وطبقة Google Cloud تعمل ضمن Private Cloud Compute.
+- يعمل نموذج Apple على الجهاز ونموذج الأوزان المفتوحة المستضاف ذاتيًا كلاهما على عتاد محلي، لكنهما يختلفان في الحجم والتحكم والانفتاح:
+- Apple AFM 3 Core Advanced (على الجهاز)
+- Apple AFM 3 Core Advanced (على الجهاز)
+- Apple AFM 3 Core Advanced (على الجهاز)
+- جزء من النظام ولا يُستبدل
+- أي نموذج أو أداة أو تكميم
+- Apple AFM 3 Core Advanced (على الجهاز)
+- على الجهاز نعم؛ ميزات الخادم لا
+- Apple AFM 3 Core Advanced (على الجهاز)
+- طلبات الخادم تذهب إلى PCC
+- Apple AFM 3 Core Advanced (على الجهاز)
+- أوزان مفتوحة؛ كثير منها قابل للضبط
+- Apple AFM 3 Core Advanced (على الجهاز)
+- يضم AFM 3 Core Advanced ‏20B معامل، 1–4B نشطة لكل طلب، بأوزان مغلقة. أما النماذج المحلية مثل Qwen وLlama وGemma فأوزانها مفتوحة وتمنحك التحكم الكامل.
+- هل تبقى بياناتك على الجهاز؟ يتوقف ذلك على مكان المعالجة، ولا تُظهره Apple لكل طلب.
+- سؤال لـ Siri AI أو تلخيص طويل
+- إنشاء صورة في Image Playground
+- استدلال معقد أو مهام وكلاء
+- نموذج مستضاف ذاتيًا عبر Ollama
+- لا تُدخل ملاحظات طبية أو مستندات قانونية أو بيانات عمل سرية في ميزة لا تعرف أين تُعالَج. مع نموذج محلي على عتادك يمكنك التحقق بنفسك، مثلًا بتشغيله دون شبكة.
+- أجهزة نماذج Apple ولغاتها ومعاييرها
+- يعمل AFM 3 Core Advanced، النموذج الأكبر على الجهاز، على iPhone Duo وiPhone 18 Pro وPro Max وiPhone Air وiPhone 17 Pro وPro Max، وعلى iPad بشريحة M4 أو أحدث وMac بشريحة M3 أو أحدث (كلاهما بذاكرة 12 GB على الأقل)، وApple Vision Pro بشريحة M5. ومن الأجهزة الأخرى الداعمة لـ Apple Intelligence: ‏iPhone 
+- يتطلب Siri AI ضبط لغة الجهاز وSiri على الإنجليزية أو الفرنسية أو اليابانية أو الكورية أو البرتغالية أو الإسبانية، والعربية غير مدرجة في هذه القائمة. في الاتحاد الأوروبي يتوفر على Mac وVision Pro لا على iPhone أو iPad أو Apple Watch. ولا يعمل بحساب Apple من البر الرئيسي للصين. ولميزات الخادم حدود است
+- المعايير: تنشر Apple تقييمات بشرية خاصة بها لا أرقام سرعة. في النصوص العامة فُضّل AFM 3 Core في 45.6% من الحالات مقابل 23.3% لنموذج 2025، وفي الإملاء فُضّل Core Advanced بنسبة 44.7% مقابل 17.6% للنظام السابق. لم تنشر Apple رقم الرموز في الثانية، ولم يختبر PromptQuorum هذه النماذج.
+- جرّب نموذج Apple على الجهاز بأمر fm
+- يأتي macOS 27 بأداة سطر أوامر اسمها fm. على Mac مفعّل عليه Apple Intelligence يبدأ fm chat محادثة، ويجيب fm respond عن طلب واحد. تستخدم افتراضيًا النموذج على الجهاز؛ وإضافة --model pcc ترسل الطلب إلى Private Cloud Compute، فلا تضفها إن أردت بقاء النص محليًا.
+- إنها طريقة سريعة لمقارنة نموذج Apple بنموذج محلي في Ollama على طلباتك أنت.
+- التغيير الأبرز للمطورين هو الوصول. يتيح إطار Foundation Models للتطبيقات استدعاء نموذج Apple على الجهاز، وتتيح مخططات App Intents لـ Siri AI العثور على محتوى التطبيق وتنفيذ إجراءاته. ويمكن لأعضاء App Store Small Business Program ممن لديهم أقل من مليوني تنزيل أول استخدام نماذج Apple على Private Cloud
+- هذا يوازي وظيفيًا GEO (تحسين محركات التوليد): بدل تنظيم المحتوى لزواحف البحث بالذكاء الاصطناعي، تنظّم الإجراءات والمحتوى الذي يعرضه تطبيقك على نموذج النظام.
+- للشركات الخاضعة لـ PDPL أو GDPR: ما يُعالَج على الجهاز يبقى فيه. وما يُرسل إلى Private Cloud Compute يغادره، ولا تبيّن Apple موقع كل طلب، وتشارك Google Cloud في Cloud Pro. اسأل فريقك القانوني عن الحاجة إلى تقييم أثر وتقييم للنقل.
+- جعلت Apple الذكاء الاصطناعي على الجهاز جزءًا من الحياة اليومية، وهذا يدعم فكرة المعالجة المحلية. لكن Apple Intelligence تبقى نظامًا هجينًا بأوزان مغلقة: خطوة نحو الذكاء الاصطناعي المحلي لا بديلًا عن تشغيل نماذجك.
+- إن كانت الخصوصية دافعك الأساسي فانتبه للحدود: طلبات الخادم تغادر جهازك، وإحدى الطبقات تعمل على عتاد Google Cloud، ولا تتحكم في الأوزان ولا التوجيه ولا توقيت التحديث.
+- مع نموذج LLM محلي مثل Qwen أو Llama أو Gemma يمكنك التأكد بنفسك من بقاء الطلبات والإجابات على عتادك. يقلّص نموذج Apple الفارق في المهام اليومية، لكن يظل عليك الوثوق بـ Apple.
+- لمستخدمي الاتحاد الأوروبي: Siri AI غير متاح حاليًا على iPhone وiPad. وإن احتجت مساعدًا دون اتصال فيهما فتطبيقات النماذج المحلية خيار يستحق النظر.
+- [ما هي نماذج LLM المحلية؟](/ar/local-llms/what-are-local-llms) — كيف تعمل النماذج المستضافة ذاتياً
+- [حدود نماذج LLM المحلية](/ar/local-llms/local-llm-limitations) — أين تتراجع النماذج المحلية مقارنةً بـ APIs السحابية
+- [نموذج LLM محلي خاص للبيانات الحساسة](/ar/local-llms/private-local-llm-sensitive-data) — إقامة البيانات وGDPR واختيار النموذج
+- [نماذج LLM المحلية على الأجهزة المحمولة 2026](/ar/local-llms/mobile-local-llms) — مقارنة الاستدلال المحلي على iPhone وAndroid اليوم
+- [الدليل الشامل للمنزل الذكي المحلي](/ar/smart-home/local-smart-home-complete-guide) — المنزل الذكي بذكاء اصطناعي محلي
+- جزئيًا فقط. تعمل بعض الطلبات محليًا عبر AFM 3 Core أو AFM 3 Core Advanced، وغيرها على Private Cloud Compute بشرائح Apple Silicon، أو مع AFM 3 Cloud Pro على معالجات NVIDIA في Google Cloud. أما النموذج المحلي الذي تستضيفه فيعالج كل طلب على جهازك.
+- هل تستخدم Apple نموذج Gemini على iPhone؟
+- ليس Gemini نفسه. تقول Apple إن نماذجها، ومنها نماذج الجهاز، طُوّرت بالتعاون مع Google باستخدام تقنيات Gemini. ما يعمل على iPhone نموذج من Apple، وما يتولاه يُعالَج على الهاتف.
+- الطلبات التي يخدمها AFM 3 Cloud Pro تُعالَج على معالجات NVIDIA في Google Cloud ضمن Private Cloud Compute. وتقول Apple إن البيانات هناك لا تُخزَّن ولا تُشارَك أبدًا، حتى معها. أما طلبات الجهاز فلا تغادره.
+- ما حجم نموذج Apple على الجهاز؟
+- هما نموذجان. AFM 3 Core نموذج كثيف بثلاثة مليارات معامل. وAFM 3 Core Advanced يضم 20 مليارًا إجمالًا، وينشّط من مليار إلى أربعة مليارات لكل طلب، ولا يحمّل الباقي من ذاكرة التخزين إلا عند الحاجة.
+- هل يمكنني تشغيل نموذج LLM محلي خاص بي بدلًا منها؟
+- نعم. Ollama مجاني ويشغّل نماذج مفتوحة الأوزان مثل Qwen وLlama وGemma على حاسوبك، ويمكنه على Apple Silicon استخدام إطار MLX من Apple. تختار النموذج وتعمل دون اتصال وتفحص الأوزان. للبدء: [ما هي النماذج المحلية؟](/ar/local-llms/what-are-local-llms).
+- هل تتوافق Apple Intelligence مع PDPL أو GDPR؟
+- يتوقف ذلك على الاستخدام، ولا توجد أداة ممتثلة من تلقاء نفسها. طلبات الجهاز تبقى عليه، وطلبات الخادم تذهب إلى Private Cloud Compute وبعضها إلى Google Cloud. على من يعالج بيانات شخصية مراجعة الميزات المستخدمة والحاجة إلى تقييم أثر.
+- هل يعمل Siri دون اتصال بعد iOS 27؟
+- جزئيًا. تقول Apple إن فهرس Spotlight وApp Toolbox اللذين يستخدمهما Siri AI يعملان بالكامل على الجهاز، أما ميزات الخادم فتحتاج إلى اتصال. ولا تنشر Apple قائمة كاملة بما يعمل دون اتصال.
+- ماذا حدث لمركز HomePad المنزلي من Apple؟
+- أعلنته Apple في 13 أكتوبر 2026 باسم HomeView. يعمل ببرنامج HomeView مع Siri AI تجريبيًا (بالإنجليزية عند الإطلاق) ويُباع منذ 13 نوفمبر من 299 دولارًا (السعر الأمريكي) في الولايات المتحدة وبريطانيا وكندا وأستراليا ونيوزيلندا والهند وسنغافورة. ولا يُباع في الاتحاد الأوروبي.
+- ما نموذج LLM الذي تستخدمه Apple Intelligence؟
+- الجيل الثالث من Apple Foundation Models: ‏AFM 3 Core وAFM 3 Core Advanced على الجهاز، وAFM 3 Cloud وAFM 3 Cloud Pro ونموذج للصور على Private Cloud Compute. وقد طُوّرت بالتعاون مع Google.
+- ما الأجهزة التي تشغّل AFM 3 Core Advanced؟
+- iPhone Duo وiPhone 18 Pro وPro Max وiPhone Air وiPhone 17 Pro وPro Max، وiPad بشريحة M4 أو أحدث وMac بشريحة M3 أو أحدث بذاكرة 12 GB على الأقل، وApple Vision Pro بشريحة M5. نشرت Apple تقييمات للجودة، لا معيارًا للرموز في الثانية.
+- هل يمكن تشغيل LLM محلي على iOS 27؟
+- نعم بطريقتين. يمكن للتطبيقات استخدام نموذج Apple على الجهاز عبر إطار Foundation Models، وتستطيع تطبيقات أخرى تشغيل نماذج مفتوحة الأوزان على iPhone نفسه. انظر [النماذج المحلية على الهاتف](/ar/local-llms/mobile-local-llms).
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- WWDC 2026(6월 8일, Tim Cook이 CEO로서 진행한 마지막 WWDC 기조연설)에서 Apple은 Google과 함께 개발한 모델을 바탕으로 Apple Intelligence를 다시 구축했습니다. 모델은 기기와 Private Cloud Compute 모두에서 실행됩니다. Siri AI는 2026년 9월 14일 베타로 출시되었습니다. 로컬 LLM 사용자에게 중요한 것은 무엇이 기기에서 처리되고 무엇이 밖으로 나가는지, 그리고 Qwen이나 Llama를 직접 실행하는 것과 어떻게 다른지입니다.
+- Apple Intelligence는 온디바이스 모델과 Private Cloud Compute(일부는 Google Cloud)로 작동합니다. 직접 운영하는 로컬 LLM과 비교합니다.
+- **Apple Intelligence는 하나의 로컬 LLM이 아니라 하이브리드입니다. 작은 Apple 모델은 기기에서, 더 큰 모델은 Private Cloud Compute(Google Cloud의 NVIDIA GPU 포함)에서 실행됩니다. 직접 운영하는 로컬 LLM은 오픈 웨이트, 모델 선택권, 완전한 오프라인 사용을 제공합니다.**
+- 부분적으로만 그렇습니다. Apple Intelligence는 일부 요청을 기기(AFM 3 Core 또는 AFM 3 Core Advanced)에서 처리하고, 나머지는 Private Cloud Compute, 즉 Apple Silicon 서버나 가장 까다로운 작업의 경우 Google Cloud의 NVIDIA GPU로 보냅니다. 오픈 웨이트 모델을 직접 실행하는 것과는 다릅니다.
+- 기기: AFM 3 Core(3B) 또는 AFM 3 Core Advanced(총 20B, 요청당 1~4B 활성)
+- Apple Silicon의 Private Cloud Compute: AFM 3 Cloud와 이미지 모델
+- Google Cloud의 Private Cloud Compute: NVIDIA GPU에서 실행되는 AFM 3 Cloud Pro
+- Siri AI는 6개 언어 베타이며 EU의 iPhone과 iPad에서는 제공되지 않습니다
+- Apple은 온디바이스 모델의 초당 토큰 수를 공개하지 않았습니다
+- **Apple Intelligence는 하이브리드입니다**: 기기의 모델에 더해 Apple Silicon의 Private Cloud Compute, 그리고 AFM 3 Cloud Pro는 Google Cloud의 NVIDIA GPU에서 실행됩니다.
+- **Apple의 모델은 Google과 함께 만들었으며** 온디바이스 모델도 마찬가지입니다. 다만 기기에서 처리하는 요청은 여전히 사용자의 칩에서 처리됩니다.
+- **AFM 3 Core Advanced는 총 20B 파라미터**이며 요청당 1~4B를 활성화합니다. 최신 하드웨어가 필요하고 Mac과 iPad는 메모리 12GB 이상이어야 합니다.
+- **직접 운영하는 로컬 LLM은 Apple에 없는 통제권을 줍니다**: 오픈 웨이트, 모델과 양자화 선택, 완전한 오프라인.
+- **Siri AI는 베타**로 영어, 프랑스어, 일본어, 한국어, 포르투갈어, 스페인어를 지원합니다. EU의 iPhone과 iPad에는 없고 중국 본토에서는 작동하지 않습니다.
+- **EU/GDPR**: 기기 내 처리는 해당 요청의 이전을 피하지만, 그것만으로 규정을 준수하게 되는 것은 아닙니다.
+- WWDC 2026은 6월 8일에 개막했습니다. Apple은 새 Apple Intelligence 아키텍처와 Siri AI, 그리고 iCloud로 대화 기록을 동기화하는 전용 Siri 앱을 발표했습니다. Siri AI는 2026년 9월 14일 iOS 27, iPadOS 27, macOS 27, watchOS 27, visionOS 27에서 영어 베타로 배포를 시작했고, 10월 26일 27.2 업데이트로 한국어, 프랑스어, 일본어, 포르투갈어, 스페인어가 추가되었습니다.
+- 그 바탕은 3세대 Apple Foundation Models로, Apple이 Google과 협력해 맞춤 제작했다고 밝힌 5개 모델입니다. 10월 13일에는 7인치 화면의 스마트 홈 허브 HomeView도 발표했으며, 11월 13일부터 299달러(미국 가격)부터 판매 중이고 EU에서는 판매하지 않습니다.
+- Apple은 WWDC 2026에서 하이브리드 Apple Intelligence를 발표했습니다. 온디바이스 AFM 모델과 Private Cloud Compute로 구성되며, 가장 큰 모델인 AFM 3 Cloud Pro를 위해 Google Cloud의 NVIDIA GPU로 확장되었습니다.
+- Apple Intelligence는 Apple의 AI 기능 모음입니다. 일부 요청은 iPhone, iPad, Mac의 모델이 처리하고, 나머지는 Private Cloud Compute로 갑니다. 가장 무거운 요청은 Apple이 Private Cloud Compute의 일부로 구성한 Google Cloud 서버에서 실행될 수 있습니다.
+- Apple Intelligence는 세 곳에서 모델을 실행합니다. 어떤 요청을 어디서 처리하는지에 대한 규칙은 공개되지 않았습니다.
+- Apple 칩(AFM 3 Core / Core Advanced)
+- 일상적인 텍스트 작업, 받아쓰기, 개인 데이터 색인
+- 서버 요청(AFM 3 Cloud, 이미지 모델)
+- AFM 3 Cloud Pro: 에이전트 도구 사용, 복잡한 추론
+- Apple Intelligence는 기기, Apple Silicon 기반 Private Cloud Compute, 그리고 AFM 3 Cloud Pro용 Google Cloud NVIDIA GPU의 Private Cloud Compute에서 모델을 실행합니다.
+- Google이 개발에 참여했지만 Gemini가 도는 것은 아닙니다
+- Apple은 3세대 모델을 Google과 협력해 만들었다고 밝혔고, Apple 보안 팀은 온디바이스부터 클라우드까지의 모델 개발에 Gemini 모델의 기술을 활용했다고 설명합니다. 사용자가 쓰는 것은 Apple Foundation Models입니다. 개인정보 측면에서 중요한 것은 요청이 처리되는 위치입니다.
+- AFM 3 Cloud Pro는 Google Cloud의 NVIDIA GPU에서 실행됩니다. Apple은 이를 Private Cloud Compute의 확장으로 보며, 소프트웨어는 Apple이 통제하고 사용자 데이터는 Apple을 포함해 누구와도 저장·공유하지 않으며 소프트웨어 이미지를 연구자가 검증할 수 있도록 공개한다고 밝혔습니다.
+- Google과 Apple은 2026년 1월 12일 다년간 협력을 발표했습니다. Apple은 AFM 3 Cloud Pro의 규모를 공개하지 않았습니다.
+- Google은 Apple Foundation Models 개발에 참여했지만, 온디바이스 요청은 기기에서 처리되고 Google Cloud 계층은 Private Cloud Compute의 일부로 작동합니다.
+- Apple의 온디바이스 모델과 직접 운영하는 오픈 웨이트 모델은 모두 로컬 하드웨어에서 실행되지만 규모, 통제권, 개방성이 다릅니다.
+- Apple AFM 3 Core Advanced(기기)
+- Apple AFM 3 Core Advanced(기기)
+- Apple AFM 3 Core Advanced(기기)
+- Apple AFM 3 Core Advanced(기기)
+- Apple AFM 3 Core Advanced(기기)
+- Apple AFM 3 Core Advanced(기기)
+- Apple AFM 3 Core Advanced(기기)
+- AFM 3 Core Advanced는 총 20B, 요청당 1~4B가 활성화되는 폐쇄 웨이트 모델입니다. Qwen, Llama, Gemma 같은 직접 운영 로컬 LLM은 오픈 웨이트이며 완전히 통제할 수 있습니다.
+- 데이터가 기기에 남을까요? 처리 위치에 따라 다르며, Apple이 모든 요청의 위치를 보여 주지는 않습니다.
+- Image Playground에서 이미지 생성
+- 처리 위치를 모르는 기능에는 의료 메모, 법률 문서, 회사 기밀 데이터를 입력하지 마십시오. 내 하드웨어의 로컬 모델이라면 네트워크를 끄고 실행하는 방식 등으로 직접 확인할 수 있습니다.
+- Apple 모델의 지원 기기, 언어, 벤치마크
+- 더 큰 온디바이스 모델인 AFM 3 Core Advanced는 iPhone Duo, iPhone 18 Pro와 Pro Max, iPhone Air, iPhone 17 Pro와 Pro Max, M4 이상 iPad와 M3 이상 Mac(모두 메모리 12GB 이상), M5 탑재 Apple Vision Pro에서 작동합니다. 그 밖의 Apple Intelligence 지원 기기에는 iPhone 15 Pro, iPhone 16 이상, A17 Pro 이상 iPad mini, M1 이상 iPad와 Mac이 있습니다. 저장 공간은 최대 8GB, 최
+- Siri AI는 기기와 Siri 언어를 영어, 프랑스어, 일본어, 한국어, 포르투갈어, 스페인어 중 하나로 설정해야 합니다. 독일어는 Apple Intelligence에서는 지원되지만 Siri AI는 아직 아닙니다. EU에서는 Mac과 Vision Pro에서는 쓸 수 있으나 iPhone, iPad, Apple Watch에서는 쓸 수 없습니다. 중국 본토 Apple 계정에서는 작동하지 않습니다. 서버 기능에는 일일 사용 한도가 있습니다.
+- 벤치마크: Apple이 공개한 것은 자체 사람 평가이며 속도가 아닙니다. 일반 텍스트 과제에서 AFM 3 Core는 45.6%, 2025년 모델은 23.3%의 선호를 받았고, 받아쓰기에서는 Core Advanced가 44.7%, 이전 시스템이 17.6%였습니다. 초당 토큰 수는 공개되지 않았고 PromptQuorum은 이 모델들을 테스트하지 않았습니다.
+- fm 명령으로 Apple 온디바이스 모델 써 보기
+- macOS 27에는 fm이라는 명령줄 도구가 포함되어 있습니다. Apple Intelligence를 켠 Mac에서 fm chat은 대화를 시작하고 fm respond는 프롬프트 하나에 답합니다. 기본값은 온디바이스 모델이며, --model pcc를 붙이면 프롬프트가 Private Cloud Compute로 전송되므로 텍스트를 로컬에 두려면 이 옵션을 쓰지 마십시오.
+- 내 프롬프트로 Apple 모델과 Ollama의 로컬 모델을 빠르게 비교할 수 있습니다.
+- 개발자에게 가장 큰 변화는 접근성입니다. Foundation Models 프레임워크로 앱이 Apple 온디바이스 모델을 호출할 수 있고, App Intents 스키마로 Siri AI가 앱 콘텐츠를 찾아 동작을 실행합니다. App Store Small Business Program 참여자이면서 최초 다운로드가 200만 건 미만인 개발자는 Private Cloud Compute의 Apple 모델을 클라우드 API 비용 없이 사용할 수 있습니다.
+- 이는 기능적으로 GEO(생성형 엔진 최적화)와 비슷합니다. AI 검색 크롤러를 위해 콘텐츠를 구조화하는 대신, 앱이 시스템 모델에 노출하는 동작과 콘텐츠를 구조화합니다.
+- GDPR 적용 기업: 기기에서 처리한 요청은 기기에 남습니다. Private Cloud Compute로 가는 요청은 기기를 벗어나며, Apple은 요청별 처리 위치를 알리지 않고 Cloud Pro에는 Google Cloud가 관여합니다. 영향평가와 국외 이전 검토가 필요한지 법무팀에 확인하십시오.
+- Apple은 온디바이스 AI를 일상 기기에 넣어 로컬 처리의 필요성을 뒷받침했습니다. 그러나 Apple Intelligence는 폐쇄 웨이트 하이브리드로, 로컬 AI를 향한 한 걸음이지 직접 운영하는 모델의 대체품은 아닙니다.
+- 개인정보가 주된 이유라면 한계를 알아야 합니다. 서버 요청은 기기를 벗어나고, 한 계층은 Google Cloud 하드웨어에서 실행되며, 웨이트와 라우팅, 업데이트 시점은 사용자가 정할 수 없습니다.
+- Qwen, Llama, Gemma 같은 직접 운영 로컬 LLM은 프롬프트와 답변이 내 하드웨어에 남는지 스스로 확인할 수 있습니다. Apple 온디바이스 모델이 일상 작업의 격차를 줄였지만 Apple을 신뢰해야 하는 점은 남습니다.
+- EU 사용자는 당분간 iPhone과 iPad에서 Siri AI를 쓸 수 없습니다. 그 기기에서 오프라인 어시스턴트가 필요하면 로컬 모델 앱을 살펴볼 만합니다.
+- [로컬 스마트홈 완전 가이드](/ko/smart-home/local-smart-home-complete-guide) — 로컬 AI 스마트 홈
+- Apple Intelligence는 로컬 LLM인가요?
+- 부분적으로만 그렇습니다. AFM 3 Core나 AFM 3 Core Advanced를 쓰는 요청은 로컬에서 실행됩니다. 나머지는 Private Cloud Compute의 Apple Silicon, 또는 AFM 3 Cloud Pro의 경우 Google Cloud NVIDIA GPU에서 실행됩니다. 직접 운영하는 로컬 LLM은 모든 프롬프트를 내 컴퓨터에서 처리합니다.
+- Apple은 iPhone에서 Gemini를 사용하나요?
+- Gemini 자체는 아닙니다. Apple은 온디바이스 모델을 포함한 Foundation Models를 Google과 협력해 Gemini 기술로 개발했다고 밝혔습니다. iPhone에서 실행되는 것은 Apple 모델이며, 그 처리는 기기에서 이루어집니다.
+- AFM 3 Cloud Pro가 처리하는 요청은 Private Cloud Compute의 일부로 Google Cloud의 NVIDIA GPU에서 처리됩니다. Apple은 그곳의 데이터가 저장되거나 Apple을 포함해 공유되지 않는다고 밝혔습니다. 기기 내 요청은 밖으로 나가지 않습니다.
+- Apple의 온디바이스 모델은 얼마나 큰가요?
+- 두 가지입니다. AFM 3 Core는 30억 파라미터의 밀집 모델입니다. AFM 3 Core Advanced는 총 200억 파라미터로 요청당 10억~40억을 활성화하고 나머지는 필요할 때만 플래시 저장소에서 불러옵니다.
+- Apple Intelligence 대신 직접 로컬 LLM을 실행할 수 있나요?
+- 예. Ollama는 무료이며 Qwen, Llama, Gemma 같은 오픈 웨이트 모델을 내 컴퓨터에서 실행합니다. Apple Silicon에서는 Apple의 MLX 프레임워크를 사용할 수 있습니다. 모델을 고르고 오프라인으로 쓰며 웨이트를 확인할 수 있습니다. [로컬 LLM이란?](/ko/local-llms/what-are-local-llms)에서 시작하십시오.
+- Apple Intelligence는 EU GDPR에 적합한가요?
+- 사용 방식에 따라 다르며, 도구만으로 준수가 보장되지는 않습니다. 기기 요청은 기기에 남고 서버 요청은 Private Cloud Compute로 가며 일부는 Google Cloud입니다. 개인정보를 다루는 기업은 사용 기능과 영향평가 필요 여부를 확인해야 합니다.
+- iOS 27의 Siri는 오프라인에서 작동하나요?
+- 일부는 작동합니다. Apple은 Siri AI가 사용하는 Spotlight 색인과 App Toolbox가 전적으로 기기에서 작동한다고 밝혔으며 서버 기능은 연결이 필요합니다. 오프라인 가능 요청의 전체 목록은 공개되지 않았습니다.
+- Apple의 홈 허브 HomePad는 어떻게 되었나요?
+- 2026년 10월 13일 HomeView라는 이름으로 발표되었습니다. HomeView 소프트웨어와 Siri AI 베타(출시 시점 영어)를 탑재하고 11월 13일부터 미국, 영국, 캐나다, 호주, 뉴질랜드, 인도, 싱가포르에서 299달러(미국 가격)부터 판매합니다. 한국과 EU는 출시 국가에 포함되지 않았습니다.
+- Apple Intelligence는 어떤 LLM을 사용하나요?
+- 3세대 Apple Foundation Models입니다. 기기에서는 AFM 3 Core와 AFM 3 Core Advanced, Private Cloud Compute에서는 AFM 3 Cloud, AFM 3 Cloud Pro, 이미지 모델이 실행됩니다. Google과 협력해 개발되었습니다.
+- AFM 3 Core Advanced를 실행하는 기기는 무엇인가요?
+- iPhone Duo, iPhone 18 Pro와 Pro Max, iPhone Air, iPhone 17 Pro와 Pro Max, 메모리 12GB 이상의 M4 이상 iPad와 M3 이상 Mac, M5 탑재 Apple Vision Pro입니다. Apple은 품질 평가를 공개했지만 초당 토큰 벤치마크는 내지 않았습니다.
+- iOS 27에서 로컬 LLM을 실행할 수 있나요?
+- 예, 두 가지 방법이 있습니다. 앱은 Foundation Models 프레임워크로 Apple 온디바이스 모델을 쓸 수 있고, 타사 앱은 오픈 웨이트 모델을 iPhone에서 직접 실행할 수 있습니다. [모바일 로컬 LLM](/ko/local-llms/mobile-local-llms)을 참고하십시오.
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+
+## 2026-12-13 (vs origin/main)
+- At WWDC 2026 (8 June, Tim Cook's final WWDC keynote as CEO), Apple rebuilt Apple Intelligence on models developed with Google, running both on your device and on Private Cloud Compute. Siri AI followed in beta on 14 September 2026. For anyone running local LLMs, the question is what runs on your dev
+- Apple Intelligence runs on-device models and Private Cloud Compute, partly on Google Cloud. How it compares with running your own local LLM.
+- AFM 3 Core Advanced devices
+- **Apple Intelligence is a hybrid, not one local LLM: small Apple models run on your device, and larger ones run on Private Cloud Compute, including on NVIDIA GPUs in Google Cloud. A self-hosted local LLM gives you open weights, your choice of model and offline use once the model is downloaded.**
+- Only partly. Apple Intelligence runs some requests on your device (AFM 3 Core or AFM 3 Core Advanced) and sends others to Private Cloud Compute, on Apple silicon servers or, for the most demanding tasks, on NVIDIA GPUs in Google Cloud. That is not the same as running your own open-weight model.
+- On device: AFM 3 Core (3B) or AFM 3 Core Advanced (20B total, 1–4B active per request)
+- Private Cloud Compute on Apple silicon: AFM 3 Cloud and the image model
+- Private Cloud Compute on Google Cloud: AFM 3 Cloud Pro, on NVIDIA GPUs
+- Siri AI is in beta in six languages; not on iPhone or iPad in the EU
+- Apple has not published a tokens-per-second figure for its on-device models
+- Google Helped Build the Models
+- Devices, Languages and Benchmarks
+- Try Apple's Model in Terminal
+- **Apple Intelligence is a hybrid**: models on your device, plus Private Cloud Compute on Apple silicon and, for AFM 3 Cloud Pro, on NVIDIA GPUs in Google Cloud.
+- **Apple's models were built with Google**, including the on-device ones. A request handled on device is still processed on your own chip.
+- **AFM 3 Core Advanced has 20B parameters** and activates 1–4B per request. It needs newer hardware, on Mac and iPad at least 12 GB of memory.
+- **A self-hosted local LLM gives control Apple does not**: open weights, your choice of model and quantization, and offline use once the model is downloaded.
+- **Siri AI is in beta** in English, French, Japanese, Korean, Portuguese and Spanish. It is not on iPhone or iPad in the EU and does not work in mainland China.
+- **EU/GDPR**: on-device processing avoids a transfer for that request, but it does not make a workload compliant by itself.
+- WWDC 2026 opened on 8 June. Apple announced a new Apple Intelligence architecture and Siri AI, with a dedicated Siri app that syncs conversation history through iCloud. Siri AI began rolling out in beta, in English, on 14 September 2026 with iOS 27, iPadOS 27, macOS 27, watchOS 27 and visionOS 27. F
+- The models behind it are Apple's third-generation Apple Foundation Models: five models that Apple describes as custom-built in collaboration with Google. On 13 October, Apple also announced HomeView, a smart home hub with a 7-inch display, sold from 13 November from $299 (US price) and not sold in t
+- At WWDC 2026, Apple announced a hybrid Apple Intelligence: on-device AFM models plus Private Cloud Compute, which extends to NVIDIA GPUs in Google Cloud for the largest model, AFM 3 Cloud Pro.
+- Apple Intelligence is Apple's set of AI features. Some requests are processed by a model on your iPhone, iPad or Mac. Others are sent to Private Cloud Compute, Apple's server system; the most demanding ones can run on Google Cloud servers that Apple has set up as part of Private Cloud Compute.
+- Apple Intelligence uses three places to run a model. Apple has not published the rules that decide which one handles a given request.
+- Your Apple chip (AFM 3 Core / Core Advanced)
+- Everyday text tasks, dictation, personal data index
+- No, processed on your device
+- Server requests (AFM 3 Cloud, image model)
+- No, runs on Apple silicon
+- NVIDIA GPUs in Google Cloud
+- AFM 3 Cloud Pro: agentic tool use, complex reasoning
+- Yes, Google Cloud hardware
+- Apple Intelligence runs models on your device, on Private Cloud Compute with Apple silicon, and for AFM 3 Cloud Pro on Private Cloud Compute with NVIDIA GPUs in Google Cloud.
+- Google Helped Build the Models, but Gemini Is Not What Runs
+- Apple says its third-generation models were custom-built in collaboration with Google, and Apple's security team writes that the technologies behind Google's Gemini models were used to build them, from on-device to cloud. The models you get are Apple Foundation Models. For privacy, the deciding poin
+- AFM 3 Cloud Pro runs on NVIDIA GPUs in Google Cloud. Apple treats this as an extension of Private Cloud Compute: it says it keeps control of the software, that user data is never stored or shared, including with Apple, and that the software images are published for researchers to inspect.
+- Google and Apple announced the multi-year collaboration on 12 January 2026. Apple has not published the size of AFM 3 Cloud Pro.
+- Google helped build Apple's Foundation Models, but on-device requests are processed on your device, and the Google Cloud tier runs as part of Apple's Private Cloud Compute.
+- Apple's on-device model and a self-hosted open-weight model both run on local hardware, but they differ in size, control and openness:
+- 20B total; 1–4B active per request
+- Your choice, as memory allows
+- Part of the OS; you cannot swap it
+- Any model, quantization or tool
+- On-device yes; server features no
+- Yes, once a local model is downloaded
+- Server requests leave for PCC
+- With a local model, prompts stay on your machine
+- Closed weights; Apple platforms
+- Open weights; many can be fine-tuned
+- Ship with Apple OS updates
+- AFM 3 Core Advanced has 20B parameters, 1–4B active per request, with closed weights. Self-hosted local LLMs such as Qwen, Llama or Gemma have open weights and give you full control.
+- Does your data stay on your device? It depends on where the request is processed, and Apple does not show this for every request.
+- Dictation, searching your own files
+- Siri AI question or long summary
+- Creating an image in Image Playground
+- Complex reasoning or agent tasks
+- Self-hosted model via Ollama
+- Do not put medical notes, legal documents or confidential business data into a feature unless you know where it is processed. With a local model on your own hardware you can check this yourself, for example by running it with the network turned off.
+- Devices, Languages and Benchmarks for Apple's Models
+- AFM 3 Core Advanced, the larger on-device model, runs on iPhone Duo, iPhone 18 Pro and Pro Max, iPhone Air, iPhone 17 Pro and Pro Max, iPad with M4 or later and Mac with M3 or later (both with at least 12 GB of memory) and Apple Vision Pro with M5. Other Apple Intelligence devices include iPhone 15 
+- Siri AI needs the device and Siri language set to English, French, Japanese, Korean, Portuguese or Spanish. German is supported by Apple Intelligence but not yet by Siri AI. In the EU, Siri AI is available on Mac and Vision Pro but not on iPhone, iPad or Apple Watch. It does not work with a mainland
+- Benchmarks: Apple reports its own human evaluations, not speed. Testers preferred AFM 3 Core on 45.6% of general text prompts against 23.3% for the 2025 model, and dictation with Core Advanced on 44.7% against 17.6% for the previous system. Apple has not published a tokens-per-second figure, and Pro
+- Try Apple's On-Device Model in Terminal With fm
+- macOS 27 comes with a command line tool called fm. On a Mac with Apple Intelligence turned on, fm chat starts a conversation and fm respond answers a single prompt. By default it uses the on-device model; adding --model pcc sends the prompt to Private Cloud Compute instead, so leave that option out 
+- This is a quick way to compare Apple's model with a local model in Ollama on your own prompts.
+- For developers, the main change is access. The Foundation Models framework lets apps call Apple's on-device model, and App Intents schemas let Siri AI find an app's content and run its actions. Developers in the App Store Small Business Program with fewer than 2 million first-time downloads can use 
+- This is functionally parallel to GEO (Generative Engine Optimization). Instead of structuring content for AI search crawlers, you structure the actions and content your app exposes to the system model.
+- For businesses under GDPR: on-device processing keeps that request on the device. Requests handled by Private Cloud Compute leave it, Apple does not state for each request which location serves it, and Google Cloud is involved for Cloud Pro. Ask your legal team whether your use needs a DPIA and a tr
+- Apple has made on-device AI part of everyday devices, which supports the case for local processing. Apple Intelligence is still a closed-weight hybrid: a step toward local AI, not a replacement for running your own models.
+- If privacy is your main reason, note the limits: server requests leave your device, one server tier runs on Google Cloud hardware, and you control neither the weights, the routing nor the update schedule.
+- With a self-hosted local LLM such as Qwen, Llama or Gemma, you can check yourself that prompts and answers stay on your own hardware. Apple's on-device model narrows the gap for everyday tasks, but you still have to trust Apple.
+- For EU users: Siri AI is not on iPhone or iPad for now. If you need an assistant there that works offline, a local model app is an option to look at.
+- [Local Smart Home Complete Guide](/smart-home/local-smart-home-complete-guide) — smart-home hubs and local AI
+- Only partly. Some requests run locally on your device with AFM 3 Core or AFM 3 Core Advanced. Others run on Private Cloud Compute, on Apple silicon or, for AFM 3 Cloud Pro, on NVIDIA GPUs in Google Cloud. A local LLM that you host yourself processes every prompt on your own machine.
+- Not Gemini itself. Apple says its Foundation Models, including the on-device ones, were built in collaboration with Google using the technologies behind Gemini. What runs on your iPhone is an Apple model, and requests it handles are processed on the phone.
+- Requests served by AFM 3 Cloud Pro are processed on NVIDIA GPUs in Google Cloud, as part of Apple's Private Cloud Compute. Apple says user data there is never stored or shared, including with Apple. On-device requests do not leave your device.
+- There are two. AFM 3 Core is a 3-billion-parameter dense model. AFM 3 Core Advanced has 20 billion parameters in total and activates 1 to 4 billion per request, loading the rest from flash storage only when needed.
+- Yes. Ollama is free and runs open-weight models such as Qwen, Llama or Gemma on your own computer; on Apple silicon it can use Apple's MLX framework. You choose the model, can use it offline and can inspect the weights. See [What Are Local LLMs?](/local-llms/what-are-local-llms) to get started.
+- That depends on your use, and no tool is compliant by itself. On-device requests stay on the device. Server requests go to Private Cloud Compute, partly on Google Cloud. Businesses handling personal data should check which features they use and whether a DPIA is needed.
+- Does Siri work offline after iOS 27?
+- Partly. Apple says the Spotlight index and App Toolbox that Siri AI uses work entirely on device, while server-based features need a connection. Apple does not publish a full list of which requests work offline.
+- What happened to Apple's HomePad smart home hub?
+- Apple announced it on 13 October 2026 as HomeView. It runs HomeView software with Siri AI in beta (English at launch) and has been sold since 13 November from $299 (US price) in the US, UK, Canada, Australia, New Zealand, India and Singapore. It is not sold in the EU.
+- Which LLM does Apple Intelligence use?
+- Apple's own third-generation Apple Foundation Models: AFM 3 Core and AFM 3 Core Advanced on device, AFM 3 Cloud, AFM 3 Cloud Pro and an image model on Private Cloud Compute. They were built in collaboration with Google.
+- Which devices run AFM 3 Core Advanced?
+- iPhone Duo, iPhone 18 Pro and Pro Max, iPhone Air, iPhone 17 Pro and Pro Max, iPad with M4 or later and Mac with M3 or later with at least 12 GB of memory, and Apple Vision Pro with M5. Apple has published quality evaluations for it, but no tokens-per-second benchmark.
+- Can I run a local LLM on iOS 27?
+- Yes, in two ways. Apps can use Apple's on-device model through the Foundation Models framework, and third-party apps can run open-weight models on the iPhone itself. See [Mobile Local LLMs](/local-llms/mobile-local-llms).
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- Auf der WWDC 2026 (8. Juni, Tim Cooks letzte WWDC-Keynote als CEO) hat Apple Apple Intelligence auf Modellen neu aufgebaut, die mit Google entwickelt wurden und sowohl auf Ihrem Gerät als auch in Private Cloud Compute laufen. Siri AI folgte am 14. September 2026 als Beta. Wer lokale LLMs betreibt, w
+- Apple Intelligence nutzt Modelle auf dem Gerät und Private Cloud Compute, teils in der Google Cloud. Der Vergleich mit Ihrem eigenen lokalen LLM.
+- Apple Intelligence lokales LLM
+- **Apple Intelligence ist ein Hybrid und kein einzelnes lokales LLM: Kleine Apple-Modelle laufen auf Ihrem Gerät, größere in Private Cloud Compute, auch auf NVIDIA-GPUs in der Google Cloud. Ein selbst gehostetes lokales LLM bietet offene Gewichte, freie Modellwahl und Offline-Nutzung nach dem Modell-
+- Nur teilweise. Apple Intelligence bearbeitet manche Anfragen auf Ihrem Gerät (AFM 3 Core oder AFM 3 Core Advanced) und schickt andere an Private Cloud Compute, auf Server mit Apple Silicon oder bei den anspruchsvollsten Aufgaben auf NVIDIA-GPUs in der Google Cloud. Das ist nicht dasselbe wie ein eig
+- Auf dem Gerät: AFM 3 Core (3B) oder AFM 3 Core Advanced (20B insgesamt, 1–4B aktiv je Anfrage)
+- Private Cloud Compute auf Apple Silicon: AFM 3 Cloud und das Bildmodell
+- Private Cloud Compute in der Google Cloud: AFM 3 Cloud Pro auf NVIDIA-GPUs
+- Siri AI ist als Beta in sechs Sprachen verfügbar; in der EU nicht auf iPhone oder iPad
+- Apple hat für die Gerätemodelle keinen Wert für Tokens pro Sekunde veröffentlicht
+- Google half beim Bau der Modelle
+- Geräte, Sprachen und Benchmarks
+- Apples Modell im Terminal testen
+- **Apple Intelligence ist ein Hybrid**: Modelle auf Ihrem Gerät, dazu Private Cloud Compute auf Apple Silicon und für AFM 3 Cloud Pro auf NVIDIA-GPUs in der Google Cloud.
+- **Apples Modelle entstanden mit Google**, auch die auf dem Gerät. Eine lokal bearbeitete Anfrage wird trotzdem auf Ihrem eigenen Chip verarbeitet.
+- **AFM 3 Core Advanced hat 20B Parameter** und aktiviert 1–4B je Anfrage. Es braucht neuere Hardware, auf Mac und iPad mindestens 12 GB Arbeitsspeicher.
+- **Ein selbst gehostetes lokales LLM bietet Kontrolle, die Apple nicht bietet**: offene Gewichte, freie Wahl von Modell und Quantisierung, Offline-Nutzung nach dem Modell-Download.
+- **Siri AI ist eine Beta** auf Englisch, Französisch, Japanisch, Koreanisch, Portugiesisch und Spanisch. In der EU fehlt sie auf iPhone und iPad, in Festlandchina funktioniert sie nicht.
+- **EU/DSGVO**: Verarbeitung auf dem Gerät vermeidet für diese Anfrage eine Übermittlung, macht eine Anwendung aber nicht von selbst konform.
+- Die WWDC 2026 begann am 8. Juni. Apple kündigte eine neue Architektur für Apple Intelligence und Siri AI an, mit einer eigenen Siri-App, die den Gesprächsverlauf über iCloud synchronisiert. Siri AI startete am 14. September 2026 als Beta auf Englisch mit iOS 27, iPadOS 27, macOS 27, watchOS 27 und v
+- Dahinter steht die dritte Generation der Apple Foundation Models: fünf Modelle, die laut Apple eigens in Zusammenarbeit mit Google entwickelt wurden. Am 13. Oktober stellte Apple außerdem HomeView vor, eine Smart-Home-Zentrale mit 7-Zoll-Display, seit dem 13. November ab 299 US-Dollar (US-Preis) erh
+- Auf der WWDC 2026 kündigte Apple ein hybrides Apple Intelligence an: AFM-Modelle auf dem Gerät plus Private Cloud Compute, das für das größte Modell AFM 3 Cloud Pro auf NVIDIA-GPUs in der Google Cloud erweitert wurde.
+- Apple Intelligence sind Apples KI-Funktionen. Manche Anfragen verarbeitet ein Modell auf Ihrem iPhone, iPad oder Mac. Andere gehen an Apples Private Cloud Compute, und die anspruchsvollsten können auf Google-Cloud-Servern laufen, die Apple als Teil von Private Cloud Compute eingerichtet hat.
+- Apple Intelligence führt Modelle an drei Orten aus. Nach welchen Regeln eine Anfrage zugeteilt wird, hat Apple nicht veröffentlicht.
+- Ihr Apple-Chip (AFM 3 Core / Core Advanced)
+- Alltägliche Textaufgaben, Diktat, Index persönlicher Daten
+- Nein, auf Ihrem Gerät verarbeitet
+- Serveranfragen (AFM 3 Cloud, Bildmodell)
+- Nein, läuft auf Apple Silicon
+- NVIDIA-GPUs in der Google Cloud
+- AFM 3 Cloud Pro: Agenten-Werkzeuge, komplexes Schlussfolgern
+- Ja, Hardware der Google Cloud
+- Apple Intelligence führt Modelle auf Ihrem Gerät aus, in Private Cloud Compute mit Apple Silicon und für AFM 3 Cloud Pro in Private Cloud Compute mit NVIDIA-GPUs in der Google Cloud.
+- Google half beim Bau, aber Gemini selbst läuft nicht
+- Apple zufolge entstanden die Modelle der dritten Generation in Zusammenarbeit mit Google, und Apples Sicherheitsteam schreibt, dass dafür die Technologien hinter Googles Gemini-Modellen genutzt wurden, vom Gerät bis zur Cloud. Sie erhalten Apple Foundation Models. Für den Datenschutz zählt, wo eine 
+- AFM 3 Cloud Pro läuft auf NVIDIA-GPUs in der Google Cloud. Apple versteht das als Erweiterung von Private Cloud Compute: Nach eigenen Angaben behält Apple die Kontrolle über die Software, Nutzerdaten werden nie gespeichert oder weitergegeben, auch nicht an Apple, und die Software-Images werden für F
+- Google und Apple haben die mehrjährige Zusammenarbeit am 12. Januar 2026 bekannt gegeben. Die Größe von AFM 3 Cloud Pro hat Apple nicht veröffentlicht.
+- Google half beim Bau der Apple Foundation Models, doch lokale Anfragen werden auf Ihrem Gerät verarbeitet, und die Google-Cloud-Stufe läuft als Teil von Apples Private Cloud Compute.
+- Apples Gerätemodell und ein selbst gehostetes Modell mit offenen Gewichten laufen beide auf lokaler Hardware, unterscheiden sich aber bei Größe, Kontrolle und Offenheit:
+- Apple AFM 3 Core Advanced (Gerät)
+- Apple AFM 3 Core Advanced (Gerät)
+- 20B gesamt; 1–4B aktiv je Anfrage
+- Frei wählbar, je nach Speicher
+- Apple AFM 3 Core Advanced (Gerät)
+- Teil des Systems; nicht austauschbar
+- Jedes Modell, Format oder Werkzeug
+- Apple AFM 3 Core Advanced (Gerät)
+- Lokal ja; Serverfunktionen nein
+- Ja, sobald ein lokales Modell geladen ist
+- Apple AFM 3 Core Advanced (Gerät)
+- Serveranfragen gehen an PCC
+- Mit lokalem Modell bleiben Prompts auf Ihrem Rechner
+- Apple AFM 3 Core Advanced (Gerät)
+- Geschlossene Gewichte; Apple-Geräte
+- Offene Gewichte; oft feinabstimmbar
+- Apple AFM 3 Core Advanced (Gerät)
+- Mit Apples System-Updates
+- Sie entscheiden, wann Sie wechseln
+- AFM 3 Core Advanced hat 20B Parameter, 1–4B aktiv je Anfrage, mit geschlossenen Gewichten. Selbst gehostete lokale LLMs wie Qwen, Llama oder Gemma haben offene Gewichte und bieten volle Kontrolle.
+- Bleiben Ihre Daten auf dem Gerät? Das hängt davon ab, wo die Anfrage verarbeitet wird, und Apple zeigt das nicht bei jeder Anfrage an.
+- Diktat, Suche in eigenen Dateien
+- Frage an Siri AI oder lange Zusammenfassung
+- Regel nicht veröffentlicht
+- Bild in Image Playground erstellen
+- Komplexe Überlegungen oder Agentenaufgaben
+- Selbst gehostetes Modell mit Ollama
+- Geben Sie Patientennotizen, Rechtsdokumente oder vertrauliche Geschäftsdaten nur in Funktionen ein, bei denen Sie wissen, wo verarbeitet wird. Bei einem lokalen Modell auf eigener Hardware können Sie das selbst prüfen, etwa indem Sie es ohne Netzwerkverbindung betreiben.
+- Geräte, Sprachen und Benchmarks der Apple-Modelle
+- AFM 3 Core Advanced, das größere Gerätemodell, läuft auf iPhone Duo, iPhone 18 Pro und Pro Max, iPhone Air, iPhone 17 Pro und Pro Max, iPad ab M4 und Mac ab M3 (jeweils mit mindestens 12 GB Arbeitsspeicher) sowie Apple Vision Pro mit M5. Zu den weiteren Apple-Intelligence-Geräten gehören iPhone 15 P
+- Siri AI setzt voraus, dass Geräte- und Siri-Sprache auf Englisch, Französisch, Japanisch, Koreanisch, Portugiesisch oder Spanisch stehen. Deutsch unterstützt Apple Intelligence, Siri AI aber noch nicht. In der EU gibt es Siri AI auf Mac und Vision Pro, nicht auf iPhone, iPad oder Apple Watch. Mit ei
+- Benchmarks: Apple berichtet eigene Bewertungen durch Testpersonen, keine Geschwindigkeit. Bei allgemeinen Textaufgaben wurde AFM 3 Core in 45,6 % der Fälle bevorzugt, das Modell von 2025 in 23,3 %; beim Diktat lag Core Advanced mit 44,7 % vor dem bisherigen System mit 17,6 %. Einen Wert für Tokens p
+- Apples Gerätemodell im Terminal mit fm testen
+- macOS 27 bringt das Kommandozeilenwerkzeug fm mit. Auf einem Mac mit aktivierter Apple Intelligence startet fm chat ein Gespräch, fm respond beantwortet einen einzelnen Prompt. Standardmäßig wird das Gerätemodell genutzt; mit --model pcc geht der Prompt an Private Cloud Compute. Lassen Sie diese Opt
+- So vergleichen Sie Apples Modell schnell mit einem lokalen Modell in Ollama anhand eigener Prompts.
+- Für Entwickler ist vor allem der Zugang neu. Über das Foundation Models Framework rufen Apps Apples Gerätemodell auf, und App-Intents-Schemas erlauben Siri AI, Inhalte einer App zu finden und Aktionen auszuführen. Mitglieder des App Store Small Business Program mit weniger als 2 Millionen Erstdownlo
+- Das entspricht funktional der GEO (Generative Engine Optimization): Statt Inhalte für KI-Suchcrawler zu strukturieren, strukturieren Sie die Aktionen und Inhalte, die Ihre App dem Systemmodell zugänglich macht.
+- Für Unternehmen unter der DSGVO: Lokal verarbeitete Anfragen bleiben auf dem Gerät. Anfragen an Private Cloud Compute verlassen es, Apple nennt nicht für jede Anfrage den Standort, und bei Cloud Pro ist die Google Cloud beteiligt. Klären Sie mit Ihrer Rechtsabteilung, ob eine DSFA und eine Prüfung d
+- Apple hat KI auf dem Gerät in den Alltag gebracht, was für lokale Verarbeitung spricht. Apple Intelligence bleibt jedoch ein Hybrid mit geschlossenen Gewichten: ein Schritt in Richtung lokaler KI, kein Ersatz für eigene Modelle.
+- Wenn Datenschutz Ihr Hauptgrund ist, beachten Sie die Grenzen: Serveranfragen verlassen das Gerät, eine Serverstufe läuft auf Google-Cloud-Hardware, und Gewichte, Routing und Update-Zeitpunkt bestimmen nicht Sie.
+- Bei einem selbst gehosteten lokalen LLM wie Qwen, Llama oder Gemma können Sie selbst prüfen, dass Eingaben und Antworten auf Ihrer Hardware bleiben. Apples Gerätemodell verringert den Abstand bei Alltagsaufgaben, Vertrauen in Apple bleibt aber nötig.
+- Für Nutzer in der EU: Siri AI gibt es vorerst nicht auf iPhone oder iPad. Wer dort einen offline nutzbaren Assistenten braucht, kann sich Apps für lokale Modelle ansehen.
+- [Was sind lokale LLMs?](/de/local-llms/what-are-local-llms) — wie selbst gehostete Modelle funktionieren
+- [Grenzen lokaler LLMs](/de/local-llms/local-llm-limitations) — wo lokale Modelle gegenüber Cloud-APIs zurückliegen
+- [Privater lokaler LLM für sensible Daten](/de/local-llms/private-local-llm-sensitive-data) — Datenspeicherung, DSGVO und Modellauswahl
+- [Mobile lokale LLMs 2026](/de/local-llms/mobile-local-llms) — On-Device-Inferenz auf iPhone und Android im Vergleich
+- [Lokales Smart Home — Vollständiger Leitfaden](/de/smart-home/local-smart-home-complete-guide) — Smart Home mit lokaler KI
+- Nur teilweise. Manche Anfragen laufen lokal auf Ihrem Gerät mit AFM 3 Core oder AFM 3 Core Advanced. Andere laufen in Private Cloud Compute, auf Apple Silicon oder, bei AFM 3 Cloud Pro, auf NVIDIA-GPUs in der Google Cloud. Ein selbst gehostetes lokales LLM verarbeitet jeden Prompt auf Ihrem Rechner.
+- Nicht Gemini selbst. Laut Apple wurden die Foundation Models, auch die auf dem Gerät, mit Google und den Technologien hinter Gemini entwickelt. Auf Ihrem iPhone läuft ein Apple-Modell, und was es bearbeitet, wird auf dem Telefon verarbeitet.
+- Anfragen an AFM 3 Cloud Pro werden als Teil von Apples Private Cloud Compute auf NVIDIA-GPUs in der Google Cloud verarbeitet. Laut Apple werden Nutzerdaten dort nie gespeichert oder weitergegeben, auch nicht an Apple. Lokale Anfragen verlassen das Gerät nicht.
+- Wie groß ist Apples Gerätemodell?
+- Es gibt zwei. AFM 3 Core ist ein dichtes Modell mit 3 Milliarden Parametern. AFM 3 Core Advanced hat insgesamt 20 Milliarden Parameter, aktiviert 1 bis 4 Milliarden je Anfrage und lädt den Rest nur bei Bedarf aus dem Flash-Speicher.
+- Kann ich statt Apple Intelligence ein eigenes lokales LLM betreiben?
+- Ja. Ollama ist kostenlos und führt Modelle mit offenen Gewichten wie Qwen, Llama oder Gemma auf Ihrem Computer aus; auf Apple Silicon kann es Apples Framework MLX nutzen. Sie wählen das Modell, können offline arbeiten und die Gewichte einsehen. Zum Einstieg: [Was sind lokale LLMs?](/de/local-llms/wh
+- Ist Apple Intelligence DSGVO-konform einsetzbar?
+- Das hängt von der Nutzung ab, und kein Werkzeug ist von selbst konform. Lokale Anfragen bleiben auf dem Gerät. Serveranfragen gehen an Private Cloud Compute, teils in der Google Cloud. Wer personenbezogene Daten verarbeitet, sollte prüfen, welche Funktionen genutzt werden und ob eine DSFA nötig ist.
+- Funktioniert Siri nach iOS 27 offline?
+- Teilweise. Laut Apple arbeiten der Spotlight-Index und die App Toolbox, die Siri AI nutzt, vollständig auf dem Gerät; serverbasierte Funktionen brauchen eine Verbindung. Eine vollständige Liste der offline nutzbaren Anfragen veröffentlicht Apple nicht.
+- Was wurde aus Apples Smart-Home-Zentrale HomePad?
+- Apple hat sie am 13. Oktober 2026 als HomeView vorgestellt. Sie läuft mit der HomeView-Software und Siri AI als Beta (zum Start auf Englisch) und wird seit dem 13. November ab 299 US-Dollar (US-Preis) in den USA, Großbritannien, Kanada, Australien, Neuseeland, Indien und Singapur verkauft. In der EU
+- Welches LLM nutzt Apple Intelligence?
+- Apples eigene Foundation Models der dritten Generation: AFM 3 Core und AFM 3 Core Advanced auf dem Gerät, AFM 3 Cloud, AFM 3 Cloud Pro und ein Bildmodell in Private Cloud Compute. Sie entstanden in Zusammenarbeit mit Google.
+- Welche Geräte unterstützen AFM 3 Core Advanced?
+- iPhone Duo, iPhone 18 Pro und Pro Max, iPhone Air, iPhone 17 Pro und Pro Max, iPad ab M4 und Mac ab M3 mit mindestens 12 GB Arbeitsspeicher sowie Apple Vision Pro mit M5. Apple hat dazu Qualitätsbewertungen veröffentlicht, aber keinen Benchmark für Tokens pro Sekunde.
+- Kann ich unter iOS 27 ein lokales LLM nutzen?
+- Ja, auf zwei Wegen. Apps können Apples Gerätemodell über das Foundation Models Framework verwenden, und Apps anderer Anbieter können Modelle mit offenen Gewichten direkt auf dem iPhone ausführen. Siehe [Mobile lokale LLMs](/de/local-llms/mobile-local-llms).
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- À la WWDC 2026 (8 juin, dernière keynote WWDC de Tim Cook en tant que CEO), Apple a reconstruit Apple Intelligence sur des modèles développés avec Google, exécutés à la fois sur votre appareil et sur Private Cloud Compute. Siri AI a suivi en bêta le 14 septembre 2026. Pour qui utilise des LLM locaux
+- Apple Intelligence associe des modèles sur l’appareil et Private Cloud Compute, en partie chez Google Cloud. La comparaison avec votre LLM local.
+- **Apple Intelligence est un système hybride, pas un LLM local unique : de petits modèles Apple tournent sur votre appareil, de plus grands sur Private Cloud Compute, y compris sur des GPU NVIDIA dans Google Cloud. Un LLM local auto-hébergé offre des poids ouverts, le choix du modèle et un usage hors
+- En partie seulement. Apple Intelligence traite certaines demandes sur votre appareil (AFM 3 Core ou AFM 3 Core Advanced) et en envoie d’autres à Private Cloud Compute, sur des serveurs Apple Silicon ou, pour les tâches les plus lourdes, sur des GPU NVIDIA dans Google Cloud. Ce n’est pas la même chos
+- Sur l’appareil : AFM 3 Core (3B) ou AFM 3 Core Advanced (20B au total, 1–4B actifs par demande)
+- Private Cloud Compute sur Apple Silicon : AFM 3 Cloud et le modèle d’image
+- Private Cloud Compute sur Google Cloud : AFM 3 Cloud Pro, sur GPU NVIDIA
+- Siri AI est en bêta en six langues ; absente de l’iPhone et de l’iPad dans l’UE
+- Apple n’a publié aucun chiffre de tokens par seconde pour ses modèles embarqués
+- Google a aidé à créer les modèles
+- Appareils, langues et benchmarks
+- Tester le modèle dans le Terminal
+- **Apple Intelligence est hybride** : des modèles sur votre appareil, plus Private Cloud Compute sur Apple Silicon et, pour AFM 3 Cloud Pro, sur des GPU NVIDIA dans Google Cloud.
+- **Les modèles d’Apple ont été conçus avec Google**, y compris ceux embarqués. Une demande traitée localement l’est tout de même sur votre puce.
+- **AFM 3 Core Advanced compte 20B de paramètres** et en active 1–4B par demande. Il exige du matériel récent, avec au moins 12 Go de mémoire sur Mac et iPad.
+- **Un LLM local auto-hébergé offre un contrôle qu’Apple n’offre pas** : poids ouverts, choix du modèle et de la quantification, usage hors ligne une fois le modèle téléchargé.
+- **Siri AI est en bêta** en anglais, français, japonais, coréen, portugais et espagnol. Elle manque sur iPhone et iPad dans l’UE et ne fonctionne pas en Chine continentale.
+- **UE/RGPD** : le traitement sur l’appareil évite un transfert pour cette demande, mais ne rend pas à lui seul un usage conforme.
+- La WWDC 2026 s’est ouverte le 8 juin. Apple a annoncé une nouvelle architecture Apple Intelligence et Siri AI, avec une app Siri dédiée qui synchronise l’historique via iCloud. Siri AI est arrivée en bêta, en anglais, le 14 septembre 2026 avec iOS 27, iPadOS 27, macOS 27, watchOS 27 et visionOS 27. 
+- Derrière se trouve la troisième génération des Apple Foundation Models : cinq modèles qu’Apple dit conçus sur mesure en collaboration avec Google. Le 13 octobre, Apple a aussi annoncé HomeView, un hub domotique à écran de 7 pouces, vendu depuis le 13 novembre à partir de 299 $ (prix américain) et pa
+- À la WWDC 2026, Apple a annoncé une Apple Intelligence hybride : des modèles AFM sur l’appareil et Private Cloud Compute, étendu à des GPU NVIDIA dans Google Cloud pour le plus grand modèle, AFM 3 Cloud Pro.
+- Apple Intelligence regroupe les fonctions d’IA d’Apple. Certaines demandes sont traitées par un modèle sur votre iPhone, iPad ou Mac. D’autres partent vers Private Cloud Compute, et les plus exigeantes peuvent tourner sur des serveurs Google Cloud qu’Apple a intégrés à Private Cloud Compute.
+- Apple Intelligence exécute des modèles à trois endroits. Apple n’a pas publié les règles qui répartissent les demandes.
+- Votre puce Apple (AFM 3 Core / Core Advanced)
+- Tâches de texte courantes, dictée, index des données personnelles
+- Non, traité sur votre appareil
+- Demandes serveur (AFM 3 Cloud, modèle d’image)
+- GPU NVIDIA dans Google Cloud
+- AFM 3 Cloud Pro : outils en mode agent, raisonnement complexe
+- Oui, matériel Google Cloud
+- Apple Intelligence exécute des modèles sur votre appareil, sur Private Cloud Compute avec Apple Silicon et, pour AFM 3 Cloud Pro, sur Private Cloud Compute avec des GPU NVIDIA dans Google Cloud.
+- Google a aidé à les créer, mais ce n’est pas Gemini
+- Apple indique que ses modèles de troisième génération ont été conçus avec Google, et son équipe sécurité écrit que les technologies des modèles Gemini ont servi à les construire, de l’appareil au cloud. Ce que vous utilisez, ce sont des Apple Foundation Models. Pour la confidentialité, ce qui compte
+- AFM 3 Cloud Pro tourne sur des GPU NVIDIA dans Google Cloud. Apple le présente comme une extension de Private Cloud Compute : elle dit garder le contrôle du logiciel, ne jamais stocker ni partager les données des utilisateurs, y compris avec Apple, et publier les images logicielles pour que des cher
+- Google et Apple ont annoncé cette collaboration pluriannuelle le 12 janvier 2026. Apple n’a pas publié la taille d’AFM 3 Cloud Pro.
+- Google a aidé à créer les Apple Foundation Models, mais les demandes locales sont traitées sur votre appareil et le niveau Google Cloud fait partie de Private Cloud Compute.
+- Le modèle embarqué d’Apple et un modèle à poids ouverts auto-hébergé tournent tous deux sur du matériel local, mais diffèrent par la taille, le contrôle et l’ouverture :
+- Apple AFM 3 Core Advanced (appareil)
+- Apple AFM 3 Core Advanced (appareil)
+- 20B au total ; 1–4B actifs
+- Au choix, selon la mémoire
+- Apple AFM 3 Core Advanced (appareil)
+- Intégré au système ; non remplaçable
+- Tout modèle, format ou outil
+- Apple AFM 3 Core Advanced (appareil)
+- Local oui ; fonctions serveur non
+- Entièrement avec un modèle local
+- Apple AFM 3 Core Advanced (appareil)
+- Les demandes serveur vont vers PCC
+- Avec un modèle local, les prompts restent chez vous
+- Apple AFM 3 Core Advanced (appareil)
+- Poids fermés ; appareils Apple
+- Poids ouverts ; souvent ajustables
+- Apple AFM 3 Core Advanced (appareil)
+- Avec les mises à jour d’Apple
+- Vous décidez quand changer
+- AFM 3 Core Advanced compte 20B de paramètres, 1–4B actifs par demande, à poids fermés. Les LLM locaux auto-hébergés comme Qwen, Llama ou Gemma ont des poids ouverts et vous laissent le contrôle.
+- Vos données restent-elles sur l’appareil ? Cela dépend du lieu de traitement, qu’Apple n’indique pas pour chaque demande.
+- Dictée, recherche dans vos fichiers
+- Question à Siri AI ou long résumé
+- Créer une image dans Image Playground
+- Raisonnement complexe ou agent
+- Modèle auto-hébergé avec Ollama
+- Ne confiez pas de notes médicales, de documents juridiques ou de données d’entreprise confidentielles à une fonction sans savoir où elles sont traitées. Avec un modèle local sur votre matériel, vous pouvez le vérifier, par exemple en coupant le réseau.
+- Appareils, langues et benchmarks des modèles Apple
+- AFM 3 Core Advanced, le plus grand modèle embarqué, tourne sur iPhone Duo, iPhone 18 Pro et Pro Max, iPhone Air, iPhone 17 Pro et Pro Max, iPad M4 ou plus récent et Mac M3 ou plus récent (avec au moins 12 Go de mémoire) ainsi qu’Apple Vision Pro M5. Les autres appareils Apple Intelligence comprennen
+- Siri AI exige que la langue de l’appareil et de Siri soit l’anglais, le français, le japonais, le coréen, le portugais ou l’espagnol. L’allemand est pris en charge par Apple Intelligence, pas encore par Siri AI. Dans l’UE, Siri AI existe sur Mac et Vision Pro mais pas sur iPhone, iPad ni Apple Watch
+- Benchmarks : Apple publie ses propres évaluations humaines, pas de vitesse. Sur les textes généraux, AFM 3 Core a été préféré dans 45,6 % des cas contre 23,3 % pour le modèle de 2025 ; en dictée, Core Advanced l’a été dans 44,7 % contre 17,6 % pour l’ancien système. Apple n’a publié aucun chiffre de
+- Tester le modèle embarqué d’Apple avec fm
+- macOS 27 inclut l’outil en ligne de commande fm. Sur un Mac avec Apple Intelligence activée, fm chat ouvre une conversation et fm respond répond à un prompt. Par défaut, il utilise le modèle embarqué ; l’option --model pcc envoie le prompt à Private Cloud Compute, à ne pas ajouter si le texte doit r
+- C’est un moyen rapide de comparer le modèle d’Apple à un modèle local dans Ollama sur vos propres prompts.
+- Pour les développeurs, la nouveauté est surtout l’accès. Le framework Foundation Models permet aux apps d’appeler le modèle embarqué d’Apple, et les schémas App Intents permettent à Siri AI de trouver le contenu d’une app et d’exécuter ses actions. Les membres de l’App Store Small Business Program c
+- C’est l’équivalent fonctionnel du GEO (Generative Engine Optimization) : au lieu de structurer du contenu pour les robots de recherche IA, vous structurez les actions et contenus que votre app expose au modèle système.
+- Pour les entreprises soumises au RGPD : une demande traitée localement reste sur l’appareil. Les demandes envoyées à Private Cloud Compute en sortent, Apple n’indique pas le lieu pour chacune, et Google Cloud intervient pour Cloud Pro. Voyez avec votre service juridique si une AIPD et une analyse de
+- Apple a fait entrer l’IA embarquée dans le quotidien, ce qui conforte le traitement local. Apple Intelligence reste un hybride à poids fermés : un pas vers l’IA locale, pas un remplacement de vos propres modèles.
+- Si la confidentialité est votre priorité, notez les limites : les demandes serveur quittent l’appareil, un niveau serveur tourne sur du matériel Google Cloud, et vous ne contrôlez ni les poids, ni le routage, ni les mises à jour.
+- Avec un LLM local auto-hébergé comme Qwen, Llama ou Gemma, vous pouvez vérifier vous-même que les prompts et réponses restent sur votre matériel. Le modèle embarqué d’Apple réduit l’écart au quotidien, mais il faut toujours faire confiance à Apple.
+- Pour les utilisateurs de l’UE : Siri AI n’est pas encore sur iPhone ni iPad. Pour un assistant hors ligne sur ces appareils, les apps de modèles locaux sont une option à regarder.
+- [Que sont les LLM locaux ?](/fr/local-llms/what-are-local-llms) — fonctionnement des modèles auto-hébergés
+- [Limites des LLM locaux](/fr/local-llms/local-llm-limitations) — où les modèles locaux sont dépassés par les API cloud
+- [LLM local privé pour données sensibles](/fr/local-llms/private-local-llm-sensitive-data) — résidence des données, RGPD et choix de modèle
+- [LLM locaux mobiles 2026](/fr/local-llms/mobile-local-llms) — inférence on-device sur iPhone et Android aujourd\'hui
+- [Guide complet Smart Home local](/fr/smart-home/local-smart-home-complete-guide) — la maison connectée avec une IA locale
+- Apple Intelligence est-elle un LLM local ?
+- En partie seulement. Certaines demandes tournent localement avec AFM 3 Core ou AFM 3 Core Advanced. D’autres passent par Private Cloud Compute, sur Apple Silicon ou, pour AFM 3 Cloud Pro, sur des GPU NVIDIA dans Google Cloud. Un LLM local que vous hébergez traite chaque prompt sur votre machine.
+- Apple utilise-t-elle Gemini sur mon iPhone ?
+- Pas Gemini lui-même. Apple indique que ses Foundation Models, y compris embarqués, ont été conçus avec Google à partir des technologies de Gemini. Sur votre iPhone tourne un modèle Apple, et ce qu’il traite reste sur le téléphone.
+- Les demandes servies par AFM 3 Cloud Pro sont traitées sur des GPU NVIDIA dans Google Cloud, au sein de Private Cloud Compute. Apple affirme que les données n’y sont jamais stockées ni partagées, y compris avec elle. Les demandes locales ne quittent pas l’appareil.
+- Quelle est la taille du modèle embarqué d’Apple ?
+- Il y en a deux. AFM 3 Core est un modèle dense de 3 milliards de paramètres. AFM 3 Core Advanced en compte 20 milliards au total, en active 1 à 4 milliards par demande et ne charge le reste depuis la mémoire flash qu’au besoin.
+- Puis-je utiliser mon propre LLM local à la place ?
+- Oui. Ollama est gratuit et exécute des modèles à poids ouverts comme Qwen, Llama ou Gemma sur votre ordinateur ; sur Apple Silicon, il peut utiliser le framework MLX d’Apple. Vous choisissez le modèle, travaillez hors ligne et pouvez examiner les poids. Pour commencer : [Que sont les LLM locaux ?](/
+- Apple Intelligence est-elle compatible avec le RGPD ?
+- Cela dépend de l’usage, et aucun outil n’est conforme à lui seul. Les demandes locales restent sur l’appareil. Les demandes serveur vont vers Private Cloud Compute, en partie chez Google Cloud. Les entreprises traitant des données personnelles doivent vérifier les fonctions utilisées et la nécessité
+- Siri fonctionne-t-elle hors ligne après iOS 27 ?
+- En partie. Apple indique que l’index Spotlight et l’App Toolbox utilisés par Siri AI fonctionnent entièrement sur l’appareil, tandis que les fonctions serveur exigent une connexion. Apple ne publie pas la liste complète des demandes possibles hors ligne.
+- Qu’est devenu le hub domotique HomePad d’Apple ?
+- Apple l’a annoncé le 13 octobre 2026 sous le nom HomeView. Il fonctionne avec le logiciel HomeView et Siri AI en bêta (en anglais au lancement) et se vend depuis le 13 novembre à partir de 299 $ (prix américain) aux États-Unis, au Royaume-Uni, au Canada, en Australie, en Nouvelle-Zélande, en Inde et
+- Quel LLM utilise Apple Intelligence ?
+- Les Apple Foundation Models de troisième génération : AFM 3 Core et AFM 3 Core Advanced sur l’appareil, AFM 3 Cloud, AFM 3 Cloud Pro et un modèle d’image sur Private Cloud Compute. Ils ont été conçus avec Google.
+- Quels appareils exécutent AFM 3 Core Advanced ?
+- iPhone Duo, iPhone 18 Pro et Pro Max, iPhone Air, iPhone 17 Pro et Pro Max, iPad M4 ou plus récent et Mac M3 ou plus récent avec au moins 12 Go de mémoire, et Apple Vision Pro M5. Apple a publié des évaluations de qualité, mais aucun benchmark en tokens par seconde.
+- Peut-on faire tourner un LLM local sous iOS 27 ?
+- Oui, de deux façons. Les apps peuvent utiliser le modèle embarqué d’Apple via le framework Foundation Models, et des apps tierces peuvent exécuter des modèles à poids ouverts sur l’iPhone. Voir [LLM locaux sur mobile](/fr/local-llms/mobile-local-llms).
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- WWDC 2026（6月8日、Tim CookがCEOとして臨んだ最後のWWDC基調講演）で、Appleは Googleと共同開発したモデルを土台にApple Intelligenceを作り直しました。モデルはデバイス上とPrivate Cloud Computeの両方で動きます。Siri AIは2026年9月14日にベータ版として始まりました。ローカルLLMを使う人にとっての焦点は、何がデバイスで動き、何が外に出るのか、そしてQwenやLlamaを自分で動かす場合とどう違うのかです。
+- Apple Intelligenceはデバイス内モデルとPrivate Cloud Compute（一部はGoogle Cloud）で動作します。自前のローカルLLMとの違いを解説します。
+- **Apple Intelligenceは単一のローカルLLMではなくハイブリッドです。小型のAppleモデルはデバイス上で、大型モデルはPrivate Cloud Compute（Google Cloud上のNVIDIA GPUを含む）で動きます。自分で運用するローカルLLMなら、オープンウェイト、自由なモデル選択、モデルのダウンロード後はオフラインで利用できます。**
+- 一部だけです。Apple Intelligenceは一部のリクエストをデバイス上（AFM 3 CoreまたはAFM 3 Core Advanced）で処理し、他はPrivate Cloud Computeに送ります。行き先はApple Siliconサーバー、または最も負荷の高い処理ではGoogle Cloud上のNVIDIA GPUです。オープンウェイトのモデルを自分で動かすこととは異なります。
+- デバイス上：AFM 3 Core（3B）またはAFM 3 Core Advanced（総計20B、1リクエストあたり1〜4Bが稼働）
+- Apple SiliconのPrivate Cloud Compute：AFM 3 Cloudと画像モデル
+- Google CloudのPrivate Cloud Compute：NVIDIA GPU上のAFM 3 Cloud Pro
+- Siri AIは6言語でベータ提供。EUではiPhoneとiPadで未提供
+- Appleはデバイス内モデルのトークン毎秒の数値を公表していません
+- **Apple Intelligenceはハイブリッド**：デバイス上のモデルに加え、Apple SiliconのPrivate Cloud Compute、AFM 3 Cloud ProはGoogle Cloud上のNVIDIA GPUで動きます。
+- **AppleのモデルはGoogleと共同開発**されたもので、デバイス内モデルも同様です。ただしデバイス上で処理するリクエストは自分のチップで処理されます。
+- **AFM 3 Core Advancedは総計20Bパラメータ**で、1リクエストあたり1〜4Bを稼働させます。新しい機種が必要で、MacとiPadは12GB以上のメモリが条件です。
+- **自前のローカルLLMはAppleにはない自由度があります**：オープンウェイト、モデルと量子化の選択、モデル取得後のオフライン利用。
+- **Siri AIはベータ版**で、英語、フランス語、日本語、韓国語、ポルトガル語、スペイン語に対応。EUのiPhone・iPadでは使えず、中国本土では動作しません。
+- **EU/GDPR**：デバイス上の処理はそのリクエストの移転を避けられますが、それだけで適法になるわけではありません。
+- WWDC 2026は6月8日に開幕しました。Appleは新しいApple IntelligenceのアーキテクチャとSiri AI、会話履歴をiCloudで同期する専用のSiriアプリを発表しました。Siri AIは2026年9月14日にiOS 27、iPadOS 27、macOS 27、watchOS 27、visionOS 27で英語のベータ版として提供が始まり、10月26日の27.2アップデートで日本語、フランス語、韓国語、ポルトガル語、スペイン語に対応しました。
+- 基盤は第3世代のApple Foundation Modelsで、AppleがGoogleと協力して専用に開発したとする5つのモデルです。10月13日には7インチ画面のスマートホームハブHomeViewも発表され、11月13日に299ドル（米国価格）からで発売されました。EUでは販売されていません。
+- AppleはWWDC 2026でハイブリッド型のApple Intelligenceを発表しました。デバイス内のAFMモデルとPrivate Cloud Computeで構成され、最大のモデルAFM 3 Cloud ProのためにGoogle Cloud上のNVIDIA GPUへ拡張されています。
+- Apple IntelligenceはAppleのAI機能群です。一部のリクエストはiPhone、iPad、Mac上のモデルが処理し、他はPrivate Cloud Computeに送られます。特に重い処理は、AppleがPrivate Cloud Computeの一部として構成したGoogle Cloudのサーバーで動くことがあります。
+- Apple Intelligenceはモデルを3か所で実行します。どのリクエストをどこで処理するかのルールは公表されていません。
+- Appleチップ（AFM 3 Core / Core Advanced）
+- サーバー処理（AFM 3 Cloud、画像モデル）
+- AFM 3 Cloud Pro：エージェント的なツール利用、高度な推論
+- Apple Intelligenceはデバイス上、Apple SiliconのPrivate Cloud Compute、そしてAFM 3 Cloud Pro用のGoogle Cloud上NVIDIA GPUのPrivate Cloud Computeでモデルを実行します。
+- Googleは開発に協力、動くのはGeminiではない
+- Appleは第3世代モデルをGoogleと協力して開発したと述べ、同社のセキュリティチームは、デバイス内からクラウドまでのモデル構築にGeminiの技術を活用したと説明しています。利用者が使うのはApple Foundation Modelsです。プライバシーで重要なのは、どこで処理されるかです。
+- AFM 3 Cloud ProはGoogle Cloud上のNVIDIA GPUで動きます。AppleはこれをPrivate Cloud Computeの拡張と位置づけ、ソフトウェアはAppleが管理し、ユーザーデータはAppleを含め誰にも保存・共有されず、ソフトウェアイメージは研究者が検証できるよう公開すると説明しています。
+- GoogleとAppleは2026年1月12日に複数年の協業を発表しました。AFM 3 Cloud Proの規模は公表されていません。
+- GoogleはApple Foundation Modelsの開発に協力しましたが、デバイス内のリクエストは端末で処理され、Google Cloudの層はPrivate Cloud Computeの一部として動きます。
+- Appleのデバイス内モデルと自前のオープンウェイトモデルはどちらも手元の機器で動きますが、規模、制御、公開性が異なります。
+- Apple AFM 3 Core Advanced（端末内）
+- Apple AFM 3 Core Advanced（端末内）
+- Apple AFM 3 Core Advanced（端末内）
+- Apple AFM 3 Core Advanced（端末内）
+- Apple AFM 3 Core Advanced（端末内）
+- Apple AFM 3 Core Advanced（端末内）
+- Apple AFM 3 Core Advanced（端末内）
+- AFM 3 Core Advancedは総計20B（稼働1〜4B）のクローズドウェイトです。Qwen、Llama、Gemmaなどの自前ローカルLLMはオープンウェイトで、自分で制御できます。
+- データはデバイス内にとどまるのでしょうか。処理場所次第であり、Appleはすべてのリクエストについて表示するわけではありません。
+- 処理場所が分からない機能には、医療メモ、法務文書、社外秘の業務データを入力しないでください。自分の機器で動かすローカルモデルなら、ネットワークを切って動かすなどの方法で自分で確認できます。
+- 大きい方のデバイス内モデルAFM 3 Core Advancedは、iPhone Duo、iPhone 18 Pro / Pro Max、iPhone Air、iPhone 17 Pro / Pro Max、M4以降のiPadとM3以降のMac（いずれもメモリ12GB以上）、M5搭載のApple Vision Proで動きます。そのほかのApple Intelligence対応機はiPhone 15 Pro、iPhone 16以降、A17 Pro以降のiPad mini、M1以降のiPadとMacなどです。ストレージは最大8GB、新しい機種では最大14GBを使います。
+- Siri AIはデバイスとSiriの言語を英語、フランス語、日本語、韓国語、ポルトガル語、スペイン語のいずれかに揃える必要があります。ドイツ語はApple Intelligenceでは使えますがSiri AIは未対応です。EUではMacとVision Proでは使えますが、iPhone、iPad、Apple Watchでは使えません。中国本土のApple Accountでは動作しません。サーバー型の機能には1日の利用上限があります。
+- ベンチマーク：Appleが公表しているのは自社による人手評価で、速度ではありません。一般的な文章の指示ではAFM 3 Coreが45.6%で選ばれ、2025年モデルは23.3%でした。音声入力ではCore Advancedが44.7%、従来システムが17.6%です。トークン毎秒の数値は公表されておらず、PromptQuorumはこれらのモデルを検証していません。
+- macOS 27にはコマンドラインツールfmが含まれます。Apple Intelligenceを有効にしたMacでは、fm chatで対話、fm respondで単発の応答ができます。標準ではデバイス内モデルを使います。--model pccを付けるとPrivate Cloud Computeに送られるため、文章を手元にとどめたい場合は付けないでください。
+- 自分のプロンプトで、AppleのモデルとOllamaのローカルモデルを手軽に比べられます。
+- 開発者にとっての大きな変化はアクセスです。Foundation Modelsフレームワークでアプリからデバイス内モデルを呼び出せ、App IntentsのスキーマでSiri AIがアプリの内容を見つけて操作を実行できます。App Store Small Business Programに参加し、初回ダウンロードが200万件未満の開発者は、Private Cloud Compute上のAppleモデルをクラウドAPI料金なしで利用できます。
+- これはGEO（生成エンジン最適化）に似た考え方です。AI検索のクローラー向けにコンテンツを整える代わりに、システムモデルに公開するアプリの操作と内容を整えます。
+- GDPRの対象企業の場合：端末内の処理は端末にとどまります。Private Cloud Computeの処理は端末を離れ、Appleは個々の処理場所を示さず、Cloud ProではGoogle Cloudが関わります。DPIAや移転評価が必要か法務に確認してください。これは法的助言ではありません。
+- Appleはデバイス内AIを日常の製品に持ち込み、手元で処理する考え方を後押ししました。ただしApple Intelligenceはクローズドウェイトのハイブリッドで、ローカルAIへの一歩ではあっても、自前のモデルの代わりではありません。
+- プライバシーが主な理由なら限界も知っておきましょう。サーバー処理は端末を離れ、一部はGoogle Cloudの機器で動き、重み、振り分け、更新時期は自分で決められません。
+- Qwen、Llama、Gemmaなどの自前ローカルLLMなら、入力と出力が自分の機器にとどまることを自分で確認できます。Appleのデバイス内モデルは日常の作業で差を縮めていますが、Appleを信頼する必要は残ります。
+- EUの利用者は、当面iPhoneとiPadでSiri AIを使えません。そこでオフラインのアシスタントが必要なら、ローカルモデル用アプリが選択肢になります。
+- [ローカルLLMとは？](/ja/local-llms/what-are-local-llms) — セルフホストモデルの仕組み
+- [ローカルLLMの限界](/ja/local-llms/local-llm-limitations) — ローカルモデルがクラウドAPIに劣る点
+- [機密データ向けプライベートローカルLLM](/ja/local-llms/private-local-llm-sensitive-data) — データ保管場所、GDPR、モデル選定
+- [モバイルローカルLLM 2026](/ja/local-llms/mobile-local-llms) — iPhoneとAndroidのオンデバイス推論比較
+- [ローカルスマートホーム完全ガイド](/ja/smart-home/local-smart-home-complete-guide) — ローカルAIのスマートホーム
+- Apple IntelligenceはローカルLLMですか？
+- 一部だけです。AFM 3 CoreやAFM 3 Core Advancedを使うリクエストはローカルで動きます。他はPrivate Cloud Computeで、Apple Silicon、またはAFM 3 Cloud ProはGoogle Cloud上のNVIDIA GPUで動きます。自分で運用するローカルLLMは、すべてのプロンプトを手元の機器で処理します。
+- Gemini自体ではありません。Appleは、デバイス内モデルを含むFoundation ModelsをGoogleと協力し、Geminiの技術を使って開発したとしています。iPhoneで動くのはAppleのモデルで、それが扱う処理は端末内で行われます。
+- AFM 3 Cloud Proが処理するリクエストは、Private Cloud Computeの一部としてGoogle Cloud上のNVIDIA GPUで処理されます。Appleはそこでデータが保存・共有されることはなく、Appleにも渡らないとしています。デバイス内の処理は外に出ません。
+- Appleのデバイス内モデルはどのくらいの大きさですか？
+- 2種類あります。AFM 3 Coreは30億パラメータの密なモデルです。AFM 3 Core Advancedは総計200億で、1リクエストあたり10億〜40億を稼働させ、残りは必要なときだけフラッシュストレージから読み込みます。
+- Apple Intelligenceの代わりに自分のローカルLLMを動かせますか？
+- はい。Ollamaは無料で、Qwen、Llama、Gemmaなどのオープンウェイトモデルを自分のコンピューターで動かせます。Apple SiliconではAppleのMLXフレームワークも利用できます。モデルを選び、オフラインで使い、重みを確認できます。[ローカルLLMとは](/ja/local-llms/what-are-local-llms)から始めてください。
+- Apple IntelligenceはEUのGDPRに対応できますか？
+- 使い方次第で、ツール単体で適法になるものはありません。デバイス内の処理は端末にとどまり、サーバー処理はPrivate Cloud Computeに送られ、一部はGoogle Cloudです。個人データを扱う企業は利用機能とDPIAの要否を確認してください。
+- 一部は使えます。AppleはSiri AIが使うSpotlightの索引とApp Toolboxは完全にデバイス上で動くとしています。サーバー型の機能には接続が必要です。オフラインで使える操作の一覧は公表されていません。
+- AppleのホームハブHomePadはどうなりましたか？
+- 2026年10月13日にHomeViewとして発表されました。HomeViewソフトウェアとSiri AIのベータ版（発売時は英語）を搭載し、11月13日から米国、英国、カナダ、オーストラリア、ニュージーランド、インド、シンガポールで299ドル（米国価格）から販売されています。日本とEUは発売国に含まれていません。
+- Apple IntelligenceはどのLLMを使っていますか？
+- 第3世代のApple Foundation Modelsです。デバイス上はAFM 3 CoreとAFM 3 Core Advanced、Private Cloud ComputeではAFM 3 Cloud、AFM 3 Cloud Pro、画像モデルです。Googleと協力して開発されました。
+- AFM 3 Core Advancedの対応機種は？
+- iPhone Duo、iPhone 18 Pro / Pro Max、iPhone Air、iPhone 17 Pro / Pro Max、12GB以上のメモリを持つM4以降のiPadとM3以降のMac、M5搭載のApple Vision Proです。Appleは品質評価を公表していますが、トークン毎秒のベンチマークは出していません。
+- はい、2つの方法があります。アプリはFoundation ModelsフレームワークでAppleのデバイス内モデルを使えます。また他社アプリはオープンウェイトのモデルをiPhone上で動かせます。[モバイルのローカルLLM](/ja/local-llms/mobile-local-llms)も参照してください。
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- 在 WWDC 2026（6月8日，Tim Cook 以 CEO 身份出席的最后一场 WWDC 主题演讲）上，苹果以与 Google 合作开发的模型为基础重建了 Apple Intelligence，模型既在设备上运行，也在 Private Cloud Compute 上运行。Siri AI 于2026年9月14日推出测试版。对使用本地 LLM 的人来说，关键是哪些内容在设备上处理、哪些会离开设备，以及这与自行运行 Qwen 或 Llama 有何不同。
+- Apple Intelligence 结合设备端模型与 Private Cloud Compute（部分运行在 Google Cloud）。本文说明它与自己运行本地 LLM 的区别。
+- **Apple Intelligence 是混合架构，并非单一的本地 LLM：小型苹果模型在你的设备上运行，更大的模型在 Private Cloud Compute 上运行，其中包括 Google Cloud 中的 NVIDIA GPU。自行部署的本地 LLM 则提供开放权重、自由选择模型，以及下载模型后的离线使用。**
+- 只能算部分是。Apple Intelligence 把部分请求放在设备上处理（AFM 3 Core 或 AFM 3 Core Advanced），其余发送到 Private Cloud Compute，即 Apple Silicon 服务器，或在最复杂的任务中使用 Google Cloud 中的 NVIDIA GPU。这与运行你自己的开放权重模型并不相同。
+- 设备端：AFM 3 Core（3B）或 AFM 3 Core Advanced（总参数20B，每次请求激活1–4B）
+- Apple Silicon 上的 Private Cloud Compute：AFM 3 Cloud 和图像模型
+- Google Cloud 上的 Private Cloud Compute：运行于 NVIDIA GPU 的 AFM 3 Cloud Pro
+- Siri AI 以六种语言提供测试版；欧盟的 iPhone 和 iPad 上暂不可用
+- **Apple Intelligence 是混合架构**：设备端模型，加上 Apple Silicon 上的 Private Cloud Compute，以及供 AFM 3 Cloud Pro 使用的 Google Cloud NVIDIA GPU。
+- **苹果的模型是与 Google 合作开发的**，设备端模型也是如此。但在设备上处理的请求，仍由你自己的芯片处理。
+- **AFM 3 Core Advanced 总参数20B**，每次请求激活1–4B。需要较新的硬件，Mac 和 iPad 至少需要12GB内存。
+- **自行部署的本地 LLM 提供苹果没有的控制权**：开放权重、自选模型和量化方式、下载模型后可离线使用。
+- **Siri AI 仍为测试版**，支持英语、法语、日语、韩语、葡萄牙语和西班牙语。欧盟的 iPhone 和 iPad 上没有，在中国大陆无法使用。
+- **欧盟/GDPR**：设备端处理可避免该请求的数据传输，但本身并不意味着合规。
+- WWDC 2026 于6月8日开幕。苹果发布了新的 Apple Intelligence 架构和 Siri AI，并推出专门的 Siri 应用，通过 iCloud 同步对话记录。Siri AI 于2026年9月14日随 iOS 27、iPadOS 27、macOS 27、watchOS 27 和 visionOS 27 以英语测试版形式推出，10月26日的27.2更新增加了法语、日语、韩语、葡萄牙语和西班牙语。
+- 背后是第三代 Apple Foundation Models：苹果称这五个模型是与 Google 合作专门打造的。10月13日苹果还发布了配备7英寸屏幕的智能家居中枢 HomeView，11月13日起发售，起价299美元（美国价格），未在欧盟销售。
+- 苹果在 WWDC 2026 发布了混合架构的 Apple Intelligence：设备端 AFM 模型加 Private Cloud Compute，后者为最大的模型 AFM 3 Cloud Pro 扩展到了 Google Cloud 中的 NVIDIA GPU。
+- Apple Intelligence 是苹果的一组 AI 功能。部分请求由 iPhone、iPad 或 Mac 上的模型处理，其他请求发送到 Private Cloud Compute，最复杂的请求可能在苹果纳入 Private Cloud Compute 的 Google Cloud 服务器上运行。
+- Apple Intelligence 在三个位置运行模型。苹果尚未公布决定请求走向的规则。
+- 你的苹果芯片（AFM 3 Core / Core Advanced）
+- Google Cloud 中的 NVIDIA GPU
+- AFM 3 Cloud Pro：智能体工具调用、复杂推理
+- Apple Intelligence 在设备端、Apple Silicon 的 Private Cloud Compute，以及供 AFM 3 Cloud Pro 使用的 Google Cloud NVIDIA GPU 上的 Private Cloud Compute 运行模型。
+- Google 参与开发，但运行的并非 Gemini
+- 苹果表示第三代模型是与 Google 合作打造的，其安全团队也写道，从设备端到云端的模型构建都利用了 Gemini 系列背后的技术。用户使用的是 Apple Foundation Models。就隐私而言，关键在于请求在哪里处理。
+- AFM 3 Cloud Pro 运行在 Google Cloud 中的 NVIDIA GPU 上。苹果将其视为 Private Cloud Compute 的扩展：称软件由苹果掌控，用户数据绝不存储或共享（包括对苹果自身），并公开软件镜像供研究人员检查。
+- Google 与苹果于2026年1月12日宣布了这项多年合作。苹果尚未公布 AFM 3 Cloud Pro 的规模。
+- Google 参与了 Apple Foundation Models 的开发，但设备端请求在你的设备上处理，Google Cloud 层作为 Private Cloud Compute 的一部分运行。
+- 苹果的设备端模型和自行部署的开放权重模型都在本地硬件上运行，但在规模、控制权和开放性上不同：
+- Apple AFM 3 Core Advanced（设备端）
+- Apple AFM 3 Core Advanced（设备端）
+- Apple AFM 3 Core Advanced（设备端）
+- Apple AFM 3 Core Advanced（设备端）
+- Apple AFM 3 Core Advanced（设备端）
+- Apple AFM 3 Core Advanced（设备端）
+- Apple AFM 3 Core Advanced（设备端）
+- AFM 3 Core Advanced 总参数20B、每次激活1–4B，权重封闭。Qwen、Llama、Gemma 等自部署本地 LLM 权重开放，控制权在你手中。
+- 数据会留在设备上吗？取决于请求在哪里处理，而苹果并非每次都会显示。
+- 在不清楚处理位置的功能中，不要输入病历、法律文件或公司机密数据。使用自己硬件上的本地模型，你可以自行验证，例如断网运行。
+- 较大的设备端模型 AFM 3 Core Advanced 支持 iPhone Duo、iPhone 18 Pro 和 Pro Max、iPhone Air、iPhone 17 Pro 和 Pro Max、M4 及以上的 iPad 与 M3 及以上的 Mac（均需至少12GB内存），以及搭载 M5 的 Apple Vision Pro。其他支持 Apple Intelligence 的设备包括 iPhone 15 Pro、iPhone 16 及以后机型、A17 Pro 及以上的 iPad mini、M1 及以上的 iPad 和 Mac。Apple Intelligence 最多占用8GB存储，较
+- Siri AI 要求设备和 Siri 语言设为英语、法语、日语、韩语、葡萄牙语或西班牙语。中文（简体）可用于 Apple Intelligence，但 Siri AI 尚未支持简体中文。欧盟地区的 Mac 和 Vision Pro 可用，iPhone、iPad 和 Apple Watch 不可用。中国大陆的 Apple 账户无法使用，在中国大陆购买的设备目前不支持 Apple Intelligence。服务器端功能有每日使用上限。
+- 基准：苹果公布的是自家的人工评测，而不是速度。在通用文本任务中，AFM 3 Core 被偏好的比例为45.6%，2025年模型为23.3%；听写方面 Core Advanced 为44.7%，旧系统为17.6%。苹果未公布每秒令牌数，PromptQuorum 也未测试过这些模型。
+- macOS 27 自带命令行工具 fm。在开启 Apple Intelligence 的 Mac 上，fm chat 开启对话，fm respond 回答单条提示词。默认使用设备端模型；加上 --model pcc 会把提示词发送到 Private Cloud Compute，若希望文本留在本地请不要添加。
+- 这样可以快速用自己的提示词比较苹果模型和 Ollama 中的本地模型。
+- 对开发者而言，主要变化是访问方式。Foundation Models 框架让应用调用苹果的设备端模型，App Intents schema 让 Siri AI 查找应用内容并执行操作。加入 App Store Small Business Program 且首次下载量少于200万的开发者，可在 Private Cloud Compute 上使用苹果模型而无需支付云 API 费用。
+- 这在功能上类似 GEO（生成引擎优化）：不是为 AI 搜索爬虫组织内容，而是组织应用向系统模型开放的操作和内容。
+- 对受 GDPR 约束的企业：设备端处理的请求留在设备上。发送到 Private Cloud Compute 的请求会离开设备，苹果不会说明每个请求的处理地点，Cloud Pro 还涉及 Google Cloud。请让法务确认是否需要数据保护影响评估和跨境传输评估。以上内容不构成法律建议。
+- 苹果让设备端 AI 进入日常设备，支持了本地处理的思路。但 Apple Intelligence 仍是封闭权重的混合系统：是迈向本地 AI 的一步，而不是自有模型的替代品。
+- 若你主要看重隐私，请留意限制：服务器请求会离开设备，其中一层运行在 Google Cloud 硬件上，权重、路由和更新时间都不由你决定。
+- 用 Qwen、Llama 或 Gemma 等自部署本地 LLM，你可以自行确认提示词和回答留在自己的硬件上。苹果设备端模型缩小了日常任务的差距，但你仍需信任苹果。
+- 欧盟用户目前无法在 iPhone 和 iPad 上使用 Siri AI。若需要离线助手，可以考虑本地模型应用。
+- [什么是本地LLM？](/zh/local-llms/what-are-local-llms) — 自托管模型的工作原理
+- [本地LLM的局限性](/zh/local-llms/local-llm-limitations) — 本地模型相比云API的不足
+- [敏感数据的私有本地LLM](/zh/local-llms/private-local-llm-sensitive-data) — 数据保存位置、GDPR和模型选择
+- [移动端本地LLM 2026](/zh/local-llms/mobile-local-llms) — 今日iPhone和Android的设备端推理对比
+- [本地智能家居完整指南](/zh/smart-home/local-smart-home-complete-guide) — 本地 AI 智能家居
+- Apple Intelligence 是本地 LLM 吗？
+- 只能算部分是。部分请求用 AFM 3 Core 或 AFM 3 Core Advanced 在本地运行，其他请求在 Private Cloud Compute 上运行，使用 Apple Silicon，AFM 3 Cloud Pro 则使用 Google Cloud 中的 NVIDIA GPU。自行部署的本地 LLM 在自己的机器上处理每条提示词。
+- 苹果在我的 iPhone 上用 Gemini 吗？
+- 运行的不是 Gemini 本身。苹果表示其 Foundation Models（包括设备端模型）是与 Google 合作、利用 Gemini 背后的技术开发的。iPhone 上运行的是苹果模型，它处理的请求在手机上完成。
+- 由 AFM 3 Cloud Pro 处理的请求，作为 Private Cloud Compute 的一部分在 Google Cloud 的 NVIDIA GPU 上处理。苹果称那里的用户数据绝不存储或共享，包括对苹果自身。设备端请求不会离开设备。
+- 有两个。AFM 3 Core 是30亿参数的稠密模型。AFM 3 Core Advanced 总参数200亿，每次请求激活10亿到40亿，其余仅在需要时从闪存载入。
+- 可以用自己的本地 LLM 代替 Apple Intelligence 吗？
+- 可以。Ollama 免费，能在你的电脑上运行 Qwen、Llama、Gemma 等开放权重模型；在 Apple Silicon 上可使用苹果的 MLX 框架。你可以自选模型、离线使用并检查权重。入门请看[什么是本地 LLM](/zh/local-llms/what-are-local-llms)。
+- Apple Intelligence 能满足欧盟 GDPR 吗？
+- 取决于具体用法，没有任何工具本身即可保证合规。设备端请求留在设备上；服务器请求发送到 Private Cloud Compute，部分在 Google Cloud。处理个人数据的企业应核查所用功能以及是否需要影响评估。
+- 部分可以。苹果称 Siri AI 使用的 Spotlight 索引和 App Toolbox 完全在设备上工作，服务器端功能需要联网。苹果没有公布离线可用操作的完整清单。
+- 苹果于2026年10月13日以 HomeView 之名发布。它运行 HomeView 软件并提供 Siri AI 测试版（首发为英语），11月13日起在美国、英国、加拿大、澳大利亚、新西兰、印度和新加坡发售，起价299美元（美国价格）。中国大陆和欧盟不在发售范围内。
+- Apple Intelligence 使用哪个 LLM？
+- 苹果第三代 Apple Foundation Models：设备端为 AFM 3 Core 和 AFM 3 Core Advanced，Private Cloud Compute 上为 AFM 3 Cloud、AFM 3 Cloud Pro 和一个图像模型。它们是与 Google 合作开发的。
+- 哪些设备能运行 AFM 3 Core Advanced？
+- iPhone Duo、iPhone 18 Pro 和 Pro Max、iPhone Air、iPhone 17 Pro 和 Pro Max，至少12GB内存的 M4 及以上 iPad 与 M3 及以上 Mac，以及搭载 M5 的 Apple Vision Pro。苹果公布了质量评测，但没有每秒令牌数基准。
+- 可以，有两种方式。应用可通过 Foundation Models 框架使用苹果设备端模型，第三方应用也能在 iPhone 上直接运行开放权重模型。参见[移动端本地 LLM](/zh/local-llms/mobile-local-llms)。
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- En la WWDC 2026 (8 de junio, la última keynote WWDC de Tim Cook como CEO), Apple reconstruyó Apple Intelligence sobre modelos desarrollados con Google que se ejecutan en tu dispositivo y en Private Cloud Compute. Siri AI llegó en beta el 14 de septiembre de 2026. Si usas LLMs locales, la pregunta es
+- Apple Intelligence combina modelos en el dispositivo y Private Cloud Compute, en parte en Google Cloud. Así se compara con ejecutar tu propio LLM local.
+- **Apple Intelligence es un sistema híbrido, no un único LLM local: pequeños modelos de Apple se ejecutan en tu dispositivo y otros mayores en Private Cloud Compute, también en GPU NVIDIA en Google Cloud. Un LLM local autoalojado te da pesos abiertos, libre elección de modelo y uso sin conexión una v
+- Solo en parte. Apple Intelligence resuelve algunas peticiones en tu dispositivo (AFM 3 Core o AFM 3 Core Advanced) y envía otras a Private Cloud Compute, a servidores con Apple Silicon o, en las tareas más exigentes, a GPU NVIDIA en Google Cloud. No es lo mismo que ejecutar tu propio modelo de pesos
+- En el dispositivo: AFM 3 Core (3B) o AFM 3 Core Advanced (20B en total, 1–4B activos por petición)
+- Private Cloud Compute en Apple Silicon: AFM 3 Cloud y el modelo de imagen
+- Private Cloud Compute en Google Cloud: AFM 3 Cloud Pro, en GPU NVIDIA
+- Siri AI está en beta en seis idiomas; no está en iPhone ni iPad en la UE
+- Apple no ha publicado cifras de tokens por segundo para sus modelos locales
+- Google ayudó a crear los modelos
+- Dispositivos, idiomas y benchmarks
+- Prueba el modelo en Terminal
+- **Apple Intelligence es híbrida**: modelos en tu dispositivo, más Private Cloud Compute en Apple Silicon y, para AFM 3 Cloud Pro, en GPU NVIDIA en Google Cloud.
+- **Los modelos de Apple se crearon con Google**, incluidos los locales. Una petición resuelta en el dispositivo se procesa igualmente en tu propio chip.
+- **AFM 3 Core Advanced tiene 20B de parámetros** y activa 1–4B por petición. Requiere hardware reciente, con al menos 12 GB de memoria en Mac y iPad.
+- **Un LLM local autoalojado da un control que Apple no da**: pesos abiertos, elección de modelo y cuantización y uso sin conexión una vez descargado el modelo.
+- **Siri AI está en beta** en inglés, francés, japonés, coreano, portugués y español. No está en iPhone ni iPad en la UE y no funciona en China continental.
+- **UE/RGPD**: procesar en el dispositivo evita una transferencia en esa petición, pero no hace que un uso cumpla por sí solo.
+- La WWDC 2026 comenzó el 8 de junio. Apple anunció una nueva arquitectura de Apple Intelligence y Siri AI, con una app de Siri que sincroniza el historial mediante iCloud. Siri AI empezó a desplegarse en beta, en inglés, el 14 de septiembre de 2026 con iOS 27, iPadOS 27, macOS 27, watchOS 27 y vision
+- Detrás está la tercera generación de los Apple Foundation Models: cinco modelos que, según Apple, se han desarrollado a medida en colaboración con Google. El 13 de octubre Apple anunció además HomeView, un centro domótico con pantalla de 7 pulgadas, a la venta desde el 13 de noviembre desde 299 $ (p
+- En la WWDC 2026, Apple anunció una Apple Intelligence híbrida: modelos AFM en el dispositivo y Private Cloud Compute, ampliado a GPU NVIDIA en Google Cloud para el modelo mayor, AFM 3 Cloud Pro.
+- Apple Intelligence son las funciones de IA de Apple. Algunas peticiones las procesa un modelo en tu iPhone, iPad o Mac. Otras van a Private Cloud Compute, y las más exigentes pueden ejecutarse en servidores de Google Cloud que Apple ha incorporado a Private Cloud Compute.
+- Apple Intelligence ejecuta modelos en tres lugares. Apple no ha publicado las reglas que deciden cuál atiende cada petición.
+- Tu chip de Apple (AFM 3 Core / Core Advanced)
+- Tareas de texto habituales, dictado, índice de datos personales
+- No, se procesa en tu dispositivo
+- Servidores con Apple Silicon
+- Peticiones de servidor (AFM 3 Cloud, modelo de imagen)
+- GPU NVIDIA en Google Cloud
+- AFM 3 Cloud Pro: agentes con herramientas, razonamiento complejo
+- Sí, hardware de Google Cloud
+- Apple Intelligence ejecuta modelos en tu dispositivo, en Private Cloud Compute con Apple Silicon y, para AFM 3 Cloud Pro, en Private Cloud Compute con GPU NVIDIA en Google Cloud.
+- Google ayudó a crearlos, pero no se ejecuta Gemini
+- Apple afirma que sus modelos de tercera generación se desarrollaron con Google, y su equipo de seguridad escribe que se usaron las tecnologías de los modelos Gemini para crearlos, desde el dispositivo hasta la nube. Lo que usas son Apple Foundation Models. Para la privacidad, lo decisivo es dónde se
+- AFM 3 Cloud Pro se ejecuta en GPU NVIDIA en Google Cloud. Apple lo trata como una extensión de Private Cloud Compute: dice mantener el control del software, no almacenar ni compartir nunca los datos de usuario, tampoco con Apple, y publicar las imágenes de software para que investigadores las revise
+- Google y Apple anunciaron la colaboración plurianual el 12 de enero de 2026. Apple no ha publicado el tamaño de AFM 3 Cloud Pro.
+- Google ayudó a crear los Apple Foundation Models, pero las peticiones locales se procesan en tu dispositivo y el nivel en Google Cloud forma parte de Private Cloud Compute.
+- El modelo local de Apple y un modelo de pesos abiertos autoalojado se ejecutan en hardware local, pero difieren en tamaño, control y apertura:
+- Apple AFM 3 Core Advanced (local)
+- Apple AFM 3 Core Advanced (local)
+- 20B en total; 1–4B activos
+- El que quieras, según la memoria
+- Apple AFM 3 Core Advanced (local)
+- Parte del sistema; no se cambia
+- Cualquier modelo o herramienta
+- Apple AFM 3 Core Advanced (local)
+- Local sí; funciones de servidor no
+- Totalmente con un modelo local
+- Apple AFM 3 Core Advanced (local)
+- Las de servidor salen hacia PCC
+- Con un modelo local, los prompts se quedan en tu equipo
+- Apple AFM 3 Core Advanced (local)
+- Pesos cerrados; equipos Apple
+- Pesos abiertos; muchos ajustables
+- Apple AFM 3 Core Advanced (local)
+- Con las actualizaciones de Apple
+- Tú decides cuándo cambiar
+- AFM 3 Core Advanced tiene 20B de parámetros, 1–4B activos por petición, con pesos cerrados. Los LLM locales autoalojados como Qwen, Llama o Gemma tienen pesos abiertos y te dan el control.
+- ¿Se quedan tus datos en el dispositivo? Depende de dónde se procese la petición, y Apple no lo muestra en todos los casos.
+- Dictado, búsqueda en tus archivos
+- Pregunta a Siri AI o resumen largo
+- Crear una imagen en Image Playground
+- Razonamiento complejo o agentes
+- Modelo autoalojado con Ollama
+- No introduzcas notas médicas, documentos legales ni datos confidenciales de empresa en una función si no sabes dónde se procesan. Con un modelo local en tu hardware puedes comprobarlo tú, por ejemplo ejecutándolo sin red.
+- Dispositivos, idiomas y benchmarks de los modelos
+- AFM 3 Core Advanced, el modelo local mayor, funciona en iPhone Duo, iPhone 18 Pro y Pro Max, iPhone Air, iPhone 17 Pro y Pro Max, iPad con M4 o posterior y Mac con M3 o posterior (ambos con al menos 12 GB de memoria) y Apple Vision Pro con M5. Otros dispositivos con Apple Intelligence incluyen iPhon
+- Siri AI exige que el idioma del dispositivo y de Siri sea inglés, francés, japonés, coreano, portugués o español. Apple Intelligence admite alemán, pero Siri AI todavía no. En la UE, Siri AI está en Mac y Vision Pro, no en iPhone, iPad ni Apple Watch. No funciona con una cuenta de Apple de China con
+- Benchmarks: Apple publica sus propias evaluaciones humanas, no velocidad. En textos generales, AFM 3 Core fue preferido en el 45,6 % de los casos frente al 23,3 % del modelo de 2025; en dictado, Core Advanced en el 44,7 % frente al 17,6 % del sistema anterior. Apple no ha publicado tokens por segund
+- Prueba el modelo local de Apple con fm
+- macOS 27 incluye la herramienta de línea de comandos fm. En un Mac con Apple Intelligence activada, fm chat abre una conversación y fm respond contesta un solo prompt. Por defecto usa el modelo local; con --model pcc el prompt va a Private Cloud Compute, así que no añadas esa opción si el texto debe
+- Es una forma rápida de comparar el modelo de Apple con un modelo local en Ollama usando tus propios prompts.
+- Para los desarrolladores, lo nuevo es sobre todo el acceso. El framework Foundation Models permite a las apps llamar al modelo local de Apple, y los esquemas de App Intents permiten a Siri AI encontrar el contenido de una app y ejecutar sus acciones. Quienes estén en el App Store Small Business Prog
+- Es el equivalente funcional del GEO (Generative Engine Optimization): en lugar de estructurar contenido para los rastreadores de búsqueda con IA, estructuras las acciones y el contenido que tu app expone al modelo del sistema.
+- Para empresas sujetas al RGPD: lo que se procesa en el dispositivo se queda en él. Lo que va a Private Cloud Compute sale, Apple no indica la ubicación de cada petición y Google Cloud interviene con Cloud Pro. Consulta con tu equipo legal si necesitas una EIPD y una evaluación de transferencias. Est
+- Apple ha llevado la IA en el dispositivo a la vida diaria, lo que respalda el procesamiento local. Apple Intelligence sigue siendo un híbrido de pesos cerrados: un paso hacia la IA local, no un sustituto de tus propios modelos.
+- Si la privacidad es tu motivo principal, ten presentes los límites: las peticiones de servidor salen del dispositivo, un nivel usa hardware de Google Cloud y no controlas los pesos, el enrutamiento ni las actualizaciones.
+- Con un LLM local autoalojado como Qwen, Llama o Gemma puedes comprobar tú que prompts y respuestas se quedan en tu hardware. El modelo local de Apple reduce la distancia en tareas diarias, pero sigue haciendo falta confiar en Apple.
+- Para usuarios de la UE: Siri AI no está por ahora en iPhone ni iPad. Si necesitas un asistente sin conexión allí, las apps de modelos locales son una opción a valorar.
+- [¿Qué son los LLM locales?](/es/local-llms/what-are-local-llms) — cómo funcionan los modelos auto-alojados
+- [Limitaciones de los LLM locales](/es/local-llms/local-llm-limitations) — dónde los modelos locales quedan por detrás de las APIs cloud
+- [LLM local privado para datos sensibles](/es/local-llms/private-local-llm-sensitive-data) — residencia de datos, RGPD y selección de modelo
+- [LLM locales móviles 2026](/es/local-llms/mobile-local-llms) — inferencia on-device en iPhone y Android hoy
+- [Guía completa de Smart Home local](/es/smart-home/local-smart-home-complete-guide) — hogar inteligente con IA local
+- ¿Es Apple Intelligence un LLM local?
+- Solo en parte. Algunas peticiones se ejecutan en local con AFM 3 Core o AFM 3 Core Advanced. Otras van a Private Cloud Compute, en Apple Silicon o, con AFM 3 Cloud Pro, en GPU NVIDIA en Google Cloud. Un LLM local que alojas tú procesa cada prompt en tu equipo.
+- ¿Usa Apple Gemini en mi iPhone?
+- No Gemini como tal. Apple dice que sus Foundation Models, incluidos los locales, se crearon con Google usando las tecnologías de Gemini. En tu iPhone se ejecuta un modelo de Apple, y lo que resuelve se procesa en el teléfono.
+- ¿Se envían mis datos a Google?
+- Las peticiones atendidas por AFM 3 Cloud Pro se procesan en GPU NVIDIA en Google Cloud, como parte de Private Cloud Compute. Apple afirma que allí nunca se almacenan ni se comparten datos, tampoco con Apple. Las peticiones locales no salen del dispositivo.
+- ¿Qué tamaño tiene el modelo local de Apple?
+- Hay dos. AFM 3 Core es un modelo denso de 3.000 millones de parámetros. AFM 3 Core Advanced tiene 20.000 millones en total, activa de 1.000 a 4.000 millones por petición y carga el resto desde la memoria flash solo cuando hace falta.
+- ¿Puedo usar mi propio LLM local en lugar de Apple Intelligence?
+- Sí. Ollama es gratuito y ejecuta modelos de pesos abiertos como Qwen, Llama o Gemma en tu ordenador; en Apple Silicon puede usar el framework MLX de Apple. Eliges el modelo, trabajas sin conexión y puedes inspeccionar los pesos. Para empezar: [¿Qué son los LLM locales?](/es/local-llms/what-are-local
+- ¿Cumple Apple Intelligence con el RGPD?
+- Depende del uso, y ninguna herramienta cumple por sí sola. Las peticiones locales se quedan en el dispositivo. Las de servidor van a Private Cloud Compute, en parte en Google Cloud. Las empresas que traten datos personales deben revisar qué funciones usan y si necesitan una EIPD.
+- ¿Funciona Siri sin conexión tras iOS 27?
+- En parte. Apple dice que el índice de Spotlight y App Toolbox que usa Siri AI funcionan por completo en el dispositivo; las funciones de servidor necesitan conexión. Apple no publica una lista completa de lo que funciona sin conexión.
+- ¿Qué pasó con el centro domótico HomePad de Apple?
+- Apple lo anunció el 13 de octubre de 2026 como HomeView. Usa el software HomeView con Siri AI en beta (en inglés al lanzamiento) y se vende desde el 13 de noviembre desde 299 $ (precio en EE. UU.) en EE. UU., Reino Unido, Canadá, Australia, Nueva Zelanda, India y Singapur. No se vende en la UE.
+- ¿Qué LLM usa Apple Intelligence?
+- Los Apple Foundation Models de tercera generación: AFM 3 Core y AFM 3 Core Advanced en el dispositivo, AFM 3 Cloud, AFM 3 Cloud Pro y un modelo de imagen en Private Cloud Compute. Se crearon en colaboración con Google.
+- ¿Qué dispositivos ejecutan AFM 3 Core Advanced?
+- iPhone Duo, iPhone 18 Pro y Pro Max, iPhone Air, iPhone 17 Pro y Pro Max, iPad con M4 o posterior y Mac con M3 o posterior con al menos 12 GB de memoria, y Apple Vision Pro con M5. Apple ha publicado evaluaciones de calidad, pero ningún benchmark de tokens por segundo.
+- ¿Puedo ejecutar un LLM local en iOS 27?
+- Sí, de dos formas. Las apps pueden usar el modelo local de Apple mediante el framework Foundation Models, y apps de terceros pueden ejecutar modelos de pesos abiertos en el propio iPhone. Consulta [LLMs locales en el móvil](/es/local-llms/mobile-local-llms).
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- Na WWDC 2026 (8 de junho, a última keynote da WWDC com Tim Cook como CEO), a Apple reconstruiu a Apple Intelligence sobre modelos desenvolvidos com o Google, que rodam no seu aparelho e no Private Cloud Compute. A Siri AI chegou em beta em 14 de setembro de 2026. Para quem usa LLMs locais, a questão
+- A Apple Intelligence combina modelos no aparelho e Private Cloud Compute, em parte no Google Cloud. Veja como se compara a rodar o seu próprio LLM local.
+- **A Apple Intelligence é híbrida, não um único LLM local: modelos pequenos da Apple rodam no seu aparelho e os maiores no Private Cloud Compute, inclusive em GPUs NVIDIA no Google Cloud. Um LLM local hospedado por você oferece pesos abertos, escolha do modelo e uso offline depois de baixar o modelo.
+- Só em parte. A Apple Intelligence atende alguns pedidos no aparelho (AFM 3 Core ou AFM 3 Core Advanced) e envia outros ao Private Cloud Compute, em servidores com Apple Silicon ou, nas tarefas mais pesadas, em GPUs NVIDIA no Google Cloud. Não é o mesmo que rodar o seu próprio modelo de pesos abertos
+- No aparelho: AFM 3 Core (3B) ou AFM 3 Core Advanced (20B no total, 1–4B ativos por pedido)
+- Private Cloud Compute em Apple Silicon: AFM 3 Cloud e o modelo de imagem
+- Private Cloud Compute no Google Cloud: AFM 3 Cloud Pro, em GPUs NVIDIA
+- A Siri AI está em beta em seis idiomas; não está no iPhone nem no iPad na UE
+- A Apple não publicou números de tokens por segundo dos modelos locais
+- O Google ajudou a criar os modelos
+- Aparelhos, idiomas e benchmarks
+- Teste o modelo no Terminal
+- **A Apple Intelligence é híbrida**: modelos no seu aparelho, mais Private Cloud Compute em Apple Silicon e, no AFM 3 Cloud Pro, em GPUs NVIDIA no Google Cloud.
+- **Os modelos da Apple foram criados com o Google**, inclusive os locais. Um pedido resolvido no aparelho continua sendo processado no seu chip.
+- **O AFM 3 Core Advanced tem 20B de parâmetros** e ativa 1–4B por pedido. Exige hardware recente, com pelo menos 12 GB de memória em Mac e iPad.
+- **Um LLM local dá um controle que a Apple não dá**: pesos abertos, escolha de modelo e quantização e uso offline depois de baixar o modelo.
+- **A Siri AI está em beta** em inglês, francês, japonês, coreano, português e espanhol. Não está no iPhone nem no iPad na UE e não funciona na China continental.
+- **Privacidade (LGPD/GDPR)**: processar no aparelho evita a transferência naquele pedido, mas não garante conformidade por si só.
+- A WWDC 2026 começou em 8 de junho. A Apple anunciou uma nova arquitetura da Apple Intelligence e a Siri AI, com um app da Siri que sincroniza o histórico pelo iCloud. A Siri AI começou a ser liberada em beta, em inglês, em 14 de setembro de 2026 com iOS 27, iPadOS 27, macOS 27, watchOS 27 e visionOS
+- Por trás está a terceira geração dos Apple Foundation Models: cinco modelos que, segundo a Apple, foram feitos sob medida em colaboração com o Google. Em 13 de outubro, a Apple também anunciou o HomeView, uma central de casa inteligente com tela de 7 polegadas, à venda desde 13 de novembro a partir 
+- Na WWDC 2026, a Apple anunciou uma Apple Intelligence híbrida: modelos AFM no aparelho e Private Cloud Compute, ampliado para GPUs NVIDIA no Google Cloud no modelo maior, AFM 3 Cloud Pro.
+- Apple Intelligence são os recursos de IA da Apple. Alguns pedidos são processados por um modelo no iPhone, iPad ou Mac. Outros vão para o Private Cloud Compute, e os mais exigentes podem rodar em servidores do Google Cloud que a Apple incorporou ao Private Cloud Compute.
+- A Apple Intelligence roda modelos em três lugares. A Apple não publicou as regras que decidem qual atende cada pedido.
+- Seu chip Apple (AFM 3 Core / Core Advanced)
+- Tarefas comuns de texto, ditado, índice de dados pessoais
+- Não, processado no aparelho
+- Servidores com Apple Silicon
+- Pedidos de servidor (AFM 3 Cloud, modelo de imagem)
+- Não, roda em Apple Silicon
+- GPUs NVIDIA no Google Cloud
+- AFM 3 Cloud Pro: agentes com ferramentas, raciocínio complexo
+- Sim, hardware do Google Cloud
+- A Apple Intelligence roda modelos no aparelho, no Private Cloud Compute com Apple Silicon e, no AFM 3 Cloud Pro, no Private Cloud Compute com GPUs NVIDIA no Google Cloud.
+- O Google ajudou a criar, mas não é o Gemini que roda
+- A Apple diz que seus modelos de terceira geração foram criados com o Google, e a equipe de segurança da empresa escreve que as tecnologias dos modelos Gemini foram usadas para construí-los, do aparelho à nuvem. O que você usa são Apple Foundation Models. Para a privacidade, o decisivo é onde o pedid
+- O AFM 3 Cloud Pro roda em GPUs NVIDIA no Google Cloud. A Apple trata isso como extensão do Private Cloud Compute: afirma manter o controle do software, nunca armazenar nem compartilhar dados de usuários, nem com a própria Apple, e publicar as imagens de software para inspeção por pesquisadores.
+- Google e Apple anunciaram a colaboração de vários anos em 12 de janeiro de 2026. A Apple não publicou o tamanho do AFM 3 Cloud Pro.
+- O Google ajudou a criar os Apple Foundation Models, mas os pedidos locais são processados no aparelho e o nível no Google Cloud faz parte do Private Cloud Compute.
+- O modelo local da Apple e um modelo de pesos abertos hospedado por você rodam em hardware local, mas diferem em tamanho, controle e abertura:
+- Apple AFM 3 Core Advanced (local)
+- Apple AFM 3 Core Advanced (local)
+- 20B no total; 1–4B ativos
+- À sua escolha, conforme a memória
+- Apple AFM 3 Core Advanced (local)
+- Parte do sistema; não se troca
+- Qualquer modelo ou ferramenta
+- Apple AFM 3 Core Advanced (local)
+- Local sim; recursos de servidor não
+- Totalmente com um modelo local
+- Apple AFM 3 Core Advanced (local)
+- Pedidos de servidor saem para o PCC
+- Com um modelo local, os prompts ficam na sua máquina
+- Apple AFM 3 Core Advanced (local)
+- Pesos fechados; aparelhos Apple
+- Pesos abertos; muitos ajustáveis
+- Apple AFM 3 Core Advanced (local)
+- Com as atualizações da Apple
+- Você decide quando trocar
+- O AFM 3 Core Advanced tem 20B de parâmetros, 1–4B ativos por pedido, com pesos fechados. LLMs locais como Qwen, Llama ou Gemma têm pesos abertos e dão controle total.
+- Seus dados ficam no aparelho? Depende de onde o pedido é processado, e a Apple não mostra isso em todos os casos.
+- Ditado, busca nos seus arquivos
+- Pergunta à Siri AI ou resumo longo
+- Criar imagem no Image Playground
+- Raciocínio complexo ou agentes
+- Modelo próprio com Ollama
+- Não coloque anotações médicas, documentos jurídicos ou dados confidenciais da empresa em um recurso sem saber onde são processados. Com um modelo local no seu hardware, você mesmo pode verificar, por exemplo rodando sem rede.
+- Aparelhos, idiomas e benchmarks dos modelos
+- O AFM 3 Core Advanced, o maior modelo local, funciona no iPhone Duo, iPhone 18 Pro e Pro Max, iPhone Air, iPhone 17 Pro e Pro Max, iPad com M4 ou posterior e Mac com M3 ou posterior (ambos com pelo menos 12 GB de memória) e Apple Vision Pro com M5. Outros aparelhos com Apple Intelligence incluem iPh
+- A Siri AI exige que o idioma do aparelho e da Siri seja inglês, francês, japonês, coreano, português ou espanhol. A Apple Intelligence aceita alemão, mas a Siri AI ainda não. Na UE, a Siri AI está no Mac e no Vision Pro, não no iPhone, iPad ou Apple Watch. Não funciona com uma conta Apple da China c
+- Benchmarks: a Apple divulga avaliações humanas próprias, não velocidade. Em textos gerais, o AFM 3 Core foi preferido em 45,6% dos casos contra 23,3% do modelo de 2025; no ditado, o Core Advanced em 44,7% contra 17,6% do sistema anterior. A Apple não publicou tokens por segundo, e o PromptQuorum não
+- Teste o modelo local da Apple com fm
+- O macOS 27 traz a ferramenta de linha de comando fm. Em um Mac com Apple Intelligence ativada, fm chat abre uma conversa e fm respond responde a um único prompt. Por padrão ele usa o modelo local; com --model pcc o prompt vai para o Private Cloud Compute, então não use essa opção se o texto deve fic
+- É um jeito rápido de comparar o modelo da Apple com um modelo local no Ollama usando os seus próprios prompts.
+- Para desenvolvedores, a novidade principal é o acesso. O framework Foundation Models permite que apps chamem o modelo local da Apple, e os esquemas de App Intents permitem que a Siri AI encontre o conteúdo de um app e execute suas ações. Participantes do App Store Small Business Program com menos de
+- É o equivalente funcional do GEO (Generative Engine Optimization): em vez de estruturar conteúdo para os rastreadores de busca com IA, você estrutura as ações e o conteúdo que seu app expõe ao modelo do sistema.
+- Para empresas sujeitas à LGPD ou ao GDPR: o que é processado no aparelho fica nele. O que vai para o Private Cloud Compute sai, a Apple não informa o local de cada pedido e o Google Cloud participa no Cloud Pro. Pergunte ao jurídico se é preciso um relatório de impacto e uma avaliação de transferênc
+- A Apple levou a IA no aparelho para o dia a dia, o que reforça o processamento local. A Apple Intelligence continua sendo um híbrido de pesos fechados: um passo rumo à IA local, não um substituto para os seus modelos.
+- Se privacidade é o motivo principal, note os limites: pedidos de servidor saem do aparelho, um nível usa hardware do Google Cloud e você não controla pesos, roteamento nem atualizações.
+- Com um LLM local como Qwen, Llama ou Gemma, você mesmo verifica que prompts e respostas ficam no seu hardware. O modelo local da Apple reduz a distância nas tarefas diárias, mas ainda é preciso confiar na Apple.
+- Para quem está na UE: a Siri AI por enquanto não está no iPhone nem no iPad. Se precisar de um assistente offline nesses aparelhos, apps de modelos locais são uma opção.
+- [O que são LLMs locais?](/pt/local-llms/what-are-local-llms) — como funcionam os modelos auto-hospedados
+- [Limitações dos LLMs locais](/pt/local-llms/local-llm-limitations) — onde os modelos locais ficam atrás das APIs de nuvem
+- [LLM local privado para dados sensíveis](/pt/local-llms/private-local-llm-sensitive-data) — residência de dados, LGPD e seleção de modelo
+- [LLMs locais mobile 2026](/pt/local-llms/mobile-local-llms) — inferência no dispositivo no iPhone e Android hoje
+- [Guia completo de Smart Home local](/pt/smart-home/local-smart-home-complete-guide) — casa inteligente com IA local
+- A Apple Intelligence é um LLM local?
+- Só em parte. Alguns pedidos rodam localmente com AFM 3 Core ou AFM 3 Core Advanced. Outros vão ao Private Cloud Compute, em Apple Silicon ou, no AFM 3 Cloud Pro, em GPUs NVIDIA no Google Cloud. Um LLM local que você hospeda processa cada prompt na sua máquina.
+- Não o Gemini em si. A Apple diz que seus Foundation Models, inclusive os locais, foram criados com o Google usando as tecnologias do Gemini. No iPhone roda um modelo da Apple, e o que ele resolve é processado no telefone.
+- Pedidos atendidos pelo AFM 3 Cloud Pro são processados em GPUs NVIDIA no Google Cloud, como parte do Private Cloud Compute. A Apple afirma que os dados ali nunca são armazenados nem compartilhados, nem com ela. Pedidos locais não saem do aparelho.
+- Qual é o tamanho do modelo local da Apple?
+- São dois. O AFM 3 Core é um modelo denso de 3 bilhões de parâmetros. O AFM 3 Core Advanced tem 20 bilhões no total, ativa de 1 a 4 bilhões por pedido e carrega o restante da memória flash só quando necessário.
+- Posso rodar meu próprio LLM local no lugar?
+- Sim. O Ollama é gratuito e roda modelos de pesos abertos como Qwen, Llama ou Gemma no seu computador; em Apple Silicon pode usar o framework MLX da Apple. Você escolhe o modelo, trabalha offline e pode inspecionar os pesos. Para começar: [O que são LLMs locais?](/pt/local-llms/what-are-local-llms).
+- A Apple Intelligence atende à LGPD ou ao GDPR?
+- Depende do uso, e nenhuma ferramenta está em conformidade por si só. Pedidos locais ficam no aparelho. Pedidos de servidor vão ao Private Cloud Compute, em parte no Google Cloud. Empresas que tratam dados pessoais devem verificar os recursos usados e se precisam de um relatório de impacto.
+- A Siri funciona offline depois do iOS 27?
+- Em parte. A Apple diz que o índice do Spotlight e o App Toolbox usados pela Siri AI funcionam totalmente no aparelho; recursos de servidor precisam de conexão. A Apple não publica a lista completa do que funciona offline.
+- O que aconteceu com a central HomePad da Apple?
+- A Apple a anunciou em 13 de outubro de 2026 como HomeView. Ela usa o software HomeView com Siri AI em beta (em inglês no lançamento) e é vendida desde 13 de novembro a partir de US$ 299 (preço nos EUA) nos EUA, Reino Unido, Canadá, Austrália, Nova Zelândia, Índia e Singapura. Não é vendida na UE.
+- Qual LLM a Apple Intelligence usa?
+- Os Apple Foundation Models de terceira geração: AFM 3 Core e AFM 3 Core Advanced no aparelho, AFM 3 Cloud, AFM 3 Cloud Pro e um modelo de imagem no Private Cloud Compute. Foram criados em colaboração com o Google.
+- Quais aparelhos rodam o AFM 3 Core Advanced?
+- iPhone Duo, iPhone 18 Pro e Pro Max, iPhone Air, iPhone 17 Pro e Pro Max, iPad com M4 ou posterior e Mac com M3 ou posterior com pelo menos 12 GB de memória, e Apple Vision Pro com M5. A Apple publicou avaliações de qualidade, mas nenhum benchmark de tokens por segundo.
+- Posso rodar um LLM local no iOS 27?
+- Sim, de duas formas. Apps podem usar o modelo local da Apple pelo framework Foundation Models, e apps de terceiros podem rodar modelos de pesos abertos no próprio iPhone. Veja [LLMs locais no celular](/pt/local-llms/mobile-local-llms).
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- في مؤتمر WWDC 2026 (8 يونيو، آخر كلمة رئيسية لتيم كوك في WWDC بصفته الرئيس التنفيذي) أعادت Apple بناء Apple Intelligence على نماذج طُوّرت بالتعاون مع Google، تعمل على جهازك وعلى Private Cloud Compute. ثم وصل Siri AI بنسخة تجريبية في 14 سبتمبر 2026. والسؤال لمن يشغّل نماذج LLM محلية: ما الذي يعمل على
+- تعمل Apple Intelligence بنماذج على الجهاز وعبر Private Cloud Compute، وبعضها على Google Cloud. إليك المقارنة مع تشغيل LLM محلي خاص بك.
+- **Apple Intelligence نظام هجين وليست نموذج LLM محليًا واحدًا: تعمل نماذج Apple الصغيرة على جهازك، والأكبر على Private Cloud Compute، بما في ذلك معالجات NVIDIA في Google Cloud. أما نموذج LLM المحلي الذي تستضيفه بنفسك فيمنحك أوزانًا مفتوحة وحرية اختيار النموذج واستخدامًا دون اتصال بعد تنزيل النموذج.**
+- جزئيًا فقط. تعالج Apple Intelligence بعض الطلبات على جهازك (AFM 3 Core أو AFM 3 Core Advanced) وترسل غيرها إلى Private Cloud Compute، على خوادم Apple Silicon أو، في أكثر المهام تطلبًا، على معالجات NVIDIA في Google Cloud. وهذا يختلف عن تشغيل نموذجك الخاص ذي الأوزان المفتوحة.
+- على الجهاز: AFM 3 Core (3B) أو AFM 3 Core Advanced (20B إجمالًا، 1–4B نشطة لكل طلب)
+- Private Cloud Compute على Apple Silicon: ‏AFM 3 Cloud ونموذج الصور
+- Private Cloud Compute على Google Cloud: ‏AFM 3 Cloud Pro على معالجات NVIDIA
+- Siri AI نسخة تجريبية بست لغات، وغير متاح على iPhone وiPad في الاتحاد الأوروبي
+- لم تنشر Apple رقمًا للرموز في الثانية لنماذجها على الجهاز
+- ساعدت Google في بناء النماذج
+- الأجهزة واللغات والمعايير
+- جرّب نموذج Apple في الطرفية
+- **Apple Intelligence نظام هجين**: نماذج على جهازك، إضافة إلى Private Cloud Compute على Apple Silicon، ولنموذج AFM 3 Cloud Pro على معالجات NVIDIA في Google Cloud.
+- **بُنيت نماذج Apple بالتعاون مع Google**، ومنها نماذج الجهاز. لكن الطلب المعالَج على الجهاز يظل يُعالَج على شريحتك.
+- **يضم AFM 3 Core Advanced ‏20B معامل** وينشّط 1–4B لكل طلب. ويتطلب عتادًا حديثًا، مع 12 GB من الذاكرة على الأقل في Mac وiPad.
+- **نموذج LLM المحلي يمنحك تحكمًا لا تمنحه Apple**: أوزان مفتوحة، واختيار النموذج ودرجة التكميم، واستخدام دون اتصال بعد تنزيل النموذج.
+- **Siri AI نسخة تجريبية** بالإنجليزية والفرنسية واليابانية والكورية والبرتغالية والإسبانية. وهو غير متاح على iPhone وiPad في الاتحاد الأوروبي ولا يعمل في البر الرئيسي للصين.
+- **الخصوصية (PDPL/GDPR)**: المعالجة على الجهاز تتجنب نقل ذلك الطلب، لكنها لا تجعل الاستخدام ممتثلًا من تلقاء نفسها.
+- انطلق مؤتمر WWDC 2026 في 8 يونيو. أعلنت Apple بنية جديدة لـ Apple Intelligence و Siri AI مع تطبيق Siri مخصص يزامن سجل المحادثات عبر iCloud. بدأ طرح Siri AI بنسخة تجريبية بالإنجليزية في 14 سبتمبر 2026 مع iOS 27 وiPadOS 27 وmacOS 27 وwatchOS 27 وvisionOS 27، ثم أُضيفت الفرنسية واليابانية والكورية والب
+- يقوم ذلك على الجيل الثالث من Apple Foundation Models: خمسة نماذج تقول Apple إنها صُممت خصيصًا بالتعاون مع Google. وفي 13 أكتوبر أعلنت Apple أيضًا HomeView، وهو مركز للمنزل الذكي بشاشة 7 بوصات، يُباع منذ 13 نوفمبر بسعر يبدأ من 299 دولارًا (السعر في الولايات المتحدة) ولا يُباع في الاتحاد الأوروبي.
+- أعلنت Apple في WWDC 2026 عن Apple Intelligence بنظام هجين: نماذج AFM على الجهاز، وPrivate Cloud Compute الممتد إلى معالجات NVIDIA في Google Cloud لأكبر النماذج AFM 3 Cloud Pro.
+- Apple Intelligence هي ميزات الذكاء الاصطناعي من Apple. يعالج بعض الطلبات نموذج على iPhone أو iPad أو Mac، ويذهب غيرها إلى Private Cloud Compute، وقد تعمل أكثرها تطلبًا على خوادم Google Cloud التي جعلتها Apple جزءًا من Private Cloud Compute.
+- تشغّل Apple Intelligence النماذج في ثلاثة أماكن. ولم تنشر Apple القواعد التي تحدد أين يُعالَج كل طلب.
+- شريحة Apple لديك (AFM 3 Core / Core Advanced)
+- مهام نصية يومية، إملاء، فهرس البيانات الشخصية
+- طلبات الخادم (AFM 3 Cloud ونموذج الصور)
+- لا، تعمل على Apple Silicon
+- معالجات NVIDIA في Google Cloud
+- AFM 3 Cloud Pro: أدوات الوكلاء والاستدلال المعقد
+- تشغّل Apple Intelligence النماذج على جهازك، وعلى Private Cloud Compute بشرائح Apple Silicon، ولنموذج AFM 3 Cloud Pro على معالجات NVIDIA في Google Cloud.
+- ساعدت Google في البناء لكن ما يعمل ليس Gemini
+- تقول Apple إن نماذج الجيل الثالث صُممت بالتعاون مع Google، ويذكر فريق الأمن لديها أن تقنيات نماذج Gemini استُخدمت في بنائها من الجهاز إلى السحابة. ما تستخدمه هو Apple Foundation Models. والحاسم للخصوصية هو مكان معالجة الطلب.
+- يعمل AFM 3 Cloud Pro على معالجات NVIDIA في Google Cloud. وتعدّه Apple امتدادًا لـ Private Cloud Compute: إذ تقول إنها تحتفظ بالتحكم في البرمجيات، وإن بيانات المستخدم لا تُخزَّن ولا تُشارَك أبدًا، حتى مع Apple، وإنها تنشر صور البرمجيات ليفحصها الباحثون.
+- أعلنت Google وApple هذا التعاون الممتد لسنوات في 12 يناير 2026. ولم تنشر Apple حجم AFM 3 Cloud Pro.
+- ساعدت Google في بناء Apple Foundation Models، لكن طلبات الجهاز تُعالَج على جهازك، وطبقة Google Cloud تعمل ضمن Private Cloud Compute.
+- يعمل نموذج Apple على الجهاز ونموذج الأوزان المفتوحة المستضاف ذاتيًا كلاهما على عتاد محلي، لكنهما يختلفان في الحجم والتحكم والانفتاح:
+- Apple AFM 3 Core Advanced (على الجهاز)
+- Apple AFM 3 Core Advanced (على الجهاز)
+- Apple AFM 3 Core Advanced (على الجهاز)
+- جزء من النظام ولا يُستبدل
+- أي نموذج أو أداة أو تكميم
+- Apple AFM 3 Core Advanced (على الجهاز)
+- على الجهاز نعم؛ ميزات الخادم لا
+- Apple AFM 3 Core Advanced (على الجهاز)
+- طلبات الخادم تذهب إلى PCC
+- مع نموذج محلي تبقى الطلبات على جهازك
+- Apple AFM 3 Core Advanced (على الجهاز)
+- أوزان مفتوحة؛ كثير منها قابل للضبط
+- Apple AFM 3 Core Advanced (على الجهاز)
+- يضم AFM 3 Core Advanced ‏20B معامل، 1–4B نشطة لكل طلب، بأوزان مغلقة. أما النماذج المحلية مثل Qwen وLlama وGemma فأوزانها مفتوحة وتمنحك التحكم الكامل.
+- هل تبقى بياناتك على الجهاز؟ يتوقف ذلك على مكان المعالجة، ولا تُظهره Apple لكل طلب.
+- سؤال لـ Siri AI أو تلخيص طويل
+- إنشاء صورة في Image Playground
+- استدلال معقد أو مهام وكلاء
+- نموذج مستضاف ذاتيًا عبر Ollama
+- لا تُدخل ملاحظات طبية أو مستندات قانونية أو بيانات عمل سرية في ميزة لا تعرف أين تُعالَج. مع نموذج محلي على عتادك يمكنك التحقق بنفسك، مثلًا بتشغيله دون شبكة.
+- أجهزة نماذج Apple ولغاتها ومعاييرها
+- يعمل AFM 3 Core Advanced، النموذج الأكبر على الجهاز، على iPhone Duo وiPhone 18 Pro وPro Max وiPhone Air وiPhone 17 Pro وPro Max، وعلى iPad بشريحة M4 أو أحدث وMac بشريحة M3 أو أحدث (كلاهما بذاكرة 12 GB على الأقل)، وApple Vision Pro بشريحة M5. ومن الأجهزة الأخرى الداعمة لـ Apple Intelligence: ‏iPhone 
+- يتطلب Siri AI ضبط لغة الجهاز وSiri على الإنجليزية أو الفرنسية أو اليابانية أو الكورية أو البرتغالية أو الإسبانية، والعربية غير مدرجة في هذه القائمة. في الاتحاد الأوروبي يتوفر على Mac وVision Pro لا على iPhone أو iPad أو Apple Watch. ولا يعمل بحساب Apple من البر الرئيسي للصين. ولميزات الخادم حدود است
+- المعايير: تنشر Apple تقييمات بشرية خاصة بها لا أرقام سرعة. في النصوص العامة فُضّل AFM 3 Core في 45.6% من الحالات مقابل 23.3% لنموذج 2025، وفي الإملاء فُضّل Core Advanced بنسبة 44.7% مقابل 17.6% للنظام السابق. لم تنشر Apple رقم الرموز في الثانية، ولم يختبر PromptQuorum هذه النماذج.
+- جرّب نموذج Apple على الجهاز بأمر fm
+- يأتي macOS 27 بأداة سطر أوامر اسمها fm. على Mac مفعّل عليه Apple Intelligence يبدأ fm chat محادثة، ويجيب fm respond عن طلب واحد. تستخدم افتراضيًا النموذج على الجهاز؛ وإضافة --model pcc ترسل الطلب إلى Private Cloud Compute، فلا تضفها إن أردت بقاء النص محليًا.
+- إنها طريقة سريعة لمقارنة نموذج Apple بنموذج محلي في Ollama على طلباتك أنت.
+- التغيير الأبرز للمطورين هو الوصول. يتيح إطار Foundation Models للتطبيقات استدعاء نموذج Apple على الجهاز، وتتيح مخططات App Intents لـ Siri AI العثور على محتوى التطبيق وتنفيذ إجراءاته. ويمكن لأعضاء App Store Small Business Program ممن لديهم أقل من مليوني تنزيل أول استخدام نماذج Apple على Private Cloud
+- هذا يوازي وظيفيًا GEO (تحسين محركات التوليد): بدل تنظيم المحتوى لزواحف البحث بالذكاء الاصطناعي، تنظّم الإجراءات والمحتوى الذي يعرضه تطبيقك على نموذج النظام.
+- للشركات الخاضعة لـ PDPL أو GDPR: ما يُعالَج على الجهاز يبقى فيه. وما يُرسل إلى Private Cloud Compute يغادره، ولا تبيّن Apple موقع كل طلب، وتشارك Google Cloud في Cloud Pro. اسأل فريقك القانوني عن الحاجة إلى تقييم أثر وتقييم للنقل. هذا ليس استشارة قانونية.
+- جعلت Apple الذكاء الاصطناعي على الجهاز جزءًا من الحياة اليومية، وهذا يدعم فكرة المعالجة المحلية. لكن Apple Intelligence تبقى نظامًا هجينًا بأوزان مغلقة: خطوة نحو الذكاء الاصطناعي المحلي لا بديلًا عن تشغيل نماذجك.
+- إن كانت الخصوصية دافعك الأساسي فانتبه للحدود: طلبات الخادم تغادر جهازك، وإحدى الطبقات تعمل على عتاد Google Cloud، ولا تتحكم في الأوزان ولا التوجيه ولا توقيت التحديث.
+- مع نموذج LLM محلي مثل Qwen أو Llama أو Gemma يمكنك التأكد بنفسك من بقاء الطلبات والإجابات على عتادك. يقلّص نموذج Apple الفارق في المهام اليومية، لكن يظل عليك الوثوق بـ Apple.
+- لمستخدمي الاتحاد الأوروبي: Siri AI غير متاح حاليًا على iPhone وiPad. وإن احتجت مساعدًا دون اتصال فيهما فتطبيقات النماذج المحلية خيار يستحق النظر.
+- [ما هي نماذج LLM المحلية؟](/ar/local-llms/what-are-local-llms) — كيف تعمل النماذج المستضافة ذاتياً
+- [حدود نماذج LLM المحلية](/ar/local-llms/local-llm-limitations) — أين تتراجع النماذج المحلية مقارنةً بـ APIs السحابية
+- [نموذج LLM محلي خاص للبيانات الحساسة](/ar/local-llms/private-local-llm-sensitive-data) — إقامة البيانات وGDPR واختيار النموذج
+- [نماذج LLM المحلية على الأجهزة المحمولة 2026](/ar/local-llms/mobile-local-llms) — مقارنة الاستدلال المحلي على iPhone وAndroid اليوم
+- [الدليل الشامل للمنزل الذكي المحلي](/ar/smart-home/local-smart-home-complete-guide) — المنزل الذكي بذكاء اصطناعي محلي
+- جزئيًا فقط. تعمل بعض الطلبات محليًا عبر AFM 3 Core أو AFM 3 Core Advanced، وغيرها على Private Cloud Compute بشرائح Apple Silicon، أو مع AFM 3 Cloud Pro على معالجات NVIDIA في Google Cloud. أما النموذج المحلي الذي تستضيفه فيعالج كل طلب على جهازك.
+- هل تستخدم Apple نموذج Gemini على iPhone؟
+- ليس Gemini نفسه. تقول Apple إن نماذجها، ومنها نماذج الجهاز، طُوّرت بالتعاون مع Google باستخدام تقنيات Gemini. ما يعمل على iPhone نموذج من Apple، وما يتولاه يُعالَج على الهاتف.
+- الطلبات التي يخدمها AFM 3 Cloud Pro تُعالَج على معالجات NVIDIA في Google Cloud ضمن Private Cloud Compute. وتقول Apple إن البيانات هناك لا تُخزَّن ولا تُشارَك أبدًا، حتى معها. أما طلبات الجهاز فلا تغادره.
+- ما حجم نموذج Apple على الجهاز؟
+- هما نموذجان. AFM 3 Core نموذج كثيف بثلاثة مليارات معامل. وAFM 3 Core Advanced يضم 20 مليارًا إجمالًا، وينشّط من مليار إلى أربعة مليارات لكل طلب، ولا يحمّل الباقي من ذاكرة التخزين إلا عند الحاجة.
+- هل يمكنني تشغيل نموذج LLM محلي خاص بي بدلًا منها؟
+- نعم. Ollama مجاني ويشغّل نماذج مفتوحة الأوزان مثل Qwen وLlama وGemma على حاسوبك، ويمكنه على Apple Silicon استخدام إطار MLX من Apple. تختار النموذج وتعمل دون اتصال وتفحص الأوزان. للبدء: [ما هي النماذج المحلية؟](/ar/local-llms/what-are-local-llms).
+- هل تتوافق Apple Intelligence مع PDPL أو GDPR؟
+- يتوقف ذلك على الاستخدام، ولا توجد أداة ممتثلة من تلقاء نفسها. طلبات الجهاز تبقى عليه، وطلبات الخادم تذهب إلى Private Cloud Compute وبعضها إلى Google Cloud. على من يعالج بيانات شخصية مراجعة الميزات المستخدمة والحاجة إلى تقييم أثر.
+- هل يعمل Siri دون اتصال بعد iOS 27؟
+- جزئيًا. تقول Apple إن فهرس Spotlight وApp Toolbox اللذين يستخدمهما Siri AI يعملان بالكامل على الجهاز، أما ميزات الخادم فتحتاج إلى اتصال. ولا تنشر Apple قائمة كاملة بما يعمل دون اتصال.
+- ماذا حدث لمركز HomePad المنزلي من Apple؟
+- أعلنته Apple في 13 أكتوبر 2026 باسم HomeView. يعمل ببرنامج HomeView مع Siri AI تجريبيًا (بالإنجليزية عند الإطلاق) ويُباع منذ 13 نوفمبر من 299 دولارًا (السعر الأمريكي) في الولايات المتحدة وبريطانيا وكندا وأستراليا ونيوزيلندا والهند وسنغافورة. ولا يُباع في الاتحاد الأوروبي.
+- ما نموذج LLM الذي تستخدمه Apple Intelligence؟
+- الجيل الثالث من Apple Foundation Models: ‏AFM 3 Core وAFM 3 Core Advanced على الجهاز، وAFM 3 Cloud وAFM 3 Cloud Pro ونموذج للصور على Private Cloud Compute. وقد طُوّرت بالتعاون مع Google.
+- ما الأجهزة التي تشغّل AFM 3 Core Advanced؟
+- iPhone Duo وiPhone 18 Pro وPro Max وiPhone Air وiPhone 17 Pro وPro Max، وiPad بشريحة M4 أو أحدث وMac بشريحة M3 أو أحدث بذاكرة 12 GB على الأقل، وApple Vision Pro بشريحة M5. نشرت Apple تقييمات للجودة، لا معيارًا للرموز في الثانية.
+- هل يمكن تشغيل LLM محلي على iOS 27؟
+- نعم بطريقتين. يمكن للتطبيقات استخدام نموذج Apple على الجهاز عبر إطار Foundation Models، وتستطيع تطبيقات أخرى تشغيل نماذج مفتوحة الأوزان على iPhone نفسه. انظر [النماذج المحلية على الهاتف](/ar/local-llms/mobile-local-llms).
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
+- WWDC 2026(6월 8일, Tim Cook이 CEO로서 진행한 마지막 WWDC 기조연설)에서 Apple은 Google과 함께 개발한 모델을 바탕으로 Apple Intelligence를 다시 구축했습니다. 모델은 기기와 Private Cloud Compute 모두에서 실행됩니다. Siri AI는 2026년 9월 14일 베타로 출시되었습니다. 로컬 LLM 사용자에게 중요한 것은 무엇이 기기에서 처리되고 무엇이 밖으로 나가는지, 그리고 Qwen이나 Llama를 직접 실행하는 것과 어떻게 다른지입니다.
+- Apple Intelligence는 온디바이스 모델과 Private Cloud Compute(일부는 Google Cloud)로 작동합니다. 직접 운영하는 로컬 LLM과 비교합니다.
+- **Apple Intelligence는 하나의 로컬 LLM이 아니라 하이브리드입니다. 작은 Apple 모델은 기기에서, 더 큰 모델은 Private Cloud Compute(Google Cloud의 NVIDIA GPU 포함)에서 실행됩니다. 직접 운영하는 로컬 LLM은 오픈 웨이트, 모델 선택권, 모델을 내려받은 뒤의 오프라인 사용을 제공합니다.**
+- 부분적으로만 그렇습니다. Apple Intelligence는 일부 요청을 기기(AFM 3 Core 또는 AFM 3 Core Advanced)에서 처리하고, 나머지는 Private Cloud Compute, 즉 Apple Silicon 서버나 가장 까다로운 작업의 경우 Google Cloud의 NVIDIA GPU로 보냅니다. 오픈 웨이트 모델을 직접 실행하는 것과는 다릅니다.
+- 기기: AFM 3 Core(3B) 또는 AFM 3 Core Advanced(총 20B, 요청당 1~4B 활성)
+- Apple Silicon의 Private Cloud Compute: AFM 3 Cloud와 이미지 모델
+- Google Cloud의 Private Cloud Compute: NVIDIA GPU에서 실행되는 AFM 3 Cloud Pro
+- Siri AI는 6개 언어 베타이며 EU의 iPhone과 iPad에서는 제공되지 않습니다
+- Apple은 온디바이스 모델의 초당 토큰 수를 공개하지 않았습니다
+- **Apple Intelligence는 하이브리드입니다**: 기기의 모델에 더해 Apple Silicon의 Private Cloud Compute, 그리고 AFM 3 Cloud Pro는 Google Cloud의 NVIDIA GPU에서 실행됩니다.
+- **Apple의 모델은 Google과 함께 만들었으며** 온디바이스 모델도 마찬가지입니다. 다만 기기에서 처리하는 요청은 여전히 사용자의 칩에서 처리됩니다.
+- **AFM 3 Core Advanced는 총 20B 파라미터**이며 요청당 1~4B를 활성화합니다. 최신 하드웨어가 필요하고 Mac과 iPad는 메모리 12GB 이상이어야 합니다.
+- **직접 운영하는 로컬 LLM은 Apple에 없는 통제권을 줍니다**: 오픈 웨이트, 모델과 양자화 선택, 모델을 내려받은 뒤의 오프라인 사용.
+- **Siri AI는 베타**로 영어, 프랑스어, 일본어, 한국어, 포르투갈어, 스페인어를 지원합니다. EU의 iPhone과 iPad에는 없고 중국 본토에서는 작동하지 않습니다.
+- **EU/GDPR**: 기기 내 처리는 해당 요청의 이전을 피하지만, 그것만으로 규정을 준수하게 되는 것은 아닙니다.
+- WWDC 2026은 6월 8일에 개막했습니다. Apple은 새 Apple Intelligence 아키텍처와 Siri AI, 그리고 iCloud로 대화 기록을 동기화하는 전용 Siri 앱을 발표했습니다. Siri AI는 2026년 9월 14일 iOS 27, iPadOS 27, macOS 27, watchOS 27, visionOS 27에서 영어 베타로 배포를 시작했고, 10월 26일 27.2 업데이트로 한국어, 프랑스어, 일본어, 포르투갈어, 스페인어가 추가되었습니다.
+- 그 바탕은 3세대 Apple Foundation Models로, Apple이 Google과 협력해 맞춤 제작했다고 밝힌 5개 모델입니다. 10월 13일에는 7인치 화면의 스마트 홈 허브 HomeView도 발표했으며, 11월 13일부터 299달러(미국 가격)부터 판매 중이고 EU에서는 판매하지 않습니다.
+- Apple은 WWDC 2026에서 하이브리드 Apple Intelligence를 발표했습니다. 온디바이스 AFM 모델과 Private Cloud Compute로 구성되며, 가장 큰 모델인 AFM 3 Cloud Pro를 위해 Google Cloud의 NVIDIA GPU로 확장되었습니다.
+- Apple Intelligence는 Apple의 AI 기능 모음입니다. 일부 요청은 iPhone, iPad, Mac의 모델이 처리하고, 나머지는 Private Cloud Compute로 갑니다. 가장 무거운 요청은 Apple이 Private Cloud Compute의 일부로 구성한 Google Cloud 서버에서 실행될 수 있습니다.
+- Apple Intelligence는 세 곳에서 모델을 실행합니다. 어떤 요청을 어디서 처리하는지에 대한 규칙은 공개되지 않았습니다.
+- Apple 칩(AFM 3 Core / Core Advanced)
+- 일상적인 텍스트 작업, 받아쓰기, 개인 데이터 색인
+- 서버 요청(AFM 3 Cloud, 이미지 모델)
+- AFM 3 Cloud Pro: 에이전트 도구 사용, 복잡한 추론
+- Apple Intelligence는 기기, Apple Silicon 기반 Private Cloud Compute, 그리고 AFM 3 Cloud Pro용 Google Cloud NVIDIA GPU의 Private Cloud Compute에서 모델을 실행합니다.
+- Google이 개발에 참여했지만 Gemini가 도는 것은 아닙니다
+- Apple은 3세대 모델을 Google과 협력해 만들었다고 밝혔고, Apple 보안 팀은 온디바이스부터 클라우드까지의 모델 개발에 Gemini 모델의 기술을 활용했다고 설명합니다. 사용자가 쓰는 것은 Apple Foundation Models입니다. 개인정보 측면에서 중요한 것은 요청이 처리되는 위치입니다.
+- AFM 3 Cloud Pro는 Google Cloud의 NVIDIA GPU에서 실행됩니다. Apple은 이를 Private Cloud Compute의 확장으로 보며, 소프트웨어는 Apple이 통제하고 사용자 데이터는 Apple을 포함해 누구와도 저장·공유하지 않으며 소프트웨어 이미지를 연구자가 검증할 수 있도록 공개한다고 밝혔습니다.
+- Google과 Apple은 2026년 1월 12일 다년간 협력을 발표했습니다. Apple은 AFM 3 Cloud Pro의 규모를 공개하지 않았습니다.
+- Google은 Apple Foundation Models 개발에 참여했지만, 온디바이스 요청은 기기에서 처리되고 Google Cloud 계층은 Private Cloud Compute의 일부로 작동합니다.
+- Apple의 온디바이스 모델과 직접 운영하는 오픈 웨이트 모델은 모두 로컬 하드웨어에서 실행되지만 규모, 통제권, 개방성이 다릅니다.
+- Apple AFM 3 Core Advanced(기기)
+- Apple AFM 3 Core Advanced(기기)
+- Apple AFM 3 Core Advanced(기기)
+- Apple AFM 3 Core Advanced(기기)
+- Apple AFM 3 Core Advanced(기기)
+- Apple AFM 3 Core Advanced(기기)
+- Apple AFM 3 Core Advanced(기기)
+- AFM 3 Core Advanced는 총 20B, 요청당 1~4B가 활성화되는 폐쇄 웨이트 모델입니다. Qwen, Llama, Gemma 같은 직접 운영 로컬 LLM은 오픈 웨이트이며 완전히 통제할 수 있습니다.
+- 데이터가 기기에 남을까요? 처리 위치에 따라 다르며, Apple이 모든 요청의 위치를 보여 주지는 않습니다.
+- Image Playground에서 이미지 생성
+- 처리 위치를 모르는 기능에는 의료 메모, 법률 문서, 회사 기밀 데이터를 입력하지 마십시오. 내 하드웨어의 로컬 모델이라면 네트워크를 끄고 실행하는 방식 등으로 직접 확인할 수 있습니다.
+- Apple 모델의 지원 기기, 언어, 벤치마크
+- 더 큰 온디바이스 모델인 AFM 3 Core Advanced는 iPhone Duo, iPhone 18 Pro와 Pro Max, iPhone Air, iPhone 17 Pro와 Pro Max, M4 이상 iPad와 M3 이상 Mac(모두 메모리 12GB 이상), M5 탑재 Apple Vision Pro에서 작동합니다. 그 밖의 Apple Intelligence 지원 기기에는 iPhone 15 Pro, iPhone 16 이상, A17 Pro 이상 iPad mini, M1 이상 iPad와 Mac이 있습니다. 저장 공간은 최대 8GB, 최
+- Siri AI는 기기와 Siri 언어를 영어, 프랑스어, 일본어, 한국어, 포르투갈어, 스페인어 중 하나로 설정해야 합니다. 독일어는 Apple Intelligence에서는 지원되지만 Siri AI는 아직 아닙니다. EU에서는 Mac과 Vision Pro에서는 쓸 수 있으나 iPhone, iPad, Apple Watch에서는 쓸 수 없습니다. 중국 본토 Apple 계정에서는 작동하지 않습니다. 서버 기능에는 일일 사용 한도가 있습니다.
+- 벤치마크: Apple이 공개한 것은 자체 사람 평가이며 속도가 아닙니다. 일반 텍스트 과제에서 AFM 3 Core는 45.6%, 2025년 모델은 23.3%의 선호를 받았고, 받아쓰기에서는 Core Advanced가 44.7%, 이전 시스템이 17.6%였습니다. 초당 토큰 수는 공개되지 않았고 PromptQuorum은 이 모델들을 테스트하지 않았습니다.
+- fm 명령으로 Apple 온디바이스 모델 써 보기
+- macOS 27에는 fm이라는 명령줄 도구가 포함되어 있습니다. Apple Intelligence를 켠 Mac에서 fm chat은 대화를 시작하고 fm respond는 프롬프트 하나에 답합니다. 기본값은 온디바이스 모델이며, --model pcc를 붙이면 프롬프트가 Private Cloud Compute로 전송되므로 텍스트를 로컬에 두려면 이 옵션을 쓰지 마십시오.
+- 내 프롬프트로 Apple 모델과 Ollama의 로컬 모델을 빠르게 비교할 수 있습니다.
+- 개발자에게 가장 큰 변화는 접근성입니다. Foundation Models 프레임워크로 앱이 Apple 온디바이스 모델을 호출할 수 있고, App Intents 스키마로 Siri AI가 앱 콘텐츠를 찾아 동작을 실행합니다. App Store Small Business Program 참여자이면서 최초 다운로드가 200만 건 미만인 개발자는 Private Cloud Compute의 Apple 모델을 클라우드 API 비용 없이 사용할 수 있습니다.
+- 이는 기능적으로 GEO(생성형 엔진 최적화)와 비슷합니다. AI 검색 크롤러를 위해 콘텐츠를 구조화하는 대신, 앱이 시스템 모델에 노출하는 동작과 콘텐츠를 구조화합니다.
+- GDPR 적용 기업: 기기에서 처리한 요청은 기기에 남습니다. Private Cloud Compute로 가는 요청은 기기를 벗어나며, Apple은 요청별 처리 위치를 알리지 않고 Cloud Pro에는 Google Cloud가 관여합니다. 영향평가와 국외 이전 검토가 필요한지 법무팀에 확인하십시오. 이는 법률 자문이 아닙니다.
+- Apple은 온디바이스 AI를 일상 기기에 넣어 로컬 처리의 필요성을 뒷받침했습니다. 그러나 Apple Intelligence는 폐쇄 웨이트 하이브리드로, 로컬 AI를 향한 한 걸음이지 직접 운영하는 모델의 대체품은 아닙니다.
+- 개인정보가 주된 이유라면 한계를 알아야 합니다. 서버 요청은 기기를 벗어나고, 한 계층은 Google Cloud 하드웨어에서 실행되며, 웨이트와 라우팅, 업데이트 시점은 사용자가 정할 수 없습니다.
+- Qwen, Llama, Gemma 같은 직접 운영 로컬 LLM은 프롬프트와 답변이 내 하드웨어에 남는지 스스로 확인할 수 있습니다. Apple 온디바이스 모델이 일상 작업의 격차를 줄였지만 Apple을 신뢰해야 하는 점은 남습니다.
+- EU 사용자는 당분간 iPhone과 iPad에서 Siri AI를 쓸 수 없습니다. 그 기기에서 오프라인 어시스턴트가 필요하면 로컬 모델 앱을 살펴볼 만합니다.
+- [로컬 스마트홈 완전 가이드](/ko/smart-home/local-smart-home-complete-guide) — 로컬 AI 스마트 홈
+- Apple Intelligence는 로컬 LLM인가요?
+- 부분적으로만 그렇습니다. AFM 3 Core나 AFM 3 Core Advanced를 쓰는 요청은 로컬에서 실행됩니다. 나머지는 Private Cloud Compute의 Apple Silicon, 또는 AFM 3 Cloud Pro의 경우 Google Cloud NVIDIA GPU에서 실행됩니다. 직접 운영하는 로컬 LLM은 모든 프롬프트를 내 컴퓨터에서 처리합니다.
+- Apple은 iPhone에서 Gemini를 사용하나요?
+- Gemini 자체는 아닙니다. Apple은 온디바이스 모델을 포함한 Foundation Models를 Google과 협력해 Gemini 기술로 개발했다고 밝혔습니다. iPhone에서 실행되는 것은 Apple 모델이며, 그 처리는 기기에서 이루어집니다.
+- AFM 3 Cloud Pro가 처리하는 요청은 Private Cloud Compute의 일부로 Google Cloud의 NVIDIA GPU에서 처리됩니다. Apple은 그곳의 데이터가 저장되거나 Apple을 포함해 공유되지 않는다고 밝혔습니다. 기기 내 요청은 밖으로 나가지 않습니다.
+- Apple의 온디바이스 모델은 얼마나 큰가요?
+- 두 가지입니다. AFM 3 Core는 30억 파라미터의 밀집 모델입니다. AFM 3 Core Advanced는 총 200억 파라미터로 요청당 10억~40억을 활성화하고 나머지는 필요할 때만 플래시 저장소에서 불러옵니다.
+- Apple Intelligence 대신 직접 로컬 LLM을 실행할 수 있나요?
+- 예. Ollama는 무료이며 Qwen, Llama, Gemma 같은 오픈 웨이트 모델을 내 컴퓨터에서 실행합니다. Apple Silicon에서는 Apple의 MLX 프레임워크를 사용할 수 있습니다. 모델을 고르고 오프라인으로 쓰며 웨이트를 확인할 수 있습니다. [로컬 LLM이란?](/ko/local-llms/what-are-local-llms)에서 시작하십시오.
+- Apple Intelligence는 EU GDPR에 적합한가요?
+- 사용 방식에 따라 다르며, 도구만으로 준수가 보장되지는 않습니다. 기기 요청은 기기에 남고 서버 요청은 Private Cloud Compute로 가며 일부는 Google Cloud입니다. 개인정보를 다루는 기업은 사용 기능과 영향평가 필요 여부를 확인해야 합니다.
+- iOS 27의 Siri는 오프라인에서 작동하나요?
+- 일부는 작동합니다. Apple은 Siri AI가 사용하는 Spotlight 색인과 App Toolbox가 전적으로 기기에서 작동한다고 밝혔으며 서버 기능은 연결이 필요합니다. 오프라인 가능 요청의 전체 목록은 공개되지 않았습니다.
+- Apple의 홈 허브 HomePad는 어떻게 되었나요?
+- 2026년 10월 13일 HomeView라는 이름으로 발표되었습니다. HomeView 소프트웨어와 Siri AI 베타(출시 시점 영어)를 탑재하고 11월 13일부터 미국, 영국, 캐나다, 호주, 뉴질랜드, 인도, 싱가포르에서 299달러(미국 가격)부터 판매합니다. 한국과 EU는 출시 국가에 포함되지 않았습니다.
+- Apple Intelligence는 어떤 LLM을 사용하나요?
+- 3세대 Apple Foundation Models입니다. 기기에서는 AFM 3 Core와 AFM 3 Core Advanced, Private Cloud Compute에서는 AFM 3 Cloud, AFM 3 Cloud Pro, 이미지 모델이 실행됩니다. Google과 협력해 개발되었습니다.
+- AFM 3 Core Advanced를 실행하는 기기는 무엇인가요?
+- iPhone Duo, iPhone 18 Pro와 Pro Max, iPhone Air, iPhone 17 Pro와 Pro Max, 메모리 12GB 이상의 M4 이상 iPad와 M3 이상 Mac, M5 탑재 Apple Vision Pro입니다. Apple은 품질 평가를 공개했지만 초당 토큰 벤치마크는 내지 않았습니다.
+- iOS 27에서 로컬 LLM을 실행할 수 있나요?
+- 예, 두 가지 방법이 있습니다. 앱은 Foundation Models 프레임워크로 Apple 온디바이스 모델을 쓸 수 있고, 타사 앱은 오픈 웨이트 모델을 iPhone에서 직접 실행할 수 있습니다. [모바일 로컬 LLM](/ko/local-llms/mobile-local-llms)을 참고하십시오.
+- [Apple Machine Learning Research: third generation of Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Apple Security Research: Expanding Private Cloud Compute](https://security.apple.com/blog/expanding-pcc/)
+- [Apple Newsroom: Siri AI is here (14 Sep 2026)](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+- [Apple Newsroom: Siri AI in more languages (26 Oct 2026)](https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/)
+- [Apple Support: Requirements for Siri AI](https://support.apple.com/en-us/148218)
+- [Apple Support: Apple Intelligence requirements](https://support.apple.com/en-us/121115)
+- [Apple Newsroom: HomeView available](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple Developer: Foundation Models framework](https://developer.apple.com/foundation-models-framework/)
+- [Apple Developer: fm CLI and Python SDK (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/334/)
+- [Google and Apple: joint statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)
