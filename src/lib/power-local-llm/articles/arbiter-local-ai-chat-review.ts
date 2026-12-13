@@ -9,19 +9,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-04',
-    dateModified: '2026-09-04',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/arbiter-local-ai-chat-review-hero-en.webp',
     title: 'Arbiter Local AI Chat Review: Private Offline AI for iPhone',
     seoTitle: 'Arbiter AI Review: Private Offline iPhone Chat',
     intro:
-      'Arbiter, developed by Jordan Stone, is a privacy-first AI assistant for iPhone built around a single premise, per the developer: your conversations never leave your device. You can download and run lightweight open-source models (Gemma, Llama, DeepSeek, Qwen, Mistral) directly on your iPhone, or connect to more powerful models running on your own PC or Mac through tools like LM Studio, Ollama, or the separate "Arbiter for Mac" companion. There are no accounts, no servers, and no data collection — the app is designed so conversations, and any documents you upload for summarization, stay on the device you are using. The practical question for anyone comparing on-device chat apps is whether Arbiter delivers enough capability on iPhone-class hardware to be a genuine daily driver, or whether it is best used as the private front end to bigger models running elsewhere.',
+      'Arbiter, developed by Jordan Stone, is a privacy-first AI assistant for iPhone built around a single premise, per the developer: your conversations never leave your device. You can download and run lightweight open-source models (Gemma, Llama, DeepSeek, Qwen, Mistral) directly on your iPhone, or connect to more powerful models running on your own PC or Mac through tools like LM Studio, Ollama, or the separate "Arbiter for Mac" companion. According to the developer, there is no account and no data collection, and the app is designed so conversations, and any documents you upload for summarization, stay on the device you are using. The practical question for anyone comparing on-device chat apps is whether Arbiter delivers enough capability on iPhone-class hardware to be a genuine daily driver, or whether it is best used as the private front end to bigger models running elsewhere. Two qualifications apply in the current version, 0.3.0, released on 16 November 2026: Arbiter also runs on iPad and Mac, and optional web search, which is off by default, sends the search query to a server the developer runs.',
     metaDescription:
       'Arbiter review: is this privacy-first offline AI chat app worth it on iPhone? On-device models, document summaries, connecting to LM Studio/Ollama, hardware needs, and pricing.',
     twitterDescription:
-      'Arbiter Local AI Chat review 2026: run open-source models on-device on iPhone, or connect to LM Studio/Ollama/Arbiter for Mac for bigger models. No accounts, no servers, no data collection.',
+      'Arbiter Local AI Chat review: run open models on iPhone, iPad or Mac, import GGUF and MLX files, or connect to LM Studio, Ollama or Arbiter for Mac. No account; web search is optional.',
     audience:
       'iPhone users deciding whether to use Arbiter for private, offline AI chat and document summarization — covers on-device model support, hardware requirements, connecting to desktop inference tools, and how it compares with other mobile local-AI apps.',
     readTime: '7 min read',
@@ -42,23 +42,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'arbiter privacy ai app',
       'run local ai on iphone arbiter',
     ],
-    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral'],
+    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral', 'Phi', 'Granite'],
     current_hardware_mentioned: ['iPhone 13 Pro', 'iPhone'],
     leadAnswerBlock:
-      '**Arbiter is most compelling if you want a no-account, no-server iPhone chat app that keeps conversations and uploaded documents entirely on-device, with the option to reach for more powerful models when you need them.** On an iPhone 13 Pro or later (or any device with at least 6GB of RAM), it runs lightweight open-source models — Gemma, Llama, DeepSeek, Qwen, and Mistral — locally for chat and document summaries. When on-device model quality is not enough, Arbiter can connect to more powerful models running on your own PC or Mac through LM Studio, Ollama, or the separate "Arbiter for Mac" companion app, so you get a bigger-model answer without sending anything to a third-party server. It is free with optional in-app purchases. Users who want the largest possible model library, deep quantization control, or a mature cross-platform footprint (Android, Windows) should compare it with more established local-LLM apps.',
+      '**Arbiter is most compelling if you want a free, no-account chat app that keeps conversations and uploaded documents on your own devices, with the option to reach larger models on your own computer.** It runs on iPhone, iPad and Mac; for smooth on-device performance on iPhone the developer recommends an iPhone 13 Pro or later, or at least 6GB of RAM. The catalog covers 44 models according to the developer, including Gemma, Qwen, Llama, DeepSeek, Mistral, Granite and Phi, and version 0.3.0 adds Hugging Face search plus GGUF and MLX import. It can also connect over your local network to LM Studio, Ollama or Arbiter for Mac. The in-app purchases are optional tips. If you need Android or Windows, look at another app.',
     quickAnswerTop: {
       en: {
         question: 'Should I use Arbiter for private, offline AI on iPhone?',
         answer:
-          'Use Arbiter if you want a free, no-account iPhone app for on-device AI chat and document summarization, with the option to connect to bigger models on your own PC or Mac. Skip it if you need Android or Windows support, a very large curated model library, or frontier reasoning quality that only cloud AI currently provides.',
+          'Use Arbiter if you want a free, no-account app for on-device AI chat and document summaries on iPhone, iPad or Mac, with the option to connect to bigger models on your own computer. Skip it if you need Android or Windows support, access to your home computer from outside your network, or the reasoning quality of the largest cloud models.',
         bullets: [
-          'Free with optional in-app purchases; no subscription required to use core features.',
-          'No accounts, no servers — conversations and uploaded documents stay on-device per the developer\'s claims.',
-          'Runs Gemma, Llama, DeepSeek, Qwen, and Mistral locally on iPhone; can connect to LM Studio, Ollama, or Arbiter for Mac for bigger models.',
-          'Recommended hardware: iPhone 13 Pro or later, or any device with at least 6GB of RAM, for smooth performance.',
-          'iOS/iPhone only; the "Arbiter for Mac" companion is for connecting to bigger models, not a confirmed full standalone Mac chat app.',
+          'Free; no subscription. The in-app purchases are optional tips from $1.99 to $19.99 in the US App Store.',
+          'No account. Chats and uploaded documents stay on your devices per the developer; optional web search sends the query to the developer\'s search server.',
+          'Catalog of 44 models per the developer, plus Hugging Face search and GGUF or MLX import; connects to LM Studio, Ollama or Arbiter for Mac.',
+          'Recommended iPhone hardware: iPhone 13 Pro or later, or at least 6GB of RAM; the App Store listing requires iOS 18.4 or later.',
+          'Runs on iPhone, iPad and Mac. There is no Android or Windows version.',
         ],
-        updatedDate: '2026-09-04',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -82,28 +82,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR',
         isTldr: true,
         items: [
-          'Arbiter is a free iPhone app for on-device AI chat, developed by Jordan Stone, positioned as privacy-first: no accounts, no servers, no data collection.',
-          'It supports lightweight open-source models locally — Gemma, Llama, DeepSeek, Qwen, and Mistral.',
+          'Arbiter is a free iPhone app for on-device AI chat, developed by Jordan Stone, positioned as privacy-first: no accounts, no servers, no data collection. This is the developer\'s statement; optional web search is the exception.',
+          'It runs open models locally, including Gemma, Llama, DeepSeek, Qwen and Mistral, and since version 0.3.0 you can import your own GGUF files and MLX folders.',
           'You can also connect to more powerful models running on your own PC or Mac through LM Studio, Ollama, or the separate "Arbiter for Mac" companion, instead of a third-party cloud API.',
           'You can upload documents to get summaries and key insights, processed on the device.',
           'Recommended hardware: iPhone 13 Pro or later, or any device with at least 6GB of RAM, for smooth performance.',
-          'Pricing: free with optional in-app purchases. Category: Productivity.',
-          'iOS/iPhone only for the core app; Arbiter for Mac is described as a way to connect to bigger models, not confirmed as a full standalone Mac chat client.',
+          'Pricing: free, no subscription; the in-app purchases are optional tips. Category: Productivity.',
+          'Platforms: iPhone, iPad and Mac. No Android or Windows version.',
         ],
       },
       whatIsArbiter: {
         id: 'what-is-arbiter',
         title: 'What Arbiter Is',
         content: [
-          'Arbiter is a privacy-first offline AI assistant for iPhone, developed by Jordan Stone and listed on the App Store as "Arbiter - Local AI Chat" (id6747954532), with a vendor site at [askarbiter.ai](https://www.askarbiter.ai/). The app is free to download, with optional in-app purchases, and is listed in the Productivity category.',
-          'The core design choice is that Arbiter does not require an account and does not rely on Arbiter\'s own servers to process your conversations: it either runs a model directly on your iPhone, or connects to a model running on hardware you control (your own PC or Mac). The developer\'s stated position is that conversations never leave the device — either your phone, or the desktop machine you connect it to.',
-          'Model support centers on lightweight open-source families: Gemma, Llama, DeepSeek, Qwen, and Mistral. These are the same model families used across most local-LLM apps and tools, which means the practical ceiling on quality is set by how large a model your iPhone (or connected desktop) can run, not by a proprietary Arbiter-only model.',
+          'Arbiter is a privacy-first offline AI assistant developed by Jordan Stone and listed on the App Store as "Arbiter - Local AI Chat", with a vendor site at [askarbiter.ai](https://www.askarbiter.ai/). The app is free, sits in the Productivity category, and its current version is 0.3.0, released on 16 November 2026. It runs on iPhone, iPad and Mac.',
+          'The core design choice is that Arbiter does not require an account and does not rely on Arbiter\'s own servers to process your conversations: it either runs a model directly on your iPhone, or connects to a model running on hardware you control (your own PC or Mac). The developer\'s stated position is that conversations never leave the device — either your phone, or the desktop machine you connect it to. The exception is optional web search: when you switch it on, the query goes to search.askarbiter.ai, which the developer operates.',
+          'Model support centers on lightweight open-source families: Gemma, Llama, DeepSeek, Qwen, and Mistral. These are the same model families used across most local-LLM apps and tools, which means the practical ceiling on quality is set by how large a model your iPhone (or connected desktop) can run, not by a proprietary Arbiter-only model. The developer lists 44 models, 24 in GGUF and 20 in MLX format, including vision and reasoning models.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
             text:
-              'Arbiter is a free iPhone app that runs open-source language models on-device or connects to more powerful models on your own PC or Mac, without accounts or servers.',
+              'Arbiter is a free iPhone app that runs open-source language models on-device or connects to more powerful models on your own PC or Mac, without an account. Optional web search uses a server run by the developer.',
           },
           {
             type: 'plain-terms',
@@ -119,11 +119,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Arbiter offers two paths to AI chat, both designed to keep data off third-party servers:',
         ],
         items: [
-          '**On-device models** — download a lightweight open-source model (Gemma, Llama, DeepSeek, Qwen, or Mistral) directly into the app and run inference on your iPhone. No internet connection is needed once a model is downloaded, and no third-party server sees your conversation.',
+          '**On-device models** — download a lightweight open-source model (Gemma, Llama, DeepSeek, Qwen, or Mistral) directly into the app and run inference on your iPhone. No internet connection is needed once a model is downloaded, and no third-party server sees your conversation. This applies with web search switched off.',
           '**Connect to a more powerful desktop model** — if on-device model quality is not enough for a task, Arbiter can connect to models running on your own PC or Mac through tools like LM Studio or Ollama, or through the separate "Arbiter for Mac" companion app. Inference happens on the desktop machine you control; the phone acts as the interface. This avoids the trade-off of either being limited to what a phone can run, or sending your prompts to a cloud API.',
           '**Document summaries** — you can upload documents on your device and have Arbiter generate summaries and pull out key insights, without uploading the file to a cloud service first.',
+          '**Setting up a desktop connection** — put phone and computer on the same network. In LM Studio, enable "Serve on Local Network" in the server settings. Ollama listens only on the computer itself by default, so set the OLLAMA_HOST variable to 0.0.0.0. Then enter the computer\'s host and port in Arbiter. Opening either server to the network lets other devices on it reach it, so do this only on a network you trust and turn on authentication where available.',
+          '**Arbiter for Mac as a server** — install an MLX model on the Mac, open Serve Model and start the server (default port 8080). The developer\'s documentation says the server has no built-in authentication, so use it only on a network you trust.',
         ],
-        note: 'Exact minimum iOS version, per-model download sizes, and the full list of supported open-source model variants are not published in detail by the developer. Verify current specifics on the App Store listing or [askarbiter.ai](https://www.askarbiter.ai/) before relying on a specific model for a specific device. Last verified against the App Store listing on 2026-09-04.',
+        note: 'The App Store listing requires iOS 18.4 or later on iPhone and macOS 15 or later on Mac. Download sizes vary by model; check the size in the app before downloading.',
       },
       features: {
         id: 'features',
@@ -133,7 +135,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Desktop connection for bigger models.** Connect to LM Studio or Ollama running on your own PC or Mac, or to the "Arbiter for Mac" companion, to reach more capable models than an iPhone can run on its own — while keeping inference on hardware you control.',
           '**Document summaries.** Upload a document on your device and get a summary and key insights back, processed on-device rather than through a cloud upload.',
           '**No accounts.** There is no sign-up, login, or account system — you open the app and start using it.',
-          '**No data collection, per developer claims.** The developer states that conversations never leave the device, and that Arbiter does not run its own servers to process or store your chats.',
+          '**No data collection, per developer claims.** The developer states that conversations never leave the device, and that Arbiter does not run its own servers to process or store your chats. The app sends no usage analytics to the developer, per the privacy policy.',
+          '**Your own models.** Search Hugging Face inside the app, or import supported GGUF files and MLX folders already on the device.',
+          '**Images.** Ask vision models about photos, and create images on the device with Stable Diffusion.',
+          '**More file types.** PDF, DOCX, RTF, HTML, Markdown, CSV, JSON, code and text files can be attached.',
+          '**Tools and extras.** Connect to MCP servers, turn on web search per message, use Apple\'s Foundation Model on supported devices, ask by Siri Shortcuts, and benchmark models on your own hardware.',
         ],
       },
       hardwareAndPricing: {
@@ -145,17 +151,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Item': 'Minimum recommended hardware',
             'What Arbiter states': 'iPhone 13 Pro or later, or any device with at least 6GB of RAM, for smooth performance.',
-            'What it means in practice': 'Older or lower-RAM iPhones may still run the app, but on-device model responses may be slower or you may be limited to smaller models. If your iPhone is older than the 13 Pro and has less than 6GB of RAM, lean on the desktop-connection path instead of on-device inference.',
+            'What it means in practice': 'Older or lower-RAM iPhones may run into memory problems or crashes, according to the App Store listing. In that case, use smaller models or the desktop-connection path.',
           },
           {
             'Item': 'Platform',
-            'What Arbiter states': 'iOS / iPhone. A companion app, "Arbiter for Mac," is available for connecting to bigger models.',
-            'What it means in practice': 'There is no Android or Windows version. Arbiter for Mac is described specifically as a way to reach more powerful models from your phone — treat it as a connection point rather than a confirmed full standalone Mac chat client until the developer documents it as one.',
+            'What Arbiter states': 'iPhone and iPad (iOS 18.4 or later) and Mac (macOS 15 or later), per the App Store listing.',
+            'What it means in practice': 'There is no Android or Windows version. On a Mac, Arbiter can run models itself and can also serve them to your iPhone over the local network.',
           },
           {
             'Item': 'Pricing',
-            'What Arbiter states': 'Free, with optional in-app purchases. Category: Productivity.',
-            'What it means in practice': 'You can install and use the app without paying. Specific in-app purchase tiers, prices, and what they unlock are not published in the source material for this review — check the current App Store listing for up-to-date pricing before assuming any particular feature is free or paid.',
+            'What Arbiter states': 'Free. In-app purchases are optional tips of $1.99, $4.99, $9.99 and $19.99 (US App Store). Category: Productivity.',
+            'What it means in practice': 'You can use the app without paying, and there is no subscription. Prices differ by country store.',
           },
           {
             'Item': 'Storage for on-device models',
@@ -172,8 +178,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Benefit': 'Privacy by design',
-            'What it means in real use': 'No accounts, no Arbiter-run servers processing your chats, per the developer\'s stated design — conversations stay on your device or the desktop you connect to.',
-            'Limitation / caveat': 'This review relies on the developer\'s stated claims rather than independent third-party audit; review the current privacy policy on the App Store before handling sensitive information.',
+            'What it means in real use': 'No account and no usage analytics; chats and files are stored on your device or go to the desktop you connect to, per the developer.',
+            'Limitation / caveat': 'This review relies on the developer\'s claims rather than an independent audit. Optional web search sends your query to the developer\'s server, so leave it off for sensitive topics.',
           },
           {
             'Benefit': 'Works fully offline once a model is downloaded',
@@ -182,7 +188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Benefit': 'No recurring cost required',
-            'What it means in real use': 'Free download, optional in-app purchases — you are not forced into a subscription to use the core app.',
+            'What it means in real use': 'Free download with no subscription; the in-app purchases are optional tips.',
             'Limitation / caveat': 'On-device inference uses your iPhone\'s battery and processing power; large models may run slowly on older or lower-RAM devices.',
           },
           {
@@ -193,12 +199,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Benefit': 'Document summaries on-device',
             'What it means in real use': 'Get summaries and key insights from files without uploading them to a cloud service.',
-            'Limitation / caveat': 'Summary quality depends on the on-device model size you choose; supported file formats and maximum document length are not detailed by the developer in public materials.',
+            'Limitation / caveat': 'Summary quality depends on the model you choose and on how much text fits its context window.',
           },
           {
-            'Benefit': 'Simple, curated model list',
-            'What it means in real use': 'Gemma, Llama, DeepSeek, Qwen, and Mistral cover a range of open-source model families without requiring you to search Hugging Face yourself.',
-            'Limitation / caveat': 'The exact list of specific model sizes/variants and whether custom GGUF import is supported is not specified in the source material for this review — check the current App Store listing for the up-to-date model list.',
+            'Benefit': 'Large model choice',
+            'What it means in real use': 'A built-in catalog of 44 models per the developer, plus Hugging Face search and GGUF or MLX import.',
+            'Limitation / caveat': 'Not every model fits in a phone\'s memory; very large files can fail to load.',
           },
         ],
       },
@@ -210,17 +216,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': 'Arbiter',
-            'Best for': 'iPhone users who want on-device chat plus an option to reach bigger models on their own PC/Mac',
+            'Best for': 'Apple users who want on-device chat plus an option to reach bigger models on their own PC or Mac',
             'Setup level': 'Minimal for on-device chat; more setup to connect to LM Studio/Ollama/Arbiter for Mac',
-            'Platform focus': 'iOS/iPhone only, with a Mac companion for connecting to bigger models',
-            'Key limitation': 'No Android or Windows app; in-app purchase tiers not publicly detailed',
+            'Platform focus': 'iPhone, iPad and Mac',
+            'Key limitation': 'No Android or Windows app; connecting to a computer works over the local network',
           },
           {
             'App': '[Loci](/power-local-llm/loci-ai-review-offline-local-ai)',
             'Best for': 'Low-friction cross-platform private chat',
             'Setup level': 'Minimal (download, chat)',
             'Platform focus': 'iPhone/iPad/Android/Mac/Windows (5 platforms)',
-            'Key limitation': 'Curated ~10-model library; cannot import GGUF files',
+            'Key limitation': 'Curated ~10-model library; GGUF import not documented',
           },
           {
             'App': 'Private LLM',
@@ -233,8 +239,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'App': 'PocketPal AI',
             'Best for': 'Users wanting full GGUF import and model control',
             'Setup level': 'Medium (free, but requires sourcing model files)',
-            'Platform focus': 'iPhone/iPad, some Android support',
+            'Platform focus': 'iPhone, iPad and Android',
             'Key limitation': 'Requires comfort with GGUF files and manual model selection',
+          },
+          {
+            'App': '[Locally AI](/power-local-llm/locally-ai-review)',
+            'Best for': 'LM Studio users who want to reach their computer from anywhere',
+            'Setup level': 'Low (free app, plus LM Link set up in LM Studio)',
+            'Platform focus': 'iPhone, iPad and Mac',
+            'Key limitation': 'Remote use is built around LM Studio; no Android or Windows app',
           },
         ],
       },
@@ -253,10 +266,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Who Should Not Use Arbiter',
         items: [
-          '**Android or Windows users.** Arbiter is iOS/iPhone only; there is no native Android or Windows app in the source material for this review.',
+          '**Android or Windows users.** Arbiter runs on Apple devices only.',
           '**User expecting frontier cloud-level reasoning purely on-device.** On-device models in the Gemma, Llama, DeepSeek, Qwen, and Mistral families running on an iPhone face the same parameter-count ceiling as any other phone-based local-AI app; for the largest models you still need to connect to a desktop machine or use a cloud service.',
           '**User with an older iPhone below the recommended hardware tier.** Devices older than iPhone 13 Pro, or with less than 6GB of RAM, may see slower on-device performance.',
-          '**User who wants a mature, fully documented standalone Mac chat app today.** "Arbiter for Mac" is described as a way to connect to bigger models from your phone; it is not confirmed in the source material to be a full standalone Mac chat application in its own right.',
+          '**User who wants to reach a home computer from anywhere.** Arbiter\'s desktop connection is described for the local network. LM Studio\'s own [Locally app with LM Link](https://lmstudio.ai/blog/locally-lm-link) is built for remote access.',
           '**User handling highly sensitive information who needs an independently audited privacy claim.** Arbiter\'s no-accounts, no-servers, no-data-collection positioning is the developer\'s stated design; review the current privacy policy on the App Store listing before relying on it for confidential work.',
         ],
       },
@@ -270,7 +283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is Arbiter really private?',
-            a: 'The developer\'s stated design is no accounts, no servers, and no data collection — conversations are designed to never leave the device you are using, whether that is your iPhone or a desktop you connect to. As with any privacy claim, review the current privacy policy on the App Store listing before using it for sensitive information, since this review relies on the developer\'s public claims rather than an independent audit.',
+            a: 'The developer says there are no accounts and no data collection, and that conversations stay on your device or the desktop you connect to. Optional web search is the exception to local processing: the query is sent to the developer\'s search server. This review relies on the developer\'s statements, not on an independent audit.',
           },
           {
             q: 'Does Arbiter work without an internet connection?',
@@ -278,31 +291,51 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What iPhone do I need to run Arbiter smoothly?',
-            a: 'The developer recommends an iPhone 13 Pro or later, or any device with at least 6GB of RAM, for smooth performance. Older or lower-RAM iPhones may still run the app but could see slower on-device responses, especially with larger models.',
+            a: 'The developer recommends an iPhone 13 Pro or later, or a device with at least 6GB of RAM. The App Store listing requires iOS 18.4 or later and warns that older devices may have memory issues or crashes.',
           },
           {
             q: 'Which AI models does Arbiter support?',
-            a: 'Arbiter supports lightweight open-source models: Gemma, Llama, DeepSeek, Qwen, and Mistral. These run locally on-device. For more powerful models, Arbiter can connect to LM Studio or Ollama running on your own PC or Mac, or to the Arbiter for Mac companion app.',
+            a: 'The developer lists 44 models, including Gemma, Qwen, Llama, DeepSeek, Mistral, Granite and Phi. Version 0.3.0 also adds Hugging Face search and import of your own GGUF files and MLX folders. Apple\'s Foundation Model is available on supported devices.',
           },
           {
             q: 'How does connecting to LM Studio or Ollama work?',
-            a: 'Instead of running a model directly on your iPhone, Arbiter can connect to a model already running on your own PC or Mac through LM Studio, Ollama, or the Arbiter for Mac companion app. Inference happens on the desktop machine you control, and Arbiter\'s phone interface sends and receives messages with it — so you get access to bigger, more capable models than your iPhone alone can run, without a third-party cloud API in between.',
+            a: 'Run LM Studio or Ollama on your computer, allow access from the local network (the "Serve on Local Network" option in LM Studio, or the OLLAMA_HOST variable for Ollama), and enter the computer\'s host and port in Arbiter. The model runs on the computer and the phone is the chat screen. Both devices need to be on the same network.',
           },
           {
             q: 'Does Arbiter cost money?',
-            a: 'Arbiter is free to download, with optional in-app purchases. It is listed in the Productivity category on the App Store. Specific in-app purchase tiers and pricing are not detailed in the source material for this review — check the current App Store listing for up-to-date pricing.',
+            a: 'Arbiter is free to download and has no subscription. The in-app purchases are optional tips: $1.99, $4.99, $9.99 and $19.99 in the US App Store.',
           },
           {
             q: 'Can Arbiter summarize documents?',
-            a: 'Yes. You can upload documents on your device and Arbiter will generate summaries and pull out key insights, processed on the device rather than through a cloud upload.',
+            a: 'Yes. You can attach PDF, DOCX, RTF, HTML, Markdown, CSV, JSON, code and text files and ask for a summary or key points. They are processed by the model you chat with, on the device or on your connected desktop.',
           },
           {
             q: 'Is there an Android or Windows version of Arbiter?',
-            a: 'No. Arbiter is available for iOS/iPhone. There is a separate "Arbiter for Mac" companion app for connecting to more powerful models, but no Android or Windows client in the source material for this review.',
+            a: 'No. Arbiter runs on iPhone, iPad and Mac. The developer offers no Android or Windows version.',
           },
           {
             q: 'How does Arbiter compare to Loci or Private LLM?',
-            a: 'Loci works across five platforms (iPhone, iPad, Android, Mac, Windows) with a curated model library and minimal setup. Private LLM is Apple-only with a larger model library (140+ models) and more quantization control, sold as a one-time purchase. Arbiter is iPhone-focused with a smaller, simpler model list (Gemma, Llama, DeepSeek, Qwen, Mistral) but adds the option to connect directly to LM Studio, Ollama, or your own Mac for bigger models — a combination not all competitors offer in the same form.',
+            a: 'Loci covers iPhone, iPad, Android, Mac and Windows with a curated model library. Private LLM is Apple-only, lists 140+ models and is a one-time purchase. Arbiter is Apple-only, free, imports GGUF and MLX files, and connects to LM Studio, Ollama or Arbiter for Mac on your network.',
+          },
+          {
+            q: 'Does Arbiter\'s web search send data off the device?',
+            a: 'Yes, when you turn it on. Web search is off by default and is switched on per message; the developer\'s documentation says only the search query, not the whole conversation, is sent to search.askarbiter.ai.',
+          },
+          {
+            q: 'Are there user reviews of Arbiter?',
+            a: 'The US App Store listing shows an average of 4.7 out of 5 from 18 ratings. That is a small sample, so treat it as an early signal. PromptQuorum has not tested the app.',
+          },
+          {
+            q: 'Can I use Arbiter with my computer when I am away from home?',
+            a: 'The developer describes the desktop connection for the local network only. For access from outside, LM Studio offers LM Link through its Locally app, which LM Studio describes as end-to-end encrypted.',
+          },
+          {
+            q: 'Do data protection rules still matter when I use Arbiter?',
+            a: 'Yes. Local processing reduces transfers to third parties, but it does not by itself make a use compliant with the GDPR, CCPA or other laws. Check the privacy policy, note that web search and model downloads use the network, and get legal advice for business use.',
+          },
+          {
+            q: 'Is Arbiter suitable for business use?',
+            a: 'It can suit simple internal tasks where data should stay on company devices. Before rollout, IT should check the privacy policy, the unauthenticated Mac server and internal rules; this review is based on the developer\'s public statements and is not a security audit.',
           },
         ],
       },
@@ -310,7 +343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Arbiter is worth installing if you want a free, no-account iPhone app for private AI chat and document summarization, with a genuine escape hatch when on-device model quality is not enough: connecting to LM Studio, Ollama, or your own Mac through the Arbiter for Mac companion. The developer\'s privacy positioning — no accounts, no servers, no data collection — is exactly the design most privacy-conscious mobile AI users are looking for, though as with any single-developer app, it is worth reviewing the current App Store privacy policy yourself before trusting it with sensitive material. The recommended hardware tier (iPhone 13 Pro or later, or 6GB+ RAM) is realistic for most recent iPhones. Where Arbiter is weaker is breadth: it is iPhone-only, the Arbiter for Mac companion is not confirmed to be a full standalone Mac chat app, and specifics on in-app purchase pricing and exact model variants are not published in detail. Users who want a mature, cross-platform app with a larger curated model library should also look at Loci; users who want maximum model and quantization control on Apple devices should look at Private LLM. For an iPhone-first user who wants simple on-device chat plus the option to reach bigger models on their own hardware, Arbiter fills a real gap.',
+          'Arbiter is worth installing if you use Apple devices and want free, no-account AI chat and document summaries that run locally, with a way to reach bigger models on your own computer through LM Studio, Ollama or Arbiter for Mac. Version 0.3.0 removes an earlier gap: you can now import your own GGUF and MLX models. The limits are clear: no Android or Windows version, a desktop connection meant for your local network, and a Mac server without built-in authentication. Privacy rests on the developer\'s statements, and optional web search does leave the device. If you need Android or Windows, look at Loci; for Apple users who want deep quantization control, Private LLM is the alternative to compare.',
       },
       sources: {
         id: 'sources',
@@ -320,6 +353,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Arbiter official site (askarbiter.ai)](https://www.askarbiter.ai/) — product overview and features.',
           '[Loci on the App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — for comparison, a cross-platform on-device AI app.',
           '[Private LLM official site](https://privatellm.app/en) — for comparison, an Apple-only local-LLM app with a larger model library.',
+          '[Arbiter privacy policy](https://www.askarbiter.ai/privacy/) — data handling and web search.',
+          '[Arbiter documentation](https://www.askarbiter.ai/documentation) — Mac server, local network connection and model catalog.',
+          '[LM Studio: serve on local network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — desktop setup.',
+          '[Ollama FAQ](https://docs.ollama.com/faq) — network binding with OLLAMA_HOST.',
+          '[LM Studio: Locally and LM Link](https://lmstudio.ai/blog/locally-lm-link) — remote access alternative.',
         ],
       },
       relatedReading: {
@@ -340,7 +378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'Arbiter Local AI Chat Review (2026): Private Offline AI for iPhone',
       'description': 'Arbiter review: is this privacy-first offline AI chat app worth it on iPhone? On-device models, document summaries, connecting to LM Studio/Ollama, hardware needs, and pricing.',
       'datePublished': '2026-09-04',
-      'dateModified': '2026-09-04',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -377,19 +415,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-04',
-    dateModified: '2026-09-04',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/arbiter-local-ai-chat-review-hero-de.webp',
     title: 'Arbiter-Local-AI-Chat-Rezension: Private KI offline auf dem iPhone',
     seoTitle: 'Arbiter-AI-Rezension: Private Offline-KI fürs iPhone',
     intro:
-      'Arbiter, entwickelt von Jordan Stone, ist ein auf Privatsphäre ausgerichteter KI-Assistent fürs iPhone, der nach Angaben des Entwicklers auf einem einzigen Grundsatz beruht: Ihre Unterhaltungen verlassen niemals Ihr Gerät. Sie können leichtgewichtige Open-Source-Modelle (Gemma, Llama, DeepSeek, Qwen, Mistral) direkt auf Ihr iPhone herunterladen und dort ausführen, oder sich mit leistungsstärkeren Modellen verbinden, die auf Ihrem eigenen PC oder Mac laufen – über Tools wie LM Studio, Ollama oder die separate Begleit-App „Arbiter for Mac". Es gibt keine Konten, keine Server und keine Datenerfassung – die App ist so konzipiert, dass Unterhaltungen sowie hochgeladene Dokumente zur Zusammenfassung auf dem jeweils genutzten Gerät verbleiben. Die praktische Frage für alle, die On-Device-Chat-Apps vergleichen, lautet, ob Arbiter auf iPhone-Hardware genug Leistungsfähigkeit bietet, um ein echter täglicher Begleiter zu sein, oder ob es sich am besten als private Bedienoberfläche für größere Modelle eignet, die anderswo laufen.',
+      'Arbiter, entwickelt von Jordan Stone, ist ein auf Privatsphäre ausgerichteter KI-Assistent fürs iPhone, der nach Angaben des Entwicklers auf einem einzigen Grundsatz beruht: Ihre Unterhaltungen verlassen niemals Ihr Gerät. Sie können leichtgewichtige Open-Source-Modelle (Gemma, Llama, DeepSeek, Qwen, Mistral) direkt auf Ihr iPhone herunterladen und dort ausführen, oder sich mit leistungsstärkeren Modellen verbinden, die auf Ihrem eigenen PC oder Mac laufen – über Tools wie LM Studio, Ollama oder die separate Begleit-App „Arbiter for Mac". Laut Entwickler gibt es kein Konto und keine Datenerfassung, und die App ist so konzipiert, dass Unterhaltungen sowie hochgeladene Dokumente zur Zusammenfassung auf dem jeweils genutzten Gerät verbleiben. Die praktische Frage für alle, die On-Device-Chat-Apps vergleichen, lautet, ob Arbiter auf iPhone-Hardware genug Leistungsfähigkeit bietet, um ein echter täglicher Begleiter zu sein, oder ob es sich am besten als private Bedienoberfläche für größere Modelle eignet, die anderswo laufen. Für die aktuelle Version 0.3.0 vom 16. November 2026 gelten zwei Ergänzungen: Arbiter läuft auch auf iPad und Mac, und die optionale, standardmäßig ausgeschaltete Websuche sendet die Suchanfrage an einen Server des Entwicklers.',
     metaDescription:
       'Arbiter-Rezension: Lohnt sich diese auf Privatsphäre ausgerichtete Offline-KI-Chat-App fürs iPhone? On-Device-Modelle, Dokumentenzusammenfassungen, Verbindung zu LM Studio/Ollama, Hardware-Anforderungen und Preise.',
     twitterDescription:
-      'Arbiter-Local-AI-Chat-Rezension 2026: Open-Source-Modelle direkt auf dem iPhone ausführen oder mit LM Studio/Ollama/Arbiter for Mac für größere Modelle verbinden. Keine Konten, keine Server, keine Datenerfassung.',
+      'Arbiter im Test-Überblick: offene Modelle auf iPhone, iPad oder Mac ausführen, GGUF und MLX importieren oder mit LM Studio, Ollama oder Arbiter for Mac verbinden. Ohne Konto; Websuche optional.',
     audience:
       'iPhone-Nutzer, die entscheiden möchten, ob Arbiter für private, offline nutzbaren KI-Chat und Dokumentenzusammenfassungen geeignet ist – mit Fokus auf On-Device-Modellunterstützung, Hardware-Anforderungen, Verbindung zu Desktop-Inferenz-Tools und Vergleich mit anderen mobilen Local-AI-Apps.',
     readTime: '7 Min. Lesezeit',
@@ -409,23 +447,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'arbiter privatsphäre ki app',
       'lokale ki auf dem iphone arbiter',
     ],
-    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral'],
+    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral', 'Phi', 'Granite'],
     current_hardware_mentioned: ['iPhone 13 Pro', 'iPhone'],
     leadAnswerBlock:
-      '**Arbiter ist besonders überzeugend, wenn Sie eine iPhone-Chat-App ohne Konto und ohne Server suchen, die Unterhaltungen und hochgeladene Dokumente vollständig auf dem Gerät belässt, mit der Option, bei Bedarf leistungsstärkere Modelle hinzuzuziehen.** Auf einem iPhone 13 Pro oder neuer (oder jedem Gerät mit mindestens 6 GB RAM) führt die App leichtgewichtige Open-Source-Modelle – Gemma, Llama, DeepSeek, Qwen und Mistral – lokal für Chat und Dokumentenzusammenfassungen aus. Reicht die Qualität der On-Device-Modelle nicht aus, kann sich Arbiter mit leistungsstärkeren Modellen verbinden, die auf Ihrem eigenen PC oder Mac laufen – über LM Studio, Ollama oder die separate Begleit-App „Arbiter for Mac" –, sodass Sie eine Antwort von einem größeren Modell erhalten, ohne dass Daten an einen Drittanbieter-Server gesendet werden. Die App ist kostenlos mit optionalen In-App-Käufen. Wer die größtmögliche Modellbibliothek, tiefgreifende Kontrolle über Quantisierung oder eine ausgereifte plattformübergreifende Verfügbarkeit (Android, Windows) sucht, sollte Arbiter mit etablierteren Local-LLM-Apps vergleichen.',
+      '**Arbiter überzeugt vor allem, wenn Sie eine kostenlose Chat-App ohne Konto suchen, die Unterhaltungen und Dokumente auf Ihren eigenen Geräten belässt und bei Bedarf größere Modelle auf Ihrem Computer nutzt.** Die App läuft auf iPhone, iPad und Mac; für flüssigen Betrieb auf dem iPhone empfiehlt der Entwickler ein iPhone 13 Pro oder neuer bzw. mindestens 6 GB RAM. Laut Entwickler umfasst der Katalog 44 Modelle, darunter Gemma, Llama, DeepSeek, Qwen, Mistral, Phi und Granite; Version 0.3.0 ergänzt die Suche auf Hugging Face sowie den Import von GGUF und MLX. Im lokalen Netzwerk verbindet sie sich außerdem mit LM Studio, Ollama oder Arbiter for Mac. Die In-App-Käufe sind freiwillige Trinkgelder. Wer Android oder Windows braucht, sollte eine andere App wählen.',
     quickAnswerTop: {
       de: {
         question: 'Sollte ich Arbiter für private, offline nutzbare KI auf dem iPhone verwenden?',
         answer:
-          'Nutzen Sie Arbiter, wenn Sie eine kostenlose iPhone-App ohne Konto für On-Device-KI-Chat und Dokumentenzusammenfassungen suchen, mit der Option, sich zusätzlich mit größeren Modellen auf Ihrem eigenen PC oder Mac zu verbinden. Verzichten Sie darauf, wenn Sie Android- oder Windows-Unterstützung, eine sehr große kuratierte Modellbibliothek oder eine Reasoning-Qualität auf Spitzenniveau benötigen, die derzeit nur Cloud-KI bietet.',
+          'Nutzen Sie Arbiter, wenn Sie eine kostenlose App ohne Konto für lokale KI-Chats und Dokumentenzusammenfassungen auf iPhone, iPad oder Mac suchen, mit der Option auf größere Modelle auf Ihrem Computer. Verzichten Sie darauf, wenn Sie Android oder Windows, den Zugriff auf Ihren Heimrechner von unterwegs oder die Reasoning-Qualität der größten Cloud-Modelle brauchen.',
         bullets: [
-          'Kostenlos mit optionalen In-App-Käufen; kein Abonnement für die Kernfunktionen erforderlich.',
-          'Keine Konten, keine Server – Unterhaltungen und hochgeladene Dokumente verbleiben laut Angaben des Entwicklers auf dem Gerät.',
-          'Führt Gemma, Llama, DeepSeek, Qwen und Mistral lokal auf dem iPhone aus; kann sich für größere Modelle mit LM Studio, Ollama oder Arbiter for Mac verbinden.',
-          'Empfohlene Hardware: iPhone 13 Pro oder neuer, oder jedes Gerät mit mindestens 6 GB RAM, für einen flüssigen Betrieb.',
-          'Nur für iOS/iPhone; die Begleit-App „Arbiter for Mac" dient der Verbindung zu größeren Modellen und ist keine bestätigte vollwertige eigenständige Mac-Chat-App.',
+          'Kostenlos, ohne Abonnement. Die In-App-Käufe sind freiwillige Trinkgelder von 1,99 bis 19,99 US-Dollar (US-App-Store).',
+          'Kein Konto. Laut Entwickler bleiben Chats und Dokumente auf Ihren Geräten; die optionale Websuche sendet die Anfrage an den Suchserver des Entwicklers.',
+          'Laut Entwickler 44 Modelle im Katalog, dazu Hugging-Face-Suche und GGUF-/MLX-Import; Verbindung zu LM Studio, Ollama oder Arbiter for Mac.',
+          'Empfohlene iPhone-Hardware: iPhone 13 Pro oder neuer bzw. mindestens 6 GB RAM; der App Store verlangt iOS 18.4 oder neuer.',
+          'Läuft auf iPhone, iPad und Mac. Keine Android- oder Windows-Version.',
         ],
-        updatedDate: '2026-09-04',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -449,28 +487,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR',
         isTldr: true,
         items: [
-          'Arbiter ist eine kostenlose iPhone-App für On-Device-KI-Chat, entwickelt von Jordan Stone, positioniert als privatsphärefreundlich: keine Konten, keine Server, keine Datenerfassung.',
-          'Die App unterstützt leichtgewichtige Open-Source-Modelle lokal – Gemma, Llama, DeepSeek, Qwen und Mistral.',
+          'Arbiter ist eine kostenlose iPhone-App für On-Device-KI-Chat, entwickelt von Jordan Stone, positioniert als privatsphärefreundlich: keine Konten, keine Server, keine Datenerfassung. Das ist die Angabe des Entwicklers; die optionale Websuche bildet die Ausnahme.',
+          'Die App führt offene Modelle lokal aus, etwa Gemma, Llama, DeepSeek, Qwen und Mistral; seit Version 0.3.0 lassen sich eigene GGUF-Dateien und MLX-Ordner importieren.',
           'Sie können sich außerdem mit leistungsstärkeren Modellen auf Ihrem eigenen PC oder Mac verbinden – über LM Studio, Ollama oder die separate Begleit-App „Arbiter for Mac" – statt über eine Cloud-API eines Drittanbieters.',
           'Sie können Dokumente hochladen, um Zusammenfassungen und zentrale Erkenntnisse zu erhalten, die auf dem Gerät verarbeitet werden.',
           'Empfohlene Hardware: iPhone 13 Pro oder neuer, oder jedes Gerät mit mindestens 6 GB RAM, für einen flüssigen Betrieb.',
-          'Preise: kostenlos mit optionalen In-App-Käufen. Kategorie: Produktivität.',
-          'Nur für iOS/iPhone bei der Kern-App; Arbiter for Mac wird als Möglichkeit zur Verbindung mit größeren Modellen beschrieben, nicht als bestätigte vollwertige eigenständige Mac-Chat-App.',
+          'Preis: kostenlos, ohne Abonnement; In-App-Käufe sind freiwillige Trinkgelder. Kategorie: Produktivität.',
+          'Plattformen: iPhone, iPad und Mac. Keine Android- oder Windows-Version.',
         ],
       },
       whatIsArbiter: {
         id: 'what-is-arbiter',
         title: 'Was Arbiter ist',
         content: [
-          'Arbiter ist ein auf Privatsphäre ausgerichteter Offline-KI-Assistent fürs iPhone, entwickelt von Jordan Stone und im App Store als „Arbiter - Local AI Chat" (id6747954532) gelistet, mit einer Anbieter-Website unter [askarbiter.ai](https://www.askarbiter.ai/). Die App steht kostenlos zum Download bereit, mit optionalen In-App-Käufen, und ist in der Kategorie Produktivität gelistet.',
-          'Die zentrale Design-Entscheidung besteht darin, dass Arbiter kein Konto voraussetzt und nicht auf eigene Server zurückgreift, um Ihre Unterhaltungen zu verarbeiten: Die App führt entweder ein Modell direkt auf Ihrem iPhone aus, oder sie verbindet sich mit einem Modell, das auf Hardware läuft, die Sie selbst kontrollieren (Ihrem eigenen PC oder Mac). Die vom Entwickler angegebene Position lautet, dass Unterhaltungen niemals das Gerät verlassen – weder Ihr Telefon noch den Desktop-Rechner, mit dem Sie sich verbinden.',
-          'Die Modellunterstützung konzentriert sich auf leichtgewichtige Open-Source-Familien: Gemma, Llama, DeepSeek, Qwen und Mistral. Dies sind dieselben Modellfamilien, die in den meisten Local-LLM-Apps und -Tools zum Einsatz kommen, was bedeutet, dass die praktische Qualitätsobergrenze davon abhängt, wie groß ein Modell ist, das Ihr iPhone (oder der verbundene Desktop-Rechner) ausführen kann – nicht von einem proprietären, ausschließlich für Arbiter bestimmten Modell.',
+          'Arbiter ist ein auf Privatsphäre ausgerichteter Offline-KI-Assistent, entwickelt von Jordan Stone und im App Store als „Arbiter - Local AI Chat“ gelistet; die Anbieter-Website ist [askarbiter.ai](https://www.askarbiter.ai/). Die App ist kostenlos, steht in der Kategorie Produktivität und liegt aktuell in Version 0.3.0 vom 16. November 2026 vor. Sie läuft auf iPhone, iPad und Mac.',
+          'Die zentrale Design-Entscheidung besteht darin, dass Arbiter kein Konto voraussetzt und nicht auf eigene Server zurückgreift, um Ihre Unterhaltungen zu verarbeiten: Die App führt entweder ein Modell direkt auf Ihrem iPhone aus, oder sie verbindet sich mit einem Modell, das auf Hardware läuft, die Sie selbst kontrollieren (Ihrem eigenen PC oder Mac). Die vom Entwickler angegebene Position lautet, dass Unterhaltungen niemals das Gerät verlassen – weder Ihr Telefon noch den Desktop-Rechner, mit dem Sie sich verbinden. Ausnahme ist die optionale Websuche: Ist sie eingeschaltet, geht die Anfrage an search.askarbiter.ai, das der Entwickler selbst betreibt.',
+          'Die Modellunterstützung konzentriert sich auf leichtgewichtige Open-Source-Familien: Gemma, Llama, DeepSeek, Qwen und Mistral. Dies sind dieselben Modellfamilien, die in den meisten Local-LLM-Apps und -Tools zum Einsatz kommen, was bedeutet, dass die praktische Qualitätsobergrenze davon abhängt, wie groß ein Modell ist, das Ihr iPhone (oder der verbundene Desktop-Rechner) ausführen kann – nicht von einem proprietären, ausschließlich für Arbiter bestimmten Modell. Der Entwickler führt 44 Modelle auf, 24 im GGUF- und 20 im MLX-Format, darunter Vision- und Reasoning-Modelle.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
             text:
-              'Arbiter ist eine kostenlose iPhone-App, die Open-Source-Sprachmodelle auf dem Gerät ausführt oder sich mit leistungsstärkeren Modellen auf Ihrem eigenen PC oder Mac verbindet, ohne Konten oder Server.',
+              'Arbiter ist eine kostenlose iPhone-App, die Open-Source-Sprachmodelle auf dem Gerät ausführt oder sich mit leistungsstärkeren Modellen auf Ihrem eigenen PC oder Mac verbindet, ohne Konto. Die optionale Websuche nutzt einen Server des Entwicklers.',
           },
           {
             type: 'plain-terms',
@@ -486,11 +524,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Arbiter bietet zwei Wege zum KI-Chat, die beide darauf ausgelegt sind, Daten von Servern Dritter fernzuhalten:',
         ],
         items: [
-          '**On-Device-Modelle** — Laden Sie ein leichtgewichtiges Open-Source-Modell (Gemma, Llama, DeepSeek, Qwen oder Mistral) direkt in die App und führen Sie die Inferenz auf Ihrem iPhone aus. Sobald ein Modell heruntergeladen ist, ist keine Internetverbindung mehr nötig, und kein Server eines Drittanbieters sieht Ihre Unterhaltung.',
+          '**On-Device-Modelle** — Laden Sie ein leichtgewichtiges Open-Source-Modell (Gemma, Llama, DeepSeek, Qwen oder Mistral) direkt in die App und führen Sie die Inferenz auf Ihrem iPhone aus. Sobald ein Modell heruntergeladen ist, ist keine Internetverbindung mehr nötig, und kein Server eines Drittanbieters sieht Ihre Unterhaltung. Das gilt bei ausgeschalteter Websuche.',
           '**Verbindung zu einem leistungsstärkeren Desktop-Modell** — Reicht die Qualität eines On-Device-Modells für eine Aufgabe nicht aus, kann sich Arbiter über Tools wie LM Studio oder Ollama, oder über die separate Begleit-App „Arbiter for Mac", mit Modellen verbinden, die auf Ihrem eigenen PC oder Mac laufen. Die Inferenz findet auf dem von Ihnen kontrollierten Desktop-Rechner statt; das Telefon dient als Bedienoberfläche. So entfällt der Kompromiss, entweder auf das beschränkt zu sein, was ein Telefon leisten kann, oder Ihre Prompts an eine Cloud-API zu senden.',
           '**Dokumentenzusammenfassungen** — Sie können Dokumente auf Ihrem Gerät hochladen und sich von Arbiter Zusammenfassungen sowie zentrale Erkenntnisse erstellen lassen, ohne die Datei zuvor an einen Cloud-Dienst zu übermitteln.',
+          '**Desktop-Verbindung einrichten** — Telefon und Computer müssen im selben Netzwerk sein. In LM Studio aktivieren Sie in den Servereinstellungen „Serve on Local Network“. Ollama lauscht standardmäßig nur auf dem Computer selbst; setzen Sie daher die Variable OLLAMA_HOST auf 0.0.0.0. Danach tragen Sie Host und Port des Computers in Arbiter ein. Wer einen dieser Server für das Netzwerk öffnet, macht ihn für andere Geräte darin erreichbar; tun Sie das nur in einem vertrauenswürdigen Netzwerk und aktivieren Sie, wo möglich, die Authentifizierung.',
+          '**Arbiter for Mac als Server** — Installieren Sie ein MLX-Modell auf dem Mac, öffnen Sie Serve Model und starten Sie den Server (Standardport 8080). Laut Dokumentation des Entwicklers hat der Server keine eingebaute Authentifizierung; nutzen Sie ihn nur in einem vertrauenswürdigen Netzwerk.',
         ],
-        note: 'Die genaue minimale iOS-Version, modellspezifische Downloadgrößen und die vollständige Liste unterstützter Open-Source-Modellvarianten werden vom Entwickler nicht im Detail veröffentlicht. Prüfen Sie die aktuellen Angaben im App-Store-Eintrag oder auf [askarbiter.ai](https://www.askarbiter.ai/), bevor Sie sich für ein bestimmtes Gerät auf ein bestimmtes Modell verlassen. Zuletzt gegen den App-Store-Eintrag geprüft am 2026-09-04.',
+        note: 'Der App-Store-Eintrag verlangt iOS 18.4 oder neuer auf dem iPhone und macOS 15 oder neuer auf dem Mac. Die Downloadgröße hängt vom Modell ab; prüfen Sie sie vor dem Laden in der App.',
       },
       features: {
         id: 'features',
@@ -500,7 +540,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Desktop-Verbindung für größere Modelle.** Verbinden Sie sich mit LM Studio oder Ollama auf Ihrem eigenen PC oder Mac, oder mit der Begleit-App „Arbiter for Mac", um leistungsfähigere Modelle zu erreichen, als ein iPhone allein ausführen kann – während die Inferenz auf Hardware bleibt, die Sie kontrollieren.',
           '**Dokumentenzusammenfassungen.** Laden Sie ein Dokument auf Ihrem Gerät hoch und erhalten Sie eine Zusammenfassung sowie zentrale Erkenntnisse zurück, verarbeitet auf dem Gerät statt über einen Cloud-Upload.',
           '**Keine Konten.** Es gibt keine Registrierung, keinen Login und kein Kontosystem – Sie öffnen die App und können sofort loslegen.',
-          '**Keine Datenerfassung, laut Angaben des Entwicklers.** Der Entwickler gibt an, dass Unterhaltungen niemals das Gerät verlassen und dass Arbiter keine eigenen Server betreibt, um Ihre Chats zu verarbeiten oder zu speichern.',
+          '**Keine Datenerfassung, laut Angaben des Entwicklers.** Der Entwickler gibt an, dass Unterhaltungen niemals das Gerät verlassen und dass Arbiter keine eigenen Server betreibt, um Ihre Chats zu verarbeiten oder zu speichern. Laut Datenschutzerklärung sendet die App keine Nutzungsanalysen an den Entwickler.',
+          '**Eigene Modelle.** Hugging Face in der App durchsuchen oder unterstützte GGUF-Dateien und MLX-Ordner vom Gerät importieren.',
+          '**Bilder.** Vision-Modelle zu Fotos befragen und mit Stable Diffusion Bilder auf dem Gerät erzeugen.',
+          '**Mehr Dateiformate.** PDF, DOCX, RTF, HTML, Markdown, CSV, JSON, Code- und Textdateien lassen sich anhängen.',
+          '**Werkzeuge und Extras.** MCP-Server verbinden, Websuche je Nachricht einschalten, das Apple Foundation Model auf unterstützten Geräten nutzen, per Siri-Kurzbefehl fragen und Modelle auf eigener Hardware benchmarken.',
         ],
       },
       hardwareAndPricing: {
@@ -512,17 +556,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Punkt': 'Empfohlene Mindest-Hardware',
             'Was Arbiter angibt': 'iPhone 13 Pro oder neuer, oder jedes Gerät mit mindestens 6 GB RAM, für einen flüssigen Betrieb.',
-            'Was das in der Praxis bedeutet': 'Ältere oder RAM-schwächere iPhones können die App unter Umständen weiterhin ausführen, allerdings können On-Device-Modellantworten langsamer ausfallen oder Sie sind auf kleinere Modelle beschränkt. Ist Ihr iPhone älter als das 13 Pro und hat weniger als 6 GB RAM, empfiehlt sich eher der Weg über die Desktop-Verbindung statt der On-Device-Inferenz.',
+            'Was das in der Praxis bedeutet': 'Auf älteren iPhones oder Geräten mit wenig RAM kann es laut App-Store-Eintrag zu Speicherproblemen oder Abstürzen kommen. Dann helfen kleinere Modelle oder die Desktop-Verbindung.',
           },
           {
             'Punkt': 'Plattform',
-            'Was Arbiter angibt': 'iOS / iPhone. Eine Begleit-App, „Arbiter for Mac", ist verfügbar, um sich mit größeren Modellen zu verbinden.',
-            'Was das in der Praxis bedeutet': 'Es gibt keine Android- oder Windows-Version. Arbiter for Mac wird ausdrücklich als Möglichkeit beschrieben, von Ihrem Telefon aus leistungsfähigere Modelle zu erreichen – behandeln Sie es eher als Verbindungspunkt denn als bestätigten vollwertigen eigenständigen Mac-Chat-Client, bis der Entwickler es entsprechend dokumentiert.',
+            'Was Arbiter angibt': 'iPhone und iPad (iOS 18.4 oder neuer) sowie Mac (macOS 15 oder neuer), laut App-Store-Eintrag.',
+            'Was das in der Praxis bedeutet': 'Keine Android- oder Windows-Version. Auf dem Mac führt Arbiter Modelle selbst aus und kann sie im lokalen Netzwerk an Ihr iPhone ausliefern.',
           },
           {
             'Punkt': 'Preise',
-            'Was Arbiter angibt': 'Kostenlos, mit optionalen In-App-Käufen. Kategorie: Produktivität.',
-            'Was das in der Praxis bedeutet': 'Sie können die App installieren und nutzen, ohne zu bezahlen. Konkrete In-App-Kaufstufen, Preise und deren Inhalte sind im Ausgangsmaterial für diese Rezension nicht veröffentlicht – prüfen Sie den aktuellen App-Store-Eintrag für tagesaktuelle Preise, bevor Sie annehmen, dass eine bestimmte Funktion kostenlos oder kostenpflichtig ist.',
+            'Was Arbiter angibt': 'Kostenlos. In-App-Käufe sind freiwillige Trinkgelder von 1,99, 4,99, 9,99 und 19,99 US-Dollar (US-App-Store). Kategorie: Produktivität.',
+            'Was das in der Praxis bedeutet': 'Die App ist ohne Zahlung nutzbar, ein Abonnement gibt es nicht. Die Preise unterscheiden sich je nach Länder-Store.',
           },
           {
             'Punkt': 'Speicherplatz für On-Device-Modelle',
@@ -539,8 +583,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Vorteil': 'Privatsphäre by Design',
-            'Was das in der Praxis bedeutet': 'Keine Konten, keine von Arbiter betriebenen Server, die Ihre Chats verarbeiten – laut der vom Entwickler angegebenen Konzeption bleiben Unterhaltungen auf Ihrem Gerät oder dem verbundenen Desktop-Rechner.',
-            'Einschränkung / Vorbehalt': 'Diese Rezension stützt sich auf die Angaben des Entwicklers und nicht auf eine unabhängige Prüfung durch Dritte; sehen Sie sich die aktuelle Datenschutzerklärung im App Store an, bevor Sie sensible Informationen verarbeiten.',
+            'Was das in der Praxis bedeutet': 'Kein Konto und keine Nutzungsanalysen; Chats und Dateien bleiben laut Entwickler auf Ihrem Gerät oder gehen an den verbundenen Desktop.',
+            'Einschränkung / Vorbehalt': 'Diese Rezension stützt sich auf Angaben des Entwicklers, nicht auf eine unabhängige Prüfung. Die optionale Websuche sendet Ihre Anfrage an den Server des Entwicklers; lassen Sie sie bei sensiblen Themen aus.',
           },
           {
             'Vorteil': 'Funktioniert vollständig offline, sobald ein Modell heruntergeladen ist',
@@ -549,7 +593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Vorteil': 'Keine laufenden Kosten erforderlich',
-            'Was das in der Praxis bedeutet': 'Kostenloser Download, optionale In-App-Käufe – Sie werden nicht zu einem Abonnement gezwungen, um die Kern-App zu nutzen.',
+            'Was das in der Praxis bedeutet': 'Kostenloser Download ohne Abonnement; die In-App-Käufe sind freiwillige Trinkgelder.',
             'Einschränkung / Vorbehalt': 'On-Device-Inferenz beansprucht Akku und Rechenleistung Ihres iPhones; größere Modelle können auf älteren oder RAM-schwächeren Geräten langsamer laufen.',
           },
           {
@@ -560,12 +604,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Vorteil': 'Dokumentenzusammenfassungen auf dem Gerät',
             'Was das in der Praxis bedeutet': 'Erhalten Sie Zusammenfassungen und zentrale Erkenntnisse aus Dateien, ohne diese an einen Cloud-Dienst hochzuladen.',
-            'Einschränkung / Vorbehalt': 'Die Qualität der Zusammenfassung hängt von der gewählten Größe des On-Device-Modells ab; unterstützte Dateiformate und die maximale Dokumentlänge werden vom Entwickler in öffentlichen Materialien nicht näher spezifiziert.',
+            'Einschränkung / Vorbehalt': 'Die Qualität der Zusammenfassung hängt vom gewählten Modell und davon ab, wie viel Text in sein Kontextfenster passt.',
           },
           {
-            'Vorteil': 'Einfache, kuratierte Modellliste',
-            'Was das in der Praxis bedeutet': 'Gemma, Llama, DeepSeek, Qwen und Mistral decken eine Bandbreite an Open-Source-Modellfamilien ab, ohne dass Sie selbst auf Hugging Face suchen müssen.',
-            'Einschränkung / Vorbehalt': 'Die genaue Liste der spezifischen Modellgrößen/-varianten sowie ob ein benutzerdefinierter GGUF-Import unterstützt wird, ist im Ausgangsmaterial für diese Rezension nicht angegeben – prüfen Sie den aktuellen App-Store-Eintrag für die tagesaktuelle Modellliste.',
+            'Vorteil': 'Große Modellauswahl',
+            'Was das in der Praxis bedeutet': 'Laut Entwickler ein Katalog mit 44 Modellen, dazu Hugging-Face-Suche und GGUF-/MLX-Import.',
+            'Einschränkung / Vorbehalt': 'Nicht jedes Modell passt in den Arbeitsspeicher eines Telefons; sehr große Dateien laden möglicherweise nicht.',
           },
         ],
       },
@@ -577,17 +621,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': 'Arbiter',
-            'Am besten für': 'iPhone-Nutzer, die On-Device-Chat plus die Option auf größere Modelle über den eigenen PC/Mac möchten',
+            'Am besten für': 'Apple-Nutzer, die lokalen Chat plus die Option auf größere Modelle über den eigenen PC oder Mac möchten',
             'Setup-Aufwand': 'Minimal für On-Device-Chat; mehr Aufwand für die Verbindung zu LM Studio/Ollama/Arbiter for Mac',
-            'Plattformfokus': 'Nur iOS/iPhone, mit Mac-Begleit-App zur Verbindung mit größeren Modellen',
-            'Wichtigste Einschränkung': 'Keine Android- oder Windows-App; In-App-Kaufstufen nicht öffentlich detailliert',
+            'Plattformfokus': 'iPhone, iPad und Mac',
+            'Wichtigste Einschränkung': 'Keine Android- oder Windows-App; die Computerverbindung läuft über das lokale Netzwerk',
           },
           {
             'App': '[Loci](/de/power-local-llm/loci-ai-review-offline-local-ai)',
             'Am besten für': 'Reibungsarmer, plattformübergreifender privater Chat',
             'Setup-Aufwand': 'Minimal (herunterladen, chatten)',
             'Plattformfokus': 'iPhone/iPad/Android/Mac/Windows (5 Plattformen)',
-            'Wichtigste Einschränkung': 'Kuratierte Bibliothek mit ~10 Modellen; kein GGUF-Import möglich',
+            'Wichtigste Einschränkung': 'Kuratierte Bibliothek mit ~10 Modellen; GGUF-Import nicht dokumentiert',
           },
           {
             'App': 'Private LLM',
@@ -600,8 +644,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'App': 'PocketPal AI',
             'Am besten für': 'Nutzer, die vollen GGUF-Import und Modellkontrolle möchten',
             'Setup-Aufwand': 'Mittel (kostenlos, erfordert aber das Beschaffen von Modelldateien)',
-            'Plattformfokus': 'iPhone/iPad, teilweise Android-Unterstützung',
+            'Plattformfokus': 'iPhone, iPad und Android',
             'Wichtigste Einschränkung': 'Erfordert Vertrautheit mit GGUF-Dateien und manueller Modellauswahl',
+          },
+          {
+            'App': '[Locally AI](/de/power-local-llm/locally-ai-review)',
+            'Am besten für': 'LM-Studio-Nutzer, die ihren Computer von überall erreichen wollen',
+            'Setup-Aufwand': 'Niedrig (kostenlose App, dazu LM Link in LM Studio einrichten)',
+            'Plattformfokus': 'iPhone, iPad und Mac',
+            'Wichtigste Einschränkung': 'Fernzugriff ist auf LM Studio ausgelegt; keine Android- oder Windows-App',
           },
         ],
       },
@@ -620,10 +671,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Für wen sich Arbiter nicht eignet',
         items: [
-          '**Android- oder Windows-Nutzer.** Arbiter ist nur für iOS/iPhone verfügbar; es gibt im Ausgangsmaterial für diese Rezension keine native Android- oder Windows-App.',
+          '**Android- oder Windows-Nutzer.** Arbiter läuft nur auf Apple-Geräten.',
           '**Wer rein On-Device Reasoning auf Cloud-Spitzenniveau erwartet.** On-Device-Modelle der Familien Gemma, Llama, DeepSeek, Qwen und Mistral stoßen auf einem iPhone an dieselbe durch die Parameteranzahl bedingte Obergrenze wie in jeder anderen telefonbasierten Local-AI-App; für die größten Modelle müssen Sie sich weiterhin mit einem Desktop-Rechner verbinden oder einen Cloud-Dienst nutzen.',
           '**Nutzer mit einem älteren iPhone unterhalb der empfohlenen Hardware-Stufe.** Geräte, die älter sind als das iPhone 13 Pro oder weniger als 6 GB RAM haben, könnten eine langsamere On-Device-Leistung erleben.',
-          '**Wer schon heute eine ausgereifte, vollständig dokumentierte eigenständige Mac-Chat-App möchte.** „Arbiter for Mac" wird als Möglichkeit beschrieben, sich vom Telefon aus mit größeren Modellen zu verbinden; es ist im Ausgangsmaterial nicht bestätigt, dass es sich um eine vollwertige eigenständige Mac-Chat-Anwendung handelt.',
+          '**Wer den Heimrechner von überall erreichen will.** Die Desktop-Verbindung von Arbiter ist für das lokale Netzwerk beschrieben. Die [Locally-App mit LM Link](https://lmstudio.ai/blog/locally-lm-link) von LM Studio ist für den Fernzugriff gebaut.',
           '**Nutzer, die hochsensible Informationen verarbeiten und eine unabhängig geprüfte Datenschutzzusage benötigen.** Die Positionierung von Arbiter ohne Konten, ohne Server und ohne Datenerfassung beruht auf der vom Entwickler angegebenen Konzeption; prüfen Sie die aktuelle Datenschutzerklärung im App-Store-Eintrag, bevor Sie sich für vertrauliche Arbeit darauf verlassen.',
         ],
       },
@@ -637,7 +688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist Arbiter wirklich privat?',
-            a: 'Die vom Entwickler angegebene Konzeption sieht keine Konten, keine Server und keine Datenerfassung vor – Unterhaltungen sind so ausgelegt, dass sie das genutzte Gerät niemals verlassen, egal ob es sich um Ihr iPhone oder einen verbundenen Desktop-Rechner handelt. Wie bei jeder Datenschutzzusage sollten Sie die aktuelle Datenschutzerklärung im App-Store-Eintrag prüfen, bevor Sie sensible Informationen verarbeiten, da diese Rezension auf den öffentlichen Angaben des Entwicklers beruht und nicht auf einer unabhängigen Prüfung.',
+            a: 'Laut Entwickler gibt es keine Konten und keine Datenerfassung, und Unterhaltungen bleiben auf Ihrem Gerät oder dem verbundenen Desktop. Die optionale Websuche bildet eine Ausnahme von der lokalen Verarbeitung: Die Anfrage geht an den Suchserver des Entwicklers. Diese Rezension stützt sich auf Angaben des Entwicklers, nicht auf eine unabhängige Prüfung.',
           },
           {
             q: 'Funktioniert Arbiter ohne Internetverbindung?',
@@ -645,39 +696,51 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welches iPhone benötige ich für einen flüssigen Betrieb von Arbiter?',
-            a: 'Der Entwickler empfiehlt ein iPhone 13 Pro oder neuer, oder jedes Gerät mit mindestens 6 GB RAM, für einen flüssigen Betrieb. Ältere oder RAM-schwächere iPhones können die App weiterhin ausführen, könnten aber langsamere On-Device-Antworten zeigen, besonders bei größeren Modellen.',
+            a: 'Der Entwickler empfiehlt ein iPhone 13 Pro oder neuer bzw. ein Gerät mit mindestens 6 GB RAM. Der App-Store-Eintrag verlangt iOS 18.4 oder neuer und warnt, dass es auf älteren Geräten zu Speicherproblemen oder Abstürzen kommen kann.',
           },
           {
             q: 'Welche KI-Modelle unterstützt Arbiter?',
-            a: 'Arbiter unterstützt leichtgewichtige Open-Source-Modelle: Gemma, Llama, DeepSeek, Qwen und Mistral. Diese laufen lokal auf dem Gerät. Für leistungsstärkere Modelle kann sich Arbiter mit LM Studio oder Ollama auf Ihrem eigenen PC oder Mac verbinden, oder mit der Begleit-App Arbiter for Mac.',
+            a: 'Der Entwickler führt 44 Modelle auf, darunter Gemma, Llama, DeepSeek, Qwen, Mistral, Phi und Granite. Version 0.3.0 ergänzt die Suche auf Hugging Face und den Import eigener GGUF-Dateien und MLX-Ordner. Auf unterstützten Geräten steht auch das Apple Foundation Model bereit.',
           },
           {
             q: 'Wie funktioniert die Verbindung zu LM Studio oder Ollama?',
-            a: 'Statt ein Modell direkt auf Ihrem iPhone auszuführen, kann sich Arbiter mit einem bereits laufenden Modell auf Ihrem eigenen PC oder Mac verbinden – über LM Studio, Ollama oder die Begleit-App Arbiter for Mac. Die Inferenz findet auf dem von Ihnen kontrollierten Desktop-Rechner statt, und die Telefon-Oberfläche von Arbiter sendet und empfängt Nachrichten damit – so erhalten Sie Zugriff auf größere, leistungsfähigere Modelle, als Ihr iPhone allein ausführen kann, ohne eine Cloud-API eines Drittanbieters dazwischen.',
+            a: 'Starten Sie LM Studio oder Ollama auf Ihrem Computer, erlauben Sie den Zugriff aus dem lokalen Netzwerk (in LM Studio die Option „Serve on Local Network“, bei Ollama die Variable OLLAMA_HOST) und tragen Sie Host und Port in Arbiter ein. Das Modell läuft auf dem Computer, das Telefon ist der Chatbildschirm. Beide Geräte müssen im selben Netzwerk sein.',
           },
           {
             q: 'Kostet Arbiter Geld?',
-            a: 'Arbiter steht kostenlos zum Download bereit, mit optionalen In-App-Käufen. Die App ist im App Store in der Kategorie Produktivität gelistet. Konkrete In-App-Kaufstufen und Preise sind im Ausgangsmaterial für diese Rezension nicht detailliert angegeben – prüfen Sie den aktuellen App-Store-Eintrag für tagesaktuelle Preise.',
+            a: 'Der Download ist kostenlos, ein Abonnement gibt es nicht. Die In-App-Käufe sind freiwillige Trinkgelder: 1,99, 4,99, 9,99 und 19,99 US-Dollar im US-App-Store.',
           },
           {
             q: 'Kann Arbiter Dokumente zusammenfassen?',
-            a: 'Ja. Sie können Dokumente auf Ihrem Gerät hochladen, und Arbiter erstellt Zusammenfassungen und zieht zentrale Erkenntnisse heraus, verarbeitet auf dem Gerät statt über einen Cloud-Upload.',
+            a: 'Ja. Sie können PDF-, DOCX-, RTF-, HTML-, Markdown-, CSV-, JSON-, Code- und Textdateien anhängen und eine Zusammenfassung oder Kernpunkte anfordern. Verarbeitet werden sie von dem Modell, mit dem Sie chatten, auf dem Gerät oder auf dem verbundenen Desktop.',
           },
           {
             q: 'Gibt es eine Android- oder Windows-Version von Arbiter?',
-            a: 'Nein. Arbiter ist für iOS/iPhone verfügbar. Es gibt eine separate Begleit-App „Arbiter for Mac" zur Verbindung mit leistungsstärkeren Modellen, aber im Ausgangsmaterial für diese Rezension keinen Android- oder Windows-Client.',
+            a: 'Nein. Arbiter läuft auf iPhone, iPad und Mac. Der Entwickler bietet keine Android- oder Windows-Version an.',
           },
           {
             q: 'Wie schneidet Arbiter im Vergleich zu Loci oder Private LLM ab?',
-            a: 'Loci funktioniert plattformübergreifend auf fünf Plattformen (iPhone, iPad, Android, Mac, Windows) mit einer kuratierten Modellbibliothek und minimalem Einrichtungsaufwand. Private LLM ist nur für Apple-Geräte, mit einer größeren Modellbibliothek (140+ Modelle) und mehr Kontrolle über die Quantisierung, verkauft als Einmalkauf. Arbiter ist auf das iPhone fokussiert, mit einer kleineren, einfacheren Modellliste (Gemma, Llama, DeepSeek, Qwen, Mistral), bietet aber zusätzlich die Option, sich direkt mit LM Studio, Ollama oder dem eigenen Mac für größere Modelle zu verbinden – eine Kombination, die nicht alle Wettbewerber in dieser Form anbieten.',
+            a: 'Loci deckt iPhone, iPad, Android, Mac und Windows mit einer kuratierten Modellbibliothek ab. Private LLM ist nur für Apple, nennt 140+ Modelle und ist ein Einmalkauf. Arbiter ist nur für Apple, kostenlos, importiert GGUF- und MLX-Dateien und verbindet sich im Netzwerk mit LM Studio, Ollama oder Arbiter for Mac.',
           },
           {
             q: 'Muss ich bei der Verwendung von Arbiter die DSGVO beachten?',
-            a: 'Arbiter ist laut Angaben des Entwicklers so konzipiert, dass Unterhaltungen und hochgeladene Dokumente auf Ihrem Gerät verbleiben und nicht an Server des Anbieters übertragen werden. Das kann bei der datenschutzrechtlichen Bewertung relevant sein, da bestimmte Fragen der Datenübermittlung an Dritte durch eine rein lokale Verarbeitung entfallen. Dieser Überblick ersetzt jedoch keine rechtliche Prüfung: Ob und wie Vorgaben wie Art. 28 DSGVO oder Sicherheitsstandards nach den BSI-Grundschutz-Katalogen im Einzelfall greifen, hängt von Ihrem konkreten Einsatzzweck ab, und Arbiter macht keine eigene Zusage zur DSGVO-Konformität. Prüfen Sie die aktuelle Datenschutzerklärung im App Store und ziehen Sie bei geschäftlicher Nutzung im Zweifel rechtlichen Rat hinzu.',
+            a: 'Ja, die DSGVO bleibt relevant. Die lokale Verarbeitung vermeidet laut Entwickler Übertragungen der Chats an den Anbieter, macht eine Nutzung aber nicht automatisch rechtskonform; Websuche und Modelldownloads nutzen das Netz. Prüfen Sie die Datenschutzerklärung und holen Sie bei geschäftlicher Nutzung rechtlichen Rat ein.',
           },
           {
             q: 'Ist Arbiter für den deutschen Mittelstand geeignet?',
-            a: 'Für kleine und mittlere Unternehmen im deutschen Mittelstand kann die von Arbiter beschriebene Architektur ohne Konten und ohne herstellerseitige Server für einfache interne Anwendungsfälle interessant sein, etwa Chat oder Zusammenfassungen auf iPhones, bei denen Daten das Gerät nicht verlassen sollen. Für den professionellen Einsatz sollten IT-Verantwortliche vor der produktiven Nutzung dennoch eigenständig die aktuelle Datenschutzerklärung, mögliche Anforderungen an IT-Sicherheitsstandards wie die BSI-Grundschutz-Kataloge sowie interne Richtlinien prüfen, da diese Rezension ausschließlich auf öffentlich zugänglichen Herstellerangaben beruht und keine eigene Sicherheitsprüfung ersetzt.',
+            a: 'Für einfache interne Aufgaben, bei denen Daten auf Firmengeräten bleiben sollen, kann die App interessant sein. Vor dem Einsatz sollte die IT die Datenschutzerklärung, den Mac-Server ohne Authentifizierung, Anforderungen wie den BSI IT-Grundschutz und interne Richtlinien prüfen; diese Rezension beruht auf öffentlichen Herstellerangaben und ist keine Sicherheitsprüfung.',
+          },
+          {
+            q: 'Sendet die Websuche von Arbiter Daten vom Gerät weg?',
+            a: 'Ja, wenn Sie sie einschalten. Die Websuche ist standardmäßig aus und wird je Nachricht aktiviert; laut Dokumentation geht nur die Suchanfrage, nicht die ganze Unterhaltung, an search.askarbiter.ai.',
+          },
+          {
+            q: 'Gibt es Nutzerbewertungen zu Arbiter?',
+            a: 'Der US-App-Store zeigt durchschnittlich 4,7 von 5 bei 18 Bewertungen. Das ist eine kleine Stichprobe und nur ein erster Hinweis. PromptQuorum hat die App nicht getestet.',
+          },
+          {
+            q: 'Kann ich Arbiter unterwegs mit meinem Computer nutzen?',
+            a: 'Der Entwickler beschreibt die Desktop-Verbindung nur für das lokale Netzwerk. Für den Zugriff von außen bietet LM Studio LM Link über die App Locally an, laut LM Studio Ende-zu-Ende-verschlüsselt.',
           },
         ],
       },
@@ -685,7 +748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Arbiter lohnt sich, wenn Sie eine kostenlose iPhone-App ohne Konto für privaten KI-Chat und Dokumentenzusammenfassungen suchen, mit einem echten Ausweg, falls die On-Device-Modellqualität nicht ausreicht: der Verbindung zu LM Studio, Ollama oder Ihrem eigenen Mac über die Begleit-App Arbiter for Mac. Die Datenschutz-Positionierung des Entwicklers – keine Konten, keine Server, keine Datenerfassung – entspricht genau dem, wonach die meisten privatsphärebewussten Nutzer mobiler KI suchen, auch wenn es sich, wie bei jeder Single-Developer-App, lohnt, die aktuelle Datenschutzerklärung im App Store selbst zu prüfen, bevor Sie sensible Inhalte anvertrauen. Die empfohlene Hardware-Stufe (iPhone 13 Pro oder neuer, oder 6 GB+ RAM) ist für die meisten aktuellen iPhones realistisch. Schwächer ist Arbiter in der Breite: Die App ist nur fürs iPhone verfügbar, die Begleit-App Arbiter for Mac ist nicht als vollwertige eigenständige Mac-Chat-App bestätigt, und Details zu In-App-Kaufpreisen sowie genauen Modellvarianten sind nicht im Detail veröffentlicht. Wer eine ausgereifte, plattformübergreifende App mit einer größeren kuratierten Modellbibliothek möchte, sollte sich zusätzlich Loci ansehen; wer maximale Kontrolle über Modell und Quantisierung auf Apple-Geräten möchte, sollte Private LLM prüfen. Für iPhone-fokussierte Nutzer, die einfachen On-Device-Chat plus die Option auf größere Modelle auf eigener Hardware möchten, füllt Arbiter eine echte Lücke.',
+          'Arbiter lohnt sich, wenn Sie Apple-Geräte nutzen und kostenlose lokale KI-Chats und Dokumentenzusammenfassungen ohne Konto möchten, mit Zugang zu größeren Modellen auf Ihrem Computer über LM Studio, Ollama oder Arbiter for Mac. Version 0.3.0 schließt eine Lücke: Eigene GGUF- und MLX-Modelle lassen sich jetzt importieren. Die Grenzen sind klar: keine Android- oder Windows-Version, eine für das lokale Netzwerk gedachte Desktop-Verbindung und ein Mac-Server ohne eingebaute Authentifizierung. Der Datenschutz beruht auf Angaben des Entwicklers, und die optionale Websuche verlässt das Gerät. Für Android oder Windows lohnt ein Blick auf Loci; wer auf Apple-Geräten tiefe Kontrolle über die Quantisierung will, vergleicht mit Private LLM.',
       },
       sources: {
         id: 'sources',
@@ -695,6 +758,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Offizielle Arbiter-Website (askarbiter.ai)](https://www.askarbiter.ai/) — Produktübersicht und Funktionen.',
           '[Loci im App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — zum Vergleich, eine plattformübergreifende On-Device-KI-App.',
           '[Offizielle Website von Private LLM](https://privatellm.app/en) — zum Vergleich, eine nur für Apple verfügbare Local-LLM-App mit größerer Modellbibliothek.',
+          '[Datenschutzerklärung von Arbiter](https://www.askarbiter.ai/privacy/) — Datenverarbeitung und Websuche (Englisch).',
+          '[Arbiter-Dokumentation](https://www.askarbiter.ai/documentation) — Mac-Server, lokales Netzwerk und Modellkatalog (Englisch).',
+          '[LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — Einrichtung am Computer (Englisch).',
+          '[Ollama-FAQ](https://docs.ollama.com/faq) — Netzwerkzugriff mit OLLAMA_HOST (Englisch).',
+          '[LM Studio: Locally und LM Link](https://lmstudio.ai/blog/locally-lm-link) — Alternative für den Fernzugriff (Englisch).',
         ],
       },
       relatedReading: {
@@ -715,7 +783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'Arbiter-Local-AI-Chat-Rezension (2026): Private KI offline auf dem iPhone',
       'description': 'Arbiter-Rezension: Lohnt sich diese auf Privatsphäre ausgerichtete Offline-KI-Chat-App fürs iPhone? On-Device-Modelle, Dokumentenzusammenfassungen, Verbindung zu LM Studio/Ollama, Hardware-Anforderungen und Preise.',
       'datePublished': '2026-09-04',
-      'dateModified': '2026-09-04',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -752,19 +820,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-04',
-    dateModified: '2026-09-04',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/arbiter-local-ai-chat-review-hero-fr.webp',
     title: 'Avis Arbiter Local AI Chat: IA hors ligne privée pour iPhone',
     seoTitle: 'Avis Arbiter AI: chat IA privé sur iPhone',
     intro:
-      'Développée par Jordan Stone, Arbiter est un assistant IA pour iPhone conçu autour d\'un principe simple, selon l\'éditeur : vos conversations ne quittent jamais votre appareil. Vous pouvez télécharger et exécuter des modèles open source légers (Gemma, Llama, DeepSeek, Qwen, Mistral) directement sur votre iPhone, ou vous connecter à des modèles plus puissants exécutés sur votre propre PC ou Mac via des outils comme LM Studio, Ollama, ou l\'application compagnon distincte « Arbiter for Mac ». Il n\'y a ni compte, ni serveur, ni collecte de données : l\'application est conçue pour que vos conversations, ainsi que tout document que vous téléversez pour un résumé, restent sur l\'appareil que vous utilisez. La question pratique pour qui compare les applications de chat sur l\'appareil est de savoir si Arbiter offre assez de capacités sur du matériel de type iPhone pour devenir un véritable outil quotidien, ou s\'il est surtout utile comme interface privée vers des modèles plus puissants exécutés ailleurs.',
+      'Développée par Jordan Stone, Arbiter est un assistant IA pour iPhone conçu autour d\'un principe simple, selon l\'éditeur : vos conversations ne quittent jamais votre appareil. Vous pouvez télécharger et exécuter des modèles open source légers (Gemma, Llama, DeepSeek, Qwen, Mistral) directement sur votre iPhone, ou vous connecter à des modèles plus puissants exécutés sur votre propre PC ou Mac via des outils comme LM Studio, Ollama, ou l\'application compagnon distincte « Arbiter for Mac ». Selon le développeur, il n\'y a ni compte ni collecte de données, et l\'application est conçue pour que vos conversations, ainsi que tout document que vous téléversez pour un résumé, restent sur l\'appareil que vous utilisez. La question pratique pour qui compare les applications de chat sur l\'appareil est de savoir si Arbiter offre assez de capacités sur du matériel de type iPhone pour devenir un véritable outil quotidien, ou s\'il est surtout utile comme interface privée vers des modèles plus puissants exécutés ailleurs. Deux précisions valent pour la version actuelle, 0.3.0, publiée le 16 novembre 2026 : Arbiter fonctionne aussi sur iPad et Mac, et la recherche web facultative, désactivée par défaut, envoie la requête à un serveur géré par le développeur.',
     metaDescription:
       'Avis Arbiter : cette appli de chat IA hors ligne et privée vaut-elle le coup sur iPhone ? Modèles sur l\'appareil, résumés de documents, LM Studio/Ollama, matériel requis et tarifs.',
     twitterDescription:
-      'Avis Arbiter Local AI Chat 2026 : exécutez des modèles open source sur votre iPhone, ou connectez-vous à LM Studio/Ollama/Arbiter for Mac pour des modèles plus puissants. Sans compte, sans serveur, sans collecte de données.',
+      'Avis sur Arbiter : modèles ouverts sur iPhone, iPad ou Mac, import GGUF et MLX, ou connexion à LM Studio, Ollama ou Arbiter for Mac. Sans compte ; recherche web facultative.',
     audience:
       'Utilisateurs d\'iPhone qui hésitent à utiliser Arbiter pour un chat IA privé et hors ligne, ainsi que pour le résumé de documents — couvre la prise en charge des modèles sur l\'appareil, la configuration matérielle requise, la connexion à des outils d\'inférence sur ordinateur, et la comparaison avec d\'autres applications d\'IA locale mobiles.',
     readTime: '6 min de lecture',
@@ -784,23 +852,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'arbiter application ia privée',
       'utiliser ia locale sur iphone arbiter',
     ],
-    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral'],
+    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral', 'Phi', 'Granite'],
     current_hardware_mentioned: ['iPhone 13 Pro', 'iPhone'],
     leadAnswerBlock:
-      '**Arbiter est particulièrement intéressant si vous cherchez une application de chat iPhone sans compte ni serveur, qui garde vos conversations et documents téléversés entièrement sur l\'appareil, avec la possibilité de faire appel à des modèles plus puissants en cas de besoin.** Sur un iPhone 13 Pro ou plus récent (ou tout appareil disposant d\'au moins 6 Go de RAM), elle exécute localement des modèles open source légers — Gemma, Llama, DeepSeek, Qwen et Mistral — pour le chat et le résumé de documents. Lorsque la qualité des modèles embarqués ne suffit pas, Arbiter peut se connecter à des modèles plus puissants exécutés sur votre propre PC ou Mac via LM Studio, Ollama, ou l\'application compagnon distincte « Arbiter for Mac », afin d\'obtenir une réponse d\'un modèle plus grand sans rien envoyer à un serveur tiers. L\'application est gratuite, avec des achats intégrés facultatifs. Les utilisateurs souhaitant la plus vaste bibliothèque de modèles possible, un contrôle poussé de la quantification, ou une présence multiplateforme mature (Android, Windows) devraient la comparer à des applications d\'IA locale plus établies.',
+      '**Arbiter est surtout intéressant si vous voulez une application de chat gratuite et sans compte, qui garde conversations et documents sur vos propres appareils et peut utiliser de plus gros modèles sur votre ordinateur.** Elle fonctionne sur iPhone, iPad et Mac ; pour de bonnes performances sur iPhone, le développeur recommande un iPhone 13 Pro ou plus récent, ou au moins 6 Go de RAM. Selon le développeur, le catalogue compte 44 modèles, dont Gemma, Llama, DeepSeek, Qwen, Mistral, Phi et Granite, et la version 0.3.0 ajoute la recherche Hugging Face ainsi que l\'import GGUF et MLX. L\'application se connecte aussi, sur votre réseau local, à LM Studio, Ollama ou Arbiter for Mac. Les achats intégrés sont des pourboires facultatifs. Si vous avez besoin d\'Android ou de Windows, choisissez une autre application.',
     quickAnswerTop: {
       fr: {
         question: 'Dois-je utiliser Arbiter pour une IA privée et hors ligne sur iPhone ?',
         answer:
-          'Optez pour Arbiter si vous voulez une application iPhone gratuite et sans compte pour le chat IA sur l\'appareil et le résumé de documents, avec la possibilité de vous connecter à des modèles plus puissants sur votre propre PC ou Mac. Passez votre chemin si vous avez besoin d\'une compatibilité Android ou Windows, d\'une très large bibliothèque de modèles organisée, ou d\'un niveau de raisonnement de pointe que seule l\'IA cloud offre actuellement.',
+          'Utilisez Arbiter si vous voulez une application gratuite et sans compte pour le chat IA local et les résumés de documents sur iPhone, iPad ou Mac, avec la possibilité de joindre de plus gros modèles sur votre ordinateur. Passez votre chemin si vous avez besoin d\'Android ou de Windows, d\'un accès à votre ordinateur hors de votre réseau, ou du raisonnement des plus grands modèles cloud.',
         bullets: [
-          'Gratuite avec achats intégrés facultatifs ; aucun abonnement requis pour les fonctionnalités principales.',
-          'Sans compte, sans serveur — les conversations et documents téléversés restent sur l\'appareil, selon les déclarations de l\'éditeur.',
-          'Exécute Gemma, Llama, DeepSeek, Qwen et Mistral localement sur iPhone ; peut se connecter à LM Studio, Ollama ou Arbiter for Mac pour des modèles plus puissants.',
-          'Matériel recommandé : iPhone 13 Pro ou plus récent, ou tout appareil avec au moins 6 Go de RAM, pour des performances fluides.',
-          'Réservée à iOS/iPhone ; le compagnon « Arbiter for Mac » sert à se connecter à des modèles plus puissants, ce n\'est pas une application de chat Mac autonome confirmée.',
+          'Gratuite, sans abonnement. Les achats intégrés sont des pourboires facultatifs de 1,99 à 19,99 $ US (App Store américain).',
+          'Aucun compte. Selon le développeur, chats et documents restent sur vos appareils ; la recherche web facultative envoie la requête à son serveur de recherche.',
+          '44 modèles au catalogue selon le développeur, plus la recherche Hugging Face et l\'import GGUF ou MLX ; connexion à LM Studio, Ollama ou Arbiter for Mac.',
+          'Matériel iPhone recommandé : iPhone 13 Pro ou plus récent, ou au moins 6 Go de RAM ; l\'App Store exige iOS 18.4 ou ultérieur.',
+          'Fonctionne sur iPhone, iPad et Mac. Pas de version Android ni Windows.',
         ],
-        updatedDate: '2026-09-04',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -824,28 +892,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Points clés',
         isTldr: true,
         items: [
-          'Arbiter est une application iPhone gratuite pour le chat IA sur l\'appareil, développée par Jordan Stone, positionnée comme axée sur la confidentialité : sans compte, sans serveur, sans collecte de données.',
-          'Elle prend en charge localement des modèles open source légers — Gemma, Llama, DeepSeek, Qwen et Mistral.',
+          'Arbiter est une application iPhone gratuite pour le chat IA sur l\'appareil, développée par Jordan Stone, positionnée comme axée sur la confidentialité : sans compte, sans serveur, sans collecte de données. Il s\'agit d\'une déclaration du développeur ; la recherche web facultative fait exception.',
+          'Elle exécute localement des modèles ouverts, dont Gemma, Llama, DeepSeek, Qwen et Mistral, et depuis la version 0.3.0 vous pouvez importer vos fichiers GGUF et dossiers MLX.',
           'Vous pouvez aussi vous connecter à des modèles plus puissants exécutés sur votre propre PC ou Mac via LM Studio, Ollama, ou le compagnon distinct « Arbiter for Mac », plutôt qu\'une API cloud tierce.',
           'Vous pouvez téléverser des documents pour obtenir des résumés et les points clés, traités sur l\'appareil.',
           'Matériel recommandé : iPhone 13 Pro ou plus récent, ou tout appareil avec au moins 6 Go de RAM, pour des performances fluides.',
-          'Tarifs : gratuite avec achats intégrés facultatifs. Catégorie : Productivité.',
-          'Réservée à iOS/iPhone pour l\'application principale ; Arbiter for Mac est présentée comme un moyen de se connecter à des modèles plus puissants, non confirmée comme un client Mac autonome complet.',
+          'Tarif : gratuite, sans abonnement ; les achats intégrés sont des pourboires facultatifs. Catégorie : Productivité.',
+          'Plateformes : iPhone, iPad et Mac. Pas de version Android ni Windows.',
         ],
       },
       whatIsArbiter: {
         id: 'what-is-arbiter',
         title: 'Qu\'est-ce qu\'Arbiter',
         content: [
-          'Arbiter est un assistant IA hors ligne axé sur la confidentialité pour iPhone, développé par Jordan Stone et référencé sur l\'App Store sous le nom « Arbiter - Local AI Chat » (id6747954532), avec un site éditeur sur [askarbiter.ai](https://www.askarbiter.ai/). L\'application est gratuite au téléchargement, avec des achats intégrés facultatifs, et classée dans la catégorie Productivité.',
-          'Le choix de conception central est qu\'Arbiter ne nécessite pas de compte et ne s\'appuie pas sur ses propres serveurs pour traiter vos conversations : elle exécute soit un modèle directement sur votre iPhone, soit se connecte à un modèle exécuté sur du matériel que vous contrôlez (votre propre PC ou Mac). Selon l\'éditeur, les conversations ne quittent jamais l\'appareil — que ce soit votre téléphone ou l\'ordinateur auquel vous vous connectez.',
-          'La prise en charge des modèles repose sur des familles open source légères : Gemma, Llama, DeepSeek, Qwen et Mistral. Ce sont les mêmes familles de modèles utilisées par la plupart des applications et outils d\'IA locale, ce qui signifie que le plafond de qualité pratique dépend de la taille de modèle que votre iPhone (ou l\'ordinateur connecté) peut exécuter, et non d\'un modèle propriétaire exclusif à Arbiter.',
+          'Arbiter est un assistant IA hors ligne axé sur la confidentialité, développé par Jordan Stone et référencé sur l\'App Store sous le nom « Arbiter - Local AI Chat », avec un site éditeur sur [askarbiter.ai](https://www.askarbiter.ai/). L\'application est gratuite, classée dans Productivité, et sa version actuelle est la 0.3.0, publiée le 16 novembre 2026. Elle fonctionne sur iPhone, iPad et Mac.',
+          'Le choix de conception central est qu\'Arbiter ne nécessite pas de compte et ne s\'appuie pas sur ses propres serveurs pour traiter vos conversations : elle exécute soit un modèle directement sur votre iPhone, soit se connecte à un modèle exécuté sur du matériel que vous contrôlez (votre propre PC ou Mac). Selon l\'éditeur, les conversations ne quittent jamais l\'appareil — que ce soit votre téléphone ou l\'ordinateur auquel vous vous connectez. L\'exception est la recherche web facultative : une fois activée, la requête est envoyée à search.askarbiter.ai, exploité par le développeur.',
+          'La prise en charge des modèles repose sur des familles open source légères : Gemma, Llama, DeepSeek, Qwen et Mistral. Ce sont les mêmes familles de modèles utilisées par la plupart des applications et outils d\'IA locale, ce qui signifie que le plafond de qualité pratique dépend de la taille de modèle que votre iPhone (ou l\'ordinateur connecté) peut exécuter, et non d\'un modèle propriétaire exclusif à Arbiter. Le développeur recense 44 modèles, 24 au format GGUF et 20 au format MLX, dont des modèles de vision et de raisonnement.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
             text:
-              'Arbiter est une application iPhone gratuite qui exécute des modèles de langage open source sur l\'appareil ou se connecte à des modèles plus puissants sur votre propre PC ou Mac, sans compte ni serveur.',
+              'Arbiter est une application iPhone gratuite qui exécute des modèles de langage open source sur l\'appareil ou se connecte à des modèles plus puissants sur votre propre PC ou Mac, sans compte. La recherche web facultative utilise un serveur géré par le développeur.',
           },
           {
             type: 'plain-terms',
@@ -861,11 +929,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Arbiter propose deux façons de dialoguer avec l\'IA, toutes deux conçues pour garder les données hors des serveurs tiers :',
         ],
         items: [
-          '**Modèles sur l\'appareil** — téléchargez un modèle open source léger (Gemma, Llama, DeepSeek, Qwen ou Mistral) directement dans l\'application et exécutez l\'inférence sur votre iPhone. Aucune connexion internet n\'est nécessaire une fois le modèle téléchargé, et aucun serveur tiers ne voit votre conversation.',
+          '**Modèles sur l\'appareil** — téléchargez un modèle open source léger (Gemma, Llama, DeepSeek, Qwen ou Mistral) directement dans l\'application et exécutez l\'inférence sur votre iPhone. Aucune connexion internet n\'est nécessaire une fois le modèle téléchargé, et aucun serveur tiers ne voit votre conversation. Cela vaut lorsque la recherche web est désactivée.',
           '**Connexion à un modèle plus puissant sur ordinateur** — si la qualité des modèles embarqués ne suffit pas pour une tâche, Arbiter peut se connecter à des modèles exécutés sur votre propre PC ou Mac via des outils comme LM Studio ou Ollama, ou via l\'application compagnon distincte « Arbiter for Mac ». L\'inférence a lieu sur l\'ordinateur que vous contrôlez ; le téléphone sert d\'interface. Cela évite de devoir choisir entre les limites d\'un téléphone et l\'envoi de vos prompts à une API cloud.',
           '**Résumés de documents** — vous pouvez téléverser des documents sur votre appareil et demander à Arbiter d\'en générer des résumés et d\'en extraire les points clés, sans envoyer le fichier vers un service cloud au préalable.',
+          '**Configurer la connexion à l\'ordinateur** — téléphone et ordinateur doivent être sur le même réseau. Dans LM Studio, activez « Serve on Local Network » dans les réglages du serveur. Ollama n\'écoute par défaut que sur l\'ordinateur lui-même : réglez la variable OLLAMA_HOST sur 0.0.0.0. Saisissez ensuite l\'hôte et le port de l\'ordinateur dans Arbiter. Ouvrir l\'un de ces serveurs au réseau le rend accessible aux autres appareils : faites-le uniquement sur un réseau de confiance et activez l\'authentification lorsqu\'elle existe.',
+          '**Arbiter for Mac comme serveur** — installez un modèle MLX sur le Mac, ouvrez Serve Model et démarrez le serveur (port 8080 par défaut). La documentation du développeur indique que le serveur n\'a pas d\'authentification intégrée : utilisez-le seulement sur un réseau de confiance.',
         ],
-        note: 'La version iOS minimale exacte, la taille de téléchargement de chaque modèle, et la liste complète des variantes de modèles open source pris en charge ne sont pas publiées en détail par l\'éditeur. Vérifiez les informations actuelles sur la fiche App Store ou sur [askarbiter.ai](https://www.askarbiter.ai/) avant de vous fier à un modèle précis pour un appareil précis. Dernière vérification par rapport à la fiche App Store le 2026-09-04.',
+        note: 'La fiche App Store exige iOS 18.4 ou ultérieur sur iPhone et macOS 15 ou ultérieur sur Mac. La taille de téléchargement dépend du modèle ; vérifiez-la dans l\'application avant de le télécharger.',
       },
       features: {
         id: 'features',
@@ -875,7 +945,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Connexion à un ordinateur pour des modèles plus puissants.** Connectez-vous à LM Studio ou Ollama sur votre propre PC ou Mac, ou au compagnon « Arbiter for Mac », pour accéder à des modèles plus capables que ce qu\'un iPhone peut exécuter seul — tout en gardant l\'inférence sur du matériel que vous contrôlez.',
           '**Résumés de documents.** Téléversez un document sur votre appareil et obtenez un résumé ainsi que les points clés, traités sur l\'appareil plutôt que via un envoi vers le cloud.',
           '**Sans compte.** Aucune inscription, connexion ou système de compte — vous ouvrez l\'application et vous commencez à l\'utiliser.',
-          '**Sans collecte de données, selon l\'éditeur.** L\'éditeur déclare que les conversations ne quittent jamais l\'appareil, et qu\'Arbiter n\'exploite pas ses propres serveurs pour traiter ou stocker vos échanges.',
+          '**Sans collecte de données, selon l\'éditeur.** L\'éditeur déclare que les conversations ne quittent jamais l\'appareil, et qu\'Arbiter n\'exploite pas ses propres serveurs pour traiter ou stocker vos échanges. Selon la politique de confidentialité, l\'application n\'envoie aucune statistique d\'usage au développeur.',
+          '**Vos propres modèles.** Cherchez sur Hugging Face depuis l\'application, ou importez des fichiers GGUF et des dossiers MLX compatibles déjà présents sur l\'appareil.',
+          '**Images.** Interrogez des modèles de vision sur des photos et créez des images sur l\'appareil avec Stable Diffusion.',
+          '**Plus de formats.** Vous pouvez joindre des fichiers PDF, DOCX, RTF, HTML, Markdown, CSV, JSON, de code et de texte.',
+          '**Outils et extras.** Connectez des serveurs MCP, activez la recherche web message par message, utilisez l\'Apple Foundation Model sur les appareils compatibles, interrogez l\'application via Raccourcis Siri et mesurez les modèles sur votre matériel.',
         ],
       },
       hardwareAndPricing: {
@@ -887,17 +961,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Élément': 'Matériel minimum recommandé',
             'Ce qu\'indique Arbiter': 'iPhone 13 Pro ou plus récent, ou tout appareil avec au moins 6 Go de RAM, pour des performances fluides.',
-            'Ce que cela signifie en pratique': 'Les iPhone plus anciens ou avec moins de RAM peuvent quand même faire fonctionner l\'application, mais les réponses des modèles embarqués peuvent être plus lentes, ou vous pourriez être limité à des modèles plus petits. Si votre iPhone est antérieur au 13 Pro et dispose de moins de 6 Go de RAM, privilégiez la connexion à un ordinateur plutôt que l\'inférence sur l\'appareil.',
+            'Ce que cela signifie en pratique': 'Selon la fiche App Store, les iPhone anciens ou pauvres en RAM peuvent rencontrer des problèmes de mémoire ou des plantages. Choisissez alors un modèle plus petit ou la connexion à l\'ordinateur.',
           },
           {
             'Élément': 'Plateforme',
-            'Ce qu\'indique Arbiter': 'iOS / iPhone. Une application compagnon, « Arbiter for Mac », est disponible pour se connecter à des modèles plus puissants.',
-            'Ce que cela signifie en pratique': 'Il n\'existe pas de version Android ou Windows. Arbiter for Mac est explicitement décrite comme un moyen d\'accéder à des modèles plus puissants depuis votre téléphone — à considérer comme un point de connexion plutôt que comme un client Mac autonome confirmé, tant que l\'éditeur ne la documente pas comme tel.',
+            'Ce qu\'indique Arbiter': 'iPhone et iPad (iOS 18.4 ou ultérieur) et Mac (macOS 15 ou ultérieur), selon la fiche App Store.',
+            'Ce que cela signifie en pratique': 'Pas de version Android ni Windows. Sur Mac, Arbiter exécute lui-même des modèles et peut les servir à votre iPhone sur le réseau local.',
           },
           {
             'Élément': 'Tarifs',
-            'Ce qu\'indique Arbiter': 'Gratuite, avec achats intégrés facultatifs. Catégorie : Productivité.',
-            'Ce que cela signifie en pratique': 'Vous pouvez installer et utiliser l\'application sans payer. Les paliers d\'achats intégrés précis, leurs prix et ce qu\'ils débloquent ne sont pas publiés dans les sources de cet avis — consultez la fiche App Store actuelle pour des tarifs à jour avant de considérer une fonctionnalité comme gratuite ou payante.',
+            'Ce qu\'indique Arbiter': 'Gratuite. Les achats intégrés sont des pourboires facultatifs de 1,99, 4,99, 9,99 et 19,99 $ US (App Store américain). Catégorie : Productivité.',
+            'Ce que cela signifie en pratique': 'L\'application s\'utilise sans payer et sans abonnement. Les prix varient selon la boutique du pays.',
           },
           {
             'Élément': 'Stockage pour les modèles sur l\'appareil',
@@ -914,8 +988,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Avantage': 'Confidentialité par conception',
-            'Ce que cela donne en usage réel': 'Sans compte, sans serveurs Arbiter traitant vos échanges, selon la conception déclarée par l\'éditeur — les conversations restent sur votre appareil ou sur l\'ordinateur auquel vous vous connectez.',
-            'Limite / réserve': 'Cet avis s\'appuie sur les déclarations de l\'éditeur plutôt que sur un audit indépendant ; consultez la politique de confidentialité actuelle sur l\'App Store avant de traiter des informations sensibles. À titre indicatif, la CNIL encourage de façon générale le traitement local pour les données professionnelles sensibles (financières, médicales, juridiques), sans que cela constitue une garantie de conformité pour Arbiter.',
+            'Ce que cela donne en usage réel': 'Ni compte ni statistiques d\'usage ; selon le développeur, chats et fichiers restent sur votre appareil ou vont vers l\'ordinateur auquel vous vous connectez.',
+            'Limite / réserve': 'Cet avis repose sur les déclarations du développeur et non sur un audit indépendant. La recherche web facultative envoie votre requête à son serveur : laissez-la désactivée pour les sujets sensibles.',
           },
           {
             'Avantage': 'Fonctionne entièrement hors ligne une fois un modèle téléchargé',
@@ -924,7 +998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Avantage': 'Aucun coût récurrent obligatoire',
-            'Ce que cela donne en usage réel': 'Téléchargement gratuit, achats intégrés facultatifs — aucun abonnement imposé pour utiliser l\'application principale.',
+            'Ce que cela donne en usage réel': 'Téléchargement gratuit sans abonnement ; les achats intégrés sont des pourboires facultatifs.',
             'Limite / réserve': 'L\'inférence sur l\'appareil sollicite la batterie et la puissance de calcul de votre iPhone ; les modèles volumineux peuvent tourner lentement sur des appareils plus anciens ou avec peu de RAM.',
           },
           {
@@ -935,12 +1009,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Avantage': 'Résumés de documents sur l\'appareil',
             'Ce que cela donne en usage réel': 'Obtenez des résumés et les points clés de vos fichiers sans les téléverser vers un service cloud.',
-            'Limite / réserve': 'La qualité des résumés dépend de la taille du modèle embarqué choisi ; les formats de fichiers pris en charge et la longueur maximale des documents ne sont pas détaillés par l\'éditeur dans les documents publics.',
+            'Limite / réserve': 'La qualité du résumé dépend du modèle choisi et de la quantité de texte que sa fenêtre de contexte accepte.',
           },
           {
-            'Avantage': 'Liste de modèles simple et organisée',
-            'Ce que cela donne en usage réel': 'Gemma, Llama, DeepSeek, Qwen et Mistral couvrent un éventail de familles open source sans avoir à chercher vous-même sur Hugging Face.',
-            'Limite / réserve': 'La liste exacte des tailles/variantes de modèles, ainsi que la prise en charge de l\'import GGUF personnalisé, ne sont pas précisées dans les sources de cet avis — consultez la fiche App Store actuelle pour la liste de modèles à jour.',
+            'Avantage': 'Large choix de modèles',
+            'Ce que cela donne en usage réel': 'Un catalogue de 44 modèles selon le développeur, plus la recherche Hugging Face et l\'import GGUF ou MLX.',
+            'Limite / réserve': 'Tous les modèles ne tiennent pas dans la mémoire d\'un téléphone ; les très gros fichiers peuvent ne pas se charger.',
           },
         ],
       },
@@ -952,17 +1026,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Application': 'Arbiter',
-            'Idéale pour': 'Utilisateurs iPhone souhaitant un chat sur l\'appareil avec la possibilité d\'accéder à des modèles plus puissants sur leur propre PC/Mac',
+            'Idéale pour': 'Utilisateurs Apple voulant un chat local et la possibilité de joindre de plus gros modèles sur leur PC ou Mac',
             'Niveau de configuration': 'Minimal pour le chat sur l\'appareil ; plus de configuration pour se connecter à LM Studio/Ollama/Arbiter for Mac',
-            'Plateformes ciblées': 'iOS/iPhone uniquement, avec un compagnon Mac pour se connecter à des modèles plus puissants',
-            'Limite principale': 'Pas d\'application Android ou Windows ; paliers d\'achats intégrés non détaillés publiquement',
+            'Plateformes ciblées': 'iPhone, iPad et Mac',
+            'Limite principale': 'Pas d\'application Android ni Windows ; la connexion à un ordinateur passe par le réseau local',
           },
           {
             'Application': '[Loci](/fr/power-local-llm/loci-ai-review-offline-local-ai)',
             'Idéale pour': 'Chat privé multiplateforme à faible friction',
             'Niveau de configuration': 'Minimal (téléchargement, chat)',
             'Plateformes ciblées': 'iPhone/iPad/Android/Mac/Windows (5 plateformes)',
-            'Limite principale': 'Bibliothèque organisée d\'environ 10 modèles ; import GGUF impossible',
+            'Limite principale': 'Bibliothèque d\'environ 10 modèles ; import GGUF non documenté',
           },
           {
             'Application': 'Private LLM',
@@ -975,8 +1049,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Application': 'PocketPal AI',
             'Idéale pour': 'Utilisateurs voulant l\'import GGUF complet et le contrôle des modèles',
             'Niveau de configuration': 'Moyen (gratuit, mais nécessite de trouver soi-même les fichiers de modèles)',
-            'Plateformes ciblées': 'iPhone/iPad, avec un certain support Android',
+            'Plateformes ciblées': 'iPhone, iPad et Android',
             'Limite principale': 'Nécessite d\'être à l\'aise avec les fichiers GGUF et la sélection manuelle des modèles',
+          },
+          {
+            'Application': '[Locally AI](/fr/power-local-llm/locally-ai-review)',
+            'Idéale pour': 'Utilisateurs de LM Studio voulant joindre leur ordinateur de partout',
+            'Niveau de configuration': 'Faible (application gratuite, plus LM Link à configurer dans LM Studio)',
+            'Plateformes ciblées': 'iPhone, iPad et Mac',
+            'Limite principale': 'L\'accès à distance est conçu pour LM Studio ; pas d\'application Android ni Windows',
           },
         ],
       },
@@ -995,10 +1076,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Pour qui Arbiter n\'est pas fait',
         items: [
-          '**Utilisateurs Android ou Windows.** Arbiter est réservée à iOS/iPhone ; aucune application Android ou Windows native n\'est mentionnée dans les sources de cet avis.',
+          '**Utilisateurs d\'Android ou de Windows.** Arbiter fonctionne uniquement sur les appareils Apple.',
           '**Utilisateur attendant un raisonnement de niveau cloud de pointe purement sur l\'appareil.** Les modèles embarqués des familles Gemma, Llama, DeepSeek, Qwen et Mistral exécutés sur un iPhone font face au même plafond lié au nombre de paramètres que toute autre application d\'IA locale mobile ; pour les modèles les plus grands, il faut toujours se connecter à un ordinateur ou utiliser un service cloud.',
           '**Utilisateur avec un iPhone plus ancien que le niveau matériel recommandé.** Les appareils antérieurs à l\'iPhone 13 Pro, ou disposant de moins de 6 Go de RAM, peuvent voir des performances embarquées plus lentes.',
-          '**Utilisateur souhaitant dès aujourd\'hui une application Mac autonome mature et entièrement documentée.** « Arbiter for Mac » est décrite comme un moyen de se connecter à des modèles plus puissants depuis votre téléphone ; elle n\'est pas confirmée, dans les sources de cet avis, comme une véritable application de chat Mac autonome à part entière.',
+          '**Vous voulez joindre votre ordinateur de partout.** La connexion d\'Arbiter est décrite pour le réseau local. L\'[application Locally avec LM Link](https://lmstudio.ai/blog/locally-lm-link), de LM Studio, est conçue pour l\'accès à distance.',
           '**Utilisateur traitant des informations hautement sensibles ayant besoin d\'une garantie de confidentialité auditée de façon indépendante.** Le positionnement sans compte, sans serveur et sans collecte de données d\'Arbiter est la conception déclarée par l\'éditeur ; consultez la politique de confidentialité actuelle sur la fiche App Store avant de vous y fier pour un usage confidentiel.',
         ],
       },
@@ -1012,7 +1093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Arbiter est-elle vraiment privée ?',
-            a: 'La conception déclarée par l\'éditeur repose sur l\'absence de compte, de serveur et de collecte de données — les conversations sont conçues pour ne jamais quitter l\'appareil utilisé, qu\'il s\'agisse de votre iPhone ou d\'un ordinateur auquel vous vous connectez. Comme pour toute déclaration de confidentialité, consultez la politique de confidentialité actuelle sur la fiche App Store avant d\'utiliser l\'application pour des informations sensibles, car cet avis s\'appuie sur les déclarations publiques de l\'éditeur plutôt que sur un audit indépendant.',
+            a: 'Selon le développeur, il n\'y a ni compte ni collecte de données, et les conversations restent sur votre appareil ou sur l\'ordinateur connecté. La recherche web facultative fait exception au traitement local : la requête est envoyée au serveur de recherche du développeur. Cet avis repose sur ses déclarations, pas sur un audit indépendant.',
           },
           {
             q: 'Arbiter fonctionne-t-elle sans connexion internet ?',
@@ -1020,31 +1101,51 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quel iPhone me faut-il pour faire fonctionner Arbiter correctement ?',
-            a: 'L\'éditeur recommande un iPhone 13 Pro ou plus récent, ou tout appareil avec au moins 6 Go de RAM, pour des performances fluides. Les iPhone plus anciens ou avec moins de RAM peuvent quand même faire fonctionner l\'application, mais avec des réponses embarquées plus lentes, notamment avec les modèles plus volumineux.',
+            a: 'Le développeur recommande un iPhone 13 Pro ou plus récent, ou un appareil avec au moins 6 Go de RAM. La fiche App Store exige iOS 18.4 ou ultérieur et avertit que les appareils anciens peuvent rencontrer des problèmes de mémoire ou des plantages.',
           },
           {
             q: 'Quels modèles d\'IA Arbiter prend-elle en charge ?',
-            a: 'Arbiter prend en charge des modèles open source légers : Gemma, Llama, DeepSeek, Qwen et Mistral. Ils s\'exécutent localement sur l\'appareil. Pour des modèles plus puissants, Arbiter peut se connecter à LM Studio ou Ollama sur votre propre PC ou Mac, ou au compagnon Arbiter for Mac.',
+            a: 'Le développeur recense 44 modèles, dont Gemma, Llama, DeepSeek, Qwen, Mistral, Phi et Granite. La version 0.3.0 ajoute la recherche Hugging Face et l\'import de vos fichiers GGUF et dossiers MLX. L\'Apple Foundation Model est disponible sur les appareils compatibles.',
           },
           {
             q: 'Comment fonctionne la connexion à LM Studio ou Ollama ?',
-            a: 'Plutôt que d\'exécuter un modèle directement sur votre iPhone, Arbiter peut se connecter à un modèle déjà en cours d\'exécution sur votre propre PC ou Mac via LM Studio, Ollama, ou le compagnon Arbiter for Mac. L\'inférence a lieu sur l\'ordinateur que vous contrôlez, et l\'interface iPhone d\'Arbiter envoie et reçoit les messages avec lui — vous accédez ainsi à des modèles plus grands et plus capables que ce que votre iPhone seul peut exécuter, sans API cloud tierce intermédiaire.',
+            a: 'Lancez LM Studio ou Ollama sur votre ordinateur, autorisez l\'accès depuis le réseau local (option « Serve on Local Network » dans LM Studio, variable OLLAMA_HOST pour Ollama), puis saisissez l\'hôte et le port dans Arbiter. Le modèle s\'exécute sur l\'ordinateur et le téléphone sert d\'écran de chat. Les deux appareils doivent être sur le même réseau.',
           },
           {
             q: 'Arbiter est-elle payante ?',
-            a: 'Arbiter est gratuite au téléchargement, avec des achats intégrés facultatifs. Elle est classée dans la catégorie Productivité sur l\'App Store. Les paliers et tarifs des achats intégrés précis ne sont pas détaillés dans les sources de cet avis — consultez la fiche App Store actuelle pour des tarifs à jour.',
+            a: 'Le téléchargement est gratuit, sans abonnement. Les achats intégrés sont des pourboires facultatifs : 1,99, 4,99, 9,99 et 19,99 $ US sur l\'App Store américain.',
           },
           {
             q: 'Arbiter peut-elle résumer des documents ?',
-            a: 'Oui. Vous pouvez téléverser des documents sur votre appareil et Arbiter en génère des résumés et en extrait les points clés, traités sur l\'appareil plutôt que via un envoi vers le cloud.',
+            a: 'Oui. Vous pouvez joindre des fichiers PDF, DOCX, RTF, HTML, Markdown, CSV, JSON, de code et de texte et demander un résumé ou les points clés. Ils sont traités par le modèle avec lequel vous discutez, sur l\'appareil ou sur l\'ordinateur connecté.',
           },
           {
             q: 'Existe-t-il une version Android ou Windows d\'Arbiter ?',
-            a: 'Non. Arbiter est disponible sur iOS/iPhone. Il existe un compagnon distinct « Arbiter for Mac » pour se connecter à des modèles plus puissants, mais aucun client Android ou Windows dans les sources de cet avis.',
+            a: 'Non. Arbiter fonctionne sur iPhone, iPad et Mac. Le développeur ne propose ni version Android ni version Windows.',
           },
           {
             q: 'Comment Arbiter se compare-t-elle à Loci ou Private LLM ?',
-            a: 'Loci fonctionne sur cinq plateformes (iPhone, iPad, Android, Mac, Windows) avec une bibliothèque de modèles organisée et une configuration minimale. Private LLM est réservée à Apple, avec une bibliothèque de modèles plus large (140+ modèles) et davantage de contrôle sur la quantification, vendue en achat unique. Arbiter cible l\'iPhone avec une liste de modèles plus réduite et plus simple (Gemma, Llama, DeepSeek, Qwen, Mistral), mais ajoute la possibilité de se connecter directement à LM Studio, Ollama ou votre propre Mac pour des modèles plus puissants — une combinaison que tous les concurrents n\'offrent pas sous cette forme.',
+            a: 'Loci couvre iPhone, iPad, Android, Mac et Windows avec une bibliothèque de modèles sélectionnés. Private LLM est réservé à Apple, annonce plus de 140 modèles et s\'achète une fois. Arbiter est réservé à Apple, gratuit, importe des fichiers GGUF et MLX et se connecte sur votre réseau à LM Studio, Ollama ou Arbiter for Mac.',
+          },
+          {
+            q: 'La recherche web d\'Arbiter envoie-t-elle des données hors de l\'appareil ?',
+            a: 'Oui, lorsque vous l\'activez. Elle est désactivée par défaut et s\'active message par message ; selon la documentation, seule la requête, et non toute la conversation, est envoyée à search.askarbiter.ai.',
+          },
+          {
+            q: 'Existe-t-il des avis d\'utilisateurs sur Arbiter ?',
+            a: 'L\'App Store américain affiche une moyenne de 4,7 sur 5 pour 18 notes. L\'échantillon est petit : ce n\'est qu\'un premier indice. PromptQuorum n\'a pas testé l\'application.',
+          },
+          {
+            q: 'Puis-je utiliser Arbiter avec mon ordinateur hors de chez moi ?',
+            a: 'Le développeur ne décrit la connexion à l\'ordinateur que pour le réseau local. Pour un accès extérieur, LM Studio propose LM Link via son application Locally, chiffré de bout en bout selon LM Studio.',
+          },
+          {
+            q: 'Le RGPD s\'applique-t-il encore quand j\'utilise Arbiter ?',
+            a: 'Oui. Le traitement local limite les transferts vers des tiers, mais ne rend pas à lui seul un usage conforme au RGPD ; la recherche web et le téléchargement de modèles passent par le réseau. Consultez la politique de confidentialité, les recommandations de la CNIL et, pour un usage professionnel, un juriste.',
+          },
+          {
+            q: 'Arbiter convient-il à un usage en entreprise ?',
+            a: 'Il peut convenir à des tâches internes simples où les données doivent rester sur les appareils de l\'entreprise. Avant tout déploiement, le service informatique doit vérifier la politique de confidentialité, le serveur Mac sans authentification et les règles internes ; cet avis repose sur les déclarations du développeur et n\'est pas un audit de sécurité.',
           },
         ],
       },
@@ -1052,7 +1153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Arbiter mérite d\'être installée si vous cherchez une application iPhone gratuite et sans compte pour le chat IA privé et le résumé de documents, avec une véritable porte de sortie quand la qualité des modèles embarqués ne suffit pas : la connexion à LM Studio, Ollama, ou à votre propre Mac via le compagnon Arbiter for Mac. Le positionnement de l\'éditeur en matière de confidentialité — sans compte, sans serveur, sans collecte de données — correspond exactement à ce que recherchent la plupart des utilisateurs mobiles soucieux de leur vie privée, même s\'il vaut mieux, comme pour toute application développée par un seul développeur, vérifier soi-même la politique de confidentialité actuelle sur l\'App Store avant de lui confier des données sensibles. Le niveau matériel recommandé (iPhone 13 Pro ou plus récent, ou 6 Go de RAM ou plus) reste réaliste pour la plupart des iPhone récents. Le point faible d\'Arbiter est l\'étendue : elle est réservée à l\'iPhone, le compagnon Arbiter for Mac n\'est pas confirmé comme une application Mac autonome complète, et les détails sur les tarifs des achats intégrés ainsi que les variantes exactes de modèles ne sont pas publiés en détail. Les utilisateurs souhaitant une application mature et multiplateforme avec une bibliothèque de modèles organisée plus large devraient aussi regarder du côté de Loci ; ceux qui veulent un contrôle maximal des modèles et de la quantification sur les appareils Apple devraient regarder du côté de Private LLM. Pour un utilisateur iPhone en priorité qui veut un chat simple sur l\'appareil avec la possibilité d\'atteindre des modèles plus puissants sur son propre matériel, Arbiter comble un vrai manque.',
+          'Arbiter mérite l\'installation si vous utilisez des appareils Apple et voulez un chat IA local et des résumés de documents gratuits, sans compte, avec accès à de plus gros modèles sur votre ordinateur via LM Studio, Ollama ou Arbiter for Mac. La version 0.3.0 comble un manque : vous pouvez désormais importer vos modèles GGUF et MLX. Les limites sont nettes : pas de version Android ni Windows, une connexion pensée pour le réseau local et un serveur Mac sans authentification intégrée. La confidentialité repose sur les déclarations du développeur, et la recherche web facultative quitte l\'appareil. Pour Android ou Windows, regardez Loci ; sur Apple, pour un contrôle poussé de la quantification, comparez avec Private LLM.',
       },
       sources: {
         id: 'sources',
@@ -1062,6 +1163,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Site officiel d\'Arbiter (askarbiter.ai)](https://www.askarbiter.ai/) — présentation du produit et des fonctionnalités.',
           '[Loci sur l\'App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — à titre de comparaison, une application d\'IA sur l\'appareil multiplateforme.',
           '[Site officiel de Private LLM](https://privatellm.app/en) — à titre de comparaison, une application d\'IA locale réservée à Apple avec une bibliothèque de modèles plus large.',
+          '[Politique de confidentialité d\'Arbiter](https://www.askarbiter.ai/privacy/) — traitement des données et recherche web (en anglais).',
+          '[Documentation d\'Arbiter](https://www.askarbiter.ai/documentation) — serveur Mac, réseau local et catalogue (en anglais).',
+          '[LM Studio : servir sur le réseau local](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — configuration de l\'ordinateur (en anglais).',
+          '[FAQ Ollama](https://docs.ollama.com/faq) — accès réseau avec OLLAMA_HOST (en anglais).',
+          '[LM Studio : Locally et LM Link](https://lmstudio.ai/blog/locally-lm-link) — alternative d\'accès à distance (en anglais).',
         ],
       },
       relatedReading: {
@@ -1082,7 +1188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'Avis Arbiter Local AI Chat (2026) : IA hors ligne privée pour iPhone',
       'description': 'Avis Arbiter : cette appli de chat IA hors ligne et privée vaut-elle le coup sur iPhone ? Modèles sur l\'appareil, résumés de documents, LM Studio/Ollama, matériel requis et tarifs.',
       'datePublished': '2026-09-04',
-      'dateModified': '2026-09-04',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -1119,19 +1225,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-04',
-    dateModified: '2026-09-04',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/arbiter-local-ai-chat-review-hero-es.webp',
     title: 'Reseña de Arbiter Local AI Chat: IA privada sin conexión para iPhone',
     seoTitle: 'Reseña Arbiter IA: Chat Privado Offline iPhone',
     intro:
-      'Arbiter, desarrollada por Jordan Stone, es un asistente de IA centrado en la privacidad para iPhone construido sobre una premisa simple, según el desarrollador: tus conversaciones nunca salen de tu dispositivo. Puedes descargar y ejecutar modelos ligeros de código abierto (Gemma, Llama, DeepSeek, Qwen, Mistral) directamente en tu iPhone, o conectarte a modelos más potentes que corren en tu propia PC o Mac mediante herramientas como LM Studio, Ollama, o la app complementaria independiente "Arbiter for Mac". No hay cuentas, no hay servidores y no hay recolección de datos: la app está diseñada para que las conversaciones, y cualquier documento que subas para resumir, permanezcan en el dispositivo que estés usando. La pregunta práctica para quien compara apps de chat en el dispositivo es si Arbiter ofrece suficiente capacidad en hardware de nivel iPhone para ser una herramienta diaria genuina, o si conviene usarla como front-end privado para modelos más grandes que corren en otro lugar.',
+      'Arbiter, desarrollada por Jordan Stone, es un asistente de IA centrado en la privacidad para iPhone construido sobre una premisa simple, según el desarrollador: tus conversaciones nunca salen de tu dispositivo. Puedes descargar y ejecutar modelos ligeros de código abierto (Gemma, Llama, DeepSeek, Qwen, Mistral) directamente en tu iPhone, o conectarte a modelos más potentes que corren en tu propia PC o Mac mediante herramientas como LM Studio, Ollama, o la app complementaria independiente "Arbiter for Mac". Según el desarrollador, no hay cuentas ni recolección de datos, y la app está diseñada para que las conversaciones, y cualquier documento que subas para resumir, permanezcan en el dispositivo que estés usando. La pregunta práctica para quien compara apps de chat en el dispositivo es si Arbiter ofrece suficiente capacidad en hardware de nivel iPhone para ser una herramienta diaria genuina, o si conviene usarla como front-end privado para modelos más grandes que corren en otro lugar. Hay dos precisiones para la versión actual, 0.3.0, publicada el 16 de noviembre de 2026: Arbiter también funciona en iPad y Mac, y la búsqueda web opcional, desactivada por defecto, envía la consulta a un servidor del desarrollador.',
     metaDescription:
       'Reseña de Arbiter: ¿vale la pena esta app de chat IA offline centrada en la privacidad en iPhone? Modelos en el dispositivo, resúmenes de documentos, conexión con LM Studio/Ollama, requisitos de hardware y precio.',
     twitterDescription:
-      'Reseña de Arbiter Local AI Chat 2026: ejecuta modelos de código abierto en el dispositivo en iPhone, o conéctate a LM Studio/Ollama/Arbiter for Mac para modelos más grandes. Sin cuentas, sin servidores, sin recolección de datos.',
+      'Análisis de Arbiter: modelos abiertos en iPhone, iPad o Mac, importación GGUF y MLX, o conexión con LM Studio, Ollama o Arbiter for Mac. Sin cuenta; búsqueda web opcional.',
     audience:
       'Usuarios de iPhone que deciden si usar Arbiter para chat de IA privado y offline, y resúmenes de documentos — cubre el soporte de modelos en el dispositivo, requisitos de hardware, conexión con herramientas de inferencia de escritorio, y cómo se compara con otras apps de IA local móvil.',
     readTime: '7 min de lectura',
@@ -1151,23 +1257,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'arbiter app ia privacidad',
       'ejecutar ia local en iphone arbiter',
     ],
-    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral'],
+    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral', 'Phi', 'Granite'],
     current_hardware_mentioned: ['iPhone 13 Pro', 'iPhone'],
     leadAnswerBlock:
-      '**Arbiter es especialmente atractiva si buscas una app de chat para iPhone sin cuenta ni servidor, que mantenga las conversaciones y los documentos subidos totalmente en el dispositivo, con la opción de recurrir a modelos más potentes cuando los necesites.** En un iPhone 13 Pro o posterior (o cualquier dispositivo con al menos 6GB de RAM), ejecuta modelos ligeros de código abierto —Gemma, Llama, DeepSeek, Qwen y Mistral— de forma local para chat y resúmenes de documentos. Cuando la calidad del modelo en el dispositivo no es suficiente, Arbiter puede conectarse a modelos más potentes que corren en tu propia PC o Mac mediante LM Studio, Ollama, o la app complementaria independiente "Arbiter for Mac", de modo que obtienes una respuesta de un modelo más grande sin enviar nada a un servidor de terceros. Es gratuita, con compras opcionales dentro de la app. Los usuarios que quieran la mayor biblioteca de modelos posible, control profundo de cuantización, o una presencia multiplataforma más madura (Android, Windows) deberían compararla con apps de LLM local más establecidas.',
+      '**Arbiter resulta más interesante si quieres una app de chat gratuita y sin cuenta que guarde conversaciones y documentos en tus propios dispositivos y pueda usar modelos más grandes en tu ordenador.** Funciona en iPhone, iPad y Mac; para un buen rendimiento en iPhone, el desarrollador recomienda un iPhone 13 Pro o posterior, o al menos 6 GB de RAM. Según el desarrollador, el catálogo tiene 44 modelos, entre ellos Gemma, Llama, DeepSeek, Qwen, Mistral, Phi y Granite, y la versión 0.3.0 añade la búsqueda en Hugging Face y la importación de GGUF y MLX. También se conecta en tu red local con LM Studio, Ollama o Arbiter for Mac. Las compras dentro de la app son propinas opcionales. Si necesitas Android o Windows, busca otra app.',
     quickAnswerTop: {
       es: {
         question: '¿Debería usar Arbiter para IA privada y offline en iPhone?',
         answer:
-          'Usa Arbiter si quieres una app gratuita para iPhone, sin cuenta, para chat de IA en el dispositivo y resúmenes de documentos, con la opción de conectarte a modelos más grandes en tu propia PC o Mac. Evítala si necesitas soporte para Android o Windows, una biblioteca de modelos curada muy amplia, o calidad de razonamiento de frontera que hoy solo ofrece la IA en la nube.',
+          'Usa Arbiter si quieres una app gratuita y sin cuenta para chat con IA local y resúmenes de documentos en iPhone, iPad o Mac, con la opción de conectar con modelos más grandes en tu ordenador. Descártala si necesitas Android o Windows, acceder a tu ordenador fuera de tu red o el razonamiento de los mayores modelos en la nube.',
         bullets: [
-          'Gratuita con compras opcionales dentro de la app; no se requiere suscripción para usar las funciones principales.',
-          'Sin cuentas, sin servidores: las conversaciones y los documentos subidos permanecen en el dispositivo, según las afirmaciones del desarrollador.',
-          'Ejecuta Gemma, Llama, DeepSeek, Qwen y Mistral localmente en el iPhone; puede conectarse a LM Studio, Ollama, o Arbiter for Mac para modelos más grandes.',
-          'Hardware recomendado: iPhone 13 Pro o posterior, o cualquier dispositivo con al menos 6GB de RAM, para un rendimiento fluido.',
-          'Solo iOS/iPhone; la app complementaria "Arbiter for Mac" sirve para conectarse a modelos más grandes, no es una app de chat completa y confirmada para Mac por sí sola.',
+          'Gratis y sin suscripción. Las compras dentro de la app son propinas opcionales de 1,99 a 19,99 US$ (App Store de EE. UU.).',
+          'Sin cuenta. Según el desarrollador, chats y documentos se quedan en tus dispositivos; la búsqueda web opcional envía la consulta a su servidor de búsqueda.',
+          'Catálogo de 44 modelos según el desarrollador, más búsqueda en Hugging Face e importación GGUF o MLX; conecta con LM Studio, Ollama o Arbiter for Mac.',
+          'Hardware de iPhone recomendado: iPhone 13 Pro o posterior, o al menos 6 GB de RAM; la App Store exige iOS 18.4 o posterior.',
+          'Funciona en iPhone, iPad y Mac. No hay versión para Android ni Windows.',
         ],
-        updatedDate: '2026-09-04',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1191,28 +1297,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR',
         isTldr: true,
         items: [
-          'Arbiter es una app gratuita para iPhone de chat de IA en el dispositivo, desarrollada por Jordan Stone, posicionada como centrada en la privacidad: sin cuentas, sin servidores, sin recolección de datos.',
-          'Soporta modelos ligeros de código abierto localmente: Gemma, Llama, DeepSeek, Qwen y Mistral.',
+          'Arbiter es una app gratuita para iPhone de chat de IA en el dispositivo, desarrollada por Jordan Stone, posicionada como centrada en la privacidad: sin cuentas, sin servidores, sin recolección de datos. Es lo que declara el desarrollador; la búsqueda web opcional es la excepción.',
+          'Ejecuta en local modelos abiertos como Gemma, Llama, DeepSeek, Qwen y Mistral, y desde la versión 0.3.0 puedes importar tus archivos GGUF y carpetas MLX.',
           'También puedes conectarte a modelos más potentes que corren en tu propia PC o Mac mediante LM Studio, Ollama, o la app complementaria independiente "Arbiter for Mac", en lugar de una API en la nube de terceros.',
           'Puedes subir documentos para obtener resúmenes y puntos clave, procesados en el dispositivo.',
           'Hardware recomendado: iPhone 13 Pro o posterior, o cualquier dispositivo con al menos 6GB de RAM, para un rendimiento fluido.',
-          'Precio: gratuita con compras opcionales dentro de la app. Categoría: Productividad.',
-          'Solo iOS/iPhone para la app principal; Arbiter for Mac se describe como una forma de conectarse a modelos más grandes, no está confirmada como una app de chat completa e independiente para Mac.',
+          'Precio: gratis, sin suscripción; las compras dentro de la app son propinas opcionales. Categoría: Productividad.',
+          'Plataformas: iPhone, iPad y Mac. Sin versión para Android ni Windows.',
         ],
       },
       whatIsArbiter: {
         id: 'what-is-arbiter',
         title: 'Qué es Arbiter',
         content: [
-          'Arbiter es un asistente de IA offline centrado en la privacidad para iPhone, desarrollado por Jordan Stone y listado en la App Store como "Arbiter - Local AI Chat" (id6747954532), con un sitio del proveedor en [askarbiter.ai](https://www.askarbiter.ai/). La app es gratuita para descargar, con compras opcionales dentro de la app, y aparece en la categoría Productividad.',
-          'La decisión de diseño central es que Arbiter no requiere una cuenta y no depende de servidores propios de Arbiter para procesar tus conversaciones: o bien ejecuta un modelo directamente en tu iPhone, o se conecta a un modelo que corre en hardware que tú controlas (tu propia PC o Mac). La postura declarada por el desarrollador es que las conversaciones nunca salen del dispositivo, ya sea tu teléfono o el equipo de escritorio al que te conectes.',
-          'El soporte de modelos se centra en familias ligeras de código abierto: Gemma, Llama, DeepSeek, Qwen y Mistral. Son las mismas familias de modelos usadas en la mayoría de apps y herramientas de LLM local, lo que significa que el techo práctico de calidad lo marca el tamaño de modelo que tu iPhone (o el equipo de escritorio conectado) puede ejecutar, no un modelo propietario exclusivo de Arbiter.',
+          'Arbiter es un asistente de IA sin conexión centrado en la privacidad, desarrollado por Jordan Stone y publicado en la App Store como «Arbiter - Local AI Chat», con sitio web en [askarbiter.ai](https://www.askarbiter.ai/). La app es gratuita, está en la categoría Productividad y su versión actual es la 0.3.0, publicada el 16 de noviembre de 2026. Funciona en iPhone, iPad y Mac.',
+          'La decisión de diseño central es que Arbiter no requiere una cuenta y no depende de servidores propios de Arbiter para procesar tus conversaciones: o bien ejecuta un modelo directamente en tu iPhone, o se conecta a un modelo que corre en hardware que tú controlas (tu propia PC o Mac). La postura declarada por el desarrollador es que las conversaciones nunca salen del dispositivo, ya sea tu teléfono o el equipo de escritorio al que te conectes. La excepción es la búsqueda web opcional: si la activas, la consulta va a search.askarbiter.ai, que gestiona el desarrollador.',
+          'El soporte de modelos se centra en familias ligeras de código abierto: Gemma, Llama, DeepSeek, Qwen y Mistral. Son las mismas familias de modelos usadas en la mayoría de apps y herramientas de LLM local, lo que significa que el techo práctico de calidad lo marca el tamaño de modelo que tu iPhone (o el equipo de escritorio conectado) puede ejecutar, no un modelo propietario exclusivo de Arbiter. El desarrollador enumera 44 modelos, 24 en formato GGUF y 20 en MLX, incluidos modelos de visión y de razonamiento.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
             text:
-              'Arbiter es una app gratuita para iPhone que ejecuta modelos de lenguaje de código abierto en el dispositivo o se conecta a modelos más potentes en tu propia PC o Mac, sin cuentas ni servidores.',
+              'Arbiter es una app gratuita para iPhone que ejecuta modelos de lenguaje de código abierto en el dispositivo o se conecta a modelos más potentes en tu propia PC o Mac, sin cuenta. La búsqueda web opcional usa un servidor del desarrollador.',
           },
           {
             type: 'plain-terms',
@@ -1228,11 +1334,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Arbiter ofrece dos caminos para el chat de IA, ambos diseñados para mantener los datos fuera de servidores de terceros:',
         ],
         items: [
-          '**Modelos en el dispositivo** — descarga un modelo ligero de código abierto (Gemma, Llama, DeepSeek, Qwen o Mistral) directamente en la app y ejecuta la inferencia en tu iPhone. No se necesita conexión a internet una vez descargado el modelo, y ningún servidor de terceros ve tu conversación.',
+          '**Modelos en el dispositivo** — descarga un modelo ligero de código abierto (Gemma, Llama, DeepSeek, Qwen o Mistral) directamente en la app y ejecuta la inferencia en tu iPhone. No se necesita conexión a internet una vez descargado el modelo, y ningún servidor de terceros ve tu conversación. Esto se aplica con la búsqueda web desactivada.',
           '**Conectarse a un modelo de escritorio más potente** — si la calidad del modelo en el dispositivo no basta para una tarea, Arbiter puede conectarse a modelos que corren en tu propia PC o Mac mediante herramientas como LM Studio u Ollama, o mediante la app complementaria independiente "Arbiter for Mac". La inferencia ocurre en el equipo de escritorio que tú controlas; el teléfono actúa como interfaz. Esto evita la disyuntiva entre limitarte a lo que un teléfono puede ejecutar o enviar tus prompts a una API en la nube.',
           '**Resúmenes de documentos** — puedes subir documentos en tu dispositivo y hacer que Arbiter genere resúmenes y extraiga puntos clave, sin subir primero el archivo a un servicio en la nube.',
+          '**Configurar la conexión con el ordenador** — el teléfono y el ordenador deben estar en la misma red. En LM Studio, activa «Serve on Local Network» en los ajustes del servidor. Ollama solo escucha en el propio ordenador por defecto, así que asigna 0.0.0.0 a la variable OLLAMA_HOST. Después introduce el host y el puerto del ordenador en Arbiter. Abrir cualquiera de estos servidores a la red permite que otros equipos accedan a él: hazlo solo en una red de confianza y activa la autenticación cuando exista.',
+          '**Arbiter for Mac como servidor** — instala un modelo MLX en el Mac, abre Serve Model e inicia el servidor (puerto 8080 por defecto). La documentación del desarrollador indica que el servidor no tiene autenticación integrada: úsalo solo en una red de confianza.',
         ],
-        note: 'La versión mínima exacta de iOS, el tamaño de descarga por modelo, y la lista completa de variantes de modelos de código abierto soportadas no están publicadas en detalle por el desarrollador. Verifica los detalles actuales en la ficha de la App Store o en [askarbiter.ai](https://www.askarbiter.ai/) antes de confiar en un modelo específico para un dispositivo específico. Última verificación frente a la ficha de la App Store el 2026-09-04.',
+        note: 'La ficha de la App Store exige iOS 18.4 o posterior en iPhone y macOS 15 o posterior en Mac. El tamaño de descarga depende del modelo; compruébalo en la app antes de descargarlo.',
       },
       features: {
         id: 'features',
@@ -1242,7 +1350,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Conexión con equipo de escritorio para modelos más grandes.** Conéctate a LM Studio u Ollama que corran en tu propia PC o Mac, o a la app complementaria "Arbiter for Mac", para acceder a modelos más capaces de los que un iPhone puede ejecutar por sí solo, manteniendo la inferencia en hardware que tú controlas.',
           '**Resúmenes de documentos.** Sube un documento en tu dispositivo y obtén un resumen y puntos clave, procesados en el dispositivo en lugar de mediante una subida a la nube.',
           '**Sin cuentas.** No hay registro, inicio de sesión ni sistema de cuentas: abres la app y empiezas a usarla.',
-          '**Sin recolección de datos, según las afirmaciones del desarrollador.** El desarrollador declara que las conversaciones nunca salen del dispositivo, y que Arbiter no opera servidores propios para procesar o almacenar tus chats.',
+          '**Sin recolección de datos, según las afirmaciones del desarrollador.** El desarrollador declara que las conversaciones nunca salen del dispositivo, y que Arbiter no opera servidores propios para procesar o almacenar tus chats. Según la política de privacidad, la app no envía analíticas de uso al desarrollador.',
+          '**Tus propios modelos.** Busca en Hugging Face desde la app o importa archivos GGUF y carpetas MLX compatibles que ya estén en el dispositivo.',
+          '**Imágenes.** Pregunta a modelos de visión sobre fotos y genera imágenes en el dispositivo con Stable Diffusion.',
+          '**Más formatos.** Puedes adjuntar archivos PDF, DOCX, RTF, HTML, Markdown, CSV, JSON, de código y de texto.',
+          '**Herramientas y extras.** Conecta servidores MCP, activa la búsqueda web en cada mensaje, usa Apple Foundation Model en dispositivos compatibles, pregunta con Atajos de Siri y compara modelos en tu propio hardware.',
         ],
       },
       hardwareAndPricing: {
@@ -1254,17 +1366,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Aspecto': 'Hardware mínimo recomendado',
             'Lo que declara Arbiter': 'iPhone 13 Pro o posterior, o cualquier dispositivo con al menos 6GB de RAM, para un rendimiento fluido.',
-            'Qué significa en la práctica': 'Los iPhone más antiguos o con menos RAM pueden seguir ejecutando la app, pero las respuestas de los modelos en el dispositivo pueden ser más lentas, o quizás te limites a modelos más pequeños. Si tu iPhone es anterior al 13 Pro y tiene menos de 6GB de RAM, apóyate en la conexión con equipo de escritorio en lugar de la inferencia en el dispositivo.',
+            'Qué significa en la práctica': 'Según la ficha de la App Store, los iPhone antiguos o con poca RAM pueden sufrir problemas de memoria o cierres. En ese caso, usa modelos más pequeños o la conexión con el ordenador.',
           },
           {
             'Aspecto': 'Plataforma',
-            'Lo que declara Arbiter': 'iOS / iPhone. Hay una app complementaria, "Arbiter for Mac", disponible para conectarse a modelos más grandes.',
-            'Qué significa en la práctica': 'No hay versión para Android ni Windows. Arbiter for Mac se describe específicamente como una forma de acceder a modelos más potentes desde tu teléfono: trátala como un punto de conexión más que como una app de chat completa y confirmada para Mac hasta que el desarrollador la documente como tal.',
+            'Lo que declara Arbiter': 'iPhone y iPad (iOS 18.4 o posterior) y Mac (macOS 15 o posterior), según la ficha de la App Store.',
+            'Qué significa en la práctica': 'No hay versión para Android ni Windows. En Mac, Arbiter ejecuta modelos por sí mismo y puede servirlos a tu iPhone por la red local.',
           },
           {
             'Aspecto': 'Precio',
-            'Lo que declara Arbiter': 'Gratuita, con compras opcionales dentro de la app. Categoría: Productividad.',
-            'Qué significa en la práctica': 'Puedes instalar y usar la app sin pagar. Los niveles específicos de compras dentro de la app, sus precios y lo que desbloquean no están publicados en el material fuente de esta reseña; consulta la ficha actual de la App Store para conocer el precio vigente antes de asumir que una función concreta es gratuita o de pago.',
+            'Lo que declara Arbiter': 'Gratis. Las compras dentro de la app son propinas opcionales de 1,99, 4,99, 9,99 y 19,99 US$ (App Store de EE. UU.). Categoría: Productividad.',
+            'Qué significa en la práctica': 'Puedes usar la app sin pagar y no hay suscripción. Los precios varían según la tienda de cada país.',
           },
           {
             'Aspecto': 'Almacenamiento para modelos en el dispositivo',
@@ -1281,8 +1393,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Ventaja': 'Privacidad por diseño',
-            'Qué significa en el uso real': 'Sin cuentas, sin servidores operados por Arbiter que procesen tus chats, según el diseño declarado por el desarrollador: las conversaciones permanecen en tu dispositivo o en el equipo de escritorio al que te conectes.',
-            'Limitación / advertencia': 'Esta reseña se basa en las afirmaciones declaradas por el desarrollador y no en una auditoría independiente de terceros; revisa la política de privacidad vigente en la App Store antes de manejar información sensible.',
+            'Qué significa en el uso real': 'Sin cuenta ni analíticas de uso; según el desarrollador, chats y archivos se quedan en tu dispositivo o van al ordenador al que te conectas.',
+            'Limitación / advertencia': 'Este análisis se basa en lo que declara el desarrollador, no en una auditoría independiente. La búsqueda web opcional envía tu consulta a su servidor: déjala desactivada en temas sensibles.',
           },
           {
             'Ventaja': 'Funciona completamente offline una vez descargado un modelo',
@@ -1291,7 +1403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Ventaja': 'No requiere costo recurrente',
-            'Qué significa en el uso real': 'Descarga gratuita, compras opcionales dentro de la app: no estás obligado a una suscripción para usar la app principal.',
+            'Qué significa en el uso real': 'Descarga gratuita sin suscripción; las compras dentro de la app son propinas opcionales.',
             'Limitación / advertencia': 'La inferencia en el dispositivo consume batería y capacidad de procesamiento de tu iPhone; los modelos grandes pueden correr lentamente en dispositivos más antiguos o con menos RAM.',
           },
           {
@@ -1302,12 +1414,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Ventaja': 'Resúmenes de documentos en el dispositivo',
             'Qué significa en el uso real': 'Obtén resúmenes y puntos clave de archivos sin subirlos a un servicio en la nube.',
-            'Limitación / advertencia': 'La calidad del resumen depende del tamaño de modelo en el dispositivo que elijas; los formatos de archivo soportados y la longitud máxima de documento no están detallados por el desarrollador en materiales públicos.',
+            'Limitación / advertencia': 'La calidad del resumen depende del modelo elegido y de cuánto texto cabe en su ventana de contexto.',
           },
           {
-            'Ventaja': 'Lista de modelos simple y curada',
-            'Qué significa en el uso real': 'Gemma, Llama, DeepSeek, Qwen y Mistral cubren una variedad de familias de modelos de código abierto sin que tengas que buscar tú mismo en Hugging Face.',
-            'Limitación / advertencia': 'La lista exacta de tamaños/variantes específicos de modelo y si se soporta la importación de archivos GGUF personalizados no se especifica en el material fuente de esta reseña; consulta la ficha actual de la App Store para conocer la lista de modelos vigente.',
+            'Ventaja': 'Amplia elección de modelos',
+            'Qué significa en el uso real': 'Un catálogo de 44 modelos según el desarrollador, más búsqueda en Hugging Face e importación GGUF o MLX.',
+            'Limitación / advertencia': 'No todos los modelos caben en la memoria de un teléfono; los archivos muy grandes pueden no cargarse.',
           },
         ],
       },
@@ -1319,17 +1431,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': 'Arbiter',
-            'Ideal para': 'Usuarios de iPhone que quieren chat en el dispositivo más la opción de acceder a modelos más grandes en su propia PC/Mac',
+            'Ideal para': 'Usuarios de Apple que quieren chat local y la opción de usar modelos más grandes en su PC o Mac',
             'Nivel de configuración': 'Mínimo para chat en el dispositivo; más configuración para conectarse a LM Studio/Ollama/Arbiter for Mac',
-            'Enfoque de plataforma': 'Solo iOS/iPhone, con una app complementaria para Mac para conectarse a modelos más grandes',
-            'Limitación clave': 'Sin app para Android ni Windows; los niveles de compras dentro de la app no están detallados públicamente',
+            'Enfoque de plataforma': 'iPhone, iPad y Mac',
+            'Limitación clave': 'Sin app para Android ni Windows; la conexión con un ordenador funciona en la red local',
           },
           {
             'App': '[Loci](/es/power-local-llm/loci-ai-review-offline-local-ai)',
             'Ideal para': 'Chat privado multiplataforma de baja fricción',
             'Nivel de configuración': 'Mínimo (descargar, chatear)',
             'Enfoque de plataforma': 'iPhone/iPad/Android/Mac/Windows (5 plataformas)',
-            'Limitación clave': 'Biblioteca curada de ~10 modelos; no permite importar archivos GGUF',
+            'Limitación clave': 'Biblioteca de unos 10 modelos; importación GGUF no documentada',
           },
           {
             'App': 'Private LLM',
@@ -1342,8 +1454,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'App': 'PocketPal AI',
             'Ideal para': 'Usuarios que quieren importación completa de GGUF y control del modelo',
             'Nivel de configuración': 'Medio (gratis, pero requiere buscar los archivos de modelo)',
-            'Enfoque de plataforma': 'iPhone/iPad, con algo de soporte para Android',
+            'Enfoque de plataforma': 'iPhone, iPad y Android',
             'Limitación clave': 'Requiere familiaridad con archivos GGUF y selección manual de modelos',
+          },
+          {
+            'App': '[Locally AI](/es/power-local-llm/locally-ai-review)',
+            'Ideal para': 'Usuarios de LM Studio que quieren llegar a su ordenador desde cualquier lugar',
+            'Nivel de configuración': 'Bajo (app gratuita, más LM Link configurado en LM Studio)',
+            'Enfoque de plataforma': 'iPhone, iPad y Mac',
+            'Limitación clave': 'El acceso remoto está pensado para LM Studio; sin app para Android ni Windows',
           },
         ],
       },
@@ -1362,10 +1481,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Quién no debería usar Arbiter',
         items: [
-          '**Usuarios de Android o Windows.** Arbiter es solo para iOS/iPhone; no hay app nativa para Android o Windows en el material fuente de esta reseña.',
+          '**Usuarios de Android o Windows.** Arbiter solo funciona en dispositivos Apple.',
           '**Usuario que espera razonamiento de nivel frontera en la nube puramente en el dispositivo.** Los modelos en el dispositivo de las familias Gemma, Llama, DeepSeek, Qwen y Mistral que corren en un iPhone enfrentan el mismo techo de número de parámetros que cualquier otra app de IA local en teléfono; para los modelos más grandes aún necesitas conectarte a un equipo de escritorio o usar un servicio en la nube.',
           '**Usuario con un iPhone más antiguo, por debajo del nivel de hardware recomendado.** Los dispositivos anteriores al iPhone 13 Pro, o con menos de 6GB de RAM, pueden experimentar un rendimiento en el dispositivo más lento.',
-          '**Usuario que quiere hoy una app de chat para Mac madura y completamente documentada.** "Arbiter for Mac" se describe como una forma de conectarse a modelos más grandes desde tu teléfono; el material fuente no confirma que sea una aplicación de chat completa e independiente para Mac por derecho propio.',
+          '**Quien quiera llegar a su ordenador desde cualquier lugar.** La conexión de Arbiter está descrita para la red local. La [app Locally con LM Link](https://lmstudio.ai/blog/locally-lm-link), de LM Studio, está hecha para el acceso remoto.',
           '**Usuario que maneja información muy sensible y necesita una afirmación de privacidad auditada de forma independiente.** El posicionamiento de Arbiter sin cuentas, sin servidores y sin recolección de datos es el diseño declarado por el desarrollador; revisa la política de privacidad vigente en la ficha de la App Store antes de confiar en ella para trabajo confidencial.',
         ],
       },
@@ -1379,7 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Arbiter es realmente privada?',
-            a: 'El diseño declarado por el desarrollador es sin cuentas, sin servidores y sin recolección de datos: las conversaciones están diseñadas para no salir nunca del dispositivo que estés usando, ya sea tu iPhone o un equipo de escritorio al que te conectes. Como con cualquier afirmación de privacidad, revisa la política de privacidad vigente en la ficha de la App Store antes de usarla para información sensible, ya que esta reseña se basa en las afirmaciones públicas del desarrollador y no en una auditoría independiente.',
+            a: 'Según el desarrollador, no hay cuentas ni recopilación de datos, y las conversaciones se quedan en tu dispositivo o en el ordenador conectado. La búsqueda web opcional es la excepción al procesamiento local: la consulta se envía al servidor de búsqueda del desarrollador. Este análisis se basa en sus declaraciones, no en una auditoría independiente.',
           },
           {
             q: '¿Arbiter funciona sin conexión a internet?',
@@ -1387,31 +1506,51 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué iPhone necesito para que Arbiter funcione sin problemas?',
-            a: 'El desarrollador recomienda un iPhone 13 Pro o posterior, o cualquier dispositivo con al menos 6GB de RAM, para un rendimiento fluido. Los iPhone más antiguos o con menos RAM pueden seguir ejecutando la app, pero podrían ver respuestas en el dispositivo más lentas, especialmente con modelos más grandes.',
+            a: 'El desarrollador recomienda un iPhone 13 Pro o posterior, o un dispositivo con al menos 6 GB de RAM. La ficha de la App Store exige iOS 18.4 o posterior y advierte de que los dispositivos antiguos pueden sufrir problemas de memoria o cierres.',
           },
           {
             q: '¿Qué modelos de IA soporta Arbiter?',
-            a: 'Arbiter soporta modelos ligeros de código abierto: Gemma, Llama, DeepSeek, Qwen y Mistral. Estos corren localmente en el dispositivo. Para modelos más potentes, Arbiter puede conectarse a LM Studio u Ollama que corran en tu propia PC o Mac, o a la app complementaria Arbiter for Mac.',
+            a: 'El desarrollador enumera 44 modelos, entre ellos Gemma, Llama, DeepSeek, Qwen, Mistral, Phi y Granite. La versión 0.3.0 añade la búsqueda en Hugging Face y la importación de tus archivos GGUF y carpetas MLX. Apple Foundation Model está disponible en dispositivos compatibles.',
           },
           {
             q: '¿Cómo funciona la conexión con LM Studio u Ollama?',
-            a: 'En lugar de ejecutar un modelo directamente en tu iPhone, Arbiter puede conectarse a un modelo que ya corre en tu propia PC o Mac mediante LM Studio, Ollama, o la app complementaria Arbiter for Mac. La inferencia ocurre en el equipo de escritorio que tú controlas, y la interfaz del teléfono de Arbiter envía y recibe mensajes con él, así que obtienes acceso a modelos más grandes y capaces de los que tu iPhone puede ejecutar por sí solo, sin una API en la nube de terceros de por medio.',
+            a: 'Ejecuta LM Studio u Ollama en tu ordenador, permite el acceso desde la red local (opción «Serve on Local Network» en LM Studio o variable OLLAMA_HOST en Ollama) e introduce el host y el puerto en Arbiter. El modelo corre en el ordenador y el teléfono hace de pantalla de chat. Ambos deben estar en la misma red.',
           },
           {
             q: '¿Arbiter cuesta dinero?',
-            a: 'Arbiter es gratuita para descargar, con compras opcionales dentro de la app. Aparece en la categoría Productividad de la App Store. Los niveles específicos de compras dentro de la app y sus precios no están detallados en el material fuente de esta reseña; consulta la ficha actual de la App Store para conocer el precio vigente.',
+            a: 'La descarga es gratuita y no hay suscripción. Las compras dentro de la app son propinas opcionales: 1,99, 4,99, 9,99 y 19,99 US$ en la App Store de EE. UU.',
           },
           {
             q: '¿Arbiter puede resumir documentos?',
-            a: 'Sí. Puedes subir documentos en tu dispositivo y Arbiter generará resúmenes y extraerá puntos clave, procesados en el dispositivo en lugar de mediante una subida a la nube.',
+            a: 'Sí. Puedes adjuntar archivos PDF, DOCX, RTF, HTML, Markdown, CSV, JSON, de código y de texto y pedir un resumen o los puntos clave. Los procesa el modelo con el que conversas, en el dispositivo o en el ordenador conectado.',
           },
           {
             q: '¿Existe una versión para Android o Windows de Arbiter?',
-            a: 'No. Arbiter está disponible para iOS/iPhone. Existe una app complementaria independiente, "Arbiter for Mac", para conectarse a modelos más potentes, pero no hay cliente para Android o Windows en el material fuente de esta reseña.',
+            a: 'No. Arbiter funciona en iPhone, iPad y Mac. El desarrollador no ofrece versión para Android ni Windows.',
           },
           {
             q: '¿Cómo se compara Arbiter con Loci o Private LLM?',
-            a: 'Loci funciona en cinco plataformas (iPhone, iPad, Android, Mac, Windows) con una biblioteca de modelos curada y una configuración mínima. Private LLM es solo para Apple, con una biblioteca de modelos más grande (más de 140 modelos) y más control de cuantización, vendida como compra única. Arbiter está enfocada en iPhone, con una lista de modelos más pequeña y simple (Gemma, Llama, DeepSeek, Qwen, Mistral), pero añade la opción de conectarse directamente a LM Studio, Ollama, o tu propia Mac para modelos más grandes, una combinación que no todos los competidores ofrecen de la misma forma.',
+            a: 'Loci cubre iPhone, iPad, Android, Mac y Windows con una biblioteca de modelos seleccionados. Private LLM es solo para Apple, anuncia más de 140 modelos y es de compra única. Arbiter es solo para Apple, gratuito, importa archivos GGUF y MLX y se conecta en tu red con LM Studio, Ollama o Arbiter for Mac.',
+          },
+          {
+            q: '¿La búsqueda web de Arbiter envía datos fuera del dispositivo?',
+            a: 'Sí, cuando la activas. Está desactivada por defecto y se activa mensaje a mensaje; según la documentación, solo la consulta, no toda la conversación, se envía a search.askarbiter.ai.',
+          },
+          {
+            q: '¿Hay opiniones de usuarios sobre Arbiter?',
+            a: 'La App Store de EE. UU. muestra una media de 4,7 sobre 5 con 18 valoraciones. Es una muestra pequeña, así que tómala como una señal inicial. PromptQuorum no ha probado la app.',
+          },
+          {
+            q: '¿Puedo usar Arbiter con mi ordenador fuera de casa?',
+            a: 'El desarrollador describe la conexión con el ordenador solo para la red local. Para acceder desde fuera, LM Studio ofrece LM Link en su app Locally, con cifrado de extremo a extremo según LM Studio.',
+          },
+          {
+            q: '¿Sigue aplicándose el RGPD si uso Arbiter?',
+            a: 'Sí. El procesamiento local reduce las transferencias a terceros, pero por sí solo no hace que un uso cumpla el RGPD; la búsqueda web y la descarga de modelos usan la red. Revisa la política de privacidad y, para uso profesional, busca asesoramiento legal.',
+          },
+          {
+            q: '¿Sirve Arbiter para uso empresarial?',
+            a: 'Puede servir para tareas internas sencillas en las que los datos deban quedarse en equipos de la empresa. Antes de implantarla, el área de TI debe revisar la política de privacidad, el servidor de Mac sin autenticación y las normas internas; este análisis se basa en declaraciones del desarrollador y no es una auditoría de seguridad.',
           },
         ],
       },
@@ -1419,7 +1558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Vale la pena instalar Arbiter si quieres una app gratuita para iPhone, sin cuenta, para chat de IA privado y resúmenes de documentos, con una vía de escape genuina cuando la calidad del modelo en el dispositivo no basta: conectarte a LM Studio, Ollama, o tu propia Mac mediante la app complementaria Arbiter for Mac. El posicionamiento de privacidad del desarrollador —sin cuentas, sin servidores, sin recolección de datos— es exactamente el diseño que buscan la mayoría de usuarios de IA móvil preocupados por la privacidad, aunque, como con cualquier app de un solo desarrollador, vale la pena revisar tú mismo la política de privacidad vigente en la App Store antes de confiarle material sensible. El nivel de hardware recomendado (iPhone 13 Pro o posterior, o 6GB+ de RAM) es realista para la mayoría de los iPhone recientes. Donde Arbiter es más débil es en amplitud: es solo para iPhone, la app complementaria Arbiter for Mac no está confirmada como una app de chat completa e independiente para Mac, y los detalles sobre precios de compras dentro de la app y variantes exactas de modelos no están publicados en detalle. Los usuarios que quieran una app madura y multiplataforma con una biblioteca de modelos curada más grande deberían mirar también Loci; los usuarios que quieran el máximo control de modelo y cuantización en dispositivos Apple deberían mirar Private LLM. Para un usuario centrado en iPhone que quiere chat simple en el dispositivo más la opción de acceder a modelos más grandes en su propio hardware, Arbiter cubre un vacío real.',
+          'Arbiter merece la instalación si usas dispositivos Apple y quieres chat con IA local y resúmenes de documentos gratis y sin cuenta, con acceso a modelos más grandes en tu ordenador mediante LM Studio, Ollama o Arbiter for Mac. La versión 0.3.0 cubre una carencia: ya puedes importar tus modelos GGUF y MLX. Los límites son claros: sin versión para Android ni Windows, una conexión pensada para la red local y un servidor de Mac sin autenticación integrada. La privacidad descansa en lo que declara el desarrollador, y la búsqueda web opcional sale del dispositivo. Para Android o Windows, mira Loci; en Apple, si quieres control a fondo de la cuantización, compara con Private LLM.',
       },
       sources: {
         id: 'sources',
@@ -1429,6 +1568,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Sitio oficial de Arbiter (askarbiter.ai)](https://www.askarbiter.ai/) — resumen del producto y funciones.',
           '[Loci en la App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — para comparar, una app de IA en el dispositivo multiplataforma.',
           '[Sitio oficial de Private LLM](https://privatellm.app/en) — para comparar, una app de LLM local solo para Apple con una biblioteca de modelos más grande.',
+          '[Política de privacidad de Arbiter](https://www.askarbiter.ai/privacy/) — tratamiento de datos y búsqueda web (en inglés).',
+          '[Documentación de Arbiter](https://www.askarbiter.ai/documentation) — servidor de Mac, red local y catálogo (en inglés).',
+          '[LM Studio: servir en la red local](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — configuración del ordenador (en inglés).',
+          '[FAQ de Ollama](https://docs.ollama.com/faq) — acceso de red con OLLAMA_HOST (en inglés).',
+          '[LM Studio: Locally y LM Link](https://lmstudio.ai/blog/locally-lm-link) — alternativa de acceso remoto (en inglés).',
         ],
       },
       relatedReading: {
@@ -1449,7 +1593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'Reseña de Arbiter Local AI Chat (2026): IA privada sin conexión para iPhone',
       'description': 'Reseña de Arbiter: ¿vale la pena esta app de chat IA offline centrada en la privacidad en iPhone? Modelos en el dispositivo, resúmenes de documentos, conexión con LM Studio/Ollama, requisitos de hardware y precio.',
       'datePublished': '2026-09-04',
-      'dateModified': '2026-09-04',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -1486,19 +1630,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-04',
-    dateModified: '2026-09-04',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/arbiter-local-ai-chat-review-hero-pt.webp',
     title: 'Análise do Arbiter Local AI Chat: IA Offline Privada para iPhone',
     seoTitle: 'Arbiter AI: Análise do Chat Offline Privado no iPhone',
     intro:
-      'O Arbiter, desenvolvido por Jordan Stone, é um assistente de IA voltado para privacidade no iPhone, construído em torno de uma única premissa, segundo o desenvolvedor: suas conversas nunca saem do seu dispositivo. Você pode baixar e rodar modelos leves de código aberto (Gemma, Llama, DeepSeek, Qwen, Mistral) diretamente no seu iPhone, ou se conectar a modelos mais potentes rodando no seu próprio PC ou Mac por meio de ferramentas como LM Studio, Ollama, ou o aplicativo complementar separado "Arbiter for Mac". Não há contas, não há servidores e não há coleta de dados — o app foi projetado para que as conversas, e qualquer documento enviado para resumo, permaneçam no dispositivo que você está usando. A pergunta prática para quem está comparando apps de chat no dispositivo é se o Arbiter entrega recursos suficientes em hardware de iPhone para ser um app do dia a dia de verdade, ou se ele é melhor usado como a interface privada para modelos maiores rodando em outro lugar.',
+      'O Arbiter, desenvolvido por Jordan Stone, é um assistente de IA voltado para privacidade no iPhone, construído em torno de uma única premissa, segundo o desenvolvedor: suas conversas nunca saem do seu dispositivo. Você pode baixar e rodar modelos leves de código aberto (Gemma, Llama, DeepSeek, Qwen, Mistral) diretamente no seu iPhone, ou se conectar a modelos mais potentes rodando no seu próprio PC ou Mac por meio de ferramentas como LM Studio, Ollama, ou o aplicativo complementar separado "Arbiter for Mac". Segundo o desenvolvedor, não há contas nem coleta de dados, e o app foi projetado para que as conversas, e qualquer documento enviado para resumo, permaneçam no dispositivo que você está usando. A pergunta prática para quem está comparando apps de chat no dispositivo é se o Arbiter entrega recursos suficientes em hardware de iPhone para ser um app do dia a dia de verdade, ou se ele é melhor usado como a interface privada para modelos maiores rodando em outro lugar. Há duas ressalvas para a versão atual, 0.3.0, lançada em 16 de novembro de 2026: o Arbiter também funciona no iPad e no Mac, e a busca na web opcional, desativada por padrão, envia a consulta a um servidor do desenvolvedor.',
     metaDescription:
       'Análise do Arbiter: vale a pena esse app de chat de IA offline focado em privacidade no iPhone? Modelos no dispositivo, resumos de documentos, conexão com LM Studio/Ollama, requisitos de hardware e preços.',
     twitterDescription:
-      'Análise do Arbiter Local AI Chat 2026: rode modelos de código aberto no dispositivo no iPhone, ou conecte-se ao LM Studio/Ollama/Arbiter for Mac para modelos maiores. Sem contas, sem servidores, sem coleta de dados.',
+      'Análise do Arbiter: modelos abertos no iPhone, iPad ou Mac, importação GGUF e MLX ou conexão com LM Studio, Ollama ou Arbiter for Mac. Sem conta; busca na web opcional.',
     audience:
       'Usuários de iPhone que estão decidindo se devem usar o Arbiter para chat de IA privado e offline e resumo de documentos — cobre suporte a modelos no dispositivo, requisitos de hardware, conexão com ferramentas de inferência para desktop e como ele se compara a outros apps móveis de IA local.',
     readTime: '7 min de leitura',
@@ -1518,23 +1662,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'arbiter app privacidade ia',
       'rodar ia local no iphone arbiter',
     ],
-    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral'],
+    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral', 'Phi', 'Granite'],
     current_hardware_mentioned: ['iPhone 13 Pro', 'iPhone'],
     leadAnswerBlock:
-      '**O Arbiter é mais interessante se você quer um app de chat para iPhone sem conta e sem servidor, que mantém conversas e documentos enviados inteiramente no dispositivo, com a opção de recorrer a modelos mais potentes quando precisar.** Em um iPhone 13 Pro ou mais recente (ou qualquer dispositivo com pelo menos 6GB de RAM), ele roda modelos leves de código aberto — Gemma, Llama, DeepSeek, Qwen e Mistral — localmente para chat e resumos de documentos. Quando a qualidade dos modelos no dispositivo não é suficiente, o Arbiter pode se conectar a modelos mais potentes rodando no seu próprio PC ou Mac por meio do LM Studio, Ollama, ou do aplicativo complementar separado "Arbiter for Mac", assim você obtém uma resposta de um modelo maior sem enviar nada para um servidor de terceiros. É gratuito, com compras opcionais dentro do app. Usuários que querem a maior biblioteca de modelos possível, controle profundo de quantização, ou uma presença multiplataforma madura (Android, Windows) devem comparar com apps de LLM local mais estabelecidos.',
+      '**O Arbiter faz mais sentido se você quer um app de chat gratuito e sem conta, que mantém conversas e documentos nos seus próprios dispositivos e pode usar modelos maiores no seu computador.** Ele funciona no iPhone, iPad e Mac; para bom desempenho no iPhone, o desenvolvedor recomenda um iPhone 13 Pro ou mais novo, ou pelo menos 6 GB de RAM. Segundo o desenvolvedor, o catálogo tem 44 modelos, entre eles Gemma, Llama, DeepSeek, Qwen, Mistral, Phi e Granite, e a versão 0.3.0 adiciona busca no Hugging Face e importação de GGUF e MLX. Ele também se conecta, na sua rede local, ao LM Studio, Ollama ou Arbiter for Mac. As compras no app são gorjetas opcionais. Se você precisa de Android ou Windows, procure outro app.',
     quickAnswerTop: {
       pt: {
         question: 'Devo usar o Arbiter para IA privada e offline no iPhone?',
         answer:
-          'Use o Arbiter se você quer um app gratuito para iPhone, sem conta, para chat de IA no dispositivo e resumo de documentos, com a opção de se conectar a modelos maiores no seu próprio PC ou Mac. Não use se precisar de suporte a Android ou Windows, uma biblioteca de modelos curada muito grande, ou qualidade de raciocínio de ponta que hoje só a IA em nuvem oferece.',
+          'Use o Arbiter se você quer um app gratuito e sem conta para chat com IA local e resumos de documentos no iPhone, iPad ou Mac, com a opção de usar modelos maiores no seu computador. Evite-o se você precisa de Android ou Windows, de acesso ao computador fora da sua rede ou do raciocínio dos maiores modelos em nuvem.',
         bullets: [
-          'Gratuito com compras opcionais dentro do app; nenhuma assinatura é necessária para usar os recursos principais.',
-          'Sem contas, sem servidores — conversas e documentos enviados permanecem no dispositivo, segundo as afirmações do desenvolvedor.',
-          'Roda Gemma, Llama, DeepSeek, Qwen e Mistral localmente no iPhone; pode se conectar ao LM Studio, Ollama ou Arbiter for Mac para modelos maiores.',
-          'Hardware recomendado: iPhone 13 Pro ou mais recente, ou qualquer dispositivo com pelo menos 6GB de RAM, para desempenho fluido.',
-          'Somente iOS/iPhone; o complemento "Arbiter for Mac" serve para se conectar a modelos maiores, não é um app de chat completo e independente para Mac confirmado.',
+          'Grátis, sem assinatura. As compras no app são gorjetas opcionais de US$ 1,99 a US$ 19,99 (App Store dos EUA).',
+          'Sem conta. Segundo o desenvolvedor, chats e documentos ficam nos seus dispositivos; a busca na web opcional envia a consulta ao servidor de busca dele.',
+          'Catálogo de 44 modelos segundo o desenvolvedor, mais busca no Hugging Face e importação GGUF ou MLX; conecta-se ao LM Studio, Ollama ou Arbiter for Mac.',
+          'Hardware de iPhone recomendado: iPhone 13 Pro ou mais novo, ou pelo menos 6 GB de RAM; a App Store exige iOS 18.4 ou posterior.',
+          'Funciona no iPhone, iPad e Mac. Não há versão para Android nem Windows.',
         ],
-        updatedDate: '2026-09-04',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1558,28 +1702,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Resumo',
         isTldr: true,
         items: [
-          'O Arbiter é um app gratuito para iPhone de chat de IA no dispositivo, desenvolvido por Jordan Stone, posicionado como focado em privacidade: sem contas, sem servidores, sem coleta de dados.',
-          'Ele suporta modelos leves de código aberto localmente — Gemma, Llama, DeepSeek, Qwen e Mistral.',
+          'O Arbiter é um app gratuito para iPhone de chat de IA no dispositivo, desenvolvido por Jordan Stone, posicionado como focado em privacidade: sem contas, sem servidores, sem coleta de dados. É o que o desenvolvedor declara; a busca na web opcional é a exceção.',
+          'Ele executa localmente modelos abertos como Gemma, Llama, DeepSeek, Qwen e Mistral, e desde a versão 0.3.0 você pode importar arquivos GGUF e pastas MLX próprios.',
           'Você também pode se conectar a modelos mais potentes rodando no seu próprio PC ou Mac por meio do LM Studio, Ollama, ou do complemento separado "Arbiter for Mac", em vez de uma API em nuvem de terceiros.',
           'Você pode enviar documentos para obter resumos e principais insights, processados no dispositivo.',
           'Hardware recomendado: iPhone 13 Pro ou mais recente, ou qualquer dispositivo com pelo menos 6GB de RAM, para desempenho fluido.',
-          'Preços: gratuito com compras opcionais dentro do app. Categoria: Produtividade.',
-          'Somente iOS/iPhone para o app principal; o Arbiter for Mac é descrito como uma forma de se conectar a modelos maiores, não confirmado como um cliente de chat completo e independente para Mac.',
+          'Preço: grátis, sem assinatura; as compras no app são gorjetas opcionais. Categoria: Produtividade.',
+          'Plataformas: iPhone, iPad e Mac. Sem versão para Android ou Windows.',
         ],
       },
       whatIsArbiter: {
         id: 'what-is-arbiter',
         title: 'O Que É o Arbiter',
         content: [
-          'O Arbiter é um assistente de IA offline focado em privacidade para iPhone, desenvolvido por Jordan Stone e listado na App Store como "Arbiter - Local AI Chat" (id6747954532), com um site oficial em [askarbiter.ai](https://www.askarbiter.ai/). O app é gratuito para baixar, com compras opcionais dentro do app, e está listado na categoria Produtividade.',
-          'A escolha central de design é que o Arbiter não exige uma conta e não depende de servidores próprios do Arbiter para processar suas conversas: ele roda um modelo diretamente no seu iPhone, ou se conecta a um modelo rodando em hardware que você controla (seu próprio PC ou Mac). A posição declarada pelo desenvolvedor é que as conversas nunca saem do dispositivo — seja o seu telefone, seja o computador desktop ao qual você o conecta.',
-          'O suporte a modelos se concentra em famílias leves de código aberto: Gemma, Llama, DeepSeek, Qwen e Mistral. Essas são as mesmas famílias de modelos usadas na maioria dos apps e ferramentas de LLM local, o que significa que o teto prático de qualidade é definido pelo tamanho do modelo que o seu iPhone (ou desktop conectado) consegue rodar, não por um modelo proprietário exclusivo do Arbiter.',
+          'O Arbiter é um assistente de IA offline com foco em privacidade, desenvolvido por Jordan Stone e publicado na App Store como "Arbiter - Local AI Chat", com site em [askarbiter.ai](https://www.askarbiter.ai/). O app é gratuito, está na categoria Produtividade e a versão atual é a 0.3.0, lançada em 16 de novembro de 2026. Funciona no iPhone, iPad e Mac.',
+          'A escolha central de design é que o Arbiter não exige uma conta e não depende de servidores próprios do Arbiter para processar suas conversas: ele roda um modelo diretamente no seu iPhone, ou se conecta a um modelo rodando em hardware que você controla (seu próprio PC ou Mac). A posição declarada pelo desenvolvedor é que as conversas nunca saem do dispositivo — seja o seu telefone, seja o computador desktop ao qual você o conecta. A exceção é a busca na web opcional: quando ativada, a consulta vai para search.askarbiter.ai, operado pelo desenvolvedor.',
+          'O suporte a modelos se concentra em famílias leves de código aberto: Gemma, Llama, DeepSeek, Qwen e Mistral. Essas são as mesmas famílias de modelos usadas na maioria dos apps e ferramentas de LLM local, o que significa que o teto prático de qualidade é definido pelo tamanho do modelo que o seu iPhone (ou desktop conectado) consegue rodar, não por um modelo proprietário exclusivo do Arbiter. O desenvolvedor lista 44 modelos, 24 em GGUF e 20 em MLX, incluindo modelos de visão e de raciocínio.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
             text:
-              'O Arbiter é um app gratuito para iPhone que roda modelos de linguagem de código aberto no dispositivo ou se conecta a modelos mais potentes no seu próprio PC ou Mac, sem contas ou servidores.',
+              'O Arbiter é um app gratuito para iPhone que roda modelos de linguagem de código aberto no dispositivo ou se conecta a modelos mais potentes no seu próprio PC ou Mac, sem conta. A busca na web opcional usa um servidor do desenvolvedor.',
           },
           {
             type: 'plain-terms',
@@ -1595,11 +1739,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O Arbiter oferece dois caminhos para o chat de IA, ambos projetados para manter os dados fora de servidores de terceiros:',
         ],
         items: [
-          '**Modelos no dispositivo** — baixe um modelo leve de código aberto (Gemma, Llama, DeepSeek, Qwen ou Mistral) diretamente no app e rode a inferência no seu iPhone. Nenhuma conexão com a internet é necessária depois que um modelo é baixado, e nenhum servidor de terceiros vê sua conversa.',
+          '**Modelos no dispositivo** — baixe um modelo leve de código aberto (Gemma, Llama, DeepSeek, Qwen ou Mistral) diretamente no app e rode a inferência no seu iPhone. Nenhuma conexão com a internet é necessária depois que um modelo é baixado, e nenhum servidor de terceiros vê sua conversa. Isso vale com a busca na web desativada.',
           '**Conectar-se a um modelo de desktop mais potente** — se a qualidade do modelo no dispositivo não for suficiente para uma tarefa, o Arbiter pode se conectar a modelos rodando no seu próprio PC ou Mac por meio de ferramentas como LM Studio ou Ollama, ou por meio do complemento separado "Arbiter for Mac". A inferência acontece na máquina desktop que você controla; o telefone atua como interface. Isso evita o dilema de ficar limitado ao que um telefone consegue rodar ou enviar seus prompts para uma API em nuvem.',
           '**Resumos de documentos** — você pode enviar documentos no seu dispositivo e fazer o Arbiter gerar resumos e extrair os principais insights, sem enviar o arquivo primeiro para um serviço em nuvem.',
+          '**Configurar a conexão com o computador** — celular e computador precisam estar na mesma rede. No LM Studio, ative "Serve on Local Network" nas configurações do servidor. Por padrão, o Ollama só atende no próprio computador; por isso, defina a variável OLLAMA_HOST como 0.0.0.0. Depois, informe o host e a porta do computador no Arbiter. Abrir qualquer um desses servidores para a rede permite que outros aparelhos o acessem: faça isso só em uma rede confiável e ative a autenticação quando houver.',
+          '**Arbiter for Mac como servidor** — instale um modelo MLX no Mac, abra Serve Model e inicie o servidor (porta padrão 8080). A documentação do desenvolvedor informa que o servidor não tem autenticação embutida: use-o apenas em uma rede confiável.',
         ],
-        note: 'A versão mínima exata do iOS, os tamanhos de download por modelo e a lista completa de variantes de modelos de código aberto suportadas não são publicados em detalhe pelo desenvolvedor. Verifique as especificações atuais na listagem da App Store ou em [askarbiter.ai](https://www.askarbiter.ai/) antes de contar com um modelo específico para um dispositivo específico. Última verificação em relação à listagem da App Store em 04/09/2026.',
+        note: 'A página da App Store exige iOS 18.4 ou posterior no iPhone e macOS 15 ou posterior no Mac. O tamanho do download varia por modelo; confira no app antes de baixar.',
       },
       features: {
         id: 'features',
@@ -1609,7 +1755,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Conexão com desktop para modelos maiores.** Conecte-se ao LM Studio ou Ollama rodando no seu próprio PC ou Mac, ou ao complemento "Arbiter for Mac", para acessar modelos mais capazes do que um iPhone consegue rodar sozinho — mantendo a inferência em hardware que você controla.',
           '**Resumos de documentos.** Envie um documento no seu dispositivo e receba um resumo e os principais insights, processados no dispositivo em vez de por meio de upload em nuvem.',
           '**Sem contas.** Não há cadastro, login ou sistema de contas — você abre o app e começa a usar.',
-          '**Sem coleta de dados, segundo as afirmações do desenvolvedor.** O desenvolvedor afirma que as conversas nunca saem do dispositivo, e que o Arbiter não roda servidores próprios para processar ou armazenar seus chats.',
+          '**Sem coleta de dados, segundo as afirmações do desenvolvedor.** O desenvolvedor afirma que as conversas nunca saem do dispositivo, e que o Arbiter não roda servidores próprios para processar ou armazenar seus chats. Segundo a política de privacidade, o app não envia análises de uso ao desenvolvedor.',
+          '**Seus próprios modelos.** Pesquise no Hugging Face dentro do app ou importe arquivos GGUF e pastas MLX compatíveis que já estejam no dispositivo.',
+          '**Imagens.** Pergunte sobre fotos a modelos de visão e gere imagens no dispositivo com Stable Diffusion.',
+          '**Mais formatos.** Dá para anexar arquivos PDF, DOCX, RTF, HTML, Markdown, CSV, JSON, de código e de texto.',
+          '**Ferramentas e extras.** Conecte servidores MCP, ative a busca na web por mensagem, use o Apple Foundation Model em dispositivos compatíveis, pergunte via Atalhos da Siri e teste modelos no seu próprio hardware.',
         ],
       },
       hardwareAndPricing: {
@@ -1621,17 +1771,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Item': 'Hardware mínimo recomendado',
             'O que o Arbiter afirma': 'iPhone 13 Pro ou mais recente, ou qualquer dispositivo com pelo menos 6GB de RAM, para desempenho fluido.',
-            'O que isso significa na prática': 'iPhones mais antigos ou com menos RAM ainda podem rodar o app, mas as respostas dos modelos no dispositivo podem ser mais lentas ou você pode ficar limitado a modelos menores. Se o seu iPhone for anterior ao 13 Pro e tiver menos de 6GB de RAM, prefira o caminho de conexão com desktop em vez da inferência no dispositivo.',
+            'O que isso significa na prática': 'Segundo a página da App Store, iPhones antigos ou com pouca RAM podem ter problemas de memória ou travamentos. Nesse caso, use modelos menores ou a conexão com o computador.',
           },
           {
             'Item': 'Plataforma',
-            'O que o Arbiter afirma': 'iOS / iPhone. Um app complementar, "Arbiter for Mac", está disponível para conexão com modelos maiores.',
-            'O que isso significa na prática': 'Não há versão para Android ou Windows. O Arbiter for Mac é descrito especificamente como uma forma de acessar modelos mais potentes a partir do seu telefone — trate-o como um ponto de conexão, e não como um cliente de chat completo e independente para Mac confirmado, até que o desenvolvedor o documente como tal.',
+            'O que o Arbiter afirma': 'iPhone e iPad (iOS 18.4 ou posterior) e Mac (macOS 15 ou posterior), segundo a App Store.',
+            'O que isso significa na prática': 'Não há versão para Android nem Windows. No Mac, o Arbiter executa modelos sozinho e também pode servi-los ao iPhone pela rede local.',
           },
           {
             'Item': 'Preços',
-            'O que o Arbiter afirma': 'Gratuito, com compras opcionais dentro do app. Categoria: Produtividade.',
-            'O que isso significa na prática': 'Você pode instalar e usar o app sem pagar. Os níveis específicos de compras dentro do app, preços e o que eles desbloqueiam não são publicados no material de origem desta análise — consulte a listagem atual da App Store para preços atualizados antes de assumir que algum recurso específico é gratuito ou pago.',
+            'O que o Arbiter afirma': 'Grátis. As compras no app são gorjetas opcionais de US$ 1,99, US$ 4,99, US$ 9,99 e US$ 19,99 (App Store dos EUA). Categoria: Produtividade.',
+            'O que isso significa na prática': 'Você usa o app sem pagar e não há assinatura. Os preços variam conforme a loja de cada país.',
           },
           {
             'Item': 'Armazenamento para modelos no dispositivo',
@@ -1648,8 +1798,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Benefício': 'Privacidade por design',
-            'O que isso significa no uso real': 'Sem contas, sem servidores do Arbiter processando seus chats, segundo o design declarado pelo desenvolvedor — as conversas permanecem no seu dispositivo ou no desktop ao qual você se conecta.',
-            'Limitação / ressalva': 'Esta análise se baseia nas afirmações declaradas pelo desenvolvedor, e não em uma auditoria independente de terceiros; revise a política de privacidade atual na App Store antes de lidar com informações sensíveis.',
+            'O que isso significa no uso real': 'Sem conta e sem análises de uso; segundo o desenvolvedor, chats e arquivos ficam no dispositivo ou vão para o computador ao qual você se conecta.',
+            'Limitação / ressalva': 'Esta análise se baseia nas declarações do desenvolvedor, não em auditoria independente. A busca na web opcional envia sua consulta ao servidor dele: deixe-a desligada em temas sensíveis.',
           },
           {
             'Benefício': 'Funciona totalmente offline depois que um modelo é baixado',
@@ -1658,7 +1808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Benefício': 'Nenhum custo recorrente exigido',
-            'O que isso significa no uso real': 'Download gratuito, compras opcionais dentro do app — você não é forçado a uma assinatura para usar o app principal.',
+            'O que isso significa no uso real': 'Download gratuito sem assinatura; as compras no app são gorjetas opcionais.',
             'Limitação / ressalva': 'A inferência no dispositivo consome a bateria e o poder de processamento do seu iPhone; modelos grandes podem rodar lentamente em dispositivos mais antigos ou com menos RAM.',
           },
           {
@@ -1669,12 +1819,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Benefício': 'Resumos de documentos no dispositivo',
             'O que isso significa no uso real': 'Obtenha resumos e principais insights de arquivos sem enviá-los para um serviço em nuvem.',
-            'Limitação / ressalva': 'A qualidade do resumo depende do tamanho do modelo no dispositivo escolhido; os formatos de arquivo suportados e o comprimento máximo de documento não são detalhados pelo desenvolvedor em materiais públicos.',
+            'Limitação / ressalva': 'A qualidade do resumo depende do modelo escolhido e de quanto texto cabe na janela de contexto.',
           },
           {
-            'Benefício': 'Lista de modelos simples e curada',
-            'O que isso significa no uso real': 'Gemma, Llama, DeepSeek, Qwen e Mistral cobrem uma variedade de famílias de modelos de código aberto sem exigir que você mesmo pesquise no Hugging Face.',
-            'Limitação / ressalva': 'A lista exata de tamanhos/variantes específicas de modelos e se a importação de arquivos GGUF personalizados é suportada não são especificadas no material de origem desta análise — consulte a listagem atual da App Store para a lista de modelos atualizada.',
+            'Benefício': 'Ampla escolha de modelos',
+            'O que isso significa no uso real': 'Um catálogo de 44 modelos segundo o desenvolvedor, mais busca no Hugging Face e importação GGUF ou MLX.',
+            'Limitação / ressalva': 'Nem todo modelo cabe na memória de um celular; arquivos muito grandes podem não carregar.',
           },
         ],
       },
@@ -1686,17 +1836,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': 'Arbiter',
-            'Melhor para': 'Usuários de iPhone que querem chat no dispositivo além da opção de acessar modelos maiores no próprio PC/Mac',
+            'Melhor para': 'Usuários Apple que querem chat local e a opção de usar modelos maiores no próprio PC ou Mac',
             'Nível de configuração': 'Mínimo para chat no dispositivo; mais configuração para conectar ao LM Studio/Ollama/Arbiter for Mac',
-            'Foco de plataforma': 'Somente iOS/iPhone, com um complemento para Mac para conexão com modelos maiores',
-            'Limitação principal': 'Sem app para Android ou Windows; níveis de compra dentro do app não detalhados publicamente',
+            'Foco de plataforma': 'iPhone, iPad e Mac',
+            'Limitação principal': 'Sem app para Android ou Windows; a conexão com um computador funciona na rede local',
           },
           {
             'App': '[Loci](/pt/power-local-llm/loci-ai-review-offline-local-ai)',
             'Melhor para': 'Chat privado multiplataforma de baixa fricção',
             'Nível de configuração': 'Mínimo (baixar, conversar)',
             'Foco de plataforma': 'iPhone/iPad/Android/Mac/Windows (5 plataformas)',
-            'Limitação principal': 'Biblioteca curada de ~10 modelos; não é possível importar arquivos GGUF',
+            'Limitação principal': 'Biblioteca de cerca de 10 modelos; importação GGUF não documentada',
           },
           {
             'App': 'Private LLM',
@@ -1709,8 +1859,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'App': 'PocketPal AI',
             'Melhor para': 'Usuários que querem importação completa de GGUF e controle de modelos',
             'Nível de configuração': 'Médio (gratuito, mas exige buscar os arquivos de modelo)',
-            'Foco de plataforma': 'iPhone/iPad, algum suporte a Android',
+            'Foco de plataforma': 'iPhone, iPad e Android',
             'Limitação principal': 'Exige familiaridade com arquivos GGUF e seleção manual de modelos',
+          },
+          {
+            'App': '[Locally AI](/pt/power-local-llm/locally-ai-review)',
+            'Melhor para': 'Usuários do LM Studio que querem acessar o computador de qualquer lugar',
+            'Nível de configuração': 'Baixo (app grátis, mais o LM Link configurado no LM Studio)',
+            'Foco de plataforma': 'iPhone, iPad e Mac',
+            'Limitação principal': 'O acesso remoto foi feito para o LM Studio; sem app para Android ou Windows',
           },
         ],
       },
@@ -1729,10 +1886,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Quem Não Deveria Usar o Arbiter',
         items: [
-          '**Usuários de Android ou Windows.** O Arbiter é somente iOS/iPhone; não há app nativo para Android ou Windows no material de origem desta análise.',
+          '**Usuários de Android ou Windows.** O Arbiter só funciona em dispositivos Apple.',
           '**Usuário que espera raciocínio de nível de nuvem de ponta puramente no dispositivo.** Os modelos no dispositivo das famílias Gemma, Llama, DeepSeek, Qwen e Mistral rodando em um iPhone enfrentam o mesmo teto de contagem de parâmetros de qualquer outro app de IA local baseado em telefone; para os modelos maiores, ainda é necessário se conectar a uma máquina desktop ou usar um serviço em nuvem.',
           '**Usuário com um iPhone mais antigo, abaixo do nível de hardware recomendado.** Dispositivos anteriores ao iPhone 13 Pro, ou com menos de 6GB de RAM, podem apresentar desempenho mais lento no dispositivo.',
-          '**Usuário que quer um app de chat completo, maduro e totalmente documentado para Mac hoje.** O "Arbiter for Mac" é descrito como uma forma de se conectar a modelos maiores a partir do telefone; não é confirmado no material de origem como um aplicativo de chat completo e independente para Mac por si só.',
+          '**Quem quer acessar o computador de casa de qualquer lugar.** A conexão do Arbiter é descrita para a rede local. O [app Locally com LM Link](https://lmstudio.ai/blog/locally-lm-link), do LM Studio, foi feito para acesso remoto.',
           '**Usuário que lida com informações altamente sensíveis e precisa de uma afirmação de privacidade auditada de forma independente.** O posicionamento do Arbiter sem contas, sem servidores e sem coleta de dados é o design declarado pelo desenvolvedor; revise a política de privacidade atual na listagem da App Store antes de contar com isso para trabalhos confidenciais.',
         ],
       },
@@ -1746,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Arbiter é realmente privado?',
-            a: 'O design declarado pelo desenvolvedor é sem contas, sem servidores e sem coleta de dados — as conversas são projetadas para nunca sair do dispositivo que você está usando, seja o seu iPhone ou um desktop ao qual você se conecta. Como em qualquer alegação de privacidade, revise a política de privacidade atual na listagem da App Store antes de usá-lo para informações sensíveis, já que esta análise se baseia nas afirmações públicas do desenvolvedor, e não em uma auditoria independente.',
+            a: 'Segundo o desenvolvedor, não há contas nem coleta de dados, e as conversas ficam no dispositivo ou no computador conectado. A busca na web opcional é a exceção ao processamento local: a consulta vai para o servidor de busca do desenvolvedor. Esta análise se baseia nas declarações dele, não em auditoria independente.',
           },
           {
             q: 'O Arbiter funciona sem conexão com a internet?',
@@ -1754,31 +1911,51 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'De qual iPhone eu preciso para rodar o Arbiter sem travar?',
-            a: 'O desenvolvedor recomenda um iPhone 13 Pro ou mais recente, ou qualquer dispositivo com pelo menos 6GB de RAM, para desempenho fluido. iPhones mais antigos ou com menos RAM ainda podem rodar o app, mas podem apresentar respostas mais lentas no dispositivo, especialmente com modelos maiores.',
+            a: 'O desenvolvedor recomenda um iPhone 13 Pro ou mais novo, ou um dispositivo com pelo menos 6 GB de RAM. A App Store exige iOS 18.4 ou posterior e avisa que aparelhos antigos podem ter problemas de memória ou travamentos.',
           },
           {
             q: 'Quais modelos de IA o Arbiter suporta?',
-            a: 'O Arbiter suporta modelos leves de código aberto: Gemma, Llama, DeepSeek, Qwen e Mistral. Eles rodam localmente no dispositivo. Para modelos mais potentes, o Arbiter pode se conectar ao LM Studio ou Ollama rodando no seu próprio PC ou Mac, ou ao complemento Arbiter for Mac.',
+            a: 'O desenvolvedor lista 44 modelos, entre eles Gemma, Llama, DeepSeek, Qwen, Mistral, Phi e Granite. A versão 0.3.0 adiciona busca no Hugging Face e importação de arquivos GGUF e pastas MLX próprios. O Apple Foundation Model está disponível em dispositivos compatíveis.',
           },
           {
             q: 'Como funciona a conexão com o LM Studio ou o Ollama?',
-            a: 'Em vez de rodar um modelo diretamente no seu iPhone, o Arbiter pode se conectar a um modelo já rodando no seu próprio PC ou Mac por meio do LM Studio, Ollama, ou do complemento Arbiter for Mac. A inferência acontece na máquina desktop que você controla, e a interface do Arbiter no telefone envia e recebe mensagens com ela — assim você tem acesso a modelos maiores e mais capazes do que o seu iPhone sozinho consegue rodar, sem uma API em nuvem de terceiros no meio do caminho.',
+            a: 'Rode o LM Studio ou o Ollama no computador, libere o acesso pela rede local (opção "Serve on Local Network" no LM Studio ou variável OLLAMA_HOST no Ollama) e informe host e porta no Arbiter. O modelo roda no computador e o celular é a tela de chat. Os dois precisam estar na mesma rede.',
           },
           {
             q: 'O Arbiter custa dinheiro?',
-            a: 'O Arbiter é gratuito para baixar, com compras opcionais dentro do app. Está listado na categoria Produtividade na App Store. Os níveis específicos de compras dentro do app e os preços não são detalhados no material de origem desta análise — consulte a listagem atual da App Store para preços atualizados.',
+            a: 'O download é gratuito e não há assinatura. As compras no app são gorjetas opcionais: US$ 1,99, US$ 4,99, US$ 9,99 e US$ 19,99 na App Store dos EUA.',
           },
           {
             q: 'O Arbiter consegue resumir documentos?',
-            a: 'Sim. Você pode enviar documentos no seu dispositivo e o Arbiter vai gerar resumos e extrair os principais insights, processados no dispositivo em vez de por meio de upload em nuvem.',
+            a: 'Sim. Você pode anexar arquivos PDF, DOCX, RTF, HTML, Markdown, CSV, JSON, de código e de texto e pedir um resumo ou os pontos principais. Eles são processados pelo modelo da conversa, no dispositivo ou no computador conectado.',
           },
           {
             q: 'Existe uma versão do Arbiter para Android ou Windows?',
-            a: 'Não. O Arbiter está disponível para iOS/iPhone. Há um complemento separado "Arbiter for Mac" para conexão com modelos mais potentes, mas nenhum cliente para Android ou Windows no material de origem desta análise.',
+            a: 'Não. O Arbiter funciona no iPhone, iPad e Mac. O desenvolvedor não oferece versão para Android nem Windows.',
           },
           {
             q: 'Como o Arbiter se compara ao Loci ou ao Private LLM?',
-            a: 'O Loci funciona em cinco plataformas (iPhone, iPad, Android, Mac, Windows) com uma biblioteca de modelos curada e configuração mínima. O Private LLM é exclusivo da Apple, com uma biblioteca de modelos maior (mais de 140 modelos) e mais controle de quantização, vendido como compra única. O Arbiter é focado no iPhone, com uma lista de modelos menor e mais simples (Gemma, Llama, DeepSeek, Qwen, Mistral), mas adiciona a opção de se conectar diretamente ao LM Studio, Ollama, ou ao seu próprio Mac para modelos maiores — uma combinação que nem todos os concorrentes oferecem na mesma forma.',
+            a: 'O Loci cobre iPhone, iPad, Android, Mac e Windows com uma biblioteca de modelos selecionados. O Private LLM é só para Apple, anuncia mais de 140 modelos e é de compra única. O Arbiter é só para Apple, gratuito, importa arquivos GGUF e MLX e se conecta na sua rede ao LM Studio, Ollama ou Arbiter for Mac.',
+          },
+          {
+            q: 'A busca na web do Arbiter envia dados para fora do dispositivo?',
+            a: 'Sim, quando você a ativa. Ela vem desligada e é ligada por mensagem; segundo a documentação, só a consulta, não a conversa inteira, vai para search.askarbiter.ai.',
+          },
+          {
+            q: 'Há avaliações de usuários sobre o Arbiter?',
+            a: 'A App Store dos EUA mostra média de 4,7 de 5 com 18 avaliações. É uma amostra pequena, portanto é só um primeiro sinal. A PromptQuorum não testou o app.',
+          },
+          {
+            q: 'Posso usar o Arbiter com meu computador fora de casa?',
+            a: 'O desenvolvedor descreve a conexão com o computador apenas para a rede local. Para acesso externo, o LM Studio oferece o LM Link no app Locally, com criptografia de ponta a ponta segundo o LM Studio.',
+          },
+          {
+            q: 'A LGPD ainda se aplica quando uso o Arbiter?',
+            a: 'Sim. O processamento local reduz o envio de dados a terceiros, mas por si só não torna um uso adequado à LGPD; a busca na web e o download de modelos usam a rede. Leia a política de privacidade e, em uso profissional, busque orientação jurídica.',
+          },
+          {
+            q: 'O Arbiter serve para uso em empresas?',
+            a: 'Pode servir para tarefas internas simples em que os dados devam ficar em aparelhos da empresa. Antes de adotar, a TI deve avaliar a política de privacidade, o servidor do Mac sem autenticação e as regras internas; esta análise se baseia em declarações do desenvolvedor e não é uma auditoria de segurança.',
           },
         ],
       },
@@ -1786,7 +1963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'Vale a pena instalar o Arbiter se você quer um app gratuito para iPhone, sem conta, para chat de IA privado e resumo de documentos, com uma válvula de escape genuína quando a qualidade do modelo no dispositivo não é suficiente: conectar-se ao LM Studio, Ollama, ou ao seu próprio Mac por meio do complemento Arbiter for Mac. O posicionamento de privacidade do desenvolvedor — sem contas, sem servidores, sem coleta de dados — é exatamente o design que a maioria dos usuários de IA móvel preocupados com privacidade está procurando, embora, como em qualquer app de desenvolvedor único, valha a pena revisar você mesmo a política de privacidade atual na App Store antes de confiar nele com material sensível. O nível de hardware recomendado (iPhone 13 Pro ou mais recente, ou 6GB+ de RAM) é realista para a maioria dos iPhones recentes. Onde o Arbiter é mais fraco é em amplitude: é somente para iPhone, o complemento Arbiter for Mac não é confirmado como um app de chat completo e independente para Mac, e detalhes sobre os preços das compras dentro do app e as variantes exatas de modelos não são publicados em detalhe. Usuários que querem um app maduro e multiplataforma com uma biblioteca de modelos curada maior também devem olhar para o Loci; usuários que querem o máximo de controle de modelo e quantização em dispositivos Apple devem olhar para o Private LLM. Para um usuário focado em iPhone que quer chat simples no dispositivo além da opção de acessar modelos maiores no próprio hardware, o Arbiter preenche uma lacuna real.',
+          'Vale instalar o Arbiter se você usa aparelhos Apple e quer chat com IA local e resumos de documentos grátis, sem conta, com acesso a modelos maiores no computador pelo LM Studio, Ollama ou Arbiter for Mac. A versão 0.3.0 preenche uma lacuna: agora dá para importar modelos GGUF e MLX próprios. Os limites são claros: sem versão para Android ou Windows, conexão pensada para a rede local e servidor do Mac sem autenticação embutida. A privacidade depende das declarações do desenvolvedor, e a busca na web opcional sai do dispositivo. Para Android ou Windows, veja o Loci; na Apple, para controle detalhado da quantização, compare com o Private LLM.',
       },
       sources: {
         id: 'sources',
@@ -1796,6 +1973,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Site oficial do Arbiter (askarbiter.ai)](https://www.askarbiter.ai/) — visão geral do produto e recursos.',
           '[Loci na App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — para comparação, um app de IA no dispositivo multiplataforma.',
           '[Site oficial do Private LLM](https://privatellm.app/en) — para comparação, um app de LLM local exclusivo da Apple com uma biblioteca de modelos maior.',
+          '[Política de privacidade do Arbiter](https://www.askarbiter.ai/privacy/) — tratamento de dados e busca na web (em inglês).',
+          '[Documentação do Arbiter](https://www.askarbiter.ai/documentation) — servidor no Mac, rede local e catálogo (em inglês).',
+          '[LM Studio: servir na rede local](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — configuração do computador (em inglês).',
+          '[FAQ do Ollama](https://docs.ollama.com/faq) — acesso de rede com OLLAMA_HOST (em inglês).',
+          '[LM Studio: Locally e LM Link](https://lmstudio.ai/blog/locally-lm-link) — alternativa de acesso remoto (em inglês).',
         ],
       },
       relatedReading: {
@@ -1816,7 +1998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'Análise do Arbiter Local AI Chat (2026): IA Offline Privada para iPhone',
       'description': 'Análise do Arbiter: vale a pena esse app de chat de IA offline focado em privacidade no iPhone? Modelos no dispositivo, resumos de documentos, conexão com LM Studio/Ollama, requisitos de hardware e preços.',
       'datePublished': '2026-09-04',
-      'dateModified': '2026-09-04',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -1853,19 +2035,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-04',
-    dateModified: '2026-09-04',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/arbiter-local-ai-chat-review-hero-ja.webp',
     title: 'Arbiter Local AI Chatレビュー:iPhone向けプライベートオフラインAI',
     seoTitle: 'Arbiterレビュー:iPhone向けプライベートオフラインAIチャット',
     intro:
-      'Arbiterは、Jordan Stone氏が開発したiPhone向けのプライバシー重視AIアシスタントです。開発者によれば、基本方針はシンプルです。会話データは端末の外に出ません。軽量なオープンソースモデル(Gemma、Llama、DeepSeek、Qwen、Mistral)をダウンロードしてiPhone上で直接実行できます。あるいは、LM StudioやOllama、または別アプリの「Arbiter for Mac」を通じて、自分のPCやMac上で動くより強力なモデルに接続することも可能です。アカウント登録は不要で、サーバーも使用せず、データ収集も行われません。会話内容や要約用にアップロードしたドキュメントは、使用している端末上にとどまるよう設計されています。オンデバイスチャットアプリを比較する際の実用的な論点は、Arbiterがスマートフォンのハードウェアだけで日常使いに十分な性能を発揮できるか、それとも他の場所で動く大規模モデルへのプライベートな入口として使うのが最適か、という点です。',
+      'Arbiterは、Jordan Stone氏が開発したiPhone向けのプライバシー重視AIアシスタントです。開発者によれば、基本方針はシンプルです。会話データは端末の外に出ません。軽量なオープンソースモデル(Gemma、Llama、DeepSeek、Qwen、Mistral)をダウンロードしてiPhone上で直接実行できます。あるいは、LM StudioやOllama、または別アプリの「Arbiter for Mac」を通じて、自分のPCやMac上で動くより強力なモデルに接続することも可能です。開発者によると、アカウント登録は不要で、データ収集もありません。会話内容や要約用にアップロードしたドキュメントは、使用している端末上にとどまるよう設計されています。オンデバイスチャットアプリを比較する際の実用的な論点は、Arbiterがスマートフォンのハードウェアだけで日常使いに十分な性能を発揮できるか、それとも他の場所で動く大規模モデルへのプライベートな入口として使うのが最適か、という点です。現行バージョン0.3.0（2026年11月16日公開）については2点の補足があります。ArbiterはiPadとMacでも動作します。また、初期状態でオフの任意機能であるWeb検索を使うと、検索語が開発者の運営するサーバーに送られます。',
     metaDescription:
       'Arbiterレビュー:プライバシー重視のオフラインAIチャットアプリはiPhoneで使う価値があるか?オンデバイスモデル、文書要約、LM Studio/Ollama連携、必要なハードウェア、料金を解説。',
     twitterDescription:
-      'Arbiter Local AI Chatレビュー2026:iPhone上でオープンソースモデルをオンデバイス実行、またはLM Studio/Ollama/Arbiter for Macでより大きなモデルに接続。アカウント不要、サーバーなし、データ収集なし。',
+      'Arbiterレビュー：iPhone・iPad・Macでオープンモデルを実行し、GGUFやMLXを取り込めます。LM Studio、Ollama、Arbiter for Macにも接続。アカウント不要、Web検索は任意です。',
     audience:
       'Arbiterをプライベートなオフラインチャットや文書要約に使うか検討しているiPhoneユーザー向け。オンデバイスモデル対応、必要なハードウェア、デスクトップ推論ツールとの連携、他のモバイルローカルAIアプリとの比較を解説します。',
     readTime: '7分で読める',
@@ -1885,23 +2067,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'arbiter privacy ai app',
       'run local ai on iphone arbiter',
     ],
-    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral'],
+    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral', 'Phi', 'Granite'],
     current_hardware_mentioned: ['iPhone 13 Pro', 'iPhone'],
     leadAnswerBlock:
-      '**Arbiterが最も魅力的なのは、会話とアップロードした文書を完全にデバイス上にとどめつつ、必要なときにはより強力なモデルにも手が届く、アカウント不要・サーバー不要のiPhoneチャットアプリを求めている場合です。** iPhone 13 Pro以降(またはRAM6GB以上の任意のデバイス)では、軽量なオープンソースモデル — Gemma、Llama、DeepSeek、Qwen、Mistral — をローカルで実行し、チャットと文書要約を行います。オンデバイスモデルの品質では不十分な場合、ArbiterはLM Studio、Ollama、または別アプリの「Arbiter for Mac」コンパニオンを通じて、自分のPCやMac上で動くより強力なモデルに接続できます。これにより、何も第三者のサーバーに送信することなく、より大きなモデルによる回答が得られます。無料で、アプリ内課金はオプションです。可能な限り大きなモデルライブラリ、深い量子化制御、あるいは成熟したクロスプラットフォーム展開(Android、Windows)を求めるユーザーは、より確立されたローカルLLMアプリと比較検討してください。',
+      '**Arbiterは、アカウント不要の無料チャットアプリで会話や文書を自分の端末に置き、必要なら自分のパソコン上の大きなモデルも使いたい人に向いています。** iPhone、iPad、Macで動作し、iPhoneで快適に使うには、開発者はiPhone 13 Pro以降、またはRAM 6GB以上を推奨しています。開発者によるとカタログは44モデルで、Gemma、Llama、DeepSeek、Qwen、Mistral、Phi、Graniteなどを含みます。バージョン0.3.0ではHugging Face検索とGGUF・MLXの取り込みが加わりました。ローカルネットワーク内でLM Studio、Ollama、Arbiter for Macにも接続できます。アプリ内課金は任意のチップです。AndroidやWindowsが必要な場合は別のアプリを選んでください。',
     quickAnswerTop: {
       ja: {
         question: 'iPhoneでプライベートかつオフラインのAIを使うならArbiterを使うべきですか?',
         answer:
-          'オンデバイスAIチャットと文書要約を、無料でアカウント不要のiPhoneアプリで行いたい、かつ必要に応じて自分のPCやMac上のより大きなモデルに接続する選択肢も欲しいなら、Arbiterを使ってください。AndroidやWindowsのサポート、非常に大規模な厳選モデルライブラリ、または現時点でクラウドAIでしか得られないフロンティア級の推論品質が必要な場合は、Arbiterを避けてください。',
+          'iPhone、iPad、Macで、アカウント不要の無料アプリを使ってローカルAIチャットや文書要約をし、必要に応じて自分のパソコン上の大きなモデルにもつなぎたいならArbiterが候補です。AndroidやWindowsが必要な人、外出先から自宅のパソコンに接続したい人、大規模クラウドモデル並みの推論を求める人には向きません。',
         bullets: [
-          '無料でアプリ内課金はオプション。コア機能の利用にサブスクリプションは不要。',
-          'アカウントもサーバーもなし — 開発者の説明によれば、会話や文書はデバイス上にとどまる。',
-          'iPhone上でGemma、Llama、DeepSeek、Qwen、Mistralをローカルに実行可能。LM Studio、Ollama、Arbiter for Macに接続すればより大きなモデルも利用可能。',
-          '推奨ハードウェア:快適な動作のためにiPhone 13 Pro以降、またはRAM6GB以上のデバイス。',
-          'iOS/iPhone専用。「Arbiter for Mac」コンパニオンはより大きなモデルへの接続用であり、完全に独立したスタンドアロンのMacチャットアプリとしては確認されていない。',
+          '無料でサブスクリプションなし。アプリ内課金は任意のチップで、米国App Storeでは1.99〜19.99米ドルです。',
+          'アカウント不要。開発者によると会話と文書は端末内に保存されます。任意のWeb検索は検索語を開発者の検索サーバーに送ります。',
+          '開発者によるとカタログは44モデル。Hugging Face検索とGGUF・MLXの取り込みに対応し、LM Studio、Ollama、Arbiter for Macに接続できます。',
+          '推奨iPhone：iPhone 13 Pro以降、またはRAM 6GB以上。App StoreではiOS 18.4以降が必要です。',
+          'iPhone、iPad、Macで動作。Android版とWindows版はありません。',
         ],
-        updatedDate: '2026-09-04',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1925,28 +2107,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '重要ポイント',
         isTldr: true,
         items: [
-          'ArbiterはJordan Stone氏が開発した無料のiPhoneアプリで、オンデバイスAIチャットに特化し、プライバシー重視(アカウント不要、サーバーなし、データ収集なし)を掲げている。',
-          '軽量なオープンソースモデル — Gemma、Llama、DeepSeek、Qwen、Mistral — をローカルでサポートする。',
+          'ArbiterはJordan Stone氏が開発した無料のiPhoneアプリで、オンデバイスAIチャットに特化し、プライバシー重視(アカウント不要、サーバーなし、データ収集なし)を掲げている。これは開発者の説明で、任意のWeb検索は例外です。',
+          'Gemma、Llama、DeepSeek、Qwen、Mistralなどのオープンモデルを端末上で実行でき、バージョン0.3.0からは手持ちのGGUFファイルやMLXフォルダーを取り込めます。',
           'LM Studio、Ollama、または別アプリの「Arbiter for Mac」を通じて、第三者のクラウドAPIの代わりに、自分のPCやMac上で動くより強力なモデルにも接続できる。',
           '文書をアップロードして要約や重要なポイントを取得でき、処理はデバイス上で行われる。',
           '推奨ハードウェア:快適な動作のためにiPhone 13 Pro以降、またはRAM6GB以上のデバイス。',
-          '価格:無料、アプリ内課金はオプション。カテゴリー:仕事効率化。',
-          'コアアプリはiOS/iPhone専用。Arbiter for Macはより大きなモデルへの接続手段として説明されており、完全に独立したスタンドアロンのMacチャットクライアントとしては確認されていない。',
+          '料金：無料、サブスクリプションなし。アプリ内課金は任意のチップです。カテゴリ：仕事効率化。',
+          '対応プラットフォーム：iPhone、iPad、Mac。Android版とWindows版はありません。',
         ],
       },
       whatIsArbiter: {
         id: 'what-is-arbiter',
         title: 'Arbiterとは',
         content: [
-          'Arbiterは、Jordan Stone氏が開発したiPhone向けのプライバシー重視オフラインAIアシスタントです。App Storeには「Arbiter - Local AI Chat」(id6747954532)として掲載されており、公式サイトはaskarbiter.aiです。アプリは無料でダウンロードでき、アプリ内課金はオプションです。カテゴリーは「仕事効率化」に分類されています。',
-          'Arbiterの設計における核となる方針は、アカウント登録を必要とせず、会話の処理にArbiter自身のサーバーを使わないという点です。モデルはiPhone上で直接実行するか、自分が管理するハードウェア(自分のPCやMac)上で動くモデルに接続するかのいずれかです。開発者の見解では、会話はデバイスの外に出ません。それはiPhoneであっても、接続先のデスクトップマシンであっても同様です。',
-          '対応モデルは軽量なオープンソース系ファミリーが中心です:Gemma、Llama、DeepSeek、Qwen、Mistral。これらはほとんどのローカルLLMアプリやツールで使われているのと同じモデルファミリーであるため、品質の実質的な上限は、Arbiter独自のプロプライエタリモデルではなく、iPhone(または接続先のデスクトップ)がどれだけ大きなモデルを実行できるかによって決まります。',
+          'ArbiterはJordan Stoneが開発した、プライバシー重視のオフラインAIアシスタントです。App Storeでは「Arbiter - Local AI Chat」として掲載され、公式サイトは[askarbiter.ai](https://www.askarbiter.ai/)です。無料で、カテゴリは仕事効率化、現行バージョンは2026年11月16日公開の0.3.0です。iPhone、iPad、Macで動作します。',
+          'Arbiterの設計における核となる方針は、アカウント登録を必要とせず、会話の処理にArbiter自身のサーバーを使わないという点です。モデルはiPhone上で直接実行するか、自分が管理するハードウェア(自分のPCやMac)上で動くモデルに接続するかのいずれかです。開発者の見解では、会話はデバイスの外に出ません。それはiPhoneであっても、接続先のデスクトップマシンであっても同様です。例外は任意のWeb検索です。オンにすると、検索語は開発者が運営するsearch.askarbiter.aiに送られます。',
+          '対応モデルは軽量なオープンソース系ファミリーが中心です:Gemma、Llama、DeepSeek、Qwen、Mistral。これらはほとんどのローカルLLMアプリやツールで使われているのと同じモデルファミリーであるため、品質の実質的な上限は、Arbiter独自のプロプライエタリモデルではなく、iPhone(または接続先のデスクトップ)がどれだけ大きなモデルを実行できるかによって決まります。開発者は44モデル（GGUF 24、MLX 20）を掲載しており、画像認識モデルや推論モデルも含まれます。',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
             text:
-              'Arbiterは、オープンソースの言語モデルをオンデバイスで実行するか、自分のPCやMac上のより強力なモデルに接続できる無料のiPhoneアプリで、アカウントもサーバーも不要です。',
+              'Arbiterは、オープンソースの言語モデルをオンデバイスで実行するか、自分のPCやMac上のより強力なモデルに接続できる無料のiPhoneアプリで、アカウントは不要です。任意のWeb検索は開発者が運営するサーバーを使います。',
           },
           {
             type: 'plain-terms',
@@ -1962,11 +2144,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Arbiterには、いずれもデータを第三者のサーバーから遠ざけるよう設計された、2つのAIチャットの利用方法があります。',
         ],
         items: [
-          '**オンデバイスモデル** — 軽量なオープンソースモデル(Gemma、Llama、DeepSeek、Qwen、Mistral)をアプリに直接ダウンロードし、iPhone上で推論を実行します。モデルをダウンロードすれば、以降はインターネット接続不要で、会話内容は第三者のサーバーに送られません。',
+          '**オンデバイスモデル** — 軽量なオープンソースモデル(Gemma、Llama、DeepSeek、Qwen、Mistral)をアプリに直接ダウンロードし、iPhone上で推論を実行します。モデルをダウンロードすれば、以降はインターネット接続不要で、会話内容は第三者のサーバーに送られません。これはWeb検索をオフにしている場合です。',
           '**より強力なデスクトップモデルへの接続** — オンデバイスモデルの品質がタスクに対して不十分な場合、ArbiterはLM StudioやOllamaなどのツールを通じて、自分のPCやMac上で動くモデルに接続できます。または別アプリの「Arbiter for Mac」経由でも接続可能です。推論は自分が管理するデスクトップマシン上で行われ、iPhoneはインターフェースとして機能します。これにより、スマートフォンで実行できる範囲に限定されるか、プロンプトをクラウドAPIに送信するかという二者択一を避けられます。',
           '**文書の要約** — デバイス上で文書をアップロードし、Arbiterに要約と重要なポイントの抽出を生成させることができます。ファイルを先にクラウドサービスにアップロードする必要はありません。',
+          '**パソコンとの接続設定** — スマートフォンとパソコンを同じネットワークに置きます。LM Studioではサーバー設定の「Serve on Local Network」を有効にします。Ollamaは初期状態ではそのパソコン内からしか接続できないため、環境変数OLLAMA_HOSTを0.0.0.0に設定します。そのうえでArbiterにパソコンのホストとポートを入力します。どちらのサーバーもネットワークに公開すると他の端末から接続できるため、信頼できるネットワークでのみ行い、可能なら認証を有効にしてください。',
+          '**Arbiter for Macをサーバーにする** — MacにMLXモデルを入れ、Serve Modelを開いてサーバーを起動します（初期ポートは8080）。開発者のドキュメントによると、このサーバーには認証機能がないため、信頼できるネットワークでのみ使ってください。',
         ],
-        note: '最小対応iOSバージョン、モデルごとのダウンロードサイズ、対応するオープンソースモデルのバリエーションの詳細な一覧は、開発者によって公開されていません。特定のデバイスで特定のモデルを利用する前に、App Storeの掲載情報またはaskarbiter.aiで最新情報を確認してください。2026-09-04時点のApp Store掲載情報に基づいて最終確認済みです。',
+        note: 'App Storeの掲載情報では、iPhoneはiOS 18.4以降、MacはmacOS 15以降が必要です。ダウンロード容量はモデルによって異なるため、取得前にアプリで確認してください。',
       },
       features: {
         id: 'features',
@@ -1976,7 +2160,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**より大きなモデルへのデスクトップ接続。** 自分のPCやMac上で動くLM StudioやOllama、または「Arbiter for Mac」に接続することで、iPhone単体では実行できないより高性能なモデルに、自分が管理するハードウェア上で推論を保ったまま到達できます。',
           '**文書の要約。** デバイス上で文書をアップロードすると、クラウドへのアップロードを経由せずに、オンデバイスで処理された要約と重要なポイントが得られます。',
           '**アカウント不要。** サインアップやログイン、アカウントシステムは一切なく、アプリを開けばすぐに使い始められます。',
-          '**データ収集なし(開発者の説明による)。** 開発者は、会話がデバイスの外に出ることはなく、Arbiterはチャットの処理や保存のために自社サーバーを運用していないと説明しています。',
+          '**データ収集なし(開発者の説明による)。** 開発者は、会話がデバイスの外に出ることはなく、Arbiterはチャットの処理や保存のために自社サーバーを運用していないと説明しています。プライバシーポリシーによると、アプリは利用状況の分析データを開発者に送りません。',
+          '**手持ちのモデル。** アプリ内でHugging Faceを検索するか、端末にある対応GGUFファイルやMLXフォルダーを取り込めます。',
+          '**画像。** 画像認識モデルに写真について質問でき、Stable Diffusionで端末上の画像生成もできます。',
+          '**対応ファイルの拡大。** PDF、DOCX、RTF、HTML、Markdown、CSV、JSON、コード、テキストを添付できます。',
+          '**ツールと追加機能。** MCPサーバーへの接続、メッセージごとのWeb検索、対応端末でのApple Foundation Modelの利用、Siriショートカットからの質問、手元の機器でのモデル計測に対応します。',
         ],
       },
       hardwareAndPricing: {
@@ -1988,17 +2176,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '項目': '推奨最小ハードウェア',
             'Arbiterの記載内容': '快適な動作のためには、iPhone 13 Pro以降、または6GB以上のRAMを搭載したデバイスを推奨。',
-            '実際の意味': 'それより古い、あるいはRAMの少ないiPhoneでもアプリ自体は動作する可能性がありますが、オンデバイスモデルの応答が遅くなったり、より小さなモデルに限定されたりする場合があります。iPhoneがiPhone 13 Proより古く、RAMが6GB未満の場合は、オンデバイス推論よりもデスクトップ接続を活用することをおすすめします。',
+            '実際の意味': 'App Storeの説明では、古いiPhoneやRAMの少ない機種はメモリ不足やクラッシュが起こることがあります。その場合は小さいモデルか、パソコン接続を使ってください。',
           },
           {
             '項目': 'プラットフォーム',
-            'Arbiterの記載内容': 'iOS / iPhone。より大きなモデルへの接続用にコンパニオンアプリ「Arbiter for Mac」も用意されています。',
-            '実際の意味': 'AndroidやWindows版はありません。「Arbiter for Mac」は、あくまでスマートフォンからより強力なモデルに到達するための接続手段として説明されており、開発者がそのように文書化するまでは、完全に独立したMac用チャットクライアントとして確定的に扱うべきではありません。',
+            'Arbiterの記載内容': 'App Storeの掲載情報では、iPhoneとiPad（iOS 18.4以降）、Mac（macOS 15以降）。',
+            '実際の意味': 'Android版とWindows版はありません。MacではArbiter自体がモデルを実行でき、ローカルネットワーク経由でiPhoneに提供することもできます。',
           },
           {
             '項目': '価格',
-            'Arbiterの記載内容': '無料、アプリ内課金はオプション。カテゴリーは「仕事効率化」。',
-            '実際の意味': 'アプリのインストールと利用は無料で行えます。具体的なアプリ内課金の価格帯や、それによって何が解放されるかについては、本レビューの元となる情報源には記載がありません。特定の機能が無料か有料かを前提とする前に、最新のApp Store掲載情報を確認してください。',
+            'Arbiterの記載内容': '無料。アプリ内課金は任意のチップで、1.99、4.99、9.99、19.99米ドル（米国App Store）。カテゴリ：仕事効率化。',
+            '実際の意味': '支払わずに利用でき、サブスクリプションはありません。価格は国ごとのストアで異なります。',
           },
           {
             '項目': 'オンデバイスモデル用のストレージ',
@@ -2015,8 +2203,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'メリット': '設計段階からのプライバシー配慮',
-            '実際の使用における意味': '開発者の設計方針として、アカウントもArbiter運営のサーバーによるチャット処理もありません。会話は自分のデバイス、または接続先のデスクトップ上にとどまります。',
-            '制限事項・注意点': '本レビューは、独立した第三者による監査ではなく、開発者が表明している内容に基づいています。機密情報を扱う前に、App Store掲載の最新のプライバシーポリシーを確認してください。',
+            '実際の使用における意味': 'アカウントも利用状況の分析もなく、開発者によると会話とファイルは端末内か接続先のパソコンにとどまります。',
+            '制限事項・注意点': '本レビューは第三者監査ではなく開発者の説明に基づきます。任意のWeb検索は検索語を開発者のサーバーに送るため、機密性の高い話題ではオフにしてください。',
           },
           {
             'メリット': 'モデルのダウンロード後は完全にオフラインで動作',
@@ -2025,7 +2213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'メリット': '継続的な費用が不要',
-            '実際の使用における意味': '無料でダウンロードでき、アプリ内課金はオプションです。コア機能を使うためにサブスクリプションへの加入を強制されません。',
+            '実際の使用における意味': 'ダウンロード無料でサブスクリプションなし。アプリ内課金は任意のチップです。',
             '制限事項・注意点': 'オンデバイス推論はiPhoneのバッテリーと処理能力を消費します。古い機種やRAMの少ないデバイスでは、大きなモデルの動作が遅くなる場合があります。',
           },
           {
@@ -2036,12 +2224,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'メリット': 'オンデバイスでの文書要約',
             '実際の使用における意味': 'ファイルをクラウドサービスにアップロードすることなく、要約と重要なポイントを得られます。',
-            '制限事項・注意点': '要約の品質は選択したオンデバイスモデルのサイズに依存します。対応ファイル形式や文書の最大長については、開発者が公開資料で詳細を示していません。',
+            '制限事項・注意点': '要約の品質は、選ぶモデルと、そのコンテキストに収まる文章量によって変わります。',
           },
           {
-            'メリット': 'シンプルで厳選されたモデル一覧',
-            '実際の使用における意味': 'Gemma、Llama、DeepSeek、Qwen、Mistralにより、自分でHugging Faceを検索することなく、幅広いオープンソースモデルファミリーをカバーできます。',
-            '制限事項・注意点': '具体的なモデルサイズ・バリエーションの一覧や、カスタムGGUFインポートに対応しているかどうかは、本レビューの情報源には明記されていません。最新のモデル一覧はApp Store掲載情報で確認してください。',
+            'メリット': '豊富なモデル選択',
+            '実際の使用における意味': '開発者によると44モデルのカタログに加え、Hugging Face検索とGGUF・MLXの取り込みに対応します。',
+            '制限事項・注意点': 'すべてのモデルがスマートフォンのメモリに収まるわけではなく、非常に大きいファイルは読み込めないことがあります。',
           },
         ],
       },
@@ -2053,17 +2241,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'アプリ': 'Arbiter',
-            '最適な用途': 'オンデバイスチャットに加え、自分のPC/Macでより大きなモデルに到達する選択肢も欲しいiPhoneユーザー',
+            '最適な用途': 'ローカルチャットに加え、自分のPCやMacの大きなモデルも使いたいAppleユーザー',
             'セットアップの手間': 'オンデバイスチャットは最小限。LM Studio/Ollama/Arbiter for Macへの接続にはより多くのセットアップが必要',
-            'プラットフォームの重点': 'iOS/iPhoneのみ。より大きなモデルへの接続用にMacコンパニオンあり',
-            '主な制限': 'AndroidやWindows版がない。アプリ内課金の階層は公開されていない',
+            'プラットフォームの重点': 'iPhone、iPad、Mac',
+            '主な制限': 'Android版とWindows版はなく、パソコン接続はローカルネットワーク内',
           },
           {
             'アプリ': '[Loci](/ja/power-local-llm/loci-ai-review-offline-local-ai)',
             '最適な用途': '手間の少ないクロスプラットフォームのプライベートチャット',
             'セットアップの手間': '最小限(ダウンロードしてチャットするだけ)',
             'プラットフォームの重点': 'iPhone/iPad/Android/Mac/Windows(5プラットフォーム)',
-            '主な制限': '厳選された約10モデルのライブラリ、GGUFファイルのインポート不可',
+            '主な制限': '約10モデルの厳選ライブラリ。GGUF取り込みは記載なし',
           },
           {
             'アプリ': 'Private LLM',
@@ -2076,8 +2264,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'アプリ': 'PocketPal AI',
             '最適な用途': 'GGUFの完全なインポートとモデル制御を求めるユーザー',
             'セットアップの手間': '中程度(無料だが、モデルファイルの入手が必要)',
-            'プラットフォームの重点': 'iPhone/iPad、一部Android対応',
+            'プラットフォームの重点': 'iPhone、iPad、Android',
             '主な制限': 'GGUFファイルの扱いとモデルの手動選択に慣れが必要',
+          },
+          {
+            'アプリ': '[Locally AI](/ja/power-local-llm/locally-ai-review)',
+            '最適な用途': 'どこからでも自分のパソコンに接続したいLM Studioユーザー',
+            'セットアップの手間': '低い（無料アプリ。LM StudioでLM Linkを設定）',
+            'プラットフォームの重点': 'iPhone、iPad、Mac',
+            '主な制限': '遠隔利用はLM Studio向け。Android版とWindows版はなし',
           },
         ],
       },
@@ -2096,10 +2291,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Arbiterを使うべきでない人',
         items: [
-          '**AndroidまたはWindowsユーザー。** ArbiterはiOS/iPhone専用です。本レビューの情報源には、ネイティブのAndroidやWindowsアプリに関する記載はありません。',
+          '**AndroidやWindowsのユーザー。** ArbiterはApple製デバイスでのみ動作します。',
           '**純粋なオンデバイス処理でフロンティア級のクラウド並み推論性能を期待するユーザー。** iPhone上で動作するGemma、Llama、DeepSeek、Qwen、Mistralファミリーのオンデバイスモデルは、他のスマートフォン向けローカルAIアプリと同様のパラメータ数の上限に直面します。最大級のモデルを使うには、デスクトップマシンへの接続かクラウドサービスの利用が依然として必要です。',
           '**推奨ハードウェア水準に満たない古いiPhoneを使っているユーザー。** iPhone 13 Proより古い機種や、RAMが6GB未満のデバイスでは、オンデバイス動作が遅くなる場合があります。',
-          '**今すぐ成熟した完全に文書化されたスタンドアロンのMacチャットアプリを求めるユーザー。** 「Arbiter for Mac」は、スマートフォンからより大きなモデルに接続するための手段として説明されており、本レビューの情報源では、単独で完結するMac用チャットアプリケーションであるとは確認されていません。',
+          '**外出先から自宅のパソコンに接続したい人。** Arbiterのパソコン接続はローカルネットワーク向けとして説明されています。LM Studioの[LocallyアプリとLM Link](https://lmstudio.ai/blog/locally-lm-link)は遠隔接続向けです。',
           '**独立監査済みのプライバシー保証を必要とする、非常に機密性の高い情報を扱うユーザー。** Arbiterのアカウント不要・サーバーレス・データ収集なしという方針は、開発者が表明している設計です。機密性の高い作業に利用する前に、App Store掲載の最新のプライバシーポリシーを確認してください。',
         ],
       },
@@ -2113,7 +2308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Arbiterは本当にプライベートですか?',
-            a: '開発者が表明している設計方針は、アカウントなし、サーバーなし、データ収集なしというものです。会話は、iPhoneであっても接続先のデスクトップであっても、使用しているデバイスの外に出ないよう設計されています。あらゆるプライバシーに関する主張と同様、本レビューは独立監査ではなく開発者の公表内容に基づいているため、機密情報に使用する前にApp Store掲載の最新のプライバシーポリシーを確認してください。',
+            a: '開発者によると、アカウントもデータ収集もなく、会話は端末か接続先のパソコンにとどまります。ローカル処理の例外が任意のWeb検索で、検索語は開発者の検索サーバーに送られます。本レビューは第三者監査ではなく開発者の説明に基づきます。',
           },
           {
             q: 'Arbiterはインターネット接続なしで動作しますか?',
@@ -2121,31 +2316,51 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Arbiterを快適に動かすにはどのiPhoneが必要ですか?',
-            a: '開発者は、快適な動作のためにiPhone 13 Pro以降、またはRAM6GB以上のデバイスを推奨しています。それより古い、あるいはRAMの少ないiPhoneでもアプリ自体は動作する可能性がありますが、特に大きなモデルでオンデバイスの応答が遅くなる場合があります。',
+            a: '開発者はiPhone 13 Pro以降、またはRAM 6GB以上の端末を推奨しています。App StoreではiOS 18.4以降が必要で、古い端末はメモリ不足やクラッシュが起こる可能性があると注意しています。',
           },
           {
             q: 'ArbiterはどのようなAIモデルに対応していますか?',
-            a: 'Arbiterは軽量なオープンソースモデル、Gemma、Llama、DeepSeek、Qwen、Mistralに対応しています。これらはオンデバイスでローカルに動作します。より強力なモデルについては、Arbiterは自分のPCやMac上で動くLM StudioやOllama、またはArbiter for Macコンパニオンアプリに接続できます。',
+            a: '開発者はGemma、Llama、DeepSeek、Qwen、Mistral、Phi、Graniteなど44モデルを掲載しています。バージョン0.3.0ではHugging Face検索と、手持ちのGGUFファイル・MLXフォルダーの取り込みも加わりました。対応端末ではApple Foundation Modelも使えます。',
           },
           {
             q: 'LM StudioやOllamaへの接続はどのように機能しますか?',
-            a: 'iPhone上で直接モデルを実行する代わりに、Arbiterは自分のPCやMac上ですでに動作しているモデルに、LM Studio、Ollama、またはArbiter for Macコンパニオンアプリを通じて接続できます。推論は自分が管理するデスクトップマシン上で行われ、Arbiterのスマートフォン用インターフェースがそれとメッセージを送受信します。これにより、第三者のクラウドAPIを介さずに、iPhone単体では実行できないより大きく高性能なモデルにアクセスできます。',
+            a: 'パソコンでLM StudioかOllamaを起動し、ローカルネットワークからの接続を許可します（LM Studioは「Serve on Local Network」、Ollamaは環境変数OLLAMA_HOST）。次にArbiterにホストとポートを入力します。モデルはパソコンで動き、スマートフォンはチャット画面になります。両方が同じネットワークにある必要があります。',
           },
           {
             q: 'Arbiterの利用に料金はかかりますか?',
-            a: 'Arbiterは無料でダウンロードでき、アプリ内課金はオプションです。App Storeでは「仕事効率化」カテゴリーに分類されています。具体的なアプリ内課金の階層や価格は、本レビューの情報源には記載されていません。最新の価格についてはApp Storeの掲載情報を確認してください。',
+            a: 'ダウンロードは無料で、サブスクリプションはありません。アプリ内課金は任意のチップで、米国App Storeでは1.99、4.99、9.99、19.99米ドルです。',
           },
           {
             q: 'Arbiterで文書を要約できますか?',
-            a: 'はい。デバイス上で文書をアップロードすると、Arbiterはクラウドへのアップロードを経由せず、デバイス上で処理された要約と重要なポイントを生成します。',
+            a: 'はい。PDF、DOCX、RTF、HTML、Markdown、CSV、JSON、コード、テキストを添付して要約や要点を求められます。処理するのはチャット中のモデルで、端末上または接続先のパソコン上で行われます。',
           },
           {
             q: 'ArbiterにAndroid版やWindows版はありますか?',
-            a: 'いいえ。ArbiterはiOS/iPhone向けに提供されています。より強力なモデルに接続するための別アプリ「Arbiter for Mac」コンパニオンはありますが、本レビューの情報源にAndroidやWindowsクライアントに関する記載はありません。',
+            a: 'ありません。ArbiterはiPhone、iPad、Macで動作し、開発者はAndroid版やWindows版を提供していません。',
           },
           {
             q: 'ArbiterはLociやPrivate LLMと比べてどうですか?',
-            a: 'Lociは5つのプラットフォーム(iPhone、iPad、Android、Mac、Windows)で動作し、厳選されたモデルライブラリとほぼ設定不要のセットアップを備えています。Private LLMはApple専用で、より大きなモデルライブラリ(140以上のモデル)と高度な量子化制御を備え、買い切り購入で提供されます。Arbiterはより小さくシンプルなモデル一覧(Gemma、Llama、DeepSeek、Qwen、Mistral)を持つiPhone中心のアプリですが、LM Studio、Ollama、自分のMacに直接接続してより大きなモデルを使える選択肢を追加しています。これは、すべての競合アプリが同じ形で提供しているわけではない組み合わせです。',
+            a: 'Lociは厳選モデルでiPhone、iPad、Android、Mac、Windowsに対応します。Private LLMはApple専用で140以上のモデルを掲げる買い切りアプリです。ArbiterはApple専用の無料アプリで、GGUFとMLXを取り込め、同じネットワーク内のLM Studio、Ollama、Arbiter for Macに接続します。',
+          },
+          {
+            q: 'ArbiterのWeb検索は端末の外にデータを送りますか？',
+            a: 'はい、オンにした場合は送ります。初期状態はオフで、メッセージごとに有効にします。ドキュメントによると、会話全体ではなく検索語だけがsearch.askarbiter.aiに送られます。',
+          },
+          {
+            q: 'Arbiterの利用者評価はありますか？',
+            a: '米国App Storeでは18件の評価で平均4.7（5点満点）と表示されています。件数が少ないため、初期の目安として見てください。PromptQuorumはこのアプリをテストしていません。',
+          },
+          {
+            q: '外出先でArbiterから自分のパソコンを使えますか？',
+            a: '開発者はパソコン接続をローカルネットワーク向けとしてのみ説明しています。外部からの接続には、LM StudioがLocallyアプリでLM Linkを提供しており、LM Studioによるとエンドツーエンド暗号化されます。',
+          },
+          {
+            q: 'Arbiterを使う場合も個人情報保護法への配慮は必要ですか？',
+            a: '必要です。ローカル処理は第三者への送信を減らしますが、それだけで個人情報保護法への適合が保証されるわけではありません。Web検索やモデルのダウンロードはネットワークを使います。プライバシーポリシーを確認し、業務利用では専門家に相談してください。',
+          },
+          {
+            q: 'Arbiterは業務利用に向いていますか？',
+            a: 'データを社内端末にとどめたい簡単な社内作業には選択肢になります。導入前に、情報システム部門はプライバシーポリシー、認証のないMacサーバー、社内規程を確認してください。本レビューは開発者の公開情報に基づくもので、セキュリティ監査ではありません。',
           },
         ],
       },
@@ -2153,7 +2368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-          'Arbiterは、プライベートなAIチャットと文書要約のために無料でアカウント不要のiPhoneアプリを求めていて、なおかつオンデバイスモデルの品質が不十分なときの本物の逃げ道 — LM Studio、Ollama、またはArbiter for Macコンパニオンを通じた自分のMacへの接続 — を求めているなら、インストールする価値があります。開発者のプライバシーへの立ち位置(アカウントなし、サーバーなし、データ収集なし)は、プライバシーを重視するモバイルAIユーザーの多くが求めているまさにその設計ですが、単独開発者によるアプリである以上、機密性の高い情報を委ねる前に、App Store掲載の最新プライバシーポリシーを自分で確認する価値はあります。推奨ハードウェア水準(iPhone 13 Pro以降、またはRAM6GB以上)は、最近の多くのiPhoneにとって現実的な基準です。Arbiterが弱いのは幅広さの面です。iPhone専用であり、Arbiter for Macコンパニオンが完全に独立したMac用チャットアプリであると確認されているわけではなく、アプリ内課金の価格や正確なモデルバリエーションの詳細は公開されていません。より大きな厳選モデルライブラリを備えた、成熟したクロスプラットフォームアプリを求めるユーザーはLociも検討すべきです。Apple製デバイスで最大限のモデル・量子化制御を求めるユーザーはPrivate LLMを検討すべきです。シンプルなオンデバイスチャットに加え、自分のハードウェア上でより大きなモデルに到達する選択肢を求めるiPhone中心のユーザーにとって、Arbiterは実際のギャップを埋める存在です。',
+          'Apple製デバイスを使い、アカウント不要の無料ローカルAIチャットと文書要約を求め、LM Studio、Ollama、Arbiter for Macで自分のパソコンの大きなモデルも使いたいなら、Arbiterは導入する価値があります。バージョン0.3.0で、手持ちのGGUF・MLXモデルを取り込めるようになりました。限界も明確です。Android版とWindows版がなく、パソコン接続はローカルネットワーク向けで、Macサーバーには認証がありません。プライバシーは開発者の説明に依拠し、任意のWeb検索は端末の外に出ます。AndroidやWindowsならLoci、Appleで量子化を細かく調整したいならPrivate LLMと比較してください。',
       },
       sources: {
         id: 'sources',
@@ -2163,6 +2378,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Arbiter公式サイト(askarbiter.ai)](https://www.askarbiter.ai/) — 製品概要と機能紹介。',
           '[App StoreのLoci](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — 比較対象として、クロスプラットフォーム対応のオンデバイスAIアプリ。',
           '[Private LLM公式サイト](https://privatellm.app/en) — 比較対象として、より大きなモデルライブラリを持つApple専用のローカルLLMアプリ。',
+          '[Arbiterのプライバシーポリシー](https://www.askarbiter.ai/privacy/) — データの扱いとWeb検索（英語）。',
+          '[Arbiterのドキュメント](https://www.askarbiter.ai/documentation) — Macサーバー、ローカル接続、モデルカタログ（英語）。',
+          '[LM Studio：ローカルネットワークでの公開](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — パソコン側の設定（英語）。',
+          '[Ollama FAQ](https://docs.ollama.com/faq) — OLLAMA_HOSTによるネットワーク接続（英語）。',
+          '[LM Studio：LocallyとLM Link](https://lmstudio.ai/blog/locally-lm-link) — 遠隔接続の代替手段（英語）。',
         ],
       },
       relatedReading: {
@@ -2183,7 +2403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'Arbiter Local AI Chatレビュー(2026年):iPhone向けプライベートオフラインAI',
       'description': 'Arbiterレビュー:プライバシー重視のオフラインAIチャットアプリはiPhoneで使う価値があるか?オンデバイスモデル、文書要約、LM Studio/Ollama連携、必要なハードウェア、料金を解説。',
       'datePublished': '2026-09-04',
-      'dateModified': '2026-09-04',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -2219,19 +2439,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-04',
-    dateModified: '2026-09-04',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/arbiter-local-ai-chat-review-hero-zh.webp',
     title: 'Arbiter Local AI Chat 评测：iPhone 隐私离线 AI 应用',
     seoTitle: 'Arbiter AI 评测：iPhone 隐私离线聊天应用',
     intro:
-      'Arbiter 由 Jordan Stone 开发，是一款专注隐私的 iPhone AI 助手，核心理念很简单：根据开发者的说法，你的对话内容不会离开你的设备。你可以在 iPhone 上下载并运行轻量级开源模型（Gemma、Llama、DeepSeek、Qwen、Mistral），也可以通过 LM Studio、Ollama 或独立的"Arbiter for Mac"配套应用，连接运行在你自己电脑或 Mac 上的更强大模型。应用没有账号系统，不依赖服务器，也不收集数据——设计上，你的对话以及上传用于摘要的文档都保留在你正在使用的设备上。对于正在比较设备端聊天应用的人来说，实际要问的问题是：Arbiter 在 iPhone 级别的硬件上能力是否足够作为日常主力应用，还是更适合作为连接更大模型的隐私前端。',
+      'Arbiter 由 Jordan Stone 开发，是一款专注隐私的 iPhone AI 助手，核心理念很简单：根据开发者的说法，你的对话内容不会离开你的设备。你可以在 iPhone 上下载并运行轻量级开源模型（Gemma、Llama、DeepSeek、Qwen、Mistral），也可以通过 LM Studio、Ollama 或独立的"Arbiter for Mac"配套应用，连接运行在你自己电脑或 Mac 上的更强大模型。开发者称应用没有账号系统，也不收集数据——设计上，你的对话以及上传用于摘要的文档都保留在你正在使用的设备上。对于正在比较设备端聊天应用的人来说，实际要问的问题是：Arbiter 在 iPhone 级别的硬件上能力是否足够作为日常主力应用，还是更适合作为连接更大模型的隐私前端。对于 2026 年 11 月 16 日发布的当前版本 0.3.0，有两点需要说明：Arbiter 也可在 iPad 和 Mac 上运行；可选的网页搜索默认关闭，开启后会把搜索词发送到开发者运营的服务器。',
     metaDescription:
       'Arbiter 评测：这款注重隐私的离线 AI 聊天应用在 iPhone 上是否值得使用？涵盖设备端模型、文档摘要、连接 LM Studio/Ollama、硬件要求与价格。',
     twitterDescription:
-      'Arbiter Local AI Chat 2026 评测：在 iPhone 上设备端运行开源模型，或连接 LM Studio/Ollama/Arbiter for Mac 使用更强模型。无账号、无服务器、不收集数据。',
+      'Arbiter 评测：在 iPhone、iPad 或 Mac 上运行开源模型，可导入 GGUF 和 MLX，或连接 LM Studio、Ollama、Arbiter for Mac。无需账号，网页搜索可选。',
     audience:
       '正在考虑是否使用 Arbiter 进行私密离线 AI 聊天和文档摘要的 iPhone 用户——涵盖设备端模型支持、硬件要求、连接桌面推理工具的方式，以及与其他移动端本地 AI 应用的对比。',
     readTime: '阅读约7分钟',
@@ -2251,23 +2471,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'arbiter 隐私 ai 应用',
       'iphone 本地运行 ai arbiter',
     ],
-    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral'],
+    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral', 'Phi', 'Granite'],
     current_hardware_mentioned: ['iPhone 13 Pro', 'iPhone'],
     leadAnswerBlock:
-      '**如果你想要一款无需账号、无需服务器的 iPhone 聊天应用，能把对话和上传的文档完全保留在设备上，同时在需要时还能调用更强大的模型，Arbiter 就非常值得考虑。** 在 iPhone 13 Pro 或更新机型（或任何配备至少 6GB 内存的设备）上，它可以在本地运行轻量级开源模型——Gemma、Llama、DeepSeek、Qwen 和 Mistral——用于聊天和文档摘要。当设备端模型能力不够用时，Arbiter 可以通过 LM Studio、Ollama，或独立的"Arbiter for Mac"配套应用，连接运行在你自己电脑或 Mac 上的更强大模型，让你获得更强的回答，而不必把任何内容发送到第三方服务器。应用免费，附带可选的应用内购买。如果你想要尽可能大的模型库、深度的量化控制，或成熟的跨平台支持（Android、Windows），则应该与更成熟的本地大模型应用进行比较。',
+      '**如果你想要一款免费、无需账号的聊天应用，让对话和文档留在自己的设备上，并可在需要时调用自己电脑上的更大模型，Arbiter 最值得考虑。** 它支持 iPhone、iPad 和 Mac；若要在 iPhone 上流畅运行，开发者建议使用 iPhone 13 Pro 或更新机型，或至少 6GB 内存。开发者称其目录包含 44 个模型，包括 Gemma、Llama、DeepSeek、Qwen、Mistral、Phi 和 Granite；0.3.0 版本新增 Hugging Face 搜索以及 GGUF、MLX 导入。它还能在本地网络中连接 LM Studio、Ollama 或 Arbiter for Mac。应用内购买是可选打赏。需要 Android 或 Windows 的用户应选择其他应用。',
     quickAnswerTop: {
       zh: {
         question: '在 iPhone 上进行私密离线 AI 对话，应该用 Arbiter 吗？',
         answer:
-          '如果你想要一款免费、无需账号的 iPhone 应用，用于设备端 AI 聊天和文档摘要，并且希望在需要时能连接自己电脑或 Mac 上的更强模型，Arbiter 是合适的选择。如果你需要 Android 或 Windows 支持、非常庞大的精选模型库，或目前只有云端 AI 才能提供的前沿推理能力，则应跳过它。',
+          '如果你想在 iPhone、iPad 或 Mac 上用一款免费、无需账号的应用进行本地 AI 聊天和文档摘要，并能连接自己电脑上的更大模型，可以选择 Arbiter。如果你需要 Android 或 Windows、在家庭网络之外访问电脑，或需要最大型云端模型的推理能力，则不适合。',
         bullets: [
-          '免费，附带可选的应用内购买；使用核心功能无需订阅。',
-          '无需账号、无服务器——根据开发者的说法，对话和上传的文档都保留在设备上。',
-          '可在 iPhone 上本地运行 Gemma、Llama、DeepSeek、Qwen 和 Mistral；也可连接 LM Studio、Ollama 或 Arbiter for Mac 使用更强模型。',
-          '推荐硬件：iPhone 13 Pro 或更新机型，或任何配备至少 6GB 内存的设备，以获得流畅表现。',
-          '仅支持 iOS/iPhone；"Arbiter for Mac"配套应用用于连接更强模型，尚未被确认为一款完整的独立 Mac 聊天应用。',
+          '免费，无订阅。应用内购买是可选打赏，美国区 App Store 为 1.99 至 19.99 美元。',
+          '无需账号。开发者称聊天和文档保存在你的设备上；可选的网页搜索会把搜索词发送到开发者的搜索服务器。',
+          '开发者称目录中有 44 个模型，并支持 Hugging Face 搜索和 GGUF、MLX 导入；可连接 LM Studio、Ollama 或 Arbiter for Mac。',
+          '推荐 iPhone 硬件：iPhone 13 Pro 或更新机型，或至少 6GB 内存；App Store 要求 iOS 18.4 或更高版本。',
+          '支持 iPhone、iPad 和 Mac，没有 Android 或 Windows 版本。',
         ],
-        updatedDate: '2026-09-04',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2291,28 +2511,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '核心要点',
         isTldr: true,
         items: [
-          'Arbiter 是一款免费的 iPhone 设备端 AI 聊天应用，由 Jordan Stone 开发，定位为隐私优先：无账号、无服务器、不收集数据。',
-          '本地支持轻量级开源模型——Gemma、Llama、DeepSeek、Qwen 和 Mistral。',
+          'Arbiter 是一款免费的 iPhone 设备端 AI 聊天应用，由 Jordan Stone 开发，定位为隐私优先：无账号、无服务器、不收集数据。这是开发者的说明；可选的网页搜索是例外。',
+          '可在本地运行 Gemma、Llama、DeepSeek、Qwen、Mistral 等开源模型，从 0.3.0 版本起还能导入自己的 GGUF 文件和 MLX 文件夹。',
           '你还可以通过 LM Studio、Ollama，或独立的"Arbiter for Mac"配套应用，连接运行在自己电脑或 Mac 上的更强大模型，而不是使用第三方云端 API。',
           '可以上传文档以获取摘要和关键信息提取，处理过程在设备上完成。',
           '推荐硬件：iPhone 13 Pro 或更新机型，或任何配备至少 6GB 内存的设备，以获得流畅表现。',
-          '价格：免费，附带可选的应用内购买。分类：效率工具。',
-          '核心应用仅支持 iOS/iPhone；Arbiter for Mac 被描述为连接更强模型的方式，尚未被确认为一款完整的独立 Mac 聊天客户端。',
+          '价格：免费，无订阅；应用内购买是可选打赏。类别：效率。',
+          '平台：iPhone、iPad 和 Mac。没有 Android 或 Windows 版本。',
         ],
       },
       whatIsArbiter: {
         id: 'what-is-arbiter',
         title: 'Arbiter 是什么',
         content: [
-          'Arbiter 是一款专注隐私的 iPhone 离线 AI 助手，由 Jordan Stone 开发，在 App Store 上以"Arbiter - Local AI Chat"（id6747954532）上架，官网为 [askarbiter.ai](https://www.askarbiter.ai/)。应用可免费下载，附带可选的应用内购买，分类为效率工具。',
-          '其核心设计理念是：Arbiter 既不要求账号，也不依赖 Arbiter 自己的服务器来处理你的对话——它要么直接在你的 iPhone 上运行模型，要么连接运行在你自己控制的硬件（你的电脑或 Mac）上的模型。开发者的表述是：对话内容不会离开设备——无论是你的手机，还是你连接的那台电脑。',
-          '模型支持以轻量级开源系列为核心：Gemma、Llama、DeepSeek、Qwen 和 Mistral。这些模型系列在大多数本地大模型应用和工具中都有使用，这意味着实际的能力上限取决于你的 iPhone（或所连接的电脑）能运行多大的模型，而不是取决于某个 Arbiter 专有模型。',
+          'Arbiter 是一款注重隐私的离线 AI 助手，由 Jordan Stone 开发，在 App Store 上名为“Arbiter - Local AI Chat”，官网为 [askarbiter.ai](https://www.askarbiter.ai/)。应用免费，属于效率类别，当前版本为 2026 年 11 月 16 日发布的 0.3.0，支持 iPhone、iPad 和 Mac。',
+          '其核心设计理念是：Arbiter 既不要求账号，也不依赖 Arbiter 自己的服务器来处理你的对话——它要么直接在你的 iPhone 上运行模型，要么连接运行在你自己控制的硬件（你的电脑或 Mac）上的模型。开发者的表述是：对话内容不会离开设备——无论是你的手机，还是你连接的那台电脑。例外是可选的网页搜索：开启后，搜索词会发送到由开发者运营的 search.askarbiter.ai。',
+          '模型支持以轻量级开源系列为核心：Gemma、Llama、DeepSeek、Qwen 和 Mistral。这些模型系列在大多数本地大模型应用和工具中都有使用，这意味着实际的能力上限取决于你的 iPhone（或所连接的电脑）能运行多大的模型，而不是取决于某个 Arbiter 专有模型。开发者列出 44 个模型，其中 24 个为 GGUF 格式、20 个为 MLX 格式，包括视觉模型和推理模型。',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
             text:
-              'Arbiter 是一款免费的 iPhone 应用，可在设备端运行开源语言模型，或连接你自己电脑/Mac 上更强大的模型，全程无需账号或服务器。',
+              'Arbiter 是一款免费的 iPhone 应用，可在设备端运行开源语言模型，或连接你自己电脑/Mac 上更强大的模型，无需账号。可选的网页搜索使用开发者运营的服务器。',
           },
           {
             type: 'plain-terms',
@@ -2328,11 +2548,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Arbiter 提供两种 AI 聊天路径，都旨在让数据不经过第三方服务器：',
         ],
         items: [
-          '**设备端模型** —— 直接在应用内下载一个轻量级开源模型（Gemma、Llama、DeepSeek、Qwen 或 Mistral），在你的 iPhone 上进行推理。模型下载完成后无需联网即可使用，也没有第三方服务器能看到你的对话。',
+          '**设备端模型** —— 直接在应用内下载一个轻量级开源模型（Gemma、Llama、DeepSeek、Qwen 或 Mistral），在你的 iPhone 上进行推理。模型下载完成后无需联网即可使用，也没有第三方服务器能看到你的对话。以上适用于关闭网页搜索时。',
           '**连接更强大的桌面端模型** —— 如果设备端模型能力不足以完成某项任务，Arbiter 可以通过 LM Studio 或 Ollama 等工具，连接运行在你自己电脑或 Mac 上的模型，也可以通过独立的"Arbiter for Mac"配套应用连接。推理过程发生在你自己控制的电脑上，手机只作为交互界面。这样就避免了要么只能使用手机能运行的模型，要么必须把提示词发送给云端 API 的取舍。',
           '**文档摘要** —— 你可以在设备上上传文档，让 Arbiter 生成摘要并提取关键信息，而无需先把文件上传到云服务。',
+          '**设置电脑连接** — 手机和电脑需处于同一网络。在 LM Studio 的服务器设置中启用“Serve on Local Network”。Ollama 默认只接受本机访问，需把环境变量 OLLAMA_HOST 设为 0.0.0.0。然后在 Arbiter 中填写电脑的主机地址和端口。向网络开放任一服务器后，同一网络中的其他设备也能访问，因此只应在可信网络中这样做，并在可用时开启身份验证。',
+          '**用 Arbiter for Mac 作服务器** — 在 Mac 上安装一个 MLX 模型，打开 Serve Model 并启动服务器（默认端口 8080）。开发者文档说明该服务器没有内置身份验证，因此只应在可信网络中使用。',
         ],
-        note: '开发者未详细公开确切的最低 iOS 版本要求、各模型的下载体积，以及所支持的开源模型变体完整列表。在依赖特定模型运行于特定设备之前，请在 App Store 页面或 [askarbiter.ai](https://www.askarbiter.ai/) 上核实当前的具体信息。本文信息最后核实于 2026-09-04 的 App Store 页面。',
+        note: 'App Store 页面要求 iPhone 使用 iOS 18.4 或更高版本，Mac 使用 macOS 15 或更高版本。下载大小因模型而异，下载前请在应用内查看。',
       },
       features: {
         id: 'features',
@@ -2342,7 +2564,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**连接桌面端获取更强模型。** 连接运行在你自己电脑或 Mac 上的 LM Studio 或 Ollama，或连接"Arbiter for Mac"配套应用，即可使用比 iPhone 单机运行更强大的模型，同时推理仍在你自己控制的硬件上进行。',
           '**文档摘要。** 在设备上上传文档，获取摘要和关键信息，处理过程在设备端完成，而非通过云端上传。',
           '**无需账号。** 没有注册、登录或账号系统——打开应用即可直接使用。',
-          '**不收集数据（据开发者说明）。** 开发者表示，对话内容不会离开设备，Arbiter 也不运营自己的服务器来处理或存储你的聊天记录。',
+          '**不收集数据（据开发者说明）。** 开发者表示，对话内容不会离开设备，Arbiter 也不运营自己的服务器来处理或存储你的聊天记录。隐私政策称，应用不会向开发者发送使用分析数据。',
+          '**自带模型。** 在应用内搜索 Hugging Face，或导入设备上已有的兼容 GGUF 文件和 MLX 文件夹。',
+          '**图像。** 可让视觉模型识别照片，并用 Stable Diffusion 在设备上生成图片。',
+          '**更多文件类型。** 可附加 PDF、DOCX、RTF、HTML、Markdown、CSV、JSON、代码和文本文件。',
+          '**工具与附加功能。** 连接 MCP 服务器、按消息开启网页搜索、在支持的设备上使用 Apple Foundation Model、通过 Siri 快捷指令提问，并在自己的硬件上测试模型性能。',
         ],
       },
       hardwareAndPricing: {
@@ -2354,17 +2580,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '项目': '最低推荐硬件',
             'Arbiter 官方说明': 'iPhone 13 Pro 或更新机型，或任何配备至少 6GB 内存的设备，以获得流畅表现。',
-            '实际使用意义': '更旧或内存较小的 iPhone 仍可运行该应用，但设备端模型的响应可能较慢，或只能使用较小的模型。如果你的 iPhone 比 13 Pro 更旧，且内存低于 6GB，建议优先使用连接桌面端的方式，而不是设备端推理。',
+            '实际使用意义': 'App Store 页面提示，较旧或内存较小的 iPhone 可能出现内存问题或闪退。此时可改用更小的模型或连接电脑。',
           },
           {
             '项目': '平台',
-            'Arbiter 官方说明': 'iOS / iPhone。另有配套应用"Arbiter for Mac"，用于连接更强大的模型。',
-            '实际使用意义': '没有 Android 或 Windows 版本。Arbiter for Mac 被明确描述为从手机端连接更强模型的方式——在开发者将其正式记录为完整独立 Mac 聊天客户端之前，应将其视为一个连接入口，而非已确认的独立应用。',
+            'Arbiter 官方说明': '据 App Store 页面：iPhone 和 iPad（iOS 18.4 或更高）以及 Mac（macOS 15 或更高）。',
+            '实际使用意义': '没有 Android 或 Windows 版本。在 Mac 上，Arbiter 可自行运行模型，也可通过本地网络提供给 iPhone 使用。',
           },
           {
             '项目': '价格',
-            'Arbiter 官方说明': '免费，附带可选的应用内购买。分类：效率工具。',
-            '实际使用意义': '你可以免费安装和使用该应用。具体的应用内购买档位、价格及解锁内容，在本文的资料来源中未有详细说明——使用前请查看当前 App Store 页面以获取最新定价，不要预设某项功能一定免费或收费。',
+            'Arbiter 官方说明': '免费。应用内购买是可选打赏：1.99、4.99、9.99 和 19.99 美元（美国区 App Store）。类别：效率。',
+            '实际使用意义': '无需付费即可使用，也没有订阅。各国商店价格不同。',
           },
           {
             '项目': '设备端模型所需存储空间',
@@ -2381,8 +2607,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '优势': '设计上注重隐私',
-            '实际使用体验': '根据开发者的设计说明，无需账号、没有 Arbiter 自建服务器处理你的聊天记录——对话保留在你的设备或你连接的电脑上。',
-            '局限性/注意事项': '本评测依据的是开发者自述的说明，而非独立第三方审计；在处理敏感信息前，请查看 App Store 上当前的隐私政策。',
+            '实际使用体验': '无需账号，也无使用分析；开发者称聊天和文件保留在设备上，或发送到你所连接的电脑。',
+            '局限性/注意事项': '本评测依据开发者的说明，而非独立审计。可选的网页搜索会把搜索词发送到开发者服务器，涉及敏感话题时请保持关闭。',
           },
           {
             '优势': '模型下载后可完全离线使用',
@@ -2391,7 +2617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '优势': '无需持续付费',
-            '实际使用体验': '免费下载，附带可选的应用内购买——使用核心应用不会被强制要求订阅。',
+            '实际使用体验': '免费下载，无订阅；应用内购买是可选打赏。',
             '局限性/注意事项': '设备端推理会消耗 iPhone 的电量和处理能力；在较旧或内存较小的设备上，较大的模型可能运行较慢。',
           },
           {
@@ -2402,12 +2628,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '优势': '设备端文档摘要',
             '实际使用体验': '无需将文件上传到云服务，即可获取文档的摘要和关键信息。',
-            '局限性/注意事项': '摘要质量取决于所选设备端模型的大小；开发者未在公开资料中详细说明支持的文件格式和最大文档长度。',
+            '局限性/注意事项': '摘要质量取决于所选模型，以及其上下文窗口能容纳多少文本。',
           },
           {
-            '优势': '模型列表精简、经过筛选',
-            '实际使用体验': 'Gemma、Llama、DeepSeek、Qwen 和 Mistral 覆盖了多个开源模型系列，无需自行在 Hugging Face 上搜索。',
-            '局限性/注意事项': '本评测的资料来源未说明具体的模型规格/变体清单，以及是否支持自定义导入 GGUF 文件——请查看当前 App Store 页面以获取最新的模型列表。',
+            '优势': '模型选择丰富',
+            '实际使用体验': '开发者称目录含 44 个模型，并支持 Hugging Face 搜索和 GGUF、MLX 导入。',
+            '局限性/注意事项': '并非所有模型都能放进手机内存，超大文件可能无法加载。',
           },
         ],
       },
@@ -2419,17 +2645,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '应用': 'Arbiter',
-            '适合场景': '希望设备端聊天，同时保留连接自己电脑/Mac 上更强模型选项的 iPhone 用户',
+            '适合场景': '想要本地聊天、并可调用自己 PC 或 Mac 上更大模型的苹果用户',
             '设置难度': '设备端聊天几乎无需设置；连接 LM Studio/Ollama/Arbiter for Mac 需要更多配置',
-            '平台侧重': '仅 iOS/iPhone，配有用于连接更强模型的 Mac 配套应用',
-            '主要局限': '没有 Android 或 Windows 应用；应用内购买档位未公开详细说明',
+            '平台侧重': 'iPhone、iPad 和 Mac',
+            '主要局限': '没有 Android 或 Windows 应用；与电脑的连接走本地网络',
           },
           {
             '应用': '[Loci](/zh/power-local-llm/loci-ai-review-offline-local-ai)',
             '适合场景': '低门槛、跨平台的私密聊天',
             '设置难度': '极简（下载即可聊天）',
             '平台侧重': 'iPhone/iPad/Android/Mac/Windows（5 个平台）',
-            '主要局限': '精选约 10 个模型的模型库；无法导入 GGUF 文件',
+            '主要局限': '约 10 个模型的精选库；未见 GGUF 导入说明',
           },
           {
             '应用': 'Private LLM',
@@ -2442,8 +2668,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '应用': 'PocketPal AI',
             '适合场景': '希望完全掌控 GGUF 导入和模型选择的用户',
             '设置难度': '中等（免费，但需要自行获取模型文件）',
-            '平台侧重': 'iPhone/iPad，部分支持 Android',
+            '平台侧重': 'iPhone、iPad 和 Android',
             '主要局限': '需要熟悉 GGUF 文件并手动选择模型',
+          },
+          {
+            '应用': '[Locally AI](/zh/power-local-llm/locally-ai-review)',
+            '适合场景': '想在任何地方访问自己电脑的 LM Studio 用户',
+            '设置难度': '低（应用免费，另需在 LM Studio 中设置 LM Link）',
+            '平台侧重': 'iPhone、iPad 和 Mac',
+            '主要局限': '远程访问围绕 LM Studio 设计；没有 Android 或 Windows 应用',
           },
         ],
       },
@@ -2462,10 +2695,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: '不适合谁使用 Arbiter',
         items: [
-          '**Android 或 Windows 用户。** Arbiter 仅支持 iOS/iPhone；本评测的资料来源中没有原生 Android 或 Windows 应用。',
+          '**Android 或 Windows 用户。** Arbiter 只能在苹果设备上运行。',
           '**期望纯设备端就能获得云端级前沿推理能力的用户。** 在 iPhone 上运行的 Gemma、Llama、DeepSeek、Qwen 和 Mistral 系列设备端模型，与其他任何手机端本地 AI 应用一样，都受到参数量的上限限制；要使用最大的模型，仍需连接电脑或使用云服务。',
           '**使用低于推荐硬件档位的旧款 iPhone 用户。** 早于 iPhone 13 Pro，或内存低于 6GB 的设备，在设备端可能表现较慢。',
-          '**希望今天就获得成熟、完整记录的独立 Mac 聊天应用的用户。** "Arbiter for Mac"被描述为一种从手机连接更强模型的方式；本评测的资料来源中并未确认它本身是一款完整的独立 Mac 聊天应用。',
+          '**想在任何地方访问家中电脑的用户。** Arbiter 的电脑连接是针对本地网络说明的。LM Studio 的 [Locally 应用搭配 LM Link](https://lmstudio.ai/blog/locally-lm-link) 专为远程访问设计。',
           '**处理高度敏感信息、需要经过独立审计的隐私承诺的用户。** Arbiter 的无账号、无服务器、不收集数据定位，是开发者自述的设计——在用于机密工作之前，请查看 App Store 页面上当前的隐私政策。',
         ],
       },
@@ -2479,7 +2712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Arbiter 真的私密吗？',
-            a: '据开发者说明，其设计是无账号、无服务器、不收集数据——对话内容按照设计不会离开你正在使用的设备，无论是你的 iPhone 还是你连接的电脑。与任何隐私承诺一样，由于本评测依据的是开发者的公开说明而非独立审计，使用前请务必查看 App Store 页面上当前的隐私政策，再决定是否用于敏感信息。',
+            a: '开发者称没有账号、不收集数据，对话保留在你的设备或所连接的电脑上。可选的网页搜索是本地处理的例外：搜索词会发送到开发者的搜索服务器。本评测依据开发者说明，而非独立审计。',
           },
           {
             q: 'Arbiter 在没有网络连接的情况下能用吗？',
@@ -2487,31 +2720,51 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '要流畅运行 Arbiter，需要什么样的 iPhone？',
-            a: '开发者推荐 iPhone 13 Pro 或更新机型，或任何配备至少 6GB 内存的设备，以获得流畅表现。更旧或内存较小的 iPhone 仍可运行该应用，但设备端响应可能较慢，尤其是使用较大模型时。',
+            a: '开发者建议使用 iPhone 13 Pro 或更新机型，或至少 6GB 内存的设备。App Store 要求 iOS 18.4 或更高版本，并提示旧设备可能出现内存问题或闪退。',
           },
           {
             q: 'Arbiter 支持哪些 AI 模型？',
-            a: 'Arbiter 支持轻量级开源模型：Gemma、Llama、DeepSeek、Qwen 和 Mistral，这些模型在设备端本地运行。要使用更强大的模型，Arbiter 可以连接运行在自己电脑或 Mac 上的 LM Studio 或 Ollama，或连接 Arbiter for Mac 配套应用。',
+            a: '开发者列出 44 个模型，包括 Gemma、Llama、DeepSeek、Qwen、Mistral、Phi 和 Granite。0.3.0 版本还新增 Hugging Face 搜索，以及导入自己的 GGUF 文件和 MLX 文件夹。支持的设备上还可使用 Apple Foundation Model。',
           },
           {
             q: '连接 LM Studio 或 Ollama 是如何工作的？',
-            a: 'Arbiter 不是在 iPhone 上直接运行模型，而是可以连接已经运行在自己电脑或 Mac 上的模型，方式包括 LM Studio、Ollama 或 Arbiter for Mac 配套应用。推理过程发生在你自己控制的电脑上，Arbiter 的手机界面负责与其收发消息——这样你就能使用比 iPhone 单机更强大的模型，且中间没有第三方云端 API。',
+            a: '在电脑上运行 LM Studio 或 Ollama，允许本地网络访问（LM Studio 启用“Serve on Local Network”，Ollama 设置 OLLAMA_HOST 变量），再在 Arbiter 中填写主机和端口。模型在电脑上运行，手机只是聊天界面。两台设备需在同一网络。',
           },
           {
             q: 'Arbiter 收费吗？',
-            a: 'Arbiter 可免费下载，附带可选的应用内购买，在 App Store 上分类为效率工具。本评测的资料来源未详细说明具体的应用内购买档位和价格——请查看当前 App Store 页面以获取最新定价。',
+            a: '下载免费，没有订阅。应用内购买是可选打赏：美国区 App Store 为 1.99、4.99、9.99 和 19.99 美元。',
           },
           {
             q: 'Arbiter 能总结文档吗？',
-            a: '可以。你可以在设备上上传文档，Arbiter 会生成摘要并提取关键信息，处理过程在设备端完成，而非通过云端上传。',
+            a: '可以。你可以附加 PDF、DOCX、RTF、HTML、Markdown、CSV、JSON、代码和文本文件，让它总结或提取要点。由当前对话的模型处理，在设备上或所连接的电脑上完成。',
           },
           {
             q: 'Arbiter 有 Android 或 Windows 版本吗？',
-            a: '没有。Arbiter 目前仅支持 iOS/iPhone。另有一个独立的"Arbiter for Mac"配套应用，用于连接更强大的模型，但本评测的资料来源中没有 Android 或 Windows 客户端。',
+            a: '没有。Arbiter 支持 iPhone、iPad 和 Mac，开发者未提供 Android 或 Windows 版本。',
           },
           {
             q: 'Arbiter 与 Loci 或 Private LLM 相比如何？',
-            a: 'Loci 支持五个平台（iPhone、iPad、Android、Mac、Windows），拥有精选的模型库，设置门槛低。Private LLM 仅限苹果设备，模型库更大（140+ 个模型），量化控制更精细，采用一次性购买方式销售。Arbiter 则专注于 iPhone，模型列表更简单（Gemma、Llama、DeepSeek、Qwen、Mistral），但增加了直接连接 LM Studio、Ollama 或自己 Mac 以获取更强模型的选项——这是并非所有竞品都以同样方式提供的组合。',
+            a: 'Loci 覆盖 iPhone、iPad、Android、Mac 和 Windows，提供精选模型库。Private LLM 仅限苹果平台，称有 140 多个模型，一次性买断。Arbiter 仅限苹果平台、免费，可导入 GGUF 和 MLX，并在本地网络中连接 LM Studio、Ollama 或 Arbiter for Mac。',
+          },
+          {
+            q: 'Arbiter 的网页搜索会把数据发到设备之外吗？',
+            a: '开启后会。网页搜索默认关闭，需按消息开启；开发者文档称只有搜索词（而非整段对话）会发送到 search.askarbiter.ai。',
+          },
+          {
+            q: 'Arbiter 有用户评价吗？',
+            a: '美国区 App Store 显示 18 个评分，平均 4.7 分（满分 5 分）。样本很小，只能作为早期参考。PromptQuorum 未测试过该应用。',
+          },
+          {
+            q: '出门在外能用 Arbiter 连接自己的电脑吗？',
+            a: '开发者只说明了本地网络下的电脑连接。如需外部访问，LM Studio 在其 Locally 应用中提供 LM Link，LM Studio 称其为端到端加密。',
+          },
+          {
+            q: '使用 Arbiter 还需要考虑个人信息保护法规吗？',
+            a: '需要。本地处理减少了向第三方传输数据，但并不意味着自动符合《个人信息保护法》等规定；网页搜索和模型下载仍会联网。请阅读隐私政策，商业用途应咨询法律专业人士。',
+          },
+          {
+            q: 'Arbiter 适合企业使用吗？',
+            a: '对于数据应留在公司设备上的简单内部任务，可以考虑。部署前，IT 部门应检查隐私政策、无身份验证的 Mac 服务器以及内部制度；本评测依据开发者公开说明，并非安全审计。',
           },
         ],
       },
@@ -2519,7 +2772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          '如果你想要一款免费、无需账号的 iPhone 应用来进行私密 AI 聊天和文档摘要，同时希望在设备端模型能力不够时有一条真正的退路——连接 LM Studio、Ollama，或通过 Arbiter for Mac 配套应用连接自己的 Mac，那么 Arbiter 值得安装。开发者的隐私定位——无账号、无服务器、不收集数据——正是许多注重隐私的移动 AI 用户所寻找的设计，不过与任何单一开发者的应用一样，在信任其处理敏感材料之前，值得自行查看当前 App Store 上的隐私政策。推荐的硬件档位（iPhone 13 Pro 或更新机型，或 6GB 以上内存）对大多数近期 iPhone 来说是现实可行的。Arbiter 相对薄弱的地方在于覆盖广度：它仅限 iPhone，Arbiter for Mac 配套应用尚未被确认为完整的独立 Mac 聊天应用，应用内购买定价和具体模型变体也没有详细公开。如果你想要一款成熟、跨平台、拥有更大精选模型库的应用，也应该看看 Loci；如果你想要在苹果设备上获得最大的模型和量化控制权，应该看看 Private LLM。对于一个希望简单进行设备端聊天，同时保留在自己硬件上调用更强模型选项的 iPhone 用户来说，Arbiter 填补了一个真实的空白。',
+          '如果你使用苹果设备，想要免费、无需账号的本地 AI 聊天和文档摘要，并通过 LM Studio、Ollama 或 Arbiter for Mac 调用自己电脑上的更大模型，Arbiter 值得安装。0.3.0 版本补上了一个缺口：现在可以导入自己的 GGUF 和 MLX 模型。局限也很明确：没有 Android 或 Windows 版本，电脑连接面向本地网络，Mac 服务器没有内置身份验证。隐私保障依赖开发者的说明，可选的网页搜索会离开设备。需要 Android 或 Windows 可看 Loci；苹果用户若想深入控制量化，可对比 Private LLM。',
       },
       sources: {
         id: 'sources',
@@ -2529,6 +2782,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Arbiter 官方网站（askarbiter.ai）](https://www.askarbiter.ai/) —— 产品概述与功能介绍。',
           '[Loci（App Store 页面）](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) —— 作为对比，一款跨平台设备端 AI 应用。',
           '[Private LLM 官方网站](https://privatellm.app/en) —— 作为对比，一款仅限苹果设备、模型库更大的本地大模型应用。',
+          '[Arbiter 隐私政策](https://www.askarbiter.ai/privacy/) — 数据处理与网页搜索（英文）。',
+          '[Arbiter 文档](https://www.askarbiter.ai/documentation) — Mac 服务器、本地网络与模型目录（英文）。',
+          '[LM Studio：在本地网络提供服务](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — 电脑端设置（英文）。',
+          '[Ollama 常见问题](https://docs.ollama.com/faq) — 用 OLLAMA_HOST 开放网络访问（英文）。',
+          '[LM Studio：Locally 与 LM Link](https://lmstudio.ai/blog/locally-lm-link) — 远程访问替代方案（英文）。',
         ],
       },
       relatedReading: {
@@ -2549,7 +2807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'Arbiter Local AI Chat 评测（2026）：iPhone 隐私离线 AI 应用',
       'description': 'Arbiter 评测：这款注重隐私的离线 AI 聊天应用在 iPhone 上是否值得使用？涵盖设备端模型、文档摘要、连接 LM Studio/Ollama、硬件要求与价格。',
       'datePublished': '2026-09-04',
-      'dateModified': '2026-09-04',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -2585,19 +2843,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-04',
-    dateModified: '2026-09-04',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/arbiter-local-ai-chat-review-hero-ar.webp',
     title: 'مراجعة Arbiter Local AI Chat: ذكاء اصطناعي خاص وغير متصل بالإنترنت لآيفون',
     seoTitle: 'مراجعة Arbiter: دردشة AI خاصة وغير متصلة لآيفون',
     intro:
-      'تطبيق Arbiter، الذي طوّره Jordan Stone، هو مساعد ذكاء اصطناعي يضع الخصوصية أولاً لآيفون، ويقوم على فكرة واحدة بحسب المطوّر: محادثاتك لا تغادر جهازك أبداً. يمكنك تنزيل وتشغيل نماذج مفتوحة المصدر خفيفة الوزن (Gemma وLlama وDeepSeek وQwen وMistral) مباشرة على آيفون، أو الاتصال بنماذج أقوى تعمل على جهاز الكمبيوتر أو Mac الخاص بك عبر أدوات مثل LM Studio أو Ollama أو تطبيق "Arbiter for Mac" المرافق المنفصل. لا توجد حسابات، ولا خوادم، ولا جمع بيانات — التطبيق مصمم بحيث تبقى المحادثات، وأي مستندات ترفعها للتلخيص، على الجهاز الذي تستخدمه. السؤال العملي لأي شخص يقارن تطبيقات الدردشة على الجهاز هو ما إذا كان Arbiter يقدّم قدرات كافية على أجهزة بمستوى آيفون ليكون خياراً يومياً حقيقياً، أم أن أفضل استخدام له هو كواجهة خاصة لنماذج أكبر تعمل في مكان آخر.',
+      'تطبيق Arbiter، الذي طوّره Jordan Stone، هو مساعد ذكاء اصطناعي يضع الخصوصية أولاً لآيفون، ويقوم على فكرة واحدة بحسب المطوّر: محادثاتك لا تغادر جهازك أبداً. يمكنك تنزيل وتشغيل نماذج مفتوحة المصدر خفيفة الوزن (Gemma وLlama وDeepSeek وQwen وMistral) مباشرة على آيفون، أو الاتصال بنماذج أقوى تعمل على جهاز الكمبيوتر أو Mac الخاص بك عبر أدوات مثل LM Studio أو Ollama أو تطبيق "Arbiter for Mac" المرافق المنفصل. وفق المطوّر لا توجد حسابات ولا جمع بيانات، والتطبيق مصمم بحيث تبقى المحادثات، وأي مستندات ترفعها للتلخيص، على الجهاز الذي تستخدمه. السؤال العملي لأي شخص يقارن تطبيقات الدردشة على الجهاز هو ما إذا كان Arbiter يقدّم قدرات كافية على أجهزة بمستوى آيفون ليكون خياراً يومياً حقيقياً، أم أن أفضل استخدام له هو كواجهة خاصة لنماذج أكبر تعمل في مكان آخر. وهناك توضيحان بشأن الإصدار الحالي 0.3.0 الصادر في 16 نوفمبر 2026: يعمل Arbiter أيضًا على iPad وMac، والبحث في الويب اختياري ومعطّل افتراضيًا ويرسل عبارة البحث إلى خادم يشغّله المطوّر.',
     metaDescription:
       'مراجعة Arbiter: هل يستحق تطبيق الدردشة بالذكاء الاصطناعي غير المتصل هذا الذي يضع الخصوصية أولاً استخدامه على آيفون؟ نماذج على الجهاز، تلخيص المستندات، الاتصال بـLM Studio/Ollama، متطلبات الجهاز، والتسعير.',
     twitterDescription:
-      'مراجعة Arbiter Local AI Chat 2026: شغّل نماذج مفتوحة المصدر على الجهاز في آيفون، أو اتصل بـLM Studio/Ollama/Arbiter for Mac لنماذج أكبر. لا حسابات، لا خوادم، لا جمع بيانات.',
+      'مراجعة Arbiter: نماذج مفتوحة على iPhone أو iPad أو Mac، واستيراد GGUF وMLX، أو الاتصال بـ LM Studio أو Ollama أو Arbiter for Mac. دون حساب، والبحث في الويب اختياري.',
     audience:
       'مستخدمو آيفون الذين يقررون ما إذا كانوا سيستخدمون Arbiter لدردشة ذكاء اصطناعي خاصة وغير متصلة وتلخيص المستندات — يغطي دعم النماذج على الجهاز، متطلبات الجهاز، الاتصال بأدوات الاستدلال على سطح المكتب، ومقارنته بتطبيقات الذكاء الاصطناعي المحلي الأخرى للجوال.',
     readTime: '7 دقائق للقراءة',
@@ -2617,23 +2875,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'arbiter privacy ai app',
       'run local ai on iphone arbiter',
     ],
-    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral'],
+    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral', 'Phi', 'Granite'],
     current_hardware_mentioned: ['iPhone 13 Pro', 'iPhone'],
     leadAnswerBlock:
-      '**يُعد Arbiter الأكثر جاذبية إذا كنت تريد تطبيق دردشة لآيفون بلا حساب وبلا خادم، يحافظ على المحادثات والمستندات المرفوعة بالكامل على الجهاز، مع خيار الوصول إلى نماذج أقوى عند الحاجة.** على آيفون 13 Pro أو أحدث (أو أي جهاز بذاكرة وصول عشوائي RAM لا تقل عن 6 جيجابايت)، يشغّل نماذج مفتوحة المصدر خفيفة الوزن — Gemma وLlama وDeepSeek وQwen وMistral — محلياً للدردشة وتلخيص المستندات. عندما لا تكون جودة النموذج على الجهاز كافية، يمكن لـArbiter الاتصال بنماذج أقوى تعمل على جهاز الكمبيوتر أو Mac الخاص بك عبر LM Studio أو Ollama أو تطبيق "Arbiter for Mac" المرافق المنفصل، فتحصل على إجابة من نموذج أكبر دون إرسال أي شيء إلى خادم طرف ثالث. التطبيق مجاني مع مشتريات اختيارية داخل التطبيق. المستخدمون الذين يريدون أكبر مكتبة نماذج ممكنة، أو تحكماً عميقاً في التكميم (quantization)، أو انتشاراً ناضجاً عبر منصات متعددة (Android وWindows) يجب أن يقارنوه بتطبيقات LLM محلية أكثر رسوخاً.',
+      '**يكون Arbiter خيارًا مقنعًا إذا أردت تطبيق دردشة مجانيًا بلا حساب يُبقي محادثاتك ومستنداتك على أجهزتك، مع إمكانية استخدام نماذج أكبر على حاسوبك.** يعمل على iPhone وiPad وMac، وللأداء السلس على iPhone يوصي المطوّر بجهاز iPhone 13 Pro أو أحدث، أو بذاكرة RAM لا تقل عن 6 جيجابايت. ووفق المطوّر يضم الدليل 44 نموذجًا منها Gemma وLlama وDeepSeek وQwen وMistral وPhi وGranite، ويضيف الإصدار 0.3.0 البحث في Hugging Face واستيراد ملفات GGUF وMLX. كما يتصل عبر شبكتك المحلية بـ LM Studio أو Ollama أو Arbiter for Mac. عمليات الشراء داخل التطبيق إكراميات اختيارية. إذا كنت تحتاج إلى Android أو Windows فاختر تطبيقًا آخر.',
     quickAnswerTop: {
       ar: {
         question: 'هل يجب أن أستخدم Arbiter للذكاء الاصطناعي الخاص وغير المتصل على آيفون؟',
         answer:
-          'استخدم Arbiter إذا كنت تريد تطبيقاً مجانياً بلا حساب على آيفون لدردشة الذكاء الاصطناعي على الجهاز وتلخيص المستندات، مع خيار الاتصال بنماذج أكبر على جهاز الكمبيوتر أو Mac الخاص بك. تجاوزه إذا كنت بحاجة إلى دعم Android أو Windows، أو مكتبة نماذج منسّقة كبيرة جداً، أو جودة استدلال متقدمة (frontier) لا يوفرها حالياً سوى الذكاء الاصطناعي السحابي.',
+          'استخدم Arbiter إذا أردت تطبيقًا مجانيًا بلا حساب لدردشة ذكاء اصطناعي محلية وتلخيص المستندات على iPhone أو iPad أو Mac، مع خيار الاتصال بنماذج أكبر على حاسوبك. تجنّبه إذا احتجت إلى Android أو Windows، أو الوصول إلى حاسوبك من خارج شبكتك، أو قدرة الاستدلال لدى أكبر النماذج السحابية.',
         bullets: [
-          'مجاني مع مشتريات اختيارية داخل التطبيق؛ لا اشتراك مطلوب لاستخدام الميزات الأساسية.',
-          'لا حسابات، لا خوادم — المحادثات والمستندات المرفوعة تبقى على الجهاز بحسب تصريحات المطوّر.',
-          'يشغّل Gemma وLlama وDeepSeek وQwen وMistral محلياً على آيفون؛ يمكنه الاتصال بـLM Studio أو Ollama أو Arbiter for Mac لنماذج أكبر.',
-          'الجهاز الموصى به: آيفون 13 Pro أو أحدث، أو أي جهاز بذاكرة وصول عشوائي لا تقل عن 6 جيجابايت، لأداء سلس.',
-          'حصري لـiOS/آيفون؛ تطبيق "Arbiter for Mac" المرافق مخصص للاتصال بنماذج أكبر، وليس تطبيق دردشة مستقلاً كاملاً مؤكداً لنظام Mac.',
+          'مجاني بلا اشتراك. عمليات الشراء داخل التطبيق إكراميات اختيارية من 1.99 إلى 19.99 دولارًا أمريكيًا (متجر App Store الأمريكي).',
+          'بلا حساب. وفق المطوّر تبقى المحادثات والمستندات على أجهزتك، أما البحث الاختياري في الويب فيرسل العبارة إلى خادم البحث التابع له.',
+          'دليل يضم 44 نموذجًا وفق المطوّر، مع البحث في Hugging Face واستيراد GGUF أو MLX، والاتصال بـ LM Studio أو Ollama أو Arbiter for Mac.',
+          'العتاد الموصى به لـ iPhone: ‏iPhone 13 Pro أو أحدث، أو ذاكرة لا تقل عن 6 جيجابايت؛ ويشترط App Store نظام iOS 18.4 أو أحدث.',
+          'يعمل على iPhone وiPad وMac. لا يوجد إصدار لـ Android أو Windows.',
         ],
-        updatedDate: '2026-09-04',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2657,28 +2915,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الملخص السريع',
         isTldr: true,
         items: [
-          'Arbiter تطبيق مجاني لآيفون للدردشة بالذكاء الاصطناعي على الجهاز، طوّره Jordan Stone، ويُوضع في إطار الخصوصية أولاً: لا حسابات، لا خوادم، لا جمع بيانات.',
-          'يدعم نماذج مفتوحة المصدر خفيفة الوزن محلياً — Gemma وLlama وDeepSeek وQwen وMistral.',
+          'Arbiter تطبيق مجاني لآيفون للدردشة بالذكاء الاصطناعي على الجهاز، طوّره Jordan Stone، ويُوضع في إطار الخصوصية أولاً: لا حسابات، لا خوادم، لا جمع بيانات. هذا ما يصرّح به المطوّر، والبحث الاختياري في الويب هو الاستثناء.',
+          'يشغّل محليًا نماذج مفتوحة منها Gemma وLlama وDeepSeek وQwen وMistral، ومنذ الإصدار 0.3.0 يمكنك استيراد ملفات GGUF ومجلدات MLX الخاصة بك.',
           'يمكنك أيضاً الاتصال بنماذج أقوى تعمل على جهاز الكمبيوتر أو Mac الخاص بك عبر LM Studio أو Ollama أو تطبيق "Arbiter for Mac" المرافق المنفصل، بدلاً من واجهة برمجة تطبيقات سحابية من طرف ثالث.',
           'يمكنك رفع مستندات للحصول على ملخصات ورؤى رئيسية، تتم معالجتها على الجهاز.',
           'الجهاز الموصى به: آيفون 13 Pro أو أحدث، أو أي جهاز بذاكرة وصول عشوائي لا تقل عن 6 جيجابايت، لأداء سلس.',
-          'التسعير: مجاني مع مشتريات اختيارية داخل التطبيق. الفئة: الإنتاجية (Productivity).',
-          'حصري لـiOS/آيفون بالنسبة للتطبيق الأساسي؛ يوصف Arbiter for Mac كوسيلة للاتصال بنماذج أكبر، وليس مؤكداً كعميل دردشة مستقل كامل لنظام Mac.',
+          'السعر: مجاني بلا اشتراك، وعمليات الشراء داخل التطبيق إكراميات اختيارية. الفئة: الإنتاجية.',
+          'المنصات: iPhone وiPad وMac. لا يوجد إصدار لـ Android أو Windows.',
         ],
       },
       whatIsArbiter: {
         id: 'what-is-arbiter',
         title: 'ما هو Arbiter',
         content: [
-          'Arbiter مساعد ذكاء اصطناعي غير متصل بالإنترنت يضع الخصوصية أولاً لآيفون، طوّره Jordan Stone، ومُدرج في App Store باسم "Arbiter - Local AI Chat" (id6747954532)، مع موقع رسمي على [askarbiter.ai](https://www.askarbiter.ai/). التطبيق مجاني للتنزيل، مع مشتريات اختيارية داخل التطبيق، ومُدرج في فئة الإنتاجية (Productivity).',
-          'الخيار التصميمي الأساسي هو أن Arbiter لا يتطلب حساباً ولا يعتمد على خوادم Arbiter الخاصة لمعالجة محادثاتك: فهو إما يشغّل نموذجاً مباشرة على آيفون، أو يتصل بنموذج يعمل على جهاز تتحكم فيه أنت (جهاز الكمبيوتر أو Mac الخاص بك). موقف المطوّر المعلن هو أن المحادثات لا تغادر الجهاز أبداً — سواء كان هاتفك أو جهاز سطح المكتب الذي تتصل به.',
-          'يتمحور دعم النماذج حول عائلات مفتوحة المصدر خفيفة الوزن: Gemma وLlama وDeepSeek وQwen وMistral. وهذه هي نفس عائلات النماذج المستخدمة في معظم تطبيقات وأدوات LLM المحلية، ما يعني أن السقف العملي للجودة تحدده قدرة آيفون (أو جهاز سطح المكتب المتصل) على تشغيل نموذج كبير، وليس نموذجاً حصرياً خاصاً بـArbiter.',
+          'Arbiter مساعد ذكاء اصطناعي يعمل دون إنترنت ويركّز على الخصوصية، طوّره Jordan Stone، وهو مدرج في App Store باسم "Arbiter - Local AI Chat" وله موقع على [askarbiter.ai](https://www.askarbiter.ai/). التطبيق مجاني ضمن فئة الإنتاجية، وإصداره الحالي 0.3.0 الصادر في 16 نوفمبر 2026، ويعمل على iPhone وiPad وMac.',
+          'الخيار التصميمي الأساسي هو أن Arbiter لا يتطلب حساباً ولا يعتمد على خوادم Arbiter الخاصة لمعالجة محادثاتك: فهو إما يشغّل نموذجاً مباشرة على آيفون، أو يتصل بنموذج يعمل على جهاز تتحكم فيه أنت (جهاز الكمبيوتر أو Mac الخاص بك). موقف المطوّر المعلن هو أن المحادثات لا تغادر الجهاز أبداً — سواء كان هاتفك أو جهاز سطح المكتب الذي تتصل به. الاستثناء هو البحث الاختياري في الويب: عند تفعيله تُرسل عبارة البحث إلى search.askarbiter.ai الذي يشغّله المطوّر.',
+          'يتمحور دعم النماذج حول عائلات مفتوحة المصدر خفيفة الوزن: Gemma وLlama وDeepSeek وQwen وMistral. وهذه هي نفس عائلات النماذج المستخدمة في معظم تطبيقات وأدوات LLM المحلية، ما يعني أن السقف العملي للجودة تحدده قدرة آيفون (أو جهاز سطح المكتب المتصل) على تشغيل نموذج كبير، وليس نموذجاً حصرياً خاصاً بـArbiter. يذكر المطوّر 44 نموذجًا، منها 24 بصيغة GGUF و20 بصيغة MLX، بينها نماذج رؤية ونماذج استدلال.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
             text:
-              'Arbiter تطبيق مجاني لآيفون يشغّل نماذج لغوية مفتوحة المصدر على الجهاز أو يتصل بنماذج أقوى على جهاز الكمبيوتر أو Mac الخاص بك، دون حسابات أو خوادم.',
+              'Arbiter تطبيق مجاني لآيفون يشغّل نماذج لغوية مفتوحة المصدر على الجهاز أو يتصل بنماذج أقوى على جهاز الكمبيوتر أو Mac الخاص بك، دون حساب. يستخدم البحث الاختياري في الويب خادمًا يشغّله المطوّر.',
           },
           {
             type: 'plain-terms',
@@ -2694,11 +2952,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يقدّم Arbiter مسارين للدردشة بالذكاء الاصطناعي، صُمم كلاهما لإبقاء البيانات بعيداً عن خوادم أطراف ثالثة:',
         ],
         items: [
-          '**النماذج على الجهاز** — نزّل نموذجاً مفتوح المصدر خفيف الوزن (Gemma أو Llama أو DeepSeek أو Qwen أو Mistral) مباشرة داخل التطبيق وشغّل الاستدلال على آيفون. لا حاجة لاتصال بالإنترنت بعد تنزيل النموذج، ولا يرى أي خادم طرف ثالث محادثتك.',
+          '**النماذج على الجهاز** — نزّل نموذجاً مفتوح المصدر خفيف الوزن (Gemma أو Llama أو DeepSeek أو Qwen أو Mistral) مباشرة داخل التطبيق وشغّل الاستدلال على آيفون. لا حاجة لاتصال بالإنترنت بعد تنزيل النموذج، ولا يرى أي خادم طرف ثالث محادثتك. ينطبق ذلك عند إيقاف البحث في الويب.',
           '**الاتصال بنموذج أقوى على سطح المكتب** — إذا لم تكن جودة النموذج على الجهاز كافية لمهمة ما، يمكن لـArbiter الاتصال بنماذج تعمل على جهاز الكمبيوتر أو Mac الخاص بك عبر أدوات مثل LM Studio أو Ollama، أو عبر تطبيق "Arbiter for Mac" المرافق المنفصل. يحدث الاستدلال على جهاز سطح المكتب الذي تتحكم فيه؛ ويعمل الهاتف كواجهة. وهذا يتجنب المفاضلة بين الاقتصار على ما يمكن للهاتف تشغيله أو إرسال طلباتك إلى واجهة برمجة تطبيقات سحابية.',
           '**تلخيص المستندات** — يمكنك رفع مستندات على جهازك وجعل Arbiter يولّد ملخصات ويستخرج رؤى رئيسية، دون رفع الملف إلى خدمة سحابية أولاً.',
+          '**إعداد الاتصال بالحاسوب** — يجب أن يكون الهاتف والحاسوب على الشبكة نفسها. في LM Studio فعّل خيار "Serve on Local Network" في إعدادات الخادم. أما Ollama فلا يستقبل افتراضيًا إلا من الحاسوب نفسه، لذا اضبط المتغير OLLAMA_HOST على 0.0.0.0. ثم أدخل عنوان المضيف والمنفذ في Arbiter. فتح أيٍّ من الخادمين على الشبكة يتيح لأجهزة أخرى فيها الوصول إليه، فافعل ذلك على شبكة موثوقة فقط وفعّل المصادقة إن توفرت.',
+          '**Arbiter for Mac بوصفه خادمًا** — ثبّت نموذج MLX على جهاز Mac وافتح Serve Model وشغّل الخادم (المنفذ الافتراضي 8080). تذكر وثائق المطوّر أن الخادم بلا مصادقة مدمجة، فاستخدمه فقط على شبكة تثق بها.',
         ],
-        note: 'لا ينشر المطوّر بالتفصيل الحد الأدنى الدقيق لإصدار iOS، أو أحجام تنزيل كل نموذج، أو القائمة الكاملة لمتغيرات النماذج مفتوحة المصدر المدعومة. تحقق من التفاصيل الحالية عبر صفحة App Store أو [askarbiter.ai](https://www.askarbiter.ai/) قبل الاعتماد على نموذج محدد لجهاز محدد. آخر تحقق من قائمة App Store كان بتاريخ 2026-09-04.',
+        note: 'تشترط صفحة App Store نظام iOS 18.4 أو أحدث على iPhone وmacOS 15 أو أحدث على Mac. يختلف حجم التنزيل بحسب النموذج، فتحقق منه داخل التطبيق قبل التنزيل.',
       },
       features: {
         id: 'features',
@@ -2708,7 +2968,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الاتصال بسطح المكتب لنماذج أكبر.** اتصل بـLM Studio أو Ollama يعملان على جهاز الكمبيوتر أو Mac الخاص بك، أو بتطبيق "Arbiter for Mac" المرافق، للوصول إلى نماذج أقدر مما يستطيع آيفون وحده تشغيله — مع إبقاء الاستدلال على جهاز تتحكم فيه.',
           '**تلخيص المستندات.** ارفع مستنداً على جهازك واحصل على ملخص ورؤى رئيسية، تتم معالجتها على الجهاز بدلاً من رفع سحابي.',
           '**بلا حسابات.** لا يوجد تسجيل، أو تسجيل دخول، أو نظام حسابات — تفتح التطبيق وتبدأ استخدامه.',
-          '**لا جمع بيانات، بحسب تصريحات المطوّر.** يصرّح المطوّر بأن المحادثات لا تغادر الجهاز أبداً، وأن Arbiter لا يشغّل خوادمه الخاصة لمعالجة أو تخزين محادثاتك.',
+          '**لا جمع بيانات، بحسب تصريحات المطوّر.** يصرّح المطوّر بأن المحادثات لا تغادر الجهاز أبداً، وأن Arbiter لا يشغّل خوادمه الخاصة لمعالجة أو تخزين محادثاتك. ووفق سياسة الخصوصية لا يرسل التطبيق بيانات تحليل الاستخدام إلى المطوّر.',
+          '**نماذجك الخاصة.** ابحث في Hugging Face من داخل التطبيق أو استورد ملفات GGUF ومجلدات MLX المدعومة الموجودة على الجهاز.',
+          '**الصور.** اسأل نماذج الرؤية عن الصور، وأنشئ صورًا على الجهاز باستخدام Stable Diffusion.',
+          '**صيغ ملفات أكثر.** يمكن إرفاق ملفات PDF وDOCX وRTF وHTML وMarkdown وCSV وJSON والشيفرة والنصوص.',
+          '**أدوات وإضافات.** الاتصال بخوادم MCP، وتفعيل البحث في الويب لكل رسالة، واستخدام Apple Foundation Model على الأجهزة المدعومة، والسؤال عبر اختصارات Siri، واختبار أداء النماذج على عتادك.',
         ],
       },
       hardwareAndPricing: {
@@ -2720,17 +2984,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'العنصر': 'الحد الأدنى الموصى به للجهاز',
             'ما يذكره Arbiter': 'آيفون 13 Pro أو أحدث، أو أي جهاز بذاكرة وصول عشوائي لا تقل عن 6 جيجابايت، لأداء سلس.',
-            'ما يعنيه ذلك عملياً': 'قد تعمل أجهزة آيفون الأقدم أو الأقل ذاكرةً مع التطبيق، لكن استجابات النموذج على الجهاز قد تكون أبطأ، أو قد تقتصر على نماذج أصغر. إذا كان آيفونك أقدم من 13 Pro وذاكرته أقل من 6 جيجابايت، اعتمد على مسار الاتصال بسطح المكتب بدلاً من الاستدلال على الجهاز.',
+            'ما يعنيه ذلك عملياً': 'وفق صفحة App Store قد تواجه هواتف iPhone الأقدم أو ذات الذاكرة القليلة مشكلات في الذاكرة أو انهيارات. عندها استخدم نماذج أصغر أو الاتصال بالحاسوب.',
           },
           {
             'العنصر': 'المنصة',
-            'ما يذكره Arbiter': 'iOS / آيفون. يتوفر تطبيق مرافق باسم "Arbiter for Mac" للاتصال بنماذج أكبر.',
-            'ما يعنيه ذلك عملياً': 'لا يوجد إصدار لنظام Android أو Windows. يُوصف Arbiter for Mac تحديداً كوسيلة للوصول إلى نماذج أقوى من هاتفك — تعامل معه كنقطة اتصال وليس كعميل دردشة مستقل كامل مؤكد لنظام Mac إلى أن يوثّقه المطوّر كذلك.',
+            'ما يذكره Arbiter': 'iPhone وiPad ‏(iOS 18.4 أو أحدث) وMac ‏(macOS 15 أو أحدث) وفق صفحة App Store.',
+            'ما يعنيه ذلك عملياً': 'لا يوجد إصدار لـ Android أو Windows. على Mac يشغّل Arbiter النماذج بنفسه ويمكنه تقديمها لهاتفك عبر الشبكة المحلية.',
           },
           {
             'العنصر': 'التسعير',
-            'ما يذكره Arbiter': 'مجاني، مع مشتريات اختيارية داخل التطبيق. الفئة: الإنتاجية (Productivity).',
-            'ما يعنيه ذلك عملياً': 'يمكنك تثبيت التطبيق واستخدامه دون دفع. لا تُنشر في المصدر المستخدم لهذه المراجعة فئات محددة للمشتريات داخل التطبيق أو أسعارها أو ما تفتحه — راجع قائمة App Store الحالية للحصول على تسعير محدث قبل افتراض أن أي ميزة معينة مجانية أو مدفوعة.',
+            'ما يذكره Arbiter': 'مجاني. عمليات الشراء داخل التطبيق إكراميات اختيارية بقيمة 1.99 و4.99 و9.99 و19.99 دولارًا أمريكيًا (متجر App Store الأمريكي). الفئة: الإنتاجية.',
+            'ما يعنيه ذلك عملياً': 'يمكنك استخدام التطبيق دون دفع ولا يوجد اشتراك. تختلف الأسعار بحسب متجر كل بلد.',
           },
           {
             'العنصر': 'مساحة التخزين للنماذج على الجهاز',
@@ -2747,8 +3011,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'الميزة': 'الخصوصية بالتصميم',
-            'ما تعنيه في الاستخدام الفعلي': 'لا حسابات، ولا خوادم يشغّلها Arbiter لمعالجة محادثاتك، بحسب التصميم المعلن للمطوّر — تبقى المحادثات على جهازك أو على جهاز سطح المكتب الذي تتصل به.',
-            'القيد / التحفظ': 'تعتمد هذه المراجعة على تصريحات المطوّر المعلنة وليس على تدقيق مستقل من طرف ثالث؛ راجع سياسة الخصوصية الحالية على App Store قبل التعامل مع معلومات حساسة.',
+            'ما تعنيه في الاستخدام الفعلي': 'لا حساب ولا تحليلات استخدام؛ ووفق المطوّر تبقى المحادثات والملفات على جهازك أو تنتقل إلى الحاسوب الذي تتصل به.',
+            'القيد / التحفظ': 'تعتمد هذه المراجعة على تصريحات المطوّر لا على تدقيق مستقل. البحث الاختياري في الويب يرسل عبارتك إلى خادمه، فأبقِه معطّلًا في المواضيع الحساسة.',
           },
           {
             'الميزة': 'يعمل بلا اتصال بالكامل بعد تنزيل نموذج',
@@ -2757,7 +3021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الميزة': 'لا تكلفة متكررة إلزامية',
-            'ما تعنيه في الاستخدام الفعلي': 'تنزيل مجاني، مع مشتريات اختيارية داخل التطبيق — لست مُجبراً على اشتراك لاستخدام التطبيق الأساسي.',
+            'ما تعنيه في الاستخدام الفعلي': 'تنزيل مجاني بلا اشتراك، وعمليات الشراء داخل التطبيق إكراميات اختيارية.',
             'القيد / التحفظ': 'يستهلك الاستدلال على الجهاز بطارية آيفون وقدرته المعالجة؛ قد تعمل النماذج الكبيرة ببطء على الأجهزة الأقدم أو الأقل ذاكرة.',
           },
           {
@@ -2768,12 +3032,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الميزة': 'تلخيص المستندات على الجهاز',
             'ما تعنيه في الاستخدام الفعلي': 'احصل على ملخصات ورؤى رئيسية من الملفات دون رفعها إلى خدمة سحابية.',
-            'القيد / التحفظ': 'تعتمد جودة الملخص على حجم النموذج على الجهاز الذي تختاره؛ لا يوضّح المطوّر في المواد العامة صيغ الملفات المدعومة أو الحد الأقصى لطول المستند.',
+            'القيد / التحفظ': 'تعتمد جودة التلخيص على النموذج المختار وعلى مقدار النص الذي تتسع له نافذة سياقه.',
           },
           {
-            'الميزة': 'قائمة نماذج بسيطة ومنسّقة',
-            'ما تعنيه في الاستخدام الفعلي': 'تغطي Gemma وLlama وDeepSeek وQwen وMistral مجموعة من عائلات النماذج مفتوحة المصدر دون أن تضطر للبحث بنفسك في Hugging Face.',
-            'القيد / التحفظ': 'لا يُحدَّد في مصدر هذه المراجعة القائمة الدقيقة لأحجام/متغيرات النماذج ولا ما إذا كان استيراد ملفات GGUF المخصصة مدعوماً — راجع قائمة App Store الحالية للاطلاع على قائمة النماذج المحدثة.',
+            'الميزة': 'خيارات نماذج واسعة',
+            'ما تعنيه في الاستخدام الفعلي': 'دليل يضم 44 نموذجًا وفق المطوّر، مع البحث في Hugging Face واستيراد GGUF أو MLX.',
+            'القيد / التحفظ': 'لا تتسع ذاكرة الهاتف لكل النماذج، وقد لا تُحمَّل الملفات الكبيرة جدًا.',
           },
         ],
       },
@@ -2785,17 +3049,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'التطبيق': 'Arbiter',
-            'الأنسب لـ': 'مستخدمو آيفون الذين يريدون دردشة على الجهاز مع خيار الوصول إلى نماذج أكبر على جهاز الكمبيوتر أو Mac الخاص بهم',
+            'الأنسب لـ': 'مستخدمو Apple الراغبون في دردشة محلية مع خيار استخدام نماذج أكبر على حاسوبهم',
             'مستوى الإعداد': 'بسيط للدردشة على الجهاز؛ إعداد أكبر للاتصال بـLM Studio/Ollama/Arbiter for Mac',
-            'تركيز المنصة': 'حصري لـiOS/آيفون، مع تطبيق مرافق لنظام Mac للاتصال بنماذج أكبر',
-            'القيد الرئيسي': 'لا يوجد تطبيق لنظام Android أو Windows؛ فئات المشتريات داخل التطبيق غير مفصّلة علناً',
+            'تركيز المنصة': 'iPhone وiPad وMac',
+            'القيد الرئيسي': 'لا تطبيق لـ Android أو Windows، والاتصال بالحاسوب يتم عبر الشبكة المحلية',
           },
           {
             'التطبيق': '[Loci](/ar/power-local-llm/loci-ai-review-offline-local-ai)',
             'الأنسب لـ': 'دردشة خاصة منخفضة الاحتكاك عبر منصات متعددة',
             'مستوى الإعداد': 'بسيط جداً (تنزيل ثم دردشة)',
             'تركيز المنصة': 'آيفون/آيباد/أندرويد/Mac/Windows (5 منصات)',
-            'القيد الرئيسي': 'مكتبة نماذج منسّقة من نحو 10 نماذج؛ لا يمكن استيراد ملفات GGUF',
+            'القيد الرئيسي': 'مكتبة منتقاة من نحو 10 نماذج، واستيراد GGUF غير موثّق',
           },
           {
             'التطبيق': 'Private LLM',
@@ -2808,8 +3072,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'التطبيق': 'PocketPal AI',
             'الأنسب لـ': 'المستخدمين الراغبين في استيراد GGUF الكامل والتحكم بالنموذج',
             'مستوى الإعداد': 'متوسط (مجاني، لكن يتطلب توفير ملفات النماذج بنفسك)',
-            'تركيز المنصة': 'آيفون/آيباد، ودعم جزئي لأندرويد',
+            'تركيز المنصة': 'iPhone وiPad وAndroid',
             'القيد الرئيسي': 'يتطلب إلماماً بملفات GGUF واختياراً يدوياً للنماذج',
+          },
+          {
+            'التطبيق': '[Locally AI](/ar/power-local-llm/locally-ai-review)',
+            'الأنسب لـ': 'مستخدمو LM Studio الراغبون في الوصول إلى حاسوبهم من أي مكان',
+            'مستوى الإعداد': 'منخفض (تطبيق مجاني مع إعداد LM Link في LM Studio)',
+            'تركيز المنصة': 'iPhone وiPad وMac',
+            'القيد الرئيسي': 'الوصول البعيد مصمم لـ LM Studio، ولا تطبيق لـ Android أو Windows',
           },
         ],
       },
@@ -2828,10 +3099,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'من لا يجب أن يستخدم Arbiter',
         items: [
-          '**مستخدمو Android أو Windows.** Arbiter حصري لـiOS/آيفون؛ لا يوجد تطبيق أصلي لأندرويد أو Windows في مصدر هذه المراجعة.',
+          '**مستخدمو Android أو Windows.** يعمل Arbiter على أجهزة Apple فقط.',
           '**مستخدم يتوقع جودة استدلال سحابية متقدمة (frontier) بالكامل على الجهاز.** تواجه النماذج على الجهاز في عائلات Gemma وLlama وDeepSeek وQwen وMistral العاملة على آيفون نفس سقف عدد المعاملات الذي يواجهه أي تطبيق ذكاء اصطناعي محلي آخر على الهاتف؛ فبالنسبة لأكبر النماذج ما زلت بحاجة للاتصال بجهاز سطح مكتب أو استخدام خدمة سحابية.',
           '**مستخدم بآيفون أقدم من الفئة الموصى بها.** قد تشهد الأجهزة الأقدم من آيفون 13 Pro، أو بذاكرة أقل من 6 جيجابايت، أداءً أبطأ على الجهاز.',
-          '**مستخدم يريد تطبيق دردشة مستقلاً ناضجاً وموثّقاً بالكامل لنظام Mac اليوم.** يُوصف "Arbiter for Mac" كوسيلة للاتصال بنماذج أكبر من هاتفك؛ ولم يُؤكَّد في مصدر هذه المراجعة أنه تطبيق دردشة مستقل كامل بحد ذاته لنظام Mac.',
+          '**من يريد الوصول إلى حاسوب المنزل من أي مكان.** يوصف اتصال Arbiter بالحاسوب للشبكة المحلية. أما [تطبيق Locally مع LM Link](https://lmstudio.ai/blog/locally-lm-link) من LM Studio فمصمم للوصول البعيد.',
           '**مستخدم يتعامل مع معلومات شديدة الحساسية ويحتاج إلى ادعاء خصوصية مدقَّق بشكل مستقل.** موقف Arbiter المتعلق بعدم وجود حسابات أو خوادم أو جمع بيانات هو التصميم المعلن من المطوّر؛ راجع سياسة الخصوصية الحالية على قائمة App Store قبل الاعتماد عليها في عمل سري.',
         ],
       },
@@ -2845,7 +3116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل Arbiter خاص فعلاً؟',
-            a: 'التصميم المعلن من المطوّر هو بلا حسابات وبلا خوادم وبلا جمع بيانات — المحادثات مصممة بحيث لا تغادر الجهاز الذي تستخدمه أبداً، سواء كان آيفونك أو جهاز سطح مكتب تتصل به. وكما هو الحال مع أي ادعاء خصوصية، راجع سياسة الخصوصية الحالية على قائمة App Store قبل استخدامه لمعلومات حساسة، إذ تعتمد هذه المراجعة على تصريحات المطوّر العلنية وليس على تدقيق مستقل.',
+            a: 'وفق المطوّر لا توجد حسابات ولا جمع للبيانات، وتبقى المحادثات على جهازك أو الحاسوب المتصل. البحث الاختياري في الويب استثناء من المعالجة المحلية، إذ تُرسل العبارة إلى خادم بحث المطوّر. تعتمد هذه المراجعة على تصريحاته لا على تدقيق مستقل.',
           },
           {
             q: 'هل يعمل Arbiter دون اتصال بالإنترنت؟',
@@ -2853,31 +3124,51 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما هو آيفون الذي أحتاجه لتشغيل Arbiter بسلاسة؟',
-            a: 'يوصي المطوّر بآيفون 13 Pro أو أحدث، أو أي جهاز بذاكرة وصول عشوائي لا تقل عن 6 جيجابايت، لأداء سلس. قد تعمل أجهزة آيفون الأقدم أو الأقل ذاكرة مع التطبيق لكنها قد تشهد استجابات أبطأ على الجهاز، خصوصاً مع النماذج الأكبر.',
+            a: 'يوصي المطوّر بجهاز iPhone 13 Pro أو أحدث، أو بذاكرة لا تقل عن 6 جيجابايت. وتشترط صفحة App Store نظام iOS 18.4 أو أحدث وتنبّه إلى احتمال مشكلات في الذاكرة أو انهيارات على الأجهزة الأقدم.',
           },
           {
             q: 'ما هي نماذج الذكاء الاصطناعي التي يدعمها Arbiter؟',
-            a: 'يدعم Arbiter نماذج مفتوحة المصدر خفيفة الوزن: Gemma وLlama وDeepSeek وQwen وMistral. تعمل هذه محلياً على الجهاز. للحصول على نماذج أقوى، يمكن لـArbiter الاتصال بـLM Studio أو Ollama يعملان على جهاز الكمبيوتر أو Mac الخاص بك، أو بتطبيق Arbiter for Mac المرافق.',
+            a: 'يذكر المطوّر 44 نموذجًا منها Gemma وLlama وDeepSeek وQwen وMistral وPhi وGranite. ويضيف الإصدار 0.3.0 البحث في Hugging Face واستيراد ملفات GGUF ومجلدات MLX. كما يتوفر Apple Foundation Model على الأجهزة المدعومة.',
           },
           {
             q: 'كيف يعمل الاتصال بـLM Studio أو Ollama؟',
-            a: 'بدلاً من تشغيل نموذج مباشرة على آيفون، يمكن لـArbiter الاتصال بنموذج يعمل بالفعل على جهاز الكمبيوتر أو Mac الخاص بك عبر LM Studio أو Ollama أو تطبيق Arbiter for Mac المرافق. يحدث الاستدلال على جهاز سطح المكتب الذي تتحكم فيه، وترسل واجهة Arbiter على هاتفك الرسائل وتستقبلها معه — فتحصل على وصول إلى نماذج أكبر وأقدر مما يستطيع آيفونك وحده تشغيله، دون واجهة برمجة تطبيقات سحابية من طرف ثالث بينهما.',
+            a: 'شغّل LM Studio أو Ollama على حاسوبك، واسمح بالوصول من الشبكة المحلية (خيار "Serve on Local Network" في LM Studio أو المتغير OLLAMA_HOST في Ollama)، ثم أدخل المضيف والمنفذ في Arbiter. يعمل النموذج على الحاسوب ويكون الهاتف شاشة الدردشة. يجب أن يكون الجهازان على الشبكة نفسها.',
           },
           {
             q: 'هل يكلّف Arbiter مالاً؟',
-            a: 'Arbiter مجاني للتنزيل، مع مشتريات اختيارية داخل التطبيق. وهو مُدرج في فئة الإنتاجية (Productivity) على App Store. لا تُفصَّل فئات المشتريات داخل التطبيق وأسعارها المحددة في مصدر هذه المراجعة — راجع قائمة App Store الحالية للاطلاع على التسعير المحدث.',
+            a: 'التنزيل مجاني ولا يوجد اشتراك. عمليات الشراء داخل التطبيق إكراميات اختيارية: 1.99 و4.99 و9.99 و19.99 دولارًا أمريكيًا في متجر App Store الأمريكي.',
           },
           {
             q: 'هل يمكن لـArbiter تلخيص المستندات؟',
-            a: 'نعم. يمكنك رفع مستندات على جهازك وسيولّد Arbiter ملخصات ويستخرج رؤى رئيسية، تتم معالجتها على الجهاز بدلاً من رفع سحابي.',
+            a: 'نعم. يمكنك إرفاق ملفات PDF وDOCX وRTF وHTML وMarkdown وCSV وJSON والشيفرة والنصوص وطلب ملخص أو أهم النقاط. يعالجها النموذج الذي تحادثه، على الجهاز أو على الحاسوب المتصل.',
           },
           {
             q: 'هل يوجد إصدار من Arbiter لنظام Android أو Windows؟',
-            a: 'لا. يتوفر Arbiter لنظام iOS/آيفون. يوجد تطبيق مرافق منفصل باسم "Arbiter for Mac" للاتصال بنماذج أقوى، لكن لا يوجد عميل لنظام Android أو Windows في مصدر هذه المراجعة.',
+            a: 'لا. يعمل Arbiter على iPhone وiPad وMac، ولا يقدّم المطوّر إصدارًا لـ Android أو Windows.',
           },
           {
             q: 'كيف يقارَن Arbiter بـLoci أو Private LLM؟',
-            a: 'يعمل Loci عبر خمس منصات (آيفون وآيباد وأندرويد وMac وWindows) مع مكتبة نماذج منسّقة وإعداد بسيط. أما Private LLM فهو حصري لـApple مع مكتبة نماذج أكبر (أكثر من 140 نموذجاً) وتحكم أكبر في التكميم، ويُباع كشراء لمرة واحدة. أما Arbiter فيركز على آيفون مع قائمة نماذج أصغر وأبسط (Gemma وLlama وDeepSeek وQwen وMistral) لكنه يضيف خيار الاتصال مباشرة بـLM Studio أو Ollama أو جهاز Mac الخاص بك للحصول على نماذج أكبر — وهو مزيج لا يقدمه كل المنافسين بنفس الشكل.',
+            a: 'يغطي Loci أجهزة iPhone وiPad وAndroid وMac وWindows بمكتبة نماذج منتقاة. أما Private LLM فخاص بـ Apple ويعلن أكثر من 140 نموذجًا ويُشترى مرة واحدة. وArbiter خاص بـ Apple ومجاني ويستورد ملفات GGUF وMLX ويتصل عبر شبكتك بـ LM Studio أو Ollama أو Arbiter for Mac.',
+          },
+          {
+            q: 'هل يرسل البحث في الويب في Arbiter بيانات خارج الجهاز؟',
+            a: 'نعم عند تفعيله. البحث معطّل افتراضيًا ويُفعَّل لكل رسالة، وتذكر الوثائق أن عبارة البحث وحدها، لا المحادثة كلها، تُرسل إلى search.askarbiter.ai.',
+          },
+          {
+            q: 'هل توجد تقييمات من المستخدمين لتطبيق Arbiter؟',
+            a: 'يعرض متجر App Store الأمريكي متوسط 4.7 من 5 من 18 تقييمًا. العينة صغيرة، فاعتبرها مؤشرًا أوليًا فقط. لم تختبر PromptQuorum التطبيق.',
+          },
+          {
+            q: 'هل يمكنني استخدام Arbiter مع حاسوبي وأنا خارج المنزل؟',
+            a: 'يصف المطوّر الاتصال بالحاسوب للشبكة المحلية فقط. وللوصول من الخارج يقدّم LM Studio خدمة LM Link عبر تطبيق Locally، وهي مشفّرة من طرف إلى طرف وفق LM Studio.',
+          },
+          {
+            q: 'هل تبقى قوانين حماية البيانات سارية عند استخدام Arbiter؟',
+            a: 'نعم. تقلّل المعالجة المحلية من نقل البيانات إلى أطراف ثالثة لكنها لا تجعل الاستخدام متوافقًا بذاتها مع قوانين مثل نظام حماية البيانات الشخصية في السعودية؛ فالبحث في الويب وتنزيل النماذج يستخدمان الشبكة. راجع سياسة الخصوصية واستشر مختصًا قانونيًا للاستخدام التجاري.',
+          },
+          {
+            q: 'هل يصلح Arbiter للاستخدام في الشركات؟',
+            a: 'قد يصلح لمهام داخلية بسيطة ينبغي فيها بقاء البيانات على أجهزة الشركة. قبل اعتماده ينبغي لقسم تقنية المعلومات مراجعة سياسة الخصوصية وخادم Mac غير المزوّد بمصادقة والسياسات الداخلية؛ هذه المراجعة مبنية على تصريحات المطوّر وليست تدقيقًا أمنيًا.',
           },
         ],
       },
@@ -2885,7 +3176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم النهائي',
         content:
-          'يستحق Arbiter التثبيت إذا كنت تريد تطبيقاً مجانياً بلا حساب لآيفون للدردشة الخاصة بالذكاء الاصطناعي وتلخيص المستندات، مع مخرج حقيقي عندما لا تكون جودة النموذج على الجهاز كافية: الاتصال بـLM Studio أو Ollama أو جهاز Mac الخاص بك عبر تطبيق Arbiter for Mac المرافق. موقف الخصوصية المعلن من المطوّر — بلا حسابات، بلا خوادم، بلا جمع بيانات — هو بالضبط التصميم الذي يبحث عنه معظم مستخدمي الذكاء الاصطناعي للجوال المهتمين بالخصوصية، رغم أنه، كما هو الحال مع أي تطبيق من مطوّر واحد، يستحق مراجعة سياسة خصوصية App Store الحالية بنفسك قبل الوثوق به مع مواد حساسة. فئة الجهاز الموصى بها (آيفون 13 Pro أو أحدث، أو 6 جيجابايت من الذاكرة فأكثر) واقعية بالنسبة لمعظم أجهزة آيفون الحديثة. حيث يبدو Arbiter أضعف هو الاتساع: فهو حصري لآيفون، ولم يُؤكَّد أن تطبيق Arbiter for Mac المرافق تطبيق دردشة مستقل كامل لنظام Mac، ولا تُنشر التفاصيل المتعلقة بتسعير المشتريات داخل التطبيق ومتغيرات النماذج الدقيقة. المستخدمون الذين يريدون تطبيقاً ناضجاً عبر منصات متعددة مع مكتبة نماذج منسّقة أكبر يجب أن ينظروا أيضاً في Loci؛ والمستخدمون الذين يريدون أقصى تحكم في النموذج والتكميم على أجهزة Apple يجب أن ينظروا في Private LLM. بالنسبة لمستخدم يركّز على آيفون ويريد دردشة بسيطة على الجهاز مع خيار الوصول إلى نماذج أكبر على جهازه الخاص، يسدّ Arbiter فجوة حقيقية.',
+          'يستحق Arbiter التثبيت إذا كنت تستخدم أجهزة Apple وتريد دردشة ذكاء اصطناعي محلية وتلخيص مستندات مجانًا وبلا حساب، مع الوصول إلى نماذج أكبر على حاسوبك عبر LM Studio أو Ollama أو Arbiter for Mac. ويسدّ الإصدار 0.3.0 ثغرة: صار بإمكانك استيراد نماذج GGUF وMLX الخاصة بك. والقيود واضحة: لا إصدار لـ Android أو Windows، واتصال الحاسوب مخصص للشبكة المحلية، وخادم Mac بلا مصادقة مدمجة. تستند الخصوصية إلى تصريحات المطوّر، والبحث الاختياري في الويب يغادر الجهاز. لأنظمة Android أو Windows انظر Loci، ولمن يريد تحكمًا دقيقًا في التكميم على Apple فالمقارنة مع Private LLM.',
       },
       sources: {
         id: 'sources',
@@ -2895,6 +3186,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[موقع Arbiter الرسمي (askarbiter.ai)](https://www.askarbiter.ai/) — نظرة عامة على المنتج وميزاته.',
           '[Loci على App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — للمقارنة، تطبيق ذكاء اصطناعي على الجهاز عبر منصات متعددة.',
           '[موقع Private LLM الرسمي](https://privatellm.app/en) — للمقارنة، تطبيق LLM محلي حصري لـApple بمكتبة نماذج أكبر.',
+          '[سياسة خصوصية Arbiter](https://www.askarbiter.ai/privacy/) — معالجة البيانات والبحث في الويب (بالإنجليزية).',
+          '[وثائق Arbiter](https://www.askarbiter.ai/documentation) — خادم Mac والشبكة المحلية ودليل النماذج (بالإنجليزية).',
+          '[LM Studio: التقديم على الشبكة المحلية](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — إعداد الحاسوب (بالإنجليزية).',
+          '[الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq) — الوصول الشبكي عبر OLLAMA_HOST (بالإنجليزية).',
+          '[LM Studio: ‏Locally وLM Link](https://lmstudio.ai/blog/locally-lm-link) — بديل للوصول البعيد (بالإنجليزية).',
         ],
       },
       relatedReading: {
@@ -2915,7 +3211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'مراجعة Arbiter Local AI Chat (2026): ذكاء اصطناعي خاص وغير متصل بالإنترنت لآيفون',
       'description': 'مراجعة Arbiter: هل يستحق تطبيق الدردشة بالذكاء الاصطناعي غير المتصل هذا الذي يضع الخصوصية أولاً استخدامه على آيفون؟ نماذج على الجهاز، تلخيص المستندات، الاتصال بـLM Studio/Ollama، متطلبات الجهاز، والتسعير.',
       'datePublished': '2026-09-04',
-      'dateModified': '2026-09-04',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -2951,19 +3247,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-04',
-    dateModified: '2026-09-04',
-    next_refresh_due: '2027-03-04',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/arbiter-local-ai-chat-review-hero-ko.webp',
     title: 'Arbiter Local AI Chat 리뷰: 아이폰용 프라이빗 오프라인 AI',
     seoTitle: 'Arbiter AI 리뷰: 프라이빗 오프라인 아이폰 채팅',
     intro:
-      'Jordan Stone이 개발한 Arbiter는 하나의 원칙을 중심으로 만들어진 프라이버시 우선 아이폰 AI 어시스턴트입니다. 개발자에 따르면, 대화 내용이 기기 밖으로 나가지 않는다는 것입니다. 경량 오픈소스 모델(Gemma, Llama, DeepSeek, Qwen, Mistral)을 아이폰에 직접 다운로드하여 실행하거나, LM Studio, Ollama, 또는 별도의 "Arbiter for Mac" 컴패니언 앱을 통해 본인 소유의 PC나 Mac에서 실행되는 더 강력한 모델에 연결할 수 있습니다. 계정도, 서버도, 데이터 수집도 없습니다 — 이 앱은 대화 내용과 요약을 위해 업로드한 문서가 사용 중인 기기에만 남도록 설계되었습니다. 온디바이스 채팅 앱을 비교하는 사용자에게 실질적인 질문은, Arbiter가 아이폰급 하드웨어에서 진정한 일상용 도구로 쓸 만한 성능을 제공하는지, 아니면 다른 곳에서 실행되는 더 큰 모델을 위한 프라이빗 프런트엔드로 쓰는 것이 최선인지입니다.',
+      'Jordan Stone이 개발한 Arbiter는 하나의 원칙을 중심으로 만들어진 프라이버시 우선 아이폰 AI 어시스턴트입니다. 개발자에 따르면, 대화 내용이 기기 밖으로 나가지 않는다는 것입니다. 경량 오픈소스 모델(Gemma, Llama, DeepSeek, Qwen, Mistral)을 아이폰에 직접 다운로드하여 실행하거나, LM Studio, Ollama, 또는 별도의 "Arbiter for Mac" 컴패니언 앱을 통해 본인 소유의 PC나 Mac에서 실행되는 더 강력한 모델에 연결할 수 있습니다. 개발자에 따르면 계정과 데이터 수집이 없으며, 이 앱은 대화 내용과 요약을 위해 업로드한 문서가 사용 중인 기기에만 남도록 설계되었습니다. 온디바이스 채팅 앱을 비교하는 사용자에게 실질적인 질문은, Arbiter가 아이폰급 하드웨어에서 진정한 일상용 도구로 쓸 만한 성능을 제공하는지, 아니면 다른 곳에서 실행되는 더 큰 모델을 위한 프라이빗 프런트엔드로 쓰는 것이 최선인지입니다. 2026년 11월 16일에 출시된 현재 버전 0.3.0에는 두 가지 보충 설명이 필요합니다. Arbiter는 iPad와 Mac에서도 실행되며, 기본적으로 꺼져 있는 선택 기능인 웹 검색을 켜면 검색어가 개발자가 운영하는 서버로 전송됩니다.',
     metaDescription:
       'Arbiter 리뷰: 이 프라이버시 우선 오프라인 AI 채팅 앱은 아이폰에서 쓸 만할까요? 온디바이스 모델, 문서 요약, LM Studio/Ollama 연동, 하드웨어 요구사항과 가격을 다룹니다.',
     twitterDescription:
-      'Arbiter Local AI Chat 리뷰 2026: 아이폰에서 오픈소스 모델을 온디바이스로 실행하거나, LM Studio/Ollama/Arbiter for Mac에 연결해 더 큰 모델을 사용하세요. 계정도, 서버도, 데이터 수집도 없습니다.',
+      'Arbiter 리뷰: iPhone, iPad, Mac에서 오픈 모델을 실행하고 GGUF·MLX를 가져오거나 LM Studio, Ollama, Arbiter for Mac에 연결합니다. 계정 불필요, 웹 검색은 선택.',
     audience:
       '프라이빗 오프라인 AI 채팅과 문서 요약을 위해 Arbiter를 사용할지 결정하려는 아이폰 사용자 — 온디바이스 모델 지원, 하드웨어 요구사항, 데스크톱 추론 도구 연동, 다른 모바일 로컬 AI 앱과의 비교를 다룹니다.',
     readTime: '7분 읽기',
@@ -2983,23 +3279,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'arbiter privacy ai app',
       'run local ai on iphone arbiter',
     ],
-    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral'],
+    current_models_mentioned: ['Gemma', 'Llama', 'DeepSeek', 'Qwen', 'Mistral', 'Phi', 'Granite'],
     current_hardware_mentioned: ['iPhone 13 Pro', 'iPhone'],
     leadAnswerBlock:
-      '**Arbiter는 대화 내용과 업로드한 문서를 전적으로 기기에만 보관하면서, 필요할 때 더 강력한 모델을 활용할 수 있는, 계정도 서버도 필요 없는 아이폰 채팅 앱을 원하는 사용자에게 가장 매력적입니다.** iPhone 13 Pro 이상(또는 RAM 6GB 이상의 모든 기기)에서는 채팅과 문서 요약을 위해 Gemma, Llama, DeepSeek, Qwen, Mistral과 같은 경량 오픈소스 모델을 로컬에서 실행합니다. 온디바이스 모델 품질이 충분하지 않을 때는, LM Studio, Ollama, 또는 별도의 "Arbiter for Mac" 컴패니언 앱을 통해 본인 소유의 PC나 Mac에서 실행되는 더 강력한 모델에 Arbiter를 연결할 수 있어, 어떤 것도 제3자 서버로 전송하지 않고 더 큰 모델의 답변을 얻을 수 있습니다. 무료이며 선택적 인앱 구매가 있습니다. 가능한 한 가장 큰 모델 라이브러리, 세밀한 양자화 제어, 또는 성숙한 크로스 플랫폼(Android, Windows) 지원을 원하는 사용자는 더 정착된 로컬 LLM 앱과 비교해 보아야 합니다.',
+      '**Arbiter는 계정 없이 무료로 쓰는 채팅 앱으로 대화와 문서를 내 기기에 두고, 필요하면 내 컴퓨터의 더 큰 모델까지 쓰고 싶은 사람에게 가장 잘 맞습니다.** iPhone, iPad, Mac에서 실행되며, iPhone에서 원활하게 쓰려면 개발자는 iPhone 13 Pro 이상 또는 RAM 6GB 이상을 권장합니다. 개발자에 따르면 카탈로그에는 Gemma, Llama, DeepSeek, Qwen, Mistral, Phi, Granite를 포함해 44개 모델이 있고, 버전 0.3.0에서 Hugging Face 검색과 GGUF·MLX 가져오기가 추가되었습니다. 로컬 네트워크에서 LM Studio, Ollama, Arbiter for Mac에도 연결됩니다. 인앱 구매는 선택 사항인 후원금입니다. Android나 Windows가 필요하면 다른 앱을 선택하세요.',
     quickAnswerTop: {
       ko: {
         question: '아이폰에서 프라이빗한 오프라인 AI를 위해 Arbiter를 써야 할까요?',
         answer:
-          '온디바이스 AI 채팅과 문서 요약을 위한 무료, 무계정 아이폰 앱을 원하면서, 필요시 본인 소유의 PC나 Mac에 있는 더 큰 모델에 연결하고 싶다면 Arbiter를 사용하세요. Android나 Windows 지원, 매우 방대한 큐레이션 모델 라이브러리, 또는 현재 클라우드 AI만이 제공하는 최상급 추론 품질이 필요하다면 건너뛰세요.',
+          'iPhone, iPad, Mac에서 계정 없이 무료로 로컬 AI 채팅과 문서 요약을 하고, 내 컴퓨터의 더 큰 모델에도 연결하고 싶다면 Arbiter를 선택하세요. Android나 Windows가 필요하거나, 네트워크 밖에서 집 컴퓨터에 접속하거나, 대형 클라우드 모델 수준의 추론이 필요하다면 맞지 않습니다.',
         bullets: [
-          '무료이며 선택적 인앱 구매가 있습니다. 핵심 기능 사용에 구독이 필요하지 않습니다.',
-          '계정도, 서버도 없습니다 — 개발자의 설명에 따르면 대화 내용과 업로드한 문서는 기기에만 남습니다.',
-          '아이폰에서 Gemma, Llama, DeepSeek, Qwen, Mistral을 로컬로 실행하며, 더 큰 모델을 위해 LM Studio, Ollama, 또는 Arbiter for Mac에 연결할 수 있습니다.',
-          '권장 하드웨어: 원활한 성능을 위해 iPhone 13 Pro 이상, 또는 RAM 6GB 이상의 모든 기기.',
-          'iOS/아이폰 전용입니다. "Arbiter for Mac" 컴패니언은 더 큰 모델에 연결하기 위한 것으로, 확인된 독립형 Mac 채팅 앱은 아닙니다.',
+          '무료이며 구독이 없습니다. 인앱 구매는 선택 후원금으로, 미국 App Store 기준 1.99~19.99달러입니다.',
+          '계정이 필요 없습니다. 개발자에 따르면 대화와 문서는 기기에 남으며, 선택 기능인 웹 검색은 검색어를 개발자의 검색 서버로 보냅니다.',
+          '개발자 기준 카탈로그 44개 모델, Hugging Face 검색과 GGUF·MLX 가져오기 지원. LM Studio, Ollama, Arbiter for Mac에 연결됩니다.',
+          '권장 iPhone 사양: iPhone 13 Pro 이상 또는 RAM 6GB 이상. App Store 기준 iOS 18.4 이상이 필요합니다.',
+          'iPhone, iPad, Mac에서 실행됩니다. Android·Windows 버전은 없습니다.',
         ],
-        updatedDate: '2026-09-04',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -3023,28 +3319,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '핵심 내용',
         isTldr: true,
         items: [
-          'Arbiter는 Jordan Stone이 개발한, 온디바이스 AI 채팅을 위한 무료 아이폰 앱으로, 계정도 서버도 데이터 수집도 없는 프라이버시 우선 앱으로 자리매김하고 있습니다.',
-          'Gemma, Llama, DeepSeek, Qwen, Mistral 등 경량 오픈소스 모델을 로컬에서 지원합니다.',
+          'Arbiter는 Jordan Stone이 개발한, 온디바이스 AI 채팅을 위한 무료 아이폰 앱으로, 계정도 서버도 데이터 수집도 없는 프라이버시 우선 앱으로 자리매김하고 있습니다. 이는 개발자의 설명이며, 선택 기능인 웹 검색은 예외입니다.',
+          'Gemma, Llama, DeepSeek, Qwen, Mistral 같은 오픈 모델을 기기에서 실행하며, 버전 0.3.0부터 직접 보유한 GGUF 파일과 MLX 폴더를 가져올 수 있습니다.',
           '제3자 클라우드 API 대신, LM Studio, Ollama, 또는 별도의 "Arbiter for Mac" 컴패니언을 통해 본인 소유의 PC나 Mac에서 실행되는 더 강력한 모델에도 연결할 수 있습니다.',
           '문서를 업로드하면 요약과 핵심 인사이트를 얻을 수 있으며, 처리 과정은 기기 내에서 이루어집니다.',
           '권장 하드웨어: 원활한 성능을 위해 iPhone 13 Pro 이상, 또는 RAM 6GB 이상의 모든 기기.',
-          '가격: 무료이며 선택적 인앱 구매가 있습니다. 카테고리: 생산성.',
-          '핵심 앱은 iOS/아이폰 전용입니다. Arbiter for Mac은 더 큰 모델에 연결하는 방법으로 설명되어 있으며, 완전한 독립형 Mac 채팅 클라이언트로 확인되지는 않았습니다.',
+          '가격: 무료, 구독 없음. 인앱 구매는 선택 후원금입니다. 카테고리: 생산성.',
+          '플랫폼: iPhone, iPad, Mac. Android·Windows 버전은 없습니다.',
         ],
       },
       whatIsArbiter: {
         id: 'what-is-arbiter',
         title: 'Arbiter란 무엇인가',
         content: [
-          'Arbiter는 Jordan Stone이 개발한 프라이버시 우선 오프라인 아이폰 AI 어시스턴트로, App Store에는 "Arbiter - Local AI Chat"(id6747954532)으로 등록되어 있으며, 벤더 사이트는 askarbiter.ai입니다. 앱은 무료로 다운로드할 수 있으며 선택적 인앱 구매가 있고, 생산성 카테고리에 등록되어 있습니다.',
-          '핵심 설계는 Arbiter가 계정을 요구하지 않고, 대화를 처리하기 위해 Arbiter 자체 서버에 의존하지 않는다는 점입니다: 아이폰에서 직접 모델을 실행하거나, 사용자가 통제하는 하드웨어(본인 소유의 PC나 Mac)에서 실행 중인 모델에 연결합니다. 개발자의 입장은 대화가 기기, 즉 사용자의 휴대폰이나 연결한 데스크톱 기기 밖으로 절대 나가지 않는다는 것입니다.',
-          '모델 지원은 경량 오픈소스 계열, 즉 Gemma, Llama, DeepSeek, Qwen, Mistral을 중심으로 합니다. 이들은 대부분의 로컬 LLM 앱과 도구에서 사용되는 것과 동일한 모델 계열이며, 이는 실질적인 품질 상한선이 Arbiter만의 독점 모델이 아니라 아이폰(또는 연결된 데스크톱)이 실행할 수 있는 모델 크기에 의해 결정된다는 것을 의미합니다.',
+          'Arbiter는 Jordan Stone이 개발한 개인정보 보호 중심의 오프라인 AI 어시스턴트로, App Store에 "Arbiter - Local AI Chat"으로 등록되어 있으며 공식 사이트는 [askarbiter.ai](https://www.askarbiter.ai/)입니다. 무료 앱이고 생산성 카테고리이며, 현재 버전은 2026년 11월 16일에 출시된 0.3.0입니다. iPhone, iPad, Mac에서 실행됩니다.',
+          '핵심 설계는 Arbiter가 계정을 요구하지 않고, 대화를 처리하기 위해 Arbiter 자체 서버에 의존하지 않는다는 점입니다: 아이폰에서 직접 모델을 실행하거나, 사용자가 통제하는 하드웨어(본인 소유의 PC나 Mac)에서 실행 중인 모델에 연결합니다. 개발자의 입장은 대화가 기기, 즉 사용자의 휴대폰이나 연결한 데스크톱 기기 밖으로 절대 나가지 않는다는 것입니다. 예외는 선택 기능인 웹 검색입니다. 켜면 검색어가 개발자가 운영하는 search.askarbiter.ai로 전송됩니다.',
+          '모델 지원은 경량 오픈소스 계열, 즉 Gemma, Llama, DeepSeek, Qwen, Mistral을 중심으로 합니다. 이들은 대부분의 로컬 LLM 앱과 도구에서 사용되는 것과 동일한 모델 계열이며, 이는 실질적인 품질 상한선이 Arbiter만의 독점 모델이 아니라 아이폰(또는 연결된 데스크톱)이 실행할 수 있는 모델 크기에 의해 결정된다는 것을 의미합니다. 개발자는 GGUF 24개, MLX 20개 등 44개 모델을 안내하며 비전 모델과 추론 모델도 포함됩니다.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
             text:
-              'Arbiter는 계정이나 서버 없이, 오픈소스 언어 모델을 온디바이스로 실행하거나 본인 소유의 PC나 Mac에 있는 더 강력한 모델에 연결하는 무료 아이폰 앱입니다.',
+              'Arbiter는 계정 없이, 오픈소스 언어 모델을 온디바이스로 실행하거나 본인 소유의 PC나 Mac에 있는 더 강력한 모델에 연결하는 무료 아이폰 앱입니다. 선택 기능인 웹 검색은 개발자가 운영하는 서버를 사용합니다.',
           },
           {
             type: 'plain-terms',
@@ -3060,11 +3356,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Arbiter는 데이터가 제3자 서버 밖으로 나가지 않도록 설계된 두 가지 AI 채팅 경로를 제공합니다:',
         ],
         items: [
-          '**온디바이스 모델** — 경량 오픈소스 모델(Gemma, Llama, DeepSeek, Qwen, Mistral)을 앱에 직접 다운로드하여 아이폰에서 추론을 실행합니다. 모델을 다운로드한 후에는 인터넷 연결이 필요하지 않으며, 어떤 제3자 서버도 대화를 볼 수 없습니다.',
+          '**온디바이스 모델** — 경량 오픈소스 모델(Gemma, Llama, DeepSeek, Qwen, Mistral)을 앱에 직접 다운로드하여 아이폰에서 추론을 실행합니다. 모델을 다운로드한 후에는 인터넷 연결이 필요하지 않으며, 어떤 제3자 서버도 대화를 볼 수 없습니다. 이는 웹 검색을 끈 상태에 해당합니다.',
           '**더 강력한 데스크톱 모델에 연결** — 특정 작업에 온디바이스 모델 품질이 충분하지 않다면, Arbiter는 LM Studio나 Ollama 같은 도구, 또는 별도의 "Arbiter for Mac" 컴패니언 앱을 통해 본인 소유의 PC나 Mac에서 실행되는 모델에 연결할 수 있습니다. 추론은 사용자가 통제하는 데스크톱 기기에서 이루어지며, 휴대폰은 인터페이스 역할을 합니다. 이를 통해 휴대폰이 실행할 수 있는 범위로 제한되거나 프롬프트를 클라우드 API로 전송해야 하는 트레이드오프를 피할 수 있습니다.',
           '**문서 요약** — 기기에서 문서를 업로드하면 Arbiter가 요약을 생성하고 핵심 인사이트를 추출해 주며, 파일을 먼저 클라우드 서비스에 업로드할 필요가 없습니다.',
+          '**컴퓨터 연결 설정** — 휴대전화와 컴퓨터가 같은 네트워크에 있어야 합니다. LM Studio에서는 서버 설정의 "Serve on Local Network"를 켭니다. Ollama는 기본적으로 해당 컴퓨터 안에서만 접속을 받으므로 환경 변수 OLLAMA_HOST를 0.0.0.0으로 설정합니다. 그런 다음 Arbiter에 컴퓨터의 호스트와 포트를 입력합니다. 두 서버 중 어느 것이든 네트워크에 열면 같은 네트워크의 다른 기기도 접속할 수 있으므로, 신뢰할 수 있는 네트워크에서만 사용하고 가능하면 인증을 켜세요.',
+          '**Arbiter for Mac을 서버로 사용** — Mac에 MLX 모델을 설치하고 Serve Model을 열어 서버를 시작합니다(기본 포트 8080). 개발자 문서에 따르면 이 서버에는 자체 인증 기능이 없으므로 신뢰할 수 있는 네트워크에서만 사용하세요.',
         ],
-        note: '정확한 최소 iOS 버전, 모델별 다운로드 용량, 지원되는 오픈소스 모델 변형의 전체 목록은 개발자가 세부적으로 공개하지 않았습니다. 특정 기기에서 특정 모델을 사용하기 전에 App Store 등록 정보나 askarbiter.ai에서 현재 세부 사항을 확인하세요. App Store 등록 정보 기준 2026-09-04에 마지막으로 확인했습니다.',
+        note: 'App Store 정보상 iPhone은 iOS 18.4 이상, Mac은 macOS 15 이상이 필요합니다. 다운로드 용량은 모델마다 다르므로 받기 전에 앱에서 확인하세요.',
       },
       features: {
         id: 'features',
@@ -3074,7 +3372,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**더 큰 모델을 위한 데스크톱 연결.** 본인 소유의 PC나 Mac에서 실행되는 LM Studio나 Ollama, 또는 "Arbiter for Mac" 컴패니언에 연결하면, 아이폰 단독으로는 실행할 수 없는 더 강력한 모델을 사용할 수 있으며, 추론은 사용자가 통제하는 하드웨어에서 유지됩니다.',
           '**문서 요약.** 기기에서 문서를 업로드하면 요약과 핵심 인사이트를 받을 수 있으며, 클라우드 업로드가 아니라 온디바이스에서 처리됩니다.',
           '**계정 불필요.** 가입, 로그인, 계정 시스템이 없습니다 — 앱을 열고 바로 사용하면 됩니다.',
-          '**데이터 미수집(개발자 주장 기준).** 개발자는 대화가 기기 밖으로 나가지 않으며, Arbiter가 대화를 처리하거나 저장하기 위한 자체 서버를 운영하지 않는다고 밝히고 있습니다.',
+          '**데이터 미수집(개발자 주장 기준).** 개발자는 대화가 기기 밖으로 나가지 않으며, Arbiter가 대화를 처리하거나 저장하기 위한 자체 서버를 운영하지 않는다고 밝히고 있습니다. 개인정보 처리방침에 따르면 앱은 사용 분석 데이터를 개발자에게 보내지 않습니다.',
+          '**직접 가져오는 모델.** 앱에서 Hugging Face를 검색하거나 기기에 있는 지원 GGUF 파일과 MLX 폴더를 가져옵니다.',
+          '**이미지.** 비전 모델에 사진에 대해 묻고, Stable Diffusion으로 기기에서 이미지를 만듭니다.',
+          '**더 많은 파일 형식.** PDF, DOCX, RTF, HTML, Markdown, CSV, JSON, 코드, 텍스트 파일을 첨부할 수 있습니다.',
+          '**도구와 추가 기능.** MCP 서버 연결, 메시지별 웹 검색, 지원 기기의 Apple Foundation Model 사용, Siri 단축어 질문, 내 하드웨어에서의 모델 벤치마크를 지원합니다.',
         ],
       },
       hardwareAndPricing: {
@@ -3086,17 +3388,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '항목': '최소 권장 하드웨어',
             'Arbiter의 공식 설명': '원활한 성능을 위해 iPhone 13 Pro 이상, 또는 RAM 6GB 이상의 모든 기기.',
-            '실제 사용 시 의미': '더 오래되었거나 RAM이 적은 아이폰에서도 앱이 실행될 수는 있지만, 온디바이스 모델 응답이 느려지거나 더 작은 모델로 제한될 수 있습니다. 아이폰이 13 Pro보다 오래되었고 RAM이 6GB 미만이라면, 온디바이스 추론 대신 데스크톱 연결 경로를 활용하세요.',
+            '실제 사용 시 의미': 'App Store 설명에 따르면 오래된 iPhone이나 RAM이 적은 기기는 메모리 문제나 앱 종료가 생길 수 있습니다. 이때는 더 작은 모델이나 컴퓨터 연결을 이용하세요.',
           },
           {
             '항목': '플랫폼',
-            'Arbiter의 공식 설명': 'iOS / 아이폰. 더 큰 모델에 연결하기 위한 컴패니언 앱 "Arbiter for Mac"이 제공됩니다.',
-            '실제 사용 시 의미': 'Android나 Windows 버전은 없습니다. Arbiter for Mac은 휴대폰에서 더 강력한 모델에 도달하는 방법으로 구체적으로 설명되어 있습니다 — 개발자가 완전한 독립형 Mac 채팅 클라이언트로 문서화하기 전까지는 연결 지점으로 간주하세요.',
+            'Arbiter의 공식 설명': 'App Store 정보 기준 iPhone·iPad(iOS 18.4 이상)와 Mac(macOS 15 이상).',
+            '실제 사용 시 의미': 'Android·Windows 버전은 없습니다. Mac에서는 Arbiter가 직접 모델을 실행하고 로컬 네트워크를 통해 iPhone에 제공할 수도 있습니다.',
           },
           {
             '항목': '가격',
-            'Arbiter의 공식 설명': '무료, 선택적 인앱 구매 포함. 카테고리: 생산성.',
-            '실제 사용 시 의미': '결제 없이 앱을 설치하고 사용할 수 있습니다. 구체적인 인앱 구매 등급, 가격, 잠금 해제 항목은 이 리뷰의 출처 자료에 공개되어 있지 않습니다 — 특정 기능이 무료인지 유료인지 단정하기 전에 현재 App Store 등록 정보를 확인하세요.',
+            'Arbiter의 공식 설명': '무료. 인앱 구매는 선택 후원금으로 1.99, 4.99, 9.99, 19.99달러입니다(미국 App Store). 카테고리: 생산성.',
+            '실제 사용 시 의미': '결제 없이 쓸 수 있고 구독이 없습니다. 가격은 국가별 스토어에 따라 다릅니다.',
           },
           {
             '항목': '온디바이스 모델용 저장 공간',
@@ -3113,8 +3415,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '장점': '설계 단계부터의 프라이버시',
-            '실제 사용에서의 의미': '개발자의 설명에 따르면, 계정도 없고 대화를 처리하는 Arbiter 운영 서버도 없습니다 — 대화는 사용자의 기기나 연결한 데스크톱에만 남습니다.',
-            '한계 / 유의사항': '이 리뷰는 독립적인 제3자 감사가 아니라 개발자가 공개한 주장에 근거합니다. 민감한 정보를 다루기 전에 App Store의 현재 개인정보처리방침을 확인하세요.',
+            '실제 사용에서의 의미': '계정과 사용 분석이 없으며, 개발자에 따르면 대화와 파일은 기기에 남거나 연결한 컴퓨터로만 갑니다.',
+            '한계 / 유의사항': '이 리뷰는 독립 감사가 아니라 개발자의 설명에 근거합니다. 선택 기능인 웹 검색은 검색어를 개발자 서버로 보내므로 민감한 주제에서는 꺼 두세요.',
           },
           {
             '장점': '모델 다운로드 후 완전한 오프라인 작동',
@@ -3123,7 +3425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '장점': '반복 결제가 필수가 아님',
-            '실제 사용에서의 의미': '무료 다운로드에 선택적 인앱 구매가 있어, 핵심 앱을 사용하는 데 구독이 강제되지 않습니다.',
+            '실제 사용에서의 의미': '무료 다운로드, 구독 없음. 인앱 구매는 선택 후원금입니다.',
             '한계 / 유의사항': '온디바이스 추론은 아이폰의 배터리와 처리 성능을 사용하며, 오래되었거나 RAM이 적은 기기에서는 큰 모델이 느리게 실행될 수 있습니다.',
           },
           {
@@ -3134,12 +3436,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '장점': '온디바이스 문서 요약',
             '실제 사용에서의 의미': '파일을 클라우드 서비스에 업로드하지 않고도 요약과 핵심 인사이트를 얻을 수 있습니다.',
-            '한계 / 유의사항': '요약 품질은 선택한 온디바이스 모델 크기에 따라 달라지며, 지원되는 파일 형식과 최대 문서 길이는 개발자가 공개 자료에서 상세히 밝히지 않았습니다.',
+            '한계 / 유의사항': '요약 품질은 선택한 모델과 컨텍스트 창에 들어가는 텍스트 양에 따라 달라집니다.',
           },
           {
-            '장점': '간결하고 정제된 모델 목록',
-            '실제 사용에서의 의미': 'Gemma, Llama, DeepSeek, Qwen, Mistral은 직접 Hugging Face를 검색하지 않고도 다양한 오픈소스 모델 계열을 다룹니다.',
-            '한계 / 유의사항': '정확한 모델 크기/변형 목록과 커스텀 GGUF 가져오기 지원 여부는 이 리뷰의 출처 자료에 명시되어 있지 않습니다 — 최신 모델 목록은 현재 App Store 등록 정보를 확인하세요.',
+            '장점': '폭넓은 모델 선택',
+            '실제 사용에서의 의미': '개발자 기준 44개 모델 카탈로그에 더해 Hugging Face 검색과 GGUF·MLX 가져오기를 지원합니다.',
+            '한계 / 유의사항': '모든 모델이 휴대전화 메모리에 들어가지는 않으며, 매우 큰 파일은 불러오지 못할 수 있습니다.',
           },
         ],
       },
@@ -3151,17 +3453,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '앱': 'Arbiter',
-            '적합한 대상': '온디바이스 채팅에 더해 본인 소유 PC/Mac의 더 큰 모델에 접근할 옵션을 원하는 아이폰 사용자',
+            '적합한 대상': '로컬 채팅과 함께 내 PC·Mac의 더 큰 모델도 쓰고 싶은 Apple 사용자',
             '설정 난이도': '온디바이스 채팅은 최소 설정; LM Studio/Ollama/Arbiter for Mac 연결에는 추가 설정 필요',
-            '플랫폼 초점': 'iOS/아이폰 전용, 더 큰 모델 연결용 Mac 컴패니언 제공',
-            '주요 한계': 'Android나 Windows 앱 없음; 인앱 구매 등급이 공개적으로 상세히 안내되지 않음',
+            '플랫폼 초점': 'iPhone, iPad, Mac',
+            '주요 한계': 'Android·Windows 앱 없음. 컴퓨터 연결은 로컬 네트워크에서 작동',
           },
           {
             '앱': '[Loci](/ko/power-local-llm/loci-ai-review-offline-local-ai)',
             '적합한 대상': '저마찰의 크로스 플랫폼 프라이빗 채팅',
             '설정 난이도': '최소(다운로드 후 바로 채팅)',
             '플랫폼 초점': '아이폰/아이패드/Android/Mac/Windows(5개 플랫폼)',
-            '주요 한계': '큐레이션된 약 10개 모델 라이브러리; GGUF 파일 가져오기 불가',
+            '주요 한계': '약 10개 모델의 엄선 라이브러리, GGUF 가져오기 안내 없음',
           },
           {
             '앱': 'Private LLM',
@@ -3174,8 +3476,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '앱': 'PocketPal AI',
             '적합한 대상': '완전한 GGUF 가져오기와 모델 제어를 원하는 사용자',
             '설정 난이도': '중간(무료이지만 모델 파일을 직접 확보해야 함)',
-            '플랫폼 초점': '아이폰/아이패드, 일부 Android 지원',
+            '플랫폼 초점': 'iPhone, iPad, Android',
             '주요 한계': 'GGUF 파일과 수동 모델 선택에 익숙해야 함',
+          },
+          {
+            '앱': '[Locally AI](/ko/power-local-llm/locally-ai-review)',
+            '적합한 대상': '어디서나 내 컴퓨터에 접속하려는 LM Studio 사용자',
+            '설정 난이도': '낮음(무료 앱, LM Studio에서 LM Link 설정)',
+            '플랫폼 초점': 'iPhone, iPad, Mac',
+            '주요 한계': '원격 사용은 LM Studio 중심이며 Android·Windows 앱 없음',
           },
         ],
       },
@@ -3194,10 +3503,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Arbiter를 사용하지 말아야 할 사람',
         items: [
-          '**Android나 Windows 사용자.** Arbiter는 iOS/아이폰 전용이며, 이 리뷰의 출처 자료에는 네이티브 Android나 Windows 앱이 없습니다.',
+          '**Android 또는 Windows 사용자.** Arbiter는 Apple 기기에서만 실행됩니다.',
           '**순수하게 온디바이스에서 최상급 클라우드 수준의 추론을 기대하는 사용자.** 아이폰에서 실행되는 Gemma, Llama, DeepSeek, Qwen, Mistral 계열의 온디바이스 모델은 다른 휴대폰 기반 로컬 AI 앱과 동일한 매개변수 수 상한선에 부딪히며, 가장 큰 모델을 사용하려면 여전히 데스크톱 기기에 연결하거나 클라우드 서비스를 이용해야 합니다.',
           '**권장 하드웨어 등급보다 오래된 아이폰을 사용하는 사용자.** iPhone 13 Pro보다 오래되었거나 RAM이 6GB 미만인 기기는 온디바이스 성능이 느려질 수 있습니다.',
-          '**오늘 당장 성숙하고 완전히 문서화된 독립형 Mac 채팅 앱을 원하는 사용자.** "Arbiter for Mac"은 휴대폰에서 더 큰 모델에 연결하는 방법으로 설명되어 있으며, 출처 자료에서 그 자체로 완전한 독립형 Mac 채팅 애플리케이션이라고 확인되지는 않았습니다.',
+          '**어디서나 집 컴퓨터에 접속하려는 사용자.** Arbiter의 컴퓨터 연결은 로컬 네트워크용으로 안내됩니다. LM Studio의 [Locally 앱과 LM Link](https://lmstudio.ai/blog/locally-lm-link)는 원격 접속용으로 만들어졌습니다.',
           '**독립적으로 감사된 프라이버시 보장이 필요한 매우 민감한 정보를 다루는 사용자.** Arbiter의 무계정, 무서버, 무데이터 수집이라는 포지셔닝은 개발자가 밝힌 설계 방침이므로, 기밀 업무에 활용하기 전에 App Store 등록 정보의 현재 개인정보처리방침을 확인하세요.',
         ],
       },
@@ -3211,7 +3520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Arbiter는 정말로 프라이빗한가요?',
-            a: '개발자가 밝힌 설계는 무계정, 무서버, 무데이터 수집입니다 — 대화는 사용 중인 기기, 즉 아이폰이든 연결한 데스크톱이든 그 밖으로 나가지 않도록 설계되어 있습니다. 다른 모든 프라이버시 주장과 마찬가지로, 이 리뷰가 독립적인 감사가 아니라 개발자의 공개 주장에 근거하고 있으므로 민감한 정보에 사용하기 전에 App Store 등록 정보의 현재 개인정보처리방침을 확인하세요.',
+            a: '개발자에 따르면 계정과 데이터 수집이 없고 대화는 기기나 연결한 컴퓨터에 남습니다. 로컬 처리의 예외는 선택 기능인 웹 검색으로, 검색어가 개발자의 검색 서버로 전송됩니다. 이 리뷰는 독립 감사가 아니라 개발자의 설명에 근거합니다.',
           },
           {
             q: 'Arbiter는 인터넷 연결 없이 작동하나요?',
@@ -3219,31 +3528,51 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Arbiter를 원활하게 실행하려면 어떤 아이폰이 필요한가요?',
-            a: '개발자는 원활한 성능을 위해 iPhone 13 Pro 이상, 또는 RAM 6GB 이상의 모든 기기를 권장합니다. 더 오래되었거나 RAM이 적은 아이폰에서도 앱은 실행될 수 있지만, 특히 더 큰 모델에서 온디바이스 응답이 느려질 수 있습니다.',
+            a: '개발자는 iPhone 13 Pro 이상 또는 RAM 6GB 이상 기기를 권장합니다. App Store 기준 iOS 18.4 이상이 필요하며, 오래된 기기는 메모리 문제나 앱 종료가 생길 수 있다고 안내합니다.',
           },
           {
             q: 'Arbiter는 어떤 AI 모델을 지원하나요?',
-            a: 'Arbiter는 Gemma, Llama, DeepSeek, Qwen, Mistral과 같은 경량 오픈소스 모델을 지원합니다. 이들은 기기에서 로컬로 실행됩니다. 더 강력한 모델을 위해서는 Arbiter가 본인 소유의 PC나 Mac에서 실행되는 LM Studio나 Ollama, 또는 Arbiter for Mac 컴패니언 앱에 연결할 수 있습니다.',
+            a: '개발자는 Gemma, Llama, DeepSeek, Qwen, Mistral, Phi, Granite 등 44개 모델을 안내합니다. 버전 0.3.0에서 Hugging Face 검색과 직접 보유한 GGUF 파일·MLX 폴더 가져오기가 추가되었습니다. 지원 기기에서는 Apple Foundation Model도 쓸 수 있습니다.',
           },
           {
             q: 'LM Studio나 Ollama에 연결하는 방식은 어떻게 작동하나요?',
-            a: '아이폰에서 직접 모델을 실행하는 대신, Arbiter는 LM Studio, Ollama, 또는 Arbiter for Mac 컴패니언 앱을 통해 본인 소유의 PC나 Mac에서 이미 실행 중인 모델에 연결할 수 있습니다. 추론은 사용자가 통제하는 데스크톱 기기에서 이루어지고, Arbiter의 휴대폰 인터페이스가 메시지를 주고받습니다 — 그 결과 제3자 클라우드 API 없이도 아이폰 단독으로는 실행할 수 없는 더 크고 강력한 모델에 접근할 수 있습니다.',
+            a: '컴퓨터에서 LM Studio나 Ollama를 실행하고 로컬 네트워크 접속을 허용한 뒤(LM Studio는 "Serve on Local Network", Ollama는 OLLAMA_HOST 변수) Arbiter에 호스트와 포트를 입력합니다. 모델은 컴퓨터에서 실행되고 휴대전화는 채팅 화면이 됩니다. 두 기기는 같은 네트워크에 있어야 합니다.',
           },
           {
             q: 'Arbiter는 유료인가요?',
-            a: 'Arbiter는 무료로 다운로드할 수 있으며 선택적 인앱 구매가 있습니다. App Store의 생산성 카테고리에 등록되어 있습니다. 구체적인 인앱 구매 등급과 가격은 이 리뷰의 출처 자료에 상세히 나와 있지 않습니다 — 최신 가격은 현재 App Store 등록 정보를 확인하세요.',
+            a: '다운로드는 무료이며 구독이 없습니다. 인앱 구매는 선택 후원금으로, 미국 App Store 기준 1.99, 4.99, 9.99, 19.99달러입니다.',
           },
           {
             q: 'Arbiter로 문서를 요약할 수 있나요?',
-            a: '네. 기기에서 문서를 업로드하면 Arbiter가 요약을 생성하고 핵심 인사이트를 추출해 주며, 클라우드 업로드가 아니라 기기에서 처리됩니다.',
+            a: '네. PDF, DOCX, RTF, HTML, Markdown, CSV, JSON, 코드, 텍스트 파일을 첨부해 요약이나 핵심 내용을 요청할 수 있습니다. 대화 중인 모델이 기기 또는 연결한 컴퓨터에서 처리합니다.',
           },
           {
             q: 'Arbiter의 Android나 Windows 버전이 있나요?',
-            a: '없습니다. Arbiter는 iOS/아이폰용으로 제공됩니다. 더 강력한 모델에 연결하기 위한 별도의 "Arbiter for Mac" 컴패니언 앱은 있지만, 이 리뷰의 출처 자료에는 Android나 Windows 클라이언트가 없습니다.',
+            a: '아니요. Arbiter는 iPhone, iPad, Mac에서 실행되며 개발자는 Android·Windows 버전을 제공하지 않습니다.',
           },
           {
             q: 'Arbiter는 Loci나 Private LLM과 비교해 어떤가요?',
-            a: 'Loci는 최소한의 설정으로 큐레이션된 모델 라이브러리를 갖추고 다섯 개 플랫폼(아이폰, 아이패드, Android, Mac, Windows)에서 작동합니다. Private LLM은 Apple 전용으로 더 큰 모델 라이브러리(140개 이상 모델)와 더 세밀한 양자화 제어를 제공하며 1회 구매로 판매됩니다. Arbiter는 아이폰 중심으로 더 작고 단순한 모델 목록(Gemma, Llama, DeepSeek, Qwen, Mistral)을 갖추었지만, LM Studio, Ollama, 또는 본인 소유 Mac에 직접 연결해 더 큰 모델을 사용할 수 있는 옵션을 더해줍니다 — 이는 모든 경쟁 앱이 동일한 형태로 제공하지는 않는 조합입니다.',
+            a: 'Loci는 엄선된 모델로 iPhone, iPad, Android, Mac, Windows를 지원합니다. Private LLM은 Apple 전용이며 140개 이상의 모델을 내세우는 1회 구매 앱입니다. Arbiter는 Apple 전용 무료 앱으로 GGUF·MLX를 가져오고 네트워크에서 LM Studio, Ollama, Arbiter for Mac에 연결합니다.',
+          },
+          {
+            q: 'Arbiter의 웹 검색은 데이터를 기기 밖으로 보내나요?',
+            a: '켜면 보냅니다. 웹 검색은 기본적으로 꺼져 있고 메시지별로 켜며, 문서에 따르면 전체 대화가 아닌 검색어만 search.askarbiter.ai로 전송됩니다.',
+          },
+          {
+            q: 'Arbiter에 대한 사용자 평가가 있나요?',
+            a: '미국 App Store에는 18건의 평가로 평균 5점 만점에 4.7점이 표시됩니다. 표본이 작으므로 초기 참고 자료로만 보세요. PromptQuorum은 이 앱을 테스트하지 않았습니다.',
+          },
+          {
+            q: '외출 중에도 Arbiter로 내 컴퓨터를 쓸 수 있나요?',
+            a: '개발자는 컴퓨터 연결을 로컬 네트워크용으로만 설명합니다. 외부에서 접속하려면 LM Studio가 Locally 앱에서 LM Link를 제공하며, LM Studio에 따르면 종단 간 암호화됩니다.',
+          },
+          {
+            q: 'Arbiter를 써도 개인정보 보호법을 고려해야 하나요?',
+            a: '네. 로컬 처리는 제3자 전송을 줄이지만 그것만으로 개인정보 보호법 준수가 보장되지는 않으며, 웹 검색과 모델 다운로드는 네트워크를 사용합니다. 개인정보 처리방침을 확인하고 업무용이라면 법률 자문을 받으세요.',
+          },
+          {
+            q: 'Arbiter를 업무용으로 써도 되나요?',
+            a: '데이터를 회사 기기에 두어야 하는 간단한 내부 작업에는 고려할 수 있습니다. 도입 전에 IT 부서는 개인정보 처리방침, 인증이 없는 Mac 서버, 내부 규정을 검토해야 합니다. 이 리뷰는 개발자의 공개 설명에 근거하며 보안 감사가 아닙니다.',
           },
         ],
       },
@@ -3251,7 +3580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'Arbiter는 프라이빗 AI 채팅과 문서 요약을 위한 무료, 무계정 아이폰 앱을 원하면서, 온디바이스 모델 품질이 충분하지 않을 때 진정한 탈출구, 즉 Arbiter for Mac 컴패니언을 통해 LM Studio, Ollama, 또는 본인 소유의 Mac에 연결할 수 있는 기능까지 원하는 사용자에게 설치할 가치가 있습니다. 개발자의 프라이버시 포지셔닝 — 무계정, 무서버, 무데이터 수집 — 은 프라이버시를 중시하는 모바일 AI 사용자 대부분이 찾는 바로 그 설계이지만, 단일 개발자 앱이 흔히 그렇듯 민감한 자료를 신뢰하기 전에 직접 현재 App Store 개인정보처리방침을 확인해 볼 가치가 있습니다. 권장 하드웨어 등급(iPhone 13 Pro 이상, 또는 RAM 6GB 이상)은 대부분의 최근 아이폰에서 현실적입니다. Arbiter가 약한 부분은 폭입니다: 아이폰 전용이고, Arbiter for Mac 컴패니언이 완전한 독립형 Mac 채팅 앱으로 확인되지 않았으며, 인앱 구매 가격과 정확한 모델 변형에 대한 세부 정보가 상세히 공개되어 있지 않습니다. 더 큰 큐레이션 모델 라이브러리를 갖춘 성숙한 크로스 플랫폼 앱을 원하는 사용자는 Loci도 살펴봐야 하며, Apple 기기에서 최대한의 모델 및 양자화 제어를 원하는 사용자는 Private LLM을 살펴봐야 합니다. 간단한 온디바이스 채팅에 더해 본인 소유 하드웨어의 더 큰 모델에 접근할 옵션까지 원하는 아이폰 우선 사용자에게 Arbiter는 실질적인 공백을 채워줍니다.',
+          'Apple 기기를 쓰면서 계정 없는 무료 로컬 AI 채팅과 문서 요약을 원하고, LM Studio, Ollama, Arbiter for Mac으로 내 컴퓨터의 더 큰 모델까지 쓰려는 사용자에게 Arbiter는 설치할 만합니다. 버전 0.3.0에서 직접 보유한 GGUF·MLX 모델을 가져올 수 있게 되었습니다. 한계도 분명합니다. Android·Windows 버전이 없고, 컴퓨터 연결은 로컬 네트워크용이며, Mac 서버에는 자체 인증이 없습니다. 개인정보 보호는 개발자의 설명에 의존하고, 선택 기능인 웹 검색은 기기 밖으로 나갑니다. Android나 Windows라면 Loci를, Apple에서 양자화를 세밀하게 다루려면 Private LLM을 비교해 보세요.',
       },
       sources: {
         id: 'sources',
@@ -3261,6 +3590,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Arbiter 공식 사이트 (askarbiter.ai)](https://www.askarbiter.ai/) — 제품 개요와 기능.',
           '[App Store의 Loci](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — 비교 참고용, 크로스 플랫폼 온디바이스 AI 앱.',
           '[Private LLM 공식 사이트](https://privatellm.app/en) — 비교 참고용, 더 큰 모델 라이브러리를 갖춘 Apple 전용 로컬 LLM 앱.',
+          '[Arbiter 개인정보 처리방침](https://www.askarbiter.ai/privacy/) — 데이터 처리와 웹 검색(영어).',
+          '[Arbiter 문서](https://www.askarbiter.ai/documentation) — Mac 서버, 로컬 네트워크, 모델 카탈로그(영어).',
+          '[LM Studio: 로컬 네트워크에서 제공하기](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — 컴퓨터 설정(영어).',
+          '[Ollama FAQ](https://docs.ollama.com/faq) — OLLAMA_HOST로 네트워크 접속 허용(영어).',
+          '[LM Studio: Locally와 LM Link](https://lmstudio.ai/blog/locally-lm-link) — 원격 접속 대안(영어).',
         ],
       },
       relatedReading: {
@@ -3281,7 +3615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'Arbiter Local AI Chat 리뷰 (2026): 아이폰용 프라이빗 오프라인 AI',
       'description': 'Arbiter 리뷰: 이 프라이버시 우선 오프라인 AI 채팅 앱은 아이폰에서 쓸 만할까요? 온디바이스 모델, 문서 요약, LM Studio/Ollama 연동, 하드웨어 요구사항과 가격을 다룹니다.',
       'datePublished': '2026-09-04',
-      'dateModified': '2026-09-04',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
