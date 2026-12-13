@@ -1,7 +1,7 @@
-// Renders the 1200x675 overview images of three prompt-engineering articles in all 9 locales.
+// Renders the 1200x675 overview images of four prompt-engineering articles in all 9 locales.
 // Title, subtitle and bullets are read from the article files, so a text fix only needs a re-run.
 // Chromium (Playwright) does the layout, which gives correct Arabic bidi and CJK fonts.
-// Usage: node scripts/gen-pe-overview-heroes.mjs
+// Usage: node scripts/gen-pe-overview-heroes.mjs [article-slug]  (a slug renders only that page)
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
@@ -22,6 +22,7 @@ async function loadArticle(slug) {
 }
 
 const PAGES = [
+  { slug: 'tokens-costs-limits', image: 'tokens-costs-limits-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'fundamentals-of-prompt-optimization', image: 'fundamentals-of-prompt-optimization-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'prompt-building-blocks', image: 'prompt-building-blocks-5-blocks-overview', bullets: (a) => a.sections.tldr.items.slice(0, 5) },
   { slug: 'single-prompt-method', image: 'single-prompt-method-overview', quote: true },
@@ -92,7 +93,8 @@ async function render(lang, html, name) {
   await sharp(await page.screenshot()).webp({ lossless: true, effort: 6 }).toFile(path.join(ROOT, 'public/images', `${name}.webp`))
 }
 
-for (const spec of PAGES) {
+const ONLY = process.argv[2]
+for (const spec of PAGES.filter((p) => !ONLY || p.slug === ONLY)) {
   const article = await loadArticle(spec.slug)
   for (const lang of LANGS) {
     const a = article[lang]
@@ -103,7 +105,7 @@ for (const spec of PAGES) {
   }
 }
 
-for (const [lang, [title, sub, cols, rows, note]] of Object.entries(QUICK_REF)) {
+for (const [lang, [title, sub, cols, rows, note]] of Object.entries(ONLY ? {} : QUICK_REF)) {
   const table = `<table><thead><tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`
   await render(lang, shell(lang, head(title, sub) + `<main>${table}</main>` + footer(note)), `prompt-building-blocks-quick-reference-hero-${lang}`)
 }
