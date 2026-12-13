@@ -1,0 +1,167 @@
+
+## 2026-12-13 (vs origin/main)
+- <strong>Most open-weight models fall into one of seven license families, and only the first three carry almost no conditions for commercial use.</strong> The table summarizes typical terms; the exact text of each model\'s license always governs.
+- Use a permissively licensed model (Apache 2.0, MIT) if you need to deploy without any usage-scale reporting or separate commercial negotiation. Check for a usage-scale threshold if the model ships with a custom license — some custom licenses require a separate agreement only above a stated user or r
+- Read more than the headline license name. Check the LICENSE file in the model repository, the metadata on the model card, and any acceptable-use policy it points to, because a permissive license can sit next to a separate use policy. The license of the code repository and of any released training da
+- A monthly-active-user (MAU) cap is a common custom-license condition: above the stated threshold, a separate commercial agreement with the vendor is required, and other conditions can apply even below it. Some licenses use an annual revenue threshold instead, or require a separate agreement if you o
+- [Open Source Initiative: Open Source AI Definition](https://opensource.org/ai/open-source-ai-definition)
+- [Open Source Initiative: MIT License](https://opensource.org/license/mit)
+- [Apache Software Foundation: Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+- [OpenMDW: License Agreement](https://openmdw.ai/license/1-1/)
+- [Hugging Face: license identifiers for model repositories](https://huggingface.co/docs/hub/repositories-licenses)
+- It depends on the license text. Apache 2.0 states that its copyright and patent grants are perpetual and irrevocable, subject to its conditions. Custom licenses can include termination clauses or refer to usage policies that the vendor updates, and a vendor can release future versions under differen
+- It depends on the license. Apache 2.0 and MIT require you to keep the notices but do not force the same license on your own additions. Many custom licenses pass their conditions on to derivatives, including fine-tunes. Read the clause on derivative works before using a fine-tuned model commercially.
+- MIT, Apache 2.0, and OpenMDW carry very few conditions, mainly keeping the license text and notices. Apache 2.0 and OpenMDW also address patent rights in their text. Even then, check for separate acceptable-use policies or addenda, and consult a lawyer before high-stakes or regulated deployments.
+- Which open-source foundation model has the most permissive commercial license?
+- No single model holds that position, because permissiveness comes from the license, and many models share the same one. Look for MIT, Apache 2.0, or OpenMDW on the exact checkpoint you plan to use, for example with the license filter of your model hub. Then check for a separate acceptable-use policy
+- Are open-weight models free to use commercially?
+- Downloading the weights usually costs nothing, but free of charge is not the same as free of conditions. Permissive licenses mainly require keeping notices. Custom licenses can add user or revenue thresholds, hosted-service clauses, or use restrictions, and non-commercial licenses rule out commercia
+- How do MIT, Apache 2.0, and GPL licenses compare?
+- MIT and Apache 2.0 are permissive: you can use the software in proprietary products if you keep the required notices, and Apache 2.0 adds an express patent grant. GPL is copyleft: if you distribute a derivative work, you must release it under the GPL with its source code. AGPL extends that duty to m
+- <strong>Die meisten Open-Weight-Modelle fallen in eine von sieben Lizenzfamilien, und nur die ersten drei stellen für die kommerzielle Nutzung kaum Bedingungen.</strong> Die Tabelle fasst typische Bedingungen zusammen; maßgeblich ist immer der genaue Lizenztext des jeweiligen Modells.
+- Lizenz und Hinweise beibehalten
+- Verwenden Sie ein freizügig lizenziertes Modell (Apache 2.0, MIT), wenn Sie ohne jede Meldepflicht zur Nutzungsgröße oder separate kommerzielle Verhandlung bereitstellen möchten. Prüfen Sie eine Nutzungsgrößen-Schwelle, wenn das Modell mit einer individuellen Lizenz ausgeliefert wird — manche indivi
+- Lesen Sie mehr als nur den Namen der Lizenz. Prüfen Sie die LICENSE-Datei im Modell-Repository, die Metadaten der Modellkarte und jede dort verlinkte Nutzungsrichtlinie, denn neben einer freizügigen Lizenz kann eine separate Nutzungsrichtlinie gelten. Die Lizenz des Code-Repositorys und etwaiger ver
+- Eine Obergrenze für monatlich aktive Nutzer (Monthly Active Users, MAU) ist eine häufige Bedingung individueller Lizenzen: Oberhalb der festgelegten Schwelle ist eine separate kommerzielle Vereinbarung mit dem Anbieter erforderlich, und auch darunter können weitere Bedingungen gelten. Manche Lizenze
+- [Open Source Initiative: Open Source AI Definition](https://opensource.org/ai/open-source-ai-definition)
+- [Open Source Initiative: MIT-Lizenz](https://opensource.org/license/mit)
+- [Apache Software Foundation: Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+- [OpenMDW: Lizenzvertrag](https://openmdw.ai/license/1-1/)
+- [Hugging Face: Lizenzkennungen für Modell-Repositorys](https://huggingface.co/docs/hub/repositories-licenses)
+- Das hängt vom Lizenztext ab. Apache 2.0 erklärt die Urheber- und Patentrechtseinräumungen für unbefristet und unwiderruflich, vorbehaltlich der Lizenzbedingungen. Individuelle Lizenzen können Kündigungsklauseln enthalten oder auf Nutzungsrichtlinien verweisen, die der Anbieter aktualisiert, und ein 
+- Das hängt von der Lizenz ab. Apache 2.0 und MIT verlangen, die Hinweise beizubehalten, schreiben aber für Ihre eigenen Ergänzungen nicht dieselbe Lizenz vor. Viele individuelle Lizenzen übertragen ihre Bedingungen auf abgeleitete Werke, einschließlich Feinabstimmungen. Lesen Sie die Klausel zu abgel
+- MIT, Apache 2.0 und OpenMDW stellen sehr wenige Bedingungen, vor allem die Beibehaltung von Lizenztext und Hinweisen. Apache 2.0 und OpenMDW regeln in ihrem Text zusätzlich Patentrechte. Prüfen Sie dennoch separate Nutzungsrichtlinien oder Zusätze und ziehen Sie vor folgenreichen oder regulierten Ei
+- Welches Open-Source-Foundation-Modell hat die freizügigste kommerzielle Lizenz?
+- Kein einzelnes Modell nimmt diese Position ein, denn die Freizügigkeit ergibt sich aus der Lizenz, und viele Modelle teilen sich dieselbe. Achten Sie beim konkreten Checkpoint auf MIT, Apache 2.0 oder OpenMDW, etwa über den Lizenzfilter Ihres Modell-Hubs. Prüfen Sie dann, ob eine separate Nutzungsri
+- Sind Open-Weight-Modelle kommerziell kostenlos nutzbar?
+- Der Download der Gewichte kostet meist nichts, doch kostenlos bedeutet nicht bedingungsfrei. Freizügige Lizenzen verlangen vor allem, Hinweise beizubehalten. Individuelle Lizenzen können Nutzer- oder Umsatzschwellen, Klauseln zu gehosteten Diensten oder Nutzungsbeschränkungen hinzufügen, und nicht k
+- Wie unterscheiden sich MIT, Apache 2.0 und GPL?
+- MIT und Apache 2.0 sind freizügig: Sie dürfen die Software in proprietären Produkten verwenden, wenn Sie die vorgeschriebenen Hinweise beibehalten, und Apache 2.0 ergänzt eine ausdrückliche Patentlizenz. Die GPL ist eine Copyleft-Lizenz: Wenn Sie ein abgeleitetes Werk weitergeben, müssen Sie es unte
+- <strong>La plupart des modèles Open-Weight relèvent d\'une de sept familles de licences, et seules les trois premières n\'imposent presque aucune condition à l\'usage commercial.</strong> Le tableau résume les conditions types ; le texte exact de la licence de chaque modèle fait toujours foi.
+- Conserver la licence et les avis
+- Utilisez un modèle sous licence permissive (Apache 2.0, MIT) si vous devez déployer sans obligation de déclaration liée à l'échelle d'utilisation ni négociation commerciale distincte. Vérifiez l'existence d'un seuil d'échelle d'utilisation si le modèle est fourni avec une licence personnalisée — cer
+- Ne vous arrêtez pas au nom de la licence. Vérifiez le fichier LICENSE du dépôt du modèle, les métadonnées de la fiche du modèle et toute politique d\'utilisation à laquelle elle renvoie, car une licence permissive peut s\'accompagner d\'une politique d\'utilisation distincte. La licence du dépôt de 
+- Un plafond d\'utilisateurs actifs mensuels (MAU) est une condition personnalisée courante : au-delà du seuil indiqué, un accord commercial distinct avec l\'éditeur est requis, et d\'autres conditions peuvent s\'appliquer même en dessous. Certaines licences utilisent plutôt un seuil de chiffre d\'aff
+- [Open Source Initiative : Open Source AI Definition](https://opensource.org/ai/open-source-ai-definition)
+- [Open Source Initiative : licence MIT](https://opensource.org/license/mit)
+- [Apache Software Foundation : Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+- [OpenMDW : contrat de licence](https://openmdw.ai/license/1-1/)
+- [Hugging Face : identifiants de licence des dépôts de modèles](https://huggingface.co/docs/hub/repositories-licenses)
+- Cela dépend du texte de la licence. Apache 2.0 indique que ses concessions de droits d\'auteur et de brevet sont perpétuelles et irrévocables, sous réserve de ses conditions. Les licences personnalisées peuvent contenir des clauses de résiliation ou renvoyer à des politiques d\'utilisation que l\'éd
+- Cela dépend de la licence. Apache 2.0 et MIT exigent de conserver les avis mais n\'imposent pas la même licence à vos propres ajouts. De nombreuses licences personnalisées transmettent leurs conditions aux œuvres dérivées, y compris les versions affinées. Lisez la clause sur les œuvres dérivées avan
+- MIT, Apache 2.0 et OpenMDW imposent très peu de conditions, essentiellement conserver le texte de la licence et les avis. Apache 2.0 et OpenMDW traitent en outre les droits de brevet dans leur texte. Vérifiez néanmoins les politiques d\'utilisation acceptable ou avenants distincts, et consultez un j
+- Quel modèle de fondation open source a la licence commerciale la plus permissive ?
+- Aucun modèle n\'occupe seul cette place, car la permissivité vient de la licence et de nombreux modèles partagent la même. Cherchez MIT, Apache 2.0 ou OpenMDW sur le checkpoint précis que vous comptez utiliser, par exemple avec le filtre de licence de votre plateforme de modèles. Vérifiez ensuite s\
+- Les modèles Open-Weight sont-ils gratuits pour un usage commercial ?
+- Le téléchargement des poids est généralement gratuit, mais gratuit ne veut pas dire sans condition. Les licences permissives exigent surtout de conserver les avis. Les licences personnalisées peuvent ajouter des seuils d\'utilisateurs ou de revenus, des clauses sur les services hébergés ou des restr
+- Comment se comparent les licences MIT, Apache 2.0 et GPL ?
+- MIT et Apache 2.0 sont permissives : vous pouvez utiliser le logiciel dans des produits propriétaires en conservant les avis requis, et Apache 2.0 ajoute une licence de brevet explicite. La GPL est une licence copyleft : si vous distribuez une œuvre dérivée, vous devez la diffuser sous GPL avec son 
+- <strong>Open-Weightモデルの多くは7つのライセンス種別のいずれかに当てはまり、商用利用にほぼ条件がないのは最初の3つだけです。</strong>表は一般的な条件をまとめたものであり、実際には各モデルのライセンス本文が優先されます。
+- 利用規模の報告や個別の商用交渉なしに導入したい場合は、寛容なライセンス(Apache 2.0、MIT)のモデルを使用してください。モデルが独自のカスタムライセンスで提供されている場合は、利用規模のしきい値を確認してください——一部のカスタムライセンスは、定められたユーザー数や収益のしきい値を超える場合にのみ別途契約を求めますが、しきい値未満でも他の条件が適用されることがあります。
+- ライセンス名だけで判断せず、モデルリポジトリのLICENSEファイル、モデルカードのメタデータ、そこから参照される利用ポリシーを確認してください。寛容なライセンスに別途の利用ポリシーが併記されることがあります。コードリポジトリや公開された学習データのライセンスは、重みのライセンスと異なる場合があります。
+- 月間アクティブユーザー数(MAU)の上限は、よく見られるカスタムライセンス条件です。定められたしきい値を超えるとベンダーとの別途商用契約が必要になり、しきい値未満でも他の条件が適用されることがあります。代わりに年間収益のしきい値を設けるライセンスや、モデルをホスティングサービスとして第三者に提供する場合に別途契約を求めるライセンスもあります。ドキュメントやAboutページへのクレジット表記などの帰属表示要件が定められる場合もあります。
+- [Open Source Initiative：Open Source AI Definition](https://opensource.org/ai/open-source-ai-definition)
+- [Open Source Initiative：MITライセンス](https://opensource.org/license/mit)
+- [Apache Software Foundation：Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+- [OpenMDW：ライセンス契約](https://openmdw.ai/license/1-1/)
+- [Hugging Face：モデルリポジトリのライセンス識別子](https://huggingface.co/docs/hub/repositories-licenses)
+- ライセンス本文によります。Apache 2.0は、条件に従うことを前提に、著作権と特許の許諾が永久かつ取消不能であると明記しています。カスタムライセンスには終了条項や、ベンダーが更新する利用ポリシーへの参照が含まれることがあり、今後のバージョンが別の条件で公開されることもあります。導入した重みに適用されたライセンスの写しを保管してください。
+- ライセンスによります。Apache 2.0とMITは表示の保持を求めますが、自分で追加した部分に同じライセンスを強制しません。多くのカスタムライセンスは、ファインチューニングを含む派生物にも条件を引き継ぎます。ファインチューニングしたモデルを商用利用する前に、派生物に関する条項を確認してください。
+- MIT、Apache 2.0、OpenMDWは条件がごく少なく、主にライセンス本文と表示の保持を求めます。Apache 2.0とOpenMDWは本文で特許権にも触れています。それでも、別途の利用規定や追加条項がないか確認し、重大または規制対象の導入の前には弁護士に相談してください。
+- 商用ライセンスが最も寛容なオープンソース基盤モデルはどれですか？
+- 特定の1モデルがその位置にあるわけではありません。寛容さはライセンスで決まり、多くのモデルが同じライセンスを共有しています。利用予定のチェックポイントがMIT、Apache 2.0、OpenMDWのいずれかかを、モデルハブのライセンス絞り込みなどで確認してください。そのうえで別途の利用ポリシーの有無を確認し、厳密な意味のオープンソースが必要なら学習コードと学習データ情報の公開も確認してください。
+- Open-Weightモデルは商用で無料で使えますか？
+- 重みのダウンロードは通常無料ですが、無料と無条件は別です。寛容なライセンスは主に表示の保持を求めます。カスタムライセンスはユーザー数や収益のしきい値、ホスティングサービスに関する条項、用途制限を加えることがあり、非商用ライセンスは商用利用を認めません。ハードウェアと運用の費用はいずれの場合もかかります。
+- MIT、Apache 2.0、GPLはどう違いますか？
+- MITとApache 2.0は寛容なライセンスで、必要な表示を保持すればプロプライエタリ製品で利用できます。Apache 2.0には明示的な特許ライセンスが加わります。GPLはコピーレフトで、派生物を配布する場合はソースコードとともにGPLで公開する必要があります。AGPLはこの義務を、利用者がネットワーク経由でやり取りする改変版にも広げます。これらはソフトウェア向けに書かれたため、モデルの重みへの効果はそれほど明確ではありません。
+- <strong>大多数开放权重模型属于七类许可证之一，其中只有前三类对商用几乎没有条件。</strong>下表概括了典型条款；具体以各模型许可证的原文为准。
+- 如果需要在无使用规模报告义务或单独商业谈判的情况下部署,请选用采用宽松许可证(Apache 2.0、MIT)的模型。若模型采用自定义许可证,请检查使用规模阈值——部分自定义许可证只在超过指定用户数或收入阈值时要求另行签订协议,但低于阈值时仍可能适用其他条件。
+- 不要只看许可证名称。请查看模型仓库中的 LICENSE 文件、模型卡的元数据以及其中指向的可接受使用政策，因为宽松许可证可能同时附带单独的使用政策。代码仓库以及公开训练数据的许可证可能与权重的许可证不同。
+- 月活跃用户数(MAU)上限是常见的自定义许可条件：超过设定阈值需与厂商另行签订商业协议，低于阈值时也可能适用其他条件。有些许可证改用年收入阈值，或要求在以托管服务形式向第三方提供模型时另行签订协议。署名要求也会出现，例如在产品文档或关于页面中注明来源。
+- [Open Source Initiative：Open Source AI Definition](https://opensource.org/ai/open-source-ai-definition)
+- [Open Source Initiative：MIT 许可证](https://opensource.org/license/mit)
+- [Apache 软件基金会：Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+- [OpenMDW：许可协议](https://openmdw.ai/license/1-1/)
+- [Hugging Face：模型仓库的许可证标识符](https://huggingface.co/docs/hub/repositories-licenses)
+- 这取决于许可证原文。Apache 2.0 写明，在遵守其条件的前提下，著作权与专利授权是永久且不可撤销的。自定义许可证可能包含终止条款，或引用厂商会更新的使用政策，厂商也可以用不同条款发布未来版本。请保存适用于您所部署权重的许可证副本。
+- 这取决于许可证。Apache 2.0 和 MIT 要求保留声明，但不强制您自己新增的部分采用相同许可证。许多自定义许可证会把条件传递给衍生作品，包括微调版本。在商用微调模型前，请阅读有关衍生作品的条款。
+- MIT、Apache 2.0 和 OpenMDW 的条件很少，主要是保留许可证文本和声明。Apache 2.0 和 OpenMDW 的文本还涉及专利权。即便如此，也应核查是否另有可接受使用政策或附加条款，并在高风险或受监管的部署前咨询律师。
+- 没有某一个模型独占这个位置，因为宽松程度取决于许可证，而许多模型使用同一种许可证。请确认您计划使用的具体检查点是否采用 MIT、Apache 2.0 或 OpenMDW，例如使用模型平台的许可证筛选功能。然后检查是否另有使用政策；如果您需要严格意义上的开源，还要确认训练代码和训练数据信息是否公开。
+- 下载权重通常不收费，但免费不等于没有条件。宽松许可证主要要求保留声明。自定义许可证可能增加用户数或收入阈值、托管服务条款或用途限制，非商用许可证则不允许商业使用。无论哪种情况，硬件和运行成本都需要承担。
+- MIT、Apache 2.0 和 GPL 许可证有什么区别？
+- MIT 和 Apache 2.0 是宽松许可证：保留要求的声明即可在专有产品中使用软件，Apache 2.0 还包含明确的专利授权。GPL 是 Copyleft 许可证：分发衍生作品时必须以 GPL 授权并提供源代码。AGPL 把这一义务扩展到用户通过网络与之交互的修改版本。这些规则是为软件编写的，对模型权重的效力没有那么明确。
+- <strong>La mayoría de los modelos Open-Weight pertenecen a una de siete familias de licencias, y solo las tres primeras imponen casi ninguna condición al uso comercial.</strong> La tabla resume las condiciones típicas; siempre rige el texto exacto de la licencia de cada modelo.
+- Conservar la licencia y los avisos
+- Usa un modelo con licencia permisiva (Apache 2.0, MIT) si necesitas desplegar sin ningún reporte de escala de uso ni negociación comercial aparte. Comprueba si existe un umbral de escala de uso si el modelo se distribuye con una licencia personalizada — algunas licencias personalizadas solo exigen u
+- No te quedes en el nombre de la licencia. Revisa el archivo LICENSE del repositorio del modelo, los metadatos de la ficha del modelo y cualquier política de uso a la que remita, porque una licencia permisiva puede ir acompañada de una política de uso aparte. La licencia del repositorio de código y d
+- Un límite de usuarios activos mensuales (MAU) es una condición habitual de las licencias personalizadas: por encima del umbral indicado se requiere un acuerdo comercial aparte con el proveedor, y pueden aplicarse otras condiciones incluso por debajo. Algunas licencias usan en su lugar un umbral de i
+- [Open Source Initiative: Open Source AI Definition](https://opensource.org/ai/open-source-ai-definition)
+- [Open Source Initiative: licencia MIT](https://opensource.org/license/mit)
+- [Apache Software Foundation: Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+- [OpenMDW: acuerdo de licencia](https://openmdw.ai/license/1-1/)
+- [Hugging Face: identificadores de licencia de repositorios de modelos](https://huggingface.co/docs/hub/repositories-licenses)
+- Depende del texto de la licencia. Apache 2.0 declara que sus concesiones de derechos de autor y de patente son perpetuas e irrevocables, con sujeción a sus condiciones. Las licencias personalizadas pueden incluir cláusulas de terminación o remitir a políticas de uso que el proveedor actualiza, y est
+- Depende de la licencia. Apache 2.0 y MIT exigen conservar los avisos, pero no imponen la misma licencia a tus propias aportaciones. Muchas licencias personalizadas trasladan sus condiciones a las obras derivadas, incluidos los ajustes finos. Lee la cláusula sobre obras derivadas antes de usar comerc
+- MIT, Apache 2.0 y OpenMDW imponen muy pocas condiciones, sobre todo conservar el texto de la licencia y los avisos. Apache 2.0 y OpenMDW además tratan los derechos de patente en su texto. Aun así, comprueba si hay políticas de uso aceptable o anexos aparte y consulta a un abogado antes de despliegue
+- ¿Qué modelo fundacional de código abierto tiene la licencia comercial más permisiva?
+- Ningún modelo ocupa por sí solo ese puesto, porque lo permisivo depende de la licencia y muchos modelos comparten la misma. Busca MIT, Apache 2.0 u OpenMDW en el checkpoint exacto que vayas a usar, por ejemplo con el filtro de licencias de tu plataforma de modelos. Después comprueba si hay una polít
+- ¿Los modelos Open-Weight son gratuitos para uso comercial?
+- Descargar los pesos no suele costar nada, pero gratuito no significa sin condiciones. Las licencias permisivas exigen sobre todo conservar los avisos. Las licencias personalizadas pueden añadir umbrales de usuarios o ingresos, cláusulas sobre servicios alojados o restricciones de uso, y las licencia
+- ¿En qué se diferencian las licencias MIT, Apache 2.0 y GPL?
+- MIT y Apache 2.0 son permisivas: puedes usar el software en productos propietarios si conservas los avisos exigidos, y Apache 2.0 añade una licencia de patente expresa. La GPL es copyleft: si distribuyes una obra derivada, debes publicarla bajo GPL con su código fuente. La AGPL amplía esa obligación
+- <strong>A maioria dos modelos Open-Weight se enquadra em uma de sete famílias de licenças, e só as três primeiras impõem quase nenhuma condição ao uso comercial.</strong> A tabela resume os termos típicos; o texto exato da licença de cada modelo sempre prevalece.
+- Manter a licença e os avisos
+- Use um modelo com licença permissiva (Apache 2.0, MIT) se precisar implantar sem qualquer relatório de escala de uso ou negociação comercial separada. Verifique se há um limite de escala de uso se o modelo vier com uma licença personalizada — algumas licenças personalizadas exigem um acordo separado
+- Não pare no nome da licença. Verifique o arquivo LICENSE no repositório do modelo, os metadados do model card e qualquer política de uso para a qual ele aponte, porque uma licença permissiva pode vir acompanhada de uma política de uso separada. A licença do repositório de código e dos dados de trein
+- Um limite de usuários ativos mensais (MAU) é uma condição comum de licenças personalizadas: acima do limite indicado, é exigido um acordo comercial separado com o fornecedor, e outras condições podem valer mesmo abaixo dele. Algumas licenças usam um limite de receita anual, ou exigem um acordo separ
+- [Open Source Initiative: Open Source AI Definition](https://opensource.org/ai/open-source-ai-definition)
+- [Open Source Initiative: licença MIT](https://opensource.org/license/mit)
+- [Apache Software Foundation: Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+- [OpenMDW: contrato de licença](https://openmdw.ai/license/1-1/)
+- [Hugging Face: identificadores de licença de repositórios de modelos](https://huggingface.co/docs/hub/repositories-licenses)
+- Depende do texto da licença. A Apache 2.0 declara que as concessões de direitos autorais e de patente são perpétuas e irrevogáveis, observadas as suas condições. Licenças personalizadas podem ter cláusulas de rescisão ou remeter a políticas de uso que o fornecedor atualiza, e ele pode lançar versões
+- Depende da licença. Apache 2.0 e MIT exigem manter os avisos, mas não impõem a mesma licença aos seus próprios acréscimos. Muitas licenças personalizadas repassam suas condições a obras derivadas, incluindo fine-tunings. Leia a cláusula sobre obras derivadas antes de usar comercialmente um modelo co
+- MIT, Apache 2.0 e OpenMDW têm pouquíssimas condições, principalmente manter o texto da licença e os avisos. Apache 2.0 e OpenMDW também tratam de direitos de patente em seu texto. Mesmo assim, verifique políticas de uso aceitável ou adendos separados e consulte um advogado antes de implantações de a
+- Qual modelo de base de código aberto tem a licença comercial mais permissiva?
+- Nenhum modelo ocupa sozinho essa posição, porque a permissividade vem da licença e muitos modelos compartilham a mesma. Procure MIT, Apache 2.0 ou OpenMDW no checkpoint exato que pretende usar, por exemplo com o filtro de licença da sua plataforma de modelos. Depois verifique se há uma política de u
+- Modelos Open-Weight são gratuitos para uso comercial?
+- Baixar os pesos normalmente não custa nada, mas gratuito não significa sem condições. Licenças permissivas exigem principalmente manter os avisos. Licenças personalizadas podem acrescentar limites de usuários ou receita, cláusulas sobre serviços hospedados ou restrições de uso, e licenças não comerc
+- Como se comparam as licenças MIT, Apache 2.0 e GPL?
+- MIT e Apache 2.0 são permissivas: você pode usar o software em produtos proprietários mantendo os avisos exigidos, e a Apache 2.0 acrescenta uma licença de patente expressa. A GPL é copyleft: se você distribuir uma obra derivada, deve disponibilizá-la sob a GPL com o código-fonte. A AGPL estende ess
+- <strong>تقع معظم نماذج Open-Weight ضمن إحدى سبع عائلات تراخيص، ولا تفرض شروطاً تُذكر على الاستخدام التجاري سوى العائلات الثلاث الأولى.</strong> يلخّص الجدول الشروط المعتادة؛ ويبقى نص ترخيص كل نموذج هو المرجع دائماً.
+- الاحتفاظ بالترخيص والإشعارات
+- استخدم نموذجًا مرخصًا بترخيص متساهل (Apache 2.0، MIT) إذا كنت بحاجة إلى النشر دون أي إبلاغ عن حجم الاستخدام أو تفاوض تجاري منفصل. تحقق من وجود حد لحجم الاستخدام إذا كان النموذج مرفقًا بترخيص مخصص — فبعض التراخيص المخصصة لا تشترط اتفاقية منفصلة إلا فوق حد محدد من المستخدمين أو الإيرادات، لكن شروطاً أ
+- لا تكتفِ باسم الترخيص. تحقق من ملف LICENSE في مستودع النموذج، ومن البيانات الوصفية في بطاقة النموذج، ومن أي سياسة استخدام تحيل إليها، فقد يرافق الترخيصَ المتساهل سياسةُ استخدام منفصلة. وقد يختلف ترخيص مستودع الشيفرة وبيانات التدريب المنشورة عن ترخيص الأوزان.
+- يُعد حد المستخدمين النشطين شهريًا (MAU) شرطًا شائعًا في التراخيص المخصصة: فوق الحد المحدد يلزم إبرام اتفاقية تجارية منفصلة مع المورد، وقد تنطبق شروط أخرى حتى دونه. وتستخدم بعض التراخيص بدلاً من ذلك حداً للإيرادات السنوية، أو تشترط اتفاقية منفصلة إذا قدمت النموذج لأطراف ثالثة كخدمة مستضافة. وتظهر أيض
+- [Open Source Initiative: Open Source AI Definition](https://opensource.org/ai/open-source-ai-definition)
+- [Open Source Initiative: ترخيص MIT](https://opensource.org/license/mit)
+- [Apache Software Foundation: Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+- [OpenMDW: اتفاقية الترخيص](https://openmdw.ai/license/1-1/)
+- [Hugging Face: معرّفات التراخيص لمستودعات النماذج](https://huggingface.co/docs/hub/repositories-licenses)
+- يعتمد ذلك على نص الترخيص. ينص Apache 2.0 على أن منح حقوق النشر وبراءات الاختراع دائم وغير قابل للإلغاء، مع مراعاة شروطه. وقد تتضمن التراخيص المخصصة بنود إنهاء أو تحيل إلى سياسات استخدام يحدّثها المورد، وقد يصدر المورد الإصدارات اللاحقة بشروط مختلفة. احتفظ بنسخة من الترخيص الذي سرى على الأوزان التي ن
+- يعتمد ذلك على الترخيص. يشترط Apache 2.0 وMIT الاحتفاظ بالإشعارات لكنهما لا يفرضان الترخيص نفسه على إضافاتك الخاصة. وتمرر تراخيص مخصصة كثيرة شروطها إلى الأعمال المشتقة، ومنها الضبط الدقيق. اقرأ بند الأعمال المشتقة قبل الاستخدام التجاري لنموذج مضبوط دقيقاً.
+- تفرض MIT وApache 2.0 وOpenMDW شروطاً قليلة جداً، أهمها الاحتفاظ بنص الترخيص والإشعارات. كما يتناول Apache 2.0 وOpenMDW حقوق براءات الاختراع في نصيهما. ومع ذلك تحقق من وجود سياسات استخدام مقبول أو ملاحق منفصلة، واستشر محامياً قبل عمليات النشر عالية المخاطر أو الخاضعة للتنظيم.
+- أي نموذج أساس مفتوح المصدر يملك أكثر ترخيص تجاري تساهلاً؟
+- لا يحتل نموذج بعينه هذه المرتبة، لأن التساهل يأتي من الترخيص، ونماذج كثيرة تشترك في الترخيص نفسه. ابحث عن MIT أو Apache 2.0 أو OpenMDW في نقطة التحقق (checkpoint) التي تنوي استخدامها تحديداً، مثلاً عبر مرشّح التراخيص في منصة النماذج. ثم تحقق من وجود سياسة استخدام منفصلة، وإذا كنت تحتاج إلى المصدر ال
+- هل نماذج Open-Weight مجانية للاستخدام التجاري؟
+- تنزيل الأوزان مجاني عادةً، لكن المجانية لا تعني انعدام الشروط. تشترط التراخيص المتساهلة أساساً الاحتفاظ بالإشعارات. وقد تضيف التراخيص المخصصة حدوداً للمستخدمين أو الإيرادات أو بنوداً للخدمات المستضافة أو قيوداً على الاستخدام، أما التراخيص غير التجارية فتمنع الاستخدام التجاري. وتبقى تكاليف العتاد وال
+- ما الفرق بين تراخيص MIT وApache 2.0 وGPL؟
+- MIT وApache 2.0 ترخيصان متساهلان: يمكنك استخدام البرنامج في منتجات مملوكة إذا احتفظت بالإشعارات المطلوبة، ويضيف Apache 2.0 ترخيصاً صريحاً لبراءات الاختراع. أما GPL فترخيص copyleft: إذا وزعت عملاً مشتقاً وجب إتاحته بترخيص GPL مع شيفرته المصدرية. ويمد AGPL هذا الالتزام إلى النسخ المعدَّلة التي يتفاعل 
+- <strong>대부분의 Open-Weight 모델은 일곱 가지 라이선스 유형 중 하나에 속하며, 상업적 이용에 거의 조건이 없는 것은 앞의 세 가지뿐입니다.</strong> 표는 일반적인 조건을 요약한 것이며, 항상 각 모델의 라이선스 원문이 우선합니다.
+- 사용 규모 보고나 별도의 상업적 협상 없이 배포해야 한다면 허용적 라이선스(Apache 2.0, MIT)를 사용하는 모델을 선택하십시오. 모델이 맞춤형 라이선스로 제공된다면 사용 규모 임계값을 확인하십시오 — 일부 맞춤형 라이선스는 정해진 사용자 수나 매출 임계값을 초과할 때만 별도 계약을 요구하지만, 그 이하에서도 다른 조건이 적용될 수 있습니다.
+- 라이선스 이름만 보고 판단하지 마십시오. 모델 저장소의 LICENSE 파일, 모델 카드의 메타데이터, 그리고 거기서 안내하는 사용 정책을 확인하십시오. 허용적 라이선스에 별도의 사용 정책이 함께 적용될 수 있습니다. 코드 저장소와 공개된 학습 데이터의 라이선스는 가중치 라이선스와 다를 수 있습니다.
+- 월간 활성 사용자(MAU) 상한은 흔한 맞춤형 라이선스 조건입니다. 명시된 임계값을 넘으면 벤더와의 별도 상업적 계약이 필요하며, 그 이하에서도 다른 조건이 적용될 수 있습니다. 대신 연 매출 임계값을 두거나, 모델을 호스팅 서비스로 제3자에게 제공할 때 별도 계약을 요구하는 라이선스도 있습니다. 제품 문서나 소개 페이지의 출처 표기 같은 저작자 표시 요구가 있는 경우도 있습니다.
+- [Open Source Initiative: Open Source AI Definition](https://opensource.org/ai/open-source-ai-definition)
+- [Open Source Initiative: MIT 라이선스](https://opensource.org/license/mit)
+- [Apache Software Foundation: Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+- [OpenMDW: 라이선스 계약](https://openmdw.ai/license/1-1/)
+- [Hugging Face: 모델 저장소 라이선스 식별자](https://huggingface.co/docs/hub/repositories-licenses)
+- 라이선스 원문에 따라 다릅니다. Apache 2.0은 조건 준수를 전제로 저작권 및 특허 허여가 영구적이며 취소할 수 없다고 명시합니다. 맞춤형 라이선스에는 종료 조항이나 벤더가 갱신하는 사용 정책 참조가 포함될 수 있고, 벤더는 이후 버전을 다른 조건으로 공개할 수 있습니다. 배포한 가중치에 적용된 라이선스 사본을 보관하십시오.
+- 라이선스에 따라 다릅니다. Apache 2.0과 MIT는 고지 유지를 요구하지만, 직접 추가한 부분에 같은 라이선스를 강제하지는 않습니다. 많은 맞춤형 라이선스는 파인튜닝을 포함한 파생물에도 조건을 전달합니다. 파인튜닝한 모델을 상업적으로 이용하기 전에 파생물 조항을 확인하십시오.
+- MIT, Apache 2.0, OpenMDW는 조건이 매우 적으며 주로 라이선스 전문과 고지를 유지하면 됩니다. Apache 2.0과 OpenMDW는 본문에서 특허권도 다룹니다. 그래도 별도의 허용 가능 사용 정책이나 부속 조항이 있는지 확인하고, 위험이 크거나 규제 대상인 배포 전에는 변호사와 상담하십시오.
+- 상업적 이용 라이선스가 가장 허용적인 오픈소스 파운데이션 모델은 무엇입니까?
+- 어느 한 모델이 그 자리를 차지하지는 않습니다. 허용 정도는 라이선스에서 나오며 많은 모델이 같은 라이선스를 씁니다. 사용하려는 체크포인트가 MIT, Apache 2.0, OpenMDW 중 하나인지 모델 허브의 라이선스 필터 등으로 확인하십시오. 그런 다음 별도의 사용 정책이 있는지 확인하고, 엄격한 의미의 오픈소스가 필요하면 학습 코드와 학습 데이터 정보가 공개되었는지도 확인하십시오.
+- Open-Weight 모델은 상업적으로 무료로 이용할 수 있습니까?
+- 가중치 다운로드는 대체로 무료이지만, 무료라고 해서 조건이 없는 것은 아닙니다. 허용적 라이선스는 주로 고지 유지를 요구합니다. 맞춤형 라이선스는 사용자 수나 매출 임계값, 호스팅 서비스 조항, 용도 제한을 더할 수 있고, 비상업 라이선스는 상업적 이용을 허용하지 않습니다. 하드웨어와 운영 비용은 어느 경우에나 듭니다.
+- MIT, Apache 2.0, GPL 라이선스는 어떻게 다릅니까?
+- MIT와 Apache 2.0은 허용적 라이선스로, 필요한 고지를 유지하면 독점 제품에도 소프트웨어를 사용할 수 있으며 Apache 2.0에는 명시적 특허 라이선스가 더해집니다. GPL은 카피레프트로, 파생 저작물을 배포하면 소스 코드와 함께 GPL로 공개해야 합니다. AGPL은 이 의무를 사용자가 네트워크를 통해 상호작용하는 수정 버전까지 넓힙니다. 이 규칙들은 소프트웨어를 위해 작성되었기 때문에 모델 가중치에 대한 효력은 덜 분명합니다.
