@@ -1,0 +1,801 @@
+
+## 2026-12-13 (vs origin/main)
+- **Remote team members can reach a local LLM server through a VPN such as WireGuard without exposing it to the public internet. Ollama\'s local API has no authentication, so do not open its port to the internet.** This guide covers setup, VPN-free alternatives, streaming through proxies, and security
+- **Remote team members can reach a local LLM server through a VPN such as WireGuard without exposing it to the public internet. Ollama\'s local API has no authentication, so do not open its port to the internet.**
+- Remote Access Without a VPN You Maintain
+- Streaming Behind Corporate Proxies and Firewalls
+- Remote team members can reach a local LLM server through a VPN, so the model\'s API never has to be exposed to the public internet.
+- **Latency:** depends mainly on the network path between user and server. Measure it with ping before rollout.
+- **Setup effort:** WireGuard needs a key pair per device and one UDP port. OpenVPN uses certificates and can run over TCP.
+- **Cost:** WireGuard and OpenVPN community edition are free. Managed Tailscale: free Personal plan (6 users, non-commercial), Standard $8 per user per month.
+- **Code size:** the WireGuard whitepaper puts the Linux implementation under 4,000 lines, excluding cryptographic primitives.
+- **Encryption:** WireGuard uses ChaCha20-Poly1305; OpenVPN can use AES-256-GCM. The tunnel ends at the VPN server.
+- Short config file, key pair per device
+- Certificates and more options
+- Under 4,000 lines (whitepaper)
+- Certificates; password plugins
+- Corporate login (AD/SAML)
+- Via plugins or server products
+- **Install WireGuard** on a VPN server (for example a Linux VM on the same LAN as the LLM server).
+- **Generate keys:** one key pair for the server and one per device. Private keys stay on their device; only public keys are exchanged.
+- **Firewall rule:** forward the UDP port you set as ListenPort (51820 by convention) from the internet to the VPN server.
+- **Client config:** each device gets a .conf file with its private key, the server endpoint and the allowed IPs.
+- **Client software:** WireGuard app for Mac, Windows, Linux, iOS or Android.
+- **Open the LLM server to the LAN:** Ollama listens on 127.0.0.1:11434 by default. Change this with OLLAMA_HOST and limit access by firewall.
+- **Test:** connect the VPN, ping the LLM server, then send a request to its API.
+- **Latency:** the VPN adds the detour to the VPN server plus a little processing. Compare ping with and without the tunnel.
+- **Throughput:** limited by the slower of the two internet connections, including the server\'s upload. Text prompts and answers are small.
+- **Example:** 15KB of prompt and response is about 120 kbit, roughly 1ms of transfer time at 100Mbps (delay not included).
+- **Encryption:** for text traffic, encryption is rarely the bottleneck. Model generation speed usually dominates.
+- **A corporate VPN can be set to route ALL traffic (internet + LLM) through its tunnel.**
+- **Firewall:** let only the VPN server reach the LLM port. Drop other traffic to it.
+- **Admin access:** manage the VPN server with SSH keys only (password login disabled).
+- **Kill switch:** WireGuard does not block other traffic by itself when the tunnel is off. If policy requires that, add firewall rules or the app\'s block option.
+- **Can\'t connect:** is the UDP port forwarded on the router? `wg show` should list a recent handshake. Some networks block UDP.
+- **Slow inference:** check `ping 10.0.0.1` inside the VPN and test bandwidth with `iperf3`. Then time the model on the server itself.
+- **Drops after idle time:** behind NAT, add `PersistentKeepalive = 25` to the client peer. On Linux, check `journalctl -u wg-quick@wg0`.
+- Remote Access Without a VPN You Maintain
+- **Tailscale:** a managed network built on WireGuard. No port forwarding; if a direct connection fails, traffic goes through relays over HTTPS (port 443).
+- **LM Link:** LM Studio\'s feature for using models on your other devices over an end-to-end encrypted connection, built with [Tailscale](https://tailscale.com). See [LM Link](https://lmstudio.ai/docs/lmlink).
+- **Cloudflare Tunnel:** the server makes outbound-only connections, so no inbound port is opened. Traffic passes through Cloudflare; put a login in front of it.
+- **Ollama behind a tunnel:** the [Ollama FAQ](https://docs.ollama.com/faq) shows how to set the Host header, for example `--http-host-header` for cloudflared.
+- **Trade-off:** you maintain less, but depend on a provider. Check that its terms and data handling fit your organization. PromptQuorum has not tested these setups.
+- Streaming Behind Corporate Proxies and Firewalls
+- **UDP blocked:** WireGuard does not run over TCP. Use OpenVPN in TCP mode (it supports HTTP proxies) or a service with an HTTPS relay such as Tailscale.
+- **Answer arrives all at once:** nginx buffers proxied responses by default. Set `proxy_buffering off` for the LLM route.
+- **Long answers cut off:** nginx\'s `proxy_read_timeout` defaults to 60 seconds between reads. Raise it for slow models.
+- **Cloudflare error 524:** by default the server must start responding within 125 seconds. Use streaming requests for long generations.
+- **Test each hop:** run `curl -N` against the API directly, then through the proxy. Tokens should appear one by one. Add authentication before exposing a proxy.
+- location / {\n    proxy_pass http://127.0.0.1:11434;\n    proxy_set_header Host localhost:11434;\n    proxy_http_version 1.1;\n    proxy_buffering off;\n    proxy_read_timeout 600s;\n}
+- Use a VPN or another private-access method. Ollama\'s local API has no authentication, so an open port lets anyone who finds it use your server.
+- Yes: from the same LAN, or through a private-access service such as Tailscale, LM Link, or a tunnel with a login in front of it.
+- The model generates at the same speed on the server. The VPN adds some network delay, which depends on the route; measure it with ping.
+- It helps when only LLM traffic needs the VPN. The company then no longer sees or filters the rest of the user\'s traffic.
+- Remove that peer from the server configuration and issue a new key pair. The old key can then no longer connect. Check logs for earlier misuse.
+- Can I use our company login (Okta, Microsoft Entra ID)?
+- Yes, with a VPN product or access service that supports SAML or RADIUS. Plain WireGuard uses only keys, not company logins.
+- Which remote-access options for local LLMs work without a VPN I maintain?
+- Tailscale, LM Studio\'s LM Link and Cloudflare Tunnel. All three rely on a provider, so check its terms and data handling.
+- Why does LLM streaming stall behind a proxy or firewall?
+- Usually the proxy buffers the response or times out. In nginx, turn proxy_buffering off and raise proxy_read_timeout. If UDP is blocked, use TCP or HTTPS.
+- [WireGuard: overview](https://www.wireguard.com/), [whitepaper](https://www.wireguard.com/papers/wireguard.pdf) and [known limitations](https://www.wireguard.com/known-limitations/)
+- [OpenVPN 2.6 reference manual](https://openvpn.net/community-resources/reference-manual-for-openvpn-2-6/)
+- [NIST SP 800-46 Rev. 2: telework and remote access security](https://csrc.nist.gov/pubs/sp/800/46/r2/final)
+- [Ollama FAQ](https://docs.ollama.com/faq) and [API authentication](https://docs.ollama.com/api/authentication)
+- [LM Link documentation](https://lmstudio.ai/docs/lmlink)
+- [Tailscale pricing](https://tailscale.com/pricing) and [firewall ports](https://tailscale.com/docs/reference/faq/firewall-ports)
+- [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/) and [error 524](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-524/)
+- [nginx proxy module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
+- Use a VPN or another private-access method. Ollama\'s local API has no authentication, so an open port lets anyone who finds it use your server.
+- Yes: from the same LAN, or through a private-access service such as Tailscale, LM Link, or a tunnel with a login in front of it.
+- The model generates at the same speed on the server. The VPN adds some network delay, which depends on the route; measure it with ping.
+- It helps when only LLM traffic needs the VPN. The company then no longer sees or filters the rest of the user\'s traffic.
+- Remove that peer from the server configuration and issue a new key pair. The old key can then no longer connect. Check logs for earlier misuse.
+- Can I use our company login (Okta, Microsoft Entra ID)?
+- Yes, with a VPN product or access service that supports SAML or RADIUS. Plain WireGuard uses only keys, not company logins.
+- Which remote-access options for local LLMs work without a VPN I maintain?
+- Tailscale, LM Studio\'s LM Link and Cloudflare Tunnel. All three rely on a provider, so check its terms and data handling.
+- Why does LLM streaming stall behind a proxy or firewall?
+- Usually the proxy buffers the response or times out. In nginx, turn proxy_buffering off and raise proxy_read_timeout. If UDP is blocked, use TCP or HTTPS.
+- WireGuard: UDP, public-key authentication, short configuration. Default choice.
+- OpenVPN: UDP or TCP, certificate-based. Useful where UDP is blocked.
+- Tailscale, LM Link or Cloudflare Tunnel: no VPN server of your own, but you depend on a provider.
+- VPN für lokale LLM-Server: Fernzugriff und Sicherheit
+- **Externe Teammitglieder erreichen einen lokalen LLM-Server über ein VPN wie WireGuard, ohne ihn dem öffentlichen Internet auszusetzen. Die lokale API von Ollama hat keine Authentifizierung, öffnen Sie ihren Port daher nicht zum Internet.** Dieser Leitfaden behandelt Einrichtung, Alternativen ohne V
+- **Externe Teammitglieder erreichen einen lokalen LLM-Server über ein VPN wie WireGuard, ohne ihn dem öffentlichen Internet auszusetzen. Die lokale API von Ollama hat keine Authentifizierung, öffnen Sie ihren Port daher nicht zum Internet.**
+- Fernzugriff ohne selbst gewartetes VPN
+- Streaming hinter Firmen-Proxys und Firewalls
+- Externe Teammitglieder erreichen einen lokalen LLM-Server über ein VPN, sodass die API des Modells nicht im öffentlichen Internet stehen muss.
+- **VPN-Protokoll:** WireGuard (schnell, modern) empfohlen. OpenVPN als Alternative mit breiterer Kompatibilität.
+- **Aufbau:** VPN-Server im selben Netzwerk wie der LLM-Server. Externe Nutzer verbinden sich per WireGuard.
+- **Latenz:** hängt vor allem vom Netzwerkweg zwischen Nutzer und Server ab. Vor der Einführung per ping messen.
+- **Einrichtung:** WireGuard braucht ein Schlüsselpaar je Gerät und einen UDP-Port. OpenVPN nutzt Zertifikate und kann über TCP laufen.
+- **Kosten:** WireGuard und OpenVPN Community Edition sind kostenlos. Tailscale: Personal gratis (6 Nutzer, nicht kommerziell), Standard 8 $ je Nutzer und Monat.
+- **Codegröße:** Laut WireGuard-Whitepaper umfasst die Linux-Implementierung unter 4.000 Zeilen, ohne Krypto-Primitive.
+- **Verschlüsselung:** WireGuard nutzt ChaCha20-Poly1305, OpenVPN kann AES-256-GCM nutzen. Der Tunnel endet am VPN-Server.
+- **Ohne Split-Tunneling läuft der gesamte Verkehr über das Firmennetz. Mit Split-Tunneling nur der LLM-Verkehr.**
+- Kurze Konfiguration, Schlüsselpaar je Gerät
+- Zertifikate und mehr Optionen
+- Unter 4.000 Zeilen (Whitepaper)
+- Zertifikate; Passwort-Plugins
+- Über Plugins oder Serverprodukte
+- **WireGuard installieren** auf einem VPN-Server (zum Beispiel eine Linux-VM im selben LAN wie der LLM-Server).
+- **Schlüssel erzeugen:** ein Schlüsselpaar für den Server und eines je Gerät. Private Schlüssel bleiben auf dem Gerät, nur öffentliche werden ausgetauscht.
+- **Firewall-Regel:** den als ListenPort gesetzten UDP-Port (üblich 51820) aus dem Internet an den VPN-Server weiterleiten.
+- **Client-Konfiguration:** jedes Gerät erhält eine .conf-Datei mit privatem Schlüssel, Server-Endpunkt und erlaubten IPs.
+- **Client-Software:** WireGuard-App für Mac, Windows, Linux, iOS oder Android.
+- **LLM-Server im LAN freigeben:** Ollama lauscht standardmäßig auf 127.0.0.1:11434. Per OLLAMA_HOST ändern und den Zugriff per Firewall begrenzen.
+- **Test:** VPN verbinden, den LLM-Server anpingen und dann eine Anfrage an seine API senden.
+- **Latenz:** Das VPN ergänzt den Umweg über den VPN-Server und etwas Rechenaufwand. Ping mit und ohne Tunnel vergleichen.
+- **Durchsatz:** begrenzt durch die langsamere der beiden Internetverbindungen, auch den Upload des Servers. Textanfragen und Antworten sind klein.
+- **Beispiel:** 15 KB Prompt und Antwort sind etwa 120 kbit, bei 100 Mbps rund 1 ms Übertragungszeit (ohne Laufzeit).
+- **Verschlüsselung:** Bei Textverkehr ist sie selten der Engpass. Meist bestimmt die Generierungsgeschwindigkeit des Modells die Wartezeit.
+- **Standardmäßig kann ein Firmen-VPN den gesamten Verkehr (Internet und LLM) durch den Tunnel leiten.**
+- Das kann langsam sein, wenn Nutzer nebenbei im Internet surfen.
+- **Split-Tunneling** = nur der LLM-Verkehr geht durch das VPN, der Internetverkehr geht direkt.
+- Beispiel mit WireGuard: `AllowedIPs = 10.0.0.0/24` (nur das LLM-Netzwerk).
+- **Kompromiss:** schnelleres Internet, aber weniger Kontrolle (Daten können außerhalb des VPN abfließen).
+- **Empfehlung:** Split-Tunneling für mehr Komfort, ergänzt durch Endpoint-Überwachung (CrowdStrike, SentinelOne).
+- **Firewall:** Nur der VPN-Server darf den LLM-Port erreichen. Anderen Verkehr dorthin verwerfen.
+- **Schlüssel rotieren:** Client-Schlüssel alle 6 Monate neu erzeugen. Beim Ausscheiden von Nutzern sofort widerrufen.
+- **Protokollierung:** VPN-Verbindungen protokollieren (wer, wann, wie lange) und vierteljährlich prüfen.
+- **Admin-Zugang:** den VPN-Server nur per SSH-Schlüssel verwalten (Passwort-Login deaktiviert).
+- **Kill-Switch:** WireGuard blockiert bei ausgeschaltetem Tunnel nicht von selbst den übrigen Verkehr. Falls nötig, Firewall-Regeln oder die Blockier-Option der App nutzen.
+- **Keine Verbindung:** Ist der UDP-Port am Router weitergeleitet? `wg show` sollte einen aktuellen Handshake zeigen. Manche Netze blockieren UDP.
+- **Langsame Inferenz:** `ping 10.0.0.1` im VPN prüfen und Bandbreite mit `iperf3` testen. Dann das Modell direkt auf dem Server messen.
+- **Abbrüche nach Leerlauf:** hinter NAT `PersistentKeepalive = 25` beim Peer des Clients setzen. Unter Linux `journalctl -u wg-quick@wg0` prüfen.
+- **Nur ein Nutzer ohne Zugriff:** dessen öffentlichen Schlüssel in der Serverkonfiguration prüfen und gegebenenfalls ein neues Paar erzeugen.
+- Fernzugriff ohne selbst gewartetes VPN
+- **Tailscale:** verwaltetes Netzwerk auf Basis von WireGuard. Keine Portweiterleitung; ohne Direktverbindung läuft der Verkehr über Relays per HTTPS (Port 443).
+- **LM Link:** Funktion von LM Studio, um Modelle auf eigenen Geräten über eine Ende-zu-Ende-verschlüsselte Verbindung zu nutzen, mit [Tailscale](https://tailscale.com) gebaut. Siehe [LM Link](https://lmstudio.ai/docs/lmlink).
+- **Cloudflare Tunnel:** Der Server baut nur ausgehende Verbindungen auf, kein eingehender Port ist offen. Der Verkehr läuft über Cloudflare; setzen Sie ein Login davor.
+- **Ollama hinter einem Tunnel:** Die [Ollama-FAQ](https://docs.ollama.com/faq) zeigt, wie der Host-Header gesetzt wird, zum Beispiel `--http-host-header` bei cloudflared.
+- **Abwägung:** weniger Wartung, aber Abhängigkeit von einem Anbieter. Prüfen Sie Bedingungen und Datenverarbeitung. PromptQuorum hat diese Aufbauten nicht getestet.
+- Streaming hinter Firmen-Proxys und Firewalls
+- **UDP blockiert:** WireGuard läuft nicht über TCP. Nutzen Sie OpenVPN im TCP-Modus (unterstützt HTTP-Proxys) oder einen Dienst mit HTTPS-Relay wie Tailscale.
+- **Antwort kommt auf einmal:** nginx puffert weitergeleitete Antworten standardmäßig. Setzen Sie `proxy_buffering off` für die LLM-Route.
+- **Lange Antworten brechen ab:** `proxy_read_timeout` von nginx steht standardmäßig auf 60 Sekunden zwischen zwei Lesevorgängen. Für langsame Modelle erhöhen.
+- **Cloudflare-Fehler 524:** Standardmäßig muss der Server innerhalb von 125 Sekunden zu antworten beginnen. Bei langen Generierungen Streaming nutzen.
+- **Jede Station testen:** `curl -N` erst direkt gegen die API, dann über den Proxy. Token sollten einzeln erscheinen. Vor jeder Freigabe eines Proxys Authentifizierung ergänzen.
+- location / {\n    proxy_pass http://127.0.0.1:11434;\n    proxy_set_header Host localhost:11434;\n    proxy_http_version 1.1;\n    proxy_buffering off;\n    proxy_read_timeout 600s;\n}
+- Sollte ich ein VPN verwenden oder die LLM-API im Internet freigeben?
+- Nutzen Sie ein VPN oder einen anderen privaten Zugang. Die lokale API von Ollama hat keine Authentifizierung; bei offenem Port kann jeder, der ihn findet, Ihren Server nutzen.
+- Können Nutzer ohne VPN auf die LLM-API zugreifen?
+- Ja: aus demselben LAN oder über einen privaten Zugangsdienst wie Tailscale, LM Link oder einen Tunnel mit vorgeschaltetem Login.
+- Das Modell generiert auf dem Server gleich schnell. Das VPN ergänzt Netzwerklatenz, die vom Weg abhängt; messen Sie sie mit ping.
+- Es hilft, wenn nur der LLM-Verkehr das VPN braucht. Das Unternehmen sieht und filtert den übrigen Verkehr dann nicht mehr.
+- Was tun, wenn ein VPN-Schlüssel kompromittiert ist?
+- Entfernen Sie den Peer aus der Serverkonfiguration und erzeugen Sie ein neues Schlüsselpaar. Der alte Schlüssel kann sich dann nicht mehr verbinden. Prüfen Sie die Protokolle.
+- Kann ich unser Firmen-Login (Okta, Microsoft Entra ID) verwenden?
+- Ja, mit einem VPN-Produkt oder Zugangsdienst, der SAML oder RADIUS unterstützt. Reines WireGuard nutzt nur Schlüssel.
+- Welche Fernzugriffe auf lokale LLMs funktionieren ohne selbst gewartetes VPN?
+- Tailscale, LM Link von LM Studio und Cloudflare Tunnel. Alle drei setzen auf einen Anbieter; prüfen Sie Bedingungen und Datenverarbeitung.
+- Warum stockt LLM-Streaming hinter Proxy oder Firewall?
+- Meist puffert der Proxy die Antwort oder bricht per Timeout ab. In nginx proxy_buffering ausschalten und proxy_read_timeout erhöhen. Ist UDP blockiert, TCP oder HTTPS nutzen.
+- Ist ein VPN mit den DSGVO-Anforderungen vereinbar?
+- Ein VPN kann eine technische Maßnahme im Sinne von Art. 32 DSGVO sein (Verschlüsselung bei der Übertragung). Es macht eine Verarbeitung allein nicht DSGVO-konform; prüfen Sie das mit Ihrem Datenschutzbeauftragten.
+- Kann ich ein VPN nach BSI IT-Grundschutz im Mittelstand einsetzen?
+- Ja, das IT-Grundschutz-Kompendium behandelt VPNs. Ob Ihr Aufbau die Anforderungen erfüllt, hängt von Konfiguration, Segmentierung, Schlüsselverwaltung und Protokollierung ab.
+- [WireGuard: overview](https://www.wireguard.com/), [whitepaper](https://www.wireguard.com/papers/wireguard.pdf) and [known limitations](https://www.wireguard.com/known-limitations/)
+- [OpenVPN 2.6 reference manual](https://openvpn.net/community-resources/reference-manual-for-openvpn-2-6/)
+- [NIST SP 800-46 Rev. 2: telework and remote access security](https://csrc.nist.gov/pubs/sp/800/46/r2/final)
+- [Ollama FAQ](https://docs.ollama.com/faq) and [API authentication](https://docs.ollama.com/api/authentication)
+- [LM Link documentation](https://lmstudio.ai/docs/lmlink)
+- [Tailscale pricing](https://tailscale.com/pricing) and [firewall ports](https://tailscale.com/docs/reference/faq/firewall-ports)
+- [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/) and [error 524](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-524/)
+- [nginx proxy module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
+- [BSI IT-Grundschutz](https://www.bsi.bund.de/grundschutz)
+- Sollte ich ein VPN verwenden oder die LLM-API im Internet freigeben?
+- Nutzen Sie ein VPN oder einen anderen privaten Zugang. Die lokale API von Ollama hat keine Authentifizierung; bei offenem Port kann jeder, der ihn findet, Ihren Server nutzen.
+- Können Nutzer ohne VPN auf die LLM-API zugreifen?
+- Ja: aus demselben LAN oder über einen privaten Zugangsdienst wie Tailscale, LM Link oder einen Tunnel mit vorgeschaltetem Login.
+- Das Modell generiert auf dem Server gleich schnell. Das VPN ergänzt Netzwerklatenz, die vom Weg abhängt; messen Sie sie mit ping.
+- Es hilft, wenn nur der LLM-Verkehr das VPN braucht. Das Unternehmen sieht und filtert den übrigen Verkehr dann nicht mehr.
+- Was tun, wenn ein VPN-Schlüssel kompromittiert ist?
+- Entfernen Sie den Peer aus der Serverkonfiguration und erzeugen Sie ein neues Schlüsselpaar. Der alte Schlüssel kann sich dann nicht mehr verbinden. Prüfen Sie die Protokolle.
+- Kann ich unser Firmen-Login (Okta, Microsoft Entra ID) verwenden?
+- Ja, mit einem VPN-Produkt oder Zugangsdienst, der SAML oder RADIUS unterstützt. Reines WireGuard nutzt nur Schlüssel.
+- Welche Fernzugriffe auf lokale LLMs funktionieren ohne selbst gewartetes VPN?
+- Tailscale, LM Link von LM Studio und Cloudflare Tunnel. Alle drei setzen auf einen Anbieter; prüfen Sie Bedingungen und Datenverarbeitung.
+- Warum stockt LLM-Streaming hinter Proxy oder Firewall?
+- Meist puffert der Proxy die Antwort oder bricht per Timeout ab. In nginx proxy_buffering ausschalten und proxy_read_timeout erhöhen. Ist UDP blockiert, TCP oder HTTPS nutzen.
+- Ist ein VPN mit den DSGVO-Anforderungen vereinbar?
+- Ein VPN kann eine technische Maßnahme im Sinne von Art. 32 DSGVO sein (Verschlüsselung bei der Übertragung). Es macht eine Verarbeitung allein nicht DSGVO-konform; prüfen Sie das mit Ihrem Datenschutzbeauftragten.
+- Kann ich ein VPN nach BSI IT-Grundschutz im Mittelstand einsetzen?
+- Ja, das IT-Grundschutz-Kompendium behandelt VPNs. Ob Ihr Aufbau die Anforderungen erfüllt, hängt von Konfiguration, Segmentierung, Schlüsselverwaltung und Protokollierung ab.
+- WireGuard: UDP, Public-Key-Authentifizierung, kurze Konfiguration. Standardwahl.
+- OpenVPN: UDP oder TCP, zertifikatbasiert. Nützlich, wenn UDP blockiert ist.
+- Tailscale, LM Link oder Cloudflare Tunnel: kein eigener VPN-Server, aber Abhängigkeit von einem Anbieter.
+- **Les membres distants d\'une équipe peuvent joindre un serveur LLM local via un VPN tel que WireGuard sans l\'exposer à l\'Internet public. L\'API locale d\'Ollama n\'a pas d\'authentification : n\'ouvrez pas son port sur Internet.** Ce guide couvre la configuration, les alternatives sans VPN, le s
+- **Les membres distants d\'une équipe peuvent joindre un serveur LLM local via un VPN tel que WireGuard sans l\'exposer à l\'Internet public. L\'API locale d\'Ollama n\'a pas d\'authentification : n\'ouvrez pas son port sur Internet.**
+- Accès distant sans VPN à maintenir
+- Streaming derrière les proxys et pare-feu d\'entreprise
+- Les membres distants d\'une équipe joignent un serveur LLM local via un VPN, sans que l\'API du modèle soit exposée à l\'Internet public.
+- **Protocole VPN :** WireGuard (rapide, moderne) recommandé. OpenVPN en solution de repli, plus largement compatible.
+- **Architecture :** serveur VPN sur le même réseau que le serveur LLM. Les utilisateurs distants se connectent via WireGuard.
+- **Latence :** elle dépend surtout du trajet réseau entre l\'utilisateur et le serveur. Mesurez-la avec ping avant le déploiement.
+- **Configuration :** WireGuard demande une paire de clés par appareil et un port UDP. OpenVPN utilise des certificats et peut passer en TCP.
+- **Coût :** WireGuard et OpenVPN Community sont gratuits. Tailscale : offre Personal gratuite (6 utilisateurs, non commercial), Standard 8 $ par utilisateur et par mois.
+- **Taille du code :** selon le livre blanc de WireGuard, l\'implémentation Linux compte moins de 4 000 lignes, hors primitives cryptographiques.
+- **Chiffrement :** WireGuard utilise ChaCha20-Poly1305, OpenVPN peut utiliser AES-256-GCM. Le tunnel s\'arrête au serveur VPN.
+- **Sans split tunneling, tout le trafic passe par l\'entreprise. Avec, seul le trafic LLM emprunte le VPN.**
+- Fichier court, une paire de clés par appareil
+- Certificats et plus d\'options
+- Moins de 4 000 lignes (livre blanc)
+- Plus grand, plus de fonctions
+- Certificats ; modules mot de passe
+- Connexion entreprise (AD/SAML)
+- Via modules ou produits serveur
+- **Installez WireGuard** sur un serveur VPN (par exemple une VM Linux sur le même LAN que le serveur LLM).
+- **Générez les clés :** une paire pour le serveur et une par appareil. Les clés privées restent sur l\'appareil ; seules les clés publiques sont échangées.
+- **Règle pare-feu :** redirigez le port UDP défini comme ListenPort (51820 par convention) d\'Internet vers le serveur VPN.
+- **Configuration client :** chaque appareil reçoit un fichier .conf avec sa clé privée, l\'adresse du serveur et les IP autorisées.
+- **Logiciel client :** application WireGuard pour Mac, Windows, Linux, iOS ou Android.
+- **Ouvrez le serveur LLM au LAN :** Ollama écoute par défaut sur 127.0.0.1:11434. Changez-le avec OLLAMA_HOST et limitez l\'accès par pare-feu.
+- **Test :** connectez le VPN, faites un ping vers le serveur LLM, puis envoyez une requête à son API.
+- **Latence :** le VPN ajoute le détour par le serveur VPN et un peu de traitement. Comparez le ping avec et sans tunnel.
+- **Débit :** limité par la plus lente des deux connexions, y compris l\'envoi côté serveur. Les requêtes et réponses texte sont petites.
+- **Exemple :** 15 Ko de prompt et de réponse font environ 120 kbit, soit à peu près 1 ms de transfert à 100 Mbps (hors délai réseau).
+- **Chiffrement :** pour du texte, il est rarement le goulot d\'étranglement. La vitesse de génération du modèle domine généralement.
+- **Par défaut, un VPN d\'entreprise peut router tout le trafic (Internet et LLM) par le tunnel.**
+- Cela peut être lent si les utilisateurs naviguent sur Internet en même temps.
+- **Split tunneling** = seul le trafic LLM passe par le VPN, le trafic Internet sort directement.
+- Exemple WireGuard : `AllowedIPs = 10.0.0.0/24` (réseau LLM uniquement).
+- **Compromis :** Internet plus rapide, mais moins de supervision (des données peuvent sortir hors du VPN).
+- **Recommandation :** split tunneling pour le confort, avec une surveillance des postes (CrowdStrike, SentinelOne).
+- **Pare-feu :** seul le serveur VPN doit atteindre le port LLM. Rejetez le reste du trafic vers ce port.
+- **Rotation des clés :** régénérez les clés clients tous les 6 mois. Au départ d\'un utilisateur, révoquez-les immédiatement.
+- **Journalisation :** enregistrez les connexions VPN (qui, quand, durée) et auditez chaque trimestre.
+- **Accès administrateur :** gérez le serveur VPN uniquement avec des clés SSH (connexion par mot de passe désactivée).
+- **Coupe-circuit :** tunnel coupé, WireGuard ne bloque pas de lui-même le reste du trafic. Si votre politique l\'exige, ajoutez des règles pare-feu ou l\'option de blocage de l\'application.
+- **Connexion impossible :** le port UDP est-il redirigé sur le routeur ? `wg show` doit afficher un handshake récent. Certains réseaux bloquent l\'UDP.
+- **Inférence lente :** testez `ping 10.0.0.1` dans le VPN et le débit avec `iperf3`. Chronométrez ensuite le modèle sur le serveur.
+- **Coupures après inactivité :** derrière un NAT, ajoutez `PersistentKeepalive = 25` au pair côté client. Sous Linux, consultez `journalctl -u wg-quick@wg0`.
+- **Un seul utilisateur bloqué :** vérifiez sa clé publique dans la configuration du serveur et régénérez la paire si besoin.
+- Accès distant sans VPN à maintenir
+- **Tailscale :** réseau géré reposant sur WireGuard. Pas de redirection de port ; sans liaison directe, le trafic passe par des relais en HTTPS (port 443).
+- **LM Link :** fonction de LM Studio pour utiliser les modèles de vos autres appareils via une connexion chiffrée de bout en bout, conçue avec [Tailscale](https://tailscale.com). Voir [LM Link](https://lmstudio.ai/docs/lmlink).
+- **Cloudflare Tunnel :** le serveur n\'établit que des connexions sortantes, aucun port entrant n\'est ouvert. Le trafic passe par Cloudflare ; placez une authentification devant.
+- **Ollama derrière un tunnel :** la [FAQ d\'Ollama](https://docs.ollama.com/faq) montre comment définir l\'en-tête Host, par exemple `--http-host-header` avec cloudflared.
+- **Compromis :** moins de maintenance, mais une dépendance envers un fournisseur. Vérifiez ses conditions et son traitement des données. PromptQuorum n\'a pas testé ces montages.
+- Streaming derrière les proxys et pare-feu d\'entreprise
+- **UDP bloqué :** WireGuard ne fonctionne pas en TCP. Utilisez OpenVPN en mode TCP (compatible proxy HTTP) ou un service avec relais HTTPS comme Tailscale.
+- **La réponse arrive d\'un bloc :** nginx met en tampon les réponses relayées par défaut. Réglez `proxy_buffering off` sur la route LLM.
+- **Réponses longues coupées :** `proxy_read_timeout` de nginx vaut 60 secondes par défaut entre deux lectures. Augmentez-le pour les modèles lents.
+- **Erreur Cloudflare 524 :** par défaut, le serveur doit commencer à répondre en 125 secondes. Utilisez le streaming pour les longues générations.
+- **Testez chaque maillon :** `curl -N` directement sur l\'API, puis via le proxy. Les tokens doivent arriver un à un. Ajoutez une authentification avant d\'exposer un proxy.
+- location / {\n    proxy_pass http://127.0.0.1:11434;\n    proxy_set_header Host localhost:11434;\n    proxy_http_version 1.1;\n    proxy_buffering off;\n    proxy_read_timeout 600s;\n}
+- Utilisez un VPN ou un autre accès privé. L\'API locale d\'Ollama n\'a pas d\'authentification : avec un port ouvert, quiconque le trouve peut utiliser votre serveur.
+- Oui : depuis le même LAN, ou via un service d\'accès privé comme Tailscale, LM Link ou un tunnel protégé par une authentification.
+- Le modèle génère à la même vitesse sur le serveur. Le VPN ajoute un délai réseau qui dépend du trajet ; mesurez-le avec ping.
+- Il est utile quand seul le trafic LLM a besoin du VPN. L\'entreprise ne voit ni ne filtre alors plus le reste du trafic.
+- Que faire si une clé VPN est compromise ?
+- Supprimez ce pair de la configuration du serveur et créez une nouvelle paire de clés. L\'ancienne clé ne peut plus se connecter. Vérifiez les journaux.
+- Puis-je utiliser notre connexion d\'entreprise (Okta, Microsoft Entra ID) ?
+- Oui, avec un produit VPN ou un service d\'accès compatible SAML ou RADIUS. WireGuard seul n\'utilise que des clés.
+- Quels accès distants aux LLM locaux fonctionnent sans VPN à maintenir ?
+- Tailscale, LM Link de LM Studio et Cloudflare Tunnel. Tous trois reposent sur un fournisseur : vérifiez ses conditions et son traitement des données.
+- Pourquoi le streaming LLM se fige-t-il derrière un proxy ou un pare-feu ?
+- Le plus souvent, le proxy met la réponse en tampon ou expire. Dans nginx, désactivez proxy_buffering et augmentez proxy_read_timeout. Si l\'UDP est bloqué, passez en TCP ou HTTPS.
+- [WireGuard: overview](https://www.wireguard.com/), [whitepaper](https://www.wireguard.com/papers/wireguard.pdf) and [known limitations](https://www.wireguard.com/known-limitations/)
+- [OpenVPN 2.6 reference manual](https://openvpn.net/community-resources/reference-manual-for-openvpn-2-6/)
+- [NIST SP 800-46 Rev. 2: telework and remote access security](https://csrc.nist.gov/pubs/sp/800/46/r2/final)
+- [Ollama FAQ](https://docs.ollama.com/faq) and [API authentication](https://docs.ollama.com/api/authentication)
+- [LM Link documentation](https://lmstudio.ai/docs/lmlink)
+- [Tailscale pricing](https://tailscale.com/pricing) and [firewall ports](https://tailscale.com/docs/reference/faq/firewall-ports)
+- [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/) and [error 524](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-524/)
+- [nginx proxy module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
+- Utilisez un VPN ou un autre accès privé. L\'API locale d\'Ollama n\'a pas d\'authentification : avec un port ouvert, quiconque le trouve peut utiliser votre serveur.
+- Oui : depuis le même LAN, ou via un service d\'accès privé comme Tailscale, LM Link ou un tunnel protégé par une authentification.
+- Le modèle génère à la même vitesse sur le serveur. Le VPN ajoute un délai réseau qui dépend du trajet ; mesurez-le avec ping.
+- Il est utile quand seul le trafic LLM a besoin du VPN. L\'entreprise ne voit ni ne filtre alors plus le reste du trafic.
+- Que faire si une clé VPN est compromise ?
+- Supprimez ce pair de la configuration du serveur et créez une nouvelle paire de clés. L\'ancienne clé ne peut plus se connecter. Vérifiez les journaux.
+- Puis-je utiliser notre connexion d\'entreprise (Okta, Microsoft Entra ID) ?
+- Oui, avec un produit VPN ou un service d\'accès compatible SAML ou RADIUS. WireGuard seul n\'utilise que des clés.
+- Quels accès distants aux LLM locaux fonctionnent sans VPN à maintenir ?
+- Tailscale, LM Link de LM Studio et Cloudflare Tunnel. Tous trois reposent sur un fournisseur : vérifiez ses conditions et son traitement des données.
+- Pourquoi le streaming LLM se fige-t-il derrière un proxy ou un pare-feu ?
+- Le plus souvent, le proxy met la réponse en tampon ou expire. Dans nginx, désactivez proxy_buffering et augmentez proxy_read_timeout. Si l\'UDP est bloqué, passez en TCP ou HTTPS.
+- WireGuard : UDP, authentification par clé publique, configuration courte. Choix par défaut.
+- OpenVPN : UDP ou TCP, à base de certificats. Utile si l\'UDP est bloqué.
+- Tailscale, LM Link ou Cloudflare Tunnel : pas de serveur VPN à gérer, mais dépendance envers un fournisseur.
+- **リモートのチームメンバーは、WireGuardなどのVPN経由でローカルLLMサーバーにアクセスでき、サーバーを公開インターネットに晒す必要がありません。OllamaのローカルAPIには認証がないため、そのポートをインターネットに開放しないでください。** このガイドでは、設定、VPNを使わない代替手段、プロキシ越しのストリーミング、セキュリティを解説します。
+- **リモートのチームメンバーは、WireGuardなどのVPN経由でローカルLLMサーバーにアクセスでき、サーバーを公開インターネットに晒す必要がありません。OllamaのローカルAPIには認証がないため、そのポートをインターネットに開放しないでください。**
+- 自前のVPNを使わないローカルLLMのリモートアクセス
+- 企業プロキシやファイアウォール越しのストリーミング
+- リモートのチームメンバーはVPN経由でローカルLLMサーバーにアクセスできるため、モデルのAPIを公開インターネットに晒す必要がありません。
+- **VPNプロトコル：** WireGuard（高速・モダン）を推奨。互換性を重視する場合はOpenVPN。
+- **構成：** VPNサーバーをLLMサーバーと同じネットワークに置き、リモートユーザーはWireGuardで接続します。
+- **レイテンシ：** 主にユーザーとサーバー間の通信経路で決まります。導入前にpingで測定してください。
+- **設定：** WireGuardは端末ごとの鍵ペアとUDPポート1つが必要です。OpenVPNは証明書を使い、TCPでも動作します。
+- **コスト：** WireGuardとOpenVPN Communityは無料。TailscaleはPersonalが無料（6ユーザー、非商用）、Standardは1ユーザー月8ドルです。
+- **コード量：** WireGuardのホワイトペーパーによると、Linux実装は暗号プリミティブを除き4,000行未満です。
+- **暗号化：** WireGuardはChaCha20-Poly1305、OpenVPNはAES-256-GCMを使えます。トンネルはVPNサーバーで終端します。
+- **分割トンネリングなしは全通信が会社経由。ありの場合はLLM向けの通信だけがVPNを通ります。**
+- **WireGuardをインストール：** VPNサーバー（例：LLMサーバーと同じLAN上のLinux VM）に導入します。
+- **鍵を生成：** サーバー用と端末ごとの鍵ペアを作ります。秘密鍵は端末に保管し、公開鍵だけを交換します。
+- **ファイアウォール：** ListenPortに設定したUDPポート（慣例は51820）をインターネットからVPNサーバーへ転送します。
+- **クライアント設定：** 端末ごとに、秘密鍵、サーバーの接続先、許可IPを含む.confファイルを用意します。
+- **クライアントソフト：** Mac、Windows、Linux、iOS、Android向けのWireGuardアプリ。
+- **LLMサーバーをLANに公開：** Ollamaは標準で127.0.0.1:11434のみで待ち受けます。OLLAMA_HOSTで変更し、ファイアウォールで接続元を制限します。
+- **テスト：** VPNに接続し、LLMサーバーにpingしてから、APIにリクエストを送ります。
+- **レイテンシ：** VPNサーバーを経由する分と処理分が加わります。トンネルの有無でpingを比較してください。
+- **帯域：** サーバー側のアップロードを含め、遅い方の回線で決まります。テキストの送受信量は小さめです。
+- **例：** プロンプトと応答の合計15KBは約120kbitで、100Mbpsなら転送時間は約1ms（遅延は除く）。
+- **暗号化：** テキスト通信では暗号化がボトルネックになることはまれで、通常はモデルの生成速度が支配的です。
+- **企業VPNは、すべての通信（インターネットとLLM）をトンネル経由にする設定にできます。**
+- ユーザーが同時にWebを閲覧する場合は遅くなることがあります。
+- **分割トンネリング** = LLM向けの通信だけがVPNを通り、インターネット通信は直接出ます。
+- WireGuardの例：`AllowedIPs = 10.0.0.0/24`（LLMネットワークのみ）。
+- **トレードオフ：** 通信は速くなりますが監視は弱まります（VPN外でデータが持ち出される可能性）。
+- **推奨：** 使いやすさのため分割トンネリングを使い、端末監視（CrowdStrike、SentinelOne）で補います。
+- **ファイアウォール：** LLMのポートに到達できるのはVPNサーバーだけにし、他の通信は破棄します。
+- **鍵のローテーション：** クライアント鍵は6か月ごとに再生成し、利用者が離れたら直ちに失効させます。
+- **ログ：** VPN接続（誰が、いつ、どのくらい）を記録し、四半期ごとに確認します。
+- **管理アクセス：** VPNサーバーの管理はSSH鍵のみ（パスワードログイン無効）。
+- **キルスイッチ：** トンネルが切れていても、WireGuard単体では他の通信を遮断しません。必要ならファイアウォール規則やアプリの遮断オプションを使います。
+- **接続できない：** ルーターでUDPポートが転送されていますか。`wg show`に最近のハンドシェイクが出るか確認します。UDPを遮断するネットワークもあります。
+- **推論が遅い：** VPN内で`ping 10.0.0.1`と`iperf3`を試し、次にサーバー上でモデルの速度を測ります。
+- **無通信後に切れる：** NAT内ではクライアントのpeerに`PersistentKeepalive = 25`を追加します。Linuxでは`journalctl -u wg-quick@wg0`を確認します。
+- **1人だけ接続できない：** サーバー設定の公開鍵を確認し、必要なら鍵ペアを作り直します。
+- 自前のVPNを使わないローカルLLMのリモートアクセス
+- **Tailscale：** WireGuardを基盤にした管理型ネットワーク。ポート開放は不要で、直接接続できない場合はHTTPS（443番）のリレー経由になります。
+- **LM Link：** 手持ちの別の端末のモデルをエンドツーエンド暗号化で使うLM Studioの機能で、[Tailscale](https://tailscale.com)と共同で実現されています。[LM Link](https://lmstudio.ai/docs/lmlink)を参照。
+- **Cloudflare Tunnel：** サーバーからの外向き接続のみで、受信ポートは開きません。通信はCloudflareを経由するため、前段に認証を置いてください。
+- **トンネル越しのOllama：** [OllamaのFAQ](https://docs.ollama.com/faq)にHostヘッダーの指定方法があります（cloudflaredでは`--http-host-header`）。
+- **注意点：** 保守は減りますが事業者に依存します。規約とデータの扱いを確認してください。PromptQuorumはこれらの構成をテストしていません。
+- 企業プロキシやファイアウォール越しのストリーミング
+- **UDPが遮断される：** WireGuardはTCPで動きません。TCPモードのOpenVPN（HTTPプロキシ対応）か、TailscaleのようなHTTPSリレーのあるサービスを使います。
+- **応答がまとめて届く：** nginxは標準で応答をバッファします。LLM向けの経路で`proxy_buffering off`を設定します。
+- **長い応答が途切れる：** nginxの`proxy_read_timeout`は標準で読み取り間隔60秒です。遅いモデルでは長くします。
+- **Cloudflareのエラー524：** 標準ではサーバーが125秒以内に応答を始める必要があります。長い生成はストリーミングにします。
+- **区間ごとに確認：** `curl -N`でまずAPIに直接、次にプロキシ経由で試します。トークンが順に表示されるはずです。プロキシを公開する前に認証を追加します。
+- location / {\n    proxy_pass http://127.0.0.1:11434;\n    proxy_set_header Host localhost:11434;\n    proxy_http_version 1.1;\n    proxy_buffering off;\n    proxy_read_timeout 600s;\n}
+- VPNを使うべきですか、LLM APIをインターネットに公開すべきですか？
+- VPNなどの非公開の接続手段を使ってください。OllamaのローカルAPIには認証がないため、ポートを開放すると見つけた人が誰でもサーバーを使えます。
+- ローカルLLMにリモートアクセスするには、VPNが必須ですか？
+- 必須ではありません。同じLAN内、またはTailscale、LM Link、認証を前段に置いたトンネルなどでも接続できます。
+- サーバー上の生成速度は変わりません。経路に応じたネットワーク遅延が加わるので、pingで測定してください。
+- LLM向けの通信だけがVPNを必要とする場合に有効です。その分、会社は他の通信を確認・フィルタできなくなります。
+- サーバー設定から該当のpeerを削除し、新しい鍵ペアを発行します。古い鍵では接続できなくなります。ログも確認してください。
+- 社内ログイン（Okta、Microsoft Entra ID）は使えますか？
+- SAMLやRADIUSに対応したVPN製品やアクセスサービスなら使えます。素のWireGuardは鍵のみで認証します。
+- 自分で保守するVPNなしでローカルLLMにリモートアクセスする方法は？
+- Tailscale、LM StudioのLM Link、Cloudflare Tunnelがあります。いずれも事業者に依存するため、規約とデータの扱いを確認してください。
+- プロキシやファイアウォール越しだとLLMのストリーミングが止まるのはなぜですか？
+- 多くはプロキシのバッファやタイムアウトが原因です。nginxではproxy_bufferingを無効にし、proxy_read_timeoutを延ばします。UDPが遮断される場合はTCPかHTTPSを使います。
+- [WireGuard: overview](https://www.wireguard.com/), [whitepaper](https://www.wireguard.com/papers/wireguard.pdf) and [known limitations](https://www.wireguard.com/known-limitations/)
+- [OpenVPN 2.6 reference manual](https://openvpn.net/community-resources/reference-manual-for-openvpn-2-6/)
+- [NIST SP 800-46 Rev. 2: telework and remote access security](https://csrc.nist.gov/pubs/sp/800/46/r2/final)
+- [Ollama FAQ](https://docs.ollama.com/faq) and [API authentication](https://docs.ollama.com/api/authentication)
+- [LM Link documentation](https://lmstudio.ai/docs/lmlink)
+- [Tailscale pricing](https://tailscale.com/pricing) and [firewall ports](https://tailscale.com/docs/reference/faq/firewall-ports)
+- [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/) and [error 524](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-524/)
+- [nginx proxy module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
+- VPNを使うべきですか、LLM APIをインターネットに公開すべきですか？
+- VPNなどの非公開の接続手段を使ってください。OllamaのローカルAPIには認証がないため、ポートを開放すると見つけた人が誰でもサーバーを使えます。
+- ローカルLLMにリモートアクセスするには、VPNが必須ですか？
+- 必須ではありません。同じLAN内、またはTailscale、LM Link、認証を前段に置いたトンネルなどでも接続できます。
+- サーバー上の生成速度は変わりません。経路に応じたネットワーク遅延が加わるので、pingで測定してください。
+- LLM向けの通信だけがVPNを必要とする場合に有効です。その分、会社は他の通信を確認・フィルタできなくなります。
+- サーバー設定から該当のpeerを削除し、新しい鍵ペアを発行します。古い鍵では接続できなくなります。ログも確認してください。
+- 社内ログイン（Okta、Microsoft Entra ID）は使えますか？
+- SAMLやRADIUSに対応したVPN製品やアクセスサービスなら使えます。素のWireGuardは鍵のみで認証します。
+- 自分で保守するVPNなしでローカルLLMにリモートアクセスする方法は？
+- Tailscale、LM StudioのLM Link、Cloudflare Tunnelがあります。いずれも事業者に依存するため、規約とデータの扱いを確認してください。
+- プロキシやファイアウォール越しだとLLMのストリーミングが止まるのはなぜですか？
+- 多くはプロキシのバッファやタイムアウトが原因です。nginxではproxy_bufferingを無効にし、proxy_read_timeoutを延ばします。UDPが遮断される場合はTCPかHTTPSを使います。
+- WireGuard：UDP、公開鍵認証、短い設定。基本の選択。
+- OpenVPN：UDPまたはTCP、証明書ベース。UDPが遮断される環境で有用。
+- Tailscale、LM Link、Cloudflare Tunnel：自前のVPNサーバーは不要だが事業者に依存。
+- **远程团队成员可以通过 WireGuard 等 VPN 访问本地 LLM 服务器，无需将其暴露到公网。Ollama 的本地 API 没有身份验证，因此不要把它的端口开放到互联网。** 本指南涵盖设置、免 VPN 的替代方案、经代理的流式输出以及安全。
+- **远程团队成员可以通过 WireGuard 等 VPN 访问本地 LLM 服务器，无需将其暴露到公网。Ollama 的本地 API 没有身份验证，因此不要把它的端口开放到互联网。**
+- 远程团队成员通过 VPN 访问本地 LLM 服务器，模型的 API 无需暴露在公网上。
+- **VPN 协议：** 推荐 WireGuard（快速、现代）。OpenVPN 兼容性更广，作为备选。
+- **架构：** VPN 服务器与 LLM 服务器位于同一网络，远程用户通过 WireGuard 接入。
+- **延迟：** 主要取决于用户与服务器之间的网络路径。上线前请用 ping 实测。
+- **设置：** WireGuard 需要每台设备一对密钥和一个 UDP 端口。OpenVPN 使用证书，并可走 TCP。
+- **成本：** WireGuard 和 OpenVPN 社区版免费。Tailscale：Personal 版免费（6 名用户，非商业用途），Standard 版每用户每月 8 美元。
+- **代码量：** WireGuard 白皮书称其 Linux 实现不足 4,000 行（不含密码学原语）。
+- **加密：** WireGuard 使用 ChaCha20-Poly1305，OpenVPN 可用 AES-256-GCM。隧道在 VPN 服务器处终止。
+- **不分流时所有流量都经公司网络；分流时只有 LLM 流量走 VPN。**
+- **安装 WireGuard**：装在 VPN 服务器上（例如与 LLM 服务器同一局域网的 Linux 虚拟机）。
+- **生成密钥**：服务器一对，每台设备一对。私钥留在本机，只交换公钥。
+- **防火墙规则**：把设为 ListenPort 的 UDP 端口（惯例为 51820）从互联网转发到 VPN 服务器。
+- **客户端配置**：每台设备一个 .conf 文件，包含私钥、服务器端点和允许的 IP。
+- **客户端软件**：适用于 Mac、Windows、Linux、iOS、Android 的 WireGuard 应用。
+- **让局域网访问 LLM 服务器**：Ollama 默认只监听 127.0.0.1:11434。用 OLLAMA_HOST 修改，并用防火墙限制访问。
+- **测试**：连接 VPN，ping LLM 服务器，再向其 API 发送请求。
+- **延迟：** VPN 增加经由 VPN 服务器的路径和少量处理。请对比开启与关闭隧道时的 ping。
+- **吞吐量：** 受两端较慢的网络限制，包括服务器的上行带宽。文本请求与回答体积很小。
+- **示例：** 提示词加回答共 15KB，约 120 kbit，在 100Mbps 下传输约 1 毫秒（不含网络时延）。
+- **加密：** 文本流量下加密很少成为瓶颈，通常模型生成速度占主导。
+- **企业 VPN 可以设置为让所有流量（互联网 + LLM）都走隧道。**
+- **分割隧道** = 只有 LLM 流量走 VPN，互联网流量直接访问。
+- WireGuard 示例：`AllowedIPs = 10.0.0.0/24`（仅 LLM 网络）。
+- **权衡：** 上网更快，但监管减弱（数据可能在 VPN 之外外泄）。
+- **建议：** 为体验启用分割隧道，并配合终端监控（CrowdStrike、SentinelOne）。
+- **防火墙：** 只允许 VPN 服务器访问 LLM 端口，丢弃其他访问该端口的流量。
+- **密钥轮换：** 客户端密钥每 6 个月更换一次；用户离职时立即撤销。
+- **日志：** 记录 VPN 连接（谁、何时、多久），每季度审查。
+- **管理访问：** 仅用 SSH 密钥管理 VPN 服务器（禁用密码登录）。
+- **断网开关：** 隧道关闭时，WireGuard 本身不会拦截其他流量。如有要求，请添加防火墙规则或启用应用的阻止选项。
+- **无法连接：** 路由器是否转发了 UDP 端口？`wg show` 应显示近期握手。有些网络会封锁 UDP。
+- **推理缓慢：** 在 VPN 内执行 `ping 10.0.0.1`，用 `iperf3` 测带宽，再在服务器上直接测模型速度。
+- **空闲后断开：** 位于 NAT 之后时，在客户端的 peer 中加入 `PersistentKeepalive = 25`。Linux 上查看 `journalctl -u wg-quick@wg0`。
+- **仅某个用户无法访问：** 核对服务器配置中他的公钥，必要时重新生成密钥对。
+- **Tailscale：** 基于 WireGuard 的托管网络。无需端口转发；无法直连时经 HTTPS（443 端口）中继。
+- **LM Link：** LM Studio 的功能，通过端到端加密连接使用你其他设备上的模型，与 [Tailscale](https://tailscale.com) 合作实现。参见 [LM Link](https://lmstudio.ai/docs/lmlink)。
+- **Cloudflare Tunnel：** 服务器只发起出站连接，不开放入站端口。流量经过 Cloudflare，请在前面加登录验证。
+- **隧道后的 Ollama：** [Ollama 常见问题](https://docs.ollama.com/faq)说明了如何设置 Host 头，例如 cloudflared 的 `--http-host-header`。
+- **权衡：** 维护更少，但依赖服务商。请核查其条款与数据处理方式。PromptQuorum 未测试过这些方案。
+- **UDP 被封锁：** WireGuard 不支持 TCP。可用 TCP 模式的 OpenVPN（支持 HTTP 代理），或 Tailscale 这类带 HTTPS 中继的服务。
+- **回答一次性出现：** nginx 默认缓冲代理响应。请在 LLM 路由上设置 `proxy_buffering off`。
+- **长回答被中断：** nginx 的 `proxy_read_timeout` 默认两次读取间隔为 60 秒。慢模型请调大。
+- **Cloudflare 错误 524：** 默认要求服务器在 125 秒内开始响应。长时间生成请使用流式请求。
+- **逐跳测试：** 先用 `curl -N` 直连 API，再经代理测试，应看到逐个输出的 token。对外开放代理前先加身份验证。
+- location / {\n    proxy_pass http://127.0.0.1:11434;\n    proxy_set_header Host localhost:11434;\n    proxy_http_version 1.1;\n    proxy_buffering off;\n    proxy_read_timeout 600s;\n}
+- 应该用 VPN，还是把 LLM API 开放到互联网？
+- 使用 VPN 或其他私有访问方式。Ollama 的本地 API 没有身份验证，端口一旦开放，任何发现它的人都能使用你的服务器。
+- 可以：同一局域网内，或通过 Tailscale、LM Link、带登录验证的隧道等私有访问服务。
+- 服务器上的生成速度不变。VPN 会增加取决于路径的网络延迟，请用 ping 实测。
+- 当只有 LLM 流量需要 VPN 时很有用，但公司将无法查看或过滤其余流量。
+- 从服务器配置中删除该 peer 并签发新密钥对，旧密钥即无法连接。请检查日志。
+- 可以使用公司登录（Okta、Microsoft Entra ID）吗？
+- 可以，需选用支持 SAML 或 RADIUS 的 VPN 产品或访问服务。原生 WireGuard 只用密钥。
+- 哪些本地 LLM 远程访问方式无需自己维护 VPN？
+- Tailscale、LM Studio 的 LM Link 和 Cloudflare Tunnel。三者都依赖服务商，请核查条款与数据处理方式。
+- 为什么经过代理或防火墙后 LLM 流式输出会卡住？
+- 多半是代理缓冲响应或超时。在 nginx 中关闭 proxy_buffering 并调大 proxy_read_timeout。若 UDP 被封锁，改用 TCP 或 HTTPS。
+- [WireGuard: overview](https://www.wireguard.com/), [whitepaper](https://www.wireguard.com/papers/wireguard.pdf) and [known limitations](https://www.wireguard.com/known-limitations/)
+- [OpenVPN 2.6 reference manual](https://openvpn.net/community-resources/reference-manual-for-openvpn-2-6/)
+- [NIST SP 800-46 Rev. 2: telework and remote access security](https://csrc.nist.gov/pubs/sp/800/46/r2/final)
+- [Ollama FAQ](https://docs.ollama.com/faq) and [API authentication](https://docs.ollama.com/api/authentication)
+- [LM Link documentation](https://lmstudio.ai/docs/lmlink)
+- [Tailscale pricing](https://tailscale.com/pricing) and [firewall ports](https://tailscale.com/docs/reference/faq/firewall-ports)
+- [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/) and [error 524](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-524/)
+- [nginx proxy module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
+- 应该用 VPN，还是把 LLM API 开放到互联网？
+- 使用 VPN 或其他私有访问方式。Ollama 的本地 API 没有身份验证，端口一旦开放，任何发现它的人都能使用你的服务器。
+- 可以：同一局域网内，或通过 Tailscale、LM Link、带登录验证的隧道等私有访问服务。
+- 服务器上的生成速度不变。VPN 会增加取决于路径的网络延迟，请用 ping 实测。
+- 当只有 LLM 流量需要 VPN 时很有用，但公司将无法查看或过滤其余流量。
+- 从服务器配置中删除该 peer 并签发新密钥对，旧密钥即无法连接。请检查日志。
+- 可以使用公司登录（Okta、Microsoft Entra ID）吗？
+- 可以，需选用支持 SAML 或 RADIUS 的 VPN 产品或访问服务。原生 WireGuard 只用密钥。
+- 哪些本地 LLM 远程访问方式无需自己维护 VPN？
+- Tailscale、LM Studio 的 LM Link 和 Cloudflare Tunnel。三者都依赖服务商，请核查条款与数据处理方式。
+- 为什么经过代理或防火墙后 LLM 流式输出会卡住？
+- 多半是代理缓冲响应或超时。在 nginx 中关闭 proxy_buffering 并调大 proxy_read_timeout。若 UDP 被封锁，改用 TCP 或 HTTPS。
+- WireGuard：UDP、公钥认证、配置简短。默认选择。
+- OpenVPN：UDP 或 TCP、基于证书。适合 UDP 被封锁的环境。
+- Tailscale、LM Link 或 Cloudflare Tunnel：无需自建 VPN 服务器，但依赖服务商。
+- **Los miembros remotos del equipo pueden llegar a un servidor LLM local mediante una VPN como WireGuard sin exponerlo a la internet pública. La API local de Ollama no tiene autenticación, así que no abras su puerto a internet.** Esta guía cubre la configuración, alternativas sin VPN, streaming a tra
+- **Los miembros remotos del equipo pueden llegar a un servidor LLM local mediante una VPN como WireGuard sin exponerlo a la internet pública. La API local de Ollama no tiene autenticación, así que no abras su puerto a internet.**
+- Acceso remoto sin una VPN que mantener
+- Streaming detrás de proxies y firewalls corporativos
+- Los miembros remotos del equipo llegan a un servidor LLM local mediante una VPN, sin que la API del modelo quede expuesta a la internet pública.
+- **Latencia:** depende sobre todo del recorrido de red entre el usuario y el servidor. Mídela con ping antes del despliegue.
+- **Puesta en marcha:** WireGuard necesita un par de claves por dispositivo y un puerto UDP. OpenVPN usa certificados y puede ir por TCP.
+- **Costo:** WireGuard y OpenVPN Community son gratis. Tailscale: plan Personal gratis (6 usuarios, no comercial), Standard 8 US$ por usuario al mes.
+- **Tamaño del código:** según el documento técnico de WireGuard, la versión para Linux tiene menos de 4,000 líneas, sin las primitivas criptográficas.
+- **Cifrado:** WireGuard usa ChaCha20-Poly1305; OpenVPN puede usar AES-256-GCM. El túnel termina en el servidor VPN.
+- Archivo corto, un par de claves por equipo
+- Certificados y más opciones
+- Menos de 4,000 líneas (documento técnico)
+- Certificados; plugins de contraseña
+- Login corporativo (AD/SAML)
+- Con plugins o productos de servidor
+- **Instala WireGuard** en un servidor VPN (por ejemplo, una VM Linux en la misma LAN que el servidor LLM).
+- **Genera las claves:** un par para el servidor y otro por dispositivo. Las claves privadas no salen del equipo; solo se intercambian las públicas.
+- **Regla de firewall:** redirige desde internet al servidor VPN el puerto UDP definido como ListenPort (51820 por convención).
+- **Configuración del cliente:** cada dispositivo recibe un archivo .conf con su clave privada, el endpoint del servidor y las IPs permitidas.
+- **Software cliente:** aplicación WireGuard para Mac, Windows, Linux, iOS o Android.
+- **Abre el servidor LLM a la LAN:** Ollama escucha en 127.0.0.1:11434 por defecto. Cámbialo con OLLAMA_HOST y limita el acceso con el firewall.
+- **Prueba:** conecta la VPN, haz ping al servidor LLM y envía una petición a su API.
+- **Latencia:** la VPN añade el desvío por el servidor VPN y algo de procesamiento. Compara el ping con y sin túnel.
+- **Ancho de banda:** lo limita la más lenta de las dos conexiones, incluida la subida del servidor. Los textos enviados y recibidos son pequeños.
+- **Ejemplo:** 15 KB de prompt y respuesta son unos 120 kbit, cerca de 1 ms de transferencia a 100 Mbps (sin contar la latencia).
+- **Cifrado:** con texto rara vez es el cuello de botella. Suele pesar más la velocidad de generación del modelo.
+- **Una VPN corporativa puede configurarse para enrutar TODO el tráfico (internet + LLM) por su túnel.**
+- **Firewall:** solo el servidor VPN debe alcanzar el puerto del LLM. Descarta el resto del tráfico hacia él.
+- **Acceso de administración:** gestiona el servidor VPN solo con claves SSH (inicio con contraseña desactivado).
+- **Kill switch:** con el túnel apagado, WireGuard no bloquea por sí solo el resto del tráfico. Si tu política lo exige, añade reglas de firewall o la opción de bloqueo de la app.
+- **No conecta:** ¿está redirigido el puerto UDP en el router? `wg show` debe mostrar un handshake reciente. Algunas redes bloquean UDP.
+- **Inferencia lenta:** prueba `ping 10.0.0.1` dentro de la VPN y el ancho de banda con `iperf3`. Luego mide el modelo en el propio servidor.
+- **Cortes tras inactividad:** detrás de NAT, añade `PersistentKeepalive = 25` al par del cliente. En Linux, revisa `journalctl -u wg-quick@wg0`.
+- Acceso remoto sin una VPN que mantener
+- **Tailscale:** red gestionada basada en WireGuard. Sin abrir puertos; si no hay conexión directa, el tráfico va por relés sobre HTTPS (puerto 443).
+- **LM Link:** función de LM Studio para usar modelos de tus otros dispositivos con una conexión cifrada de extremo a extremo, creada con [Tailscale](https://tailscale.com). Ver [LM Link](https://lmstudio.ai/docs/lmlink).
+- **Cloudflare Tunnel:** el servidor solo abre conexiones salientes, sin puertos entrantes. El tráfico pasa por Cloudflare; pon un inicio de sesión delante.
+- **Ollama tras un túnel:** las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq) muestran cómo fijar la cabecera Host, por ejemplo `--http-host-header` en cloudflared.
+- **Contrapartida:** menos mantenimiento, pero dependes de un proveedor. Revisa sus condiciones y el tratamiento de datos. PromptQuorum no ha probado estos montajes.
+- Streaming detrás de proxies y firewalls corporativos
+- **UDP bloqueado:** WireGuard no funciona sobre TCP. Usa OpenVPN en modo TCP (admite proxies HTTP) o un servicio con relé HTTPS como Tailscale.
+- **La respuesta llega de golpe:** nginx almacena en búfer las respuestas por defecto. Pon `proxy_buffering off` en la ruta del LLM.
+- **Respuestas largas cortadas:** `proxy_read_timeout` de nginx es de 60 segundos por defecto entre lecturas. Súbelo para modelos lentos.
+- **Error 524 de Cloudflare:** por defecto el servidor debe empezar a responder en 125 segundos. Usa streaming en generaciones largas.
+- **Prueba cada salto:** `curl -N` directo contra la API y luego a través del proxy. Los tokens deben aparecer uno a uno. Añade autenticación antes de exponer un proxy.
+- location / {\n    proxy_pass http://127.0.0.1:11434;\n    proxy_set_header Host localhost:11434;\n    proxy_http_version 1.1;\n    proxy_buffering off;\n    proxy_read_timeout 600s;\n}
+- ¿Debo usar una VPN o exponer la API del LLM a internet?
+- Usa una VPN u otro acceso privado. La API local de Ollama no tiene autenticación: con el puerto abierto, cualquiera que lo encuentre puede usar tu servidor.
+- ¿Pueden los usuarios acceder a la API del LLM sin VPN?
+- Sí: desde la misma LAN o con un servicio de acceso privado como Tailscale, LM Link o un túnel con inicio de sesión delante.
+- El modelo genera a la misma velocidad en el servidor. La VPN añade latencia de red según el recorrido; mídela con ping.
+- Ayuda cuando solo el tráfico del LLM necesita la VPN. La empresa deja entonces de ver y filtrar el resto del tráfico.
+- ¿Qué hago si una clave VPN se ve comprometida?
+- Elimina ese par de la configuración del servidor y emite un nuevo par de claves. La clave antigua ya no podrá conectarse. Revisa los registros.
+- ¿Puedo usar el login de la empresa (Okta, Microsoft Entra ID)?
+- Sí, con un producto VPN o servicio de acceso compatible con SAML o RADIUS. WireGuard por sí solo usa únicamente claves.
+- ¿Qué accesos remotos a LLM locales funcionan sin una VPN que mantener?
+- Tailscale, LM Link de LM Studio y Cloudflare Tunnel. Los tres dependen de un proveedor: revisa sus condiciones y el tratamiento de datos.
+- ¿Por qué se detiene el streaming del LLM detrás de un proxy o firewall?
+- Normalmente el proxy almacena la respuesta o agota el tiempo. En nginx, desactiva proxy_buffering y sube proxy_read_timeout. Si UDP está bloqueado, usa TCP o HTTPS.
+- [WireGuard: overview](https://www.wireguard.com/), [whitepaper](https://www.wireguard.com/papers/wireguard.pdf) and [known limitations](https://www.wireguard.com/known-limitations/)
+- [OpenVPN 2.6 reference manual](https://openvpn.net/community-resources/reference-manual-for-openvpn-2-6/)
+- [NIST SP 800-46 Rev. 2: telework and remote access security](https://csrc.nist.gov/pubs/sp/800/46/r2/final)
+- [Ollama FAQ](https://docs.ollama.com/faq) and [API authentication](https://docs.ollama.com/api/authentication)
+- [LM Link documentation](https://lmstudio.ai/docs/lmlink)
+- [Tailscale pricing](https://tailscale.com/pricing) and [firewall ports](https://tailscale.com/docs/reference/faq/firewall-ports)
+- [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/) and [error 524](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-524/)
+- [nginx proxy module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
+- ¿Debo usar una VPN o exponer la API del LLM a internet?
+- Usa una VPN u otro acceso privado. La API local de Ollama no tiene autenticación: con el puerto abierto, cualquiera que lo encuentre puede usar tu servidor.
+- ¿Pueden los usuarios acceder a la API del LLM sin VPN?
+- Sí: desde la misma LAN o con un servicio de acceso privado como Tailscale, LM Link o un túnel con inicio de sesión delante.
+- El modelo genera a la misma velocidad en el servidor. La VPN añade latencia de red según el recorrido; mídela con ping.
+- Ayuda cuando solo el tráfico del LLM necesita la VPN. La empresa deja entonces de ver y filtrar el resto del tráfico.
+- ¿Qué hago si una clave VPN se ve comprometida?
+- Elimina ese par de la configuración del servidor y emite un nuevo par de claves. La clave antigua ya no podrá conectarse. Revisa los registros.
+- ¿Puedo usar el login de la empresa (Okta, Microsoft Entra ID)?
+- Sí, con un producto VPN o servicio de acceso compatible con SAML o RADIUS. WireGuard por sí solo usa únicamente claves.
+- ¿Qué accesos remotos a LLM locales funcionan sin una VPN que mantener?
+- Tailscale, LM Link de LM Studio y Cloudflare Tunnel. Los tres dependen de un proveedor: revisa sus condiciones y el tratamiento de datos.
+- ¿Por qué se detiene el streaming del LLM detrás de un proxy o firewall?
+- Normalmente el proxy almacena la respuesta o agota el tiempo. En nginx, desactiva proxy_buffering y sube proxy_read_timeout. Si UDP está bloqueado, usa TCP o HTTPS.
+- WireGuard: UDP, autenticación por clave pública, configuración corta. Opción por defecto.
+- OpenVPN: UDP o TCP, basado en certificados. Útil si UDP está bloqueado.
+- Tailscale, LM Link o Cloudflare Tunnel: sin servidor VPN propio, pero dependes de un proveedor.
+- **يمكن لأعضاء الفريق العاملين عن بُعد الوصول إلى خادم LLM محلي عبر VPN مثل WireGuard دون تعريضه للإنترنت العام. واجهة API المحلية في Ollama لا تتضمن مصادقة، فلا تفتح منفذها على الإنترنت.** يتناول هذا الدليل الإعداد، والبدائل دون VPN، والبث عبر الخوادم الوكيلة، والأمان.
+- **يمكن لأعضاء الفريق العاملين عن بُعد الوصول إلى خادم LLM محلي عبر VPN مثل WireGuard دون تعريضه للإنترنت العام. واجهة API المحلية في Ollama لا تتضمن مصادقة، فلا تفتح منفذها على الإنترنت.**
+- الوصول البعيد دون VPN تديره بنفسك
+- البث خلف خوادم الوكيل وجدران الحماية المؤسسية
+- يصل أعضاء الفريق عن بُعد إلى خادم LLM محلي عبر VPN، دون الحاجة إلى تعريض API النموذج للإنترنت العام.
+- **بروتوكول VPN:** يُوصى بـ WireGuard (سريع وحديث). وOpenVPN بديل أوسع توافقًا.
+- **البنية:** خادم VPN على الشبكة نفسها لخادم LLM، ويتصل المستخدمون عن بُعد عبر WireGuard.
+- **زمن الاستجابة:** يعتمد أساسًا على مسار الشبكة بين المستخدم والخادم. قِسه بأمر ping قبل التعميم.
+- **الإعداد:** يحتاج WireGuard زوج مفاتيح لكل جهاز ومنفذ UDP واحدًا. ويستخدم OpenVPN الشهادات ويمكنه العمل عبر TCP.
+- **التكلفة:** WireGuard وإصدار OpenVPN المجتمعي مجانيان. في Tailscale خطة Personal مجانية (6 مستخدمين، لغير التجاري) وStandard بسعر 8$ للمستخدم شهريًا.
+- **حجم الشيفرة:** بحسب الورقة البيضاء لـ WireGuard، يقل تنفيذ Linux عن 4,000 سطر دون البدائيات التشفيرية.
+- **التشفير:** يستخدم WireGuard خوارزمية ChaCha20-Poly1305، ويمكن لـ OpenVPN استخدام AES-256-GCM. وينتهي النفق عند خادم VPN.
+- **دون النفق المنقسم تمر كل الحركة عبر المؤسسة، ومعه تمر حركة LLM فقط عبر VPN.**
+- ملف قصير وزوج مفاتيح لكل جهاز
+- أقل من 4,000 سطر (الورقة البيضاء)
+- شهادات؛ إضافات كلمات المرور
+- عبر إضافات أو منتجات خوادم
+- **ثبّت WireGuard** على خادم VPN (مثل جهاز Linux افتراضي على الشبكة المحلية نفسها لخادم LLM).
+- **ولّد المفاتيح:** زوج للخادم وزوج لكل جهاز. تبقى المفاتيح الخاصة على أجهزتها وتُتبادل العامة فقط.
+- **قاعدة جدار الحماية:** مرّر منفذ UDP المحدد في ListenPort (عادةً 51820) من الإنترنت إلى خادم VPN.
+- **إعداد العميل:** لكل جهاز ملف .conf يضم مفتاحه الخاص ونقطة نهاية الخادم وعناوين IP المسموحة.
+- **برنامج العميل:** تطبيق WireGuard لأنظمة Mac وWindows وLinux وiOS وAndroid.
+- **أتح خادم LLM للشبكة المحلية:** يستمع Ollama افتراضيًا على 127.0.0.1:11434. غيّر ذلك عبر OLLAMA_HOST وقيّد الوصول بجدار الحماية.
+- **الاختبار:** اتصل بـ VPN، ثم أرسل ping إلى خادم LLM، ثم طلبًا إلى API.
+- **زمن الاستجابة:** يضيف VPN مسار المرور بخادم VPN وقليلًا من المعالجة. قارن نتيجة ping مع النفق ودونه.
+- **الإنتاجية:** يحدها أبطأ الاتصالين، ومنه سرعة الرفع لدى الخادم. حجم النصوص المرسلة والمستلمة صغير.
+- **مثال:** 15 KB من الموجّه والرد تعادل نحو 120 kbit، أي نحو 1 ميلي ثانية نقلًا عند 100 Mbps (دون زمن التأخير).
+- **التشفير:** مع النصوص نادرًا ما يكون هو العائق، وغالبًا تغلب سرعة توليد النموذج.
+- **يمكن ضبط VPN المؤسسة لتمرير كل الحركة (الإنترنت وLLM) عبر النفق.**
+- قد يبطئ ذلك تصفح المستخدمين للإنترنت في الوقت نفسه.
+- **النفق المنقسم** = تمر حركة LLM فقط عبر VPN، وتخرج حركة الإنترنت مباشرة.
+- مثال في WireGuard: `AllowedIPs = 10.0.0.0/24` (شبكة LLM فقط).
+- **المقايضة:** إنترنت أسرع مقابل رقابة أقل (يمكن أن تتسرب بيانات خارج VPN).
+- **التوصية:** استخدم النفق المنقسم لراحة المستخدم مع مراقبة الأجهزة الطرفية (CrowdStrike، SentinelOne).
+- **جدار الحماية:** لا يصل إلى منفذ LLM إلا خادم VPN، وتُسقط الحركة الأخرى إليه.
+- **تدوير المفاتيح:** جدّد مفاتيح العملاء كل 6 أشهر، وألغها فورًا عند مغادرة المستخدم.
+- **السجلات:** سجّل اتصالات VPN (من، ومتى، وكم المدة) وراجعها كل ربع سنة.
+- **وصول الإدارة:** أدِر خادم VPN بمفاتيح SSH فقط (مع تعطيل الدخول بكلمة المرور).
+- **مفتاح القطع:** عند إيقاف النفق لا يحجب WireGuard بقية الحركة من تلقاء نفسه. إن تطلبت سياستك ذلك فأضف قواعد جدار حماية أو خيار الحجب في التطبيق.
+- **تعذر الاتصال:** هل مُرّر منفذ UDP في الموجّه؟ يجب أن يُظهر `wg show` مصافحة حديثة. بعض الشبكات تحجب UDP.
+- **استدلال بطيء:** جرّب `ping 10.0.0.1` داخل VPN وافحص النطاق بـ `iperf3`، ثم قِس سرعة النموذج على الخادم.
+- **انقطاع بعد الخمول:** خلف NAT أضف `PersistentKeepalive = 25` إلى النظير لدى العميل. وفي Linux راجع `journalctl -u wg-quick@wg0`.
+- **مستخدم واحد لا يصل:** تحقق من مفتاحه العام في إعداد الخادم وولّد زوجًا جديدًا عند الحاجة.
+- الوصول البعيد دون VPN تديره بنفسك
+- **Tailscale:** شبكة مُدارة مبنية على WireGuard. لا حاجة لتمرير المنافذ، وإن تعذر الاتصال المباشر مرت الحركة عبر مرحّلات بـ HTTPS (المنفذ 443).
+- **LM Link:** ميزة في LM Studio لاستخدام النماذج على أجهزتك الأخرى باتصال مشفر من طرف إلى طرف، أُنجزت مع [Tailscale](https://tailscale.com). راجع [LM Link](https://lmstudio.ai/docs/lmlink).
+- **Cloudflare Tunnel:** ينشئ الخادم اتصالات صادرة فقط دون منفذ وارد. تمر الحركة عبر Cloudflare، فضع تسجيل دخول أمامها.
+- **Ollama خلف نفق:** توضح [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq) كيفية ضبط ترويسة Host، مثل `--http-host-header` في cloudflared.
+- **المقايضة:** صيانة أقل مقابل الاعتماد على مزود. تحقق من شروطه ومعالجته للبيانات. لم تختبر PromptQuorum هذه الإعدادات.
+- البث خلف خوادم الوكيل وجدران الحماية المؤسسية
+- **UDP محجوب:** لا يعمل WireGuard عبر TCP. استخدم OpenVPN بوضع TCP (يدعم وكيل HTTP) أو خدمة ذات مرحّل HTTPS مثل Tailscale.
+- **يصل الرد دفعة واحدة:** يخزن nginx الردود مؤقتًا افتراضيًا. اضبط `proxy_buffering off` لمسار LLM.
+- **تنقطع الردود الطويلة:** القيمة الافتراضية لـ `proxy_read_timeout` في nginx هي 60 ثانية بين قراءتين. زدها للنماذج البطيئة.
+- **خطأ Cloudflare 524:** افتراضيًا يجب أن يبدأ الخادم بالرد خلال 125 ثانية. استخدم البث للتوليد الطويل.
+- **اختبر كل حلقة:** استخدم `curl -N` مع API مباشرة ثم عبر الوكيل، ويجب أن تظهر الرموز تباعًا. أضف مصادقة قبل إتاحة الوكيل.
+- location / {\n    proxy_pass http://127.0.0.1:11434;\n    proxy_set_header Host localhost:11434;\n    proxy_http_version 1.1;\n    proxy_buffering off;\n    proxy_read_timeout 600s;\n}
+- هل أستخدم VPN أم أعرّض API الخاصة بـ LLM للإنترنت؟
+- استخدم VPN أو وسيلة وصول خاصة أخرى. واجهة Ollama المحلية بلا مصادقة، وبمنفذ مفتوح يستطيع من يعثر عليه استخدام خادمك.
+- هل يمكن الوصول إلى API دون VPN؟
+- نعم: من الشبكة المحلية نفسها، أو عبر خدمة وصول خاصة مثل Tailscale أو LM Link أو نفق أمامه تسجيل دخول.
+- يولد النموذج بالسرعة نفسها على الخادم. يضيف VPN تأخيرًا شبكيًا يعتمد على المسار؛ قِسه بأمر ping.
+- يفيد حين تحتاج حركة LLM وحدها إلى VPN، لكن المؤسسة لا ترى بقية الحركة ولا تصفيها.
+- ماذا أفعل إذا تعرض مفتاح VPN للاختراق؟
+- احذف ذلك النظير من إعداد الخادم وأصدر زوج مفاتيح جديدًا، فلا يعود المفتاح القديم قادرًا على الاتصال. راجع السجلات.
+- هل يمكنني استخدام دخول المؤسسة (Okta، Microsoft Entra ID)؟
+- نعم، بمنتج VPN أو خدمة وصول تدعم SAML أو RADIUS. يعتمد WireGuard وحده على المفاتيح فقط.
+- ما وسائل الوصول البعيد لنماذج LLM المحلية دون VPN أديره بنفسي؟
+- Tailscale وLM Link من LM Studio وCloudflare Tunnel. ثلاثتها تعتمد على مزود، فتحقق من شروطه ومعالجته للبيانات.
+- لماذا يتوقف بث LLM خلف وكيل أو جدار حماية؟
+- غالبًا يخزن الوكيل الرد مؤقتًا أو تنتهي المهلة. في nginx عطّل proxy_buffering وارفع proxy_read_timeout. وإذا حُجب UDP فاستخدم TCP أو HTTPS.
+- [WireGuard: overview](https://www.wireguard.com/), [whitepaper](https://www.wireguard.com/papers/wireguard.pdf) and [known limitations](https://www.wireguard.com/known-limitations/)
+- [OpenVPN 2.6 reference manual](https://openvpn.net/community-resources/reference-manual-for-openvpn-2-6/)
+- [NIST SP 800-46 Rev. 2: telework and remote access security](https://csrc.nist.gov/pubs/sp/800/46/r2/final)
+- [Ollama FAQ](https://docs.ollama.com/faq) and [API authentication](https://docs.ollama.com/api/authentication)
+- [LM Link documentation](https://lmstudio.ai/docs/lmlink)
+- [Tailscale pricing](https://tailscale.com/pricing) and [firewall ports](https://tailscale.com/docs/reference/faq/firewall-ports)
+- [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/) and [error 524](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-524/)
+- [nginx proxy module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
+- هل أستخدم VPN أم أعرّض API الخاصة بـ LLM للإنترنت؟
+- استخدم VPN أو وسيلة وصول خاصة أخرى. واجهة Ollama المحلية بلا مصادقة، وبمنفذ مفتوح يستطيع من يعثر عليه استخدام خادمك.
+- هل يمكن الوصول إلى API دون VPN؟
+- نعم: من الشبكة المحلية نفسها، أو عبر خدمة وصول خاصة مثل Tailscale أو LM Link أو نفق أمامه تسجيل دخول.
+- يولد النموذج بالسرعة نفسها على الخادم. يضيف VPN تأخيرًا شبكيًا يعتمد على المسار؛ قِسه بأمر ping.
+- يفيد حين تحتاج حركة LLM وحدها إلى VPN، لكن المؤسسة لا ترى بقية الحركة ولا تصفيها.
+- ماذا أفعل إذا تعرض مفتاح VPN للاختراق؟
+- احذف ذلك النظير من إعداد الخادم وأصدر زوج مفاتيح جديدًا، فلا يعود المفتاح القديم قادرًا على الاتصال. راجع السجلات.
+- هل يمكنني استخدام دخول المؤسسة (Okta، Microsoft Entra ID)؟
+- نعم، بمنتج VPN أو خدمة وصول تدعم SAML أو RADIUS. يعتمد WireGuard وحده على المفاتيح فقط.
+- ما وسائل الوصول البعيد لنماذج LLM المحلية دون VPN أديره بنفسي؟
+- Tailscale وLM Link من LM Studio وCloudflare Tunnel. ثلاثتها تعتمد على مزود، فتحقق من شروطه ومعالجته للبيانات.
+- لماذا يتوقف بث LLM خلف وكيل أو جدار حماية؟
+- غالبًا يخزن الوكيل الرد مؤقتًا أو تنتهي المهلة. في nginx عطّل proxy_buffering وارفع proxy_read_timeout. وإذا حُجب UDP فاستخدم TCP أو HTTPS.
+- WireGuard: عبر UDP، مصادقة بالمفتاح العام، إعداد قصير. الخيار الافتراضي.
+- OpenVPN: عبر UDP أو TCP، قائم على الشهادات. مفيد عند حجب UDP.
+- Tailscale أو LM Link أو Cloudflare Tunnel: دون خادم VPN خاص بك، لكنك تعتمد على مزود.
+- **Membros remotos da equipe podem acessar um servidor LLM local por uma VPN como o WireGuard sem expô-lo à internet pública. A API local do Ollama não tem autenticação, portanto não abra a porta dela para a internet.** Este guia cobre configuração, alternativas sem VPN, streaming através de proxies 
+- **Membros remotos da equipe podem acessar um servidor LLM local por uma VPN como o WireGuard sem expô-lo à internet pública. A API local do Ollama não tem autenticação, portanto não abra a porta dela para a internet.**
+- Acesso remoto sem VPN para manter
+- Streaming atrás de proxies e firewalls corporativos
+- Membros remotos da equipe acessam um servidor LLM local por VPN, sem que a API do modelo fique exposta à internet pública.
+- **Protocolo VPN:** WireGuard (rápido, moderno) recomendado. OpenVPN como alternativa de compatibilidade mais ampla.
+- **Arquitetura:** servidor VPN na mesma rede do servidor LLM. Usuários remotos se conectam pelo WireGuard.
+- **Latência:** depende principalmente do caminho de rede entre usuário e servidor. Meça com ping antes de implantar.
+- **Configuração:** o WireGuard precisa de um par de chaves por dispositivo e uma porta UDP. O OpenVPN usa certificados e pode rodar em TCP.
+- **Custo:** WireGuard e OpenVPN Community são gratuitos. Tailscale: plano Personal grátis (6 usuários, não comercial), Standard US$ 8 por usuário ao mês.
+- **Tamanho do código:** segundo o whitepaper do WireGuard, a versão para Linux tem menos de 4.000 linhas, sem as primitivas criptográficas.
+- **Criptografia:** o WireGuard usa ChaCha20-Poly1305; o OpenVPN pode usar AES-256-GCM. O túnel termina no servidor VPN.
+- **LGPD:** a criptografia em trânsito é uma medida de segurança, mas não garante conformidade sozinha. Documente o fluxo de dados.
+- Arquivo curto, um par de chaves por aparelho
+- Certificados e mais opções
+- Menos de 4.000 linhas (whitepaper)
+- Certificados; plugins de senha
+- Login corporativo (AD/SAML)
+- Com plugins ou produtos de servidor
+- Se o UDP estiver bloqueado
+- **Instale o WireGuard** em um servidor VPN (por exemplo, uma VM Linux na mesma LAN do servidor LLM).
+- **Gere as chaves:** um par para o servidor e um por dispositivo. As chaves privadas ficam no aparelho; só as públicas são trocadas.
+- **Regra de firewall:** encaminhe da internet para o servidor VPN a porta UDP definida como ListenPort (51820 por convenção).
+- **Configuração do cliente:** cada dispositivo recebe um arquivo .conf com sua chave privada, o endpoint do servidor e os IPs permitidos.
+- **Software cliente:** app do WireGuard para Mac, Windows, Linux, iOS ou Android.
+- **Libere o servidor LLM para a LAN:** por padrão o Ollama escuta em 127.0.0.1:11434. Altere com OLLAMA_HOST e limite o acesso pelo firewall.
+- **Teste:** conecte a VPN, faça ping no servidor LLM e envie uma requisição à API dele.
+- **Latência:** a VPN acrescenta o desvio pelo servidor VPN e um pouco de processamento. Compare o ping com e sem o túnel.
+- **Throughput:** limitado pela mais lenta das duas conexões, inclusive o upload do servidor. Textos enviados e recebidos são pequenos.
+- **Exemplo:** 15 KB de prompt e resposta são cerca de 120 kbit, perto de 1 ms de transferência a 100 Mbps (sem contar a latência).
+- **Criptografia:** para texto, raramente é o gargalo. Em geral pesa mais a velocidade de geração do modelo.
+- **Uma VPN corporativa pode ser configurada para rotear TODO o tráfego (internet + LLM) pelo seu túnel.**
+- **Firewall:** só o servidor VPN deve alcançar a porta do LLM. Descarte o restante do tráfego para ela.
+- **Acesso administrativo:** gerencie o servidor VPN apenas com chaves SSH (login por senha desativado).
+- **Kill switch:** com o túnel desligado, o WireGuard não bloqueia sozinho o restante do tráfego. Se a política exigir, use regras de firewall ou a opção de bloqueio do app.
+- **Não conecta:** a porta UDP está encaminhada no roteador? `wg show` deve mostrar um handshake recente. Algumas redes bloqueiam UDP.
+- **Inferência lenta:** teste `ping 10.0.0.1` dentro da VPN e a banda com `iperf3`. Depois meça o modelo no próprio servidor.
+- **Quedas após inatividade:** atrás de NAT, adicione `PersistentKeepalive = 25` ao peer do cliente. No Linux, veja `journalctl -u wg-quick@wg0`.
+- **Um usuário sem acesso:** confira a chave pública dele na configuração do servidor e gere um novo par se necessário.
+- Acesso remoto sem VPN para manter
+- **Tailscale:** rede gerenciada baseada no WireGuard. Sem abrir portas; sem conexão direta, o tráfego passa por relays via HTTPS (porta 443).
+- **LM Link:** recurso do LM Studio para usar modelos dos seus outros dispositivos por conexão criptografada de ponta a ponta, criado com [Tailscale](https://tailscale.com). Veja o [LM Link](https://lmstudio.ai/docs/lmlink).
+- **Cloudflare Tunnel:** o servidor faz apenas conexões de saída, sem porta de entrada aberta. O tráfego passa pela Cloudflare; coloque um login na frente.
+- **Ollama atrás de um túnel:** o [FAQ do Ollama](https://docs.ollama.com/faq) mostra como definir o cabeçalho Host, por exemplo `--http-host-header` no cloudflared.
+- **Contrapartida:** menos manutenção, mas dependência de um fornecedor. Verifique os termos e o tratamento de dados. A PromptQuorum não testou essas configurações.
+- Streaming atrás de proxies e firewalls corporativos
+- **UDP bloqueado:** o WireGuard não funciona sobre TCP. Use o OpenVPN em modo TCP (aceita proxy HTTP) ou um serviço com relay HTTPS como o Tailscale.
+- **A resposta chega de uma vez:** o nginx faz buffer das respostas por padrão. Defina `proxy_buffering off` na rota do LLM.
+- **Respostas longas cortadas:** o `proxy_read_timeout` do nginx é de 60 segundos por padrão entre leituras. Aumente para modelos lentos.
+- **Erro 524 da Cloudflare:** por padrão o servidor precisa começar a responder em 125 segundos. Use streaming em gerações longas.
+- **Teste cada trecho:** `curl -N` direto na API e depois pelo proxy. Os tokens devem aparecer um a um. Adicione autenticação antes de expor um proxy.
+- location / {\n    proxy_pass http://127.0.0.1:11434;\n    proxy_set_header Host localhost:11434;\n    proxy_http_version 1.1;\n    proxy_buffering off;\n    proxy_read_timeout 600s;\n}
+- Devo usar VPN ou expor a API do LLM à internet?
+- Use VPN ou outro acesso privado. A API local do Ollama não tem autenticação: com a porta aberta, quem a encontrar pode usar seu servidor.
+- Os usuários podem acessar a API do LLM sem VPN?
+- Sim: pela mesma LAN ou por um serviço de acesso privado como Tailscale, LM Link ou um túnel com login na frente.
+- A criptografia da VPN deixa a inferência lenta?
+- O modelo gera na mesma velocidade no servidor. A VPN acrescenta latência de rede conforme o caminho; meça com ping.
+- Devo usar split tunneling?
+- Ajuda quando só o tráfego do LLM precisa da VPN. A empresa deixa então de ver e filtrar o restante do tráfego.
+- O que fazer se uma chave VPN for comprometida?
+- Remova esse peer da configuração do servidor e emita um novo par de chaves. A chave antiga não conecta mais. Verifique os registros.
+- Posso usar o login da empresa (Okta, Microsoft Entra ID)?
+- Sim, com um produto VPN ou serviço de acesso compatível com SAML ou RADIUS. O WireGuard sozinho usa apenas chaves.
+- Quais acessos remotos a LLMs locais funcionam sem VPN para manter?
+- Tailscale, LM Link do LM Studio e Cloudflare Tunnel. Os três dependem de um fornecedor: verifique os termos e o tratamento de dados.
+- Por que o streaming do LLM trava atrás de proxy ou firewall?
+- Em geral o proxy faz buffer da resposta ou estoura o tempo. No nginx, desative proxy_buffering e aumente proxy_read_timeout. Se o UDP estiver bloqueado, use TCP ou HTTPS.
+- [WireGuard: overview](https://www.wireguard.com/), [whitepaper](https://www.wireguard.com/papers/wireguard.pdf) and [known limitations](https://www.wireguard.com/known-limitations/)
+- [OpenVPN 2.6 reference manual](https://openvpn.net/community-resources/reference-manual-for-openvpn-2-6/)
+- [NIST SP 800-46 Rev. 2: telework and remote access security](https://csrc.nist.gov/pubs/sp/800/46/r2/final)
+- [Ollama FAQ](https://docs.ollama.com/faq) and [API authentication](https://docs.ollama.com/api/authentication)
+- [LM Link documentation](https://lmstudio.ai/docs/lmlink)
+- [Tailscale pricing](https://tailscale.com/pricing) and [firewall ports](https://tailscale.com/docs/reference/faq/firewall-ports)
+- [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/) and [error 524](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-524/)
+- [nginx proxy module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
+- WireGuard: UDP, autenticação por chave pública, configuração curta. Escolha padrão.
+- OpenVPN: UDP ou TCP, baseado em certificados. Útil se o UDP estiver bloqueado.
+- Tailscale, LM Link ou Cloudflare Tunnel: sem servidor VPN próprio, mas com dependência de um fornecedor.
+- Devo usar VPN ou expor a API do LLM à internet?
+- Use VPN ou outro acesso privado. A API local do Ollama não tem autenticação: com a porta aberta, quem a encontrar pode usar seu servidor.
+- Os usuários podem acessar a API do LLM sem VPN?
+- Sim: pela mesma LAN ou por um serviço de acesso privado como Tailscale, LM Link ou um túnel com login na frente.
+- A criptografia da VPN deixa a inferência lenta?
+- O modelo gera na mesma velocidade no servidor. A VPN acrescenta latência de rede conforme o caminho; meça com ping.
+- Devo usar split tunneling?
+- Ajuda quando só o tráfego do LLM precisa da VPN. A empresa deixa então de ver e filtrar o restante do tráfego.
+- O que fazer se uma chave VPN for comprometida?
+- Remova esse peer da configuração do servidor e emita um novo par de chaves. A chave antiga não conecta mais. Verifique os registros.
+- Posso usar o login da empresa (Okta, Microsoft Entra ID)?
+- Sim, com um produto VPN ou serviço de acesso compatível com SAML ou RADIUS. O WireGuard sozinho usa apenas chaves.
+- Quais acessos remotos a LLMs locais funcionam sem VPN para manter?
+- Tailscale, LM Link do LM Studio e Cloudflare Tunnel. Os três dependem de um fornecedor: verifique os termos e o tratamento de dados.
+- Por que o streaming do LLM trava atrás de proxy ou firewall?
+- Em geral o proxy faz buffer da resposta ou estoura o tempo. No nginx, desative proxy_buffering e aumente proxy_read_timeout. Se o UDP estiver bloqueado, use TCP ou HTTPS.
+- **원격 팀원은 WireGuard 같은 VPN을 통해 로컬 LLM 서버에 접속할 수 있으며 서버를 공개 인터넷에 노출할 필요가 없습니다. Ollama의 로컬 API에는 인증이 없으므로 해당 포트를 인터넷에 열지 마십시오.** 이 가이드에서는 설정, VPN 없는 대안, 프록시 환경의 스트리밍, 보안을 다룹니다.
+- 원격 팀원은 WireGuard 같은 VPN을 통해 로컬 LLM 서버에 접속할 수 있으며 서버를 공개 인터넷에 노출할 필요가 없습니다. Ollama의 로컬 API에는 인증이 없으므로 해당 포트를 인터넷에 열지 마십시오.
+- 원격 팀원은 VPN을 통해 로컬 LLM 서버에 접속하므로 모델 API를 공개 인터넷에 노출할 필요가 없습니다.
+- **VPN 프로토콜:** WireGuard(빠르고 현대적)를 권장합니다. 호환성이 넓은 OpenVPN이 대안입니다.
+- **구성:** LLM 서버와 같은 네트워크에 VPN 서버를 두고, 원격 사용자는 WireGuard로 접속합니다.
+- **지연 시간:** 주로 사용자와 서버 사이의 네트워크 경로에 좌우됩니다. 도입 전에 ping으로 측정하십시오.
+- **설정:** WireGuard는 기기별 키 쌍과 UDP 포트 하나가 필요합니다. OpenVPN은 인증서를 쓰며 TCP로도 동작합니다.
+- **비용:** WireGuard와 OpenVPN 커뮤니티판은 무료입니다. Tailscale은 Personal 무료(6명, 비상업용), Standard 사용자당 월 8달러입니다.
+- **코드 크기:** WireGuard 백서에 따르면 Linux 구현은 암호 프리미티브를 제외하고 4,000줄 미만입니다.
+- **암호화:** WireGuard는 ChaCha20-Poly1305를 쓰고 OpenVPN은 AES-256-GCM을 쓸 수 있습니다. 터널은 VPN 서버에서 끝납니다.
+- **분할 터널링이 없으면 모든 트래픽이 회사를 거치고, 있으면 LLM 트래픽만 VPN을 거칩니다.**
+- **WireGuard 설치:** VPN 서버(예: LLM 서버와 같은 LAN의 Linux VM)에 설치합니다.
+- **키 생성:** 서버용 한 쌍과 기기별 한 쌍을 만듭니다. 개인 키는 기기에 두고 공개 키만 교환합니다.
+- **방화벽 규칙:** ListenPort로 지정한 UDP 포트(관례상 51820)를 인터넷에서 VPN 서버로 전달합니다.
+- **클라이언트 설정:** 기기마다 개인 키, 서버 엔드포인트, 허용 IP가 담긴 .conf 파일을 만듭니다.
+- **클라이언트 소프트웨어:** Mac, Windows, Linux, iOS, Android용 WireGuard 앱.
+- **LLM 서버를 LAN에 공개:** Ollama는 기본적으로 127.0.0.1:11434에서만 수신합니다. OLLAMA_HOST로 바꾸고 방화벽으로 접근을 제한합니다.
+- **테스트:** VPN에 연결하고 LLM 서버에 ping을 보낸 뒤 API에 요청을 보냅니다.
+- **지연 시간:** VPN 서버를 경유하는 거리와 약간의 처리 시간이 더해집니다. 터널 사용 전후의 ping을 비교하십시오.
+- **처리량:** 서버의 업로드를 포함해 더 느린 쪽 회선이 한계입니다. 텍스트 요청과 응답은 작습니다.
+- **예시:** 프롬프트와 응답 합계 15KB는 약 120kbit이며, 100Mbps에서 전송 시간은 약 1ms입니다(지연 제외).
+- **암호화:** 텍스트 트래픽에서는 암호화가 병목이 되는 경우가 드물고, 보통 모델 생성 속도가 좌우합니다.
+- **기업 VPN은 모든 트래픽(인터넷 + LLM)을 터널로 보내도록 설정할 수 있습니다.**
+- 사용자가 동시에 웹을 탐색하면 느려질 수 있습니다.
+- **분할 터널링** = LLM 트래픽만 VPN을 거치고 인터넷 트래픽은 직접 나갑니다.
+- WireGuard 예시: `AllowedIPs = 10.0.0.0/24` (LLM 네트워크만).
+- **트레이드오프:** 인터넷은 빨라지지만 감시는 줄어듭니다(VPN 밖으로 데이터가 유출될 수 있음).
+- **권장 사항:** 편의를 위해 분할 터널링을 쓰고 엔드포인트 모니터링(CrowdStrike, SentinelOne)으로 보완합니다.
+- **방화벽:** VPN 서버만 LLM 포트에 접근하게 하고 그 외 해당 포트 트래픽은 차단합니다.
+- **키 교체:** 클라이언트 키는 6개월마다 재생성하고, 사용자가 떠나면 즉시 폐기합니다.
+- **로깅:** VPN 연결(누가, 언제, 얼마나)을 기록하고 분기마다 점검합니다.
+- **관리 접근:** VPN 서버는 SSH 키로만 관리합니다(비밀번호 로그인 비활성화).
+- **킬 스위치:** 터널이 꺼져도 WireGuard만으로는 다른 트래픽이 차단되지 않습니다. 정책상 필요하면 방화벽 규칙이나 앱의 차단 옵션을 사용하십시오.
+- **연결 불가:** 공유기에서 UDP 포트를 전달했습니까? `wg show`에 최근 핸드셰이크가 보여야 합니다. 일부 네트워크는 UDP를 차단합니다.
+- **추론 느림:** VPN 안에서 `ping 10.0.0.1`과 `iperf3`로 확인한 뒤 서버에서 모델 속도를 직접 측정합니다.
+- **유휴 후 끊김:** NAT 뒤라면 클라이언트의 peer에 `PersistentKeepalive = 25`를 추가합니다. Linux에서는 `journalctl -u wg-quick@wg0`을 확인합니다.
+- **특정 사용자만 접속 불가:** 서버 설정의 공개 키를 확인하고 필요하면 키 쌍을 다시 만듭니다.
+- **Tailscale:** WireGuard 기반의 관리형 네트워크입니다. 포트 전달이 필요 없고, 직접 연결이 안 되면 HTTPS(443) 릴레이를 거칩니다.
+- **LM Link:** 다른 내 기기의 모델을 종단 간 암호화 연결로 쓰는 LM Studio 기능으로, [Tailscale](https://tailscale.com)과 협력해 만들었습니다. [LM Link](https://lmstudio.ai/docs/lmlink)를 참고하십시오.
+- **Cloudflare Tunnel:** 서버가 아웃바운드 연결만 만들며 인바운드 포트를 열지 않습니다. 트래픽이 Cloudflare를 거치므로 앞단에 로그인을 두십시오.
+- **터널 뒤의 Ollama:** [Ollama FAQ](https://docs.ollama.com/faq)에 Host 헤더 설정 방법이 있습니다(cloudflared의 `--http-host-header` 등).
+- **트레이드오프:** 관리 부담은 줄지만 제공업체에 의존합니다. 약관과 데이터 처리 방식을 확인하십시오. PromptQuorum은 이 구성들을 테스트하지 않았습니다.
+- **UDP 차단:** WireGuard는 TCP에서 동작하지 않습니다. TCP 모드의 OpenVPN(HTTP 프록시 지원)이나 Tailscale처럼 HTTPS 릴레이가 있는 서비스를 사용하십시오.
+- **응답이 한꺼번에 도착:** nginx는 기본적으로 응답을 버퍼링합니다. LLM 경로에 `proxy_buffering off`를 설정하십시오.
+- **긴 응답이 끊김:** nginx의 `proxy_read_timeout`은 기본값이 읽기 간격 60초입니다. 느린 모델은 늘리십시오.
+- **Cloudflare 오류 524:** 기본적으로 서버가 125초 안에 응답을 시작해야 합니다. 긴 생성에는 스트리밍을 사용하십시오.
+- **구간별 점검:** `curl -N`으로 먼저 API에 직접, 그다음 프록시를 거쳐 확인합니다. 토큰이 하나씩 보여야 합니다. 프록시를 공개하기 전에 인증을 추가하십시오.
+- location / {\n    proxy_pass http://127.0.0.1:11434;\n    proxy_set_header Host localhost:11434;\n    proxy_http_version 1.1;\n    proxy_buffering off;\n    proxy_read_timeout 600s;\n}
+- VPN을 써야 합니까, 아니면 LLM API를 인터넷에 노출해야 합니까?
+- VPN 같은 비공개 접속 수단을 사용하십시오. Ollama 로컬 API에는 인증이 없어 포트를 열면 발견한 누구나 서버를 쓸 수 있습니다.
+- VPN 없이 LLM API에 접속할 수 있습니까?
+- 가능합니다. 같은 LAN에서, 또는 Tailscale, LM Link, 로그인을 앞단에 둔 터널 같은 비공개 접속 서비스를 통해서입니다.
+- 서버의 생성 속도는 그대로입니다. 경로에 따른 네트워크 지연이 더해지므로 ping으로 측정하십시오.
+- LLM 트래픽만 VPN이 필요할 때 유용합니다. 대신 회사는 나머지 트래픽을 보거나 거를 수 없습니다.
+- 서버 설정에서 해당 peer를 삭제하고 새 키 쌍을 발급하십시오. 이전 키로는 접속할 수 없게 됩니다. 로그도 확인하십시오.
+- 사내 로그인(Okta, Microsoft Entra ID)을 쓸 수 있습니까?
+- SAML 또는 RADIUS를 지원하는 VPN 제품이나 접속 서비스라면 가능합니다. 순수 WireGuard는 키만 사용합니다.
+- 직접 관리하는 VPN 없이 로컬 LLM에 원격 접속하는 방법은 무엇입니까?
+- Tailscale, LM Studio의 LM Link, Cloudflare Tunnel이 있습니다. 모두 제공업체에 의존하므로 약관과 데이터 처리 방식을 확인하십시오.
+- 프록시나 방화벽 뒤에서 LLM 스트리밍이 멈추는 이유는 무엇입니까?
+- 대개 프록시의 버퍼링이나 타임아웃 때문입니다. nginx에서 proxy_buffering을 끄고 proxy_read_timeout을 늘리십시오. UDP가 차단되면 TCP나 HTTPS를 사용하십시오.
+- [WireGuard: overview](https://www.wireguard.com/), [whitepaper](https://www.wireguard.com/papers/wireguard.pdf) and [known limitations](https://www.wireguard.com/known-limitations/)
+- [OpenVPN 2.6 reference manual](https://openvpn.net/community-resources/reference-manual-for-openvpn-2-6/)
+- [NIST SP 800-46 Rev. 2: telework and remote access security](https://csrc.nist.gov/pubs/sp/800/46/r2/final)
+- [Ollama FAQ](https://docs.ollama.com/faq) and [API authentication](https://docs.ollama.com/api/authentication)
+- [LM Link documentation](https://lmstudio.ai/docs/lmlink)
+- [Tailscale pricing](https://tailscale.com/pricing) and [firewall ports](https://tailscale.com/docs/reference/faq/firewall-ports)
+- [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/) and [error 524](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-524/)
+- [nginx proxy module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html)
+- WireGuard: UDP, 공개 키 인증, 짧은 설정. 기본 선택.
+- OpenVPN: UDP 또는 TCP, 인증서 기반. UDP가 차단된 환경에 유용.
+- Tailscale, LM Link, Cloudflare Tunnel: 자체 VPN 서버가 필요 없지만 제공업체에 의존.
