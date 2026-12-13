@@ -15,9 +15,9 @@ export const app: ToolRecord = {
   worksWith: ['Ollama', 'LM Studio', 'llama.cpp', 'text-generation-webui'],
   engine: 'external',
   license: 'MIT',
-  price: 'free',
+  price: 'freemium', // extension free (MIT); paid gateway licences, twinny.dev 2026-12-13
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // per github.com/twinnydotdev/twinny README, checked 2026-09-13 — no hardware/system-requirements section; it's a thin VS Code extension, depends entirely on the LLM backend the user configures, no fixed floor of its own
-  stars: 3600,
+  stars: 3724,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['code'],
@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, ollama: true, vscode: true, autocomplete: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-02', // GitHub push + Marketplace/Open VSX 4.3.28, read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/twinnydotdev/twinny',
 }
