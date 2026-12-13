@@ -1,0 +1,975 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- logseq-copilot (source code at [github.com/jarodise/logseq-copilot](https://github.com/jarodise/logseq-copilot)) is a community plugin for [Logseq](https://logseq.com), the outliner-based notes app, that sends the current block to an OpenAI-compatible AI API and inserts the reply underneath. It work
+- logseq-copilot is a free Logseq plugin that sends blocks to Ollama, LM Studio or cloud models. Setup, license, last update and other Logseq AI plugins.
+- **Warning: logseq-copilot has had no update since ${formatDisplayDate('2025-01-10', 'en')} (latest release v0.7.5, ${formatDisplayDate('2024-12-24', 'en')}), so it may be unmaintained. Check that it works with your Logseq version before relying on it.** logseq-copilot is a free community plugin for 
+- logseq-copilot is a community plugin for the Logseq notes app by developer jarodise. A slash command or hotkey sends the current block to a model and inserts the reply below it. Yes, it works with local models in Ollama and LM Studio through an OpenAI-compatible endpoint. Its last update was on ${fo
+- Community plugin by independent developer jarodise, not an official Logseq product
+- License: MIT, stated in the README and package.json (no separate LICENSE file)
+- Local servers: Ollama and LM Studio. The README also lists Google Gemini and x.ai Grok
+- Slash commands /copilot and /copilot1 to /copilot3, plus hotkeys
+- A block that holds only a page link sends that page\'s content to the model
+- Listed in the Logseq plugin marketplace as Logseq Copilot by jarodise
+- Latest release v0.7.5 (${formatDisplayDate('2024-12-24', 'en')}), last commit ${formatDisplayDate('2025-01-10', 'en')}
+- ${starsFor('en')('logseq-copilot', 'bare')} GitHub stars
+- Which Other AI Plugins Exist for Logseq?
+- Is Logseq Open Source, and Does It Have AI Built In?
+- logseq-copilot is a free community plugin that sends the current Logseq block to Ollama, LM Studio or a cloud API and inserts the reply; its last update was on ${formatDisplayDate('2025-01-10', 'en')}.
+- You write something in a Logseq block, type /copilot, and the answer appears as a new block underneath. The model can run on your own computer through Ollama or LM Studio, or at a cloud provider. The plugin has not been updated for a long time, so test it before you build a routine on it.
+- Made by independent developer jarodise, not by the Logseq project
+- License: MIT, as stated in the [README](https://github.com/jarodise/logseq-copilot#readme) and [package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json)
+- Local model servers: [Ollama](https://ollama.com) and [LM Studio](https://lmstudio.ai) through an OpenAI-compatible endpoint
+- Cloud providers listed in the README: Google Gemini and x.ai Grok
+- Works block by block: the reply is inserted as a child of the current block
+- Install from the [Logseq marketplace](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot) or from GitHub Releases
+- Last update: ${formatDisplayDate('2025-01-10', 'en')}. Latest release: v0.7.5
+- ${starsFor('en')('logseq-copilot', 'bare')} GitHub stars: a small project
+- **logseq-copilot is a community plugin for [Logseq](https://logseq.com)**, the outliner-based notes app, built by developer jarodise. Its [GitHub repository](https://github.com/jarodise/logseq-copilot) describes it as a Logseq plugin that integrates with OpenAI-compatible LLMs. It is not developed o
+- Core function: slash commands and hotkeys that send the current block to a model and insert the reply underneath
+- Project scale: a small plugin with ${starsFor('en')('logseq-copilot', 'bare')} GitHub stars, last updated on ${formatDisplayDate('2025-01-10', 'en')}
+- **Run a block as a prompt**: type /copilot or press Ctrl+Shift+H, and the reply is added as a child block
+- **Three custom system prompts**: /copilot1 to /copilot3, or Ctrl+Shift+J, K and L
+- **Page as context**: if a block contains only a page link, that page\'s blocks become the prompt
+- **Local models**: [Ollama](https://ollama.com) (localhost:11434/v1) and [LM Studio](https://lmstudio.ai) (localhost:1234/v1)
+- **Cloud models**: the README lists Google Gemini and x.ai Grok
+- **Settings**: endpoint, key, model name, temperature, maximum reply length and hotkeys
+- The page fetch reads the page\'s top-level blocks and their direct children, not deeper levels. The local server must already be running; the plugin does not download or manage models.
+- **logseq-copilot installs inside Logseq, so [Logseq](https://logseq.com) must be installed first.** The plugin is listed in the [Logseq marketplace](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot). You can also download the zip from the [GitHub Releases page](https://githu
+- Open Plugins, then Marketplace, search for Logseq Copilot by jarodise and click Install.
+- For local use, start Ollama or the LM Studio server and note the exact model name.
+- Endpoint, model name and API key. For a local server, enter any placeholder as the key.
+- Switch on Verify Connection, then type /copilot in a block.
+- The README says the key can be empty for local providers, but the settings code only checks the connection when endpoint, key and model are all filled in, and commands do not run until that check passes. PromptQuorum has not tested the plugin in Logseq, including with DB graphs: its marketplace mani
+- Logseq marketplace or GitHub Releases
+- Slash commands and hotkeys on single blocks or a linked page
+- Chat, desktop-only agents that can create files, and vault search
+- ${starsFor('en')('logseq-copilot', 'bare')} GitHub stars
+- About ${starsFor('en')('copilot-for-obsidian', 'bare')} GitHub stars
+- ${formatDisplayDate('2025-01-10', 'en')}
+- Release 4.1.2, ${formatDisplayDate('2026-12-09', 'en')}
+- Logseq itself has no built-in language model; its database version offers an optional MCP server for external AI clients. logseq-copilot is a lighter route that works inside a block. If you use Obsidian, see the [Copilot for Obsidian review](/power-local-llm/copilot-for-obsidian-review).
+- You keep notes in Logseq and want to run single blocks or pages through a model
+- You want to use a local model in Ollama or LM Studio without a cloud account
+- You are willing to test an older plugin and fill in an endpoint yourself
+- You want a small tool that only adds the reply below your block
+- You don\'t use Logseq; this plugin only works inside Logseq
+- You use Obsidian; see the [Copilot for Obsidian review](/power-local-llm/copilot-for-obsidian-review)
+- You need a chat window, search across your whole graph or an agent; this plugin documents none of these
+- You need a maintained plugin: there has been no update since ${formatDisplayDate('2025-01-10', 'en')}
+- Which Other AI Plugins Exist for Logseq?
+- **The Logseq marketplace lists several AI plugins besides logseq-copilot.** The table shows the latest release and the local-model support each project states. PromptQuorum has not tested any of them.
+- [logseq-copilot](https://github.com/jarodise/logseq-copilot)
+- v0.7.5, ${formatDisplayDate('2024-12-24', 'en')}
+- [Copilot (chhabrakadabra)](https://github.com/chhabrakadabra/logseq-plugin-copilot)
+- v0.1.2, ${formatDisplayDate('2025-05-09', 'en')}
+- Ollama example, OpenAI-compatible
+- [ollama-logseq](https://github.com/omagdy7/ollama-logseq)
+- v1.1.6, ${formatDisplayDate('2025-02-03', 'en')}
+- [Logseq LLM](https://github.com/eugene-kamenev/logseq-llm-plugin)
+- v1.0.2, ${formatDisplayDate('2026-04-10', 'en')}
+- [AI Chat Assistant](https://github.com/albilu/logseq-ai-chat-assistant)
+- v0.3.3, ${formatDisplayDate('2026-06-05', 'en')}
+- [GPT-3 OpenAI](https://github.com/briansunter/logseq-plugin-gpt3-openai)
+- v1.14.2, ${formatDisplayDate('2024-10-09', 'en')}
+- Not stated; custom endpoint setting
+- Every release in this table is more than three months old, so check each repository before relying on it. Two entries have similar names: Copilot by chhabrakadabra and Logseq Copilot by jarodise are different plugins.
+- Is Logseq Open Source, and Does It Have AI Built In?
+- **Logseq is open source under [AGPL-3.0](https://github.com/logseq/logseq/blob/master/LICENSE.md), while logseq-copilot is a separate MIT-licensed project.** The Logseq app has no built-in language model.
+- Notes: a local-first outliner that keeps your data on your device
+- AI: through community plugins, or an optional MCP server for external AI clients in the database version
+- Database version: desktop release 2.0.4 (${formatDisplayDate('2026-12-04', 'en')}) is labelled beta testing, and the [README](https://github.com/logseq/logseq#readme) warns that data loss is possible
+- More detail: see the [Logseq review](/power-local-llm/logseq-review)
+- The other Logseq AI plugins are listed in the table above. On a different host app, the closest tool PromptQuorum has reviewed is [Copilot for Obsidian](/power-local-llm/copilot-for-obsidian-review).
+- **[Copilot for Obsidian Review](/power-local-llm/copilot-for-obsidian-review)**: an AI plugin for Obsidian with a chat view, agents and vault search.
+- Most confusion about logseq-copilot comes from similar project names and from expecting a full chat assistant.
+- Mistake 2: Installing a different Copilot plugin from the marketplace
+- The marketplace lists both Logseq Copilot by jarodise and a plugin called Copilot by chhabrakadabra. This review covers the jarodise plugin. Check the author name before you install.
+- logseq-copilot takes one block or one linked page, sends it to the model and inserts the reply. It documents no chat history, no search across your graph and no agent that edits files.
+- logseq-copilot is a community plugin for the Logseq notes app, by developer jarodise, that sends the current block to an AI model and inserts the reply underneath.
+- MIT, as stated in the project\'s [README](https://github.com/jarodise/logseq-copilot#readme) and [package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json). The repository has no separate LICENSE file.
+- In Logseq, open Plugins, then Marketplace, and install Logseq Copilot by jarodise. Or download the zip from [GitHub Releases](https://github.com/jarodise/logseq-copilot/releases). Then enter endpoint, model and key and verify the connection.
+- ${starsFor('en')('logseq-copilot', 'bare')} stars on [its GitHub repository](https://github.com/jarodise/logseq-copilot). The count changes, so check the repository for the current figure.
+- Yes. If a block contains only a page link, the plugin sends that page\'s top-level blocks and their direct children as the prompt.
+- Both add AI to a notes app, for different hosts. logseq-copilot works on single blocks in Logseq. Copilot for Obsidian offers chat, agents and vault search, and has about ${starsFor('en')('copilot-for-obsidian', 'bare')} GitHub stars against ${starsFor('en')('logseq-copilot', 'bare')}.
+- Is logseq-copilot still maintained?
+- There has been no update since ${formatDisplayDate('2025-01-10', 'en')}, and the latest release is v0.7.5 from ${formatDisplayDate('2024-12-24', 'en')}. It may be unmaintained, so check the open issues before relying on it.
+- Does Logseq have built-in AI?
+- No. Logseq has no built-in language model. You add AI through a community plugin such as logseq-copilot, or through the optional MCP server in the database version.
+- What license is Logseq itself released under?
+- AGPL-3.0, according to the [license file in the Logseq repository](https://github.com/logseq/logseq/blob/master/LICENSE.md). The logseq-copilot plugin is a separate project that states MIT.
+- Why does the connection check fail with Ollama or LM Studio?
+- The plugin\'s settings code requires an endpoint, a model name and a key before it checks. Enter any placeholder text as the key, use the exact model name and make sure the local server is running.
+- How does Logseq differ from Obsidian?
+- Logseq is an open-source outliner built around blocks, licensed AGPL-3.0. Obsidian works with Markdown files and [its app is not open source](https://obsidian.md/license). logseq-copilot runs only in Logseq.
+- Repository, star count and README with features and setup.
+- https://github.com/jarodise/logseq-copilot/blob/main/package.json
+- logseq-copilot package.json
+- https://github.com/jarodise/logseq-copilot/blob/main/settings.js
+- logseq-copilot settings code
+- Settings fields and connection check.
+- https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot
+- Marketplace manifest for the plugin.
+- https://github.com/logseq/logseq/blob/master/LICENSE.md
+- AGPL-3.0 license file of the Logseq app.
+- Official Logseq homepage.
+- logseq-copilot (Quellcode unter [github.com/jarodise/logseq-copilot](https://github.com/jarodise/logseq-copilot)) ist ein Community-Plugin für [Logseq](https://logseq.com), die Outliner-basierte Notiz-App. Es schickt den aktuellen Block an eine OpenAI-kompatible KI-API und fügt die Antwort darunter 
+- logseq-copilot ist ein kostenloses Logseq-Plugin für Ollama, LM Studio und Cloud-Modelle. Einrichtung, Lizenz, letztes Update und andere KI-Plugins.
+- **Warnung: logseq-copilot wurde seit dem ${formatDisplayDate('2025-01-10', 'de')} nicht aktualisiert (neuestes Release v0.7.5 vom ${formatDisplayDate('2024-12-24', 'de')}) und wird möglicherweise nicht mehr gepflegt. Prüfen Sie vor dem Einsatz, ob es mit Ihrer Logseq-Version funktioniert.** logseq-c
+- logseq-copilot ist ein Community-Plugin für die Notiz-App Logseq vom Entwickler jarodise. Ein Slash-Befehl oder Tastenkürzel schickt den aktuellen Block an ein Modell und fügt die Antwort darunter ein. Ja, es arbeitet mit lokalen Modellen in Ollama und LM Studio über einen OpenAI-kompatiblen Endpunk
+- Community-Plugin des unabhängigen Entwicklers jarodise, kein offizielles Logseq-Produkt
+- Lizenz: MIT, genannt in README und package.json (keine eigene LICENSE-Datei)
+- Lokale Server: Ollama und LM Studio. Das README nennt auch Google Gemini und x.ai Grok
+- Slash-Befehle /copilot und /copilot1 bis /copilot3 sowie Tastenkürzel
+- Ein Block, der nur einen Seitenlink enthält, sendet den Inhalt dieser Seite an das Modell
+- Im Logseq-Plugin-Marktplatz als Logseq Copilot von jarodise gelistet
+- Neuestes Release v0.7.5 (${formatDisplayDate('2024-12-24', 'de')}), letzter Commit am ${formatDisplayDate('2025-01-10', 'de')}
+- ${starsFor('de')('logseq-copilot', 'bare')} GitHub-Sterne
+- Welche anderen KI-Plugins gibt es für Logseq?
+- Ist Logseq Open Source und hat es eingebaute KI?
+- logseq-copilot ist ein kostenloses Community-Plugin, das den aktuellen Logseq-Block an Ollama, LM Studio oder eine Cloud-API schickt und die Antwort einfügt; letzte Aktualisierung: ${formatDisplayDate('2025-01-10', 'de')}.
+- Sie schreiben etwas in einen Logseq-Block, tippen /copilot, und die Antwort erscheint als neuer Block darunter. Das Modell kann über Ollama oder LM Studio auf Ihrem eigenen Rechner laufen oder bei einem Cloud-Anbieter. Das Plugin wurde lange nicht aktualisiert, testen Sie es also, bevor Sie eine Rou
+- Vom unabhängigen Entwickler jarodise, nicht vom Logseq-Projekt
+- Lizenz: MIT, laut [README](https://github.com/jarodise/logseq-copilot#readme) und [package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json)
+- Lokale Modellserver: [Ollama](https://ollama.com) und [LM Studio](https://lmstudio.ai) über einen OpenAI-kompatiblen Endpunkt
+- Im README genannte Cloud-Anbieter: Google Gemini und x.ai Grok
+- Arbeitet Block für Block: Die Antwort wird als Unterblock des aktuellen Blocks eingefügt
+- Installation über den [Logseq-Marktplatz](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot) oder über GitHub Releases
+- Letzte Aktualisierung: ${formatDisplayDate('2025-01-10', 'de')}. Neuestes Release: v0.7.5
+- ${starsFor('de')('logseq-copilot', 'bare')} GitHub-Sterne: ein kleines Projekt
+- **logseq-copilot ist ein Community-Plugin für [Logseq](https://logseq.com)**, die Outliner-basierte Notiz-App, entwickelt von jarodise. Das [GitHub-Repository](https://github.com/jarodise/logseq-copilot) beschreibt es als Logseq-Plugin zur Anbindung OpenAI-kompatibler Sprachmodelle. Es wird nicht vo
+- Kernfunktion: Slash-Befehle und Tastenkürzel, die den aktuellen Block an ein Modell schicken und die Antwort darunter einfügen
+- Projektgröße: ein kleines Plugin mit ${starsFor('de')('logseq-copilot', 'bare')} GitHub-Sternen, zuletzt aktualisiert am ${formatDisplayDate('2025-01-10', 'de')}
+- **Block als Prompt ausführen**: /copilot tippen oder Ctrl+Shift+H drücken, die Antwort erscheint als Unterblock
+- **Drei eigene System-Prompts**: /copilot1 bis /copilot3 oder Ctrl+Shift+J, K und L
+- **Seite als Kontext**: Enthält ein Block nur einen Seitenlink, werden die Blöcke dieser Seite zum Prompt
+- **Lokale Modelle**: [Ollama](https://ollama.com) (localhost:11434/v1) und [LM Studio](https://lmstudio.ai) (localhost:1234/v1)
+- **Cloud-Modelle**: Das README nennt Google Gemini und x.ai Grok
+- **Einstellungen**: Endpunkt, Schlüssel, Modellname, Temperatur, maximale Antwortlänge und Tastenkürzel
+- Der Seitenabruf liest die Blöcke der obersten Ebene und deren direkte Unterblöcke, keine tieferen Ebenen. Der lokale Server muss bereits laufen; das Plugin lädt und verwaltet keine Modelle.
+- **logseq-copilot wird innerhalb von Logseq installiert, also muss [Logseq](https://logseq.com) zuerst vorhanden sein.** Das Plugin steht im [Logseq-Marktplatz](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot). Alternativ laden Sie die ZIP-Datei von der [GitHub-Releases-Seit
+- Plugins öffnen, dann Marketplace, nach Logseq Copilot von jarodise suchen und installieren.
+- Lokal Ollama oder den LM-Studio-Server starten und den genauen Modellnamen notieren.
+- 3. Einstellungen ausfüllen
+- Endpunkt, Modellname und API-Schlüssel. Lokal genügt ein beliebiger Platzhalter als Schlüssel.
+- Verify Connection einschalten, dann in einem Block /copilot eingeben.
+- Laut README darf der Schlüssel bei lokalen Anbietern leer bleiben. Der Einstellungscode prüft die Verbindung aber nur, wenn Endpunkt, Schlüssel und Modell ausgefüllt sind, und ohne erfolgreiche Prüfung laufen die Befehle nicht. PromptQuorum hat das Plugin nicht in Logseq getestet, auch nicht mit DB-
+- Logseq-Marktplatz oder GitHub Releases
+- Slash-Befehle und Tastenkürzel für einzelne Blöcke oder eine verlinkte Seite
+- Chat, Agenten (nur Desktop), die Dateien anlegen können, und Vault-Suche
+- ${starsFor('de')('logseq-copilot', 'bare')} GitHub-Sterne
+- Rund ${starsFor('de')('copilot-for-obsidian', 'bare')} GitHub-Sterne
+- ${formatDisplayDate('2025-01-10', 'de')}
+- Release 4.1.2, ${formatDisplayDate('2026-12-09', 'de')}
+- Logseq selbst hat kein eingebautes Sprachmodell; die Datenbankversion bietet einen optionalen MCP-Server für externe KI-Programme. logseq-copilot ist der schlankere Weg direkt im Block. Wenn Sie Obsidian nutzen, siehe die [Copilot for Obsidian Review](/de/power-local-llm/copilot-for-obsidian-review)
+- Sie führen Notizen in Logseq und möchten einzelne Blöcke oder Seiten von einem Modell bearbeiten lassen
+- Sie möchten ein lokales Modell in Ollama oder LM Studio ohne Cloud-Konto nutzen
+- Sie sind bereit, ein älteres Plugin zu testen und den Endpunkt selbst einzutragen
+- Sie möchten ein kleines Werkzeug, das nur die Antwort unter Ihren Block setzt
+- Sie nutzen Logseq nicht; dieses Plugin funktioniert nur in Logseq
+- Sie nutzen Obsidian; siehe die [Copilot for Obsidian Review](/de/power-local-llm/copilot-for-obsidian-review)
+- Sie brauchen ein Chatfenster, eine Suche über den ganzen Graphen oder einen Agenten; nichts davon ist dokumentiert
+- Sie brauchen ein gepflegtes Plugin: Seit dem ${formatDisplayDate('2025-01-10', 'de')} gab es keine Aktualisierung
+- Welche anderen KI-Plugins gibt es für Logseq?
+- **Der Logseq-Marktplatz listet neben logseq-copilot mehrere KI-Plugins.** Die Tabelle zeigt das neueste Release und die Unterstützung lokaler Modelle laut Projektangaben. PromptQuorum hat keines davon getestet.
+- [logseq-copilot](https://github.com/jarodise/logseq-copilot)
+- v0.7.5, ${formatDisplayDate('2024-12-24', 'de')}
+- [Copilot (chhabrakadabra)](https://github.com/chhabrakadabra/logseq-plugin-copilot)
+- v0.1.2, ${formatDisplayDate('2025-05-09', 'de')}
+- Ollama-Beispiel, OpenAI-kompatibel
+- [ollama-logseq](https://github.com/omagdy7/ollama-logseq)
+- v1.1.6, ${formatDisplayDate('2025-02-03', 'de')}
+- [Logseq LLM](https://github.com/eugene-kamenev/logseq-llm-plugin)
+- v1.0.2, ${formatDisplayDate('2026-04-10', 'de')}
+- [AI Chat Assistant](https://github.com/albilu/logseq-ai-chat-assistant)
+- v0.3.3, ${formatDisplayDate('2026-06-05', 'de')}
+- [GPT-3 OpenAI](https://github.com/briansunter/logseq-plugin-gpt3-openai)
+- v1.14.2, ${formatDisplayDate('2024-10-09', 'de')}
+- Keine Angabe; eigener Endpunkt
+- Jedes Release in dieser Tabelle ist älter als drei Monate, prüfen Sie daher jedes Repository vor dem Einsatz. Zwei Einträge heißen ähnlich: Copilot von chhabrakadabra und Logseq Copilot von jarodise sind verschiedene Plugins.
+- Ist Logseq Open Source und hat es eingebaute KI?
+- **Logseq ist Open Source unter [AGPL-3.0](https://github.com/logseq/logseq/blob/master/LICENSE.md), logseq-copilot ist ein eigenes Projekt mit MIT-Lizenz.** Die Logseq-App hat kein eingebautes Sprachmodell.
+- Notizen: ein lokal ausgerichteter Outliner, der Ihre Daten auf Ihrem Gerät hält
+- KI: über Community-Plugins oder in der Datenbankversion über einen optionalen MCP-Server für externe KI-Programme
+- Datenbankversion: Das Desktop-Release 2.0.4 (${formatDisplayDate('2026-12-04', 'de')}) ist als Beta-Test gekennzeichnet, und das [README](https://github.com/logseq/logseq#readme) warnt vor möglichem Datenverlust
+- Mehr dazu in der [Logseq Review](/de/power-local-llm/logseq-review)
+- Die anderen KI-Plugins für Logseq stehen in der Tabelle oben. Auf einer anderen Notiz-App ist [Copilot for Obsidian](/de/power-local-llm/copilot-for-obsidian-review) das nächstliegende Tool, das PromptQuorum besprochen hat.
+- **[Copilot for Obsidian Review](/de/power-local-llm/copilot-for-obsidian-review)**: ein KI-Plugin für Obsidian mit Chatansicht, Agenten und Vault-Suche.
+- Die meiste Verwirrung um logseq-copilot entsteht durch ähnliche Projektnamen und durch die Erwartung eines vollwertigen Chat-Assistenten.
+- Fehler 2: Ein anderes Copilot-Plugin aus dem Marktplatz installieren
+- Der Marktplatz listet sowohl Logseq Copilot von jarodise als auch ein Plugin namens Copilot von chhabrakadabra. Diese Review behandelt das Plugin von jarodise. Prüfen Sie vor der Installation den Autorennamen.
+- logseq-copilot nimmt einen Block oder eine verlinkte Seite, schickt ihn an das Modell und fügt die Antwort ein. Dokumentiert sind weder ein Chatverlauf noch eine Suche über den Graphen noch ein Agent, der Dateien bearbeitet.
+- logseq-copilot ist ein Community-Plugin des Entwicklers jarodise für die Notiz-App Logseq, das den aktuellen Block an ein KI-Modell schickt und die Antwort darunter einfügt.
+- MIT, laut [README](https://github.com/jarodise/logseq-copilot#readme) und [package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json) des Projekts. Das Repository hat keine eigene LICENSE-Datei.
+- Öffnen Sie in Logseq Plugins, dann Marketplace, und installieren Sie Logseq Copilot von jarodise. Oder laden Sie die ZIP-Datei von [GitHub Releases](https://github.com/jarodise/logseq-copilot/releases). Danach Endpunkt, Modell und Schlüssel eintragen und die Verbindung prüfen.
+- ${starsFor('de')('logseq-copilot', 'bare')} Sterne im [GitHub-Repository](https://github.com/jarodise/logseq-copilot). Die Zahl ändert sich, den aktuellen Stand zeigt das Repository.
+- Ja. Enthält ein Block nur einen Seitenlink, sendet das Plugin die Blöcke der obersten Ebene dieser Seite samt direkten Unterblöcken als Prompt.
+- Beide bringen KI in eine Notiz-App, aber in verschiedene. logseq-copilot arbeitet mit einzelnen Blöcken in Logseq. Copilot for Obsidian bietet Chat, Agenten und Vault-Suche und hat rund ${starsFor('de')('copilot-for-obsidian', 'bare')} GitHub-Sterne gegenüber ${starsFor('de')('logseq-copilot', 'bare
+- Wird logseq-copilot noch gepflegt?
+- Seit dem ${formatDisplayDate('2025-01-10', 'de')} gab es keine Aktualisierung, das neueste Release ist v0.7.5 vom ${formatDisplayDate('2024-12-24', 'de')}. Möglicherweise wird es nicht mehr gepflegt; prüfen Sie vor dem Einsatz die offenen Issues.
+- Hat Logseq eingebaute KI?
+- Nein. Logseq hat kein eingebautes Sprachmodell. KI kommt über ein Community-Plugin wie logseq-copilot oder über den optionalen MCP-Server der Datenbankversion hinzu.
+- Unter welcher Lizenz steht Logseq selbst?
+- AGPL-3.0, laut der [Lizenzdatei im Logseq-Repository](https://github.com/logseq/logseq/blob/master/LICENSE.md). Das Plugin logseq-copilot ist ein eigenes Projekt, das MIT angibt.
+- Warum schlägt die Verbindungsprüfung mit Ollama oder LM Studio fehl?
+- Der Einstellungscode des Plugins verlangt Endpunkt, Modellname und Schlüssel, bevor er prüft. Tragen Sie einen beliebigen Platzhalter als Schlüssel ein, verwenden Sie den genauen Modellnamen und starten Sie den lokalen Server.
+- Was sind die Vorteile von Logseq gegenüber Obsidian?
+- Logseq ist ein quelloffener, blockbasierter Outliner unter AGPL-3.0. Obsidian arbeitet mit Markdown-Dateien, und [die App ist nicht quelloffen](https://obsidian.md/license). Welches besser passt, hängt davon ab, ob Sie in Blöcken oder in Dokumenten arbeiten. logseq-copilot läuft nur in Logseq.
+- Repository, Sternezahl und README mit Funktionen und Einrichtung.
+- https://github.com/jarodise/logseq-copilot/blob/main/package.json
+- logseq-copilot package.json
+- https://github.com/jarodise/logseq-copilot/blob/main/settings.js
+- Einstellungscode von logseq-copilot
+- Einstellungsfelder und Verbindungsprüfung.
+- Release-Dateien und Daten.
+- https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot
+- Eintrag im Logseq-Marktplatz
+- Marktplatz-Manifest des Plugins.
+- https://github.com/logseq/logseq/blob/master/LICENSE.md
+- AGPL-3.0-Lizenzdatei der Logseq-App.
+- Offizielle Startseite von Logseq.
+- logseq-copilot (code source sur [github.com/jarodise/logseq-copilot](https://github.com/jarodise/logseq-copilot)) est un plugin communautaire pour [Logseq](https://logseq.com), l'application de notes en plan. Il envoie le bloc courant à une API d'IA compatible OpenAI et insère la réponse en dessous.
+- logseq-copilot est un plugin Logseq gratuit pour Ollama, LM Studio ou des modèles cloud. Configuration, licence, dernière mise à jour et alternatives.
+- **Attention : logseq-copilot n'a pas été mis à jour depuis le ${formatDisplayDate('2025-01-10', 'fr')} (dernière release v0.7.5 du ${formatDisplayDate('2024-12-24', 'fr')}) ; il n'est peut-être plus maintenu. Vérifiez qu'il fonctionne avec votre version de Logseq avant de vous y fier.** logseq-copil
+- logseq-copilot est un plugin communautaire pour l'application de notes Logseq, développé par jarodise. Une commande slash ou un raccourci envoie le bloc courant à un modèle et insère la réponse en dessous. Oui, il fonctionne avec des modèles locaux dans Ollama et LM Studio via un point d'accès compa
+- Plugin communautaire du développeur indépendant jarodise, pas un produit officiel de Logseq
+- Licence : MIT, indiquée dans le README et package.json (pas de fichier LICENSE séparé)
+- Serveurs locaux : Ollama et LM Studio. Le README cite aussi Google Gemini et x.ai Grok
+- Commandes slash /copilot et /copilot1 à /copilot3, plus des raccourcis clavier
+- Un bloc contenant seulement un lien de page envoie le contenu de cette page au modèle
+- Présent dans la marketplace de Logseq sous le nom Logseq Copilot, par jarodise
+- Dernière release v0.7.5 (${formatDisplayDate('2024-12-24', 'fr')}), dernier commit le ${formatDisplayDate('2025-01-10', 'fr')}
+- ${starsFor('fr')('logseq-copilot', 'bare')} étoiles GitHub
+- Quels autres plugins d\'IA existent pour Logseq ?
+- Logseq est-il open source et intègre-t-il de l\'IA ?
+- logseq-copilot est un plugin communautaire gratuit qui envoie le bloc Logseq courant à Ollama, LM Studio ou une API cloud et insère la réponse ; dernière mise à jour le ${formatDisplayDate('2025-01-10', 'fr')}.
+- Vous écrivez dans un bloc Logseq, tapez /copilot, et la réponse apparaît dans un nouveau bloc en dessous. Le modèle peut tourner sur votre ordinateur via Ollama ou LM Studio, ou chez un fournisseur cloud. Le plugin n\'a pas été mis à jour depuis longtemps : testez-le avant d\'en faire une habitude.
+- Développé par jarodise, indépendant, et non par le projet Logseq
+- Licence : MIT, selon le [README](https://github.com/jarodise/logseq-copilot#readme) et [package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json)
+- Serveurs de modèles locaux : [Ollama](https://ollama.com) et [LM Studio](https://lmstudio.ai) via un point d\'accès compatible OpenAI
+- Fournisseurs cloud cités dans le README : Google Gemini et x.ai Grok
+- Fonctionne bloc par bloc : la réponse est insérée sous le bloc courant
+- Installation depuis la [marketplace Logseq](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot) ou GitHub Releases
+- Dernière mise à jour : ${formatDisplayDate('2025-01-10', 'fr')}. Dernière release : v0.7.5
+- ${starsFor('fr')('logseq-copilot', 'bare')} étoiles GitHub : un petit projet
+- **logseq-copilot est un plugin communautaire pour [Logseq](https://logseq.com)**, l\'application de notes en plan, développé par jarodise. Son [dépôt GitHub](https://github.com/jarodise/logseq-copilot) le présente comme un plugin Logseq qui s\'intègre à des modèles de langage compatibles OpenAI. Le 
+- Fonction principale : des commandes slash et des raccourcis qui envoient le bloc courant à un modèle et insèrent la réponse en dessous
+- Taille du projet : un petit plugin avec ${starsFor('fr')('logseq-copilot', 'bare')} étoiles GitHub, mis à jour pour la dernière fois le ${formatDisplayDate('2025-01-10', 'fr')}
+- **Exécuter un bloc comme prompt** : tapez /copilot ou Ctrl+Shift+H, la réponse s\'ajoute en bloc enfant
+- **Trois prompts système personnalisés** : /copilot1 à /copilot3, ou Ctrl+Shift+J, K et L
+- **Page comme contexte** : si un bloc ne contient qu\'un lien de page, les blocs de cette page deviennent le prompt
+- **Modèles locaux** : [Ollama](https://ollama.com) (localhost:11434/v1) et [LM Studio](https://lmstudio.ai) (localhost:1234/v1)
+- **Modèles cloud** : le README cite Google Gemini et x.ai Grok
+- **Réglages** : point d\'accès, clé, nom du modèle, température, longueur maximale de réponse et raccourcis
+- La lecture d\'une page porte sur ses blocs de premier niveau et leurs enfants directs, pas plus profond. Le serveur local doit déjà tourner ; le plugin ne télécharge ni ne gère de modèles.
+- **logseq-copilot s\'installe dans Logseq, qui doit donc être installé au préalable : [logseq.com](https://logseq.com).** Le plugin figure dans la [marketplace Logseq](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot). Vous pouvez aussi télécharger le zip sur la [page GitHub 
+- Ouvrez Plugins puis Marketplace, cherchez Logseq Copilot de jarodise et installez-le.
+- En local, démarrez Ollama ou le serveur LM Studio et notez le nom exact du modèle.
+- Point d\'accès, nom du modèle et clé API. En local, une valeur quelconque suffit comme clé.
+- Activez Verify Connection puis tapez /copilot dans un bloc.
+- Selon le README, la clé peut rester vide pour les fournisseurs locaux, mais le code des réglages ne teste la connexion que si le point d\'accès, la clé et le modèle sont remplis, et les commandes restent bloquées sans ce test réussi. PromptQuorum n\'a pas testé le plugin dans Logseq, y compris avec 
+- Marketplace Logseq ou GitHub Releases
+- Commandes slash et raccourcis sur un bloc ou une page liée
+- Chat, agents (ordinateur seulement) capables de créer des fichiers, recherche dans le coffre
+- ${starsFor('fr')('logseq-copilot', 'bare')} étoiles GitHub
+- Environ ${starsFor('fr')('copilot-for-obsidian', 'bare')} étoiles GitHub
+- ${formatDisplayDate('2025-01-10', 'fr')}
+- Release 4.1.2, ${formatDisplayDate('2026-12-09', 'fr')}
+- Logseq n\'intègre pas de modèle de langage ; sa version base de données propose un serveur MCP optionnel pour des clients d\'IA externes. logseq-copilot est une voie plus légère, directement dans un bloc. Si vous utilisez Obsidian, voyez la [review de Copilot for Obsidian](/fr/power-local-llm/copilo
+- Vous prenez vos notes dans Logseq et voulez traiter des blocs ou des pages avec un modèle
+- Vous voulez un modèle local dans Ollama ou LM Studio sans compte cloud
+- Vous acceptez de tester un plugin ancien et de saisir vous-même le point d\'accès
+- Vous voulez un petit outil qui ajoute seulement la réponse sous votre bloc
+- Vous n\'utilisez pas Logseq : ce plugin ne fonctionne que dans Logseq
+- Vous utilisez Obsidian : voyez la [review de Copilot for Obsidian](/fr/power-local-llm/copilot-for-obsidian-review)
+- Vous avez besoin d\'une fenêtre de chat, d\'une recherche dans tout le graphe ou d\'un agent : rien de cela n\'est documenté
+- Vous avez besoin d'un plugin maintenu : aucune mise à jour depuis le ${formatDisplayDate('2025-01-10', 'fr')}
+- Quels autres plugins d\'IA existent pour Logseq ?
+- **La marketplace de Logseq propose plusieurs plugins d\'IA en plus de logseq-copilot.** Le tableau indique la dernière release et la prise en charge des modèles locaux déclarée par chaque projet. PromptQuorum n\'en a testé aucun.
+- [logseq-copilot](https://github.com/jarodise/logseq-copilot)
+- v0.7.5, ${formatDisplayDate('2024-12-24', 'fr')}
+- [Copilot (chhabrakadabra)](https://github.com/chhabrakadabra/logseq-plugin-copilot)
+- v0.1.2, ${formatDisplayDate('2025-05-09', 'fr')}
+- Exemple Ollama, compatible OpenAI
+- [ollama-logseq](https://github.com/omagdy7/ollama-logseq)
+- v1.1.6, ${formatDisplayDate('2025-02-03', 'fr')}
+- [Logseq LLM](https://github.com/eugene-kamenev/logseq-llm-plugin)
+- v1.0.2, ${formatDisplayDate('2026-04-10', 'fr')}
+- [AI Chat Assistant](https://github.com/albilu/logseq-ai-chat-assistant)
+- v0.3.3, ${formatDisplayDate('2026-06-05', 'fr')}
+- [GPT-3 OpenAI](https://github.com/briansunter/logseq-plugin-gpt3-openai)
+- v1.14.2, ${formatDisplayDate('2024-10-09', 'fr')}
+- Non précisé ; point d\'accès libre
+- Toutes les releases de ce tableau ont plus de trois mois : vérifiez chaque dépôt avant de vous y fier. Deux noms se ressemblent : Copilot de chhabrakadabra et Logseq Copilot de jarodise sont deux plugins différents.
+- Logseq est-il open source et intègre-t-il de l\'IA ?
+- **Logseq est open source sous [AGPL-3.0](https://github.com/logseq/logseq/blob/master/LICENSE.md), tandis que logseq-copilot est un projet distinct sous MIT.** L\'application Logseq n\'intègre pas de modèle de langage.
+- Notes : un outil en plan orienté local, qui garde vos données sur votre appareil
+- IA : via des plugins communautaires, ou un serveur MCP optionnel pour des clients d\'IA externes dans la version base de données
+- Version base de données : la release de bureau 2.0.4 (${formatDisplayDate('2026-12-04', 'fr')}) est marquée en test bêta et le [README](https://github.com/logseq/logseq#readme) avertit d'un risque de perte de données
+- Plus de détails dans la [review de Logseq](/fr/power-local-llm/logseq-review)
+- Les autres plugins d\'IA pour Logseq figurent dans le tableau ci-dessus. Sur une autre application, l\'outil le plus proche que PromptQuorum a passé en revue est [Copilot for Obsidian](/fr/power-local-llm/copilot-for-obsidian-review).
+- **[Review de Copilot for Obsidian](/fr/power-local-llm/copilot-for-obsidian-review)** : un plugin d\'IA pour Obsidian avec chat, agents et recherche dans le coffre.
+- La confusion autour de logseq-copilot vient surtout de noms de projets proches et de l\'attente d\'un assistant de chat complet.
+- Erreur 2 : installer un autre plugin Copilot depuis la marketplace
+- La marketplace propose Logseq Copilot de jarodise et aussi un plugin nommé Copilot, de chhabrakadabra. Cette review porte sur celui de jarodise. Vérifiez le nom de l\'auteur avant d\'installer.
+- logseq-copilot prend un bloc ou une page liée, l\'envoie au modèle et insère la réponse. Il ne documente ni historique de chat, ni recherche dans le graphe, ni agent qui modifie des fichiers.
+- logseq-copilot est un plugin communautaire du développeur jarodise pour l\'application de notes Logseq ; il envoie le bloc courant à un modèle d\'IA et insère la réponse en dessous.
+- MIT, selon le [README](https://github.com/jarodise/logseq-copilot#readme) et le fichier [package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json) du projet. Le dépôt ne contient pas de fichier LICENSE séparé.
+- Dans Logseq, ouvrez Plugins puis Marketplace et installez Logseq Copilot de jarodise. Ou téléchargez le zip sur [GitHub Releases](https://github.com/jarodise/logseq-copilot/releases). Saisissez ensuite le point d\'accès, le modèle et la clé, puis vérifiez la connexion.
+- ${starsFor('fr')('logseq-copilot', 'bare')} étoiles sur [son dépôt GitHub](https://github.com/jarodise/logseq-copilot). Ce chiffre évolue : consultez le dépôt.
+- Oui. Si un bloc ne contient qu\'un lien de page, le plugin envoie comme prompt les blocs de premier niveau de cette page et leurs enfants directs.
+- Les deux ajoutent de l'IA à une application de notes différente. logseq-copilot travaille bloc par bloc dans Logseq. Copilot for Obsidian offre chat, agents et recherche dans le coffre, avec environ ${starsFor('fr')('copilot-for-obsidian', 'bare')} étoiles GitHub contre ${starsFor('fr')('logseq-copi
+- logseq-copilot est-il encore maintenu ?
+- Aucune mise à jour depuis le ${formatDisplayDate('2025-01-10', 'fr')} ; la dernière release est la v0.7.5 du ${formatDisplayDate('2024-12-24', 'fr')}. Il n'est peut-être plus maintenu : consultez les issues ouvertes avant de vous y fier.
+- Logseq intègre-t-il de l\'IA ?
+- Non. Logseq n\'a pas de modèle de langage intégré. L\'IA passe par un plugin communautaire comme logseq-copilot ou par le serveur MCP optionnel de la version base de données.
+- Sous quelle licence Logseq est-il publié ?
+- AGPL-3.0, selon le [fichier de licence du dépôt Logseq](https://github.com/logseq/logseq/blob/master/LICENSE.md). Le plugin logseq-copilot est un projet distinct qui indique MIT.
+- Pourquoi la vérification échoue-t-elle avec Ollama ou LM Studio ?
+- Le code des réglages exige un point d\'accès, un nom de modèle et une clé avant de tester. Saisissez une valeur quelconque comme clé, utilisez le nom exact du modèle et vérifiez que le serveur local tourne.
+- En quoi Logseq diffère-t-il d\'Obsidian ?
+- Logseq est un outil en plan open source, organisé en blocs, sous AGPL-3.0. Obsidian travaille avec des fichiers Markdown et [son application n\'est pas open source](https://obsidian.md/license). logseq-copilot ne fonctionne que dans Logseq.
+- Dépôt, nombre d\'étoiles et README avec fonctions et configuration.
+- https://github.com/jarodise/logseq-copilot/blob/main/package.json
+- package.json de logseq-copilot
+- https://github.com/jarodise/logseq-copilot/blob/main/settings.js
+- Code des réglages de logseq-copilot
+- Champs de réglage et test de connexion.
+- Fichiers et dates des releases.
+- https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot
+- Fiche dans la marketplace Logseq
+- https://github.com/logseq/logseq/blob/master/LICENSE.md
+- Fichier de licence AGPL-3.0 de l\'application.
+- Page d\'accueil officielle de Logseq.
+- logseq-copilot（ソースコードは[github.com/jarodise/logseq-copilot](https://github.com/jarodise/logseq-copilot)）は、アウトライナー型ノートアプリ[Logseq](https://logseq.com)向けのコミュニティプラグインです。現在のブロックをOpenAI互換のAI APIに送り、返答を下に挿入します。[Ollama](https://ollama.com)や[LM Studio](https://lmstudio.ai)などのローカルサーバーで動作し、READMEにはGoogle Gemini
+- logseq-copilotはOllama、LM Studio、クラウドモデルに対応する無料のLogseqプラグインです。設定、ライセンス、最終更新、他のAIプラグインを解説。
+- **注意：logseq-copilotは${formatDisplayDate('2025-01-10', 'ja')}以降更新がありません（最新リリースは${formatDisplayDate('2024-12-24', 'ja')}のv0.7.5）。メンテナンスされていない可能性があるため、お使いのLogseqで動くことを確認してから利用してください。** logseq-copilotはノートアプリ[Logseq](https://logseq.com)向けの無料コミュニティプラグインです。現在のブロックを[Ollama](https://ollama.com)や[LM Studio](h
+- logseq-copilotは、開発者jarodiseによるLogseq向けコミュニティプラグインです。スラッシュコマンドやホットキーで現在のブロックをモデルに送り、返答を下に挿入します。OpenAI互換エンドポイントを通じて、OllamaやLM Studioのローカルモデルにも対応します。最終更新は${formatDisplayDate('2025-01-10', 'ja')}です。
+- 独立開発者jarodiseのコミュニティプラグインで、Logseq公式製品ではありません
+- ライセンス：MIT（READMEとpackage.jsonに記載、独立したLICENSEファイルはなし）
+- ローカルサーバー：OllamaとLM Studio。READMEにはGoogle Geminiとx.ai Grokも記載
+- スラッシュコマンド /copilot、/copilot1〜/copilot3とホットキー
+- ページリンクだけのブロックは、そのページの内容をモデルに送ります
+- Logseqのプラグインマーケットプレイスにjarodise作「Logseq Copilot」として掲載
+- 最新リリースv0.7.5（${formatDisplayDate('2024-12-24', 'ja')}）、最終コミット${formatDisplayDate('2025-01-10', 'ja')}
+- GitHubスター ${starsFor('ja')('logseq-copilot', 'bare')}
+- Logseqには他にどんなAIプラグインがありますか？
+- Logseqはオープンソースですか？AIは内蔵されていますか？
+- logseq-copilotは、現在のLogseqブロックをOllama、LM Studio、またはクラウドAPIに送って返答を挿入する無料のコミュニティプラグインで、最終更新は${formatDisplayDate('2025-01-10', 'ja')}です。
+- Logseqのブロックに文章を書いて/copilotと入力すると、下に新しいブロックとして回答が現れます。モデルはOllamaやLM Studioを使って自分のPCで動かすことも、クラウド事業者を使うこともできます。長く更新されていないため、日常的に使う前に動作を試してください。
+- Logseqプロジェクトではなく、独立開発者jarodiseが開発
+- ライセンス：MIT（[README](https://github.com/jarodise/logseq-copilot#readme)と[package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json)に記載）
+- ローカルモデルサーバー：OpenAI互換エンドポイント経由の[Ollama](https://ollama.com)と[LM Studio](https://lmstudio.ai)
+- READMEに記載のクラウド事業者：Google Geminiとx.ai Grok
+- ブロック単位で動作し、返答は現在のブロックの子ブロックとして挿入
+- [Logseqマーケットプレイス](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot)またはGitHub Releasesからインストール
+- 最終更新：${formatDisplayDate('2025-01-10', 'ja')}。最新リリース：v0.7.5
+- GitHubスター ${starsFor('ja')('logseq-copilot', 'bare')}：小規模なプロジェクト
+- **logseq-copilotは、アウトライナー型ノートアプリ[Logseq](https://logseq.com)向けのコミュニティプラグイン**で、開発者はjarodiseです。[GitHubリポジトリ](https://github.com/jarodise/logseq-copilot)では、OpenAI互換のLLMと連携するLogseqプラグインと説明されています。Logseqプロジェクトが開発・公開しているものではありません。
+- 中心機能：現在のブロックをモデルに送り、返答を下に挿入するスラッシュコマンドとホットキー
+- 規模：GitHubスター ${starsFor('ja')('logseq-copilot', 'bare')} の小さなプラグインで、最終更新は${formatDisplayDate('2025-01-10', 'ja')}
+- **ブロックをプロンプトとして実行**：/copilotかCtrl+Shift+Hで、返答が子ブロックに追加されます
+- **カスタムシステムプロンプト3つ**：/copilot1〜/copilot3、またはCtrl+Shift+J・K・L
+- **ページを文脈に利用**：ブロックがページリンクだけの場合、そのページのブロックがプロンプトになります
+- **ローカルモデル**：[Ollama](https://ollama.com)（localhost:11434/v1）と[LM Studio](https://lmstudio.ai)（localhost:1234/v1）
+- **クラウドモデル**：READMEにはGoogle Geminiとx.ai Grokを記載
+- **設定項目**：エンドポイント、キー、モデル名、temperature、最大応答長、ホットキー
+- ページ取得で読むのは最上位ブロックとその直下の子ブロックまでです。ローカルサーバーは事前に起動しておく必要があり、プラグインはモデルのダウンロードや管理を行いません。
+- **logseq-copilotはLogseq内にインストールするため、先に[Logseq](https://logseq.com)が必要です。** プラグインは[Logseqマーケットプレイス](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot)に掲載されています。[GitHub Releasesページ](https://github.com/jarodise/logseq-copilot/releases)からzipを入手することもできます。
+- PluginsからMarketplaceを開き、jarodiseのLogseq Copilotを検索してインストールします。
+- ローカルではOllamaかLM Studioのサーバーを起動し、正確なモデル名を控えます。
+- エンドポイント、モデル名、APIキー。ローカルではキーに任意の文字列を入力します。
+- Verify Connectionをオンにし、ブロックで/copilotと入力します。
+- READMEではローカル事業者のキーは空欄でよいとされていますが、設定コードはエンドポイント、キー、モデルがすべて入力されている場合のみ接続を確認し、確認に成功するまでコマンドは動きません。PromptQuorumは、DBグラフを含めてLogseq上でのテストをしていません。マーケットプレイスのマニフェストには、一部の他プラグインが設定しているsupportsDBフラグがありません。
+- LogseqマーケットプレイスまたはGitHub Releases
+- ブロックやリンク先ページに使うスラッシュコマンドとホットキー
+- チャット、ファイルを作成できるエージェント（デスクトップのみ）、Vault検索
+- GitHubスター ${starsFor('ja')('logseq-copilot', 'bare')}
+- GitHubスター約${starsFor('ja')('copilot-for-obsidian', 'bare')}
+- ${formatDisplayDate('2025-01-10', 'ja')}
+- リリース4.1.2、${formatDisplayDate('2026-12-09', 'ja')}
+- Logseq本体には言語モデルが組み込まれていません。データベース版には外部AIクライアント向けのMCPサーバーがオプションであります。logseq-copilotはブロック内で使える軽量な方法です。Obsidianをお使いの場合は[Copilot for Obsidianレビュー](/ja/power-local-llm/copilot-for-obsidian-review)をご覧ください。
+- Logseqでノートを書き、ブロックやページ単位でモデルに処理させたい
+- クラウドアカウントなしでOllamaやLM Studioのローカルモデルを使いたい
+- 古いプラグインを試し、エンドポイントを自分で設定できる
+- ブロックの下に返答を追加するだけの小さなツールがほしい
+- Logseqを使っていない場合。このプラグインはLogseq内でのみ動作します
+- Obsidianを使っている場合は[Copilot for Obsidianレビュー](/ja/power-local-llm/copilot-for-obsidian-review)をご覧ください
+- チャット画面、グラフ全体の検索、エージェントが必要な場合。いずれも記載がありません
+- メンテナンスされたプラグインが必要な場合。${formatDisplayDate('2025-01-10', 'ja')}以降更新がありません
+- Logseqには他にどんなAIプラグインがありますか？
+- **Logseqマーケットプレイスには、logseq-copilot以外にもAIプラグインがあります。** 表は各プロジェクトが示す最新リリースとローカルモデル対応です。PromptQuorumはいずれもテストしていません。
+- [logseq-copilot](https://github.com/jarodise/logseq-copilot)
+- v0.7.5, ${formatDisplayDate('2024-12-24', 'ja')}
+- [Copilot (chhabrakadabra)](https://github.com/chhabrakadabra/logseq-plugin-copilot)
+- v0.1.2, ${formatDisplayDate('2025-05-09', 'ja')}
+- [ollama-logseq](https://github.com/omagdy7/ollama-logseq)
+- v1.1.6, ${formatDisplayDate('2025-02-03', 'ja')}
+- [Logseq LLM](https://github.com/eugene-kamenev/logseq-llm-plugin)
+- v1.0.2, ${formatDisplayDate('2026-04-10', 'ja')}
+- [AI Chat Assistant](https://github.com/albilu/logseq-ai-chat-assistant)
+- v0.3.3, ${formatDisplayDate('2026-06-05', 'ja')}
+- [GPT-3 OpenAI](https://github.com/briansunter/logseq-plugin-gpt3-openai)
+- v1.14.2, ${formatDisplayDate('2024-10-09', 'ja')}
+- この表のリリースはすべて3か月以上前のものです。利用前に各リポジトリを確認してください。名前が似ていますが、chhabrakadabraのCopilotとjarodiseのLogseq Copilotは別のプラグインです。
+- Logseqはオープンソースですか？AIは内蔵されていますか？
+- **Logseqは[AGPL-3.0](https://github.com/logseq/logseq/blob/master/LICENSE.md)のオープンソースで、logseq-copilotはMITライセンスの別プロジェクトです。** Logseqアプリに言語モデルは内蔵されていません。
+- ノート：データを端末に保存するローカル重視のアウトライナー
+- AI：コミュニティプラグイン、またはデータベース版の外部AIクライアント向けオプションMCPサーバー
+- データベース版：デスクトップ版2.0.4（${formatDisplayDate('2026-12-04', 'ja')}）はベータテストとされ、[README](https://github.com/logseq/logseq#readme)はデータ消失の可能性を警告しています
+- 詳しくは[Logseqレビュー](/ja/power-local-llm/logseq-review)をご覧ください
+- Logseqの他のAIプラグインは上の表にまとめています。別のノートアプリでは、PromptQuorumがレビューした中で最も近いのは[Copilot for Obsidian](/ja/power-local-llm/copilot-for-obsidian-review)です。
+- **[Copilot for Obsidianレビュー](/ja/power-local-llm/copilot-for-obsidian-review)**：チャット画面、エージェント、Vault検索を備えたObsidian向けAIプラグイン。
+- logseq-copilotに関する混乱の多くは、似た名前のプロジェクトと、本格的なチャットアシスタントを期待することから生じます。
+- 誤り2：マーケットプレイスから別のCopilotプラグインを入れてしまう
+- マーケットプレイスにはjarodiseのLogseq Copilotのほか、chhabrakadabraのCopilotというプラグインもあります。このレビューはjarodise版を扱います。インストール前に作者名を確認してください。
+- logseq-copilotは1つのブロックまたはリンク先ページをモデルに送り、返答を挿入します。チャット履歴、グラフ全体の検索、ファイルを編集するエージェントは記載されていません。
+- logseq-copilotは開発者jarodiseによるLogseq向けコミュニティプラグインで、現在のブロックをAIモデルに送り、返答を下に挿入します。
+- MITです。プロジェクトの[README](https://github.com/jarodise/logseq-copilot#readme)と[package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json)に記載されています。独立したLICENSEファイルはありません。
+- LogseqでPluginsからMarketplaceを開き、jarodiseのLogseq Copilotをインストールします。または[GitHub Releases](https://github.com/jarodise/logseq-copilot/releases)からzipを入手します。その後エンドポイント、モデル、キーを入力して接続を検証します。
+- [GitHubリポジトリ](https://github.com/jarodise/logseq-copilot)のスターは${starsFor('ja')('logseq-copilot', 'bare')}です。数は変動するため、最新値はリポジトリでご確認ください。
+- はい。ブロックがページリンクだけの場合、そのページの最上位ブロックと直下の子ブロックをプロンプトとして送ります。
+- どちらもノートアプリにAIを追加しますが、対象が異なります。logseq-copilotはLogseqのブロック単位で動きます。Copilot for Obsidianはチャット、エージェント、Vault検索を備え、GitHubスターは約${starsFor('ja')('copilot-for-obsidian', 'bare')}（logseq-copilotは${starsFor('ja')('logseq-copilot', 'bare')}）です。
+- logseq-copilotは今もメンテナンスされていますか？
+- ${formatDisplayDate('2025-01-10', 'ja')}以降更新がなく、最新リリースは${formatDisplayDate('2024-12-24', 'ja')}のv0.7.5です。メンテナンスされていない可能性があるため、利用前に未解決のIssueを確認してください。
+- いいえ。言語モデルは内蔵されていません。logseq-copilotのようなコミュニティプラグインか、データベース版のオプションMCPサーバーでAIを追加します。
+- [Logseqリポジトリのライセンスファイル](https://github.com/logseq/logseq/blob/master/LICENSE.md)によればAGPL-3.0です。logseq-copilotはMITと記載する別プロジェクトです。
+- OllamaやLM Studioで接続確認が失敗するのはなぜですか？
+- 設定コードはエンドポイント、モデル名、キーがそろわないと確認を行いません。キーに任意の文字列を入れ、正確なモデル名を使い、ローカルサーバーが起動していることを確認してください。
+- LogseqはAGPL-3.0のオープンソースで、ブロック中心のアウトライナーです。ObsidianはMarkdownファイルを扱い、[アプリはオープンソースではありません](https://obsidian.md/license)。logseq-copilotはLogseqでのみ動作します。
+- リポジトリ、スター数、機能と設定を記載したREADME。
+- https://github.com/jarodise/logseq-copilot/blob/main/package.json
+- logseq-copilotのpackage.json
+- https://github.com/jarodise/logseq-copilot/blob/main/settings.js
+- https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot
+- https://github.com/logseq/logseq/blob/master/LICENSE.md
+- LogseqアプリのAGPL-3.0ライセンスファイル。
+- logseq-copilot（源代码见[github.com/jarodise/logseq-copilot](https://github.com/jarodise/logseq-copilot)）是大纲笔记应用[Logseq](https://logseq.com)的社区插件。它把当前块发送到兼容OpenAI的AI接口，并把回复插入到下方。它可连接[Ollama](https://ollama.com)和[LM Studio](https://lmstudio.ai)等本地服务器，README还列出了Google Gemini和x.ai Grok。开发者是jarodise，插件已上架Log
+- logseq-copilot是免费的Logseq插件，可连接Ollama、LM Studio或云端模型。本文介绍配置步骤、许可证、最后更新时间以及其他Logseq AI插件。
+- **警告：logseq-copilot自${formatDisplayDate('2025-01-10', 'zh')}起未再更新（最新版本v0.7.5发布于${formatDisplayDate('2024-12-24', 'zh')}），可能已停止维护。请先确认它能在您的Logseq版本上运行，再依赖它。** logseq-copilot是笔记应用[Logseq](https://logseq.com)的免费社区插件。它把当前块发送给[Ollama](https://ollama.com)或[LM Studio](https://lmstudio.ai)中的本地模型，或发送给云端接口，并把
+- logseq-copilot是开发者jarodise为Logseq笔记应用制作的社区插件。用斜杠命令或快捷键把当前块发送给模型，回复插入在下方。它支持通过兼容OpenAI的接口连接Ollama和LM Studio中的本地模型。最后一次更新是${formatDisplayDate('2025-01-10', 'zh')}。
+- 独立开发者jarodise制作的社区插件，并非Logseq官方产品
+- 许可证：MIT，见README和package.json（仓库中没有单独的LICENSE文件）
+- 本地服务器：Ollama和LM Studio。README还列出Google Gemini和x.ai Grok
+- 斜杠命令 /copilot 和 /copilot1 至 /copilot3，另有快捷键
+- 在Logseq插件市场中以jarodise的Logseq Copilot上架
+- 最新版本v0.7.5（${formatDisplayDate('2024-12-24', 'zh')}），最后提交${formatDisplayDate('2025-01-10', 'zh')}
+- GitHub星标 ${starsFor('zh')('logseq-copilot', 'bare')}
+- logseq-copilot是免费的社区插件，把当前Logseq块发送给Ollama、LM Studio或云端接口并插入回复；最后一次更新是${formatDisplayDate('2025-01-10', 'zh')}。
+- 您在Logseq的块里写内容，输入/copilot，回答就会作为新块出现在下方。模型可以通过Ollama或LM Studio在自己的电脑上运行，也可以使用云服务商。该插件很久没有更新，建立使用习惯前请先测试。
+- 由独立开发者jarodise制作，而非Logseq项目
+- 许可证：MIT，见[README](https://github.com/jarodise/logseq-copilot#readme)和[package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json)
+- 本地模型服务器：通过兼容OpenAI的接口连接[Ollama](https://ollama.com)和[LM Studio](https://lmstudio.ai)
+- README列出的云服务商：Google Gemini和x.ai Grok
+- 可从[Logseq插件市场](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot)或GitHub Releases安装
+- 最后更新：${formatDisplayDate('2025-01-10', 'zh')}。最新版本：v0.7.5
+- GitHub星标 ${starsFor('zh')('logseq-copilot', 'bare')}：小型项目
+- **logseq-copilot是大纲笔记应用[Logseq](https://logseq.com)的社区插件**，由jarodise开发。其[GitHub仓库](https://github.com/jarodise/logseq-copilot)将它描述为集成兼容OpenAI的大语言模型的Logseq插件。它并非由Logseq项目开发或发布。
+- 核心功能：用斜杠命令和快捷键把当前块发送给模型，并在下方插入回复
+- 项目规模：小型插件，GitHub星标 ${starsFor('zh')('logseq-copilot', 'bare')}，最后更新于${formatDisplayDate('2025-01-10', 'zh')}
+- **把块当作提示词运行**：输入/copilot或按Ctrl+Shift+H，回复作为子块添加
+- **三个自定义系统提示词**：/copilot1至/copilot3，或Ctrl+Shift+J、K、L
+- **以页面为上下文**：块中只有页面链接时，该页面的块会成为提示词
+- **本地模型**：[Ollama](https://ollama.com)（localhost:11434/v1）和[LM Studio](https://lmstudio.ai)（localhost:1234/v1）
+- **云端模型**：README列出Google Gemini和x.ai Grok
+- **设置项**：接口地址、密钥、模型名、温度、最大回复长度和快捷键
+- 页面读取只包含顶层块及其直接子块，不含更深层级。本地服务器必须已经在运行；插件不下载也不管理模型。
+- **logseq-copilot安装在Logseq内部，因此需要先安装[Logseq](https://logseq.com)。** 插件已上架[Logseq插件市场](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot)，也可以从[GitHub Releases页面](https://github.com/jarodise/logseq-copilot/releases)下载zip。
+- 打开Plugins中的Marketplace，搜索jarodise的Logseq Copilot并安装。
+- 本地使用时启动Ollama或LM Studio服务器，记下准确的模型名称。
+- 接口地址、模型名称和API密钥。本地服务器的密钥填任意占位文字即可。
+- 开启Verify Connection，然后在块中输入/copilot。
+- README称本地服务商的密钥可以留空，但设置代码只有在接口地址、密钥和模型都填写后才检查连接，检查通过前命令不会运行。PromptQuorum未在Logseq中测试过该插件，包括DB图谱：它的插件市场清单没有设置部分其他插件所设置的supportsDB标记。
+- Logseq插件市场或GitHub Releases
+- GitHub星标 ${starsFor('zh')('logseq-copilot', 'bare')}
+- GitHub星标约${starsFor('zh')('copilot-for-obsidian', 'bare')}
+- ${formatDisplayDate('2025-01-10', 'zh')}
+- 版本4.1.2，${formatDisplayDate('2026-12-09', 'zh')}
+- Logseq本身没有内置语言模型；其数据库版本提供供外部AI客户端使用的可选MCP服务器。logseq-copilot是直接在块内使用的轻量方式。使用Obsidian的读者请看[Copilot for Obsidian评测](/zh/power-local-llm/copilot-for-obsidian-review)。
+- 您想在不注册云账户的情况下使用Ollama或LM Studio中的本地模型
+- 您不使用Logseq：该插件只能在Logseq内运行
+- 您使用Obsidian：请看[Copilot for Obsidian评测](/zh/power-local-llm/copilot-for-obsidian-review)
+- 您需要持续维护的插件：自${formatDisplayDate('2025-01-10', 'zh')}起没有更新
+- **除logseq-copilot外，Logseq插件市场还有多款AI插件。** 下表列出各项目的最新版本及其声明的本地模型支持。PromptQuorum均未测试。
+- [logseq-copilot](https://github.com/jarodise/logseq-copilot)
+- v0.7.5, ${formatDisplayDate('2024-12-24', 'zh')}
+- [Copilot (chhabrakadabra)](https://github.com/chhabrakadabra/logseq-plugin-copilot)
+- v0.1.2, ${formatDisplayDate('2025-05-09', 'zh')}
+- [ollama-logseq](https://github.com/omagdy7/ollama-logseq)
+- v1.1.6, ${formatDisplayDate('2025-02-03', 'zh')}
+- [Logseq LLM](https://github.com/eugene-kamenev/logseq-llm-plugin)
+- v1.0.2, ${formatDisplayDate('2026-04-10', 'zh')}
+- [AI Chat Assistant](https://github.com/albilu/logseq-ai-chat-assistant)
+- v0.3.3, ${formatDisplayDate('2026-06-05', 'zh')}
+- [GPT-3 OpenAI](https://github.com/briansunter/logseq-plugin-gpt3-openai)
+- v1.14.2, ${formatDisplayDate('2024-10-09', 'zh')}
+- 表中所有版本发布都超过三个月，使用前请查看各自仓库。注意名称相近：chhabrakadabra的Copilot与jarodise的Logseq Copilot是两个不同的插件。
+- **Logseq以[AGPL-3.0](https://github.com/logseq/logseq/blob/master/LICENSE.md)开源，logseq-copilot是另一个采用MIT许可证的项目。** Logseq应用没有内置语言模型。
+- AI：通过社区插件，或数据库版本中面向外部AI客户端的可选MCP服务器
+- 数据库版本：桌面版2.0.4（${formatDisplayDate('2026-12-04', 'zh')}）标注为测试版，[README](https://github.com/logseq/logseq#readme)提醒可能丢失数据
+- 详情见[Logseq评测](/zh/power-local-llm/logseq-review)
+- Logseq的其他AI插件列在上表中。在其他笔记应用上，PromptQuorum评测过的最接近的工具是[Copilot for Obsidian](/zh/power-local-llm/copilot-for-obsidian-review)。
+- **[Copilot for Obsidian评测](/zh/power-local-llm/copilot-for-obsidian-review)**：带聊天界面、代理和库内搜索的Obsidian AI插件。
+- 关于logseq-copilot的困惑多来自名称相近的项目，以及把它当作完整聊天助手的预期。
+- 插件市场里既有jarodise的Logseq Copilot，也有chhabrakadabra的名为Copilot的插件。本评测介绍的是jarodise版本。安装前请核对作者名。
+- logseq-copilot把一个块或一个链接页面发送给模型并插入回复。文档未提及聊天记录、全图谱搜索或可编辑文件的代理。
+- logseq-copilot是开发者jarodise为Logseq笔记应用制作的社区插件，把当前块发送给AI模型，并在下方插入回复。
+- MIT，见项目的[README](https://github.com/jarodise/logseq-copilot#readme)和[package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json)。仓库中没有单独的LICENSE文件。
+- 在Logseq中打开Plugins的Marketplace，安装jarodise的Logseq Copilot；或从[GitHub Releases](https://github.com/jarodise/logseq-copilot/releases)下载zip。然后填写接口地址、模型和密钥并验证连接。
+- 其[GitHub仓库](https://github.com/jarodise/logseq-copilot)有${starsFor('zh')('logseq-copilot', 'bare')}个星标。数字会变化，请以仓库为准。
+- 可以。当块中只有页面链接时，插件把该页面的顶层块及其直接子块作为提示词发送。
+- 两者都为笔记应用加入AI，但宿主不同。logseq-copilot在Logseq中按块工作。Copilot for Obsidian提供聊天、代理和库内搜索，GitHub星标约${starsFor('zh')('copilot-for-obsidian', 'bare')}，logseq-copilot为${starsFor('zh')('logseq-copilot', 'bare')}。
+- 自${formatDisplayDate('2025-01-10', 'zh')}起没有更新，最新版本是${formatDisplayDate('2024-12-24', 'zh')}的v0.7.5。它可能已停止维护，使用前请查看未解决的Issue。
+- 没有。Logseq没有内置语言模型。可通过logseq-copilot等社区插件，或数据库版本的可选MCP服务器接入AI。
+- 根据[Logseq仓库的许可证文件](https://github.com/logseq/logseq/blob/master/LICENSE.md)为AGPL-3.0。logseq-copilot是另一个标明MIT的项目。
+- 为什么连接Ollama或LM Studio时验证失败？
+- 插件设置代码要求接口地址、模型名和密钥都填写后才检查。密钥填任意占位文字，使用准确的模型名，并确认本地服务器正在运行。
+- Logseq是以块为基础的开源大纲工具，采用AGPL-3.0。Obsidian使用Markdown文件，[其应用并非开源](https://obsidian.md/license)。logseq-copilot只在Logseq中运行。
+- https://github.com/jarodise/logseq-copilot/blob/main/package.json
+- logseq-copilot的package.json
+- https://github.com/jarodise/logseq-copilot/blob/main/settings.js
+- https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot
+- https://github.com/logseq/logseq/blob/master/LICENSE.md
+- logseq-copilot (código fuente en [github.com/jarodise/logseq-copilot](https://github.com/jarodise/logseq-copilot)) es un plugin comunitario para [Logseq](https://logseq.com), la app de notas en esquema. Envía el bloque actual a una API de IA compatible con OpenAI e inserta la respuesta debajo. Funci
+- logseq-copilot es un plugin gratuito de Logseq para Ollama, LM Studio o modelos en la nube. Configuración, licencia, última actualización y alternativas.
+- **Advertencia: logseq-copilot no se actualiza desde el ${formatDisplayDate('2025-01-10', 'es')} (última versión v0.7.5, del ${formatDisplayDate('2024-12-24', 'es')}), así que puede estar sin mantenimiento. Comprueba que funciona con tu versión de Logseq antes de depender de él.** logseq-copilot es u
+- logseq-copilot es un plugin comunitario para la app de notas Logseq, del desarrollador jarodise. Un comando de barra o un atajo envía el bloque actual a un modelo e inserta la respuesta debajo. Sí, funciona con modelos locales en Ollama y LM Studio mediante un endpoint compatible con OpenAI. Su últi
+- Plugin comunitario del desarrollador independiente jarodise, no es un producto oficial de Logseq
+- Licencia: MIT, indicada en el README y package.json (sin archivo LICENSE aparte)
+- Servidores locales: Ollama y LM Studio. El README también cita Google Gemini y x.ai Grok
+- Comandos de barra /copilot y /copilot1 a /copilot3, además de atajos
+- Un bloque que solo contiene un enlace de página envía el contenido de esa página al modelo
+- Publicado en el marketplace de Logseq como Logseq Copilot, de jarodise
+- Última versión v0.7.5 (${formatDisplayDate('2024-12-24', 'es')}), último commit el ${formatDisplayDate('2025-01-10', 'es')}
+- ${starsFor('es')('logseq-copilot', 'bare')} estrellas en GitHub
+- ¿Qué otros plugins de IA hay para Logseq?
+- ¿Logseq es de código abierto e incluye IA?
+- logseq-copilot es un plugin comunitario gratuito que envía el bloque actual de Logseq a Ollama, LM Studio o una API en la nube e inserta la respuesta; última actualización: ${formatDisplayDate('2025-01-10', 'es')}.
+- Escribes algo en un bloque de Logseq, tecleas /copilot y la respuesta aparece como un bloque nuevo debajo. El modelo puede ejecutarse en tu equipo con Ollama o LM Studio, o en un proveedor en la nube. El plugin lleva mucho tiempo sin actualizarse, así que pruébalo antes de convertirlo en rutina.
+- Creado por el desarrollador independiente jarodise, no por el proyecto Logseq
+- Licencia: MIT, según el [README](https://github.com/jarodise/logseq-copilot#readme) y [package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json)
+- Servidores de modelos locales: [Ollama](https://ollama.com) y [LM Studio](https://lmstudio.ai) mediante un endpoint compatible con OpenAI
+- Proveedores en la nube citados en el README: Google Gemini y x.ai Grok
+- Funciona bloque a bloque: la respuesta se inserta como hija del bloque actual
+- Instalación desde el [marketplace de Logseq](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot) o GitHub Releases
+- Última actualización: ${formatDisplayDate('2025-01-10', 'es')}. Última versión: v0.7.5
+- ${starsFor('es')('logseq-copilot', 'bare')} estrellas en GitHub: un proyecto pequeño
+- **logseq-copilot es un plugin comunitario para [Logseq](https://logseq.com)**, la app de notas en esquema, creado por jarodise. Su [repositorio de GitHub](https://github.com/jarodise/logseq-copilot) lo describe como un plugin de Logseq que se integra con modelos de lenguaje compatibles con OpenAI. E
+- Función principal: comandos de barra y atajos que envían el bloque actual a un modelo e insertan la respuesta debajo
+- Tamaño del proyecto: un plugin pequeño con ${starsFor('es')('logseq-copilot', 'bare')} estrellas en GitHub, actualizado por última vez el ${formatDisplayDate('2025-01-10', 'es')}
+- **Ejecutar un bloque como prompt**: escribe /copilot o pulsa Ctrl+Shift+H y la respuesta se añade como bloque hijo
+- **Tres prompts de sistema propios**: /copilot1 a /copilot3, o Ctrl+Shift+J, K y L
+- **Página como contexto**: si un bloque solo tiene un enlace de página, los bloques de esa página forman el prompt
+- **Modelos locales**: [Ollama](https://ollama.com) (localhost:11434/v1) y [LM Studio](https://lmstudio.ai) (localhost:1234/v1)
+- **Modelos en la nube**: el README cita Google Gemini y x.ai Grok
+- **Ajustes**: endpoint, clave, nombre del modelo, temperatura, longitud máxima y atajos
+- La lectura de páginas abarca los bloques de primer nivel y sus hijos directos, no niveles más profundos. El servidor local debe estar ya en marcha; el plugin no descarga ni gestiona modelos.
+- **logseq-copilot se instala dentro de Logseq, así que primero necesitas [Logseq](https://logseq.com).** El plugin está en el [marketplace de Logseq](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot). También puedes descargar el zip en la [página de GitHub Releases](https://g
+- Abre Plugins y Marketplace, busca Logseq Copilot de jarodise e instálalo.
+- En local, arranca Ollama o el servidor de LM Studio y anota el nombre exacto del modelo.
+- Endpoint, nombre del modelo y clave API. En local, cualquier texto sirve como clave.
+- Activa Verify Connection y escribe /copilot en un bloque.
+- El README dice que la clave puede quedar vacía con proveedores locales, pero el código de ajustes solo comprueba la conexión si endpoint, clave y modelo están rellenos, y los comandos no funcionan hasta que esa comprobación sale bien. PromptQuorum no ha probado el plugin en Logseq, tampoco con grafo
+- Marketplace de Logseq o GitHub Releases
+- Comandos de barra y atajos sobre un bloque o una página enlazada
+- Chat, agentes (solo escritorio) que pueden crear archivos y búsqueda en la bóveda
+- ${starsFor('es')('logseq-copilot', 'bare')} estrellas en GitHub
+- Unas ${starsFor('es')('copilot-for-obsidian', 'bare')} estrellas en GitHub
+- ${formatDisplayDate('2025-01-10', 'es')}
+- Versión 4.1.2, ${formatDisplayDate('2026-12-09', 'es')}
+- Logseq no incluye ningún modelo de lenguaje; su versión de base de datos ofrece un servidor MCP opcional para clientes de IA externos. logseq-copilot es una vía más ligera dentro de un bloque. Si usas Obsidian, consulta la [reseña de Copilot for Obsidian](/es/power-local-llm/copilot-for-obsidian-rev
+- Tomas notas en Logseq y quieres procesar bloques o páginas con un modelo
+- Quieres usar un modelo local en Ollama o LM Studio sin cuenta en la nube
+- Aceptas probar un plugin antiguo y configurar tú el endpoint
+- Buscas una herramienta pequeña que solo añada la respuesta bajo tu bloque
+- No usas Logseq: este plugin solo funciona dentro de Logseq
+- Usas Obsidian: consulta la [reseña de Copilot for Obsidian](/es/power-local-llm/copilot-for-obsidian-review)
+- Necesitas ventana de chat, búsqueda en todo el grafo o un agente: nada de eso está documentado
+- Necesitas un plugin mantenido: no hay actualizaciones desde el ${formatDisplayDate('2025-01-10', 'es')}
+- ¿Qué otros plugins de IA hay para Logseq?
+- **El marketplace de Logseq ofrece varios plugins de IA además de logseq-copilot.** La tabla muestra la última versión y el soporte de modelos locales que declara cada proyecto. PromptQuorum no ha probado ninguno.
+- [logseq-copilot](https://github.com/jarodise/logseq-copilot)
+- v0.7.5, ${formatDisplayDate('2024-12-24', 'es')}
+- [Copilot (chhabrakadabra)](https://github.com/chhabrakadabra/logseq-plugin-copilot)
+- v0.1.2, ${formatDisplayDate('2025-05-09', 'es')}
+- Ejemplo con Ollama, compatible OpenAI
+- [ollama-logseq](https://github.com/omagdy7/ollama-logseq)
+- v1.1.6, ${formatDisplayDate('2025-02-03', 'es')}
+- [Logseq LLM](https://github.com/eugene-kamenev/logseq-llm-plugin)
+- v1.0.2, ${formatDisplayDate('2026-04-10', 'es')}
+- [AI Chat Assistant](https://github.com/albilu/logseq-ai-chat-assistant)
+- v0.3.3, ${formatDisplayDate('2026-06-05', 'es')}
+- [GPT-3 OpenAI](https://github.com/briansunter/logseq-plugin-gpt3-openai)
+- v1.14.2, ${formatDisplayDate('2024-10-09', 'es')}
+- No se indica; endpoint configurable
+- Todas las versiones de la tabla tienen más de tres meses, así que revisa cada repositorio antes de depender de él. Hay nombres parecidos: Copilot de chhabrakadabra y Logseq Copilot de jarodise son plugins distintos.
+- ¿Logseq es de código abierto e incluye IA?
+- **Logseq es de código abierto bajo [AGPL-3.0](https://github.com/logseq/logseq/blob/master/LICENSE.md), y logseq-copilot es un proyecto aparte con licencia MIT.** La app Logseq no incluye ningún modelo de lenguaje.
+- Notas: un organizador en esquema orientado a lo local que guarda tus datos en tu dispositivo
+- IA: mediante plugins comunitarios o, en la versión de base de datos, un servidor MCP opcional para clientes externos
+- Versión de base de datos: la versión de escritorio 2.0.4 (${formatDisplayDate('2026-12-04', 'es')}) figura como beta y el [README](https://github.com/logseq/logseq#readme) advierte de posible pérdida de datos
+- Más detalles en la [reseña de Logseq](/es/power-local-llm/logseq-review)
+- Los demás plugins de IA para Logseq están en la tabla anterior. En otra app de notas, lo más parecido que PromptQuorum ha reseñado es [Copilot for Obsidian](/es/power-local-llm/copilot-for-obsidian-review).
+- **[Reseña de Copilot for Obsidian](/es/power-local-llm/copilot-for-obsidian-review)**: plugin de IA para Obsidian con chat, agentes y búsqueda en la bóveda.
+- La confusión sobre logseq-copilot suele venir de nombres de proyectos parecidos y de esperar un asistente de chat completo.
+- Error 2: instalar otro plugin Copilot desde el marketplace
+- El marketplace incluye Logseq Copilot de jarodise y también un plugin llamado Copilot de chhabrakadabra. Esta reseña trata el de jarodise. Comprueba el autor antes de instalar.
+- logseq-copilot toma un bloque o una página enlazada, lo envía al modelo e inserta la respuesta. No documenta historial de chat, búsqueda en el grafo ni un agente que edite archivos.
+- logseq-copilot es un plugin comunitario del desarrollador jarodise para la app de notas Logseq que envía el bloque actual a un modelo de IA e inserta la respuesta debajo.
+- MIT, según el [README](https://github.com/jarodise/logseq-copilot#readme) y [package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json) del proyecto. El repositorio no tiene un archivo LICENSE aparte.
+- En Logseq, abre Plugins y Marketplace e instala Logseq Copilot de jarodise. O descarga el zip de [GitHub Releases](https://github.com/jarodise/logseq-copilot/releases). Después introduce endpoint, modelo y clave y verifica la conexión.
+- ${starsFor('es')('logseq-copilot', 'bare')} estrellas en [su repositorio de GitHub](https://github.com/jarodise/logseq-copilot). La cifra cambia; consulta el repositorio.
+- Sí. Si un bloque solo contiene un enlace de página, el plugin envía como prompt los bloques de primer nivel de esa página y sus hijos directos.
+- Ambos añaden IA a apps de notas distintas. logseq-copilot trabaja bloque a bloque en Logseq. Copilot for Obsidian ofrece chat, agentes y búsqueda en la bóveda, y tiene unas ${starsFor('es')('copilot-for-obsidian', 'bare')} estrellas en GitHub frente a ${starsFor('es')('logseq-copilot', 'bare')}.
+- ¿Se sigue manteniendo logseq-copilot?
+- No hay actualizaciones desde el ${formatDisplayDate('2025-01-10', 'es')} y la última versión es la v0.7.5 del ${formatDisplayDate('2024-12-24', 'es')}. Puede estar sin mantenimiento; revisa las incidencias abiertas antes de depender de él.
+- No. Logseq no tiene un modelo de lenguaje integrado. La IA se añade con un plugin comunitario como logseq-copilot o con el servidor MCP opcional de la versión de base de datos.
+- ¿Qué licencia tiene Logseq?
+- AGPL-3.0, según el [archivo de licencia del repositorio de Logseq](https://github.com/logseq/logseq/blob/master/LICENSE.md). El plugin logseq-copilot es un proyecto aparte que indica MIT.
+- ¿Por qué falla la verificación con Ollama o LM Studio?
+- El código de ajustes exige endpoint, nombre del modelo y clave antes de comprobar. Escribe cualquier texto como clave, usa el nombre exacto del modelo y asegúrate de que el servidor local está en marcha.
+- ¿En qué se diferencia Logseq de Obsidian?
+- Logseq es un organizador en esquema de código abierto basado en bloques, con licencia AGPL-3.0. Obsidian trabaja con archivos Markdown y [su app no es de código abierto](https://obsidian.md/license). logseq-copilot solo funciona en Logseq.
+- Repositorio, estrellas y README con funciones y configuración.
+- https://github.com/jarodise/logseq-copilot/blob/main/package.json
+- package.json de logseq-copilot
+- https://github.com/jarodise/logseq-copilot/blob/main/settings.js
+- Código de ajustes de logseq-copilot
+- Campos de ajuste y comprobación de conexión.
+- Versiones de logseq-copilot
+- Archivos y fechas de las versiones.
+- https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot
+- Ficha en el marketplace de Logseq
+- https://github.com/logseq/logseq/blob/master/LICENSE.md
+- Archivo de licencia AGPL-3.0 de la app.
+- Página oficial de Logseq.
+- logseq-copilot (código-fonte em [github.com/jarodise/logseq-copilot](https://github.com/jarodise/logseq-copilot)) é um plugin da comunidade para o [Logseq](https://logseq.com), o app de notas em tópicos. Ele envia o bloco atual a uma API de IA compatível com OpenAI e insere a resposta abaixo. Funcio
+- logseq-copilot é um plugin gratuito do Logseq para Ollama, LM Studio ou modelos em nuvem. Configuração, licença, última atualização e alternativas.
+- **Atenção: o logseq-copilot não é atualizado desde ${formatDisplayDate('2025-01-10', 'pt')} (última versão v0.7.5, de ${formatDisplayDate('2024-12-24', 'pt')}) e pode estar sem manutenção. Confirme que ele funciona com a sua versão do Logseq antes de depender dele.** O logseq-copilot é um plugin gra
+- O logseq-copilot é um plugin da comunidade para o app de notas Logseq, do desenvolvedor jarodise. Um comando de barra ou atalho envia o bloco atual a um modelo e insere a resposta abaixo. Sim, ele funciona com modelos locais no Ollama e no LM Studio por um endpoint compatível com OpenAI. A última at
+- Plugin da comunidade do desenvolvedor independente jarodise, não é produto oficial do Logseq
+- Licença: MIT, informada no README e no package.json (sem arquivo LICENSE separado)
+- Servidores locais: Ollama e LM Studio. O README também cita Google Gemini e x.ai Grok
+- Comandos de barra /copilot e /copilot1 a /copilot3, além de atalhos
+- Um bloco que só tem um link de página envia o conteúdo dessa página ao modelo
+- Listado no marketplace do Logseq como Logseq Copilot, de jarodise
+- Última versão v0.7.5 (${formatDisplayDate('2024-12-24', 'pt')}), último commit em ${formatDisplayDate('2025-01-10', 'pt')}
+- ${starsFor('pt')('logseq-copilot', 'bare')} estrelas no GitHub
+- Quais outros plugins de IA existem para o Logseq?
+- O Logseq é de código aberto e tem IA embutida?
+- O logseq-copilot é um plugin gratuito da comunidade que envia o bloco atual do Logseq ao Ollama, LM Studio ou a uma API em nuvem e insere a resposta; última atualização: ${formatDisplayDate('2025-01-10', 'pt')}.
+- Você escreve algo em um bloco do Logseq, digita /copilot e a resposta aparece em um novo bloco abaixo. O modelo pode rodar no seu computador com Ollama ou LM Studio, ou em um provedor de nuvem. O plugin está há muito tempo sem atualização, então teste antes de criar uma rotina com ele.
+- Feito pelo desenvolvedor independente jarodise, não pelo projeto Logseq
+- Licença: MIT, conforme o [README](https://github.com/jarodise/logseq-copilot#readme) e o [package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json)
+- Servidores de modelos locais: [Ollama](https://ollama.com) e [LM Studio](https://lmstudio.ai) por endpoint compatível com OpenAI
+- Provedores em nuvem citados no README: Google Gemini e x.ai Grok
+- Funciona bloco a bloco: a resposta entra como filha do bloco atual
+- Instalação pelo [marketplace do Logseq](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot) ou pelo GitHub Releases
+- Última atualização: ${formatDisplayDate('2025-01-10', 'pt')}. Última versão: v0.7.5
+- ${starsFor('pt')('logseq-copilot', 'bare')} estrelas no GitHub: um projeto pequeno
+- **O logseq-copilot é um plugin da comunidade para o [Logseq](https://logseq.com)**, o app de notas em tópicos, criado por jarodise. O [repositório no GitHub](https://github.com/jarodise/logseq-copilot) o descreve como um plugin do Logseq que se integra a modelos de linguagem compatíveis com OpenAI. 
+- Função principal: comandos de barra e atalhos que enviam o bloco atual a um modelo e inserem a resposta abaixo
+- Tamanho do projeto: um plugin pequeno com ${starsFor('pt')('logseq-copilot', 'bare')} estrelas no GitHub, atualizado pela última vez em ${formatDisplayDate('2025-01-10', 'pt')}
+- **Rodar um bloco como prompt**: digite /copilot ou use Ctrl+Shift+H, e a resposta vira um bloco filho
+- **Três prompts de sistema próprios**: /copilot1 a /copilot3, ou Ctrl+Shift+J, K e L
+- **Página como contexto**: se um bloco tiver só um link de página, os blocos dela viram o prompt
+- **Modelos locais**: [Ollama](https://ollama.com) (localhost:11434/v1) e [LM Studio](https://lmstudio.ai) (localhost:1234/v1)
+- **Modelos em nuvem**: o README cita Google Gemini e x.ai Grok
+- **Configurações**: endpoint, chave, nome do modelo, temperatura, tamanho máximo da resposta e atalhos
+- A leitura de página pega os blocos de primeiro nível e seus filhos diretos, não níveis mais profundos. O servidor local precisa já estar rodando; o plugin não baixa nem gerencia modelos.
+- **O logseq-copilot é instalado dentro do Logseq, então o [Logseq](https://logseq.com) precisa estar instalado antes.** O plugin está no [marketplace do Logseq](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot). Você também pode baixar o zip na [página de GitHub Releases](htt
+- Abra Plugins e Marketplace, busque Logseq Copilot de jarodise e instale.
+- No uso local, inicie o Ollama ou o servidor do LM Studio e anote o nome exato do modelo.
+- Endpoint, nome do modelo e chave de API. No uso local, qualquer texto serve como chave.
+- Ative Verify Connection e digite /copilot em um bloco.
+- O README diz que a chave pode ficar vazia com provedores locais, mas o código de configurações só testa a conexão quando endpoint, chave e modelo estão preenchidos, e os comandos não rodam até o teste passar. A PromptQuorum não testou o plugin no Logseq, inclusive com grafos DB: o manifesto dele no 
+- Marketplace do Logseq ou GitHub Releases
+- Comandos de barra e atalhos para um bloco ou uma página vinculada
+- Chat, agentes (só desktop) que podem criar arquivos e busca no cofre
+- ${starsFor('pt')('logseq-copilot', 'bare')} estrelas no GitHub
+- Cerca de ${starsFor('pt')('copilot-for-obsidian', 'bare')} estrelas no GitHub
+- ${formatDisplayDate('2025-01-10', 'pt')}
+- Versão 4.1.2, ${formatDisplayDate('2026-12-09', 'pt')}
+- O Logseq não tem modelo de linguagem embutido; a versão com banco de dados oferece um servidor MCP opcional para clientes de IA externos. O logseq-copilot é um caminho mais leve, dentro do bloco. Se você usa o Obsidian, veja a [análise do Copilot for Obsidian](/pt/power-local-llm/copilot-for-obsidia
+- Você faz notas no Logseq e quer processar blocos ou páginas com um modelo
+- Você quer usar um modelo local no Ollama ou LM Studio sem conta em nuvem
+- Você aceita testar um plugin antigo e configurar o endpoint por conta própria
+- Você quer uma ferramenta pequena que só acrescente a resposta abaixo do bloco
+- Você não usa o Logseq: este plugin só funciona dentro dele
+- Você usa o Obsidian: veja a [análise do Copilot for Obsidian](/pt/power-local-llm/copilot-for-obsidian-review)
+- Você precisa de janela de chat, busca no grafo inteiro ou agente: nada disso está documentado
+- Você precisa de um plugin mantido: não há atualização desde ${formatDisplayDate('2025-01-10', 'pt')}
+- Quais outros plugins de IA existem para o Logseq?
+- **O marketplace do Logseq tem vários plugins de IA além do logseq-copilot.** A tabela mostra a última versão e o suporte a modelos locais informado por cada projeto. A PromptQuorum não testou nenhum deles.
+- [logseq-copilot](https://github.com/jarodise/logseq-copilot)
+- v0.7.5, ${formatDisplayDate('2024-12-24', 'pt')}
+- [Copilot (chhabrakadabra)](https://github.com/chhabrakadabra/logseq-plugin-copilot)
+- v0.1.2, ${formatDisplayDate('2025-05-09', 'pt')}
+- Exemplo com Ollama, compatível OpenAI
+- [ollama-logseq](https://github.com/omagdy7/ollama-logseq)
+- v1.1.6, ${formatDisplayDate('2025-02-03', 'pt')}
+- [Logseq LLM](https://github.com/eugene-kamenev/logseq-llm-plugin)
+- v1.0.2, ${formatDisplayDate('2026-04-10', 'pt')}
+- [AI Chat Assistant](https://github.com/albilu/logseq-ai-chat-assistant)
+- v0.3.3, ${formatDisplayDate('2026-06-05', 'pt')}
+- [GPT-3 OpenAI](https://github.com/briansunter/logseq-plugin-gpt3-openai)
+- v1.14.2, ${formatDisplayDate('2024-10-09', 'pt')}
+- Não informado; endpoint configurável
+- Todas as versões da tabela têm mais de três meses, então confira cada repositório antes de depender dele. Há nomes parecidos: Copilot, de chhabrakadabra, e Logseq Copilot, de jarodise, são plugins diferentes.
+- O Logseq é de código aberto e tem IA embutida?
+- **O Logseq é de código aberto sob [AGPL-3.0](https://github.com/logseq/logseq/blob/master/LICENSE.md), e o logseq-copilot é um projeto separado sob MIT.** O app Logseq não tem modelo de linguagem embutido.
+- Notas: um organizador em tópicos voltado ao uso local, que mantém os dados no seu dispositivo
+- IA: por plugins da comunidade ou, na versão com banco de dados, um servidor MCP opcional para clientes externos
+- Versão com banco de dados: a versão desktop 2.0.4 (${formatDisplayDate('2026-12-04', 'pt')}) está marcada como teste beta, e o [README](https://github.com/logseq/logseq#readme) avisa sobre possível perda de dados
+- Mais detalhes na [análise do Logseq](/pt/power-local-llm/logseq-review)
+- Os outros plugins de IA para Logseq estão na tabela acima. Em outro app de notas, o mais próximo que a PromptQuorum analisou é o [Copilot for Obsidian](/pt/power-local-llm/copilot-for-obsidian-review).
+- **[Análise do Copilot for Obsidian](/pt/power-local-llm/copilot-for-obsidian-review)**: plugin de IA para Obsidian com chat, agentes e busca no cofre.
+- A confusão sobre o logseq-copilot costuma vir de nomes de projetos parecidos e da expectativa de um assistente de chat completo.
+- Erro 2: instalar outro plugin Copilot pelo marketplace
+- O marketplace tem o Logseq Copilot, de jarodise, e também um plugin chamado Copilot, de chhabrakadabra. Esta análise trata do de jarodise. Confira o autor antes de instalar.
+- O logseq-copilot pega um bloco ou uma página vinculada, envia ao modelo e insere a resposta. Ele não documenta histórico de chat, busca no grafo nem agente que edite arquivos.
+- O logseq-copilot é um plugin da comunidade, do desenvolvedor jarodise, para o app de notas Logseq; ele envia o bloco atual a um modelo de IA e insere a resposta abaixo.
+- MIT, conforme o [README](https://github.com/jarodise/logseq-copilot#readme) e o [package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json) do projeto. O repositório não tem arquivo LICENSE separado.
+- No Logseq, abra Plugins e Marketplace e instale o Logseq Copilot de jarodise. Ou baixe o zip no [GitHub Releases](https://github.com/jarodise/logseq-copilot/releases). Depois informe endpoint, modelo e chave e verifique a conexão.
+- ${starsFor('pt')('logseq-copilot', 'bare')} estrelas no [repositório do GitHub](https://github.com/jarodise/logseq-copilot). O número muda; consulte o repositório.
+- Sim. Se um bloco tiver só um link de página, o plugin envia como prompt os blocos de primeiro nível dessa página e seus filhos diretos.
+- Os dois levam IA a apps de notas diferentes. O logseq-copilot trabalha bloco a bloco no Logseq. O Copilot for Obsidian oferece chat, agentes e busca no cofre, com cerca de ${starsFor('pt')('copilot-for-obsidian', 'bare')} estrelas no GitHub contra ${starsFor('pt')('logseq-copilot', 'bare')}.
+- O logseq-copilot ainda é mantido?
+- Não há atualização desde ${formatDisplayDate('2025-01-10', 'pt')}, e a última versão é a v0.7.5, de ${formatDisplayDate('2024-12-24', 'pt')}. Ele pode estar sem manutenção; veja as issues abertas antes de depender dele.
+- O Logseq tem IA embutida?
+- Não. O Logseq não tem modelo de linguagem embutido. A IA entra por um plugin da comunidade, como o logseq-copilot, ou pelo servidor MCP opcional da versão com banco de dados.
+- Qual é a licença do próprio Logseq?
+- AGPL-3.0, conforme o [arquivo de licença no repositório do Logseq](https://github.com/logseq/logseq/blob/master/LICENSE.md). O plugin logseq-copilot é um projeto separado que informa MIT.
+- Por que a verificação falha com Ollama ou LM Studio?
+- O código de configurações exige endpoint, nome do modelo e chave antes de testar. Digite qualquer texto como chave, use o nome exato do modelo e confirme que o servidor local está rodando.
+- Qual é a diferença entre Logseq e Obsidian?
+- O Logseq é um organizador em tópicos de código aberto, baseado em blocos, sob AGPL-3.0. O Obsidian trabalha com arquivos Markdown, e [o app não é de código aberto](https://obsidian.md/license). O logseq-copilot só funciona no Logseq.
+- Repositório, estrelas e README com recursos e configuração.
+- https://github.com/jarodise/logseq-copilot/blob/main/package.json
+- package.json do logseq-copilot
+- https://github.com/jarodise/logseq-copilot/blob/main/settings.js
+- Código de configurações do logseq-copilot
+- Campos de configuração e teste de conexão.
+- Versões do logseq-copilot
+- Arquivos e datas das versões.
+- https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot
+- Página no marketplace do Logseq
+- https://github.com/logseq/logseq/blob/master/LICENSE.md
+- Arquivo de licença AGPL-3.0 do app.
+- Página oficial do Logseq.
+- logseq-copilot (الشيفرة المصدرية على [github.com/jarodise/logseq-copilot](https://github.com/jarodise/logseq-copilot)) إضافة مجتمعية لتطبيق الملاحظات الهرمية [Logseq](https://logseq.com). ترسل الكتلة الحالية إلى واجهة ذكاء اصطناعي متوافقة مع OpenAI وتُدرج الرد تحتها. تعمل مع خوادم محلية مثل [Ollama]
+- logseq-copilot إضافة مجانية لتطبيق Logseq تعمل مع Ollama وLM Studio ونماذج سحابية. الإعداد والترخيص وآخر تحديث وإضافات الذكاء الاصطناعي الأخرى.
+- **تحذير: لم تُحدَّث logseq-copilot منذ ${formatDisplayDate('2025-01-10', 'ar')} (أحدث إصدار v0.7.5 بتاريخ ${formatDisplayDate('2024-12-24', 'ar')})، وقد تكون متوقفة عن الصيانة. تأكد من أنها تعمل مع إصدار Logseq لديك قبل الاعتماد عليها.** logseq-copilot إضافة مجتمعية مجانية لتطبيق الملاحظات [Logseq](
+- logseq-copilot إضافة مجتمعية لتطبيق Logseq من المطور jarodise. يرسل أمر مائل أو اختصار الكتلة الحالية إلى نموذج ويُدرج الرد تحتها. نعم، تعمل مع النماذج المحلية في Ollama وLM Studio عبر نقطة وصول متوافقة مع OpenAI. كان آخر تحديث لها في ${formatDisplayDate('2025-01-10', 'ar')}.
+- إضافة مجتمعية من المطور المستقل jarodise وليست منتجاً رسمياً لـ Logseq
+- الترخيص: MIT كما يرد في README وpackage.json (لا يوجد ملف LICENSE منفصل)
+- الخوادم المحلية: Ollama وLM Studio. ويذكر README أيضاً Google Gemini وx.ai Grok
+- أوامر مائلة /copilot ومن /copilot1 إلى /copilot3 إضافة إلى اختصارات
+- الكتلة التي تحتوي رابط صفحة فقط ترسل محتوى تلك الصفحة إلى النموذج
+- مدرجة في متجر إضافات Logseq باسم Logseq Copilot من jarodise
+- أحدث إصدار v0.7.5 (${formatDisplayDate('2024-12-24', 'ar')})، وآخر تعديل في ${formatDisplayDate('2025-01-10', 'ar')}
+- عدد النجوم على GitHub: ${starsFor('ar')('logseq-copilot', 'bare')}
+- ما إضافات الذكاء الاصطناعي الأخرى المتاحة في Logseq؟
+- هل Logseq مفتوح المصدر وهل يتضمن ذكاءً اصطناعياً؟
+- logseq-copilot إضافة مجتمعية مجانية ترسل كتلة Logseq الحالية إلى Ollama أو LM Studio أو واجهة سحابية وتُدرج الرد؛ وآخر تحديث لها في ${formatDisplayDate('2025-01-10', 'ar')}.
+- تكتب شيئاً في كتلة داخل Logseq ثم تكتب /copilot فيظهر الجواب في كتلة جديدة تحتها. يمكن أن يعمل النموذج على حاسوبك عبر Ollama أو LM Studio أو لدى مزود سحابي. لم تُحدَّث الإضافة منذ وقت طويل، فجرّبها قبل أن تبني عليها عادة عمل.
+- من المطور المستقل jarodise وليست من مشروع Logseq
+- الترخيص: MIT بحسب [README](https://github.com/jarodise/logseq-copilot#readme) و[package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json)
+- خوادم النماذج المحلية: [Ollama](https://ollama.com) و[LM Studio](https://lmstudio.ai) عبر نقطة وصول متوافقة مع OpenAI
+- المزودون السحابيون المذكورون في README: Google Gemini وx.ai Grok
+- تعمل كتلةً بكتلة: يُدرج الرد ككتلة فرعية للكتلة الحالية
+- التثبيت من [متجر Logseq](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot) أو من GitHub Releases
+- آخر تحديث: ${formatDisplayDate('2025-01-10', 'ar')}. أحدث إصدار: v0.7.5
+- عدد النجوم على GitHub: ${starsFor('ar')('logseq-copilot', 'bare')}، فهي مشروع صغير
+- **logseq-copilot إضافة مجتمعية لتطبيق [Logseq](https://logseq.com)** للملاحظات الهرمية، طوّرها jarodise. يصفها [مستودعها على GitHub](https://github.com/jarodise/logseq-copilot) بأنها إضافة Logseq تتكامل مع نماذج لغوية متوافقة مع OpenAI. لا يطوّرها مشروع Logseq ولا ينشرها.
+- الوظيفة الأساسية: أوامر مائلة واختصارات ترسل الكتلة الحالية إلى نموذج وتُدرج الرد تحتها
+- حجم المشروع: إضافة صغيرة، عدد نجومها على GitHub ‏${starsFor('ar')('logseq-copilot', 'bare')}، وآخر تحديث في ${formatDisplayDate('2025-01-10', 'ar')}
+- **تشغيل الكتلة كأمر للنموذج**: اكتب /copilot أو اضغط Ctrl+Shift+H فيُضاف الرد ككتلة فرعية
+- **ثلاثة أوامر نظام مخصصة**: من /copilot1 إلى /copilot3 أو Ctrl+Shift+J وK وL
+- **الصفحة كسياق**: إذا احتوت الكتلة رابط صفحة فقط، تصبح كتل تلك الصفحة هي الأمر المرسل
+- **نماذج محلية**: [Ollama](https://ollama.com) (localhost:11434/v1) و[LM Studio](https://lmstudio.ai) (localhost:1234/v1)
+- **نماذج سحابية**: يذكر README خدمتي Google Gemini وx.ai Grok
+- **الإعدادات**: نقطة الوصول والمفتاح واسم النموذج ودرجة الحرارة وأقصى طول للرد والاختصارات
+- تقرأ الإضافة من الصفحة كتل المستوى الأول وفروعها المباشرة فقط. يجب أن يكون الخادم المحلي قيد التشغيل مسبقاً، ولا تنزّل الإضافة النماذج ولا تديرها.
+- **تُثبَّت logseq-copilot داخل Logseq، لذا يجب تثبيت [Logseq](https://logseq.com) أولاً.** الإضافة مدرجة في [متجر إضافات Logseq](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot). ويمكنك أيضاً تنزيل ملف zip من [صفحة GitHub Releases](https://github.com/jarodise/logseq-copilot/
+- افتح Plugins ثم Marketplace وابحث عن Logseq Copilot من jarodise وثبّتها.
+- للاستخدام المحلي شغّل Ollama أو خادم LM Studio وسجّل اسم النموذج بدقة.
+- نقطة الوصول واسم النموذج ومفتاح API. محلياً يكفي أي نص مؤقت مفتاحاً.
+- فعّل Verify Connection ثم اكتب /copilot داخل كتلة.
+- يقول README إن المفتاح يمكن أن يبقى فارغاً مع المزودين المحليين، لكن شيفرة الإعدادات لا تفحص الاتصال إلا بعد ملء نقطة الوصول والمفتاح والنموذج، ولا تعمل الأوامر قبل نجاح الفحص. لم تختبر PromptQuorum الإضافة داخل Logseq، ولا مع رسوم DB: بيان الإضافة في المتجر لا يضبط علامة supportsDB التي تضبطها بعض 
+- متجر Logseq أو GitHub Releases
+- أوامر مائلة واختصارات على كتلة واحدة أو صفحة مرتبطة
+- دردشة ووكلاء (على سطح المكتب فقط) يمكنهم إنشاء ملفات، وبحث في الخزنة
+- نجوم GitHub: ${starsFor('ar')('logseq-copilot', 'bare')}
+- نجوم GitHub: نحو ${starsFor('ar')('copilot-for-obsidian', 'bare')}
+- ${formatDisplayDate('2025-01-10', 'ar')}
+- الإصدار 4.1.2، ${formatDisplayDate('2026-12-09', 'ar')}
+- لا يتضمن Logseq نموذجاً لغوياً مدمجاً؛ ويقدّم إصدار قاعدة البيانات خادم MCP اختيارياً لبرامج الذكاء الاصطناعي الخارجية. أما logseq-copilot فطريقة أخف تعمل داخل الكتلة. إذا كنت تستخدم Obsidian فراجع [مراجعة Copilot for Obsidian](/ar/power-local-llm/copilot-for-obsidian-review).
+- تدوّن ملاحظاتك في Logseq وتريد معالجة كتل أو صفحات بنموذج
+- تريد استخدام نموذج محلي في Ollama أو LM Studio دون حساب سحابي
+- تقبل تجربة إضافة قديمة وإدخال نقطة الوصول بنفسك
+- تريد أداة صغيرة تكتفي بإضافة الرد تحت كتلتك
+- لا تستخدم Logseq: هذه الإضافة تعمل داخله فقط
+- تستخدم Obsidian: راجع [مراجعة Copilot for Obsidian](/ar/power-local-llm/copilot-for-obsidian-review)
+- تحتاج إلى نافذة دردشة أو بحث في الرسم كله أو وكيل: لا شيء من ذلك موثّق
+- تحتاج إلى إضافة تتلقى الصيانة: لا تحديث منذ ${formatDisplayDate('2025-01-10', 'ar')}
+- ما إضافات الذكاء الاصطناعي الأخرى المتاحة في Logseq؟
+- **يضم متجر Logseq عدة إضافات ذكاء اصطناعي غير logseq-copilot.** يعرض الجدول أحدث إصدار ودعم النماذج المحلية كما يذكره كل مشروع. لم تختبر PromptQuorum أياً منها.
+- [logseq-copilot](https://github.com/jarodise/logseq-copilot)
+- v0.7.5, ${formatDisplayDate('2024-12-24', 'ar')}
+- [Copilot (chhabrakadabra)](https://github.com/chhabrakadabra/logseq-plugin-copilot)
+- v0.1.2, ${formatDisplayDate('2025-05-09', 'ar')}
+- مثال Ollama، متوافقة مع OpenAI
+- [ollama-logseq](https://github.com/omagdy7/ollama-logseq)
+- v1.1.6, ${formatDisplayDate('2025-02-03', 'ar')}
+- [Logseq LLM](https://github.com/eugene-kamenev/logseq-llm-plugin)
+- v1.0.2, ${formatDisplayDate('2026-04-10', 'ar')}
+- [AI Chat Assistant](https://github.com/albilu/logseq-ai-chat-assistant)
+- v0.3.3, ${formatDisplayDate('2026-06-05', 'ar')}
+- [GPT-3 OpenAI](https://github.com/briansunter/logseq-plugin-gpt3-openai)
+- v1.14.2, ${formatDisplayDate('2024-10-09', 'ar')}
+- غير مذكور؛ نقطة وصول مخصصة
+- كل الإصدارات في هذا الجدول أقدم من ثلاثة أشهر، فراجع كل مستودع قبل الاعتماد عليه. الأسماء متشابهة: Copilot من chhabrakadabra وLogseq Copilot من jarodise إضافتان مختلفتان.
+- هل Logseq مفتوح المصدر وهل يتضمن ذكاءً اصطناعياً؟
+- **Logseq مفتوح المصدر بترخيص [AGPL-3.0](https://github.com/logseq/logseq/blob/master/LICENSE.md)، أما logseq-copilot فمشروع منفصل بترخيص MIT.** ولا يتضمن تطبيق Logseq نموذجاً لغوياً مدمجاً.
+- الملاحظات: أداة مخطط هرمي تركّز على التخزين المحلي وتحفظ بياناتك على جهازك
+- الذكاء الاصطناعي: عبر إضافات مجتمعية، أو خادم MCP اختياري للبرامج الخارجية في إصدار قاعدة البيانات
+- إصدار قاعدة البيانات: إصدار سطح المكتب 2.0.4 (${formatDisplayDate('2026-12-04', 'ar')}) موسوم كتجريبي، ويحذّر [README](https://github.com/logseq/logseq#readme) من احتمال فقدان البيانات
+- للمزيد راجع [مراجعة Logseq](/ar/power-local-llm/logseq-review)
+- إضافات الذكاء الاصطناعي الأخرى في Logseq مدرجة في الجدول أعلاه. وعلى تطبيق ملاحظات آخر، أقرب أداة راجعتها PromptQuorum هي [Copilot for Obsidian](/ar/power-local-llm/copilot-for-obsidian-review).
+- **[مراجعة Copilot for Obsidian](/ar/power-local-llm/copilot-for-obsidian-review)**: إضافة ذكاء اصطناعي لتطبيق Obsidian مع دردشة ووكلاء وبحث في الخزنة.
+- يأتي معظم الالتباس حول logseq-copilot من تشابه أسماء المشاريع ومن توقّع مساعد دردشة كامل.
+- الخطأ 2: تثبيت إضافة Copilot أخرى من المتجر
+- يضم المتجر Logseq Copilot من jarodise، وكذلك إضافة باسم Copilot من chhabrakadabra. تتناول هذه المراجعة إضافة jarodise. تحقق من اسم المؤلف قبل التثبيت.
+- تأخذ logseq-copilot كتلة واحدة أو صفحة مرتبطة وترسلها إلى النموذج وتُدرج الرد. لا توثّق سجل دردشة ولا بحثاً في الرسم ولا وكيلاً يعدّل الملفات.
+- logseq-copilot إضافة مجتمعية من المطور jarodise لتطبيق الملاحظات Logseq، ترسل الكتلة الحالية إلى نموذج ذكاء اصطناعي وتُدرج الرد تحتها.
+- MIT بحسب ملف [README](https://github.com/jarodise/logseq-copilot#readme) وملف [package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json) في المشروع. لا يحتوي المستودع على ملف LICENSE منفصل.
+- في Logseq افتح Plugins ثم Marketplace وثبّت Logseq Copilot من jarodise. أو نزّل ملف zip من [GitHub Releases](https://github.com/jarodise/logseq-copilot/releases). ثم أدخل نقطة الوصول والنموذج والمفتاح وتحقق من الاتصال.
+- عدد النجوم في [مستودعها على GitHub](https://github.com/jarodise/logseq-copilot) هو ${starsFor('ar')('logseq-copilot', 'bare')}. الرقم يتغير، فراجع المستودع.
+- نعم. إذا احتوت الكتلة رابط صفحة فقط، ترسل الإضافة كتل المستوى الأول في تلك الصفحة وفروعها المباشرة بوصفها الأمر.
+- كلتاهما تضيف الذكاء الاصطناعي إلى تطبيق ملاحظات مختلف. تعمل logseq-copilot كتلةً بكتلة في Logseq. ويقدّم Copilot for Obsidian دردشة ووكلاء وبحثاً في الخزنة، ونجومه على GitHub نحو ${starsFor('ar')('copilot-for-obsidian', 'bare')} مقابل ${starsFor('ar')('logseq-copilot', 'bare')}.
+- هل ما زالت logseq-copilot تتلقى الصيانة؟
+- لا تحديث منذ ${formatDisplayDate('2025-01-10', 'ar')}، وأحدث إصدار v0.7.5 بتاريخ ${formatDisplayDate('2024-12-24', 'ar')}. قد تكون متوقفة عن الصيانة، فراجع المشكلات المفتوحة قبل الاعتماد عليها.
+- هل يتضمن Logseq ذكاءً اصطناعياً مدمجاً؟
+- لا. لا يتضمن Logseq نموذجاً لغوياً مدمجاً. يضاف الذكاء الاصطناعي عبر إضافة مجتمعية مثل logseq-copilot أو عبر خادم MCP الاختياري في إصدار قاعدة البيانات.
+- AGPL-3.0 بحسب [ملف الترخيص في مستودع Logseq](https://github.com/logseq/logseq/blob/master/LICENSE.md). أما logseq-copilot فمشروع منفصل يذكر ترخيص MIT.
+- لماذا يفشل التحقق من الاتصال مع Ollama أو LM Studio؟
+- تشترط شيفرة الإعدادات نقطة وصول واسم نموذج ومفتاحاً قبل الفحص. أدخل أي نص مفتاحاً، واستخدم اسم النموذج بدقة، وتأكد من تشغيل الخادم المحلي.
+- ما الفرق بين Logseq وObsidian؟
+- Logseq أداة مخطط هرمي مفتوحة المصدر قائمة على الكتل بترخيص AGPL-3.0. ويعمل Obsidian بملفات Markdown، و[تطبيقه ليس مفتوح المصدر](https://obsidian.md/license). تعمل logseq-copilot في Logseq فقط.
+- المستودع وعدد النجوم وملف README بالوظائف والإعداد.
+- https://github.com/jarodise/logseq-copilot/blob/main/package.json
+- ملف package.json الخاص بـ logseq-copilot
+- https://github.com/jarodise/logseq-copilot/blob/main/settings.js
+- شيفرة إعدادات logseq-copilot
+- حقول الإعدادات وفحص الاتصال.
+- ملفات الإصدارات وتواريخها.
+- https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot
+- صفحة الإضافة في متجر Logseq
+- https://github.com/logseq/logseq/blob/master/LICENSE.md
+- ملف ترخيص AGPL-3.0 لتطبيق Logseq.
+- الموقع الرسمي لتطبيق Logseq.
+- logseq-copilot(소스 코드: [github.com/jarodise/logseq-copilot](https://github.com/jarodise/logseq-copilot))은 아웃라이너 노트 앱 [Logseq](https://logseq.com)용 커뮤니티 플러그인입니다. 현재 블록을 OpenAI 호환 AI API로 보내고 답변을 아래에 삽입합니다. [Ollama](https://ollama.com)와 [LM Studio](https://lmstudio.ai) 같은 로컬 서버에서 작동하며, README에는 Google 
+- logseq-copilot은 Ollama, LM Studio, 클라우드 모델에 연결하는 무료 Logseq 플러그인입니다. 설정 방법, 라이선스, 마지막 업데이트와 다른 AI 플러그인을 정리했습니다.
+- **주의: logseq-copilot은 ${formatDisplayDate('2025-01-10', 'ko')} 이후 업데이트가 없습니다(최신 릴리스는 ${formatDisplayDate('2024-12-24', 'ko')}의 v0.7.5). 유지보수가 중단되었을 수 있으므로, 사용 중인 Logseq 버전에서 작동하는지 확인한 뒤 의존하시기 바랍니다.** logseq-copilot은 노트 앱 [Logseq](https://logseq.com)용 무료 커뮤니티 플러그인입니다. 현재 블록을 [Ollama](https://ollama.c
+- logseq-copilot은 개발자 jarodise가 만든 Logseq용 커뮤니티 플러그인입니다. 슬래시 명령이나 단축키로 현재 블록을 모델에 보내면 답변이 아래에 삽입됩니다. OpenAI 호환 엔드포인트를 통해 Ollama와 LM Studio의 로컬 모델을 지원합니다. 마지막 업데이트는 ${formatDisplayDate('2025-01-10', 'ko')}입니다.
+- 독립 개발자 jarodise의 커뮤니티 플러그인이며 Logseq 공식 제품이 아닙니다
+- 라이선스: MIT, README와 package.json에 명시(별도 LICENSE 파일 없음)
+- 로컬 서버: Ollama와 LM Studio. README에는 Google Gemini와 x.ai Grok도 기재
+- 슬래시 명령 /copilot, /copilot1~/copilot3과 단축키
+- 페이지 링크만 있는 블록은 해당 페이지 내용을 모델로 보냅니다
+- Logseq 플러그인 마켓플레이스에 jarodise의 Logseq Copilot으로 등록
+- 최신 릴리스 v0.7.5(${formatDisplayDate('2024-12-24', 'ko')}), 마지막 커밋 ${formatDisplayDate('2025-01-10', 'ko')}
+- GitHub 스타 ${starsFor('ko')('logseq-copilot', 'bare')}개
+- Logseq에는 다른 어떤 AI 플러그인이 있나요?
+- Logseq은 오픈소스이며 AI가 내장되어 있나요?
+- logseq-copilot은 현재 Logseq 블록을 Ollama, LM Studio 또는 클라우드 API로 보내 답변을 삽입하는 무료 커뮤니티 플러그인이며, 마지막 업데이트는 ${formatDisplayDate('2025-01-10', 'ko')}입니다.
+- Logseq 블록에 내용을 쓰고 /copilot을 입력하면 답변이 아래 새 블록으로 나타납니다. 모델은 Ollama나 LM Studio로 내 컴퓨터에서 실행하거나 클라우드 제공업체를 이용할 수 있습니다. 오랫동안 업데이트되지 않았으므로 업무에 도입하기 전에 먼저 시험해 보시기 바랍니다.
+- Logseq 프로젝트가 아닌 독립 개발자 jarodise가 제작
+- 라이선스: MIT, [README](https://github.com/jarodise/logseq-copilot#readme)와 [package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json) 기준
+- 로컬 모델 서버: OpenAI 호환 엔드포인트를 통한 [Ollama](https://ollama.com)와 [LM Studio](https://lmstudio.ai)
+- README에 기재된 클라우드 제공업체: Google Gemini와 x.ai Grok
+- 블록 단위로 작동하며 답변은 현재 블록의 하위 블록으로 삽입
+- [Logseq 마켓플레이스](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot) 또는 GitHub Releases에서 설치
+- 마지막 업데이트: ${formatDisplayDate('2025-01-10', 'ko')}. 최신 릴리스: v0.7.5
+- GitHub 스타 ${starsFor('ko')('logseq-copilot', 'bare')}개의 소규모 프로젝트
+- **logseq-copilot은 아웃라이너 노트 앱 [Logseq](https://logseq.com)용 커뮤니티 플러그인**으로, jarodise가 개발했습니다. [GitHub 저장소](https://github.com/jarodise/logseq-copilot)는 OpenAI 호환 LLM과 연동하는 Logseq 플러그인이라고 설명합니다. Logseq 프로젝트가 개발하거나 배포하는 것이 아닙니다.
+- 핵심 기능: 현재 블록을 모델에 보내고 답변을 아래에 삽입하는 슬래시 명령과 단축키
+- 프로젝트 규모: GitHub 스타 ${starsFor('ko')('logseq-copilot', 'bare')}개의 작은 플러그인으로, 마지막 업데이트는 ${formatDisplayDate('2025-01-10', 'ko')}
+- **블록을 프롬프트로 실행**: /copilot을 입력하거나 Ctrl+Shift+H를 누르면 답변이 하위 블록으로 추가됩니다
+- **사용자 지정 시스템 프롬프트 3개**: /copilot1~/copilot3 또는 Ctrl+Shift+J, K, L
+- **페이지를 컨텍스트로**: 블록에 페이지 링크만 있으면 그 페이지의 블록이 프롬프트가 됩니다
+- **로컬 모델**: [Ollama](https://ollama.com)(localhost:11434/v1)와 [LM Studio](https://lmstudio.ai)(localhost:1234/v1)
+- **클라우드 모델**: README에 Google Gemini와 x.ai Grok 기재
+- **설정**: 엔드포인트, 키, 모델 이름, temperature, 최대 답변 길이, 단축키
+- 페이지를 읽을 때는 최상위 블록과 바로 아래 하위 블록까지만 가져옵니다. 로컬 서버는 미리 실행되어 있어야 하며, 플러그인은 모델을 내려받거나 관리하지 않습니다.
+- **logseq-copilot은 Logseq 안에 설치하므로 먼저 [Logseq](https://logseq.com)이 필요합니다.** 플러그인은 [Logseq 마켓플레이스](https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot)에 등록되어 있으며, [GitHub Releases 페이지](https://github.com/jarodise/logseq-copilot/releases)에서 zip을 받을 수도 있습니다.
+- Plugins에서 Marketplace를 열고 jarodise의 Logseq Copilot을 검색해 설치합니다.
+- 로컬에서는 Ollama나 LM Studio 서버를 켜고 정확한 모델 이름을 확인합니다.
+- 엔드포인트, 모델 이름, API 키를 입력합니다. 로컬 서버는 키에 아무 문자나 넣습니다.
+- Verify Connection을 켠 다음 블록에 /copilot을 입력합니다.
+- README는 로컬 제공업체의 키를 비워 둘 수 있다고 하지만, 설정 코드는 엔드포인트, 키, 모델이 모두 입력되어야 연결을 확인하며 확인에 성공하기 전에는 명령이 실행되지 않습니다. PromptQuorum은 DB 그래프를 포함해 Logseq에서 이 플러그인을 테스트하지 않았습니다. 마켓플레이스 매니페스트에는 일부 다른 플러그인이 설정하는 supportsDB 플래그가 없습니다.
+- Logseq 마켓플레이스 또는 GitHub Releases
+- 블록이나 링크된 페이지에 사용하는 슬래시 명령과 단축키
+- 채팅, 파일을 만들 수 있는 에이전트(데스크톱 전용), Vault 검색
+- GitHub 스타 ${starsFor('ko')('logseq-copilot', 'bare')}개
+- GitHub 스타 약 ${starsFor('ko')('copilot-for-obsidian', 'bare')}개
+- ${formatDisplayDate('2025-01-10', 'ko')}
+- 릴리스 4.1.2, ${formatDisplayDate('2026-12-09', 'ko')}
+- Logseq 자체에는 언어 모델이 내장되어 있지 않으며, 데이터베이스 버전은 외부 AI 클라이언트용 MCP 서버를 선택적으로 제공합니다. logseq-copilot은 블록 안에서 쓰는 더 가벼운 방법입니다. Obsidian 사용자는 [Copilot for Obsidian 리뷰](/ko/power-local-llm/copilot-for-obsidian-review)를 참고하시기 바랍니다.
+- Logseq에 노트를 쓰며 블록이나 페이지를 모델로 처리하고 싶은 경우
+- 클라우드 계정 없이 Ollama나 LM Studio의 로컬 모델을 쓰고 싶은 경우
+- 오래된 플러그인을 시험하고 엔드포인트를 직접 설정할 수 있는 경우
+- 블록 아래에 답변만 추가하는 작은 도구가 필요한 경우
+- Logseq을 쓰지 않는 경우: 이 플러그인은 Logseq 안에서만 작동합니다
+- Obsidian을 쓰는 경우: [Copilot for Obsidian 리뷰](/ko/power-local-llm/copilot-for-obsidian-review)를 참고하세요
+- 채팅 창, 전체 그래프 검색, 에이전트가 필요한 경우: 모두 문서에 없습니다
+- 유지보수되는 플러그인이 필요한 경우: ${formatDisplayDate('2025-01-10', 'ko')} 이후 업데이트가 없습니다
+- Logseq에는 다른 어떤 AI 플러그인이 있나요?
+- **Logseq 마켓플레이스에는 logseq-copilot 외에도 여러 AI 플러그인이 있습니다.** 표는 각 프로젝트가 밝힌 최신 릴리스와 로컬 모델 지원입니다. PromptQuorum은 어느 것도 테스트하지 않았습니다.
+- [logseq-copilot](https://github.com/jarodise/logseq-copilot)
+- v0.7.5, ${formatDisplayDate('2024-12-24', 'ko')}
+- [Copilot (chhabrakadabra)](https://github.com/chhabrakadabra/logseq-plugin-copilot)
+- v0.1.2, ${formatDisplayDate('2025-05-09', 'ko')}
+- [ollama-logseq](https://github.com/omagdy7/ollama-logseq)
+- v1.1.6, ${formatDisplayDate('2025-02-03', 'ko')}
+- [Logseq LLM](https://github.com/eugene-kamenev/logseq-llm-plugin)
+- v1.0.2, ${formatDisplayDate('2026-04-10', 'ko')}
+- [AI Chat Assistant](https://github.com/albilu/logseq-ai-chat-assistant)
+- v0.3.3, ${formatDisplayDate('2026-06-05', 'ko')}
+- [GPT-3 OpenAI](https://github.com/briansunter/logseq-plugin-gpt3-openai)
+- v1.14.2, ${formatDisplayDate('2024-10-09', 'ko')}
+- 표의 모든 릴리스는 3개월이 넘었으므로 사용 전에 각 저장소를 확인하시기 바랍니다. 이름이 비슷하지만 chhabrakadabra의 Copilot과 jarodise의 Logseq Copilot은 서로 다른 플러그인입니다.
+- Logseq은 오픈소스이며 AI가 내장되어 있나요?
+- **Logseq은 [AGPL-3.0](https://github.com/logseq/logseq/blob/master/LICENSE.md) 오픈소스이며, logseq-copilot은 MIT 라이선스의 별도 프로젝트입니다.** Logseq 앱에는 언어 모델이 내장되어 있지 않습니다.
+- 노트: 데이터를 기기에 보관하는 로컬 중심 아웃라이너
+- AI: 커뮤니티 플러그인, 또는 데이터베이스 버전의 외부 클라이언트용 선택형 MCP 서버
+- 데이터베이스 버전: 데스크톱 릴리스 2.0.4(${formatDisplayDate('2026-12-04', 'ko')})는 베타 테스트로 표시되어 있고 [README](https://github.com/logseq/logseq#readme)는 데이터 손실 가능성을 경고합니다
+- 자세한 내용은 [Logseq 리뷰](/ko/power-local-llm/logseq-review)를 참고하세요
+- Logseq의 다른 AI 플러그인은 위 표에 정리되어 있습니다. 다른 노트 앱에서 PromptQuorum이 리뷰한 가장 가까운 도구는 [Copilot for Obsidian](/ko/power-local-llm/copilot-for-obsidian-review)입니다.
+- **[Copilot for Obsidian 리뷰](/ko/power-local-llm/copilot-for-obsidian-review)**: 채팅, 에이전트, Vault 검색을 갖춘 Obsidian용 AI 플러그인.
+- logseq-copilot에 대한 혼동은 대부분 비슷한 프로젝트 이름과 완전한 채팅 도우미를 기대하는 데서 생깁니다.
+- 실수 2: 마켓플레이스에서 다른 Copilot 플러그인을 설치하는 것
+- 마켓플레이스에는 jarodise의 Logseq Copilot과 chhabrakadabra의 Copilot이라는 플러그인이 모두 있습니다. 이 리뷰는 jarodise 버전을 다룹니다. 설치 전에 작성자 이름을 확인하시기 바랍니다.
+- logseq-copilot은 블록 하나나 링크된 페이지를 모델에 보내고 답변을 삽입합니다. 채팅 기록, 그래프 검색, 파일을 편집하는 에이전트는 문서에 없습니다.
+- logseq-copilot은 개발자 jarodise가 만든 Logseq 노트 앱용 커뮤니티 플러그인으로, 현재 블록을 AI 모델에 보내고 답변을 아래에 삽입합니다.
+- MIT입니다. 프로젝트의 [README](https://github.com/jarodise/logseq-copilot#readme)와 [package.json](https://github.com/jarodise/logseq-copilot/blob/main/package.json)에 명시되어 있으며, 별도의 LICENSE 파일은 없습니다.
+- Logseq에서 Plugins의 Marketplace를 열고 jarodise의 Logseq Copilot을 설치합니다. 또는 [GitHub Releases](https://github.com/jarodise/logseq-copilot/releases)에서 zip을 받습니다. 그다음 엔드포인트, 모델, 키를 입력하고 연결을 확인합니다.
+- [GitHub 저장소](https://github.com/jarodise/logseq-copilot)의 스타는 ${starsFor('ko')('logseq-copilot', 'bare')}개입니다. 수치는 바뀌므로 저장소에서 확인하세요.
+- 네. 블록에 페이지 링크만 있으면 해당 페이지의 최상위 블록과 바로 아래 하위 블록을 프롬프트로 보냅니다.
+- 둘 다 노트 앱에 AI를 더하지만 대상 앱이 다릅니다. logseq-copilot은 Logseq에서 블록 단위로 작동합니다. Copilot for Obsidian은 채팅, 에이전트, Vault 검색을 제공하며 GitHub 스타는 약 ${starsFor('ko')('copilot-for-obsidian', 'bare')}개, logseq-copilot은 ${starsFor('ko')('logseq-copilot', 'bare')}개입니다.
+- logseq-copilot은 아직 유지보수되나요?
+- ${formatDisplayDate('2025-01-10', 'ko')} 이후 업데이트가 없으며 최신 릴리스는 ${formatDisplayDate('2024-12-24', 'ko')}의 v0.7.5입니다. 유지보수가 중단되었을 수 있으니 사용 전에 열린 이슈를 확인하세요.
+- 아니요. Logseq에는 언어 모델이 내장되어 있지 않습니다. logseq-copilot 같은 커뮤니티 플러그인이나 데이터베이스 버전의 선택형 MCP 서버로 AI를 추가합니다.
+- [Logseq 저장소의 라이선스 파일](https://github.com/logseq/logseq/blob/master/LICENSE.md)에 따르면 AGPL-3.0입니다. logseq-copilot은 MIT를 명시한 별도 프로젝트입니다.
+- Ollama나 LM Studio에서 연결 확인이 실패하는 이유는 무엇인가요?
+- 설정 코드는 엔드포인트, 모델 이름, 키가 모두 있어야 확인합니다. 키에 아무 문자나 입력하고, 정확한 모델 이름을 사용하며, 로컬 서버가 실행 중인지 확인하세요.
+- Logseq과 Obsidian은 무엇이 다른가요?
+- Logseq은 AGPL-3.0 오픈소스의 블록 기반 아웃라이너입니다. Obsidian은 Markdown 파일을 사용하며 [앱은 오픈소스가 아닙니다](https://obsidian.md/license). logseq-copilot은 Logseq에서만 작동합니다.
+- 저장소, 스타 수, 기능과 설정을 담은 README.
+- https://github.com/jarodise/logseq-copilot/blob/main/package.json
+- logseq-copilot의 package.json
+- https://github.com/jarodise/logseq-copilot/blob/main/settings.js
+- https://github.com/logseq/marketplace/tree/master/packages/logseq-copilot
+- https://github.com/logseq/logseq/blob/master/LICENSE.md
+- Logseq 앱의 AGPL-3.0 라이선스 파일.

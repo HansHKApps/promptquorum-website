@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'AGPL 3.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // github.com/logancyang/obsidian-copilot README states no minimum RAM/hardware; an Obsidian plugin whose floor depends on the model backend configured, verified 2026-09-13
-  stars: 7700,
+  stars: 8116,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['docs'],
