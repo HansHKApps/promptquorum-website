@@ -431,6 +431,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'regional-considerations',
           title: 'Are There Regional or Compliance Considerations?',
           content: [
+            'This is general information, not legal advice; confirm your obligations with your privacy or compliance adviser.',
             '**Data residency and compliance requirements affect where and how you store prompts, especially when prompt bodies include sensitive customer data as placeholders.**',
             'The main constraints by region:',
           ],
@@ -572,7 +573,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       items: [
         'Zeit sparen: Neue Prompts entstehen oft durch Ausprobieren. Eine Bibliothek liefert einen getesteten Startpunkt.',
         'Schneller onboarden: Neue Mitarbeiter nutzen bewährte Prompts am ersten Tag statt eigene zu erfinden.',
-        'Qualitätskontrolle: Schlechte Prompts werden durchfallen, gute werden verbessert. Die Qualität steigt kontinuierlich.',
+        'Qualitätskontrolle: Schwache Prompts lassen sich aussortieren, gute gezielt verbessern.',
         'Wissen behalten: Wenn jemand das Team verlässt, gehen seine bewährten Prompts nicht mit ihm weg.',
         'A/B-Testing ermöglichen: Versionen (v1.0 vs. v1.1) vergleichen und sehen, welche besser funktioniert.',
         'Modellvergleiche vereinfachen: Testen Sie denselben Prompt auf mehreren Modellen und halten Sie fest, welches am besten passt.',
@@ -581,7 +582,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         {
           type: 'warning',
           label: 'Ohne Bibliothek: Chaos am Scale',
-          text: 'Teams ohne eine Bibliothek sehen: doppelte Arbeit (jeder erfindet die gleiche Prompt neu), Qualitätsverlust (schlechte Prompts kursieren), langes Onboarding (neue Mitarbeiter haben keinen Startpunkt).',
+          text: 'Ohne Bibliothek drohen: doppelte Arbeit (jeder erfindet die gleiche Prompt neu), Qualitätsverlust (schlechte Prompts kursieren), langes Onboarding (neue Mitarbeiter haben keinen Startpunkt).',
         },
       ],
     },
@@ -728,7 +729,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     storageOptions: {
       id: 'storage-options',
       items: [
-        '**Markdown in Git-Repo** — beste Wahl für Teams <5. Kostenlos, versioniert, Code-nah. Problem: Nicht durchsuchbar (außer grep).',
+        '**Markdown in Git-Repo** — beste Wahl für Teams <5. Kostenlos, versioniert, Code-nah. Einschränkung: Volltextsuche, aber keine komfortablen Filter nach Feldern.',
         '**Notion oder Airtable** — passt zu Teams von 5–20. Durchsuchbar, grafische Oberfläche, einfache Zusammenarbeit. Prüfen Sie, welche Rechte und API-Grenzen Ihr Tarif hat.',
         '**Prompt-Management-Plattform (z. B. PromptHub)** — passt, wenn Sie gemeinsamen Zugriff, Versionierung und API-Zugriff brauchen.',
       ],
@@ -776,16 +777,16 @@ export const article: Partial<Record<Language, PEArticle>> = {
         {
           'Option': 'Markdown in Git',
           'Best für': 'Teams <5, Engineering-nah',
-          'Versionskontrolle': 'Natif (Git)',
-          'Suche': 'Nur grep',
+          'Versionskontrolle': 'Nativ (Git)',
+          'Suche': 'Volltextsuche',
           'Governance': 'Manuell (Pull Request Review)',
         },
         {
           'Option': 'Notion / Airtable',
           'Best für': 'Teams 5–20, Non-technical Zugang wichtig',
           'Versionskontrolle': 'Built-in (aber basic)',
-          'Suche': 'Natif (Tag/Search)',
-          'Governance': 'Permissions, aber wenig Audit Trail',
+          'Suche': 'Nativ (Tags/Suche)',
+          'Governance': 'Rechte; Audit-Logs je nach Tarif',
         },
         {
           'Option': 'Plattform (z. B. PromptHub)',
@@ -824,7 +825,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '**v1.1**: Minor-Verbesserung. Gleiche Logik, bessere Ergebnisse (z.B. "v1.1: +2 Examples zur Halluzination-Reduktion").',
         '**v2.0**: Major-Überarbitung. Änderung der Logik, Input-Variablen, oder Output-Format. Große Versionen sind selten.',
         '**Change Notes**: Immer dokumentieren WAS sich geändert hat ("Bessere Customer Tone durch Style Guide hinzufügt") — nicht nur "updated".',
-        '**Rollback-Möglich**: Keep alte Versionen zugänglich. Wenn v1.1 besser nicht läuft, rollback zu v1.0 in 1 Klick.',
+        '**Rollback-Möglich**: Keep alte Versionen zugänglich. Wenn v1.1 besser nicht läuft, rollback zu v1.0.',
       ],
       callouts: [
         {
@@ -869,6 +870,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       id: 'regional-considerations',
       title: 'Regionale und Compliance-Überlegungen',
       content: [
+            'Dies sind allgemeine Hinweise und keine Rechtsberatung; klären Sie Ihre Pflichten mit Datenschutz- oder Rechtsberatung.',
         '**Datenspeicherung und Compliance-Anforderungen beeinflussen, wo und wie Sie Prompts speichern, besonders wenn Prompt-Bodies sensitive Kundendaten als Platzhalter enthalten.**',
         'Die wichtigsten Punkte nach Region:',
       ],
@@ -1210,6 +1212,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'regional-considerations',
           title: '¿Hay consideraciones regionales o de cumplimiento?',
           content: [
+            'Esto es información general y no asesoramiento legal; confirma tus obligaciones con tu responsable de privacidad o asesor jurídico.',
             '**Los requisitos de residencia de datos y cumplimiento afectan dónde y cómo almacenas los prompts, especialmente cuando los cuerpos de los prompts incluyen datos sensibles de clientes como marcadores de posición.**',
             'Las principales restricciones por región:',
           ],
@@ -1542,6 +1545,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'regional-considerations',
           title: 'هل هناك اعتبارات إقليمية أو امتثال؟',
           content: [
+            'هذه معلومات عامة وليست استشارة قانونية؛ تأكد من التزاماتك مع مستشار الخصوصية أو الامتثال.',
             '**متطلبات إقامة البيانات والامتثال تؤثر على أين وكيف تُخزِّن التعليمات، خاصةً حين تتضمن أجسام التعليمات بيانات عملاء حساسة كعناصر نائبة.**',
             'القيود الرئيسية حسب المنطقة:',
           ],
@@ -1873,6 +1877,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'regional-considerations',
           title: 'Há considerações regionais ou de conformidade?',
           content: [
+            'Estas são informações gerais, não aconselhamento jurídico; confirme suas obrigações com o responsável por privacidade ou um advogado.',
             '**Os requisitos de residência de dados e conformidade afetam onde e como você armazena prompts, especialmente quando os corpos dos prompts incluem dados confidenciais de clientes como marcadores de posição.**',
             'As principais restrições por região:',
           ],
@@ -2013,7 +2018,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         {
           type: 'warning',
           label: 'Sans bibliothèque : le chaos au scale',
-          text: 'Les équipes sans bibliothèque voient : double travail (chacun réinvente le même prompt), dérive de qualité (les mauvais prompts circulent), intégration lente (les nouveaux n\'ont aucun point de départ).',
+          text: 'Sans bibliothèque, les risques sont : double travail (chacun réinvente le même prompt), dérive de qualité (les mauvais prompts circulent), intégration lente (les nouveaux n\'ont aucun point de départ).',
         },
       ],
     },
@@ -2160,7 +2165,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     storageOptions: {
       id: 'storage-options',
       items: [
-        '**Markdown dans Git** — meilleur pour équipes <5. Gratuit, versionné, proche du code. Problème : non consultable (sauf grep).',
+        '**Markdown dans Git** — meilleur pour équipes <5. Gratuit, versionné, proche du code. Limite : recherche en texte intégral, sans filtres pratiques par champ.',
         '**Notion ou Airtable** — adapté aux équipes de 5–20. Recherche, interface graphique, collaboration simple. Vérifiez les droits et les limites d\'API de votre offre.',
         '**Plateforme de gestion de prompts (p. ex. PromptHub)** — utile pour l\'accès partagé, les versions et l\'accès par API.',
       ],
@@ -2217,7 +2222,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Meilleur pour': 'Équipes 5–20, accès non-technique important',
           'Contrôle de version': 'Intégré (mais basique)',
           'Recherche': 'Natif (Tag/Search)',
-          'Gouvernance': 'Permissions, mais peu d\'audit',
+          'Gouvernance': 'Droits ; journaux d\'audit selon l\'offre',
         },
         {
           'Option': 'Plateforme (p. ex. PromptHub)',
@@ -2256,7 +2261,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '**v1.1** : amélioration mineure. Même logique, meilleurs résultats (par exemple « v1.1 : +2 exemples pour réduire l\'hallucination »).',
         '**v2.0** : refonte majeure. Changement de logique, variables d\'entrée, ou format de sortie. Les grandes versions sont rares.',
         '**Notes de changement** : toujours documenter CE QUI a changé (« Meilleur ton client par ajout d\'un guide de style ») — pas juste « mis à jour ».',
-        '**Retour possible** : gardez les anciennes versions accessibles. Si v1.1 ne fonctionne pas mieux, retournez à v1.0 en 1 clic.',
+        '**Retour possible** : gardez les anciennes versions accessibles. Si v1.1 ne fonctionne pas mieux, retournez à v1.0.',
       ],
       callouts: [
         {
@@ -2301,6 +2306,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       id: 'regional-considerations',
       title: 'Considérations régionales et conformité',
       content: [
+            'Ces informations sont générales et ne constituent pas un conseil juridique ; vérifiez vos obligations avec un conseil spécialisé.',
         '**La résidence des données et les exigences de conformité affectent où et comment vous stockez les prompts, surtout si les corps de prompts contiennent des données client sensibles comme placeholders.**',
         'Les principaux points par région :',
       ],
@@ -2441,7 +2447,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       items: [
         '時間節約：新しいプロンプトは試行錯誤が必要です。ライブラリがあればテスト済みの出発点が手に入ります。',
         '速いオンボーディング：新メンバーが初日から実証済みプロンプトを使用可能。',
-        '品質管理：悪いプロンプトは却下、良いものは継続的に改善。質が上がり続ける。',
+        '品質管理：弱いプロンプトは外し、良いものは改善していけます。',
         'ナレッジ保持：メンバーが去ってもテスト済みプロンプトは残存。',
         'A/B テスト対応：バージョン比較（v1.0 vs v1.1）で効果的なプロンプトを特定。',
         'モデル比較：同じプロンプトを複数のモデルで試し、どれが合うかを記録します。',
@@ -2597,7 +2603,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     storageOptions: {
       id: 'storage-options',
       items: [
-        '**Git 内 Markdown** — チーム <5 最適。無料、バージョン管理、コード近い。問題：検索不可（grep 除く）。',
+        '**Git 内 Markdown** — チーム <5 最適。無料、バージョン管理、コード近い。制限：全文検索はできますが、項目での絞り込みは手間がかかります。',
         '**Notion または Airtable** — 5～20人のチーム向き。検索でき、画面で操作でき、共同作業が簡単。利用プランの権限とAPI制限を確認してください。',
         '**プロンプト管理プラットフォーム（例：PromptHub）** — 共有アクセス、バージョン管理、API利用が必要な場合に適します。',
       ],
@@ -2646,7 +2652,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'オプション': 'Git 内 Markdown',
           '最適対象': 'チーム <5、エンジニア向け',
           'バージョン管理': 'ネイティブ (Git)',
-          '検索': 'grep のみ',
+          '検索': '全文検索',
           'ガバナンス': '手動 (PR レビュー)',
         },
         {
@@ -2654,7 +2660,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '最適対象': 'チーム 5～20、非技術的アクセス重要',
           'バージョン管理': '組込（基本的）',
           '検索': 'ネイティブ (タグ/検索)',
-          'ガバナンス': '権限あるが監査少ない',
+          'ガバナンス': '権限管理あり、監査ログはプラン次第',
         },
         {
           'オプション': '管理基盤（例：PromptHub）',
@@ -2693,7 +2699,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '**v1.1**：小変更。同じロジック、良い結果（例：「v1.1：+2例で幻覚削減」）。',
         '**v2.0**：大改修。ロジック、入力変数、出力形式変更。大版は稀。',
         '**変更ノート**：何が変わったかドキュメント（「顧客トーン改善でスタイルガイド追加」）— 「更新」だけじゃなく。',
-        '**ロールバック可能**：古バージョンは利用可能に。v1.1 が良くなければ v1.0 に 1 クリックで戻す。',
+        '**ロールバック可能**：古バージョンは利用可能に。v1.1 が良くなければ v1.0 に戻します。',
       ],
       callouts: [
         {
@@ -2738,6 +2744,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       id: 'regional-considerations',
       title: '地域別・コンプライアンス上の考慮事項',
       content: [
+            '以下は一般的な情報であり、法的助言ではありません。自社の義務は個人情報保護の担当者や専門家に確認してください。',
         '**データ拠点とコンプライアンス要件がプロンプト保存場所・方法に影響。特にプロンプト本体が機密顧客データをプレースホルダーとして含む場合。**',
         '地域別の主なポイント：',
       ],
@@ -2878,7 +2885,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       items: [
         '节省时间：新提示词往往需要反复试错。提示词库提供经过测试的起点。',
         '快速入职：新员工第一天就用验证的提示词，不用从头开始。',
-        '质量控制：坏提示词被过滤，好的被持续改进。质量不断上升。',
+        '质量控制：可以淘汰效果差的提示词，持续改进好的。',
         '保留知识：当人离开时，他们验证的提示词保留在库中。',
         'A/B测试：比较版本（v1.0 vs v1.1），看哪个效果更好。',
         '简化模型对比：在多个模型上测试同一提示词，记录哪个最合适。',
@@ -3034,7 +3041,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     storageOptions: {
       id: 'storage-options',
       items: [
-        '**Git中的Markdown** ——最适合<5人团队。免费、有版本、接近代码。问题：不可搜索（除了grep）。',
+        '**Git中的Markdown** ——最适合<5人团队。免费、有版本、接近代码。限制：可全文搜索，但按字段筛选不方便。',
         '**Notion 或 Airtable**——适合 5–20 人团队。可搜索、有图形界面、协作方便。请确认所用套餐的权限和 API 限制。',
         '**提示词管理平台（如 PromptHub）**——适合需要共享访问、版本管理和 API 访问的团队。',
       ],
@@ -3083,7 +3090,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '选项': 'Git中的Markdown',
           '最适合': '<5人团队、工程导向',
           '版本控制': '原生(Git)',
-          '搜索': '仅grep',
+          '搜索': '全文搜索',
           '治理': '手动(PR审查)',
         },
         {
@@ -3091,7 +3098,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '最适合': '5-20人团队、非技术访问重要',
           '版本控制': '内置(基本)',
           '搜索': '原生(标签/搜索)',
-          '治理': '权限但审计少',
+          '治理': '有权限管理，审计日志视套餐而定',
         },
         {
           '选项': '管理平台（如 PromptHub）',
@@ -3130,7 +3137,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '**v1.1**：小改进。同样逻辑、更好结果（如「v1.1：+2示例减少幻觉」）。',
         '**v2.0**：大重写。逻辑、输入变量或输出格式改变。大版本罕见。',
         '**更改说明**：总是记录改了什么（「通过添加风格指南改进客户语气」）——不只是「更新」。',
-        '**回滚可能**：保持旧版本可访问。如果v1.1不如预期，1次点击回到v1.0。',
+        '**回滚可能**：保持旧版本可访问。如果v1.1不如预期，回退到 v1.0。',
       ],
       callouts: [
         {
@@ -3175,6 +3182,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       id: 'regional-considerations',
       title: '地区和合规考虑',
       content: [
+            '以下为一般性信息，不构成法律建议；请向隐私或合规顾问确认贵方义务。',
         '**数据驻留和合规要求影响您存储提示词的位置和方式，特别是当提示词正文包含敏感客户数据作为占位符时。**',
         '按地区划分的主要注意点：',
       ],
@@ -3519,6 +3527,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'regional-considerations',
           title: '지역별 또는 컴플라이언스 고려사항이 있습니까?',
           content: [
+            '이 내용은 일반 정보이며 법률 자문이 아닙니다. 구체적인 의무는 개인정보 또는 컴플라이언스 담당 전문가에게 확인하십시오.',
             '**데이터 거주 요건과 컴플라이언스는 특히 프롬프트 본문에 민감한 고객 데이터가 플레이스홀더로 포함된 경우 프롬프트를 저장하는 위치와 방법에 영향을 미칩니다.**',
             '지역별 주요 제한사항:',
           ],
