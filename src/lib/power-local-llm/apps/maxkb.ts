@@ -14,9 +14,9 @@ export const app: ToolRecord = {
   worksWith: ['DeepSeek', 'Qwen', 'Ollama', 'OpenAI API'],
   engine: 'external',
   license: 'GPL-3.0',
-  price: 'freemium', // Community edition free forever (capped: 2 users/5 apps/50 KBs); Pro edition ~$1,920/yr
-  hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // per PromptQuorum's own maxkb-review.ts research (against github.com/1Panel-dev/MaxKB): "MaxKB itself does not require a GPU — it orchestrates retrieval and calls out to whatever model provider you configure" (typically a separate Ollama instance); no built-in inference engine, so VRAM/RAM needs are governed by the connected backend and model, verified 2026-09-13
-  stars: 22716, // github.com/1Panel-dev/MaxKB, verified via GitHub API 2026-09-05
+  price: 'freemium', // Community edition free; Professional paid: ¥48,000 perpetual on maxkb.cn/pricing.html, quote on maxkb.pro/pricing.html (read 2026-12-13)
+  hardware: { ramGb: 8, vramGb: null, cpuOnly: true }, // docs.maxkb.pro/quick_start: 4 cores, 8 GiB RAM, 100 GiB disk (read 2026-12-13); chat models run in a separate model server
+  stars: 23303, // github.com/1Panel-dev/MaxKB, verified via GitHub API 2026-09-05
   addedDate: '2026-09-05',
   status: 'listed',
   uses: ['docs', 'chat', 'agent'],
@@ -32,13 +32,13 @@ export const app: ToolRecord = {
     ar: 'منصة RAG ووكلاء مؤسسية ذاتية الاستضافة تتصل بنماذج DeepSeek وQwen المحلية',
     ko: '로컬 DeepSeek 및 Qwen 모델에 연결되는 자체 호스팅 엔터프라이즈 RAG 및 에이전트 플랫폼',
   },
-  pqReview: { date: '2026-09-25', version: 'v2.10.6-lts', versionSourceUrl: 'https://github.com/1Panel-dev/MaxKB/releases/tag/v2.10.6-lts' },
-  // Comparison attributes: each value verified against the project's official README/docs on 2026-09-25; a missing key = not stated there, never false.
-  // multiVector false — only PostgreSQL + pgvector is documented as MaxKB's vector storage; no other vector DB backend is offered.
+  pqReview: { date: '2026-12-13', version: 'v3.0.0', versionSourceUrl: 'https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0' },
+  // Comparison attributes: verified against the official README/docs and the v3.0.0 source on 2026-12-13; a missing key = not stated there, never false.
+  // multiVector true — v3.0.0 adds a configurable external vector database (release notes; Milvus backend in apps/knowledge/vector) next to PostgreSQL + pgvector.
   // apiServer confirmed via the OpenAI-compatible per-application API key docs: https://docs.maxkb.pro/dev_manual/APIKey_chat/
-  compare: { visualBuilder: true, localLlm: true, agents: true, multiVector: false, dockerDeploy: true, apiServer: true },
-  lastVerifiedDate: '2026-09-25',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  compare: { visualBuilder: true, localLlm: true, agents: true, multiVector: true, dockerDeploy: true, apiServer: true },
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-12-11', // GitHub release v3.0.0 and last push, read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/1Panel-dev/MaxKB',
   reviewSlug: 'maxkb-review', // dedicated PromptQuorum review — pinned to #1 in the article index
 }

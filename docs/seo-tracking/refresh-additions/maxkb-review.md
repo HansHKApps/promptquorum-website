@@ -1,0 +1,1031 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- **MaxKB is an open-source RAG and agent platform ([github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB), GPL-3.0 license) that you deploy yourself with one Docker command and connect to local models such as DeepSeek, Qwen, and Llama through an Ollama provider entry, or to cloud models s
+- Free Community edition: [maxkb.pro](https://maxkb.pro/pricing.html) lists 2 users, 5 applications, 50 knowledge bases; [maxkb.cn](https://maxkb.cn/pricing.html) lists no limits
+- Paid Professional edition: ¥48,000 (CNY) perpetual license on maxkb.cn; quote on request on maxkb.pro
+- Community edition is free. Limits differ by vendor page: 2 users, 5 applications, 50 knowledge bases (maxkb.pro) or none since version 2 (maxkb.cn)
+- Professional edition: [maxkb.cn](https://maxkb.cn/pricing.html) lists ¥48,000 (CNY) per deployment, perpetual, with one year of maintenance; [maxkb.pro](https://maxkb.pro/pricing.html) lists no figure
+- ${st.en('maxkb')} GitHub stars; releases are listed on the [GitHub releases page](https://github.com/1Panel-dev/MaxKB/releases)
+- Current version: v3.0.0, released ${formatDisplayDate('2026-12-11', 'en')}; the 2.x long-term-support line received v2.10.10-lts on ${formatDisplayDate('2026-11-23', 'en')}
+- Run: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- Sign in as `admin` with the default password `MaxKB@123..`, then change it right away.
+- The default login is published in the README, so anyone who can reach port 8080 could try it.
+- Command verified against MaxKB\'s official [GitHub README](https://github.com/1Panel-dev/MaxKB) for version 3. The [docs quick start](https://docs.maxkb.pro/quick_start/) still shows an older command with two volume mounts and lists at least 4 CPU cores, 8 GiB RAM, and 100 GiB of disk. If you alread
+- MaxKB ships local embedding and reranker models of its own, but no chat model: answers come from the model provider you add. The provider list also includes vLLM and Xinference. VRAM needs and context length depend on that server and model, not on MaxKB.
+- **Knowledge base ingestion**: upload documents, images, and tables or crawl a website; MaxKB parses, chunks, and vectorizes the content for retrieval
+- **Edition differences**: the [maxkb.cn pricing page](https://maxkb.cn/pricing.html) lists role management, SSO, operation logs, integrations such as Slack or WeCom, and the ARM64 installer for paid editions only
+- **New in 3.0**: an agent portal with MCP access, AI-generated workflows, a new LLM node, and a retrieval service that other systems can call, according to the [v3.0.0 release notes](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)
+- **External vector database**: version 3.0 adds this as an option; the source code includes a Milvus backend alongside the default PostgreSQL with pgvector
+- **MaxKB Community edition is free, and the Professional edition is paid; the vendor\'s international and China pricing pages state different limits and terms.** Confirm which terms apply to your license before you plan capacity.
+- 2 (maxkb.pro) / no limit (maxkb.cn)
+- 5 (maxkb.pro) / no limit (maxkb.cn)
+- 50 (maxkb.pro) / no limit (maxkb.cn)
+- ¥48,000 once (maxkb.cn) / quote (maxkb.pro)
+- Sources: [maxkb.pro/pricing.html](https://maxkb.pro/pricing.html) and [maxkb.cn/pricing.html](https://maxkb.cn/pricing.html), prices as of ${formatDisplayDate('2026-12-13', 'en')}. The China page adds ¥9,600 (CNY) per year for maintenance from the second year and lists an Enterprise edition on reque
+- The Community edition terms on the pricing page that applies to you cover your team size
+- You need paid-edition features such as SSO or role management and cannot budget for a license
+- MaxKB overlaps with several other self-hosted RAG and agent platforms. They differ in license, document handling, and how much of the stack ships in one product.
+- Docker-deployed RAG and agent platform with local model support
+- Citations and parsing of complex documents (tables, footnotes)
+- [FastGPT](https://github.com/labring/FastGPT)
+- Knowledge-base Q&A with visual workflows
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- Customizable document Q&A with citations
+- All of these can be pointed at a local model server. FastGPT's [license](https://github.com/labring/FastGPT/blob/main/LICENSE) requires a commercial license for multi-tenant SaaS use. kotaemon's latest release, v0.12.0, dates from ${formatDisplayDate('2026-05-31', 'en')}.
+- MaxKB includes local embedding and reranker models but no chat model. Local answers require a separately running model server such as Ollama, and that server and model decide which models run and how much VRAM they need.
+- The two vendor pricing pages disagree: maxkb.pro lists 2 users, 5 applications, and 50 knowledge bases, maxkb.cn lists no limits since version 2. Test your install and confirm your terms before moving a pilot to a whole team.
+- The Community edition is free and open source under GPL-3.0. [maxkb.pro](https://maxkb.pro/pricing.html) limits it to 2 users, 5 applications, and 50 knowledge bases, while [maxkb.cn](https://maxkb.cn/pricing.html) lists no such limits. The paid Professional edition is ¥48,000 (CNY) as a perpetual l
+- With one Docker command: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`. Then open port 8080 on the server, sign in with the default `admin` account, and change the password.
+- MaxKB's GitHub repository has ${st.en('maxkb')} stars. The latest release is v3.0.0 from ${formatDisplayDate('2026-12-11', 'en')}.
+- RAGFlow (Apache 2.0, document parsing), Dify (modified Apache 2.0, broader workflow platform), AnythingLLM (MIT, lighter document chat), FastGPT (Apache 2.0 with added conditions), and kotaemon (Apache 2.0, document Q&A) are the closest self-hosted alternatives.
+- Do documents leave my server when I use MaxKB?
+- If you use only local models, documents and prompts are processed on your own infrastructure rather than sent to a model provider. That alone does not make a setup compliant with data protection law: access control, retention, and legal basis remain your job. A cloud model provider needs its own rev
+- Is MaxKB suitable for a small or mid-size team?
+- It can be, if you already run Linux servers with Docker. Check the user limits first, because the vendor\'s pricing pages differ, and check whether you need paid-edition features such as SSO or role management.
+- What is new in MaxKB 3.0?
+- Released on ${formatDisplayDate('2026-12-11', 'en')}, version 3.0 adds multimodal knowledge bases, a retrieval service for other systems, AI-generated workflows, an agent portal with MCP integration, chat-user management in the Community edition, and support for an external vector database.
+- What are the system requirements for MaxKB?
+- The [docs quick start](https://docs.maxkb.pro/quick_start/) lists at least 4 CPU cores, 8 GiB of RAM, 100 GiB of disk, and Docker. A local chat model served by Ollama needs additional memory or VRAM on top.
+- MaxKB vs. Dify: which should you choose?
+- Choose MaxKB if you mainly want knowledge-base Q&A and agents you can embed in existing systems, under GPL-3.0. Choose Dify if you want a broader app and workflow builder under its modified Apache 2.0 license. PromptQuorum has not benchmarked one against the other.
+- What is the default MaxKB login?
+- The README gives the user name `admin` and the password `MaxKB@123..`. Change the password after the first sign-in.
+- https://maxkb.pro/pricing.html
+- MaxKB pricing (international)
+- Edition limits and the Professional subscription.
+- https://maxkb.cn/pricing.html
+- CNY license price and edition feature table.
+- https://docs.maxkb.pro/quick_start/
+- Requirements, first sign-in, and first knowledge base.
+- https://www.youtube.com/@MaxKB-AI
+- The project\'s own video channel, linked from its docs.
+- **MaxKB ist eine quelloffene RAG- und Agenten-Plattform ([github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB), Lizenz GPL-3.0), die Sie mit einem Docker-Befehl selbst bereitstellen und über einen Ollama-Provider-Eintrag mit lokalen Modellen wie DeepSeek, Qwen und Llama oder mit Cloud-M
+- Kostenlose Community-Edition: [maxkb.pro](https://maxkb.pro/pricing.html) nennt 2 Benutzer, 5 Anwendungen, 50 Wissensdatenbanken; [maxkb.cn](https://maxkb.cn/pricing.html) nennt keine Grenzen
+- Kostenpflichtige Professional-Edition: 48.000 ¥ (CNY) als Dauerlizenz auf maxkb.cn; Preis auf Anfrage auf maxkb.pro
+- Community-Edition ist kostenlos. Die Grenzen unterscheiden sich je nach Anbieterseite: 2 Benutzer, 5 Anwendungen, 50 Wissensdatenbanken (maxkb.pro) oder keine seit Version 2 (maxkb.cn)
+- Professional-Edition: [maxkb.cn](https://maxkb.cn/pricing.html) nennt 48.000 ¥ (CNY) je Installation als Dauerlizenz inklusive einem Jahr Wartung; [maxkb.pro](https://maxkb.pro/pricing.html) nennt keinen Betrag
+- ${st.de('maxkb')} GitHub-Sterne; die Releases stehen auf der [GitHub-Releases-Seite](https://github.com/1Panel-dev/MaxKB/releases)
+- Aktuelle Version: v3.0.0, veröffentlicht am ${formatDisplayDate('2026-12-11', 'de')}; die 2.x-Langzeit-Support-Linie erhielt am ${formatDisplayDate('2026-11-23', 'de')} v2.10.10-lts
+- Ausführen: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- Mit `admin` und dem Standardpasswort `MaxKB@123..` anmelden und das Passwort sofort ändern.
+- Die Standardzugangsdaten stehen im README; wer Port 8080 erreicht, könnte sie ausprobieren.
+- Befehl geprüft anhand des offiziellen [GitHub-README](https://github.com/1Panel-dev/MaxKB) für Version 3. Der [Schnellstart der Dokumentation](https://docs.maxkb.pro/quick_start/) zeigt noch einen älteren Befehl mit zwei Volumes und nennt mindestens 4 CPU-Kerne, 8 GiB RAM und 100 GiB Speicherplatz. 
+- MaxKB bringt eigene lokale Embedding- und Reranker-Modelle mit, aber kein Chat-Modell: Die Antworten kommen vom Modell-Provider, den Sie hinzufügen. Zur Provider-Liste gehören auch vLLM und Xinference. VRAM-Bedarf und Kontextlänge hängen von diesem Server und Modell ab, nicht von MaxKB.
+- **Wissensdatenbank-Ingestion**: Dokumente, Bilder und Tabellen hochladen oder eine Website crawlen; MaxKB analysiert, zerlegt und vektorisiert die Inhalte für das Retrieval
+- **Unterschiede der Editionen**: Die [Preisseite auf maxkb.cn](https://maxkb.cn/pricing.html) führt Rollenverwaltung, SSO, Betriebsprotokolle, Integrationen wie Slack oder WeCom und den ARM64-Installer nur für kostenpflichtige Editionen auf
+- **Neu in 3.0**: Agenten-Portal mit MCP-Zugriff, KI-generierte Workflows, ein neuer LLM-Knoten und ein Retrieval-Dienst, den andere Systeme aufrufen können, laut den [Release Notes zu v3.0.0](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)
+- **Externe Vektordatenbank**: Version 3.0 ergänzt diese Option; der Quellcode enthält neben dem Standard PostgreSQL mit pgvector ein Milvus-Backend
+- **Die MaxKB Community-Edition ist kostenlos, die Professional-Edition kostenpflichtig; die internationale und die chinesische Preisseite des Anbieters nennen unterschiedliche Grenzen und Konditionen.** Klären Sie vor der Kapazitätsplanung, welche Konditionen für Ihre Lizenz gelten.
+- 2 (maxkb.pro) / ohne Grenze (maxkb.cn)
+- 5 (maxkb.pro) / ohne Grenze (maxkb.cn)
+- 50 (maxkb.pro) / ohne Grenze (maxkb.cn)
+- 48.000 ¥ einmalig (maxkb.cn) / Anfrage (maxkb.pro)
+- Quellen: [maxkb.pro/pricing.html](https://maxkb.pro/pricing.html) und [maxkb.cn/pricing.html](https://maxkb.cn/pricing.html), Preisstand ${formatDisplayDate('2026-12-13', 'de')}. Die chinesische Seite berechnet ab dem zweiten Jahr 9.600 ¥ (CNY) Wartung pro Jahr und führt eine Enterprise-Edition auf 
+- Die Konditionen der Community-Edition auf der für Sie geltenden Preisseite zu Ihrer Teamgröße passen
+- Sie Funktionen kostenpflichtiger Editionen wie SSO oder Rollenverwaltung brauchen und kein Lizenzbudget haben
+- MaxKB überschneidet sich mit mehreren anderen selbst gehosteten RAG- und Agenten-Plattformen. Sie unterscheiden sich in Lizenz, Dokumentenverarbeitung und darin, wie viel vom Stack ein Produkt mitbringt.
+- Quellenangaben und Analyse komplexer Dokumente (Tabellen, Fußnoten)
+- [FastGPT](https://github.com/labring/FastGPT)
+- Wissensdatenbank-Q&A mit visuellen Workflows
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- Web-UI für Dokumenten-Q&A
+- Anpassbares Dokumenten-Q&A mit Quellenangaben
+- Alle diese Tools lassen sich auf einen lokalen Modellserver ausrichten. Die [Lizenz von FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE) verlangt für mandantenfähige SaaS-Angebote eine kommerzielle Lizenz. Das neueste Release von kotaemon, v0.12.0, stammt vom ${formatDisplayDate('2026-
+- MaxKB enthält lokale Embedding- und Reranker-Modelle, aber kein Chat-Modell. Für lokale Antworten braucht es einen separat laufenden Modellserver wie Ollama; er und das Modell bestimmen, was läuft und wie viel VRAM nötig ist.
+- Die beiden Preisseiten widersprechen sich: maxkb.pro nennt 2 Benutzer, 5 Anwendungen und 50 Wissensdatenbanken, maxkb.cn seit Version 2 keine Grenzen. Testen Sie Ihre Installation und klären Sie die Konditionen, bevor ein Pilot auf das ganze Team ausgeweitet wird.
+- Die Community-Edition ist kostenlos und quelloffen unter GPL-3.0. [maxkb.pro](https://maxkb.pro/pricing.html) begrenzt sie auf 2 Benutzer, 5 Anwendungen und 50 Wissensdatenbanken, [maxkb.cn](https://maxkb.cn/pricing.html) nennt keine solchen Grenzen. Die Professional-Edition kostet laut chinesischer
+- Mit einem Docker-Befehl: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`. Danach Port 8080 des Servers öffnen, mit dem Standardkonto `admin` anmelden und das Passwort ändern.
+- Das GitHub-Repository von MaxKB hat ${st.de('maxkb')} Sterne. Das neueste Release ist v3.0.0 vom ${formatDisplayDate('2026-12-11', 'de')}.
+- RAGFlow (Apache 2.0, Dokumentenanalyse), Dify (modifiziertes Apache 2.0, breitere Workflow-Plattform), AnythingLLM (MIT, schlankerer Dokumenten-Chat), FastGPT (Apache 2.0 mit Zusatzauflagen) und kotaemon (Apache 2.0, Dokumenten-Q&A) sind die nächstliegenden selbst gehosteten Alternativen.
+- Ja. Mit ausschließlich lokalen Modellen werden Dokumente und Anfragen auf Ihrer eigenen Infrastruktur verarbeitet und nicht an einen Modellanbieter gesendet. Das allein macht den Betrieb aber nicht DSGVO-konform: Rechtsgrundlage, Zugriffsschutz und Löschfristen bleiben Ihre Aufgabe. Ein Cloud-Modell
+- Das kann passen, wenn bereits Linux-Server mit Docker betrieben werden. Prüfen Sie zuerst die Benutzergrenzen, weil sich die Preisseiten des Anbieters unterscheiden, und ob Sie Funktionen kostenpflichtiger Editionen wie SSO oder Rollenverwaltung brauchen.
+- Was ist neu in MaxKB 3.0?
+- Die am ${formatDisplayDate('2026-12-11', 'de')} veröffentlichte Version 3.0 bringt multimodale Wissensdatenbanken, einen Retrieval-Dienst für andere Systeme, KI-generierte Workflows, ein Agenten-Portal mit MCP-Anbindung, die Verwaltung von Chat-Nutzern in der Community-Edition und Unterstützung für 
+- Welche Systemvoraussetzungen hat MaxKB?
+- Der [Schnellstart der Dokumentation](https://docs.maxkb.pro/quick_start/) nennt mindestens 4 CPU-Kerne, 8 GiB RAM, 100 GiB Speicherplatz und Docker. Ein lokales Chat-Modell über Ollama braucht zusätzlich Arbeitsspeicher oder VRAM.
+- MaxKB oder Dify: Was sollte man wählen?
+- MaxKB, wenn es vor allem um Wissensdatenbank-Q&A und Agenten zum Einbetten in bestehende Systeme geht, unter GPL-3.0. Dify, wenn ein breiterer App- und Workflow-Builder unter dessen modifizierter Apache-2.0-Lizenz gefragt ist. PromptQuorum hat beide nicht gegeneinander getestet.
+- Wie lautet der Standard-Login von MaxKB?
+- Laut README ist der Benutzername `admin` und das Passwort `MaxKB@123..`. Ändern Sie das Passwort nach der ersten Anmeldung.
+- https://maxkb.pro/pricing.html
+- MaxKB-Preise (international)
+- Grenzen der Editionen und Professional-Abo.
+- https://maxkb.cn/pricing.html
+- Lizenzpreis in CNY und Funktionstabelle der Editionen.
+- https://docs.maxkb.pro/quick_start/
+- Voraussetzungen, erste Anmeldung, erste Wissensdatenbank.
+- https://www.youtube.com/@MaxKB-AI
+- Eigener Videokanal des Projekts, verlinkt in der Dokumentation.
+- **MaxKB est une plateforme RAG et agents open source ([github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB), licence GPL-3.0) que vous déployez vous-même avec une commande Docker et connectez à des modèles locaux comme DeepSeek, Qwen et Llama via un fournisseur Ollama, ou à des modèles 
+- Édition Community gratuite : [maxkb.pro](https://maxkb.pro/pricing.html) indique 2 utilisateurs, 5 applications, 50 bases ; [maxkb.cn](https://maxkb.cn/pricing.html) n\'indique aucune limite
+- Édition Professional payante : 48 000 ¥ (CNY) en licence perpétuelle sur maxkb.cn ; sur devis sur maxkb.pro
+- L\'édition Community est gratuite. Les limites diffèrent selon la page : 2 utilisateurs, 5 applications, 50 bases (maxkb.pro) ou aucune depuis la version 2 (maxkb.cn)
+- Édition Professional : [maxkb.cn](https://maxkb.cn/pricing.html) indique 48 000 ¥ (CNY) par déploiement, licence perpétuelle avec un an de maintenance ; [maxkb.pro](https://maxkb.pro/pricing.html) n\'affiche aucun montant
+- ${st.fr('maxkb')} étoiles GitHub ; les versions sont listées sur la [page des releases GitHub](https://github.com/1Panel-dev/MaxKB/releases)
+- Version actuelle : v3.0.0, publiée le ${formatDisplayDate('2026-12-11', 'fr')} ; la branche 2.x à support long a reçu v2.10.10-lts le ${formatDisplayDate('2026-11-23', 'fr')}
+- Exécuter : `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- Se connecter avec `admin` et le mot de passe par défaut `MaxKB@123..`, puis le changer immédiatement.
+- Ces identifiants sont publiés dans le README : toute personne pouvant atteindre le port 8080 peut les essayer.
+- Commande vérifiée dans le [README GitHub](https://github.com/1Panel-dev/MaxKB) officiel pour la version 3. Le [démarrage rapide de la documentation](https://docs.maxkb.pro/quick_start/) affiche encore une commande plus ancienne avec deux volumes et demande au moins 4 cœurs CPU, 8 Gio de RAM et 100 G
+- MaxKB fournit ses propres modèles locaux d\'embedding et de reranking, mais aucun modèle de chat : les réponses viennent du fournisseur de modèles que vous ajoutez. La liste comprend aussi vLLM et Xinference. Les besoins en VRAM et la longueur de contexte dépendent de ce serveur et du modèle, pas de
+- **Ingestion de la base de connaissances** : importez documents, images et tableaux ou explorez un site web ; MaxKB analyse, découpe et vectorise le contenu pour la recherche
+- **Différences entre éditions** : la [page tarifaire de maxkb.cn](https://maxkb.cn/pricing.html) réserve aux éditions payantes la gestion des rôles, le SSO, les journaux d\'opérations, les intégrations comme Slack ou WeCom et l\'installateur ARM64
+- **Nouveautés 3.0** : portail d\'agents avec accès MCP, workflows générés par IA, nouveau nœud LLM et service de recherche appelable par d\'autres systèmes, selon les [notes de version v3.0.0](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)
+- **Base vectorielle externe** : la version 3.0 ajoute cette option ; le code source contient un backend Milvus en plus de PostgreSQL avec pgvector par défaut
+- **L\'édition Community de MaxKB est gratuite et l\'édition Professional est payante ; les pages tarifaires internationale et chinoise de l\'éditeur affichent des limites et conditions différentes.** Vérifiez les conditions applicables à votre licence avant de dimensionner votre projet.
+- 2 (maxkb.pro) / sans limite (maxkb.cn)
+- 5 (maxkb.pro) / sans limite (maxkb.cn)
+- 50 (maxkb.pro) / sans limite (maxkb.cn)
+- 48 000 ¥ une fois (maxkb.cn) / devis (maxkb.pro)
+- Sources : [maxkb.pro/pricing.html](https://maxkb.pro/pricing.html) et [maxkb.cn/pricing.html](https://maxkb.cn/pricing.html), prix au ${formatDisplayDate('2026-12-13', 'fr')}. La page chinoise ajoute 9 600 ¥ (CNY) de maintenance par an à partir de la deuxième année et propose une édition Enterprise 
+- Les conditions Community de la page tarifaire qui vous concerne couvrent la taille de votre équipe
+- Il vous faut des fonctions payantes comme le SSO ou la gestion des rôles sans budget de licence
+- MaxKB recoupe plusieurs autres plateformes RAG et agents auto-hébergées. Elles diffèrent par la licence, le traitement des documents et la part de la pile fournie dans un seul produit.
+- Interface web + RAG + agents
+- Plateforme RAG et agents déployée via Docker avec modèles locaux
+- Web + analyse de documents
+- Citations et analyse de documents complexes (tableaux, notes)
+- Plateforme tout-en-un workflows, RAG et agents
+- [FastGPT](https://github.com/labring/FastGPT)
+- Q&R sur base de connaissances avec workflows visuels
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- Web pour Q&R documentaire
+- Q&R documentaire personnalisable avec citations
+- Tous peuvent être reliés à un serveur de modèles local. La [licence de FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE) impose une licence commerciale pour un SaaS multi-locataire. La dernière version de kotaemon, v0.12.0, date du ${formatDisplayDate('2026-05-31', 'fr')}.
+- MaxKB inclut des modèles locaux d\'embedding et de reranking, mais aucun modèle de chat. Des réponses locales exigent un serveur de modèles distinct comme Ollama, et c\'est lui, avec le modèle, qui détermine ce qui tourne et la VRAM nécessaire.
+- Les deux pages tarifaires se contredisent : maxkb.pro indique 2 utilisateurs, 5 applications et 50 bases, maxkb.cn aucune limite depuis la version 2. Testez votre installation et confirmez vos conditions avant d\'étendre un pilote à toute une équipe.
+- L\'édition Community est gratuite et open source sous GPL-3.0. [maxkb.pro](https://maxkb.pro/pricing.html) la limite à 2 utilisateurs, 5 applications et 50 bases de connaissances, alors que [maxkb.cn](https://maxkb.cn/pricing.html) n\'indique aucune limite. L\'édition Professional coûte 48 000 ¥ (CN
+- Avec une commande Docker : `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`. Ouvrez ensuite le port 8080 du serveur, connectez-vous avec le compte par défaut `admin` et changez le mot de passe.
+- Le dépôt GitHub de MaxKB compte ${st.fr('maxkb')} étoiles. La dernière version est v3.0.0 du ${formatDisplayDate('2026-12-11', 'fr')}.
+- RAGFlow (Apache 2.0, analyse de documents), Dify (Apache 2.0 modifiée, plateforme de workflows plus large), AnythingLLM (MIT, chat documentaire plus léger), FastGPT (Apache 2.0 avec conditions) et kotaemon (Apache 2.0, Q&R documentaire) sont les alternatives auto-hébergées les plus proches.
+- Mes documents quittent-ils mon serveur avec MaxKB ?
+- Avec des modèles uniquement locaux, documents et requêtes sont traités sur votre propre infrastructure au lieu d\'être envoyés à un fournisseur de modèles. Cela ne suffit pas à rendre l\'installation conforme au RGPD : base légale, contrôle d\'accès et durées de conservation restent à votre charge. 
+- MaxKB convient-il à une petite ou moyenne équipe ?
+- Oui, c\'est envisageable si vous exploitez déjà des serveurs Linux avec Docker. Vérifiez d\'abord les limites d\'utilisateurs, car les pages tarifaires de l\'éditeur diffèrent, et si vous avez besoin de fonctions payantes comme le SSO ou la gestion des rôles.
+- Quoi de neuf dans MaxKB 3.0 ?
+- Publiée le ${formatDisplayDate('2026-12-11', 'fr')}, la version 3.0 ajoute des bases de connaissances multimodales, un service de recherche pour d'autres systèmes, des workflows générés par IA, un portail d'agents avec intégration MCP, la gestion des utilisateurs de chat en édition Community et la p
+- Quelle configuration faut-il pour MaxKB ?
+- Le [démarrage rapide de la documentation](https://docs.maxkb.pro/quick_start/) demande au moins 4 cœurs CPU, 8 Gio de RAM, 100 Gio de disque et Docker. Un modèle de chat local servi par Ollama exige en plus de la mémoire ou de la VRAM.
+- MaxKB ou Dify : lequel choisir ?
+- MaxKB si vous voulez surtout des questions-réponses sur base de connaissances et des agents à intégrer dans vos systèmes, sous GPL-3.0. Dify si vous voulez un constructeur d\'applications et de workflows plus large, sous sa licence Apache 2.0 modifiée. PromptQuorum ne les a pas comparés par des test
+- Quel est l\'identifiant par défaut de MaxKB ?
+- Le README indique l\'utilisateur `admin` et le mot de passe `MaxKB@123..`. Changez le mot de passe après la première connexion.
+- https://maxkb.pro/pricing.html
+- Tarifs MaxKB (international)
+- Limites des éditions et abonnement Professional.
+- https://maxkb.cn/pricing.html
+- Prix de licence en CNY et tableau des fonctions.
+- https://docs.maxkb.pro/quick_start/
+- Configuration requise, première connexion, première base.
+- https://www.youtube.com/@MaxKB-AI
+- La chaîne vidéo du projet, liée depuis sa documentation.
+- **MaxKB es una plataforma RAG y de agentes de código abierto ([github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB), licencia GPL-3.0) que despliegas tú mismo con un comando de Docker y conectas a modelos locales como DeepSeek, Qwen y Llama mediante un proveedor Ollama, o a modelos en l
+- Edición Community gratuita: [maxkb.pro](https://maxkb.pro/pricing.html) indica 2 usuarios, 5 aplicaciones y 50 bases; [maxkb.cn](https://maxkb.cn/pricing.html) no indica límites
+- Edición Professional de pago: 48.000 ¥ (CNY) como licencia perpetua en maxkb.cn; presupuesto a consultar en maxkb.pro
+- La edición Community es gratuita. Los límites cambian según la página: 2 usuarios, 5 aplicaciones y 50 bases (maxkb.pro) o ninguno desde la versión 2 (maxkb.cn)
+- Edición Professional: [maxkb.cn](https://maxkb.cn/pricing.html) indica 48.000 ¥ (CNY) por despliegue, licencia perpetua con un año de mantenimiento; [maxkb.pro](https://maxkb.pro/pricing.html) no publica cifra
+- ${st.es('maxkb')} estrellas en GitHub; las versiones aparecen en la [página de releases de GitHub](https://github.com/1Panel-dev/MaxKB/releases)
+- Versión actual: v3.0.0, publicada el ${formatDisplayDate('2026-12-11', 'es')}; la línea 2.x de soporte a largo plazo recibió v2.10.10-lts el ${formatDisplayDate('2026-11-23', 'es')}
+- Ejecuta: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- Inicia sesión con `admin` y la contraseña por defecto `MaxKB@123..` y cámbiala de inmediato.
+- Esas credenciales figuran en el README: cualquiera que alcance el puerto 8080 podría probarlas.
+- Comando verificado en el [README oficial de GitHub](https://github.com/1Panel-dev/MaxKB) para la versión 3. El [inicio rápido de la documentación](https://docs.maxkb.pro/quick_start/) aún muestra un comando anterior con dos volúmenes y pide al menos 4 núcleos de CPU, 8 GiB de RAM y 100 GiB de disco.
+- MaxKB incluye sus propios modelos locales de embeddings y reranking, pero ningún modelo de chat: las respuestas vienen del proveedor de modelos que añadas. La lista también incluye vLLM y Xinference. La VRAM necesaria y la longitud de contexto dependen de ese servidor y del modelo, no de MaxKB.
+- **Ingesta de la base de conocimiento**: sube documentos, imágenes y tablas o rastrea un sitio web; MaxKB analiza, divide y vectoriza el contenido para la recuperación
+- **Diferencias entre ediciones**: la [página de precios de maxkb.cn](https://maxkb.cn/pricing.html) reserva a las ediciones de pago la gestión de roles, SSO, registros de operaciones, integraciones como Slack o WeCom y el instalador ARM64
+- **Novedades de 3.0**: portal de agentes con acceso MCP, flujos generados por IA, un nuevo nodo LLM y un servicio de recuperación que otros sistemas pueden invocar, según las [notas de la versión v3.0.0](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)
+- **Base vectorial externa**: la versión 3.0 añade esta opción; el código fuente incluye un backend Milvus además de PostgreSQL con pgvector por defecto
+- **La edición Community de MaxKB es gratuita y la Professional es de pago; las páginas de precios internacional y china del proveedor indican límites y condiciones distintos.** Confirma qué condiciones se aplican a tu licencia antes de planificar la capacidad.
+- 2 (maxkb.pro) / sin límite (maxkb.cn)
+- 5 (maxkb.pro) / sin límite (maxkb.cn)
+- 50 (maxkb.pro) / sin límite (maxkb.cn)
+- 48.000 ¥ pago único (maxkb.cn) / consultar (maxkb.pro)
+- Fuentes: [maxkb.pro/pricing.html](https://maxkb.pro/pricing.html) y [maxkb.cn/pricing.html](https://maxkb.cn/pricing.html), precios a ${formatDisplayDate('2026-12-13', 'es')}. La página china añade 9.600 ¥ (CNY) anuales de mantenimiento desde el segundo año y ofrece una edición Enterprise bajo consu
+- Las condiciones de la edición Community en la página que te corresponde cubren el tamaño de tu equipo
+- Necesitas funciones de pago como SSO o gestión de roles y no tienes presupuesto para una licencia
+- MaxKB se solapa con otras plataformas RAG y de agentes autoalojadas. Difieren en licencia, tratamiento de documentos y en cuánto de la pila incluye un solo producto.
+- Plataforma RAG y de agentes en Docker con modelos locales
+- Web + análisis de documentos
+- Citas y análisis de documentos complejos (tablas, notas)
+- Plataforma todo en uno de flujos, RAG y agentes
+- Chat de documentos autoalojado y ligero
+- [FastGPT](https://github.com/labring/FastGPT)
+- Preguntas sobre bases de conocimiento con flujos visuales
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- Web de preguntas a documentos
+- Preguntas a documentos configurables con citas
+- Todas pueden conectarse a un servidor de modelos local. La [licencia de FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE) exige una licencia comercial para un SaaS multiinquilino. La última versión de kotaemon, v0.12.0, es del ${formatDisplayDate('2026-05-31', 'es')}.
+- MaxKB incluye modelos locales de embeddings y reranking, pero ningún modelo de chat. Para responder en local hace falta un servidor de modelos aparte, como Ollama; él y el modelo determinan qué se puede ejecutar y cuánta VRAM se necesita.
+- Las dos páginas de precios se contradicen: maxkb.pro indica 2 usuarios, 5 aplicaciones y 50 bases; maxkb.cn, ningún límite desde la versión 2. Prueba tu instalación y confirma las condiciones antes de extender un piloto a todo el equipo.
+- La edición Community es gratuita y de código abierto bajo GPL-3.0. [maxkb.pro](https://maxkb.pro/pricing.html) la limita a 2 usuarios, 5 aplicaciones y 50 bases de conocimiento, mientras que [maxkb.cn](https://maxkb.cn/pricing.html) no indica esos límites. La edición Professional cuesta 48.000 ¥ (CN
+- Con un comando de Docker: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`. Después abre el puerto 8080 del servidor, entra con la cuenta por defecto `admin` y cambia la contraseña.
+- El repositorio de GitHub de MaxKB tiene ${st.es('maxkb')} estrellas. La última versión es v3.0.0, del ${formatDisplayDate('2026-12-11', 'es')}.
+- RAGFlow (Apache 2.0, análisis de documentos), Dify (Apache 2.0 modificada, plataforma de flujos más amplia), AnythingLLM (MIT, chat de documentos más ligero), FastGPT (Apache 2.0 con condiciones) y kotaemon (Apache 2.0, preguntas a documentos) son las alternativas autoalojadas más cercanas.
+- ¿Salen mis documentos del servidor al usar MaxKB?
+- Si usas solo modelos locales, los documentos y las consultas se procesan en tu propia infraestructura en lugar de enviarse a un proveedor de modelos. Eso no basta para cumplir la normativa de protección de datos: base legal, control de acceso y plazos de conservación siguen siendo tu responsabilidad
+- ¿Sirve MaxKB para un equipo pequeño o mediano?
+- Puede servir si ya gestionas servidores Linux con Docker. Revisa primero los límites de usuarios, porque las páginas de precios difieren, y si necesitas funciones de pago como SSO o gestión de roles.
+- ¿Qué hay de nuevo en MaxKB 3.0?
+- La versión 3.0, publicada el ${formatDisplayDate('2026-12-11', 'es')}, añade bases de conocimiento multimodales, un servicio de recuperación para otros sistemas, flujos generados por IA, un portal de agentes con integración MCP, gestión de usuarios de chat en la edición Community y soporte para una 
+- ¿Qué requisitos tiene MaxKB?
+- El [inicio rápido de la documentación](https://docs.maxkb.pro/quick_start/) pide al menos 4 núcleos de CPU, 8 GiB de RAM, 100 GiB de disco y Docker. Un modelo de chat local servido por Ollama necesita además memoria o VRAM.
+- MaxKB o Dify: ¿cuál elegir?
+- MaxKB si buscas sobre todo preguntas sobre bases de conocimiento y agentes para integrar en tus sistemas, con GPL-3.0. Dify si quieres un constructor de aplicaciones y flujos más amplio, con su licencia Apache 2.0 modificada. PromptQuorum no los ha comparado con pruebas.
+- ¿Cuál es el usuario por defecto de MaxKB?
+- El README indica el usuario `admin` y la contraseña `MaxKB@123..`. Cambia la contraseña tras el primer acceso.
+- https://maxkb.pro/pricing.html
+- Precios de MaxKB (internacional)
+- Límites de las ediciones y suscripción Professional.
+- https://maxkb.cn/pricing.html
+- Precio de licencia en CNY y tabla de funciones.
+- https://docs.maxkb.pro/quick_start/
+- Requisitos, primer acceso y primera base de conocimiento.
+- https://www.youtube.com/@MaxKB-AI
+- Canal de vídeo del proyecto, enlazado desde su documentación.
+- **O MaxKB é uma plataforma RAG e de agentes de código aberto ([github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB), licença GPL-3.0) que você mesmo implanta com um comando Docker e conecta a modelos locais como DeepSeek, Qwen e Llama por um provedor Ollama, ou a modelos em nuvem como O
+- Edição Community gratuita: [maxkb.pro](https://maxkb.pro/pricing.html) informa 2 usuários, 5 aplicações e 50 bases; [maxkb.cn](https://maxkb.cn/pricing.html) não informa limites
+- Edição Professional paga: ¥ 48.000 (CNY) em licença perpétua no maxkb.cn; sob consulta no maxkb.pro
+- A edição Community é gratuita. Os limites variam conforme a página: 2 usuários, 5 aplicações e 50 bases (maxkb.pro) ou nenhum desde a versão 2 (maxkb.cn)
+- Edição Professional: o [maxkb.cn](https://maxkb.cn/pricing.html) informa ¥ 48.000 (CNY) por implantação, licença perpétua com um ano de manutenção; o [maxkb.pro](https://maxkb.pro/pricing.html) não publica valor
+- ${st.pt('maxkb')} estrelas no GitHub; as versões estão na [página de releases do GitHub](https://github.com/1Panel-dev/MaxKB/releases)
+- Versão atual: v3.0.0, lançada em ${formatDisplayDate('2026-12-11', 'pt')}; a linha 2.x de suporte de longo prazo recebeu a v2.10.10-lts em ${formatDisplayDate('2026-11-23', 'pt')}
+- Execute: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- Entre com `admin` e a senha padrão `MaxKB@123..` e troque a senha imediatamente.
+- Essas credenciais estão no README: quem alcançar a porta 8080 pode tentar usá-las.
+- Comando conferido no [README oficial no GitHub](https://github.com/1Panel-dev/MaxKB) para a versão 3. O [início rápido da documentação](https://docs.maxkb.pro/quick_start/) ainda mostra um comando antigo com dois volumes e pede pelo menos 4 núcleos de CPU, 8 GiB de RAM e 100 GiB de disco. Se você já
+- O MaxKB traz seus próprios modelos locais de embedding e reranking, mas nenhum modelo de chat: as respostas vêm do provedor de modelos que você adicionar. A lista também inclui vLLM e Xinference. A VRAM necessária e o tamanho de contexto dependem desse servidor e do modelo, não do MaxKB.
+- **Ingestão da base de conhecimento**: envie documentos, imagens e tabelas ou rastreie um site; o MaxKB analisa, divide e vetoriza o conteúdo para a recuperação
+- **Diferenças entre edições**: a [página de preços do maxkb.cn](https://maxkb.cn/pricing.html) reserva às edições pagas gestão de papéis, SSO, logs de operação, integrações como Slack ou WeCom e o instalador ARM64
+- **Novidades da 3.0**: portal de agentes com acesso MCP, fluxos gerados por IA, um novo nó de LLM e um serviço de recuperação que outros sistemas podem chamar, segundo as [notas da versão v3.0.0](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)
+- **Banco vetorial externo**: a versão 3.0 adiciona essa opção; o código-fonte inclui um backend Milvus além do PostgreSQL com pgvector padrão
+- **A edição Community do MaxKB é gratuita e a Professional é paga; as páginas de preços internacional e chinesa do fornecedor informam limites e condições diferentes.** Confirme quais condições valem para sua licença antes de planejar a capacidade.
+- 2 (maxkb.pro) / sem limite (maxkb.cn)
+- 5 (maxkb.pro) / sem limite (maxkb.cn)
+- 50 (maxkb.pro) / sem limite (maxkb.cn)
+- ¥ 48.000 único (maxkb.cn) / consulta (maxkb.pro)
+- Fontes: [maxkb.pro/pricing.html](https://maxkb.pro/pricing.html) e [maxkb.cn/pricing.html](https://maxkb.cn/pricing.html), preços em ${formatDisplayDate('2026-12-13', 'pt')}. A página chinesa acrescenta ¥ 9.600 (CNY) por ano de manutenção a partir do segundo ano e oferece uma edição Enterprise sob c
+- As condições da edição Community na página válida para você cobrem o tamanho da sua equipe
+- Você precisa de recursos pagos como SSO ou gestão de papéis e não tem orçamento para licença
+- O MaxKB se sobrepõe a outras plataformas RAG e de agentes auto-hospedadas. Elas diferem na licença, no tratamento de documentos e em quanto da pilha vem em um único produto.
+- Plataforma RAG e de agentes em Docker com modelos locais
+- Web + análise de documentos
+- Citações e análise de documentos complexos (tabelas, notas)
+- Plataforma completa de fluxos, RAG e agentes
+- [FastGPT](https://github.com/labring/FastGPT)
+- Perguntas sobre bases de conhecimento com fluxos visuais
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- Web de perguntas a documentos
+- Perguntas a documentos configuráveis com citações
+- Todas podem apontar para um servidor de modelos local. A [licença do FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE) exige licença comercial para um SaaS multi-inquilino. A versão mais recente do kotaemon, v0.12.0, é de ${formatDisplayDate('2026-05-31', 'pt')}.
+- O MaxKB inclui modelos locais de embedding e reranking, mas nenhum modelo de chat. Para responder localmente é preciso um servidor de modelos separado, como o Ollama; ele e o modelo definem o que roda e quanta VRAM é necessária.
+- As duas páginas de preços se contradizem: o maxkb.pro informa 2 usuários, 5 aplicações e 50 bases; o maxkb.cn, nenhum limite desde a versão 2. Teste sua instalação e confirme as condições antes de levar um piloto para a equipe toda.
+- A edição Community é gratuita e de código aberto sob GPL-3.0. O [maxkb.pro](https://maxkb.pro/pricing.html) a limita a 2 usuários, 5 aplicações e 50 bases de conhecimento, enquanto o [maxkb.cn](https://maxkb.cn/pricing.html) não informa esses limites. A edição Professional custa ¥ 48.000 (CNY) em li
+- Com um comando Docker: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`. Depois abra a porta 8080 do servidor, entre com a conta padrão `admin` e troque a senha.
+- O repositório do MaxKB no GitHub tem ${st.pt('maxkb')} estrelas. A versão mais recente é a v3.0.0, de ${formatDisplayDate('2026-12-11', 'pt')}.
+- RAGFlow (Apache 2.0, análise de documentos), Dify (Apache 2.0 modificada, plataforma de fluxos mais ampla), AnythingLLM (MIT, chat de documentos mais leve), FastGPT (Apache 2.0 com condições) e kotaemon (Apache 2.0, perguntas a documentos) são as alternativas auto-hospedadas mais próximas.
+- Meus documentos saem do servidor ao usar o MaxKB?
+- Usando apenas modelos locais, documentos e consultas são processados na sua própria infraestrutura em vez de enviados a um provedor de modelos. Isso não basta para cumprir a LGPD: base legal, controle de acesso e prazos de retenção continuam sendo sua responsabilidade. Um provedor em nuvem precisa d
+- O MaxKB serve para uma equipe pequena ou média?
+- Pode servir se você já opera servidores Linux com Docker. Verifique primeiro os limites de usuários, pois as páginas de preços divergem, e se precisa de recursos pagos como SSO ou gestão de papéis.
+- O que há de novo no MaxKB 3.0?
+- A versão 3.0, lançada em ${formatDisplayDate('2026-12-11', 'pt')}, adiciona bases de conhecimento multimodais, um serviço de recuperação para outros sistemas, fluxos gerados por IA, um portal de agentes com integração MCP, gestão de usuários de chat na edição Community e suporte a banco vetorial ext
+- Quais são os requisitos do MaxKB?
+- O [início rápido da documentação](https://docs.maxkb.pro/quick_start/) pede pelo menos 4 núcleos de CPU, 8 GiB de RAM, 100 GiB de disco e Docker. Um modelo de chat local servido pelo Ollama exige memória ou VRAM adicional.
+- MaxKB ou Dify: qual escolher?
+- MaxKB se o foco é perguntas sobre bases de conhecimento e agentes para integrar aos seus sistemas, sob GPL-3.0. Dify se você quer um construtor de aplicações e fluxos mais amplo, sob sua licença Apache 2.0 modificada. A PromptQuorum não os comparou em testes.
+- Qual é o login padrão do MaxKB?
+- O README informa o usuário `admin` e a senha `MaxKB@123..`. Troque a senha após o primeiro acesso.
+- https://maxkb.pro/pricing.html
+- Preços do MaxKB (internacional)
+- Limites das edições e assinatura Professional.
+- https://maxkb.cn/pricing.html
+- Preço de licença em CNY e tabela de recursos.
+- https://docs.maxkb.pro/quick_start/
+- Requisitos, primeiro acesso e primeira base.
+- https://www.youtube.com/@MaxKB-AI
+- Canal de vídeos do projeto, citado na documentação.
+- **MaxKBはオープンソースのRAG・エージェントプラットフォーム（[github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB)、GPL-3.0ライセンス）です。Dockerコマンド1つで自分でデプロイし、Ollamaプロバイダー経由でDeepSeek・Qwen・Llamaなどのローカルモデルに、またはOpenAI・Claude・Geminiなどのクラウドモデルに接続できます。** 現行版は${formatDisplayDate('2026-12-11', 'ja')}公開のv3.0.0で、確認できた最新の開発元更新です
+- 無料のCommunity版：[maxkb.pro](https://maxkb.pro/pricing.html)は2ユーザー・5アプリ・50ナレッジベース、[maxkb.cn](https://maxkb.cn/pricing.html)は上限なしと記載
+- 有料のProfessional版：maxkb.cnでは永久ライセンス48,000元（CNY）、maxkb.proでは要問い合わせ
+- Community版は無料。上限は料金ページで異なり、2ユーザー・5アプリ・50ナレッジベース（maxkb.pro）か、バージョン2以降は上限なし（maxkb.cn）
+- Professional版：[maxkb.cn](https://maxkb.cn/pricing.html)は1導入あたり48,000元（CNY）の永久ライセンス（保守1年込み）と記載。[maxkb.pro](https://maxkb.pro/pricing.html)に金額の掲載はなし
+- GitHubスターは${st.ja('maxkb')}件。リリースは[GitHubのリリースページ](https://github.com/1Panel-dev/MaxKB/releases)で公開
+- 現行バージョン：v3.0.0（${formatDisplayDate('2026-12-11', 'ja')}リリース）。2.xの長期サポート系列は${formatDisplayDate('2026-11-23', 'ja')}にv2.10.10-ltsを公開
+- 実行：`docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- `admin`と初期パスワード`MaxKB@123..`でログインし、すぐにパスワードを変更する。
+- 初期認証情報はREADMEで公開されているため、8080番ポートに到達できる人は試せます。
+- コマンドはバージョン3向けの公式[GitHub README](https://github.com/1Panel-dev/MaxKB)で確認しています。[ドキュメントのクイックスタート](https://docs.maxkb.pro/quick_start/)には2つのボリュームを指定する旧コマンドが残っており、CPU 4コア以上・RAM 8 GiB以上・ディスク100 GiB以上が必要とされています。2.xを運用中の場合は、ボリュームのパスを変える前にアップグレード手順を確認してください。コマンドはLinux、macOS、WSL2上のWindowsで共通です。
+- MaxKBは埋め込みモデルとリランカーをローカルで同梱していますが、チャットモデルは含みません。回答は追加したモデルプロバイダーが生成します。プロバイダーにはvLLMやXinferenceもあります。必要なVRAMやコンテキスト長はMaxKBではなく、そのサーバーとモデルで決まります。
+- **ナレッジベースの取り込み**：文書・画像・表をアップロードするかWebサイトをクロールすると、MaxKBが解析・分割・ベクトル化して検索に使います
+- **エディションの違い**：[maxkb.cnの料金ページ](https://maxkb.cn/pricing.html)では、ロール管理、SSO、操作ログ、SlackやWeComなどの連携、ARM64インストーラーは有料版のみです
+- **3.0の新機能**：[v3.0.0のリリースノート](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)によると、MCPで接続できるエージェントポータル、AIによるワークフロー生成、新しいLLMノード、他システムから呼び出せる検索サービスが追加されました
+- **外部ベクトルデータベース**：3.0で設定できるようになりました。ソースコードには、標準のPostgreSQL＋pgvectorに加えてMilvusバックエンドがあります
+- **MaxKBのCommunity版は無料、Professional版は有料ですが、提供元の国際版と中国版の料金ページでは上限と条件が異なります。** 利用規模を計画する前に、自分のライセンスに適用される条件を確認してください。
+- 2（maxkb.pro）／上限なし（maxkb.cn）
+- 5（maxkb.pro）／上限なし（maxkb.cn）
+- 50（maxkb.pro）／上限なし（maxkb.cn）
+- 48,000元の買い切り（maxkb.cn）／要問い合わせ（maxkb.pro）
+- 出典：[maxkb.pro/pricing.html](https://maxkb.pro/pricing.html)と[maxkb.cn/pricing.html](https://maxkb.cn/pricing.html)（${formatDisplayDate('2026-12-13', 'ja')}時点の価格）。中国版ページでは2年目以降の保守費が年9,600元（CNY）で、Enterprise版は要問い合わせです。現行のCommunity版がどの上限を適用するかは、PromptQuorumではテストしていません。
+- 自分に適用される料金ページのCommunity版の条件で、チーム規模をまかなえる
+- SSOやロール管理などの有料版機能が必要で、ライセンス予算がない
+- MaxKBは他のセルフホスト型RAG・エージェント基盤と重なる部分があります。違いはライセンス、文書処理、1製品に含まれる構成の範囲です。
+- ワークフロー・RAG・エージェントを一体化した基盤
+- [FastGPT](https://github.com/labring/FastGPT)
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- いずれもローカルのモデルサーバーに接続できます。[FastGPTのライセンス](https://github.com/labring/FastGPT/blob/main/LICENSE)では、マルチテナントSaaSには商用ライセンスが必要です。kotaemonの最新リリースv0.12.0は${formatDisplayDate('2026-05-31', 'ja')}公開です。
+- MaxKBには埋め込みモデルとリランカーは含まれますが、チャットモデルはありません。ローカルで回答させるにはOllamaなどの別のモデルサーバーが必要で、動かせるモデルと必要VRAMはそのサーバーとモデルで決まります。
+- 2つの料金ページは食い違っています。maxkb.proは2ユーザー・5アプリ・50ナレッジベース、maxkb.cnはバージョン2以降上限なしと記載しています。試験導入をチーム全体に広げる前に、実機で確認し、条件を確かめてください。
+- Community版は無料で、GPL-3.0のオープンソースです。[maxkb.pro](https://maxkb.pro/pricing.html)は2ユーザー・5アプリ・50ナレッジベースに制限すると記載していますが、[maxkb.cn](https://maxkb.cn/pricing.html)にはその上限がありません。Professional版は中国版ページでは永久ライセンス48,000元（CNY）、国際版ページでは要問い合わせです。
+- Dockerコマンド1つです：`docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`。その後サーバーの8080番ポートを開き、初期アカウント`admin`でログインしてパスワードを変更します。
+- MaxKBのGitHubリポジトリは${st.ja('maxkb')}スターです。最新リリースは${formatDisplayDate('2026-12-11', 'ja')}のv3.0.0です。
+- RAGFlow（Apache 2.0、文書解析）、Dify（改変版Apache 2.0、より広いワークフロー基盤）、AnythingLLM（MIT、軽量な文書チャット）、FastGPT（追加条件付きApache 2.0）、kotaemon（Apache 2.0、文書Q&A）が近いセルフホスト型の代替です。
+- ローカルモデルだけを使う場合、文書と質問はモデル提供事業者に送られず、自社の環境で処理されます。ただし、それだけで個人情報保護法などへの対応が済むわけではありません。利用目的、アクセス管理、保存期間は引き続き自社で対応が必要です。クラウドモデルの事業者は別途確認してください。これは法的助言ではありません。
+- DockerでLinuxサーバーを運用しているなら候補になります。料金ページの記載が異なるため、まずユーザー上限を確認し、SSOやロール管理などの有料版機能が必要かも確かめてください。
+- ${formatDisplayDate('2026-12-11', 'ja')}公開の3.0では、マルチモーダルなナレッジベース、他システム向けの検索サービス、AIによるワークフロー生成、MCP連携のエージェントポータル、Community版での対話ユーザー管理、外部ベクトルデータベース対応が追加されました。
+- [ドキュメントのクイックスタート](https://docs.maxkb.pro/quick_start/)では、CPU 4コア以上、RAM 8 GiB以上、ディスク100 GiB以上、Dockerが必要です。Ollamaでローカルのチャットモデルを動かす場合は、さらにメモリやVRAMが必要です。
+- ナレッジベースのQ&Aや既存システムに組み込むエージェントが中心ならGPL-3.0のMaxKB、より幅広いアプリ・ワークフロー構築が必要なら改変版Apache 2.0のDifyです。PromptQuorumは両者を比較テストしていません。
+- READMEによると、ユーザー名は`admin`、パスワードは`MaxKB@123..`です。初回ログイン後に変更してください。
+- https://maxkb.pro/pricing.html
+- 各エディションの上限とProfessionalの契約。
+- https://maxkb.cn/pricing.html
+- https://docs.maxkb.pro/quick_start/
+- https://www.youtube.com/@MaxKB-AI
+- **MaxKB是一个开源的RAG与智能体平台（[github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB)，GPL-3.0许可证）。用一条Docker命令即可自行部署，通过Ollama供应商连接DeepSeek、Qwen、Llama等本地模型，也可连接OpenAI、Claude、Gemini等云端模型。** 当前版本为${formatDisplayDate('2026-12-11', 'zh')}发布的v3.0.0，这也是我们查到的项目最新更新。社区版免费；但厂商的两个定价页对是否限制用户、应用和知识库数量说法不一。Max
+- 免费社区版：[maxkb.pro](https://maxkb.pro/pricing.html)写明2个用户、5个应用、50个知识库；[maxkb.cn](https://maxkb.cn/pricing.html)写明不设限
+- 付费专业版：maxkb.cn标价48,000元（人民币）永久授权；maxkb.pro需询价
+- 社区版免费。两个官网页面的限制不同：2个用户、5个应用、50个知识库（maxkb.pro），或自V2起不限制（maxkb.cn）
+- 专业版：[maxkb.cn](https://maxkb.cn/pricing.html)标价每套48,000元（人民币）永久授权，含一年维保；[maxkb.pro](https://maxkb.pro/pricing.html)未列金额
+- GitHub星标${st.zh('maxkb')}个；版本记录见[GitHub发布页面](https://github.com/1Panel-dev/MaxKB/releases)
+- 当前版本：v3.0.0，发布于${formatDisplayDate('2026-12-11', 'zh')}；2.x长期支持版本线于${formatDisplayDate('2026-11-23', 'zh')}发布v2.10.10-lts
+- 运行：`docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- 用`admin`和默认密码`MaxKB@123..`登录，并立即修改密码。
+- 默认账号写在README中，能访问8080端口的人都可能尝试登录。
+- 该命令依据官方[GitHub README](https://github.com/1Panel-dev/MaxKB)的V3版本核对。[文档快速开始页](https://docs.maxkb.pro/quick_start/)仍是带两个挂载卷的旧命令，并要求至少4核CPU、8 GiB内存和100 GiB磁盘。如已运行2.x，修改挂载路径前请先阅读升级说明。该命令适用于Linux、macOS以及带WSL2的Windows。
+- MaxKB自带本地向量模型和重排模型，但不含对话模型：回答由你添加的模型供应商生成。供应商列表还包括vLLM和Xinference。所需显存和上下文长度取决于该服务与模型，而非MaxKB。
+- **知识库导入**：上传文档、图片和表格或抓取网站，MaxKB解析、切分并向量化内容以供检索
+- **版本差异**：[maxkb.cn定价页](https://maxkb.cn/pricing.html)显示，角色管理、单点登录、操作日志、企业微信或Slack等应用接入以及ARM64安装包仅付费版提供
+- **V3.0新增**：据[v3.0.0发布说明](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)，新增支持MCP集成的智能体门户、AI生成工作流、新的LLM节点，以及可供其他系统调用的知识检索服务
+- **外置向量数据库**：V3.0起支持配置；源代码在默认的PostgreSQL与pgvector之外提供Milvus后端
+- **MaxKB社区版免费，专业版付费；厂商的国际版与中国版定价页给出的限制和条款不同。** 规划使用规模前，请确认适用于你授权的条款。
+- 2（maxkb.pro）/ 不限（maxkb.cn）
+- 5（maxkb.pro）/ 不限（maxkb.cn）
+- 50（maxkb.pro）/ 不限（maxkb.cn）
+- 48,000元买断（maxkb.cn）/ 询价（maxkb.pro）
+- 来源：[maxkb.pro/pricing.html](https://maxkb.pro/pricing.html)与[maxkb.cn/pricing.html](https://maxkb.cn/pricing.html)，价格截至${formatDisplayDate('2026-12-13', 'zh')}。中国版页面自第二年起收取每年9,600元维保费，企业版需询价。PromptQuorum未测试当前社区版实际执行哪些限制。
+- 需要单点登录、角色管理等付费版功能，但没有授权预算
+- MaxKB与其他几款自托管RAG和智能体平台功能重叠，区别在于许可证、文档处理方式以及单一产品包含多少技术栈。
+- Docker部署、支持本地模型的RAG与智能体平台
+- [FastGPT](https://github.com/labring/FastGPT)
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- 以上工具都可指向本地模型服务。[FastGPT许可证](https://github.com/labring/FastGPT/blob/main/LICENSE)要求多租户SaaS使用须取得商业授权。kotaemon最新版本v0.12.0发布于${formatDisplayDate('2026-05-31', 'zh')}。
+- MaxKB内置本地向量模型和重排模型，但没有对话模型。要在本地生成回答，需另行运行Ollama等模型服务，能运行哪些模型、需要多少显存由该服务和模型决定。
+- 两个定价页说法矛盾：maxkb.pro写明2个用户、5个应用、50个知识库，maxkb.cn写明自V2起不限。把试点扩大到整个团队前，请实测安装并确认条款。
+- 社区版基于GPL-3.0免费开源。[maxkb.pro](https://maxkb.pro/pricing.html)称限制为2个用户、5个应用和50个知识库，而[maxkb.cn](https://maxkb.cn/pricing.html)没有这些限制。专业版在中国版页面为48,000元永久授权，国际版页面需询价。
+- 只需一条Docker命令：`docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`。然后访问服务器8080端口，用默认账号`admin`登录并修改密码。
+- MaxKB的GitHub仓库有${st.zh('maxkb')}个星标。最新版本是${formatDisplayDate('2026-12-11', 'zh')}发布的v3.0.0。
+- RAGFlow（Apache 2.0，文档解析）、Dify（修改版Apache 2.0，工作流能力更广）、AnythingLLM（MIT，更轻量的文档问答）、FastGPT（附加条件的Apache 2.0）和kotaemon（Apache 2.0，文档问答）是最接近的自托管替代品。
+- 如果只使用本地模型，文档和提问在你自己的环境中处理，不会发送给模型供应商。但这并不等于已符合个人信息保护法等要求：处理依据、访问控制和保存期限仍需你自行落实。云端模型供应商需单独评估。以上不构成法律意见。
+- 如果你已经在用Docker管理Linux服务器，可以考虑。由于两个定价页说法不同，请先确认用户数限制，以及是否需要单点登录、角色管理等付费功能。
+- V3.0于${formatDisplayDate('2026-12-11', 'zh')}发布，新增多模态知识库、面向其他系统的知识检索服务、AI生成工作流、支持MCP集成的智能体门户、社区版对话用户管理，以及外置向量数据库支持。
+- [文档快速开始页](https://docs.maxkb.pro/quick_start/)要求至少4核CPU、8 GiB内存、100 GiB磁盘和Docker。用Ollama运行本地对话模型还需要额外的内存或显存。
+- 主要做知识库问答、把智能体嵌入现有系统，选GPL-3.0的MaxKB；需要更广泛的应用与工作流编排，选采用修改版Apache 2.0的Dify。PromptQuorum未对两者做对比测试。
+- README写明用户名`admin`、密码`MaxKB@123..`。首次登录后请修改密码。
+- https://maxkb.pro/pricing.html
+- https://maxkb.cn/pricing.html
+- https://docs.maxkb.pro/quick_start/
+- https://www.youtube.com/@MaxKB-AI
+- **MaxKB منصة RAG ووكلاء مفتوحة المصدر ([github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB)، برخصة GPL-3.0) تنشرها بنفسك بأمر Docker واحد وتربطها بنماذج محلية مثل DeepSeek وQwen وLlama عبر مزود Ollama، أو بنماذج سحابية مثل OpenAI وClaude وGemini.** الإصدار الحالي هو v3.0.0 المنشور في $
+- إصدار Community مجاني: يذكر [maxkb.pro](https://maxkb.pro/pricing.html) مستخدمَين و5 تطبيقات و50 قاعدة معرفة، بينما لا يذكر [maxkb.cn](https://maxkb.cn/pricing.html) أي حدود
+- إصدار Professional مدفوع: 48,000 يوان (CNY) برخصة دائمة على maxkb.cn، والسعر عند الطلب على maxkb.pro
+- إصدار Community مجاني، وتختلف الحدود بين الصفحتين: مستخدمان و5 تطبيقات و50 قاعدة معرفة (maxkb.pro) أو بلا حدود منذ الإصدار 2 (maxkb.cn)
+- إصدار Professional: يذكر [maxkb.cn](https://maxkb.cn/pricing.html) سعر 48,000 يوان (CNY) لكل نشر برخصة دائمة تشمل سنة صيانة، ولا تعرض [maxkb.pro](https://maxkb.pro/pricing.html) أي مبلغ
+- ${st.ar('maxkb')} نجمة على GitHub، والإصدارات مدرجة في [صفحة إصدارات GitHub](https://github.com/1Panel-dev/MaxKB/releases)
+- الإصدار الحالي: v3.0.0، صدر في ${formatDisplayDate('2026-12-11', 'ar')}؛ وحصل خط الدعم طويل الأمد 2.x على v2.10.10-lts في ${formatDisplayDate('2026-11-23', 'ar')}
+- تشغيل: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- سجّل الدخول بالمستخدم `admin` وكلمة المرور الافتراضية `MaxKB@123..` ثم غيّرها فورًا.
+- بيانات الدخول الافتراضية منشورة في README، ويمكن لمن يصل إلى المنفذ 8080 تجربتها.
+- تم التحقق من الأمر في ملف [README الرسمي على GitHub](https://github.com/1Panel-dev/MaxKB) للإصدار 3. لا تزال صفحة [البدء السريع في التوثيق](https://docs.maxkb.pro/quick_start/) تعرض أمرًا أقدم بوحدتَي تخزين، وتطلب 4 أنوية معالج و8 GiB من الذاكرة و100 GiB من القرص على الأقل. إذا كنت تشغّل الإصدار 2.x
+- يأتي MaxKB بنماذج محلية خاصة للتضمين وإعادة الترتيب، لكنه لا يتضمن نموذج محادثة: الإجابات يولّدها مزود النموذج الذي تضيفه. وتشمل قائمة المزودين أيضًا vLLM وXinference. تعتمد ذاكرة VRAM المطلوبة وطول السياق على ذلك الخادم والنموذج، لا على MaxKB.
+- **استيراد قاعدة المعرفة**: ارفع المستندات والصور والجداول أو ازحف على موقع ويب، فيحلل MaxKB المحتوى ويقسمه ويحوله إلى متجهات للاسترجاع
+- **فروق الإصدارات**: تخصص [صفحة أسعار maxkb.cn](https://maxkb.cn/pricing.html) للإصدارات المدفوعة إدارة الأدوار وSSO وسجلات العمليات وتكاملات مثل Slack أو WeCom ومثبّت ARM64
+- **الجديد في 3.0**: بوابة وكلاء تدعم MCP، وإنشاء سير العمل بالذكاء الاصطناعي، وعقدة LLM جديدة، وخدمة استرجاع يمكن للأنظمة الأخرى استدعاؤها، وفق [ملاحظات الإصدار v3.0.0](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)
+- **قاعدة متجهات خارجية**: يضيف الإصدار 3.0 هذا الخيار، ويتضمن الكود المصدري خلفية Milvus إلى جانب PostgreSQL مع pgvector الافتراضي
+- **إصدار Community من MaxKB مجاني وإصدار Professional مدفوع، وتذكر صفحتا الأسعار الدولية والصينية للشركة حدودًا وشروطًا مختلفة.** تأكد من الشروط المنطبقة على رخصتك قبل التخطيط للسعة.
+- 2 (maxkb.pro) / بلا حد (maxkb.cn)
+- 5 (maxkb.pro) / بلا حد (maxkb.cn)
+- 50 (maxkb.pro) / بلا حد (maxkb.cn)
+- 48,000 يوان مرة واحدة (maxkb.cn) / عند الطلب (maxkb.pro)
+- المصادر: [maxkb.pro/pricing.html](https://maxkb.pro/pricing.html) و[maxkb.cn/pricing.html](https://maxkb.cn/pricing.html)، الأسعار بتاريخ ${formatDisplayDate('2026-12-13', 'ar')}. تضيف الصفحة الصينية 9,600 يوان سنويًا للصيانة من السنة الثانية، وتعرض إصدار Enterprise عند الطلب. لم تختبر PromptQuorum 
+- كانت شروط إصدار Community في صفحة الأسعار المنطبقة عليك تكفي حجم فريقك
+- كنت تحتاج ميزات مدفوعة مثل SSO أو إدارة الأدوار دون ميزانية للرخصة
+- تتقاطع MaxKB مع منصات أخرى للـRAG والوكلاء ذاتية الاستضافة، وتختلف في الرخصة ومعالجة المستندات ومقدار ما يضمه المنتج الواحد من مكونات.
+- منصة RAG ووكلاء عبر Docker تدعم النماذج المحلية
+- واجهة ويب + تحليل مستندات
+- الاستشهادات وتحليل المستندات المعقدة (جداول وحواشٍ)
+- منصة متكاملة لسير العمل وRAG والوكلاء
+- محادثة مستندات خفيفة ذاتية الاستضافة
+- [FastGPT](https://github.com/labring/FastGPT)
+- أسئلة وأجوبة على قاعدة المعرفة مع سير عمل مرئي
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- أسئلة وأجوبة قابلة للتخصيص مع استشهادات
+- يمكن توجيه جميع هذه الأدوات إلى خادم نماذج محلي. تشترط [رخصة FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE) رخصة تجارية لتقديم SaaS متعدد المستأجرين. ويعود أحدث إصدار من kotaemon، وهو v0.12.0، إلى ${formatDisplayDate('2026-05-31', 'ar')}.
+- يتضمن MaxKB نماذج محلية للتضمين وإعادة الترتيب لكنه لا يتضمن نموذج محادثة. للإجابة محليًا تحتاج خادم نماذج منفصلًا مثل Ollama، وهو مع النموذج يحددان ما يمكن تشغيله وذاكرة VRAM المطلوبة.
+- تتعارض صفحتا الأسعار: تذكر maxkb.pro مستخدمَين و5 تطبيقات و50 قاعدة معرفة، وتذكر maxkb.cn أنه لا حدود منذ الإصدار 2. اختبر تثبيتك وتأكد من الشروط قبل توسيع التجربة إلى الفريق كله.
+- إصدار Community مجاني ومفتوح المصدر برخصة GPL-3.0. تقيده [maxkb.pro](https://maxkb.pro/pricing.html) بمستخدمَين و5 تطبيقات و50 قاعدة معرفة، بينما لا تذكر [maxkb.cn](https://maxkb.cn/pricing.html) هذه الحدود. ويبلغ سعر إصدار Professional 48,000 يوان برخصة دائمة على الصفحة الصينية، وعلى الدولية يُطلب 
+- بأمر Docker واحد: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`. ثم افتح المنفذ 8080 على الخادم، وسجّل الدخول بالحساب الافتراضي `admin` وغيّر كلمة المرور.
+- لدى مستودع MaxKB على GitHub ${st.ar('maxkb')} نجمة، وأحدث إصدار هو v3.0.0 بتاريخ ${formatDisplayDate('2026-12-11', 'ar')}.
+- أقرب البدائل ذاتية الاستضافة: RAGFlow (برخصة Apache 2.0، تحليل المستندات)، وDify (رخصة Apache 2.0 معدّلة، منصة سير عمل أوسع)، وAnythingLLM (رخصة MIT، محادثة مستندات أخف)، وFastGPT (رخصة Apache 2.0 بشروط إضافية)، وkotaemon (رخصة Apache 2.0، أسئلة المستندات).
+- هل تغادر مستنداتي خادمي عند استخدام MaxKB؟
+- عند استخدام نماذج محلية فقط تُعالج المستندات والأسئلة على بنيتك التحتية ولا تُرسل إلى مزود نماذج. لكن هذا وحده لا يعني الامتثال لقوانين حماية البيانات: يبقى الأساس النظامي وضبط الوصول ومدد الاحتفاظ مسؤوليتك. ويتطلب مزود النماذج السحابي مراجعة مستقلة. هذه ليست مشورة قانونية.
+- هل تناسب MaxKB فريقًا صغيرًا أو متوسطًا؟
+- قد تناسبه إذا كنت تدير خوادم Linux مع Docker. تحقق أولًا من حدود المستخدمين لاختلاف صفحتَي الأسعار، ومن حاجتك إلى ميزات مدفوعة مثل SSO أو إدارة الأدوار.
+- يضيف الإصدار 3.0 الصادر في ${formatDisplayDate('2026-12-11', 'ar')} قواعد معرفة متعددة الوسائط، وخدمة استرجاع للأنظمة الأخرى، وإنشاء سير العمل بالذكاء الاصطناعي، وبوابة وكلاء تدعم MCP، وإدارة مستخدمي المحادثة في إصدار Community، ودعم قاعدة متجهات خارجية.
+- تطلب صفحة [البدء السريع](https://docs.maxkb.pro/quick_start/) 4 أنوية معالج و8 GiB ذاكرة و100 GiB قرص على الأقل مع Docker. ويحتاج نموذج المحادثة المحلي عبر Ollama إلى ذاكرة أو VRAM إضافية.
+- MaxKB أم Dify: أيهما تختار؟
+- اختر MaxKB (GPL-3.0) إذا كان تركيزك أسئلة قاعدة المعرفة ووكلاء تدمجهم في أنظمتك، واختر Dify (Apache 2.0 معدّلة) إذا أردت أداة أوسع لبناء التطبيقات وسير العمل. لم تقارن PromptQuorum بينهما باختبارات.
+- ما بيانات الدخول الافتراضية في MaxKB؟
+- يذكر README اسم المستخدم `admin` وكلمة المرور `MaxKB@123..`. غيّر كلمة المرور بعد أول دخول.
+- https://maxkb.pro/pricing.html
+- حدود الإصدارات واشتراك Professional.
+- https://maxkb.cn/pricing.html
+- سعر الرخصة باليوان وجدول ميزات الإصدارات.
+- https://docs.maxkb.pro/quick_start/
+- المتطلبات وأول دخول وأول قاعدة معرفة.
+- https://www.youtube.com/@MaxKB-AI
+- قناة الفيديو الرسمية المرتبطة من التوثيق.
+- **MaxKB는 오픈소스 RAG·에이전트 플랫폼([github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB), GPL-3.0 라이선스)입니다. Docker 명령 하나로 직접 배포하고 Ollama 공급자를 통해 DeepSeek, Qwen, Llama 같은 로컬 모델에 연결하거나 OpenAI, Claude, Gemini 같은 클라우드 모델에 연결합니다.** 현재 버전은 ${formatDisplayDate('2026-12-11', 'ko')}에 공개된 v3.0.0이며, 확인된 가
+- 무료 Community 에디션: [maxkb.pro](https://maxkb.pro/pricing.html)는 사용자 2명, 앱 5개, 지식베이스 50개, [maxkb.cn](https://maxkb.cn/pricing.html)는 제한 없음으로 표기
+- 유료 Professional 에디션: maxkb.cn은 영구 라이선스 48,000위안(CNY), maxkb.pro는 문의 필요
+- Community 에디션은 무료입니다. 제한은 페이지마다 달라 사용자 2명, 앱 5개, 지식베이스 50개(maxkb.pro) 또는 버전 2부터 제한 없음(maxkb.cn)
+- Professional 에디션: [maxkb.cn](https://maxkb.cn/pricing.html)는 배포당 48,000위안(CNY) 영구 라이선스(1년 유지보수 포함)로 표기하며, [maxkb.pro](https://maxkb.pro/pricing.html)에는 금액이 없음
+- GitHub 스타 ${st.ko('maxkb')}개. 릴리스는 [GitHub 릴리스 페이지](https://github.com/1Panel-dev/MaxKB/releases)에 게시
+- 현재 버전: v3.0.0(${formatDisplayDate('2026-12-11', 'ko')} 출시). 2.x 장기 지원 계열은 ${formatDisplayDate('2026-11-23', 'ko')}에 v2.10.10-lts 출시
+- 실행: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- `admin`과 기본 비밀번호 `MaxKB@123..`로 로그인한 뒤 바로 비밀번호를 변경합니다.
+- 기본 계정 정보는 README에 공개되어 있어 8080 포트에 접근할 수 있는 사람은 시도할 수 있습니다.
+- 명령어는 버전 3용 공식 [GitHub README](https://github.com/1Panel-dev/MaxKB)로 확인했습니다. [문서의 빠른 시작](https://docs.maxkb.pro/quick_start/)에는 볼륨 두 개를 쓰는 이전 명령이 남아 있으며 CPU 4코어, RAM 8 GiB, 디스크 100 GiB 이상을 요구합니다. 2.x를 운영 중이라면 볼륨 경로를 바꾸기 전에 업그레이드 안내를 읽으십시오. 명령은 Linux, macOS, WSL2를 쓰는 Windows에서 동일합니다.
+- MaxKB에는 자체 로컬 임베딩 모델과 리랭커가 포함되지만 채팅 모델은 없습니다. 답변은 추가한 모델 공급자가 생성합니다. 공급자 목록에는 vLLM과 Xinference도 있습니다. 필요한 VRAM과 컨텍스트 길이는 MaxKB가 아니라 해당 서버와 모델에 달려 있습니다.
+- **지식베이스 수집**: 문서, 이미지, 표를 업로드하거나 웹사이트를 크롤링하면 MaxKB가 분석, 분할, 벡터화하여 검색에 사용합니다
+- **에디션 차이**: [maxkb.cn 가격 페이지](https://maxkb.cn/pricing.html)에 따르면 역할 관리, SSO, 작업 로그, Slack이나 WeCom 같은 연동, ARM64 설치 패키지는 유료 에디션 전용입니다
+- **3.0의 새 기능**: [v3.0.0 릴리스 노트](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)에 따르면 MCP로 연결하는 에이전트 포털, AI 워크플로 생성, 새 LLM 노드, 다른 시스템이 호출할 수 있는 검색 서비스가 추가되었습니다
+- **외부 벡터 데이터베이스**: 3.0부터 설정할 수 있으며, 소스 코드에는 기본 PostgreSQL+pgvector 외에 Milvus 백엔드가 있습니다
+- **MaxKB Community 에디션은 무료, Professional 에디션은 유료이며 공급사의 국제판과 중국판 가격 페이지는 서로 다른 제한과 조건을 제시합니다.** 규모를 계획하기 전에 본인 라이선스에 적용되는 조건을 확인하십시오.
+- 2(maxkb.pro) / 제한 없음(maxkb.cn)
+- 5(maxkb.pro) / 제한 없음(maxkb.cn)
+- 50(maxkb.pro) / 제한 없음(maxkb.cn)
+- 48,000위안 일시불(maxkb.cn) / 문의(maxkb.pro)
+- 출처: [maxkb.pro/pricing.html](https://maxkb.pro/pricing.html), [maxkb.cn/pricing.html](https://maxkb.cn/pricing.html), 가격 기준일 ${formatDisplayDate('2026-12-13', 'ko')}. 중국판 페이지는 2년 차부터 연 9,600위안의 유지보수비를 받고 Enterprise 에디션은 문의가 필요합니다. PromptQuorum은 현재 Community 설치가 어떤 제한을 적용하는지 테스트하지 않았습니다.
+- 본인에게 적용되는 가격 페이지의 Community 조건이 팀 규모에 맞는 경우
+- SSO나 역할 관리 같은 유료 기능이 필요한데 라이선스 예산이 없는 경우
+- MaxKB는 다른 셀프 호스팅 RAG·에이전트 플랫폼과 겹치는 부분이 있습니다. 차이는 라이선스, 문서 처리 방식, 한 제품에 포함된 구성 범위입니다.
+- [FastGPT](https://github.com/labring/FastGPT)
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- 모두 로컬 모델 서버에 연결할 수 있습니다. [FastGPT 라이선스](https://github.com/labring/FastGPT/blob/main/LICENSE)는 멀티 테넌트 SaaS에 상용 라이선스를 요구합니다. kotaemon의 최신 릴리스 v0.12.0은 ${formatDisplayDate('2026-05-31', 'ko')}에 나왔습니다.
+- MaxKB에는 로컬 임베딩 모델과 리랭커가 있지만 채팅 모델은 없습니다. 로컬에서 답변하려면 Ollama 같은 별도의 모델 서버가 필요하며, 실행 가능한 모델과 VRAM은 그 서버와 모델이 결정합니다.
+- 두 가격 페이지가 서로 어긋납니다. maxkb.pro는 사용자 2명, 앱 5개, 지식베이스 50개, maxkb.cn은 버전 2부터 제한 없음으로 적고 있습니다. 파일럿을 팀 전체로 넓히기 전에 설치를 직접 확인하고 조건을 문의하십시오.
+- Community 에디션은 GPL-3.0 오픈소스로 무료입니다. [maxkb.pro](https://maxkb.pro/pricing.html)는 사용자 2명, 앱 5개, 지식베이스 50개로 제한한다고 적지만 [maxkb.cn](https://maxkb.cn/pricing.html)에는 이런 제한이 없습니다. Professional 에디션은 중국판 페이지에서 영구 라이선스 48,000위안이며 국제판은 문의해야 합니다.
+- Docker 명령 하나로 설치합니다: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`. 이후 서버의 8080 포트를 열고 기본 계정 `admin`으로 로그인한 뒤 비밀번호를 변경합니다.
+- MaxKB의 GitHub 저장소는 스타 ${st.ko('maxkb')}개를 보유하고 있습니다. 최신 릴리스는 ${formatDisplayDate('2026-12-11', 'ko')}의 v3.0.0입니다.
+- RAGFlow(Apache 2.0, 문서 분석), Dify(수정된 Apache 2.0, 더 넓은 워크플로 플랫폼), AnythingLLM(MIT, 가벼운 문서 채팅), FastGPT(추가 조건이 있는 Apache 2.0), kotaemon(Apache 2.0, 문서 Q&A)이 가장 가까운 셀프 호스팅 대안입니다.
+- MaxKB를 쓰면 문서가 서버 밖으로 나갑니까?
+- 로컬 모델만 사용하면 문서와 질문은 모델 공급사로 전송되지 않고 자체 인프라에서 처리됩니다. 그러나 이것만으로 개인정보 보호법을 준수한다고 볼 수는 없습니다. 처리 근거, 접근 통제, 보관 기간은 직접 관리해야 합니다. 클라우드 모델 공급사는 별도로 검토해야 합니다. 이는 법률 자문이 아닙니다.
+- Docker로 Linux 서버를 운영하고 있다면 검토할 만합니다. 가격 페이지 설명이 서로 다르므로 먼저 사용자 제한을 확인하고, SSO나 역할 관리 같은 유료 기능이 필요한지 살펴보십시오.
+- ${formatDisplayDate('2026-12-11', 'ko')}에 출시된 3.0은 멀티모달 지식베이스, 다른 시스템용 검색 서비스, AI 워크플로 생성, MCP 연동 에이전트 포털, Community 에디션의 대화 사용자 관리, 외부 벡터 데이터베이스 지원을 추가했습니다.
+- [문서의 빠른 시작](https://docs.maxkb.pro/quick_start/)은 CPU 4코어, RAM 8 GiB, 디스크 100 GiB 이상과 Docker를 요구합니다. Ollama로 로컬 채팅 모델을 실행하려면 메모리나 VRAM이 추가로 필요합니다.
+- MaxKB와 Dify 중 무엇을 선택해야 합니까?
+- 지식베이스 Q&A와 기존 시스템에 넣는 에이전트가 중심이면 GPL-3.0의 MaxKB, 더 넓은 앱·워크플로 구축이 필요하면 수정된 Apache 2.0의 Dify를 선택하십시오. PromptQuorum은 두 제품을 비교 테스트하지 않았습니다.
+- README에 따르면 사용자 이름은 `admin`, 비밀번호는 `MaxKB@123..`입니다. 첫 로그인 후 변경하십시오.
+- https://maxkb.pro/pricing.html
+- 에디션별 제한과 Professional 구독.
+- https://maxkb.cn/pricing.html
+- https://docs.maxkb.pro/quick_start/
+- https://www.youtube.com/@MaxKB-AI
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- **MaxKB is an open-source RAG and agent platform ([github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB), GPL-3.0 license) that you deploy yourself with one Docker command and connect to local models such as DeepSeek, Qwen, and Llama through an Ollama provider entry, or to cloud models s
+- Free Community edition: [maxkb.pro](https://maxkb.pro/pricing.html) lists 2 users, 5 applications, 50 knowledge bases; [maxkb.cn](https://maxkb.cn/pricing.html) lists no limits
+- Paid Professional edition: ¥48,000 (CNY) perpetual license on maxkb.cn; quote on request on maxkb.pro
+- Community edition is free. Limits differ by vendor page: 2 users, 5 applications, 50 knowledge bases (maxkb.pro) or none since version 2 (maxkb.cn)
+- Professional edition: [maxkb.cn](https://maxkb.cn/pricing.html) lists ¥48,000 (CNY) per deployment, perpetual, with one year of maintenance; [maxkb.pro](https://maxkb.pro/pricing.html) lists no figure
+- ${st.en('maxkb')} GitHub stars; releases are listed on the [GitHub releases page](https://github.com/1Panel-dev/MaxKB/releases)
+- Current version: v3.0.0, released ${formatDisplayDate('2026-12-11', 'en')}; the 2.x long-term-support line received v2.10.10-lts on ${formatDisplayDate('2026-11-23', 'en')}
+- Run: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- This command pulls the official `1panel/maxkb` image, maps port 8080, and keeps the application data in a folder on your host, so it survives a container restart.
+- This loads the sign-in screen of your new install.
+- Sign in as `admin` with the default password `MaxKB@123..`, then change it right away.
+- The default login is published in the README, so anyone who can reach port 8080 could try it.
+- MaxKB ships no chat model of its own; every chat model, local or cloud, is added as a provider entry before you can build an application.
+- Command verified against MaxKB\'s official [GitHub README](https://github.com/1Panel-dev/MaxKB) for version 3. The [docs quick start](https://docs.maxkb.pro/quick_start/) still shows an older command with two volume mounts and lists at least 4 CPU cores, 8 GiB RAM, and 100 GiB of disk. If you alread
+- MaxKB ships local embedding and reranker models of its own, but no chat model: answers come from the model provider you add. The provider list also includes vLLM and Xinference. VRAM needs and context length depend on that server and model, not on MaxKB.
+- **Knowledge base ingestion**: upload documents, images, and tables or crawl a website; MaxKB parses, chunks, and vectorizes the content for retrieval
+- **Edition differences**: the [maxkb.cn pricing page](https://maxkb.cn/pricing.html) lists role management, SSO, operation logs, integrations such as Slack or WeCom, and the ARM64 installer for paid editions only
+- **New in 3.0**: an agent portal with MCP access, AI-generated workflows, a new LLM node, and a retrieval service that other systems can call, according to the [v3.0.0 release notes](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)
+- **External vector database**: version 3.0 adds this as an option; the source code includes a Milvus backend alongside the default PostgreSQL with pgvector
+- **MaxKB Community edition is free, and the Professional edition is paid; the vendor\'s international and China pricing pages state different limits and terms.** Confirm which terms apply to your license before you plan capacity.
+- 2 (maxkb.pro) / no limit (maxkb.cn)
+- 5 (maxkb.pro) / no limit (maxkb.cn)
+- 50 (maxkb.pro) / no limit (maxkb.cn)
+- ¥48,000 once (maxkb.cn) / quote (maxkb.pro)
+- Sources: [maxkb.pro/pricing.html](https://maxkb.pro/pricing.html) and [maxkb.cn/pricing.html](https://maxkb.cn/pricing.html), prices as of ${formatDisplayDate('2026-12-13', 'en')}. The China page adds ¥9,600 (CNY) per year for maintenance from the second year and lists an Enterprise edition on reque
+- The Community edition terms on the pricing page that applies to you cover your team size
+- You need paid-edition features such as SSO or role management and cannot budget for a license
+- MaxKB overlaps with several other self-hosted RAG and agent platforms. They differ in license, document handling, and how much of the stack ships in one product.
+- Docker-deployed RAG and agent platform with local model support
+- Citations and parsing of complex documents (tables, footnotes)
+- [FastGPT](https://github.com/labring/FastGPT)
+- Knowledge-base Q&A with visual workflows
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- Customizable document Q&A with citations
+- All of these can be pointed at a local model server. FastGPT's [license](https://github.com/labring/FastGPT/blob/main/LICENSE) requires a commercial license for multi-tenant SaaS use. kotaemon's latest release, v0.12.0, dates from ${formatDisplayDate('2026-05-31', 'en')}.
+- MaxKB includes local embedding and reranker models but no chat model. Local answers require a separately running model server such as Ollama, and that server and model decide which models run and how much VRAM they need.
+- The two vendor pricing pages disagree: maxkb.pro lists 2 users, 5 applications, and 50 knowledge bases, maxkb.cn lists no limits since version 2. Test your install and confirm your terms before moving a pilot to a whole team.
+- The Community edition is free and open source under GPL-3.0. [maxkb.pro](https://maxkb.pro/pricing.html) limits it to 2 users, 5 applications, and 50 knowledge bases, while [maxkb.cn](https://maxkb.cn/pricing.html) lists no such limits. The paid Professional edition is ¥48,000 (CNY) as a perpetual l
+- With one Docker command: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`. Then open port 8080 on the server, sign in with the default `admin` account, and change the password.
+- MaxKB's GitHub repository has ${st.en('maxkb')} stars. The latest release is v3.0.0 from ${formatDisplayDate('2026-12-11', 'en')}.
+- RAGFlow (Apache 2.0, document parsing), Dify (modified Apache 2.0, broader workflow platform), AnythingLLM (MIT, lighter document chat), FastGPT (Apache 2.0 with added conditions), and kotaemon (Apache 2.0, document Q&A) are the closest self-hosted alternatives.
+- Do documents leave my server when I use MaxKB?
+- If you use only local models, documents and prompts are processed on your own infrastructure rather than sent to a model provider. That alone does not make a setup compliant with data protection law: access control, retention, and legal basis remain your job. A cloud model provider needs its own rev
+- Is MaxKB suitable for a small or mid-size team?
+- It can be, if you already run Linux servers with Docker. Check the user limits first, because the vendor\'s pricing pages differ, and check whether you need paid-edition features such as SSO or role management.
+- What is new in MaxKB 3.0?
+- Released on ${formatDisplayDate('2026-12-11', 'en')}, version 3.0 adds multimodal knowledge bases, a retrieval service for other systems, AI-generated workflows, an agent portal with MCP integration, chat-user management in the Community edition, and support for an external vector database.
+- What are the system requirements for MaxKB?
+- The [docs quick start](https://docs.maxkb.pro/quick_start/) lists at least 4 CPU cores, 8 GiB of RAM, 100 GiB of disk, and Docker. A local chat model served by Ollama needs additional memory or VRAM on top.
+- MaxKB vs. Dify: which should you choose?
+- Choose MaxKB if you mainly want knowledge-base Q&A and agents you can embed in existing systems, under GPL-3.0. Choose Dify if you want a broader app and workflow builder under its modified Apache 2.0 license. PromptQuorum has not benchmarked one against the other.
+- What is the default MaxKB login?
+- The README gives the user name `admin` and the password `MaxKB@123..`. Change the password after the first sign-in.
+- https://maxkb.pro/pricing.html
+- MaxKB pricing (international)
+- Edition limits and the Professional subscription.
+- https://maxkb.cn/pricing.html
+- CNY license price and edition feature table.
+- https://docs.maxkb.pro/quick_start/
+- Requirements, first sign-in, and first knowledge base.
+- https://www.youtube.com/@MaxKB-AI
+- The project\'s own video channel, linked from its docs.
+- **MaxKB ist eine quelloffene RAG- und Agenten-Plattform ([github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB), Lizenz GPL-3.0), die Sie mit einem Docker-Befehl selbst bereitstellen und über einen Ollama-Provider-Eintrag mit lokalen Modellen wie DeepSeek, Qwen und Llama oder mit Cloud-M
+- Kostenlose Community-Edition: [maxkb.pro](https://maxkb.pro/pricing.html) nennt 2 Benutzer, 5 Anwendungen, 50 Wissensdatenbanken; [maxkb.cn](https://maxkb.cn/pricing.html) nennt keine Grenzen
+- Kostenpflichtige Professional-Edition: 48.000 ¥ (CNY) als Dauerlizenz auf maxkb.cn; Preis auf Anfrage auf maxkb.pro
+- Community-Edition ist kostenlos. Die Grenzen unterscheiden sich je nach Anbieterseite: 2 Benutzer, 5 Anwendungen, 50 Wissensdatenbanken (maxkb.pro) oder keine seit Version 2 (maxkb.cn)
+- Professional-Edition: [maxkb.cn](https://maxkb.cn/pricing.html) nennt 48.000 ¥ (CNY) je Installation als Dauerlizenz inklusive einem Jahr Wartung; [maxkb.pro](https://maxkb.pro/pricing.html) nennt keinen Betrag
+- ${st.de('maxkb')} GitHub-Sterne; die Releases stehen auf der [GitHub-Releases-Seite](https://github.com/1Panel-dev/MaxKB/releases)
+- Aktuelle Version: v3.0.0, veröffentlicht am ${formatDisplayDate('2026-12-11', 'de')}; die 2.x-Langzeit-Support-Linie erhielt am ${formatDisplayDate('2026-11-23', 'de')} v2.10.10-lts
+- Ausführen: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- Dieser Befehl lädt das offizielle Image `1panel/maxkb`, mappt Port 8080 und hält die Anwendungsdaten in einem Ordner auf dem Host, sodass sie einen Container-Neustart überstehen.
+- Damit erscheint der Anmeldebildschirm der neuen Installation.
+- Mit `admin` und dem Standardpasswort `MaxKB@123..` anmelden und das Passwort sofort ändern.
+- Die Standardzugangsdaten stehen im README; wer Port 8080 erreicht, könnte sie ausprobieren.
+- MaxKB bringt kein eigenes Chat-Modell mit; jedes Chat-Modell, ob lokal oder Cloud, wird als Provider-Eintrag hinzugefügt, bevor Sie eine Anwendung erstellen können.
+- Befehl geprüft anhand des offiziellen [GitHub-README](https://github.com/1Panel-dev/MaxKB) für Version 3. Der [Schnellstart der Dokumentation](https://docs.maxkb.pro/quick_start/) zeigt noch einen älteren Befehl mit zwei Volumes und nennt mindestens 4 CPU-Kerne, 8 GiB RAM und 100 GiB Speicherplatz. 
+- MaxKB bringt eigene lokale Embedding- und Reranker-Modelle mit, aber kein Chat-Modell: Die Antworten kommen vom Modell-Provider, den Sie hinzufügen. Zur Provider-Liste gehören auch vLLM und Xinference. VRAM-Bedarf und Kontextlänge hängen von diesem Server und Modell ab, nicht von MaxKB.
+- **Wissensdatenbank-Ingestion**: Dokumente, Bilder und Tabellen hochladen oder eine Website crawlen; MaxKB analysiert, zerlegt und vektorisiert die Inhalte für das Retrieval
+- **Unterschiede der Editionen**: Die [Preisseite auf maxkb.cn](https://maxkb.cn/pricing.html) führt Rollenverwaltung, SSO, Betriebsprotokolle, Integrationen wie Slack oder WeCom und den ARM64-Installer nur für kostenpflichtige Editionen auf
+- **Neu in 3.0**: Agenten-Portal mit MCP-Zugriff, KI-generierte Workflows, ein neuer LLM-Knoten und ein Retrieval-Dienst, den andere Systeme aufrufen können, laut den [Release Notes zu v3.0.0](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)
+- **Externe Vektordatenbank**: Version 3.0 ergänzt diese Option; der Quellcode enthält neben dem Standard PostgreSQL mit pgvector ein Milvus-Backend
+- **Die MaxKB Community-Edition ist kostenlos, die Professional-Edition kostenpflichtig; die internationale und die chinesische Preisseite des Anbieters nennen unterschiedliche Grenzen und Konditionen.** Klären Sie vor der Kapazitätsplanung, welche Konditionen für Ihre Lizenz gelten.
+- 2 (maxkb.pro) / ohne Grenze (maxkb.cn)
+- 5 (maxkb.pro) / ohne Grenze (maxkb.cn)
+- 50 (maxkb.pro) / ohne Grenze (maxkb.cn)
+- 48.000 ¥ einmalig (maxkb.cn) / Anfrage (maxkb.pro)
+- Quellen: [maxkb.pro/pricing.html](https://maxkb.pro/pricing.html) und [maxkb.cn/pricing.html](https://maxkb.cn/pricing.html), Preisstand ${formatDisplayDate('2026-12-13', 'de')}. Die chinesische Seite berechnet ab dem zweiten Jahr 9.600 ¥ (CNY) Wartung pro Jahr und führt eine Enterprise-Edition auf 
+- Die Konditionen der Community-Edition auf der für Sie geltenden Preisseite zu Ihrer Teamgröße passen
+- Sie Funktionen kostenpflichtiger Editionen wie SSO oder Rollenverwaltung brauchen und kein Lizenzbudget haben
+- MaxKB überschneidet sich mit mehreren anderen selbst gehosteten RAG- und Agenten-Plattformen. Sie unterscheiden sich in Lizenz, Dokumentenverarbeitung und darin, wie viel vom Stack ein Produkt mitbringt.
+- Quellenangaben und Analyse komplexer Dokumente (Tabellen, Fußnoten)
+- [FastGPT](https://github.com/labring/FastGPT)
+- Wissensdatenbank-Q&A mit visuellen Workflows
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- Web-UI für Dokumenten-Q&A
+- Anpassbares Dokumenten-Q&A mit Quellenangaben
+- Alle diese Tools lassen sich auf einen lokalen Modellserver ausrichten. Die [Lizenz von FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE) verlangt für mandantenfähige SaaS-Angebote eine kommerzielle Lizenz. Das neueste Release von kotaemon, v0.12.0, stammt vom ${formatDisplayDate('2026-
+- MaxKB enthält lokale Embedding- und Reranker-Modelle, aber kein Chat-Modell. Für lokale Antworten braucht es einen separat laufenden Modellserver wie Ollama; er und das Modell bestimmen, was läuft und wie viel VRAM nötig ist.
+- Die beiden Preisseiten widersprechen sich: maxkb.pro nennt 2 Benutzer, 5 Anwendungen und 50 Wissensdatenbanken, maxkb.cn seit Version 2 keine Grenzen. Testen Sie Ihre Installation und klären Sie die Konditionen, bevor ein Pilot auf das ganze Team ausgeweitet wird.
+- Die Community-Edition ist kostenlos und quelloffen unter GPL-3.0. [maxkb.pro](https://maxkb.pro/pricing.html) begrenzt sie auf 2 Benutzer, 5 Anwendungen und 50 Wissensdatenbanken, [maxkb.cn](https://maxkb.cn/pricing.html) nennt keine solchen Grenzen. Die Professional-Edition kostet laut chinesischer
+- Mit einem Docker-Befehl: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`. Danach Port 8080 des Servers öffnen, mit dem Standardkonto `admin` anmelden und das Passwort ändern.
+- Das GitHub-Repository von MaxKB hat ${st.de('maxkb')} Sterne. Das neueste Release ist v3.0.0 vom ${formatDisplayDate('2026-12-11', 'de')}.
+- RAGFlow (Apache 2.0, Dokumentenanalyse), Dify (modifiziertes Apache 2.0, breitere Workflow-Plattform), AnythingLLM (MIT, schlankerer Dokumenten-Chat), FastGPT (Apache 2.0 mit Zusatzauflagen) und kotaemon (Apache 2.0, Dokumenten-Q&A) sind die nächstliegenden selbst gehosteten Alternativen.
+- Ja. Mit ausschließlich lokalen Modellen werden Dokumente und Anfragen auf Ihrer eigenen Infrastruktur verarbeitet und nicht an einen Modellanbieter gesendet. Das allein macht den Betrieb aber nicht DSGVO-konform: Rechtsgrundlage, Zugriffsschutz und Löschfristen bleiben Ihre Aufgabe. Ein Cloud-Modell
+- Das kann passen, wenn bereits Linux-Server mit Docker betrieben werden. Prüfen Sie zuerst die Benutzergrenzen, weil sich die Preisseiten des Anbieters unterscheiden, und ob Sie Funktionen kostenpflichtiger Editionen wie SSO oder Rollenverwaltung brauchen.
+- Was ist neu in MaxKB 3.0?
+- Die am ${formatDisplayDate('2026-12-11', 'de')} veröffentlichte Version 3.0 bringt multimodale Wissensdatenbanken, einen Retrieval-Dienst für andere Systeme, KI-generierte Workflows, ein Agenten-Portal mit MCP-Anbindung, die Verwaltung von Chat-Nutzern in der Community-Edition und Unterstützung für 
+- Welche Systemvoraussetzungen hat MaxKB?
+- Der [Schnellstart der Dokumentation](https://docs.maxkb.pro/quick_start/) nennt mindestens 4 CPU-Kerne, 8 GiB RAM, 100 GiB Speicherplatz und Docker. Ein lokales Chat-Modell über Ollama braucht zusätzlich Arbeitsspeicher oder VRAM.
+- MaxKB oder Dify: Was sollte man wählen?
+- MaxKB, wenn es vor allem um Wissensdatenbank-Q&A und Agenten zum Einbetten in bestehende Systeme geht, unter GPL-3.0. Dify, wenn ein breiterer App- und Workflow-Builder unter dessen modifizierter Apache-2.0-Lizenz gefragt ist. PromptQuorum hat beide nicht gegeneinander getestet.
+- Wie lautet der Standard-Login von MaxKB?
+- Laut README ist der Benutzername `admin` und das Passwort `MaxKB@123..`. Ändern Sie das Passwort nach der ersten Anmeldung.
+- https://maxkb.pro/pricing.html
+- MaxKB-Preise (international)
+- Grenzen der Editionen und Professional-Abo.
+- https://maxkb.cn/pricing.html
+- Lizenzpreis in CNY und Funktionstabelle der Editionen.
+- https://docs.maxkb.pro/quick_start/
+- Voraussetzungen, erste Anmeldung, erste Wissensdatenbank.
+- https://www.youtube.com/@MaxKB-AI
+- Eigener Videokanal des Projekts, verlinkt in der Dokumentation.
+- **MaxKB est une plateforme RAG et agents open source ([github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB), licence GPL-3.0) que vous déployez vous-même avec une commande Docker et connectez à des modèles locaux comme DeepSeek, Qwen et Llama via un fournisseur Ollama, ou à des modèles 
+- Édition Community gratuite : [maxkb.pro](https://maxkb.pro/pricing.html) indique 2 utilisateurs, 5 applications, 50 bases ; [maxkb.cn](https://maxkb.cn/pricing.html) n\'indique aucune limite
+- Édition Professional payante : 48 000 ¥ (CNY) en licence perpétuelle sur maxkb.cn ; sur devis sur maxkb.pro
+- L\'édition Community est gratuite. Les limites diffèrent selon la page : 2 utilisateurs, 5 applications, 50 bases (maxkb.pro) ou aucune depuis la version 2 (maxkb.cn)
+- Édition Professional : [maxkb.cn](https://maxkb.cn/pricing.html) indique 48 000 ¥ (CNY) par déploiement, licence perpétuelle avec un an de maintenance ; [maxkb.pro](https://maxkb.pro/pricing.html) n\'affiche aucun montant
+- ${st.fr('maxkb')} étoiles GitHub ; les versions sont listées sur la [page des releases GitHub](https://github.com/1Panel-dev/MaxKB/releases)
+- Version actuelle : v3.0.0, publiée le ${formatDisplayDate('2026-12-11', 'fr')} ; la branche 2.x à support long a reçu v2.10.10-lts le ${formatDisplayDate('2026-11-23', 'fr')}
+- Exécuter : `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- Cette commande télécharge l\'image officielle `1panel/maxkb`, expose le port 8080 et conserve les données de l\'application dans un dossier de l\'hôte, qui survit au redémarrage du conteneur.
+- L\'écran de connexion de la nouvelle installation s\'affiche.
+- Se connecter avec `admin` et le mot de passe par défaut `MaxKB@123..`, puis le changer immédiatement.
+- Ces identifiants sont publiés dans le README : toute personne pouvant atteindre le port 8080 peut les essayer.
+- MaxKB ne fournit aucun modèle de chat ; chaque modèle de chat, local ou cloud, doit être ajouté comme fournisseur avant de créer une application.
+- Commande vérifiée dans le [README GitHub](https://github.com/1Panel-dev/MaxKB) officiel pour la version 3. Le [démarrage rapide de la documentation](https://docs.maxkb.pro/quick_start/) affiche encore une commande plus ancienne avec deux volumes et demande au moins 4 cœurs CPU, 8 Gio de RAM et 100 G
+- MaxKB fournit ses propres modèles locaux d\'embedding et de reranking, mais aucun modèle de chat : les réponses viennent du fournisseur de modèles que vous ajoutez. La liste comprend aussi vLLM et Xinference. Les besoins en VRAM et la longueur de contexte dépendent de ce serveur et du modèle, pas de
+- **Ingestion de la base de connaissances** : importez documents, images et tableaux ou explorez un site web ; MaxKB analyse, découpe et vectorise le contenu pour la recherche
+- **Différences entre éditions** : la [page tarifaire de maxkb.cn](https://maxkb.cn/pricing.html) réserve aux éditions payantes la gestion des rôles, le SSO, les journaux d\'opérations, les intégrations comme Slack ou WeCom et l\'installateur ARM64
+- **Nouveautés 3.0** : portail d\'agents avec accès MCP, workflows générés par IA, nouveau nœud LLM et service de recherche appelable par d\'autres systèmes, selon les [notes de version v3.0.0](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)
+- **Base vectorielle externe** : la version 3.0 ajoute cette option ; le code source contient un backend Milvus en plus de PostgreSQL avec pgvector par défaut
+- **L\'édition Community de MaxKB est gratuite et l\'édition Professional est payante ; les pages tarifaires internationale et chinoise de l\'éditeur affichent des limites et conditions différentes.** Vérifiez les conditions applicables à votre licence avant de dimensionner votre projet.
+- 2 (maxkb.pro) / sans limite (maxkb.cn)
+- 5 (maxkb.pro) / sans limite (maxkb.cn)
+- 50 (maxkb.pro) / sans limite (maxkb.cn)
+- 48 000 ¥ une fois (maxkb.cn) / devis (maxkb.pro)
+- Sources : [maxkb.pro/pricing.html](https://maxkb.pro/pricing.html) et [maxkb.cn/pricing.html](https://maxkb.cn/pricing.html), prix au ${formatDisplayDate('2026-12-13', 'fr')}. La page chinoise ajoute 9 600 ¥ (CNY) de maintenance par an à partir de la deuxième année et propose une édition Enterprise 
+- Les conditions Community de la page tarifaire qui vous concerne couvrent la taille de votre équipe
+- Il vous faut des fonctions payantes comme le SSO ou la gestion des rôles sans budget de licence
+- MaxKB recoupe plusieurs autres plateformes RAG et agents auto-hébergées. Elles diffèrent par la licence, le traitement des documents et la part de la pile fournie dans un seul produit.
+- Interface web + RAG + agents
+- Plateforme RAG et agents déployée via Docker avec modèles locaux
+- Web + analyse de documents
+- Citations et analyse de documents complexes (tableaux, notes)
+- Plateforme tout-en-un workflows, RAG et agents
+- [FastGPT](https://github.com/labring/FastGPT)
+- Q&R sur base de connaissances avec workflows visuels
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- Web pour Q&R documentaire
+- Q&R documentaire personnalisable avec citations
+- Tous peuvent être reliés à un serveur de modèles local. La [licence de FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE) impose une licence commerciale pour un SaaS multi-locataire. La dernière version de kotaemon, v0.12.0, date du ${formatDisplayDate('2026-05-31', 'fr')}.
+- MaxKB inclut des modèles locaux d\'embedding et de reranking, mais aucun modèle de chat. Des réponses locales exigent un serveur de modèles distinct comme Ollama, et c\'est lui, avec le modèle, qui détermine ce qui tourne et la VRAM nécessaire.
+- Les deux pages tarifaires se contredisent : maxkb.pro indique 2 utilisateurs, 5 applications et 50 bases, maxkb.cn aucune limite depuis la version 2. Testez votre installation et confirmez vos conditions avant d\'étendre un pilote à toute une équipe.
+- L\'édition Community est gratuite et open source sous GPL-3.0. [maxkb.pro](https://maxkb.pro/pricing.html) la limite à 2 utilisateurs, 5 applications et 50 bases de connaissances, alors que [maxkb.cn](https://maxkb.cn/pricing.html) n\'indique aucune limite. L\'édition Professional coûte 48 000 ¥ (CN
+- Avec une commande Docker : `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`. Ouvrez ensuite le port 8080 du serveur, connectez-vous avec le compte par défaut `admin` et changez le mot de passe.
+- Le dépôt GitHub de MaxKB compte ${st.fr('maxkb')} étoiles. La dernière version est v3.0.0 du ${formatDisplayDate('2026-12-11', 'fr')}.
+- RAGFlow (Apache 2.0, analyse de documents), Dify (Apache 2.0 modifiée, plateforme de workflows plus large), AnythingLLM (MIT, chat documentaire plus léger), FastGPT (Apache 2.0 avec conditions) et kotaemon (Apache 2.0, Q&R documentaire) sont les alternatives auto-hébergées les plus proches.
+- Mes documents quittent-ils mon serveur avec MaxKB ?
+- Avec des modèles uniquement locaux, documents et requêtes sont traités sur votre propre infrastructure au lieu d\'être envoyés à un fournisseur de modèles. Cela ne suffit pas à rendre l\'installation conforme au RGPD : base légale, contrôle d\'accès et durées de conservation restent à votre charge. 
+- MaxKB convient-il à une petite ou moyenne équipe ?
+- Oui, c\'est envisageable si vous exploitez déjà des serveurs Linux avec Docker. Vérifiez d\'abord les limites d\'utilisateurs, car les pages tarifaires de l\'éditeur diffèrent, et si vous avez besoin de fonctions payantes comme le SSO ou la gestion des rôles.
+- Quoi de neuf dans MaxKB 3.0 ?
+- Publiée le ${formatDisplayDate('2026-12-11', 'fr')}, la version 3.0 ajoute des bases de connaissances multimodales, un service de recherche pour d'autres systèmes, des workflows générés par IA, un portail d'agents avec intégration MCP, la gestion des utilisateurs de chat en édition Community et la p
+- Quelle configuration faut-il pour MaxKB ?
+- Le [démarrage rapide de la documentation](https://docs.maxkb.pro/quick_start/) demande au moins 4 cœurs CPU, 8 Gio de RAM, 100 Gio de disque et Docker. Un modèle de chat local servi par Ollama exige en plus de la mémoire ou de la VRAM.
+- MaxKB ou Dify : lequel choisir ?
+- MaxKB si vous voulez surtout des questions-réponses sur base de connaissances et des agents à intégrer dans vos systèmes, sous GPL-3.0. Dify si vous voulez un constructeur d\'applications et de workflows plus large, sous sa licence Apache 2.0 modifiée. PromptQuorum ne les a pas comparés par des test
+- Quel est l\'identifiant par défaut de MaxKB ?
+- Le README indique l\'utilisateur `admin` et le mot de passe `MaxKB@123..`. Changez le mot de passe après la première connexion.
+- https://maxkb.pro/pricing.html
+- Tarifs MaxKB (international)
+- Limites des éditions et abonnement Professional.
+- https://maxkb.cn/pricing.html
+- Prix de licence en CNY et tableau des fonctions.
+- https://docs.maxkb.pro/quick_start/
+- Configuration requise, première connexion, première base.
+- https://www.youtube.com/@MaxKB-AI
+- La chaîne vidéo du projet, liée depuis sa documentation.
+- **MaxKB es una plataforma RAG y de agentes de código abierto ([github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB), licencia GPL-3.0) que despliegas tú mismo con un comando de Docker y conectas a modelos locales como DeepSeek, Qwen y Llama mediante un proveedor Ollama, o a modelos en l
+- Edición Community gratuita: [maxkb.pro](https://maxkb.pro/pricing.html) indica 2 usuarios, 5 aplicaciones y 50 bases; [maxkb.cn](https://maxkb.cn/pricing.html) no indica límites
+- Edición Professional de pago: 48.000 ¥ (CNY) como licencia perpetua en maxkb.cn; presupuesto a consultar en maxkb.pro
+- La edición Community es gratuita. Los límites cambian según la página: 2 usuarios, 5 aplicaciones y 50 bases (maxkb.pro) o ninguno desde la versión 2 (maxkb.cn)
+- Edición Professional: [maxkb.cn](https://maxkb.cn/pricing.html) indica 48.000 ¥ (CNY) por despliegue, licencia perpetua con un año de mantenimiento; [maxkb.pro](https://maxkb.pro/pricing.html) no publica cifra
+- ${st.es('maxkb')} estrellas en GitHub; las versiones aparecen en la [página de releases de GitHub](https://github.com/1Panel-dev/MaxKB/releases)
+- Versión actual: v3.0.0, publicada el ${formatDisplayDate('2026-12-11', 'es')}; la línea 2.x de soporte a largo plazo recibió v2.10.10-lts el ${formatDisplayDate('2026-11-23', 'es')}
+- Ejecuta: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- Este comando descarga la imagen oficial `1panel/maxkb`, publica el puerto 8080 y guarda los datos de la aplicación en una carpeta del host, de modo que sobreviven al reinicio del contenedor.
+- Se muestra la pantalla de acceso de la nueva instalación.
+- Inicia sesión con `admin` y la contraseña por defecto `MaxKB@123..` y cámbiala de inmediato.
+- Esas credenciales figuran en el README: cualquiera que alcance el puerto 8080 podría probarlas.
+- MaxKB no incluye un modelo de chat propio; cada modelo de chat, local o en la nube, se añade como proveedor antes de crear una aplicación.
+- Comando verificado en el [README oficial de GitHub](https://github.com/1Panel-dev/MaxKB) para la versión 3. El [inicio rápido de la documentación](https://docs.maxkb.pro/quick_start/) aún muestra un comando anterior con dos volúmenes y pide al menos 4 núcleos de CPU, 8 GiB de RAM y 100 GiB de disco.
+- MaxKB incluye sus propios modelos locales de embeddings y reranking, pero ningún modelo de chat: las respuestas vienen del proveedor de modelos que añadas. La lista también incluye vLLM y Xinference. La VRAM necesaria y la longitud de contexto dependen de ese servidor y del modelo, no de MaxKB.
+- **Ingesta de la base de conocimiento**: sube documentos, imágenes y tablas o rastrea un sitio web; MaxKB analiza, divide y vectoriza el contenido para la recuperación
+- **Diferencias entre ediciones**: la [página de precios de maxkb.cn](https://maxkb.cn/pricing.html) reserva a las ediciones de pago la gestión de roles, SSO, registros de operaciones, integraciones como Slack o WeCom y el instalador ARM64
+- **Novedades de 3.0**: portal de agentes con acceso MCP, flujos generados por IA, un nuevo nodo LLM y un servicio de recuperación que otros sistemas pueden invocar, según las [notas de la versión v3.0.0](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)
+- **Base vectorial externa**: la versión 3.0 añade esta opción; el código fuente incluye un backend Milvus además de PostgreSQL con pgvector por defecto
+- **La edición Community de MaxKB es gratuita y la Professional es de pago; las páginas de precios internacional y china del proveedor indican límites y condiciones distintos.** Confirma qué condiciones se aplican a tu licencia antes de planificar la capacidad.
+- 2 (maxkb.pro) / sin límite (maxkb.cn)
+- 5 (maxkb.pro) / sin límite (maxkb.cn)
+- 50 (maxkb.pro) / sin límite (maxkb.cn)
+- 48.000 ¥ pago único (maxkb.cn) / consultar (maxkb.pro)
+- Fuentes: [maxkb.pro/pricing.html](https://maxkb.pro/pricing.html) y [maxkb.cn/pricing.html](https://maxkb.cn/pricing.html), precios a ${formatDisplayDate('2026-12-13', 'es')}. La página china añade 9.600 ¥ (CNY) anuales de mantenimiento desde el segundo año y ofrece una edición Enterprise bajo consu
+- Las condiciones de la edición Community en la página que te corresponde cubren el tamaño de tu equipo
+- Necesitas funciones de pago como SSO o gestión de roles y no tienes presupuesto para una licencia
+- MaxKB se solapa con otras plataformas RAG y de agentes autoalojadas. Difieren en licencia, tratamiento de documentos y en cuánto de la pila incluye un solo producto.
+- Plataforma RAG y de agentes en Docker con modelos locales
+- Web + análisis de documentos
+- Citas y análisis de documentos complejos (tablas, notas)
+- Plataforma todo en uno de flujos, RAG y agentes
+- Chat de documentos autoalojado y ligero
+- [FastGPT](https://github.com/labring/FastGPT)
+- Preguntas sobre bases de conocimiento con flujos visuales
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- Web de preguntas a documentos
+- Preguntas a documentos configurables con citas
+- Todas pueden conectarse a un servidor de modelos local. La [licencia de FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE) exige una licencia comercial para un SaaS multiinquilino. La última versión de kotaemon, v0.12.0, es del ${formatDisplayDate('2026-05-31', 'es')}.
+- MaxKB incluye modelos locales de embeddings y reranking, pero ningún modelo de chat. Para responder en local hace falta un servidor de modelos aparte, como Ollama; él y el modelo determinan qué se puede ejecutar y cuánta VRAM se necesita.
+- Las dos páginas de precios se contradicen: maxkb.pro indica 2 usuarios, 5 aplicaciones y 50 bases; maxkb.cn, ningún límite desde la versión 2. Prueba tu instalación y confirma las condiciones antes de extender un piloto a todo el equipo.
+- La edición Community es gratuita y de código abierto bajo GPL-3.0. [maxkb.pro](https://maxkb.pro/pricing.html) la limita a 2 usuarios, 5 aplicaciones y 50 bases de conocimiento, mientras que [maxkb.cn](https://maxkb.cn/pricing.html) no indica esos límites. La edición Professional cuesta 48.000 ¥ (CN
+- Con un comando de Docker: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`. Después abre el puerto 8080 del servidor, entra con la cuenta por defecto `admin` y cambia la contraseña.
+- El repositorio de GitHub de MaxKB tiene ${st.es('maxkb')} estrellas. La última versión es v3.0.0, del ${formatDisplayDate('2026-12-11', 'es')}.
+- RAGFlow (Apache 2.0, análisis de documentos), Dify (Apache 2.0 modificada, plataforma de flujos más amplia), AnythingLLM (MIT, chat de documentos más ligero), FastGPT (Apache 2.0 con condiciones) y kotaemon (Apache 2.0, preguntas a documentos) son las alternativas autoalojadas más cercanas.
+- ¿Salen mis documentos del servidor al usar MaxKB?
+- Si usas solo modelos locales, los documentos y las consultas se procesan en tu propia infraestructura en lugar de enviarse a un proveedor de modelos. Eso no basta para cumplir la normativa de protección de datos: base legal, control de acceso y plazos de conservación siguen siendo tu responsabilidad
+- ¿Sirve MaxKB para un equipo pequeño o mediano?
+- Puede servir si ya gestionas servidores Linux con Docker. Revisa primero los límites de usuarios, porque las páginas de precios difieren, y si necesitas funciones de pago como SSO o gestión de roles.
+- ¿Qué hay de nuevo en MaxKB 3.0?
+- La versión 3.0, publicada el ${formatDisplayDate('2026-12-11', 'es')}, añade bases de conocimiento multimodales, un servicio de recuperación para otros sistemas, flujos generados por IA, un portal de agentes con integración MCP, gestión de usuarios de chat en la edición Community y soporte para una 
+- ¿Qué requisitos tiene MaxKB?
+- El [inicio rápido de la documentación](https://docs.maxkb.pro/quick_start/) pide al menos 4 núcleos de CPU, 8 GiB de RAM, 100 GiB de disco y Docker. Un modelo de chat local servido por Ollama necesita además memoria o VRAM.
+- MaxKB o Dify: ¿cuál elegir?
+- MaxKB si buscas sobre todo preguntas sobre bases de conocimiento y agentes para integrar en tus sistemas, con GPL-3.0. Dify si quieres un constructor de aplicaciones y flujos más amplio, con su licencia Apache 2.0 modificada. PromptQuorum no los ha comparado con pruebas.
+- ¿Cuál es el usuario por defecto de MaxKB?
+- El README indica el usuario `admin` y la contraseña `MaxKB@123..`. Cambia la contraseña tras el primer acceso.
+- https://maxkb.pro/pricing.html
+- Precios de MaxKB (internacional)
+- Límites de las ediciones y suscripción Professional.
+- https://maxkb.cn/pricing.html
+- Precio de licencia en CNY y tabla de funciones.
+- https://docs.maxkb.pro/quick_start/
+- Requisitos, primer acceso y primera base de conocimiento.
+- https://www.youtube.com/@MaxKB-AI
+- Canal de vídeo del proyecto, enlazado desde su documentación.
+- **O MaxKB é uma plataforma RAG e de agentes de código aberto ([github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB), licença GPL-3.0) que você mesmo implanta com um comando Docker e conecta a modelos locais como DeepSeek, Qwen e Llama por um provedor Ollama, ou a modelos em nuvem como O
+- Edição Community gratuita: [maxkb.pro](https://maxkb.pro/pricing.html) informa 2 usuários, 5 aplicações e 50 bases; [maxkb.cn](https://maxkb.cn/pricing.html) não informa limites
+- Edição Professional paga: ¥ 48.000 (CNY) em licença perpétua no maxkb.cn; sob consulta no maxkb.pro
+- A edição Community é gratuita. Os limites variam conforme a página: 2 usuários, 5 aplicações e 50 bases (maxkb.pro) ou nenhum desde a versão 2 (maxkb.cn)
+- Edição Professional: o [maxkb.cn](https://maxkb.cn/pricing.html) informa ¥ 48.000 (CNY) por implantação, licença perpétua com um ano de manutenção; o [maxkb.pro](https://maxkb.pro/pricing.html) não publica valor
+- ${st.pt('maxkb')} estrelas no GitHub; as versões estão na [página de releases do GitHub](https://github.com/1Panel-dev/MaxKB/releases)
+- Versão atual: v3.0.0, lançada em ${formatDisplayDate('2026-12-11', 'pt')}; a linha 2.x de suporte de longo prazo recebeu a v2.10.10-lts em ${formatDisplayDate('2026-11-23', 'pt')}
+- Execute: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- Este comando baixa a imagem oficial `1panel/maxkb`, expõe a porta 8080 e mantém os dados da aplicação em uma pasta do host, que sobrevivem à reinicialização do contêiner.
+- Aparece a tela de login da nova instalação.
+- Entre com `admin` e a senha padrão `MaxKB@123..` e troque a senha imediatamente.
+- Essas credenciais estão no README: quem alcançar a porta 8080 pode tentar usá-las.
+- O MaxKB não traz um modelo de chat próprio; cada modelo de chat, local ou em nuvem, é adicionado como provedor antes de criar uma aplicação.
+- Comando conferido no [README oficial no GitHub](https://github.com/1Panel-dev/MaxKB) para a versão 3. O [início rápido da documentação](https://docs.maxkb.pro/quick_start/) ainda mostra um comando antigo com dois volumes e pede pelo menos 4 núcleos de CPU, 8 GiB de RAM e 100 GiB de disco. Se você já
+- O MaxKB traz seus próprios modelos locais de embedding e reranking, mas nenhum modelo de chat: as respostas vêm do provedor de modelos que você adicionar. A lista também inclui vLLM e Xinference. A VRAM necessária e o tamanho de contexto dependem desse servidor e do modelo, não do MaxKB.
+- **Ingestão da base de conhecimento**: envie documentos, imagens e tabelas ou rastreie um site; o MaxKB analisa, divide e vetoriza o conteúdo para a recuperação
+- **Diferenças entre edições**: a [página de preços do maxkb.cn](https://maxkb.cn/pricing.html) reserva às edições pagas gestão de papéis, SSO, logs de operação, integrações como Slack ou WeCom e o instalador ARM64
+- **Novidades da 3.0**: portal de agentes com acesso MCP, fluxos gerados por IA, um novo nó de LLM e um serviço de recuperação que outros sistemas podem chamar, segundo as [notas da versão v3.0.0](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)
+- **Banco vetorial externo**: a versão 3.0 adiciona essa opção; o código-fonte inclui um backend Milvus além do PostgreSQL com pgvector padrão
+- **A edição Community do MaxKB é gratuita e a Professional é paga; as páginas de preços internacional e chinesa do fornecedor informam limites e condições diferentes.** Confirme quais condições valem para sua licença antes de planejar a capacidade.
+- 2 (maxkb.pro) / sem limite (maxkb.cn)
+- 5 (maxkb.pro) / sem limite (maxkb.cn)
+- 50 (maxkb.pro) / sem limite (maxkb.cn)
+- ¥ 48.000 único (maxkb.cn) / consulta (maxkb.pro)
+- Fontes: [maxkb.pro/pricing.html](https://maxkb.pro/pricing.html) e [maxkb.cn/pricing.html](https://maxkb.cn/pricing.html), preços em ${formatDisplayDate('2026-12-13', 'pt')}. A página chinesa acrescenta ¥ 9.600 (CNY) por ano de manutenção a partir do segundo ano e oferece uma edição Enterprise sob c
+- As condições da edição Community na página válida para você cobrem o tamanho da sua equipe
+- Você precisa de recursos pagos como SSO ou gestão de papéis e não tem orçamento para licença
+- O MaxKB se sobrepõe a outras plataformas RAG e de agentes auto-hospedadas. Elas diferem na licença, no tratamento de documentos e em quanto da pilha vem em um único produto.
+- Plataforma RAG e de agentes em Docker com modelos locais
+- Web + análise de documentos
+- Citações e análise de documentos complexos (tabelas, notas)
+- Plataforma completa de fluxos, RAG e agentes
+- [FastGPT](https://github.com/labring/FastGPT)
+- Perguntas sobre bases de conhecimento com fluxos visuais
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- Web de perguntas a documentos
+- Perguntas a documentos configuráveis com citações
+- Todas podem apontar para um servidor de modelos local. A [licença do FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE) exige licença comercial para um SaaS multi-inquilino. A versão mais recente do kotaemon, v0.12.0, é de ${formatDisplayDate('2026-05-31', 'pt')}.
+- O MaxKB inclui modelos locais de embedding e reranking, mas nenhum modelo de chat. Para responder localmente é preciso um servidor de modelos separado, como o Ollama; ele e o modelo definem o que roda e quanta VRAM é necessária.
+- As duas páginas de preços se contradizem: o maxkb.pro informa 2 usuários, 5 aplicações e 50 bases; o maxkb.cn, nenhum limite desde a versão 2. Teste sua instalação e confirme as condições antes de levar um piloto para a equipe toda.
+- A edição Community é gratuita e de código aberto sob GPL-3.0. O [maxkb.pro](https://maxkb.pro/pricing.html) a limita a 2 usuários, 5 aplicações e 50 bases de conhecimento, enquanto o [maxkb.cn](https://maxkb.cn/pricing.html) não informa esses limites. A edição Professional custa ¥ 48.000 (CNY) em li
+- Com um comando Docker: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`. Depois abra a porta 8080 do servidor, entre com a conta padrão `admin` e troque a senha.
+- O repositório do MaxKB no GitHub tem ${st.pt('maxkb')} estrelas. A versão mais recente é a v3.0.0, de ${formatDisplayDate('2026-12-11', 'pt')}.
+- RAGFlow (Apache 2.0, análise de documentos), Dify (Apache 2.0 modificada, plataforma de fluxos mais ampla), AnythingLLM (MIT, chat de documentos mais leve), FastGPT (Apache 2.0 com condições) e kotaemon (Apache 2.0, perguntas a documentos) são as alternativas auto-hospedadas mais próximas.
+- Meus documentos saem do servidor ao usar o MaxKB?
+- Usando apenas modelos locais, documentos e consultas são processados na sua própria infraestrutura em vez de enviados a um provedor de modelos. Isso não basta para cumprir a LGPD: base legal, controle de acesso e prazos de retenção continuam sendo sua responsabilidade. Um provedor em nuvem precisa d
+- O MaxKB serve para uma equipe pequena ou média?
+- Pode servir se você já opera servidores Linux com Docker. Verifique primeiro os limites de usuários, pois as páginas de preços divergem, e se precisa de recursos pagos como SSO ou gestão de papéis.
+- O que há de novo no MaxKB 3.0?
+- A versão 3.0, lançada em ${formatDisplayDate('2026-12-11', 'pt')}, adiciona bases de conhecimento multimodais, um serviço de recuperação para outros sistemas, fluxos gerados por IA, um portal de agentes com integração MCP, gestão de usuários de chat na edição Community e suporte a banco vetorial ext
+- Quais são os requisitos do MaxKB?
+- O [início rápido da documentação](https://docs.maxkb.pro/quick_start/) pede pelo menos 4 núcleos de CPU, 8 GiB de RAM, 100 GiB de disco e Docker. Um modelo de chat local servido pelo Ollama exige memória ou VRAM adicional.
+- MaxKB ou Dify: qual escolher?
+- MaxKB se o foco é perguntas sobre bases de conhecimento e agentes para integrar aos seus sistemas, sob GPL-3.0. Dify se você quer um construtor de aplicações e fluxos mais amplo, sob sua licença Apache 2.0 modificada. A PromptQuorum não os comparou em testes.
+- Qual é o login padrão do MaxKB?
+- O README informa o usuário `admin` e a senha `MaxKB@123..`. Troque a senha após o primeiro acesso.
+- https://maxkb.pro/pricing.html
+- Preços do MaxKB (internacional)
+- Limites das edições e assinatura Professional.
+- https://maxkb.cn/pricing.html
+- Preço de licença em CNY e tabela de recursos.
+- https://docs.maxkb.pro/quick_start/
+- Requisitos, primeiro acesso e primeira base.
+- https://www.youtube.com/@MaxKB-AI
+- Canal de vídeos do projeto, citado na documentação.
+- **MaxKBはオープンソースのRAG・エージェントプラットフォーム（[github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB)、GPL-3.0ライセンス）です。Dockerコマンド1つで自分でデプロイし、Ollamaプロバイダー経由でDeepSeek・Qwen・Llamaなどのローカルモデルに、またはOpenAI・Claude・Geminiなどのクラウドモデルに接続できます。** 現行版は${formatDisplayDate('2026-12-11', 'ja')}公開のv3.0.0で、確認できた最新の開発元更新です
+- 無料のCommunity版：[maxkb.pro](https://maxkb.pro/pricing.html)は2ユーザー・5アプリ・50ナレッジベース、[maxkb.cn](https://maxkb.cn/pricing.html)は上限なしと記載
+- 有料のProfessional版：maxkb.cnでは永久ライセンス48,000元（CNY）、maxkb.proでは要問い合わせ
+- Community版は無料。上限は料金ページで異なり、2ユーザー・5アプリ・50ナレッジベース（maxkb.pro）か、バージョン2以降は上限なし（maxkb.cn）
+- Professional版：[maxkb.cn](https://maxkb.cn/pricing.html)は1導入あたり48,000元（CNY）の永久ライセンス（保守1年込み）と記載。[maxkb.pro](https://maxkb.pro/pricing.html)に金額の掲載はなし
+- GitHubスターは${st.ja('maxkb')}件。リリースは[GitHubのリリースページ](https://github.com/1Panel-dev/MaxKB/releases)で公開
+- 現行バージョン：v3.0.0（${formatDisplayDate('2026-12-11', 'ja')}リリース）。2.xの長期サポート系列は${formatDisplayDate('2026-11-23', 'ja')}にv2.10.10-ltsを公開
+- 実行：`docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- このコマンドは公式イメージ`1panel/maxkb`を取得して8080番ポートを割り当て、アプリのデータをホストのフォルダーに保存するため、コンテナを再起動してもデータが残ります。
+- `admin`と初期パスワード`MaxKB@123..`でログインし、すぐにパスワードを変更する。
+- 初期認証情報はREADMEで公開されているため、8080番ポートに到達できる人は試せます。
+- MaxKBにチャットモデルは含まれません。アプリを作成する前に、ローカルかクラウドのチャットモデルをプロバイダーとして追加します。
+- コマンドはバージョン3向けの公式[GitHub README](https://github.com/1Panel-dev/MaxKB)で確認しています。[ドキュメントのクイックスタート](https://docs.maxkb.pro/quick_start/)には2つのボリュームを指定する旧コマンドが残っており、CPU 4コア以上・RAM 8 GiB以上・ディスク100 GiB以上が必要とされています。2.xを運用中の場合は、ボリュームのパスを変える前にアップグレード手順を確認してください。コマンドはLinux、macOS、WSL2上のWindowsで共通です。
+- MaxKBは埋め込みモデルとリランカーをローカルで同梱していますが、チャットモデルは含みません。回答は追加したモデルプロバイダーが生成します。プロバイダーにはvLLMやXinferenceもあります。必要なVRAMやコンテキスト長はMaxKBではなく、そのサーバーとモデルで決まります。
+- **ナレッジベースの取り込み**：文書・画像・表をアップロードするかWebサイトをクロールすると、MaxKBが解析・分割・ベクトル化して検索に使います
+- **エディションの違い**：[maxkb.cnの料金ページ](https://maxkb.cn/pricing.html)では、ロール管理、SSO、操作ログ、SlackやWeComなどの連携、ARM64インストーラーは有料版のみです
+- **3.0の新機能**：[v3.0.0のリリースノート](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)によると、MCPで接続できるエージェントポータル、AIによるワークフロー生成、新しいLLMノード、他システムから呼び出せる検索サービスが追加されました
+- **外部ベクトルデータベース**：3.0で設定できるようになりました。ソースコードには、標準のPostgreSQL＋pgvectorに加えてMilvusバックエンドがあります
+- **MaxKBのCommunity版は無料、Professional版は有料ですが、提供元の国際版と中国版の料金ページでは上限と条件が異なります。** 利用規模を計画する前に、自分のライセンスに適用される条件を確認してください。
+- 2（maxkb.pro）／上限なし（maxkb.cn）
+- 5（maxkb.pro）／上限なし（maxkb.cn）
+- 50（maxkb.pro）／上限なし（maxkb.cn）
+- 48,000元の買い切り（maxkb.cn）／要問い合わせ（maxkb.pro）
+- 出典：[maxkb.pro/pricing.html](https://maxkb.pro/pricing.html)と[maxkb.cn/pricing.html](https://maxkb.cn/pricing.html)（${formatDisplayDate('2026-12-13', 'ja')}時点の価格）。中国版ページでは2年目以降の保守費が年9,600元（CNY）で、Enterprise版は要問い合わせです。現行のCommunity版がどの上限を適用するかは、PromptQuorumではテストしていません。
+- 自分に適用される料金ページのCommunity版の条件で、チーム規模をまかなえる
+- SSOやロール管理などの有料版機能が必要で、ライセンス予算がない
+- MaxKBは他のセルフホスト型RAG・エージェント基盤と重なる部分があります。違いはライセンス、文書処理、1製品に含まれる構成の範囲です。
+- ワークフロー・RAG・エージェントを一体化した基盤
+- [FastGPT](https://github.com/labring/FastGPT)
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- いずれもローカルのモデルサーバーに接続できます。[FastGPTのライセンス](https://github.com/labring/FastGPT/blob/main/LICENSE)では、マルチテナントSaaSには商用ライセンスが必要です。kotaemonの最新リリースv0.12.0は${formatDisplayDate('2026-05-31', 'ja')}公開です。
+- MaxKBには埋め込みモデルとリランカーは含まれますが、チャットモデルはありません。ローカルで回答させるにはOllamaなどの別のモデルサーバーが必要で、動かせるモデルと必要VRAMはそのサーバーとモデルで決まります。
+- 2つの料金ページは食い違っています。maxkb.proは2ユーザー・5アプリ・50ナレッジベース、maxkb.cnはバージョン2以降上限なしと記載しています。試験導入をチーム全体に広げる前に、実機で確認し、条件を確かめてください。
+- Community版は無料で、GPL-3.0のオープンソースです。[maxkb.pro](https://maxkb.pro/pricing.html)は2ユーザー・5アプリ・50ナレッジベースに制限すると記載していますが、[maxkb.cn](https://maxkb.cn/pricing.html)にはその上限がありません。Professional版は中国版ページでは永久ライセンス48,000元（CNY）、国際版ページでは要問い合わせです。
+- Dockerコマンド1つです：`docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`。その後サーバーの8080番ポートを開き、初期アカウント`admin`でログインしてパスワードを変更します。
+- MaxKBのGitHubリポジトリは${st.ja('maxkb')}スターです。最新リリースは${formatDisplayDate('2026-12-11', 'ja')}のv3.0.0です。
+- RAGFlow（Apache 2.0、文書解析）、Dify（改変版Apache 2.0、より広いワークフロー基盤）、AnythingLLM（MIT、軽量な文書チャット）、FastGPT（追加条件付きApache 2.0）、kotaemon（Apache 2.0、文書Q&A）が近いセルフホスト型の代替です。
+- ローカルモデルだけを使う場合、文書と質問はモデル提供事業者に送られず、自社の環境で処理されます。ただし、それだけで個人情報保護法などへの対応が済むわけではありません。利用目的、アクセス管理、保存期間は引き続き自社で対応が必要です。クラウドモデルの事業者は別途確認してください。これは法的助言ではありません。
+- DockerでLinuxサーバーを運用しているなら候補になります。料金ページの記載が異なるため、まずユーザー上限を確認し、SSOやロール管理などの有料版機能が必要かも確かめてください。
+- ${formatDisplayDate('2026-12-11', 'ja')}公開の3.0では、マルチモーダルなナレッジベース、他システム向けの検索サービス、AIによるワークフロー生成、MCP連携のエージェントポータル、Community版での対話ユーザー管理、外部ベクトルデータベース対応が追加されました。
+- [ドキュメントのクイックスタート](https://docs.maxkb.pro/quick_start/)では、CPU 4コア以上、RAM 8 GiB以上、ディスク100 GiB以上、Dockerが必要です。Ollamaでローカルのチャットモデルを動かす場合は、さらにメモリやVRAMが必要です。
+- ナレッジベースのQ&Aや既存システムに組み込むエージェントが中心ならGPL-3.0のMaxKB、より幅広いアプリ・ワークフロー構築が必要なら改変版Apache 2.0のDifyです。PromptQuorumは両者を比較テストしていません。
+- READMEによると、ユーザー名は`admin`、パスワードは`MaxKB@123..`です。初回ログイン後に変更してください。
+- https://maxkb.pro/pricing.html
+- 各エディションの上限とProfessionalの契約。
+- https://maxkb.cn/pricing.html
+- https://docs.maxkb.pro/quick_start/
+- https://www.youtube.com/@MaxKB-AI
+- **MaxKB是一个开源的RAG与智能体平台（[github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB)，GPL-3.0许可证）。用一条Docker命令即可自行部署，通过Ollama供应商连接DeepSeek、Qwen、Llama等本地模型，也可连接OpenAI、Claude、Gemini等云端模型。** 当前版本为${formatDisplayDate('2026-12-11', 'zh')}发布的v3.0.0，这也是我们查到的项目最新更新。社区版免费；但厂商的两个定价页对是否限制用户、应用和知识库数量说法不一。Max
+- 免费社区版：[maxkb.pro](https://maxkb.pro/pricing.html)写明2个用户、5个应用、50个知识库；[maxkb.cn](https://maxkb.cn/pricing.html)写明不设限
+- 付费专业版：maxkb.cn标价48,000元（人民币）永久授权；maxkb.pro需询价
+- 社区版免费。两个官网页面的限制不同：2个用户、5个应用、50个知识库（maxkb.pro），或自V2起不限制（maxkb.cn）
+- 专业版：[maxkb.cn](https://maxkb.cn/pricing.html)标价每套48,000元（人民币）永久授权，含一年维保；[maxkb.pro](https://maxkb.pro/pricing.html)未列金额
+- GitHub星标${st.zh('maxkb')}个；版本记录见[GitHub发布页面](https://github.com/1Panel-dev/MaxKB/releases)
+- 当前版本：v3.0.0，发布于${formatDisplayDate('2026-12-11', 'zh')}；2.x长期支持版本线于${formatDisplayDate('2026-11-23', 'zh')}发布v2.10.10-lts
+- 运行：`docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- 该命令拉取官方镜像`1panel/maxkb`，映射8080端口，并将应用数据保存在宿主机文件夹中，容器重启后数据仍在。
+- 用`admin`和默认密码`MaxKB@123..`登录，并立即修改密码。
+- 默认账号写在README中，能访问8080端口的人都可能尝试登录。
+- MaxKB不自带对话模型；创建应用前，需要将本地或云端对话模型添加为供应商。
+- 该命令依据官方[GitHub README](https://github.com/1Panel-dev/MaxKB)的V3版本核对。[文档快速开始页](https://docs.maxkb.pro/quick_start/)仍是带两个挂载卷的旧命令，并要求至少4核CPU、8 GiB内存和100 GiB磁盘。如已运行2.x，修改挂载路径前请先阅读升级说明。该命令适用于Linux、macOS以及带WSL2的Windows。
+- MaxKB自带本地向量模型和重排模型，但不含对话模型：回答由你添加的模型供应商生成。供应商列表还包括vLLM和Xinference。所需显存和上下文长度取决于该服务与模型，而非MaxKB。
+- **知识库导入**：上传文档、图片和表格或抓取网站，MaxKB解析、切分并向量化内容以供检索
+- **版本差异**：[maxkb.cn定价页](https://maxkb.cn/pricing.html)显示，角色管理、单点登录、操作日志、企业微信或Slack等应用接入以及ARM64安装包仅付费版提供
+- **V3.0新增**：据[v3.0.0发布说明](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)，新增支持MCP集成的智能体门户、AI生成工作流、新的LLM节点，以及可供其他系统调用的知识检索服务
+- **外置向量数据库**：V3.0起支持配置；源代码在默认的PostgreSQL与pgvector之外提供Milvus后端
+- **MaxKB社区版免费，专业版付费；厂商的国际版与中国版定价页给出的限制和条款不同。** 规划使用规模前，请确认适用于你授权的条款。
+- 2（maxkb.pro）/ 不限（maxkb.cn）
+- 5（maxkb.pro）/ 不限（maxkb.cn）
+- 50（maxkb.pro）/ 不限（maxkb.cn）
+- 48,000元买断（maxkb.cn）/ 询价（maxkb.pro）
+- 来源：[maxkb.pro/pricing.html](https://maxkb.pro/pricing.html)与[maxkb.cn/pricing.html](https://maxkb.cn/pricing.html)，价格截至${formatDisplayDate('2026-12-13', 'zh')}。中国版页面自第二年起收取每年9,600元维保费，企业版需询价。PromptQuorum未测试当前社区版实际执行哪些限制。
+- 需要单点登录、角色管理等付费版功能，但没有授权预算
+- MaxKB与其他几款自托管RAG和智能体平台功能重叠，区别在于许可证、文档处理方式以及单一产品包含多少技术栈。
+- Docker部署、支持本地模型的RAG与智能体平台
+- [FastGPT](https://github.com/labring/FastGPT)
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- 以上工具都可指向本地模型服务。[FastGPT许可证](https://github.com/labring/FastGPT/blob/main/LICENSE)要求多租户SaaS使用须取得商业授权。kotaemon最新版本v0.12.0发布于${formatDisplayDate('2026-05-31', 'zh')}。
+- MaxKB内置本地向量模型和重排模型，但没有对话模型。要在本地生成回答，需另行运行Ollama等模型服务，能运行哪些模型、需要多少显存由该服务和模型决定。
+- 两个定价页说法矛盾：maxkb.pro写明2个用户、5个应用、50个知识库，maxkb.cn写明自V2起不限。把试点扩大到整个团队前，请实测安装并确认条款。
+- 社区版基于GPL-3.0免费开源。[maxkb.pro](https://maxkb.pro/pricing.html)称限制为2个用户、5个应用和50个知识库，而[maxkb.cn](https://maxkb.cn/pricing.html)没有这些限制。专业版在中国版页面为48,000元永久授权，国际版页面需询价。
+- 只需一条Docker命令：`docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`。然后访问服务器8080端口，用默认账号`admin`登录并修改密码。
+- MaxKB的GitHub仓库有${st.zh('maxkb')}个星标。最新版本是${formatDisplayDate('2026-12-11', 'zh')}发布的v3.0.0。
+- RAGFlow（Apache 2.0，文档解析）、Dify（修改版Apache 2.0，工作流能力更广）、AnythingLLM（MIT，更轻量的文档问答）、FastGPT（附加条件的Apache 2.0）和kotaemon（Apache 2.0，文档问答）是最接近的自托管替代品。
+- 如果只使用本地模型，文档和提问在你自己的环境中处理，不会发送给模型供应商。但这并不等于已符合个人信息保护法等要求：处理依据、访问控制和保存期限仍需你自行落实。云端模型供应商需单独评估。以上不构成法律意见。
+- 如果你已经在用Docker管理Linux服务器，可以考虑。由于两个定价页说法不同，请先确认用户数限制，以及是否需要单点登录、角色管理等付费功能。
+- V3.0于${formatDisplayDate('2026-12-11', 'zh')}发布，新增多模态知识库、面向其他系统的知识检索服务、AI生成工作流、支持MCP集成的智能体门户、社区版对话用户管理，以及外置向量数据库支持。
+- [文档快速开始页](https://docs.maxkb.pro/quick_start/)要求至少4核CPU、8 GiB内存、100 GiB磁盘和Docker。用Ollama运行本地对话模型还需要额外的内存或显存。
+- 主要做知识库问答、把智能体嵌入现有系统，选GPL-3.0的MaxKB；需要更广泛的应用与工作流编排，选采用修改版Apache 2.0的Dify。PromptQuorum未对两者做对比测试。
+- README写明用户名`admin`、密码`MaxKB@123..`。首次登录后请修改密码。
+- https://maxkb.pro/pricing.html
+- https://maxkb.cn/pricing.html
+- https://docs.maxkb.pro/quick_start/
+- https://www.youtube.com/@MaxKB-AI
+- **MaxKB منصة RAG ووكلاء مفتوحة المصدر ([github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB)، برخصة GPL-3.0) تنشرها بنفسك بأمر Docker واحد وتربطها بنماذج محلية مثل DeepSeek وQwen وLlama عبر مزود Ollama، أو بنماذج سحابية مثل OpenAI وClaude وGemini.** الإصدار الحالي هو v3.0.0 المنشور في $
+- إصدار Community مجاني: يذكر [maxkb.pro](https://maxkb.pro/pricing.html) مستخدمَين و5 تطبيقات و50 قاعدة معرفة، بينما لا يذكر [maxkb.cn](https://maxkb.cn/pricing.html) أي حدود
+- إصدار Professional مدفوع: 48,000 يوان (CNY) برخصة دائمة على maxkb.cn، والسعر عند الطلب على maxkb.pro
+- إصدار Community مجاني، وتختلف الحدود بين الصفحتين: مستخدمان و5 تطبيقات و50 قاعدة معرفة (maxkb.pro) أو بلا حدود منذ الإصدار 2 (maxkb.cn)
+- إصدار Professional: يذكر [maxkb.cn](https://maxkb.cn/pricing.html) سعر 48,000 يوان (CNY) لكل نشر برخصة دائمة تشمل سنة صيانة، ولا تعرض [maxkb.pro](https://maxkb.pro/pricing.html) أي مبلغ
+- ${st.ar('maxkb')} نجمة على GitHub، والإصدارات مدرجة في [صفحة إصدارات GitHub](https://github.com/1Panel-dev/MaxKB/releases)
+- الإصدار الحالي: v3.0.0، صدر في ${formatDisplayDate('2026-12-11', 'ar')}؛ وحصل خط الدعم طويل الأمد 2.x على v2.10.10-lts في ${formatDisplayDate('2026-11-23', 'ar')}
+- تشغيل: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- يجلب هذا الأمر الصورة الرسمية `1panel/maxkb` ويفتح المنفذ 8080 ويحفظ بيانات التطبيق في مجلد على المضيف فتبقى بعد إعادة تشغيل الحاوية.
+- تظهر شاشة تسجيل الدخول للتثبيت الجديد.
+- سجّل الدخول بالمستخدم `admin` وكلمة المرور الافتراضية `MaxKB@123..` ثم غيّرها فورًا.
+- بيانات الدخول الافتراضية منشورة في README، ويمكن لمن يصل إلى المنفذ 8080 تجربتها.
+- لا يأتي MaxKB بنموذج محادثة خاص به؛ يُضاف كل نموذج محادثة، محليًا أو سحابيًا، كمزود قبل إنشاء أي تطبيق.
+- تم التحقق من الأمر في ملف [README الرسمي على GitHub](https://github.com/1Panel-dev/MaxKB) للإصدار 3. لا تزال صفحة [البدء السريع في التوثيق](https://docs.maxkb.pro/quick_start/) تعرض أمرًا أقدم بوحدتَي تخزين، وتطلب 4 أنوية معالج و8 GiB من الذاكرة و100 GiB من القرص على الأقل. إذا كنت تشغّل الإصدار 2.x
+- يأتي MaxKB بنماذج محلية خاصة للتضمين وإعادة الترتيب، لكنه لا يتضمن نموذج محادثة: الإجابات يولّدها مزود النموذج الذي تضيفه. وتشمل قائمة المزودين أيضًا vLLM وXinference. تعتمد ذاكرة VRAM المطلوبة وطول السياق على ذلك الخادم والنموذج، لا على MaxKB.
+- **استيراد قاعدة المعرفة**: ارفع المستندات والصور والجداول أو ازحف على موقع ويب، فيحلل MaxKB المحتوى ويقسمه ويحوله إلى متجهات للاسترجاع
+- **فروق الإصدارات**: تخصص [صفحة أسعار maxkb.cn](https://maxkb.cn/pricing.html) للإصدارات المدفوعة إدارة الأدوار وSSO وسجلات العمليات وتكاملات مثل Slack أو WeCom ومثبّت ARM64
+- **الجديد في 3.0**: بوابة وكلاء تدعم MCP، وإنشاء سير العمل بالذكاء الاصطناعي، وعقدة LLM جديدة، وخدمة استرجاع يمكن للأنظمة الأخرى استدعاؤها، وفق [ملاحظات الإصدار v3.0.0](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)
+- **قاعدة متجهات خارجية**: يضيف الإصدار 3.0 هذا الخيار، ويتضمن الكود المصدري خلفية Milvus إلى جانب PostgreSQL مع pgvector الافتراضي
+- **إصدار Community من MaxKB مجاني وإصدار Professional مدفوع، وتذكر صفحتا الأسعار الدولية والصينية للشركة حدودًا وشروطًا مختلفة.** تأكد من الشروط المنطبقة على رخصتك قبل التخطيط للسعة.
+- 2 (maxkb.pro) / بلا حد (maxkb.cn)
+- 5 (maxkb.pro) / بلا حد (maxkb.cn)
+- 50 (maxkb.pro) / بلا حد (maxkb.cn)
+- 48,000 يوان مرة واحدة (maxkb.cn) / عند الطلب (maxkb.pro)
+- المصادر: [maxkb.pro/pricing.html](https://maxkb.pro/pricing.html) و[maxkb.cn/pricing.html](https://maxkb.cn/pricing.html)، الأسعار بتاريخ ${formatDisplayDate('2026-12-13', 'ar')}. تضيف الصفحة الصينية 9,600 يوان سنويًا للصيانة من السنة الثانية، وتعرض إصدار Enterprise عند الطلب. لم تختبر PromptQuorum 
+- كانت شروط إصدار Community في صفحة الأسعار المنطبقة عليك تكفي حجم فريقك
+- كنت تحتاج ميزات مدفوعة مثل SSO أو إدارة الأدوار دون ميزانية للرخصة
+- تتقاطع MaxKB مع منصات أخرى للـRAG والوكلاء ذاتية الاستضافة، وتختلف في الرخصة ومعالجة المستندات ومقدار ما يضمه المنتج الواحد من مكونات.
+- منصة RAG ووكلاء عبر Docker تدعم النماذج المحلية
+- واجهة ويب + تحليل مستندات
+- الاستشهادات وتحليل المستندات المعقدة (جداول وحواشٍ)
+- منصة متكاملة لسير العمل وRAG والوكلاء
+- محادثة مستندات خفيفة ذاتية الاستضافة
+- [FastGPT](https://github.com/labring/FastGPT)
+- أسئلة وأجوبة على قاعدة المعرفة مع سير عمل مرئي
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- أسئلة وأجوبة قابلة للتخصيص مع استشهادات
+- يمكن توجيه جميع هذه الأدوات إلى خادم نماذج محلي. تشترط [رخصة FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE) رخصة تجارية لتقديم SaaS متعدد المستأجرين. ويعود أحدث إصدار من kotaemon، وهو v0.12.0، إلى ${formatDisplayDate('2026-05-31', 'ar')}.
+- يتضمن MaxKB نماذج محلية للتضمين وإعادة الترتيب لكنه لا يتضمن نموذج محادثة. للإجابة محليًا تحتاج خادم نماذج منفصلًا مثل Ollama، وهو مع النموذج يحددان ما يمكن تشغيله وذاكرة VRAM المطلوبة.
+- تتعارض صفحتا الأسعار: تذكر maxkb.pro مستخدمَين و5 تطبيقات و50 قاعدة معرفة، وتذكر maxkb.cn أنه لا حدود منذ الإصدار 2. اختبر تثبيتك وتأكد من الشروط قبل توسيع التجربة إلى الفريق كله.
+- إصدار Community مجاني ومفتوح المصدر برخصة GPL-3.0. تقيده [maxkb.pro](https://maxkb.pro/pricing.html) بمستخدمَين و5 تطبيقات و50 قاعدة معرفة، بينما لا تذكر [maxkb.cn](https://maxkb.cn/pricing.html) هذه الحدود. ويبلغ سعر إصدار Professional 48,000 يوان برخصة دائمة على الصفحة الصينية، وعلى الدولية يُطلب 
+- بأمر Docker واحد: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`. ثم افتح المنفذ 8080 على الخادم، وسجّل الدخول بالحساب الافتراضي `admin` وغيّر كلمة المرور.
+- لدى مستودع MaxKB على GitHub ${st.ar('maxkb')} نجمة، وأحدث إصدار هو v3.0.0 بتاريخ ${formatDisplayDate('2026-12-11', 'ar')}.
+- أقرب البدائل ذاتية الاستضافة: RAGFlow (برخصة Apache 2.0، تحليل المستندات)، وDify (رخصة Apache 2.0 معدّلة، منصة سير عمل أوسع)، وAnythingLLM (رخصة MIT، محادثة مستندات أخف)، وFastGPT (رخصة Apache 2.0 بشروط إضافية)، وkotaemon (رخصة Apache 2.0، أسئلة المستندات).
+- هل تغادر مستنداتي خادمي عند استخدام MaxKB؟
+- عند استخدام نماذج محلية فقط تُعالج المستندات والأسئلة على بنيتك التحتية ولا تُرسل إلى مزود نماذج. لكن هذا وحده لا يعني الامتثال لقوانين حماية البيانات: يبقى الأساس النظامي وضبط الوصول ومدد الاحتفاظ مسؤوليتك. ويتطلب مزود النماذج السحابي مراجعة مستقلة. هذه ليست مشورة قانونية.
+- هل تناسب MaxKB فريقًا صغيرًا أو متوسطًا؟
+- قد تناسبه إذا كنت تدير خوادم Linux مع Docker. تحقق أولًا من حدود المستخدمين لاختلاف صفحتَي الأسعار، ومن حاجتك إلى ميزات مدفوعة مثل SSO أو إدارة الأدوار.
+- يضيف الإصدار 3.0 الصادر في ${formatDisplayDate('2026-12-11', 'ar')} قواعد معرفة متعددة الوسائط، وخدمة استرجاع للأنظمة الأخرى، وإنشاء سير العمل بالذكاء الاصطناعي، وبوابة وكلاء تدعم MCP، وإدارة مستخدمي المحادثة في إصدار Community، ودعم قاعدة متجهات خارجية.
+- تطلب صفحة [البدء السريع](https://docs.maxkb.pro/quick_start/) 4 أنوية معالج و8 GiB ذاكرة و100 GiB قرص على الأقل مع Docker. ويحتاج نموذج المحادثة المحلي عبر Ollama إلى ذاكرة أو VRAM إضافية.
+- MaxKB أم Dify: أيهما تختار؟
+- اختر MaxKB (GPL-3.0) إذا كان تركيزك أسئلة قاعدة المعرفة ووكلاء تدمجهم في أنظمتك، واختر Dify (Apache 2.0 معدّلة) إذا أردت أداة أوسع لبناء التطبيقات وسير العمل. لم تقارن PromptQuorum بينهما باختبارات.
+- ما بيانات الدخول الافتراضية في MaxKB؟
+- يذكر README اسم المستخدم `admin` وكلمة المرور `MaxKB@123..`. غيّر كلمة المرور بعد أول دخول.
+- https://maxkb.pro/pricing.html
+- حدود الإصدارات واشتراك Professional.
+- https://maxkb.cn/pricing.html
+- سعر الرخصة باليوان وجدول ميزات الإصدارات.
+- https://docs.maxkb.pro/quick_start/
+- المتطلبات وأول دخول وأول قاعدة معرفة.
+- https://www.youtube.com/@MaxKB-AI
+- قناة الفيديو الرسمية المرتبطة من التوثيق.
+- **MaxKB는 오픈소스 RAG·에이전트 플랫폼([github.com/1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB), GPL-3.0 라이선스)입니다. Docker 명령 하나로 직접 배포하고 Ollama 공급자를 통해 DeepSeek, Qwen, Llama 같은 로컬 모델에 연결하거나 OpenAI, Claude, Gemini 같은 클라우드 모델에 연결합니다.** 현재 버전은 ${formatDisplayDate('2026-12-11', 'ko')}에 공개된 v3.0.0이며, 확인된 가
+- 무료 Community 에디션: [maxkb.pro](https://maxkb.pro/pricing.html)는 사용자 2명, 앱 5개, 지식베이스 50개, [maxkb.cn](https://maxkb.cn/pricing.html)는 제한 없음으로 표기
+- 유료 Professional 에디션: maxkb.cn은 영구 라이선스 48,000위안(CNY), maxkb.pro는 문의 필요
+- Community 에디션은 무료입니다. 제한은 페이지마다 달라 사용자 2명, 앱 5개, 지식베이스 50개(maxkb.pro) 또는 버전 2부터 제한 없음(maxkb.cn)
+- Professional 에디션: [maxkb.cn](https://maxkb.cn/pricing.html)는 배포당 48,000위안(CNY) 영구 라이선스(1년 유지보수 포함)로 표기하며, [maxkb.pro](https://maxkb.pro/pricing.html)에는 금액이 없음
+- GitHub 스타 ${st.ko('maxkb')}개. 릴리스는 [GitHub 릴리스 페이지](https://github.com/1Panel-dev/MaxKB/releases)에 게시
+- 현재 버전: v3.0.0(${formatDisplayDate('2026-12-11', 'ko')} 출시). 2.x 장기 지원 계열은 ${formatDisplayDate('2026-11-23', 'ko')}에 v2.10.10-lts 출시
+- 실행: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`
+- 이 명령은 공식 이미지 `1panel/maxkb`를 내려받고 8080 포트를 연결하며 애플리케이션 데이터를 호스트 폴더에 보관하므로 컨테이너를 다시 시작해도 유지됩니다.
+- 새로 설치한 인스턴스의 로그인 화면이 열립니다.
+- `admin`과 기본 비밀번호 `MaxKB@123..`로 로그인한 뒤 바로 비밀번호를 변경합니다.
+- 기본 계정 정보는 README에 공개되어 있어 8080 포트에 접근할 수 있는 사람은 시도할 수 있습니다.
+- MaxKB에는 자체 채팅 모델이 없습니다. 애플리케이션을 만들기 전에 로컬 또는 클라우드 채팅 모델을 공급자로 추가해야 합니다.
+- 명령어는 버전 3용 공식 [GitHub README](https://github.com/1Panel-dev/MaxKB)로 확인했습니다. [문서의 빠른 시작](https://docs.maxkb.pro/quick_start/)에는 볼륨 두 개를 쓰는 이전 명령이 남아 있으며 CPU 4코어, RAM 8 GiB, 디스크 100 GiB 이상을 요구합니다. 2.x를 운영 중이라면 볼륨 경로를 바꾸기 전에 업그레이드 안내를 읽으십시오. 명령은 Linux, macOS, WSL2를 쓰는 Windows에서 동일합니다.
+- MaxKB에는 자체 로컬 임베딩 모델과 리랭커가 포함되지만 채팅 모델은 없습니다. 답변은 추가한 모델 공급자가 생성합니다. 공급자 목록에는 vLLM과 Xinference도 있습니다. 필요한 VRAM과 컨텍스트 길이는 MaxKB가 아니라 해당 서버와 모델에 달려 있습니다.
+- **지식베이스 수집**: 문서, 이미지, 표를 업로드하거나 웹사이트를 크롤링하면 MaxKB가 분석, 분할, 벡터화하여 검색에 사용합니다
+- **에디션 차이**: [maxkb.cn 가격 페이지](https://maxkb.cn/pricing.html)에 따르면 역할 관리, SSO, 작업 로그, Slack이나 WeCom 같은 연동, ARM64 설치 패키지는 유료 에디션 전용입니다
+- **3.0의 새 기능**: [v3.0.0 릴리스 노트](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)에 따르면 MCP로 연결하는 에이전트 포털, AI 워크플로 생성, 새 LLM 노드, 다른 시스템이 호출할 수 있는 검색 서비스가 추가되었습니다
+- **외부 벡터 데이터베이스**: 3.0부터 설정할 수 있으며, 소스 코드에는 기본 PostgreSQL+pgvector 외에 Milvus 백엔드가 있습니다
+- **MaxKB Community 에디션은 무료, Professional 에디션은 유료이며 공급사의 국제판과 중국판 가격 페이지는 서로 다른 제한과 조건을 제시합니다.** 규모를 계획하기 전에 본인 라이선스에 적용되는 조건을 확인하십시오.
+- 2(maxkb.pro) / 제한 없음(maxkb.cn)
+- 5(maxkb.pro) / 제한 없음(maxkb.cn)
+- 50(maxkb.pro) / 제한 없음(maxkb.cn)
+- 48,000위안 일시불(maxkb.cn) / 문의(maxkb.pro)
+- 출처: [maxkb.pro/pricing.html](https://maxkb.pro/pricing.html), [maxkb.cn/pricing.html](https://maxkb.cn/pricing.html), 가격 기준일 ${formatDisplayDate('2026-12-13', 'ko')}. 중국판 페이지는 2년 차부터 연 9,600위안의 유지보수비를 받고 Enterprise 에디션은 문의가 필요합니다. PromptQuorum은 현재 Community 설치가 어떤 제한을 적용하는지 테스트하지 않았습니다.
+- 본인에게 적용되는 가격 페이지의 Community 조건이 팀 규모에 맞는 경우
+- SSO나 역할 관리 같은 유료 기능이 필요한데 라이선스 예산이 없는 경우
+- MaxKB는 다른 셀프 호스팅 RAG·에이전트 플랫폼과 겹치는 부분이 있습니다. 차이는 라이선스, 문서 처리 방식, 한 제품에 포함된 구성 범위입니다.
+- [FastGPT](https://github.com/labring/FastGPT)
+- [kotaemon](https://github.com/Cinnamon/kotaemon)
+- 모두 로컬 모델 서버에 연결할 수 있습니다. [FastGPT 라이선스](https://github.com/labring/FastGPT/blob/main/LICENSE)는 멀티 테넌트 SaaS에 상용 라이선스를 요구합니다. kotaemon의 최신 릴리스 v0.12.0은 ${formatDisplayDate('2026-05-31', 'ko')}에 나왔습니다.
+- MaxKB에는 로컬 임베딩 모델과 리랭커가 있지만 채팅 모델은 없습니다. 로컬에서 답변하려면 Ollama 같은 별도의 모델 서버가 필요하며, 실행 가능한 모델과 VRAM은 그 서버와 모델이 결정합니다.
+- 두 가격 페이지가 서로 어긋납니다. maxkb.pro는 사용자 2명, 앱 5개, 지식베이스 50개, maxkb.cn은 버전 2부터 제한 없음으로 적고 있습니다. 파일럿을 팀 전체로 넓히기 전에 설치를 직접 확인하고 조건을 문의하십시오.
+- Community 에디션은 GPL-3.0 오픈소스로 무료입니다. [maxkb.pro](https://maxkb.pro/pricing.html)는 사용자 2명, 앱 5개, 지식베이스 50개로 제한한다고 적지만 [maxkb.cn](https://maxkb.cn/pricing.html)에는 이런 제한이 없습니다. Professional 에디션은 중국판 페이지에서 영구 라이선스 48,000위안이며 국제판은 문의해야 합니다.
+- Docker 명령 하나로 설치합니다: `docker run -d --name=maxkb --restart=always -p 8080:8080 -v ~/.maxkb:/opt/maxkb 1panel/maxkb`. 이후 서버의 8080 포트를 열고 기본 계정 `admin`으로 로그인한 뒤 비밀번호를 변경합니다.
+- MaxKB의 GitHub 저장소는 스타 ${st.ko('maxkb')}개를 보유하고 있습니다. 최신 릴리스는 ${formatDisplayDate('2026-12-11', 'ko')}의 v3.0.0입니다.
+- RAGFlow(Apache 2.0, 문서 분석), Dify(수정된 Apache 2.0, 더 넓은 워크플로 플랫폼), AnythingLLM(MIT, 가벼운 문서 채팅), FastGPT(추가 조건이 있는 Apache 2.0), kotaemon(Apache 2.0, 문서 Q&A)이 가장 가까운 셀프 호스팅 대안입니다.
+- MaxKB를 쓰면 문서가 서버 밖으로 나갑니까?
+- 로컬 모델만 사용하면 문서와 질문은 모델 공급사로 전송되지 않고 자체 인프라에서 처리됩니다. 그러나 이것만으로 개인정보 보호법을 준수한다고 볼 수는 없습니다. 처리 근거, 접근 통제, 보관 기간은 직접 관리해야 합니다. 클라우드 모델 공급사는 별도로 검토해야 합니다. 이는 법률 자문이 아닙니다.
+- Docker로 Linux 서버를 운영하고 있다면 검토할 만합니다. 가격 페이지 설명이 서로 다르므로 먼저 사용자 제한을 확인하고, SSO나 역할 관리 같은 유료 기능이 필요한지 살펴보십시오.
+- ${formatDisplayDate('2026-12-11', 'ko')}에 출시된 3.0은 멀티모달 지식베이스, 다른 시스템용 검색 서비스, AI 워크플로 생성, MCP 연동 에이전트 포털, Community 에디션의 대화 사용자 관리, 외부 벡터 데이터베이스 지원을 추가했습니다.
+- [문서의 빠른 시작](https://docs.maxkb.pro/quick_start/)은 CPU 4코어, RAM 8 GiB, 디스크 100 GiB 이상과 Docker를 요구합니다. Ollama로 로컬 채팅 모델을 실행하려면 메모리나 VRAM이 추가로 필요합니다.
+- MaxKB와 Dify 중 무엇을 선택해야 합니까?
+- 지식베이스 Q&A와 기존 시스템에 넣는 에이전트가 중심이면 GPL-3.0의 MaxKB, 더 넓은 앱·워크플로 구축이 필요하면 수정된 Apache 2.0의 Dify를 선택하십시오. PromptQuorum은 두 제품을 비교 테스트하지 않았습니다.
+- README에 따르면 사용자 이름은 `admin`, 비밀번호는 `MaxKB@123..`입니다. 첫 로그인 후 변경하십시오.
+- https://maxkb.pro/pricing.html
+- 에디션별 제한과 Professional 구독.
+- https://maxkb.cn/pricing.html
+- https://docs.maxkb.pro/quick_start/
+- https://www.youtube.com/@MaxKB-AI
