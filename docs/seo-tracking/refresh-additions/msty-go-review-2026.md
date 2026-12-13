@@ -1,0 +1,733 @@
+
+## 2026-12-13 (vs origin/main)
+- Developers and power users evaluating a local-first AI task-automation agent for personal or team workflows
+- Msty Go runs multi-step AI agent tasks on your own computer with folder limits and approvals. Free beta access on desktop, plus iOS and Android apps.
+- **Msty Go is an agent app from the makers of Msty that carries out multi-step tasks on your own computer.** You give it a goal and the folders and tools it may use; approval checkpoints and optional Docker or Podman isolation add limits. It works with local or cloud models, runs on Apple Silicon Mac
+- Msty Go is an agent app from the same company as Msty, the desktop chat app, but it is a separate product. Msty is built for chatting with models; Msty Go carries out multi-step tasks within folders and tools you allow, with approval checkpoints, using local or cloud models.
+- Runs on your own computer with folder-scoped access, approval checkpoints and optional container isolation
+- Version 1.0.0 is dated 22 September 2026; the latest entry is 1.1.0 Beta 5 on the beta channel, dated 3 November 2026
+- A dedicated iOS/Android app adds end-to-end encrypted, remote agent monitoring and direction (according to Msty)
+- Desktop builds for Apple Silicon Macs, Windows x64 and Linux; Msty lists access as free beta, for personal non-commercial use
+- Msty Go is an agent app from the makers of Msty that runs multi-step tasks on your own computer within folders and tools you allow, works with local or cloud models, offers free beta access for personal use on macOS, Windows and Linux, and has companion apps for iOS and Android.
+- Instead of chatting back and forth as you would in Msty, you give Msty Go a goal and say which folders and tools it may use. It works through the steps, asks for approval where your settings require it, and you can follow along from your phone.
+- You set the access limits and approval rules; higher-risk actions can require your confirmation while the task runs
+- Folder allow lists and blocked paths limit access; container mode (Docker or Podman) adds isolation, while host mode runs directly on your computer
+- A dedicated iOS/Android app brings end-to-end encrypted agent management to mobile, so you can monitor and direct work remotely (according to Msty)
+- Msty lists access as free beta; the Go terms make personal, non-commercial use free during the beta
+- Autonomy applies to how it works through the task; what it can reach depends on the folders, tools and runtime you configure
+- The limits depend on your configuration. Msty Go can also run agents directly on your computer (host mode) and offers optional Computer Use on macOS and Windows, which lets an agent operate the desktop, so choose these settings deliberately.
+- **Msty Go adds repeatable-work tools on top of a single agent task.** Msty lists these features on its product page and docs.
+- Mission Control splits a larger task among helper agents and shows their approvals and results in one place
+- Memory Bank keeps task context and saves decisions and preferences between runs
+- With Playbooks you can save a successful run and reuse it; tasks can also be scheduled or called with slash commands
+- MCP servers, external tools and community extensions add capabilities
+- Optional channels include Discord, Telegram, WhatsApp and the Msty Go mobile route
+- Feature descriptions come from Msty; PromptQuorum has not tested them.
+- Dedicated iOS/Android app, end-to-end encrypted (according to Msty)
+- The product itself (task automation, scoped folder access, review of results) is the same line of development under the new name
+- **Msty Go limits an agent through layered settings rather than one fixed sandbox.** You choose the allowed folders, the runtime (host or container) and which actions need approval. How tight the boundary is depends on those choices.
+- Allowed folders: each root can be read/write or read-only, and blocked patterns can protect paths such as `.ssh` or `.env`
+- Runtime: host mode runs directly on your computer; container mode uses Docker or Podman (OrbStack on macOS) for stronger isolation
+- Network Guard and Airlock restrict outbound network access, and Rules can block actions or require checks
+- Approvals add confirmation checkpoints for higher-risk actions; Mission Control collects them for multi-agent runs
+- This review is based on Msty\'s documentation. PromptQuorum has not tested Msty Go or its isolation. Msty\'s security docs advise keeping approvals on; the Beta 5 changelog also mentions a Bypass All setting, so check what it skips before you enable it.
+- Is Msty Go Private and Trustworthy?
+- **Msty\'s privacy policy says Msty Go sends no usage analytics or crash telemetry to Msty.** CloudStack, LLC, the company behind Msty, says it keeps licensing details, while session data stays on your device or in systems you connect.
+- Local models: prompts go to the model on your own computer
+- Cloud models: the provider you choose receives the prompt, relevant context and attachments
+- Mobile access: traffic passes through a relay and is end-to-end encrypted, according to Msty
+- Source code: Msty Go is closed source, so these statements cannot be checked in code
+- These are the vendor\'s own statements. PromptQuorum has not audited Msty Go.
+- Local runtimes named in the docs: Ollama, MLX and LLaMA.cpp
+- Cloud providers named in the Go privacy policy include OpenAI, Anthropic and OpenRouter
+- With a cloud provider, the desktop app sends the prompt, relevant context and attachments to that provider. Check Settings > Model Providers for the options in your version.
+- **Msty Go brings end-to-end encrypted agent management to mobile through a dedicated iOS/Android app (according to Msty).** This lets you monitor and direct work remotely — checking on a task Msty Go is running on your desktop machine, and directing it, without being at that machine.
+- End-to-end encrypted connection for managing agent tasks remotely (according to Msty)
+- The mobile app is a control surface: your computer has to stay awake with the Msty Go desktop app running. Pairing uses a QR code. The iOS app is a free download that requires iOS 17 or later; Msty announced the iOS and Android apps on 11 September 2026.
+- Speech-to-text runs locally rather than sending audio to a cloud service (according to Msty)
+- **Msty Go is available for macOS, Windows and Linux, and Msty lists access as free beta.** Version 1.0.0 is dated 22 September 2026. The latest release is 1.1.0 Beta 5 on the beta channel, dated 3 November 2026.
+- Desktop installers: macOS (Apple Silicon only), Windows x64, Linux (.deb and AppImage); mobile apps for iOS and Android
+- Last update: 1.1.0 Beta 5, 3 November 2026; Msty has published updates within the last three months
+- Cost: personal, non-commercial use is free during the beta
+- Commercial, team or enterprise use may require separate written or paid terms; team and enterprise prices are not published
+- Msty\'s download page does not state minimum system requirements, including which Windows versions such as Windows 10 are supported. Check msty.ai/go before planning around the app.
+- Whether Msty Go fits depends on whether you want an autonomous task agent with local control and folder limits — and whether you are comfortable running beta software.
+- You are comfortable with software whose free access is labelled beta and whose terms describe it as experimental
+- You need settled commercial terms: the Go terms call the app an experimental tool provided as is
+- You need independently audited isolation guarantees; this review has found none published and has not tested the isolation
+- You need published team or commercial pricing: Msty lists those plans as planned
+- Mistake 4: Assuming the beta price or terms also cover business use
+- The free beta access is for personal, non-commercial use. The Go terms say commercial, team or enterprise use may require separate written or paid terms, so check before using it at work.
+- Msty Go runs its agents on your computer. With a local runtime such as Ollama, MLX or LLaMA.cpp the model also runs locally. With a cloud provider, prompts and relevant context are sent to that provider.
+- You can limit folders, block sensitive paths, restrict network access, require approvals and run agents in a Docker or Podman container. These controls depend on your settings. PromptQuorum has not tested them.
+- The desktop app has installers for Apple Silicon Macs, Windows x64 and Linux (.deb and AppImage). Companion apps for iOS and Android let you follow and direct agents remotely.
+- Access is listed as free beta, and the Go terms make personal, non-commercial use free during the beta. Commercial or team use may require separate paid terms; no team price is published.
+- Yes. The Msty Go app for iOS and Android connects to your desktop over an end-to-end encrypted relay, so you can continue chats and check agent progress. Your computer must stay awake with Msty Go running (according to Msty).
+- Does Msty Go work on Windows 10?
+- Msty offers a Windows x64 installer, but its download page does not state which Windows versions are supported. Check with Msty before relying on it on Windows 10.
+- Msty Go is closed-source software from CloudStack, LLC. Msty\'s privacy policy says Go sends no usage analytics or crash telemetry to Msty. The Go terms call it experimental and provided as is, and PromptQuorum has not tested or audited it.
+- When was Msty Go last updated?
+- The latest changelog entry is 1.1.0 Beta 5, dated 3 November 2026, on the beta channel. Version 1.0.0 is dated 22 September 2026.
+- The product page: bounded agents, folder-scoped access, Mission Control, Memory Bank, Playbooks and installers.
+- https://msty.ai/resources/changelog/go/
+- Version history with dates, including 1.0.0 and 1.1.0 Beta 5.
+- Free beta access for Go; team and enterprise plans listed as planned.
+- Msty AI terms, including the Go rules on personal and commercial use.
+- https://msty.ai/privacy/go/
+- How Go handles mobile remote control, cloud AI providers and data.
+- https://docs.msty.ai/go/security
+- Allowed folders, blocked patterns, Network Guard, Airlock and approvals.
+- https://msty.ai/resources/blog/msty-go-now-available-on-ios-and-android/
+- Msty Go on iOS and Android
+- Announcement of the mobile apps and how pairing works.
+- https://msty.ai/products/go
+- Installers for macOS, Windows and Linux.
+- Entwickler und Power-User, die einen lokal-first KI-Agenten für Aufgabenautomatisierung für persönliche oder Team-Workflows prüfen
+- Msty Go erledigt mehrstufige KI-Agenten-Aufgaben auf Ihrem Rechner, mit Ordnergrenzen und Freigaben. Kostenlose Beta, dazu Apps für iOS und Android.
+- **Msty Go ist eine Agenten-App der Macher von Msty, die mehrstufige Aufgaben auf Ihrem eigenen Rechner ausführt.** Sie geben ein Ziel sowie die erlaubten Ordner und Tools vor; Freigabeschritte und optionale Isolation über Docker oder Podman setzen weitere Grenzen. Die App arbeitet mit lokalen oder C
+- Msty Go ist eine Agenten-App desselben Unternehmens wie die Desktop-Chat-App Msty, aber ein eigenständiges Produkt. Msty ist für den Chat mit Modellen gebaut; Msty Go führt mehrstufige Aufgaben innerhalb der erlaubten Ordner und Tools aus, mit Freigabeschritten und lokalen oder Cloud-Modellen.
+- Läuft auf dem eigenen Rechner mit ordnerbezogenem Zugriff, Freigabeschritten und optionaler Container-Isolation
+- Version 1.0.0 ist auf den 22. September 2026 datiert; der neueste Eintrag ist 1.1.0 Beta 5 im Beta-Kanal vom 3. November 2026
+- Eine eigene iOS/Android-App ermöglicht Ende-zu-Ende-verschlüsselte Fernüberwachung und -steuerung des Agenten (laut Msty)
+- Desktop-Versionen für Apple-Silicon-Macs, Windows x64 und Linux; Msty führt den Zugang als kostenlose Beta für die private, nicht kommerzielle Nutzung
+- Datenschutz und Vertrauen
+- Msty Go ist eine Agenten-App der Macher von Msty, die mehrstufige Aufgaben auf dem eigenen Rechner innerhalb erlaubter Ordner und Tools ausführt, mit lokalen oder Cloud-Modellen arbeitet, für die private Nutzung einen kostenlosen Beta-Zugang unter macOS, Windows und Linux bietet und Begleit-Apps für
+- Statt wie bei Msty im Chat hin und her zu schreiben, geben Sie Msty Go ein Ziel vor und legen fest, welche Ordner und Tools es nutzen darf. Die App arbeitet die Schritte ab, fragt dort nach Freigabe, wo Ihre Einstellungen es verlangen, und Sie können den Stand vom Smartphone aus verfolgen.
+- Sie legen Zugriffsgrenzen und Freigaberegeln fest; riskantere Aktionen können während der Ausführung Ihre Bestätigung erfordern
+- Ordner-Freigabelisten und gesperrte Pfade begrenzen den Zugriff; der Container-Modus (Docker oder Podman) isoliert zusätzlich, der Host-Modus läuft direkt auf Ihrem Rechner
+- Eine eigene iOS/Android-App bringt Ende-zu-Ende-verschlüsseltes Agenten-Management aufs Smartphone, sodass Arbeit auch aus der Ferne überwacht und gesteuert werden kann (laut Msty)
+- Msty führt den Zugang als kostenlose Beta; laut den Go-Bedingungen ist die private, nicht kommerzielle Nutzung während der Beta kostenlos
+- Die Autonomie betrifft, wie die Aufgabe bearbeitet wird; worauf die App zugreifen kann, hängt von den konfigurierten Ordnern, Tools und der Laufzeit ab
+- Die Grenzen hängen von Ihrer Konfiguration ab. Msty Go kann Agenten auch direkt auf Ihrem Rechner ausführen (Host-Modus) und bietet optional Computer Use unter macOS und Windows, womit ein Agent den Desktop bedient. Wählen Sie diese Einstellungen daher bewusst.
+- **Msty Go ergänzt die einzelne Agenten-Aufgabe um Werkzeuge für wiederkehrende Arbeit.** Msty nennt diese Funktionen auf der Produktseite und in der Dokumentation.
+- Mission Control verteilt eine größere Aufgabe auf Helfer-Agenten und zeigt Freigaben und Ergebnisse an einem Ort
+- Memory Bank hält den Aufgabenkontext fest und speichert Entscheidungen und Vorlieben zwischen Läufen
+- Playbooks machen aus einem gelungenen Lauf einen wiederholbaren Ablauf; Aufgaben lassen sich planen und mit Slash-Befehlen aufrufen
+- MCP-Server, externe Tools und Community-Erweiterungen ergänzen Fähigkeiten
+- Optionale Kanäle sind unter anderem Discord, Telegram, WhatsApp und die mobile Route von Msty Go
+- Die Funktionsbeschreibungen stammen von Msty; PromptQuorum hat sie nicht getestet.
+- Eigene iOS/Android-App, Ende-zu-Ende verschlüsselt (laut Msty)
+- Das Produkt selbst (Aufgabenautomatisierung, begrenzter Ordnerzugriff, Ergebnisprüfung) ist dieselbe Entwicklungslinie unter neuem Namen
+- **Msty Go begrenzt einen Agenten über mehrere Einstellungsebenen statt über eine feste Sandbox.** Sie wählen die erlaubten Ordner, die Laufzeit (Host oder Container) und die freigabepflichtigen Aktionen. Wie eng die Grenze ist, hängt von diesen Entscheidungen ab.
+- Erlaubte Ordner: jeder Stammordner kann lesend/schreibend oder nur lesend sein, gesperrte Muster schützen Pfade wie `.ssh` oder `.env`
+- Laufzeit: Der Host-Modus läuft direkt auf Ihrem Rechner; der Container-Modus nutzt Docker oder Podman (OrbStack unter macOS) für stärkere Isolation
+- Network Guard und Airlock beschränken ausgehende Netzwerkzugriffe, Rules können Aktionen blockieren oder Prüfungen verlangen
+- Approvals setzen Bestätigungsschritte für riskantere Aktionen; Mission Control sammelt sie bei Läufen mit mehreren Agenten
+- Diese Review stützt sich auf die Dokumentation von Msty. PromptQuorum hat weder Msty Go noch dessen Isolation getestet. Laut der Sicherheitsdokumentation sollten Freigaben aktiviert bleiben; der Beta-5-Changelog erwähnt auch eine Einstellung Bypass All; prüfen Sie vor dem Aktivieren, was sie überspr
+- Ist Msty Go privat und vertrauenswürdig?
+- **Laut der Datenschutzerklärung von Msty sendet Msty Go keine Nutzungsanalysen oder Absturz-Telemetrie an Msty.** CloudStack, LLC, das Unternehmen hinter Msty, gibt an, Lizenzdaten zu speichern, während Sitzungsdaten auf Ihrem Gerät oder in den von Ihnen verbundenen Systemen bleiben.
+- Lokale Modelle: Prompts gehen an das Modell auf Ihrem eigenen Rechner
+- Cloud-Modelle: Der gewählte Anbieter erhält Prompt, relevanten Kontext und Anhänge
+- Mobiler Zugriff: Der Verkehr läuft über ein Relay und ist laut Msty Ende-zu-Ende-verschlüsselt
+- Quellcode: Msty Go ist Closed Source, diese Angaben lassen sich also nicht im Code prüfen
+- Dies sind Angaben des Anbieters. PromptQuorum hat Msty Go nicht geprüft.
+- In den Docs genannte lokale Laufzeiten: Ollama, MLX und LLaMA.cpp
+- Die Datenschutzerklärung für Go nennt als Cloud-Anbieter unter anderem OpenAI, Anthropic und OpenRouter
+- Bei einem Cloud-Anbieter sendet die Desktop-App Prompt, relevanten Kontext und Anhänge an diesen Anbieter. Welche Optionen Ihre Version bietet, sehen Sie unter Settings > Model Providers.
+- **Msty Go bringt Ende-zu-Ende-verschlüsseltes Agenten-Management über eine eigene iOS/Android-App aufs Smartphone (laut Msty).** Damit können Sie Arbeit aus der Ferne überwachen und steuern — etwa eine Aufgabe verfolgen, die Msty Go auf Ihrem Desktop-Rechner ausführt, und sie steuern, ohne an diesem
+- Ende-zu-Ende-verschlüsselte Verbindung für die Fernverwaltung von Agenten-Aufgaben (laut Msty)
+- Die mobile App ist eine Steuerungsoberfläche: Ihr Rechner muss eingeschaltet bleiben und die Msty-Go-Desktop-App laufen. Die Kopplung erfolgt per QR-Code. Die iOS-App ist kostenlos herunterladbar und setzt iOS 17 oder neuer voraus; Msty hat die Apps für iOS und Android am 11. September 2026 angekünd
+- Sprach-zu-Text-Umwandlung läuft lokal, statt Audio an einen Cloud-Dienst zu senden (laut Msty)
+- **Msty Go ist für macOS, Windows und Linux verfügbar, und Msty führt den Zugang als kostenlose Beta.** Version 1.0.0 ist auf den 22. September 2026 datiert. Das letzte App-Update stammt vom 3. November 2026 (1.1.0 Beta 5, Beta-Kanal).
+- Desktop-Installer: macOS (nur Apple Silicon), Windows x64, Linux (.deb und AppImage); mobile Apps für iOS und Android
+- Letztes Update: 1.1.0 Beta 5 vom 3. November 2026; Msty hat innerhalb der letzten drei Monate Updates veröffentlicht
+- Kosten: Die private, nicht kommerzielle Nutzung ist während der Beta kostenlos
+- Kommerzielle, Team- oder Enterprise-Nutzung kann separate schriftliche oder kostenpflichtige Bedingungen erfordern; Preise für Teams und Unternehmen sind nicht veröffentlicht
+- Die Download-Seite von Msty nennt keine Mindestanforderungen, auch nicht, welche Windows-Versionen wie Windows 10 unterstützt werden. Prüfen Sie msty.ai/go, bevor Sie mit der App planen.
+- Ob Msty Go passt, hängt davon ab, ob Sie einen autonomen Aufgaben-Agenten mit lokaler Kontrolle und Ordnergrenzen wollen — und ob Sie bereit sind, Beta-Software zu nutzen.
+- mit Software zurechtkommen, deren kostenloser Zugang als Beta gekennzeichnet ist und die laut Bedingungen experimentell ist
+- verbindliche Konditionen für den Geschäftseinsatz brauchen: Die Go-Bedingungen bezeichnen die App als experimentelles Werkzeug ohne Gewährleistung
+- unabhängig geprüfte Isolationsgarantien benötigen; diese Review hat keine veröffentlichten gefunden und die Isolation nicht getestet
+- veröffentlichte Preise für Teams oder den kommerziellen Einsatz brauchen: Msty führt diese Tarife als geplant
+- Fehler 4: Annehmen, der kostenlose Beta-Zugang gelte auch für die geschäftliche Nutzung
+- Der kostenlose Beta-Zugang gilt für die private, nicht kommerzielle Nutzung. Laut den Go-Bedingungen kann die kommerzielle, Team- oder Enterprise-Nutzung separate schriftliche oder kostenpflichtige Bedingungen erfordern. Klären Sie das vor dem Einsatz bei der Arbeit.
+- Msty Go führt die Agenten auf Ihrem Rechner aus. Mit einer lokalen Laufzeit wie Ollama, MLX oder LLaMA.cpp läuft auch das Modell lokal. Bei einem Cloud-Anbieter werden Prompts und relevanter Kontext an diesen Anbieter gesendet.
+- Sie können Ordner begrenzen, sensible Pfade sperren, Netzwerkzugriffe einschränken, Freigaben verlangen und Agenten in einem Docker- oder Podman-Container ausführen. Diese Kontrollen hängen von Ihren Einstellungen ab. PromptQuorum hat sie nicht getestet.
+- Für den Desktop gibt es Installer für Apple-Silicon-Macs, Windows x64 und Linux (.deb und AppImage). Mit den Begleit-Apps für iOS und Android verfolgen und steuern Sie Agenten aus der Ferne.
+- Der Zugang ist als kostenlose Beta ausgewiesen, und laut den Go-Bedingungen ist die private, nicht kommerzielle Nutzung während der Beta kostenlos. Kommerzielle oder Team-Nutzung kann separate kostenpflichtige Bedingungen erfordern; ein Teampreis ist nicht veröffentlicht.
+- Ja. Die Msty-Go-App für iOS und Android verbindet sich über ein Ende-zu-Ende-verschlüsseltes Relay mit Ihrem Desktop, sodass Sie Chats fortsetzen und den Stand der Agenten prüfen können. Ihr Rechner muss dafür eingeschaltet bleiben und Msty Go laufen (laut Msty).
+- Läuft Msty Go unter Windows 10?
+- Msty bietet einen Windows-x64-Installer an, die Download-Seite nennt aber nicht, welche Windows-Versionen unterstützt werden. Fragen Sie bei Msty nach, bevor Sie sich unter Windows 10 darauf verlassen.
+- Ist Msty Go vertrauenswürdig?
+- Msty Go ist Closed-Source-Software der CloudStack, LLC. Laut Datenschutzerklärung sendet Go keine Nutzungsanalysen oder Absturz-Telemetrie an Msty. Die Go-Bedingungen nennen die App experimentell und ohne Gewährleistung; PromptQuorum hat sie weder getestet noch geprüft.
+- Wann wurde Msty Go zuletzt aktualisiert?
+- Der neueste Changelog-Eintrag ist 1.1.0 Beta 5 vom 3. November 2026 im Beta-Kanal. Version 1.0.0 ist auf den 22. September 2026 datiert.
+- Die Produktseite: begrenzte Agenten, ordnerbezogener Zugriff, Mission Control, Memory Bank, Playbooks und Installer.
+- https://msty.ai/resources/changelog/go/
+- Versionsverlauf mit Datum, darunter 1.0.0 und 1.1.0 Beta 5.
+- Kostenloser Beta-Zugang für Go; Team- und Enterprise-Tarife als geplant aufgeführt.
+- Nutzungsbedingungen von Msty AI mit den Go-Regeln zu privater und kommerzieller Nutzung.
+- https://msty.ai/privacy/go/
+- Umgang von Go mit mobiler Fernsteuerung, Cloud-KI-Anbietern und Daten.
+- https://docs.msty.ai/go/security
+- Erlaubte Ordner, gesperrte Muster, Network Guard, Airlock und Freigaben.
+- https://msty.ai/resources/blog/msty-go-now-available-on-ios-and-android/
+- Msty Go on iOS and Android
+- Ankündigung der mobilen Apps und Ablauf der Kopplung.
+- https://msty.ai/products/go
+- Installer für macOS, Windows und Linux.
+- Développeurs et utilisateurs avancés évaluant un agent IA local-first pour l\'automatisation de tâches, à usage personnel ou en équipe
+- Msty Go exécute des tâches d\'agent IA en plusieurs étapes sur votre ordinateur, avec dossiers limités et approbations. Bêta gratuite, iOS et Android.
+- **Msty Go est une application d\'agent des créateurs de Msty qui exécute des tâches en plusieurs étapes sur votre propre ordinateur.** Vous fixez un objectif et les dossiers et outils autorisés ; des points d\'approbation et une isolation facultative par Docker ou Podman ajoutent des limites. Elle f
+- Msty Go est une application d\'agent de la même entreprise que Msty, l\'application de chat de bureau, mais c\'est un produit distinct. Msty sert à discuter avec des modèles ; Msty Go exécute des tâches en plusieurs étapes dans les dossiers et outils autorisés, avec des approbations, sur des modèles
+- Fonctionne sur votre ordinateur avec accès limité par dossier, points d\'approbation et isolation facultative en conteneur
+- La version 1.0.0 est datée du 22 septembre 2026 ; la dernière entrée est la 1.1.0 Beta 5 du canal bêta, datée du 3 novembre 2026
+- Une application iOS/Android dédiée permet un suivi et un pilotage distants chiffrés de bout en bout (selon Msty)
+- Versions de bureau pour Mac Apple Silicon, Windows x64 et Linux ; Msty présente l\'accès comme une bêta gratuite pour un usage personnel non commercial
+- Confidentialité et confiance
+- Msty Go est une application d\'agent des créateurs de Msty qui exécute des tâches en plusieurs étapes sur votre ordinateur dans les dossiers et outils autorisés, fonctionne avec des modèles locaux ou cloud, offre un accès bêta gratuit pour un usage personnel sous macOS, Windows et Linux, et propose 
+- Au lieu d\'échanger en chat comme dans Msty, vous donnez un objectif à Msty Go et indiquez les dossiers et outils qu\'il peut utiliser. Il enchaîne les étapes, demande votre accord là où vos réglages l\'exigent, et vous pouvez suivre depuis votre téléphone.
+- Vous fixez les limites d\'accès et les règles d\'approbation ; les actions plus risquées peuvent exiger votre confirmation en cours de tâche
+- Les listes de dossiers autorisés et les chemins bloqués limitent l\'accès ; le mode conteneur (Docker ou Podman) isole davantage, le mode hôte s\'exécute directement sur votre ordinateur
+- Une application iOS/Android dédiée apporte la gestion d\'agent chiffrée de bout en bout sur mobile, pour suivre et piloter le travail à distance (selon Msty)
+- Msty présente l\'accès comme une bêta gratuite ; les conditions de Go rendent l\'usage personnel non commercial gratuit pendant la bêta
+- L\'autonomie porte sur la manière de traiter la tâche ; ce que l\'agent peut atteindre dépend des dossiers, des outils et de l\'environnement configurés
+- Les limites dépendent de votre configuration. Msty Go peut aussi exécuter des agents directement sur votre ordinateur (mode hôte) et propose Computer Use en option sous macOS et Windows, qui permet à un agent de piloter le bureau. Choisissez ces réglages avec soin.
+- **Msty Go ajoute à la tâche d\'agent des outils pour le travail répétitif.** Msty cite ces fonctions sur sa page produit et dans sa documentation.
+- Mission Control répartit une grande tâche entre des agents assistants et réunit approbations et résultats
+- Memory Bank conserve le contexte de la tâche et enregistre décisions et préférences d\'une exécution à l\'autre
+- Les Playbooks transforment une exécution réussie en processus répétable ; les tâches peuvent être planifiées et lancées par commande slash
+- Des serveurs MCP, des outils externes et des extensions communautaires ajoutent des capacités
+- Les canaux facultatifs comprennent Discord, Telegram, WhatsApp et la liaison mobile Msty Go
+- Ces descriptions viennent de Msty ; PromptQuorum ne les a pas testées.
+- Application iOS/Android dédiée, chiffrée de bout en bout (selon Msty)
+- Le produit lui-même (automatisation de tâches, accès limité aux dossiers, vérification des résultats) reste la même ligne de développement sous un nouveau nom
+- **Msty Go encadre un agent par plusieurs niveaux de réglages plutôt que par une sandbox unique et fixe.** Vous choisissez les dossiers autorisés, l\'environnement d\'exécution (hôte ou conteneur) et les actions soumises à approbation. La solidité de la limite dépend de ces choix.
+- Dossiers autorisés : chaque racine peut être en lecture/écriture ou en lecture seule, et des motifs bloqués protègent des chemins comme `.ssh` ou `.env`
+- Exécution : le mode hôte tourne directement sur votre ordinateur ; le mode conteneur utilise Docker ou Podman (OrbStack sous macOS) pour une isolation plus forte
+- Network Guard et Airlock restreignent les accès réseau sortants, et les Rules peuvent bloquer des actions ou imposer des contrôles
+- Les approbations ajoutent une confirmation pour les actions risquées ; Mission Control les regroupe lors des exécutions à plusieurs agents
+- Cet avis s\'appuie sur la documentation de Msty. PromptQuorum n\'a testé ni Msty Go ni son isolation. La documentation de sécurité conseille de garder les approbations actives ; le journal de la Beta 5 mentionne aussi un réglage Bypass All : vérifiez ce qu\'il contourne avant de l\'activer.
+- Msty Go est-il privé et fiable ?
+- **Selon la politique de confidentialité de Msty, Msty Go n\'envoie ni analyses d\'usage ni télémétrie de plantage à Msty.** CloudStack, LLC, la société derrière Msty, indique conserver les données de licence, tandis que les données de session restent sur votre appareil ou dans les systèmes que vous 
+- Modèles locaux : les prompts vont au modèle sur votre propre ordinateur
+- Modèles cloud : le fournisseur choisi reçoit le prompt, le contexte utile et les pièces jointes
+- Accès mobile : le trafic passe par un relais et est chiffré de bout en bout, selon Msty
+- Code source : Msty Go n\'est pas open source, ces déclarations ne peuvent donc pas être vérifiées dans le code
+- Ce sont les déclarations de l\'éditeur. PromptQuorum n\'a pas audité Msty Go.
+- Environnements locaux cités dans la documentation : Ollama, MLX et LLaMA.cpp
+- La politique de confidentialité de Go cite notamment OpenAI, Anthropic et OpenRouter comme fournisseurs cloud
+- Avec un fournisseur cloud, l\'application de bureau lui envoie le prompt, le contexte utile et les pièces jointes. Consultez Settings > Model Providers pour les options de votre version.
+- **Msty Go apporte la gestion d\'agent chiffrée de bout en bout sur mobile via une application iOS/Android dédiée (selon Msty).** Cela permet de suivre et piloter le travail à distance — en vérifiant une tâche que Msty Go exécute sur votre machine de bureau, et en la pilotant, sans être devant cette 
+- Connexion chiffrée de bout en bout pour gérer les tâches d\'agent à distance (selon Msty)
+- L\'application mobile sert de télécommande : votre ordinateur doit rester allumé avec l\'application de bureau Msty Go en cours d\'exécution. L\'association se fait par QR code. L\'application iOS est téléchargeable gratuitement et requiert iOS 17 ou plus ; Msty a annoncé les applications iOS et And
+- La reconnaissance vocale s\'exécute en local plutôt que d\'envoyer l\'audio à un service cloud (selon Msty)
+- **Msty Go est disponible pour macOS, Windows et Linux, et Msty présente l\'accès comme une bêta gratuite.** La version 1.0.0 est datée du 22 septembre 2026. La dernière mise à jour de l\'application date du 3 novembre 2026 (1.1.0 Beta 5, canal bêta).
+- Installateurs de bureau : macOS (Apple Silicon uniquement), Windows x64, Linux (.deb et AppImage) ; applications mobiles iOS et Android
+- Dernière mise à jour : 1.1.0 Beta 5 du 3 novembre 2026 ; Msty a publié des mises à jour au cours des trois derniers mois
+- Coût : l\'usage personnel non commercial est gratuit pendant la bêta
+- Un usage commercial, en équipe ou en entreprise peut exiger des conditions écrites ou payantes distinctes ; les tarifs correspondants ne sont pas publiés
+- La page de téléchargement de Msty n\'indique pas de configuration minimale, ni quelles versions de Windows, comme Windows 10, sont prises en charge. Vérifiez msty.ai/go avant de vous organiser autour de l\'application.
+- acceptez un logiciel dont l\'accès gratuit est qualifié de bêta et que ses conditions décrivent comme expérimental
+- avez besoin de conditions commerciales stabilisées : les conditions de Go décrivent un outil expérimental fourni en l\'état
+- avez besoin de garanties d\'isolation auditées par un tiers ; cet avis n\'en a trouvé aucune publiée et n\'a pas testé l\'isolation
+- avez besoin de tarifs publiés pour les équipes ou un usage commercial : Msty présente ces offres comme prévues
+- Erreur 4 : penser que l\'accès bêta gratuit couvre aussi l\'usage professionnel
+- L\'accès bêta gratuit vaut pour un usage personnel non commercial. Les conditions de Go indiquent qu\'un usage commercial, en équipe ou en entreprise peut exiger des conditions écrites ou payantes distinctes : vérifiez avant de l\'utiliser au travail.
+- Msty Go exécute ses agents sur votre ordinateur. Avec un environnement local comme Ollama, MLX ou LLaMA.cpp, le modèle tourne aussi en local. Avec un fournisseur cloud, les prompts et le contexte utile lui sont envoyés.
+- Vous pouvez limiter les dossiers, bloquer des chemins sensibles, restreindre le réseau, exiger des approbations et exécuter les agents dans un conteneur Docker ou Podman. Ces contrôles dépendent de vos réglages. PromptQuorum ne les a pas testés.
+- L\'application de bureau propose des installateurs pour Mac Apple Silicon, Windows x64 et Linux (.deb et AppImage). Des applications iOS et Android permettent de suivre et diriger les agents à distance.
+- L\'accès est présenté comme une bêta gratuite, et les conditions de Go rendent l\'usage personnel non commercial gratuit pendant la bêta. Un usage commercial ou en équipe peut exiger des conditions payantes distinctes ; aucun tarif d\'équipe n\'est publié.
+- Oui. L\'application Msty Go pour iOS et Android se connecte à votre ordinateur via un relais chiffré de bout en bout : vous poursuivez les conversations et suivez les agents. L\'ordinateur doit rester allumé avec Msty Go lancé (selon Msty).
+- Msty Go fonctionne-t-il sous Windows 10 ?
+- Msty propose un installateur Windows x64, mais sa page de téléchargement n\'indique pas les versions de Windows prises en charge. Vérifiez auprès de Msty avant de compter dessus sous Windows 10.
+- Msty Go est-il digne de confiance ?
+- Msty Go est un logiciel propriétaire de CloudStack, LLC. Selon sa politique de confidentialité, Go n\'envoie ni analyses d\'usage ni télémétrie de plantage à Msty. Les conditions le décrivent comme expérimental et fourni en l\'état ; PromptQuorum ne l\'a ni testé ni audité.
+- Quand Msty Go a-t-il été mis à jour pour la dernière fois ?
+- La dernière entrée du journal est la 1.1.0 Beta 5 du 3 novembre 2026, sur le canal bêta. La version 1.0.0 est datée du 22 septembre 2026.
+- La page produit : agents bornés, accès limité aux dossiers, Mission Control, Memory Bank, Playbooks et installateurs.
+- https://msty.ai/resources/changelog/go/
+- Historique des versions avec dates, dont la 1.0.0 et la 1.1.0 Beta 5.
+- Accès bêta gratuit pour Go ; offres équipe et entreprise annoncées comme prévues.
+- Conditions de Msty AI, avec les règles de Go sur l\'usage personnel et commercial.
+- https://msty.ai/privacy/go/
+- Traitement par Go du contrôle mobile, des fournisseurs d\'IA cloud et des données.
+- https://docs.msty.ai/go/security
+- Dossiers autorisés, motifs bloqués, Network Guard, Airlock et approbations.
+- https://msty.ai/resources/blog/msty-go-now-available-on-ios-and-android/
+- Msty Go on iOS and Android
+- Annonce des applications mobiles et fonctionnement de l\'association.
+- https://msty.ai/products/go
+- Installateurs pour macOS, Windows et Linux.
+- 個人またはチームのワークフロー向けに、ローカルファーストのAIタスク自動化エージェントを検討している開発者およびパワーユーザー
+- Msty Goは、フォルダ制限と承認を備え、自分のPCで複数ステップの作業を進めるAIエージェントアプリです。無料ベータで、iOS・Androidアプリもあります。
+- **Msty Goは、Mstyの開発元が提供する、自分のコンピュータ上で複数ステップの作業を進めるエージェントアプリです。** 目標と、使ってよいフォルダやツールを指定します。承認の確認と、DockerまたはPodmanによる任意の分離で、さらに制限を加えられます。ローカルとクラウドのモデルに対応し、Apple Silicon Mac、Windows x64、Linuxで動作し、iOSとAndroidのアプリもあります。Mstyは利用を無料ベータとしています。
+- Msty Goは、デスクトップチャットアプリMstyと同じ会社のエージェントアプリですが、別の製品です。Mstyはモデルとの対話向けです。Msty Goは、許可したフォルダとツールの範囲で、承認の確認を挟みながら複数ステップの作業を進め、ローカルまたはクラウドのモデルを使います。
+- 自分のコンピュータ上で動作し、フォルダ単位のアクセス制限、承認の確認、任意のコンテナ分離を使えます
+- バージョン1.0.0は2026年9月22日付です。最新の項目はベータチャンネルの1.1.0 Beta 5（2026年11月3日付）です
+- 専用のiOS/Androidアプリにより、エンドツーエンド暗号化されたリモートでのエージェント監視・指示が可能（Mstyによる）
+- Apple Silicon Mac、Windows x64、Linux向けのデスクトップ版があります。Mstyは個人の非商用利用向けの無料ベータとしています
+- Msty Goは、Mstyの開発元によるエージェントアプリです。許可したフォルダとツールの範囲で、自分のコンピュータ上の複数ステップ作業を進め、ローカルとクラウドのモデルに対応します。macOS、Windows、Linuxで個人向けの無料ベータを提供し、iOSとAndroidのアプリもあります。
+- Mstyのようにチャットをやり取りする代わりに、Msty Goには目標を伝え、使ってよいフォルダとツールを指定します。手順を順に進め、設定で必要な場面では承認を求めます。進み具合はスマートフォンからも確認できます。
+- アクセス範囲と承認ルールはユーザーが設定します。リスクの高い操作は、実行中に確認を求めるようにできます
+- 許可フォルダの一覧とブロックするパスでアクセスを制限します。コンテナモード（DockerまたはPodman）は分離を強め、ホストモードはコンピュータ上で直接動作します
+- 専用のiOS/Androidアプリにより、エンドツーエンド暗号化されたエージェント管理がモバイルでも可能になり、リモートで作業を監視・指示できます（Mstyによる）
+- Mstyは利用を無料ベータとしています。Goの規約では、ベータ期間中の個人の非商用利用は無料です
+- 自律性はタスクの進め方に関するもので、アクセスできる範囲は設定したフォルダ、ツール、実行環境によって決まります
+- 制限の範囲は設定次第です。Msty Goはエージェントをコンピュータ上で直接実行すること（ホストモード）もでき、macOSとWindowsでは任意のComputer Useによってエージェントがデスクトップを操作できます。これらの設定は慎重に選んでください。
+- **Msty Goは、単発のエージェント作業に加えて、繰り返し作業向けの機能を備えています。** Mstyは製品ページとドキュメントで次の機能を挙げています。
+- Mission Controlは大きな作業を補助エージェントに分担し、承認と結果を一か所に表示します
+- Memory Bankは作業の文脈を保持し、決定事項や好みを実行をまたいで保存します
+- Playbooksはうまくいった実行を繰り返せる手順にします。タスクは定期実行やスラッシュコマンドにも設定できます
+- MCPサーバー、外部ツール、コミュニティの拡張機能で機能を追加できます
+- 任意のチャンネルにはDiscord、Telegram、WhatsApp、Msty Goのモバイル経路があります
+- 機能の説明はMstyによるもので、PromptQuorumはテストしていません。
+- 専用のiOS/Androidアプリ、エンドツーエンド暗号化（Mstyによる）
+- 製品自体（タスク自動化、スコープ限定のフォルダアクセス、結果の確認）は、新しい名前の下で同じ開発ラインです
+- **Msty Goは、固定された単一のサンドボックスではなく、複数の設定層でエージェントを制限します。** 許可するフォルダ、実行環境（ホストまたはコンテナ）、承認が必要な操作をユーザーが選びます。境界の厳しさはこの選択で決まります。
+- 許可フォルダ：各ルートは読み書き可または読み取り専用にでき、ブロックパターンで`.ssh`や`.env`などのパスを保護できます
+- 実行環境：ホストモードはコンピュータ上で直接動作し、コンテナモードはDockerまたはPodman（macOSではOrbStack）でより強く分離します
+- Network GuardとAirlockは外向きの通信を制限し、Rulesは操作のブロックやチェックの要求ができます
+- Approvalsはリスクの高い操作に確認を追加します。複数エージェントの実行ではMission Controlがまとめます
+- このレビューはMstyの公式ドキュメントに基づいています。PromptQuorumはMsty Goもその分離機能もテストしていません。セキュリティドキュメントは承認を有効にしておくよう勧めています。Beta 5の変更履歴にはBypass Allという設定も記載されているため、有効にする前に何が省略されるかを確認してください。
+- Msty Goはプライバシーと信頼性に問題はありませんか
+- **Mstyのプライバシーポリシーによると、Msty Goは利用状況分析やクラッシュのテレメトリをMstyに送りません。** Mstyを運営するCloudStack, LLCはライセンス情報を保持するとしており、セッションのデータは端末上か接続したシステムに残ります。
+- ローカルモデル：プロンプトは自分のコンピュータ上のモデルに送られます
+- クラウドモデル：選んだプロバイダーがプロンプト、関連するコンテキスト、添付ファイルを受け取ります
+- モバイル接続：Mstyによると、通信はリレーを経由し、エンドツーエンドで暗号化されます
+- ソースコード：Msty Goは非公開のため、これらの説明をコードで確認することはできません
+- これらは提供元の説明です。PromptQuorumはMsty Goを監査していません。
+- ドキュメントに記載されたローカル実行環境：Ollama、MLX、LLaMA.cpp
+- Goのプライバシーポリシーは、クラウドプロバイダーの例としてOpenAI、Anthropic、OpenRouterを挙げています
+- クラウドプロバイダーを使う場合、デスクトップアプリはプロンプト、関連するコンテキスト、添付ファイルをそのプロバイダーに送ります。お使いのバージョンの選択肢はSettings > Model Providersで確認してください。
+- **Msty Goは専用のiOS/Androidアプリを通じて、エンドツーエンド暗号化されたエージェント管理をモバイルにもたらします（Mstyによる）。** これにより、作業をリモートで監視・指示できます——デスクトップマシン上でMsty Goが実行しているタスクを、そのマシンの前にいなくても確認・指示できます。
+- エージェントタスクをリモートで管理するためのエンドツーエンド暗号化された接続（Mstyによる）
+- モバイルアプリは操作用の画面です。コンピュータを起動したまま、Msty Goのデスクトップアプリを実行しておく必要があります。ペアリングはQRコードで行います。iOSアプリは無料でダウンロードでき、iOS 17以降が必要です。MstyはiOSとAndroidのアプリを2026年9月11日に発表しました。
+- 音声認識は音声をクラウドサービスに送信するのではなく、ローカルで実行されます（Mstyによる）
+- **Msty GoはmacOS、Windows、Linux向けに提供されており、Mstyは利用を無料ベータとしています。** バージョン1.0.0は2026年9月22日付です。アプリの最終更新は2026年11月3日（1.1.0 Beta 5、ベータチャンネル）です。
+- デスクトップ版のインストーラー：macOS（Apple Siliconのみ）、Windows x64、Linux（.debとAppImage）。モバイルはiOSとAndroid
+- 最終更新：2026年11月3日の1.1.0 Beta 5。Mstyは直近3か月以内に更新を公開しています
+- 商用、チーム、企業での利用には、別途の書面または有料の条件が必要になる場合があります。チームや企業向けの価格は公表されていません
+- Mstyのダウンロードページには最小システム要件の記載がなく、Windows 10などどのWindowsに対応するかも示されていません。アプリの利用を前提に計画する前に、msty.ai/goで確認してください。
+- Msty Goが自分に合うかどうかは、ローカルでの制御とフォルダ制限を備えた自律型タスクエージェントを求めているか、そしてベータソフトウェアの利用に抵抗がないかによります。
+- 無料アクセスがベータとされ、規約で実験的とされているソフトウェアでも抵抗がない方
+- 確定した商用条件が必要な方。Goの規約は、本アプリを現状のまま提供する実験的なツールとしています
+- 第三者監査を受けた分離の保証が必要な方。このレビューでは公表されたものは見つからず、分離のテストもしていません
+- チームや商用向けの公表価格が必要な方。Mstyはこれらのプランを予定としています
+- 無料のベータ利用は個人の非商用利用向けです。Goの規約では、商用、チーム、企業での利用には別途の書面または有料の条件が必要になる場合があるため、仕事で使う前に確認してください。
+- Msty Goはエージェントをユーザーのコンピュータ上で実行します。Ollama、MLX、LLaMA.cppなどのローカル環境を使えば、モデルもローカルで動きます。クラウドプロバイダーを使う場合、プロンプトと関連するコンテキストはそのプロバイダーに送られます。
+- フォルダの制限、機密パスのブロック、通信の制限、承認の要求、DockerやPodmanのコンテナでの実行ができます。どこまで守られるかは設定次第です。PromptQuorumはこれらをテストしていません。
+- デスクトップ版はApple Silicon Mac、Windows x64、Linux（.debとAppImage）向けのインストーラーがあります。iOSとAndroidのアプリで、離れた場所からエージェントを確認し指示できます。
+- 利用は無料ベータとされ、Goの規約ではベータ期間中の個人の非商用利用は無料です。商用やチームでの利用には別途の有料条件が必要になる場合があり、チーム価格は公表されていません。
+- はい。iOSとAndroid向けのMsty Goアプリは、エンドツーエンド暗号化されたリレーでデスクトップに接続し、チャットの継続やエージェントの進行確認ができます。コンピュータを起動し、Msty Goを実行しておく必要があります（Mstyによる）。
+- Msty GoはWindows 10で動きますか。
+- MstyはWindows x64のインストーラーを提供していますが、ダウンロードページに対応するWindowsのバージョンは記載されていません。Windows 10で頼る前にMstyに確認してください。
+- Msty GoはCloudStack, LLCのクローズドソースのソフトウェアです。プライバシーポリシーによると、Goは利用状況分析やクラッシュのテレメトリをMstyに送りません。規約は実験的で現状のまま提供としており、PromptQuorumはテストも監査もしていません。
+- 変更履歴の最新項目は、ベータチャンネルの1.1.0 Beta 5（2026年11月3日）です。バージョン1.0.0は2026年9月22日付です。
+- 製品ページ：範囲を区切ったエージェント、フォルダ単位のアクセス、Mission Control、Memory Bank、Playbooks、インストーラー。
+- https://msty.ai/resources/changelog/go/
+- 1.0.0と1.1.0 Beta 5を含む日付付きのバージョン履歴。
+- Goの無料ベータ利用。チーム・企業向けプランは予定として掲載。
+- Msty AIの利用規約（個人利用と商用利用に関するGoの規定を含む）。
+- https://msty.ai/privacy/go/
+- モバイル遠隔操作、クラウドAIプロバイダー、データの扱い。
+- https://docs.msty.ai/go/security
+- 許可フォルダ、ブロックパターン、Network Guard、Airlock、承認。
+- https://msty.ai/resources/blog/msty-go-now-available-on-ios-and-android/
+- Msty Go on iOS and Android
+- https://msty.ai/products/go
+- macOS、Windows、Linux向けインストーラー。
+- 正在为个人或团队工作流评估本地优先的AI任务自动化代理的开发者和高级用户
+- Msty Go 是在你自己电脑上执行多步骤任务的 AI 代理应用，支持文件夹限制和操作审批。桌面端提供免费测试版访问，另有 iOS 和 Android 应用。
+- **Msty Go 是 Msty 开发商推出的代理应用，在你自己的电脑上执行多步骤任务。** 你设定目标，并指定它可以使用的文件夹和工具；审批节点和可选的 Docker 或 Podman 隔离进一步设限。它支持本地或云端模型，运行于 Apple Silicon Mac、Windows x64 和 Linux，另有 iOS 和 Android 配套应用，Msty 将其访问方式标为免费测试版。
+- Msty Go 是桌面聊天应用 Msty 同一家公司推出的代理应用，但两者是不同的产品。Msty 用于与模型聊天；Msty Go 在你允许的文件夹和工具范围内执行多步骤任务，带有审批节点，可使用本地或云端模型。
+- 在自己的电脑上运行，按文件夹限制访问，设有审批节点，并可选用容器隔离
+- 1.0.0 版标注日期为2026年9月22日；最新条目是测试通道的 1.1.0 Beta 5，日期为2026年11月3日
+- 专用iOS/Android应用支持端到端加密的远程代理监控与指挥（据 Msty 称）
+- 提供适用于 Apple Silicon Mac、Windows x64 和 Linux 的桌面版；Msty 将访问方式标为免费测试版，供个人非商业使用
+- Msty Go 是 Msty 开发商推出的代理应用，在你允许的文件夹和工具范围内于本机执行多步骤任务，支持本地或云端模型，在 macOS、Windows 和 Linux 上为个人使用提供免费测试版访问，并有 iOS 和 Android 配套应用。
+- 不像在 Msty 里那样来回聊天，你给 Msty Go 一个目标，并指定它能用哪些文件夹和工具。它按步骤推进，在你的设置要求时请求批准，你也可以用手机查看进度。
+- 访问范围和审批规则由你设定；风险较高的操作可以要求在任务执行中由你确认
+- 文件夹白名单和屏蔽路径限制访问；容器模式（Docker 或 Podman）隔离更强，主机模式则直接在你的电脑上运行
+- 专用iOS/Android应用将端到端加密的代理管理带到移动端,让你可以远程监控并指挥工作（据 Msty 称）
+- Msty 将访问方式标为免费测试版；Go 条款规定测试期间个人非商业使用免费
+- 自主性指的是它如何推进任务；能访问什么取决于你配置的文件夹、工具和运行环境
+- 限制程度取决于你的配置。Msty Go 也可以让代理直接在你的电脑上运行（主机模式），并在 macOS 和 Windows 上提供可选的 Computer Use，让代理操作桌面，请谨慎选择这些设置。
+- **Msty Go 在单次代理任务之外，还提供面向重复性工作的工具。** Msty 在产品页面和文档中列出以下功能。
+- Mission Control 把较大的任务分给多个辅助代理，并集中显示审批与结果
+- Memory Bank 保留任务上下文，并在多次运行间保存决定和偏好
+- Playbooks 把成功的运行变成可重复的流程；任务可定时执行，也可设为斜杠命令
+- 可选渠道包括 Discord、Telegram、WhatsApp 和 Msty Go 手机通道
+- 功能描述来自 Msty，PromptQuorum 尚未测试。
+- 专用iOS/Android应用,端到端加密（据 Msty 称）
+- 产品本身（任务自动化、限定范围的文件夹访问权限、结果审查）在新名称下仍是同一条开发线
+- **Msty Go 通过多层设置限制代理，而不是依靠单一固定的沙盒。** 你选择允许的文件夹、运行环境（主机或容器）以及哪些操作需要审批。边界有多严，取决于这些选择。
+- 允许的文件夹：每个根目录可设为读写或只读，屏蔽规则可保护 `.ssh`、`.env` 等路径
+- 运行环境：主机模式直接在电脑上运行；容器模式使用 Docker 或 Podman（macOS 上支持 OrbStack），隔离更强
+- Network Guard 和 Airlock 限制对外网络访问，Rules 可阻止操作或要求检查
+- Approvals 为风险较高的操作增加确认步骤；多代理运行时由 Mission Control 汇总
+- 本评测基于 Msty 的官方文档。PromptQuorum 尚未测试 Msty Go 及其隔离功能。安全文档建议保持审批开启；Beta 5 更新日志还提到 Bypass All 设置，启用前请确认它会跳过哪些步骤。
+- **Msty 的隐私政策称，Msty Go 不向 Msty 发送使用分析或崩溃遥测数据。** Msty 背后的公司 CloudStack, LLC 表示会保存许可证信息，而会话数据留在你的设备或你所连接的系统中。
+- 云端模型：你选择的提供商会收到提示词、相关上下文和附件
+- 手机访问：据 Msty 称，流量经由中继，并采用端到端加密
+- 源代码：Msty Go 为闭源软件，无法通过代码核实上述说法
+- 以上是厂商自己的说明。PromptQuorum 尚未审计 Msty Go。
+- 文档中列出的本地运行环境：Ollama、MLX 和 LLaMA.cpp
+- Go 隐私政策列举的云端提供商包括 OpenAI、Anthropic 和 OpenRouter
+- 使用云端提供商时，桌面应用会把提示词、相关上下文和附件发送给该提供商。可在 Settings > Model Providers 查看你所用版本的选项。
+- **Msty Go通过专用的iOS/Android应用,将端到端加密的代理管理带到移动端（据 Msty 称）。** 这让你可以远程监控并指挥工作——查看Msty Go在你的桌面机器上运行的任务,并对其进行指挥,而无需守在那台机器旁。
+- 用于远程管理代理任务的端到端加密连接（据 Msty 称）
+- 手机应用只是控制端：你的电脑必须保持开机，并运行 Msty Go 桌面应用。通过二维码配对。iOS 应用可免费下载，需要 iOS 17 或更高版本；Msty 于2026年9月11日宣布推出 iOS 和 Android 应用。
+- **Msty Go 可用于 macOS、Windows 和 Linux，Msty 将访问方式标为免费测试版。** 1.0.0 版标注日期为2026年9月22日。应用最后一次更新是2026年11月3日（1.1.0 Beta 5，测试通道）。
+- 桌面安装包：macOS（仅 Apple Silicon）、Windows x64、Linux（.deb 和 AppImage）；手机端支持 iOS 和 Android
+- 最后更新：2026年11月3日的 1.1.0 Beta 5；Msty 在最近三个月内发布过更新
+- 商业、团队或企业使用可能需要另行签订书面或付费条款；团队和企业价格尚未公布
+- Msty 下载页面未列出最低系统要求，也未说明支持哪些 Windows 版本（例如 Windows 10）。在围绕该应用做计划前，请在 msty.ai/go 上核实。
+- Msty Go是否适合你,取决于你是否想要一个具备本地控制和文件夹限制的自主任务代理——以及你是否愿意使用测试版软件。
+- 你能接受一款免费访问标为测试版、条款称其为实验性的软件
+- 你需要明确稳定的商业条款：Go 条款称该应用是按现状提供的实验性工具
+- 你需要经第三方审计的隔离保证；本评测未发现公开的此类保证，也未测试隔离效果
+- 你需要公开的团队或商用定价：Msty 将这些方案列为规划中
+- 免费测试版访问仅限个人非商业使用。Go 条款指出，商业、团队或企业使用可能需要另行签订书面或付费条款，在工作中使用前请先确认。
+- Msty Go 在你的电脑上运行代理。使用 Ollama、MLX 或 LLaMA.cpp 等本地环境时，模型也在本地运行。使用云端提供商时，提示词和相关上下文会发送给该提供商。
+- 你可以限制文件夹、屏蔽敏感路径、限制网络访问、要求审批，并让代理在 Docker 或 Podman 容器中运行。这些控制取决于你的设置。PromptQuorum 尚未测试它们。
+- 桌面应用提供适用于 Apple Silicon Mac、Windows x64 和 Linux（.deb 与 AppImage）的安装包。iOS 和 Android 配套应用可远程查看和指挥代理。
+- 访问方式标为免费测试版，Go 条款规定测试期间个人非商业使用免费。商业或团队使用可能需要另行的付费条款；团队价格尚未公布。
+- 可以。iOS 和 Android 版 Msty Go 应用通过端到端加密的中继连接到桌面端，你可以继续对话并查看代理进度。电脑需保持开机并运行 Msty Go（据 Msty 称）。
+- Msty Go 能在 Windows 10 上运行吗？
+- Msty 提供 Windows x64 安装包，但下载页面未说明支持哪些 Windows 版本。在 Windows 10 上依赖它之前，请向 Msty 确认。
+- Msty Go 是 CloudStack, LLC 的闭源软件。其隐私政策称 Go 不向 Msty 发送使用分析或崩溃遥测数据。条款称其为实验性、按现状提供，PromptQuorum 尚未测试或审计。
+- 更新日志的最新条目是测试通道的 1.1.0 Beta 5，日期为2026年11月3日。1.0.0 版标注日期为2026年9月22日。
+- 产品页面：限定范围的代理、按文件夹授权访问、Mission Control、Memory Bank、Playbooks 和安装包。
+- https://msty.ai/resources/changelog/go/
+- 带日期的版本记录，包括 1.0.0 和 1.1.0 Beta 5。
+- Go 提供免费测试版访问；团队和企业方案列为规划中。
+- Msty AI 使用条款，含 Go 关于个人与商业使用的规定。
+- https://msty.ai/privacy/go/
+- Go 对手机远程控制、云端 AI 提供商和数据的处理方式。
+- https://docs.msty.ai/go/security
+- 允许的文件夹、屏蔽规则、Network Guard、Airlock 与审批。
+- https://msty.ai/resources/blog/msty-go-now-available-on-ios-and-android/
+- Msty Go on iOS and Android
+- https://msty.ai/products/go
+- 适用于 macOS、Windows 和 Linux 的安装包。
+- Desarrolladores y usuarios avanzados que evalúan un agente de IA local-first para automatización de tareas, para uso personal o en equipo
+- Msty Go, el agente de Msty IA, ejecuta tareas de varios pasos en tu equipo con límites de carpetas y aprobaciones. Beta gratis, con iOS y Android.
+- **Msty Go es una app de agentes de los creadores de Msty que ejecuta tareas de varios pasos en tu propio equipo.** Defines un objetivo y las carpetas y herramientas permitidas; las aprobaciones y el aislamiento opcional con Docker o Podman añaden límites. Funciona con modelos locales o en la nube, e
+- Msty Go es una app de agentes de la misma empresa que Msty, la app de chat de escritorio, pero es un producto distinto. Msty sirve para chatear con modelos; Msty Go ejecuta tareas de varios pasos dentro de las carpetas y herramientas que permitas, con aprobaciones y modelos locales o en la nube.
+- Se ejecuta en tu equipo con acceso limitado por carpetas, aprobaciones y aislamiento opcional en contenedor
+- La versión 1.0.0 es del 22 de septiembre de 2026; la entrada más reciente es la 1.1.0 Beta 5 del canal beta, del 3 de noviembre de 2026
+- Una app dedicada para iOS/Android añade gestión remota del agente cifrada de extremo a extremo (según Msty)
+- Versiones de escritorio para Mac con Apple Silicon, Windows x64 y Linux; Msty presenta el acceso como beta gratuita para uso personal no comercial
+- ¿Qué puede hacer Msty Go?
+- Msty Go es una app de agentes de los creadores de Msty que ejecuta tareas de varios pasos en tu equipo dentro de las carpetas y herramientas que permitas, funciona con modelos locales o en la nube, ofrece acceso beta gratuito para uso personal en macOS, Windows y Linux, y tiene apps para iOS y Andro
+- En lugar de conversar como en Msty, le das a Msty Go un objetivo e indicas qué carpetas y herramientas puede usar. Avanza paso a paso, pide tu aprobación donde tu configuración lo exige y puedes seguirlo desde el móvil.
+- Tú fijas los límites de acceso y las reglas de aprobación; las acciones de más riesgo pueden requerir tu confirmación durante la tarea
+- Las listas de carpetas permitidas y las rutas bloqueadas limitan el acceso; el modo contenedor (Docker o Podman) aísla más, y el modo host se ejecuta directamente en tu equipo
+- Una app dedicada para iOS/Android lleva la gestión del agente cifrada de extremo a extremo al móvil, para que puedas monitorear y dirigir el trabajo de forma remota (según Msty)
+- Msty presenta el acceso como beta gratuita; los términos de Go hacen gratuito el uso personal no comercial durante la beta
+- La autonomía se refiere a cómo avanza en la tarea; lo que puede alcanzar depende de las carpetas, herramientas y entorno que configures
+- Los límites dependen de tu configuración. Msty Go también puede ejecutar agentes directamente en tu equipo (modo host) y ofrece Computer Use opcional en macOS y Windows, que permite a un agente manejar el escritorio; elige estos ajustes con cuidado.
+- ¿Qué puede hacer Msty Go?
+- **Msty Go añade a la tarea del agente herramientas para el trabajo repetitivo.** Msty enumera estas funciones en la página del producto y en su documentación.
+- Mission Control reparte una tarea grande entre agentes auxiliares y reúne sus aprobaciones y resultados
+- Memory Bank conserva el contexto de la tarea y guarda decisiones y preferencias entre ejecuciones
+- Los Playbooks convierten una ejecución que funcionó en un flujo repetible; las tareas se pueden programar y lanzar con comandos slash
+- Servidores MCP, herramientas externas y extensiones de la comunidad añaden capacidades
+- Los canales opcionales incluyen Discord, Telegram, WhatsApp y la conexión móvil de Msty Go
+- Las descripciones de funciones son de Msty; PromptQuorum no las ha probado.
+- App dedicada iOS/Android, cifrada de extremo a extremo (según Msty)
+- El producto en sí (automatización de tareas, acceso limitado a carpetas, revisión de resultados) es la misma línea de desarrollo bajo el nuevo nombre
+- **Msty Go limita a un agente con varias capas de ajustes, no con un único sandbox fijo.** Tú eliges las carpetas permitidas, el entorno de ejecución (host o contenedor) y qué acciones necesitan aprobación. Lo estricto del límite depende de esas decisiones.
+- Carpetas permitidas: cada raíz puede ser de lectura/escritura o solo lectura, y los patrones bloqueados protegen rutas como `.ssh` o `.env`
+- Ejecución: el modo host corre directamente en tu equipo; el modo contenedor usa Docker o Podman (OrbStack en macOS) para un aislamiento mayor
+- Network Guard y Airlock restringen las conexiones salientes, y las Rules pueden bloquear acciones o exigir comprobaciones
+- Las aprobaciones añaden confirmaciones para acciones de riesgo; Mission Control las reúne en ejecuciones con varios agentes
+- Esta review se basa en la documentación de Msty. PromptQuorum no ha probado Msty Go ni su aislamiento. La documentación de seguridad aconseja mantener las aprobaciones activas; el registro de la Beta 5 menciona además un ajuste Bypass All; comprueba qué omite antes de activarlo.
+- ¿Es Msty Go privado y fiable?
+- **La política de privacidad de Msty dice que Msty Go no envía a Msty analíticas de uso ni telemetría de fallos.** CloudStack, LLC, la empresa detrás de Msty, afirma que conserva datos de licencia, mientras que los datos de sesión permanecen en tu dispositivo o en los sistemas que conectes.
+- Modelos locales: los prompts van al modelo de tu propio equipo
+- Modelos en la nube: el proveedor elegido recibe el prompt, el contexto relevante y los adjuntos
+- Acceso móvil: el tráfico pasa por un relay y va cifrado de extremo a extremo, según Msty
+- Código fuente: Msty Go es de código cerrado, así que estas afirmaciones no se pueden comprobar en el código
+- Son declaraciones del propio proveedor. PromptQuorum no ha auditado Msty Go.
+- Entornos locales citados en la documentación: Ollama, MLX y LLaMA.cpp
+- La política de privacidad de Go cita entre los proveedores en la nube a OpenAI, Anthropic y OpenRouter
+- Con un proveedor en la nube, la app de escritorio le envía el prompt, el contexto relevante y los adjuntos. Consulta Settings > Model Providers para ver las opciones de tu versión.
+- **Msty Go lleva la gestión del agente cifrada de extremo a extremo al móvil a través de una app dedicada para iOS/Android (según Msty).** Esto te permite monitorear y dirigir el trabajo de forma remota: revisar una tarea que Msty Go está ejecutando en tu equipo de escritorio y dirigirla, sin estar f
+- Conexión cifrada de extremo a extremo para gestionar tareas del agente de forma remota (según Msty)
+- La app móvil es un control remoto: tu equipo debe seguir encendido con la app de escritorio de Msty Go abierta. La vinculación se hace con un código QR. La app de iOS se descarga gratis y requiere iOS 17 o posterior; Msty anunció las apps para iOS y Android el 11 de septiembre de 2026.
+- La conversión de voz a texto se ejecuta en local en lugar de enviar el audio a un servicio en la nube (según Msty)
+- **Msty Go está disponible para macOS, Windows y Linux, y Msty presenta el acceso como beta gratuita.** La versión 1.0.0 es del 22 de septiembre de 2026. La última actualización de la app es del 3 de noviembre de 2026 (1.1.0 Beta 5, canal beta).
+- Instaladores de escritorio: macOS (solo Apple Silicon), Windows x64, Linux (.deb y AppImage); apps móviles para iOS y Android
+- Última actualización: 1.1.0 Beta 5 del 3 de noviembre de 2026; Msty ha publicado novedades en los últimos tres meses
+- Coste: el uso personal no comercial es gratuito durante la beta
+- El uso comercial, en equipo o empresarial puede requerir condiciones escritas o de pago aparte; no hay precios publicados para equipos ni empresas
+- La página de descargas de Msty no indica requisitos mínimos, ni qué versiones de Windows, como Windows 10, son compatibles. Consulta msty.ai/go antes de planificar en torno a la app.
+- Que Msty Go encaje depende de si quieres un agente de tareas autónomo con control local y límites de carpetas, y de si te sientes cómodo ejecutando software beta.
+- no te importa usar software cuyo acceso gratuito se etiqueta como beta y que sus términos describen como experimental
+- necesitas condiciones comerciales asentadas: los términos de Go describen una herramienta experimental entregada tal cual
+- necesitas garantías de aislamiento auditadas por terceros; esta review no ha encontrado ninguna publicada ni ha probado el aislamiento
+- necesitas precios publicados para equipos o uso comercial: Msty presenta esos planes como previstos
+- Error 4: dar por hecho que el acceso beta gratuito cubre también el uso profesional
+- El acceso beta gratuito es para uso personal no comercial. Los términos de Go indican que el uso comercial, en equipo o empresarial puede requerir condiciones escritas o de pago aparte, así que compruébalo antes de usarlo en el trabajo.
+- ¿Qué es Msty Go, el agente de Msty IA?
+- Msty Go ejecuta sus agentes en tu equipo. Con un entorno local como Ollama, MLX o LLaMA.cpp, el modelo también corre en local. Con un proveedor en la nube, los prompts y el contexto relevante se envían a ese proveedor.
+- Puedes limitar carpetas, bloquear rutas sensibles, restringir la red, exigir aprobaciones y ejecutar agentes en un contenedor Docker o Podman. Estos controles dependen de tus ajustes. PromptQuorum no los ha probado.
+- La app de escritorio tiene instaladores para Mac con Apple Silicon, Windows x64 y Linux (.deb y AppImage). Las apps para iOS y Android permiten seguir y dirigir los agentes a distancia.
+- El acceso figura como beta gratuita, y los términos de Go hacen gratuito el uso personal no comercial durante la beta. El uso comercial o en equipo puede requerir condiciones de pago aparte; no hay precio de equipo publicado.
+- Sí. La app Msty Go para iOS y Android se conecta a tu escritorio mediante un relay cifrado de extremo a extremo, así puedes continuar chats y revisar el avance de los agentes. El equipo debe seguir encendido con Msty Go en marcha (según Msty).
+- ¿Msty Go funciona en Windows 10?
+- Msty ofrece un instalador Windows x64, pero su página de descargas no indica qué versiones de Windows son compatibles. Consúltalo con Msty antes de contar con él en Windows 10.
+- Msty Go es software de código cerrado de CloudStack, LLC. Su política de privacidad dice que Go no envía a Msty analíticas de uso ni telemetría de fallos. Los términos lo describen como experimental y entregado tal cual; PromptQuorum no lo ha probado ni auditado.
+- ¿Cuándo se actualizó Msty Go por última vez?
+- La entrada más reciente del registro de cambios es la 1.1.0 Beta 5 del 3 de noviembre de 2026, en el canal beta. La versión 1.0.0 es del 22 de septiembre de 2026.
+- La página del producto: agentes acotados, acceso limitado a carpetas, Mission Control, Memory Bank, Playbooks e instaladores.
+- https://msty.ai/resources/changelog/go/
+- Historial de versiones con fechas, incluidas la 1.0.0 y la 1.1.0 Beta 5.
+- Acceso beta gratuito para Go; planes de equipo y empresa anunciados como previstos.
+- Términos de Msty AI, con las reglas de Go sobre uso personal y comercial.
+- https://msty.ai/privacy/go/
+- Cómo trata Go el control móvil, los proveedores de IA en la nube y los datos.
+- https://docs.msty.ai/go/security
+- Carpetas permitidas, patrones bloqueados, Network Guard, Airlock y aprobaciones.
+- https://msty.ai/resources/blog/msty-go-now-available-on-ios-and-android/
+- Msty Go on iOS and Android
+- Anuncio de las apps móviles y funcionamiento de la vinculación.
+- https://msty.ai/products/go
+- Instaladores para macOS, Windows y Linux.
+- Desenvolvedores e usuários avançados avaliando um agente de IA local-first para automação de tarefas, para uso pessoal ou em equipe
+- O Msty Go executa tarefas de várias etapas de um agente de IA no seu computador, com limites de pastas e aprovações. Beta grátis, com iOS e Android.
+- **O Msty Go é um app de agentes dos criadores do Msty que executa tarefas de várias etapas no seu próprio computador.** Você define um objetivo e as pastas e ferramentas permitidas; etapas de aprovação e isolamento opcional com Docker ou Podman acrescentam limites. Ele funciona com modelos locais ou
+- O Msty Go é um app de agentes da mesma empresa do Msty, o app de chat para desktop, mas é um produto separado. O Msty serve para conversar com modelos; o Msty Go executa tarefas de várias etapas dentro das pastas e ferramentas permitidas, com aprovações e modelos locais ou na nuvem.
+- Roda no seu computador com acesso limitado por pasta, etapas de aprovação e isolamento opcional em contêiner
+- A versão 1.0.0 é de 22 de setembro de 2026; a entrada mais recente é a 1.1.0 Beta 5 do canal beta, de 3 de novembro de 2026
+- Um app dedicado para iOS/Android traz gerenciamento remoto do agente com criptografia de ponta a ponta (segundo a Msty)
+- Versões para desktop em Macs com Apple Silicon, Windows x64 e Linux; a Msty apresenta o acesso como beta gratuito para uso pessoal não comercial
+- O Msty Go é um app de agentes dos criadores do Msty que executa tarefas de várias etapas no seu computador dentro das pastas e ferramentas permitidas, funciona com modelos locais ou na nuvem, oferece acesso beta gratuito para uso pessoal no macOS, Windows e Linux e tem apps para iOS e Android.
+- Em vez de conversar como no Msty, você dá um objetivo ao Msty Go e diz quais pastas e ferramentas ele pode usar. Ele avança pelas etapas, pede sua aprovação quando suas configurações exigem, e você acompanha pelo celular.
+- Você define os limites de acesso e as regras de aprovação; ações de maior risco podem exigir sua confirmação durante a tarefa
+- Listas de pastas permitidas e caminhos bloqueados limitam o acesso; o modo contêiner (Docker ou Podman) isola mais, e o modo host roda direto no seu computador
+- Um app dedicado para iOS/Android traz gerenciamento de agente com criptografia de ponta a ponta para o celular, para que você possa monitorar e direcionar o trabalho remotamente (segundo a Msty)
+- A Msty apresenta o acesso como beta gratuito; os termos do Go tornam gratuito o uso pessoal não comercial durante o beta
+- A autonomia diz respeito a como ele avança na tarefa; o que ele alcança depende das pastas, ferramentas e do ambiente que você configurar
+- Os limites dependem da sua configuração. O Msty Go também pode executar agentes direto no computador (modo host) e oferece Computer Use opcional no macOS e no Windows, que permite a um agente operar a área de trabalho; escolha essas opções com cuidado.
+- **O Msty Go acrescenta à tarefa do agente ferramentas para o trabalho repetido.** A Msty lista estas funções na página do produto e na documentação.
+- O Mission Control divide uma tarefa maior entre agentes auxiliares e reúne aprovações e resultados
+- O Memory Bank mantém o contexto da tarefa e salva decisões e preferências entre execuções
+- Os Playbooks transformam uma execução que deu certo em fluxo repetível; tarefas podem ser agendadas e acionadas por comandos slash
+- Servidores MCP, ferramentas externas e extensões da comunidade ampliam as capacidades
+- Os canais opcionais incluem Discord, Telegram, WhatsApp e a rota móvel do Msty Go
+- As descrições das funções são da Msty; a PromptQuorum não as testou.
+- App dedicado iOS/Android, criptografado de ponta a ponta (segundo a Msty)
+- O produto em si (automação de tarefas, acesso limitado a pastas, revisão de resultados) é a mesma linha de desenvolvimento sob o novo nome
+- **O Msty Go limita um agente por várias camadas de configuração, e não por um único sandbox fixo.** Você escolhe as pastas permitidas, o ambiente de execução (host ou contêiner) e quais ações exigem aprovação. O rigor do limite depende dessas escolhas.
+- Pastas permitidas: cada raiz pode ser leitura/escrita ou somente leitura, e padrões bloqueados protegem caminhos como `.ssh` ou `.env`
+- Execução: o modo host roda direto no computador; o modo contêiner usa Docker ou Podman (OrbStack no macOS) para um isolamento mais forte
+- Network Guard e Airlock restringem o acesso de saída à rede, e as Rules podem bloquear ações ou exigir verificações
+- As aprovações acrescentam confirmações para ações de risco; o Mission Control as reúne em execuções com vários agentes
+- Esta review se baseia na documentação da Msty. A PromptQuorum não testou o Msty Go nem o isolamento. A documentação de segurança recomenda manter as aprovações ativas; o changelog da Beta 5 também cita uma configuração Bypass All; verifique o que ela ignora antes de ativar.
+- O Msty Go é privado e confiável?
+- **A política de privacidade da Msty diz que o Msty Go não envia à Msty análises de uso nem telemetria de falhas.** A CloudStack, LLC, empresa por trás da Msty, afirma guardar dados de licença, enquanto os dados de sessão ficam no seu dispositivo ou nos sistemas que você conectar.
+- Modelos locais: os prompts vão para o modelo no seu próprio computador
+- Modelos na nuvem: o provedor escolhido recebe o prompt, o contexto relevante e os anexos
+- Acesso móvel: o tráfego passa por um relay e é criptografado de ponta a ponta, segundo a Msty
+- Código-fonte: o Msty Go é de código fechado, então essas declarações não podem ser verificadas no código
+- São declarações do próprio fornecedor. A PromptQuorum não auditou o Msty Go.
+- Ambientes locais citados na documentação: Ollama, MLX e LLaMA.cpp
+- A política de privacidade do Go cita, entre os provedores na nuvem, OpenAI, Anthropic e OpenRouter
+- Com um provedor na nuvem, o app de desktop envia a ele o prompt, o contexto relevante e os anexos. Veja em Settings > Model Providers as opções da sua versão.
+- **O Msty Go traz gerenciamento de agente com criptografia de ponta a ponta para o celular por meio de um app dedicado para iOS/Android (segundo a Msty).** Isso permite monitorar e direcionar o trabalho remotamente — verificando uma tarefa que o Msty Go está executando no seu computador desktop, e di
+- Conexão criptografada de ponta a ponta para gerenciar tarefas do agente remotamente (segundo a Msty)
+- O app móvel é um controle remoto: o computador precisa ficar ligado, com o app de desktop do Msty Go em execução. O pareamento é feito por QR code. O app para iOS é gratuito para baixar e exige iOS 17 ou superior; a Msty anunciou os apps para iOS e Android em 11 de setembro de 2026.
+- A conversão de voz em texto roda localmente, em vez de enviar áudio para um serviço na nuvem (segundo a Msty)
+- **O Msty Go está disponível para macOS, Windows e Linux, e a Msty apresenta o acesso como beta gratuito.** A versão 1.0.0 é de 22 de setembro de 2026. A última atualização do app é de 3 de novembro de 2026 (1.1.0 Beta 5, canal beta).
+- Instaladores de desktop: macOS (somente Apple Silicon), Windows x64, Linux (.deb e AppImage); apps móveis para iOS e Android
+- Última atualização: 1.1.0 Beta 5, de 3 de novembro de 2026; a Msty publicou atualizações nos últimos três meses
+- Custo: o uso pessoal não comercial é gratuito durante o beta
+- Uso comercial, em equipe ou corporativo pode exigir termos escritos ou pagos à parte; não há preços publicados para equipes nem empresas
+- A página de download da Msty não informa requisitos mínimos, nem quais versões do Windows, como o Windows 10, são compatíveis. Confira msty.ai/go antes de planejar em torno do app.
+- Se o Msty Go é adequado depende de você querer um agente de tarefas autônomo com controle local e limites de pastas — e de estar confortável em rodar software beta.
+- não se importa em usar um software cujo acesso gratuito é rotulado como beta e que os termos descrevem como experimental
+- precisa de condições comerciais consolidadas: os termos do Go descrevem uma ferramenta experimental fornecida no estado em que se encontra
+- precisa de garantias de isolamento auditadas por terceiros; esta review não encontrou nenhuma publicada e não testou o isolamento
+- precisa de preços publicados para equipes ou uso comercial: a Msty apresenta esses planos como previstos
+- Erro 4: presumir que o acesso beta gratuito também cobre o uso profissional
+- O acesso beta gratuito vale para uso pessoal não comercial. Os termos do Go informam que o uso comercial, em equipe ou corporativo pode exigir termos escritos ou pagos à parte; verifique antes de usar no trabalho.
+- O Msty Go executa os agentes no seu computador. Com um ambiente local como Ollama, MLX ou LLaMA.cpp, o modelo também roda localmente. Com um provedor na nuvem, os prompts e o contexto relevante são enviados a ele.
+- Você pode limitar pastas, bloquear caminhos sensíveis, restringir a rede, exigir aprovações e rodar agentes em um contêiner Docker ou Podman. Esses controles dependem das suas configurações. A PromptQuorum não os testou.
+- O app de desktop tem instaladores para Macs com Apple Silicon, Windows x64 e Linux (.deb e AppImage). Os apps para iOS e Android permitem acompanhar e orientar os agentes à distância.
+- O acesso aparece como beta gratuito, e os termos do Go tornam gratuito o uso pessoal não comercial durante o beta. Uso comercial ou em equipe pode exigir termos pagos à parte; não há preço para equipes publicado.
+- Sim. O app Msty Go para iOS e Android se conecta ao seu desktop por um relay com criptografia de ponta a ponta, permitindo continuar conversas e ver o andamento dos agentes. O computador precisa ficar ligado com o Msty Go rodando (segundo a Msty).
+- O Msty Go funciona no Windows 10?
+- A Msty oferece um instalador Windows x64, mas a página de download não informa quais versões do Windows são compatíveis. Confirme com a Msty antes de depender dele no Windows 10.
+- O Msty Go é um software de código fechado da CloudStack, LLC. A política de privacidade diz que o Go não envia à Msty análises de uso nem telemetria de falhas. Os termos o descrevem como experimental e sem garantias; a PromptQuorum não o testou nem auditou.
+- Quando o Msty Go foi atualizado pela última vez?
+- A entrada mais recente do changelog é a 1.1.0 Beta 5, de 3 de novembro de 2026, no canal beta. A versão 1.0.0 é de 22 de setembro de 2026.
+- A página do produto: agentes com limites, acesso por pasta, Mission Control, Memory Bank, Playbooks e instaladores.
+- https://msty.ai/resources/changelog/go/
+- Histórico de versões com datas, incluindo a 1.0.0 e a 1.1.0 Beta 5.
+- Acesso beta gratuito ao Go; planos para equipes e empresas listados como previstos.
+- Termos da Msty AI, com as regras do Go sobre uso pessoal e comercial.
+- https://msty.ai/privacy/go/
+- Como o Go trata o controle móvel, provedores de IA na nuvem e dados.
+- https://docs.msty.ai/go/security
+- Pastas permitidas, padrões bloqueados, Network Guard, Airlock e aprovações.
+- https://msty.ai/resources/blog/msty-go-now-available-on-ios-and-android/
+- Msty Go on iOS and Android
+- Anúncio dos apps móveis e funcionamento do pareamento.
+- https://msty.ai/products/go
+- Instaladores para macOS, Windows e Linux.
+- المطورون والمستخدمون المتقدمون الذين يقيّمون وكيل ذكاء اصطناعي محلي أولًا لأتمتة المهام، للاستخدام الشخصي أو الجماعي
+- ينفّذ Msty Go مهام وكيل ذكاء اصطناعي متعددة الخطوات على حاسوبك، مع حدود للمجلدات وموافقات. وصول تجريبي مجاني، وتطبيقان لـ iOS وAndroid.
+- **Msty Go تطبيق وكلاء من مطوّري Msty ينفّذ مهام متعددة الخطوات على حاسوبك.** تحدد الهدف والمجلدات والأدوات المسموح بها؛ وتضيف نقاط الموافقة والعزل الاختياري عبر Docker أو Podman حدودًا إضافية. يعمل مع النماذج المحلية أو السحابية على أجهزة Mac بمعالج Apple Silicon وعلى Windows x64 وLinux، وله تطبيقان
+- Msty Go تطبيق وكلاء من الشركة نفسها المطوّرة لتطبيق المحادثة المكتبي Msty، لكنه منتج مستقل. Msty مخصص للمحادثة مع النماذج، أما Msty Go فينفّذ مهام متعددة الخطوات ضمن المجلدات والأدوات المسموح بها، مع نقاط موافقة، بنماذج محلية أو سحابية.
+- يعمل على حاسوبك بوصول محدد بالمجلدات ونقاط موافقة وعزل اختياري داخل حاوية
+- الإصدار 1.0.0 مؤرخ في 22 سبتمبر 2026، وأحدث إدخال هو 1.1.0 Beta 5 في القناة التجريبية بتاريخ 3 نوفمبر 2026
+- يضيف تطبيق مخصص لـ iOS/Android إدارة عن بُعد للوكيل مشفّرة من طرف إلى طرف (بحسب Msty)
+- نسخ مكتبية لأجهزة Mac بمعالج Apple Silicon وWindows x64 وLinux؛ وتصف Msty الوصول بأنه تجريبي مجاني للاستخدام الشخصي غير التجاري
+- Msty Go تطبيق وكلاء من مطوّري Msty ينفّذ مهام متعددة الخطوات على حاسوبك ضمن المجلدات والأدوات المسموح بها، ويعمل مع النماذج المحلية أو السحابية، ويتيح وصولًا تجريبيًا مجانيًا للاستخدام الشخصي على macOS وWindows وLinux، وله تطبيقان لـ iOS وAndroid.
+- بدلًا من المحادثة المتبادلة كما في Msty، تعطي Msty Go هدفًا وتحدد المجلدات والأدوات التي يمكنه استخدامها. ينجز الخطوات، ويطلب موافقتك حيث تقتضي إعداداتك، ويمكنك المتابعة من هاتفك.
+- أنت تضع حدود الوصول وقواعد الموافقة؛ ويمكن أن تتطلب الإجراءات الأعلى خطورة تأكيدك أثناء تنفيذ المهمة
+- قوائم المجلدات المسموحة والمسارات المحظورة تقيّد الوصول؛ ووضع الحاوية (Docker أو Podman) يضيف عزلًا، أما وضع المضيف فيعمل مباشرة على حاسوبك
+- يضيف تطبيق مخصص لـ iOS/Android إدارة وكيل مشفّرة من طرف إلى طرف على الجوال، لمراقبة العمل وتوجيهه عن بُعد (بحسب Msty)
+- تصف Msty الوصول بأنه تجريبي مجاني؛ وتجعل شروط Go الاستخدام الشخصي غير التجاري مجانيًا خلال المرحلة التجريبية
+- تتعلق الاستقلالية بطريقة إنجاز المهمة، أما ما يمكن للوكيل الوصول إليه فيتوقف على المجلدات والأدوات وبيئة التشغيل التي تضبطها
+- تتوقف الحدود على إعداداتك. يمكن لـ Msty Go أيضًا تشغيل الوكلاء مباشرة على حاسوبك (وضع المضيف)، ويوفر خاصية Computer Use الاختيارية على macOS وWindows التي تتيح للوكيل التحكم في سطح المكتب، لذا اختر هذه الإعدادات بعناية.
+- **يضيف Msty Go إلى مهمة الوكيل أدوات للعمل المتكرر.** تذكر Msty هذه الميزات في صفحة المنتج وفي وثائقها.
+- يوزّع Mission Control المهمة الكبيرة على وكلاء مساعدين ويعرض الموافقات والنتائج في مكان واحد
+- تحفظ Memory Bank سياق المهمة وتخزّن القرارات والتفضيلات بين مرات التشغيل
+- تحوّل Playbooks التشغيل الناجح إلى سير عمل قابل للتكرار، ويمكن جدولة المهام واستدعاؤها بأوامر slash
+- تضيف خوادم MCP والأدوات الخارجية وامتدادات المجتمع قدرات جديدة
+- تشمل القنوات الاختيارية Discord وTelegram وWhatsApp ومسار الهاتف الخاص بـ Msty Go
+- أوصاف الميزات من Msty، ولم تختبرها PromptQuorum.
+- تطبيق مخصص لـ iOS/Android، مشفّر من طرف إلى طرف (بحسب Msty)
+- المنتج نفسه (أتمتة المهام، الوصول محدود النطاق للمجلدات، مراجعة النتائج) هو نفس خط التطوير تحت الاسم الجديد
+- **يقيّد Msty Go الوكيل بطبقات من الإعدادات لا ببيئة معزولة واحدة ثابتة.** أنت تختار المجلدات المسموحة وبيئة التشغيل (المضيف أو الحاوية) والإجراءات التي تحتاج إلى موافقة. ومدى إحكام الحدود يتوقف على هذه الاختيارات.
+- المجلدات المسموحة: يمكن أن يكون كل جذر للقراءة والكتابة أو للقراءة فقط، وتحمي الأنماط المحظورة مسارات مثل `.ssh` أو `.env`
+- التشغيل: وضع المضيف يعمل مباشرة على حاسوبك، ووضع الحاوية يستخدم Docker أو Podman (وOrbStack على macOS) لعزل أقوى
+- يقيّد Network Guard وAirlock الاتصالات الخارجة، ويمكن لـ Rules حظر إجراءات أو اشتراط فحوص
+- تضيف Approvals تأكيدًا للإجراءات الأعلى خطورة، ويجمعها Mission Control عند تشغيل عدة وكلاء
+- تستند هذه المراجعة إلى وثائق Msty. لم تختبر PromptQuorum تطبيق Msty Go ولا عزله. تنصح وثائق الأمان بإبقاء الموافقات مفعّلة، ويذكر سجل تغييرات Beta 5 إعداد Bypass All، لذا تحقق مما يتجاوزه قبل تفعيله.
+- **تقول سياسة خصوصية Msty إن Msty Go لا يرسل إلى Msty تحليلات استخدام ولا بيانات قياس للأعطال.** وتقول CloudStack, LLC، الشركة المالكة لـ Msty، إنها تحتفظ ببيانات الترخيص، بينما تبقى بيانات الجلسات على جهازك أو في الأنظمة التي تربطها.
+- النماذج المحلية: تذهب الموجّهات إلى النموذج على حاسوبك
+- النماذج السحابية: يتلقى المزود الذي تختاره الموجّه والسياق ذا الصلة والمرفقات
+- الوصول عبر الهاتف: تمر البيانات عبر مرحّل وهي مشفّرة من طرف إلى طرف بحسب Msty
+- الشيفرة المصدرية: Msty Go مغلق المصدر، فلا يمكن التحقق من هذه الأقوال في الشيفرة
+- هذه أقوال المورّد نفسه. لم تدقق PromptQuorum تطبيق Msty Go.
+- بيئات التشغيل المحلية المذكورة في الوثائق: Ollama وMLX وLLaMA.cpp
+- تذكر سياسة خصوصية Go من مزودي السحابة OpenAI وAnthropic وOpenRouter
+- مع مزود سحابي، يرسل تطبيق سطح المكتب الموجّه والسياق ذا الصلة والمرفقات إلى ذلك المزود. راجع Settings > Model Providers لمعرفة الخيارات في إصدارك.
+- **يوفر Msty Go إدارة وكيل مشفّرة من طرف إلى طرف على الجوال من خلال تطبيق مخصص لـ iOS/Android (بحسب Msty).** يتيح لك ذلك مراقبة العمل وتوجيهه عن بُعد — مثل التحقق من مهمة يشغّلها Msty Go على جهاز سطح المكتب الخاص بك، وتوجيهها، دون أن تكون أمام ذلك الجهاز.
+- اتصال مشفّر من طرف إلى طرف لإدارة مهام الوكيل عن بُعد (بحسب Msty)
+- تطبيق الهاتف واجهة تحكم فقط: يجب أن يبقى حاسوبك مشغّلًا مع تطبيق Msty Go المكتبي. يتم الاقتران برمز QR. تطبيق iOS مجاني للتنزيل ويتطلب iOS 17 أو أحدث؛ وقد أعلنت Msty عن تطبيقي iOS وAndroid في 11 سبتمبر 2026.
+- يعمل تحويل الكلام إلى نص محليًا بدلًا من إرسال الصوت إلى خدمة سحابية (بحسب Msty)
+- **يتوفر Msty Go على macOS وWindows وLinux، وتصف Msty الوصول إليه بأنه تجريبي مجاني.** الإصدار 1.0.0 مؤرخ في 22 سبتمبر 2026. آخر تحديث للتطبيق كان في 3 نوفمبر 2026 (الإصدار 1.1.0 Beta 5، القناة التجريبية).
+- برامج التثبيت المكتبية: macOS (معالج Apple Silicon فقط) وWindows x64 وLinux (.deb وAppImage)؛ وتطبيقا الهاتف لـ iOS وAndroid
+- آخر تحديث: 1.1.0 Beta 5 في 3 نوفمبر 2026؛ وقد نشرت Msty تحديثات خلال الأشهر الثلاثة الأخيرة
+- التكلفة: الاستخدام الشخصي غير التجاري مجاني خلال المرحلة التجريبية
+- قد يتطلب الاستخدام التجاري أو الجماعي أو المؤسسي شروطًا مكتوبة أو مدفوعة منفصلة؛ ولم تُنشر أسعار للفرق أو المؤسسات
+- لا تذكر صفحة التنزيل لدى Msty الحد الأدنى لمتطلبات النظام، ولا إصدارات Windows المدعومة مثل Windows 10. تحقق من msty.ai/go قبل أن تبني خططك على التطبيق.
+- يعتمد مدى ملاءمة Msty Go على ما إذا كنت تريد وكيل مهام مستقلًا بتحكم محلي وحدود للمجلدات — وما إذا كنت مرتاحًا لاستخدام برنامج تجريبي.
+- مرتاح لبرنامج يوصف الوصول المجاني إليه بأنه تجريبي وتصفه شروطه بأنه اختباري
+- تحتاج شروطًا تجارية مستقرة: تصف شروط Go التطبيق بأنه أداة تجريبية تُقدَّم كما هي
+- تحتاج ضمانات عزل مدققة من طرف مستقل؛ لم تجد هذه المراجعة أي ضمانات منشورة ولم تختبر العزل
+- تحتاج أسعارًا معلنة للفرق أو للاستخدام التجاري: تصف Msty هذه الخطط بأنها مزمعة
+- الخطأ 4: افتراض أن الوصول التجريبي المجاني يشمل الاستخدام المهني
+- الوصول التجريبي المجاني للاستخدام الشخصي غير التجاري. وتنص شروط Go على أن الاستخدام التجاري أو الجماعي أو المؤسسي قد يتطلب شروطًا مكتوبة أو مدفوعة منفصلة، فتحقق قبل استخدامه في العمل.
+- يشغّل Msty Go وكلاءه على حاسوبك. مع بيئة محلية مثل Ollama أو MLX أو LLaMA.cpp يعمل النموذج محليًا أيضًا. ومع مزود سحابي تُرسل الموجّهات والسياق ذو الصلة إلى ذلك المزود.
+- يمكنك تقييد المجلدات وحظر المسارات الحساسة وتقييد الشبكة واشتراط الموافقات وتشغيل الوكلاء داخل حاوية Docker أو Podman. تتوقف هذه الضوابط على إعداداتك. ولم تختبرها PromptQuorum.
+- يتوفر لتطبيق سطح المكتب برامج تثبيت لأجهزة Mac بمعالج Apple Silicon وWindows x64 وLinux (.deb وAppImage). ويتيح تطبيقا iOS وAndroid متابعة الوكلاء وتوجيههم عن بُعد.
+- يوصف الوصول بأنه تجريبي مجاني، وتجعل شروط Go الاستخدام الشخصي غير التجاري مجانيًا خلال المرحلة التجريبية. قد يتطلب الاستخدام التجاري أو الجماعي شروطًا مدفوعة منفصلة، ولم يُنشر سعر للفرق.
+- نعم. يتصل تطبيق Msty Go لـ iOS وAndroid بحاسوبك عبر مرحّل مشفّر من طرف إلى طرف، فتواصل المحادثات وتتابع تقدم الوكلاء. يجب أن يبقى الحاسوب مشغّلًا مع Msty Go (بحسب Msty).
+- هل يعمل Msty Go على Windows 10؟
+- توفر Msty برنامج تثبيت Windows x64، لكن صفحة التنزيل لا تذكر إصدارات Windows المدعومة. تأكد من Msty قبل الاعتماد عليه على Windows 10.
+- هل يمكن الوثوق بـ Msty Go؟
+- Msty Go برنامج مغلق المصدر من CloudStack, LLC. تقول سياسة الخصوصية إن Go لا يرسل إلى Msty تحليلات استخدام ولا بيانات قياس للأعطال. وتصفه الشروط بأنه تجريبي ويُقدَّم كما هو، ولم تختبره PromptQuorum ولم تدققه.
+- متى حُدّث Msty Go آخر مرة؟
+- أحدث إدخال في سجل التغييرات هو 1.1.0 Beta 5 بتاريخ 3 نوفمبر 2026 في القناة التجريبية. والإصدار 1.0.0 مؤرخ في 22 سبتمبر 2026.
+- صفحة المنتج: وكلاء محددو النطاق، ووصول مقيّد بالمجلدات، وMission Control وMemory Bank وPlaybooks وبرامج التثبيت.
+- https://msty.ai/resources/changelog/go/
+- سجل الإصدارات مع التواريخ، ومنها 1.0.0 و1.1.0 Beta 5.
+- وصول تجريبي مجاني إلى Go؛ وخطط الفرق والمؤسسات مدرجة على أنها مزمعة.
+- شروط Msty AI، ومنها قواعد Go للاستخدام الشخصي والتجاري.
+- https://msty.ai/privacy/go/
+- تعامل Go مع التحكم عبر الهاتف ومزودي الذكاء الاصطناعي السحابيين والبيانات.
+- https://docs.msty.ai/go/security
+- المجلدات المسموحة والأنماط المحظورة وNetwork Guard وAirlock والموافقات.
+- https://msty.ai/resources/blog/msty-go-now-available-on-ios-and-android/
+- Msty Go on iOS and Android
+- إعلان تطبيقي الهاتف وطريقة الاقتران.
+- https://msty.ai/products/go
+- برامج التثبيت لـ macOS وWindows وLinux.
+- 개인 또는 팀 워크플로를 위해 로컬 우선(local-first) AI 작업 자동화 에이전트를 검토하는 개발자 및 파워 유저
+- Msty Go는 폴더 제한과 승인 절차를 갖추고 내 컴퓨터에서 다단계 작업을 수행하는 AI 에이전트 앱입니다. 무료 베타이며 iOS·Android 앱도 있습니다.
+- **Msty Go는 Msty 개발사가 만든, 사용자 컴퓨터에서 다단계 작업을 수행하는 에이전트 앱입니다.** 목표와 사용할 수 있는 폴더·도구를 지정하면, 승인 절차와 선택 사항인 Docker 또는 Podman 격리가 추가 제한을 둡니다. 로컬 또는 클라우드 모델을 지원하고 Apple Silicon Mac, Windows x64, Linux에서 실행되며, iOS와 Android 앱이 있습니다. Msty는 이용 방식을 무료 베타로 안내합니다.
+- Msty Go는 데스크톱 채팅 앱 Msty를 만든 회사의 에이전트 앱이지만 별도의 제품입니다. Msty는 모델과 대화하기 위한 앱이고, Msty Go는 허용한 폴더와 도구 범위에서 승인 절차를 거치며 로컬 또는 클라우드 모델로 다단계 작업을 수행합니다.
+- 내 컴퓨터에서 실행되며 폴더 단위 접근 제한, 승인 절차, 선택 가능한 컨테이너 격리를 제공합니다
+- 버전 1.0.0은 2026년 9월 22일 자이며, 최신 항목은 베타 채널의 1.1.0 Beta 5(2026년 11월 3일)입니다
+- 전용 iOS/Android 앱으로 종단간 암호화된 원격 에이전트 모니터링 및 지시 가능(Msty 설명)
+- Apple Silicon Mac, Windows x64, Linux용 데스크톱 버전이 있으며, Msty는 개인 비상업적 용도의 무료 베타로 안내합니다
+- Msty Go는 Msty 개발사의 에이전트 앱으로, 허용한 폴더와 도구 범위에서 내 컴퓨터의 다단계 작업을 수행합니다. 로컬 또는 클라우드 모델을 지원하고, macOS·Windows·Linux에서 개인용 무료 베타를 제공하며, iOS와 Android 앱이 있습니다.
+- Msty처럼 대화를 주고받는 대신, Msty Go에는 목표를 주고 사용할 수 있는 폴더와 도구를 지정합니다. 단계를 차례로 진행하고 설정에서 요구하는 경우 승인을 요청하며, 휴대전화로 진행 상황을 확인할 수 있습니다.
+- 접근 범위와 승인 규칙은 사용자가 정하며, 위험도가 높은 작업은 실행 중에 확인을 요구할 수 있습니다
+- 허용 폴더 목록과 차단 경로가 접근을 제한합니다. 컨테이너 모드(Docker 또는 Podman)는 격리를 더하고, 호스트 모드는 컴퓨터에서 직접 실행됩니다
+- 전용 iOS/Android 앱은 종단간 암호화된 에이전트 관리를 모바일로 가져와, 원격으로 작업을 모니터링하고 지시할 수 있게 합니다(Msty 설명)
+- Msty는 이용 방식을 무료 베타로 안내하며, Go 약관상 베타 기간의 개인 비상업적 사용은 무료입니다
+- 자율성은 작업을 진행하는 방식에 관한 것이며, 접근할 수 있는 범위는 설정한 폴더, 도구, 실행 환경에 따라 달라집니다
+- 제한 수준은 설정에 따라 달라집니다. Msty Go는 에이전트를 컴퓨터에서 직접 실행할 수도 있고(호스트 모드), macOS와 Windows에서는 선택 기능인 Computer Use로 에이전트가 데스크톱을 조작할 수 있으므로 신중하게 설정하십시오.
+- **Msty Go는 단일 에이전트 작업에 더해 반복 업무용 도구를 제공합니다.** Msty는 제품 페이지와 문서에서 다음 기능을 안내합니다.
+- Mission Control은 큰 작업을 보조 에이전트에 나누고 승인과 결과를 한곳에 보여줍니다
+- Memory Bank는 작업 맥락을 유지하고 결정과 선호를 실행 간에 저장합니다
+- Playbooks는 잘 작동한 실행을 반복 가능한 흐름으로 만들며, 작업을 예약하거나 슬래시 명령으로 실행할 수 있습니다
+- MCP 서버, 외부 도구, 커뮤니티 확장으로 기능을 추가합니다
+- 선택 채널에는 Discord, Telegram, WhatsApp, Msty Go 모바일 경로가 있습니다
+- 기능 설명은 Msty의 것이며 PromptQuorum은 테스트하지 않았습니다.
+- 전용 iOS/Android 앱, 종단간 암호화 (Msty 설명)
+- 제품 자체(작업 자동화, 범위가 제한된 폴더 접근, 결과 검토)는 새 이름 아래 동일한 개발 라인입니다
+- **Msty Go는 고정된 하나의 샌드박스가 아니라 여러 단계의 설정으로 에이전트를 제한합니다.** 허용 폴더, 실행 환경(호스트 또는 컨테이너), 승인이 필요한 작업을 사용자가 선택합니다. 경계가 얼마나 엄격한지는 이 선택에 달려 있습니다.
+- 허용 폴더: 각 루트를 읽기/쓰기 또는 읽기 전용으로 지정하고, 차단 패턴으로 `.ssh`나 `.env` 같은 경로를 보호합니다
+- 실행 환경: 호스트 모드는 컴퓨터에서 직접 실행되고, 컨테이너 모드는 Docker 또는 Podman(macOS는 OrbStack)으로 더 강하게 격리합니다
+- Network Guard와 Airlock은 외부 네트워크 접근을 제한하고, Rules는 작업을 차단하거나 검사를 요구할 수 있습니다
+- Approvals는 위험도가 높은 작업에 확인 절차를 추가하며, 다중 에이전트 실행에서는 Mission Control이 모아 보여줍니다
+- 이 리뷰는 Msty의 공식 문서를 바탕으로 합니다. PromptQuorum은 Msty Go와 그 격리 기능을 테스트하지 않았습니다. 보안 문서는 승인 기능을 켜 두라고 권장하며, Beta 5 변경 로그에는 Bypass All 설정도 언급되므로, 켜기 전에 무엇을 건너뛰는지 확인하십시오.
+- Msty Go는 개인정보 보호와 신뢰성 면에서 어떻습니까
+- **Msty의 개인정보 처리방침에 따르면 Msty Go는 사용 분석이나 충돌 원격 측정 데이터를 Msty에 보내지 않습니다.** Msty를 운영하는 CloudStack, LLC는 라이선스 정보를 보관하며, 세션 데이터는 사용자 기기나 연결한 시스템에 남는다고 밝힙니다.
+- 로컬 모델: 프롬프트는 내 컴퓨터의 모델로 전달됩니다
+- 클라우드 모델: 선택한 업체가 프롬프트, 관련 컨텍스트, 첨부 파일을 받습니다
+- 모바일 접속: Msty에 따르면 통신은 릴레이를 거치며 종단 간 암호화됩니다
+- 소스 코드: Msty Go는 비공개 소스여서 이런 설명을 코드로 확인할 수 없습니다
+- 이는 공급업체의 설명입니다. PromptQuorum은 Msty Go를 감사하지 않았습니다.
+- 문서에 명시된 로컬 실행 환경: Ollama, MLX, LLaMA.cpp
+- Go 개인정보 처리방침은 클라우드 제공업체로 OpenAI, Anthropic, OpenRouter 등을 언급합니다
+- 클라우드 제공업체를 사용하면 데스크톱 앱이 프롬프트, 관련 컨텍스트, 첨부 파일을 해당 업체로 전송합니다. 사용 중인 버전의 옵션은 Settings > Model Providers에서 확인하십시오.
+- **Msty Go는 전용 iOS/Android 앱을 통해 종단간 암호화된 에이전트 관리를 모바일로 가져옵니다(Msty 설명).** 이를 통해 원격으로 작업을 모니터링하고 지시할 수 있습니다 — 데스크톱 기기에서 Msty Go가 실행 중인 작업을 그 기기 앞에 있지 않아도 확인하고 지시할 수 있습니다.
+- 에이전트 작업을 원격으로 관리하기 위한 종단간 암호화 연결(Msty 설명)
+- 모바일 앱은 조작용 화면입니다. 컴퓨터를 켜 두고 Msty Go 데스크톱 앱을 실행해야 합니다. QR 코드로 페어링합니다. iOS 앱은 무료로 내려받을 수 있고 iOS 17 이상이 필요하며, Msty는 2026년 9월 11일 iOS·Android 앱을 발표했습니다.
+- 음성-텍스트 변환은 오디오를 클라우드 서비스로 전송하지 않고 로컬에서 실행됩니다(Msty 설명)
+- **Msty Go는 macOS, Windows, Linux에서 제공되며 Msty는 이용 방식을 무료 베타로 안내합니다.** 버전 1.0.0은 2026년 9월 22일 자입니다. 앱의 마지막 업데이트는 2026년 11월 3일(1.1.0 Beta 5, 베타 채널)입니다.
+- 데스크톱 설치 파일: macOS(Apple Silicon 전용), Windows x64, Linux(.deb, AppImage). 모바일은 iOS와 Android
+- 마지막 업데이트: 2026년 11월 3일 1.1.0 Beta 5. Msty는 최근 3개월 안에 업데이트를 공개했습니다
+- 비용: 베타 기간 중 개인 비상업적 사용은 무료입니다
+- 상업용, 팀, 기업 사용에는 별도의 서면 또는 유료 조건이 필요할 수 있으며, 팀·기업 가격은 공개되지 않았습니다
+- Msty 다운로드 페이지에는 최소 시스템 요구 사항이 없고, Windows 10 등 지원하는 Windows 버전도 나와 있지 않습니다. 이 앱을 전제로 계획하기 전에 msty.ai/go에서 확인하십시오.
+- Msty Go가 적합한지 여부는 로컬 통제와 폴더 제한을 갖춘 자율 작업 에이전트를 원하는지, 그리고 베타 소프트웨어 사용에 거부감이 없는지에 달려 있습니다.
+- 무료 이용이 베타로 표시되고 약관에서 실험적이라고 하는 소프트웨어를 사용해도 괜찮은 경우
+- 확정된 상업적 조건이 필요한 경우: Go 약관은 이 앱을 있는 그대로 제공하는 실험적 도구로 설명합니다
+- 제3자 감사를 받은 격리 보증이 필요한 경우: 이 리뷰는 공개된 보증을 찾지 못했고 격리를 테스트하지도 않았습니다
+- 팀 또는 상업용 공개 가격이 필요한 경우: Msty는 해당 요금제를 예정으로 안내합니다
+- 오해 4: 무료 베타 이용이 업무용까지 포함한다고 생각하는 것
+- 무료 베타 이용은 개인 비상업적 용도입니다. Go 약관은 상업용, 팀, 기업 사용에 별도의 서면 또는 유료 조건이 필요할 수 있다고 하므로, 업무에 쓰기 전에 확인하십시오.
+- Msty Go는 에이전트를 사용자의 컴퓨터에서 실행합니다. Ollama, MLX, LLaMA.cpp 같은 로컬 환경을 쓰면 모델도 로컬에서 실행됩니다. 클라우드 제공업체를 쓰면 프롬프트와 관련 컨텍스트가 해당 업체로 전송됩니다.
+- 폴더 제한, 민감한 경로 차단, 네트워크 제한, 승인 요구, Docker 또는 Podman 컨테이너 실행이 가능합니다. 이런 통제는 설정에 따라 달라집니다. PromptQuorum은 이를 테스트하지 않았습니다.
+- 데스크톱 앱은 Apple Silicon Mac, Windows x64, Linux(.deb, AppImage)용 설치 파일을 제공합니다. iOS·Android 앱으로 원격에서 에이전트를 확인하고 지시할 수 있습니다.
+- 이용 방식은 무료 베타로 안내되며, Go 약관상 베타 기간의 개인 비상업적 사용은 무료입니다. 상업용이나 팀 사용에는 별도의 유료 조건이 필요할 수 있고, 팀 가격은 공개되지 않았습니다.
+- 가능합니다. iOS·Android용 Msty Go 앱은 종단 간 암호화된 릴레이로 데스크톱에 연결되어 대화를 이어 가고 에이전트 진행 상황을 확인할 수 있습니다. 컴퓨터를 켜 두고 Msty Go를 실행해야 합니다 (Msty 설명).
+- Msty Go는 Windows 10에서 작동합니까?
+- Msty는 Windows x64 설치 파일을 제공하지만, 다운로드 페이지에 지원하는 Windows 버전은 나와 있지 않습니다. Windows 10에서 의존하기 전에 Msty에 확인하십시오.
+- Msty Go는 CloudStack, LLC의 비공개 소스 소프트웨어입니다. 개인정보 처리방침에 따르면 Go는 사용 분석이나 충돌 원격 측정 데이터를 Msty에 보내지 않습니다. 약관은 실험적이며 있는 그대로 제공한다고 하고, PromptQuorum은 테스트나 감사를 하지 않았습니다.
+- Msty Go의 마지막 업데이트는 언제입니까?
+- 변경 로그의 최신 항목은 베타 채널의 1.1.0 Beta 5(2026년 11월 3일)입니다. 버전 1.0.0은 2026년 9월 22일 자입니다.
+- 제품 페이지: 범위를 제한한 에이전트, 폴더 단위 접근, Mission Control, Memory Bank, Playbooks, 설치 파일.
+- https://msty.ai/resources/changelog/go/
+- 1.0.0과 1.1.0 Beta 5를 포함한 날짜별 버전 기록.
+- Go 무료 베타 이용. 팀·기업 요금제는 예정으로 표시.
+- 개인·상업적 사용에 관한 Go 규정이 포함된 Msty AI 약관.
+- https://msty.ai/privacy/go/
+- 모바일 원격 제어, 클라우드 AI 제공업체, 데이터 처리 방식.
+- https://docs.msty.ai/go/security
+- 허용 폴더, 차단 패턴, Network Guard, Airlock, 승인.
+- https://msty.ai/resources/blog/msty-go-now-available-on-ios-and-android/
+- Msty Go on iOS and Android
+- https://msty.ai/products/go
+- macOS, Windows, Linux용 설치 파일.
