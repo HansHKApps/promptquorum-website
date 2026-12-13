@@ -1,0 +1,266 @@
+
+## 2026-12-13 (vs origin/main)
+- Multimodales Prompting kombiniert Text und Bilder; aktuelle GPT-, Claude- und Gemini-Modelle nehmen alle Bilder als Eingabe an
+- Multimodales Prompting nimmt drei Hauptformen an, jede geeignet für verschiedene Aufgaben. Ein Bild lesen und ein Bild erzeugen sind verschiedene Fähigkeiten: Claude analysiert Bilder, erzeugt aber keine. Generieren und Bearbeiten laufen über Bildmodelle wie GPT-Image von OpenAI und Nano Banana von 
+- **Vision-Language-Modelle wie GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Carbon wandeln Bilder in hochdimensionale Vektoren (Embeddings) mit einem visuellen Encoder um und verarbeiten diese Embeddings dann neben Text-Token in einem gemeinsamen semantischen Raum.** Dieser Ansatz gibt VLMs klare Stär
+- **Alt-Text generieren:** Fordere einen kurzen, beschreibenden Alt-Text an und prüfe ihn vor der Veröffentlichung selbst. „Schreibe prägnanten Alt-Text (etwa 125 Zeichen) für dieses Bild, der seinen visuellen Inhalt und Kontext für einen blinden Benutzer beschreibt." Die 125 Zeichen sind eine gängige
+- Fünf Gewohnheiten für bessere Bildanalysen
+- **Sag dem Modell, wohin es schauen soll, wofür das Bild gebraucht wird und welche Form die Antwort haben soll.** Diese Gewohnheiten stammen aus den Prompting-Leitfäden von Google und Microsoft und gelten für jedes Vision-Modell.
+- **Sag, was das Bild ist und warum du fragst:** „Das ist ein Foto eines Autoschadens für einen Versicherungsbericht" gibt dem Modell einen Zweck, den „Was ist auf dem Bild?" nicht gibt.
+- **Erst beschreiben, dann bewerten:** Lass das Modell bei Vergleichen oder Schlussfolgerungen zuerst jedes Bild beschreiben, bevor es die eigentliche Frage beantwortet.
+- **Auf den relevanten Teil zeigen:** Benenne Bereich oder Element („das Etikett auf der Schachtel", „das Diagramm in der unteren Hälfte") oder schneide das Bild darauf zu.
+- **Ausgabeformat festlegen:** Fordere eine Tabelle, JSON oder eine nummerierte Liste mit benannten Feldern an, damit du jeden Wert mit dem Bild abgleichen kannst.
+- **Eingabe prüfen:** Nutze scharfe, richtig gedrehte Bilder mit lesbarem Text. Unscharfer, gekippter oder winziger Text führt zu Lesefehlern.
+- **Masken und Referenzbilder:** Die Bild-API von OpenAI nimmt eine Maske für den zu ändernden Bereich an, behandelt sie aber als Orientierung und nicht als exakte Kontur. Die Bildmodelle von Gemini können bis zu 14 Referenzbilder zu einem Ergebnis verbinden, benenne also, was aus jedem übernommen wer
+- **Vier Prompt-Techniken machen multimodale Ausgaben konsistenter: Detailniveau angeben, positiv formulieren, Einschränkungen nennen und Vorher/Nachher-Beispiele zeigen.** Jede Technik setzt an einer anderen Ursache für Schwankungen an.
+- **Vor- und Nachher-Beispiele bereitstellen:** Zeige dem Modell, wie Gutes aussieht. Füge Beispielbilder zusammen mit deiner Anfrage ein. [Few-Shot-Beispiele](/de/prompt-engineering/zero-shot-vs-few-shot) verbessern die Konsistenz bei Bearbeitung und Stilübertragung.
+- **Mit mehreren Bildern überlasten:** Die API-Limits sind hoch. Claude nimmt bis zu 600 Bilder pro Anfrage an (100 bei Modellen mit 200K-Kontext), je Bild 10 MB, mit strengerer Pixelgrenze ab mehr als 20 Bildern. OpenAI nimmt bis zu 1.500 Bilder und 512 MB pro Anfrage an. Gemini nimmt bis zu 3.600 Bi
+- **Datenschutz- und Rechtsraumrisiken mit Cloud-VLMs:** In der EU ist das Senden von Bildern mit personenbezogenen Daten an ein Cloud-Modell eine Verarbeitung im Sinne der DSGVO, und biometrische Daten zur Identifizierung einer Person sind eine besondere Kategorie nach Artikel 9. Ein lokal mit Ollama
+- **PromptQuorum ist eine Multi-Model-Prompt-Dispatch-Plattform, mit der du multimodale Prompts gleichzeitig über aktuelle GPT-, Claude-, Gemini- und andere Modelle testen kannst.** Beim Testen desselben Produktbild-Beschreibungs-Prompts über drei Modelle lieferte GPT-5.6 die strukturierteste Ausgabe,
+- **Framework-Anwendung:** Wende PromptQuorums strukturiertes Prompt-Framework auf multimodale Anfragen an. Definiere Rollen, Kontext, Einschränkungen und Ausgabeformat – dann füge ein Bild ein. So bekommt jedes Modell dieselben Vorgaben.
+- **Consensus Scoring auf Bildausgaben:** Wenn mehrere Modelle dasselbe Bild analysieren, zeigt Consensus Scoring, wo die Analysen übereinstimmen. Stimmen drei Modelle überein, eines aber nicht, markiert der Score den Ausreißer, damit du ihn prüfst.
+- **Teste mit PromptQuorum über mehrere Modelle hinweg.** Die Stärken unterscheiden sich je nach Aufgabe und ändern sich mit jeder Modellversion. Schicke deine eigenen Bilder an aktuelle GPT-, Claude- und Gemini-Modelle und vergleiche die Antworten.
+- **Vermeide drei Fallstricke:** vage Prompts („analysiere dieses Bild"), Annahme von Präzision (VLMs halluzinieren Details) und große Bildmengen in einer Anfrage (in kleinere, beschriftete Gruppen aufteilen).
+- Kein einzelnes Modell ist für jede Bildaufgabe das beste. Aktuelle GPT-, Claude- und Gemini-Modelle lesen Bilder und geben jeweils rund 1 Million Token Kontextfenster an. Schicke deine eigenen Bilder an mehrere davon, etwa mit PromptQuorum, und vergleiche die Antworten.
+- Claude nimmt bis zu 600 Bilder pro API-Anfrage an (100 bei Modellen mit 200K-Kontext), OpenAI bis zu 1.500 und Gemini bis zu 3.600 Bilddateien. Oft greifen zuerst die Größenlimits: Gemini begrenzt Inline-Anfragen auf 20 MB, OpenAI auf 512 MB. Für prüfbare Ergebnisse sende kleinere, beschriftete Grup
+- Aktuelle GPT-, Claude- und Gemini-Modelle akzeptieren PNG, JPEG und WebP. GPT und Claude nehmen zusätzlich GIF an (OpenAI nur ohne Animation; Claude liest das erste Bild). Gemini akzeptiert außerdem HEIC und HEIF. Claude begrenzt jedes Bild auf 10 MB (5 MB bei Amazon Bedrock), Gemini die gesamte Inl
+- Ja. Ollama führt Vision-Modelle wie Qwen3-VL, Gemma 4 und LLaVA auf deinem eigenen Rechner aus, das Bild wird also dort verarbeitet. Die Qualität hängt vom Modell und seiner Größe ab, teste es daher mit eigenen Bildern, bevor du dich darauf verlässt.
+- Nutze strukturierte Vorlagen (Subjekt/Aktion/Stil/Kontext/Technisch), gib Referenzbilder und gib Einschränkungen an (Auflösung, Komposition, Elementanzahl). Iteriere mit demselben Modell – das Wechseln von Modellen zwischen Iterationen erzeugt inkonsistente Ergebnisse. Für eine konsistente Bildserie
+- Wie mache ich aus einem Bild einen Prompt?
+- Lade das Bild in ein Vision-Modell und bitte: „Beschreibe dieses Bild als Text-zu-Bild-Prompt mit Motiv, Aktion, Stil, Kontext, Licht und Kamerawinkel. Antworte in einem Absatz." Füge das Ergebnis in ein Bildmodell ein, vergleiche und passe an. Es ist eine Annäherung: Der ursprüngliche Prompt lässt 
+- Wie sende ich ein Bild zusammen mit einem Text-Prompt?
+- In einer Chat-App hängst du das Bild an und schreibst deine Frage in dieselbe Nachricht. Über eine API sendest du Bild und Text als zwei Inhaltsblöcke in einer Nutzernachricht, nicht im System-Prompt. Bei einem einzelnen Bild rät der Leitfaden von Microsoft, das Bild vor den Text zu setzen; die Anbi
+- [Lokale Vision-Modelle in Ollama](/de/power-local-llm/ollama-vision-models-review) – welche Modelle Bilder auf deinem eigenen Rechner lesen
+- [OpenAI Vision API-Dokumentation](https://developers.openai.com/api/docs/guides/images-vision)
+- [Anthropic Claude Vision-Dokumentation](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Google Gemini: Bildverständnis](https://aistudio.google.com/docs/image-understanding)
+- [OpenAI: Leitfaden zur Bildgenerierung](https://developers.openai.com/api/docs/guides/image-generation)
+- [Gemini: Leitfaden zur Bildgenerierung](https://aistudio.google.com/docs/image-generation)
+- [Google Cloud: Multimodale Prompts entwerfen](https://docs.cloud.google.com/gemini/platform/models/capabilities/design-multimodal-prompts)
+- [Microsoft: Techniken für Bild-Prompts](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/gpt-4-v-prompt-engineering)
+- Le prompting multimodal combine texte et images ; les modèles GPT, Claude et Gemini actuels acceptent tous des images en entrée
+- Le prompting multimodal prend trois formes principales, chacune adaptée à des tâches différentes. Lire une image et en créer une sont deux capacités différentes : Claude analyse les images mais n\'en génère pas, tandis que la génération et la retouche reposent sur des modèles d\'image comme GPT-Imag
+- **Les modèles vision-langage comme GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon convertissent les images en vecteurs de haute dimension (embeddings) en utilisant un encodeur visuel, puis traitent ces embeddings aux côtés des tokens de texte dans un espace sémantique partagé.** Cette approche do
+- **Génération de texte alternatif :** Demandez un texte alternatif court et descriptif, puis vérifiez-le avant publication. « Écrivez un texte alternatif concis (environ 125 caractères) pour cette image qui décrit son contenu visuel et son contexte pour un utilisateur aveugle. » Ces 125 caractères so
+- Cinq habitudes qui améliorent l\'analyse d\'images
+- **Indiquez au modèle où regarder, à quoi sert l\'image et quelle forme doit prendre la réponse.** Ces habitudes viennent des guides de prompting de Google et de Microsoft et valent pour tout modèle de vision.
+- **Dites ce qu\'est l\'image et pourquoi vous demandez :** « Voici la photo d\'un dommage automobile pour un rapport d\'assurance » donne un objectif que « Qu\'y a-t-il sur l\'image ? » ne donne pas.
+- **Décrire d\'abord, juger ensuite :** Pour comparer ou raisonner, demandez au modèle de décrire chaque image avant de répondre à la question.
+- **Désignez la partie utile :** Nommez la zone ou l\'élément (« l\'étiquette sur la boîte », « le graphique en bas ») ou recadrez l\'image.
+- **Fixez le format de sortie :** Demandez un tableau, du JSON ou une liste numérotée avec des champs nommés, pour vérifier chaque valeur sur l\'image.
+- **Vérifiez l\'entrée :** Utilisez des images nettes, bien orientées, au texte lisible. Un texte flou, de travers ou minuscule entraîne des erreurs de lecture.
+- **Masques et images de référence :** L\'API image d\'OpenAI accepte un masque pour la zone à modifier, mais s\'en sert comme indication et non comme contour exact. Les modèles d\'image de Gemini peuvent combiner jusqu\'à 14 images de référence : précisez ce qu\'il faut reprendre de chacune.
+- **Quatre techniques rendent les sorties multimodales plus cohérentes : préciser le niveau de détail, formuler positivement, fixer des contraintes et montrer des exemples avant/après.** Chacune vise une cause différente d\'incohérence.
+- **Fournir des exemples avant/après :** Montrez au modèle ce que le bien ressemble. Incluez des images d\'exemple aux côtés de votre demande. [Les exemples few-shot](/fr/prompt-engineering/zero-shot-vs-few-shot) améliorent la cohérence pour l\'édition et le transfert de style.
+- **Surcharger avec plusieurs images :** Les limites des API sont élevées. Claude accepte jusqu\'à 600 images par requête (100 sur les modèles à contexte 200K), à 10 Mo par image, avec une limite de pixels plus stricte au-delà de 20 images. OpenAI accepte jusqu\'à 1 500 images et 512 Mo par requête. G
+- **Risques de confidentialité et de juridiction avec les VLM cloud :** Dans l\'UE, envoyer des images contenant des données personnelles à un modèle cloud est un traitement au sens du RGPD, et les données biométriques utilisées pour identifier une personne relèvent d\'une catégorie particulière (arti
+- **PromptQuorum est une plateforme de dispatch multi-modèle qui vous permet de tester des prompts multimodaux sur les modèles GPT, Claude, Gemini actuels et d\'autres, simultanément.** Lors du test du même prompt de description d\'image de produit sur trois modèles, GPT-5.6 a renvoyé la sortie la plu
+- **Application du framework :** Appliquez le framework de prompt structuré de PromptQuorum aux demandes multimodales. Définissez les rôles, le contexte, les contraintes et le format de sortie – puis incluez une image. Chaque modèle reçoit ainsi les mêmes consignes.
+- **Consensus Scoring sur les résultats d\'image :** Lorsque plusieurs modèles analysent la même image, Consensus Scoring montre où les analyses concordent. Si trois modèles sont d\'accord et un non, le score signale l\'écart à vérifier.
+- **Testez sur plusieurs modèles avec PromptQuorum.** Les points forts varient selon la tâche et changent à chaque version : soumettez vos propres images à des modèles GPT, Claude et Gemini actuels et comparez les réponses.
+- **Évitez trois pièges :** les prompts vagues (« analysez cette image »), supposer la précision (les VLM hallucinent des détails) et envoyer de grands lots d\'images en une requête (divisez-les en petits groupes étiquetés).
+- Aucun modèle n\'est le meilleur pour toutes les tâches d\'image. Les modèles GPT, Claude et Gemini actuels lisent les images et annoncent chacun environ 1 million de tokens de contexte. Soumettez vos images à plusieurs d\'entre eux, par exemple avec PromptQuorum, et comparez.
+- Claude accepte jusqu\'à 600 images par requête API (100 sur les modèles à contexte 200K), OpenAI jusqu\'à 1 500 et Gemini jusqu\'à 3 600 fichiers image. Les limites de taille arrivent souvent en premier : Gemini plafonne les requêtes inline à 20 Mo et OpenAI à 512 Mo. Pour des résultats vérifiables,
+- Les modèles GPT, Claude et Gemini actuels acceptent PNG, JPEG et WebP. GPT et Claude acceptent aussi le GIF (OpenAI : non animé ; Claude lit la première image). Gemini accepte en plus HEIC et HEIF. Claude limite chaque image à 10 Mo (5 Mo sur Amazon Bedrock) ; Gemini plafonne l\'ensemble de la requê
+- Oui. Ollama exécute des modèles de vision comme Qwen3-VL, Gemma 4 et LLaVA sur votre ordinateur, l\'image est donc traitée sur votre machine. La qualité dépend du modèle et de sa taille : testez-le sur vos images avant de vous y fier.
+- Utilisez des modèles structurés (Sujet/Action/Style/Contexte/Technique), fournissez des images de référence et spécifiez des contraintes (résolution, composition, nombre d\'éléments). Itérez avec le même modèle – changer de modèles entre les itérations produit des résultats incohérents. Pour une sér
+- Comment transformer une image en prompt ?
+- Envoyez l\'image à un modèle de vision et demandez : « Décris cette image sous forme de prompt texte-vers-image avec sujet, action, style, contexte, lumière et angle de prise de vue, en un paragraphe. » Collez le résultat dans un modèle d\'image, comparez et ajustez. C\'est une approximation : le pr
+- Comment envoyer une image avec un prompt texte ?
+- Dans une application de chat, joignez l\'image et écrivez votre question dans le même message. Par API, envoyez l\'image et le texte comme deux blocs de contenu dans un même message utilisateur, pas dans le prompt système. Pour une seule image, le guide de Microsoft conseille de la placer avant le t
+- [Modèles de vision locaux dans Ollama](/fr/power-local-llm/ollama-vision-models-review) — quels modèles lisent des images sur votre ordinateur
+- [Documentation de l\'API OpenAI Vision](https://developers.openai.com/api/docs/guides/images-vision)
+- [Documentation de Claude Vision d\'Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Google Gemini : compréhension des images](https://aistudio.google.com/docs/image-understanding)
+- [OpenAI : guide de génération d\'images](https://developers.openai.com/api/docs/guides/image-generation)
+- [Gemini : guide de génération d\'images](https://aistudio.google.com/docs/image-generation)
+- [Google Cloud : concevoir des prompts multimodaux](https://docs.cloud.google.com/gemini/platform/models/capabilities/design-multimodal-prompts)
+- [Microsoft : techniques de prompts avec images](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/gpt-4-v-prompt-engineering)
+- マルチモーダルプロンプティングはテキストと画像を組み合わせます。現行のGPT、Claude、Geminiの各モデルは画像入力に対応しています
+- マルチモーダルプロンプティングは、さまざまなタスクに適した3つの主要な形式をとります。 画像を読むことと作ることは別の能力です。Claudeは画像を分析できますが生成はできません。生成と編集には、OpenAIのGPT-ImageやGoogleのNano Bananaなどの画像モデルを使います。
+- **GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonなどのビジョン言語モデルは、ビジュアルエンコーダーを使用して画像を高次元ベクトル(埋め込み)に変換し、その後、共有されたセマンティック空間のテキストトークンと並行してこれらの埋め込みを処理します。** このアプローチはVLMに複数のタスク全体にわたって明確な強みを与えます: オブジェクトを識別し、テキストを読み、空間的関係を理解し、複数の画像全体でコンテンツについて推論します。GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonはいずれも約100万トークンのコンテ
+- **代替テキスト生成:** 短く具体的な代替テキストを依頼し、公開前に自分で確認してください。「この画像の簡潔な代替テキスト（125文字程度）を書き、視覚障害のあるユーザー向けに内容と文脈を説明してください。」125文字は一般的な目安で、WCAGに固定の上限はありません。
+- **どこを見るか、画像を何に使うか、回答をどんな形にするかをモデルに伝えてください。** これらはGoogleとMicrosoftのプロンプトガイドに基づく習慣で、どのビジョンモデルにも使えます。
+- **画像の内容と目的を伝える:** 「保険の報告書用の車の損傷写真です」と書くと、「何が写っていますか」にはない目的が伝わります。
+- **まず説明させ、次に判断させる:** 比較や推論では、質問に答える前に各画像を説明させます。
+- **該当箇所を指定する:** 「箱のラベル」「下半分のグラフ」のように領域や要素を示すか、画像を切り抜きます。
+- **出力形式を固定する:** 表、JSON、項目名付きの番号リストを指定すると、値を画像と照合できます。
+- **入力を確認する:** 鮮明で向きが正しく、文字が読める画像を使います。ぼやけた文字、横向き、極小の文字は読み誤りの原因です。
+- **マスクと参照画像:** OpenAIの画像APIは変更範囲のマスクを受け付けますが、正確な輪郭ではなく目安として扱います。Geminiの画像モデルは最大14枚の参照画像を1つの結果に組み合わせられるので、各画像から何を使うかを指定してください。
+- **マルチモーダル出力の一貫性を高める方法は4つあります。詳細度の指定、肯定形での指示、制約の明示、ビフォー/アフターの例示です。** それぞれ別の不安定要因に対処します。
+- **前後の例を提供:** モデルに良いものの例を見せてください。リクエストと一緒にサンプル画像を含めてください。[フューショットの例](/ja/prompt-engineering/zero-shot-vs-few-shot)は編集とスタイル転送の一貫性の向上に役立ちます。
+- **複数の画像で過負荷にする:** APIの上限は高く設定されています。Claudeは1リクエストあたり最大600枚（200Kコンテキストのモデルは100枚）、画像1枚あたり10 MBで、20枚を超えるとピクセル数の制限が厳しくなります。OpenAIは1リクエストあたり最大1,500枚、512 MBまでです。Geminiは最大3,600枚の画像ファイルを受け付け、インラインリクエストは20 MBまでです（超える場合はFile API）。大量の画像は確認が難しいため、小さなグループに分けてラベルを付けてください:「画像1:[説明]、画像2:[説明]」。
+- **クラウドVLMのプライバシーと法域のリスク:** EUでは、個人データを含む画像をクラウドモデルに送ることはGDPR上の処理にあたり、本人を識別するための生体データは第9条の特別な種類のデータです。OllamaやLM Studioでローカル実行すれば、画像は自分のコンピューター内にとどまります。これは法的助言ではありません。
+- **PromptQuorumはマルチモデルプロンプトディスパッチプラットフォームで、現行のGPT、Claude、Geminiなどのモデルでマルチモーダルプロンプトを同時にテストできます。** 3つのモデル全体で同じ製品画像説明プロンプトをテストしたとき、GPT-5.6は最も構造化された出力を返し、Claude Opus 5はテキスト抽出で最高の精度を達成し、Gemini 3.1 Proは最も状況に応じた詳細をキャプチャしました—異なるモデルが異なる画像分析タスクで優れていることを明らかにしました。Claude Opus 5はドキュメント分析に正確です; GPT-5.6はシーン理解に優れています
+- **フレームワークアプリケーション:** PromptQuorumの構造化プロンプトフレームワークをマルチモーダルリクエストに適用します。ロール、文脈、制約、および出力形式を定義し、次に画像を含めます。これにより、どのモデルにも同じ条件を与えられます。
+- **画像出力のコンセンサススコアリング:** 複数のモデルが同じ画像を分析すると、Consensus Scoringは分析が一致している箇所を示します。3つが一致し1つが異なる場合は、外れた回答にフラグが立つので確認できます。
+- **PromptQuorumで複数モデルをテストする。** 得意分野はタスクによって異なり、モデルの更新でも変わります。自分の画像を現行のGPT、Claude、Geminiに入力して回答を比較してください。
+- **3つの落とし穴を避ける:** 曖昧なプロンプト（「この画像を分析してください」）、精度の過信（VLMは細部を幻覚します）、大量の画像を1回で送ること（ラベル付きの小さなグループに分けます）。
+- すべての画像タスクで最良となる単一のモデルはありません。現行のGPT、Claude、Geminiはいずれも画像を読み取れ、約100万トークンのコンテキストウィンドウを公表しています。PromptQuorumなどで自分の画像を複数のモデルに入力し、回答を比較してください。
+- Claudeは1回のAPIリクエストで最大600枚（200Kコンテキストのモデルは100枚）、OpenAIは最大1,500枚、Geminiは最大3,600枚の画像ファイルを受け付けます。先にサイズ上限に達することもあります。Geminiのインラインリクエストは20 MB、OpenAIは512 MBまでです。確認しやすい結果を得るには、ラベル付きの小さなグループで送ってください。
+- 現行のGPT、Claude、GeminiはPNG、JPEG、WebPに対応しています。GPTとClaudeはGIFにも対応します（OpenAIはアニメーションなしのみ、Claudeは最初のフレームを読みます）。GeminiはHEICとHEIFにも対応します。Claudeは画像1枚あたり10 MB（Amazon Bedrockでは5 MB）、Geminiはインラインリクエスト全体で20 MBが上限です。最新の上限は各社のドキュメントで確認してください。
+- はい。OllamaはQwen3-VL、Gemma 4、LLaVAなどのビジョンモデルを自分のコンピューターで実行するため、画像は手元のマシンで処理されます。品質はモデルとサイズによるので、頼る前に自分の画像で試してください。
+- 構造化テンプレート(主題/アクション/スタイル/文脈/技術的)を使用し、リファレンス画像を提供し、制約(解像度、構成、要素数)を指定します。同じモデルで反復処理します—反復間でモデルを切り替えると不一貫な結果が生成されます。 画像シリーズの一貫性を保つには、同じ参照画像と一言一句同じスタイル指定を使い回し、同じ会話の中で調整してください。OpenAIとGeminiのAPIは複数ターンの画像編集に対応しています。
+- 画像をプロンプトに変換するにはどうすればよいですか？
+- 画像をビジョンモデルにアップロードし、「この画像を、被写体、動き、スタイル、状況、照明、カメラアングルを含む画像生成プロンプトとして1段落で書いてください」と依頼します。結果を画像モデルに入力し、比較して調整します。あくまで近似で、元のプロンプトは復元できません。権利のある画像だけを使ってください。
+- 画像とテキストプロンプトを一緒に送るにはどうすればよいですか？
+- チャットアプリでは画像を添付し、同じメッセージに質問を書きます。APIでは、画像とテキストを1つのユーザーメッセージ内の2つのコンテンツブロックとして送ります（システムプロンプトではありません）。画像が1枚の場合、Microsoftのガイドはテキストの前に画像を置くことを勧めています。提供元により異なるため、使うモデルのガイドを確認してください。
+- [Ollamaのローカルビジョンモデル](/ja/power-local-llm/ollama-vision-models-review) — 自分のコンピューターで画像を読めるモデル
+- [OpenAI Vision APIドキュメント](https://developers.openai.com/api/docs/guides/images-vision)
+- [Anthropicクロードビジョンドキュメンテーション](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Google Gemini：画像理解](https://aistudio.google.com/docs/image-understanding)
+- [OpenAI：画像生成ガイド](https://developers.openai.com/api/docs/guides/image-generation)
+- [Gemini：画像生成ガイド](https://aistudio.google.com/docs/image-generation)
+- [Google Cloud：マルチモーダルプロンプトの設計](https://docs.cloud.google.com/gemini/platform/models/capabilities/design-multimodal-prompts)
+- [Microsoft：画像プロンプトの手法](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/gpt-4-v-prompt-engineering)
+- El prompting multimodal combina texto e imágenes; los modelos GPT, Claude y Gemini actuales aceptan imágenes como entrada
+- El prompting multimodal toma tres formas principales, cada una adecuada para diferentes tareas. Leer una imagen y crearla son capacidades distintas: Claude analiza imágenes pero no las genera, mientras que la generación y la edición usan modelos de imagen como GPT-Image de OpenAI y Nano Banana de Go
+- **Los modelos de visión-lenguaje como GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Carbon convierten imágenes en vectores de alta dimensión (embeddings) utilizando un codificador visual y luego procesan esos embeddings junto con los tokens de texto en un espacio semántico compartido.** Este enfoque oto
+- **Generar texto alternativo:** Pide un texto alternativo breve y descriptivo y revísalo antes de publicarlo. "Escribe texto alternativo conciso (unos 125 caracteres) para esta imagen que describa su contenido visual y contexto para un usuario ciego." Los 125 caracteres son una guía habitual; las WCA
+- Cinco hábitos que mejoran el análisis de imágenes
+- **Dile al modelo dónde mirar, para qué es la imagen y qué forma debe tener la respuesta.** Estos hábitos proceden de las guías de prompting de Google y Microsoft y sirven para cualquier modelo de visión.
+- **Di qué es la imagen y por qué preguntas:** "Es una foto de daños en un coche para un informe del seguro" da un propósito que "¿Qué hay en la imagen?" no da.
+- **Primero describir, después valorar:** Para comparar o razonar, pide al modelo que describa cada imagen antes de responder a la pregunta.
+- **Señala la parte relevante:** Nombra la zona o el elemento ("la etiqueta de la caja", "el gráfico de la mitad inferior") o recorta la imagen.
+- **Fija el formato de salida:** Pide una tabla, JSON o una lista numerada con campos con nombre, para cotejar cada valor con la imagen.
+- **Revisa la entrada:** Usa imágenes nítidas, bien orientadas y con texto legible. El texto borroso, girado o diminuto provoca errores de lectura.
+- **Máscaras e imágenes de referencia:** La API de imagen de OpenAI acepta una máscara para la zona que se va a cambiar, pero la trata como orientación y no como un contorno exacto. Los modelos de imagen de Gemini pueden combinar hasta 14 imágenes de referencia, así que indica qué tomar de cada una.
+- **Cuatro técnicas hacen más consistentes las salidas multimodales: indicar el nivel de detalle, formular en positivo, fijar restricciones y mostrar ejemplos de antes y después.** Cada una ataca una causa distinta de inconsistencia.
+- **Proporciona ejemplos de antes/después:** Muéstrale al modelo cómo es un buen resultado. Incluye imágenes de ejemplo junto a tu solicitud. Los [ejemplos few-shot](/es/prompt-engineering/zero-shot-vs-few-shot) mejoran la consistencia en edición y transferencia de estilo.
+- **Sobrecargar con múltiples imágenes:** Los límites de las API son altos. Claude acepta hasta 600 imágenes por solicitud (100 en modelos con contexto de 200K), a 10 MB por imagen, con un límite de píxeles más estricto por encima de 20 imágenes. OpenAI acepta hasta 1500 imágenes y 512 MB por solicitu
+- **Riesgos de privacidad y jurisdicción con VLM en la nube:** En la UE, enviar imágenes con datos personales a un modelo en la nube es un tratamiento sujeto al RGPD, y los datos biométricos usados para identificar a una persona son una categoría especial según el artículo 9. Un modelo ejecutado en lo
+- **PromptQuorum es una plataforma de distribución de prompts multimodelo que te permite probar prompts multimodales en los modelos GPT, Claude y Gemini actuales y en otros, de forma simultánea.** Al probar el mismo prompt de descripción de imagen de producto en tres modelos, GPT-5.6 devolvió la salid
+- **Aplicación del framework:** Aplica el framework de prompts estructurados de PromptQuorum a las solicitudes multimodales. Define roles, contexto, restricciones y formato de salida — luego incluye una imagen. Así todos los modelos reciben las mismas instrucciones.
+- **Consensus Scoring en resultados de imágenes:** Cuando varios modelos analizan la misma imagen, Consensus Scoring muestra dónde coinciden los análisis. Si tres coinciden y uno no, la puntuación señala el valor atípico para que lo revises.
+- **Prueba en varios modelos con PromptQuorum.** Los puntos fuertes varían según la tarea y cambian con cada versión, así que pasa tus propias imágenes por modelos GPT, Claude y Gemini actuales y compara las respuestas.
+- **Evita tres errores comunes:** prompts vagos ("analiza esta imagen"), asumir precisión (los VLM alucinan detalles) y enviar muchas imágenes en una sola solicitud (divídelas en grupos pequeños etiquetados).
+- Ningún modelo es el mejor para todas las tareas con imágenes. Los modelos GPT, Claude y Gemini actuales leen imágenes e indican cada uno alrededor de 1 millón de tokens de contexto. Pasa tus imágenes por varios, por ejemplo con PromptQuorum, y compara.
+- Claude acepta hasta 600 imágenes por solicitud de API (100 en modelos con contexto de 200K), OpenAI hasta 1500 y Gemini hasta 3600 archivos de imagen. A menudo se alcanzan antes los límites de tamaño: Gemini limita las solicitudes en línea a 20 MB y OpenAI a 512 MB. Para resultados verificables, env
+- Los modelos GPT, Claude y Gemini actuales aceptan PNG, JPEG y WebP. GPT y Claude también admiten GIF (OpenAI solo sin animación; Claude lee el primer fotograma). Gemini admite además HEIC y HEIF. Claude limita cada imagen a 10 MB (5 MB en Amazon Bedrock) y Gemini la solicitud en línea completa a 20 
+- Sí. Ollama ejecuta modelos de visión como Qwen3-VL, Gemma 4 y LLaVA en tu propio ordenador, así que la imagen se procesa en tu equipo. La calidad depende del modelo y su tamaño: pruébalo con tus imágenes antes de confiar en él.
+- Usa plantillas estructuradas (Sujeto/Acción/Estilo/Contexto/Técnico), proporciona imágenes de referencia y especifica restricciones (resolución, composición, número de elementos). Itera con el mismo modelo — cambiar de modelo entre iteraciones produce resultados inconsistentes. Para mantener coheren
+- ¿Cómo convierto una imagen en un prompt?
+- Sube la imagen a un modelo de visión y pide: "Describe esta imagen como un prompt de texto a imagen con sujeto, acción, estilo, contexto, iluminación y ángulo de cámara, en un párrafo." Pega el resultado en un modelo de imagen, compara y ajusta. Es una aproximación: no se puede recuperar el prompt o
+- ¿Cómo envío una imagen junto con un prompt de texto?
+- En una app de chat, adjunta la imagen y escribe la pregunta en el mismo mensaje. Por API, envía la imagen y el texto como dos bloques de contenido en un mismo mensaje de usuario, no en el prompt de sistema. Con una sola imagen, la guía de Microsoft sugiere ponerla antes del texto; los proveedores di
+- [Modelos de visión locales en Ollama](/es/power-local-llm/ollama-vision-models-review) — qué modelos leen imágenes en tu propio ordenador
+- [Documentación de la API Vision de OpenAI](https://developers.openai.com/api/docs/guides/images-vision)
+- [Documentación de Claude Vision de Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Google Gemini: comprensión de imágenes](https://aistudio.google.com/docs/image-understanding)
+- [OpenAI: guía de generación de imágenes](https://developers.openai.com/api/docs/guides/image-generation)
+- [Gemini: guía de generación de imágenes](https://aistudio.google.com/docs/image-generation)
+- [Google Cloud: diseñar prompts multimodales](https://docs.cloud.google.com/gemini/platform/models/capabilities/design-multimodal-prompts)
+- [Microsoft: técnicas de prompts con imágenes](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/gpt-4-v-prompt-engineering)
+- 多模态提示结合文本和图像；当前的GPT、Claude和Gemini模型都支持图像输入
+- 多模态提示有三种主要形式，每种形式适合不同的任务。 读图和生图是两种不同的能力：Claude能分析图像但不能生成图像，生成和编辑需要使用图像模型，例如OpenAI的GPT-Image和Google的Nano Banana。
+- **GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon等视觉语言模型使用视觉编码器将图像转换为高维向量(嵌入)，然后在共享的语义空间中处理这些嵌入以及文本令牌。** 这种方法给VLM在多项任务中提供了明确的优势：它们识别对象、读取文本、理解空间关系，并推理多个图像中的内容。GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon均公布了约100万令牌的上下文窗口，可容纳包含多张图像的长提示。理解[上下文窗口限制](/zh/prompt-engineering/context-windows-explained-why-a
+- **生成替代文本：** 要求模型写简短、具体的替代文本，发布前自行检查。「为此图像编写简明替代文本（约125个字符），为视障用户描述其视觉内容和背景。」125个字符是常见参考值，WCAG并未规定固定上限。
+- **告诉模型看哪里、图像用途是什么、回答应是什么格式。** 这些做法来自Google和Microsoft的提示指南，适用于任何视觉模型。
+- **说明图像是什么、为什么问：**「这是用于保险报告的车辆受损照片」给出了「图里有什么？」所没有的目的。
+- **先描述，再判断：** 做比较或推理时，先让模型描述每张图，再回答真正的问题。
+- **指出相关部分：** 点明区域或元素（如「盒子上的标签」「下半部分的图表」），或先裁剪图像。
+- **固定输出格式：** 要求表格、JSON或带字段名的编号列表，便于逐项对照图像核查。
+- **检查输入：** 使用清晰、方向正确、文字可读的图像。模糊、倒置或过小的文字会导致误读。
+- **蒙版与参考图：** OpenAI的图像API接受标记修改区域的蒙版，但只把它当作参考，并非精确轮廓。Gemini的图像模型可将最多14张参考图融合为一个结果，请写明从每张图中取什么。
+- **四种提示技巧可让多模态输出更一致：指定细节程度、用肯定表述、明确约束、提供前后对比示例。** 每种技巧针对一种不同的不稳定来源。
+- **提供前后示例：** 向模型展示好的样子。在您的请求旁包含示例图像。[少样本示例](/zh/prompt-engineering/zero-shot-vs-few-shot)有助于提高编辑和风格转移的一致性。
+- **用多个图像过载：** API上限很高。Claude每次请求最多600张图像（200K上下文模型为100张），每张10 MB，超过20张时像素限制更严。OpenAI每次请求最多1,500张图像、512 MB。Gemini最多接受3,600个图像文件，内联请求上限20 MB（超出请用File API）。大批量结果难以核对，请分成较小的组并逐一标记：「图像1：[描述]、图像2：[描述]」。
+- **云端VLM的隐私与司法管辖风险：** 在欧盟，把含个人数据的图像发送给云端模型属于GDPR下的数据处理，用于识别个人身份的生物特征数据属于第9条规定的特殊类别。用Ollama或LM Studio在本地运行模型，图像会留在您自己的电脑上。本内容不构成法律意见。
+- **PromptQuorum是一个多模型提示分发平台，让您在当前的GPT、Claude、Gemini及其他模型中同时测试多模态提示。** 在三个模型中测试相同的产品图像描述提示时，GPT-5.6返回了最结构化的输出，Claude Opus 5在文本提取中达到了最高精度，Gemini 3.1 Pro捕获了最多的上下文细节—揭示不同模型在不同图像分析任务中表现出色。Claude Opus 5在文档分析中精准；GPT-5.6在场景理解中表现出色；Gemini 3.1 Pro处理复杂的多图像推理。
+- **框架应用：** 将PromptQuorum的结构化提示框架应用于多模态请求。定义角色、背景、约束和输出格式—然后包含图像。这样各个模型得到的是相同的要求。
+- **图像输出上的共识评分：** 当多个模型分析同一图像时，共识评分显示各分析在哪些地方一致。如果三个一致而一个不同，评分会标出异常结果供您核查。
+- **使用PromptQuorum在多个模型间测试。** 各模型的长处因任务而异，并随版本更新而变化。请用您自己的图像测试当前的GPT、Claude和Gemini，并比较回答。
+- **避免三个常见误区：** 提示词含糊（「分析这张图像」）、假设结果精确（VLM会臆造细节）、一次发送大量图像（应分成带标记的小组）。
+- 没有哪个模型在所有图像任务中都最好。当前的GPT、Claude和Gemini模型都能读图，并各自公布约100万令牌的上下文窗口。请用PromptQuorum等工具让多个模型处理您自己的图像，再比较回答。
+- Claude每次API请求最多600张图像（200K上下文模型为100张），OpenAI最多1,500张，Gemini最多3,600个图像文件。往往先触及大小上限：Gemini内联请求限20 MB，OpenAI限512 MB。要得到可核对的结果，请分成带标记的小组发送。
+- 当前的GPT、Claude和Gemini模型都支持PNG、JPEG和WebP。GPT和Claude还支持GIF（OpenAI仅限非动画；Claude只读取第一帧）。Gemini还支持HEIC和HEIF。Claude每张图像限10 MB（Amazon Bedrock上为5 MB），Gemini整个内联请求限20 MB。最新限制请查看各厂商文档。
+- 可以。Ollama可在您自己的电脑上运行Qwen3-VL、Gemma 4、LLaVA等视觉模型，图像在本机处理。效果取决于模型及其大小，依赖之前请先用自己的图像测试。
+- 使用结构化模板(主题/动作/风格/背景/技术)、提供参考图像并指定约束(分辨率、构图、元素数量)。使用同一模型迭代—在迭代之间切换模型会产生不一致的结果。 要让系列图像保持一致，请复用同一张参考图和一字不差的风格描述，并在同一对话中逐步修改；OpenAI和Gemini的API都支持多轮图像编辑。
+- 把图片上传给视觉模型，并要求：「把这张图片写成一段文生图提示词，包含主体、动作、风格、场景、光线和拍摄角度。」把结果粘贴到图像模型中，对比后调整。这只是近似，无法还原原始提示词。请只使用您拥有权利的图片。
+- 在聊天应用中，附上图片并在同一条消息里输入问题。通过API时，把图片和文字作为同一条用户消息中的两个内容块发送，而不是放在系统提示里。单张图片时，Microsoft的指南建议图片放在文字之前；各厂商做法不同，请查看所用模型的指南。
+- [Ollama本地视觉模型](/zh/power-local-llm/ollama-vision-models-review) — 哪些模型能在您自己的电脑上读图
+- [OpenAI Vision API文档](https://developers.openai.com/api/docs/guides/images-vision)
+- [Anthropic Claude Vision文档](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Google Gemini：图像理解](https://aistudio.google.com/docs/image-understanding)
+- [OpenAI：图像生成指南](https://developers.openai.com/api/docs/guides/image-generation)
+- [Gemini：图像生成指南](https://aistudio.google.com/docs/image-generation)
+- [Google Cloud：设计多模态提示](https://docs.cloud.google.com/gemini/platform/models/capabilities/design-multimodal-prompts)
+- [Microsoft：图像提示工程技巧](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/gpt-4-v-prompt-engineering)
+- O prompting multimodal combina texto e imagens; os modelos GPT, Claude e Gemini atuais aceitam imagens como entrada
+- O prompting multimodal assume três formas principais, cada uma adequada para diferentes tarefas. Ler uma imagem e criar uma são capacidades diferentes: o Claude analisa imagens, mas não as gera, enquanto a geração e a edição usam modelos de imagem como o GPT-Image da OpenAI e o Nano Banana do Google
+- **Modelos de visão-linguagem como GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Carbon convertem imagens em vetores de alta dimensão (embeddings) usando um codificador visual e, em seguida, processam esses embeddings junto com tokens de texto em um espaço semântico compartilhado.** Essa abordagem confer
+- **Gerar texto alternativo:** Peça um texto alternativo curto e descritivo e revise-o antes de publicar. "Escreva texto alternativo conciso (cerca de 125 caracteres) para esta imagem que descreva seu conteúdo visual e contexto para um usuário cego." Os 125 caracteres são uma referência comum; as WCAG
+- Cinco hábitos que melhoram a análise de imagens
+- **Diga ao modelo onde olhar, para que serve a imagem e que formato a resposta deve ter.** Esses hábitos vêm dos guias de prompting do Google e da Microsoft e valem para qualquer modelo de visão.
+- **Diga o que é a imagem e por que você pergunta:** "Esta é uma foto de dano em um carro para um relatório de seguro" dá um objetivo que "O que há na imagem?" não dá.
+- **Descrever primeiro, julgar depois:** Em comparações ou raciocínios, peça ao modelo que descreva cada imagem antes de responder à pergunta.
+- **Aponte a parte relevante:** Nomeie a região ou o elemento ("o rótulo da caixa", "o gráfico na metade inferior") ou recorte a imagem.
+- **Defina o formato de saída:** Peça uma tabela, JSON ou lista numerada com campos nomeados, para conferir cada valor na imagem.
+- **Verifique a entrada:** Use imagens nítidas, bem orientadas e com texto legível. Texto borrado, deitado ou minúsculo causa erros de leitura.
+- **Máscaras e imagens de referência:** A API de imagem da OpenAI aceita uma máscara para a área a alterar, mas a trata como orientação, não como contorno exato. Os modelos de imagem do Gemini podem combinar até 14 imagens de referência; diga o que aproveitar de cada uma.
+- **Quatro técnicas tornam as saídas multimodais mais consistentes: indicar o nível de detalhe, formular de forma positiva, definir restrições e mostrar exemplos de antes e depois.** Cada uma ataca uma causa diferente de inconsistência.
+- **Forneça exemplos de antes/depois:** Mostre ao modelo como é um bom resultado. Inclua imagens de exemplo junto com sua solicitação. [Exemplos few-shot](/pt/prompt-engineering/zero-shot-vs-few-shot) melhoram a consistência em edição e transferência de estilo.
+- **Sobrecarregar com múltiplas imagens:** Os limites das APIs são altos. O Claude aceita até 600 imagens por solicitação (100 em modelos com contexto de 200K), com 10 MB por imagem e um limite de pixels mais rígido acima de 20 imagens. A OpenAI aceita até 1.500 imagens e 512 MB por solicitação. O Gem
+- **Riscos de privacidade e jurisdição com VLMs na nuvem:** Na UE, enviar imagens com dados pessoais a um modelo na nuvem é um tratamento sujeito ao RGPD, e dados biométricos usados para identificar uma pessoa são uma categoria especial pelo artigo 9. Um modelo executado localmente com Ollama ou LM St
+- **O PromptQuorum é uma plataforma de despacho de prompts multimódelo que permite testar prompts multimodais nos modelos GPT, Claude e Gemini atuais e em outros, simultaneamente.** Ao testar o mesmo prompt de descrição de imagem de produto em três modelos, o GPT-5.6 retornou a saída mais estruturada,
+- **Aplicação do framework:** Aplique o framework de prompts estruturados do PromptQuorum às solicitações multimodais. Defina funções, contexto, restrições e formato de saída — depois inclua uma imagem. Assim, todos os modelos recebem as mesmas instruções.
+- **Consensus Scoring em resultados de imagens:** Quando vários modelos analisam a mesma imagem, o Consensus Scoring mostra onde as análises coincidem. Se três concordam e um discorda, a pontuação sinaliza o ponto fora da curva para você conferir.
+- **Teste em vários modelos com o PromptQuorum.** Os pontos fortes variam conforme a tarefa e mudam a cada versão; envie suas próprias imagens a modelos GPT, Claude e Gemini atuais e compare as respostas.
+- **Evite três armadilhas:** prompts vagos ("analise esta imagem"), presumir precisão (VLMs alucinam detalhes) e enviar muitas imagens em uma só solicitação (divida em grupos menores rotulados).
+- Nenhum modelo é o melhor para todas as tarefas com imagens. Os modelos GPT, Claude e Gemini atuais leem imagens e informam, cada um, cerca de 1 milhão de tokens de contexto. Envie suas imagens a vários deles, por exemplo com o PromptQuorum, e compare.
+- O Claude aceita até 600 imagens por solicitação de API (100 em modelos com contexto de 200K), a OpenAI até 1.500 e o Gemini até 3.600 arquivos de imagem. Muitas vezes os limites de tamanho chegam antes: o Gemini limita solicitações inline a 20 MB e a OpenAI a 512 MB. Para resultados conferíveis, env
+- Os modelos GPT, Claude e Gemini atuais aceitam PNG, JPEG e WebP. GPT e Claude também aceitam GIF (a OpenAI só sem animação; o Claude lê o primeiro quadro). O Gemini aceita ainda HEIC e HEIF. O Claude limita cada imagem a 10 MB (5 MB no Amazon Bedrock) e o Gemini a solicitação inline inteira a 20 MB.
+- Sim. O Ollama executa modelos de visão como Qwen3-VL, Gemma 4 e LLaVA no seu próprio computador, então a imagem é processada na sua máquina. A qualidade depende do modelo e do tamanho: teste com suas imagens antes de confiar.
+- Use modelos estruturados (Sujeito/Ação/Estilo/Contexto/Técnico), forneça imagens de referência e especifique restrições (resolução, composição, número de elementos). Itere com o mesmo modelo — trocar de modelo entre iterações produz resultados inconsistentes. Para manter uma série de imagens consist
+- Como transformar uma imagem em prompt?
+- Envie a imagem a um modelo de visão e peça: "Descreva esta imagem como um prompt de texto para imagem com assunto, ação, estilo, contexto, iluminação e ângulo de câmera, em um parágrafo." Cole o resultado em um modelo de imagem, compare e ajuste. É uma aproximação: não dá para recuperar o prompt ori
+- Como enviar uma imagem junto com um prompt de texto?
+- Em um aplicativo de chat, anexe a imagem e escreva a pergunta na mesma mensagem. Pela API, envie a imagem e o texto como dois blocos de conteúdo em uma única mensagem de usuário, não no prompt de sistema. Com uma só imagem, o guia da Microsoft sugere colocá-la antes do texto; os fornecedores diferem
+- [Modelos de visão locais no Ollama](/pt/power-local-llm/ollama-vision-models-review) — quais modelos leem imagens no seu próprio computador
+- [Documentação da API Vision da OpenAI](https://developers.openai.com/api/docs/guides/images-vision)
+- [Documentação do Claude Vision da Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Google Gemini: compreensão de imagens](https://aistudio.google.com/docs/image-understanding)
+- [OpenAI: guia de geração de imagens](https://developers.openai.com/api/docs/guides/image-generation)
+- [Gemini: guia de geração de imagens](https://aistudio.google.com/docs/image-generation)
+- [Google Cloud: criar prompts multimodais](https://docs.cloud.google.com/gemini/platform/models/capabilities/design-multimodal-prompts)
+- [Microsoft: técnicas de prompts com imagens](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/gpt-4-v-prompt-engineering)
+- يجمع الاستفسار متعدد الوسائط بين النصوص والصور، وتقبل نماذج GPT وClaude وGemini الحالية الصور كمدخلات
+- يتخذ الاستفسار متعدد الوسائط ثلاثة أشكال رئيسية، كل منها مناسب لمهام مختلفة. قراءة الصورة وإنشاؤها قدرتان مختلفتان: يحلل Claude الصور لكنه لا يولّدها، أما التوليد والتحرير فيعتمدان على نماذج صور مثل GPT-Image من OpenAI وNano Banana من Google.
+- **تحوّل نماذج الرؤية واللغة مثل GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Carbon الصورَ إلى متجهات عالية الأبعاد (تضمينات) باستخدام مشفِّر بصري، ثم تعالج هذه التضمينات جنباً إلى جنب مع رموز النص في فضاء دلالي مشترك.** يمنح هذا النهج نماذج VLM مزايا واضحة عبر مهام متعددة: فهي تُعرِّف الكائنات، وتقرأ ا
+- **توليد النص البديل:** اطلب نصاً بديلاً قصيراً ووصفياً وراجعه بنفسك قبل النشر. "اكتب نصاً بديلاً موجزاً (نحو 125 حرفاً) لهذه الصورة يصف محتواها البصري وسياقها لمستخدم كفيف." رقم 125 حرفاً إرشاد شائع، ولا تحدد معايير WCAG حداً ثابتاً.
+- خمس عادات تحسّن تحليل الصور
+- **أخبر النموذج أين ينظر، وما الغرض من الصورة، وما شكل الإجابة المطلوب.** هذه العادات مستمدة من أدلة Google وMicrosoft وتنطبق على أي نموذج رؤية.
+- **اذكر ما هي الصورة ولماذا تسأل:** عبارة "هذه صورة ضرر في سيارة لتقرير تأمين" تعطي غرضاً لا يعطيه سؤال "ما في الصورة؟".
+- **صِف أولاً ثم احكم:** في المقارنات والاستدلال، اطلب وصف كل صورة قبل الإجابة عن السؤال.
+- **أشر إلى الجزء المعني:** سمِّ المنطقة أو العنصر ("الملصق على العلبة"، "الرسم البياني في النصف السفلي") أو قصّ الصورة.
+- **ثبّت صيغة المخرجات:** اطلب جدولاً أو JSON أو قائمة مرقمة بحقول مسماة، لتتحقق من كل قيمة في الصورة.
+- **تحقق من المدخلات:** استخدم صوراً واضحة ومضبوطة الاتجاه ونصوصاً مقروءة. النص الضبابي أو المقلوب أو الصغير جداً يسبب أخطاء قراءة.
+- **الأقنعة والصور المرجعية:** تقبل واجهة صور OpenAI قناعاً للمنطقة المطلوب تغييرها، لكنها تعده إرشاداً لا حدوداً دقيقة. وتستطيع نماذج صور Gemini دمج ما يصل إلى 14 صورة مرجعية، لذا حدّد ما يؤخذ من كل منها.
+- **أربع تقنيات تجعل المخرجات متعددة الوسائط أكثر اتساقاً: تحديد مستوى التفصيل، والصياغة الإيجابية، والقيود الصريحة، وأمثلة قبل/بعد.** تعالج كل تقنية سبباً مختلفاً للتفاوت.
+- **وفّر أمثلة قبل وبعد:** أرِ النموذج كيف تبدو النتيجة الجيدة. أدرج صور أمثلة جنباً إلى جنب مع طلبك. [أمثلة few-shot](/ar/prompt-engineering/zero-shot-vs-few-shot) تُحسِّن الاتساق في التحرير ونقل الأسلوب.
+- **الإرهاق بصور متعددة:** حدود واجهات البرمجة مرتفعة. يقبل Claude حتى 600 صورة لكل طلب (100 للنماذج ذات نافذة سياق 200K) بحجم 10 ميجابايت للصورة، مع حد أشد للأبعاد عند تجاوز 20 صورة. تقبل OpenAI حتى 1,500 صورة و512 ميجابايت لكل طلب. ويقبل Gemini حتى 3,600 ملف صورة، مع حد 20 ميجابايت للطلب المضمّن (اس
+- **مخاطر الخصوصية والاختصاص القضائي مع النماذج السحابية:** في الاتحاد الأوروبي يُعد إرسال صور تحتوي بيانات شخصية إلى نموذج سحابي معالجة خاضعة للائحة GDPR، والبيانات البيومترية المستخدمة لتحديد هوية شخص فئة خاصة بموجب المادة 9. تشغيل نموذج محلياً عبر Ollama أو LM Studio يبقي الصورة على جهازك. هذا ليس 
+- **PromptQuorum هي منصة توزيع استفسارات متعددة النماذج تتيح لك اختبار الاستفسارات متعددة الوسائط عبر نماذج GPT وClaude وGemini الحالية وغيرها في آنٍ واحد.** عند اختبار استفسار وصف صورة المنتج ذاته عبر ثلاثة نماذج، أعاد GPT-5.6 المخرجات الأكثر تنظيماً، وحقق Claude Opus 5 أعلى دقة في استخراج النصوص، وا
+- **تطبيق الإطار:** طبّق إطار الاستفسارات المنظمة من PromptQuorum على الطلبات متعددة الوسائط. حدد الأدوار والسياق والقيود وتنسيق المخرجات — ثم أضف صورة. بذلك تتلقى كل النماذج المتطلبات نفسها.
+- **تقييم الإجماع على مخرجات الصور:** عندما تحلل نماذج متعددة الصورة ذاتها، يبيّن تقييم الإجماع مواضع اتفاق التحليلات. إذا اتفقت ثلاثة واختلف واحد، تشير الدرجة إلى القيمة الشاذة لتتحقق منها.
+- **اختبر عبر نماذج متعددة باستخدام PromptQuorum.** تختلف نقاط القوة حسب المهمة وتتغير مع كل إصدار، لذا مرّر صورك على نماذج GPT وClaude وGemini الحالية وقارن الإجابات.
+- **تجنّب ثلاثة مزالق:** الاستفسارات الغامضة ("حلِّل هذه الصورة")، وافتراض الدقة (النماذج تهلوس التفاصيل)، وإرسال عدد كبير من الصور في طلب واحد (قسّمها إلى مجموعات صغيرة مسماة).
+- لا يوجد نموذج هو الأفضل لكل مهام الصور. تقرأ نماذج GPT وClaude وGemini الحالية الصور، ويعلن كل منها عن نافذة سياق تبلغ نحو مليون رمز. مرّر صورك على عدة نماذج، مثلاً عبر PromptQuorum، وقارن الإجابات.
+- يقبل Claude حتى 600 صورة لكل طلب API (100 للنماذج ذات نافذة سياق 200K)، وتقبل OpenAI حتى 1,500، ويقبل Gemini حتى 3,600 ملف صورة. وغالباً تُبلغ حدود الحجم أولاً: يحدد Gemini الطلب المضمّن بـ 20 ميجابايت وOpenAI بـ 512 ميجابايت. للحصول على نتائج يمكن التحقق منها أرسل مجموعات صغيرة مسماة.
+- تقبل نماذج GPT وClaude وGemini الحالية صيغ PNG وJPEG وWebP. كما تقبل GPT وClaude صيغة GIF (في OpenAI غير المتحركة فقط، ويقرأ Claude الإطار الأول). ويقبل Gemini أيضاً HEIC وHEIF. يحدد Claude كل صورة بـ 10 ميجابايت (5 على Amazon Bedrock)، ويحدد Gemini الطلب المضمّن كله بـ 20 ميجابايت. راجع وثائق المزو
+- نعم. يشغّل Ollama نماذج رؤية مثل Qwen3-VL وGemma 4 وLLaVA على حاسوبك، فتُعالج الصورة على جهازك. تعتمد الجودة على النموذج وحجمه، لذا اختبره على صورك قبل الاعتماد عليه.
+- استخدم قوالب منظمة (الموضوع/الفعل/الأسلوب/السياق/تقني)، ووفّر صور مرجعية، وحدد القيود (الدقة، التكوين، عدد العناصر). كرِّر مع النموذج ذاته — تبديل النماذج بين التكرارات ينتج نتائج غير متسقة. للحفاظ على اتساق سلسلة صور، أعد استخدام الصورة المرجعية نفسها ووصف الأسلوب نفسه حرفياً، وحسّن داخل محادثة واح
+- كيف أحوّل صورة إلى استفسار؟
+- ارفع الصورة إلى نموذج رؤية واطلب: "صف هذه الصورة كاستفسار لتوليد الصور يشمل الموضوع والفعل والأسلوب والسياق والإضاءة وزاوية الكاميرا في فقرة واحدة." الصق الناتج في نموذج صور وقارن وعدّل. النتيجة تقريبية ولا يمكنها استعادة الاستفسار الأصلي. استخدم فقط الصور التي تملك حقوقها.
+- كيف أرسل صورة مع استفسار نصي؟
+- في تطبيق المحادثة أرفق الصورة واكتب سؤالك في الرسالة نفسها. عبر API أرسل الصورة والنص ككتلتي محتوى في رسالة مستخدم واحدة، لا في استفسار النظام. وعند وجود صورة واحدة يقترح دليل Microsoft وضعها قبل النص؛ يختلف المزودون، فراجع دليل نموذجك.
+- [نماذج الرؤية المحلية في Ollama](/ar/power-local-llm/ollama-vision-models-review) — النماذج التي تقرأ الصور على حاسوبك
+- [توثيق OpenAI Vision API](https://developers.openai.com/api/docs/guides/images-vision)
+- [توثيق Anthropic Claude Vision](https://platform.claude.com/docs/en/build-with-claude/vision)
+- [Google Gemini: فهم الصور](https://aistudio.google.com/docs/image-understanding)
+- [OpenAI: دليل توليد الصور](https://developers.openai.com/api/docs/guides/image-generation)
+- [Gemini: دليل توليد الصور](https://aistudio.google.com/docs/image-generation)
+- [Google Cloud: تصميم الاستفسارات متعددة الوسائط](https://docs.cloud.google.com/gemini/platform/models/capabilities/design-multimodal-prompts)
+- [Microsoft: تقنيات استفسارات الصور](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/gpt-4-v-prompt-engineering)
+- [OpenAI Vision API Documentation](https://developers.openai.com/api/docs/guides/images-vision)
+- [Anthropic Claude Vision Documentation](https://platform.claude.com/docs/en/build-with-claude/vision)
