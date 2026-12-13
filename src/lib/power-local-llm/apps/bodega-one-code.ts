@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, ollama: true, agentMode: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-12', // official changelog, read 2026-10-16
-  lastUpstreamUpdateSource: 'https://www.bodegaone.ai/changelog',
+  lastUpstreamUpdate: '2026-12-11', // v1.0.0-beta.55, GitHub releases
+  lastUpstreamUpdateSource: 'https://github.com/BodegaoneAI/bodegaone-releases/releases',
 }

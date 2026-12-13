@@ -12,7 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/bodega-one-code-review-2026-hero-en.webp',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-03',
     educationalLevel: 'Intermediate',
     audience: 'Developers evaluating a local-first AI coding IDE that lets them choose their own LLM provider instead of being locked to one vendor',
@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'bodega one code vs cursor',
     ],
     leadAnswerBlock:
-      '**Bodega One Code is worth evaluating if you want one local application that combines a code editor, AI chat, and an autonomous coding agent, and you want to choose which LLM powers it rather than being locked to a single vendor.** The IDE supports Bring Your Own LLM (BYOLLM) through more than a dozen provider presets — Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX, and Jan for local inference, plus OpenAI, Anthropic, Groq, Together AI, and OpenRouter for cloud models — and Bodega One Code states you can switch between providers without restarting the app. It is currently in open beta and free to use, including for commercial work; after the beta, personal use stays free on one machine and a one-time $39 license adds a second machine, with no subscription.',
+      '**Bodega One Code is worth evaluating if you want one local application that combines a code editor, AI chat, and an autonomous coding agent, and you want to choose which LLM powers it rather than being locked to a single vendor.** It supports Bring Your Own LLM (BYOLLM) with local runtimes such as Ollama, LM Studio, llama.cpp, and vLLM and cloud APIs such as OpenAI and Anthropic, and the vendor states you can switch providers without restarting the app. It is in open beta, and the [vendor\'s pricing page](https://bodegaone.ai/pricing) states it is free for personal and commercial work, with no license key, tiers, or machine limits. The page does not say whether it stays free after the full launch.',
     quickAnswerTop: {
       en: {
         question: 'Should I use Bodega One Code for local-first AI coding?',
@@ -43,17 +43,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM: 10+ provider presets, including Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX, and Jan.',
           'Bodega One Code states providers can be switched without restarting the IDE.',
-          'Monaco-based editor, tab autocomplete, Git integration, and 26 built-in tools for file operations, shell commands, and web search.',
-          'Vendor-described 5-step verification loop (syntax, type checks, tests) runs after every agent change, and a 9-layer air-gap mode is offered for offline use — neither has been independently benchmarked by PromptQuorum.',
-          'Free for personal use on one machine; a one-time $39 license covers a second machine (no subscription). Currently in open beta, free for everyone including commercial use during the beta.',
-          'Licensing is proprietary: a Business Source License applies to some components after distribution, and the Quality Enforcement Layer plus agentic orchestration stay proprietary.',
+          'Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.',
+          'Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.',
+          'Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.',
+          'Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
       { label: 'What Is Bodega One Code?', anchor: 'what-is-bodega-one-code' },
+      { label: 'Latest Version and Requirements', anchor: 'latest-version' },
       { label: 'Which LLM Providers Does It Support?', anchor: 'byollm-providers' },
       { label: 'What Does the Editor Include?', anchor: 'editor-and-tooling' },
       { label: 'What Is the Verification Loop?', anchor: 'quality-enforcement-loop' },
@@ -87,11 +88,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Combines a code editor, AI chat, and an autonomous coding agent in one local application; positioned around "Bring Your Own LLM" (BYOLLM).',
           '10+ provider presets: Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX, and Jan.',
           'Providers can reportedly be switched without restarting the application.',
-          'Monaco-based editor (the same open-source editor component that powers VS Code), tab autocomplete, Git integration, and 26 built-in tools covering file operations, shell commands, and web search.',
+          'Monaco-based editor (the same open-source editor component that powers VS Code), tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools.',
           'Vendor-described 5-step verification loop runs after every agent change: syntax checks, type checks, and tests, before the change is marked complete.',
-          'Air-gap mode uses 9 network-enforcement layers to block outbound connections, according to Bodega One Code, for use cases that require fully offline operation.',
-          'Free for personal use on one machine; a one-time $39 Pro/commercial license adds a second machine, with no subscription. Currently in open beta, free for everyone including commercial use.',
-          'Proprietary licensing overall — a Business Source License applies to some components after distribution, and the Quality Enforcement Layer plus agentic orchestration remain proprietary.',
+          'Air-gap mode uses 27 enforcement layers as of beta.55 to block the app\'s outbound network paths, according to Bodega One Code.',
+          'Free during the open beta for personal and commercial work: no license key, no tiers, no machine limits, no subscription.',
+          'Closed source. The releases repository README mentions a Business Source License after distribution; the changelog says the source licensing is still being decided.',
         ],
         callouts: [
           {
@@ -109,12 +110,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The product is distributed via bodegaone.ai (also reachable at www.bodegaone.ai), with release builds tracked on GitHub at github.com/BodegaoneAI/bodegaone-releases.',
         ],
       },
+      requirements: {
+        id: 'latest-version',
+        title: 'Which Version Is Current and What Does It Need?',
+        content: [
+          '**The latest release is v1.0.0-beta.55, published on December 11, 2026** ([GitHub releases](https://github.com/BodegaoneAI/bodegaone-releases/releases)). The app is updated often and is still a beta.',
+          'It runs on Windows 10 or later (64-bit), macOS 12 or later, and Linux. The vendor names 8 GB of RAM as the minimum, 16–32 GB for comfortable agent runs with mid-size local models, and 10 GB of free disk. A GPU is not required, but small models on CPU are limited.',
+        ],
+      },
       byollmProviders: {
         id: 'byollm-providers',
         itemHeadings: true,
         title: 'Which LLM Providers Does Bodega One Code Support?',
         content: [
-          '**Bodega One Code ships with more than a dozen built-in provider presets, covering both local inference runtimes and cloud APIs.** Selecting a preset points the editor, chat, and agent at that provider; Bodega One Code states the active provider can be changed without restarting the application.',
+          '**Bodega One Code ships with built-in provider presets for both local inference runtimes and cloud APIs; its changelog counted 36 presets in beta.38.** Selecting a preset points the editor, chat, and agent at that provider, and the vendor states the change takes effect without a restart. A custom OpenAI-compatible endpoint can also be added.',
         ],
         columns: ['Provider', 'Category', 'What it is'],
         rows: [
@@ -133,7 +142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Provider': 'Together AI', 'Category': 'Cloud API', 'What it is': 'Hosted inference API offering a catalog of open-weight models on shared cloud infrastructure.' },
           { 'Provider': 'OpenRouter', 'Category': 'Cloud API', 'What it is': 'Hosted API router that proxies requests to many underlying model providers through one endpoint and key.' },
         ],
-        note: 'Provider presets and defaults can change between Bodega One Code releases. Check the release notes at github.com/BodegaoneAI/bodegaone-releases and the current provider list on bodegaone.ai before assuming a specific preset is still available in the version you install.',
+        note: 'The table lists a selection. Later presets include xAI, Cerebras, SambaNova, DeepInfra, Novita, Nebius, TabbyAPI, and SGLang ([changelog](https://bodegaone.ai/changelog)). Presets can change between releases.',
       },
       editorTooling: {
         id: 'editor-and-tooling',
@@ -144,25 +153,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Tab autocomplete** — inline, model-driven code completion triggered as you type, similar in concept to the completion features in Copilot-style tools.',
           '**Git integration** — source-control operations are available inside the IDE rather than requiring a separate terminal or Git client.',
-          '**26 built-in tools** — the agent has access to a fixed toolset covering file operations (read, write, search across a project), shell command execution, and web search, which it can call as part of completing a coding task.',
+          '**34+ built-in tools** — the vendor docs list tools for file operations, shell commands, web search, memory, and more, which the agent can call during a task.',
           '**Chat plus agent, same application** — the chat interface for asking questions and the autonomous agent for making multi-step changes both run inside the same app and can use the same configured LLM provider.',
+          '**MCP, CLI, and parallel agents** — MCP servers add more tools, a command-line version (Bodega One Code CLI) is available, and sub-agents can work in their own copy of the project, with changes waiting for your review.',
         ],
       },
       qualityEnforcement: {
         id: 'quality-enforcement-loop',
         title: 'What Is the 5-Step Verification Loop?',
         content: [
-          '**Bodega One Code describes a 5-step verification loop that every agent-made change runs through before being marked complete, covering syntax checks, type checks, and tests.** This is the vendor\'s own description of the Quality Enforcement Layer; PromptQuorum has not independently measured its accuracy, false-positive rate, or effect on task completion time.',
+          '**Bodega One Code describes a verification loop, the Quality Enforcement Layer (QEL), that checks agent-made code with compiler and test commands.** According to the [vendor docs](https://bodegaone.ai/docs/code/qel-verification), it builds a checklist from your request, scores the output, runs compile and test gates for supported languages, and sends repair instructions when the score is too low. PromptQuorum has not tested its accuracy, false-positive rate, or effect on task time.',
           'The practical implication, according to the vendor\'s description, is that the agent is expected to catch broken syntax, type errors, and failing tests itself, rather than leaving that verification entirely to the developer after the fact. Whether that holds up depends on the project\'s language, test coverage, and configuration — none of which this review has tested directly.',
-          'The Quality Enforcement Layer and the agentic orchestration around it are proprietary components of Bodega One Code, not part of any open-source release, even though a Business Source License applies to some other parts of the codebase after distribution.',
+          'The Quality Enforcement Layer and the agentic orchestration around it are proprietary. A missing toolchain is scored as neutral and languages without a proof gate are reported as not verified, so a pass is not a guarantee.',
         ],
       },
       airGap: {
         id: 'air-gap-mode',
         title: 'How Does Air-Gap Mode Work?',
         content: [
-          '**Bodega One Code offers an air-gap mode that, according to the vendor, applies 9 separate network-enforcement layers to block all outbound connections, for developers who need the IDE to run fully offline.** This is intended for scenarios where code, prompts, or project data must never leave the local machine — for example working with a fully local model provider (Ollama, llama.cpp, LocalAI) with no cloud fallback enabled.',
-          'PromptQuorum has not independently verified how the 9 layers are implemented or tested their effectiveness at blocking every outbound path. Developers with a genuine air-gap requirement (regulated data, classified environments, contractual no-egress terms) should verify network behavior themselves — for example with an external firewall or network monitor — rather than relying on the feature\'s name alone.',
+          '**Bodega One Code offers an air-gap mode that, according to the vendor, checks 27 separate network paths as of beta.55, including web tools, update checks, cloud models, Git pushes, and remote MCP servers.** It is meant for work where code and prompts must stay on the local machine, so model endpoints must be local (for example Ollama, LM Studio, or llama.cpp).',
+          'PromptQuorum has not tested these layers. The vendor itself notes that air-gap mode sets no operating-system firewall rules, that network shell commands are blocked by pattern (a script that downloads on its own is not caught), and that its attestation is evidence, not proof ([air-gap page](https://bodegaone.ai/air-gap)). If you have a real no-egress requirement, verify with a firewall or network monitor.',
         ],
       },
       licensingPricing: {
@@ -170,15 +180,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'What Does Bodega One Code Cost, and What Is the License?',
         content: [
-          '**Bodega One Code is currently in open beta, and the vendor states the app is free for everyone during the beta period, including for commercial use.** The pricing below is what the vendor states applies after the beta period ends.',
+          '**Bodega One Code is in open beta, and the vendor states it is free to use for personal and commercial work.** No license key, account tier, or machine limit is listed. Cloud model providers charge you directly for API use. Some directory listings still show a one-time $39 Pro price; the [changelog](https://bodegaone.ai/changelog) says in beta.39 that this wording was removed.',
         ],
         columns: ['Plan', 'Price', 'Machines', 'Notes'],
         rows: [
-          { 'Plan': 'Personal', 'Price': 'Free', 'Machines': '1 machine', 'Notes': 'Personal, non-commercial use per the vendor\'s stated terms.' },
-          { 'Plan': 'Pro / commercial', 'Price': '$39 one-time', 'Machines': '2 machines', 'Notes': 'One-time payment, no subscription, per the vendor\'s stated pricing.' },
-          { 'Plan': 'Open beta (current)', 'Price': 'Free', 'Machines': 'Unrestricted during beta', 'Notes': 'Free for everyone, including commercial use, while the open beta is active.' },
+          { 'Plan': 'Open beta (current)', 'Price': 'Free', 'Machines': 'No limit stated', 'Notes': 'Personal and commercial use; no license key' },
+          { 'Plan': 'After full launch', 'Price': 'Not stated', 'Machines': 'Not stated', 'Notes': 'The vendor announces the full launch for later this year' },
         ],
-        note: 'Licensing is proprietary overall. A Business Source License applies to some components of the codebase after distribution, and the Quality Enforcement Layer plus the agentic orchestration layer remain proprietary regardless of license tier. Confirm the current pricing, beta status, and license terms directly on bodegaone.ai before purchasing, since beta terms and pricing can change.',
+        note: 'The app is closed source. The only restriction the changelog names is not to redistribute, resell, or rebrand it, and source licensing is still being decided. Confirm current terms on [bodegaone.ai](https://bodegaone.ai/pricing), since beta terms can change.',
       },
       tradeOffs: {
         id: 'tradeoffs',
@@ -198,18 +207,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Benefit': 'Local-first, with an air-gap option',
-            'What it means in practice': 'Can be configured to run entirely against local models with no outbound network traffic.',
+            'What it means in practice': 'Can be set to use only local models, with air-gap mode blocking the app\'s own outbound paths.',
             'Limitation / caveat': 'Air-gap effectiveness and the verification loop\'s accuracy are vendor claims that this review did not independently test.',
           },
           {
             'Benefit': 'No subscription pricing',
-            'What it means in practice': 'A one-time $39 payment covers a second machine on the Pro/commercial tier; personal use on one machine is free.',
-            'Limitation / caveat': 'Currently in open beta with free access for everyone — post-beta pricing and terms could change before general availability.',
+            'What it means in practice': 'The open beta is free for personal and commercial work, and there is no subscription.',
+            'Limitation / caveat': 'The vendor does not say whether the app stays free after the full launch.',
           },
           {
-            'Benefit': '26 built-in agent tools',
-            'What it means in practice': 'File operations, shell commands, and web search are available to the agent out of the box, without configuring separate MCP servers.',
-            'Limitation / caveat': 'A fixed toolset is less extensible than an open plugin/MCP ecosystem where third parties add new tools.',
+            'Benefit': '34+ built-in tools plus MCP',
+            'What it means in practice': 'File, shell, and web tools work out of the box, and MCP servers can add more.',
+            'Limitation / caveat': 'More tools mean more permissions to review; in Act mode the agent runs without approval prompts.',
           },
           {
             'Benefit': 'Familiar editing surface',
@@ -235,10 +244,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Tool': 'Continue.dev',
             'Link': '[docs.continue.dev](https://docs.continue.dev)',
-            'Form factor': 'Open-source extension for VS Code and JetBrains IDEs',
+            'Form factor': 'Open-source extension for VS Code and JetBrains; repository no longer maintained',
             'Model choice': 'Configurable to local (Ollama, LM Studio) or cloud providers',
             'Local-first design': 'Depends entirely on the configured provider; no dedicated air-gap feature',
-            'Key difference': 'Adds AI chat and autocomplete to an editor you already use, rather than replacing the editor.',
+            'Key difference': 'Adds AI to an editor you already use. Its [repository](https://github.com/continuedev/continue) says 2.0.0 was the final release.',
           },
           {
             'Tool': 'Cline',
@@ -265,7 +274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Developers who want one app instead of an editor plus a separate AI layer.** If maintaining a VS Code extension stack for AI features feels like friction, a single bundled IDE with editor, chat, and agent may be simpler to set up and maintain.',
           '**Developers who want to switch between local and cloud models on the same project.** BYOLLM support across 10+ presets means you can prototype against a cloud model and move to a local one (or the reverse) without changing tools.',
           '**Teams evaluating local-first tooling for cost or privacy reasons.** Running fully against a local provider like Ollama or llama.cpp keeps code and prompts off third-party servers, and the optional air-gap mode targets stricter no-egress requirements.',
-          '**Users who prefer a one-time payment over a subscription.** The stated $39 one-time Pro/commercial license, rather than a recurring fee, may suit developers who want to avoid ongoing AI-tool subscriptions.',
+          '**Users who do not want a subscription.** The app is currently free in open beta, and there is no subscription; cloud API usage is billed by the model provider.',
           '**Early adopters comfortable evaluating beta software.** The current open-beta window gives free access, including commercial use, to test the IDE before committing to it long-term.',
         ],
       },
@@ -273,11 +282,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Who Should Not Use Bodega One Code',
         items: [
-          '**Developers who want to stay inside VS Code itself.** Bodega One Code is a separate application, not a VS Code extension — if you need AI features added to your existing VS Code setup, Continue.dev or Cline fit that model better.',
+          '**Developers who want to stay inside VS Code itself.** Bodega One Code is a separate application, not a VS Code extension. If you want AI features in your existing VS Code setup, Cline fits that model better.',
           '**Teams that require fully open-source tooling end to end.** The Quality Enforcement Layer and agentic orchestration are proprietary, and a Business Source License applies to some components after distribution — teams that need every layer to be open source (as with Aider, Continue.dev, or Cline) should evaluate the license terms first.',
-          '**Anyone who needs the verification loop or air-gap claims independently audited before relying on them.** This review reports what Bodega One Code publishes about the 5-step verification loop and the 9-layer air-gap mode; neither has been benchmarked or security-tested by PromptQuorum. Regulated or high-security environments should run their own verification.',
-          '**Users who need a terminal-only workflow.** Bodega One Code is a GUI application built around an editor; developers who prefer a command-line-first pair-programming tool should look at Aider instead.',
-          '**Anyone planning around today\'s free beta pricing as a long-term guarantee.** Post-beta pricing and license terms are the vendor\'s stated intent, not a contractual guarantee — confirm current terms on bodegaone.ai before budgeting around them.',
+          '**Anyone who needs the verification loop or air-gap claims independently audited before relying on them.** This review reports what Bodega One Code publishes; PromptQuorum has not benchmarked the verification loop or security-tested air-gap mode. Regulated or high-security environments should run their own checks.',
+          '**Developers who want a mature terminal tool with open source code.** Bodega One Code now has a command-line version, but its source is private; Aider is an open-source terminal tool.',
+          '**Anyone who needs a long-term price commitment.** The app is free in open beta, but the vendor does not state the terms after the full launch.',
         ],
       },
       faq: {
@@ -298,15 +307,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is Bodega One Code free?',
-            a: 'Bodega One Code is currently in open beta and free for everyone, including commercial use, according to the vendor. After the beta, the vendor\'s stated terms are: free for personal use on one machine, and a one-time $39 payment for a Pro/commercial license covering two machines, with no subscription.',
+            a: 'Yes, during the open beta. The vendor states it is free for personal and commercial work, with no license key, tiers, or machine limits. It does not say whether that stays the case after the full launch, which it announces for later this year. You pay cloud model providers directly.',
           },
           {
             q: 'Is Bodega One Code open source?',
-            a: 'Not entirely. A Business Source License applies to some components after distribution, but the Quality Enforcement Layer and the agentic orchestration layer are proprietary and stay that way. Developers who need a fully open-source local coding tool should look at alternatives like Continue.dev, Cline, or Aider.',
+            a: 'No. The app is developed in a private repository. The releases repository README mentions a Business Source License after distribution and keeps the Quality Enforcement Layer and agentic orchestration proprietary, while the changelog says the source licensing is still being decided. For open-source options, look at Cline or Aider.',
           },
           {
             q: 'What editor does Bodega One Code use?',
-            a: 'Bodega One Code is built on Monaco, the same open-source editor component used by Visual Studio Code, and adds tab autocomplete, Git integration, and 26 built-in tools for file operations, shell commands, and web search available to the agent.',
+            a: 'Bodega One Code is built on Monaco, the same open-source editor component used by Visual Studio Code, and adds tab autocomplete, Git integration, and 34+ built-in tools for the agent.',
           },
           {
             q: 'What is the 5-step verification loop?',
@@ -314,15 +323,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What is air-gap mode in Bodega One Code?',
-            a: 'Air-gap mode is a setting Bodega One Code describes as applying 9 network-enforcement layers to block all outbound connections, intended for developers who need the IDE to run fully offline. PromptQuorum has not independently tested how completely the 9 layers block outbound traffic — verify this yourself for any environment with a genuine no-egress requirement.',
+            a: 'Air-gap mode is a setting that, according to the vendor, checks 27 separate network paths as of beta.55 to block outbound connections. It sets no operating-system firewall rules, and PromptQuorum has not tested it, so verify this yourself where no data may leave the machine.',
           },
           {
             q: 'How does Bodega One Code compare to Continue.dev, Cline, or Aider?',
-            a: 'Continue.dev and Cline are open-source extensions that add AI chat, autocomplete, or an autonomous agent to an existing VS Code (or JetBrains) install. Aider is a terminal-based, open-source AI pair-programming tool with no bundled editor. Bodega One Code is a separate, standalone application that bundles the editor itself with chat and an agent, and its core Quality Enforcement Layer and agentic orchestration are proprietary rather than open source.',
+            a: 'Cline is an open-source agent extension for VS Code that also offers a command-line version. Continue.dev is an open-source extension whose repository says it is no longer actively maintained. Aider is an open-source terminal tool. Bodega One Code is a standalone, closed-source application that bundles the editor with chat and an agent.',
           },
           {
             q: 'Can I use Bodega One Code fully offline?',
-            a: 'Yes, if you configure it to use a local provider (Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX, or Jan) and enable air-gap mode, which Bodega One Code states blocks outbound network connections through 9 enforcement layers. Using a cloud provider (OpenAI, Anthropic, Groq, Together AI, OpenRouter) requires an internet connection regardless of this setting.',
+            a: 'Yes, if you use a local model (for example through Ollama, LM Studio, llama.cpp, vLLM, or Jan) and enable air-gap mode, which the vendor says blocks the app\'s outbound connections through 27 layers as of beta.55. Cloud models need an internet connection and are refused while air-gap mode is on.',
+          },
+          {
+            q: 'Does Bodega One Code support MCP?',
+            a: 'Yes. The vendor documentation says tools from connected MCP (Model Context Protocol) servers are registered alongside the built-in tools, and air-gap mode refuses remote and network-dependent MCP servers.',
+          },
+          {
+            q: 'Which systems does Bodega One Code run on?',
+            a: 'The [download page](https://bodegaone.ai/download) lists Windows 10 or later (64-bit), macOS 12 or later (Apple Silicon and Intel), and Linux (AppImage or .deb). It names 8 GB of RAM as the minimum, 16–32 GB for comfortable agent runs with mid-size local models, and 10 GB of free disk.',
+          },
+          {
+            q: 'Does Bodega One Code send telemetry or need an account?',
+            a: 'The vendor documentation states there is no usage analytics and no crash reporting. Beta builds ask for an email address on an activation screen and add it to the beta mailing list; air-gap mode disables that. With a cloud model, your prompts and code context go to that provider.',
           },
         ],
       },
@@ -330,7 +351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Bodega One Code\'s core idea — one local application that bundles an editor, AI chat, and an autonomous agent, with the model provider left entirely up to the developer — addresses a real gap between single-vendor AI IDEs and bare-bones extensions that require you to assemble your own provider configuration. The BYOLLM provider list is broad, covering the major local runtimes (Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX, Jan) and the major cloud APIs (OpenAI, Anthropic, Groq, Together AI, OpenRouter) in one place, and the pricing model — free personal use plus a one-time $39 fee for a second machine, no subscription — is straightforward. The two features that most differentiate it, the 5-step verification loop and the 9-layer air-gap mode, are vendor-described rather than independently benchmarked here, so treat them as claims to verify against your own project and network requirements rather than guarantees. Developers who want a single bundled IDE and are comfortable with a proprietary Quality Enforcement Layer should try it during the current free open beta; developers who need a fully open-source stack, or who want to keep working inside VS Code itself, are better served by Continue.dev, Cline, or Aider.',
+          'Bodega One Code\'s core idea — one local application that bundles an editor, AI chat, and an autonomous agent, with the model provider left up to the developer — suits developers who do not want to assemble that setup from extensions. The provider list covers the major local runtimes and cloud APIs, MCP servers extend the built-in tools, and the app is currently free in open beta for personal and commercial work. The verification loop and the 27-layer air-gap mode are vendor descriptions that PromptQuorum has not tested, the source is private, and terms after the full launch are not stated. Developers who accept that can try it during the beta; developers who need an open-source stack or want to stay inside VS Code are better served by Cline or Aider.',
       },
       sources: {
         id: 'sources',
@@ -339,6 +360,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bodega One Code official site](https://bodegaone.ai) — product overview, BYOLLM provider list, pricing and licensing terms.',
           '[Bodega One Code (www)](https://www.bodegaone.ai) — mirrored product site.',
           '[Bodega One Code releases on GitHub](https://github.com/BodegaoneAI/bodegaone-releases) — release notes and build history.',
+          '[Bodega One Code pricing](https://bodegaone.ai/pricing) and [download page](https://bodegaone.ai/download) — beta terms, platforms, and system requirements.',
+          '[Bodega One Code docs](https://bodegaone.ai/docs), [air-gap page](https://bodegaone.ai/air-gap), and [changelog](https://bodegaone.ai/changelog) — tools, verification, air-gap mode, and release history.',
         ],
       },
       relatedReading: {
@@ -360,7 +383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/bodega-one-code-review-2026-hero-de.webp',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-03',
     educationalLevel: 'Intermediate',
     audience: 'Entwickler, die eine lokal-first KI-Coding-IDE evaluieren, bei der sie selbst den LLM-Anbieter wählen können, statt an einen Anbieter gebunden zu sein',
@@ -382,7 +405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'bodega one code vs cursor',
     ],
     leadAnswerBlock:
-      '**Bodega One Code lohnt sich für alle, die eine einzige lokale Anwendung wollen, die Code-Editor, KI-Chat und einen autonomen Coding-Agenten vereint — und dabei selbst entscheiden möchten, welches LLM sie antreibt, statt an einen Anbieter gebunden zu sein.** Die IDE unterstützt Bring Your Own LLM (BYOLLM) über mehr als ein Dutzend Anbieter-Presets — Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX und Jan für lokale Inferenz sowie OpenAI, Anthropic, Groq, Together AI und OpenRouter für Cloud-Modelle — und laut Bodega One Code lässt sich zwischen Anbietern wechseln, ohne die App neu zu starten. Aktuell befindet sich das Tool in der offenen Betaphase und ist kostenlos nutzbar, auch kommerziell; nach der Beta bleibt die private Nutzung auf einem Gerät kostenlos, ein einmaliger Betrag von 39 $ schaltet ein zweites Gerät frei, ohne Abo.',
+      '**Bodega One Code ist einen Blick wert, wenn Sie eine lokale Anwendung mit Code-Editor, KI-Chat und autonomem Coding-Agenten wollen und selbst wählen möchten, welches LLM sie antreibt.** Die App unterstützt Bring Your Own LLM (BYOLLM) mit lokalen Laufzeiten wie Ollama, LM Studio, llama.cpp und vLLM sowie Cloud-APIs wie OpenAI und Anthropic; laut Hersteller lässt sich der Anbieter ohne Neustart wechseln. Sie befindet sich in der offenen Beta, und die [Preisseite des Herstellers](https://bodegaone.ai/pricing) nennt sie kostenlos für private und kommerzielle Arbeit, ohne Lizenzschlüssel, Stufen oder Gerätelimit. Ob das nach dem vollständigen Start so bleibt, steht dort nicht.',
     quickAnswerTop: {
       en: {
         question: 'Should I use Bodega One Code for local-first AI coding?',
@@ -391,12 +414,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM: 10+ provider presets, including Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX, and Jan.',
           'Bodega One Code states providers can be switched without restarting the IDE.',
-          'Monaco-based editor, tab autocomplete, Git integration, and 26 built-in tools for file operations, shell commands, and web search.',
-          'Vendor-described 5-step verification loop (syntax, type checks, tests) runs after every agent change, and a 9-layer air-gap mode is offered for offline use — neither has been independently benchmarked by PromptQuorum.',
-          'Free for personal use on one machine; a one-time $39 license covers a second machine (no subscription). Currently in open beta, free for everyone including commercial use during the beta.',
-          'Licensing is proprietary: a Business Source License applies to some components after distribution, and the Quality Enforcement Layer plus agentic orchestration stay proprietary.',
+          'Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.',
+          'Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.',
+          'Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.',
+          'Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
       de: {
         question: 'Sollte ich Bodega One Code für lokal-first KI-Coding nutzen?',
@@ -405,17 +428,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM: 10+ Anbieter-Presets, u. a. Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX und Jan.',
           'Laut Bodega One Code lassen sich Anbieter wechseln, ohne die IDE neu zu starten.',
-          'Monaco-basierter Editor, Tab-Autovervollständigung, Git-Integration und 26 eingebaute Tools für Dateioperationen, Shell-Befehle und Websuche.',
-          'Vom Hersteller beschriebene 5-stufige Verifikationsschleife (Syntax, Typprüfung, Tests) läuft nach jeder Agenten-Änderung; ein 9-schichtiger Air-Gap-Modus wird für Offline-Nutzung angeboten — beides wurde von PromptQuorum nicht unabhängig geprüft.',
-          'Kostenlos für private Nutzung auf einem Gerät; eine einmalige Lizenz für 39 $ deckt ein zweites Gerät ab (kein Abo). Aktuell in offener Beta, kostenlos für alle inklusive kommerzieller Nutzung.',
-          'Die Lizenzierung ist insgesamt proprietär: Eine Business Source License gilt für manche Komponenten nach der Distribution, und die Quality Enforcement Layer sowie die agentische Orchestrierung bleiben proprietär.',
+          'Monaco-basierter Editor, Tab-Autovervollständigung, Git-Integration, MCP-Server und laut Hersteller-Doku mehr als 34 eingebaute Agenten-Tools.',
+          'Vom Hersteller beschriebene Verifikationsschleife (Kompilierprüfung, Tests, Reparatur) und Air-Gap-Modus mit 27 Schutzebenen (Stand beta.55); PromptQuorum hat beides nicht getestet.',
+          'In der offenen Beta kostenlos für private und kommerzielle Arbeit, ohne Lizenzschlüssel und Abo. Cloud-Modellanbieter rechnen direkt ab.',
+          'Closed Source: Die App wird in einem privaten Repository entwickelt; laut Changelog ist die Quellcode-Lizenzierung noch nicht entschieden.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
       { label: 'Was ist Bodega One Code?', anchor: 'what-is-bodega-one-code' },
+      { label: 'Aktuelle Version und Anforderungen', anchor: 'latest-version' },
       { label: 'Welche LLM-Anbieter werden unterstützt?', anchor: 'byollm-providers' },
       { label: 'Was bietet der Editor?', anchor: 'editor-and-tooling' },
       { label: 'Was ist die Verifikationsschleife?', anchor: 'quality-enforcement-loop' },
@@ -449,11 +473,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Vereint Code-Editor, KI-Chat und autonomen Coding-Agenten in einer lokalen Anwendung; ausgerichtet auf „Bring Your Own LLM" (BYOLLM).',
           '10+ Anbieter-Presets: Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX und Jan.',
           'Anbieter lassen sich laut Hersteller wechseln, ohne die Anwendung neu zu starten.',
-          'Monaco-basierter Editor (dieselbe Open-Source-Editor-Komponente, die auch VS Code antreibt), Tab-Autovervollständigung, Git-Integration und 26 eingebaute Tools für Dateioperationen, Shell-Befehle und Websuche.',
+          'Monaco-basierter Editor (dieselbe Open-Source-Komponente wie in VS Code), Tab-Autovervollständigung, Git-Integration, MCP-Server und mehr als 34 eingebaute Agenten-Tools.',
           'Vom Hersteller beschriebene 5-stufige Verifikationsschleife läuft nach jeder Agenten-Änderung: Syntaxprüfung, Typprüfung und Tests, bevor eine Änderung als abgeschlossen markiert wird.',
-          'Der Air-Gap-Modus nutzt laut Bodega One Code 9 separate Netzwerk-Durchsetzungsebenen, um ausgehende Verbindungen zu blockieren — für Anwendungsfälle, die vollständig offline laufen müssen.',
-          'Kostenlos für private Nutzung auf einem Gerät; eine einmalige Pro-/kommerzielle Lizenz für 39 $ deckt ein zweites Gerät ab, ohne Abo. Aktuell in offener Beta, kostenlos für alle inklusive kommerzieller Nutzung.',
-          'Insgesamt proprietäre Lizenzierung — eine Business Source License gilt für manche Komponenten nach der Distribution, und die Quality Enforcement Layer sowie die agentische Orchestrierung bleiben proprietär.',
+          'Der Air-Gap-Modus nutzt laut Bodega One Code 27 Schutzebenen (Stand beta.55), um ausgehende Netzwerkpfade der App zu blockieren.',
+          'In der offenen Beta kostenlos für private und kommerzielle Arbeit: kein Lizenzschlüssel, keine Stufen, kein Gerätelimit, kein Abo.',
+          'Closed Source. Die README des Release-Repositorys nennt eine Business Source License nach der Distribution; laut Changelog ist die Quellcode-Lizenzierung noch offen.',
         ],
         callouts: [
           {
@@ -471,12 +495,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Das Produkt wird über bodegaone.ai (auch erreichbar unter www.bodegaone.ai) vertrieben, Release-Builds werden auf GitHub unter github.com/BodegaoneAI/bodegaone-releases nachverfolgt.',
         ],
       },
+      requirements: {
+        id: 'latest-version',
+        title: 'Welche Version ist aktuell und was braucht sie?',
+        content: [
+          '**Die neueste Version ist v1.0.0-beta.55 vom 11. Dezember 2026** ([GitHub-Releases](https://github.com/BodegaoneAI/bodegaone-releases/releases)). Die App wird häufig aktualisiert und ist noch eine Beta.',
+          'Sie läuft unter Windows 10 oder neuer (64 Bit), macOS 12 oder neuer und Linux. Der Hersteller nennt 8 GB RAM als Minimum, 16–32 GB für flüssige Agentenläufe mit mittelgroßen lokalen Modellen und 10 GB freien Speicherplatz. Eine GPU ist nicht vorgeschrieben, auf der CPU sind aber nur kleine Modelle sinnvoll.',
+        ],
+      },
       byollmProviders: {
         id: 'byollm-providers',
         itemHeadings: true,
         title: 'Welche LLM-Anbieter unterstützt Bodega One Code?',
         content: [
-          '**Bodega One Code liefert mehr als ein Dutzend eingebaute Anbieter-Presets, die sowohl lokale Inferenz-Laufzeiten als auch Cloud-APIs abdecken.** Die Auswahl eines Presets richtet Editor, Chat und Agent auf diesen Anbieter aus; laut Bodega One Code lässt sich der aktive Anbieter wechseln, ohne die Anwendung neu zu starten.',
+          '**Bodega One Code bringt Anbieter-Presets für lokale Laufzeiten und Cloud-APIs mit; das Changelog zählte in beta.38 bereits 36 Presets.** Ein Preset richtet Editor, Chat und Agent auf diesen Anbieter aus; laut Hersteller wirkt der Wechsel ohne Neustart. Auch ein eigener OpenAI-kompatibler Endpunkt lässt sich eintragen.',
         ],
         columns: ['Anbieter', 'Kategorie', 'Was es ist'],
         rows: [
@@ -495,7 +527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Anbieter': 'Together AI', 'Kategorie': 'Cloud-API', 'Was es ist': 'Gehostete Inferenz-API mit einem Katalog offener Modelle auf geteilter Cloud-Infrastruktur.' },
           { 'Anbieter': 'OpenRouter', 'Kategorie': 'Cloud-API', 'Was es ist': 'Gehosteter API-Router, der Anfragen über einen Endpunkt und Schlüssel an viele zugrunde liegende Modellanbieter weiterleitet.' },
         ],
-        note: 'Anbieter-Presets und Standardeinstellungen können sich zwischen Bodega-One-Code-Releases ändern. Prüfen Sie die Release Notes unter github.com/BodegaoneAI/bodegaone-releases und die aktuelle Anbieterliste auf bodegaone.ai, bevor Sie davon ausgehen, dass ein bestimmtes Preset in der installierten Version noch verfügbar ist.',
+        note: 'Die Tabelle zeigt eine Auswahl. Später hinzugekommene Presets sind unter anderem xAI, Cerebras, SambaNova, DeepInfra, Novita, Nebius, TabbyAPI und SGLang ([Changelog](https://bodegaone.ai/changelog)). Presets können sich zwischen Versionen ändern.',
       },
       editorTooling: {
         id: 'editor-and-tooling',
@@ -506,25 +538,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Tab-Autovervollständigung** — inline, modellgesteuerte Code-Vervollständigung während der Eingabe, konzeptionell ähnlich zu den Vervollständigungsfunktionen in Copilot-artigen Tools.',
           '**Git-Integration** — Versionskontroll-Operationen sind direkt in der IDE verfügbar, statt ein separates Terminal oder einen Git-Client zu erfordern.',
-          '**26 eingebaute Tools** — der Agent hat Zugriff auf ein festes Toolset für Dateioperationen (Lesen, Schreiben, projektweite Suche), Shell-Befehlsausführung und Websuche, das er zur Erledigung einer Coding-Aufgabe aufrufen kann.',
+          '**Mehr als 34 eingebaute Tools** — die Hersteller-Doku nennt Tools für Dateien, Shell-Befehle, Websuche, Gedächtnis und mehr, die der Agent bei einer Aufgabe aufrufen kann.',
           '**Chat und Agent in derselben Anwendung** — die Chat-Oberfläche für Fragen und der autonome Agent für mehrstufige Änderungen laufen beide in derselben App und können denselben konfigurierten LLM-Anbieter nutzen.',
+          '**MCP, CLI und parallele Agenten** — MCP-Server ergänzen weitere Tools, es gibt eine Kommandozeilen-Version (Bodega One Code CLI), und Sub-Agenten können in einer eigenen Projektkopie arbeiten; ihre Änderungen warten auf Ihre Prüfung.',
         ],
       },
       qualityEnforcement: {
         id: 'quality-enforcement-loop',
         title: 'Was ist die 5-stufige Verifikationsschleife?',
         content: [
-          '**Bodega One Code beschreibt eine 5-stufige Verifikationsschleife, die jede vom Agenten vorgenommene Änderung durchläuft, bevor sie als abgeschlossen markiert wird — mit Syntaxprüfung, Typprüfung und Tests.** Dies ist die Eigenbeschreibung der Quality Enforcement Layer durch den Hersteller; PromptQuorum hat weder Genauigkeit noch Falsch-Positiv-Rate noch Auswirkung auf die Bearbeitungszeit unabhängig gemessen.',
+          '**Bodega One Code beschreibt eine Verifikationsschleife, die Quality Enforcement Layer (QEL), die Agenten-Code mit Compiler- und Testbefehlen prüft.** Laut [Hersteller-Doku](https://bodegaone.ai/docs/code/qel-verification) leitet sie aus der Anfrage eine Checkliste ab, bewertet das Ergebnis, führt für unterstützte Sprachen Kompilier- und Testprüfungen aus und gibt bei zu niedriger Bewertung Reparaturhinweise. PromptQuorum hat Genauigkeit, Fehlalarmrate und Zeitaufwand nicht getestet.',
           'Die praktische Konsequenz laut Herstellerbeschreibung ist, dass der Agent defekte Syntax, Typfehler und fehlschlagende Tests selbst erkennen soll, statt diese Prüfung vollständig der Entwicklerin oder dem Entwickler im Nachhinein zu überlassen. Ob das in der Praxis trägt, hängt von Sprache, Testabdeckung und Konfiguration des jeweiligen Projekts ab — nichts davon wurde in dieser Rezension direkt geprüft.',
-          'Die Quality Enforcement Layer und die zugehörige agentische Orchestrierung sind proprietäre Komponenten von Bodega One Code und nicht Teil einer Open-Source-Veröffentlichung, auch wenn für andere Teile der Codebasis nach der Distribution eine Business Source License gilt.',
+          'Die Quality Enforcement Layer und die agentische Orchestrierung sind proprietär. Eine fehlende Toolchain wird neutral gewertet, und Sprachen ohne Prüfung gelten als nicht verifiziert; ein Bestehen ist also keine Garantie.',
         ],
       },
       airGap: {
         id: 'air-gap-mode',
         title: 'Wie funktioniert der Air-Gap-Modus?',
         content: [
-          '**Bodega One Code bietet einen Air-Gap-Modus, der laut Hersteller 9 separate Netzwerk-Durchsetzungsebenen anwendet, um alle ausgehenden Verbindungen zu blockieren — für Entwicklerinnen und Entwickler, die die IDE vollständig offline betreiben müssen.** Gedacht ist das für Szenarien, in denen Code, Prompts oder Projektdaten das lokale Gerät niemals verlassen dürfen — etwa bei Nutzung eines vollständig lokalen Anbieters (Ollama, llama.cpp, LocalAI) ohne aktivierten Cloud-Fallback.',
-          'PromptQuorum hat weder unabhängig geprüft, wie die 9 Ebenen implementiert sind, noch deren Wirksamkeit beim Blockieren jedes ausgehenden Pfads getestet. Entwicklerinnen und Entwickler mit einer echten Air-Gap-Anforderung (regulierte Daten, klassifizierte Umgebungen, vertragliche No-Egress-Klauseln) sollten das Netzwerkverhalten selbst prüfen — etwa mit einer externen Firewall oder einem Netzwerkmonitor —, statt sich allein auf den Namen der Funktion zu verlassen.',
+          '**Bodega One Code bietet einen Air-Gap-Modus, der laut Hersteller (Stand beta.55) 27 einzelne Netzwerkpfade prüft, darunter Web-Tools, Update-Checks, Cloud-Modelle, Git-Pushes und entfernte MCP-Server.** Gedacht ist er für Arbeit, bei der Code und Prompts auf dem eigenen Rechner bleiben sollen; Modell-Endpunkte müssen dann lokal sein (etwa Ollama, LM Studio oder llama.cpp).',
+          'PromptQuorum hat diese Ebenen nicht getestet. Der Hersteller weist selbst darauf hin, dass der Modus keine Firewall-Regeln im Betriebssystem setzt, Netzwerkbefehle in der Shell nur nach Muster blockiert werden (ein selbst herunterladendes Skript wird nicht erfasst) und die Attestierung ein Indiz, aber kein Beweis ist ([Air-Gap-Seite](https://bodegaone.ai/air-gap)). Wer wirklich keinen Datenabfluss zulassen darf, sollte mit Firewall oder Netzwerkmonitor prüfen.',
         ],
       },
       licensingPricing: {
@@ -532,15 +565,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Was kostet Bodega One Code, und welche Lizenz gilt?',
         content: [
-          '**Bodega One Code befindet sich aktuell in der offenen Betaphase, und laut Hersteller ist die App während der Beta für alle kostenlos, auch für kommerzielle Nutzung.** Die folgenden Preise gelten laut Hersteller nach Ende der Beta.',
+          '**Bodega One Code ist in der offenen Beta und laut Hersteller kostenlos für private und kommerzielle Arbeit.** Lizenzschlüssel, Kontostufen oder Gerätelimits werden nicht genannt. Die Nutzung von Cloud-APIs berechnet der jeweilige Modellanbieter. Manche Verzeichniseinträge nennen noch einen einmaligen Pro-Preis von 39 $; laut [Changelog](https://bodegaone.ai/changelog) wurde diese Angabe mit beta.39 entfernt.',
         ],
         columns: ['Plan', 'Preis', 'Geräte', 'Hinweise'],
         rows: [
-          { 'Plan': 'Privat', 'Preis': 'Kostenlos', 'Geräte': '1 Gerät', 'Hinweise': 'Private, nicht-kommerzielle Nutzung gemäß den vom Hersteller angegebenen Bedingungen.' },
-          { 'Plan': 'Pro / kommerziell', 'Preis': '39 $ einmalig', 'Geräte': '2 Geräte', 'Hinweise': 'Einmalzahlung, kein Abo, gemäß den vom Hersteller angegebenen Preisen.' },
-          { 'Plan': 'Offene Beta (aktuell)', 'Preis': 'Kostenlos', 'Geräte': 'Unbeschränkt während der Beta', 'Hinweise': 'Kostenlos für alle, auch kommerzielle Nutzung, solange die offene Beta läuft.' },
+          { 'Plan': 'Offene Beta (aktuell)', 'Preis': 'Kostenlos', 'Geräte': 'Kein Limit genannt', 'Hinweise': 'Private und kommerzielle Nutzung; kein Lizenzschlüssel' },
+          { 'Plan': 'Nach vollem Start', 'Preis': 'Nicht genannt', 'Geräte': 'Nicht genannt', 'Hinweise': 'Der Hersteller kündigt den vollen Start für später in diesem Jahr an' },
         ],
-        note: 'Die Lizenzierung ist insgesamt proprietär. Für manche Komponenten der Codebasis gilt nach der Distribution eine Business Source License, und die Quality Enforcement Layer sowie die agentische Orchestrierungsschicht bleiben unabhängig von der Lizenzstufe proprietär. Prüfen Sie aktuelle Preise, Beta-Status und Lizenzbedingungen direkt auf bodegaone.ai, bevor Sie kaufen, da sich Beta-Bedingungen und Preise ändern können.',
+        note: 'Die App ist Closed Source. Als Einschränkung nennt das Changelog nur: nicht weiterverteilen, weiterverkaufen oder umbenennen; die Quellcode-Lizenz ist noch offen. Aktuelle Bedingungen auf [bodegaone.ai](https://bodegaone.ai/pricing) prüfen, da sich Beta-Bedingungen ändern können.',
       },
       tradeOffs: {
         id: 'tradeoffs',
@@ -560,18 +592,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Vorteil': 'Lokal-first, mit Air-Gap-Option',
-            'Was das in der Praxis bedeutet': 'Lässt sich so konfigurieren, dass es vollständig gegen lokale Modelle ohne ausgehenden Netzwerkverkehr läuft.',
+            'Was das in der Praxis bedeutet': 'Lässt sich auf rein lokale Modelle einstellen; der Air-Gap-Modus blockiert die ausgehenden Pfade der App.',
             'Einschränkung / Hinweis': 'Wirksamkeit des Air-Gap-Modus und Genauigkeit der Verifikationsschleife sind Herstellerangaben, die in dieser Rezension nicht unabhängig geprüft wurden.',
           },
           {
             'Vorteil': 'Keine Abo-Preise',
-            'Was das in der Praxis bedeutet': 'Eine einmalige Zahlung von 39 $ deckt ein zweites Gerät in der Pro-/kommerziellen Stufe ab; private Nutzung auf einem Gerät ist kostenlos.',
-            'Einschränkung / Hinweis': 'Aktuell in offener Beta mit kostenlosem Zugang für alle — Preise und Bedingungen nach der Beta könnten sich bis zur allgemeinen Verfügbarkeit ändern.',
+            'Was das in der Praxis bedeutet': 'Die offene Beta ist für private und kommerzielle Arbeit kostenlos, ein Abo gibt es nicht.',
+            'Einschränkung / Hinweis': 'Ob die App nach dem vollen Start kostenlos bleibt, sagt der Hersteller nicht.',
           },
           {
-            'Vorteil': '26 eingebaute Agenten-Tools',
-            'Was das in der Praxis bedeutet': 'Dateioperationen, Shell-Befehle und Websuche stehen dem Agenten von Haus aus zur Verfügung, ohne separate MCP-Server zu konfigurieren.',
-            'Einschränkung / Hinweis': 'Ein festes Toolset ist weniger erweiterbar als ein offenes Plugin-/MCP-Ökosystem, in dem Dritte neue Tools hinzufügen.',
+            'Vorteil': 'Mehr als 34 Tools plus MCP',
+            'Was das in der Praxis bedeutet': 'Datei-, Shell- und Web-Tools funktionieren sofort, MCP-Server ergänzen weitere.',
+            'Einschränkung / Hinweis': 'Mehr Tools bedeuten mehr zu prüfende Rechte; im Act-Modus arbeitet der Agent ohne Rückfragen.',
           },
           {
             'Vorteil': 'Vertraute Editieroberfläche',
@@ -597,10 +629,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Tool': 'Continue.dev',
             'Link': '[docs.continue.dev](https://docs.continue.dev)',
-            'Formfaktor': 'Open-Source-Erweiterung für VS Code und JetBrains-IDEs',
+            'Formfaktor': 'Open-Source-Erweiterung für VS Code und JetBrains; Repository nicht mehr gepflegt',
             'Modellwahl': 'Konfigurierbar auf lokale (Ollama, LM Studio) oder Cloud-Anbieter',
             'Lokal-first-Design': 'Hängt vollständig vom konfigurierten Anbieter ab; keine dedizierte Air-Gap-Funktion',
-            'Wesentlicher Unterschied': 'Ergänzt einen bereits genutzten Editor um KI-Chat und Autovervollständigung, statt den Editor zu ersetzen.',
+            'Wesentlicher Unterschied': 'Ergänzt einen vorhandenen Editor um KI. Laut [Repository](https://github.com/continuedev/continue) war 2.0.0 das letzte Release.',
           },
           {
             'Tool': 'Cline',
@@ -627,7 +659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Entwickler, die eine App statt Editor plus separater KI-Schicht wollen.** Wenn das Pflegen eines Stapels von VS-Code-Erweiterungen für KI-Funktionen als Reibung empfunden wird, kann eine gebündelte IDE mit Editor, Chat und Agent einfacher einzurichten und zu pflegen sein.',
           '**Entwickler, die im selben Projekt zwischen lokalen und Cloud-Modellen wechseln wollen.** BYOLLM-Unterstützung über 10+ Presets erlaubt es, mit einem Cloud-Modell zu prototypen und später (oder umgekehrt) auf ein lokales umzusteigen, ohne das Tool zu wechseln.',
           '**Teams, die lokal-first Tooling aus Kosten- oder Datenschutzgründen evaluieren.** Der vollständige Betrieb über einen lokalen Anbieter wie Ollama oder llama.cpp hält Code und Prompts von fremden Servern fern, und der optionale Air-Gap-Modus zielt auf strengere No-Egress-Anforderungen.',
-          '**Nutzer, die eine Einmalzahlung einem Abo vorziehen.** Die angegebene einmalige Pro-/kommerzielle Lizenz für 39 $ statt einer wiederkehrenden Gebühr passt zu Entwicklern, die laufende KI-Tool-Abos vermeiden wollen.',
+          '**Nutzer, die kein Abo wollen.** Die App ist derzeit in der offenen Beta kostenlos und ohne Abo; die Nutzung von Cloud-APIs rechnet der Modellanbieter ab.',
           '**Early Adopter, die mit dem Testen von Beta-Software vertraut sind.** Das aktuelle offene Beta-Fenster bietet kostenlosen Zugang inklusive kommerzieller Nutzung, um die IDE vor einer langfristigen Festlegung zu testen.',
         ],
       },
@@ -635,11 +667,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Für wen Bodega One Code nicht geeignet ist',
         items: [
-          '**Entwickler, die in VS Code selbst bleiben wollen.** Bodega One Code ist eine eigenständige Anwendung, keine VS-Code-Erweiterung — wer KI-Funktionen im bestehenden VS-Code-Setup ergänzen möchte, ist mit Continue.dev oder Cline besser bedient.',
+          '**Entwickler, die in VS Code bleiben wollen.** Bodega One Code ist eine eigene Anwendung, keine VS-Code-Erweiterung. Wer KI-Funktionen im vorhandenen VS Code möchte, ist mit Cline besser bedient.',
           '**Teams, die durchgängig vollständig quelloffenes Tooling benötigen.** Die Quality Enforcement Layer und die agentische Orchestrierung sind proprietär, und für manche Komponenten gilt nach der Distribution eine Business Source License — Teams, die jede Schicht als Open Source benötigen (wie bei Aider, Continue.dev oder Cline), sollten zuerst die Lizenzbedingungen prüfen.',
-          '**Wer die Aussagen zu Verifikationsschleife oder Air-Gap-Modus unabhängig geprüft haben muss, bevor er sich darauf verlässt.** Diese Rezension gibt wieder, was Bodega One Code über die 5-stufige Verifikationsschleife und den 9-schichtigen Air-Gap-Modus veröffentlicht; keines von beidem wurde von PromptQuorum benchmarkt oder sicherheitsgeprüft. Regulierte oder hochsichere Umgebungen sollten eine eigene Prüfung durchführen.',
-          '**Nutzer, die einen reinen Terminal-Workflow brauchen.** Bodega One Code ist eine grafische Anwendung rund um einen Editor; wer ein kommandozeilenorientiertes Pair-Programming-Tool bevorzugt, sollte sich Aider ansehen.',
-          '**Wer die heutigen kostenlosen Beta-Preise als langfristige Garantie einplant.** Preise und Lizenzbedingungen nach der Beta sind die vom Hersteller angegebene Absicht, keine vertragliche Zusicherung — prüfen Sie aktuelle Bedingungen direkt auf bodegaone.ai, bevor Sie damit kalkulieren.',
+          '**Wer eine unabhängige Prüfung der Aussagen zu Verifikationsschleife oder Air-Gap-Modus braucht.** Diese Rezension gibt die Angaben von Bodega One Code wieder; PromptQuorum hat weder die Schleife gemessen noch den Air-Gap-Modus auf Sicherheit getestet. Regulierte Umgebungen sollten selbst prüfen.',
+          '**Entwickler, die ein etabliertes Terminal-Tool mit offenem Quellcode wollen.** Bodega One Code hat inzwischen eine Kommandozeilen-Version, der Quellcode ist aber privat; Aider ist ein Open-Source-Terminal-Tool.',
+          '**Wer eine langfristige Preiszusage braucht.** In der offenen Beta ist die App kostenlos, die Bedingungen nach dem vollen Start nennt der Hersteller nicht.',
         ],
       },
       faq: {
@@ -660,15 +692,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist Bodega One Code kostenlos?',
-            a: 'Bodega One Code befindet sich aktuell in der offenen Betaphase und ist laut Hersteller für alle kostenlos, auch für kommerzielle Nutzung. Nach der Beta gelten laut Hersteller folgende Bedingungen: kostenlos für private Nutzung auf einem Gerät, und eine einmalige Zahlung von 39 $ für eine Pro-/kommerzielle Lizenz, die zwei Geräte abdeckt, ohne Abo.',
+            a: 'Ja, während der offenen Beta. Laut Hersteller ist die App für private und kommerzielle Arbeit kostenlos, ohne Lizenzschlüssel, Stufen oder Gerätelimit. Ob das nach dem vollen Start gilt, der für später in diesem Jahr angekündigt ist, sagt er nicht. Cloud-Modellanbieter rechnen direkt ab.',
           },
           {
             q: 'Ist Bodega One Code Open Source?',
-            a: 'Nicht vollständig. Für manche Komponenten gilt nach der Distribution eine Business Source License, aber die Quality Enforcement Layer und die agentische Orchestrierungsschicht sind proprietär und bleiben es. Wer ein vollständig quelloffenes lokales Coding-Tool braucht, sollte Alternativen wie Continue.dev, Cline oder Aider prüfen.',
+            a: 'Nein. Die App wird in einem privaten Repository entwickelt. Die README des Release-Repositorys nennt eine Business Source License nach der Distribution und hält Quality Enforcement Layer und agentische Orchestrierung proprietär; laut Changelog ist die Quellcode-Lizenzierung noch offen. Open-Source-Alternativen sind Cline oder Aider.',
           },
           {
             q: 'Welchen Editor nutzt Bodega One Code?',
-            a: 'Bodega One Code basiert auf Monaco, derselben Open-Source-Editor-Komponente, die auch Visual Studio Code nutzt, und ergänzt Tab-Autovervollständigung, Git-Integration sowie 26 eingebaute Tools für Dateioperationen, Shell-Befehle und Websuche, die dem Agenten zur Verfügung stehen.',
+            a: 'Bodega One Code basiert auf Monaco, derselben Open-Source-Editor-Komponente wie Visual Studio Code, und ergänzt Tab-Autovervollständigung, Git-Integration und mehr als 34 eingebaute Agenten-Tools.',
           },
           {
             q: 'Was ist die 5-stufige Verifikationsschleife?',
@@ -676,15 +708,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was ist der Air-Gap-Modus in Bodega One Code?',
-            a: 'Der Air-Gap-Modus ist eine Einstellung, die Bodega One Code als Anwendung von 9 Netzwerk-Durchsetzungsebenen zur Blockierung aller ausgehenden Verbindungen beschreibt, gedacht für Entwicklerinnen und Entwickler, die die IDE vollständig offline betreiben müssen. PromptQuorum hat nicht unabhängig geprüft, wie vollständig die 9 Ebenen ausgehenden Datenverkehr blockieren — prüfen Sie dies selbst für jede Umgebung mit echter No-Egress-Anforderung.',
+            a: 'Der Air-Gap-Modus ist eine Einstellung, die laut Hersteller (Stand beta.55) 27 Netzwerkpfade prüft, um ausgehende Verbindungen zu blockieren. Er setzt keine Firewall-Regeln im Betriebssystem, und PromptQuorum hat ihn nicht getestet; wo keine Daten den Rechner verlassen dürfen, prüfen Sie das selbst.',
           },
           {
             q: 'Wie schneidet Bodega One Code im Vergleich zu Continue.dev, Cline oder Aider ab?',
-            a: 'Continue.dev und Cline sind Open-Source-Erweiterungen, die einer bestehenden VS-Code- (oder JetBrains-)Installation KI-Chat, Autovervollständigung oder einen autonomen Agenten hinzufügen. Aider ist ein terminalbasiertes, quelloffenes KI-Pair-Programming-Tool ohne eingebauten Editor. Bodega One Code ist eine eigenständige Anwendung, die den Editor selbst mit Chat und Agent bündelt, wobei die zentrale Quality Enforcement Layer und die agentische Orchestrierung proprietär statt Open Source sind.',
+            a: 'Cline ist eine Open-Source-Agenten-Erweiterung für VS Code, die es auch als Kommandozeilen-Version gibt. Continue.dev ist eine Open-Source-Erweiterung, deren Repository nicht mehr aktiv gepflegt wird. Aider ist ein Open-Source-Terminal-Tool. Bodega One Code ist eine eigenständige Closed-Source-Anwendung mit Editor, Chat und Agent.',
           },
           {
             q: 'Kann ich Bodega One Code vollständig offline nutzen?',
-            a: 'Ja, wenn Sie es auf einen lokalen Anbieter konfigurieren (Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX oder Jan) und den Air-Gap-Modus aktivieren, der laut Bodega One Code ausgehende Netzwerkverbindungen über 9 Durchsetzungsebenen blockiert. Die Nutzung eines Cloud-Anbieters (OpenAI, Anthropic, Groq, Together AI, OpenRouter) erfordert unabhängig von dieser Einstellung eine Internetverbindung.',
+            a: 'Ja, wenn Sie ein lokales Modell nutzen (etwa über Ollama, LM Studio, llama.cpp, vLLM oder Jan) und den Air-Gap-Modus aktivieren, der laut Hersteller ausgehende Verbindungen der App über 27 Ebenen (Stand beta.55) blockiert. Cloud-Modelle brauchen Internet und werden im Air-Gap-Modus abgelehnt.',
+          },
+          {
+            q: 'Unterstützt Bodega One Code MCP?',
+            a: 'Ja. Laut Hersteller-Doku werden Tools verbundener MCP-Server (Model Context Protocol) neben den eingebauten Tools registriert; im Air-Gap-Modus werden entfernte und netzwerkabhängige MCP-Server abgelehnt.',
+          },
+          {
+            q: 'Auf welchen Systemen läuft Bodega One Code?',
+            a: 'Die [Download-Seite](https://bodegaone.ai/download) nennt Windows 10 oder neuer (64 Bit), macOS 12 oder neuer (Apple Silicon und Intel) und Linux (AppImage oder .deb). Als Minimum gelten 8 GB RAM, für flüssige Agentenläufe mit mittelgroßen lokalen Modellen 16–32 GB, dazu 10 GB freier Speicherplatz.',
+          },
+          {
+            q: 'Sendet Bodega One Code Telemetrie oder braucht es ein Konto?',
+            a: 'Laut Hersteller-Doku gibt es keine Nutzungsanalyse und keine Absturzberichte. Beta-Versionen fragen auf einem Aktivierungsbildschirm eine E-Mail-Adresse ab und nehmen sie in die Beta-Mailingliste auf; der Air-Gap-Modus deaktiviert das. Bei Cloud-Modellen gehen Prompts und Code-Kontext an den Anbieter.',
           },
         ],
       },
@@ -692,7 +736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Die Kernidee von Bodega One Code — eine einzige lokale Anwendung, die Editor, KI-Chat und einen autonomen Agenten bündelt und die Wahl des Modellanbieters vollständig den Entwicklerinnen und Entwicklern überlässt — schließt eine reale Lücke zwischen KI-IDEs mit einem festen Anbieter und schlanken Erweiterungen, bei denen man die eigene Anbieterkonfiguration selbst zusammenstellen muss. Die BYOLLM-Anbieterliste ist breit und deckt die wichtigsten lokalen Laufzeiten (Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX, Jan) sowie die wichtigsten Cloud-APIs (OpenAI, Anthropic, Groq, Together AI, OpenRouter) an einem Ort ab, und das Preismodell — kostenlose private Nutzung plus eine einmalige Gebühr von 39 $ für ein zweites Gerät, ohne Abo — ist unkompliziert. Die beiden Funktionen, die das Produkt am stärksten differenzieren, die 5-stufige Verifikationsschleife und der 9-schichtige Air-Gap-Modus, sind Herstellerangaben und wurden hier nicht unabhängig benchmarkt — behandeln Sie sie als Behauptungen, die Sie gegen die eigenen Projekt- und Netzwerkanforderungen prüfen sollten, nicht als Garantie. Entwicklerinnen und Entwickler, die eine gebündelte IDE wollen und mit einer proprietären Quality Enforcement Layer leben können, sollten das Tool in der aktuellen kostenlosen offenen Beta ausprobieren; wer einen vollständig quelloffenen Stack braucht oder in VS Code selbst bleiben möchte, ist mit Continue.dev, Cline oder Aider besser bedient.',
+          'Die Kernidee von Bodega One Code — eine lokale Anwendung mit Editor, KI-Chat und autonomem Agenten, bei der der Modellanbieter frei wählbar bleibt — passt zu Entwicklern, die sich das nicht aus Erweiterungen zusammenbauen wollen. Die Anbieterliste deckt die wichtigen lokalen Laufzeiten und Cloud-APIs ab, MCP-Server erweitern die Tools, und in der offenen Beta ist die App für private und kommerzielle Arbeit kostenlos. Verifikationsschleife und Air-Gap-Modus mit 27 Ebenen sind Herstellerangaben, die PromptQuorum nicht getestet hat, der Quellcode ist privat, und die Bedingungen nach dem vollen Start sind offen. Wer das akzeptiert, kann die Beta ausprobieren; wer Open Source braucht oder in VS Code bleiben will, ist mit Cline oder Aider besser bedient.',
       },
       sources: {
         id: 'sources',
@@ -701,6 +745,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bodega One Code offizielle Website](https://bodegaone.ai) — Produktübersicht, BYOLLM-Anbieterliste, Preis- und Lizenzbedingungen.',
           '[Bodega One Code (www)](https://www.bodegaone.ai) — gespiegelte Produktseite.',
           '[Bodega One Code Releases auf GitHub](https://github.com/BodegaoneAI/bodegaone-releases) — Release Notes und Build-Historie.',
+          '[Preisseite](https://bodegaone.ai/pricing) und [Download-Seite](https://bodegaone.ai/download) von Bodega One Code — Beta-Bedingungen, Plattformen und Systemanforderungen.',
+          '[Doku](https://bodegaone.ai/docs), [Air-Gap-Seite](https://bodegaone.ai/air-gap) und [Changelog](https://bodegaone.ai/changelog) — Tools, Verifikation, Air-Gap-Modus und Versionsgeschichte.',
         ],
       },
       relatedReading: {
@@ -722,7 +768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/bodega-one-code-review-2026-hero-fr.webp',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-03',
     educationalLevel: 'Intermediate',
     audience: 'Développeurs évaluant un IDE de codage local-first qui leur laisse choisir leur propre fournisseur de LLM plutôt que d\'être liés à un seul fournisseur',
@@ -744,7 +790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'bodega one code vs cursor',
     ],
     leadAnswerBlock:
-      '**Bodega One Code mérite d\'être évalué si vous voulez une seule application locale qui réunit éditeur de code, chat IA et agent de codage autonome, tout en choisissant vous-même quel LLM la fait fonctionner plutôt que d\'être lié à un seul fournisseur.** L\'IDE prend en charge le Bring Your Own LLM (BYOLLM) via plus d\'une douzaine de préréglages de fournisseurs — Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX et Jan pour l\'inférence locale, plus OpenAI, Anthropic, Groq, Together AI et OpenRouter pour les modèles cloud — et Bodega One Code indique qu\'il est possible de changer de fournisseur sans redémarrer l\'application. L\'outil est actuellement en bêta ouverte et gratuit, y compris pour un usage commercial ; après la bêta, l\'usage personnel reste gratuit sur une machine et une licence unique de 39 $ ajoute une seconde machine, sans abonnement.',
+      '**Bodega One Code mérite un essai si vous voulez une seule application locale réunissant éditeur de code, chat IA et agent de programmation autonome, en choisissant vous-même le LLM.** Elle prend en charge le BYOLLM avec des moteurs locaux (Ollama, LM Studio, llama.cpp, vLLM) et des API cloud (OpenAI, Anthropic) ; selon l\'éditeur, on change de fournisseur sans redémarrer. Elle est en bêta ouverte et la [page tarifaire](https://bodegaone.ai/pricing) la déclare gratuite pour un usage personnel et commercial, sans clé de licence, palier ni limite de machines. La page ne dit pas si cela restera vrai après le lancement complet.',
     quickAnswerTop: {
       en: {
         question: 'Should I use Bodega One Code for local-first AI coding?',
@@ -753,12 +799,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM: 10+ provider presets, including Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX, and Jan.',
           'Bodega One Code states providers can be switched without restarting the IDE.',
-          'Monaco-based editor, tab autocomplete, Git integration, and 26 built-in tools for file operations, shell commands, and web search.',
-          'Vendor-described 5-step verification loop (syntax, type checks, tests) runs after every agent change, and a 9-layer air-gap mode is offered for offline use — neither has been independently benchmarked by PromptQuorum.',
-          'Free for personal use on one machine; a one-time $39 license covers a second machine (no subscription). Currently in open beta, free for everyone including commercial use during the beta.',
-          'Licensing is proprietary: a Business Source License applies to some components after distribution, and the Quality Enforcement Layer plus agentic orchestration stay proprietary.',
+          'Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.',
+          'Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.',
+          'Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.',
+          'Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
       fr: {
         question: 'Dois-je utiliser Bodega One Code pour du codage IA local-first ?',
@@ -767,17 +813,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM : 10+ préréglages de fournisseurs, dont Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX et Jan.',
           'Bodega One Code indique que les fournisseurs peuvent être changés sans redémarrer l\'IDE.',
-          'Éditeur basé sur Monaco, autocomplétion par tabulation, intégration Git et 26 outils intégrés pour les opérations sur fichiers, les commandes shell et la recherche web.',
-          'Une boucle de vérification en 5 étapes décrite par l\'éditeur (syntaxe, vérification de types, tests) s\'exécute après chaque modification de l\'agent, et un mode air-gap à 9 couches est proposé pour un usage hors ligne — aucun des deux n\'a été testé indépendamment par PromptQuorum.',
-          'Gratuit pour un usage personnel sur une machine ; une licence unique de 39 $ couvre une seconde machine (pas d\'abonnement). Actuellement en bêta ouverte, gratuit pour tous y compris en usage commercial pendant la bêta.',
-          'La licence est propriétaire dans l\'ensemble : une Business Source License s\'applique à certains composants après distribution, et la Quality Enforcement Layer ainsi que l\'orchestration agentique restent propriétaires.',
+          'Éditeur basé sur Monaco, autocomplétion par tabulation, Git, serveurs MCP et plus de 34 outils d\'agent intégrés selon la documentation.',
+          'Boucle de vérification décrite par l\'éditeur (compilation, tests, correction) et mode air-gap à 27 couches (beta.55) ; PromptQuorum n\'a testé ni l\'une ni l\'autre.',
+          'Gratuit pendant la bêta ouverte, usage personnel et commercial, sans clé de licence ni abonnement. Les API cloud sont facturées par leur fournisseur.',
+          'Code fermé : l\'application est développée dans un dépôt privé et, selon le journal des versions, la licence du code n\'est pas encore arrêtée.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
       { label: 'Qu\'est-ce que Bodega One Code ?', anchor: 'what-is-bodega-one-code' },
+      { label: 'Version actuelle et configuration', anchor: 'latest-version' },
       { label: 'Quels fournisseurs LLM sont pris en charge ?', anchor: 'byollm-providers' },
       { label: 'Que contient l\'éditeur ?', anchor: 'editor-and-tooling' },
       { label: 'Qu\'est-ce que la boucle de vérification ?', anchor: 'quality-enforcement-loop' },
@@ -811,11 +858,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Réunit éditeur de code, chat IA et agent de codage autonome dans une application locale unique ; construit autour du « Bring Your Own LLM » (BYOLLM).',
           '10+ préréglages de fournisseurs : Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX et Jan.',
           'Les fournisseurs peuvent, selon l\'éditeur, être changés sans redémarrer l\'application.',
-          'Éditeur basé sur Monaco (le même composant open source qui alimente VS Code), autocomplétion par tabulation, intégration Git et 26 outils intégrés couvrant les opérations sur fichiers, les commandes shell et la recherche web.',
+          'Éditeur basé sur Monaco (le composant open source de VS Code), autocomplétion par tabulation, Git, serveurs MCP et plus de 34 outils d\'agent intégrés.',
           'Une boucle de vérification en 5 étapes décrite par l\'éditeur s\'exécute après chaque modification de l\'agent : vérification de la syntaxe, des types et des tests, avant qu\'une modification ne soit marquée comme terminée.',
-          'Le mode air-gap utilise, selon Bodega One Code, 9 couches distinctes d\'application réseau pour bloquer les connexions sortantes, pour les cas nécessitant un fonctionnement entièrement hors ligne.',
-          'Gratuit pour un usage personnel sur une machine ; une licence Pro/commerciale unique de 39 $ ajoute une seconde machine, sans abonnement. Actuellement en bêta ouverte, gratuit pour tous y compris en usage commercial.',
-          'Licence globalement propriétaire — une Business Source License s\'applique à certains composants après distribution, et la Quality Enforcement Layer ainsi que l\'orchestration agentique restent propriétaires.',
+          'Selon Bodega One Code, le mode air-gap utilise 27 couches (beta.55) pour bloquer les accès réseau sortants de l\'application.',
+          'Gratuit pendant la bêta ouverte pour un usage personnel et commercial : sans clé de licence, palier, limite de machines ni abonnement.',
+          'Code fermé. Le README du dépôt de versions mentionne une Business Source License après distribution ; le journal indique que la licence du code reste à décider.',
         ],
         callouts: [
           {
@@ -833,12 +880,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le produit est distribué via bodegaone.ai (également accessible sur www.bodegaone.ai), avec les versions de production suivies sur GitHub à github.com/BodegaoneAI/bodegaone-releases.',
         ],
       },
+      requirements: {
+        id: 'latest-version',
+        title: 'Quelle est la version actuelle et que faut-il ?',
+        content: [
+          '**La dernière version est la v1.0.0-beta.55, publiée le 11 décembre 2026** ([versions GitHub](https://github.com/BodegaoneAI/bodegaone-releases/releases)). L\'application évolue souvent et reste en bêta.',
+          'Elle fonctionne sous Windows 10 ou ultérieur (64 bits), macOS 12 ou ultérieur et Linux. L\'éditeur indique 8 GB de RAM au minimum, 16–32 GB pour des agents confortables avec des modèles locaux moyens et 10 GB de disque libre. Un GPU n\'est pas obligatoire, mais sur CPU seuls de petits modèles restent utilisables.',
+        ],
+      },
       byollmProviders: {
         id: 'byollm-providers',
         itemHeadings: true,
         title: 'Quels fournisseurs de LLM Bodega One Code prend-il en charge ?',
         content: [
-          '**Bodega One Code est livré avec plus d\'une douzaine de préréglages de fournisseurs intégrés, couvrant à la fois des runtimes d\'inférence locaux et des API cloud.** Sélectionner un préréglage oriente l\'éditeur, le chat et l\'agent vers ce fournisseur ; Bodega One Code indique que le fournisseur actif peut être changé sans redémarrer l\'application.',
+          '**Bodega One Code intègre des préréglages pour des moteurs locaux et des API cloud ; le journal des versions en comptait 36 dès la beta.38.** Choisir un préréglage dirige l\'éditeur, le chat et l\'agent vers ce fournisseur, et l\'éditeur affirme que le changement s\'applique sans redémarrage. Un point d\'accès compatible OpenAI peut aussi être ajouté.',
         ],
         columns: ['Fournisseur', 'Catégorie', 'Ce que c\'est'],
         rows: [
@@ -857,7 +912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Fournisseur': 'Together AI', 'Catégorie': 'API cloud', 'Ce que c\'est': 'API d\'inférence hébergée proposant un catalogue de modèles ouverts sur une infrastructure cloud partagée.' },
           { 'Fournisseur': 'OpenRouter', 'Catégorie': 'API cloud', 'Ce que c\'est': 'Routeur API hébergé qui relaie les requêtes vers de nombreux fournisseurs de modèles sous-jacents via un seul point d\'accès et une seule clé.' },
         ],
-        note: 'Les préréglages de fournisseurs et les valeurs par défaut peuvent changer d\'une version de Bodega One Code à l\'autre. Vérifiez les notes de version sur github.com/BodegaoneAI/bodegaone-releases et la liste actuelle des fournisseurs sur bodegaone.ai avant de supposer qu\'un préréglage donné est encore disponible dans la version que vous installez.',
+        note: 'Le tableau en présente une sélection. Des préréglages ajoutés ensuite incluent xAI, Cerebras, SambaNova, DeepInfra, Novita, Nebius, TabbyAPI et SGLang ([journal des versions](https://bodegaone.ai/changelog)). La liste peut évoluer.',
       },
       editorTooling: {
         id: 'editor-and-tooling',
@@ -868,25 +923,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Autocomplétion par tabulation** — complétion de code en ligne, pilotée par modèle, déclenchée pendant la frappe, similaire dans son principe aux fonctions de complétion des outils de type Copilot.',
           '**Intégration Git** — les opérations de contrôle de source sont disponibles directement dans l\'IDE, sans nécessiter de terminal ou de client Git séparé.',
-          '**26 outils intégrés** — l\'agent a accès à un ensemble fixe d\'outils couvrant les opérations sur fichiers (lecture, écriture, recherche dans tout le projet), l\'exécution de commandes shell et la recherche web, qu\'il peut appeler pour accomplir une tâche de codage.',
+          '**Plus de 34 outils intégrés** — la documentation cite des outils de fichiers, commandes shell, recherche web, mémoire et autres, que l\'agent peut appeler pendant une tâche.',
           '**Chat et agent dans la même application** — l\'interface de chat pour poser des questions et l\'agent autonome pour effectuer des modifications multi-étapes s\'exécutent tous deux dans la même application et peuvent utiliser le même fournisseur de LLM configuré.',
+          '**MCP, CLI et agents en parallèle** — des serveurs MCP ajoutent des outils, une version en ligne de commande (Bodega One Code CLI) existe, et des sous-agents peuvent travailler dans leur propre copie du projet, leurs changements attendant votre relecture.',
         ],
       },
       qualityEnforcement: {
         id: 'quality-enforcement-loop',
         title: 'Qu\'est-ce que la boucle de vérification en 5 étapes ?',
         content: [
-          '**Bodega One Code décrit une boucle de vérification en 5 étapes que chaque modification effectuée par l\'agent traverse avant d\'être marquée comme terminée, couvrant la vérification de la syntaxe, des types et des tests.** Il s\'agit de la description que l\'éditeur fait lui-même de sa Quality Enforcement Layer ; PromptQuorum n\'a mesuré indépendamment ni sa précision, ni son taux de faux positifs, ni son effet sur le temps d\'exécution des tâches.',
+          '**Bodega One Code décrit une boucle de vérification, la Quality Enforcement Layer (QEL), qui contrôle le code de l\'agent avec des commandes de compilation et de test.** Selon la [documentation](https://bodegaone.ai/docs/code/qel-verification), elle tire une liste de contrôle de votre demande, note le résultat, exécute compilation et tests pour les langages pris en charge et renvoie des consignes de correction si la note est trop basse. PromptQuorum n\'a mesuré ni sa précision, ni les faux positifs, ni le temps ajouté.',
           'L\'implication pratique, selon la description de l\'éditeur, est que l\'agent est censé détecter lui-même une syntaxe incorrecte, des erreurs de type et des tests en échec, plutôt que de laisser cette vérification entièrement au développeur après coup. Que cela se vérifie en pratique dépend du langage du projet, de sa couverture de tests et de sa configuration — rien de tout cela n\'a été testé directement dans cette évaluation.',
-          'La Quality Enforcement Layer et l\'orchestration agentique qui l\'entoure sont des composants propriétaires de Bodega One Code, non inclus dans une publication open source, même si une Business Source License s\'applique à d\'autres parties du code après distribution.',
+          'La Quality Enforcement Layer et l\'orchestration agentique sont propriétaires. Une chaîne d\'outils absente est notée comme neutre et les langages sans contrôle sont signalés comme non vérifiés : une réussite n\'est donc pas une garantie.',
         ],
       },
       airGap: {
         id: 'air-gap-mode',
         title: 'Comment fonctionne le mode air-gap ?',
         content: [
-          '**Bodega One Code propose un mode air-gap qui, selon l\'éditeur, applique 9 couches distinctes d\'application réseau pour bloquer toutes les connexions sortantes, pour les développeurs ayant besoin que l\'IDE fonctionne entièrement hors ligne.** Ce mode est destiné aux scénarios où le code, les prompts ou les données du projet ne doivent jamais quitter la machine locale — par exemple en utilisant un fournisseur entièrement local (Ollama, llama.cpp, LocalAI) sans repli cloud activé.',
-          'PromptQuorum n\'a pas vérifié indépendamment comment les 9 couches sont mises en œuvre, ni testé leur efficacité à bloquer chaque voie de sortie. Les développeurs ayant un véritable besoin d\'air-gap (données réglementées, environnements classifiés, clauses contractuelles de non-sortie) devraient vérifier eux-mêmes le comportement réseau — par exemple avec un pare-feu externe ou un moniteur réseau — plutôt que de se fier au seul nom de la fonctionnalité.',
+          '**Bodega One Code propose un mode air-gap qui, selon l\'éditeur, contrôle 27 chemins réseau distincts (beta.55), dont les outils web, les mises à jour, les modèles cloud, les push Git et les serveurs MCP distants.** Il vise les travaux où code et prompts doivent rester sur la machine ; les modèles doivent alors être locaux (Ollama, LM Studio ou llama.cpp, par exemple).',
+          'PromptQuorum n\'a pas testé ces couches. L\'éditeur précise lui-même que ce mode ne crée aucune règle de pare-feu système, que les commandes réseau du shell sont bloquées par motif (un script qui télécharge seul n\'est pas détecté) et que son attestation est un indice, pas une preuve ([page air-gap](https://bodegaone.ai/air-gap)). En cas d\'exigence réelle d\'isolement, vérifiez avec un pare-feu ou un moniteur réseau.',
         ],
       },
       licensingPricing: {
@@ -894,15 +950,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Combien coûte Bodega One Code, et quelle est sa licence ?',
         content: [
-          '**Bodega One Code est actuellement en bêta ouverte, et l\'éditeur indique que l\'application est gratuite pour tous pendant la période de bêta, y compris pour un usage commercial.** Les tarifs ci-dessous sont ceux que l\'éditeur indique appliquer après la fin de la bêta.',
+          '**Bodega One Code est en bêta ouverte et, selon l\'éditeur, gratuit pour un usage personnel et commercial.** Aucune clé de licence, formule de compte ou limite de machines n\'est mentionnée. Les fournisseurs de modèles cloud facturent directement l\'usage de leurs API. Certains annuaires affichent encore un prix Pro unique de 39 $ ; selon le [journal des versions](https://bodegaone.ai/changelog), cette mention a été retirée dans la beta.39.',
         ],
         columns: ['Offre', 'Prix', 'Machines', 'Remarques'],
         rows: [
-          { 'Offre': 'Personnelle', 'Prix': 'Gratuite', 'Machines': '1 machine', 'Remarques': 'Usage personnel, non commercial, selon les conditions indiquées par l\'éditeur.' },
-          { 'Offre': 'Pro / commerciale', 'Prix': '39 $ paiement unique', 'Machines': '2 machines', 'Remarques': 'Paiement unique, sans abonnement, selon le tarif indiqué par l\'éditeur.' },
-          { 'Offre': 'Bêta ouverte (actuelle)', 'Prix': 'Gratuite', 'Machines': 'Sans restriction pendant la bêta', 'Remarques': 'Gratuite pour tous, y compris en usage commercial, tant que la bêta ouverte est active.' },
+          { 'Offre': 'Bêta ouverte (actuelle)', 'Prix': 'Gratuit', 'Machines': 'Aucune limite citée', 'Remarques': 'Usage personnel et commercial ; sans clé de licence' },
+          { 'Offre': 'Après le lancement', 'Prix': 'Non précisé', 'Machines': 'Non précisé', 'Remarques': 'L’éditeur annonce le lancement complet pour plus tard dans l’année' },
         ],
-        note: 'La licence est globalement propriétaire. Une Business Source License s\'applique à certains composants du code après distribution, et la Quality Enforcement Layer ainsi que la couche d\'orchestration agentique restent propriétaires quel que soit le palier de licence. Vérifiez le prix actuel, le statut de la bêta et les conditions de licence directement sur bodegaone.ai avant tout achat, car les conditions de la bêta et les prix peuvent changer.',
+        note: 'L\'application est à code fermé. La seule restriction citée dans le journal est de ne pas la redistribuer, revendre ou renommer, et la licence du code reste à décider. Vérifiez les conditions sur [bodegaone.ai](https://bodegaone.ai/pricing), elles peuvent changer pendant la bêta.',
       },
       tradeOffs: {
         id: 'tradeoffs',
@@ -922,18 +977,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Avantage': 'Local-first, avec option air-gap',
-            'Ce que cela signifie en pratique': 'Peut être configuré pour fonctionner entièrement avec des modèles locaux, sans aucun trafic réseau sortant.',
+            'Ce que cela signifie en pratique': 'Réglable sur des modèles uniquement locaux ; le mode air-gap bloque les accès sortants de l\'application.',
             'Limite / mise en garde': 'L\'efficacité du mode air-gap et la précision de la boucle de vérification sont des affirmations de l\'éditeur, non testées indépendamment dans cette évaluation.',
           },
           {
             'Avantage': 'Pas de tarification par abonnement',
-            'Ce que cela signifie en pratique': 'Un paiement unique de 39 $ couvre une seconde machine sur l\'offre Pro/commerciale ; l\'usage personnel sur une machine est gratuit.',
-            'Limite / mise en garde': 'Actuellement en bêta ouverte avec accès gratuit pour tous — les tarifs et conditions après la bêta pourraient changer avant la disponibilité générale.',
+            'Ce que cela signifie en pratique': 'La bêta ouverte est gratuite pour un usage personnel et commercial, sans abonnement.',
+            'Limite / mise en garde': 'L\'éditeur ne dit pas si l\'application restera gratuite après le lancement complet.',
           },
           {
-            'Avantage': '26 outils d\'agent intégrés',
-            'Ce que cela signifie en pratique': 'Les opérations sur fichiers, les commandes shell et la recherche web sont disponibles pour l\'agent dès l\'installation, sans configurer de serveurs MCP séparés.',
-            'Limite / mise en garde': 'Un ensemble d\'outils fixe est moins extensible qu\'un écosystème ouvert de plugins/MCP où des tiers ajoutent de nouveaux outils.',
+            'Avantage': 'Plus de 34 outils et MCP',
+            'Ce que cela signifie en pratique': 'Les outils fichiers, shell et web fonctionnent d\'emblée ; des serveurs MCP en ajoutent.',
+            'Limite / mise en garde': 'Plus d\'outils, plus de droits à surveiller ; en mode Act, l\'agent agit sans demander d\'approbation.',
           },
           {
             'Avantage': 'Surface d\'édition familière',
@@ -959,10 +1014,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Outil': 'Continue.dev',
             'Lien': '[docs.continue.dev](https://docs.continue.dev)',
-            'Format': 'Extension open source pour VS Code et les IDE JetBrains',
+            'Format': 'Extension open source pour VS Code et JetBrains ; dépôt non maintenu',
             'Choix du modèle': 'Configurable sur des fournisseurs locaux (Ollama, LM Studio) ou cloud',
             'Conception local-first': 'Dépend entièrement du fournisseur configuré ; pas de fonctionnalité air-gap dédiée',
-            'Différence clé': 'Ajoute chat IA et autocomplétion à un éditeur déjà utilisé, plutôt que de le remplacer.',
+            'Différence clé': 'Ajoute l\'IA à votre éditeur. Son [dépôt](https://github.com/continuedev/continue) indique que la 2.0.0 est la dernière version.',
           },
           {
             'Outil': 'Cline',
@@ -989,7 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Développeurs qui veulent une seule application plutôt qu\'un éditeur plus une couche IA séparée.** Si maintenir une pile d\'extensions VS Code pour les fonctions IA représente une friction, un IDE regroupé avec éditeur, chat et agent peut être plus simple à installer et à maintenir.',
           '**Développeurs qui veulent basculer entre modèles locaux et cloud sur le même projet.** Le support BYOLLM sur plus de 10 préréglages permet de prototyper avec un modèle cloud puis de passer à un modèle local (ou l\'inverse) sans changer d\'outil.',
           '**Équipes évaluant les outils local-first pour des raisons de coût ou de confidentialité.** Fonctionner entièrement avec un fournisseur local comme Ollama ou llama.cpp garde le code et les prompts hors des serveurs tiers, et le mode air-gap optionnel répond à des exigences de non-sortie plus strictes.',
-          '**Utilisateurs préférant un paiement unique à un abonnement.** La licence Pro/commerciale unique de 39 $ indiquée, plutôt qu\'un tarif récurrent, peut convenir aux développeurs voulant éviter les abonnements d\'outils IA en cours.',
+          '**Les utilisateurs qui ne veulent pas d\'abonnement.** L\'application est gratuite pendant la bêta ouverte, sans abonnement ; l\'usage des API cloud est facturé par le fournisseur.',
           '**Premiers utilisateurs à l\'aise avec l\'évaluation de logiciels en bêta.** La fenêtre de bêta ouverte actuelle offre un accès gratuit, y compris commercial, pour tester l\'IDE avant de s\'y engager durablement.',
         ],
       },
@@ -997,11 +1052,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'À qui Bodega One Code ne convient pas',
         items: [
-          '**Développeurs qui veulent rester dans VS Code lui-même.** Bodega One Code est une application séparée, pas une extension VS Code — si vous avez besoin d\'ajouter des fonctions IA à votre installation VS Code existante, Continue.dev ou Cline conviennent mieux.',
+          '**Les développeurs qui veulent rester dans VS Code.** Bodega One Code est une application distincte, pas une extension. Pour ajouter l\'IA à votre VS Code, Cline convient mieux.',
           '**Équipes exigeant un outillage entièrement open source de bout en bout.** La Quality Enforcement Layer et l\'orchestration agentique sont propriétaires, et une Business Source License s\'applique à certains composants après distribution — les équipes ayant besoin que chaque couche soit open source (comme avec Aider, Continue.dev ou Cline) devraient d\'abord examiner les conditions de licence.',
-          '**Quiconque a besoin que les affirmations sur la boucle de vérification ou le mode air-gap soient auditées indépendamment avant de s\'y fier.** Cette évaluation rapporte ce que Bodega One Code publie sur sa boucle de vérification en 5 étapes et son mode air-gap à 9 couches ; aucun des deux n\'a été benchmarké ou testé en sécurité par PromptQuorum. Les environnements réglementés ou à haute sécurité devraient effectuer leur propre vérification.',
-          '**Utilisateurs ayant besoin d\'un flux de travail uniquement en terminal.** Bodega One Code est une application graphique construite autour d\'un éditeur ; les développeurs préférant un outil de programmation en binôme centré sur la ligne de commande devraient plutôt regarder Aider.',
-          '**Quiconque planifie en s\'appuyant sur les tarifs gratuits actuels de la bêta comme garantie à long terme.** Les tarifs et conditions de licence après la bêta sont l\'intention déclarée de l\'éditeur, pas une garantie contractuelle — vérifiez les conditions actuelles sur bodegaone.ai avant de baser un budget dessus.',
+          '**Ceux qui exigent un audit indépendant de la boucle de vérification ou du mode air-gap.** Cet article rapporte les déclarations de Bodega One Code ; PromptQuorum n\'a ni mesuré la boucle ni testé la sécurité du mode air-gap. Les environnements réglementés doivent vérifier eux-mêmes.',
+          '**Les développeurs qui veulent un outil terminal éprouvé et open source.** Bodega One Code a désormais une version en ligne de commande, mais son code est privé ; Aider est un outil terminal open source.',
+          '**Ceux qui ont besoin d\'un engagement tarifaire durable.** L\'application est gratuite en bêta ouverte, mais les conditions après le lancement complet ne sont pas indiquées.',
         ],
       },
       faq: {
@@ -1022,15 +1077,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Bodega One Code est-il gratuit ?',
-            a: 'Bodega One Code est actuellement en bêta ouverte et gratuit pour tous, y compris en usage commercial, selon l\'éditeur. Après la bêta, les conditions indiquées par l\'éditeur sont : gratuit pour un usage personnel sur une machine, et un paiement unique de 39 $ pour une licence Pro/commerciale couvrant deux machines, sans abonnement.',
+            a: 'Oui, pendant la bêta ouverte. L\'éditeur la déclare gratuite pour un usage personnel et commercial, sans clé de licence, palier ni limite de machines. Il ne dit pas si cela restera le cas après le lancement complet, annoncé pour plus tard dans l\'année. Les modèles cloud sont facturés par leur fournisseur.',
           },
           {
             q: 'Bodega One Code est-il open source ?',
-            a: 'Pas entièrement. Une Business Source License s\'applique à certains composants après distribution, mais la Quality Enforcement Layer et la couche d\'orchestration agentique sont propriétaires et le restent. Les développeurs ayant besoin d\'un outil de codage local entièrement open source devraient regarder des alternatives comme Continue.dev, Cline ou Aider.',
+            a: 'Non. L\'application est développée dans un dépôt privé. Le README du dépôt de versions mentionne une Business Source License après distribution et garde propriétaires la Quality Enforcement Layer et l\'orchestration agentique ; le journal indique que la licence du code reste à décider. Pour de l\'open source, voyez Cline ou Aider.',
           },
           {
             q: 'Quel éditeur Bodega One Code utilise-t-il ?',
-            a: 'Bodega One Code est construit sur Monaco, le même composant open source utilisé par Visual Studio Code, et ajoute une autocomplétion par tabulation, une intégration Git et 26 outils intégrés pour les opérations sur fichiers, les commandes shell et la recherche web disponibles pour l\'agent.',
+            a: 'Bodega One Code repose sur Monaco, le composant open source de Visual Studio Code, avec autocomplétion par tabulation, intégration Git et plus de 34 outils intégrés pour l\'agent.',
           },
           {
             q: 'Qu\'est-ce que la boucle de vérification en 5 étapes ?',
@@ -1038,15 +1093,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qu\'est-ce que le mode air-gap dans Bodega One Code ?',
-            a: 'Le mode air-gap est un réglage que Bodega One Code décrit comme appliquant 9 couches d\'application réseau pour bloquer toutes les connexions sortantes, destiné aux développeurs ayant besoin que l\'IDE fonctionne entièrement hors ligne. PromptQuorum n\'a pas testé indépendamment dans quelle mesure les 9 couches bloquent effectivement le trafic sortant — vérifiez-le vous-même pour tout environnement ayant une véritable exigence de non-sortie.',
+            a: 'Le mode air-gap est un réglage qui, selon l\'éditeur, contrôle 27 chemins réseau (beta.55) pour bloquer les connexions sortantes. Il ne crée aucune règle de pare-feu et PromptQuorum ne l\'a pas testé : vérifiez vous-même si aucune donnée ne doit quitter la machine.',
           },
           {
             q: 'Comment Bodega One Code se compare-t-il à Continue.dev, Cline ou Aider ?',
-            a: 'Continue.dev et Cline sont des extensions open source qui ajoutent chat IA, autocomplétion ou un agent autonome à une installation VS Code (ou JetBrains) existante. Aider est un outil open source de programmation en binôme avec l\'IA, en terminal, sans éditeur intégré. Bodega One Code est une application autonome distincte qui réunit l\'éditeur lui-même avec le chat et un agent, et dont la Quality Enforcement Layer centrale ainsi que l\'orchestration agentique sont propriétaires plutôt qu\'open source.',
+            a: 'Cline est une extension d\'agent open source pour VS Code, également disponible en ligne de commande. Continue.dev est une extension open source dont le dépôt n\'est plus activement maintenu. Aider est un outil terminal open source. Bodega One Code est une application autonome à code fermé réunissant éditeur, chat et agent.',
           },
           {
             q: 'Puis-je utiliser Bodega One Code entièrement hors ligne ?',
-            a: 'Oui, si vous le configurez pour utiliser un fournisseur local (Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX ou Jan) et activez le mode air-gap, que Bodega One Code décrit comme bloquant les connexions réseau sortantes via 9 couches d\'application. Utiliser un fournisseur cloud (OpenAI, Anthropic, Groq, Together AI, OpenRouter) nécessite une connexion internet indépendamment de ce réglage.',
+            a: 'Oui, avec un modèle local (via Ollama, LM Studio, llama.cpp, vLLM ou Jan, par exemple) et le mode air-gap, qui selon l\'éditeur bloque les connexions sortantes de l\'application par 27 couches (beta.55). Les modèles cloud exigent Internet et sont refusés en mode air-gap.',
+          },
+          {
+            q: 'Bodega One Code prend-il en charge MCP ?',
+            a: 'Oui. La documentation indique que les outils des serveurs MCP (Model Context Protocol) connectés s\'ajoutent aux outils intégrés ; le mode air-gap refuse les serveurs MCP distants ou dépendants du réseau.',
+          },
+          {
+            q: 'Sur quels systèmes fonctionne Bodega One Code ?',
+            a: 'La [page de téléchargement](https://bodegaone.ai/download) cite Windows 10 ou ultérieur (64 bits), macOS 12 ou ultérieur (Apple Silicon et Intel) et Linux (AppImage ou .deb). Elle indique 8 GB de RAM au minimum, 16–32 GB pour des agents confortables avec des modèles locaux moyens, et 10 GB d\'espace disque libre.',
+          },
+          {
+            q: 'Bodega One Code envoie-t-il de la télémétrie ou exige-t-il un compte ?',
+            a: 'Selon la documentation, il n\'y a ni analyse d\'usage ni rapport de plantage. Les versions bêta demandent une adresse e-mail à l\'activation et l\'ajoutent à la liste de diffusion bêta ; le mode air-gap désactive cela. Avec un modèle cloud, vos prompts et le contexte de code partent chez ce fournisseur.',
           },
         ],
       },
@@ -1054,7 +1121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'L\'idée centrale de Bodega One Code — une application locale unique qui réunit éditeur, chat IA et agent autonome, en laissant entièrement au développeur le choix du fournisseur de modèle — comble un véritable écart entre les IDE IA liés à un seul fournisseur et les extensions minimalistes où il faut assembler soi-même sa propre configuration de fournisseur. La liste des fournisseurs BYOLLM est large, couvrant les principaux runtimes locaux (Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX, Jan) et les principales API cloud (OpenAI, Anthropic, Groq, Together AI, OpenRouter) en un seul endroit, et le modèle tarifaire — usage personnel gratuit plus des frais uniques de 39 $ pour une seconde machine, sans abonnement — est simple. Les deux fonctionnalités qui différencient le plus le produit, la boucle de vérification en 5 étapes et le mode air-gap à 9 couches, sont des affirmations de l\'éditeur plutôt que des éléments benchmarkés indépendamment ici — traitez-les comme des affirmations à vérifier au regard de vos propres exigences de projet et de réseau, plutôt que comme des garanties. Les développeurs qui veulent un IDE regroupé et acceptent une Quality Enforcement Layer propriétaire devraient l\'essayer pendant la bêta ouverte gratuite actuelle ; ceux qui ont besoin d\'une pile entièrement open source, ou qui veulent rester dans VS Code lui-même, sont mieux servis par Continue.dev, Cline ou Aider.',
+          'L\'idée centrale de Bodega One Code — une application locale réunissant éditeur, chat IA et agent autonome, avec un fournisseur de modèle au choix — convient aux développeurs qui ne veulent pas assembler cela avec des extensions. La liste des fournisseurs couvre les principaux moteurs locaux et API cloud, les serveurs MCP étendent les outils, et l\'application est gratuite pendant la bêta ouverte, usage commercial compris. La boucle de vérification et le mode air-gap à 27 couches sont des déclarations de l\'éditeur que PromptQuorum n\'a pas testées, le code est privé et les conditions après le lancement ne sont pas indiquées. Ceux qui l\'acceptent peuvent l\'essayer ; ceux qui veulent de l\'open source ou rester dans VS Code préféreront Cline ou Aider.',
       },
       sources: {
         id: 'sources',
@@ -1063,6 +1130,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Site officiel de Bodega One Code](https://bodegaone.ai) — présentation du produit, liste des fournisseurs BYOLLM, conditions de prix et de licence.',
           '[Bodega One Code (www)](https://www.bodegaone.ai) — site produit miroir.',
           '[Releases de Bodega One Code sur GitHub](https://github.com/BodegaoneAI/bodegaone-releases) — notes de version et historique des builds.',
+          '[Tarifs](https://bodegaone.ai/pricing) et [téléchargement](https://bodegaone.ai/download) de Bodega One Code — conditions de la bêta, plateformes et configuration requise.',
+          '[Documentation](https://bodegaone.ai/docs), [page air-gap](https://bodegaone.ai/air-gap) et [journal des versions](https://bodegaone.ai/changelog) — outils, vérification, mode air-gap et historique.',
         ],
       },
       relatedReading: {
@@ -1084,7 +1153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/bodega-one-code-review-2026-hero-es.webp',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-03',
     educationalLevel: 'Intermediate',
     audience: 'Desarrolladores que evalúan un IDE de codificación local-first que les permite elegir su propio proveedor de LLM en lugar de depender de un único proveedor',
@@ -1106,7 +1175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'bodega one code vs cursor',
     ],
     leadAnswerBlock:
-      '**Bodega One Code vale la pena evaluarlo si quieres una sola aplicación local que combine editor de código, chat con IA y un agente de codificación autónomo, y prefieres elegir tú mismo qué LLM lo impulsa en lugar de depender de un único proveedor.** El IDE admite Bring Your Own LLM (BYOLLM) a través de más de una docena de perfiles de proveedor preconfigurados — Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX y Jan para inferencia local, además de OpenAI, Anthropic, Groq, Together AI y OpenRouter para modelos en la nube — y Bodega One Code afirma que se puede cambiar de proveedor sin reiniciar la aplicación. Actualmente está en beta abierta y es gratuito, incluso para uso comercial; tras la beta, el uso personal seguirá siendo gratuito en una máquina y una licencia única de 39 $ añade una segunda máquina, sin suscripción.',
+      '**Vale la pena evaluar Bodega One Code si quieres una sola aplicación local con editor de código, chat de IA y agente de programación autónomo, y elegir tú qué LLM la impulsa.** Admite BYOLLM con motores locales como Ollama, LM Studio, llama.cpp y vLLM, y API en la nube como OpenAI y Anthropic; según el fabricante, puedes cambiar de proveedor sin reiniciar. Está en beta abierta y su [página de precios](https://bodegaone.ai/pricing) indica que es gratis para uso personal y comercial, sin clave de licencia, niveles ni límite de equipos. No dice si seguirá así tras el lanzamiento completo.',
     quickAnswerTop: {
       en: {
         question: 'Should I use Bodega One Code for local-first AI coding?',
@@ -1115,12 +1184,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM: 10+ provider presets, including Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX, and Jan.',
           'Bodega One Code states providers can be switched without restarting the IDE.',
-          'Monaco-based editor, tab autocomplete, Git integration, and 26 built-in tools for file operations, shell commands, and web search.',
-          'Vendor-described 5-step verification loop (syntax, type checks, tests) runs after every agent change, and a 9-layer air-gap mode is offered for offline use — neither has been independently benchmarked by PromptQuorum.',
-          'Free for personal use on one machine; a one-time $39 license covers a second machine (no subscription). Currently in open beta, free for everyone including commercial use during the beta.',
-          'Licensing is proprietary: a Business Source License applies to some components after distribution, and the Quality Enforcement Layer plus agentic orchestration stay proprietary.',
+          'Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.',
+          'Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.',
+          'Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.',
+          'Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
       es: {
         question: '¿Debería usar Bodega One Code para codificación IA local-first?',
@@ -1129,17 +1198,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM: 10+ perfiles de proveedor, incluidos Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX y Jan.',
           'Bodega One Code afirma que los proveedores pueden cambiarse sin reiniciar el IDE.',
-          'Editor basado en Monaco, autocompletado por tabulación, integración con Git y 26 herramientas integradas para operaciones de archivos, comandos de shell y búsqueda web.',
-          'Un bucle de verificación en 5 pasos descrito por el fabricante (sintaxis, comprobación de tipos, pruebas) se ejecuta tras cada cambio del agente, y se ofrece un modo air-gap de 9 capas para uso sin conexión — ninguno de los dos ha sido evaluado de forma independiente por PromptQuorum.',
-          'Gratis para uso personal en una máquina; una licencia única de 39 $ cubre una segunda máquina (sin suscripción). Actualmente en beta abierta, gratis para todos, incluido el uso comercial, durante la beta.',
-          'La licencia es propietaria en general: se aplica una Business Source License a algunos componentes tras la distribución, y la Quality Enforcement Layer más la orquestación agéntica siguen siendo propietarias.',
+          'Editor basado en Monaco, autocompletado con Tab, Git, servidores MCP y más de 34 herramientas de agente integradas según la documentación.',
+          'Bucle de verificación descrito por el fabricante (compilación, pruebas, corrección) y modo air-gap de 27 capas (beta.55); PromptQuorum no ha probado ninguno.',
+          'Gratis durante la beta abierta para uso personal y comercial, sin clave de licencia ni suscripción. Las API en la nube las cobra cada proveedor.',
+          'Código cerrado: la app se desarrolla en un repositorio privado y, según el registro de cambios, la licencia del código aún se está decidiendo.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
       { label: '¿Qué es Bodega One Code?', anchor: 'what-is-bodega-one-code' },
+      { label: 'Versión actual y requisitos', anchor: 'latest-version' },
       { label: '¿Qué proveedores de LLM admite?', anchor: 'byollm-providers' },
       { label: '¿Qué incluye el editor?', anchor: 'editor-and-tooling' },
       { label: '¿Qué es el bucle de verificación?', anchor: 'quality-enforcement-loop' },
@@ -1173,11 +1243,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Combina editor de código, chat con IA y agente de codificación autónomo en una única aplicación local; construido alrededor de "Bring Your Own LLM" (BYOLLM).',
           '10+ perfiles de proveedor: Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX y Jan.',
           'Los proveedores pueden, según el fabricante, cambiarse sin reiniciar la aplicación.',
-          'Editor basado en Monaco (el mismo componente de código abierto que impulsa VS Code), autocompletado por tabulación, integración con Git y 26 herramientas integradas para operaciones de archivos, comandos de shell y búsqueda web.',
+          'Editor basado en Monaco (el componente de código abierto de VS Code), autocompletado con Tab, Git, servidores MCP y más de 34 herramientas de agente integradas.',
           'Un bucle de verificación en 5 pasos descrito por el fabricante se ejecuta tras cada cambio del agente: comprobación de sintaxis, de tipos y de pruebas, antes de marcar un cambio como completado.',
-          'El modo air-gap usa, según Bodega One Code, 9 capas independientes de aplicación de red para bloquear conexiones salientes, para casos que requieren funcionamiento totalmente sin conexión.',
-          'Gratis para uso personal en una máquina; una licencia Pro/comercial única de 39 $ añade una segunda máquina, sin suscripción. Actualmente en beta abierta, gratis para todos, incluido el uso comercial.',
-          'Licencia propietaria en general — se aplica una Business Source License a algunos componentes tras la distribución, y la Quality Enforcement Layer más la orquestación agéntica siguen siendo propietarias.',
+          'Según Bodega One Code, el modo air-gap usa 27 capas (beta.55) para bloquear las conexiones salientes de la aplicación.',
+          'Gratis durante la beta abierta para uso personal y comercial: sin clave de licencia, niveles, límite de equipos ni suscripción.',
+          'Código cerrado. El README del repositorio de versiones menciona una Business Source License tras la distribución; el registro de cambios dice que la licencia sigue por decidir.',
         ],
         callouts: [
           {
@@ -1195,12 +1265,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El producto se distribuye a través de bodegaone.ai (accesible también en www.bodegaone.ai), con las compilaciones de lanzamiento registradas en GitHub en github.com/BodegaoneAI/bodegaone-releases.',
         ],
       },
+      requirements: {
+        id: 'latest-version',
+        title: '¿Cuál es la versión actual y qué necesita?',
+        content: [
+          '**La última versión es la v1.0.0-beta.55, publicada el 11 de diciembre de 2026** ([versiones en GitHub](https://github.com/BodegaoneAI/bodegaone-releases/releases)). La app se actualiza a menudo y sigue en beta.',
+          'Funciona en Windows 10 o posterior (64 bits), macOS 12 o posterior y Linux. El fabricante indica 8 GB de RAM como mínimo, 16–32 GB para agentes fluidos con modelos locales medianos y 10 GB de disco libre. No exige GPU, pero con CPU solo rinden modelos pequeños.',
+        ],
+      },
       byollmProviders: {
         id: 'byollm-providers',
         itemHeadings: true,
         title: '¿Qué proveedores de LLM admite Bodega One Code?',
         content: [
-          '**Bodega One Code viene con más de una docena de perfiles de proveedor integrados, que cubren tanto tiempos de ejecución de inferencia locales como APIs en la nube.** Seleccionar un perfil orienta el editor, el chat y el agente hacia ese proveedor; Bodega One Code afirma que el proveedor activo puede cambiarse sin reiniciar la aplicación.',
+          '**Bodega One Code incluye preajustes para motores locales y API en la nube; su registro de cambios ya contaba 36 en la beta.38.** Al elegir uno, el editor, el chat y el agente usan ese proveedor, y según el fabricante el cambio se aplica sin reiniciar. También se puede añadir un endpoint compatible con OpenAI.',
         ],
         columns: ['Proveedor', 'Categoría', 'Qué es'],
         rows: [
@@ -1219,7 +1297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Proveedor': 'Together AI', 'Categoría': 'API en la nube', 'Qué es': 'API de inferencia alojada que ofrece un catálogo de modelos abiertos en infraestructura de nube compartida.' },
           { 'Proveedor': 'OpenRouter', 'Categoría': 'API en la nube', 'Qué es': 'Enrutador de API alojado que reenvía solicitudes a muchos proveedores de modelos subyacentes a través de un único endpoint y clave.' },
         ],
-        note: 'Los perfiles de proveedor y los valores predeterminados pueden cambiar entre versiones de Bodega One Code. Consulta las notas de versión en github.com/BodegaoneAI/bodegaone-releases y la lista actual de proveedores en bodegaone.ai antes de asumir que un perfil concreto sigue disponible en la versión que instales.',
+        note: 'La tabla muestra una selección. Preajustes añadidos después incluyen xAI, Cerebras, SambaNova, DeepInfra, Novita, Nebius, TabbyAPI y SGLang ([registro de cambios](https://bodegaone.ai/changelog)). La lista puede cambiar entre versiones.',
       },
       editorTooling: {
         id: 'editor-and-tooling',
@@ -1230,25 +1308,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Autocompletado por tabulación** — completado de código en línea, impulsado por el modelo, que se activa mientras escribes, similar en concepto a las funciones de completado de herramientas al estilo Copilot.',
           '**Integración con Git** — las operaciones de control de versiones están disponibles dentro del IDE en lugar de requerir un terminal o un cliente de Git aparte.',
-          '**26 herramientas integradas** — el agente tiene acceso a un conjunto fijo de herramientas que cubre operaciones de archivos (lectura, escritura, búsqueda en todo el proyecto), ejecución de comandos de shell y búsqueda web, que puede invocar como parte de completar una tarea de codificación.',
+          '**Más de 34 herramientas integradas** — la documentación enumera herramientas de archivos, comandos de shell, búsqueda web, memoria y más, que el agente puede usar en una tarea.',
           '**Chat y agente en la misma aplicación** — la interfaz de chat para hacer preguntas y el agente autónomo para realizar cambios de varios pasos se ejecutan ambos dentro de la misma app y pueden usar el mismo proveedor de LLM configurado.',
+          '**MCP, CLI y agentes en paralelo** — los servidores MCP añaden herramientas, existe una versión de línea de comandos (Bodega One Code CLI) y los subagentes pueden trabajar en su propia copia del proyecto, con cambios que esperan tu revisión.',
         ],
       },
       qualityEnforcement: {
         id: 'quality-enforcement-loop',
         title: '¿Qué es el bucle de verificación en 5 pasos?',
         content: [
-          '**Bodega One Code describe un bucle de verificación en 5 pasos por el que pasa cada cambio realizado por el agente antes de marcarse como completado, que abarca comprobaciones de sintaxis, de tipos y pruebas.** Esta es la propia descripción del fabricante sobre su Quality Enforcement Layer; PromptQuorum no ha medido de forma independiente su precisión, su tasa de falsos positivos ni su efecto en el tiempo de finalización de tareas.',
+          '**Bodega One Code describe un bucle de verificación, la Quality Enforcement Layer (QEL), que revisa el código del agente con comandos de compilación y prueba.** Según la [documentación](https://bodegaone.ai/docs/code/qel-verification), crea una lista de control a partir de tu petición, puntúa el resultado, ejecuta compilación y pruebas en los lenguajes admitidos y envía instrucciones de corrección si la puntuación es baja. PromptQuorum no ha medido su precisión, falsos positivos ni tiempo añadido.',
           'La implicación práctica, según la descripción del fabricante, es que se espera que el agente detecte sintaxis rota, errores de tipos y pruebas fallidas por sí mismo, en lugar de dejar esa verificación por completo al desarrollador después. Que esto se cumpla depende del lenguaje del proyecto, su cobertura de pruebas y su configuración — nada de esto se ha probado directamente en esta reseña.',
-          'La Quality Enforcement Layer y la orquestación agéntica que la rodea son componentes propietarios de Bodega One Code, no parte de ninguna publicación de código abierto, aunque se aplique una Business Source License a otras partes del código tras la distribución.',
+          'La Quality Enforcement Layer y la orquestación agéntica son propietarias. Si falta la cadena de herramientas se puntúa como neutral y los lenguajes sin comprobación figuran como no verificados, así que aprobar no es una garantía.',
         ],
       },
       airGap: {
         id: 'air-gap-mode',
         title: '¿Cómo funciona el modo air-gap?',
         content: [
-          '**Bodega One Code ofrece un modo air-gap que, según el fabricante, aplica 9 capas independientes de aplicación de red para bloquear todas las conexiones salientes, para desarrolladores que necesitan que el IDE funcione totalmente sin conexión.** Está pensado para escenarios en los que el código, los prompts o los datos del proyecto nunca deben salir de la máquina local — por ejemplo, usando un proveedor totalmente local (Ollama, llama.cpp, LocalAI) sin recurso a la nube habilitado.',
-          'PromptQuorum no ha verificado de forma independiente cómo se implementan las 9 capas ni ha probado su eficacia para bloquear cada vía de salida. Los desarrolladores con un requisito genuino de aislamiento de red (datos regulados, entornos clasificados, cláusulas contractuales de no salida de datos) deberían verificar el comportamiento de la red por sí mismos — por ejemplo con un firewall externo o un monitor de red — en lugar de confiar solo en el nombre de la función.',
+          '**Bodega One Code ofrece un modo air-gap que, según el fabricante, comprueba 27 rutas de red distintas (beta.55), entre ellas herramientas web, actualizaciones, modelos en la nube, envíos Git y servidores MCP remotos.** Está pensado para trabajos en los que el código y los prompts deben quedarse en el equipo, por lo que los modelos han de ser locales (por ejemplo, Ollama, LM Studio o llama.cpp).',
+          'PromptQuorum no ha probado estas capas. El propio fabricante advierte que el modo no crea reglas de cortafuegos del sistema, que los comandos de red del shell se bloquean por patrón (un script que descarga por su cuenta no se detecta) y que su certificación es un indicio, no una prueba ([página air-gap](https://bodegaone.ai/air-gap)). Si no puede salir ningún dato, verifícalo con un cortafuegos o un monitor de red.',
         ],
       },
       licensingPricing: {
@@ -1256,15 +1335,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '¿Cuánto cuesta Bodega One Code y cuál es su licencia?',
         content: [
-          '**Bodega One Code está actualmente en beta abierta, y el fabricante afirma que la app es gratuita para todos durante el periodo de beta, incluido el uso comercial.** Los precios siguientes son los que el fabricante indica que aplicarán tras finalizar la beta.',
+          '**Bodega One Code está en beta abierta y, según el fabricante, es gratis para uso personal y comercial.** No se mencionan claves de licencia, niveles de cuenta ni límites de equipos. Los proveedores de modelos en la nube cobran directamente el uso de sus API. Algunos directorios aún muestran un precio Pro único de 39 $; según el [registro de cambios](https://bodegaone.ai/changelog), esa mención se retiró en la beta.39.',
         ],
         columns: ['Plan', 'Precio', 'Máquinas', 'Notas'],
         rows: [
-          { 'Plan': 'Personal', 'Precio': 'Gratis', 'Máquinas': '1 máquina', 'Notas': 'Uso personal, no comercial, según los términos indicados por el fabricante.' },
-          { 'Plan': 'Pro / comercial', 'Precio': '39 $ pago único', 'Máquinas': '2 máquinas', 'Notas': 'Pago único, sin suscripción, según el precio indicado por el fabricante.' },
-          { 'Plan': 'Beta abierta (actual)', 'Precio': 'Gratis', 'Máquinas': 'Sin restricción durante la beta', 'Notas': 'Gratis para todos, incluido el uso comercial, mientras la beta abierta esté activa.' },
+          { 'Plan': 'Beta abierta (actual)', 'Precio': 'Gratis', 'Máquinas': 'Sin límite indicado', 'Notas': 'Uso personal y comercial; sin clave de licencia' },
+          { 'Plan': 'Tras el lanzamiento', 'Precio': 'No indicado', 'Máquinas': 'No indicado', 'Notas': 'El fabricante anuncia el lanzamiento completo para más adelante este año' },
         ],
-        note: 'La licencia es propietaria en general. Se aplica una Business Source License a algunos componentes del código tras la distribución, y la Quality Enforcement Layer más la capa de orquestación agéntica siguen siendo propietarias independientemente del nivel de licencia. Confirma el precio actual, el estado de la beta y los términos de licencia directamente en bodegaone.ai antes de comprar, ya que los términos de la beta y los precios pueden cambiar.',
+        note: 'La aplicación es de código cerrado. La única restricción que cita el registro de cambios es no redistribuirla, revenderla ni cambiarle la marca, y la licencia del código sigue por decidir. Confirma las condiciones en [bodegaone.ai](https://bodegaone.ai/pricing), pueden cambiar en la beta.',
       },
       tradeOffs: {
         id: 'tradeoffs',
@@ -1284,18 +1362,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Ventaja': 'Local-first, con opción air-gap',
-            'Qué significa en la práctica': 'Puede configurarse para funcionar totalmente con modelos locales, sin tráfico de red saliente.',
+            'Qué significa en la práctica': 'Se puede limitar a modelos locales, y el modo air-gap bloquea las rutas salientes de la propia app.',
             'Limitación / advertencia': 'La eficacia del modo air-gap y la precisión del bucle de verificación son afirmaciones del fabricante que esta reseña no ha probado de forma independiente.',
           },
           {
             'Ventaja': 'Sin precios por suscripción',
-            'Qué significa en la práctica': 'Un pago único de 39 $ cubre una segunda máquina en el plan Pro/comercial; el uso personal en una máquina es gratuito.',
-            'Limitación / advertencia': 'Actualmente en beta abierta con acceso gratuito para todos — los precios y términos tras la beta podrían cambiar antes de la disponibilidad general.',
+            'Qué significa en la práctica': 'La beta abierta es gratis para uso personal y comercial, sin suscripción.',
+            'Limitación / advertencia': 'El fabricante no dice si la app seguirá siendo gratis tras el lanzamiento completo.',
           },
           {
-            'Ventaja': '26 herramientas de agente integradas',
-            'Qué significa en la práctica': 'Operaciones de archivos, comandos de shell y búsqueda web están disponibles para el agente desde el principio, sin configurar servidores MCP aparte.',
-            'Limitación / advertencia': 'Un conjunto de herramientas fijo es menos extensible que un ecosistema abierto de plugins/MCP donde terceros añaden nuevas herramientas.',
+            'Ventaja': 'Más de 34 herramientas y MCP',
+            'Qué significa en la práctica': 'Las herramientas de archivos, shell y web vienen listas y los servidores MCP añaden más.',
+            'Limitación / advertencia': 'Más herramientas implican más permisos que vigilar; en modo Act el agente actúa sin pedir aprobación.',
           },
           {
             'Ventaja': 'Superficie de edición familiar',
@@ -1321,10 +1399,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Herramienta': 'Continue.dev',
             'Enlace': '[docs.continue.dev](https://docs.continue.dev)',
-            'Formato': 'Extensión de código abierto para VS Code e IDE de JetBrains',
+            'Formato': 'Extensión de código abierto para VS Code y JetBrains; repositorio sin mantenimiento',
             'Elección de modelo': 'Configurable a proveedores locales (Ollama, LM Studio) o en la nube',
             'Diseño local-first': 'Depende por completo del proveedor configurado; sin función air-gap dedicada',
-            'Diferencia clave': 'Añade chat con IA y autocompletado a un editor que ya usas, en lugar de sustituirlo.',
+            'Diferencia clave': 'Añade IA al editor que ya usas. Su [repositorio](https://github.com/continuedev/continue) indica que la 2.0.0 fue la última versión.',
           },
           {
             'Herramienta': 'Cline',
@@ -1351,7 +1429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Desarrolladores que quieren una sola app en lugar de un editor más una capa de IA aparte.** Si mantener una pila de extensiones de VS Code para funciones de IA supone fricción, un IDE combinado con editor, chat y agente puede ser más simple de configurar y mantener.',
           '**Desarrolladores que quieren alternar entre modelos locales y en la nube en el mismo proyecto.** El soporte BYOLLM en más de 10 perfiles permite prototipar con un modelo en la nube y luego pasar a uno local (o al revés) sin cambiar de herramienta.',
           '**Equipos que evalúan herramientas local-first por motivos de coste o privacidad.** Funcionar por completo con un proveedor local como Ollama o llama.cpp mantiene el código y los prompts fuera de servidores de terceros, y el modo air-gap opcional atiende requisitos más estrictos de no salida de datos.',
-          '**Usuarios que prefieren un pago único a una suscripción.** La licencia Pro/comercial única de 39 $ indicada, en lugar de una tarifa recurrente, puede convenir a desarrolladores que quieran evitar suscripciones continuas a herramientas de IA.',
+          '**Quienes no quieren suscripciones.** La app es gratis en beta abierta y no tiene suscripción; el uso de API en la nube lo cobra el proveedor.',
           '**Early adopters cómodos evaluando software en beta.** La ventana de beta abierta actual ofrece acceso gratuito, incluido comercial, para probar el IDE antes de comprometerse a largo plazo.',
         ],
       },
@@ -1359,11 +1437,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Para quién no es adecuado Bodega One Code',
         items: [
-          '**Desarrolladores que quieren permanecer dentro de VS Code.** Bodega One Code es una aplicación separada, no una extensión de VS Code — si necesitas añadir funciones de IA a tu instalación existente de VS Code, Continue.dev o Cline encajan mejor.',
+          '**Desarrolladores que quieren seguir en VS Code.** Bodega One Code es una aplicación aparte, no una extensión. Para añadir IA a tu VS Code, Cline encaja mejor.',
           '**Equipos que requieren herramientas totalmente de código abierto de principio a fin.** La Quality Enforcement Layer y la orquestación agéntica son propietarias, y se aplica una Business Source License a algunos componentes tras la distribución — los equipos que necesiten que cada capa sea de código abierto (como con Aider, Continue.dev o Cline) deberían revisar primero los términos de licencia.',
-          '**Cualquiera que necesite auditar de forma independiente las afirmaciones sobre el bucle de verificación o el modo air-gap antes de confiar en ellas.** Esta reseña reporta lo que Bodega One Code publica sobre su bucle de verificación en 5 pasos y su modo air-gap de 9 capas; ninguno de los dos ha sido evaluado ni auditado en seguridad por PromptQuorum. Los entornos regulados o de alta seguridad deberían hacer su propia verificación.',
-          '**Usuarios que necesitan un flujo de trabajo solo de terminal.** Bodega One Code es una aplicación gráfica construida alrededor de un editor; los desarrolladores que prefieran una herramienta de programación en pareja centrada en la línea de comandos deberían mirar Aider.',
-          '**Cualquiera que planifique basándose en los precios gratuitos actuales de la beta como garantía a largo plazo.** Los precios y términos de licencia tras la beta son la intención declarada del fabricante, no una garantía contractual — confirma los términos actuales en bodegaone.ai antes de presupuestar en función de ellos.',
+          '**Quien necesite una auditoría independiente del bucle de verificación o del modo air-gap.** Esta reseña recoge lo que publica Bodega One Code; PromptQuorum no ha medido el bucle ni probado la seguridad del air-gap. Los entornos regulados deben comprobarlo por su cuenta.',
+          '**Desarrolladores que quieren una herramienta de terminal consolidada y de código abierto.** Bodega One Code ya tiene versión de línea de comandos, pero su código es privado; Aider es una herramienta de terminal de código abierto.',
+          '**Quien necesite un compromiso de precio a largo plazo.** La app es gratis en beta abierta, pero el fabricante no indica las condiciones tras el lanzamiento completo.',
         ],
       },
       faq: {
@@ -1384,15 +1462,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Es gratuito Bodega One Code?',
-            a: 'Bodega One Code está actualmente en beta abierta y es gratuito para todos, incluido el uso comercial, según el fabricante. Tras la beta, los términos indicados por el fabricante son: gratuito para uso personal en una máquina, y un pago único de 39 $ por una licencia Pro/comercial que cubre dos máquinas, sin suscripción.',
+            a: 'Sí, durante la beta abierta. El fabricante indica que es gratis para uso personal y comercial, sin clave de licencia, niveles ni límite de equipos. No dice si seguirá así tras el lanzamiento completo, anunciado para más adelante este año. Los modelos en la nube los cobra cada proveedor.',
           },
           {
             q: '¿Es Bodega One Code de código abierto?',
-            a: 'No del todo. Se aplica una Business Source License a algunos componentes tras la distribución, pero la Quality Enforcement Layer y la capa de orquestación agéntica son propietarias y lo seguirán siendo. Los desarrolladores que necesiten una herramienta de codificación local totalmente de código abierto deberían considerar alternativas como Continue.dev, Cline o Aider.',
+            a: 'No. La app se desarrolla en un repositorio privado. El README del repositorio de versiones menciona una Business Source License tras la distribución y mantiene propietarias la Quality Enforcement Layer y la orquestación agéntica; el registro de cambios dice que la licencia sigue por decidir. Para código abierto, mira Cline o Aider.',
           },
           {
             q: '¿Qué editor usa Bodega One Code?',
-            a: 'Bodega One Code está construido sobre Monaco, el mismo componente de editor de código abierto que usa Visual Studio Code, y añade autocompletado por tabulación, integración con Git y 26 herramientas integradas para operaciones de archivos, comandos de shell y búsqueda web disponibles para el agente.',
+            a: 'Bodega One Code se basa en Monaco, el componente de código abierto de Visual Studio Code, y añade autocompletado con Tab, integración con Git y más de 34 herramientas integradas para el agente.',
           },
           {
             q: '¿Qué es el bucle de verificación en 5 pasos?',
@@ -1400,15 +1478,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué es el modo air-gap en Bodega One Code?',
-            a: 'El modo air-gap es un ajuste que Bodega One Code describe como aplicación de 9 capas de control de red para bloquear todas las conexiones salientes, pensado para desarrolladores que necesitan que el IDE funcione totalmente sin conexión. PromptQuorum no ha probado de forma independiente cuán completamente las 9 capas bloquean el tráfico saliente — verifícalo tú mismo para cualquier entorno con un requisito genuino de no salida de datos.',
+            a: 'El modo air-gap es un ajuste que, según el fabricante, comprueba 27 rutas de red (beta.55) para bloquear conexiones salientes. No crea reglas de cortafuegos y PromptQuorum no lo ha probado; verifícalo si ningún dato puede salir del equipo.',
           },
           {
             q: '¿Cómo se compara Bodega One Code con Continue.dev, Cline o Aider?',
-            a: 'Continue.dev y Cline son extensiones de código abierto que añaden chat con IA, autocompletado o un agente autónomo a una instalación existente de VS Code (o JetBrains). Aider es una herramienta de código abierto de programación en pareja con IA, en terminal, sin editor integrado. Bodega One Code es una aplicación independiente y separada que combina el propio editor con chat y un agente, y cuya Quality Enforcement Layer central y orquestación agéntica son propietarias en lugar de código abierto.',
+            a: 'Cline es una extensión de agente de código abierto para VS Code, también disponible en línea de comandos. Continue.dev es una extensión de código abierto cuyo repositorio ya no se mantiene activamente. Aider es una herramienta de terminal de código abierto. Bodega One Code es una aplicación independiente de código cerrado con editor, chat y agente.',
           },
           {
             q: '¿Puedo usar Bodega One Code totalmente sin conexión?',
-            a: 'Sí, si lo configuras para usar un proveedor local (Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX o Jan) y activas el modo air-gap, que Bodega One Code describe como bloqueo de conexiones de red salientes mediante 9 capas de control. Usar un proveedor en la nube (OpenAI, Anthropic, Groq, Together AI, OpenRouter) requiere conexión a internet independientemente de este ajuste.',
+            a: 'Sí, con un modelo local (por ejemplo mediante Ollama, LM Studio, llama.cpp, vLLM o Jan) y el modo air-gap, que según el fabricante bloquea las conexiones salientes de la app con 27 capas (beta.55). Los modelos en la nube necesitan Internet y se rechazan con el modo activo.',
+          },
+          {
+            q: '¿Bodega One Code admite MCP?',
+            a: 'Sí. La documentación indica que las herramientas de los servidores MCP (Model Context Protocol) conectados se suman a las integradas; el modo air-gap rechaza servidores MCP remotos o que dependan de la red.',
+          },
+          {
+            q: '¿En qué sistemas funciona Bodega One Code?',
+            a: 'La [página de descargas](https://bodegaone.ai/download) indica Windows 10 o posterior (64 bits), macOS 12 o posterior (Apple Silicon e Intel) y Linux (AppImage o .deb). Señala 8 GB de RAM como mínimo, 16–32 GB para agentes fluidos con modelos locales medianos y 10 GB de disco libre.',
+          },
+          {
+            q: '¿Bodega One Code envía telemetría o requiere cuenta?',
+            a: 'Según la documentación, no hay analítica de uso ni informes de fallos. Las versiones beta piden un correo en la pantalla de activación y lo añaden a la lista de la beta; el modo air-gap lo desactiva. Con un modelo en la nube, tus prompts y el contexto del código van a ese proveedor.',
           },
         ],
       },
@@ -1416,7 +1506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'La idea central de Bodega One Code — una sola aplicación local que combina editor, chat con IA y un agente autónomo, dejando por completo en manos del desarrollador la elección del proveedor de modelo — cubre un hueco real entre los IDE de IA atados a un único proveedor y las extensiones minimalistas donde hay que montar tu propia configuración de proveedor. La lista de proveedores BYOLLM es amplia, cubriendo los principales tiempos de ejecución locales (Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX, Jan) y las principales APIs en la nube (OpenAI, Anthropic, Groq, Together AI, OpenRouter) en un solo lugar, y el modelo de precios — uso personal gratuito más una tarifa única de 39 $ para una segunda máquina, sin suscripción — es sencillo. Las dos funciones que más diferencian al producto, el bucle de verificación en 5 pasos y el modo air-gap de 9 capas, son afirmaciones del fabricante en lugar de elementos evaluados de forma independiente aquí — trátalas como afirmaciones que verificar frente a tus propios requisitos de proyecto y de red, no como garantías. Los desarrolladores que quieran un IDE combinado y estén cómodos con una Quality Enforcement Layer propietaria deberían probarlo durante la beta abierta gratuita actual; quienes necesiten una pila totalmente de código abierto, o quieran seguir trabajando dentro de VS Code, están mejor atendidos por Continue.dev, Cline o Aider.',
+          'La idea central de Bodega One Code — una aplicación local con editor, chat de IA y agente autónomo, dejando el proveedor de modelos a tu elección — encaja con quienes no quieren montarlo con extensiones. La lista de proveedores cubre los principales motores locales y API en la nube, los servidores MCP amplían las herramientas y la app es gratis en beta abierta, también para uso comercial. El bucle de verificación y el modo air-gap de 27 capas son descripciones del fabricante que PromptQuorum no ha probado, el código es privado y no se conocen las condiciones tras el lanzamiento. Quien lo acepte puede probarla; quien necesite código abierto o quiera seguir en VS Code estará mejor con Cline o Aider.',
       },
       sources: {
         id: 'sources',
@@ -1425,6 +1515,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Sitio oficial de Bodega One Code](https://bodegaone.ai) — resumen del producto, lista de proveedores BYOLLM, términos de precio y licencia.',
           '[Bodega One Code (www)](https://www.bodegaone.ai) — sitio de producto espejo.',
           '[Versiones de Bodega One Code en GitHub](https://github.com/BodegaoneAI/bodegaone-releases) — notas de versión e historial de compilaciones.',
+          '[Precios](https://bodegaone.ai/pricing) y [descargas](https://bodegaone.ai/download) de Bodega One Code — condiciones de la beta, plataformas y requisitos.',
+          '[Documentación](https://bodegaone.ai/docs), [página air-gap](https://bodegaone.ai/air-gap) y [registro de cambios](https://bodegaone.ai/changelog) — herramientas, verificación, modo air-gap e historial.',
         ],
       },
       relatedReading: {
@@ -1446,7 +1538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/bodega-one-code-review-2026-hero-pt.webp',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-03',
     educationalLevel: 'Intermediate',
     audience: 'Desenvolvedores avaliando uma IDE de codificação local-first que permite escolher o próprio provedor de LLM em vez de ficar preso a um único fornecedor',
@@ -1468,7 +1560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'bodega one code vs cursor',
     ],
     leadAnswerBlock:
-      '**Vale a pena avaliar a Bodega One Code se você quer um único aplicativo local que reúna editor de código, chat com IA e um agente de codificação autônomo, e prefere escolher qual LLM o alimenta em vez de ficar preso a um único fornecedor.** A IDE suporta Bring Your Own LLM (BYOLLM) por meio de mais de uma dúzia de perfis de provedor pré-configurados — Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX e Jan para inferência local, além de OpenAI, Anthropic, Groq, Together AI e OpenRouter para modelos em nuvem — e a Bodega One Code afirma que é possível trocar de provedor sem reiniciar o aplicativo. Atualmente está em beta aberto e é gratuita, inclusive para uso comercial; após o beta, o uso pessoal continuará gratuito em uma máquina, e uma licença única de US$ 39 adiciona uma segunda máquina, sem assinatura.',
+      '**Vale a pena avaliar o Bodega One Code se você quer um único aplicativo local com editor de código, chat de IA e agente de programação autônomo, escolhendo qual LLM o alimenta.** Ele aceita BYOLLM com motores locais como Ollama, LM Studio, llama.cpp e vLLM e APIs em nuvem como OpenAI e Anthropic; segundo o fabricante, dá para trocar de provedor sem reiniciar. Está em beta aberto, e a [página de preços](https://bodegaone.ai/pricing) informa que é gratuito para uso pessoal e comercial, sem chave de licença, planos ou limite de máquinas. A página não diz se isso continua após o lançamento completo.',
     quickAnswerTop: {
       en: {
         question: 'Should I use Bodega One Code for local-first AI coding?',
@@ -1477,12 +1569,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM: 10+ provider presets, including Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX, and Jan.',
           'Bodega One Code states providers can be switched without restarting the IDE.',
-          'Monaco-based editor, tab autocomplete, Git integration, and 26 built-in tools for file operations, shell commands, and web search.',
-          'Vendor-described 5-step verification loop (syntax, type checks, tests) runs after every agent change, and a 9-layer air-gap mode is offered for offline use — neither has been independently benchmarked by PromptQuorum.',
-          'Free for personal use on one machine; a one-time $39 license covers a second machine (no subscription). Currently in open beta, free for everyone including commercial use during the beta.',
-          'Licensing is proprietary: a Business Source License applies to some components after distribution, and the Quality Enforcement Layer plus agentic orchestration stay proprietary.',
+          'Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.',
+          'Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.',
+          'Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.',
+          'Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
       pt: {
         question: 'Devo usar a Bodega One Code para codificação com IA local-first?',
@@ -1491,17 +1583,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM: 10+ perfis de provedor, incluindo Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX e Jan.',
           'A Bodega One Code afirma que os provedores podem ser trocados sem reiniciar a IDE.',
-          'Editor baseado em Monaco, autocompletar por tabulação, integração com Git e 26 ferramentas integradas para operações de arquivo, comandos de shell e busca na web.',
-          'Um ciclo de verificação em 5 etapas descrito pelo fabricante (sintaxe, checagem de tipos, testes) roda após cada alteração do agente, e um modo air-gap de 9 camadas é oferecido para uso offline — nenhum dos dois foi avaliado de forma independente pela PromptQuorum.',
-          'Gratuita para uso pessoal em uma máquina; uma licença única de US$ 39 cobre uma segunda máquina (sem assinatura). Atualmente em beta aberto, gratuita para todos, incluindo uso comercial, durante o beta.',
-          'O licenciamento é proprietário em geral: aplica-se uma Business Source License a alguns componentes após a distribuição, e a Quality Enforcement Layer mais a orquestração agêntica permanecem proprietárias.',
+          'Editor baseado no Monaco, preenchimento com Tab, Git, servidores MCP e mais de 34 ferramentas de agente integradas, segundo a documentação.',
+          'Ciclo de verificação descrito pelo fabricante (compilação, testes, correção) e modo air-gap de 27 camadas (beta.55); o PromptQuorum não testou nenhum dos dois.',
+          'Gratuito no beta aberto para uso pessoal e comercial, sem chave de licença nem assinatura. APIs em nuvem são cobradas pelo provedor.',
+          'Código fechado: o app é desenvolvido em repositório privado e, segundo o registro de mudanças, a licença do código ainda está em decisão.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
       { label: 'O que é a Bodega One Code?', anchor: 'what-is-bodega-one-code' },
+      { label: 'Versão atual e requisitos', anchor: 'latest-version' },
       { label: 'Quais provedores de LLM ela suporta?', anchor: 'byollm-providers' },
       { label: 'O que o editor inclui?', anchor: 'editor-and-tooling' },
       { label: 'O que é o ciclo de verificação?', anchor: 'quality-enforcement-loop' },
@@ -1535,11 +1628,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Reúne editor de código, chat com IA e agente de codificação autônomo em um único aplicativo local; construído em torno de "Bring Your Own LLM" (BYOLLM).',
           '10+ perfis de provedor: Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX e Jan.',
           'Os provedores podem, segundo o fabricante, ser trocados sem reiniciar o aplicativo.',
-          'Editor baseado em Monaco (o mesmo componente de código aberto que alimenta o VS Code), autocompletar por tabulação, integração com Git e 26 ferramentas integradas cobrindo operações de arquivo, comandos de shell e busca na web.',
+          'Editor baseado no Monaco (componente de código aberto do VS Code), preenchimento com Tab, Git, servidores MCP e mais de 34 ferramentas de agente integradas.',
           'Um ciclo de verificação em 5 etapas descrito pelo fabricante roda após cada alteração do agente: checagem de sintaxe, de tipos e de testes, antes que uma alteração seja marcada como concluída.',
-          'O modo air-gap usa, segundo a Bodega One Code, 9 camadas independentes de aplicação de rede para bloquear conexões de saída, para casos que exigem operação totalmente offline.',
-          'Gratuita para uso pessoal em uma máquina; uma licença Pro/comercial única de US$ 39 adiciona uma segunda máquina, sem assinatura. Atualmente em beta aberto, gratuita para todos, incluindo uso comercial.',
-          'Licenciamento proprietário em geral — aplica-se uma Business Source License a alguns componentes após a distribuição, e a Quality Enforcement Layer mais a orquestração agêntica permanecem proprietárias.',
+          'Segundo o Bodega One Code, o modo air-gap usa 27 camadas (beta.55) para bloquear as conexões de saída do aplicativo.',
+          'Gratuito no beta aberto para uso pessoal e comercial: sem chave de licença, planos, limite de máquinas ou assinatura.',
+          'Código fechado. O README do repositório de versões cita uma Business Source License após a distribuição; o registro de mudanças diz que a licença ainda está em decisão.',
         ],
         callouts: [
           {
@@ -1557,12 +1650,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O produto é distribuído pelo site bodegaone.ai (também acessível em www.bodegaone.ai), com builds de release rastreados no GitHub em github.com/BodegaoneAI/bodegaone-releases.',
         ],
       },
+      requirements: {
+        id: 'latest-version',
+        title: 'Qual é a versão atual e o que ela exige?',
+        content: [
+          '**A versão mais recente é a v1.0.0-beta.55, publicada em 11 de dezembro de 2026** ([versões no GitHub](https://github.com/BodegaoneAI/bodegaone-releases/releases)). O app é atualizado com frequência e ainda é um beta.',
+          'Roda em Windows 10 ou mais recente (64 bits), macOS 12 ou mais recente e Linux. O fabricante indica 8 GB de RAM como mínimo, 16–32 GB para agentes confortáveis com modelos locais médios e 10 GB de disco livre. GPU não é obrigatória, mas só na CPU funcionam bem apenas modelos pequenos.',
+        ],
+      },
       byollmProviders: {
         id: 'byollm-providers',
         itemHeadings: true,
         title: 'Quais provedores de LLM a Bodega One Code suporta?',
         content: [
-          '**A Bodega One Code vem com mais de uma dúzia de perfis de provedor integrados, cobrindo tanto runtimes de inferência locais quanto APIs em nuvem.** Selecionar um perfil direciona o editor, o chat e o agente para esse provedor; a Bodega One Code afirma que o provedor ativo pode ser trocado sem reiniciar o aplicativo.',
+          '**O Bodega One Code traz predefinições para motores locais e APIs em nuvem; o registro de mudanças já contava 36 no beta.38.** Ao escolher uma, editor, chat e agente passam a usar aquele provedor, e segundo o fabricante a troca vale sem reiniciar. Também é possível adicionar um endpoint compatível com OpenAI.',
         ],
         columns: ['Provedor', 'Categoria', 'O que é'],
         rows: [
@@ -1581,7 +1682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Provedor': 'Together AI', 'Categoria': 'API em nuvem', 'O que é': 'API de inferência hospedada com um catálogo de modelos abertos em infraestrutura de nuvem compartilhada.' },
           { 'Provedor': 'OpenRouter', 'Categoria': 'API em nuvem', 'O que é': 'Roteador de API hospedado que encaminha solicitações a muitos provedores de modelos subjacentes por meio de um único endpoint e chave.' },
         ],
-        note: 'Perfis de provedor e padrões podem mudar entre versões da Bodega One Code. Confira as notas de release em github.com/BodegaoneAI/bodegaone-releases e a lista atual de provedores em bodegaone.ai antes de presumir que um perfil específico ainda está disponível na versão instalada.',
+        note: 'A tabela mostra uma seleção. Predefinições adicionadas depois incluem xAI, Cerebras, SambaNova, DeepInfra, Novita, Nebius, TabbyAPI e SGLang ([registro de mudanças](https://bodegaone.ai/changelog)). A lista pode mudar entre versões.',
       },
       editorTooling: {
         id: 'editor-and-tooling',
@@ -1592,25 +1693,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Autocompletar por tabulação** — completude de código em linha, orientada por modelo, acionada enquanto você digita, conceitualmente semelhante aos recursos de completude de ferramentas no estilo Copilot.',
           '**Integração com Git** — operações de controle de versão ficam disponíveis dentro da IDE, sem exigir um terminal ou cliente Git separado.',
-          '**26 ferramentas integradas** — o agente tem acesso a um conjunto fixo de ferramentas cobrindo operações de arquivo (leitura, escrita, busca em todo o projeto), execução de comandos de shell e busca na web, que pode acionar como parte da conclusão de uma tarefa de codificação.',
+          '**Mais de 34 ferramentas integradas** — a documentação lista ferramentas de arquivos, comandos de shell, busca na web, memória e outras, que o agente pode chamar numa tarefa.',
           '**Chat e agente no mesmo aplicativo** — a interface de chat para perguntas e o agente autônomo para alterações em várias etapas rodam ambos dentro do mesmo app e podem usar o mesmo provedor de LLM configurado.',
+          '**MCP, CLI e agentes em paralelo** — servidores MCP adicionam ferramentas, há uma versão de linha de comando (Bodega One Code CLI) e subagentes podem trabalhar em uma cópia própria do projeto, com mudanças aguardando sua revisão.',
         ],
       },
       qualityEnforcement: {
         id: 'quality-enforcement-loop',
         title: 'O que é o ciclo de verificação em 5 etapas?',
         content: [
-          '**A Bodega One Code descreve um ciclo de verificação em 5 etapas pelo qual cada alteração feita pelo agente passa antes de ser marcada como concluída, cobrindo checagem de sintaxe, de tipos e testes.** Esta é a própria descrição do fabricante sobre sua Quality Enforcement Layer; a PromptQuorum não mediu de forma independente sua precisão, sua taxa de falsos positivos nem seu efeito sobre o tempo de conclusão das tarefas.',
+          '**O Bodega One Code descreve um ciclo de verificação, a Quality Enforcement Layer (QEL), que confere o código do agente com comandos de compilação e teste.** Segundo a [documentação](https://bodegaone.ai/docs/code/qel-verification), ela monta uma lista a partir do seu pedido, pontua o resultado, roda compilação e testes nas linguagens suportadas e envia instruções de correção quando a nota é baixa. O PromptQuorum não mediu precisão, falsos positivos nem tempo adicional.',
           'A implicação prática, segundo a descrição do fabricante, é que o agente deve detectar sintaxe quebrada, erros de tipo e testes falhos por conta própria, em vez de deixar essa verificação inteiramente para o desenvolvedor depois. Se isso se confirma na prática depende da linguagem do projeto, da cobertura de testes e da configuração — nada disso foi testado diretamente nesta análise.',
-          'A Quality Enforcement Layer e a orquestração agêntica ao seu redor são componentes proprietários da Bodega One Code, não fazendo parte de nenhum lançamento de código aberto, mesmo que uma Business Source License se aplique a outras partes do código após a distribuição.',
+          'A Quality Enforcement Layer e a orquestração agêntica são proprietárias. Uma ferramenta ausente conta como neutra e linguagens sem verificação aparecem como não verificadas, então passar não é garantia.',
         ],
       },
       airGap: {
         id: 'air-gap-mode',
         title: 'Como funciona o modo air-gap?',
         content: [
-          '**A Bodega One Code oferece um modo air-gap que, segundo o fabricante, aplica 9 camadas independentes de aplicação de rede para bloquear todas as conexões de saída, para desenvolvedores que precisam que a IDE rode totalmente offline.** Isso é voltado para cenários em que código, prompts ou dados do projeto nunca devem sair da máquina local — por exemplo, usando um provedor totalmente local (Ollama, llama.cpp, LocalAI) sem fallback para a nuvem habilitado.',
-          'A PromptQuorum não verificou de forma independente como as 9 camadas são implementadas nem testou sua eficácia em bloquear cada caminho de saída. Desenvolvedores com um requisito genuíno de air-gap (dados regulados, ambientes classificados, cláusulas contratuais de não saída de dados) devem verificar o comportamento de rede por conta própria — por exemplo, com um firewall externo ou um monitor de rede — em vez de confiar apenas no nome do recurso.',
+          '**O Bodega One Code oferece um modo air-gap que, segundo o fabricante, verifica 27 caminhos de rede distintos (beta.55), incluindo ferramentas web, atualizações, modelos em nuvem, envios Git e servidores MCP remotos.** Serve para trabalhos em que código e prompts devem ficar na máquina; os modelos precisam ser locais (por exemplo, Ollama, LM Studio ou llama.cpp).',
+          'O PromptQuorum não testou essas camadas. O próprio fabricante avisa que o modo não cria regras de firewall no sistema, que comandos de rede no shell são bloqueados por padrão de texto (um script que baixa por conta própria não é detectado) e que o atestado é um indício, não uma prova ([página air-gap](https://bodegaone.ai/air-gap)). Se nenhum dado pode sair, confira com firewall ou monitor de rede.',
         ],
       },
       licensingPricing: {
@@ -1618,15 +1720,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Quanto custa a Bodega One Code e qual é a licença?',
         content: [
-          '**A Bodega One Code está atualmente em beta aberto, e o fabricante afirma que o app é gratuito para todos durante o período de beta, inclusive para uso comercial.** Os preços abaixo são os que o fabricante afirma que se aplicarão após o fim do beta.',
+          '**O Bodega One Code está em beta aberto e, segundo o fabricante, é gratuito para uso pessoal e comercial.** Não há menção a chave de licença, planos de conta ou limite de máquinas. Os provedores de modelos em nuvem cobram diretamente pelo uso das APIs. Alguns diretórios ainda mostram um preço Pro único de US$ 39; segundo o [registro de mudanças](https://bodegaone.ai/changelog), essa menção foi retirada no beta.39.',
         ],
         columns: ['Plano', 'Preço', 'Máquinas', 'Notas'],
         rows: [
-          { 'Plano': 'Pessoal', 'Preço': 'Grátis', 'Máquinas': '1 máquina', 'Notas': 'Uso pessoal, não comercial, segundo os termos indicados pelo fabricante.' },
-          { 'Plano': 'Pro / comercial', 'Preço': 'US$ 39 pagamento único', 'Máquinas': '2 máquinas', 'Notas': 'Pagamento único, sem assinatura, segundo o preço indicado pelo fabricante.' },
-          { 'Plano': 'Beta aberto (atual)', 'Preço': 'Grátis', 'Máquinas': 'Sem restrição durante o beta', 'Notas': 'Gratuita para todos, inclusive uso comercial, enquanto o beta aberto estiver ativo.' },
+          { 'Plano': 'Beta aberto (atual)', 'Preço': 'Gratuito', 'Máquinas': 'Sem limite citado', 'Notas': 'Uso pessoal e comercial; sem chave de licença' },
+          { 'Plano': 'Após o lançamento', 'Preço': 'Não informado', 'Máquinas': 'Não informado', 'Notas': 'O fabricante anuncia o lançamento completo para mais adiante neste ano' },
         ],
-        note: 'O licenciamento é proprietário em geral. Uma Business Source License se aplica a alguns componentes do código após a distribuição, e a Quality Enforcement Layer mais a camada de orquestração agêntica permanecem proprietárias independentemente do nível de licença. Confirme o preço atual, o status do beta e os termos de licença diretamente em bodegaone.ai antes de comprar, já que os termos do beta e os preços podem mudar.',
+        note: 'O aplicativo é de código fechado. A única restrição citada no registro de mudanças é não redistribuir, revender ou mudar a marca, e a licença do código segue em decisão. Confirme as condições em [bodegaone.ai](https://bodegaone.ai/pricing), pois podem mudar no beta.',
       },
       tradeOffs: {
         id: 'tradeoffs',
@@ -1646,18 +1747,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Vantagem': 'Local-first, com opção air-gap',
-            'O que significa na prática': 'Pode ser configurada para rodar inteiramente com modelos locais, sem tráfego de rede de saída.',
+            'O que significa na prática': 'Pode usar apenas modelos locais, e o modo air-gap bloqueia os caminhos de saída do próprio app.',
             'Limitação / ressalva': 'A eficácia do modo air-gap e a precisão do ciclo de verificação são afirmações do fabricante que esta análise não testou de forma independente.',
           },
           {
             'Vantagem': 'Sem preço por assinatura',
-            'O que significa na prática': 'Um pagamento único de US$ 39 cobre uma segunda máquina no plano Pro/comercial; o uso pessoal em uma máquina é gratuito.',
-            'Limitação / ressalva': 'Atualmente em beta aberto com acesso gratuito para todos — preços e termos após o beta podem mudar antes da disponibilidade geral.',
+            'O que significa na prática': 'O beta aberto é gratuito para uso pessoal e comercial, sem assinatura.',
+            'Limitação / ressalva': 'O fabricante não diz se o app continuará gratuito após o lançamento completo.',
           },
           {
-            'Vantagem': '26 ferramentas de agente integradas',
-            'O que significa na prática': 'Operações de arquivo, comandos de shell e busca na web ficam disponíveis para o agente prontas para uso, sem configurar servidores MCP à parte.',
-            'Limitação / ressalva': 'Um conjunto fixo de ferramentas é menos extensível do que um ecossistema aberto de plugins/MCP em que terceiros adicionam novas ferramentas.',
+            'Vantagem': 'Mais de 34 ferramentas e MCP',
+            'O que significa na prática': 'Ferramentas de arquivos, shell e web já vêm prontas e servidores MCP adicionam outras.',
+            'Limitação / ressalva': 'Mais ferramentas significam mais permissões a revisar; no modo Act o agente age sem pedir aprovação.',
           },
           {
             'Vantagem': 'Superfície de edição familiar',
@@ -1683,10 +1784,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Ferramenta': 'Continue.dev',
             'Link': '[docs.continue.dev](https://docs.continue.dev)',
-            'Formato': 'Extensão de código aberto para VS Code e IDEs JetBrains',
+            'Formato': 'Extensão de código aberto para VS Code e JetBrains; repositório sem manutenção',
             'Escolha de modelo': 'Configurável para provedores locais (Ollama, LM Studio) ou em nuvem',
             'Design local-first': 'Depende inteiramente do provedor configurado; sem recurso air-gap dedicado',
-            'Diferença principal': 'Adiciona chat com IA e autocompletar a um editor que você já usa, em vez de substituí-lo.',
+            'Diferença principal': 'Adiciona IA ao editor que você já usa. Seu [repositório](https://github.com/continuedev/continue) diz que a 2.0.0 foi a versão final.',
           },
           {
             'Ferramenta': 'Cline',
@@ -1713,7 +1814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Desenvolvedores que querem um único app em vez de um editor mais uma camada de IA separada.** Se manter uma pilha de extensões do VS Code para recursos de IA parece uma fricção, uma IDE unificada com editor, chat e agente pode ser mais simples de configurar e manter.',
           '**Desenvolvedores que querem alternar entre modelos locais e em nuvem no mesmo projeto.** O suporte a BYOLLM em mais de 10 perfis permite prototipar com um modelo em nuvem e depois migrar para um local (ou o contrário) sem trocar de ferramenta.',
           '**Equipes avaliando ferramentas local-first por motivos de custo ou privacidade.** Rodar inteiramente com um provedor local como Ollama ou llama.cpp mantém código e prompts fora de servidores de terceiros, e o modo air-gap opcional atende requisitos mais rígidos de não saída de dados.',
-          '**Usuários que preferem um pagamento único a uma assinatura.** A licença Pro/comercial única de US$ 39 indicada, em vez de uma taxa recorrente, pode agradar a desenvolvedores que querem evitar assinaturas contínuas de ferramentas de IA.',
+          '**Quem não quer assinatura.** O app é gratuito no beta aberto e não tem assinatura; o uso de APIs em nuvem é cobrado pelo provedor.',
           '**Early adopters confortáveis avaliando software em beta.** A janela de beta aberto atual oferece acesso gratuito, inclusive comercial, para testar a IDE antes de um compromisso de longo prazo.',
         ],
       },
@@ -1721,11 +1822,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Para quem a Bodega One Code não é indicada',
         items: [
-          '**Desenvolvedores que querem permanecer dentro do próprio VS Code.** A Bodega One Code é um aplicativo separado, não uma extensão do VS Code — se você precisa adicionar recursos de IA à sua instalação existente do VS Code, Continue.dev ou Cline se encaixam melhor.',
+          '**Desenvolvedores que querem continuar no VS Code.** O Bodega One Code é um aplicativo separado, não uma extensão. Para ter IA no seu VS Code, o Cline se encaixa melhor.',
           '**Equipes que exigem ferramentas totalmente de código aberto de ponta a ponta.** A Quality Enforcement Layer e a orquestração agêntica são proprietárias, e uma Business Source License se aplica a alguns componentes após a distribuição — equipes que precisam que cada camada seja de código aberto (como com Aider, Continue.dev ou Cline) devem revisar primeiro os termos de licença.',
-          '**Qualquer pessoa que precise auditar de forma independente as afirmações sobre o ciclo de verificação ou o modo air-gap antes de confiar nelas.** Esta análise relata o que a Bodega One Code publica sobre seu ciclo de verificação em 5 etapas e seu modo air-gap de 9 camadas; nenhum dos dois foi avaliado ou testado em segurança pela PromptQuorum. Ambientes regulados ou de alta segurança devem fazer sua própria verificação.',
-          '**Usuários que precisam de um fluxo de trabalho apenas em terminal.** A Bodega One Code é um aplicativo gráfico construído em torno de um editor; desenvolvedores que preferem uma ferramenta de programação em dupla focada em linha de comando devem considerar o Aider.',
-          '**Qualquer pessoa que planeje contando com os preços gratuitos atuais do beta como garantia de longo prazo.** Preços e termos de licença após o beta são a intenção declarada do fabricante, não uma garantia contratual — confirme os termos atuais em bodegaone.ai antes de orçar com base neles.',
+          '**Quem precisa de auditoria independente do ciclo de verificação ou do modo air-gap.** Esta análise relata o que o Bodega One Code publica; o PromptQuorum não mediu o ciclo nem testou a segurança do air-gap. Ambientes regulados devem verificar por conta própria.',
+          '**Desenvolvedores que querem uma ferramenta de terminal consolidada e de código aberto.** O Bodega One Code já tem versão de linha de comando, mas o código é privado; o Aider é uma ferramenta de terminal de código aberto.',
+          '**Quem precisa de um compromisso de preço de longo prazo.** O app é gratuito no beta aberto, mas o fabricante não informa as condições após o lançamento completo.',
         ],
       },
       faq: {
@@ -1746,15 +1847,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'A Bodega One Code é gratuita?',
-            a: 'A Bodega One Code está atualmente em beta aberto e é gratuita para todos, inclusive uso comercial, segundo o fabricante. Após o beta, os termos indicados pelo fabricante são: gratuita para uso pessoal em uma máquina, e um pagamento único de US$ 39 por uma licença Pro/comercial que cobre duas máquinas, sem assinatura.',
+            a: 'Sim, durante o beta aberto. O fabricante informa que é gratuito para uso pessoal e comercial, sem chave de licença, planos ou limite de máquinas. Não diz se continuará assim após o lançamento completo, anunciado para mais adiante neste ano. Modelos em nuvem são cobrados pelo provedor.',
           },
           {
             q: 'A Bodega One Code é de código aberto?',
-            a: 'Não totalmente. Uma Business Source License se aplica a alguns componentes após a distribuição, mas a Quality Enforcement Layer e a camada de orquestração agêntica são proprietárias e continuam sendo. Desenvolvedores que precisam de uma ferramenta de codificação local totalmente de código aberto devem considerar alternativas como Continue.dev, Cline ou Aider.',
+            a: 'Não. O app é desenvolvido em repositório privado. O README do repositório de versões cita uma Business Source License após a distribuição e mantém proprietárias a Quality Enforcement Layer e a orquestração agêntica; o registro de mudanças diz que a licença ainda está em decisão. Para código aberto, veja Cline ou Aider.',
           },
           {
             q: 'Qual editor a Bodega One Code usa?',
-            a: 'A Bodega One Code é construída sobre o Monaco, o mesmo componente de editor de código aberto usado pelo Visual Studio Code, e adiciona autocompletar por tabulação, integração com Git e 26 ferramentas integradas para operações de arquivo, comandos de shell e busca na web disponíveis para o agente.',
+            a: 'O Bodega One Code é baseado no Monaco, componente de código aberto do Visual Studio Code, e adiciona preenchimento com Tab, integração com Git e mais de 34 ferramentas integradas para o agente.',
           },
           {
             q: 'O que é o ciclo de verificação em 5 etapas?',
@@ -1762,15 +1863,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O que é o modo air-gap na Bodega One Code?',
-            a: 'O modo air-gap é uma configuração que a Bodega One Code descreve como aplicação de 9 camadas de controle de rede para bloquear todas as conexões de saída, voltado para desenvolvedores que precisam que a IDE rode totalmente offline. A PromptQuorum não testou de forma independente o quão completamente as 9 camadas bloqueiam o tráfego de saída — verifique isso você mesmo para qualquer ambiente com um requisito genuíno de não saída de dados.',
+            a: 'O modo air-gap é uma configuração que, segundo o fabricante, verifica 27 caminhos de rede (beta.55) para bloquear conexões de saída. Não cria regras de firewall e o PromptQuorum não o testou; verifique se nenhum dado puder sair da máquina.',
           },
           {
             q: 'Como a Bodega One Code se compara ao Continue.dev, Cline ou Aider?',
-            a: 'Continue.dev e Cline são extensões de código aberto que adicionam chat com IA, autocompletar ou um agente autônomo a uma instalação existente do VS Code (ou JetBrains). Aider é uma ferramenta de código aberto de programação em dupla com IA, baseada em terminal, sem editor integrado. A Bodega One Code é um aplicativo independente e separado que reúne o próprio editor com chat e um agente, e cuja Quality Enforcement Layer central e orquestração agêntica são proprietárias em vez de código aberto.',
+            a: 'O Cline é uma extensão de agente de código aberto para VS Code, também disponível em linha de comando. O Continue.dev é uma extensão de código aberto cujo repositório não é mais mantido ativamente. O Aider é uma ferramenta de terminal de código aberto. O Bodega One Code é um aplicativo independente de código fechado com editor, chat e agente.',
           },
           {
             q: 'Posso usar a Bodega One Code totalmente offline?',
-            a: 'Sim, se você a configurar para usar um provedor local (Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX ou Jan) e ativar o modo air-gap, que a Bodega One Code descreve como bloqueio de conexões de rede de saída por meio de 9 camadas de controle. Usar um provedor em nuvem (OpenAI, Anthropic, Groq, Together AI, OpenRouter) exige conexão com a internet independentemente dessa configuração.',
+            a: 'Sim, com um modelo local (por exemplo via Ollama, LM Studio, llama.cpp, vLLM ou Jan) e o modo air-gap, que segundo o fabricante bloqueia as conexões de saída do app com 27 camadas (beta.55). Modelos em nuvem precisam de internet e são recusados com o modo ativo.',
+          },
+          {
+            q: 'O Bodega One Code é compatível com MCP?',
+            a: 'Sim. A documentação informa que as ferramentas de servidores MCP (Model Context Protocol) conectados se somam às integradas; o modo air-gap recusa servidores MCP remotos ou dependentes de rede.',
+          },
+          {
+            q: 'Em quais sistemas o Bodega One Code funciona?',
+            a: 'A [página de download](https://bodegaone.ai/download) indica Windows 10 ou mais recente (64 bits), macOS 12 ou mais recente (Apple Silicon e Intel) e Linux (AppImage ou .deb). Cita 8 GB de RAM como mínimo, 16–32 GB para agentes confortáveis com modelos locais médios e 10 GB de disco livre.',
+          },
+          {
+            q: 'O Bodega One Code envia telemetria ou exige conta?',
+            a: 'Segundo a documentação, não há análise de uso nem relatórios de falha. As versões beta pedem um e-mail na tela de ativação e o incluem na lista do beta; o modo air-gap desativa isso. Com um modelo em nuvem, seus prompts e o contexto do código vão para esse provedor.',
           },
         ],
       },
@@ -1778,7 +1891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'A ideia central da Bodega One Code — um único aplicativo local que reúne editor, chat com IA e um agente autônomo, deixando a escolha do provedor de modelo inteiramente nas mãos do desenvolvedor — preenche uma lacuna real entre IDEs de IA vinculadas a um único fornecedor e extensões minimalistas em que é preciso montar a própria configuração de provedor. A lista de provedores BYOLLM é ampla, cobrindo os principais runtimes locais (Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX, Jan) e as principais APIs em nuvem (OpenAI, Anthropic, Groq, Together AI, OpenRouter) em um só lugar, e o modelo de preços — uso pessoal gratuito mais uma taxa única de US$ 39 para uma segunda máquina, sem assinatura — é direto. Os dois recursos que mais diferenciam o produto, o ciclo de verificação em 5 etapas e o modo air-gap de 9 camadas, são afirmações do fabricante, não itens avaliados de forma independente aqui — trate-os como afirmações a verificar contra os próprios requisitos de projeto e de rede, não como garantias. Desenvolvedores que querem uma IDE unificada e estão confortáveis com uma Quality Enforcement Layer proprietária devem experimentá-la durante o beta aberto gratuito atual; quem precisa de uma stack totalmente de código aberto, ou quer continuar trabalhando dentro do VS Code, é melhor atendido por Continue.dev, Cline ou Aider.',
+          'A ideia central do Bodega One Code — um aplicativo local com editor, chat de IA e agente autônomo, deixando o provedor de modelos à sua escolha — serve a quem não quer montar isso com extensões. A lista de provedores cobre os principais motores locais e APIs em nuvem, servidores MCP ampliam as ferramentas e o app é gratuito no beta aberto, inclusive para uso comercial. O ciclo de verificação e o modo air-gap de 27 camadas são descrições do fabricante que o PromptQuorum não testou, o código é privado e as condições após o lançamento não foram informadas. Quem aceita isso pode testar; quem precisa de código aberto ou quer ficar no VS Code fica melhor com Cline ou Aider.',
       },
       sources: {
         id: 'sources',
@@ -1787,6 +1900,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Site oficial da Bodega One Code](https://bodegaone.ai) — visão geral do produto, lista de provedores BYOLLM, termos de preço e licença.',
           '[Bodega One Code (www)](https://www.bodegaone.ai) — site espelho do produto.',
           '[Releases da Bodega One Code no GitHub](https://github.com/BodegaoneAI/bodegaone-releases) — notas de release e histórico de builds.',
+          '[Preços](https://bodegaone.ai/pricing) e [download](https://bodegaone.ai/download) do Bodega One Code — condições do beta, plataformas e requisitos.',
+          '[Documentação](https://bodegaone.ai/docs), [página air-gap](https://bodegaone.ai/air-gap) e [registro de mudanças](https://bodegaone.ai/changelog) — ferramentas, verificação, modo air-gap e histórico.',
         ],
       },
       relatedReading: {
@@ -1808,7 +1923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/bodega-one-code-review-2026-hero-ja.webp',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-03',
     educationalLevel: 'Intermediate',
     audience: 'LLMプロバイダーを自分で選べるローカルファーストのAIコーディングIDEを検討している開発者',
@@ -1830,7 +1945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'bodega one code vs cursor',
     ],
     leadAnswerBlock:
-      '**Bodega One Codeは、コードエディタ、AIチャット、自律型コーディングエージェントを1つのローカルアプリでまとめて使いたく、かつどのLLMを使うかを1社に固定されず自分で選びたい場合に検討する価値があります。** このIDEはBring Your Own LLM（BYOLLM）を10種類を超えるプロバイダープリセットでサポートしています——ローカル推論向けにOllama、LM Studio、llama.cpp、vLLM、LocalAI、KoboldCpp、GPT4All、MLX、Jan、クラウドモデル向けにOpenAI、Anthropic、Groq、Together AI、OpenRouter——そしてBodega One Codeによれば、アプリを再起動せずにプロバイダーを切り替えられるとされています。現在はオープンベータ中で、商用利用を含め無料で利用できます。ベータ終了後は個人利用は1台まで無料のまま、39ドルの買い切りライセンスで2台目が追加されます（サブスクリプションなし）。',
+      '**Bodega One Code は、コードエディタ、AIチャット、自律型コーディングエージェントをまとめたローカルアプリを1つ使いたく、動かす LLM を自分で選びたい人に検討の価値があります。** Ollama、LM Studio、llama.cpp、vLLM などのローカル実行環境と、OpenAI や Anthropic などのクラウドAPIに対応する BYOLLM 型で、開発元によると再起動なしで切り替えられます。現在はオープンベータで、[開発元の料金ページ](https://bodegaone.ai/pricing)は個人・商用ともに無料、ライセンスキーやプラン区分、台数制限なしと説明しています。正式公開後も無料かどうかは記載されていません。',
     quickAnswerTop: {
       en: {
         question: 'Should I use Bodega One Code for local-first AI coding?',
@@ -1839,12 +1954,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM: 10+ provider presets, including Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX, and Jan.',
           'Bodega One Code states providers can be switched without restarting the IDE.',
-          'Monaco-based editor, tab autocomplete, Git integration, and 26 built-in tools for file operations, shell commands, and web search.',
-          'Vendor-described 5-step verification loop (syntax, type checks, tests) runs after every agent change, and a 9-layer air-gap mode is offered for offline use — neither has been independently benchmarked by PromptQuorum.',
-          'Free for personal use on one machine; a one-time $39 license covers a second machine (no subscription). Currently in open beta, free for everyone including commercial use during the beta.',
-          'Licensing is proprietary: a Business Source License applies to some components after distribution, and the Quality Enforcement Layer plus agentic orchestration stay proprietary.',
+          'Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.',
+          'Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.',
+          'Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.',
+          'Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
       ja: {
         question: 'ローカルファーストのAIコーディングにBodega One Codeを使うべきですか？',
@@ -1853,17 +1968,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM：Ollama、LM Studio、OpenAI、Anthropic、Groq、Together AI、OpenRouter、vLLM、llama.cpp、LocalAI、KoboldCpp、GPT4All、MLX、Janを含む10以上のプロバイダープリセット。',
           'Bodega One Codeによれば、IDEを再起動せずにプロバイダーを切り替えられるとされています。',
-          'Monacoベースのエディタ、タブ補完、Git連携、ファイル操作・シェルコマンド・Web検索のための26個の組み込みツール。',
-          'ベンダーが説明する5段階の検証ループ（構文・型チェック・テスト）がエージェントの変更ごとに実行され、オフライン利用向けに9層のエアギャップモードが提供されるとされていますが、いずれもPromptQuorumが独自に検証したものではありません。',
-          '1台までの個人利用は無料。39ドルの買い切りライセンスで2台目をカバー（サブスクリプションなし）。現在はオープンベータ中で、商用利用を含め全員が無料で利用可能。',
-          'ライセンスは全体として独自仕様——配布後は一部コンポーネントにBusiness Source Licenseが適用され、Quality Enforcement Layerとエージェントオーケストレーションは独自仕様のまま。',
+          'Monaco ベースのエディタ、Tab 補完、Git 連携、MCP サーバー対応、開発元ドキュメントによる34以上の内蔵エージェントツール。',
+          '開発元が説明する検証ループ（コンパイル確認、テスト、修正）と、27層のエアギャップモード（beta.55時点）。PromptQuorum はいずれも未テストです。',
+          'オープンベータ中は個人・商用とも無料で、ライセンスキーもサブスクもありません。クラウドAPIの料金は各提供元に支払います。',
+          'クローズドソースです。非公開リポジトリで開発され、変更履歴によるとソースのライセンス方針は検討中です。',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
       { label: 'Bodega One Codeとは？', anchor: 'what-is-bodega-one-code' },
+      { label: '最新版と動作要件', anchor: 'latest-version' },
       { label: 'どのLLMプロバイダーに対応？', anchor: 'byollm-providers' },
       { label: 'エディタには何が含まれる？', anchor: 'editor-and-tooling' },
       { label: '検証ループとは？', anchor: 'quality-enforcement-loop' },
@@ -1897,11 +2013,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'コードエディタ、AIチャット、自律型コーディングエージェントを1つのローカルアプリに統合。「Bring Your Own LLM」（BYOLLM）を中心に設計。',
           '10以上のプロバイダープリセット：Ollama、LM Studio、OpenAI、Anthropic、Groq、Together AI、OpenRouter、vLLM、llama.cpp、LocalAI、KoboldCpp、GPT4All、MLX、Jan。',
           'ベンダーによれば、アプリを再起動せずにプロバイダーを切り替え可能。',
-          'Monacoベースのエディタ（VS Codeと同じオープンソースエディタコンポーネント）、タブ補完、Git連携、ファイル操作・シェルコマンド・Web検索をカバーする26個の組み込みツール。',
+          'Monaco ベースのエディタ（VS Code のオープンソース部品）、Tab 補完、Git 連携、MCP サーバー対応、34以上の内蔵エージェントツール。',
           'ベンダーが説明する5段階の検証ループがエージェントの変更ごとに実行される：構文チェック、型チェック、テストを経てから変更が完了とマークされる。',
-          'Bodega One Codeによれば、エアギャップモードは9層の独立したネットワーク強制レイヤーで送信接続をブロックし、完全オフライン運用が必要なユースケース向けとされる。',
-          '1台までの個人利用は無料。39ドルの買い切りPro/商用ライセンスで2台目をカバー（サブスクリプションなし）。現在はオープンベータ中で、商用利用を含め全員が無料。',
-          '全体として独自ライセンス——配布後は一部コンポーネントにBusiness Source Licenseが適用され、Quality Enforcement Layerとエージェントオーケストレーションは独自仕様のまま。',
+          '開発元によると、エアギャップモードは27層（beta.55時点）でアプリの外向き通信を遮断します。',
+          'オープンベータ中は個人・商用とも無料。ライセンスキー、プラン区分、台数制限、サブスクはありません。',
+          'クローズドソースです。リリース用リポジトリの README は配布後の Business Source License に触れていますが、変更履歴ではライセンス方針は検討中です。',
         ],
         callouts: [
           {
@@ -1919,12 +2035,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '製品はbodegaone.ai（www.bodegaone.aiでもアクセス可能）を通じて配布されており、リリースビルドはGitHub（github.com/BodegaoneAI/bodegaone-releases）で追跡されています。',
         ],
       },
+      requirements: {
+        id: 'latest-version',
+        title: '最新版はどれで、何が必要ですか？',
+        content: [
+          '**最新版は2026年12月11日公開の v1.0.0-beta.55 です**（[GitHub リリース](https://github.com/BodegaoneAI/bodegaone-releases/releases)）。更新は頻繁で、まだベータ版です。',
+          'Windows 10 以降（64ビット）、macOS 12 以降、Linux で動きます。開発元は最低 RAM を8 GB、中規模ローカルモデルで快適に使うには16〜32 GB、空き容量10 GBとしています。GPU は必須ではありませんが、CPU では小さなモデルが中心になります。',
+        ],
+      },
       byollmProviders: {
         id: 'byollm-providers',
         itemHeadings: true,
         title: 'Bodega One Codeはどのプロバイダーをサポートしていますか？',
         content: [
-          '**Bodega One Codeには、ローカル推論ランタイムとクラウドAPIの両方をカバーする10以上の組み込みプロバイダープリセットが付属しています。** プリセットを選ぶと、エディタ、チャット、エージェントがそのプロバイダーに向けられます。Bodega One Codeによれば、アクティブなプロバイダーはアプリを再起動せずに変更できるとされています。',
+          '**Bodega One Code にはローカル実行環境とクラウドAPIのプリセットが内蔵され、変更履歴では beta.38 の時点で36件でした。** プリセットを選ぶとエディタ、チャット、エージェントがその提供元を使い、開発元によると再起動は不要です。OpenAI 互換の独自エンドポイントも追加できます。',
         ],
         columns: ['プロバイダー', 'カテゴリ', '概要'],
         rows: [
@@ -1943,7 +2067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'プロバイダー': 'Together AI', 'カテゴリ': 'クラウドAPI', '概要': '共有クラウドインフラ上でオープンモデルのカタログを提供するホスト型推論API。' },
           { 'プロバイダー': 'OpenRouter', 'カテゴリ': 'クラウドAPI', '概要': '1つのエンドポイントとキーを通じて多数の基盤モデルプロバイダーにリクエストを中継するホスト型APIルーター。' },
         ],
-        note: 'プロバイダープリセットや既定値はBodega One Codeのリリースごとに変わる可能性があります。特定のプリセットがインストールしたバージョンで引き続き利用可能だと想定する前に、github.com/BodegaoneAI/bodegaone-releasesのリリースノートとbodegaone.aiの最新プロバイダーリストを確認してください。',
+        note: '表は一部です。後から追加されたプリセットには xAI、Cerebras、SambaNova、DeepInfra、Novita、Nebius、TabbyAPI、SGLang などがあります（[変更履歴](https://bodegaone.ai/changelog)）。内容はバージョンで変わる場合があります。',
       },
       editorTooling: {
         id: 'editor-and-tooling',
@@ -1954,25 +2078,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**タブ補完** — 入力中にトリガーされるインライン・モデル駆動のコード補完で、Copilot系ツールの補完機能と概念的に似ています。',
           '**Git連携** — バージョン管理操作は、別のターミナルやGitクライアントを必要とせず、IDE内で利用できます。',
-          '**26個の組み込みツール** — エージェントは、ファイル操作（読み込み、書き込み、プロジェクト横断検索）、シェルコマンド実行、Web検索をカバーする固定ツールセットにアクセスでき、コーディングタスクの完了の一部として呼び出せます。',
+          '**34以上の内蔵ツール** — 開発元ドキュメントには、ファイル操作、シェルコマンド、Web検索、メモリなどのツールがあり、エージェントが作業中に呼び出せます。',
           '**同一アプリ内のチャットとエージェント** — 質問用のチャットインターフェースと複数ステップの変更を行う自律型エージェントは、いずれも同じアプリ内で動作し、同じ設定済みLLMプロバイダーを使用できます。',
+          '**MCP、CLI、並列エージェント** — MCP サーバーでツールを追加でき、コマンドライン版（Bodega One Code CLI）もあります。サブエージェントはプロジェクトの専用コピーで作業し、変更はレビュー待ちになります。',
         ],
       },
       qualityEnforcement: {
         id: 'quality-enforcement-loop',
         title: '5段階の検証ループとは？',
         content: [
-          '**Bodega One Codeは、エージェントが行った変更が完了とマークされる前に通過する5段階の検証ループを説明しており、構文チェック、型チェック、テストを含みます。** これはBodega One Code自身によるQuality Enforcement Layerの説明であり、PromptQuorumはその精度、誤検出率、タスク完了時間への影響を独自に測定していません。',
+          '**Bodega One Code は、エージェントが書いたコードをコンパイルやテストのコマンドで確認する検証ループ「Quality Enforcement Layer（QEL）」を説明しています。** [開発元ドキュメント](https://bodegaone.ai/docs/code/qel-verification)によると、依頼内容からチェックリストを作り、出力を採点し、対応言語ではコンパイルとテストを実行し、点数が低ければ修正指示を出します。精度、誤検知、作業時間への影響は PromptQuorum では測定していません。',
           'ベンダーの説明による実際的な意味合いは、エージェントが壊れた構文、型エラー、失敗するテストを自ら検知することを想定している、つまり後で開発者にすべての検証を委ねるわけではない、という点です。実際にそれが成り立つかどうかは、プロジェクトの言語、テストカバレッジ、設定に依存し、本レビューではいずれも直接検証していません。',
-          'Quality Enforcement Layerとそれを取り巻くエージェントオーケストレーションはBodega One Codeの独自コンポーネントであり、コードベースの他の部分が配布後にBusiness Source Licenseの対象になったとしても、オープンソース公開の一部ではありません。',
+          'Quality Enforcement Layer とエージェントの制御部分は非公開のプロプライエタリです。ツールチェーンがない場合は中立扱い、検証手段のない言語は未検証と表示されるため、合格は保証ではありません。',
         ],
       },
       airGap: {
         id: 'air-gap-mode',
         title: 'エアギャップモードはどう機能しますか？',
         content: [
-          '**Bodega One Codeは、ベンダーによれば9層の独立したネットワーク強制レイヤーですべての送信接続をブロックするエアギャップモードを提供しており、IDEを完全にオフラインで運用する必要がある開発者向けとされています。** これは、コード、プロンプト、プロジェクトデータがローカルマシンから決して外に出てはならないシナリオ、たとえばクラウドフォールバックを無効にした完全ローカルプロバイダー（Ollama、llama.cpp、LocalAI）の使用を想定したものです。',
-          'PromptQuorumは9層がどのように実装されているかを独自に検証しておらず、すべての送信経路をブロックする有効性もテストしていません。真にエアギャップが必要な要件（規制データ、機密環境、契約上のノーエグレス条項）を持つ開発者は、機能名だけに頼るのではなく、外部ファイアウォールやネットワークモニターなどで自らネットワーク挙動を検証すべきです。',
+          '**Bodega One Code のエアギャップモードは、開発元によると27の通信経路（beta.55時点）を個別に確認します。Webツール、更新確認、クラウドモデル、Git push、リモート MCP サーバーなどが対象です。** コードやプロンプトをPC内に留める作業向けで、モデルはローカル（Ollama、LM Studio、llama.cpp など）である必要があります。',
+          'PromptQuorum はこれらの層をテストしていません。開発元自身も、OS のファイアウォール規則は設定しないこと、シェルの通信コマンドはパターンで遮断するため自前でダウンロードするスクリプトは検出できないこと、証明出力は証拠であって立証ではないことを述べています（[エアギャップのページ](https://bodegaone.ai/air-gap)）。外部送信が許されない場合は、ファイアウォールや通信監視で確認してください。',
         ],
       },
       licensingPricing: {
@@ -1980,15 +2105,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Bodega One Codeの費用とライセンスは？',
         content: [
-          '**Bodega One Codeは現在オープンベータ中で、ベンダーによればベータ期間中は商用利用を含め全員が無料で利用できるとされています。** 以下の価格は、ベンダーがベータ終了後に適用すると述べているものです。',
+          '**Bodega One Code はオープンベータ中で、開発元によると個人・商用とも無料です。** ライセンスキー、アカウントのプラン、台数制限の記載はありません。クラウドモデルのAPI利用料は各提供元が請求します。 一部の紹介サイトには買い切り39ドルの Pro 価格が残っていますが、[変更履歴](https://bodegaone.ai/changelog)によるとこの記載は beta.39 で削除されました。',
         ],
         columns: ['プラン', '価格', 'マシン数', '備考'],
         rows: [
-          { 'プラン': '個人', '価格': '無料', 'マシン数': '1台', '備考': 'ベンダーが定める条件に基づく個人・非商用利用。' },
-          { 'プラン': 'Pro / 商用', '価格': '39ドル（買い切り）', 'マシン数': '2台', '備考': 'ベンダーが定める価格に基づく、サブスクリプションなしの一回払い。' },
-          { 'プラン': 'オープンベータ（現在）', '価格': '無料', 'マシン数': 'ベータ期間中は制限なし', '備考': 'オープンベータが有効な間は、商用利用を含め全員無料。' },
+          { 'プラン': 'オープンベータ（現在）', '価格': '無料', 'マシン数': '制限の記載なし', '備考': '個人・商用利用可、ライセンスキー不要' },
+          { 'プラン': '正式公開後', '価格': '記載なし', 'マシン数': '記載なし', '備考': '開発元は正式公開を年内の後日と告知' },
         ],
-        note: 'ライセンスは全体として独自仕様です。配布後は一部コンポーネントにBusiness Source Licenseが適用され、Quality Enforcement Layerとエージェントオーケストレーション層はライセンス階層に関わらず独自仕様のままです。ベータの条件や価格は変わり得るため、購入前にbodegaone.aiで現在の価格・ベータ状況・ライセンス条件を直接確認してください。',
+        note: 'アプリはクローズドソースです。変更履歴が挙げる制限は再配布・再販・別ブランド化の禁止で、ソースのライセンス方針は検討中です。ベータの条件は変わる可能性があるため、[bodegaone.ai](https://bodegaone.ai/pricing)で確認してください。',
       },
       tradeOffs: {
         id: 'tradeoffs',
@@ -2008,18 +2132,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '利点': 'エアギャップオプション付きのローカルファースト',
-            '実際の意味': '完全にローカルモデルに対して動作し、送信ネットワークトラフィックがない構成にできる。',
+            '実際の意味': 'ローカルモデルのみに設定でき、エアギャップモードがアプリ自身の外向き経路を遮断します。',
             '制約・注意点': 'エアギャップの有効性と検証ループの精度はベンダーの主張であり、本レビューでは独自に検証していない。',
           },
           {
             '利点': 'サブスクリプションなしの価格設定',
-            '実際の意味': 'Pro/商用プランでは39ドルの一回払いで2台目をカバー。1台での個人利用は無料。',
-            '制約・注意点': '現在はオープンベータで全員無料アクセス——一般提供までにベータ後の価格や条件が変わる可能性がある。',
+            '実際の意味': 'オープンベータは個人・商用とも無料で、サブスクはありません。',
+            '制約・注意点': '正式公開後も無料かどうか、開発元は明らかにしていません。',
           },
           {
-            '利点': '26個の組み込みエージェントツール',
-            '実際の意味': 'ファイル操作、シェルコマンド、Web検索が、別途MCPサーバーを設定せずにエージェントで最初から利用できる。',
-            '制約・注意点': '固定ツールセットは、サードパーティが新しいツールを追加できるオープンなプラグイン/MCPエコシステムほど拡張性が高くない。',
+            '利点': '34以上の内蔵ツールと MCP',
+            '実際の意味': 'ファイル、シェル、Web のツールがすぐ使え、MCP サーバーで追加できます。',
+            '制約・注意点': 'ツールが多いほど権限の確認が必要です。Act モードでは承認なしで実行されます。',
           },
           {
             '利点': '馴染みのある編集環境',
@@ -2045,10 +2169,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'ツール': 'Continue.dev',
             'リンク': '[docs.continue.dev](https://docs.continue.dev)',
-            '形態': 'VS CodeおよびJetBrains IDE向けのオープンソース拡張機能',
+            '形態': 'VS Code / JetBrains 向けオープンソース拡張。リポジトリは保守終了',
             'モデル選択': 'ローカル（Ollama、LM Studio）またはクラウドプロバイダーに設定可能',
             'ローカルファースト設計': '設定したプロバイダーに完全に依存。専用のエアギャップ機能はない',
-            '主な違い': '既に使っているエディタにAIチャットと自動補完を追加する形で、エディタ自体を置き換えない。',
+            '主な違い': '使い慣れたエディタに AI を追加します。[リポジトリ](https://github.com/continuedev/continue)は 2.0.0 が最終版と記載。',
           },
           {
             'ツール': 'Cline',
@@ -2075,7 +2199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**エディタ＋別のAI層ではなく、1つのアプリを求める開発者。** AI機能のためにVS Code拡張機能のスタックを維持することが負担になっているなら、エディタ・チャット・エージェントを一体化したIDEの方が導入・維持が簡単な場合がある。',
           '**同じプロジェクトでローカルとクラウドのモデルを切り替えたい開発者。** 10以上のプリセットに対応するBYOLLMサポートにより、クラウドモデルでプロトタイピングし、ツールを変えずにローカルモデルへ（あるいはその逆に）移行できる。',
           '**コストやプライバシーの理由でローカルファーストなツールを検討しているチーム。** Ollamaやllama.cppのようなローカルプロバイダーだけで完結させれば、コードやプロンプトがサードパーティのサーバーに渡らず、より厳格なノーエグレス要件にはオプションのエアギャップモードで対応できる。',
-          '**サブスクリプションより一回払いを好むユーザー。** 継続課金ではなく、39ドルの買い切りPro/商用ライセンスは、AIツールの継続的なサブスクリプションを避けたい開発者に合う。',
+          '**サブスクを避けたい人。** オープンベータ中は無料でサブスクもありません。クラウドAPIの利用料は提供元が請求します。',
           '**ベータ版ソフトウェアの評価に抵抗がないアーリーアダプター。** 現在のオープンベータ期間中は、長期利用にコミットする前に商用利用を含め無料でIDEを試せる。',
         ],
       },
@@ -2083,11 +2207,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Bodega One Codeが向いていない人',
         items: [
-          '**VS Code自体の中に留まりたい開発者。** Bodega One CodeはVS Code拡張機能ではなく独立アプリです——既存のVS CodeセットアップにAI機能を追加したいなら、Continue.devやClineの方が適しています。',
+          '**VS Code のまま使いたい開発者。** Bodega One Code は VS Code 拡張ではなく独立したアプリです。既存の VS Code に AI を足すなら Cline が向いています。',
           '**エンドツーエンドで完全にオープンソースのツールを必要とするチーム。** Quality Enforcement Layerとエージェントオーケストレーションは独自仕様であり、配布後は一部コンポーネントにBusiness Source Licenseが適用されます——すべての層をオープンソースにする必要があるチーム（Aider、Continue.dev、Clineのように）は、まずライセンス条件を確認すべきです。',
-          '**検証ループやエアギャップの主張を信頼する前に独自に監査する必要がある人。** 本レビューは、Bodega One Codeが自社の5段階検証ループと9層のエアギャップモードについて公開している内容を報告するもので、いずれもPromptQuorumによるベンチマークやセキュリティテストは行われていません。規制対象や高セキュリティ環境では独自の検証を行うべきです。',
-          '**ターミナルのみのワークフローが必要なユーザー。** Bodega One Codeはエディタを中心に構築されたGUIアプリです——コマンドライン中心のペアプログラミングツールを好む開発者はAiderを検討すべきです。',
-          '**現在の無料ベータ価格を長期的な保証として計画する人。** ベータ後の価格やライセンス条件はベンダーが述べる意図であり、契約上の保証ではありません——それを前提に予算を組む前にbodegaone.aiで現在の条件を確認してください。',
+          '**検証ループやエアギャップの説明を第三者監査してから使いたい人。** 本レビューは開発元の公表内容を紹介するもので、PromptQuorum はループの測定もエアギャップの安全性テストもしていません。規制環境では自身で検証してください。',
+          '**実績のあるオープンソースのターミナルツールが欲しい開発者。** Bodega One Code にもコマンドライン版はありますがソースは非公開です。Aider はオープンソースのターミナルツールです。',
+          '**長期の価格保証が必要な人。** オープンベータ中は無料ですが、正式公開後の条件は示されていません。',
         ],
       },
       faq: {
@@ -2108,15 +2232,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Bodega One Codeは無料ですか？',
-            a: 'Bodega One Codeは現在オープンベータ中で、ベンダーによれば商用利用を含め全員無料で利用できます。ベータ終了後の条件としてベンダーが述べているのは、1台での個人利用は無料のまま、2台をカバーするPro/商用ライセンスは39ドルの一回払い（サブスクリプションなし）です。',
+            a: 'はい、オープンベータ中は無料です。開発元は個人・商用とも無料で、ライセンスキー、プラン区分、台数制限はないとしています。年内の後日とされる正式公開後も同じかは述べていません。クラウドモデルの料金は提供元に支払います。',
           },
           {
             q: 'Bodega One Codeはオープンソースですか？',
-            a: '完全にはそうではありません。配布後は一部コンポーネントにBusiness Source Licenseが適用されますが、Quality Enforcement Layerとエージェントオーケストレーション層は独自仕様であり、今後もそうであり続けます。完全にオープンソースなローカルコーディングツールが必要な開発者は、Continue.dev、Cline、Aiderのような代替を検討すべきです。',
+            a: 'いいえ。非公開リポジトリで開発されています。リリース用リポジトリの README は配布後の Business Source License に触れ、Quality Enforcement Layer とエージェント制御はプロプライエタリとしていますが、変更履歴ではソースのライセンス方針は検討中です。オープンソースなら Cline や Aider があります。',
           },
           {
             q: 'Bodega One Codeはどのエディタを使っていますか？',
-            a: 'Bodega One Codeは、Visual Studio Codeが使用しているのと同じオープンソースのエディタコンポーネントであるMonacoをベースにしており、タブ補完、Git連携、そしてエージェントが利用できるファイル操作・シェルコマンド・Web検索用の26個の組み込みツールを備えています。',
+            a: 'Bodega One Code は Visual Studio Code と同じオープンソース部品 Monaco を基盤にし、Tab 補完、Git 連携、エージェント向けの34以上の内蔵ツールを備えます。',
           },
           {
             q: '5段階の検証ループとは何ですか？',
@@ -2124,15 +2248,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Bodega One Codeのエアギャップモードとは何ですか？',
-            a: 'エアギャップモードは、Bodega One Codeが9層のネットワーク制御ですべての送信接続をブロックすると説明している設定で、IDEを完全にオフラインで運用する必要がある開発者向けです。PromptQuorumは9層が送信トラフィックをどれだけ完全にブロックするかを独自に検証していません——真にノーエグレス要件がある環境では、自分自身で検証してください。',
+            a: 'エアギャップモードは、開発元によると27の通信経路（beta.55時点）を確認して外向き接続を遮断する設定です。OS のファイアウォール規則は作らず、PromptQuorum は未テストです。データを一切外に出せない場合はご自身で確認してください。',
           },
           {
             q: 'Bodega One CodeはContinue.dev、Cline、Aiderとどう比較されますか？',
-            a: 'Continue.devとClineは、既存のVS Code（またはJetBrains）インストールにAIチャット、自動補完、あるいは自律型エージェントを追加するオープンソース拡張機能です。Aiderは組み込みエディタを持たない、ターミナルベースのオープンソースAIペアプログラミングツールです。Bodega One Codeは、エディタ自体をチャットとエージェントとともにまとめた独立したアプリであり、中核となるQuality Enforcement Layerとエージェントオーケストレーションはオープンソースではなく独自仕様です。',
+            a: 'Cline は VS Code 向けのオープンソースのエージェント拡張で、コマンドライン版もあります。Continue.dev はオープンソース拡張ですが、リポジトリは現在積極的に保守されていません。Aider はオープンソースのターミナルツールです。Bodega One Code はエディタ、チャット、エージェントをまとめた独立型のクローズドソースアプリです。',
           },
           {
             q: 'Bodega One Codeを完全にオフラインで使えますか？',
-            a: 'はい。ローカルプロバイダー（Ollama、LM Studio、llama.cpp、vLLM、LocalAI、KoboldCpp、GPT4All、MLX、Jan）に設定し、Bodega One Codeが9層の強制レイヤーで送信ネットワーク接続をブロックすると説明しているエアギャップモードを有効にすれば可能です。クラウドプロバイダー（OpenAI、Anthropic、Groq、Together AI、OpenRouter）を使う場合は、この設定に関わらずインターネット接続が必要です。',
+            a: 'はい。ローカルモデル（Ollama、LM Studio、llama.cpp、vLLM、Jan など）を使いエアギャップモードを有効にします。開発元によると27層（beta.55時点）でアプリの外向き通信を遮断します。クラウドモデルはインターネットが必要で、このモードでは拒否されます。',
+          },
+          {
+            q: 'Bodega One Code は MCP に対応していますか？',
+            a: 'はい。開発元ドキュメントによると、接続した MCP（Model Context Protocol）サーバーのツールが内蔵ツールと並んで登録されます。エアギャップモードでは、リモートや通信が必要な MCP サーバーは拒否されます。',
+          },
+          {
+            q: 'Bodega One Code はどの環境で動きますか？',
+            a: '[ダウンロードページ](https://bodegaone.ai/download)には Windows 10 以降（64ビット）、macOS 12 以降（Apple Silicon と Intel）、Linux（AppImage または .deb）とあります。RAM は最低8 GB、中規模ローカルモデルでエージェントを快適に使うには16〜32 GB、空き容量は10 GBが目安です。',
+          },
+          {
+            q: 'Bodega One Code はテレメトリを送りますか。アカウントは必要ですか？',
+            a: '開発元ドキュメントによると、利用状況の分析もクラッシュ報告もありません。ベータ版は起動時の認証画面でメールアドレスを求め、ベータ用メーリングリストに追加します。エアギャップモードではこれが無効になります。クラウドモデルを使う場合、プロンプトとコードの文脈はその提供元に送られます。',
           },
         ],
       },
@@ -2140,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content:
-          'Bodega One Codeの中核アイデア——エディタ、AIチャット、自律型エージェントをまとめた1つのローカルアプリで、モデルプロバイダーの選択を完全に開発者に委ねる——は、単一ベンダーに固定されたAI IDEと、自分でプロバイダー設定を組み立てる必要がある簡素な拡張機能との間にある実際のギャップを埋めています。BYOLLMのプロバイダーリストは幅広く、主要なローカルランタイム（Ollama、LM Studio、llama.cpp、vLLM、LocalAI、KoboldCpp、GPT4All、MLX、Jan）と主要なクラウドAPI（OpenAI、Anthropic、Groq、Together AI、OpenRouter）を1か所でカバーしており、価格モデル——無料の個人利用に加え、2台目に39ドルの一回払い、サブスクリプションなし——も分かりやすいものです。この製品を最も差別化する2つの機能、5段階の検証ループと9層のエアギャップモードは、ここで独自にベンチマークされたものではなくベンダーによる説明であるため、保証としてではなく、自分自身のプロジェクトやネットワーク要件に照らして検証すべき主張として扱ってください。一体化したIDEを求め、独自仕様のQuality Enforcement Layerを受け入れられる開発者は、現在の無料オープンベータで試してみる価値があります。完全にオープンソースなスタックが必要な人、あるいはVS Code自体の中で作業を続けたい人には、Continue.dev、Cline、Aiderの方が適しています。',
+          'エディタ、AIチャット、自律型エージェントを1つのローカルアプリにまとめ、モデル提供元を開発者が選べるという Bodega One Code の考え方は、拡張機能を組み合わせたくない人に合います。主要なローカル実行環境とクラウドAPIに対応し、MCP サーバーでツールを増やせ、オープンベータ中は商用も含め無料です。一方、検証ループと27層のエアギャップは開発元の説明で PromptQuorum は未テストであり、ソースは非公開、正式公開後の条件も未定です。それを受け入れられる人はベータを試せます。オープンソースを求める人や VS Code を使い続けたい人には Cline や Aider が適しています。',
       },
       sources: {
         id: 'sources',
@@ -2149,6 +2285,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bodega One Code公式サイト](https://bodegaone.ai) — 製品概要、BYOLLMプロバイダーリスト、価格・ライセンス条件。',
           '[Bodega One Code（www）](https://www.bodegaone.ai) — ミラー製品サイト。',
           '[GitHub上のBodega One Codeリリース](https://github.com/BodegaoneAI/bodegaone-releases) — リリースノートとビルド履歴。',
+          'Bodega One Code の[料金](https://bodegaone.ai/pricing)と[ダウンロード](https://bodegaone.ai/download)のページ — ベータ条件、対応環境、動作要件。',
+          '[ドキュメント](https://bodegaone.ai/docs)、[エアギャップ](https://bodegaone.ai/air-gap)、[変更履歴](https://bodegaone.ai/changelog) — ツール、検証、エアギャップ、リリース履歴。',
         ],
       },
       relatedReading: {
@@ -2170,7 +2308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/bodega-one-code-review-2026-hero-zh.webp',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-03',
     educationalLevel: 'Intermediate',
     audience: '正在评估本地优先AI编程IDE、希望自行选择LLM提供商而非被单一厂商锁定的开发者',
@@ -2192,7 +2330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'bodega one code vs cursor',
     ],
     leadAnswerBlock:
-      '**如果你想要一个整合了代码编辑器、AI聊天和自主编程代理的本地应用，并且希望自行选择由哪个LLM驱动它而非被单一厂商锁定，那么Bodega One Code值得评估。** 该IDE通过十余种提供商预设支持"自带LLM"（BYOLLM）——用于本地推理的Ollama、LM Studio、llama.cpp、vLLM、LocalAI、KoboldCpp、GPT4All、MLX和Jan，以及用于云端模型的OpenAI、Anthropic、Groq、Together AI和OpenRouter——据Bodega One Code介绍，切换提供商无需重启应用。该产品目前处于公开测试阶段，可免费使用，包括商业用途；测试期结束后，个人在一台设备上使用仍将免费，一次性支付39美元即可解锁第二台设备，无需订阅。',
+      '**如果你想用一个本地应用同时获得代码编辑器、AI 聊天和自主编码智能体，并自己决定使用哪个 LLM，Bodega One Code 值得试用。** 它支持 BYOLLM，可连接 Ollama、LM Studio、llama.cpp、vLLM 等本地运行时以及 OpenAI、Anthropic 等云端 API，厂商称切换提供商无需重启。它目前处于公开测试阶段，[厂商价格页](https://bodegaone.ai/pricing)称个人和商业使用均免费，无需许可证密钥、没有分级和设备数量限制。该页面未说明正式发布后是否继续免费。',
     quickAnswerTop: {
       en: {
         question: 'Should I use Bodega One Code for local-first AI coding?',
@@ -2201,12 +2339,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM: 10+ provider presets, including Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX, and Jan.',
           'Bodega One Code states providers can be switched without restarting the IDE.',
-          'Monaco-based editor, tab autocomplete, Git integration, and 26 built-in tools for file operations, shell commands, and web search.',
-          'Vendor-described 5-step verification loop (syntax, type checks, tests) runs after every agent change, and a 9-layer air-gap mode is offered for offline use — neither has been independently benchmarked by PromptQuorum.',
-          'Free for personal use on one machine; a one-time $39 license covers a second machine (no subscription). Currently in open beta, free for everyone including commercial use during the beta.',
-          'Licensing is proprietary: a Business Source License applies to some components after distribution, and the Quality Enforcement Layer plus agentic orchestration stay proprietary.',
+          'Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.',
+          'Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.',
+          'Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.',
+          'Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
       zh: {
         question: '本地优先的AI编程应该使用Bodega One Code吗？',
@@ -2215,17 +2353,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM：10多种提供商预设，包括Ollama、LM Studio、OpenAI、Anthropic、Groq、Together AI、OpenRouter、vLLM、llama.cpp、LocalAI、KoboldCpp、GPT4All、MLX和Jan。',
           'Bodega One Code表示，提供商可以在不重启IDE的情况下切换。',
-          '基于Monaco的编辑器、Tab键自动补全、Git集成，以及26个用于文件操作、shell命令和网络搜索的内置工具。',
-          '厂商描述的5步验证循环（语法、类型检查、测试）在代理每次修改后运行，并提供9层气隙模式用于离线使用——这两项均未经PromptQuorum独立评测。',
-          '在一台设备上个人使用免费；一次性支付39美元的许可涵盖第二台设备（无需订阅）。目前处于公开测试阶段，测试期间所有人（包括商业用途）均可免费使用。',
-          '许可整体为专有：分发后部分组件适用Business Source License，Quality Enforcement Layer及代理编排保持专有。',
+          '基于 Monaco 的编辑器、Tab 补全、Git 集成、MCP 服务器支持，厂商文档称内置 34 个以上智能体工具。',
+          '厂商描述的验证循环（编译检查、测试、修复）和 27 层气隙模式（beta.55）；PromptQuorum 均未测试。',
+          '公开测试期间个人和商业使用免费，无需许可证密钥和订阅。云端模型费用由各提供商收取。',
+          '闭源：应用在私有仓库中开发，厂商更新日志称源代码许可方式仍在决定中。',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
       { label: 'Bodega One Code是什么？', anchor: 'what-is-bodega-one-code' },
+      { label: '最新版本与系统要求', anchor: 'latest-version' },
       { label: '支持哪些LLM提供商？', anchor: 'byollm-providers' },
       { label: '编辑器包含哪些功能？', anchor: 'editor-and-tooling' },
       { label: '验证循环是什么？', anchor: 'quality-enforcement-loop' },
@@ -2259,11 +2398,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '将代码编辑器、AI聊天和自主编程代理整合到一个本地应用中；围绕"自带LLM"（BYOLLM）构建。',
           '10多种提供商预设：Ollama、LM Studio、OpenAI、Anthropic、Groq、Together AI、OpenRouter、vLLM、llama.cpp、LocalAI、KoboldCpp、GPT4All、MLX和Jan。',
           '据厂商介绍，提供商可在不重启应用的情况下切换。',
-          '基于Monaco的编辑器（与VS Code相同的开源编辑器组件）、Tab键自动补全、Git集成，以及涵盖文件操作、shell命令和网络搜索的26个内置工具。',
+          '基于 Monaco 的编辑器（VS Code 使用的开源组件）、Tab 补全、Git 集成、MCP 服务器支持和 34 个以上内置智能体工具。',
           '厂商描述的5步验证循环在代理每次修改后运行：语法检查、类型检查和测试，之后才将修改标记为完成。',
-          '据Bodega One Code介绍，气隙模式使用9层独立的网络强制执行层来阻止所有出站连接，适用于需要完全离线运行的场景。',
-          '在一台设备上个人使用免费；一次性支付39美元的Pro/商用许可涵盖第二台设备，无需订阅。目前处于公开测试阶段，所有人（包括商业用途）均可免费使用。',
-          '整体许可为专有——分发后部分组件适用Business Source License，Quality Enforcement Layer及代理编排保持专有。',
+          '据 Bodega One Code 称，气隙模式用 27 层（beta.55）阻断应用的对外网络路径。',
+          '公开测试期间个人和商业使用免费：无许可证密钥、无分级、无设备限制、无订阅。',
+          '闭源。发布仓库的 README 提到分发后适用 Business Source License；更新日志称源代码许可方式仍在决定中。',
         ],
         callouts: [
           {
@@ -2281,12 +2420,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '该产品通过bodegaone.ai分发（也可通过www.bodegaone.ai访问），发行版本在GitHub上追踪：github.com/BodegaoneAI/bodegaone-releases。',
         ],
       },
+      requirements: {
+        id: 'latest-version',
+        title: '当前版本是哪个，需要什么配置？',
+        content: [
+          '**最新版本是 2026年12月11日发布的 v1.0.0-beta.55**（[GitHub 发布页](https://github.com/BodegaoneAI/bodegaone-releases/releases)）。该应用更新频繁，目前仍是测试版。',
+          '支持 Windows 10 及以上（64 位）、macOS 12 及以上和 Linux。厂商给出的最低内存为 8 GB，用中等规模本地模型流畅运行智能体建议 16–32 GB，可用磁盘 10 GB。GPU 不是必需的，但仅用 CPU 时适合小模型。',
+        ],
+      },
       byollmProviders: {
         id: 'byollm-providers',
         itemHeadings: true,
         title: 'Bodega One Code支持哪些LLM提供商？',
         content: [
-          '**Bodega One Code内置了十余种提供商预设，涵盖本地推理运行时和云端API。** 选择某个预设会将编辑器、聊天和代理都指向该提供商；据Bodega One Code介绍，活动提供商可以在不重启应用的情况下更改。',
+          '**Bodega One Code 内置本地运行时和云端 API 的提供商预设，更新日志在 beta.38 时已统计为 36 个。** 选择预设后，编辑器、聊天和智能体都使用该提供商，厂商称切换无需重启。也可以添加自定义的 OpenAI 兼容端点。',
         ],
         columns: ['提供商', '类别', '简介'],
         rows: [
@@ -2305,7 +2452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '提供商': 'Together AI', '类别': '云端API', '简介': '在共享云基础设施上提供开放模型目录的托管推理API。' },
           { '提供商': 'OpenRouter', '类别': '云端API', '简介': '通过单一端点和密钥将请求转发给众多底层模型提供商的托管API路由器。' },
         ],
-        note: '提供商预设和默认设置可能会在Bodega One Code不同版本之间发生变化。在假设某个预设在你安装的版本中仍然可用之前，请查看github.com/BodegaoneAI/bodegaone-releases上的发行说明及bodegaone.ai上的当前提供商列表。',
+        note: '表格仅列出部分。后续新增的预设包括 xAI、Cerebras、SambaNova、DeepInfra、Novita、Nebius、TabbyAPI 和 SGLang（[更新日志](https://bodegaone.ai/changelog)）。预设可能随版本变化。',
       },
       editorTooling: {
         id: 'editor-and-tooling',
@@ -2316,25 +2463,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Tab键自动补全** — 在输入时触发的内联、模型驱动的代码补全，概念上类似于Copilot类工具的补全功能。',
           '**Git集成** — 版本控制操作可直接在IDE内完成，无需单独的终端或Git客户端。',
-          '**26个内置工具** — 代理可以访问一套固定的工具集，涵盖文件操作（读取、写入、跨项目搜索）、shell命令执行和网络搜索，可在完成编程任务时调用这些工具。',
+          '**34 个以上内置工具** — 厂商文档列出文件操作、shell 命令、网页搜索、记忆等工具，智能体可在任务中调用。',
           '**聊天与代理位于同一应用中** — 用于提问的聊天界面和用于执行多步骤修改的自主代理都在同一应用内运行，并可使用同一个已配置的LLM提供商。',
+          '**MCP、CLI 与并行智能体** — MCP 服务器可增加工具，另有命令行版本（Bodega One Code CLI），子智能体可在项目的独立副本中工作，改动等待你审查。',
         ],
       },
       qualityEnforcement: {
         id: 'quality-enforcement-loop',
         title: '5步验证循环是什么？',
         content: [
-          '**Bodega One Code描述了一个5步验证循环，代理所做的每一次修改在被标记为完成之前都会经过这个循环，涵盖语法检查、类型检查和测试。** 这是厂商对其Quality Enforcement Layer的自述；PromptQuorum并未独立测量其准确率、误报率或对任务完成时间的影响。',
+          '**Bodega One Code 描述了一套验证循环 Quality Enforcement Layer（QEL），用编译和测试命令检查智能体编写的代码。** 据[厂商文档](https://bodegaone.ai/docs/code/qel-verification)，它根据你的请求生成清单、给结果打分、对支持的语言执行编译和测试关卡，分数过低时发出修复指令。PromptQuorum 未测量其准确率、误报率或对任务耗时的影响。',
           '按照厂商的描述，其实际含义是代理应能自行发现损坏的语法、类型错误和失败的测试，而不是将全部验证工作留给事后的开发者。这在实践中是否成立，取决于项目所用的语言、测试覆盖率和配置——本评测并未对此进行直接测试。',
-          'Quality Enforcement Layer及围绕它的代理编排是Bodega One Code的专有组件，并非任何开源发行版的一部分，即便代码库其他部分在分发后适用Business Source License。',
+          'Quality Enforcement Layer 及其智能体编排层是专有的。缺少工具链按中性计分，没有验证关卡的语言会标为未验证，因此通过并不等于保证。',
         ],
       },
       airGap: {
         id: 'air-gap-mode',
         title: '气隙模式如何运作？',
         content: [
-          '**Bodega One Code提供气隙模式，据厂商介绍，该模式应用9层独立的网络强制执行来阻止所有出站连接，适用于需要IDE完全离线运行的开发者。** 该功能针对代码、提示词或项目数据绝不能离开本地设备的场景——例如在使用完全本地的提供商（Ollama、llama.cpp、LocalAI）且未启用云端回退时。',
-          'PromptQuorum并未独立验证这9层的具体实现方式，也未测试其阻止每条出站路径的有效性。对于确实存在气隙需求（受监管数据、涉密环境、合同规定的零外泄条款）的开发者，应自行验证网络行为——例如借助外部防火墙或网络监控工具——而不应仅凭功能名称来判断。',
+          '**Bodega One Code 提供气隙模式，厂商称它逐一检查 27 条网络路径（beta.55），包括网页工具、更新检查、云端模型、Git 推送和远程 MCP 服务器。** 它面向代码和提示词必须留在本机的工作，因此模型端点必须是本地的（如 Ollama、LM Studio 或 llama.cpp）。',
+          'PromptQuorum 未测试这些层。厂商自己也说明：该模式不设置操作系统防火墙规则，shell 网络命令按模式匹配拦截（自行下载的脚本不会被发现），其证明记录只是证据而非证明（[气隙页面](https://bodegaone.ai/air-gap)）。如确有不得外传的要求，请用防火墙或网络监控工具自行验证。',
         ],
       },
       licensingPricing: {
@@ -2342,15 +2490,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Bodega One Code的费用和许可条款是什么？',
         content: [
-          '**Bodega One Code目前处于公开测试阶段，厂商表示测试期间该应用对所有人免费，包括商业用途。** 以下价格是厂商表示测试结束后将适用的价格。',
+          '**Bodega One Code 处于公开测试阶段，厂商称个人和商业使用免费。** 未列出许可证密钥、账户分级或设备限制。云端模型的 API 费用由提供商直接收取。 部分目录网站仍显示一次性 39 美元的 Pro 价格；据[更新日志](https://bodegaone.ai/changelog)，该说法已在 beta.39 中删除。',
         ],
         columns: ['方案', '价格', '设备数量', '备注'],
         rows: [
-          { '方案': '个人版', '价格': '免费', '设备数量': '1台设备', '备注': '根据厂商所述条款，供个人非商业用途使用。' },
-          { '方案': 'Pro / 商用版', '价格': '一次性39美元', '设备数量': '2台设备', '备注': '根据厂商所述价格，一次性付费，无需订阅。' },
-          { '方案': '公开测试（当前）', '价格': '免费', '设备数量': '测试期间无限制', '备注': '在公开测试有效期内，所有人（包括商业用途）均可免费使用。' },
+          { '方案': '公开测试（当前）', '价格': '免费', '设备数量': '未注明限制', '备注': '个人和商业使用；无需许可证密钥' },
+          { '方案': '正式发布后', '价格': '未说明', '设备数量': '未说明', '备注': '厂商宣布今年晚些时候正式发布' },
         ],
-        note: '整体许可为专有。分发后代码库的部分组件适用Business Source License，无论许可层级如何，Quality Enforcement Layer及代理编排层始终保持专有。由于测试条款和价格可能变化，购买前请直接在bodegaone.ai确认当前价格、测试状态和许可条款。',
+        note: '该应用为闭源。更新日志列出的限制仅为不得再分发、转售或改换品牌，源代码许可方式仍在决定中。测试期条款可能变化，请在 [bodegaone.ai](https://bodegaone.ai/pricing) 确认。',
       },
       tradeOffs: {
         id: 'tradeoffs',
@@ -2370,18 +2517,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '优点': '本地优先，并可选气隙模式',
-            '实际意味着什么': '可以配置为完全针对本地模型运行，无任何出站网络流量。',
+            '实际意味着什么': '可设置为仅使用本地模型，气隙模式会阻断应用自身的对外路径。',
             '局限/注意事项': '气隙模式的有效性和验证循环的准确性均为厂商说法，本评测未对其进行独立测试。',
           },
           {
             '优点': '无订阅定价',
-            '实际意味着什么': 'Pro/商用方案下，一次性支付39美元即可覆盖第二台设备；一台设备上的个人使用免费。',
-            '局限/注意事项': '目前处于公开测试阶段，所有人均可免费访问——正式发布前，测试后的价格和条款可能会有变化。',
+            '实际意味着什么': '公开测试版个人和商业使用免费，没有订阅。',
+            '局限/注意事项': '厂商未说明正式发布后是否继续免费。',
           },
           {
-            '优点': '26个内置代理工具',
-            '实际意味着什么': '文件操作、shell命令和网络搜索开箱即用地提供给代理，无需单独配置MCP服务器。',
-            '局限/注意事项': '固定的工具集不如开放的插件/MCP生态系统可扩展，后者允许第三方添加新工具。',
+            '优点': '34 个以上内置工具和 MCP',
+            '实际意味着什么': '文件、shell 和网页工具开箱即用，MCP 服务器可再扩展。',
+            '局限/注意事项': '工具越多，需要审查的权限越多；Act 模式下智能体不弹出审批。',
           },
           {
             '优点': '熟悉的编辑界面',
@@ -2407,10 +2554,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '工具': 'Continue.dev',
             '链接': '[docs.continue.dev](https://docs.continue.dev)',
-            '形态': '面向VS Code和JetBrains IDE的开源扩展',
+            '形态': '面向 VS Code 和 JetBrains 的开源扩展；仓库已停止维护',
             '模型选择': '可配置为本地（Ollama、LM Studio）或云端提供商',
             '本地优先设计': '完全取决于所配置的提供商；没有专门的气隙功能',
-            '关键差异': '为已在使用的编辑器添加AI聊天和自动补全，而不是取代该编辑器。',
+            '关键差异': '为现有编辑器添加 AI。其[仓库](https://github.com/continuedev/continue)说明 2.0.0 是最终版本。',
           },
           {
             '工具': 'Cline',
@@ -2437,7 +2584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**希望使用一个应用而非"编辑器+独立AI层"的开发者。** 如果维护一堆用于AI功能的VS Code扩展让人感到繁琐，一个集编辑器、聊天和代理于一体的IDE可能更容易配置和维护。',
           '**希望在同一个项目中在本地与云端模型之间切换的开发者。** 通过10多种预设支持BYOLLM，可以先用云端模型进行原型开发，再切换到本地模型（或反过来），无需更换工具。',
           '**出于成本或隐私原因评估本地优先工具的团队。** 完全使用Ollama或llama.cpp等本地提供商可将代码和提示词留在第三方服务器之外，可选的气隙模式还能满足更严格的零外泄要求。',
-          '**倾向一次性付费而非订阅的用户。** 厂商所述的一次性39美元Pro/商用许可，而非经常性费用，可能更适合想避免持续订阅AI工具的开发者。',
+          '**不想订阅的用户。** 应用在公开测试期间免费且无订阅；云端 API 用量由模型提供商收费。',
           '**乐于评估测试版软件的早期采用者。** 当前的公开测试窗口提供免费访问（包括商业用途），可在长期投入之前试用该IDE。',
         ],
       },
@@ -2445,11 +2592,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Bodega One Code不适合谁使用',
         items: [
-          '**希望留在VS Code本身内工作的开发者。** Bodega One Code是一个独立应用，而非VS Code扩展——如果你需要在现有VS Code配置中添加AI功能，Continue.dev或Cline更适合。',
+          '**想继续使用 VS Code 的开发者。** Bodega One Code 是独立应用，不是 VS Code 扩展。若要在现有 VS Code 中加入 AI，Cline 更合适。',
           '**需要端到端完全开源工具的团队。** Quality Enforcement Layer和代理编排是专有的，分发后部分组件还适用Business Source License——需要每一层都开源的团队（如使用Aider、Continue.dev或Cline那样）应先审查许可条款。',
-          '**在信赖之前需要对验证循环或气隙模式的说法进行独立审计的任何人。** 本评测报告的是Bodega One Code就其5步验证循环和9层气隙模式所公布的内容；这两项均未经PromptQuorum进行基准测试或安全测试。受监管或高安全性环境应自行验证。',
-          '**需要纯终端工作流的用户。** Bodega One Code是围绕编辑器构建的图形化应用；偏好以命令行为中心的结对编程工具的开发者应考虑Aider。',
-          '**将当前免费测试价格作为长期保证来规划的任何人。** 测试结束后的价格和许可条款是厂商声明的意向，而非合同保证——在据此制定预算之前，请在bodegaone.ai确认当前条款。',
+          '**需要先对验证循环或气隙模式做独立审计的人。** 本评测转述 Bodega One Code 的公开说明；PromptQuorum 未对循环做基准测试，也未对气隙模式做安全测试。受监管环境应自行验证。',
+          '**想要成熟的开源终端工具的开发者。** Bodega One Code 现在有命令行版本，但源代码不公开；Aider 是开源终端工具。',
+          '**需要长期价格承诺的人。** 公开测试期间免费，但厂商未说明正式发布后的条款。',
         ],
       },
       faq: {
@@ -2470,15 +2617,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Bodega One Code免费吗？',
-            a: '据厂商介绍，Bodega One Code目前处于公开测试阶段，所有人（包括商业用途）均可免费使用。厂商表示测试结束后的条款为：一台设备上的个人使用保持免费，一次性支付39美元即可获得覆盖两台设备的Pro/商用许可，无需订阅。',
+            a: '是的，在公开测试期间免费。厂商称个人和商业使用免费，无许可证密钥、分级或设备限制。对于今年晚些时候正式发布后是否仍然如此，厂商没有说明。云端模型费用直接付给提供商。',
           },
           {
             q: 'Bodega One Code是开源的吗？',
-            a: '并非完全开源。分发后部分组件适用Business Source License，但Quality Enforcement Layer和代理编排层是专有的，并将保持专有。需要完全开源的本地编程工具的开发者应考虑Continue.dev、Cline或Aider等替代方案。',
+            a: '不是。应用在私有仓库中开发。发布仓库的 README 提到分发后适用 Business Source License，并将 Quality Enforcement Layer 和智能体编排保留为专有；更新日志称源代码许可方式仍在决定中。需要开源可考虑 Cline 或 Aider。',
           },
           {
             q: 'Bodega One Code使用什么编辑器？',
-            a: 'Bodega One Code基于Monaco构建，这与Visual Studio Code使用的开源编辑器组件相同，并增加了Tab键自动补全、Git集成，以及供代理使用的、涵盖文件操作、shell命令和网络搜索的26个内置工具。',
+            a: 'Bodega One Code 基于 Visual Studio Code 同款开源组件 Monaco，并提供 Tab 补全、Git 集成和 34 个以上供智能体使用的内置工具。',
           },
           {
             q: '5步验证循环是什么？',
@@ -2486,15 +2633,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Bodega One Code中的气隙模式是什么？',
-            a: '气隙模式是Bodega One Code描述的一项设置，通过9层网络控制阻止所有出站连接，适用于需要IDE完全离线运行的开发者。PromptQuorum并未独立测试这9层网络控制阻止出站流量的完整程度——对于任何确实存在零外泄需求的环境，请自行验证。',
+            a: '气隙模式是一项设置，厂商称它检查 27 条网络路径（beta.55）以阻断对外连接。它不设置操作系统防火墙规则，PromptQuorum 也未测试；若数据绝对不能离开本机，请自行验证。',
           },
           {
             q: 'Bodega One Code与Continue.dev、Cline或Aider相比如何？',
-            a: 'Continue.dev和Cline是开源扩展，可为已有的VS Code（或JetBrains）安装添加AI聊天、自动补全或自主代理。Aider是一款基于终端的开源AI结对编程工具，没有内置编辑器。Bodega One Code则是一个独立的应用，将编辑器本身与聊天和代理整合在一起，其核心Quality Enforcement Layer及代理编排是专有的，而非开源。',
+            a: 'Cline 是 VS Code 的开源智能体扩展，也提供命令行版本。Continue.dev 是开源扩展，但其仓库已不再积极维护。Aider 是开源终端工具。Bodega One Code 是把编辑器、聊天和智能体整合在一起的独立闭源应用。',
           },
           {
             q: '我可以完全离线使用Bodega One Code吗？',
-            a: '可以，只要将其配置为使用本地提供商（Ollama、LM Studio、llama.cpp、vLLM、LocalAI、KoboldCpp、GPT4All、MLX或Jan）并启用气隙模式——据Bodega One Code介绍，该模式通过9层控制阻止出站网络连接。使用云端提供商（OpenAI、Anthropic、Groq、Together AI、OpenRouter）则无论此设置如何都需要互联网连接。',
+            a: '可以。使用本地模型（如通过 Ollama、LM Studio、llama.cpp、vLLM 或 Jan）并开启气隙模式，厂商称它用 27 层（beta.55）阻断应用的对外连接。云端模型需要联网，在气隙模式下会被拒绝。',
+          },
+          {
+            q: 'Bodega One Code 支持 MCP 吗？',
+            a: '支持。厂商文档称，已连接的 MCP（Model Context Protocol）服务器的工具会与内置工具一起注册；气隙模式会拒绝远程或依赖网络的 MCP 服务器。',
+          },
+          {
+            q: 'Bodega One Code 能在哪些系统上运行？',
+            a: '[下载页面](https://bodegaone.ai/download)列出 Windows 10 及以上（64 位）、macOS 12 及以上（Apple Silicon 和 Intel）以及 Linux（AppImage 或 .deb）。最低内存 8 GB，用中等规模本地模型流畅运行智能体建议 16–32 GB，可用磁盘 10 GB。',
+          },
+          {
+            q: 'Bodega One Code 会发送遥测数据或需要账户吗？',
+            a: '厂商文档称没有使用情况分析，也没有崩溃报告。测试版会在激活界面要求填写邮箱并将其加入测试邮件列表，气隙模式会停用这一步。使用云端模型时，你的提示词和代码上下文会发送给该提供商。',
           },
         ],
       },
@@ -2502,7 +2661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'Bodega One Code的核心理念——一个整合了编辑器、AI聊天和自主代理的本地应用，将模型提供商的选择完全交给开发者——填补了单一厂商绑定的AI IDE与需要自行拼凑提供商配置的简陋扩展之间的实际空白。其BYOLLM提供商列表相当广泛，将主要的本地运行时（Ollama、LM Studio、llama.cpp、vLLM、LocalAI、KoboldCpp、GPT4All、MLX、Jan）和主要的云端API（OpenAI、Anthropic、Groq、Together AI、OpenRouter）集中在一处，而其定价模式——个人使用免费，加上一次性39美元支付即可解锁第二台设备，无需订阅——也很直白。最能体现产品差异化的两项功能，即5步验证循环和9层气隙模式，属于厂商说法而非本文独立评测的结果——应将其视为需要对照自身项目和网络要求加以验证的说法，而非保证。希望使用一体化IDE、并能接受专有Quality Enforcement Layer的开发者，不妨在当前免费的公开测试期尝试使用；需要完全开源技术栈，或希望继续在VS Code本身内工作的用户，则更适合选择Continue.dev、Cline或Aider。',
+          'Bodega One Code 的核心思路是把编辑器、AI 聊天和自主智能体放进一个本地应用，并由开发者自选模型提供商，适合不想用多个扩展拼装环境的人。它覆盖主流本地运行时和云端 API，可用 MCP 服务器扩展工具，公开测试期间商业使用也免费。验证循环和 27 层气隙模式是厂商说法，PromptQuorum 未测试；源代码不公开，正式发布后的条款未知。能接受这些的开发者可以在测试期试用；需要开源方案或想留在 VS Code 的开发者更适合 Cline 或 Aider。',
       },
       sources: {
         id: 'sources',
@@ -2511,6 +2670,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bodega One Code官方网站](https://bodegaone.ai) — 产品概览、BYOLLM提供商列表、价格与许可条款。',
           '[Bodega One Code（www）](https://www.bodegaone.ai) — 镜像产品网站。',
           '[GitHub上的Bodega One Code发行版](https://github.com/BodegaoneAI/bodegaone-releases) — 发行说明与构建历史。',
+          'Bodega One Code [价格页](https://bodegaone.ai/pricing)与[下载页](https://bodegaone.ai/download) — 测试期条款、平台和系统要求。',
+          '[文档](https://bodegaone.ai/docs)、[气隙页面](https://bodegaone.ai/air-gap)和[更新日志](https://bodegaone.ai/changelog) — 工具、验证、气隙模式和版本历史。',
         ],
       },
       relatedReading: {
@@ -2532,7 +2693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/bodega-one-code-review-2026-hero-ar.webp',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-03',
     educationalLevel: 'Intermediate',
     audience: 'المطورون الذين يقيّمون بيئة تطوير متكاملة محلية أولاً تتيح لهم اختيار مزود LLM الخاص بهم بدلاً من الارتباط بمزود واحد',
@@ -2554,7 +2715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'bodega one code مقابل cursor',
     ],
     leadAnswerBlock:
-      '**تستحق Bodega One Code التقييم إذا كنت تريد تطبيقًا محليًا واحدًا يجمع بين محرر الأكواد ومحادثة الذكاء الاصطناعي ووكيل برمجة مستقل، وتفضّل اختيار نموذج اللغة الذي يشغّله بنفسك بدلاً من الارتباط بمزود واحد.** تدعم بيئة التطوير مبدأ "أحضر نموذج اللغة الخاص بك" (BYOLLM) عبر أكثر من اثني عشر إعدادًا مسبقًا للمزودين — Ollama وLM Studio وllama.cpp وvLLM وLocalAI وKoboldCpp وGPT4All وMLX وJan للاستدلال المحلي، بالإضافة إلى OpenAI وAnthropic وGroq وTogether AI وOpenRouter للنماذج السحابية — وتذكر Bodega One Code أنه يمكن التبديل بين المزودين دون إعادة تشغيل التطبيق. حاليًا هي في مرحلة اختبار مفتوح ومجانية للاستخدام، بما في ذلك الاستخدام التجاري؛ وبعد انتهاء الاختبار، سيظل الاستخدام الشخصي مجانيًا على جهاز واحد، وترخيص لمرة واحدة بقيمة 39 دولارًا يضيف جهازًا ثانيًا دون اشتراك.',
+      '**يستحق Bodega One Code التجربة إذا كنت تريد تطبيقًا محليًا واحدًا يجمع محرر شيفرة ومحادثة ذكاء اصطناعي ووكيل برمجة مستقلًا، وتختار بنفسك نموذج LLM الذي يشغّله.** يدعم BYOLLM مع بيئات محلية مثل Ollama وLM Studio وllama.cpp وvLLM وواجهات سحابية مثل OpenAI وAnthropic، وتقول الشركة إن تبديل المزوّد لا يتطلب إعادة تشغيل. وهو في مرحلة تجريبية مفتوحة، وتذكر [صفحة الأسعار](https://bodegaone.ai/pricing) أنه مجاني للاستخدام الشخصي والتجاري بلا مفتاح ترخيص ولا فئات ولا حد لعدد الأجهزة. ولا توضح الصفحة إن كان ذلك سيستمر بعد الإطلاق الكامل.',
     quickAnswerTop: {
       en: {
         question: 'Should I use Bodega One Code for local-first AI coding?',
@@ -2563,12 +2724,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM: 10+ provider presets, including Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX, and Jan.',
           'Bodega One Code states providers can be switched without restarting the IDE.',
-          'Monaco-based editor, tab autocomplete, Git integration, and 26 built-in tools for file operations, shell commands, and web search.',
-          'Vendor-described 5-step verification loop (syntax, type checks, tests) runs after every agent change, and a 9-layer air-gap mode is offered for offline use — neither has been independently benchmarked by PromptQuorum.',
-          'Free for personal use on one machine; a one-time $39 license covers a second machine (no subscription). Currently in open beta, free for everyone including commercial use during the beta.',
-          'Licensing is proprietary: a Business Source License applies to some components after distribution, and the Quality Enforcement Layer plus agentic orchestration stay proprietary.',
+          'Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.',
+          'Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.',
+          'Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.',
+          'Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
       ar: {
         question: 'هل يجب أن أستخدم Bodega One Code للبرمجة بالذكاء الاصطناعي المحلي أولاً؟',
@@ -2577,17 +2738,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM: أكثر من 10 إعدادات مسبقة للمزودين، منها Ollama وLM Studio وOpenAI وAnthropic وGroq وTogether AI وOpenRouter وvLLM وllama.cpp وLocalAI وKoboldCpp وGPT4All وMLX وJan.',
           'تذكر Bodega One Code أنه يمكن تبديل المزودين دون إعادة تشغيل بيئة التطوير.',
-          'محرر قائم على Monaco، وإكمال تلقائي بمفتاح Tab، وتكامل مع Git، و26 أداة مدمجة لعمليات الملفات وأوامر الشل والبحث على الويب.',
-          'حلقة تحقق من 5 خطوات تصفها الشركة المصنّعة (بناء الجملة، فحص الأنواع، الاختبارات) تعمل بعد كل تعديل من الوكيل، ويُقدَّم وضع عزل شبكي من 9 طبقات للاستخدام دون اتصال — لم يخضع أيّ منهما لتقييم مستقل من PromptQuorum.',
-          'مجاني للاستخدام الشخصي على جهاز واحد؛ ترخيص لمرة واحدة بقيمة 39 دولارًا يغطي جهازًا ثانيًا (دون اشتراك). حاليًا في اختبار مفتوح، مجاني للجميع بما في ذلك الاستخدام التجاري خلال فترة الاختبار.',
-          'الترخيص مملوك بشكل عام: تُطبَّق رخصة Business Source License على بعض المكونات بعد التوزيع، وتظل طبقة Quality Enforcement Layer إلى جانب التنسيق الوكيلي مملوكتين.',
+          'محرر مبني على Monaco، وإكمال بمفتاح Tab، وتكامل Git، ودعم خوادم MCP، وأكثر من 34 أداة مدمجة للوكيل وفق وثائق الشركة.',
+          'حلقة تحقق تصفها الشركة (ترجمة واختبارات وإصلاح) ووضع عزل شبكي من 27 طبقة (beta.55)، ولم يختبر PromptQuorum أيًّا منهما.',
+          'مجاني خلال النسخة التجريبية المفتوحة للاستخدام الشخصي والتجاري بلا مفتاح ترخيص ولا اشتراك. ويحاسبك مزوّدو النماذج السحابية مباشرة.',
+          'مغلق المصدر: يُطوَّر في مستودع خاص، ويذكر سجل التغييرات أن ترخيص الشيفرة لم يُحسم بعد.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
       { label: 'الملخص السريع', anchor: 'tldr' },
       { label: 'ما هي Bodega One Code؟', anchor: 'what-is-bodega-one-code' },
+      { label: 'أحدث إصدار والمتطلبات', anchor: 'latest-version' },
       { label: 'ما مزودو LLM المدعومون؟', anchor: 'byollm-providers' },
       { label: 'ماذا يتضمن المحرر؟', anchor: 'editor-and-tooling' },
       { label: 'ما هي حلقة التحقق؟', anchor: 'quality-enforcement-loop' },
@@ -2621,11 +2783,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تجمع بين محرر الأكواد ومحادثة الذكاء الاصطناعي ووكيل برمجة مستقل في تطبيق محلي واحد؛ مبنية حول "أحضر نموذج اللغة الخاص بك" (BYOLLM).',
           'أكثر من 10 إعدادات مسبقة للمزودين: Ollama وLM Studio وOpenAI وAnthropic وGroq وTogether AI وOpenRouter وvLLM وllama.cpp وLocalAI وKoboldCpp وGPT4All وMLX وJan.',
           'يمكن، وفقًا للشركة المصنّعة، تبديل المزودين دون إعادة تشغيل التطبيق.',
-          'محرر قائم على Monaco (نفس مكوّن المحرر مفتوح المصدر الذي يشغّل VS Code)، وإكمال تلقائي بمفتاح Tab، وتكامل مع Git، و26 أداة مدمجة تغطي عمليات الملفات وأوامر الشل والبحث على الويب.',
+          'محرر مبني على Monaco (المكوّن مفتوح المصدر المستخدم في VS Code)، وإكمال بمفتاح Tab، وتكامل Git، ودعم خوادم MCP، وأكثر من 34 أداة مدمجة للوكيل.',
           'حلقة تحقق من 5 خطوات تصفها الشركة المصنّعة تعمل بعد كل تعديل من الوكيل: فحص بناء الجملة والأنواع والاختبارات، قبل تمييز التعديل كمكتمل.',
-          'وفقًا لـBodega One Code، يستخدم وضع العزل الشبكي 9 طبقات مستقلة لفرض سياسات الشبكة لمنع الاتصالات الصادرة، لحالات الاستخدام التي تتطلب تشغيلًا دون اتصال بالكامل.',
-          'مجاني للاستخدام الشخصي على جهاز واحد؛ ترخيص Pro/تجاري لمرة واحدة بقيمة 39 دولارًا يضيف جهازًا ثانيًا، دون اشتراك. حاليًا في اختبار مفتوح، مجاني للجميع بما في ذلك الاستخدام التجاري.',
-          'ترخيص مملوك بشكل عام — تُطبَّق رخصة Business Source License على بعض المكونات بعد التوزيع، وتظل طبقة Quality Enforcement Layer إلى جانب التنسيق الوكيلي مملوكتين.',
+          'وفق Bodega One Code يستخدم وضع العزل 27 طبقة (beta.55) لحجب اتصالات التطبيق الصادرة.',
+          'مجاني خلال النسخة التجريبية المفتوحة للاستخدام الشخصي والتجاري: بلا مفتاح ترخيص ولا فئات ولا حد للأجهزة ولا اشتراك.',
+          'مغلق المصدر. يذكر ملف README في مستودع الإصدارات رخصة Business Source License بعد التوزيع، ويقول سجل التغييرات إن ترخيص الشيفرة لم يُحسم.',
         ],
         callouts: [
           {
@@ -2643,12 +2805,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يُوزَّع المنتج عبر bodegaone.ai (يمكن الوصول إليه أيضًا عبر www.bodegaone.ai)، وتُتابَع إصدارات البناء على GitHub عبر github.com/BodegaoneAI/bodegaone-releases.',
         ],
       },
+      requirements: {
+        id: 'latest-version',
+        title: 'ما الإصدار الحالي وما الذي يحتاجه؟',
+        content: [
+          '**أحدث إصدار هو v1.0.0-beta.55 المنشور في 11 ديسمبر 2026** ([إصدارات GitHub](https://github.com/BodegaoneAI/bodegaone-releases/releases)). يُحدَّث التطبيق كثيرًا ولا يزال تجريبيًا.',
+          'يعمل على Windows 10 أو أحدث (64 بت) وmacOS 12 أو أحدث وLinux. تذكر الشركة 8 GB ذاكرة حدًا أدنى، و16–32 GB لتشغيل مريح للوكيل مع نماذج محلية متوسطة، و10 GB مساحة حرة. لا يُشترط GPU، لكن المعالج وحده يناسب النماذج الصغيرة.',
+        ],
+      },
       byollmProviders: {
         id: 'byollm-providers',
         itemHeadings: true,
         title: 'ما مزودو LLM التي تدعمها Bodega One Code؟',
         content: [
-          '**تأتي Bodega One Code مزودة بأكثر من اثني عشر إعدادًا مسبقًا مدمجًا للمزودين، تغطي كلاً من بيئات تشغيل الاستدلال المحلية وواجهات برمجة التطبيقات السحابية.** يؤدي اختيار إعداد مسبق إلى توجيه المحرر والمحادثة والوكيل نحو ذلك المزود؛ وتذكر Bodega One Code أنه يمكن تغيير المزود النشط دون إعادة تشغيل التطبيق.',
+          '**يتضمن Bodega One Code إعدادات مسبقة لبيئات محلية وواجهات سحابية، وأحصى سجل التغييرات 36 إعدادًا في beta.38.** عند اختيار أحدها يستخدم المحرر والمحادثة والوكيل ذلك المزوّد، وتقول الشركة إن التغيير يسري دون إعادة تشغيل. ويمكن أيضًا إضافة نقطة اتصال متوافقة مع OpenAI.',
         ],
         columns: ['المزود', 'الفئة', 'ما هو'],
         rows: [
@@ -2667,7 +2837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المزود': 'Together AI', 'الفئة': 'واجهة سحابية', 'ما هو': 'واجهة استدلال مستضافة تقدّم كتالوجًا من النماذج المفتوحة على بنية تحتية سحابية مشتركة.' },
           { 'المزود': 'OpenRouter', 'الفئة': 'واجهة سحابية', 'ما هو': 'موجّه واجهة برمجة تطبيقات مستضاف يمرّر الطلبات إلى العديد من مزودي النماذج الأساسيين عبر نقطة نهاية ومفتاح واحد.' },
         ],
-        note: 'قد تتغير الإعدادات المسبقة للمزودين والإعدادات الافتراضية بين إصدارات Bodega One Code. راجع ملاحظات الإصدار على github.com/BodegaoneAI/bodegaone-releases وقائمة المزودين الحالية على bodegaone.ai قبل افتراض أن إعدادًا معينًا لا يزال متاحًا في الإصدار الذي تثبّته.',
+        note: 'الجدول يعرض مختارات. ومن الإعدادات المضافة لاحقًا xAI وCerebras وSambaNova وDeepInfra وNovita وNebius وTabbyAPI وSGLang ([سجل التغييرات](https://bodegaone.ai/changelog)). وقد تتغير القائمة بين الإصدارات.',
       },
       editorTooling: {
         id: 'editor-and-tooling',
@@ -2678,25 +2848,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**إكمال تلقائي بمفتاح Tab** — إكمال أكواد ضمن السطر مدفوع بالنموذج، يُفعَّل أثناء الكتابة، مشابه في المفهوم لميزات الإكمال في أدوات على غرار Copilot.',
           '**تكامل مع Git** — تتوفر عمليات التحكم في المصدر داخل بيئة التطوير دون الحاجة إلى طرفية أو عميل Git منفصل.',
-          '**26 أداة مدمجة** — يملك الوكيل حق الوصول إلى مجموعة أدوات ثابتة تغطي عمليات الملفات (القراءة والكتابة والبحث عبر المشروع)، وتنفيذ أوامر الشل، والبحث على الويب، يمكنه استدعاؤها كجزء من إتمام مهمة برمجية.',
+          '**أكثر من 34 أداة مدمجة** — تذكر وثائق الشركة أدوات للملفات وأوامر الصدفة والبحث على الويب والذاكرة وغيرها، يستدعيها الوكيل أثناء المهمة.',
           '**المحادثة والوكيل في نفس التطبيق** — تعمل واجهة المحادثة لطرح الأسئلة والوكيل المستقل لإجراء تعديلات متعددة الخطوات كلاهما داخل نفس التطبيق ويمكنهما استخدام نفس مزود LLM المُعدّ.',
+          '**MCP وCLI ووكلاء متوازيون** — تضيف خوادم MCP أدوات أخرى، وهناك نسخة لسطر الأوامر (Bodega One Code CLI)، ويمكن للوكلاء الفرعيين العمل على نسخة خاصة من المشروع وتنتظر تغييراتهم مراجعتك.',
         ],
       },
       qualityEnforcement: {
         id: 'quality-enforcement-loop',
         title: 'ما هي حلقة التحقق ذات الخطوات الخمس؟',
         content: [
-          '**تصف Bodega One Code حلقة تحقق من 5 خطوات يمر بها كل تعديل يجريه الوكيل قبل تمييزه كمكتمل، تشمل فحص بناء الجملة وفحص الأنواع والاختبارات.** هذا وصف الشركة المصنّعة نفسها لطبقة Quality Enforcement Layer الخاصة بها؛ لم تقِس PromptQuorum بشكل مستقل دقتها أو معدل نتائجها الإيجابية الكاذبة أو تأثيرها على زمن إتمام المهام.',
+          '**تصف Bodega One Code حلقة تحقق باسم Quality Enforcement Layer (QEL) تفحص شيفرة الوكيل بأوامر الترجمة والاختبار.** وفق [وثائق الشركة](https://bodegaone.ai/docs/code/qel-verification) تبني قائمة فحص من طلبك، وتقيّم الناتج، وتشغّل بوابات الترجمة والاختبار للغات المدعومة، وترسل تعليمات إصلاح إذا كانت الدرجة منخفضة. لم يقِس PromptQuorum دقتها ولا الإنذارات الكاذبة ولا أثرها على الوقت.',
           'الأثر العملي، وفقًا لوصف الشركة المصنّعة، هو أن الوكيل من المفترض أن يكتشف بنفسه بناء الجملة المعطوب وأخطاء الأنواع والاختبارات الفاشلة، بدلاً من ترك هذا التحقق بالكامل للمطور لاحقًا. ما إذا كان هذا يصمد عمليًا يعتمد على لغة المشروع وتغطية الاختبارات وإعداداته — لم تُختبَر أي من هذه العناصر مباشرة في هذه المراجعة.',
-          'طبقة Quality Enforcement Layer والتنسيق الوكيلي المحيط بها مكونات مملوكة لـBodega One Code، وليست جزءًا من أي إصدار مفتوح المصدر، حتى لو طُبِّقت رخصة Business Source License على أجزاء أخرى من الشيفرة بعد التوزيع.',
+          'طبقة Quality Enforcement Layer وتنسيق الوكيل ملكية خاصة. وغياب سلسلة الأدوات يُحتسب محايدًا، واللغات التي لا بوابة لها تظهر بوصفها غير متحقق منها، فالنجاح ليس ضمانًا.',
         ],
       },
       airGap: {
         id: 'air-gap-mode',
         title: 'كيف يعمل وضع العزل الشبكي؟',
         content: [
-          '**تقدّم Bodega One Code وضع عزل شبكي يطبّق، وفقًا للشركة المصنّعة، 9 طبقات مستقلة لفرض سياسات الشبكة بهدف منع جميع الاتصالات الصادرة، للمطورين الذين يحتاجون إلى تشغيل بيئة التطوير دون اتصال بالكامل.** يُقصد بهذا سيناريوهات لا يجب فيها أبدًا أن يغادر الكود أو موجّهات النماذج أو بيانات المشروع الجهاز المحلي — مثلًا عند استخدام مزود محلي بالكامل (Ollama أو llama.cpp أو LocalAI) دون تفعيل الرجوع إلى السحابة.',
-          'لم تتحقق PromptQuorum بشكل مستقل من كيفية تنفيذ الطبقات التسع، ولم تختبر فعاليتها في منع كل مسار صادر. ينبغي للمطورين ذوي المتطلبات الحقيقية للعزل الشبكي (بيانات خاضعة للتنظيم، بيئات مصنّفة، بنود تعاقدية بعدم تسريب البيانات) التحقق من سلوك الشبكة بأنفسهم — مثلًا عبر جدار حماية خارجي أو مراقب شبكة — بدلاً من الاعتماد على اسم الميزة وحده.',
+          '**يوفّر Bodega One Code وضع عزل شبكي تقول الشركة إنه يفحص 27 مسارًا منفصلًا (beta.55)، منها أدوات الويب والتحديثات والنماذج السحابية ودفع Git وخوادم MCP البعيدة.** وهو موجّه للعمل الذي يجب أن تبقى فيه الشيفرة والأوامر على الجهاز، لذا يجب أن تكون النماذج محلية (مثل Ollama أو LM Studio أو llama.cpp).',
+          'لم يختبر PromptQuorum هذه الطبقات. وتذكر الشركة نفسها أن الوضع لا يضبط قواعد جدار الحماية في نظام التشغيل، وأن أوامر الشبكة في الصدفة تُحجب حسب النمط (فلا يُكتشف برنامج نصي يقوم بالتنزيل بنفسه)، وأن شهادته قرينة وليست دليلًا قاطعًا ([صفحة العزل](https://bodegaone.ai/air-gap)). إذا كان خروج البيانات ممنوعًا فتحقق بجدار حماية أو مراقب شبكة.',
         ],
       },
       licensingPricing: {
@@ -2704,15 +2875,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'كم تكلفة Bodega One Code وما ترخيصها؟',
         content: [
-          '**Bodega One Code حاليًا في مرحلة اختبار مفتوح، وتذكر الشركة المصنّعة أن التطبيق مجاني للجميع خلال فترة الاختبار، بما في ذلك الاستخدام التجاري.** الأسعار أدناه هي ما تذكر الشركة المصنّعة أنها ستُطبَّق بعد انتهاء الاختبار.',
+          '**Bodega One Code في مرحلة تجريبية مفتوحة، وتقول الشركة إنه مجاني للاستخدام الشخصي والتجاري.** لا يُذكر مفتاح ترخيص ولا فئات حسابات ولا حد للأجهزة. ويحاسبك مزوّدو النماذج السحابية على استخدام واجهاتهم مباشرة. لا تزال بعض الأدلة تعرض سعر Pro لمرة واحدة قدره 39 دولارًا، ويذكر [سجل التغييرات](https://bodegaone.ai/changelog) أن هذه الصيغة أُزيلت في beta.39.',
         ],
         columns: ['الخطة', 'السعر', 'الأجهزة', 'ملاحظات'],
         rows: [
-          { 'الخطة': 'شخصية', 'السعر': 'مجانية', 'الأجهزة': 'جهاز واحد', 'ملاحظات': 'استخدام شخصي غير تجاري وفقًا للشروط التي تذكرها الشركة المصنّعة.' },
-          { 'الخطة': 'Pro / تجارية', 'السعر': '39 دولارًا لمرة واحدة', 'الأجهزة': 'جهازان', 'ملاحظات': 'دفعة واحدة، دون اشتراك، وفقًا للسعر الذي تذكره الشركة المصنّعة.' },
-          { 'الخطة': 'اختبار مفتوح (الحالي)', 'السعر': 'مجانية', 'الأجهزة': 'دون قيود خلال الاختبار', 'ملاحظات': 'مجانية للجميع، بما في ذلك الاستخدام التجاري، طالما الاختبار المفتوح ساريًا.' },
+          { 'الخطة': 'التجريبية المفتوحة (الآن)', 'السعر': 'مجاني', 'الأجهزة': 'لا حد مذكور', 'ملاحظات': 'استخدام شخصي وتجاري بلا مفتاح ترخيص' },
+          { 'الخطة': 'بعد الإطلاق الكامل', 'السعر': 'غير مذكور', 'الأجهزة': 'غير مذكور', 'ملاحظات': 'تعلن الشركة الإطلاق الكامل لاحقًا هذا العام' },
         ],
-        note: 'الترخيص مملوك بشكل عام. تُطبَّق رخصة Business Source License على بعض مكونات الشيفرة بعد التوزيع، وتظل طبقة Quality Enforcement Layer وطبقة التنسيق الوكيلي مملوكتين بغض النظر عن مستوى الترخيص. تحقق من السعر الحالي وحالة الاختبار وشروط الترخيص مباشرة على bodegaone.ai قبل الشراء، إذ يمكن أن تتغير شروط الاختبار والأسعار.',
+        note: 'التطبيق مغلق المصدر. والقيد الوحيد المذكور في سجل التغييرات هو عدم إعادة توزيعه أو بيعه أو تغيير علامته، وترخيص الشيفرة لم يُحسم. قد تتغير شروط النسخة التجريبية، فتحقق منها على [bodegaone.ai](https://bodegaone.ai/pricing).',
       },
       tradeOffs: {
         id: 'tradeoffs',
@@ -2732,18 +2902,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الميزة': 'محلية أولاً، مع خيار العزل الشبكي',
-            'ماذا تعني عمليًا': 'يمكن ضبطها للعمل بالكامل مع نماذج محلية دون أي حركة شبكة صادرة.',
+            'ماذا تعني عمليًا': 'يمكن ضبطه على النماذج المحلية فقط، ويحجب وضع العزل مسارات الاتصال الصادرة للتطبيق نفسه.',
             'القيد / التحذير': 'فعالية وضع العزل الشبكي ودقة حلقة التحقق هي ادعاءات من الشركة المصنّعة لم تختبرها هذه المراجعة بشكل مستقل.',
           },
           {
             'الميزة': 'بدون تسعير اشتراك',
-            'ماذا تعني عمليًا': 'دفعة واحدة بقيمة 39 دولارًا تغطي جهازًا ثانيًا في خطة Pro/تجارية؛ الاستخدام الشخصي على جهاز واحد مجاني.',
-            'القيد / التحذير': 'حاليًا في اختبار مفتوح مع وصول مجاني للجميع — قد تتغير الأسعار والشروط بعد الاختبار قبل الإتاحة العامة.',
+            'ماذا تعني عمليًا': 'النسخة التجريبية المفتوحة مجانية للاستخدام الشخصي والتجاري بلا اشتراك.',
+            'القيد / التحذير': 'لا تقول الشركة إن كان التطبيق سيبقى مجانيًا بعد الإطلاق الكامل.',
           },
           {
-            'الميزة': '26 أداة وكيل مدمجة',
-            'ماذا تعني عمليًا': 'عمليات الملفات وأوامر الشل والبحث على الويب متاحة للوكيل مباشرة دون إعداد خوادم MCP منفصلة.',
-            'القيد / التحذير': 'مجموعة الأدوات الثابتة أقل قابلية للتوسع من نظام إضافات/MCP مفتوح يضيف فيه أطراف ثالثة أدوات جديدة.',
+            'الميزة': 'أكثر من 34 أداة مع MCP',
+            'ماذا تعني عمليًا': 'أدوات الملفات والصدفة والويب جاهزة، وتضيف خوادم MCP غيرها.',
+            'القيد / التحذير': 'كثرة الأدوات تعني صلاحيات أكثر للمراجعة، وفي وضع Act ينفّذ الوكيل دون طلب موافقة.',
           },
           {
             'الميزة': 'سطح تحرير مألوف',
@@ -2769,10 +2939,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الأداة': 'Continue.dev',
             'الرابط': '[docs.continue.dev](https://docs.continue.dev)',
-            'الشكل': 'إضافة مفتوحة المصدر لـVS Code وبيئات JetBrains',
+            'الشكل': 'إضافة مفتوحة المصدر لـ VS Code وJetBrains، ومستودعها لم يعد يُصان',
             'اختيار النموذج': 'قابلة للإعداد لمزودين محليين (Ollama وLM Studio) أو سحابيين',
             'التصميم المحلي أولاً': 'تعتمد كليًا على المزود المُعدّ؛ لا ميزة عزل شبكي مخصصة',
-            'الفرق الرئيسي': 'تضيف محادثة ذكاء اصطناعي وإكمالاً تلقائيًا إلى محرر تستخدمه بالفعل، بدلاً من استبداله.',
+            'الفرق الرئيسي': 'تضيف الذكاء الاصطناعي لمحررك الحالي. يذكر [مستودعها](https://github.com/continuedev/continue) أن 2.0.0 هو الإصدار الأخير.',
           },
           {
             'الأداة': 'Cline',
@@ -2799,7 +2969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**المطورون الذين يريدون تطبيقًا واحدًا بدلاً من محرر مع طبقة ذكاء اصطناعي منفصلة.** إذا كان الاحتفاظ بمجموعة إضافات VS Code لميزات الذكاء الاصطناعي يمثل عبئًا، فقد تكون بيئة تطوير موحّدة بمحرر ومحادثة ووكيل أبسط في الإعداد والصيانة.',
           '**المطورون الذين يريدون التبديل بين النماذج المحلية والسحابية في نفس المشروع.** يتيح دعم BYOLLM عبر أكثر من 10 إعدادات مسبقة إنشاء نموذج أولي بنموذج سحابي ثم الانتقال إلى نموذج محلي (أو العكس) دون تغيير الأداة.',
           '**الفرق التي تقيّم أدوات محلية أولًا لأسباب تتعلق بالتكلفة أو الخصوصية.** يبقي التشغيل الكامل مع مزود محلي مثل Ollama أو llama.cpp الكود والموجّهات بعيدًا عن خوادم أطراف ثالثة، ويلبي وضع العزل الشبكي الاختياري متطلبات أكثر صرامة لعدم تسريب البيانات.',
-          '**المستخدمون الذين يفضّلون الدفع لمرة واحدة على الاشتراك.** قد يناسب ترخيص Pro/تجاري لمرة واحدة بقيمة 39 دولارًا كما تذكره الشركة المصنّعة، بدلاً من رسوم متكررة، المطورين الذين يريدون تجنب اشتراكات أدوات الذكاء الاصطناعي المستمرة.',
+          '**من لا يريد اشتراكًا.** التطبيق مجاني خلال التجربة المفتوحة وبلا اشتراك، ويحاسبك مزوّد النموذج على استخدام واجهته السحابية.',
           '**المتبنّون الأوائل المرتاحون لتقييم برامج في مرحلة اختبار.** توفر نافذة الاختبار المفتوح الحالية وصولًا مجانيًا، بما في ذلك تجاريًا، لتجربة بيئة التطوير قبل الالتزام بها على المدى الطويل.',
         ],
       },
@@ -2807,11 +2977,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'لمن لا تناسب Bodega One Code',
         items: [
-          '**المطورون الذين يريدون البقاء داخل VS Code نفسه.** Bodega One Code تطبيق منفصل، وليست إضافة لـVS Code — إذا كنت بحاجة إلى إضافة ميزات ذكاء اصطناعي إلى إعداد VS Code الحالي لديك، فإن Continue.dev أو Cline أنسب.',
+          '**المطورون الذين يريدون البقاء داخل VS Code.** Bodega One Code تطبيق مستقل وليس إضافة. إن أردت الذكاء الاصطناعي في VS Code الحالي فـ Cline أنسب.',
           '**الفرق التي تتطلب أدوات مفتوحة المصدر بالكامل من طرف إلى طرف.** طبقة Quality Enforcement Layer والتنسيق الوكيلي مملوكتان، وتُطبَّق رخصة Business Source License على بعض المكونات بعد التوزيع — يجب على الفرق التي تحتاج أن تكون كل طبقة مفتوحة المصدر (كما هو الحال مع Aider أو Continue.dev أو Cline) مراجعة شروط الترخيص أولًا.',
-          '**أي شخص يحتاج إلى تدقيق مستقل لادعاءات حلقة التحقق أو وضع العزل الشبكي قبل الاعتماد عليها.** تنقل هذه المراجعة ما تنشره Bodega One Code حول حلقة التحقق ذات الخطوات الخمس ووضع العزل الشبكي ذي الطبقات التسع؛ لم يخضع أيّ منهما لقياس أداء أو اختبار أمني من PromptQuorum. ينبغي للبيئات الخاضعة للتنظيم أو عالية الأمان إجراء التحقق الخاص بها.',
-          '**المستخدمون الذين يحتاجون سير عمل عبر الطرفية فقط.** Bodega One Code تطبيق رسومي مبني حول محرر؛ يجب على المطورين الذين يفضّلون أداة برمجة زوجية تعتمد على سطر الأوامر أولاً النظر في Aider بدلاً منها.',
-          '**أي شخص يخطط بالاعتماد على أسعار الاختبار المجانية الحالية كضمان طويل الأمد.** الأسعار وشروط الترخيص بعد الاختبار هي نية معلنة من الشركة المصنّعة، وليست ضمانًا تعاقديًا — تحقق من الشروط الحالية على bodegaone.ai قبل وضع ميزانية بناءً عليها.',
+          '**من يحتاج إلى تدقيق مستقل لحلقة التحقق أو وضع العزل قبل الاعتماد عليهما.** تنقل هذه المراجعة ما تنشره الشركة، ولم يقِس PromptQuorum الحلقة ولم يختبر أمان وضع العزل. على البيئات المنظَّمة التحقق بنفسها.',
+          '**من يريد أداة طرفية راسخة مفتوحة المصدر.** صار لـ Bodega One Code نسخة لسطر الأوامر لكن شيفرته خاصة، أما Aider فأداة طرفية مفتوحة المصدر.',
+          '**من يحتاج إلى التزام سعري طويل الأمد.** التطبيق مجاني خلال التجربة المفتوحة، ولا تذكر الشركة شروط ما بعد الإطلاق الكامل.',
         ],
       },
       faq: {
@@ -2832,15 +3002,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل Bodega One Code مجانية؟',
-            a: 'Bodega One Code حاليًا في مرحلة اختبار مفتوح ومجانية للجميع، بما في ذلك الاستخدام التجاري، وفقًا للشركة المصنّعة. بعد الاختبار، الشروط التي تذكرها الشركة المصنّعة هي: مجانية للاستخدام الشخصي على جهاز واحد، ودفعة واحدة بقيمة 39 دولارًا مقابل ترخيص Pro/تجاري يغطي جهازين، دون اشتراك.',
+            a: 'نعم خلال النسخة التجريبية المفتوحة. تقول الشركة إنه مجاني للاستخدام الشخصي والتجاري بلا مفتاح ترخيص ولا فئات ولا حد للأجهزة. ولا تذكر إن كان ذلك سيستمر بعد الإطلاق الكامل المعلن لاحقًا هذا العام. وتدفع لمزوّدي النماذج السحابية مباشرة.',
           },
           {
             q: 'هل Bodega One Code مفتوحة المصدر؟',
-            a: 'ليست كذلك بالكامل. تُطبَّق رخصة Business Source License على بعض المكونات بعد التوزيع، لكن طبقة Quality Enforcement Layer وطبقة التنسيق الوكيلي مملوكتان وستبقيان كذلك. يجب على المطورين الذين يحتاجون أداة برمجة محلية مفتوحة المصدر بالكامل النظر في بدائل مثل Continue.dev أو Cline أو Aider.',
+            a: 'لا. يُطوَّر التطبيق في مستودع خاص. يذكر ملف README في مستودع الإصدارات رخصة Business Source License بعد التوزيع ويبقي Quality Enforcement Layer وتنسيق الوكيل ملكية خاصة، بينما يقول سجل التغييرات إن ترخيص الشيفرة لم يُحسم. للبدائل مفتوحة المصدر انظر Cline أو Aider.',
           },
           {
             q: 'ما المحرر الذي تستخدمه Bodega One Code؟',
-            a: 'تُبنى Bodega One Code على Monaco، نفس مكوّن المحرر مفتوح المصدر الذي يستخدمه Visual Studio Code، وتضيف إكمالًا تلقائيًا بمفتاح Tab وتكاملًا مع Git و26 أداة مدمجة لعمليات الملفات وأوامر الشل والبحث على الويب متاحة للوكيل.',
+            a: 'يعتمد Bodega One Code على Monaco، المكوّن مفتوح المصدر نفسه في Visual Studio Code، ويضيف الإكمال بمفتاح Tab وتكامل Git وأكثر من 34 أداة مدمجة للوكيل.',
           },
           {
             q: 'ما هي حلقة التحقق ذات الخطوات الخمس؟',
@@ -2848,15 +3018,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما وضع العزل الشبكي في Bodega One Code؟',
-            a: 'وضع العزل الشبكي هو إعداد تصفه Bodega One Code بأنه يطبّق 9 طبقات من التحكم في الشبكة لمنع جميع الاتصالات الصادرة، مخصص للمطورين الذين يحتاجون إلى تشغيل بيئة التطوير دون اتصال بالكامل. لم تختبر PromptQuorum بشكل مستقل مدى اكتمال منع الطبقات التسع لحركة المرور الصادرة — تحقق من ذلك بنفسك لأي بيئة ذات متطلب حقيقي بعدم تسريب البيانات.',
+            a: 'وضع العزل إعداد تقول الشركة إنه يفحص 27 مسارًا للشبكة (beta.55) لحجب الاتصالات الصادرة. وهو لا ينشئ قواعد جدار حماية، ولم يختبره PromptQuorum، فتحقق بنفسك إن كان خروج البيانات ممنوعًا.',
           },
           {
             q: 'كيف تقارن Bodega One Code بـContinue.dev أو Cline أو Aider؟',
-            a: 'Continue.dev وCline إضافتان مفتوحتا المصدر تضيفان محادثة ذكاء اصطناعي أو إكمالًا تلقائيًا أو وكيلًا مستقلًا إلى تثبيت VS Code (أو JetBrains) موجود. Aider أداة برمجة زوجية بالذكاء الاصطناعي مفتوحة المصدر تعمل عبر الطرفية، دون محرر مدمج. أما Bodega One Code فهي تطبيق مستقل ومنفصل يجمع المحرر نفسه مع المحادثة والوكيل، وطبقة Quality Enforcement Layer المركزية فيها والتنسيق الوكيلي مملوكتان بدلاً من كونهما مفتوحَي المصدر.',
+            a: 'Cline إضافة وكيل مفتوحة المصدر لـ VS Code ولها نسخة لسطر الأوامر. وContinue.dev إضافة مفتوحة المصدر لم يعد مستودعها يُصان بنشاط. وAider أداة طرفية مفتوحة المصدر. أما Bodega One Code فتطبيق مستقل مغلق المصدر يجمع المحرر والمحادثة والوكيل.',
           },
           {
             q: 'هل يمكنني استخدام Bodega One Code دون اتصال بالكامل؟',
-            a: 'نعم، إذا أعددتها لاستخدام مزود محلي (Ollama أو LM Studio أو llama.cpp أو vLLM أو LocalAI أو KoboldCpp أو GPT4All أو MLX أو Jan) وفعّلت وضع العزل الشبكي، الذي تصفه Bodega One Code بأنه يمنع اتصالات الشبكة الصادرة عبر 9 طبقات تحكم. يتطلب استخدام مزود سحابي (OpenAI أو Anthropic أو Groq أو Together AI أو OpenRouter) اتصالاً بالإنترنت بغض النظر عن هذا الإعداد.',
+            a: 'نعم، باستخدام نموذج محلي (مثلًا عبر Ollama أو LM Studio أو llama.cpp أو vLLM أو Jan) وتفعيل وضع العزل الذي تقول الشركة إنه يحجب اتصالات التطبيق الصادرة عبر 27 طبقة (beta.55). النماذج السحابية تحتاج الإنترنت وتُرفض أثناء العزل.',
+          },
+          {
+            q: 'هل يدعم Bodega One Code بروتوكول MCP؟',
+            a: 'نعم. تذكر وثائق الشركة أن أدوات خوادم MCP (Model Context Protocol) المتصلة تُسجَّل مع الأدوات المدمجة، ويرفض وضع العزل خوادم MCP البعيدة أو المعتمدة على الشبكة.',
+          },
+          {
+            q: 'على أي أنظمة يعمل Bodega One Code؟',
+            a: 'تذكر [صفحة التنزيل](https://bodegaone.ai/download) نظام Windows 10 أو أحدث (64 بت) وmacOS 12 أو أحدث (Apple Silicon وIntel) وLinux (بصيغة AppImage أو .deb). الحد الأدنى للذاكرة 8 GB، و16–32 GB لتشغيل مريح للوكيل مع نماذج محلية متوسطة، و10 GB مساحة قرص حرة.',
+          },
+          {
+            q: 'هل يرسل Bodega One Code بيانات قياس أو يتطلب حسابًا؟',
+            a: 'تقول وثائق الشركة إنه لا توجد تحليلات استخدام ولا تقارير أعطال. تطلب النسخ التجريبية بريدًا إلكترونيًا في شاشة التفعيل وتضيفه إلى القائمة البريدية للتجربة، ووضع العزل يعطّل ذلك. ومع نموذج سحابي تُرسَل أوامرك وسياق الشيفرة إلى ذلك المزوّد.',
           },
         ],
       },
@@ -2864,7 +3046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم النهائي',
         content:
-          'تسد الفكرة المركزية لـBodega One Code — تطبيق محلي واحد يجمع بين المحرر والمحادثة بالذكاء الاصطناعي ووكيل مستقل، مع ترك اختيار مزود النموذج بالكامل للمطور — فجوة حقيقية بين بيئات تطوير الذكاء الاصطناعي المرتبطة بمزود واحد والإضافات البسيطة التي يتعين فيها تجميع إعداد المزود الخاص بك بنفسك. قائمة مزودي BYOLLM واسعة، وتغطي أهم بيئات التشغيل المحلية (Ollama وLM Studio وllama.cpp وvLLM وLocalAI وKoboldCpp وGPT4All وMLX وJan) وأهم واجهات البرمجة السحابية (OpenAI وAnthropic وGroq وTogether AI وOpenRouter) في مكان واحد، ونموذج التسعير — استخدام شخصي مجاني إضافة إلى رسوم لمرة واحدة قدرها 39 دولارًا لجهاز ثانٍ، دون اشتراك — واضح ومباشر. أما الميزتان اللتان تميّزان المنتج أكثر من غيرهما، حلقة التحقق ذات الخطوات الخمس ووضع العزل الشبكي ذو الطبقات التسع، فهما ادعاءان من الشركة المصنّعة وليسا عناصر خضعت لقياس أداء مستقل هنا — تعامل معهما كادعاءات يجب التحقق منها مقابل متطلبات مشروعك وشبكتك الخاصة، لا كضمانات. المطورون الذين يريدون بيئة تطوير موحّدة ويرتاحون لطبقة Quality Enforcement Layer مملوكة ينبغي تجربتها خلال الاختبار المفتوح المجاني الحالي؛ أما من يحتاج إلى مكدس مفتوح المصدر بالكامل، أو يريد الاستمرار في العمل داخل VS Code نفسه، فإن Continue.dev أو Cline أو Aider تخدمه بشكل أفضل.',
+          'الفكرة الأساسية في Bodega One Code هي تطبيق محلي واحد يضم المحرر ومحادثة الذكاء الاصطناعي ووكيلًا مستقلًا مع ترك اختيار مزوّد النموذج للمطور، وهي تناسب من لا يريد تجميع ذلك من إضافات. تغطي القائمة أهم البيئات المحلية والواجهات السحابية، وتوسّع خوادم MCP الأدوات، والتطبيق مجاني خلال التجربة المفتوحة حتى للاستخدام التجاري. أما حلقة التحقق ووضع العزل ذو الطبقات الـ27 فوصف من الشركة لم يختبره PromptQuorum، والشيفرة خاصة، وشروط ما بعد الإطلاق غير معلنة. من يقبل ذلك يمكنه تجربته، ومن يريد حلًا مفتوح المصدر أو البقاء في VS Code فالأنسب له Cline أو Aider.',
       },
       sources: {
         id: 'sources',
@@ -2873,6 +3055,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[الموقع الرسمي لـBodega One Code](https://bodegaone.ai) — نظرة عامة على المنتج، وقائمة مزودي BYOLLM، وشروط التسعير والترخيص.',
           '[Bodega One Code (www)](https://www.bodegaone.ai) — موقع منتج معكوس.',
           '[إصدارات Bodega One Code على GitHub](https://github.com/BodegaoneAI/bodegaone-releases) — ملاحظات الإصدار وتاريخ عمليات البناء.',
+          'صفحتا [الأسعار](https://bodegaone.ai/pricing) و[التنزيل](https://bodegaone.ai/download) لـ Bodega One Code — شروط التجربة والمنصات ومتطلبات النظام.',
+          '[الوثائق](https://bodegaone.ai/docs) و[صفحة العزل](https://bodegaone.ai/air-gap) و[سجل التغييرات](https://bodegaone.ai/changelog) — الأدوات والتحقق ووضع العزل وتاريخ الإصدارات.',
         ],
       },
       relatedReading: {
@@ -2894,7 +3078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/bodega-one-code-review-2026-hero-ko.webp',
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-09-03',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-03-03',
     educationalLevel: 'Intermediate',
     audience: '단일 공급업체에 종속되지 않고 직접 LLM 제공업체를 선택할 수 있는 로컬 우선 AI 코딩 IDE를 검토 중인 개발자',
@@ -2916,7 +3100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'bodega one code vs cursor',
     ],
     leadAnswerBlock:
-      '**Bodega One Code는 코드 편집기, AI 채팅, 자율 코딩 에이전트를 하나의 로컬 애플리케이션으로 결합하고, 단일 제공업체에 종속되지 않고 어떤 LLM을 사용할지 직접 선택하고 싶은 경우 검토할 가치가 있습니다.** 이 IDE는 10개가 넘는 제공업체 사전 설정을 통해 BYOLLM(직접 LLM 가져오기)을 지원합니다——로컬 추론용으로 Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX, Jan, 클라우드 모델용으로 OpenAI, Anthropic, Groq, Together AI, OpenRouter——그리고 Bodega One Code에 따르면 앱을 재시작하지 않고도 제공업체 간 전환이 가능합니다. 현재 공개 베타 중이며 상업적 용도를 포함해 무료로 사용할 수 있습니다. 베타 종료 후에도 1대 기기에서의 개인 사용은 계속 무료이며, 39달러 일회성 결제로 두 번째 기기를 추가할 수 있고 구독은 없습니다.',
+      '**코드 편집기, AI 채팅, 자율 코딩 에이전트를 하나의 로컬 앱으로 쓰면서 어떤 LLM을 사용할지 직접 고르고 싶다면 Bodega One Code를 검토할 만합니다.** Ollama, LM Studio, llama.cpp, vLLM 같은 로컬 런타임과 OpenAI, Anthropic 같은 클라우드 API를 지원하는 BYOLLM 방식이며, 제조사에 따르면 재시작 없이 제공업체를 바꿀 수 있습니다. 현재 오픈 베타이고, [제조사 가격 페이지](https://bodegaone.ai/pricing)는 개인·상업 용도 모두 무료이며 라이선스 키, 등급, 기기 수 제한이 없다고 밝힙니다. 정식 출시 후에도 무료인지는 명시하지 않습니다.',
     quickAnswerTop: {
       en: {
         question: 'Should I use Bodega One Code for local-first AI coding?',
@@ -2925,12 +3109,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM: 10+ provider presets, including Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX, and Jan.',
           'Bodega One Code states providers can be switched without restarting the IDE.',
-          'Monaco-based editor, tab autocomplete, Git integration, and 26 built-in tools for file operations, shell commands, and web search.',
-          'Vendor-described 5-step verification loop (syntax, type checks, tests) runs after every agent change, and a 9-layer air-gap mode is offered for offline use — neither has been independently benchmarked by PromptQuorum.',
-          'Free for personal use on one machine; a one-time $39 license covers a second machine (no subscription). Currently in open beta, free for everyone including commercial use during the beta.',
-          'Licensing is proprietary: a Business Source License applies to some components after distribution, and the Quality Enforcement Layer plus agentic orchestration stay proprietary.',
+          'Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.',
+          'Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.',
+          'Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.',
+          'Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
       ko: {
         question: '로컬 우선 AI 코딩에 Bodega One Code를 사용해야 할까요?',
@@ -2939,17 +3123,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'BYOLLM: Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX, Jan을 포함한 10개 이상의 제공업체 사전 설정.',
           'Bodega One Code에 따르면 IDE를 재시작하지 않고도 제공업체를 전환할 수 있습니다.',
-          'Monaco 기반 에디터, Tab 자동완성, Git 통합, 파일 작업·셸 명령·웹 검색을 위한 26개의 내장 도구.',
-          '제조사가 설명하는 5단계 검증 루프(문법, 타입 검사, 테스트)가 에이전트가 변경할 때마다 실행되고, 오프라인 사용을 위한 9계층 에어갭 모드가 제공되지만, 둘 다 PromptQuorum이 독립적으로 검증한 것은 아닙니다.',
-          '1대 기기에서 개인 사용은 무료. 39달러 일회성 라이선스로 두 번째 기기 커버(구독 없음). 현재 공개 베타 중이며 상업적 용도를 포함해 베타 기간 동안 모두에게 무료.',
-          '라이선스는 전반적으로 독점 소프트웨어입니다. 배포 후 일부 구성 요소에는 Business Source License가 적용되며, Quality Enforcement Layer와 에이전트 오케스트레이션은 독점 상태로 유지됩니다.',
+          'Monaco 기반 편집기, Tab 자동완성, Git 연동, MCP 서버 지원, 제조사 문서 기준 34개 이상의 내장 에이전트 도구.',
+          '제조사가 설명하는 검증 루프(컴파일 확인, 테스트, 수정)와 27계층 에어갭 모드(beta.55). PromptQuorum은 둘 다 테스트하지 않았습니다.',
+          '오픈 베타 기간에는 개인·상업 용도 모두 무료이며 라이선스 키와 구독이 없습니다. 클라우드 API 비용은 각 제공업체에 지불합니다.',
+          '비공개 소스입니다. 비공개 저장소에서 개발되며, 변경 내역에 따르면 소스 라이선스 방식은 아직 결정 중입니다.',
         ],
-        updatedDate: '2026-09-03',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
       { label: '요약', anchor: 'tldr' },
       { label: 'Bodega One Code란?', anchor: 'what-is-bodega-one-code' },
+      { label: '최신 버전과 요구 사항', anchor: 'latest-version' },
       { label: '어떤 LLM 제공업체를 지원하나요?', anchor: 'byollm-providers' },
       { label: '에디터에는 무엇이 포함되나요?', anchor: 'editor-and-tooling' },
       { label: '검증 루프란 무엇인가요?', anchor: 'quality-enforcement-loop' },
@@ -2983,11 +3168,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '코드 편집기, AI 채팅, 자율 코딩 에이전트를 하나의 로컬 애플리케이션에 결합하며 "직접 LLM 가져오기"(BYOLLM)를 중심으로 구축됨.',
           '10개 이상의 제공업체 사전 설정: Ollama, LM Studio, OpenAI, Anthropic, Groq, Together AI, OpenRouter, vLLM, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX, Jan.',
           '제조사에 따르면 애플리케이션을 재시작하지 않고도 제공업체를 전환할 수 있음.',
-          'Monaco 기반 에디터(VS Code를 구동하는 것과 동일한 오픈소스 에디터 구성 요소), Tab 자동완성, Git 통합, 파일 작업·셸 명령·웹 검색을 아우르는 26개의 내장 도구.',
+          'Monaco 기반 편집기(VS Code에 쓰이는 오픈소스 컴포넌트), Tab 자동완성, Git 연동, MCP 서버 지원, 34개 이상의 내장 에이전트 도구.',
           '제조사가 설명하는 5단계 검증 루프가 에이전트가 변경할 때마다 실행됨: 변경 사항이 완료로 표시되기 전에 문법 검사, 타입 검사, 테스트를 거침.',
-          'Bodega One Code에 따르면 에어갭 모드는 9개의 독립된 네트워크 강제 계층을 사용해 아웃바운드 연결을 차단하며, 완전 오프라인 운영이 필요한 사용 사례를 위한 것임.',
-          '1대 기기에서 개인 사용은 무료. 39달러 일회성 Pro/상업용 라이선스로 두 번째 기기 추가(구독 없음). 현재 공개 베타 중이며 상업적 용도를 포함해 모두에게 무료.',
-          '전반적으로 독점 라이선스——배포 후 일부 구성 요소에 Business Source License가 적용되며, Quality Enforcement Layer와 에이전트 오케스트레이션은 독점 상태로 유지됨.',
+          'Bodega One Code에 따르면 에어갭 모드는 27개 계층(beta.55)으로 앱의 외부 네트워크 경로를 차단합니다.',
+          '오픈 베타 기간에는 개인·상업 용도 모두 무료입니다. 라이선스 키, 등급, 기기 제한, 구독이 없습니다.',
+          '비공개 소스입니다. 릴리스 저장소 README는 배포 후 Business Source License를 언급하지만, 변경 내역은 소스 라이선스를 결정 중이라고 밝힙니다.',
         ],
         callouts: [
           {
@@ -3005,12 +3190,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '이 제품은 bodegaone.ai(www.bodegaone.ai에서도 접근 가능)를 통해 배포되며, 릴리스 빌드는 GitHub([github.com/BodegaoneAI/bodegaone-releases](https://github.com/BodegaoneAI/bodegaone-releases))에서 추적됩니다.',
         ],
       },
+      requirements: {
+        id: 'latest-version',
+        title: '현재 버전은 무엇이며 무엇이 필요합니까?',
+        content: [
+          '**최신 릴리스는 2026년 12월 11일에 공개된 v1.0.0-beta.55입니다**([GitHub 릴리스](https://github.com/BodegaoneAI/bodegaone-releases/releases)). 업데이트가 잦으며 아직 베타입니다.',
+          'Windows 10 이상(64비트), macOS 12 이상, Linux에서 실행됩니다. 제조사는 최소 RAM 8 GB, 중간 크기 로컬 모델에는 16–32 GB, 여유 디스크 10 GB를 제시합니다. GPU는 필수가 아니지만 CPU만으로는 작은 모델이 적합합니다.',
+        ],
+      },
       byollmProviders: {
         id: 'byollm-providers',
         itemHeadings: true,
         title: 'Bodega One Code는 어떤 LLM 제공업체를 지원하나요?',
         content: [
-          '**Bodega One Code에는 로컬 추론 런타임과 클라우드 API를 모두 아우르는 10개가 넘는 내장 제공업체 사전 설정이 포함되어 있습니다.** 사전 설정을 선택하면 에디터, 채팅, 에이전트가 해당 제공업체를 가리키게 됩니다. Bodega One Code에 따르면 활성 제공업체는 애플리케이션을 재시작하지 않고도 변경할 수 있습니다.',
+          '**Bodega One Code에는 로컬 런타임과 클라우드 API 제공업체 프리셋이 내장되어 있으며, 변경 내역은 beta.38 시점에 36개로 집계했습니다.** 프리셋을 선택하면 편집기, 채팅, 에이전트가 해당 제공업체를 사용하고, 제조사에 따르면 재시작이 필요 없습니다. OpenAI 호환 엔드포인트를 직접 추가할 수도 있습니다.',
         ],
         columns: ['제공업체', '카테고리', '설명'],
         rows: [
@@ -3029,7 +3222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '제공업체': 'Together AI', '카테고리': '클라우드 API', '설명': '공유 클라우드 인프라에서 오픈 모델 카탈로그를 제공하는 호스팅형 추론 API.' },
           { '제공업체': 'OpenRouter', '카테고리': '클라우드 API', '설명': '하나의 엔드포인트와 키를 통해 여러 기반 모델 제공업체로 요청을 중계하는 호스팅형 API 라우터.' },
         ],
-        note: '제공업체 사전 설정과 기본값은 Bodega One Code 릴리스마다 변경될 수 있습니다. 특정 사전 설정이 설치한 버전에서 여전히 사용 가능하다고 가정하기 전에 github.com/BodegaoneAI/bodegaone-releases의 릴리스 노트와 bodegaone.ai의 최신 제공업체 목록을 확인하세요.',
+        note: '표는 일부만 보여 줍니다. 이후 추가된 프리셋에는 xAI, Cerebras, SambaNova, DeepInfra, Novita, Nebius, TabbyAPI, SGLang 등이 있습니다([변경 내역](https://bodegaone.ai/changelog)). 목록은 버전에 따라 달라질 수 있습니다.',
       },
       editorTooling: {
         id: 'editor-and-tooling',
@@ -3040,25 +3233,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Tab 자동완성** — 입력하는 동안 트리거되는 인라인, 모델 기반 코드 완성으로, Copilot 스타일 도구의 완성 기능과 개념적으로 유사함.',
           '**Git 통합** — 별도의 터미널이나 Git 클라이언트 없이 IDE 내에서 소스 제어 작업을 사용할 수 있음.',
-          '**26개의 내장 도구** — 에이전트는 파일 작업(읽기, 쓰기, 프로젝트 전체 검색), 셸 명령 실행, 웹 검색을 아우르는 고정된 도구 세트에 접근할 수 있으며, 코딩 작업을 완료하는 과정에서 이를 호출할 수 있음.',
+          '**34개 이상의 내장 도구** — 제조사 문서에는 파일 작업, 셸 명령, 웹 검색, 메모리 등의 도구가 있으며 에이전트가 작업 중에 호출할 수 있습니다.',
           '**같은 애플리케이션 안의 채팅과 에이전트** — 질문을 위한 채팅 인터페이스와 여러 단계에 걸친 변경을 수행하는 자율 에이전트가 모두 같은 앱 안에서 실행되며 같은 설정된 LLM 제공업체를 사용할 수 있음.',
+          '**MCP, CLI, 병렬 에이전트** — MCP 서버로 도구를 추가할 수 있고 명령줄 버전(Bodega One Code CLI)도 있습니다. 하위 에이전트는 프로젝트의 별도 사본에서 작업하며 변경 사항은 검토를 기다립니다.',
         ],
       },
       qualityEnforcement: {
         id: 'quality-enforcement-loop',
         title: '5단계 검증 루프란 무엇인가요?',
         content: [
-          '**Bodega One Code는 에이전트가 수행한 모든 변경 사항이 완료로 표시되기 전에 거치는 5단계 검증 루프를 설명하며, 문법 검사, 타입 검사, 테스트를 포함합니다.** 이는 제조사 스스로가 자사의 Quality Enforcement Layer를 설명한 것이며, PromptQuorum은 그 정확도, 오탐률, 작업 완료 시간에 미치는 영향을 독립적으로 측정하지 않았습니다.',
+          '**Bodega One Code는 에이전트가 작성한 코드를 컴파일·테스트 명령으로 확인하는 검증 루프인 Quality Enforcement Layer(QEL)를 설명합니다.** [제조사 문서](https://bodegaone.ai/docs/code/qel-verification)에 따르면 요청에서 체크리스트를 만들고 결과에 점수를 매긴 뒤, 지원 언어에서 컴파일과 테스트를 실행하고 점수가 낮으면 수정 지시를 보냅니다. PromptQuorum은 정확도, 오탐, 작업 시간 영향을 측정하지 않았습니다.',
           '제조사의 설명에 따른 실질적인 의미는, 에이전트가 깨진 문법, 타입 오류, 실패하는 테스트를 스스로 감지할 것으로 기대된다는 점이며, 이 검증을 나중에 개발자에게 전적으로 맡기지 않는다는 것입니다. 실제로 이것이 성립하는지는 프로젝트의 언어, 테스트 커버리지, 설정에 따라 달라지며, 이 리뷰에서는 이를 직접 테스트하지 않았습니다.',
-          'Quality Enforcement Layer와 그것을 둘러싼 에이전트 오케스트레이션은 Bodega One Code의 독점 구성 요소이며, 배포 후 코드베이스의 다른 부분에 Business Source License가 적용되더라도 오픈소스 릴리스의 일부가 아닙니다.',
+          'Quality Enforcement Layer와 에이전트 오케스트레이션은 독점 구성 요소입니다. 도구 체인이 없으면 중립으로 처리되고 검증 수단이 없는 언어는 미검증으로 표시되므로, 통과가 보장을 뜻하지는 않습니다.',
         ],
       },
       airGap: {
         id: 'air-gap-mode',
         title: '에어갭 모드는 어떻게 작동하나요?',
         content: [
-          '**Bodega One Code는 제조사에 따르면 모든 아웃바운드 연결을 차단하기 위해 9개의 독립된 네트워크 강제 계층을 적용하는 에어갭 모드를 제공하며, IDE를 완전히 오프라인으로 실행해야 하는 개발자를 위한 것입니다.** 이는 코드, 프롬프트, 프로젝트 데이터가 로컬 머신을 절대 벗어나서는 안 되는 시나리오, 예를 들어 클라우드 폴백을 활성화하지 않은 완전 로컬 제공업체(Ollama, llama.cpp, LocalAI)를 사용하는 경우를 염두에 둔 것입니다.',
-          'PromptQuorum은 9개 계층이 어떻게 구현되어 있는지 독립적으로 검증하지 않았으며, 모든 아웃바운드 경로를 차단하는 효과도 테스트하지 않았습니다. 진정한 에어갭 요구 사항(규제 데이터, 기밀 환경, 데이터 유출 금지 계약 조항)이 있는 개발자는 기능 이름만 믿기보다 외부 방화벽이나 네트워크 모니터 등을 사용해 스스로 네트워크 동작을 검증해야 합니다.',
+          '**Bodega One Code의 에어갭 모드는 제조사에 따르면 27개의 네트워크 경로(beta.55)를 각각 점검하며, 웹 도구, 업데이트 확인, 클라우드 모델, Git push, 원격 MCP 서버가 포함됩니다.** 코드와 프롬프트가 기기에 남아야 하는 작업용이므로 모델 엔드포인트는 로컬(Ollama, LM Studio, llama.cpp 등)이어야 합니다.',
+          'PromptQuorum은 이 계층들을 테스트하지 않았습니다. 제조사도 이 모드가 운영체제 방화벽 규칙을 설정하지 않고, 셸의 네트워크 명령은 패턴으로 차단해 스스로 다운로드하는 스크립트는 잡지 못하며, 증명 기록은 증거일 뿐 입증은 아니라고 설명합니다([에어갭 페이지](https://bodegaone.ai/air-gap)). 외부 전송이 절대 안 되는 환경이라면 방화벽이나 네트워크 모니터로 직접 확인하십시오.',
         ],
       },
       licensingPricing: {
@@ -3066,15 +3260,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Bodega One Code의 비용과 라이선스는 어떻게 되나요?',
         content: [
-          '**Bodega One Code는 현재 공개 베타 중이며, 제조사에 따르면 베타 기간 동안 상업적 용도를 포함해 모두에게 무료입니다.** 아래 가격은 제조사가 베타 종료 후 적용된다고 명시한 내용입니다.',
+          '**Bodega One Code는 오픈 베타 상태이며, 제조사에 따르면 개인·상업 용도 모두 무료입니다.** 라이선스 키, 계정 등급, 기기 제한은 명시되어 있지 않습니다. 클라우드 모델 API 비용은 해당 제공업체가 청구합니다. 일부 디렉터리에는 39달러 일회성 Pro 가격이 남아 있지만, [변경 내역](https://bodegaone.ai/changelog)에 따르면 이 문구는 beta.39에서 삭제되었습니다.',
         ],
         columns: ['플랜', '가격', '기기 수', '비고'],
         rows: [
-          { '플랜': '개인용', '가격': '무료', '기기 수': '1대', '비고': '제조사가 명시한 조건에 따른 개인, 비상업적 사용.' },
-          { '플랜': 'Pro / 상업용', '가격': '39달러 일회성 결제', '기기 수': '2대', '비고': '제조사가 명시한 가격에 따른 일회성 결제, 구독 없음.' },
-          { '플랜': '공개 베타(현재)', '가격': '무료', '기기 수': '베타 기간 중 제한 없음', '비고': '공개 베타가 활성화되어 있는 동안 상업적 용도를 포함해 모두에게 무료.' },
+          { '플랜': '오픈 베타(현재)', '가격': '무료', '기기 수': '제한 명시 없음', '비고': '개인·상업 사용, 라이선스 키 불필요' },
+          { '플랜': '정식 출시 후', '가격': '명시 없음', '기기 수': '명시 없음', '비고': '제조사는 올해 후반 정식 출시를 예고' },
         ],
-        note: '라이선스는 전반적으로 독점 소프트웨어입니다. 배포 후 코드베이스의 일부 구성 요소에는 Business Source License가 적용되며, Quality Enforcement Layer와 에이전트 오케스트레이션 계층은 라이선스 등급과 무관하게 독점 상태로 유지됩니다. 베타 조건과 가격이 변경될 수 있으므로, 구매 전에 bodegaone.ai에서 현재 가격, 베타 상태, 라이선스 조건을 직접 확인하세요.',
+        note: '앱은 비공개 소스입니다. 변경 내역이 밝힌 제한은 재배포, 재판매, 브랜드 변경 금지뿐이며 소스 라이선스는 결정 중입니다. 베타 조건은 바뀔 수 있으므로 [bodegaone.ai](https://bodegaone.ai/pricing)에서 확인하십시오.',
       },
       tradeOffs: {
         id: 'tradeoffs',
@@ -3094,18 +3287,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '장점': '에어갭 옵션이 있는 로컬 우선',
-            '실제 의미': '아웃바운드 네트워크 트래픽 없이 완전히 로컬 모델에 대해서만 작동하도록 구성할 수 있음.',
+            '실제 의미': '로컬 모델만 사용하도록 설정할 수 있고, 에어갭 모드가 앱 자체의 외부 경로를 차단합니다.',
             '제약 / 유의점': '에어갭 모드의 효과와 검증 루프의 정확도는 제조사의 주장이며, 이 리뷰에서 독립적으로 테스트하지 않았음.',
           },
           {
             '장점': '구독형 가격 없음',
-            '실제 의미': 'Pro/상업용 플랜에서 39달러 일회성 결제로 두 번째 기기를 커버하며, 1대 기기의 개인 사용은 무료.',
-            '제약 / 유의점': '현재 공개 베타 중이며 모두에게 무료 접근이 제공되지만, 정식 출시 전에 베타 이후 가격과 조건이 바뀔 수 있음.',
+            '실제 의미': '오픈 베타는 개인·상업 용도 모두 무료이며 구독이 없습니다.',
+            '제약 / 유의점': '정식 출시 후에도 무료인지는 제조사가 밝히지 않았습니다.',
           },
           {
-            '장점': '26개의 내장 에이전트 도구',
-            '실제 의미': '별도의 MCP 서버를 설정하지 않아도 파일 작업, 셸 명령, 웹 검색을 에이전트가 기본으로 사용할 수 있음.',
-            '제약 / 유의점': '고정된 도구 세트는 서드파티가 새로운 도구를 추가할 수 있는 개방형 플러그인/MCP 생태계보다 확장성이 낮음.',
+            '장점': '34개 이상의 도구와 MCP',
+            '실제 의미': '파일, 셸, 웹 도구를 바로 쓸 수 있고 MCP 서버로 더 추가할 수 있습니다.',
+            '제약 / 유의점': '도구가 많을수록 확인할 권한도 늘며, Act 모드에서는 승인 없이 실행됩니다.',
           },
           {
             '장점': '익숙한 편집 환경',
@@ -3131,10 +3324,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '도구': 'Continue.dev',
             '링크': '[docs.continue.dev](https://docs.continue.dev)',
-            '형태': 'VS Code 및 JetBrains IDE용 오픈소스 확장 프로그램',
+            '형태': 'VS Code·JetBrains용 오픈소스 확장, 저장소는 유지보수 종료',
             '모델 선택': '로컬(Ollama, LM Studio) 또는 클라우드 제공업체로 설정 가능',
             '로컬 우선 설계': '전적으로 설정된 제공업체에 의존하며 전용 에어갭 기능은 없음',
-            '핵심 차이': '이미 사용 중인 에디터에 AI 채팅과 자동완성을 추가하는 것으로, 에디터를 대체하지는 않음.',
+            '핵심 차이': '기존 편집기에 AI를 더합니다. [저장소](https://github.com/continuedev/continue)는 2.0.0이 마지막 버전이라고 밝힙니다.',
           },
           {
             '도구': 'Cline',
@@ -3161,7 +3354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**에디터에 별도의 AI 계층을 더하는 대신 하나의 앱을 원하는 개발자.** AI 기능을 위해 VS Code 확장 프로그램 스택을 유지하는 것이 번거롭다면, 에디터·채팅·에이전트가 통합된 IDE가 설정과 유지 관리가 더 간단할 수 있습니다.',
           '**같은 프로젝트에서 로컬 모델과 클라우드 모델을 오가고 싶은 개발자.** 10개 이상의 사전 설정에 걸친 BYOLLM 지원 덕분에 클라우드 모델로 프로토타입을 만들고 도구를 바꾸지 않고도 로컬 모델로(또는 그 반대로) 이동할 수 있습니다.',
           '**비용이나 프라이버시 때문에 로컬 우선 도구를 검토하는 팀.** Ollama나 llama.cpp 같은 로컬 제공업체로만 완전히 운영하면 코드와 프롬프트가 제3자 서버에 노출되지 않으며, 선택적 에어갭 모드는 더 엄격한 데이터 유출 금지 요구 사항을 겨냥합니다.',
-          '**구독보다 일회성 결제를 선호하는 사용자.** 반복되는 요금이 아니라 명시된 39달러 일회성 Pro/상업용 라이선스는 지속적인 AI 도구 구독을 피하고 싶은 개발자에게 맞을 수 있습니다.',
+          '**구독을 원하지 않는 사용자.** 오픈 베타 동안 무료이고 구독이 없으며, 클라우드 API 사용료는 모델 제공업체가 청구합니다.',
           '**베타 소프트웨어 평가에 익숙한 얼리어답터.** 현재의 공개 베타 기간에는 상업적 용도를 포함해 무료로 접근할 수 있어, 장기적으로 도입을 결정하기 전에 IDE를 테스트할 수 있습니다.',
         ],
       },
@@ -3169,11 +3362,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Bodega One Code가 적합하지 않은 사람',
         items: [
-          '**VS Code 자체 안에 머무르고 싶은 개발자.** Bodega One Code는 VS Code 확장 프로그램이 아니라 별도의 애플리케이션입니다——기존 VS Code 설정에 AI 기능을 추가해야 한다면 Continue.dev나 Cline이 더 적합합니다.',
+          '**VS Code를 계속 쓰려는 개발자.** Bodega One Code는 VS Code 확장이 아닌 별도 앱입니다. 기존 VS Code에 AI를 더하려면 Cline이 더 적합합니다.',
           '**처음부터 끝까지 완전히 오픈소스인 도구가 필요한 팀.** Quality Enforcement Layer와 에이전트 오케스트레이션은 독점 소프트웨어이며, 배포 후 일부 구성 요소에는 Business Source License가 적용됩니다——모든 계층이 오픈소스여야 하는 팀(Aider, Continue.dev, Cline처럼)은 먼저 라이선스 조건을 검토해야 합니다.',
-          '**신뢰하기 전에 검증 루프나 에어갭 모드에 대한 주장을 독립적으로 감사해야 하는 사람.** 이 리뷰는 Bodega One Code가 공개한 5단계 검증 루프와 9계층 에어갭 모드에 대한 내용을 전달할 뿐이며, 둘 다 PromptQuorum이 벤치마크하거나 보안 테스트를 수행하지 않았습니다. 규제 대상 또는 고보안 환경에서는 자체적으로 검증해야 합니다.',
-          '**터미널 전용 워크플로가 필요한 사용자.** Bodega One Code는 에디터를 중심으로 구축된 GUI 애플리케이션입니다——커맨드라인 중심의 페어 프로그래밍 도구를 선호하는 개발자는 대신 Aider를 검토해야 합니다.',
-          '**현재의 무료 베타 가격을 장기적인 보장으로 여기고 계획을 세우는 사람.** 베타 이후 가격과 라이선스 조건은 제조사가 밝힌 의도일 뿐 계약상의 보장이 아닙니다——이를 근거로 예산을 세우기 전에 bodegaone.ai에서 현재 조건을 확인하세요.',
+          '**검증 루프나 에어갭 설명에 대한 독립 감사가 먼저 필요한 사람.** 이 리뷰는 Bodega One Code의 공개 내용을 전하며, PromptQuorum은 루프를 벤치마크하거나 에어갭 모드의 보안을 테스트하지 않았습니다. 규제 환경에서는 직접 검증해야 합니다.',
+          '**검증된 오픈소스 터미널 도구를 원하는 개발자.** Bodega One Code에도 명령줄 버전이 있지만 소스는 비공개입니다. Aider는 오픈소스 터미널 도구입니다.',
+          '**장기 가격 약속이 필요한 사람.** 오픈 베타에서는 무료지만 정식 출시 후 조건은 밝혀지지 않았습니다.',
         ],
       },
       faq: {
@@ -3194,15 +3387,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Bodega One Code는 무료인가요?',
-            a: '제조사에 따르면 Bodega One Code는 현재 공개 베타 중이며 상업적 용도를 포함해 모두에게 무료입니다. 베타 이후 제조사가 명시한 조건은 다음과 같습니다: 1대 기기에서의 개인 사용은 계속 무료이며, 두 대의 기기를 커버하는 Pro/상업용 라이선스는 39달러 일회성 결제이고 구독은 없습니다.',
+            a: '네, 오픈 베타 기간에는 무료입니다. 제조사는 개인·상업 용도 모두 무료이며 라이선스 키, 등급, 기기 제한이 없다고 밝힙니다. 올해 후반으로 예고한 정식 출시 후에도 같은지는 말하지 않습니다. 클라우드 모델 비용은 제공업체에 직접 지불합니다.',
           },
           {
             q: 'Bodega One Code는 오픈소스인가요?',
-            a: '완전히는 아닙니다. 배포 후 일부 구성 요소에는 Business Source License가 적용되지만, Quality Enforcement Layer와 에이전트 오케스트레이션 계층은 독점 소프트웨어이며 앞으로도 그럴 것입니다. 완전히 오픈소스인 로컬 코딩 도구가 필요한 개발자는 Continue.dev, Cline, Aider 같은 대안을 검토해야 합니다.',
+            a: '아니요. 비공개 저장소에서 개발됩니다. 릴리스 저장소 README는 배포 후 Business Source License를 언급하고 Quality Enforcement Layer와 에이전트 오케스트레이션은 독점으로 둔다고 하며, 변경 내역은 소스 라이선스를 결정 중이라고 밝힙니다. 오픈소스를 원하면 Cline이나 Aider를 보십시오.',
           },
           {
             q: 'Bodega One Code는 어떤 에디터를 사용하나요?',
-            a: 'Bodega One Code는 Visual Studio Code가 사용하는 것과 동일한 오픈소스 에디터 구성 요소인 Monaco를 기반으로 구축되었으며, Tab 자동완성, Git 통합, 그리고 에이전트가 사용할 수 있는 파일 작업·셸 명령·웹 검색용 26개의 내장 도구를 추가합니다.',
+            a: 'Bodega One Code는 Visual Studio Code와 같은 오픈소스 컴포넌트인 Monaco를 기반으로 하며 Tab 자동완성, Git 연동, 에이전트용 34개 이상의 내장 도구를 제공합니다.',
           },
           {
             q: '5단계 검증 루프란 무엇인가요?',
@@ -3210,15 +3403,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Bodega One Code의 에어갭 모드란 무엇인가요?',
-            a: '에어갭 모드는 Bodega One Code가 9개의 네트워크 제어 계층을 적용해 모든 아웃바운드 연결을 차단한다고 설명하는 설정으로, IDE를 완전히 오프라인으로 실행해야 하는 개발자를 위한 것입니다. PromptQuorum은 9개 계층이 아웃바운드 트래픽을 얼마나 완전하게 차단하는지 독립적으로 테스트하지 않았습니다——진정한 데이터 유출 금지 요구 사항이 있는 환경이라면 직접 확인하세요.',
+            a: '에어갭 모드는 제조사에 따르면 27개 네트워크 경로(beta.55)를 점검해 외부 연결을 차단하는 설정입니다. 운영체제 방화벽 규칙을 만들지 않으며 PromptQuorum은 테스트하지 않았으므로, 데이터가 기기를 벗어나면 안 된다면 직접 확인하십시오.',
           },
           {
             q: 'Bodega One Code는 Continue.dev, Cline, Aider와 비교해 어떤가요?',
-            a: 'Continue.dev와 Cline은 기존 VS Code(또는 JetBrains) 설치에 AI 채팅, 자동완성, 또는 자율 에이전트를 추가하는 오픈소스 확장 프로그램입니다. Aider는 내장 에디터가 없는, 터미널 기반의 오픈소스 AI 페어 프로그래밍 도구입니다. Bodega One Code는 에디터 자체를 채팅 및 에이전트와 함께 결합한 독립적인 별도 애플리케이션이며, 핵심 Quality Enforcement Layer와 에이전트 오케스트레이션은 오픈소스가 아닌 독점 소프트웨어입니다.',
+            a: 'Cline은 VS Code용 오픈소스 에이전트 확장이며 명령줄 버전도 있습니다. Continue.dev는 오픈소스 확장이지만 저장소가 더 이상 적극적으로 유지보수되지 않습니다. Aider는 오픈소스 터미널 도구입니다. Bodega One Code는 편집기, 채팅, 에이전트를 묶은 독립형 비공개 소스 앱입니다.',
           },
           {
             q: 'Bodega One Code를 완전히 오프라인으로 사용할 수 있나요?',
-            a: '네. 로컬 제공업체(Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX, Jan)를 사용하도록 설정하고, Bodega One Code가 9개의 강제 계층을 통해 아웃바운드 네트워크 연결을 차단한다고 설명하는 에어갭 모드를 활성화하면 가능합니다. 클라우드 제공업체(OpenAI, Anthropic, Groq, Together AI, OpenRouter)를 사용하려면 이 설정과 무관하게 인터넷 연결이 필요합니다.',
+            a: '네. 로컬 모델(Ollama, LM Studio, llama.cpp, vLLM, Jan 등)을 사용하고 에어갭 모드를 켜면 됩니다. 제조사는 27개 계층(beta.55)으로 앱의 외부 연결을 차단한다고 설명합니다. 클라우드 모델은 인터넷이 필요하며 에어갭 모드에서는 거부됩니다.',
+          },
+          {
+            q: 'Bodega One Code는 MCP를 지원합니까?',
+            a: '네. 제조사 문서에 따르면 연결한 MCP(Model Context Protocol) 서버의 도구가 내장 도구와 함께 등록되며, 에어갭 모드에서는 원격 또는 네트워크가 필요한 MCP 서버가 거부됩니다.',
+          },
+          {
+            q: 'Bodega One Code는 어떤 시스템에서 실행됩니까?',
+            a: '[다운로드 페이지](https://bodegaone.ai/download)는 Windows 10 이상(64비트), macOS 12 이상(Apple Silicon 및 Intel), Linux(AppImage 또는 .deb)를 안내합니다. 최소 RAM은 8 GB, 중간 크기 로컬 모델로 에이전트를 원활히 쓰려면 16–32 GB, 여유 디스크는 10 GB입니다.',
+          },
+          {
+            q: 'Bodega One Code는 원격 측정 데이터를 보내거나 계정이 필요합니까?',
+            a: '제조사 문서에 따르면 사용 분석과 충돌 보고가 없습니다. 베타 빌드는 활성화 화면에서 이메일 주소를 요청해 베타 메일링 목록에 추가하며, 에어갭 모드에서는 비활성화됩니다. 클라우드 모델을 쓰면 프롬프트와 코드 맥락이 해당 제공업체로 전송됩니다.',
           },
         ],
       },
@@ -3226,7 +3431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'Bodega One Code의 핵심 아이디어——에디터, AI 채팅, 자율 에이전트를 하나의 로컬 애플리케이션으로 결합하고 모델 제공업체 선택을 전적으로 개발자에게 맡기는 것——은 단일 공급업체에 종속된 AI IDE와 직접 제공업체 설정을 조립해야 하는 최소한의 확장 프로그램 사이의 실질적인 공백을 메웁니다. BYOLLM 제공업체 목록은 폭넓어서 주요 로컬 런타임(Ollama, LM Studio, llama.cpp, vLLM, LocalAI, KoboldCpp, GPT4All, MLX, Jan)과 주요 클라우드 API(OpenAI, Anthropic, Groq, Together AI, OpenRouter)를 한곳에서 다루며, 가격 모델——무료 개인 사용에 더해 두 번째 기기를 위한 39달러 일회성 요금, 구독 없음——도 직관적입니다. 제품을 가장 차별화하는 두 기능인 5단계 검증 루프와 9계층 에어갭 모드는 이곳에서 독립적으로 벤치마크된 것이 아니라 제조사가 설명한 내용이므로, 보장이 아니라 자신의 프로젝트 및 네트워크 요구 사항에 비추어 검증해야 할 주장으로 다뤄야 합니다. 통합 IDE를 원하고 독점 소프트웨어인 Quality Enforcement Layer를 받아들일 수 있는 개발자라면 현재의 무료 공개 베타 기간에 시도해 볼 만합니다. 완전히 오픈소스인 스택이 필요하거나 VS Code 자체 안에서 계속 작업하고 싶은 사용자에게는 Continue.dev, Cline, Aider가 더 적합합니다.',
+          '편집기, AI 채팅, 자율 에이전트를 하나의 로컬 앱에 담고 모델 제공업체는 개발자가 고르게 한다는 Bodega One Code의 방향은 확장 기능을 조합하고 싶지 않은 개발자에게 맞습니다. 주요 로컬 런타임과 클라우드 API를 지원하고 MCP 서버로 도구를 늘릴 수 있으며, 오픈 베타에서는 상업 용도까지 무료입니다. 검증 루프와 27계층 에어갭 모드는 PromptQuorum이 테스트하지 않은 제조사 설명이고, 소스는 비공개이며 정식 출시 후 조건은 알려지지 않았습니다. 이를 받아들일 수 있다면 베타를 써 보고, 오픈소스가 필요하거나 VS Code를 유지하려면 Cline이나 Aider가 낫습니다.',
       },
       sources: {
         id: 'sources',
@@ -3235,6 +3440,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bodega One Code 공식 사이트](https://bodegaone.ai) — 제품 개요, BYOLLM 제공업체 목록, 가격 및 라이선스 조건.',
           '[Bodega One Code(www)](https://www.bodegaone.ai) — 미러 제품 사이트.',
           '[GitHub의 Bodega One Code 릴리스](https://github.com/BodegaoneAI/bodegaone-releases) — 릴리스 노트 및 빌드 이력.',
+          'Bodega One Code [가격](https://bodegaone.ai/pricing) 및 [다운로드](https://bodegaone.ai/download) 페이지 — 베타 조건, 플랫폼, 시스템 요구 사항.',
+          '[문서](https://bodegaone.ai/docs), [에어갭 페이지](https://bodegaone.ai/air-gap), [변경 내역](https://bodegaone.ai/changelog) — 도구, 검증, 에어갭 모드, 릴리스 기록.',
         ],
       },
       relatedReading: {
