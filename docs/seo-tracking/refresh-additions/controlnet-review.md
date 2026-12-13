@@ -9,3 +9,471 @@
 - ⚠️ **لا تحديث منذ 25 فبراير 2024: لم يشهد ControlNet أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **ControlNet هو معمارية شبكة عصبية تضيف توجيهًا بنيويًا دقيقًا — هيكل وضعية، خريطة عمق، مخطط حواف، رسم تخطيطي — إلى توليد صور Stable Diffusion، بحيث تتبع 
 - ⚠️ **自 2024年2月25日 以来没有更新：ControlNet 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **ControlNet是一种神经网络架构，为Stable Diffusion图像生成添加精确的结构化引导——姿势骨架、深度图、边缘轮廓、涂鸦草图——使生成的图像遵循该结构，而不仅仅依赖文本提示词。** 它在斯坦福大学Lvmin Zhang、Anyi Rao和Maneesh Agrawala发表于ICCV 2023的论文《Adding Conditional Control to Text-to-Image Diffusion Models》中提出，该
 - ⚠️ **2024년 2월 25일 이후 업데이트가 없습니다. ControlNet은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **ControlNet은 포즈 스켈레톤, 깊이 맵, 엣지 윤곽, 스케치 같은 정밀한 구조적 가이드를 Stable Diffusion 이미지 생성에 추가하는 신경망 아키텍처로, 생성된 이미지가 텍스트 프롬프트에만 의존하지 않고 그 구조를 따르도록 합니다.** 이는 스탠퍼드 대학교의 Lvmin Zhang, Anyi Rao, Maneesh Agra
+
+## 2026-12-13 (vs origin/main)
+- ⚠️ **No update since 25 February 2024: ControlNet has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** **ControlNet is a neural network architecture that adds precise structural guidance — a pose skeleton, a depth map, an edge outline, a scribb
+- ControlNet 1.1 Model Files
+- FLUX, Qwen-Image and Other Base Models
+- ControlNet works by duplicating the encoding layers of a pretrained diffusion model and connecting the copy to the original network through what the paper calls "zero convolution" layers — convolution layers whose weights start at zero, so training begins from the base model\'s exact original behavi
+- Sources: arxiv.org, the lllyasviel/ControlNet GitHub repository, the CVF ICCV 2023 open-access page, and thecvf.com\'s awards listing.
+- ControlNet 1.1 Model Files for Stable Diffusion 1.5
+- The official ControlNet 1.1 release for Stable Diffusion 1.5 lists 14 model files of about 1.45 GB each: 11 marked production-ready and 3 experimental.
+- `control_v11p_sd15_canny`
+- `control_v11f1p_sd15_depth`
+- `control_v11p_sd15_normalbae`
+- `control_v11p_sd15_openpose`
+- Human pose (body, hands, face)
+- `control_v11p_sd15_scribble`
+- Hand-drawn or synthesized scribble
+- Semantic segmentation map
+- `control_v11p_sd15_softedge`
+- `control_v11p_sd15_lineart`
+- `control_v11p_sd15s2_lineart_anime`
+- Anime line art (needs a separate anime base model)
+- Straight lines (architecture, interiors)
+- `control_v11p_sd15_inpaint`
+- `control_v11f1e_sd15_tile`
+- Tile: adds detail (experimental)
+- `control_v11e_sd15_shuffle`
+- Content shuffle (experimental)
+- Instruct Pix2Pix editing (experimental)
+- Read a file name from left to right: `v11` is ControlNet 1.1, `p` means production-ready, `e` experimental, `f1` a bug-fix release, and `sd15` the base model. So `control_v11f1e_sd15_tile.pth` is the fixed, experimental Tile model for SD 1.5.
+- Download the files from [lllyasviel/ControlNet-v1-1 on Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main). These files do not work with SDXL or SD 3.5, which need their own checkpoints.
+- ControlNet for SDXL, SD 3.5, FLUX and Qwen-Image
+- A control model only works with the base model family it was trained for. For SDXL, community checkpoints such as those from xinsir are a common choice; for Stable Diffusion 3.5 Large, Stability AI publishes Blur, Canny and Depth ControlNets.
+- Black Forest Labs offers [FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) and FLUX.1 Canny as 12-billion-parameter control models rather than small add-on files; the open `dev` versions use the FLUX.1 [dev] Non-Commercial License. For Qwen-Image, InstantX publishes a [Contro
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) ships with an integrated ControlNet, so it needs no separate extension. PromptQuorum has not tested any of these combinations.
+- AUTOMATIC1111 expects ControlNet models in `extensions/sd-webui-controlnet/models`. ComfyUI reads them from `ComfyUI/models/controlnet`, then you load them with the Load ControlNet and Apply ControlNet nodes ([ComfyUI guide](https://docs.comfy.org/tutorials/controlnet/controlnet)); many preprocessor
+- sd-webui-controlnet extension (AUTOMATIC1111)
+- Allowed; GPL copyleft applies if you distribute it
+- License terms are legal text, not marketing copy — this section summarizes publicly published terms but is not legal advice. Always read the actual `LICENSE` file or Hugging Face model card for the exact checkpoint you plan to use before commercial deployment.
+- File size gives a first idea of the extra memory: an SD 1.5 ControlNet 1.1 file is about 1.45 GB, the xinsir SDXL Canny file about 2.5 GB, and Stability AI\'s SD 3.5 Large Depth file about 8.6 GB. An SDXL T2I-Adapter Canny file is about 0.16 GB in its fp16 version.
+- Real VRAM use depends on the UI, resolution, precision and memory settings, and several ControlNet models at once add up. The [sd-webui-controlnet README](https://github.com/Mikubill/sd-webui-controlnet) lists a 4 GB minimum on Windows with an NVIDIA Ampere card, the `--xformers` flag and the Low VR
+- Precise structural control with many conditioning types and many pretrained checkpoints
+- Higher: model files of about 1.45 to 8.6 GB
+- Much lower: SDXL Canny file about 0.16 GB (fp16)
+- ControlNet, T2I-Adapter, and IP-Adapter are not mutually exclusive — many workflows combine ControlNet (for pose or composition) with IP-Adapter (for style or character consistency) in the same generation. Which combination makes sense depends on what you are trying to fix: structure (ControlNet, T2
+- On the UI side, [ComfyUI](https://github.com/Comfy-Org/ComfyUI) has native ControlNet nodes with no separate extension needed; [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) needs the community [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) extension
+- **Reader who needs an exact pose, camera angle, or object placement.** ControlNet is a direct way to lock a generated image to a specific structure that prompt wording alone cannot reliably reproduce.
+- It adds VRAM on top of the base model. The extra amount depends on the model: an SD 1.5 ControlNet 1.1 file is about 1.45 GB, an SDXL Canny file from xinsir about 2.5 GB, and the SD 3.5 Large Depth file about 8.6 GB. Several ControlNet models at once add up. PromptQuorum has not measured real VRAM u
+- Which ControlNet model files do I download, and where do they go?
+- For Stable Diffusion 1.5, download the ControlNet 1.1 files from [lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main), for example control_v11p_sd15_canny or control_v11f1p_sd15_depth. Put them in extensions/sd-webui-controlnet/models for AUTOMATIC1111 or ComfyUI
+- Can I use ControlNet with 3D renders?
+- Yes. Render a depth map or a normal map from your 3D scene, for example in Blender, load it as the control image, skip the preprocessor and pick the matching depth or normal model. The SD 1.5 normalbae model expects normal-map colors in the ScanNet convention, so check your render\'s channel order.
+- ControlNet earns its place as a widely used way to add precise structural control to Stable Diffusion — not as a product in its own right, but as a well-documented research technique with a large ecosystem of checkpoints built around it since its ICCV 2023 debut. Readers who already run AUTOMATIC111
+- [lllyasviel/ControlNet-v1-1 on Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main): the ControlNet 1.1 model files and sizes.
+- [ComfyUI ControlNet guide](https://docs.comfy.org/tutorials/controlnet/controlnet): model folder and nodes.
+- [Hugging Face Diffusers ControlNet guide](https://huggingface.co/docs/diffusers/using-diffusers/controlnet): adapter status and supported model families.
+- [FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) and [Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union): model cards and licenses.
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge): integrated ControlNet.
+- ⚠️ **Kein Update seit dem 25. Februar 2024: Bei ControlNet hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** **ControlNet ist eine neuronale Netzwerkarchitektur, die präzise strukturelle Steuerung — ein Pose-Skelett, 
+- ControlNet-1.1-Modelldateien
+- FLUX, Qwen-Image und andere Basismodelle
+- ControlNet verdoppelt die Encoder-Schichten eines vortrainierten Diffusionsmodells und verbindet die Kopie über sogenannte "Zero-Convolution"-Schichten mit dem Originalnetzwerk — Faltungsschichten, deren Gewichte bei null starten, sodass das Training beim exakten Ausgangsverhalten des Basismodells b
+- Quellen: arxiv.org, das GitHub-Repository lllyasviel/ControlNet, die CVF-Open-Access-Seite zur ICCV 2023 und die Awards-Liste auf thecvf.com.
+- ControlNet-1.1-Modelldateien für Stable Diffusion 1.5
+- Die offizielle ControlNet-1.1-Version für Stable Diffusion 1.5 führt 14 Modelldateien mit je rund 1,45 GB auf: 11 als produktionsreif und 3 als experimentell markiert.
+- `control_v11p_sd15_canny`
+- `control_v11f1p_sd15_depth`
+- `control_v11p_sd15_normalbae`
+- `control_v11p_sd15_openpose`
+- Menschliche Pose (Körper, Hände, Gesicht)
+- `control_v11p_sd15_scribble`
+- Handgezeichnete oder erzeugte Skizze
+- Semantische Segmentierungskarte
+- `control_v11p_sd15_softedge`
+- Weiche Kanten (HED oder PIDI)
+- `control_v11p_sd15_lineart`
+- `control_v11p_sd15s2_lineart_anime`
+- Anime-Lineart (braucht ein eigenes Anime-Basismodell)
+- Gerade Linien (Architektur, Innenräume)
+- `control_v11p_sd15_inpaint`
+- `control_v11f1e_sd15_tile`
+- Tile: ergänzt Details (experimentell)
+- `control_v11e_sd15_shuffle`
+- Content-Shuffle (experimentell)
+- Bearbeiten per Instruct Pix2Pix (experimentell)
+- So liest sich ein Dateiname: `v11` steht für ControlNet 1.1, `p` für produktionsreif, `e` für experimentell, `f1` für eine fehlerbereinigte Fassung und `sd15` für das Basismodell. `control_v11f1e_sd15_tile.pth` ist also das korrigierte, experimentelle Tile-Modell für SD 1.5.
+- Die Dateien laden Sie bei [lllyasviel/ControlNet-v1-1 auf Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main) herunter. Mit SDXL oder SD 3.5 funktionieren sie nicht; dafür brauchen Sie eigene Checkpoints.
+- ControlNet für SDXL, SD 3.5, FLUX und Qwen-Image
+- Ein Steuermodell funktioniert nur mit der Basismodellfamilie, für die es trainiert wurde. Für SDXL sind Community-Checkpoints wie die von xinsir eine verbreitete Wahl; für Stable Diffusion 3.5 Large veröffentlicht Stability AI ControlNets für Blur, Canny und Depth.
+- Black Forest Labs bietet [FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) und FLUX.1 Canny als Steuermodelle mit 12 Milliarden Parametern an, nicht als kleine Zusatzdateien; die offenen `dev`-Versionen stehen unter der FLUX.1 [dev] Non-Commercial License. Für Qwen-Image verö
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) bringt ein integriertes ControlNet mit und braucht daher keine separate Erweiterung. PromptQuorum hat keine dieser Kombinationen getestet.
+- AUTOMATIC1111 erwartet ControlNet-Modelle unter `extensions/sd-webui-controlnet/models`. ComfyUI liest sie aus `ComfyUI/models/controlnet`; geladen werden sie mit den Nodes Load ControlNet und Apply ControlNet ([ComfyUI-Anleitung](https://docs.comfy.org/tutorials/controlnet/controlnet)). Viele Prepr
+- sd-webui-controlnet-Erweiterung (AUTOMATIC1111)
+- Erlaubt; bei Weitergabe gilt das GPL-Copyleft
+- Lizenzbedingungen sind Rechtstext, keine Marketingaussage — dieser Abschnitt fasst öffentlich veröffentlichte Bedingungen zusammen, ist aber keine Rechtsberatung. Lesen Sie vor kommerziellem Einsatz stets die tatsächliche `LICENSE`-Datei oder Hugging-Face-Model-Card des konkret genutzten Checkpoints
+- Die Dateigröße gibt einen ersten Anhaltspunkt für den Zusatzbedarf: Eine ControlNet-1.1-Datei für SD 1.5 ist rund 1,45 GB groß, die Canny-Datei von xinsir für SDXL rund 2,5 GB und die Depth-Datei von Stability AI für SD 3.5 Large rund 8,6 GB. Eine T2I-Adapter-Canny-Datei für SDXL ist in der fp16-Fas
+- Der tatsächliche VRAM-Bedarf hängt von Oberfläche, Auflösung, Rechengenauigkeit und Speichereinstellungen ab, und mehrere ControlNet-Modelle gleichzeitig summieren sich. Die [README von sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) nennt als Minimum 4 GB unter Windows mit ein
+- Präzise strukturelle Kontrolle mit vielen Konditionierungstypen und vortrainierten Checkpoints
+- Höher: Modelldateien von rund 1,45 bis 8,6 GB
+- Viel geringer: SDXL-Canny-Datei rund 0,16 GB (fp16)
+- ControlNet, T2I-Adapter und IP-Adapter schließen sich nicht gegenseitig aus — viele Workflows kombinieren ControlNet (für Pose oder Komposition) mit IP-Adapter (für Stil- oder Charakterkonsistenz) in derselben Generierung. Welche Kombination sinnvoll ist, hängt davon ab, was Sie festlegen wollen: St
+- Auf Oberflächen-Seite hat [ComfyUI](https://github.com/Comfy-Org/ComfyUI) native ControlNet-Nodes ohne separate Erweiterung; [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) benötigt die Community-Erweiterung [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controln
+- **Leser, die eine exakte Pose, einen Kamerawinkel oder eine Objektplatzierung brauchen.** ControlNet ist ein direkter Weg, ein generiertes Bild auf eine bestimmte Struktur festzulegen, die reine Prompt-Formulierung nicht zuverlässig reproduzieren kann.
+- Es erhöht den VRAM-Bedarf zusätzlich zum Basismodell. Wie viel, hängt vom Modell ab: Eine ControlNet-1.1-Datei für SD 1.5 ist rund 1,45 GB groß, eine SDXL-Canny-Datei von xinsir rund 2,5 GB und die Depth-Datei für SD 3.5 Large rund 8,6 GB. Mehrere ControlNet-Modelle gleichzeitig summieren sich. Prom
+- Welche ControlNet-Modelldateien lade ich herunter und wohin gehören sie?
+- Für Stable Diffusion 1.5 laden Sie die ControlNet-1.1-Dateien von [lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main) herunter, etwa control_v11p_sd15_canny oder control_v11f1p_sd15_depth. Sie gehören bei AUTOMATIC1111 in extensions/sd-webui-controlnet/models un
+- Kann ich ControlNet mit 3D-Renderings nutzen?
+- Ja. Rendern Sie aus Ihrer 3D-Szene, etwa in Blender, eine Tiefenkarte oder Normal Map, laden Sie diese als Kontrollbild, lassen Sie den Preprocessor weg und wählen Sie das passende Depth- oder Normal-Modell. Das SD-1.5-Modell normalbae erwartet die Normalenfarben nach der ScanNet-Konvention; prüfen 
+- ControlNet hat sich als verbreiteter Weg etabliert, um Stable Diffusion um präzise strukturelle Kontrolle zu erweitern — nicht als eigenständiges Produkt, sondern als gut dokumentierte Forschungstechnik mit einem großen Ökosystem an Checkpoints, das seit dem ICCV-2023-Debüt rund um sie entstanden is
+- [lllyasviel/ControlNet-v1-1 auf Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main): Modelldateien und Größen von ControlNet 1.1.
+- [ComfyUI-ControlNet-Anleitung](https://docs.comfy.org/tutorials/controlnet/controlnet): Modellordner und Nodes.
+- [Diffusers-ControlNet-Leitfaden von Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet): Status der Adapter und unterstützte Modellfamilien.
+- [FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) und [Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union): Model Cards und Lizenzen.
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge): integriertes ControlNet.
+- ⚠️ **Sin actualizaciones desde el 25 de febrero de 2024: ControlNet lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** **ControlNet es una arquitectura de red neuronal que añade guía estructural precisa —un esqueleto de pose, un mapa de p
+- Archivos de modelo de ControlNet 1.1
+- FLUX, Qwen-Image y otros modelos base
+- ControlNet funciona duplicando las capas de codificación de un modelo de difusión preentrenado y conectando la copia a la red original mediante lo que el artículo llama capas de "convolución cero" —capas convolucionales cuyos pesos empiezan en cero, de modo que el entrenamiento parte del comportamie
+- Fuentes: arxiv.org, el repositorio lllyasviel/ControlNet en GitHub, la página de acceso abierto de la CVF para ICCV 2023 y la lista de premios de thecvf.com.
+- Archivos de modelo de ControlNet 1.1 para Stable Diffusion 1.5
+- La versión oficial de ControlNet 1.1 para Stable Diffusion 1.5 incluye 14 archivos de modelo de unos 1.45 GB cada uno: 11 marcados como listos para producción y 3 experimentales.
+- `control_v11p_sd15_canny`
+- `control_v11f1p_sd15_depth`
+- `control_v11p_sd15_normalbae`
+- Mapa de normales de superficie
+- `control_v11p_sd15_openpose`
+- Pose humana (cuerpo, manos, rostro)
+- `control_v11p_sd15_scribble`
+- Garabato dibujado a mano o generado
+- Mapa de segmentación semántica
+- `control_v11p_sd15_softedge`
+- Bordes suaves (HED o PIDI)
+- `control_v11p_sd15_lineart`
+- `control_v11p_sd15s2_lineart_anime`
+- Arte lineal anime (requiere un modelo base anime aparte)
+- Líneas rectas (arquitectura, interiores)
+- `control_v11p_sd15_inpaint`
+- `control_v11f1e_sd15_tile`
+- Tile: añade detalle (experimental)
+- `control_v11e_sd15_shuffle`
+- Shuffle de contenido (experimental)
+- Edición Instruct Pix2Pix (experimental)
+- Así se lee el nombre de un archivo: `v11` es ControlNet 1.1, `p` significa listo para producción, `e` experimental, `f1` una versión corregida y `sd15` el modelo base. Por tanto, `control_v11f1e_sd15_tile.pth` es el modelo Tile corregido y experimental para SD 1.5.
+- Descarga los archivos en [lllyasviel/ControlNet-v1-1 en Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main). No sirven para SDXL ni SD 3.5, que necesitan sus propios checkpoints.
+- ControlNet para SDXL, SD 3.5, FLUX y Qwen-Image
+- Un modelo de control solo funciona con la familia de modelos base para la que se entrenó. Para SDXL, los checkpoints comunitarios como los de xinsir son una opción habitual; para Stable Diffusion 3.5 Large, Stability AI publica ControlNets de Blur, Canny y Depth.
+- Black Forest Labs ofrece [FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) y FLUX.1 Canny como modelos de control de 12.000 millones de parámetros, no como pequeños archivos adicionales; las versiones abiertas `dev` usan la FLUX.1 [dev] Non-Commercial License. Para Qwen-Image
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) incluye ControlNet integrado, así que no necesita una extensión aparte. PromptQuorum no ha probado ninguna de estas combinaciones.
+- AUTOMATIC1111 espera los modelos de ControlNet en `extensions/sd-webui-controlnet/models`. ComfyUI los lee desde `ComfyUI/models/controlnet` y se cargan con los nodos Load ControlNet y Apply ControlNet ([guía de ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet)); muchos preprocesadore
+- Extensión sd-webui-controlnet (AUTOMATIC1111)
+- Permitido; al distribuirla se aplica el copyleft de la GPL
+- Las condiciones de licencia son texto legal, no material de marketing —esta sección resume condiciones publicadas públicamente pero no constituye asesoría legal. Lee siempre el archivo `LICENSE` real o la ficha de modelo en Hugging Face del checkpoint concreto que planeas usar antes de un despliegue
+- El tamaño del archivo da una primera idea de la memoria adicional: un archivo de ControlNet 1.1 para SD 1.5 ocupa unos 1.45 GB, el Canny de xinsir para SDXL unos 2.5 GB y el Depth de Stability AI para SD 3.5 Large unos 8.6 GB. Un archivo T2I-Adapter Canny para SDXL ocupa unos 0.16 GB en su versión f
+- El consumo real de VRAM depende de la interfaz, la resolución, la precisión y los ajustes de memoria, y varios modelos ControlNet a la vez se suman. El [README de sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) indica un mínimo de 4 GB en Windows con una tarjeta NVIDIA Ampere, 
+- Control estructural preciso con muchos tipos de condicionamiento y checkpoints preentrenados
+- Mayor: archivos de modelo de unos 1.45 a 8.6 GB
+- Mucho menor: archivo Canny SDXL de unos 0.16 GB (fp16)
+- ControlNet, T2I-Adapter e IP-Adapter no son mutuamente excluyentes —muchos flujos de trabajo combinan ControlNet (para pose o composición) con IP-Adapter (para consistencia de estilo o personaje) en la misma generación. Qué combinación tiene sentido depende de lo que quieras fijar: estructura (Contr
+- En el lado de las interfaces, [ComfyUI](https://github.com/Comfy-Org/ComfyUI) tiene nodos nativos de ControlNet sin necesidad de una extensión aparte; [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) necesita la extensión de la comunidad [sd-webui-controlnet](https://github.c
+- **Al lector que necesita una pose exacta, un ángulo de cámara o la colocación precisa de un objeto.** ControlNet es una forma directa de fijar una imagen generada a una estructura específica que la sola redacción del prompt no puede reproducir de forma fiable.
+- Añade consumo de VRAM sobre el modelo base. La cantidad depende del modelo: un archivo ControlNet 1.1 para SD 1.5 ocupa unos 1.45 GB, el Canny SDXL de xinsir unos 2.5 GB y el Depth para SD 3.5 Large unos 8.6 GB. Varios modelos ControlNet a la vez se suman. PromptQuorum no ha medido el consumo real d
+- ¿Qué archivos de modelo de ControlNet descargo y dónde van?
+- Para Stable Diffusion 1.5, descarga los archivos de ControlNet 1.1 desde [lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main), por ejemplo control_v11p_sd15_canny o control_v11f1p_sd15_depth. Van en extensions/sd-webui-controlnet/models en AUTOMATIC1111 o en Comf
+- ¿Puedo usar ControlNet con renders 3D?
+- Sí. Renderiza desde tu escena 3D, por ejemplo en Blender, un mapa de profundidad o de normales, cárgalo como imagen de control, omite el preprocesador y elige el modelo de profundidad o de normales correspondiente. El modelo normalbae de SD 1.5 espera los colores de normales según la convención Scan
+- ControlNet se ha ganado su lugar como una forma muy usada de añadir control estructural preciso a Stable Diffusion —no como un producto en sí mismo, sino como una técnica de investigación bien documentada con un gran ecosistema de checkpoints construido a su alrededor desde su debut en ICCV 2023. Qu
+- [lllyasviel/ControlNet-v1-1 en Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main): archivos y tamaños de ControlNet 1.1.
+- [Guía de ControlNet de ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet): carpeta de modelos y nodos.
+- [Guía de ControlNet de Diffusers, Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet): estado de los adaptadores y familias compatibles.
+- [FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) y [Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union): fichas de modelo y licencias.
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge): ControlNet integrado.
+- ⚠️ **Aucune mise à jour depuis le 25 février 2024 : ControlNet est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **ControlNet est une architecture de réseau de neurones qui ajoute un guidage structurel précis — un squelette de pose, u
+- Fichiers de modèles ControlNet 1.1
+- FLUX, Qwen-Image et autres modèles de base
+- ControlNet fonctionne en dupliquant les couches d\'encodage d\'un modèle de diffusion pré-entraîné et en connectant la copie au réseau d\'origine via ce que l\'article appelle des couches de « convolution zéro » — des couches de convolution dont les poids démarrent à zéro, de sorte que l\'entraîneme
+- Sources : arxiv.org, le dépôt GitHub lllyasviel/ControlNet, la page en accès libre de la CVF pour ICCV 2023 et la liste des prix sur thecvf.com.
+- Fichiers de modèles ControlNet 1.1 pour Stable Diffusion 1.5
+- La version officielle de ControlNet 1.1 pour Stable Diffusion 1.5 compte 14 fichiers de modèles d\'environ 1.45 GB chacun : 11 indiqués prêts pour la production et 3 expérimentaux.
+- `control_v11p_sd15_canny`
+- `control_v11f1p_sd15_depth`
+- `control_v11p_sd15_normalbae`
+- Carte de normales de surface
+- `control_v11p_sd15_openpose`
+- Pose humaine (corps, mains, visage)
+- `control_v11p_sd15_scribble`
+- Gribouillis dessiné à la main ou généré
+- Carte de segmentation sémantique
+- `control_v11p_sd15_softedge`
+- Contours doux (HED ou PIDI)
+- `control_v11p_sd15_lineart`
+- `control_v11p_sd15s2_lineart_anime`
+- Trait anime (modèle de base anime séparé requis)
+- Lignes droites (architecture, intérieurs)
+- `control_v11p_sd15_inpaint`
+- `control_v11f1e_sd15_tile`
+- Tile : ajoute du détail (expérimental)
+- `control_v11e_sd15_shuffle`
+- Mélange de contenu (expérimental)
+- Retouche Instruct Pix2Pix (expérimental)
+- Un nom de fichier se lit ainsi : `v11` désigne ControlNet 1.1, `p` prêt pour la production, `e` expérimental, `f1` une version corrigée et `sd15` le modèle de base. `control_v11f1e_sd15_tile.pth` est donc le modèle Tile corrigé et expérimental pour SD 1.5.
+- Téléchargez les fichiers sur [lllyasviel/ControlNet-v1-1 sur Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main). Ils ne fonctionnent pas avec SDXL ni SD 3.5, qui exigent leurs propres checkpoints.
+- ControlNet pour SDXL, SD 3.5, FLUX et Qwen-Image
+- Un modèle de contrôle ne fonctionne qu\'avec la famille de modèles de base pour laquelle il a été entraîné. Pour SDXL, les checkpoints communautaires comme ceux de xinsir sont un choix courant ; pour Stable Diffusion 3.5 Large, Stability AI publie des ControlNet Blur, Canny et Depth.
+- Black Forest Labs propose [FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) et FLUX.1 Canny sous forme de modèles de contrôle de 12 milliards de paramètres, et non de petits fichiers additionnels ; les versions ouvertes `dev` sont sous FLUX.1 [dev] Non-Commercial License. Pou
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) intègre ControlNet et ne demande donc aucune extension séparée. PromptQuorum n\'a testé aucune de ces combinaisons.
+- AUTOMATIC1111 attend les modèles ControlNet dans `extensions/sd-webui-controlnet/models`. ComfyUI les lit dans `ComfyUI/models/controlnet`, et vous les chargez avec les nœuds Load ControlNet et Apply ControlNet ([guide ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet)) ; de nombreux p
+- Extension sd-webui-controlnet (AUTOMATIC1111)
+- Autorisé ; le copyleft GPL s\'applique en cas de distribution
+- Les conditions de licence sont un texte juridique, pas un argument marketing — cette section résume des conditions publiées publiquement mais ne constitue pas un conseil juridique. Lisez toujours le fichier `LICENSE` réel ou la fiche de modèle Hugging Face du checkpoint précis envisagé avant tout dé
+- La taille du fichier donne une première idée de la mémoire supplémentaire : un fichier ControlNet 1.1 pour SD 1.5 pèse environ 1.45 GB, le Canny SDXL de xinsir environ 2.5 GB et le Depth de Stability AI pour SD 3.5 Large environ 8.6 GB. Un fichier T2I-Adapter Canny pour SDXL pèse environ 0.16 GB en 
+- La consommation réelle de VRAM dépend de l\'interface, de la résolution, de la précision et des réglages mémoire, et plusieurs modèles ControlNet simultanés s\'additionnent. Le [README de sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) indique un minimum de 4 GB sous Windows av
+- Contrôle structurel précis, nombreux types de conditionnement et checkpoints préentraînés
+- Plus élevé : fichiers d\'environ 1.45 à 8.6 GB
+- Bien plus faible : Canny SDXL d\'environ 0.16 GB (fp16)
+- ControlNet, T2I-Adapter et IP-Adapter ne s\'excluent pas mutuellement — de nombreux flux de travail combinent ControlNet (pour la pose ou la composition) avec IP-Adapter (pour la cohérence de style ou de personnage) dans la même génération. La combinaison pertinente dépend de ce que l\'on cherche à 
+- Côté interfaces, [ComfyUI](https://github.com/Comfy-Org/ComfyUI) dispose de nœuds ControlNet natifs sans extension séparée nécessaire ; [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) nécessite l\'extension communautaire [sd-webui-controlnet](https://github.com/Mikubill/sd-w
+- **Au lecteur qui a besoin d\'une pose exacte, d\'un angle de caméra ou d\'un placement d\'objet précis.** ControlNet est un moyen direct de fixer une image générée sur une structure spécifique que la seule formulation du prompt ne peut reproduire de façon fiable.
+- ControlNet ajoute de la VRAM à celle du modèle de base. Le surplus dépend du modèle : un fichier ControlNet 1.1 pour SD 1.5 pèse environ 1.45 GB, le Canny SDXL de xinsir environ 2.5 GB et le Depth pour SD 3.5 Large environ 8.6 GB. Plusieurs modèles ControlNet simultanés s\'additionnent. PromptQuorum
+- Quels fichiers de modèles ControlNet télécharger et où les placer ?
+- Pour Stable Diffusion 1.5, téléchargez les fichiers ControlNet 1.1 depuis [lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main), par exemple control_v11p_sd15_canny ou control_v11f1p_sd15_depth. Placez-les dans extensions/sd-webui-controlnet/models pour AUTOMATIC1
+- Peut-on utiliser ControlNet avec des rendus 3D ?
+- Oui. Exportez depuis votre scène 3D, par exemple dans Blender, une carte de profondeur ou de normales, chargez-la comme image de contrôle, sans préprocesseur, et choisissez le modèle de profondeur ou de normales correspondant. Le modèle normalbae de SD 1.5 attend les couleurs de normales selon la co
+- ControlNet a mérité sa place comme un moyen répandu d\'ajouter un contrôle structurel précis à Stable Diffusion — non pas comme un produit en soi, mais comme une technique de recherche bien documentée entourée d\'un vaste écosystème de checkpoints construit depuis ses débuts à l\'ICCV 2023. Qui util
+- [lllyasviel/ControlNet-v1-1 sur Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main) : fichiers et tailles de ControlNet 1.1.
+- [Guide ControlNet de ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet) : dossier des modèles et nœuds.
+- [Guide ControlNet de Diffusers, Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet) : statut des adaptateurs et familles prises en charge.
+- [FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) et [Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union) : fiches des modèles et licences.
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) : ControlNet intégré.
+- ⚠️ **2024年2月25日以降更新がありません。ControlNetは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** **ControlNetは、ポーズの骨格、深度マップ、エッジ輪郭、スケッチといった正確な構造的ガイドをStable Diffusionの画像生成に追加するニューラルネットワーク・アーキテクチャで、生成画像がテキストプロンプトだけに頼らずその構造に従うようにします。** これはスタンフォード大学のLvmin Zhang、Anyi Rao、Maneesh AgrawalaによるICCV 2023の論文「Addin
+- ControlNetは、事前学習済み拡散モデルのエンコーダー層を複製し、そのコピーを論文が「ゼロ畳み込み」と呼ぶ層 — 重みがゼロから始まる畳み込み層 — を通じて元のネットワークに接続することで動作します。これにより学習はベースモデルの元の挙動そのものから始まり、新しい条件付け信号を段階的にのみ学習します。この過程で元のモデルの重みは固定（凍結）されるため、ControlNetを追加してもStable Diffusionの元の重みは変わりません。
+- 出典：arxiv.org、GitHubのlllyasviel/ControlNetリポジトリ、CVFのICCV 2023オープンアクセスページ、thecvf.comの受賞一覧。
+- Stable Diffusion 1.5向けControlNet 1.1のモデルファイル
+- Stable Diffusion 1.5向けの公式ControlNet 1.1には、約1.45 GBのモデルファイルが14個あります。11個は本番利用可、3個は実験版とされています。
+- `control_v11p_sd15_canny`
+- `control_v11f1p_sd15_depth`
+- `control_v11p_sd15_normalbae`
+- `control_v11p_sd15_openpose`
+- `control_v11p_sd15_scribble`
+- `control_v11p_sd15_softedge`
+- `control_v11p_sd15_lineart`
+- `control_v11p_sd15s2_lineart_anime`
+- `control_v11p_sd15_inpaint`
+- `control_v11f1e_sd15_tile`
+- `control_v11e_sd15_shuffle`
+- ファイル名の読み方は次のとおりです。`v11`はControlNet 1.1、`p`は本番利用可、`e`は実験版、`f1`は不具合修正版、`sd15`はベースモデルを表します。つまり`control_v11f1e_sd15_tile.pth`は、SD 1.5向けの修正済み実験版Tileモデルです。
+- ファイルは[Hugging Faceのlllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)からダウンロードします。SDXLやSD 3.5では使えないため、それぞれ専用のチェックポイントが必要です。
+- SDXL、SD 3.5、FLUX、Qwen-Image向けのControlNet
+- 制御モデルは、学習に使ったベースモデル系列でのみ動作します。SDXLではxinsirなどのコミュニティ製チェックポイントがよく使われ、Stable Diffusion 3.5 LargeについてはStability AIがBlur、Canny、DepthのControlNetを公開しています。
+- Black Forest Labsは[FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev)とFLUX.1 Cannyを、小さな追加ファイルではなく120億パラメータの制御モデルとして提供しています。公開されている`dev`版のライセンスはFLUX.1 [dev] Non-Commercial Licenseです。Qwen-Image向けには、InstantXがApache 2.0の[ControlNet Unionモデル](https://huggingface.co/InstantX/Qwen-Ima
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)にはControlNetが組み込まれているため、別の拡張機能は不要です。PromptQuorumはこれらの組み合わせを検証していません。
+- AUTOMATIC1111ではControlNetモデルを`extensions/sd-webui-controlnet/models`に置きます。ComfyUIは`ComfyUI/models/controlnet`から読み込み、Load ControlNetとApply ControlNetのノードで使います（[ComfyUIのガイド](https://docs.comfy.org/tutorials/controlnet/controlnet)）。多くのプリプロセッサはcomfyui_controlnet_auxなどのカスタムノードが必要です。InvokeAIは独自のモデルマネージャーを
+- sd-webui-controlnet拡張（AUTOMATIC1111）
+- 可能。配布する場合はGPLのコピーレフトが適用されます
+- ライセンス条件はマーケティング文言ではなく法的文書です — このセクションは公開されている条件を要約したものであり、法的助言ではありません。商用展開の前には、実際に使用する具体的なチェックポイントの`LICENSE`ファイルまたはHugging Faceのモデルカードを必ず確認してください。
+- 追加で必要なメモリの目安はファイルサイズから分かります。SD 1.5向けControlNet 1.1は約1.45 GB、xinsirのSDXL向けCannyは約2.5 GB、Stability AIのSD 3.5 Large向けDepthは約8.6 GBです。SDXL向けT2I-Adapter Cannyはfp16版で約0.16 GBです。
+- 実際のVRAM使用量はUI、解像度、演算精度、メモリ設定で変わり、複数のControlNetを同時に使うと加算されます。[sd-webui-controlnetのREADME](https://github.com/Mikubill/sd-webui-controlnet)は、WindowsでNVIDIA Ampere世代のカード、`--xformers`とLow VRAMオプションを使う場合の下限を4 GB（最大768×832）としています。PromptQuorumはこれらの数値を検証していません。
+- 多様な条件付けと学習済みチェックポイントによる精密な構造制御
+- かなり小さい：SDXL向けCannyは約0.16 GB（fp16）
+- ControlNet、T2I-Adapter、IP-Adapterは互いに排他的ではありません — 多くのワークフローは、同じ生成の中でControlNet（ポーズや構図用）とIP-Adapter（スタイルやキャラクターの一貫性用）を組み合わせています。どの組み合わせが適切かは、何を固定したいか — 構造（ControlNet、T2I-Adapter）か外見（IP-Adapter）か — によって決まります。[Hugging FaceのDiffusersガイド](https://huggingface.co/docs/diffusers/using-diffusers/controlnet)は
+- UI面では、[ComfyUI](https://github.com/Comfy-Org/ComfyUI)は別途拡張機能不要のネイティブControlNetノードを持ち、[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)はコミュニティ拡張機能[sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)が必要、[InvokeAI](https://github.com/invoke-ai/InvokeAI)はキャンバス上の組
+- **正確なポーズ、カメラアングル、オブジェクト配置が必要な読者。** ControlNetは、プロンプトの文言だけでは確実に再現できない特定の構造に生成画像を固定する直接的な方法です。
+- ベースモデルに加えてVRAMを使います。増加量はモデルによって異なり、SD 1.5向けControlNet 1.1は約1.45 GB、xinsirのSDXL向けCannyは約2.5 GB、SD 3.5 Large向けDepthは約8.6 GBのファイルです。複数を同時に使うと加算されます。PromptQuorumは実際のVRAM使用量を測定していません。
+- ControlNetのどのモデルファイルをダウンロードし、どこに置けばよいですか？
+- Stable Diffusion 1.5では、[lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)からcontrol_v11p_sd15_cannyやcontrol_v11f1p_sd15_depthなどのControlNet 1.1ファイルをダウンロードします。AUTOMATIC1111はextensions/sd-webui-controlnet/models、ComfyUIはComfyUI/models/controlnetに置きます。SDXLとSD 3.5には専
+- ControlNetは3Dレンダーと組み合わせられますか？
+- はい。Blenderなどの3Dシーンから深度マップや法線マップを書き出し、制御画像として読み込み、プリプロセッサを使わずに対応する深度または法線モデルを選びます。SD 1.5のnormalbaeモデルはScanNet方式の法線の色を想定しているため、レンダーのチャンネル順を確認してください。
+- ControlNetは、それ自体が単独の製品としてではなく、ICCV 2023でのデビュー以来周囲に構築された大きなチェックポイントのエコシステムを持つ、よく文書化された研究技術として、Stable Diffusionに正確な構造制御を加える広く使われる方法としての地位を確立しています。すでにAUTOMATIC1111、ComfyUI、InvokeAIを使っている読者は、プラットフォームを変えることなくポーズ・深度・エッジ・スケッチの条件付けを追加でき、その基盤となるコードは制限のないApache-2.0ライセンスです。トレードオフは現実的です — アプリではなく、ベースモデルに加えて本格的な
+- [Hugging Faceのlllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)：ControlNet 1.1のモデルファイルとサイズ。
+- [ComfyUIのControlNetガイド](https://docs.comfy.org/tutorials/controlnet/controlnet)：モデルフォルダとノード。
+- [Hugging Face DiffusersのControlNetガイド](https://huggingface.co/docs/diffusers/using-diffusers/controlnet)：アダプターの扱いと対応モデル系列。
+- [FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev)と[Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union)：モデルカードとライセンス。
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)：組み込みのControlNet。
+- ⚠️ **Sem atualizações desde 25 de fevereiro de 2024: o ControlNet está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **O ControlNet é uma arquitetura de rede neural que adiciona orientação estrutural precisa — um esqueleto de pose, um mapa d
+- Arquivos de modelo do ControlNet 1.1
+- FLUX, Qwen-Image e outros modelos base
+- O ControlNet funciona duplicando as camadas de codificação de um modelo de difusão pré-treinado e conectando a cópia à rede original por meio do que o artigo chama de camadas de "convolução zero" — camadas convolucionais cujos pesos começam em zero, de modo que o treinamento parte exatamente do comp
+- Fontes: arxiv.org, o repositório lllyasviel/ControlNet no GitHub, a página de acesso aberto da CVF para a ICCV 2023 e a lista de prêmios em thecvf.com.
+- Arquivos de modelo do ControlNet 1.1 para Stable Diffusion 1.5
+- A versão oficial do ControlNet 1.1 para Stable Diffusion 1.5 traz 14 arquivos de modelo de cerca de 1.45 GB cada: 11 marcados como prontos para produção e 3 experimentais.
+- `control_v11p_sd15_canny`
+- `control_v11f1p_sd15_depth`
+- `control_v11p_sd15_normalbae`
+- Mapa de normais de superfície
+- `control_v11p_sd15_openpose`
+- Pose humana (corpo, mãos, rosto)
+- `control_v11p_sd15_scribble`
+- Rabisco feito à mão ou gerado
+- Mapa de segmentação semântica
+- `control_v11p_sd15_softedge`
+- Bordas suaves (HED ou PIDI)
+- `control_v11p_sd15_lineart`
+- `control_v11p_sd15s2_lineart_anime`
+- Linhas de anime (exige um modelo base de anime à parte)
+- Linhas retas (arquitetura, interiores)
+- `control_v11p_sd15_inpaint`
+- `control_v11f1e_sd15_tile`
+- Tile: adiciona detalhes (experimental)
+- `control_v11e_sd15_shuffle`
+- Embaralhamento de conteúdo (experimental)
+- Edição Instruct Pix2Pix (experimental)
+- O nome de um arquivo se lê assim: `v11` é o ControlNet 1.1, `p` significa pronto para produção, `e` experimental, `f1` uma versão corrigida e `sd15` o modelo base. Portanto, `control_v11f1e_sd15_tile.pth` é o modelo Tile corrigido e experimental para SD 1.5.
+- Baixe os arquivos em [lllyasviel/ControlNet-v1-1 no Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main). Eles não funcionam com SDXL nem SD 3.5, que precisam de checkpoints próprios.
+- ControlNet para SDXL, SD 3.5, FLUX e Qwen-Image
+- Um modelo de controle só funciona com a família de modelos base para a qual foi treinado. Para SDXL, checkpoints da comunidade como os do xinsir são uma escolha comum; para o Stable Diffusion 3.5 Large, a Stability AI publica ControlNets de Blur, Canny e Depth.
+- A Black Forest Labs oferece o [FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) e o FLUX.1 Canny como modelos de controle de 12 bilhões de parâmetros, não como pequenos arquivos adicionais; as versões abertas `dev` usam a FLUX.1 [dev] Non-Commercial License. Para o Qwen-Image
+- O [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) já vem com ControlNet integrado e não precisa de extensão separada. A PromptQuorum não testou nenhuma dessas combinações.
+- O AUTOMATIC1111 espera os modelos ControlNet em `extensions/sd-webui-controlnet/models`. O ComfyUI os lê de `ComfyUI/models/controlnet`, e você os carrega com os nós Load ControlNet e Apply ControlNet ([guia do ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet)); muitos preprocessadore
+- Extensão sd-webui-controlnet (AUTOMATIC1111)
+- Permitido; ao distribuí-la vale o copyleft da GPL
+- Termos de licença são texto jurídico, não material de marketing — esta seção resume termos publicados publicamente, mas não é aconselhamento jurídico. Leia sempre o arquivo `LICENSE` real ou o model card no Hugging Face do checkpoint específico que pretende usar antes de qualquer implantação comerci
+- O tamanho do arquivo dá uma primeira noção da memória extra: um arquivo do ControlNet 1.1 para SD 1.5 tem cerca de 1.45 GB, o Canny SDXL do xinsir cerca de 2.5 GB e o Depth da Stability AI para SD 3.5 Large cerca de 8.6 GB. Um arquivo T2I-Adapter Canny para SDXL tem cerca de 0.16 GB na versão fp16.
+- O uso real de VRAM depende da interface, da resolução, da precisão e das configurações de memória, e vários modelos ControlNet ao mesmo tempo se somam. O [README do sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) indica um mínimo de 4 GB no Windows com placa NVIDIA Ampere, o pa
+- Controle estrutural preciso, com muitos tipos de condicionamento e checkpoints pré-treinados
+- Maior: arquivos de modelo de cerca de 1.45 a 8.6 GB
+- Muito menor: Canny SDXL de cerca de 0.16 GB (fp16)
+- ControlNet, T2I-Adapter e IP-Adapter não são mutuamente exclusivos — muitos fluxos de trabalho combinam ControlNet (para pose ou composição) com IP-Adapter (para consistência de estilo ou personagem) na mesma geração. Qual combinação faz sentido depende do que você quer fixar: estrutura (ControlNet,
+- Do lado das interfaces, o [ComfyUI](https://github.com/Comfy-Org/ComfyUI) tem nós nativos de ControlNet sem necessidade de extensão separada; o [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) precisa da extensão da comunidade [sd-webui-controlnet](https://github.com/Mikubill
+- **Leitor que precisa de uma pose exata, um ângulo de câmera ou um posicionamento de objeto preciso.** O ControlNet é uma forma direta de prender uma imagem gerada a uma estrutura específica que a redação do prompt sozinha não consegue reproduzir de forma confiável.
+- Ele consome VRAM além do modelo base. O acréscimo depende do modelo: um arquivo ControlNet 1.1 para SD 1.5 tem cerca de 1.45 GB, o Canny SDXL do xinsir cerca de 2.5 GB e o Depth para SD 3.5 Large cerca de 8.6 GB. Vários modelos ControlNet ao mesmo tempo se somam. A PromptQuorum não mediu o uso real 
+- Quais arquivos de modelo do ControlNet devo baixar e onde colocá-los?
+- Para o Stable Diffusion 1.5, baixe os arquivos do ControlNet 1.1 em [lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main), por exemplo control_v11p_sd15_canny ou control_v11f1p_sd15_depth. Coloque-os em extensions/sd-webui-controlnet/models no AUTOMATIC1111 ou em 
+- Posso usar o ControlNet com renders 3D?
+- Sim. Renderize da sua cena 3D, por exemplo no Blender, um mapa de profundidade ou de normais, carregue-o como imagem de controle, sem preprocessador, e escolha o modelo de profundidade ou de normais correspondente. O modelo normalbae do SD 1.5 espera as cores de normais na convenção ScanNet, então c
+- O ControlNet conquistou seu lugar como uma forma muito usada de adicionar controle estrutural preciso ao Stable Diffusion — não como um produto em si, mas como uma técnica de pesquisa bem documentada, com um grande ecossistema de checkpoints construído ao seu redor desde sua estreia na ICCV 2023. Qu
+- [lllyasviel/ControlNet-v1-1 no Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main): arquivos e tamanhos do ControlNet 1.1.
+- [Guia de ControlNet do ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet): pasta de modelos e nós.
+- [Guia de ControlNet do Diffusers, Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet): situação dos adaptadores e famílias compatíveis.
+- [FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) e [Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union): fichas dos modelos e licenças.
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge): ControlNet integrado.
+- ⚠️ **لا تحديث منذ 25 فبراير 2024: لم يشهد ControlNet أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **ControlNet هو معمارية شبكة عصبية تضيف توجيهًا بنيويًا دقيقًا — هيكل وضعية، خريطة عمق، مخطط حواف، رسم تخطيطي — إلى توليد صور Stable Diffusion، بحيث تتبع 
+- ملفات نماذج ControlNet 1.1
+- FLUX وQwen-Image ونماذج أساسية أخرى
+- يعمل ControlNet عن طريق تكرار طبقات ترميز نموذج انتشار مُدرَّب مسبقًا، وربط النسخة بالشبكة الأصلية عبر ما تسمّيه الورقة طبقات "الالتفاف الصفري" (zero convolution) — طبقات التفافية تبدأ أوزانها من الصفر، بحيث يبدأ التدريب من السلوك الأصلي الدقيق للنموذج الأساسي ويتعلم إشارة الاشتراط الجديدة تدريجيًا 
+- المصادر: arxiv.org، ومستودع lllyasviel/ControlNet على GitHub، وصفحة الوصول المفتوح الخاصة بـCVF لمؤتمر ICCV 2023، وقائمة الجوائز على thecvf.com.
+- ملفات نماذج ControlNet 1.1 لـStable Diffusion 1.5
+- يضم الإصدار الرسمي ControlNet 1.1 لـStable Diffusion 1.5 ‏14 ملف نموذج بحجم يقارب 1.45 GB لكل منها: 11 مصنفة جاهزة للإنتاج و3 تجريبية.
+- `control_v11p_sd15_canny`
+- `control_v11f1p_sd15_depth`
+- `control_v11p_sd15_normalbae`
+- `control_v11p_sd15_openpose`
+- وضعية الإنسان (الجسم واليدان والوجه)
+- `control_v11p_sd15_scribble`
+- خربشة مرسومة يدويًا أو مولَّدة
+- `control_v11p_sd15_softedge`
+- `control_v11p_sd15_lineart`
+- `control_v11p_sd15s2_lineart_anime`
+- رسم أنمي خطي (يتطلب نموذج أنمي أساسيًا منفصلًا)
+- خطوط مستقيمة (العمارة والديكور الداخلي)
+- `control_v11p_sd15_inpaint`
+- `control_v11f1e_sd15_tile`
+- Tile: يضيف التفاصيل (تجريبي)
+- `control_v11e_sd15_shuffle`
+- تحرير Instruct Pix2Pix (تجريبي)
+- يُقرأ اسم الملف هكذا: `v11` تعني ControlNet 1.1، و`p` جاهز للإنتاج، و`e` تجريبي، و`f1` إصدار يصلح خللًا، و`sd15` النموذج الأساسي. إذن `control_v11f1e_sd15_tile.pth` هو نموذج Tile التجريبي المصحَّح لـSD 1.5.
+- نزّل الملفات من [lllyasviel/ControlNet-v1-1 على Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main). لا تعمل هذه الملفات مع SDXL أو SD 3.5، إذ يحتاج كل منهما إلى نقاط تفتيش خاصة به.
+- ControlNet لـSDXL وSD 3.5 وFLUX وQwen-Image
+- لا يعمل نموذج التحكم إلا مع عائلة النموذج الأساسي التي دُرّب عليها. في SDXL تُعد نقاط التفتيش المجتمعية، مثل نماذج xinsir، خيارًا شائعًا، وفي Stable Diffusion 3.5 Large تنشر Stability AI نماذج ControlNet لـBlur وCanny وDepth.
+- تقدّم Black Forest Labs‏ [FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) وFLUX.1 Canny بوصفهما نموذجي تحكم بحجم 12 مليار معامل، لا ملفات إضافية صغيرة؛ وتخضع إصدارات `dev` المفتوحة لترخيص FLUX.1 [dev] Non-Commercial License. وبالنسبة إلى Qwen-Image تنشر InstantX [نموذج Contr
+- يأتي [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) مع ControlNet مدمج، لذا لا يحتاج إلى إضافة منفصلة. لم تختبر PromptQuorum أيًّا من هذه التوليفات.
+- يتوقع AUTOMATIC1111 وجود نماذج ControlNet في `extensions/sd-webui-controlnet/models`. ويقرؤها ComfyUI من `ComfyUI/models/controlnet` ثم تُحمَّل بعقدتي Load ControlNet وApply ControlNet ([دليل ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet))؛ ويتطلب كثير من المعالجات المسبقة عقدًا مخ
+- إضافة sd-webui-controlnet‏ (AUTOMATIC1111)
+- مسموح؛ وعند توزيعها تسري شروط GPL المتبادلة
+- شروط الترخيص نص قانوني، وليست مادة تسويقية — يلخّص هذا القسم شروطًا منشورة علنًا، لكنه ليس استشارة قانونية. اقرأ دائمًا ملف `LICENSE` الفعلي أو بطاقة النموذج على Hugging Face لنقطة التفتيش المحددة التي تنوي استخدامها قبل أي نشر تجاري.
+- يعطي حجم الملف فكرة أولية عن الذاكرة الإضافية: ملف ControlNet 1.1 لـSD 1.5 حجمه نحو 1.45 GB، وملف Canny من xinsir لـSDXL نحو 2.5 GB، وملف Depth من Stability AI لـSD 3.5 Large نحو 8.6 GB. أما ملف T2I-Adapter Canny لـSDXL فحجمه نحو 0.16 GB بصيغة fp16.
+- يتوقف استهلاك VRAM الفعلي على الواجهة والدقة وصيغة الحساب وإعدادات الذاكرة، ويتراكم عند استخدام عدة نماذج ControlNet معًا. يذكر [ملف README الخاص بـsd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) حدًّا أدنى قدره 4 GB على Windows ببطاقة NVIDIA Ampere مع الخيار `--xformers` ووضع 
+- تحكم بنيوي دقيق مع أنواع اشتراط ونقاط تفتيش مدرَّبة مسبقًا كثيرة
+- أعلى: ملفات نماذج بين نحو 1.45 و8.6 GB
+- أقل بكثير: ملف Canny لـSDXL نحو 0.16 GB‏ (fp16)
+- ControlNet وT2I-Adapter وIP-Adapter لا تُقصي بعضها البعض — تجمع كثير من مسارات العمل بين ControlNet (للوضعية أو التكوين) وIP-Adapter (لاتساق الأسلوب أو الشخصية) في التوليد نفسه. أي مزيج مناسب يعتمد على ما تريد تثبيته: البنية (ControlNet، T2I-Adapter) مقابل المظهر (IP-Adapter). يصنّف [دليل Diffusers 
+- من جانب الواجهات، يمتلك [ComfyUI](https://github.com/Comfy-Org/ComfyUI) عُقد ControlNet أصلية دون الحاجة لإضافة منفصلة؛ ويحتاج [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) الإضافة المجتمعية [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)؛ ويدمجه [In
+- **القارئ الذي يحتاج وضعية دقيقة أو زاوية كاميرا أو موضع جسم محدد.** ControlNet هو طريقة مباشرة لتثبيت صورة مُولَّدة على بنية محددة لا يمكن لصياغة الوصف النصي وحدها إعادة إنتاجها بشكل موثوق.
+- يضيف استهلاكًا لـVRAM فوق النموذج الأساسي. وتتوقف الزيادة على النموذج: ملف ControlNet 1.1 لـSD 1.5 حجمه نحو 1.45 GB، وملف Canny من xinsir لـSDXL نحو 2.5 GB، وملف Depth لـSD 3.5 Large نحو 8.6 GB. ويتراكم الاستهلاك عند استخدام عدة نماذج معًا. لم تقِس PromptQuorum الاستهلاك الفعلي لـVRAM.
+- ما ملفات نماذج ControlNet التي أنزّلها وأين أضعها؟
+- لـStable Diffusion 1.5 نزّل ملفات ControlNet 1.1 من [lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)، مثل control_v11p_sd15_canny أو control_v11f1p_sd15_depth. ضعها في extensions/sd-webui-controlnet/models مع AUTOMATIC1111 أو في ComfyUI/models/controlnet مع C
+- هل يمكنني استخدام ControlNet مع التصييرات ثلاثية الأبعاد؟
+- نعم. صيّر من مشهدك ثلاثي الأبعاد، في Blender مثلًا، خريطة عمق أو خريطة نواظم، وحمّلها كصورة تحكم من دون معالج مسبق، واختر نموذج العمق أو النواظم المطابق. ويتوقع نموذج normalbae لـSD 1.5 ألوان النواظم وفق اصطلاح ScanNet، لذا تحقق من ترتيب القنوات في تصييرك.
+- اكتسب ControlNet مكانته كطريقة واسعة الاستخدام لإضافة تحكم بنيوي دقيق إلى Stable Diffusion — ليس كمنتج قائم بذاته، بل كأسلوب بحثي موثَّق جيدًا مع منظومة كبيرة من نقاط التفتيش بُنيت حوله منذ ظهوره الأول في ICCV 2023. يستطيع من يستخدم بالفعل AUTOMATIC1111 أو ComfyUI أو InvokeAI إضافة اشتراط الوضعية أو
+- [lllyasviel/ControlNet-v1-1 على Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main): ملفات ControlNet 1.1 وأحجامها.
+- [دليل ControlNet في ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet): مجلد النماذج والعقد.
+- [دليل ControlNet في Diffusers من Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet): وضع المحوّلات وعائلات النماذج المدعومة.
+- [FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) و[Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union): بطاقات النماذج والتراخيص.
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge): ControlNet مدمج.
+- ⚠️ **自 2024年2月25日 以来没有更新：ControlNet 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **ControlNet是一种神经网络架构，为Stable Diffusion图像生成添加精确的结构化引导——姿势骨架、深度图、边缘轮廓、涂鸦草图——使生成的图像遵循该结构，而不仅仅依赖文本提示词。** 它在斯坦福大学Lvmin Zhang、Anyi Rao和Maneesh Agrawala发表于ICCV 2023的论文《Adding Conditional Control to Text-to-Image Diffusion Models》中提出，该
+- ControlNet的工作原理是复制预训练扩散模型的编码层，并通过论文所称的"零卷积"层将副本连接到原始网络——这些卷积层的权重从零开始，因此训练从基础模型完全原始的行为出发，仅逐步学习新的条件信号。原始模型的权重在此过程中保持锁定（冻结），因此添加ControlNet不会改动基础Stable Diffusion模型的权重。
+- 资料来源：arxiv.org、GitHub上的lllyasviel/ControlNet仓库、CVF的ICCV 2023开放获取页面以及thecvf.com的获奖名单。
+- 适用于Stable Diffusion 1.5的ControlNet 1.1模型文件
+- 官方ControlNet 1.1（Stable Diffusion 1.5版）共列出14个模型文件，每个约1.45 GB：11个标记为可用于生产，3个为实验版。
+- `control_v11p_sd15_canny`
+- `control_v11f1p_sd15_depth`
+- `control_v11p_sd15_normalbae`
+- `control_v11p_sd15_openpose`
+- `control_v11p_sd15_scribble`
+- `control_v11p_sd15_softedge`
+- `control_v11p_sd15_lineart`
+- `control_v11p_sd15s2_lineart_anime`
+- `control_v11p_sd15_inpaint`
+- `control_v11f1e_sd15_tile`
+- `control_v11e_sd15_shuffle`
+- 文件名这样读：`v11`表示ControlNet 1.1，`p`表示可用于生产，`e`表示实验版，`f1`表示修复版，`sd15`表示基础模型。因此`control_v11f1e_sd15_tile.pth`就是面向SD 1.5的修复版实验性Tile模型。
+- 文件可从[Hugging Face上的lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)下载。它们不适用于SDXL或SD 3.5，这两者需要各自的检查点。
+- 适用于SDXL、SD 3.5、FLUX和Qwen-Image的ControlNet
+- 控制模型只能配合其训练所针对的基础模型系列使用。SDXL常用xinsir等社区检查点；Stable Diffusion 3.5 Large则有Stability AI发布的Blur、Canny和Depth ControlNet。
+- Black Forest Labs提供的[FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev)和FLUX.1 Canny是120亿参数的控制模型，而不是小型附加文件；开放的`dev`版本采用FLUX.1 [dev] Non-Commercial License。针对Qwen-Image，InstantX以Apache 2.0发布了[ControlNet Union模型](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union)。
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)内置ControlNet，无需单独安装扩展。PromptQuorum尚未测试上述任何组合。
+- AUTOMATIC1111的ControlNet模型应放在`extensions/sd-webui-controlnet/models`。ComfyUI从`ComfyUI/models/controlnet`读取，再通过Load ControlNet和Apply ControlNet节点调用（[ComfyUI指南](https://docs.comfy.org/tutorials/controlnet/controlnet)）；许多预处理器需要comfyui_controlnet_aux等自定义节点。InvokeAI使用自带的模型管理器。
+- sd-webui-controlnet扩展（AUTOMATIC1111）
+- 许可条款是法律文本，而非营销文案——本节总结了公开发布的条款，但不构成法律建议。在任何商业部署前，请务必查阅你计划使用的具体检查点的实际`LICENSE`文件或Hugging Face模型卡片。
+- 文件大小可以粗略反映额外的内存需求：SD 1.5的ControlNet 1.1文件约1.45 GB，xinsir的SDXL Canny文件约2.5 GB，Stability AI的SD 3.5 Large Depth文件约8.6 GB。SDXL的T2I-Adapter Canny文件（fp16版）约0.16 GB。
+- 实际显存占用取决于界面、分辨率、精度和内存设置，同时使用多个ControlNet模型会叠加。[sd-webui-controlnet的README](https://github.com/Mikubill/sd-webui-controlnet)给出的下限是：Windows、NVIDIA Ampere显卡、启用`--xformers`和Low VRAM选项时4 GB，最高768×832。PromptQuorum未测试过这些数字。
+- 低得多：SDXL Canny文件约0.16 GB（fp16）
+- ControlNet、T2I-Adapter和IP-Adapter并非互斥——许多工作流程会在同一次生成中结合使用ControlNet（用于姿势或构图）与IP-Adapter（用于风格或角色一致性）。哪种组合合理取决于你想固定的是什么：结构（ControlNet、T2I-Adapter）还是外观（IP-Adapter）。[Hugging Face的Diffusers指南](https://huggingface.co/docs/diffusers/using-diffusers/controlnet)现已将T2I-Adapter归为旧版适配器，并建议新项目使用ControlNet。
+- 在界面方面，[ComfyUI](https://github.com/Comfy-Org/ComfyUI)拥有原生ControlNet节点，无需单独扩展；[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)需要社区扩展[sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)；[InvokeAI](https://github.com/invoke-ai/InvokeAI)将其作为内置Control Layers集成到画布
+- **需要精确姿势、镜头角度或物体位置的读者。** ControlNet是将生成图像固定到特定结构的直接方式，而这种结构是单靠提示词表述无法可靠复现的。
+- 它会在基础模型之上额外占用显存，增量取决于模型：SD 1.5的ControlNet 1.1文件约1.45 GB，xinsir的SDXL Canny文件约2.5 GB，SD 3.5 Large Depth文件约8.6 GB。同时使用多个模型会叠加。PromptQuorum未实测实际显存占用。
+- 应该下载哪些ControlNet模型文件，放在哪里？
+- 对于Stable Diffusion 1.5，请从[lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)下载ControlNet 1.1文件，例如control_v11p_sd15_canny或control_v11f1p_sd15_depth。AUTOMATIC1111放在extensions/sd-webui-controlnet/models，ComfyUI放在ComfyUI/models/controlnet。SDXL和SD 3.5需要各自的检查点。
+- 可以。从3D场景（例如Blender）渲染出深度图或法线图，作为控制图载入，不使用预处理器，并选择对应的深度或法线模型。SD 1.5的normalbae模型要求法线颜色符合ScanNet约定，请检查渲染输出的通道顺序。
+- ControlNet赢得了为Stable Diffusion添加精确结构控制的常用方式这一地位——它本身并不是一款独立产品，而是一种记录详尽的研究技术，自ICCV 2023首次亮相以来，围绕它已经建立起庞大的检查点生态系统。已经使用AUTOMATIC1111、ComfyUI或InvokeAI的读者，无需更换平台即可添加姿势、深度、边缘或涂鸦草图条件控制，其底层代码采用不受限制的Apache-2.0许可。这种权衡是真实存在的：它不是一个应用程序，会在基础模型之上带来实实在在的设置步骤和可观的显存开销，而许可也并非单一答案——取决于你下载的检查点，从最古老SD 1.5模型的"openrail"，到
+- [Hugging Face上的lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)：ControlNet 1.1模型文件及大小。
+- [ComfyUI ControlNet指南](https://docs.comfy.org/tutorials/controlnet/controlnet)：模型文件夹与节点。
+- [Hugging Face Diffusers ControlNet指南](https://huggingface.co/docs/diffusers/using-diffusers/controlnet)：适配器状态与支持的模型系列。
+- [FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev)与[Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union)：模型卡与许可。
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)：内置ControlNet。
+- ⚠️ **2024년 2월 25일 이후 업데이트가 없습니다. ControlNet은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **ControlNet은 포즈 스켈레톤, 깊이 맵, 엣지 윤곽, 스케치 같은 정밀한 구조적 가이드를 Stable Diffusion 이미지 생성에 추가하는 신경망 아키텍처로, 생성된 이미지가 텍스트 프롬프트에만 의존하지 않고 그 구조를 따르도록 합니다.** 이는 스탠퍼드 대학교의 Lvmin Zhang, Anyi Rao, Maneesh Agra
+- FLUX, Qwen-Image 및 기타 기반 모델
+- ControlNet은 사전 학습된 확산 모델의 인코딩 레이어를 복제하고, 논문이 "제로 컨볼루션"이라고 부르는 레이어 — 가중치가 0에서 시작하는 컨볼루션 레이어 — 를 통해 그 복제본을 원본 네트워크에 연결하는 방식으로 작동합니다. 그 결과 학습은 기반 모델의 원래 동작 그대로에서 시작해 새로운 조건화 신호를 점진적으로만 학습합니다. 이 과정에서 원본 모델의 가중치는 고정(동결)된 상태로 유지되므로, ControlNet을 추가해도 기반 Stable Diffusion 가중치는 바뀌지 않습니다.
+- 출처: arxiv.org, GitHub의 lllyasviel/ControlNet 저장소, CVF의 ICCV 2023 오픈 액세스 페이지, thecvf.com의 수상 목록.
+- Stable Diffusion 1.5용 ControlNet 1.1 모델 파일
+- Stable Diffusion 1.5용 공식 ControlNet 1.1에는 각각 약 1.45 GB인 모델 파일 14개가 있습니다. 11개는 프로덕션용, 3개는 실험용으로 표시되어 있습니다.
+- `control_v11p_sd15_canny`
+- `control_v11f1p_sd15_depth`
+- `control_v11p_sd15_normalbae`
+- `control_v11p_sd15_openpose`
+- `control_v11p_sd15_scribble`
+- `control_v11p_sd15_softedge`
+- `control_v11p_sd15_lineart`
+- `control_v11p_sd15s2_lineart_anime`
+- 애니메 라인아트(별도의 애니메 기반 모델 필요)
+- `control_v11p_sd15_inpaint`
+- `control_v11f1e_sd15_tile`
+- `control_v11e_sd15_shuffle`
+- 파일 이름은 다음과 같이 읽습니다. `v11`은 ControlNet 1.1, `p`는 프로덕션용, `e`는 실험용, `f1`은 버그 수정판, `sd15`는 기반 모델입니다. 따라서 `control_v11f1e_sd15_tile.pth`는 SD 1.5용으로 수정된 실험용 Tile 모델입니다.
+- 파일은 [Hugging Face의 lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)에서 내려받습니다. SDXL이나 SD 3.5에서는 작동하지 않으며 각각 전용 체크포인트가 필요합니다.
+- SDXL, SD 3.5, FLUX, Qwen-Image용 ControlNet
+- 제어 모델은 학습에 사용된 기반 모델 계열에서만 작동합니다. SDXL에서는 xinsir 같은 커뮤니티 체크포인트가 흔히 쓰이며, Stable Diffusion 3.5 Large용으로는 Stability AI가 Blur, Canny, Depth ControlNet을 공개합니다.
+- Black Forest Labs는 [FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev)와 FLUX.1 Canny를 작은 추가 파일이 아닌 120억 파라미터 제어 모델로 제공합니다. 공개 `dev` 버전은 FLUX.1 [dev] Non-Commercial License를 따릅니다. Qwen-Image용으로는 InstantX가 Apache 2.0 라이선스의 [ControlNet Union 모델](https://huggingface.co/InstantX/Qwe
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)는 ControlNet을 내장하고 있어 별도 확장이 필요 없습니다. PromptQuorum은 이 조합들을 테스트하지 않았습니다.
+- AUTOMATIC1111에서는 ControlNet 모델을 `extensions/sd-webui-controlnet/models`에 둡니다. ComfyUI는 `ComfyUI/models/controlnet`에서 읽으며, Load ControlNet과 Apply ControlNet 노드로 불러옵니다([ComfyUI 가이드](https://docs.comfy.org/tutorials/controlnet/controlnet)). 많은 프리프로세서에는 comfyui_controlnet_aux 같은 커스텀 노드가 필요합니다. InvokeAI는
+- sd-webui-controlnet 확장(AUTOMATIC1111)
+- 허용. 배포할 때는 GPL 카피레프트가 적용됩니다
+- 라이선스 조건은 마케팅 문구가 아니라 법적 텍스트입니다 — 이 섹션은 공개된 조건을 요약한 것이며 법률 자문이 아닙니다. 상업적으로 배포하기 전에는 반드시 사용할 구체적인 체크포인트의 실제 `LICENSE` 파일이나 Hugging Face 모델 카드를 읽어보세요.
+- 파일 크기로 추가 메모리를 대략 가늠할 수 있습니다. SD 1.5용 ControlNet 1.1 파일은 약 1.45 GB, xinsir의 SDXL Canny 파일은 약 2.5 GB, Stability AI의 SD 3.5 Large Depth 파일은 약 8.6 GB입니다. SDXL용 T2I-Adapter Canny 파일은 fp16 버전이 약 0.16 GB입니다.
+- 실제 VRAM 사용량은 UI, 해상도, 연산 정밀도, 메모리 설정에 따라 달라지며 여러 ControlNet을 동시에 쓰면 누적됩니다. [sd-webui-controlnet README](https://github.com/Mikubill/sd-webui-controlnet)는 Windows의 NVIDIA Ampere 카드에서 `--xformers`와 Low VRAM 옵션을 사용할 때 최소 4 GB, 최대 768×832를 안내합니다. PromptQuorum은 이 수치를 테스트하지 않았습니다.
+- 다양한 조건화 유형과 사전 학습 체크포인트를 갖춘 정밀한 구조 제어
+- 훨씬 작음: SDXL Canny 파일 약 0.16 GB(fp16)
+- ControlNet, T2I-Adapter, IP-Adapter는 서로 배타적이지 않습니다 — 많은 작업 흐름이 같은 생성 과정에서 ControlNet(포즈나 구도용)과 IP-Adapter(스타일이나 캐릭터 일관성용)를 함께 사용합니다. 어떤 조합이 적절한지는 고정하려는 대상이 구조(ControlNet, T2I-Adapter)인지 외형(IP-Adapter)인지에 달려 있습니다. [Hugging Face의 Diffusers 가이드](https://huggingface.co/docs/diffusers/using-diffusers/con
+- UI 측면에서 [ComfyUI](https://github.com/Comfy-Org/ComfyUI)는 별도의 확장 기능 없이 네이티브 ControlNet 노드를 갖추고 있고, [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)은 커뮤니티 확장 기능 [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)이 필요하며, [InvokeAI](https://github.com/invoke-ai
+- **정확한 포즈, 카메라 각도, 오브젝트 배치가 필요한 독자.** ControlNet은 프롬프트 문구만으로는 신뢰성 있게 재현할 수 없는 특정 구조에 생성 이미지를 고정하는 직접적인 방법입니다.
+- 기반 모델에 더해 VRAM을 추가로 사용합니다. 증가량은 모델에 따라 다릅니다. SD 1.5용 ControlNet 1.1 파일은 약 1.45 GB, xinsir의 SDXL Canny 파일은 약 2.5 GB, SD 3.5 Large Depth 파일은 약 8.6 GB입니다. 여러 모델을 동시에 쓰면 누적됩니다. PromptQuorum은 실제 VRAM 사용량을 측정하지 않았습니다.
+- 어떤 ControlNet 모델 파일을 내려받아 어디에 두어야 합니까?
+- Stable Diffusion 1.5용으로는 [lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)에서 control_v11p_sd15_canny나 control_v11f1p_sd15_depth 같은 ControlNet 1.1 파일을 내려받습니다. AUTOMATIC1111은 extensions/sd-webui-controlnet/models, ComfyUI는 ComfyUI/models/controlnet에 둡니다. SDXL과 S
+- ControlNet을 3D 렌더와 함께 사용할 수 있습니까?
+- 가능합니다. Blender 같은 3D 장면에서 깊이 맵이나 노멀 맵을 렌더링해 제어 이미지로 불러오고, 프리프로세서 없이 해당 깊이 또는 노멀 모델을 선택합니다. SD 1.5의 normalbae 모델은 ScanNet 방식의 노멀 색상을 기준으로 하므로 렌더의 채널 순서를 확인하십시오.
+- ControlNet은 그 자체로 하나의 제품이 아니라, ICCV 2023 데뷔 이후 그 주위에 방대한 체크포인트 생태계가 형성된, 잘 문서화된 연구 기법으로서 Stable Diffusion에 정밀한 구조적 제어를 더하는 널리 쓰이는 방법이라는 지위를 얻었습니다. 이미 AUTOMATIC1111, ComfyUI, InvokeAI를 사용 중인 독자는 플랫폼을 바꾸지 않고도 포즈, 깊이, 엣지, 스케치 조건화를 추가할 수 있으며, 기반 코드는 제한 없는 Apache-2.0 라이선스를 갖고 있습니다. 트레이드오프는 실재합니다 — 이것은 앱이
+- [Hugging Face의 lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main): ControlNet 1.1 모델 파일과 크기.
+- [ComfyUI ControlNet 가이드](https://docs.comfy.org/tutorials/controlnet/controlnet): 모델 폴더와 노드.
+- [Hugging Face Diffusers ControlNet 가이드](https://huggingface.co/docs/diffusers/using-diffusers/controlnet): 어댑터 상태와 지원 모델 계열.
+- [FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev)와 [Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union): 모델 카드와 라이선스.
+- [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge): 내장 ControlNet.

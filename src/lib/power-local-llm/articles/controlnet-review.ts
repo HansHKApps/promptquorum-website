@@ -14,8 +14,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/controlnet-review-hero-en.webp',
@@ -42,10 +42,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'controlnet vs t2i-adapter',
       'download controlnet models',
     ],
-    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter'],
+    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter', 'FLUX.1', 'Qwen-Image'],
     current_hardware_mentioned: ['4 GB VRAM', '6 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '⚠️ **No update since 25 February 2024: ControlNet has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** **ControlNet is a neural network architecture that adds precise structural guidance — a pose skeleton, a depth map, an edge outline, a scribble — to Stable Diffusion image generation, so a generated image follows that structure instead of relying on the text prompt alone.** It was introduced in the ICCV 2023 paper "Adding Conditional Control to Text-to-Image Diffusion Models" by Lvmin Zhang, Anyi Rao, and Maneesh Agrawala (Stanford University), which won the conference\'s Marr Prize for best paper. ControlNet is not a standalone app — it is distributed as code (Apache License 2.0) and model checkpoints (license varies by checkpoint) that install into a Stable Diffusion UI you already run, such as [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) via a community extension, [ComfyUI](https://github.com/comfyanonymous/ComfyUI) via native nodes, or [InvokeAI](https://github.com/invoke-ai/InvokeAI) via built-in Control Layers. Verify current checkpoint licenses on [Hugging Face](https://huggingface.co/lllyasviel) before any commercial use.',
+      '⚠️ **No update since 25 February 2024: ControlNet has been quiet for more than three months and may be unmaintained. Check the project before relying on it.** **ControlNet is a neural network architecture that adds precise structural guidance — a pose skeleton, a depth map, an edge outline, a scribble — to Stable Diffusion image generation, so a generated image follows that structure instead of relying on the text prompt alone.** It was introduced in the ICCV 2023 paper "Adding Conditional Control to Text-to-Image Diffusion Models" by Lvmin Zhang, Anyi Rao, and Maneesh Agrawala (Stanford University), which won the conference\'s Marr Prize for best paper. ControlNet is not a standalone app — it is distributed as code (Apache License 2.0) and model checkpoints (license varies by checkpoint) that install into a Stable Diffusion UI you already run, such as [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) via a community extension, [ComfyUI](https://github.com/Comfy-Org/ComfyUI) via native nodes, or [InvokeAI](https://github.com/invoke-ai/InvokeAI) via built-in Control Layers. Verify current checkpoint licenses on [Hugging Face](https://huggingface.co/lllyasviel) before any commercial use.',
     quickAnswerTop: {
       en: {
         question: 'What is ControlNet and do I need a separate app to use it?',
@@ -58,7 +58,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Conditioning types include Canny edge, depth, OpenPose (human pose), scribble, segmentation, lineart, soft edge, and normal map, among others.',
           'It is free and open-weights — there is no separate paid ControlNet product; cost is just your own GPU, electricity, and whichever Stable Diffusion UI you already use.',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -66,6 +66,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'What ControlNet Is', anchor: 'what-is-controlnet' },
       { label: 'The Research Behind It', anchor: 'research-origin' },
       { label: 'Conditioning Types', anchor: 'conditioning-types' },
+      { label: 'ControlNet 1.1 Model Files', anchor: 'model-files' },
+      { label: 'FLUX, Qwen-Image and Other Base Models', anchor: 'newer-models' },
       { label: 'How to Install and Use ControlNet', anchor: 'how-to-install' },
       { label: 'License: Code vs. Model Weights', anchor: 'license' },
       { label: 'Hardware and VRAM', anchor: 'vram' },
@@ -100,7 +102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'A text prompt tells an artist what to draw in words; a ControlNet input hands that artist a traced outline to draw over — the outline fixes the pose and composition, while the prompt still decides style and content.' },
         ],
         content: [
-          'ControlNet works by duplicating the encoding layers of a pretrained diffusion model and connecting the copy to the original network through what the paper calls "zero convolution" layers — convolution layers whose weights start at zero, so training begins from the base model\'s exact original behavior and only gradually learns the new conditioning signal. The original model\'s weights stay locked (frozen) during this process, which is why adding ControlNet does not degrade the base Stable Diffusion model\'s image quality.',
+          'ControlNet works by duplicating the encoding layers of a pretrained diffusion model and connecting the copy to the original network through what the paper calls "zero convolution" layers — convolution layers whose weights start at zero, so training begins from the base model\'s exact original behavior and only gradually learns the new conditioning signal. The original model\'s weights stay locked (frozen) during this process, so adding ControlNet leaves the base Stable Diffusion weights unchanged.',
           'Practically, this means you feed the pipeline two things instead of one: a text prompt (as usual) and a control image — a pose skeleton, a depth map, an edge outline, or a rough scribble. The output follows the composition and structure of the control image while still incorporating the prompt\'s style and subject description.',
           '**ControlNet is not a finished application.** The paper describes an architecture, and the [reference GitHub repository](https://github.com/lllyasviel/ControlNet) provides code and pretrained model weights, but there is no ControlNet installer you double-click. To actually use it, you install it as an extension or built-in feature inside a Stable Diffusion interface you already run — see [How to Install and Use ControlNet](#how-to-install) below.',
           'The lead author, Lvmin Zhang, is a researcher affiliated with Stanford University (with earlier study at the Chinese University of Hong Kong and Soochow University) who publishes under the GitHub handle [lllyasviel](https://github.com/lllyasviel). The same person also created [Fooocus](https://github.com/lllyasviel/Fooocus), a simplified Stable Diffusion interface built around fewer clicks to a first image — a connection worth knowing if you use both projects, since design decisions in one sometimes carry over to the other.',
@@ -124,7 +126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ControlNet\'s code and first pretrained weights were published on GitHub in February 2023, alongside the arXiv preprint. A more refined "ControlNet 1.1" release followed on April 14, 2023, expanding the set of supported conditioning types and improving robustness across them. The paper was formally published at [ICCV 2023](https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.html) and received the conference\'s Marr Prize, confirmed on the [Computer Vision Foundation\'s official awards page](https://www.thecvf.com/?page_id=413).',
           'ControlNet was built around, and first demonstrated on, the original Stable Diffusion 1.5 architecture. The open-source community — and later Stability AI itself — subsequently trained additional ControlNet checkpoints for newer base models, including Stable Diffusion XL and Stable Diffusion 3.5, extending the same conditioning technique to each new model generation. See [Stable Diffusion Review](/power-local-llm/stable-diffusion-review) for background on those base models.',
         ],
-        note: 'Facts verified directly against arxiv.org, the lllyasviel/ControlNet GitHub repository, the CVF ICCV 2023 open-access page, and thecvf.com\'s official awards listing on 2026-09-06.',
+        note: 'Sources: arxiv.org, the lllyasviel/ControlNet GitHub repository, the CVF ICCV 2023 open-access page, and thecvf.com\'s awards listing.',
       },
       conditioningTypes: {
         id: 'conditioning-types',
@@ -149,6 +151,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'Model names and behavior verified against the [lllyasviel/ControlNet-v1-1-nightly repository](https://github.com/lllyasviel/ControlNet-v1-1-nightly) documentation. Which types a given UI exposes by default varies — check that UI\'s own model list.',
       },
+      modelFiles: {
+        id: 'model-files',
+        title: 'ControlNet 1.1 Model Files for Stable Diffusion 1.5',
+        snippetBlocks: [
+          { type: 'one-sentence', text: 'The official ControlNet 1.1 release for Stable Diffusion 1.5 lists 14 model files of about 1.45 GB each: 11 marked production-ready and 3 experimental.' },
+        ],
+        columns: ['Model file', 'Control input'],
+        rows: [
+          { 'Model file': '`control_v11p_sd15_canny`', 'Control input': 'Canny edges' },
+          { 'Model file': '`control_v11f1p_sd15_depth`', 'Control input': 'Depth map' },
+          { 'Model file': '`control_v11p_sd15_normalbae`', 'Control input': 'Surface normal map' },
+          { 'Model file': '`control_v11p_sd15_openpose`', 'Control input': 'Human pose (body, hands, face)' },
+          { 'Model file': '`control_v11p_sd15_scribble`', 'Control input': 'Hand-drawn or synthesized scribble' },
+          { 'Model file': '`control_v11p_sd15_seg`', 'Control input': 'Semantic segmentation map' },
+          { 'Model file': '`control_v11p_sd15_softedge`', 'Control input': 'Soft edges (HED or PIDI)' },
+          { 'Model file': '`control_v11p_sd15_lineart`', 'Control input': 'Line art' },
+          { 'Model file': '`control_v11p_sd15s2_lineart_anime`', 'Control input': 'Anime line art (needs a separate anime base model)' },
+          { 'Model file': '`control_v11p_sd15_mlsd`', 'Control input': 'Straight lines (architecture, interiors)' },
+          { 'Model file': '`control_v11p_sd15_inpaint`', 'Control input': 'Inpainting mask' },
+          { 'Model file': '`control_v11f1e_sd15_tile`', 'Control input': 'Tile: adds detail (experimental)' },
+          { 'Model file': '`control_v11e_sd15_shuffle`', 'Control input': 'Content shuffle (experimental)' },
+          { 'Model file': '`control_v11e_sd15_ip2p`', 'Control input': 'Instruct Pix2Pix editing (experimental)' },
+        ],
+        content: [
+          'Read a file name from left to right: `v11` is ControlNet 1.1, `p` means production-ready, `e` experimental, `f1` a bug-fix release, and `sd15` the base model. So `control_v11f1e_sd15_tile.pth` is the fixed, experimental Tile model for SD 1.5.',
+          'Download the files from [lllyasviel/ControlNet-v1-1 on Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main). These files do not work with SDXL or SD 3.5, which need their own checkpoints.',
+        ],
+      },
+      newerModels: {
+        id: 'newer-models',
+        title: 'ControlNet for SDXL, SD 3.5, FLUX and Qwen-Image',
+        content: [
+          'A control model only works with the base model family it was trained for. For SDXL, community checkpoints such as those from xinsir are a common choice; for Stable Diffusion 3.5 Large, Stability AI publishes Blur, Canny and Depth ControlNets.',
+          'Black Forest Labs offers [FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) and FLUX.1 Canny as 12-billion-parameter control models rather than small add-on files; the open `dev` versions use the FLUX.1 [dev] Non-Commercial License. For Qwen-Image, InstantX publishes a [ControlNet Union model](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union) under Apache 2.0.',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) ships with an integrated ControlNet, so it needs no separate extension. PromptQuorum has not tested any of these combinations.',
+        ],
+      },
       howToInstall: {
         id: 'how-to-install',
         title: 'How to Install and Use ControlNet in AUTOMATIC1111 or ComfyUI',
@@ -159,7 +198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Confirm you already have a working Stable Diffusion UI', whyItMatters: 'ControlNet has nothing to attach to without AUTOMATIC1111, ComfyUI, or InvokeAI already installed and generating images — see [Stable Diffusion Review](/power-local-llm/stable-diffusion-review) if you have not set one up yet.' },
           { title: 'Install the ControlNet extension (AUTOMATIC1111) or confirm native support (ComfyUI/InvokeAI)', whyItMatters: 'AUTOMATIC1111 does not ship with ControlNet built in — add the community [sd-webui-controlnet extension](https://github.com/Mikubill/sd-webui-controlnet) via the Extensions tab. ComfyUI includes ControlNet-related nodes in its core; InvokeAI exposes ControlNet through its built-in Control Layers feature, so no separate extension install is needed for either.' },
           { title: 'Download a ControlNet model checkpoint matching your base model', whyItMatters: 'A checkpoint trained for SD 1.5 will not work correctly with SDXL or SD 3.5 — match the ControlNet model to the Stable Diffusion version you are running, and confirm its license before downloading (see the license section below).' },
-          { title: 'Place the checkpoint in the correct models folder', whyItMatters: 'AUTOMATIC1111 expects ControlNet models in `extensions/sd-webui-controlnet/models`; ComfyUI and InvokeAI use their own documented model directories — check that UI\'s current setup guide for the exact path.' },
+          { title: 'Place the checkpoint in the correct models folder', whyItMatters: 'AUTOMATIC1111 expects ControlNet models in `extensions/sd-webui-controlnet/models`. ComfyUI reads them from `ComfyUI/models/controlnet`, then you load them with the Load ControlNet and Apply ControlNet nodes ([ComfyUI guide](https://docs.comfy.org/tutorials/controlnet/controlnet)); many preprocessors need custom nodes such as comfyui_controlnet_aux. InvokeAI uses its own model manager.' },
           { title: 'Choose a conditioning type and provide a control image', whyItMatters: 'Select the matching preprocessor (Canny, depth, OpenPose, etc.) for your control image, or let the UI auto-generate one from an uploaded reference photo.' },
           { title: 'Set the ControlNet weight/strength and generate', whyItMatters: 'Lower strength lets the prompt influence composition more; higher strength locks the output more tightly to the control image — most UIs default to a middle value you can adjust per result.' },
         ],
@@ -179,6 +218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Component': 'Original SD 1.5 ControlNet checkpoints (lllyasviel on Hugging Face)', 'License': '"openrail" (CreativeML OpenRAIL-M family, inherited from Stable Diffusion)', 'Commercial use': 'Allowed, subject to use-based content restrictions' },
           { 'Component': 'Community SDXL checkpoints (e.g. xinsir account)', 'License': 'Commonly Apache License 2.0', 'Commercial use': 'Allowed, no restrictions — verify per checkpoint' },
           { 'Component': 'Stability AI official SD 3.5 Large ControlNets', 'License': 'Stability AI Community License', 'Commercial use': 'Free under $1,000,000 annual revenue with registration; Enterprise license required above that' },
+          { 'Component': 'sd-webui-controlnet extension (AUTOMATIC1111)', 'License': 'GPL-3.0', 'Commercial use': 'Allowed; GPL copyleft applies if you distribute it' },
         ],
         content: [
           'This is the single most important fact to check before using ControlNet in a commercial product: the license is not one number. The reference implementation\'s code is [Apache License 2.0](https://github.com/lllyasviel/ControlNet/blob/main/LICENSE), an unrestricted permissive license. But the model checkpoint you download is a separate file with its own license, and that license generally reflects the license family of the Stable Diffusion base model the checkpoint was trained against.',
@@ -186,15 +226,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Community-trained SDXL ControlNet checkpoints, such as the widely used models published under the xinsir Hugging Face account, are commonly released under the plain Apache License 2.0 — check the specific model card, since different community authors can choose different terms for their own checkpoints.',
           'Stability AI\'s own official ControlNets for Stable Diffusion 3.5 Large — covering Blur, Canny, and Depth conditioning, released November 26, 2024 — carry the [Stability AI Community License](https://huggingface.co/stabilityai/stable-diffusion-3.5-large-controlnet-depth), the same revenue-gated license used by SD 3.5 itself: free for individuals and organizations under $1,000,000 in aggregate annual revenue with registration, and an Enterprise license required above that threshold.',
         ],
-        note: 'License terms are legal text, not marketing copy — this section summarizes publicly published terms as of 2026-09-06 but is not legal advice. Always read the actual `LICENSE` file or Hugging Face model card for the exact checkpoint you plan to use before commercial deployment.',
+        note: 'License terms are legal text, not marketing copy — this section summarizes publicly published terms but is not legal advice. Always read the actual `LICENSE` file or Hugging Face model card for the exact checkpoint you plan to use before commercial deployment.',
       },
       vram: {
         id: 'vram',
         title: 'Hardware and VRAM with ControlNet',
         content: [
           'ControlNet adds a duplicated set of encoding layers on top of whichever Stable Diffusion model you are running, so it increases VRAM use beyond the base model\'s own requirement rather than replacing it.',
-          'Community reports and UI documentation generally describe roughly 1–2 GB of additional VRAM for a single ControlNet model on Stable Diffusion 1.5, and a larger increase — commonly cited around 2–4 GB per model — on SDXL, since SDXL\'s encoder layers are larger to duplicate. Using multiple ControlNet models simultaneously (for example, depth plus pose plus Canny at once) stacks this overhead further. Lighter alternatives such as T2I-Adapter (see the alternatives section below) are designed to add substantially less VRAM overhead than ControlNet, at the cost of somewhat less precise control in some community comparisons.',
-          'Because these figures come from community benchmarking rather than a controlled test PromptQuorum ran itself, treat them as planning ranges: confirm current VRAM behavior in your specific UI\'s documentation or issue tracker before assuming a borderline GPU will handle a given combination of base model and ControlNet.',
+          'File size gives a first idea of the extra memory: an SD 1.5 ControlNet 1.1 file is about 1.45 GB, the xinsir SDXL Canny file about 2.5 GB, and Stability AI\'s SD 3.5 Large Depth file about 8.6 GB. An SDXL T2I-Adapter Canny file is about 0.16 GB in its fp16 version.',
+          'Real VRAM use depends on the UI, resolution, precision and memory settings, and several ControlNet models at once add up. The [sd-webui-controlnet README](https://github.com/Mikubill/sd-webui-controlnet) lists a 4 GB minimum on Windows with an NVIDIA Ampere card, the `--xformers` flag and the Low VRAM option, up to 768×832. PromptQuorum has not tested these figures.',
         ],
         note: 'See [Stable Diffusion Review — Hardware Requirements](/power-local-llm/stable-diffusion-review) for base-model VRAM ranges before adding ControlNet\'s overhead on top.',
       },
@@ -215,15 +255,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Option': 'ControlNet',
-            'Best for': 'Most precise structural control, widest range of conditioning types, largest ecosystem of pretrained checkpoints',
-            'VRAM overhead': 'Higher — roughly 1–4 GB per model depending on base model',
+            'Best for': 'Precise structural control with many conditioning types and many pretrained checkpoints',
+            'VRAM overhead': 'Higher: model files of about 1.45 to 8.6 GB',
             'License / cost': 'Apache-2.0 code; checkpoint license varies (openrail / Apache-2.0 / Stability Community License)',
             'Key trade-off': 'More VRAM and setup than lighter adapters; checkpoint licensing needs per-file verification',
           },
           {
             'Option': 'T2I-Adapter',
             'Best for': 'Similar conditioning types (sketch, depth, Canny) with faster inference and lower VRAM',
-            'VRAM overhead': 'Substantially lower than ControlNet',
+            'VRAM overhead': 'Much lower: SDXL Canny file about 0.16 GB (fp16)',
             'License / cost': 'Free, open-weights',
             'Key trade-off': 'Smaller model, generally regarded as somewhat less precise than ControlNet in community comparisons',
           },
@@ -243,16 +283,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         content: [
-          'ControlNet, T2I-Adapter, and IP-Adapter are not mutually exclusive — many workflows combine ControlNet (for pose or composition) with IP-Adapter (for style or character consistency) in the same generation. Which combination makes sense depends on what you are trying to fix: structure (ControlNet, T2I-Adapter) versus appearance (IP-Adapter).',
+          'ControlNet, T2I-Adapter, and IP-Adapter are not mutually exclusive — many workflows combine ControlNet (for pose or composition) with IP-Adapter (for style or character consistency) in the same generation. Which combination makes sense depends on what you are trying to fix: structure (ControlNet, T2I-Adapter) versus appearance (IP-Adapter). The [Hugging Face Diffusers guide](https://huggingface.co/docs/diffusers/using-diffusers/controlnet) now files T2I-Adapter under legacy adapters and recommends ControlNet for new work.',
           'For the underlying Stable Diffusion model choice these techniques attach to, see [Stable Diffusion Review](/power-local-llm/stable-diffusion-review). For a broader comparison of local versus cloud image generation overall, see [Local AI Image Generation vs. Cloud](/power-local-llm/local-ai-image-generation-vs-cloud).',
-          'On the UI side, [ComfyUI](https://github.com/comfyanonymous/ComfyUI) has native ControlNet nodes with no separate extension needed; [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) needs the community [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) extension; [InvokeAI](https://github.com/invoke-ai/InvokeAI) integrates it as built-in Control Layers on its canvas; and [Fooocus](https://github.com/lllyasviel/Fooocus) — built by the same researcher who created ControlNet — includes its own simplified, ControlNet-based structural-guidance features rather than exposing raw ControlNet model selection.',
+          'On the UI side, [ComfyUI](https://github.com/Comfy-Org/ComfyUI) has native ControlNet nodes with no separate extension needed; [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) needs the community [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) extension; [InvokeAI](https://github.com/invoke-ai/InvokeAI) integrates it as built-in Control Layers on its canvas; and [Fooocus](https://github.com/lllyasviel/Fooocus) — built by the same researcher who created ControlNet — includes its own simplified, ControlNet-based structural-guidance features rather than exposing raw ControlNet model selection. The sd-webui-controlnet extension is GPL-3.0 licensed, and its repository was last pushed on 12 August 2024; Forge includes ControlNet without it.',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Who Should Use ControlNet',
         items: [
-          '**Reader who needs an exact pose, camera angle, or object placement.** ControlNet is the most direct way to lock a generated image to a specific structure that prompt wording alone cannot reliably reproduce.',
+          '**Reader who needs an exact pose, camera angle, or object placement.** ControlNet is a direct way to lock a generated image to a specific structure that prompt wording alone cannot reliably reproduce.',
           '**Reader already comfortable with a Stable Diffusion UI.** If you already run AUTOMATIC1111, ComfyUI, or InvokeAI, adding ControlNet is a checkpoint download and a UI setting, not a new platform to learn.',
           '**Illustrators and concept artists working from sketches.** Scribble and lineart conditioning let a rough sketch or clean line drawing guide the final composition directly.',
           '**Photographers or 3D artists reusing reference geometry.** Depth and normal-map conditioning carry over spatial layout from a reference photo or 3D render into a new stylized image.',
@@ -304,11 +344,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How much extra VRAM does ControlNet use?',
-            a: 'It adds VRAM on top of the base Stable Diffusion model rather than replacing that requirement. Community reports commonly describe roughly 1–2 GB of additional VRAM per ControlNet model on Stable Diffusion 1.5, and a larger increase on SDXL due to its larger encoder layers. Using multiple ControlNet models at once stacks this overhead further; these are planning ranges, not a controlled benchmark PromptQuorum ran itself.',
+            a: 'It adds VRAM on top of the base model. The extra amount depends on the model: an SD 1.5 ControlNet 1.1 file is about 1.45 GB, an SDXL Canny file from xinsir about 2.5 GB, and the SD 3.5 Large Depth file about 8.6 GB. Several ControlNet models at once add up. PromptQuorum has not measured real VRAM use.',
           },
           {
             q: 'What is the difference between ControlNet, T2I-Adapter, and IP-Adapter?',
             a: 'ControlNet and T2I-Adapter both condition generation on structural inputs like edges, depth, or pose, but T2I-Adapter uses a smaller architecture with lower VRAM overhead and faster inference, at some cost to precision in community comparisons. IP-Adapter conditions on a reference image\'s style or subject appearance rather than its structure, and is commonly combined with ControlNet rather than used as a replacement for it.',
+          },
+          {
+            q: 'Which ControlNet model files do I download, and where do they go?',
+            a: 'For Stable Diffusion 1.5, download the ControlNet 1.1 files from [lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main), for example control_v11p_sd15_canny or control_v11f1p_sd15_depth. Put them in extensions/sd-webui-controlnet/models for AUTOMATIC1111 or ComfyUI/models/controlnet for ComfyUI. SDXL and SD 3.5 need their own checkpoints.',
+          },
+          {
+            q: 'Can I use ControlNet with 3D renders?',
+            a: 'Yes. Render a depth map or a normal map from your 3D scene, for example in Blender, load it as the control image, skip the preprocessor and pick the matching depth or normal model. The SD 1.5 normalbae model expects normal-map colors in the ScanNet convention, so check your render\'s channel order.',
           },
         ],
       },
@@ -316,7 +364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'ControlNet earns its place as the standard way to add precise structural control to Stable Diffusion — not as a product in its own right, but as a well-documented research technique with a large ecosystem of checkpoints built around it since its ICCV 2023 debut. Readers who already run AUTOMATIC1111, ComfyUI, or InvokeAI can add pose, depth, edge, or scribble conditioning without switching platforms, and the underlying code carries an unrestricted Apache-2.0 license. The trade-off is real: it is not an app, it adds a genuine setup step and meaningful VRAM overhead on top of the base model, and licensing is not a single answer — it depends on which checkpoint you download, from "openrail" on the oldest SD 1.5 models to the revenue-gated Stability AI Community License on Stability\'s own SD 3.5 ControlNets. Readers who want lighter VRAM overhead for similar structural control should also evaluate T2I-Adapter; readers who have not yet set up a Stable Diffusion UI should start there first, since ControlNet has nothing to attach to on its own. For anyone who already generates images locally and needs more control than prompt wording provides, ControlNet remains the most thoroughly supported way to get it.',
+          'ControlNet earns its place as a widely used way to add precise structural control to Stable Diffusion — not as a product in its own right, but as a well-documented research technique with a large ecosystem of checkpoints built around it since its ICCV 2023 debut. Readers who already run AUTOMATIC1111, ComfyUI, or InvokeAI can add pose, depth, edge, or scribble conditioning without switching platforms, and the underlying code carries an unrestricted Apache-2.0 license. The trade-off is real: it is not an app, it adds a genuine setup step and meaningful VRAM overhead on top of the base model, and licensing is not a single answer — it depends on which checkpoint you download, from "openrail" on the oldest SD 1.5 models to the revenue-gated Stability AI Community License on Stability\'s own SD 3.5 ControlNets. Readers who want lighter VRAM overhead for similar structural control should also evaluate T2I-Adapter; readers who have not yet set up a Stable Diffusion UI should start there first, since ControlNet has nothing to attach to on its own. For anyone who already generates images locally and needs more control than prompt wording provides, ControlNet remains a well-supported way to get it.',
       },
       sources: {
         id: 'sources',
@@ -333,6 +381,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Stability AI — ControlNets for Stable Diffusion 3.5 Large](https://stability.ai/news/sd3-5-large-controlnets) — official announcement, November 26, 2024.',
           '[Mikubill/sd-webui-controlnet on GitHub](https://github.com/Mikubill/sd-webui-controlnet) — the community ControlNet extension for AUTOMATIC1111.',
           '[Fooocus on GitHub](https://github.com/lllyasviel/Fooocus) — the simplified Stable Diffusion interface by ControlNet\'s creator, Lvmin Zhang.',
+          '[lllyasviel/ControlNet-v1-1 on Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main): the ControlNet 1.1 model files and sizes.',
+          '[ComfyUI ControlNet guide](https://docs.comfy.org/tutorials/controlnet/controlnet): model folder and nodes.',
+          '[Hugging Face Diffusers ControlNet guide](https://huggingface.co/docs/diffusers/using-diffusers/controlnet): adapter status and supported model families.',
+          '[FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) and [Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union): model cards and licenses.',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge): integrated ControlNet.',
         ],
       },
       relatedReading: {
@@ -349,8 +402,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/controlnet-review-hero-de.webp',
@@ -377,10 +430,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'controlnet vs t2i-adapter',
       'controlnet modelle herunterladen',
     ],
-    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter'],
+    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter', 'FLUX.1', 'Qwen-Image'],
     current_hardware_mentioned: ['4 GB VRAM', '6 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '⚠️ **Kein Update seit dem 25. Februar 2024: Bei ControlNet hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** **ControlNet ist eine neuronale Netzwerkarchitektur, die präzise strukturelle Steuerung — ein Pose-Skelett, eine Tiefenkarte, eine Kantenzeichnung, eine Skizze — zur Stable-Diffusion-Bildgenerierung hinzufügt, sodass ein generiertes Bild dieser Struktur folgt statt sich allein auf den Text-Prompt zu verlassen.** Vorgestellt wurde die Methode im ICCV-2023-Paper "Adding Conditional Control to Text-to-Image Diffusion Models" von Lvmin Zhang, Anyi Rao und Maneesh Agrawala (Stanford University), das den Marr Prize der Konferenz für das beste Paper gewann. ControlNet ist keine eigenständige App — es wird als Code (Apache License 2.0) und Modell-Checkpoints (Lizenz variiert je Checkpoint) verteilt, die sich in eine bereits genutzte Stable-Diffusion-Oberfläche installieren lassen, etwa [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) per Community-Erweiterung, [ComfyUI](https://github.com/comfyanonymous/ComfyUI) per nativen Nodes oder [InvokeAI](https://github.com/invoke-ai/InvokeAI) per integrierten Control Layers. Prüfen Sie aktuelle Checkpoint-Lizenzen auf [Hugging Face](https://huggingface.co/lllyasviel), bevor Sie es kommerziell einsetzen.',
+      '⚠️ **Kein Update seit dem 25. Februar 2024: Bei ControlNet hat sich seit über drei Monaten nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** **ControlNet ist eine neuronale Netzwerkarchitektur, die präzise strukturelle Steuerung — ein Pose-Skelett, eine Tiefenkarte, eine Kantenzeichnung, eine Skizze — zur Stable-Diffusion-Bildgenerierung hinzufügt, sodass ein generiertes Bild dieser Struktur folgt statt sich allein auf den Text-Prompt zu verlassen.** Vorgestellt wurde die Methode im ICCV-2023-Paper "Adding Conditional Control to Text-to-Image Diffusion Models" von Lvmin Zhang, Anyi Rao und Maneesh Agrawala (Stanford University), das den Marr Prize der Konferenz für das beste Paper gewann. ControlNet ist keine eigenständige App — es wird als Code (Apache License 2.0) und Modell-Checkpoints (Lizenz variiert je Checkpoint) verteilt, die sich in eine bereits genutzte Stable-Diffusion-Oberfläche installieren lassen, etwa [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) per Community-Erweiterung, [ComfyUI](https://github.com/Comfy-Org/ComfyUI) per nativen Nodes oder [InvokeAI](https://github.com/invoke-ai/InvokeAI) per integrierten Control Layers. Prüfen Sie aktuelle Checkpoint-Lizenzen auf [Hugging Face](https://huggingface.co/lllyasviel), bevor Sie es kommerziell einsetzen.',
     quickAnswerTop: {
       de: {
         question: 'Was ist ControlNet, und brauche ich eine separate App dafür?',
@@ -393,7 +446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Konditionierungstypen umfassen u. a. Canny-Kanten, Tiefe, OpenPose (menschliche Pose), Skizzen, Segmentierung, Lineart, Soft Edge und Normal Map.',
           'Es ist kostenlos und offen (open-weights) — es gibt kein separates kostenpflichtiges ControlNet-Produkt; Kosten entstehen nur durch eigene GPU, Strom und die genutzte Stable-Diffusion-Oberfläche.',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -401,6 +454,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Was ControlNet ist', anchor: 'what-is-controlnet' },
       { label: 'Die Forschung dahinter', anchor: 'research-origin' },
       { label: 'Konditionierungstypen', anchor: 'conditioning-types' },
+      { label: 'ControlNet-1.1-Modelldateien', anchor: 'model-files' },
+      { label: 'FLUX, Qwen-Image und andere Basismodelle', anchor: 'newer-models' },
       { label: 'Installation und Nutzung', anchor: 'how-to-install' },
       { label: 'Lizenz: Code vs. Modellgewichte', anchor: 'license' },
       { label: 'Hardware und VRAM', anchor: 'vram' },
@@ -435,7 +490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Ein Text-Prompt sagt einem Künstler in Worten, was er zeichnen soll; eine ControlNet-Eingabe gibt diesem Künstler eine durchgepauste Umrisslinie zum Nachzeichnen — die Umrisslinie legt Pose und Komposition fest, während der Prompt weiterhin Stil und Inhalt bestimmt.' },
         ],
         content: [
-          'ControlNet verdoppelt die Encoder-Schichten eines vortrainierten Diffusionsmodells und verbindet die Kopie über sogenannte "Zero-Convolution"-Schichten mit dem Originalnetzwerk — Faltungsschichten, deren Gewichte bei null starten, sodass das Training beim exakten Ausgangsverhalten des Basismodells beginnt und die neue Konditionierung nur schrittweise erlernt wird. Die Gewichte des Originalmodells bleiben dabei eingefroren, weshalb ControlNet die Bildqualität des Basismodells nicht verschlechtert.',
+          'ControlNet verdoppelt die Encoder-Schichten eines vortrainierten Diffusionsmodells und verbindet die Kopie über sogenannte "Zero-Convolution"-Schichten mit dem Originalnetzwerk — Faltungsschichten, deren Gewichte bei null starten, sodass das Training beim exakten Ausgangsverhalten des Basismodells beginnt und die neue Konditionierung nur schrittweise erlernt wird. Die Gewichte des Originalmodells bleiben dabei eingefroren, sodass ControlNet die Gewichte des Stable-Diffusion-Basismodells unverändert lässt.',
           'Praktisch bedeutet das: Sie füttern die Pipeline mit zwei Eingaben statt einer — einem Text-Prompt (wie gewohnt) und einem Kontrollbild (Pose-Skelett, Tiefenkarte, Kantenzeichnung oder grobe Skizze). Das Ergebnis folgt der Komposition und Struktur des Kontrollbilds und übernimmt gleichzeitig Stil und Motivbeschreibung aus dem Prompt.',
           '**ControlNet ist keine fertige Anwendung.** Das Paper beschreibt eine Architektur, und das [Referenz-Repository auf GitHub](https://github.com/lllyasviel/ControlNet) stellt Code und vortrainierte Modellgewichte bereit, aber es gibt keinen ControlNet-Installer zum Doppelklicken. Um es zu nutzen, installieren Sie es als Erweiterung oder integrierte Funktion in einer bereits genutzten Stable-Diffusion-Oberfläche — siehe [Installation und Nutzung](#how-to-install) unten.',
           'Hauptautor Lvmin Zhang ist Forscher an der Stanford University (zuvor an der Chinese University of Hong Kong und der Soochow University), der unter dem GitHub-Konto [lllyasviel](https://github.com/lllyasviel) veröffentlicht. Dieselbe Person hat auch [Fooocus](https://github.com/lllyasviel/Fooocus) entwickelt, eine vereinfachte Stable-Diffusion-Oberfläche mit möglichst wenigen Klicks zum ersten Bild — eine Verbindung, die nützlich zu kennen ist, wenn Sie beide Projekte nutzen, da Designentscheidungen manchmal von einem zum anderen übertragen werden.',
@@ -459,7 +514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Code und erste vortrainierte Gewichte von ControlNet wurden im Februar 2023 zusammen mit dem arXiv-Preprint auf GitHub veröffentlicht. Am 14. April 2023 folgte eine überarbeitete "ControlNet 1.1"-Version mit mehr unterstützten Konditionierungstypen und verbesserter Robustheit. Das Paper wurde offiziell auf der [ICCV 2023](https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.html) veröffentlicht und erhielt den Marr Prize der Konferenz, bestätigt auf der [offiziellen Awards-Seite der Computer Vision Foundation](https://www.thecvf.com/?page_id=413).',
           'ControlNet wurde rund um die ursprüngliche Stable-Diffusion-1.5-Architektur entwickelt und zuerst daran demonstriert. Die Open-Source-Community — und später Stability AI selbst — trainierte anschließend zusätzliche ControlNet-Checkpoints für neuere Basismodelle, darunter Stable Diffusion XL und Stable Diffusion 3.5, und übertrug damit dieselbe Konditionierungstechnik auf jede neue Modellgeneration. Siehe [Stable-Diffusion-Rezension](/de/power-local-llm/stable-diffusion-review) für Hintergründe zu diesen Basismodellen.',
         ],
-        note: 'Fakten am 2026-09-06 direkt gegen arxiv.org, das GitHub-Repository lllyasviel/ControlNet, die CVF-ICCV-2023-Open-Access-Seite und die offizielle Awards-Liste auf thecvf.com verifiziert.',
+        note: 'Quellen: arxiv.org, das GitHub-Repository lllyasviel/ControlNet, die CVF-Open-Access-Seite zur ICCV 2023 und die Awards-Liste auf thecvf.com.',
       },
       conditioningTypes: {
         id: 'conditioning-types',
@@ -484,6 +539,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'Modellnamen und Verhalten anhand der Dokumentation im [lllyasviel/ControlNet-v1-1-nightly-Repository](https://github.com/lllyasviel/ControlNet-v1-1-nightly) verifiziert. Welche Typen eine bestimmte Oberfläche standardmäßig anbietet, variiert — prüfen Sie die eigene Modellliste dieser Oberfläche.',
       },
+      modelFiles: {
+        id: 'model-files',
+        title: 'ControlNet-1.1-Modelldateien für Stable Diffusion 1.5',
+        snippetBlocks: [
+          { type: 'one-sentence', text: 'Die offizielle ControlNet-1.1-Version für Stable Diffusion 1.5 führt 14 Modelldateien mit je rund 1,45 GB auf: 11 als produktionsreif und 3 als experimentell markiert.' },
+        ],
+        columns: ['Modelldatei', 'Steuereingabe'],
+        rows: [
+          { 'Modelldatei': '`control_v11p_sd15_canny`', 'Steuereingabe': 'Canny-Kanten' },
+          { 'Modelldatei': '`control_v11f1p_sd15_depth`', 'Steuereingabe': 'Tiefenkarte' },
+          { 'Modelldatei': '`control_v11p_sd15_normalbae`', 'Steuereingabe': 'Oberflächen-Normal-Map' },
+          { 'Modelldatei': '`control_v11p_sd15_openpose`', 'Steuereingabe': 'Menschliche Pose (Körper, Hände, Gesicht)' },
+          { 'Modelldatei': '`control_v11p_sd15_scribble`', 'Steuereingabe': 'Handgezeichnete oder erzeugte Skizze' },
+          { 'Modelldatei': '`control_v11p_sd15_seg`', 'Steuereingabe': 'Semantische Segmentierungskarte' },
+          { 'Modelldatei': '`control_v11p_sd15_softedge`', 'Steuereingabe': 'Weiche Kanten (HED oder PIDI)' },
+          { 'Modelldatei': '`control_v11p_sd15_lineart`', 'Steuereingabe': 'Lineart' },
+          { 'Modelldatei': '`control_v11p_sd15s2_lineart_anime`', 'Steuereingabe': 'Anime-Lineart (braucht ein eigenes Anime-Basismodell)' },
+          { 'Modelldatei': '`control_v11p_sd15_mlsd`', 'Steuereingabe': 'Gerade Linien (Architektur, Innenräume)' },
+          { 'Modelldatei': '`control_v11p_sd15_inpaint`', 'Steuereingabe': 'Inpainting-Maske' },
+          { 'Modelldatei': '`control_v11f1e_sd15_tile`', 'Steuereingabe': 'Tile: ergänzt Details (experimentell)' },
+          { 'Modelldatei': '`control_v11e_sd15_shuffle`', 'Steuereingabe': 'Content-Shuffle (experimentell)' },
+          { 'Modelldatei': '`control_v11e_sd15_ip2p`', 'Steuereingabe': 'Bearbeiten per Instruct Pix2Pix (experimentell)' },
+        ],
+        content: [
+          'So liest sich ein Dateiname: `v11` steht für ControlNet 1.1, `p` für produktionsreif, `e` für experimentell, `f1` für eine fehlerbereinigte Fassung und `sd15` für das Basismodell. `control_v11f1e_sd15_tile.pth` ist also das korrigierte, experimentelle Tile-Modell für SD 1.5.',
+          'Die Dateien laden Sie bei [lllyasviel/ControlNet-v1-1 auf Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main) herunter. Mit SDXL oder SD 3.5 funktionieren sie nicht; dafür brauchen Sie eigene Checkpoints.',
+        ],
+      },
+      newerModels: {
+        id: 'newer-models',
+        title: 'ControlNet für SDXL, SD 3.5, FLUX und Qwen-Image',
+        content: [
+          'Ein Steuermodell funktioniert nur mit der Basismodellfamilie, für die es trainiert wurde. Für SDXL sind Community-Checkpoints wie die von xinsir eine verbreitete Wahl; für Stable Diffusion 3.5 Large veröffentlicht Stability AI ControlNets für Blur, Canny und Depth.',
+          'Black Forest Labs bietet [FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) und FLUX.1 Canny als Steuermodelle mit 12 Milliarden Parametern an, nicht als kleine Zusatzdateien; die offenen `dev`-Versionen stehen unter der FLUX.1 [dev] Non-Commercial License. Für Qwen-Image veröffentlicht InstantX ein [ControlNet-Union-Modell](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union) unter Apache 2.0.',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) bringt ein integriertes ControlNet mit und braucht daher keine separate Erweiterung. PromptQuorum hat keine dieser Kombinationen getestet.',
+        ],
+      },
       howToInstall: {
         id: 'how-to-install',
         title: 'ControlNet in AUTOMATIC1111 oder ComfyUI installieren und nutzen',
@@ -494,7 +586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Prüfen, ob bereits eine funktionierende Stable-Diffusion-Oberfläche läuft', whyItMatters: 'ControlNet hat nichts, woran es andocken kann, ohne dass AUTOMATIC1111, ComfyUI oder InvokeAI bereits installiert sind und Bilder erzeugen — siehe [Stable-Diffusion-Rezension](/de/power-local-llm/stable-diffusion-review), falls noch keine Oberfläche eingerichtet ist.' },
           { title: 'ControlNet-Erweiterung installieren (AUTOMATIC1111) oder native Unterstützung prüfen (ComfyUI/InvokeAI)', whyItMatters: 'AUTOMATIC1111 bringt ControlNet nicht integriert mit — fügen Sie die Community-Erweiterung [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) über den Extensions-Tab hinzu. ComfyUI enthält ControlNet-bezogene Nodes im Kern; InvokeAI stellt ControlNet über die integrierte Control-Layers-Funktion bereit, sodass in beiden Fällen keine separate Erweiterung nötig ist.' },
           { title: 'Einen zum Basismodell passenden ControlNet-Checkpoint herunterladen', whyItMatters: 'Ein für SD 1.5 trainierter Checkpoint funktioniert nicht korrekt mit SDXL oder SD 3.5 — passen Sie das ControlNet-Modell an die genutzte Stable-Diffusion-Version an und prüfen Sie die Lizenz vor dem Download (siehe Lizenzabschnitt unten).' },
-          { title: 'Checkpoint im richtigen Modellordner ablegen', whyItMatters: 'AUTOMATIC1111 erwartet ControlNet-Modelle unter `extensions/sd-webui-controlnet/models`; ComfyUI und InvokeAI nutzen eigene dokumentierte Modellverzeichnisse — prüfen Sie den aktuellen Einrichtungsleitfaden der jeweiligen Oberfläche für den genauen Pfad.' },
+          { title: 'Checkpoint im richtigen Modellordner ablegen', whyItMatters: 'AUTOMATIC1111 erwartet ControlNet-Modelle unter `extensions/sd-webui-controlnet/models`. ComfyUI liest sie aus `ComfyUI/models/controlnet`; geladen werden sie mit den Nodes Load ControlNet und Apply ControlNet ([ComfyUI-Anleitung](https://docs.comfy.org/tutorials/controlnet/controlnet)). Viele Preprocessors erfordern Custom Nodes wie comfyui_controlnet_aux. InvokeAI nutzt seinen eigenen Modellmanager.' },
           { title: 'Konditionierungstyp wählen und Kontrollbild bereitstellen', whyItMatters: 'Wählen Sie den passenden Preprocessor (Canny, Tiefe, OpenPose usw.) für Ihr Kontrollbild, oder lassen Sie die Oberfläche eines automatisch aus einem hochgeladenen Referenzfoto erzeugen.' },
           { title: 'ControlNet-Gewicht/Stärke festlegen und generieren', whyItMatters: 'Geringere Stärke lässt den Prompt die Komposition stärker beeinflussen; höhere Stärke bindet das Ergebnis enger an das Kontrollbild — die meisten Oberflächen setzen standardmäßig einen mittleren Wert, den Sie je Ergebnis anpassen können.' },
         ],
@@ -514,6 +606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Komponente': 'Ursprüngliche SD-1.5-ControlNet-Checkpoints (lllyasviel auf Hugging Face)', 'Lizenz': '"openrail" (CreativeML-OpenRAIL-M-Familie, von Stable Diffusion übernommen)', 'Kommerzielle Nutzung': 'Erlaubt, mit nutzungsbasierten Inhaltsbeschränkungen' },
           { 'Komponente': 'Community-SDXL-Checkpoints (z. B. xinsir-Konto)', 'Lizenz': 'Meist Apache License 2.0', 'Kommerzielle Nutzung': 'Erlaubt, keine Einschränkungen — je Checkpoint prüfen' },
           { 'Komponente': 'Offizielle SD-3.5-Large-ControlNets von Stability AI', 'Lizenz': 'Stability AI Community License', 'Kommerzielle Nutzung': 'Kostenlos unter 1 Mio. USD Jahresumsatz mit Registrierung; darüber Enterprise-Lizenz nötig' },
+          { 'Komponente': 'sd-webui-controlnet-Erweiterung (AUTOMATIC1111)', 'Lizenz': 'GPL-3.0', 'Kommerzielle Nutzung': 'Erlaubt; bei Weitergabe gilt das GPL-Copyleft' },
         ],
         content: [
           'Das ist die wichtigste Angabe, die vor kommerzieller Nutzung von ControlNet zu prüfen ist: Die Lizenz ist keine einzelne feste Größe. Der Code der Referenzimplementierung steht unter [Apache License 2.0](https://github.com/lllyasviel/ControlNet/blob/main/LICENSE), einer uneingeschränkten, permissiven Lizenz. Der heruntergeladene Modell-Checkpoint ist jedoch eine separate Datei mit eigener Lizenz, die in der Regel der Lizenzfamilie des Stable-Diffusion-Basismodells entspricht, gegen das der Checkpoint trainiert wurde.',
@@ -521,15 +614,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Von der Community trainierte SDXL-ControlNet-Checkpoints, etwa die weit verbreiteten Modelle unter dem xinsir-Konto auf Hugging Face, werden meist unter der einfachen Apache License 2.0 veröffentlicht — prüfen Sie die konkrete Model Card, da verschiedene Community-Autoren unterschiedliche Bedingungen für ihre eigenen Checkpoints wählen können.',
           'Stability AIs eigene offizielle ControlNets für Stable Diffusion 3.5 Large — für Blur-, Canny- und Depth-Konditionierung, veröffentlicht am 26. November 2024 — tragen die [Stability AI Community License](https://huggingface.co/stabilityai/stable-diffusion-3.5-large-controlnet-depth), dieselbe umsatzabhängige Lizenz wie SD 3.5 selbst: kostenlos für Einzelpersonen und Organisationen unter 1.000.000 USD kumuliertem Jahresumsatz mit Registrierung, darüber ist eine Enterprise-Lizenz nötig.',
         ],
-        note: 'Lizenzbedingungen sind Rechtstext, keine Marketingaussage — dieser Abschnitt fasst öffentlich veröffentlichte Bedingungen zum Stand 2026-09-06 zusammen, ist aber keine Rechtsberatung. Lesen Sie vor kommerziellem Einsatz stets die tatsächliche `LICENSE`-Datei oder Hugging-Face-Model-Card des konkret genutzten Checkpoints.',
+        note: 'Lizenzbedingungen sind Rechtstext, keine Marketingaussage — dieser Abschnitt fasst öffentlich veröffentlichte Bedingungen zusammen, ist aber keine Rechtsberatung. Lesen Sie vor kommerziellem Einsatz stets die tatsächliche `LICENSE`-Datei oder Hugging-Face-Model-Card des konkret genutzten Checkpoints.',
       },
       vram: {
         id: 'vram',
         title: 'Hardware und VRAM mit ControlNet',
         content: [
           'ControlNet fügt einen verdoppelten Satz an Encoder-Schichten zum jeweils genutzten Stable-Diffusion-Modell hinzu und erhöht damit den VRAM-Bedarf zusätzlich zum Basismodell, statt ihn zu ersetzen.',
-          'Community-Berichte und Dokumentationen der Oberflächen beschreiben für ein einzelnes ControlNet-Modell auf Stable Diffusion 1.5 üblicherweise etwa 1–2 GB zusätzlichen VRAM-Bedarf, und einen größeren Anstieg — häufig um 2–4 GB je Modell genannt — bei SDXL, da dessen Encoder-Schichten größer und damit aufwendiger zu duplizieren sind. Werden mehrere ControlNet-Modelle gleichzeitig genutzt (z. B. Tiefe plus Pose plus Canny zugleich), summiert sich dieser Mehrbedarf weiter. Leichtere Alternativen wie T2I-Adapter (siehe Alternativen-Abschnitt unten) sind darauf ausgelegt, deutlich weniger VRAM-Mehrbedarf als ControlNet zu verursachen, allerdings mit in manchen Community-Vergleichen etwas weniger präziser Kontrolle.',
-          'Da diese Werte aus Community-Benchmarks stammen und nicht aus einem von PromptQuorum selbst durchgeführten kontrollierten Test, sollten Sie sie als Planungsrahmen behandeln: Prüfen Sie aktuelles VRAM-Verhalten in der Dokumentation oder dem Issue-Tracker Ihrer konkreten Oberfläche, bevor Sie annehmen, dass eine grenzwertige GPU eine bestimmte Kombination aus Basismodell und ControlNet bewältigt.',
+          'Die Dateigröße gibt einen ersten Anhaltspunkt für den Zusatzbedarf: Eine ControlNet-1.1-Datei für SD 1.5 ist rund 1,45 GB groß, die Canny-Datei von xinsir für SDXL rund 2,5 GB und die Depth-Datei von Stability AI für SD 3.5 Large rund 8,6 GB. Eine T2I-Adapter-Canny-Datei für SDXL ist in der fp16-Fassung rund 0,16 GB groß.',
+          'Der tatsächliche VRAM-Bedarf hängt von Oberfläche, Auflösung, Rechengenauigkeit und Speichereinstellungen ab, und mehrere ControlNet-Modelle gleichzeitig summieren sich. Die [README von sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) nennt als Minimum 4 GB unter Windows mit einer NVIDIA-Ampere-Karte, dem Flag `--xformers` und der Option Low VRAM, bis 768×832. PromptQuorum hat diese Werte nicht getestet.',
         ],
         note: 'Siehe [Stable-Diffusion-Rezension — Hardware-Anforderungen](/de/power-local-llm/stable-diffusion-review) für VRAM-Bereiche des Basismodells, bevor der ControlNet-Mehrbedarf hinzukommt.',
       },
@@ -550,15 +643,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Option': 'ControlNet',
-            'Am besten für': 'Präziseste strukturelle Kontrolle, breiteste Palette an Konditionierungstypen, größtes Ökosystem vortrainierter Checkpoints',
-            'VRAM-Mehrbedarf': 'Höher — je nach Basismodell etwa 1–4 GB je Modell',
+            'Am besten für': 'Präzise strukturelle Kontrolle mit vielen Konditionierungstypen und vortrainierten Checkpoints',
+            'VRAM-Mehrbedarf': 'Höher: Modelldateien von rund 1,45 bis 8,6 GB',
             'Lizenz / Kosten': 'Apache-2.0-Code; Checkpoint-Lizenz variiert (openrail / Apache-2.0 / Stability Community License)',
             'Wichtiger Kompromiss': 'Mehr VRAM und Einrichtungsaufwand als leichtere Adapter; Checkpoint-Lizenz muss je Datei geprüft werden',
           },
           {
             'Option': 'T2I-Adapter',
             'Am besten für': 'Ähnliche Konditionierungstypen (Skizze, Tiefe, Canny) mit schnellerer Inferenz und geringerem VRAM-Bedarf',
-            'VRAM-Mehrbedarf': 'Deutlich geringer als ControlNet',
+            'VRAM-Mehrbedarf': 'Viel geringer: SDXL-Canny-Datei rund 0,16 GB (fp16)',
             'Lizenz / Kosten': 'Kostenlos, offen (Open-Weights)',
             'Wichtiger Kompromiss': 'Kleineres Modell, in Community-Vergleichen meist als etwas weniger präzise als ControlNet eingeschätzt',
           },
@@ -578,16 +671,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         content: [
-          'ControlNet, T2I-Adapter und IP-Adapter schließen sich nicht gegenseitig aus — viele Workflows kombinieren ControlNet (für Pose oder Komposition) mit IP-Adapter (für Stil- oder Charakterkonsistenz) in derselben Generierung. Welche Kombination sinnvoll ist, hängt davon ab, was Sie festlegen wollen: Struktur (ControlNet, T2I-Adapter) versus Erscheinungsbild (IP-Adapter).',
+          'ControlNet, T2I-Adapter und IP-Adapter schließen sich nicht gegenseitig aus — viele Workflows kombinieren ControlNet (für Pose oder Komposition) mit IP-Adapter (für Stil- oder Charakterkonsistenz) in derselben Generierung. Welche Kombination sinnvoll ist, hängt davon ab, was Sie festlegen wollen: Struktur (ControlNet, T2I-Adapter) versus Erscheinungsbild (IP-Adapter). Der [Diffusers-Leitfaden von Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet) führt T2I-Adapter inzwischen unter den Legacy-Adaptern und empfiehlt für neue Projekte ControlNet.',
           'Zur zugrunde liegenden Stable-Diffusion-Modellwahl, an die diese Techniken andocken, siehe [Stable-Diffusion-Rezension](/de/power-local-llm/stable-diffusion-review). Für einen breiteren Vergleich von lokaler versus Cloud-Bildgenerierung insgesamt siehe [Lokale KI-Bildgenerierung vs. Cloud](/de/power-local-llm/local-ai-image-generation-vs-cloud).',
-          'Auf Oberflächen-Seite hat [ComfyUI](https://github.com/comfyanonymous/ComfyUI) native ControlNet-Nodes ohne separate Erweiterung; [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) benötigt die Community-Erweiterung [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet); [InvokeAI](https://github.com/invoke-ai/InvokeAI) integriert es als eingebaute Control Layers in der Canvas; und [Fooocus](https://github.com/lllyasviel/Fooocus) — entwickelt vom selben Forscher, der ControlNet geschaffen hat — enthält eigene vereinfachte, ControlNet-basierte Funktionen zur strukturellen Steuerung, statt die rohe ControlNet-Modellauswahl offenzulegen.',
+          'Auf Oberflächen-Seite hat [ComfyUI](https://github.com/Comfy-Org/ComfyUI) native ControlNet-Nodes ohne separate Erweiterung; [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) benötigt die Community-Erweiterung [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet); [InvokeAI](https://github.com/invoke-ai/InvokeAI) integriert es als eingebaute Control Layers in der Canvas; und [Fooocus](https://github.com/lllyasviel/Fooocus) — entwickelt vom selben Forscher, der ControlNet geschaffen hat — enthält eigene vereinfachte, ControlNet-basierte Funktionen zur strukturellen Steuerung, statt die rohe ControlNet-Modellauswahl offenzulegen. Die Erweiterung sd-webui-controlnet steht unter GPL-3.0, der letzte Push in ihr Repository erfolgte am 12. August 2024; Forge enthält ControlNet ohne sie.',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Für wen sich ControlNet eignet',
         items: [
-          '**Leser, die eine exakte Pose, einen Kamerawinkel oder eine Objektplatzierung brauchen.** ControlNet ist der direkteste Weg, ein generiertes Bild auf eine bestimmte Struktur festzulegen, die reine Prompt-Formulierung nicht zuverlässig reproduzieren kann.',
+          '**Leser, die eine exakte Pose, einen Kamerawinkel oder eine Objektplatzierung brauchen.** ControlNet ist ein direkter Weg, ein generiertes Bild auf eine bestimmte Struktur festzulegen, die reine Prompt-Formulierung nicht zuverlässig reproduzieren kann.',
           '**Leser, die bereits mit einer Stable-Diffusion-Oberfläche vertraut sind.** Wer bereits AUTOMATIC1111, ComfyUI oder InvokeAI nutzt, kann ControlNet über einen Checkpoint-Download und eine Einstellung hinzufügen, ohne eine neue Plattform zu erlernen.',
           '**Illustratoren und Concept Artists, die von Skizzen ausgehen.** Skizzen- und Lineart-Konditionierung lassen eine grobe Skizze oder saubere Strichzeichnung die finale Komposition direkt steuern.',
           '**Fotografen oder 3D-Künstler, die vorhandene Geometrie wiederverwenden.** Tiefen- und Normal-Map-Konditionierung übertragen die räumliche Anordnung eines Referenzfotos oder 3D-Renders in ein neues, stilisiertes Bild.',
@@ -639,11 +732,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie viel zusätzlichen VRAM benötigt ControlNet?',
-            a: 'Es erhöht den VRAM-Bedarf zusätzlich zum Basismodell von Stable Diffusion, statt diesen zu ersetzen. Community-Berichte nennen üblicherweise etwa 1–2 GB zusätzlichen VRAM je ControlNet-Modell auf Stable Diffusion 1.5, und einen größeren Anstieg bei SDXL aufgrund der größeren Encoder-Schichten. Werden mehrere ControlNet-Modelle gleichzeitig genutzt, summiert sich dieser Mehrbedarf weiter; dies sind Planungsrahmen, kein von PromptQuorum selbst durchgeführter kontrollierter Benchmark.',
+            a: 'Es erhöht den VRAM-Bedarf zusätzlich zum Basismodell. Wie viel, hängt vom Modell ab: Eine ControlNet-1.1-Datei für SD 1.5 ist rund 1,45 GB groß, eine SDXL-Canny-Datei von xinsir rund 2,5 GB und die Depth-Datei für SD 3.5 Large rund 8,6 GB. Mehrere ControlNet-Modelle gleichzeitig summieren sich. PromptQuorum hat den tatsächlichen VRAM-Verbrauch nicht gemessen.',
           },
           {
             q: 'Was ist der Unterschied zwischen ControlNet, T2I-Adapter und IP-Adapter?',
             a: 'ControlNet und T2I-Adapter konditionieren die Generierung beide auf strukturelle Eingaben wie Kanten, Tiefe oder Pose, aber T2I-Adapter nutzt eine kleinere Architektur mit geringerem VRAM-Bedarf und schnellerer Inferenz, was in Community-Vergleichen etwas an Präzision kostet. IP-Adapter konditioniert auf Stil oder Motiv-Erscheinungsbild eines Referenzbilds statt auf dessen Struktur und wird meist zusammen mit ControlNet genutzt statt als Ersatz dafür.',
+          },
+          {
+            q: 'Welche ControlNet-Modelldateien lade ich herunter und wohin gehören sie?',
+            a: 'Für Stable Diffusion 1.5 laden Sie die ControlNet-1.1-Dateien von [lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main) herunter, etwa control_v11p_sd15_canny oder control_v11f1p_sd15_depth. Sie gehören bei AUTOMATIC1111 in extensions/sd-webui-controlnet/models und bei ComfyUI in ComfyUI/models/controlnet. SDXL und SD 3.5 brauchen eigene Checkpoints.',
+          },
+          {
+            q: 'Kann ich ControlNet mit 3D-Renderings nutzen?',
+            a: 'Ja. Rendern Sie aus Ihrer 3D-Szene, etwa in Blender, eine Tiefenkarte oder Normal Map, laden Sie diese als Kontrollbild, lassen Sie den Preprocessor weg und wählen Sie das passende Depth- oder Normal-Modell. Das SD-1.5-Modell normalbae erwartet die Normalenfarben nach der ScanNet-Konvention; prüfen Sie daher die Kanalreihenfolge Ihres Renderings.',
           },
         ],
       },
@@ -651,7 +752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'ControlNet hat sich als Standardweg etabliert, um Stable Diffusion um präzise strukturelle Kontrolle zu erweitern — nicht als eigenständiges Produkt, sondern als gut dokumentierte Forschungstechnik mit einem großen Ökosystem an Checkpoints, das seit dem ICCV-2023-Debüt rund um sie entstanden ist. Wer bereits AUTOMATIC1111, ComfyUI oder InvokeAI nutzt, kann Pose-, Tiefen-, Kanten- oder Skizzen-Konditionierung hinzufügen, ohne die Plattform zu wechseln, und der zugrunde liegende Code trägt eine uneingeschränkte Apache-2.0-Lizenz. Der Kompromiss ist real: Es ist keine App, es bringt einen echten Einrichtungsschritt und spürbaren VRAM-Mehrbedarf zum Basismodell mit sich, und die Lizenzierung ist keine einzelne Antwort — sie hängt vom heruntergeladenen Checkpoint ab, von "openrail" bei den ältesten SD-1.5-Modellen bis zur umsatzabhängigen Stability AI Community License bei Stabilitys eigenen SD-3.5-ControlNets. Wer geringeren VRAM-Mehrbedarf bei ähnlicher struktureller Kontrolle sucht, sollte zusätzlich T2I-Adapter prüfen; wer noch keine Stable-Diffusion-Oberfläche eingerichtet hat, sollte dort zuerst ansetzen, da ControlNet allein nichts hat, woran es andocken kann. Für alle, die bereits lokal Bilder generieren und mehr Kontrolle brauchen, als reine Prompt-Formulierung bietet, bleibt ControlNet der am gründlichsten unterstützte Weg dorthin.',
+          'ControlNet hat sich als verbreiteter Weg etabliert, um Stable Diffusion um präzise strukturelle Kontrolle zu erweitern — nicht als eigenständiges Produkt, sondern als gut dokumentierte Forschungstechnik mit einem großen Ökosystem an Checkpoints, das seit dem ICCV-2023-Debüt rund um sie entstanden ist. Wer bereits AUTOMATIC1111, ComfyUI oder InvokeAI nutzt, kann Pose-, Tiefen-, Kanten- oder Skizzen-Konditionierung hinzufügen, ohne die Plattform zu wechseln, und der zugrunde liegende Code trägt eine uneingeschränkte Apache-2.0-Lizenz. Der Kompromiss ist real: Es ist keine App, es bringt einen echten Einrichtungsschritt und spürbaren VRAM-Mehrbedarf zum Basismodell mit sich, und die Lizenzierung ist keine einzelne Antwort — sie hängt vom heruntergeladenen Checkpoint ab, von "openrail" bei den ältesten SD-1.5-Modellen bis zur umsatzabhängigen Stability AI Community License bei Stabilitys eigenen SD-3.5-ControlNets. Wer geringeren VRAM-Mehrbedarf bei ähnlicher struktureller Kontrolle sucht, sollte zusätzlich T2I-Adapter prüfen; wer noch keine Stable-Diffusion-Oberfläche eingerichtet hat, sollte dort zuerst ansetzen, da ControlNet allein nichts hat, woran es andocken kann. Für alle, die bereits lokal Bilder generieren und mehr Kontrolle brauchen, als reine Prompt-Formulierung bietet, bleibt ControlNet ein gut unterstützter Weg dorthin.',
       },
       sources: {
         id: 'sources',
@@ -668,6 +769,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Stability AI — ControlNets for Stable Diffusion 3.5 Large](https://stability.ai/news/sd3-5-large-controlnets) — offizielle Ankündigung, 26. November 2024.',
           '[Mikubill/sd-webui-controlnet auf GitHub](https://github.com/Mikubill/sd-webui-controlnet) — die Community-ControlNet-Erweiterung für AUTOMATIC1111.',
           '[Fooocus auf GitHub](https://github.com/lllyasviel/Fooocus) — die vereinfachte Stable-Diffusion-Oberfläche von ControlNet-Schöpfer Lvmin Zhang.',
+          '[lllyasviel/ControlNet-v1-1 auf Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main): Modelldateien und Größen von ControlNet 1.1.',
+          '[ComfyUI-ControlNet-Anleitung](https://docs.comfy.org/tutorials/controlnet/controlnet): Modellordner und Nodes.',
+          '[Diffusers-ControlNet-Leitfaden von Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet): Status der Adapter und unterstützte Modellfamilien.',
+          '[FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) und [Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union): Model Cards und Lizenzen.',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge): integriertes ControlNet.',
         ],
       },
       relatedReading: {
@@ -684,8 +790,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/controlnet-review-hero-es.webp',
@@ -712,10 +818,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'controlnet vs t2i-adapter',
       'descargar modelos controlnet',
     ],
-    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter'],
+    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter', 'FLUX.1', 'Qwen-Image'],
     current_hardware_mentioned: ['4 GB VRAM', '6 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '⚠️ **Sin actualizaciones desde el 25 de febrero de 2024: ControlNet lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** **ControlNet es una arquitectura de red neuronal que añade guía estructural precisa —un esqueleto de pose, un mapa de profundidad, un contorno de bordes, un garabato— a la generación de imágenes con Stable Diffusion, de modo que la imagen generada siga esa estructura en lugar de depender solo del prompt de texto.** Se presentó en el artículo de ICCV 2023 "Adding Conditional Control to Text-to-Image Diffusion Models" de Lvmin Zhang, Anyi Rao y Maneesh Agrawala (Universidad de Stanford), que ganó el Marr Prize al mejor artículo de la conferencia. ControlNet no es una aplicación independiente: se distribuye como código (Apache License 2.0) y checkpoints de modelo (la licencia varía según el checkpoint) que se instalan en una interfaz de Stable Diffusion que ya uses, como [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) mediante una extensión de la comunidad, [ComfyUI](https://github.com/comfyanonymous/ComfyUI) mediante nodos nativos, o [InvokeAI](https://github.com/invoke-ai/InvokeAI) mediante Control Layers integradas. Verifica las licencias actuales de los checkpoints en [Hugging Face](https://huggingface.co/lllyasviel) antes de cualquier uso comercial.',
+      '⚠️ **Sin actualizaciones desde el 25 de febrero de 2024: ControlNet lleva más de tres meses sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** **ControlNet es una arquitectura de red neuronal que añade guía estructural precisa —un esqueleto de pose, un mapa de profundidad, un contorno de bordes, un garabato— a la generación de imágenes con Stable Diffusion, de modo que la imagen generada siga esa estructura en lugar de depender solo del prompt de texto.** Se presentó en el artículo de ICCV 2023 "Adding Conditional Control to Text-to-Image Diffusion Models" de Lvmin Zhang, Anyi Rao y Maneesh Agrawala (Universidad de Stanford), que ganó el Marr Prize al mejor artículo de la conferencia. ControlNet no es una aplicación independiente: se distribuye como código (Apache License 2.0) y checkpoints de modelo (la licencia varía según el checkpoint) que se instalan en una interfaz de Stable Diffusion que ya uses, como [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) mediante una extensión de la comunidad, [ComfyUI](https://github.com/Comfy-Org/ComfyUI) mediante nodos nativos, o [InvokeAI](https://github.com/invoke-ai/InvokeAI) mediante Control Layers integradas. Verifica las licencias actuales de los checkpoints en [Hugging Face](https://huggingface.co/lllyasviel) antes de cualquier uso comercial.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es ControlNet y necesito una app aparte para usarlo?',
@@ -728,7 +834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Los tipos de condicionamiento incluyen bordes Canny, profundidad, OpenPose (pose humana), garabatos, segmentación, lineart, soft edge y normal map, entre otros.',
           'Es gratuito y de pesos abiertos —no existe un producto ControlNet de pago independiente; el único coste es tu propia GPU, la electricidad y la interfaz de Stable Diffusion que uses.',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -736,6 +842,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qué es ControlNet', anchor: 'what-is-controlnet' },
       { label: 'La investigación detrás', anchor: 'research-origin' },
       { label: 'Tipos de condicionamiento', anchor: 'conditioning-types' },
+      { label: 'Archivos de modelo de ControlNet 1.1', anchor: 'model-files' },
+      { label: 'FLUX, Qwen-Image y otros modelos base', anchor: 'newer-models' },
       { label: 'Cómo instalar y usar ControlNet', anchor: 'how-to-install' },
       { label: 'Licencia: código vs. pesos del modelo', anchor: 'license' },
       { label: 'Hardware y VRAM', anchor: 'vram' },
@@ -770,7 +878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Un prompt de texto le dice a un artista qué dibujar con palabras; una entrada de ControlNet le entrega a ese artista un contorno calcado para dibujar encima —el contorno fija la pose y la composición, mientras el prompt sigue decidiendo el estilo y el contenido.' },
         ],
         content: [
-          'ControlNet funciona duplicando las capas de codificación de un modelo de difusión preentrenado y conectando la copia a la red original mediante lo que el artículo llama capas de "convolución cero" —capas convolucionales cuyos pesos empiezan en cero, de modo que el entrenamiento parte del comportamiento exacto del modelo base y solo aprende gradualmente la nueva señal de condicionamiento. Los pesos del modelo original permanecen fijos durante este proceso, por lo que añadir ControlNet no degrada la calidad de imagen del modelo base de Stable Diffusion.',
+          'ControlNet funciona duplicando las capas de codificación de un modelo de difusión preentrenado y conectando la copia a la red original mediante lo que el artículo llama capas de "convolución cero" —capas convolucionales cuyos pesos empiezan en cero, de modo que el entrenamiento parte del comportamiento exacto del modelo base y solo aprende gradualmente la nueva señal de condicionamiento. Los pesos del modelo original permanecen fijos durante este proceso, por lo que añadir ControlNet deja sin cambios los pesos base de Stable Diffusion.',
           'En la práctica, esto significa que alimentas el pipeline con dos entradas en lugar de una: un prompt de texto (como siempre) y una imagen de control —un esqueleto de pose, un mapa de profundidad, un contorno de bordes o un garabato aproximado. El resultado sigue la composición y estructura de la imagen de control mientras incorpora el estilo y la descripción del sujeto del prompt.',
           '**ControlNet no es una aplicación terminada.** El artículo describe una arquitectura, y el [repositorio de referencia en GitHub](https://github.com/lllyasviel/ControlNet) proporciona código y pesos de modelo preentrenados, pero no hay un instalador de ControlNet en el que hacer doble clic. Para usarlo de verdad, se instala como extensión o función integrada dentro de una interfaz de Stable Diffusion que ya uses —ver [Cómo instalar y usar ControlNet](#how-to-install) más abajo.',
           'El autor principal, Lvmin Zhang, es investigador de la Universidad de Stanford (con estudios previos en la Chinese University of Hong Kong y la Soochow University), que publica bajo la cuenta de GitHub [lllyasviel](https://github.com/lllyasviel). La misma persona también creó [Fooocus](https://github.com/lllyasviel/Fooocus), una interfaz simplificada de Stable Diffusion diseñada para llegar a la primera imagen con el menor número de clics posible —una conexión útil de conocer si usas ambos proyectos, ya que algunas decisiones de diseño se trasladan de uno a otro.',
@@ -794,7 +902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El código y los primeros pesos preentrenados de ControlNet se publicaron en GitHub en febrero de 2023, junto con el preprint de arXiv. Una versión más refinada, "ControlNet 1.1", llegó el 14 de abril de 2023, ampliando los tipos de condicionamiento admitidos y mejorando su robustez. El artículo se publicó formalmente en [ICCV 2023](https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.html) y recibió el Marr Prize de la conferencia, confirmado en la [página oficial de premios de la Computer Vision Foundation](https://www.thecvf.com/?page_id=413).',
           'ControlNet se diseñó en torno a la arquitectura original de Stable Diffusion 1.5 y se demostró primero sobre ella. La comunidad de código abierto —y más tarde Stability AI misma— entrenó después checkpoints adicionales de ControlNet para modelos base más nuevos, incluidos Stable Diffusion XL y Stable Diffusion 3.5, extendiendo la misma técnica de condicionamiento a cada nueva generación de modelos. Consulta [Análisis de Stable Diffusion](/es/power-local-llm/stable-diffusion-review) para más contexto sobre esos modelos base.',
         ],
-        note: 'Datos verificados directamente en arxiv.org, el repositorio de GitHub lllyasviel/ControlNet, la página de acceso abierto de CVF ICCV 2023 y el listado oficial de premios de thecvf.com el 2026-09-06.',
+        note: 'Fuentes: arxiv.org, el repositorio lllyasviel/ControlNet en GitHub, la página de acceso abierto de la CVF para ICCV 2023 y la lista de premios de thecvf.com.',
       },
       conditioningTypes: {
         id: 'conditioning-types',
@@ -819,6 +927,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'Nombres de modelos y comportamiento verificados con la documentación del [repositorio lllyasviel/ControlNet-v1-1-nightly](https://github.com/lllyasviel/ControlNet-v1-1-nightly). Qué tipos expone cada interfaz por defecto varía —consulta la lista de modelos propia de esa interfaz.',
       },
+      modelFiles: {
+        id: 'model-files',
+        title: 'Archivos de modelo de ControlNet 1.1 para Stable Diffusion 1.5',
+        snippetBlocks: [
+          { type: 'one-sentence', text: 'La versión oficial de ControlNet 1.1 para Stable Diffusion 1.5 incluye 14 archivos de modelo de unos 1.45 GB cada uno: 11 marcados como listos para producción y 3 experimentales.' },
+        ],
+        columns: ['Archivo de modelo', 'Entrada de control'],
+        rows: [
+          { 'Archivo de modelo': '`control_v11p_sd15_canny`', 'Entrada de control': 'Bordes Canny' },
+          { 'Archivo de modelo': '`control_v11f1p_sd15_depth`', 'Entrada de control': 'Mapa de profundidad' },
+          { 'Archivo de modelo': '`control_v11p_sd15_normalbae`', 'Entrada de control': 'Mapa de normales de superficie' },
+          { 'Archivo de modelo': '`control_v11p_sd15_openpose`', 'Entrada de control': 'Pose humana (cuerpo, manos, rostro)' },
+          { 'Archivo de modelo': '`control_v11p_sd15_scribble`', 'Entrada de control': 'Garabato dibujado a mano o generado' },
+          { 'Archivo de modelo': '`control_v11p_sd15_seg`', 'Entrada de control': 'Mapa de segmentación semántica' },
+          { 'Archivo de modelo': '`control_v11p_sd15_softedge`', 'Entrada de control': 'Bordes suaves (HED o PIDI)' },
+          { 'Archivo de modelo': '`control_v11p_sd15_lineart`', 'Entrada de control': 'Arte lineal' },
+          { 'Archivo de modelo': '`control_v11p_sd15s2_lineart_anime`', 'Entrada de control': 'Arte lineal anime (requiere un modelo base anime aparte)' },
+          { 'Archivo de modelo': '`control_v11p_sd15_mlsd`', 'Entrada de control': 'Líneas rectas (arquitectura, interiores)' },
+          { 'Archivo de modelo': '`control_v11p_sd15_inpaint`', 'Entrada de control': 'Máscara de inpainting' },
+          { 'Archivo de modelo': '`control_v11f1e_sd15_tile`', 'Entrada de control': 'Tile: añade detalle (experimental)' },
+          { 'Archivo de modelo': '`control_v11e_sd15_shuffle`', 'Entrada de control': 'Shuffle de contenido (experimental)' },
+          { 'Archivo de modelo': '`control_v11e_sd15_ip2p`', 'Entrada de control': 'Edición Instruct Pix2Pix (experimental)' },
+        ],
+        content: [
+          'Así se lee el nombre de un archivo: `v11` es ControlNet 1.1, `p` significa listo para producción, `e` experimental, `f1` una versión corregida y `sd15` el modelo base. Por tanto, `control_v11f1e_sd15_tile.pth` es el modelo Tile corregido y experimental para SD 1.5.',
+          'Descarga los archivos en [lllyasviel/ControlNet-v1-1 en Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main). No sirven para SDXL ni SD 3.5, que necesitan sus propios checkpoints.',
+        ],
+      },
+      newerModels: {
+        id: 'newer-models',
+        title: 'ControlNet para SDXL, SD 3.5, FLUX y Qwen-Image',
+        content: [
+          'Un modelo de control solo funciona con la familia de modelos base para la que se entrenó. Para SDXL, los checkpoints comunitarios como los de xinsir son una opción habitual; para Stable Diffusion 3.5 Large, Stability AI publica ControlNets de Blur, Canny y Depth.',
+          'Black Forest Labs ofrece [FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) y FLUX.1 Canny como modelos de control de 12.000 millones de parámetros, no como pequeños archivos adicionales; las versiones abiertas `dev` usan la FLUX.1 [dev] Non-Commercial License. Para Qwen-Image, InstantX publica un [modelo ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union) con licencia Apache 2.0.',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) incluye ControlNet integrado, así que no necesita una extensión aparte. PromptQuorum no ha probado ninguna de estas combinaciones.',
+        ],
+      },
       howToInstall: {
         id: 'how-to-install',
         title: 'Cómo instalar y usar ControlNet en AUTOMATIC1111 o ComfyUI',
@@ -829,7 +974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Confirma que ya tienes una interfaz de Stable Diffusion funcionando', whyItMatters: 'ControlNet no tiene a qué conectarse si AUTOMATIC1111, ComfyUI o InvokeAI no están ya instalados y generando imágenes —consulta [Análisis de Stable Diffusion](/es/power-local-llm/stable-diffusion-review) si aún no has configurado ninguno.' },
           { title: 'Instala la extensión de ControlNet (AUTOMATIC1111) o confirma el soporte nativo (ComfyUI/InvokeAI)', whyItMatters: 'AUTOMATIC1111 no incluye ControlNet integrado —añade la extensión de la comunidad [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) desde la pestaña Extensions. ComfyUI incluye nodos relacionados con ControlNet en su núcleo; InvokeAI expone ControlNet mediante su función integrada de Control Layers, así que en ninguno de los dos hace falta instalar una extensión aparte.' },
           { title: 'Descarga un checkpoint de ControlNet que coincida con tu modelo base', whyItMatters: 'Un checkpoint entrenado para SD 1.5 no funcionará correctamente con SDXL o SD 3.5 —haz coincidir el modelo de ControlNet con la versión de Stable Diffusion que uses, y verifica su licencia antes de descargarlo (ver la sección de licencia más abajo).' },
-          { title: 'Coloca el checkpoint en la carpeta de modelos correcta', whyItMatters: 'AUTOMATIC1111 espera los modelos de ControlNet en `extensions/sd-webui-controlnet/models`; ComfyUI e InvokeAI usan sus propios directorios de modelos documentados —consulta la guía de configuración actual de esa interfaz para la ruta exacta.' },
+          { title: 'Coloca el checkpoint en la carpeta de modelos correcta', whyItMatters: 'AUTOMATIC1111 espera los modelos de ControlNet en `extensions/sd-webui-controlnet/models`. ComfyUI los lee desde `ComfyUI/models/controlnet` y se cargan con los nodos Load ControlNet y Apply ControlNet ([guía de ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet)); muchos preprocesadores requieren nodos personalizados como comfyui_controlnet_aux. InvokeAI usa su propio gestor de modelos.' },
           { title: 'Elige un tipo de condicionamiento y proporciona una imagen de control', whyItMatters: 'Selecciona el preprocesador que coincida (Canny, profundidad, OpenPose, etc.) para tu imagen de control, o deja que la interfaz genere una automáticamente a partir de una foto de referencia subida.' },
           { title: 'Ajusta el peso/fuerza de ControlNet y genera', whyItMatters: 'Una fuerza más baja deja que el prompt influya más en la composición; una fuerza más alta ata el resultado más estrechamente a la imagen de control —la mayoría de interfaces usan un valor intermedio por defecto que puedes ajustar por resultado.' },
         ],
@@ -849,6 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Componente': 'Checkpoints originales de ControlNet para SD 1.5 (lllyasviel en Hugging Face)', 'Licencia': '"openrail" (familia CreativeML OpenRAIL-M, heredada de Stable Diffusion)', 'Uso comercial': 'Permitido, sujeto a restricciones de contenido según el uso' },
           { 'Componente': 'Checkpoints de SDXL de la comunidad (p. ej. cuenta xinsir)', 'Licencia': 'Comúnmente Apache License 2.0', 'Uso comercial': 'Permitido, sin restricciones —verificar por checkpoint' },
           { 'Componente': 'ControlNets oficiales de SD 3.5 Large de Stability AI', 'Licencia': 'Stability AI Community License', 'Uso comercial': 'Gratis por debajo de 1.000.000 USD de ingresos anuales con registro; por encima requiere licencia Enterprise' },
+          { 'Componente': 'Extensión sd-webui-controlnet (AUTOMATIC1111)', 'Licencia': 'GPL-3.0', 'Uso comercial': 'Permitido; al distribuirla se aplica el copyleft de la GPL' },
         ],
         content: [
           'Este es el dato más importante a comprobar antes de usar ControlNet en un producto comercial: la licencia no es un único valor. El código de la implementación de referencia es [Apache License 2.0](https://github.com/lllyasviel/ControlNet/blob/main/LICENSE), una licencia permisiva sin restricciones. Pero el checkpoint de modelo que descargas es un archivo aparte con su propia licencia, que generalmente refleja la familia de licencias del modelo base de Stable Diffusion contra el que se entrenó el checkpoint.',
@@ -856,15 +1002,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Los checkpoints de ControlNet para SDXL entrenados por la comunidad, como los modelos ampliamente usados publicados bajo la cuenta xinsir en Hugging Face, suelen publicarse bajo la simple Apache License 2.0 —revisa la ficha de modelo concreta, ya que distintos autores de la comunidad pueden elegir condiciones diferentes para sus propios checkpoints.',
           'Los ControlNets oficiales de Stability AI para Stable Diffusion 3.5 Large —para condicionamiento Blur, Canny y Depth, publicados el 26 de noviembre de 2024— llevan la [Stability AI Community License](https://huggingface.co/stabilityai/stable-diffusion-3.5-large-controlnet-depth), la misma licencia limitada por ingresos que usa SD 3.5: gratuita para individuos y organizaciones por debajo de 1.000.000 USD de ingresos anuales agregados con registro, y requiere una licencia Enterprise por encima de ese umbral.',
         ],
-        note: 'Las condiciones de licencia son texto legal, no material de marketing —esta sección resume condiciones publicadas públicamente a fecha de 2026-09-06, pero no constituye asesoría legal. Lee siempre el archivo `LICENSE` real o la ficha de modelo en Hugging Face del checkpoint concreto que planeas usar antes de un despliegue comercial.',
+        note: 'Las condiciones de licencia son texto legal, no material de marketing —esta sección resume condiciones publicadas públicamente pero no constituye asesoría legal. Lee siempre el archivo `LICENSE` real o la ficha de modelo en Hugging Face del checkpoint concreto que planeas usar antes de un despliegue comercial.',
       },
       vram: {
         id: 'vram',
         title: 'Hardware y VRAM con ControlNet',
         content: [
           'ControlNet añade un conjunto duplicado de capas de codificación sobre el modelo de Stable Diffusion que estés usando, por lo que aumenta el uso de VRAM más allá del requisito propio del modelo base, en lugar de sustituirlo.',
-          'Los informes de la comunidad y la documentación de las interfaces suelen describir aproximadamente 1–2 GB de VRAM adicional para un único modelo de ControlNet en Stable Diffusion 1.5, y un aumento mayor —comúnmente citado alrededor de 2–4 GB por modelo— en SDXL, ya que sus capas de codificación son más grandes de duplicar. Usar varios modelos de ControlNet a la vez (por ejemplo, profundidad más pose más Canny simultáneamente) acumula aún más este sobrecoste. Alternativas más ligeras como T2I-Adapter (ver la sección de alternativas más abajo) están diseñadas para añadir bastante menos sobrecoste de VRAM que ControlNet, a costa de un control algo menos preciso en algunas comparativas de la comunidad.',
-          'Como estas cifras provienen de pruebas de la comunidad y no de un test controlado que PromptQuorum haya realizado por sí mismo, trátalas como rangos de planificación: confirma el comportamiento actual de VRAM en la documentación o el gestor de incidencias de tu interfaz concreta antes de asumir que una GPU al límite podrá con una combinación determinada de modelo base y ControlNet.',
+          'El tamaño del archivo da una primera idea de la memoria adicional: un archivo de ControlNet 1.1 para SD 1.5 ocupa unos 1.45 GB, el Canny de xinsir para SDXL unos 2.5 GB y el Depth de Stability AI para SD 3.5 Large unos 8.6 GB. Un archivo T2I-Adapter Canny para SDXL ocupa unos 0.16 GB en su versión fp16.',
+          'El consumo real de VRAM depende de la interfaz, la resolución, la precisión y los ajustes de memoria, y varios modelos ControlNet a la vez se suman. El [README de sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) indica un mínimo de 4 GB en Windows con una tarjeta NVIDIA Ampere, el parámetro `--xformers` y la opción Low VRAM, hasta 768×832. PromptQuorum no ha probado estas cifras.',
         ],
         note: 'Consulta [Análisis de Stable Diffusion — Requisitos de hardware](/es/power-local-llm/stable-diffusion-review) para los rangos de VRAM del modelo base antes de sumar el sobrecoste de ControlNet.',
       },
@@ -885,15 +1031,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Opción': 'ControlNet',
-            'Mejor para': 'Control estructural más preciso, mayor variedad de tipos de condicionamiento, ecosistema más grande de checkpoints preentrenados',
-            'Sobrecoste de VRAM': 'Mayor —aproximadamente 1–4 GB por modelo según el modelo base',
+            'Mejor para': 'Control estructural preciso con muchos tipos de condicionamiento y checkpoints preentrenados',
+            'Sobrecoste de VRAM': 'Mayor: archivos de modelo de unos 1.45 a 8.6 GB',
             'Licencia / coste': 'Código Apache-2.0; la licencia del checkpoint varía (openrail / Apache-2.0 / Stability Community License)',
             'Compromiso clave': 'Más VRAM y configuración que adaptadores más ligeros; la licencia del checkpoint requiere verificación archivo por archivo',
           },
           {
             'Opción': 'T2I-Adapter',
             'Mejor para': 'Tipos de condicionamiento similares (boceto, profundidad, Canny) con inferencia más rápida y menor VRAM',
-            'Sobrecoste de VRAM': 'Sustancialmente menor que ControlNet',
+            'Sobrecoste de VRAM': 'Mucho menor: archivo Canny SDXL de unos 0.16 GB (fp16)',
             'Licencia / coste': 'Gratuito, de pesos abiertos',
             'Compromiso clave': 'Modelo más pequeño, generalmente considerado algo menos preciso que ControlNet en comparativas de la comunidad',
           },
@@ -913,16 +1059,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         content: [
-          'ControlNet, T2I-Adapter e IP-Adapter no son mutuamente excluyentes —muchos flujos de trabajo combinan ControlNet (para pose o composición) con IP-Adapter (para consistencia de estilo o personaje) en la misma generación. Qué combinación tiene sentido depende de lo que quieras fijar: estructura (ControlNet, T2I-Adapter) frente a apariencia (IP-Adapter).',
+          'ControlNet, T2I-Adapter e IP-Adapter no son mutuamente excluyentes —muchos flujos de trabajo combinan ControlNet (para pose o composición) con IP-Adapter (para consistencia de estilo o personaje) en la misma generación. Qué combinación tiene sentido depende de lo que quieras fijar: estructura (ControlNet, T2I-Adapter) frente a apariencia (IP-Adapter). La [guía de Diffusers de Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet) clasifica ahora T2I-Adapter como adaptador heredado y recomienda ControlNet para trabajos nuevos.',
           'Para la elección del modelo base de Stable Diffusion al que se conectan estas técnicas, consulta [Análisis de Stable Diffusion](/es/power-local-llm/stable-diffusion-review). Para una comparación más amplia entre generación de imágenes local y en la nube, consulta [Generación de imágenes con IA local frente a la nube](/es/power-local-llm/local-ai-image-generation-vs-cloud).',
-          'En el lado de las interfaces, [ComfyUI](https://github.com/comfyanonymous/ComfyUI) tiene nodos nativos de ControlNet sin necesidad de una extensión aparte; [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) necesita la extensión de la comunidad [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet); [InvokeAI](https://github.com/invoke-ai/InvokeAI) lo integra como Control Layers incorporadas en su lienzo; y [Fooocus](https://github.com/lllyasviel/Fooocus) —creado por el mismo investigador que creó ControlNet— incluye sus propias funciones simplificadas de guía estructural basadas en ControlNet, en lugar de exponer la selección de modelos de ControlNet en bruto.',
+          'En el lado de las interfaces, [ComfyUI](https://github.com/Comfy-Org/ComfyUI) tiene nodos nativos de ControlNet sin necesidad de una extensión aparte; [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) necesita la extensión de la comunidad [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet); [InvokeAI](https://github.com/invoke-ai/InvokeAI) lo integra como Control Layers incorporadas en su lienzo; y [Fooocus](https://github.com/lllyasviel/Fooocus) —creado por el mismo investigador que creó ControlNet— incluye sus propias funciones simplificadas de guía estructural basadas en ControlNet, en lugar de exponer la selección de modelos de ControlNet en bruto. La extensión sd-webui-controlnet tiene licencia GPL-3.0 y el último push a su repositorio fue el 12 de agosto de 2024; Forge incluye ControlNet sin ella.',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'A quién le conviene ControlNet',
         items: [
-          '**Al lector que necesita una pose exacta, un ángulo de cámara o la colocación precisa de un objeto.** ControlNet es la forma más directa de fijar una imagen generada a una estructura específica que la sola redacción del prompt no puede reproducir de forma fiable.',
+          '**Al lector que necesita una pose exacta, un ángulo de cámara o la colocación precisa de un objeto.** ControlNet es una forma directa de fijar una imagen generada a una estructura específica que la sola redacción del prompt no puede reproducir de forma fiable.',
           '**Al lector que ya se maneja con una interfaz de Stable Diffusion.** Si ya usas AUTOMATIC1111, ComfyUI o InvokeAI, añadir ControlNet es descargar un checkpoint y ajustar una opción, no aprender una plataforma nueva.',
           '**A ilustradores y artistas conceptuales que parten de bocetos.** El condicionamiento por garabato y lineart permite que un boceto aproximado o un dibujo de líneas limpio guíe directamente la composición final.',
           '**A fotógrafos o artistas 3D que reutilizan geometría de referencia.** El condicionamiento por profundidad y normal map traslada la disposición espacial de una foto de referencia o un render 3D a una nueva imagen estilizada.',
@@ -974,11 +1120,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuánto VRAM adicional usa ControlNet?',
-            a: 'Añade VRAM sobre el modelo base de Stable Diffusion en lugar de sustituir ese requisito. Los informes de la comunidad suelen describir aproximadamente 1–2 GB de VRAM adicional por modelo de ControlNet en Stable Diffusion 1.5, y un aumento mayor en SDXL debido a sus capas de codificación más grandes. Usar varios modelos de ControlNet a la vez acumula aún más este sobrecoste; son rangos de planificación, no un benchmark controlado que PromptQuorum haya realizado por sí mismo.',
+            a: 'Añade consumo de VRAM sobre el modelo base. La cantidad depende del modelo: un archivo ControlNet 1.1 para SD 1.5 ocupa unos 1.45 GB, el Canny SDXL de xinsir unos 2.5 GB y el Depth para SD 3.5 Large unos 8.6 GB. Varios modelos ControlNet a la vez se suman. PromptQuorum no ha medido el consumo real de VRAM.',
           },
           {
             q: '¿Cuál es la diferencia entre ControlNet, T2I-Adapter e IP-Adapter?',
             a: 'ControlNet y T2I-Adapter condicionan ambos la generación sobre entradas estructurales como bordes, profundidad o pose, pero T2I-Adapter usa una arquitectura más pequeña con menor sobrecoste de VRAM e inferencia más rápida, a costa de algo de precisión en comparativas de la comunidad. IP-Adapter condiciona sobre el estilo o la apariencia del sujeto de una imagen de referencia en lugar de su estructura, y se combina habitualmente con ControlNet en lugar de usarse como sustituto.',
+          },
+          {
+            q: '¿Qué archivos de modelo de ControlNet descargo y dónde van?',
+            a: 'Para Stable Diffusion 1.5, descarga los archivos de ControlNet 1.1 desde [lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main), por ejemplo control_v11p_sd15_canny o control_v11f1p_sd15_depth. Van en extensions/sd-webui-controlnet/models en AUTOMATIC1111 o en ComfyUI/models/controlnet en ComfyUI. SDXL y SD 3.5 necesitan sus propios checkpoints.',
+          },
+          {
+            q: '¿Puedo usar ControlNet con renders 3D?',
+            a: 'Sí. Renderiza desde tu escena 3D, por ejemplo en Blender, un mapa de profundidad o de normales, cárgalo como imagen de control, omite el preprocesador y elige el modelo de profundidad o de normales correspondiente. El modelo normalbae de SD 1.5 espera los colores de normales según la convención ScanNet, así que revisa el orden de canales de tu render.',
           },
         ],
       },
@@ -986,7 +1140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'ControlNet se ha ganado su lugar como la forma estándar de añadir control estructural preciso a Stable Diffusion —no como un producto en sí mismo, sino como una técnica de investigación bien documentada con un gran ecosistema de checkpoints construido a su alrededor desde su debut en ICCV 2023. Quienes ya usan AUTOMATIC1111, ComfyUI o InvokeAI pueden añadir condicionamiento por pose, profundidad, bordes o garabato sin cambiar de plataforma, y el código subyacente lleva una licencia Apache-2.0 sin restricciones. El compromiso es real: no es una app, añade un paso de configuración genuino y un sobrecoste de VRAM notable sobre el modelo base, y la licencia no tiene una única respuesta —depende del checkpoint que descargues, desde "openrail" en los modelos más antiguos de SD 1.5 hasta la Stability AI Community License limitada por ingresos en los ControlNets propios de SD 3.5 de Stability. Quienes busquen un sobrecoste de VRAM menor con un control estructural similar deberían evaluar también T2I-Adapter; quienes aún no hayan configurado una interfaz de Stable Diffusion deberían empezar por ahí, porque ControlNet por sí solo no tiene a qué conectarse. Para cualquiera que ya genere imágenes localmente y necesite más control del que ofrece la sola redacción del prompt, ControlNet sigue siendo la forma más completamente respaldada de conseguirlo.',
+          'ControlNet se ha ganado su lugar como una forma muy usada de añadir control estructural preciso a Stable Diffusion —no como un producto en sí mismo, sino como una técnica de investigación bien documentada con un gran ecosistema de checkpoints construido a su alrededor desde su debut en ICCV 2023. Quienes ya usan AUTOMATIC1111, ComfyUI o InvokeAI pueden añadir condicionamiento por pose, profundidad, bordes o garabato sin cambiar de plataforma, y el código subyacente lleva una licencia Apache-2.0 sin restricciones. El compromiso es real: no es una app, añade un paso de configuración genuino y un sobrecoste de VRAM notable sobre el modelo base, y la licencia no tiene una única respuesta —depende del checkpoint que descargues, desde "openrail" en los modelos más antiguos de SD 1.5 hasta la Stability AI Community License limitada por ingresos en los ControlNets propios de SD 3.5 de Stability. Quienes busquen un sobrecoste de VRAM menor con un control estructural similar deberían evaluar también T2I-Adapter; quienes aún no hayan configurado una interfaz de Stable Diffusion deberían empezar por ahí, porque ControlNet por sí solo no tiene a qué conectarse. Para cualquiera que ya genere imágenes localmente y necesite más control del que ofrece la sola redacción del prompt, ControlNet sigue siendo una forma bien respaldada de conseguirlo.',
       },
       sources: {
         id: 'sources',
@@ -1003,6 +1157,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Stability AI — ControlNets for Stable Diffusion 3.5 Large](https://stability.ai/news/sd3-5-large-controlnets) — anuncio oficial, 26 de noviembre de 2024.',
           '[Mikubill/sd-webui-controlnet en GitHub](https://github.com/Mikubill/sd-webui-controlnet) — la extensión de ControlNet de la comunidad para AUTOMATIC1111.',
           '[Fooocus en GitHub](https://github.com/lllyasviel/Fooocus) — la interfaz simplificada de Stable Diffusion del creador de ControlNet, Lvmin Zhang.',
+          '[lllyasviel/ControlNet-v1-1 en Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main): archivos y tamaños de ControlNet 1.1.',
+          '[Guía de ControlNet de ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet): carpeta de modelos y nodos.',
+          '[Guía de ControlNet de Diffusers, Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet): estado de los adaptadores y familias compatibles.',
+          '[FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) y [Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union): fichas de modelo y licencias.',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge): ControlNet integrado.',
         ],
       },
       relatedReading: {
@@ -1019,8 +1178,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/controlnet-review-hero-fr.webp',
@@ -1047,10 +1206,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'controlnet vs t2i-adapter',
       'telecharger modeles controlnet',
     ],
-    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter'],
+    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter', 'FLUX.1', 'Qwen-Image'],
     current_hardware_mentioned: ['4 GB VRAM', '6 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '⚠️ **Aucune mise à jour depuis le 25 février 2024 : ControlNet est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **ControlNet est une architecture de réseau de neurones qui ajoute un guidage structurel précis — un squelette de pose, une carte de profondeur, un contour de bords, un gribouillis — à la génération d\'images Stable Diffusion, afin qu\'une image générée suive cette structure plutôt que de dépendre uniquement du prompt textuel.** Il a été présenté dans l\'article de l\'ICCV 2023 « Adding Conditional Control to Text-to-Image Diffusion Models » de Lvmin Zhang, Anyi Rao et Maneesh Agrawala (université Stanford), qui a remporté le Marr Prize du meilleur article de la conférence. ControlNet n\'est pas une application autonome — il est distribué sous forme de code (licence Apache 2.0) et de checkpoints de modèle (licence variable selon le checkpoint) qui s\'installent dans une interface Stable Diffusion déjà utilisée, comme [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) via une extension communautaire, [ComfyUI](https://github.com/comfyanonymous/ComfyUI) via des nœuds natifs, ou [InvokeAI](https://github.com/invoke-ai/InvokeAI) via des Control Layers intégrées. Vérifiez les licences actuelles des checkpoints sur [Hugging Face](https://huggingface.co/lllyasviel) avant tout usage commercial.',
+      '⚠️ **Aucune mise à jour depuis le 25 février 2024 : ControlNet est inactif depuis plus de trois mois et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **ControlNet est une architecture de réseau de neurones qui ajoute un guidage structurel précis — un squelette de pose, une carte de profondeur, un contour de bords, un gribouillis — à la génération d\'images Stable Diffusion, afin qu\'une image générée suive cette structure plutôt que de dépendre uniquement du prompt textuel.** Il a été présenté dans l\'article de l\'ICCV 2023 « Adding Conditional Control to Text-to-Image Diffusion Models » de Lvmin Zhang, Anyi Rao et Maneesh Agrawala (université Stanford), qui a remporté le Marr Prize du meilleur article de la conférence. ControlNet n\'est pas une application autonome — il est distribué sous forme de code (licence Apache 2.0) et de checkpoints de modèle (licence variable selon le checkpoint) qui s\'installent dans une interface Stable Diffusion déjà utilisée, comme [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) via une extension communautaire, [ComfyUI](https://github.com/Comfy-Org/ComfyUI) via des nœuds natifs, ou [InvokeAI](https://github.com/invoke-ai/InvokeAI) via des Control Layers intégrées. Vérifiez les licences actuelles des checkpoints sur [Hugging Face](https://huggingface.co/lllyasviel) avant tout usage commercial.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que ControlNet, et faut-il une application séparée pour l\'utiliser ?',
@@ -1063,7 +1222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Les types de conditionnement incluent notamment les contours Canny, la profondeur, OpenPose (pose humaine), les gribouillis, la segmentation, le lineart, le soft edge et la normal map.',
           'C\'est gratuit et à poids ouverts — il n\'existe pas de produit ControlNet payant séparé ; le seul coût est votre propre GPU, l\'électricité et l\'interface Stable Diffusion utilisée.',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1071,6 +1230,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Ce qu\'est ControlNet', anchor: 'what-is-controlnet' },
       { label: 'La recherche à l\'origine', anchor: 'research-origin' },
       { label: 'Types de conditionnement', anchor: 'conditioning-types' },
+      { label: 'Fichiers de modèles ControlNet 1.1', anchor: 'model-files' },
+      { label: 'FLUX, Qwen-Image et autres modèles de base', anchor: 'newer-models' },
       { label: 'Installer et utiliser ControlNet', anchor: 'how-to-install' },
       { label: 'Licence : code vs poids du modèle', anchor: 'license' },
       { label: 'Matériel et VRAM', anchor: 'vram' },
@@ -1105,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Un prompt textuel indique à un artiste, en mots, quoi dessiner ; une entrée ControlNet lui remet un contour calqué à redessiner — le contour fixe la pose et la composition, tandis que le prompt continue de déterminer le style et le contenu.' },
         ],
         content: [
-          'ControlNet fonctionne en dupliquant les couches d\'encodage d\'un modèle de diffusion pré-entraîné et en connectant la copie au réseau d\'origine via ce que l\'article appelle des couches de « convolution zéro » — des couches de convolution dont les poids démarrent à zéro, de sorte que l\'entraînement part du comportement exact du modèle de base et n\'apprend que progressivement le nouveau signal de conditionnement. Les poids du modèle d\'origine restent gelés pendant ce processus, ce qui explique pourquoi l\'ajout de ControlNet ne dégrade pas la qualité d\'image du modèle de base Stable Diffusion.',
+          'ControlNet fonctionne en dupliquant les couches d\'encodage d\'un modèle de diffusion pré-entraîné et en connectant la copie au réseau d\'origine via ce que l\'article appelle des couches de « convolution zéro » — des couches de convolution dont les poids démarrent à zéro, de sorte que l\'entraînement part du comportement exact du modèle de base et n\'apprend que progressivement le nouveau signal de conditionnement. Les poids du modèle d\'origine restent gelés pendant ce processus, de sorte que l\'ajout de ControlNet ne modifie pas les poids de base de Stable Diffusion.',
           'En pratique, cela signifie que le pipeline reçoit deux entrées au lieu d\'une : un prompt textuel (comme d\'habitude) et une image de contrôle — un squelette de pose, une carte de profondeur, un contour de bords ou un gribouillis approximatif. Le résultat suit la composition et la structure de l\'image de contrôle tout en intégrant le style et la description du sujet du prompt.',
           '**ControlNet n\'est pas une application finie.** L\'article décrit une architecture, et le [dépôt GitHub de référence](https://github.com/lllyasviel/ControlNet) fournit le code et des poids de modèle pré-entraînés, mais il n\'existe aucun installateur ControlNet sur lequel double-cliquer. Pour l\'utiliser réellement, on l\'installe comme extension ou fonctionnalité intégrée dans une interface Stable Diffusion déjà utilisée — voir [Installer et utiliser ControlNet](#how-to-install) ci-dessous.',
           'L\'auteur principal, Lvmin Zhang, est chercheur affilié à l\'université Stanford (avec des études antérieures à la Chinese University of Hong Kong et à la Soochow University), qui publie sous le compte GitHub [lllyasviel](https://github.com/lllyasviel). La même personne a aussi créé [Fooocus](https://github.com/lllyasviel/Fooocus), une interface Stable Diffusion simplifiée conçue pour obtenir une première image en le moins de clics possible — un lien utile à connaître si vous utilisez les deux projets, certains choix de conception se retrouvant parfois de l\'un à l\'autre.',
@@ -1129,7 +1290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le code et les premiers poids pré-entraînés de ControlNet ont été publiés sur GitHub en février 2023, en même temps que la prépublication arXiv. Une version plus aboutie, « ControlNet 1.1 », a suivi le 14 avril 2023, élargissant les types de conditionnement pris en charge et améliorant leur robustesse. L\'article a été officiellement publié à l\'[ICCV 2023](https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.html) et a reçu le Marr Prize de la conférence, confirmé sur la [page officielle des récompenses de la Computer Vision Foundation](https://www.thecvf.com/?page_id=413).',
           'ControlNet a été conçu autour de l\'architecture originale de Stable Diffusion 1.5 et démontré d\'abord sur celle-ci. La communauté open source — puis Stability AI elle-même — a ensuite entraîné des checkpoints ControlNet supplémentaires pour des modèles de base plus récents, dont Stable Diffusion XL et Stable Diffusion 3.5, étendant la même technique de conditionnement à chaque nouvelle génération de modèle. Voir [Test de Stable Diffusion](/fr/power-local-llm/stable-diffusion-review) pour le contexte sur ces modèles de base.',
         ],
-        note: 'Faits vérifiés directement sur arxiv.org, le dépôt GitHub lllyasviel/ControlNet, la page d\'accès libre CVF de l\'ICCV 2023 et la liste officielle des récompenses sur thecvf.com le 2026-09-06.',
+        note: 'Sources : arxiv.org, le dépôt GitHub lllyasviel/ControlNet, la page en accès libre de la CVF pour ICCV 2023 et la liste des prix sur thecvf.com.',
       },
       conditioningTypes: {
         id: 'conditioning-types',
@@ -1154,6 +1315,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'Noms de modèles et comportement vérifiés à partir de la documentation du [dépôt lllyasviel/ControlNet-v1-1-nightly](https://github.com/lllyasviel/ControlNet-v1-1-nightly). Les types proposés par défaut varient selon l\'interface — consultez la liste de modèles propre à celle-ci.',
       },
+      modelFiles: {
+        id: 'model-files',
+        title: 'Fichiers de modèles ControlNet 1.1 pour Stable Diffusion 1.5',
+        snippetBlocks: [
+          { type: 'one-sentence', text: 'La version officielle de ControlNet 1.1 pour Stable Diffusion 1.5 compte 14 fichiers de modèles d\'environ 1.45 GB chacun : 11 indiqués prêts pour la production et 3 expérimentaux.' },
+        ],
+        columns: ['Fichier de modèle', 'Entrée de contrôle'],
+        rows: [
+          { 'Fichier de modèle': '`control_v11p_sd15_canny`', 'Entrée de contrôle': 'Contours Canny' },
+          { 'Fichier de modèle': '`control_v11f1p_sd15_depth`', 'Entrée de contrôle': 'Carte de profondeur' },
+          { 'Fichier de modèle': '`control_v11p_sd15_normalbae`', 'Entrée de contrôle': 'Carte de normales de surface' },
+          { 'Fichier de modèle': '`control_v11p_sd15_openpose`', 'Entrée de contrôle': 'Pose humaine (corps, mains, visage)' },
+          { 'Fichier de modèle': '`control_v11p_sd15_scribble`', 'Entrée de contrôle': 'Gribouillis dessiné à la main ou généré' },
+          { 'Fichier de modèle': '`control_v11p_sd15_seg`', 'Entrée de contrôle': 'Carte de segmentation sémantique' },
+          { 'Fichier de modèle': '`control_v11p_sd15_softedge`', 'Entrée de contrôle': 'Contours doux (HED ou PIDI)' },
+          { 'Fichier de modèle': '`control_v11p_sd15_lineart`', 'Entrée de contrôle': 'Dessin au trait' },
+          { 'Fichier de modèle': '`control_v11p_sd15s2_lineart_anime`', 'Entrée de contrôle': 'Trait anime (modèle de base anime séparé requis)' },
+          { 'Fichier de modèle': '`control_v11p_sd15_mlsd`', 'Entrée de contrôle': 'Lignes droites (architecture, intérieurs)' },
+          { 'Fichier de modèle': '`control_v11p_sd15_inpaint`', 'Entrée de contrôle': 'Masque d\'inpainting' },
+          { 'Fichier de modèle': '`control_v11f1e_sd15_tile`', 'Entrée de contrôle': 'Tile : ajoute du détail (expérimental)' },
+          { 'Fichier de modèle': '`control_v11e_sd15_shuffle`', 'Entrée de contrôle': 'Mélange de contenu (expérimental)' },
+          { 'Fichier de modèle': '`control_v11e_sd15_ip2p`', 'Entrée de contrôle': 'Retouche Instruct Pix2Pix (expérimental)' },
+        ],
+        content: [
+          'Un nom de fichier se lit ainsi : `v11` désigne ControlNet 1.1, `p` prêt pour la production, `e` expérimental, `f1` une version corrigée et `sd15` le modèle de base. `control_v11f1e_sd15_tile.pth` est donc le modèle Tile corrigé et expérimental pour SD 1.5.',
+          'Téléchargez les fichiers sur [lllyasviel/ControlNet-v1-1 sur Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main). Ils ne fonctionnent pas avec SDXL ni SD 3.5, qui exigent leurs propres checkpoints.',
+        ],
+      },
+      newerModels: {
+        id: 'newer-models',
+        title: 'ControlNet pour SDXL, SD 3.5, FLUX et Qwen-Image',
+        content: [
+          'Un modèle de contrôle ne fonctionne qu\'avec la famille de modèles de base pour laquelle il a été entraîné. Pour SDXL, les checkpoints communautaires comme ceux de xinsir sont un choix courant ; pour Stable Diffusion 3.5 Large, Stability AI publie des ControlNet Blur, Canny et Depth.',
+          'Black Forest Labs propose [FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) et FLUX.1 Canny sous forme de modèles de contrôle de 12 milliards de paramètres, et non de petits fichiers additionnels ; les versions ouvertes `dev` sont sous FLUX.1 [dev] Non-Commercial License. Pour Qwen-Image, InstantX publie un [modèle ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union) sous Apache 2.0.',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) intègre ControlNet et ne demande donc aucune extension séparée. PromptQuorum n\'a testé aucune de ces combinaisons.',
+        ],
+      },
       howToInstall: {
         id: 'how-to-install',
         title: 'Comment installer et utiliser ControlNet dans AUTOMATIC1111 ou ComfyUI',
@@ -1164,7 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Vérifier qu\'une interface Stable Diffusion fonctionne déjà', whyItMatters: 'ControlNet n\'a rien où se greffer si AUTOMATIC1111, ComfyUI ou InvokeAI ne sont pas déjà installés et ne génèrent pas d\'images — voir [Test de Stable Diffusion](/fr/power-local-llm/stable-diffusion-review) si ce n\'est pas encore fait.' },
           { title: 'Installer l\'extension ControlNet (AUTOMATIC1111) ou vérifier la prise en charge native (ComfyUI/InvokeAI)', whyItMatters: 'AUTOMATIC1111 n\'inclut pas ControlNet par défaut — ajoutez l\'extension communautaire [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) depuis l\'onglet Extensions. ComfyUI inclut des nœuds liés à ControlNet dans son cœur ; InvokeAI expose ControlNet via sa fonctionnalité intégrée de Control Layers, donc aucune extension séparée n\'est nécessaire dans les deux cas.' },
           { title: 'Télécharger un checkpoint ControlNet correspondant au modèle de base', whyItMatters: 'Un checkpoint entraîné pour SD 1.5 ne fonctionnera pas correctement avec SDXL ou SD 3.5 — faites correspondre le modèle ControlNet à la version de Stable Diffusion utilisée, et vérifiez sa licence avant de le télécharger (voir la section licence ci-dessous).' },
-          { title: 'Placer le checkpoint dans le bon dossier de modèles', whyItMatters: 'AUTOMATIC1111 attend les modèles ControlNet dans `extensions/sd-webui-controlnet/models` ; ComfyUI et InvokeAI utilisent leurs propres répertoires de modèles documentés — consultez le guide d\'installation actuel de cette interface pour le chemin exact.' },
+          { title: 'Placer le checkpoint dans le bon dossier de modèles', whyItMatters: 'AUTOMATIC1111 attend les modèles ControlNet dans `extensions/sd-webui-controlnet/models`. ComfyUI les lit dans `ComfyUI/models/controlnet`, et vous les chargez avec les nœuds Load ControlNet et Apply ControlNet ([guide ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet)) ; de nombreux préprocesseurs exigent des nœuds personnalisés comme comfyui_controlnet_aux. InvokeAI utilise son propre gestionnaire de modèles.' },
           { title: 'Choisir un type de conditionnement et fournir une image de contrôle', whyItMatters: 'Sélectionnez le préprocesseur correspondant (Canny, profondeur, OpenPose, etc.) pour votre image de contrôle, ou laissez l\'interface en générer une automatiquement à partir d\'une photo de référence téléchargée.' },
           { title: 'Régler le poids/la force de ControlNet et générer', whyItMatters: 'Une force plus faible laisse le prompt influencer davantage la composition ; une force plus élevée verrouille davantage le résultat sur l\'image de contrôle — la plupart des interfaces utilisent par défaut une valeur médiane ajustable selon le résultat.' },
         ],
@@ -1184,6 +1382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Composant': 'Checkpoints ControlNet SD 1.5 d\'origine (lllyasviel sur Hugging Face)', 'Licence': '« openrail » (famille CreativeML OpenRAIL-M, héritée de Stable Diffusion)', 'Usage commercial': 'Autorisé, sous réserve de restrictions de contenu liées à l\'usage' },
           { 'Composant': 'Checkpoints SDXL communautaires (ex. compte xinsir)', 'Licence': 'Généralement Apache License 2.0', 'Usage commercial': 'Autorisé, sans restriction — à vérifier par checkpoint' },
           { 'Composant': 'ControlNets officiels SD 3.5 Large de Stability AI', 'Licence': 'Stability AI Community License', 'Usage commercial': 'Gratuit sous 1 000 000 USD de chiffre d\'affaires annuel avec inscription ; licence Enterprise requise au-delà' },
+          { 'Composant': 'Extension sd-webui-controlnet (AUTOMATIC1111)', 'Licence': 'GPL-3.0', 'Usage commercial': 'Autorisé ; le copyleft GPL s\'applique en cas de distribution' },
         ],
         content: [
           'C\'est l\'élément le plus important à vérifier avant d\'utiliser ControlNet dans un produit commercial : la licence n\'est pas un chiffre unique. Le code de l\'implémentation de référence est sous [Apache License 2.0](https://github.com/lllyasviel/ControlNet/blob/main/LICENSE), une licence permissive sans restriction. Mais le checkpoint de modèle téléchargé est un fichier distinct avec sa propre licence, qui reflète généralement la famille de licence du modèle de base Stable Diffusion pour lequel le checkpoint a été entraîné.',
@@ -1191,15 +1390,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Les checkpoints ControlNet SDXL entraînés par la communauté, comme les modèles largement utilisés publiés sous le compte xinsir sur Hugging Face, sont généralement publiés sous la simple Apache License 2.0 — vérifiez la fiche du modèle concerné, différents auteurs communautaires pouvant choisir des conditions différentes pour leurs propres checkpoints.',
           'Les ControlNets officiels de Stability AI pour Stable Diffusion 3.5 Large — pour les conditionnements Blur, Canny et Depth, publiés le 26 novembre 2024 — portent la [Stability AI Community License](https://huggingface.co/stabilityai/stable-diffusion-3.5-large-controlnet-depth), la même licence plafonnée selon le chiffre d\'affaires que SD 3.5 lui-même : gratuite pour les particuliers et organisations sous 1 000 000 USD de chiffre d\'affaires annuel agrégé avec inscription, et nécessitant une licence Enterprise au-delà de ce seuil.',
         ],
-        note: 'Les conditions de licence sont un texte juridique, pas un argument marketing — cette section résume des conditions publiées publiquement au 2026-09-06 mais ne constitue pas un conseil juridique. Lisez toujours le fichier `LICENSE` réel ou la fiche de modèle Hugging Face du checkpoint précis envisagé avant tout déploiement commercial.',
+        note: 'Les conditions de licence sont un texte juridique, pas un argument marketing — cette section résume des conditions publiées publiquement mais ne constitue pas un conseil juridique. Lisez toujours le fichier `LICENSE` réel ou la fiche de modèle Hugging Face du checkpoint précis envisagé avant tout déploiement commercial.',
       },
       vram: {
         id: 'vram',
         title: 'Matériel et VRAM avec ControlNet',
         content: [
           'ControlNet ajoute un ensemble dupliqué de couches d\'encodage au-dessus du modèle Stable Diffusion utilisé, ce qui augmente l\'utilisation de VRAM en plus de l\'exigence propre du modèle de base plutôt que de la remplacer.',
-          'Les retours de la communauté et la documentation des interfaces décrivent généralement environ 1 à 2 Go de VRAM supplémentaire pour un seul modèle ControlNet sur Stable Diffusion 1.5, et une hausse plus importante — souvent citée autour de 2 à 4 Go par modèle — sur SDXL, dont les couches d\'encodage plus grandes sont plus coûteuses à dupliquer. L\'utilisation simultanée de plusieurs modèles ControlNet (par exemple profondeur, pose et Canny en même temps) cumule encore cette surcharge. Des alternatives plus légères comme T2I-Adapter (voir la section alternatives ci-dessous) sont conçues pour ajouter nettement moins de surcharge VRAM que ControlNet, au prix d\'un contrôle un peu moins précis dans certaines comparaisons communautaires.',
-          'Ces chiffres provenant de tests communautaires et non d\'un test contrôlé mené par PromptQuorum lui-même, traitez-les comme des fourchettes de planification : vérifiez le comportement VRAM actuel dans la documentation ou le suivi des problèmes de votre interface spécifique avant de supposer qu\'un GPU à la limite gérera une combinaison donnée de modèle de base et de ControlNet.',
+          'La taille du fichier donne une première idée de la mémoire supplémentaire : un fichier ControlNet 1.1 pour SD 1.5 pèse environ 1.45 GB, le Canny SDXL de xinsir environ 2.5 GB et le Depth de Stability AI pour SD 3.5 Large environ 8.6 GB. Un fichier T2I-Adapter Canny pour SDXL pèse environ 0.16 GB en version fp16.',
+          'La consommation réelle de VRAM dépend de l\'interface, de la résolution, de la précision et des réglages mémoire, et plusieurs modèles ControlNet simultanés s\'additionnent. Le [README de sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) indique un minimum de 4 GB sous Windows avec une carte NVIDIA Ampere, l\'option `--xformers` et le mode Low VRAM, jusqu\'à 768×832. PromptQuorum n\'a pas testé ces chiffres.',
         ],
         note: 'Voir [Test de Stable Diffusion — Configuration matérielle](/fr/power-local-llm/stable-diffusion-review) pour les fourchettes de VRAM du modèle de base avant d\'ajouter la surcharge de ControlNet.',
       },
@@ -1220,15 +1419,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Option': 'ControlNet',
-            'Idéal pour': 'Contrôle structurel le plus précis, plus large éventail de types de conditionnement, plus vaste écosystème de checkpoints pré-entraînés',
-            'Surcharge VRAM': 'Plus élevée — environ 1 à 4 Go par modèle selon le modèle de base',
+            'Idéal pour': 'Contrôle structurel précis, nombreux types de conditionnement et checkpoints préentraînés',
+            'Surcharge VRAM': 'Plus élevé : fichiers d\'environ 1.45 à 8.6 GB',
             'Licence / coût': 'Code Apache-2.0 ; licence du checkpoint variable (openrail / Apache-2.0 / Stability Community License)',
             'Compromis clé': 'Plus de VRAM et de configuration que des adaptateurs plus légers ; la licence du checkpoint doit être vérifiée fichier par fichier',
           },
           {
             'Option': 'T2I-Adapter',
             'Idéal pour': 'Types de conditionnement similaires (esquisse, profondeur, Canny) avec une inférence plus rapide et moins de VRAM',
-            'Surcharge VRAM': 'Nettement inférieure à ControlNet',
+            'Surcharge VRAM': 'Bien plus faible : Canny SDXL d\'environ 0.16 GB (fp16)',
             'Licence / coût': 'Gratuit, à poids ouverts',
             'Compromis clé': 'Modèle plus petit, généralement considéré comme un peu moins précis que ControlNet dans les comparaisons communautaires',
           },
@@ -1248,16 +1447,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         content: [
-          'ControlNet, T2I-Adapter et IP-Adapter ne s\'excluent pas mutuellement — de nombreux flux de travail combinent ControlNet (pour la pose ou la composition) avec IP-Adapter (pour la cohérence de style ou de personnage) dans la même génération. La combinaison pertinente dépend de ce que l\'on cherche à fixer : la structure (ControlNet, T2I-Adapter) ou l\'apparence (IP-Adapter).',
+          'ControlNet, T2I-Adapter et IP-Adapter ne s\'excluent pas mutuellement — de nombreux flux de travail combinent ControlNet (pour la pose ou la composition) avec IP-Adapter (pour la cohérence de style ou de personnage) dans la même génération. La combinaison pertinente dépend de ce que l\'on cherche à fixer : la structure (ControlNet, T2I-Adapter) ou l\'apparence (IP-Adapter). Le [guide Diffusers de Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet) classe désormais T2I-Adapter parmi les adaptateurs hérités et recommande ControlNet pour les nouveaux projets.',
           'Pour le choix du modèle de base Stable Diffusion auquel ces techniques se rattachent, voir [Test de Stable Diffusion](/fr/power-local-llm/stable-diffusion-review). Pour une comparaison plus large entre génération d\'images locale et cloud, voir [Génération d\'images IA locale vs cloud](/fr/power-local-llm/local-ai-image-generation-vs-cloud).',
-          'Côté interfaces, [ComfyUI](https://github.com/comfyanonymous/ComfyUI) dispose de nœuds ControlNet natifs sans extension séparée nécessaire ; [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) nécessite l\'extension communautaire [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) ; [InvokeAI](https://github.com/invoke-ai/InvokeAI) l\'intègre sous forme de Control Layers intégrées dans son canevas ; et [Fooocus](https://github.com/lllyasviel/Fooocus) — créé par le même chercheur qui a créé ControlNet — inclut ses propres fonctionnalités simplifiées de guidage structurel basées sur ControlNet plutôt que d\'exposer la sélection brute des modèles ControlNet.',
+          'Côté interfaces, [ComfyUI](https://github.com/Comfy-Org/ComfyUI) dispose de nœuds ControlNet natifs sans extension séparée nécessaire ; [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) nécessite l\'extension communautaire [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) ; [InvokeAI](https://github.com/invoke-ai/InvokeAI) l\'intègre sous forme de Control Layers intégrées dans son canevas ; et [Fooocus](https://github.com/lllyasviel/Fooocus) — créé par le même chercheur qui a créé ControlNet — inclut ses propres fonctionnalités simplifiées de guidage structurel basées sur ControlNet plutôt que d\'exposer la sélection brute des modèles ControlNet. L\'extension sd-webui-controlnet est sous licence GPL-3.0 et le dernier push de son dépôt date du 12 août 2024 ; Forge intègre ControlNet sans elle.',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'À qui s\'adresse ControlNet',
         items: [
-          '**Au lecteur qui a besoin d\'une pose exacte, d\'un angle de caméra ou d\'un placement d\'objet précis.** ControlNet est le moyen le plus direct de fixer une image générée sur une structure spécifique que la seule formulation du prompt ne peut reproduire de façon fiable.',
+          '**Au lecteur qui a besoin d\'une pose exacte, d\'un angle de caméra ou d\'un placement d\'objet précis.** ControlNet est un moyen direct de fixer une image générée sur une structure spécifique que la seule formulation du prompt ne peut reproduire de façon fiable.',
           '**Au lecteur déjà à l\'aise avec une interface Stable Diffusion.** Pour qui utilise déjà AUTOMATIC1111, ComfyUI ou InvokeAI, ajouter ControlNet consiste à télécharger un checkpoint et à régler un paramètre, pas à apprendre une nouvelle plateforme.',
           '**Aux illustrateurs et concept artists partant d\'esquisses.** Le conditionnement par gribouillis et lineart permet à une esquisse approximative ou à un dessin au trait net de guider directement la composition finale.',
           '**Aux photographes ou artistes 3D réutilisant une géométrie de référence.** Le conditionnement par profondeur et normal map reporte l\'agencement spatial d\'une photo de référence ou d\'un rendu 3D vers une nouvelle image stylisée.',
@@ -1309,11 +1508,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelle surcharge de VRAM ControlNet entraîne-t-il ?',
-            a: 'Il ajoute de la VRAM en plus du modèle de base Stable Diffusion plutôt que de remplacer cette exigence. Les retours communautaires décrivent généralement environ 1 à 2 Go de VRAM supplémentaire par modèle ControlNet sur Stable Diffusion 1.5, et une hausse plus importante sur SDXL en raison de ses couches d\'encodage plus grandes. L\'utilisation simultanée de plusieurs modèles ControlNet cumule encore cette surcharge ; ce sont des fourchettes de planification, pas un benchmark contrôlé mené par PromptQuorum lui-même.',
+            a: 'ControlNet ajoute de la VRAM à celle du modèle de base. Le surplus dépend du modèle : un fichier ControlNet 1.1 pour SD 1.5 pèse environ 1.45 GB, le Canny SDXL de xinsir environ 2.5 GB et le Depth pour SD 3.5 Large environ 8.6 GB. Plusieurs modèles ControlNet simultanés s\'additionnent. PromptQuorum n\'a pas mesuré la consommation réelle de VRAM.',
           },
           {
             q: 'Quelle est la différence entre ControlNet, T2I-Adapter et IP-Adapter ?',
             a: 'ControlNet et T2I-Adapter conditionnent tous deux la génération sur des entrées structurelles comme les contours, la profondeur ou la pose, mais T2I-Adapter utilise une architecture plus petite avec moins de surcharge VRAM et une inférence plus rapide, au prix d\'un peu de précision dans les comparaisons communautaires. IP-Adapter conditionne sur le style ou l\'apparence du sujet d\'une image de référence plutôt que sur sa structure, et est généralement combiné avec ControlNet plutôt qu\'utilisé à sa place.',
+          },
+          {
+            q: 'Quels fichiers de modèles ControlNet télécharger et où les placer ?',
+            a: 'Pour Stable Diffusion 1.5, téléchargez les fichiers ControlNet 1.1 depuis [lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main), par exemple control_v11p_sd15_canny ou control_v11f1p_sd15_depth. Placez-les dans extensions/sd-webui-controlnet/models pour AUTOMATIC1111 ou dans ComfyUI/models/controlnet pour ComfyUI. SDXL et SD 3.5 exigent leurs propres checkpoints.',
+          },
+          {
+            q: 'Peut-on utiliser ControlNet avec des rendus 3D ?',
+            a: 'Oui. Exportez depuis votre scène 3D, par exemple dans Blender, une carte de profondeur ou de normales, chargez-la comme image de contrôle, sans préprocesseur, et choisissez le modèle de profondeur ou de normales correspondant. Le modèle normalbae de SD 1.5 attend les couleurs de normales selon la convention ScanNet : vérifiez l\'ordre des canaux de votre rendu.',
           },
         ],
       },
@@ -1321,7 +1528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'ControlNet a mérité sa place comme moyen standard d\'ajouter un contrôle structurel précis à Stable Diffusion — non pas comme un produit en soi, mais comme une technique de recherche bien documentée entourée d\'un vaste écosystème de checkpoints construit depuis ses débuts à l\'ICCV 2023. Qui utilise déjà AUTOMATIC1111, ComfyUI ou InvokeAI peut ajouter un conditionnement par pose, profondeur, contours ou gribouillis sans changer de plateforme, et le code sous-jacent porte une licence Apache-2.0 sans restriction. Le compromis est réel : ce n\'est pas une application, cela ajoute une véritable étape de configuration et une surcharge VRAM notable en plus du modèle de base, et la licence n\'a pas de réponse unique — elle dépend du checkpoint téléchargé, du « openrail » des plus anciens modèles SD 1.5 jusqu\'à la Stability AI Community License plafonnée selon le chiffre d\'affaires des ControlNets propres à SD 3.5 de Stability. Qui recherche une surcharge VRAM plus légère pour un contrôle structurel comparable devrait aussi évaluer T2I-Adapter ; qui n\'a pas encore configuré d\'interface Stable Diffusion devrait commencer par là, car ControlNet seul n\'a rien où se greffer. Pour quiconque génère déjà des images localement et a besoin de plus de contrôle que ce que la seule formulation du prompt permet, ControlNet reste le moyen le plus solidement pris en charge d\'y parvenir.',
+          'ControlNet a mérité sa place comme un moyen répandu d\'ajouter un contrôle structurel précis à Stable Diffusion — non pas comme un produit en soi, mais comme une technique de recherche bien documentée entourée d\'un vaste écosystème de checkpoints construit depuis ses débuts à l\'ICCV 2023. Qui utilise déjà AUTOMATIC1111, ComfyUI ou InvokeAI peut ajouter un conditionnement par pose, profondeur, contours ou gribouillis sans changer de plateforme, et le code sous-jacent porte une licence Apache-2.0 sans restriction. Le compromis est réel : ce n\'est pas une application, cela ajoute une véritable étape de configuration et une surcharge VRAM notable en plus du modèle de base, et la licence n\'a pas de réponse unique — elle dépend du checkpoint téléchargé, du « openrail » des plus anciens modèles SD 1.5 jusqu\'à la Stability AI Community License plafonnée selon le chiffre d\'affaires des ControlNets propres à SD 3.5 de Stability. Qui recherche une surcharge VRAM plus légère pour un contrôle structurel comparable devrait aussi évaluer T2I-Adapter ; qui n\'a pas encore configuré d\'interface Stable Diffusion devrait commencer par là, car ControlNet seul n\'a rien où se greffer. Pour quiconque génère déjà des images localement et a besoin de plus de contrôle que ce que la seule formulation du prompt permet, ControlNet reste un moyen bien pris en charge d\'y parvenir.',
       },
       sources: {
         id: 'sources',
@@ -1338,6 +1545,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Stability AI — ControlNets for Stable Diffusion 3.5 Large](https://stability.ai/news/sd3-5-large-controlnets) — annonce officielle, 26 novembre 2024.',
           '[Mikubill/sd-webui-controlnet sur GitHub](https://github.com/Mikubill/sd-webui-controlnet) — l\'extension communautaire ControlNet pour AUTOMATIC1111.',
           '[Fooocus sur GitHub](https://github.com/lllyasviel/Fooocus) — l\'interface Stable Diffusion simplifiée du créateur de ControlNet, Lvmin Zhang.',
+          '[lllyasviel/ControlNet-v1-1 sur Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main) : fichiers et tailles de ControlNet 1.1.',
+          '[Guide ControlNet de ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet) : dossier des modèles et nœuds.',
+          '[Guide ControlNet de Diffusers, Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet) : statut des adaptateurs et familles prises en charge.',
+          '[FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) et [Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union) : fiches des modèles et licences.',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) : ControlNet intégré.',
         ],
       },
       relatedReading: {
@@ -1354,8 +1566,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/controlnet-review-hero-ja.webp',
@@ -1382,10 +1594,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'controlnet vs t2i-adapter',
       'controlnet モデル ダウンロード',
     ],
-    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter'],
+    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter', 'FLUX.1', 'Qwen-Image'],
     current_hardware_mentioned: ['4 GB VRAM', '6 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '⚠️ **2024年2月25日以降更新がありません。ControlNetは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** **ControlNetは、ポーズの骨格、深度マップ、エッジ輪郭、スケッチといった正確な構造的ガイドをStable Diffusionの画像生成に追加するニューラルネットワーク・アーキテクチャで、生成画像がテキストプロンプトだけに頼らずその構造に従うようにします。** これはスタンフォード大学のLvmin Zhang、Anyi Rao、Maneesh AgrawalaによるICCV 2023の論文「Adding Conditional Control to Text-to-Image Diffusion Models」で発表され、同カンファレンスの最優秀論文賞であるMarr Prizeを受賞しました。ControlNetは単体アプリではなく、コード（Apache License 2.0）とモデルチェックポイント（ライセンスはチェックポイントごとに異なる）として配布され、すでに使用しているStable Diffusion用UI、例えばコミュニティ拡張機能経由の[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)、ネイティブノード経由の[ComfyUI](https://github.com/comfyanonymous/ComfyUI)、組み込みのControl Layers経由の[InvokeAI](https://github.com/invoke-ai/InvokeAI)にインストールします。商用利用の前に[Hugging Face](https://huggingface.co/lllyasviel)で最新のチェックポイントライセンスを確認してください。',
+      '⚠️ **2024年2月25日以降更新がありません。ControlNetは3か月以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** **ControlNetは、ポーズの骨格、深度マップ、エッジ輪郭、スケッチといった正確な構造的ガイドをStable Diffusionの画像生成に追加するニューラルネットワーク・アーキテクチャで、生成画像がテキストプロンプトだけに頼らずその構造に従うようにします。** これはスタンフォード大学のLvmin Zhang、Anyi Rao、Maneesh AgrawalaによるICCV 2023の論文「Adding Conditional Control to Text-to-Image Diffusion Models」で発表され、同カンファレンスの最優秀論文賞であるMarr Prizeを受賞しました。ControlNetは単体アプリではなく、コード（Apache License 2.0）とモデルチェックポイント（ライセンスはチェックポイントごとに異なる）として配布され、すでに使用しているStable Diffusion用UI、例えばコミュニティ拡張機能経由の[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)、ネイティブノード経由の[ComfyUI](https://github.com/Comfy-Org/ComfyUI)、組み込みのControl Layers経由の[InvokeAI](https://github.com/invoke-ai/InvokeAI)にインストールします。商用利用の前に[Hugging Face](https://huggingface.co/lllyasviel)で最新のチェックポイントライセンスを確認してください。',
     quickAnswerTop: {
       ja: {
         question: 'ControlNetとは何ですか。利用に別のアプリが必要ですか。',
@@ -1398,7 +1610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '条件付けタイプにはCannyエッジ、深度、OpenPose（人物ポーズ）、スケッチ、セグメンテーション、線画、ソフトエッジ、法線マップなどがあります。',
           '無料でオープンウェイトであり、別途有料のControlNet製品は存在しません。コストは自前のGPU、電気代、使用するStable Diffusion用UIだけです。',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1406,6 +1618,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'ControlNetとは', anchor: 'what-is-controlnet' },
       { label: '背景となる研究', anchor: 'research-origin' },
       { label: '条件付けタイプ', anchor: 'conditioning-types' },
+      { label: 'ControlNet 1.1のモデルファイル', anchor: 'model-files' },
+      { label: 'FLUX、Qwen-Imageなどのベースモデル', anchor: 'newer-models' },
       { label: '導入方法と使い方', anchor: 'how-to-install' },
       { label: 'ライセンス：コード対モデル重み', anchor: 'license' },
       { label: 'ハードウェアとVRAM', anchor: 'vram' },
@@ -1440,7 +1654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'テキストプロンプトは画家に言葉で何を描くか伝えるものですが、ControlNetの入力はその画家にトレースする輪郭線を渡すようなものです — 輪郭線がポーズと構図を決め、プロンプトは引き続きスタイルと内容を決めます。' },
         ],
         content: [
-          'ControlNetは、事前学習済み拡散モデルのエンコーダー層を複製し、そのコピーを論文が「ゼロ畳み込み」と呼ぶ層 — 重みがゼロから始まる畳み込み層 — を通じて元のネットワークに接続することで動作します。これにより学習はベースモデルの元の挙動そのものから始まり、新しい条件付け信号を段階的にのみ学習します。この過程で元のモデルの重みは固定（凍結）されるため、ControlNetの追加はベースのStable Diffusionモデルの画質を劣化させません。',
+          'ControlNetは、事前学習済み拡散モデルのエンコーダー層を複製し、そのコピーを論文が「ゼロ畳み込み」と呼ぶ層 — 重みがゼロから始まる畳み込み層 — を通じて元のネットワークに接続することで動作します。これにより学習はベースモデルの元の挙動そのものから始まり、新しい条件付け信号を段階的にのみ学習します。この過程で元のモデルの重みは固定（凍結）されるため、ControlNetを追加してもStable Diffusionの元の重みは変わりません。',
           '実際には、パイプラインには通常のテキストプロンプトに加えて、コントロール画像 — ポーズ骨格、深度マップ、エッジ輪郭、粗いスケッチなど — という2つの入力を与えます。出力はコントロール画像の構図と構造に従いながら、プロンプトのスタイルと被写体の説明も取り入れます。',
           '**ControlNetは完成したアプリケーションではありません。** 論文はアーキテクチャを説明し、[参照GitHubリポジトリ](https://github.com/lllyasviel/ControlNet)がコードと事前学習済みモデルの重みを提供していますが、ダブルクリックするControlNetインストーラーはありません。実際に使うには、すでに使用しているStable Diffusion用UIに拡張機能または組み込み機能としてインストールします — 下記の[導入方法と使い方](#how-to-install)を参照してください。',
           '筆頭著者のLvmin Zhangは、スタンフォード大学に所属する研究者で（以前は香港中文大学とSoochow大学で学んでいます）、GitHubアカウント[lllyasviel](https://github.com/lllyasviel)で公開しています。同じ人物は、最少クリックで最初の画像を得られるように設計された簡易版Stable Diffusion UIである[Fooocus](https://github.com/lllyasviel/Fooocus)も開発しました — 両方のプロジェクトを使う場合、一方の設計判断が他方に反映されることがあるため、知っておく価値のある関係です。',
@@ -1464,7 +1678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ControlNetのコードと最初の事前学習済み重みは、arXivプレプリントと同時に2023年2月にGitHubで公開されました。より洗練された「ControlNet 1.1」は2023年4月14日に続いてリリースされ、対応する条件付けタイプが拡充され、堅牢性が向上しました。論文は[ICCV 2023](https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.html)で正式に発表され、[Computer Vision Foundationの公式受賞ページ](https://www.thecvf.com/?page_id=413)で確認された通り、同カンファレンスのMarr Prizeを受賞しました。',
           'ControlNetはオリジナルのStable Diffusion 1.5アーキテクチャを中心に構築され、最初にそこで実証されました。その後、オープンソースコミュニティ、そして後にStability AI自身が、Stable Diffusion XLやStable Diffusion 3.5を含むより新しいベースモデル向けに追加のControlNetチェックポイントを学習し、同じ条件付け技術を各新世代のモデルへと拡張しました。これらのベースモデルの背景については[Stable Diffusionレビュー](/ja/power-local-llm/stable-diffusion-review)を参照してください。',
         ],
-        note: '事実は2026-09-06時点でarxiv.org、GitHubのlllyasviel/ControlNetリポジトリ、CVFのICCV 2023オープンアクセスページ、thecvf.comの公式受賞リストと直接照合して検証済み。',
+        note: '出典：arxiv.org、GitHubのlllyasviel/ControlNetリポジトリ、CVFのICCV 2023オープンアクセスページ、thecvf.comの受賞一覧。',
       },
       conditioningTypes: {
         id: 'conditioning-types',
@@ -1489,6 +1703,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'モデル名と挙動は[lllyasviel/ControlNet-v1-1-nightlyリポジトリ](https://github.com/lllyasviel/ControlNet-v1-1-nightly)のドキュメントに照らして検証済み。どのタイプがデフォルトで提供されるかはUIによって異なるため、そのUI自体のモデル一覧を確認してください。',
       },
+      modelFiles: {
+        id: 'model-files',
+        title: 'Stable Diffusion 1.5向けControlNet 1.1のモデルファイル',
+        snippetBlocks: [
+          { type: 'one-sentence', text: 'Stable Diffusion 1.5向けの公式ControlNet 1.1には、約1.45 GBのモデルファイルが14個あります。11個は本番利用可、3個は実験版とされています。' },
+        ],
+        columns: ['モデルファイル', '制御入力'],
+        rows: [
+          { 'モデルファイル': '`control_v11p_sd15_canny`', '制御入力': 'Cannyエッジ' },
+          { 'モデルファイル': '`control_v11f1p_sd15_depth`', '制御入力': '深度マップ' },
+          { 'モデルファイル': '`control_v11p_sd15_normalbae`', '制御入力': '表面の法線マップ' },
+          { 'モデルファイル': '`control_v11p_sd15_openpose`', '制御入力': '人物ポーズ（体・手・顔）' },
+          { 'モデルファイル': '`control_v11p_sd15_scribble`', '制御入力': '手描きまたは生成したラフ' },
+          { 'モデルファイル': '`control_v11p_sd15_seg`', '制御入力': 'セマンティックセグメンテーション' },
+          { 'モデルファイル': '`control_v11p_sd15_softedge`', '制御入力': 'ソフトエッジ（HEDまたはPIDI）' },
+          { 'モデルファイル': '`control_v11p_sd15_lineart`', '制御入力': '線画' },
+          { 'モデルファイル': '`control_v11p_sd15s2_lineart_anime`', '制御入力': 'アニメ線画（別のアニメ系ベースモデルが必要）' },
+          { 'モデルファイル': '`control_v11p_sd15_mlsd`', '制御入力': '直線（建築・室内）' },
+          { 'モデルファイル': '`control_v11p_sd15_inpaint`', '制御入力': 'インペイント用マスク' },
+          { 'モデルファイル': '`control_v11f1e_sd15_tile`', '制御入力': 'Tile：細部を追加（実験版）' },
+          { 'モデルファイル': '`control_v11e_sd15_shuffle`', '制御入力': '内容のシャッフル（実験版）' },
+          { 'モデルファイル': '`control_v11e_sd15_ip2p`', '制御入力': 'Instruct Pix2Pix編集（実験版）' },
+        ],
+        content: [
+          'ファイル名の読み方は次のとおりです。`v11`はControlNet 1.1、`p`は本番利用可、`e`は実験版、`f1`は不具合修正版、`sd15`はベースモデルを表します。つまり`control_v11f1e_sd15_tile.pth`は、SD 1.5向けの修正済み実験版Tileモデルです。',
+          'ファイルは[Hugging Faceのlllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)からダウンロードします。SDXLやSD 3.5では使えないため、それぞれ専用のチェックポイントが必要です。',
+        ],
+      },
+      newerModels: {
+        id: 'newer-models',
+        title: 'SDXL、SD 3.5、FLUX、Qwen-Image向けのControlNet',
+        content: [
+          '制御モデルは、学習に使ったベースモデル系列でのみ動作します。SDXLではxinsirなどのコミュニティ製チェックポイントがよく使われ、Stable Diffusion 3.5 LargeについてはStability AIがBlur、Canny、DepthのControlNetを公開しています。',
+          'Black Forest Labsは[FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev)とFLUX.1 Cannyを、小さな追加ファイルではなく120億パラメータの制御モデルとして提供しています。公開されている`dev`版のライセンスはFLUX.1 [dev] Non-Commercial Licenseです。Qwen-Image向けには、InstantXがApache 2.0の[ControlNet Unionモデル](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union)を公開しています。',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)にはControlNetが組み込まれているため、別の拡張機能は不要です。PromptQuorumはこれらの組み合わせを検証していません。',
+        ],
+      },
       howToInstall: {
         id: 'how-to-install',
         title: 'AUTOMATIC1111またはComfyUIでのControlNetの導入方法と使い方',
@@ -1499,7 +1750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: '動作するStable Diffusion用UIがすでにあるか確認する', whyItMatters: 'AUTOMATIC1111・ComfyUI・InvokeAIのいずれかがすでにインストールされ画像を生成できていなければ、ControlNetを組み込む先がありません — まだセットアップしていない場合は[Stable Diffusionレビュー](/ja/power-local-llm/stable-diffusion-review)を参照してください。' },
           { title: 'ControlNet拡張機能をインストールする（AUTOMATIC1111）、またはネイティブ対応を確認する（ComfyUI/InvokeAI）', whyItMatters: 'AUTOMATIC1111にはControlNetが標準搭載されていません — Extensionsタブからコミュニティ拡張機能[sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)を追加してください。ComfyUIはコアにControlNet関連ノードを含み、InvokeAIは組み込みのControl Layers機能でControlNetを提供するため、どちらも別途拡張機能のインストールは不要です。' },
           { title: 'ベースモデルに合ったControlNetチェックポイントをダウンロードする', whyItMatters: 'SD 1.5用に学習されたチェックポイントはSDXLやSD 3.5では正しく機能しません — 使用しているStable Diffusionのバージョンに合ったControlNetモデルを選び、ダウンロード前にライセンスを確認してください（下記のライセンスセクションを参照）。' },
-          { title: 'チェックポイントを正しいモデルフォルダに置く', whyItMatters: 'AUTOMATIC1111は`extensions/sd-webui-controlnet/models`にControlNetモデルを期待します。ComfyUIとInvokeAIはそれぞれ独自の文書化されたモデルディレクトリを使うため、正確なパスはそのUIの最新のセットアップガイドを確認してください。' },
+          { title: 'チェックポイントを正しいモデルフォルダに置く', whyItMatters: 'AUTOMATIC1111ではControlNetモデルを`extensions/sd-webui-controlnet/models`に置きます。ComfyUIは`ComfyUI/models/controlnet`から読み込み、Load ControlNetとApply ControlNetのノードで使います（[ComfyUIのガイド](https://docs.comfy.org/tutorials/controlnet/controlnet)）。多くのプリプロセッサはcomfyui_controlnet_auxなどのカスタムノードが必要です。InvokeAIは独自のモデルマネージャーを使います。' },
           { title: '条件付けタイプを選び、コントロール画像を用意する', whyItMatters: 'コントロール画像に合ったプリプロセッサ（Canny、深度、OpenPoseなど）を選ぶか、アップロードした参照写真からUIに自動生成させます。' },
           { title: 'ControlNetの重み/強度を設定して生成する', whyItMatters: '強度を下げるとプロンプトが構図により強く影響し、強度を上げると出力がコントロール画像により厳密に固定されます — ほとんどのUIはデフォルトで中間値を設定しており、結果に応じて調整できます。' },
         ],
@@ -1519,6 +1770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '構成要素': 'オリジナルのSD 1.5用ControlNetチェックポイント（Hugging Faceのlllyasvielアカウント）', 'ライセンス': '「openrail」（Stable Diffusionから継承したCreativeML OpenRAIL-M系）', '商用利用': '許可、利用内容に基づく制限あり' },
           { '構成要素': 'コミュニティ製SDXLチェックポイント（xinsirアカウントなど）', 'ライセンス': '一般にApache License 2.0', '商用利用': '許可、制限なし — チェックポイントごとに要確認' },
           { '構成要素': 'Stability AI公式のSD 3.5 Large ControlNet', 'ライセンス': 'Stability AI Community License', '商用利用': '登録の上、年間収益100万米ドル未満は無料。それを超える場合はEnterpriseライセンスが必要' },
+          { '構成要素': 'sd-webui-controlnet拡張（AUTOMATIC1111）', 'ライセンス': 'GPL-3.0', '商用利用': '可能。配布する場合はGPLのコピーレフトが適用されます' },
         ],
         content: [
           'これは商用製品でControlNetを使う前に確認すべき最も重要な点です。ライセンスは単一の答えではありません。参照実装のコードは[Apache License 2.0](https://github.com/lllyasviel/ControlNet/blob/main/LICENSE)、つまり無制限の許容型ライセンスです。しかし、ダウンロードするモデルチェックポイントは独自のライセンスを持つ別ファイルであり、そのライセンスは一般に、チェックポイントの学習対象となったStable Diffusionベースモデルのライセンス系統を反映します。',
@@ -1526,15 +1778,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Hugging Faceのxinsirアカウントで公開され広く使われているモデルなど、コミュニティが学習させたSDXL用ControlNetチェックポイントは、一般に単純なApache License 2.0で公開されています — コミュニティの各制作者は自分のチェックポイントに異なる条件を選べるため、具体的なモデルカードを確認してください。',
           'Stability AI自身によるStable Diffusion 3.5 Large向け公式ControlNet — Blur、Canny、Depthの条件付けを対象に2024年11月26日にリリース — は、SD 3.5自体と同じ収益制限付きライセンスである[Stability AI Community License](https://huggingface.co/stabilityai/stable-diffusion-3.5-large-controlnet-depth)を採用しています。個人・組織を問わず、登録の上、年間合計収益100万米ドル未満であれば無料で、その閾値を超える場合はEnterpriseライセンスが必要です。',
         ],
-        note: 'ライセンス条件はマーケティング文言ではなく法的文書です — このセクションは2026-09-06時点で公開されている条件を要約したものであり、法的助言ではありません。商用展開の前には、実際に使用する具体的なチェックポイントの`LICENSE`ファイルまたはHugging Faceのモデルカードを必ず確認してください。',
+        note: 'ライセンス条件はマーケティング文言ではなく法的文書です — このセクションは公開されている条件を要約したものであり、法的助言ではありません。商用展開の前には、実際に使用する具体的なチェックポイントの`LICENSE`ファイルまたはHugging Faceのモデルカードを必ず確認してください。',
       },
       vram: {
         id: 'vram',
         title: 'ControlNetのハードウェアとVRAM',
         content: [
           'ControlNetは、使用しているStable Diffusionモデルの上にエンコーダー層を複製したセットを追加するため、ベースモデル自体の要件に加えてVRAM使用量を増やします。置き換えるのではなく上乗せする形です。',
-          'コミュニティの報告やUIのドキュメントでは、Stable Diffusion 1.5上で単一のControlNetモデルにつき約1〜2GBの追加VRAM、SDXLではエンコーダー層が大きく複製コストも高いため、より大きな増加（1モデルあたり2〜4GB程度とよく言われます）が一般的に説明されています。複数のControlNetモデルを同時に使用する場合（例えば深度・ポーズ・Cannyを同時に）、このオーバーヘッドはさらに積み重なります。T2I-Adapterのような軽量な代替（下記の代替技術セクション参照）は、ControlNetよりも大幅にVRAMオーバーヘッドを抑えるよう設計されていますが、一部のコミュニティ比較ではやや精度が劣るという代償があります。',
-          'これらの数値はPromptQuorum自身が実施した管理された検証ではなくコミュニティのベンチマークに基づくため、あくまで計画上の目安として扱ってください。ぎりぎりのGPUがベースモデルとControlNetの特定の組み合わせに耐えられると想定する前に、使用する具体的なUIのドキュメントやIssueトラッカーで現在のVRAM挙動を確認してください。',
+          '追加で必要なメモリの目安はファイルサイズから分かります。SD 1.5向けControlNet 1.1は約1.45 GB、xinsirのSDXL向けCannyは約2.5 GB、Stability AIのSD 3.5 Large向けDepthは約8.6 GBです。SDXL向けT2I-Adapter Cannyはfp16版で約0.16 GBです。',
+          '実際のVRAM使用量はUI、解像度、演算精度、メモリ設定で変わり、複数のControlNetを同時に使うと加算されます。[sd-webui-controlnetのREADME](https://github.com/Mikubill/sd-webui-controlnet)は、WindowsでNVIDIA Ampere世代のカード、`--xformers`とLow VRAMオプションを使う場合の下限を4 GB（最大768×832）としています。PromptQuorumはこれらの数値を検証していません。',
         ],
         note: 'ControlNetのオーバーヘッドを上乗せする前のベースモデルのVRAM範囲については、[Stable Diffusionレビュー — ハードウェア要件](/ja/power-local-llm/stable-diffusion-review)を参照してください。',
       },
@@ -1555,15 +1807,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '選択肢': 'ControlNet',
-            '最適な用途': '最も精密な構造制御、最も幅広い条件付けタイプ、事前学習済みチェックポイントの最大のエコシステム',
-            'VRAMオーバーヘッド': 'より高い — ベースモデルによりモデルあたり約1〜4GB',
+            '最適な用途': '多様な条件付けと学習済みチェックポイントによる精密な構造制御',
+            'VRAMオーバーヘッド': '大きめ：モデルファイルは約1.45〜8.6 GB',
             'ライセンス／コスト': 'Apache-2.0コード；チェックポイントのライセンスは様々（openrail／Apache-2.0／Stability Community License）',
             '主なトレードオフ': '軽量アダプターよりVRAMとセットアップ手間が多く、チェックポイントのライセンスはファイルごとの確認が必要',
           },
           {
             '選択肢': 'T2I-Adapter',
             '最適な用途': '同様の条件付けタイプ（スケッチ、深度、Canny）をより高速な推論と少ないVRAMで実現',
-            'VRAMオーバーヘッド': 'ControlNetより大幅に低い',
+            'VRAMオーバーヘッド': 'かなり小さい：SDXL向けCannyは約0.16 GB（fp16）',
             'ライセンス／コスト': '無料、オープンウェイト',
             '主なトレードオフ': 'モデルが小さく、コミュニティ比較では一般にControlNetよりやや精度が劣るとされる',
           },
@@ -1583,16 +1835,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         content: [
-          'ControlNet、T2I-Adapter、IP-Adapterは互いに排他的ではありません — 多くのワークフローは、同じ生成の中でControlNet（ポーズや構図用）とIP-Adapter（スタイルやキャラクターの一貫性用）を組み合わせています。どの組み合わせが適切かは、何を固定したいか — 構造（ControlNet、T2I-Adapter）か外見（IP-Adapter）か — によって決まります。',
+          'ControlNet、T2I-Adapter、IP-Adapterは互いに排他的ではありません — 多くのワークフローは、同じ生成の中でControlNet（ポーズや構図用）とIP-Adapter（スタイルやキャラクターの一貫性用）を組み合わせています。どの組み合わせが適切かは、何を固定したいか — 構造（ControlNet、T2I-Adapter）か外見（IP-Adapter）か — によって決まります。[Hugging FaceのDiffusersガイド](https://huggingface.co/docs/diffusers/using-diffusers/controlnet)は現在、T2I-Adapterをレガシーアダプターに分類し、新しい用途にはControlNetを勧めています。',
           'これらの技術が接続されるStable Diffusionのベースモデル選びについては、[Stable Diffusionレビュー](/ja/power-local-llm/stable-diffusion-review)を参照してください。ローカル画像生成とクラウド全般の比較については、[ローカルAI画像生成 対 クラウド](/ja/power-local-llm/local-ai-image-generation-vs-cloud)を参照してください。',
-          'UI面では、[ComfyUI](https://github.com/comfyanonymous/ComfyUI)は別途拡張機能不要のネイティブControlNetノードを持ち、[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)はコミュニティ拡張機能[sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)が必要、[InvokeAI](https://github.com/invoke-ai/InvokeAI)はキャンバス上の組み込みControl Layersとして統合しています。また、ControlNetを開発した同じ研究者が作った[Fooocus](https://github.com/lllyasviel/Fooocus)は、生のControlNetモデル選択を公開する代わりに、ControlNetをベースにした独自の簡易的な構造誘導機能を内蔵しています。',
+          'UI面では、[ComfyUI](https://github.com/Comfy-Org/ComfyUI)は別途拡張機能不要のネイティブControlNetノードを持ち、[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)はコミュニティ拡張機能[sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)が必要、[InvokeAI](https://github.com/invoke-ai/InvokeAI)はキャンバス上の組み込みControl Layersとして統合しています。また、ControlNetを開発した同じ研究者が作った[Fooocus](https://github.com/lllyasviel/Fooocus)は、生のControlNetモデル選択を公開する代わりに、ControlNetをベースにした独自の簡易的な構造誘導機能を内蔵しています。sd-webui-controlnet拡張はGPL-3.0ライセンスで、リポジトリへの最後のpushは2024年8月12日です。Forgeはこの拡張なしでControlNetを備えています。',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'ControlNetが向いている人',
         items: [
-          '**正確なポーズ、カメラアングル、オブジェクト配置が必要な読者。** ControlNetは、プロンプトの文言だけでは確実に再現できない特定の構造に生成画像を固定する最も直接的な方法です。',
+          '**正確なポーズ、カメラアングル、オブジェクト配置が必要な読者。** ControlNetは、プロンプトの文言だけでは確実に再現できない特定の構造に生成画像を固定する直接的な方法です。',
           '**すでにStable Diffusion用UIに慣れている読者。** すでにAUTOMATIC1111、ComfyUI、InvokeAIを使っているなら、ControlNetの追加はチェックポイントのダウンロードとUI設定だけで済み、新しいプラットフォームを学ぶ必要はありません。',
           '**スケッチから作業するイラストレーターやコンセプトアーティスト。** スケッチや線画の条件付けにより、粗いスケッチやきれいな線画で最終的な構図を直接誘導できます。',
           '**参照ジオメトリを再利用する写真家や3Dアーティスト。** 深度や法線マップの条件付けにより、参照写真や3Dレンダリングの空間配置を新しいスタイライズされた画像に引き継げます。',
@@ -1644,11 +1896,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ControlNetは追加でどれくらいVRAMを使いますか。',
-            a: 'その要件を置き換えるのではなく、Stable Diffusionのベースモデルに追加でVRAMを使います。コミュニティの報告では、Stable Diffusion 1.5上でControlNetモデル1つにつき約1〜2GBの追加VRAM、SDXLではエンコーダー層が大きいためより大きな増加が一般的に説明されています。複数のControlNetモデルを同時に使うとこのオーバーヘッドはさらに積み重なります。これらは計画上の目安であり、PromptQuorum自身が実施した管理されたベンチマークではありません。',
+            a: 'ベースモデルに加えてVRAMを使います。増加量はモデルによって異なり、SD 1.5向けControlNet 1.1は約1.45 GB、xinsirのSDXL向けCannyは約2.5 GB、SD 3.5 Large向けDepthは約8.6 GBのファイルです。複数を同時に使うと加算されます。PromptQuorumは実際のVRAM使用量を測定していません。',
           },
           {
             q: 'ControlNet、T2I-Adapter、IP-Adapterの違いは何ですか。',
             a: 'ControlNetとT2I-Adapterはどちらもエッジ・深度・ポーズなどの構造的入力で生成を条件付けしますが、T2I-Adapterはより小さいアーキテクチャでVRAMオーバーヘッドが少なく推論も速い一方、コミュニティ比較では精度がやや犠牲になります。IP-Adapterは構造ではなく参照画像のスタイルや被写体の外見を条件付けに使い、代替としてではなくControlNetと組み合わせて使われることが一般的です。',
+          },
+          {
+            q: 'ControlNetのどのモデルファイルをダウンロードし、どこに置けばよいですか？',
+            a: 'Stable Diffusion 1.5では、[lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)からcontrol_v11p_sd15_cannyやcontrol_v11f1p_sd15_depthなどのControlNet 1.1ファイルをダウンロードします。AUTOMATIC1111はextensions/sd-webui-controlnet/models、ComfyUIはComfyUI/models/controlnetに置きます。SDXLとSD 3.5には専用のチェックポイントが必要です。',
+          },
+          {
+            q: 'ControlNetは3Dレンダーと組み合わせられますか？',
+            a: 'はい。Blenderなどの3Dシーンから深度マップや法線マップを書き出し、制御画像として読み込み、プリプロセッサを使わずに対応する深度または法線モデルを選びます。SD 1.5のnormalbaeモデルはScanNet方式の法線の色を想定しているため、レンダーのチャンネル順を確認してください。',
           },
         ],
       },
@@ -1656,7 +1916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-          'ControlNetは、それ自体が単独の製品としてではなく、ICCV 2023でのデビュー以来周囲に構築された大きなチェックポイントのエコシステムを持つ、よく文書化された研究技術として、Stable Diffusionに正確な構造制御を加える標準的な方法としての地位を確立しています。すでにAUTOMATIC1111、ComfyUI、InvokeAIを使っている読者は、プラットフォームを変えることなくポーズ・深度・エッジ・スケッチの条件付けを追加でき、その基盤となるコードは制限のないApache-2.0ライセンスです。トレードオフは現実的です — アプリではなく、ベースモデルに加えて本格的なセットアップ手順とかなりのVRAMオーバーヘッドを伴い、ライセンスも一つの答えではありません。最も古いSD 1.5モデルの「openrail」から、Stability自身のSD 3.5用ControlNetにおける収益制限付きのStability AI Community Licenseまで、ダウンロードするチェックポイントによって変わります。同程度の構造制御をより軽いVRAMオーバーヘッドで求める読者はT2I-Adapterも検討すべきであり、まだStable Diffusion用UIをセットアップしていない読者はまずそこから始めるべきです。ControlNet単体では組み込む先がないからです。すでにローカルで画像を生成しており、プロンプトの文言だけでは得られない制御を必要とするすべての人にとって、ControlNetは最も手厚く支援された実現手段であり続けています。',
+          'ControlNetは、それ自体が単独の製品としてではなく、ICCV 2023でのデビュー以来周囲に構築された大きなチェックポイントのエコシステムを持つ、よく文書化された研究技術として、Stable Diffusionに正確な構造制御を加える広く使われる方法としての地位を確立しています。すでにAUTOMATIC1111、ComfyUI、InvokeAIを使っている読者は、プラットフォームを変えることなくポーズ・深度・エッジ・スケッチの条件付けを追加でき、その基盤となるコードは制限のないApache-2.0ライセンスです。トレードオフは現実的です — アプリではなく、ベースモデルに加えて本格的なセットアップ手順とかなりのVRAMオーバーヘッドを伴い、ライセンスも一つの答えではありません。最も古いSD 1.5モデルの「openrail」から、Stability自身のSD 3.5用ControlNetにおける収益制限付きのStability AI Community Licenseまで、ダウンロードするチェックポイントによって変わります。同程度の構造制御をより軽いVRAMオーバーヘッドで求める読者はT2I-Adapterも検討すべきであり、まだStable Diffusion用UIをセットアップしていない読者はまずそこから始めるべきです。ControlNet単体では組み込む先がないからです。すでにローカルで画像を生成しており、プロンプトの文言だけでは得られない制御を必要とするすべての人にとって、ControlNetは十分に支援された実現手段であり続けています。',
       },
       sources: {
         id: 'sources',
@@ -1673,6 +1933,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Stability AI — ControlNets for Stable Diffusion 3.5 Large](https://stability.ai/news/sd3-5-large-controlnets) — 公式発表、2024年11月26日。',
           '[GitHub上のMikubill/sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) — AUTOMATIC1111向けのコミュニティControlNet拡張機能。',
           '[GitHub上のFooocus](https://github.com/lllyasviel/Fooocus) — ControlNetの開発者Lvmin Zhangによる簡易版Stable Diffusion UI。',
+          '[Hugging Faceのlllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)：ControlNet 1.1のモデルファイルとサイズ。',
+          '[ComfyUIのControlNetガイド](https://docs.comfy.org/tutorials/controlnet/controlnet)：モデルフォルダとノード。',
+          '[Hugging Face DiffusersのControlNetガイド](https://huggingface.co/docs/diffusers/using-diffusers/controlnet)：アダプターの扱いと対応モデル系列。',
+          '[FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev)と[Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union)：モデルカードとライセンス。',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)：組み込みのControlNet。',
         ],
       },
       relatedReading: {
@@ -1689,8 +1954,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/controlnet-review-hero-pt.webp',
@@ -1717,10 +1982,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'controlnet vs t2i-adapter',
       'baixar modelos controlnet',
     ],
-    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter'],
+    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter', 'FLUX.1', 'Qwen-Image'],
     current_hardware_mentioned: ['4 GB VRAM', '6 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '⚠️ **Sem atualizações desde 25 de fevereiro de 2024: o ControlNet está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **O ControlNet é uma arquitetura de rede neural que adiciona orientação estrutural precisa — um esqueleto de pose, um mapa de profundidade, um contorno de bordas, um rabisco — à geração de imagens do Stable Diffusion, para que a imagem gerada siga essa estrutura em vez de depender apenas do prompt de texto.** Foi apresentado no artigo da ICCV 2023 "Adding Conditional Control to Text-to-Image Diffusion Models", de Lvmin Zhang, Anyi Rao e Maneesh Agrawala (Universidade Stanford), que ganhou o Marr Prize de melhor artigo da conferência. O ControlNet não é um aplicativo independente — é distribuído como código (Apache License 2.0) e checkpoints de modelo (a licença varia conforme o checkpoint) que se instalam em uma interface de Stable Diffusion já em uso, como o [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) via extensão da comunidade, o [ComfyUI](https://github.com/comfyanonymous/ComfyUI) via nós nativos, ou o [InvokeAI](https://github.com/invoke-ai/InvokeAI) via Control Layers integradas. Verifique as licenças atuais dos checkpoints no [Hugging Face](https://huggingface.co/lllyasviel) antes de qualquer uso comercial.',
+      '⚠️ **Sem atualizações desde 25 de fevereiro de 2024: o ControlNet está parado há mais de três meses e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **O ControlNet é uma arquitetura de rede neural que adiciona orientação estrutural precisa — um esqueleto de pose, um mapa de profundidade, um contorno de bordas, um rabisco — à geração de imagens do Stable Diffusion, para que a imagem gerada siga essa estrutura em vez de depender apenas do prompt de texto.** Foi apresentado no artigo da ICCV 2023 "Adding Conditional Control to Text-to-Image Diffusion Models", de Lvmin Zhang, Anyi Rao e Maneesh Agrawala (Universidade Stanford), que ganhou o Marr Prize de melhor artigo da conferência. O ControlNet não é um aplicativo independente — é distribuído como código (Apache License 2.0) e checkpoints de modelo (a licença varia conforme o checkpoint) que se instalam em uma interface de Stable Diffusion já em uso, como o [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) via extensão da comunidade, o [ComfyUI](https://github.com/Comfy-Org/ComfyUI) via nós nativos, ou o [InvokeAI](https://github.com/invoke-ai/InvokeAI) via Control Layers integradas. Verifique as licenças atuais dos checkpoints no [Hugging Face](https://huggingface.co/lllyasviel) antes de qualquer uso comercial.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o ControlNet, e preciso de um app separado para usá-lo?',
@@ -1733,7 +1998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Os tipos de condicionamento incluem bordas Canny, profundidade, OpenPose (pose humana), rabiscos, segmentação, lineart, soft edge e normal map, entre outros.',
           'É gratuito e de pesos abertos — não existe um produto ControlNet pago separado; o custo é apenas sua própria GPU, eletricidade e a interface de Stable Diffusion usada.',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1741,6 +2006,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'O que é o ControlNet', anchor: 'what-is-controlnet' },
       { label: 'A pesquisa por trás', anchor: 'research-origin' },
       { label: 'Tipos de condicionamento', anchor: 'conditioning-types' },
+      { label: 'Arquivos de modelo do ControlNet 1.1', anchor: 'model-files' },
+      { label: 'FLUX, Qwen-Image e outros modelos base', anchor: 'newer-models' },
       { label: 'Como instalar e usar o ControlNet', anchor: 'how-to-install' },
       { label: 'Licença: código vs. pesos do modelo', anchor: 'license' },
       { label: 'Hardware e VRAM', anchor: 'vram' },
@@ -1775,7 +2042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Um prompt de texto diz a um artista, em palavras, o que desenhar; uma entrada do ControlNet entrega a esse artista um contorno decalcado para desenhar em cima — o contorno fixa a pose e a composição, enquanto o prompt continua decidindo estilo e conteúdo.' },
         ],
         content: [
-          'O ControlNet funciona duplicando as camadas de codificação de um modelo de difusão pré-treinado e conectando a cópia à rede original por meio do que o artigo chama de camadas de "convolução zero" — camadas convolucionais cujos pesos começam em zero, de modo que o treinamento parte exatamente do comportamento original do modelo base e aprende apenas gradualmente o novo sinal de condicionamento. Os pesos do modelo original permanecem congelados durante esse processo, por isso adicionar o ControlNet não degrada a qualidade de imagem do modelo base do Stable Diffusion.',
+          'O ControlNet funciona duplicando as camadas de codificação de um modelo de difusão pré-treinado e conectando a cópia à rede original por meio do que o artigo chama de camadas de "convolução zero" — camadas convolucionais cujos pesos começam em zero, de modo que o treinamento parte exatamente do comportamento original do modelo base e aprende apenas gradualmente o novo sinal de condicionamento. Os pesos do modelo original permanecem congelados durante esse processo, por isso adicionar o ControlNet não altera os pesos base do Stable Diffusion.',
           'Na prática, isso significa alimentar o pipeline com duas entradas em vez de uma: um prompt de texto (como de costume) e uma imagem de controle — um esqueleto de pose, um mapa de profundidade, um contorno de bordas ou um rabisco aproximado. A saída segue a composição e a estrutura da imagem de controle enquanto ainda incorpora o estilo e a descrição do sujeito do prompt.',
           '**O ControlNet não é uma aplicação finalizada.** O artigo descreve uma arquitetura, e o [repositório de referência no GitHub](https://github.com/lllyasviel/ControlNet) fornece código e pesos de modelo pré-treinados, mas não existe um instalador de ControlNet para clicar duas vezes. Para usá-lo de fato, você o instala como extensão ou recurso integrado dentro de uma interface de Stable Diffusion já em uso — veja [Como instalar e usar o ControlNet](#how-to-install) abaixo.',
           'O autor principal, Lvmin Zhang, é pesquisador afiliado à Universidade Stanford (com estudos anteriores na Chinese University of Hong Kong e na Soochow University) que publica sob a conta do GitHub [lllyasviel](https://github.com/lllyasviel). A mesma pessoa também criou o [Fooocus](https://github.com/lllyasviel/Fooocus), uma interface simplificada do Stable Diffusion construída para chegar à primeira imagem com o menor número de cliques possível — uma conexão que vale conhecer se você usa os dois projetos, já que decisões de design de um às vezes se refletem no outro.',
@@ -1799,7 +2066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O código e os primeiros pesos pré-treinados do ControlNet foram publicados no GitHub em fevereiro de 2023, junto com o preprint no arXiv. Uma versão mais refinada, "ControlNet 1.1", veio em seguida em 14 de abril de 2023, ampliando os tipos de condicionamento suportados e melhorando a robustez. O artigo foi formalmente publicado na [ICCV 2023](https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.html) e recebeu o Marr Prize da conferência, confirmado na [página oficial de prêmios da Computer Vision Foundation](https://www.thecvf.com/?page_id=413).',
           'O ControlNet foi construído em torno da arquitetura original do Stable Diffusion 1.5 e demonstrado primeiro sobre ela. A comunidade de código aberto — e depois a própria Stability AI — treinou posteriormente checkpoints adicionais de ControlNet para modelos base mais novos, incluindo Stable Diffusion XL e Stable Diffusion 3.5, estendendo a mesma técnica de condicionamento a cada nova geração de modelo. Veja [Análise do Stable Diffusion](/pt/power-local-llm/stable-diffusion-review) para o contexto sobre esses modelos base.',
         ],
-        note: 'Fatos verificados diretamente em arxiv.org, no repositório do GitHub lllyasviel/ControlNet, na página de acesso aberto da CVF na ICCV 2023 e na lista oficial de prêmios do thecvf.com em 2026-09-06.',
+        note: 'Fontes: arxiv.org, o repositório lllyasviel/ControlNet no GitHub, a página de acesso aberto da CVF para a ICCV 2023 e a lista de prêmios em thecvf.com.',
       },
       conditioningTypes: {
         id: 'conditioning-types',
@@ -1824,6 +2091,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'Nomes de modelos e comportamento verificados na documentação do [repositório lllyasviel/ControlNet-v1-1-nightly](https://github.com/lllyasviel/ControlNet-v1-1-nightly). Quais tipos uma determinada interface expõe por padrão varia — confira a lista de modelos própria dessa interface.',
       },
+      modelFiles: {
+        id: 'model-files',
+        title: 'Arquivos de modelo do ControlNet 1.1 para Stable Diffusion 1.5',
+        snippetBlocks: [
+          { type: 'one-sentence', text: 'A versão oficial do ControlNet 1.1 para Stable Diffusion 1.5 traz 14 arquivos de modelo de cerca de 1.45 GB cada: 11 marcados como prontos para produção e 3 experimentais.' },
+        ],
+        columns: ['Arquivo de modelo', 'Entrada de controle'],
+        rows: [
+          { 'Arquivo de modelo': '`control_v11p_sd15_canny`', 'Entrada de controle': 'Bordas Canny' },
+          { 'Arquivo de modelo': '`control_v11f1p_sd15_depth`', 'Entrada de controle': 'Mapa de profundidade' },
+          { 'Arquivo de modelo': '`control_v11p_sd15_normalbae`', 'Entrada de controle': 'Mapa de normais de superfície' },
+          { 'Arquivo de modelo': '`control_v11p_sd15_openpose`', 'Entrada de controle': 'Pose humana (corpo, mãos, rosto)' },
+          { 'Arquivo de modelo': '`control_v11p_sd15_scribble`', 'Entrada de controle': 'Rabisco feito à mão ou gerado' },
+          { 'Arquivo de modelo': '`control_v11p_sd15_seg`', 'Entrada de controle': 'Mapa de segmentação semântica' },
+          { 'Arquivo de modelo': '`control_v11p_sd15_softedge`', 'Entrada de controle': 'Bordas suaves (HED ou PIDI)' },
+          { 'Arquivo de modelo': '`control_v11p_sd15_lineart`', 'Entrada de controle': 'Arte em linhas' },
+          { 'Arquivo de modelo': '`control_v11p_sd15s2_lineart_anime`', 'Entrada de controle': 'Linhas de anime (exige um modelo base de anime à parte)' },
+          { 'Arquivo de modelo': '`control_v11p_sd15_mlsd`', 'Entrada de controle': 'Linhas retas (arquitetura, interiores)' },
+          { 'Arquivo de modelo': '`control_v11p_sd15_inpaint`', 'Entrada de controle': 'Máscara de inpainting' },
+          { 'Arquivo de modelo': '`control_v11f1e_sd15_tile`', 'Entrada de controle': 'Tile: adiciona detalhes (experimental)' },
+          { 'Arquivo de modelo': '`control_v11e_sd15_shuffle`', 'Entrada de controle': 'Embaralhamento de conteúdo (experimental)' },
+          { 'Arquivo de modelo': '`control_v11e_sd15_ip2p`', 'Entrada de controle': 'Edição Instruct Pix2Pix (experimental)' },
+        ],
+        content: [
+          'O nome de um arquivo se lê assim: `v11` é o ControlNet 1.1, `p` significa pronto para produção, `e` experimental, `f1` uma versão corrigida e `sd15` o modelo base. Portanto, `control_v11f1e_sd15_tile.pth` é o modelo Tile corrigido e experimental para SD 1.5.',
+          'Baixe os arquivos em [lllyasviel/ControlNet-v1-1 no Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main). Eles não funcionam com SDXL nem SD 3.5, que precisam de checkpoints próprios.',
+        ],
+      },
+      newerModels: {
+        id: 'newer-models',
+        title: 'ControlNet para SDXL, SD 3.5, FLUX e Qwen-Image',
+        content: [
+          'Um modelo de controle só funciona com a família de modelos base para a qual foi treinado. Para SDXL, checkpoints da comunidade como os do xinsir são uma escolha comum; para o Stable Diffusion 3.5 Large, a Stability AI publica ControlNets de Blur, Canny e Depth.',
+          'A Black Forest Labs oferece o [FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) e o FLUX.1 Canny como modelos de controle de 12 bilhões de parâmetros, não como pequenos arquivos adicionais; as versões abertas `dev` usam a FLUX.1 [dev] Non-Commercial License. Para o Qwen-Image, a InstantX publica um [modelo ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union) sob Apache 2.0.',
+          'O [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) já vem com ControlNet integrado e não precisa de extensão separada. A PromptQuorum não testou nenhuma dessas combinações.',
+        ],
+      },
       howToInstall: {
         id: 'how-to-install',
         title: 'Como instalar e usar o ControlNet no AUTOMATIC1111 ou ComfyUI',
@@ -1834,7 +2138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Confirme que já existe uma interface de Stable Diffusion funcionando', whyItMatters: 'O ControlNet não tem a que se conectar sem AUTOMATIC1111, ComfyUI ou InvokeAI já instalados e gerando imagens — veja [Análise do Stable Diffusion](/pt/power-local-llm/stable-diffusion-review) caso ainda não tenha configurado nenhum.' },
           { title: 'Instale a extensão do ControlNet (AUTOMATIC1111) ou confirme o suporte nativo (ComfyUI/InvokeAI)', whyItMatters: 'O AUTOMATIC1111 não vem com o ControlNet integrado — adicione a extensão da comunidade [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) pela aba Extensions. O ComfyUI inclui nós relacionados ao ControlNet no núcleo; o InvokeAI expõe o ControlNet por meio do recurso integrado de Control Layers, então nenhum dos dois exige a instalação de uma extensão separada.' },
           { title: 'Baixe um checkpoint de ControlNet compatível com seu modelo base', whyItMatters: 'Um checkpoint treinado para SD 1.5 não funcionará corretamente com SDXL ou SD 3.5 — combine o modelo de ControlNet com a versão do Stable Diffusion que você usa, e confirme a licença antes de baixar (veja a seção de licença abaixo).' },
-          { title: 'Coloque o checkpoint na pasta de modelos correta', whyItMatters: 'O AUTOMATIC1111 espera os modelos de ControlNet em `extensions/sd-webui-controlnet/models`; o ComfyUI e o InvokeAI usam seus próprios diretórios de modelos documentados — consulte o guia de configuração atual dessa interface para o caminho exato.' },
+          { title: 'Coloque o checkpoint na pasta de modelos correta', whyItMatters: 'O AUTOMATIC1111 espera os modelos ControlNet em `extensions/sd-webui-controlnet/models`. O ComfyUI os lê de `ComfyUI/models/controlnet`, e você os carrega com os nós Load ControlNet e Apply ControlNet ([guia do ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet)); muitos preprocessadores exigem nós personalizados como o comfyui_controlnet_aux. O InvokeAI usa seu próprio gerenciador de modelos.' },
           { title: 'Escolha um tipo de condicionamento e forneça uma imagem de controle', whyItMatters: 'Selecione o pré-processador correspondente (Canny, profundidade, OpenPose, etc.) para sua imagem de controle, ou deixe a interface gerar uma automaticamente a partir de uma foto de referência enviada.' },
           { title: 'Ajuste o peso/força do ControlNet e gere', whyItMatters: 'Uma força menor deixa o prompt influenciar mais a composição; uma força maior prende o resultado mais rigidamente à imagem de controle — a maioria das interfaces usa por padrão um valor intermediário que pode ser ajustado a cada resultado.' },
         ],
@@ -1854,6 +2158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Componente': 'Checkpoints originais de ControlNet para SD 1.5 (lllyasviel no Hugging Face)', 'Licença': '"openrail" (família CreativeML OpenRAIL-M, herdada do Stable Diffusion)', 'Uso comercial': 'Permitido, sujeito a restrições de conteúdo baseadas no uso' },
           { 'Componente': 'Checkpoints de SDXL da comunidade (ex.: conta xinsir)', 'Licença': 'Geralmente Apache License 2.0', 'Uso comercial': 'Permitido, sem restrições — verificar por checkpoint' },
           { 'Componente': 'ControlNets oficiais de SD 3.5 Large da Stability AI', 'Licença': 'Stability AI Community License', 'Uso comercial': 'Gratuito abaixo de US$ 1.000.000 de receita anual com cadastro; acima disso exige licença Enterprise' },
+          { 'Componente': 'Extensão sd-webui-controlnet (AUTOMATIC1111)', 'Licença': 'GPL-3.0', 'Uso comercial': 'Permitido; ao distribuí-la vale o copyleft da GPL' },
         ],
         content: [
           'Esse é o fato mais importante a verificar antes de usar o ControlNet em um produto comercial: a licença não é um único número. O código da implementação de referência é [Apache License 2.0](https://github.com/lllyasviel/ControlNet/blob/main/LICENSE), uma licença permissiva sem restrições. Mas o checkpoint de modelo que você baixa é um arquivo separado com sua própria licença, que geralmente reflete a família de licença do modelo base do Stable Diffusion contra o qual o checkpoint foi treinado.',
@@ -1861,15 +2166,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Checkpoints de ControlNet para SDXL treinados pela comunidade, como os modelos amplamente usados publicados na conta xinsir no Hugging Face, costumam ser lançados sob a simples Apache License 2.0 — verifique o model card específico, já que diferentes autores da comunidade podem escolher termos diferentes para seus próprios checkpoints.',
           'Os ControlNets oficiais da própria Stability AI para o Stable Diffusion 3.5 Large — cobrindo condicionamento Blur, Canny e Depth, lançados em 26 de novembro de 2024 — carregam a [Stability AI Community License](https://huggingface.co/stabilityai/stable-diffusion-3.5-large-controlnet-depth), a mesma licença limitada por receita usada pelo próprio SD 3.5: gratuita para indivíduos e organizações com receita anual agregada abaixo de US$ 1.000.000 com cadastro, exigindo licença Enterprise acima desse limite.',
         ],
-        note: 'Termos de licença são texto jurídico, não material de marketing — esta seção resume termos publicados publicamente até 2026-09-06, mas não é aconselhamento jurídico. Leia sempre o arquivo `LICENSE` real ou o model card no Hugging Face do checkpoint específico que pretende usar antes de qualquer implantação comercial.',
+        note: 'Termos de licença são texto jurídico, não material de marketing — esta seção resume termos publicados publicamente, mas não é aconselhamento jurídico. Leia sempre o arquivo `LICENSE` real ou o model card no Hugging Face do checkpoint específico que pretende usar antes de qualquer implantação comercial.',
       },
       vram: {
         id: 'vram',
         title: 'Hardware e VRAM com o ControlNet',
         content: [
           'O ControlNet adiciona um conjunto duplicado de camadas de codificação sobre o modelo de Stable Diffusion em uso, portanto aumenta o uso de VRAM além do requisito próprio do modelo base, em vez de substituí-lo.',
-          'Relatos da comunidade e a documentação das interfaces geralmente descrevem cerca de 1–2 GB de VRAM adicional para um único modelo de ControlNet no Stable Diffusion 1.5, e um aumento maior — comumente citado em torno de 2–4 GB por modelo — no SDXL, já que suas camadas de codificação são maiores e mais custosas de duplicar. Usar vários modelos de ControlNet ao mesmo tempo (por exemplo, profundidade mais pose mais Canny simultaneamente) acumula ainda mais essa sobrecarga. Alternativas mais leves como o T2I-Adapter (veja a seção de alternativas abaixo) são projetadas para adicionar bem menos sobrecarga de VRAM que o ControlNet, ao custo de um controle um pouco menos preciso em algumas comparações da comunidade.',
-          'Como esses números vêm de benchmarks da comunidade e não de um teste controlado realizado pela própria PromptQuorum, trate-os como faixas de planejamento: confirme o comportamento atual de VRAM na documentação ou no rastreador de problemas da sua interface específica antes de assumir que uma GPU no limite dará conta de determinada combinação de modelo base e ControlNet.',
+          'O tamanho do arquivo dá uma primeira noção da memória extra: um arquivo do ControlNet 1.1 para SD 1.5 tem cerca de 1.45 GB, o Canny SDXL do xinsir cerca de 2.5 GB e o Depth da Stability AI para SD 3.5 Large cerca de 8.6 GB. Um arquivo T2I-Adapter Canny para SDXL tem cerca de 0.16 GB na versão fp16.',
+          'O uso real de VRAM depende da interface, da resolução, da precisão e das configurações de memória, e vários modelos ControlNet ao mesmo tempo se somam. O [README do sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) indica um mínimo de 4 GB no Windows com placa NVIDIA Ampere, o parâmetro `--xformers` e a opção Low VRAM, até 768×832. A PromptQuorum não testou esses números.',
         ],
         note: 'Veja [Análise do Stable Diffusion — Requisitos de hardware](/pt/power-local-llm/stable-diffusion-review) para as faixas de VRAM do modelo base antes de somar a sobrecarga do ControlNet.',
       },
@@ -1890,15 +2195,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Opção': 'ControlNet',
-            'Melhor para': 'Controle estrutural mais preciso, maior variedade de tipos de condicionamento, maior ecossistema de checkpoints pré-treinados',
-            'Sobrecarga de VRAM': 'Maior — cerca de 1–4 GB por modelo conforme o modelo base',
+            'Melhor para': 'Controle estrutural preciso, com muitos tipos de condicionamento e checkpoints pré-treinados',
+            'Sobrecarga de VRAM': 'Maior: arquivos de modelo de cerca de 1.45 a 8.6 GB',
             'Licença / custo': 'Código Apache-2.0; a licença do checkpoint varia (openrail / Apache-2.0 / Stability Community License)',
             'Principal contrapartida': 'Mais VRAM e configuração que adaptadores mais leves; a licença do checkpoint exige verificação arquivo por arquivo',
           },
           {
             'Opção': 'T2I-Adapter',
             'Melhor para': 'Tipos de condicionamento semelhantes (esboço, profundidade, Canny) com inferência mais rápida e menos VRAM',
-            'Sobrecarga de VRAM': 'Substancialmente menor que o ControlNet',
+            'Sobrecarga de VRAM': 'Muito menor: Canny SDXL de cerca de 0.16 GB (fp16)',
             'Licença / custo': 'Gratuito, de pesos abertos',
             'Principal contrapartida': 'Modelo menor, geralmente considerado um pouco menos preciso que o ControlNet em comparações da comunidade',
           },
@@ -1918,16 +2223,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         content: [
-          'ControlNet, T2I-Adapter e IP-Adapter não são mutuamente exclusivos — muitos fluxos de trabalho combinam ControlNet (para pose ou composição) com IP-Adapter (para consistência de estilo ou personagem) na mesma geração. Qual combinação faz sentido depende do que você quer fixar: estrutura (ControlNet, T2I-Adapter) versus aparência (IP-Adapter).',
+          'ControlNet, T2I-Adapter e IP-Adapter não são mutuamente exclusivos — muitos fluxos de trabalho combinam ControlNet (para pose ou composição) com IP-Adapter (para consistência de estilo ou personagem) na mesma geração. Qual combinação faz sentido depende do que você quer fixar: estrutura (ControlNet, T2I-Adapter) versus aparência (IP-Adapter). O [guia do Diffusers da Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet) agora classifica o T2I-Adapter como adaptador legado e recomenda o ControlNet para trabalhos novos.',
           'Para a escolha do modelo base de Stable Diffusion ao qual essas técnicas se conectam, veja [Análise do Stable Diffusion](/pt/power-local-llm/stable-diffusion-review). Para uma comparação mais ampla entre geração de imagens local e em nuvem no geral, veja [Geração de imagens com IA local vs. nuvem](/pt/power-local-llm/local-ai-image-generation-vs-cloud).',
-          'Do lado das interfaces, o [ComfyUI](https://github.com/comfyanonymous/ComfyUI) tem nós nativos de ControlNet sem necessidade de extensão separada; o [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) precisa da extensão da comunidade [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet); o [InvokeAI](https://github.com/invoke-ai/InvokeAI) o integra como Control Layers embutidas em sua tela; e o [Fooocus](https://github.com/lllyasviel/Fooocus) — criado pelo mesmo pesquisador que criou o ControlNet — inclui seus próprios recursos simplificados de orientação estrutural baseados em ControlNet, em vez de expor a seleção bruta de modelos de ControlNet.',
+          'Do lado das interfaces, o [ComfyUI](https://github.com/Comfy-Org/ComfyUI) tem nós nativos de ControlNet sem necessidade de extensão separada; o [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) precisa da extensão da comunidade [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet); o [InvokeAI](https://github.com/invoke-ai/InvokeAI) o integra como Control Layers embutidas em sua tela; e o [Fooocus](https://github.com/lllyasviel/Fooocus) — criado pelo mesmo pesquisador que criou o ControlNet — inclui seus próprios recursos simplificados de orientação estrutural baseados em ControlNet, em vez de expor a seleção bruta de modelos de ControlNet. A extensão sd-webui-controlnet é licenciada sob GPL-3.0, e o último push no repositório foi em 12 de agosto de 2024; o Forge inclui ControlNet sem ela.',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Para quem o ControlNet é indicado',
         items: [
-          '**Leitor que precisa de uma pose exata, um ângulo de câmera ou um posicionamento de objeto preciso.** O ControlNet é a forma mais direta de prender uma imagem gerada a uma estrutura específica que a redação do prompt sozinha não consegue reproduzir de forma confiável.',
+          '**Leitor que precisa de uma pose exata, um ângulo de câmera ou um posicionamento de objeto preciso.** O ControlNet é uma forma direta de prender uma imagem gerada a uma estrutura específica que a redação do prompt sozinha não consegue reproduzir de forma confiável.',
           '**Leitor que já se sente à vontade com uma interface de Stable Diffusion.** Quem já usa AUTOMATIC1111, ComfyUI ou InvokeAI pode adicionar o ControlNet baixando um checkpoint e ajustando uma configuração, sem aprender uma plataforma nova.',
           '**Ilustradores e artistas conceituais que partem de esboços.** O condicionamento por rabisco e lineart permite que um esboço aproximado ou um desenho de linhas limpo guie diretamente a composição final.',
           '**Fotógrafos ou artistas 3D que reaproveitam geometria de referência.** O condicionamento por profundidade e normal map transfere a disposição espacial de uma foto de referência ou renderização 3D para uma nova imagem estilizada.',
@@ -1979,11 +2284,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quanta VRAM extra o ControlNet usa?',
-            a: 'Ele adiciona VRAM em cima do modelo base do Stable Diffusion, em vez de substituir esse requisito. Relatos da comunidade geralmente descrevem cerca de 1–2 GB de VRAM adicional por modelo de ControlNet no Stable Diffusion 1.5, e um aumento maior no SDXL devido às suas camadas de codificação maiores. Usar vários modelos de ControlNet ao mesmo tempo acumula ainda mais essa sobrecarga; são faixas de planejamento, não um benchmark controlado realizado pela própria PromptQuorum.',
+            a: 'Ele consome VRAM além do modelo base. O acréscimo depende do modelo: um arquivo ControlNet 1.1 para SD 1.5 tem cerca de 1.45 GB, o Canny SDXL do xinsir cerca de 2.5 GB e o Depth para SD 3.5 Large cerca de 8.6 GB. Vários modelos ControlNet ao mesmo tempo se somam. A PromptQuorum não mediu o uso real de VRAM.',
           },
           {
             q: 'Qual é a diferença entre ControlNet, T2I-Adapter e IP-Adapter?',
             a: 'ControlNet e T2I-Adapter condicionam a geração a entradas estruturais como bordas, profundidade ou pose, mas o T2I-Adapter usa uma arquitetura menor com menor sobrecarga de VRAM e inferência mais rápida, a algum custo de precisão em comparações da comunidade. O IP-Adapter condiciona pelo estilo ou aparência do sujeito de uma imagem de referência em vez de sua estrutura, e é comumente combinado com o ControlNet em vez de usado como substituto.',
+          },
+          {
+            q: 'Quais arquivos de modelo do ControlNet devo baixar e onde colocá-los?',
+            a: 'Para o Stable Diffusion 1.5, baixe os arquivos do ControlNet 1.1 em [lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main), por exemplo control_v11p_sd15_canny ou control_v11f1p_sd15_depth. Coloque-os em extensions/sd-webui-controlnet/models no AUTOMATIC1111 ou em ComfyUI/models/controlnet no ComfyUI. SDXL e SD 3.5 precisam de checkpoints próprios.',
+          },
+          {
+            q: 'Posso usar o ControlNet com renders 3D?',
+            a: 'Sim. Renderize da sua cena 3D, por exemplo no Blender, um mapa de profundidade ou de normais, carregue-o como imagem de controle, sem preprocessador, e escolha o modelo de profundidade ou de normais correspondente. O modelo normalbae do SD 1.5 espera as cores de normais na convenção ScanNet, então confira a ordem dos canais do seu render.',
           },
         ],
       },
@@ -1991,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O ControlNet conquistou seu lugar como a forma padrão de adicionar controle estrutural preciso ao Stable Diffusion — não como um produto em si, mas como uma técnica de pesquisa bem documentada, com um grande ecossistema de checkpoints construído ao seu redor desde sua estreia na ICCV 2023. Quem já usa AUTOMATIC1111, ComfyUI ou InvokeAI pode adicionar condicionamento por pose, profundidade, bordas ou rabisco sem trocar de plataforma, e o código subjacente carrega uma licença Apache-2.0 sem restrições. A contrapartida é real: não é um app, adiciona uma etapa genuína de configuração e uma sobrecarga significativa de VRAM sobre o modelo base, e a licença não tem uma resposta única — depende do checkpoint baixado, do "openrail" nos modelos mais antigos de SD 1.5 até a Stability AI Community License limitada por receita nos ControlNets próprios de SD 3.5 da Stability. Quem quer menor sobrecarga de VRAM para um controle estrutural semelhante deve avaliar também o T2I-Adapter; quem ainda não configurou uma interface de Stable Diffusion deve começar por aí primeiro, já que o ControlNet sozinho não tem a que se conectar. Para quem já gera imagens localmente e precisa de mais controle do que a redação do prompt oferece, o ControlNet continua sendo a forma mais amplamente suportada de consegui-lo.',
+          'O ControlNet conquistou seu lugar como uma forma muito usada de adicionar controle estrutural preciso ao Stable Diffusion — não como um produto em si, mas como uma técnica de pesquisa bem documentada, com um grande ecossistema de checkpoints construído ao seu redor desde sua estreia na ICCV 2023. Quem já usa AUTOMATIC1111, ComfyUI ou InvokeAI pode adicionar condicionamento por pose, profundidade, bordas ou rabisco sem trocar de plataforma, e o código subjacente carrega uma licença Apache-2.0 sem restrições. A contrapartida é real: não é um app, adiciona uma etapa genuína de configuração e uma sobrecarga significativa de VRAM sobre o modelo base, e a licença não tem uma resposta única — depende do checkpoint baixado, do "openrail" nos modelos mais antigos de SD 1.5 até a Stability AI Community License limitada por receita nos ControlNets próprios de SD 3.5 da Stability. Quem quer menor sobrecarga de VRAM para um controle estrutural semelhante deve avaliar também o T2I-Adapter; quem ainda não configurou uma interface de Stable Diffusion deve começar por aí primeiro, já que o ControlNet sozinho não tem a que se conectar. Para quem já gera imagens localmente e precisa de mais controle do que a redação do prompt oferece, o ControlNet continua sendo uma forma bem suportada de consegui-lo.',
       },
       sources: {
         id: 'sources',
@@ -2008,6 +2321,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Stability AI — ControlNets for Stable Diffusion 3.5 Large](https://stability.ai/news/sd3-5-large-controlnets) — anúncio oficial, 26 de novembro de 2024.',
           '[Mikubill/sd-webui-controlnet no GitHub](https://github.com/Mikubill/sd-webui-controlnet) — a extensão de ControlNet da comunidade para o AUTOMATIC1111.',
           '[Fooocus no GitHub](https://github.com/lllyasviel/Fooocus) — a interface simplificada de Stable Diffusion do criador do ControlNet, Lvmin Zhang.',
+          '[lllyasviel/ControlNet-v1-1 no Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main): arquivos e tamanhos do ControlNet 1.1.',
+          '[Guia de ControlNet do ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet): pasta de modelos e nós.',
+          '[Guia de ControlNet do Diffusers, Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet): situação dos adaptadores e famílias compatíveis.',
+          '[FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) e [Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union): fichas dos modelos e licenças.',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge): ControlNet integrado.',
         ],
       },
       relatedReading: {
@@ -2024,8 +2342,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/controlnet-review-hero-ar.webp',
@@ -2052,10 +2370,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'controlnet مقابل t2i-adapter',
       'تحميل نماذج controlnet',
     ],
-    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter'],
+    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter', 'FLUX.1', 'Qwen-Image'],
     current_hardware_mentioned: ['4 GB VRAM', '6 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '⚠️ **لا تحديث منذ 25 فبراير 2024: لم يشهد ControlNet أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **ControlNet هو معمارية شبكة عصبية تضيف توجيهًا بنيويًا دقيقًا — هيكل وضعية، خريطة عمق، مخطط حواف، رسم تخطيطي — إلى توليد صور Stable Diffusion، بحيث تتبع الصورة المُولَّدة تلك البنية بدلًا من الاعتماد فقط على الوصف النصي.** قُدِّم في ورقة ICCV 2023 بعنوان "Adding Conditional Control to Text-to-Image Diffusion Models" للباحثين Lvmin Zhang وAnyi Rao وManeesh Agrawala (جامعة ستانفورد)، والتي فازت بجائزة Marr Prize لأفضل ورقة بحثية في المؤتمر. ControlNet ليس تطبيقًا مستقلًا — يُوزَّع ككود (رخصة Apache 2.0) ونقاط تفتيش نموذج (تختلف رخصتها بحسب نقطة التفتيش) تُثبَّت داخل واجهة Stable Diffusion تستخدمها بالفعل، مثل [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) عبر إضافة مجتمعية، أو [ComfyUI](https://github.com/comfyanonymous/ComfyUI) عبر عُقد أصلية (native nodes)، أو [InvokeAI](https://github.com/invoke-ai/InvokeAI) عبر طبقات تحكم مدمجة (Control Layers). تحقق من تراخيص نقاط التفتيش الحالية على [Hugging Face](https://huggingface.co/lllyasviel) قبل أي استخدام تجاري.',
+      '⚠️ **لا تحديث منذ 25 فبراير 2024: لم يشهد ControlNet أي نشاط منذ أكثر من ثلاثة أشهر وقد لا يكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **ControlNet هو معمارية شبكة عصبية تضيف توجيهًا بنيويًا دقيقًا — هيكل وضعية، خريطة عمق، مخطط حواف، رسم تخطيطي — إلى توليد صور Stable Diffusion، بحيث تتبع الصورة المُولَّدة تلك البنية بدلًا من الاعتماد فقط على الوصف النصي.** قُدِّم في ورقة ICCV 2023 بعنوان "Adding Conditional Control to Text-to-Image Diffusion Models" للباحثين Lvmin Zhang وAnyi Rao وManeesh Agrawala (جامعة ستانفورد)، والتي فازت بجائزة Marr Prize لأفضل ورقة بحثية في المؤتمر. ControlNet ليس تطبيقًا مستقلًا — يُوزَّع ككود (رخصة Apache 2.0) ونقاط تفتيش نموذج (تختلف رخصتها بحسب نقطة التفتيش) تُثبَّت داخل واجهة Stable Diffusion تستخدمها بالفعل، مثل [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) عبر إضافة مجتمعية، أو [ComfyUI](https://github.com/Comfy-Org/ComfyUI) عبر عُقد أصلية (native nodes)، أو [InvokeAI](https://github.com/invoke-ai/InvokeAI) عبر طبقات تحكم مدمجة (Control Layers). تحقق من تراخيص نقاط التفتيش الحالية على [Hugging Face](https://huggingface.co/lllyasviel) قبل أي استخدام تجاري.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو ControlNet، وهل أحتاج تطبيقًا منفصلًا لاستخدامه؟',
@@ -2068,7 +2386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تشمل أنواع الاشتراط حواف Canny، والعمق، وOpenPose (وضعية الجسم البشري)، والرسم التخطيطي، والتجزئة، والرسم الخطي، وحافة ناعمة، وخريطة عادية، من بين أنواع أخرى.',
           'مجاني ومفتوح الأوزان — لا يوجد منتج ControlNet مدفوع منفصل؛ التكلفة الوحيدة هي بطاقة الرسومات الخاصة بك والكهرباء وواجهة Stable Diffusion المستخدَمة.',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2076,6 +2394,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'ما هو ControlNet', anchor: 'what-is-controlnet' },
       { label: 'البحث العلمي وراءه', anchor: 'research-origin' },
       { label: 'أنواع الاشتراط', anchor: 'conditioning-types' },
+      { label: 'ملفات نماذج ControlNet 1.1', anchor: 'model-files' },
+      { label: 'FLUX وQwen-Image ونماذج أساسية أخرى', anchor: 'newer-models' },
       { label: 'كيفية التثبيت والاستخدام', anchor: 'how-to-install' },
       { label: 'الترخيص: الكود مقابل أوزان النموذج', anchor: 'license' },
       { label: 'الأجهزة وذاكرة VRAM', anchor: 'vram' },
@@ -2110,7 +2430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'يخبر الوصف النصي فنانًا بالكلمات بما يجب رسمه؛ أما مُدخل ControlNet فيمنح ذلك الفنان مخططًا مُقتفى الأثر ليرسم فوقه — يحدد المخطط الوضعية والتكوين، بينما يظل الوصف النصي هو الذي يحدد الأسلوب والمحتوى.' },
         ],
         content: [
-          'يعمل ControlNet عن طريق تكرار طبقات ترميز نموذج انتشار مُدرَّب مسبقًا، وربط النسخة بالشبكة الأصلية عبر ما تسمّيه الورقة طبقات "الالتفاف الصفري" (zero convolution) — طبقات التفافية تبدأ أوزانها من الصفر، بحيث يبدأ التدريب من السلوك الأصلي الدقيق للنموذج الأساسي ويتعلم إشارة الاشتراط الجديدة تدريجيًا فقط. تبقى أوزان النموذج الأصلي مجمَّدة خلال هذه العملية، وهو ما يفسّر لماذا لا تؤدي إضافة ControlNet إلى تدهور جودة صور نموذج Stable Diffusion الأساسي.',
+          'يعمل ControlNet عن طريق تكرار طبقات ترميز نموذج انتشار مُدرَّب مسبقًا، وربط النسخة بالشبكة الأصلية عبر ما تسمّيه الورقة طبقات "الالتفاف الصفري" (zero convolution) — طبقات التفافية تبدأ أوزانها من الصفر، بحيث يبدأ التدريب من السلوك الأصلي الدقيق للنموذج الأساسي ويتعلم إشارة الاشتراط الجديدة تدريجيًا فقط. تبقى أوزان النموذج الأصلي مجمَّدة خلال هذه العملية، ولذلك لا تغيّر إضافة ControlNet أوزان Stable Diffusion الأساسية.',
           'من الناحية العملية، هذا يعني تغذية خط المعالجة بمُدخلين بدلًا من واحد: وصف نصي (كالمعتاد) وصورة تحكم — هيكل وضعية، أو خريطة عمق، أو مخطط حواف، أو رسم تخطيطي تقريبي. يتبع الناتج تكوين وبنية صورة التحكم مع دمج أسلوب الوصف النصي ووصف الموضوع في الوقت نفسه.',
           '**ControlNet ليس تطبيقًا مكتملًا.** تصف الورقة معمارية، ويوفر [مستودع GitHub المرجعي](https://github.com/lllyasviel/ControlNet) الكود وأوزان نموذج مُدرَّبة مسبقًا، لكن لا يوجد مثبِّت لـ ControlNet يمكن النقر عليه مرتين. لاستخدامه فعليًا، تثبته كإضافة أو ميزة مدمجة داخل واجهة Stable Diffusion تستخدمها بالفعل — انظر [كيفية التثبيت والاستخدام](#how-to-install) أدناه.',
           'المؤلف الرئيسي، Lvmin Zhang، باحث منتسب إلى جامعة ستانفورد (بعد دراسة سابقة في جامعة هونغ كونغ الصينية وجامعة سوتشو)، وينشر تحت حساب GitHub [lllyasviel](https://github.com/lllyasviel). الشخص نفسه ابتكر أيضًا [Fooocus](https://github.com/lllyasviel/Fooocus)، وهي واجهة مبسَّطة لـ Stable Diffusion صُمِّمت للوصول إلى أول صورة بأقل عدد ممكن من النقرات — وهي صلة يجدر معرفتها إذا كنت تستخدم كلا المشروعين، إذ تنتقل قرارات التصميم أحيانًا من أحدهما إلى الآخر.',
@@ -2134,7 +2454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'نُشر كود ControlNet وأول أوزان مُدرَّبة مسبقًا على GitHub في فبراير 2023، إلى جانب النسخة الأولية على arXiv. تلا ذلك إصدار أكثر نضجًا باسم "ControlNet 1.1" في 14 أبريل 2023، موسِّعًا أنواع الاشتراط المدعومة ومحسِّنًا متانتها. نُشرت الورقة رسميًا في [ICCV 2023](https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.html) وفازت بجائزة Marr Prize في المؤتمر، وهو ما تؤكده [صفحة الجوائز الرسمية لمؤسسة Computer Vision Foundation](https://www.thecvf.com/?page_id=413).',
           'صُمِّم ControlNet حول معمارية Stable Diffusion 1.5 الأصلية، وجرى التحقق منه أولًا عليها. ثم دربت مجتمعية المصادر المفتوحة — ولاحقًا Stability AI نفسها — نقاط تفتيش إضافية لـ ControlNet لنماذج أساسية أحدث، بما فيها Stable Diffusion XL وStable Diffusion 3.5، فامتد أسلوب الاشتراط نفسه إلى كل جيل جديد من النماذج. راجع [مراجعة Stable Diffusion](/ar/power-local-llm/stable-diffusion-review) لخلفية عن هذه النماذج الأساسية.',
         ],
-        note: 'تم التحقق من الحقائق مباشرةً من arxiv.org، ومستودع GitHub الخاص بـ lllyasviel/ControlNet، وصفحة الوصول المفتوح لمؤتمر ICCV 2023 التابعة لمؤسسة CVF، وقائمة الجوائز الرسمية على thecvf.com بتاريخ 2026-09-06.',
+        note: 'المصادر: arxiv.org، ومستودع lllyasviel/ControlNet على GitHub، وصفحة الوصول المفتوح الخاصة بـCVF لمؤتمر ICCV 2023، وقائمة الجوائز على thecvf.com.',
       },
       conditioningTypes: {
         id: 'conditioning-types',
@@ -2159,6 +2479,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'تم التحقق من أسماء النماذج وسلوكها من واقع توثيق [مستودع lllyasviel/ControlNet-v1-1-nightly](https://github.com/lllyasviel/ControlNet-v1-1-nightly). تختلف الأنواع التي تعرضها واجهة معينة افتراضيًا — راجع قائمة النماذج الخاصة بتلك الواجهة.',
       },
+      modelFiles: {
+        id: 'model-files',
+        title: 'ملفات نماذج ControlNet 1.1 لـStable Diffusion 1.5',
+        snippetBlocks: [
+          { type: 'one-sentence', text: 'يضم الإصدار الرسمي ControlNet 1.1 لـStable Diffusion 1.5 ‏14 ملف نموذج بحجم يقارب 1.45 GB لكل منها: 11 مصنفة جاهزة للإنتاج و3 تجريبية.' },
+        ],
+        columns: ['ملف النموذج', 'مدخل التحكم'],
+        rows: [
+          { 'ملف النموذج': '`control_v11p_sd15_canny`', 'مدخل التحكم': 'حواف Canny' },
+          { 'ملف النموذج': '`control_v11f1p_sd15_depth`', 'مدخل التحكم': 'خريطة العمق' },
+          { 'ملف النموذج': '`control_v11p_sd15_normalbae`', 'مدخل التحكم': 'خريطة نواظم السطح' },
+          { 'ملف النموذج': '`control_v11p_sd15_openpose`', 'مدخل التحكم': 'وضعية الإنسان (الجسم واليدان والوجه)' },
+          { 'ملف النموذج': '`control_v11p_sd15_scribble`', 'مدخل التحكم': 'خربشة مرسومة يدويًا أو مولَّدة' },
+          { 'ملف النموذج': '`control_v11p_sd15_seg`', 'مدخل التحكم': 'خريطة تجزئة دلالية' },
+          { 'ملف النموذج': '`control_v11p_sd15_softedge`', 'مدخل التحكم': 'حواف ناعمة (HED أو PIDI)' },
+          { 'ملف النموذج': '`control_v11p_sd15_lineart`', 'مدخل التحكم': 'رسم خطي' },
+          { 'ملف النموذج': '`control_v11p_sd15s2_lineart_anime`', 'مدخل التحكم': 'رسم أنمي خطي (يتطلب نموذج أنمي أساسيًا منفصلًا)' },
+          { 'ملف النموذج': '`control_v11p_sd15_mlsd`', 'مدخل التحكم': 'خطوط مستقيمة (العمارة والديكور الداخلي)' },
+          { 'ملف النموذج': '`control_v11p_sd15_inpaint`', 'مدخل التحكم': 'قناع inpainting' },
+          { 'ملف النموذج': '`control_v11f1e_sd15_tile`', 'مدخل التحكم': 'Tile: يضيف التفاصيل (تجريبي)' },
+          { 'ملف النموذج': '`control_v11e_sd15_shuffle`', 'مدخل التحكم': 'خلط المحتوى (تجريبي)' },
+          { 'ملف النموذج': '`control_v11e_sd15_ip2p`', 'مدخل التحكم': 'تحرير Instruct Pix2Pix (تجريبي)' },
+        ],
+        content: [
+          'يُقرأ اسم الملف هكذا: `v11` تعني ControlNet 1.1، و`p` جاهز للإنتاج، و`e` تجريبي، و`f1` إصدار يصلح خللًا، و`sd15` النموذج الأساسي. إذن `control_v11f1e_sd15_tile.pth` هو نموذج Tile التجريبي المصحَّح لـSD 1.5.',
+          'نزّل الملفات من [lllyasviel/ControlNet-v1-1 على Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main). لا تعمل هذه الملفات مع SDXL أو SD 3.5، إذ يحتاج كل منهما إلى نقاط تفتيش خاصة به.',
+        ],
+      },
+      newerModels: {
+        id: 'newer-models',
+        title: 'ControlNet لـSDXL وSD 3.5 وFLUX وQwen-Image',
+        content: [
+          'لا يعمل نموذج التحكم إلا مع عائلة النموذج الأساسي التي دُرّب عليها. في SDXL تُعد نقاط التفتيش المجتمعية، مثل نماذج xinsir، خيارًا شائعًا، وفي Stable Diffusion 3.5 Large تنشر Stability AI نماذج ControlNet لـBlur وCanny وDepth.',
+          'تقدّم Black Forest Labs‏ [FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) وFLUX.1 Canny بوصفهما نموذجي تحكم بحجم 12 مليار معامل، لا ملفات إضافية صغيرة؛ وتخضع إصدارات `dev` المفتوحة لترخيص FLUX.1 [dev] Non-Commercial License. وبالنسبة إلى Qwen-Image تنشر InstantX [نموذج ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union) بترخيص Apache 2.0.',
+          'يأتي [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) مع ControlNet مدمج، لذا لا يحتاج إلى إضافة منفصلة. لم تختبر PromptQuorum أيًّا من هذه التوليفات.',
+        ],
+      },
       howToInstall: {
         id: 'how-to-install',
         title: 'كيفية تثبيت واستخدام ControlNet في AUTOMATIC1111 أو ComfyUI',
@@ -2169,7 +2526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'تأكد من وجود واجهة Stable Diffusion تعمل بالفعل', whyItMatters: 'ليس لدى ControlNet ما يلتحق به دون تثبيت AUTOMATIC1111 أو ComfyUI أو InvokeAI مسبقًا وتوليد الصور — راجع [مراجعة Stable Diffusion](/ar/power-local-llm/stable-diffusion-review) إذا لم تُعِدّ أيًّا منها بعد.' },
           { title: 'ثبّت إضافة ControlNet (AUTOMATIC1111) أو تأكد من الدعم الأصلي (ComfyUI/InvokeAI)', whyItMatters: 'لا يأتي AUTOMATIC1111 مع ControlNet مدمجًا — أضِف الإضافة المجتمعية [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) عبر تبويب Extensions. يتضمن ComfyUI عُقدًا متعلقة بـ ControlNet في نواته؛ ويوفّر InvokeAI ControlNet عبر ميزة طبقات التحكم المدمجة، لذا لا يحتاج أيّ منهما تثبيت إضافة منفصلة.' },
           { title: 'نزِّل نقطة تفتيش ControlNet مطابقة لنموذجك الأساسي', whyItMatters: 'نقطة تفتيش مُدرَّبة لـ SD 1.5 لن تعمل بشكل صحيح مع SDXL أو SD 3.5 — طابِق نموذج ControlNet مع إصدار Stable Diffusion الذي تستخدمه، وتحقق من رخصته قبل التنزيل (انظر قسم الترخيص أدناه).' },
-          { title: 'ضع نقطة التفتيش في مجلد النماذج الصحيح', whyItMatters: 'يتوقع AUTOMATIC1111 نماذج ControlNet في `extensions/sd-webui-controlnet/models`؛ ويستخدم ComfyUI وInvokeAI أدلّة نماذج موثَّقة خاصة بهما — راجع دليل الإعداد الحالي لتلك الواجهة لمعرفة المسار الدقيق.' },
+          { title: 'ضع نقطة التفتيش في مجلد النماذج الصحيح', whyItMatters: 'يتوقع AUTOMATIC1111 وجود نماذج ControlNet في `extensions/sd-webui-controlnet/models`. ويقرؤها ComfyUI من `ComfyUI/models/controlnet` ثم تُحمَّل بعقدتي Load ControlNet وApply ControlNet ([دليل ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet))؛ ويتطلب كثير من المعالجات المسبقة عقدًا مخصصة مثل comfyui_controlnet_aux. أما InvokeAI فيستخدم مدير النماذج الخاص به.' },
           { title: 'اختر نوع اشتراط ووفِّر صورة تحكم', whyItMatters: 'اختر المعالج المسبق المطابق (Canny، العمق، OpenPose، إلخ) لصورة التحكم الخاصة بك، أو دع الواجهة تولّد واحدة تلقائيًا من صورة مرجعية تم رفعها.' },
           { title: 'اضبط وزن/قوة ControlNet ثم ولِّد', whyItMatters: 'القوة المنخفضة تتيح للوصف النصي التأثير أكثر في التكوين؛ والقوة الأعلى تُقيّد الناتج بإحكام أكبر بصورة التحكم — تعتمد معظم الواجهات افتراضيًا قيمة متوسطة يمكن تعديلها لكل نتيجة.' },
         ],
@@ -2189,6 +2546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المكوّن': 'نقاط تفتيش ControlNet الأصلية لـ SD 1.5 (lllyasviel على Hugging Face)', 'الترخيص': '"openrail" (عائلة CreativeML OpenRAIL-M، موروثة من Stable Diffusion)', 'الاستخدام التجاري': 'مسموح، مع قيود محتوى مبنية على الاستخدام' },
           { 'المكوّن': 'نقاط تفتيش SDXL المجتمعية (مثل حساب xinsir)', 'الترخيص': 'عادةً Apache License 2.0', 'الاستخدام التجاري': 'مسموح، دون قيود — يُتحقَّق منه لكل نقطة تفتيش' },
           { 'المكوّن': 'أدوات ControlNet الرسمية لإصدار SD 3.5 Large من Stability AI', 'الترخيص': 'رخصة Stability AI Community', 'الاستخدام التجاري': 'مجاني تحت 1,000,000 دولار إيرادات سنوية مع التسجيل؛ تُطلب رخصة Enterprise فوق ذلك' },
+          { 'المكوّن': 'إضافة sd-webui-controlnet‏ (AUTOMATIC1111)', 'الترخيص': 'GPL-3.0', 'الاستخدام التجاري': 'مسموح؛ وعند توزيعها تسري شروط GPL المتبادلة' },
         ],
         content: [
           'هذه هي الحقيقة الأهم التي يجب التحقق منها قبل استخدام ControlNet في منتج تجاري: الترخيص ليس رقمًا واحدًا. كود التنفيذ المرجعي برخصة [Apache License 2.0](https://github.com/lllyasviel/ControlNet/blob/main/LICENSE)، وهي رخصة متساهلة دون قيود. لكن نقطة تفتيش النموذج التي تُنزّلها ملف منفصل له رخصته الخاصة، والتي تعكس عمومًا عائلة رخصة نموذج Stable Diffusion الأساسي الذي دُرِّبت نقطة التفتيش عليه.',
@@ -2196,15 +2554,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'نقاط تفتيش ControlNet لـ SDXL المُدرَّبة من قِبل المجتمع، مثل النماذج المستخدَمة على نطاق واسع والمنشورة تحت حساب xinsir على Hugging Face، تُنشَر عادةً برخصة Apache License 2.0 البسيطة — تحقق من بطاقة النموذج المحدَّدة، إذ يمكن لمؤلفين مجتمعيين مختلفين اختيار شروط مختلفة لنقاط تفتيشهم الخاصة.',
           'أدوات ControlNet الرسمية من Stability AI نفسها لإصدار Stable Diffusion 3.5 Large — وتغطي اشتراطات Blur وCanny وDepth، صدرت في 26 نوفمبر 2024 — تحمل [رخصة Stability AI Community](https://huggingface.co/stabilityai/stable-diffusion-3.5-large-controlnet-depth)، وهي الرخصة نفسها المقيَّدة بالإيرادات التي يستخدمها SD 3.5 نفسه: مجانية للأفراد والمنظمات تحت 1,000,000 دولار من الإيرادات السنوية المجمَّعة مع التسجيل، وتتطلب رخصة Enterprise فوق ذلك الحد.',
         ],
-        note: 'شروط الترخيص نص قانوني، وليست مادة تسويقية — يلخّص هذا القسم شروطًا منشورة علنًا حتى 2026-09-06، لكنه ليس استشارة قانونية. اقرأ دائمًا ملف `LICENSE` الفعلي أو بطاقة النموذج على Hugging Face لنقطة التفتيش المحددة التي تنوي استخدامها قبل أي نشر تجاري.',
+        note: 'شروط الترخيص نص قانوني، وليست مادة تسويقية — يلخّص هذا القسم شروطًا منشورة علنًا، لكنه ليس استشارة قانونية. اقرأ دائمًا ملف `LICENSE` الفعلي أو بطاقة النموذج على Hugging Face لنقطة التفتيش المحددة التي تنوي استخدامها قبل أي نشر تجاري.',
       },
       vram: {
         id: 'vram',
         title: 'الأجهزة وذاكرة VRAM مع ControlNet',
         content: [
           'يضيف ControlNet مجموعة مكرَّرة من طبقات الترميز فوق نموذج Stable Diffusion الذي تستخدمه، فيزيد استخدام ذاكرة VRAM إضافةً إلى متطلبات النموذج الأساسي نفسه بدلًا من استبدالها.',
-          'عادةً ما تصف تقارير المجتمع ووثائق الواجهات نحو 1–2 غيغابايت إضافية من VRAM لنموذج ControlNet واحد على Stable Diffusion 1.5، وزيادة أكبر — يُذكَر غالبًا نحو 2–4 غيغابايت لكل نموذج — على SDXL، لأن طبقات ترميزه أكبر وأكثر كلفة في التكرار. استخدام عدة نماذج ControlNet في آنٍ واحد (مثل العمق والوضعية وCanny معًا) يراكم هذه الأعباء أكثر. تُصمَّم بدائل أخف مثل T2I-Adapter (انظر قسم البدائل أدناه) لإضافة أعباء VRAM أقل بكثير من ControlNet، على حساب دقة تحكم أقل قليلًا في بعض مقارنات المجتمع.',
-          'بما أن هذه الأرقام تأتي من اختبارات المجتمع وليس من اختبار مضبوط أجرته PromptQuorum نفسها، تعامل معها كنطاقات تخطيطية: تحقق من سلوك VRAM الحالي في وثائق واجهتك المحدَّدة أو متتبّع المشكلات الخاص بها قبل افتراض أن بطاقة رسومات على حافة الأداء ستتحمّل تركيبة معينة من النموذج الأساسي وControlNet.',
+          'يعطي حجم الملف فكرة أولية عن الذاكرة الإضافية: ملف ControlNet 1.1 لـSD 1.5 حجمه نحو 1.45 GB، وملف Canny من xinsir لـSDXL نحو 2.5 GB، وملف Depth من Stability AI لـSD 3.5 Large نحو 8.6 GB. أما ملف T2I-Adapter Canny لـSDXL فحجمه نحو 0.16 GB بصيغة fp16.',
+          'يتوقف استهلاك VRAM الفعلي على الواجهة والدقة وصيغة الحساب وإعدادات الذاكرة، ويتراكم عند استخدام عدة نماذج ControlNet معًا. يذكر [ملف README الخاص بـsd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) حدًّا أدنى قدره 4 GB على Windows ببطاقة NVIDIA Ampere مع الخيار `--xformers` ووضع Low VRAM، بأبعاد حتى 768×832. لم تختبر PromptQuorum هذه الأرقام.',
         ],
         note: 'راجع [مراجعة Stable Diffusion — متطلبات الأجهزة](/ar/power-local-llm/stable-diffusion-review) لمعرفة نطاقات VRAM للنموذج الأساسي قبل إضافة أعباء ControlNet فوقها.',
       },
@@ -2225,15 +2583,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'الخيار': 'ControlNet',
-            'الأفضل لـ': 'أدق تحكم بنيوي، وأوسع نطاق من أنواع الاشتراط، وأكبر منظومة من نقاط التفتيش المُدرَّبة مسبقًا',
-            'أعباء VRAM': 'أعلى — نحو 1–4 غيغابايت لكل نموذج بحسب النموذج الأساسي',
+            'الأفضل لـ': 'تحكم بنيوي دقيق مع أنواع اشتراط ونقاط تفتيش مدرَّبة مسبقًا كثيرة',
+            'أعباء VRAM': 'أعلى: ملفات نماذج بين نحو 1.45 و8.6 GB',
             'الترخيص / التكلفة': 'كود Apache-2.0؛ رخصة نقطة التفتيش تختلف (openrail / Apache-2.0 / رخصة Stability Community)',
             'المقايضة الرئيسية': 'يحتاج VRAM وإعدادًا أكثر من المحوّلات الأخف؛ يتطلب ترخيص نقطة التفتيش تحققًا لكل ملف على حدة',
           },
           {
             'الخيار': 'T2I-Adapter',
             'الأفضل لـ': 'أنواع اشتراط مشابهة (رسم تخطيطي، عمق، Canny) باستدلال أسرع وVRAM أقل',
-            'أعباء VRAM': 'أقل بكثير من ControlNet',
+            'أعباء VRAM': 'أقل بكثير: ملف Canny لـSDXL نحو 0.16 GB‏ (fp16)',
             'الترخيص / التكلفة': 'مجاني، مفتوح الأوزان',
             'المقايضة الرئيسية': 'نموذج أصغر، يُنظر إليه عمومًا كأقل دقة قليلًا من ControlNet في مقارنات المجتمع',
           },
@@ -2253,16 +2611,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         content: [
-          'ControlNet وT2I-Adapter وIP-Adapter لا تُقصي بعضها البعض — تجمع كثير من مسارات العمل بين ControlNet (للوضعية أو التكوين) وIP-Adapter (لاتساق الأسلوب أو الشخصية) في التوليد نفسه. أي مزيج مناسب يعتمد على ما تريد تثبيته: البنية (ControlNet، T2I-Adapter) مقابل المظهر (IP-Adapter).',
+          'ControlNet وT2I-Adapter وIP-Adapter لا تُقصي بعضها البعض — تجمع كثير من مسارات العمل بين ControlNet (للوضعية أو التكوين) وIP-Adapter (لاتساق الأسلوب أو الشخصية) في التوليد نفسه. أي مزيج مناسب يعتمد على ما تريد تثبيته: البنية (ControlNet، T2I-Adapter) مقابل المظهر (IP-Adapter). يصنّف [دليل Diffusers من Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet) حاليًا T2I-Adapter ضمن المحوّلات القديمة ويوصي بـControlNet للأعمال الجديدة.',
           'لاختيار نموذج Stable Diffusion الأساسي الذي تلتحق به هذه الأساليب، راجع [مراجعة Stable Diffusion](/ar/power-local-llm/stable-diffusion-review). لمقارنة أوسع بين توليد الصور المحلي والسحابي عمومًا، راجع [توليد الصور بالذكاء الاصطناعي المحلي مقابل السحابي](/ar/power-local-llm/local-ai-image-generation-vs-cloud).',
-          'من جانب الواجهات، يمتلك [ComfyUI](https://github.com/comfyanonymous/ComfyUI) عُقد ControlNet أصلية دون الحاجة لإضافة منفصلة؛ ويحتاج [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) الإضافة المجتمعية [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)؛ ويدمجه [InvokeAI](https://github.com/invoke-ai/InvokeAI) كطبقات تحكم مدمجة في لوحته؛ أما [Fooocus](https://github.com/lllyasviel/Fooocus) — الذي ابتكره الباحث نفسه الذي ابتكر ControlNet — فيتضمن ميزات توجيه بنيوي مبسَّطة خاصة به مبنية على ControlNet بدلًا من إتاحة اختيار نماذج ControlNet الخام.',
+          'من جانب الواجهات، يمتلك [ComfyUI](https://github.com/Comfy-Org/ComfyUI) عُقد ControlNet أصلية دون الحاجة لإضافة منفصلة؛ ويحتاج [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) الإضافة المجتمعية [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)؛ ويدمجه [InvokeAI](https://github.com/invoke-ai/InvokeAI) كطبقات تحكم مدمجة في لوحته؛ أما [Fooocus](https://github.com/lllyasviel/Fooocus) — الذي ابتكره الباحث نفسه الذي ابتكر ControlNet — فيتضمن ميزات توجيه بنيوي مبسَّطة خاصة به مبنية على ControlNet بدلًا من إتاحة اختيار نماذج ControlNet الخام. إضافة sd-webui-controlnet مرخصة بـGPL-3.0، وكان آخر push إلى مستودعها في 12 أغسطس 2024؛ ويتضمن Forge ‏ControlNet من دونها.',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'لمن يناسب ControlNet',
         items: [
-          '**القارئ الذي يحتاج وضعية دقيقة أو زاوية كاميرا أو موضع جسم محدد.** ControlNet هو الطريقة الأكثر مباشرة لتثبيت صورة مُولَّدة على بنية محددة لا يمكن لصياغة الوصف النصي وحدها إعادة إنتاجها بشكل موثوق.',
+          '**القارئ الذي يحتاج وضعية دقيقة أو زاوية كاميرا أو موضع جسم محدد.** ControlNet هو طريقة مباشرة لتثبيت صورة مُولَّدة على بنية محددة لا يمكن لصياغة الوصف النصي وحدها إعادة إنتاجها بشكل موثوق.',
           '**القارئ المتمرّس بالفعل على واجهة Stable Diffusion.** إذا كنت تستخدم AUTOMATIC1111 أو ComfyUI أو InvokeAI بالفعل، فإضافة ControlNet هي مجرد تنزيل نقطة تفتيش وضبط إعداد، لا تعلّم منصة جديدة.',
           '**الرسامون التوضيحيون وفنانو المفاهيم الذين يبدؤون من رسومات تخطيطية.** يتيح اشتراط الرسم التخطيطي والرسم الخطي لرسم تخطيطي تقريبي أو رسم خطي نظيف أن يوجّه التكوين النهائي مباشرة.',
           '**المصورون أو فنانو الأبعاد الثلاثية الذين يعيدون استخدام هندسة مرجعية.** ينقل اشتراط العمق والخريطة العادية الترتيب المكاني من صورة مرجعية أو تصيير ثلاثي الأبعاد إلى صورة جديدة مُنمَّطة.',
@@ -2314,11 +2672,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كم من VRAM إضافية يستخدم ControlNet؟',
-            a: 'يضيف VRAM فوق نموذج Stable Diffusion الأساسي بدلًا من استبدال ذلك المتطلب. تصف تقارير المجتمع عادةً نحو 1–2 غيغابايت إضافية من VRAM لكل نموذج ControlNet على Stable Diffusion 1.5، وزيادة أكبر على SDXL بسبب طبقات ترميزه الأكبر. استخدام عدة نماذج ControlNet في آنٍ واحد يراكم هذه الأعباء أكثر؛ هذه نطاقات تخطيطية لا معيارًا مضبوطًا أجرته PromptQuorum نفسها.',
+            a: 'يضيف استهلاكًا لـVRAM فوق النموذج الأساسي. وتتوقف الزيادة على النموذج: ملف ControlNet 1.1 لـSD 1.5 حجمه نحو 1.45 GB، وملف Canny من xinsir لـSDXL نحو 2.5 GB، وملف Depth لـSD 3.5 Large نحو 8.6 GB. ويتراكم الاستهلاك عند استخدام عدة نماذج معًا. لم تقِس PromptQuorum الاستهلاك الفعلي لـVRAM.',
           },
           {
             q: 'ما الفرق بين ControlNet وT2I-Adapter وIP-Adapter؟',
             a: 'يشترط كل من ControlNet وT2I-Adapter التوليد بمدخلات بنيوية مثل الحواف أو العمق أو الوضعية، لكن T2I-Adapter يستخدم معمارية أصغر بأعباء VRAM أقل واستدلال أسرع، على حساب بعض الدقة في مقارنات المجتمع. أما IP-Adapter فيشترط على أسلوب أو مظهر موضوع صورة مرجعية بدلًا من بنيتها، ويُجمَع عادةً مع ControlNet بدلًا من استخدامه بديلًا عنه.',
+          },
+          {
+            q: 'ما ملفات نماذج ControlNet التي أنزّلها وأين أضعها؟',
+            a: 'لـStable Diffusion 1.5 نزّل ملفات ControlNet 1.1 من [lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)، مثل control_v11p_sd15_canny أو control_v11f1p_sd15_depth. ضعها في extensions/sd-webui-controlnet/models مع AUTOMATIC1111 أو في ComfyUI/models/controlnet مع ComfyUI. ويحتاج SDXL وSD 3.5 إلى نقاط تفتيش خاصة بهما.',
+          },
+          {
+            q: 'هل يمكنني استخدام ControlNet مع التصييرات ثلاثية الأبعاد؟',
+            a: 'نعم. صيّر من مشهدك ثلاثي الأبعاد، في Blender مثلًا، خريطة عمق أو خريطة نواظم، وحمّلها كصورة تحكم من دون معالج مسبق، واختر نموذج العمق أو النواظم المطابق. ويتوقع نموذج normalbae لـSD 1.5 ألوان النواظم وفق اصطلاح ScanNet، لذا تحقق من ترتيب القنوات في تصييرك.',
           },
         ],
       },
@@ -2326,7 +2692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم النهائي',
         content:
-          'اكتسب ControlNet مكانته كالطريقة القياسية لإضافة تحكم بنيوي دقيق إلى Stable Diffusion — ليس كمنتج قائم بذاته، بل كأسلوب بحثي موثَّق جيدًا مع منظومة كبيرة من نقاط التفتيش بُنيت حوله منذ ظهوره الأول في ICCV 2023. يستطيع من يستخدم بالفعل AUTOMATIC1111 أو ComfyUI أو InvokeAI إضافة اشتراط الوضعية أو العمق أو الحواف أو الرسم التخطيطي دون تغيير المنصة، ويحمل الكود الأساسي رخصة Apache-2.0 دون قيود. المقايضة حقيقية: إنه ليس تطبيقًا، ويضيف خطوة إعداد حقيقية وأعباء VRAM ملموسة فوق النموذج الأساسي، والترخيص ليس إجابة واحدة — يعتمد على نقطة التفتيش التي تُنزّلها، من "openrail" في أقدم نماذج SD 1.5 إلى رخصة Stability AI Community المقيَّدة بالإيرادات في أدوات ControlNet الخاصة بـ SD 3.5 من Stability. من يريد أعباء VRAM أخف مع تحكم بنيوي مماثل ينبغي أن يقيّم أيضًا T2I-Adapter؛ ومن لم يُعِدّ بعد واجهة Stable Diffusion ينبغي أن يبدأ من هناك أولًا، إذ ليس لدى ControlNet وحده ما يلتحق به. لكل من يولّد الصور محليًا بالفعل ويحتاج تحكمًا أكبر مما توفره صياغة الوصف النصي وحدها، يبقى ControlNet الطريقة الأكثر دعمًا بشكل شامل لتحقيق ذلك.',
+          'اكتسب ControlNet مكانته كطريقة واسعة الاستخدام لإضافة تحكم بنيوي دقيق إلى Stable Diffusion — ليس كمنتج قائم بذاته، بل كأسلوب بحثي موثَّق جيدًا مع منظومة كبيرة من نقاط التفتيش بُنيت حوله منذ ظهوره الأول في ICCV 2023. يستطيع من يستخدم بالفعل AUTOMATIC1111 أو ComfyUI أو InvokeAI إضافة اشتراط الوضعية أو العمق أو الحواف أو الرسم التخطيطي دون تغيير المنصة، ويحمل الكود الأساسي رخصة Apache-2.0 دون قيود. المقايضة حقيقية: إنه ليس تطبيقًا، ويضيف خطوة إعداد حقيقية وأعباء VRAM ملموسة فوق النموذج الأساسي، والترخيص ليس إجابة واحدة — يعتمد على نقطة التفتيش التي تُنزّلها، من "openrail" في أقدم نماذج SD 1.5 إلى رخصة Stability AI Community المقيَّدة بالإيرادات في أدوات ControlNet الخاصة بـ SD 3.5 من Stability. من يريد أعباء VRAM أخف مع تحكم بنيوي مماثل ينبغي أن يقيّم أيضًا T2I-Adapter؛ ومن لم يُعِدّ بعد واجهة Stable Diffusion ينبغي أن يبدأ من هناك أولًا، إذ ليس لدى ControlNet وحده ما يلتحق به. لكل من يولّد الصور محليًا بالفعل ويحتاج تحكمًا أكبر مما توفره صياغة الوصف النصي وحدها، يبقى ControlNet طريقة مدعومة جيدًا لتحقيق ذلك.',
       },
       sources: {
         id: 'sources',
@@ -2343,6 +2709,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Stability AI — ControlNets for Stable Diffusion 3.5 Large](https://stability.ai/news/sd3-5-large-controlnets) — الإعلان الرسمي، 26 نوفمبر 2024.',
           '[Mikubill/sd-webui-controlnet على GitHub](https://github.com/Mikubill/sd-webui-controlnet) — إضافة ControlNet المجتمعية لـ AUTOMATIC1111.',
           '[Fooocus على GitHub](https://github.com/lllyasviel/Fooocus) — واجهة Stable Diffusion المبسَّطة من ابتكار مبتكر ControlNet، Lvmin Zhang.',
+          '[lllyasviel/ControlNet-v1-1 على Hugging Face](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main): ملفات ControlNet 1.1 وأحجامها.',
+          '[دليل ControlNet في ComfyUI](https://docs.comfy.org/tutorials/controlnet/controlnet): مجلد النماذج والعقد.',
+          '[دليل ControlNet في Diffusers من Hugging Face](https://huggingface.co/docs/diffusers/using-diffusers/controlnet): وضع المحوّلات وعائلات النماذج المدعومة.',
+          '[FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev) و[Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union): بطاقات النماذج والتراخيص.',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge): ControlNet مدمج.',
         ],
       },
       relatedReading: {
@@ -2359,8 +2730,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/controlnet-review-hero-zh.webp',
@@ -2387,10 +2758,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'controlnet vs t2i-adapter',
       'controlnet 模型下载',
     ],
-    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter'],
+    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter', 'FLUX.1', 'Qwen-Image'],
     current_hardware_mentioned: ['4 GB VRAM', '6 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '⚠️ **自 2024年2月25日 以来没有更新：ControlNet 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **ControlNet是一种神经网络架构，为Stable Diffusion图像生成添加精确的结构化引导——姿势骨架、深度图、边缘轮廓、涂鸦草图——使生成的图像遵循该结构，而不仅仅依赖文本提示词。** 它在斯坦福大学Lvmin Zhang、Anyi Rao和Maneesh Agrawala发表于ICCV 2023的论文《Adding Conditional Control to Text-to-Image Diffusion Models》中提出，该论文获得了大会最佳论文奖Marr Prize。ControlNet不是独立应用程序——它以代码（Apache License 2.0）和模型检查点（许可因检查点而异）的形式分发，需要安装到你已在使用的Stable Diffusion界面中，例如通过社区扩展安装的[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)、通过原生节点的[ComfyUI](https://github.com/comfyanonymous/ComfyUI)，或通过内置Control Layers的[InvokeAI](https://github.com/invoke-ai/InvokeAI)。在任何商业使用之前，请在[Hugging Face](https://huggingface.co/lllyasviel)上核实当前检查点的许可条款。',
+      '⚠️ **自 2024年2月25日 以来没有更新：ControlNet 已超过三个月没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **ControlNet是一种神经网络架构，为Stable Diffusion图像生成添加精确的结构化引导——姿势骨架、深度图、边缘轮廓、涂鸦草图——使生成的图像遵循该结构，而不仅仅依赖文本提示词。** 它在斯坦福大学Lvmin Zhang、Anyi Rao和Maneesh Agrawala发表于ICCV 2023的论文《Adding Conditional Control to Text-to-Image Diffusion Models》中提出，该论文获得了大会最佳论文奖Marr Prize。ControlNet不是独立应用程序——它以代码（Apache License 2.0）和模型检查点（许可因检查点而异）的形式分发，需要安装到你已在使用的Stable Diffusion界面中，例如通过社区扩展安装的[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)、通过原生节点的[ComfyUI](https://github.com/Comfy-Org/ComfyUI)，或通过内置Control Layers的[InvokeAI](https://github.com/invoke-ai/InvokeAI)。在任何商业使用之前，请在[Hugging Face](https://huggingface.co/lllyasviel)上核实当前检查点的许可条款。',
     quickAnswerTop: {
       zh: {
         question: 'ControlNet是什么？使用它是否需要单独的应用程序？',
@@ -2403,7 +2774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '条件类型包括Canny边缘、深度、OpenPose（人体姿势）、涂鸦草图、语义分割、线稿、软边缘和法线贴图等。',
           '它是免费且开放权重的——不存在单独的付费ControlNet产品；成本仅为你自己的GPU、电费以及所使用的Stable Diffusion界面。',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2411,6 +2782,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'ControlNet是什么', anchor: 'what-is-controlnet' },
       { label: '背后的研究', anchor: 'research-origin' },
       { label: '条件类型', anchor: 'conditioning-types' },
+      { label: 'ControlNet 1.1模型文件', anchor: 'model-files' },
+      { label: 'FLUX、Qwen-Image及其他基础模型', anchor: 'newer-models' },
       { label: '如何安装和使用ControlNet', anchor: 'how-to-install' },
       { label: '许可：代码与模型权重', anchor: 'license' },
       { label: '硬件与显存', anchor: 'vram' },
@@ -2445,7 +2818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '文本提示词用文字告诉画家该画什么；而ControlNet输入则相当于给这位画家一张描摹好的轮廓图让他照着画——轮廓图确定姿势和构图，提示词依然决定风格和内容。' },
         ],
         content: [
-          'ControlNet的工作原理是复制预训练扩散模型的编码层，并通过论文所称的"零卷积"层将副本连接到原始网络——这些卷积层的权重从零开始，因此训练从基础模型完全原始的行为出发，仅逐步学习新的条件信号。原始模型的权重在此过程中保持锁定（冻结），这也是添加ControlNet不会降低基础Stable Diffusion模型图像质量的原因。',
+          'ControlNet的工作原理是复制预训练扩散模型的编码层，并通过论文所称的"零卷积"层将副本连接到原始网络——这些卷积层的权重从零开始，因此训练从基础模型完全原始的行为出发，仅逐步学习新的条件信号。原始模型的权重在此过程中保持锁定（冻结），因此添加ControlNet不会改动基础Stable Diffusion模型的权重。',
           '在实践中，这意味着流程接收两种输入而非一种：一个文本提示词（一如既往）和一张控制图像——姿势骨架、深度图、边缘轮廓或粗略的涂鸦草图。输出会遵循控制图像的构图和结构，同时仍纳入提示词的风格和主体描述。',
           '**ControlNet不是一个完整的应用程序。** 论文描述的是一种架构，[参考GitHub仓库](https://github.com/lllyasviel/ControlNet)提供代码和预训练模型权重，但并不存在可双击运行的ControlNet安装程序。要真正使用它，你需要将其作为扩展或内置功能安装到你已经在使用的Stable Diffusion界面中——参见下方的[如何安装和使用ControlNet](#how-to-install)。',
           '第一作者Lvmin Zhang是斯坦福大学的研究者（此前曾在香港中文大学和苏州大学学习），以GitHub账号[lllyasviel](https://github.com/lllyasviel)发布作品。同一人还创建了[Fooocus](https://github.com/lllyasviel/Fooocus)，一款以最少点击生成第一张图像为设计目标的简化版Stable Diffusion界面——如果你同时使用这两个项目，值得了解这层关系，因为其中一个项目的设计决策有时会延续到另一个项目中。',
@@ -2469,7 +2842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ControlNet的代码和首批预训练权重于2023年2月连同arXiv预印本一起在GitHub上发布。更完善的"ControlNet 1.1"版本随后于2023年4月14日发布，扩展了支持的条件类型并提升了各类型的稳健性。该论文正式发表于[ICCV 2023](https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.html)，并获得大会Marr Prize，这一点已在[Computer Vision Foundation官方获奖页面](https://www.thecvf.com/?page_id=413)上得到确认。',
           'ControlNet是围绕原始Stable Diffusion 1.5架构构建的，并首先在其上得到验证。此后，开源社区——以及后来的Stability AI自身——为更新的基础模型（包括Stable Diffusion XL和Stable Diffusion 3.5）训练了更多ControlNet检查点，将同样的条件控制技术延伸到每一代新模型。关于这些基础模型的背景，请参见[Stable Diffusion评测](/zh/power-local-llm/stable-diffusion-review)。',
         ],
-        note: '事实已于2026-09-06直接对照arxiv.org、GitHub上的lllyasviel/ControlNet仓库、CVF的ICCV 2023开放获取页面以及thecvf.com官方获奖名单进行核实。',
+        note: '资料来源：arxiv.org、GitHub上的lllyasviel/ControlNet仓库、CVF的ICCV 2023开放获取页面以及thecvf.com的获奖名单。',
       },
       conditioningTypes: {
         id: 'conditioning-types',
@@ -2494,6 +2867,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: '模型名称和行为已参照[lllyasviel/ControlNet-v1-1-nightly仓库](https://github.com/lllyasviel/ControlNet-v1-1-nightly)的文档核实。某个界面默认提供哪些类型因界面而异——请查看该界面自身的模型列表。',
       },
+      modelFiles: {
+        id: 'model-files',
+        title: '适用于Stable Diffusion 1.5的ControlNet 1.1模型文件',
+        snippetBlocks: [
+          { type: 'one-sentence', text: '官方ControlNet 1.1（Stable Diffusion 1.5版）共列出14个模型文件，每个约1.45 GB：11个标记为可用于生产，3个为实验版。' },
+        ],
+        columns: ['模型文件', '控制输入'],
+        rows: [
+          { '模型文件': '`control_v11p_sd15_canny`', '控制输入': 'Canny边缘' },
+          { '模型文件': '`control_v11f1p_sd15_depth`', '控制输入': '深度图' },
+          { '模型文件': '`control_v11p_sd15_normalbae`', '控制输入': '表面法线图' },
+          { '模型文件': '`control_v11p_sd15_openpose`', '控制输入': '人体姿势（身体、手部、面部）' },
+          { '模型文件': '`control_v11p_sd15_scribble`', '控制输入': '手绘或生成的涂鸦' },
+          { '模型文件': '`control_v11p_sd15_seg`', '控制输入': '语义分割图' },
+          { '模型文件': '`control_v11p_sd15_softedge`', '控制输入': '柔和边缘（HED或PIDI）' },
+          { '模型文件': '`control_v11p_sd15_lineart`', '控制输入': '线稿' },
+          { '模型文件': '`control_v11p_sd15s2_lineart_anime`', '控制输入': '动漫线稿（需另配动漫基础模型）' },
+          { '模型文件': '`control_v11p_sd15_mlsd`', '控制输入': '直线（建筑、室内）' },
+          { '模型文件': '`control_v11p_sd15_inpaint`', '控制输入': '局部重绘蒙版' },
+          { '模型文件': '`control_v11f1e_sd15_tile`', '控制输入': 'Tile：增加细节（实验版）' },
+          { '模型文件': '`control_v11e_sd15_shuffle`', '控制输入': '内容重组（实验版）' },
+          { '模型文件': '`control_v11e_sd15_ip2p`', '控制输入': 'Instruct Pix2Pix编辑（实验版）' },
+        ],
+        content: [
+          '文件名这样读：`v11`表示ControlNet 1.1，`p`表示可用于生产，`e`表示实验版，`f1`表示修复版，`sd15`表示基础模型。因此`control_v11f1e_sd15_tile.pth`就是面向SD 1.5的修复版实验性Tile模型。',
+          '文件可从[Hugging Face上的lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)下载。它们不适用于SDXL或SD 3.5，这两者需要各自的检查点。',
+        ],
+      },
+      newerModels: {
+        id: 'newer-models',
+        title: '适用于SDXL、SD 3.5、FLUX和Qwen-Image的ControlNet',
+        content: [
+          '控制模型只能配合其训练所针对的基础模型系列使用。SDXL常用xinsir等社区检查点；Stable Diffusion 3.5 Large则有Stability AI发布的Blur、Canny和Depth ControlNet。',
+          'Black Forest Labs提供的[FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev)和FLUX.1 Canny是120亿参数的控制模型，而不是小型附加文件；开放的`dev`版本采用FLUX.1 [dev] Non-Commercial License。针对Qwen-Image，InstantX以Apache 2.0发布了[ControlNet Union模型](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union)。',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)内置ControlNet，无需单独安装扩展。PromptQuorum尚未测试上述任何组合。',
+        ],
+      },
       howToInstall: {
         id: 'how-to-install',
         title: '如何在AUTOMATIC1111或ComfyUI中安装和使用ControlNet',
@@ -2504,7 +2914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: '确认你已经拥有可正常运行的Stable Diffusion界面', whyItMatters: '如果AUTOMATIC1111、ComfyUI或InvokeAI尚未安装并能正常生成图像，ControlNet将无处依附——如果你尚未搭建好其中之一，请参见[Stable Diffusion评测](/zh/power-local-llm/stable-diffusion-review)。' },
           { title: '安装ControlNet扩展（AUTOMATIC1111）或确认原生支持（ComfyUI/InvokeAI）', whyItMatters: 'AUTOMATIC1111并未内置ControlNet——请通过Extensions标签添加社区扩展[sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)。ComfyUI的核心已包含ControlNet相关节点；InvokeAI通过其内置的Control Layers功能提供ControlNet，因此两者都无需单独安装扩展。' },
           { title: '下载与你的基础模型匹配的ControlNet检查点', whyItMatters: '为SD 1.5训练的检查点无法在SDXL或SD 3.5上正确工作——请将ControlNet模型与你使用的Stable Diffusion版本相匹配，并在下载前确认其许可（见下方许可部分）。' },
-          { title: '将检查点放入正确的模型文件夹', whyItMatters: 'AUTOMATIC1111期望ControlNet模型位于`extensions/sd-webui-controlnet/models`；ComfyUI和InvokeAI各自使用其文档记录的模型目录——请查阅该界面当前的搭建指南以获取确切路径。' },
+          { title: '将检查点放入正确的模型文件夹', whyItMatters: 'AUTOMATIC1111的ControlNet模型应放在`extensions/sd-webui-controlnet/models`。ComfyUI从`ComfyUI/models/controlnet`读取，再通过Load ControlNet和Apply ControlNet节点调用（[ComfyUI指南](https://docs.comfy.org/tutorials/controlnet/controlnet)）；许多预处理器需要comfyui_controlnet_aux等自定义节点。InvokeAI使用自带的模型管理器。' },
           { title: '选择条件类型并提供控制图像', whyItMatters: '为你的控制图像选择匹配的预处理器（Canny、深度、OpenPose等），或让界面根据上传的参考照片自动生成一张。' },
           { title: '设置ControlNet权重/强度并生成', whyItMatters: '较低的强度让提示词对构图的影响更大；较高的强度会让输出更紧密地贴合控制图像——大多数界面默认使用中间值，可根据结果逐次调整。' },
         ],
@@ -2524,6 +2934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '组成部分': '原始SD 1.5 ControlNet检查点（Hugging Face上的lllyasviel账号）', '许可': '"openrail"（继承自Stable Diffusion的CreativeML OpenRAIL-M系列）', '商业使用': '允许，须遵守基于用途的内容限制' },
           { '组成部分': '社区版SDXL检查点（例如xinsir账号）', '许可': '通常为Apache License 2.0', '商业使用': '允许，无限制——需逐个检查点核实' },
           { '组成部分': 'Stability AI官方SD 3.5 Large ControlNet', '许可': 'Stability AI Community License', '商业使用': '年营收低于100万美元且已注册的情况下免费；超过该门槛需申请Enterprise许可' },
+          { '组成部分': 'sd-webui-controlnet扩展（AUTOMATIC1111）', '许可': 'GPL-3.0', '商业使用': '允许；分发该扩展时适用GPL的著佐权条款' },
         ],
         content: [
           '这是在商业产品中使用ControlNet前需要核实的最重要事实：许可并非单一数字。参考实现的代码采用[Apache License 2.0](https://github.com/lllyasviel/ControlNet/blob/main/LICENSE)，一种不受限制的宽松许可。但你下载的模型检查点是一个独立的文件，拥有自己的许可，通常反映该检查点所训练依据的Stable Diffusion基础模型的许可系列。',
@@ -2531,15 +2942,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '由社区训练的SDXL版ControlNet检查点，例如广泛使用的、发布在Hugging Face上xinsir账号下的模型，通常以简单的Apache License 2.0发布——请查阅具体的模型卡片，因为不同的社区作者可能为自己的检查点选择不同的条款。',
           'Stability AI自身为Stable Diffusion 3.5 Large推出的官方ControlNet——涵盖Blur、Canny和Depth条件控制，于2024年11月26日发布——采用[Stability AI Community License](https://huggingface.co/stabilityai/stable-diffusion-3.5-large-controlnet-depth)，与SD 3.5本身相同的按营收限制的许可：个人和组织在注册后、年累计营收低于100万美元的情况下免费使用，超过该门槛则需要Enterprise许可。',
         ],
-        note: '许可条款是法律文本，而非营销文案——本节总结了截至2026-09-06公开发布的条款，但不构成法律建议。在任何商业部署前，请务必查阅你计划使用的具体检查点的实际`LICENSE`文件或Hugging Face模型卡片。',
+        note: '许可条款是法律文本，而非营销文案——本节总结了公开发布的条款，但不构成法律建议。在任何商业部署前，请务必查阅你计划使用的具体检查点的实际`LICENSE`文件或Hugging Face模型卡片。',
       },
       vram: {
         id: 'vram',
         title: 'ControlNet的硬件与显存需求',
         content: [
           'ControlNet会在你使用的Stable Diffusion模型之上添加一组复制的编码层，因此会在基础模型自身需求之外增加显存占用，而不是取代该需求。',
-          '社区报告和界面文档通常将在Stable Diffusion 1.5上使用单个ControlNet模型的额外显存占用描述为约1–2 GB，而在SDXL上则会有更大幅度的增加——常被引用为每个模型约2–4 GB，因为其编码层更大，复制成本也更高。同时使用多个ControlNet模型（例如同时使用深度、姿势和Canny）会进一步累加这一开销。像T2I-Adapter这样更轻量的替代方案（见下方替代方案部分）设计为比ControlNet大幅减少显存开销，但在某些社区对比中，其控制精度会略逊一筹。',
-          '由于这些数字来自社区基准测试，而非PromptQuorum自行进行的受控测试，请将其视为规划范围：在假设某块处于临界状态的GPU能够胜任特定基础模型与ControlNet组合之前，请在你具体使用的界面的文档或问题跟踪器中确认当前的显存表现。',
+          '文件大小可以粗略反映额外的内存需求：SD 1.5的ControlNet 1.1文件约1.45 GB，xinsir的SDXL Canny文件约2.5 GB，Stability AI的SD 3.5 Large Depth文件约8.6 GB。SDXL的T2I-Adapter Canny文件（fp16版）约0.16 GB。',
+          '实际显存占用取决于界面、分辨率、精度和内存设置，同时使用多个ControlNet模型会叠加。[sd-webui-controlnet的README](https://github.com/Mikubill/sd-webui-controlnet)给出的下限是：Windows、NVIDIA Ampere显卡、启用`--xformers`和Low VRAM选项时4 GB，最高768×832。PromptQuorum未测试过这些数字。',
         ],
         note: '在叠加ControlNet的显存开销之前，请参见[Stable Diffusion评测——硬件要求](/zh/power-local-llm/stable-diffusion-review)了解基础模型的显存范围。',
       },
@@ -2560,15 +2971,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '选项': 'ControlNet',
-            '最适合': '最精确的结构控制、最广泛的条件类型、最大的预训练检查点生态系统',
-            '显存开销': '较高——根据基础模型不同，每个模型约1–4 GB',
+            '最适合': '精确的结构控制，条件类型和预训练检查点众多',
+            '显存开销': '较高：模型文件约1.45至8.6 GB',
             '许可／成本': 'Apache-2.0代码；检查点许可各异（openrail／Apache-2.0／Stability Community License）',
             '主要权衡': '比更轻量的适配器需要更多显存和设置；检查点许可需要逐个文件核实',
           },
           {
             '选项': 'T2I-Adapter',
             '最适合': '以更快的推理速度和更低的显存实现类似的条件类型（草图、深度、Canny）',
-            '显存开销': '明显低于ControlNet',
+            '显存开销': '低得多：SDXL Canny文件约0.16 GB（fp16）',
             '许可／成本': '免费，开放权重',
             '主要权衡': '模型更小，在社区对比中通常被认为精度略逊于ControlNet',
           },
@@ -2588,16 +2999,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         content: [
-          'ControlNet、T2I-Adapter和IP-Adapter并非互斥——许多工作流程会在同一次生成中结合使用ControlNet（用于姿势或构图）与IP-Adapter（用于风格或角色一致性）。哪种组合合理取决于你想固定的是什么：结构（ControlNet、T2I-Adapter）还是外观（IP-Adapter）。',
+          'ControlNet、T2I-Adapter和IP-Adapter并非互斥——许多工作流程会在同一次生成中结合使用ControlNet（用于姿势或构图）与IP-Adapter（用于风格或角色一致性）。哪种组合合理取决于你想固定的是什么：结构（ControlNet、T2I-Adapter）还是外观（IP-Adapter）。[Hugging Face的Diffusers指南](https://huggingface.co/docs/diffusers/using-diffusers/controlnet)现已将T2I-Adapter归为旧版适配器，并建议新项目使用ControlNet。',
           '关于这些技术所依附的Stable Diffusion基础模型选择，请参见[Stable Diffusion评测](/zh/power-local-llm/stable-diffusion-review)。关于本地与云端图像生成的更广泛对比，请参见[本地AI图像生成对比云端](/zh/power-local-llm/local-ai-image-generation-vs-cloud)。',
-          '在界面方面，[ComfyUI](https://github.com/comfyanonymous/ComfyUI)拥有原生ControlNet节点，无需单独扩展；[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)需要社区扩展[sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)；[InvokeAI](https://github.com/invoke-ai/InvokeAI)将其作为内置Control Layers集成到画布中；而由创建ControlNet的同一位研究者开发的[Fooocus](https://github.com/lllyasviel/Fooocus)，则内置了自己简化的、基于ControlNet的结构引导功能，而不是直接暴露原始的ControlNet模型选择。',
+          '在界面方面，[ComfyUI](https://github.com/Comfy-Org/ComfyUI)拥有原生ControlNet节点，无需单独扩展；[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)需要社区扩展[sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)；[InvokeAI](https://github.com/invoke-ai/InvokeAI)将其作为内置Control Layers集成到画布中；而由创建ControlNet的同一位研究者开发的[Fooocus](https://github.com/lllyasviel/Fooocus)，则内置了自己简化的、基于ControlNet的结构引导功能，而不是直接暴露原始的ControlNet模型选择。sd-webui-controlnet扩展采用GPL-3.0许可，其仓库最后一次代码推送为2024年8月12日；Forge无需该扩展即内置ControlNet。',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: '适合使用ControlNet的人群',
         items: [
-          '**需要精确姿势、镜头角度或物体位置的读者。** ControlNet是将生成图像固定到特定结构的最直接方式，而这种结构是单靠提示词表述无法可靠复现的。',
+          '**需要精确姿势、镜头角度或物体位置的读者。** ControlNet是将生成图像固定到特定结构的直接方式，而这种结构是单靠提示词表述无法可靠复现的。',
           '**已经熟悉Stable Diffusion界面的读者。** 如果你已经在使用AUTOMATIC1111、ComfyUI或InvokeAI，添加ControlNet只需下载一个检查点并调整一项设置，而无需学习新平台。',
           '**从草图出发工作的插画师和概念艺术家。** 涂鸦草图和线稿条件控制让粗略的草图或干净的线稿能够直接引导最终构图。',
           '**重复使用参考几何形态的摄影师或3D艺术家。** 深度和法线贴图条件控制能将参考照片或3D渲染的空间布局延续到新的风格化图像中。',
@@ -2649,11 +3060,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ControlNet会额外占用多少显存？',
-            a: '它是在Stable Diffusion基础模型之上增加显存占用，而不是取代该需求。社区报告通常将在Stable Diffusion 1.5上每个ControlNet模型的额外显存占用描述为约1–2 GB，而在SDXL上由于其编码层更大，增幅也会更大。同时使用多个ControlNet模型会进一步累加这一开销；这些是规划范围，而非PromptQuorum自行进行的受控基准测试。',
+            a: '它会在基础模型之上额外占用显存，增量取决于模型：SD 1.5的ControlNet 1.1文件约1.45 GB，xinsir的SDXL Canny文件约2.5 GB，SD 3.5 Large Depth文件约8.6 GB。同时使用多个模型会叠加。PromptQuorum未实测实际显存占用。',
           },
           {
             q: 'ControlNet、T2I-Adapter和IP-Adapter有什么区别？',
             a: 'ControlNet和T2I-Adapter都基于边缘、深度或姿势等结构化输入对生成过程进行条件控制，但T2I-Adapter采用更小的架构，显存开销更低、推理更快，在社区对比中会牺牲一些精度。IP-Adapter则基于参考图像的风格或主体外观（而非其结构）进行条件控制，通常与ControlNet搭配使用，而不是作为其替代品。',
+          },
+          {
+            q: '应该下载哪些ControlNet模型文件，放在哪里？',
+            a: '对于Stable Diffusion 1.5，请从[lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)下载ControlNet 1.1文件，例如control_v11p_sd15_canny或control_v11f1p_sd15_depth。AUTOMATIC1111放在extensions/sd-webui-controlnet/models，ComfyUI放在ComfyUI/models/controlnet。SDXL和SD 3.5需要各自的检查点。',
+          },
+          {
+            q: 'ControlNet能配合3D渲染图使用吗？',
+            a: '可以。从3D场景（例如Blender）渲染出深度图或法线图，作为控制图载入，不使用预处理器，并选择对应的深度或法线模型。SD 1.5的normalbae模型要求法线颜色符合ScanNet约定，请检查渲染输出的通道顺序。',
           },
         ],
       },
@@ -2661,7 +3080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'ControlNet赢得了为Stable Diffusion添加精确结构控制的标准方式这一地位——它本身并不是一款独立产品，而是一种记录详尽的研究技术，自ICCV 2023首次亮相以来，围绕它已经建立起庞大的检查点生态系统。已经使用AUTOMATIC1111、ComfyUI或InvokeAI的读者，无需更换平台即可添加姿势、深度、边缘或涂鸦草图条件控制，其底层代码采用不受限制的Apache-2.0许可。这种权衡是真实存在的：它不是一个应用程序，会在基础模型之上带来实实在在的设置步骤和可观的显存开销，而许可也并非单一答案——取决于你下载的检查点，从最古老SD 1.5模型的"openrail"，到Stability自家SD 3.5 ControlNet上按营收限制的Stability AI Community License各不相同。希望以更轻的显存开销获得类似结构控制的读者，也应评估T2I-Adapter；尚未搭建Stable Diffusion界面的读者，应先从那里入手，因为ControlNet本身并无依附之处。对于所有已经在本地生成图像、需要比单纯提示词表述更强控制力的人来说，ControlNet依然是获得这种控制力最完善的支持方式。',
+          'ControlNet赢得了为Stable Diffusion添加精确结构控制的常用方式这一地位——它本身并不是一款独立产品，而是一种记录详尽的研究技术，自ICCV 2023首次亮相以来，围绕它已经建立起庞大的检查点生态系统。已经使用AUTOMATIC1111、ComfyUI或InvokeAI的读者，无需更换平台即可添加姿势、深度、边缘或涂鸦草图条件控制，其底层代码采用不受限制的Apache-2.0许可。这种权衡是真实存在的：它不是一个应用程序，会在基础模型之上带来实实在在的设置步骤和可观的显存开销，而许可也并非单一答案——取决于你下载的检查点，从最古老SD 1.5模型的"openrail"，到Stability自家SD 3.5 ControlNet上按营收限制的Stability AI Community License各不相同。希望以更轻的显存开销获得类似结构控制的读者，也应评估T2I-Adapter；尚未搭建Stable Diffusion界面的读者，应先从那里入手，因为ControlNet本身并无依附之处。对于所有已经在本地生成图像、需要比单纯提示词表述更强控制力的人来说，ControlNet依然是获得这种控制力支持良好的方式。',
       },
       sources: {
         id: 'sources',
@@ -2678,6 +3097,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Stability AI——ControlNets for Stable Diffusion 3.5 Large](https://stability.ai/news/sd3-5-large-controlnets) —— 官方公告，2024年11月26日。',
           '[GitHub上的Mikubill/sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) —— 面向AUTOMATIC1111的社区ControlNet扩展。',
           '[GitHub上的Fooocus](https://github.com/lllyasviel/Fooocus) —— ControlNet创建者Lvmin Zhang开发的简化版Stable Diffusion界面。',
+          '[Hugging Face上的lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)：ControlNet 1.1模型文件及大小。',
+          '[ComfyUI ControlNet指南](https://docs.comfy.org/tutorials/controlnet/controlnet)：模型文件夹与节点。',
+          '[Hugging Face Diffusers ControlNet指南](https://huggingface.co/docs/diffusers/using-diffusers/controlnet)：适配器状态与支持的模型系列。',
+          '[FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev)与[Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union)：模型卡与许可。',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)：内置ControlNet。',
         ],
       },
       relatedReading: {
@@ -2694,8 +3118,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-06',
-    dateModified: '2026-09-06',
-    next_refresh_due: '2027-03-06',
+    dateModified: '2026-12-13',
+    next_refresh_due: '2027-06-13',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/controlnet-review-hero-ko.webp',
@@ -2722,10 +3146,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'controlnet vs t2i-adapter',
       'controlnet 모델 다운로드',
     ],
-    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter'],
+    current_models_mentioned: ['ControlNet 1.0', 'ControlNet 1.1', 'Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5 Large', 'T2I-Adapter', 'IP-Adapter', 'FLUX.1', 'Qwen-Image'],
     current_hardware_mentioned: ['4 GB VRAM', '6 GB VRAM', '8 GB VRAM', '12 GB VRAM', '16 GB VRAM', 'NVIDIA RTX 3060', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '⚠️ **2024년 2월 25일 이후 업데이트가 없습니다. ControlNet은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **ControlNet은 포즈 스켈레톤, 깊이 맵, 엣지 윤곽, 스케치 같은 정밀한 구조적 가이드를 Stable Diffusion 이미지 생성에 추가하는 신경망 아키텍처로, 생성된 이미지가 텍스트 프롬프트에만 의존하지 않고 그 구조를 따르도록 합니다.** 이는 스탠퍼드 대학교의 Lvmin Zhang, Anyi Rao, Maneesh Agrawala가 발표한 ICCV 2023 논문 "Adding Conditional Control to Text-to-Image Diffusion Models"에서 소개되었으며, 이 논문은 학회 최우수 논문상인 Marr Prize를 수상했습니다. ControlNet은 독립 실행형 앱이 아닙니다 — 코드(Apache License 2.0)와 모델 체크포인트(라이선스는 체크포인트마다 다름)로 배포되며, 이미 사용 중인 Stable Diffusion용 UI, 예를 들어 커뮤니티 확장 기능을 통한 [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui), 네이티브 노드를 통한 [ComfyUI](https://github.com/comfyanonymous/ComfyUI), 또는 내장된 Control Layers를 통한 [InvokeAI](https://github.com/invoke-ai/InvokeAI)에 설치합니다. 상업적으로 이용하기 전에 [Hugging Face](https://huggingface.co/lllyasviel)에서 최신 체크포인트 라이선스를 확인하세요.',
+      '⚠️ **2024년 2월 25일 이후 업데이트가 없습니다. ControlNet은(는) 3개월 넘게 활동이 없어 유지 관리가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하세요.** **ControlNet은 포즈 스켈레톤, 깊이 맵, 엣지 윤곽, 스케치 같은 정밀한 구조적 가이드를 Stable Diffusion 이미지 생성에 추가하는 신경망 아키텍처로, 생성된 이미지가 텍스트 프롬프트에만 의존하지 않고 그 구조를 따르도록 합니다.** 이는 스탠퍼드 대학교의 Lvmin Zhang, Anyi Rao, Maneesh Agrawala가 발표한 ICCV 2023 논문 "Adding Conditional Control to Text-to-Image Diffusion Models"에서 소개되었으며, 이 논문은 학회 최우수 논문상인 Marr Prize를 수상했습니다. ControlNet은 독립 실행형 앱이 아닙니다 — 코드(Apache License 2.0)와 모델 체크포인트(라이선스는 체크포인트마다 다름)로 배포되며, 이미 사용 중인 Stable Diffusion용 UI, 예를 들어 커뮤니티 확장 기능을 통한 [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui), 네이티브 노드를 통한 [ComfyUI](https://github.com/Comfy-Org/ComfyUI), 또는 내장된 Control Layers를 통한 [InvokeAI](https://github.com/invoke-ai/InvokeAI)에 설치합니다. 상업적으로 이용하기 전에 [Hugging Face](https://huggingface.co/lllyasviel)에서 최신 체크포인트 라이선스를 확인하세요.',
     quickAnswerTop: {
       ko: {
         question: 'ControlNet이란 무엇이며, 사용하려면 별도의 앱이 필요한가요?',
@@ -2738,7 +3162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '조건화 유형에는 Canny 엣지, 깊이, OpenPose(사람 포즈), 스케치, 세그멘테이션, 라인아트, 소프트 엣지, 노멀 맵 등이 있습니다.',
           '무료이며 오픈 웨이트입니다 — 별도의 유료 ControlNet 제품은 없으며, 비용은 자체 GPU, 전기료, 그리고 사용하는 Stable Diffusion용 UI뿐입니다.',
         ],
-        updatedDate: '2026-09-06',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2746,6 +3170,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'ControlNet이란', anchor: 'what-is-controlnet' },
       { label: '배경이 된 연구', anchor: 'research-origin' },
       { label: '조건화 유형', anchor: 'conditioning-types' },
+      { label: 'ControlNet 1.1 모델 파일', anchor: 'model-files' },
+      { label: 'FLUX, Qwen-Image 및 기타 기반 모델', anchor: 'newer-models' },
       { label: '설치 및 사용 방법', anchor: 'how-to-install' },
       { label: '라이선스: 코드 대 모델 가중치', anchor: 'license' },
       { label: '하드웨어와 VRAM', anchor: 'vram' },
@@ -2780,7 +3206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '텍스트 프롬프트는 화가에게 무엇을 그릴지 말로 알려주는 것이고, ControlNet 입력은 그 화가에게 따라 그릴 밑그림 윤곽선을 건네주는 것과 같습니다 — 윤곽선이 포즈와 구도를 정하고, 프롬프트는 여전히 스타일과 내용을 결정합니다.' },
         ],
         content: [
-          'ControlNet은 사전 학습된 확산 모델의 인코딩 레이어를 복제하고, 논문이 "제로 컨볼루션"이라고 부르는 레이어 — 가중치가 0에서 시작하는 컨볼루션 레이어 — 를 통해 그 복제본을 원본 네트워크에 연결하는 방식으로 작동합니다. 그 결과 학습은 기반 모델의 원래 동작 그대로에서 시작해 새로운 조건화 신호를 점진적으로만 학습합니다. 이 과정에서 원본 모델의 가중치는 고정(동결)된 상태로 유지되므로, ControlNet을 추가해도 기반 Stable Diffusion 모델의 이미지 품질이 저하되지 않습니다.',
+          'ControlNet은 사전 학습된 확산 모델의 인코딩 레이어를 복제하고, 논문이 "제로 컨볼루션"이라고 부르는 레이어 — 가중치가 0에서 시작하는 컨볼루션 레이어 — 를 통해 그 복제본을 원본 네트워크에 연결하는 방식으로 작동합니다. 그 결과 학습은 기반 모델의 원래 동작 그대로에서 시작해 새로운 조건화 신호를 점진적으로만 학습합니다. 이 과정에서 원본 모델의 가중치는 고정(동결)된 상태로 유지되므로, ControlNet을 추가해도 기반 Stable Diffusion 가중치는 바뀌지 않습니다.',
           '실제로는 파이프라인에 하나가 아닌 두 가지 입력을 넣는다는 뜻입니다: 평소처럼 텍스트 프롬프트, 그리고 컨트롤 이미지 — 포즈 스켈레톤, 깊이 맵, 엣지 윤곽, 또는 대략적인 스케치입니다. 출력은 컨트롤 이미지의 구도와 구조를 따르면서도 프롬프트의 스타일과 피사체 설명을 함께 반영합니다.',
           '**ControlNet은 완성된 애플리케이션이 아닙니다.** 논문은 아키텍처를 설명하고, [참조 GitHub 저장소](https://github.com/lllyasviel/ControlNet)는 코드와 사전 학습된 모델 가중치를 제공하지만, 더블클릭으로 실행하는 ControlNet 설치 프로그램은 존재하지 않습니다. 실제로 사용하려면 이미 사용 중인 Stable Diffusion용 UI에 확장 기능이나 내장 기능으로 설치해야 합니다 — 아래 [설치 및 사용 방법](#how-to-install)을 참고하세요.',
           '제1저자인 Lvmin Zhang은 스탠퍼드 대학교 소속 연구자로(이전에는 홍콩중문대학교와 쑤저우대학교에서 공부했습니다), GitHub 계정 [lllyasviel](https://github.com/lllyasviel)로 활동합니다. 같은 인물이 최소한의 클릭으로 첫 이미지를 얻도록 설계된 단순화된 Stable Diffusion UI인 [Fooocus](https://github.com/lllyasviel/Fooocus)도 만들었습니다 — 두 프로젝트를 모두 사용한다면 알아둘 가치가 있는 연결 고리로, 한쪽의 설계 결정이 다른 쪽으로 이어지는 경우가 있습니다.',
@@ -2804,7 +3230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ControlNet의 코드와 초기 사전 학습 가중치는 arXiv 프리프린트와 함께 2023년 2월 GitHub에 공개되었습니다. 더 정교해진 "ControlNet 1.1" 버전이 2023년 4월 14일에 뒤이어 출시되어 지원되는 조건화 유형을 확장하고 각 유형의 견고성을 향상시켰습니다. 이 논문은 [ICCV 2023](https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.html)에서 정식으로 발표되었으며, [Computer Vision Foundation의 공식 수상 페이지](https://www.thecvf.com/?page_id=413)에서 확인된 대로 학회의 Marr Prize를 수상했습니다.',
           'ControlNet은 원본 Stable Diffusion 1.5 아키텍처를 중심으로 만들어졌으며 먼저 그 위에서 검증되었습니다. 이후 오픈소스 커뮤니티가, 그리고 나중에는 Stability AI 자체가 Stable Diffusion XL과 Stable Diffusion 3.5를 포함한 더 새로운 기반 모델을 위해 추가적인 ControlNet 체크포인트를 학습시켜, 동일한 조건화 기법을 각 새로운 세대의 모델로 확장했습니다. 이 기반 모델들에 대한 배경은 [Stable Diffusion 리뷰](/ko/power-local-llm/stable-diffusion-review)를 참고하세요.',
         ],
-        note: '사실은 2026-09-06 기준 arxiv.org, GitHub의 lllyasviel/ControlNet 저장소, CVF의 ICCV 2023 오픈 액세스 페이지, thecvf.com의 공식 수상 목록과 직접 대조하여 검증했습니다.',
+        note: '출처: arxiv.org, GitHub의 lllyasviel/ControlNet 저장소, CVF의 ICCV 2023 오픈 액세스 페이지, thecvf.com의 수상 목록.',
       },
       conditioningTypes: {
         id: 'conditioning-types',
@@ -2829,6 +3255,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: '모델 이름과 동작은 [lllyasviel/ControlNet-v1-1-nightly 저장소](https://github.com/lllyasviel/ControlNet-v1-1-nightly) 문서와 대조하여 검증했습니다. 특정 UI가 기본으로 제공하는 유형은 UI마다 다르므로 해당 UI 자체의 모델 목록을 확인하세요.',
       },
+      modelFiles: {
+        id: 'model-files',
+        title: 'Stable Diffusion 1.5용 ControlNet 1.1 모델 파일',
+        snippetBlocks: [
+          { type: 'one-sentence', text: 'Stable Diffusion 1.5용 공식 ControlNet 1.1에는 각각 약 1.45 GB인 모델 파일 14개가 있습니다. 11개는 프로덕션용, 3개는 실험용으로 표시되어 있습니다.' },
+        ],
+        columns: ['모델 파일', '제어 입력'],
+        rows: [
+          { '모델 파일': '`control_v11p_sd15_canny`', '제어 입력': 'Canny 엣지' },
+          { '모델 파일': '`control_v11f1p_sd15_depth`', '제어 입력': '깊이 맵' },
+          { '모델 파일': '`control_v11p_sd15_normalbae`', '제어 입력': '표면 노멀 맵' },
+          { '모델 파일': '`control_v11p_sd15_openpose`', '제어 입력': '사람 포즈(몸, 손, 얼굴)' },
+          { '모델 파일': '`control_v11p_sd15_scribble`', '제어 입력': '손으로 그리거나 생성한 낙서' },
+          { '모델 파일': '`control_v11p_sd15_seg`', '제어 입력': '시맨틱 세그멘테이션 맵' },
+          { '모델 파일': '`control_v11p_sd15_softedge`', '제어 입력': '부드러운 엣지(HED 또는 PIDI)' },
+          { '모델 파일': '`control_v11p_sd15_lineart`', '제어 입력': '라인아트' },
+          { '모델 파일': '`control_v11p_sd15s2_lineart_anime`', '제어 입력': '애니메 라인아트(별도의 애니메 기반 모델 필요)' },
+          { '모델 파일': '`control_v11p_sd15_mlsd`', '제어 입력': '직선(건축, 실내)' },
+          { '모델 파일': '`control_v11p_sd15_inpaint`', '제어 입력': '인페인팅 마스크' },
+          { '모델 파일': '`control_v11f1e_sd15_tile`', '제어 입력': 'Tile: 디테일 추가(실험용)' },
+          { '모델 파일': '`control_v11e_sd15_shuffle`', '제어 입력': '콘텐츠 셔플(실험용)' },
+          { '모델 파일': '`control_v11e_sd15_ip2p`', '제어 입력': 'Instruct Pix2Pix 편집(실험용)' },
+        ],
+        content: [
+          '파일 이름은 다음과 같이 읽습니다. `v11`은 ControlNet 1.1, `p`는 프로덕션용, `e`는 실험용, `f1`은 버그 수정판, `sd15`는 기반 모델입니다. 따라서 `control_v11f1e_sd15_tile.pth`는 SD 1.5용으로 수정된 실험용 Tile 모델입니다.',
+          '파일은 [Hugging Face의 lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)에서 내려받습니다. SDXL이나 SD 3.5에서는 작동하지 않으며 각각 전용 체크포인트가 필요합니다.',
+        ],
+      },
+      newerModels: {
+        id: 'newer-models',
+        title: 'SDXL, SD 3.5, FLUX, Qwen-Image용 ControlNet',
+        content: [
+          '제어 모델은 학습에 사용된 기반 모델 계열에서만 작동합니다. SDXL에서는 xinsir 같은 커뮤니티 체크포인트가 흔히 쓰이며, Stable Diffusion 3.5 Large용으로는 Stability AI가 Blur, Canny, Depth ControlNet을 공개합니다.',
+          'Black Forest Labs는 [FLUX.1 Depth](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev)와 FLUX.1 Canny를 작은 추가 파일이 아닌 120억 파라미터 제어 모델로 제공합니다. 공개 `dev` 버전은 FLUX.1 [dev] Non-Commercial License를 따릅니다. Qwen-Image용으로는 InstantX가 Apache 2.0 라이선스의 [ControlNet Union 모델](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union)을 공개합니다.',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)는 ControlNet을 내장하고 있어 별도 확장이 필요 없습니다. PromptQuorum은 이 조합들을 테스트하지 않았습니다.',
+        ],
+      },
       howToInstall: {
         id: 'how-to-install',
         title: 'AUTOMATIC1111이나 ComfyUI에서 ControlNet 설치 및 사용 방법',
@@ -2839,7 +3302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: '이미 작동하는 Stable Diffusion용 UI가 있는지 확인한다', whyItMatters: 'AUTOMATIC1111, ComfyUI, InvokeAI 중 하나가 이미 설치되어 이미지를 생성하고 있지 않다면 ControlNet이 연결될 곳이 없습니다 — 아직 설정하지 않았다면 [Stable Diffusion 리뷰](/ko/power-local-llm/stable-diffusion-review)를 참고하세요.' },
           { title: 'ControlNet 확장 기능을 설치하거나(AUTOMATIC1111) 네이티브 지원을 확인한다(ComfyUI/InvokeAI)', whyItMatters: 'AUTOMATIC1111에는 ControlNet이 기본 내장되어 있지 않습니다 — Extensions 탭에서 커뮤니티 확장 기능 [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)을 추가하세요. ComfyUI는 핵심에 ControlNet 관련 노드를 포함하고 있으며, InvokeAI는 내장된 Control Layers 기능을 통해 ControlNet을 제공하므로 둘 다 별도의 확장 기능 설치가 필요 없습니다.' },
           { title: '기반 모델에 맞는 ControlNet 체크포인트를 다운로드한다', whyItMatters: 'SD 1.5용으로 학습된 체크포인트는 SDXL이나 SD 3.5에서 제대로 작동하지 않습니다 — 사용 중인 Stable Diffusion 버전에 ControlNet 모델을 맞추고, 다운로드 전에 라이선스를 확인하세요(아래 라이선스 섹션 참고).' },
-          { title: '체크포인트를 올바른 모델 폴더에 넣는다', whyItMatters: 'AUTOMATIC1111은 ControlNet 모델이 `extensions/sd-webui-controlnet/models`에 있기를 기대합니다. ComfyUI와 InvokeAI는 각자 문서화된 모델 디렉터리를 사용하므로, 정확한 경로는 해당 UI의 현재 설정 가이드를 확인하세요.' },
+          { title: '체크포인트를 올바른 모델 폴더에 넣는다', whyItMatters: 'AUTOMATIC1111에서는 ControlNet 모델을 `extensions/sd-webui-controlnet/models`에 둡니다. ComfyUI는 `ComfyUI/models/controlnet`에서 읽으며, Load ControlNet과 Apply ControlNet 노드로 불러옵니다([ComfyUI 가이드](https://docs.comfy.org/tutorials/controlnet/controlnet)). 많은 프리프로세서에는 comfyui_controlnet_aux 같은 커스텀 노드가 필요합니다. InvokeAI는 자체 모델 관리자를 사용합니다.' },
           { title: '조건화 유형을 선택하고 컨트롤 이미지를 제공한다', whyItMatters: '컨트롤 이미지에 맞는 전처리기(Canny, 깊이, OpenPose 등)를 선택하거나, 업로드한 참조 사진에서 UI가 자동으로 생성하도록 둡니다.' },
           { title: 'ControlNet 가중치/강도를 설정하고 생성한다', whyItMatters: '강도를 낮추면 프롬프트가 구도에 더 큰 영향을 미치고, 강도를 높이면 결과물이 컨트롤 이미지에 더 엄격하게 묶입니다 — 대부분의 UI는 기본값으로 중간 값을 사용하며 결과에 따라 조정할 수 있습니다.' },
         ],
@@ -2859,6 +3322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '구성 요소': '원본 SD 1.5 ControlNet 체크포인트(Hugging Face의 lllyasviel 계정)', '라이선스': '"openrail"(Stable Diffusion에서 물려받은 CreativeML OpenRAIL-M 계열)', '상업적 이용': '허용, 사용 방식에 기반한 콘텐츠 제한 적용' },
           { '구성 요소': '커뮤니티 SDXL 체크포인트(예: xinsir 계정)', '라이선스': '대개 Apache License 2.0', '상업적 이용': '허용, 제한 없음 — 체크포인트별 확인 필요' },
           { '구성 요소': 'Stability AI 공식 SD 3.5 Large ControlNet', '라이선스': 'Stability AI Community License', '상업적 이용': '등록 시 연 매출 100만 달러 미만이면 무료; 초과 시 Enterprise 라이선스 필요' },
+          { '구성 요소': 'sd-webui-controlnet 확장(AUTOMATIC1111)', '라이선스': 'GPL-3.0', '상업적 이용': '허용. 배포할 때는 GPL 카피레프트가 적용됩니다' },
         ],
         content: [
           '이것이 상업용 제품에 ControlNet을 사용하기 전에 확인해야 할 가장 중요한 사실입니다: 라이선스는 하나의 숫자가 아닙니다. 참조 구현의 코드는 [Apache License 2.0](https://github.com/lllyasviel/ControlNet/blob/main/LICENSE)으로, 제한 없는 허용적 라이선스입니다. 하지만 다운로드하는 모델 체크포인트는 자체 라이선스를 가진 별도의 파일이며, 그 라이선스는 대개 체크포인트가 학습된 대상인 Stable Diffusion 기반 모델의 라이선스 계열을 반영합니다.',
@@ -2866,15 +3330,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Hugging Face의 xinsir 계정에 게시되어 널리 쓰이는 모델처럼 커뮤니티가 학습시킨 SDXL용 ControlNet 체크포인트는 대개 단순한 Apache License 2.0으로 공개됩니다 — 커뮤니티 제작자마다 자신의 체크포인트에 다른 조건을 선택할 수 있으므로 구체적인 모델 카드를 확인하세요.',
           'Stability AI가 자체적으로 Stable Diffusion 3.5 Large용으로 내놓은 공식 ControlNet — Blur, Canny, Depth 조건화를 대상으로 2024년 11월 26일 출시 — 은 SD 3.5 자체와 동일하게 매출 기준으로 제한되는 [Stability AI Community License](https://huggingface.co/stabilityai/stable-diffusion-3.5-large-controlnet-depth)를 사용합니다: 등록 시 개인 및 조직의 연간 합산 매출이 100만 달러 미만이면 무료이며, 그 기준을 초과하면 Enterprise 라이선스가 필요합니다.',
         ],
-        note: '라이선스 조건은 마케팅 문구가 아니라 법적 텍스트입니다 — 이 섹션은 2026-09-06 기준으로 공개된 조건을 요약한 것이며 법률 자문이 아닙니다. 상업적으로 배포하기 전에는 반드시 사용할 구체적인 체크포인트의 실제 `LICENSE` 파일이나 Hugging Face 모델 카드를 읽어보세요.',
+        note: '라이선스 조건은 마케팅 문구가 아니라 법적 텍스트입니다 — 이 섹션은 공개된 조건을 요약한 것이며 법률 자문이 아닙니다. 상업적으로 배포하기 전에는 반드시 사용할 구체적인 체크포인트의 실제 `LICENSE` 파일이나 Hugging Face 모델 카드를 읽어보세요.',
       },
       vram: {
         id: 'vram',
         title: 'ControlNet의 하드웨어와 VRAM',
         content: [
           'ControlNet은 사용 중인 Stable Diffusion 모델 위에 복제된 인코딩 레이어 세트를 추가하므로, 기반 모델 자체의 요구 사항을 대체하는 것이 아니라 그 위에 VRAM 사용량을 더합니다.',
-          '커뮤니티 보고와 UI 문서에서는 일반적으로 Stable Diffusion 1.5에서 단일 ControlNet 모델당 약 1–2GB의 추가 VRAM을 설명하며, SDXL에서는 인코딩 레이어가 더 커서 복제 비용도 더 크기 때문에 더 큰 증가폭(모델당 약 2–4GB로 흔히 언급됨)을 보입니다. 여러 ControlNet 모델을 동시에 사용하면(예: 깊이와 포즈와 Canny를 동시에) 이 부담이 더 쌓입니다. T2I-Adapter 같은 더 가벼운 대안(아래 대안 섹션 참고)은 ControlNet보다 VRAM 부담을 상당히 줄이도록 설계되었지만, 일부 커뮤니티 비교에서는 제어 정밀도가 다소 떨어집니다.',
-          '이 수치는 PromptQuorum이 직접 수행한 통제된 테스트가 아니라 커뮤니티 벤치마크에서 나온 것이므로 계획용 참고 범위로 다루세요 — 한계에 가까운 GPU가 특정 기반 모델과 ControlNet 조합을 감당할 것이라고 가정하기 전에, 사용 중인 UI의 문서나 이슈 트래커에서 현재의 VRAM 동작을 확인하세요.',
+          '파일 크기로 추가 메모리를 대략 가늠할 수 있습니다. SD 1.5용 ControlNet 1.1 파일은 약 1.45 GB, xinsir의 SDXL Canny 파일은 약 2.5 GB, Stability AI의 SD 3.5 Large Depth 파일은 약 8.6 GB입니다. SDXL용 T2I-Adapter Canny 파일은 fp16 버전이 약 0.16 GB입니다.',
+          '실제 VRAM 사용량은 UI, 해상도, 연산 정밀도, 메모리 설정에 따라 달라지며 여러 ControlNet을 동시에 쓰면 누적됩니다. [sd-webui-controlnet README](https://github.com/Mikubill/sd-webui-controlnet)는 Windows의 NVIDIA Ampere 카드에서 `--xformers`와 Low VRAM 옵션을 사용할 때 최소 4 GB, 최대 768×832를 안내합니다. PromptQuorum은 이 수치를 테스트하지 않았습니다.',
         ],
         note: 'ControlNet의 부담을 더하기 전 기반 모델의 VRAM 범위는 [Stable Diffusion 리뷰 — 하드웨어 요구 사항](/ko/power-local-llm/stable-diffusion-review)을 참고하세요.',
       },
@@ -2895,15 +3359,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '옵션': 'ControlNet',
-            '적합한 용도': '가장 정밀한 구조적 제어, 가장 다양한 조건화 유형, 가장 큰 사전 학습 체크포인트 생태계',
-            'VRAM 부담': '더 높음 — 기반 모델에 따라 모델당 약 1–4GB',
+            '적합한 용도': '다양한 조건화 유형과 사전 학습 체크포인트를 갖춘 정밀한 구조 제어',
+            'VRAM 부담': '더 큼: 모델 파일 약 1.45~8.6 GB',
             '라이선스 / 비용': 'Apache-2.0 코드; 체크포인트 라이선스는 다양(openrail / Apache-2.0 / Stability Community License)',
             '주요 트레이드오프': '더 가벼운 어댑터보다 VRAM과 설정 부담이 큼; 체크포인트 라이선스는 파일별 확인 필요',
           },
           {
             '옵션': 'T2I-Adapter',
             '적합한 용도': '더 빠른 추론과 더 낮은 VRAM으로 유사한 조건화 유형(스케치, 깊이, Canny) 구현',
-            'VRAM 부담': 'ControlNet보다 상당히 낮음',
+            'VRAM 부담': '훨씬 작음: SDXL Canny 파일 약 0.16 GB(fp16)',
             '라이선스 / 비용': '무료, 오픈 웨이트',
             '주요 트레이드오프': '모델이 더 작으며, 커뮤니티 비교에서는 대체로 ControlNet보다 정밀도가 다소 떨어진다고 평가됨',
           },
@@ -2923,16 +3387,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         content: [
-          'ControlNet, T2I-Adapter, IP-Adapter는 서로 배타적이지 않습니다 — 많은 작업 흐름이 같은 생성 과정에서 ControlNet(포즈나 구도용)과 IP-Adapter(스타일이나 캐릭터 일관성용)를 함께 사용합니다. 어떤 조합이 적절한지는 고정하려는 대상이 구조(ControlNet, T2I-Adapter)인지 외형(IP-Adapter)인지에 달려 있습니다.',
+          'ControlNet, T2I-Adapter, IP-Adapter는 서로 배타적이지 않습니다 — 많은 작업 흐름이 같은 생성 과정에서 ControlNet(포즈나 구도용)과 IP-Adapter(스타일이나 캐릭터 일관성용)를 함께 사용합니다. 어떤 조합이 적절한지는 고정하려는 대상이 구조(ControlNet, T2I-Adapter)인지 외형(IP-Adapter)인지에 달려 있습니다. [Hugging Face의 Diffusers 가이드](https://huggingface.co/docs/diffusers/using-diffusers/controlnet)는 현재 T2I-Adapter를 레거시 어댑터로 분류하고 새 작업에는 ControlNet을 권장합니다.',
           '이러한 기법들이 연결되는 Stable Diffusion 기반 모델 선택에 대해서는 [Stable Diffusion 리뷰](/ko/power-local-llm/stable-diffusion-review)를 참고하세요. 로컬 이미지 생성과 클라우드 전반의 더 폭넓은 비교는 [로컬 AI 이미지 생성 대 클라우드](/ko/power-local-llm/local-ai-image-generation-vs-cloud)를 참고하세요.',
-          'UI 측면에서 [ComfyUI](https://github.com/comfyanonymous/ComfyUI)는 별도의 확장 기능 없이 네이티브 ControlNet 노드를 갖추고 있고, [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)은 커뮤니티 확장 기능 [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)이 필요하며, [InvokeAI](https://github.com/invoke-ai/InvokeAI)는 캔버스에 내장된 Control Layers로 이를 통합합니다. 그리고 ControlNet을 만든 바로 그 연구자가 만든 [Fooocus](https://github.com/lllyasviel/Fooocus)는 원시적인 ControlNet 모델 선택을 노출하는 대신, ControlNet 기반의 자체 단순화된 구조 유도 기능을 내장하고 있습니다.',
+          'UI 측면에서 [ComfyUI](https://github.com/Comfy-Org/ComfyUI)는 별도의 확장 기능 없이 네이티브 ControlNet 노드를 갖추고 있고, [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)은 커뮤니티 확장 기능 [sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet)이 필요하며, [InvokeAI](https://github.com/invoke-ai/InvokeAI)는 캔버스에 내장된 Control Layers로 이를 통합합니다. 그리고 ControlNet을 만든 바로 그 연구자가 만든 [Fooocus](https://github.com/lllyasviel/Fooocus)는 원시적인 ControlNet 모델 선택을 노출하는 대신, ControlNet 기반의 자체 단순화된 구조 유도 기능을 내장하고 있습니다. sd-webui-controlnet 확장은 GPL-3.0 라이선스이며 저장소의 마지막 push는 2024년 8월 12일입니다. Forge는 이 확장 없이 ControlNet을 내장합니다.',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'ControlNet에 적합한 사용자',
         items: [
-          '**정확한 포즈, 카메라 각도, 오브젝트 배치가 필요한 독자.** ControlNet은 프롬프트 문구만으로는 신뢰성 있게 재현할 수 없는 특정 구조에 생성 이미지를 고정하는 가장 직접적인 방법입니다.',
+          '**정확한 포즈, 카메라 각도, 오브젝트 배치가 필요한 독자.** ControlNet은 프롬프트 문구만으로는 신뢰성 있게 재현할 수 없는 특정 구조에 생성 이미지를 고정하는 직접적인 방법입니다.',
           '**이미 Stable Diffusion용 UI에 익숙한 독자.** 이미 AUTOMATIC1111, ComfyUI, InvokeAI를 사용 중이라면 ControlNet 추가는 체크포인트 다운로드와 설정 조정 정도이지, 새 플랫폼을 배우는 일이 아닙니다.',
           '**스케치에서 시작하는 일러스트레이터와 콘셉트 아티스트.** 스케치와 라인아트 조건화를 이용하면 대략적인 스케치나 깔끔한 선화가 최종 구도를 직접 유도할 수 있습니다.',
           '**참조 지오메트리를 재사용하는 사진가나 3D 아티스트.** 깊이 및 노멀 맵 조건화는 참조 사진이나 3D 렌더링의 공간적 배치를 새로운 스타일화된 이미지로 그대로 옮깁니다.',
@@ -2984,11 +3448,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ControlNet은 VRAM을 얼마나 추가로 사용하나요?',
-            a: '그 요구 사항을 대체하는 것이 아니라 Stable Diffusion 기반 모델 위에 VRAM을 추가합니다. 커뮤니티 보고는 일반적으로 Stable Diffusion 1.5에서 ControlNet 모델당 약 1–2GB의 추가 VRAM을 설명하며, SDXL에서는 인코딩 레이어가 더 커서 증가폭이 더 큽니다. 여러 ControlNet 모델을 동시에 사용하면 이 부담이 더 쌓입니다. 이는 계획용 참고 범위이며, PromptQuorum이 직접 수행한 통제된 벤치마크가 아닙니다.',
+            a: '기반 모델에 더해 VRAM을 추가로 사용합니다. 증가량은 모델에 따라 다릅니다. SD 1.5용 ControlNet 1.1 파일은 약 1.45 GB, xinsir의 SDXL Canny 파일은 약 2.5 GB, SD 3.5 Large Depth 파일은 약 8.6 GB입니다. 여러 모델을 동시에 쓰면 누적됩니다. PromptQuorum은 실제 VRAM 사용량을 측정하지 않았습니다.',
           },
           {
             q: 'ControlNet, T2I-Adapter, IP-Adapter의 차이는 무엇인가요?',
             a: 'ControlNet과 T2I-Adapter는 모두 엣지, 깊이, 포즈 같은 구조적 입력으로 생성을 조건화하지만, T2I-Adapter는 더 작은 아키텍처를 사용해 VRAM 부담이 낮고 추론이 더 빠른 대신, 커뮤니티 비교에서는 정밀도를 다소 희생합니다. IP-Adapter는 구조가 아니라 참조 이미지의 스타일이나 피사체 외형을 조건으로 삼으며, 대체재가 아니라 ControlNet과 함께 조합되는 경우가 많습니다.',
+          },
+          {
+            q: '어떤 ControlNet 모델 파일을 내려받아 어디에 두어야 합니까?',
+            a: 'Stable Diffusion 1.5용으로는 [lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main)에서 control_v11p_sd15_canny나 control_v11f1p_sd15_depth 같은 ControlNet 1.1 파일을 내려받습니다. AUTOMATIC1111은 extensions/sd-webui-controlnet/models, ComfyUI는 ComfyUI/models/controlnet에 둡니다. SDXL과 SD 3.5에는 전용 체크포인트가 필요합니다.',
+          },
+          {
+            q: 'ControlNet을 3D 렌더와 함께 사용할 수 있습니까?',
+            a: '가능합니다. Blender 같은 3D 장면에서 깊이 맵이나 노멀 맵을 렌더링해 제어 이미지로 불러오고, 프리프로세서 없이 해당 깊이 또는 노멀 모델을 선택합니다. SD 1.5의 normalbae 모델은 ScanNet 방식의 노멀 색상을 기준으로 하므로 렌더의 채널 순서를 확인하십시오.',
           },
         ],
       },
@@ -2996,7 +3468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '총평',
         content:
-          'ControlNet은 그 자체로 하나의 제품이 아니라, ICCV 2023 데뷔 이후 그 주위에 방대한 체크포인트 생태계가 형성된, 잘 문서화된 연구 기법으로서 Stable Diffusion에 정밀한 구조적 제어를 더하는 표준적인 방법이라는 지위를 얻었습니다. 이미 AUTOMATIC1111, ComfyUI, InvokeAI를 사용 중인 독자는 플랫폼을 바꾸지 않고도 포즈, 깊이, 엣지, 스케치 조건화를 추가할 수 있으며, 기반 코드는 제한 없는 Apache-2.0 라이선스를 갖고 있습니다. 트레이드오프는 실재합니다 — 이것은 앱이 아니며, 기반 모델 위에 실질적인 설정 단계와 상당한 VRAM 부담을 추가하고, 라이선스도 하나의 정답이 아니라 다운로드하는 체크포인트에 따라 달라집니다. 가장 오래된 SD 1.5 모델의 "openrail"부터 Stability 자체 SD 3.5 ControlNet의 매출 기준 제한이 있는 Stability AI Community License까지 다양합니다. 비슷한 구조적 제어를 더 가벼운 VRAM 부담으로 원하는 독자는 T2I-Adapter도 함께 검토해야 하며, 아직 Stable Diffusion용 UI를 설정하지 않은 독자는 그것부터 먼저 시작해야 합니다. ControlNet만으로는 연결될 곳이 없기 때문입니다. 이미 로컬에서 이미지를 생성하고 있고 프롬프트 문구만으로는 얻을 수 없는 더 강력한 제어가 필요한 모든 이에게, ControlNet은 여전히 이를 얻을 수 있는 가장 폭넓게 지원되는 방법입니다.',
+          'ControlNet은 그 자체로 하나의 제품이 아니라, ICCV 2023 데뷔 이후 그 주위에 방대한 체크포인트 생태계가 형성된, 잘 문서화된 연구 기법으로서 Stable Diffusion에 정밀한 구조적 제어를 더하는 널리 쓰이는 방법이라는 지위를 얻었습니다. 이미 AUTOMATIC1111, ComfyUI, InvokeAI를 사용 중인 독자는 플랫폼을 바꾸지 않고도 포즈, 깊이, 엣지, 스케치 조건화를 추가할 수 있으며, 기반 코드는 제한 없는 Apache-2.0 라이선스를 갖고 있습니다. 트레이드오프는 실재합니다 — 이것은 앱이 아니며, 기반 모델 위에 실질적인 설정 단계와 상당한 VRAM 부담을 추가하고, 라이선스도 하나의 정답이 아니라 다운로드하는 체크포인트에 따라 달라집니다. 가장 오래된 SD 1.5 모델의 "openrail"부터 Stability 자체 SD 3.5 ControlNet의 매출 기준 제한이 있는 Stability AI Community License까지 다양합니다. 비슷한 구조적 제어를 더 가벼운 VRAM 부담으로 원하는 독자는 T2I-Adapter도 함께 검토해야 하며, 아직 Stable Diffusion용 UI를 설정하지 않은 독자는 그것부터 먼저 시작해야 합니다. ControlNet만으로는 연결될 곳이 없기 때문입니다. 이미 로컬에서 이미지를 생성하고 있고 프롬프트 문구만으로는 얻을 수 없는 더 강력한 제어가 필요한 모든 이에게, ControlNet은 여전히 이를 얻을 수 있는 잘 지원되는 방법입니다.',
       },
       sources: {
         id: 'sources',
@@ -3013,6 +3485,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Stability AI — ControlNets for Stable Diffusion 3.5 Large](https://stability.ai/news/sd3-5-large-controlnets) — 공식 발표, 2024년 11월 26일.',
           '[GitHub의 Mikubill/sd-webui-controlnet](https://github.com/Mikubill/sd-webui-controlnet) — AUTOMATIC1111용 커뮤니티 ControlNet 확장 기능.',
           '[GitHub의 Fooocus](https://github.com/lllyasviel/Fooocus) — ControlNet 제작자 Lvmin Zhang의 단순화된 Stable Diffusion UI.',
+          '[Hugging Face의 lllyasviel/ControlNet-v1-1](https://huggingface.co/lllyasviel/ControlNet-v1-1/tree/main): ControlNet 1.1 모델 파일과 크기.',
+          '[ComfyUI ControlNet 가이드](https://docs.comfy.org/tutorials/controlnet/controlnet): 모델 폴더와 노드.',
+          '[Hugging Face Diffusers ControlNet 가이드](https://huggingface.co/docs/diffusers/using-diffusers/controlnet): 어댑터 상태와 지원 모델 계열.',
+          '[FLUX.1-Depth-dev](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev)와 [Qwen-Image ControlNet Union](https://huggingface.co/InstantX/Qwen-Image-ControlNet-Union): 모델 카드와 라이선스.',
+          '[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge): 내장 ControlNet.',
         ],
       },
       relatedReading: {
