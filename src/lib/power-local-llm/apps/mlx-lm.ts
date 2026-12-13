@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true }, // per github.com/ml-explore/mlx-lm README: MLX-LM is "for generating text and fine-tuning large language models on Apple silicon with MLX," requiring an Apple Silicon Mac's GPU/unified memory (no VRAM in the traditional sense); docs warn "models which are large relative to the total RAM available on the machine can be slow" and suggest raising the wired-memory limit on macOS 15+ rather than publishing a fixed minimum, verified 2026-09-13
-  stars: 8900,
+  stars: 9107,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['serve'],
@@ -38,6 +38,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { appleSilicon: true, distributed: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-11', // GitHub API (latest release v0.32.2 2026-10-16, last push 2026-12-11), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/ml-explore/mlx-lm',
 }
