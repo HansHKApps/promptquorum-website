@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 265" width="800" height="265">
+  <rect width="800" height="265" fill="#FFFFFF"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" text-anchor="middle" font-size="20" x="400" y="28">Qual modelo baixar primeiro? Por memória</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#49454F" font-weight="400" text-anchor="middle" font-size="13" x="400" y="47">Comece pequeno e suba se as respostas não bastarem</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" font-size="12" x="28" y="70">Memória disponível</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" font-size="12" x="178" y="70">Primeiro modelo</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" font-size="11.6" x="400" y="70">Tamanho do download</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" font-size="12" x="532" y="70">O que esperar</text>
+  <rect x="16" y="78" width="768" height="1.5" fill="#E8DEF8"/>
+  <rect x="16" y="80" width="768" height="36" fill="#F7F2FA" rx="2"/>
+  <rect x="22" y="84" width="142" height="28" fill="#6750A4" rx="4"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#FFFFFF" font-weight="700" font-size="13" x="28" y="103">8 GB ou menos</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" font-size="12.4" x="178" y="103">Phi-4 Mini 3.8B ou Llama 3.2 3B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="400" y="103">cerca de 2–2.5 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12.4" x="532" y="103">Perguntas curtas, rascunhos, resumos</text>
+  <rect x="16" y="117" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" font-size="13" x="28" y="141">16 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" font-size="13" x="178" y="141">Qwen3 8B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="400" y="141">cerca de 5 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="532" y="141">Conversa geral e redação</text>
+  <rect x="16" y="155" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" font-size="13" x="28" y="179">16–32 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" font-size="13" x="178" y="179">Qwen3 14B ou gpt-oss 20B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="400" y="179">cerca de 9–14 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="11.4" x="532" y="179">Respostas melhores; lento em PC sem GPU</text>
+  <rect x="16" y="193" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" font-size="13" x="28" y="209.85">Mac 32 GB+</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" font-size="13" x="28" y="224.15">ou 24 GB VRAM</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" font-size="13" x="178" y="217">Qwen3.8 27B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="400" y="217">cerca de 18 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12" x="532" y="217">Modelo maior para código e raciocínio</text>
+  <rect x="16" y="234" width="768" height="1.5" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="400" text-anchor="middle" font-size="11" x="400" y="252">Roxo = primeira opção pequena · Tamanhos da biblioteca Ollama · promptquorum.com</text>
+</svg>

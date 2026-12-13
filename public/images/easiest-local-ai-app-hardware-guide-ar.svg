@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 265" width="800" height="265">
+  <rect width="800" height="265" fill="#FFFFFF"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" text-anchor="middle" direction="rtl" font-size="20" x="400" y="28">عتاد الذكاء الاصطناعي المحلي (2026)</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#49454F" font-weight="400" text-anchor="middle" direction="rtl" font-size="13" x="400" y="47">النماذج الصغيرة تعمل بذاكرة 8 GB · الكبيرة تحتاج أكثر</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" direction="rtl" font-size="12" x="772" y="70">العتاد</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" direction="rtl" font-size="12" x="585" y="70">المنصة</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" direction="rtl" font-size="12" x="410" y="70">النماذج</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" direction="rtl" font-size="12" x="200" y="70">ملاحظة</text>
+  <rect x="16" y="78" width="768" height="1.5" fill="#E8DEF8"/>
+  <rect x="16" y="80" width="768" height="36" fill="#F7F2FA" rx="2"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#6750A4" font-weight="700" direction="rtl" font-size="13" x="772" y="103">Apple Silicon (M-series)</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="585" y="103">Mac</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="410" y="103">GGUF و MLX</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="200" y="103">يستخدم Metal</text>
+  <rect x="16" y="117" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#6750A4" font-weight="700" direction="rtl" font-size="13" x="772" y="141">NVIDIA GPU</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="585" y="141">Windows / Linux</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="410" y="141">تحددها ذاكرة البطاقة</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="200" y="141">يستخدم CUDA</text>
+  <rect x="16" y="155" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#6750A4" font-weight="700" direction="rtl" font-size="13" x="772" y="179">AMD GPU</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="585" y="179">Windows / Linux</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="410" y="179">تحددها ذاكرة البطاقة</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="200" y="179">حسب البطاقة والتطبيق</text>
+  <rect x="16" y="193" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#6750A4" font-weight="700" direction="rtl" font-size="13" x="772" y="217">المعالج فقط</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="585" y="217">Mac / Windows / Linux</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="410" y="217">نماذج صغيرة</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="13" x="200" y="217">ردود أبطأ</text>
+  <rect x="16" y="234" width="768" height="1.5" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="400" text-anchor="middle" direction="rtl" font-size="11" x="400" y="252">أجهزة Mac بمعالج Intel: لا يشغّل LM Studio وJan نماذج محلية · promptquorum.com</text>
+</svg>
