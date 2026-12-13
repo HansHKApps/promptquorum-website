@@ -1,0 +1,2244 @@
+
+## 2026-12-13 (vs origin/main)
+- Open-weights models such as gpt-oss, DeepSeek-V4 and Mistral Large 4 let you download and run the weights yourself; proprietary models such as GPT-6.3, Claude and Gemini 4 are reachable only through a vendor. The choice turns on capability, cost, data control, customization and licence terms.
+- Open-weights models vs GPT, Claude and Gemini: capability gap, API prices, self-hosting cost, licences, privacy and fine-tuning. A decision guide.
+- **Open-weights models (gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen, Llama) can be downloaded, self-hosted and fine-tuned; proprietary models (GPT-6.3, Claude, Gemini) are API services that currently lead the Artificial Analysis Intelligence Index.** Self-hosting pays off only when your volume keeps 
+- **Capability gap:** Epoch AI puts the strongest open-weight models about 4 months behind the closed frontier
+- **Index scores:** Artificial Analysis lists Claude Fable 5.2 at 65 and the top open-weights entry, Kimi K3.1 Pro, at 47
+- **API price range:** from $0.10/$0.50 (GPT-6 Luna) to $8/$40 (GPT-6.3 Astra, Claude Fable 5.2) per 1M input/output tokens
+- **Self-hosting floor:** one rented A100 80GB at $2.09/hour costs about $50 per day, busy or idle
+- **Context windows:** 1M tokens is available on both sides; Meta states 10M for Llama 4 Scout
+- **Licences:** Apache 2.0 and MIT models exist; Llama, GLM, Kimi and Mistral Large 4 use their own licences
+- Open-weights models can be downloaded and self-hosted; proprietary models are accessed through vendor APIs. Comparison of capability, cost, privacy, fine-tuning and licences.
+- Cost and capability tradeoffs between open-weights and proprietary models
+- 10-dimension comparison of open-weights and proprietary LLMs: cost, capability, context window, privacy, fine-tuning, sovereignty, speed, support, updates and vendor lock-in.
+- Open-Weights Models: Hardware or GPU rental; or a hosted open-model API. Proprietary Models: Per token, from $0.10 input to $40 output per 1M tokens.
+- Open-Weights Models: Top AA index entry: 47 (Kimi K3.1 Pro). Proprietary Models: Top AA index entry: 65 (Claude Fable 5.2).
+- Open-Weights Models: Up to 1M (several); Meta states 10M for Llama 4 Scout. Proprietary Models: About 1M on current flagships.
+- Open-Weights Models: Can run fully on your own systems. Proprietary Models: Requests processed by the vendor or cloud provider.
+- Open-Weights Models: LoRA, QLoRA, full training, licence permitting. Proprietary Models: Limited; OpenAI is closing self-serve fine-tuning.
+- Open-Weights Models: You choose location and operator. Proprietary Models: Depends on vendor region and contract options.
+- Open-Weights Models: Depends on your hardware and serving stack. Proprietary Models: Depends on vendor load and service tier.
+- Open-Weights Models: Community or a paid host. Proprietary Models: Vendor support per plan.
+- Open-Weights Models: You decide when to switch versions. Proprietary Models: Vendor releases and retires versions.
+- Open-Weights Models: Low: weights can move between hosts. Proprietary Models: Higher: APIs, behaviour and prices are the vendor\'s.
+- A decision framework based on data, volume, customization, infrastructure and quality.
+- Decide which data may leave your systems and under which contract. This rules options in or out first.
+- Price your volume on the APIs you would use and compare with GPU rental of about $50 per day for one A100 80GB.
+- If you need to train the weights, choose an open-weights model whose licence allows your use.
+- Confirm you have GPU memory and people to run the service, or pick a hosted option.
+- Benchmark on your own task
+- Run the same test set through candidate models and compare quality, latency and cost.
+- Is Llama truly open source or just open-weights?
+- Just open-weights. Llama 4 uses the Llama 4 Community License: you must display "Built with Llama", distributed models built using Llama must have names beginning with "Llama", and businesses above 700 million monthly active users need a separate licence from Meta.
+- Which is cheaper, self-hosting or using a proprietary API?
+- It depends on volume and on the API. One rented A100 80GB costs about $50 per day. That equals about 4M tokens/day on Claude Opus 5.5 but about 170M on GPT-6 Luna, assuming the GPU can serve the load.
+- Yes. Duties depend on the use case and your role. High-risk obligations for Annex III uses apply from 2 December 2027. Some exemptions exist for open-source general-purpose models, but not for models with systemic risk.
+- Which open-weights LLM is closest to the proprietary frontier?
+- On the Artificial Analysis Intelligence Index, Kimi K3.1 Pro leads the open-weights models with 47, against 65 for Claude Fable 5.2. Epoch AI estimates the open-closed lag at about 4 months.
+- Can I fine-tune GPT models?
+- Not as a new self-serve customer. OpenAI announced that it stops accepting new self-serve fine-tuning jobs on December 15, 2026, and its current GPT-6 models are not on the fine-tuning price list. Open-weights models can be fine-tuned with LoRA or QLoRA.
+- What hardware do I need to run an open-weights model locally?
+- It depends on the model. gpt-oss-20b runs on about 16GB of memory, gpt-oss-120b on a single 80GB GPU. Models with 700B parameters or more need several data-center GPUs. Llama 4 Scout has 109B parameters in total, so plan memory for all of them, not only the 17B active.
+- Yes, smaller ones, with Ollama or LM Studio. A 16GB Mac suits small models; gpt-oss-120b is a 65GB download and needs a high-memory Mac. PromptQuorum has not tested gpt-oss-120b on a MacBook.
+- Yes on the basics: both can make things up, have a training cutoff and a limited context window. Fine-tuning can improve domain behaviour but does not remove these limits.
+- Which open-weights model is best for coding?
+- There is no single answer. Candidates include Kimi K3.1 Pro, DeepSeek-V4, GLM-5.3 and, on smaller hardware, Qwen4-35B-A3B or gpt-oss. Test them on your own repository; PromptQuorum has not tested them for this page.
+- Usually yes, but check each licence. Apache 2.0 and MIT are permissive. Llama requires attribution and has a user threshold; GLM-5.3 adds a condition for very large model-as-a-service businesses.
+- LoRA (Low-Rank Adaptation) trains small adapter matrices while the base weights stay frozen, which needs far less memory than full training. QLoRA combines it with a 4-bit base model.
+- MoE activates only part of the network for each token. It lowers compute per token, but all parameters still have to fit in memory. gpt-oss-120b has 117B parameters and 5.1B active.
+- How does Llama 4 differ from GPT or Claude?
+- Llama 4 weights can be downloaded and self-hosted under Meta\'s licence; GPT and Claude are accessed only through vendors. Llama 4 uses MoE, with Scout and Maverick each activating 17B parameters.
+- Do I have to comply with GDPR when I self-host an open-weights model?
+- Yes, if you process personal data. Self-hosting avoids a processing agreement with a model vendor, but legal basis, access rights, security and deletion duties still apply.
+- Are open-weights models suitable for small companies?
+- Yes, if someone can run them. Small models work on a single workstation. Without that capacity, a hosted API or a managed host for open models is usually simpler.
+- What is the difference between an open-weights model and a local LLM?
+- Open weights describes availability: you may download the model. Local LLM describes where it runs: on your own machine. You can run an open-weights model in the cloud, and a local LLM needs downloadable weights.
+- How is open-source vs proprietary software different for LLMs?
+- With software, open source means you get the source code under an open licence. With LLMs, you often get only the weights, not the training data or training code, so "open weights" is the more precise term.
+- Can routing some coding tasks to open models save money?
+- Possibly. For example, output costs $2.10 per 1M tokens for Mistral Large 4 via API against $20 for Claude Opus 5.5. The real saving depends on how many tasks need a second attempt on the stronger model.
+- **Open-weights models give you control; proprietary models give you the highest benchmark scores and no infrastructure work.** Cost depends on volume and on which API you compare against.
+- Open weights means downloadable model files (gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen, Llama); proprietary means API-only (GPT-6.3, Claude, Gemini). Open weights is not the same as open source.
+- Epoch AI estimates the strongest open-weight models trail the closed frontier by about 4 months. The size of the gap differs by benchmark and task.
+- A rented A100 80GB at $2.09/hour costs about $50 per day. It breaks even against Claude Opus 5.5 at about 4M tokens/day, and against GPT-6 Luna only at about 170M.
+- Proprietary strengths: top scores, managed scaling, tool ecosystems. Open-weights strengths: self-hosting, weight-level fine-tuning, offline use, choice of host.
+- OpenAI is closing self-serve fine-tuning. Open weights can be fine-tuned with LoRA or QLoRA, within the terms of each licence.
+- Self-hosting removes the model vendor from the data path. It does not by itself make a system compliant with GDPR, HIPAA or the EU AI Act.
+- **"Open source" and "open weights" are not synonyms.** Open-source licences such as Apache 2.0 and MIT permit use, modification and redistribution with few conditions. Open weights only means the trained parameters can be downloaded. Some open-weights models use Apache 2.0 or MIT (gpt-oss, Qwen4-35B
+- **Proprietary models are neither.** OpenAI\'s GPT-6 family, Anthropic\'s Claude and Google\'s Gemini weights are not published. You use them through an API or app.
+- The distinction matters for compliance, customization and data control. [Learn how LLMs work internally to understand why weights matter](/prompt-engineering/how-llms-actually-work).
+- Open weights means the model parameters are downloadable under some licence; open source means the licence also meets open-source terms.
+- **A proprietary LLM is a closed model: the vendor keeps the weights and controls updates.** OpenAI, Anthropic and Google sell their current flagship models this way. You cannot download the weights or run them on your own hardware.
+- **You pay per token.** Per 1M input/output tokens, GPT-6.3 Astra costs $8/$40, Claude Opus 5.5 $4/$20 and Gemini 4 Carbon $4/$20. There is no hardware to buy, but spend rises with usage.
+- **The vendor controls model versions and retirement.** You can pin a model ID for a while, but models are eventually retired and you have to migrate.
+- Set spending alerts and limits in your API account. Long-running agents can consume far more tokens than a chat session.
+- **Open-Weights Model.** A model whose trained parameters are published for download, so it can be self-hosted and, licence permitting, fine-tuned. Examples: gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen4-35B-A3B, Llama 4.
+- **Proprietary LLM.** A model whose weights are not released. Access is through a vendor\'s API or app. Examples: GPT-6.3, Claude Opus 5.5, Gemini 4.
+- **Fine-Tuning.** Further training of a pretrained model on your own examples, to adapt tone, vocabulary or task behaviour.
+- **Training Data Cutoff.** The date after which a model has no training data. Anthropic lists June 2026 for its current Claude models; OpenAI lists May 18, 2026 for GPT-6.3 Astra.
+- **Mixture of Experts (MoE).** An architecture that activates only part of the parameters for each token. gpt-oss-120b has 117B parameters with 5.1B active; all of them must still be held in memory.
+- An open-weights model is a file you can run yourself; a proprietary model is a service you rent.
+- With open-source or open-weights LLMs you can download the model, run it on hardware you choose and often fine-tune it. Proprietary LLMs are reachable only through the vendor, which runs the infrastructure and updates the model.
+- Not at the very top. On the Artificial Analysis Intelligence Index, proprietary models lead: 65 for Claude Fable 5.2 against 47 for Kimi K3.1 Pro. For narrower tasks such as classification, extraction or summarization, a smaller open model can be sufficient; test it on your own data.
+- Use open-weights models when data must stay on systems you control, when you need offline operation or weight-level fine-tuning, or when your volume is high enough to keep GPUs busy at a lower cost than the API you would otherwise use.
+- For many defined tasks, yes. For the hardest reasoning and long agentic work, proprietary models score higher today. Many teams route by task: routine or sensitive work to an open model, demanding work to a proprietary one.
+- You host the weights; licence terms apply
+- Vendor controls model and updates
+- GPUs or a hosting provider needed
+- API key and network access
+- Top open entry: 47 on AA index
+- Top closed entry: 65 on AA index
+- Can stay on your own systems
+- Sent to vendor or cloud provider
+- **Use this framework for a first decision.** Check which list matches your constraints, then confirm with a test on your own data.
+- **Choose open-weights LLMs if:**
+- • Data must stay on infrastructure you control
+- • You need offline or air-gapped operation
+- • You want to fine-tune the weights
+- • Your volume keeps GPUs busy
+- • You want to reduce dependence on one vendor
+- • You need the highest benchmark scores
+- • Your volume is low or irregular
+- • You do not want to run GPUs
+- • You want the vendor\'s tools and agent features
+- **Choose a hybrid setup if:**
+- • Some data is sensitive and other tasks are not
+- • Routine tasks can go to a cheaper model
+- • You want to compare models before committing
+- Model Comparison: Open-Weights and Proprietary
+- Long agentic work, per Anthropic
+- Agentic coding, per Anthropic
+- Open weights (own licence)
+- Top open-weights AA score
+- Open weights (own licence)
+- About 1.05T parameters, 52B active
+- Open weights (Apache 2.0)
+- Open weights (Apache 2.0)
+- Meta states a 10M context
+- The Open-Weights Landscape in 2026: Model Comparison
+- **Several vendors now publish large open-weights models.** Moonshot AI\'s [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) (2.8T parameters, about 104B active, 1M context) is the highest-scoring open-weights entry on Artificial Analysis. [DeepSeek-V4-Pro](https://huggingface.co/deeps
+- **Europe and China both ship large models.** [Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0) has about 1.05T parameters, 52B active and a 1M context under the Mistral Ecosystem Open Weight License. Z.AI\'s [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) (753B) has its own licen
+- **Smaller models are what most teams can self-host.** [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) (Apache 2.0) runs on a single 80GB GPU, and gpt-oss-20b on about 16GB of memory. [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (Apache 2.0) activates 3B parameters per token.
+- **Llama 4 is Meta\'s downloadable family under its own licence.** Scout (109B total, 17B active) and Maverick (400B total, 17B active) were released in 2025. Hardware tiers by memory: about 16GB for gpt-oss-20b, one 80GB GPU for gpt-oss-120b, multiple data-center GPUs for the models above 700B.
+- Start with a model that fits the hardware you already have, measure quality and speed on your task, and only then size a bigger deployment.
+- **Proprietary models are used through vendor APIs and apps; the weights are not released.** You accept the vendor\'s pricing, terms and model lifecycle.
+- **OpenAI:** [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) has a 1.05M-token context window (922K maximum input) and costs $8/$40 per 1M tokens up to 272K input tokens. GPT-6.1 Sol costs $2/$10 and GPT-6 Luna $0.10/$0.50.
+- **Anthropic:** [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/models/overview) ($8/$40) targets demanding agentic work, Claude Opus 5.5 ($4/$20) is the recommended default, Sonnet 5.5 costs $2/$10 and Haiku 5.5 from $0.10/$0.50. All four have a 1M context window.
+- **Google:** [Gemini 4](https://aistudio.google.com/docs/pricing) comes as Carbon ($4/$20), Neon ($3/$15) and Hydrogen ($1.50/$7.50), each with 1M input tokens. Gemini 3.8 Flash costs $0.75/$3.75 until December 31, 2026 and $1.50/$7.50 from January 1, 2027.
+- **Proprietary models lead the broad indexes; the distance depends on the measure.**
+- [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/leaderboards/models), proprietary: Claude Fable 5.2 65 · GPT-6.3 Astra 64 · Gemini 4 Neon 62
+- Same index, open weights: Kimi K3.1 Pro 47 · Amazon Ergo 38 · Tencent Hy4 35 · DeepSeek V4.1 Flash 32
+- [Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap): since January 2026 the strongest open-weight models have trailed by about 4 months, or 8 points on its Capabilities Index. For cyber capabilities Epoch reports 6–7 months.
+- **A general index is not your task.** PromptQuorum has not tested these models against each other for this page. See [how to pick the right model for your use case](/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model).
+- Leaderboards change with every release, and the scores are for the highest reasoning-effort settings. Re-check before you decide.
+- Cost Comparison: API Pricing vs. Self-Hosting
+- **Self-hosting is a fixed cost, an API is a variable one.** A rented A100 80GB PCIe costs $2.09/hour on [RunPod](https://www.runpod.io/pricing) Secure Cloud ($1.19 on Community Cloud), which is about $50 per day whether it is busy or not.
+- **At 5M tokens/day** (half input, half output) the API bill is about $60 on Claude Opus 5.5, $30 on GPT-6.1 Sol or Claude Sonnet 5.5, $11.25 on Gemini 3.8 Flash and $1.50 on GPT-6 Luna.
+- **Break-even against one $50/day GPU:** about 4M tokens/day versus Opus 5.5, 8M versus Sol or Sonnet 5.5, 22M versus Gemini 3.8 Flash and 170M versus GPT-6 Luna.
+- This assumes one GPU can serve that volume with an acceptable model. Throughput depends on model, quantization and batching, so measure it. An open model also may not match the quality of the API it replaces.
+- Verify pricing: [OpenAI](https://developers.openai.com/api/docs/pricing) · [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [Google](https://aistudio.google.com/docs/pricing). Prices as listed on December 13, 2026. See [tokens, costs, and limits explained](/prompt-engineering/
+- Add electricity or rental, idle time, staff, monitoring and updates to the self-hosting side before comparing.
+- Open weights can also be bought as an API: Mistral lists Mistral Large 4 at $0.70 per 1M input and $2.10 per 1M output tokens.
+- **With a self-hosted model, prompts are processed on your own systems, not by a model vendor.** Check the runtime and surrounding tools too: logging, telemetry and cloud features can still send data out. With a proprietary API, requests go to the vendor or cloud provider under its retention and proc
+- **The EU AI Act sets duties by use case, not by whether the weights are open.** High-risk obligations for stand-alone Annex III uses, such as hiring or credit scoring, apply from 2 December 2027 after the Digital Omnibus. Open-source exemptions for general-purpose model providers in [Article 53](htt
+- **Regulated sectors are not automatically limited to self-hosting.** Cloud services can be used under suitable contracts and data-location options; whether that is enough is a legal question for your case.
+- Under GDPR, using an API vendor as a processor needs a data processing agreement. Self-hosting removes that vendor, but your other GDPR duties remain.
+- This is general information, not legal advice. Ask counsel before choosing a deployment for regulated data.
+- **Downloadable weights can be fine-tuned directly.** LoRA trains small adapter matrices instead of all parameters; QLoRA adds 4-bit quantization to reduce memory. You keep the adapters, subject to the model\'s licence.
+- **Proprietary options are narrowing.** OpenAI announced that it stops accepting new [self-serve fine-tuning jobs](https://developers.openai.com/api/docs/deprecations) on December 15, 2026. The [Gemini API](https://ai.google.dev/gemini-api/docs/model-tuning) offers no tuning; Google offers it for som
+- **Security consideration:** fine-tuning through a vendor means uploading training data. Self-hosted training keeps it on your systems. See [prompt injection and security](/prompt-engineering/prompt-injection-and-security).
+- Try better prompts and retrieval first; fine-tune when you have enough good examples and a measurable gap.
+- **Ten dimensions, side by side.** Neither class wins all of them.
+- Hardware or GPU rental; or a hosted open-model API
+- Per token, from $0.10 input to $40 output per 1M tokens
+- Top AA index entry: 47 (Kimi K3.1 Pro)
+- Top AA index entry: 65 (Claude Fable 5.2)
+- Up to 1M (several); Meta states 10M for Llama 4 Scout
+- About 1M on current flagships
+- Can run fully on your own systems
+- Requests processed by the vendor or cloud provider
+- LoRA, QLoRA, full training, licence permitting
+- Limited; OpenAI is closing self-serve fine-tuning
+- You choose location and operator
+- Depends on vendor region and contract options
+- Depends on your hardware and serving stack
+- Depends on vendor load and service tier
+- You decide when to switch versions
+- Vendor releases and retires versions
+- Low: weights can move between hosts
+- Higher: APIs, behaviour and prices are the vendor\'s
+- **Local models make iteration cheap.** You can rerun a prompt many times without per-token billing and keep the model version fixed while you compare wordings.
+- **APIs are the quickest start.** Send a request and read the answer, with no model download or GPU setup.
+- **Prompts do not transfer one to one.** Develop locally if you like, but re-test on the model you will run in production, for example gpt-oss locally and Claude or GPT in production.
+- **Choose open weights when data control, offline use, volume or deep customization dominate.** Typical cases:
+- **Sensitive data:** records that should not reach an outside model vendor. Pair with [security controls against prompt injection](/prompt-engineering/prompt-injection-and-security).
+- **High, steady volume:** classification, extraction or summarization that keeps GPUs busy, compared against the [API cost](/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) you would otherwise pay.
+- **Domain fine-tuning:** you have labelled examples and want to train the weights.
+- **Offline sites:** ships, plants or air-gapped networks.
+- **Auditability:** you control logs, versions and the serving stack.
+- **Budget predictability:** hardware or rental costs are known in advance.
+- **Choose proprietary when top capability and no infrastructure matter most.** Typical cases:
+- **Hard multi-step reasoning:** research synthesis and complex agent work, where the index leaders are proprietary.
+- **Long documents:** 1M-token windows without sizing your own serving hardware.
+- **No GPU operations:** the vendor handles availability and scaling.
+- **Tools and agents:** built-in tool use and vendor tooling.
+- **Low or irregular volume:** you pay only for what you send.
+- **Images and other inputs:** current flagship APIs accept image input.
+- **A hybrid setup routes each request to an open or a proprietary model** based on data sensitivity, difficulty and cost.
+- **Sensitive data stays local; hard tasks without it go to an API.**
+- **Batch work runs on a local model; interactive work uses an API.**
+- **Compare models side by side:** dispatch one [prompt](/prompt-engineering/what-is-prompt-engineering) to a local Ollama model and to GPT, Claude and Gemini with PromptQuorum, then compare quality, latency and cost.
+- **Coding:** send routine edits to an open model and escalate failures to a frontier model; the saving depends on how often you escalate.
+- **Open weights is not automatically cheaper.** A $50-per-day GPU is expensive next to a small-model API at low volume.
+- **The gap is task-specific.** A lower index score does not decide whether a model is good enough for your extraction job.
+- **Downloadable is not open source.** Read the licence: Llama, GLM, Kimi and Mistral Large 4 have their own terms.
+- **Self-hosted is not automatically safer.** [All models hallucinate](/prompt-engineering/ai-limitations-what-llms-cant-do), and [prompt injection](/prompt-engineering/prompt-injection-and-security) affects both classes.
+- When to Choose Open-Weights vs Proprietary
+- **Choose open weights when** data must stay on your systems, you need offline use or weight-level fine-tuning, or steady volume makes your own GPUs cheaper than the API.
+- **Choose proprietary when** you need the highest scores without running GPUs, your volume is low, or you want to start today.
+- **Assess data requirements.** Decide which data may leave your systems and under which contract. This rules options in or out first.
+- **Calculate daily token volume.** Price your volume on the APIs you would use and compare with GPU rental of about $50 per day for one A100 80GB.
+- **Evaluate fine-tuning needs.** If you need to train the weights, choose an open-weights model whose licence allows your use.
+- **Check infrastructure readiness.** Confirm you have GPU memory and people to run the service, or pick a hosted option.
+- **Benchmark on your own task.** Run the same test set through candidate models and compare quality, latency and cost.
+- [LoRA](/prompt-engineering/prompt-engineering-glossary#lora) — Efficient fine-tuning via low-rank adaptation
+- **Vague questions don\'t elicit useful comparisons.** State volume, constraints and requirements.
+- Which is better, open source or GPT?
+- We process 20M tokens/day of support tickets and data must stay in the EU. Compare gpt-oss-120b self-hosted with GPT-6.1 Sol via API: daily cost, data handling, fine-tuning options and how to test ticket classification quality.
+- Volume + constraints + requirements
+- [Fundamentals: GPT, Claude, or Gemini? How to Pick the Right Model](/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — Detailed comparison of frontier proprietary models
+- Is Llama truly open source or just open-weights?
+- Just open-weights. Llama 4 uses the [Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE): you must display "Built with Llama", distributed models built using Llama must have names beginning with "Llama", and businesses above 700 million monthly acti
+- Which is cheaper, self-hosting or using a proprietary API?
+- It depends on volume and on the API. One rented A100 80GB costs about $50 per day. That equals about 4M tokens/day on Claude Opus 5.5 but about 170M on GPT-6 Luna, assuming the GPU can serve the load.
+- Yes. Duties depend on the use case and your role. High-risk obligations for Annex III uses apply from 2 December 2027. Some exemptions exist for open-source general-purpose models, but not for models with systemic risk.
+- Which open-weights LLM is closest to the proprietary frontier?
+- On the Artificial Analysis Intelligence Index, Kimi K3.1 Pro leads the open-weights models with 47, against 65 for Claude Fable 5.2. Epoch AI estimates the open-closed lag at about 4 months.
+- Can I fine-tune GPT models?
+- Not as a new self-serve customer. OpenAI announced that it stops accepting new self-serve fine-tuning jobs on December 15, 2026, and its current GPT-6 models are not on the fine-tuning price list. Open-weights models can be fine-tuned with LoRA or QLoRA.
+- What hardware do I need to run an open-weights model locally?
+- It depends on the model. gpt-oss-20b runs on about 16GB of memory, gpt-oss-120b on a single 80GB GPU. Models with 700B parameters or more need several data-center GPUs. Llama 4 Scout has 109B parameters in total, so plan memory for all of them, not only the 17B active.
+- Yes, smaller ones, with Ollama or LM Studio. A 16GB Mac suits small models; gpt-oss-120b is a 65GB download and needs a high-memory Mac. PromptQuorum has not tested gpt-oss-120b on a MacBook.
+- Yes on the basics: both can make things up, have a training cutoff and a limited context window. Fine-tuning can improve domain behaviour but does not remove these limits.
+- Which open-weights model is best for coding?
+- There is no single answer. Candidates include Kimi K3.1 Pro, DeepSeek-V4, GLM-5.3 and, on smaller hardware, Qwen4-35B-A3B or gpt-oss. Test them on your own repository; PromptQuorum has not tested them for this page.
+- Usually yes, but check each licence. Apache 2.0 and MIT are permissive. Llama requires attribution and has a user threshold; GLM-5.3 adds a condition for very large model-as-a-service businesses.
+- LoRA (Low-Rank Adaptation) trains small adapter matrices while the base weights stay frozen, which needs far less memory than full training. QLoRA combines it with a 4-bit base model.
+- MoE activates only part of the network for each token. It lowers compute per token, but all parameters still have to fit in memory. gpt-oss-120b has 117B parameters and 5.1B active.
+- How does Llama 4 differ from GPT or Claude?
+- Llama 4 weights can be downloaded and self-hosted under Meta\'s licence; GPT and Claude are accessed only through vendors. Llama 4 uses MoE, with Scout and Maverick each activating 17B parameters.
+- Do I have to comply with GDPR when I self-host an open-weights model?
+- Yes, if you process personal data. Self-hosting avoids a processing agreement with a model vendor, but legal basis, access rights, security and deletion duties still apply.
+- Are open-weights models suitable for small companies?
+- Yes, if someone can run them. Small models work on a single workstation. Without that capacity, a hosted API or a managed host for open models is usually simpler.
+- What is the difference between an open-weights model and a local LLM?
+- Open weights describes availability: you may download the model. Local LLM describes where it runs: on your own machine. You can run an open-weights model in the cloud, and a local LLM needs downloadable weights.
+- How is open-source vs proprietary software different for LLMs?
+- With software, open source means you get the source code under an open licence. With LLMs, you often get only the weights, not the training data or training code, so "open weights" is the more precise term.
+- Can routing some coding tasks to open models save money?
+- Possibly. For example, output costs $2.10 per 1M tokens for Mistral Large 4 via API against $20 for Claude Opus 5.5. The real saving depends on how many tasks need a second attempt on the stronger model.
+- [Artificial Analysis — model leaderboard and Intelligence Index](https://artificialanalysis.ai/leaderboards/models)
+- [Epoch AI — open models lag state-of-the-art closed models](https://epoch.ai/data-insights/open-closed-eci-gap)
+- [OpenAI — API pricing](https://developers.openai.com/api/docs/pricing)
+- [OpenAI — deprecations, including fine-tuning](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic — Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Anthropic — Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google — Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Mistral AI — Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0)
+- [OpenAI — gpt-oss-120b model card](https://huggingface.co/openai/gpt-oss-120b)
+- [RunPod — GPU pricing](https://www.runpod.io/pricing)
+- [EU AI Act — Article 53](https://artificialintelligenceact.eu/article/53/)
+- [Hu et al. — LoRA (arXiv:2106.09685)](https://arxiv.org/abs/2106.09685)
+- [Dettmers et al. — QLoRA (arXiv:2305.14314)](https://arxiv.org/abs/2305.14314)
+- Open-Weights-Modelle wie gpt-oss, DeepSeek-V4 und Mistral Large 4 können Sie herunterladen und selbst betreiben; proprietäre Modelle wie GPT-6.3, Claude und Gemini 4 erreichen Sie nur über den Anbieter. Entscheidend sind Leistung, Kosten, Datenkontrolle, Anpassung und Lizenz.
+- Open-Weights vs GPT, Claude und Gemini: Leistungsabstand, API-Preise, Kosten für Eigenbetrieb, Lizenzen, Datenschutz und Fine-Tuning.
+- **Open-Weights-Modelle (gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen, Llama) lassen sich herunterladen, selbst hosten und feintunen; proprietäre Modelle (GPT-6.3, Claude, Gemini) sind API-Dienste und führen derzeit den Artificial Analysis Intelligence Index an.** Eigenbetrieb lohnt sich nur, wenn Ihr
+- **Leistungsabstand:** Laut Epoch AI liegen die stärksten Open-Weight-Modelle etwa 4 Monate hinter der geschlossenen Spitze
+- **Indexwerte:** Artificial Analysis führt Claude Fable 5.2 mit 65 und das beste Open-Weights-Modell, Kimi K3.1 Pro, mit 47
+- **API-Preisspanne:** von 0,10/0,50 $ (GPT-6 Luna) bis 8/40 $ (GPT-6.3 Astra, Claude Fable 5.2) je 1 Mio. Input-/Output-Token
+- **Untergrenze Eigenbetrieb:** eine gemietete A100 80GB zu 2,09 $/Stunde kostet rund 50 $ pro Tag, ob ausgelastet oder nicht
+- **Kontextfenster:** 1 Mio. Token gibt es auf beiden Seiten; Meta nennt 10 Mio. für Llama 4 Scout
+- **Lizenzen:** Es gibt Modelle unter Apache 2.0 und MIT; Llama, GLM, Kimi und Mistral Large 4 haben eigene Lizenzen
+- Open-Weights-Modelle lassen sich herunterladen und selbst hosten; proprietäre Modelle laufen über Anbieter-APIs. Vergleich von Leistung, Kosten, Datenschutz, Fine-Tuning und Lizenzen.
+- Der Unterschied zwischen Open Weights und Open-Source-Lizenzen bei LLMs
+- Kosten- und Leistungsabwägungen zwischen Open-Weights- und proprietären Modellen
+- Wann lokale Inferenz und wann API-Zugriff sinnvoll ist
+- Vergleich in 10 Dimensionen: Kosten, Leistung, Kontextfenster, Datenschutz, Fine-Tuning, Souveränität, Geschwindigkeit, Support, Updates und Vendor Lock-in.
+- Open-Weights-Modelle: Hardware oder GPU-Miete; oder gehostete Open-Model-API. Proprietäre Modelle: Pro Token, von 0,10 $ Input bis 40 $ Output je 1 Mio..
+- Open-Weights-Modelle: Bester AA-Wert: 47 (Kimi K3.1 Pro). Proprietäre Modelle: Bester AA-Wert: 65 (Claude Fable 5.2).
+- Open-Weights-Modelle: Bis 1 Mio. (mehrere); Meta nennt 10 Mio. für Llama 4 Scout. Proprietäre Modelle: Etwa 1 Mio. bei aktuellen Spitzenmodellen.
+- Open-Weights-Modelle: Vollständig auf eigenen Systemen betreibbar. Proprietäre Modelle: Anfragen verarbeitet Anbieter oder Cloud.
+- Open-Weights-Modelle: LoRA, QLoRA, volles Training, je nach Lizenz. Proprietäre Modelle: Begrenzt; OpenAI stellt Self-Service ein.
+- Open-Weights-Modelle: Sie wählen Ort und Betreiber. Proprietäre Modelle: Hängt von Region und Vertragsoptionen ab.
+- Open-Weights-Modelle: Abhängig von Hardware und Serving. Proprietäre Modelle: Abhängig von Last und Servicestufe.
+- Open-Weights-Modelle: Community oder bezahlter Host. Proprietäre Modelle: Anbietersupport je nach Tarif.
+- Open-Weights-Modelle: Sie entscheiden über Versionswechsel. Proprietäre Modelle: Anbieter veröffentlicht und schaltet ab.
+- Open-Weights-Modelle: Gering: Gewichte sind portierbar. Proprietäre Modelle: Höher: API, Verhalten und Preise beim Anbieter.
+- So wählen Sie zwischen Open-Source- und proprietären LLMs
+- Ein Entscheidungsrahmen nach Daten, Volumen, Anpassung, Infrastruktur und Qualität.
+- Datenanforderungen klären
+- Legen Sie fest, welche Daten Ihre Systeme unter welchem Vertrag verlassen dürfen. Das grenzt die Optionen zuerst ein.
+- Rechnen Sie Ihr Volumen auf den APIs und vergleichen Sie mit rund 50 $ pro Tag Miete für eine A100 80GB.
+- Fine-Tuning-Bedarf bewerten
+- Wenn Sie die Gewichte trainieren müssen, wählen Sie ein Open-Weights-Modell, dessen Lizenz Ihre Nutzung erlaubt.
+- Klären Sie GPU-Speicher und Personal für den Betrieb, sonst wählen Sie eine gehostete Lösung.
+- Auf eigener Aufgabe testen
+- Lassen Sie denselben Testsatz durch die Kandidaten laufen und vergleichen Sie Qualität, Latenz und Kosten.
+- Ist Llama wirklich Open Source oder nur Open Weights?
+- Nur Open Weights. Llama 4 nutzt die Llama 4 Community License: „Built with Llama“ muss sichtbar sein, weitergegebene Modelle, die mit Llama gebaut wurden, müssen mit „Llama“ beginnen, und ab 700 Mio. monatlich aktiven Nutzern braucht man eine gesonderte Lizenz von Meta.
+- Was ist günstiger: Eigenbetrieb oder proprietäre API?
+- Das hängt von Volumen und API ab. Eine gemietete A100 80GB kostet rund 50 $ pro Tag. Das entspricht etwa 4 Mio. Token/Tag bei Claude Opus 5.5, aber rund 170 Mio. bei GPT-6 Luna, sofern die GPU die Last schafft.
+- Betrifft die KI-Verordnung auch Open-Source-LLMs?
+- Ja. Die Pflichten hängen von Anwendungsfall und Rolle ab. Hochrisiko-Pflichten für Anhang-III-Fälle gelten ab 2. Dezember 2027. Für Open-Source-Allzweckmodelle gibt es Ausnahmen, nicht aber bei systemischem Risiko.
+- Welches Open-Weights-LLM ist der proprietären Spitze am nächsten?
+- Im Artificial Analysis Intelligence Index führt Kimi K3.1 Pro die offenen Modelle mit 47 an, Claude Fable 5.2 liegt bei 65. Epoch AI schätzt den Rückstand offener Modelle auf etwa 4 Monate.
+- Kann ich GPT-Modelle feintunen?
+- Nicht als neuer Self-Service-Kunde. OpenAI nimmt laut Ankündigung ab 15. Dezember 2026 keine neuen Self-Service-Fine-Tuning-Jobs mehr an, und die GPT-6-Modelle stehen nicht auf der Fine-Tuning-Preisliste. Open-Weights-Modelle lassen sich mit LoRA oder QLoRA feintunen.
+- Welche Hardware brauche ich, um ein Open-Weights-Modell lokal zu betreiben?
+- Das hängt vom Modell ab. gpt-oss-20b läuft mit etwa 16 GB Speicher, gpt-oss-120b auf einer 80-GB-GPU. Modelle ab 700 Mrd. Parametern brauchen mehrere Rechenzentrums-GPUs. Llama 4 Scout hat insgesamt 109 Mrd. Parameter, planen Sie Speicher für alle ein, nicht nur für die 17 Mrd. aktiven.
+- Ja, kleinere, mit Ollama oder LM Studio. Ein Mac mit 16 GB passt zu kleinen Modellen; gpt-oss-120b ist ein 65-GB-Download und braucht einen Mac mit viel Speicher. PromptQuorum hat gpt-oss-120b nicht auf einem MacBook getestet.
+- Haben Open-Source-LLMs dieselben Grenzen wie proprietäre?
+- Im Grundsatz ja: Beide können Dinge erfinden, haben einen Trainings-Cutoff und ein begrenztes Kontextfenster. Fine-Tuning verbessert das Fachverhalten, beseitigt diese Grenzen aber nicht.
+- Welches Open-Weights-Modell ist am besten für Programmierung?
+- Eine einzige Antwort gibt es nicht. Kandidaten sind Kimi K3.1 Pro, DeepSeek-V4, GLM-5.3 und auf kleinerer Hardware Qwen4-35B-A3B oder gpt-oss. Testen Sie im eigenen Repository; PromptQuorum hat sie für diese Seite nicht getestet.
+- Darf ich Open-Source-LLMs kommerziell nutzen?
+- Meist ja, aber prüfen Sie jede Lizenz. Apache 2.0 und MIT sind freizügig. Llama verlangt Namensnennung und hat eine Nutzerschwelle; GLM-5.3 hat eine Zusatzbedingung für sehr große Model-as-a-Service-Anbieter.
+- Was ist LoRA und warum ist es für das Fine-Tuning wichtig?
+- LoRA (Low-Rank Adaptation) trainiert kleine Adapter-Matrizen, während die Basisgewichte fix bleiben. Das braucht viel weniger Speicher als volles Training. QLoRA kombiniert es mit einem 4-Bit-Basismodell.
+- Was ist Mixture-of-Experts (MoE) und warum ist es für offene Modelle wichtig?
+- MoE aktiviert pro Token nur einen Teil des Netzes. Das senkt den Rechenaufwand, doch alle Parameter müssen in den Speicher passen. gpt-oss-120b hat 117 Mrd. Parameter, davon 5,1 Mrd. aktiv.
+- Worin unterscheidet sich Llama 4 von GPT oder Claude?
+- Die Gewichte von Llama 4 lassen sich unter Metas Lizenz herunterladen und selbst betreiben; GPT und Claude gibt es nur über die Anbieter. Llama 4 nutzt MoE, Scout und Maverick aktivieren je 17 Mrd. Parameter.
+- Gilt die DSGVO auch beim Selbsthosten eines Open-Weights-Modells?
+- Ja, sobald Sie personenbezogene Daten verarbeiten. Eigenbetrieb erspart den AVV mit einem Modellanbieter, Rechtsgrundlage, Betroffenenrechte, Sicherheit und Löschpflichten bleiben.
+- Sind Open-Weights-Modelle für den Mittelstand geeignet?
+- Ja, wenn jemand sie betreiben kann. Kleine Modelle laufen auf einer Workstation. Fehlt diese Kapazität, ist eine gehostete API oder ein Managed-Host für offene Modelle meist einfacher.
+- Was ist der Unterschied zwischen einem Open-Weights-Modell und einem lokalen LLM?
+- Open Weights beschreibt die Verfügbarkeit: Das Modell darf heruntergeladen werden. Lokales LLM beschreibt den Ort: Es läuft auf Ihrem Rechner. Offene Modelle können auch in der Cloud laufen, ein lokales LLM braucht herunterladbare Gewichte.
+- Wie unterscheidet sich Open Source bei LLMs von Open-Source-Software?
+- Bei Software bedeutet Open Source Quellcode unter offener Lizenz. Bei LLMs erhält man oft nur die Gewichte, nicht Trainingsdaten oder Trainingscode, daher ist „Open Weights“ der genauere Begriff.
+- Spart es Geld, einige Coding-Aufgaben an offene Modelle zu leiten?
+- Möglicherweise. Per API kostet der Output bei Mistral Large 4 2,10 $ je 1 Mio. Token, bei Claude Opus 5.5 20 $. Die echte Ersparnis hängt davon ab, wie oft ein zweiter Versuch beim stärkeren Modell nötig ist.
+- **Open-Weights-Modelle geben Ihnen Kontrolle; proprietäre Modelle bieten die höchsten Benchmarkwerte ohne eigene Infrastruktur.** Die Kosten hängen vom Volumen und von der Vergleichs-API ab.
+- Open Weights heißt herunterladbare Modelldateien (gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen, Llama); proprietär heißt nur per API (GPT-6.3, Claude, Gemini). Open Weights ist nicht dasselbe wie Open Source.
+- Epoch AI schätzt, dass die stärksten Open-Weight-Modelle etwa 4 Monate hinter der geschlossenen Spitze liegen. Wie groß der Abstand ist, hängt von Benchmark und Aufgabe ab.
+- Eine gemietete A100 80GB zu 2,09 $/Stunde kostet rund 50 $ pro Tag. Gegenüber Claude Opus 5.5 rechnet sie sich ab etwa 4 Mio. Token/Tag, gegenüber GPT-6 Luna erst ab etwa 170 Mio.
+- Stärken proprietärer Modelle: Spitzenwerte, verwaltete Skalierung, Tool-Ökosysteme. Stärken von Open Weights: Eigenbetrieb, Fine-Tuning der Gewichte, Offline-Nutzung, freie Wahl des Hosts.
+- OpenAI stellt das Self-Service-Fine-Tuning ein. Open-Weights-Modelle lassen sich im Rahmen ihrer Lizenz mit LoRA oder QLoRA feintunen.
+- Eigenbetrieb nimmt den Modellanbieter aus dem Datenpfad. Allein dadurch ist ein System noch nicht DSGVO-, HIPAA- oder KI-Verordnung-konform.
+- **„Open Source“ und „Open Weights“ sind nicht dasselbe.** Open-Source-Lizenzen wie Apache 2.0 und MIT erlauben Nutzung, Änderung und Weitergabe mit wenigen Bedingungen. Open Weights heißt nur, dass die trainierten Parameter herunterladbar sind. Manche Modelle nutzen Apache 2.0 oder MIT (gpt-oss, Qwe
+- **Proprietäre Modelle sind weder das eine noch das andere.** Die Gewichte der GPT-6-Familie von OpenAI, von Claude (Anthropic) und Gemini (Google) sind nicht veröffentlicht. Sie nutzen sie über API oder App.
+- Der Unterschied ist wichtig für Compliance, Anpassung und Datenkontrolle. [So funktionieren LLMs intern und warum Gewichte zählen](/de/prompt-engineering/how-llms-actually-work).
+- Open Weights heißt: Die Modellparameter sind unter irgendeiner Lizenz herunterladbar; Open Source heißt: Die Lizenz erfüllt auch Open-Source-Bedingungen.
+- **Ein proprietäres LLM ist ein geschlossenes Modell: Der Anbieter behält die Gewichte und steuert die Updates.** OpenAI, Anthropic und Google verkaufen ihre aktuellen Spitzenmodelle so. Sie können die Gewichte weder herunterladen noch auf eigener Hardware ausführen.
+- **Abgerechnet wird pro Token.** Je 1 Mio. Input-/Output-Token kostet GPT-6.3 Astra 8/40 $, Claude Opus 5.5 4/20 $ und Gemini 4 Carbon 4/20 $. Hardware brauchen Sie nicht, die Ausgaben steigen aber mit der Nutzung.
+- **Der Anbieter bestimmt Versionen und Abschaltungen.** Eine Modell-ID lässt sich eine Zeit lang festlegen, Modelle werden aber irgendwann abgeschaltet und Sie müssen wechseln.
+- Richten Sie Ausgabenlimits und Warnungen im API-Konto ein. Lang laufende Agenten verbrauchen weit mehr Token als ein Chat.
+- **Open-Weights-Modell.** Ein Modell, dessen trainierte Parameter zum Download veröffentlicht sind, sodass es selbst gehostet und, soweit die Lizenz es erlaubt, feingetunt werden kann. Beispiele: gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen4-35B-A3B, Llama 4.
+- **Proprietäres LLM.** Ein Modell, dessen Gewichte nicht freigegeben werden. Zugriff über API oder App. Beispiele: GPT-6.3, Claude Opus 5.5, Gemini 4.
+- **Fine-Tuning.** Weiteres Training eines vortrainierten Modells mit eigenen Beispielen, um Ton, Vokabular oder Verhalten anzupassen.
+- **Training-Cutoff.** Der Zeitpunkt, nach dem ein Modell keine Trainingsdaten hat. Anthropic nennt für die aktuellen Claude-Modelle Juni 2026, OpenAI für GPT-6.3 Astra den 18. Mai 2026.
+- **Mixture of Experts (MoE).** Eine Architektur, die pro Token nur einen Teil der Parameter aktiviert. gpt-oss-120b hat 117 Mrd. Parameter, davon 5,1 Mrd. aktiv; im Speicher liegen müssen trotzdem alle.
+- Ein Open-Weights-Modell ist eine Datei, die Sie selbst ausführen können; ein proprietäres Modell ist ein gemieteter Dienst.
+- Bei Open-Source- oder Open-Weights-LLMs können Sie das Modell herunterladen, auf selbst gewählter Hardware betreiben und oft feintunen. Proprietäre LLMs sind nur über den Anbieter erreichbar, der Infrastruktur und Updates übernimmt.
+- An der absoluten Spitze nicht. Im Artificial Analysis Intelligence Index führen proprietäre Modelle: 65 für Claude Fable 5.2 gegenüber 47 für Kimi K3.1 Pro. Für engere Aufgaben wie Klassifizierung, Extraktion oder Zusammenfassung kann ein kleineres offenes Modell reichen; testen Sie es mit eigenen D
+- Wann sollten Unternehmen Open-Source-LLMs einsetzen?
+- Setzen Sie Open-Weights-Modelle ein, wenn Daten auf eigenen Systemen bleiben müssen, wenn Sie Offline-Betrieb oder Fine-Tuning der Gewichte brauchen oder wenn Ihr Volumen GPUs günstiger auslastet als die alternative API.
+- Können Open-Source-LLMs proprietäre KI-Modelle ersetzen?
+- Für viele klar umrissene Aufgaben ja. Beim schwierigsten Reasoning und bei langen Agentenaufgaben liegen proprietäre Modelle derzeit vorn. Viele Teams verteilen nach Aufgabe: Routine und Sensibles an ein offenes, Anspruchsvolles an ein proprietäres Modell.
+- Kurzer Funktionsvergleich
+- Sie hosten die Gewichte; Lizenz gilt
+- Anbieter steuert Modell und Updates
+- GPUs oder Hosting-Anbieter nötig
+- API-Schlüssel und Netzwerk
+- Bestes offenes Modell: 47 im AA-Index
+- Bestes geschlossenes: 65 im AA-Index
+- Können auf eigenen Systemen bleiben
+- Gehen an Anbieter oder Cloud
+- Entscheidungsrahmen: Worauf bei der Plattformwahl achten?
+- **Nutzen Sie diesen Rahmen für eine erste Entscheidung.** Prüfen Sie, welche Liste zu Ihren Vorgaben passt, und bestätigen Sie das mit einem Test auf eigenen Daten.
+- **Open-Weights-LLMs wählen, wenn:**
+- • Daten auf selbst kontrollierter Infrastruktur bleiben müssen
+- • Sie Offline- oder abgeschottete Systeme brauchen
+- • Sie die Gewichte feintunen wollen
+- • Ihr Volumen die GPUs auslastet
+- • Sie die Abhängigkeit von einem Anbieter senken wollen
+- **Proprietäre LLMs wählen, wenn:**
+- • Sie die höchsten Benchmarkwerte brauchen
+- • Ihr Volumen niedrig oder unregelmäßig ist
+- • Sie keine GPUs betreiben wollen
+- • Sie Tools und Agentenfunktionen des Anbieters wollen
+- **Einen Hybridansatz wählen, wenn:**
+- • Manche Daten sensibel sind, andere Aufgaben nicht
+- • Routineaufgaben an ein günstigeres Modell gehen können
+- • Sie vor einer Festlegung vergleichen wollen
+- Modellvergleich: Open Weights und proprietär
+- Lange Agentenaufgaben (Anthropic)
+- Agentisches Coding (Anthropic)
+- Open Weights (eigene Lizenz)
+- Open Weights (eigene Lizenz)
+- API 0,70/2,10 $ je 1 Mio.
+- Ca. 1,05 Bio. Parameter, 52 Mrd. aktiv
+- Open Weights (Apache 2.0)
+- 35-Mrd.-Klasse, 3 Mrd. aktiv
+- Open Weights (Apache 2.0)
+- Meta nennt 10 Mio. Kontext
+- Die Open-Weights-Landschaft 2026: Modellvergleich
+- **Mehrere Anbieter veröffentlichen inzwischen große Open-Weights-Modelle.** [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) von Moonshot AI (2,8 Bio. Parameter, ca. 104 Mrd. aktiv, 1 Mio. Kontext) ist das bestplatzierte Open-Weights-Modell bei Artificial Analysis. [DeepSeek-V4-Pro](
+- **Aus Europa und China kommen große Modelle.** [Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0) hat ca. 1,05 Bio. Parameter, 52 Mrd. aktiv und 1 Mio. Kontext unter der Mistral Ecosystem Open Weight License. Von Z.AI stammt [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) (753 Mrd
+- **Selbst hosten können die meisten Teams kleinere Modelle.** [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) (Apache 2.0) läuft auf einer einzelnen 80-GB-GPU, gpt-oss-20b mit etwa 16 GB Speicher. [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (Apache 2.0) aktiviert 3 Mrd. Para
+- **Llama 4 ist Metas herunterladbare Familie mit eigener Lizenz.** Scout (109 Mrd. gesamt, 17 Mrd. aktiv) und Maverick (400 Mrd. gesamt, 17 Mrd. aktiv) erschienen 2025. Hardwarestufen nach Speicher: ca. 16 GB für gpt-oss-20b, eine 80-GB-GPU für gpt-oss-120b, mehrere Rechenzentrums-GPUs für Modelle üb
+- Beginnen Sie mit einem Modell, das auf vorhandene Hardware passt, messen Sie Qualität und Tempo auf Ihrer Aufgabe und dimensionieren Sie erst dann größer.
+- Die Landschaft proprietärer Modelle 2026
+- **Proprietäre Modelle nutzen Sie über API und Apps der Anbieter; die Gewichte werden nicht freigegeben.** Sie akzeptieren Preise, Bedingungen und Lebenszyklus des Anbieters.
+- **OpenAI:** [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) hat 1,05 Mio. Token Kontext (max. 922K Input) und kostet bis 272K Input-Token 8/40 $ je 1 Mio. GPT-6.1 Sol kostet 2/10 $, GPT-6 Luna 0,10/0,50 $.
+- **Anthropic:** [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/models/overview) (8/40 $) zielt auf anspruchsvolle Agentenaufgaben, Claude Opus 5.5 (4/20 $) ist der empfohlene Standard, Sonnet 5.5 kostet 2/10 $, Haiku 5.5 ab 0,10/0,50 $. Alle vier haben 1 Mio. Token Kontext.
+- **Google:** [Gemini 4](https://aistudio.google.com/docs/pricing) gibt es als Carbon (4/20 $), Neon (3/15 $) und Hydrogen (1,50/7,50 $) mit je 1 Mio. Input-Token. Gemini 3.8 Flash kostet bis 31. Dezember 2026 0,75/3,75 $, ab 1. Januar 2027 1,50/7,50 $.
+- Open-Source-LLMs im Leistungsvergleich 2026
+- **Proprietäre Modelle führen die breiten Indizes an; wie groß der Abstand ist, hängt vom Messverfahren ab.**
+- [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/leaderboards/models), proprietär: Claude Fable 5.2 65 · GPT-6.3 Astra 64 · Gemini 4 Neon 62
+- Derselbe Index, Open Weights: Kimi K3.1 Pro 47 · Amazon Ergo 38 · Tencent Hy4 35 · DeepSeek V4.1 Flash 32
+- [Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap): Seit Januar 2026 liegen die stärksten Open-Weight-Modelle etwa 4 Monate bzw. 8 Punkte im Capabilities Index zurück. Bei Cyber-Fähigkeiten nennt Epoch 6–7 Monate.
+- **Ein Gesamtindex ist nicht Ihre Aufgabe.** PromptQuorum hat diese Modelle für diese Seite nicht gegeneinander getestet. Siehe [das passende Modell für Ihren Anwendungsfall wählen](/de/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model).
+- Ranglisten ändern sich mit jeder Veröffentlichung; die Werte gelten für die höchste Reasoning-Stufe. Vor der Entscheidung neu prüfen.
+- Kostenvergleich: offene vs. proprietäre KI-Modelle
+- **Eigenbetrieb ist ein Fixkostenblock, eine API variabel.** Eine gemietete A100 80GB PCIe kostet bei [RunPod](https://www.runpod.io/pricing) Secure Cloud 2,09 $/Stunde (Community Cloud 1,19 $), also rund 50 $ pro Tag, ob ausgelastet oder nicht.
+- **Bei 5 Mio. Token/Tag** (je zur Hälfte Input und Output) kostet die API etwa 60 $ mit Claude Opus 5.5, 30 $ mit GPT-6.1 Sol oder Claude Sonnet 5.5, 11,25 $ mit Gemini 3.8 Flash und 1,50 $ mit GPT-6 Luna.
+- **Break-even gegenüber einer GPU zu 50 $/Tag:** etwa 4 Mio. Token/Tag gegen Opus 5.5, 8 Mio. gegen Sol oder Sonnet 5.5, 22 Mio. gegen Gemini 3.8 Flash und 170 Mio. gegen GPT-6 Luna.
+- Das setzt voraus, dass eine GPU dieses Volumen mit einem brauchbaren Modell schafft. Der Durchsatz hängt von Modell, Quantisierung und Batching ab, also messen. Ein offenes Modell erreicht zudem nicht zwingend die Qualität der ersetzten API.
+- Preise prüfen: [OpenAI](https://developers.openai.com/api/docs/pricing) · [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [Google](https://aistudio.google.com/docs/pricing). Listenpreise vom 13. Dezember 2026. Siehe [Token, Kosten und Limits](/de/prompt-engineering/tokens-cos
+- Rechnen Sie beim Eigenbetrieb Strom oder Miete, Leerlauf, Personal, Monitoring und Updates ein, bevor Sie vergleichen.
+- Open Weights gibt es auch als API: Mistral führt Mistral Large 4 mit 0,70 $ je 1 Mio. Input- und 2,10 $ je 1 Mio. Output-Token.
+- Datenschutz, Datensouveränität und KI-Verordnung
+- **Bei einem selbst gehosteten Modell verarbeiten Ihre Systeme die Prompts, nicht ein Modellanbieter.** Prüfen Sie auch Laufzeit und Werkzeuge: Protokolle, Telemetrie und Cloud-Funktionen können weiterhin Daten senden. Bei proprietären APIs gehen Anfragen an Anbieter oder Cloud, nach deren Speicher- 
+- **Die KI-Verordnung regelt nach Anwendungsfall, nicht danach, ob Gewichte offen sind.** Die Hochrisiko-Pflichten für eigenständige Anhang-III-Fälle wie Einstellung oder Kreditwürdigkeit gelten nach dem Digital-Omnibus ab 2. Dezember 2027. Open-Source-Ausnahmen für Anbieter von Allzweckmodellen in [A
+- **Regulierte Branchen sind nicht automatisch auf Eigenbetrieb beschränkt.** Cloud-Dienste sind mit passenden Verträgen und Datenstandorten möglich; ob das reicht, ist eine Rechtsfrage des Einzelfalls.
+- Nach DSGVO braucht ein API-Anbieter als Auftragsverarbeiter einen AVV. Beim Eigenbetrieb entfällt dieser Anbieter; Ihre übrigen DSGVO-Pflichten bleiben.
+- Allgemeine Information, keine Rechtsberatung. Lassen Sie den Einsatz für regulierte Daten juristisch prüfen.
+- Fine-Tuning und Anpassung: Wo Open Weights vorn liegen
+- **Herunterladbare Gewichte lassen sich direkt feintunen.** LoRA trainiert kleine Adapter-Matrizen statt aller Parameter; QLoRA senkt den Speicherbedarf zusätzlich mit 4-Bit-Quantisierung. Die Adapter bleiben bei Ihnen, im Rahmen der Modelllizenz.
+- **Bei proprietären Modellen wird es enger.** OpenAI hat angekündigt, ab 15. Dezember 2026 keine neuen [Self-Service-Fine-Tuning-Jobs](https://developers.openai.com/api/docs/deprecations) mehr anzunehmen. Die [Gemini API](https://ai.google.dev/gemini-api/docs/model-tuning) bietet kein Tuning; Google 
+- **Sicherheit:** Fine-Tuning beim Anbieter heißt Trainingsdaten hochladen. Eigenes Training hält sie auf Ihren Systemen. Siehe [Prompt Injection und Sicherheit](/de/prompt-engineering/prompt-injection-and-security).
+- Versuchen Sie zuerst bessere Prompts und Retrieval; tunen Sie, wenn genug gute Beispiele und eine messbare Lücke vorliegen.
+- Die wichtigsten Unterschiede zwischen Open-Source- und proprietären LLMs
+- **Zehn Dimensionen im Vergleich.** Keine Klasse gewinnt in allen.
+- Hardware oder GPU-Miete; oder gehostete Open-Model-API
+- Pro Token, von 0,10 $ Input bis 40 $ Output je 1 Mio.
+- Bester AA-Wert: 47 (Kimi K3.1 Pro)
+- Bester AA-Wert: 65 (Claude Fable 5.2)
+- Bis 1 Mio. (mehrere); Meta nennt 10 Mio. für Llama 4 Scout
+- Etwa 1 Mio. bei aktuellen Spitzenmodellen
+- Vollständig auf eigenen Systemen betreibbar
+- Anfragen verarbeitet Anbieter oder Cloud
+- LoRA, QLoRA, volles Training, je nach Lizenz
+- Begrenzt; OpenAI stellt Self-Service ein
+- Sie wählen Ort und Betreiber
+- Hängt von Region und Vertragsoptionen ab
+- Abhängig von Hardware und Serving
+- Abhängig von Last und Servicestufe
+- Community oder bezahlter Host
+- Anbietersupport je nach Tarif
+- Sie entscheiden über Versionswechsel
+- Anbieter veröffentlicht und schaltet ab
+- Gering: Gewichte sind portierbar
+- Höher: API, Verhalten und Preise beim Anbieter
+- Open Source vs. proprietäre LLMs im Prompt Engineering
+- **Lokale Modelle machen Iterationen günstig.** Sie können Prompts oft wiederholen, ohne pro Token zu zahlen, und die Modellversion beim Vergleich fix halten.
+- **APIs sind der schnellste Einstieg.** Anfrage senden, Antwort lesen, ohne Download oder GPU-Einrichtung.
+- **Prompts übertragen sich nicht eins zu eins.** Entwickeln Sie gern lokal, testen Sie aber auf dem Produktionsmodell neu, etwa gpt-oss lokal und Claude oder GPT produktiv.
+- Wann Open-Source-Modelle sinnvoll sind
+- **Wählen Sie Open Weights, wenn Datenkontrolle, Offline-Betrieb, Volumen oder tiefe Anpassung zählen.** Typische Fälle:
+- **Sensible Daten:** Akten, die keinen externen Modellanbieter erreichen sollen. Kombinieren Sie das mit [Schutz gegen Prompt Injection](/de/prompt-engineering/prompt-injection-and-security).
+- **Hohes, gleichmäßiges Volumen:** Klassifizierung, Extraktion oder Zusammenfassung, die GPUs auslasten, verglichen mit den sonst fälligen [API-Kosten](/de/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting).
+- **Fachliches Fine-Tuning:** Sie haben gelabelte Beispiele und wollen die Gewichte trainieren.
+- **Offline-Standorte:** Schiffe, Werke oder abgeschottete Netze.
+- **Nachvollziehbarkeit:** Sie kontrollieren Protokolle, Versionen und Serving.
+- **Planbare Budgets:** Hardware- oder Mietkosten stehen vorab fest.
+- Wann proprietäre Modelle sinnvoll sind
+- **Wählen Sie proprietär, wenn Spitzenleistung und fehlende Infrastruktur am wichtigsten sind.** Typische Fälle:
+- **Schwieriges mehrstufiges Reasoning:** Recherche-Synthese und komplexe Agenten, wo proprietäre Modelle die Indizes anführen.
+- **Lange Dokumente:** 1-Mio.-Token-Fenster ohne eigene Serving-Hardware.
+- **Kein GPU-Betrieb:** Der Anbieter übernimmt Verfügbarkeit und Skalierung.
+- **Tools und Agenten:** eingebaute Tool-Nutzung und Anbieter-Werkzeuge.
+- **Niedriges oder schwankendes Volumen:** Sie zahlen nur, was Sie senden.
+- **Bilder und andere Eingaben:** aktuelle Spitzen-APIs akzeptieren Bildeingaben.
+- Hybride KI-Architekturen (offene + geschlossene Modelle)
+- **Ein Hybridaufbau leitet jede Anfrage an ein offenes oder proprietäres Modell**, je nach Sensibilität, Schwierigkeit und Kosten.
+- **Sensible Daten bleiben lokal; schwierige Aufgaben ohne solche Daten gehen an eine API.**
+- **Stapelverarbeitung läuft lokal, interaktive Arbeit über eine API.**
+- **Modelle nebeneinander vergleichen:** Senden Sie einen [Prompt](/de/prompt-engineering/what-is-prompt-engineering) mit PromptQuorum an ein lokales Ollama-Modell und an GPT, Claude und Gemini und vergleichen Sie Qualität, Latenz und Kosten.
+- **Coding:** Routineänderungen an ein offenes Modell, Fehlschläge an ein Spitzenmodell; die Ersparnis hängt von der Eskalationsquote ab.
+- Wo die gängige Meinung falsch liegt
+- **Open Weights ist nicht automatisch günstiger.** Eine GPU für 50 $ pro Tag ist bei wenig Volumen teuer gegenüber einer Kleinmodell-API.
+- **Der Abstand hängt von der Aufgabe ab.** Ein niedrigerer Indexwert entscheidet nicht, ob ein Modell für Ihre Extraktion reicht.
+- **Herunterladbar ist nicht Open Source.** Lesen Sie die Lizenz: Llama, GLM, Kimi und Mistral Large 4 haben eigene Bedingungen.
+- **Eigenbetrieb ist nicht automatisch sicherer.** [Alle Modelle halluzinieren](/de/prompt-engineering/ai-limitations-what-llms-cant-do), und [Prompt Injection](/de/prompt-engineering/prompt-injection-and-security) betrifft beide Klassen.
+- Wann Open Weights und wann proprietär?
+- **Open Weights wählen, wenn** Daten auf Ihren Systemen bleiben müssen, Sie Offline-Betrieb oder Fine-Tuning brauchen oder gleichmäßiges Volumen eigene GPUs günstiger macht als die API.
+- **Proprietär wählen, wenn** Sie Spitzenwerte ohne eigene GPUs brauchen, das Volumen niedrig ist oder Sie heute starten wollen.
+- So wählen Sie zwischen Open-Source- und proprietären LLMs
+- **Datenanforderungen klären.** Legen Sie fest, welche Daten Ihre Systeme unter welchem Vertrag verlassen dürfen. Das grenzt die Optionen zuerst ein.
+- **Tägliches Token-Volumen berechnen.** Rechnen Sie Ihr Volumen auf den APIs und vergleichen Sie mit rund 50 $ pro Tag Miete für eine A100 80GB.
+- **Fine-Tuning-Bedarf bewerten.** Wenn Sie die Gewichte trainieren müssen, wählen Sie ein Open-Weights-Modell, dessen Lizenz Ihre Nutzung erlaubt.
+- **Infrastruktur prüfen.** Klären Sie GPU-Speicher und Personal für den Betrieb, sonst wählen Sie eine gehostete Lösung.
+- **Auf eigener Aufgabe testen.** Lassen Sie denselben Testsatz durch die Kandidaten laufen und vergleichen Sie Qualität, Latenz und Kosten.
+- [LoRA](/de/prompt-engineering/prompt-engineering-glossary#lora) — Effizientes Fine-Tuning über Low-Rank-Adaptation
+- **Vage Fragen liefern keine brauchbaren Vergleiche.** Nennen Sie Volumen, Vorgaben und Anforderungen.
+- Was ist besser, Open Source oder GPT?
+- Wir verarbeiten 20 Mio. Token Support-Tickets pro Tag, die Daten müssen in der EU bleiben. Vergleiche gpt-oss-120b selbst gehostet mit GPT-6.1 Sol per API: Tageskosten, Datenverarbeitung, Fine-Tuning und wie man die Ticket-Klassifizierung testet.
+- Volumen + Vorgaben + Anforderungen
+- [Fundamentals: GPT, Claude, or Gemini? How to Pick the Right Model](/de/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — Detaillierter Vergleich von Frontier-proprietären Modellen
+- Ist Llama wirklich Open Source oder nur Open Weights?
+- Nur Open Weights. Llama 4 nutzt die [Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE): „Built with Llama“ muss sichtbar sein, weitergegebene Modelle, die mit Llama gebaut wurden, müssen mit „Llama“ beginnen, und ab 700 Mio. monatlich aktiven Nutz
+- Was ist günstiger: Eigenbetrieb oder proprietäre API?
+- Das hängt von Volumen und API ab. Eine gemietete A100 80GB kostet rund 50 $ pro Tag. Das entspricht etwa 4 Mio. Token/Tag bei Claude Opus 5.5, aber rund 170 Mio. bei GPT-6 Luna, sofern die GPU die Last schafft.
+- Betrifft die KI-Verordnung auch Open-Source-LLMs?
+- Ja. Die Pflichten hängen von Anwendungsfall und Rolle ab. Hochrisiko-Pflichten für Anhang-III-Fälle gelten ab 2. Dezember 2027. Für Open-Source-Allzweckmodelle gibt es Ausnahmen, nicht aber bei systemischem Risiko.
+- Welches Open-Weights-LLM ist der proprietären Spitze am nächsten?
+- Im Artificial Analysis Intelligence Index führt Kimi K3.1 Pro die offenen Modelle mit 47 an, Claude Fable 5.2 liegt bei 65. Epoch AI schätzt den Rückstand offener Modelle auf etwa 4 Monate.
+- Kann ich GPT-Modelle feintunen?
+- Nicht als neuer Self-Service-Kunde. OpenAI nimmt laut Ankündigung ab 15. Dezember 2026 keine neuen Self-Service-Fine-Tuning-Jobs mehr an, und die GPT-6-Modelle stehen nicht auf der Fine-Tuning-Preisliste. Open-Weights-Modelle lassen sich mit LoRA oder QLoRA feintunen.
+- Welche Hardware brauche ich, um ein Open-Weights-Modell lokal zu betreiben?
+- Das hängt vom Modell ab. gpt-oss-20b läuft mit etwa 16 GB Speicher, gpt-oss-120b auf einer 80-GB-GPU. Modelle ab 700 Mrd. Parametern brauchen mehrere Rechenzentrums-GPUs. Llama 4 Scout hat insgesamt 109 Mrd. Parameter, planen Sie Speicher für alle ein, nicht nur für die 17 Mrd. aktiven.
+- Ja, kleinere, mit Ollama oder LM Studio. Ein Mac mit 16 GB passt zu kleinen Modellen; gpt-oss-120b ist ein 65-GB-Download und braucht einen Mac mit viel Speicher. PromptQuorum hat gpt-oss-120b nicht auf einem MacBook getestet.
+- Haben Open-Source-LLMs dieselben Grenzen wie proprietäre?
+- Im Grundsatz ja: Beide können Dinge erfinden, haben einen Trainings-Cutoff und ein begrenztes Kontextfenster. Fine-Tuning verbessert das Fachverhalten, beseitigt diese Grenzen aber nicht.
+- Welches Open-Weights-Modell ist am besten für Programmierung?
+- Eine einzige Antwort gibt es nicht. Kandidaten sind Kimi K3.1 Pro, DeepSeek-V4, GLM-5.3 und auf kleinerer Hardware Qwen4-35B-A3B oder gpt-oss. Testen Sie im eigenen Repository; PromptQuorum hat sie für diese Seite nicht getestet.
+- Darf ich Open-Source-LLMs kommerziell nutzen?
+- Meist ja, aber prüfen Sie jede Lizenz. Apache 2.0 und MIT sind freizügig. Llama verlangt Namensnennung und hat eine Nutzerschwelle; GLM-5.3 hat eine Zusatzbedingung für sehr große Model-as-a-Service-Anbieter.
+- Was ist LoRA und warum ist es für das Fine-Tuning wichtig?
+- LoRA (Low-Rank Adaptation) trainiert kleine Adapter-Matrizen, während die Basisgewichte fix bleiben. Das braucht viel weniger Speicher als volles Training. QLoRA kombiniert es mit einem 4-Bit-Basismodell.
+- Was ist Mixture-of-Experts (MoE) und warum ist es für offene Modelle wichtig?
+- MoE aktiviert pro Token nur einen Teil des Netzes. Das senkt den Rechenaufwand, doch alle Parameter müssen in den Speicher passen. gpt-oss-120b hat 117 Mrd. Parameter, davon 5,1 Mrd. aktiv.
+- Worin unterscheidet sich Llama 4 von GPT oder Claude?
+- Die Gewichte von Llama 4 lassen sich unter Metas Lizenz herunterladen und selbst betreiben; GPT und Claude gibt es nur über die Anbieter. Llama 4 nutzt MoE, Scout und Maverick aktivieren je 17 Mrd. Parameter.
+- Gilt die DSGVO auch beim Selbsthosten eines Open-Weights-Modells?
+- Ja, sobald Sie personenbezogene Daten verarbeiten. Eigenbetrieb erspart den AVV mit einem Modellanbieter, Rechtsgrundlage, Betroffenenrechte, Sicherheit und Löschpflichten bleiben.
+- Sind Open-Weights-Modelle für den Mittelstand geeignet?
+- Ja, wenn jemand sie betreiben kann. Kleine Modelle laufen auf einer Workstation. Fehlt diese Kapazität, ist eine gehostete API oder ein Managed-Host für offene Modelle meist einfacher.
+- Was ist der Unterschied zwischen einem Open-Weights-Modell und einem lokalen LLM?
+- Open Weights beschreibt die Verfügbarkeit: Das Modell darf heruntergeladen werden. Lokales LLM beschreibt den Ort: Es läuft auf Ihrem Rechner. Offene Modelle können auch in der Cloud laufen, ein lokales LLM braucht herunterladbare Gewichte.
+- Wie unterscheidet sich Open Source bei LLMs von Open-Source-Software?
+- Bei Software bedeutet Open Source Quellcode unter offener Lizenz. Bei LLMs erhält man oft nur die Gewichte, nicht Trainingsdaten oder Trainingscode, daher ist „Open Weights“ der genauere Begriff.
+- Spart es Geld, einige Coding-Aufgaben an offene Modelle zu leiten?
+- Möglicherweise. Per API kostet der Output bei Mistral Large 4 2,10 $ je 1 Mio. Token, bei Claude Opus 5.5 20 $. Die echte Ersparnis hängt davon ab, wie oft ein zweiter Versuch beim stärkeren Modell nötig ist.
+- [Artificial Analysis — Modell-Rangliste und Intelligence Index](https://artificialanalysis.ai/leaderboards/models)
+- [Epoch AI — Rückstand offener Modelle](https://epoch.ai/data-insights/open-closed-eci-gap)
+- [OpenAI — API-Preise](https://developers.openai.com/api/docs/pricing)
+- [OpenAI — Abkündigungen, auch Fine-Tuning](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic — Claude-Preise](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Anthropic — Übersicht der Claude-Modelle](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google — Preise der Gemini API](https://aistudio.google.com/docs/pricing)
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Mistral AI — Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0)
+- [OpenAI — Modellkarte gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+- [RunPod — GPU-Preise](https://www.runpod.io/pricing)
+- [KI-Verordnung — Artikel 53](https://artificialintelligenceact.eu/article/53/)
+- [Hu et al. — LoRA (arXiv:2106.09685)](https://arxiv.org/abs/2106.09685)
+- [Dettmers et al. — QLoRA (arXiv:2305.14314)](https://arxiv.org/abs/2305.14314)
+- Los modelos open-weights como gpt-oss, DeepSeek-V4 y Mistral Large 4 se pueden descargar y ejecutar en hardware propio; los propietarios como GPT-6.3, Claude y Gemini 4 solo se usan a través del proveedor. La elección depende de capacidad, coste, control de datos, personalización y licencia.
+- Open-weights frente a GPT, Claude y Gemini: brecha de capacidad, precios de API, coste de autoalojar, licencias, privacidad y fine-tuning.
+- **Los modelos open-weights (gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen, Llama) se pueden descargar, autoalojar y ajustar; los propietarios (GPT-6.3, Claude, Gemini) son servicios de API que hoy encabezan el Artificial Analysis Intelligence Index.** Autoalojar compensa solo si tu volumen mantiene oc
+- **Brecha de capacidad:** Epoch AI sitúa a los mejores modelos de pesos abiertos unos 4 meses por detrás de la frontera cerrada
+- **Índice:** Artificial Analysis da 65 a Claude Fable 5.2 y 47 al mejor open-weights, Kimi K3.1 Pro
+- **Precios de API:** de $0,10/$0,50 (GPT-6 Luna) a $8/$40 (GPT-6.3 Astra, Claude Fable 5.2) por 1M de tokens de entrada/salida
+- **Suelo del autoalojamiento:** una A100 80GB alquilada a $2,09/hora cuesta unos $50 al día, trabaje o no
+- **Contexto:** hay 1M de tokens en ambos bandos; Meta declara 10M para Llama 4 Scout
+- **Licencias:** existen modelos Apache 2.0 y MIT; Llama, GLM, Kimi y Mistral Large 4 usan licencias propias
+- Los modelos open-weights se pueden descargar y autoalojar; los propietarios se usan por API. Comparación de capacidad, coste, privacidad, fine-tuning y licencias.
+- La diferencia entre pesos abiertos y licencias de código abierto en LLMs
+- Coste y capacidad: modelos open-weights frente a propietarios
+- Cuándo elegir inferencia local o acceso por API
+- Comparación en 10 dimensiones: coste, capacidad, contexto, privacidad, fine-tuning, soberanía, velocidad, soporte, actualizaciones y dependencia del proveedor.
+- Open-Weights: Hardware o GPU alquilada; o API de modelo abierto. Propietario: Por token, de $0,10 entrada a $40 salida por 1M.
+- Open-Weights: Mejor nota AA: 47 (Kimi K3.1 Pro). Propietario: Mejor nota AA: 65 (Claude Fable 5.2).
+- Open-Weights: Hasta 1M (varios); Meta declara 10M en Llama 4 Scout. Propietario: Alrededor de 1M en los modelos actuales.
+- Open-Weights: Puede funcionar solo en tus sistemas. Propietario: Procesan el proveedor o la nube.
+- Open-Weights: LoRA, QLoRA, completo, según licencia. Propietario: Limitado; OpenAI cierra el autoservicio.
+- Open-Weights: Tú eliges ubicación y operador. Propietario: Según región y opciones contractuales.
+- Open-Weights: Según tu hardware y servidor. Propietario: Según carga y nivel de servicio.
+- Open-Weights: Comunidad o host de pago. Propietario: Soporte del proveedor según plan.
+- Open-Weights: Decides cuándo cambiar de versión. Propietario: El proveedor publica y retira versiones.
+- Open-Weights: Baja: los pesos se pueden mover. Propietario: Mayor: API, conducta y precios del proveedor.
+- Marco de decisión según datos, volumen, personalización, infraestructura y calidad.
+- Define los requisitos de datos
+- Decide qué datos pueden salir de tus sistemas y con qué contrato. Eso filtra primero las opciones.
+- Pon precio a tu volumen en las API y compáralo con unos $50 al día de alquiler de una A100 80GB.
+- Evalúa la necesidad de fine-tuning
+- Si debes entrenar los pesos, elige un modelo open-weights cuya licencia permita tu uso.
+- Comprueba la infraestructura
+- Confirma memoria de GPU y personal para operar el servicio, o elige una opción alojada.
+- Prueba con tu propia tarea
+- Pasa el mismo conjunto de prueba por los candidatos y compara calidad, latencia y coste.
+- ¿Llama es de código abierto o solo de pesos abiertos?
+- Solo pesos abiertos. Llama 4 usa la Llama 4 Community License: hay que mostrar «Built with Llama», los modelos distribuidos creados con Llama deben empezar por «Llama» y por encima de 700 millones de usuarios activos mensuales se necesita otra licencia de Meta.
+- ¿Qué es más barato, autoalojar o usar una API propietaria?
+- Depende del volumen y de la API. Una A100 80GB alquilada cuesta unos $50 al día: equivale a unos 4M de tokens/día en Claude Opus 5.5 y a unos 170M en GPT-6 Luna, si la GPU aguanta la carga.
+- Sí. Las obligaciones dependen del uso y de tu papel. Las de alto riesgo del Anexo III se aplican desde el 2 de diciembre de 2027. Hay exenciones para modelos de propósito general de código abierto, salvo los de riesgo sistémico.
+- ¿Qué LLM open-weights se acerca más a la frontera propietaria?
+- En el Artificial Analysis Intelligence Index, Kimi K3.1 Pro lidera los abiertos con 47, frente a 65 de Claude Fable 5.2. Epoch AI estima el retraso en unos 4 meses.
+- ¿Puedo hacer fine-tuning de modelos GPT?
+- No como cliente nuevo de autoservicio. OpenAI anunció que deja de aceptar nuevos trabajos de autoservicio el 15 de diciembre de 2026, y los modelos GPT-6 no figuran en la tarifa de ajuste. Los open-weights se ajustan con LoRA o QLoRA.
+- ¿Qué hardware necesito para ejecutar un modelo open-weights en local?
+- Depende del modelo. gpt-oss-20b funciona con unos 16 GB de memoria y gpt-oss-120b en una GPU de 80 GB. Los modelos de 700B o más necesitan varias GPU de centro de datos. Llama 4 Scout tiene 109B en total: reserva memoria para todos, no solo para los 17B activos.
+- Sí, los pequeños, con Ollama o LM Studio. Un Mac de 16 GB sirve para modelos pequeños; gpt-oss-120b es una descarga de 65 GB y pide un Mac con mucha memoria. PromptQuorum no ha probado gpt-oss-120b en un MacBook.
+- ¿Los LLMs abiertos tienen las mismas limitaciones que los propietarios?
+- En lo básico, sí: ambos pueden inventar, tienen fecha de corte y contexto limitado. El fine-tuning mejora el comportamiento de dominio, pero no elimina esos límites.
+- ¿Cuál es el mejor modelo open-weights para programar?
+- No hay una respuesta única. Candidatos: Kimi K3.1 Pro, DeepSeek-V4, GLM-5.3 y, con menos hardware, Qwen4-35B-A3B o gpt-oss. Pruébalos en tu repositorio; PromptQuorum no los ha probado para esta página.
+- ¿Puedo usar LLMs de código abierto comercialmente?
+- Normalmente sí, pero revisa cada licencia. Apache 2.0 y MIT son permisivas. Llama exige atribución y tiene un umbral de usuarios; GLM-5.3 añade una condición para grandes proveedores de modelo como servicio.
+- LoRA (Low-Rank Adaptation) entrena pequeñas matrices adaptadoras con los pesos base congelados, por lo que necesita mucha menos memoria que entrenar todo. QLoRA lo combina con un modelo base de 4 bits.
+- ¿Qué es Mixture-of-Experts (MoE) y por qué importa?
+- MoE activa solo parte de la red por token. Reduce el cálculo, pero todos los parámetros deben caber en memoria. gpt-oss-120b tiene 117B parámetros y 5,1B activos.
+- ¿En qué se diferencia Llama 4 de GPT o Claude?
+- Los pesos de Llama 4 se descargan y autoalojan bajo la licencia de Meta; GPT y Claude solo se usan vía proveedor. Llama 4 usa MoE: Scout y Maverick activan 17B parámetros.
+- ¿Debo cumplir el RGPD si autoalojo un modelo open-weights?
+- Sí, si tratas datos personales. Autoalojar evita el contrato de encargo con un proveedor de modelos, pero siguen la base jurídica, los derechos, la seguridad y el borrado.
+- ¿Los modelos open-weights sirven para pymes?
+- Sí, si alguien puede operarlos. Los modelos pequeños funcionan en una estación de trabajo. Sin esa capacidad, suele ser más fácil una API alojada o un host gestionado.
+- ¿Qué diferencia hay entre un modelo open-weights y un LLM local?
+- Open-weights describe la disponibilidad: puedes descargarlo. LLM local describe dónde se ejecuta: en tu equipo. Un modelo abierto puede correr en la nube; un LLM local necesita pesos descargables.
+- ¿En qué se diferencia del software de código abierto?
+- En software, código abierto significa código fuente con licencia abierta. En LLMs a menudo solo recibes los pesos, no los datos ni el código de entrenamiento, así que «pesos abiertos» es más preciso.
+- ¿Se ahorra dinero enviando parte de la programación a modelos abiertos?
+- Puede ser. Por API, la salida cuesta $2,10 por 1M con Mistral Large 4 frente a $20 con Claude Opus 5.5. El ahorro real depende de cuántas tareas repitas con el modelo más fuerte.
+- **Los modelos open-weights te dan control; los propietarios, las puntuaciones más altas sin trabajo de infraestructura.** El coste depende del volumen y de la API con la que compares.
+- Open-weights significa archivos descargables (gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen, Llama); propietario significa solo API (GPT-6.3, Claude, Gemini). Pesos abiertos no es lo mismo que código abierto.
+- Epoch AI estima que los mejores modelos de pesos abiertos van unos 4 meses por detrás de la frontera cerrada. La distancia cambia según benchmark y tarea.
+- Una A100 80GB alquilada a $2,09/hora cuesta unos $50 al día. Se amortiza frente a Claude Opus 5.5 desde unos 4M de tokens/día y frente a GPT-6 Luna solo desde unos 170M.
+- Puntos fuertes propietarios: mejores puntuaciones, escalado gestionado, ecosistema de herramientas. Open-weights: autoalojamiento, fine-tuning de pesos, uso sin conexión, libre elección de host.
+- OpenAI está cerrando el fine-tuning de autoservicio. Los open-weights admiten LoRA o QLoRA según su licencia.
+- Autoalojar saca al proveedor del modelo del recorrido de los datos. Por sí solo no hace que un sistema cumpla el RGPD, HIPAA o el AI Act.
+- **«Código abierto» y «pesos abiertos» no son sinónimos.** Licencias como Apache 2.0 o MIT permiten usar, modificar y redistribuir con pocas condiciones. Pesos abiertos solo significa que los parámetros entrenados se pueden descargar. Algunos modelos usan Apache 2.0 o MIT (gpt-oss, Qwen4-35B-A3B, Dee
+- **Los modelos propietarios no son ni lo uno ni lo otro.** OpenAI (GPT-6), Anthropic (Claude) y Google (Gemini) no publican los pesos. Se usan por API o aplicación.
+- La distinción importa para el cumplimiento, la personalización y el control de datos. [Cómo funcionan los LLMs por dentro y por qué importan los pesos](/es/prompt-engineering/how-llms-actually-work).
+- Pesos abiertos: los parámetros se pueden descargar bajo alguna licencia; código abierto: además, la licencia cumple condiciones de código abierto.
+- **Un LLM propietario es un modelo cerrado: el proveedor conserva los pesos y controla las actualizaciones.** OpenAI, Anthropic y Google venden así sus modelos principales. No puedes descargar los pesos ni ejecutarlos en tu hardware.
+- **Se paga por token.** Por 1M de tokens de entrada/salida, GPT-6.3 Astra cuesta $8/$40, Claude Opus 5.5 $4/$20 y Gemini 4 Carbon $4/$20. No compras hardware, pero el gasto crece con el uso.
+- **El proveedor decide versiones y retiradas.** Puedes fijar un identificador un tiempo, pero los modelos acaban retirándose y hay que migrar.
+- Configura límites y alertas de gasto en tu cuenta de API. Los agentes de larga duración consumen muchos más tokens que un chat.
+- Conceptos y definiciones clave
+- **Modelo open-weights.** Sus parámetros entrenados se publican para descarga, por lo que puede autoalojarse y, si la licencia lo permite, ajustarse. Ejemplos: gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen4-35B-A3B, Llama 4.
+- **LLM propietario.** Sus pesos no se publican; se accede por API o aplicación. Ejemplos: GPT-6.3, Claude Opus 5.5, Gemini 4.
+- **Fine-tuning.** Entrenamiento adicional de un modelo preentrenado con tus ejemplos para adaptar tono, vocabulario o comportamiento.
+- **Fecha de corte.** Momento a partir del cual el modelo no tiene datos de entrenamiento. Anthropic indica junio de 2026 para sus modelos Claude actuales; OpenAI, el 18 de mayo de 2026 para GPT-6.3 Astra.
+- **Mixture of Experts (MoE).** Arquitectura que activa solo parte de los parámetros por token. gpt-oss-120b tiene 117.000 millones, 5.100 millones activos; todos deben caber en memoria.
+- Un modelo open-weights es un archivo que puedes ejecutar tú; uno propietario es un servicio que alquilas.
+- Los LLMs de código abierto u open-weights se pueden descargar, ejecutar en el hardware que elijas y a menudo ajustar. Los propietarios solo se usan a través del proveedor, que gestiona infraestructura y actualizaciones.
+- ¿Son los LLMs de código abierto tan buenos como los propietarios?
+- En la cima, no. En el Artificial Analysis Intelligence Index lideran los propietarios: 65 para Claude Fable 5.2 frente a 47 para Kimi K3.1 Pro. Para tareas acotadas como clasificar, extraer o resumir, un modelo abierto más pequeño puede bastar; pruébalo con tus datos.
+- Usa modelos open-weights cuando los datos deban quedarse en tus sistemas, necesites trabajar sin conexión o ajustar los pesos, o tu volumen mantenga las GPU ocupadas a menor coste que la API alternativa.
+- ¿Pueden los LLMs de código abierto reemplazar a los modelos propietarios?
+- En muchas tareas definidas, sí. En el razonamiento más difícil y el trabajo agéntico largo, hoy puntúan más los propietarios. Muchos equipos reparten por tarea: lo rutinario o sensible a un modelo abierto, lo exigente a uno propietario.
+- Comparación rápida de características
+- Hardware o alquiler de GPU
+- Alojas los pesos; rige la licencia
+- El proveedor controla modelo y cambios
+- Se necesitan GPU o un host
+- Mejor abierto: 47 en el índice AA
+- Mejor cerrado: 65 en el índice AA
+- Pueden quedarse en tus sistemas
+- Van al proveedor o a la nube
+- Marco de decisión: ¿cuál elegir?
+- **Úsalo para una primera decisión.** Mira qué lista encaja con tus restricciones y confírmalo con una prueba sobre tus datos.
+- **Elige open-weights si:**
+- • Los datos deben quedarse en tu infraestructura
+- • Necesitas funcionar sin conexión
+- • Quieres ajustar los pesos
+- • Tu volumen mantiene las GPU ocupadas
+- • Quieres depender menos de un proveedor
+- **Elige propietarios si:**
+- • Necesitas las puntuaciones más altas
+- • Tu volumen es bajo o irregular
+- • No quieres gestionar GPU
+- • Quieres las herramientas y agentes del proveedor
+- **Elige un enfoque híbrido si:**
+- • Unos datos son sensibles y otras tareas no
+- • Lo rutinario puede ir a un modelo más barato
+- • Quieres comparar antes de comprometerte
+- Comparación de modelos: open-weights y propietarios
+- Trabajo agéntico largo (Anthropic)
+- Modelo principal de OpenAI
+- Programación agéntica (Anthropic)
+- Modelo de la API de Google
+- Pesos abiertos (lic. propia)
+- 1,7 billones de parámetros
+- Pesos abiertos (lic. propia)
+- ~1,05 billones, 52.000 M activos
+- Pesos abiertos (Apache 2.0)
+- Pesos abiertos (Apache 2.0)
+- Meta declara 10M de contexto
+- El panorama open-weights en 2026: comparación de modelos
+- **Varios proveedores publican ya modelos grandes de pesos abiertos.** [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) de Moonshot AI (2,8 billones de parámetros, unos 104.000 millones activos, 1M de contexto) es el open-weights mejor puntuado en Artificial Analysis. [DeepSeek-V4-Pro
+- **Europa y China publican modelos grandes.** [Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0) tiene unos 1,05 billones de parámetros, 52.000 millones activos y 1M de contexto con la Mistral Ecosystem Open Weight License. Z.AI publica [GLM-5.3](https://huggingface.co/zai-org/GLM-5.
+- **Los modelos pequeños son los que la mayoría puede autoalojar.** [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) (Apache 2.0) funciona en una sola GPU de 80 GB y gpt-oss-20b con unos 16 GB de memoria. [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (Apache 2.0) activa 3.000 mi
+- **Llama 4 es la familia descargable de Meta con licencia propia.** Scout (109B totales, 17B activos) y Maverick (400B totales, 17B activos) salieron en 2025. Por memoria: unos 16 GB para gpt-oss-20b, una GPU de 80 GB para gpt-oss-120b y varias GPU de centro de datos para modelos de más de 700B.
+- Empieza con un modelo que quepa en tu hardware, mide calidad y velocidad en tu tarea y solo después amplía.
+- El panorama propietario en 2026
+- **Los modelos propietarios se usan por API y aplicaciones del proveedor; los pesos no se publican.** Aceptas sus precios, condiciones y ciclo de vida.
+- **OpenAI:** [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) tiene 1,05M de tokens de contexto (922K de entrada máxima) y cuesta $8/$40 por 1M hasta 272K de entrada. GPT-6.1 Sol cuesta $2/$10 y GPT-6 Luna $0,10/$0,50.
+- **Anthropic:** [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/models/overview) ($8/$40) apunta a trabajo agéntico exigente, Claude Opus 5.5 ($4/$20) es la opción recomendada, Sonnet 5.5 cuesta $2/$10 y Haiku 5.5 desde $0,10/$0,50. Los cuatro tienen 1M de contexto.
+- **Google:** [Gemini 4](https://aistudio.google.com/docs/pricing) se ofrece como Carbon ($4/$20), Neon ($3/$15) e Hydrogen ($1,50/$7,50), con 1M de tokens de entrada. Gemini 3.8 Flash cuesta $0,75/$3,75 hasta el 31 de diciembre de 2026 y $1,50/$7,50 desde el 1 de enero de 2027.
+- Rendimiento en benchmarks: dónde está la brecha
+- **Los propietarios lideran los índices amplios; la distancia depende de la medida.**
+- [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/leaderboards/models), propietarios: Claude Fable 5.2 65 · GPT-6.3 Astra 64 · Gemini 4 Neon 62
+- Mismo índice, pesos abiertos: Kimi K3.1 Pro 47 · Amazon Ergo 38 · Tencent Hy4 35 · DeepSeek V4.1 Flash 32
+- [Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap): desde enero de 2026 los mejores modelos abiertos van unos 4 meses, u 8 puntos de su Capabilities Index, por detrás. En capacidades cibernéticas Epoch habla de 6–7 meses.
+- **Un índice general no es tu tarea.** PromptQuorum no ha probado estos modelos entre sí para esta página. Ver [cómo elegir el modelo adecuado](/es/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model).
+- Las clasificaciones cambian con cada lanzamiento y las notas son con el máximo esfuerzo de razonamiento. Vuelve a comprobarlas antes de decidir.
+- Comparación de costes: API frente a autoalojamiento
+- **Autoalojar es un coste fijo; una API, variable.** Una A100 80GB PCIe alquilada cuesta $2,09/hora en [RunPod](https://www.runpod.io/pricing) Secure Cloud ($1,19 en Community Cloud), unos $50 al día, trabaje o no.
+- **Con 5M de tokens/día** (mitad entrada, mitad salida) la API cuesta unos $60 con Claude Opus 5.5, $30 con GPT-6.1 Sol o Claude Sonnet 5.5, $11,25 con Gemini 3.8 Flash y $1,50 con GPT-6 Luna.
+- **Punto de equilibrio frente a una GPU de $50/día:** unos 4M de tokens/día contra Opus 5.5, 8M contra Sol o Sonnet 5.5, 22M contra Gemini 3.8 Flash y 170M contra GPT-6 Luna.
+- Supone que una GPU soporta ese volumen con un modelo aceptable. El rendimiento depende del modelo, la cuantización y el batching, así que mídelo. Además, un modelo abierto puede no igualar la calidad de la API que sustituye.
+- Verifica precios: [OpenAI](https://developers.openai.com/api/docs/pricing) · [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [Google](https://aistudio.google.com/docs/pricing). Precios de lista a 13 de diciembre de 2026. Ver [tokens, costes y límites](/es/prompt-engineering/t
+- Suma al autoalojamiento electricidad o alquiler, tiempo inactivo, personal, monitorización y actualizaciones antes de comparar.
+- Los pesos abiertos también se compran como API: Mistral ofrece Mistral Large 4 a $0,70 por 1M de entrada y $2,10 por 1M de salida.
+- Privacidad, soberanía de datos y AI Act de la UE
+- **Con un modelo autoalojado, los prompts los procesan tus sistemas, no un proveedor de modelos.** Revisa también el runtime y las herramientas: registros, telemetría y funciones en la nube pueden seguir enviando datos. Con una API propietaria, las peticiones van al proveedor o a la nube bajo sus con
+- **El AI Act impone obligaciones según el uso, no según si los pesos son abiertos.** Las de alto riesgo para usos autónomos del Anexo III, como selección de personal o crédito, se aplican desde el 2 de diciembre de 2027 tras el Digital Omnibus. Las exenciones para modelos de código abierto del [artíc
+- **Los sectores regulados no quedan limitados automáticamente al autoalojamiento.** Se puede usar la nube con contratos y ubicaciones de datos adecuados; si basta es una cuestión jurídica de cada caso.
+- Según el RGPD, un proveedor de API como encargado exige un contrato de tratamiento. Autoalojar evita a ese proveedor, pero tus demás obligaciones siguen.
+- Información general, no asesoramiento jurídico. Consulta a un abogado antes de decidir con datos regulados.
+- Fine-tuning y personalización: donde ganan los pesos abiertos
+- **Los pesos descargables se pueden ajustar directamente.** LoRA entrena pequeñas matrices adaptadoras en lugar de todos los parámetros; QLoRA añade cuantización de 4 bits para reducir memoria. Conservas los adaptadores, según la licencia.
+- **Las opciones propietarias se reducen.** OpenAI anunció que deja de aceptar nuevos [trabajos de fine-tuning de autoservicio](https://developers.openai.com/api/docs/deprecations) el 15 de diciembre de 2026. La [API de Gemini](https://ai.google.dev/gemini-api/docs/model-tuning) no ofrece ajuste; Goog
+- **Seguridad:** ajustar con un proveedor implica subir datos de entrenamiento. Entrenar en tus sistemas los mantiene dentro. Ver [prompt injection y seguridad](/es/prompt-engineering/prompt-injection-and-security).
+- Prueba antes mejores prompts y recuperación de documentos; ajusta cuando tengas suficientes ejemplos y una brecha medible.
+- **Diez dimensiones, cara a cara.** Ninguna clase gana en todas.
+- Hardware o GPU alquilada; o API de modelo abierto
+- Por token, de $0,10 entrada a $40 salida por 1M
+- Mejor nota AA: 47 (Kimi K3.1 Pro)
+- Mejor nota AA: 65 (Claude Fable 5.2)
+- Hasta 1M (varios); Meta declara 10M en Llama 4 Scout
+- Alrededor de 1M en los modelos actuales
+- Puede funcionar solo en tus sistemas
+- Procesan el proveedor o la nube
+- LoRA, QLoRA, completo, según licencia
+- Limitado; OpenAI cierra el autoservicio
+- Tú eliges ubicación y operador
+- Según región y opciones contractuales
+- Según tu hardware y servidor
+- Según carga y nivel de servicio
+- Soporte del proveedor según plan
+- Decides cuándo cambiar de versión
+- El proveedor publica y retira versiones
+- Baja: los pesos se pueden mover
+- Mayor: API, conducta y precios del proveedor
+- Open source vs propietarios en prompt engineering
+- **Los modelos locales abaratan la iteración.** Puedes repetir un prompt sin pagar por token y fijar la versión mientras comparas redacciones.
+- **Las API son el arranque más rápido.** Envías la petición y lees la respuesta, sin descargar modelos ni configurar GPU.
+- **Los prompts no se transfieren tal cual.** Desarrolla en local si quieres, pero vuelve a probar en el modelo de producción, por ejemplo gpt-oss en local y Claude o GPT en producción.
+- Cuándo usar modelos de código abierto
+- **Elige pesos abiertos cuando pesen el control de datos, el uso sin conexión, el volumen o la personalización profunda.** Casos típicos:
+- **Datos sensibles:** modelos de LLM privados para expedientes que no deben llegar a un proveedor externo. Combínalo con [controles contra prompt injection](/es/prompt-engineering/prompt-injection-and-security).
+- **Volumen alto y estable:** clasificación, extracción o resumen que ocupan las GPU, frente al [coste de API](/es/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) que pagarías.
+- **Ajuste de dominio:** tienes ejemplos etiquetados y quieres entrenar los pesos.
+- **Sitios sin conexión:** barcos, plantas o redes aisladas.
+- **Auditoría:** controlas registros, versiones y servidor.
+- **Presupuesto previsible:** el hardware o el alquiler se conocen de antemano.
+- Cuándo usar modelos propietarios
+- **Elige propietarios cuando importen la máxima capacidad y no tener infraestructura.** Casos típicos:
+- **Razonamiento difícil de varios pasos:** síntesis de investigación y agentes complejos, donde lideran los propietarios.
+- **Documentos largos:** ventanas de 1M de tokens sin dimensionar hardware.
+- **Sin operar GPU:** el proveedor gestiona disponibilidad y escalado.
+- **Herramientas y agentes:** uso de herramientas integrado.
+- **Volumen bajo o irregular:** pagas solo lo que envías.
+- **Imágenes y otras entradas:** las API principales actuales aceptan imágenes.
+- Arquitecturas híbridas (modelos abiertos + cerrados)
+- **Un sistema híbrido envía cada petición a un modelo abierto o propietario** según sensibilidad, dificultad y coste.
+- **Los datos sensibles se quedan en local; las tareas difíciles sin ellos van a una API.**
+- **El trabajo por lotes va a un modelo local; lo interactivo, a una API.**
+- **Compara lado a lado:** envía un [prompt](/es/prompt-engineering/what-is-prompt-engineering) con PromptQuorum a un modelo local en Ollama y a GPT, Claude y Gemini, y compara calidad, latencia y coste.
+- **Programación:** cambios rutinarios a un modelo abierto y fallos a uno de frontera; el ahorro depende de cuántas veces escales.
+- Dónde se equivoca la opinión común
+- **Los pesos abiertos no son automáticamente más baratos.** Una GPU de $50 al día es cara frente a la API de un modelo pequeño con poco volumen.
+- **La brecha depende de la tarea.** Una nota menor en el índice no decide si un modelo sirve para tu extracción.
+- **Descargable no es código abierto.** Lee la licencia: Llama, GLM, Kimi y Mistral Large 4 tienen condiciones propias.
+- **Autoalojado no es automáticamente más seguro.** [Todos los modelos alucinan](/es/prompt-engineering/ai-limitations-what-llms-cant-do), y la [prompt injection](/es/prompt-engineering/prompt-injection-and-security) afecta a ambos.
+- ¿Cuándo elegir open-weights o propietarios?
+- **Elige open-weights cuando** los datos no puedan salir, necesites trabajar sin conexión o ajustar pesos, o el volumen estable haga más baratas tus GPU que la API.
+- **Elige propietarios cuando** necesites las mejores notas sin GPU propias, el volumen sea bajo o quieras empezar hoy.
+- **Define los requisitos de datos.** Decide qué datos pueden salir de tus sistemas y con qué contrato. Eso filtra primero las opciones.
+- **Calcula el volumen diario de tokens.** Pon precio a tu volumen en las API y compáralo con unos $50 al día de alquiler de una A100 80GB.
+- **Evalúa la necesidad de fine-tuning.** Si debes entrenar los pesos, elige un modelo open-weights cuya licencia permita tu uso.
+- **Comprueba la infraestructura.** Confirma memoria de GPU y personal para operar el servicio, o elige una opción alojada.
+- **Prueba con tu propia tarea.** Pasa el mismo conjunto de prueba por los candidatos y compara calidad, latencia y coste.
+- [Pesos abiertos](/es/prompt-engineering/prompt-engineering-glossary#open-weights) — Parámetros descargables; la licencia puede limitar su uso
+- [Fine-tuning](/es/prompt-engineering/prompt-engineering-glossary#fine-tuning) — Reentrenar el modelo con datos propios
+- [LoRA](/es/prompt-engineering/prompt-engineering-glossary#lora) — Ajuste eficiente mediante adaptadores de bajo rango
+- [RAG](/es/prompt-engineering/prompt-engineering-glossary#rag) — Fundamentar las respuestas en documentos externos
+- [Ventana de contexto](/es/prompt-engineering/prompt-engineering-glossary#context-window) — Máximo de tokens de entrada y salida
+- [VRAM](/es/prompt-engineering/prompt-engineering-glossary#vram) — Memoria de la GPU para la inferencia
+- Estructura del prompt en la práctica
+- **Las preguntas vagas no dan comparaciones útiles.** Indica volumen, restricciones y requisitos.
+- ¿Qué es mejor, código abierto o GPT?
+- Procesamos 20M de tokens/día de tickets y los datos deben quedarse en la UE. Compara gpt-oss-120b autoalojado con GPT-6.1 Sol por API: coste diario, tratamiento de datos, opciones de fine-tuning y cómo probar la clasificación.
+- Volumen + restricciones + requisitos
+- [Fundamentos: ¿GPT, Claude o Gemini? Cómo elegir el modelo correcto](/es/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — Comparación detallada de modelos propietarios de frontera
+- ¿Llama es de código abierto o solo de pesos abiertos?
+- Solo pesos abiertos. Llama 4 usa la [Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE): hay que mostrar «Built with Llama», los modelos distribuidos creados con Llama deben empezar por «Llama» y por encima de 700 millones de usuarios activos mensu
+- ¿Qué es más barato, autoalojar o usar una API propietaria?
+- Depende del volumen y de la API. Una A100 80GB alquilada cuesta unos $50 al día: equivale a unos 4M de tokens/día en Claude Opus 5.5 y a unos 170M en GPT-6 Luna, si la GPU aguanta la carga.
+- Sí. Las obligaciones dependen del uso y de tu papel. Las de alto riesgo del Anexo III se aplican desde el 2 de diciembre de 2027. Hay exenciones para modelos de propósito general de código abierto, salvo los de riesgo sistémico.
+- ¿Qué LLM open-weights se acerca más a la frontera propietaria?
+- En el Artificial Analysis Intelligence Index, Kimi K3.1 Pro lidera los abiertos con 47, frente a 65 de Claude Fable 5.2. Epoch AI estima el retraso en unos 4 meses.
+- ¿Puedo hacer fine-tuning de modelos GPT?
+- No como cliente nuevo de autoservicio. OpenAI anunció que deja de aceptar nuevos trabajos de autoservicio el 15 de diciembre de 2026, y los modelos GPT-6 no figuran en la tarifa de ajuste. Los open-weights se ajustan con LoRA o QLoRA.
+- ¿Qué hardware necesito para ejecutar un modelo open-weights en local?
+- Depende del modelo. gpt-oss-20b funciona con unos 16 GB de memoria y gpt-oss-120b en una GPU de 80 GB. Los modelos de 700B o más necesitan varias GPU de centro de datos. Llama 4 Scout tiene 109B en total: reserva memoria para todos, no solo para los 17B activos.
+- Sí, los pequeños, con Ollama o LM Studio. Un Mac de 16 GB sirve para modelos pequeños; gpt-oss-120b es una descarga de 65 GB y pide un Mac con mucha memoria. PromptQuorum no ha probado gpt-oss-120b en un MacBook.
+- ¿Los LLMs abiertos tienen las mismas limitaciones que los propietarios?
+- En lo básico, sí: ambos pueden inventar, tienen fecha de corte y contexto limitado. El fine-tuning mejora el comportamiento de dominio, pero no elimina esos límites.
+- ¿Cuál es el mejor modelo open-weights para programar?
+- No hay una respuesta única. Candidatos: Kimi K3.1 Pro, DeepSeek-V4, GLM-5.3 y, con menos hardware, Qwen4-35B-A3B o gpt-oss. Pruébalos en tu repositorio; PromptQuorum no los ha probado para esta página.
+- ¿Puedo usar LLMs de código abierto comercialmente?
+- Normalmente sí, pero revisa cada licencia. Apache 2.0 y MIT son permisivas. Llama exige atribución y tiene un umbral de usuarios; GLM-5.3 añade una condición para grandes proveedores de modelo como servicio.
+- LoRA (Low-Rank Adaptation) entrena pequeñas matrices adaptadoras con los pesos base congelados, por lo que necesita mucha menos memoria que entrenar todo. QLoRA lo combina con un modelo base de 4 bits.
+- ¿Qué es Mixture-of-Experts (MoE) y por qué importa?
+- MoE activa solo parte de la red por token. Reduce el cálculo, pero todos los parámetros deben caber en memoria. gpt-oss-120b tiene 117B parámetros y 5,1B activos.
+- ¿En qué se diferencia Llama 4 de GPT o Claude?
+- Los pesos de Llama 4 se descargan y autoalojan bajo la licencia de Meta; GPT y Claude solo se usan vía proveedor. Llama 4 usa MoE: Scout y Maverick activan 17B parámetros.
+- ¿Debo cumplir el RGPD si autoalojo un modelo open-weights?
+- Sí, si tratas datos personales. Autoalojar evita el contrato de encargo con un proveedor de modelos, pero siguen la base jurídica, los derechos, la seguridad y el borrado.
+- ¿Los modelos open-weights sirven para pymes?
+- Sí, si alguien puede operarlos. Los modelos pequeños funcionan en una estación de trabajo. Sin esa capacidad, suele ser más fácil una API alojada o un host gestionado.
+- ¿Qué diferencia hay entre un modelo open-weights y un LLM local?
+- Open-weights describe la disponibilidad: puedes descargarlo. LLM local describe dónde se ejecuta: en tu equipo. Un modelo abierto puede correr en la nube; un LLM local necesita pesos descargables.
+- ¿En qué se diferencia del software de código abierto?
+- En software, código abierto significa código fuente con licencia abierta. En LLMs a menudo solo recibes los pesos, no los datos ni el código de entrenamiento, así que «pesos abiertos» es más preciso.
+- ¿Se ahorra dinero enviando parte de la programación a modelos abiertos?
+- Puede ser. Por API, la salida cuesta $2,10 por 1M con Mistral Large 4 frente a $20 con Claude Opus 5.5. El ahorro real depende de cuántas tareas repitas con el modelo más fuerte.
+- [Artificial Analysis — clasificación de modelos e Intelligence Index](https://artificialanalysis.ai/leaderboards/models)
+- [Epoch AI — retraso de los modelos abiertos](https://epoch.ai/data-insights/open-closed-eci-gap)
+- [OpenAI — precios de la API](https://developers.openai.com/api/docs/pricing)
+- [OpenAI — obsolescencias, incluido fine-tuning](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic — precios de Claude](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Anthropic — modelos Claude](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google — precios de la API de Gemini](https://aistudio.google.com/docs/pricing)
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Mistral AI — Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0)
+- [OpenAI — ficha de gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+- [RunPod — precios de GPU](https://www.runpod.io/pricing)
+- [AI Act de la UE — artículo 53](https://artificialintelligenceact.eu/article/53/)
+- [Hu et al. — LoRA (arXiv:2106.09685)](https://arxiv.org/abs/2106.09685)
+- [Dettmers et al. — QLoRA (arXiv:2305.14314)](https://arxiv.org/abs/2305.14314)
+- نماذج الأوزان المفتوحة مثل gpt-oss وDeepSeek-V4 وMistral Large 4 يمكن تنزيلها وتشغيلها على أجهزتك، أما النماذج المملوكة مثل GPT-6.3 وClaude وGemini 4 فلا تُستخدم إلا عبر المورّد. ويتوقف الاختيار على القدرة والتكلفة والتحكم في البيانات والتخصيص وشروط الترخيص.
+- مقارنة بين نماذج الأوزان المفتوحة و⁨GPT⁩ و⁨Claude⁩ و⁨Gemini⁩: الفجوة في القدرات وأسعار ⁨API⁩ وتكلفة الاستضافة الذاتية والتراخيص والخصوصية.
+- **نماذج الأوزان المفتوحة (gpt-oss وDeepSeek-V4 وMistral Large 4 وQwen وLlama) يمكن تنزيلها واستضافتها وضبطها؛ أما النماذج المملوكة (GPT-6.3 وClaude وGemini) فهي خدمات API تتصدر حاليًا مؤشر Artificial Analysis Intelligence Index.** ولا تجدي الاستضافة الذاتية إلا إذا أبقى حجم استخدامك العتاد مشغولًا و
+- **فجوة القدرة:** تقدّر Epoch AI أن أقوى نماذج الأوزان المفتوحة تتأخر نحو 4 أشهر عن الطليعة المغلقة
+- **درجات المؤشر:** تمنح Artificial Analysis نموذج Claude Fable 5.2 درجة 65، وأفضل نموذج مفتوح الأوزان Kimi K3.1 Pro درجة 47
+- **أسعار API:** من $0.10/$0.50 (GPT-6 Luna) إلى $8/$40 (GPT-6.3 Astra وClaude Fable 5.2) لكل مليون رمز إدخال/إخراج
+- **الحد الأدنى للاستضافة الذاتية:** استئجار A100 80GB بسعر $2.09 للساعة يكلف نحو $50 يوميًا، مشغولة كانت أم لا
+- **السياق:** مليون رمز متاح لدى الطرفين، وتعلن Meta عشرة ملايين لنموذج Llama 4 Scout
+- **التراخيص:** توجد نماذج برخصتي Apache 2.0 وMIT، بينما لكل من Llama وGLM وKimi وMistral Large 4 رخصة خاصة
+- يمكن تنزيل نماذج الأوزان المفتوحة واستضافتها ذاتيًا، وتُستخدم النماذج المملوكة عبر API. مقارنة في القدرة والتكلفة والخصوصية والضبط الدقيق والتراخيص.
+- الفرق بين الأوزان المفتوحة وتراخيص المصدر المفتوح في نماذج اللغة
+- المفاضلة في التكلفة والقدرة بين النماذج المفتوحة والمملوكة
+- متى تختار الاستدلال المحلي أو الوصول عبر API
+- مقارنة كاملة: الأوزان المفتوحة مقابل النماذج المملوكة
+- مقارنة في 10 أبعاد: التكلفة والقدرة والسياق والخصوصية والضبط الدقيق والسيادة والسرعة والدعم والتحديثات والارتهان للمورّد.
+- الأوزان المفتوحة: عتاد أو استئجار GPU أو API لنموذج مفتوح. النماذج المملوكة: لكل رمز، من $0.10 إدخالًا إلى $40 إخراجًا لكل مليون.
+- الأوزان المفتوحة: أعلى درجة AA: ‏47 (Kimi K3.1 Pro). النماذج المملوكة: أعلى درجة AA: ‏65 (Claude Fable 5.2).
+- الأوزان المفتوحة: حتى مليون في عدة نماذج؛ Llama 4 Scout ‏10 ملايين بحسب Meta. النماذج المملوكة: نحو مليون في النماذج الحالية.
+- الأوزان المفتوحة: يمكن تشغيلها كاملة في أنظمتك. النماذج المملوكة: يعالجها المورّد أو السحابة.
+- الأوزان المفتوحة: LoRA وQLoRA وتدريب كامل حسب الرخصة. النماذج المملوكة: محدود؛ OpenAI تغلق الخدمة الذاتية.
+- الأوزان المفتوحة: أنت تختار المكان والمشغّل. النماذج المملوكة: حسب المنطقة وخيارات العقد.
+- الأوزان المفتوحة: تعتمد على العتاد وبيئة التشغيل. النماذج المملوكة: تعتمد على الحمل ومستوى الخدمة.
+- الأوزان المفتوحة: المجتمع أو مضيف مدفوع. النماذج المملوكة: دعم المورّد حسب الخطة.
+- الأوزان المفتوحة: أنت تقرر متى تبدّل الإصدار. النماذج المملوكة: المورّد يطلق الإصدارات ويوقفها.
+- الأوزان المفتوحة: منخفض: الأوزان قابلة للنقل. النماذج المملوكة: أعلى: الواجهة والسلوك والسعر بيد المورّد.
+- كيف تختار بين النماذج المفتوحة والمملوكة
+- إطار قرار يقوم على البيانات والحجم والتخصيص والبنية التحتية والجودة.
+- قرر أي البيانات يجوز خروجها من أنظمتك وبأي عقد؛ فهذا يفرز الخيارات أولًا.
+- سعّر حجمك على الـ API وقارنه بنحو $50 يوميًا لاستئجار A100 80GB.
+- قيّم الحاجة إلى الضبط الدقيق
+- إن لزم تدريب الأوزان فاختر نموذجًا مفتوحًا تسمح رخصته باستخدامك.
+- تأكد من ذاكرة GPU ومن يشغّل الخدمة، أو اختر حلًا مستضافًا.
+- مرر مجموعة الاختبار نفسها على المرشحين وقارن الجودة والزمن والتكلفة.
+- هل Llama مفتوح المصدر حقًا أم أوزان مفتوحة فقط؟
+- أوزان مفتوحة فقط. يستخدم Llama 4 رخصة Llama 4 Community License: يجب إظهار «Built with Llama»، وأن تبدأ أسماء النماذج الموزعة المبنية باستخدام Llama بكلمة «Llama»، ومن يتجاوز 700 مليون مستخدم نشط شهريًا يحتاج رخصة منفصلة من Meta.
+- أيهما أرخص: الاستضافة الذاتية أم API مملوكة؟
+- يتوقف على الحجم والـ API. استئجار A100 80GB نحو $50 يوميًا، أي ما يعادل نحو 4 ملايين رمز يوميًا على Claude Opus 5.5 ونحو 170 مليونًا على GPT-6 Luna، إن استطاعت GPU تحمّل الحمل.
+- هل يؤثر قانون الذكاء الاصطناعي الأوروبي في النماذج المفتوحة؟
+- نعم. تتوقف الواجبات على الاستخدام ودورك. وتسري التزامات الملحق الثالث عالية المخاطر من 2 ديسمبر 2027. وهناك إعفاءات للنماذج العامة مفتوحة المصدر، دون ذات المخاطر النظامية.
+- ما أقرب نموذج مفتوح الأوزان إلى الطليعة المملوكة؟
+- في Artificial Analysis Intelligence Index يتصدر Kimi K3.1 Pro المفتوحة بدرجة 47 مقابل 65 لـ Claude Fable 5.2. وتقدّر Epoch AI التأخر بنحو 4 أشهر.
+- هل يمكنني ضبط نماذج GPT ضبطًا دقيقًا؟
+- ليس كعميل جديد للخدمة الذاتية. أعلنت OpenAI أنها لا تقبل مهامًا جديدة من 15 ديسمبر 2026، ونماذج GPT-6 ليست في قائمة أسعار الضبط. ويمكن ضبط الأوزان المفتوحة بـ LoRA أو QLoRA.
+- ما العتاد اللازم لتشغيل نموذج مفتوح محليًا؟
+- يتوقف على النموذج. يعمل gpt-oss-20b بنحو 16GB، وgpt-oss-120b على GPU واحدة 80GB. والنماذج من 700 مليار فأكثر تحتاج عدة وحدات. ولدى Llama 4 Scout ‏109 مليارات معامل إجمالًا، فخطط للذاكرة على أساسها لا على 17 مليارًا النشطة.
+- هل يمكن تشغيل النماذج المفتوحة على MacBook؟
+- نعم للصغيرة، عبر Ollama أو LM Studio. يناسب جهاز بذاكرة 16GB النماذج الصغيرة، أما gpt-oss-120b فحجم تنزيله 65GB ويحتاج ذاكرة كبيرة. لم تختبر PromptQuorum هذا النموذج على MacBook.
+- هل للنماذج المفتوحة حدود النماذج المملوكة نفسها؟
+- في الأساس نعم: كلاهما قد يختلق، وله تاريخ انقطاع وسياق محدود. والضبط الدقيق يحسن السلوك المتخصص دون إزالة هذه الحدود.
+- ما أفضل نموذج مفتوح للبرمجة؟
+- لا توجد إجابة واحدة. من المرشحين Kimi K3.1 Pro وDeepSeek-V4 وGLM-5.3، وعلى عتاد أصغر Qwen4-35B-A3B أو gpt-oss. اختبرها على مستودعك؛ فلم تختبرها PromptQuorum لهذه الصفحة.
+- هل يمكن استخدام النماذج المفتوحة تجاريًا؟
+- غالبًا نعم، لكن راجع كل رخصة. Apache 2.0 وMIT متساهلتان. وتشترط Llama الإسناد ولها حد للمستخدمين، ويضيف GLM-5.3 شرطًا لكبار مزودي النماذج كخدمة.
+- ما LoRA ولماذا يهم في الضبط الدقيق؟
+- يدرّب LoRA ‏(Low-Rank Adaptation) مصفوفات تكييف صغيرة مع تجميد الأوزان الأساسية، فيحتاج ذاكرة أقل بكثير من التدريب الكامل. ويجمعه QLoRA مع نموذج أساس بأربعة بتات.
+- ما خليط الخبراء (MoE) ولماذا يهم؟
+- يفعّل MoE جزءًا من الشبكة لكل رمز، فيقل الحساب، لكن يجب تحميل كل المعاملات. لدى gpt-oss-120b ‏117 مليارًا منها 5.1 مليار نشطة.
+- كيف يختلف Llama 4 عن GPT أو Claude؟
+- أوزان Llama 4 قابلة للتنزيل والاستضافة الذاتية برخصة Meta، أما GPT وClaude فعبر المورّد فقط. ويستخدم Llama 4 بنية MoE ويفعّل Scout وMaverick كل منهما 17 مليار معامل.
+- هل تنطبق قوانين حماية البيانات عند الاستضافة الذاتية؟
+- نعم إن عالجت بيانات شخصية. الاستضافة الذاتية تغني عن اتفاق مع مورّد نموذج، لكن تبقى الأسس القانونية وحقوق الأفراد والأمن والحذف.
+- هل تناسب نماذج الأوزان المفتوحة الشركات الصغيرة؟
+- نعم إن وُجد من يشغّلها. فالنماذج الصغيرة تعمل على محطة عمل واحدة، وإلا فالـ API أو الاستضافة المُدارة أسهل عادةً.
+- ما الفرق بين نموذج الأوزان المفتوحة والنموذج المحلي؟
+- الأوزان المفتوحة تصف الإتاحة: يمكنك التنزيل. والنموذج المحلي يصف مكان التشغيل: على جهازك. ويمكن تشغيل المفتوح في السحابة، ويحتاج المحلي أوزانًا قابلة للتنزيل.
+- بمَ يختلف ذلك عن البرمجيات مفتوحة المصدر؟
+- في البرمجيات يعني المصدر المفتوح شيفرة مصدرية برخصة مفتوحة. وفي نماذج اللغة تحصل غالبًا على الأوزان فقط دون بيانات أو شيفرة التدريب، لذا «الأوزان المفتوحة» أدق.
+- هل يوفر توجيه بعض مهام البرمجة إلى نماذج مفتوحة المال؟
+- ربما. فسعر الإخراج عبر API هو $2.10 لكل مليون لدى Mistral Large 4 مقابل $20 لدى Claude Opus 5.5. ويتوقف التوفير الفعلي على عدد المهام التي تعاد بالنموذج الأقوى.
+- **تمنحك نماذج الأوزان المفتوحة التحكم، وتمنحك النماذج المملوكة أعلى الدرجات دون عبء البنية التحتية.** وتتوقف التكلفة على حجم الاستخدام وعلى الـ API التي تقارن بها.
+- الأوزان المفتوحة تعني ملفات نماذج قابلة للتنزيل (gpt-oss وDeepSeek-V4 وMistral Large 4 وQwen وLlama)، والمملوكة تعني API فقط (GPT-6.3 وClaude وGemini). والأوزان المفتوحة ليست هي المصدر المفتوح.
+- تقدّر Epoch AI أن أقوى نماذج الأوزان المفتوحة تتأخر نحو 4 أشهر عن الطليعة المغلقة، ويختلف الفارق باختلاف المعيار والمهمة.
+- استئجار A100 80GB يكلف نحو $50 يوميًا. ويتعادل أمام Claude Opus 5.5 عند نحو 4 ملايين رمز يوميًا، وأمام GPT-6 Luna عند نحو 170 مليونًا فقط.
+- نقاط قوة المملوكة: أعلى الدرجات والتوسع المُدار ومنظومات الأدوات. ونقاط قوة المفتوحة: الاستضافة الذاتية وضبط الأوزان والعمل دون اتصال وحرية اختيار المضيف.
+- تُغلق OpenAI خدمة الضبط الدقيق الذاتي. ويمكن ضبط الأوزان المفتوحة بـ LoRA أو QLoRA ضمن شروط الترخيص.
+- الاستضافة الذاتية تُخرج مورّد النموذج من مسار البيانات، لكنها لا تجعل النظام وحدها متوافقًا مع GDPR أو قوانين حماية البيانات أو قانون الذكاء الاصطناعي الأوروبي.
+- ما هو نموذج اللغة مفتوح المصدر؟
+- **«المصدر المفتوح» و«الأوزان المفتوحة» ليسا مترادفين.** فرخص مثل Apache 2.0 وMIT تجيز الاستخدام والتعديل وإعادة التوزيع بشروط قليلة. أما الأوزان المفتوحة فتعني فقط إمكانية تنزيل المعاملات المدرَّبة. بعض النماذج تستخدم Apache 2.0 أو MIT (gpt-oss وQwen4-35B-A3B وDeepSeek-V4-Pro)، وأخرى مثل Llama 4 رخص
+- **النماذج المملوكة ليست هذا ولا ذاك.** فأوزان OpenAI (GPT-6) وAnthropic (Claude) وGoogle (Gemini) غير منشورة، وتُستخدم عبر API أو تطبيق.
+- ولهذا الفرق أثر في الامتثال والتخصيص والتحكم في البيانات. [كيف تعمل نماذج اللغة ولماذا تهم الأوزان](/ar/prompt-engineering/how-llms-actually-work).
+- الأوزان المفتوحة تعني أن معاملات النموذج قابلة للتنزيل برخصة ما، والمصدر المفتوح يعني أن الرخصة تستوفي أيضًا شروط المصدر المفتوح.
+- ما هو نموذج اللغة المملوك؟
+- **النموذج المملوك نموذج مغلق: يحتفظ المورّد بالأوزان ويتحكم في التحديثات.** وتبيع OpenAI وAnthropic وGoogle نماذجها الرئيسية بهذه الطريقة، فلا يمكنك تنزيل الأوزان أو تشغيلها على عتادك.
+- **الدفع لكل رمز.** لكل مليون رمز إدخال/إخراج يكلف GPT-6.3 Astra $8/$40، وClaude Opus 5.5 $4/$20، وGemini 4 Carbon $4/$20. لا عتاد تشتريه، لكن الإنفاق يرتفع مع الاستخدام.
+- **المورّد هو من يقرر الإصدارات والإيقاف.** يمكنك تثبيت معرّف نموذج لفترة، لكنه يُوقف في النهاية وعليك الانتقال.
+- اضبط حدود الإنفاق والتنبيهات في حساب API. فالوكلاء طويلو التشغيل يستهلكون رموزًا أكثر بكثير من المحادثة.
+- المفاهيم والتعريفات الأساسية
+- **نموذج الأوزان المفتوحة.** تُنشر معاملاته المدرَّبة للتنزيل، فيمكن استضافته ذاتيًا وضبطه إن سمح الترخيص. أمثلة: gpt-oss وDeepSeek-V4 وMistral Large 4 وQwen4-35B-A3B وLlama 4.
+- **النموذج المملوك.** لا تُنشر أوزانه، ويُستخدم عبر API أو تطبيق. أمثلة: GPT-6.3 وClaude Opus 5.5 وGemini 4.
+- **الضبط الدقيق.** تدريب إضافي لنموذج مدرَّب مسبقًا على أمثلتك لضبط الأسلوب أو المصطلحات أو السلوك.
+- **تاريخ انقطاع المعرفة.** بعده لا بيانات تدريب لدى النموذج. تذكر Anthropic يونيو 2026 لنماذج Claude الحالية، وتذكر OpenAI ‏18 مايو 2026 لنموذج GPT-6.3 Astra.
+- **خليط الخبراء (MoE).** بنية تفعّل جزءًا فقط من المعاملات لكل رمز. لدى gpt-oss-120b ‏117 مليار معامل منها 5.1 مليار نشطة، ويجب تحميلها كلها في الذاكرة.
+- نموذج الأوزان المفتوحة ملف تشغّله بنفسك، والنموذج المملوك خدمة تستأجرها.
+- ما الفرق بين نماذج اللغة مفتوحة المصدر والمملوكة؟
+- يمكنك تنزيل النماذج المفتوحة وتشغيلها على العتاد الذي تختاره وضبطها غالبًا. أما المملوكة فلا تُستخدم إلا عبر المورّد الذي يتولى البنية التحتية والتحديثات.
+- هل النماذج مفتوحة المصدر جيدة مثل المملوكة؟
+- ليس عند القمة. ففي Artificial Analysis Intelligence Index تتصدر المملوكة: 65 لـ Claude Fable 5.2 مقابل 47 لـ Kimi K3.1 Pro. وللمهام المحددة كالتصنيف والاستخراج والتلخيص قد يكفي نموذج مفتوح أصغر؛ اختبره على بياناتك.
+- متى ينبغي للشركات استخدام النماذج مفتوحة المصدر؟
+- استخدم الأوزان المفتوحة حين يجب أن تبقى البيانات في أنظمتك، أو حين تحتاج العمل دون اتصال أو ضبط الأوزان، أو حين يبقي حجم استخدامك وحدات GPU مشغولة بتكلفة أقل من الـ API البديلة.
+- هل يمكن للنماذج المفتوحة أن تحل محل المملوكة؟
+- في كثير من المهام المحددة نعم. أما أصعب الاستدلال والعمل الوكيلي الطويل فدرجات المملوكة فيه أعلى حاليًا. وتوزع فرق كثيرة المهام: الروتيني أو الحساس إلى نموذج مفتوح، والمتطلب إلى نموذج مملوك.
+- أنت تستضيف الأوزان وفق الرخصة
+- أفضل مفتوح: 47 في مؤشر AA
+- تُرسل إلى المورّد أو السحابة
+- إطار القرار: أيهما تختار؟
+- **لقرار أولي.** انظر أي قائمة توافق قيودك ثم تحقق باختبار على بياناتك.
+- **اختر الأوزان المفتوحة إذا:**
+- • وجب بقاء البيانات في بنيتك التحتية
+- • أبقى حجمك وحدات GPU مشغولة
+- • أردت تقليل الاعتماد على مورّد واحد
+- • كان حجمك منخفضًا أو متقلبًا
+- • أردت أدوات المورّد ووكلاءه
+- **اختر الحل الهجين إذا:**
+- • كانت بعض البيانات حساسة وبعض المهام لا
+- • أمكن توجيه الروتيني إلى نموذج أرخص
+- • أردت المقارنة قبل الالتزام
+- مقارنة النماذج: المفتوحة والمملوكة
+- عمل وكيلي طويل (Anthropic)
+- النموذج الرئيسي لـ OpenAI
+- نحو 1.05 تريليون، 52 مليارًا نشطة
+- أوزان مفتوحة (Apache 2.0)
+- أوزان مفتوحة (Apache 2.0)
+- مشهد نماذج الأوزان المفتوحة في 2026
+- **عدة مورّدين ينشرون الآن نماذج كبيرة مفتوحة الأوزان.** نموذج [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) من Moonshot AI (2.8 تريليون معامل، نحو 104 مليارات نشطة، سياق مليون) هو الأعلى درجة بين المفتوحة في Artificial Analysis. و[DeepSeek-V4-Pro](https://huggingface.co/deepseek-a
+- **أوروبا والصين تنشران نماذج كبيرة.** لدى [Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0) نحو 1.05 تريليون معامل (52 مليارًا نشطة) وسياق مليون برخصة Mistral Ecosystem Open Weight License. ولنموذج Z.AI المسمى [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) (753 مليارًا) رخصة خاص
+- **النماذج الأصغر هي ما تستطيع معظم الفرق استضافته.** يعمل [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) (Apache 2.0) على GPU واحدة 80GB، ويعمل gpt-oss-20b بنحو 16GB من الذاكرة. ويفعّل [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (Apache 2.0) ثلاثة مليارات معامل لكل رمز.
+- **Llama 4 عائلة Meta القابلة للتنزيل برخصتها الخاصة.** صدر Scout (109 مليارات إجمالًا، 17 نشطة) وMaverick (400 مليار إجمالًا، 17 نشطة) في 2025. ومن حيث الذاكرة: نحو 16GB لـ gpt-oss-20b، وGPU واحدة 80GB لـ gpt-oss-120b، وعدة وحدات GPU لمراكز البيانات لما يتجاوز 700 مليار.
+- ابدأ بنموذج يناسب عتادك، وقِس الجودة والسرعة على مهمتك، ثم فكّر في توسعة أكبر.
+- مشهد النماذج المملوكة في 2026
+- **تُستخدم النماذج المملوكة عبر API وتطبيقات المورّدين ولا تُنشر أوزانها.** فتقبل أسعارهم وشروطهم ودورة حياة نماذجهم.
+- **OpenAI:** لدى [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) سياق 1.05 مليون رمز (922 ألف إدخال كحد أقصى) وسعره $8/$40 لكل مليون حتى 272 ألف رمز إدخال. ويكلف GPT-6.1 Sol ‏$2/$10 وGPT-6 Luna ‏$0.10/$0.50.
+- **Anthropic:** يستهدف [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/models/overview) ($8/$40) العمل الوكيلي المتطلب، وClaude Opus 5.5 ($4/$20) هو الخيار الموصى به، وSonnet 5.5 بسعر $2/$10، وHaiku 5.5 ابتداءً من $0.10/$0.50. ولكل منها سياق مليون رمز.
+- **Google:** يأتي [Gemini 4](https://aistudio.google.com/docs/pricing) بإصدارات Carbon ($4/$20) وNeon ($3/$15) وHydrogen ($1.50/$7.50) بمليون رمز إدخال. ويكلف Gemini 3.8 Flash ‏$0.75/$3.75 حتى 31 ديسمبر 2026 ثم $1.50/$7.50 من 1 يناير 2027.
+- أداء المعايير: أين تقف الفجوة
+- **تتصدر النماذج المملوكة المؤشرات العامة، ويختلف حجم الفارق باختلاف المقياس.**
+- [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/leaderboards/models) للمملوكة: Claude Fable 5.2 ‏65 · GPT-6.3 Astra ‏64 · Gemini 4 Neon ‏62
+- المؤشر نفسه للأوزان المفتوحة: Kimi K3.1 Pro ‏47 · Amazon Ergo ‏38 · Tencent Hy4 ‏35 · DeepSeek V4.1 Flash ‏32
+- [Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap): منذ يناير 2026 تتأخر أقوى النماذج المفتوحة نحو 4 أشهر، أو 8 نقاط في مؤشر قدراتها. وفي القدرات السيبرانية تذكر Epoch من 6 إلى 7 أشهر.
+- **المؤشر العام ليس مهمتك.** لم تختبر PromptQuorum هذه النماذج مقابل بعضها لهذه الصفحة. راجع [اختيار النموذج المناسب](/ar/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model).
+- تتغير الترتيبات مع كل إصدار، والدرجات عند أقصى جهد استدلال. أعد التحقق قبل القرار.
+- مقارنة التكلفة: API مقابل الاستضافة الذاتية
+- **الاستضافة الذاتية تكلفة ثابتة والـ API متغيرة.** استئجار A100 80GB PCIe يكلف $2.09 للساعة على [RunPod](https://www.runpod.io/pricing) Secure Cloud ‏($1.19 على Community Cloud)، أي نحو $50 يوميًا سواء شُغلت أم لا.
+- **عند 5 ملايين رمز يوميًا** (نصفها إدخال ونصفها إخراج) تبلغ فاتورة API نحو $60 مع Claude Opus 5.5، و$30 مع GPT-6.1 Sol أو Claude Sonnet 5.5، و$11.25 مع Gemini 3.8 Flash، و$1.50 مع GPT-6 Luna.
+- **نقطة التعادل مقابل GPU بـ $50 يوميًا:** نحو 4 ملايين رمز يوميًا أمام Opus 5.5، و8 ملايين أمام Sol أو Sonnet 5.5، و22 مليونًا أمام Gemini 3.8 Flash، و170 مليونًا أمام GPT-6 Luna.
+- ويفترض ذلك أن GPU واحدة تخدم هذا الحجم بنموذج مقبول. ويعتمد معدل المعالجة على النموذج والتكميم والتجميع، فقِسه. وقد لا يبلغ النموذج المفتوح جودة الـ API التي يحل محلها.
+- تحقق من الأسعار: [OpenAI](https://developers.openai.com/api/docs/pricing) · [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [Google](https://aistudio.google.com/docs/pricing). الأسعار المعلنة بتاريخ 13 ديسمبر 2026. راجع [الرموز والتكاليف والحدود](/ar/prompt-engineering/tokens
+- أضف إلى الاستضافة الذاتية الكهرباء أو الإيجار ووقت الخمول والموظفين والمراقبة والتحديثات قبل المقارنة.
+- تُباع الأوزان المفتوحة أيضًا عبر API: تسعّر Mistral نموذج Mistral Large 4 بـ $0.70 لكل مليون رمز إدخال و$2.10 للإخراج.
+- الخصوصية وسيادة البيانات وقانون الذكاء الاصطناعي الأوروبي
+- **مع النموذج المستضاف ذاتيًا تعالج أنظمتك المطالبات، لا مورّد النموذج.** وراجع بيئة التشغيل والأدوات أيضًا: فالسجلات والقياس عن بعد والميزات السحابية قد ترسل بيانات. ومع API مملوكة تذهب الطلبات إلى المورّد أو السحابة وفق شروط الاحتفاظ والمعالجة لديهم.
+- **يحدد قانون الذكاء الاصطناعي الأوروبي الواجبات حسب الاستخدام لا حسب انفتاح الأوزان.** وتسري التزامات المخاطر العالية للاستخدامات المستقلة في الملحق الثالث، كالتوظيف والائتمان، من 2 ديسمبر 2027 بعد حزمة Digital Omnibus. ولا تشمل إعفاءات المصدر المفتوح في [المادة 53](https://artificialintelligenceact
+- **القطاعات المنظمة ليست محصورة تلقائيًا في الاستضافة الذاتية.** يمكن استخدام السحابة بعقود ومواقع بيانات مناسبة، وكفاية ذلك سؤال قانوني لكل حالة.
+- عند معالجة مورّد API لبيانات شخصية يلزم عادةً اتفاق معالجة (مثل GDPR أو أنظمة حماية البيانات في دول الخليج). والاستضافة الذاتية تستغني عن ذلك المورّد مع بقاء واجباتك الأخرى.
+- هذه معلومات عامة وليست استشارة قانونية. استشر مختصًا قبل الاختيار لبيانات منظمة.
+- الضبط الدقيق والتخصيص: تفوق الأوزان المفتوحة
+- **الأوزان القابلة للتنزيل تُضبط مباشرة.** يدرّب LoRA مصفوفات تكييف صغيرة بدل كل المعاملات، ويضيف QLoRA تكميمًا بأربعة بتات لتقليل الذاكرة. وتبقى المحوّلات لديك وفق الرخصة.
+- **خيارات المملوكة تضيق.** أعلنت OpenAI أنها تتوقف عن قبول [مهام الضبط الدقيق الذاتي](https://developers.openai.com/api/docs/deprecations) الجديدة في 15 ديسمبر 2026. ولا توفر [Gemini API](https://ai.google.dev/gemini-api/docs/model-tuning) ضبطًا، وتقدمه Google لبعض النماذج على منصتها السحابية. ولا تذ
+- **الأمن:** الضبط لدى المورّد يعني رفع بيانات التدريب، أما التدريب الذاتي فيبقيها لديك. راجع [حقن المطالبات والأمن](/ar/prompt-engineering/prompt-injection-and-security).
+- جرّب أولًا تحسين المطالبات والاسترجاع، ثم اضبط حين تتوفر أمثلة كافية وفجوة قابلة للقياس.
+- الفروق الرئيسية بين النماذج مفتوحة المصدر والمملوكة
+- **عشرة أبعاد جنبًا إلى جنب.** لا تفوز فئة في كل شيء.
+- عتاد أو استئجار GPU أو API لنموذج مفتوح
+- لكل رمز، من $0.10 إدخالًا إلى $40 إخراجًا لكل مليون
+- أعلى درجة AA: ‏47 (Kimi K3.1 Pro)
+- أعلى درجة AA: ‏65 (Claude Fable 5.2)
+- حتى مليون في عدة نماذج؛ Llama 4 Scout ‏10 ملايين بحسب Meta
+- نحو مليون في النماذج الحالية
+- يمكن تشغيلها كاملة في أنظمتك
+- يعالجها المورّد أو السحابة
+- LoRA وQLoRA وتدريب كامل حسب الرخصة
+- محدود؛ OpenAI تغلق الخدمة الذاتية
+- أنت تختار المكان والمشغّل
+- حسب المنطقة وخيارات العقد
+- تعتمد على العتاد وبيئة التشغيل
+- تعتمد على الحمل ومستوى الخدمة
+- أنت تقرر متى تبدّل الإصدار
+- المورّد يطلق الإصدارات ويوقفها
+- منخفض: الأوزان قابلة للنقل
+- أعلى: الواجهة والسلوك والسعر بيد المورّد
+- المفتوحة مقابل المملوكة في هندسة المطالبات
+- **النماذج المحلية تجعل التكرار رخيصًا.** تعيد تشغيل المطالبة دون دفع لكل رمز وتثبّت الإصدار أثناء المقارنة.
+- **الـ API أسرع بداية.** ترسل الطلب وتقرأ الرد دون تنزيل أو إعداد GPU.
+- **المطالبات لا تنتقل كما هي.** طوّر محليًا إن شئت ثم أعد الاختبار على نموذج الإنتاج، مثل gpt-oss محليًا وClaude أو GPT في الإنتاج.
+- متى تستخدم النماذج مفتوحة المصدر
+- **اختر الأوزان المفتوحة حين يغلب التحكم في البيانات أو العمل دون اتصال أو الحجم أو التخصيص العميق.** حالات معتادة:
+- **بيانات حساسة:** سجلات لا ينبغي أن تصل إلى مورّد خارجي. اقرنها بـ[ضوابط ضد حقن المطالبات](/ar/prompt-engineering/prompt-injection-and-security).
+- **حجم كبير وثابت:** تصنيف أو استخراج أو تلخيص يشغل وحدات GPU، مقارنةً بـ[تكلفة API](/ar/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting).
+- **ضبط متخصص:** لديك أمثلة موسومة وتريد تدريب الأوزان.
+- **مواقع دون اتصال:** السفن أو المصانع أو الشبكات المعزولة.
+- **قابلية التدقيق:** تتحكم في السجلات والإصدارات وبيئة التشغيل.
+- **ميزانية متوقعة:** تكلفة العتاد أو الإيجار معروفة مسبقًا.
+- متى تستخدم النماذج المملوكة
+- **اختر المملوكة حين يهم أعلى أداء وغياب البنية التحتية.** حالات معتادة:
+- **استدلال صعب متعدد الخطوات:** تركيب البحوث والوكلاء المعقدون، حيث تتصدر المملوكة.
+- **مستندات طويلة:** نوافذ مليون رمز دون تجهيز عتاد.
+- **دون تشغيل GPU:** يتولى المورّد التوفر والتوسع.
+- **الأدوات والوكلاء:** استخدام أدوات مدمج.
+- **حجم منخفض أو متقلب:** تدفع ما ترسله فقط.
+- **الصور ومدخلات أخرى:** تقبل الـ API الرئيسية الحالية الصور.
+- البنى الهجينة (مفتوحة + مغلقة)
+- **توجّه البنية الهجينة كل طلب إلى نموذج مفتوح أو مملوك** بحسب الحساسية والصعوبة والتكلفة.
+- **تبقى البيانات الحساسة محليًا، وتذهب المهام الصعبة الخالية منها إلى API.**
+- **العمل الدفعي على نموذج محلي، والتفاعلي عبر API.**
+- **قارن جنبًا إلى جنب:** أرسل [مطالبة](/ar/prompt-engineering/what-is-prompt-engineering) واحدة عبر PromptQuorum إلى نموذج Ollama محلي وإلى GPT وClaude وGemini وقارن الجودة والزمن والتكلفة.
+- **البرمجة:** وجّه التعديلات الروتينية إلى نموذج مفتوح والإخفاقات إلى نموذج طليعي؛ والتوفير يعتمد على معدل التصعيد.
+- **الأوزان المفتوحة ليست أرخص تلقائيًا.** فـ GPU بـ $50 يوميًا مكلفة أمام API لنموذج صغير عند حجم منخفض.
+- **الفجوة تعتمد على المهمة.** درجة أدنى لا تحسم هل يكفي النموذج لمهمة الاستخراج لديك.
+- **القابل للتنزيل ليس بالضرورة مفتوح المصدر.** اقرأ الرخصة: لدى Llama وGLM وKimi وMistral Large 4 شروط خاصة.
+- **الاستضافة الذاتية ليست أأمن تلقائيًا.** [كل النماذج قد تختلق](/ar/prompt-engineering/ai-limitations-what-llms-cant-do)، و[حقن المطالبات](/ar/prompt-engineering/prompt-injection-and-security) يصيب الفئتين.
+- متى تختار المفتوحة أو المملوكة
+- **اختر المفتوحة حين** لا يجوز خروج البيانات، أو تحتاج العمل دون اتصال أو الضبط، أو يجعل الحجم الثابت وحدات GPU أرخص من الـ API.
+- **اختر المملوكة حين** تحتاج أعلى الدرجات دون GPU، أو يكون الحجم منخفضًا، أو تريد البدء اليوم.
+- كيف تختار بين النماذج المفتوحة والمملوكة
+- **حدد متطلبات البيانات.** قرر أي البيانات يجوز خروجها من أنظمتك وبأي عقد؛ فهذا يفرز الخيارات أولًا.
+- **احسب حجم الرموز اليومي.** سعّر حجمك على الـ API وقارنه بنحو $50 يوميًا لاستئجار A100 80GB.
+- **قيّم الحاجة إلى الضبط الدقيق.** إن لزم تدريب الأوزان فاختر نموذجًا مفتوحًا تسمح رخصته باستخدامك.
+- **تحقق من البنية التحتية.** تأكد من ذاكرة GPU ومن يشغّل الخدمة، أو اختر حلًا مستضافًا.
+- **اختبر على مهمتك.** مرر مجموعة الاختبار نفسها على المرشحين وقارن الجودة والزمن والتكلفة.
+- [الأوزان المفتوحة](/ar/prompt-engineering/prompt-engineering-glossary#open-weights) — معاملات قابلة للتنزيل قد تقيدها الرخصة
+- [الضبط الدقيق](/ar/prompt-engineering/prompt-engineering-glossary#fine-tuning) — إعادة تدريب النموذج على بياناتك
+- [LoRA](/ar/prompt-engineering/prompt-engineering-glossary#lora) — ضبط فعّال بمحوّلات منخفضة الرتبة
+- [RAG](/ar/prompt-engineering/prompt-engineering-glossary#rag) — توليد مستند إلى وثائق خارجية
+- [نافذة السياق](/ar/prompt-engineering/prompt-engineering-glossary#context-window) — أقصى عدد رموز للإدخال والإخراج
+- [VRAM](/ar/prompt-engineering/prompt-engineering-glossary#vram) — ذاكرة GPU اللازمة للاستدلال
+- **الأسئلة الغامضة لا تعطي مقارنات مفيدة.** اذكر الحجم والقيود والمتطلبات.
+- أيهما أفضل، المفتوح المصدر أم GPT؟
+- نعالج 20 مليون رمز يوميًا من تذاكر الدعم ويجب أن تبقى البيانات داخل الاتحاد الأوروبي. قارن gpt-oss-120b مستضافًا ذاتيًا مع GPT-6.1 Sol عبر API: التكلفة اليومية ومعالجة البيانات وإمكانات الضبط وكيفية اختبار تصنيف التذاكر.
+- الحجم + القيود + المتطلبات
+- [الأساسيات: GPT أم Claude أم Gemini؟ كيف تختار النموذج الصحيح](/ar/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — مقارنة تفصيلية للنماذج المملوكة المتقدمة
+- هل Llama مفتوح المصدر حقًا أم أوزان مفتوحة فقط؟
+- أوزان مفتوحة فقط. يستخدم Llama 4 رخصة [Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE): يجب إظهار «Built with Llama»، وأن تبدأ أسماء النماذج الموزعة المبنية باستخدام Llama بكلمة «Llama»، ومن يتجاوز 700 مليون مستخدم نشط شهريًا يحتاج رخصة منفصلة م
+- أيهما أرخص: الاستضافة الذاتية أم API مملوكة؟
+- يتوقف على الحجم والـ API. استئجار A100 80GB نحو $50 يوميًا، أي ما يعادل نحو 4 ملايين رمز يوميًا على Claude Opus 5.5 ونحو 170 مليونًا على GPT-6 Luna، إن استطاعت GPU تحمّل الحمل.
+- هل يؤثر قانون الذكاء الاصطناعي الأوروبي في النماذج المفتوحة؟
+- نعم. تتوقف الواجبات على الاستخدام ودورك. وتسري التزامات الملحق الثالث عالية المخاطر من 2 ديسمبر 2027. وهناك إعفاءات للنماذج العامة مفتوحة المصدر، دون ذات المخاطر النظامية.
+- ما أقرب نموذج مفتوح الأوزان إلى الطليعة المملوكة؟
+- في Artificial Analysis Intelligence Index يتصدر Kimi K3.1 Pro المفتوحة بدرجة 47 مقابل 65 لـ Claude Fable 5.2. وتقدّر Epoch AI التأخر بنحو 4 أشهر.
+- هل يمكنني ضبط نماذج GPT ضبطًا دقيقًا؟
+- ليس كعميل جديد للخدمة الذاتية. أعلنت OpenAI أنها لا تقبل مهامًا جديدة من 15 ديسمبر 2026، ونماذج GPT-6 ليست في قائمة أسعار الضبط. ويمكن ضبط الأوزان المفتوحة بـ LoRA أو QLoRA.
+- ما العتاد اللازم لتشغيل نموذج مفتوح محليًا؟
+- يتوقف على النموذج. يعمل gpt-oss-20b بنحو 16GB، وgpt-oss-120b على GPU واحدة 80GB. والنماذج من 700 مليار فأكثر تحتاج عدة وحدات. ولدى Llama 4 Scout ‏109 مليارات معامل إجمالًا، فخطط للذاكرة على أساسها لا على 17 مليارًا النشطة.
+- هل يمكن تشغيل النماذج المفتوحة على MacBook؟
+- نعم للصغيرة، عبر Ollama أو LM Studio. يناسب جهاز بذاكرة 16GB النماذج الصغيرة، أما gpt-oss-120b فحجم تنزيله 65GB ويحتاج ذاكرة كبيرة. لم تختبر PromptQuorum هذا النموذج على MacBook.
+- هل للنماذج المفتوحة حدود النماذج المملوكة نفسها؟
+- في الأساس نعم: كلاهما قد يختلق، وله تاريخ انقطاع وسياق محدود. والضبط الدقيق يحسن السلوك المتخصص دون إزالة هذه الحدود.
+- ما أفضل نموذج مفتوح للبرمجة؟
+- لا توجد إجابة واحدة. من المرشحين Kimi K3.1 Pro وDeepSeek-V4 وGLM-5.3، وعلى عتاد أصغر Qwen4-35B-A3B أو gpt-oss. اختبرها على مستودعك؛ فلم تختبرها PromptQuorum لهذه الصفحة.
+- هل يمكن استخدام النماذج المفتوحة تجاريًا؟
+- غالبًا نعم، لكن راجع كل رخصة. Apache 2.0 وMIT متساهلتان. وتشترط Llama الإسناد ولها حد للمستخدمين، ويضيف GLM-5.3 شرطًا لكبار مزودي النماذج كخدمة.
+- ما LoRA ولماذا يهم في الضبط الدقيق؟
+- يدرّب LoRA ‏(Low-Rank Adaptation) مصفوفات تكييف صغيرة مع تجميد الأوزان الأساسية، فيحتاج ذاكرة أقل بكثير من التدريب الكامل. ويجمعه QLoRA مع نموذج أساس بأربعة بتات.
+- ما خليط الخبراء (MoE) ولماذا يهم؟
+- يفعّل MoE جزءًا من الشبكة لكل رمز، فيقل الحساب، لكن يجب تحميل كل المعاملات. لدى gpt-oss-120b ‏117 مليارًا منها 5.1 مليار نشطة.
+- كيف يختلف Llama 4 عن GPT أو Claude؟
+- أوزان Llama 4 قابلة للتنزيل والاستضافة الذاتية برخصة Meta، أما GPT وClaude فعبر المورّد فقط. ويستخدم Llama 4 بنية MoE ويفعّل Scout وMaverick كل منهما 17 مليار معامل.
+- هل تنطبق قوانين حماية البيانات عند الاستضافة الذاتية؟
+- نعم إن عالجت بيانات شخصية. الاستضافة الذاتية تغني عن اتفاق مع مورّد نموذج، لكن تبقى الأسس القانونية وحقوق الأفراد والأمن والحذف.
+- هل تناسب نماذج الأوزان المفتوحة الشركات الصغيرة؟
+- نعم إن وُجد من يشغّلها. فالنماذج الصغيرة تعمل على محطة عمل واحدة، وإلا فالـ API أو الاستضافة المُدارة أسهل عادةً.
+- ما الفرق بين نموذج الأوزان المفتوحة والنموذج المحلي؟
+- الأوزان المفتوحة تصف الإتاحة: يمكنك التنزيل. والنموذج المحلي يصف مكان التشغيل: على جهازك. ويمكن تشغيل المفتوح في السحابة، ويحتاج المحلي أوزانًا قابلة للتنزيل.
+- بمَ يختلف ذلك عن البرمجيات مفتوحة المصدر؟
+- في البرمجيات يعني المصدر المفتوح شيفرة مصدرية برخصة مفتوحة. وفي نماذج اللغة تحصل غالبًا على الأوزان فقط دون بيانات أو شيفرة التدريب، لذا «الأوزان المفتوحة» أدق.
+- هل يوفر توجيه بعض مهام البرمجة إلى نماذج مفتوحة المال؟
+- ربما. فسعر الإخراج عبر API هو $2.10 لكل مليون لدى Mistral Large 4 مقابل $20 لدى Claude Opus 5.5. ويتوقف التوفير الفعلي على عدد المهام التي تعاد بالنموذج الأقوى.
+- [Artificial Analysis — ترتيب النماذج ومؤشر الذكاء](https://artificialanalysis.ai/leaderboards/models)
+- [Epoch AI — تأخر النماذج المفتوحة](https://epoch.ai/data-insights/open-closed-eci-gap)
+- [OpenAI — أسعار API](https://developers.openai.com/api/docs/pricing)
+- [OpenAI — الإيقافات ومنها الضبط الدقيق](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic — أسعار Claude](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Anthropic — نماذج Claude](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google — أسعار Gemini API](https://aistudio.google.com/docs/pricing)
+- [Meta — ‏Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Mistral AI — ‏Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0)
+- [OpenAI — بطاقة نموذج gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+- [RunPod — أسعار GPU](https://www.runpod.io/pricing)
+- [قانون الذكاء الاصطناعي الأوروبي — المادة 53](https://artificialintelligenceact.eu/article/53/)
+- [Hu et al. — LoRA (arXiv:2106.09685)](https://arxiv.org/abs/2106.09685)
+- [Dettmers et al. — QLoRA (arXiv:2305.14314)](https://arxiv.org/abs/2305.14314)
+- Modelos open-weights como gpt-oss, DeepSeek-V4 e Mistral Large 4 podem ser baixados e executados em hardware próprio; modelos proprietários como GPT-6.3, Claude e Gemini 4 só são usados por meio do fornecedor. A escolha depende de capacidade, custo, controle de dados, personalização e licença.
+- Open-weights vs GPT, Claude e Gemini: diferença de capacidade, preços de API, custo de auto-hospedar, licenças, privacidade e fine-tuning.
+- **Modelos open-weights (gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen, Llama) podem ser baixados, auto-hospedados e ajustados; os proprietários (GPT-6.3, Claude, Gemini) são serviços de API que hoje lideram o Artificial Analysis Intelligence Index.** Auto-hospedar só compensa se o seu volume mantiver 
+- **Diferença de capacidade:** a Epoch AI coloca os melhores modelos de pesos abertos cerca de 4 meses atrás da fronteira fechada
+- **Índice:** a Artificial Analysis dá 65 ao Claude Fable 5.2 e 47 ao melhor open-weights, o Kimi K3.1 Pro
+- **Preços de API:** de US$ 0,10/0,50 (GPT-6 Luna) a US$ 8/40 (GPT-6.3 Astra, Claude Fable 5.2) por 1M de tokens de entrada/saída
+- **Piso da auto-hospedagem:** uma A100 80GB alugada a US$ 2,09/hora custa cerca de US$ 50 por dia, ocupada ou não
+- **Contexto:** há 1M de tokens dos dois lados; a Meta declara 10M para o Llama 4 Scout
+- **Licenças:** existem modelos Apache 2.0 e MIT; Llama, GLM, Kimi e Mistral Large 4 têm licenças próprias
+- Modelos open-weights podem ser baixados e auto-hospedados; os proprietários são usados por API. Comparação de capacidade, custo, privacidade, fine-tuning e licenças.
+- A diferença entre pesos abertos e licenças de código aberto em LLMs
+- Custo e capacidade: open-weights versus proprietários
+- Quando escolher inferência local ou acesso por API
+- LLMs open-weights vs proprietários: comparação completa
+- Comparação em 10 dimensões: custo, capacidade, contexto, privacidade, fine-tuning, soberania, velocidade, suporte, atualizações e dependência de fornecedor.
+- Open-weights: Hardware ou GPU alugada; ou API de modelo aberto. Proprietário: Por token, de US$ 0,10 entrada a US$ 40 saída por 1M.
+- Open-weights: Melhor nota AA: 47 (Kimi K3.1 Pro). Proprietário: Melhor nota AA: 65 (Claude Fable 5.2).
+- Open-weights: Até 1M (vários); Meta declara 10M no Llama 4 Scout. Proprietário: Cerca de 1M nos modelos atuais.
+- Open-weights: Pode rodar só nos seus sistemas. Proprietário: Processado pelo fornecedor ou nuvem.
+- Open-weights: LoRA, QLoRA, completo, conforme a licença. Proprietário: Limitado; OpenAI encerra o self-service.
+- Open-weights: Você escolhe local e operador. Proprietário: Depende de região e opções de contrato.
+- Open-weights: Depende do seu hardware e servidor. Proprietário: Depende de carga e nível de serviço.
+- Open-weights: Comunidade ou host pago. Proprietário: Suporte do fornecedor conforme o plano.
+- Open-weights: Você decide quando trocar de versão. Proprietário: Fornecedor lança e desativa versões.
+- Open-weights: Baixa: os pesos podem migrar. Proprietário: Maior: API, comportamento e preços do fornecedor.
+- Estrutura de decisão por dados, volume, personalização, infraestrutura e qualidade.
+- Defina os requisitos de dados
+- Decida quais dados podem sair dos seus sistemas e sob qual contrato. Isso filtra as opções primeiro.
+- Precifique o volume nas APIs e compare com cerca de US$ 50 por dia de aluguel de uma A100 80GB.
+- Avalie a necessidade de fine-tuning
+- Se precisar treinar os pesos, escolha um modelo open-weights cuja licença permita seu uso.
+- Verifique a infraestrutura
+- Confirme memória de GPU e pessoas para operar o serviço, ou escolha uma opção hospedada.
+- Rode o mesmo conjunto de teste nos candidatos e compare qualidade, latência e custo.
+- O Llama é de código aberto ou só de pesos abertos?
+- Só pesos abertos. O Llama 4 usa a Llama 4 Community License: é preciso exibir "Built with Llama", modelos distribuídos criados com Llama devem começar com "Llama" e acima de 700 milhões de usuários ativos mensais é necessária outra licença da Meta.
+- O que é mais barato, auto-hospedar ou usar uma API proprietária?
+- Depende do volume e da API. Uma A100 80GB alugada custa cerca de US$ 50 por dia: equivale a uns 4M de tokens/dia no Claude Opus 5.5 e a uns 170M no GPT-6 Luna, se a GPU der conta.
+- O AI Act da UE afeta LLMs de código aberto?
+- Sim. Os deveres dependem do uso e do seu papel. Os de alto risco do Anexo III valem a partir de 2 de dezembro de 2027. Há exceções para modelos de uso geral de código aberto, menos os de risco sistêmico.
+- Qual LLM open-weights chega mais perto da fronteira proprietária?
+- No Artificial Analysis Intelligence Index, o Kimi K3.1 Pro lidera os abertos com 47, contra 65 do Claude Fable 5.2. A Epoch AI estima o atraso em cerca de 4 meses.
+- Posso fazer fine-tuning de modelos GPT?
+- Não como novo cliente self-service. A OpenAI anunciou que deixa de aceitar novos trabalhos em 15 de dezembro de 2026, e os modelos GPT-6 não constam na tabela de fine-tuning. Pesos abertos se ajustam com LoRA ou QLoRA.
+- Que hardware preciso para rodar um modelo open-weights localmente?
+- Depende do modelo. O gpt-oss-20b roda com cerca de 16 GB de memória e o gpt-oss-120b em uma GPU de 80 GB. Modelos de 700B ou mais exigem várias GPUs de datacenter. O Llama 4 Scout tem 109B no total: reserve memória para todos, não só para os 17B ativos.
+- Posso rodar LLMs de código aberto em um MacBook?
+- Sim, os menores, com Ollama ou LM Studio. Um Mac de 16 GB serve para modelos pequenos; o gpt-oss-120b é um download de 65 GB e pede um Mac com muita memória. A PromptQuorum não testou o gpt-oss-120b em um MacBook.
+- LLMs abertos têm as mesmas limitações dos proprietários?
+- No básico, sim: ambos podem inventar, têm data de corte e contexto limitado. O fine-tuning melhora o comportamento de domínio, mas não elimina esses limites.
+- Qual é o melhor modelo open-weights para programar?
+- Não há resposta única. Candidatos: Kimi K3.1 Pro, DeepSeek-V4, GLM-5.3 e, em hardware menor, Qwen4-35B-A3B ou gpt-oss. Teste no seu repositório; a PromptQuorum não os testou para esta página.
+- Posso usar LLMs de código aberto comercialmente?
+- Em geral sim, mas confira cada licença. Apache 2.0 e MIT são permissivas. O Llama exige atribuição e tem um limite de usuários; o GLM-5.3 acrescenta uma condição para grandes provedores de modelo como serviço.
+- LoRA (Low-Rank Adaptation) treina pequenas matrizes adaptadoras com os pesos base congelados, usando muito menos memória que o treino completo. O QLoRA combina isso com um modelo base em 4 bits.
+- O que é Mixture-of-Experts (MoE) e por que importa?
+- O MoE ativa só parte da rede por token. Reduz o cálculo, mas todos os parâmetros precisam caber na memória. O gpt-oss-120b tem 117B parâmetros e 5,1B ativos.
+- Como o Llama 4 difere de GPT ou Claude?
+- Os pesos do Llama 4 podem ser baixados e auto-hospedados sob a licença da Meta; GPT e Claude só pelo fornecedor. O Llama 4 usa MoE: Scout e Maverick ativam 17B parâmetros.
+- Preciso cumprir a LGPD ao auto-hospedar um modelo open-weights?
+- Sim, se tratar dados pessoais. Auto-hospedar evita o contrato com um fornecedor de modelo, mas base legal, direitos, segurança e exclusão continuam valendo.
+- Modelos open-weights servem para pequenas empresas?
+- Sim, se alguém puder operá-los. Modelos pequenos rodam em uma estação de trabalho. Sem essa capacidade, costuma ser mais simples uma API hospedada ou um host gerenciado.
+- Qual a diferença entre um modelo open-weights e um LLM local?
+- Open-weights descreve a disponibilidade: dá para baixar. LLM local descreve onde roda: na sua máquina. Um modelo aberto pode rodar na nuvem; um LLM local precisa de pesos baixáveis.
+- Em que isso difere do software de código aberto?
+- Em software, código aberto é código-fonte sob licença aberta. Em LLMs muitas vezes você recebe só os pesos, sem dados nem código de treino, por isso "pesos abertos" é mais preciso.
+- Mandar parte da programação para modelos abertos economiza?
+- Pode. Via API, a saída custa US$ 2,10 por 1M no Mistral Large 4 contra US$ 20 no Claude Opus 5.5. A economia real depende de quantas tarefas precisam ser refeitas no modelo mais forte.
+- **Modelos open-weights dão controle; os proprietários entregam as maiores notas sem infraestrutura para gerenciar.** O custo depende do volume e da API comparada.
+- Open-weights significa arquivos para baixar (gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen, Llama); proprietário significa só API (GPT-6.3, Claude, Gemini). Pesos abertos não é o mesmo que código aberto.
+- A Epoch AI estima que os melhores modelos de pesos abertos estão cerca de 4 meses atrás da fronteira fechada. A distância muda conforme o benchmark e a tarefa.
+- Uma A100 80GB alugada a US$ 2,09/hora custa cerca de US$ 50 por dia. Frente ao Claude Opus 5.5 ela se paga a partir de uns 4M de tokens/dia; frente ao GPT-6 Luna, só a partir de uns 170M.
+- Pontos fortes proprietários: melhores notas, escala gerenciada, ecossistema de ferramentas. Open-weights: auto-hospedagem, ajuste dos pesos, uso offline, escolha do host.
+- A OpenAI está encerrando o fine-tuning self-service. Pesos abertos aceitam LoRA ou QLoRA, conforme a licença.
+- Auto-hospedar tira o fornecedor do modelo do caminho dos dados. Só isso não torna um sistema conforme à LGPD, ao GDPR, à HIPAA ou ao AI Act.
+- **"Código aberto" e "pesos abertos" não são sinônimos.** Licenças como Apache 2.0 e MIT permitem usar, modificar e redistribuir com poucas condições. Pesos abertos só significa que os parâmetros treinados podem ser baixados. Alguns modelos usam Apache 2.0 ou MIT (gpt-oss, Qwen4-35B-A3B, DeepSeek-V4-
+- **Modelos proprietários não são nem uma coisa nem outra.** OpenAI (GPT-6), Anthropic (Claude) e Google (Gemini) não publicam os pesos. O uso é por API ou aplicativo.
+- A distinção importa para conformidade, personalização e controle de dados. [Como os LLMs funcionam por dentro e por que os pesos importam](/pt/prompt-engineering/how-llms-actually-work).
+- Pesos abertos: os parâmetros podem ser baixados sob alguma licença; código aberto: a licença também cumpre os termos de código aberto.
+- **Um LLM proprietário é um modelo fechado: o fornecedor guarda os pesos e controla as atualizações.** OpenAI, Anthropic e Google vendem assim seus principais modelos. Você não pode baixar os pesos nem rodá-los no seu hardware.
+- **O pagamento é por token.** Por 1M de tokens de entrada/saída, o GPT-6.3 Astra custa US$ 8/40, o Claude Opus 5.5 US$ 4/20 e o Gemini 4 Carbon US$ 4/20. Sem hardware para comprar, mas o gasto cresce com o uso.
+- **O fornecedor decide versões e desativações.** Dá para fixar um identificador por um tempo, mas os modelos acabam desativados e é preciso migrar.
+- Configure limites e alertas de gasto na conta da API. Agentes de longa duração consomem muito mais tokens que um chat.
+- Conceitos e definições principais
+- **Modelo open-weights.** Os parâmetros treinados são publicados para download, permitindo auto-hospedar e, se a licença deixar, ajustar. Exemplos: gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen4-35B-A3B, Llama 4.
+- **LLM proprietário.** Os pesos não são publicados; o acesso é por API ou aplicativo. Exemplos: GPT-6.3, Claude Opus 5.5, Gemini 4.
+- **Fine-tuning.** Treinamento adicional de um modelo pré-treinado com seus exemplos para adaptar tom, vocabulário ou comportamento.
+- **Data de corte.** Depois dela o modelo não tem dados de treinamento. A Anthropic indica junho de 2026 para os Claude atuais; a OpenAI, 18 de maio de 2026 para o GPT-6.3 Astra.
+- **Mixture of Experts (MoE).** Arquitetura que ativa só parte dos parâmetros por token. O gpt-oss-120b tem 117 bilhões, 5,1 bilhões ativos; todos precisam caber na memória.
+- Um modelo open-weights é um arquivo que você mesmo executa; um proprietário é um serviço que você aluga.
+- Qual a diferença entre LLMs de código aberto e proprietários?
+- LLMs de código aberto ou open-weights podem ser baixados, rodar no hardware que você escolher e muitas vezes ser ajustados. Os proprietários só são acessíveis pelo fornecedor, que cuida da infraestrutura e das atualizações.
+- LLMs de código aberto são tão bons quanto os proprietários?
+- No topo, não. No Artificial Analysis Intelligence Index os proprietários lideram: 65 para o Claude Fable 5.2 contra 47 para o Kimi K3.1 Pro. Para tarefas específicas como classificar, extrair ou resumir, um modelo aberto menor pode bastar; teste com seus dados.
+- Use open-weights quando os dados precisarem ficar nos seus sistemas, quando houver necessidade de operar offline ou ajustar os pesos, ou quando o volume mantiver GPUs ocupadas a um custo menor que o da API alternativa.
+- LLMs de código aberto podem substituir os modelos proprietários?
+- Em muitas tarefas bem definidas, sim. No raciocínio mais difícil e no trabalho agêntico longo, os proprietários hoje pontuam mais. Muitas equipes dividem por tarefa: rotina ou dados sensíveis num modelo aberto, o exigente num proprietário.
+- Comparação rápida de recursos
+- Hardware ou aluguel de GPU
+- Você hospeda os pesos; vale a licença
+- Fornecedor controla modelo e mudanças
+- Precisa de GPUs ou de um host
+- Melhor aberto: 47 no índice AA
+- Melhor fechado: 65 no índice AA
+- Podem ficar nos seus sistemas
+- Vão ao fornecedor ou à nuvem
+- Estrutura de decisão: qual escolher?
+- **Use para uma primeira decisão.** Veja qual lista combina com suas restrições e confirme com um teste nos seus dados.
+- **Escolha open-weights se:**
+- • Os dados precisam ficar na sua infraestrutura
+- • Você precisa operar offline
+- • Seu volume mantém GPUs ocupadas
+- • Quer depender menos de um fornecedor
+- **Escolha proprietários se:**
+- • Precisa das maiores notas
+- • O volume é baixo ou irregular
+- • Quer as ferramentas e agentes do fornecedor
+- **Escolha uma abordagem híbrida se:**
+- • Alguns dados são sensíveis e outras tarefas não
+- • A rotina pode ir para um modelo mais barato
+- • Quer comparar antes de se comprometer
+- Comparação de modelos: open-weights e proprietários
+- Trabalho agêntico longo (Anthropic)
+- Modelo principal da OpenAI
+- Código agêntico (Anthropic)
+- Pesos abertos (licença própria)
+- 1,7 trilhão de parâmetros
+- Pesos abertos (licença própria)
+- ~1,05 trilhão, 52 bi ativos
+- Pesos abertos (Apache 2.0)
+- Pesos abertos (Apache 2.0)
+- Meta declara 10M de contexto
+- O panorama open-weights em 2026: comparação de modelos
+- **Vários fornecedores publicam hoje grandes modelos de pesos abertos.** O [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro), da Moonshot AI (2,8 trilhões de parâmetros, cerca de 104 bilhões ativos, 1M de contexto), é o open-weights mais bem pontuado na Artificial Analysis. O [DeepSeek
+- **Europa e China publicam modelos grandes.** O [Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0) tem cerca de 1,05 trilhão de parâmetros, 52 bilhões ativos e 1M de contexto sob a Mistral Ecosystem Open Weight License. A Z.AI publica o [GLM-5.3](https://huggingface.co/zai-org/GLM-5.
+- **Modelos menores são os que a maioria consegue auto-hospedar.** O [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) (Apache 2.0) roda em uma única GPU de 80 GB e o gpt-oss-20b com cerca de 16 GB de memória. O [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (Apache 2.0) ativa 3 b
+- **Llama 4 é a família para download da Meta, com licença própria.** Scout (109B no total, 17B ativos) e Maverick (400B, 17B ativos) saíram em 2025. Por memória: cerca de 16 GB para o gpt-oss-20b, uma GPU de 80 GB para o gpt-oss-120b e várias GPUs de datacenter acima de 700B.
+- Comece com um modelo que caiba no seu hardware, meça qualidade e velocidade na sua tarefa e só então aumente.
+- O panorama proprietário em 2026
+- **Modelos proprietários são usados por API e aplicativos dos fornecedores; os pesos não são publicados.** Você aceita preços, termos e ciclo de vida deles.
+- **OpenAI:** o [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) tem 1,05M de tokens de contexto (922K de entrada máxima) e custa US$ 8/40 por 1M até 272K de entrada. O GPT-6.1 Sol custa US$ 2/10 e o GPT-6 Luna US$ 0,10/0,50.
+- **Anthropic:** o [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/models/overview) (US$ 8/40) mira trabalho agêntico exigente, o Claude Opus 5.5 (US$ 4/20) é a opção recomendada, o Sonnet 5.5 custa US$ 2/10 e o Haiku 5.5 a partir de US$ 0,10/0,50. Os quatro têm 1M de contexto.
+- **Google:** o [Gemini 4](https://aistudio.google.com/docs/pricing) vem como Carbon (US$ 4/20), Neon (US$ 3/15) e Hydrogen (US$ 1,50/7,50), com 1M de tokens de entrada. O Gemini 3.8 Flash custa US$ 0,75/3,75 até 31 de dezembro de 2026 e US$ 1,50/7,50 a partir de 1º de janeiro de 2027.
+- Desempenho em benchmarks: onde está a diferença
+- **Os proprietários lideram os índices amplos; a distância depende da medida.**
+- [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/leaderboards/models), proprietários: Claude Fable 5.2 65 · GPT-6.3 Astra 64 · Gemini 4 Neon 62
+- Mesmo índice, pesos abertos: Kimi K3.1 Pro 47 · Amazon Ergo 38 · Tencent Hy4 35 · DeepSeek V4.1 Flash 32
+- [Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap): desde janeiro de 2026 os melhores modelos abertos estão cerca de 4 meses, ou 8 pontos no Capabilities Index, atrás. Em capacidades cibernéticas a Epoch fala em 6–7 meses.
+- **Um índice geral não é a sua tarefa.** A PromptQuorum não testou esses modelos entre si para esta página. Veja [como escolher o modelo certo](/pt/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model).
+- Os rankings mudam a cada lançamento e as notas usam o esforço máximo de raciocínio. Confira de novo antes de decidir.
+- Comparação de custos: API versus auto-hospedagem
+- **Auto-hospedar é custo fixo; API é variável.** Uma A100 80GB PCIe alugada custa US$ 2,09/hora na [RunPod](https://www.runpod.io/pricing) Secure Cloud (US$ 1,19 na Community Cloud), cerca de US$ 50 por dia, ocupada ou não.
+- **Com 5M de tokens/dia** (metade entrada, metade saída) a API custa cerca de US$ 60 no Claude Opus 5.5, US$ 30 no GPT-6.1 Sol ou Claude Sonnet 5.5, US$ 11,25 no Gemini 3.8 Flash e US$ 1,50 no GPT-6 Luna.
+- **Ponto de equilíbrio contra uma GPU de US$ 50/dia:** cerca de 4M de tokens/dia contra o Opus 5.5, 8M contra Sol ou Sonnet 5.5, 22M contra o Gemini 3.8 Flash e 170M contra o GPT-6 Luna.
+- Isso supõe que uma GPU atende esse volume com um modelo aceitável. A vazão depende de modelo, quantização e batching, então meça. Um modelo aberto também pode não igualar a qualidade da API substituída.
+- Confira os preços: [OpenAI](https://developers.openai.com/api/docs/pricing) · [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [Google](https://aistudio.google.com/docs/pricing). Preços de tabela em 13 de dezembro de 2026. Veja [tokens, custos e limites](/pt/prompt-engineering
+- Some à auto-hospedagem energia ou aluguel, tempo ocioso, pessoal, monitoramento e atualizações antes de comparar.
+- Pesos abertos também são vendidos como API: a Mistral oferece o Mistral Large 4 a US$ 0,70 por 1M de entrada e US$ 2,10 por 1M de saída.
+- Privacidade, soberania de dados e AI Act da UE
+- **Com um modelo auto-hospedado, seus sistemas processam os prompts, não um fornecedor de modelo.** Revise também o runtime e as ferramentas: logs, telemetria e recursos em nuvem ainda podem enviar dados. Com uma API proprietária, as requisições vão ao fornecedor ou à nuvem sob os termos de retenção 
+- **O AI Act impõe deveres conforme o uso, não conforme os pesos serem abertos.** As obrigações de alto risco para usos autônomos do Anexo III, como contratação ou crédito, valem a partir de 2 de dezembro de 2027 após o Digital Omnibus. As exceções de código aberto do [artigo 53](https://artificialint
+- **Setores regulados não ficam automaticamente restritos à auto-hospedagem.** A nuvem é possível com contratos e localização de dados adequados; se isso basta é uma questão jurídica de cada caso.
+- Pela LGPD e pelo GDPR, usar um fornecedor de API como operador exige contrato adequado. Auto-hospedar evita esse fornecedor, mas os demais deveres continuam.
+- Informação geral, não é aconselhamento jurídico. Consulte um advogado antes de decidir com dados regulados.
+- Fine-tuning e personalização: onde os pesos abertos vencem
+- **Pesos que podem ser baixados aceitam ajuste direto.** LoRA treina pequenas matrizes adaptadoras em vez de todos os parâmetros; QLoRA soma quantização de 4 bits para economizar memória. Os adaptadores ficam com você, conforme a licença.
+- **As opções proprietárias estão encolhendo.** A OpenAI anunciou que deixa de aceitar novos [trabalhos de fine-tuning self-service](https://developers.openai.com/api/docs/deprecations) em 15 de dezembro de 2026. A [API do Gemini](https://ai.google.dev/gemini-api/docs/model-tuning) não oferece ajuste;
+- **Segurança:** ajustar no fornecedor significa enviar dados de treino. Treinar nos seus sistemas os mantém dentro. Veja [prompt injection e segurança](/pt/prompt-engineering/prompt-injection-and-security).
+- Tente antes prompts melhores e busca em documentos; ajuste quando houver exemplos suficientes e uma lacuna mensurável.
+- Open-weights vs proprietários: comparação em 10 dimensões
+- **Dez dimensões lado a lado.** Nenhuma classe vence em todas.
+- Hardware ou GPU alugada; ou API de modelo aberto
+- Por token, de US$ 0,10 entrada a US$ 40 saída por 1M
+- Melhor nota AA: 47 (Kimi K3.1 Pro)
+- Melhor nota AA: 65 (Claude Fable 5.2)
+- Até 1M (vários); Meta declara 10M no Llama 4 Scout
+- Cerca de 1M nos modelos atuais
+- Pode rodar só nos seus sistemas
+- Processado pelo fornecedor ou nuvem
+- LoRA, QLoRA, completo, conforme a licença
+- Limitado; OpenAI encerra o self-service
+- Você escolhe local e operador
+- Depende de região e opções de contrato
+- Depende do seu hardware e servidor
+- Depende de carga e nível de serviço
+- Suporte do fornecedor conforme o plano
+- Você decide quando trocar de versão
+- Fornecedor lança e desativa versões
+- Baixa: os pesos podem migrar
+- Maior: API, comportamento e preços do fornecedor
+- Open source vs proprietários em engenharia de prompt
+- **Modelos locais barateiam a iteração.** Dá para repetir um prompt sem pagar por token e fixar a versão enquanto compara redações.
+- **APIs são o começo mais rápido.** Envie a requisição e leia a resposta, sem baixar modelo nem configurar GPU.
+- **Prompts não se transferem um a um.** Desenvolva localmente se quiser, mas teste de novo no modelo de produção, por exemplo gpt-oss local e Claude ou GPT em produção.
+- Quando usar modelos de código aberto
+- **Escolha pesos abertos quando controle de dados, uso offline, volume ou personalização profunda pesarem mais.** Casos típicos:
+- **Dados sensíveis:** modelos de LLM privados para registros que não devem chegar a um fornecedor externo. Combine com [controles contra prompt injection](/pt/prompt-engineering/prompt-injection-and-security).
+- **Volume alto e estável:** classificação, extração ou resumo que ocupam GPUs, comparados ao [custo de API](/pt/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) que você pagaria.
+- **Ajuste de domínio:** você tem exemplos rotulados e quer treinar os pesos.
+- **Locais offline:** navios, fábricas ou redes isoladas.
+- **Auditoria:** você controla logs, versões e o servidor.
+- **Orçamento previsível:** hardware ou aluguel conhecidos de antemão.
+- Quando usar modelos proprietários
+- **Escolha proprietários quando importam capacidade máxima e nenhuma infraestrutura.** Casos típicos:
+- **Raciocínio difícil em várias etapas:** síntese de pesquisa e agentes complexos, onde eles lideram os índices.
+- **Documentos longos:** janelas de 1M de tokens sem dimensionar hardware.
+- **Sem operar GPUs:** o fornecedor cuida de disponibilidade e escala.
+- **Ferramentas e agentes:** uso de ferramentas integrado.
+- **Volume baixo ou irregular:** você paga só o que envia.
+- **Imagens e outras entradas:** as APIs principais atuais aceitam imagens.
+- Arquiteturas híbridas (modelos abertos + fechados)
+- **Um sistema híbrido envia cada requisição a um modelo aberto ou proprietário** conforme sensibilidade, dificuldade e custo.
+- **Dados sensíveis ficam locais; tarefas difíceis sem eles vão para uma API.**
+- **Trabalho em lote roda em modelo local; o interativo usa API.**
+- **Compare lado a lado:** envie um [prompt](/pt/prompt-engineering/what-is-prompt-engineering) com a PromptQuorum a um modelo local no Ollama e a GPT, Claude e Gemini, e compare qualidade, latência e custo.
+- **Código:** alterações rotineiras num modelo aberto e falhas num de fronteira; a economia depende de quantas vezes você escala.
+- **Pesos abertos não são automaticamente mais baratos.** Uma GPU de US$ 50 por dia é cara diante da API de um modelo pequeno com pouco volume.
+- **A diferença depende da tarefa.** Uma nota menor no índice não decide se o modelo serve para a sua extração.
+- **Baixável não é código aberto.** Leia a licença: Llama, GLM, Kimi e Mistral Large 4 têm termos próprios.
+- **Auto-hospedado não é automaticamente mais seguro.** [Todos os modelos alucinam](/pt/prompt-engineering/ai-limitations-what-llms-cant-do), e a [prompt injection](/pt/prompt-engineering/prompt-injection-and-security) afeta os dois.
+- Quando escolher open-weights ou proprietários?
+- **Escolha open-weights quando** os dados não puderem sair, for preciso operar offline ou ajustar pesos, ou o volume estável tornar suas GPUs mais baratas que a API.
+- **Escolha proprietários quando** precisar das maiores notas sem GPUs próprias, o volume for baixo ou quiser começar hoje.
+- **Defina os requisitos de dados.** Decida quais dados podem sair dos seus sistemas e sob qual contrato. Isso filtra as opções primeiro.
+- **Calcule o volume diário de tokens.** Precifique o volume nas APIs e compare com cerca de US$ 50 por dia de aluguel de uma A100 80GB.
+- **Avalie a necessidade de fine-tuning.** Se precisar treinar os pesos, escolha um modelo open-weights cuja licença permita seu uso.
+- **Verifique a infraestrutura.** Confirme memória de GPU e pessoas para operar o serviço, ou escolha uma opção hospedada.
+- **Teste na sua tarefa.** Rode o mesmo conjunto de teste nos candidatos e compare qualidade, latência e custo.
+- [Pesos abertos](/pt/prompt-engineering/prompt-engineering-glossary#open-weights) — Parâmetros para download; a licença pode limitar o uso
+- [Fine-tuning](/pt/prompt-engineering/prompt-engineering-glossary#fine-tuning) — Retreinar o modelo com dados próprios
+- [LoRA](/pt/prompt-engineering/prompt-engineering-glossary#lora) — Ajuste eficiente com adaptadores de baixo posto
+- [RAG](/pt/prompt-engineering/prompt-engineering-glossary#rag) — Fundamentar respostas em documentos externos
+- [Janela de contexto](/pt/prompt-engineering/prompt-engineering-glossary#context-window) — Máximo de tokens de entrada e saída
+- [VRAM](/pt/prompt-engineering/prompt-engineering-glossary#vram) — Memória da GPU para inferência
+- Estrutura do prompt na prática
+- **Perguntas vagas não geram comparações úteis.** Informe volume, restrições e requisitos.
+- O que é melhor, código aberto ou GPT?
+- Processamos 20M de tokens/dia de chamados e os dados precisam ficar na UE. Compare gpt-oss-120b auto-hospedado com GPT-6.1 Sol via API: custo diário, tratamento de dados, opções de fine-tuning e como testar a classificação.
+- Volume + restrições + requisitos
+- [Fundamentos: GPT, Claude ou Gemini? Como escolher o modelo certo](/pt/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — Comparação detalhada de modelos proprietários de fronteira
+- O Llama é de código aberto ou só de pesos abertos?
+- Só pesos abertos. O Llama 4 usa a [Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE): é preciso exibir "Built with Llama", modelos distribuídos criados com Llama devem começar com "Llama" e acima de 700 milhões de usuários ativos mensais é necessá
+- O que é mais barato, auto-hospedar ou usar uma API proprietária?
+- Depende do volume e da API. Uma A100 80GB alugada custa cerca de US$ 50 por dia: equivale a uns 4M de tokens/dia no Claude Opus 5.5 e a uns 170M no GPT-6 Luna, se a GPU der conta.
+- O AI Act da UE afeta LLMs de código aberto?
+- Sim. Os deveres dependem do uso e do seu papel. Os de alto risco do Anexo III valem a partir de 2 de dezembro de 2027. Há exceções para modelos de uso geral de código aberto, menos os de risco sistêmico.
+- Qual LLM open-weights chega mais perto da fronteira proprietária?
+- No Artificial Analysis Intelligence Index, o Kimi K3.1 Pro lidera os abertos com 47, contra 65 do Claude Fable 5.2. A Epoch AI estima o atraso em cerca de 4 meses.
+- Posso fazer fine-tuning de modelos GPT?
+- Não como novo cliente self-service. A OpenAI anunciou que deixa de aceitar novos trabalhos em 15 de dezembro de 2026, e os modelos GPT-6 não constam na tabela de fine-tuning. Pesos abertos se ajustam com LoRA ou QLoRA.
+- Que hardware preciso para rodar um modelo open-weights localmente?
+- Depende do modelo. O gpt-oss-20b roda com cerca de 16 GB de memória e o gpt-oss-120b em uma GPU de 80 GB. Modelos de 700B ou mais exigem várias GPUs de datacenter. O Llama 4 Scout tem 109B no total: reserve memória para todos, não só para os 17B ativos.
+- Posso rodar LLMs de código aberto em um MacBook?
+- Sim, os menores, com Ollama ou LM Studio. Um Mac de 16 GB serve para modelos pequenos; o gpt-oss-120b é um download de 65 GB e pede um Mac com muita memória. A PromptQuorum não testou o gpt-oss-120b em um MacBook.
+- LLMs abertos têm as mesmas limitações dos proprietários?
+- No básico, sim: ambos podem inventar, têm data de corte e contexto limitado. O fine-tuning melhora o comportamento de domínio, mas não elimina esses limites.
+- Qual é o melhor modelo open-weights para programar?
+- Não há resposta única. Candidatos: Kimi K3.1 Pro, DeepSeek-V4, GLM-5.3 e, em hardware menor, Qwen4-35B-A3B ou gpt-oss. Teste no seu repositório; a PromptQuorum não os testou para esta página.
+- Posso usar LLMs de código aberto comercialmente?
+- Em geral sim, mas confira cada licença. Apache 2.0 e MIT são permissivas. O Llama exige atribuição e tem um limite de usuários; o GLM-5.3 acrescenta uma condição para grandes provedores de modelo como serviço.
+- LoRA (Low-Rank Adaptation) treina pequenas matrizes adaptadoras com os pesos base congelados, usando muito menos memória que o treino completo. O QLoRA combina isso com um modelo base em 4 bits.
+- O que é Mixture-of-Experts (MoE) e por que importa?
+- O MoE ativa só parte da rede por token. Reduz o cálculo, mas todos os parâmetros precisam caber na memória. O gpt-oss-120b tem 117B parâmetros e 5,1B ativos.
+- Como o Llama 4 difere de GPT ou Claude?
+- Os pesos do Llama 4 podem ser baixados e auto-hospedados sob a licença da Meta; GPT e Claude só pelo fornecedor. O Llama 4 usa MoE: Scout e Maverick ativam 17B parâmetros.
+- Preciso cumprir a LGPD ao auto-hospedar um modelo open-weights?
+- Sim, se tratar dados pessoais. Auto-hospedar evita o contrato com um fornecedor de modelo, mas base legal, direitos, segurança e exclusão continuam valendo.
+- Modelos open-weights servem para pequenas empresas?
+- Sim, se alguém puder operá-los. Modelos pequenos rodam em uma estação de trabalho. Sem essa capacidade, costuma ser mais simples uma API hospedada ou um host gerenciado.
+- Qual a diferença entre um modelo open-weights e um LLM local?
+- Open-weights descreve a disponibilidade: dá para baixar. LLM local descreve onde roda: na sua máquina. Um modelo aberto pode rodar na nuvem; um LLM local precisa de pesos baixáveis.
+- Em que isso difere do software de código aberto?
+- Em software, código aberto é código-fonte sob licença aberta. Em LLMs muitas vezes você recebe só os pesos, sem dados nem código de treino, por isso "pesos abertos" é mais preciso.
+- Mandar parte da programação para modelos abertos economiza?
+- Pode. Via API, a saída custa US$ 2,10 por 1M no Mistral Large 4 contra US$ 20 no Claude Opus 5.5. A economia real depende de quantas tarefas precisam ser refeitas no modelo mais forte.
+- [Artificial Analysis — ranking de modelos e Intelligence Index](https://artificialanalysis.ai/leaderboards/models)
+- [Epoch AI — atraso dos modelos abertos](https://epoch.ai/data-insights/open-closed-eci-gap)
+- [OpenAI — preços da API](https://developers.openai.com/api/docs/pricing)
+- [OpenAI — descontinuações, incluindo fine-tuning](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic — preços do Claude](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Anthropic — modelos Claude](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google — preços da API do Gemini](https://aistudio.google.com/docs/pricing)
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Mistral AI — Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0)
+- [OpenAI — ficha do gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+- [RunPod — preços de GPU](https://www.runpod.io/pricing)
+- [AI Act da UE — artigo 53](https://artificialintelligenceact.eu/article/53/)
+- [Hu et al. — LoRA (arXiv:2106.09685)](https://arxiv.org/abs/2106.09685)
+- [Dettmers et al. — QLoRA (arXiv:2305.14314)](https://arxiv.org/abs/2305.14314)
+- Les modèles open-weights comme gpt-oss, DeepSeek-V4 et Mistral Large 4 se téléchargent et s\'exécutent sur votre matériel ; les modèles propriétaires comme GPT-6.3, Claude et Gemini 4 ne sont accessibles que via l\'éditeur. Le choix dépend des capacités, du coût, du contrôle des données, de la perso
+- Open-weights vs GPT, Claude et Gemini : écart de capacités, prix des API, coût de l\'auto-hébergement, licences, confidentialité et fine-tuning.
+- **Les modèles open-weights (gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen, Llama) se téléchargent, s\'auto-hébergent et s\'affinent ; les modèles propriétaires (GPT-6.3, Claude, Gemini) sont des services d\'API qui dominent aujourd\'hui l\'Artificial Analysis Intelligence Index.** L\'auto-hébergement 
+- **Écart de capacités :** Epoch AI situe les meilleurs modèles à poids ouverts environ 4 mois derrière la frontière fermée
+- **Indice :** Artificial Analysis note Claude Fable 5.2 à 65 et le meilleur open-weights, Kimi K3.1 Pro, à 47
+- **Prix des API :** de 0,10/0,50 $ (GPT-6 Luna) à 8/40 $ (GPT-6.3 Astra, Claude Fable 5.2) par million de tokens entrée/sortie
+- **Plancher de l\'auto-hébergement :** une A100 80 Go louée 2,09 $/heure coûte environ 50 $ par jour, occupée ou non
+- **Contexte :** 1 million de tokens existe des deux côtés ; Meta annonce 10 millions pour Llama 4 Scout
+- **Licences :** il existe des modèles Apache 2.0 et MIT ; Llama, GLM, Kimi et Mistral Large 4 ont leurs propres licences
+- Les modèles open-weights se téléchargent et s\'auto-hébergent ; les propriétaires passent par des API. Comparaison : capacités, coût, confidentialité, fine-tuning et licences.
+- La différence entre poids ouverts et licences open source pour les LLMs
+- Les compromis coût/capacités entre modèles open-weights et propriétaires
+- Quand choisir l\'inférence locale ou l\'accès par API
+- LLMs open-weights vs propriétaires : comparaison complète
+- Comparaison en 10 dimensions : coût, capacités, contexte, confidentialité, fine-tuning, souveraineté, vitesse, support, mises à jour et dépendance fournisseur.
+- Modèles open-weights: Matériel ou GPU loué ; ou API de modèle ouvert. Modèles propriétaires: Au token, de 0,10 $ en entrée à 40 $ en sortie par M.
+- Modèles open-weights: Meilleure note AA : 47 (Kimi K3.1 Pro). Modèles propriétaires: Meilleure note AA : 65 (Claude Fable 5.2).
+- Modèles open-weights: Jusqu\'à 1 M ; Meta annonce 10 M pour Llama 4 Scout. Modèles propriétaires: Environ 1 M sur les modèles phares actuels.
+- Modèles open-weights: Peut tourner entièrement chez vous. Modèles propriétaires: Traitement par l\'éditeur ou le cloud.
+- Modèles open-weights: LoRA, QLoRA, complet, selon la licence. Modèles propriétaires: Limité ; OpenAI ferme le libre-service.
+- Modèles open-weights: Vous choisissez lieu et opérateur. Modèles propriétaires: Selon la région et le contrat.
+- Modèles open-weights: Selon matériel et serveur. Modèles propriétaires: Selon la charge et le niveau de service.
+- Modèles open-weights: Communauté ou hébergeur payant. Modèles propriétaires: Support éditeur selon l\'offre.
+- Modèles open-weights: Vous choisissez quand changer. Modèles propriétaires: L\'éditeur publie et retire les versions.
+- Modèles open-weights: Faible : les poids sont portables. Modèles propriétaires: Plus forte : API, comportement, prix.
+- Cadre de décision selon les données, le volume, la personnalisation, l\'infrastructure et la qualité.
+- Définir les exigences sur les données
+- Décidez quelles données peuvent sortir et sous quel contrat. Cela élimine d\'abord des options.
+- Chiffrez votre volume sur les API et comparez à environ 50 $ par jour de location d\'une A100 80 Go.
+- Évaluer le besoin de fine-tuning
+- S\'il faut entraîner les poids, choisissez un modèle open-weights dont la licence autorise votre usage.
+- Vérifier l\'infrastructure
+- Confirmez la mémoire GPU et les personnes pour exploiter le service, sinon choisissez une offre hébergée.
+- Passez le même jeu de test aux candidats et comparez qualité, latence et coût.
+- Llama est-il open source ou seulement à poids ouverts ?
+- Seulement à poids ouverts. Llama 4 utilise la Llama 4 Community License : il faut afficher « Built with Llama », les modèles distribués créés avec Llama doivent avoir un nom commençant par « Llama », et au-delà de 700 millions d\'utilisateurs actifs mensuels une licence distincte de Meta est requise
+- Qu\'est-ce qui coûte le moins : auto-héberger ou utiliser une API propriétaire ?
+- Cela dépend du volume et de l\'API. Une A100 80 Go louée coûte environ 50 $ par jour : l\'équivalent d\'environ 4 M de tokens/jour sur Claude Opus 5.5 mais d\'environ 170 M sur GPT-6 Luna, si le GPU tient la charge.
+- L\'AI Act concerne-t-il les LLMs open source ?
+- Oui. Les obligations dépendent de l\'usage et de votre rôle. Celles à haut risque de l\'annexe III s\'appliquent dès le 2 décembre 2027. Des exemptions existent pour les modèles à usage général open source, sauf risque systémique.
+- Quel LLM open-weights est le plus proche de la frontière propriétaire ?
+- Sur l\'Artificial Analysis Intelligence Index, Kimi K3.1 Pro mène les modèles ouverts avec 47, contre 65 pour Claude Fable 5.2. Epoch AI estime le retard à environ 4 mois.
+- Puis-je affiner les modèles GPT ?
+- Pas en tant que nouveau client en libre-service. OpenAI a annoncé qu\'elle n\'accepte plus de nouveaux jobs à partir du 15 décembre 2026, et les modèles GPT-6 ne figurent pas dans la grille de fine-tuning. Les poids ouverts s\'affinent avec LoRA ou QLoRA.
+- Quel matériel faut-il pour exécuter un modèle open-weights en local ?
+- Cela dépend du modèle. gpt-oss-20b tourne avec environ 16 Go de mémoire, gpt-oss-120b sur un GPU de 80 Go. Les modèles de 700 Md et plus demandent plusieurs GPU de centre de données. Llama 4 Scout compte 109 Md au total : prévoyez la mémoire pour tous, pas seulement les 17 Md actifs.
+- Peut-on exécuter des LLMs open source sur un MacBook ?
+- Oui, les petits, avec Ollama ou LM Studio. Un Mac 16 Go convient aux petits modèles ; gpt-oss-120b pèse 65 Go et demande un Mac très pourvu en mémoire. PromptQuorum n\'a pas testé gpt-oss-120b sur un MacBook.
+- Les LLMs open source ont-ils les mêmes limites que les propriétaires ?
+- Pour l\'essentiel, oui : les deux peuvent inventer, ont une date de coupure et un contexte limité. Le fine-tuning améliore le comportement métier sans supprimer ces limites.
+- Quel modèle open-weights est le meilleur pour coder ?
+- Pas de réponse unique. Candidats : Kimi K3.1 Pro, DeepSeek-V4, GLM-5.3 et, sur petit matériel, Qwen4-35B-A3B ou gpt-oss. Testez sur votre dépôt ; PromptQuorum ne les a pas testés pour cette page.
+- Peut-on utiliser des LLMs open source commercialement ?
+- En général oui, mais vérifiez chaque licence. Apache 2.0 et MIT sont permissives. Llama exige une attribution et fixe un seuil d\'utilisateurs ; GLM-5.3 ajoute une condition pour les très grands fournisseurs de modèle en tant que service.
+- Qu\'est-ce que LoRA et pourquoi compte-t-il pour l\'affinage ?
+- LoRA (Low-Rank Adaptation) entraîne de petites matrices d\'adaptation, poids de base figés, avec bien moins de mémoire qu\'un entraînement complet. QLoRA l\'associe à un modèle de base en 4 bits.
+- Qu\'est-ce que le Mixture-of-Experts (MoE) et pourquoi est-ce important ?
+- Le MoE n\'active qu\'une partie du réseau par token. Le calcul baisse, mais tous les paramètres doivent tenir en mémoire. gpt-oss-120b compte 117 Md de paramètres, 5,1 Md actifs.
+- En quoi Llama 4 diffère-t-il de GPT ou Claude ?
+- Les poids de Llama 4 se téléchargent et s\'auto-hébergent sous la licence de Meta ; GPT et Claude passent par leurs éditeurs. Llama 4 utilise le MoE : Scout et Maverick activent 17 Md de paramètres.
+- Faut-il respecter le RGPD quand on auto-héberge un modèle ?
+- Oui dès que vous traitez des données personnelles. L\'auto-hébergement évite l\'accord de sous-traitance avec un éditeur de modèle, mais base légale, droits, sécurité et effacement restent.
+- Les modèles open-weights conviennent-ils aux PME ?
+- Oui, si quelqu\'un peut les exploiter. Les petits modèles tournent sur une station de travail. Sans cette capacité, une API ou un hébergeur géré est souvent plus simple.
+- Quelle différence entre un modèle open-weights et un LLM local ?
+- Open-weights décrit la disponibilité : on peut le télécharger. LLM local décrit le lieu d\'exécution : votre machine. Un modèle ouvert peut tourner dans le cloud ; un LLM local exige des poids téléchargeables.
+- En quoi cela diffère-t-il d\'un logiciel open source ?
+- Pour un logiciel, open source désigne le code source sous licence ouverte. Pour un LLM, on n\'obtient souvent que les poids, ni données ni code d\'entraînement : « poids ouverts » est plus précis.
+- Envoyer une partie du code à des modèles ouverts fait-il économiser ?
+- Peut-être. Par API, la sortie coûte 2,10 $ par M avec Mistral Large 4 contre 20 $ avec Claude Opus 5.5. Le gain réel dépend du nombre de tâches à refaire avec le modèle plus fort.
+- **Les modèles open-weights donnent le contrôle ; les propriétaires offrent les meilleurs scores sans infrastructure à gérer.** Le coût dépend du volume et de l\'API comparée.
+- Open-weights : fichiers téléchargeables (gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen, Llama) ; propriétaire : API uniquement (GPT-6.3, Claude, Gemini). Poids ouverts ne signifie pas open source.
+- Epoch AI estime que les meilleurs modèles à poids ouverts ont environ 4 mois de retard sur la frontière fermée. L\'écart varie selon le benchmark et la tâche.
+- Une A100 80 Go louée 2,09 $/heure coûte environ 50 $ par jour. Face à Claude Opus 5.5 elle s\'amortit dès environ 4 millions de tokens/jour, face à GPT-6 Luna seulement vers 170 millions.
+- Atouts propriétaires : meilleurs scores, montée en charge gérée, écosystème d\'outils. Atouts open-weights : auto-hébergement, affinage des poids, usage hors ligne, choix de l\'hébergeur.
+- OpenAI ferme le fine-tuning en libre-service. Les poids ouverts s\'affinent avec LoRA ou QLoRA, selon leur licence.
+- L\'auto-hébergement retire l\'éditeur du modèle du parcours des données. Cela ne suffit pas à rendre un système conforme au RGPD, à HIPAA ou à l\'AI Act.
+- **« Open source » et « poids ouverts » ne sont pas synonymes.** Des licences comme Apache 2.0 ou MIT autorisent l\'usage, la modification et la redistribution avec peu de conditions. Poids ouverts signifie seulement que les paramètres entraînés sont téléchargeables. Certains modèles sont sous Apache
+- **Les modèles propriétaires ne sont ni l\'un ni l\'autre.** OpenAI (GPT-6), Anthropic (Claude) et Google (Gemini) ne publient pas les poids. On les utilise par API ou application.
+- La distinction compte pour la conformité, la personnalisation et le contrôle des données. [Comment fonctionnent les LLMs et pourquoi les poids comptent](/fr/prompt-engineering/how-llms-actually-work).
+- Poids ouverts : les paramètres sont téléchargeables sous une licence ; open source : la licence respecte en plus les conditions de l\'open source.
+- **Un LLM propriétaire est un modèle fermé : l\'éditeur garde les poids et pilote les mises à jour.** OpenAI, Anthropic et Google vendent ainsi leurs modèles phares. Impossible de télécharger les poids ou de les exécuter chez vous.
+- **La facturation se fait au token.** Par million de tokens entrée/sortie, GPT-6.3 Astra coûte 8/40 $, Claude Opus 5.5 4/20 $ et Gemini 4 Carbon 4/20 $. Pas de matériel à acheter, mais la dépense suit l\'usage.
+- **L\'éditeur décide des versions et des retraits.** Vous pouvez figer un identifiant un temps, mais les modèles finissent retirés et il faut migrer.
+- Fixez des plafonds et des alertes de dépense sur votre compte API. Les agents de longue durée consomment bien plus de tokens qu\'une discussion.
+- Concepts et définitions clés
+- **Modèle open-weights.** Ses paramètres entraînés sont publiés ; on peut l\'auto-héberger et, si la licence le permet, l\'affiner. Exemples : gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen4-35B-A3B, Llama 4.
+- **LLM propriétaire.** Ses poids ne sont pas publiés ; accès par API ou application. Exemples : GPT-6.3, Claude Opus 5.5, Gemini 4.
+- **Fine-tuning.** Entraînement complémentaire d\'un modèle pré-entraîné sur vos exemples pour adapter ton, vocabulaire ou comportement.
+- **Date de coupure.** Au-delà, le modèle n\'a pas de données d\'entraînement. Anthropic indique juin 2026 pour ses Claude actuels ; OpenAI, le 18 mai 2026 pour GPT-6.3 Astra.
+- **Mixture of Experts (MoE).** Architecture qui n\'active qu\'une partie des paramètres par token. gpt-oss-120b en compte 117 milliards, dont 5,1 milliards actifs ; tous doivent tenir en mémoire.
+- Un modèle open-weights est un fichier que vous exécutez ; un modèle propriétaire est un service que vous louez.
+- Quelle différence entre LLMs open source et propriétaires ?
+- Un LLM open source ou open-weights se télécharge, tourne sur le matériel de votre choix et s\'affine souvent. Un LLM propriétaire n\'est accessible que via son éditeur, qui gère infrastructure et mises à jour.
+- Les LLMs open source valent-ils les modèles propriétaires ?
+- Pas au sommet. Sur l\'Artificial Analysis Intelligence Index, les propriétaires mènent : 65 pour Claude Fable 5.2 contre 47 pour Kimi K3.1 Pro. Pour des tâches ciblées (classification, extraction, résumé), un modèle ouvert plus petit peut suffire ; testez-le sur vos données.
+- Quand les entreprises doivent-elles utiliser des LLMs open source ?
+- Choisissez l\'open-weights si les données doivent rester sur vos systèmes, s\'il faut fonctionner hors ligne ou affiner les poids, ou si votre volume occupe des GPU à moindre coût que l\'API alternative.
+- Les LLMs open source peuvent-ils remplacer les modèles propriétaires ?
+- Pour beaucoup de tâches bien définies, oui. Pour le raisonnement le plus difficile et le travail agentique long, les propriétaires sont aujourd\'hui mieux notés. Beaucoup d\'équipes répartissent : le routinier ou sensible à un modèle ouvert, l\'exigeant à un propriétaire.
+- Comparaison rapide des caractéristiques
+- Matériel ou location de GPU
+- Vous hébergez les poids ; licence
+- L\'éditeur gère modèle et mises à jour
+- GPU ou hébergeur nécessaires
+- Meilleur ouvert : 47 (indice AA)
+- Meilleur fermé : 65 (indice AA)
+- Envoyées à l\'éditeur ou au cloud
+- **Pour une première décision,** voyez quelle liste correspond à vos contraintes, puis vérifiez par un test sur vos données.
+- **Choisissez l\'open-weights si :**
+- • Les données doivent rester sur votre infrastructure
+- • Il faut fonctionner hors ligne
+- • Vous voulez affiner les poids
+- • Votre volume occupe des GPU
+- • Vous voulez moins dépendre d\'un éditeur
+- **Choisissez le propriétaire si :**
+- • Il vous faut les meilleurs scores
+- • Votre volume est faible ou irrégulier
+- • Vous ne voulez pas gérer de GPU
+- • Vous voulez les outils et agents de l\'éditeur
+- **Choisissez un mode hybride si :**
+- • Certaines données sont sensibles, d\'autres non
+- • Le routinier peut aller à un modèle moins cher
+- • Vous voulez comparer avant de vous engager
+- Comparaison de modèles : open-weights et propriétaires
+- Travail agentique long (Anthropic)
+- Code agentique (Anthropic)
+- Poids ouverts (licence propre)
+- Meilleure note ouverte AA
+- 1 700 milliards de paramètres
+- Poids ouverts (licence propre)
+- Poids ouverts (Apache 2.0)
+- Poids ouverts (Apache 2.0)
+- Meta annonce 10 M de contexte
+- Le paysage LLM open weight en 2026 : comparaison
+- **Plusieurs éditeurs publient désormais de grands modèles à poids ouverts.** [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) de Moonshot AI (2 800 milliards de paramètres, environ 104 milliards actifs, 1 M de contexte) est le mieux noté des open-weights chez Artificial Analysis. [De
+- **L\'Europe et la Chine publient de grands modèles.** [Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0) compte environ 1 050 Md de paramètres, 52 Md actifs et 1 M de contexte sous Mistral Ecosystem Open Weight License. Z.AI propose [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) 
+- **Les petits modèles sont ceux que la plupart peuvent héberger.** [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b) (Apache 2.0) tient sur un seul GPU de 80 Go, gpt-oss-20b sur environ 16 Go de mémoire. [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (Apache 2.0) active 3 Md de p
+- **Llama 4 est la famille téléchargeable de Meta, sous licence propre.** Scout (109 Md au total, 17 Md actifs) et Maverick (400 Md, 17 Md actifs) sont sortis en 2025. Paliers mémoire : environ 16 Go pour gpt-oss-20b, un GPU 80 Go pour gpt-oss-120b, plusieurs GPU de centre de données au-delà de 700 Md
+- Commencez avec un modèle adapté à votre matériel, mesurez qualité et vitesse sur votre tâche, puis seulement dimensionnez plus grand.
+- **Les modèles propriétaires s\'utilisent via les API et applications des éditeurs ; les poids ne sont pas publiés.** Vous acceptez leurs prix, conditions et cycle de vie.
+- **OpenAI :** [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) offre 1,05 M de tokens de contexte (922K en entrée max) et coûte 8/40 $ par M jusqu\'à 272K en entrée. GPT-6.1 Sol coûte 2/10 $ et GPT-6 Luna 0,10/0,50 $.
+- **Anthropic :** [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/models/overview) (8/40 $) vise le travail agentique exigeant, Claude Opus 5.5 (4/20 $) est le choix recommandé, Sonnet 5.5 coûte 2/10 $ et Haiku 5.5 à partir de 0,10/0,50 $. Tous ont 1 M de contexte.
+- **Google :** [Gemini 4](https://aistudio.google.com/docs/pricing) existe en Carbon (4/20 $), Neon (3/15 $) et Hydrogen (1,50/7,50 $), avec 1 M de tokens en entrée. Gemini 3.8 Flash coûte 0,75/3,75 $ jusqu\'au 31 décembre 2026 puis 1,50/7,50 $ à partir du 1er janvier 2027.
+- Performance aux benchmarks : où en est l\'écart
+- **Les propriétaires mènent les indices généraux ; la distance dépend de la mesure.**
+- [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/leaderboards/models), propriétaires : Claude Fable 5.2 65 · GPT-6.3 Astra 64 · Gemini 4 Neon 62
+- Même indice, poids ouverts : Kimi K3.1 Pro 47 · Amazon Ergo 38 · Tencent Hy4 35 · DeepSeek V4.1 Flash 32
+- [Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap) : depuis janvier 2026, les meilleurs modèles ouverts ont environ 4 mois, soit 8 points de son Capabilities Index, de retard. Pour les capacités cyber, Epoch indique 6 à 7 mois.
+- **Un indice général n\'est pas votre tâche.** PromptQuorum n\'a pas testé ces modèles entre eux pour cette page. Voir [choisir le bon modèle](/fr/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model).
+- Les classements changent à chaque sortie et les notes correspondent à l\'effort de raisonnement maximal. Revérifiez avant de décider.
+- Comparaison des coûts : API ou auto-hébergement
+- **L\'auto-hébergement est un coût fixe, l\'API un coût variable.** Une A100 80 Go PCIe louée coûte 2,09 $/heure chez [RunPod](https://www.runpod.io/pricing) Secure Cloud (1,19 $ en Community Cloud), soit environ 50 $ par jour, occupée ou non.
+- **À 5 millions de tokens/jour** (moitié entrée, moitié sortie), l\'API coûte environ 60 $ avec Claude Opus 5.5, 30 $ avec GPT-6.1 Sol ou Claude Sonnet 5.5, 11,25 $ avec Gemini 3.8 Flash et 1,50 $ avec GPT-6 Luna.
+- **Seuil de rentabilité face à un GPU à 50 $/jour :** environ 4 M de tokens/jour contre Opus 5.5, 8 M contre Sol ou Sonnet 5.5, 22 M contre Gemini 3.8 Flash et 170 M contre GPT-6 Luna.
+- Cela suppose qu\'un GPU absorbe ce volume avec un modèle acceptable. Le débit dépend du modèle, de la quantification et du batching : mesurez-le. Un modèle ouvert peut aussi ne pas égaler la qualité de l\'API remplacée.
+- Vérifiez les prix : [OpenAI](https://developers.openai.com/api/docs/pricing) · [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [Google](https://aistudio.google.com/docs/pricing). Tarifs affichés au 13 décembre 2026. Voir [tokens, coûts et limites](/fr/prompt-engineering/token
+- Ajoutez à l\'auto-hébergement électricité ou location, temps inactif, personnel, supervision et mises à jour avant de comparer.
+- Les poids ouverts s\'achètent aussi en API : Mistral propose Mistral Large 4 à 0,70 $ par M de tokens en entrée et 2,10 $ en sortie.
+- Confidentialité, souveraineté des données et AI Act
+- **Avec un modèle auto-hébergé, vos systèmes traitent les prompts, pas un éditeur de modèle.** Vérifiez aussi le runtime et les outils : journaux, télémétrie et fonctions cloud peuvent encore envoyer des données. Avec une API propriétaire, les requêtes vont à l\'éditeur ou au cloud selon ses conditio
+- **L\'AI Act impose des obligations selon l\'usage, pas selon l\'ouverture des poids.** Les obligations à haut risque pour les usages autonomes de l\'annexe III (recrutement, crédit) s\'appliquent à partir du 2 décembre 2027 après le Digital Omnibus. Les exemptions open source de l\'[article 53](http
+- **Les secteurs réglementés ne sont pas forcément limités à l\'auto-hébergement.** Le cloud reste possible avec des contrats et une localisation adaptés ; savoir si cela suffit est une question juridique propre à votre cas.
+- Selon le RGPD, un éditeur d\'API sous-traitant exige un accord de traitement. L\'auto-hébergement l\'évite, mais vos autres obligations demeurent.
+- Information générale, pas un conseil juridique. Consultez un juriste avant de choisir pour des données réglementées.
+- Fine-tuning et personnalisation : l\'avantage des poids ouverts
+- **Des poids téléchargeables s\'affinent directement.** LoRA entraîne de petites matrices d\'adaptation au lieu de tous les paramètres ; QLoRA ajoute une quantification 4 bits pour économiser la mémoire. Les adaptateurs restent à vous, selon la licence.
+- **Les options propriétaires se réduisent.** OpenAI a annoncé qu\'elle n\'accepte plus de nouveaux [jobs de fine-tuning en libre-service](https://developers.openai.com/api/docs/deprecations) à partir du 15 décembre 2026. L\'[API Gemini](https://ai.google.dev/gemini-api/docs/model-tuning) ne propose p
+- **Sécurité :** affiner chez un éditeur suppose de lui envoyer vos données d\'entraînement. En local, elles restent chez vous. Voir [injection de prompt et sécurité](/fr/prompt-engineering/prompt-injection-and-security).
+- Essayez d\'abord de meilleurs prompts et la recherche documentaire ; affinez quand vous avez assez d\'exemples et un écart mesurable.
+- Principales différences entre LLMs open source et propriétaires
+- **Dix dimensions côte à côte.** Aucune catégorie ne gagne partout.
+- Matériel ou GPU loué ; ou API de modèle ouvert
+- Au token, de 0,10 $ en entrée à 40 $ en sortie par M
+- Meilleure note AA : 47 (Kimi K3.1 Pro)
+- Meilleure note AA : 65 (Claude Fable 5.2)
+- Jusqu\'à 1 M ; Meta annonce 10 M pour Llama 4 Scout
+- Environ 1 M sur les modèles phares actuels
+- Peut tourner entièrement chez vous
+- Traitement par l\'éditeur ou le cloud
+- LoRA, QLoRA, complet, selon la licence
+- Limité ; OpenAI ferme le libre-service
+- Vous choisissez lieu et opérateur
+- Selon la région et le contrat
+- Selon matériel et serveur
+- Selon la charge et le niveau de service
+- Communauté ou hébergeur payant
+- Support éditeur selon l\'offre
+- Vous choisissez quand changer
+- L\'éditeur publie et retire les versions
+- Faible : les poids sont portables
+- Plus forte : API, comportement, prix
+- Open source ou propriétaire pour le prompt engineering
+- **Les modèles locaux rendent l\'itération peu coûteuse.** Relancez un prompt sans payer au token et figez la version pendant vos comparaisons.
+- **Les API sont le démarrage le plus rapide.** Envoyez la requête et lisez la réponse, sans téléchargement ni GPU.
+- **Les prompts ne se transposent pas à l\'identique.** Développez en local si vous voulez, puis retestez sur le modèle de production, par exemple gpt-oss en local et Claude ou GPT en production.
+- **Choisissez les poids ouverts quand le contrôle des données, le hors ligne, le volume ou la personnalisation priment.** Cas typiques :
+- **Données sensibles :** dossiers qui ne doivent pas parvenir à un éditeur externe. Associez des [protections contre l\'injection de prompt](/fr/prompt-engineering/prompt-injection-and-security).
+- **Volume élevé et régulier :** classification, extraction ou résumé qui occupent des GPU, face au [coût d\'API](/fr/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) évité.
+- **Affinage métier :** vous avez des exemples annotés et voulez entraîner les poids.
+- **Sites hors ligne :** navires, usines ou réseaux isolés.
+- **Auditabilité :** vous maîtrisez journaux, versions et serveur.
+- **Budget prévisible :** matériel ou location connus d\'avance.
+- **Choisissez le propriétaire quand la capacité maximale et l\'absence d\'infrastructure priment.** Cas typiques :
+- **Raisonnement complexe en plusieurs étapes :** synthèses et agents, où les propriétaires mènent les indices.
+- **Longs documents :** fenêtres d\'un million de tokens sans dimensionner de matériel.
+- **Pas d\'exploitation GPU :** l\'éditeur gère disponibilité et montée en charge.
+- **Outils et agents :** usage d\'outils intégré.
+- **Volume faible ou irrégulier :** vous payez ce que vous envoyez.
+- **Images et autres entrées :** les API phares actuelles acceptent les images.
+- Architectures hybrides (modèles ouverts et fermés)
+- **Une architecture hybride envoie chaque requête vers un modèle ouvert ou propriétaire** selon la sensibilité, la difficulté et le coût.
+- **Les données sensibles restent en local ; les tâches difficiles sans elles vont vers une API.**
+- **Les traitements par lots tournent en local, l\'interactif passe par une API.**
+- **Comparez côte à côte :** envoyez un [prompt](/fr/prompt-engineering/what-is-prompt-engineering) avec PromptQuorum à un modèle local Ollama et à GPT, Claude et Gemini, puis comparez qualité, latence et coût.
+- **Code :** modifications courantes vers un modèle ouvert, échecs vers un modèle de pointe ; le gain dépend du taux d\'escalade.
+- Là où les idées reçues se trompent
+- **Les poids ouverts ne sont pas forcément moins chers.** Un GPU à 50 $ par jour coûte cher face à l\'API d\'un petit modèle à faible volume.
+- **L\'écart dépend de la tâche.** Une note plus basse ne dit pas si un modèle suffit pour votre extraction.
+- **Téléchargeable n\'est pas open source.** Lisez la licence : Llama, GLM, Kimi et Mistral Large 4 ont leurs conditions.
+- **Auto-hébergé n\'est pas forcément plus sûr.** [Tous les modèles hallucinent](/fr/prompt-engineering/ai-limitations-what-llms-cant-do), et l\'[injection de prompt](/fr/prompt-engineering/prompt-injection-and-security) touche les deux.
+- Open-weights ou propriétaire : quand choisir ?
+- **Choisissez l\'open-weights quand** les données ne doivent pas sortir, qu\'il faut le hors ligne ou l\'affinage, ou qu\'un volume régulier rend vos GPU moins chers que l\'API.
+- **Choisissez le propriétaire quand** il faut les meilleurs scores sans GPU, que le volume est faible ou que vous voulez démarrer aujourd\'hui.
+- **Définir les exigences sur les données.** Décidez quelles données peuvent sortir et sous quel contrat. Cela élimine d\'abord des options.
+- **Calculer le volume quotidien de tokens.** Chiffrez votre volume sur les API et comparez à environ 50 $ par jour de location d\'une A100 80 Go.
+- **Évaluer le besoin de fine-tuning.** S\'il faut entraîner les poids, choisissez un modèle open-weights dont la licence autorise votre usage.
+- **Vérifier l\'infrastructure.** Confirmez la mémoire GPU et les personnes pour exploiter le service, sinon choisissez une offre hébergée.
+- **Tester sur votre tâche.** Passez le même jeu de test aux candidats et comparez qualité, latence et coût.
+- [LoRA](/fr/prompt-engineering/prompt-engineering-glossary#lora) — Fine-tuning efficace via adaptation de faible rang
+- La structure du prompt en pratique
+- **Les questions vagues ne donnent pas de comparaisons utiles.** Indiquez volume, contraintes et exigences.
+- Qu\'est-ce qui est mieux, l\'open source ou GPT ?
+- Nous traitons 20 M de tokens de tickets par jour et les données doivent rester dans l\'UE. Compare gpt-oss-120b auto-hébergé et GPT-6.1 Sol par API : coût quotidien, traitement des données, fine-tuning et méthode de test de la classification.
+- Volume + contraintes + exigences
+- [Fondamentaux : GPT, Claude ou Gemini ? Comment choisir le bon modèle](/fr/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — Comparaison détaillée des modèles propriétaires de pointe
+- Llama est-il open source ou seulement à poids ouverts ?
+- Seulement à poids ouverts. Llama 4 utilise la [Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE) : il faut afficher « Built with Llama », les modèles distribués créés avec Llama doivent avoir un nom commençant par « Llama », et au-delà de 700 mill
+- Qu\'est-ce qui coûte le moins : auto-héberger ou utiliser une API propriétaire ?
+- Cela dépend du volume et de l\'API. Une A100 80 Go louée coûte environ 50 $ par jour : l\'équivalent d\'environ 4 M de tokens/jour sur Claude Opus 5.5 mais d\'environ 170 M sur GPT-6 Luna, si le GPU tient la charge.
+- L\'AI Act concerne-t-il les LLMs open source ?
+- Oui. Les obligations dépendent de l\'usage et de votre rôle. Celles à haut risque de l\'annexe III s\'appliquent dès le 2 décembre 2027. Des exemptions existent pour les modèles à usage général open source, sauf risque systémique.
+- Quel LLM open-weights est le plus proche de la frontière propriétaire ?
+- Sur l\'Artificial Analysis Intelligence Index, Kimi K3.1 Pro mène les modèles ouverts avec 47, contre 65 pour Claude Fable 5.2. Epoch AI estime le retard à environ 4 mois.
+- Puis-je affiner les modèles GPT ?
+- Pas en tant que nouveau client en libre-service. OpenAI a annoncé qu\'elle n\'accepte plus de nouveaux jobs à partir du 15 décembre 2026, et les modèles GPT-6 ne figurent pas dans la grille de fine-tuning. Les poids ouverts s\'affinent avec LoRA ou QLoRA.
+- Quel matériel faut-il pour exécuter un modèle open-weights en local ?
+- Cela dépend du modèle. gpt-oss-20b tourne avec environ 16 Go de mémoire, gpt-oss-120b sur un GPU de 80 Go. Les modèles de 700 Md et plus demandent plusieurs GPU de centre de données. Llama 4 Scout compte 109 Md au total : prévoyez la mémoire pour tous, pas seulement les 17 Md actifs.
+- Peut-on exécuter des LLMs open source sur un MacBook ?
+- Oui, les petits, avec Ollama ou LM Studio. Un Mac 16 Go convient aux petits modèles ; gpt-oss-120b pèse 65 Go et demande un Mac très pourvu en mémoire. PromptQuorum n\'a pas testé gpt-oss-120b sur un MacBook.
+- Les LLMs open source ont-ils les mêmes limites que les propriétaires ?
+- Pour l\'essentiel, oui : les deux peuvent inventer, ont une date de coupure et un contexte limité. Le fine-tuning améliore le comportement métier sans supprimer ces limites.
+- Quel modèle open-weights est le meilleur pour coder ?
+- Pas de réponse unique. Candidats : Kimi K3.1 Pro, DeepSeek-V4, GLM-5.3 et, sur petit matériel, Qwen4-35B-A3B ou gpt-oss. Testez sur votre dépôt ; PromptQuorum ne les a pas testés pour cette page.
+- Peut-on utiliser des LLMs open source commercialement ?
+- En général oui, mais vérifiez chaque licence. Apache 2.0 et MIT sont permissives. Llama exige une attribution et fixe un seuil d\'utilisateurs ; GLM-5.3 ajoute une condition pour les très grands fournisseurs de modèle en tant que service.
+- Qu\'est-ce que LoRA et pourquoi compte-t-il pour l\'affinage ?
+- LoRA (Low-Rank Adaptation) entraîne de petites matrices d\'adaptation, poids de base figés, avec bien moins de mémoire qu\'un entraînement complet. QLoRA l\'associe à un modèle de base en 4 bits.
+- Qu\'est-ce que le Mixture-of-Experts (MoE) et pourquoi est-ce important ?
+- Le MoE n\'active qu\'une partie du réseau par token. Le calcul baisse, mais tous les paramètres doivent tenir en mémoire. gpt-oss-120b compte 117 Md de paramètres, 5,1 Md actifs.
+- En quoi Llama 4 diffère-t-il de GPT ou Claude ?
+- Les poids de Llama 4 se téléchargent et s\'auto-hébergent sous la licence de Meta ; GPT et Claude passent par leurs éditeurs. Llama 4 utilise le MoE : Scout et Maverick activent 17 Md de paramètres.
+- Faut-il respecter le RGPD quand on auto-héberge un modèle ?
+- Oui dès que vous traitez des données personnelles. L\'auto-hébergement évite l\'accord de sous-traitance avec un éditeur de modèle, mais base légale, droits, sécurité et effacement restent.
+- Les modèles open-weights conviennent-ils aux PME ?
+- Oui, si quelqu\'un peut les exploiter. Les petits modèles tournent sur une station de travail. Sans cette capacité, une API ou un hébergeur géré est souvent plus simple.
+- Quelle différence entre un modèle open-weights et un LLM local ?
+- Open-weights décrit la disponibilité : on peut le télécharger. LLM local décrit le lieu d\'exécution : votre machine. Un modèle ouvert peut tourner dans le cloud ; un LLM local exige des poids téléchargeables.
+- En quoi cela diffère-t-il d\'un logiciel open source ?
+- Pour un logiciel, open source désigne le code source sous licence ouverte. Pour un LLM, on n\'obtient souvent que les poids, ni données ni code d\'entraînement : « poids ouverts » est plus précis.
+- Envoyer une partie du code à des modèles ouverts fait-il économiser ?
+- Peut-être. Par API, la sortie coûte 2,10 $ par M avec Mistral Large 4 contre 20 $ avec Claude Opus 5.5. Le gain réel dépend du nombre de tâches à refaire avec le modèle plus fort.
+- [Artificial Analysis — classement des modèles et Intelligence Index](https://artificialanalysis.ai/leaderboards/models)
+- [Epoch AI — retard des modèles ouverts](https://epoch.ai/data-insights/open-closed-eci-gap)
+- [OpenAI — tarifs de l\'API](https://developers.openai.com/api/docs/pricing)
+- [OpenAI — dépréciations, dont le fine-tuning](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic — tarifs Claude](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Anthropic — modèles Claude](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google — tarifs de l\'API Gemini](https://aistudio.google.com/docs/pricing)
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Mistral AI — Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0)
+- [OpenAI — fiche du modèle gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+- [RunPod — tarifs GPU](https://www.runpod.io/pricing)
+- [AI Act — article 53](https://artificialintelligenceact.eu/article/53/)
+- [Hu et al. — LoRA (arXiv:2106.09685)](https://arxiv.org/abs/2106.09685)
+- [Dettmers et al. — QLoRA (arXiv:2305.14314)](https://arxiv.org/abs/2305.14314)
+- gpt-oss、DeepSeek-V4、Mistral Large 4などのオープンウェイトモデルは重みをダウンロードして自分で動かせます。GPT-6.3、Claude、Gemini 4などの独占的モデルはベンダー経由でのみ利用できます。選択の軸は性能、コスト、データ管理、カスタマイズ、ライセンスです。
+- オープンウェイトモデルとGPT・Claude・Geminiを比較。性能差、API料金、自社運用コスト、ライセンス、プライバシー、ファインチューニングから選び方を解説します。
+- **オープンウェイトモデル（gpt-oss、DeepSeek-V4、Mistral Large 4、Qwen、Llama）はダウンロードして自社運用やファインチューニングができます。独占的モデル（GPT-6.3、Claude、Gemini）はAPIサービスで、現在はArtificial Analysis Intelligence Indexの首位を占めています。** 自社運用が割に合うのは、利用量でハードウェアを稼働させ続けられ、置き換えるAPIが十分に高い場合だけです。
+- **性能差：** Epoch AIは、最強のオープンウェイトモデルはクローズドの最先端より約4か月遅れと推定
+- **指標：** Artificial AnalysisではClaude Fable 5.2が65、オープンウェイト首位のKimi K3.1 Proが47
+- **API料金：** 入力/出力100万トークンあたり$0.10/$0.50（GPT-6 Luna）から$8/$40（GPT-6.3 Astra、Claude Fable 5.2）まで
+- **自社運用の下限：** A100 80GBのレンタルは$2.09/時で、稼働の有無にかかわらず1日約$50
+- **コンテキスト：** 100万トークンは双方にあり、MetaはLlama 4 Scoutを1,000万と公表
+- **ライセンス：** Apache 2.0やMITのモデルもあれば、Llama、GLM、Kimi、Mistral Large 4は独自ライセンス
+- オープンウェイトモデルはダウンロードして自社運用でき、独占的モデルはベンダーのAPIで使います。性能、コスト、プライバシー、ファインチューニング、ライセンスを比較します。
+- オープンウェイトと独占的モデルのコストと性能のトレードオフ
+- コスト、性能、コンテキスト、プライバシー、ファインチューニング、データ主権、速度、サポート、更新、ベンダーロックインの10項目で比較。
+- オープンウェイト：ハードかGPUレンタル、またはホストAPI。独占的モデル：トークン課金（100万あたり入力$0.10〜出力$40）。
+- オープンウェイト：AA最高値47（Kimi K3.1 Pro）。独占的モデル：AA最高値65（Claude Fable 5.2）。
+- オープンウェイト：最大100万が複数。Llama 4 Scoutは公称1,000万。独占的モデル：現行主力は約100万。
+- オープンウェイト：自社内で完結して動かせる。独占的モデル：ベンダーやクラウドが処理。
+- オープンウェイト：LoRA、QLoRA、全学習（ライセンス次第）。独占的モデル：限定的。OpenAIは受付終了へ。
+- オープンウェイト：場所と運用者を選べる。独占的モデル：リージョンと契約内容次第。
+- オープンウェイト：ハードと配信構成次第。独占的モデル：混雑状況とサービス層次第。
+- オープンウェイト：コミュニティか有料ホスト。独占的モデル：プランに応じたベンダー対応。
+- オープンウェイト：切り替え時期を自分で決める。独占的モデル：ベンダーが公開と終了を決める。
+- オープンウェイト：低い：重みは移設できる。独占的モデル：高め：API・挙動・価格が依存。
+- データ、利用量、調整、インフラ、品質による判断手順。
+- どのデータをどの契約で外に出せるかを決めます。これで選択肢が絞られます。
+- APIの料金に換算し、A100 80GB 1日約$50のレンタルと比較します。
+- 重みを学習するなら、用途を認めるライセンスのオープンウェイトを選びます。
+- GPUメモリと運用担当を確認し、なければホスト型を選びます。
+- 同じテストセットを候補に通し、品質・遅延・費用を比べます。
+- Llamaは本当にオープンソースですか、オープンウェイトだけですか
+- オープンウェイトです。Llama 4はLlama 4 Community Licenseで、「Built with Llama」の表示、Llamaを使って作り配布するモデル名を「Llama」で始めること、月間アクティブユーザー7億超の事業者はMetaの別途ライセンスが必要です。
+- 量とAPIで変わります。A100 80GBのレンタルは1日約$50で、Claude Opus 5.5なら約400万トークン/日分、GPT-6 Lunaなら約1億7,000万分に相当します（GPUがその負荷を処理できる場合）。
+- EU AI Actはオープンソースにも影響しますか
+- 影響します。義務は用途と立場で決まります。Annex IIIの高リスク義務は2027年12月2日から。オープンソースの汎用モデルには一部免除がありますが、システミックリスクがある場合は対象外です。
+- Artificial Analysis Intelligence Indexではオープンウェイト首位はKimi K3.1 Proの47で、Claude Fable 5.2は65です。Epoch AIは遅れを約4か月と推定しています。
+- 新規のセルフサービス利用ではできなくなります。OpenAIは2026年12月15日で新規ジョブの受付を終了すると発表し、GPT-6系は料金表にありません。オープンウェイトはLoRAやQLoRAで調整できます。
+- モデル次第です。gpt-oss-20bは約16GB、gpt-oss-120bは80GB GPU 1枚。7,000億パラメータ以上はデータセンターGPUが複数必要です。Llama 4 Scoutは総1,090億なので、170億のアクティブ分ではなく全体分のメモリを見込んでください。
+- 小型なら動きます（OllamaやLM Studio）。16GBのMacは小型向けで、gpt-oss-120bは65GBあり大容量メモリが必要です。PromptQuorumはMacBookでgpt-oss-120bをテストしていません。
+- 基本は同じです。どちらも事実でない内容を出すことがあり、カットオフと有限のコンテキストがあります。調整で分野の振る舞いは改善しますが制限は消えません。
+- 一つには決められません。候補はKimi K3.1 Pro、DeepSeek-V4、GLM-5.3、小規模ならQwen4-35B-A3Bやgpt-ossです。自分のリポジトリで試してください。PromptQuorumは本ページ向けに未テストです。
+- 多くは可能ですがライセンス確認が必要です。Apache 2.0とMITは寛容、Llamaは帰属表示と利用者数の条件、GLM-5.3は大手モデル提供事業者向けの追加条件があります。
+- LoRA（Low-Rank Adaptation）はベースの重みを固定し小さなアダプタを学習する手法で、全体学習よりはるかに少ないメモリで済みます。QLoRAは4ビットのベースモデルと組み合わせます。
+- MoE（Mixture-of-Experts）とは何ですか
+- トークンごとにネットワークの一部だけを使う構造です。計算は減りますが全パラメータをメモリに載せる必要があります。gpt-oss-120bは1,170億中51億がアクティブです。
+- Llama 4はGPTやClaudeと何が違いますか
+- Llama 4はMetaのライセンスの下で重みを入手し自社運用できます。GPTとClaudeはベンダー経由のみです。Llama 4はMoEで、ScoutとMaverickはそれぞれ170億を使います。
+- 個人データを扱うなら必要です。モデル事業者との委託契約は不要になりますが、適法性、本人の権利、安全管理、削除の義務は残ります。
+- 運用できる人がいれば向きます。小型モデルはワークステーション1台で動きます。難しければ、ホスト型APIやマネージドサービスのほうが簡単です。
+- オープンウェイトモデルとローカルLLMの違いは何ですか
+- オープンウェイトは「入手できるか」、ローカルLLMは「どこで動かすか」を指します。オープンウェイトはクラウドでも動かせ、ローカルLLMにはダウンロード可能な重みが必要です。
+- ソフトでは公開ライセンスのソースコードを指します。LLMは重みだけで学習データやコードがないことが多く、「オープンウェイト」のほうが正確です。
+- コーディングの一部をオープンモデルに回すと節約できますか
+- 可能性はあります。APIの出力はMistral Large 4が100万あたり$2.10、Claude Opus 5.5が$20です。実際の節約は上位モデルでのやり直しの割合で変わります。
+- **オープンウェイトは管理権を、独占的モデルはインフラ作業なしで最高水準のスコアを提供します。** コストは利用量と比較対象のAPIで決まります。
+- オープンウェイトはダウンロードできるモデルファイル（gpt-oss、DeepSeek-V4、Mistral Large 4、Qwen、Llama）、独占的はAPIのみ（GPT-6.3、Claude、Gemini）。オープンウェイトはオープンソースと同義ではありません。
+- Epoch AIは最強のオープンウェイトモデルがクローズド最先端より約4か月遅れと推定しています。差はベンチマークとタスクで変わります。
+- A100 80GBのレンタルは1日約$50。Claude Opus 5.5に対しては1日約400万トークン、GPT-6 Lunaに対しては約1億7,000万トークンで元が取れます。
+- 独占的の強みは最高水準のスコア、マネージドな拡張、ツール群。オープンウェイトの強みは自社運用、重みの調整、オフライン利用、ホストの自由選択です。
+- OpenAIはセルフサービスのファインチューニングを終了します。オープンウェイトはライセンスの範囲でLoRAやQLoRAで調整できます。
+- 自社運用はモデルベンダーをデータ経路から外しますが、それだけでGDPRや個人情報保護法、EU AI Actへの準拠にはなりません。
+- **「オープンソース」と「オープンウェイト」は同義ではありません。** Apache 2.0やMITは利用・改変・再配布をほぼ自由に認めます。オープンウェイトは学習済みパラメータをダウンロードできるという意味だけです。gpt-oss、Qwen4-35B-A3B、DeepSeek-V4-ProのようにApache 2.0やMITのモデルもあれば、Llama 4のように独自ライセンスのものもあります。
+- **独占的モデルはそのどちらでもありません。** OpenAI（GPT-6）、Anthropic（Claude）、Google（Gemini）は重みを公開せず、APIやアプリで使います。
+- この違いはコンプライアンス、カスタマイズ、データ管理に関わります。[LLMの仕組みと重みが重要な理由](/ja/prompt-engineering/how-llms-actually-work)。
+- オープンウェイトはライセンスの下でパラメータを入手できること、オープンソースはそのライセンスがオープンソースの条件も満たすことです。
+- **独占的LLMは非公開モデルで、重みと更新はベンダーが管理します。** OpenAI、Anthropic、Googleの主力モデルはこの形で提供され、重みのダウンロードや自社ハードでの実行はできません。
+- **課金はトークン単位です。** 入力/出力100万トークンあたりGPT-6.3 Astraは$8/$40、Claude Opus 5.5は$4/$20、Gemini 4 Carbonは$4/$20。ハードは不要ですが、利用が増えれば費用も増えます。
+- **バージョンと提供終了はベンダーが決めます。** モデルIDをしばらく固定できますが、いずれ終了するので移行が必要です。
+- APIアカウントに利用上限とアラートを設定してください。長時間動くエージェントはチャットより大幅に多くのトークンを使います。
+- **オープンウェイトモデル。** 学習済みパラメータが公開され、自社運用や（ライセンスが許せば）ファインチューニングができるモデル。例：gpt-oss、DeepSeek-V4、Mistral Large 4、Qwen4-35B-A3B、Llama 4。
+- **独占的LLM。** 重みが公開されず、APIやアプリで利用するモデル。例：GPT-6.3、Claude Opus 5.5、Gemini 4。
+- **ファインチューニング。** 事前学習済みモデルを自分の事例で追加学習し、口調や語彙、振る舞いを合わせること。
+- **学習データのカットオフ。** これ以降の学習データを持たない時点。Anthropicは現行Claudeを2026年6月、OpenAIはGPT-6.3 Astraを2026年5月18日としています。
+- **Mixture of Experts（MoE）。** トークンごとに一部のパラメータだけを使う構造。gpt-oss-120bは1,170億中51億がアクティブですが、全体をメモリに載せる必要があります。
+- オープンウェイトは自分で動かせるファイル、独占的モデルは借りて使うサービスです。
+- オープンソースやオープンウェイトのLLMはダウンロードして好きなハードで動かし、多くは調整できます。独占的LLMはベンダー経由でのみ利用し、インフラと更新はベンダーが担います。
+- オープンソースLLMは独占的モデルと同じくらい優秀か
+- 最上位では違います。Artificial Analysis Intelligence IndexではClaude Fable 5.2が65、Kimi K3.1 Proが47で独占的モデルが先行します。分類・抽出・要約のような限定タスクなら小さなオープンモデルで足りる場合があるので、自社データで試してください。
+- データを自社システム内に留める必要がある、オフライン運用や重みの調整が必要、あるいは利用量でGPUを稼働させ代替APIより安くできる場合にオープンウェイトを使います。
+- オープンソースLLMは独占的AIモデルを置き換えられるか
+- 用途が明確なタスクの多くは可能です。最難関の推論や長いエージェント作業は現在、独占的モデルが上です。定型や機密はオープン、難題は独占的と振り分けるチームも多くあります。
+- **まずの判断用です。** 制約に合うリストを確認し、自社データのテストで裏付けてください。
+- オープンウェイトモデル比較（独占的モデルとの対比）
+- **大型のオープンウェイトモデルを公開するベンダーは複数あります。** Moonshot AIの[Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)（2.8兆パラメータ、約1,040億がアクティブ、100万コンテキスト）はArtificial Analysisでオープンウェイト首位です。[DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813)（1.7兆）はMITライセンスです。
+- **欧州と中国からも大型モデルが出ています。** [Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0)は約1.05兆パラメータ（520億がアクティブ）、100万コンテキストで、Mistral Ecosystem Open Weight Licenseです。Z.AIの[GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)（7,530億）は独自ライセンスで、超大手のモデル提供事業者には安全審査の条件があります。
+- **多くのチームが自社運用できるのは小型モデルです。** [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)（Apache 2.0）は80GB GPU 1枚で、gpt-oss-20bは約16GBのメモリで動きます。[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（Apache 2.0）はトークンごとに30億パラメータを使います。
+- **Llama 4はMetaの独自ライセンスのダウンロード可能なファミリーです。** Scout（総1,090億・アクティブ170億）とMaverick（総4,000億・アクティブ170億）は2025年に公開されました。メモリの目安は、gpt-oss-20bが約16GB、gpt-oss-120bが80GB GPU 1枚、7,000億超はデータセンターGPU複数枚です。
+- 手元のハードに載るモデルから始め、自分のタスクで品質と速度を測ってから大きな構成を検討してください。
+- **独占的モデルはベンダーのAPIやアプリで使い、重みは公開されません。** 料金、条件、ライフサイクルはベンダー次第です。
+- **OpenAI：** [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra)は105万トークンのコンテキスト（入力上限92.2万）で、入力27.2万までは100万あたり$8/$40。GPT-6.1 Solは$2/$10、GPT-6 Lunaは$0.10/$0.50です。
+- **Anthropic：** [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/models/overview)（$8/$40）は高難度のエージェント作業向け、Claude Opus 5.5（$4/$20）が推奨の標準、Sonnet 5.5は$2/$10、Haiku 5.5は$0.10/$0.50から。いずれも100万コンテキストです。
+- **Google：** [Gemini 4](https://aistudio.google.com/docs/pricing)はCarbon（$4/$20）、Neon（$3/$15）、Hydrogen（$1.50/$7.50）の3種で入力100万トークン。Gemini 3.8 Flashは2026年12月31日まで$0.75/$3.75、2027年1月1日から$1.50/$7.50です。
+- **総合指標では独占的モデルが先行し、差の大きさは測り方で変わります。**
+- [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/leaderboards/models)の独占的：Claude Fable 5.2 65 · GPT-6.3 Astra 64 · Gemini 4 Neon 62
+- 同指数のオープンウェイト：Kimi K3.1 Pro 47 · Amazon Ergo 38 · Tencent Hy4 35 · DeepSeek V4.1 Flash 32
+- [Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap)：2026年1月以降、最強のオープンウェイトは約4か月（Capabilities Indexで8ポイント）遅れ。サイバー能力では6〜7か月としています。
+- **総合指数はあなたのタスクではありません。** PromptQuorumは本ページのためにこれらのモデルを比較テストしていません。[用途に合うモデルの選び方](/ja/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)も参照してください。
+- 順位は新モデルのたびに変わり、スコアは推論設定が最大の場合の値です。判断前に再確認してください。
+- **自社運用は固定費、APIは変動費です。** A100 80GB PCIeのレンタルは[RunPod](https://www.runpod.io/pricing)のSecure Cloudで$2.09/時（Community Cloudは$1.19）。稼働の有無にかかわらず1日約$50です。
+- **1日500万トークン**（入出力半々）のAPI費用は、Claude Opus 5.5で約$60、GPT-6.1 SolかClaude Sonnet 5.5で$30、Gemini 3.8 Flashで$11.25、GPT-6 Lunaで$1.50です。
+- **1日$50のGPUとの損益分岐：** Opus 5.5なら約400万トークン/日、SolかSonnet 5.5なら800万、Gemini 3.8 Flashなら2,200万、GPT-6 Lunaなら1億7,000万です。
+- これはGPU 1枚が実用的なモデルでその量を処理できる前提です。処理速度はモデル、量子化、バッチ処理で変わるので実測してください。品質が置き換え元のAPIに届かない場合もあります。
+- 料金の確認：[OpenAI](https://developers.openai.com/api/docs/pricing) · [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [Google](https://aistudio.google.com/docs/pricing)。2026年12月13日時点の掲載価格です。[トークンとコストの解説](/ja/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting)も参照。
+- 自社運用側には電気代かレンタル料、遊休時間、人件費、監視、更新作業を加えて比較してください。
+- オープンウェイトはAPIとしても買えます。MistralはMistral Large 4を入力100万トークン$0.70、出力$2.10で提供しています。
+- **自社運用モデルでは、プロンプトを処理するのはモデルベンダーではなく自社システムです。** ログ、テレメトリ、クラウド機能がデータを送る場合があるので、実行環境や周辺ツールも確認してください。独占的APIでは、要求はベンダーやクラウドの保持・処理条件の下で送られます。
+- **EU AI Actの義務は用途で決まり、重みの公開有無では決まりません。** 採用や与信などAnnex IIIの単体システムの高リスク義務は、Digital Omnibusにより2027年12月2日から適用されます。[第53条](https://artificialintelligenceact.eu/article/53/)のオープンソース免除は、システミックリスクのあるモデルには適用されません。
+- **規制業種が必ず自社運用に限られるわけではありません。** 適切な契約とデータ所在地の下でクラウドを使える場合があり、十分かどうかは個別の法的判断です。
+- 個人データをAPI事業者に処理させる場合は委託の契約が必要になります。自社運用ではその事業者は不要ですが、ほかの義務は残ります。
+- これは一般的な情報で、法的助言ではありません。規制対象データの構成は専門家に確認してください。
+- ファインチューニングとカスタマイズ：オープンウェイトの強み
+- **公開された重みは直接調整できます。** LoRAは全パラメータではなく小さなアダプタ行列を学習し、QLoRAは4ビット量子化でメモリを節約します。アダプタはライセンスの範囲で手元に残ります。
+- **独占的の選択肢は狭まっています。** OpenAIは2026年12月15日で新規の[セルフサービス型ファインチューニング](https://developers.openai.com/api/docs/deprecations)の受付を終了すると発表しました。[Gemini API](https://ai.google.dev/gemini-api/docs/model-tuning)に調整機能はなく、Googleは一部モデルを自社クラウドで提供します。AnthropicのAPI文書にファインチューニングサービスの記載はありません。
+- **セキュリティ：** ベンダーで調整するには学習データを送る必要があります。自社で学習すれば外に出ません。[プロンプトインジェクションと安全性](/ja/prompt-engineering/prompt-injection-and-security)も参照。
+- まずプロンプト改善と検索拡張を試し、良質な事例が揃い差を測れる場合に調整してください。
+- **10項目の比較です。** すべてで勝つ側はありません。
+- トークン課金（100万あたり入力$0.10〜出力$40）
+- AA最高値65（Claude Fable 5.2）
+- 最大100万が複数。Llama 4 Scoutは公称1,000万
+- **ローカルモデルは試行錯誤が安くできます。** トークン課金なしで何度も実行でき、版を固定して文面を比較できます。
+- **APIは最も早く始められます。** ダウンロードもGPU設定も不要で、送って読むだけです。
+- **プロンプトはそのまま移せるとは限りません。** ローカル開発後は本番モデルで再テストしてください（例：手元はgpt-oss、本番はClaudeやGPT）。
+- **データ管理、オフライン、利用量、深いカスタマイズが重要なら、オープンウェイトです。** 典型例：
+- **機密データ：** 外部ベンダーに渡したくない記録。[インジェクション対策](/ja/prompt-engineering/prompt-injection-and-security)と併用します。
+- **大量で安定した処理：** 分類、抽出、要約でGPUを稼働させ、[APIコスト](/ja/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting)と比較します。
+- **分野特化の調整：** ラベル付き事例があり重みを学習したい場合。
+- **監査性：** ログ、版、配信構成を自社で管理できます。
+- **予算の見通し：** ハードやレンタル費用が事前に分かります。
+- **最高水準の性能とインフラ不要が最優先なら、独占的モデルです。** 典型例：
+- **難しい多段推論：** 調査の統合や複雑なエージェント。指数の上位は独占的モデルです。
+- **長文：** 配信ハードを用意せず100万トークンを扱えます。
+- **GPU運用なし：** 可用性と拡張はベンダーが担います。
+- **ツールとエージェント：** ツール利用機能が組み込まれています。
+- **少量・不規則な利用：** 使った分だけ支払います。
+- **画像などの入力：** 現行の主力APIは画像入力に対応します。
+- **ハイブリッド構成は、機密性・難易度・費用に応じて要求をオープンか独占的モデルに振り分けます。**
+- **機密データはローカルに留め、機密を含まない難題はAPIへ。**
+- **並べて比較：** PromptQuorumで1つの[プロンプト](/ja/prompt-engineering/what-is-prompt-engineering)をOllamaのローカルモデルとGPT、Claude、Geminiに送り、品質・遅延・費用を比べます。
+- **コーディング：** 定型の変更はオープンモデル、失敗分は最先端へ。節約額は再実行の割合で決まります。
+- **オープンウェイトが必ず安いわけではありません。** 少量なら、1日$50のGPUは小型モデルのAPIより高くつきます。
+- **差はタスク次第です。** 指数が低くても、抽出業務に足りるかは別の話です。
+- **ダウンロードできてもオープンソースとは限りません。** Llama、GLM、Kimi、Mistral Large 4は独自条件です。
+- **自社運用が自動的に安全なわけではありません。** [どのモデルも誤り](/ja/prompt-engineering/ai-limitations-what-llms-cant-do)、[インジェクション](/ja/prompt-engineering/prompt-injection-and-security)は両方に影響します。
+- **オープンウェイトを選ぶ場合：** データを外に出せない、オフラインや調整が必要、安定した量で自社GPUがAPIより安い。
+- **独占的を選ぶ場合：** GPUなしで高いスコアが必要、量が少ない、今すぐ始めたい。
+- **データ要件を確認する** どのデータをどの契約で外に出せるかを決めます。これで選択肢が絞られます。
+- **1日のトークン量を計算する** APIの料金に換算し、A100 80GB 1日約$50のレンタルと比較します。
+- **調整の必要性を評価する** 重みを学習するなら、用途を認めるライセンスのオープンウェイトを選びます。
+- **インフラを確認する** GPUメモリと運用担当を確認し、なければホスト型を選びます。
+- **自分のタスクで試す** 同じテストセットを候補に通し、品質・遅延・費用を比べます。
+- [LoRA](/ja/prompt-engineering/prompt-engineering-glossary#lora) — 低ランク適応による効率的なファインチューニング
+- **曖昧な質問では役立つ比較は得られません。** 量、制約、要件を伝えてください。
+- サポート問い合わせを1日2,000万トークン処理し、データは国内に置く必要があります。自社運用のgpt-oss-120bとAPIのGPT-6.1 Solを、1日の費用、データの扱い、調整の可否、分類精度の試し方で比較してください。
+- [基礎：GPT、Claude、それともGemini？正しいモデルの選び方](/ja/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — フロンティア独自モデルの詳細比較
+- Llamaは本当にオープンソースですか、オープンウェイトだけですか
+- オープンウェイトです。Llama 4は[Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)で、「Built with Llama」の表示、Llamaを使って作り配布するモデル名を「Llama」で始めること、月間アクティブユーザー7億超の事業者はMetaの別途ライセンスが必要です。
+- 量とAPIで変わります。A100 80GBのレンタルは1日約$50で、Claude Opus 5.5なら約400万トークン/日分、GPT-6 Lunaなら約1億7,000万分に相当します（GPUがその負荷を処理できる場合）。
+- EU AI Actはオープンソースにも影響しますか
+- 影響します。義務は用途と立場で決まります。Annex IIIの高リスク義務は2027年12月2日から。オープンソースの汎用モデルには一部免除がありますが、システミックリスクがある場合は対象外です。
+- Artificial Analysis Intelligence Indexではオープンウェイト首位はKimi K3.1 Proの47で、Claude Fable 5.2は65です。Epoch AIは遅れを約4か月と推定しています。
+- 新規のセルフサービス利用ではできなくなります。OpenAIは2026年12月15日で新規ジョブの受付を終了すると発表し、GPT-6系は料金表にありません。オープンウェイトはLoRAやQLoRAで調整できます。
+- モデル次第です。gpt-oss-20bは約16GB、gpt-oss-120bは80GB GPU 1枚。7,000億パラメータ以上はデータセンターGPUが複数必要です。Llama 4 Scoutは総1,090億なので、170億のアクティブ分ではなく全体分のメモリを見込んでください。
+- 小型なら動きます（OllamaやLM Studio）。16GBのMacは小型向けで、gpt-oss-120bは65GBあり大容量メモリが必要です。PromptQuorumはMacBookでgpt-oss-120bをテストしていません。
+- 基本は同じです。どちらも事実でない内容を出すことがあり、カットオフと有限のコンテキストがあります。調整で分野の振る舞いは改善しますが制限は消えません。
+- 一つには決められません。候補はKimi K3.1 Pro、DeepSeek-V4、GLM-5.3、小規模ならQwen4-35B-A3Bやgpt-ossです。自分のリポジトリで試してください。PromptQuorumは本ページ向けに未テストです。
+- 多くは可能ですがライセンス確認が必要です。Apache 2.0とMITは寛容、Llamaは帰属表示と利用者数の条件、GLM-5.3は大手モデル提供事業者向けの追加条件があります。
+- LoRA（Low-Rank Adaptation）はベースの重みを固定し小さなアダプタを学習する手法で、全体学習よりはるかに少ないメモリで済みます。QLoRAは4ビットのベースモデルと組み合わせます。
+- MoE（Mixture-of-Experts）とは何ですか
+- トークンごとにネットワークの一部だけを使う構造です。計算は減りますが全パラメータをメモリに載せる必要があります。gpt-oss-120bは1,170億中51億がアクティブです。
+- Llama 4はGPTやClaudeと何が違いますか
+- Llama 4はMetaのライセンスの下で重みを入手し自社運用できます。GPTとClaudeはベンダー経由のみです。Llama 4はMoEで、ScoutとMaverickはそれぞれ170億を使います。
+- 個人データを扱うなら必要です。モデル事業者との委託契約は不要になりますが、適法性、本人の権利、安全管理、削除の義務は残ります。
+- 運用できる人がいれば向きます。小型モデルはワークステーション1台で動きます。難しければ、ホスト型APIやマネージドサービスのほうが簡単です。
+- オープンウェイトモデルとローカルLLMの違いは何ですか
+- オープンウェイトは「入手できるか」、ローカルLLMは「どこで動かすか」を指します。オープンウェイトはクラウドでも動かせ、ローカルLLMにはダウンロード可能な重みが必要です。
+- ソフトでは公開ライセンスのソースコードを指します。LLMは重みだけで学習データやコードがないことが多く、「オープンウェイト」のほうが正確です。
+- コーディングの一部をオープンモデルに回すと節約できますか
+- 可能性はあります。APIの出力はMistral Large 4が100万あたり$2.10、Claude Opus 5.5が$20です。実際の節約は上位モデルでのやり直しの割合で変わります。
+- [Artificial Analysis — モデル順位とIntelligence Index](https://artificialanalysis.ai/leaderboards/models)
+- [Epoch AI — オープンモデルの遅れ](https://epoch.ai/data-insights/open-closed-eci-gap)
+- [OpenAI — API料金](https://developers.openai.com/api/docs/pricing)
+- [OpenAI — 廃止予定（ファインチューニング含む）](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic — Claude料金](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Anthropic — Claudeモデル一覧](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google — Gemini API料金](https://aistudio.google.com/docs/pricing)
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Mistral AI — Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0)
+- [OpenAI — gpt-oss-120bモデルカード](https://huggingface.co/openai/gpt-oss-120b)
+- [RunPod — GPU料金](https://www.runpod.io/pricing)
+- [EU AI Act — 第53条](https://artificialintelligenceact.eu/article/53/)
+- [Hu et al. — LoRA（arXiv:2106.09685）](https://arxiv.org/abs/2106.09685)
+- [Dettmers et al. — QLoRA（arXiv:2305.14314）](https://arxiv.org/abs/2305.14314)
+- gpt-oss、DeepSeek-V4、Mistral Large 4等开放权重模型可以下载并在自己的硬件上运行；GPT-6.3、Claude、Gemini 4等专有模型只能通过厂商使用。选择取决于能力、成本、数据控制、定制和许可条款。
+- 开放权重模型与GPT、Claude、Gemini对比：能力差距、API价格、自托管成本、许可条款、隐私与微调，帮助企业和开发者做出选择。
+- **开放权重模型（gpt-oss、DeepSeek-V4、Mistral Large 4、Qwen、Llama）可以下载、自托管和微调；专有模型（GPT-6.3、Claude、Gemini）是API服务，目前在Artificial Analysis Intelligence Index上领先。** 只有当用量足以让硬件持续工作、且替代的API足够贵时，自托管才划算。
+- **能力差距：** Epoch AI认为最强开放权重模型比闭源前沿落后约4个月
+- **指数得分：** Artificial Analysis给Claude Fable 5.2打65分，开放权重第一的Kimi K3.1 Pro为47分
+- **API价格：** 每100万输入/输出token从$0.10/$0.50（GPT-6 Luna）到$8/$40（GPT-6.3 Astra、Claude Fable 5.2）
+- **自托管底价：** 租用A100 80GB每小时$2.09，无论是否使用每天约$50
+- **上下文：** 双方都有100万token；Meta称Llama 4 Scout为1000万
+- **许可：** 既有Apache 2.0和MIT模型，也有Llama、GLM、Kimi、Mistral Large 4的自有许可
+- 开放权重模型可下载自托管，专有模型通过厂商API使用。对比能力、成本、隐私、微调与许可条款。
+- 从成本、能力、上下文、隐私、微调、数据主权、速度、支持、更新和厂商锁定十个维度对比。
+- 开放权重模型：硬件或租GPU；或托管开放模型API。专有模型：按token，每100万输入$0.10到输出$40。
+- 开放权重模型：AA最高分47（Kimi K3.1 Pro）。专有模型：AA最高分65（Claude Fable 5.2）。
+- 开放权重模型：多款达100万；Llama 4 Scout称1000万。专有模型：现行旗舰约100万。
+- 开放权重模型：可完全在自有系统运行。专有模型：由厂商或云处理。
+- 开放权重模型：LoRA、QLoRA、完整训练（视许可）。专有模型：有限；OpenAI关闭自助微调。
+- 开放权重模型：地点和运营方由你决定。专有模型：取决于区域与合同选项。
+- 开放权重模型：取决于硬件和服务栈。专有模型：取决于负载和服务层级。
+- 开放权重模型：社区或付费托管商。专有模型：按套餐的厂商支持。
+- 开放权重模型：何时换版本由你决定。专有模型：厂商发布并下线版本。
+- 开放权重模型：低：权重可迁移。专有模型：较高：接口、行为和价格在厂商手中。
+- 确定哪些数据可在何种合同下离开自有系统，先据此筛选方案。
+- 按API价格估算，并与租用A100 80GB每天约$50比较。
+- 仅开放权重。Llama 4使用Llama 4 Community License：须展示“Built with Llama”，使用Llama构建并分发的模型名称须以“Llama”开头，月活超过7亿的企业需向Meta另行取得许可。
+- 取决于用量和API。租用A100 80GB每天约$50，相当于Claude Opus 5.5每天约400万token，GPT-6 Luna约1.7亿（前提是GPU能承载）。
+- 影响。义务取决于用途和你的角色。附件三高风险义务自2027年12月2日适用。开源通用模型有部分豁免，但系统性风险模型除外。
+- 在Artificial Analysis Intelligence Index上，Kimi K3.1 Pro以47分领先开放模型，Claude Fable 5.2为65分。Epoch AI估计落后约4个月。
+- 新的自助用户不行。OpenAI宣布自2026年12月15日起不接受新任务，GPT-6系列不在微调价目表中。开放权重可用LoRA或QLoRA微调。
+- 取决于模型。gpt-oss-20b约需16GB内存，gpt-oss-120b需一张80GB GPU，7000亿参数以上需要多张数据中心GPU。Llama 4 Scout共1090亿参数，应按全部参数而非170亿激活参数预留内存。
+- 小模型可以，使用Ollama或LM Studio。16GB的Mac适合小模型；gpt-oss-120b下载体积65GB，需要大内存Mac。PromptQuorum未在MacBook上测试过gpt-oss-120b。
+- 基本一样：都可能编造内容，有训练截止日期和上下文上限。微调能改善领域表现，但消除不了这些局限。
+- 没有唯一答案。候选有Kimi K3.1 Pro、DeepSeek-V4、GLM-5.3，小硬件可试Qwen4-35B-A3B或gpt-oss。请在自己的代码库测试；PromptQuorum未为本页测试。
+- 多数可以，但要逐一查看许可。Apache 2.0和MIT很宽松；Llama要求署名并设用户门槛；GLM-5.3对超大型模型即服务企业有附加条件。
+- LoRA（低秩适配）冻结基础权重，只训练小型适配矩阵，显存需求远低于完整训练。QLoRA将其与4位基础模型结合。
+- MoE每个token只激活网络的一部分，计算量更低，但全部参数仍要装入内存。gpt-oss-120b有1170亿参数、51亿激活。
+- Llama 4的权重可在Meta许可下下载并自托管；GPT和Claude只能通过厂商使用。Llama 4采用MoE，Scout和Maverick各激活170亿参数。
+- 要，只要处理个人信息。自托管免去与模型厂商的委托协议，但合法依据、权利响应、安全和删除义务仍在。
+- 如果有人能运维就适合，小模型一台工作站即可运行。否则托管API或托管服务通常更简单。
+- 开放权重指能否获得模型；本地LLM指在哪里运行。开放权重模型也可在云端运行，而本地LLM需要可下载的权重。
+- 软件开源指以开放许可提供源代码；LLM往往只给权重，不含训练数据和代码，因此“开放权重”更准确。
+- 有可能。API输出价格，Mistral Large 4每100万$2.10，Claude Opus 5.5为$20。实际节省取决于有多少任务需用更强模型重做。
+- **开放权重模型给你控制权；专有模型提供最高分且无需运维基础设施。** 成本取决于用量和所对比的API。
+- 开放权重指可下载的模型文件（gpt-oss、DeepSeek-V4、Mistral Large 4、Qwen、Llama）；专有指仅API访问（GPT-6.3、Claude、Gemini）。开放权重不等于开源。
+- Epoch AI估计最强开放权重模型比闭源前沿落后约4个月，差距因基准和任务而异。
+- 租用A100 80GB每天约$50。相对Claude Opus 5.5约从每天400万token起回本，相对GPT-6 Luna则要约1.7亿。
+- 专有模型强项：最高分、托管扩展、工具生态。开放权重强项：自托管、权重微调、离线使用、自由选择托管方。
+- OpenAI正在关闭自助微调。开放权重模型可在许可范围内用LoRA或QLoRA微调。
+- 自托管使模型厂商退出数据链路，但这本身并不代表符合GDPR、中国个人信息保护法或欧盟AI法案。
+- **“开源”与“开放权重”不是一回事。** Apache 2.0、MIT等开源许可几乎不加限制地允许使用、修改和再分发。开放权重只表示训练好的参数可以下载。有的模型用Apache 2.0或MIT（gpt-oss、Qwen4-35B-A3B、DeepSeek-V4-Pro），有的如Llama 4使用自有许可。
+- **专有模型两者都不是。** OpenAI（GPT-6）、Anthropic（Claude）、Google（Gemini）不公开权重，只能通过API或应用使用。
+- 这一区别关系到合规、定制和数据控制。[了解LLM的内部原理以及权重为何重要](/zh/prompt-engineering/how-llms-actually-work)。
+- 开放权重指模型参数可在某种许可下下载；开源则要求该许可同时满足开源条件。
+- **专有LLM是闭源模型：厂商保留权重并控制更新。** OpenAI、Anthropic和Google的旗舰模型都以此方式提供，无法下载权重，也无法在自己的硬件上运行。
+- **按token计费。** 每100万输入/输出token，GPT-6.3 Astra为$8/$40，Claude Opus 5.5为$4/$20，Gemini 4 Carbon为$4/$20。无需购买硬件，但费用随用量增长。
+- **版本和下线由厂商决定。** 可以暂时固定模型ID，但模型终会下线，需要迁移。
+- 在API账户中设置消费上限和提醒。长时间运行的智能体消耗的token远多于聊天。
+- **开放权重模型。** 公开发布训练参数、可自托管并在许可允许时微调的模型。例如：gpt-oss、DeepSeek-V4、Mistral Large 4、Qwen4-35B-A3B、Llama 4。
+- **专有LLM。** 权重不公开，通过API或应用访问。例如：GPT-6.3、Claude Opus 5.5、Gemini 4。
+- **微调。** 用自己的样本继续训练预训练模型，使其适应语气、术语或任务。
+- **训练数据截止日期。** 此后模型没有训练数据。Anthropic称现行Claude模型为2026年6月，OpenAI称GPT-6.3 Astra为2026年5月18日。
+- **专家混合（MoE）。** 每个token只激活部分参数。gpt-oss-120b有1170亿参数、51亿激活，但全部都要装入内存。
+- 开放权重模型是你可以自己运行的文件；专有模型是租用的服务。
+- 开源或开放权重LLM可以下载，运行在你选择的硬件上，通常还能微调。专有LLM只能通过厂商访问，基础设施和更新由厂商负责。
+- 在最顶端还不能。在Artificial Analysis Intelligence Index上专有模型领先：Claude Fable 5.2为65，Kimi K3.1 Pro为47。分类、抽取、摘要等明确任务，较小的开放模型可能就够用，请用自己的数据测试。
+- 当数据必须留在自有系统、需要离线运行或微调权重，或用量足以让GPU以低于替代API的成本持续工作时，使用开放权重模型。
+- 很多定义明确的任务可以。最难的推理和长时间智能体工作，目前专有模型得分更高。很多团队按任务分配：常规或敏感任务用开放模型，高难度任务用专有模型。
+- **用于初步判断。** 看哪一组符合你的约束，再用自己的数据测试确认。
+- **多家厂商已发布大型开放权重模型。** Moonshot AI的[Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)（2.8万亿参数，约1040亿激活，100万上下文）是Artificial Analysis上得分最高的开放权重模型。[DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813)（1.7万亿）采用MIT许可。
+- **欧洲和中国也发布大模型。** [Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0)约1.05万亿参数（520亿激活），100万上下文，采用Mistral Ecosystem Open Weight License。Z.AI的[GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)（7530亿）使用自有许可，对超大型模型即服务企业要求安全审查。
+- **多数团队能自托管的是较小模型。** [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)（Apache 2.0）单张80GB GPU即可运行，gpt-oss-20b约需16GB内存。[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（Apache 2.0）每个token激活30亿参数。
+- **Llama 4是Meta以自有许可提供下载的系列。** Scout（共1090亿、激活170亿）和Maverick（共4000亿、激活170亿）于2025年发布。内存参考：gpt-oss-20b约16GB，gpt-oss-120b需一张80GB GPU，7000亿以上模型需要多张数据中心GPU。
+- 先用现有硬件能装下的模型，在自己的任务上测质量和速度，再考虑更大的部署。
+- **专有模型通过厂商API和应用使用，权重不公开。** 价格、条款和生命周期由厂商决定。
+- **OpenAI：** [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra)上下文105万token（最大输入92.2万），输入27.2万以内每100万$8/$40。GPT-6.1 Sol为$2/$10，GPT-6 Luna为$0.10/$0.50。
+- **Anthropic：** [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/models/overview)（$8/$40）面向高难度智能体任务，Claude Opus 5.5（$4/$20）为推荐默认，Sonnet 5.5为$2/$10，Haiku 5.5起价$0.10/$0.50，四者均为100万上下文。
+- **Google：** [Gemini 4](https://aistudio.google.com/docs/pricing)分为Carbon（$4/$20）、Neon（$3/$15）、Hydrogen（$1.50/$7.50），输入上限100万token。Gemini 3.8 Flash至2026年12月31日为$0.75/$3.75，2027年1月1日起为$1.50/$7.50。
+- **综合指数上专有模型领先，差距大小取决于衡量方式。**
+- [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/leaderboards/models)专有：Claude Fable 5.2 65 · GPT-6.3 Astra 64 · Gemini 4 Neon 62
+- 同一指数开放权重：Kimi K3.1 Pro 47 · Amazon Ergo 38 · Tencent Hy4 35 · DeepSeek V4.1 Flash 32
+- [Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap)：自2026年1月起，最强开放权重模型落后约4个月（其能力指数8分）。网络安全能力方面Epoch称落后6至7个月。
+- **综合指数不是你的任务。** PromptQuorum未为本页对这些模型做相互测试。参见[如何为你的场景选模型](/zh/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)。
+- 排行榜随每次发布变化，分数对应最高推理强度。决定前请重新查看。
+- **自托管是固定成本，API是可变成本。** 在[RunPod](https://www.runpod.io/pricing) Secure Cloud租用A100 80GB PCIe每小时$2.09（Community Cloud为$1.19），无论是否使用每天约$50。
+- **每天500万token**（输入输出各半）的API费用：Claude Opus 5.5约$60，GPT-6.1 Sol或Claude Sonnet 5.5约$30，Gemini 3.8 Flash约$11.25，GPT-6 Luna约$1.50。
+- **相对每天$50一张GPU的盈亏平衡：** 对Opus 5.5约每天400万token，对Sol或Sonnet 5.5约800万，对Gemini 3.8 Flash约2200万，对GPT-6 Luna约1.7亿。
+- 前提是单张GPU能用合格的模型承载该用量。吞吐取决于模型、量化和批处理，需实测。开放模型的质量也未必等同于被替换的API。
+- 核对价格：[OpenAI](https://developers.openai.com/api/docs/pricing) · [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [Google](https://aistudio.google.com/docs/pricing)。价格为2026年12月13日官网标价。另见[token、成本与限制](/zh/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting)。
+- 比较前请把电费或租金、闲置时间、人员、监控和更新计入自托管成本。
+- 开放权重也能按API购买：Mistral Large 4标价每100万输入token $0.70、输出$2.10。
+- **自托管模型由你自己的系统处理提示词，而非模型厂商。** 运行环境和周边工具也要检查：日志、遥测和云功能仍可能外发数据。使用专有API时，请求按厂商或云的保留与处理条款发送。
+- **欧盟AI法案按用途设定义务，与权重是否开放无关。** 招聘、信贷等附件三独立系统的高风险义务，经数字综合法案（Digital Omnibus）后自2027年12月2日起适用。[第53条](https://artificialintelligenceact.eu/article/53/)的开源豁免不适用于具有系统性风险的模型。
+- **受监管行业并非必然只能自托管。** 在合适的合同与数据存放位置下可以使用云；是否足够须按个案做法律判断。
+- 在中国个人信息保护法和GDPR下，委托API厂商处理个人数据需要相应协议；自托管免去该厂商，但其他义务仍在。
+- 以上为一般信息，不构成法律意见。涉及受监管数据请咨询律师。
+- **可下载的权重能直接微调。** LoRA训练小型适配矩阵而非全部参数；QLoRA再用4位量化节省显存。适配器在许可范围内归你保留。
+- **专有模型的选项在收窄。** OpenAI宣布自2026年12月15日起不再接受新的[自助微调任务](https://developers.openai.com/api/docs/deprecations)。[Gemini API](https://ai.google.dev/gemini-api/docs/model-tuning)不提供调优，Google在其云平台上为部分模型提供。Anthropic的API文档未列出微调服务。
+- **安全考虑：** 在厂商处微调须上传训练数据，自行训练可使数据留在本地。参见[提示词注入与安全](/zh/prompt-engineering/prompt-injection-and-security)。
+- 先尝试改进提示词和检索；有足够好样本且差距可衡量时再微调。
+- 按token，每100万输入$0.10到输出$40
+- AA最高分65（Claude Fable 5.2）
+- 多款达100万；Llama 4 Scout称1000万
+- **本地模型让迭代更便宜。** 不按token计费即可反复运行提示词，并在对比时固定版本。
+- **API上手最快。** 发送请求即可得到结果，无需下载模型或配置GPU。
+- **提示词不能原样照搬。** 可在本地开发，但要在生产模型上复测，例如本地gpt-oss、生产用Claude或GPT。
+- **当数据控制、离线、用量或深度定制更重要时，选择开放权重。** 典型场景：
+- **敏感数据：** 不应发给外部模型厂商的记录。请配合[提示词注入防护](/zh/prompt-engineering/prompt-injection-and-security)。
+- **高且稳定的用量：** 让GPU持续处理分类、抽取、摘要，并与原本要付的[API成本](/zh/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting)比较。
+- **当最高能力和免运维最重要时，选择专有模型。** 典型场景：
+- **复杂多步推理：** 研究综合与复杂智能体，指数领先者为专有模型。
+- **长文档：** 无需自建服务硬件即可用100万token窗口。
+- **图像等输入：** 现行旗舰API支持图像输入。
+- **混合架构按敏感度、难度和成本，把请求分给开放或专有模型。**
+- **敏感数据留在本地；不含敏感数据的难题交给API。**
+- **并排比较：** 用PromptQuorum把同一[提示词](/zh/prompt-engineering/what-is-prompt-engineering)发给本地Ollama模型以及GPT、Claude、Gemini，比较质量、延迟和成本。
+- **编程：** 常规修改交给开放模型，失败的升级到前沿模型；节省多少取决于升级比例。
+- **开放权重并非一定更便宜。** 用量小时，每天$50的GPU比小模型API贵得多。
+- **差距取决于任务。** 指数分数低并不能说明是否胜任你的抽取任务。
+- **能下载不等于开源。** 请看许可：Llama、GLM、Kimi、Mistral Large 4各有条款。
+- **自托管并非自动更安全。** [所有模型都会出错](/zh/prompt-engineering/ai-limitations-what-llms-cant-do)，[提示词注入](/zh/prompt-engineering/prompt-injection-and-security)对两类都有影响。
+- **选开放权重：** 数据不能外出、需要离线或微调，或稳定用量使自有GPU比API便宜。
+- **选专有：** 不想运维GPU又要高分、用量小，或想马上开始。
+- **明确数据要求** 确定哪些数据可在何种合同下离开自有系统，先据此筛选方案。
+- **计算每日token用量** 按API价格估算，并与租用A100 80GB每天约$50比较。
+- **评估微调需求** 若需训练权重，选择许可允许你用途的开放权重模型。
+- **检查基础设施** 确认显存和运维人员，否则选择托管方案。
+- **用自己的任务测试** 让候选模型跑同一测试集，比较质量、延迟和成本。
+- [LoRA](/zh/prompt-engineering/prompt-engineering-glossary#lora) — 通过低秩适应进行高效微调
+- **含糊的问题得不到有用的对比。** 请说明用量、约束和需求。
+- 我们每天处理2000万token的客服工单，数据必须留在境内。请比较自托管gpt-oss-120b与API调用GPT-6.1 Sol：每日成本、数据处理、微调可能性，以及如何测试工单分类质量。
+- [基础知识：GPT、Claude还是Gemini？如何选择合适的模型](/zh/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — 前沿专有模型的详细对比
+- 仅开放权重。Llama 4使用[Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)：须展示“Built with Llama”，使用Llama构建并分发的模型名称须以“Llama”开头，月活超过7亿的企业需向Meta另行取得许可。
+- 取决于用量和API。租用A100 80GB每天约$50，相当于Claude Opus 5.5每天约400万token，GPT-6 Luna约1.7亿（前提是GPU能承载）。
+- 影响。义务取决于用途和你的角色。附件三高风险义务自2027年12月2日适用。开源通用模型有部分豁免，但系统性风险模型除外。
+- 在Artificial Analysis Intelligence Index上，Kimi K3.1 Pro以47分领先开放模型，Claude Fable 5.2为65分。Epoch AI估计落后约4个月。
+- 新的自助用户不行。OpenAI宣布自2026年12月15日起不接受新任务，GPT-6系列不在微调价目表中。开放权重可用LoRA或QLoRA微调。
+- 取决于模型。gpt-oss-20b约需16GB内存，gpt-oss-120b需一张80GB GPU，7000亿参数以上需要多张数据中心GPU。Llama 4 Scout共1090亿参数，应按全部参数而非170亿激活参数预留内存。
+- 小模型可以，使用Ollama或LM Studio。16GB的Mac适合小模型；gpt-oss-120b下载体积65GB，需要大内存Mac。PromptQuorum未在MacBook上测试过gpt-oss-120b。
+- 基本一样：都可能编造内容，有训练截止日期和上下文上限。微调能改善领域表现，但消除不了这些局限。
+- 没有唯一答案。候选有Kimi K3.1 Pro、DeepSeek-V4、GLM-5.3，小硬件可试Qwen4-35B-A3B或gpt-oss。请在自己的代码库测试；PromptQuorum未为本页测试。
+- 多数可以，但要逐一查看许可。Apache 2.0和MIT很宽松；Llama要求署名并设用户门槛；GLM-5.3对超大型模型即服务企业有附加条件。
+- LoRA（低秩适配）冻结基础权重，只训练小型适配矩阵，显存需求远低于完整训练。QLoRA将其与4位基础模型结合。
+- MoE每个token只激活网络的一部分，计算量更低，但全部参数仍要装入内存。gpt-oss-120b有1170亿参数、51亿激活。
+- Llama 4的权重可在Meta许可下下载并自托管；GPT和Claude只能通过厂商使用。Llama 4采用MoE，Scout和Maverick各激活170亿参数。
+- 要，只要处理个人信息。自托管免去与模型厂商的委托协议，但合法依据、权利响应、安全和删除义务仍在。
+- 如果有人能运维就适合，小模型一台工作站即可运行。否则托管API或托管服务通常更简单。
+- 开放权重指能否获得模型；本地LLM指在哪里运行。开放权重模型也可在云端运行，而本地LLM需要可下载的权重。
+- 软件开源指以开放许可提供源代码；LLM往往只给权重，不含训练数据和代码，因此“开放权重”更准确。
+- 有可能。API输出价格，Mistral Large 4每100万$2.10，Claude Opus 5.5为$20。实际节省取决于有多少任务需用更强模型重做。
+- [Artificial Analysis — 模型排行榜与Intelligence Index](https://artificialanalysis.ai/leaderboards/models)
+- [Epoch AI — 开放模型的落后幅度](https://epoch.ai/data-insights/open-closed-eci-gap)
+- [OpenAI — API价格](https://developers.openai.com/api/docs/pricing)
+- [OpenAI — 弃用公告（含微调）](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic — Claude价格](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Anthropic — Claude模型概览](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google — Gemini API价格](https://aistudio.google.com/docs/pricing)
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Mistral AI — Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0)
+- [OpenAI — gpt-oss-120b模型卡](https://huggingface.co/openai/gpt-oss-120b)
+- [RunPod — GPU价格](https://www.runpod.io/pricing)
+- [欧盟AI法案 — 第53条](https://artificialintelligenceact.eu/article/53/)
+- [Hu et al. — LoRA（arXiv:2106.09685）](https://arxiv.org/abs/2106.09685)
+- [Dettmers et al. — QLoRA（arXiv:2305.14314）](https://arxiv.org/abs/2305.14314)
+- gpt-oss, DeepSeek-V4, Mistral Large 4 같은 오픈웨이트 모델은 가중치를 내려받아 직접 운영할 수 있고, GPT-6.3, Claude, Gemini 4 같은 독점 모델은 공급업체를 통해서만 사용합니다. 성능, 비용, 데이터 통제, 맞춤화, 라이선스가 선택 기준입니다.
+- 오픈웨이트 모델과 GPT, Claude, Gemini 비교: 성능 격차, API 가격, 자체 호스팅 비용, 라이선스, 프라이버시, 파인튜닝까지 정리한 의사결정 가이드.
+- **오픈웨이트 모델(gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen, Llama)은 내려받아 자체 호스팅하고 파인튜닝할 수 있습니다. 독점 모델(GPT-6.3, Claude, Gemini)은 API 서비스이며 현재 Artificial Analysis Intelligence Index 선두입니다.** 자체 호스팅은 사용량이 하드웨어를 계속 가동시키고 대체하는 API가 충분히 비쌀 때만 이득입니다.
+- **성능 격차:** Epoch AI는 가장 강한 오픈웨이트 모델이 폐쇄형 최전선보다 약 4개월 뒤처진다고 추정
+- **지수 점수:** Artificial Analysis에서 Claude Fable 5.2는 65, 오픈웨이트 1위 Kimi K3.1 Pro는 47
+- **API 가격:** 입력/출력 100만 토큰당 $0.10/$0.50(GPT-6 Luna)부터 $8/$40(GPT-6.3 Astra, Claude Fable 5.2)까지
+- **자체 호스팅 최저선:** A100 80GB 임대는 시간당 $2.09로, 사용 여부와 관계없이 하루 약 $50
+- **컨텍스트:** 100만 토큰은 양쪽에 모두 있고, Meta는 Llama 4 Scout를 1,000만으로 발표
+- **라이선스:** Apache 2.0·MIT 모델도 있고, Llama, GLM, Kimi, Mistral Large 4는 자체 라이선스
+- 오픈웨이트 모델은 내려받아 자체 호스팅할 수 있고, 독점 모델은 공급업체 API로 사용합니다. 성능, 비용, 프라이버시, 파인튜닝, 라이선스를 비교합니다.
+- LLM에서 오픈웨이트와 오픈소스 라이선스의 차이
+- 오픈웨이트와 독점 모델의 비용·성능 트레이드오프
+- 비용, 성능, 컨텍스트, 프라이버시, 파인튜닝, 데이터 주권, 속도, 지원, 업데이트, 벤더 종속 10개 항목 비교.
+- 오픈웨이트 모델: 하드웨어·GPU 임대 또는 호스팅 오픈 API. 독점 모델: 토큰당, 100만당 입력 $0.10~출력 $40.
+- 오픈웨이트 모델: AA 최고점 47(Kimi K3.1 Pro). 독점 모델: AA 최고점 65(Claude Fable 5.2).
+- 오픈웨이트 모델: 여러 모델 100만, Llama 4 Scout 발표 1,000만. 독점 모델: 현행 주력 모델 약 100만.
+- 오픈웨이트 모델: 자체 시스템만으로 운영 가능. 독점 모델: 공급업체나 클라우드가 처리.
+- 오픈웨이트 모델: LoRA, QLoRA, 전체 학습(라이선스 범위). 독점 모델: 제한적, OpenAI는 셀프서비스 종료.
+- 오픈웨이트 모델: 위치와 운영자를 직접 선택. 독점 모델: 리전과 계약 조건에 따름.
+- 오픈웨이트 모델: 하드웨어와 서빙 구성에 따름. 독점 모델: 부하와 서비스 등급에 따름.
+- 오픈웨이트 모델: 커뮤니티 또는 유료 호스트. 독점 모델: 요금제별 공급업체 지원.
+- 오픈웨이트 모델: 버전 전환 시점을 직접 결정. 독점 모델: 공급업체가 출시·종료 결정.
+- 오픈웨이트 모델: 낮음: 가중치 이전 가능. 독점 모델: 높음: API·동작·가격이 공급업체에.
+- 데이터, 사용량, 맞춤화, 인프라, 품질에 따른 판단 절차.
+- 어떤 데이터가 어떤 계약으로 외부에 나갈 수 있는지 정하면 선택지가 먼저 좁혀집니다.
+- API 가격으로 환산해 A100 80GB 하루 약 $50 임대와 비교합니다.
+- 가중치를 학습해야 하면 용도를 허용하는 라이선스의 오픈웨이트를 고릅니다.
+- GPU 메모리와 운영 인력을 확인하고, 없으면 호스팅형을 선택합니다.
+- 같은 테스트 세트를 후보에 돌려 품질, 지연, 비용을 비교합니다.
+- Llama는 진짜 오픈소스입니까, 오픈웨이트입니까
+- 오픈웨이트입니다. Llama 4는 Llama 4 Community License를 쓰며, "Built with Llama" 표시, Llama로 만들어 배포하는 모델 이름을 "Llama"로 시작하기, 월간 활성 사용자 7억 초과 사업자의 Meta 별도 라이선스가 필요합니다.
+- 자체 호스팅과 독점 API 중 무엇이 더 쌉니까
+- 사용량과 API에 따라 다릅니다. A100 80GB 임대는 하루 약 $50로, Claude Opus 5.5 하루 약 400만 토큰, GPT-6 Luna 약 1억 7천만 토큰에 해당합니다(GPU가 처리 가능한 경우).
+- EU AI Act는 오픈소스 LLM에도 영향이 있습니까
+- 있습니다. 의무는 용도와 역할에 따라 다릅니다. Annex III 고위험 의무는 2027년 12월 2일부터입니다. 오픈소스 범용 모델 면제가 일부 있으나 시스템적 위험 모델은 제외됩니다.
+- Artificial Analysis Intelligence Index에서 Kimi K3.1 Pro가 47로 오픈 모델 선두이며 Claude Fable 5.2는 65입니다. Epoch AI는 지연을 약 4개월로 추정합니다.
+- 신규 셀프서비스로는 안 됩니다. OpenAI는 2026년 12월 15일부터 새 작업을 받지 않는다고 발표했고 GPT-6 모델은 튜닝 가격표에 없습니다. 오픈웨이트는 LoRA나 QLoRA로 조정합니다.
+- 로컬에서 실행하려면 어떤 하드웨어가 필요합니까
+- 모델에 따라 다릅니다. gpt-oss-20b는 약 16GB, gpt-oss-120b는 80GB GPU 1장, 7,000억 이상은 데이터센터 GPU 여러 장이 필요합니다. Llama 4 Scout는 총 1,090억이므로 활성 170억이 아니라 전체만큼 메모리를 잡으십시오.
+- 작은 모델은 Ollama나 LM Studio로 가능합니다. 16GB Mac은 소형에 적합하고 gpt-oss-120b는 65GB라 대용량 메모리가 필요합니다. PromptQuorum은 MacBook에서 gpt-oss-120b를 시험하지 않았습니다.
+- 오픈소스 LLM의 한계는 독점 모델과 같습니까
+- 기본은 같습니다. 둘 다 없는 내용을 만들 수 있고 컷오프와 제한된 컨텍스트가 있습니다. 파인튜닝은 도메인 동작을 개선하지만 한계를 없애지는 않습니다.
+- 정답은 하나가 아닙니다. 후보는 Kimi K3.1 Pro, DeepSeek-V4, GLM-5.3, 작은 하드웨어라면 Qwen4-35B-A3B나 gpt-oss입니다. 자신의 저장소에서 시험하십시오. PromptQuorum은 이 페이지를 위해 시험하지 않았습니다.
+- 대체로 가능하지만 라이선스를 확인하십시오. Apache 2.0과 MIT는 관대하고, Llama는 표시와 사용자 수 조건, GLM-5.3은 초대형 MaaS 사업자 추가 조건이 있습니다.
+- LoRA(Low-Rank Adaptation)는 기본 가중치를 고정하고 작은 어댑터만 학습해 전체 학습보다 메모리가 훨씬 적게 듭니다. QLoRA는 4비트 기본 모델과 결합합니다.
+- Mixture-of-Experts(MoE)란 무엇이며 왜 중요합니까
+- 토큰마다 네트워크 일부만 활성화해 연산은 줄지만 전체 파라미터가 메모리에 올라가야 합니다. gpt-oss-120b는 1,170억 중 51억이 활성입니다.
+- Llama 4는 GPT나 Claude와 무엇이 다릅니까
+- Llama 4는 Meta 라이선스 아래 가중치를 받아 자체 호스팅할 수 있고, GPT와 Claude는 공급업체를 통해서만 씁니다. Llama 4는 MoE로 Scout와 Maverick이 각각 170억을 활성화합니다.
+- 오픈웨이트를 자체 호스팅해도 개인정보 보호 규정을 지켜야 합니까
+- 개인정보를 처리하면 그렇습니다. 모델 업체와의 위탁 계약은 필요 없지만 처리 근거, 권리 보장, 안전조치, 파기 의무는 남습니다.
+- 운영할 사람이 있으면 적합합니다. 작은 모델은 워크스테이션 1대로 돌아갑니다. 어렵다면 호스팅 API나 관리형 서비스가 더 간단합니다.
+- 오픈웨이트는 모델을 받을 수 있는지, 로컬 LLM은 어디서 실행하는지를 말합니다. 오픈웨이트는 클라우드에서도 돌릴 수 있고 로컬 LLM에는 내려받을 가중치가 필요합니다.
+- 소프트웨어에서는 공개 라이선스의 소스 코드를 뜻합니다. LLM은 가중치만 주고 학습 데이터와 코드는 없는 경우가 많아 "오픈웨이트"가 더 정확합니다.
+- 일부 코딩 작업을 오픈 모델로 보내면 돈이 절약됩니까
+- 그럴 수 있습니다. API 출력 가격은 Mistral Large 4가 100만당 $2.10, Claude Opus 5.5가 $20입니다. 실제 절감은 강한 모델로 다시 해야 하는 비율에 달려 있습니다.
+- **오픈웨이트는 통제권을, 독점 모델은 인프라 작업 없이 가장 높은 점수를 줍니다.** 비용은 사용량과 비교 대상 API에 달려 있습니다.
+- 오픈웨이트는 내려받을 수 있는 모델 파일(gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen, Llama), 독점은 API 전용(GPT-6.3, Claude, Gemini)입니다. 오픈웨이트는 오픈소스와 같지 않습니다.
+- Epoch AI는 최강 오픈웨이트 모델이 폐쇄형 최전선보다 약 4개월 뒤처진다고 추정합니다. 격차는 벤치마크와 작업에 따라 다릅니다.
+- A100 80GB 임대는 하루 약 $50입니다. Claude Opus 5.5 대비 하루 약 400만 토큰, GPT-6 Luna 대비 약 1억 7천만 토큰에서 손익분기입니다.
+- 독점의 강점은 최고 점수, 관리형 확장, 도구 생태계이고, 오픈웨이트의 강점은 자체 호스팅, 가중치 조정, 오프라인 사용, 호스트 선택입니다.
+- OpenAI는 셀프서비스 파인튜닝을 종료합니다. 오픈웨이트는 라이선스 범위에서 LoRA나 QLoRA로 조정할 수 있습니다.
+- 자체 호스팅은 모델 공급업체를 데이터 경로에서 제외하지만, 그것만으로 GDPR, 개인정보 보호법, EU AI Act 준수가 되지는 않습니다.
+- **"오픈소스"와 "오픈웨이트"는 같은 말이 아닙니다.** Apache 2.0, MIT 같은 라이선스는 사용, 수정, 재배포를 거의 제한 없이 허용합니다. 오픈웨이트는 학습된 파라미터를 내려받을 수 있다는 뜻일 뿐입니다. gpt-oss, Qwen4-35B-A3B, DeepSeek-V4-Pro처럼 Apache 2.0이나 MIT인 모델도 있고, Llama 4처럼 자체 라이선스인 모델도 있습니다.
+- **독점 모델은 둘 다 아닙니다.** OpenAI(GPT-6), Anthropic(Claude), Google(Gemini)은 가중치를 공개하지 않으며 API나 앱으로 사용합니다.
+- 이 구분은 컴플라이언스, 맞춤화, 데이터 통제에 중요합니다. [LLM의 작동 원리와 가중치가 중요한 이유](/ko/prompt-engineering/how-llms-actually-work).
+- 오픈웨이트는 어떤 라이선스 아래 파라미터를 내려받을 수 있다는 뜻이고, 오픈소스는 그 라이선스가 오픈소스 조건도 충족한다는 뜻입니다.
+- **독점 LLM은 폐쇄형 모델로, 공급업체가 가중치를 보유하고 업데이트를 통제합니다.** OpenAI, Anthropic, Google의 주력 모델이 이 방식이며, 가중치를 내려받거나 자체 하드웨어에서 실행할 수 없습니다.
+- **토큰 단위로 과금합니다.** 입력/출력 100만 토큰당 GPT-6.3 Astra는 $8/$40, Claude Opus 5.5는 $4/$20, Gemini 4 Carbon은 $4/$20입니다. 하드웨어는 필요 없지만 사용량만큼 지출이 늘어납니다.
+- **버전과 종료는 공급업체가 정합니다.** 모델 ID를 한동안 고정할 수 있지만 결국 종료되므로 이전해야 합니다.
+- API 계정에 지출 한도와 알림을 설정하십시오. 장시간 실행되는 에이전트는 채팅보다 훨씬 많은 토큰을 씁니다.
+- **오픈웨이트 모델.** 학습된 파라미터가 공개되어 자체 호스팅하고 라이선스가 허용하면 파인튜닝할 수 있는 모델. 예: gpt-oss, DeepSeek-V4, Mistral Large 4, Qwen4-35B-A3B, Llama 4.
+- **독점 LLM.** 가중치가 공개되지 않고 API나 앱으로 접근하는 모델. 예: GPT-6.3, Claude Opus 5.5, Gemini 4.
+- **파인튜닝.** 사전 학습 모델을 자신의 예시로 추가 학습해 어조, 용어, 동작을 맞추는 작업.
+- **학습 데이터 컷오프.** 그 이후 학습 데이터가 없는 시점. Anthropic은 현행 Claude를 2026년 6월, OpenAI는 GPT-6.3 Astra를 2026년 5월 18일로 안내합니다.
+- **Mixture of Experts(MoE).** 토큰마다 일부 파라미터만 활성화하는 구조. gpt-oss-120b는 1,170억 중 51억이 활성이지만 전체가 메모리에 올라가야 합니다.
+- 오픈웨이트 모델은 직접 실행하는 파일이고, 독점 모델은 빌려 쓰는 서비스입니다.
+- 오픈소스·오픈웨이트 LLM은 내려받아 원하는 하드웨어에서 실행하고 대개 조정할 수 있습니다. 독점 LLM은 공급업체를 통해서만 쓰며 인프라와 업데이트를 공급업체가 맡습니다.
+- 최상위에서는 아닙니다. Artificial Analysis Intelligence Index에서 Claude Fable 5.2는 65, Kimi K3.1 Pro는 47로 독점 모델이 앞섭니다. 분류, 추출, 요약처럼 범위가 좁은 작업은 작은 오픈 모델로도 충분할 수 있으니 자체 데이터로 시험하십시오.
+- 데이터가 자체 시스템에 남아야 하거나, 오프라인 운영이나 가중치 조정이 필요하거나, 사용량으로 GPU를 대체 API보다 싸게 가동할 수 있을 때 오픈웨이트를 쓰십시오.
+- 범위가 분명한 많은 작업은 가능합니다. 가장 어려운 추론과 긴 에이전트 작업은 현재 독점 모델 점수가 높습니다. 일상·민감 작업은 오픈 모델, 까다로운 작업은 독점 모델로 나누는 팀이 많습니다.
+- **1차 판단용입니다.** 제약 조건에 맞는 목록을 확인한 뒤 자체 데이터로 시험해 확정하십시오.
+- • 데이터가 직접 통제하는 인프라에 남아야 할 때
+- • 사용량으로 GPU를 계속 가동할 수 있을 때
+- • 공급업체의 도구·에이전트 기능이 필요할 때
+- • 민감한 데이터와 일반 작업이 섞여 있을 때
+- • 일상 작업을 더 싼 모델에 맡길 수 있을 때
+- **여러 업체가 대형 오픈웨이트 모델을 공개합니다.** Moonshot AI의 [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)(2.8조 파라미터, 약 1,040억 활성, 100만 컨텍스트)는 Artificial Analysis에서 오픈웨이트 최고점입니다. [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813)(1.7조)는 MIT 라이선스입니다.
+- **유럽과 중국에서도 대형 모델이 나옵니다.** [Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0)는 약 1.05조 파라미터(520억 활성), 100만 컨텍스트이며 Mistral Ecosystem Open Weight License를 씁니다. Z.AI의 [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)(7,530억)는 자체 라이선스로, 초대형 MaaS 사업자에게 보안 심사 조건이 있습니다.
+- **대부분의 팀이 자체 호스팅할 수 있는 것은 작은 모델입니다.** [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)(Apache 2.0)는 80GB GPU 1장에서, gpt-oss-20b는 약 16GB 메모리에서 실행됩니다. [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)(Apache 2.0)는 토큰당 30억 파라미터를 활성화합니다.
+- **Llama 4는 Meta의 자체 라이선스 다운로드 모델군입니다.** Scout(총 1,090억, 활성 170억)와 Maverick(총 4,000억, 활성 170억)은 2025년에 공개되었습니다. 메모리 기준: gpt-oss-20b 약 16GB, gpt-oss-120b 80GB GPU 1장, 7,000억 초과 모델은 데이터센터 GPU 여러 장.
+- 지금 하드웨어에 올라가는 모델로 시작해 자신의 작업에서 품질과 속도를 측정한 뒤 더 크게 구성하십시오.
+- **독점 모델은 공급업체의 API와 앱으로 쓰며 가중치는 공개되지 않습니다.** 가격, 약관, 수명 주기를 공급업체가 정합니다.
+- **OpenAI:** [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra)는 105만 토큰 컨텍스트(최대 입력 92.2만)이며 입력 27.2만까지 100만당 $8/$40입니다. GPT-6.1 Sol은 $2/$10, GPT-6 Luna는 $0.10/$0.50입니다.
+- **Anthropic:** [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/models/overview)($8/$40)는 까다로운 에이전트 작업용, Claude Opus 5.5($4/$20)는 권장 기본 모델, Sonnet 5.5는 $2/$10, Haiku 5.5는 $0.10/$0.50부터이며 모두 100만 컨텍스트입니다.
+- **Google:** [Gemini 4](https://aistudio.google.com/docs/pricing)는 Carbon($4/$20), Neon($3/$15), Hydrogen($1.50/$7.50)으로 입력 100만 토큰입니다. Gemini 3.8 Flash는 2026년 12월 31일까지 $0.75/$3.75, 2027년 1월 1일부터 $1.50/$7.50입니다.
+- **종합 지수는 독점 모델이 앞서며, 격차 크기는 측정 방식에 따라 다릅니다.**
+- [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/leaderboards/models) 독점: Claude Fable 5.2 65 · GPT-6.3 Astra 64 · Gemini 4 Neon 62
+- 같은 지수 오픈웨이트: Kimi K3.1 Pro 47 · Amazon Ergo 38 · Tencent Hy4 35 · DeepSeek V4.1 Flash 32
+- [Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap): 2026년 1월 이후 최강 오픈웨이트 모델은 약 4개월(Capabilities Index 8점) 뒤처집니다. 사이버 역량에서는 6~7개월로 봅니다.
+- **종합 지수는 당신의 작업이 아닙니다.** PromptQuorum은 이 페이지를 위해 이 모델들을 서로 시험하지 않았습니다. [용도에 맞는 모델 고르기](/ko/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) 참고.
+- 순위는 새 모델이 나올 때마다 바뀌며 점수는 최대 추론 설정 기준입니다. 결정 전에 다시 확인하십시오.
+- **자체 호스팅은 고정비, API는 변동비입니다.** [RunPod](https://www.runpod.io/pricing) Secure Cloud에서 A100 80GB PCIe 임대는 시간당 $2.09(Community Cloud $1.19)로, 사용 여부와 관계없이 하루 약 $50입니다.
+- **하루 500만 토큰**(입출력 반반)의 API 비용은 Claude Opus 5.5 약 $60, GPT-6.1 Sol 또는 Claude Sonnet 5.5 $30, Gemini 3.8 Flash $11.25, GPT-6 Luna $1.50입니다.
+- **하루 $50 GPU 대비 손익분기:** Opus 5.5는 하루 약 400만 토큰, Sol·Sonnet 5.5는 800만, Gemini 3.8 Flash는 2,200만, GPT-6 Luna는 1억 7천만입니다.
+- GPU 1장이 쓸 만한 모델로 그 양을 처리한다는 가정입니다. 처리량은 모델, 양자화, 배치에 따라 다르므로 측정하십시오. 오픈 모델의 품질이 대체하는 API에 못 미칠 수도 있습니다.
+- 가격 확인: [OpenAI](https://developers.openai.com/api/docs/pricing) · [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) · [Google](https://aistudio.google.com/docs/pricing). 2026년 12월 13일 기준 공시 가격. [토큰·비용·한계 설명](/ko/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting).
+- 비교 전에 자체 호스팅 쪽에 전기료나 임대료, 유휴 시간, 인건비, 모니터링, 업데이트를 더하십시오.
+- 오픈웨이트도 API로 살 수 있습니다. Mistral Large 4는 100만 입력 토큰 $0.70, 출력 $2.10입니다.
+- **자체 호스팅 모델은 모델 공급업체가 아닌 자체 시스템이 프롬프트를 처리합니다.** 로그, 텔레메트리, 클라우드 기능이 데이터를 보낼 수 있으므로 런타임과 주변 도구도 확인하십시오. 독점 API는 요청이 공급업체나 클라우드의 보관·처리 조건에 따라 전송됩니다.
+- **EU AI Act의 의무는 용도에 따라 정해지며 가중치 공개 여부와는 무관합니다.** 채용·신용평가 같은 Annex III 단독 시스템의 고위험 의무는 Digital Omnibus에 따라 2027년 12월 2일부터 적용됩니다. [제53조](https://artificialintelligenceact.eu/article/53/)의 오픈소스 면제는 시스템적 위험 모델에는 적용되지 않습니다.
+- **규제 업종이 반드시 자체 호스팅만 해야 하는 것은 아닙니다.** 적절한 계약과 데이터 위치 조건에서 클라우드를 쓸 수 있으며, 충분한지는 사안별 법률 판단입니다.
+- 개인정보를 API 업체에 처리시키려면 위탁 계약 등이 필요합니다. 자체 호스팅은 그 업체를 없애지만 다른 의무는 남습니다.
+- 일반 정보이며 법률 자문이 아닙니다. 규제 데이터는 전문가와 상의하십시오.
+- **내려받은 가중치는 직접 조정할 수 있습니다.** LoRA는 전체 파라미터 대신 작은 어댑터 행렬을 학습하고, QLoRA는 4비트 양자화로 메모리를 줄입니다. 어댑터는 라이선스 범위에서 보유합니다.
+- **독점 쪽 선택지는 줄고 있습니다.** OpenAI는 2026년 12월 15일부터 새 [셀프서비스 파인튜닝 작업](https://developers.openai.com/api/docs/deprecations)을 받지 않는다고 발표했습니다. [Gemini API](https://ai.google.dev/gemini-api/docs/model-tuning)에는 튜닝이 없고, Google은 자사 클라우드에서 일부 모델에 제공합니다. Anthropic API 문서에는 파인튜닝 서비스가 없습니다.
+- **보안:** 공급업체에서 조정하려면 학습 데이터를 올려야 합니다. 직접 학습하면 내부에 남습니다. [프롬프트 인젝션과 보안](/ko/prompt-engineering/prompt-injection-and-security) 참고.
+- 먼저 프롬프트 개선과 검색 증강을 시도하고, 좋은 예시가 충분하고 격차를 측정할 수 있을 때 조정하십시오.
+- **10개 항목 비교.** 모든 항목에서 이기는 쪽은 없습니다.
+- 하드웨어·GPU 임대 또는 호스팅 오픈 API
+- 토큰당, 100만당 입력 $0.10~출력 $40
+- AA 최고점 65(Claude Fable 5.2)
+- 여러 모델 100만, Llama 4 Scout 발표 1,000만
+- LoRA, QLoRA, 전체 학습(라이선스 범위)
+- **로컬 모델은 반복 실험이 저렴합니다.** 토큰 과금 없이 여러 번 실행하고 버전을 고정해 문구를 비교할 수 있습니다.
+- **API는 가장 빠른 출발점입니다.** 모델 다운로드나 GPU 설정 없이 요청을 보내면 됩니다.
+- **프롬프트는 그대로 옮겨지지 않습니다.** 로컬에서 개발하더라도 운영 모델에서 다시 시험하십시오(예: 로컬 gpt-oss, 운영 Claude나 GPT).
+- **데이터 통제, 오프라인, 사용량, 깊은 맞춤화가 중요하면 오픈웨이트를 선택하십시오.** 대표 사례:
+- **민감 데이터:** 외부 모델 업체에 보내면 안 되는 기록. [프롬프트 인젝션 방어](/ko/prompt-engineering/prompt-injection-and-security)를 함께 적용하십시오.
+- **많고 일정한 사용량:** 분류, 추출, 요약으로 GPU를 가동하고 원래 낼 [API 비용](/ko/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting)과 비교합니다.
+- **도메인 파인튜닝:** 라벨 데이터가 있고 가중치를 학습하려는 경우.
+- **오프라인 현장:** 선박, 공장, 폐쇄망.
+- **감사 가능성:** 로그, 버전, 서빙 구성을 직접 관리합니다.
+- **예측 가능한 예산:** 하드웨어나 임대비를 미리 알 수 있습니다.
+- **최고 성능과 인프라 불필요가 가장 중요하면 독점 모델을 선택하십시오.** 대표 사례:
+- **어려운 다단계 추론:** 연구 종합과 복잡한 에이전트. 지수 선두는 독점 모델입니다.
+- **긴 문서:** 서빙 하드웨어 없이 100만 토큰 창을 씁니다.
+- **GPU 운영 없음:** 가용성과 확장은 공급업체가 담당합니다.
+- **도구와 에이전트:** 도구 사용 기능이 내장되어 있습니다.
+- **적거나 불규칙한 사용량:** 보낸 만큼만 지불합니다.
+- **이미지 등 입력:** 현행 주력 API는 이미지 입력을 받습니다.
+- **하이브리드 구성은 민감도, 난이도, 비용에 따라 요청을 오픈 모델이나 독점 모델로 보냅니다.**
+- **민감 데이터는 로컬에 두고, 그런 데이터가 없는 어려운 작업은 API로.**
+- **일괄 작업은 로컬, 대화형 작업은 API.**
+- **나란히 비교:** PromptQuorum으로 하나의 [프롬프트](/ko/prompt-engineering/what-is-prompt-engineering)를 로컬 Ollama 모델과 GPT, Claude, Gemini에 보내 품질, 지연, 비용을 비교합니다.
+- **코딩:** 일상 수정은 오픈 모델, 실패한 작업은 최전선 모델로. 절감액은 재시도 비율에 달려 있습니다.
+- **오픈웨이트가 항상 더 싼 것은 아닙니다.** 사용량이 적으면 하루 $50 GPU는 소형 모델 API보다 비쌉니다.
+- **격차는 작업에 따라 다릅니다.** 지수가 낮다고 추출 작업에 부족하다는 뜻은 아닙니다.
+- **내려받을 수 있다고 오픈소스는 아닙니다.** 라이선스를 읽으십시오. Llama, GLM, Kimi, Mistral Large 4는 자체 조건이 있습니다.
+- **자체 호스팅이 자동으로 더 안전하지 않습니다.** [모든 모델은 틀릴 수 있고](/ko/prompt-engineering/ai-limitations-what-llms-cant-do), [프롬프트 인젝션](/ko/prompt-engineering/prompt-injection-and-security)은 양쪽에 영향을 줍니다.
+- **오픈웨이트:** 데이터를 내보낼 수 없거나, 오프라인·파인튜닝이 필요하거나, 일정한 사용량에서 자체 GPU가 API보다 쌀 때.
+- **독점:** GPU 없이 높은 점수가 필요하거나, 사용량이 적거나, 바로 시작하고 싶을 때.
+- **데이터 요건 확인.** 어떤 데이터가 어떤 계약으로 외부에 나갈 수 있는지 정하면 선택지가 먼저 좁혀집니다.
+- **일일 토큰 사용량 계산.** API 가격으로 환산해 A100 80GB 하루 약 $50 임대와 비교합니다.
+- **파인튜닝 필요성 평가.** 가중치를 학습해야 하면 용도를 허용하는 라이선스의 오픈웨이트를 고릅니다.
+- **인프라 준비 확인.** GPU 메모리와 운영 인력을 확인하고, 없으면 호스팅형을 선택합니다.
+- **자신의 작업으로 시험.** 같은 테스트 세트를 후보에 돌려 품질, 지연, 비용을 비교합니다.
+- [오픈웨이트](/ko/prompt-engineering/prompt-engineering-glossary#open-weights) — 내려받을 수 있는 파라미터, 라이선스 제한 가능
+- [파인튜닝](/ko/prompt-engineering/prompt-engineering-glossary#fine-tuning) — 자체 데이터로 모델 재학습
+- [LoRA](/ko/prompt-engineering/prompt-engineering-glossary#lora) — 저랭크 어댑터를 이용한 효율적 조정
+- [RAG](/ko/prompt-engineering/prompt-engineering-glossary#rag) — 외부 문서에 근거한 생성
+- [컨텍스트 윈도우](/ko/prompt-engineering/prompt-engineering-glossary#context-window) — 입력과 출력의 최대 토큰 수
+- [VRAM](/ko/prompt-engineering/prompt-engineering-glossary#vram) — 추론에 쓰는 GPU 메모리
+- **막연한 질문으로는 쓸모 있는 비교를 얻기 어렵습니다.** 사용량, 제약, 요구사항을 밝히십시오.
+- 고객 문의를 하루 2,000만 토큰 처리하며 데이터는 국내에 있어야 합니다. 자체 호스팅 gpt-oss-120b와 API의 GPT-6.1 Sol을 일일 비용, 데이터 처리, 파인튜닝 가능성, 분류 품질 시험 방법으로 비교해 주세요.
+- [기초: GPT, Claude 또는 Gemini? 올바른 모델 선택 방법](/ko/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model) — 최전선 독점 모델 상세 비교
+- Llama는 진짜 오픈소스입니까, 오픈웨이트입니까
+- 오픈웨이트입니다. Llama 4는 [Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)를 쓰며, "Built with Llama" 표시, Llama로 만들어 배포하는 모델 이름을 "Llama"로 시작하기, 월간 활성 사용자 7억 초과 사업자의 Meta 별도 라이선스가 필요합니다.
+- 자체 호스팅과 독점 API 중 무엇이 더 쌉니까
+- 사용량과 API에 따라 다릅니다. A100 80GB 임대는 하루 약 $50로, Claude Opus 5.5 하루 약 400만 토큰, GPT-6 Luna 약 1억 7천만 토큰에 해당합니다(GPU가 처리 가능한 경우).
+- EU AI Act는 오픈소스 LLM에도 영향이 있습니까
+- 있습니다. 의무는 용도와 역할에 따라 다릅니다. Annex III 고위험 의무는 2027년 12월 2일부터입니다. 오픈소스 범용 모델 면제가 일부 있으나 시스템적 위험 모델은 제외됩니다.
+- Artificial Analysis Intelligence Index에서 Kimi K3.1 Pro가 47로 오픈 모델 선두이며 Claude Fable 5.2는 65입니다. Epoch AI는 지연을 약 4개월로 추정합니다.
+- 신규 셀프서비스로는 안 됩니다. OpenAI는 2026년 12월 15일부터 새 작업을 받지 않는다고 발표했고 GPT-6 모델은 튜닝 가격표에 없습니다. 오픈웨이트는 LoRA나 QLoRA로 조정합니다.
+- 로컬에서 실행하려면 어떤 하드웨어가 필요합니까
+- 모델에 따라 다릅니다. gpt-oss-20b는 약 16GB, gpt-oss-120b는 80GB GPU 1장, 7,000억 이상은 데이터센터 GPU 여러 장이 필요합니다. Llama 4 Scout는 총 1,090억이므로 활성 170억이 아니라 전체만큼 메모리를 잡으십시오.
+- 작은 모델은 Ollama나 LM Studio로 가능합니다. 16GB Mac은 소형에 적합하고 gpt-oss-120b는 65GB라 대용량 메모리가 필요합니다. PromptQuorum은 MacBook에서 gpt-oss-120b를 시험하지 않았습니다.
+- 오픈소스 LLM의 한계는 독점 모델과 같습니까
+- 기본은 같습니다. 둘 다 없는 내용을 만들 수 있고 컷오프와 제한된 컨텍스트가 있습니다. 파인튜닝은 도메인 동작을 개선하지만 한계를 없애지는 않습니다.
+- 정답은 하나가 아닙니다. 후보는 Kimi K3.1 Pro, DeepSeek-V4, GLM-5.3, 작은 하드웨어라면 Qwen4-35B-A3B나 gpt-oss입니다. 자신의 저장소에서 시험하십시오. PromptQuorum은 이 페이지를 위해 시험하지 않았습니다.
+- 대체로 가능하지만 라이선스를 확인하십시오. Apache 2.0과 MIT는 관대하고, Llama는 표시와 사용자 수 조건, GLM-5.3은 초대형 MaaS 사업자 추가 조건이 있습니다.
+- LoRA(Low-Rank Adaptation)는 기본 가중치를 고정하고 작은 어댑터만 학습해 전체 학습보다 메모리가 훨씬 적게 듭니다. QLoRA는 4비트 기본 모델과 결합합니다.
+- Mixture-of-Experts(MoE)란 무엇이며 왜 중요합니까
+- 토큰마다 네트워크 일부만 활성화해 연산은 줄지만 전체 파라미터가 메모리에 올라가야 합니다. gpt-oss-120b는 1,170억 중 51억이 활성입니다.
+- Llama 4는 GPT나 Claude와 무엇이 다릅니까
+- Llama 4는 Meta 라이선스 아래 가중치를 받아 자체 호스팅할 수 있고, GPT와 Claude는 공급업체를 통해서만 씁니다. Llama 4는 MoE로 Scout와 Maverick이 각각 170억을 활성화합니다.
+- 오픈웨이트를 자체 호스팅해도 개인정보 보호 규정을 지켜야 합니까
+- 개인정보를 처리하면 그렇습니다. 모델 업체와의 위탁 계약은 필요 없지만 처리 근거, 권리 보장, 안전조치, 파기 의무는 남습니다.
+- 운영할 사람이 있으면 적합합니다. 작은 모델은 워크스테이션 1대로 돌아갑니다. 어렵다면 호스팅 API나 관리형 서비스가 더 간단합니다.
+- 오픈웨이트는 모델을 받을 수 있는지, 로컬 LLM은 어디서 실행하는지를 말합니다. 오픈웨이트는 클라우드에서도 돌릴 수 있고 로컬 LLM에는 내려받을 가중치가 필요합니다.
+- 소프트웨어에서는 공개 라이선스의 소스 코드를 뜻합니다. LLM은 가중치만 주고 학습 데이터와 코드는 없는 경우가 많아 "오픈웨이트"가 더 정확합니다.
+- 일부 코딩 작업을 오픈 모델로 보내면 돈이 절약됩니까
+- 그럴 수 있습니다. API 출력 가격은 Mistral Large 4가 100만당 $2.10, Claude Opus 5.5가 $20입니다. 실제 절감은 강한 모델로 다시 해야 하는 비율에 달려 있습니다.
+- [Artificial Analysis — 모델 순위와 Intelligence Index](https://artificialanalysis.ai/leaderboards/models)
+- [Epoch AI — 오픈 모델의 지연](https://epoch.ai/data-insights/open-closed-eci-gap)
+- [OpenAI — API 가격](https://developers.openai.com/api/docs/pricing)
+- [OpenAI — 지원 종료 공지(파인튜닝 포함)](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic — Claude 가격](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Anthropic — Claude 모델 개요](https://platform.claude.com/docs/en/about-claude/models/overview)
+- [Google — Gemini API 가격](https://aistudio.google.com/docs/pricing)
+- [Meta — Llama 4 Community License](https://github.com/meta-llama/llama-models/blob/main/models/llama4/LICENSE)
+- [Mistral AI — Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0)
+- [OpenAI — gpt-oss-120b 모델 카드](https://huggingface.co/openai/gpt-oss-120b)
+- [RunPod — GPU 가격](https://www.runpod.io/pricing)
+- [EU AI Act — 제53조](https://artificialintelligenceact.eu/article/53/)
+- [Hu et al. — LoRA (arXiv:2106.09685)](https://arxiv.org/abs/2106.09685)
+- [Dettmers et al. — QLoRA (arXiv:2305.14314)](https://arxiv.org/abs/2305.14314)
