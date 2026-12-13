@@ -1,0 +1,1005 @@
+
+## 2026-12-13 (vs origin/main)
+- **To teach effectively with AI in 2026: use a structured five-component prompt (role, objective, student context, constraints, output format), choose a tool matched to the task (Khanmigo for tutoring, MagicSchool for lesson planning, Claude or ChatGPT for content drafts), keep temperature low for fa
+- Harvard study: an AI tutor more than doubled median learning gains. Khanmigo, MagicSchool, Claude, teacher prompts, AI detection limits and the EU AI Act.
+- 85% of surveyed US teachers used AI in 2024–25. A Harvard trial found AI tutoring more than doubled median learning gains. Here is the 5-part teacher prompt framework plus EU AI Act duties for schools.
+- Copy-Ready AI Prompts for Everyday Teaching Tasks
+- #ready-ai-prompts-for-teachers
+- Harvard RCT: an AI tutor more than doubled median learning gains in one physics course. Tools for teachers, a 5-part prompt framework and EU AI Act school duties.
+- Yes, in the studies so far, with limits. A Harvard randomized trial with 194 physics students found median learning gains with an AI tutor more than double those of an active learning class, with a median 49 minutes on task against a 60-minute class. A 2025 systematic review of 21 studies reports ga
+- It depends on the task. Khanmigo is built for student tutoring by Socratic questioning and is free for teachers. MagicSchool covers teacher workflows such as lesson plans, IEP drafts and parent messages. ChatGPT and Claude are flexible for content drafts, and Gemini Notebook answers from documents y
+- In a Gallup–Walton survey, teachers who use AI at least weekly estimated they save 5.9 hours a week. This is self-reported. In the same survey 64% of teachers who use AI said their modified materials are better.
+- Yes, under conditions. AI that evaluates learning outcomes, decides admission or monitors tests is high-risk under Annex III, with duties applying from 2 December 2027. Staff AI literacy measures (Article 4) apply since February 2025, and emotion recognition in schools is banned except for medical o
+- No, not reliably enough to decide a case alone. In a 2023 study, seven detectors wrongly flagged on average 61% of essays by non-native English writers. Use a score only as one signal, next to drafts, sources and a talk with the student.
+- Where your tool or API offers the setting, use a low value for factual content such as rubrics and curriculum alignment, and a higher one for brainstorming. Many chat apps and some newer models do not let you set it. Low temperature reduces variation but does not guarantee facts.
+- Yes. An AI model can rewrite the same content at several reading levels in seconds. Prompt: "Rewrite this passage at a Grade [N] reading level. Preserve all factual content. Replace complex vocabulary with simpler equivalents. Keep the same paragraph structure." Check that no fact was lost.
+- Article 4 of the EU AI Act asks deployers, including schools, to take measures that support AI literacy of staff who work with AI, matched to their knowledge and the context. Practical topics: how the tool fails, when a human must decide, and how to document AI-assisted decisions. Keep a record of t
+- Khanmigo is Khan Academy\'s AI tutor and teaching assistant. It guides students with questions instead of handing over the answer. ChatGPT answers directly by default, which is quick but can reduce the effort that supports learning. For teacher content drafts, a general assistant is more flexible.
+- Define four things: (1) tasks where AI is permitted (brainstorming, practice problems, draft feedback), (2) tasks that need disclosure, (3) prohibited uses (exam answers, plagiarism), (4) how to attribute AI-generated content. Add rules for student data, review the policy every six months, and in th
+- Can teachers put student data into AI tools?
+- Only into tools your school has approved under its data protection rules. In the EU this usually needs a data processing agreement with the provider (GDPR Article 28); in the US, check FERPA and district policy. Leave out names, grades and special-needs records, and use placeholders.
+- Which AI tools are free for teachers?
+- Khanmigo is free for teachers (families pay $4 a month or $44 a year). MagicSchool has a free plan, and Plus costs $8.33 a month billed annually. OpenAI offers ChatGPT for Teachers free through June 2028 to US K–12 educators who pass verification.
+- Can small schools without much IT staff use AI?
+- Yes. Browser tools need no own servers. Start with one task, train staff, write down the rules, check the provider\'s data protection terms and keep student names out. A local model keeps prompts on a school computer but needs some IT skill.
+- Student tutoring via Socratic questioning. Teachers free; families $44/year.
+- Lesson planning and classroom management. K-12 teachers. Free plan.
+- Flexible content creation and drafting. Any level, any subject. Free tier.
+- Analysis, reasoning and writing support. Post-secondary and complex tasks. Free tier.
+- Source-grounded Q&A on uploaded materials. Formerly NotebookLM. Free tier.
+- Large document analysis. District administrators. Free tier.
+- 85% of surveyed US teachers and 86% of students used AI in the 2024–25 school year (Center for Democracy & Technology survey)
+- Teachers who use AI at least weekly estimate they save 5.9 hours per week (Gallup–Walton survey); a structured prompt cuts rework on drafts
+- AI detectors can wrongly flag human writing: one 2023 study of seven detectors found a 61% average false positive rate on essays by non-native English writers
+- The EU AI Act asks schools to support staff AI literacy (Article 4, since February 2025); high-risk rules for AI that assesses learners apply from 2 December 2027
+- A 2025 systematic review of 21 studies reports performance gains of 15% to 35% with AI-supported learning; results vary by context and subject
+- Current GPT-6, Claude 5.5 and Gemini 4 models offer context windows of about 1 million tokens, so length limits rarely decide the choice for classroom work
+- **Teacher adoption:** 85% of surveyed US teachers used AI in the 2024–25 school year
+- **Time saved:** weekly AI users estimate 5.9 hours per week (Gallup–Walton, self-reported)
+- **AI detection problem:** detectors can flag human writing as AI, especially by non-native writers
+- **EU AI Act:** staff AI literacy duty (Article 4); assessment AI is high-risk (Annex III, rules apply from 2 December 2027); emotion recognition in schools is banned, with medical and safety exceptions
+- **Tools:** Khanmigo (tutoring), MagicSchool (lesson plans), ChatGPT/Claude (flexible content), Gemini Notebook (source-grounded research)
+- Intelligent Tutoring Systems (ITS) — the technical category for tools like Khanmigo — adapt difficulty, provide immediate feedback, and guide students through Socratic questioning rather than supplying direct answers. General-purpose LLMs (Large Language Models) such as ChatGPT (OpenAI) and Claude (
+- Khanmigo is Khan Academy\'s AI teaching assistant. It uses Socratic questioning to guide students toward answers rather than providing them directly, and it works with Khan Academy courses. Teachers get it free; learners and families pay $4 a month or $44 a year (US prices, 13 December 2026).
+- MagicSchool offers a broad educator toolset — lesson planning, classroom templates, IEP draft help and parent communication; its Plus plan costs $8.33 a month billed annually. ChatGPT is a flexible general assistant, and OpenAI offers ChatGPT for Teachers free through June 2028 to US K–12 educators 
+- No single tool does everything. A common setup is one tool for student tutoring (Khanmigo), one for planning (MagicSchool) and a general assistant for drafts.
+- Teachers free; families $44/year
+- Yes; Plus $8.33/month (annual)
+- [ChatGPT (OpenAI)](https://chatgpt.com)
+- Yes; US K–12 teacher plan free
+- [Claude (Anthropic)](https://claude.ai)
+- [Gemini Notebook, ex NotebookLM (Google)](https://notebooklm.google.com)
+- [Gemini (Google)](https://gemini.google.com)
+- Quotes against the source
+- For schools with strict data privacy requirements — particularly EU schools under GDPR — local LLMs via [Ollama](/local-llms/how-to-install-ollama) are an option: prompts are processed on the school\'s own computer instead of being sent to a cloud provider. A laptop with 16 GB RAM can run an 8B-clas
+- **A structured teacher prompt — grade level, subject, learning objective, prior knowledge, time limit and output format — gives a draft much closer to usable; an unstructured prompt gives a generic draft that needs heavy revision. Review every output before class.**
+- **Specific, context-rich prompts reduce rework on lesson planning. The bad version gives a generic outline; the good version gives a structured draft you can check and adjust.**
+- The five components are: (1) Role, (2) Objective, (3) Student context, (4) Constraints, (5) Output format. Using all five consistently means less rework.
+- Large [context windows](/prompt-engineering/context-windows-explained-why-ai-forgets) (about 1 million tokens in current Claude and GPT-6 models) can hold a full class set of essays. Smaller batches are easier to check. Remove student names before you upload work, and use only tools your school has 
+- ready-ai-prompts-for-teachers
+- Copy-Ready AI Prompts for Everyday Teaching Tasks
+- **Give the role, class, goal and output format, then refine with follow-up prompts. Do not paste names, grades or special-needs records of identifiable students into a tool your school has not approved.**
+- **Unit plan:** "Plan a 4-lesson unit on [topic] for [grade]. For each lesson give the goal, one activity, one check for understanding and the materials."
+- **Quiz:** "Write 10 multiple-choice questions on [topic] for [grade]: 4 easy, 4 medium, 2 hard. Mark the correct answer and explain each wrong option."
+- **Reading levels:** "Rewrite this text at a Grade [N] level. Keep all facts and key terms."
+- **Parent message:** "Draft a friendly 100-word note to parents about [event]. Use no student names."
+- **Follow up:** split big tasks into steps, then ask "Make it shorter", "Add an example" or "Which claims should I verify?"
+- **Save context:** keep class level, curriculum and style in a project or custom instructions, without personal student data.
+- **A 2025 systematic review of 21 studies reports performance gains of 15% to 35% with AI-supported learning, with results that depend on context, implementation and subject.**
+- Students in the Harvard trial reported higher engagement and motivation with the AI tutor. It was one course at one university, so do not assume the same result for every subject or age.
+- The review by Kwak (2025) covers adaptive platforms and tutoring systems. A separate Stanford-led study (2025) found that usage logs from the first few hours with a tutoring tool predicted later test scores about as well as a pre-test.
+- **AI detection tools can flag human writing as AI-generated, so a detector score alone is not proof of misconduct. In a 2023 study, seven detectors wrongly flagged on average 61% of 91 essays by non-native English writers, while being near-accurate on essays by US eighth-graders.**
+- Academic integrity is a central challenge in AI-assisted education. Student use is widespread (86% in the CDT survey for 2024–25), and school policies differ on which uses are permitted.
+- **False positives** — research has found non-native English writers flagged far more often than native writers
+- **Hybrid text** — AI drafts that students edit heavily are harder to detect
+- **Policy gap** — some universities are moving from outright bans to disclosure rules that ask students to cite AI assistance
+- Non-native English writers have been flagged at much higher rates in research. Never accuse a student on detector output alone; talk to the student and look at drafts and sources.
+- Detector results are not final proof. Many institutions combine human review with rules that ask students to disclose AI use.
+- **The EU AI Act treats AI used to decide admission, evaluate learning outcomes, assign an education level or monitor cheating in tests as "high-risk". Those obligations apply from 2 December 2027, after a 2026 amendment.**
+- Annex III of the EU AI Act lists these education uses. A school that runs such a system is a "deployer". From 2 December 2027 this includes:
+- Human oversight of high-risk AI by trained staff
+- Keeping the system logs, generally for at least six months
+- Telling students when a high-risk system makes or helps make decisions about them
+- Giving an explanation of an AI-assisted decision when a student asks for it
+- Since 2 February 2025, schools that use AI must take measures to support AI literacy among staff (Article 4, amended in 2026; no specific level is guaranteed). Article 4 has no fine of its own in Article 99; other deployer breaches can cost up to €15 million or 3% of turnover. This is not legal advi
+- The EU AI Act bans emotion-recognition systems in education and workplaces, except for medical or safety reasons. China has required labels on AI-generated content since 1 September 2025 under its labelling measures. Japan\'s Ministry of Education (MEXT) updated its school guidance on generative AI 
+- **These six pitfalls cost teachers time and can create legal or ethical problems — each can be avoided with a clear process.**
+- **Unstructured prompts for lesson planning:** "Make a lesson on photosynthesis" produces a generic draft that needs a lot of editing. Always specify grade level, prior knowledge, time constraints, and output format.
+- **Over-relying on AI detectors for academic integrity:** detectors can flag human writing, especially by non-native English writers. Treat a score as a reason to talk, not as proof.
+- **Ignoring EU AI Act duties in EU schools:** staff AI literacy (Article 4) applies now; AI that assesses learners or steers admission becomes subject to high-risk duties from 2 December 2027.
+- **Using high randomness for factual content:** where your tool or API lets you set temperature, use a low value for facts and rubrics. It reduces variation but does not remove errors, so check the facts.
+- Write down which tool you used, for what task and with which settings. It helps you improve your prompts and supports the record-keeping duties of the EU AI Act.
+- **These five steps help you bring AI into your teaching with less risk to learning and academic integrity.**
+- Yes, in the studies so far, with limits. A Harvard randomized trial with 194 physics students found median learning gains with an AI tutor more than double those of an active learning class, with a median 49 minutes on task against a 60-minute class. A 2025 systematic review of 21 studies reports ga
+- It depends on the task. Khanmigo is built for student tutoring by Socratic questioning and is free for teachers. MagicSchool covers teacher workflows such as lesson plans, IEP drafts and parent messages. ChatGPT and Claude are flexible for content drafts, and Gemini Notebook answers from documents y
+- In a Gallup–Walton survey, teachers who use AI at least weekly estimated they save 5.9 hours a week. This is self-reported. In the same survey 64% of teachers who use AI said their modified materials are better.
+- Yes, under conditions. AI that evaluates learning outcomes, decides admission or monitors tests is high-risk under Annex III, with duties applying from 2 December 2027. Staff AI literacy measures (Article 4) apply since February 2025, and emotion recognition in schools is banned except for medical o
+- No, not reliably enough to decide a case alone. In a 2023 study, seven detectors wrongly flagged on average 61% of essays by non-native English writers. Use a score only as one signal, next to drafts, sources and a talk with the student.
+- Where your tool or API offers the setting, use a low value for factual content such as rubrics and curriculum alignment, and a higher one for brainstorming. Many chat apps and some newer models do not let you set it. Low temperature reduces variation but does not guarantee facts.
+- Yes. An AI model can rewrite the same content at several reading levels in seconds. Prompt: "Rewrite this passage at a Grade [N] reading level. Preserve all factual content. Replace complex vocabulary with simpler equivalents. Keep the same paragraph structure." Check that no fact was lost.
+- Article 4 of the EU AI Act asks deployers, including schools, to take measures that support AI literacy of staff who work with AI, matched to their knowledge and the context. Practical topics: how the tool fails, when a human must decide, and how to document AI-assisted decisions. Keep a record of t
+- Khanmigo is Khan Academy\'s AI tutor and teaching assistant. It guides students with questions instead of handing over the answer. ChatGPT answers directly by default, which is quick but can reduce the effort that supports learning. For teacher content drafts, a general assistant is more flexible.
+- Define four things: (1) tasks where AI is permitted (brainstorming, practice problems, draft feedback), (2) tasks that need disclosure, (3) prohibited uses (exam answers, plagiarism), (4) how to attribute AI-generated content. Add rules for student data, review the policy every six months, and in th
+- Can teachers put student data into AI tools?
+- Only into tools your school has approved under its data protection rules. In the EU this usually needs a data processing agreement with the provider (GDPR Article 28); in the US, check FERPA and district policy. Leave out names, grades and special-needs records, and use placeholders.
+- Which AI tools are free for teachers?
+- Khanmigo is free for teachers (families pay $4 a month or $44 a year). MagicSchool has a free plan, and Plus costs $8.33 a month billed annually. OpenAI offers ChatGPT for Teachers free through June 2028 to US K–12 educators who pass verification.
+- Can small schools without much IT staff use AI?
+- Yes. Browser tools need no own servers. Start with one task, train staff, write down the rules, check the provider\'s data protection terms and keep student names out. A local model keeps prompts on a school computer but needs some IT skill.
+- **The figures in this article come from the sources below: research papers, surveys, official texts and vendor pricing pages.**
+- [Kwak, 2025. "The Effectiveness of AI-Driven Tools in Improving Student Learning Outcomes"](https://iacis.org/iis/2025/4_iis_2025_233-247.pdf) — systematic review of 21 studies; 15–35% performance gains
+- [Center for Democracy & Technology, 2025. "Hand in Hand"](https://cdt.org/insights/cdt-survey-research-finds-use-of-ai-in-k-12-schools-connected-to-negative-effects-on-students-including-their-real-life-relationships/) — AI use by US teachers and students in 2024–25
+- [Gallup–Walton Family Foundation, 2025](https://nextgeninsights.waltonfamilyfoundation.org/resources/how-ai-gives-teachers-time-back/) — self-reported time saved by teachers who use AI weekly
+- [Liang et al., 2023. "GPT detectors are biased against non-native English writers"](https://arxiv.org/abs/2304.02819) — false positives of seven AI detectors
+- [EU AI Act, Article 4](https://artificialintelligenceact.eu/article/4/) — AI literacy duty, amended text
+- [EU AI Act, Article 113](https://artificialintelligenceact.eu/article/113/) — application dates, including 2 December 2027 for Annex III
+- [Khanmigo pricing](https://www.khanmigo.ai/pricing), [MagicSchool pricing](https://www.magicschool.ai/pricing), [ChatGPT for Teachers](https://openai.com/index/chatgpt-for-teachers/) — plans and prices
+- **So unterrichten Sie 2026 wirksam mit KI: Nutzen Sie einen strukturierten fünfteiligen Prompt (Rolle, Ziel, Schülerkontext, Einschränkungen, Ausgabeformat), wählen Sie das Tool passend zur Aufgabe (Khanmigo für Nachhilfe, MagicSchool für Unterrichtsplanung, Claude oder ChatGPT für Materialentwürfe)
+- Harvard-Studie: KI-Tutor brachte mehr als doppelten Lernzuwachs. Tools: Khanmigo, MagicSchool, Claude. Lehrer-Prompts, KI-Detektoren und EU AI Act.
+- 85 % der befragten US-Lehrkräfte nutzten 2024–25 KI. Eine Harvard-Studie fand mehr als doppelten Lernzuwachs mit KI-Tutor. Dazu: das fünfteilige Prompt-Schema und die Pflichten aus dem EU AI Act.
+- KI-Prompts für den Unterricht zum Kopieren
+- #ready-ai-prompts-for-teachers
+- Harvard-Studie: Ein KI-Tutor brachte in einem Physikkurs mehr als den doppelten mittleren Lernzuwachs. Tools für Lehrkräfte, fünfteiliger Prompt und Pflichten aus dem EU AI Act.
+- Nach den bisherigen Studien ja, mit Grenzen. In einer randomisierten Harvard-Studie mit 194 Physikstudierenden lag der mittlere Lernzuwachs mit KI-Tutor mehr als doppelt so hoch wie im aktiven Unterricht, bei im Median 49 Minuten gegenüber 60 Minuten Unterricht. Eine Übersicht von 2025 über 21 Studi
+- Das hängt von der Aufgabe ab. Khanmigo ist für sokratische Nachhilfe gebaut und für Lehrkräfte kostenlos. MagicSchool deckt Lehreraufgaben wie Unterrichtspläne, Förderplan-Entwürfe und Elternschreiben ab. ChatGPT und Claude sind flexibel bei Materialentwürfen, Gemini Notebook antwortet aus hochgelad
+- In einer Gallup-Walton-Umfrage schätzten Lehrkräfte, die KI mindestens wöchentlich nutzen, ihre Ersparnis auf 5,9 Stunden pro Woche. Das ist eine Selbstauskunft. In derselben Umfrage sagten 64 % der KI nutzenden Lehrkräfte, ihre angepassten Materialien seien besser.
+- Ja, unter Bedingungen. KI, die Lernergebnisse bewertet, über Zulassung entscheidet oder Prüfungen überwacht, ist nach Anhang III hochriskant, mit Pflichten ab dem 2. Dezember 2027. Maßnahmen zur KI-Kompetenz (Artikel 4) gelten seit Februar 2025, und Emotionserkennung in Schulen ist verboten, außer a
+- Nein, nicht zuverlässig genug, um allein über einen Fall zu entscheiden. In einer Studie von 2023 markierten sieben Detektoren im Schnitt 61 % der Aufsätze von Nicht-Muttersprachlern falsch. Nutzen Sie einen Wert nur als ein Signal neben Entwürfen, Quellen und einem Gespräch.
+- Wo Tool oder API die Einstellung bieten, wählen Sie für sachliche Inhalte wie Raster und Lehrplanbezug einen niedrigen Wert und für Ideenfindung einen höheren. Viele Chat-Apps und manche neueren Modelle erlauben keine Einstellung. Eine niedrige Temperatur verringert Schwankungen, garantiert aber kei
+- Ja. Ein KI-Modell kann denselben Inhalt in Sekunden auf mehreren Leseniveaus umschreiben. Prompt: „Schreiben Sie diesen Abschnitt auf Niveau Klassenstufe [N] um. Bewahren Sie alle Fakten. Ersetzen Sie schwierige Wörter durch einfachere. Behalten Sie die Absatzstruktur bei." Prüfen Sie, dass nichts v
+- Artikel 4 der KI-Verordnung verlangt von Betreibern, also auch Schulen, Maßnahmen, die die KI-Kompetenz des mit KI arbeitenden Personals fördern, passend zu Vorwissen und Einsatz. Praktische Themen: typische Fehler des Tools, wann ein Mensch entscheiden muss und wie KI-gestützte Entscheidungen dokum
+- Khanmigo ist der KI-Tutor und Lehrassistent der Khan Academy. Er führt Lernende mit Fragen zur Lösung, statt sie vorzugeben. ChatGPT antwortet standardmäßig direkt, was schnell ist, aber die lernfördernde Eigenleistung verringern kann. Für Materialentwürfe der Lehrkraft ist ein Allzweckassistent fle
+- Legen Sie vier Dinge fest: (1) wofür KI erlaubt ist (Brainstorming, Übungsaufgaben, Feedbackentwürfe), (2) was offengelegt werden muss, (3) was verboten ist (Prüfungsantworten, Plagiate), (4) wie KI-Inhalte gekennzeichnet werden. Ergänzen Sie Regeln für Schülerdaten, prüfen Sie die Richtlinie halbjä
+- Ja. Verarbeiten KI-Tools an Ihrer Schule in der EU oder im EWR Schülerdaten, gilt die DSGVO. Handelt die Plattform als Auftragsverarbeiter, brauchen Sie nach Artikel 28 einen Auftragsverarbeitungsvertrag; fragen Sie den Anbieter. Lassen Sie Namen, Noten und Förderdaten weg. Lokale Modelle über Ollam
+- Ja, auch für kleinere Schulen. Browser-Tools wie ChatGPT, Claude oder Khanmigo brauchen keine eigene Server-Infrastruktur. Wichtig sind: Dokumentation der KI-Nutzung, kurze Schulungen zur Prompt-Struktur, ein datenschutzkonformer Umgang mit Schülerdaten (lokale Modelle als Option) und menschliche Ko
+- Welche KI-Tools sind für Lehrkräfte kostenlos?
+- Khanmigo ist für Lehrkräfte kostenlos (Familien zahlen 4 US-Dollar pro Monat oder 44 US-Dollar pro Jahr). MagicSchool hat einen Gratistarif, Plus kostet 8,33 US-Dollar pro Monat bei Jahreszahlung. OpenAI bietet „ChatGPT for Teachers" US-Lehrkräften nach Nachweis bis Juni 2028 kostenlos an.
+- Nachhilfe mit sokratischen Fragen. Lehrkräfte gratis; Familien 44 US-$/Jahr.
+- Unterrichtsplanung und Klassenorganisation. Gratistarif.
+- Flexible Materialentwürfe. Alle Fächer. Gratistarif.
+- Analyse und Schreibhilfe. Hochschule und komplexe Aufgaben. Gratistarif.
+- Antworten aus hochgeladenen Materialien. Früher NotebookLM. Gratistarif.
+- Analyse großer Dokumente. Schulverwaltung. Gratistarif.
+- 85 % der befragten US-Lehrkräfte und 86 % der Schüler nutzten KI im Schuljahr 2024–25 (Umfrage des Center for Democracy & Technology)
+- Lehrkräfte, die KI mindestens wöchentlich nutzen, schätzen ihre Ersparnis auf 5,9 Stunden pro Woche (Gallup-Walton-Umfrage); strukturierte Prompts verringern Nacharbeit
+- KI-Detektoren können Menschentexte fälschlich markieren: In einer Studie von 2023 lag die mittlere Falsch-Positiv-Rate von sieben Detektoren bei Aufsätzen von Nicht-Muttersprachlern bei 61 %
+- Der EU AI Act verlangt Maßnahmen zur KI-Kompetenz des Personals (Artikel 4, seit Februar 2025); Hochrisiko-Regeln für bewertende KI gelten ab 2. Dezember 2027
+- Eine systematische Übersicht von 2025 über 21 Studien berichtet Leistungszuwächse von 15 % bis 35 % mit KI-gestütztem Lernen, je nach Kontext und Fach
+- Aktuelle Modelle der Reihen GPT-6, Claude 5.5 und Gemini 4 bieten Kontextfenster von rund 1 Million Token, die Länge entscheidet im Unterricht selten über die Wahl
+- **KI bei Lehrkräften:** 85 % der befragten US-Lehrkräfte nutzten KI im Schuljahr 2024–25
+- **Zeitersparnis:** Wöchentliche Nutzer schätzen 5,9 Stunden pro Woche (Gallup-Walton, Selbstauskunft)
+- **KI-Erkennung:** Detektoren können Menschentexte als KI markieren, besonders bei Nicht-Muttersprachlern
+- **EU AI Act:** Pflicht zur Förderung der KI-Kompetenz (Artikel 4); bewertende KI ist hochriskant (Anhang III, Regeln ab 2. Dezember 2027); Emotionserkennung in Schulen ist verboten, außer aus medizinischen oder Sicherheitsgründen
+- **Tools:** Khanmigo (Nachhilfe), MagicSchool (Unterrichtspläne), ChatGPT/Claude (flexible Inhalte), Gemini Notebook (quellengestützte Recherche)
+- **KI-Tools für den Unterricht erfüllen vier Funktionen: personalisierte Nachhilfe, Unterrichtsplanung, automatisiertes Feedback und Entlastung bei Verwaltungsaufgaben – jede braucht ein anderes Tool und eine andere Prompt-Struktur.**
+- Intelligente Tutorsysteme (ITS), zu denen Tools wie Khanmigo zählen, passen den Schwierigkeitsgrad an, geben sofort Feedback und führen mit sokratischen Fragen zur Lösung, statt Antworten vorzugeben. Allgemeine Sprachmodelle wie ChatGPT (OpenAI) und Claude (Anthropic) entwerfen Unterrichtspläne, Bew
+- Khanmigo ist der KI-Lehrassistent der Khan Academy. Er führt Lernende mit sokratischen Fragen zur Antwort und arbeitet mit den Kursen der Khan Academy. Für Lehrkräfte ist er kostenlos; Lernende und Familien zahlen 4 US-Dollar pro Monat oder 44 US-Dollar pro Jahr (US-Preise, Stand 13. Dezember 2026).
+- MagicSchool bietet ein breites Werkzeugpaket für Lehrkräfte: Unterrichtsplanung, Vorlagen, Hilfe bei Förderplänen und Elternschreiben; der Plus-Tarif kostet 8,33 US-Dollar pro Monat bei Jahreszahlung. ChatGPT ist ein flexibler Allzweckassistent; OpenAI bietet „ChatGPT for Teachers" US-Lehrkräften (K
+- Kein Tool macht alles. Verbreitet ist eine Kombination: ein Tool für Schülernachhilfe (Khanmigo), eines für die Planung (MagicSchool) und ein Allzweckassistent für Entwürfe.
+- Lehrkräfte gratis; Familien 44 US-$/Jahr
+- Ja; Plus 8,33 US-$/Monat (jährlich)
+- [ChatGPT (OpenAI)](https://chatgpt.com)
+- [Claude (Anthropic)](https://claude.ai)
+- [Gemini Notebook, ex NotebookLM (Google)](https://notebooklm.google.com)
+- Ja; mehr in Bezahltarifen
+- [Gemini (Google)](https://gemini.google.com)
+- Fakten, Zeitplan, Lehrplan
+- Fakten erhalten, Niveau passt
+- Für Schulen mit strengen Datenschutzanforderungen, besonders unter der DSGVO, sind lokale LLMs über [Ollama](/de/local-llms/how-to-install-ollama) eine Option: Die Prompts werden auf dem eigenen Schulrechner verarbeitet und nicht an einen Cloud-Anbieter gesendet. Ein Laptop mit 16 GB RAM kann ein Mo
+- **Ein strukturierter Lehrer-Prompt mit Klassenstufe, Fach, Lernziel, Vorwissen, Zeitrahmen und Ausgabeformat liefert einen deutlich brauchbareren Entwurf; ein unstrukturierter liefert Beliebiges mit viel Nacharbeit. Prüfen Sie jede Ausgabe vor dem Unterricht.**
+- **Präzise, kontextreiche Prompts verringern die Nacharbeit bei der Unterrichtsplanung. Die schlechte Version liefert eine beliebige Gliederung, die gute einen strukturierten Entwurf zum Prüfen und Anpassen.**
+- Die fünf Komponenten sind: (1) Rolle, (2) Ziel, (3) Schülerkontext, (4) Einschränkungen, (5) Ausgabeformat. Wer alle fünf nutzt, muss weniger nacharbeiten.
+- Große [Kontextfenster](/de/prompt-engineering/context-windows-explained-why-ai-forgets) (rund 1 Million Token bei aktuellen Claude- und GPT-6-Modellen) fassen einen kompletten Klassensatz. Kleinere Stapel lassen sich leichter prüfen. Entfernen Sie vor dem Hochladen die Namen und nutzen Sie nur von d
+- ready-ai-prompts-for-teachers
+- KI-Prompts für den Unterricht zum Kopieren
+- **Nennen Sie Rolle, Klasse, Ziel und Ausgabeformat und verfeinern Sie mit Nachfragen. Geben Sie keine Namen, Noten oder Förderdaten identifizierbarer Schüler in ein Tool ein, das Ihre Schule nicht freigegeben hat.**
+- **Unterrichtsreihe:** „Plane eine Unterrichtsreihe mit 4 Stunden zu [Thema] für [Klasse]. Nenne je Stunde Ziel, eine Aktivität, eine Verständniskontrolle und das Material."
+- **Test:** „Schreibe 10 Multiple-Choice-Fragen zu [Thema] für [Klasse]: 4 leicht, 4 mittel, 2 schwer. Markiere die richtige Antwort und erkläre jede falsche."
+- **Leseniveau:** „Schreibe diesen Text auf Niveau Klasse [N] um. Behalte alle Fakten und Fachbegriffe."
+- **Elternschreiben:** „Entwirf eine freundliche Nachricht an Eltern (100 Wörter) zu [Anlass]. Keine Schülernamen."
+- **Nachfragen:** Teilen Sie große Aufgaben in Schritte und bitten Sie: „Kürzer", „Ergänze ein Beispiel" oder „Welche Aussagen sollte ich prüfen?"
+- **Kontext speichern:** Klassenstufe, Lehrplan und Stil in einem Projekt oder in den Anweisungen hinterlegen, ohne personenbezogene Schülerdaten.
+- **Eine systematische Übersicht von 2025 über 21 Studien berichtet Leistungszuwächse von 15 % bis 35 % mit KI-gestütztem Lernen; die Ergebnisse hängen von Kontext, Umsetzung und Fach ab.**
+- In der Harvard-Studie berichteten die Studierenden mit KI-Tutor von mehr Engagement und Motivation. Es war ein Kurs an einer Universität, übertragen Sie das Ergebnis also nicht auf jedes Fach und Alter.
+- Die Übersicht von Kwak (2025) betrachtet adaptive Lernplattformen und Tutorsysteme. Eine eigene, von Stanford geleitete Studie (2025) fand, dass Nutzungsdaten aus den ersten Stunden mit einem Tutorsystem spätere Testergebnisse etwa so gut vorhersagen wie ein Vortest.
+- **KI-Detektoren können von Menschen verfasste Texte als KI-generiert markieren, ein Detektorwert allein ist daher kein Beweis. In einer Studie von 2023 markierten sieben Detektoren im Schnitt 61 % von 91 Aufsätzen von Nicht-Muttersprachlern falsch, bei Aufsätzen von US-Achtklässlern lagen sie fast i
+- Akademische Integrität ist eine zentrale Herausforderung im KI-gestützten Unterricht. Die Nutzung ist weit verbreitet (86 % der Schüler in der CDT-Umfrage 2024–25), und die Regeln der Schulen unterscheiden sich.
+- **Falsch-positive Ergebnisse** – Studien fanden, dass Nicht-Muttersprachler deutlich häufiger markiert werden als Muttersprachler
+- **Mischtexte** – stark von Lernenden überarbeitete KI-Entwürfe sind schwerer zu erkennen
+- **Richtlinienlücke** – einige Hochschulen wechseln von pauschalen Verboten zu Offenlegungsregeln, nach denen Studierende KI-Hilfe angeben
+- Nicht-Muttersprachler wurden in der Forschung deutlich häufiger markiert. Beschuldigen Sie niemanden allein wegen eines Detektorwerts; sprechen Sie mit den Lernenden und prüfen Sie Entwürfe und Quellen.
+- Detektorergebnisse sind kein abschließender Beweis. Viele Einrichtungen verbinden menschliche Prüfung mit Regeln zur Offenlegung der KI-Nutzung.
+- **Die KI-Verordnung stuft KI, die über Zulassung entscheidet, Lernergebnisse bewertet, das Bildungsniveau einstuft oder Prüfungsbetrug überwacht, als „hochriskant" ein. Diese Pflichten gelten nach einer Änderung von 2026 ab dem 2. Dezember 2027.**
+- Anhang III der KI-Verordnung nennt diese Einsatzbereiche. Eine Schule, die ein solches System betreibt, ist „Betreiber". Ab dem 2. Dezember 2027 gehört dazu:
+- Menschliche Aufsicht über Hochrisiko-KI durch geschultes Personal
+- Aufbewahrung der Systemprotokolle, in der Regel mindestens sechs Monate
+- Information der Lernenden, wenn ein Hochrisiko-System über sie entscheidet oder mitentscheidet
+- Erklärung einer KI-gestützten Entscheidung, wenn Betroffene sie verlangen
+- Seit dem 2. Februar 2025 müssen Schulen, die KI einsetzen, Maßnahmen zur Förderung der KI-Kompetenz ihres Personals ergreifen (Artikel 4, 2026 geändert; ein bestimmtes Niveau wird nicht garantiert). Für Artikel 4 nennt Artikel 99 kein eigenes Bußgeld; andere Betreiberverstöße können bis zu 15 Millio
+- Die KI-Verordnung verbietet Emotionserkennung in Bildungseinrichtungen und am Arbeitsplatz, außer aus medizinischen oder Sicherheitsgründen. China verlangt seit dem 1. September 2025 die Kennzeichnung KI-generierter Inhalte. Japans Bildungsministerium (MEXT) hat seine Schulleitlinie zu generativer K
+- **Der Einsatz von KI in deutschen, österreichischen und schweizer Schulen und Bildungsinstitutionen erfordert sorgfältige Beachtung von DSGVO-Compliance, IT-Sicherheit (etwa nach dem BSI-Grundschutz) und Dokumentation für Schulbehörden. Voraussetzung sind klare Strukturen und Regeln.**
+- **DSGVO und Artikel 28:** Verarbeitet eine KI-Plattform (z. B. ChatGPT, Claude, Khanmigo) Schülerdaten im Auftrag der Schule, ist ein Auftragsverarbeitungsvertrag nötig. Prüfen Sie, ob der Anbieter ihn für Schulen anbietet. Lokale Lösungen (Ollama, LM Studio) verringern das Risiko, weil Daten auf ei
+- **BSI-Grundschutz:** Das BSI beschreibt mit dem IT-Grundschutz Maßnahmen für sichere IT-Systeme. Orientieren Sie sich bei Anmeldung, Verschlüsselung und Zugriffsrechten daran und dokumentieren Sie die Konfiguration Ihrer KI-Tools.
+- **Dokumentation:** Vorgaben unterscheiden sich je nach Land und Schulträger. Halten Sie KI-Einsätze bei Bewertungen, verwendete Prompts und Einstellungen sowie Schulungen fest.
+- **Lokale Modelle:** Für Schulen mit knappem Budget oder hohen Datenschutzanforderungen sind lokale Open-Source-Modelle (Ollama, LM Studio, llama.cpp) eine Option. Sie brauchen IT-Grundkenntnisse; die Verarbeitung bleibt auf eigenen Rechnern.
+- **Fünf Grundlagen für kleine und mittlere Schulen:** Schulung der Lehrkräfte, schriftliche Regeln zu erlaubten Aufgaben, Vertrag zur Auftragsverarbeitung mit den Anbietern, regelmäßige Prüfung der Ergebnisse und Information der Eltern.
+- **Diese sechs Fallstricke kosten Zeit und können rechtliche oder ethische Probleme schaffen – jeder lässt sich mit einem klaren Ablauf vermeiden.**
+- **Unstrukturierte Prompts für die Unterrichtsplanung:** „Erstelle eine Lektion über Photosynthese" liefert einen beliebigen Entwurf mit viel Nacharbeit. Nennen Sie immer Klassenstufe, Vorwissen, Zeitrahmen und Ausgabeformat.
+- **Sich auf KI-Detektoren verlassen:** Detektoren können Menschentexte markieren, besonders von Nicht-Muttersprachlern. Ein Wert ist Anlass zum Gespräch, kein Beweis.
+- **Pflichten aus dem EU AI Act ignorieren:** Die KI-Kompetenzpflicht (Artikel 4) gilt bereits; für bewertende oder über Zulassung entscheidende KI gelten die Hochrisiko-Pflichten ab dem 2. Dezember 2027.
+- **Hohe Zufälligkeit bei Fakten:** Wo Tool oder API die Temperatur einstellen lassen, wählen Sie für Fakten und Raster einen niedrigen Wert. Das verringert Schwankungen, verhindert aber keine Fehler, prüfen Sie also die Fakten.
+- Halten Sie fest, welches Tool Sie wofür und mit welchen Einstellungen genutzt haben. Das hilft, Prompts zu verbessern, und stützt die Dokumentationspflichten der KI-Verordnung.
+- **Diese fünf Schritte helfen, KI mit weniger Risiko für Lernen und akademische Integrität in den Unterricht zu bringen.**
+- Nach den bisherigen Studien ja, mit Grenzen. In einer randomisierten Harvard-Studie mit 194 Physikstudierenden lag der mittlere Lernzuwachs mit KI-Tutor mehr als doppelt so hoch wie im aktiven Unterricht, bei im Median 49 Minuten gegenüber 60 Minuten Unterricht. Eine Übersicht von 2025 über 21 Studi
+- Das hängt von der Aufgabe ab. Khanmigo ist für sokratische Nachhilfe gebaut und für Lehrkräfte kostenlos. MagicSchool deckt Lehreraufgaben wie Unterrichtspläne, Förderplan-Entwürfe und Elternschreiben ab. ChatGPT und Claude sind flexibel bei Materialentwürfen, Gemini Notebook antwortet aus hochgelad
+- In einer Gallup-Walton-Umfrage schätzten Lehrkräfte, die KI mindestens wöchentlich nutzen, ihre Ersparnis auf 5,9 Stunden pro Woche. Das ist eine Selbstauskunft. In derselben Umfrage sagten 64 % der KI nutzenden Lehrkräfte, ihre angepassten Materialien seien besser.
+- Ja, unter Bedingungen. KI, die Lernergebnisse bewertet, über Zulassung entscheidet oder Prüfungen überwacht, ist nach Anhang III hochriskant, mit Pflichten ab dem 2. Dezember 2027. Maßnahmen zur KI-Kompetenz (Artikel 4) gelten seit Februar 2025, und Emotionserkennung in Schulen ist verboten, außer a
+- Nein, nicht zuverlässig genug, um allein über einen Fall zu entscheiden. In einer Studie von 2023 markierten sieben Detektoren im Schnitt 61 % der Aufsätze von Nicht-Muttersprachlern falsch. Nutzen Sie einen Wert nur als ein Signal neben Entwürfen, Quellen und einem Gespräch.
+- Wo Tool oder API die Einstellung bieten, wählen Sie für sachliche Inhalte wie Raster und Lehrplanbezug einen niedrigen Wert und für Ideenfindung einen höheren. Viele Chat-Apps und manche neueren Modelle erlauben keine Einstellung. Eine niedrige Temperatur verringert Schwankungen, garantiert aber kei
+- Ja. Ein KI-Modell kann denselben Inhalt in Sekunden auf mehreren Leseniveaus umschreiben. Prompt: „Schreiben Sie diesen Abschnitt auf Niveau Klassenstufe [N] um. Bewahren Sie alle Fakten. Ersetzen Sie schwierige Wörter durch einfachere. Behalten Sie die Absatzstruktur bei." Prüfen Sie, dass nichts v
+- Artikel 4 der KI-Verordnung verlangt von Betreibern, also auch Schulen, Maßnahmen, die die KI-Kompetenz des mit KI arbeitenden Personals fördern, passend zu Vorwissen und Einsatz. Praktische Themen: typische Fehler des Tools, wann ein Mensch entscheiden muss und wie KI-gestützte Entscheidungen dokum
+- Khanmigo ist der KI-Tutor und Lehrassistent der Khan Academy. Er führt Lernende mit Fragen zur Lösung, statt sie vorzugeben. ChatGPT antwortet standardmäßig direkt, was schnell ist, aber die lernfördernde Eigenleistung verringern kann. Für Materialentwürfe der Lehrkraft ist ein Allzweckassistent fle
+- Legen Sie vier Dinge fest: (1) wofür KI erlaubt ist (Brainstorming, Übungsaufgaben, Feedbackentwürfe), (2) was offengelegt werden muss, (3) was verboten ist (Prüfungsantworten, Plagiate), (4) wie KI-Inhalte gekennzeichnet werden. Ergänzen Sie Regeln für Schülerdaten, prüfen Sie die Richtlinie halbjä
+- Ja. Verarbeiten KI-Tools an Ihrer Schule in der EU oder im EWR Schülerdaten, gilt die DSGVO. Handelt die Plattform als Auftragsverarbeiter, brauchen Sie nach Artikel 28 einen Auftragsverarbeitungsvertrag; fragen Sie den Anbieter. Lassen Sie Namen, Noten und Förderdaten weg. Lokale Modelle über Ollam
+- Ja, auch für kleinere Schulen. Browser-Tools wie ChatGPT, Claude oder Khanmigo brauchen keine eigene Server-Infrastruktur. Wichtig sind: Dokumentation der KI-Nutzung, kurze Schulungen zur Prompt-Struktur, ein datenschutzkonformer Umgang mit Schülerdaten (lokale Modelle als Option) und menschliche Ko
+- Welche KI-Tools sind für Lehrkräfte kostenlos?
+- Khanmigo ist für Lehrkräfte kostenlos (Familien zahlen 4 US-Dollar pro Monat oder 44 US-Dollar pro Jahr). MagicSchool hat einen Gratistarif, Plus kostet 8,33 US-Dollar pro Monat bei Jahreszahlung. OpenAI bietet „ChatGPT for Teachers" US-Lehrkräften nach Nachweis bis Juni 2028 kostenlos an.
+- **Die Zahlen in diesem Artikel stammen aus den folgenden Quellen: Studien, Umfragen, amtlichen Texten und Preisseiten der Anbieter.**
+- [Kestin & Miller, 2024. \"AI tutoring outperforms in-class active learning: an RCT\"](https://www.nature.com/articles/s41598-025-97652-6) — randomisierte kontrollierte Studie mit 194 Schülern; Effektstärke 0,73–1,3 SD
+- [Kwak, 2025. "The Effectiveness of AI-Driven Tools in Improving Student Learning Outcomes"](https://iacis.org/iis/2025/4_iis_2025_233-247.pdf) — systematische Überprüfung von 21 Studien; 15–35 % Leistungsgewinne
+- [Center for Democracy & Technology, 2025. "Hand in Hand"](https://cdt.org/insights/cdt-survey-research-finds-use-of-ai-in-k-12-schools-connected-to-negative-effects-on-students-including-their-real-life-relationships/) — KI-Nutzung von US-Lehrkräften und Schülern 2024–25
+- [Gallup–Walton Family Foundation, 2025](https://nextgeninsights.waltonfamilyfoundation.org/resources/how-ai-gives-teachers-time-back/) — selbst geschätzte Zeitersparnis bei wöchentlicher KI-Nutzung
+- [Liang et al., 2023. "GPT detectors are biased against non-native English writers"](https://arxiv.org/abs/2304.02819) — Falsch-Positive bei sieben KI-Detektoren
+- [EU AI Act, Article 4](https://artificialintelligenceact.eu/article/4/) — Pflicht zur KI-Kompetenz, geänderter Text
+- [EU AI Act, Article 113](https://artificialintelligenceact.eu/article/113/) — Anwendungstermine, darunter 2. Dezember 2027 für Anhang III
+- [Khanmigo](https://www.khanmigo.ai/pricing), [MagicSchool](https://www.magicschool.ai/pricing), [ChatGPT for Teachers](https://openai.com/index/chatgpt-for-teachers/) — Tarife und Preise
+- **Para enseñar bien con IA en 2026: usa un prompt estructurado de cinco componentes (rol, objetivo, contexto del alumnado, restricciones y formato de salida), elige la herramienta según la tarea (Khanmigo para tutoría, MagicSchool para planificar clases, Claude o ChatGPT para borradores), mantén baj
+- Estudio de Harvard: un tutor de IA más que duplicó la ganancia de aprendizaje. Khanmigo, MagicSchool, Claude, prompts para docentes y Reglamento de IA.
+- El 85 % del profesorado encuestado en EE. UU. usó IA en 2024–25. Harvard halló que un tutor de IA más que duplicó la ganancia mediana. Incluye el prompt docente de 5 partes y el Reglamento de IA.
+- Prompts de IA listos para copiar para docentes
+- #ready-ai-prompts-for-teachers
+- Ensayo de Harvard: un tutor de IA más que duplicó la ganancia mediana en un curso de física. Herramientas, prompt de 5 partes y obligaciones del Reglamento de IA.
+- Según los estudios disponibles, sí, con límites. Un ensayo aleatorizado de Harvard con 194 estudiantes de física halló que la ganancia mediana con un tutor de IA fue más del doble que en aprendizaje activo, con 49 minutos frente a una clase de 60. Una revisión de 2025 con 21 estudios informa mejoras
+- Depende de la tarea. Khanmigo está diseñado para tutoría socrática y es gratis para docentes. MagicSchool cubre tareas como planes de clase, borradores de adaptaciones y mensajes a familias. ChatGPT y Claude son flexibles para borradores, y Gemini Notebook responde a partir de documentos que subas.
+- En una encuesta Gallup-Walton, el profesorado que usa IA al menos cada semana estimó ahorrar 5,9 horas semanales. Es un dato autodeclarado. En la misma encuesta, el 64 % de quienes usan IA dijo que sus materiales adaptados son mejores.
+- Sí, con condiciones. La IA que evalúa resultados, decide admisiones o vigila exámenes es de alto riesgo (Anexo III), con obligaciones desde el 2 de diciembre de 2027. Las medidas de alfabetización en IA (art. 4) se aplican desde febrero de 2025 y el reconocimiento de emociones está prohibido en cent
+- No lo bastante como para decidir un caso por sí solo. En un estudio de 2023, siete detectores marcaron por error de media el 61 % de redacciones de no nativos. Usa la puntuación como una señal más, junto a borradores, fuentes y una conversación.
+- Si la herramienta o API lo permite, usa un valor bajo para contenidos factuales como rúbricas o currículo y uno más alto para lluvia de ideas. Muchas apps de chat y algunos modelos nuevos no permiten ajustarlo. Una temperatura baja reduce la variación, pero no garantiza los datos.
+- Sí. Un modelo de IA puede reescribir el mismo contenido en varios niveles de lectura en segundos. Prompt: «Reescribe este fragmento para un nivel de [curso]. Conserva todos los datos. Sustituye el vocabulario complejo por equivalentes simples. Mantén la estructura de párrafos». Comprueba que no se h
+- El artículo 4 del Reglamento de IA pide a los responsables del despliegue, incluidos los centros, medidas que fomenten la alfabetización en IA del personal que la usa, según sus conocimientos y el contexto. Temas prácticos: en qué falla la herramienta, cuándo decide una persona y cómo documentar. Gu
+- Khanmigo es el tutor y asistente docente de IA de Khan Academy. Guía al alumnado con preguntas en lugar de darle la respuesta. ChatGPT responde directamente por defecto, lo que es rápido pero puede reducir el esfuerzo que favorece el aprendizaje. Para borradores del profesorado, un asistente general
+- Define cuatro cosas: (1) para qué se permite la IA (lluvia de ideas, práctica, borradores de feedback), (2) qué exige declararlo, (3) usos prohibidos (respuestas de examen, plagio) y (4) cómo atribuir el contenido generado. Añade normas sobre datos del alumnado, revisa la política cada seis meses y 
+- ¿Qué herramientas de IA son gratuitas para docentes?
+- Khanmigo es gratis para docentes (las familias pagan 4 USD al mes o 44 USD al año). MagicSchool tiene plan gratuito y Plus cuesta 8,33 USD al mes con pago anual. OpenAI ofrece ChatGPT for Teachers gratis a docentes K–12 verificados de EE. UU. hasta junio de 2028.
+- ¿Pueden usar IA los centros pequeños sin mucho personal informático?
+- Sí. Las herramientas en el navegador no necesitan servidores propios. Empieza con una tarea, forma al personal, escribe las normas, revisa las condiciones de protección de datos del proveedor y no introduzcas nombres. Un modelo local mantiene los prompts en un ordenador del centro, pero requiere alg
+- Tutoría con preguntas socráticas. Gratis para docentes; familias 44 USD/año.
+- Planificación y gestión del aula. Plan gratuito.
+- Borradores flexibles de cualquier materia. Plan gratuito.
+- Análisis y redacción. Universidad y tareas complejas. Plan gratuito.
+- Respuestas basadas en tus materiales. Antes NotebookLM. Plan gratuito.
+- Análisis de documentos largos. Dirección y administración. Plan gratuito.
+- El 85 % del profesorado y el 86 % del alumnado encuestados en EE. UU. usaron IA en el curso 2024–25 (Center for Democracy & Technology)
+- El profesorado que usa IA cada semana estima ahorrar 5,9 horas semanales (encuesta Gallup-Walton); un prompt estructurado reduce las correcciones
+- Los detectores de IA pueden marcar textos humanos: en un estudio de 2023, siete detectores tuvieron un 61 % medio de falsos positivos en redacciones de no nativos
+- El Reglamento de IA pide fomentar la alfabetización en IA del personal (art. 4, desde febrero de 2025); las reglas de alto riesgo para IA evaluadora se aplican desde el 2 de diciembre de 2027
+- Una revisión sistemática de 2025 con 21 estudios informa mejoras del rendimiento del 15 % al 35 % con aprendizaje apoyado en IA, según contexto y materia
+- Los modelos actuales GPT-6, Claude 5.5 y Gemini 4 ofrecen ventanas de contexto de alrededor de 1 millón de tokens; en el aula la longitud rara vez decide
+- **Adopción docente:** el 85 % del profesorado encuestado en EE. UU. usó IA en el curso 2024–25
+- **Tiempo ahorrado:** quienes la usan cada semana estiman 5,9 horas semanales (Gallup-Walton, autodeclarado)
+- **Detección de IA:** los detectores pueden marcar textos humanos como IA, sobre todo de no nativos
+- **Reglamento de IA:** deber de alfabetización (art. 4); la IA evaluadora es de alto riesgo (Anexo III, desde el 2 de diciembre de 2027); el reconocimiento de emociones en centros está prohibido, salvo fines médicos o de seguridad
+- **Herramientas:** Khanmigo (tutoría), MagicSchool (clases), ChatGPT/Claude (contenido flexible), Gemini Notebook (investigación basada en fuentes)
+- **Las herramientas de enseñanza con IA cumplen cuatro funciones: tutoría personalizada, planificación de clases, retroalimentación automatizada y reducción de tareas administrativas; cada una requiere una herramienta y un prompt distintos.**
+- Los sistemas tutores inteligentes (ITS), la categoría de herramientas como Khanmigo, adaptan la dificultad, dan retroalimentación inmediata y guían con preguntas socráticas en vez de dar la respuesta. Los modelos de propósito general como ChatGPT (OpenAI) y Claude (Anthropic) redactan planes de clas
+- Khanmigo es el asistente docente de IA de Khan Academy. Guía al alumnado con preguntas socráticas y funciona con los cursos de Khan Academy. Es gratis para el profesorado; estudiantes y familias pagan 4 USD al mes o 44 USD al año (precios de EE. UU. a 13 de diciembre de 2026).
+- MagicSchool ofrece un amplio conjunto de herramientas docentes: planificación, plantillas, borradores de adaptaciones y mensajes a familias; su plan Plus cuesta 8,33 USD al mes con pago anual. ChatGPT es un asistente general flexible, y OpenAI ofrece ChatGPT for Teachers gratis a docentes K–12 verif
+- Ninguna herramienta lo hace todo. Una combinación habitual es una para tutoría (Khanmigo), otra para planificar (MagicSchool) y un asistente general para borradores.
+- Gratis docentes; familias 44 USD/año
+- Sí; Plus 8,33 USD/mes (anual)
+- [ChatGPT (OpenAI)](https://chatgpt.com)
+- Sí; plan docente de EE. UU. gratis
+- [Claude (Anthropic)](https://claude.ai)
+- [Gemini Notebook, antes NotebookLM (Google)](https://notebooklm.google.com)
+- Sí; más en planes de pago
+- [Gemini (Google)](https://gemini.google.com)
+- Datos, tiempos, currículo
+- Datos intactos, nivel adecuado
+- Ajustes de datos del alumnado
+- Para centros con requisitos estrictos de privacidad, en especial bajo el RGPD, los LLM locales con [Ollama](/es/local-llms/how-to-install-ollama) son una opción: los prompts se procesan en el ordenador del centro y no se envían a un proveedor en la nube. Un portátil con 16 GB de RAM puede ejecutar u
+- **Un prompt docente estructurado (curso, materia, objetivo, conocimientos previos, tiempo y formato) produce un borrador mucho más útil; uno sin estructura da un texto genérico que exige mucha revisión. Revisa siempre la salida antes de la clase.**
+- **Los prompts concretos y con contexto reducen las correcciones al planificar. La versión mala da un esquema genérico; la buena, un borrador estructurado para revisar y ajustar.**
+- Los cinco componentes son: (1) rol, (2) objetivo, (3) contexto del alumnado, (4) restricciones y (5) formato de salida. Usarlos todos reduce las correcciones.
+- Las grandes [ventanas de contexto](/es/prompt-engineering/context-windows-explained-why-ai-forgets) (alrededor de 1 millón de tokens en los modelos Claude y GPT-6 actuales) admiten todas las redacciones de una clase. Los lotes pequeños se revisan mejor. Quita los nombres antes de subir trabajos y us
+- ready-ai-prompts-for-teachers
+- Prompts de IA listos para copiar para docentes
+- **Indica rol, clase, objetivo y formato, y afina con preguntas de seguimiento. No pegues nombres, notas ni datos de necesidades educativas de alumnos identificables en una herramienta que el centro no haya aprobado.**
+- **Unidad didáctica:** «Planifica una unidad de 4 clases sobre [tema] para [curso]. Para cada clase indica objetivo, una actividad, una comprobación de comprensión y materiales».
+- **Test:** «Escribe 10 preguntas de opción múltiple sobre [tema] para [curso]: 4 fáciles, 4 medias y 2 difíciles. Marca la correcta y explica cada error».
+- **Nivel de lectura:** «Reescribe este texto para [curso]. Conserva todos los datos y términos clave».
+- **Mensaje a familias:** «Redacta una nota cordial de 100 palabras sobre [evento]. Sin nombres de alumnos».
+- **Seguimiento:** divide las tareas grandes y pide «Más corto», «Añade un ejemplo» o «¿Qué afirmaciones debo verificar?».
+- **Guarda el contexto:** deja nivel, currículo y estilo en un proyecto o instrucciones, sin datos personales del alumnado.
+- **Una revisión sistemática de 2025 con 21 estudios informa mejoras del rendimiento del 15 % al 35 % con aprendizaje apoyado en IA; los resultados dependen del contexto, la implantación y la materia.**
+- En el ensayo de Harvard, el alumnado con tutor de IA declaró más motivación y compromiso. Fue un curso en una universidad, así que no des por hecho el mismo resultado en toda materia o edad.
+- La revisión de Kwak (2025) abarca plataformas adaptativas y tutores. Un estudio aparte dirigido desde Stanford (2025) halló que los registros de las primeras horas con un tutor predicen notas posteriores casi tan bien como una prueba previa.
+- **Los detectores de IA pueden marcar como generado por IA un texto escrito por una persona, así que una puntuación no basta como prueba. En un estudio de 2023, siete detectores marcaron por error de media el 61 % de 91 redacciones de no nativos en inglés, y acertaron casi siempre con las de alumnado
+- La integridad académica es un reto central. El uso está muy extendido (86 % del alumnado en la encuesta de CDT de 2024–25) y las normas de cada centro sobre los usos permitidos difieren.
+- **Falsos positivos:** la investigación halló que quienes escriben en inglés como segunda lengua son marcados mucho más
+- **Texto híbrido:** los borradores de IA muy editados por el alumnado son más difíciles de detectar
+- **Vacío normativo:** algunas universidades pasan de prohibiciones totales a reglas de transparencia que piden citar la ayuda de la IA
+- La investigación muestra que los no nativos son marcados mucho más. No acuses a nadie solo por un detector; habla con el alumno y revisa borradores y fuentes.
+- Los resultados de un detector no son prueba definitiva. Muchas instituciones combinan la revisión humana con reglas que piden declarar el uso de IA.
+- **El Reglamento de IA trata como de «alto riesgo» la IA que decide admisiones, evalúa resultados de aprendizaje, asigna un nivel educativo o vigila trampas en exámenes. Tras una modificación de 2026, esas obligaciones se aplican desde el 2 de diciembre de 2027.**
+- El Anexo III del Reglamento de IA enumera estos usos. Un centro que opera un sistema así es «responsable del despliegue». Desde el 2 de diciembre de 2027 esto incluye:
+- Supervisión humana de la IA de alto riesgo por personal formado
+- Conservar los registros del sistema, en general al menos seis meses
+- Informar al alumnado cuando un sistema de alto riesgo decide o ayuda a decidir sobre él
+- Explicar una decisión asistida por IA cuando la persona afectada lo pida
+- Desde el 2 de febrero de 2025, los centros que usan IA deben tomar medidas para fomentar la alfabetización en IA de su personal (art. 4, modificado en 2026; no se garantiza un nivel concreto). El art. 99 no prevé una multa propia para el art. 4; otros incumplimientos pueden costar hasta 15 millones 
+- El Reglamento de IA prohíbe el reconocimiento de emociones en centros educativos y de trabajo, salvo fines médicos o de seguridad. China exige desde el 1 de septiembre de 2025 etiquetar los contenidos generados por IA. El Ministerio de Educación de Japón (MEXT) actualizó en diciembre de 2024 su guía
+- **España (LOPDGDD y RGPD):** si una plataforma de IA trata datos del alumnado por encargo del centro, hace falta un contrato de encargado del tratamiento (art. 28 RGPD). Comprueba que el proveedor lo ofrezca a centros y consulta la orientación de la AEPD. Las soluciones locales (Ollama, LM Studio) r
+- **Latinoamérica:** las normas varían por país. Brasil tiene la LGPD, Colombia la Ley 1581, México su ley federal de protección de datos y Argentina la Ley 25.326. Consulta la normativa local y las reglas de consentimiento antes de tratar datos de menores con herramientas de IA.
+- **Documentación:** los requisitos cambian según el país y la administración educativa. Registra los usos de IA en evaluaciones, los prompts, los ajustes y la formación.
+- **Estos seis errores cuestan tiempo y pueden crear problemas legales o éticos; todos se evitan con un proceso claro.**
+- **Prompts sin estructura al planificar:** «Haz una clase sobre la fotosíntesis» da un borrador genérico que requiere mucha edición. Indica siempre curso, conocimientos previos, tiempo y formato.
+- **Fiarse en exceso de los detectores de IA:** pueden marcar textos humanos, sobre todo de no nativos. Una puntuación es motivo de conversación, no una prueba.
+- **Ignorar el Reglamento de IA en centros de la UE:** la alfabetización del personal (art. 4) ya se aplica; las obligaciones de alto riesgo para IA que evalúa o decide admisiones, desde el 2 de diciembre de 2027.
+- **Demasiada aleatoriedad en contenidos factuales:** si la herramienta o API permite fijar la temperatura, usa un valor bajo para datos y rúbricas. Reduce la variación pero no elimina errores, así que comprueba los datos.
+- Anota qué herramienta usaste, para qué tarea y con qué ajustes. Ayuda a mejorar tus prompts y apoya los deberes de registro del Reglamento de IA.
+- [Extraer y resumir](/es/prompt-engineering/extract-and-summarise) — técnicas de comprensión lectora y análisis de documentos con IA en el aula
+- **Estos cinco pasos ayudan a incorporar la IA con menos riesgo para el aprendizaje y la integridad académica.**
+- Según los estudios disponibles, sí, con límites. Un ensayo aleatorizado de Harvard con 194 estudiantes de física halló que la ganancia mediana con un tutor de IA fue más del doble que en aprendizaje activo, con 49 minutos frente a una clase de 60. Una revisión de 2025 con 21 estudios informa mejoras
+- Depende de la tarea. Khanmigo está diseñado para tutoría socrática y es gratis para docentes. MagicSchool cubre tareas como planes de clase, borradores de adaptaciones y mensajes a familias. ChatGPT y Claude son flexibles para borradores, y Gemini Notebook responde a partir de documentos que subas.
+- En una encuesta Gallup-Walton, el profesorado que usa IA al menos cada semana estimó ahorrar 5,9 horas semanales. Es un dato autodeclarado. En la misma encuesta, el 64 % de quienes usan IA dijo que sus materiales adaptados son mejores.
+- Sí, con condiciones. La IA que evalúa resultados, decide admisiones o vigila exámenes es de alto riesgo (Anexo III), con obligaciones desde el 2 de diciembre de 2027. Las medidas de alfabetización en IA (art. 4) se aplican desde febrero de 2025 y el reconocimiento de emociones está prohibido en cent
+- No lo bastante como para decidir un caso por sí solo. En un estudio de 2023, siete detectores marcaron por error de media el 61 % de redacciones de no nativos. Usa la puntuación como una señal más, junto a borradores, fuentes y una conversación.
+- Si la herramienta o API lo permite, usa un valor bajo para contenidos factuales como rúbricas o currículo y uno más alto para lluvia de ideas. Muchas apps de chat y algunos modelos nuevos no permiten ajustarlo. Una temperatura baja reduce la variación, pero no garantiza los datos.
+- Sí. Un modelo de IA puede reescribir el mismo contenido en varios niveles de lectura en segundos. Prompt: «Reescribe este fragmento para un nivel de [curso]. Conserva todos los datos. Sustituye el vocabulario complejo por equivalentes simples. Mantén la estructura de párrafos». Comprueba que no se h
+- El artículo 4 del Reglamento de IA pide a los responsables del despliegue, incluidos los centros, medidas que fomenten la alfabetización en IA del personal que la usa, según sus conocimientos y el contexto. Temas prácticos: en qué falla la herramienta, cuándo decide una persona y cómo documentar. Gu
+- Khanmigo es el tutor y asistente docente de IA de Khan Academy. Guía al alumnado con preguntas en lugar de darle la respuesta. ChatGPT responde directamente por defecto, lo que es rápido pero puede reducir el esfuerzo que favorece el aprendizaje. Para borradores del profesorado, un asistente general
+- Define cuatro cosas: (1) para qué se permite la IA (lluvia de ideas, práctica, borradores de feedback), (2) qué exige declararlo, (3) usos prohibidos (respuestas de examen, plagio) y (4) cómo atribuir el contenido generado. Añade normas sobre datos del alumnado, revisa la política cada seis meses y 
+- ¿Qué herramientas de IA son gratuitas para docentes?
+- Khanmigo es gratis para docentes (las familias pagan 4 USD al mes o 44 USD al año). MagicSchool tiene plan gratuito y Plus cuesta 8,33 USD al mes con pago anual. OpenAI ofrece ChatGPT for Teachers gratis a docentes K–12 verificados de EE. UU. hasta junio de 2028.
+- ¿Pueden usar IA los centros pequeños sin mucho personal informático?
+- Sí. Las herramientas en el navegador no necesitan servidores propios. Empieza con una tarea, forma al personal, escribe las normas, revisa las condiciones de protección de datos del proveedor y no introduzcas nombres. Un modelo local mantiene los prompts en un ordenador del centro, pero requiere alg
+- **Las cifras de este artículo proceden de las fuentes siguientes: estudios, encuestas, textos oficiales y páginas de precios.**
+- [Kwak, 2025. "The Effectiveness of AI-Driven Tools in Improving Student Learning Outcomes"](https://iacis.org/iis/2025/4_iis_2025_233-247.pdf) — revisión sistemática de 21 estudios; ganancias de rendimiento del 15–35 %
+- [Center for Democracy & Technology, 2025. "Hand in Hand"](https://cdt.org/insights/cdt-survey-research-finds-use-of-ai-in-k-12-schools-connected-to-negative-effects-on-students-including-their-real-life-relationships/) — uso de IA por profesorado y alumnado de EE. UU. en 2024–25
+- [Gallup–Walton Family Foundation, 2025](https://nextgeninsights.waltonfamilyfoundation.org/resources/how-ai-gives-teachers-time-back/) — tiempo ahorrado según docentes que usan IA cada semana
+- [Liang et al., 2023. "GPT detectors are biased against non-native English writers"](https://arxiv.org/abs/2304.02819) — falsos positivos de siete detectores
+- [EU AI Act, Article 4](https://artificialintelligenceact.eu/article/4/) — deber de alfabetización en IA, texto modificado
+- [EU AI Act, Article 113](https://artificialintelligenceact.eu/article/113/) — fechas de aplicación, incluido el 2 de diciembre de 2027 para el Anexo III
+- [Khanmigo](https://www.khanmigo.ai/pricing), [MagicSchool](https://www.magicschool.ai/pricing), [ChatGPT for Teachers](https://openai.com/index/chatgpt-for-teachers/) — planes y precios
+- التدريس بالذكاء الاصطناعي في ⁨2026⁩: دراسة هارفارد تُظهر مضاعفة التعلم — الأدوات والبرومبتات ودليل قانون الذكاء الاصطناعي الأوروبي
+- **للتدريس الفعّال بالذكاء الاصطناعي في 2026: استخدم برومبتاً منظماً من خمسة مكونات (الدور والهدف وسياق الطلاب والقيود وصيغة المخرج)، واختر الأداة حسب المهمة (Khanmigo للتدريس الفردي، وMagicSchool لتخطيط الدروس، وClaude أو ChatGPT للمسودات)، وأبقِ درجة الحرارة منخفضة في المحتوى الحقائقي إن أتاحت أدات
+- التدريس بالذكاء الاصطناعي ⁨2026⁩: مضاعفة التعلم
+- دراسة هارفارد: معلّم بالذكاء الاصطناعي ضاعف مكسب التعلم وأكثر. Khanmigo وMagicSchool وClaude وبرومبتات للمعلمين وقانون الذكاء الاصطناعي الأوروبي.
+- استخدم 85% من المعلمين الأمريكيين المشمولين بالاستطلاع الذكاء الاصطناعي في 2024–25. وجدت تجربة هارفارد أن مكسب التعلم تضاعف وأكثر. مع إطار البرومبت من 5 أجزاء وقانون الاتحاد الأوروبي.
+- برومبتات ذكاء اصطناعي جاهزة للنسخ للمعلمين
+- #ready-ai-prompts-for-teachers
+- التدريس بالذكاء الاصطناعي في ⁨2026⁩: دراسة هارفارد تُظهر مضاعفة التعلم — الأدوات والبرومبتات ودليل قانون الذكاء الاصطناعي الأوروبي
+- تجربة هارفارد: ضاعف معلّم بالذكاء الاصطناعي وسيط مكسب التعلم وأكثر في مقرر فيزياء. أدوات للمعلمين وبرومبت من 5 أجزاء والتزامات قانون الذكاء الاصطناعي.
+- نعم بحسب الدراسات المتاحة، مع حدود. وجدت تجربة هارفارد العشوائية على 194 طالب فيزياء أن وسيط المكسب مع معلّم بالذكاء الاصطناعي أكثر من ضعف التعلم النشط، بوسيط 49 دقيقة مقابل حصة 60 دقيقة. وتفيد مراجعة 2025 لـ21 دراسة بتحسن بين 15% و35%.
+- يعتمد على المهمة. Khanmigo مصمم للتدريس السقراطي ومجاني للمعلمين. ويغطي MagicSchool خطط الدروس ومسودات الدعم الفردي ورسائل أولياء الأمور. وChatGPT وClaude مرنان للمسودات، ويجيب Gemini Notebook من المستندات التي ترفعها.
+- في استطلاع Gallup–Walton قدّر المعلمون المستخدمون أسبوعياً توفير 5.9 ساعات أسبوعياً. وهو تقدير ذاتي. وفي الاستطلاع نفسه قال 64% من المستخدمين إن موادهم المعدّلة أصبحت أفضل.
+- نعم بشروط. أنظمة تقييم التعلم أو القبول أو مراقبة الاختبارات عالية المخاطر (الملحق الثالث) والتزاماتها من 2 ديسمبر 2027. تسري تدابير الكفاءة (المادة 4) منذ فبراير 2025، والتعرف على المشاعر في المدارس محظور إلا لأغراض طبية أو للسلامة. وتنطبق GDPR على بيانات الطلاب.
+- ليس بما يكفي للحكم وحده. في دراسة 2023 صنّفت سبعة كواشف خطأً في المتوسط 61% من مقالات غير الناطقين بالإنجليزية. اعتبر الدرجة إشارة واحدة إلى جانب المسودات والمصادر وحوار مع الطالب.
+- إن أتاحت الأداة أو الواجهة ذلك، فاختر قيمة منخفضة للمحتوى الحقائقي كالمعايير والمنهج وأعلى للعصف الذهني. كثير من تطبيقات المحادثة وبعض النماذج الأحدث لا تتيح ضبطها. القيمة المنخفضة تقلل التباين ولا تضمن الحقائق.
+- نعم. يستطيع النموذج إعادة كتابة المحتوى نفسه بعدة مستويات قراءة خلال ثوانٍ. البرومبت: «أعد كتابة هذا النص لمستوى الصف [N]. احتفظ بكل الحقائق، واستبدل المفردات الصعبة بأبسط، وحافظ على بنية الفقرات». تحقق من عدم ضياع شيء.
+- تطلب المادة 4 من الناشرين، ومنهم المدارس، تدابير تدعم كفاءة الموظفين المتعاملين مع الذكاء الاصطناعي بما يناسب معرفتهم والسياق. مواضيع عملية: كيف تخطئ الأداة، ومتى يقرر الإنسان، وكيف يُوثَّق القرار. احتفظ بسجل للتدريب.
+- Khanmigo معلّم ومساعد من Khan Academy يوجّه بالأسئلة بدل تقديم الإجابة. يجيب ChatGPT مباشرة افتراضياً، وهذا سريع لكنه قد يقلل الجهد الداعم للتعلم. ولمسودات المعلم يكون المساعد العام أكثر مرونة.
+- حدد أربعة أمور: (1) المهام المسموحة (العصف الذهني والتمارين وملاحظات المسودات)، (2) ما يجب الإفصاح عنه، (3) المحظور (إجابات الاختبارات والانتحال)، (4) كيفية نسبة المحتوى المولّد. أضف قواعد بيانات الطلاب، وراجع السياسة كل ستة أشهر، وفي الاتحاد الأوروبي غطّ المادة 4 والملحق الثالث.
+- ما أدوات الذكاء الاصطناعي المجانية للمعلمين؟
+- Khanmigo مجاني للمعلمين (تدفع الأسر 4 دولارات شهرياً أو 44 دولاراً سنوياً). ولدى MagicSchool خطة مجانية وPlus بـ8.33 دولارات شهرياً عند الدفع السنوي. وتقدم OpenAI خدمة ChatGPT for Teachers مجاناً لمعلمي K–12 الموثقين في الولايات المتحدة حتى يونيو 2028.
+- هل تستطيع المدارس الصغيرة قليلة الدعم التقني استخدام الذكاء الاصطناعي؟
+- نعم. أدوات المتصفح لا تحتاج خوادم خاصة. ابدأ بمهمة واحدة، ودرّب الموظفين، واكتب القواعد، وتحقق من شروط حماية البيانات لدى المزود، ولا تدخل أسماء الطلاب. النموذج المحلي يبقي البرومبتات على حاسوب المدرسة لكنه يتطلب بعض المهارة.
+- تدريس بأسئلة سقراطية. مجاني للمعلمين؛ الأسر 44 دولاراً سنوياً.
+- تخطيط الدروس وإدارة الصف. خطة مجانية.
+- مسودات مرنة لكل المواد. خطة مجانية.
+- تحليل وكتابة للتعليم العالي والمهام المعقدة. خطة مجانية.
+- إجابات مبنية على موادك. سابقاً NotebookLM. خطة مجانية.
+- تحليل المستندات الطويلة للإدارات التعليمية. خطة مجانية.
+- حقّق المعلّم الخصوصي القائم على الذكاء الاصطناعي مكاسب تعليمية تفوق ضعف تلك التي تحققت في فصول التعلم النشط في التجربة العشوائية المحكومة من هارفارد 2024 (194 طالباً؛ حجم التأثير 0.73–1.3 انحراف معياري) في وقت تعلم أقل بـ18٪
+- استخدم الذكاء الاصطناعي 85% من المعلمين و86% من الطلاب المشمولين بالاستطلاع في الولايات المتحدة عام 2024–25 (Center for Democracy & Technology)
+- يقدّر المعلمون المستخدمون أسبوعياً توفير 5.9 ساعات أسبوعياً (Gallup–Walton)؛ والبرومبت المنظم يقلل إعادة العمل
+- قد تصنّف أدوات كشف الذكاء الاصطناعي كتابة بشرية خطأً: في دراسة 2023 بلغ متوسط الإيجابيات الكاذبة لسبعة كواشف 61% في مقالات غير الناطقين بالإنجليزية
+- يطلب قانون الذكاء الاصطناعي الأوروبي دعم كفاءة الموظفين (المادة 4 منذ فبراير 2025)؛ وتسري قواعد المخاطر العالية على أنظمة تقييم المتعلمين من 2 ديسمبر 2027
+- تفيد مراجعة منهجية عام 2025 لـ21 دراسة بتحسن الأداء بين 15% و35% مع التعلم المدعوم بالذكاء الاصطناعي، حسب السياق والمادة
+- توفر نماذج GPT-6 وClaude 5.5 وGemini 4 الحالية نوافذ سياق تقارب مليون رمز، لذا نادراً ما يحسم الطول الاختيار في العمل المدرسي
+- **استخدام المعلمين:** 85% من المعلمين الأمريكيين المشمولين بالاستطلاع استخدموه في 2024–25
+- **توفير الوقت:** يقدّر المستخدمون أسبوعياً 5.9 ساعات أسبوعياً (Gallup–Walton، تقدير ذاتي)
+- **مشكلة الكشف:** قد تصنّف الكواشف نصاً بشرياً على أنه آلي، خاصة لغير الناطقين بالإنجليزية
+- **القانون الأوروبي:** التزام بدعم الكفاءة (المادة 4)؛ أنظمة التقييم عالية المخاطر (الملحق الثالث من 2 ديسمبر 2027)؛ التعرف على المشاعر في المدارس محظور إلا لأغراض طبية أو للسلامة
+- **الأدوات:** Khanmigo (تدريس فردي)، MagicSchool (خطط دروس)، ChatGPT/Claude (محتوى مرن)، Gemini Notebook (بحث مبني على المصادر)
+- **تؤدي أدوات التدريس بالذكاء الاصطناعي أربع وظائف: التدريس الفردي وتخطيط الدروس والتغذية الراجعة الآلية وتقليل المهام الإدارية، ولكل منها أداة وبرومبت مختلفان.**
+- أنظمة التدريس الذكية (ITS)، وهي فئة أدوات مثل Khanmigo، تكيّف مستوى الصعوبة وتقدم تغذية راجعة فورية وتوجّه الطالب بأسئلة سقراطية بدل إعطائه الإجابة. أما النماذج العامة مثل ChatGPT (OpenAI) وClaude (Anthropic) فتكتب مسودات خطط الدروس ومعايير التقييم والمواد المتمايزة. وتساعد الأدوات الإدارية في الحضو
+- Khanmigo هو مساعد التدريس بالذكاء الاصطناعي من Khan Academy. يوجّه الطلاب بأسئلة سقراطية ويعمل مع دورات Khan Academy. وهو مجاني للمعلمين، ويدفع المتعلمون والأسر 4 دولارات شهرياً أو 44 دولاراً سنوياً (أسعار الولايات المتحدة في 13 ديسمبر 2026).
+- يقدم MagicSchool مجموعة أدوات واسعة للمعلمين: تخطيط الدروس والقوالب ومسودات خطط الدعم الفردي ورسائل أولياء الأمور؛ وخطة Plus بسعر 8.33 دولارات شهرياً عند الدفع السنوي. وChatGPT مساعد عام مرن، وتقدم OpenAI خدمة ChatGPT for Teachers مجاناً لمعلمي K–12 الموثقين في الولايات المتحدة حتى يونيو 2028. وكلاه
+- لا توجد أداة تفعل كل شيء. من الشائع استخدام أداة للتدريس الفردي (Khanmigo) وأخرى للتخطيط (MagicSchool) ومساعد عام للمسودات.
+- مجاني للمعلمين؛ الأسر 44$ سنوياً
+- نعم؛ Plus بـ8.33$ شهرياً (سنوياً)
+- [ChatGPT (OpenAI)](https://chatgpt.com)
+- نعم؛ خطة المعلمين الأمريكيين مجانية
+- [Claude (Anthropic)](https://claude.ai)
+- [Gemini Notebook، سابقاً NotebookLM (Google)](https://notebooklm.google.com)
+- نعم؛ المزيد في الخطط المدفوعة
+- [Gemini (Google)](https://gemini.google.com)
+- بقاء الحقائق وملاءمة المستوى
+- الأسماء والنبرة والتواريخ
+- للمدارس ذات متطلبات خصوصية صارمة، خاصة الخاضعة للائحة GDPR، تُعد النماذج المحلية عبر [Ollama](/ar/local-llms/how-to-install-ollama) خياراً: تُعالَج البرومبتات على حاسوب المدرسة بدل إرسالها إلى مزود سحابي. يمكن لحاسوب محمول بذاكرة 16 غيغابايت تشغيل نموذج من فئة 8B مثل Qwen3 8B لمسودات الدروس والتغذية
+- **البرومبت المنظم (الصف والمادة والهدف والمعرفة السابقة والوقت وصيغة المخرج) يعطي مسودة أقرب بكثير للاستخدام؛ والبرومبت غير المنظم يعطي نصاً عاماً يحتاج تعديلاً كبيراً. راجع كل مخرج قبل الحصة.**
+- **البرومبتات المحددة الغنية بالسياق تقلل إعادة العمل. النسخة السيئة تعطي مخططاً عاماً، والجيدة تعطي مسودة منظمة تراجعها وتعدلها.**
+- المكونات الخمسة: (1) الدور، (2) الهدف، (3) سياق الطلاب، (4) القيود، (5) صيغة المخرج. استخدامها كلها يقلل إعادة العمل.
+- تستوعب [نوافذ السياق](/ar/prompt-engineering/context-windows-explained-why-ai-forgets) الكبيرة (نحو مليون رمز في نماذج Claude وGPT-6 الحالية) مقالات صف كامل. والدفعات الصغيرة أسهل في المراجعة. احذف الأسماء قبل الرفع واستخدم الأدوات المعتمدة من المدرسة فقط.
+- ready-ai-prompts-for-teachers
+- برومبتات ذكاء اصطناعي جاهزة للنسخ للمعلمين
+- **حدّد الدور والصف والهدف وصيغة المخرج ثم حسّن بأسئلة متابعة. لا تلصق أسماء طلاب يمكن التعرف عليهم أو درجاتهم أو سجلات دعمهم في أداة لم تعتمدها المدرسة.**
+- **خطة وحدة:** «خطط وحدة من 4 حصص عن [الموضوع] للصف [الصف]. لكل حصة: الهدف ونشاط واحد وتحقق من الفهم والمواد».
+- **اختبار:** «اكتب 10 أسئلة اختيار من متعدد عن [الموضوع] للصف [الصف]: 4 سهلة و4 متوسطة و2 صعبة. حدد الصحيح واشرح كل خطأ».
+- **مستوى القراءة:** «أعد كتابة هذا النص لمستوى الصف [N] مع الحفاظ على الحقائق والمصطلحات».
+- **رسالة لأولياء الأمور:** «اكتب رسالة ودية من 100 كلمة عن [الحدث] دون أسماء طلاب».
+- **المتابعة:** قسّم المهام الكبيرة واسأل «اختصر» أو «أضف مثالاً» أو «ما الادعاءات التي يجب التحقق منها؟».
+- **احفظ السياق:** المستوى والمنهج والأسلوب في مشروع أو تعليمات مخصصة دون بيانات شخصية.
+- **تفيد مراجعة منهجية عام 2025 لـ21 دراسة بتحسن الأداء بين 15% و35% مع التعلم المدعوم بالذكاء الاصطناعي، وتتوقف النتائج على السياق والتطبيق والمادة.**
+- أفاد الطلاب في تجربة هارفارد بدافعية وتفاعل أعلى مع المعلّم الآلي. كانت مقرراً واحداً في جامعة واحدة، فلا تفترض النتيجة نفسها لكل مادة وعمر.
+- تشمل مراجعة Kwak (2025) المنصات التكيفية وأنظمة التدريس. ووجدت دراسة منفصلة بقيادة ستانفورد (2025) أن سجلات الساعات الأولى مع أداة تدريس تتنبأ بالنتائج اللاحقة بقدر دقة اختبار قبلي تقريباً.
+- **قد تصنّف أدوات الكشف نصاً بشرياً على أنه مولّد آلياً، لذا لا تكفي الدرجة وحدها دليلاً. في دراسة 2023 صنّفت سبعة كواشف خطأً في المتوسط 61% من 91 مقالاً لغير الناطقين بالإنجليزية، وكانت شبه دقيقة في مقالات طلاب الصف الثامن الأمريكيين.**
+- النزاهة الأكاديمية تحدٍّ محوري. الاستخدام واسع (86% من الطلاب في استطلاع CDT لعام 2024–25) وتختلف قواعد المدارس بشأن المسموح.
+- **الإيجابيات الكاذبة** — وجدت الأبحاث أن غير الناطقين بالإنجليزية يُصنَّفون أكثر بكثير
+- **النص المختلط** — المسودات الآلية التي يعدلها الطلاب كثيراً أصعب في الكشف
+- **فجوة السياسات** — تنتقل بعض الجامعات من الحظر الكامل إلى قواعد إفصاح تطلب من الطلاب ذكر مساعدة الذكاء الاصطناعي
+- أظهرت الأبحاث أن غير الناطقين بالإنجليزية يُصنَّفون بمعدل أعلى بكثير. لا تتهم طالباً بناءً على الكاشف وحده؛ تحدث معه وراجع المسودات والمصادر.
+- نتائج الكواشف ليست دليلاً نهائياً. وتجمع مؤسسات كثيرة بين المراجعة البشرية وقواعد الإفصاح عن استخدام الذكاء الاصطناعي.
+- **يعدّ قانون الذكاء الاصطناعي الأوروبي «عالي المخاطر» كل نظام يقرر القبول أو يقيّم نواتج التعلم أو يحدد المستوى التعليمي أو يراقب الغش في الاختبارات. وبعد تعديل 2026 تسري هذه الالتزامات من 2 ديسمبر 2027.**
+- يسرد الملحق الثالث هذه الاستخدامات. والمدرسة التي تشغّل نظاماً كهذا هي «ناشِر» (deployer). ومن 2 ديسمبر 2027 يشمل ذلك:
+- إشراف بشري على الأنظمة عالية المخاطر من موظفين مدرَّبين
+- حفظ سجلات النظام، عادةً لستة أشهر على الأقل
+- إبلاغ الطلاب عندما يتخذ نظام عالي المخاطر قراراً بشأنهم أو يساعد فيه
+- تقديم تفسير للقرار المدعوم بالذكاء الاصطناعي عند طلب المعني
+- منذ 2 فبراير 2025 على المدارس التي تستخدم الذكاء الاصطناعي اتخاذ تدابير لدعم كفاءة موظفيها (المادة 4 المعدلة في 2026؛ دون ضمان مستوى محدد). لا تنص المادة 99 على غرامة خاصة بالمادة 4، وقد تبلغ مخالفات الناشر الأخرى 15 مليون يورو أو 3% من حجم الأعمال. هذا ليس استشارة قانونية.
+- يحظر القانون الأوروبي التعرف على المشاعر في التعليم وأماكن العمل، إلا لأسباب طبية أو للسلامة. وتشترط الصين منذ 1 سبتمبر 2025 وسم المحتوى المولّد بالذكاء الاصطناعي. وحدّثت وزارة التعليم اليابانية (MEXT) إرشاداتها المدرسية في ديسمبر 2024: لا تحظر الاستخدام ولا تفرضه، وتؤكد السلامة وحماية البيانات وحقو
+- **دول مجلس التعاون الخليجي:** لدى الإمارات والسعودية وقطر أطر لحماية البيانات والذكاء الاصطناعي. تحقق من قانون حماية البيانات وتوجيهات وزارة التعليم في بلدك، ومن مكان معالجة البيانات لدى المزود.
+- **مصر والمغرب وشمال أفريقيا:** اللوائح تتطور. تحقق من المتطلبات المحلية لمعالجة بيانات الطلاب. وعند الشك يمكن للنماذج المحلية (Ollama وLM Studio) معالجة البيانات على أجهزة المدرسة.
+- **التوثيق:** تختلف المتطلبات بين البلدان والإدارات. سجّل استخدامات الذكاء الاصطناعي في التقييم والبرومبتات والإعدادات والتدريب.
+- **هذه الأخطاء الستة تهدر الوقت وقد تسبب مشكلات قانونية أو أخلاقية، ويمكن تجنب كل منها بخطوات واضحة.**
+- **برومبتات غير منظمة لتخطيط الدروس:** «أعدّ درساً عن التمثيل الضوئي» يعطي مسودة عامة تحتاج تعديلاً كبيراً. حدد دائماً الصف والمعرفة السابقة والوقت وصيغة المخرج.
+- **الاعتماد المفرط على كواشف الذكاء الاصطناعي:** قد تصنّف نصاً بشرياً، خاصة لغير الناطقين بالإنجليزية. الدرجة مدخل للحوار لا دليل.
+- **تجاهل القانون الأوروبي في مدارس الاتحاد:** التزام الكفاءة (المادة 4) سارٍ الآن، والتزامات المخاطر العالية لأنظمة التقييم أو القبول من 2 ديسمبر 2027.
+- **عشوائية عالية في المحتوى الحقائقي:** إن أتاحت الأداة أو الواجهة ضبط درجة الحرارة فاختر قيمة منخفضة للحقائق والمعايير. تقلل التباين ولا تزيل الأخطاء، فتحقق.
+- دوّن الأداة والمهمة والإعدادات المستخدمة. يساعد ذلك على تحسين البرومبتات ويدعم التزامات التوثيق في القانون.
+- [الاستخلاص والتلخيص](/ar/prompt-engineering/extract-and-summarise) — تقنيات لفهم النصوص وتحليل المستندات بمساعدة الذكاء الاصطناعي داخل الصف
+- **تساعد هذه الخطوات الخمس على إدخال الذكاء الاصطناعي بمخاطر أقل على التعلم والنزاهة الأكاديمية.**
+- نعم بحسب الدراسات المتاحة، مع حدود. وجدت تجربة هارفارد العشوائية على 194 طالب فيزياء أن وسيط المكسب مع معلّم بالذكاء الاصطناعي أكثر من ضعف التعلم النشط، بوسيط 49 دقيقة مقابل حصة 60 دقيقة. وتفيد مراجعة 2025 لـ21 دراسة بتحسن بين 15% و35%.
+- يعتمد على المهمة. Khanmigo مصمم للتدريس السقراطي ومجاني للمعلمين. ويغطي MagicSchool خطط الدروس ومسودات الدعم الفردي ورسائل أولياء الأمور. وChatGPT وClaude مرنان للمسودات، ويجيب Gemini Notebook من المستندات التي ترفعها.
+- في استطلاع Gallup–Walton قدّر المعلمون المستخدمون أسبوعياً توفير 5.9 ساعات أسبوعياً. وهو تقدير ذاتي. وفي الاستطلاع نفسه قال 64% من المستخدمين إن موادهم المعدّلة أصبحت أفضل.
+- نعم بشروط. أنظمة تقييم التعلم أو القبول أو مراقبة الاختبارات عالية المخاطر (الملحق الثالث) والتزاماتها من 2 ديسمبر 2027. تسري تدابير الكفاءة (المادة 4) منذ فبراير 2025، والتعرف على المشاعر في المدارس محظور إلا لأغراض طبية أو للسلامة. وتنطبق GDPR على بيانات الطلاب.
+- ليس بما يكفي للحكم وحده. في دراسة 2023 صنّفت سبعة كواشف خطأً في المتوسط 61% من مقالات غير الناطقين بالإنجليزية. اعتبر الدرجة إشارة واحدة إلى جانب المسودات والمصادر وحوار مع الطالب.
+- إن أتاحت الأداة أو الواجهة ذلك، فاختر قيمة منخفضة للمحتوى الحقائقي كالمعايير والمنهج وأعلى للعصف الذهني. كثير من تطبيقات المحادثة وبعض النماذج الأحدث لا تتيح ضبطها. القيمة المنخفضة تقلل التباين ولا تضمن الحقائق.
+- نعم. يستطيع النموذج إعادة كتابة المحتوى نفسه بعدة مستويات قراءة خلال ثوانٍ. البرومبت: «أعد كتابة هذا النص لمستوى الصف [N]. احتفظ بكل الحقائق، واستبدل المفردات الصعبة بأبسط، وحافظ على بنية الفقرات». تحقق من عدم ضياع شيء.
+- تطلب المادة 4 من الناشرين، ومنهم المدارس، تدابير تدعم كفاءة الموظفين المتعاملين مع الذكاء الاصطناعي بما يناسب معرفتهم والسياق. مواضيع عملية: كيف تخطئ الأداة، ومتى يقرر الإنسان، وكيف يُوثَّق القرار. احتفظ بسجل للتدريب.
+- Khanmigo معلّم ومساعد من Khan Academy يوجّه بالأسئلة بدل تقديم الإجابة. يجيب ChatGPT مباشرة افتراضياً، وهذا سريع لكنه قد يقلل الجهد الداعم للتعلم. ولمسودات المعلم يكون المساعد العام أكثر مرونة.
+- حدد أربعة أمور: (1) المهام المسموحة (العصف الذهني والتمارين وملاحظات المسودات)، (2) ما يجب الإفصاح عنه، (3) المحظور (إجابات الاختبارات والانتحال)، (4) كيفية نسبة المحتوى المولّد. أضف قواعد بيانات الطلاب، وراجع السياسة كل ستة أشهر، وفي الاتحاد الأوروبي غطّ المادة 4 والملحق الثالث.
+- ما أدوات الذكاء الاصطناعي المجانية للمعلمين؟
+- Khanmigo مجاني للمعلمين (تدفع الأسر 4 دولارات شهرياً أو 44 دولاراً سنوياً). ولدى MagicSchool خطة مجانية وPlus بـ8.33 دولارات شهرياً عند الدفع السنوي. وتقدم OpenAI خدمة ChatGPT for Teachers مجاناً لمعلمي K–12 الموثقين في الولايات المتحدة حتى يونيو 2028.
+- هل تستطيع المدارس الصغيرة قليلة الدعم التقني استخدام الذكاء الاصطناعي؟
+- نعم. أدوات المتصفح لا تحتاج خوادم خاصة. ابدأ بمهمة واحدة، ودرّب الموظفين، واكتب القواعد، وتحقق من شروط حماية البيانات لدى المزود، ولا تدخل أسماء الطلاب. النموذج المحلي يبقي البرومبتات على حاسوب المدرسة لكنه يتطلب بعض المهارة.
+- **تأتي أرقام هذا المقال من المصادر أدناه: دراسات واستطلاعات ونصوص رسمية وصفحات الأسعار.**
+- [Kwak، 2025. "The Effectiveness of AI-Driven Tools in Improving Student Learning Outcomes"](https://iacis.org/iis/2025/4_iis_2025_233-247.pdf) — مراجعة منهجية لـ21 دراسة؛ مكاسب أداء 15–35٪
+- [Center for Democracy & Technology, 2025. "Hand in Hand"](https://cdt.org/insights/cdt-survey-research-finds-use-of-ai-in-k-12-schools-connected-to-negative-effects-on-students-including-their-real-life-relationships/) — استخدام المعلمين والطلاب الأمريكيين للذكاء الاصطناعي في 2024–25
+- [Gallup–Walton Family Foundation, 2025](https://nextgeninsights.waltonfamilyfoundation.org/resources/how-ai-gives-teachers-time-back/) — الوقت الموفَّر بحسب تقدير المستخدمين أسبوعياً
+- [Liang et al., 2023. "GPT detectors are biased against non-native English writers"](https://arxiv.org/abs/2304.02819) — الإيجابيات الكاذبة لسبعة كواشف
+- [EU AI Act, Article 4](https://artificialintelligenceact.eu/article/4/) — التزام الكفاءة، النص المعدّل
+- [EU AI Act, Article 113](https://artificialintelligenceact.eu/article/113/) — تواريخ السريان ومنها 2 ديسمبر 2027 للملحق الثالث
+- [Khanmigo](https://www.khanmigo.ai/pricing), [MagicSchool](https://www.magicschool.ai/pricing), [ChatGPT for Teachers](https://openai.com/index/chatgpt-for-teachers/) — الخطط والأسعار
+- **Para ensinar bem com IA em 2026: use um prompt estruturado de cinco componentes (papel, objetivo, contexto do aluno, restrições e formato de saída), escolha a ferramenta conforme a tarefa (Khanmigo para tutoria, MagicSchool para planejar aulas, Claude ou ChatGPT para rascunhos) e mantenha a temper
+- Estudo de Harvard: tutor de IA mais que dobrou o ganho de aprendizado. Khanmigo, MagicSchool, Claude, prompts para professores, LGPD e Lei de IA da UE.
+- Segundo os estudos disponíveis, sim, com limites. Um ensaio randomizado de Harvard com 194 estudantes de física constatou ganho mediano mais que o dobro do da aula ativa, em 49 minutos contra 60. Uma revisão de 2025 com 21 estudos relata ganhos de 15% a 35%.
+- Depende da tarefa. O Khanmigo foi feito para tutoria socrática e é gratuito para professores. O MagicSchool cobre planos de aula, planos individualizados e mensagens às famílias. ChatGPT e Claude são flexíveis para rascunhos, e o Gemini Notebook responde com base nos documentos enviados.
+- Na pesquisa Gallup-Walton, professores que usam IA ao menos semanalmente estimaram economizar 5,9 horas por semana. É um dado autodeclarado. Na mesma pesquisa, 64% dos que usam IA disseram que os materiais adaptados ficaram melhores.
+- Sim, com condições. IA que avalia aprendizagem, decide admissões ou fiscaliza provas é de alto risco (Anexo III da Lei de IA), com obrigações a partir de 2 de dezembro de 2027; o letramento em IA (art. 4) vale desde fevereiro de 2025. No Brasil, a LGPD (art. 14) rege o tratamento de dados de criança
+- Não o suficiente para decidir sozinhos. Em um estudo de 2023, sete detectores marcaram por engano em média 61% de redações de não nativos. Use a pontuação como um sinal entre outros: rascunhos, fontes e conversa com o aluno.
+- Se a ferramenta ou API permitir, use valor baixo em conteúdo factual, como rubricas e currículo, e mais alto para ideias. Muitos aplicativos de chat e alguns modelos novos não permitem ajuste. Temperatura baixa reduz a variação, mas não garante os fatos.
+- Sim. Um modelo de IA reescreve o mesmo conteúdo em vários níveis de leitura em segundos. Prompt: "Reescreva este trecho no nível da série [N]. Preserve os fatos. Troque palavras difíceis por mais simples. Mantenha a estrutura dos parágrafos." Confira se nada se perdeu.
+- Antes de usar qualquer ferramenta de IA com dados de alunos, verifique os termos de serviço e as políticas de dados de menores de cada fornecedor. O art. 14 da LGPD exige que o tratamento atenda ao melhor interesse da criança e do adolescente e, para crianças, consentimento específico de um dos pais
+- Como as escolas devem tratar o letramento em IA previsto na Lei de IA da UE?
+- O art. 4 pede que os implantadores, inclusive escolas, adotem medidas que apoiem o letramento em IA do pessoal que usa IA, conforme seus conhecimentos e o contexto. Temas práticos: como a ferramenta erra, quando uma pessoa deve decidir e como registrar decisões. Guarde o registro do treinamento.
+- O que é o Khanmigo e como difere do ChatGPT para alunos?
+- O Khanmigo é o tutor e assistente de IA da Khan Academy, que guia com perguntas em vez de entregar a resposta. O ChatGPT responde diretamente por padrão, o que é rápido, mas pode reduzir o esforço que favorece o aprendizado.
+- Como criar uma política de uso de IA para a escola?
+- Defina quatro pontos: (1) tarefas permitidas, (2) o que precisa ser declarado, (3) usos proibidos, como respostas de prova e plágio, e (4) como atribuir conteúdo gerado. Acrescente regras sobre dados de alunos e revise a cada seis meses.
+- Quais ferramentas de IA são gratuitas para professores?
+- O Khanmigo é gratuito para professores (famílias pagam US$ 4 por mês ou US$ 44 por ano). O MagicSchool tem plano gratuito e o Plus custa US$ 8,33 por mês no pagamento anual. A OpenAI oferece o ChatGPT for Teachers gratuitamente a professores K–12 verificados dos EUA até junho de 2028.
+- Escolas pequenas sem muita equipe de TI podem usar IA?
+- Sim. Ferramentas no navegador não exigem servidores próprios. Comece por uma tarefa, treine a equipe, escreva as regras, confira os termos de proteção de dados do fornecedor e não insira nomes de alunos. Um modelo local mantém os prompts no computador da escola, mas pede algum conhecimento técnico.
+- Tutoria socrática. Grátis para professores; famílias US$ 44/ano.
+- Planejamento e gestão de sala. Plano gratuito.
+- Rascunhos flexíveis de qualquer disciplina. Plano gratuito.
+- Ensaio de Harvard: um tutor de IA mais que dobrou o ganho mediano em um curso de física. Ferramentas, prompt de 5 partes e regras para escolas.
+- 85% dos professores e 86% dos alunos pesquisados nos EUA usaram IA no ano letivo 2024–25 (Center for Democracy & Technology).
+- Professores que usam IA semanalmente estimam economizar 5,9 horas por semana (Gallup-Walton); prompts estruturados reduzem retrabalho.
+- Detectores de IA podem marcar texto humano: em um estudo de 2023, sete detectores tiveram em média 61% de falsos positivos em redações de não nativos.
+- Uma revisão sistemática de 2025 com 21 estudos relata ganhos de desempenho de 15% a 35% com aprendizagem apoiada por IA, conforme contexto e disciplina.
+- **Adoção por professores:** 85% dos professores pesquisados nos EUA usaram IA no ano letivo 2024-25
+- **Tempo economizado:** quem usa semanalmente estima 5,9 horas por semana (Gallup-Walton, autodeclarado)
+- **Detecção de IA:** detectores podem marcar texto humano como IA, sobretudo de não nativos
+- **Lei de IA da UE:** dever de letramento em IA (art. 4); IA de avaliação é de alto risco (Anexo III, a partir de 2 de dezembro de 2027); reconhecimento de emoções em escolas é proibido, salvo fins médicos ou de segurança
+- **Ferramentas:** Khanmigo (tutoria), MagicSchool (aulas), ChatGPT/Claude (conteúdo flexível), Gemini Notebook (pesquisa em fontes)
+- Os Sistemas Tutores Inteligentes (ITS), categoria de ferramentas como o Khanmigo, adaptam a dificuldade, dão feedback imediato e conduzem com perguntas socráticas em vez de entregar a resposta. Modelos de propósito geral como ChatGPT (OpenAI) e Claude (Anthropic) rascunham planos de aula, rubricas e
+- Tutoria de alunos, método socrático
+- Grátis p/ professores; famílias US$ 44/ano
+- Planejamento e gestão de sala
+- Sim; Plus US$ 8,33/mês (anual)
+- [ChatGPT (OpenAI)](https://chatgpt.com)
+- Criação flexível de conteúdo
+- Sim; plano docente dos EUA grátis
+- [Claude (Anthropic)](https://claude.ai)
+- [Gemini Notebook, ex NotebookLM (Google)](https://notebooklm.google.com)
+- Perguntas sobre seus materiais
+- Sim; mais nos planos pagos
+- [Gemini (Google)](https://gemini.google.com)
+- Análise de documentos longos
+- **Khanmigo:** tutoria socrática para alunos da educação básica. Evita dar respostas diretas e guia o raciocínio. Gratuito para professores; famílias pagam US$ 4 por mês ou US$ 44 por ano (preços dos EUA em 13 de dezembro de 2026).
+- **MagicSchool:** ferramentas para professores: diferenciação, planejamento, comunicação com famílias e planos individualizados. Plano gratuito; Plus por US$ 8,33 por mês no pagamento anual.
+- **Claude e ChatGPT:** modelos de propósito geral, mais flexíveis e sem proteções próprias para uso estudantil. A OpenAI oferece o ChatGPT for Teachers gratuitamente a professores K–12 verificados dos EUA até junho de 2028.
+- Fatos mantidos, nível certo
+- Para escolas com exigências rígidas de privacidade, sob a LGPD ou o GDPR, LLMs locais via [Ollama](/pt/local-llms/how-to-install-ollama) são uma opção: os prompts são processados no computador da escola, sem envio a um provedor de nuvem. Um notebook com 16 GB de RAM roda um modelo da classe 8B, como
+- **Um prompt estruturado (ano, disciplina, objetivo, conhecimento prévio, tempo e formato) gera um rascunho bem mais utilizável; sem estrutura, sai um texto genérico que exige muita revisão. Revise sempre antes da aula.**
+- Os cinco componentes são: (1) Papel, (2) Objetivo, (3) Contexto do aluno, (4) Restrições, (5) Formato de saída. Usar os cinco reduz o retrabalho.
+- As grandes [janelas de contexto](/pt/prompt-engineering/context-windows-explained-why-ai-forgets) (cerca de 1 milhão de tokens nos modelos Claude e GPT-6 atuais) comportam as redações de uma turma inteira. Lotes menores são mais fáceis de conferir. Retire os nomes antes de enviar e use só ferramenta
+- ready-ai-prompts-for-teachers
+- Prompts de IA prontos para copiar para professores
+- **Informe papel, turma, objetivo e formato e refine com perguntas de seguimento. Não cole nomes, notas ou registros de necessidades especiais de alunos identificáveis em ferramenta não aprovada pela escola.**
+- **Unidade didática:** "Planeje uma unidade de 4 aulas sobre [tema] para o [ano]. Para cada aula dê objetivo, uma atividade, uma checagem de compreensão e materiais."
+- **Teste:** "Escreva 10 questões de múltipla escolha sobre [tema] para o [ano]: 4 fáceis, 4 médias e 2 difíceis. Marque a correta e explique cada erro."
+- **Nível de leitura:** "Reescreva este texto para o [ano], mantendo fatos e termos-chave."
+- **Recado às famílias:** "Redija um recado cordial de 100 palavras sobre [evento], sem nomes de alunos."
+- **Seguimento:** divida tarefas grandes e peça "Mais curto", "Adicione um exemplo" ou "Que afirmações devo verificar?".
+- **Salve o contexto:** ano, currículo e estilo em um projeto ou instruções, sem dados pessoais de alunos.
+- **Os estudos disponíveis indicam que sim, com limites.** O ensaio randomizado de Harvard (Kestin et al., 194 estudantes de física) constatou ganho mediano de aprendizado mais que o dobro do da aula ativa, com efeito de 0,73 a 1,3 desvio-padrão. Uma revisão sistemática de 2025 com 21 estudos relata g
+- Ganho mediano mais que dobrado no grupo com tutor de IA
+- Tempo mediano de 49 minutos (IA) contra 60 minutos (aula ativa)
+- Alunos relataram mais engajamento e motivação
+- Significância estatística: p < 10⁻⁸
+- **Detectores de IA podem marcar texto humano como gerado por IA; uma pontuação sozinha não prova má conduta. Em um estudo de 2023, sete detectores marcaram por engano em média 61% de 91 redações de não nativos em inglês, e acertaram quase sempre nas de alunos do 8º ano dos EUA.**
+- A integridade acadêmica é um desafio central. O uso é amplo (86% dos alunos na pesquisa CDT de 2024–25), e as regras de cada escola sobre o que é permitido variam.
+- **Falsos positivos** — pesquisas mostram que quem escreve em inglês como segunda língua é marcado muito mais
+- **Texto híbrido** — rascunhos de IA muito editados pelo aluno são mais difíceis de detectar
+- **Lacuna de políticas** — algumas universidades estão trocando proibições totais por regras de divulgação que pedem para citar a ajuda da IA
+- Pesquisas mostram que não nativos são marcados muito mais. Nunca acuse um aluno só pelo detector; converse e confira rascunhos e fontes.
+- Resultados de detectores não são prova definitiva. Muitas instituições combinam revisão humana com regras de divulgação do uso de IA.
+- **Para escolas brasileiras:** a LGPD (Lei 13.709/2018, art. 14) exige que o tratamento de dados de crianças e adolescentes atenda ao melhor interesse deles; para crianças, há consentimento específico e em destaque de um dos pais ou responsável. Isto não é aconselhamento jurídico.
+- **Para escolas da UE:** a Lei de IA classifica como de alto risco a IA que decide admissões, avalia resultados de aprendizagem, define o nível de ensino ou fiscaliza provas. Após alteração de 2026, essas obrigações valem a partir de 2 de dezembro de 2027: supervisão humana, guarda de registros (em g
+- Supervisão humana da IA de alto risco por pessoal treinado
+- Guardar os registros do sistema, em geral por ao menos seis meses
+- Informar os alunos quando um sistema de alto risco decide ou ajuda a decidir sobre eles
+- Explicar uma decisão apoiada por IA quando a pessoa pedir
+- **Use temperatura baixa em conteúdo factual quando a ferramenta permitir.** Para ciências, matemática ou história, isso reduz a variação, mas confira os fatos.
+- A Lei de IA da UE proíbe o reconhecimento de emoções em escolas e locais de trabalho, salvo por motivos médicos ou de segurança. A China exige desde 1º de setembro de 2025 a identificação de conteúdo gerado por IA. O Ministério da Educação do Japão (MEXT) atualizou em dezembro de 2024 sua orientação
+- **Estes seis erros custam tempo e podem criar problemas legais ou éticos; todos se evitam com um processo claro.**
+- **Prompts sem estrutura no planejamento:** "faça uma aula sobre fotossíntese" gera um rascunho genérico que exige muita edição. Informe sempre ano, conhecimento prévio, tempo e formato.
+- **Depender demais de detectores de IA:** eles podem marcar texto humano, sobretudo de não nativos. A pontuação é motivo de conversa, não prova.
+- **Ignorar a LGPD e a Lei de IA da UE:** no Brasil, dados de menores exigem cuidado conforme o art. 14 da LGPD; na UE, o letramento em IA (art. 4) já vale, e a IA que avalia ou decide admissões tem deveres de alto risco a partir de 2 de dezembro de 2027.
+- **Aleatoriedade alta em conteúdo factual:** se a ferramenta ou API permitir ajustar a temperatura, use valor baixo para fatos e rubricas. Isso reduz a variação, mas não elimina erros; confira.
+- Anote qual ferramenta usou, para qual tarefa e com quais ajustes. Ajuda a melhorar os prompts e apoia os deveres de registro da Lei de IA e a responsabilização da LGPD.
+- Segundo os estudos disponíveis, sim, com limites. Um ensaio randomizado de Harvard com 194 estudantes de física constatou ganho mediano mais que o dobro do da aula ativa, em 49 minutos contra 60. Uma revisão de 2025 com 21 estudos relata ganhos de 15% a 35%.
+- Depende da tarefa. O Khanmigo foi feito para tutoria socrática e é gratuito para professores. O MagicSchool cobre planos de aula, planos individualizados e mensagens às famílias. ChatGPT e Claude são flexíveis para rascunhos, e o Gemini Notebook responde com base nos documentos enviados.
+- Na pesquisa Gallup-Walton, professores que usam IA ao menos semanalmente estimaram economizar 5,9 horas por semana. É um dado autodeclarado. Na mesma pesquisa, 64% dos que usam IA disseram que os materiais adaptados ficaram melhores.
+- Sim, com condições. IA que avalia aprendizagem, decide admissões ou fiscaliza provas é de alto risco (Anexo III da Lei de IA), com obrigações a partir de 2 de dezembro de 2027; o letramento em IA (art. 4) vale desde fevereiro de 2025. No Brasil, a LGPD (art. 14) rege o tratamento de dados de criança
+- Não o suficiente para decidir sozinhos. Em um estudo de 2023, sete detectores marcaram por engano em média 61% de redações de não nativos. Use a pontuação como um sinal entre outros: rascunhos, fontes e conversa com o aluno.
+- Se a ferramenta ou API permitir, use valor baixo em conteúdo factual, como rubricas e currículo, e mais alto para ideias. Muitos aplicativos de chat e alguns modelos novos não permitem ajuste. Temperatura baixa reduz a variação, mas não garante os fatos.
+- Sim. Um modelo de IA reescreve o mesmo conteúdo em vários níveis de leitura em segundos. Prompt: "Reescreva este trecho no nível da série [N]. Preserve os fatos. Troque palavras difíceis por mais simples. Mantenha a estrutura dos parágrafos." Confira se nada se perdeu.
+- Antes de usar qualquer ferramenta de IA com dados de alunos, verifique os termos de serviço e as políticas de dados de menores de cada fornecedor. O art. 14 da LGPD exige que o tratamento atenda ao melhor interesse da criança e do adolescente e, para crianças, consentimento específico de um dos pais
+- Como as escolas devem tratar o letramento em IA previsto na Lei de IA da UE?
+- O art. 4 pede que os implantadores, inclusive escolas, adotem medidas que apoiem o letramento em IA do pessoal que usa IA, conforme seus conhecimentos e o contexto. Temas práticos: como a ferramenta erra, quando uma pessoa deve decidir e como registrar decisões. Guarde o registro do treinamento.
+- O que é o Khanmigo e como difere do ChatGPT para alunos?
+- O Khanmigo é o tutor e assistente de IA da Khan Academy, que guia com perguntas em vez de entregar a resposta. O ChatGPT responde diretamente por padrão, o que é rápido, mas pode reduzir o esforço que favorece o aprendizado.
+- Como criar uma política de uso de IA para a escola?
+- Defina quatro pontos: (1) tarefas permitidas, (2) o que precisa ser declarado, (3) usos proibidos, como respostas de prova e plágio, e (4) como atribuir conteúdo gerado. Acrescente regras sobre dados de alunos e revise a cada seis meses.
+- Quais ferramentas de IA são gratuitas para professores?
+- O Khanmigo é gratuito para professores (famílias pagam US$ 4 por mês ou US$ 44 por ano). O MagicSchool tem plano gratuito e o Plus custa US$ 8,33 por mês no pagamento anual. A OpenAI oferece o ChatGPT for Teachers gratuitamente a professores K–12 verificados dos EUA até junho de 2028.
+- Escolas pequenas sem muita equipe de TI podem usar IA?
+- Sim. Ferramentas no navegador não exigem servidores próprios. Comece por uma tarefa, treine a equipe, escreva as regras, confira os termos de proteção de dados do fornecedor e não insira nomes de alunos. Um modelo local mantém os prompts no computador da escola, mas pede algum conhecimento técnico.
+- /pt/prompt-engineering/persona-prompting
+- /pt/prompt-engineering/chain-of-thought-prompting
+- /pt/prompt-engineering/constrained-prompting
+- /pt/prompt-engineering/extract-and-summarise
+- /pt/prompt-engineering/ai-powered-research
+- /pt/prompt-engineering/ai-limitations-what-llms-cant-do
+- /pt/prompt-engineering/5-building-blocks-every-prompt-needs
+- [Kestin et al. "AI tutoring outperforms in-class active learning", Scientific Reports](https://www.nature.com/articles/s41598-025-97652-6) — ensaio randomizado com 194 estudantes
+- [Kwak, 2025. "The Effectiveness of AI-Driven Tools in Improving Student Learning Outcomes"](https://iacis.org/iis/2025/4_iis_2025_233-247.pdf) — revisão sistemática de 21 estudos
+- [Regulamento (UE) 2024/1689, Lei de IA](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689) — texto original do regulamento
+- [Center for Democracy & Technology, 2025. "Hand in Hand"](https://cdt.org/insights/cdt-survey-research-finds-use-of-ai-in-k-12-schools-connected-to-negative-effects-on-students-including-their-real-life-relationships/) — uso de IA por professores e alunos dos EUA em 2024–25
+- [Gallup–Walton Family Foundation, 2025](https://nextgeninsights.waltonfamilyfoundation.org/resources/how-ai-gives-teachers-time-back/) — tempo economizado segundo quem usa IA semanalmente
+- [Liang et al., 2023. "GPT detectors are biased against non-native English writers"](https://arxiv.org/abs/2304.02819) — falsos positivos de sete detectores
+- [EU AI Act, Article 4](https://artificialintelligenceact.eu/article/4/) — dever de letramento em IA, texto alterado
+- [EU AI Act, Article 113](https://artificialintelligenceact.eu/article/113/) — datas de aplicação, incluindo 2 de dezembro de 2027 para o Anexo III
+- [Khanmigo](https://www.khanmigo.ai/pricing), [MagicSchool](https://www.magicschool.ai/pricing), [ChatGPT for Teachers](https://openai.com/index/chatgpt-for-teachers/) — planos e preços
+- **Pour bien enseigner avec l\'IA en 2026 : utilisez un prompt structuré en cinq composants (rôle, objectif, contexte des élèves, contraintes, format de sortie), choisissez l\'outil selon la tâche (Khanmigo pour le tutorat, MagicSchool pour préparer les cours, Claude ou ChatGPT pour les brouillons), 
+- Étude Harvard : un tuteur IA a plus que doublé le gain d\'apprentissage. Khanmigo, MagicSchool, Claude, prompts pour enseignants et règlement IA.
+- 85 % des enseignants américains interrogés ont utilisé l\'IA en 2024–2025. Selon Harvard, un tuteur IA a plus que doublé le gain médian. Avec le prompt en 5 parties et le règlement IA.
+- Prompts IA prêts à copier pour les enseignants
+- #ready-ai-prompts-for-teachers
+- Essai de Harvard : un tuteur IA a plus que doublé le gain médian dans un cours de physique. Outils, prompt en 5 parties et obligations du règlement IA.
+- Oui d\'après les études disponibles, avec des limites. Un essai randomisé de Harvard sur 194 étudiants en physique a mesuré un gain médian plus que doublé avec un tuteur IA, en 49 minutes contre un cours de 60. Une revue de 2025 de 21 études rapporte des gains de 15 % à 35 %.
+- Cela dépend de la tâche. Khanmigo est conçu pour le tutorat socratique et gratuit pour les enseignants. MagicSchool couvre plans de cours, aménagements et messages aux familles. ChatGPT et Claude sont souples pour les brouillons, et Gemini Notebook répond à partir de vos documents.
+- Dans une enquête Gallup-Walton, les enseignants qui utilisent l\'IA au moins chaque semaine estiment gagner 5,9 heures par semaine. C\'est déclaratif. Dans la même enquête, 64 % des utilisateurs jugent leurs supports adaptés meilleurs.
+- Oui, sous conditions. L\'IA qui évalue des acquis, décide d\'admissions ou surveille des examens est à haut risque (annexe III), avec des obligations à partir du 2 décembre 2027. Les mesures de maîtrise de l\'IA (art. 4) s\'appliquent depuis février 2025 et la reconnaissance des émotions est interdi
+- Pas assez pour trancher seuls. En 2023, sept détecteurs ont signalé à tort en moyenne 61 % de rédactions de non-natifs. Traitez un score comme un indice parmi d\'autres, avec les brouillons, les sources et un échange.
+- Si l\'outil ou l\'API le permet, une valeur basse pour les contenus factuels (grilles, programme) et plus haute pour le remue-méninges. Beaucoup d\'applications de chat et certains modèles récents ne le permettent pas. Une température basse réduit la variation sans garantir les faits.
+- Oui. Un modèle d\'IA peut réécrire le même contenu à plusieurs niveaux de lecture en quelques secondes. Prompt : « Réécris ce passage pour le niveau [N]. Conserve tous les faits. Remplace le vocabulaire complexe par des équivalents simples. Garde la structure des paragraphes. » Vérifiez que rien n\'
+- L\'article 4 du règlement IA demande aux déployeurs, dont les écoles, des mesures qui soutiennent la maîtrise de l\'IA du personnel concerné, selon ses connaissances et le contexte. Thèmes pratiques : les erreurs de l\'outil, quand un humain doit décider, comment documenter. Gardez une trace de la f
+- Khanmigo est le tuteur et assistant IA de Khan Academy. Il guide par des questions au lieu de donner la réponse. ChatGPT répond directement par défaut, ce qui est rapide mais peut réduire l\'effort utile à l\'apprentissage. Pour les brouillons de l\'enseignant, un assistant généraliste est plus soup
+- Définissez quatre points : (1) les tâches autorisées (remue-méninges, exercices, retours), (2) ce qui doit être déclaré, (3) les usages interdits (réponses d\'examen, plagiat), (4) l\'attribution des contenus générés. Ajoutez des règles sur les données des élèves, révisez tous les six mois et couvre
+- Peut-on saisir des données d\'élèves dans un outil d\'IA ?
+- Uniquement dans les outils approuvés par l\'établissement selon ses règles de protection des données. Dans l\'UE, cela suppose en général un contrat de sous-traitance avec le fournisseur (article 28 du RGPD). Retirez noms, notes et dossiers d\'aménagement, et utilisez des pseudonymes.
+- Quels outils d\'IA sont gratuits pour les enseignants ?
+- Khanmigo est gratuit pour les enseignants (les familles paient 4 USD par mois ou 44 USD par an). MagicSchool a une offre gratuite et Plus coûte 8,33 USD par mois en paiement annuel. OpenAI offre ChatGPT for Teachers aux enseignants K–12 américains vérifiés jusqu\'en juin 2028.
+- Les petits établissements sans équipe informatique peuvent-ils utiliser l\'IA ?
+- Oui. Les outils en navigateur ne demandent aucun serveur. Commencez par une tâche, formez le personnel, écrivez les règles, vérifiez les conditions de protection des données et n\'entrez pas de noms. Un modèle local garde les prompts sur un ordinateur de l\'établissement mais demande quelques compét
+- Tutorat socratique. Gratuit pour les enseignants ; familles 44 USD/an.
+- Préparation des cours et gestion de classe. Offre gratuite.
+- Brouillons souples, toutes matières. Offre gratuite.
+- Analyse et rédaction. Supérieur et tâches complexes. Offre gratuite.
+- Réponses fondées sur vos documents. Ex-NotebookLM. Offre gratuite.
+- Analyse de longs documents. Direction d\'établissement. Offre gratuite.
+- 85 % des enseignants et 86 % des élèves américains interrogés ont utilisé l\'IA en 2024–2025 (Center for Democracy & Technology)
+- Les enseignants qui utilisent l\'IA chaque semaine estiment gagner 5,9 heures par semaine (Gallup-Walton) ; un prompt structuré réduit les retouches
+- Les détecteurs d\'IA peuvent signaler à tort des textes humains : en 2023, sept détecteurs ont eu 61 % de faux positifs en moyenne sur des rédactions de non-natifs
+- Le règlement IA demande de soutenir la maîtrise de l\'IA du personnel (art. 4, depuis février 2025) ; les règles « à haut risque » pour l\'IA d\'évaluation s\'appliquent à partir du 2 décembre 2027
+- Une revue systématique de 2025 portant sur 21 études rapporte des gains de 15 % à 35 % avec un apprentissage assisté par IA, selon le contexte et la matière
+- Les modèles actuels GPT-6, Claude 5.5 et Gemini 4 offrent des fenêtres de contexte d\'environ 1 million de tokens ; en classe, la longueur décide rarement du choix
+- **Adoption :** 85 % des enseignants américains interrogés ont utilisé l\'IA en 2024–2025
+- **Temps gagné :** les utilisateurs hebdomadaires estiment 5,9 heures par semaine (Gallup-Walton, déclaratif)
+- **Détection :** les détecteurs peuvent prendre un texte humain pour de l\'IA, surtout celui d\'un non-natif
+- **Règlement IA :** devoir de maîtrise de l\'IA (art. 4) ; l\'IA d\'évaluation est à haut risque (annexe III, dès le 2 décembre 2027) ; la reconnaissance des émotions à l\'école est interdite, sauf raisons médicales ou de sécurité
+- **Outils :** Khanmigo (tutorat), MagicSchool (cours), ChatGPT/Claude (contenus), Gemini Notebook (recherche sur sources)
+- **Les outils pédagogiques IA remplissent quatre fonctions : tutorat personnalisé, préparation de cours, retour automatisé et allègement administratif ; chacune demande un outil et un prompt différents.**
+- Les systèmes tutoriels intelligents (ITS), catégorie d\'outils comme Khanmigo, adaptent la difficulté, donnent un retour immédiat et guident par des questions socratiques au lieu de livrer la réponse. Les modèles généralistes comme ChatGPT (OpenAI) et Claude (Anthropic) rédigent des plans de cours, 
+- Khanmigo est l\'assistant pédagogique IA de Khan Academy. Il guide l\'élève par des questions socratiques et fonctionne avec les cours de Khan Academy. Il est gratuit pour les enseignants ; élèves et familles paient 4 USD par mois ou 44 USD par an (tarifs américains au 13 décembre 2026).
+- MagicSchool propose une large boîte à outils : préparation, modèles, aide aux plans d\'accompagnement et messages aux familles ; l\'offre Plus coûte 8,33 USD par mois en paiement annuel. ChatGPT est un assistant généraliste souple, et OpenAI offre ChatGPT for Teachers aux enseignants K–12 américains
+- Aucun outil ne fait tout. Une combinaison courante : un outil pour le tutorat (Khanmigo), un pour la préparation (MagicSchool) et un assistant généraliste pour les brouillons.
+- Gratuit enseignants ; familles 44 USD/an
+- Oui ; Plus 8,33 USD/mois (annuel)
+- [ChatGPT (OpenAI)](https://chatgpt.com)
+- Oui ; offre enseignants US gratuite
+- [Claude (Anthropic)](https://claude.ai)
+- [Gemini Notebook, ex-NotebookLM (Google)](https://notebooklm.google.com)
+- Oui ; plus en offres payantes
+- [Gemini (Google)](https://gemini.google.com)
+- Faits conservés, bon niveau
+- Réglages des données élèves
+- Citations face à la source
+- Pour les établissements aux exigences fortes en matière de données, notamment sous le RGPD, les LLM locaux avec [Ollama](/fr/local-llms/how-to-install-ollama) sont une option : les prompts sont traités sur l\'ordinateur de l\'établissement et non envoyés à un fournisseur cloud. Un portable de 16 Go 
+- **Un prompt structuré (niveau, matière, objectif, acquis, durée, format) donne un brouillon bien plus exploitable ; un prompt sans structure donne un texte générique à retravailler. Relisez toujours avant le cours.**
+- **Des prompts précis et contextualisés réduisent les retouches. La mauvaise version donne un plan générique ; la bonne, un brouillon structuré à vérifier et ajuster.**
+- Les cinq composants sont : (1) rôle, (2) objectif, (3) contexte des élèves, (4) contraintes, (5) format de sortie. Les utiliser tous réduit les retouches.
+- Les grandes [fenêtres de contexte](/fr/prompt-engineering/context-windows-explained-why-ai-forgets) (environ 1 million de tokens pour les modèles Claude et GPT-6 actuels) contiennent les copies de toute une classe. De petits lots se vérifient mieux. Retirez les noms avant l\'envoi et n\'utilisez que
+- ready-ai-prompts-for-teachers
+- Prompts IA prêts à copier pour les enseignants
+- **Indiquez rôle, classe, objectif et format, puis affinez par des relances. Ne collez pas de noms, notes ou dossiers d\'aménagement d\'élèves identifiables dans un outil non approuvé par l\'établissement.**
+- **Séquence :** « Prépare une séquence de 4 séances sur [thème] pour [classe]. Pour chacune : objectif, une activité, une vérification de la compréhension et le matériel. »
+- **Quiz :** « Écris 10 QCM sur [thème] pour [classe] : 4 faciles, 4 moyens, 2 difficiles. Indique la bonne réponse et explique chaque erreur. »
+- **Niveau de lecture :** « Réécris ce texte pour [classe]. Conserve les faits et les termes clés. »
+- **Message aux familles :** « Rédige un mot cordial de 100 mots sur [événement]. Sans noms d\'élèves. »
+- **Relances :** découpez les grandes tâches et demandez « Plus court », « Ajoute un exemple » ou « Quelles affirmations dois-je vérifier ? »
+- **Mémorisez le contexte :** niveau, programme et style dans un projet ou des instructions, sans données personnelles.
+- **Une revue systématique de 2025 portant sur 21 études rapporte des gains de 15 % à 35 % avec un apprentissage assisté par IA ; les résultats dépendent du contexte, de la mise en œuvre et de la matière.**
+- Dans l\'essai de Harvard, les étudiants avec le tuteur IA ont déclaré plus d\'engagement et de motivation. Il s\'agissait d\'un cours dans une université : ne généralisez pas à toutes les matières ou tous les âges.
+- La revue de Kwak (2025) porte sur les plateformes adaptatives et les tuteurs. Une étude distincte menée par Stanford (2025) montre que les données des premières heures d\'usage d\'un tuteur prédisent les résultats ultérieurs à peu près aussi bien qu\'un pré-test.
+- **Les détecteurs d\'IA peuvent attribuer à l\'IA un texte humain : un score seul ne prouve rien. En 2023, sept détecteurs ont signalé à tort en moyenne 61 % de 91 rédactions de non-natifs, contre presque aucune erreur sur des rédactions d\'élèves américains de 8e année.**
+- L\'intégrité académique est un enjeu central. L\'usage est très répandu (86 % des élèves dans l\'enquête CDT 2024–2025) et les règles des établissements diffèrent.
+- **Faux positifs** : la recherche a montré que les non-natifs sont bien plus souvent signalés
+- **Textes hybrides** : les brouillons d\'IA très retravaillés par les élèves sont plus difficiles à détecter
+- **Vide réglementaire :** certaines universités passent de l\'interdiction à des règles de transparence imposant de citer l\'aide de l\'IA
+- La recherche montre que les non-natifs sont bien plus souvent signalés. N\'accusez jamais sur la seule base d\'un détecteur ; parlez avec l\'élève et regardez brouillons et sources.
+- Le résultat d\'un détecteur n\'est pas une preuve. De nombreux établissements combinent relecture humaine et obligation de déclarer l\'usage de l\'IA.
+- **Le règlement IA classe « à haut risque » l\'IA qui décide d\'une admission, évalue des acquis, fixe un niveau d\'enseignement ou surveille la triche aux examens. Après une modification de 2026, ces obligations s\'appliquent à partir du 2 décembre 2027.**
+- L\'annexe III du règlement IA énumère ces usages. Un établissement qui exploite un tel système est « déployeur ». À partir du 2 décembre 2027, cela comprend :
+- Une supervision humaine de l\'IA à haut risque par du personnel formé
+- La conservation des journaux du système, en général au moins six mois
+- L\'information des élèves lorsqu\'un système à haut risque décide ou aide à décider à leur sujet
+- Une explication d\'une décision assistée par IA à la demande de la personne concernée
+- Depuis le 2 février 2025, les établissements qui utilisent l\'IA doivent prendre des mesures pour soutenir la maîtrise de l\'IA du personnel (art. 4, modifié en 2026 ; aucun niveau précis n\'est garanti). L\'article 99 ne prévoit pas d\'amende propre à l\'article 4 ; d\'autres manquements peuvent co
+- Le règlement IA interdit la reconnaissance des émotions dans l\'enseignement et au travail, sauf raisons médicales ou de sécurité. La Chine impose depuis le 1er septembre 2025 l\'étiquetage des contenus générés par IA. Le ministère japonais de l\'Éducation (MEXT) a actualisé sa directive scolaire en
+- **Ces six pièges coûtent du temps et peuvent créer des problèmes juridiques ou éthiques ; chacun s\'évite avec une méthode claire.**
+- **Prompts sans structure pour préparer un cours :** « Fais un cours sur la photosynthèse » donne un brouillon générique à beaucoup retravailler. Précisez toujours niveau, acquis, durée et format.
+- **Se fier aux détecteurs d\'IA :** ils peuvent signaler des textes humains, surtout ceux de non-natifs. Un score ouvre une discussion, il ne prouve rien.
+- **Ignorer le règlement IA dans l\'UE :** la maîtrise de l\'IA du personnel (art. 4) s\'applique déjà ; les obligations à haut risque pour l\'IA d\'évaluation ou d\'admission, dès le 2 décembre 2027.
+- **Trop de hasard pour des faits :** si l\'outil ou l\'API permet de régler la température, choisissez une valeur basse pour les faits et les grilles. Cela réduit la variation sans supprimer les erreurs : vérifiez.
+- Notez l\'outil, la tâche et les réglages utilisés. Cela aide à améliorer vos prompts et soutient les obligations de traçabilité du règlement IA.
+- **Ces cinq étapes aident à intégrer l\'IA avec moins de risques pour l\'apprentissage et l\'intégrité académique.**
+- Commencez par une tâche récurrente, comme un quiz ou un message aux familles, et vérifiez chaque résultat avant de l\'utiliser.
+- Oui d\'après les études disponibles, avec des limites. Un essai randomisé de Harvard sur 194 étudiants en physique a mesuré un gain médian plus que doublé avec un tuteur IA, en 49 minutes contre un cours de 60. Une revue de 2025 de 21 études rapporte des gains de 15 % à 35 %.
+- Cela dépend de la tâche. Khanmigo est conçu pour le tutorat socratique et gratuit pour les enseignants. MagicSchool couvre plans de cours, aménagements et messages aux familles. ChatGPT et Claude sont souples pour les brouillons, et Gemini Notebook répond à partir de vos documents.
+- Dans une enquête Gallup-Walton, les enseignants qui utilisent l\'IA au moins chaque semaine estiment gagner 5,9 heures par semaine. C\'est déclaratif. Dans la même enquête, 64 % des utilisateurs jugent leurs supports adaptés meilleurs.
+- Oui, sous conditions. L\'IA qui évalue des acquis, décide d\'admissions ou surveille des examens est à haut risque (annexe III), avec des obligations à partir du 2 décembre 2027. Les mesures de maîtrise de l\'IA (art. 4) s\'appliquent depuis février 2025 et la reconnaissance des émotions est interdi
+- Pas assez pour trancher seuls. En 2023, sept détecteurs ont signalé à tort en moyenne 61 % de rédactions de non-natifs. Traitez un score comme un indice parmi d\'autres, avec les brouillons, les sources et un échange.
+- Si l\'outil ou l\'API le permet, une valeur basse pour les contenus factuels (grilles, programme) et plus haute pour le remue-méninges. Beaucoup d\'applications de chat et certains modèles récents ne le permettent pas. Une température basse réduit la variation sans garantir les faits.
+- Oui. Un modèle d\'IA peut réécrire le même contenu à plusieurs niveaux de lecture en quelques secondes. Prompt : « Réécris ce passage pour le niveau [N]. Conserve tous les faits. Remplace le vocabulaire complexe par des équivalents simples. Garde la structure des paragraphes. » Vérifiez que rien n\'
+- L\'article 4 du règlement IA demande aux déployeurs, dont les écoles, des mesures qui soutiennent la maîtrise de l\'IA du personnel concerné, selon ses connaissances et le contexte. Thèmes pratiques : les erreurs de l\'outil, quand un humain doit décider, comment documenter. Gardez une trace de la f
+- Khanmigo est le tuteur et assistant IA de Khan Academy. Il guide par des questions au lieu de donner la réponse. ChatGPT répond directement par défaut, ce qui est rapide mais peut réduire l\'effort utile à l\'apprentissage. Pour les brouillons de l\'enseignant, un assistant généraliste est plus soup
+- Définissez quatre points : (1) les tâches autorisées (remue-méninges, exercices, retours), (2) ce qui doit être déclaré, (3) les usages interdits (réponses d\'examen, plagiat), (4) l\'attribution des contenus générés. Ajoutez des règles sur les données des élèves, révisez tous les six mois et couvre
+- Peut-on saisir des données d\'élèves dans un outil d\'IA ?
+- Uniquement dans les outils approuvés par l\'établissement selon ses règles de protection des données. Dans l\'UE, cela suppose en général un contrat de sous-traitance avec le fournisseur (article 28 du RGPD). Retirez noms, notes et dossiers d\'aménagement, et utilisez des pseudonymes.
+- Quels outils d\'IA sont gratuits pour les enseignants ?
+- Khanmigo est gratuit pour les enseignants (les familles paient 4 USD par mois ou 44 USD par an). MagicSchool a une offre gratuite et Plus coûte 8,33 USD par mois en paiement annuel. OpenAI offre ChatGPT for Teachers aux enseignants K–12 américains vérifiés jusqu\'en juin 2028.
+- Les petits établissements sans équipe informatique peuvent-ils utiliser l\'IA ?
+- Oui. Les outils en navigateur ne demandent aucun serveur. Commencez par une tâche, formez le personnel, écrivez les règles, vérifiez les conditions de protection des données et n\'entrez pas de noms. Un modèle local garde les prompts sur un ordinateur de l\'établissement mais demande quelques compét
+- **Les chiffres de cet article viennent des sources ci-dessous : études, enquêtes, textes officiels et pages de tarifs.**
+- [Kwak, 2025. « The Effectiveness of AI-Driven Tools in Improving Student Learning Outcomes »](https://iacis.org/iis/2025/4_iis_2025_233-247.pdf) — examen systématique de 21 études ; gains de performance 15–35 %
+- [Center for Democracy & Technology, 2025. "Hand in Hand"](https://cdt.org/insights/cdt-survey-research-finds-use-of-ai-in-k-12-schools-connected-to-negative-effects-on-students-including-their-real-life-relationships/) — usage de l\'IA par les enseignants et élèves américains en 2024–2025
+- [Gallup–Walton Family Foundation, 2025](https://nextgeninsights.waltonfamilyfoundation.org/resources/how-ai-gives-teachers-time-back/) — temps gagné déclaré par les utilisateurs hebdomadaires
+- [Liang et al., 2023. "GPT detectors are biased against non-native English writers"](https://arxiv.org/abs/2304.02819) — faux positifs de sept détecteurs
+- [EU AI Act, Article 4](https://artificialintelligenceact.eu/article/4/) — obligation de maîtrise de l\'IA, texte modifié
+- [EU AI Act, Article 113](https://artificialintelligenceact.eu/article/113/) — dates d\'application, dont le 2 décembre 2027 pour l\'annexe III
+- [Khanmigo](https://www.khanmigo.ai/pricing), [MagicSchool](https://www.magicschool.ai/pricing), [ChatGPT for Teachers](https://openai.com/index/chatgpt-for-teachers/) — offres et tarifs
+- **2026年にAIで効果的に教えるには、5要素の構造化プロンプト(役割・目標・生徒の状況・制約・出力形式)を使い、作業に合うツールを選びます(個別指導はKhanmigo、授業設計はMagicSchool、下書き作成はClaudeやChatGPT)。事実を扱う内容では、設定できる場合は温度を低くし、EUの学校ではAI法第4条に基づき職員のAIリテラシーを支援します。** 物理の学生194人を対象にしたハーバード大学の無作為化比較試験では、AIチューターを使った場合の学習の伸び(中央値)は能動的学習の授業の2倍超で、学習時間の中央値は49分(授業は60分)でした。2024〜25年度には、調査対象
+- ハーバード大の研究では、AIチューターで学習の伸びが2倍超に。Khanmigo、MagicSchool、Claude、教員向けプロンプト、AI検出の限界、EU AI法を解説。
+- #ready-ai-prompts-for-teachers
+- ハーバード大の試験:物理の授業でAIチューターは学習の伸び(中央値)を2倍超に。ツール、5要素プロンプト、EU AI法の学校の義務。
+- これまでの研究ではあります。ただし限界もあります。194人の物理の学生を対象にしたハーバード大の無作為化試験では、AIチューターの学習の伸び(中央値)は能動的学習の2倍超で、時間の中央値は49分(授業60分)でした。21件の研究の2025年レビューは15〜35%の向上を報告しています。
+- 作業によります。Khanmigoはソクラテス式の個別指導向けで教員は無料です。MagicSchoolは授業案、支援計画の下書き、保護者連絡などに対応します。ChatGPTとClaudeは下書き作成に柔軟で、Gemini Notebookはアップロードした資料から回答します。
+- Gallup・Waltonの調査では、AIを週1回以上使う教員は週5.9時間の節約と推定しました。これは自己申告です。同調査ではAI利用教員の64%が、調整した教材の質が上がったと答えています。
+- 条件付きで合法です。学習成果の評価、入学判定、試験監視のAIは附属書IIIの高リスクで、義務は2027年12月2日から適用されます。AIリテラシーの措置(第4条)は2025年2月から、学校での感情認識は医療・安全目的を除き禁止です。生徒データにはGDPRが適用されます。
+- 単独で判断できるほどではありません。2023年の研究では、7つの検出器が非母語話者の作文の平均61%を誤判定しました。下書き、出典、本人との対話と合わせ、一つの参考にとどめてください。
+- ツールやAPIで設定できる場合、ルーブリックやカリキュラムなど事実中心の内容は低め、アイデア出しは高めにします。多くのチャットアプリや一部の新しいモデルは設定できません。低い温度はばらつきを減らしますが、事実を保証しません。
+- できます。AIは同じ内容を数秒で複数の読解レベルに書き換えられます。プロンプト例:「この文章を[N]年生向けに書き換えてください。事実はすべて保ち、難しい語を易しい語にし、段落構成は変えないでください。」抜けがないか確認しましょう。
+- AI法第4条は、学校を含む導入者に、AIを扱う職員の知識や状況に応じたAIリテラシー支援の措置を求めます。内容の例:ツールの誤り方、人が判断すべき場面、AI支援の判断の記録方法。研修の記録を残しましょう。
+- KhanmigoはKhan AcademyのAIチューター兼アシスタントで、答えを渡さず問いで導きます。ChatGPTは通常すぐに答えるため速い反面、学びを支える思考の手間が減ることがあります。教員の下書き作成には汎用アシスタントの方が柔軟です。
+- 次の4点を定めます:(1)AIを認める作業(アイデア出し、練習問題、下書きへの助言)、(2)開示が必要な作業、(3)禁止事項(試験の解答、剽窃)、(4)AI生成物の明記方法。生徒データの規則を加え、半年ごとに見直し、EUでは第4条と附属書IIIにも触れます。
+- 学校がデータ保護ルールに基づいて承認したツールに限ります。EUでは通常、提供事業者とのデータ処理契約(GDPR第28条)が必要です。氏名、成績、支援に関する記録は入れず、仮の名前を使ってください。
+- Khanmigoは教員は無料です(家庭は月4米ドルまたは年44米ドル)。MagicSchoolには無料プランがあり、Plusは年払いで月8.33米ドルです。OpenAIは認証された米国のK–12教員に2028年6月までChatGPT for Teachersを無料提供しています。
+- 使えます。ブラウザー型ツールは自前のサーバーが不要です。一つの作業から始め、研修を行い、ルールを文書化し、事業者のデータ保護条件を確認し、生徒の氏名は入力しないでください。ローカルモデルはプロンプトを学校内に保てますが、ある程度の知識が必要です。
+- ソクラテス式の個別指導。教員無料、家庭は年44米ドル。
+- 分析と文章支援。高等教育や複雑な作業向け。無料枠あり。
+- アップロード資料に基づく回答。旧NotebookLM。無料枠あり。
+- 調査対象の米国の教員の85%、生徒の86%が2024〜25年度にAIを利用(Center for Democracy & Technology調査)
+- AIを週1回以上使う教員は週5.9時間の節約と推定(Gallup・Walton調査)。構造化プロンプトは手直しを減らす
+- AI検出ツールは人が書いた文章を誤判定することがある:2023年の研究では非英語母語話者の作文で7つの検出器の平均偽陽性率は61%
+- EU AI法は職員のAIリテラシー支援を求める(第4条、2025年2月から)。学習者を評価するAIの高リスク規定は2027年12月2日から適用
+- 21件の研究を扱う2025年の系統的レビューは、AI支援学習で15〜35%の成績向上を報告。文脈や科目で差がある
+- 現行のGPT-6、Claude 5.5、Gemini 4は約100万トークンのコンテキストウィンドウを持ち、授業用途では長さが決め手になることはまれ
+- **教員の利用:** 調査対象の米国教員の85%が2024〜25年度にAIを利用
+- **時間の節約:** 毎週使う教員は週5.9時間と推定(Gallup・Walton、自己申告)
+- **AI検出の問題:** 検出ツールは人の文章をAIと判定することがある(特に非母語話者)
+- **EU AI法:** AIリテラシー支援の義務(第4条)。評価を行うAIは高リスク(附属書III、2027年12月2日から)。学校での感情認識は医療・安全目的を除き禁止
+- **ツール:** Khanmigo(個別指導)、MagicSchool(授業案)、ChatGPT/Claude(柔軟な作成)、Gemini Notebook(資料に基づく調査)
+- **教育用AIツールには、個別指導、授業計画、自動フィードバック、事務の軽減という4つの役割があり、それぞれ違うツールとプロンプトが必要です。**
+- Khanmigoのような知的チュータリングシステム(ITS)は、難易度を調整し、すぐにフィードバックを返し、答えを与えずにソクラテス式の問いで導きます。ChatGPT(OpenAI)やClaude(Anthropic)などの汎用モデルは、授業案、ルーブリック、習熟度別教材の下書きを作ります。事務支援ツールは出欠の要約、保護者への連絡文、進度報告を手伝います。
+- KhanmigoはKhan AcademyのAI学習アシスタントです。ソクラテス式の問いで生徒を導き、Khan Academyの講座と連携します。教員は無料で、学習者・家庭向けは月4米ドルまたは年44米ドルです(米国価格、2026年12月13日時点)。
+- MagicSchoolは授業設計、テンプレート、個別支援計画の下書き、保護者連絡など幅広い教員向け機能を備え、Plusは年払いで月8.33米ドルです。ChatGPTは柔軟な汎用アシスタントで、OpenAIは認証された米国のK–12教員に「ChatGPT for Teachers」を2028年6月まで無料提供しています。どちらも明確な指示と教員の確認が必要です。
+- 1つのツールですべては足りません。個別指導(Khanmigo)、授業設計(MagicSchool)、下書き用の汎用アシスタントを組み合わせるのが一般的です。
+- [ChatGPT(OpenAI)](https://chatgpt.com)
+- [Claude(Anthropic)](https://claude.ai)
+- [Gemini Notebook、旧NotebookLM(Google)](https://notebooklm.google.com)
+- [Gemini(Google)](https://gemini.google.com)
+- データ保護の要件が厳しい学校(特にGDPRの対象となるEUの学校)では、[Ollama](/ja/local-llms/how-to-install-ollama)によるローカルLLMも選択肢です。プロンプトはクラウド事業者に送られず、学校のコンピューター上で処理されます。RAM 16GBのノートPCでQwen3 8Bのような8Bクラスのモデルを動かし、授業案や形成的フィードバックの下書きに使えます。PromptQuorumは授業利用を検証しておらず、品質は一般に大規模クラウドモデルに劣ります。[ローカルLLMとは](/ja/local-llms/what-are-local-llms)もご覧
+- **学年、科目、学習目標、既習事項、時間、出力形式を指定した構造化プロンプトは、ずっと使いやすい下書きになります。指定がないと一般的な内容になり大幅な手直しが必要です。授業前に必ず確認しましょう。**
+- **具体的で状況を含むプロンプトは手直しを減らします。悪い例は漠然とした構成、良い例は確認して調整できる下書きになります。**
+- 5要素は(1)役割、(2)目標、(3)生徒の状況、(4)制約、(5)出力形式です。すべて使うと手直しが減ります。
+- 大きな[コンテキストウィンドウ](/ja/prompt-engineering/context-windows-explained-why-ai-forgets)(現行のClaudeやGPT-6は約100万トークン)なら学級全員の作文を扱えます。小分けにすると確認しやすくなります。アップロード前に氏名を消し、学校が承認したツールだけを使ってください。
+- ready-ai-prompts-for-teachers
+- **役割、学級、目標、出力形式を示し、追加の指示で磨きます。学校が承認していないツールに、特定できる生徒の氏名、成績、支援記録を入力しないでください。**
+- **単元計画:** 「[学年]向けに[テーマ]の4時間の単元を計画して。各時間の目標、活動1つ、理解確認1つ、教材を示して。」
+- **小テスト:** 「[学年]向けに[テーマ]の4択問題を10問。易4、中4、難2。正解を示し、誤りの選択肢を解説して。」
+- **読解レベル:** 「この文章を[学年]向けに書き換えて。事実と重要語は残して。」
+- **保護者連絡:** 「[行事]について100字程度の丁寧な連絡文を作って。生徒の名前は使わない。」
+- **追加指示:** 大きな作業は分け、「短くして」「例を加えて」「確認すべき主張はどれ?」と続けて聞く。
+- **状況の保存:** 学年、カリキュラム、文体をプロジェクトや指示欄に保存する(生徒の個人情報は入れない)。
+- **21件の研究を扱う2025年の系統的レビューは、AI支援学習で15〜35%の成績向上を報告しています。結果は文脈、運用、科目に左右されます。**
+- ハーバード大の試験では、AIチューターの学生は関与と意欲が高いと回答しました。一つの大学の一科目の結果なので、すべての科目や年齢に当てはまるとは限りません。
+- Kwak(2025)のレビューは適応型プラットフォームとチュータリングシステムが対象です。別のスタンフォード主導の研究(2025)では、チュータリングツールの最初の数時間の利用ログから、事前テストと同程度の精度で後の成績を予測できました。
+- **AI検出ツールは人が書いた文章をAI生成と判定することがあるため、スコアだけでは不正の証拠になりません。2023年の研究では、7つの検出器が非英語母語話者の作文91本の平均61%を誤判定し、米国の8年生の作文ではほぼ正確でした。**
+- 学業の公正さは大きな課題です。利用は広く(CDT調査では2024〜25年度に生徒の86%)、どの使い方を認めるかは学校ごとに異なります。
+- **偽陽性** — 研究では、非英語母語話者は母語話者よりはるかに多く誤判定されました
+- **混合文章** — 生徒が大きく手直ししたAIの下書きは検出が難しくなります
+- **方針の空白** — 一部の大学は全面禁止から、AIの利用を明記させる開示ルールへ移行しています
+- 研究では非母語話者の誤判定が大幅に多いことが示されています。検出結果だけで生徒を疑わず、本人と話し、下書きと出典を確認してください。
+- 検出結果は決定的な証拠ではありません。多くの機関は人による確認と、AI利用の開示ルールを組み合わせています。
+- **EU AI法は、入学の判定、学習成果の評価、教育段階の割り当て、試験中の不正監視に使うAIを「高リスク」とします。2026年の改正により、これらの義務は2027年12月2日から適用されます。**
+- AI法の附属書IIIがこれらの用途を列挙しています。そうしたシステムを使う学校は「導入者(deployer)」です。2027年12月2日からは次が含まれます:
+- 高リスクシステムが本人に関する判断を行う・支援する場合の生徒への通知
+- 2025年2月2日から、AIを使う学校は職員のAIリテラシーを支援する措置が必要です(第4条、2026年改正。特定の水準は保証しない)。第99条に第4条固有の罰金はありませんが、他の導入者の違反は最大1500万ユーロまたは売上高の3%となり得ます。法的助言ではありません。
+- EU AI法は、医療・安全目的を除き、教育現場と職場での感情認識を禁止しています。中国は2025年9月1日からAI生成コンテンツの表示を義務付けています。日本の文部科学省は2024年12月に学校向けの生成AIガイドラインを改訂しました。利用を一律に禁止も義務化もせず、安全、情報保護、著作権を重視しています。
+- **次の6つの落とし穴は時間を奪い、法的・倫理的な問題を招くことがあります。いずれも手順を決めれば避けられます。**
+- **構造のない授業設計プロンプト:**「光合成の授業を作って」では一般的な下書きになり、多くの手直しが必要です。学年、既習事項、時間、出力形式を必ず指定してください。
+- **AI検出ツールに頼りすぎる:** 人の文章、特に非母語話者の文章を誤判定することがあります。スコアは対話のきっかけで、証拠ではありません。
+- **EUの学校でAI法を無視する:** 職員のAIリテラシー(第4条)はすでに適用中です。評価や入学判定のAIの高リスク義務は2027年12月2日から適用されます。
+- **事実内容で高い温度を使う:** ツールやAPIで設定できるなら、事実やルーブリックには低い値を使います。ばらつきは減りますが誤りはなくならないので確認してください。
+- どのツールを何の作業にどの設定で使ったかを記録しましょう。プロンプトの改善に役立ち、AI法の記録義務にもつながります。
+- **次の5つの手順で、学習と学業の公正さへのリスクを抑えながらAIを取り入れられます。**
+- 小テストや保護者への連絡など、繰り返し行う作業を一つ選んで始め、出力は使う前に必ず確認してください。
+- これまでの研究ではあります。ただし限界もあります。194人の物理の学生を対象にしたハーバード大の無作為化試験では、AIチューターの学習の伸び(中央値)は能動的学習の2倍超で、時間の中央値は49分(授業60分)でした。21件の研究の2025年レビューは15〜35%の向上を報告しています。
+- 作業によります。Khanmigoはソクラテス式の個別指導向けで教員は無料です。MagicSchoolは授業案、支援計画の下書き、保護者連絡などに対応します。ChatGPTとClaudeは下書き作成に柔軟で、Gemini Notebookはアップロードした資料から回答します。
+- Gallup・Waltonの調査では、AIを週1回以上使う教員は週5.9時間の節約と推定しました。これは自己申告です。同調査ではAI利用教員の64%が、調整した教材の質が上がったと答えています。
+- 条件付きで合法です。学習成果の評価、入学判定、試験監視のAIは附属書IIIの高リスクで、義務は2027年12月2日から適用されます。AIリテラシーの措置(第4条)は2025年2月から、学校での感情認識は医療・安全目的を除き禁止です。生徒データにはGDPRが適用されます。
+- 単独で判断できるほどではありません。2023年の研究では、7つの検出器が非母語話者の作文の平均61%を誤判定しました。下書き、出典、本人との対話と合わせ、一つの参考にとどめてください。
+- ツールやAPIで設定できる場合、ルーブリックやカリキュラムなど事実中心の内容は低め、アイデア出しは高めにします。多くのチャットアプリや一部の新しいモデルは設定できません。低い温度はばらつきを減らしますが、事実を保証しません。
+- できます。AIは同じ内容を数秒で複数の読解レベルに書き換えられます。プロンプト例:「この文章を[N]年生向けに書き換えてください。事実はすべて保ち、難しい語を易しい語にし、段落構成は変えないでください。」抜けがないか確認しましょう。
+- AI法第4条は、学校を含む導入者に、AIを扱う職員の知識や状況に応じたAIリテラシー支援の措置を求めます。内容の例:ツールの誤り方、人が判断すべき場面、AI支援の判断の記録方法。研修の記録を残しましょう。
+- KhanmigoはKhan AcademyのAIチューター兼アシスタントで、答えを渡さず問いで導きます。ChatGPTは通常すぐに答えるため速い反面、学びを支える思考の手間が減ることがあります。教員の下書き作成には汎用アシスタントの方が柔軟です。
+- 次の4点を定めます:(1)AIを認める作業(アイデア出し、練習問題、下書きへの助言)、(2)開示が必要な作業、(3)禁止事項(試験の解答、剽窃)、(4)AI生成物の明記方法。生徒データの規則を加え、半年ごとに見直し、EUでは第4条と附属書IIIにも触れます。
+- 学校がデータ保護ルールに基づいて承認したツールに限ります。EUでは通常、提供事業者とのデータ処理契約(GDPR第28条)が必要です。氏名、成績、支援に関する記録は入れず、仮の名前を使ってください。
+- Khanmigoは教員は無料です(家庭は月4米ドルまたは年44米ドル)。MagicSchoolには無料プランがあり、Plusは年払いで月8.33米ドルです。OpenAIは認証された米国のK–12教員に2028年6月までChatGPT for Teachersを無料提供しています。
+- 使えます。ブラウザー型ツールは自前のサーバーが不要です。一つの作業から始め、研修を行い、ルールを文書化し、事業者のデータ保護条件を確認し、生徒の氏名は入力しないでください。ローカルモデルはプロンプトを学校内に保てますが、ある程度の知識が必要です。
+- **本記事の数値は、以下の研究、調査、公式文書、料金ページに基づいています。**
+- [Kwak, 2025. 「The Effectiveness of AI-Driven Tools in Improving Student Learning Outcomes」](https://iacis.org/iis/2025/4_iis_2025_233-247.pdf) — 21研究の体系的レビュー；性能利益15～35%
+- [Center for Democracy & Technology, 2025. "Hand in Hand"](https://cdt.org/insights/cdt-survey-research-finds-use-of-ai-in-k-12-schools-connected-to-negative-effects-on-students-including-their-real-life-relationships/) — 2024〜25年度の米国の教員と生徒のAI利用
+- [Gallup–Walton Family Foundation, 2025](https://nextgeninsights.waltonfamilyfoundation.org/resources/how-ai-gives-teachers-time-back/) — 毎週使う教員の自己申告による節約時間
+- [Liang et al., 2023. "GPT detectors are biased against non-native English writers"](https://arxiv.org/abs/2304.02819) — 7つの検出器の偽陽性
+- [EU AI Act, Article 4](https://artificialintelligenceact.eu/article/4/) — 改正後のAIリテラシー義務
+- [EU AI Act, Article 113](https://artificialintelligenceact.eu/article/113/) — 適用日(附属書IIIは2027年12月2日)
+- [Khanmigo](https://www.khanmigo.ai/pricing), [MagicSchool](https://www.magicschool.ai/pricing), [ChatGPT for Teachers](https://openai.com/index/chatgpt-for-teachers/) — プランと料金
+- **2026年要用AI有效教学:使用五要素结构化提示词(角色、目标、学生背景、约束条件、输出格式),按任务选工具(辅导用Khanmigo,备课用MagicSchool,草稿用Claude或ChatGPT),对事实性内容在工具允许时调低温度;欧盟学校还应按《AI法案》第4条支持教职工的AI素养。** 哈佛大学一项针对194名物理专业学生的随机对照试验发现,使用AI导师时学习增益中位数超过主动学习课堂的两倍,学习时间中位数为49分钟(课堂为60分钟)。2024–25学年,受访美国教师的85%和学生的86%使用过AI(Center for Democracy & Technology)。关键在于结构
+- 哈佛研究:AI导师使学习增益翻倍以上。涵盖Khanmigo、MagicSchool、Claude、教师提示词、AI检测的局限与欧盟AI法案。
+- #ready-ai-prompts-for-teachers
+- 哈佛试验:在一门物理课中,AI导师使学习增益中位数翻倍以上。教师工具、五要素提示词与欧盟AI法案的学校义务。
+- 现有研究表明有帮助,但有边界。哈佛大学针对194名物理学生的随机对照试验发现,AI导师的学习增益中位数超过主动学习课堂的两倍,时间中位数49分钟(课堂60分钟)。2025年一项21项研究的综述报告提升15%至35%。
+- 取决于任务。Khanmigo面向苏格拉底式辅导,对教师免费;MagicSchool覆盖教案、个别化计划草稿和家长沟通;ChatGPT和Claude适合内容草稿;Gemini Notebook基于你上传的资料回答。
+- 在Gallup-Walton调查中,每周使用AI的教师估计每周节省5.9小时(自我报告)。同一调查中,使用AI的教师有64%认为改编的教材质量更好。
+- 可以,但有条件。评估学习成果、决定录取或监考的AI属于附录III高风险,义务自2027年12月2日起适用;AI素养措施(第4条)自2025年2月起适用;学校禁止情感识别(医疗和安全用途除外)。学生数据适用GDPR。
+- 不足以单独定论。2023年研究中,7款检测器平均把61%的非英语母语者作文误判。请把分数当作一个线索,结合草稿、来源和与学生交谈。
+- 工具或API支持时,评分标准、课程对齐等事实内容用低值,头脑风暴用高值。很多聊天应用和部分新模型无法设置。低温度减少波动,但不保证事实正确。
+- 能。AI可在几秒内把同一内容改写为多个阅读水平。提示词:「请把这段文字改写为[N]年级水平,保留所有事实,用更简单的词替换难词,保持段落结构。」请检查是否遗漏。
+- 《AI法案》第4条要求部署者(包括学校)采取措施支持使用AI的教职工提升AI素养,结合其知识和使用场景。内容可包括:工具如何出错、何时必须由人决定、如何记录。请保留培训记录。
+- Khanmigo是Khan Academy的AI导师和教学助手,用提问引导学生,不直接给答案。ChatGPT默认直接回答,快捷但可能减少有益于学习的思考。教师起草内容时,通用助手更灵活。
+- 明确四点:(1)允许使用AI的任务(头脑风暴、练习、草稿反馈),(2)需要披露的任务,(3)禁止事项(考试答案、抄袭),(4)AI生成内容的标注方式。再加上学生数据规则,每半年复审;欧盟学校还应涵盖第4条和附录III。
+- 只能用于学校按数据保护规定批准的工具。欧盟通常要求与服务商签订数据处理协议(GDPR第28条)。不要输入姓名、成绩和特殊需求记录,使用代号。
+- Khanmigo对教师免费(家庭每月4美元或每年44美元)。MagicSchool有免费版,Plus年付为每月8.33美元。OpenAI向经验证的美国K–12教师免费提供ChatGPT for Teachers至2028年6月。
+- 可以。浏览器工具无需自建服务器。从一个任务开始,培训教师,写明规则,核实服务商的数据保护条款,不输入学生姓名。本地模型可让提示词留在校内电脑,但需要一定技术能力。
+- 分析与写作辅助,适合高等教育和复杂任务。有免费额度。
+- 基于上传资料问答。原NotebookLM。有免费额度。
+- 受访美国教师的85%、学生的86%在2024–25学年使用过AI(Center for Democracy & Technology调查)
+- 每周使用AI的教师估计每周节省5.9小时(Gallup-Walton调查);结构化提示词可减少返工
+- AI检测工具可能把人写的文字误判为AI:2023年研究中,7款检测器对非英语母语者作文的平均误报率为61%
+- 欧盟《AI法案》要求支持教职工AI素养(第4条,2025年2月起);评估学习者的AI高风险规则自2027年12月2日起适用
+- 2025年一项涵盖21项研究的系统综述报告,AI辅助学习的成绩提升为15%至35%,因情境和学科而异
+- 当前GPT-6、Claude 5.5和Gemini 4模型提供约100万token的上下文窗口,课堂场景下长度很少成为选择依据
+- **教师使用:** 受访美国教师85%在2024–25学年使用过AI
+- **节省时间:** 每周使用者估计每周节省5.9小时(Gallup-Walton,自我报告)
+- **AI检测问题:** 检测器可能把人写的文字判为AI,尤其是非母语者
+- **欧盟AI法案:** 支持AI素养的义务(第4条);评估类AI属高风险(附录III,2027年12月2日起);学校禁止情感识别,医疗和安全用途除外
+- **工具:** Khanmigo(辅导)、MagicSchool(备课)、ChatGPT/Claude(灵活内容)、Gemini Notebook(基于资料的研究)
+- 对数据保护要求严格的学校(尤其受GDPR约束者),可考虑通过[Ollama](/zh/local-llms/how-to-install-ollama)运行本地LLM:提示词在学校自己的电脑上处理,不发送给云服务商。16GB内存的笔记本可运行Qwen3 8B等8B级模型,用于教案草稿和形成性反馈。PromptQuorum未在课堂场景中测试过,质量通常低于大型云端模型。参见[什么是本地LLM](/zh/local-llms/what-are-local-llms)。
+- **AI教学工具不替代教师,而是提高特定任务的效率。** 它适合备课、评估反馈草稿、个性化练习和内容改写;主观评分和面向学生的开放对话需要人工审核。
+- Khanmigo等智能辅导系统通过苏格拉底式提问引导学生,而不是直接给答案。ChatGPT默认直接回答,教师使用很方便,学生使用时可能减少思考投入。
+- 用好AI的关键是结构:明确的提示词、具体的学生背景和所需输出格式。「生成一张5年级乘法练习」只得到笼统内容;加上学生水平、情境和限制才有针对性。
+- **不同AI工具在教学中用途不同。** 按任务(备课还是辅导)、所需功能和预算来选择。
+- 以下对比六款常见教学工具。Khanmigo对教师免费,学习者和家庭每月4美元或每年44美元;MagicSchool Plus年付为每月8.33美元;OpenAI向经验证的美国K–12教师免费提供ChatGPT for Teachers至2028年6月(美国价格,2026年12月13日)。
+- [ChatGPT(OpenAI)](https://chatgpt.com)
+- [Claude(Anthropic)](https://claude.ai)
+- [Gemini Notebook,原NotebookLM(Google)](https://notebooklm.google.com)
+- [Gemini(Google)](https://gemini.google.com)
+- 整个学年使用一致的提示词框架,能让学生知道预期、输出保持一致,并把AI使用变成教学流程的一部分。
+- **这个提示词框架适用于教案、反馈、素材生成或辅导等任务。复制模板,按学生和目标调整。每次输出都要检查。**
+- 这五个组成部分是:(1)角色,(2)目标,(3)学生情况,(4)约束条件,(5)输出格式。持续使用全部五项可减少返工。
+- **有效的评估反馈需要三点:明确的标准、具体的证据和可行的改进方向。** 把评分标准写进提示词,AI才能按你的要求给反馈。
+- ready-ai-prompts-for-teachers
+- **写清角色、班级、目标和输出格式,再用追问打磨。不要把可识别学生的姓名、成绩或特殊需求记录粘贴到学校未批准的工具中。**
+- **单元设计:** 「为[年级]设计关于[主题]的4课时单元,每课给出目标、一个活动、一个理解检查和所需材料。」
+- **测验:** 「为[年级]出10道关于[主题]的选择题:4易4中2难,标出正确答案并解释错误选项。」
+- **阅读分级:** 「把这段文字改写为[年级]水平,保留事实和关键术语。」
+- **家长通知:** 「就[活动]写一段100字左右的友好通知,不出现学生姓名。」
+- **追问:** 把大任务拆开,再问「更短一些」「加一个例子」「哪些说法需要核实?」
+- **保存背景:** 把年级、课标和风格写进项目或自定义指令,不含学生个人信息。
+- **现有研究支持AI辅导的效果,但有边界。** 2024年哈佛大学一项针对194名本科物理学生的随机对照试验发现,AI导师的学习增益中位数超过主动学习课堂的两倍,且用时更短。
+- - 效果量为0.73至1.3个标准差(分位数回归估计)
+- - AI组学习时间中位数为49分钟,课堂为60分钟
+- - 研究仅涉及大学物理的两个单元,不能直接推广到所有学科和年龄
+- 2025年一项涵盖21项研究的系统综述报告,成绩提升为15%至35%。
+- 效果取决于工具是否用提问引导学生思考(Khanmigo采用苏格拉底式提问),以及学生是否主动参与。
+- **AI检测工具可能误判人写的文字,单凭检测分数不能认定作弊。** 2023年一项研究中,7款检测器对91篇非英语母语者作文的平均误报率为61%,而对美国8年级学生作文几乎全部判对。
+- - 使用AI帮助理解与直接提交AI作业,仅凭文本难以区分
+- 部分高校正从「全面禁止」转向「披露与引用」要求:学生可以使用AI,但需说明其作用。
+- 对中小学:与其依赖检测器,不如建立清晰规则,例如「可用于头脑风暴和草稿反馈,终稿须体现学生本人思考」。
+- 检测结果不是最终证据。不少机构把人工复核与披露AI使用的规则结合起来。
+- **不同地区对教育AI的监管不同,学校应了解所在地的要求。** 以下不是法律意见。
+- 决定录取、评估学习成果、确定教育层级或监考的AI属于高风险(附录III),相关义务经2026年修订后自2027年12月2日起适用:人工监督、日志保存(一般至少6个月)、告知受影响学生并应请求解释。
+- 支持教职工AI素养的义务(第4条)自2025年2月2日起适用;学校中的情感识别被禁止,医疗和安全用途除外。
+- 《数据安全法》和《个人信息保护法》要求依法处理学生数据;处理不满14周岁未成年人个人信息须取得监护人同意。
+- 自2025年9月1日起,《人工智能生成合成内容标识办法》要求对AI生成内容进行标识。
+- 日本文部科学省2024年12月更新了学校生成式AI指南,不一律禁止或强制使用,强调安全、信息保护和版权。数据跨境规则因国家而异,使用前请核实服务商的数据存放地点。
+- 欧盟《人工智能法案》禁止在教育和工作场所使用情绪识别系统,医疗和安全用途除外。中国自2025年9月1日起要求标识AI生成内容。日本文部科学省2024年12月更新了学校生成式AI指南,不一律禁止或强制使用,强调安全、信息保护和版权。
+- **误区1:直接把AI答案给学生。** 学习靠动脑。改为让AI生成多个提纲供学生选择和改进。
+- **误区2:用AI给主观作业打分。** AI难以可靠评价创造性和论证。改为生成初步反馈,由教师评定最终分数。
+- **误区3:事实内容用高温度。** 在工具或API允许时,事实内容用低温度,创意活动用较高值;低温度不能消除错误,仍需核对。
+- **误区4:不教学生核查AI输出。** 安排学生查证AI答案对错的课堂练习。
+- **误区5:所有任务用同一个提示词。** 按任务、年级和学习特点定制提示词。
+- **误区6:不教学生如何提问。** 只输入「帮我写论文」学不到东西;「用8年级水平解释光合作用,再就三个关键概念考我」才是主动学习。建立课堂提示词模板,要求写明目标、已知内容和答案格式。
+- **忽视欧盟AI法案:** 欧盟学校现在就应支持教职工AI素养;评估和录取类AI的高风险义务自2027年12月2日起适用。
+- **开始用AI教学最稳妥的方法:从一个小任务做起,再逐步扩大。** 分步流程如下:
+- 1. **明确学习目标。** 先想清学生要学什么,AI只能帮助实现目标。
+- 2. **选定一个教学任务。** 备课、反馈还是练习生成,策略各不相同。
+- 3. **编写提示词。** 用五要素框架,试两三次并调整,保存有效版本。
+- 4. **评估输出。** 检查事实是否准确、能否用于课堂,不合适就改提示词。
+- 6. **扩展到新任务。** 熟练后再做反馈、分层教学和素材生成。
+- 先从一个常做的任务开始,如测验或家长通知,每次输出都核对后再使用。
+- 现有研究表明有帮助,但有边界。哈佛大学针对194名物理学生的随机对照试验发现,AI导师的学习增益中位数超过主动学习课堂的两倍,时间中位数49分钟(课堂60分钟)。2025年一项21项研究的综述报告提升15%至35%。
+- 取决于任务。Khanmigo面向苏格拉底式辅导,对教师免费;MagicSchool覆盖教案、个别化计划草稿和家长沟通;ChatGPT和Claude适合内容草稿;Gemini Notebook基于你上传的资料回答。
+- 在Gallup-Walton调查中,每周使用AI的教师估计每周节省5.9小时(自我报告)。同一调查中,使用AI的教师有64%认为改编的教材质量更好。
+- 可以,但有条件。评估学习成果、决定录取或监考的AI属于附录III高风险,义务自2027年12月2日起适用;AI素养措施(第4条)自2025年2月起适用;学校禁止情感识别(医疗和安全用途除外)。学生数据适用GDPR。
+- 不足以单独定论。2023年研究中,7款检测器平均把61%的非英语母语者作文误判。请把分数当作一个线索,结合草稿、来源和与学生交谈。
+- 工具或API支持时,评分标准、课程对齐等事实内容用低值,头脑风暴用高值。很多聊天应用和部分新模型无法设置。低温度减少波动,但不保证事实正确。
+- 能。AI可在几秒内把同一内容改写为多个阅读水平。提示词:「请把这段文字改写为[N]年级水平,保留所有事实,用更简单的词替换难词,保持段落结构。」请检查是否遗漏。
+- 《AI法案》第4条要求部署者(包括学校)采取措施支持使用AI的教职工提升AI素养,结合其知识和使用场景。内容可包括:工具如何出错、何时必须由人决定、如何记录。请保留培训记录。
+- Khanmigo是Khan Academy的AI导师和教学助手,用提问引导学生,不直接给答案。ChatGPT默认直接回答,快捷但可能减少有益于学习的思考。教师起草内容时,通用助手更灵活。
+- 明确四点:(1)允许使用AI的任务(头脑风暴、练习、草稿反馈),(2)需要披露的任务,(3)禁止事项(考试答案、抄袭),(4)AI生成内容的标注方式。再加上学生数据规则,每半年复审;欧盟学校还应涵盖第4条和附录III。
+- 只能用于学校按数据保护规定批准的工具。欧盟通常要求与服务商签订数据处理协议(GDPR第28条)。不要输入姓名、成绩和特殊需求记录,使用代号。
+- Khanmigo对教师免费(家庭每月4美元或每年44美元)。MagicSchool有免费版,Plus年付为每月8.33美元。OpenAI向经验证的美国K–12教师免费提供ChatGPT for Teachers至2028年6月。
+- 可以。浏览器工具无需自建服务器。从一个任务开始,培训教师,写明规则,核实服务商的数据保护条款,不输入学生姓名。本地模型可让提示词留在校内电脑,但需要一定技术能力。
+- **本文数据来自以下研究、调查、官方文本和价格页面。**
+- [Kwak, 2025. 「The Effectiveness of AI-Driven Tools in Improving Student Learning Outcomes」](https://iacis.org/iis/2025/4_iis_2025_233-247.pdf) — 21项研究的系统综述；性能增益15–35%
+- [Center for Democracy & Technology, 2025. "Hand in Hand"](https://cdt.org/insights/cdt-survey-research-finds-use-of-ai-in-k-12-schools-connected-to-negative-effects-on-students-including-their-real-life-relationships/) — 2024–25学年美国教师和学生的AI使用
+- [Gallup–Walton Family Foundation, 2025](https://nextgeninsights.waltonfamilyfoundation.org/resources/how-ai-gives-teachers-time-back/) — 每周使用者自我报告的节省时间
+- [Liang et al., 2023. "GPT detectors are biased against non-native English writers"](https://arxiv.org/abs/2304.02819) — 7款检测器的误报
+- [EU AI Act, Article 4](https://artificialintelligenceact.eu/article/4/) — 修订后的AI素养义务
+- [EU AI Act, Article 113](https://artificialintelligenceact.eu/article/113/) — 适用日期(附录III为2027年12月2日)
+- [Khanmigo](https://www.khanmigo.ai/pricing), [MagicSchool](https://www.magicschool.ai/pricing), [ChatGPT for Teachers](https://openai.com/index/chatgpt-for-teachers/) — 方案与价格
+- **2026년에 AI로 효과적으로 가르치려면 다섯 요소 구조화 프롬프트(역할, 목표, 학생 맥락, 제약, 출력 형식)를 쓰고, 작업에 맞는 도구를 고르세요(튜터링은 Khanmigo, 수업 설계는 MagicSchool, 초안은 Claude나 ChatGPT). 사실 중심 내용은 설정할 수 있다면 temperature를 낮게 두고, EU 학교는 EU AI법 제4조에 따라 교직원의 AI 리터러시를 지원해야 합니다.** 물리학 수강생 194명을 대상으로 한 하버드대 무작위 대조 시험에서 AI 튜터를 쓴 경우 학습 향상(중앙값)은 능동 학습 
+- 하버드 연구: AI 튜터로 학습 향상이 두 배 이상. Khanmigo, MagicSchool, Claude, 교사용 프롬프트, AI 탐지의 한계, EU AI법 안내.
+- 소크라테스식 튜터링. 교사 무료, 가정 연 44달러.
+- 분석과 글쓰기 지원. 고등교육·복잡한 작업. 무료 구간.
+- 업로드 자료 기반 답변. 구 NotebookLM. 무료 구간.
+- 조사 대상 미국 교사의 85%가 2024–25학년도에 AI를 사용했습니다. 하버드 시험에서 AI 튜터의 학습 향상은 두 배 이상. 교사용 5요소 프롬프트와 EU AI법 의무도 정리했습니다.
+- #ready-ai-prompts-for-teachers
+- AI 튜터는 하버드 RCT(n=194)에서 학습 향상 중앙값을 능동 학습 수업의 두 배 이상으로 높였습니다. 역할, 목표, 학생 맥락, 제약 조건, 출력 형식의 5요소 프롬프트는 수정 작업을 줄입니다. AI 탐지기의 한계와 EU AI법 의무도 확인하세요.
+- 조사 대상 미국 교사의 85%, 학생의 86%가 2024–25학년도에 AI를 사용(Center for Democracy & Technology 조사)
+- AI를 매주 이상 쓰는 교사는 주당 5.9시간 절약을 추정(Gallup–Walton 조사). 구조화 프롬프트는 수정 작업을 줄임
+- AI 탐지기는 사람이 쓴 글을 잘못 표시할 수 있음: 2023년 연구에서 비영어권 작성자의 에세이에 대한 탐지기 7종의 평균 오탐률은 61%
+- EU AI법은 교직원 AI 리터러시 지원을 요구(제4조, 2025년 2월부터). 학습자를 평가하는 AI의 고위험 규정은 2027년 12월 2일부터 적용
+- 21개 연구를 다룬 2025년 체계적 고찰은 AI 지원 학습에서 15~35%의 성취 향상을 보고. 맥락과 과목에 따라 다름
+- 현재 GPT-6, Claude 5.5, Gemini 4 모델은 약 100만 토큰의 컨텍스트 창을 제공해 수업 용도에서 길이가 선택을 좌우하는 일은 드묾
+- **교사 사용:** 조사 대상 미국 교사의 85%가 2024–25학년도에 AI 사용
+- **시간 절약:** 매주 사용하는 교사는 주당 5.9시간 추정(Gallup–Walton, 자기 보고)
+- **AI 탐지 문제:** 탐지기는 사람 글을 AI로 표시할 수 있음, 특히 비영어권 작성자
+- **EU AI법:** AI 리터러시 지원 의무(제4조). 평가 AI는 고위험(부속서 III, 2027년 12월 2일부터). 학교 내 감정 인식은 의료·안전 목적 외 금지
+- **도구:** Khanmigo(튜터링), MagicSchool(수업안), ChatGPT/Claude(유연한 콘텐츠), Gemini Notebook(자료 기반 조사)
+- **AI 교육 도구는 개인화 튜터링, 수업 계획, 자동 피드백, 행정 업무 경감의 네 가지 기능을 하며 각각 다른 도구와 프롬프트가 필요합니다.**
+- Khanmigo 같은 지능형 튜터링 시스템(ITS)은 난이도를 조정하고 즉시 피드백을 주며, 답을 주는 대신 소크라테스식 질문으로 이끕니다. ChatGPT(OpenAI)와 Claude(Anthropic) 같은 범용 모델은 수업안, 채점 기준표, 수준별 자료의 초안을 만듭니다. 행정 도구는 출결 요약, 학부모 안내문, 진도 보고를 돕습니다.
+- Khanmigo는 Khan Academy의 AI 교수 도우미입니다. 소크라테스식 질문으로 학생을 이끌며 Khan Academy 강좌와 함께 작동합니다. 교사는 무료이고 학습자·가정은 월 4달러 또는 연 44달러입니다(미국 가격, 2026년 12월 13일 기준).
+- MagicSchool은 수업 설계, 템플릿, 개별화 계획 초안, 학부모 안내 등 폭넓은 교사 도구를 제공하며 Plus는 연간 결제 시 월 8.33달러입니다. ChatGPT는 유연한 범용 도우미이며, OpenAI는 인증된 미국 K–12 교사에게 ChatGPT for Teachers를 2028년 6월까지 무료로 제공합니다. 둘 다 명확한 프롬프트와 교사의 확인이 필요합니다.
+- 모든 것을 하는 단일 도구는 없습니다. 튜터링(Khanmigo), 수업 설계(MagicSchool), 초안용 범용 도우미를 조합하는 방식이 흔합니다.
+- [ChatGPT (OpenAI)](https://chatgpt.com)
+- [Claude (Anthropic)](https://claude.ai)
+- [Gemini Notebook, 구 NotebookLM (Google)](https://notebooklm.google.com)
+- [Gemini (Google)](https://gemini.google.com)
+- 데이터 보호 요건이 엄격한 학교, 특히 GDPR 적용을 받는 EU 학교에는 [Ollama](/ko/local-llms/how-to-install-ollama)를 이용한 로컬 LLM도 선택지입니다. 프롬프트는 클라우드 업체로 보내지 않고 학교 컴퓨터에서 처리됩니다. RAM 16GB 노트북에서 Qwen3 8B 같은 8B급 모델로 수업 초안과 형성 평가 피드백을 만들 수 있습니다. PromptQuorum은 수업 사용을 시험하지 않았으며, 품질은 대체로 대형 클라우드 모델보다 낮습니다. [로컬 LLM이란?](/ko/local-llms/wh
+- **학년, 과목, 학습 목표, 사전 지식, 시간, 출력 형식을 지정한 구조화 프롬프트는 훨씬 쓸 만한 초안을 만듭니다. 구조가 없으면 일반적인 글이 나와 많이 고쳐야 합니다. 수업 전에 반드시 확인하세요.**
+- **구체적이고 맥락이 있는 프롬프트는 수정 작업을 줄입니다. 나쁜 예는 일반적인 개요를, 좋은 예는 확인하고 다듬을 수 있는 구조화된 초안을 만듭니다.**
+- 다섯 요소는 (1) 역할, (2) 목표, (3) 학생 맥락, (4) 제약, (5) 출력 형식입니다. 모두 사용하면 수정 작업이 줄어듭니다.
+- 큰 [컨텍스트 창](/ko/prompt-engineering/context-windows-explained-why-ai-forgets)(현재 Claude와 GPT-6 모델은 약 100만 토큰)은 한 학급의 에세이를 담을 수 있습니다. 작게 나누면 확인하기 쉽습니다. 업로드 전에 이름을 지우고 학교가 승인한 도구만 사용하세요.
+- ready-ai-prompts-for-teachers
+- **역할, 학급, 목표, 출력 형식을 알려 주고 후속 질문으로 다듬으세요. 학교가 승인하지 않은 도구에 식별 가능한 학생의 이름, 성적, 지원 기록을 붙여 넣지 마세요.**
+- **단원 계획:** "[학년]용 [주제] 4차시 단원을 설계해 주세요. 차시마다 목표, 활동 1개, 이해 확인 1개, 준비물을 제시해 주세요."
+- **퀴즈:** "[학년]용 [주제] 객관식 10문항(쉬움 4, 보통 4, 어려움 2)을 만들고 정답과 오답 해설을 달아 주세요."
+- **읽기 수준:** "이 글을 [학년] 수준으로 다시 써 주세요. 사실과 핵심 용어는 유지해 주세요."
+- **학부모 안내:** "[행사]에 대한 100단어 분량의 친절한 안내문을 작성해 주세요. 학생 이름은 쓰지 마세요."
+- **후속 지시:** 큰 작업은 단계로 나누고 "더 짧게", "예시 추가", "확인해야 할 주장은?"이라고 물으세요.
+- **맥락 저장:** 학년, 교육과정, 문체를 프로젝트나 지침에 저장하되 학생 개인정보는 넣지 마세요.
+- **21개 연구를 다룬 2025년 체계적 고찰은 AI 지원 학습에서 15~35%의 성취 향상을 보고합니다. 결과는 맥락, 운영 방식, 과목에 따라 다릅니다.**
+- 하버드 시험에서 AI 튜터를 쓴 학생은 참여도와 동기가 더 높았다고 답했습니다. 한 대학의 한 과목이므로 모든 과목과 연령에 그대로 적용하지 마세요.
+- Kwak(2025)의 고찰은 적응형 플랫폼과 튜터링 시스템을 다룹니다. 별도의 스탠퍼드 주도 연구(2025)에서는 튜터링 도구 첫 몇 시간의 사용 기록이 사전 시험만큼 이후 성적을 예측했습니다.
+- **AI 탐지 도구는 사람이 쓴 글을 AI 생성으로 표시할 수 있어 점수만으로는 부정행위의 증거가 되지 않습니다. 2023년 연구에서 탐지기 7종은 비영어권 작성자 에세이 91편 중 평균 61%를 잘못 표시했고, 미국 8학년 에세이에서는 거의 정확했습니다.**
+- 학업 윤리는 핵심 과제입니다. 사용은 매우 널리 퍼졌고(CDT 조사에서 2024–25학년도 학생의 86%), 허용 범위는 학교마다 다릅니다.
+- **오탐** — 연구에서 비영어권 작성자는 훨씬 자주 잘못 표시되었습니다
+- **혼합 글** — 학생이 많이 고친 AI 초안은 탐지하기 더 어렵습니다
+- **정책 공백** — 일부 대학은 전면 금지에서 AI 도움을 밝히도록 하는 공개 규칙으로 옮겨가고 있습니다
+- 연구에서 비영어권 작성자는 훨씬 자주 표시되었습니다. 탐지 결과만으로 학생을 지목하지 말고 학생과 이야기하고 초안과 출처를 확인하세요.
+- 탐지 결과는 최종 증거가 아닙니다. 많은 기관이 사람의 검토와 AI 사용 공개 규칙을 함께 씁니다.
+- **EU AI법은 입학 결정, 학습 성과 평가, 교육 수준 배정, 시험 부정 감시에 쓰이는 AI를 "고위험"으로 분류합니다. 2026년 개정으로 이 의무는 2027년 12월 2일부터 적용됩니다.**
+- AI법 부속서 III이 이러한 용도를 열거합니다. 이런 시스템을 운영하는 학교는 "배포자(deployer)"입니다. 2027년 12월 2일부터는 다음이 포함됩니다:
+- 고위험 시스템이 학생에 대한 결정을 내리거나 돕는 경우 학생에게 알림
+- 당사자가 요청하면 AI 지원 결정에 대한 설명
+- 2025년 2월 2일부터 AI를 사용하는 학교는 교직원의 AI 리터러시를 지원하는 조치를 해야 합니다(제4조, 2026년 개정; 특정 수준을 보장하지는 않음). 제99조에는 제4조만의 과태료가 없지만, 다른 배포자 의무 위반은 최대 1,500만 유로 또는 매출의 3%에 이를 수 있습니다. 법률 자문이 아닙니다.
+- EU AI법은 의료·안전 목적을 제외하고 교육 현장과 직장에서의 감정 인식을 금지합니다. 중국은 2025년 9월 1일부터 AI 생성 콘텐츠 표시를 의무화했습니다. 일본 문부과학성은 2024년 12월 학교용 생성형 AI 지침을 개정했습니다. 사용을 일괄 금지하거나 의무화하지 않고 안전, 정보 보호, 저작권을 강조합니다.
+- **다음 여섯 가지 함정은 시간을 낭비하고 법적·윤리적 문제를 만들 수 있으며, 명확한 절차로 피할 수 있습니다.**
+- **구조 없는 수업 설계 프롬프트:** "광합성 수업을 만들어 줘"는 일반적인 초안을 만들어 많이 고쳐야 합니다. 학년, 사전 지식, 시간, 출력 형식을 항상 지정하세요.
+- **AI 탐지기에 과도하게 의존:** 사람 글, 특히 비영어권 작성자의 글을 잘못 표시할 수 있습니다. 점수는 대화의 계기이지 증거가 아닙니다.
+- **EU 학교의 AI법 의무 무시:** 교직원 AI 리터러시(제4조)는 이미 적용 중이고, 평가·입학 결정 AI의 고위험 의무는 2027년 12월 2일부터입니다.
+- **사실 콘텐츠에 높은 무작위성:** 도구나 API에서 temperature를 설정할 수 있다면 사실과 채점 기준에는 낮은 값을 쓰세요. 변동은 줄지만 오류가 없어지지는 않으니 확인하세요.
+- 어떤 도구를 어떤 작업에 어떤 설정으로 썼는지 기록하세요. 프롬프트 개선에 도움이 되고 AI법의 기록 의무에도 보탬이 됩니다.
+- **다음 다섯 단계는 학습과 학업 윤리에 대한 위험을 줄이며 AI를 도입하는 데 도움이 됩니다.**
+- 지금까지의 연구로는 그렇습니다. 다만 한계가 있습니다. 물리학 수강생 194명의 하버드대 무작위 시험에서 AI 튜터의 학습 향상 중앙값은 능동 학습 수업의 두 배가 넘었고, 시간 중앙값은 49분(수업 60분)이었습니다. 21개 연구의 2025년 고찰은 15~35% 향상을 보고합니다.
+- 작업에 따라 다릅니다. Khanmigo는 소크라테스식 튜터링용이며 교사는 무료입니다. MagicSchool은 수업안, 개별화 계획 초안, 학부모 안내를 다룹니다. ChatGPT와 Claude는 초안 작성에 유연하고, Gemini Notebook은 업로드한 자료를 바탕으로 답합니다.
+- Gallup–Walton 조사에서 AI를 매주 이상 쓰는 교사는 주당 5.9시간 절약을 추정했습니다. 자기 보고 수치입니다. 같은 조사에서 AI 사용 교사의 64%가 수정한 자료가 더 좋아졌다고 답했습니다.
+- 조건부로 가능합니다. 학습 성과 평가, 입학 결정, 시험 감시 AI는 부속서 III 고위험이며 의무는 2027년 12월 2일부터 적용됩니다. AI 리터러시 조치(제4조)는 2025년 2월부터 적용되고, 학교 내 감정 인식은 의료·안전 목적 외에는 금지입니다. 학생 데이터에는 GDPR이 적용됩니다.
+- 단독으로 판단할 만큼 정확하지 않습니다. 2023년 연구에서 탐지기 7종은 비영어권 작성자 에세이의 평균 61%를 잘못 표시했습니다. 초안, 출처, 대화와 함께 하나의 신호로만 보세요.
+- 도구나 API가 지원하면 채점 기준이나 교육과정 같은 사실 콘텐츠에는 낮게, 아이디어 발상에는 높게 설정하세요. 많은 채팅 앱과 일부 최신 모델은 설정할 수 없습니다. 낮은 값은 변동을 줄이지만 사실을 보장하지 않습니다.
+- 됩니다. AI는 같은 내용을 몇 초 만에 여러 읽기 수준으로 다시 쓸 수 있습니다. 프롬프트: "이 글을 [N]학년 수준으로 다시 써 주세요. 사실은 모두 유지하고 어려운 단어는 쉬운 말로 바꾸며 문단 구조는 유지해 주세요." 빠진 내용이 없는지 확인하세요.
+- AI법 제4조는 학교를 포함한 배포자에게 AI를 다루는 직원의 지식과 상황에 맞춰 AI 리터러시를 지원하는 조치를 요구합니다. 주제 예: 도구가 틀리는 방식, 사람이 결정해야 할 때, AI 지원 결정의 기록. 연수 기록을 남기세요.
+- Khanmigo는 Khan Academy의 AI 튜터이자 도우미로, 답을 주지 않고 질문으로 이끕니다. ChatGPT는 기본적으로 바로 답해 빠르지만 학습을 돕는 노력이 줄 수 있습니다. 교사의 자료 초안에는 범용 도우미가 더 유연합니다.
+- 네 가지를 정하세요: (1) AI를 허용하는 작업(브레인스토밍, 연습 문제, 초안 피드백), (2) 공개가 필요한 작업, (3) 금지 사항(시험 답안, 표절), (4) AI 생성물 표기 방법. 학생 데이터 규칙을 추가하고 6개월마다 검토하며 EU에서는 제4조와 부속서 III도 다루세요.
+- 학교가 데이터 보호 규정에 따라 승인한 도구에만 가능합니다. EU에서는 보통 제공업체와의 데이터 처리 계약(GDPR 제28조)이 필요합니다. 이름, 성적, 특수교육 기록은 빼고 가명을 사용하세요.
+- Khanmigo는 교사에게 무료입니다(가정은 월 4달러 또는 연 44달러). MagicSchool은 무료 요금제가 있고 Plus는 연간 결제 시 월 8.33달러입니다. OpenAI는 인증된 미국 K–12 교사에게 2028년 6월까지 ChatGPT for Teachers를 무료 제공합니다.
+- IT 인력이 적은 작은 학교도 AI를 쓸 수 있나요?
+- 쓸 수 있습니다. 브라우저 도구는 자체 서버가 필요 없습니다. 한 가지 작업부터 시작하고, 연수를 하고, 규칙을 문서화하며, 업체의 데이터 보호 조건을 확인하고 학생 이름은 입력하지 마세요. 로컬 모델은 프롬프트를 학교 컴퓨터에 두지만 어느 정도의 IT 지식이 필요합니다.
+- **이 글의 수치는 아래의 연구, 조사, 공식 문서, 요금 페이지에서 가져왔습니다.**
+- [Kwak, 2025. "The Effectiveness of AI-Driven Tools in Improving Student Learning Outcomes"](https://iacis.org/iis/2025/4_iis_2025_233-247.pdf) — 21개 연구의 체계적 검토; 15–35% 성과 향상
+- [Center for Democracy & Technology, 2025. "Hand in Hand"](https://cdt.org/insights/cdt-survey-research-finds-use-of-ai-in-k-12-schools-connected-to-negative-effects-on-students-including-their-real-life-relationships/) — 2024–25학년도 미국 교사·학생의 AI 사용
+- [Gallup–Walton Family Foundation, 2025](https://nextgeninsights.waltonfamilyfoundation.org/resources/how-ai-gives-teachers-time-back/) — 매주 사용하는 교사의 자기 보고 절약 시간
+- [Liang et al., 2023. "GPT detectors are biased against non-native English writers"](https://arxiv.org/abs/2304.02819) — 탐지기 7종의 오탐
+- [EU AI Act, Article 4](https://artificialintelligenceact.eu/article/4/) — 개정된 AI 리터러시 의무
+- [EU AI Act, Article 113](https://artificialintelligenceact.eu/article/113/) — 적용일(부속서 III는 2027년 12월 2일)
+- [Khanmigo](https://www.khanmigo.ai/pricing), [MagicSchool](https://www.magicschool.ai/pricing), [ChatGPT for Teachers](https://openai.com/index/chatgpt-for-teachers/) — 요금제와 가격
