@@ -1,0 +1,379 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- MLC LLM Explained 2026: Compile for Phones and Browsers
+-  GitHub stars, repository at [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)
+- The project is hosted at [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) under the Apache 2.0 license and has passed 
+-  GitHub stars. It was initiated by members from CMU Catalyst, UW SAMPL, SJTU, OctoML, and the MLC community — a group rather than a single company. Tianqi Chen, a CMU professor and the creator of Apache TVM, XGBoost, and MXNet, is among its lead contributors.
+- This approach trades hand-written kernels for compiler-generated ones, so one toolchain can target many platforms, including in-browser WebGPU. Speed depends on the model and device, so measure on your own hardware.
+- **MLC LLM installs with pip from the project\'s own wheel index, ships a chat app for iOS and Android, and runs in browsers through the WebLLM package.** The right path depends on the target platform.
+- Create an isolated environment and install the package: the [installation guide](https://llm.mlc.ai/docs/install/mlc_llm) suggests Python 3.13 in conda, then a nightly wheel from mlc.ai, for example `python -m pip install --pre -U -f https://mlc.ai/wheels mlc-llm-nightly-cpu mlc-ai-nightly-cpu` (mac
+- Chat with a ready-made model: `mlc_llm chat HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC`. The [quick start](https://llm.mlc.ai/docs/get_started/quick_start) recommends at least 6 GB of free VRAM for this 4-bit Llama 3 8B example.
+- Start the local server: `mlc_llm serve HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC` listens on 127.0.0.1:8000 by default and accepts OpenAI-style requests at /v1/chat/completions.
+- To use your own model, run `mlc_llm gen_config`, then `mlc_llm convert_weight`, and optionally `mlc_llm compile`. Ready-converted models are published under [mlc-ai on Hugging Face](https://huggingface.co/mlc-ai).
+- For iPhone and iPad, install the free [MLC Chat app](https://apps.apple.com/us/app/mlc-chat/id6448482937); for Android, the project provides a [demo APK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android-09262024/mlc-chat.apk) built for the Samsung S23 (Snapdragon 8 Gen 2). To 
+- For browser deployment with no server, use [WebLLM](https://github.com/mlc-ai/web-llm) (npm package @mlc-ai/web-llm), which runs client-side via WebGPU.
+- Test on the target device or browser to confirm that acceleration is active on the expected backend (CUDA, Vulkan, Metal, ROCm, OpenCL or WebGPU).
+- The install guide lists a CPU package, but the project\'s published support table covers GPU backends (CUDA, Vulkan, Metal, ROCm, WebGPU and mobile OpenCL). For CPU-first use, llama.cpp is the more common choice.
+- **MLC LLM\'s defining feature is breadth of platform support, spanning mobile operating systems and web browsers alongside desktop GPUs.** llama.cpp also covers many of these targets; the difference is that MLC LLM reaches them through one compiler.
+- MLC LLM\'s closest comparisons are other engines aiming at broad hardware support. It and its sibling WebLLM are the compiler-based options in this set.
+- NVIDIA GPUs only, throughput focus
+- llama.cpp is a C/C++ engine with hand-written backends and loads GGUF files directly; it also runs on phones and has a WebGPU backend. MLC LLM uses a compiler (Apache TVM) to generate code per target and works with MLC-format models.
+- Does MLC LLM have an OpenAI-compatible server?
+- Yes. The command `mlc_llm serve` starts a REST server, by default on 127.0.0.1:8000, that accepts OpenAI-style requests at /v1/chat/completions. The same MLCEngine is also available from Python.
+- Where do MLC LLM models come from?
+- Converted models are published under [mlc-ai on Hugging Face](https://huggingface.co/mlc-ai), and you can convert your own with `mlc_llm gen_config` and `mlc_llm convert_weight`. MLC LLM does not use GGUF files the way llama.cpp does.
+- Is MLC LLM faster than llama.cpp?
+- It depends on device and workload. A [2025 arXiv study](https://arxiv.org/abs/2511.05502) on a Mac Studio M2 Ultra reported lower time-to-first-token for MLC-LLM at moderate prompt sizes and the highest sustained throughput for MLX. PromptQuorum has not tested this.
+- What is the @mlc-ai/web-llm package?
+- It is the npm package of [WebLLM](https://github.com/mlc-ai/web-llm), the sibling project that runs models in the browser on WebGPU and offers an OpenAI-style JavaScript API. Version 0.2.89 was released on November 17, 2026.
+- Is MLC LLM still maintained?
+- Yes. The mlc-llm repository received its latest commit on December 12, 2026. It does not publish regular versioned releases, so install from the nightly wheels. The prebuilt MLC Chat iOS app is much older: version 1.6 dates from September 27, 2024.
+- https://llm.mlc.ai/docs/install/mlc_llm
+- MLC LLM installation guide
+- Official pip commands per backend and platform.
+- https://llm.mlc.ai/docs/get_started/quick_start
+- Python, server and command-line examples.
+- https://llm.mlc.ai/docs/deploy/android.html
+- Demo APK and build steps.
+- https://llm.mlc.ai/docs/deploy/ios.html
+- App Store app and Swift SDK build steps.
+- https://llm.mlc.ai/docs/deploy/rest.html
+- OpenAI-compatible server reference.
+- https://apps.apple.com/us/app/mlc-chat/id6448482937
+- MLC Chat on the App Store
+- Current iOS app version and release date.
+- https://arxiv.org/abs/2511.05502
+- Local LLM inference on Apple Silicon (arXiv 2511.05502)
+- Study comparing MLX, MLC-LLM, Ollama, llama.cpp and PyTorch MPS.
+- [TensorRT-LLM](/power-local-llm/tensorrt-llm-explained) — NVIDIA\'s own inference library, focused on NVIDIA GPUs.
+- MLC LLM im Überblick 2026: Für jedes Ziel kompiliert
+-  GitHub-Sterne, Repository unter [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)
+- Das Projekt liegt unter [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) unter der Apache-2.0-Lizenz und hat 
+-  GitHub-Sterne überschritten. Initiiert wurde es von Mitgliedern aus CMU Catalyst, UW SAMPL, SJTU, OctoML und der MLC-Community — einer Gruppe statt eines einzelnen Unternehmens. Tianqi Chen, CMU-Professor und Erfinder von Apache TVM, XGBoost und MXNet, zählt zu den führenden Mitwirkenden.
+- Dieser Ansatz ersetzt handgeschriebene Kernel durch vom Compiler erzeugte, sodass eine Toolchain viele Plattformen erreicht, auch WebGPU im Browser. Die Geschwindigkeit hängt von Modell und Gerät ab; messen Sie auf Ihrer eigenen Hardware.
+- **MLC LLM wird per pip aus dem eigenen Wheel-Index des Projekts installiert, bietet eine Chat-App für iOS und Android und läuft über das Paket WebLLM im Browser.** Der richtige Weg hängt von der Zielplattform ab.
+- Legen Sie eine getrennte Umgebung an und installieren Sie das Paket: Die [Installationsanleitung](https://llm.mlc.ai/docs/install/mlc_llm) empfiehlt Python 3.13 in conda und dann ein Nightly-Wheel von mlc.ai, zum Beispiel `python -m pip install --pre -U -f https://mlc.ai/wheels mlc-llm-nightly-cpu m
+- Chatten Sie mit einem fertigen Modell: `mlc_llm chat HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC`. Der [Schnellstart](https://llm.mlc.ai/docs/get_started/quick_start) empfiehlt für dieses 4-Bit-Beispiel mit Llama 3 8B mindestens 6 GB freien VRAM.
+- Starten Sie den lokalen Server: `mlc_llm serve HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC` lauscht standardmäßig auf 127.0.0.1:8000 und nimmt Anfragen im OpenAI-Format unter /v1/chat/completions an.
+- Für ein eigenes Modell führen Sie `mlc_llm gen_config`, dann `mlc_llm convert_weight` und optional `mlc_llm compile` aus. Fertig konvertierte Modelle liegen unter [mlc-ai auf Hugging Face](https://huggingface.co/mlc-ai).
+- Für iPhone und iPad installieren Sie die kostenlose [App MLC Chat](https://apps.apple.com/us/app/mlc-chat/id6448482937); für Android stellt das Projekt eine [Demo-APK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android-09262024/mlc-chat.apk) bereit, die für das Samsung S23 (Snap
+- Für den Einsatz im Browser ohne Server nutzen Sie [WebLLM](https://github.com/mlc-ai/web-llm) (npm-Paket @mlc-ai/web-llm), das clientseitig über WebGPU läuft.
+- Testen Sie auf dem Zielgerät oder im Browser, ob die Beschleunigung auf dem erwarteten Backend aktiv ist (CUDA, Vulkan, Metal, ROCm, OpenCL oder WebGPU).
+- Die Installationsanleitung führt ein CPU-Paket auf, die veröffentlichte Support-Tabelle des Projekts nennt jedoch GPU-Backends (CUDA, Vulkan, Metal, ROCm, WebGPU und mobiles OpenCL). Für reinen CPU-Betrieb ist llama.cpp die üblichere Wahl.
+- **Das prägende Merkmal von MLC LLM ist die Breite der Plattformunterstützung: mobile Betriebssysteme und Webbrowser neben Desktop-GPUs.** llama.cpp deckt viele dieser Ziele ebenfalls ab; der Unterschied ist, dass MLC LLM sie über einen Compiler erreicht.
+- Die engsten Vergleiche zu MLC LLM sind andere Engines mit breiter Hardware-Unterstützung. MLC LLM und sein Schwesterprojekt WebLLM sind in dieser Gruppe die Compiler-basierten Optionen.
+- Nur NVIDIA-GPUs, Fokus auf Durchsatz
+- llama.cpp ist eine C/C++-Engine mit handgeschriebenen Backends, die GGUF-Dateien direkt lädt; sie läuft auch auf Telefonen und hat ein WebGPU-Backend. MLC LLM erzeugt den Code pro Ziel mit einem Compiler (Apache TVM) und arbeitet mit Modellen im MLC-Format.
+- Hat MLC LLM einen OpenAI-kompatiblen Server?
+- Ja. `mlc_llm serve` startet einen REST-Server, standardmäßig auf 127.0.0.1:8000, der Anfragen im OpenAI-Format unter /v1/chat/completions annimmt. Dieselbe MLCEngine ist auch aus Python nutzbar.
+- Woher kommen die Modelle für MLC LLM?
+- Konvertierte Modelle liegen unter [mlc-ai auf Hugging Face](https://huggingface.co/mlc-ai), eigene konvertieren Sie mit `mlc_llm gen_config` und `mlc_llm convert_weight`. Anders als llama.cpp arbeitet MLC LLM nicht mit GGUF-Dateien.
+- Ist MLC LLM schneller als llama.cpp?
+- Das hängt von Gerät und Aufgabe ab. Eine [arXiv-Studie von 2025](https://arxiv.org/abs/2511.05502) auf einem Mac Studio M2 Ultra meldet für MLC-LLM eine kürzere Zeit bis zum ersten Token bei mittellangen Prompts und für MLX den höchsten Dauerdurchsatz. PromptQuorum hat das nicht getestet.
+- Was ist das Paket @mlc-ai/web-llm?
+- Es ist das npm-Paket von [WebLLM](https://github.com/mlc-ai/web-llm), dem Schwesterprojekt, das Modelle über WebGPU im Browser ausführt und eine JavaScript-API im OpenAI-Stil bietet. Version 0.2.89 erschien am 17. November 2026.
+- Wird MLC LLM noch gepflegt?
+- Ja. Der letzte Commit im Repository mlc-llm stammt vom 12. Dezember 2026. Regelmäßige Versions-Releases gibt es nicht, installiert wird aus den Nightly-Wheels. Die fertige iOS-App MLC Chat ist deutlich älter: Version 1.6 stammt vom 27. September 2024.
+- https://llm.mlc.ai/docs/install/mlc_llm
+- MLC LLM Installationsanleitung
+- Offizielle pip-Befehle je Backend und Plattform.
+- https://llm.mlc.ai/docs/get_started/quick_start
+- Beispiele für Python, Server und Kommandozeile.
+- https://llm.mlc.ai/docs/deploy/android.html
+- MLC LLM Android-Anleitung
+- Demo-APK und Build-Schritte.
+- https://llm.mlc.ai/docs/deploy/ios.html
+- App-Store-App und Build mit dem Swift-SDK.
+- https://llm.mlc.ai/docs/deploy/rest.html
+- Referenz des OpenAI-kompatiblen Servers.
+- https://apps.apple.com/us/app/mlc-chat/id6448482937
+- Aktuelle Version und Datum der iOS-App.
+- https://arxiv.org/abs/2511.05502
+- Lokale LLM-Inferenz auf Apple Silicon (arXiv 2511.05502)
+- Vergleichsstudie zu MLX, MLC-LLM, Ollama, llama.cpp und PyTorch MPS.
+- [TensorRT-LLM](/de/power-local-llm/tensorrt-llm-explained) — NVIDIAs eigene Inferenzbibliothek für NVIDIA-GPUs.
+- MLC LLM expliqué 2026 : compiler pour chaque cible
+-  étoiles GitHub, dépôt sur [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)
+- Le projet est hébergé sur [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) sous licence Apache 2.0 et a dépassé 
+-  étoiles GitHub. Il a été initié par des membres de CMU Catalyst, UW SAMPL, SJTU, OctoML et de la communauté MLC — un groupe plutôt qu\'une seule entreprise. Tianqi Chen, professeur à CMU et créateur d\'Apache TVM, XGBoost et MXNet, figure parmi ses principaux contributeurs.
+- Cette approche remplace les noyaux écrits à la main par des noyaux générés par un compilateur : une seule chaîne d\'outils atteint ainsi de nombreuses plateformes, dont WebGPU dans le navigateur. La vitesse dépend du modèle et de l\'appareil ; mesurez sur votre propre matériel.
+- **MLC LLM s\'installe avec pip depuis l\'index de paquets du projet, propose une application de chat pour iOS et Android, et fonctionne dans le navigateur via le paquet WebLLM.** La bonne voie dépend de la plateforme cible.
+- Créez un environnement isolé et installez le paquet : le [guide d\'installation](https://llm.mlc.ai/docs/install/mlc_llm) suggère Python 3.13 avec conda, puis une version nightly depuis mlc.ai, par exemple `python -m pip install --pre -U -f https://mlc.ai/wheels mlc-llm-nightly-cpu mlc-ai-nightly-cp
+- Discutez avec un modèle prêt à l\'emploi : `mlc_llm chat HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC`. Le [démarrage rapide](https://llm.mlc.ai/docs/get_started/quick_start) recommande au moins 6 GB de VRAM libre pour cet exemple Llama 3 8B en 4 bits.
+- Lancez le serveur local : `mlc_llm serve HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC` écoute par défaut sur 127.0.0.1:8000 et accepte les requêtes au format OpenAI sur /v1/chat/completions.
+- Pour votre propre modèle, exécutez `mlc_llm gen_config`, puis `mlc_llm convert_weight` et, si vous le souhaitez, `mlc_llm compile`. Des modèles déjà convertis sont publiés sous [mlc-ai sur Hugging Face](https://huggingface.co/mlc-ai).
+- Sur iPhone et iPad, installez l\'application gratuite [MLC Chat](https://apps.apple.com/us/app/mlc-chat/id6448482937) ; pour Android, le projet fournit un [APK de démonstration](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android-09262024/mlc-chat.apk) conçu pour le Samsung S23 (
+- Pour un déploiement navigateur sans serveur, utilisez [WebLLM](https://github.com/mlc-ai/web-llm) (paquet npm @mlc-ai/web-llm), qui s\'exécute côté client via WebGPU.
+- Testez sur l\'appareil ou le navigateur cible que l\'accélération est active sur le backend attendu (CUDA, Vulkan, Metal, ROCm, OpenCL ou WebGPU).
+- Le guide d\'installation propose un paquet CPU, mais le tableau de compatibilité publié par le projet porte sur les backends GPU (CUDA, Vulkan, Metal, ROCm, WebGPU et OpenCL mobile). Pour un usage centré sur le CPU, llama.cpp est le choix le plus courant.
+- **La caractéristique de MLC LLM est l\'étendue des plateformes prises en charge : systèmes mobiles et navigateurs web en plus des GPU de bureau.** llama.cpp couvre aussi beaucoup de ces cibles ; la différence est que MLC LLM les atteint avec un seul compilateur.
+- Les comparaisons les plus proches de MLC LLM sont d\'autres moteurs visant un large support matériel. Avec son projet compagnon WebLLM, il représente l\'approche par compilateur dans ce groupe.
+- GPU NVIDIA uniquement, axé débit
+- llama.cpp est un moteur C/C++ aux backends écrits à la main qui charge directement les fichiers GGUF ; il fonctionne aussi sur téléphone et dispose d\'un backend WebGPU. MLC LLM génère le code de chaque cible avec un compilateur (Apache TVM) et utilise des modèles au format MLC.
+- MLC LLM propose-t-il un serveur compatible OpenAI ?
+- Oui. `mlc_llm serve` lance un serveur REST, par défaut sur 127.0.0.1:8000, qui accepte les requêtes au format OpenAI sur /v1/chat/completions. Le même MLCEngine est aussi accessible depuis Python.
+- D\'où viennent les modèles de MLC LLM ?
+- Des modèles convertis sont publiés sous [mlc-ai sur Hugging Face](https://huggingface.co/mlc-ai), et vous pouvez convertir les vôtres avec `mlc_llm gen_config` et `mlc_llm convert_weight`. Contrairement à llama.cpp, MLC LLM n\'utilise pas les fichiers GGUF.
+- MLC LLM est-il plus rapide que llama.cpp ?
+- Cela dépend de l\'appareil et de la charge. Une [étude arXiv de 2025](https://arxiv.org/abs/2511.05502) sur un Mac Studio M2 Ultra rapporte un délai avant le premier token plus court pour MLC-LLM sur des prompts de taille moyenne, et le débit soutenu le plus élevé pour MLX. PromptQuorum n\'a pas tes
+- Qu\'est-ce que le paquet @mlc-ai/web-llm ?
+- C\'est le paquet npm de [WebLLM](https://github.com/mlc-ai/web-llm), le projet compagnon qui exécute des modèles dans le navigateur avec WebGPU et offre une API JavaScript de style OpenAI. La version 0.2.89 est parue le 17 novembre 2026.
+- MLC LLM est-il toujours maintenu ?
+- Oui. Le dernier commit du dépôt mlc-llm date du 12 décembre 2026. Le projet ne publie pas de versions numérotées régulières : l\'installation passe par les paquets nightly. L\'application iOS MLC Chat est bien plus ancienne : la version 1.6 date du 27 septembre 2024.
+- https://llm.mlc.ai/docs/install/mlc_llm
+- Guide d\'installation de MLC LLM
+- Commandes pip officielles par backend et plateforme.
+- https://llm.mlc.ai/docs/get_started/quick_start
+- Démarrage rapide de MLC LLM
+- Exemples Python, serveur et ligne de commande.
+- https://llm.mlc.ai/docs/deploy/android.html
+- APK de démonstration et étapes de compilation.
+- https://llm.mlc.ai/docs/deploy/ios.html
+- Application App Store et SDK Swift.
+- https://llm.mlc.ai/docs/deploy/rest.html
+- Référence du serveur compatible OpenAI.
+- https://apps.apple.com/us/app/mlc-chat/id6448482937
+- MLC Chat sur l\'App Store
+- Version et date actuelles de l\'application iOS.
+- https://arxiv.org/abs/2511.05502
+- Inférence LLM locale sur Apple Silicon (arXiv 2511.05502)
+- Étude comparant MLX, MLC-LLM, Ollama, llama.cpp et PyTorch MPS.
+- [TensorRT-LLM](/fr/power-local-llm/tensorrt-llm-explained) — la bibliothèque d\'inférence de NVIDIA, dédiée aux GPU NVIDIA.
+- MLC LLM 2026: compilar para cada destino
+-  estrellas en GitHub, repositorio en [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)
+- El proyecto está alojado en [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) bajo licencia Apache 2.0 y ha superado 
+-  estrellas en GitHub. Fue iniciado por miembros de CMU Catalyst, UW SAMPL, SJTU, OctoML y la comunidad MLC — un grupo, no una sola empresa. Tianqi Chen, profesor de CMU y creador de Apache TVM, XGBoost y MXNet, está entre sus principales colaboradores.
+- Este enfoque sustituye los kernels escritos a mano por kernels generados por un compilador, de modo que una sola cadena de herramientas llega a muchas plataformas, incluida WebGPU en el navegador. La velocidad depende del modelo y del dispositivo; mídela en tu propio hardware.
+- **MLC LLM se instala con pip desde el índice de paquetes del propio proyecto, ofrece una app de chat para iOS y Android y funciona en el navegador mediante el paquete WebLLM.** La vía adecuada depende de la plataforma de destino.
+- Crea un entorno aislado e instala el paquete: la [guía de instalación](https://llm.mlc.ai/docs/install/mlc_llm) sugiere Python 3.13 con conda y después una versión nightly desde mlc.ai, por ejemplo `python -m pip install --pre -U -f https://mlc.ai/wheels mlc-llm-nightly-cpu mlc-ai-nightly-cpu` (macO
+- Conversa con un modelo ya preparado: `mlc_llm chat HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC`. El [inicio rápido](https://llm.mlc.ai/docs/get_started/quick_start) recomienda al menos 6 GB de VRAM libre para este ejemplo de Llama 3 8B en 4 bits.
+- Arranca el servidor local: `mlc_llm serve HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC` escucha por defecto en 127.0.0.1:8000 y acepta peticiones con formato OpenAI en /v1/chat/completions.
+- Para usar tu propio modelo, ejecuta `mlc_llm gen_config`, luego `mlc_llm convert_weight` y, si quieres, `mlc_llm compile`. Hay modelos ya convertidos en [mlc-ai en Hugging Face](https://huggingface.co/mlc-ai).
+- En iPhone y iPad, instala la app gratuita [MLC Chat](https://apps.apple.com/us/app/mlc-chat/id6448482937); para Android, el proyecto ofrece un [APK de demostración](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android-09262024/mlc-chat.apk) creado para el Samsung S23 (Snapdragon 8
+- Para desplegar en el navegador sin servidor, usa [WebLLM](https://github.com/mlc-ai/web-llm) (paquete npm @mlc-ai/web-llm), que se ejecuta en el cliente mediante WebGPU.
+- Prueba en el dispositivo o navegador de destino que la aceleración esté activa en el backend esperado (CUDA, Vulkan, Metal, ROCm, OpenCL o WebGPU).
+- La guía de instalación incluye un paquete para CPU, pero la tabla de compatibilidad publicada por el proyecto cubre backends de GPU (CUDA, Vulkan, Metal, ROCm, WebGPU y OpenCL móvil). Para un uso centrado en CPU, llama.cpp es la opción más habitual.
+- **El rasgo que define a MLC LLM es la amplitud de plataformas: sistemas móviles y navegadores web además de GPU de escritorio.** llama.cpp también cubre muchos de estos destinos; la diferencia es que MLC LLM llega a ellos con un único compilador.
+- Las comparaciones más cercanas a MLC LLM son otros motores que buscan un amplio soporte de hardware. Junto con su proyecto hermano WebLLM, representa el enfoque de compilador en este grupo.
+- Solo GPU NVIDIA, foco en rendimiento
+- llama.cpp es un motor en C/C++ con backends escritos a mano que carga archivos GGUF directamente; también funciona en móviles y tiene un backend WebGPU. MLC LLM genera el código de cada destino con un compilador (Apache TVM) y usa modelos en formato MLC.
+- ¿Tiene MLC LLM un servidor compatible con OpenAI?
+- Sí. `mlc_llm serve` inicia un servidor REST, por defecto en 127.0.0.1:8000, que acepta peticiones con formato OpenAI en /v1/chat/completions. El mismo MLCEngine también se usa desde Python.
+- ¿De dónde salen los modelos de MLC LLM?
+- Hay modelos convertidos en [mlc-ai en Hugging Face](https://huggingface.co/mlc-ai), y puedes convertir los tuyos con `mlc_llm gen_config` y `mlc_llm convert_weight`. A diferencia de llama.cpp, MLC LLM no usa archivos GGUF.
+- ¿Es MLC LLM más rápido que llama.cpp?
+- Depende del dispositivo y de la carga. Un [estudio de arXiv de 2025](https://arxiv.org/abs/2511.05502) en un Mac Studio M2 Ultra informa de menor tiempo hasta el primer token en MLC-LLM con prompts de tamaño medio y del mayor rendimiento sostenido en MLX. PromptQuorum no lo ha probado.
+- ¿Qué es el paquete @mlc-ai/web-llm?
+- Es el paquete npm de [WebLLM](https://github.com/mlc-ai/web-llm), el proyecto hermano que ejecuta modelos en el navegador con WebGPU y ofrece una API de JavaScript al estilo de OpenAI. La versión 0.2.89 se publicó el 17 de noviembre de 2026.
+- ¿Se sigue manteniendo MLC LLM?
+- Sí. El último commit del repositorio mlc-llm es del 12 de diciembre de 2026. No publica versiones numeradas con regularidad, así que se instala desde las versiones nightly. La app MLC Chat para iOS es mucho más antigua: la versión 1.6 es del 27 de septiembre de 2024.
+- https://llm.mlc.ai/docs/install/mlc_llm
+- Guía de instalación de MLC LLM
+- Comandos pip oficiales por backend y plataforma.
+- https://llm.mlc.ai/docs/get_started/quick_start
+- Ejemplos de Python, servidor y línea de comandos.
+- https://llm.mlc.ai/docs/deploy/android.html
+- Guía de Android de MLC LLM
+- APK de demostración y pasos de compilación.
+- https://llm.mlc.ai/docs/deploy/ios.html
+- App de App Store y SDK de Swift.
+- https://llm.mlc.ai/docs/deploy/rest.html
+- Referencia del servidor compatible con OpenAI.
+- https://apps.apple.com/us/app/mlc-chat/id6448482937
+- Versión y fecha actuales de la app para iOS.
+- https://arxiv.org/abs/2511.05502
+- Inferencia local de LLM en Apple Silicon (arXiv 2511.05502)
+- Estudio que compara MLX, MLC-LLM, Ollama, llama.cpp y PyTorch MPS.
+- [TensorRT-LLM](/es/power-local-llm/tensorrt-llm-explained) — la biblioteca de inferencia de NVIDIA para sus propias GPU.
+- MLC LLM 解説 2026：ターゲットごとにコンパイル
+- 以上のGitHubスター、リポジトリは[github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)
+- プロジェクトは[github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)でApache 2.0ライセンスの下にホストされ、
+- のGitHubスターを超えている。CMU Catalyst、UW SAMPL、SJTU、OctoML、MLCコミュニティのメンバーによって開始された——単一企業ではなくグループによるものである。CMU教授でApache TVM・XGBoost・MXNetの開発者でもあるTianqi Chen氏が主要な貢献者の一人である。
+- 手書きのカーネルの代わりにコンパイラが生成したカーネルを使うことで、ブラウザのWebGPUを含む多くのプラットフォームを1つのツールチェーンで対象にできます。速度はモデルと端末で変わるため、自分のハードウェアで測定してください。
+- **MLC LLMはプロジェクト独自のパッケージ配布先からpipで導入でき、iOSとAndroid向けのチャットアプリがあり、ブラウザではWebLLMパッケージで動きます。** 最適な方法は対象プラットフォームによって異なります。
+- 専用の環境を作ってパッケージを導入します。[インストールガイド](https://llm.mlc.ai/docs/install/mlc_llm)はcondaでPython 3.13を使い、mlc.aiのnightlyパッケージを入れる方法を案内しています。例: `python -m pip install --pre -U -f https://mlc.ai/wheels mlc-llm-nightly-cpu mlc-ai-nightly-cpu`（macOSはMetal、WindowsはVulkan）。LinuxにはCUDA版とROCm版が別にあります。
+- 用意済みのモデルで会話します: `mlc_llm chat HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC`。[クイックスタート](https://llm.mlc.ai/docs/get_started/quick_start)は、この4bit版Llama 3 8Bの例では6 GB以上の空きVRAMを推奨しています。
+- ローカルサーバーを起動します: `mlc_llm serve HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC` は既定で127.0.0.1:8000で待ち受け、/v1/chat/completionsでOpenAI形式のリクエストを受け付けます。
+- 自分のモデルを使う場合は `mlc_llm gen_config`、`mlc_llm convert_weight`、必要に応じて `mlc_llm compile` を実行します。変換済みモデルは[Hugging Faceのmlc-ai](https://huggingface.co/mlc-ai)で公開されています。
+- iPhoneとiPadでは無料の[MLC Chatアプリ](https://apps.apple.com/us/app/mlc-chat/id6448482937)を入れます。Android向けには、Samsung S23（Snapdragon 8 Gen 2）用にビルドされた[デモAPK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android-09262024/mlc-chat.apk)が提供されています。自作アプリは[iOS](https://llm.mlc.ai/docs/deploy/ios.ht
+- サーバーなしでブラウザに組み込むには[WebLLM](https://github.com/mlc-ai/web-llm)（npmパッケージ @mlc-ai/web-llm）を使います。WebGPUで端末側だけで動きます。
+- 対象の端末やブラウザで、想定したバックエンド（CUDA、Vulkan、Metal、ROCm、OpenCL、WebGPU）の高速化が有効かを確認します。
+- インストールガイドにはCPU版パッケージもありますが、プロジェクトが公開している対応表はGPUバックエンド（CUDA、Vulkan、Metal、ROCm、WebGPU、モバイルのOpenCL）が中心です。CPU主体ならllama.cppを選ぶのが一般的です。
+- **MLC LLMの特徴は対応プラットフォームの広さで、デスクトップGPUに加えてモバイルOSとWebブラウザも対象です。** llama.cppもこれらの多くに対応していますが、違いはMLC LLMが1つのコンパイラでそれらに到達する点です。
+- MLC LLMに近いのは、幅広いハードウェア対応を目指す他のエンジンです。この中ではMLC LLMと姉妹プロジェクトのWebLLMがコンパイラ方式です。
+- llama.cppは手書きのバックエンドを持つC/C++エンジンで、GGUFファイルを直接読み込みます。スマートフォンでも動き、WebGPUバックエンドもあります。MLC LLMはコンパイラ（Apache TVM）でターゲットごとのコードを生成し、MLC形式のモデルを使います。
+- MLC LLMにOpenAI互換サーバーはありますか？
+- はい。`mlc_llm serve` でRESTサーバーが起動します。既定は127.0.0.1:8000で、/v1/chat/completionsでOpenAI形式のリクエストを受け付けます。同じMLCEngineはPythonからも利用できます。
+- 変換済みモデルは[Hugging Faceのmlc-ai](https://huggingface.co/mlc-ai)で公開されています。自分のモデルは `mlc_llm gen_config` と `mlc_llm convert_weight` で変換できます。llama.cppと違い、GGUFファイルは使いません。
+- MLC LLMはllama.cppより速いですか？
+- 端末と用途によります。Mac Studio M2 Ultraを使った[2025年のarXiv論文](https://arxiv.org/abs/2511.05502)は、中程度の長さのプロンプトではMLC-LLMの最初のトークンまでの時間が短く、持続スループットはMLXが最も高いと報告しています。PromptQuorumはこの点をテストしていません。
+- @mlc-ai/web-llmパッケージとは何ですか？
+- 姉妹プロジェクト[WebLLM](https://github.com/mlc-ai/web-llm)のnpmパッケージです。WebGPUを使ってブラウザ内でモデルを実行し、OpenAI形式のJavaScript APIを提供します。バージョン0.2.89は2026年11月17日に公開されました。
+- はい。mlc-llmリポジトリの最新コミットは2026年12月12日です。定期的なバージョンリリースはなく、nightlyパッケージから導入します。iOSアプリのMLC Chatはかなり古く、バージョン1.6は2024年9月27日公開です。
+- https://llm.mlc.ai/docs/install/mlc_llm
+- https://llm.mlc.ai/docs/get_started/quick_start
+- https://llm.mlc.ai/docs/deploy/android.html
+- https://llm.mlc.ai/docs/deploy/ios.html
+- https://llm.mlc.ai/docs/deploy/rest.html
+- https://apps.apple.com/us/app/mlc-chat/id6448482937
+- https://arxiv.org/abs/2511.05502
+- Apple SiliconでのローカルLLM推論（arXiv 2511.05502）
+- MLX、MLC-LLM、Ollama、llama.cpp、PyTorch MPSの比較研究。
+- [TensorRT-LLM](/ja/power-local-llm/tensorrt-llm-explained) — NVIDIA GPU向けのNVIDIA自身の推論ライブラリ。
+-  GitHub 星标,仓库地址 [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)
+- 该项目托管在 [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm),采用 Apache 2.0 许可证,已获得
+-  个 GitHub 星标。它由 CMU Catalyst、UW SAMPL、SJTU、OctoML 及 MLC 社区的成员共同发起——是一个群体而非单一公司。CMU 教授、Apache TVM、XGBoost 和 MXNet 的创建者 Tianqi Chen 是其主要贡献者之一。
+- 这种方式用编译器生成的内核代替手写内核,因此一套工具链即可覆盖多种平台,包括浏览器中的 WebGPU。速度取决于模型和设备,请在自己的硬件上实测。
+- **MLC LLM 通过 pip 从项目自己的软件包索引安装,提供 iOS 和 Android 聊天应用,并借助 WebLLM 软件包在浏览器中运行。** 具体路径取决于目标平台。
+- 创建独立环境并安装软件包:[安装指南](https://llm.mlc.ai/docs/install/mlc_llm)建议在 conda 中使用 Python 3.13,再从 mlc.ai 安装 nightly 版本,例如 `python -m pip install --pre -U -f https://mlc.ai/wheels mlc-llm-nightly-cpu mlc-ai-nightly-cpu`(macOS 使用 Metal,Windows 使用 Vulkan)。Linux 另有 CUDA 和 ROCm 版本。
+- 使用现成模型对话:`mlc_llm chat HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC`。[快速入门](https://llm.mlc.ai/docs/get_started/quick_start)建议为这个 4 bit 的 Llama 3 8B 示例预留至少 6 GB 空闲 VRAM。
+- 启动本地服务器:`mlc_llm serve HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC` 默认监听 127.0.0.1:8000,并在 /v1/chat/completions 接收 OpenAI 格式的请求。
+- 如需使用自己的模型,依次运行 `mlc_llm gen_config`、`mlc_llm convert_weight`,并可选运行 `mlc_llm compile`。已转换的模型发布在 [Hugging Face 的 mlc-ai](https://huggingface.co/mlc-ai)。
+- 在 iPhone 和 iPad 上安装免费的 [MLC Chat 应用](https://apps.apple.com/us/app/mlc-chat/id6448482937);Android 方面,项目提供为 Samsung S23(Snapdragon 8 Gen 2)构建的[演示 APK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android-09262024/mlc-chat.apk)。开发自己的应用请参考 [iOS](https://llm.mlc.ai/docs/deploy/ios.htm
+- 无服务器的浏览器部署请使用 [WebLLM](https://github.com/mlc-ai/web-llm)(npm 软件包 @mlc-ai/web-llm),它通过 WebGPU 完全在客户端运行。
+- 在目标设备或浏览器上测试,确认预期的后端(CUDA、Vulkan、Metal、ROCm、OpenCL 或 WebGPU)已启用加速。
+- 安装指南列出了 CPU 软件包,但项目公布的支持表以 GPU 后端为主(CUDA、Vulkan、Metal、ROCm、WebGPU 以及移动端 OpenCL)。以 CPU 为主的场景,llama.cpp 是更常见的选择。
+- **MLC LLM 的标志性特点是平台覆盖广:除桌面 GPU 外,还支持移动操作系统和 Web 浏览器。** llama.cpp 也覆盖其中许多目标;区别在于 MLC LLM 通过同一个编译器实现。
+- 与 MLC LLM 最接近的是其他追求广泛硬件支持的引擎。在这一组中,MLC LLM 及其兄弟项目 WebLLM 采用基于编译器的方式。
+- llama.cpp 是采用手写后端的 C/C++ 引擎,可直接加载 GGUF 文件;它也能在手机上运行,并带有 WebGPU 后端。MLC LLM 用编译器(Apache TVM)为每个目标生成代码,使用 MLC 格式的模型。
+- MLC LLM 有兼容 OpenAI 的服务器吗?
+- 有。`mlc_llm serve` 启动 REST 服务器,默认地址 127.0.0.1:8000,在 /v1/chat/completions 接收 OpenAI 格式的请求。同一个 MLCEngine 也可从 Python 调用。
+- 已转换的模型发布在 [Hugging Face 的 mlc-ai](https://huggingface.co/mlc-ai),也可用 `mlc_llm gen_config` 和 `mlc_llm convert_weight` 转换自己的模型。与 llama.cpp 不同,它不使用 GGUF 文件。
+- 取决于设备和任务。一项在 Mac Studio M2 Ultra 上进行的 [2025 年 arXiv 研究](https://arxiv.org/abs/2511.05502)显示,中等长度提示词下 MLC-LLM 的首 token 时间更短,而持续吞吐量最高的是 MLX。PromptQuorum 未对此进行测试。
+- 它是兄弟项目 [WebLLM](https://github.com/mlc-ai/web-llm) 的 npm 软件包,通过 WebGPU 在浏览器中运行模型,并提供 OpenAI 风格的 JavaScript API。0.2.89 版本于 2026 年 11 月 17 日发布。
+- 在维护。mlc-llm 仓库的最近一次提交是 2026 年 12 月 12 日。项目不定期发布版本号,需从 nightly 软件包安装。预构建的 iOS 应用 MLC Chat 则旧得多:1.6 版本发布于 2024 年 9 月 27 日。
+- https://llm.mlc.ai/docs/install/mlc_llm
+- https://llm.mlc.ai/docs/get_started/quick_start
+- https://llm.mlc.ai/docs/deploy/android.html
+- https://llm.mlc.ai/docs/deploy/ios.html
+- https://llm.mlc.ai/docs/deploy/rest.html
+- https://apps.apple.com/us/app/mlc-chat/id6448482937
+- https://arxiv.org/abs/2511.05502
+- Apple Silicon 上的本地 LLM 推理(arXiv 2511.05502)
+- 比较 MLX、MLC-LLM、Ollama、llama.cpp 和 PyTorch MPS 的研究。
+- [TensorRT-LLM](/zh/power-local-llm/tensorrt-llm-explained) — NVIDIA 面向自家 GPU 的推理库。
+- MLC LLM 2026: compilado para cada destino
+-  estrelas no GitHub, repositório em [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)
+- O projeto está hospedado em [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) sob licença Apache 2.0 e já ultrapassou 
+-  estrelas no GitHub. Foi iniciado por membros da CMU Catalyst, UW SAMPL, SJTU, OctoML e da comunidade MLC — um grupo, não uma única empresa. Tianqi Chen, professor da CMU e criador do Apache TVM, XGBoost e MXNet, está entre seus principais colaboradores.
+- Essa abordagem troca kernels escritos à mão por kernels gerados por um compilador, de modo que uma única cadeia de ferramentas alcança muitas plataformas, inclusive WebGPU no navegador. A velocidade depende do modelo e do dispositivo; meça no seu próprio hardware.
+- **O MLC LLM é instalado com pip a partir do índice de pacotes do próprio projeto, oferece um app de chat para iOS e Android e roda no navegador pelo pacote WebLLM.** O melhor caminho depende da plataforma de destino.
+- Crie um ambiente isolado e instale o pacote: o [guia de instalação](https://llm.mlc.ai/docs/install/mlc_llm) sugere Python 3.13 com conda e depois uma versão nightly do mlc.ai, por exemplo `python -m pip install --pre -U -f https://mlc.ai/wheels mlc-llm-nightly-cpu mlc-ai-nightly-cpu` (macOS com Met
+- Converse com um modelo pronto: `mlc_llm chat HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC`. O [início rápido](https://llm.mlc.ai/docs/get_started/quick_start) recomenda pelo menos 6 GB de VRAM livre para este exemplo de Llama 3 8B em 4 bits.
+- Inicie o servidor local: `mlc_llm serve HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC` escuta por padrão em 127.0.0.1:8000 e aceita requisições no formato OpenAI em /v1/chat/completions.
+- Para usar seu próprio modelo, execute `mlc_llm gen_config`, depois `mlc_llm convert_weight` e, se quiser, `mlc_llm compile`. Há modelos já convertidos em [mlc-ai no Hugging Face](https://huggingface.co/mlc-ai).
+- No iPhone e no iPad, instale o app gratuito [MLC Chat](https://apps.apple.com/us/app/mlc-chat/id6448482937); para Android, o projeto oferece um [APK de demonstração](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android-09262024/mlc-chat.apk) feito para o Samsung S23 (Snapdragon 8 
+- Para implantar no navegador sem servidor, use o [WebLLM](https://github.com/mlc-ai/web-llm) (pacote npm @mlc-ai/web-llm), que roda no cliente via WebGPU.
+- Teste no dispositivo ou navegador de destino se a aceleração está ativa no backend esperado (CUDA, Vulkan, Metal, ROCm, OpenCL ou WebGPU).
+- O guia de instalação lista um pacote para CPU, mas a tabela de compatibilidade publicada pelo projeto cobre backends de GPU (CUDA, Vulkan, Metal, ROCm, WebGPU e OpenCL móvel). Para uso centrado em CPU, o llama.cpp é a escolha mais comum.
+- **A característica central do MLC LLM é a amplitude de plataformas: sistemas móveis e navegadores web, além de GPUs de desktop.** O llama.cpp também cobre muitos desses destinos; a diferença é que o MLC LLM chega a eles com um único compilador.
+- As comparações mais próximas do MLC LLM são outras engines que buscam amplo suporte de hardware. Junto com o projeto irmão WebLLM, ele representa a abordagem com compilador neste grupo.
+- Só GPUs NVIDIA, foco em throughput
+- O llama.cpp é uma engine em C/C++ com backends escritos à mão que carrega arquivos GGUF diretamente; ele também roda em celulares e tem um backend WebGPU. O MLC LLM gera o código de cada destino com um compilador (Apache TVM) e usa modelos no formato MLC.
+- O MLC LLM tem um servidor compatível com OpenAI?
+- Sim. `mlc_llm serve` inicia um servidor REST, por padrão em 127.0.0.1:8000, que aceita requisições no formato OpenAI em /v1/chat/completions. O mesmo MLCEngine também pode ser usado em Python.
+- De onde vêm os modelos do MLC LLM?
+- Há modelos convertidos em [mlc-ai no Hugging Face](https://huggingface.co/mlc-ai), e você pode converter os seus com `mlc_llm gen_config` e `mlc_llm convert_weight`. Diferente do llama.cpp, o MLC LLM não usa arquivos GGUF.
+- O MLC LLM é mais rápido que o llama.cpp?
+- Depende do dispositivo e da carga. Um [estudo no arXiv de 2025](https://arxiv.org/abs/2511.05502) em um Mac Studio M2 Ultra relata menor tempo até o primeiro token no MLC-LLM com prompts de tamanho médio e o maior throughput sustentado no MLX. A PromptQuorum não testou isso.
+- O que é o pacote @mlc-ai/web-llm?
+- É o pacote npm do [WebLLM](https://github.com/mlc-ai/web-llm), o projeto irmão que roda modelos no navegador com WebGPU e oferece uma API JavaScript no estilo da OpenAI. A versão 0.2.89 foi lançada em 17 de novembro de 2026.
+- O MLC LLM ainda é mantido?
+- Sim. O último commit do repositório mlc-llm é de 12 de dezembro de 2026. Ele não publica versões numeradas com regularidade, então a instalação usa as versões nightly. O app MLC Chat para iOS é bem mais antigo: a versão 1.6 é de 27 de setembro de 2024.
+- https://llm.mlc.ai/docs/install/mlc_llm
+- Guia de instalação do MLC LLM
+- Comandos pip oficiais por backend e plataforma.
+- https://llm.mlc.ai/docs/get_started/quick_start
+- Exemplos em Python, servidor e linha de comando.
+- https://llm.mlc.ai/docs/deploy/android.html
+- APK de demonstração e etapas de compilação.
+- https://llm.mlc.ai/docs/deploy/ios.html
+- App da App Store e SDK Swift.
+- https://llm.mlc.ai/docs/deploy/rest.html
+- Referência do servidor compatível com OpenAI.
+- https://apps.apple.com/us/app/mlc-chat/id6448482937
+- Versão e data atuais do app para iOS.
+- https://arxiv.org/abs/2511.05502
+- Inferência local de LLM no Apple Silicon (arXiv 2511.05502)
+- Estudo que compara MLX, MLC-LLM, Ollama, llama.cpp e PyTorch MPS.
+- [TensorRT-LLM](/pt/power-local-llm/tensorrt-llm-explained) — a biblioteca de inferência da própria NVIDIA para suas GPUs.
+- شرح MLC LLM 2026: تجميع لكل منصة مستهدفة
+-  نجمة على GitHub، والمستودع على [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)
+- يستضاف المشروع على [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) برخصة Apache 2.0 وقد تجاوز 
+-  نجمة على GitHub. بدأه أعضاء من CMU Catalyst وUW SAMPL وSJTU وOctoML ومجتمع MLC — مجموعة وليس شركة واحدة. تيانتشي تشن، أستاذ CMU ومبتكر Apache TVM وXGBoost وMXNet، من أبرز المساهمين فيه.
+- يستبدل هذا النهج النوى المكتوبة يدويًا بنوى يولّدها المُصرِّف، فتصل سلسلة أدوات واحدة إلى منصات كثيرة، ومنها WebGPU داخل المتصفح. تعتمد السرعة على النموذج والجهاز، لذا قِسها على عتادك.
+- **يُثبَّت MLC LLM عبر pip من فهرس الحزم الخاص بالمشروع، ويوفر تطبيق محادثة لنظامي iOS وAndroid، ويعمل في المتصفح عبر حزمة WebLLM.** يعتمد المسار المناسب على المنصة المستهدفة.
+- أنشئ بيئة معزولة وثبّت الحزمة: يقترح [دليل التثبيت](https://llm.mlc.ai/docs/install/mlc_llm) استخدام Python 3.13 داخل conda ثم تثبيت إصدار nightly من mlc.ai، مثل `python -m pip install --pre -U -f https://mlc.ai/wheels mlc-llm-nightly-cpu mlc-ai-nightly-cpu` (‏macOS مع Metal، وWindows مع Vulkan). ول
+- حادِث نموذجًا جاهزًا: `mlc_llm chat HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC`. يوصي [دليل البدء السريع](https://llm.mlc.ai/docs/get_started/quick_start) بذاكرة VRAM حرة لا تقل عن 6 GB لهذا المثال (Llama 3 8B بدقة 4 بت).
+- شغّل الخادم المحلي: الأمر `mlc_llm serve HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC` يستمع افتراضيًا على 127.0.0.1:8000 ويقبل طلبات بصيغة OpenAI على المسار /v1/chat/completions.
+- لاستخدام نموذجك الخاص شغّل `mlc_llm gen_config` ثم `mlc_llm convert_weight`، ويمكنك بعدها تشغيل `mlc_llm compile`. تُنشر النماذج المحوَّلة ضمن [mlc-ai على Hugging Face](https://huggingface.co/mlc-ai).
+- على iPhone وiPad ثبّت تطبيق [MLC Chat](https://apps.apple.com/us/app/mlc-chat/id6448482937) المجاني؛ ولنظام Android يوفر المشروع [ملف APK تجريبيًا](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android-09262024/mlc-chat.apk) مبنيًا لهاتف Samsung S23 (‏Snapdragon 8 Gen 2). ولبناء تط
+- للنشر في المتصفح دون خادم استخدم [WebLLM](https://github.com/mlc-ai/web-llm) (حزمة npm باسم @mlc-ai/web-llm)، وهي تعمل على جهاز المستخدم عبر WebGPU.
+- اختبر على الجهاز أو المتصفح المستهدف للتأكد من تفعيل التسريع على الواجهة المتوقعة (CUDA أو Vulkan أو Metal أو ROCm أو OpenCL أو WebGPU).
+- يذكر دليل التثبيت حزمة خاصة بالمعالج المركزي CPU، لكن جدول الدعم الذي ينشره المشروع يغطي واجهات المعالجات الرسومية (CUDA وVulkan وMetal وROCm وWebGPU وOpenCL على الأجهزة المحمولة). وللاستخدام المعتمد على CPU يُعد llama.cpp الخيار الأكثر شيوعًا.
+- **السمة المميزة لـ MLC LLM هي اتساع المنصات المدعومة: أنظمة الهواتف ومتصفحات الويب إلى جانب المعالجات الرسومية المكتبية.** ويغطي llama.cpp كثيرًا من هذه المنصات أيضًا؛ الفرق أن MLC LLM يصل إليها بمُصرِّف واحد.
+- أقرب ما يُقارن بـ MLC LLM محركات أخرى تستهدف دعمًا واسعًا للعتاد. ويمثل هو ومشروعه الشقيق WebLLM نهج المُصرِّف في هذه المجموعة.
+- معالجات NVIDIA فقط، تركيز على الإنتاجية
+- llama.cpp محرك مكتوب بلغة C/C++ بواجهات خلفية يدوية ويحمّل ملفات GGUF مباشرة؛ وهو يعمل على الهواتف أيضًا وله واجهة WebGPU. أما MLC LLM فيولّد الشيفرة لكل منصة بمُصرِّف (Apache TVM) ويستخدم نماذج بصيغة MLC.
+- هل يوفر MLC LLM خادمًا متوافقًا مع OpenAI؟
+- نعم. يشغّل الأمر `mlc_llm serve` خادم REST، افتراضيًا على 127.0.0.1:8000، يقبل طلبات بصيغة OpenAI على /v1/chat/completions. ويمكن استخدام المحرك MLCEngine نفسه من Python.
+- من أين تأتي نماذج MLC LLM؟
+- تُنشر نماذج محوَّلة ضمن [mlc-ai على Hugging Face](https://huggingface.co/mlc-ai)، ويمكنك تحويل نماذجك بالأمرين `mlc_llm gen_config` و`mlc_llm convert_weight`. وخلافًا لـ llama.cpp لا يستخدم ملفات GGUF.
+- هل MLC LLM أسرع من llama.cpp؟
+- يعتمد ذلك على الجهاز ونوع العمل. أفادت [دراسة على arXiv من عام 2025](https://arxiv.org/abs/2511.05502) على جهاز Mac Studio M2 Ultra بأن زمن ظهور أول token أقصر في MLC-LLM مع المطالبات متوسطة الطول، وأن أعلى إنتاجية مستمرة كانت لـ MLX. لم تختبر PromptQuorum ذلك.
+- ما هي حزمة @mlc-ai/web-llm؟
+- هي حزمة npm الخاصة بمشروع [WebLLM](https://github.com/mlc-ai/web-llm) الشقيق، الذي يشغّل النماذج داخل المتصفح عبر WebGPU ويوفر واجهة JavaScript على نمط OpenAI. صدر الإصدار 0.2.89 في 17 نوفمبر 2026.
+- هل ما زال MLC LLM يُطوَّر؟
+- نعم. آخر إيداع في مستودع mlc-llm بتاريخ 12 ديسمبر 2026. ولا ينشر المشروع إصدارات مرقمة بانتظام، لذا يكون التثبيت من إصدارات nightly. أما تطبيق MLC Chat على iOS فأقدم بكثير: الإصدار 1.6 يعود إلى 27 سبتمبر 2024.
+- https://llm.mlc.ai/docs/install/mlc_llm
+- أوامر pip الرسمية لكل واجهة خلفية ومنصة.
+- https://llm.mlc.ai/docs/get_started/quick_start
+- أمثلة Python والخادم وسطر الأوامر.
+- https://llm.mlc.ai/docs/deploy/android.html
+- ملف APK التجريبي وخطوات البناء.
+- https://llm.mlc.ai/docs/deploy/ios.html
+- تطبيق App Store وحزمة Swift.
+- https://llm.mlc.ai/docs/deploy/rest.html
+- مرجع الخادم المتوافق مع OpenAI.
+- https://apps.apple.com/us/app/mlc-chat/id6448482937
+- الإصدار الحالي لتطبيق iOS وتاريخه.
+- https://arxiv.org/abs/2511.05502
+- استدلال LLM المحلي على Apple Silicon (arXiv 2511.05502)
+- دراسة تقارن MLX وMLC-LLM وOllama وllama.cpp وPyTorch MPS.
+- [TensorRT-LLM](/ar/power-local-llm/tensorrt-llm-explained) — مكتبة الاستدلال من NVIDIA لمعالجاتها الرسومية.
+- MLC LLM 해설 2026: 대상별로 컴파일해 실행
+- 개 이상의 GitHub 스타, 저장소는 [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)
+- 이 프로젝트는 [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)에서 Apache 2.0 라이선스로 호스팅되며 
+- 개의 GitHub 스타를 넘어섰다. CMU Catalyst, UW SAMPL, SJTU, OctoML, MLC 커뮤니티의 구성원들이 시작했다 — 단일 기업이 아닌 그룹에 의한 것이다. CMU 교수이자 Apache TVM·XGBoost·MXNet의 개발자인 티안치 첸이 주요 기여자 중 한 명이다.
+- 이 방식은 손으로 작성한 커널 대신 컴파일러가 생성한 커널을 사용하므로, 하나의 도구 체인으로 브라우저의 WebGPU를 포함한 여러 플랫폼을 대상으로 할 수 있습니다. 속도는 모델과 기기에 따라 다르므로 자신의 하드웨어에서 측정하십시오.
+- **MLC LLM은 프로젝트 자체 패키지 저장소에서 pip로 설치하며, iOS와 Android용 채팅 앱이 있고, 브라우저에서는 WebLLM 패키지로 실행됩니다.** 적합한 방법은 대상 플랫폼에 따라 다릅니다.
+- 별도 환경을 만들고 패키지를 설치합니다. [설치 가이드](https://llm.mlc.ai/docs/install/mlc_llm)는 conda에서 Python 3.13을 사용한 뒤 mlc.ai의 nightly 패키지를 설치하도록 안내합니다. 예: `python -m pip install --pre -U -f https://mlc.ai/wheels mlc-llm-nightly-cpu mlc-ai-nightly-cpu`(macOS는 Metal, Windows는 Vulkan). Linux에는 CUDA와 ROCm 패키지가 따로 있습니다.
+- 준비된 모델로 대화합니다: `mlc_llm chat HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC`. [빠른 시작](https://llm.mlc.ai/docs/get_started/quick_start)은 이 4비트 Llama 3 8B 예제에 6 GB 이상의 여유 VRAM을 권장합니다.
+- 로컬 서버를 실행합니다: `mlc_llm serve HF://mlc-ai/Llama-3-8B-Instruct-q4f16_1-MLC` 는 기본적으로 127.0.0.1:8000에서 대기하며 /v1/chat/completions에서 OpenAI 형식 요청을 받습니다.
+- 직접 준비한 모델은 `mlc_llm gen_config`, `mlc_llm convert_weight`, 필요하면 `mlc_llm compile` 순서로 실행합니다. 변환된 모델은 [Hugging Face의 mlc-ai](https://huggingface.co/mlc-ai)에 공개되어 있습니다.
+- iPhone과 iPad에서는 무료 [MLC Chat 앱](https://apps.apple.com/us/app/mlc-chat/id6448482937)을 설치합니다. Android용으로는 Samsung S23(Snapdragon 8 Gen 2)에 맞춰 빌드한 [데모 APK](https://github.com/mlc-ai/binary-mlc-llm-libs/releases/download/Android-09262024/mlc-chat.apk)를 제공합니다. 직접 앱을 만들려면 [iOS](https://llm.mlc.ai/docs/de
+- 서버 없이 브라우저에 배포하려면 [WebLLM](https://github.com/mlc-ai/web-llm)(npm 패키지 @mlc-ai/web-llm)을 사용합니다. WebGPU로 클라이언트에서 실행됩니다.
+- 대상 기기나 브라우저에서 예상한 백엔드(CUDA, Vulkan, Metal, ROCm, OpenCL, WebGPU)의 가속이 켜져 있는지 확인합니다.
+- 설치 가이드에는 CPU 패키지가 있지만, 프로젝트가 공개한 지원 표는 GPU 백엔드(CUDA, Vulkan, Metal, ROCm, WebGPU, 모바일 OpenCL)를 다룹니다. CPU 중심 용도라면 llama.cpp가 더 일반적인 선택입니다.
+- **MLC LLM의 특징은 넓은 플랫폼 지원으로, 데스크톱 GPU와 함께 모바일 운영체제와 웹 브라우저까지 포함합니다.** llama.cpp도 이 중 여러 대상을 지원하며, 차이는 MLC LLM이 하나의 컴파일러로 도달한다는 점입니다.
+- MLC LLM과 가장 가까운 비교 대상은 폭넓은 하드웨어 지원을 목표로 하는 다른 엔진입니다. 이 가운데 MLC LLM과 자매 프로젝트 WebLLM이 컴파일러 기반 방식입니다.
+- llama.cpp는 손으로 작성한 백엔드를 가진 C/C++ 엔진으로 GGUF 파일을 직접 불러옵니다. 휴대폰에서도 실행되며 WebGPU 백엔드도 있습니다. MLC LLM은 컴파일러(Apache TVM)로 대상별 코드를 생성하고 MLC 형식 모델을 사용합니다.
+- MLC LLM에는 OpenAI 호환 서버가 있습니까?
+- 있습니다. `mlc_llm serve` 를 실행하면 REST 서버가 시작되며, 기본 주소는 127.0.0.1:8000이고 /v1/chat/completions에서 OpenAI 형식 요청을 받습니다. 같은 MLCEngine을 Python에서도 사용할 수 있습니다.
+- 변환된 모델은 [Hugging Face의 mlc-ai](https://huggingface.co/mlc-ai)에 공개되어 있으며, 직접 `mlc_llm gen_config` 와 `mlc_llm convert_weight` 로 변환할 수도 있습니다. llama.cpp와 달리 GGUF 파일을 사용하지 않습니다.
+- MLC LLM이 llama.cpp보다 빠릅니까?
+- 기기와 작업에 따라 다릅니다. Mac Studio M2 Ultra를 사용한 [2025년 arXiv 연구](https://arxiv.org/abs/2511.05502)는 중간 길이 프롬프트에서 MLC-LLM의 첫 토큰 시간이 더 짧고, 지속 처리량은 MLX가 가장 높았다고 보고했습니다. PromptQuorum은 이를 테스트하지 않았습니다.
+- @mlc-ai/web-llm 패키지는 무엇입니까?
+- 자매 프로젝트 [WebLLM](https://github.com/mlc-ai/web-llm)의 npm 패키지입니다. WebGPU로 브라우저에서 모델을 실행하며 OpenAI 방식의 JavaScript API를 제공합니다. 0.2.89 버전은 2026년 11월 17일에 공개되었습니다.
+- 그렇습니다. mlc-llm 저장소의 최근 커밋은 2026년 12월 12일입니다. 정기적인 버전 릴리스는 없어 nightly 패키지로 설치합니다. iOS 앱 MLC Chat은 훨씬 오래되어, 1.6 버전이 2024년 9월 27일에 나왔습니다.
+- https://llm.mlc.ai/docs/install/mlc_llm
+- https://llm.mlc.ai/docs/get_started/quick_start
+- https://llm.mlc.ai/docs/deploy/android.html
+- https://llm.mlc.ai/docs/deploy/ios.html
+- https://llm.mlc.ai/docs/deploy/rest.html
+- https://apps.apple.com/us/app/mlc-chat/id6448482937
+- https://arxiv.org/abs/2511.05502
+- Apple Silicon에서의 로컬 LLM 추론(arXiv 2511.05502)
+- MLX, MLC-LLM, Ollama, llama.cpp, PyTorch MPS 비교 연구.
+- [TensorRT-LLM](/ko/power-local-llm/tensorrt-llm-explained) — NVIDIA GPU를 위한 NVIDIA의 추론 라이브러리입니다.
