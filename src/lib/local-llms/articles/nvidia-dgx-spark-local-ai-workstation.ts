@@ -6,7 +6,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -185,15 +185,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/', title: 'NVIDIA DGX Spark: Official Product Page', description: 'Specifications, model-size claims, clustering and OS.' },
-          { url: 'https://blogs.nvidia.com/?p=98570', title: 'NVIDIA Blog: DGX Spark 64GB', description: 'Published 2026-10-02: 64 GB configuration, $4,999 start price, six OEM partners, availability 2026-10-23.' },
-          { url: 'https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713', title: 'NVIDIA Developer Forum: Price Change Announcement', description: 'Founders Edition MSRP raised from $3,999 to $4,699, posted 2026-02-25.' },
-          { url: 'https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases', title: 'ServeTheHome: DGX Spark 64GB launched, 128GB price increases', description: 'Reported 2026-10-03: 128 GB at $6,950 and the 64 GB OEM start price.' },
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo vs. DGX Spark', description: 'vLLM serving comparison published 2026-07-06.' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: 'Describes the Halo as roughly on par with the DGX Spark in many models.' },
-          { url: 'https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/', title: 'ServeTheHome: NVIDIA DGX Spark Review', description: 'Launch review published 2025-10-14 with untuned Ollama results.' },
-          { url: 'https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4', title: 'Tom\'s Hardware: NVIDIA DGX Spark Review', description: 'Review whose headline compares the Spark with the Ryzen AI Max+ 395; only the headline was read.' },
+        items: [
+          '[NVIDIA DGX Spark: Official Product Page](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) — Specifications, model-size claims, clustering and OS.',
+          '[NVIDIA Blog: DGX Spark 64GB](https://blogs.nvidia.com/?p=98570) — Published 2026-10-02: 64 GB configuration, $4,999 start price, six OEM partners, availability 2026-10-23.',
+          '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713) — Founders Edition MSRP raised from $3,999 to $4,699, posted 2026-02-25.',
+          '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Reported 2026-10-03: 128 GB at $6,950 and the 64 GB OEM start price.',
+          '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — vLLM serving comparison published 2026-07-06.',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Describes the Halo as roughly on par with the DGX Spark in many models.',
+          '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Launch review published 2025-10-14 with untuned Ollama results.',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Review whose headline compares the Spark with the Ryzen AI Max+ 395; only the headline was read.',
         ],
       },
     },
@@ -225,7 +225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -404,15 +404,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Quellen',
-        links: [
-          { url: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/', title: 'NVIDIA DGX Spark: Official Product Page', description: 'Spezifikationen, Angaben zu Modellgrößen, Clustering und Betriebssystem.' },
-          { url: 'https://blogs.nvidia.com/?p=98570', title: 'NVIDIA Blog: DGX Spark 64GB', description: 'Veröffentlicht am 2026-10-02: Konfiguration mit 64 GB, Startpreis 4.999 $, sechs OEM-Partner, Verfügbarkeit ab 2026-10-23.' },
-          { url: 'https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713', title: 'NVIDIA Developer Forum: Price Change Announcement', description: 'UVP der Founders Edition von 3.999 $ auf 4.699 $ angehoben, veröffentlicht am 2026-02-25.' },
-          { url: 'https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases', title: 'ServeTheHome: DGX Spark 64GB launched, 128GB price increases', description: 'Gemeldet am 2026-10-03: 128 GB für 6.950 $ und der OEM-Startpreis für 64 GB.' },
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo vs. DGX Spark', description: 'vLLM-Serving-Vergleich, veröffentlicht am 2026-07-06.' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: 'Beschreibt den Halo bei vielen Modellen als ungefähr gleichauf mit der DGX Spark.' },
-          { url: 'https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/', title: 'ServeTheHome: NVIDIA DGX Spark Review', description: 'Launch-Test vom 2025-10-14 mit Ergebnissen für nicht optimiertes Ollama.' },
-          { url: 'https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4', title: 'Tom\'s Hardware: NVIDIA DGX Spark Review', description: 'Test, dessen Überschrift die Spark mit dem Ryzen AI Max+ 395 vergleicht; nur die Überschrift wurde gelesen.' },
+        items: [
+          '[NVIDIA DGX Spark: Official Product Page](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) — Spezifikationen, Angaben zu Modellgrößen, Clustering und Betriebssystem.',
+          '[NVIDIA Blog: DGX Spark 64GB](https://blogs.nvidia.com/?p=98570) — Veröffentlicht am 2026-10-02: Konfiguration mit 64 GB, Startpreis 4.999 $, sechs OEM-Partner, Verfügbarkeit ab 2026-10-23.',
+          '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713) — UVP der Founders Edition von 3.999 $ auf 4.699 $ angehoben, veröffentlicht am 2026-02-25.',
+          '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Gemeldet am 2026-10-03: 128 GB für 6.950 $ und der OEM-Startpreis für 64 GB.',
+          '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — vLLM-Serving-Vergleich, veröffentlicht am 2026-07-06.',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Beschreibt den Halo bei vielen Modellen als ungefähr gleichauf mit der DGX Spark.',
+          '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Launch-Test vom 2025-10-14 mit Ergebnissen für nicht optimiertes Ollama.',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Test, dessen Überschrift die Spark mit dem Ryzen AI Max+ 395 vergleicht; nur die Überschrift wurde gelesen.',
         ],
       },
     },
@@ -444,7 +444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -623,15 +623,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/', title: 'NVIDIA DGX Spark: Official Product Page', description: "Caractéristiques, tailles de modèles annoncées, clustering et système d'exploitation." },
-          { url: 'https://blogs.nvidia.com/?p=98570', title: 'NVIDIA Blog: DGX Spark 64GB', description: "Publié le 2026-10-02 : configuration de 64 Go, prix de départ de $4,999, six partenaires OEM, disponibilité le 2026-10-23." },
-          { url: 'https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713', title: 'NVIDIA Developer Forum: Price Change Announcement', description: "Prix public conseillé de la Founders Edition relevé de $3,999 à $4,699, publié le 2026-02-25." },
-          { url: 'https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases', title: 'ServeTheHome: DGX Spark 64GB launched, 128GB price increases', description: "Signalé le 2026-10-03 : 128 Go à $6,950 et prix de départ des modèles OEM de 64 Go." },
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo vs. DGX Spark', description: "Comparaison de service vLLM publiée le 2026-07-06." },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: "Décrit le Halo comme à peu près équivalent au DGX Spark sur de nombreux modèles." },
-          { url: 'https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/', title: 'ServeTheHome: NVIDIA DGX Spark Review', description: "Test de lancement publié le 2025-10-14, avec des résultats Ollama non optimisés." },
-          { url: 'https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4', title: 'Tom\'s Hardware: NVIDIA DGX Spark Review', description: "Test dont le titre compare le Spark au Ryzen AI Max+ 395 ; seul le titre a été lu." },
+        items: [
+          '[NVIDIA DGX Spark: Official Product Page](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) — Caractéristiques, tailles de modèles annoncées, clustering et système d\'exploitation.',
+          '[NVIDIA Blog: DGX Spark 64GB](https://blogs.nvidia.com/?p=98570) — Publié le 2026-10-02 : configuration de 64 Go, prix de départ de $4,999, six partenaires OEM, disponibilité le 2026-10-23.',
+          '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713) — Prix public conseillé de la Founders Edition relevé de $3,999 à $4,699, publié le 2026-02-25.',
+          '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Signalé le 2026-10-03 : 128 Go à $6,950 et prix de départ des modèles OEM de 64 Go.',
+          '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — Comparaison de service vLLM publiée le 2026-07-06.',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Décrit le Halo comme à peu près équivalent au DGX Spark sur de nombreux modèles.',
+          '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Test de lancement publié le 2025-10-14, avec des résultats Ollama non optimisés.',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Test dont le titre compare le Spark au Ryzen AI Max+ 395 ; seul le titre a été lu.',
         ],
       },
     },
@@ -663,7 +663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -842,15 +842,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '情報源',
-        links: [
-          { url: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/', title: 'NVIDIA DGX Spark: Official Product Page', description: '仕様、モデルサイズの主張、クラスタリング、OS。' },
-          { url: 'https://blogs.nvidia.com/?p=98570', title: 'NVIDIA Blog: DGX Spark 64GB', description: '2026-10-02公開: 64GB構成、$4,999からの価格、OEMパートナー6社、2026-10-23入手可能。' },
-          { url: 'https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713', title: 'NVIDIA Developer Forum: Price Change Announcement', description: 'Founders EditionのMSRPを$3,999から$4,699へ引き上げ、2026-02-25投稿。' },
-          { url: 'https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases', title: 'ServeTheHome: DGX Spark 64GB launched, 128GB price increases', description: '2026-10-03の報道: 128GB版$6,950とOEM 64GB版の開始価格。' },
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo vs. DGX Spark', description: '2026-07-06公開のvLLMサービング比較。' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: 'Haloは多くのモデルでDGX Sparkとほぼ同等と評価。' },
-          { url: 'https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/', title: 'ServeTheHome: NVIDIA DGX Spark Review', description: '2025-10-14公開のローンチ時レビュー。チューニングなしのOllama結果を掲載。' },
-          { url: 'https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4', title: 'Tom\'s Hardware: NVIDIA DGX Spark Review', description: '見出しでSparkとRyzen AI Max+ 395を比較するレビュー。読めたのは見出しのみ。' },
+        items: [
+          '[NVIDIA DGX Spark: Official Product Page](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)：仕様、モデルサイズの主張、クラスタリング、OS。',
+          '[NVIDIA Blog: DGX Spark 64GB](https://blogs.nvidia.com/?p=98570)：2026-10-02公開: 64GB構成、$4,999からの価格、OEMパートナー6社、2026-10-23入手可能。',
+          '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713)：Founders EditionのMSRPを$3,999から$4,699へ引き上げ、2026-02-25投稿。',
+          '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)：2026-10-03の報道: 128GB版$6,950とOEM 64GB版の開始価格。',
+          '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)：2026-07-06公開のvLLMサービング比較。',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4)：Haloは多くのモデルでDGX Sparkとほぼ同等と評価。',
+          '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)：2025-10-14公開のローンチ時レビュー。チューニングなしのOllama結果を掲載。',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)：見出しでSparkとRyzen AI Max+ 395を比較するレビュー。読めたのは見出しのみ。',
         ],
       },
     },
@@ -881,7 +881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -1060,15 +1060,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '来源',
-        links: [
-          { url: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/', title: 'NVIDIA DGX Spark: Official Product Page', description: '规格、模型规模声明、集群互联和操作系统。' },
-          { url: 'https://blogs.nvidia.com/?p=98570', title: 'NVIDIA Blog: DGX Spark 64GB', description: '发布于2026-10-02：64 GB配置、$4,999起售价、六家OEM合作伙伴、2026-10-23供货。' },
-          { url: 'https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713', title: 'NVIDIA Developer Forum: Price Change Announcement', description: 'Founders Edition建议零售价从$3,999上调至$4,699，发布于2026-02-25。' },
-          { url: 'https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases', title: 'ServeTheHome: DGX Spark 64GB launched, 128GB price increases', description: '2026-10-03报道：128 GB为$6,950，以及64 GB OEM起售价。' },
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo vs. DGX Spark', description: '2026-07-06发布的vLLM服务对比。' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: '称Halo在许多模型上与DGX Spark大致相当。' },
-          { url: 'https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/', title: 'ServeTheHome: NVIDIA DGX Spark Review', description: '2025-10-14发布的发布评测，含未调优的Ollama结果。' },
-          { url: 'https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4', title: 'Tom\'s Hardware: NVIDIA DGX Spark Review', description: '标题将Spark与Ryzen AI Max+ 395对比的评测；仅阅读了标题。' },
+        items: [
+          '[NVIDIA DGX Spark: Official Product Page](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)：规格、模型规模声明、集群互联和操作系统。',
+          '[NVIDIA Blog: DGX Spark 64GB](https://blogs.nvidia.com/?p=98570)：发布于2026-10-02：64 GB配置、$4,999起售价、六家OEM合作伙伴、2026-10-23供货。',
+          '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713)：Founders Edition建议零售价从$3,999上调至$4,699，发布于2026-02-25。',
+          '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases)：2026-10-03报道：128 GB为$6,950，以及64 GB OEM起售价。',
+          '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark)：2026-07-06发布的vLLM服务对比。',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4)：称Halo在许多模型上与DGX Spark大致相当。',
+          '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/)：2025-10-14发布的发布评测，含未调优的Ollama结果。',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4)：标题将Spark与Ryzen AI Max+ 395对比的评测；仅阅读了标题。',
         ],
       },
     },
@@ -1099,7 +1099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -1278,15 +1278,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fuentes',
-        links: [
-          { url: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/', title: 'NVIDIA DGX Spark: Official Product Page', description: 'Especificaciones, tamaños de modelo indicados, clustering y sistema operativo.' },
-          { url: 'https://blogs.nvidia.com/?p=98570', title: 'NVIDIA Blog: DGX Spark 64GB', description: 'Publicado el 2026-10-02: configuración de 64 GB, precio inicial de $4,999, seis socios OEM, disponibilidad el 2026-10-23.' },
-          { url: 'https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713', title: 'NVIDIA Developer Forum: Price Change Announcement', description: 'MSRP de la Founders Edition subido de $3,999 a $4,699, publicado el 2026-02-25.' },
-          { url: 'https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases', title: 'ServeTheHome: DGX Spark 64GB launched, 128GB price increases', description: 'Informado el 2026-10-03: 128 GB a $6,950 y precio inicial OEM de 64 GB.' },
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo vs. DGX Spark', description: 'Comparación de servicio con vLLM publicada el 2026-07-06.' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: 'Describe el Halo como más o menos equivalente a la DGX Spark en muchos modelos.' },
-          { url: 'https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/', title: 'ServeTheHome: NVIDIA DGX Spark Review', description: 'Reseña de lanzamiento publicada el 2025-10-14 con resultados de Ollama sin ajustes.' },
-          { url: 'https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4', title: 'Tom\'s Hardware: NVIDIA DGX Spark Review', description: 'Reseña cuyo titular compara la Spark con el Ryzen AI Max+ 395; solo se leyó el titular.' },
+        items: [
+          '[NVIDIA DGX Spark: Official Product Page](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) — Especificaciones, tamaños de modelo indicados, clustering y sistema operativo.',
+          '[NVIDIA Blog: DGX Spark 64GB](https://blogs.nvidia.com/?p=98570) — Publicado el 2026-10-02: configuración de 64 GB, precio inicial de $4,999, seis socios OEM, disponibilidad el 2026-10-23.',
+          '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713) — MSRP de la Founders Edition subido de $3,999 a $4,699, publicado el 2026-02-25.',
+          '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Informado el 2026-10-03: 128 GB a $6,950 y precio inicial OEM de 64 GB.',
+          '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — Comparación de servicio con vLLM publicada el 2026-07-06.',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Describe el Halo como más o menos equivalente a la DGX Spark en muchos modelos.',
+          '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Reseña de lanzamiento publicada el 2025-10-14 con resultados de Ollama sin ajustes.',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Reseña cuyo titular compara la Spark con el Ryzen AI Max+ 395; solo se leyó el titular.',
         ],
       },
     },
@@ -1318,7 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -1497,15 +1497,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fontes',
-        links: [
-          { url: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/', title: 'NVIDIA DGX Spark: Official Product Page', description: 'Especificações, afirmações sobre tamanho de modelo, clustering e SO.' },
-          { url: 'https://blogs.nvidia.com/?p=98570', title: 'NVIDIA Blog: DGX Spark 64GB', description: 'Publicado em 2026-10-02: configuração de 64 GB, preço inicial de $4,999, seis parceiros OEM, disponibilidade em 2026-10-23.' },
-          { url: 'https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713', title: 'NVIDIA Developer Forum: Price Change Announcement', description: 'MSRP da Founders Edition elevado de $3,999 para $4,699, publicado em 2026-02-25.' },
-          { url: 'https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases', title: 'ServeTheHome: DGX Spark 64GB launched, 128GB price increases', description: 'Reportado em 2026-10-03: 128 GB a $6,950 e o preço inicial OEM de 64 GB.' },
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo vs. DGX Spark', description: 'Comparação de serving com vLLM publicada em 2026-07-06.' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: 'Descreve o Halo como aproximadamente equivalente ao DGX Spark em muitos modelos.' },
-          { url: 'https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/', title: 'ServeTheHome: NVIDIA DGX Spark Review', description: 'Análise de lançamento publicada em 2025-10-14 com resultados do Ollama sem ajustes.' },
-          { url: 'https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4', title: 'Tom\'s Hardware: NVIDIA DGX Spark Review', description: 'Análise cuja manchete compara o Spark com o Ryzen AI Max+ 395; só a manchete foi lida.' },
+        items: [
+          '[NVIDIA DGX Spark: Official Product Page](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) — Especificações, afirmações sobre tamanho de modelo, clustering e SO.',
+          '[NVIDIA Blog: DGX Spark 64GB](https://blogs.nvidia.com/?p=98570) — Publicado em 2026-10-02: configuração de 64 GB, preço inicial de $4,999, seis parceiros OEM, disponibilidade em 2026-10-23.',
+          '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713) — MSRP da Founders Edition elevado de $3,999 para $4,699, publicado em 2026-02-25.',
+          '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — Reportado em 2026-10-03: 128 GB a $6,950 e o preço inicial OEM de 64 GB.',
+          '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — Comparação de serving com vLLM publicada em 2026-07-06.',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Descreve o Halo como aproximadamente equivalente ao DGX Spark em muitos modelos.',
+          '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — Análise de lançamento publicada em 2025-10-14 com resultados do Ollama sem ajustes.',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — Análise cuja manchete compara o Spark com o Ryzen AI Max+ 395; só a manchete foi lida.',
         ],
       },
     },
@@ -1537,7 +1537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -1716,15 +1716,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'المصادر',
-        links: [
-          { url: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/', title: 'NVIDIA DGX Spark: Official Product Page', description: 'المواصفات وادعاءات حجم النماذج والربط ونظام التشغيل.' },
-          { url: 'https://blogs.nvidia.com/?p=98570', title: 'NVIDIA Blog: DGX Spark 64GB', description: 'نُشرت في 2026-10-02: إعداد 64 GB وسعر البداية $4,999 وستة شركاء OEM والتوفر في 2026-10-23.' },
-          { url: 'https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713', title: 'NVIDIA Developer Forum: Price Change Announcement', description: 'رفع سعر Founders Edition الموصى به من $3,999 إلى $4,699، نُشر في 2026-02-25.' },
-          { url: 'https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases', title: 'ServeTheHome: DGX Spark 64GB launched, 128GB price increases', description: 'أُفيد في 2026-10-03: طراز 128 GB بسعر $6,950 وسعر بداية طرازات OEM بذاكرة 64 GB.' },
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo vs. DGX Spark', description: 'مقارنة في خدمة vLLM نُشرت في 2026-07-06.' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: 'تصف Halo بأنه متقارب تقريبًا مع DGX Spark في كثير من النماذج.' },
-          { url: 'https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/', title: 'ServeTheHome: NVIDIA DGX Spark Review', description: 'مراجعة الإطلاق المنشورة في 2025-10-14 مع نتائج Ollama دون ضبط.' },
-          { url: 'https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4', title: 'Tom\'s Hardware: NVIDIA DGX Spark Review', description: 'مراجعة يقارن عنوانها Spark بـRyzen AI Max+ 395؛ قُرئ العنوان فقط.' },
+        items: [
+          '[NVIDIA DGX Spark: Official Product Page](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) — المواصفات وادعاءات حجم النماذج والربط ونظام التشغيل.',
+          '[NVIDIA Blog: DGX Spark 64GB](https://blogs.nvidia.com/?p=98570) — نُشرت في 2026-10-02: إعداد 64 GB وسعر البداية $4,999 وستة شركاء OEM والتوفر في 2026-10-23.',
+          '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713) — رفع سعر Founders Edition الموصى به من $3,999 إلى $4,699، نُشر في 2026-02-25.',
+          '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — أُفيد في 2026-10-03: طراز 128 GB بسعر $6,950 وسعر بداية طرازات OEM بذاكرة 64 GB.',
+          '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — مقارنة في خدمة vLLM نُشرت في 2026-07-06.',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — تصف Halo بأنه متقارب تقريبًا مع DGX Spark في كثير من النماذج.',
+          '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — مراجعة الإطلاق المنشورة في 2025-10-14 مع نتائج Ollama دون ضبط.',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — مراجعة يقارن عنوانها Spark بـRyzen AI Max+ 395؛ قُرئ العنوان فقط.',
         ],
       },
     },
@@ -1755,7 +1755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -1934,15 +1934,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '출처',
-        links: [
-          { url: 'https://www.nvidia.com/en-us/products/workstations/dgx-spark/', title: 'NVIDIA DGX Spark: Official Product Page', description: '사양, 모델 크기 주장, 클러스터링, 운영체제.' },
-          { url: 'https://blogs.nvidia.com/?p=98570', title: 'NVIDIA Blog: DGX Spark 64GB', description: '2026-10-02 게시: 64GB 구성, 시작가 $4,999, OEM 파트너 여섯 곳, 2026-10-23 구매 가능.' },
-          { url: 'https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713', title: 'NVIDIA Developer Forum: Price Change Announcement', description: 'Founders Edition 권장 소비자 가격을 $3,999에서 $4,699로 인상, 2026-02-25 게시.' },
-          { url: 'https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases', title: 'ServeTheHome: DGX Spark 64GB launched, 128GB price increases', description: '2026-10-03 보도: 128GB $6,950와 64GB OEM 시작가.' },
-          { url: 'https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark', title: 'StorageReview: AMD Ryzen AI Halo vs. DGX Spark', description: '2026-07-06에 게시된 vLLM 서빙 비교.' },
-          { url: 'https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4', title: 'HotHardware: Ryzen AI Halo review (conclusion page)', description: 'Halo가 여러 모델에서 DGX Spark와 대체로 비슷하다고 평가.' },
-          { url: 'https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/', title: 'ServeTheHome: NVIDIA DGX Spark Review', description: '튜닝하지 않은 Ollama 결과가 포함된 2025-10-14 게시 출시 리뷰.' },
-          { url: 'https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4', title: 'Tom\'s Hardware: NVIDIA DGX Spark Review', description: '헤드라인에서 Spark를 Ryzen AI Max+ 395와 비교한 리뷰이며, 헤드라인만 읽었습니다.' },
+        items: [
+          '[NVIDIA DGX Spark: Official Product Page](https://www.nvidia.com/en-us/products/workstations/dgx-spark/) — 사양, 모델 크기 주장, 클러스터링, 운영체제.',
+          '[NVIDIA Blog: DGX Spark 64GB](https://blogs.nvidia.com/?p=98570) — 2026-10-02 게시: 64GB 구성, 시작가 $4,999, OEM 파트너 여섯 곳, 2026-10-23 구매 가능.',
+          '[NVIDIA Developer Forum: Price Change Announcement](https://forums.developer.nvidia.com/t/2-23-2026-price-change-announcement/361713) — Founders Edition 권장 소비자 가격을 $3,999에서 $4,699로 인상, 2026-02-25 게시.',
+          '[ServeTheHome: DGX Spark 64GB launched, 128GB price increases](https://servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases) — 2026-10-03 보도: 128GB $6,950와 64GB OEM 시작가.',
+          '[StorageReview: AMD Ryzen AI Halo vs. DGX Spark](https://www.storagereview.com/review/amd-ryzen-ai-halo-review-a-dual-os-200b-parameter-desktop-takes-on-the-dgx-spark) — 2026-07-06에 게시된 vLLM 서빙 비교.',
+          '[HotHardware: Ryzen AI Halo review (conclusion page)](https://hothardware.com/reviews/amd-ryzen-ai-halo-hands-on-review?page=4) — Halo가 여러 모델에서 DGX Spark와 대체로 비슷하다고 평가.',
+          '[ServeTheHome: NVIDIA DGX Spark Review](https://www.servethehome.com/nvidia-dgx-spark-review-the-gb10-machine-is-so-freaking-cool/3/) — 튜닝하지 않은 Ollama 결과가 포함된 2025-10-14 게시 출시 리뷰.',
+          '[Tom\'s Hardware: NVIDIA DGX Spark Review](https://www.tomshardware.com/pc-components/gpus/nvidia-dgx-spark-review/4) — 헤드라인에서 Spark를 Ryzen AI Max+ 395와 비교한 리뷰이며, 헤드라인만 읽었습니다.',
         ],
       },
     },

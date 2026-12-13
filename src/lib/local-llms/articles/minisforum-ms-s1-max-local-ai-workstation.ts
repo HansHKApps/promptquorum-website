@@ -6,7 +6,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'Minisforum MS-S1 MAX',
@@ -187,14 +187,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc', title: 'Minisforum MS-S1 MAX: US Store', description: 'Processor, memory speed, networking, rack support, 128 GB prices, shipping estimate and warranty.' },
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation', title: 'Minisforum MS-S1 MAX-P495: US Store', description: '192 GB configuration, 131 TOPS figure, sale and regular prices, sold-out status.' },
-          { url: 'https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/', title: 'ServeTheHome: Minisforum MS-S1 MAX review', description: 'Ports, PSU, dimensions, weight, OS and the reviewer\'s pros and cons (2026-01-14).' },
-          { url: 'https://nascompares.com/review/minsforum-ms-s1-max-review/', title: 'NAS Compares: MS-S1 MAX review', description: 'Power draw, noise, slot limits, scores and verdict (2025-12-19).' },
-          { url: 'https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html', title: 'Notebookcheck: MS-S1 MAX review', description: '84% rating, noise, cooling, Geekbench AI scores, 96 GB GPU-usable memory, launch price.' },
-          { url: 'https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html', title: 'Notebookcheck: MS-S1 MAX-P495 launch report', description: '192 GB specification, $7,399 price, 160 GB GPU-usable memory and DeepSeek V4 Flash claim (2026-09-28).' },
-          { url: 'https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/', title: 'Liliputing: MS-S1 MAX announcement', description: 'M.2 slot lanes, PCIe x16 slot at x4 and port list (2025-09-05).' },
+        items: [
+          '[Minisforum MS-S1 MAX: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc) — Processor, memory speed, networking, rack support, 128 GB prices, shipping estimate and warranty.',
+          '[Minisforum MS-S1 MAX-P495: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation) — 192 GB configuration, 131 TOPS figure, sale and regular prices, sold-out status.',
+          '[ServeTheHome: Minisforum MS-S1 MAX review](https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/) — Ports, PSU, dimensions, weight, OS and the reviewer\'s pros and cons (2026-01-14).',
+          '[NAS Compares: MS-S1 MAX review](https://nascompares.com/review/minsforum-ms-s1-max-review/) — Power draw, noise, slot limits, scores and verdict (2025-12-19).',
+          '[Notebookcheck: MS-S1 MAX review](https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html) — 84% rating, noise, cooling, Geekbench AI scores, 96 GB GPU-usable memory, launch price.',
+          '[Notebookcheck: MS-S1 MAX-P495 launch report](https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html) — 192 GB specification, $7,399 price, 160 GB GPU-usable memory and DeepSeek V4 Flash claim (2026-09-28).',
+          '[Liliputing: MS-S1 MAX announcement](https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/) — M.2 slot lanes, PCIe x16 slot at x4 and port list (2025-09-05).',
         ],
       },
     },
@@ -226,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'Minisforum MS-S1 MAX',
@@ -407,14 +407,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Quellen',
-        links: [
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc', title: 'Minisforum MS-S1 MAX: US Store', description: 'Prozessor, Speichertempo, Netzwerk, Rack-Unterstützung, Preise für 128 GB, Versandschätzung und Garantie.' },
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation', title: 'Minisforum MS-S1 MAX-P495: US Store', description: 'Konfiguration mit 192 GB, Angabe von 131 TOPS, Angebots- und Regulärpreise, Status ausverkauft.' },
-          { url: 'https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/', title: 'ServeTheHome: Minisforum MS-S1 MAX review', description: 'Anschlüsse, Netzteil, Maße, Gewicht, Betriebssystem sowie Vor- und Nachteile aus Sicht des Testers (2026-01-14).' },
-          { url: 'https://nascompares.com/review/minsforum-ms-s1-max-review/', title: 'NAS Compares: MS-S1 MAX review', description: 'Leistungsaufnahme, Lautstärke, Grenzen der Steckplätze, Bewertungen und Urteil (2025-12-19).' },
-          { url: 'https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html', title: 'Notebookcheck: MS-S1 MAX review', description: 'Bewertung von 84 %, Lautstärke, Kühlung, Geekbench-AI-Werte, 96 GB für die GPU nutzbarer Speicher, Preis zur Markteinführung.' },
-          { url: 'https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html', title: 'Notebookcheck: MS-S1 MAX-P495 launch report', description: 'Spezifikation mit 192 GB, Preis von 7.399 $, 160 GB für die GPU nutzbarer Speicher und Angabe zu DeepSeek V4 Flash (2026-09-28).' },
-          { url: 'https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/', title: 'Liliputing: MS-S1 MAX announcement', description: 'Lanes der M.2-Steckplätze, PCIe-x16-Steckplatz mit x4 und Anschlussliste (2025-09-05).' },
+        items: [
+          '[Minisforum MS-S1 MAX: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc) — Prozessor, Speichertempo, Netzwerk, Rack-Unterstützung, Preise für 128 GB, Versandschätzung und Garantie.',
+          '[Minisforum MS-S1 MAX-P495: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation) — Konfiguration mit 192 GB, Angabe von 131 TOPS, Angebots- und Regulärpreise, Status ausverkauft.',
+          '[ServeTheHome: Minisforum MS-S1 MAX review](https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/) — Anschlüsse, Netzteil, Maße, Gewicht, Betriebssystem sowie Vor- und Nachteile aus Sicht des Testers (2026-01-14).',
+          '[NAS Compares: MS-S1 MAX review](https://nascompares.com/review/minsforum-ms-s1-max-review/) — Leistungsaufnahme, Lautstärke, Grenzen der Steckplätze, Bewertungen und Urteil (2025-12-19).',
+          '[Notebookcheck: MS-S1 MAX review](https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html) — Bewertung von 84 %, Lautstärke, Kühlung, Geekbench-AI-Werte, 96 GB für die GPU nutzbarer Speicher, Preis zur Markteinführung.',
+          '[Notebookcheck: MS-S1 MAX-P495 launch report](https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html) — Spezifikation mit 192 GB, Preis von 7.399 $, 160 GB für die GPU nutzbarer Speicher und Angabe zu DeepSeek V4 Flash (2026-09-28).',
+          '[Liliputing: MS-S1 MAX announcement](https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/) — Lanes der M.2-Steckplätze, PCIe-x16-Steckplatz mit x4 und Anschlussliste (2025-09-05).',
         ],
       },
     },
@@ -446,7 +446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'Minisforum MS-S1 MAX',
@@ -627,14 +627,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc', title: 'Minisforum MS-S1 MAX: US Store', description: "Processeur, vitesse mémoire, réseau, prise en charge du rack, prix 128 Go, estimation d'expédition et garantie." },
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation', title: 'Minisforum MS-S1 MAX-P495: US Store', description: "Configuration 192 Go, chiffre de 131 TOPS, prix promotionnel et normal, statut épuisé." },
-          { url: 'https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/', title: 'ServeTheHome: Minisforum MS-S1 MAX review', description: "Ports, alimentation, dimensions, poids, système d'exploitation, et points forts et faibles selon le testeur (2026-01-14)." },
-          { url: 'https://nascompares.com/review/minsforum-ms-s1-max-review/', title: 'NAS Compares: MS-S1 MAX review', description: "Consommation, bruit, limites des emplacements, notes et verdict (2025-12-19)." },
-          { url: 'https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html', title: 'Notebookcheck: MS-S1 MAX review', description: "Note de 84 %, bruit, refroidissement, scores Geekbench AI, mémoire utilisable par le GPU de 96 Go, prix de lancement." },
-          { url: 'https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html', title: 'Notebookcheck: MS-S1 MAX-P495 launch report', description: "Spécification 192 Go, prix de $7,399, mémoire utilisable par le GPU de 160 Go et affirmation DeepSeek V4 Flash (2026-09-28)." },
-          { url: 'https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/', title: 'Liliputing: MS-S1 MAX announcement', description: "Lignes des emplacements M.2, emplacement PCIe x16 en x4 et liste des ports (2025-09-05)." },
+        items: [
+          '[Minisforum MS-S1 MAX: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc) — Processeur, vitesse mémoire, réseau, prise en charge du rack, prix 128 Go, estimation d\'expédition et garantie.',
+          '[Minisforum MS-S1 MAX-P495: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation) — Configuration 192 Go, chiffre de 131 TOPS, prix promotionnel et normal, statut épuisé.',
+          '[ServeTheHome: Minisforum MS-S1 MAX review](https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/) — Ports, alimentation, dimensions, poids, système d\'exploitation, et points forts et faibles selon le testeur (2026-01-14).',
+          '[NAS Compares: MS-S1 MAX review](https://nascompares.com/review/minsforum-ms-s1-max-review/) — Consommation, bruit, limites des emplacements, notes et verdict (2025-12-19).',
+          '[Notebookcheck: MS-S1 MAX review](https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html) — Note de 84 %, bruit, refroidissement, scores Geekbench AI, mémoire utilisable par le GPU de 96 Go, prix de lancement.',
+          '[Notebookcheck: MS-S1 MAX-P495 launch report](https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html) — Spécification 192 Go, prix de $7,399, mémoire utilisable par le GPU de 160 Go et affirmation DeepSeek V4 Flash (2026-09-28).',
+          '[Liliputing: MS-S1 MAX announcement](https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/) — Lignes des emplacements M.2, emplacement PCIe x16 en x4 et liste des ports (2025-09-05).',
         ],
       },
     },
@@ -666,7 +666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'Minisforum MS-S1 MAX',
@@ -847,14 +847,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '情報源',
-        links: [
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc', title: 'Minisforum MS-S1 MAX: US Store', description: 'プロセッサ、メモリ速度、ネットワーク、ラック対応、128GBの価格、出荷見込み、保証。' },
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation', title: 'Minisforum MS-S1 MAX-P495: US Store', description: '192GB構成、131 TOPSの数値、セール価格と通常価格、売り切れの状況。' },
-          { url: 'https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/', title: 'ServeTheHome: Minisforum MS-S1 MAX review', description: 'ポート、電源、寸法、重量、OS、レビュアーの長所と短所（2026-01-14）。' },
-          { url: 'https://nascompares.com/review/minsforum-ms-s1-max-review/', title: 'NAS Compares: MS-S1 MAX review', description: '消費電力、騒音、スロットの制約、スコア、評価（2025-12-19）。' },
-          { url: 'https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html', title: 'Notebookcheck: MS-S1 MAX review', description: '84%の評価、騒音、冷却、Geekbench AIのスコア、GPUが使える96GBのメモリ、発売時の価格。' },
-          { url: 'https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html', title: 'Notebookcheck: MS-S1 MAX-P495 launch report', description: '192GBの仕様、$7,399の価格、GPUが使える160GBのメモリ、DeepSeek V4 Flashの主張（2026-09-28）。' },
-          { url: 'https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/', title: 'Liliputing: MS-S1 MAX announcement', description: 'M.2スロットのレーン数、x4動作のPCIe x16スロット、ポート一覧（2025-09-05）。' },
+        items: [
+          '[Minisforum MS-S1 MAX: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc)：プロセッサ、メモリ速度、ネットワーク、ラック対応、128GBの価格、出荷見込み、保証。',
+          '[Minisforum MS-S1 MAX-P495: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation)：192GB構成、131 TOPSの数値、セール価格と通常価格、売り切れの状況。',
+          '[ServeTheHome: Minisforum MS-S1 MAX review](https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/)：ポート、電源、寸法、重量、OS、レビュアーの長所と短所（2026-01-14）。',
+          '[NAS Compares: MS-S1 MAX review](https://nascompares.com/review/minsforum-ms-s1-max-review/)：消費電力、騒音、スロットの制約、スコア、評価（2025-12-19）。',
+          '[Notebookcheck: MS-S1 MAX review](https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html)：84%の評価、騒音、冷却、Geekbench AIのスコア、GPUが使える96GBのメモリ、発売時の価格。',
+          '[Notebookcheck: MS-S1 MAX-P495 launch report](https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html)：192GBの仕様、$7,399の価格、GPUが使える160GBのメモリ、DeepSeek V4 Flashの主張（2026-09-28）。',
+          '[Liliputing: MS-S1 MAX announcement](https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/)：M.2スロットのレーン数、x4動作のPCIe x16スロット、ポート一覧（2025-09-05）。',
         ],
       },
     },
@@ -885,7 +885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'Minisforum MS-S1 MAX',
@@ -1066,14 +1066,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '来源',
-        links: [
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc', title: 'Minisforum MS-S1 MAX: US Store', description: '处理器、内存速度、网络、机架支持、128 GB价格、预计发货时间和保修。' },
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation', title: 'Minisforum MS-S1 MAX-P495: US Store', description: '192 GB配置、131 TOPS数字、特价与正常价、售罄状态。' },
-          { url: 'https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/', title: 'ServeTheHome: Minisforum MS-S1 MAX review', description: '接口、电源、尺寸、重量、操作系统以及评测者列出的优缺点（2026-01-14）。' },
-          { url: 'https://nascompares.com/review/minsforum-ms-s1-max-review/', title: 'NAS Compares: MS-S1 MAX review', description: '功耗、噪音、插槽限制、评分和结论（2025-12-19）。' },
-          { url: 'https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html', title: 'Notebookcheck: MS-S1 MAX review', description: '84%评分、噪音、散热、Geekbench AI分数、96 GB的GPU可用内存、发布价格。' },
-          { url: 'https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html', title: 'Notebookcheck: MS-S1 MAX-P495 launch report', description: '192 GB规格、$7,399价格、160 GB的GPU可用内存以及DeepSeek V4 Flash的说法（2026-09-28）。' },
-          { url: 'https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/', title: 'Liliputing: MS-S1 MAX announcement', description: 'M.2插槽通道数、以x4运行的PCIe x16插槽以及接口清单（2025-09-05）。' },
+        items: [
+          '[Minisforum MS-S1 MAX: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc)：处理器、内存速度、网络、机架支持、128 GB价格、预计发货时间和保修。',
+          '[Minisforum MS-S1 MAX-P495: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation)：192 GB配置、131 TOPS数字、特价与正常价、售罄状态。',
+          '[ServeTheHome: Minisforum MS-S1 MAX review](https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/)：接口、电源、尺寸、重量、操作系统以及评测者列出的优缺点（2026-01-14）。',
+          '[NAS Compares: MS-S1 MAX review](https://nascompares.com/review/minsforum-ms-s1-max-review/)：功耗、噪音、插槽限制、评分和结论（2025-12-19）。',
+          '[Notebookcheck: MS-S1 MAX review](https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html)：84%评分、噪音、散热、Geekbench AI分数、96 GB的GPU可用内存、发布价格。',
+          '[Notebookcheck: MS-S1 MAX-P495 launch report](https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html)：192 GB规格、$7,399价格、160 GB的GPU可用内存以及DeepSeek V4 Flash的说法（2026-09-28）。',
+          '[Liliputing: MS-S1 MAX announcement](https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/)：M.2插槽通道数、以x4运行的PCIe x16插槽以及接口清单（2025-09-05）。',
         ],
       },
     },
@@ -1104,7 +1104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'Minisforum MS-S1 MAX',
@@ -1285,14 +1285,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fuentes',
-        links: [
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc', title: 'Minisforum MS-S1 MAX: US Store', description: 'Procesador, velocidad de memoria, red, compatibilidad con rack, precios de 128 GB, estimación de envío y garantía.' },
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation', title: 'Minisforum MS-S1 MAX-P495: US Store', description: 'Configuración de 192 GB, cifra de 131 TOPS, precios de oferta y normal, estado de agotado.' },
-          { url: 'https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/', title: 'ServeTheHome: Minisforum MS-S1 MAX review', description: 'Puertos, fuente, dimensiones, peso, SO y pros y contras del analista (2026-01-14).' },
-          { url: 'https://nascompares.com/review/minsforum-ms-s1-max-review/', title: 'NAS Compares: MS-S1 MAX review', description: 'Consumo, ruido, límites de las ranuras, puntuaciones y veredicto (2025-12-19).' },
-          { url: 'https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html', title: 'Notebookcheck: MS-S1 MAX review', description: 'Valoración del 84%, ruido, refrigeración, puntuaciones de Geekbench AI, 96 GB de memoria utilizable por la GPU, precio de lanzamiento.' },
-          { url: 'https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html', title: 'Notebookcheck: MS-S1 MAX-P495 launch report', description: 'Especificación de 192 GB, precio de $7,399, 160 GB de memoria utilizable por la GPU y afirmación sobre DeepSeek V4 Flash (2026-09-28).' },
-          { url: 'https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/', title: 'Liliputing: MS-S1 MAX announcement', description: 'Carriles de las ranuras M.2, ranura PCIe x16 a velocidad x4 y lista de puertos (2025-09-05).' },
+        items: [
+          '[Minisforum MS-S1 MAX: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc) — Procesador, velocidad de memoria, red, compatibilidad con rack, precios de 128 GB, estimación de envío y garantía.',
+          '[Minisforum MS-S1 MAX-P495: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation) — Configuración de 192 GB, cifra de 131 TOPS, precios de oferta y normal, estado de agotado.',
+          '[ServeTheHome: Minisforum MS-S1 MAX review](https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/) — Puertos, fuente, dimensiones, peso, SO y pros y contras del analista (2026-01-14).',
+          '[NAS Compares: MS-S1 MAX review](https://nascompares.com/review/minsforum-ms-s1-max-review/) — Consumo, ruido, límites de las ranuras, puntuaciones y veredicto (2025-12-19).',
+          '[Notebookcheck: MS-S1 MAX review](https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html) — Valoración del 84%, ruido, refrigeración, puntuaciones de Geekbench AI, 96 GB de memoria utilizable por la GPU, precio de lanzamiento.',
+          '[Notebookcheck: MS-S1 MAX-P495 launch report](https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html) — Especificación de 192 GB, precio de $7,399, 160 GB de memoria utilizable por la GPU y afirmación sobre DeepSeek V4 Flash (2026-09-28).',
+          '[Liliputing: MS-S1 MAX announcement](https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/) — Carriles de las ranuras M.2, ranura PCIe x16 a velocidad x4 y lista de puertos (2025-09-05).',
         ],
       },
     },
@@ -1324,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'Minisforum MS-S1 MAX',
@@ -1505,14 +1505,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fontes',
-        links: [
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc', title: 'Minisforum MS-S1 MAX: US Store', description: 'Processador, velocidade da memória, rede, suporte a rack, preços de 128 GB, estimativa de envio e garantia.' },
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation', title: 'Minisforum MS-S1 MAX-P495: US Store', description: 'Configuração de 192 GB, número de 131 TOPS, preços promocional e regular, status de esgotado.' },
-          { url: 'https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/', title: 'ServeTheHome: Minisforum MS-S1 MAX review', description: 'Portas, fonte, dimensões, peso, SO e os prós e contras do revisor (2026-01-14).' },
-          { url: 'https://nascompares.com/review/minsforum-ms-s1-max-review/', title: 'NAS Compares: MS-S1 MAX review', description: 'Consumo de energia, ruído, limites dos slots, notas e veredito (2025-12-19).' },
-          { url: 'https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html', title: 'Notebookcheck: MS-S1 MAX review', description: 'Nota de 84%, ruído, refrigeração, pontuações do Geekbench AI, memória de 96 GB utilizável pela GPU, preço de lançamento.' },
-          { url: 'https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html', title: 'Notebookcheck: MS-S1 MAX-P495 launch report', description: 'Especificação de 192 GB, preço de $7,399, memória de 160 GB utilizável pela GPU e afirmação sobre o DeepSeek V4 Flash (2026-09-28).' },
-          { url: 'https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/', title: 'Liliputing: MS-S1 MAX announcement', description: 'Linhas dos slots M.2, slot PCIe x16 operando em x4 e lista de portas (2025-09-05).' },
+        items: [
+          '[Minisforum MS-S1 MAX: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc) — Processador, velocidade da memória, rede, suporte a rack, preços de 128 GB, estimativa de envio e garantia.',
+          '[Minisforum MS-S1 MAX-P495: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation) — Configuração de 192 GB, número de 131 TOPS, preços promocional e regular, status de esgotado.',
+          '[ServeTheHome: Minisforum MS-S1 MAX review](https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/) — Portas, fonte, dimensões, peso, SO e os prós e contras do revisor (2026-01-14).',
+          '[NAS Compares: MS-S1 MAX review](https://nascompares.com/review/minsforum-ms-s1-max-review/) — Consumo de energia, ruído, limites dos slots, notas e veredito (2025-12-19).',
+          '[Notebookcheck: MS-S1 MAX review](https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html) — Nota de 84%, ruído, refrigeração, pontuações do Geekbench AI, memória de 96 GB utilizável pela GPU, preço de lançamento.',
+          '[Notebookcheck: MS-S1 MAX-P495 launch report](https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html) — Especificação de 192 GB, preço de $7,399, memória de 160 GB utilizável pela GPU e afirmação sobre o DeepSeek V4 Flash (2026-09-28).',
+          '[Liliputing: MS-S1 MAX announcement](https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/) — Linhas dos slots M.2, slot PCIe x16 operando em x4 e lista de portas (2025-09-05).',
         ],
       },
     },
@@ -1544,7 +1544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'Minisforum MS-S1 MAX',
@@ -1725,14 +1725,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'المصادر',
-        links: [
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc', title: 'Minisforum MS-S1 MAX: US Store', description: 'المعالج وسرعة الذاكرة والشبكات ودعم الرف وأسعار طراز 128 GB وتقدير الشحن والضمان.' },
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation', title: 'Minisforum MS-S1 MAX-P495: US Store', description: 'إعداد 192 GB ورقم 131 TOPS وأسعار التخفيض والأسعار العادية وحالة نفاد الكمية.' },
-          { url: 'https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/', title: 'ServeTheHome: Minisforum MS-S1 MAX review', description: 'المنافذ ومزود الطاقة والأبعاد والوزن ونظام التشغيل وإيجابيات المراجع وسلبياته (2026-01-14).' },
-          { url: 'https://nascompares.com/review/minsforum-ms-s1-max-review/', title: 'NAS Compares: MS-S1 MAX review', description: 'استهلاك الطاقة والضجيج وحدود الفتحات والتقييمات والحكم (2025-12-19).' },
-          { url: 'https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html', title: 'Notebookcheck: MS-S1 MAX review', description: 'تقييم 84% والضجيج والتبريد ودرجات Geekbench AI و96 GB ذاكرة قابلة للاستخدام من الرسومات وسعر الإطلاق.' },
-          { url: 'https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html', title: 'Notebookcheck: MS-S1 MAX-P495 launch report', description: 'مواصفات 192 GB وسعر $7,399 و160 GB ذاكرة قابلة للاستخدام من الرسومات وادعاء DeepSeek V4 Flash (2026-09-28).' },
-          { url: 'https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/', title: 'Liliputing: MS-S1 MAX announcement', description: 'مسارات فتحات M.2 وفتحة PCIe x16 بسرعة x4 وقائمة المنافذ (2025-09-05).' },
+        items: [
+          '[Minisforum MS-S1 MAX: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc) — المعالج وسرعة الذاكرة والشبكات ودعم الرف وأسعار طراز 128 GB وتقدير الشحن والضمان.',
+          '[Minisforum MS-S1 MAX-P495: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation) — إعداد 192 GB ورقم 131 TOPS وأسعار التخفيض والأسعار العادية وحالة نفاد الكمية.',
+          '[ServeTheHome: Minisforum MS-S1 MAX review](https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/) — المنافذ ومزود الطاقة والأبعاد والوزن ونظام التشغيل وإيجابيات المراجع وسلبياته (2026-01-14).',
+          '[NAS Compares: MS-S1 MAX review](https://nascompares.com/review/minsforum-ms-s1-max-review/) — استهلاك الطاقة والضجيج وحدود الفتحات والتقييمات والحكم (2025-12-19).',
+          '[Notebookcheck: MS-S1 MAX review](https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html) — تقييم 84% والضجيج والتبريد ودرجات Geekbench AI و96 GB ذاكرة قابلة للاستخدام من الرسومات وسعر الإطلاق.',
+          '[Notebookcheck: MS-S1 MAX-P495 launch report](https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html) — مواصفات 192 GB وسعر $7,399 و160 GB ذاكرة قابلة للاستخدام من الرسومات وادعاء DeepSeek V4 Flash (2026-09-28).',
+          '[Liliputing: MS-S1 MAX announcement](https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/) — مسارات فتحات M.2 وفتحة PCIe x16 بسرعة x4 وقائمة المنافذ (2025-09-05).',
         ],
       },
     },
@@ -1763,7 +1763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-10-31',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'Minisforum MS-S1 MAX',
@@ -1944,14 +1944,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '출처',
-        links: [
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc', title: 'Minisforum MS-S1 MAX: US Store', description: '프로세서, 메모리 속도, 네트워킹, 랙 지원, 128GB 가격, 배송 예상일, 보증.' },
-          { url: 'https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation', title: 'Minisforum MS-S1 MAX-P495: US Store', description: '192GB 구성, 131 TOPS 수치, 할인가와 정가, 품절 상태.' },
-          { url: 'https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/', title: 'ServeTheHome: Minisforum MS-S1 MAX review', description: '포트, 전원 공급 장치, 크기, 무게, 운영체제, 리뷰어의 장단점(2026-01-14).' },
-          { url: 'https://nascompares.com/review/minsforum-ms-s1-max-review/', title: 'NAS Compares: MS-S1 MAX review', description: '전력 소모, 소음, 슬롯 제한, 점수와 평가(2025-12-19).' },
-          { url: 'https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html', title: 'Notebookcheck: MS-S1 MAX review', description: '84% 평점, 소음, 냉각, Geekbench AI 점수, 96GB GPU 사용 가능 메모리, 출시 가격.' },
-          { url: 'https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html', title: 'Notebookcheck: MS-S1 MAX-P495 launch report', description: '192GB 사양, $7,399 가격, 160GB GPU 사용 가능 메모리, DeepSeek V4 Flash 주장(2026-09-28).' },
-          { url: 'https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/', title: 'Liliputing: MS-S1 MAX announcement', description: 'M.2 슬롯 레인, x4로 동작하는 PCIe x16 슬롯, 포트 목록(2025-09-05).' },
+        items: [
+          '[Minisforum MS-S1 MAX: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-mini-pc) — 프로세서, 메모리 속도, 네트워킹, 랙 지원, 128GB 가격, 배송 예상일, 보증.',
+          '[Minisforum MS-S1 MAX-P495: US Store](https://store.minisforum.com/products/minisforum-ms-s1-max-p495-ai-workstation) — 192GB 구성, 131 TOPS 수치, 할인가와 정가, 품절 상태.',
+          '[ServeTheHome: Minisforum MS-S1 MAX review](https://www.servethehome.com/minisforum-ms-s1-max-review-the-best-ryzen-ai-max-mini-pc-yet/) — 포트, 전원 공급 장치, 크기, 무게, 운영체제, 리뷰어의 장단점(2026-01-14).',
+          '[NAS Compares: MS-S1 MAX review](https://nascompares.com/review/minsforum-ms-s1-max-review/) — 전력 소모, 소음, 슬롯 제한, 점수와 평가(2025-12-19).',
+          '[Notebookcheck: MS-S1 MAX review](https://www.notebookcheck.net/One-of-the-most-powerful-mini-PCs-of-2025-Minisforum-MS-S1-Max-review-AMD-Strix-Halo-Power-128-GB-RAM-Radeon-8060S-for-professionals-AI.1124332.0.html) — 84% 평점, 소음, 냉각, Geekbench AI 점수, 96GB GPU 사용 가능 메모리, 출시 가격.',
+          '[Notebookcheck: MS-S1 MAX-P495 launch report](https://www.notebookcheck.net/Minisforum-launches-powerful-AMD-mini-PC-with-192GB-RAM-at-eye-watering-price.1410267.0.html) — 192GB 사양, $7,399 가격, 160GB GPU 사용 가능 메모리, DeepSeek V4 Flash 주장(2026-09-28).',
+          '[Liliputing: MS-S1 MAX announcement](https://liliputing.com/minisforum-ms-s1-max-ai-pc-features-amd-strix-halo-80-gbps-usb-10-gb-lan-and-pcie-x16/) — M.2 슬롯 레인, x4로 동작하는 PCIe x16 슬롯, 포트 목록(2025-09-05).',
         ],
       },
     },
