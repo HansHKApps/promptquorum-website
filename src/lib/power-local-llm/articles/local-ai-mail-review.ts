@@ -12,7 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-11',
-    dateModified: '2026-10-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -225,8 +225,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Atomic Bot](/power-local-llm/atomic-bot-review)',
-            Platforms: 'Windows, macOS, Linux, iOS, Android',
-            'Price / license': 'Freemium / MIT',
+            Platforms: 'Windows, macOS',
+            'Price / license': 'Freemium / PolyForm Noncommercial',
             'Key difference': 'AI coworker on the OpenClaw agent stack, local or cloud',
           },
         ],
@@ -287,7 +287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/local-ai-mail-review',
       inLanguage: 'en',
       datePublished: '2026-10-11',
-      dateModified: '2026-10-11',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -355,7 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-11',
-    dateModified: '2026-10-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -568,8 +568,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Atomic Bot](/de/power-local-llm/atomic-bot-review)',
-            Plattformen: 'Windows, macOS, Linux, iOS, Android',
-            'Preis / Lizenz': 'Freemium / MIT',
+            Plattformen: 'Windows, macOS',
+            'Preis / Lizenz': 'Freemium / PolyForm Noncommercial',
             'Wesentlicher Unterschied': 'KI-Kollege auf dem OpenClaw-Agenten-Stack, lokal oder in der Cloud',
           },
         ],
@@ -626,7 +626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-11',
-    dateModified: '2026-10-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -839,8 +839,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Aplicación': '[Atomic Bot](/es/power-local-llm/atomic-bot-review)',
-            Plataformas: 'Windows, macOS, Linux, iOS, Android',
-            'Precio / licencia': 'Freemium / MIT',
+            Plataformas: 'Windows, macOS',
+            'Precio / licencia': 'Freemium / PolyForm Noncommercial',
             'Diferencia clave': 'Compañero de IA sobre la pila de agentes OpenClaw, local o en la nube',
           },
         ],
@@ -897,7 +897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-11',
-    dateModified: '2026-10-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1110,8 +1110,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Application: '[Atomic Bot](/fr/power-local-llm/atomic-bot-review)',
-            Plateformes: 'Windows, macOS, Linux, iOS, Android',
-            'Prix / licence': 'Freemium / MIT',
+            Plateformes: 'Windows, macOS',
+            'Prix / licence': 'Freemium / PolyForm Noncommercial',
             'Différence clé': 'Collègue IA sur la pile d\'agents OpenClaw, en local ou dans le cloud',
           },
         ],
@@ -1168,7 +1168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-11',
-    dateModified: '2026-10-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1377,8 +1377,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'アプリ': '[Atomic Bot](/ja/power-local-llm/atomic-bot-review)',
-            '対応環境': 'Windows、macOS、Linux、iOS、Android',
-            '価格／ライセンス': 'フリーミアム／MIT',
+            '対応環境': 'Windows、macOS',
+            '価格／ライセンス': 'フリーミアム／PolyForm Noncommercial',
             '主な違い': 'OpenClawエージェント基盤上のAIコワーカー。ローカルでもクラウドでも動作',
           },
         ],
@@ -1435,7 +1435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-11',
-    dateModified: '2026-10-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1648,8 +1648,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Atomic Bot](/pt/power-local-llm/atomic-bot-review)',
-            Plataformas: 'Windows, macOS, Linux, iOS, Android',
-            'Preço / licença': 'Freemium / MIT',
+            Plataformas: 'Windows, macOS',
+            'Preço / licença': 'Freemium / PolyForm Noncommercial',
             'Diferença principal': 'Colega de IA na pilha de agentes OpenClaw, local ou na nuvem',
           },
         ],
@@ -1706,7 +1706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-11',
-    dateModified: '2026-10-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1919,8 +1919,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'التطبيق': '[Atomic Bot](/ar/power-local-llm/atomic-bot-review)',
-            'المنصات': 'Windows وmacOS وLinux وiOS وAndroid',
-            'السعر / الترخيص': 'مجاني جزئيًا / MIT',
+            'المنصات': 'Windows وmacOS',
+            'السعر / الترخيص': 'مجاني جزئيًا / PolyForm Noncommercial',
             'الفرق الجوهري': 'زميل ذكاء اصطناعي على حزمة وكلاء OpenClaw، محليًا أو سحابيًا',
           },
         ],
@@ -1977,7 +1977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-11',
-    dateModified: '2026-10-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -2186,8 +2186,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '应用': '[Atomic Bot](/zh/power-local-llm/atomic-bot-review)',
-            '平台': 'Windows、macOS、Linux、iOS、Android',
-            '价格／许可证': '免费增值／MIT',
+            '平台': 'Windows、macOS',
+            '价格／许可证': '免费增值／PolyForm Noncommercial',
             '主要区别': '基于 OpenClaw 智能体栈的 AI 同事，可本地或云端运行',
           },
         ],
@@ -2244,7 +2244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-11',
-    dateModified: '2026-10-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-11',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -2457,8 +2457,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '앱': '[Atomic Bot](/ko/power-local-llm/atomic-bot-review)',
-            '플랫폼': 'Windows, macOS, Linux, iOS, Android',
-            '가격 / 라이선스': '프리미엄 / MIT',
+            '플랫폼': 'Windows, macOS',
+            '가격 / 라이선스': '프리미엄 / PolyForm Noncommercial',
             '핵심 차이': 'OpenClaw 에이전트 스택 기반 AI 동료, 로컬 또는 클라우드 실행',
           },
         ],
