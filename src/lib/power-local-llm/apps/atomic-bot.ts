@@ -7,13 +7,11 @@
 // public usage figure found. Packages the open-source OpenClaw agent stack into a native
 // installer app.
 //
-// CORRECTED 2026-09-12 (see full review at /power-local-llm/atomic-bot-review): the license
-// and stars fields below were wrong. Atomic Bot's own app repository is public at
-// github.com/AtomicBot-ai/atomicbot and is MIT-licensed with 324 stars, both verified via the
-// GitHub API (https://api.github.com/repos/AtomicBot-ai/atomicbot) on 2026-09-12 — it is not
-// closed-source/proprietary, and it does have a public repo of its own. Do not confuse this
-// with the much larger, widely-cited star count for the underlying OpenClaw ecosystem, which
-// belongs to OpenClaw itself, not to Atomic Bot's repo.
+// CHECKED 2026-12-13 (see /power-local-llm/atomic-bot-review): github.com/AtomicBot-ai/atomicbot
+// is a public fork of openclaw/openclaw. The root LICENSE (MIT) is OpenClaw's; the desktop app
+// folder apps/electron-desktop carries PolyForm Noncommercial 1.0.0. Desktop builds: macOS
+// (Apple silicon DMG) and Windows x64; atomicbot.ai also sells hosted agents used in the browser.
+// The repo's own star count is not OpenClaw's.
 
 import type { ToolRecord } from './types'
 
@@ -21,15 +19,15 @@ export const app: ToolRecord = {
   slug: 'atomic-bot',
   name: 'Atomic Bot',
   categories: ['personal-assistants'],
-  interfaces: ['desktop', 'mobile', 'web'],
+  interfaces: ['desktop', 'web'],
   locality: 'hybrid',
-  platforms: ['mac', 'win', 'linux', 'ios', 'android'],
+  platforms: ['mac', 'win'],
   worksWith: ['OpenAI API', 'Anthropic API', 'Mistral API', 'Groq', 'Hugging Face'],
   engine: 'external',
-  license: 'MIT (Atomic Bot\'s own app repo; packages the separately-licensed OpenClaw stack)',
-  price: 'freemium', // free to install and run locally (MIT, own repo); optional paid cloud deployment, from about $19/month per the vendor's pricing page — see atomic-bot-review
+  license: 'PolyForm Noncommercial 1.0.0 (desktop app); MIT (OpenClaw base)',
+  price: 'freemium', // free to run locally (noncommercial license); hosted plans $19/$39/$79 per month, atomicbot.ai 2026-12-13
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // per github.com/AtomicBot-ai/atomicbot README: no stated RAM/GPU/VRAM requirements — it's an agent gateway/orchestrator supporting both API-based and local model backends, hardware floor depends entirely on the backend chosen; verified 2026-09-13
-  stars: 324, // Atomic Bot's own repo (github.com/AtomicBot-ai/atomicbot), verified via the GitHub API on 2026-09-12 — not the much larger OpenClaw ecosystem figure
+  stars: 331, // github.com/AtomicBot-ai/atomicbot via the GitHub API, 2026-12-13
   addedDate: '2026-09-05',
   status: 'listed',
   uses: ['agent', 'chat'],
@@ -49,6 +47,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { toolUse: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-05-26', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-05-26', // GitHub API (latest release or push, whichever is newer), re-read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/AtomicBot-ai/atomicbot',
 }

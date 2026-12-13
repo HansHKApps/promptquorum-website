@@ -1,0 +1,803 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- Atomic Bot Review: OpenClaw Packaged as a Desktop App
+- Atomic Bot ([atomicbot.ai](https://atomicbot.ai/)) is an app that packages the open-source [OpenClaw](/power-local-llm/openclaw-review) agent framework so you do not have to set it up yourself. The desktop app runs on macOS and Windows and is free to use locally; the maker also sells cloud hosting f
+- Atomic Bot wraps the OpenClaw agent in a Mac and Windows app with paid cloud plans. Who makes it, what the license allows and why it has a warning.
+- **⚠️ Maintenance warning: the public Atomic Bot app repository has had no update since 26 May 2026, so the desktop app may be unmaintained — check before relying on it.** **Atomic Bot is a free-to-use macOS and Windows app that packages [OpenClaw](/power-local-llm/openclaw-review), with paid cloud h
+-  stars: the OpenClaw base is MIT-licensed, but the desktop app folder carries a [PolyForm Noncommercial 1.0.0 license](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE), which does not cover commercial use. PromptQuorum has not tested the app.
+- Atomic Bot is an app for macOS and Windows that packages the open-source OpenClaw agent framework. Using it locally costs nothing; the maker also sells cloud plans at $19, $39 and $79 per month. The desktop app is under a noncommercial license, and its public repository has had no update since 26 Ma
+- Free to use locally; the desktop app folder is licensed under PolyForm Noncommercial 1.0.0, the OpenClaw base under MIT
+- No update to the public app repository since 26 May 2026; the latest GitHub release is v1.0.115 (22 April 2026)
+- Packages OpenClaw; the maker\'s cloud also offers Hermes Agent, Codex and other agents
+- Local mode downloads GGUF models from Hugging Face; cloud mode uses providers such as Anthropic, OpenAI and Google
+- Desktop builds for Apple silicon Macs and 64-bit Windows, plus a hosted web app
+- Cloud plans: $19, $39 and $79 per month, as listed on atomicbot.ai on 13 December 2026
+- Atomic Bot is a macOS and Windows app that packages the open-source OpenClaw agent, free to use locally under a noncommercial license, with paid cloud hosting; its public app repository has had no update since 26 May 2026.
+- Atomic Bot gives you a personal AI assistant that can use a web browser, work with files and run commands you approve. Instead of setting up OpenClaw by hand, you install an app. You can run it on your own computer with a downloaded model, or pay the maker to host an agent in the cloud. Before you r
+- License: the OpenClaw base is MIT; the desktop app folder is [PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)
+- Last update: 26 May 2026 (repository push); latest release v1.0.115, 22 April 2026
+- The [public repository](https://github.com/AtomicBot-ai/atomicbot) is a fork of OpenClaw and has 
+- Local mode: GGUF models such as Gemma 4, Qwen 3.5/3.6, GLM and Nemotron 3 Nano, run with llama.cpp
+- Cloud mode: a hosted agent with a choice of models from Anthropic, OpenAI, Google, DeepSeek, Qwen and others
+- Platforms: macOS (Apple silicon DMG), Windows (x64 EXE) and a web app; we found no Linux, iPhone or Android download
+- Cloud plans cost $19, $39 or $79 per month, per [atomicbot.ai](https://atomicbot.ai/) on 13 December 2026
+- **Atomic Bot is an app from AtomicMail Systems OÜ, a company registered in Estonia, that packages the open-source [OpenClaw](/power-local-llm/openclaw-review) agent framework.** The [repository](https://github.com/AtomicBot-ai/atomicbot) describes it as "The Fastest Way to Run OpenClaw". Instead of 
+- Core function: a packaged installer and setup flow for OpenClaw; the maker also offers Hermes Agent
+- Interfaces: a desktop app (macOS, Windows) and a hosted web app; the maker\'s site says other platforms are coming
+- Maker: the [terms of service](https://atomicbot.ai/terms-of-service) name AtomicMail Systems OÜ (Estonia) and say Boiler Labs FZ-LLC is expected to take over
+- License: the repository root is MIT (OpenClaw), while [apps/electron-desktop](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE) is PolyForm Noncommercial 1.0.0
+- Atomic Bot and Atomic Agent are separate products from the same AtomicBot-ai GitHub organization. Atomic Agent has its own PromptQuorum review. Check which one a source means before comparing features or licenses.
+- Star counts do not transfer: the Atomic Bot repository has 
+-  stars, while OpenClaw\'s own repository has far more
+- The [Atomic Bot repository](https://github.com/AtomicBot-ai/atomicbot) is a fork of OpenClaw, so it contains OpenClaw code plus the Atomic Bot desktop app; the two parts are licensed differently
+- The site\'s FAQ calls the app "fully open source". The license file in the desktop app folder is PolyForm Noncommercial 1.0.0, which permits noncommercial use only and is not an open-source license in the OSI sense. If you want to use the app for work, ask the maker first.
+- **Agent choice** — the maker says you can run OpenClaw or Hermes Agent; its cloud also lists other agents
+- Atomic Bot\'s own marketing describes cloud-tier plans as including access to "1000+ integrated skills and 100+ AI models" — this is the vendor\'s own claim, not a figure independently verified by PromptQuorum. Treat it as a marketing statement to confirm on the vendor\'s site rather than a verified
+- Download the macOS or Windows build from the [GitHub releases](https://github.com/AtomicBot-ai/atomicbot/releases) and pick a local model. The app\'s own [model list](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/src/main/llamacpp/models.ts) includes Gemma 4, Qwen 3.5 and
+- Choose a cloud plan instead of installing anything. The maker hosts the agent on a server sized by your plan, you pick a model from providers such as Anthropic, OpenAI, Google, DeepSeek or Qwen, and each plan includes a monthly amount of AI usage. You can also add your own API key.
+- Run Hermes Agent instead of OpenClaw
+- On the cloud service you pick Hermes Agent as the agent. The maker also keeps a separate [Atomic Hermes repository](https://github.com/AtomicBot-ai/atomic-hermes) for a local build. PromptQuorum has not tested either path.
+- **Atomic Bot is offered as a desktop download for macOS and Windows and as a hosted web app.** The [atomicbot.ai](https://atomicbot.ai/) homepage now puts cloud hosting first, so the desktop installers are easiest to find on GitHub.
+- Apple silicon DMG from [GitHub releases](https://github.com/AtomicBot-ai/atomicbot/releases)
+- x64 EXE from [GitHub releases](https://github.com/AtomicBot-ai/atomicbot/releases)
+- [app.atomicbot.ai](https://app.atomicbot.ai/auth), with a paid plan
+- Sign up at [atomicbot.ai](https://atomicbot.ai/)
+- [Public repository](https://github.com/AtomicBot-ai/atomicbot); check the license per folder
+- The latest GitHub release is v1.0.115 (22 April 2026). The vendor\'s [OpenClaw page](https://atomicbot.ai/openclaw) still linked the older v1.0.109 installers when we looked. The homepage says web and macOS apps are available, with other platforms to follow.
+- **Using the desktop app locally costs nothing.** What you pay for is optional hosting on the maker\'s servers. The figures below are from [atomicbot.ai](https://atomicbot.ai/) on 13 December 2026, in US dollars.
+- Desktop app and local models on your own computer; noncommercial license
+- 4 vCPU / 8 GB RAM / 80 GB SSD, $5 of AI usage per month
+- 8 vCPU / 16 GB RAM / 160 GB SSD, $10 of AI usage per month
+- 16–64 vCPU / 32–128 GB RAM / 320–1280 GB SSD, $20 of AI usage per month
+- DMG or EXE installer, or a hosted agent in the browser
+- Self-hosted: install and configure it yourself
+- Desktop app: PolyForm Noncommercial 1.0.0; OpenClaw base: MIT
+- Far more; see the [OpenClaw review](/power-local-llm/openclaw-review)
+- Do not mix up the two projects: Atomic Bot\'s repository has 
+-  stars, and OpenClaw\'s much larger figure belongs to OpenClaw. Atomic Bot\'s public repository also lags OpenClaw: its last update was on 26 May 2026.
+- You want to try both OpenClaw and Hermes Agent from one maker
+- You need a Linux, iPhone or Android app — we found no download for any of them
+- You need a desktop app that is actively updated — the public repository has had no update since 26 May 2026
+- OpenClaw\'s star count belongs to OpenClaw. Atomic Bot\'s [repository](https://github.com/AtomicBot-ai/atomicbot), a fork of it, has 
+- Mistake 2: Assuming the whole app is MIT-licensed
+- The MIT license file at the top of the repository is OpenClaw\'s. The Atomic Bot desktop app folder has its own [PolyForm Noncommercial 1.0.0 license](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE). Read it before using the app in a business.
+- Atomic Bot and Atomic Agent share a name and a maker organization but are separate products with separate repositories. Verify which one a source describes before comparing features or licenses.
+- Atomic Bot ([atomicbot.ai](https://atomicbot.ai/), code at [github.com/AtomicBot-ai/atomicbot](https://github.com/AtomicBot-ai/atomicbot)) is an app for macOS and Windows that packages the open-source OpenClaw agent framework, plus a paid cloud service that hosts OpenClaw, Hermes Agent and other age
+- Running the desktop app locally is free. Cloud plans cost $19, $39 or $79 per month, per atomicbot.ai on 13 December 2026. The free desktop app is under a noncommercial license.
+- The code is public, but not all of it is under an open-source license. The OpenClaw base is MIT; the desktop app folder is [PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE), which does not permit commercial use.
+- Atomic Bot packages the open-source [OpenClaw](/power-local-llm/openclaw-review) framework in an installer, so you do not set it up by hand. It does not replace OpenClaw. The maker also offers Hermes Agent.
+- Its [repository](https://github.com/AtomicBot-ai/atomicbot) had 
+-  stars on 13 December 2026. That is separate from the much larger count of the OpenClaw repository it was forked from.
+- Desktop downloads exist for Apple silicon Macs and 64-bit Windows, and the cloud service runs in the browser. We found no Linux, iPhone or Android download.
+- Locally, the app downloads GGUF models such as Gemma 4, Qwen 3.5 and 3.6, GLM and Nemotron 3 Nano from Hugging Face and runs them with llama.cpp. In the cloud, you choose from providers such as Anthropic, OpenAI, Google, DeepSeek and Qwen.
+- Hermes Agent is a separate open-source agent that the maker offers alongside OpenClaw and describes as self-improving, with persistent memory. See the [Hermes Agent review](/power-local-llm/hermes-agent-review).
+- Per [atomicbot.ai](https://atomicbot.ai/) on 13 December 2026: Base $19, Pro $39 and Max $79 per month, with $5, $10 and $20 of AI usage included. Check the live page before you subscribe.
+- Atomic Bot trades some control for convenience: an installer and optional hosting, against OpenClaw\'s own setup, which you update yourself. See the [full comparison](#atomic-bot-vs-openclaw) above.
+- The [privacy policy](https://atomicbot.ai/privacy-policy) names AtomicMail Systems OÜ of Tallinn, Estonia, operating under the Atomic Bot brand. The terms of service say Boiler Labs FZ-LLC in the United Arab Emirates is expected to become the operator.
+- Is Atomic Bot still updated?
+- The public app repository had its last update on 26 May 2026 and its latest release, v1.0.115, on 22 April 2026. The website and cloud service are online, but that does not show that the desktop app is maintained.
+- How much RAM does Atomic Bot need for local models?
+- The app\'s model list states minimums from 6 GB (Qwen 3.5 4B) to 28 GB (Nemotron 3 Nano 30B). Cloud models do not need that memory. PromptQuorum has not tested these figures.
+- What data does Atomic Bot collect?
+- Per its [privacy policy](https://atomicbot.ai/privacy-policy), local mode keeps chat and workspace data on your device, and anonymous usage data is processed by PostHog on US servers. If you use a cloud model, your prompts go to that provider.
+- Cloud plans, platforms and FAQ.
+- Public repository, releases and model list.
+- GitHub API repository data
+- Star count, fork status and last push.
+- The maker\'s own description of the project.
+- https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE
+- PolyForm Noncommercial 1.0.0 file in apps/electron-desktop.
+- https://atomicbot.ai/privacy-policy
+- Data handling and the company behind the app.
+- https://atomicbot.ai/terms-of-service
+- Responsibility for agent actions, operator and governing law.
+- Atomic Bot Review: OpenClaw als Desktop-App verpackt
+- Atomic Bot ([atomicbot.ai](https://atomicbot.ai/)) ist eine App, die das quelloffene Agenten-Framework [OpenClaw](/de/power-local-llm/openclaw-review) verpackt, damit Sie es nicht selbst einrichten müssen. Die Desktop-App läuft unter macOS und Windows und ist lokal kostenlos nutzbar; der Anbieter ve
+- Atomic Bot verpackt den OpenClaw-Agenten als App für Mac und Windows mit Cloud-Tarifen. Anbieter, Lizenzgrenzen und warum es eine Warnung gibt.
+- **⚠️ Wartungswarnung: Das öffentliche Repository der Atomic-Bot-App wurde seit dem 26. Mai 2026 nicht aktualisiert, die Desktop-App wird also möglicherweise nicht mehr gepflegt. Prüfen Sie das, bevor Sie sich darauf verlassen.** **Atomic Bot ist eine kostenlos nutzbare App für macOS und Windows, die
+-  Sternen: Die OpenClaw-Basis steht unter MIT-Lizenz, der Ordner der Desktop-App trägt jedoch eine [PolyForm-Noncommercial-1.0.0-Lizenz](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE), die keine kommerzielle Nutzung abdeckt. PromptQuorum hat die App nicht getestet.
+- Atomic Bot ist eine App für macOS und Windows, die das quelloffene Agenten-Framework OpenClaw verpackt. Die lokale Nutzung kostet nichts; der Anbieter verkauft zudem Cloud-Tarife für 19, 39 und 79 $ pro Monat. Die Desktop-App steht unter einer nicht-kommerziellen Lizenz, und ihr öffentliches Reposit
+- Lokal kostenlos; der Desktop-Ordner steht unter PolyForm Noncommercial 1.0.0, die OpenClaw-Basis unter MIT
+- Seit dem 26. Mai 2026 kein Update im öffentlichen App-Repository; neuestes GitHub-Release ist v1.0.115 (22. April 2026)
+- Verpackt OpenClaw; in der Cloud des Anbieters gibt es auch Hermes Agent, Codex und weitere Agenten
+- Lokal werden GGUF-Modelle von Hugging Face geladen; in der Cloud Anbieter wie Anthropic, OpenAI und Google
+- Desktop-Builds für Macs mit Apple Silicon und 64-Bit-Windows, dazu eine gehostete Web-App
+- Cloud-Tarife: 19, 39 und 79 $ pro Monat laut atomicbot.ai am 13. Dezember 2026
+- Atomic Bot ist eine App für macOS und Windows, die den quelloffenen Agenten OpenClaw verpackt, lokal kostenlos unter nicht-kommerzieller Lizenz nutzbar, mit kostenpflichtigem Cloud-Hosting; ihr öffentliches Repository wurde seit dem 26. Mai 2026 nicht aktualisiert.
+- Atomic Bot gibt Ihnen einen persönlichen KI-Assistenten, der einen Webbrowser nutzen, mit Dateien arbeiten und von Ihnen freigegebene Befehle ausführen kann. Statt OpenClaw von Hand einzurichten, installieren Sie eine App. Sie können sie auf Ihrem Computer mit einem heruntergeladenen Modell betreibe
+- Lizenz: Die OpenClaw-Basis steht unter MIT; der Ordner der Desktop-App unter [PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)
+- Letztes Update: 26. Mai 2026 (Push ins Repository); neuestes Release v1.0.115 vom 22. April 2026
+- Das [öffentliche Repository](https://github.com/AtomicBot-ai/atomicbot) ist ein Fork von OpenClaw und hat 
+- Lokaler Modus: GGUF-Modelle wie Gemma 4, Qwen 3.5/3.6, GLM und Nemotron 3 Nano, ausgeführt mit llama.cpp
+- Cloud-Modus: gehosteter Agent mit Modellen von Anthropic, OpenAI, Google, DeepSeek, Qwen und anderen
+- Plattformen: macOS (DMG für Apple Silicon), Windows (x64-EXE) und Web-App; keinen Download für Linux, iPhone oder Android gefunden
+- Cloud-Tarife kosten 19, 39 oder 79 $ pro Monat laut [atomicbot.ai](https://atomicbot.ai/) am 13. Dezember 2026
+- **Atomic Bot ist eine App der AtomicMail Systems OÜ, eines in Estland registrierten Unternehmens, die das quelloffene Agenten-Framework [OpenClaw](/de/power-local-llm/openclaw-review) verpackt.** Das [Repository](https://github.com/AtomicBot-ai/atomicbot) beschreibt sie als „The Fastest Way to Run O
+- Kernfunktion: Installer und Einrichtung für OpenClaw; der Anbieter bietet außerdem Hermes Agent an
+- Oberflächen: Desktop-App (macOS, Windows) und gehostete Web-App; laut Anbieterseite folgen weitere Plattformen
+- Anbieter: Die [Nutzungsbedingungen](https://atomicbot.ai/terms-of-service) nennen AtomicMail Systems OÜ (Estland); Boiler Labs FZ-LLC soll voraussichtlich übernehmen
+- Lizenz: Die Wurzel des Repositorys steht unter MIT (OpenClaw), [apps/electron-desktop](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE) unter PolyForm Noncommercial 1.0.0
+- Atomic Bot und Atomic Agent sind getrennte Produkte derselben GitHub-Organisation AtomicBot-ai. Zu Atomic Agent gibt es eine eigene PromptQuorum-Review. Prüfen Sie, welches Produkt eine Quelle meint, bevor Sie Funktionen oder Lizenzen vergleichen.
+- Sternezahlen sind nicht übertragbar: Das Atomic-Bot-Repository hat 
+-  Sterne, das eigene Repository von OpenClaw weitaus mehr
+- Das [Atomic-Bot-Repository](https://github.com/AtomicBot-ai/atomicbot) ist ein Fork von OpenClaw und enthält OpenClaw-Code plus die Atomic-Bot-Desktop-App; beide Teile sind unterschiedlich lizenziert
+- Die FAQ der Anbieterseite nennt die App vollständig quelloffen. Die Lizenzdatei im Ordner der Desktop-App ist jedoch PolyForm Noncommercial 1.0.0: Sie erlaubt nur nicht-kommerzielle Nutzung und ist keine Open-Source-Lizenz im Sinne der OSI. Wollen Sie die App beruflich nutzen, fragen Sie vorher den 
+- **Wahl des Agenten** — laut Anbieter laufen OpenClaw oder Hermes Agent; die Cloud nennt weitere Agenten
+- Atomic Bots eigenes Marketing beschreibt Cloud-Tarife als Zugang zu "1000+ integrierten Skills und 100+ KI-Modellen" — dies ist die eigene Aussage des Anbieters, keine von PromptQuorum unabhängig verifizierte Zahl. Behandeln Sie sie als Marketing-Aussage, die auf der Anbieter-Website zu prüfen ist, 
+- Laden Sie den Build für macOS oder Windows aus den [GitHub-Releases](https://github.com/AtomicBot-ai/atomicbot/releases) und wählen Sie ein lokales Modell. Die [Modellliste](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/src/main/llamacpp/models.ts) der App enthält Gemma 4
+- Wählen Sie statt einer Installation einen Cloud-Tarif. Der Anbieter hostet den Agenten auf einem Server in der Größe Ihres Tarifs, Sie wählen ein Modell etwa von Anthropic, OpenAI, Google, DeepSeek oder Qwen, und jeder Tarif enthält ein monatliches KI-Nutzungsguthaben. Ein eigener API-Schlüssel ist 
+- Hermes Agent statt OpenClaw betreiben
+- Im Cloud-Dienst wählen Sie Hermes Agent als Agenten. Für einen lokalen Build pflegt der Anbieter zudem ein eigenes [Atomic-Hermes-Repository](https://github.com/AtomicBot-ai/atomic-hermes). PromptQuorum hat keinen der Wege getestet.
+- **Atomic Bot gibt es als Desktop-Download für macOS und Windows und als gehostete Web-App.** Die Startseite von [atomicbot.ai](https://atomicbot.ai/) stellt inzwischen das Cloud-Hosting voran, die Desktop-Installer finden Sie daher am einfachsten auf GitHub.
+- DMG für Apple Silicon aus den [GitHub-Releases](https://github.com/AtomicBot-ai/atomicbot/releases)
+- x64-EXE aus den [GitHub-Releases](https://github.com/AtomicBot-ai/atomicbot/releases)
+- [app.atomicbot.ai](https://app.atomicbot.ai/auth), mit kostenpflichtigem Tarif
+- Anmeldung auf [atomicbot.ai](https://atomicbot.ai/)
+- [Öffentliches Repository](https://github.com/AtomicBot-ai/atomicbot); Lizenz je Ordner prüfen
+- Das neueste GitHub-Release ist v1.0.115 (22. April 2026). Die [OpenClaw-Seite](https://atomicbot.ai/openclaw) des Anbieters verlinkte bei unserem Blick noch die älteren Installer v1.0.109. Laut Startseite sind Web- und macOS-App verfügbar, weitere Plattformen sollen folgen.
+- **Die lokale Nutzung der Desktop-App kostet nichts.** Bezahlt wird nur das optionale Hosting auf den Servern des Anbieters. Die folgenden Angaben stammen von [atomicbot.ai](https://atomicbot.ai/) vom 13. Dezember 2026 und sind in US-Dollar.
+- Desktop-App und lokale Modelle auf dem eigenen Rechner; nicht-kommerzielle Lizenz
+- 4 vCPU / 8 GB RAM / 80 GB SSD, 5 $ KI-Guthaben pro Monat
+- 8 vCPU / 16 GB RAM / 160 GB SSD, 10 $ KI-Guthaben pro Monat
+- 16–64 vCPU / 32–128 GB RAM / 320–1280 GB SSD, 20 $ KI-Guthaben pro Monat
+- DMG- oder EXE-Installer oder gehosteter Agent im Browser
+- Selbst gehostet: eigene Installation und Konfiguration
+- Desktop-App: PolyForm Noncommercial 1.0.0; OpenClaw-Basis: MIT
+- Weitaus mehr; siehe die [OpenClaw-Review](/de/power-local-llm/openclaw-review)
+- Verwechseln Sie die Projekte nicht: Das Atomic-Bot-Repository hat 
+-  Sterne, die viel größere Zahl gehört zu OpenClaw. Das öffentliche Repository von Atomic Bot hinkt OpenClaw zudem hinterher: Das letzte Update war am 26. Mai 2026.
+- Sie möchten OpenClaw und Hermes Agent beim selben Anbieter ausprobieren
+- Sie brauchen eine App für Linux, iPhone oder Android — dafür haben wir keinen Download gefunden
+- Sie brauchen eine aktiv gepflegte Desktop-App — das öffentliche Repository wurde seit dem 26. Mai 2026 nicht aktualisiert
+- Die Sternezahl von OpenClaw gehört zu OpenClaw. Das [Repository](https://github.com/AtomicBot-ai/atomicbot) von Atomic Bot, ein Fork davon, hat 
+- Fehler 2: Die ganze App für MIT-lizenziert halten
+- Die MIT-Lizenzdatei an der Spitze des Repositorys ist die von OpenClaw. Der Ordner der Atomic-Bot-Desktop-App hat eine eigene [PolyForm-Noncommercial-1.0.0-Lizenz](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE). Lesen Sie sie, bevor Sie die App geschäftlich einset
+- Atomic Bot und Atomic Agent teilen Namen und Herstellerorganisation, sind aber getrennte Produkte mit eigenen Repositorys. Prüfen Sie, welches eine Quelle beschreibt, bevor Sie Funktionen oder Lizenzen vergleichen.
+- Atomic Bot ([atomicbot.ai](https://atomicbot.ai/), Code unter [github.com/AtomicBot-ai/atomicbot](https://github.com/AtomicBot-ai/atomicbot)) ist eine App für macOS und Windows, die das quelloffene Agenten-Framework OpenClaw verpackt, plus ein kostenpflichtiger Cloud-Dienst, der OpenClaw, Hermes Age
+- Die Desktop-App lokal zu betreiben ist kostenlos. Cloud-Tarife kosten 19, 39 oder 79 $ pro Monat laut atomicbot.ai am 13. Dezember 2026. Die kostenlose Desktop-App steht unter einer nicht-kommerziellen Lizenz.
+- Der Code ist öffentlich, aber nicht alles steht unter einer Open-Source-Lizenz. Die OpenClaw-Basis ist MIT; der Ordner der Desktop-App ist [PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE) und erlaubt keine kommerzielle Nutzung.
+- Atomic Bot verpackt das quelloffene Framework [OpenClaw](/de/power-local-llm/openclaw-review) in einen Installer, damit Sie es nicht von Hand einrichten. Es ersetzt OpenClaw nicht. Der Anbieter bietet außerdem Hermes Agent an.
+- Das [Repository](https://github.com/AtomicBot-ai/atomicbot) hatte am 13. Dezember 2026 
+-  Sterne. Das ist getrennt von der viel höheren Zahl des OpenClaw-Repositorys, von dem es abgezweigt wurde.
+- Desktop-Downloads gibt es für Macs mit Apple Silicon und 64-Bit-Windows, der Cloud-Dienst läuft im Browser. Einen Download für Linux, iPhone oder Android haben wir nicht gefunden.
+- Lokal lädt die App GGUF-Modelle wie Gemma 4, Qwen 3.5 und 3.6, GLM und Nemotron 3 Nano von Hugging Face und führt sie mit llama.cpp aus. In der Cloud wählen Sie unter Anbietern wie Anthropic, OpenAI, Google, DeepSeek und Qwen.
+- Hermes Agent ist ein eigener quelloffener Agent, den der Anbieter neben OpenClaw anbietet und als selbstverbessernd mit dauerhaftem Gedächtnis beschreibt. Siehe die [Hermes-Agent-Review](/de/power-local-llm/hermes-agent-review).
+- Laut [atomicbot.ai](https://atomicbot.ai/) am 13. Dezember 2026: Base 19 $, Pro 39 $ und Max 79 $ pro Monat mit 5, 10 und 20 $ KI-Guthaben. Prüfen Sie vor dem Abo die aktuelle Seite.
+- Atomic Bot tauscht etwas Kontrolle gegen Komfort: Installer und optionales Hosting statt eigener Einrichtung von OpenClaw, das Sie selbst aktualisieren. Siehe den [vollständigen Vergleich](#atomic-bot-vs-openclaw) oben.
+- Wer steckt hinter Atomic Bot?
+- Die [Datenschutzerklärung](https://atomicbot.ai/privacy-policy) nennt AtomicMail Systems OÜ aus Tallinn, Estland, unter der Marke Atomic Bot. Laut Nutzungsbedingungen soll voraussichtlich Boiler Labs FZ-LLC in den Vereinigten Arabischen Emiraten Betreiber werden.
+- Wird Atomic Bot noch aktualisiert?
+- Das öffentliche App-Repository wurde zuletzt am 26. Mai 2026 aktualisiert, das neueste Release v1.0.115 stammt vom 22. April 2026. Website und Cloud-Dienst sind online, das belegt aber nicht, dass die Desktop-App gepflegt wird.
+- Wie viel RAM braucht Atomic Bot für lokale Modelle?
+- Die Modellliste der App nennt Mindestwerte von 6 GB (Qwen 3.5 4B) bis 28 GB (Nemotron 3 Nano 30B). Cloud-Modelle brauchen diesen Speicher nicht. PromptQuorum hat diese Werte nicht getestet.
+- Welche Daten erhebt Atomic Bot?
+- Laut [Datenschutzerklärung](https://atomicbot.ai/privacy-policy) bleiben Chat- und Arbeitsbereichsdaten im lokalen Modus auf Ihrem Gerät; anonyme Nutzungsdaten verarbeitet PostHog auf Servern in den USA. Nutzen Sie ein Cloud-Modell, gehen Ihre Prompts an diesen Anbieter.
+- Offizielle Website von Atomic Bot
+- Cloud-Tarife, Plattformen und FAQ.
+- Öffentliches Repository, Releases und Modellliste.
+- GitHub-API-Daten zum Repository
+- Sternezahl, Fork-Status und letzter Push.
+- Organisationsprofil AtomicBot-ai auf GitHub
+- Die eigene Beschreibung des Anbieters.
+- https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE
+- PolyForm-Noncommercial-1.0.0-Datei in apps/electron-desktop.
+- https://atomicbot.ai/privacy-policy
+- Datenverarbeitung und das Unternehmen hinter der App.
+- https://atomicbot.ai/terms-of-service
+- Verantwortung für Agentenaktionen, Betreiber und anwendbares Recht.
+- Atomic Bot Review: OpenClaw en application de bureau
+- Atomic Bot ([atomicbot.ai](https://atomicbot.ai/)) est une application qui empaquette le framework d\'agent open source [OpenClaw](/fr/power-local-llm/openclaw-review) pour vous éviter de le configurer vous-même. L\'application de bureau fonctionne sur macOS et Windows et s\'utilise gratuitement en 
+- Atomic Bot empaquette l\'agent OpenClaw en application Mac et Windows avec offres cloud. Éditeur, limites de la licence et raison de l\'alerte.
+- **⚠️ Avertissement de maintenance : le dépôt public de l\'application Atomic Bot n\'a reçu aucune mise à jour depuis le 26 mai 2026, l\'application de bureau n\'est donc peut-être plus maintenue ; vérifiez avant de vous y fier.** **Atomic Bot est une application macOS et Windows gratuite à l\'usage 
+-  étoiles : la base OpenClaw est sous licence MIT, mais le dossier de l\'application de bureau porte une [licence PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE), qui ne couvre pas l\'usage commercial. PromptQuorum n\'a pas testé l\'app
+- Qu\'est-ce qu\'Atomic Bot et est-il gratuit ?
+- Atomic Bot est une application macOS et Windows qui empaquette le framework d\'agent open source OpenClaw. L\'usage local ne coûte rien ; l\'éditeur vend aussi des offres cloud à 19, 39 et 79 $ par mois. L\'application de bureau est sous licence non commerciale et son dépôt public n\'a pas été mis à
+- Gratuit en local ; le dossier de bureau est sous PolyForm Noncommercial 1.0.0, la base OpenClaw sous MIT
+- Aucune mise à jour du dépôt public depuis le 26 mai 2026 ; dernière version GitHub : v1.0.115 (22 avril 2026)
+- Empaquette OpenClaw ; le cloud de l\'éditeur propose aussi Hermes Agent, Codex et d\'autres agents
+- En local, des modèles GGUF viennent de Hugging Face ; dans le cloud, Anthropic, OpenAI, Google et autres
+- Versions de bureau pour Mac Apple Silicon et Windows 64 bits, plus une application web hébergée
+- Offres cloud : 19, 39 et 79 $ par mois, selon atomicbot.ai le 13 décembre 2026
+- Atomic Bot est une application macOS et Windows qui empaquette l\'agent open source OpenClaw, gratuite en local sous licence non commerciale, avec hébergement cloud payant ; son dépôt public n\'a pas été mis à jour depuis le 26 mai 2026.
+- Atomic Bot vous donne un assistant IA personnel capable d\'utiliser un navigateur, de travailler sur des fichiers et d\'exécuter les commandes que vous approuvez. Au lieu de configurer OpenClaw à la main, vous installez une application. Vous pouvez la faire tourner sur votre ordinateur avec un modèl
+- Licence : la base OpenClaw est sous MIT ; le dossier de l\'application de bureau sous [PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)
+- Dernière mise à jour : 26 mai 2026 (push du dépôt) ; dernière version v1.0.115 du 22 avril 2026
+- Le [dépôt public](https://github.com/AtomicBot-ai/atomicbot) est un fork d\'OpenClaw et compte 
+- Mode local : modèles GGUF tels que Gemma 4, Qwen 3.5/3.6, GLM et Nemotron 3 Nano, exécutés avec llama.cpp
+- Mode cloud : agent hébergé avec des modèles d\'Anthropic, OpenAI, Google, DeepSeek, Qwen et autres
+- Plateformes : macOS (DMG Apple Silicon), Windows (EXE x64) et application web ; aucun téléchargement Linux, iPhone ou Android trouvé
+- Les offres cloud coûtent 19, 39 ou 79 $ par mois, selon [atomicbot.ai](https://atomicbot.ai/) le 13 décembre 2026
+- **Atomic Bot est une application d\'AtomicMail Systems OÜ, société immatriculée en Estonie, qui empaquette le framework d\'agent open source [OpenClaw](/fr/power-local-llm/openclaw-review).** Le [dépôt](https://github.com/AtomicBot-ai/atomicbot) la décrit comme « The Fastest Way to Run OpenClaw ». A
+- Fonction principale : installateur et configuration d\'OpenClaw ; l\'éditeur propose aussi Hermes Agent
+- Interfaces : application de bureau (macOS, Windows) et application web hébergée ; le site annonce d\'autres plateformes à venir
+- Éditeur : les [conditions d\'utilisation](https://atomicbot.ai/terms-of-service) citent AtomicMail Systems OÜ (Estonie) ; Boiler Labs FZ-LLC devrait reprendre
+- Licence : la racine du dépôt est sous MIT (OpenClaw), [apps/electron-desktop](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE) sous PolyForm Noncommercial 1.0.0
+- Atomic Bot et Atomic Agent sont des produits distincts de la même organisation GitHub AtomicBot-ai. Atomic Agent a sa propre revue PromptQuorum. Vérifiez lequel une source désigne avant de comparer fonctions ou licences.
+- Les étoiles ne se transfèrent pas : le dépôt d\'Atomic Bot en compte 
+- , celui d\'OpenClaw bien davantage
+- Le [dépôt d\'Atomic Bot](https://github.com/AtomicBot-ai/atomicbot) est un fork d\'OpenClaw : il contient le code d\'OpenClaw et l\'application de bureau Atomic Bot, sous des licences différentes
+- La FAQ du site de l\'éditeur présente l\'application comme entièrement open source. Or le fichier de licence du dossier de bureau est PolyForm Noncommercial 1.0.0, qui n\'autorise que l\'usage non commercial et n\'est pas une licence open source au sens de l\'OSI. Pour un usage professionnel, interr
+- **Choix de l\'agent** — selon l\'éditeur, OpenClaw ou Hermes Agent ; le cloud liste d\'autres agents
+- Le propre marketing d\'Atomic Bot décrit les plans cloud comme incluant l\'accès à « plus de 1000 compétences intégrées et plus de 100 modèles d\'IA » — c\'est une affirmation du fournisseur lui-même, pas un chiffre vérifié indépendamment par PromptQuorum. Traitez-la comme une déclaration marketing 
+- Téléchargez la version macOS ou Windows depuis les [releases GitHub](https://github.com/AtomicBot-ai/atomicbot/releases) et choisissez un modèle local. La [liste de modèles](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/src/main/llamacpp/models.ts) de l\'application compr
+- Choisissez une offre cloud au lieu d\'installer quoi que ce soit. L\'éditeur héberge l\'agent sur un serveur dimensionné selon l\'offre, vous choisissez un modèle chez Anthropic, OpenAI, Google, DeepSeek ou Qwen par exemple, et chaque offre inclut un crédit mensuel d\'usage IA. Vous pouvez aussi ajo
+- Utiliser Hermes Agent au lieu d\'OpenClaw
+- Dans le service cloud, vous choisissez Hermes Agent comme agent. L\'éditeur tient aussi un [dépôt Atomic Hermes](https://github.com/AtomicBot-ai/atomic-hermes) distinct pour une version locale. PromptQuorum n\'a testé aucune des deux voies.
+- **Atomic Bot est proposé en téléchargement pour macOS et Windows et en application web hébergée.** La page d\'accueil d\'[atomicbot.ai](https://atomicbot.ai/) met désormais l\'hébergement cloud en avant ; les installateurs de bureau se trouvent donc le plus facilement sur GitHub.
+- DMG Apple Silicon depuis les [releases GitHub](https://github.com/AtomicBot-ai/atomicbot/releases)
+- EXE x64 depuis les [releases GitHub](https://github.com/AtomicBot-ai/atomicbot/releases)
+- [app.atomicbot.ai](https://app.atomicbot.ai/auth), avec une offre payante
+- Inscription sur [atomicbot.ai](https://atomicbot.ai/)
+- [Dépôt public](https://github.com/AtomicBot-ai/atomicbot) ; vérifiez la licence de chaque dossier
+- La dernière version GitHub est la v1.0.115 (22 avril 2026). La [page OpenClaw](https://atomicbot.ai/openclaw) de l\'éditeur liait encore les installateurs v1.0.109 lors de notre visite. La page d\'accueil indique que les applications web et macOS sont disponibles, d\'autres plateformes devant suivre
+- **L\'usage local de l\'application de bureau ne coûte rien.** Seul l\'hébergement optionnel sur les serveurs de l\'éditeur est payant. Les chiffres ci-dessous viennent d\'[atomicbot.ai](https://atomicbot.ai/) au 13 décembre 2026, en dollars américains.
+- Application et modèles locaux sur votre ordinateur ; licence non commerciale
+- 4 vCPU / 8 Go RAM / 80 Go SSD, 5 $ d\'usage IA par mois
+- 8 vCPU / 16 Go RAM / 160 Go SSD, 10 $ d\'usage IA par mois
+- 16–64 vCPU / 32–128 Go RAM / 320–1280 Go SSD, 20 $ d\'usage IA par mois
+- Installateur DMG ou EXE, ou agent hébergé dans le navigateur
+- Auto-hébergé : installation et configuration à votre charge
+- Application : PolyForm Noncommercial 1.0.0 ; base OpenClaw : MIT
+- Bien plus ; voir la [revue OpenClaw](/fr/power-local-llm/openclaw-review)
+- Ne confondez pas les deux projets : le dépôt d\'Atomic Bot compte 
+-  étoiles, le chiffre bien plus élevé revient à OpenClaw. Le dépôt public d\'Atomic Bot a aussi du retard sur OpenClaw : sa dernière mise à jour date du 26 mai 2026.
+- Vous voulez essayer OpenClaw et Hermes Agent chez le même éditeur
+- Vous avez besoin d\'une application Linux, iPhone ou Android : nous n\'avons trouvé aucun téléchargement
+- Vous voulez une application de bureau activement mise à jour : le dépôt public n\'a rien reçu depuis le 26 mai 2026
+- Les étoiles d\'OpenClaw reviennent à OpenClaw. Le [dépôt](https://github.com/AtomicBot-ai/atomicbot) d\'Atomic Bot, qui en est un fork, en compte 
+- Erreur 2 : croire que toute l\'application est sous MIT
+- Le fichier MIT à la racine du dépôt est celui d\'OpenClaw. Le dossier de l\'application de bureau Atomic Bot a sa propre [licence PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE). Lisez-la avant tout usage en entreprise.
+- Atomic Bot et Atomic Agent partagent un nom et une organisation, mais ce sont des produits distincts avec leurs propres dépôts. Vérifiez lequel une source décrit avant de comparer fonctions ou licences.
+- Atomic Bot ([atomicbot.ai](https://atomicbot.ai/), code sur [github.com/AtomicBot-ai/atomicbot](https://github.com/AtomicBot-ai/atomicbot)) est une application macOS et Windows qui empaquette le framework d\'agent open source OpenClaw, complétée par un service cloud payant qui héberge OpenClaw, Herm
+- Faire tourner l\'application de bureau en local est gratuit. Les offres cloud coûtent 19, 39 ou 79 $ par mois, selon atomicbot.ai le 13 décembre 2026. L\'application gratuite est sous licence non commerciale.
+- Le code est public, mais tout n\'est pas sous licence open source. La base OpenClaw est sous MIT ; le dossier de bureau est sous [PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE), qui n\'autorise pas l\'usage commercial.
+- Atomic Bot empaquette le framework open source [OpenClaw](/fr/power-local-llm/openclaw-review) dans un installateur, sans configuration manuelle. Il ne remplace pas OpenClaw. L\'éditeur propose aussi Hermes Agent.
+- Son [dépôt](https://github.com/AtomicBot-ai/atomicbot) comptait 
+-  étoiles le 13 décembre 2026. Ce total est distinct de celui, bien plus élevé, du dépôt OpenClaw dont il est issu.
+- Des téléchargements existent pour les Mac Apple Silicon et Windows 64 bits, et le service cloud fonctionne dans le navigateur. Nous n\'avons trouvé aucun téléchargement Linux, iPhone ou Android.
+- En local, l\'application télécharge depuis Hugging Face des modèles GGUF comme Gemma 4, Qwen 3.5 et 3.6, GLM et Nemotron 3 Nano et les exécute avec llama.cpp. Dans le cloud, vous choisissez parmi Anthropic, OpenAI, Google, DeepSeek, Qwen et autres.
+- Hermes Agent est un agent open source distinct que l\'éditeur propose à côté d\'OpenClaw et décrit comme capable de s\'améliorer, avec une mémoire persistante. Voir la [revue Hermes Agent](/fr/power-local-llm/hermes-agent-review).
+- Selon [atomicbot.ai](https://atomicbot.ai/) au 13 décembre 2026 : Base 19 $, Pro 39 $ et Max 79 $ par mois, avec 5, 10 et 20 $ d\'usage IA inclus. Vérifiez la page avant de vous abonner.
+- Atomic Bot échange un peu de contrôle contre du confort : un installateur et un hébergement optionnel, face à OpenClaw que vous installez et mettez à jour vous-même. Voir la [comparaison complète](#atomic-bot-vs-openclaw) ci-dessus.
+- La [politique de confidentialité](https://atomicbot.ai/privacy-policy) cite AtomicMail Systems OÜ à Tallinn (Estonie), sous la marque Atomic Bot. Les conditions d\'utilisation indiquent que Boiler Labs FZ-LLC, aux Émirats arabes unis, devrait devenir l\'exploitant.
+- Atomic Bot est-il encore mis à jour ?
+- La dernière mise à jour du dépôt public date du 26 mai 2026 et la dernière version, v1.0.115, du 22 avril 2026. Le site et le service cloud sont en ligne, mais cela ne prouve pas que l\'application de bureau est maintenue.
+- De combien de RAM Atomic Bot a-t-il besoin pour les modèles locaux ?
+- La liste de modèles de l\'application annonce des minimums de 6 Go (Qwen 3.5 4B) à 28 Go (Nemotron 3 Nano 30B). Les modèles cloud n\'en ont pas besoin. PromptQuorum n\'a pas testé ces chiffres.
+- Quelles données Atomic Bot collecte-t-il ?
+- Selon sa [politique de confidentialité](https://atomicbot.ai/privacy-policy), le mode local conserve les données de chat et d\'espace de travail sur votre appareil ; des données d\'usage anonymes sont traitées par PostHog sur des serveurs aux États-Unis. Avec un modèle cloud, vos prompts vont à ce f
+- Site officiel d\'Atomic Bot
+- Offres cloud, plateformes et FAQ.
+- Dépôt public, versions et liste de modèles.
+- Données de l\'API GitHub sur le dépôt
+- Nombre d\'étoiles, statut de fork et dernier push.
+- Profil de l\'organisation AtomicBot-ai sur GitHub
+- La description du projet par l\'éditeur.
+- https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE
+- Licence de l\'application de bureau
+- Fichier PolyForm Noncommercial 1.0.0 dans apps/electron-desktop.
+- https://atomicbot.ai/privacy-policy
+- Politique de confidentialité
+- Traitement des données et société éditrice.
+- https://atomicbot.ai/terms-of-service
+- Conditions d\'utilisation
+- Responsabilité des actions de l\'agent, exploitant et droit applicable.
+- Atomic Botレビュー：OpenClawをアプリ化
+- Atomic Bot（[atomicbot.ai](https://atomicbot.ai/)）は、オープンソースのエージェントフレームワーク[OpenClaw](/ja/power-local-llm/openclaw-review)をパッケージ化し、自分で環境構築する手間を省くアプリです。デスクトップアプリはmacOSとWindowsで動作し、ローカル利用は無料です。提供元はOpenClawやHermes Agentなどのクラウドホスティングも販売しています。本レビューでは、Atomic Botの内容、運営会社、ライセンスで許される範囲、クラウド料金、OpenClawを自分で運用する場合
+- Atomic BotはOpenClawをMac・Windows向けアプリにし、クラウドプランも提供します。運営会社、ライセンスで許される範囲、更新停止の注意点を解説します。
+- **⚠️ メンテナンス警告：Atomic Botアプリの公開リポジトリは2026年5月26日以降更新がありません。デスクトップアプリは保守されていない可能性があるため、利用前に確認してください。** **Atomic Botは[OpenClaw](/ja/power-local-llm/openclaw-review)をパッケージ化したmacOS・Windows向けの無料で使えるアプリで、有料クラウドホスティングは月額19ドルからです。** [リポジトリ](https://github.com/AtomicBot-ai/atomicbot)はOpenClawの公開フォークでスター数は
+- です。土台のOpenClawはMITライセンスですが、デスクトップアプリのフォルダには[PolyForm Noncommercial 1.0.0ライセンス](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)が付き、商用利用は対象外です。PromptQuorumはこのアプリを検証していません。
+- Atomic Botは、オープンソースのエージェントフレームワークOpenClawをパッケージ化したmacOS・Windows向けアプリです。ローカル利用は無料で、提供元は月額19ドル・39ドル・79ドルのクラウドプランも販売しています。デスクトップアプリは非商用ライセンスで、公開リポジトリは2026年5月26日以降更新されていません。
+- ローカル利用は無料。デスクトップ用フォルダはPolyForm Noncommercial 1.0.0、土台のOpenClawはMIT
+- 公開リポジトリは2026年5月26日以降更新なし。GitHubの最新リリースはv1.0.115（2026年4月22日）
+- OpenClawをパッケージ化。提供元のクラウドではHermes AgentやCodexなども選択可能
+- ローカルではHugging FaceのGGUFモデル、クラウドではAnthropic・OpenAI・Googleなどを利用
+- Apple Silicon搭載Macと64ビットWindows向けのデスクトップ版、およびホスト型Webアプリ
+- クラウドプランは月額19・39・79ドル（2026年12月13日時点のatomicbot.ai掲載値）
+- Atomic BotはオープンソースのOpenClawをパッケージ化したmacOS・Windows向けアプリで、非商用ライセンスの下でローカル利用は無料、クラウドは有料です。公開リポジトリは2026年5月26日以降更新されていません。
+- Atomic Botは、ブラウザ操作、ファイル作業、承認したコマンドの実行ができる個人用AIアシスタントを提供します。OpenClawを手作業で設定する代わりに、アプリをインストールします。ダウンロードしたモデルを使って自分のパソコンで動かすことも、提供元に料金を払ってクラウドでエージェントを動かすこともできます。デスクトップアプリに頼る前に、公開コードが2026年5月26日以降更新されていない点にご注意ください。
+- ライセンス：土台のOpenClawはMIT、デスクトップアプリのフォルダは[PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)
+- 最終更新：2026年5月26日（リポジトリへのプッシュ）。最新リリースはv1.0.115（2026年4月22日）
+- [公開リポジトリ](https://github.com/AtomicBot-ai/atomicbot)はOpenClawのフォークで、GitHubスター数は
+- ローカルモード：Gemma 4、Qwen 3.5/3.6、GLM、Nemotron 3 NanoなどのGGUFモデルをllama.cppで実行
+- クラウドモード：Anthropic、OpenAI、Google、DeepSeek、Qwenなどのモデルを選べるホスト型エージェント
+- 対応環境：macOS（Apple Silicon向けDMG）、Windows（x64版EXE）、Webアプリ。Linux・iPhone・Android版は確認できず
+- クラウドプランは月額19・39・79ドル（2026年12月13日時点の[atomicbot.ai](https://atomicbot.ai/)掲載値）
+- **Atomic Botは、エストニアに登記されたAtomicMail Systems OÜが提供するアプリで、オープンソースの[OpenClaw](/ja/power-local-llm/openclaw-review)エージェントフレームワークをパッケージ化しています。** [リポジトリ](https://github.com/AtomicBot-ai/atomicbot)では「The Fastest Way to Run OpenClaw」と紹介されています。依存関係を導入してOpenClawを手動で設定する代わりに、設定を任せられるアプリを入れる形で、WhatsApp、Telegram
+- 中核機能：OpenClawのインストーラーと初期設定。提供元はHermes Agentも用意しています
+- 画面：デスクトップアプリ（macOS・Windows）とホスト型Webアプリ。公式サイトは他の環境も追加予定と記載
+- 運営：[利用規約](https://atomicbot.ai/terms-of-service)にはAtomicMail Systems OÜ（エストニア）と記載。Boiler Labs FZ-LLCへの移管が予定されています
+- ライセンス：リポジトリ直下はMIT（OpenClaw）、[apps/electron-desktop](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)はPolyForm Noncommercial 1.0.0
+- Atomic BotとAtomic Agentは、同じGitHub組織AtomicBot-aiによる別々の製品です。Atomic AgentにはPromptQuorumの別レビューがあります。機能やライセンスを比較する前に、情報源がどちらを指すか確認してください。
+- スター数は引き継がれません。Atomic Botのリポジトリは
+- で、OpenClaw本体のリポジトリははるかに多い数です
+- [Atomic Botのリポジトリ](https://github.com/AtomicBot-ai/atomicbot)はOpenClawのフォークで、OpenClawのコードとAtomic Botのデスクトップアプリを含み、両者はライセンスが異なります
+- 公式サイトのFAQはアプリを完全なオープンソースと説明しています。しかしデスクトップ用フォルダのライセンスはPolyForm Noncommercial 1.0.0で、非商用利用のみを認め、OSIの定義するオープンソースライセンスではありません。業務で使う場合は、事前に提供元へ確認してください。
+- **エージェントの選択** — 提供元によればOpenClawかHermes Agentを利用でき、クラウドには他のエージェントもあります
+- Atomic Bot自身のマーケティングでは、クラウド層のプランに「1000以上の統合スキルと100以上のAIモデル」へのアクセスが含まれると説明されています — これは提供元自身の主張であり、PromptQuorumが独自に検証した数字ではありません。検証済みの製品仕様としてではなく、提供元サイトで確認すべきマーケティング上の主張として扱ってください。 [利用規約](https://atomicbot.ai/terms-of-service)によると、エージェントの操作の責任は利用者にあり、重要な操作は確認が必要です。規約はプラットフォームを実験的なものとも位置づけています。
+- [GitHubリリース](https://github.com/AtomicBot-ai/atomicbot/releases)からmacOS版またはWindows版を入手し、ローカルモデルを選びます。アプリの[モデル一覧](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/src/main/llamacpp/models.ts)にはGemma 4、Qwen 3.5と3.6、GLM、Nemotron 3 Nanoがあり、必要RAMの最小値は6〜28GBと記載されています。PromptQuorumは
+- 何もインストールせず、クラウドプランを選ぶ方法です。提供元がプランに応じたサーバーでエージェントを動かし、Anthropic、OpenAI、Google、DeepSeek、Qwenなどからモデルを選びます。各プランには月ごとのAI利用枠が含まれ、自分のAPIキーを追加することもできます。
+- OpenClawの代わりにHermes Agentを使う
+- クラウドサービスではエージェントとしてHermes Agentを選びます。提供元はローカル版向けに別の[Atomic Hermesリポジトリ](https://github.com/AtomicBot-ai/atomic-hermes)も公開しています。PromptQuorumはどちらも検証していません。
+- **Atomic BotはmacOS・Windows向けのダウンロード版と、ホスト型Webアプリで提供されています。** [atomicbot.ai](https://atomicbot.ai/)のトップページは現在クラウドホスティングを前面に出しているため、デスクトップ版インストーラーはGitHubから探すのが簡単です。
+- [GitHubリリース](https://github.com/AtomicBot-ai/atomicbot/releases)のApple Silicon向けDMG
+- [GitHubリリース](https://github.com/AtomicBot-ai/atomicbot/releases)のx64版EXE
+- 有料プランで[app.atomicbot.ai](https://app.atomicbot.ai/auth)
+- [atomicbot.ai](https://atomicbot.ai/)で登録
+- [公開リポジトリ](https://github.com/AtomicBot-ai/atomicbot)。フォルダごとのライセンスを確認
+- GitHubの最新リリースはv1.0.115（2026年4月22日）です。確認時点で、提供元の[OpenClawページ](https://atomicbot.ai/openclaw)は古いv1.0.109のインストーラーにリンクしていました。トップページはWebとmacOSアプリが利用可能で、他の環境は今後対応としています。
+- **デスクトップアプリをローカルで使うのは無料です。** 料金がかかるのは、提供元のサーバーを使う任意のホスティングです。以下は2026年12月13日時点の[atomicbot.ai](https://atomicbot.ai/)の掲載値（米ドル）です。
+- 自分のパソコンでアプリとローカルモデルを利用。非商用ライセンス
+- vCPU 4／RAM 8GB／SSD 80GB、月5ドル分のAI利用枠
+- vCPU 8／RAM 16GB／SSD 160GB、月10ドル分のAI利用枠
+- vCPU 16〜64／RAM 32〜128GB／SSD 320〜1280GB、月20ドル分のAI利用枠
+- DMG・EXEインストーラー、またはブラウザで使うホスト型エージェント
+- アプリ：PolyForm Noncommercial 1.0.0、土台のOpenClaw：MIT
+- はるかに多い。[OpenClawレビュー](/ja/power-local-llm/openclaw-review)を参照
+- 2つのプロジェクトを混同しないでください。Atomic Botのリポジトリのスター数は
+- で、はるかに大きい数字はOpenClawのものです。公開リポジトリはOpenClawより更新が遅れており、最終更新は2026年5月26日です。
+- 同じ提供元のOpenClawとHermes Agentを両方試したい場合
+- Linux、iPhone、Android向けアプリが必要な場合。いずれもダウンロードは確認できませんでした
+- 継続的に更新されるデスクトップアプリが必要な場合。公開リポジトリは2026年5月26日以降更新されていません
+- OpenClawのスター数はOpenClawのものです。そのフォークであるAtomic Botの[リポジトリ](https://github.com/AtomicBot-ai/atomicbot)は
+- リポジトリ直下のMITライセンスファイルはOpenClawのものです。Atomic Botのデスクトップアプリのフォルダには独自の[PolyForm Noncommercial 1.0.0ライセンス](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)があります。業務利用の前に必ず読んでください。
+- Atomic BotとAtomic Agentは名称と開発組織が共通ですが、別々のリポジトリを持つ別製品です。機能やライセンスを比べる前に、どちらを指すか確認してください。
+- Atomic Bot（[atomicbot.ai](https://atomicbot.ai/)、コードは[github.com/AtomicBot-ai/atomicbot](https://github.com/AtomicBot-ai/atomicbot)）は、オープンソースのOpenClawをパッケージ化したmacOS・Windows向けアプリと、OpenClawやHermes Agentなどをホストする有料クラウドサービスです。
+- デスクトップアプリをローカルで動かすのは無料です。クラウドプランは2026年12月13日時点のatomicbot.aiで月額19・39・79ドルです。無料のデスクトップアプリは非商用ライセンスです。
+- コードは公開されていますが、すべてがオープンソースライセンスではありません。土台のOpenClawはMIT、デスクトップ用フォルダは商用利用を認めない[PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)です。
+- Atomic Botはオープンソースの[OpenClaw](/ja/power-local-llm/openclaw-review)をインストーラーにまとめ、手作業の設定を不要にします。OpenClawを置き換えるものではありません。提供元はHermes Agentも提供しています。
+- [リポジトリ](https://github.com/AtomicBot-ai/atomicbot)のスター数は2026年12月13日時点で
+- です。フォーク元であるOpenClawのはるかに大きい数字とは別です。
+- デスクトップ版はApple Silicon搭載Macと64ビットWindows向けにあり、クラウドサービスはブラウザで使います。Linux・iPhone・Android版のダウンロードは確認できませんでした。
+- ローカルでは、Gemma 4、Qwen 3.5と3.6、GLM、Nemotron 3 NanoなどのGGUFモデルをHugging Faceから取得し、llama.cppで実行します。クラウドではAnthropic、OpenAI、Google、DeepSeek、Qwenなどから選びます。
+- Hermes Agentは提供元がOpenClawと並べて提供する別のオープンソースエージェントで、自己改善と永続的な記憶を特徴とすると説明されています。[Hermes Agentレビュー](/ja/power-local-llm/hermes-agent-review)を参照してください。
+- 2026年12月13日時点の[atomicbot.ai](https://atomicbot.ai/)では、Baseが月額19ドル、Proが39ドル、Maxが79ドルで、AI利用枠は5・10・20ドルです。申し込み前に最新ページを確認してください。
+- Atomic Botは操作の自由度を少し手放して手軽さを得ます。インストーラーと任意のホスティングがある一方、OpenClawは自分で導入・更新します。上の[詳しい比較](#atomic-bot-vs-openclaw)を参照してください。
+- [プライバシーポリシー](https://atomicbot.ai/privacy-policy)には、Atomic Botブランドを運営する会社としてエストニア・タリンのAtomicMail Systems OÜが記載されています。利用規約では、アラブ首長国連邦のBoiler Labs FZ-LLCが運営者になる予定とされています。
+- 公開リポジトリの最終更新は2026年5月26日、最新リリースv1.0.115は2026年4月22日です。サイトとクラウドサービスは稼働していますが、デスクトップアプリが保守されている根拠にはなりません。
+- ローカルモデルにはどれくらいのRAMが必要ですか。
+- アプリのモデル一覧では、最小値が6GB（Qwen 3.5 4B）から28GB（Nemotron 3 Nano 30B）とされています。クラウドモデルにはこのメモリは不要です。PromptQuorumはこの数値を検証していません。
+- Atomic Botはどんなデータを収集しますか。
+- [プライバシーポリシー](https://atomicbot.ai/privacy-policy)によると、ローカルモードではチャットと作業データは端末に保存され、匿名の利用データはPostHogが米国のサーバーで処理します。クラウドモデルを使うと、プロンプトはその提供元に送られます。
+- https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE
+- apps/electron-desktopのPolyForm Noncommercial 1.0.0ファイル。
+- https://atomicbot.ai/privacy-policy
+- https://atomicbot.ai/terms-of-service
+- Atomic Bot评测：OpenClaw打包应用
+- Atomic Bot（[atomicbot.ai](https://atomicbot.ai/)）是一款打包开源代理框架[OpenClaw](/zh/power-local-llm/openclaw-review)的应用，让你不必自己搭建环境。桌面版支持macOS和Windows，本地使用免费；厂商还出售OpenClaw、Hermes Agent等代理的云端托管。本评测说明Atomic Bot是什么、由谁开发、许可证允许什么、云端价格，以及它与自行运行OpenClaw的区别。
+- Atomic Bot把OpenClaw代理打包为Mac和Windows应用，并提供云端套餐。本文说明开发公司、许可证允许的用途，以及为何附有停止更新警示。
+- **⚠️ 维护警告：Atomic Bot应用的公开仓库自2026年5月26日以来没有任何更新，桌面应用可能已无人维护，依赖它之前请先确认。** **Atomic Bot是一款可免费使用的macOS和Windows应用，打包了[OpenClaw](/zh/power-local-llm/openclaw-review)，付费云托管每月19美元起。** 它的[仓库](https://github.com/AtomicBot-ai/atomicbot)是OpenClaw的公开分支，有
+- 个星标：底层OpenClaw采用MIT许可证，但桌面应用目录附带[PolyForm Noncommercial 1.0.0许可证](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)，不涵盖商业用途。PromptQuorum未测试过该应用。
+- Atomic Bot是一款打包开源代理框架OpenClaw的macOS和Windows应用。本地使用不收费；厂商还出售每月19、39和79美元的云端套餐。桌面应用采用非商业许可证，其公开仓库自2026年5月26日以来没有更新。
+- 本地使用免费；桌面应用目录采用PolyForm Noncommercial 1.0.0，底层OpenClaw采用MIT
+- 公开仓库自2026年5月26日以来无更新；GitHub最新版本为v1.0.115（2026年4月22日）
+- 打包OpenClaw；厂商云端还提供Hermes Agent、Codex等代理
+- 本地模式从Hugging Face下载GGUF模型；云端模式使用Anthropic、OpenAI、Google等服务商
+- 提供Apple芯片Mac和64位Windows桌面版，以及托管网页应用
+- 云端套餐：每月19、39和79美元（atomicbot.ai，2026年12月13日）
+- Atomic Bot是打包开源代理OpenClaw的macOS和Windows应用，本地免费但采用非商业许可证，云端托管收费；公开仓库自2026年5月26日以来没有更新。
+- Atomic Bot为你提供个人AI助手，可以使用网页浏览器、处理文件并执行你批准的命令。不必手动配置OpenClaw，安装一个应用即可。你可以在自己的电脑上用下载的模型运行，也可以付费让厂商在云端托管代理。在依赖桌面应用之前请注意：它的公开代码自2026年5月26日以来没有更新。
+- 许可证：底层OpenClaw为MIT；桌面应用目录为[PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)
+- 最后更新：2026年5月26日（仓库推送）；最新版本v1.0.115，2026年4月22日
+- [公开仓库](https://github.com/AtomicBot-ai/atomicbot)是OpenClaw的分支，有
+- 本地模式：Gemma 4、Qwen 3.5/3.6、GLM、Nemotron 3 Nano等GGUF模型，由llama.cpp运行
+- 云端模式：托管代理，可选Anthropic、OpenAI、Google、DeepSeek、Qwen等模型
+- 平台：macOS（Apple芯片DMG）、Windows（x64 EXE）和网页应用；未找到Linux、iPhone或Android下载
+- 云端套餐每月19、39或79美元，见[atomicbot.ai](https://atomicbot.ai/)（2026年12月13日）
+- **Atomic Bot由在爱沙尼亚注册的AtomicMail Systems OÜ开发，打包了开源代理框架[OpenClaw](/zh/power-local-llm/openclaw-review)。** [仓库](https://github.com/AtomicBot-ai/atomicbot)将其描述为“The Fastest Way to Run OpenClaw”。你无需安装依赖、手动配置OpenClaw，只需安装一个完成设置的应用，并可连接WhatsApp、Telegram、Slack和Discord等服务。
+- 核心功能：OpenClaw的安装包和配置流程；厂商另提供Hermes Agent
+- 界面：桌面应用（macOS、Windows）和托管网页应用；厂商网站称其他平台即将推出
+- 开发方：[服务条款](https://atomicbot.ai/terms-of-service)列出AtomicMail Systems OÜ（爱沙尼亚），预计由Boiler Labs FZ-LLC接手运营
+- 许可证：仓库根目录为MIT（OpenClaw），[apps/electron-desktop](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)为PolyForm Noncommercial 1.0.0
+- Atomic Bot与Atomic Agent是同一GitHub组织AtomicBot-ai旗下的两个不同产品。Atomic Agent有单独的PromptQuorum评测。比较功能或许可证前，请先确认资料所指的是哪一个。
+- [Atomic Bot仓库](https://github.com/AtomicBot-ai/atomicbot)是OpenClaw的分支，包含OpenClaw代码和Atomic Bot桌面应用，两部分的许可证不同
+- 厂商网站的FAQ称该应用完全开源。但桌面应用目录的许可证文件是PolyForm Noncommercial 1.0.0，仅允许非商业用途，并非OSI意义上的开源许可证。如需在工作中使用，请先向厂商确认。
+- **代理选择**——厂商称可运行OpenClaw或Hermes Agent；云端还列出其他代理
+- Atomic Bot自身的宣传材料称，云端套餐可访问"1000多项集成技能和100多个AI模型" — 这是厂商自己的说法，并非PromptQuorum独立核实的数字。请将其视为需要在厂商官网上确认的营销声明，而非已验证的产品规格。 根据[服务条款](https://atomicbot.ai/terms-of-service)，代理执行的操作由用户负责，重要操作应先复核；条款还称该平台为实验性质。
+- 从[GitHub发布页](https://github.com/AtomicBot-ai/atomicbot/releases)下载macOS或Windows版本并选择本地模型。应用的[模型列表](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/src/main/llamacpp/models.ts)包括Gemma 4、Qwen 3.5与3.6、GLM和Nemotron 3 Nano，标注的最低内存为6至28GB。PromptQuorum未测试这些数值。
+- 不安装任何软件，直接选择云端套餐。厂商在与套餐匹配的服务器上托管代理，你可从Anthropic、OpenAI、Google、DeepSeek或Qwen等服务商中选择模型，每个套餐含每月AI用量额度，也可以添加自己的API密钥。
+- 在云服务中选择Hermes Agent作为代理。厂商还为本地版本单独维护[Atomic Hermes仓库](https://github.com/AtomicBot-ai/atomic-hermes)。PromptQuorum未测试过这两种方式。
+- **Atomic Bot提供macOS和Windows桌面下载版以及托管网页应用。** [atomicbot.ai](https://atomicbot.ai/)首页目前以云端托管为主，因此桌面安装包在GitHub上更容易找到。
+- 从[GitHub发布页](https://github.com/AtomicBot-ai/atomicbot/releases)下载Apple芯片DMG
+- 从[GitHub发布页](https://github.com/AtomicBot-ai/atomicbot/releases)下载x64 EXE
+- 付费套餐，访问[app.atomicbot.ai](https://app.atomicbot.ai/auth)
+- 在[atomicbot.ai](https://atomicbot.ai/)注册
+- [公开仓库](https://github.com/AtomicBot-ai/atomicbot)；请逐个目录核对许可证
+- GitHub最新版本为v1.0.115（2026年4月22日）。我们查看时，厂商的[OpenClaw页面](https://atomicbot.ai/openclaw)仍链接到较旧的v1.0.109安装包。首页称网页版和macOS应用已可用，其他平台将陆续推出。
+- **在本地使用桌面应用不收费。** 付费的只是可选的厂商服务器托管。以下数字来自[atomicbot.ai](https://atomicbot.ai/)（2026年12月13日），单位为美元。
+- 4个vCPU／8GB内存／80GB SSD，每月含5美元AI用量
+- 8个vCPU／16GB内存／160GB SSD，每月含10美元AI用量
+- 16–64个vCPU／32–128GB内存／320–1280GB SSD，每月含20美元AI用量
+- 桌面应用：PolyForm Noncommercial 1.0.0；底层OpenClaw：MIT
+- 多得多；见[OpenClaw评测](/zh/power-local-llm/openclaw-review)
+- 个星标，大得多的数字属于OpenClaw。Atomic Bot的公开仓库也落后于OpenClaw：最后更新是2026年5月26日。
+- 你想在同一厂商处同时尝试OpenClaw和Hermes Agent
+- 你需要Linux、iPhone或Android应用——我们没有找到任何对应下载
+- 你需要持续更新的桌面应用——公开仓库自2026年5月26日以来没有更新
+- OpenClaw的星标属于OpenClaw。作为其分支的Atomic Bot[仓库](https://github.com/AtomicBot-ai/atomicbot)有
+- 仓库根目录的MIT许可证文件是OpenClaw的。Atomic Bot桌面应用目录有自己的[PolyForm Noncommercial 1.0.0许可证](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)。在企业中使用前请先阅读。
+- Atomic Bot与Atomic Agent名称和开发组织相同，但是各有独立仓库的不同产品。比较功能或许可证前，请确认资料描述的是哪一个。
+- Atomic Bot（[atomicbot.ai](https://atomicbot.ai/)，代码见[github.com/AtomicBot-ai/atomicbot](https://github.com/AtomicBot-ai/atomicbot)）是打包开源代理框架OpenClaw的macOS和Windows应用，另有托管OpenClaw、Hermes Agent等代理的付费云服务。
+- 在本地运行桌面应用免费。据atomicbot.ai（2026年12月13日），云端套餐为每月19、39或79美元。免费的桌面应用采用非商业许可证。
+- 代码是公开的，但并非全部采用开源许可证。底层OpenClaw为MIT；桌面应用目录为[PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)，不允许商业用途。
+- Atomic Bot把开源框架[OpenClaw](/zh/power-local-llm/openclaw-review)打包成安装程序，免去手动配置。它并不取代OpenClaw。厂商还提供Hermes Agent。
+- 截至2026年12月13日，其[仓库](https://github.com/AtomicBot-ai/atomicbot)有
+- 个星标。这与它所分支的OpenClaw仓库那个大得多的数字是两回事。
+- 桌面下载版支持Apple芯片Mac和64位Windows，云服务在浏览器中使用。我们没有找到Linux、iPhone或Android下载。
+- 本地模式下，应用从Hugging Face下载Gemma 4、Qwen 3.5与3.6、GLM和Nemotron 3 Nano等GGUF模型，用llama.cpp运行。云端可在Anthropic、OpenAI、Google、DeepSeek、Qwen等服务商中选择。
+- Hermes Agent是厂商与OpenClaw一同提供的另一款开源代理，厂商称其能自我改进并具有持久记忆。参见[Hermes Agent评测](/zh/power-local-llm/hermes-agent-review)。
+- 据[atomicbot.ai](https://atomicbot.ai/)（2026年12月13日）：Base每月19美元、Pro 39美元、Max 79美元，分别含5、10、20美元AI用量。订阅前请查看最新页面。
+- Atomic Bot用一部分控制权换取便利：提供安装包和可选托管，而OpenClaw需要自己安装和更新。参见上方的[完整对比](#atomic-bot-vs-openclaw)。
+- [隐私政策](https://atomicbot.ai/privacy-policy)列出以Atomic Bot品牌运营的爱沙尼亚塔林公司AtomicMail Systems OÜ。服务条款称，阿联酋的Boiler Labs FZ-LLC预计将成为运营方。
+- 公开仓库最后更新于2026年5月26日，最新版本v1.0.115发布于2026年4月22日。网站和云服务仍在运行，但这不能说明桌面应用仍有人维护。
+- 应用的模型列表标注最低内存从6GB（Qwen 3.5 4B）到28GB（Nemotron 3 Nano 30B）。使用云端模型不需要这些内存。PromptQuorum未测试这些数值。
+- 据其[隐私政策](https://atomicbot.ai/privacy-policy)，本地模式下聊天和工作区数据保存在你的设备上，匿名使用数据由PostHog在美国服务器处理。使用云端模型时，提示词会发送给相应服务商。
+- https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE
+- apps/electron-desktop中的PolyForm Noncommercial 1.0.0文件。
+- https://atomicbot.ai/privacy-policy
+- https://atomicbot.ai/terms-of-service
+- Atomic Bot Review: OpenClaw en una app de escritorio
+- Atomic Bot ([atomicbot.ai](https://atomicbot.ai/)) es una app que empaqueta el framework de agentes de código abierto [OpenClaw](/es/power-local-llm/openclaw-review) para que no tengas que configurarlo tú mismo. La app de escritorio funciona en macOS y Windows y es gratis de usar en local; el fabric
+- Atomic Bot empaqueta el agente OpenClaw en una app para Mac y Windows con planes en la nube. Quién lo hace, qué permite la licencia y por qué hay un aviso.
+- **⚠️ Aviso de mantenimiento: el repositorio público de la app Atomic Bot no se ha actualizado desde el 26 de mayo de 2026, así que la app de escritorio puede estar sin mantenimiento; compruébalo antes de depender de ella.** **Atomic Bot es una app de uso gratuito para macOS y Windows que empaqueta [
+-  estrellas: la base OpenClaw tiene licencia MIT, pero la carpeta de la app de escritorio lleva una [licencia PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE), que no cubre el uso comercial. PromptQuorum no ha probado la app.
+- Atomic Bot es una app para macOS y Windows que empaqueta el framework de agentes de código abierto OpenClaw. Usarla en local no cuesta nada; el fabricante también vende planes en la nube a 19, 39 y 79 $ al mes. La app de escritorio tiene licencia no comercial y su repositorio público no se ha actual
+- Gratis en local; la carpeta de escritorio usa PolyForm Noncommercial 1.0.0 y la base OpenClaw, MIT
+- Sin actualizaciones del repositorio público desde el 26 de mayo de 2026; última versión en GitHub: v1.0.115 (22 de abril de 2026)
+- Empaqueta OpenClaw; la nube del fabricante también ofrece Hermes Agent, Codex y otros agentes
+- En local descarga modelos GGUF de Hugging Face; en la nube usa proveedores como Anthropic, OpenAI y Google
+- Versiones de escritorio para Mac con Apple Silicon y Windows de 64 bits, además de una app web alojada
+- Planes en la nube: 19, 39 y 79 $ al mes, según atomicbot.ai el 13 de diciembre de 2026
+- Atomic Bot es una app para macOS y Windows que empaqueta el agente de código abierto OpenClaw, gratis en local con licencia no comercial y alojamiento de pago; su repositorio público no se actualiza desde el 26 de mayo de 2026.
+- Atomic Bot te da un asistente de IA personal que puede usar un navegador, trabajar con archivos y ejecutar los comandos que apruebes. En lugar de configurar OpenClaw a mano, instalas una app. Puedes ejecutarla en tu ordenador con un modelo descargado o pagar al fabricante para alojar un agente en la
+- Licencia: la base OpenClaw es MIT; la carpeta de la app de escritorio, [PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)
+- Última actualización: 26 de mayo de 2026 (push al repositorio); última versión v1.0.115, 22 de abril de 2026
+- El [repositorio público](https://github.com/AtomicBot-ai/atomicbot) es un fork de OpenClaw y tiene 
+- Modo local: modelos GGUF como Gemma 4, Qwen 3.5/3.6, GLM y Nemotron 3 Nano, ejecutados con llama.cpp
+- Modo nube: agente alojado con modelos de Anthropic, OpenAI, Google, DeepSeek, Qwen y otros
+- Plataformas: macOS (DMG para Apple Silicon), Windows (EXE x64) y app web; no encontramos descarga para Linux, iPhone ni Android
+- Los planes en la nube cuestan 19, 39 o 79 $ al mes, según [atomicbot.ai](https://atomicbot.ai/) el 13 de diciembre de 2026
+- **Atomic Bot es una app de AtomicMail Systems OÜ, empresa registrada en Estonia, que empaqueta el framework de agentes de código abierto [OpenClaw](/es/power-local-llm/openclaw-review).** El [repositorio](https://github.com/AtomicBot-ai/atomicbot) la describe como «The Fastest Way to Run OpenClaw». 
+- Función principal: instalador y configuración de OpenClaw; el fabricante también ofrece Hermes Agent
+- Interfaces: app de escritorio (macOS, Windows) y app web alojada; el sitio del fabricante anuncia más plataformas
+- Fabricante: los [términos del servicio](https://atomicbot.ai/terms-of-service) citan AtomicMail Systems OÜ (Estonia); se prevé el relevo de Boiler Labs FZ-LLC
+- Licencia: la raíz del repositorio es MIT (OpenClaw) y [apps/electron-desktop](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE) es PolyForm Noncommercial 1.0.0
+- Atomic Bot y Atomic Agent son productos distintos de la misma organización de GitHub, AtomicBot-ai. Atomic Agent tiene su propia reseña en PromptQuorum. Comprueba a cuál se refiere una fuente antes de comparar funciones o licencias.
+- Las estrellas no se transfieren: el repositorio de Atomic Bot tiene 
+-  y el de OpenClaw muchísimas más
+- El [repositorio de Atomic Bot](https://github.com/AtomicBot-ai/atomicbot) es un fork de OpenClaw: contiene el código de OpenClaw y la app de escritorio Atomic Bot, con licencias distintas
+- La FAQ del sitio del fabricante dice que la app es totalmente de código abierto. Sin embargo, el archivo de licencia de la carpeta de escritorio es PolyForm Noncommercial 1.0.0, que solo permite uso no comercial y no es una licencia de código abierto según la OSI. Si quieres usar la app en el trabaj
+- **Elección del agente** — según el fabricante, OpenClaw o Hermes Agent; la nube lista otros agentes
+- El propio marketing de Atomic Bot describe los planes de nivel de nube como incluyendo acceso a "más de 1000 habilidades integradas y más de 100 modelos de IA" — esto es una afirmación del propio proveedor, no una cifra verificada de forma independiente por PromptQuorum. Trátela como una declaración
+- Descarga la versión para macOS o Windows desde las [releases de GitHub](https://github.com/AtomicBot-ai/atomicbot/releases) y elige un modelo local. La [lista de modelos](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/src/main/llamacpp/models.ts) de la app incluye Gemma 4,
+- Elige un plan en la nube en lugar de instalar nada. El fabricante aloja el agente en un servidor del tamaño de tu plan, eliges un modelo de proveedores como Anthropic, OpenAI, Google, DeepSeek o Qwen, y cada plan incluye un saldo mensual de uso de IA. También puedes añadir tu propia clave de API.
+- Usar Hermes Agent en lugar de OpenClaw
+- En el servicio en la nube eliges Hermes Agent como agente. El fabricante mantiene además un [repositorio Atomic Hermes](https://github.com/AtomicBot-ai/atomic-hermes) para una versión local. PromptQuorum no ha probado ninguna de las dos vías.
+- **Atomic Bot se ofrece como descarga de escritorio para macOS y Windows y como app web alojada.** La portada de [atomicbot.ai](https://atomicbot.ai/) ahora destaca el alojamiento en la nube, así que los instaladores de escritorio se encuentran más fácilmente en GitHub.
+- DMG para Apple Silicon en las [releases de GitHub](https://github.com/AtomicBot-ai/atomicbot/releases)
+- EXE x64 en las [releases de GitHub](https://github.com/AtomicBot-ai/atomicbot/releases)
+- [app.atomicbot.ai](https://app.atomicbot.ai/auth), con un plan de pago
+- Regístrate en [atomicbot.ai](https://atomicbot.ai/)
+- [Repositorio público](https://github.com/AtomicBot-ai/atomicbot); revisa la licencia de cada carpeta
+- La última versión en GitHub es la v1.0.115 (22 de abril de 2026). La [página de OpenClaw](https://atomicbot.ai/openclaw) del fabricante todavía enlazaba los instaladores v1.0.109 cuando la consultamos. La portada indica que las apps web y macOS están disponibles y que llegarán más plataformas.
+- **Usar la app de escritorio en local no cuesta nada.** Solo se paga el alojamiento opcional en los servidores del fabricante. Las cifras siguientes son de [atomicbot.ai](https://atomicbot.ai/) a 13 de diciembre de 2026, en dólares estadounidenses.
+- App de escritorio y modelos locales en tu equipo; licencia no comercial
+- 4 vCPU / 8 GB de RAM / 80 GB SSD, 5 $ de uso de IA al mes
+- 8 vCPU / 16 GB de RAM / 160 GB SSD, 10 $ de uso de IA al mes
+- 16–64 vCPU / 32–128 GB de RAM / 320–1280 GB SSD, 20 $ de uso de IA al mes
+- Instalador DMG o EXE, o agente alojado en el navegador
+- Autoalojado: lo instalas y configuras tú
+- App: PolyForm Noncommercial 1.0.0; base OpenClaw: MIT
+-  (13 de diciembre de 2026)
+- Muchas más; ver la [reseña de OpenClaw](/es/power-local-llm/openclaw-review)
+- No confundas los dos proyectos: el repositorio de Atomic Bot tiene 
+-  estrellas y la cifra mucho mayor es de OpenClaw. Además, el repositorio público de Atomic Bot va por detrás de OpenClaw: su última actualización fue el 26 de mayo de 2026.
+- Quieres probar OpenClaw y Hermes Agent del mismo fabricante
+- Necesitas una app para Linux, iPhone o Android: no encontramos descarga para ninguno
+- Necesitas una app de escritorio con actualizaciones activas: el repositorio público no cambia desde el 26 de mayo de 2026
+- Las estrellas de OpenClaw son de OpenClaw. El [repositorio](https://github.com/AtomicBot-ai/atomicbot) de Atomic Bot, un fork suyo, tiene 
+- Error 2: suponer que toda la app tiene licencia MIT
+- El archivo MIT de la raíz del repositorio es el de OpenClaw. La carpeta de la app de escritorio Atomic Bot tiene su propia [licencia PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE). Léela antes de usar la app en una empresa.
+- Atomic Bot y Atomic Agent comparten nombre y organización, pero son productos distintos con repositorios propios. Verifica cuál describe una fuente antes de comparar funciones o licencias.
+- Atomic Bot ([atomicbot.ai](https://atomicbot.ai/), código en [github.com/AtomicBot-ai/atomicbot](https://github.com/AtomicBot-ai/atomicbot)) es una app para macOS y Windows que empaqueta el framework de agentes de código abierto OpenClaw, junto con un servicio en la nube de pago que aloja OpenClaw, 
+- Ejecutar la app de escritorio en local es gratis. Los planes en la nube cuestan 19, 39 o 79 $ al mes, según atomicbot.ai el 13 de diciembre de 2026. La app gratuita tiene licencia no comercial.
+- El código es público, pero no todo tiene licencia de código abierto. La base OpenClaw es MIT; la carpeta de escritorio es [PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE), que no permite uso comercial.
+- Atomic Bot empaqueta el framework de código abierto [OpenClaw](/es/power-local-llm/openclaw-review) en un instalador para que no lo configures a mano. No sustituye a OpenClaw. El fabricante también ofrece Hermes Agent.
+- Su [repositorio](https://github.com/AtomicBot-ai/atomicbot) tenía 
+-  estrellas el 13 de diciembre de 2026. Es una cifra aparte de la del repositorio de OpenClaw, mucho mayor, del que procede.
+- Hay descargas de escritorio para Mac con Apple Silicon y Windows de 64 bits, y el servicio en la nube funciona en el navegador. No encontramos descarga para Linux, iPhone ni Android.
+- En local, la app descarga de Hugging Face modelos GGUF como Gemma 4, Qwen 3.5 y 3.6, GLM y Nemotron 3 Nano y los ejecuta con llama.cpp. En la nube eliges entre proveedores como Anthropic, OpenAI, Google, DeepSeek y Qwen.
+- Hermes Agent es un agente de código abierto distinto que el fabricante ofrece junto a OpenClaw y describe como capaz de mejorarse, con memoria persistente. Consulta la [reseña de Hermes Agent](/es/power-local-llm/hermes-agent-review).
+- Según [atomicbot.ai](https://atomicbot.ai/) el 13 de diciembre de 2026: Base 19 $, Pro 39 $ y Max 79 $ al mes, con 5, 10 y 20 $ de uso de IA incluido. Comprueba la página antes de suscribirte.
+- Atomic Bot cambia algo de control por comodidad: instalador y alojamiento opcional frente a OpenClaw, que instalas y actualizas tú. Consulta la [comparación completa](#atomic-bot-vs-openclaw) más arriba.
+- ¿Quién está detrás de Atomic Bot?
+- La [política de privacidad](https://atomicbot.ai/privacy-policy) nombra a AtomicMail Systems OÜ, de Tallin (Estonia), con la marca Atomic Bot. Los términos del servicio dicen que se prevé que Boiler Labs FZ-LLC, de Emiratos Árabes Unidos, pase a ser el operador.
+- ¿Sigue actualizándose Atomic Bot?
+- El repositorio público se actualizó por última vez el 26 de mayo de 2026 y la última versión, v1.0.115, es del 22 de abril de 2026. El sitio y el servicio en la nube están en línea, pero eso no demuestra que la app de escritorio se mantenga.
+- ¿Cuánta RAM necesita Atomic Bot para modelos locales?
+- La lista de modelos de la app indica mínimos de 6 GB (Qwen 3.5 4B) a 28 GB (Nemotron 3 Nano 30B). Los modelos en la nube no necesitan esa memoria. PromptQuorum no ha probado estas cifras.
+- ¿Qué datos recoge Atomic Bot?
+- Según su [política de privacidad](https://atomicbot.ai/privacy-policy), el modo local guarda los datos de chat y del espacio de trabajo en tu dispositivo, y PostHog procesa datos de uso anónimos en servidores de EE. UU. Si usas un modelo en la nube, tus prompts van a ese proveedor.
+- Planes en la nube, plataformas y FAQ.
+- Repositorio público, versiones y lista de modelos.
+- Datos del repositorio en la API de GitHub
+- Estrellas, estado de fork y último push.
+- Perfil de la organización AtomicBot-ai en GitHub
+- La descripción del proyecto según el fabricante.
+- https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE
+- Licencia de la app de escritorio
+- Archivo PolyForm Noncommercial 1.0.0 en apps/electron-desktop.
+- https://atomicbot.ai/privacy-policy
+- Tratamiento de datos y empresa responsable.
+- https://atomicbot.ai/terms-of-service
+- Responsabilidad por las acciones del agente, operador y ley aplicable.
+- Atomic Bot Review: OpenClaw em um app de desktop
+- O Atomic Bot ([atomicbot.ai](https://atomicbot.ai/)) é um app que empacota o framework de agentes open source [OpenClaw](/pt/power-local-llm/openclaw-review) para você não precisar configurá-lo sozinho. O app de desktop roda em macOS e Windows e é gratuito para uso local; o fabricante também vende h
+- O Atomic Bot empacota o agente OpenClaw em um app para Mac e Windows com planos na nuvem. Quem faz, o que a licença permite e por que há um alerta.
+- **⚠️ Alerta de manutenção: o repositório público do app Atomic Bot não recebe atualização desde 26 de maio de 2026, então o app de desktop pode estar sem manutenção; verifique antes de depender dele.** **O Atomic Bot é um app de uso gratuito para macOS e Windows que empacota o [OpenClaw](/pt/power-l
+-  estrelas: a base OpenClaw tem licença MIT, mas a pasta do app de desktop traz uma [licença PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE), que não cobre uso comercial. A PromptQuorum não testou o app.
+- O que é o Atomic Bot e é gratuito?
+- O Atomic Bot é um app para macOS e Windows que empacota o framework de agentes open source OpenClaw. Usá-lo localmente não custa nada; o fabricante também vende planos na nuvem de US$ 19, 39 e 79 por mês. O app de desktop tem licença não comercial e seu repositório público não é atualizado desde 26 
+- Gratuito localmente; a pasta de desktop usa PolyForm Noncommercial 1.0.0 e a base OpenClaw, MIT
+- Sem atualização no repositório público desde 26 de maio de 2026; última versão no GitHub: v1.0.115 (22 de abril de 2026)
+- Empacota o OpenClaw; a nuvem do fabricante também oferece Hermes Agent, Codex e outros agentes
+- No modo local baixa modelos GGUF do Hugging Face; na nuvem usa provedores como Anthropic, OpenAI e Google
+- Versões de desktop para Mac com Apple Silicon e Windows 64 bits, além de um app web hospedado
+- Planos na nuvem: US$ 19, 39 e 79 por mês, segundo o atomicbot.ai em 13 de dezembro de 2026
+- O Atomic Bot é um app para macOS e Windows que empacota o agente open source OpenClaw, gratuito localmente sob licença não comercial, com hospedagem paga; seu repositório público não é atualizado desde 26 de maio de 2026.
+- O Atomic Bot dá a você um assistente pessoal de IA que usa um navegador, trabalha com arquivos e executa os comandos que você aprovar. Em vez de configurar o OpenClaw manualmente, você instala um app. Dá para rodá-lo no seu computador com um modelo baixado ou pagar o fabricante para hospedar um agen
+- Licença: a base OpenClaw é MIT; a pasta do app de desktop, [PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)
+- Última atualização: 26 de maio de 2026 (push no repositório); última versão v1.0.115, 22 de abril de 2026
+- O [repositório público](https://github.com/AtomicBot-ai/atomicbot) é um fork do OpenClaw e tem 
+- Modo local: modelos GGUF como Gemma 4, Qwen 3.5/3.6, GLM e Nemotron 3 Nano, executados com llama.cpp
+- Modo nuvem: agente hospedado com modelos da Anthropic, OpenAI, Google, DeepSeek, Qwen e outros
+- Plataformas: macOS (DMG para Apple Silicon), Windows (EXE x64) e app web; não encontramos download para Linux, iPhone ou Android
+- Os planos na nuvem custam US$ 19, 39 ou 79 por mês, segundo o [atomicbot.ai](https://atomicbot.ai/) em 13 de dezembro de 2026
+- **O Atomic Bot é um app da AtomicMail Systems OÜ, empresa registrada na Estônia, que empacota o framework de agentes open source [OpenClaw](/pt/power-local-llm/openclaw-review).** O [repositório](https://github.com/AtomicBot-ai/atomicbot) o descreve como “The Fastest Way to Run OpenClaw”. Em vez de 
+- Função principal: instalador e configuração do OpenClaw; o fabricante também oferece o Hermes Agent
+- Interfaces: app de desktop (macOS, Windows) e app web hospedado; o site do fabricante anuncia outras plataformas
+- Fabricante: os [termos de serviço](https://atomicbot.ai/terms-of-service) citam a AtomicMail Systems OÜ (Estônia); a Boiler Labs FZ-LLC deve assumir
+- Licença: a raiz do repositório é MIT (OpenClaw) e [apps/electron-desktop](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE) é PolyForm Noncommercial 1.0.0
+- Atomic Bot e Atomic Agent são produtos diferentes da mesma organização no GitHub, AtomicBot-ai. O Atomic Agent tem análise própria na PromptQuorum. Confira a qual deles uma fonte se refere antes de comparar recursos ou licenças.
+- Estrelas não se transferem: o repositório do Atomic Bot tem 
+-  e o do OpenClaw muito mais
+- O [repositório do Atomic Bot](https://github.com/AtomicBot-ai/atomicbot) é um fork do OpenClaw: contém o código do OpenClaw e o app de desktop Atomic Bot, com licenças diferentes
+- A FAQ do site do fabricante diz que o app é totalmente open source. Mas o arquivo de licença da pasta de desktop é PolyForm Noncommercial 1.0.0, que só permite uso não comercial e não é uma licença open source segundo a OSI. Para usar o app no trabalho, pergunte antes ao fabricante.
+- **Escolha do agente** — segundo o fabricante, OpenClaw ou Hermes Agent; a nuvem lista outros agentes
+- O próprio marketing do Atomic Bot descreve os planos de nível de nuvem como incluindo acesso a "mais de 1000 habilidades integradas e mais de 100 modelos de IA" — essa é uma alegação do próprio fornecedor, não um número verificado de forma independente pela PromptQuorum. Trate isso como uma declaraç
+- Baixe a versão para macOS ou Windows nas [releases do GitHub](https://github.com/AtomicBot-ai/atomicbot/releases) e escolha um modelo local. A [lista de modelos](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/src/main/llamacpp/models.ts) do app inclui Gemma 4, Qwen 3.5 e 3
+- Escolha um plano na nuvem em vez de instalar algo. O fabricante hospeda o agente em um servidor do tamanho do seu plano, você escolhe um modelo de provedores como Anthropic, OpenAI, Google, DeepSeek ou Qwen, e cada plano inclui um crédito mensal de uso de IA. Também é possível usar sua própria chave
+- Usar o Hermes Agent em vez do OpenClaw
+- No serviço na nuvem, você escolhe o Hermes Agent como agente. O fabricante também mantém um [repositório Atomic Hermes](https://github.com/AtomicBot-ai/atomic-hermes) para uma versão local. A PromptQuorum não testou nenhum dos caminhos.
+- **O Atomic Bot é oferecido como download de desktop para macOS e Windows e como app web hospedado.** A página inicial do [atomicbot.ai](https://atomicbot.ai/) hoje destaca a hospedagem na nuvem, então os instaladores de desktop são mais fáceis de achar no GitHub.
+- DMG para Apple Silicon nas [releases do GitHub](https://github.com/AtomicBot-ai/atomicbot/releases)
+- EXE x64 nas [releases do GitHub](https://github.com/AtomicBot-ai/atomicbot/releases)
+- [app.atomicbot.ai](https://app.atomicbot.ai/auth), com plano pago
+- Cadastro em [atomicbot.ai](https://atomicbot.ai/)
+- [Repositório público](https://github.com/AtomicBot-ai/atomicbot); confira a licença de cada pasta
+- A última versão no GitHub é a v1.0.115 (22 de abril de 2026). A [página do OpenClaw](https://atomicbot.ai/openclaw) do fabricante ainda apontava para os instaladores v1.0.109 quando consultamos. A página inicial informa que os apps web e macOS estão disponíveis e que outras plataformas virão.
+- **Usar o app de desktop localmente não custa nada.** Paga-se apenas a hospedagem opcional nos servidores do fabricante. Os valores abaixo são do [atomicbot.ai](https://atomicbot.ai/) em 13 de dezembro de 2026, em dólares americanos.
+- App de desktop e modelos locais no seu computador; licença não comercial
+- 4 vCPU / 8 GB de RAM / 80 GB SSD, US$ 5 de uso de IA por mês
+- 8 vCPU / 16 GB de RAM / 160 GB SSD, US$ 10 de uso de IA por mês
+- 16–64 vCPU / 32–128 GB de RAM / 320–1280 GB SSD, US$ 20 de uso de IA por mês
+- Instalador DMG ou EXE, ou agente hospedado no navegador
+- Auto-hospedado: você instala e configura
+- App: PolyForm Noncommercial 1.0.0; base OpenClaw: MIT
+-  (13 de dezembro de 2026)
+- Muito mais; veja a [análise do OpenClaw](/pt/power-local-llm/openclaw-review)
+- Não confunda os dois projetos: o repositório do Atomic Bot tem 
+-  estrelas e o número muito maior é do OpenClaw. O repositório público do Atomic Bot também está atrás do OpenClaw: a última atualização foi em 26 de maio de 2026.
+- Você quer experimentar OpenClaw e Hermes Agent do mesmo fabricante
+- Você precisa de um app para Linux, iPhone ou Android: não encontramos download para nenhum
+- Você precisa de um app de desktop atualizado ativamente: o repositório público não muda desde 26 de maio de 2026
+- As estrelas do OpenClaw são do OpenClaw. O [repositório](https://github.com/AtomicBot-ai/atomicbot) do Atomic Bot, um fork dele, tem 
+- Erro 2: achar que o app inteiro tem licença MIT
+- O arquivo MIT na raiz do repositório é o do OpenClaw. A pasta do app de desktop Atomic Bot tem sua própria [licença PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE). Leia-a antes de usar o app em uma empresa.
+- Atomic Bot e Atomic Agent compartilham nome e organização, mas são produtos diferentes com repositórios próprios. Verifique qual deles uma fonte descreve antes de comparar recursos ou licenças.
+- O Atomic Bot ([atomicbot.ai](https://atomicbot.ai/), código em [github.com/AtomicBot-ai/atomicbot](https://github.com/AtomicBot-ai/atomicbot)) é um app para macOS e Windows que empacota o framework de agentes open source OpenClaw, além de um serviço pago na nuvem que hospeda OpenClaw, Hermes Agent e
+- Rodar o app de desktop localmente é grátis. Os planos na nuvem custam US$ 19, 39 ou 79 por mês, segundo o atomicbot.ai em 13 de dezembro de 2026. O app gratuito tem licença não comercial.
+- O código é público, mas nem tudo tem licença open source. A base OpenClaw é MIT; a pasta de desktop é [PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE), que não permite uso comercial.
+- O Atomic Bot empacota o framework open source [OpenClaw](/pt/power-local-llm/openclaw-review) em um instalador, sem configuração manual. Ele não substitui o OpenClaw. O fabricante também oferece o Hermes Agent.
+- Seu [repositório](https://github.com/AtomicBot-ai/atomicbot) tinha 
+-  estrelas em 13 de dezembro de 2026. É um número separado do muito maior do repositório OpenClaw do qual ele é um fork.
+- Há downloads de desktop para Mac com Apple Silicon e Windows 64 bits, e o serviço na nuvem roda no navegador. Não encontramos download para Linux, iPhone ou Android.
+- No modo local, o app baixa do Hugging Face modelos GGUF como Gemma 4, Qwen 3.5 e 3.6, GLM e Nemotron 3 Nano e os executa com llama.cpp. Na nuvem, você escolhe entre provedores como Anthropic, OpenAI, Google, DeepSeek e Qwen.
+- O Hermes Agent é um agente open source separado que o fabricante oferece junto ao OpenClaw e descreve como capaz de se aprimorar, com memória persistente. Veja a [análise do Hermes Agent](/pt/power-local-llm/hermes-agent-review).
+- Segundo o [atomicbot.ai](https://atomicbot.ai/) em 13 de dezembro de 2026: Base US$ 19, Pro US$ 39 e Max US$ 79 por mês, com US$ 5, 10 e 20 de uso de IA incluído. Confira a página antes de assinar.
+- O Atomic Bot troca um pouco de controle por conveniência: instalador e hospedagem opcional em vez do OpenClaw, que você instala e atualiza. Veja a [comparação completa](#atomic-bot-vs-openclaw) acima.
+- Quem está por trás do Atomic Bot?
+- A [política de privacidade](https://atomicbot.ai/privacy-policy) cita a AtomicMail Systems OÜ, de Tallinn (Estônia), sob a marca Atomic Bot. Os termos de serviço dizem que a Boiler Labs FZ-LLC, dos Emirados Árabes Unidos, deve passar a ser a operadora.
+- O Atomic Bot ainda é atualizado?
+- O repositório público foi atualizado pela última vez em 26 de maio de 2026 e a última versão, v1.0.115, é de 22 de abril de 2026. O site e o serviço na nuvem estão no ar, mas isso não prova que o app de desktop tenha manutenção.
+- Quanta RAM o Atomic Bot precisa para modelos locais?
+- A lista de modelos do app informa mínimos de 6 GB (Qwen 3.5 4B) a 28 GB (Nemotron 3 Nano 30B). Modelos na nuvem não precisam dessa memória. A PromptQuorum não testou esses números.
+- Quais dados o Atomic Bot coleta?
+- Segundo a [política de privacidade](https://atomicbot.ai/privacy-policy), o modo local mantém os dados de chat e do espaço de trabalho no seu dispositivo, e a PostHog processa dados de uso anônimos em servidores nos EUA. Com um modelo na nuvem, seus prompts vão para esse provedor.
+- Planos na nuvem, plataformas e FAQ.
+- Repositório público, versões e lista de modelos.
+- Dados do repositório na API do GitHub
+- Estrelas, status de fork e último push.
+- Perfil da organização AtomicBot-ai no GitHub
+- A descrição do projeto pelo fabricante.
+- https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE
+- Licença do app de desktop
+- Arquivo PolyForm Noncommercial 1.0.0 em apps/electron-desktop.
+- https://atomicbot.ai/privacy-policy
+- Tratamento de dados e empresa responsável.
+- https://atomicbot.ai/terms-of-service
+- Responsabilidade pelas ações do agente, operadora e lei aplicável.
+- مراجعة Atomic Bot: تعبئة OpenClaw كتطبيق
+- Atomic Bot ([atomicbot.ai](https://atomicbot.ai/)) تطبيق يُعبّئ إطار عمل الوكلاء مفتوح المصدر [OpenClaw](/ar/power-local-llm/openclaw-review) كي لا تضطر إلى إعداده بنفسك. يعمل تطبيق سطح المكتب على macOS وWindows ويمكن استخدامه محلياً مجاناً، كما تبيع الشركة استضافة سحابية لـ OpenClaw وHermes Agent و
+- يُعبّئ Atomic Bot وكيل OpenClaw كتطبيق لأجهزة Mac وWindows مع خطط سحابية. من يطوّره، وما تسمح به رخصته، ولماذا يحمل تحذيراً بشأن التحديثات.
+- **⚠️ تحذير الصيانة: لم يتلقَّ المستودع العام لتطبيق Atomic Bot أي تحديث منذ 26 مايو 2026، لذا قد يكون تطبيق سطح المكتب بلا صيانة؛ تحقّق قبل الاعتماد عليه.** **Atomic Bot تطبيق مجاني الاستخدام لأنظمة macOS وWindows يُعبّئ [OpenClaw](/ar/power-local-llm/openclaw-review)، مع استضافة سحابية مدفوعة تبدأ 
+-  نجمة: أساس OpenClaw مرخّص برخصة MIT، لكن مجلد تطبيق سطح المكتب يحمل [رخصة PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE) التي لا تشمل الاستخدام التجاري. لم تختبر PromptQuorum التطبيق.
+- Atomic Bot تطبيق لأنظمة macOS وWindows يُعبّئ إطار الوكلاء مفتوح المصدر OpenClaw. استخدامه محلياً بلا تكلفة، وتبيع الشركة أيضاً خططاً سحابية بسعر 19 و39 و79 دولاراً شهرياً. تطبيق سطح المكتب تحت رخصة غير تجارية، ولم يُحدَّث مستودعه العام منذ 26 مايو 2026.
+- مجاني محلياً؛ مجلد سطح المكتب تحت PolyForm Noncommercial 1.0.0 وأساس OpenClaw تحت MIT
+- لا تحديث للمستودع العام منذ 26 مايو 2026؛ أحدث إصدار على GitHub هو v1.0.115 (22 أبريل 2026)
+- يُعبّئ OpenClaw؛ وتقدّم سحابة الشركة أيضاً Hermes Agent وCodex ووكلاء آخرين
+- محلياً ينزّل نماذج GGUF من Hugging Face؛ وفي السحابة يستخدم مزوّدين مثل Anthropic وOpenAI وGoogle
+- نسخ سطح مكتب لأجهزة Mac بمعالجات Apple Silicon وWindows 64 بت، إضافة إلى تطبيق ويب مستضاف
+- الخطط السحابية: 19 و39 و79 دولاراً شهرياً وفق atomicbot.ai في 13 ديسمبر 2026
+- Atomic Bot تطبيق لأنظمة macOS وWindows يُعبّئ الوكيل مفتوح المصدر OpenClaw، مجاني محلياً برخصة غير تجارية مع استضافة سحابية مدفوعة؛ ولم يُحدَّث مستودعه العام منذ 26 مايو 2026.
+- يمنحك Atomic Bot مساعداً شخصياً بالذكاء الاصطناعي يستخدم متصفح الويب ويتعامل مع الملفات وينفّذ الأوامر التي توافق عليها. بدلاً من إعداد OpenClaw يدوياً تثبّت تطبيقاً. يمكنك تشغيله على حاسوبك بنموذج تنزّله، أو أن تدفع للشركة لاستضافة وكيل في السحابة. قبل الاعتماد على تطبيق سطح المكتب، انتبه إلى أن شي
+- الرخصة: أساس OpenClaw تحت MIT؛ ومجلد تطبيق سطح المكتب تحت [PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)
+- آخر تحديث: 26 مايو 2026 (دفع إلى المستودع)؛ أحدث إصدار v1.0.115 بتاريخ 22 أبريل 2026
+- [المستودع العام](https://github.com/AtomicBot-ai/atomicbot) تفرّع من OpenClaw ولديه 
+- الوضع المحلي: نماذج GGUF مثل Gemma 4 وQwen 3.5/3.6 وGLM وNemotron 3 Nano تعمل عبر llama.cpp
+- الوضع السحابي: وكيل مستضاف مع نماذج من Anthropic وOpenAI وGoogle وDeepSeek وQwen وغيرها
+- المنصات: macOS (ملف DMG لـ Apple Silicon) وWindows (ملف EXE بنية x64) وتطبيق ويب؛ لم نجد تنزيلاً لـ Linux أو iPhone أو Android
+- تكلّف الخطط السحابية 19 أو 39 أو 79 دولاراً شهرياً وفق [atomicbot.ai](https://atomicbot.ai/) في 13 ديسمبر 2026
+- **Atomic Bot تطبيق من AtomicMail Systems OÜ، وهي شركة مسجلة في إستونيا، يُعبّئ إطار الوكلاء مفتوح المصدر [OpenClaw](/ar/power-local-llm/openclaw-review).** يصفه [المستودع](https://github.com/AtomicBot-ai/atomicbot) بعبارة "The Fastest Way to Run OpenClaw". بدلاً من تثبيت الاعتماديات وإعداد OpenClaw 
+- الوظيفة الأساسية: مثبّت وإعداد لـ OpenClaw؛ وتقدّم الشركة أيضاً Hermes Agent
+- الواجهات: تطبيق سطح مكتب (macOS وWindows) وتطبيق ويب مستضاف؛ ويقول موقع الشركة إن منصات أخرى قادمة
+- الشركة: تذكر [شروط الخدمة](https://atomicbot.ai/terms-of-service) أن المشغّل AtomicMail Systems OÜ (إستونيا) ويُتوقع أن تتولاه Boiler Labs FZ-LLC
+- الرخصة: جذر المستودع تحت MIT (OpenClaw)، و[apps/electron-desktop](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE) تحت PolyForm Noncommercial 1.0.0
+- Atomic Bot وAtomic Agent منتجان منفصلان من منظمة GitHub نفسها AtomicBot-ai. ولـ Atomic Agent مراجعة خاصة في PromptQuorum. تحقّق من المنتج المقصود في المصدر قبل مقارنة المزايا أو الرخص.
+- عدد النجوم لا ينتقل: مستودع Atomic Bot لديه 
+-  نجمة، أما مستودع OpenClaw نفسه فلديه أكثر من ذلك بكثير
+- [مستودع Atomic Bot](https://github.com/AtomicBot-ai/atomicbot) تفرّع من OpenClaw، فهو يضم شيفرة OpenClaw وتطبيق Atomic Bot لسطح المكتب، ولكل جزء رخصة مختلفة
+- تصف الأسئلة الشائعة في موقع الشركة التطبيق بأنه مفتوح المصدر بالكامل. لكن ملف الرخصة في مجلد سطح المكتب هو PolyForm Noncommercial 1.0.0 الذي يسمح بالاستخدام غير التجاري فقط، وليس رخصة مفتوحة المصدر بمعنى OSI. إذا أردت استخدامه في العمل فاسأل الشركة أولاً.
+- **اختيار الوكيل** — تقول الشركة إنه يمكنك تشغيل OpenClaw أو Hermes Agent، وتعرض سحابتها وكلاء آخرين
+- يصف التسويق الخاص بـ Atomic Bot خطط المستوى السحابي بأنها تشمل الوصول إلى "أكثر من 1000 مهارة متكاملة وأكثر من 100 نموذج ذكاء اصطناعي" — هذا ادعاء من الشركة نفسها، وليس رقماً تحقّقت منه PromptQuorum بشكل مستقل. تعامل معه كتصريح تسويقي يجب تأكيده على موقع الشركة، وليس كمواصفة منتج موثّقة. وفق [شروط ا
+- نزّل نسخة macOS أو Windows من [إصدارات GitHub](https://github.com/AtomicBot-ai/atomicbot/releases) واختر نموذجاً محلياً. تضم [قائمة النماذج](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/src/main/llamacpp/models.ts) في التطبيق Gemma 4 وQwen 3.5 و3.6 وGLM وNemotron 3 Nano 
+- اختر خطة سحابية دون تثبيت أي شيء. تستضيف الشركة الوكيل على خادم بحجم خطتك، وتختار نموذجاً من مزوّدين مثل Anthropic أو OpenAI أو Google أو DeepSeek أو Qwen، وتتضمن كل خطة رصيداً شهرياً لاستخدام الذكاء الاصطناعي. ويمكنك أيضاً إضافة مفتاح API خاص بك.
+- تشغيل Hermes Agent بدلاً من OpenClaw
+- في الخدمة السحابية تختار Hermes Agent وكيلاً. وتحتفظ الشركة أيضاً بـ[مستودع Atomic Hermes](https://github.com/AtomicBot-ai/atomic-hermes) منفصل لنسخة محلية. لم تختبر PromptQuorum أياً من الطريقين.
+- **يتوفر Atomic Bot كتنزيل لسطح المكتب على macOS وWindows وكتطبيق ويب مستضاف.** تُبرز الصفحة الرئيسية في [atomicbot.ai](https://atomicbot.ai/) الآن الاستضافة السحابية، لذا يسهل العثور على مثبّتات سطح المكتب في GitHub.
+- ملف DMG لـ Apple Silicon من [إصدارات GitHub](https://github.com/AtomicBot-ai/atomicbot/releases)
+- ملف EXE بنية x64 من [إصدارات GitHub](https://github.com/AtomicBot-ai/atomicbot/releases)
+- [app.atomicbot.ai](https://app.atomicbot.ai/auth) مع خطة مدفوعة
+- التسجيل في [atomicbot.ai](https://atomicbot.ai/)
+- [المستودع العام](https://github.com/AtomicBot-ai/atomicbot)؛ تحقّق من رخصة كل مجلد
+- أحدث إصدار على GitHub هو v1.0.115 (22 أبريل 2026). كانت [صفحة OpenClaw](https://atomicbot.ai/openclaw) لدى الشركة تشير عند اطلاعنا إلى المثبّتات الأقدم v1.0.109. وتذكر الصفحة الرئيسية أن تطبيقي الويب وmacOS متاحان وأن منصات أخرى ستتبع.
+- **استخدام تطبيق سطح المكتب محلياً بلا تكلفة.** المدفوع هو الاستضافة الاختيارية على خوادم الشركة. الأرقام أدناه من [atomicbot.ai](https://atomicbot.ai/) بتاريخ 13 ديسمبر 2026 بالدولار الأمريكي.
+- التطبيق ونماذج محلية على حاسوبك؛ رخصة غير تجارية
+- 4 vCPU / 8 غيغابايت RAM / 80 غيغابايت SSD، و5 دولارات لاستخدام AI شهرياً
+- 8 vCPU / 16 غيغابايت RAM / 160 غيغابايت SSD، و10 دولارات لاستخدام AI شهرياً
+- 16–64 vCPU / 32–128 غيغابايت RAM / 320–1280 غيغابايت SSD، و20 دولاراً لاستخدام AI
+- مثبّت DMG أو EXE، أو وكيل مستضاف في المتصفح
+- استضافة ذاتية: تثبّته وتعدّه بنفسك
+- التطبيق: PolyForm Noncommercial 1.0.0؛ أساس OpenClaw: MIT
+- أكثر بكثير؛ راجع [مراجعة OpenClaw](/ar/power-local-llm/openclaw-review)
+- لا تخلط بين المشروعين: مستودع Atomic Bot لديه 
+-  نجمة، والرقم الأكبر بكثير يخص OpenClaw. كما أن المستودع العام لـ Atomic Bot متأخر عن OpenClaw: آخر تحديث له في 26 مايو 2026.
+- تريد تجربة OpenClaw وHermes Agent من الشركة نفسها
+- تحتاج إلى تطبيق لـ Linux أو iPhone أو Android — لم نجد تنزيلاً لأي منها
+- تحتاج إلى تطبيق سطح مكتب يُحدَّث باستمرار — المستودع العام لم يُحدَّث منذ 26 مايو 2026
+- نجوم OpenClaw تخص OpenClaw. أما [مستودع](https://github.com/AtomicBot-ai/atomicbot) Atomic Bot المتفرّع منه فلديه 
+- الخطأ 2: افتراض أن التطبيق كله برخصة MIT
+- ملف رخصة MIT في أعلى المستودع يخص OpenClaw. ولمجلد تطبيق Atomic Bot لسطح المكتب [رخصة PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE) خاصة به. اقرأها قبل استخدام التطبيق في شركة.
+- يشترك Atomic Bot وAtomic Agent في الاسم والمنظمة المطوّرة لكنهما منتجان منفصلان بمستودعين مختلفين. تحقّق من المنتج المقصود قبل مقارنة المزايا أو الرخص.
+- Atomic Bot ([atomicbot.ai](https://atomicbot.ai/)، والشيفرة في [github.com/AtomicBot-ai/atomicbot](https://github.com/AtomicBot-ai/atomicbot)) تطبيق لأنظمة macOS وWindows يُعبّئ إطار الوكلاء مفتوح المصدر OpenClaw، إضافة إلى خدمة سحابية مدفوعة تستضيف OpenClaw وHermes Agent ووكلاء آخرين.
+- تشغيل تطبيق سطح المكتب محلياً مجاني. وتكلّف الخطط السحابية 19 أو 39 أو 79 دولاراً شهرياً وفق atomicbot.ai في 13 ديسمبر 2026. والتطبيق المجاني تحت رخصة غير تجارية.
+- الشيفرة عامة، لكن ليست كلها تحت رخصة مفتوحة المصدر. أساس OpenClaw تحت MIT؛ ومجلد سطح المكتب تحت [PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE) التي لا تسمح بالاستخدام التجاري.
+- يُعبّئ Atomic Bot إطار [OpenClaw](/ar/power-local-llm/openclaw-review) مفتوح المصدر في مثبّت فلا تعدّه يدوياً. وهو لا يحل محل OpenClaw. وتقدّم الشركة أيضاً Hermes Agent.
+- كان [مستودعه](https://github.com/AtomicBot-ai/atomicbot) يضم 
+-  نجمة في 13 ديسمبر 2026. وهذا منفصل عن العدد الأكبر بكثير لمستودع OpenClaw الذي تفرّع منه.
+- تتوفر تنزيلات سطح المكتب لأجهزة Mac بمعالجات Apple Silicon وWindows 64 بت، وتعمل الخدمة السحابية في المتصفح. ولم نجد تنزيلاً لـ Linux أو iPhone أو Android.
+- محلياً ينزّل التطبيق نماذج GGUF مثل Gemma 4 وQwen 3.5 و3.6 وGLM وNemotron 3 Nano من Hugging Face ويشغّلها عبر llama.cpp. وفي السحابة تختار من مزوّدين مثل Anthropic وOpenAI وGoogle وDeepSeek وQwen.
+- Hermes Agent وكيل مفتوح المصدر منفصل تقدّمه الشركة إلى جانب OpenClaw وتصفه بأنه يحسّن نفسه وله ذاكرة دائمة. راجع [مراجعة Hermes Agent](/ar/power-local-llm/hermes-agent-review).
+- وفق [atomicbot.ai](https://atomicbot.ai/) في 13 ديسمبر 2026: Base بسعر 19 دولاراً وPro بسعر 39 وMax بسعر 79 دولاراً شهرياً، مع 5 و10 و20 دولاراً لاستخدام AI. راجع الصفحة قبل الاشتراك.
+- يستبدل Atomic Bot بعض التحكم بالراحة: مثبّت واستضافة اختيارية، مقابل OpenClaw الذي تثبّته وتحدّثه بنفسك. راجع [المقارنة الكاملة](#atomic-bot-vs-openclaw) أعلاه.
+- تذكر [سياسة الخصوصية](https://atomicbot.ai/privacy-policy) شركة AtomicMail Systems OÜ في تالين بإستونيا تحت العلامة Atomic Bot. وتقول شروط الخدمة إنه يُتوقع أن تصبح Boiler Labs FZ-LLC في الإمارات هي المشغّل.
+- هل ما زال Atomic Bot يُحدَّث؟
+- آخر تحديث للمستودع العام كان في 26 مايو 2026، وأحدث إصدار v1.0.115 في 22 أبريل 2026. الموقع والخدمة السحابية يعملان، لكن ذلك لا يثبت أن تطبيق سطح المكتب يحظى بالصيانة.
+- كم من الذاكرة يحتاج Atomic Bot للنماذج المحلية؟
+- تحدد قائمة النماذج في التطبيق حداً أدنى من 6 غيغابايت (Qwen 3.5 4B) إلى 28 غيغابايت (Nemotron 3 Nano 30B). لا تحتاج النماذج السحابية إلى هذه الذاكرة. لم تختبر PromptQuorum هذه الأرقام.
+- ما البيانات التي يجمعها Atomic Bot؟
+- وفق [سياسة الخصوصية](https://atomicbot.ai/privacy-policy) يبقي الوضع المحلي بيانات المحادثة ومساحة العمل على جهازك، وتعالج PostHog بيانات استخدام مجهولة على خوادم في الولايات المتحدة. وعند استخدام نموذج سحابي تُرسل مطالباتك إلى ذلك المزوّد.
+- الموقع الرسمي لـ Atomic Bot
+- الخطط السحابية والمنصات والأسئلة الشائعة.
+- المستودع العام والإصدارات وقائمة النماذج.
+- بيانات المستودع من واجهة GitHub
+- عدد النجوم وحالة التفرّع وآخر دفع.
+- صفحة منظمة AtomicBot-ai على GitHub
+- https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE
+- ملف PolyForm Noncommercial 1.0.0 في apps/electron-desktop.
+- https://atomicbot.ai/privacy-policy
+- التعامل مع البيانات والشركة المسؤولة.
+- https://atomicbot.ai/terms-of-service
+- المسؤولية عن إجراءات الوكيل والمشغّل والقانون الواجب التطبيق.
+- Atomic Bot 리뷰: OpenClaw를 앱으로 패키징
+- Atomic Bot([atomicbot.ai](https://atomicbot.ai/))은 오픈소스 에이전트 프레임워크 [OpenClaw](/ko/power-local-llm/openclaw-review)를 패키징해 직접 환경을 구축할 필요가 없게 해 주는 앱입니다. 데스크톱 앱은 macOS와 Windows에서 동작하며 로컬 사용은 무료이고, 업체는 OpenClaw, Hermes Agent 등의 클라우드 호스팅도 판매합니다. 이 리뷰에서는 Atomic Bot의 정체, 개발사, 라이선스가 허용하는 범위, 클라우드 요금, OpenCla
+- Atomic Bot은 OpenClaw 에이전트를 Mac·Windows 앱으로 패키징하고 클라우드 요금제를 제공합니다. 개발사, 라이선스 범위, 업데이트 경고 이유를 정리했습니다.
+- **⚠️ 유지보수 경고: Atomic Bot 앱의 공개 저장소는 2026년 5월 26일 이후 업데이트가 없어 데스크톱 앱이 유지보수되지 않을 수 있습니다. 의존하기 전에 확인하시기 바랍니다.** **Atomic Bot은 [OpenClaw](/ko/power-local-llm/openclaw-review)를 패키징한 무료 사용 가능 macOS·Windows 앱이며, 유료 클라우드 호스팅은 월 19달러부터입니다.** [저장소](https://github.com/AtomicBot-ai/atomicbot)는 OpenClaw의 공개 포크로 
+- 개입니다. 기반인 OpenClaw는 MIT 라이선스이지만 데스크톱 앱 폴더에는 [PolyForm Noncommercial 1.0.0 라이선스](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)가 적용되어 상업적 이용은 포함되지 않습니다. PromptQuorum은 이 앱을 테스트하지 않았습니다.
+- Atomic Bot은 오픈소스 에이전트 프레임워크 OpenClaw를 패키징한 macOS·Windows 앱입니다. 로컬 사용에는 비용이 들지 않으며, 업체는 월 19·39·79달러의 클라우드 요금제도 판매합니다. 데스크톱 앱은 비상업용 라이선스이고 공개 저장소는 2026년 5월 26일 이후 업데이트되지 않았습니다.
+- 로컬 사용 무료. 데스크톱 폴더는 PolyForm Noncommercial 1.0.0, 기반 OpenClaw는 MIT
+- 2026년 5월 26일 이후 공개 저장소 업데이트 없음. GitHub 최신 릴리스는 v1.0.115(2026년 4월 22일)
+- OpenClaw를 패키징하며, 업체 클라우드에서는 Hermes Agent, Codex 등도 선택 가능
+- 로컬은 Hugging Face의 GGUF 모델, 클라우드는 Anthropic·OpenAI·Google 등 제공업체 사용
+- Apple Silicon Mac과 64비트 Windows용 데스크톱 빌드, 그리고 호스팅 웹 앱
+- 클라우드 요금제: 월 19·39·79달러(2026년 12월 13일 atomicbot.ai 기준)
+- Atomic Bot은 오픈소스 에이전트 OpenClaw를 패키징한 macOS·Windows 앱으로, 비상업용 라이선스 아래 로컬 사용은 무료이고 클라우드는 유료입니다. 공개 저장소는 2026년 5월 26일 이후 업데이트가 없습니다.
+- Atomic Bot은 웹 브라우저를 사용하고 파일을 다루며 승인한 명령을 실행하는 개인용 AI 비서를 제공합니다. OpenClaw를 직접 설정하는 대신 앱을 설치합니다. 내려받은 모델로 내 컴퓨터에서 실행하거나, 비용을 내고 업체가 클라우드에서 에이전트를 호스팅하게 할 수 있습니다. 데스크톱 앱에 의존하기 전에 공개 코드가 2026년 5월 26일 이후 업데이트되지 않았다는 점을 확인하시기 바랍니다.
+- 라이선스: 기반 OpenClaw는 MIT, 데스크톱 앱 폴더는 [PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)
+- 마지막 업데이트: 2026년 5월 26일(저장소 푸시), 최신 릴리스 v1.0.115는 2026년 4월 22일
+- [공개 저장소](https://github.com/AtomicBot-ai/atomicbot)는 OpenClaw의 포크이며 GitHub 스타 
+- 로컬 모드: Gemma 4, Qwen 3.5/3.6, GLM, Nemotron 3 Nano 등 GGUF 모델을 llama.cpp로 실행
+- 클라우드 모드: Anthropic, OpenAI, Google, DeepSeek, Qwen 등의 모델을 고를 수 있는 호스팅 에이전트
+- 플랫폼: macOS(Apple Silicon DMG), Windows(x64 EXE), 웹 앱. Linux·iPhone·Android 다운로드는 확인되지 않음
+- 클라우드 요금제는 월 19·39·79달러([atomicbot.ai](https://atomicbot.ai/), 2026년 12월 13일 기준)
+- **Atomic Bot은 에스토니아에 등록된 AtomicMail Systems OÜ의 앱으로, 오픈소스 에이전트 프레임워크 [OpenClaw](/ko/power-local-llm/openclaw-review)를 패키징합니다.** [저장소](https://github.com/AtomicBot-ai/atomicbot)는 이를 "The Fastest Way to Run OpenClaw"로 소개합니다. 종속성을 설치하고 OpenClaw를 직접 설정하는 대신 설정을 처리해 주는 앱을 설치하며, WhatsApp, Telegram, Slack,
+- 핵심 기능: OpenClaw 설치 파일과 설정 과정. 업체는 Hermes Agent도 제공합니다
+- 인터페이스: 데스크톱 앱(macOS, Windows)과 호스팅 웹 앱. 업체 사이트는 다른 플랫폼도 예정이라고 안내
+- 개발사: [서비스 약관](https://atomicbot.ai/terms-of-service)은 AtomicMail Systems OÜ(에스토니아)를 명시하며 Boiler Labs FZ-LLC가 인수할 예정
+- 라이선스: 저장소 루트는 MIT(OpenClaw), [apps/electron-desktop](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)은 PolyForm Noncommercial 1.0.0
+- Atomic Bot과 Atomic Agent는 같은 GitHub 조직 AtomicBot-ai의 별개 제품입니다. Atomic Agent는 PromptQuorum에 별도 리뷰가 있습니다. 기능이나 라이선스를 비교하기 전에 자료가 어느 쪽을 말하는지 확인하시기 바랍니다.
+- 스타 수는 옮겨 적을 수 없습니다. Atomic Bot 저장소는 
+- 개이고 OpenClaw 자체 저장소는 훨씬 많습니다
+- [Atomic Bot 저장소](https://github.com/AtomicBot-ai/atomicbot)는 OpenClaw의 포크로, OpenClaw 코드와 Atomic Bot 데스크톱 앱을 담고 있으며 두 부분의 라이선스가 다릅니다
+- 업체 사이트의 FAQ는 앱이 완전한 오픈소스라고 설명합니다. 그러나 데스크톱 폴더의 라이선스 파일은 PolyForm Noncommercial 1.0.0으로, 비상업적 이용만 허용하며 OSI 기준의 오픈소스 라이선스가 아닙니다. 업무에 쓰려면 먼저 업체에 확인하시기 바랍니다.
+- **에이전트 선택** — 업체에 따르면 OpenClaw 또는 Hermes Agent를 실행할 수 있고, 클라우드에는 다른 에이전트도 있습니다
+- Atomic Bot 자체 마케팅은 클라우드 등급 요금제에 "1000개 이상의 통합 스킬과 100개 이상의 AI 모델"에 대한 액세스가 포함된다고 설명합니다 — 이는 업체 자체의 주장이며, PromptQuorum이 독립적으로 검증한 수치가 아닙니다. 검증된 제품 사양이 아니라 업체 사이트에서 확인해야 할 마케팅 진술로 취급하세요. [서비스 약관](https://atomicbot.ai/terms-of-service)에 따르면 에이전트의 작업에 대한 책임은 사용자에게 있으며 중요한 작업은 검토해야 합니다. 약관은 플랫폼을 실험적이라고도 
+- [GitHub 릴리스](https://github.com/AtomicBot-ai/atomicbot/releases)에서 macOS 또는 Windows 빌드를 받아 로컬 모델을 고릅니다. 앱의 [모델 목록](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/src/main/llamacpp/models.ts)에는 Gemma 4, Qwen 3.5와 3.6, GLM, Nemotron 3 Nano가 있으며 명시된 최소 메모리는 6~28GB입니다. PromptQ
+- 아무것도 설치하지 않고 클라우드 요금제를 선택합니다. 업체가 요금제에 맞는 서버에서 에이전트를 호스팅하고, Anthropic, OpenAI, Google, DeepSeek, Qwen 등에서 모델을 고르며, 요금제마다 월간 AI 사용 크레딧이 포함됩니다. 본인의 API 키를 추가할 수도 있습니다.
+- OpenClaw 대신 Hermes Agent 실행
+- 클라우드 서비스에서 에이전트로 Hermes Agent를 선택합니다. 업체는 로컬 빌드용으로 별도의 [Atomic Hermes 저장소](https://github.com/AtomicBot-ai/atomic-hermes)도 관리합니다. PromptQuorum은 두 방식 모두 테스트하지 않았습니다.
+- **Atomic Bot은 macOS·Windows용 데스크톱 다운로드와 호스팅 웹 앱으로 제공됩니다.** [atomicbot.ai](https://atomicbot.ai/) 첫 화면은 이제 클라우드 호스팅을 앞세우므로 데스크톱 설치 파일은 GitHub에서 찾는 것이 가장 쉽습니다.
+- [GitHub 릴리스](https://github.com/AtomicBot-ai/atomicbot/releases)의 Apple Silicon용 DMG
+- [GitHub 릴리스](https://github.com/AtomicBot-ai/atomicbot/releases)의 x64 EXE
+- 유료 요금제로 [app.atomicbot.ai](https://app.atomicbot.ai/auth)
+- [atomicbot.ai](https://atomicbot.ai/)에서 가입
+- [공개 저장소](https://github.com/AtomicBot-ai/atomicbot). 폴더별 라이선스 확인
+- GitHub 최신 릴리스는 v1.0.115(2026년 4월 22일)입니다. 확인 당시 업체의 [OpenClaw 페이지](https://atomicbot.ai/openclaw)는 이전 버전 v1.0.109 설치 파일로 연결되어 있었습니다. 첫 화면은 웹과 macOS 앱이 제공 중이며 다른 플랫폼이 뒤따른다고 안내합니다.
+- **데스크톱 앱을 로컬에서 사용하는 데는 비용이 들지 않습니다.** 비용은 업체 서버를 쓰는 선택형 호스팅에만 듭니다. 아래 수치는 2026년 12월 13일 [atomicbot.ai](https://atomicbot.ai/) 기준이며 미국 달러입니다.
+- 내 컴퓨터에서 앱과 로컬 모델 실행. 비상업용 라이선스
+- vCPU 4개 / RAM 8GB / SSD 80GB, 월 5달러 AI 사용량
+- vCPU 8개 / RAM 16GB / SSD 160GB, 월 10달러 AI 사용량
+- vCPU 16~64개 / RAM 32~128GB / SSD 320~1280GB, 월 20달러 AI 사용량
+- DMG·EXE 설치 파일 또는 브라우저의 호스팅 에이전트
+- 앱: PolyForm Noncommercial 1.0.0, 기반 OpenClaw: MIT
+- 훨씬 많음. [OpenClaw 리뷰](/ko/power-local-llm/openclaw-review) 참조
+- 두 프로젝트를 혼동하지 마시기 바랍니다. Atomic Bot 저장소의 스타는 
+- 개이며 훨씬 큰 수치는 OpenClaw의 것입니다. 공개 저장소는 OpenClaw보다 뒤처져 있으며 마지막 업데이트는 2026년 5월 26일입니다.
+- 같은 업체의 OpenClaw와 Hermes Agent를 모두 써 보고 싶은 경우
+- Linux, iPhone, Android 앱이 필요한 경우 — 어느 쪽도 다운로드를 찾지 못했습니다
+- 꾸준히 업데이트되는 데스크톱 앱이 필요한 경우 — 공개 저장소는 2026년 5월 26일 이후 업데이트가 없습니다
+- OpenClaw의 스타 수는 OpenClaw의 것입니다. 그 포크인 Atomic Bot [저장소](https://github.com/AtomicBot-ai/atomicbot)의 스타는 
+- 실수 2: 앱 전체가 MIT 라이선스라고 가정하기
+- 저장소 최상위의 MIT 라이선스 파일은 OpenClaw의 것입니다. Atomic Bot 데스크톱 앱 폴더에는 별도의 [PolyForm Noncommercial 1.0.0 라이선스](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)가 있습니다. 업무에 쓰기 전에 읽어 보시기 바랍니다.
+- Atomic Bot과 Atomic Agent는 이름과 개발 조직이 같지만 저장소가 다른 별개 제품입니다. 기능이나 라이선스를 비교하기 전에 어느 쪽인지 확인하시기 바랍니다.
+- Atomic Bot([atomicbot.ai](https://atomicbot.ai/), 코드는 [github.com/AtomicBot-ai/atomicbot](https://github.com/AtomicBot-ai/atomicbot))은 오픈소스 OpenClaw를 패키징한 macOS·Windows 앱이며, OpenClaw, Hermes Agent 등을 호스팅하는 유료 클라우드 서비스도 있습니다.
+- 데스크톱 앱을 로컬에서 실행하는 것은 무료입니다. 2026년 12월 13일 atomicbot.ai 기준 클라우드 요금제는 월 19·39·79달러입니다. 무료 데스크톱 앱은 비상업용 라이선스입니다.
+- 코드는 공개되어 있지만 전부가 오픈소스 라이선스는 아닙니다. 기반 OpenClaw는 MIT이고, 데스크톱 폴더는 상업적 이용을 허용하지 않는 [PolyForm Noncommercial 1.0.0](https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE)입니다.
+- Atomic Bot은 오픈소스 [OpenClaw](/ko/power-local-llm/openclaw-review)를 설치 파일로 패키징해 직접 설정할 필요가 없게 합니다. OpenClaw를 대체하지는 않습니다. 업체는 Hermes Agent도 제공합니다.
+- [저장소](https://github.com/AtomicBot-ai/atomicbot)의 스타는 2026년 12월 13일 기준 
+- 개입니다. 포크 원본인 OpenClaw 저장소의 훨씬 큰 수치와는 별개입니다.
+- 데스크톱 다운로드는 Apple Silicon Mac과 64비트 Windows용이며 클라우드 서비스는 브라우저에서 사용합니다. Linux, iPhone, Android 다운로드는 찾지 못했습니다.
+- 로컬에서는 Gemma 4, Qwen 3.5와 3.6, GLM, Nemotron 3 Nano 같은 GGUF 모델을 Hugging Face에서 받아 llama.cpp로 실행합니다. 클라우드에서는 Anthropic, OpenAI, Google, DeepSeek, Qwen 등에서 고릅니다.
+- Hermes Agent는 업체가 OpenClaw와 함께 제공하는 별개의 오픈소스 에이전트로, 스스로 개선하고 영구 메모리를 갖췄다고 설명합니다. [Hermes Agent 리뷰](/ko/power-local-llm/hermes-agent-review)를 참조하시기 바랍니다.
+- 2026년 12월 13일 [atomicbot.ai](https://atomicbot.ai/) 기준 Base 월 19달러, Pro 39달러, Max 79달러이며 AI 사용량은 각각 5·10·20달러입니다. 구독 전에 최신 페이지를 확인하시기 바랍니다.
+- Atomic Bot은 약간의 제어권을 편의성과 맞바꿉니다. 설치 파일과 선택형 호스팅이 있는 반면 OpenClaw는 직접 설치하고 업데이트합니다. 위의 [전체 비교](#atomic-bot-vs-openclaw)를 참조하시기 바랍니다.
+- [개인정보처리방침](https://atomicbot.ai/privacy-policy)은 Atomic Bot 브랜드를 운영하는 에스토니아 탈린의 AtomicMail Systems OÜ를 명시합니다. 서비스 약관은 아랍에미리트의 Boiler Labs FZ-LLC가 운영사가 될 예정이라고 밝힙니다.
+- 공개 저장소의 마지막 업데이트는 2026년 5월 26일, 최신 릴리스 v1.0.115는 2026년 4월 22일입니다. 웹사이트와 클라우드 서비스는 운영 중이지만 데스크톱 앱이 유지보수된다는 근거는 아닙니다.
+- 앱의 모델 목록은 최소 6GB(Qwen 3.5 4B)에서 28GB(Nemotron 3 Nano 30B)를 명시합니다. 클라우드 모델에는 이 메모리가 필요 없습니다. PromptQuorum은 이 수치를 테스트하지 않았습니다.
+- Atomic Bot은 어떤 데이터를 수집합니까?
+- [개인정보처리방침](https://atomicbot.ai/privacy-policy)에 따르면 로컬 모드에서는 채팅과 작업 공간 데이터가 기기에 남고, 익명 사용 데이터는 PostHog가 미국 서버에서 처리합니다. 클라우드 모델을 쓰면 프롬프트가 해당 제공업체로 전송됩니다.
+- https://github.com/AtomicBot-ai/atomicbot/blob/main/apps/electron-desktop/LICENSE
+- apps/electron-desktop의 PolyForm Noncommercial 1.0.0 파일.
+- https://atomicbot.ai/privacy-policy
+- https://atomicbot.ai/terms-of-service
