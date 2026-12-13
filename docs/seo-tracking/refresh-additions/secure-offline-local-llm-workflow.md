@@ -1,0 +1,424 @@
+
+## 2026-12-13 (vs origin/main)
+- **For stronger privacy, build an air-gapped workflow: LLM server offline (zero network), data transfer via encrypted USB.** This approach suits very sensitive work (legal discovery, genetic health data, classified research). Setup takes 1-2 days; operational overhead is moderate.
+- Secure offline local LLM workflow: Air-gapped server, encrypted USB data transfer, hardcopy output. The model machine has no network connection.
+- **For stronger privacy, build an air-gapped workflow: LLM server offline (zero network), data transfer via encrypted USB. This approach suits very sensitive work (legal discovery, genetic health data, classified research).**
+- Getting the Model Offline
+- For the most sensitive data (legal cases, medical genetic records, classified research), a very cautious way to use an AI model is to run it on a computer that has no internet connection at all -- not even WiFi. You move documents in and results out using an encrypted USB drive instead of a network 
+- **Hardware:** Dedicated machine (not shared). A standard office PC can run small models; larger models need more RAM or a GPU.
+- **Cost:** roughly $1,000-2,000 for hardware as a planning estimate, not a quote; GnuPG, Ollama and llama.cpp are free and open-source.
+- **vs VPN approach:** An air gap removes the network path but adds manual work. A VPN is convenient, but the machine stays networked.
+- Getting the Model Onto the Offline Machine
+- **Download on a connected machine:** the runtime installer or release archive (Ollama or llama.cpp) and a GGUF model file from its publisher. Check the model licence.
+- **Verify:** compare the SHA256 checksum with the value the publisher lists (`sha256sum model.gguf`, on macOS `shasum -a 256 model.gguf`).
+- **Transfer and check again:** copy the files by USB and recompute the checksum on the offline machine.
+- **Load with Ollama:** write a Modelfile with `FROM /path/to/model.gguf`, then run `ollama create my-model -f Modelfile`. With llama.cpp, run `llama-cli -m model.gguf`.
+- **Switch off online features:** set `OLLAMA_NO_CLOUD=1` for Ollama and turn off update checks and telemetry in any chat interface.
+- **Test with the network removed:** run a prompt before the first sensitive document. Web search and model downloads will not work offline.
+- **Encrypt:** `gpg --encrypt --recipient airgap@example.com document.txt` → `document.txt.gpg`, using the public key of the air-gapped machine.
+- **Decrypt & ingest:** `gpg --output document.txt --decrypt document.txt.gpg` on the air-gapped machine. Delete the .gpg file.
+- **Encrypt output:** `gpg --encrypt --recipient admin@example.com response.txt`, using the public key of the admin machine.
+- **Clean up:** Deleting or reformatting does not reliably erase flash drives. Keep files on the drive encrypted and destroy it when you retire it (see NIST SP 800-88).
+- **GPG (GNU Privacy Guard):** Widely used tool for encrypting files at rest.
+- **Key setup:** Create two key pairs, one on the air-gapped machine (incoming documents) and one on the admin machine (results), for example RSA 4096. Exchange only the public keys and compare fingerprints.
+- **Storage:** Each private key stays on the machine that created it and never travels on USB.
+- This is general technical information, not legal or compliance advice. Check retention and data-protection duties with a qualified professional.
+- 4. **Destruction:** Shred hardcopy according to your retention policy. HIPAA\'s 6-year rule covers compliance documentation, not patient records in general. Keep a destruction log.
+- **BIOS hardening:** Disable network boot and wireless, restrict USB boot, and set a BIOS password. Physically remove Wi-Fi and Bluetooth cards where possible.
+- **Updates:** Patch the OS and firmware before first use, then import later updates on verified offline media.
+- Connecting air-gapped machine to internet "just once" for OS update. Once connected, treat it as possibly compromised. Use manual patching (USB).
+- Forgetting that the admin machine is networked and sees the documents in plain text. Protect it as carefully as the offline machine.
+- Trusting the USB drive. Drives can carry malware: use dedicated drives for this workflow and never plug them into unknown computers.
+- The originals stay on the admin machine. Set up a replacement offline machine, create a new key pair there and encrypt the documents again; files encrypted to the old key cannot be opened without that key.
+- Not overkill for genetic data or psychiatric records. Overkill for routine patient intake. Use VPN + encryption for routine work. HIPAA itself does not require an air gap.
+- Does a local LLM need WiFi or an internet connection?
+- No. Once the runtime and model files are on the machine, inference runs without a network. You need a connection to download models and updates, and for cloud features such as Ollama cloud models and web search (set OLLAMA_NO_CLOUD=1 to turn them off).
+- Can I run a local LLM from a USB stick?
+- Model files can live on a USB drive or portable SSD, but inference uses the RAM and GPU of the computer it is plugged into, and the runtime may need to be installed there. A slow drive makes model loading slow. PromptQuorum has not tested USB-stick setups. For sensitive data, use only your dedicated
+- [On-Prem Air-Gapped Local LLMs](/local-llms/on-prem-air-gapped-local-llm)
+- [GnuPG manual: encryption and key management](https://www.gnupg.org/documentation/manuals/gnupg/)
+- [NIST SP 800-111: Guide to Storage Encryption Technologies for End User Devices (2007)](https://csrc.nist.gov/pubs/sp/800/111/final)
+- [NIST SP 800-88 Rev. 2: Guidelines for Media Sanitization (2025)](https://csrc.nist.gov/pubs/sp/800/88/r2/final)
+- [Ollama documentation: importing a GGUF model](https://docs.ollama.com/import)
+- [Ollama FAQ: local-only mode](https://docs.ollama.com/faq)
+- [45 CFR 164.316: HIPAA documentation retention](https://www.law.cornell.edu/cfr/text/45/164.316)
+- Secure offline local LLM workflow: Air-gapped server, encrypted USB data transfer, hardcopy output. The model machine has no network connection.
+- The originals stay on the admin machine. Set up a replacement offline machine, create a new key pair there and encrypt the documents again; files encrypted to the old key cannot be opened without that key.
+- Not overkill for genetic data or psychiatric records. Overkill for routine patient intake. Use VPN + encryption for routine work. HIPAA itself does not require an air gap.
+- Does a local LLM need WiFi or an internet connection?
+- No. Once the runtime and model files are on the machine, inference runs without a network. You need a connection to download models and updates, and for cloud features such as Ollama cloud models and web search (set OLLAMA_NO_CLOUD=1 to turn them off).
+- Can I run a local LLM from a USB stick?
+- Model files can live on a USB drive or portable SSD, but inference uses the RAM and GPU of the computer it is plugged into, and the runtime may need to be installed there. A slow drive makes model loading slow. PromptQuorum has not tested USB-stick setups. For sensitive data, use only your dedicated
+- **Para una mayor privacidad, construye un flujo de trabajo air-gapped: servidor LLM offline (cero red), transferencia de datos vía USB cifrado.** Este enfoque encaja con trabajo muy sensible (descubrimiento legal, datos genéticos de salud, investigación clasificada). La configuración tarda 1-2 días;
+- Flujo de trabajo LLM offline seguro: servidor air-gapped, transferencia de datos por USB cifrado, salida en papel. El equipo del modelo no tiene conexión de red.
+- **Para una mayor privacidad, construye un flujo de trabajo air-gapped: servidor LLM offline (cero red), transferencia de datos vía USB cifrado. Este enfoque encaja con trabajo muy sensible (descubrimiento legal, datos genéticos de salud, investigación clasificada).**
+- Para los datos más sensibles (casos legales, registros genéticos médicos, investigación clasificada), una forma muy prudente de usar un modelo de IA es ejecutarlo en un ordenador sin ninguna conexión a internet, ni siquiera WiFi. Mueves documentos y resultados con una unidad USB cifrada en lugar de 
+- **Hardware:** Máquina dedicada (no compartida). Un PC de oficina estándar puede ejecutar modelos pequeños; los grandes necesitan más RAM o una GPU.
+- **Coste:** unos $1,000-2,000 en hardware como estimación de planificación, no un presupuesto; GnuPG, Ollama y llama.cpp son gratuitos y de código abierto.
+- **vs enfoque VPN:** El aislamiento elimina la vía de red pero añade trabajo manual. Una VPN es cómoda, pero el equipo sigue en red.
+- Cómo llevar el modelo al equipo sin conexión
+- **Descarga en un equipo conectado:** el instalador o archivo de Ollama o llama.cpp y un modelo GGUF de su editor. Revisa la licencia del modelo.
+- **Verifica:** compara la suma SHA256 con la publicada (`sha256sum model.gguf`; en macOS `shasum -a 256 model.gguf`).
+- **Transfiere y comprueba de nuevo:** copia por USB y recalcula la suma en el equipo sin conexión.
+- **Carga con Ollama:** crea un Modelfile con `FROM /ruta/model.gguf` y ejecuta `ollama create my-model -f Modelfile`. Con llama.cpp: `llama-cli -m model.gguf`.
+- **Desactiva funciones en línea:** define `OLLAMA_NO_CLOUD=1` en Ollama y apaga la telemetría y las actualizaciones de la interfaz de chat.
+- **Prueba sin red:** ejecuta un prompt antes del primer documento sensible. La búsqueda web y las descargas no funcionan sin conexión.
+- **Cifrar:** `gpg --encrypt --recipient airgap@example.com document.txt` → `document.txt.gpg`, con la clave pública del equipo aislado.
+- **Descifrar e ingresar:** `gpg --output document.txt --decrypt document.txt.gpg` en el equipo aislado. Elimina el archivo .gpg.
+- **Cifrar la salida:** `gpg --encrypt --recipient admin@example.com response.txt`, con la clave pública del equipo del administrador.
+- **Limpieza:** Borrar o formatear no elimina de forma fiable los datos de una memoria flash. Mantén los archivos cifrados y destruye la unidad al retirarla (ver NIST SP 800-88).
+- **GPG (GNU Privacy Guard):** Herramienta muy utilizada para cifrar archivos en reposo.
+- **Claves:** Crea dos pares de claves, uno en el equipo aislado (documentos entrantes) y otro en el del administrador (resultados), por ejemplo RSA 4096. Intercambia solo las claves públicas y compara las huellas.
+- **Almacenamiento:** Cada clave privada se queda en el equipo que la creó y nunca viaja por USB.
+- Información técnica general, no asesoramiento legal ni de cumplimiento. Consulta los deberes de conservación y protección de datos con un profesional.
+- 4. **Destrucción:** Tritura las copias según tu política de retención. La regla de 6 años de HIPAA cubre la documentación de cumplimiento, no los historiales en general. Registra la destrucción.
+- **Endurecimiento de BIOS:** Desactiva el arranque por red y lo inalámbrico, restringe el arranque USB y pon contraseña. Retira las tarjetas Wi-Fi y Bluetooth si es posible.
+- **Actualizaciones:** Parchea sistema y firmware antes del primer uso y luego importa actualizaciones en medios offline verificados.
+- Conectar la máquina air-gapped a internet "solo una vez" para actualizar el OS. Una vez conectada, trátala como posiblemente comprometida. Usar parchado manual (USB).
+- Olvidar que el equipo del administrador está en red y ve los documentos en texto plano. Protégelo igual que el equipo aislado.
+- Confiar en la memoria USB. Puede transportar malware: usa unidades dedicadas y no las conectes a equipos desconocidos.
+- Los originales siguen en el equipo del administrador. Prepara otro equipo sin conexión, crea allí un nuevo par de claves y vuelve a cifrar los documentos; lo cifrado para la clave antigua no se abre sin ella.
+- No es excesivo para datos genéticos o registros psiquiátricos. Sí es excesivo para la admisión rutinaria de pacientes. Usa VPN + cifrado para el trabajo rutinario. HIPAA no exige por sí misma el aislamiento de red.
+- ¿Un LLM local necesita WiFi o conexión a Internet?
+- No. Con el entorno de ejecución y los archivos del modelo en el equipo, la inferencia funciona sin red. Necesitas conexión para descargar modelos y actualizaciones, y para funciones en la nube como los modelos cloud de Ollama y la búsqueda web (se desactivan con OLLAMA_NO_CLOUD=1).
+- ¿Puedo ejecutar un LLM local desde una memoria USB?
+- Los archivos del modelo pueden estar en una memoria USB o un SSD portátil, pero la inferencia usa la RAM y la GPU del equipo conectado, y quizá haya que instalar allí el entorno de ejecución. Una unidad lenta hace lenta la carga. PromptQuorum no ha probado configuraciones en memoria USB. Para datos 
+- [LLM locales air-gapped on-premise](/es/local-llms/on-prem-air-gapped-local-llm)
+- [Manual de GnuPG: cifrado y gestión de claves](https://www.gnupg.org/documentation/manuals/gnupg/)
+- [NIST SP 800-111: guía de cifrado de almacenamiento en dispositivos de usuario (2007)](https://csrc.nist.gov/pubs/sp/800/111/final)
+- [NIST SP 800-88 Rev. 2: saneamiento de soportes (2025)](https://csrc.nist.gov/pubs/sp/800/88/r2/final)
+- [Documentación de Ollama: importar un modelo GGUF](https://docs.ollama.com/import)
+- [FAQ de Ollama: modo solo local](https://docs.ollama.com/faq)
+- [45 CFR 164.316: conservación de documentación HIPAA](https://www.law.cornell.edu/cfr/text/45/164.316)
+- Flujo de trabajo LLM offline seguro: servidor air-gapped, transferencia de datos por USB cifrado, salida en papel. El equipo del modelo no tiene conexión de red.
+- Los originales siguen en el equipo del administrador. Prepara otro equipo sin conexión, crea allí un nuevo par de claves y vuelve a cifrar los documentos; lo cifrado para la clave antigua no se abre sin ella.
+- No es excesivo para datos genéticos o registros psiquiátricos. Sí es excesivo para la admisión rutinaria de pacientes. Usa VPN + cifrado para el trabajo rutinario. HIPAA no exige por sí misma el aislamiento de red.
+- ¿Un LLM local necesita WiFi o conexión a Internet?
+- No. Con el entorno de ejecución y los archivos del modelo en el equipo, la inferencia funciona sin red. Necesitas conexión para descargar modelos y actualizaciones, y para funciones en la nube como los modelos cloud de Ollama y la búsqueda web (se desactivan con OLLAMA_NO_CLOUD=1).
+- ¿Puedo ejecutar un LLM local desde una memoria USB?
+- Los archivos del modelo pueden estar en una memoria USB o un SSD portátil, pero la inferencia usa la RAM y la GPU del equipo conectado, y quizá haya que instalar allí el entorno de ejecución. Una unidad lenta hace lenta la carga. PromptQuorum no ha probado configuraciones en memoria USB. Para datos 
+- **لخصوصية أقوى، ابنِ سير عمل معزولًا عن الشبكة (air-gapped): خادم LLM دون اتصال (بلا شبكة)، ونقل البيانات عبر USB مشفّر.** يناسب هذا النهج الأعمال شديدة الحساسية (الاستكشاف القانوني، والبيانات الجينية الصحية، والأبحاث السرية). يستغرق الإعداد 1-2 يوم؛ والعبء التشغيلي متوسط.
+- سير عمل ⁨LLM⁩ آمن دون اتصال: خادم معزول عن الشبكة (⁨air-gap⁩)، ونقل البيانات عبر ⁨USB⁩ مشفّر، ومخرجات ورقية. جهاز النموذج غير متصل بأي شبكة.
+- **لخصوصية أقوى، ابنِ سير عمل معزولًا عن الشبكة: خادم LLM دون اتصال (بلا شبكة)، ونقل البيانات عبر USB مشفّر. يناسب هذا النهج الأعمال شديدة الحساسية (الاستكشاف القانوني، والبيانات الجينية الصحية، والأبحاث السرية).**
+- بالنسبة للبيانات الأكثر حساسية (القضايا القانونية، السجلات الجينية الطبية، الأبحاث السرية)، فإن من الطرق شديدة الحذر لاستخدام نموذج ذكاء اصطناعي تشغيله على حاسوب بلا أي اتصال بالإنترنت إطلاقًا -- ولا حتى WiFi. تنقل المستندات والنتائج باستخدام محرك أقراص USB مشفّر بدلاً من كابل شبكة، وهو أبطأ لكنه يز
+- **العتاد:** جهاز مخصص (غير مشترك). يستطيع حاسوب مكتبي عادي تشغيل النماذج الصغيرة، أما الأكبر فيحتاج إلى ذاكرة أكبر أو GPU.
+- **التكلفة:** نحو $1,000-2,000 للعتاد كتقدير تخطيطي وليست عرض سعر؛ وGnuPG وOllama وllama.cpp مجانية ومفتوحة المصدر.
+- **مقابل نهج VPN:** يزيل العزل مسار الشبكة لكنه يضيف عملاً يدوياً. VPN مريح لكن الجهاز يبقى متصلاً بالشبكة.
+- نقل النموذج إلى الجهاز غير المتصل
+- **التنزيل على جهاز متصل:** مثبّت أو حزمة Ollama أو llama.cpp وملف نموذج GGUF من ناشره. تحقق من رخصة النموذج.
+- **التحقق:** قارن قيمة SHA256 بالقيمة المنشورة (`sha256sum model.gguf`، وعلى macOS `shasum -a 256 model.gguf`).
+- **النقل ثم التحقق مجدداً:** انسخ عبر USB وأعد حساب القيمة على الجهاز غير المتصل.
+- **التحميل باستخدام Ollama:** اكتب Modelfile يحوي `FROM /path/to/model.gguf` ثم شغّل `ollama create my-model -f Modelfile`. ومع llama.cpp: `llama-cli -m model.gguf`.
+- **إيقاف ميزات الاتصال:** اضبط `OLLAMA_NO_CLOUD=1` في Ollama وعطّل فحص التحديثات والقياس عن بُعد في واجهة المحادثة.
+- **الاختبار دون شبكة:** نفّذ طلباً قبل أول مستند حساس. لا يعمل البحث على الويب ولا تنزيل النماذج دون اتصال.
+- **التشفير:** `gpg --encrypt --recipient airgap@example.com document.txt` → `document.txt.gpg` بالمفتاح العام للجهاز المعزول.
+- **فك التشفير والإدخال:** على الجهاز المعزول `gpg --output document.txt --decrypt document.txt.gpg` ثم احذف ملف .gpg.
+- **تشفير المخرجات:** `gpg --encrypt --recipient admin@example.com response.txt` بالمفتاح العام لجهاز المسؤول.
+- **التنظيف:** الحذف أو إعادة التهيئة لا يمحوان بيانات ذاكرة الفلاش بشكل موثوق. أبقِ الملفات مشفّرة ودمّر وحدة التخزين عند الاستغناء عنها (انظر NIST SP 800-88).
+- **GPG (GNU Privacy Guard):** أداة واسعة الاستخدام لتشفير الملفات المخزنة.
+- **إعداد المفاتيح:** أنشئ زوجين من المفاتيح، واحداً على الجهاز المعزول (للمستندات الواردة) وآخر على جهاز المسؤول (للنتائج)، مثل RSA 4096. تبادل المفاتيح العامة فقط وقارن البصمات.
+- **التخزين:** يبقى كل مفتاح خاص على الجهاز الذي أنشأه ولا ينتقل عبر USB أبداً.
+- هذه معلومات تقنية عامة وليست استشارة قانونية أو استشارة امتثال. راجع مختصاً بشأن واجبات الاحتفاظ بالبيانات وحمايتها.
+- 4. **الإتلاف:** مزّق النسخ المطبوعة وفق سياسة الاحتفاظ لديك. قاعدة السنوات الست في HIPAA تخص وثائق الامتثال لا سجلات المرضى عموماً. احتفظ بسجل للإتلاف.
+- **تقوية BIOS:** عطّل الإقلاع من الشبكة والاتصال اللاسلكي، وقيّد الإقلاع من USB، وضع كلمة مرور. أزل بطاقات Wi-Fi وBluetooth إن أمكن.
+- **التحديثات:** حدّث نظام التشغيل والبرنامج الثابت قبل أول استخدام، ثم استورد التحديثات اللاحقة عبر وسائط غير متصلة تم التحقق منها.
+- توصيل الجهاز المعزول عن الشبكة بالإنترنت "مرة واحدة فقط" لتحديث نظام التشغيل. بعد أي اتصال تعامل معه على أنه ربما اختُرق. استخدم الترقيع اليدوي (USB).
+- نسيان أن جهاز المسؤول متصل بالشبكة ويرى المستندات بنص صريح. احمِه بقدر حماية الجهاز المعزول.
+- الوثوق بوحدة USB. قد تنقل برمجيات خبيثة: خصص وحدات لهذا العمل ولا توصلها بأجهزة مجهولة.
+- تبقى النسخ الأصلية على جهاز المسؤول. جهّز جهازاً بديلاً غير متصل، وأنشئ عليه زوج مفاتيح جديداً ثم أعد تشفير المستندات؛ فالملفات المشفّرة للمفتاح القديم لا تُفتح بدونه.
+- ليس مبالغًا فيه للبيانات الجينية أو السجلات النفسية. نعم مبالغ فيه لتسجيل المرضى الروتيني. استخدم VPN + التشفير للعمل الروتيني. لا يفرض HIPAA بحد ذاته عزل الشبكة.
+- هل يحتاج نموذج LLM المحلي إلى WiFi أو إنترنت؟
+- لا. متى توفرت بيئة التشغيل وملفات النموذج على الجهاز، يعمل الاستدلال دون شبكة. تحتاج إلى الاتصال لتنزيل النماذج والتحديثات وللميزات السحابية مثل نماذج Ollama السحابية والبحث على الويب (يمكن تعطيلها عبر OLLAMA_NO_CLOUD=1).
+- هل يمكنني تشغيل LLM محلي من وحدة USB؟
+- يمكن حفظ ملفات النموذج على وحدة USB أو قرص SSD محمول، لكن الاستدلال يستخدم ذاكرة الحاسوب الموصول وGPU الخاص به، وقد يلزم تثبيت بيئة التشغيل عليه. الوحدة البطيئة تبطئ التحميل. لم تختبر PromptQuorum إعدادات وحدات USB. للبيانات الحساسة استخدم جهازك المعزول فقط.
+- [نماذج LLM المحلية المعزولة داخل المؤسسة](/ar/local-llms/on-prem-air-gapped-local-llm)
+- [دليل GnuPG: التشفير وإدارة المفاتيح](https://www.gnupg.org/documentation/manuals/gnupg/)
+- [NIST SP 800-111: دليل تشفير التخزين لأجهزة المستخدمين (2007)](https://csrc.nist.gov/pubs/sp/800/111/final)
+- [NIST SP 800-88 Rev. 2: إرشادات تعقيم وسائط التخزين (2025)](https://csrc.nist.gov/pubs/sp/800/88/r2/final)
+- [وثائق Ollama: استيراد نموذج GGUF](https://docs.ollama.com/import)
+- [الأسئلة الشائعة لـ Ollama: الوضع المحلي فقط](https://docs.ollama.com/faq)
+- [45 CFR 164.316: حفظ وثائق HIPAA](https://www.law.cornell.edu/cfr/text/45/164.316)
+- تبقى النسخ الأصلية على جهاز المسؤول. جهّز جهازاً بديلاً غير متصل، وأنشئ عليه زوج مفاتيح جديداً ثم أعد تشفير المستندات؛ فالملفات المشفّرة للمفتاح القديم لا تُفتح بدونه.
+- ليس مبالغًا فيه للبيانات الجينية أو السجلات النفسية. نعم مبالغ فيه لتسجيل المرضى الروتيني. استخدم VPN + التشفير للعمل الروتيني. لا يفرض HIPAA بحد ذاته عزل الشبكة.
+- هل يحتاج نموذج LLM المحلي إلى WiFi أو إنترنت؟
+- لا. متى توفرت بيئة التشغيل وملفات النموذج على الجهاز، يعمل الاستدلال دون شبكة. تحتاج إلى الاتصال لتنزيل النماذج والتحديثات وللميزات السحابية مثل نماذج Ollama السحابية والبحث على الويب (يمكن تعطيلها عبر OLLAMA_NO_CLOUD=1).
+- هل يمكنني تشغيل LLM محلي من وحدة USB؟
+- يمكن حفظ ملفات النموذج على وحدة USB أو قرص SSD محمول، لكن الاستدلال يستخدم ذاكرة الحاسوب الموصول وGPU الخاص به، وقد يلزم تثبيت بيئة التشغيل عليه. الوحدة البطيئة تبطئ التحميل. لم تختبر PromptQuorum إعدادات وحدات USB. للبيانات الحساسة استخدم جهازك المعزول فقط.
+- **Para mais privacidade, construa um fluxo de trabalho air-gapped: servidor LLM offline (rede zero), transferência de dados via USB criptografado.** Essa abordagem é indicada para trabalho muito sensível (discovery jurídico, dados genéticos de saúde, pesquisa classificada). A configuração leva 1-2 d
+- Fluxo de trabalho LLM offline seguro: servidor air-gapped, transferência de dados por USB criptografado, saída em papel. A máquina do modelo não tem conexão de rede.
+- **Para mais privacidade, construa um fluxo de trabalho air-gapped: servidor LLM offline (rede zero), transferência de dados via USB criptografado. Essa abordagem é indicada para trabalho muito sensível (discovery jurídico, dados genéticos de saúde, pesquisa classificada).**
+- Para os dados mais sensíveis (casos jurídicos, registros genéticos médicos, pesquisa classificada), uma forma bastante cautelosa de usar um modelo de IA é rodá-lo em um computador sem nenhuma conexão à internet -- nem mesmo WiFi. Você move documentos e resultados usando um pendrive USB criptografado
+- **Hardware:** Máquina dedicada (não compartilhada). Um PC de escritório comum roda modelos pequenos; modelos maiores exigem mais RAM ou uma GPU.
+- **Custo:** cerca de $1,000-2,000 em hardware como estimativa de planejamento, não um orçamento; GnuPG, Ollama e llama.cpp são gratuitos e de código aberto.
+- **vs abordagem VPN:** O isolamento remove o caminho de rede, mas aumenta o trabalho manual. A VPN é prática, porém a máquina continua em rede.
+- Como levar o modelo para a máquina offline
+- **Baixe em uma máquina conectada:** o instalador ou pacote do Ollama ou llama.cpp e um modelo GGUF do publicador. Confira a licença do modelo.
+- **Verifique:** compare o SHA256 com o valor publicado (`sha256sum model.gguf`; no macOS `shasum -a 256 model.gguf`).
+- **Transfira e confira de novo:** copie por USB e recalcule o hash na máquina offline.
+- **Carregue com o Ollama:** crie um Modelfile com `FROM /caminho/model.gguf` e rode `ollama create my-model -f Modelfile`. Com llama.cpp: `llama-cli -m model.gguf`.
+- **Desligue recursos online:** defina `OLLAMA_NO_CLOUD=1` no Ollama e desative telemetria e atualizações na interface de chat.
+- **Teste sem rede:** rode um prompt antes do primeiro documento sensível. Busca na web e downloads não funcionam offline.
+- **Criptografar:** `gpg --encrypt --recipient airgap@example.com document.txt` → `document.txt.gpg`, com a chave pública da máquina isolada.
+- **Descriptografar e ingerir:** `gpg --output document.txt --decrypt document.txt.gpg` na máquina isolada. Apague o arquivo .gpg.
+- **Criptografar a saída:** `gpg --encrypt --recipient admin@example.com response.txt`, com a chave pública da máquina do administrador.
+- **Limpeza:** Apagar ou formatar não elimina com segurança os dados de um pendrive. Mantenha os arquivos criptografados e destrua a unidade ao descartá-la (veja NIST SP 800-88).
+- **GPG (GNU Privacy Guard):** Ferramenta muito usada para criptografar arquivos em repouso.
+- **Chaves:** Crie dois pares, um na máquina isolada (documentos de entrada) e outro na do administrador (resultados), por exemplo RSA 4096. Troque apenas as chaves públicas e compare as impressões digitais.
+- **Armazenamento:** Cada chave privada fica na máquina que a criou e nunca viaja por USB.
+- Informação técnica geral, não é aconselhamento jurídico nem de conformidade. Verifique deveres de retenção e proteção de dados com um profissional.
+- 4. **Destruição:** Triture cópias conforme sua política de retenção. A regra de 6 anos do HIPAA vale para a documentação de conformidade, não para prontuários em geral. Registre a destruição.
+- **Proteção da BIOS:** Desative boot pela rede e recursos sem fio, restrinja o boot USB e defina senha. Remova placas Wi-Fi e Bluetooth se possível.
+- **Atualizações:** Atualize sistema e firmware antes do primeiro uso e depois importe atualizações em mídia offline verificada.
+- Conectar a máquina air-gapped à internet "só uma vez" para atualizar o SO. Depois de conectada, trate-a como possivelmente comprometida. Use atualização manual (USB).
+- Esquecer que a máquina do administrador está em rede e vê os documentos em texto puro. Proteja-a tanto quanto a máquina isolada.
+- Confiar no pendrive. Ele pode transportar malware: use unidades dedicadas e nunca as conecte a computadores desconhecidos.
+- Os originais continuam na máquina do administrador. Prepare outra máquina offline, crie nela um novo par de chaves e criptografe os documentos de novo; o que foi cifrado para a chave antiga não abre sem ela.
+- Não é exagero para dados genéticos ou registros psiquiátricos. É exagero para a admissão rotineira de pacientes. Use VPN + criptografia para o trabalho rotineiro. O HIPAA em si não exige air gap.
+- Um LLM local precisa de WiFi ou internet?
+- Não. Com o runtime e os arquivos do modelo na máquina, a inferência roda sem rede. A conexão é necessária para baixar modelos e atualizações e para recursos em nuvem, como modelos cloud do Ollama e busca na web (desative com OLLAMA_NO_CLOUD=1).
+- Posso rodar um LLM local a partir de um pendrive?
+- Os arquivos do modelo podem ficar em um pendrive ou SSD portátil, mas a inferência usa a RAM e a GPU do computador conectado, e talvez o runtime precise ser instalado nele. Uma unidade lenta torna o carregamento lento. A PromptQuorum não testou configurações em pendrive. Para dados sensíveis, use ap
+- [LLMs locais air-gapped on-premise](/pt/local-llms/on-prem-air-gapped-local-llm)
+- [Manual do GnuPG: criptografia e gestão de chaves](https://www.gnupg.org/documentation/manuals/gnupg/)
+- [NIST SP 800-111: guia de criptografia de armazenamento em dispositivos de usuário (2007)](https://csrc.nist.gov/pubs/sp/800/111/final)
+- [NIST SP 800-88 Rev. 2: sanitização de mídias (2025)](https://csrc.nist.gov/pubs/sp/800/88/r2/final)
+- [Documentação do Ollama: importar um modelo GGUF](https://docs.ollama.com/import)
+- [FAQ do Ollama: modo somente local](https://docs.ollama.com/faq)
+- [45 CFR 164.316: retenção de documentação HIPAA](https://www.law.cornell.edu/cfr/text/45/164.316)
+- Fluxo de trabalho LLM offline seguro: servidor air-gapped, transferência de dados por USB criptografado, saída em papel. A máquina do modelo não tem conexão de rede.
+- Os originais continuam na máquina do administrador. Prepare outra máquina offline, crie nela um novo par de chaves e criptografe os documentos de novo; o que foi cifrado para a chave antiga não abre sem ela.
+- Não é exagero para dados genéticos ou registros psiquiátricos. É exagero para a admissão rotineira de pacientes. Use VPN + criptografia para o trabalho rotineiro. O HIPAA em si não exige air gap.
+- Um LLM local precisa de WiFi ou internet?
+- Não. Com o runtime e os arquivos do modelo na máquina, a inferência roda sem rede. A conexão é necessária para baixar modelos e atualizações e para recursos em nuvem, como modelos cloud do Ollama e busca na web (desative com OLLAMA_NO_CLOUD=1).
+- Posso rodar um LLM local a partir de um pendrive?
+- Os arquivos do modelo podem ficar em um pendrive ou SSD portátil, mas a inferência usa a RAM e a GPU do computador conectado, e talvez o runtime precise ser instalado nele. Uma unidade lenta torna o carregamento lento. A PromptQuorum não testou configurações em pendrive. Para dados sensíveis, use ap
+- **Für mehr Datenschutz: ein isolierter Workflow mit Offline-LLM-Server (kein Netzwerk), Datenübertragung via verschlüsseltem USB.** Dieser Ansatz eignet sich für besonders sensible Arbeit (juristische Ermittlungen, genetische Gesundheitsdaten, Forschung mit Sicherheitsstufen). Setup dauert 1-2 Tage;
+- Sichere Offline-LLM-Workflow: Isolierter Server, verschlüsselter USB-Datentransfer, Hardcopy-Ausgabe. Der Modellrechner hat keine Netzwerkverbindung.
+- **Für mehr Datenschutz: ein isolierter Workflow mit Offline-LLM-Server (kein Netzwerk), Datenübertragung via verschlüsseltem USB. Dieser Ansatz eignet sich für besonders sensible Arbeit (juristische Ermittlungen, genetische Gesundheitsdaten, Forschung mit Sicherheitsstufen).**
+- Modell offline bereitstellen
+- Für die sensibelsten Daten (Rechtsfälle, medizinische Gendaten, geheime Forschung) ist eine sehr vorsichtige Methode, ein KI-Modell zu nutzen, es auf einem Computer ohne jegliche Internetverbindung auszuführen -- nicht einmal WLAN. Sie übertragen Dokumente und Ergebnisse per verschlüsseltem USB-Stic
+- **Hardware:** Dediziertes Gerät (nicht geteilt). Ein normaler Büro-PC kann kleine Modelle ausführen; größere brauchen mehr RAM oder eine GPU.
+- **Kosten:** grob 1.000-2.000 € Hardware als Planungsschätzung, kein Angebot; GnuPG, Ollama und llama.cpp sind kostenlos und Open Source.
+- **vs. VPN-Ansatz:** Die Trennung beseitigt den Netzwerkweg, macht aber mehr Handarbeit. VPN ist bequem, doch der Rechner bleibt vernetzt.
+- Das Modell auf den Offline-Rechner bringen
+- **Auf einem verbundenen Rechner herunterladen:** Installer oder Release-Archiv (Ollama oder llama.cpp) und eine GGUF-Modelldatei vom Herausgeber. Modelllizenz prüfen.
+- **Prüfen:** SHA256-Prüfsumme mit der Angabe des Herausgebers vergleichen (`sha256sum model.gguf`, unter macOS `shasum -a 256 model.gguf`).
+- **Übertragen und erneut prüfen:** Dateien per USB kopieren und die Prüfsumme auf dem Offline-Rechner neu berechnen.
+- **Mit Ollama laden:** Modelfile mit `FROM /pfad/zum/model.gguf` anlegen, dann `ollama create my-model -f Modelfile`. Mit llama.cpp: `llama-cli -m model.gguf`.
+- **Online-Funktionen abschalten:** für Ollama `OLLAMA_NO_CLOUD=1` setzen und Update-Prüfungen und Telemetrie in Chat-Oberflächen deaktivieren.
+- **Ohne Netzwerk testen:** vor dem ersten sensiblen Dokument einen Prompt ausführen. Websuche und Modell-Downloads funktionieren offline nicht.
+- **Verschlüsseln:** `gpg --encrypt --recipient airgap@example.com dokument.txt` → `dokument.txt.gpg`, mit dem öffentlichen Schlüssel des isolierten Geräts.
+- **Entschlüsseln & Aufnahme:** `gpg --output dokument.txt --decrypt dokument.txt.gpg` auf dem isolierten Gerät. .gpg-Datei löschen.
+- **Ausgabe verschlüsseln:** `gpg --encrypt --recipient admin@example.com antwort.txt`, mit dem öffentlichen Schlüssel des Admin-Rechners.
+- **Aufräumen:** Löschen oder Formatieren entfernt Daten auf Flash-Speichern nicht zuverlässig. Dateien auf dem Stick verschlüsselt halten und den Stick bei Ausmusterung zerstören (siehe NIST SP 800-88).
+- **GPG (GNU Privacy Guard):** Weit verbreitetes Werkzeug zum Verschlüsseln ruhender Daten.
+- **Schlüssel-Setup:** Zwei Schlüsselpaare erzeugen, eines auf dem isolierten Gerät (eingehende Dokumente), eines auf dem Admin-Rechner (Ergebnisse), etwa RSA 4096. Nur öffentliche Schlüssel austauschen und Fingerabdrücke vergleichen.
+- **Speicherung:** Jeder private Schlüssel bleibt auf dem Gerät, das ihn erzeugt hat, und reist nie auf USB.
+- Allgemeine technische Information, keine Rechts- oder Compliance-Beratung. Aufbewahrungs- und Datenschutzpflichten fachkundig prüfen lassen.
+- 4. **Zerstörung:** Ausdrucke gemäß Ihrer Aufbewahrungsrichtlinie schreddern. Die 6-Jahres-Regel von HIPAA betrifft Compliance-Dokumentation, nicht generell Patientenakten. Vernichtung protokollieren.
+- **BIOS-Härtung:** Netzwerk-Boot und Funk deaktivieren, USB-Boot einschränken, BIOS-Passwort setzen. WLAN- und Bluetooth-Karten wenn möglich ausbauen.
+- **Updates:** Betriebssystem und Firmware vor der ersten Nutzung patchen, spätere Updates über geprüfte Offline-Medien einspielen.
+- Isoliertes Gerät "nur einmal" mit dem Internet verbinden für OS-Update. Danach als möglicherweise kompromittiert behandeln. Manuelles Patching verwenden (USB).
+- Vergessen, dass der Admin-Rechner vernetzt ist und die Dokumente im Klartext sieht. Er braucht denselben Schutz wie das isolierte Gerät.
+- Dem USB-Stick vertrauen. Sticks können Schadsoftware tragen: eigene Sticks für diesen Workflow nutzen und nie an fremde Rechner anschließen.
+- Die Originale liegen weiter auf dem Admin-Rechner. Ersatzgerät offline einrichten, dort ein neues Schlüsselpaar erzeugen und die Dokumente erneut verschlüsseln; für den alten Schlüssel verschlüsselte Dateien lassen sich ohne ihn nicht öffnen.
+- Nicht übertrieben für genetische Daten oder psychiatrische Aufzeichnungen. Übertrieben für routinemäßige Patientenaufnahme. VPN + Verschlüsselung für Routinearbeit verwenden. HIPAA selbst schreibt keine Netztrennung vor.
+- Ja, wenn Sie personenbezogene Daten verarbeiten. Lokale Verarbeitung vermeidet die Übermittlung an einen KI-Anbieter, macht die Verarbeitung aber nicht automatisch DSGVO-konform: Rechtsgrundlage, Löschfristen und Dokumentation bleiben Ihre Aufgabe. Dies ist keine Rechtsberatung.
+- Er kann für Kanzleien, Arztpraxen und Unternehmensberater passen. BSI IT-Grundschutz können Sie als Orientierung nutzen; der Aufbau allein belegt keine Konformität. Die Hardware liegt als grobe Schätzung bei etwa 1.000-2.000 €, der manuelle Aufwand ist spürbar.
+- Braucht ein lokales LLM WLAN oder Internet?
+- Nein. Sobald Laufzeit und Modelldateien auf dem Rechner liegen, läuft die Inferenz ohne Netzwerk. Internet brauchen Sie zum Herunterladen von Modellen und Updates sowie für Cloud-Funktionen wie Ollama-Cloud-Modelle und Websuche (mit OLLAMA_NO_CLOUD=1 abschaltbar).
+- Kann ich ein lokales LLM von einem USB-Stick ausführen?
+- Modelldateien können auf einem USB-Stick oder einer externen SSD liegen, die Inferenz nutzt aber RAM und GPU des angeschlossenen Rechners, und die Laufzeit muss dort eventuell installiert werden. Ein langsamer Datenträger verlangsamt das Laden. PromptQuorum hat USB-Stick-Aufbauten nicht getestet. Fü
+- [Air-gapped lokale LLMs im eigenen Haus](/de/local-llms/on-prem-air-gapped-local-llm)
+- [GnuPG-Handbuch: Verschlüsselung und Schlüsselverwaltung](https://www.gnupg.org/documentation/manuals/gnupg/)
+- [NIST SP 800-111: Leitfaden zur Speicherverschlüsselung für Endgeräte (2007)](https://csrc.nist.gov/pubs/sp/800/111/final)
+- [NIST SP 800-88 Rev. 2: Richtlinien zur Datenträgerbereinigung (2025)](https://csrc.nist.gov/pubs/sp/800/88/r2/final)
+- [Ollama-Dokumentation: GGUF-Modell importieren](https://docs.ollama.com/import)
+- [Ollama-FAQ: Nur-lokaler Modus](https://docs.ollama.com/faq)
+- [45 CFR 164.316: HIPAA-Aufbewahrung von Dokumentation](https://www.law.cornell.edu/cfr/text/45/164.316)
+- Sichere Offline-LLM-Workflow: Isolierter Server, verschlüsselter USB-Datentransfer, Hardcopy-Ausgabe. Der Modellrechner hat keine Netzwerkverbindung.
+- Die Originale liegen weiter auf dem Admin-Rechner. Ersatzgerät offline einrichten, dort ein neues Schlüsselpaar erzeugen und die Dokumente erneut verschlüsseln; für den alten Schlüssel verschlüsselte Dateien lassen sich ohne ihn nicht öffnen.
+- Nicht übertrieben für genetische Daten oder psychiatrische Aufzeichnungen. Übertrieben für routinemäßige Patientenaufnahme. VPN + Verschlüsselung für Routinearbeit verwenden. HIPAA selbst schreibt keine Netztrennung vor.
+- Ja, wenn Sie personenbezogene Daten verarbeiten. Lokale Verarbeitung vermeidet die Übermittlung an einen KI-Anbieter, macht die Verarbeitung aber nicht automatisch DSGVO-konform: Rechtsgrundlage, Löschfristen und Dokumentation bleiben Ihre Aufgabe. Dies ist keine Rechtsberatung.
+- Er kann für Kanzleien, Arztpraxen und Unternehmensberater passen. BSI IT-Grundschutz können Sie als Orientierung nutzen; der Aufbau allein belegt keine Konformität. Die Hardware liegt als grobe Schätzung bei etwa 1.000-2.000 €, der manuelle Aufwand ist spürbar.
+- Braucht ein lokales LLM WLAN oder Internet?
+- Nein. Sobald Laufzeit und Modelldateien auf dem Rechner liegen, läuft die Inferenz ohne Netzwerk. Internet brauchen Sie zum Herunterladen von Modellen und Updates sowie für Cloud-Funktionen wie Ollama-Cloud-Modelle und Websuche (mit OLLAMA_NO_CLOUD=1 abschaltbar).
+- Kann ich ein lokales LLM von einem USB-Stick ausführen?
+- Modelldateien können auf einem USB-Stick oder einer externen SSD liegen, die Inferenz nutzt aber RAM und GPU des angeschlossenen Rechners, und die Laufzeit muss dort eventuell installiert werden. Ein langsamer Datenträger verlangsamt das Laden. PromptQuorum hat USB-Stick-Aufbauten nicht getestet. Fü
+- **Pour une meilleure confidentialité, construisez un flux de travail isolé : serveur LLM hors ligne (zéro réseau), transfert de données via USB chiffré.** Cette approche convient aux travaux très sensibles (découverte juridique, données génétiques sensibles, recherche classifiée). Le traitement loca
+- Flux de travail LLM sécurisé hors ligne : serveur isolé, transfert USB chiffré, sortie papier. La machine du modèle n\'a aucune connexion réseau.
+- **Pour une meilleure confidentialité, construisez un flux de travail isolé : serveur LLM hors ligne (zéro réseau), transfert de données via USB chiffré. Cette approche convient aux travaux très sensibles (découverte juridique, données génétiques sensibles, recherche classifiée).**
+- Installer le modèle hors ligne
+- Pour les données les plus sensibles (dossiers juridiques, données génétiques médicales, recherche classifiée), une manière très prudente d\'utiliser un modèle d\'IA est de l'exécuter sur un ordinateur sans aucune connexion Internet -- même pas de WiFi. Vous transférez documents et résultats via une 
+- **Matériel :** Machine dédiée (non partagée). Un PC de bureau standard exécute de petits modèles ; les grands exigent plus de RAM ou un GPU.
+- **Coûts :** environ 1 000 à 2 000 € de matériel à titre d\'estimation, pas un devis ; GnuPG, Ollama et llama.cpp sont gratuits et open source.
+- **vs approche VPN :** L\'isolation supprime la voie réseau mais ajoute du travail manuel. Un VPN est pratique, mais la machine reste en réseau.
+- Transférer le modèle sur la machine hors ligne
+- **Télécharger sur une machine connectée :** l\'installateur ou l\'archive d\'Ollama ou llama.cpp et un fichier de modèle GGUF auprès de son éditeur. Vérifier la licence.
+- **Vérifier :** comparer la somme SHA256 à celle publiée (`sha256sum model.gguf`, sous macOS `shasum -a 256 model.gguf`).
+- **Transférer et revérifier :** copier par USB et recalculer la somme sur la machine hors ligne.
+- **Charger avec Ollama :** créer un Modelfile avec `FROM /chemin/model.gguf`, puis `ollama create my-model -f Modelfile`. Avec llama.cpp : `llama-cli -m model.gguf`.
+- **Couper les fonctions en ligne :** définir `OLLAMA_NO_CLOUD=1` pour Ollama et désactiver télémétrie et mises à jour dans l\'interface.
+- **Tester sans réseau :** lancer un prompt avant le premier document sensible. La recherche web et les téléchargements ne fonctionnent pas hors ligne.
+- **Chiffrer :** `gpg --encrypt --recipient airgap@example.com document.txt` → `document.txt.gpg`, avec la clé publique de la machine isolée.
+- **Déchiffrer et ingérer :** `gpg --output document.txt --decrypt document.txt.gpg` sur la machine isolée. Supprimer le fichier .gpg.
+- **Chiffrer la sortie :** `gpg --encrypt --recipient admin@example.com reponse.txt`, avec la clé publique de la machine d\'administration.
+- **Nettoyage :** Effacer ou formater ne supprime pas de façon fiable les données d\'une clé flash. Gardez les fichiers chiffrés et détruisez la clé à sa mise au rebut (voir NIST SP 800-88).
+- **GPG (GNU Privacy Guard) :** Outil très répandu pour chiffrer des fichiers au repos.
+- **Clés :** Créez deux paires, une sur la machine isolée (documents entrants) et une sur la machine d\'administration (résultats), par exemple RSA 4096. N\'échangez que les clés publiques et comparez les empreintes.
+- **Stockage :** Chaque clé privée reste sur la machine qui l\'a créée et ne voyage jamais sur USB.
+- Information technique générale, pas un conseil juridique ou de conformité. Faites vérifier les obligations de conservation et de protection des données.
+- 4. **Destruction :** Déchiquetez les copies selon votre politique de conservation. La règle des 6 ans de HIPAA vise la documentation de conformité, pas les dossiers patients en général. Tenez un registre.
+- **Durcissement BIOS :** Désactiver le démarrage réseau et le sans-fil, restreindre le démarrage USB, définir un mot de passe. Retirer si possible les cartes Wi-Fi et Bluetooth.
+- **Mises à jour :** Corriger système et micrologiciel avant la première utilisation, puis importer les mises à jour sur support hors ligne vérifié.
+- Connecter la machine isolée à internet « juste une fois » pour une mise à jour du système d\'exploitation. Une fois connectée, considérez-la comme potentiellement compromise. Utiliser les correctifs manuels (USB).
+- Oublier que la machine d\'administration est en réseau et voit les documents en clair. Protégez-la autant que la machine isolée.
+- Faire confiance à la clé USB. Elle peut transporter des logiciels malveillants : réservez des clés à ce flux et ne les branchez jamais sur des ordinateurs inconnus.
+- Les originaux restent sur la machine d\'administration. Préparez une autre machine hors ligne, créez-y une nouvelle paire de clés et rechiffrez les documents ; sans l\'ancienne clé, les fichiers chiffrés pour elle restent illisibles.
+- Non excessive pour les données génétiques ou dossiers psychiatriques. Excessive pour l\'admission de patients standard. Utiliser VPN + chiffrement pour le travail courant. HIPAA n\'impose pas en soi une isolation réseau.
+- Un LLM local a-t-il besoin du WiFi ou d\'Internet ?
+- Non. Une fois le moteur et les fichiers du modèle sur la machine, l\'inférence fonctionne sans réseau. Une connexion sert à télécharger modèles et mises à jour, et aux fonctions cloud comme les modèles cloud d\'Ollama et la recherche web (désactivables avec OLLAMA_NO_CLOUD=1).
+- Peut-on exécuter un LLM local depuis une clé USB ?
+- Les fichiers du modèle peuvent résider sur une clé USB ou un SSD externe, mais l\'inférence utilise la RAM et le GPU de l\'ordinateur connecté, et le moteur doit parfois y être installé. Un support lent ralentit le chargement. PromptQuorum n\'a pas testé les montages sur clé USB. Pour des données se
+- [LLM locaux air-gapped sur site](/fr/local-llms/on-prem-air-gapped-local-llm)
+- [Manuel GnuPG : chiffrement et gestion des clés](https://www.gnupg.org/documentation/manuals/gnupg/)
+- [NIST SP 800-111 : guide du chiffrement du stockage des terminaux (2007)](https://csrc.nist.gov/pubs/sp/800/111/final)
+- [NIST SP 800-88 Rév. 2 : assainissement des supports (2025)](https://csrc.nist.gov/pubs/sp/800/88/r2/final)
+- [Documentation Ollama : importer un modèle GGUF](https://docs.ollama.com/import)
+- [FAQ Ollama : mode local uniquement](https://docs.ollama.com/faq)
+- [45 CFR 164.316 : conservation de la documentation HIPAA](https://www.law.cornell.edu/cfr/text/45/164.316)
+- Flux de travail LLM sécurisé hors ligne : serveur isolé, transfert USB chiffré, sortie papier. La machine du modèle n\'a aucune connexion réseau.
+- Les originaux restent sur la machine d\'administration. Préparez une autre machine hors ligne, créez-y une nouvelle paire de clés et rechiffrez les documents ; sans l\'ancienne clé, les fichiers chiffrés pour elle restent illisibles.
+- Non excessive pour les données génétiques ou dossiers psychiatriques. Excessive pour l\'admission de patients standard. Utiliser VPN + chiffrement pour le travail courant. HIPAA n\'impose pas en soi une isolation réseau.
+- Un LLM local a-t-il besoin du WiFi ou d\'Internet ?
+- Non. Une fois le moteur et les fichiers du modèle sur la machine, l\'inférence fonctionne sans réseau. Une connexion sert à télécharger modèles et mises à jour, et aux fonctions cloud comme les modèles cloud d\'Ollama et la recherche web (désactivables avec OLLAMA_NO_CLOUD=1).
+- Peut-on exécuter un LLM local depuis une clé USB ?
+- Les fichiers du modèle peuvent résider sur une clé USB ou un SSD externe, mais l\'inférence utilise la RAM et le GPU de l\'ordinateur connecté, et le moteur doit parfois y être installé. Un support lent ralentit le chargement. PromptQuorum n\'a pas testé les montages sur clé USB. Pour des données se
+- **プライバシーを高めるには、エアギャップワークフローを構築してください：LLMサーバーはオフライン（ゼロネットワーク）、データ転送は暗号化USB経由です。** この方法は、機密性が非常に高い作業（法的発見プロセス、医療遺伝子データ、機密研究）に向いています。セットアップには1～2日かかります。運用オーバーヘッドは中程度です。
+- セキュアなオフラインLLMワークフロー：エアギャップサーバー、暗号化USBデータ転送、ハードコピー出力。モデル用マシンはネットワークに接続しません。
+- **プライバシーを高めるには、エアギャップワークフローを構築してください：LLMサーバーはオフライン（ゼロネットワーク）、データ転送は暗号化USB経由です。この方法は、機密性が非常に高い作業（法的発見プロセス、医療遺伝子データ、機密研究）に向いています。**
+- 最も機密性の高いデータ（法的案件、医療遺伝子記録、機密研究）に対しては、AIモデルを使う非常に慎重な方法は、インターネット接続が一切ない（WiFiすらない）コンピューター上で実行することです。ネットワークケーブルの代わりに暗号化USBドライブで文書や結果をやり取りするため速度は遅くなりますが、遠隔の攻撃者が使うネットワーク経路はなくなります。ただし、USBドライブ、物理的アクセス、文書を準備するPCは引き続き保護が必要です。
+- **ハードウェア：** 専用マシン（共用しない）。一般的な事務用PCでも小型モデルは動きますが、大型モデルには多くのRAMかGPUが必要です。
+- **コスト：** ハードウェアは計画上の目安で約$1,000～2,000（見積もりではありません）。GnuPG、Ollama、llama.cppは無料のオープンソースです。
+- **VPNとの比較：** エアギャップはネットワーク経路をなくしますが手作業が増えます。VPNは便利ですがマシンはネットワークにつながったままです。
+- **接続マシンでダウンロード：** Ollamaまたはllama.cppのインストーラーかリリース版と、配布元のGGUFモデルファイル。モデルのライセンスを確認します。
+- **検証：** SHA256値を配布元の公開値と照合します（`sha256sum model.gguf`、macOSは`shasum -a 256 model.gguf`）。
+- **転送して再確認：** USBでコピーし、オフライン機で再びハッシュを計算します。
+- **Ollamaで読み込む：** `FROM /path/to/model.gguf` と書いたModelfileを作り、`ollama create my-model -f Modelfile` を実行します。llama.cppは `llama-cli -m model.gguf`。
+- **オンライン機能を無効化：** Ollamaでは `OLLAMA_NO_CLOUD=1` を設定し、チャット画面の更新確認とテレメトリを切ります。
+- **ネットワークなしでテスト：** 最初の機密文書の前にプロンプトを実行します。ウェブ検索とモデルのダウンロードはオフラインでは使えません。
+- **暗号化：** `gpg --encrypt --recipient airgap@example.com document.txt` → `document.txt.gpg`。エアギャップ機の公開鍵を使います。
+- **復号と取り込み：** エアギャップ機で `gpg --output document.txt --decrypt document.txt.gpg` を実行し、.gpgファイルを削除します。
+- **出力の暗号化：** `gpg --encrypt --recipient admin@example.com response.txt`。管理用マシンの公開鍵を使います。
+- **後処理：** フラッシュメモリは削除や再フォーマットでは確実に消去できません。ファイルは暗号化したままにし、廃棄時はドライブを破壊します（NIST SP 800-88参照）。
+- **GPG（GNU Privacy Guard）：** 保存ファイルの暗号化に広く使われるツール。
+- **鍵の準備：** 鍵ペアを2組作ります。エアギャップ機（受け取る文書用）と管理用マシン（結果用）で、例えばRSA 4096。公開鍵のみを交換し、フィンガープリントを照合します。
+- **保管：** 秘密鍵は作成したマシンから出さず、USBでも持ち出しません。
+- 一般的な技術情報であり、法律やコンプライアンスの助言ではありません。保存義務やデータ保護の義務は専門家に確認してください。
+- 4. **破棄：** 印刷物は社内の保存方針に従って細断します。HIPAAの6年ルールはコンプライアンス文書が対象で、患者記録全般ではありません。破棄記録を残します。
+- **BIOS強化：** ネットワークブートと無線を無効化し、USBブートを制限してBIOSパスワードを設定します。可能ならWi-FiとBluetoothのカードを取り外します。
+- **更新：** 初回使用前にOSとファームウェアを更新し、以後は検証したオフライン媒体で取り込みます。
+- エアギャップマシンを「1回だけ」インターネットに接続してOSアップデート。一度でも接続したら、侵害された可能性があるものとして扱います。手動パッチング使用（USB）。
+- 管理用マシンがネットワーク上にあり、文書を平文で扱うことを忘れる。エアギャップ機と同じ水準で保護してください。
+- USBドライブを信用する。マルウェアを運ぶ可能性があるため、専用ドライブを使い、不明なPCには接続しないでください。
+- 原本は管理用マシンに残っています。代わりのオフライン機を用意して新しい鍵ペアを作り、文書を暗号化し直してください。古い鍵向けに暗号化したファイルは、その鍵がないと開けません。
+- 遺伝子データまたは精神科記録には過剰ではない。標準的患者入院には過剰。日常業務はVPN + 暗号化使用。HIPAA自体はエアギャップを義務付けていません。
+- ローカルLLMにWiFiやインターネット接続は必要ですか？
+- 必要ありません。実行環境とモデルファイルがマシンにあれば、推論はネットワークなしで動きます。接続が必要なのはモデルや更新のダウンロードと、Ollamaのクラウドモデルやウェブ検索などのクラウド機能です（OLLAMA_NO_CLOUD=1で無効化できます）。
+- モデルファイルはUSBメモリや外付けSSDに置けますが、推論には接続先PCのRAMとGPUを使い、実行環境のインストールが必要な場合もあります。低速なドライブは読み込みが遅くなります。PromptQuorumはUSBメモリ構成をテストしていません。機密データは専用のオフライン機で扱ってください。
+- [オンプレミスのエアギャップ型ローカルLLM](/ja/local-llms/on-prem-air-gapped-local-llm)
+- [GnuPGマニュアル：暗号化と鍵管理](https://www.gnupg.org/documentation/manuals/gnupg/)
+- [NIST SP 800-111：エンドユーザー端末のストレージ暗号化ガイド（2007年）](https://csrc.nist.gov/pubs/sp/800/111/final)
+- [NIST SP 800-88 Rev. 2：メディアの消去ガイドライン（2025年）](https://csrc.nist.gov/pubs/sp/800/88/r2/final)
+- [Ollamaドキュメント：GGUFモデルの取り込み](https://docs.ollama.com/import)
+- [Ollama FAQ：ローカル専用モード](https://docs.ollama.com/faq)
+- [45 CFR 164.316：HIPAA文書の保存](https://www.law.cornell.edu/cfr/text/45/164.316)
+- セキュアなオフラインLLMワークフロー：エアギャップサーバー、暗号化USBデータ転送、ハードコピー出力。モデル用マシンはネットワークに接続しません。
+- 原本は管理用マシンに残っています。代わりのオフライン機を用意して新しい鍵ペアを作り、文書を暗号化し直してください。古い鍵向けに暗号化したファイルは、その鍵がないと開けません。
+- 遺伝子データまたは精神科記録には過剰ではない。標準的患者入院には過剰。日常業務はVPN + 暗号化使用。HIPAA自体はエアギャップを義務付けていません。
+- ローカルLLMにWiFiやインターネット接続は必要ですか？
+- 必要ありません。実行環境とモデルファイルがマシンにあれば、推論はネットワークなしで動きます。接続が必要なのはモデルや更新のダウンロードと、Ollamaのクラウドモデルやウェブ検索などのクラウド機能です（OLLAMA_NO_CLOUD=1で無効化できます）。
+- モデルファイルはUSBメモリや外付けSSDに置けますが、推論には接続先PCのRAMとGPUを使い、実行環境のインストールが必要な場合もあります。低速なドライブは読み込みが遅くなります。PromptQuorumはUSBメモリ構成をテストしていません。機密データは専用のオフライン機で扱ってください。
+- **为了更好地保护隐私，构建气隙工作流：LLM服务器离线（零网络），数据传输通过加密USB。** 这种方式适合高度敏感的工作（法律发现、医疗遗传数据、机密研究）。设置需要1-2天；运营开销为中等。
+- 安全离线LLM工作流：气隙服务器、加密USB数据传输、硬拷贝输出。运行模型的机器没有网络连接。
+- **为了更好地保护隐私，构建气隙工作流：LLM服务器离线（零网络），数据传输通过加密USB。这种方式适合高度敏感的工作（法律发现、医疗遗传数据、机密研究）。**
+- 对于最敏感的数据（法律案件、医疗遗传记录、机密研究），使用AI模型的一种非常谨慎的方式是在完全没有互联网连接的电脑上运行——甚至不联WiFi。您使用加密U盘而非网线来传输文档和结果，这样速度较慢，但去掉了远程攻击者可利用的网络通路。U盘、物理接触以及用来准备文档的电脑仍需保护。
+- **硬件：** 专用机器（不与他人共用）。普通办公电脑可运行小模型；更大的模型需要更多内存或GPU。
+- **成本：** 硬件约$1,000-2,000，仅为规划估算，并非报价；GnuPG、Ollama和llama.cpp免费开源。
+- **与VPN方案对比：** 气隙去掉了网络通路，但增加了手工操作。VPN更方便，但机器仍然联网。
+- **在联网机器上下载：** Ollama或llama.cpp的安装包或发行版，以及发布方提供的GGUF模型文件。确认模型许可证。
+- **校验：** 将SHA256值与发布方公布的值比对（`sha256sum model.gguf`，macOS用 `shasum -a 256 model.gguf`）。
+- **传输后复核：** 通过USB复制，并在离线机器上重新计算校验值。
+- **用Ollama加载：** 编写包含 `FROM /path/to/model.gguf` 的Modelfile，运行 `ollama create my-model -f Modelfile`。llama.cpp则运行 `llama-cli -m model.gguf`。
+- **关闭联网功能：** 为Ollama设置 `OLLAMA_NO_CLOUD=1`，并在聊天界面关闭更新检查和遥测。
+- **断网测试：** 处理第一份敏感文档前先运行一次提示词。离线时网页搜索和模型下载不可用。
+- **加密：** 用气隙机器的公钥执行 `gpg --encrypt --recipient airgap@example.com document.txt` → `document.txt.gpg`。
+- **解密并导入：** 在气隙机器上执行 `gpg --output document.txt --decrypt document.txt.gpg`，然后删除.gpg文件。
+- **加密输出：** 用管理机器的公钥执行 `gpg --encrypt --recipient admin@example.com response.txt`。
+- **清理：** 删除或格式化无法可靠清除闪存数据。盘上文件应保持加密，报废时销毁U盘（参见NIST SP 800-88）。
+- **GPG（GNU Privacy Guard）：** 广泛用于加密静态文件的工具。
+- **密钥设置：** 生成两对密钥，一对在气隙机器上（接收文档），一对在管理机器上（接收结果），例如RSA 4096。只交换公钥并核对指纹。
+- **存储：** 每个私钥只留在生成它的机器上，绝不通过USB带出。
+- 以上为一般技术信息，不构成法律建议或合规建议。数据保存与数据保护义务请咨询专业人士。
+- 4. **销毁：** 按组织的保存政策粉碎打印件。HIPAA的6年规定针对合规文档，并非所有患者记录。保留销毁记录。
+- **BIOS加固：** 禁用网络启动和无线功能，限制USB启动并设置BIOS密码。如可能，拆除Wi-Fi和蓝牙网卡。
+- **更新：** 首次使用前更新操作系统和固件，之后通过经过校验的离线介质导入更新。
+- 将气隙计算机"仅一次"连接到互联网进行操作系统更新。一旦联网，就应视为可能已被入侵。使用手动修补（USB）。
+- 忘记管理机器是联网的并且接触明文文档。它需要与气隙机器同等的保护。
+- 轻信U盘。U盘可能携带恶意软件：为此流程使用专用U盘，切勿插入来历不明的电脑。
+- 原件仍保存在管理机器上。准备一台新的离线机器，在其上生成新的密钥对并重新加密文档；为旧密钥加密的文件，没有旧密钥无法打开。
+- 对于遗传数据或精神科记录不过度。对于常规患者入院过度。日常工作使用VPN + 加密。HIPAA本身并不要求气隙。
+- 不需要。运行环境和模型文件就位后，推理无需网络。下载模型和更新，以及Ollama云模型、网页搜索等云功能才需要联网（可用OLLAMA_NO_CLOUD=1关闭）。
+- 模型文件可以放在U盘或移动固态硬盘上，但推理使用所连电脑的内存和GPU，运行环境可能也需要安装在该电脑上。速度慢的盘会使加载变慢。PromptQuorum 尚未测试U盘方案。处理敏感数据时只使用专用离线机器。
+- [本地部署的气隙本地LLM](/zh/local-llms/on-prem-air-gapped-local-llm)
+- [GnuPG手册：加密与密钥管理](https://www.gnupg.org/documentation/manuals/gnupg/)
+- [NIST SP 800-111：终端设备存储加密指南（2007年）](https://csrc.nist.gov/pubs/sp/800/111/final)
+- [NIST SP 800-88 Rev. 2：介质清除指南（2025年）](https://csrc.nist.gov/pubs/sp/800/88/r2/final)
+- [Ollama文档：导入GGUF模型](https://docs.ollama.com/import)
+- [Ollama常见问题：仅本地模式](https://docs.ollama.com/faq)
+- [45 CFR 164.316：HIPAA文档保存](https://www.law.cornell.edu/cfr/text/45/164.316)
+- 安全离线LLM工作流：气隙服务器、加密USB数据传输、硬拷贝输出。运行模型的机器没有网络连接。
+- 原件仍保存在管理机器上。准备一台新的离线机器，在其上生成新的密钥对并重新加密文档；为旧密钥加密的文件，没有旧密钥无法打开。
+- 对于遗传数据或精神科记录不过度。对于常规患者入院过度。日常工作使用VPN + 加密。HIPAA本身并不要求气隙。
+- 不需要。运行环境和模型文件就位后，推理无需网络。下载模型和更新，以及Ollama云模型、网页搜索等云功能才需要联网（可用OLLAMA_NO_CLOUD=1关闭）。
+- 模型文件可以放在U盘或移动固态硬盘上，但推理使用所连电脑的内存和GPU，运行环境可能也需要安装在该电脑上。速度慢的盘会使加载变慢。PromptQuorum 尚未测试U盘方案。处理敏感数据时只使用专用离线机器。
+- **프라이버시를 강화하려면 air-gapped 워크플로우를 구축하십시오: LLM 서버를 오프라인으로 유지(제로 네트워크), 암호화된 USB를 통해 데이터를 전송합니다.** 이 방식은 매우 민감한 작업(법적 증거 개시, 의료 유전 데이터, 기밀 연구)에 적합합니다. 설정에는 1-2일이 소요되며, 운영 오버헤드는 보통 수준입니다.
+- 안전한 오프라인 로컬 LLM 워크플로우: Air-gapped 서버, 암호화된 USB 데이터 전송, 하드카피 출력. 모델을 실행하는 컴퓨터는 네트워크에 연결되지 않습니다.
+- **프라이버시를 강화하려면 air-gapped 워크플로우를 구축하십시오: LLM 서버를 오프라인으로 유지(제로 네트워크), 암호화된 USB를 통해 데이터를 전송합니다. 이 방식은 매우 민감한 작업(법적 증거 개시, 의료 유전 데이터, 기밀 연구)에 적합합니다.**
+- 가장 민감한 데이터(법률 사건, 의료 유전 기록, 기밀 연구)의 경우, AI 모델을 사용하는 매우 신중한 방법은 인터넷 연결이 전혀 없는(와이파이조차 없는) 컴퓨터에서 실행하는 것입니다. 네트워크 케이블 대신 암호화된 USB 드라이브로 문서와 결과를 이동시키므로 속도는 느리지만, 원격 공격자가 이용할 네트워크 경로가 사라집니다. 다만 USB 드라이브, 물리적 접근, 문서를 준비하는 컴퓨터는 계속 보호해야 합니다.
+- **하드웨어:** 전용 머신(공유하지 않음). 일반 사무용 PC는 작은 모델을 실행할 수 있으며, 큰 모델에는 더 많은 RAM이나 GPU가 필요합니다.
+- **비용:** 하드웨어는 계획용 추정치로 약 $1,000-2,000이며 견적이 아닙니다. GnuPG, Ollama, llama.cpp는 무료 오픈소스입니다.
+- **VPN 방식 대비:** Air gap은 네트워크 경로를 없애지만 수작업이 늘어납니다. VPN은 편리하지만 컴퓨터는 네트워크에 남습니다.
+- **연결된 머신에서 다운로드:** Ollama 또는 llama.cpp 설치 파일이나 릴리스, 그리고 배포처의 GGUF 모델 파일을 받습니다. 모델 라이선스를 확인합니다.
+- **검증:** SHA256 값을 배포처가 공개한 값과 비교합니다(`sha256sum model.gguf`, macOS는 `shasum -a 256 model.gguf`).
+- **전송 후 재확인:** USB로 복사한 뒤 오프라인 머신에서 해시를 다시 계산합니다.
+- **Ollama로 불러오기:** `FROM /path/to/model.gguf`를 담은 Modelfile을 만들고 `ollama create my-model -f Modelfile`을 실행합니다. llama.cpp는 `llama-cli -m model.gguf`.
+- **온라인 기능 끄기:** Ollama에는 `OLLAMA_NO_CLOUD=1`을 설정하고 채팅 화면의 업데이트 확인과 텔레메트리를 끕니다.
+- **네트워크 없이 테스트:** 첫 민감 문서 전에 프롬프트를 실행해 봅니다. 웹 검색과 모델 다운로드는 오프라인에서 동작하지 않습니다.
+- **암호화:** air-gapped 머신의 공개 키로 `gpg --encrypt --recipient airgap@example.com document.txt` → `document.txt.gpg`.
+- **복호화 및 입수:** air-gapped 머신에서 `gpg --output document.txt --decrypt document.txt.gpg`를 실행하고 .gpg 파일을 삭제합니다.
+- **출력 암호화:** 관리자 머신의 공개 키로 `gpg --encrypt --recipient admin@example.com response.txt`를 실행합니다.
+- **정리:** 플래시 드라이브는 삭제나 포맷만으로는 데이터가 확실히 지워지지 않습니다. 파일은 암호화 상태로 두고 폐기할 때 드라이브를 파괴합니다(NIST SP 800-88 참고).
+- **GPG (GNU Privacy Guard):** 저장 파일 암호화에 널리 쓰이는 도구.
+- **키 설정:** 키 쌍을 두 개 만듭니다. 하나는 air-gapped 머신(들어오는 문서용), 하나는 관리자 머신(결과용)이며 예를 들어 RSA 4096입니다. 공개 키만 교환하고 지문을 대조합니다.
+- **저장:** 각 개인 키는 생성한 머신에만 두며 USB로 옮기지 않습니다.
+- 일반적인 기술 정보이며 법률 또는 컴플라이언스 자문이 아닙니다. 보존 및 개인정보 보호 의무는 전문가에게 확인하십시오.
+- 4. **폐기:** 출력물은 조직의 보존 정책에 따라 파쇄합니다. HIPAA의 6년 규정은 컴플라이언스 문서에 해당하며 환자 기록 전반이 아닙니다. 폐기 로그를 남깁니다.
+- **BIOS 강화:** 네트워크 부팅과 무선을 끄고 USB 부팅을 제한하며 BIOS 비밀번호를 설정합니다. 가능하면 Wi-Fi와 Bluetooth 카드를 제거합니다.
+- **업데이트:** 처음 사용하기 전에 OS와 펌웨어를 패치하고, 이후에는 검증한 오프라인 매체로 반입합니다.
+- OS 업데이트를 위해 air-gapped 머신을 "한 번만" 인터넷에 연결하는 행위. 한 번이라도 연결했다면 침해되었을 수 있는 것으로 취급하십시오. 수동 패치(USB)를 사용하십시오.
+- 관리자 머신이 네트워크에 연결되어 있고 평문 문서를 다룬다는 점을 잊는 것. air-gapped 머신만큼 보호해야 합니다.
+- USB 드라이브를 무조건 신뢰하는 것. 악성코드를 옮길 수 있으므로 전용 드라이브를 쓰고 출처를 모르는 컴퓨터에는 꽂지 마십시오.
+- 원본은 관리자 머신에 남아 있습니다. 새 오프라인 머신을 준비해 새 키 쌍을 만들고 문서를 다시 암호화하십시오. 이전 키로 암호화한 파일은 그 키 없이는 열 수 없습니다.
+- 유전 데이터나 정신건강 기록에는 과도하지 않습니다. 일반적인 환자 접수 업무에는 과도합니다. 일반 업무에는 VPN + 암호화를 사용하십시오. HIPAA 자체가 air gap을 요구하지는 않습니다.
+- 로컬 LLM에는 WiFi나 인터넷 연결이 필요합니까?
+- 필요하지 않습니다. 실행 환경과 모델 파일이 컴퓨터에 있으면 추론은 네트워크 없이 동작합니다. 모델과 업데이트 다운로드, 그리고 Ollama 클라우드 모델이나 웹 검색 같은 클라우드 기능에는 연결이 필요합니다(OLLAMA_NO_CLOUD=1로 끌 수 있습니다).
+- USB 메모리에서 로컬 LLM을 실행할 수 있습니까?
+- 모델 파일은 USB 메모리나 외장 SSD에 둘 수 있지만 추론은 연결한 컴퓨터의 RAM과 GPU를 사용하며, 실행 환경을 그 컴퓨터에 설치해야 할 수도 있습니다. 느린 드라이브는 로딩이 느립니다. PromptQuorum은 USB 메모리 구성을 테스트하지 않았습니다. 민감한 데이터는 전용 오프라인 머신에서만 다루십시오.
+- [온프레미스 air-gapped 로컬 LLM](/ko/local-llms/on-prem-air-gapped-local-llm)
+- [GnuPG 매뉴얼: 암호화와 키 관리](https://www.gnupg.org/documentation/manuals/gnupg/)
+- [NIST SP 800-111: 사용자 기기 저장장치 암호화 지침(2007)](https://csrc.nist.gov/pubs/sp/800/111/final)
+- [NIST SP 800-88 Rev. 2: 매체 데이터 삭제 지침(2025)](https://csrc.nist.gov/pubs/sp/800/88/r2/final)
+- [Ollama 문서: GGUF 모델 가져오기](https://docs.ollama.com/import)
+- [Ollama FAQ: 로컬 전용 모드](https://docs.ollama.com/faq)
+- [45 CFR 164.316: HIPAA 문서 보존](https://www.law.cornell.edu/cfr/text/45/164.316)
